@@ -17,7 +17,7 @@ const NATIVE_SCRIPT = { hi: /[ऀ-ॿ]/u, pa: /[਀-੿]/u } as const;
 assert.equal(indianGeoNativeResidueCountV1("SAIL (RINL) I II III A B"), 0);
 assert.equal(indianGeoNativeResidueCountV1("UPi सिंधुtry ਉਦਯੋਗA"), 3);
 
-const COMPLETE_PACKAGES = ["GEO-IND-001", "GEO-AGR-001"] as const;
+const COMPLETE_PACKAGES = ["GEO-IND-001", "GEO-AGR-001", "GEO-CLI-001"] as const;
 let covered = 0;
 for (const [packageId, corpus] of Object.entries(CORPORA)) {
   const nativeQuestions = corpus.filter((question) => hasIndianGeoNativeRecordV1(question.questionId));
@@ -43,7 +43,7 @@ for (const [packageId, corpus] of Object.entries(CORPORA)) {
   assert.equal(audit.mixedScriptCount, 0);
 }
 
-assert.ok(covered >= 1392, `expected at least 1392 native GEO questions, found ${covered}`);
+assert.ok(covered >= 1986, `expected at least 1986 native GEO questions, found ${covered}`);
 
 for (const packageId of COMPLETE_PACKAGES) {
   const first = CORPORA[packageId][0]!;
