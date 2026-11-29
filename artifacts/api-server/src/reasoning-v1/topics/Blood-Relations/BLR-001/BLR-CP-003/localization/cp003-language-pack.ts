@@ -17,12 +17,12 @@ const RELATION_LABELS: Readonly<Record<BlrRelationId, LocalePair>> = {
   SISTER: { hi: "बहन", pa: "ਭੈਣ" },
   HUSBAND: { hi: "पति", pa: "ਪਤੀ" },
   WIFE: { hi: "पत्नी", pa: "ਪਤਨੀ" },
-  GRANDFATHER: { hi: "दादा/नाना", pa: "ਦਾਦਾ/ਨਾਨਾ" },
-  GRANDMOTHER: { hi: "दादी/नानी", pa: "ਦਾਦੀ/ਨਾਨੀ" },
+  GRANDFATHER: { hi: "दादा या नाना", pa: "ਦਾਦਾ ਜਾਂ ਨਾਨਾ" },
+  GRANDMOTHER: { hi: "दादी या नानी", pa: "ਦਾਦੀ ਜਾਂ ਨਾਨੀ" },
   GRANDSON: { hi: "पोता/नाती", pa: "ਪੋਤਾ/ਦੋਹਤਾ" },
   GRANDDAUGHTER: { hi: "पोती/नातिन", pa: "ਪੋਤੀ/ਦੋਹਤੀ" },
-  GREAT_GRANDFATHER: { hi: "परदादा/परनाना", pa: "ਪਰਦਾਦਾ/ਪਰਨਾਨਾ" },
-  GREAT_GRANDMOTHER: { hi: "परदादी/परनानी", pa: "ਪਰਦਾਦੀ/ਪਰਨਾਨੀ" },
+  GREAT_GRANDFATHER: { hi: "परदादा या परनाना", pa: "ਪਰਦਾਦਾ ਜਾਂ ਪਰਨਾਨਾ" },
+  GREAT_GRANDMOTHER: { hi: "परदादी या परनानी", pa: "ਪਰਦਾਦੀ ਜਾਂ ਪਰਨਾਨੀ" },
   GREAT_GRANDSON: { hi: "परपोता/परनाती", pa: "ਪਰਪੋਤਾ/ਪਰਦੋਹਤਾ" },
   GREAT_GRANDDAUGHTER: { hi: "परपोती/परनातिन", pa: "ਪਰਪੋਤੀ/ਪਰਦੋਹਤੀ" },
   UNCLE: { hi: "चाचा/मामा", pa: "ਚਾਚਾ/ਮਾਮਾ" },
@@ -119,7 +119,7 @@ export function localizedBlrCp003Stem(
     }
     case "BLR-CP003-PROT-V9-FOUR-GRANDPARENT-SET": {
       const a = requireName(p, 0, id);
-      return localeText(locale, `${a} के चारों दादा-दादी/नाना-नानी वाला विकल्प चुनिए।`, `${a} ਦੇ ਚਾਰੇ ਦਾਦਾ-ਦਾਦੀ/ਨਾਨਾ-ਨਾਨੀ ਵਾਲਾ ਵਿਕਲਪ ਚੁਣੋ।`);
+      return localeText(locale, `${a} के चारों दादा-दादी या नाना-नानी वाला विकल्प चुनिए।`, `${a} ਦੇ ਚਾਰੇ ਦਾਦਾ-ਦਾਦੀ ਜਾਂ ਨਾਨਾ-ਨਾਨੀ ਵਾਲਾ ਵਿਕਲਪ ਚੁਣੋ।`);
     }
     case "BLR-CP003-PROT-V9-GREAT-GRANDMOTHER-EXACT-LINEAGE": {
       const a = requireName(p, 0, id);
@@ -127,7 +127,7 @@ export function localizedBlrCp003Stem(
     }
     case "BLR-CP003-PROT-V9-GREAT-GRANDPARENT-PAIR": {
       const a = requireName(p, 0, id);
-      return localeText(locale, `${a} के परदादा-परदादी/परनाना-परनानी का युग्म कौन-सा है?`, `${a} ਦੇ ਪਰਦਾਦਾ-ਪਰਦਾਦੀ/ਪਰਨਾਨਾ-ਪਰਨਾਨੀ ਦਾ ਜੋੜਾ ਕਿਹੜਾ ਹੈ?`);
+      return localeText(locale, `${a} के परदादा-परदादी या परनाना-परनानी का युग्म कौन-सा है?`, `${a} ਦੇ ਪਰਦਾਦਾ-ਪਰਦਾਦੀ ਜਾਂ ਪਰਨਾਨਾ-ਪਰਨਾਨੀ ਦਾ ਜੋੜਾ ਕਿਹੜਾ ਹੈ?`);
     }
     case "BLR-CP003-PROT-V9-MATERNAL-UNCLE-DAUGHTER-LINEAGE": {
       const a = requireName(p, 0, id);
