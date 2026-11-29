@@ -169,3 +169,8 @@
 | Coromandel Coast | कोरोमंडल तट | ਕੋਰੋਮੰਡਲ ਤੱਟ |
 | Cyclonic depression | चक्रवाती अवदाब | ਚੱਕਰਵਾਤੀ ਘੱਟ ਦਬਾਅ |
 | Cyclone | चक्रवात | ਚੱਕਰਵਾਤ |
+| Average annual rainfall | औसत वार्षिक वर्षा | ਔਸਤ ਸਾਲਾਨਾ ਵਰਖਾ |
+| Rainfall distribution | वर्षा का वितरण | ਵਰਖਾ ਦੀ ਵੰਡ |
+| Rainfall variability | वर्षा परिवर्तनशीलता | ਵਰਖਾ ਦੀ ਬਦਲਣਸ਼ੀਲਤਾ |
+| Coefficient of variation | परिवर्तन गुणांक | ਪਰਿਵਰਤਨ ਗੁਣਾਂਕ |
+| Standard deviation | मानक विचलन | ਮਿਆਰੀ ਵਿਚਲਨ |
