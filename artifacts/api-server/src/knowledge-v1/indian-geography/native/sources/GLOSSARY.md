@@ -81,6 +81,92 @@
 | Natural rubber | प्राकृतिक रबर | ਕੁਦਰਤੀ ਰਬੜ |
 | Synthetic rubber | संश्लेषित रबर | ਬਣਾਵਟੀ ਰਬੜ |
 
+## GEO-RIV-001
+
+| English | Hindi | Punjabi |
+| --- | --- | --- |
+| Drainage | अपवाह तंत्र | ਜਲ-ਨਿਕਾਸੀ ਤੰਤਰ |
+| Drainage basin | अपवाह द्रोणी | ਜਲ-ਗ੍ਰਹਿਣ ਖੇਤਰ |
+| Water divide | जल-विभाजक | ਜਲ-ਵਿਭਾਜਕ |
+| Highland | ऊँची भूमि | ਉੱਚੀ ਭੂਮੀ |
+| Drainage pattern | अपवाह प्रतिरूप | ਜਲ-ਨਿਕਾਸੀ ਨਮੂਨਾ |
+| Rectangular drainage pattern | आयताकार अपवाह प्रतिरूप | ਆਇਤਾਕਾਰ ਜਲ-ਨਿਕਾਸੀ ਨਮੂਨਾ |
+| Dendritic drainage pattern | वृक्षाकार अपवाह प्रतिरूप | ਰੁੱਖ-ਨੁਮਾ ਜਲ-ਨਿਕਾਸੀ ਨਮੂਨਾ |
+| Trellis drainage pattern | जालीनुमा अपवाह प्रतिरूप | ਜਾਲੀਦਾਰ ਜਲ-ਨਿਕਾਸੀ ਨਮੂਨਾ |
+| Radial drainage pattern | अरीय अपवाह प्रतिरूप | ਕੇਂਦਰ ਤੋਂ ਬਾਹਰ ਵੱਲ ਫੈਲਦਾ ਜਲ-ਨਿਕਾਸੀ ਨਮੂਨਾ |
+| Stream | जलधारा | ਜਲ-ਧਾਰਾ |
+| Jointed rock | संधियुक्त शैल | ਜੋੜਾਂ ਵਾਲੀ ਚੱਟਾਨ |
+| Tributary | सहायक नदी | ਸਹਾਇਕ ਨਦੀ |
+| Himalayan river | हिमालयी नदी | ਹਿਮਾਲਿਆਈ ਦਰਿਆ |
+| Peninsular river | प्रायद्वीपीय नदी | ਪ੍ਰਾਇਦੀਪੀ ਦਰਿਆ |
+| Perennial river | बारहमासी नदी | ਬਾਰਹਮਾਸੀ ਦਰਿਆ |
+| Rain-fed | वर्षा-पोषित | ਮੀਂਹ 'ਤੇ ਨਿਰਭਰ |
+| Estuary | ज्वारनदमुख | ਜਵਾਰੀ ਮੁਹਾਨਾ |
+| Delta | डेल्टा | ਡੈਲਟਾ |
+| East-flowing river | पूर्ववाहिनी नदी | ਪੂਰਬ ਵੱਲ ਵਗਦਾ ਦਰਿਆ |
+| West-flowing river | पश्चिमवाहिनी नदी | ਪੱਛਮ ਵੱਲ ਵਗਦਾ ਦਰਿਆ |
+| Bay of Bengal | बंगाल की खाड़ी | ਬੰਗਾਲ ਦੀ ਖਾੜੀ |
+| Arabian Sea | अरब सागर | ਅਰਬ ਸਾਗਰ |
+| Indus | सिंधु | ਸਿੰਧੂ |
+| Ravi | रावी | ਰਾਵੀ |
+| Chandra | चंद्रा | ਚੰਦਰਾਂ |
+| Satluj | सतलुज | ਸਤਲੁਜ |
+| Bhaga | भागा | ਭਾਗਾ |
+| Beas | ब्यास | ਬਿਆਸ |
+| Jhelum | झेलम | ਝੇਲਮ |
+| Chenab | चिनाब | ਚਨਾਬ |
+| Source / origin | उद्गम | ਸਰੋਤ |
+| Headstream | शीर्षधारा | ਸਰੋਤ-ਧਾਰਾ |
+| Glacier | हिमनद | ਹਿਮਨਦ |
+| Spring | झरना | ਚਸ਼ਮਾ |
+| Confluence | संगम | ਸੰਗਮ |
+| Brahmaputra | ब्रह्मपुत्र | ਬ੍ਰਹਮਪੁੱਤਰ |
+| Tsangpo | त्सांगपो | ਤਸਾਂਗਪੋ |
+| Yarlung Tsangpo | यारलुंग त्सांगपो | ਯਾਰਲੁੰਗ ਤਸਾਂਗਪੋ |
+| Siang | सियांग | ਸਿਆਂਗ |
+| Dihang | दिहांग | ਦਿਹਾਂਗ |
+| Jamuna (Bangladesh) | जमुना | ਜਮੁਨਾ |
+| Teesta | तीस्ता | ਤੀਸਤਾ |
+| Kameng | कामेंग | ਕਾਮੇਂਗ |
+| Jia Bharali | जिया भराली | ਜੀਆ ਭਰਾਲੀ |
+| Subansiri | सुबनसिरी | ਸੁਬਨਸਿਰੀ |
+| Dibang | दिबांग | ਦਿਬਾਂਗ |
+| Lohit | लोहित | ਲੋਹਿਤ |
+| North-bank tributary | उत्तरी तट की सहायक नदी | ਉੱਤਰੀ ਕੰਢੇ ਦੀ ਸਹਾਇਕ ਨਦੀ |
+| South-bank tributary | दक्षिणी तट की सहायक नदी | ਦੱਖਣੀ ਕੰਢੇ ਦੀ ਸਹਾਇਕ ਨਦੀ |
+| Godavari | गोदावरी | ਗੋਦਾਵਰੀ |
+| Mahanadi | महानदी | ਮਹਾਨਦੀ |
+| Krishna | कृष्णा | ਕ੍ਰਿਸ਼ਨਾ |
+| Cauvery / Kaveri | कावेरी | ਕਾਵੇਰੀ |
+| Baitarani | बैतरणी | ਬੈਤਰਣੀ |
+| Subarnarekha | सुवर्णरेखा | ਸੁਵਰਨਰੇਖਾ |
+| Pennar | पेन्नार | ਪੇਨਾਰ |
+| Brahmani | ब्राह्मणी | ਬ੍ਰਾਹਮਣੀ |
+| Pranhita | प्राणहिता | ਪ੍ਰਾਣਹਿਤਾ |
+| Tungabhadra | तुंगभद्रा | ਤੁੰਗਭਦਰਾ |
+| Sihawa Hills | सिहावा पहाड़ियाँ | ਸਿਹਾਵਾ ਪਹਾੜੀਆਂ |
+| Keonjhar Hills | क्योंझर पहाड़ियाँ | ਕਿਉਂਝਰ ਪਹਾੜੀਆਂ |
+| Nandidurg Range | नंदी दुर्ग श्रेणी | ਨੰਦੀਦੁਰਗ ਪਰਬਤ-ਲੜੀ |
+| Talakaveri | तलकावेरी | ਤਲਕਾਵੇਰੀ |
+| Trimbakeshwar | त्र्यंबकेश्वर | ਤ੍ਰਿੰਬਕੇਸ਼ਵਰ |
+| Pass | दर्रा | ਦੱਰਾ |
+| Ganga | गंगा | ਗੰਗਾ |
+| Bhagirathi | भागीरथी | ਭਾਗੀਰਥੀ |
+| Yamuna | यमुना | ਯਮੁਨਾ |
+| Alaknanda | अलकनंदा | ਅਲਕਨੰਦਾ |
+| Kosi | कोसी | ਕੋਸੀ |
+| Gandak | गंडक | ਗੰਡਕ |
+| Sone | सोन | ਸੋਨ |
+| Ramganga | रामगंगा | ਰਾਮਗੰਗਾ |
+| Ghaghara | घाघरा | ਘਾਘਰਾ |
+| Gomti | गोमती | ਗੋਮਤੀ |
+| Panch Prayag | पंच प्रयाग | ਪੰਚ ਪ੍ਰਯਾਗ |
+| Gangotri Glacier | गंगोत्री हिमनद | ਗੰਗੋਤਰੀ ਹਿਮਨਦ |
+| Right-bank tributary | दाएँ तट की सहायक नदी | ਸੱਜੇ ਕੰਢੇ ਦੀ ਸਹਾਇਕ ਨਦੀ |
+| Left-bank tributary | बाएँ तट की सहायक नदी | ਖੱਬੇ ਕੰਢੇ ਦੀ ਸਹਾਇਕ ਨਦੀ |
+| Sorrow of Bihar | बिहार का शोक | ਬਿਹਾਰ ਦਾ ਸੋਗ |
+| Confluence | संगम | ਸੰਗਮ |
+
 ## GEO-AGR-001
 
 | English | Hindi | Punjabi |

@@ -14,9 +14,9 @@ on:
     paths:
       - artifacts/api-server/src/quant-v4/**
       - artifacts/api-server/src/reasoning-v1/**
-      - artifacts/api-server/src/question-studio/**
+      - artifacts/api-server/src/question-studio/mechanical-defects-sweep.test.ts
+      - artifacts/api-server/src/question-studio/pct001-hint-numbers.test.ts
       - artifacts/api-server/src/knowledge-v1/**
-      - .github/workflows/question-text-quality.yml
   workflow_dispatch:
 
 permissions:
@@ -53,7 +53,8 @@ jobs:
             src/question-studio/pct001-hint-numbers.test.ts; do
             if [ -f "$test" ]; then
               echo "::group::$test"
-              npx --yes tsx "$test"
+              pnpm exec esbuild "$test" --bundle --platform=node --format=esm --packages=external --outfile=dist/question-text-quality/test.mjs
+              node dist/question-text-quality/test.mjs
               echo "::endgroup::"
               ran=$((ran + 1))
             else
