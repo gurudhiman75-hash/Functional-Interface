@@ -25,3 +25,5 @@
 | GEO-AGR-001-CP002-Q032 | The explanation says “beyond food applications”, while Q036 describes castor as a source of non-food industrial oil. The translation preserves the English wording for review. |
 | GEO-AGR-001-CP002-Q144 | Wool is an animal fibre and does not fit the stem's crop category. It is preserved as an English distractor. |
 | GEO-AGR-001-CP002-Q161 | Ginning seed cotton and removing cottonseed from lint substantially overlap as distractors. The translations keep both options in their original positions. |
+| GEO-AGR-001-CP003-Q059 | The stem asks which crop needs more continuously tropical conditions than wheat, but lists wheat itself as one option. |
+| GEO-AGR-001-CP003-Q096 | The first two options say “Black pepper”, but the last says only “Pepper”. The translation preserves the distinction. |

@@ -104,3 +104,9 @@
 | Retting | तनों को पानी में गलाना | ਤਣੇ ਪਾਣੀ ਵਿੱਚ ਗਾਲਣੇ |
 | Ratoon crop (sugarcane) | पेड़ी फसल | ਪੇੜੀ |
 | Cotton boll | कपास का डोडा | ਕਪਾਹ ਦਾ ਟੀਂਡਾ |
+| Plantation beverage crop | बागानी पेय फ़सल | ਬਾਗ਼ਾਨੀ ਪੇਅ ਫ਼ਸਲ |
+| Horticulture | बागवानी | ਬਾਗ਼ਬਾਨੀ |
+| Natural rubber | प्राकृतिक रबर | ਕੁਦਰਤੀ ਰਬੜ |
+| Latex | दूधिया रस | ਦੁੱਧੀਆ ਰਸ |
+| Black pepper | काली मिर्च | ਕਾਲੀ ਮਿਰਚ |
+| Cardamom | इलायची | ਇਲਾਇਚੀ |
