@@ -21,3 +21,7 @@
 | GEO-AGR-001-CP001-Q121 | The distractor “Foxtail rice” combines a millet naming convention with rice. The wording is preserved. |
 | GEO-AGR-001-CP001-Q158 | “Millet” and “cereal” are overlapping categories. Bajra satisfies both, although the intended answer is clear from the options. |
 | GEO-AGR-001-CP001-Q159 | The stem compares a crop for a dry sandy district against maize and rice under different, explicitly adverse conditions. The translations preserve that comparison. |
+| GEO-AGR-001-CP002-Q025, Q030 | The question tests the equivalence of “sesame” and “til”. Both normally translate to the same native crop name, so the translations render “sesame” phonetically to preserve the distinction. |
+| GEO-AGR-001-CP002-Q032 | The explanation says “beyond food applications”, while Q036 describes castor as a source of non-food industrial oil. The translation preserves the English wording for review. |
+| GEO-AGR-001-CP002-Q144 | Wool is an animal fibre and does not fit the stem's crop category. It is preserved as an English distractor. |
+| GEO-AGR-001-CP002-Q161 | Ginning seed cotton and removing cottonseed from lint substantially overlap as distractors. The translations keep both options in their original positions. |
