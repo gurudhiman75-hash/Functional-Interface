@@ -155,7 +155,7 @@ export function solvePct001(parameters: Pct001Parameters): Pct001SolverResult {
     largerBase: roundTo(100 + percentageRate, 4),
     smallerBase: roundTo(100 - percentageRate, 4),
     changedBase: roundTo(
-      t === "reverseDecrease" || t === "decreaseNewValue"
+      t === "reverseDecrease" || t === "decreaseNewValue" || t === "invarianceIncrease"
         ? 100 - percentageRate
         : 100 + (Number.isFinite(percentageRate) ? percentageRate : rate1),
       4,
@@ -163,12 +163,13 @@ export function solvePct001(parameters: Pct001Parameters): Pct001SolverResult {
     remainingBase: roundTo(100 - percentageRate, 4),
     changeAmount: roundTo(percentOf(percentageRate, baseValue), 4),
     percentDifference: roundTo(Math.abs(rate1 - rate2), 4),
-    firstFactor: roundTo(1 + rate1 / 100, 4),
-    secondFactor: roundTo(t === "successiveChange" || t === "revenueChange" ? 1 - rate2 / 100 : 1 + rate2 / 100, 4),
+    // successiveExpense spends a share, then a share of the remainder: both factors are remaining fractions.
+    firstFactor: roundTo(t === "successiveExpense" ? 1 - rate1 / 100 : 1 + rate1 / 100, 4),
+    secondFactor: roundTo(t === "successiveChange" || t === "revenueChange" || t === "successiveExpense" ? 1 - rate2 / 100 : 1 + rate2 / 100, 4),
     singleFactor: roundTo(t === "compoundDecay" || t === "circleAreaDecrease" ? 1 - percentageRate / 100 : 1 + percentageRate / 100, 4),
     netFactor: roundTo(
-      (1 + rate1 / 100) *
-        (t === "successiveChange" || t === "revenueChange" ? 1 - rate2 / 100 : 1 + rate2 / 100),
+      (t === "successiveExpense" ? 1 - rate1 / 100 : 1 + rate1 / 100) *
+        (t === "successiveChange" || t === "revenueChange" || t === "successiveExpense" ? 1 - rate2 / 100 : 1 + rate2 / 100),
       4,
     ),
     knownPercentage: roundTo(
