@@ -1466,7 +1466,7 @@ export function localizeIndianGeoQuestionV1(
   if (native) return native;
 
   for (const nativePackageId of ["GEO-IND-001", "GEO-AGR-001"] as const) {
-    if (packageId === nativePackageId || question.questionId.startsWith(`${nativePackageId}-`)) {
+    if (question.questionId.startsWith(`${nativePackageId}-`)) {
       throw new Error(`${nativePackageId} ${question.questionId}: no native ${language} translation`);
     }
   }
