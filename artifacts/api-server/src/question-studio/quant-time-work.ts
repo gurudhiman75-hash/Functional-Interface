@@ -79,7 +79,7 @@ function tmwPreview(
 
   return {
     text: pkg.stem,
-    options: [...pkg.options],
+    options: harmonizeOptionFormats([...pkg.options]),
     correct: pkg.correctIndex,
     correctIndex: pkg.correctIndex,
     explanation: explanationLines.join("\n\n"),
@@ -304,5 +304,19 @@ export async function generateTmw001EngineBatch(
       result,
       request as unknown as QuantV4GenerationRequest,
     ) as unknown as QuestionStudioGenerationResult;
+  });
+}
+
+/**
+ * When the correct answer is a LaTeX quantity such as \(2\frac{2}{3}\;\text{days}\), the
+ * wrong options were plain "15 days", so the format alone gave the answer away. If any
+ * option is a LaTeX quantity, every plain "N unit" option is rendered the same way.
+ */
+export function harmonizeOptionFormats(options: string[]): string[] {
+  const hasLatexQuantity = options.some((option) => /^\\\(.*\;\\text\{[^}]+\}\\\)$/.test(option));
+  if (!hasLatexQuantity) return options;
+  return options.map((option) => {
+    const plain = option.match(/^(\d+(?:\.\d+)?) (\S+)$/);
+    return plain ? "\\(" + plain[1] + "\\;\\text{" + plain[2] + "}\\)" : option;
   });
 }
