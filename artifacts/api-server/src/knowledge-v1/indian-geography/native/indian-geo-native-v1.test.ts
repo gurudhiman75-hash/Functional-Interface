@@ -37,7 +37,7 @@ for (const [packageId, corpus] of Object.entries(CORPORA)) {
   assert.equal(audit.mixedScriptCount, 0);
 }
 
-assert.ok(covered >= 1230, `expected at least 1230 native GEO questions, found ${covered}`);
+assert.ok(covered >= 1338, `expected at least 1338 native GEO questions, found ${covered}`);
 
 const missing = {
   ...GEO_IND_001_QUESTION_STUDIO_CORPUS_V1[0]!,

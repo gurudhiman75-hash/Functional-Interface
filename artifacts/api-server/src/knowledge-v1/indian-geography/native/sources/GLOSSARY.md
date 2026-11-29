@@ -118,3 +118,6 @@
 | Multiple cropping | बहुफ़सली खेती | ਬਹੁ-ਫ਼ਸਲੀ ਖੇਤੀ |
 | High-yielding variety (HYV) | अधिक उपज देने वाली किस्म | ਵੱਧ ਝਾੜ ਦੇਣ ਵਾਲੀ ਕਿਸਮ |
 | Green Revolution | हरित क्रांति | ਹਰੀ ਕ੍ਰਾਂਤੀ |
+| Golden fibre | सुनहरा रेशा | ਸੁਨਹਿਰੀ ਰੇਸ਼ਾ |
+| Rice–wheat rotation | धान–गेहूँ चक्र | ਝੋਨਾ–ਕਣਕ ਚੱਕਰ |
+| Perennial crop | बहुवर्षीय फ़सल | ਬਹੁ-ਸਾਲਾ ਫ਼ਸਲ |

@@ -29,3 +29,6 @@
 | GEO-AGR-001-CP003-Q096 | The first two options say “Black pepper”, but the last says only “Pepper”. The translation preserves the distinction. |
 | GEO-AGR-001-CP004-Q086 | “Canal command area” and “area with reliable tube-wells” can overlap geographically. Both are retained as separate distractors. |
 | GEO-AGR-001-CP004-Q102 | The stem calls the rice–wheat system a monoculture, although the item describes repeated rotation of two crops. The translations convey the exclusive use of those two crops. |
+| GEO-AGR-001-CP005-Q002 | The stem asks for a cereal more suitable than paddy, but one distractor names rice itself and two others are not cereals. |
+| GEO-AGR-001-CP005-Q049, Q051 | The stems name a crop category, but several options fall outside that category. The translations preserve each distractor in its original position. |
+| GEO-AGR-001-CP005-Q094 | The explanation refers to conflicting climate requirements for apple and jute, but the incorrect options also include rubber in cold, dry Ladakh. The translations retain the English explanation's scope. |
