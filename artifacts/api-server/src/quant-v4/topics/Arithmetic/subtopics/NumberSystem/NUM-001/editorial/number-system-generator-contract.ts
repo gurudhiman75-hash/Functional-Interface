@@ -276,10 +276,10 @@ export function buildExamReadyStem(
 
   if (slot <= 3) {
     const openings = [
-      "In a number-system test",
-      "During a quick number check",
-      "In a competitive-exam practice set",
-      "While comparing the given numbers",
+      "Using standard number-system rules",
+      "By applying place-value and divisibility rules",
+      "Based on the properties of the given numbers",
+      "Looking at the numbers involved",
     ];
     return {
       family: "SCENARIO",

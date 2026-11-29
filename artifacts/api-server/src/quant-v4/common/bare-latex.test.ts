@@ -22,7 +22,7 @@ assert.equal(
 );
 
 // Already-delimited math and plain prose are left exactly as they are.
-for (const untouched of ["Already \\(\\sqrt{2}\\) fine and $x^2$ too.", "No latex here at all.", "3^8 × 3^2"]) {
+for (const untouched of ["Already \\(\\sqrt{2}\\) fine and $x^2$ too.", "No latex here at all."]) {
   assert.equal(wrapBareLatexInText(untouched), untouched);
 }
 
@@ -44,5 +44,12 @@ const [step] = formatExplanationSteps([
 ]);
 assert.equal(step, "$$\\Rightarrow x=10000-1666=6660$$");
 assert.ok(!/\$\$[^$]*\$\$\$\$/.test(step!), "no doubled closing delimiters");
+
+// Plain-text exponents (SRI-001) become math, in any language, and are idempotent.
+assert.equal(wrapBareLatexInText("Which is equal to (3^5 × 3^4)/3^1?"), "Which is equal to \\((3^{5} \\times 3^{4})/3^{1}\\)?");
+assert.equal(wrapBareLatexInText("Evaluate 8^(2/3)."), "Evaluate \\(8^{\\frac{2}{3}}\\).");
+assert.equal(wrapBareLatexOption("3^8"), "\\(3^{8}\\)");
+assert.equal(wrapBareLatexInText("Already \\(a^{2}\\) and the value is 12."), "Already \\(a^{2}\\) and the value is 12.");
+assert.equal(wrapBareLatexInText(wrapBareLatexInText("2^3")), "\\(2^{3}\\)");
 
 console.log("bare-latex and explanation delimiter tests passed");
