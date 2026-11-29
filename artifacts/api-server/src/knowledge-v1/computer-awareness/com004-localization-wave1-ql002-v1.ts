@@ -79,13 +79,13 @@ export const COM004_LOCALIZATION_WAVE1_QL002_COPY_V1: readonly Com004BilingualCo
   {
     sourceQuestionId: "COM004-EN-W1-002-06",
     hi: {
-      stem: "मीना browser खोलकर एक public page से दूसरे page तक links के माध्यम से जाती है। वह मुख्य रूप से कौन-सी Internet service उपयोग कर रही है?",
+      stem: "मीना browser खोलकर एक सार्वजनिक page से दूसरे page तक links के माध्यम से जाती है। वह मुख्य रूप से कौन-सी Internet service उपयोग कर रही है?",
       canonicalAnswer: "World Wide Web",
       distractors: ["Internet Service Provider", "E-mail transport", "Local file system"],
       explanation: "Web pages के बीच links का अनुसरण करना World Wide Web की सामान्य activity है। Web का उपयोग Internet connection के माध्यम से होता है; ISP केवल connectivity उपलब्ध कराता है।",
     },
     pa: {
-      stem: "ਮੀਨਾ browser ਖੋਲ੍ਹ ਕੇ links ਰਾਹੀਂ ਇੱਕ public page ਤੋਂ ਦੂਜੇ page ਉੱਤੇ ਜਾਂਦੀ ਹੈ। ਉਹ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਹੜੀ Internet service ਵਰਤ ਰਹੀ ਹੈ?",
+      stem: "ਮੀਨਾ browser ਖੋਲ੍ਹ ਕੇ links ਰਾਹੀਂ ਇੱਕ ਜਨਤਕ page ਤੋਂ ਦੂਜੇ page ਉੱਤੇ ਜਾਂਦੀ ਹੈ। ਉਹ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਹੜੀ Internet service ਵਰਤ ਰਹੀ ਹੈ?",
       canonicalAnswer: "World Wide Web",
       distractors: ["Internet Service Provider", "E-mail transport", "Local file system"],
       explanation: "Web pages ਵਿਚਕਾਰ links ਦੀ ਪਾਲਣਾ ਕਰਨਾ World Wide Web ਦੀ ਆਮ activity ਹੈ। Web ਦੀ ਵਰਤੋਂ Internet connection ਰਾਹੀਂ ਹੁੰਦੀ ਹੈ; ISP ਕੇਵਲ connectivity ਦਿੰਦਾ ਹੈ।",
