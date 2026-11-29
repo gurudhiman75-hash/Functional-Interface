@@ -189,3 +189,7 @@
 | Aravalli range | अरावली पर्वतमाला | ਅਰਾਵਲੀ ਪਰਬਤ-ਲੜੀ |
 | Tamil Nadu coast | तमिलनाडु तट | ਤਮਿਲਨਾਡੂ ਦਾ ਤੱਟ |
 | Rabi season | रबी ऋतु | ਰਬੀ ਰੁੱਤ |
+| Intertropical Convergence Zone (ITCZ) | अंतर-उष्णकटिबंधीय अभिसरण क्षेत्र (ITCZ) | ਅੰਤਰ-ਗਰਮ-ਖੰਡੀ ਅਭਿਸਰਣ ਖੇਤਰ (ITCZ) |
+| Cross-equatorial flow | भूमध्य रेखा पार प्रवाह | ਭੂ-ਮੱਧ ਰੇਖਾ ਪਾਰ ਵਹਾਅ |
+| Coriolis deflection | कोरिऑलिस विक्षेपण | ਕੋਰੀਓਲਿਸ ਵਿਕਸ਼ੇਪਣ |
+| Land–sea pressure gradient | स्थल-समुद्र वायुदाब-ढाल | ਧਰਤੀ-ਸਮੁੰਦਰ ਦਬਾਅ-ਢਲਾਣ |
