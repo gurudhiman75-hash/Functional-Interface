@@ -45,7 +45,7 @@ for (const [packageId, corpus] of Object.entries(CORPORA)) {
   assert.equal(audit.mixedScriptCount, 0);
 }
 
-assert.ok(covered >= 2040, `expected at least 2040 native GEO questions, found ${covered}`);
+assert.ok(covered >= 2094, `expected at least 2094 native GEO questions, found ${covered}`);
 
 for (const packageId of COMPLETE_PACKAGES) {
   const first = CORPORA[packageId][0]!;

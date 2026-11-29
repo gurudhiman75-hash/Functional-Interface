@@ -107,6 +107,20 @@
 | West-flowing river | पश्चिमवाहिनी नदी | ਪੱਛਮ ਵੱਲ ਵਗਦਾ ਦਰਿਆ |
 | Bay of Bengal | बंगाल की खाड़ी | ਬੰਗਾਲ ਦੀ ਖਾੜੀ |
 | Arabian Sea | अरब सागर | ਅਰਬ ਸਾਗਰ |
+| Indus | सिंधु | ਸਿੰਧੂ |
+| Ravi | रावी | ਰਾਵੀ |
+| Chandra | चंद्रा | ਚੰਦਰਾਂ |
+| Satluj | सतलुज | ਸਤਲੁਜ |
+| Bhaga | भागा | ਭਾਗਾ |
+| Beas | ब्यास | ਬਿਆਸ |
+| Jhelum | झेलम | ਝੇਲਮ |
+| Chenab | चिनाब | ਚਨਾਬ |
+| Source / origin | उद्गम | ਸਰੋਤ |
+| Headstream | शीर्षधारा | ਸਰੋਤ-ਧਾਰਾ |
+| Glacier | हिमनद | ਹਿਮਨਦ |
+| Spring | झरना | ਚਸ਼ਮਾ |
+| Confluence | संगम | ਸੰਗਮ |
+| Pass | दर्रा | ਦੱਰਾ |
 
 ## GEO-AGR-001
 
