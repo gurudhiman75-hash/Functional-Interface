@@ -25,11 +25,14 @@ export function base4Digits(variantIndex: number): readonly [number, number, num
 }
 
 function fill(template: string, values: readonly [string, string, string, string]): string {
-  return template
+  const filled = template
     .replaceAll("{a}", values[0])
     .replaceAll("{b}", values[1])
     .replaceAll("{c}", values[2])
     .replaceAll("{d}", values[3]);
+  // A filled fragment such as "the railway enquiry counter ..." can open the sentence; capitalise it
+  // (no effect on Hindi/Punjabi, which have no letter case).
+  return filled.replace(/^[a-z]/, (letter) => letter.toUpperCase());
 }
 
 export function renderStcV22Template(

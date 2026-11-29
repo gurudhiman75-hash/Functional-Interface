@@ -102,20 +102,23 @@ function contract(
 function durationDistractors(
   correct: ExactRational,
   reasonPrefix: string,
+  // Optional wording applied to every option (for example "loses 6 minutes") so the correct
+  // option does not stand out from its distractors.
+  decorate: (text: string) => string = (text) => text,
 ): SolvedClockPrototype["distractors"] {
   return [
     {
-      answer: rationalAnswer("DURATION", multiplyRationals(correct, 2), formatDurationSeconds(multiplyRationals(correct, 2))),
+      answer: rationalAnswer("DURATION", multiplyRationals(correct, 2), decorate(formatDurationSeconds(multiplyRationals(correct, 2)))),
       reasonCode: `${reasonPrefix}_DOUBLED`,
       reason: "This doubles the exact elapsed or error amount by applying the rate conversion twice.",
     },
     {
-      answer: rationalAnswer("DURATION", divideRationals(correct, 2), formatDurationSeconds(divideRationals(correct, 2))),
+      answer: rationalAnswer("DURATION", divideRationals(correct, 2), decorate(formatDurationSeconds(divideRationals(correct, 2)))),
       reasonCode: `${reasonPrefix}_HALVED`,
       reason: "This uses only half of the required elapsed or accumulated-error amount.",
     },
     {
-      answer: rationalAnswer("DURATION", addRationals(correct, 60), formatDurationSeconds(addRationals(correct, 60))),
+      answer: rationalAnswer("DURATION", addRationals(correct, 60), decorate(formatDurationSeconds(addRationals(correct, 60)))),
       reasonCode: `${reasonPrefix}_ONE_MINUTE_ADDED`,
       reason: "This introduces an extra minute that is not supported by the exact displayed:actual proportion.",
     },
@@ -282,7 +285,7 @@ function solveCp006(input: ClockFamilySolverInput): SolvedClockPrototype {
       scenario: { direction, errorMinutesPerDay: errorMinutes, actualHours },
       answer,
       verifierAnswer,
-      distractors: durationDistractors(magnitude, "ACCUMULATED_ERROR"),
+      distractors: durationDistractors(magnitude, "ACCUMULATED_ERROR", (text) => `${direction === "GAIN" ? "gains" : "loses"} ${text}`),
       explanation: {
         given: `${direction.toLowerCase()} ${errorMinutes} minutes in 24 hours; duration ${actualHours} hours.`,
         rule: "Clock error grows linearly: error = daily error × actual duration / 24 hours.",

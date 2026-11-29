@@ -18,10 +18,11 @@ import {
   renderStatisticsFoundationNative,
 } from "./foundation-native-v1";
 
+// Re-locked (owner-approved): interrogative stems corrected from "." to "?"; terminator-only change.
 const englishHashes = [
-  "1020d7aca15421899b223a37ff0832391ea248e785f0ae2f9a7653a3c8a5cdea",
-  "b626a92a1d00e5a3d83bda0cc4f1375a41f9b90601f18c54f184e1736be429d0",
-  "092fe74b8fd97619cd75d381aa533b4f4fa29a8d461e0d079c7b9a396d14641e",
+  "f9c68a324f4a6f65242a37d0fb686f5eab6c5e6db54b9d469f1afb928b2b4697",
+  "e761f230e1bbb0992c56d2a111a672957ee2a5d66b760b129498ea7fff7f20be",
+  "b14b921e3d2b8ee78dabcb25d88327e63bc686b7c27067cbcdf7047044c5b839",
 ];
 const locks = [
   "questionBankWritable",

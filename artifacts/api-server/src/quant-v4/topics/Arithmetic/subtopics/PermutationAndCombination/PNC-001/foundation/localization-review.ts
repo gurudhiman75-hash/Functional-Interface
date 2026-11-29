@@ -1,6 +1,7 @@
 import library from '../question-language.native-review.json';
 import {renderPnc001Template} from './library';
 import type {Pnc001QuestionPackage} from './types';
+import { wrapBareLatexOption } from '../../../../../../common/bare-latex';
 const principles:Record<string,[string,string]>={
  PRODUCT:['हर चरण का एक विकल्प चुनना है, इसलिए स्वतंत्र विकल्पों की संख्याएँ गुणा करें।','ਹਰ ਪੜਾਅ ਵਿੱਚੋਂ ਇੱਕ ਚੋਣ ਕਰਨੀ ਹੈ, ਇਸ ਲਈ ਸੁਤੰਤਰ ਚੋਣਾਂ ਦੀਆਂ ਗਿਣਤੀਆਂ ਦਾ ਗੁਣਾ ਕਰੋ।'],
  SUM:['अलग-अलग विकल्पों में से केवल एक चुना जाता है, इसलिए उनकी संख्याएँ जोड़ें।','ਵੱਖਰੀਆਂ ਚੋਣਾਂ ਵਿੱਚੋਂ ਸਿਰਫ਼ ਇੱਕ ਚੁਣੀ ਜਾਂਦੀ ਹੈ, ਇਸ ਲਈ ਉਨ੍ਹਾਂ ਦੀਆਂ ਗਿਣਤੀਆਂ ਜੋੜੋ।'],
@@ -34,6 +35,6 @@ export function buildPnc001NativeReview(q:Pnc001QuestionPackage,language:'hi'|'p
  const contributions=q.solver.evidence.dictionaryRankContributions;
  if(contributions)for(const c of contributions)lines.push(hi?`स्थान ${c.position}: ${c.currentLetter} से पहले ${c.smallerLetter} रखने पर ${c.remainingArrangementCount} क्रम।`:`ਸਥਾਨ ${c.position}: ${c.currentLetter} ਤੋਂ ਪਹਿਲਾਂ ${c.smallerLetter} ਰੱਖਣ ਉੱਤੇ ${c.remainingArrangementCount} ਕ੍ਰਮ।`);
  // Reuse evaluated mathematical authority; never translate or recompute the answer.
- lines.push(q.solver.mathJax,hi?`अतः उत्तर ${q.answer} है।`:`ਇਸ ਲਈ ਉੱਤਰ ${q.answer} ਹੈ।`);
+ lines.push(wrapBareLatexOption(q.solver.mathJax),hi?`अतः उत्तर ${q.answer} है।`:`ਇਸ ਲਈ ਉੱਤਰ ${q.answer} ਹੈ।`);
  return {stem:renderPnc001Template(template,q.parameters.renderVariables),displayOptions:[...q.options],correctIndex:q.correctIndex,explanation:lines.join('\n\n'),nativeApprovalRecorded:false,reviewStatus:'AUTHORED_REVIEW_CANDIDATE'};
 }

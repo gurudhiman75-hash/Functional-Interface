@@ -47,12 +47,12 @@ function expectedLabels(locale: BlrCp006TranslatedLocale) {
   return locale === "hi-IN"
     ? {
         parent: "माता या पिता",
-        grandparent: "दादा/दादी/नाना/नानी",
+        grandparent: "दादा, दादी, नाना या नानी",
         grandchild: "पोता/पोती/नाती/नातिन",
       }
     : {
         parent: "ਮਾਤਾ ਜਾਂ ਪਿਤਾ",
-        grandparent: "ਦਾਦਾ/ਦਾਦੀ/ਨਾਨਾ/ਨਾਨੀ",
+        grandparent: "ਦਾਦਾ, ਦਾਦੀ, ਨਾਨਾ ਜਾਂ ਨਾਨੀ",
         grandchild: "ਪੋਤਾ/ਪੋਤੀ/ਨਾਤੀ/ਨਾਤਿਨ",
       };
 }

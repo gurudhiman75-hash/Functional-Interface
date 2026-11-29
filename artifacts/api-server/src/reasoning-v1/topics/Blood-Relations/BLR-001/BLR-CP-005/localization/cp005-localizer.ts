@@ -207,15 +207,15 @@ function relationSentence(
   if (relationId === "GRANDPARENT") {
     return localeText(
       locale,
-      `${subject}, ${reference} के दादा-दादी/नाना-नानी में से एक है।`,
-      `${subject}, ${reference} ਦੇ ਦਾਦਾ-ਦਾਦੀ/ਨਾਨਾ-ਨਾਨੀ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।`,
+      `${subject}, ${reference} के दादा-दादी या नाना-नानी में से एक है।`,
+      `${subject}, ${reference} ਦੇ ਦਾਦਾ-ਦਾਦੀ ਜਾਂ ਨਾਨਾ-ਨਾਨੀ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।`,
     );
   }
   if (relationId === "GREAT_GRANDPARENT") {
     return localeText(
       locale,
-      `${subject}, ${reference} के परदादा-परदादी/परनाना-परनानी में से एक है।`,
-      `${subject}, ${reference} ਦੇ ਪਰਦਾਦਾ-ਪਰਦਾਦੀ/ਪਰਨਾਨਾ-ਪਰਨਾਨੀ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।`,
+      `${subject}, ${reference} के परदादा-परदादी या परनाना-परनानी में से एक है।`,
+      `${subject}, ${reference} ਦੇ ਪਰਦਾਦਾ-ਪਰਦਾਦੀ ਜਾਂ ਪਰਨਾਨਾ-ਪਰਨਾਨੀ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।`,
     );
   }
   if (relationId === "PARENT_IN_LAW") {

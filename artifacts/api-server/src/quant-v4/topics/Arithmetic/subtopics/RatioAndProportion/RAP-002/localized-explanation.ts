@@ -98,7 +98,11 @@ export function renderLocalizedRap002Explanation(
     .filter((line) => line.includes("$$"))
     .map(cleanMath)
     .filter((line) => line.length > 0);
-  const usefulMath = [...new Set(mathLines)].slice(0, 4);
+  // A math line that is only the final value repeats the conclusion sentence below.
+  const finalValue = cleanAnswer(solver.answer);
+  const usefulMath = [...new Set(mathLines)]
+    .filter((line) => line.replace(/\$/g, "").trim() !== finalValue)
+    .slice(0, 4);
   const lines = [narratives[0], ...usefulMath.slice(0, 2), narratives[1], ...usefulMath.slice(2), conclusion(parameters, solver, language)];
   return { ...explanation, lines };
 }

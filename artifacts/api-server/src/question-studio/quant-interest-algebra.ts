@@ -1,3 +1,4 @@
+import { wrapBareLatexInText } from "../quant-v4/common/bare-latex";
 import type { QuestionStudioGenerationRequest, QuestionStudioGenerationResult } from "./engine-types";
 import { resolveLegacyQuantExamProfile } from "./quant-exam-profile";
 import { INT_001_CHAPTER_ADMIN_QUESTION_STUDIO_PACKAGE as interest, generateInt001ChapterAdminQuestionStudioBatch } from "../quant-v4/topics/Arithmetic/subtopics/Interest/INT-001/int-001-chapter-question-studio-admin-adapter-v1";
@@ -54,7 +55,7 @@ export async function generateInterestAlgebraEngineBatch(request: QuestionStudio
         questionLanguageId: request.questionLanguageId ?? (/^INT-QL-/i.test(request.patternId ?? "") ? request.patternId : undefined), language, seed, count});
       return { questions: result.questions.map(question => ({ ...question, ...locks, text: question.stem,
         options: [...question.options], correct: question.correctIndex, canonicalAnswer: question.answer,
-        explanation: question.explanationLines.join("\n"), richExplanation: {steps: question.explanationLines, conclusion: question.answer},
+        explanation: question.explanationLines.map(wrapBareLatexInText).join("\n"), richExplanation: {steps: question.explanationLines.map(wrapBareLatexInText), conclusion: question.answer},
         difficulty: question.difficultyBand, difficultyLabel: question.difficultyBand, topic: "Arithmetic", subtopic: "Interest", subject: "Quantitative Aptitude"})),
         generationContext: {engineId: "quant-v4", packageId, language, seed, count, difficultyFilterApplied: false, ...locks} };
     }

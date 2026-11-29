@@ -104,9 +104,12 @@ function commonExplanation(answer: ClockSemanticAnswer, rule: string, working: r
 
 function exactDistractors(answer: ClockSemanticAnswer, base: ExactRational) {
   const values = [addRationals(base, 60), subtractRationals(base, 60), addRationals(base, 300)];
+  // Distractor times must be formatted like the correct answer ("12:40", not "12:41:00"),
+  // otherwise the odd-looking option gives the answer away.
+  const answerShowsSeconds = /\d:\d{2}:\d/.test(answer.display);
   return values.map((value, index) => ({
     answer: answer.kind === "TIME" || answer.kind === "ABSOLUTE_TIME"
-      ? timeAnswer(value, { absolute: answer.kind === "ABSOLUTE_TIME", includeDayOffset: answer.kind === "ABSOLUTE_TIME", includeSeconds: true })
+      ? timeAnswer(value, { absolute: answer.kind === "ABSOLUTE_TIME", includeDayOffset: answer.kind === "ABSOLUTE_TIME", includeSeconds: answerShowsSeconds })
       : answer.kind === "ANGLE"
         ? rationalAnswer("ANGLE", value, formatAngle(value))
         : answer.kind === "DURATION"

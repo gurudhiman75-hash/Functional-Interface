@@ -329,17 +329,29 @@ export function validateExplanationPipeline(
   return steps;
 }
 
+const MATH_SEGMENT = /(\$\$[\s\S]*?\$\$|\$[^$]*\$|\\\([\s\S]*?\\\)|\\\[[\s\S]*?\\\])/;
+
+// "\\%" is only meaningful inside math; in prose it would print the backslash.
+export function unescapePercentInProse(text: string): string {
+  return text
+    .split(MATH_SEGMENT)
+    .map((part, index) => (index % 2 === 1 ? part : part.replace(/\\%/g, "%")))
+    .join("");
+}
+
 export function formatExplanationSteps(steps: ExplanationStep[]): string[] {
   return steps.map((step) => {
     let narrative = step.narrative || "";
     let mathLatex = step.mathLatex || "";
     if (narrative) {
-      narrative = narrative.replace(/\b(\w+s)'s\b/gi, "$1'");
+      narrative = unescapePercentInProse(narrative.replace(/\b(\w+s)'s\b/gi, "$1'"));
     }
     if (mathLatex) {
       mathLatex = mathLatex.replace(/\b(\w+s)'s\b/gi, "$1'");
       mathLatex = mathLatex.replace(/^\$\$([\s\S]*)\$\$$/, "$1");
       mathLatex = mathLatex.replace(/^\\\(([\s\S]*)\\\)$/, "$1");
+      // Nested delimiters (e.g. "=$$6660$$") would close the outer $$ early.
+      mathLatex = mathLatex.replace(/\$\$/g, "").replace(/\\\(|\\\)/g, "");
       return narrative
         ? `${narrative}\n\n$$\\Rightarrow ${mathLatex}$$`
         : `$$\\Rightarrow ${mathLatex}$$`;

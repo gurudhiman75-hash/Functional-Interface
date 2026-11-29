@@ -320,17 +320,17 @@ function renderFloorClue(clue: FloorClue, language: FlrLanguage): string {
   const p = (id: string) => label(personById(id).label, language);
   switch (clue.kind) {
     case "FIXED":
-      return t(language, `${p(clue.person)} lives on floor ${clue.floor}.`, `${p(clue.person)} ${clue.floor}वीं मंजिल पर रहता/रहती है।`, `${p(clue.person)} ਮੰਜ਼ਿਲ ${clue.floor} 'ਤੇ ਰਹਿੰਦਾ/ਰਹਿੰਦੀ ਹੈ।`);
+      return t(language, `${p(clue.person)} lives on floor ${clue.floor}.`, `${p(clue.person)} ${clue.floor}वीं मंजिल पर है।`, `${p(clue.person)} ਮੰਜ਼ਿਲ ${clue.floor} 'ਤੇ ਹੈ।`);
     case "ABOVE":
-      return t(language, `${p(clue.upper)} lives above ${p(clue.lower)}.`, `${p(clue.upper)}, ${p(clue.lower)} से ऊपर रहता/रहती है।`, `${p(clue.upper)}, ${p(clue.lower)} ਤੋਂ ਉੱਪਰ ਰਹਿੰਦਾ/ਰਹਿੰਦੀ ਹੈ।`);
+      return t(language, `${p(clue.upper)} lives above ${p(clue.lower)}.`, `${p(clue.upper)}, ${p(clue.lower)} से ऊपर है।`, `${p(clue.upper)}, ${p(clue.lower)} ਤੋਂ ਉੱਪਰ ਹੈ।`);
     case "IMMEDIATE_ABOVE":
-      return t(language, `${p(clue.upper)} lives immediately above ${p(clue.lower)}.`, `${p(clue.upper)}, ${p(clue.lower)} से ठीक एक मंजिल ऊपर रहता/रहती है।`, `${p(clue.upper)}, ${p(clue.lower)} ਤੋਂ ਬਿਲਕੁਲ ਇੱਕ ਮੰਜ਼ਿਲ ਉੱਪਰ ਰਹਿੰਦਾ/ਰਹਿੰਦੀ ਹੈ।`);
+      return t(language, `${p(clue.upper)} lives immediately above ${p(clue.lower)}.`, `${p(clue.upper)}, ${p(clue.lower)} से ठीक एक मंजिल ऊपर है।`, `${p(clue.upper)}, ${p(clue.lower)} ਤੋਂ ਬਿਲਕੁਲ ਇੱਕ ਮੰਜ਼ਿਲ ਉੱਪਰ ਹੈ।`);
     case "GAP":
       return t(language, `Exactly ${clue.gap} ${clue.gap === 1 ? "person lives" : "persons live"} between ${p(clue.upper)} and ${p(clue.lower)}, with ${p(clue.upper)} above ${p(clue.lower)}.`, `${p(clue.upper)} और ${p(clue.lower)} के बीच ठीक ${clue.gap} व्यक्ति रहता/रहते हैं और ${p(clue.upper)} ऊपर है।`, `${p(clue.upper)} ਅਤੇ ${p(clue.lower)} ਵਿਚਕਾਰ ਠੀਕ ${clue.gap} ਵਿਅਕਤੀ ਰਹਿੰਦਾ/ਰਹਿੰਦੇ ਹਨ ਅਤੇ ${p(clue.upper)} ਉੱਪਰ ਹੈ।`);
     case "PARITY":
-      return t(language, `${p(clue.person)} lives on an ${clue.parity === "EVEN" ? "even" : "odd"}-numbered floor.`, `${p(clue.person)} ${clue.parity === "EVEN" ? "सम" : "विषम"} संख्या वाली मंजिल पर रहता/रहती है।`, `${p(clue.person)} ${clue.parity === "EVEN" ? "ਜੋੜੀ" : "ਟਾਂਕ"} ਨੰਬਰ ਵਾਲੀ ਮੰਜ਼ਿਲ 'ਤੇ ਰਹਿੰਦਾ/ਰਹਿੰਦੀ ਹੈ।`);
+      return t(language, `${p(clue.person)} lives on an ${clue.parity === "EVEN" ? "even" : "odd"}-numbered floor.`, `${p(clue.person)} ${clue.parity === "EVEN" ? "सम" : "विषम"} संख्या वाली मंजिल पर है।`, `${p(clue.person)} ${clue.parity === "EVEN" ? "ਜੋੜੀ" : "ਟਾਂਕ"} ਨੰਬਰ ਵਾਲੀ ਮੰਜ਼ਿਲ 'ਤੇ ਹੈ।`);
     case "NOT_FLOOR":
-      return t(language, `${p(clue.person)} does not live on floor ${clue.floor}.`, `${p(clue.person)} ${clue.floor}वीं मंजिल पर नहीं रहता/रहती।`, `${p(clue.person)} ਮੰਜ਼ਿਲ ${clue.floor} 'ਤੇ ਨਹੀਂ ਰਹਿੰਦਾ/ਰਹਿੰਦੀ।`);
+      return t(language, `${p(clue.person)} does not live on floor ${clue.floor}.`, `${p(clue.person)} ${clue.floor}वीं मंजिल पर नहीं है।`, `${p(clue.person)} ਮੰਜ਼ਿਲ ${clue.floor} 'ਤੇ ਨਹੀਂ ਹੈ।`);
   }
 }
 
@@ -406,8 +406,8 @@ function buildFloorQuestion(
     question = t(
       language,
       `On which floor does ${label(personById(queryPerson).label, language)} live?`,
-      `${label(personById(queryPerson).label, language)} किस मंजिल पर रहता/रहती है?`,
-      `${label(personById(queryPerson).label, language)} ਕਿਹੜੀ ਮੰਜ਼ਿਲ 'ਤੇ ਰਹਿੰਦਾ/ਰਹਿੰਦੀ ਹੈ?`,
+      `${label(personById(queryPerson).label, language)} किस मंजिल पर है?`,
+      `${label(personById(queryPerson).label, language)} ਕਿਹੜੀ ਮੰਜ਼ਿਲ 'ਤੇ ਹੈ?`,
     );
     optionPool = Array.from({ length: count }, (_, i) => String(i + 1));
   } else {
@@ -415,8 +415,8 @@ function buildFloorQuestion(
     question = t(
       language,
       `Who lives on floor ${queryFloor}?`,
-      `${queryFloor}वीं मंजिल पर कौन रहता/रहती है?`,
-      `ਮੰਜ਼ਿਲ ${queryFloor} 'ਤੇ ਕੌਣ ਰਹਿੰਦਾ/ਰਹਿੰਦੀ ਹੈ?`,
+      `${queryFloor}वीं मंजिल पर कौन है?`,
+      `ਮੰਜ਼ਿਲ ${queryFloor} 'ਤੇ ਕੌਣ ਹੈ?`,
     );
     optionPool = people.map((id) => label(personById(id).label, language));
   }
@@ -524,13 +524,13 @@ function renderAttributeClue(clue: AttributeClue, language: FlrLanguage): string
   const s = (id: string) => label(subjectById(id).label, language);
   switch (clue.kind) {
     case "PERSON_SUBJECT":
-      return t(language, `${p(clue.person)} studies ${s(clue.subject)}.`, `${p(clue.person)} ${s(clue.subject)} पढ़ता/पढ़ती है।`, `${p(clue.person)} ${s(clue.subject)} ਪੜ੍ਹਦਾ/ਪੜ੍ਹਦੀ ਹੈ।`);
+      return t(language, `${p(clue.person)} studies ${s(clue.subject)}.`, `${p(clue.person)} का विषय ${s(clue.subject)} है।`, `${p(clue.person)} ਦਾ ਵਿਸ਼ਾ ${s(clue.subject)} ਹੈ।`);
     case "FLOOR_SUBJECT":
       return t(language, `The person who studies ${s(clue.subject)} lives on floor ${clue.floor}.`, `${s(clue.subject)} पढ़ने वाला व्यक्ति ${clue.floor}वीं मंजिल पर रहता है।`, `${s(clue.subject)} ਪੜ੍ਹਨ ਵਾਲਾ ਵਿਅਕਤੀ ਮੰਜ਼ਿਲ ${clue.floor} 'ਤੇ ਰਹਿੰਦਾ ਹੈ।`);
     case "SUBJECT_ABOVE_PERSON":
       return t(language, `The person who studies ${s(clue.subject)} lives above ${p(clue.person)}.`, `${s(clue.subject)} पढ़ने वाला व्यक्ति ${p(clue.person)} से ऊपर रहता है।`, `${s(clue.subject)} ਪੜ੍ਹਨ ਵਾਲਾ ਵਿਅਕਤੀ ${p(clue.person)} ਤੋਂ ਉੱਪਰ ਰਹਿੰਦਾ ਹੈ।`);
     case "PERSON_ABOVE_SUBJECT":
-      return t(language, `${p(clue.person)} lives above the person who studies ${s(clue.subject)}.`, `${p(clue.person)}, ${s(clue.subject)} पढ़ने वाले व्यक्ति से ऊपर रहता/रहती है।`, `${p(clue.person)}, ${s(clue.subject)} ਪੜ੍ਹਨ ਵਾਲੇ ਵਿਅਕਤੀ ਤੋਂ ਉੱਪਰ ਰਹਿੰਦਾ/ਰਹਿੰਦੀ ਹੈ।`);
+      return t(language, `${p(clue.person)} lives above the person who studies ${s(clue.subject)}.`, `${p(clue.person)}, ${s(clue.subject)} पढ़ने वाले व्यक्ति से ऊपर है।`, `${p(clue.person)}, ${s(clue.subject)} ਪੜ੍ਹਨ ਵਾਲੇ ਵਿਅਕਤੀ ਤੋਂ ਉੱਪਰ ਹੈ।`);
   }
 }
 
@@ -581,21 +581,21 @@ function buildAttributeQuestion(
   const intro = t(
     language,
     `Five persons—${personList(people, language)}—live on five different floors numbered 1 to 5 from bottom to top. Each studies a different subject: ${subjects.map((id) => label(subjectById(id).label, language)).join(", ")}.`,
-    `पाँच व्यक्ति—${personList(people, language)}—नीचे से ऊपर 1 से 5 तक क्रमांकित अलग-अलग मंजिलों पर रहते हैं। प्रत्येक एक अलग विषय पढ़ता/पढ़ती है: ${subjects.map((id) => label(subjectById(id).label, language)).join(", ")}।`,
-    `ਪੰਜ ਵਿਅਕਤੀ—${personList(people, language)}—ਹੇਠਾਂ ਤੋਂ ਉੱਪਰ 1 ਤੋਂ 5 ਤੱਕ ਨੰਬਰਬੱਧ ਵੱਖ-ਵੱਖ ਮੰਜ਼ਿਲਾਂ 'ਤੇ ਰਹਿੰਦੇ ਹਨ। ਹਰ ਇੱਕ ਵੱਖਰਾ ਵਿਸ਼ਾ ਪੜ੍ਹਦਾ/ਪੜ੍ਹਦੀ ਹੈ: ${subjects.map((id) => label(subjectById(id).label, language)).join(", ")}।`,
+    `पाँच व्यक्ति—${personList(people, language)}—नीचे से ऊपर 1 से 5 तक क्रमांकित अलग-अलग मंजिलों पर रहते हैं। प्रत्येक व्यक्ति का विषय अलग है: ${subjects.map((id) => label(subjectById(id).label, language)).join(", ")}।`,
+    `ਪੰਜ ਵਿਅਕਤੀ—${personList(people, language)}—ਹੇਠਾਂ ਤੋਂ ਉੱਪਰ 1 ਤੋਂ 5 ਤੱਕ ਨੰਬਰਬੱਧ ਵੱਖ-ਵੱਖ ਮੰਜ਼ਿਲਾਂ 'ਤੇ ਰਹਿੰਦੇ ਹਨ। ਹਰ ਵਿਅਕਤੀ ਦਾ ਵਿਸ਼ਾ ਵੱਖਰਾ ਹੈ: ${subjects.map((id) => label(subjectById(id).label, language)).join(", ")}।`,
   );
   const clueText = clues.map((clue) => renderAttributeClue(clue, language)).join(" ");
   const question = t(
     language,
     `Which subject does ${label(personById(queryPerson).label, language)} study?`,
-    `${label(personById(queryPerson).label, language)} कौन-सा विषय पढ़ता/पढ़ती है?`,
-    `${label(personById(queryPerson).label, language)} ਕਿਹੜਾ ਵਿਸ਼ਾ ਪੜ੍ਹਦਾ/ਪੜ੍ਹਦੀ ਹੈ?`,
+    `${label(personById(queryPerson).label, language)} का विषय कौन-सा है?`,
+    `${label(personById(queryPerson).label, language)} ਦਾ ਵਿਸ਼ਾ ਕਿਹੜਾ ਹੈ?`,
   );
   const stem = `${intro}\n\n${clueText}\n\n${question}`;
   const explanation = [
     t(language, "Place the floor relations first, then attach each study area using the cross-links.", "पहले मंजिल संबंध तय करें, फिर दिए गए संबंधों से प्रत्येक विषय को सही व्यक्ति से जोड़ें।", "ਪਹਿਲਾਂ ਮੰਜ਼ਿਲਾਂ ਦੇ ਸਬੰਧ ਤੈਅ ਕਰੋ, ਫਿਰ ਦਿੱਤੇ ਸਬੰਧਾਂ ਨਾਲ ਹਰ ਵਿਸ਼ੇ ਨੂੰ ਸਹੀ ਵਿਅਕਤੀ ਨਾਲ ਜੋੜੋ।"),
     attributeTable(target, language),
-    t(language, `Only this combined arrangement satisfies every clue. Therefore, ${label(personById(queryPerson).label, language)} studies ${correct}.`, `सभी शर्तों को केवल यही संयुक्त व्यवस्था पूरा करती है। इसलिए ${label(personById(queryPerson).label, language)} ${correct} पढ़ता/पढ़ती है।`, `ਸਾਰੀਆਂ ਸ਼ਰਤਾਂ ਨੂੰ ਕੇਵਲ ਇਹੀ ਜੋੜੀ ਹੋਈ ਵਿਵਸਥਾ ਪੂਰਾ ਕਰਦੀ ਹੈ। ਇਸ ਲਈ ${label(personById(queryPerson).label, language)} ${correct} ਪੜ੍ਹਦਾ/ਪੜ੍ਹਦੀ ਹੈ।`),
+    t(language, `Only this combined arrangement satisfies every clue. Therefore, ${label(personById(queryPerson).label, language)} studies ${correct}.`, `सभी शर्तों को केवल यही संयुक्त व्यवस्था पूरा करती है। इसलिए ${label(personById(queryPerson).label, language)} का विषय ${correct} है।`, `ਸਾਰੀਆਂ ਸ਼ਰਤਾਂ ਨੂੰ ਕੇਵਲ ਇਹੀ ਜੋੜੀ ਹੋਈ ਵਿਵਸਥਾ ਪੂਰਾ ਕਰਦੀ ਹੈ। ਇਸ ਲਈ ${label(personById(queryPerson).label, language)} ਦਾ ਵਿਸ਼ਾ ${correct} ਹੈ।`),
   ].join("\n\n");
 
   return Object.freeze({
@@ -693,21 +693,21 @@ function renderGridClue(clue: GridClue, language: FlrLanguage): string {
   const p = (id: string) => label(personById(id).label, language);
   switch (clue.kind) {
     case "EXACT_SLOT":
-      return t(language, `${p(clue.person)} lives on floor ${clue.floor} in Flat ${clue.flat}.`, `${p(clue.person)} ${clue.floor}वीं मंजिल के फ्लैट ${clue.flat} में रहता/रहती है।`, `${p(clue.person)} ਮੰਜ਼ਿਲ ${clue.floor} ਦੇ ਫਲੈਟ ${clue.flat} ਵਿੱਚ ਰਹਿੰਦਾ/ਰਹਿੰਦੀ ਹੈ।`);
+      return t(language, `${p(clue.person)} lives on floor ${clue.floor} in Flat ${clue.flat}.`, `${p(clue.person)} ${clue.floor}वीं मंजिल के फ्लैट ${clue.flat} में है।`, `${p(clue.person)} ਮੰਜ਼ਿਲ ${clue.floor} ਦੇ ਫਲੈਟ ${clue.flat} ਵਿੱਚ ਹੈ।`);
     case "SAME_FLOOR":
       return t(language, `${p(clue.left)} and ${p(clue.right)} live on the same floor.`, `${p(clue.left)} और ${p(clue.right)} एक ही मंजिल पर रहते हैं।`, `${p(clue.left)} ਅਤੇ ${p(clue.right)} ਇੱਕੋ ਮੰਜ਼ਿਲ 'ਤੇ ਰਹਿੰਦੇ ਹਨ।`);
     case "WEST_OF":
-      return t(language, `${p(clue.west)} lives immediately west of ${p(clue.east)} on the same floor.`, `${p(clue.west)} उसी मंजिल पर ${p(clue.east)} के ठीक पश्चिम में रहता/रहती है।`, `${p(clue.west)} ਉਸੇ ਮੰਜ਼ਿਲ 'ਤੇ ${p(clue.east)} ਦੇ ਬਿਲਕੁਲ ਪੱਛਮ ਵੱਲ ਰਹਿੰਦਾ/ਰਹਿੰਦੀ ਹੈ।`);
+      return t(language, `${p(clue.west)} lives immediately west of ${p(clue.east)} on the same floor.`, `${p(clue.west)} उसी मंजिल पर ${p(clue.east)} के ठीक पश्चिम में है।`, `${p(clue.west)} ਉਸੇ ਮੰਜ਼ਿਲ 'ਤੇ ${p(clue.east)} ਦੇ ਬਿਲਕੁਲ ਪੱਛਮ ਵੱਲ ਹੈ।`);
     case "SAME_FLAT_ABOVE":
-      return t(language, `${p(clue.upper)} lives above ${p(clue.lower)} in the same numbered flat.`, `${p(clue.upper)}, ${p(clue.lower)} से ऊपर उसी नंबर वाले फ्लैट में रहता/रहती है।`, `${p(clue.upper)}, ${p(clue.lower)} ਤੋਂ ਉੱਪਰ ਉਸੇ ਨੰਬਰ ਵਾਲੇ ਫਲੈਟ ਵਿੱਚ ਰਹਿੰਦਾ/ਰਹਿੰਦੀ ਹੈ।`);
+      return t(language, `${p(clue.upper)} lives above ${p(clue.lower)} in the same numbered flat.`, `${p(clue.upper)}, ${p(clue.lower)} से ऊपर उसी नंबर वाले फ्लैट में है।`, `${p(clue.upper)}, ${p(clue.lower)} ਤੋਂ ਉੱਪਰ ਉਸੇ ਨੰਬਰ ਵਾਲੇ ਫਲੈਟ ਵਿੱਚ ਹੈ।`);
     case "IMMEDIATE_ABOVE_SAME_FLAT":
-      return t(language, `${p(clue.upper)} lives immediately above ${p(clue.lower)} in the same numbered flat.`, `${p(clue.upper)}, ${p(clue.lower)} से ठीक एक मंजिल ऊपर उसी नंबर वाले फ्लैट में रहता/रहती है।`, `${p(clue.upper)}, ${p(clue.lower)} ਤੋਂ ਬਿਲਕੁਲ ਇੱਕ ਮੰਜ਼ਿਲ ਉੱਪਰ ਉਸੇ ਨੰਬਰ ਵਾਲੇ ਫਲੈਟ ਵਿੱਚ ਰਹਿੰਦਾ/ਰਹਿੰਦੀ ਹੈ।`);
+      return t(language, `${p(clue.upper)} lives immediately above ${p(clue.lower)} in the same numbered flat.`, `${p(clue.upper)}, ${p(clue.lower)} से ठीक एक मंजिल ऊपर उसी नंबर वाले फ्लैट में है।`, `${p(clue.upper)}, ${p(clue.lower)} ਤੋਂ ਬਿਲਕੁਲ ਇੱਕ ਮੰਜ਼ਿਲ ਉੱਪਰ ਉਸੇ ਨੰਬਰ ਵਾਲੇ ਫਲੈਟ ਵਿੱਚ ਹੈ।`);
     case "FLOOR_GAP":
-      return t(language, `Exactly ${clue.gap} floor lies between ${p(clue.upper)} and ${p(clue.lower)}, with ${p(clue.upper)} above.`, `${p(clue.upper)} और ${p(clue.lower)} की मंजिलों के बीच ठीक ${clue.gap} मंजिल है और ${p(clue.upper)} ऊपर रहता/रहती है।`, `${p(clue.upper)} ਅਤੇ ${p(clue.lower)} ਦੀਆਂ ਮੰਜ਼ਿਲਾਂ ਵਿਚਕਾਰ ਠੀਕ ${clue.gap} ਮੰਜ਼ਿਲ ਹੈ ਅਤੇ ${p(clue.upper)} ਉੱਪਰ ਰਹਿੰਦਾ/ਰਹਿੰਦੀ ਹੈ।`);
+      return t(language, `Exactly ${clue.gap} floor lies between ${p(clue.upper)} and ${p(clue.lower)}, with ${p(clue.upper)} above.`, `${p(clue.upper)} और ${p(clue.lower)} की मंजिलों के बीच ठीक ${clue.gap} मंजिल है और ${p(clue.upper)} ऊपर है।`, `${p(clue.upper)} ਅਤੇ ${p(clue.lower)} ਦੀਆਂ ਮੰਜ਼ਿਲਾਂ ਵਿਚਕਾਰ ਠੀਕ ${clue.gap} ਮੰਜ਼ਿਲ ਹੈ ਅਤੇ ${p(clue.upper)} ਉੱਪਰ ਹੈ।`);
     case "FLOOR_PARITY":
-      return t(language, `${p(clue.person)} lives on an ${clue.parity === "EVEN" ? "even" : "odd"}-numbered floor.`, `${p(clue.person)} ${clue.parity === "EVEN" ? "सम" : "विषम"} संख्या वाली मंजिल पर रहता/रहती है।`, `${p(clue.person)} ${clue.parity === "EVEN" ? "ਜੋੜੀ" : "ਟਾਂਕ"} ਨੰਬਰ ਵਾਲੀ ਮੰਜ਼ਿਲ 'ਤੇ ਰਹਿੰਦਾ/ਰਹਿੰਦੀ ਹੈ।`);
+      return t(language, `${p(clue.person)} lives on an ${clue.parity === "EVEN" ? "even" : "odd"}-numbered floor.`, `${p(clue.person)} ${clue.parity === "EVEN" ? "सम" : "विषम"} संख्या वाली मंजिल पर है।`, `${p(clue.person)} ${clue.parity === "EVEN" ? "ਜੋੜੀ" : "ਟਾਂਕ"} ਨੰਬਰ ਵਾਲੀ ਮੰਜ਼ਿਲ 'ਤੇ ਹੈ।`);
     case "NOT_FLOOR":
-      return t(language, `${p(clue.person)} does not live on floor ${clue.floor}.`, `${p(clue.person)} ${clue.floor}वीं मंजिल पर नहीं रहता/रहती।`, `${p(clue.person)} ਮੰਜ਼ਿਲ ${clue.floor} 'ਤੇ ਨਹੀਂ ਰਹਿੰਦਾ/ਰਹਿੰਦੀ।`);
+      return t(language, `${p(clue.person)} does not live on floor ${clue.floor}.`, `${p(clue.person)} ${clue.floor}वीं मंजिल पर नहीं है।`, `${p(clue.person)} ਮੰਜ਼ਿਲ ${clue.floor} 'ਤੇ ਨਹੀਂ ਹੈ।`);
     case "DIFFERENT_FLAT":
       return t(language, `${p(clue.left)} and ${p(clue.right)} live in different numbered flats.`, `${p(clue.left)} और ${p(clue.right)} अलग-अलग नंबर वाले फ्लैट में रहते हैं।`, `${p(clue.left)} ਅਤੇ ${p(clue.right)} ਵੱਖਰੇ ਨੰਬਰ ਵਾਲੇ ਫਲੈਟਾਂ ਵਿੱਚ ਰਹਿੰਦੇ ਹਨ।`);
   }
@@ -766,11 +766,11 @@ function buildGridQuestion(
   const distractors = shuffle(allSlots.filter((x) => x !== correct), seed + ":opts").slice(0, 3);
   const options = shuffle([correct, ...distractors], seed + ":option-order");
   const correctIndex = options.indexOf(correct);
-  const stem = `${gridIntro(people, floors, language, false)}\n\n${clues.map((clue) => renderGridClue(clue, language)).join(" ")}\n\n${t(language, `Where does ${label(personById(queryPerson).label, language)} live?`, `${label(personById(queryPerson).label, language)} कहाँ रहता/रहती है?`, `${label(personById(queryPerson).label, language)} ਕਿੱਥੇ ਰਹਿੰਦਾ/ਰਹਿੰਦੀ ਹੈ?`)}`;
+  const stem = `${gridIntro(people, floors, language, false)}\n\n${clues.map((clue) => renderGridClue(clue, language)).join(" ")}\n\n${t(language, `Where does ${label(personById(queryPerson).label, language)} live?`, `${label(personById(queryPerson).label, language)} कहाँ है?`, `${label(personById(queryPerson).label, language)} ਕਿੱਥੇ ਹੈ?`)}`;
   const explanation = [
     t(language, "Draw the building as a floor-by-flat grid. Keep west/east clues horizontal and same-flat clues vertical.", "इमारत को मंजिल-और-फ्लैट ग्रिड के रूप में बनाएँ। पश्चिम/पूर्व की शर्तें क्षैतिज और समान-फ्लैट की शर्तें ऊर्ध्वाधर रखें।", "ਇਮਾਰਤ ਨੂੰ ਮੰਜ਼ਿਲ-ਅਤੇ-ਫਲੈਟ ਗ੍ਰਿਡ ਵਜੋਂ ਬਣਾਓ। ਪੱਛਮ/ਪੂਰਬ ਵਾਲੀਆਂ ਸ਼ਰਤਾਂ ਨੂੰ ਲੰਬਕਾਰੀ ਦੀ ਬਜਾਏ ਆੜੀ ਅਤੇ ਇੱਕੋ-ਫਲੈਟ ਵਾਲੀਆਂ ਸ਼ਰਤਾਂ ਨੂੰ ਖੜ੍ਹੀ ਦਿਸ਼ਾ ਵਿੱਚ ਰੱਖੋ।"),
     gridTable(target, floors, language),
-    t(language, `The unique grid places ${label(personById(queryPerson).label, language)} at ${correct}.`, `एकमात्र सही ग्रिड में ${label(personById(queryPerson).label, language)} ${correct} पर रहता/रहती है।`, `ਇਕੋ ਸਹੀ ਗ੍ਰਿਡ ਵਿੱਚ ${label(personById(queryPerson).label, language)} ${correct} 'ਤੇ ਰਹਿੰਦਾ/ਰਹਿੰਦੀ ਹੈ।`),
+    t(language, `The unique grid places ${label(personById(queryPerson).label, language)} at ${correct}.`, `एकमात्र सही ग्रिड में ${label(personById(queryPerson).label, language)} ${correct} पर है।`, `ਇਕੋ ਸਹੀ ਗ੍ਰਿਡ ਵਿੱਚ ${label(personById(queryPerson).label, language)} ${correct} 'ਤੇ ਹੈ।`),
   ].join("\n\n");
 
   return Object.freeze({
