@@ -121,3 +121,75 @@
 | Golden fibre | सुनहरा रेशा | ਸੁਨਹਿਰੀ ਰੇਸ਼ਾ |
 | Rice–wheat rotation | धान–गेहूँ चक्र | ਝੋਨਾ–ਕਣਕ ਚੱਕਰ |
 | Perennial crop | बहुवर्षीय फ़सल | ਬਹੁ-ਸਾਲਾ ਫ਼ਸਲ |
+
+## GEO-CLI-001
+
+| English | Hindi | Punjabi |
+| --- | --- | --- |
+| Climate | जलवायु | ਜਲਵਾਯੂ |
+| Monsoon climate | मानसूनी जलवायु | ਮਾਨਸੂਨੀ ਜਲਵਾਯੂ |
+| Monsoon | मानसून | ਮਾਨਸੂਨ |
+| Latitude | अक्षांश | ਅਕਸ਼ਾਂਸ਼ |
+| Tropic of Cancer | कर्क रेखा | ਕਰਕ ਰੇਖਾ |
+| Equator | भूमध्य रेखा | ਭੂ-ਮੱਧ ਰੇਖਾ |
+| Tropical | उष्णकटिबंधीय | ਗਰਮ-ਖੰਡੀ |
+| Subtropical | उपोष्णकटिबंधीय | ਉਪ-ਉਸ਼ਣ |
+| Temperate | समशीतोष्ण | ਸਮਸ਼ੀਤੋਸ਼ਣ |
+| Altitude | ऊँचाई | ਉਚਾਈ |
+| Annual temperature range | वार्षिक तापांतर | ਸਾਲਾਨਾ ਤਾਪਮਾਨ ਦਾ ਫ਼ਰਕ |
+| Coastal | तटीय | ਤੱਟੀ |
+| Inland | आंतरिक | ਅੰਦਰੂਨੀ |
+| Continental effect | महाद्वीपीय प्रभाव | ਮਹਾਂਦੀਪੀ ਅਸਰ |
+| Himalayas | हिमालय | ਹਿਮਾਲਿਆ |
+| Relief (landform) | भू-आकृति | ਭੂ-ਆਕ੍ਰਿਤੀ |
+| Ocean current | महासागरीय धारा | ਸਮੁੰਦਰੀ ਧਾਰਾ |
+| Pressure | वायुदाब | ਹਵਾਈ ਦਬਾਅ |
+| Windward slope | पवनाभिमुख ढाल | ਹਵਾ ਵੱਲ ਮੂੰਹ ਕਰਦੀ ਢਲਾਣ |
+| Leeward side | पवनविमुख ओर | ਹਵਾ ਤੋਂ ਓਹਲਾ ਪਾਸਾ |
+| Orographic rainfall | पर्वतीय वर्षा | ਪਹਾੜੀ ਵਰਖਾ |
+| Rain-shadow area | वर्षाछाया क्षेत्र | ਮੀਂਹ-ਛਾਂ ਖੇਤਰ |
+| Hot weather season | ग्रीष्म ऋतु | ਗਰਮੀਆਂ ਦਾ ਮੌਸਮ |
+| Loo | लू | ਲੂ |
+| Nor'wester | नॉर्वेस्टर | ਨੌਰ-ਵੈਸਟਰ |
+| Kal Baisakhi | कालबैसाखी | ਕਾਲ ਬੈਸਾਖੀ |
+| Bardoisila | बारदोइसिला | ਬਰਦੋਇਸਿਲਾ |
+| Mango showers | आम्र वर्षा | ਅੰਬ ਦੀਆਂ ਬੁਛਾਰਾਂ |
+| Blossom showers | पुष्प-बौछारें | ਫੁੱਲਾਂ ਦੀਆਂ ਬੁਛਾਰਾਂ |
+| Thermal low | तापीय निम्न दाब | ਤਾਪੀ ਘੱਟ ਦਬਾਅ |
+| Southwest monsoon | दक्षिण-पश्चिम मानसून | ਦੱਖਣ-ਪੱਛਮੀ ਮਾਨਸੂਨ |
+| Monsoon onset | मानसून का आगमन | ਮਾਨਸੂਨ ਦਾ ਆਗਮਨ |
+| Burst of the monsoon | मानसून का प्रस्फोट | ਮਾਨਸੂਨ ਦਾ ਫੁੱਟ ਪੈਣਾ |
+| Break in the monsoon | मानसून में विराम | ਮਾਨਸੂਨ ਵਿੱਚ ਵਿਰਾਮ |
+| Arabian Sea branch | अरब सागर शाखा | ਅਰਬ ਸਾਗਰ ਸ਼ਾਖਾ |
+| Bay of Bengal branch | बंगाल की खाड़ी शाखा | ਬੰਗਾਲ ਦੀ ਖਾੜੀ ਸ਼ਾਖਾ |
+| Monsoon trough | मानसून द्रोणी | ਮਾਨਸੂਨੀ ਘਾਟੀ |
+| Retreating monsoon | लौटता मानसून | ਮੁੜਦਾ ਮਾਨਸੂਨ |
+| Northeast monsoon | उत्तर-पूर्वी मानसून | ਉੱਤਰ-ਪੂਰਬੀ ਮਾਨਸੂਨ |
+| October heat | अक्टूबर की उमस भरी गर्मी | ਅਕਤੂਬਰ ਦੀ ਤਪਸ਼ |
+| Coromandel Coast | कोरोमंडल तट | ਕੋਰੋਮੰਡਲ ਤੱਟ |
+| Cyclonic depression | चक्रवाती अवदाब | ਚੱਕਰਵਾਤੀ ਘੱਟ ਦਬਾਅ |
+| Cyclone | चक्रवात | ਚੱਕਰਵਾਤ |
+| Average annual rainfall | औसत वार्षिक वर्षा | ਔਸਤ ਸਾਲਾਨਾ ਵਰਖਾ |
+| Rainfall distribution | वर्षा का वितरण | ਵਰਖਾ ਦੀ ਵੰਡ |
+| Rainfall variability | वर्षा परिवर्तनशीलता | ਵਰਖਾ ਦੀ ਬਦਲਣਸ਼ੀਲਤਾ |
+| Coefficient of variation | परिवर्तन गुणांक | ਪਰਿਵਰਤਨ ਗੁਣਾਂਕ |
+| Standard deviation | मानक विचलन | ਮਿਆਰੀ ਵਿਚਲਨ |
+| Western disturbance | पश्चिमी विक्षोभ | ਪੱਛਮੀ ਵਿਘਨ |
+| Westerly jet stream | पश्चिमी जेट धारा | ਪੱਛਮੀ ਜੈੱਟ ਧਾਰਾ |
+| Tropical easterly jet | उष्णकटिबंधीय पूर्वी जेट धारा | ਗਰਮ-ਖੰਡੀ ਪੂਰਬੀ ਜੈੱਟ ਧਾਰਾ |
+| Southern Oscillation | दक्षिणी दोलन | ਦੱਖਣੀ ਦੋਲਨ |
+| Tahiti-Darwin pressure difference | ताहिती-डार्विन वायुदाब अंतर | ਤਾਹੀਤੀ-ਡਾਰਵਿਨ ਹਵਾਈ ਦਬਾਅ ਦਾ ਫ਼ਰਕ |
+| El Niño | एल नीनो | ਐਲ ਨੀਨੋ |
+| El Niño-Southern Oscillation (ENSO) | एल नीनो-दक्षिणी दोलन (ENSO) | ਐਲ ਨੀਨੋ-ਦੱਖਣੀ ਦੋਲਨ (ENSO) |
+| Arid belt | शुष्क क्षेत्र | ਸੁੱਕਾ ਖੇਤਰ |
+| Inadequate rainfall | अपर्याप्त वर्षा | ਨਾਕਾਫ਼ੀ ਮੀਂਹ |
+| Rain-shadow conditions | वर्षाछाया की दशाएँ | ਮੀਂਹ-ਛਾਂ ਵਾਲੀਆਂ ਹਾਲਤਾਂ |
+| Meghalaya | मेघालय | ਮੇਘਾਲਿਆ |
+| Mawsynram | मॉसिनराम | ਮਾਵਸਿਨਰਾਮ |
+| Aravalli range | अरावली पर्वतमाला | ਅਰਾਵਲੀ ਪਰਬਤ-ਲੜੀ |
+| Tamil Nadu coast | तमिलनाडु तट | ਤਮਿਲਨਾਡੂ ਦਾ ਤੱਟ |
+| Rabi season | रबी ऋतु | ਰਬੀ ਰੁੱਤ |
+| Intertropical Convergence Zone (ITCZ) | अंतर-उष्णकटिबंधीय अभिसरण क्षेत्र (ITCZ) | ਅੰਤਰ-ਗਰਮ-ਖੰਡੀ ਅਭਿਸਰਣ ਖੇਤਰ (ITCZ) |
+| Cross-equatorial flow | भूमध्य रेखा पार प्रवाह | ਭੂ-ਮੱਧ ਰੇਖਾ ਪਾਰ ਵਹਾਅ |
+| Coriolis deflection | कोरिऑलिस विक्षेपण | ਕੋਰੀਓਲਿਸ ਵਿਕਸ਼ੇਪਣ |
+| Land–sea pressure gradient | स्थल-समुद्र वायुदाब-ढाल | ਧਰਤੀ-ਸਮੁੰਦਰ ਦਬਾਅ-ਢਲਾਣ |
