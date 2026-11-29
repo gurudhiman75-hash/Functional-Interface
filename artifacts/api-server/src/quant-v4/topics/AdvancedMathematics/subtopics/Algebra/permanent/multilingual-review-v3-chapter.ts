@@ -5,6 +5,7 @@ import {
 } from "./multilingual-freeze-v2";
 import type { AlgReviewLocale } from "./multilingual-review-v1";
 import { localizeAlgLearnerTextV2Draft } from "./multilingual-review-v2";
+import { localizeAlgExplanationLineV5 } from "./multilingual-explanation-rules-v5";
 import {
   generateAlgPermanentEnglishV4ChapterReview,
   isAlgEnglishV4TargetPrototype,
@@ -26,10 +27,10 @@ function localizeV4Question(text: string, locale: AlgReviewLocale): string {
   if ((m = text.match(/^Given that (.+), find (.+)\.$/))) return pick(locale, `यदि ${m[1]}, तो ${m[2]} ज्ञात कीजिए।`, `ਜੇ ${m[1]}, ਤਾਂ ${m[2]} ਪਤਾ ਕਰੋ।`);
   if ((m = text.match(/^If (.+) while (.+), what is the value of (.+)\?$/))) return pick(locale, `यदि ${m[1]} तथा ${m[2]}, तो ${m[3]} का मान ज्ञात कीजिए।`, `ਜੇ ${m[1]} ਅਤੇ ${m[2]}, ਤਾਂ ${m[3]} ਦਾ ਮਾਨ ਪਤਾ ਕਰੋ।`);
   if ((m = text.match(/^For (.+), determine (.+)\.$/))) return pick(locale, `${m[1]} के लिए ${m[2]} ज्ञात कीजिए।`, `${m[1]} ਲਈ ${m[2]} ਪਤਾ ਕਰੋ।`);
+  if ((m = text.match(/^Factorise the algebraic expression (.+) completely\.$/))) return pick(locale, `बीजीय व्यंजक ${m[1]} का पूर्ण गुणनखंड कीजिए।`, `ਬੀਜਗਣਿਤੀ ਵਿਆੰਜਕ ${m[1]} ਦੇ ਪੂਰੇ ਗੁਣਨਖੰਡ ਕਰੋ।`);
   if ((m = text.match(/^Factorise (.+)\.$/))) return pick(locale, `${m[1]} का गुणनखंड कीजिए।`, `${m[1]} ਦੇ ਗੁਣਨਖੰਡ ਕਰੋ।`);
   if ((m = text.match(/^Which factorisation is correct for (.+)\?$/))) return pick(locale, `${m[1]} का सही गुणनखंड रूप कौन-सा है?`, `${m[1]} ਦਾ ਸਹੀ ਗੁਣਨਖੰਡ ਰੂਪ ਕਿਹੜਾ ਹੈ?`);
   if ((m = text.match(/^Write (.+) in factorised form\.$/))) return pick(locale, `${m[1]} को गुणनखंड रूप में लिखिए।`, `${m[1]} ਨੂੰ ਗੁਣਨਖੰਡ ਰੂਪ ਵਿੱਚ ਲਿਖੋ।`);
-  if ((m = text.match(/^Factorise the algebraic expression (.+) completely\.$/))) return pick(locale, `बीजीय व्यंजक ${m[1]} का पूर्ण गुणनखंड कीजिए।`, `ਬੀਜਗਣਿਤੀ ਵਿਆੰਜਕ ${m[1]} ਦੇ ਪੂਰੇ ਗੁਣਨਖੰਡ ਕਰੋ।`);
   if ((m = text.match(/^For what value of k does (.+) have equal roots\?$/))) return pick(locale, `k के किस मान पर ${m[1]} के समान मूल होंगे?`, `k ਦੇ ਕਿਹੜੇ ਮਾਨ ਲਈ ${m[1]} ਦੇ ਬਰਾਬਰ ਮੂਲ ਹੋਣਗੇ?`);
   if ((m = text.match(/^Find k if the quadratic (.+) has a repeated root\.$/))) return pick(locale, `यदि द्विघात ${m[1]} के समान मूल हैं, तो k ज्ञात कीजिए।`, `ਜੇ ਦੋ-ਘਾਤੀ ${m[1]} ਦੇ ਬਰਾਬਰ ਮੂਲ ਹਨ, ਤਾਂ k ਪਤਾ ਕਰੋ।`);
   if ((m = text.match(/^Determine k so that (.+) has two equal real roots\.$/))) return pick(locale, `${m[1]} के दो समान वास्तविक मूल होने के लिए k ज्ञात कीजिए।`, `${m[1]} ਦੇ ਦੋ ਬਰਾਬਰ ਵਾਸਤਵਿਕ ਮੂਲ ਹੋਣ ਲਈ k ਪਤਾ ਕਰੋ।`);
@@ -46,11 +47,30 @@ function localizeV4Question(text: string, locale: AlgReviewLocale): string {
   if (/^Can the value of x be determined uniquely using the statements below\?/.test(text)) return text.replace(/^Can the value of x be determined uniquely using the statements below\?/, pick(locale, "क्या नीचे दिए कथनों से x का एकमात्र मान ज्ञात किया जा सकता है?", "ਕੀ ਹੇਠਾਂ ਦਿੱਤੇ ਕਥਨਾਂ ਤੋਂ x ਦਾ ਇਕੋ ਮਾਨ ਪਤਾ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ?"));
   if (/^Which of the following statements is sufficient to determine x uniquely\?/.test(text)) return text.replace(/^Which of the following statements is sufficient to determine x uniquely\?/, pick(locale, "x का एकमात्र मान निर्धारित करने के लिए निम्न में से कौन-सा कथन पर्याप्त है?", "x ਦਾ ਇਕੋ ਮਾਨ ਨਿਰਧਾਰਤ ਕਰਨ ਲਈ ਹੇਠਾਂ ਦਿੱਤਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਕਥਨ ਕਾਫ਼ੀ ਹੈ?"));
   if (/^Determine whether the given statements are sufficient to find a unique value of x\./.test(text)) return text.replace(/^Determine whether the given statements are sufficient to find a unique value of x\./, pick(locale, "निर्धारित कीजिए कि दिए गए कथन x का एकमात्र मान ज्ञात करने के लिए पर्याप्त हैं या नहीं।", "ਨਿਰਧਾਰਤ ਕਰੋ ਕਿ ਦਿੱਤੇ ਕਥਨ x ਦਾ ਇਕੋ ਮਾਨ ਪਤਾ ਕਰਨ ਲਈ ਕਾਫ਼ੀ ਹਨ ਜਾਂ ਨਹੀਂ।"));
+  if ((m = text.match(/^In the algebraic fraction (.+), which value of x is not allowed\?$/))) return pick(locale, `बीजीय भिन्न ${m[1]} में x का कौन-सा मान अनुमत नहीं है?`, `ਬੀਜਗਣਿਤਕ ਭਿੰਨ ${m[1]} ਵਿੱਚ x ਦਾ ਕਿਹੜਾ ਮਾਨ ਮਨਜ਼ੂਰ ਨਹੀਂ ਹੈ?`);
+  if ((m = text.match(/^Solve the rational equation (.+), keeping the original domain restriction in mind\.$/))) return pick(locale, `परिमेय समीकरण ${m[1]} को हल कीजिए, मूल प्रांत-प्रतिबंध का ध्यान रखते हुए।`, `ਪਰਿਮੇਯ ਸਮੀਕਰਨ ${m[1]} ਨੂੰ ਹੱਲ ਕਰੋ, ਮੂਲ ਪ੍ਰਾਂਤ-ਪਾਬੰਦੀ ਦਾ ਧਿਆਨ ਰੱਖਦਿਆਂ।`);
+  if ((m = text.match(/^Determine all values of x satisfying (.+)\.$/))) return pick(locale, `x के वे सभी मान ज्ञात कीजिए जो ${m[1]} को संतुष्ट करते हैं।`, `x ਦੇ ਉਹ ਸਾਰੇ ਮਾਨ ਪਤਾ ਕਰੋ ਜੋ ${m[1]} ਨੂੰ ਸੰਤੁਸ਼ਟ ਕਰਦੇ ਹਨ।`);
+  if ((m = text.match(/^Find the solution set of (.+)\.$/))) return pick(locale, `${m[1]} का हल-समुच्चय ज्ञात कीजिए।`, `${m[1]} ਦਾ ਹੱਲ-ਸਮੂਹ ਪਤਾ ਕਰੋ।`);
+  if ((m = text.match(/^For which real values of x does (.+) hold\?$/))) return pick(locale, `x के किन वास्तविक मानों के लिए ${m[1]} सत्य है?`, `x ਦੇ ਕਿਹੜੇ ਵਾਸਤਵਿਕ ਮਾਨਾਂ ਲਈ ${m[1]} ਸਹੀ ਹੈ?`);
+  if ((m = text.match(/^State all real x satisfying (.+), taking the original domain restriction into account\.$/))) return pick(locale, `मूल प्रांत-प्रतिबंध को ध्यान में रखते हुए वे सभी वास्तविक x बताइए जो ${m[1]} को संतुष्ट करते हैं।`, `ਮੂਲ ਪ੍ਰਾਂਤ-ਪਾਬੰਦੀ ਨੂੰ ਧਿਆਨ ਵਿੱਚ ਰੱਖਦਿਆਂ ਉਹ ਸਾਰੇ ਵਾਸਤਵਿਕ x ਦੱਸੋ ਜੋ ${m[1]} ਨੂੰ ਸੰਤੁਸ਼ਟ ਕਰਦੇ ਹਨ।`);
+  if ((m = text.match(/^Describe the solution set of (.+)\.$/))) return pick(locale, `${m[1]} के हल-समुच्चय का वर्णन कीजिए।`, `${m[1]} ਦੇ ਹੱਲ-ਸਮੂਹ ਦਾ ਵਰਣਨ ਕਰੋ।`);
+  if ((m = text.match(/^Determine the complete real solution set of (.+)\.$/))) return pick(locale, `${m[1]} का पूर्ण वास्तविक हल-समुच्चय ज्ञात कीजिए।`, `${m[1]} ਦਾ ਪੂਰਾ ਵਾਸਤਵਿਕ ਹੱਲ-ਸਮੂਹ ਪਤਾ ਕਰੋ।`);
+  if ((m = text.match(/^Check whether (.+) has a defined value when (x = .+)\.$/))) return pick(locale, `जाँचिए कि ${m[2]} होने पर ${m[1]} का मान परिभाषित है या नहीं।`, `ਜਾਂਚ ਕਰੋ ਕਿ ${m[2]} ਹੋਣ ਉੱਤੇ ${m[1]} ਦਾ ਮਾਨ ਪਰਿਭਾਸ਼ਿਤ ਹੈ ਜਾਂ ਨਹੀਂ।`);
+  if ((m = text.match(/^For (x = .+), is (.+) defined\?$/))) return pick(locale, `${m[1]} के लिए क्या ${m[2]} परिभाषित है?`, `${m[1]} ਲਈ ਕੀ ${m[2]} ਪਰਿਭਾਸ਼ਿਤ ਹੈ?`);
+  if ((m = text.match(/^Does (x = .+) belong to the domain of (.+)\?$/))) return pick(locale, `क्या ${m[1]}, ${m[2]} के प्रांत में है?`, `ਕੀ ${m[1]}, ${m[2]} ਦੇ ਪ੍ਰਾਂਤ ਵਿੱਚ ਹੈ?`);
+  if ((m = text.match(/^Is the expression (.+) defined at (x = .+)\?$/))) return pick(locale, `क्या व्यंजक ${m[1]}, ${m[2]} पर परिभाषित है?`, `ਕੀ ਵਿਅੰਜਕ ${m[1]}, ${m[2]} ਉੱਤੇ ਪਰਿਭਾਸ਼ਿਤ ਹੈ?`);
+  if ((m = text.match(/^How many integer values of x satisfy (.+)\?$/))) return pick(locale, `x के कितने पूर्णांक मान ${m[1]} को संतुष्ट करते हैं?`, `x ਦੇ ਕਿੰਨੇ ਪੂਰਨ-ਅੰਕ ਮਾਨ ${m[1]} ਨੂੰ ਸੰਤੁਸ਼ਟ ਕਰਦੇ ਹਨ?`);
+  if ((m = text.match(/^(x = .+)\. Compare the two quantities\. Quantity I: (.+)\. Quantity II: (.+)\.$/))) return pick(locale, `${m[1]}। दोनों राशियों की तुलना कीजिए। राशि I: ${m[2]}। राशि II: ${m[3]}।`, `${m[1]}। ਦੋਵੇਂ ਰਾਸ਼ੀਆਂ ਦੀ ਤੁਲਨਾ ਕਰੋ। ਰਾਸ਼ੀ I: ${m[2]}। ਰਾਸ਼ੀ II: ${m[3]}।`);
+  if ((m = text.match(/^The possible values of Quantity I are (\S+) or (\S+)\. The possible values of Quantity II are (\S+) or (\S+)\. Which relation must hold for all cases\?$/))) return pick(locale, `राशि I के संभावित मान ${m[1]} या ${m[2]} हैं। राशि II के संभावित मान ${m[3]} या ${m[4]} हैं। सभी स्थितियों में कौन-सा संबंध अवश्य सत्य है?`, `ਰਾਸ਼ੀ I ਦੇ ਸੰਭਾਵਿਤ ਮਾਨ ${m[1]} ਜਾਂ ${m[2]} ਹਨ। ਰਾਸ਼ੀ II ਦੇ ਸੰਭਾਵਿਤ ਮਾਨ ${m[3]} ਜਾਂ ${m[4]} ਹਨ। ਸਾਰੀਆਂ ਸਥਿਤੀਆਂ ਵਿੱਚ ਕਿਹੜਾ ਸੰਬੰਧ ਜ਼ਰੂਰ ਸਹੀ ਹੈ?`);
+  if ((m = text.match(/^Considering every admissible value, determine the relation between Quantity I: (\S+) or (\S+) and Quantity II: (\S+) or (\S+)\.$/))) return pick(locale, `प्रत्येक स्वीकार्य मान पर विचार करते हुए राशि I: ${m[1]} या ${m[2]} और राशि II: ${m[3]} या ${m[4]} के बीच संबंध ज्ञात कीजिए।`, `ਹਰ ਸਵੀਕਾਰਯੋਗ ਮਾਨ ਨੂੰ ਧਿਆਨ ਵਿੱਚ ਰੱਖਦਿਆਂ ਰਾਸ਼ੀ I: ${m[1]} ਜਾਂ ${m[2]} ਅਤੇ ਰਾਸ਼ੀ II: ${m[3]} ਜਾਂ ${m[4]} ਵਿਚਕਾਰ ਸੰਬੰਧ ਪਤਾ ਕਰੋ।`);
+  if ((m = text.match(/^Quantity I may be (\S+) or (\S+), while Quantity II may be (\S+) or (\S+)\. Compare the quantities using every allowed case\.$/))) return pick(locale, `राशि I, ${m[1]} या ${m[2]} हो सकती है, जबकि राशि II, ${m[3]} या ${m[4]} हो सकती है। सभी अनुमत स्थितियों के आधार पर राशियों की तुलना कीजिए।`, `ਰਾਸ਼ੀ I, ${m[1]} ਜਾਂ ${m[2]} ਹੋ ਸਕਦੀ ਹੈ, ਜਦਕਿ ਰਾਸ਼ੀ II, ${m[3]} ਜਾਂ ${m[4]} ਹੋ ਸਕਦੀ ਹੈ। ਸਾਰੀਆਂ ਮਨਜ਼ੂਰ ਸਥਿਤੀਆਂ ਦੇ ਆਧਾਰ ਉੱਤੇ ਰਾਸ਼ੀਆਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।`);
+  if ((m = text.match(/^Compare Quantity I \((\S+) or (\S+)\) with Quantity II \((\S+) or (\S+)\) after considering all possible values\.$/))) return pick(locale, `सभी संभावित मानों पर विचार करने के बाद राशि I (${m[1]} या ${m[2]}) की तुलना राशि II (${m[3]} या ${m[4]}) से कीजिए।`, `ਸਾਰੇ ਸੰਭਾਵਿਤ ਮਾਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰਨ ਤੋਂ ਬਾਅਦ ਰਾਸ਼ੀ I (${m[1]} ਜਾਂ ${m[2]}) ਦੀ ਤੁਲਨਾ ਰਾਸ਼ੀ II (${m[3]} ਜਾਂ ${m[4]}) ਨਾਲ ਕਰੋ।`);
+  if ((m = text.match(/^Solve (.+)\.$/))) return pick(locale, `${m[1]} को हल कीजिए।`, `${m[1]} ਨੂੰ ਹੱਲ ਕਰੋ।`);
   return localizeAlgLearnerTextV2Draft(text, locale);
 }
 
 function polishV4Explanation(text: string, locale: AlgReviewLocale): string {
-  let value = text;
+  let value = localizeAlgExplanationLineV5(text, locale);
   const pairs: readonly [RegExp, string, string][] = [
     [/Square both sides:/g, "दोनों पक्षों का वर्ग करें:", "ਦੋਵੇਂ ਪਾਸਿਆਂ ਦਾ ਵਰਗ ਕਰੋ:"],
     [/Cube the relation using/g, "संबंध का घन करने के लिए प्रयोग करें", "ਸੰਬੰਧ ਦਾ ਘਣ ਕਰਨ ਲਈ ਵਰਤੋ"],
@@ -89,7 +109,12 @@ function localizeCp003Target(english: any, locale: AlgReviewLocale) {
           `a + b + c = 0 ਅਤੇ a² + b² + c² = ${s} ਲਈ ab + bc + ca ਪਤਾ ਕਰੋ।`,
           `ਚਰ a, b ਅਤੇ c ਲਈ a + b + c = 0 ਅਤੇ a² + b² + c² = ${s} ਹੈ। ab + bc + ca ਦਾ ਮਾਨ ਪਤਾ ਕਰੋ।`,
         ];
-    const answer = String(english.answerText ?? english.canonicalAnswer ?? "");
+    const rawAnswer: unknown = english.answerText ?? english.canonicalAnswer ?? "";
+    const answer = typeof rawAnswer === "object" && rawAnswer !== null && "numerator" in rawAnswer
+      ? (String((rawAnswer as { denominator?: unknown }).denominator ?? "1") === "1"
+          ? String((rawAnswer as { numerator: unknown }).numerator)
+          : `${String((rawAnswer as { numerator: unknown }).numerator)}/${String((rawAnswer as { denominator?: unknown }).denominator)}`)
+      : String(rawAnswer);
     const explanation = locale === "hi-IN"
       ? [
           "सर्वसमिका (a + b + c)² = a² + b² + c² + 2(ab + bc + ca) का उपयोग करें।",
