@@ -52,4 +52,7 @@ assert.equal(wrapBareLatexOption("3^8"), "\\(3^{8}\\)");
 assert.equal(wrapBareLatexInText("Already \\(a^{2}\\) and the value is 12."), "Already \\(a^{2}\\) and the value is 12.");
 assert.equal(wrapBareLatexInText(wrapBareLatexInText("2^3")), "\\(2^{3}\\)");
 
+// Thousands separators stay inside the math run.
+assert.equal(wrapBareLatexInText("₹9,344 × (5/4)^3 = ₹18,250"), "₹\\(9,344 \\times (5/4)^{3}\\) = ₹18,250");
+
 console.log("bare-latex and explanation delimiter tests passed");

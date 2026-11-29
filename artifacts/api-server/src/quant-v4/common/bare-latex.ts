@@ -85,7 +85,7 @@ function wrapSegment(segment: string): string {
 }
 
 // Plain-text exponents such as "(3^5 × 3^4)/3^1" or "8^(2/3)" (no LaTeX at all).
-const EXP_ATOM = String.raw`(?:\d+(?:\.\d+)?|(?<![A-Za-z])[A-Za-z](?![A-Za-z]))`;
+const EXP_ATOM = String.raw`(?:(?<![\d,.])\d{1,3}(?:,\d{2,3})+(?:\.\d+)?|(?<![\d,.])\d+(?:\.\d+)?|(?<![A-Za-z])[A-Za-z](?![A-Za-z]))`;
 const EXP_GROUP = String.raw`\([0-9A-Za-z.+\-−×÷/^ ]*\)`;
 const EXP_POWER = String.raw`\^(?:\([^()]*\)|-?${EXP_ATOM})`;
 const EXP_UNIT = String.raw`(?:${EXP_GROUP}(?:${EXP_POWER})?|\(*${EXP_ATOM}(?:${EXP_POWER})?\)*)`;
