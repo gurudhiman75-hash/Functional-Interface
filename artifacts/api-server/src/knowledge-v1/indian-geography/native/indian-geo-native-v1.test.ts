@@ -19,7 +19,7 @@ const NATIVE_SCRIPT = { hi: /[ऀ-ॿ]/u, pa: /[਀-੿]/u } as const;
 assert.equal(indianGeoNativeResidueCountV1("SAIL (RINL) I II III A B"), 0);
 assert.equal(indianGeoNativeResidueCountV1("UPi सिंधुtry ਉਦਯੋਗA"), 3);
 
-const COMPLETE_PACKAGES = ["GEO-IND-001", "GEO-AGR-001", "GEO-CLI-001"] as const;
+const COMPLETE_PACKAGES = ["GEO-IND-001", "GEO-AGR-001", "GEO-CLI-001", "GEO-RIV-001"] as const;
 let covered = 0;
 for (const [packageId, corpus] of Object.entries(CORPORA)) {
   const nativeQuestions = corpus.filter((question) => hasIndianGeoNativeRecordV1(question.questionId));
@@ -45,11 +45,11 @@ for (const [packageId, corpus] of Object.entries(CORPORA)) {
   assert.equal(audit.mixedScriptCount, 0);
 }
 
-assert.ok(covered >= 2478, `expected at least 2478 native GEO questions, found ${covered}`);
+assert.ok(covered >= 2748, `expected at least 2748 native GEO questions, found ${covered}`);
 
 for (const packageId of COMPLETE_PACKAGES) {
   const first = CORPORA[packageId][0]!;
-  const missing = { ...first, questionId: first.questionId.replace(/-Q\d+$/, "-Q999") };
+  const missing = { ...first, questionId: `${packageId}-CP001-Q999` };
   for (const language of ["hi", "pa"] as const) {
     const error = { message: `${packageId} ${missing.questionId}: no native ${language} translation` };
     assert.throws(() => localizeIndianGeoQuestionV1(missing, language, packageId), error);
