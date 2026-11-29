@@ -38,6 +38,7 @@ import {
   protectMensurationFormulaIdentifiers,
   repairMensurationLearnerMathSurface,
 } from "./mensuration-localization-editorial-v1";
+import { localizeMensurationExplanationLineV1 } from "./mensuration-explanation-rules-v1";
 import { buildMensurationSimpleExplanationV1, splitMensurationPromptV1 } from "./mensuration-localization-simple-solution-v1";
 import { renderMensurationNativeStemV1 } from "./native/mensuration-native-stem-v1";
 
@@ -147,10 +148,10 @@ function localizedExplanationSteps(
     }
     if (step.startsWith("Method:")) {
       const body = step.slice("Method:".length).trim();
-      return `${labels.method}: ${translate(body, language)}`;
+      return `${labels.method}: ${localizeMensurationExplanationLineV1(body, language, (sentence) => translate(sentence, language))}`;
     }
     if (step.startsWith("Answer:")) return `${labels.answer}: ${localizedAnswer}`;
-    return translate(step, language);
+    return localizeMensurationExplanationLineV1(step, language, (sentence) => translate(sentence, language));
   });
 }
 
