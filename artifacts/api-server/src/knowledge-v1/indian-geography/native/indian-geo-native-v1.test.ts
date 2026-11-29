@@ -15,9 +15,13 @@ const NATIVE_SCRIPT = { hi: /[ऀ-ॿ]/u, pa: /[਀-੿]/u } as const;
 assert.equal(indianGeoNativeResidueCountV1("SAIL (RINL) I II III A B"), 0);
 assert.equal(indianGeoNativeResidueCountV1("UPi सिंधुtry ਉਦਯੋਗA"), 3);
 
+const COMPLETE_PACKAGES = ["GEO-IND-001", "GEO-AGR-001"] as const;
 let covered = 0;
 for (const [packageId, corpus] of Object.entries(CORPORA)) {
   const nativeQuestions = corpus.filter((question) => hasIndianGeoNativeRecordV1(question.questionId));
+  if (COMPLETE_PACKAGES.some((completePackageId) => completePackageId === packageId)) {
+    assert.equal(nativeQuestions.length, corpus.length, `${packageId}: complete native coverage required`);
+  }
   covered += nativeQuestions.length;
   for (const question of nativeQuestions) {
     for (const language of ["hi", "pa"] as const) {
@@ -39,14 +43,14 @@ for (const [packageId, corpus] of Object.entries(CORPORA)) {
 
 assert.ok(covered >= 1338, `expected at least 1338 native GEO questions, found ${covered}`);
 
-const missing = {
-  ...GEO_IND_001_QUESTION_STUDIO_CORPUS_V1[0]!,
-  questionId: "GEO-IND-001-CP013-Q999",
-};
-for (const language of ["hi", "pa"] as const) {
-  const error = { message: `GEO-IND-001 ${missing.questionId}: no native ${language} translation` };
-  assert.throws(() => localizeIndianGeoQuestionV1(missing, language, "GEO-IND-001"), error);
-  assert.throws(() => localizeIndianGeoQuestionV1(missing, language), error);
+for (const packageId of COMPLETE_PACKAGES) {
+  const first = CORPORA[packageId][0]!;
+  const missing = { ...first, questionId: first.questionId.replace(/-Q\d+$/, "-Q999") };
+  for (const language of ["hi", "pa"] as const) {
+    const error = { message: `${packageId} ${missing.questionId}: no native ${language} translation` };
+    assert.throws(() => localizeIndianGeoQuestionV1(missing, language, packageId), error);
+    assert.throws(() => localizeIndianGeoQuestionV1(missing, language), error);
+  }
+  assert.equal(localizeIndianGeoQuestionV1(missing, "en", packageId).stem, missing.stem);
 }
-assert.equal(localizeIndianGeoQuestionV1(missing, "en", "GEO-IND-001").stem, missing.stem);
 console.log(`indian geography native HI/PA: ${covered} questions verified`);
