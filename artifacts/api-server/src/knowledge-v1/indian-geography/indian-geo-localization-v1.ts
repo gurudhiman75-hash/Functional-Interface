@@ -1,3 +1,4 @@
+import { GEO_PHY_NATIVE_STEMS_V1 } from "./geo-phy-001-native-stems-v1";
 import { indianGeoNativeResidueCountV1 } from "./native/native-record-v1";
 import { hasIndianGeoNativeRecordV1, localizeIndianGeoNativeV1 } from "./native/indian-geo-native-v1";
 import { localizeGeoSoi001ExactCp001PartA } from "./soils/geo-soi-001-localization-cp001-part-a-v1";
@@ -1283,7 +1284,7 @@ function localizeGeoPhyBulkV1(question:CanonicalQuestion, language:"hi"|"pa") {
   if(!/^GEO-PHY-001-CP(?:00[1-9]|01[0-2])-/.test(question.questionId)) return null;
   const local=(source:string)=>polishGeoPhyBulkTextV1(localizeText(source,language),language);
   const stemBase=localizeNaturalStem(question.stem,language,"GEO-PHY-001") ?? localizeText(question.stem,language);
-  const stem=polishGeoPhyBulkTextV1(stemBase,language);
+  const stem = GEO_PHY_NATIVE_STEMS_V1[question.stem]?.[language === "hi" ? 0 : 1] ?? polishGeoPhyBulkTextV1(stemBase, language);
   const options=Object.freeze(question.options.map(local));
   const canonicalAnswer=options[question.correctIndex]!;
   const explanation=local(question.explanation);
