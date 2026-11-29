@@ -110,3 +110,11 @@
 | Latex | दूधिया रस | ਦੁੱਧੀਆ ਰਸ |
 | Black pepper | काली मिर्च | ਕਾਲੀ ਮਿਰਚ |
 | Cardamom | इलायची | ਇਲਾਇਚੀ |
+| Irrigation | सिंचाई | ਸਿੰਜਾਈ |
+| Groundwater | भूजल | ਧਰਤੀ ਹੇਠਲਾ ਪਾਣੀ |
+| Aquifer | जलभृत | ਜਲਧਾਰੀ ਪਰਤ |
+| Tube-well | नलकूप | ਨਲਕੂਪ |
+| Cropping intensity | फ़सल सघनता | ਫ਼ਸਲੀ ਤੀਬਰਤਾ |
+| Multiple cropping | बहुफ़सली खेती | ਬਹੁ-ਫ਼ਸਲੀ ਖੇਤੀ |
+| High-yielding variety (HYV) | अधिक उपज देने वाली किस्म | ਵੱਧ ਝਾੜ ਦੇਣ ਵਾਲੀ ਕਿਸਮ |
+| Green Revolution | हरित क्रांति | ਹਰੀ ਕ੍ਰਾਂਤੀ |

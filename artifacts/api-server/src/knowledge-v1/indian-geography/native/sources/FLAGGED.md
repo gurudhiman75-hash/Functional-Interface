@@ -27,3 +27,5 @@
 | GEO-AGR-001-CP002-Q161 | Ginning seed cotton and removing cottonseed from lint substantially overlap as distractors. The translations keep both options in their original positions. |
 | GEO-AGR-001-CP003-Q059 | The stem asks which crop needs more continuously tropical conditions than wheat, but lists wheat itself as one option. |
 | GEO-AGR-001-CP003-Q096 | The first two options say “Black pepper”, but the last says only “Pepper”. The translation preserves the distinction. |
+| GEO-AGR-001-CP004-Q086 | “Canal command area” and “area with reliable tube-wells” can overlap geographically. Both are retained as separate distractors. |
+| GEO-AGR-001-CP004-Q102 | The stem calls the rice–wheat system a monoculture, although the item describes repeated rotation of two crops. The translations convey the exclusive use of those two crops. |
