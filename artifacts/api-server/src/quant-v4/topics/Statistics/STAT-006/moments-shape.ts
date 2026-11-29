@@ -59,7 +59,7 @@ function build(contractId: Stat006ContractId, seed: string): Draft {
   }
   if (contractId==="SKEWNESS_BOWLEY") {
     const q1=20+Math.floor(r()*8)*2; const median=q1+10+Math.floor(r()*5)*2; const q3=median+12+Math.floor(r()*5)*2; const answer=(q3+q1-2*median)/(q3-q1); const state:Stat006State={kind:"BOWLEY_SKEWNESS",q1,median,q3};
-    return {state,answer,stem:`A distribution has Q1 = ${q1}, median = ${median}, and Q3 = ${q3}. What is Bowley's coefficient of skewness.`,explanation:`Bowley's coefficient = (Q3 + Q1 − 2Median)/(Q3 − Q1). Substituting the values gives (${q3} + ${q1} − 2 × ${median})/(${q3} − ${q1}) = ${fmt(answer)}.`};
+    return {state,answer,stem:`A distribution has Q1 = ${q1}, median = ${median}, and Q3 = ${q3}. What is Bowley's coefficient of skewness?`,explanation:`Bowley's coefficient = (Q3 + Q1 − 2Median)/(Q3 − Q1). Substituting the values gives (${q3} + ${q1} − 2 × ${median})/(${q3} − ${q1}) = ${fmt(answer)}.`};
   }
   if (contractId==="SKEWNESS_PEARSON_FIRST" || contractId==="SKEWNESS_PEARSON_SECOND") {
     const meanValue=40+Math.floor(r()*8)*5; const reference=contractId==="SKEWNESS_PEARSON_FIRST"?meanValue-6-2*Math.floor(r()*4):meanValue-4-2*Math.floor(r()*4); const sd=4+2*Math.floor(r()*4); const version=contractId==="SKEWNESS_PEARSON_FIRST"?1:2; const answer=(version===1?meanValue-reference:3*(meanValue-reference))/sd; const state:Stat006State={kind:"PEARSON_SKEWNESS",mean:meanValue,reference,standardDeviation:sd,version};
@@ -72,10 +72,10 @@ function build(contractId: Stat006ContractId, seed: string): Draft {
   }
   if (contractId==="KURTOSIS_BETA_TWO") {
     const mu2=pick([2,2.5,4] as const,`${seed}:mu2`); const beta=pick([2.4,3.2,4.5] as const,`${seed}:beta`); const mu4=beta*mu2**2; const answer=mu4/mu2**2; const state:Stat006State={kind:"KURTOSIS",mu2,mu4,output:"beta2"};
-    return {state,answer,stem:`A distribution has μ2 = ${fmt(mu2)} and μ4 = ${fmt(mu4)}. What is its moment coefficient of kurtosis β2.`,explanation:`β2 = μ4 / μ2^2. Substituting the values gives ${fmt(mu4)} / ${fmt(mu2)}^2 = ${fmt(answer)}.`};
+    return {state,answer,stem:`A distribution has μ2 = ${fmt(mu2)} and μ4 = ${fmt(mu4)}. What is its moment coefficient of kurtosis β2?`,explanation:`β2 = μ4 / μ2^2. Substituting the values gives ${fmt(mu4)} / ${fmt(mu2)}^2 = ${fmt(answer)}.`};
   }
   const beta2=pick([2.4,3,4.2] as const,`${seed}:beta2`);
-  if(hash(`${seed}:excess-mode`)%2===0){const state:Stat006State={kind:"KURTOSIS",mu2:1,mu4:beta2,output:"excess"};const answer=beta2-3;return{state,answer,stem:`A distribution has moment coefficient of kurtosis β2 = ${fmt(beta2)}. What is its excess kurtosis.`,explanation:`Excess kurtosis γ2 = β2 − 3 = ${fmt(beta2)} − 3 = ${fmt(answer)}.`};}
+  if(hash(`${seed}:excess-mode`)%2===0){const state:Stat006State={kind:"KURTOSIS",mu2:1,mu4:beta2,output:"excess"};const answer=beta2-3;return{state,answer,stem:`A distribution has moment coefficient of kurtosis β2 = ${fmt(beta2)}. What is its excess kurtosis?`,explanation:`Excess kurtosis γ2 = β2 − 3 = ${fmt(beta2)} − 3 = ${fmt(answer)}.`};}
   const state:Stat006State={kind:"KURTOSIS",mu2:1,mu4:beta2,output:"shape"}; const answer=beta2<3?"Platykurtic":beta2>3?"Leptokurtic":"Mesokurtic";
   return {state,answer,stem:`A distribution has moment coefficient of kurtosis β2 = ${fmt(beta2)}. Classify its kurtosis relative to a normal distribution, for which β2 = 3.`,explanation:`Compare β2 = ${fmt(beta2)} with 3. Since it is ${beta2<3?"less than":beta2>3?"greater than":"equal to"} 3, the distribution is ${answer.toLowerCase()}.`,choices:["Platykurtic","Mesokurtic","Leptokurtic","Cannot be determined"]};
 }
