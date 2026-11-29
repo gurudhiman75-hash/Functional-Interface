@@ -121,3 +121,30 @@
 | Golden fibre | सुनहरा रेशा | ਸੁਨਹਿਰੀ ਰੇਸ਼ਾ |
 | Rice–wheat rotation | धान–गेहूँ चक्र | ਝੋਨਾ–ਕਣਕ ਚੱਕਰ |
 | Perennial crop | बहुवर्षीय फ़सल | ਬਹੁ-ਸਾਲਾ ਫ਼ਸਲ |
+
+## GEO-CLI-001
+
+| English | Hindi | Punjabi |
+| --- | --- | --- |
+| Climate | जलवायु | ਜਲਵਾਯੂ |
+| Monsoon climate | मानसूनी जलवायु | ਮਾਨਸੂਨੀ ਜਲਵਾਯੂ |
+| Monsoon | मानसून | ਮਾਨਸੂਨ |
+| Latitude | अक्षांश | ਅਕਸ਼ਾਂਸ਼ |
+| Tropic of Cancer | कर्क रेखा | ਕਰਕ ਰੇਖਾ |
+| Equator | भूमध्य रेखा | ਭੂ-ਮੱਧ ਰੇਖਾ |
+| Tropical | उष्णकटिबंधीय | ਗਰਮ-ਖੰਡੀ |
+| Subtropical | उपोष्णकटिबंधीय | ਉਪ-ਉਸ਼ਣ |
+| Temperate | समशीतोष्ण | ਸਮਸ਼ੀਤੋਸ਼ਣ |
+| Altitude | ऊँचाई | ਉਚਾਈ |
+| Annual temperature range | वार्षिक तापांतर | ਸਾਲਾਨਾ ਤਾਪਮਾਨ ਦਾ ਫ਼ਰਕ |
+| Coastal | तटीय | ਤੱਟੀ |
+| Inland | आंतरिक | ਅੰਦਰੂਨੀ |
+| Continental effect | महाद्वीपीय प्रभाव | ਮਹਾਂਦੀਪੀ ਅਸਰ |
+| Himalayas | हिमालय | ਹਿਮਾਲਿਆ |
+| Relief (landform) | भू-आकृति | ਭੂ-ਆਕ੍ਰਿਤੀ |
+| Ocean current | महासागरीय धारा | ਸਮੁੰਦਰੀ ਧਾਰਾ |
+| Pressure | वायुदाब | ਹਵਾਈ ਦਬਾਅ |
+| Windward slope | पवनाभिमुख ढाल | ਹਵਾ ਵੱਲ ਮੂੰਹ ਕਰਦੀ ਢਲਾਣ |
+| Leeward side | पवनविमुख ओर | ਹਵਾ ਤੋਂ ਓਹਲਾ ਪਾਸਾ |
+| Orographic rainfall | पर्वतीय वर्षा | ਪਹਾੜੀ ਵਰਖਾ |
+| Rain-shadow area | वर्षाछाया क्षेत्र | ਮੀਂਹ-ਛਾਂ ਖੇਤਰ |
