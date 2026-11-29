@@ -100,10 +100,12 @@ function contract(
 }
 
 function timeDistractors(correct: ExactRational): SolvedClockPrototype["distractors"] {
+  // Format distractors like the correct answer so a stray ":00" seconds suffix never singles one option out.
+  const includeSeconds = /\d:\d{2}:\d/.test(timeAnswer(correct).display);
   return [
-    { answer: timeAnswer(addRationals(correct, 60), { includeSeconds: true }), reasonCode: "ONE_MINUTE_LATE", reason: "This shifts the exact clock time one minute later." },
-    { answer: timeAnswer(subtractRationals(correct, 60), { includeSeconds: true }), reasonCode: "ONE_MINUTE_EARLY", reason: "This shifts the exact clock time one minute earlier." },
-    { answer: timeAnswer(addRationals(correct, 3_600), { includeSeconds: true }), reasonCode: "ONE_HOUR_SHIFT", reason: "This changes the hour while retaining neither the required hand geometry nor the stated transformation." },
+    { answer: timeAnswer(addRationals(correct, 60), { includeSeconds }), reasonCode: "ONE_MINUTE_LATE", reason: "This shifts the exact clock time one minute later." },
+    { answer: timeAnswer(subtractRationals(correct, 60), { includeSeconds }), reasonCode: "ONE_MINUTE_EARLY", reason: "This shifts the exact clock time one minute earlier." },
+    { answer: timeAnswer(addRationals(correct, 3_600), { includeSeconds }), reasonCode: "ONE_HOUR_SHIFT", reason: "This changes the hour while retaining neither the required hand geometry nor the stated transformation." },
   ];
 }
 
@@ -412,9 +414,9 @@ function solveCp012(input: ClockFamilySolverInput): SolvedClockPrototype {
     };
     const renderedCandidates = candidateTimes.map(renderCandidate);
     const correctRendered = renderedCandidates[0]!;
-    const answer: ClockSemanticAnswer = { kind: "DIAGRAM", semanticKey: correctRendered.semanticKey, display: "Diagram option matching the target time", metadata: { fingerprint: correctRendered.fingerprint } };
+    const answer: ClockSemanticAnswer = { kind: "DIAGRAM", semanticKey: correctRendered.semanticKey, display: "Diagram option 1", metadata: { fingerprint: correctRendered.fingerprint } };
     const verifierKey = clockDiagramSemanticKey({ hour, minute });
-    const verifierAnswer: ClockSemanticAnswer = { kind: "DIAGRAM", semanticKey: verifierKey, display: "Diagram option matching the target time", metadata: { fingerprint: correctRendered.fingerprint } };
+    const verifierAnswer: ClockSemanticAnswer = { kind: "DIAGRAM", semanticKey: verifierKey, display: "Diagram option 1", metadata: { fingerprint: correctRendered.fingerprint } };
     const optionMedia = renderedCandidates.map((candidate, index) => ({
       semanticKey: candidate.semanticKey,
       asset: makeAsset(`CLK-CP012-OPTION-${index + 1}`, "OPTION_DIAGRAM", candidate, `Clock option diagram ${index + 1}.`),
