@@ -1,17 +1,14 @@
 import assert from "node:assert/strict";
+import { GEO_IND_001_QUESTION_STUDIO_CORPUS_V1 } from "../../question-studio/engines/knowledge-v1-geo-ind-001-adapter-v1";
 import { localizeIndianGeoQuestionV1 } from "./indian-geo-localization-v1";
 
 function q(stem:string, answer:string, distractors:string[], explanation:string){
   return { questionId:"QA-W3", qlId:"QA-QL", stem, options:[answer,...distractors], correctIndex:0, canonicalAnswer:answer, explanation } as const;
 }
 
-const ind=q(
-  "Which ore is the principal raw material for aluminium production?",
-  "Bauxite",["Hematite","Chromite","Mica"],
-  "Bauxite is refined to alumina and then smelted to produce aluminium metal.",
-);
-assert.equal(localizeIndianGeoQuestionV1(ind,"hi","GEO-IND-001").stem,"एल्यूमिनियम उत्पादन के लिए प्रमुख कच्चा माल कौन-सा अयस्क है?");
-assert.equal(localizeIndianGeoQuestionV1(ind,"pa","GEO-IND-001").stem,"ਐਲੂਮੀਨੀਅਮ ਦੇ ਉਤਪਾਦਨ ਲਈ ਮੁੱਖ ਕੱਚਾ ਮਾਲ ਕਿਹੜੀ ਕੱਚੀ ਧਾਤ ਹੈ?");
+const ind=GEO_IND_001_QUESTION_STUDIO_CORPUS_V1.find((question) => question.questionId === "GEO-IND-001-CP006-Q001")!;
+assert.equal(localizeIndianGeoQuestionV1(ind,"hi","GEO-IND-001").stem,"ऐलुमिनियम उत्पादन का मुख्य कच्चा माल कौन-सा अयस्क है?");
+assert.equal(localizeIndianGeoQuestionV1(ind,"pa","GEO-IND-001").stem,"ਐਲੂਮੀਨੀਅਮ ਬਣਾਉਣ ਲਈ ਮੁੱਖ ਕੱਚਾ ਮਾਲ ਕਿਹੜਾ ਅਯਸਕ ਹੈ?");
 
 const trn=q(
   "What is a port hinterland?",

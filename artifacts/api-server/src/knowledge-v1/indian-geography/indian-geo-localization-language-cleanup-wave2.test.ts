@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { GEO_AGR_001_QUESTION_STUDIO_CORPUS_V1 } from "../../question-studio/engines/knowledge-v1-geo-agr-001-adapter-v1";
 import { localizeIndianGeoQuestionV1 } from "./indian-geo-localization-v1";
 
 function q(stem:string, answer:string, distractors:string[], explanation:string){
@@ -14,13 +15,9 @@ const soil=q(
 assert.equal(localizeIndianGeoQuestionV1(soil,"hi","GEO-SOI-001").stem,"मृदा अपरदन और मृदा निर्माण के बीच अंतर को कौन-सा कथन सबसे सही बताता है?");
 assert.equal(localizeIndianGeoQuestionV1(soil,"pa","GEO-SOI-001").stem,"ਮਿੱਟੀ ਕਟਾਅ ਅਤੇ ਮਿੱਟੀ ਬਣਨ ਵਿਚਲਾ ਫਰਕ ਕਿਹੜਾ ਕਥਨ ਸਭ ਤੋਂ ਸਹੀ ਦੱਸਦਾ ਹੈ?");
 
-const agr=q(
-  "A crop is sown soon after monsoon rain arrives and harvested after the rainy season. Which crop season does this describe?",
-  "Kharif",["Rabi","Zaid","Plantation"],
-  "Kharif crops are generally sown with the onset of monsoon and harvested after the rainy season.",
-);
-assert.equal(localizeIndianGeoQuestionV1(agr,"hi","GEO-AGR-001").stem,"मानसूनी वर्षा शुरू होने के बाद बोई और वर्षा ऋतु के बाद काटी जाने वाली फसल किस मौसम की होती है?");
-assert.equal(localizeIndianGeoQuestionV1(agr,"pa","GEO-AGR-001").stem,"ਮਾਨਸੂਨੀ ਵਰਖਾ ਸ਼ੁਰੂ ਹੋਣ ਤੋਂ ਬਾਅਦ ਬੀਜੀ ਅਤੇ ਵਰਖਾ ਰੁੱਤ ਤੋਂ ਬਾਅਦ ਕੱਟੀ ਜਾਣ ਵਾਲੀ ਫਸਲ ਕਿਹੜੇ ਮੌਸਮ ਦੀ ਹੁੰਦੀ ਹੈ?");
+const agr=GEO_AGR_001_QUESTION_STUDIO_CORPUS_V1.find((question) => question.questionId === "GEO-AGR-001-CP001-Q003")!;
+assert.equal(localizeIndianGeoQuestionV1(agr,"hi","GEO-AGR-001").stem,"एक फसल मानसूनी वर्षा शुरू होने के तुरंत बाद बोई जाती है और वर्षा ऋतु के बाद काटी जाती है। यह किस फसल ऋतु का वर्णन है?");
+assert.equal(localizeIndianGeoQuestionV1(agr,"pa","GEO-AGR-001").stem,"ਇੱਕ ਫ਼ਸਲ ਮੌਨਸੂਨ ਦੀ ਵਰਖਾ ਪੈਣ ਤੋਂ ਛੇਤੀ ਬਾਅਦ ਬੀਜੀ ਜਾਂਦੀ ਹੈ ਅਤੇ ਵਰਖਾ ਰੁੱਤ ਪਿੱਛੋਂ ਵੱਢੀ ਜਾਂਦੀ ਹੈ। ਇਹ ਕਿਹੜੀ ਫ਼ਸਲੀ ਰੁੱਤ ਹੈ?");
 
 const veg=q(
   "Acacia, babool and thorny shrubs are characteristic of which vegetation type?",

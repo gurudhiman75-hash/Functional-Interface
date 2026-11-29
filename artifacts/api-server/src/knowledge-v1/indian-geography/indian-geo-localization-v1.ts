@@ -1,3 +1,5 @@
+import { indianGeoNativeResidueCountV1 } from "./native/native-record-v1";
+import { hasIndianGeoNativeRecordV1, localizeIndianGeoNativeV1 } from "./native/indian-geo-native-v1";
 import { localizeGeoSoi001ExactCp001PartA } from "./soils/geo-soi-001-localization-cp001-part-a-v1";
 import { localizeGeoSoi001ExactCp001PartB } from "./soils/geo-soi-001-localization-cp001-part-b-v1";
 import { localizeGeoSoi001ExactCp001PartC } from "./soils/geo-soi-001-localization-cp001-part-c-v1";
@@ -399,29 +401,6 @@ function localizeNaturalStem(text: string, language: "hi"|"pa", packageId?: stri
     if (m) return hi ? "मिट्टी और उसके निर्माण की प्रक्रियाओं का कौन-सा समूह पूरी तरह सही है?" : "ਮਿੱਟੀ ਅਤੇ ਉਸਦੀ ਬਣਤਰ ਦੀਆਂ ਪ੍ਰਕਿਰਿਆਵਾਂ ਦਾ ਕਿਹੜਾ ਸਮੂਹ ਪੂਰੀ ਤਰ੍ਹਾਂ ਸਹੀ ਹੈ?";
   }
 
-  if (packageId === "GEO-AGR-001") {
-    let m = text.match(/^A crop is sown soon after monsoon rain arrives and harvested after the rainy season\. Which crop season does this describe\?$/);
-    if (m) return hi ? "मानसूनी वर्षा शुरू होने के बाद बोई और वर्षा ऋतु के बाद काटी जाने वाली फसल किस मौसम की होती है?" : "ਮਾਨਸੂਨੀ ਵਰਖਾ ਸ਼ੁਰੂ ਹੋਣ ਤੋਂ ਬਾਅਦ ਬੀਜੀ ਅਤੇ ਵਰਖਾ ਰੁੱਤ ਤੋਂ ਬਾਅਦ ਕੱਟੀ ਜਾਣ ਵਾਲੀ ਫਸਲ ਕਿਹੜੇ ਮੌਸਮ ਦੀ ਹੁੰਦੀ ਹੈ?";
-
-    m = text.match(/^Which rainfall condition naturally favours (.+?) without heavy irrigation support\?$/);
-    if (m) return hi ? `अधिक सिंचाई के बिना ${f(m[1])} की खेती के लिए कौन-सी वर्षा स्थिति स्वाभाविक रूप से अनुकूल है?` : `ਵੱਧ ਸਿੰਚਾਈ ਤੋਂ ਬਿਨਾਂ ${f(m[1])} ਦੀ ਖੇਤੀ ਲਈ ਕਿਹੜੀ ਵਰਖਾ ਸਥਿਤੀ ਕੁਦਰਤੀ ਤੌਰ ਤੇ ਅਨੁਕੂਲ ਹੈ?`;
-
-    m = text.match(/^Which crop should be removed from (.+?) to leave an oilseed-only set\?$/);
-    if (m) return hi ? `केवल तिलहन फसलें बचाने के लिए ${f(m[1])} में से किस फसल को हटाना होगा?` : `ਕੇਵਲ ਤਿਲਹਨ ਫਸਲਾਂ ਛੱਡਣ ਲਈ ${f(m[1])} ਵਿੱਚੋਂ ਕਿਹੜੀ ਫਸਲ ਹਟਾਉਣੀ ਹੋਵੇਗੀ?`;
-
-    m = text.match(/^Which irrigation source depends directly on groundwater stored below the surface\?$/);
-    if (m) return hi ? "भूमि के नीचे संग्रहित भूजल पर सीधे निर्भर सिंचाई स्रोत कौन-सा है?" : "ਜ਼ਮੀਨ ਹੇਠਾਂ ਇਕੱਠੇ ਭੂਜਲ ਉੱਤੇ ਸਿੱਧਾ ਨਿਰਭਰ ਸਿੰਚਾਈ ਸਰੋਤ ਕਿਹੜਾ ਹੈ?";
-
-    m = text.match(/^Which weather pattern would create the greatest stress for a (.+?) plantation\?$/);
-    if (m) return hi ? `${f(m[1])} के बागान के लिए कौन-सी मौसम स्थिति सबसे अधिक प्रतिकूल होगी?` : `${f(m[1])} ਦੇ ਬਾਗ ਲਈ ਕਿਹੜੀ ਮੌਸਮੀ ਸਥਿਤੀ ਸਭ ਤੋਂ ਵੱਧ ਪ੍ਰਤੀਕੂਲ ਹੋਵੇਗੀ?`;
-
-    m = text.match(/^Which crop change is most logical when a field shifts from reliable flooding to limited rain and no irrigation\?$/);
-    if (m) return hi ? "यदि खेत में नियमित जलभराव की जगह कम वर्षा हो और सिंचाई न हो, तो कौन-सा फसल परिवर्तन सबसे उचित है?" : "ਜੇ ਖੇਤ ਵਿੱਚ ਨਿਯਮਿਤ ਪਾਣੀ ਭਰਨ ਦੀ ਥਾਂ ਘੱਟ ਵਰਖਾ ਹੋਵੇ ਅਤੇ ਸਿੰਚਾਈ ਨਾ ਹੋਵੇ, ਤਾਂ ਕਿਹੜਾ ਫਸਲ ਬਦਲਾਅ ਸਭ ਤੋਂ ਉਚਿਤ ਹੈ?";
-
-    m = text.match(/^The zaid season falls between which two major crop seasons\?$/i);
-    if (m) return hi ? "जायद ऋतु किन दो प्रमुख फसल ऋतुओं के बीच आती है?" : "ਜ਼ਾਇਦ ਰੁੱਤ ਕਿਹੜੀਆਂ ਦੋ ਮੁੱਖ ਫਸਲੀ ਰੁੱਤਾਂ ਦੇ ਵਿਚਕਾਰ ਆਉਂਦੀ ਹੈ?";
-  }
-
   if (packageId === "GEO-VEG-001") {
     let m = text.match(/^Which feature most clearly separates natural vegetation from a cultivated plant community\?$/);
     if (m) return hi ? "प्राकृतिक वनस्पति को मनुष्य द्वारा उगाई गई वनस्पति से सबसे स्पष्ट रूप से कौन-सी विशेषता अलग करती है?" : "ਕੁਦਰਤੀ ਬਨਸਪਤੀ ਨੂੰ ਮਨੁੱਖ ਵੱਲੋਂ ਉਗਾਈ ਬਨਸਪਤੀ ਤੋਂ ਸਭ ਤੋਂ ਸਪਸ਼ਟ ਤੌਰ ਤੇ ਕਿਹੜੀ ਵਿਸ਼ੇਸ਼ਤਾ ਵੱਖ ਕਰਦੀ ਹੈ?";
@@ -446,32 +425,6 @@ function localizeNaturalStem(text: string, language: "hi"|"pa", packageId?: stri
 
     m = text.match(/^Which root adaptation helps mangrove plants obtain oxygen from waterlogged soil\?$/);
     if (m) return hi ? "जलभराव वाली मिट्टी से ऑक्सीजन लेने में मैंग्रोव पौधों की कौन-सी जड़ अनुकूलन मदद करती है?" : "ਪਾਣੀ ਨਾਲ ਭਰੀ ਮਿੱਟੀ ਵਿੱਚੋਂ ਆਕਸੀਜਨ ਲੈਣ ਲਈ ਮੈਂਗਰੋਵ ਪੌਦਿਆਂ ਦੀ ਕਿਹੜੀ ਜੜ ਅਨੁਕੂਲਤਾ ਮਦਦ ਕਰਦੀ ਹੈ?";
-  }
-
-  if (packageId === "GEO-IND-001") {
-    let m = text.match(/^Which industry directly depends on large (.+?) deposits\?$/);
-    if (m) return hi ? `कौन-सा उद्योग ${f(m[1])} के बड़े भंडारों पर सीधे निर्भर है?` : `ਕਿਹੜਾ ਉਦਯੋਗ ${f(m[1])} ਦੇ ਵੱਡੇ ਭੰਡਾਰਾਂ ਉੱਤੇ ਸਿੱਧਾ ਨਿਰਭਰ ਹੈ?`;
-
-    m = text.match(/^Which ore is the principal raw material for (.+?) production\?$/);
-    if (m) return hi ? `${f(m[1])} उत्पादन के लिए प्रमुख कच्चा माल कौन-सा अयस्क है?` : `${f(m[1])} ਦੇ ਉਤਪਾਦਨ ਲਈ ਮੁੱਖ ਕੱਚਾ ਮਾਲ ਕਿਹੜੀ ਕੱਚੀ ਧਾਤ ਹੈ?`;
-
-    m = text.match(/^Which factor most directly explains the location of a (.+?) inside a (.+?)\?$/);
-    if (m) return hi ? `${f(m[2])} के भीतर ${f(m[1])} की अवस्थिति को कौन-सा कारक सबसे सीधे समझाता है?` : `${f(m[2])} ਦੇ ਅੰਦਰ ${f(m[1])} ਦੇ ਟਿਕਾਣੇ ਨੂੰ ਕਿਹੜਾ ਕਾਰਕ ਸਭ ਤੋਂ ਸਿੱਧੇ ਤੌਰ ਤੇ ਸਮਝਾਉਂਦਾ ਹੈ?`;
-
-    m = text.match(/^Which coastal steel plant has an important port-location advantage\?$/);
-    if (m) return hi ? "कौन-सा तटीय इस्पात संयंत्र बंदरगाह के निकट होने का महत्वपूर्ण लाभ प्राप्त करता है?" : "ਕਿਹੜੇ ਤਟੀ ਇਸਪਾਤ ਪਲਾਂਟ ਨੂੰ ਬੰਦਰਗਾਹ ਦੇ ਨੇੜੇ ਹੋਣ ਦਾ ਮਹੱਤਵਪੂਰਨ ਲਾਭ ਮਿਲਦਾ ਹੈ?";
-
-    m = text.match(/^Which state contains the (.+?) industrial region\?$/);
-    if (m) return hi ? `${f(m[1])} औद्योगिक क्षेत्र किस राज्य में स्थित है?` : `${f(m[1])} ਉਦਯੋਗਿਕ ਖੇਤਰ ਕਿਹੜੇ ਰਾਜ ਵਿੱਚ ਸਥਿਤ ਹੈ?`;
-
-    m = text.match(/^Which factors helped (.+?) become a major industrial region\?$/);
-    if (m) return hi ? `${f(m[1])} को प्रमुख औद्योगिक क्षेत्र बनने में किन कारकों ने सहायता की?` : `${f(m[1])} ਨੂੰ ਮੁੱਖ ਉਦਯੋਗਿਕ ਖੇਤਰ ਬਣਨ ਵਿੱਚ ਕਿਹੜੇ ਕਾਰਕਾਂ ਨੇ ਮਦਦ ਕੀਤੀ?`;
-
-    m = text.match(/^A plant receives crude oil, separates and converts it into fuels and petrochemical feedstocks\. Which industry is this\?$/);
-    if (m) return hi ? "एक संयंत्र कच्चे तेल को अलग-अलग ईंधनों और पेट्रो-रासायनिक कच्चे माल में बदलता है। यह कौन-सा उद्योग है?" : "ਇੱਕ ਪਲਾਂਟ ਕੱਚੇ ਤੇਲ ਨੂੰ ਵੱਖ-ਵੱਖ ਇੰਧਨਾਂ ਅਤੇ ਪੈਟਰੋ-ਰਸਾਇਣਕ ਕੱਚੇ ਮਾਲ ਵਿੱਚ ਬਦਲਦਾ ਹੈ। ਇਹ ਕਿਹੜਾ ਉਦਯੋਗ ਹੈ?";
-
-    m = text.match(/^Which measure most directly reduces particulate emissions from industrial exhaust\?$/);
-    if (m) return hi ? "औद्योगिक धुएँ से निकलने वाले सूक्ष्म कणों को कम करने का सबसे सीधा उपाय कौन-सा है?" : "ਉਦਯੋਗਿਕ ਧੂੰਏਂ ਵਿੱਚੋਂ ਨਿਕਲਣ ਵਾਲੇ ਬਰੀਕ ਕਣਾਂ ਨੂੰ ਘਟਾਉਣ ਦਾ ਸਭ ਤੋਂ ਸਿੱਧਾ ਉਪਾਅ ਕਿਹੜਾ ਹੈ?";
   }
 
   if (packageId === "GEO-TRN-001") {
@@ -1099,222 +1052,6 @@ function localizeGeoVegBulkV1(question:CanonicalQuestion, language:"hi"|"pa") {
 }
 
 
-function polishGeoIndBulkTextV1(text:string, language:"hi"|"pa") {
-  const hi:[string,string][] = [
-    ["manufacturing industry","विनिर्माण उद्योग"],["manufacturing","विनिर्माण"],["processing","प्रसंस्करण"],["value addition","मूल्य संवर्धन"],
-    ["secondary activity","द्वितीयक गतिविधि"],["industrial chain","औद्योगिक शृंखला"],["agro-based industry","कृषि-आधारित उद्योग"],["agro-based industries","कृषि-आधारित उद्योग"],
-    ["mineral-based industry","खनिज-आधारित उद्योग"],["mineral-based industries","खनिज-आधारित उद्योग"],["ownership","स्वामित्व"],
-    ["public sector","सार्वजनिक क्षेत्र"],["private sector","निजी क्षेत्र"],["joint sector","संयुक्त क्षेत्र"],["cooperative sector","सहकारी क्षेत्र"],
-    ["raw material","कच्चा माल"],["raw materials","कच्चे माल"],["location factor","स्थान निर्धारण कारक"],["location factors","स्थान निर्धारण कारक"],
-    ["industrial location","औद्योगिक स्थान निर्धारण"],["power and energy","शक्ति और ऊर्जा"],["power","शक्ति"],["energy","ऊर्जा"],
-    ["labour","श्रम"],["capital","पूंजी"],["technology","प्रौद्योगिकी"],["transport","परिवहन"],["market","बाजार"],["markets","बाजार"],
-    ["agglomeration","समूहन"],["industrial clustering","औद्योगिक संकुलन"],["industrial cluster","औद्योगिक संकुल"],["industrial clusters","औद्योगिक संकुल"],
-    ["footloose industry","स्थान-लचीला उद्योग"],["footloose industries","स्थान-लचीले उद्योग"],
-    ["iron and steel industry","लोहा-इस्पात उद्योग"],["iron and steel","लोहा और इस्पात"],["steel plant","इस्पात संयंत्र"],["steel plants","इस्पात संयंत्र"],
-    ["iron ore","लौह अयस्क"],["coking coal","कोकिंग कोयला"],["limestone","चूना पत्थर"],["manganese","मैंगनीज"],["blast furnace","ब्लास्ट फर्नेस"],
-    ["Jamshedpur","जमशेदपुर"],["Bhilai","भिलाई"],["Rourkela","राउरकेला"],["Durgapur","दुर्गापुर"],["Burnpur","बर्नपुर"],["Bokaro","बोकारो"],
-    ["Visakhapatnam","विशाखापत्तनम"],["Salem","सेलम"],["Bhadravati","भद्रावती"],["Vijayanagar","विजयनगर"],["Chotanagpur","छोटानागपुर"],
-    ["cotton textile industry","सूती वस्त्र उद्योग"],["cotton textile","सूती वस्त्र"],["textile industry","वस्त्र उद्योग"],["textiles","वस्त्र"],
-    ["cotton","कपास"],["jute industry","जूट उद्योग"],["jute","जूट"],["Hugli","हुगली"],["synthetic fibre","कृत्रिम रेशा"],["man-made fibre","मानव निर्मित रेशा"],
-    ["knitwear","बुना हुआ परिधान"],["silk textile","रेशम वस्त्र"],["woollen textile","ऊनी वस्त्र"],["Tiruppur","तिरुप्पुर"],["Surat","सूरत"],
-    ["Mumbai","मुंबई"],["Ahmedabad","अहमदाबाद"],["Tamil Nadu","तमिलनाडु"],["Maharashtra","महाराष्ट्र"],["Uttar Pradesh","उत्तर प्रदेश"],
-    ["sugar industry","चीनी उद्योग"],["sugarcane","गन्ना"],["sugar belt","चीनी पट्टी"],["cooperative","सहकारी"],["food processing","खाद्य प्रसंस्करण"],
-    ["dairy processing","दुग्ध प्रसंस्करण"],["cold chain","शीत शृंखला"],["by-products","उप-उत्पाद"],["by-product","उप-उत्पाद"],
-    ["fruit and vegetable processing","फल एवं सब्जी प्रसंस्करण"],["edible oil","खाद्य तेल"],
-    ["cement industry","सीमेंट उद्योग"],["cement","सीमेंट"],["gypsum","जिप्सम"],["clinker","क्लिंकर"],["blended cement","मिश्रित सीमेंट"],
-    ["Rajasthan","राजस्थान"],["Chhattisgarh","छत्तीसगढ़"],["Odisha","ओडिशा"],["Gujarat","गुजरात"],["Karnataka","कर्नाटक"],
-    ["aluminium industry","एल्युमिनियम उद्योग"],["aluminium","एल्युमिनियम"],["bauxite","बॉक्साइट"],["smelting","गलन"],["smelter","गलन संयंत्र"],
-    ["copper","तांबा"],["lead-zinc","सीसा-जस्ता"],["metallurgy","धातुकर्म"],["recycling","पुनर्चक्रण"],["secondary metal","द्वितीयक धातु"],
-    ["Damanjodi","दामनजोड़ी"],["Angul","अंगुल"],["Korba","कोरबा"],["Renukoot","रेणुकूट"],["Malanjkhand","मलांजखंड"],["Ghatsila","घाटशिला"],
-    ["engineering industry","इंजीनियरिंग उद्योग"],["heavy engineering","भारी इंजीनियरिंग"],["automobile industry","ऑटोमोबाइल उद्योग"],["automobile","ऑटोमोबाइल"],
-    ["aerospace","विमान-अंतरिक्ष"],["heavy electrical equipment","भारी विद्युत उपकरण"],["machine tools","मशीन औजार"],["shipbuilding","जहाज निर्माण"],
-    ["railway equipment","रेलवे उपकरण"],["Bengaluru","बेंगलुरु"],["Chennai","चेन्नई"],["Pune","पुणे"],["Delhi-NCR","दिल्ली-एनसीआर"],["Bhopal","भोपाल"],["Haridwar","हरिद्वार"],["Pinjore","पिंजौर"],
-    ["petrochemical industry","पेट्रो-रसायन उद्योग"],["petrochemical","पेट्रो-रसायन"],["feedstock","कच्चा इनपुट"],["fertilizer industry","उर्वरक उद्योग"],["fertilizer","उर्वरक"],
-    ["natural gas","प्राकृतिक गैस"],["phosphatic fertilizer","फॉस्फेटिक उर्वरक"],["chemical industry","रासायनिक उद्योग"],["pharmaceutical industry","औषधि उद्योग"],
-    ["Sindri","सिंदरी"],["Namrup","नामरूप"],["Mumbai-Thane","मुंबई-ठाणे"],
-    ["industrial region","औद्योगिक क्षेत्र"],["industrial regions","औद्योगिक क्षेत्र"],["industrial belt","औद्योगिक पट्टी"],["industrial belts","औद्योगिक पट्टियाँ"],
-    ["Mumbai-Pune","मुंबई-पुणे"],["Delhi-Meerut-Gurugram","दिल्ली-मेरठ-गुरुग्राम"],["Kollam-Thiruvananthapuram","कोल्लम-तिरुवनंतपुरम"],
-    ["industrial corridor","औद्योगिक गलियारा"],["industrial corridors","औद्योगिक गलियारे"],["Delhi-Mumbai Industrial Corridor","दिल्ली-मुंबई औद्योगिक गलियारा"],
-    ["Chennai-Bengaluru industrial corridor","चेन्नई-बेंगलुरु औद्योगिक गलियारा"],["Amritsar-Kolkata industrial corridor","अमृतसर-कोलकाता औद्योगिक गलियारा"],
-    ["port-led industrial location","बंदरगाह-आधारित औद्योगिक स्थान"],["industrial node","औद्योगिक नोड"],["industrial nodes","औद्योगिक नोड"],
-    ["logistics hub","लॉजिस्टिक्स केंद्र"],["logistics hubs","लॉजिस्टिक्स केंद्र"],["freight corridor","माल गलियारा"],["freight corridors","माल गलियारे"],
-    ["special economic zone","विशेष आर्थिक क्षेत्र"],["SEZ","विशेष आर्थिक क्षेत्र"],["export-oriented","निर्यातोन्मुख"],
-    ["industrial air pollution","औद्योगिक वायु प्रदूषण"],["air pollution","वायु प्रदूषण"],["industrial water pollution","औद्योगिक जल प्रदूषण"],
-    ["water pollution","जल प्रदूषण"],["thermal pollution","तापीय प्रदूषण"],["noise pollution","ध्वनि प्रदूषण"],["solid waste","ठोस अपशिष्ट"],
-    ["waste management","अपशिष्ट प्रबंधन"],["cleaner production","स्वच्छतर उत्पादन"],["resource efficiency","संसाधन दक्षता"],["water recycling","जल पुनर्चक्रण"],
-    ["reuse","पुनः उपयोग"],["industrial symbiosis","औद्योगिक सहजीवन"],["pollution control","प्रदूषण नियंत्रण"],["particulate emissions","कण उत्सर्जन"],
-    ["petroleum refining","पेट्रोलियम शोधन"],["oil refinery","तेल रिफाइनरी"],["refinery","रिफाइनरी"],["refineries","रिफाइनरियाँ"],["crude oil","कच्चा तेल"],
-    ["electronics manufacturing","इलेक्ट्रॉनिक्स विनिर्माण"],["electronics","इलेक्ट्रॉनिक्स"],["paper and pulp industry","कागज और लुगदी उद्योग"],
-    ["paper industry","कागज उद्योग"],["pulp","लुगदी"],["leather industry","चमड़ा उद्योग"],["footwear","जूता उद्योग"],["rubber tyre industry","रबर टायर उद्योग"],
-    ["industry","उद्योग"],["industries","उद्योग"],["industrial","औद्योगिक"],["location","स्थान"],["production","उत्पादन"],["manufactures","निर्मित करता है"],
-    ["plant","संयंत्र"],["plants","संयंत्र"],["factory","कारखाना"],["factories","कारखाने"],["centre","केंद्र"],["centres","केंद्र"],["center","केंद्र"],["centers","केंद्र"],
-    ["region","क्षेत्र"],["regions","क्षेत्र"],["cluster","संकुल"],["clusters","संकुल"],["belt","पट्टी"],["belts","पट्टियाँ"],["corridor","गलियारा"],["corridors","गलियारे"],
-    ["Which","कौन-सा"],["which","कौन-सा"],["What","क्या"],["what","क्या"],["Why","क्यों"],["why","क्यों"],["Where","कहाँ"],["where","कहाँ"],["When","कब"],["when","कब"],["How","कैसे"],["how","कैसे"],
-    ["the",""],["and","और"],["or","या"],["is","है"],["are","हैं"],["was","था"],["were","थे"],["does","करता है"],["do","करते हैं"],["did","किया"],["can","सकता है"],["could","सकता था"],["would","होगा"],["should","चाहिए"],["has","है"],["have","हैं"],["had","था"],
-    ["with","के साथ"],["from","से"],["into","में"],["for","के लिए"],["of","का"],["to","को"],["in","में"],["on","पर"],["at","पर"],["by","द्वारा"],["as","के रूप में"],["than","की तुलना में"],["that","कि"],["this","यह"],["these","ये"],["those","वे"],
-    ["most","सबसे"],["main","मुख्य"],["major","प्रमुख"],["only","केवल"],["correct","सही"],["statement","कथन"],["following","निम्नलिखित"]
-  ];
-  const pa:[string,string][] = [
-    ["manufacturing industry","ਨਿਰਮਾਣ ਉਦਯੋਗ"],["manufacturing","ਨਿਰਮਾਣ"],["processing","ਪ੍ਰਸੰਸਕਰਨ"],["value addition","ਮੁੱਲ ਵਾਧਾ"],
-    ["secondary activity","ਦੁਤੀਆ ਗਤੀਵਿਧੀ"],["industrial chain","ਉਦਯੋਗਿਕ ਲੜੀ"],["agro-based industry","ਖੇਤੀ-ਅਧਾਰਿਤ ਉਦਯੋਗ"],["agro-based industries","ਖੇਤੀ-ਅਧਾਰਿਤ ਉਦਯੋਗ"],
-    ["mineral-based industry","ਖਣਿਜ-ਅਧਾਰਿਤ ਉਦਯੋਗ"],["mineral-based industries","ਖਣਿਜ-ਅਧਾਰਿਤ ਉਦਯੋਗ"],["ownership","ਮਾਲਕੀ"],
-    ["public sector","ਸਰਕਾਰੀ ਖੇਤਰ"],["private sector","ਨਿੱਜੀ ਖੇਤਰ"],["joint sector","ਸੰਯੁਕਤ ਖੇਤਰ"],["cooperative sector","ਸਹਿਕਾਰੀ ਖੇਤਰ"],
-    ["raw material","ਕੱਚਾ ਮਾਲ"],["raw materials","ਕੱਚਾ ਮਾਲ"],["location factor","ਸਥਾਨ ਨਿਰਧਾਰਣ ਕਾਰਕ"],["location factors","ਸਥਾਨ ਨਿਰਧਾਰਣ ਕਾਰਕ"],
-    ["industrial location","ਉਦਯੋਗਿਕ ਸਥਾਨ ਨਿਰਧਾਰਣ"],["power and energy","ਬਿਜਲੀ ਅਤੇ ਊਰਜਾ"],["power","ਬਿਜਲੀ"],["energy","ਊਰਜਾ"],
-    ["labour","ਮਜ਼ਦੂਰੀ"],["capital","ਪੂੰਜੀ"],["technology","ਤਕਨਾਲੋਜੀ"],["transport","ਆਵਾਜਾਈ"],["market","ਬਾਜ਼ਾਰ"],["markets","ਬਾਜ਼ਾਰ"],
-    ["agglomeration","ਸਮੂਹੀਕਰਨ"],["industrial clustering","ਉਦਯੋਗਿਕ ਸਮੂਹੀਕਰਨ"],["industrial cluster","ਉਦਯੋਗਿਕ ਸਮੂਹ"],["industrial clusters","ਉਦਯੋਗਿਕ ਸਮੂਹ"],
-    ["footloose industry","ਸਥਾਨ-ਲਚਕੀਲਾ ਉਦਯੋਗ"],["footloose industries","ਸਥਾਨ-ਲਚਕੀਲੇ ਉਦਯੋਗ"],
-    ["iron and steel industry","ਲੋਹਾ-ਇਸਪਾਤ ਉਦਯੋਗ"],["iron and steel","ਲੋਹਾ ਅਤੇ ਇਸਪਾਤ"],["steel plant","ਇਸਪਾਤ ਪਲਾਂਟ"],["steel plants","ਇਸਪਾਤ ਪਲਾਂਟ"],
-    ["iron ore","ਲੋਹ ਅਯਸਕ"],["coking coal","ਕੋਕਿੰਗ ਕੋਇਲਾ"],["limestone","ਚੂਨਾ ਪੱਥਰ"],["manganese","ਮੈਂਗਨੀਜ਼"],["blast furnace","ਬਲਾਸਟ ਫਰਨੇਸ"],
-    ["Jamshedpur","ਜਮਸ਼ੇਦਪੁਰ"],["Bhilai","ਭਿਲਾਈ"],["Rourkela","ਰਾਊਰਕੇਲਾ"],["Durgapur","ਦੁਰਗਾਪੁਰ"],["Burnpur","ਬਰਨਪੁਰ"],["Bokaro","ਬੋਕਾਰੋ"],
-    ["Visakhapatnam","ਵਿਸਾਖਾਪਟਨਮ"],["Salem","ਸੇਲਮ"],["Bhadravati","ਭਦਰਾਵਤੀ"],["Vijayanagar","ਵਿਜਯਨਗਰ"],["Chotanagpur","ਛੋਟਾਨਾਗਪੁਰ"],
-    ["cotton textile industry","ਸੂਤੀ ਕੱਪੜਾ ਉਦਯੋਗ"],["cotton textile","ਸੂਤੀ ਕੱਪੜਾ"],["textile industry","ਕੱਪੜਾ ਉਦਯੋਗ"],["textiles","ਕੱਪੜੇ"],
-    ["cotton","ਕਪਾਹ"],["jute industry","ਜੂਟ ਉਦਯੋਗ"],["jute","ਜੂਟ"],["Hugli","ਹੁਗਲੀ"],["synthetic fibre","ਕ੍ਰਿਤ੍ਰਿਮ ਰੇਸ਼ਾ"],["man-made fibre","ਮਨੁੱਖ-ਨਿਰਮਿਤ ਰੇਸ਼ਾ"],
-    ["knitwear","ਬੁਣੇ ਕੱਪੜੇ"],["silk textile","ਰੇਸ਼ਮੀ ਕੱਪੜਾ"],["woollen textile","ਉੱਨੀ ਕੱਪੜਾ"],["Tiruppur","ਤਿਰੁੱਪੁਰ"],["Surat","ਸੂਰਤ"],
-    ["Mumbai","ਮੁੰਬਈ"],["Ahmedabad","ਅਹਿਮਦਾਬਾਦ"],["Tamil Nadu","ਤਮਿਲਨਾਡੂ"],["Maharashtra","ਮਹਾਰਾਸ਼ਟਰ"],["Uttar Pradesh","ਉੱਤਰ ਪ੍ਰਦੇਸ਼"],
-    ["sugar industry","ਚੀਨੀ ਉਦਯੋਗ"],["sugarcane","ਗੰਨਾ"],["sugar belt","ਚੀਨੀ ਪੱਟੀ"],["cooperative","ਸਹਿਕਾਰੀ"],["food processing","ਖਾਦ ਪ੍ਰਸੰਸਕਰਨ"],
-    ["dairy processing","ਦੁੱਧ ਪ੍ਰਸੰਸਕਰਨ"],["cold chain","ਠੰਡੀ ਲੜੀ"],["by-products","ਉਪ-ਉਤਪਾਦ"],["by-product","ਉਪ-ਉਤਪਾਦ"],
-    ["fruit and vegetable processing","ਫਲ ਅਤੇ ਸਬਜ਼ੀ ਪ੍ਰਸੰਸਕਰਨ"],["edible oil","ਖਾਣਯੋਗ ਤੇਲ"],
-    ["cement industry","ਸੀਮੈਂਟ ਉਦਯੋਗ"],["cement","ਸੀਮੈਂਟ"],["gypsum","ਜਿਪਸਮ"],["clinker","ਕਲਿੰਕਰ"],["blended cement","ਮਿਸ਼ਰਤ ਸੀਮੈਂਟ"],
-    ["Rajasthan","ਰਾਜਸਥਾਨ"],["Chhattisgarh","ਛੱਤੀਸਗੜ੍ਹ"],["Odisha","ਓਡੀਸ਼ਾ"],["Gujarat","ਗੁਜਰਾਤ"],["Karnataka","ਕਰਨਾਟਕ"],
-    ["aluminium industry","ਐਲੂਮੀਨੀਅਮ ਉਦਯੋਗ"],["aluminium","ਐਲੂਮੀਨੀਅਮ"],["bauxite","ਬਾਕਸਾਈਟ"],["smelting","ਗਲਨ"],["smelter","ਗਲਨ ਪਲਾਂਟ"],
-    ["copper","ਤਾਂਬਾ"],["lead-zinc","ਸੀਸਾ-ਜ਼ਿੰਕ"],["metallurgy","ਧਾਤੁਕਰਮ"],["recycling","ਮੁੜ-ਚੱਕਰੀਕਰਨ"],["secondary metal","ਦੁਤੀਆ ਧਾਤ"],
-    ["Damanjodi","ਦਾਮਨਜੋੜੀ"],["Angul","ਅੰਗੁਲ"],["Korba","ਕੋਰਬਾ"],["Renukoot","ਰੇਣੂਕੂਟ"],["Malanjkhand","ਮਲਾਂਜਖੰਡ"],["Ghatsila","ਘਾਟਸ਼ਿਲਾ"],
-    ["engineering industry","ਇੰਜੀਨੀਅਰਿੰਗ ਉਦਯੋਗ"],["heavy engineering","ਭਾਰੀ ਇੰਜੀਨੀਅਰਿੰਗ"],["automobile industry","ਆਟੋਮੋਬਾਈਲ ਉਦਯੋਗ"],["automobile","ਆਟੋਮੋਬਾਈਲ"],
-    ["aerospace","ਹਵਾਈ-ਅੰਤਰਿਕਸ਼"],["heavy electrical equipment","ਭਾਰੀ ਬਿਜਲੀ ਉਪਕਰਣ"],["machine tools","ਮਸ਼ੀਨੀ ਔਜ਼ਾਰ"],["shipbuilding","ਜਹਾਜ਼ ਨਿਰਮਾਣ"],
-    ["railway equipment","ਰੇਲਵੇ ਉਪਕਰਣ"],["Bengaluru","ਬੈਂਗਲੁਰੂ"],["Chennai","ਚੇਨਈ"],["Pune","ਪੁਣੇ"],["Delhi-NCR","ਦਿੱਲੀ-ਐਨਸੀਆਰ"],["Bhopal","ਭੋਪਾਲ"],["Haridwar","ਹਰਿਦੁਆਰ"],["Pinjore","ਪਿੰਜੌਰ"],
-    ["petrochemical industry","ਪੈਟਰੋ-ਰਸਾਇਣ ਉਦਯੋਗ"],["petrochemical","ਪੈਟਰੋ-ਰਸਾਇਣ"],["feedstock","ਕੱਚਾ ਇਨਪੁਟ"],["fertilizer industry","ਖਾਦ ਉਦਯੋਗ"],["fertilizer","ਖਾਦ"],
-    ["natural gas","ਕੁਦਰਤੀ ਗੈਸ"],["phosphatic fertilizer","ਫਾਸਫੇਟਿਕ ਖਾਦ"],["chemical industry","ਰਸਾਇਣ ਉਦਯੋਗ"],["pharmaceutical industry","ਦਵਾਈ ਉਦਯੋਗ"],
-    ["Sindri","ਸਿੰਦਰੀ"],["Namrup","ਨਾਮਰੂਪ"],["Mumbai-Thane","ਮੁੰਬਈ-ਠਾਣੇ"],
-    ["industrial region","ਉਦਯੋਗਿਕ ਖੇਤਰ"],["industrial regions","ਉਦਯੋਗਿਕ ਖੇਤਰ"],["industrial belt","ਉਦਯੋਗਿਕ ਪੱਟੀ"],["industrial belts","ਉਦਯੋਗਿਕ ਪੱਟੀਆਂ"],
-    ["Mumbai-Pune","ਮੁੰਬਈ-ਪੁਣੇ"],["Delhi-Meerut-Gurugram","ਦਿੱਲੀ-ਮੇਰਠ-ਗੁਰੁਗ੍ਰਾਮ"],["Kollam-Thiruvananthapuram","ਕੋਲਲਮ-ਤਿਰੁਵਨੰਤਪੁਰਮ"],
-    ["industrial corridor","ਉਦਯੋਗਿਕ ਗਲਿਆਰਾ"],["industrial corridors","ਉਦਯੋਗਿਕ ਗਲਿਆਰੇ"],["Delhi-Mumbai Industrial Corridor","ਦਿੱਲੀ-ਮੁੰਬਈ ਉਦਯੋਗਿਕ ਗਲਿਆਰਾ"],
-    ["Chennai-Bengaluru industrial corridor","ਚੇਨਈ-ਬੈਂਗਲੁਰੂ ਉਦਯੋਗਿਕ ਗਲਿਆਰਾ"],["Amritsar-Kolkata industrial corridor","ਅੰਮ੍ਰਿਤਸਰ-ਕੋਲਕਾਤਾ ਉਦਯੋਗਿਕ ਗਲਿਆਰਾ"],
-    ["port-led industrial location","ਬੰਦਰਗਾਹ-ਅਧਾਰਿਤ ਉਦਯੋਗਿਕ ਸਥਾਨ"],["industrial node","ਉਦਯੋਗਿਕ ਨੋਡ"],["industrial nodes","ਉਦਯੋਗਿਕ ਨੋਡ"],
-    ["logistics hub","ਲਾਜਿਸਟਿਕ ਕੇਂਦਰ"],["logistics hubs","ਲਾਜਿਸਟਿਕ ਕੇਂਦਰ"],["freight corridor","ਮਾਲ ਗਲਿਆਰਾ"],["freight corridors","ਮਾਲ ਗਲਿਆਰੇ"],
-    ["special economic zone","ਵਿਸ਼ੇਸ਼ ਆਰਥਿਕ ਖੇਤਰ"],["SEZ","ਵਿਸ਼ੇਸ਼ ਆਰਥਿਕ ਖੇਤਰ"],["export-oriented","ਨਿਰਯਾਤ-ਕੇਂਦ੍ਰਿਤ"],
-    ["industrial air pollution","ਉਦਯੋਗਿਕ ਹਵਾ ਪ੍ਰਦੂਸ਼ਣ"],["air pollution","ਹਵਾ ਪ੍ਰਦੂਸ਼ਣ"],["industrial water pollution","ਉਦਯੋਗਿਕ ਜਲ ਪ੍ਰਦੂਸ਼ਣ"],
-    ["water pollution","ਜਲ ਪ੍ਰਦੂਸ਼ਣ"],["thermal pollution","ਤਾਪੀ ਪ੍ਰਦੂਸ਼ਣ"],["noise pollution","ਸ਼ੋਰ ਪ੍ਰਦੂਸ਼ਣ"],["solid waste","ਠੋਸ ਕਚਰਾ"],
-    ["waste management","ਕਚਰਾ ਪ੍ਰਬੰਧਨ"],["cleaner production","ਸਾਫ਼ ਉਤਪਾਦਨ"],["resource efficiency","ਸਰੋਤ ਕੁਸ਼ਲਤਾ"],["water recycling","ਜਲ ਮੁੜ-ਚੱਕਰੀਕਰਨ"],
-    ["reuse","ਮੁੜ ਵਰਤੋਂ"],["industrial symbiosis","ਉਦਯੋਗਿਕ ਸਹਜੀਵਨ"],["pollution control","ਪ੍ਰਦੂਸ਼ਣ ਨਿਯੰਤਰਣ"],["particulate emissions","ਕਣ ਨਿਕਾਸ"],
-    ["petroleum refining","ਪੈਟਰੋਲਿਅਮ ਸ਼ੋਧਨ"],["oil refinery","ਤੇਲ ਰਿਫਾਇਨਰੀ"],["refinery","ਰਿਫਾਇਨਰੀ"],["refineries","ਰਿਫਾਇਨਰੀਆਂ"],["crude oil","ਕੱਚਾ ਤੇਲ"],
-    ["electronics manufacturing","ਇਲੈਕਟ੍ਰਾਨਿਕਸ ਨਿਰਮਾਣ"],["electronics","ਇਲੈਕਟ੍ਰਾਨਿਕਸ"],["paper and pulp industry","ਕਾਗਜ਼ ਅਤੇ ਲੁਗਦੀ ਉਦਯੋਗ"],
-    ["paper industry","ਕਾਗਜ਼ ਉਦਯੋਗ"],["pulp","ਲੁਗਦੀ"],["leather industry","ਚਮੜਾ ਉਦਯੋਗ"],["footwear","ਜੁੱਤਾ ਉਦਯੋਗ"],["rubber tyre industry","ਰਬਰ ਟਾਇਰ ਉਦਯੋਗ"],
-    ["industry","ਉਦਯੋਗ"],["industries","ਉਦਯੋਗ"],["industrial","ਉਦਯੋਗਿਕ"],["location","ਸਥਾਨ"],["production","ਉਤਪਾਦਨ"],["manufactures","ਨਿਰਮਾਣ ਕਰਦਾ ਹੈ"],
-    ["plant","ਪਲਾਂਟ"],["plants","ਪਲਾਂਟ"],["factory","ਕਾਰਖਾਨਾ"],["factories","ਕਾਰਖਾਨੇ"],["centre","ਕੇਂਦਰ"],["centres","ਕੇਂਦਰ"],["center","ਕੇਂਦਰ"],["centers","ਕੇਂਦਰ"],
-    ["region","ਖੇਤਰ"],["regions","ਖੇਤਰ"],["cluster","ਸਮੂਹ"],["clusters","ਸਮੂਹ"],["belt","ਪੱਟੀ"],["belts","ਪੱਟੀਆਂ"],["corridor","ਗਲਿਆਰਾ"],["corridors","ਗਲਿਆਰੇ"],
-    ["Which","ਕਿਹੜਾ"],["which","ਕਿਹੜਾ"],["What","ਕੀ"],["what","ਕੀ"],["Why","ਕਿਉਂ"],["why","ਕਿਉਂ"],["Where","ਕਿੱਥੇ"],["where","ਕਿੱਥੇ"],["When","ਕਦੋਂ"],["when","ਕਦੋਂ"],["How","ਕਿਵੇਂ"],["how","ਕਿਵੇਂ"],
-    ["the",""],["and","ਅਤੇ"],["or","ਜਾਂ"],["is","ਹੈ"],["are","ਹਨ"],["was","ਸੀ"],["were","ਸਨ"],["does","ਕਰਦਾ ਹੈ"],["do","ਕਰਦੇ ਹਨ"],["did","ਕੀਤਾ"],["can","ਸਕਦਾ ਹੈ"],["could","ਸਕਦਾ ਸੀ"],["would","ਹੋਵੇਗਾ"],["should","ਚਾਹੀਦਾ ਹੈ"],["has","ਹੈ"],["have","ਹਨ"],["had","ਸੀ"],
-    ["with","ਨਾਲ"],["from","ਤੋਂ"],["into","ਵਿੱਚ"],["for","ਲਈ"],["of","ਦਾ"],["to","ਨੂੰ"],["in","ਵਿੱਚ"],["on","ਉੱਤੇ"],["at","ਉੱਤੇ"],["by","ਦੁਆਰਾ"],["as","ਵਜੋਂ"],["than","ਨਾਲੋਂ"],["that","ਕਿ"],["this","ਇਹ"],["these","ਇਹ"],["those","ਉਹ"],
-    ["most","ਸਭ ਤੋਂ"],["main","ਮੁੱਖ"],["major","ਮੁੱਖ"],["only","ਕੇਵਲ"],["correct","ਸਹੀ"],["statement","ਕਥਨ"],["following","ਹੇਠ ਲਿਖੇ"]
-  ];
-  let out=text;
-  const pairs=language==="hi"?hi:pa;
-  for(const [from,to] of pairs.sort((a,b)=>b[0].length-a[0].length)){
-    out=out.replace(new RegExp("(?<![A-Za-z])"+regexEscape(from)+"(?![A-Za-z])","gi"),to);
-  }
-  return out.replace(/\s{2,}/g," ").replace(/\s+([,.;:?!])/g,"$1").trim();
-}
-
-function localizeGeoIndBulkV1(question:CanonicalQuestion, language:"hi"|"pa") {
-  if(!/^GEO-IND-001-CP(?:00[1-9]|01[013])-Q/.test(question.questionId)) return null;
-  const local=(source:string)=>polishGeoIndBulkTextV1(localizeText(source,language),language);
-  const stemBase=localizeNaturalStem(question.stem,language,"GEO-IND-001") ?? localizeText(question.stem,language);
-  const stem=polishGeoIndBulkTextV1(stemBase,language);
-  const options=Object.freeze(question.options.map(local));
-  const canonicalAnswer=options[question.correctIndex]!;
-  const explanation=local(question.explanation);
-  return Object.freeze({stem,options,canonicalAnswer,explanation});
-}
-
-
-function polishGeoAgrBulkTextV1(text:string, language:"hi"|"pa") {
-  const hi:[string,string][] = [
-    ["agriculture","कृषि"],["agricultural","कृषि"],["crop season","फसल ऋतु"],["crop seasons","फसल ऋतुएँ"],
-    ["kharif","खरीफ"],["rabi","रबी"],["zaid","जायद"],["monsoon crops","मानसूनी फसलें"],["winter crops","शीतकालीन फसलें"],
-    ["food crops","खाद्य फसलें"],["commercial crops","वाणिज्यिक फसलें"],["cash crops","नकदी फसलें"],["plantation crops","बागानी फसलें"],
-    ["cereals","अनाज"],["millets","मोटे अनाज"],["pulses","दलहन"],["oilseeds","तिलहन"],["horticulture","बागवानी"],
-    ["rice","चावल"],["paddy","धान"],["wheat","गेहूँ"],["maize","मक्का"],["jowar","ज्वार"],["bajra","बाजरा"],["ragi","रागी"],
-    ["gram","चना"],["tur","अरहर"],["arhar","अरहर"],["moong","मूंग"],["urad","उड़द"],["lentil","मसूर"],
-    ["groundnut","मूंगफली"],["mustard","सरसों"],["rapeseed","रेपसीड"],["sesame","तिल"],["soybean","सोयाबीन"],["sunflower","सूरजमुखी"],
-    ["sugarcane","गन्ना"],["cotton","कपास"],["jute","जूट"],["tea","चाय"],["coffee","कॉफी"],["rubber","रबर"],
-    ["coconut","नारियल"],["spices","मसाले"],["fruits","फल"],["vegetables","सब्जियाँ"],
-    ["irrigation","सिंचाई"],["canal irrigation","नहर सिंचाई"],["well irrigation","कुआँ सिंचाई"],["tube well","नलकूप"],["tank irrigation","टैंक सिंचाई"],
-    ["groundwater","भूजल"],["surface water","सतही जल"],["rainfed","वर्षा-आधारित"],["rain-fed","वर्षा-आधारित"],["irrigated","सिंचित"],
-    ["Green Revolution","हरित क्रांति"],["high-yielding varieties","उच्च उपज किस्में"],["HYV seeds","उच्च उपज बीज"],["fertilizers","उर्वरक"],["fertilizer","उर्वरक"],
-    ["pesticides","कीटनाशक"],["mechanisation","यंत्रीकरण"],["mechanization","यंत्रीकरण"],["farm machinery","कृषि मशीनरी"],
-    ["multiple cropping","बहुफसली खेती"],["crop rotation","फसल चक्र"],["mixed farming","मिश्रित खेती"],["subsistence farming","निर्वाह कृषि"],
-    ["commercial farming","वाणिज्यिक कृषि"],["intensive farming","गहन कृषि"],["extensive farming","विस्तृत कृषि"],
-    ["shifting cultivation","स्थानांतरित कृषि"],["plantation agriculture","बागानी कृषि"],["dry farming","शुष्क कृषि"],
-    ["soil fertility","मृदा उर्वरता"],["moisture","नमी"],["temperature","तापमान"],["rainfall","वर्षा"],["climate","जलवायु"],
-    ["black soil","काली मिट्टी"],["alluvial soil","जलोढ़ मिट्टी"],["red soil","लाल मिट्टी"],["laterite soil","लैटेराइट मिट्टी"],
-    ["Punjab","पंजाब"],["Haryana","हरियाणा"],["Uttar Pradesh","उत्तर प्रदेश"],["Madhya Pradesh","मध्य प्रदेश"],["Maharashtra","महाराष्ट्र"],
-    ["Gujarat","गुजरात"],["Rajasthan","राजस्थान"],["Karnataka","कर्नाटक"],["Tamil Nadu","तमिलनाडु"],["Kerala","केरल"],
-    ["West Bengal","पश्चिम बंगाल"],["Assam","असम"],["Odisha","ओडिशा"],["Bihar","बिहार"],["Andhra Pradesh","आंध्र प्रदेश"],["Telangana","तेलंगाना"],
-    ["Deccan plateau","दक्कन का पठार"],["northern plains","उत्तरी मैदान"],["coastal areas","तटीय क्षेत्र"],["deltaic regions","डेल्टाई क्षेत्र"],
-    ["procurement","सरकारी खरीद"],["minimum support price","न्यूनतम समर्थन मूल्य"],["MSP","एमएसपी"],["food security","खाद्य सुरक्षा"],
-    ["cold storage","शीत भंडारण"],["storage","भंडारण"],["market access","बाजार पहुँच"],["transport access","परिवहन पहुँच"],
-    ["yield","उपज"],["productivity","उत्पादकता"],["production","उत्पादन"],["acreage","कृषि क्षेत्रफल"],["cropping intensity","फसल तीव्रता"],
-    ["Which","कौन-सा"],["which","कौन-सा"],["What","क्या"],["what","क्या"],["Why","क्यों"],["why","क्यों"],["Where","कहाँ"],["where","कहाँ"],["When","कब"],["when","कब"],["How","कैसे"],["how","कैसे"],
-    ["the",""],["and","और"],["or","या"],["is","है"],["are","हैं"],["was","था"],["were","थे"],["does","करता है"],["do","करते हैं"],["did","किया"],
-    ["can","सकता है"],["could","सकता था"],["would","होगा"],["should","चाहिए"],["has","है"],["have","हैं"],["had","था"],
-    ["with","के साथ"],["from","से"],["into","में"],["for","के लिए"],["of","का"],["to","को"],["in","में"],["on","पर"],["at","पर"],["by","द्वारा"],["as","के रूप में"],
-    ["than","की तुलना में"],["that","कि"],["this","यह"],["these","ये"],["those","वे"],["most","सबसे"],["main","मुख्य"],["major","प्रमुख"],["only","केवल"],["correct","सही"],
-    ["statement","कथन"],["following","निम्नलिखित"]
-  ];
-  const pa:[string,string][] = [
-    ["agriculture","ਖੇਤੀਬਾੜੀ"],["agricultural","ਖੇਤੀਬਾੜੀ"],["crop season","ਫਸਲੀ ਰੁੱਤ"],["crop seasons","ਫਸਲੀ ਰੁੱਤਾਂ"],
-    ["kharif","ਖਰੀਫ"],["rabi","ਰਬੀ"],["zaid","ਜ਼ਾਇਦ"],["monsoon crops","ਮਾਨਸੂਨੀ ਫਸਲਾਂ"],["winter crops","ਸਰਦੀ ਦੀਆਂ ਫਸਲਾਂ"],
-    ["food crops","ਖਾਦ ਫਸਲਾਂ"],["commercial crops","ਵਪਾਰਕ ਫਸਲਾਂ"],["cash crops","ਨਕਦੀ ਫਸਲਾਂ"],["plantation crops","ਬਾਗਬਾਨੀ ਫਸਲਾਂ"],
-    ["cereals","ਅਨਾਜ"],["millets","ਮੋਟੇ ਅਨਾਜ"],["pulses","ਦਾਲਾਂ"],["oilseeds","ਤਿਲਹਨ"],["horticulture","ਬਾਗਬਾਨੀ"],
-    ["rice","ਚੌਲ"],["paddy","ਧਾਨ"],["wheat","ਕਣਕ"],["maize","ਮੱਕੀ"],["jowar","ਜਵਾਰ"],["bajra","ਬਾਜਰਾ"],["ragi","ਰਾਗੀ"],
-    ["gram","ਚਣਾ"],["tur","ਅਰਹਰ"],["arhar","ਅਰਹਰ"],["moong","ਮੂੰਗ"],["urad","ਉੜਦ"],["lentil","ਮਸਰ"],
-    ["groundnut","ਮੂੰਗਫਲੀ"],["mustard","ਸਰੋਂ"],["rapeseed","ਰੇਪਸੀਡ"],["sesame","ਤਿਲ"],["soybean","ਸੋਇਆਬੀਨ"],["sunflower","ਸੂਰਜਮੁਖੀ"],
-    ["sugarcane","ਗੰਨਾ"],["cotton","ਕਪਾਹ"],["jute","ਜੂਟ"],["tea","ਚਾਹ"],["coffee","ਕੌਫੀ"],["rubber","ਰਬਰ"],
-    ["coconut","ਨਾਰੀਅਲ"],["spices","ਮਸਾਲੇ"],["fruits","ਫਲ"],["vegetables","ਸਬਜ਼ੀਆਂ"],
-    ["irrigation","ਸਿੰਚਾਈ"],["canal irrigation","ਨਹਿਰ ਸਿੰਚਾਈ"],["well irrigation","ਖੂਹ ਸਿੰਚਾਈ"],["tube well","ਟਿਊਬਵੈੱਲ"],["tank irrigation","ਟੈਂਕ ਸਿੰਚਾਈ"],
-    ["groundwater","ਭੂਜਲ"],["surface water","ਸਤਹੀ ਪਾਣੀ"],["rainfed","ਵਰਖਾ-ਆਧਾਰਿਤ"],["rain-fed","ਵਰਖਾ-ਆਧਾਰਿਤ"],["irrigated","ਸਿੰਚਿਤ"],
-    ["Green Revolution","ਹਰੀ ਕ੍ਰਾਂਤੀ"],["high-yielding varieties","ਉੱਚ ਉਪਜ ਵਾਲੀਆਂ ਕਿਸਮਾਂ"],["HYV seeds","ਉੱਚ ਉਪਜ ਬੀਜ"],["fertilizers","ਖਾਦਾਂ"],["fertilizer","ਖਾਦ"],
-    ["pesticides","ਕੀਟਨਾਸ਼ਕ"],["mechanisation","ਮਸ਼ੀਨੀਕਰਨ"],["mechanization","ਮਸ਼ੀਨੀਕਰਨ"],["farm machinery","ਖੇਤੀ ਮਸ਼ੀਨਰੀ"],
-    ["multiple cropping","ਬਹੁ-ਫਸਲੀ ਖੇਤੀ"],["crop rotation","ਫਸਲ ਚੱਕਰ"],["mixed farming","ਮਿਸ਼ਰਤ ਖੇਤੀ"],["subsistence farming","ਜੀਵਿਕਾ ਖੇਤੀ"],
-    ["commercial farming","ਵਪਾਰਕ ਖੇਤੀ"],["intensive farming","ਗਹਿਰੀ ਖੇਤੀ"],["extensive farming","ਵਿਸਤ੍ਰਿਤ ਖੇਤੀ"],
-    ["shifting cultivation","ਝੂਮ ਖੇਤੀ"],["plantation agriculture","ਬਾਗਬਾਨੀ ਖੇਤੀ"],["dry farming","ਸੁੱਕੀ ਖੇਤੀ"],
-    ["soil fertility","ਮਿੱਟੀ ਦੀ ਉਪਜਾਊਪਣ"],["moisture","ਨਮੀ"],["temperature","ਤਾਪਮਾਨ"],["rainfall","ਵਰਖਾ"],["climate","ਜਲਵਾਯੂ"],
-    ["black soil","ਕਾਲੀ ਮਿੱਟੀ"],["alluvial soil","ਜਲੋਢ ਮਿੱਟੀ"],["red soil","ਲਾਲ ਮਿੱਟੀ"],["laterite soil","ਲੈਟਰਾਈਟ ਮਿੱਟੀ"],
-    ["Punjab","ਪੰਜਾਬ"],["Haryana","ਹਰਿਆਣਾ"],["Uttar Pradesh","ਉੱਤਰ ਪ੍ਰਦੇਸ਼"],["Madhya Pradesh","ਮੱਧ ਪ੍ਰਦੇਸ਼"],["Maharashtra","ਮਹਾਰਾਸ਼ਟਰ"],
-    ["Gujarat","ਗੁਜਰਾਤ"],["Rajasthan","ਰਾਜਸਥਾਨ"],["Karnataka","ਕਰਨਾਟਕ"],["Tamil Nadu","ਤਮਿਲਨਾਡੂ"],["Kerala","ਕੇਰਲ"],
-    ["West Bengal","ਪੱਛਮੀ ਬੰਗਾਲ"],["Assam","ਅਸਾਮ"],["Odisha","ਓਡੀਸ਼ਾ"],["Bihar","ਬਿਹਾਰ"],["Andhra Pradesh","ਆੰਧਰਾ ਪ੍ਰਦੇਸ਼"],["Telangana","ਤੇਲੰਗਾਨਾ"],
-    ["Deccan plateau","ਦੱਖਣ ਦਾ ਪਠਾਰ"],["northern plains","ਉੱਤਰੀ ਮੈਦਾਨ"],["coastal areas","ਤਟੀ ਖੇਤਰ"],["deltaic regions","ਡੈਲਟਾਈ ਖੇਤਰ"],
-    ["procurement","ਸਰਕਾਰੀ ਖਰੀਦ"],["minimum support price","ਘੱਟੋ-ਘੱਟ ਸਮਰਥਨ ਮੁੱਲ"],["MSP","ਐਮਐਸਪੀ"],["food security","ਖਾਦ ਸੁਰੱਖਿਆ"],
-    ["cold storage","ਠੰਢਾ ਭੰਡਾਰ"],["storage","ਭੰਡਾਰਣ"],["market access","ਬਾਜ਼ਾਰ ਪਹੁੰਚ"],["transport access","ਆਵਾਜਾਈ ਪਹੁੰਚ"],
-    ["yield","ਉਪਜ"],["productivity","ਉਤਪਾਦਕਤਾ"],["production","ਉਤਪਾਦਨ"],["acreage","ਖੇਤੀ ਖੇਤਰਫਲ"],["cropping intensity","ਫਸਲ ਤੀਬਰਤਾ"],
-    ["Which","ਕਿਹੜਾ"],["which","ਕਿਹੜਾ"],["What","ਕੀ"],["what","ਕੀ"],["Why","ਕਿਉਂ"],["why","ਕਿਉਂ"],["Where","ਕਿੱਥੇ"],["where","ਕਿੱਥੇ"],["When","ਕਦੋਂ"],["when","ਕਦੋਂ"],["How","ਕਿਵੇਂ"],["how","ਕਿਵੇਂ"],
-    ["the",""],["and","ਅਤੇ"],["or","ਜਾਂ"],["is","ਹੈ"],["are","ਹਨ"],["was","ਸੀ"],["were","ਸਨ"],["does","ਕਰਦਾ ਹੈ"],["do","ਕਰਦੇ ਹਨ"],["did","ਕੀਤਾ"],
-    ["can","ਸਕਦਾ ਹੈ"],["could","ਸਕਦਾ ਸੀ"],["would","ਹੋਵੇਗਾ"],["should","ਚਾਹੀਦਾ ਹੈ"],["has","ਹੈ"],["have","ਹਨ"],["had","ਸੀ"],
-    ["with","ਨਾਲ"],["from","ਤੋਂ"],["into","ਵਿੱਚ"],["for","ਲਈ"],["of","ਦਾ"],["to","ਨੂੰ"],["in","ਵਿੱਚ"],["on","ਉੱਤੇ"],["at","ਉੱਤੇ"],["by","ਦੁਆਰਾ"],["as","ਵਜੋਂ"],
-    ["than","ਨਾਲੋਂ"],["that","ਕਿ"],["this","ਇਹ"],["these","ਇਹ"],["those","ਉਹ"],["most","ਸਭ ਤੋਂ"],["main","ਮੁੱਖ"],["major","ਮੁੱਖ"],["only","ਕੇਵਲ"],["correct","ਸਹੀ"],
-    ["statement","ਕਥਨ"],["following","ਹੇਠ ਲਿਖੇ"]
-  ];
-  let out=text;
-  const pairs=language==="hi"?hi:pa;
-  for(const [from,to] of pairs.sort((a,b)=>b[0].length-a[0].length)){
-    out=out.replace(new RegExp("(?<![A-Za-z])"+regexEscape(from)+"(?![A-Za-z])","gi"),to);
-  }
-  return out.replace(/\s{2,}/g," ").replace(/\s+([,.;:?!])/g,"$1").trim();
-}
-
-function localizeGeoAgrBulkV1(question:CanonicalQuestion, language:"hi"|"pa") {
-  if(!/^GEO-AGR-001-CP00[1-5]-Q/.test(question.questionId)) return null;
-  const local=(source:string)=>polishGeoAgrBulkTextV1(localizeText(source,language),language);
-  const stemBase=localizeNaturalStem(question.stem,language,"GEO-AGR-001") ?? localizeText(question.stem,language);
-  const stem=polishGeoAgrBulkTextV1(stemBase,language);
-  const options=Object.freeze(question.options.map(local));
-  const canonicalAnswer=options[question.correctIndex]!;
-  const explanation=local(question.explanation);
-  return Object.freeze({stem,options,canonicalAnswer,explanation});
-}
-
-
 function polishGeoCliBulkTextV1(text:string, language:"hi"|"pa") {
   const hi:[string,string][] = [
     ["Indian monsoon","भारतीय मानसून"],["southwest monsoon","दक्षिण-पश्चिम मानसून"],["northeast monsoon","उत्तर-पूर्व मानसून"],
@@ -1724,6 +1461,16 @@ export function localizeIndianGeoQuestionV1(
     });
   }
 
+  // Per-question native translations take precedence over every generated path.
+  const native = localizeIndianGeoNativeV1(question, language);
+  if (native) return native;
+
+  for (const nativePackageId of ["GEO-IND-001", "GEO-AGR-001"] as const) {
+    if (question.questionId.startsWith(`${nativePackageId}-`)) {
+      throw new Error(`${nativePackageId} ${question.questionId}: no native ${language} translation`);
+    }
+  }
+
   if (packageId === "GEO-TRN-001") {
     const bulk = localizeGeoTrnBulkV1(question, language);
     if (bulk) return bulk;
@@ -1751,16 +1498,6 @@ export function localizeIndianGeoQuestionV1(
 
   if (packageId === "GEO-CLI-001") {
     const bulk = localizeGeoCliBulkV1(question, language);
-    if (bulk) return bulk;
-  }
-
-  if (packageId === "GEO-AGR-001") {
-    const bulk = localizeGeoAgrBulkV1(question, language);
-    if (bulk) return bulk;
-  }
-
-  if (packageId === "GEO-IND-001") {
-    const bulk = localizeGeoIndBulkV1(question, language);
     if (bulk) return bulk;
   }
 
@@ -1875,8 +1612,10 @@ export function auditIndianGeoLocalizationV1(
       if (language === "hi" && !/[\u0900-\u097F]/.test(localized.stem)) issues.push(`${q.questionId}:hi:NO_DEVANAGARI`);
       if (language === "pa" && !/[\u0A00-\u0A7F]/.test(localized.stem)) issues.push(`${q.questionId}:pa:NO_GURMUKHI`);
 
-      const stemResidue = residueCount(localized.stem);
-      const optionResidue = localized.options.reduce((sum, option) => sum + residueCount(option), 0);
+      // Apply strict residue checks to native candidates as each package migrates.
+      const countResidue = hasIndianGeoNativeRecordV1(q.questionId) ? indianGeoNativeResidueCountV1 : residueCount;
+      const stemResidue = countResidue(localized.stem);
+      const optionResidue = localized.options.reduce((sum, option) => sum + countResidue(option), 0);
       if (language === "hi") {
         hindiStemResidueCount += stemResidue;
         hindiOptionResidueCount += optionResidue;

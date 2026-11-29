@@ -1,4 +1,5 @@
 import { strict as assert } from "node:assert";
+import { localizeIndianGeoNativeV1 } from "../../knowledge-v1/indian-geography/native/indian-geo-native-v1";
 import { knowledgeV1QuestionStudioAdapter } from "./knowledge-v1-adapter";
 import {
   GEO_AGR_001_QUESTION_STUDIO_CORPUS_V1,
@@ -36,4 +37,20 @@ const cp = await knowledgeV1GeoAgr001QuestionStudioAdapterV1.generate({...req, c
 assert.equal(cp.questions.every(q => q.cpId === first.cpId), true);
 const hard = await knowledgeV1GeoAgr001QuestionStudioAdapterV1.generate({...req, difficulty:"Hard", count:4});
 assert.equal(hard.questions.every(q => q.difficulty === "Hard"), true);
-await assert.rejects(knowledgeV1GeoAgr001QuestionStudioAdapterV1.generate({...req, language:"hi"}), /English only/i);
+const corpusById = new Map(GEO_AGR_001_QUESTION_STUDIO_CORPUS_V1.map((question) => [question.questionId, question]));
+for (const language of ["hi", "pa"] as const) {
+  const localized = await knowledgeV1GeoAgr001QuestionStudioAdapterV1.generate({ ...req, language });
+  assert.deepEqual(localized.questions.map((question) => question.questionId), a.questions.map((question) => question.questionId));
+
+  for (const question of localized.questions) {
+    const canonical = corpusById.get(question.questionId ?? "");
+    assert.ok(canonical);
+    const native = localizeIndianGeoNativeV1(canonical, language);
+    assert.ok(native);
+    assert.equal(question.stem, native.stem);
+    assert.deepEqual(question.options, native.options);
+    assert.equal(question.explanation, native.explanation);
+    assert.equal(question.correctIndex, canonical.correctIndex);
+    assert.equal(question.canonicalAnswer, native.canonicalAnswer);
+  }
+}

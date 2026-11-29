@@ -36,4 +36,8 @@ const cp = await knowledgeV1GeoLoc001QuestionStudioAdapterV1.generate({...req, c
 assert.equal(cp.questions.every(q => q.cpId === first.cpId), true);
 const hard = await knowledgeV1GeoLoc001QuestionStudioAdapterV1.generate({...req, difficulty:"Hard", count:4});
 assert.equal(hard.questions.every(q => q.difficulty === "Hard"), true);
-await assert.rejects(knowledgeV1GeoLoc001QuestionStudioAdapterV1.generate({...req, language:"hi"}), /English only/i);
+for (const language of ["hi", "pa"] as const) {
+  const localized = await knowledgeV1GeoLoc001QuestionStudioAdapterV1.generate({...req, language});
+  assert.equal(localized.questions.length, req.count);
+  assert.equal(localized.questions.every(q => q.language === language), true);
+}
