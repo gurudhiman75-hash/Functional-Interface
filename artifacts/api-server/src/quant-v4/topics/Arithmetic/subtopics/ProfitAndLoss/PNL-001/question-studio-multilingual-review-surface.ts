@@ -91,6 +91,31 @@ function deriveNativeContextAliases(
   };
 }
 
+/**
+ * A final-answer template such as "{customerOverchargePercent}\\%" names the
+ * solved quantity, which the stem-derived canonical context does not contain.
+ * English resolves it through the dynamic runtime; here the canonical answer is
+ * the value that placeholder stands for, so bind it instead of leaking the raw
+ * "{name}" into the learner-facing boxed answer.
+ */
+function withFinalAnswerBindings(
+  finalAnswerLatex: string | undefined,
+  canonicalAnswer: string,
+  context: EditorialRenderContext,
+): EditorialRenderContext {
+  if (!finalAnswerLatex) return context;
+  const answerValue = String(canonicalAnswer)
+    .replace(/\$/g, "")
+    .replace(/\\?%/g, "")
+    .trim();
+  const bound: Record<string, unknown> = { ...context };
+  for (const match of finalAnswerLatex.matchAll(/\{([A-Za-z][A-Za-z0-9_]*)\}/g)) {
+    const key = match[1]!;
+    if (!(key in bound)) bound[key] = answerValue;
+  }
+  return bound as EditorialRenderContext;
+}
+
 export function buildPnl001LocalizedReviewSurface(
   qlId: string,
   language: Pnl001ReviewLanguage,
@@ -129,11 +154,15 @@ export function buildPnl001LocalizedReviewSurface(
     throw new Error(`${qlId} ${language}: Wave 03 native editorial entry is missing.`);
   }
 
-  const localizedContext = deriveNativeContextAliases(
-    qlId,
-    language,
-    toEditorialContext(
-      localizePnl001CanonicalContext(recovery.context, language),
+  const localizedContext = withFinalAnswerBindings(
+    nativeEntry.explanation.finalAnswerLatex,
+    canonical.answer,
+    deriveNativeContextAliases(
+      qlId,
+      language,
+      toEditorialContext(
+        localizePnl001CanonicalContext(recovery.context, language),
+      ),
     ),
   );
   const stem = renderLocalizedStructuredStemMarkdown(

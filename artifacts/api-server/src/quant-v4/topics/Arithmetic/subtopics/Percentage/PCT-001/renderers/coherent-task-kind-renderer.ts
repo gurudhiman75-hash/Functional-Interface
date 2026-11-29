@@ -52,9 +52,19 @@ const TASK_RELATION: Record<string, string> = {
   alloyComplement: "The second metal forms the percentage left after the stated metal percentage.",
 };
 
+// The legacy renderer may hand back math that still carries its own display
+// delimiters (e.g. "=$$6660$$"). Joining such pieces inside one outer $$...$$
+// wrapper produced "=$$6660$$$$", so strip every delimiter before joining.
+function stripMathDelimiters(value?: string) {
+  return String(value ?? "")
+    .replace(/\$\$/g, "")
+    .replace(/\\\(|\\\)|\\\[|\\\]/g, "")
+    .trim();
+}
+
 function joinWorking(left?: string, right?: string) {
-  const a = String(left ?? "").trim();
-  const b = String(right ?? "").trim();
+  const a = stripMathDelimiters(left);
+  const b = stripMathDelimiters(right);
   if (!a) return b;
   if (!b) return a;
   return b.startsWith("=") ? `${a}${b}` : `${a}\\quad ${b}`;

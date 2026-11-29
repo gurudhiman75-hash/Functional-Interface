@@ -438,7 +438,7 @@ D. Replace All
 #### Hindi
 
 #### 1. COM003-WORD-TABS-009 — EASY
-**Question:** काटें, कॉपी और पेस्ट कमांड किस Home टैबटैब समूह में होते हैं?
+**Question:** काटें, कॉपी और पेस्ट कमांड किस Home टैब समूह में होते हैं?
 
 A. Clipboard
 B. Font
@@ -450,7 +450,7 @@ D. संपादन
 **Trace:** COM003-WORD-TABS-009 · com003-word-home-clipboard
 
 #### 2. COM003-WORD-TABS-010 — EASY
-**Question:** एक चयन की स्वरूपण को दूसरी चयन पर कॉपी करने वाला Home टैबटैब उपकरण कौन-सा है?
+**Question:** एक चयन की स्वरूपण को दूसरी चयन पर कॉपी करने वाला Home टैब उपकरण कौन-सा है?
 
 A. Replace
 B. Format Painter
@@ -462,7 +462,7 @@ D. Translate
 **Trace:** COM003-WORD-TABS-010 · com003-word-home-format-painter
 
 #### 3. COM003-WORD-TABS-011 — EASY
-**Question:** Font नाम, आकार और अक्षर शैली बदलने वाला Home टैबटैब समूह कौन-सा है?
+**Question:** Font नाम, आकार और अक्षर शैली बदलने वाला Home टैब समूह कौन-सा है?
 
 A. Paragraph
 B. Clipboard
@@ -474,7 +474,7 @@ D. Font
 **Trace:** COM003-WORD-TABS-011 · com003-word-home-font-group
 
 #### 4. COM003-WORD-TABS-012 — EASY
-**Question:** Paragraph को बायाँ, केंद्रित, दायाँ या समायोजित करने वाला Home टैबटैब कमांड कौन-सा है?
+**Question:** Paragraph को बायाँ, केंद्रित, दायाँ या समायोजित करने वाला Home टैब कमांड कौन-सा है?
 
 A. Font Color
 B. Change Case
@@ -498,7 +498,7 @@ D. Borders
 **Trace:** COM003-WORD-TABS-013 · com003-word-home-bullets
 
 #### 6. COM003-WORD-TABS-014 — EASY
-**Question:** पाठ पर समन्वित स्वरूपण लागू करने वाला Home टैबटैब क्षेत्र कौन-सा है?
+**Question:** पाठ पर समन्वित स्वरूपण लागू करने वाला Home टैब क्षेत्र कौन-सा है?
 
 A. Clipboard
 B. Styles
@@ -510,7 +510,7 @@ D. आवाज़
 **Trace:** COM003-WORD-TABS-014 · com003-word-home-styles
 
 #### 7. COM003-WORD-TABS-015 — EASY
-**Question:** Word या वाक्यांश को बिना बदले ढूँढना करने वाला Home टैबटैब कमांड कौन-सा है?
+**Question:** Word या वाक्यांश को बिना बदले ढूँढना करने वाला Home टैब कमांड कौन-सा है?
 
 A. Replace
 B. चुनना सभी
@@ -522,7 +522,7 @@ D. Format Painter
 **Trace:** COM003-WORD-TABS-015 · com003-word-home-find
 
 #### 8. COM003-WORD-TABS-016 — MEDIUM
-**Question:** किस Home टैबटैब कमांड से शब्द या वाक्यांश की सभी मिलान उपस्थितियाँ बदली जाती हैं?
+**Question:** किस Home टैब कमांड से शब्द या वाक्यांश की सभी मिलान उपस्थितियाँ बदली जाती हैं?
 
 A. ढूँढना
 B. चुनना
@@ -536,7 +536,7 @@ D. Replace सभी
 #### Punjabi
 
 #### 1. COM003-WORD-TABS-009 — EASY
-**Question:** ਕੱਟੋ, ਕਾਪੀ ਅਤੇ ਪੇਸਟ ਕਮਾਂਡਾਂ ਕਿਹੜੇ Home ਟੈਬਟੈਬ ਸਮੂਹ ਵਿੱਚ ਹੁੰਦੇ ਹਨ?
+**Question:** ਕੱਟੋ, ਕਾਪੀ ਅਤੇ ਪੇਸਟ ਕਮਾਂਡਾਂ ਕਿਹੜੇ Home ਟੈਬ ਸਮੂਹ ਵਿੱਚ ਹੁੰਦੇ ਹਨ?
 
 A. Clipboard
 B. Font
@@ -548,7 +548,7 @@ D. ਸੋਧ
 **Trace:** COM003-WORD-TABS-009 · com003-word-home-clipboard
 
 #### 2. COM003-WORD-TABS-010 — EASY
-**Question:** ਇੱਕ ਚੋਣ ਦੀ ਸਜਾਵਟ ਨੂੰ ਦੂਜੀ ਚੋਣ ਉੱਤੇ ਕਾਪੀ ਕਰਨ ਵਾਲਾ Home ਟੈਬਟੈਬ ਸਾਧਨ ਕਿਹੜਾ ਹੈ?
+**Question:** ਇੱਕ ਚੋਣ ਦੀ ਸਜਾਵਟ ਨੂੰ ਦੂਜੀ ਚੋਣ ਉੱਤੇ ਕਾਪੀ ਕਰਨ ਵਾਲਾ Home ਟੈਬ ਸਾਧਨ ਕਿਹੜਾ ਹੈ?
 
 A. Replace
 B. Format Painter
@@ -560,7 +560,7 @@ D. Translate
 **Trace:** COM003-WORD-TABS-010 · com003-word-home-format-painter
 
 #### 3. COM003-WORD-TABS-011 — EASY
-**Question:** Font ਨਾਮ, ਆਕਾਰ ਅਤੇ ਅੱਖਰ ਸ਼ੈਲੀ ਬਦਲਣ ਵਾਲਾ Home ਟੈਬਟੈਬ ਸਮੂਹ ਕਿਹੜਾ ਹੈ?
+**Question:** Font ਨਾਮ, ਆਕਾਰ ਅਤੇ ਅੱਖਰ ਸ਼ੈਲੀ ਬਦਲਣ ਵਾਲਾ Home ਟੈਬ ਸਮੂਹ ਕਿਹੜਾ ਹੈ?
 
 A. Paragraph
 B. Clipboard
@@ -572,7 +572,7 @@ D. Font
 **Trace:** COM003-WORD-TABS-011 · com003-word-home-font-group
 
 #### 4. COM003-WORD-TABS-012 — EASY
-**Question:** Paragraph ਨੂੰ ਖੱਬਾ, ਕੇਂਦਰਿਤ, ਸੱਜਾ ਜਾਂ ਬਰਾਬਰ ਕਰਨ ਵਾਲਾ Home ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** Paragraph ਨੂੰ ਖੱਬਾ, ਕੇਂਦਰਿਤ, ਸੱਜਾ ਜਾਂ ਬਰਾਬਰ ਕਰਨ ਵਾਲਾ Home ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Font Color
 B. Change Case
@@ -596,7 +596,7 @@ D. Borders
 **Trace:** COM003-WORD-TABS-013 · com003-word-home-bullets
 
 #### 6. COM003-WORD-TABS-014 — EASY
-**Question:** ਲਿਖਤ ਉੱਤੇ ਸਮਨਵਿਤ ਸਜਾਵਟ ਲਾਗੂ ਕਰਨ ਵਾਲਾ Home ਟੈਬਟੈਬ ਖੇਤਰ ਕਿਹੜਾ ਹੈ?
+**Question:** ਲਿਖਤ ਉੱਤੇ ਸਮਨਵਿਤ ਸਜਾਵਟ ਲਾਗੂ ਕਰਨ ਵਾਲਾ Home ਟੈਬ ਖੇਤਰ ਕਿਹੜਾ ਹੈ?
 
 A. Clipboard
 B. Styles
@@ -608,7 +608,7 @@ D. ਆਵਾਜ਼
 **Trace:** COM003-WORD-TABS-014 · com003-word-home-styles
 
 #### 7. COM003-WORD-TABS-015 — EASY
-**Question:** Word ਜਾਂ ਵਾਕ-ਅੰਸ਼ ਨੂੰ ਬਦਲੇ ਬਿਨਾਂ ਲੱਭਣਾ ਕਰਨ ਵਾਲਾ Home ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** Word ਜਾਂ ਵਾਕ-ਅੰਸ਼ ਨੂੰ ਬਦਲੇ ਬਿਨਾਂ ਲੱਭਣਾ ਕਰਨ ਵਾਲਾ Home ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Replace
 B. ਚੁਣਨਾ ਸਾਰੇ
@@ -620,7 +620,7 @@ D. Format Painter
 **Trace:** COM003-WORD-TABS-015 · com003-word-home-find
 
 #### 8. COM003-WORD-TABS-016 — MEDIUM
-**Question:** ਕਿਹੜੇ Home ਟੈਬਟੈਬ ਕਮਾਂਡ ਨਾਲ ਸ਼ਬਦ ਜਾਂ ਵਾਕ-ਅੰਸ਼ ਦੀਆਂ ਸਾਰੀਆਂ ਮਿਲਾਨ ਮੌਜੂਦਗੀਆਂ ਬਦਲੀਆਂ ਜਾਂਦੀਆਂ ਹਨ?
+**Question:** ਕਿਹੜੇ Home ਟੈਬ ਕਮਾਂਡ ਨਾਲ ਸ਼ਬਦ ਜਾਂ ਵਾਕ-ਅੰਸ਼ ਦੀਆਂ ਸਾਰੀਆਂ ਮਿਲਾਨ ਮੌਜੂਦਗੀਆਂ ਬਦਲੀਆਂ ਜਾਂਦੀਆਂ ਹਨ?
 
 A. ਲੱਭਣਾ
 B. ਚੁਣਨਾ
@@ -734,7 +734,7 @@ D. Page Break
 #### Hindi
 
 #### 1. COM003-WORD-TABS-017 — EASY
-**Question:** पंक्तियाँ और स्तंभ में जानकारी व्यवस्थित करने वाला Insert टैबटैब सुविधा कौन-सा है?
+**Question:** पंक्तियाँ और स्तंभ में जानकारी व्यवस्थित करने वाला Insert टैब सुविधा कौन-सा है?
 
 A. तालिका
 B. WordArt
@@ -746,7 +746,7 @@ D. Equation
 **Trace:** COM003-WORD-TABS-017 · com003-word-insert-table
 
 #### 2. COM003-WORD-TABS-018 — EASY
-**Question:** Word दस्तावेज़ में फ़ोटो या अन्य चित्र जोड़ने वाला Insert टैबटैब सुविधा कौन-सा है?
+**Question:** Word दस्तावेज़ में फ़ोटो या अन्य चित्र जोड़ने वाला Insert टैब सुविधा कौन-सा है?
 
 A. Chart
 B. Pictures
@@ -758,7 +758,7 @@ D. Caption
 **Trace:** COM003-WORD-TABS-018 · com003-word-insert-picture
 
 #### 3. COM003-WORD-TABS-019 — EASY
-**Question:** पहले से तैयार पंक्तियाँ, तीर और ज्यामितीय वस्तुएँ जोड़ने वाला Insert टैबटैब सुविधा कौन-सा है?
+**Question:** पहले से तैयार पंक्तियाँ, तीर और ज्यामितीय वस्तुएँ जोड़ने वाला Insert टैब सुविधा कौन-सा है?
 
 A. शीर्षलेख
 B. Symbol
@@ -770,7 +770,7 @@ D. पृष्ठ Number
 **Trace:** COM003-WORD-TABS-019 · com003-word-insert-shapes
 
 #### 4. COM003-WORD-TABS-020 — EASY
-**Question:** प्रक्रिया या पदानुक्रम को दृश्य रूप से प्रस्तुत करना करने के लिए कौन-सा Insert टैबटैब सुविधा बना है?
+**Question:** प्रक्रिया या पदानुक्रम को दृश्य रूप से प्रस्तुत करना करने के लिए कौन-सा Insert टैब सुविधा बना है?
 
 A. तालिका
 B. पृष्ठ विराम
@@ -794,7 +794,7 @@ D. दृश्य टैब
 **Trace:** COM003-WORD-TABS-021 · com003-word-insert-header-footer
 
 #### 6. COM003-WORD-TABS-022 — EASY
-**Question:** दस्तावेज़ में पृष्ठ संख्याएँ जोड़ने वाला Insert टैबटैब कमांड कौन-सा है?
+**Question:** दस्तावेज़ में पृष्ठ संख्याएँ जोड़ने वाला Insert टैब कमांड कौन-सा है?
 
 A. Caption
 B. पृष्ठ Number
@@ -806,7 +806,7 @@ D. Text Box
 **Trace:** COM003-WORD-TABS-022 · com003-word-insert-page-number
 
 #### 7. COM003-WORD-TABS-023 — EASY
-**Question:** वेबपृष्ठ या अन्य स्थान का क्लिक करने योग्य लिंक बनाने वाला Insert टैबटैब सुविधा कौन-सा है?
+**Question:** वेबपृष्ठ या अन्य स्थान का क्लिक करने योग्य लिंक बनाने वाला Insert टैब सुविधा कौन-सा है?
 
 A. Equation
 B. Symbol
@@ -818,7 +818,7 @@ D. स्क्रीनशॉट
 **Trace:** COM003-WORD-TABS-023 · com003-word-insert-hyperlink
 
 #### 8. COM003-WORD-TABS-024 — EASY
-**Question:** निम्नलिखित सामग्री को नए पृष्ठ पर शुरू करने वाला Insert टैबटैब कमांड कौन-सा है?
+**Question:** निम्नलिखित सामग्री को नए पृष्ठ पर शुरू करने वाला Insert टैब कमांड कौन-सा है?
 
 A. Section
 B. स्तंभ
@@ -832,7 +832,7 @@ D. पृष्ठ विराम
 #### Punjabi
 
 #### 1. COM003-WORD-TABS-017 — EASY
-**Question:** ਕਤਾਰਾਂ ਅਤੇ ਕਾਲਮ ਵਿੱਚ ਜਾਣਕਾਰੀ व्यवस्थित ਕਰਨ ਵਾਲਾ Insert ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਕਤਾਰਾਂ ਅਤੇ ਕਾਲਮ ਵਿੱਚ ਜਾਣਕਾਰੀ व्यवस्थित ਕਰਨ ਵਾਲਾ Insert ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. ਟੇਬਲ
 B. WordArt
@@ -844,7 +844,7 @@ D. Equation
 **Trace:** COM003-WORD-TABS-017 · com003-word-insert-table
 
 #### 2. COM003-WORD-TABS-018 — EASY
-**Question:** Word ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਤਸਵੀਰ ਜਾਂ ਹੋਰ ਤਸਵੀਰ ਜੋੜਨ ਵਾਲਾ Insert ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** Word ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਤਸਵੀਰ ਜਾਂ ਹੋਰ ਤਸਵੀਰ ਜੋੜਨ ਵਾਲਾ Insert ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. Chart
 B. Pictures
@@ -856,7 +856,7 @@ D. Caption
 **Trace:** COM003-WORD-TABS-018 · com003-word-insert-picture
 
 #### 3. COM003-WORD-TABS-019 — EASY
-**Question:** ਪਹਿਲਾਂ ਤੋਂ ਤਿਆਰ ਲਾਈਨਾਂ, ਤੀਰ ਅਤੇ ਜਿਆਮਿਤੀ ਵਸਤੂਆਂ ਜੋੜਨ ਵਾਲਾ Insert ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਪਹਿਲਾਂ ਤੋਂ ਤਿਆਰ ਲਾਈਨਾਂ, ਤੀਰ ਅਤੇ ਜਿਆਮਿਤੀ ਵਸਤੂਆਂ ਜੋੜਨ ਵਾਲਾ Insert ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. ਉੱਪਰਲਾ ਸਿਰਲੇਖ
 B. Symbol
@@ -868,7 +868,7 @@ D. ਪੰਨਾ Number
 **Trace:** COM003-WORD-TABS-019 · com003-word-insert-shapes
 
 #### 4. COM003-WORD-TABS-020 — EASY
-**Question:** ਪ੍ਰਕਿਰਿਆ ਜਾਂ ਪਦਾਨੁਕ੍ਰਮ ਨੂੰ ਦ੍ਰਿਸ਼ਟੀਗਤ ਤੌਰ ਉੱਤੇ ਪੇਸ਼ ਕਰਨਾ ਕਰਨ ਲਈ ਕਿਹੜਾ Insert ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਬਣਿਆ ਹੈ?
+**Question:** ਪ੍ਰਕਿਰਿਆ ਜਾਂ ਪਦਾਨੁਕ੍ਰਮ ਨੂੰ ਦ੍ਰਿਸ਼ਟੀਗਤ ਤੌਰ ਉੱਤੇ ਪੇਸ਼ ਕਰਨਾ ਕਰਨ ਲਈ ਕਿਹੜਾ Insert ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਬਣਿਆ ਹੈ?
 
 A. ਟੇਬਲ
 B. ਪੰਨਾ ਵਿਰਾਮ
@@ -892,7 +892,7 @@ D. ਦ੍ਰਿਸ਼ ਟੈਬ
 **Trace:** COM003-WORD-TABS-021 · com003-word-insert-header-footer
 
 #### 6. COM003-WORD-TABS-022 — EASY
-**Question:** ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਪੰਨਾ ਅੰਕ ਜੋੜਨ ਵਾਲਾ Insert ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਪੰਨਾ ਅੰਕ ਜੋੜਨ ਵਾਲਾ Insert ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Caption
 B. ਪੰਨਾ Number
@@ -904,7 +904,7 @@ D. Text Box
 **Trace:** COM003-WORD-TABS-022 · com003-word-insert-page-number
 
 #### 7. COM003-WORD-TABS-023 — EASY
-**Question:** ਵੈੱਬਪੰਨਾ ਜਾਂ ਹੋਰ ਥਾਂ ਦਾ ਕਲਿੱਕ ਕਰਨ ਯੋਗ ਲਿੰਕ ਬਣਾਉਣ ਵਾਲਾ Insert ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਵੈੱਬਪੰਨਾ ਜਾਂ ਹੋਰ ਥਾਂ ਦਾ ਕਲਿੱਕ ਕਰਨ ਯੋਗ ਲਿੰਕ ਬਣਾਉਣ ਵਾਲਾ Insert ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. Equation
 B. Symbol
@@ -916,7 +916,7 @@ D. ਸਕ੍ਰੀਨਸ਼ਾਟ
 **Trace:** COM003-WORD-TABS-023 · com003-word-insert-hyperlink
 
 #### 8. COM003-WORD-TABS-024 — EASY
-**Question:** ਹੇਠ ਲਿਖਿਆ ਸਮੱਗਰੀ ਨੂੰ ਨਵੇਂ ਪੰਨਾ ਉੱਤੇ ਸ਼ੁਰੂ ਕਰਨ ਵਾਲਾ Insert ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਹੇਠ ਲਿਖਿਆ ਸਮੱਗਰੀ ਨੂੰ ਨਵੇਂ ਪੰਨਾ ਉੱਤੇ ਸ਼ੁਰੂ ਕਰਨ ਵਾਲਾ Insert ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Section
 B. ਕਾਲਮ
@@ -1030,7 +1030,7 @@ D. Effects
 #### Hindi
 
 #### 1. COM003-WORD-TABS-025 — EASY
-**Question:** दस्तावेज़ को समन्वित समग्र दिखना देने वाला डिज़ाइन टैबटैब सुविधा कौन-सा है?
+**Question:** दस्तावेज़ को समन्वित समग्र दिखना देने वाला डिज़ाइन टैब सुविधा कौन-सा है?
 
 A. Themes
 B. हाशिये
@@ -1042,7 +1042,7 @@ D. Mail Merge
 **Trace:** COM003-WORD-TABS-025 · com003-word-design-themes
 
 #### 2. COM003-WORD-TABS-026 — EASY
-**Question:** थीम द्वारा उपयोग किए गए समन्वित रंग निर्धारित करना को बदलने वाला डिज़ाइन टैबटैब विकल्प कौन-सा है?
+**Question:** थीम द्वारा उपयोग किए गए समन्वित रंग निर्धारित करना को बदलने वाला डिज़ाइन टैब विकल्प कौन-सा है?
 
 A. Effects
 B. Colors
@@ -1054,7 +1054,7 @@ D. Indent
 **Trace:** COM003-WORD-TABS-026 · com003-word-design-theme-colors
 
 #### 3. COM003-WORD-TABS-027 — EASY
-**Question:** समन्वित शीर्षक और मुख्य भाग फ़ॉन्ट निर्धारित करना बदलने वाला डिज़ाइन टैबटैब विकल्प कौन-सा है?
+**Question:** समन्वित शीर्षक और मुख्य भाग फ़ॉन्ट निर्धारित करना बदलने वाला डिज़ाइन टैब विकल्प कौन-सा है?
 
 A. Page Color
 B. Watermark
@@ -1066,7 +1066,7 @@ D. Page Borders
 **Trace:** COM003-WORD-TABS-027 · com003-word-design-theme-fonts
 
 #### 4. COM003-WORD-TABS-028 — EASY
-**Question:** दस्तावेज़ सामग्री के पीछे हल्का पाठ या चित्र रखने वाला डिज़ाइन टैबटैब सुविधा कौन-सा है?
+**Question:** दस्तावेज़ सामग्री के पीछे हल्का पाठ या चित्र रखने वाला डिज़ाइन टैब सुविधा कौन-सा है?
 
 A. Page Color
 B. Themes
@@ -1078,7 +1078,7 @@ D. Watermark
 **Trace:** COM003-WORD-TABS-028 · com003-word-design-watermark
 
 #### 5. COM003-WORD-TABS-029 — EASY
-**Question:** पृष्ठ के चारों ओर सीमा जोड़ने वाला डिज़ाइन टैबटैब कमांड कौन-सा है?
+**Question:** पृष्ठ के चारों ओर सीमा जोड़ने वाला डिज़ाइन टैब कमांड कौन-सा है?
 
 A. Page Borders
 B. Paragraph अंतराल
@@ -1090,7 +1090,7 @@ D. विराम
 **Trace:** COM003-WORD-TABS-029 · com003-word-design-page-borders
 
 #### 6. COM003-WORD-TABS-030 — EASY
-**Question:** दस्तावेज़ पृष्ठ का पृष्ठभूमि रंग बदलने वाला डिज़ाइन टैबटैब सुविधा कौन-सा है?
+**Question:** दस्तावेज़ पृष्ठ का पृष्ठभूमि रंग बदलने वाला डिज़ाइन टैब सुविधा कौन-सा है?
 
 A. Font Color
 B. Page Color
@@ -1102,7 +1102,7 @@ D. छायांकन
 **Trace:** COM003-WORD-TABS-030 · com003-word-design-page-color
 
 #### 7. COM003-WORD-TABS-031 — MEDIUM
-**Question:** दस्तावेज़ में अनुच्छेद के बीच समग्र अंतराल बदलने वाला डिज़ाइन टैबटैब विकल्प कौन-सा है?
+**Question:** दस्तावेज़ में अनुच्छेद के बीच समग्र अंतराल बदलने वाला डिज़ाइन टैब विकल्प कौन-सा है?
 
 A. Page Borders
 B. Effects
@@ -1114,7 +1114,7 @@ D. Watermark
 **Trace:** COM003-WORD-TABS-031 · com003-word-design-paragraph-spacing
 
 #### 8. COM003-WORD-TABS-032 — MEDIUM
-**Question:** दस्तावेज़ थीम के समन्वित दृश्य प्रभाव बदलने वाला डिज़ाइन टैबटैब विकल्प कौन-सा है?
+**Question:** दस्तावेज़ थीम के समन्वित दृश्य प्रभाव बदलने वाला डिज़ाइन टैब विकल्प कौन-सा है?
 
 A. हाशिये
 B. पाद-टिप्पणियाँ
@@ -1128,7 +1128,7 @@ D. Effects
 #### Punjabi
 
 #### 1. COM003-WORD-TABS-025 — EASY
-**Question:** ਦਸਤਾਵੇਜ਼ ਨੂੰ ਸਮਨਵਿਤ ਕੁੱਲ ਦਿੱਖ ਦੇਣ ਵਾਲਾ ਡਿਜ਼ਾਈਨ ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਦਸਤਾਵੇਜ਼ ਨੂੰ ਸਮਨਵਿਤ ਕੁੱਲ ਦਿੱਖ ਦੇਣ ਵਾਲਾ ਡਿਜ਼ਾਈਨ ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. Themes
 B. ਹਾਸ਼ੀਏ
@@ -1140,7 +1140,7 @@ D. Mail Merge
 **Trace:** COM003-WORD-TABS-025 · com003-word-design-themes
 
 #### 2. COM003-WORD-TABS-026 — EASY
-**Question:** ਥੀਮ ਵੱਲੋਂ ਵਰਤੇ ਸਮਨਵਿਤ ਰੰਗ ਨਿਰਧਾਰਤ ਕਰਨਾ ਨੂੰ ਬਦਲਣ ਵਾਲਾ ਡਿਜ਼ਾਈਨ ਟੈਬਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
+**Question:** ਥੀਮ ਵੱਲੋਂ ਵਰਤੇ ਸਮਨਵਿਤ ਰੰਗ ਨਿਰਧਾਰਤ ਕਰਨਾ ਨੂੰ ਬਦਲਣ ਵਾਲਾ ਡਿਜ਼ਾਈਨ ਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
 
 A. Effects
 B. Colors
@@ -1152,7 +1152,7 @@ D. Indent
 **Trace:** COM003-WORD-TABS-026 · com003-word-design-theme-colors
 
 #### 3. COM003-WORD-TABS-027 — EASY
-**Question:** ਸਮਨਵਿਤ ਸਿਰਲੇਖ ਅਤੇ ਮੁੱਖ ਭਾਗ ਫੌਂਟ ਨਿਰਧਾਰਤ ਕਰਨਾ ਬਦਲਣ ਵਾਲਾ ਡਿਜ਼ਾਈਨ ਟੈਬਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
+**Question:** ਸਮਨਵਿਤ ਸਿਰਲੇਖ ਅਤੇ ਮੁੱਖ ਭਾਗ ਫੌਂਟ ਨਿਰਧਾਰਤ ਕਰਨਾ ਬਦਲਣ ਵਾਲਾ ਡਿਜ਼ਾਈਨ ਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
 
 A. Page Color
 B. Watermark
@@ -1164,7 +1164,7 @@ D. Page Borders
 **Trace:** COM003-WORD-TABS-027 · com003-word-design-theme-fonts
 
 #### 4. COM003-WORD-TABS-028 — EASY
-**Question:** ਦਸਤਾਵੇਜ਼ ਸਮੱਗਰੀ ਦੇ ਪਿੱਛੇ ਹਲਕਾ ਲਿਖਤ ਜਾਂ ਤਸਵੀਰ ਰੱਖਣ ਵਾਲਾ ਡਿਜ਼ਾਈਨ ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਦਸਤਾਵੇਜ਼ ਸਮੱਗਰੀ ਦੇ ਪਿੱਛੇ ਹਲਕਾ ਲਿਖਤ ਜਾਂ ਤਸਵੀਰ ਰੱਖਣ ਵਾਲਾ ਡਿਜ਼ਾਈਨ ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. Page Color
 B. Themes
@@ -1176,7 +1176,7 @@ D. Watermark
 **Trace:** COM003-WORD-TABS-028 · com003-word-design-watermark
 
 #### 5. COM003-WORD-TABS-029 — EASY
-**Question:** ਪੰਨਾ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਕਿਨਾਰਾ ਜੋੜਨ ਵਾਲਾ ਡਿਜ਼ਾਈਨ ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਪੰਨਾ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਕਿਨਾਰਾ ਜੋੜਨ ਵਾਲਾ ਡਿਜ਼ਾਈਨ ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Page Borders
 B. Paragraph ਫ਼ਾਸਲਾ
@@ -1188,7 +1188,7 @@ D. ਵਿਰਾਮ
 **Trace:** COM003-WORD-TABS-029 · com003-word-design-page-borders
 
 #### 6. COM003-WORD-TABS-030 — EASY
-**Question:** ਦਸਤਾਵੇਜ਼ ਪੰਨੇ ਦਾ ਪਿਛੋਕੜ ਰੰਗ ਬਦਲਣ ਵਾਲਾ ਡਿਜ਼ਾਈਨ ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਦਸਤਾਵੇਜ਼ ਪੰਨੇ ਦਾ ਪਿਛੋਕੜ ਰੰਗ ਬਦਲਣ ਵਾਲਾ ਡਿਜ਼ਾਈਨ ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. Font Color
 B. Page Color
@@ -1200,7 +1200,7 @@ D. ਛਾਂਵ
 **Trace:** COM003-WORD-TABS-030 · com003-word-design-page-color
 
 #### 7. COM003-WORD-TABS-031 — MEDIUM
-**Question:** ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਪੈਰਾਗ੍ਰਾਫ ਵਿਚਕਾਰ ਕੁੱਲ ਫ਼ਾਸਲਾ ਬਦਲਣ ਵਾਲਾ ਡਿਜ਼ਾਈਨ ਟੈਬਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
+**Question:** ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਪੈਰਾਗ੍ਰਾਫ ਵਿਚਕਾਰ ਕੁੱਲ ਫ਼ਾਸਲਾ ਬਦਲਣ ਵਾਲਾ ਡਿਜ਼ਾਈਨ ਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
 
 A. Page Borders
 B. Effects
@@ -1212,7 +1212,7 @@ D. Watermark
 **Trace:** COM003-WORD-TABS-031 · com003-word-design-paragraph-spacing
 
 #### 8. COM003-WORD-TABS-032 — MEDIUM
-**Question:** ਦਸਤਾਵੇਜ਼ ਥੀਮ ਦੇ ਸਮਨਵਿਤ ਦ੍ਰਿਸ਼ ਪ੍ਰਭਾਵ ਬਦਲਣ ਵਾਲਾ ਡਿਜ਼ਾਈਨ ਟੈਬਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
+**Question:** ਦਸਤਾਵੇਜ਼ ਥੀਮ ਦੇ ਸਮਨਵਿਤ ਦ੍ਰਿਸ਼ ਪ੍ਰਭਾਵ ਬਦਲਣ ਵਾਲਾ ਡਿਜ਼ਾਈਨ ਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
 
 A. ਹਾਸ਼ੀਏ
 B. ਫੁਟਨੋਟ
@@ -1326,7 +1326,7 @@ D. Spacing
 #### Hindi
 
 #### 1. COM003-WORD-TABS-033 — EASY
-**Question:** पृष्ठ किनारे और दस्तावेज़ सामग्री के बीच रिक्त स्थान नियंत्रित करने वाला Layout टैबटैब सुविधा कौन-सा है?
+**Question:** पृष्ठ किनारे और दस्तावेज़ सामग्री के बीच रिक्त स्थान नियंत्रित करने वाला Layout टैब सुविधा कौन-सा है?
 
 A. हाशिये
 B. Themes
@@ -1338,7 +1338,7 @@ D. Comments
 **Trace:** COM003-WORD-TABS-033 · com003-word-layout-margins
 
 #### 2. COM003-WORD-TABS-034 — EASY
-**Question:** पृष्ठ को पोर्ट्रेट और लैंडस्केप के बीच बदलने वाला Layout टैबटैब कमांड कौन-सा है?
+**Question:** पृष्ठ को पोर्ट्रेट और लैंडस्केप के बीच बदलने वाला Layout टैब कमांड कौन-सा है?
 
 A. आकार
 B. Orientation
@@ -1350,7 +1350,7 @@ D. Indent
 **Trace:** COM003-WORD-TABS-034 · com003-word-layout-orientation
 
 #### 3. COM003-WORD-TABS-035 — EASY
-**Question:** एक4 या अक्षर जैसी कागज़ आकार चुनने वाला Layout टैबटैब विकल्प कौन-सा है?
+**Question:** एक4 या अक्षर जैसी कागज़ आकार चुनने वाला Layout टैब विकल्प कौन-सा है?
 
 A. हाशिये
 B. विराम
@@ -1362,7 +1362,7 @@ D. पंक्ति संख्याएँ
 **Trace:** COM003-WORD-TABS-035 · com003-word-layout-paper-size
 
 #### 4. COM003-WORD-TABS-036 — EASY
-**Question:** पाठ को समाचार-पत्र शैली ऊर्ध्वाधर अनुभाग में बाँटने वाला Layout टैबटैब सुविधा कौन-सा है?
+**Question:** पाठ को समाचार-पत्र शैली ऊर्ध्वाधर अनुभाग में बाँटने वाला Layout टैब सुविधा कौन-सा है?
 
 A. Orientation
 B. हाइफ़नेशन
@@ -1374,7 +1374,7 @@ D. स्तंभ
 **Trace:** COM003-WORD-TABS-036 · com003-word-layout-columns
 
 #### 5. COM003-WORD-TABS-037 — MEDIUM
-**Question:** एक दस्तावेज़ के अलग भाग में अलग पृष्ठ सेटिंग्स देने वाला Layout टैबटैब सुविधा कौन-सा है?
+**Question:** एक दस्तावेज़ के अलग भाग में अलग पृष्ठ सेटिंग्स देने वाला Layout टैब सुविधा कौन-सा है?
 
 A. Section विराम
 B. Themes
@@ -1386,7 +1386,7 @@ D. Styles
 **Trace:** COM003-WORD-TABS-037 · com003-word-layout-section-break
 
 #### 6. COM003-WORD-TABS-038 — EASY
-**Question:** पाठ की पंक्तियाँ के पास संख्याएँ दिखाने वाला Layout टैबटैब कमांड कौन-सा है?
+**Question:** पाठ की पंक्तियाँ के पास संख्याएँ दिखाने वाला Layout टैब कमांड कौन-सा है?
 
 A. स्तंभ
 B. पंक्ति संख्याएँ
@@ -1398,7 +1398,7 @@ D. आकार
 **Trace:** COM003-WORD-TABS-038 · com003-word-layout-line-numbers
 
 #### 7. COM003-WORD-TABS-039 — MEDIUM
-**Question:** Paragraph को हाशिया से अंदर ले जाने वाली Layout टैबटैब अनुच्छेद सेटिंग कौन-सी है?
+**Question:** Paragraph को हाशिया से अंदर ले जाने वाली Layout टैब अनुच्छेद सेटिंग कौन-सी है?
 
 A. Orientation
 B. आकार
@@ -1410,7 +1410,7 @@ D. Watermark
 **Trace:** COM003-WORD-TABS-039 · com003-word-layout-paragraph-indent
 
 #### 8. COM003-WORD-TABS-040 — MEDIUM
-**Question:** Paragraph से पहले या बाद का स्थान बदलने वाली Layout टैबटैब अनुच्छेद सेटिंग कौन-सी है?
+**Question:** Paragraph से पहले या बाद का स्थान बदलने वाली Layout टैब अनुच्छेद सेटिंग कौन-सी है?
 
 A. स्तंभ
 B. आकार
@@ -1424,7 +1424,7 @@ D. अंतराल
 #### Punjabi
 
 #### 1. COM003-WORD-TABS-033 — EASY
-**Question:** ਪੰਨਾ ਕਿਨਾਰੇ ਅਤੇ ਦਸਤਾਵੇਜ਼ ਸਮੱਗਰੀ ਵਿਚਕਾਰ ਖਾਲੀ ਥਾਂ ਨੂੰ ਨਿਯੰਤਰਿਤ ਕਰਨ ਵਾਲਾ Layout ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਪੰਨਾ ਕਿਨਾਰੇ ਅਤੇ ਦਸਤਾਵੇਜ਼ ਸਮੱਗਰੀ ਵਿਚਕਾਰ ਖਾਲੀ ਥਾਂ ਨੂੰ ਨਿਯੰਤਰਿਤ ਕਰਨ ਵਾਲਾ Layout ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. ਹਾਸ਼ੀਏ
 B. Themes
@@ -1436,7 +1436,7 @@ D. Comments
 **Trace:** COM003-WORD-TABS-033 · com003-word-layout-margins
 
 #### 2. COM003-WORD-TABS-034 — EASY
-**Question:** ਪੰਨਾ ਨੂੰ ਪੋਰਟਰੇਟ ਅਤੇ ਲੈਂਡਸਕੇਪ ਵਿਚਕਾਰ ਬਦਲਣ ਵਾਲਾ Layout ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਪੰਨਾ ਨੂੰ ਪੋਰਟਰੇਟ ਅਤੇ ਲੈਂਡਸਕੇਪ ਵਿਚਕਾਰ ਬਦਲਣ ਵਾਲਾ Layout ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. ਆਕਾਰ
 B. Orientation
@@ -1448,7 +1448,7 @@ D. Indent
 **Trace:** COM003-WORD-TABS-034 · com003-word-layout-orientation
 
 #### 3. COM003-WORD-TABS-035 — EASY
-**Question:** ਇੱਕ4 ਜਾਂ ਅੱਖਰ ਵਰਗੀ ਕਾਗਜ਼ ਆਕਾਰ ਚੁਣਨ ਵਾਲਾ Layout ਟੈਬਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
+**Question:** ਇੱਕ4 ਜਾਂ ਅੱਖਰ ਵਰਗੀ ਕਾਗਜ਼ ਆਕਾਰ ਚੁਣਨ ਵਾਲਾ Layout ਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
 
 A. ਹਾਸ਼ੀਏ
 B. ਵਿਰਾਮ
@@ -1460,7 +1460,7 @@ D. ਲਾਈਨ ਅੰਕ
 **Trace:** COM003-WORD-TABS-035 · com003-word-layout-paper-size
 
 #### 4. COM003-WORD-TABS-036 — EASY
-**Question:** ਲਿਖਤ ਨੂੰ ਅਖ਼ਬਾਰ ਸ਼ੈਲੀ ਲੰਬਕਾਰੀ ਭਾਗ ਵਿੱਚ ਵੰਡਣ ਵਾਲਾ Layout ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਲਿਖਤ ਨੂੰ ਅਖ਼ਬਾਰ ਸ਼ੈਲੀ ਲੰਬਕਾਰੀ ਭਾਗ ਵਿੱਚ ਵੰਡਣ ਵਾਲਾ Layout ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. Orientation
 B. ਹਾਈਫ਼ਨੇਸ਼ਨ
@@ -1472,7 +1472,7 @@ D. ਕਾਲਮ
 **Trace:** COM003-WORD-TABS-036 · com003-word-layout-columns
 
 #### 5. COM003-WORD-TABS-037 — MEDIUM
-**Question:** ਇੱਕ ਦਸਤਾਵੇਜ਼ ਦੇ ਵੱਖਰੇ ਹਿੱਸੇ ਵਿੱਚ ਵੱਖਰੀਆਂ ਪੰਨਾ ਸੈਟਿੰਗਾਂ ਦੇਣ ਵਾਲਾ Layout ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਇੱਕ ਦਸਤਾਵੇਜ਼ ਦੇ ਵੱਖਰੇ ਹਿੱਸੇ ਵਿੱਚ ਵੱਖਰੀਆਂ ਪੰਨਾ ਸੈਟਿੰਗਾਂ ਦੇਣ ਵਾਲਾ Layout ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. Section ਵਿਰਾਮ
 B. Themes
@@ -1484,7 +1484,7 @@ D. Styles
 **Trace:** COM003-WORD-TABS-037 · com003-word-layout-section-break
 
 #### 6. COM003-WORD-TABS-038 — EASY
-**Question:** ਲਿਖਤ ਦੀਆਂ ਲਾਈਨਾਂ ਦੇ ਕੋਲ ਅੰਕ ਦਿਖਾਉਣ ਵਾਲਾ Layout ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਲਿਖਤ ਦੀਆਂ ਲਾਈਨਾਂ ਦੇ ਕੋਲ ਅੰਕ ਦਿਖਾਉਣ ਵਾਲਾ Layout ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. ਕਾਲਮ
 B. ਲਾਈਨ ਅੰਕ
@@ -1496,7 +1496,7 @@ D. ਆਕਾਰ
 **Trace:** COM003-WORD-TABS-038 · com003-word-layout-line-numbers
 
 #### 7. COM003-WORD-TABS-039 — MEDIUM
-**Question:** Paragraph ਨੂੰ ਹਾਸ਼ੀਆ ਤੋਂ ਅੰਦਰ ਲੈ ਜਾਣ ਵਾਲੀ Layout ਟੈਬਟੈਬ ਪੈਰਾਗ੍ਰਾਫ ਸੈਟਿੰਗ ਕਿਹੜੀ ਹੈ?
+**Question:** Paragraph ਨੂੰ ਹਾਸ਼ੀਆ ਤੋਂ ਅੰਦਰ ਲੈ ਜਾਣ ਵਾਲੀ Layout ਟੈਬ ਪੈਰਾਗ੍ਰਾਫ ਸੈਟਿੰਗ ਕਿਹੜੀ ਹੈ?
 
 A. Orientation
 B. ਆਕਾਰ
@@ -1508,7 +1508,7 @@ D. Watermark
 **Trace:** COM003-WORD-TABS-039 · com003-word-layout-paragraph-indent
 
 #### 8. COM003-WORD-TABS-040 — MEDIUM
-**Question:** Paragraph ਤੋਂ ਪਹਿਲਾਂ ਜਾਂ ਬਾਅਦ ਦਾ ਥਾਂ ਬਦਲਣ ਵਾਲੀ Layout ਟੈਬਟੈਬ ਪੈਰਾਗ੍ਰਾਫ ਸੈਟਿੰਗ ਕਿਹੜੀ ਹੈ?
+**Question:** Paragraph ਤੋਂ ਪਹਿਲਾਂ ਜਾਂ ਬਾਅਦ ਦਾ ਥਾਂ ਬਦਲਣ ਵਾਲੀ Layout ਟੈਬ ਪੈਰਾਗ੍ਰਾਫ ਸੈਟਿੰਗ ਕਿਹੜੀ ਹੈ?
 
 A. ਕਾਲਮ
 B. ਆਕਾਰ
@@ -1622,7 +1622,7 @@ D. Heading styles
 #### Hindi
 
 #### 1. COM003-WORD-TABS-041 — EASY
-**Question:** Headings और उनके पृष्ठ संख्याएँ की सूची बनाने वाला References टैबटैब सुविधा कौन-सा है?
+**Question:** Headings और उनके पृष्ठ संख्याएँ की सूची बनाने वाला References टैब सुविधा कौन-सा है?
 
 A. Table of Contents
 B. Mail Merge
@@ -1658,7 +1658,7 @@ D. Quick Access Toolbar में
 **Trace:** COM003-WORD-TABS-043 · com003-word-references-endnote
 
 #### 4. COM003-WORD-TABS-044 — EASY
-**Question:** दस्तावेज़ पाठ में स्रोत उद्धरण जोड़ने वाला References टैबटैब कमांड कौन-सा है?
+**Question:** दस्तावेज़ पाठ में स्रोत उद्धरण जोड़ने वाला References टैब कमांड कौन-सा है?
 
 A. Insert Caption
 B. Insert तालिका
@@ -1670,7 +1670,7 @@ D. Insert उद्धरण
 **Trace:** COM003-WORD-TABS-044 · com003-word-references-citations
 
 #### 5. COM003-WORD-TABS-045 — EASY
-**Question:** दस्तावेज़ में उपयोग किए गए स्रोत की सूची बनाने वाला References टैबटैब सुविधा कौन-सा है?
+**Question:** दस्तावेज़ में उपयोग किए गए स्रोत की सूची बनाने वाला References टैब सुविधा कौन-सा है?
 
 A. Bibliography
 B. Watermark
@@ -1682,7 +1682,7 @@ D. Replace
 **Trace:** COM003-WORD-TABS-045 · com003-word-references-bibliography
 
 #### 6. COM003-WORD-TABS-046 — EASY
-**Question:** वस्तु पर आकृति 1 जैसा लेबल जोड़ने वाला References टैबटैब सुविधा कौन-सा है?
+**Question:** वस्तु पर आकृति 1 जैसा लेबल जोड़ने वाला References टैब सुविधा कौन-सा है?
 
 A. उद्धरण
 B. Caption
@@ -1694,7 +1694,7 @@ D. अनुक्रमणिका
 **Trace:** COM003-WORD-TABS-046 · com003-word-references-caption
 
 #### 7. COM003-WORD-TABS-047 — MEDIUM
-**Question:** समान दस्तावेज़ के दूसरे शीर्षक, आकृति या तालिका से पाठ को लिंक करने वाला References टैबटैब सुविधा कौन-सा है?
+**Question:** समान दस्तावेज़ के दूसरे शीर्षक, आकृति या तालिका से पाठ को लिंक करने वाला References टैब सुविधा कौन-सा है?
 
 A. Watermark
 B. Mail Merge
@@ -1720,7 +1720,7 @@ D. शीर्षक शैलियाँ
 #### Punjabi
 
 #### 1. COM003-WORD-TABS-041 — EASY
-**Question:** Headings ਅਤੇ ਉਹਨਾਂ ਦੇ ਪੰਨਾ ਅੰਕ ਦੀ ਸੂਚੀ ਬਣਾਉਣ ਵਾਲਾ References ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** Headings ਅਤੇ ਉਹਨਾਂ ਦੇ ਪੰਨਾ ਅੰਕ ਦੀ ਸੂਚੀ ਬਣਾਉਣ ਵਾਲਾ References ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. Table of Contents
 B. Mail Merge
@@ -1756,7 +1756,7 @@ D. Quick Access Toolbar ਵਿੱਚ
 **Trace:** COM003-WORD-TABS-043 · com003-word-references-endnote
 
 #### 4. COM003-WORD-TABS-044 — EASY
-**Question:** ਦਸਤਾਵੇਜ਼ ਲਿਖਤ ਵਿੱਚ ਸਰੋਤ ਹਵਾਲਾ ਜੋੜਨ ਵਾਲਾ References ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਦਸਤਾਵੇਜ਼ ਲਿਖਤ ਵਿੱਚ ਸਰੋਤ ਹਵਾਲਾ ਜੋੜਨ ਵਾਲਾ References ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Insert Caption
 B. Insert ਟੇਬਲ
@@ -1768,7 +1768,7 @@ D. Insert ਹਵਾਲਾ
 **Trace:** COM003-WORD-TABS-044 · com003-word-references-citations
 
 #### 5. COM003-WORD-TABS-045 — EASY
-**Question:** ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਵਰਤੇ ਸਰੋਤ ਦੀ ਸੂਚੀ ਬਣਾਉਣ ਵਾਲਾ References ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਵਰਤੇ ਸਰੋਤ ਦੀ ਸੂਚੀ ਬਣਾਉਣ ਵਾਲਾ References ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. Bibliography
 B. Watermark
@@ -1780,7 +1780,7 @@ D. Replace
 **Trace:** COM003-WORD-TABS-045 · com003-word-references-bibliography
 
 #### 6. COM003-WORD-TABS-046 — EASY
-**Question:** ਵਸਤੂ ਉੱਤੇ ਚਿੱਤਰ 1 ਵਰਗਾ ਲੇਬਲ ਜੋੜਨ ਵਾਲਾ References ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਵਸਤੂ ਉੱਤੇ ਚਿੱਤਰ 1 ਵਰਗਾ ਲੇਬਲ ਜੋੜਨ ਵਾਲਾ References ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. ਹਵਾਲਾ
 B. Caption
@@ -1792,7 +1792,7 @@ D. ਸੂਚਕ
 **Trace:** COM003-WORD-TABS-046 · com003-word-references-caption
 
 #### 7. COM003-WORD-TABS-047 — MEDIUM
-**Question:** ਉਸੇ ਦਸਤਾਵੇਜ਼ ਦੇ ਹੋਰ ਸਿਰਲੇਖ, ਚਿੱਤਰ ਜਾਂ ਟੇਬਲ ਨਾਲ ਲਿਖਤ ਨੂੰ ਲਿੰਕ ਕਰਨ ਵਾਲਾ References ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਉਸੇ ਦਸਤਾਵੇਜ਼ ਦੇ ਹੋਰ ਸਿਰਲੇਖ, ਚਿੱਤਰ ਜਾਂ ਟੇਬਲ ਨਾਲ ਲਿਖਤ ਨੂੰ ਲਿੰਕ ਕਰਨ ਵਾਲਾ References ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. Watermark
 B. Mail Merge
@@ -1918,7 +1918,7 @@ D. Finish & Merge
 #### Hindi
 
 #### 1. COM003-WORD-TABS-049 — EASY
-**Question:** वैयक्तिकृत दस्तावेज़ कॉपी करता है बनाने की प्रक्रिया शुरू करने वाला Mailings टैबटैब कमांड कौन-सा है?
+**Question:** वैयक्तिकृत दस्तावेज़ कॉपी करता है बनाने की प्रक्रिया शुरू करने वाला Mailings टैब कमांड कौन-सा है?
 
 A. Start Mail Merge
 B. Track Changes
@@ -1930,7 +1930,7 @@ D. Page Color
 **Trace:** COM003-WORD-TABS-049 · com003-word-mailings-start-mail-merge
 
 #### 2. COM003-WORD-TABS-050 — EASY
-**Question:** Mail विलय को प्राप्तकर्ता सूची से जोड़ना करने वाला Mailings टैबटैब कमांड कौन-सा है?
+**Question:** Mail विलय को प्राप्तकर्ता सूची से जोड़ना करने वाला Mailings टैब कमांड कौन-सा है?
 
 A. Finish & Merge
 B. चुनना प्राप्तकर्ता
@@ -1942,7 +1942,7 @@ D. मिलान फ़ील्ड
 **Trace:** COM003-WORD-TABS-050 · com003-word-mailings-select-recipients
 
 #### 3. COM003-WORD-TABS-051 — MEDIUM
-**Question:** विलय सूची से अभिलेख फ़िल्टर या हटाना करने वाला Mailings टैबटैब कमांड कौन-सा है?
+**Question:** विलय सूची से अभिलेख फ़िल्टर या हटाना करने वाला Mailings टैब कमांड कौन-सा है?
 
 A. Insert Merge Field
 B. Greeting Line
@@ -1954,7 +1954,7 @@ D. Start Mail Merge
 **Trace:** COM003-WORD-TABS-051 · com003-word-mailings-edit-recipients
 
 #### 4. COM003-WORD-TABS-052 — EASY
-**Question:** प्राप्तकर्ता के नाम जैसी चर मान डालना करने वाला Mailings टैबटैब कमांड कौन-सा है?
+**Question:** प्राप्तकर्ता के नाम जैसी चर मान डालना करने वाला Mailings टैब कमांड कौन-सा है?
 
 A. Address Block
 B. Preview Results
@@ -1966,7 +1966,7 @@ D. Insert Merge Field
 **Trace:** COM003-WORD-TABS-052 · com003-word-mailings-merge-field
 
 #### 5. COM003-WORD-TABS-053 — EASY
-**Question:** स्वरूपित प्राप्तकर्ता पता डालना करने वाला Mailings टैबटैब सुविधा कौन-सा है?
+**Question:** स्वरूपित प्राप्तकर्ता पता डालना करने वाला Mailings टैब सुविधा कौन-सा है?
 
 A. Address Block
 B. पृष्ठ Number
@@ -1978,7 +1978,7 @@ D. उद्धरण
 **Trace:** COM003-WORD-TABS-053 · com003-word-mailings-address-block
 
 #### 6. COM003-WORD-TABS-054 — EASY
-**Question:** प्रिय अनिल जैसा वैयक्तिकृत संबोधन जोड़ने वाला Mailings टैबटैब सुविधा कौन-सा है?
+**Question:** प्रिय अनिल जैसा वैयक्तिकृत संबोधन जोड़ने वाला Mailings टैब सुविधा कौन-सा है?
 
 A. Address Block
 B. Greeting Line
@@ -1990,7 +1990,7 @@ D. लेबल
 **Trace:** COM003-WORD-TABS-054 · com003-word-mailings-greeting-line
 
 #### 7. COM003-WORD-TABS-055 — EASY
-**Question:** समापन से पहले विलयित अभिलेख कैसे दिखेंगे, यह दिखाने वाला Mailings टैबटैब कमांड कौन-सा है?
+**Question:** समापन से पहले विलयित अभिलेख कैसे दिखेंगे, यह दिखाने वाला Mailings टैब कमांड कौन-सा है?
 
 A. चुनना प्राप्तकर्ता
 B. Insert Merge Field
@@ -2002,7 +2002,7 @@ D. Start Mail Merge
 **Trace:** COM003-WORD-TABS-055 · com003-word-mailings-preview-results
 
 #### 8. COM003-WORD-TABS-056 — EASY
-**Question:** अंतिम विलयित दस्तावेज़ या संदेश बनाने वाला Mailings टैबटैब कमांड कौन-सा है?
+**Question:** अंतिम विलयित दस्तावेज़ या संदेश बनाने वाला Mailings टैब कमांड कौन-सा है?
 
 A. Preview Results
 B. चुनना प्राप्तकर्ता
@@ -2016,7 +2016,7 @@ D. Finish & Merge
 #### Punjabi
 
 #### 1. COM003-WORD-TABS-049 — EASY
-**Question:** ਵਿਅਕਤੀਗਤ ਦਸਤਾਵੇਜ਼ ਕਾਪੀ ਕਰਦਾ ਹੈ ਬਣਾਉਣ ਦੀ ਪ੍ਰਕਿਰਿਆ ਸ਼ੁਰੂ ਕਰਨ ਵਾਲਾ Mailings ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਵਿਅਕਤੀਗਤ ਦਸਤਾਵੇਜ਼ ਕਾਪੀ ਕਰਦਾ ਹੈ ਬਣਾਉਣ ਦੀ ਪ੍ਰਕਿਰਿਆ ਸ਼ੁਰੂ ਕਰਨ ਵਾਲਾ Mailings ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Start Mail Merge
 B. Track Changes
@@ -2028,7 +2028,7 @@ D. Page Color
 **Trace:** COM003-WORD-TABS-049 · com003-word-mailings-start-mail-merge
 
 #### 2. COM003-WORD-TABS-050 — EASY
-**Question:** Mail ਮਿਲਾਉਣਾ ਨੂੰ ਪ੍ਰਾਪਤਕਰਤਾ ਸੂਚੀ ਨਾਲ ਜੋੜਨਾ ਕਰਨ ਵਾਲਾ Mailings ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** Mail ਮਿਲਾਉਣਾ ਨੂੰ ਪ੍ਰਾਪਤਕਰਤਾ ਸੂਚੀ ਨਾਲ ਜੋੜਨਾ ਕਰਨ ਵਾਲਾ Mailings ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Finish & Merge
 B. ਚੁਣਨਾ ਪ੍ਰਾਪਤਕਰਤਾ
@@ -2040,7 +2040,7 @@ D. ਮਿਲਾਨ ਫੀਲਡ
 **Trace:** COM003-WORD-TABS-050 · com003-word-mailings-select-recipients
 
 #### 3. COM003-WORD-TABS-051 — MEDIUM
-**Question:** ਮਿਲਾਉਣਾ ਸੂਚੀ ਵਿੱਚੋਂ ਰਿਕਾਰਡ ਫਿਲਟਰ ਜਾਂ ਹਟਾਉਣਾ ਕਰਨ ਵਾਲਾ Mailings ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਮਿਲਾਉਣਾ ਸੂਚੀ ਵਿੱਚੋਂ ਰਿਕਾਰਡ ਫਿਲਟਰ ਜਾਂ ਹਟਾਉਣਾ ਕਰਨ ਵਾਲਾ Mailings ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Insert Merge Field
 B. Greeting Line
@@ -2052,7 +2052,7 @@ D. Start Mail Merge
 **Trace:** COM003-WORD-TABS-051 · com003-word-mailings-edit-recipients
 
 #### 4. COM003-WORD-TABS-052 — EASY
-**Question:** ਪ੍ਰਾਪਤਕਰਤਾ ਦੇ ਨਾਮ ਵਰਗੀ ਚਲ ਮੁੱਲ ਸ਼ਾਮਲ ਕਰਨਾ ਕਰਨ ਵਾਲਾ Mailings ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਪ੍ਰਾਪਤਕਰਤਾ ਦੇ ਨਾਮ ਵਰਗੀ ਚਲ ਮੁੱਲ ਸ਼ਾਮਲ ਕਰਨਾ ਕਰਨ ਵਾਲਾ Mailings ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Address Block
 B. Preview Results
@@ -2064,7 +2064,7 @@ D. Insert Merge Field
 **Trace:** COM003-WORD-TABS-052 · com003-word-mailings-merge-field
 
 #### 5. COM003-WORD-TABS-053 — EASY
-**Question:** ਰੂਪਬੱਧ ਪ੍ਰਾਪਤਕਰਤਾ ਪਤਾ ਸ਼ਾਮਲ ਕਰਨਾ ਕਰਨ ਵਾਲਾ Mailings ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਰੂਪਬੱਧ ਪ੍ਰਾਪਤਕਰਤਾ ਪਤਾ ਸ਼ਾਮਲ ਕਰਨਾ ਕਰਨ ਵਾਲਾ Mailings ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. Address Block
 B. ਪੰਨਾ Number
@@ -2076,7 +2076,7 @@ D. ਹਵਾਲਾ
 **Trace:** COM003-WORD-TABS-053 · com003-word-mailings-address-block
 
 #### 6. COM003-WORD-TABS-054 — EASY
-**Question:** ਪਿਆਰੇ ਅਨਿਲ ਵਰਗਾ ਵਿਅਕਤੀਗਤ ਸੰਬੋਧਨ ਜੋੜਨ ਵਾਲਾ Mailings ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਪਿਆਰੇ ਅਨਿਲ ਵਰਗਾ ਵਿਅਕਤੀਗਤ ਸੰਬੋਧਨ ਜੋੜਨ ਵਾਲਾ Mailings ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. Address Block
 B. Greeting Line
@@ -2088,7 +2088,7 @@ D. ਲੇਬਲ
 **Trace:** COM003-WORD-TABS-054 · com003-word-mailings-greeting-line
 
 #### 7. COM003-WORD-TABS-055 — EASY
-**Question:** ਮੁਕੰਮਲਤਾ ਤੋਂ ਪਹਿਲਾਂ ਮਿਲਾਇਆ ਹੋਇਆ ਰਿਕਾਰਡ ਕਿਵੇਂ ਦਿਖਣਗੇ, ਇਹ ਦਿਖਾਉਣ ਵਾਲਾ Mailings ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਮੁਕੰਮਲਤਾ ਤੋਂ ਪਹਿਲਾਂ ਮਿਲਾਇਆ ਹੋਇਆ ਰਿਕਾਰਡ ਕਿਵੇਂ ਦਿਖਣਗੇ, ਇਹ ਦਿਖਾਉਣ ਵਾਲਾ Mailings ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. ਚੁਣਨਾ ਪ੍ਰਾਪਤਕਰਤਾ
 B. Insert Merge Field
@@ -2100,7 +2100,7 @@ D. Start Mail Merge
 **Trace:** COM003-WORD-TABS-055 · com003-word-mailings-preview-results
 
 #### 8. COM003-WORD-TABS-056 — EASY
-**Question:** ਅੰਤਿਮ ਮਿਲਾਇਆ ਹੋਇਆ ਦਸਤਾਵੇਜ਼ ਜਾਂ ਸੁਨੇਹੇ ਬਣਾਉਣ ਵਾਲਾ Mailings ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਅੰਤਿਮ ਮਿਲਾਇਆ ਹੋਇਆ ਦਸਤਾਵੇਜ਼ ਜਾਂ ਸੁਨੇਹੇ ਬਣਾਉਣ ਵਾਲਾ Mailings ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Preview Results
 B. ਚੁਣਨਾ ਪ੍ਰਾਪਤਕਰਤਾ
@@ -2214,7 +2214,7 @@ D. Restrict Editing
 #### Hindi
 
 #### 1. COM003-WORD-TABS-057 — EASY
-**Question:** Spelling, व्याकरण और लेखन सुझाव जाँच करने वाला समीक्षा टैबटैब सुविधा कौन-सा है?
+**Question:** Spelling, व्याकरण और लेखन सुझाव जाँच करने वाला समीक्षा टैब सुविधा कौन-सा है?
 
 A. Editor
 B. Mail Merge
@@ -2226,7 +2226,7 @@ D. स्तंभ
 **Trace:** COM003-WORD-TABS-057 · com003-word-review-editor
 
 #### 2. COM003-WORD-TABS-058 — MEDIUM
-**Question:** Word को अशुद्धि-जाँच के लिए कौन-सी भाषा उपयोग करनी है, यह बताने वाली समीक्षा टैबटैब सेटिंग कौन-सी है?
+**Question:** Word को अशुद्धि-जाँच के लिए कौन-सी भाषा उपयोग करनी है, यह बताने वाली समीक्षा टैब सेटिंग कौन-सी है?
 
 A. Translate दस्तावेज़
 B. Set अशुद्धि-जाँच भाषा
@@ -2238,7 +2238,7 @@ D. Compare
 **Trace:** COM003-WORD-TABS-058 · com003-word-review-proofing-language
 
 #### 3. COM003-WORD-TABS-059 — EASY
-**Question:** मुख्य दस्तावेज़ पाठ बदले बिना टिप्पणी जोड़ने वाला समीक्षा टैबटैब सुविधा कौन-सा है?
+**Question:** मुख्य दस्तावेज़ पाठ बदले बिना टिप्पणी जोड़ने वाला समीक्षा टैब सुविधा कौन-सा है?
 
 A. स्वीकारें
 B. अस्वीकारें
@@ -2250,7 +2250,7 @@ D. Track Changes
 **Trace:** COM003-WORD-TABS-059 · com003-word-review-comments
 
 #### 4. COM003-WORD-TABS-060 — EASY
-**Question:** दस्तावेज़ में किए गए संपादन को अभिलेख करने वाला समीक्षा टैबटैब सुविधा कौन-सा है?
+**Question:** दस्तावेज़ में किए गए संपादन को अभिलेख करने वाला समीक्षा टैब सुविधा कौन-सा है?
 
 A. Editor
 B. Compare
@@ -2286,7 +2286,7 @@ D. उद्धरण डालना होती है
 **Trace:** COM003-WORD-TABS-062 · com003-word-review-reject
 
 #### 7. COM003-WORD-TABS-063 — MEDIUM
-**Question:** दस्तावेज़ के दो संस्करण की तुलना करने वाला समीक्षा टैबटैब कमांड कौन-सा है?
+**Question:** दस्तावेज़ के दो संस्करण की तुलना करने वाला समीक्षा टैब कमांड कौन-सा है?
 
 A. Editor
 B. New Comment
@@ -2298,7 +2298,7 @@ D. भाषा
 **Trace:** COM003-WORD-TABS-063 · com003-word-review-compare
 
 #### 8. COM003-WORD-TABS-064 — MEDIUM
-**Question:** उपयोगकर्ता किस प्रकार के बदलाव कर सकते हैं, इसे सीमित करने वाला समीक्षा टैबटैब कमांड कौन-सा है?
+**Question:** उपयोगकर्ता किस प्रकार के बदलाव कर सकते हैं, इसे सीमित करने वाला समीक्षा टैब कमांड कौन-सा है?
 
 A. Track Changes
 B. Editor
@@ -2312,7 +2312,7 @@ D. सीमित करना संपादन
 #### Punjabi
 
 #### 1. COM003-WORD-TABS-057 — EASY
-**Question:** Spelling, ਵਿਆਕਰਨ ਅਤੇ ਲਿਖਤ ਸੁਝਾਅ ਜਾਂਚ ਕਰਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** Spelling, ਵਿਆਕਰਨ ਅਤੇ ਲਿਖਤ ਸੁਝਾਅ ਜਾਂਚ ਕਰਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. Editor
 B. Mail Merge
@@ -2324,7 +2324,7 @@ D. ਕਾਲਮ
 **Trace:** COM003-WORD-TABS-057 · com003-word-review-editor
 
 #### 2. COM003-WORD-TABS-058 — MEDIUM
-**Question:** Word ਨੂੰ ਸ਼ੁੱਧ-ਜਾਂਚ ਲਈ ਕਿਹੜੀ ਭਾਸ਼ਾ ਵਰਤਣੀ ਹੈ, ਇਹ ਦੱਸਣ ਵਾਲੀ ਸਮੀਖਿਆ ਟੈਬਟੈਬ ਸੈਟਿੰਗ ਕਿਹੜੀ ਹੈ?
+**Question:** Word ਨੂੰ ਸ਼ੁੱਧ-ਜਾਂਚ ਲਈ ਕਿਹੜੀ ਭਾਸ਼ਾ ਵਰਤਣੀ ਹੈ, ਇਹ ਦੱਸਣ ਵਾਲੀ ਸਮੀਖਿਆ ਟੈਬ ਸੈਟਿੰਗ ਕਿਹੜੀ ਹੈ?
 
 A. Translate ਦਸਤਾਵੇਜ਼
 B. Set ਸ਼ੁੱਧ-ਜਾਂਚ ਭਾਸ਼ਾ
@@ -2336,7 +2336,7 @@ D. Compare
 **Trace:** COM003-WORD-TABS-058 · com003-word-review-proofing-language
 
 #### 3. COM003-WORD-TABS-059 — EASY
-**Question:** ਮੁੱਖ ਦਸਤਾਵੇਜ਼ ਲਿਖਤ ਬਦਲੇ ਬਿਨਾਂ ਨੋਟ ਜੋੜਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਮੁੱਖ ਦਸਤਾਵੇਜ਼ ਲਿਖਤ ਬਦਲੇ ਬਿਨਾਂ ਨੋਟ ਜੋੜਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. ਸਵੀਕਾਰੋ
 B. ਨਕਾਰੋ
@@ -2348,7 +2348,7 @@ D. Track Changes
 **Trace:** COM003-WORD-TABS-059 · com003-word-review-comments
 
 #### 4. COM003-WORD-TABS-060 — EASY
-**Question:** ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਕੀਤੇ ਸੋਧਾਂ ਨੂੰ ਰਿਕਾਰਡ ਕਰਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਕੀਤੇ ਸੋਧਾਂ ਨੂੰ ਰਿਕਾਰਡ ਕਰਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. Editor
 B. Compare
@@ -2384,7 +2384,7 @@ D. ਹਵਾਲਾ ਸ਼ਾਮਲ ਕਰਨਾ ਹੁੰਦੀ ਹੈ
 **Trace:** COM003-WORD-TABS-062 · com003-word-review-reject
 
 #### 7. COM003-WORD-TABS-063 — MEDIUM
-**Question:** ਦਸਤਾਵੇਜ਼ ਦੇ ਦੋ ਰੂਪਾਂ ਦੀ ਤੁਲਨਾ ਕਰਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਦਸਤਾਵੇਜ਼ ਦੇ ਦੋ ਰੂਪਾਂ ਦੀ ਤੁਲਨਾ ਕਰਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Editor
 B. New Comment
@@ -2396,7 +2396,7 @@ D. ਭਾਸ਼ਾ
 **Trace:** COM003-WORD-TABS-063 · com003-word-review-compare
 
 #### 8. COM003-WORD-TABS-064 — MEDIUM
-**Question:** ਵਰਤੋਂਕਾਰ ਕਿਹੜੇ ਕਿਸਮ ਦੇ ਤਬਦੀਲੀਆਂ ਕਰ ਸਕਦੇ ਹਨ, ਇਸ ਨੂੰ ਸੀਮਿਤ ਕਰਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਵਰਤੋਂਕਾਰ ਕਿਹੜੇ ਕਿਸਮ ਦੇ ਤਬਦੀਲੀਆਂ ਕਰ ਸਕਦੇ ਹਨ, ਇਸ ਨੂੰ ਸੀਮਿਤ ਕਰਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Track Changes
 B. Editor
@@ -2558,7 +2558,7 @@ D. वेब Layout
 **Trace:** COM003-WORD-TABS-068 · com003-word-view-web-layout
 
 #### 5. COM003-WORD-TABS-069 — EASY
-**Question:** लंबा दस्तावेज़ में शीर्षक के बीच जल्दी जाने में मदद करने वाला दृश्य टैबटैब सुविधा कौन-सा है?
+**Question:** लंबा दस्तावेज़ में शीर्षक के बीच जल्दी जाने में मदद करने वाला दृश्य टैब सुविधा कौन-सा है?
 
 A. Navigation Pane
 B. Page Color
@@ -2570,7 +2570,7 @@ D. Watermark
 **Trace:** COM003-WORD-TABS-069 · com003-word-view-navigation-pane
 
 #### 6. COM003-WORD-TABS-070 — EASY
-**Question:** टैब और इंडेंट के लिए उपयोग होने वाला स्केल दिखाने वाला दृश्य टैबटैब कमांड कौन-सा है?
+**Question:** टैब और इंडेंट के लिए उपयोग होने वाला स्केल दिखाने वाला दृश्य टैब कमांड कौन-सा है?
 
 A. ग्रिडलाइनें
 B. स्केल
@@ -2582,7 +2582,7 @@ D. विभाजित करें
 **Trace:** COM003-WORD-TABS-070 · com003-word-view-ruler
 
 #### 7. COM003-WORD-TABS-071 — EASY
-**Question:** वस्तुएँ संरेखित करना करने में मदद करने वाली गैर-मुद्रण ग्रिडलाइनें दिखाने वाला दृश्य टैबटैब कमांड कौन-सा है?
+**Question:** वस्तुएँ संरेखित करना करने में मदद करने वाली गैर-मुद्रण ग्रिडलाइनें दिखाने वाला दृश्य टैब कमांड कौन-सा है?
 
 A. स्केल
 B. Zoom
@@ -2594,7 +2594,7 @@ D. पढ़ना मोड
 **Trace:** COM003-WORD-TABS-071 · com003-word-view-gridlines
 
 #### 8. COM003-WORD-TABS-072 — EASY
-**Question:** पृष्ठ सामग्री बदले बिना स्क्रीन पर दस्तावेज़ का आकार बदलने वाला दृश्य टैबटैब नियंत्रण कौन-सा है?
+**Question:** पृष्ठ सामग्री बदले बिना स्क्रीन पर दस्तावेज़ का आकार बदलने वाला दृश्य टैब नियंत्रण कौन-सा है?
 
 A. स्केल
 B. ग्रिडलाइनें
@@ -2656,7 +2656,7 @@ D. ਵੈੱਬ Layout
 **Trace:** COM003-WORD-TABS-068 · com003-word-view-web-layout
 
 #### 5. COM003-WORD-TABS-069 — EASY
-**Question:** ਲੰਮਾ ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਸਿਰਲੇਖ ਵਿਚਕਾਰ ਜਲਦੀ ਜਾਣ ਵਿੱਚ ਮਦਦ ਕਰਨ ਵਾਲਾ ਦ੍ਰਿਸ਼ ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਲੰਮਾ ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਸਿਰਲੇਖ ਵਿਚਕਾਰ ਜਲਦੀ ਜਾਣ ਵਿੱਚ ਮਦਦ ਕਰਨ ਵਾਲਾ ਦ੍ਰਿਸ਼ ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. Navigation Pane
 B. Page Color
@@ -2668,7 +2668,7 @@ D. Watermark
 **Trace:** COM003-WORD-TABS-069 · com003-word-view-navigation-pane
 
 #### 6. COM003-WORD-TABS-070 — EASY
-**Question:** ਟੈਬ ਅਤੇ ਇੰਡੈਂਟ ਲਈ ਵਰਤਿਆ ਪੈਮਾਨਾ ਦਿਖਾਉਣ ਵਾਲਾ ਦ੍ਰਿਸ਼ ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਟੈਬ ਅਤੇ ਇੰਡੈਂਟ ਲਈ ਵਰਤਿਆ ਪੈਮਾਨਾ ਦਿਖਾਉਣ ਵਾਲਾ ਦ੍ਰਿਸ਼ ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. ਗ੍ਰਿਡਲਾਈਨਾਂ
 B. ਪੈਮਾਨਾ
@@ -2680,7 +2680,7 @@ D. ਵੰਡੋ
 **Trace:** COM003-WORD-TABS-070 · com003-word-view-ruler
 
 #### 7. COM003-WORD-TABS-071 — EASY
-**Question:** ਵਸਤੂਆਂ ਸੰਰેખਿਤ ਕਰਨਾ ਕਰਨ ਵਿੱਚ ਮਦਦ ਕਰਨ ਵਾਲੀਆਂ ਗੈਰ-ਛਪਾਈ ਗ੍ਰਿਡਲਾਈਨਾਂ ਦਿਖਾਉਣ ਵਾਲਾ ਦ੍ਰਿਸ਼ ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਵਸਤੂਆਂ ਸੰਰેખਿਤ ਕਰਨਾ ਕਰਨ ਵਿੱਚ ਮਦਦ ਕਰਨ ਵਾਲੀਆਂ ਗੈਰ-ਛਪਾਈ ਗ੍ਰਿਡਲਾਈਨਾਂ ਦਿਖਾਉਣ ਵਾਲਾ ਦ੍ਰਿਸ਼ ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. ਪੈਮਾਨਾ
 B. Zoom
@@ -2692,7 +2692,7 @@ D. ਪੜ੍ਹਨਾ ਮੋਡ
 **Trace:** COM003-WORD-TABS-071 · com003-word-view-gridlines
 
 #### 8. COM003-WORD-TABS-072 — EASY
-**Question:** ਪੰਨਾ ਸਮੱਗਰੀ ਬਦਲੇ ਬਿਨਾਂ ਸਕ੍ਰੀਨ ਉੱਤੇ ਦਸਤਾਵੇਜ਼ ਦਾ ਆਕਾਰ ਬਦਲਣ ਵਾਲਾ ਦ੍ਰਿਸ਼ ਟੈਬਟੈਬ ਨਿਯੰਤਰਣ ਕਿਹੜਾ ਹੈ?
+**Question:** ਪੰਨਾ ਸਮੱਗਰੀ ਬਦਲੇ ਬਿਨਾਂ ਸਕ੍ਰੀਨ ਉੱਤੇ ਦਸਤਾਵੇਜ਼ ਦਾ ਆਕਾਰ ਬਦਲਣ ਵਾਲਾ ਦ੍ਰਿਸ਼ ਟੈਬ ਨਿਯੰਤਰਣ ਕਿਹੜਾ ਹੈ?
 
 A. ਪੈਮਾਨਾ
 B. ਗ੍ਰਿਡਲਾਈਨਾਂ
@@ -2806,7 +2806,7 @@ D. Close
 #### Hindi
 
 #### 1. COM003-WORD-TABS-073 — EASY
-**Question:** नया Word दस्तावेज़ बनाने वाला File टैबटैब कमांड कौन-सा है?
+**Question:** नया Word दस्तावेज़ बनाने वाला File टैब कमांड कौन-सा है?
 
 A. नया
 B. Open
@@ -2818,7 +2818,7 @@ D. Export
 **Trace:** COM003-WORD-TABS-073 · com003-word-file-new
 
 #### 2. COM003-WORD-TABS-074 — EASY
-**Question:** मौजूदा Word दस्तावेज़ खोलने वाला File टैबटैब कमांड कौन-सा है?
+**Question:** मौजूदा Word दस्तावेज़ खोलने वाला File टैब कमांड कौन-सा है?
 
 A. नया
 B. Open
@@ -2830,7 +2830,7 @@ D. Print
 **Trace:** COM003-WORD-TABS-074 · com003-word-file-open
 
 #### 3. COM003-WORD-TABS-075 — EASY
-**Question:** दस्तावेज़ को नए नाम या फ़ाइल स्वरूप के साथ सहेजना करने वाला File टैबटैब कमांड कौन-सा है?
+**Question:** दस्तावेज़ को नए नाम या फ़ाइल स्वरूप के साथ सहेजना करने वाला File टैब कमांड कौन-सा है?
 
 A. नया
 B. Open
@@ -2842,7 +2842,7 @@ D. Close
 **Trace:** COM003-WORD-TABS-075 · com003-word-file-save-as
 
 #### 4. COM003-WORD-TABS-076 — EASY
-**Question:** Print सेटिंग्स और मुद्रण पूर्वावलोकन खोलने वाला File टैबटैब कमांड कौन-सा है?
+**Question:** Print सेटिंग्स और मुद्रण पूर्वावलोकन खोलने वाला File टैब कमांड कौन-सा है?
 
 A. Info
 B. साझा करें
@@ -2854,7 +2854,7 @@ D. Print
 **Trace:** COM003-WORD-TABS-076 · com003-word-file-print
 
 #### 5. COM003-WORD-TABS-077 — EASY
-**Question:** दस्तावेज़ गुण और सुरक्षा विकल्प दिखाने वाला File टैबटैब क्षेत्र कौन-सा है?
+**Question:** दस्तावेज़ गुण और सुरक्षा विकल्प दिखाने वाला File टैब क्षेत्र कौन-सा है?
 
 A. Info
 B. Open
@@ -2866,7 +2866,7 @@ D. Print
 **Trace:** COM003-WORD-TABS-077 · com003-word-file-info
 
 #### 6. COM003-WORD-TABS-078 — EASY
-**Question:** दस्तावेज़ की कॉपी को दूसरे समर्थित स्वरूप में बनाने के लिए कौन-सा File टैबटैब कमांड उपयोग होता है?
+**Question:** दस्तावेज़ की कॉपी को दूसरे समर्थित स्वरूप में बनाने के लिए कौन-सा File टैब कमांड उपयोग होता है?
 
 A. Open
 B. Export
@@ -2878,7 +2878,7 @@ D. Close
 **Trace:** COM003-WORD-TABS-078 · com003-word-file-export
 
 #### 7. COM003-WORD-TABS-079 — EASY
-**Question:** दूसरों को दस्तावेज़ भेजने या साझा करें करने के लिए कौन-सा File टैबटैब कमांड वांछित है?
+**Question:** दूसरों को दस्तावेज़ भेजने या साझा करें करने के लिए कौन-सा File टैब कमांड वांछित है?
 
 A. Print
 B. Info
@@ -2890,7 +2890,7 @@ D. Page Color
 **Trace:** COM003-WORD-TABS-079 · com003-word-file-share
 
 #### 8. COM003-WORD-TABS-080 — EASY
-**Question:** वर्तमान दस्तावेज़ बंद करने वाला File टैबटैब कमांड कौन-सा है?
+**Question:** वर्तमान दस्तावेज़ बंद करने वाला File टैब कमांड कौन-सा है?
 
 A. Export
 B. Save जैसे
@@ -2904,7 +2904,7 @@ D. Close
 #### Punjabi
 
 #### 1. COM003-WORD-TABS-073 — EASY
-**Question:** ਨਵਾਂ Word ਦਸਤਾਵੇਜ਼ ਬਣਾਉਣ ਵਾਲਾ File ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਨਵਾਂ Word ਦਸਤਾਵੇਜ਼ ਬਣਾਉਣ ਵਾਲਾ File ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. ਨਵਾਂ
 B. Open
@@ -2916,7 +2916,7 @@ D. Export
 **Trace:** COM003-WORD-TABS-073 · com003-word-file-new
 
 #### 2. COM003-WORD-TABS-074 — EASY
-**Question:** ਮੌਜੂਦਾ Word ਦਸਤਾਵੇਜ਼ ਖੋਲ੍ਹਣ ਵਾਲਾ File ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਮੌਜੂਦਾ Word ਦਸਤਾਵੇਜ਼ ਖੋਲ੍ਹਣ ਵਾਲਾ File ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. ਨਵਾਂ
 B. Open
@@ -2928,7 +2928,7 @@ D. Print
 **Trace:** COM003-WORD-TABS-074 · com003-word-file-open
 
 #### 3. COM003-WORD-TABS-075 — EASY
-**Question:** ਦਸਤਾਵੇਜ਼ ਨੂੰ ਨਵੇਂ ਨਾਮ ਜਾਂ ਫ਼ਾਈਲ ਰੂਪ ਨਾਲ ਸੰਭਾਲਣਾ ਕਰਨ ਵਾਲਾ File ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਦਸਤਾਵੇਜ਼ ਨੂੰ ਨਵੇਂ ਨਾਮ ਜਾਂ ਫ਼ਾਈਲ ਰੂਪ ਨਾਲ ਸੰਭਾਲਣਾ ਕਰਨ ਵਾਲਾ File ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. ਨਵਾਂ
 B. Open
@@ -2940,7 +2940,7 @@ D. Close
 **Trace:** COM003-WORD-TABS-075 · com003-word-file-save-as
 
 #### 4. COM003-WORD-TABS-076 — EASY
-**Question:** Print ਸੈਟਿੰਗਾਂ ਅਤੇ ਛਪਾਈ ਪੂਰਵ-ਦ੍ਰਿਸ਼ ਖੋਲ੍ਹਣ ਵਾਲਾ File ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** Print ਸੈਟਿੰਗਾਂ ਅਤੇ ਛਪਾਈ ਪੂਰਵ-ਦ੍ਰਿਸ਼ ਖੋਲ੍ਹਣ ਵਾਲਾ File ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Info
 B. ਸਾਂਝਾ ਕਰੋ
@@ -2952,7 +2952,7 @@ D. Print
 **Trace:** COM003-WORD-TABS-076 · com003-word-file-print
 
 #### 5. COM003-WORD-TABS-077 — EASY
-**Question:** ਦਸਤਾਵੇਜ਼ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਅਤੇ ਸੁਰੱਖਿਆ ਵਿਕਲਪ ਦਿਖਾਉਣ ਵਾਲਾ File ਟੈਬਟੈਬ ਖੇਤਰ ਕਿਹੜਾ ਹੈ?
+**Question:** ਦਸਤਾਵੇਜ਼ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਅਤੇ ਸੁਰੱਖਿਆ ਵਿਕਲਪ ਦਿਖਾਉਣ ਵਾਲਾ File ਟੈਬ ਖੇਤਰ ਕਿਹੜਾ ਹੈ?
 
 A. Info
 B. Open
@@ -2964,7 +2964,7 @@ D. Print
 **Trace:** COM003-WORD-TABS-077 · com003-word-file-info
 
 #### 6. COM003-WORD-TABS-078 — EASY
-**Question:** ਦਸਤਾਵੇਜ਼ ਦੀ ਕਾਪੀ ਨੂੰ ਹੋਰ ਸਮਰਥਿਤ ਰੂਪ ਵਿੱਚ ਬਣਾਉਣ ਲਈ ਕਿਹੜਾ File ਟੈਬਟੈਬ ਕਮਾਂਡ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?
+**Question:** ਦਸਤਾਵੇਜ਼ ਦੀ ਕਾਪੀ ਨੂੰ ਹੋਰ ਸਮਰਥਿਤ ਰੂਪ ਵਿੱਚ ਬਣਾਉਣ ਲਈ ਕਿਹੜਾ File ਟੈਬ ਕਮਾਂਡ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?
 
 A. Open
 B. Export
@@ -2976,7 +2976,7 @@ D. Close
 **Trace:** COM003-WORD-TABS-078 · com003-word-file-export
 
 #### 7. COM003-WORD-TABS-079 — EASY
-**Question:** ਹੋਰਾਂ ਨੂੰ ਦਸਤਾਵੇਜ਼ ਭੇਜਣ ਜਾਂ ਸਾਂਝਾ ਕਰੋ ਕਰਨ ਲਈ ਕਿਹੜਾ File ਟੈਬਟੈਬ ਕਮਾਂਡ ਇੱਛਤ ਹੈ?
+**Question:** ਹੋਰਾਂ ਨੂੰ ਦਸਤਾਵੇਜ਼ ਭੇਜਣ ਜਾਂ ਸਾਂਝਾ ਕਰੋ ਕਰਨ ਲਈ ਕਿਹੜਾ File ਟੈਬ ਕਮਾਂਡ ਇੱਛਤ ਹੈ?
 
 A. Print
 B. Info
@@ -2988,7 +2988,7 @@ D. Page Color
 **Trace:** COM003-WORD-TABS-079 · com003-word-file-share
 
 #### 8. COM003-WORD-TABS-080 — EASY
-**Question:** ਮੌਜੂਦਾ ਦਸਤਾਵੇਜ਼ ਬੰਦ ਕਰਨ ਵਾਲਾ File ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਮੌਜੂਦਾ ਦਸਤਾਵੇਜ਼ ਬੰਦ ਕਰਨ ਵਾਲਾ File ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Export
 B. Save ਵਜੋਂ

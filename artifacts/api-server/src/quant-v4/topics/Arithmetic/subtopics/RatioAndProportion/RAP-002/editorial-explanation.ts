@@ -1,7 +1,12 @@
 import type { Rap002Explanation, Rap002Parameters, Rap002SolverResult } from "./types";
 
+// Used only to build prose sentences, so display delimiters and \text{...}
+// wrappers (e.g. "$$\\text{Group D}$$") must not leak into the sentence.
 function cleanAnswer(value: string | number) {
-  return String(value).replaceAll("$$", "").trim();
+  return String(value)
+    .replaceAll("$$", "")
+    .replace(/\\text\{([^{}]*)\}/g, "$1")
+    .trim();
 }
 
 function label(parameters: Rap002Parameters, key: string, fallback: string) {
