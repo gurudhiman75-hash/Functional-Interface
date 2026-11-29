@@ -157,7 +157,15 @@ function answerText(record: RawQuestion): string {
 function sharedPrompt(record: RawQuestion): string {
   if (typeof record.sharedPrompt === "string") return record.sharedPrompt;
   const clues = record.explanation?.normalizedClues;
-  return Array.isArray(clues) ? clues.join("\n") : "";
+  if (!Array.isArray(clues)) return "";
+  const stem = String(record.stem ?? "");
+  // normalizedClues are solver working: drop trace lines (ANCHOR = Name, role -> Name, "same resolved
+  // person") and any clue the stem already states, so students never see them twice or see the trace.
+  const SOLVER_TRACE = /^[A-Z_]{3,}\s*=|->|same resolved person/;
+  return clues
+    .map(String)
+    .filter((clue) => !SOLVER_TRACE.test(clue.trim()) && !stem.includes(clue.trim()))
+    .join("\n");
 }
 
 function derivedFamilyGraph(record: RawQuestion) {

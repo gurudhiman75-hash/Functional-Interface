@@ -221,7 +221,7 @@ function unstatedSpousePassage(
     `Among the three children of ${n.A} and ${n.B}, ${n.F} is the one who is unmarried. ${n.D} is not married to ${n.E}; she is the mother of ${n.J}, and her spouse is not identified. ${n.C} is not the parent of ${n.J}. ${n.A} and ${n.B} are married. ${n.C} and ${n.E} are married and have one daughter, ${n.I}.`,
   ] as const;
   return {
-    text: `Study the following information. Treat an unnamed spouse as unknown, not as proof of being unmarried.\n\n${variants[seed % variants.length]!}`,
+    text: `Study the following information.\n\n${variants[seed % variants.length]!}`,
     audit: passageAudit(5, 3),
     negativeClueCount: 4,
   };
@@ -253,7 +253,7 @@ function fourSiblingGridPassage(
     `Of ${n.C}, ${n.D}, ${n.E} and ${n.F}, only ${n.E} is explicitly unmarried. ${n.F} has daughter ${n.M}, but her spouse is not identified. ${n.M} is neither ${n.K}'s sibling nor ${n.L}'s sibling. ${n.A} and ${n.B} are married and are parents of the four adults. ${n.C} is married to ${n.G} and their daughter is ${n.K}. ${n.D} is married to ${n.H} and their son is ${n.L}.`,
   ] as const;
   return {
-    text: `Study the following four-branch family information. Distinguish explicit unmarried status from an unstated spouse.\n\n${variants[seed % variants.length]!}`,
+    text: `Study the following four-branch family information.\n\n${variants[seed % variants.length]!}`,
     audit: passageAudit(6, 3),
     negativeClueCount: 4,
   };
