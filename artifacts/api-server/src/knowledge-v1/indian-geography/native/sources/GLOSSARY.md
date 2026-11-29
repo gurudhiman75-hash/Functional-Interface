@@ -174,3 +174,10 @@
 | Rainfall variability | वर्षा परिवर्तनशीलता | ਵਰਖਾ ਦੀ ਬਦਲਣਸ਼ੀਲਤਾ |
 | Coefficient of variation | परिवर्तन गुणांक | ਪਰਿਵਰਤਨ ਗੁਣਾਂਕ |
 | Standard deviation | मानक विचलन | ਮਿਆਰੀ ਵਿਚਲਨ |
+| Western disturbance | पश्चिमी विक्षोभ | ਪੱਛਮੀ ਵਿਘਨ |
+| Westerly jet stream | पश्चिमी जेट धारा | ਪੱਛਮੀ ਜੈੱਟ ਧਾਰਾ |
+| Tropical easterly jet | उष्णकटिबंधीय पूर्वी जेट धारा | ਗਰਮ-ਖੰਡੀ ਪੂਰਬੀ ਜੈੱਟ ਧਾਰਾ |
+| Southern Oscillation | दक्षिणी दोलन | ਦੱਖਣੀ ਦੋਲਨ |
+| Tahiti-Darwin pressure difference | ताहिती-डार्विन वायुदाब अंतर | ਤਾਹੀਤੀ-ਡਾਰਵਿਨ ਹਵਾਈ ਦਬਾਅ ਦਾ ਫ਼ਰਕ |
+| El Niño | एल नीनो | ਐਲ ਨੀਨੋ |
+| El Niño-Southern Oscillation (ENSO) | एल नीनो-दक्षिणी दोलन (ENSO) | ਐਲ ਨੀਨੋ-ਦੱਖਣੀ ਦੋਲਨ (ENSO) |
