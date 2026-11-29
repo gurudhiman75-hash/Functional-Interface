@@ -1,0 +1,63 @@
+name: Question text quality
+
+# Guards the student-facing text rules from the multilingual exam-grade audit:
+# duplicated words, unresolved placeholders, nested math delimiters, bare LaTeX,
+# wrong-script letters in Hindi/Punjabi, and wrong working numbers in explanations.
+# Each test is skipped if the file is not on the branch yet, so this workflow can
+# land before or after the PRs that add the tests.
+
+on:
+  pull_request:
+    branches:
+      - New-main
+    types: [opened, reopened, synchronize, ready_for_review]
+    paths:
+      - artifacts/api-server/src/quant-v4/**
+      - artifacts/api-server/src/reasoning-v1/**
+      - artifacts/api-server/src/question-studio/**
+      - artifacts/api-server/src/knowledge-v1/**
+      - .github/workflows/question-text-quality.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: question-text-quality-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  question-text-quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Enable pnpm
+        run: corepack enable
+      - name: Install locked workspace dependencies
+        run: pnpm install --frozen-lockfile
+      - name: Run question text quality tests
+        env:
+          NODE_OPTIONS: --max-old-space-size=3500
+        run: |
+          cd artifacts/api-server
+          ran=0
+          for test in \
+            src/quant-v4/common/bare-latex.test.ts \
+            src/question-studio/mechanical-defects-sweep.test.ts \
+            src/question-studio/pct001-hint-numbers.test.ts; do
+            if [ -f "$test" ]; then
+              echo "::group::$test"
+              npx --yes tsx "$test"
+              echo "::endgroup::"
+              ran=$((ran + 1))
+            else
+              echo "skip (not on this branch): $test"
+            fi
+          done
+          echo "ran $ran test file(s)"
