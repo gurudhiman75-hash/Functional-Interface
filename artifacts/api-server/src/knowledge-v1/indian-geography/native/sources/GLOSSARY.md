@@ -81,6 +81,33 @@
 | Natural rubber | प्राकृतिक रबर | ਕੁਦਰਤੀ ਰਬੜ |
 | Synthetic rubber | संश्लेषित रबर | ਬਣਾਵਟੀ ਰਬੜ |
 
+## GEO-RIV-001
+
+| English | Hindi | Punjabi |
+| --- | --- | --- |
+| Drainage | अपवाह तंत्र | ਜਲ-ਨਿਕਾਸੀ ਤੰਤਰ |
+| Drainage basin | अपवाह द्रोणी | ਜਲ-ਗ੍ਰਹਿਣ ਖੇਤਰ |
+| Water divide | जल-विभाजक | ਜਲ-ਵਿਭਾਜਕ |
+| Highland | ऊँची भूमि | ਉੱਚੀ ਭੂਮੀ |
+| Drainage pattern | अपवाह प्रतिरूप | ਜਲ-ਨਿਕਾਸੀ ਨਮੂਨਾ |
+| Rectangular drainage pattern | आयताकार अपवाह प्रतिरूप | ਆਇਤਾਕਾਰ ਜਲ-ਨਿਕਾਸੀ ਨਮੂਨਾ |
+| Dendritic drainage pattern | वृक्षाकार अपवाह प्रतिरूप | ਰੁੱਖ-ਨੁਮਾ ਜਲ-ਨਿਕਾਸੀ ਨਮੂਨਾ |
+| Trellis drainage pattern | जालीनुमा अपवाह प्रतिरूप | ਜਾਲੀਦਾਰ ਜਲ-ਨਿਕਾਸੀ ਨਮੂਨਾ |
+| Radial drainage pattern | अरीय अपवाह प्रतिरूप | ਕੇਂਦਰ ਤੋਂ ਬਾਹਰ ਵੱਲ ਫੈਲਦਾ ਜਲ-ਨਿਕਾਸੀ ਨਮੂਨਾ |
+| Stream | जलधारा | ਜਲ-ਧਾਰਾ |
+| Jointed rock | संधियुक्त शैल | ਜੋੜਾਂ ਵਾਲੀ ਚੱਟਾਨ |
+| Tributary | सहायक नदी | ਸਹਾਇਕ ਨਦੀ |
+| Himalayan river | हिमालयी नदी | ਹਿਮਾਲਿਆਈ ਦਰਿਆ |
+| Peninsular river | प्रायद्वीपीय नदी | ਪ੍ਰਾਇਦੀਪੀ ਦਰਿਆ |
+| Perennial river | बारहमासी नदी | ਬਾਰਹਮਾਸੀ ਦਰਿਆ |
+| Rain-fed | वर्षा-पोषित | ਮੀਂਹ 'ਤੇ ਨਿਰਭਰ |
+| Estuary | ज्वारनदमुख | ਜਵਾਰੀ ਮੁਹਾਨਾ |
+| Delta | डेल्टा | ਡੈਲਟਾ |
+| East-flowing river | पूर्ववाहिनी नदी | ਪੂਰਬ ਵੱਲ ਵਗਦਾ ਦਰਿਆ |
+| West-flowing river | पश्चिमवाहिनी नदी | ਪੱਛਮ ਵੱਲ ਵਗਦਾ ਦਰਿਆ |
+| Bay of Bengal | बंगाल की खाड़ी | ਬੰਗਾਲ ਦੀ ਖਾੜੀ |
+| Arabian Sea | अरब सागर | ਅਰਬ ਸਾਗਰ |
+
 ## GEO-AGR-001
 
 | English | Hindi | Punjabi |

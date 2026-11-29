@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { GEO_AGR_001_QUESTION_STUDIO_CORPUS_V1 } from "../../../question-studio/engines/knowledge-v1-geo-agr-001-adapter-v1";
 import { GEO_CLI_001_QUESTION_STUDIO_CORPUS_V1 } from "../../../question-studio/engines/knowledge-v1-geo-cli-001-adapter-v1";
 import { GEO_IND_001_QUESTION_STUDIO_CORPUS_V1 } from "../../../question-studio/engines/knowledge-v1-geo-ind-001-adapter-v1";
+import { GEO_RIV_001_QUESTION_STUDIO_CORPUS_V1 } from "../../../question-studio/engines/knowledge-v1-geo-riv-001-adapter-v1";
 import { auditIndianGeoLocalizationV1, localizeIndianGeoQuestionV1 } from "../indian-geo-localization-v1";
 import { hasIndianGeoNativeRecordV1 } from "./indian-geo-native-v1";
 import { indianGeoNativeResidueCountV1 } from "./native-record-v1";
@@ -10,6 +11,7 @@ const CORPORA = {
   "GEO-IND-001": GEO_IND_001_QUESTION_STUDIO_CORPUS_V1,
   "GEO-AGR-001": GEO_AGR_001_QUESTION_STUDIO_CORPUS_V1,
   "GEO-CLI-001": GEO_CLI_001_QUESTION_STUDIO_CORPUS_V1,
+  "GEO-RIV-001": GEO_RIV_001_QUESTION_STUDIO_CORPUS_V1,
 } as const;
 
 const OTHER_SCRIPT = { hi: /[਀-੿]/u, pa: /[ऀ-ॣ०-ॿ]/u } as const;
@@ -43,7 +45,7 @@ for (const [packageId, corpus] of Object.entries(CORPORA)) {
   assert.equal(audit.mixedScriptCount, 0);
 }
 
-assert.ok(covered >= 1986, `expected at least 1986 native GEO questions, found ${covered}`);
+assert.ok(covered >= 2040, `expected at least 2040 native GEO questions, found ${covered}`);
 
 for (const packageId of COMPLETE_PACKAGES) {
   const first = CORPORA[packageId][0]!;

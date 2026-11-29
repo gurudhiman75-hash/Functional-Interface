@@ -9,6 +9,13 @@ import json,glob,os,re,sys
 ROOT=os.path.dirname(os.path.abspath(__file__))
 corpus=json.load(open(sys.argv[1]))  # dump of the GEO adapter corpora: {pkg: [question,...]}
 byid={q["questionId"]:q for pk in corpus.values() for q in pk}
+by_source_id={}
+for questions in corpus.values():
+  for q in questions:
+    alias=q.get("nativeSourceId")
+    m=re.match(r"^(GEO-[A-Z]+-\d+)-(CP\d{3})-",q["questionId"])
+    if alias and m:
+      by_source_id[f"{m.group(1)}-{m.group(2)}-{alias}"]=q
 def fnv(s):
   h=0x811c9dc5
   for b in s.encode("utf-8"): h=((h^b)*0x01000193)&0xffffffff
@@ -24,7 +31,7 @@ for f in sorted(glob.glob(os.path.join(ROOT,"sources","*.txt"))):
     parts=line.split("|")
     if len(parts)!=4: errors.append(f"{name}:{n} expected 4 fields, got {len(parts)}"); continue
     qn,stem,opts,expl=parts; opts=opts.split("‖")
-    qid=f"{pkg}-{cp}-{qn}"; q=byid.get(qid)
+    qid=f"{pkg}-{cp}-{qn}"; q=by_source_id.get(qid) or byid.get(qid)
     if not q: errors.append(f"{name}:{n} unknown {qid}"); continue
     if len(opts)!=len(q["options"]): errors.append(f"{name}:{n} {qid} option count {len(opts)}"); continue
     if len(set(opts))!=len(opts): errors.append(f"{name}:{n} {qid} duplicate options")
@@ -32,7 +39,7 @@ for f in sorted(glob.glob(os.path.join(ROOT,"sources","*.txt"))):
     blob=stem+" ".join(opts)+expl
     if re.search(other,blob): errors.append(f"{name}:{n} {qid} wrong script")
     if not re.search(script,stem): errors.append(f"{name}:{n} {qid} no native script in stem")
-    rec=pk.setdefault(pkg,{}).setdefault(qid,{"h":fnv(q["stem"]+"\u0001"+"\u0001".join(q["options"]))})
+    rec=pk.setdefault(pkg,{}).setdefault(q["questionId"],{"h":fnv(q["stem"]+"\u0001"+"\u0001".join(q["options"]))})
     rec[lang]=[stem,opts,expl]
 if errors: print("\n".join(errors)); sys.exit(1)
 for pkg,recs in pk.items():
