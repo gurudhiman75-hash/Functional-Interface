@@ -39,14 +39,19 @@ router.get("/quick", authenticate, requireAdminPermission("content.questions.rea
 router.post("/quick/fetch", authenticate, requireAdminPermission("content.questions.update"), (_req, res) =>
   respond(res, async () => (await runtime()).fetchQuickDeskFeeds()));
 
+router.post("/quick/draft", authenticate, requireAdminPermission("content.questions.update"), (req, res) =>
+  respond(res, async () => (await runtime()).saveQuickDeskDraft({
+    date: requiredDate(req.body?.date), items: req.body?.items, version: String(req.body?.version ?? ""), actorUserId: actor(req),
+  })));
+
 router.post("/quick/publish", authenticate, requireAdminPermission("content.questions.publish"), (req, res) =>
   respond(res, async () => (await runtime()).publishQuickDesk({
-    date: requiredDate(req.body?.date), items: req.body?.items, actorUserId: actor(req),
+    date: requiredDate(req.body?.date), items: req.body?.items, version: String(req.body?.version ?? ""), actorUserId: actor(req),
   })));
 
 router.post("/quick/unpublish", authenticate, requireAdminPermission("content.questions.publish"), (req, res) =>
   respond(res, async () => (await runtime()).unpublishQuickDesk({
-    date: requiredDate(req.body?.date), actorUserId: actor(req),
+    date: requiredDate(req.body?.date), version: String(req.body?.version ?? ""), actorUserId: actor(req),
   })));
 
 export default router;

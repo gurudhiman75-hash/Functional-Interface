@@ -277,6 +277,7 @@ router.get("/", requireAdminPermission("content.questions.read"), async (_req, r
         COALESCE(COUNT(target.exam_id), 0)::int AS "examTargetCount"
       FROM content.learning_resources resource
       LEFT JOIN content.learning_resource_exams target ON target.resource_id = resource.id
+      WHERE resource.public_code NOT LIKE 'CA-QDRAFT-%'
       GROUP BY resource.id
       ORDER BY resource.updated_at DESC
       LIMIT 1000
