@@ -163,3 +163,9 @@
 | Arabian Sea branch | अरब सागर शाखा | ਅਰਬ ਸਾਗਰ ਸ਼ਾਖਾ |
 | Bay of Bengal branch | बंगाल की खाड़ी शाखा | ਬੰਗਾਲ ਦੀ ਖਾੜੀ ਸ਼ਾਖਾ |
 | Monsoon trough | मानसून द्रोणी | ਮਾਨਸੂਨੀ ਘਾਟੀ |
+| Retreating monsoon | लौटता मानसून | ਮੁੜਦਾ ਮਾਨਸੂਨ |
+| Northeast monsoon | उत्तर-पूर्वी मानसून | ਉੱਤਰ-ਪੂਰਬੀ ਮਾਨਸੂਨ |
+| October heat | अक्टूबर की उमस भरी गर्मी | ਅਕਤੂਬਰ ਦੀ ਤਪਸ਼ |
+| Coromandel Coast | कोरोमंडल तट | ਕੋਰੋਮੰਡਲ ਤੱਟ |
+| Cyclonic depression | चक्रवाती अवदाब | ਚੱਕਰਵਾਤੀ ਘੱਟ ਦਬਾਅ |
+| Cyclone | चक्रवात | ਚੱਕਰਵਾਤ |
