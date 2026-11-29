@@ -121,6 +121,22 @@
 | Spring | झरना | ਚਸ਼ਮਾ |
 | Confluence | संगम | ਸੰਗਮ |
 | Pass | दर्रा | ਦੱਰਾ |
+| Ganga | गंगा | ਗੰਗਾ |
+| Bhagirathi | भागीरथी | ਭਾਗੀਰਥੀ |
+| Yamuna | यमुना | ਯਮੁਨਾ |
+| Alaknanda | अलकनंदा | ਅਲਕਨੰਦਾ |
+| Kosi | कोसी | ਕੋਸੀ |
+| Gandak | गंडक | ਗੰਡਕ |
+| Sone | सोन | ਸੋਨ |
+| Ramganga | रामगंगा | ਰਾਮਗੰਗਾ |
+| Ghaghara | घाघरा | ਘਾਘਰਾ |
+| Gomti | गोमती | ਗੋਮਤੀ |
+| Panch Prayag | पंच प्रयाग | ਪੰਚ ਪ੍ਰਯਾਗ |
+| Gangotri Glacier | गंगोत्री हिमनद | ਗੰਗੋਤਰੀ ਹਿਮਨਦ |
+| Right-bank tributary | दाएँ तट की सहायक नदी | ਸੱਜੇ ਕੰਢੇ ਦੀ ਸਹਾਇਕ ਨਦੀ |
+| Left-bank tributary | बाएँ तट की सहायक नदी | ਖੱਬੇ ਕੰਢੇ ਦੀ ਸਹਾਇਕ ਨਦੀ |
+| Sorrow of Bihar | बिहार का शोक | ਬਿਹਾਰ ਦਾ ਸੋਗ |
+| Confluence | संगम | ਸੰਗਮ |
 
 ## GEO-AGR-001
 
