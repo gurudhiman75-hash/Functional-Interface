@@ -1,25 +1,68 @@
 import { adminRequest } from '@/lib/admin-request';
 
-export type QuickDeskItem = { title: string; note: string; url: string; sourceName: string };
-export type QuickDeskStory = { id: string; title: string; url: string; sourceName: string };
-export type QuickDeskHeadline = QuickDeskStory & { duplicates: QuickDeskStory[] };
-export type QuickDesk = {
-  date: string;
-  headlines: QuickDeskHeadline[];
-  version: string;
-  draft: { items: QuickDeskItem[] } | null;
-  post: { published: boolean; items: QuickDeskItem[] } | null;
+export type Language = 'en' | 'hi' | 'pa';
+export type Translation = Exclude<Language, 'en'>;
+export const LANGUAGE_NAMES: Record<Language, string> = { en: 'English', hi: 'हिन्दी (Hindi)', pa: 'ਪੰਜਾਬੀ (Punjabi)' };
+export type Mcq = { question: string; options: string[]; answer: number; explanation: string };
+export type StoryText = { title: string; note: string; why: string; keyFacts: string[]; revision: string; mcqs: Mcq[] };
+export type StoryTags = {
+  subjectId: string; subject: string; topicId: string; topic: string; chapter: string;
+  exams: string[]; relevantOn: string;
 };
+export type Story = StoryText & {
+  id: string; url: string; sourceName: string; tags: StoryTags;
+  assigneeId: string; editorNote: string;
+  translations: Partial<Record<Translation, StoryText>>;
+};
+export type Stage = 'draft' | 'review' | 'approved' | 'published';
+export type DeskAction = 'save' | 'submit' | 'return' | 'approve' | 'publish' | 'unpublish';
+export type Headline = { id: string; title: string; url: string; sourceName: string };
+export type References = {
+  subjects: { id: string; name: string }[];
+  topics: { id: string; name: string; subjectId: string | null }[];
+  exams: { code: string; name: string }[];
+  people: { id: string; name: string }[];
+};
+export type QuickDesk = {
+  date: string; headlines: (Headline & { duplicates: Headline[] })[];
+  stage: Stage; revision: number; stories: Story[];
+  approved: Language[]; published: Language[];
+  references: References; aiAvailable: boolean;
+};
+export type HistoryEntry = { revision: number; action: DeskAction; stage: Stage; detail: string; createdAt: string; actor: string };
+export type RangeDay = { date: string; stage: Stage; approved: Language[]; stories: Omit<Story, 'assigneeId' | 'editorNote'>[] };
+export type FeedSource = {
+  id: string; name: string; sourceType: string; domain: string | null; mode: string; feedUrl: string; pageUrl: string;
+  active: boolean; lastSyncedAt: string | null; lastStatus: string | null; lastError: string | null;
+};
+export type FeedTest = { count: number; undated: number; sample: { title: string; publishedAt: string | null }[] };
 
+export const emptyText = (): StoryText => ({ title: '', note: '', why: '', keyFacts: [], revision: '', mcqs: [] });
+export const emptyStory = (patch: Partial<Story> = {}): Story => ({
+  ...emptyText(),
+  id: `s-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`,
+  url: '', sourceName: '', assigneeId: '', editorNote: '', translations: {},
+  tags: { subjectId: '', subject: '', topicId: '', topic: '', chapter: '', exams: [], relevantOn: '' },
+  ...patch,
+});
+
+const base = '/admin/current-affairs/quick';
+const get = <T,>(path: string, query: Record<string, string> = {}) =>
+  adminRequest<T>(`${base}${path}${Object.keys(query).length ? `?${new URLSearchParams(query)}` : ''}`);
 const post = <T,>(path: string, body: Record<string, unknown>) =>
-  adminRequest<T>(`/admin/current-affairs/quick${path}`, { method: 'POST', body: JSON.stringify(body) });
+  adminRequest<T>(`${base}${path}`, { method: 'POST', body: JSON.stringify(body) });
 
-export const getQuickDesk = (date: string) =>
-  adminRequest<QuickDesk>(`/admin/current-affairs/quick?date=${encodeURIComponent(date)}`);
+export const getQuickDesk = (date: string) => get<QuickDesk>('', { date });
+export const getHistory = (date: string) => get<{ entries: HistoryEntry[] }>('/history', { date });
+export const getRevision = (date: string, revision: number) => get<{ stories: Story[] }>('/revision', { date, revision: String(revision) });
+export const getRange = (from: string, to: string) => get<{ days: RangeDay[] }>('/range', { from, to });
 export const fetchQuickDeskFeeds = () => post<{ created: number; failed: number }>('/fetch', {});
-export const saveQuickDeskDraft = (date: string, items: QuickDeskItem[], version: string) =>
-  post<{ version: string }>('/draft', { date, items, version });
-export const publishQuickDesk = (date: string, items: QuickDeskItem[], version: string) =>
-  post<{ storyCount: number }>('/publish', { date, items, version });
-export const unpublishQuickDesk = (date: string, version: string) =>
-  post<{ version: string }>('/unpublish', { date, version });
+export const changeDesk = (action: DeskAction, body: { date: string; revision: number; stories?: Story[]; language?: Language; comment?: string }) =>
+  post<{ revision: number }>(`/${action}`, body);
+export const draftStudy = (story: Story) =>
+  post<{ draft: Pick<StoryText, 'why' | 'keyFacts' | 'revision' | 'mcqs'>; warnings: string[] }>('/assist', { kind: 'study', story });
+export const draftTranslation = (story: Story, language: Translation) =>
+  post<{ draft: StoryText; warnings: string[] }>('/assist', { kind: 'translate', language, story });
+export const getSources = () => get<{ sources: FeedSource[]; domains: string[]; types: string[] }>('/sources');
+export const testFeed = (feedUrl: string) => post<FeedTest>('/sources/test', { feedUrl });
+export const saveSource = (source: Record<string, unknown>) => post('/sources/save', source);

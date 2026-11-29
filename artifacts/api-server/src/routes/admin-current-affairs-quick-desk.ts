@@ -31,27 +31,60 @@ async function respond(res: Response, action: () => Promise<unknown>) {
   }
 }
 
+const language = (value: unknown) => {
+  if (value === "en" || value === "hi" || value === "pa") return value;
+  throw new Error("Choose a valid language");
+};
+const assist = () => import("../current-affairs/quick-desk-assist");
+const sources = () => import("../current-affairs/quick-desk-sources");
+
 // This router shares its mount path with others, so authentication is applied
 // per route and unrelated requests pass straight through.
-router.get("/quick", authenticate, requireAdminPermission("content.questions.read"), (req, res) =>
-  respond(res, async () => (await runtime()).loadQuickDesk(requiredDate(req.query.date))));
+const read = requireAdminPermission("content.questions.read");
+const edit = requireAdminPermission("content.questions.update");
+const publish = requireAdminPermission("content.questions.publish");
 
-router.post("/quick/fetch", authenticate, requireAdminPermission("content.questions.update"), (_req, res) =>
+router.get("/quick", authenticate, read, (req, res) =>
+  respond(res, async () => (await runtime()).loadQuickDesk(requiredDate(req.query.date))));
+router.get("/quick/history", authenticate, read, (req, res) =>
+  respond(res, async () => (await runtime()).loadQuickDeskHistory(requiredDate(req.query.date))));
+router.get("/quick/revision", authenticate, read, (req, res) =>
+  respond(res, async () => (await runtime()).loadQuickDeskRevision(requiredDate(req.query.date), Number(req.query.revision) || 0)));
+router.get("/quick/range", authenticate, read, (req, res) =>
+  respond(res, async () => (await runtime()).loadQuickDeskRange(requiredDate(req.query.from), requiredDate(req.query.to))));
+
+router.post("/quick/fetch", authenticate, edit, (_req, res) =>
   respond(res, async () => (await runtime()).fetchQuickDeskFeeds()));
 
-router.post("/quick/draft", authenticate, requireAdminPermission("content.questions.update"), (req, res) =>
-  respond(res, async () => (await runtime()).saveQuickDeskDraft({
-    date: requiredDate(req.body?.date), items: req.body?.items, version: String(req.body?.version ?? ""), actorUserId: actor(req),
-  })));
+router.post("/quick/assist", authenticate, edit, (req, res) =>
+  respond(res, async () => {
+    if (req.body?.kind === "study") return (await assist()).draftStudyMaterial(req.body?.story);
+    const target = language(req.body?.language);
+    if (target === "en") throw new Error("Choose Hindi or Punjabi");
+    return (await assist()).draftTranslation(req.body?.story, target);
+  }));
 
-router.post("/quick/publish", authenticate, requireAdminPermission("content.questions.publish"), (req, res) =>
-  respond(res, async () => (await runtime()).publishQuickDesk({
-    date: requiredDate(req.body?.date), items: req.body?.items, version: String(req.body?.version ?? ""), actorUserId: actor(req),
-  })));
+// Saving and sending to review need edit rights; every other step needs publish rights.
+for (const [action, permission] of [
+  ["save", edit], ["submit", edit], ["return", publish], ["approve", publish], ["publish", publish], ["unpublish", publish],
+] as const) {
+  router.post(`/quick/${action}`, authenticate, permission, (req, res) =>
+    respond(res, async () => (await runtime()).changeQuickDesk({
+      action,
+      date: requiredDate(req.body?.date),
+      revision: Number(req.body?.revision) || 0,
+      stories: req.body?.stories,
+      language: req.body?.language === undefined ? undefined : language(req.body.language),
+      comment: typeof req.body?.comment === "string" ? req.body.comment : "",
+      actorUserId: actor(req),
+    })));
+}
 
-router.post("/quick/unpublish", authenticate, requireAdminPermission("content.questions.publish"), (req, res) =>
-  respond(res, async () => (await runtime()).unpublishQuickDesk({
-    date: requiredDate(req.body?.date), version: String(req.body?.version ?? ""), actorUserId: actor(req),
-  })));
+router.get("/quick/sources", authenticate, read, (_req, res) =>
+  respond(res, async () => (await sources()).listFeedSources()));
+router.post("/quick/sources/test", authenticate, publish, (req, res) =>
+  respond(res, async () => (await sources()).testFeed(req.body?.feedUrl)));
+router.post("/quick/sources/save", authenticate, publish, (req, res) =>
+  respond(res, async () => (await sources()).saveFeedSource(req.body ?? {}, actor(req))));
 
 export default router;

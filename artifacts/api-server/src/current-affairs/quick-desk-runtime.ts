@@ -2,18 +2,91 @@ import { randomUUID } from "node:crypto";
 
 import { sqlClient } from "../lib/db";
 import { onDemandFeedRunKey, runScheduledFeedIngestion } from "./automation";
+import { quickDeskAIAvailable } from "./quick-desk-assist";
+import {
+  LANGUAGES, approvalProblems, contentHash, currentApprovals, describeChanges, normalizeStories,
+  renderDeskMarkdown, type DeskDocument, type DeskLanguage, type Story,
+} from "./quick-desk-document";
 import { groupDuplicateHeadlines } from "./quick-desk-duplicates";
-import { normalizeQuickDeskItems, parseQuickDeskMarkdown, renderQuickDeskMarkdown } from "./quick-desk-post";
 
-const publicCode = (date: string) => `CA-QUICK-${date.replaceAll("-", "")}`;
-// Unpublished work lives in a separate row, so saving never changes the live post.
-const draftCode = (date: string) => `CA-QDRAFT-${date.replaceAll("-", "")}`;
-const title = (date: string) => `Current Affairs: ${new Intl.DateTimeFormat("en-IN", {
+export type DeskStage = "draft" | "review" | "approved" | "published";
+export type DeskAction = "save" | "submit" | "return" | "approve" | "publish" | "unpublish";
+
+const publicCode = (date: string, language: DeskLanguage) =>
+  `CA-QUICK-${date.replaceAll("-", "")}${language === "en" ? "" : `-${language.toUpperCase()}`}`;
+
+const TITLES: Record<DeskLanguage, { text: string; locale: string }> = {
+  en: { text: "Current Affairs", locale: "en-IN" },
+  hi: { text: "करेंट अफेयर्स", locale: "hi-IN" },
+  pa: { text: "ਕਰੰਟ ਅਫੇਅਰਜ਼", locale: "pa-IN" },
+};
+const resourceTitle = (date: string, language: DeskLanguage) => `${TITLES[language].text}: ${new Intl.DateTimeFormat(TITLES[language].locale, {
   day: "numeric", month: "long", year: "numeric", timeZone: "UTC",
 }).format(new Date(`${date}T00:00:00Z`))}`;
 
+type Client = typeof sqlClient;
+
+const asDocument = (value: unknown): DeskDocument => {
+  const parsed = (typeof value === "string" ? JSON.parse(value) : value) as Partial<DeskDocument> | null;
+  // JSONB reorders keys, so re-normalise to keep content fingerprints stable.
+  return { stories: normalizeStories(parsed?.stories ?? []), approvals: parsed?.approvals ?? {} };
+};
+
+async function readDay(client: Client, date: string) {
+  const rows = await client`
+    SELECT stage, document, revision FROM content.current_affairs_desk_days WHERE desk_date=${date}::date
+  `;
+  const row = rows[0];
+  return row
+    ? { stage: String(row.stage) as DeskStage, revision: Number(row.revision), document: asDocument(row.document) }
+    : { stage: "draft" as DeskStage, revision: 0, document: asDocument(null) };
+}
+
+async function publishedLanguages(client: Client, date: string) {
+  const rows = await client`
+    SELECT language_code AS language FROM content.learning_resources
+    WHERE public_code IN (${publicCode(date, "en")}, ${publicCode(date, "hi")}, ${publicCode(date, "pa")})
+      AND status='published'
+  `;
+  return LANGUAGES.filter((language) => rows.some((row) => row.language === language));
+}
+
+async function loadReferences() {
+  const [subjects, topics, exams, people] = await Promise.all([
+    sqlClient`
+      SELECT id::text AS id, name FROM catalog.taxonomy_nodes
+      WHERE node_type='subject' AND is_active AND deleted_at IS NULL ORDER BY name
+    `,
+    sqlClient`
+      WITH RECURSIVE tree AS (
+        SELECT id AS subject_id, id AS node_id, 0 AS depth FROM catalog.taxonomy_nodes
+        WHERE node_type='subject' AND is_active AND deleted_at IS NULL
+        UNION ALL
+        SELECT tree.subject_id, edge.child_id, tree.depth + 1
+        FROM tree JOIN catalog.taxonomy_edges edge ON edge.parent_id=tree.node_id
+        WHERE tree.depth < 4
+      )
+      SELECT DISTINCT node.id::text AS id, node.name, tree.subject_id::text AS "subjectId"
+      FROM catalog.taxonomy_nodes node
+      LEFT JOIN tree ON tree.node_id=node.id
+      WHERE node.node_type='topic' AND node.is_active AND node.deleted_at IS NULL
+      ORDER BY node.name
+    `,
+    sqlClient`SELECT code, name FROM catalog.exams WHERE is_active ORDER BY name`,
+    sqlClient`
+      SELECT DISTINCT account.id::text AS id, COALESCE(NULLIF(account.display_name,''), account.email) AS name
+      FROM identity.users account
+      JOIN identity.user_roles assignment ON assignment.user_id=account.id AND assignment.revoked_at IS NULL
+        AND (assignment.valid_until IS NULL OR assignment.valid_until > now())
+      WHERE account.deleted_at IS NULL
+      ORDER BY name
+    `,
+  ]);
+  return { subjects, topics, exams, people };
+}
+
 export async function loadQuickDesk(date: string) {
-  const [headlines, posts] = await Promise.all([
+  const [headlines, day, published, references] = await Promise.all([
     sqlClient`
       SELECT candidate.id::text AS id, candidate.raw_title AS title,
         candidate.source_url AS url, source.name AS "sourceName"
@@ -29,9 +102,10 @@ export async function loadQuickDesk(date: string) {
       ORDER BY candidate.published_at DESC NULLS LAST, candidate.created_at DESC
       LIMIT 500
     `,
-    readPosts(sqlClient, date),
+    readDay(sqlClient, date),
+    publishedLanguages(sqlClient, date),
+    loadReferences(),
   ]);
-  const { post, draft } = posts;
   return {
     date,
     headlines: groupDuplicateHeadlines(headlines.map((row) => ({
@@ -40,43 +114,59 @@ export async function loadQuickDesk(date: string) {
       url: String(row.url ?? ""),
       sourceName: String(row.sourceName),
     }))),
-    // Changes whenever anyone saves or publishes this date.
-    version: versionOf(posts),
-    draft: draft ? { items: parseQuickDeskMarkdown(String(draft.bodyMarkdown ?? "")) } : null,
-    post: post ? {
-      published: String(post.status) === "published",
-      items: parseQuickDeskMarkdown(String(post.bodyMarkdown ?? "")),
-    } : null,
+    stage: day.stage,
+    revision: day.revision,
+    stories: day.document.stories,
+    approved: LANGUAGES.filter((language) => currentApprovals(day.document.stories, day.document.approvals)[language]),
+    published,
+    references,
+    aiAvailable: quickDeskAIAvailable(),
   };
 }
 
-async function readPosts(client: typeof sqlClient, date: string) {
-  const rows = await client`
-    SELECT public_code AS "publicCode", status, body_markdown AS "bodyMarkdown", updated_at::text AS "updatedAt"
-    FROM content.learning_resources
-    WHERE public_code IN (${publicCode(date)}, ${draftCode(date)})
+export async function loadQuickDeskHistory(date: string) {
+  return {
+    entries: await sqlClient`
+      SELECT history.revision, history.action, history.stage, history.detail,
+        history.created_at::text AS "createdAt",
+        COALESCE(NULLIF(account.display_name,''), account.email, 'Unknown') AS actor
+      FROM content.current_affairs_desk_history history
+      LEFT JOIN identity.users account ON account.id=history.actor_user_id
+      WHERE history.desk_date=${date}::date
+      ORDER BY history.revision DESC
+      LIMIT 100
+    `,
+  };
+}
+
+export async function loadQuickDeskRevision(date: string, revision: number) {
+  const rows = await sqlClient`
+    SELECT document FROM content.current_affairs_desk_history
+    WHERE desk_date=${date}::date AND revision=${revision}
+  `;
+  if (!rows[0]) throw new Error("That version no longer exists");
+  return { stories: asDocument(rows[0].document).stories };
+}
+
+export async function loadQuickDeskRange(from: string, to: string) {
+  const days = (Date.parse(to) - Date.parse(from)) / 86_400_000;
+  if (days < 0 || days > 62) throw new Error("Choose a range of up to two months");
+  const rows = await sqlClient`
+    SELECT desk_date::text AS date, stage, document FROM content.current_affairs_desk_days
+    WHERE desk_date BETWEEN ${from}::date AND ${to}::date
+    ORDER BY desk_date
   `;
   return {
-    post: rows.find((row) => row.publicCode === publicCode(date)),
-    draft: rows.find((row) => row.publicCode === draftCode(date)),
+    days: rows.map((row) => {
+      const document = asDocument(row.document);
+      return {
+        date: String(row.date),
+        stage: String(row.stage),
+        approved: LANGUAGES.filter((language) => currentApprovals(document.stories, document.approvals)[language]),
+        stories: document.stories.map(({ editorNote: _note, assigneeId: _assignee, ...story }) => story),
+      };
+    }),
   };
-}
-
-function versionOf({ post, draft }: Awaited<ReturnType<typeof readPosts>>) {
-  return `${post?.updatedAt ?? ""}|${draft?.updatedAt ?? ""}`;
-}
-
-// Serialises writes for one date and refuses to overwrite newer work.
-async function changeDate<T>(date: string, version: string, change: (client: typeof sqlClient) => Promise<T>) {
-  return sqlClient.begin(async (tx) => {
-    const client = tx as unknown as typeof sqlClient;
-    await client`SELECT pg_advisory_xact_lock(hashtext(${publicCode(date)}))`;
-    if (versionOf(await readPosts(client, date)) !== version) {
-      throw new Error("This date was changed somewhere else. Reload the page before saving.");
-    }
-    await change(client);
-    return versionOf(await readPosts(client, date));
-  });
 }
 
 export async function fetchQuickDeskFeeds(now = new Date()) {
@@ -91,7 +181,7 @@ export async function fetchQuickDeskFeeds(now = new Date()) {
   };
 }
 
-async function writeAudit(client: typeof sqlClient, actorUserId: string, action: string, resourceId: string, summary: string) {
+async function writeAudit(client: Client, actorUserId: string, action: string, resourceId: string, summary: string) {
   await client`
     INSERT INTO platform.audit_events (
       id, actor_type, actor_user_id, action_key, entity_type, entity_id, summary
@@ -102,77 +192,134 @@ async function writeAudit(client: typeof sqlClient, actorUserId: string, action:
   `;
 }
 
-/** Saves unpublished work for a date. An empty list discards it. */
-export async function saveQuickDeskDraft(args: { date: string; items: unknown; version: string; actorUserId: string }) {
-  const items = Array.isArray(args.items) && args.items.length === 0 ? [] : normalizeQuickDeskItems(args.items);
-  const code = draftCode(args.date);
-  const version = await changeDate(args.date, args.version, async (client) => {
-    if (items.length === 0) {
-      await client`DELETE FROM content.learning_resources WHERE public_code=${code} AND status='draft'`;
-      return;
+async function publishLanguage(client: Client, date: string, language: DeskLanguage, stories: Story[], actorUserId: string) {
+  const code = publicCode(date, language);
+  // Tag names go into the summary so searches can find the day by topic.
+  const tags = [...new Set(stories.flatMap((story) => [story.tags.topic || story.tags.subject]).filter(Boolean))];
+  const summary = [`${stories.length} ${stories.length === 1 ? "story" : "stories"}`, tags.slice(0, 8).join(", ")].filter(Boolean).join(" · ").slice(0, 480);
+  const rows = await client`
+    INSERT INTO content.learning_resources (
+      id, public_code, category, format, title, summary, language_code, content_date,
+      body_markdown, status, published_at, created_by, updated_by, created_at, updated_at
+    ) VALUES (
+      ${randomUUID()}::uuid, ${code}, 'current_affairs', 'article', ${resourceTitle(date, language)}, ${summary}, ${language},
+      ${date}::date, ${renderDeskMarkdown(stories, language)}, 'published', now(),
+      ${actorUserId}::uuid, ${actorUserId}::uuid, now(), now()
+    )
+    ON CONFLICT (public_code) DO UPDATE SET
+      summary=EXCLUDED.summary,
+      body_markdown=EXCLUDED.body_markdown,
+      published_at=CASE WHEN content.learning_resources.status='published'
+        THEN content.learning_resources.published_at ELSE now() END,
+      status='published',
+      updated_by=EXCLUDED.updated_by,
+      updated_at=now()
+    RETURNING id::text AS id
+  `;
+  await writeAudit(client, actorUserId, "current_affairs.quick_desk.published", String(rows[0].id), `Published ${code}`);
+}
+
+async function withdrawLanguage(client: Client, date: string, language: DeskLanguage, actorUserId: string) {
+  const code = publicCode(date, language);
+  const rows = await client`
+    UPDATE content.learning_resources
+    SET status='draft', published_at=NULL, updated_by=${actorUserId}::uuid, updated_at=now()
+    WHERE public_code=${code} AND status='published'
+    RETURNING id::text AS id
+  `;
+  if (rows[0]) await writeAudit(client, actorUserId, "current_affairs.quick_desk.unpublished", String(rows[0].id), `Unpublished ${code}`);
+  return Boolean(rows[0]);
+}
+
+/**
+ * The single write path. It serialises changes per date, refuses to overwrite
+ * newer work, and records a revision for every change.
+ */
+export async function changeQuickDesk(args: {
+  date: string; action: DeskAction; revision: number; actorUserId: string;
+  stories?: unknown; language?: DeskLanguage; comment?: string;
+}) {
+  const { date, action, actorUserId } = args;
+  const comment = String(args.comment ?? "").trim().slice(0, 500);
+  await sqlClient.begin(async (tx) => {
+    const client = tx as unknown as Client;
+    await client`SELECT pg_advisory_xact_lock(hashtext(${publicCode(date, "en")}))`;
+    const day = await readDay(client, date);
+    if (day.revision !== args.revision) {
+      throw new Error("This date was changed somewhere else. Reload the page before saving.");
     }
+    let { stories } = day.document;
+    let approvals = currentApprovals(stories, day.document.approvals);
+    let stage = day.stage;
+    let detail = comment;
+    const approve = (language: DeskLanguage) => {
+      const problems = approvalProblems(stories, language);
+      if (problems.length) throw new Error(problems.slice(0, 3).join(". "));
+      if (language !== "en" && !approvals.en) throw new Error("Approve English first");
+      approvals = { ...approvals, [language]: { hash: contentHash(stories, language), by: actorUserId, at: new Date().toISOString() } };
+    };
+
+    if (action === "save") {
+      const next = normalizeStories(args.stories);
+      detail = [comment, describeChanges(stories, next)].filter(Boolean).join(" — ");
+      const englishChanged = contentHash(stories, "en") !== contentHash(next, "en");
+      stories = next;
+      approvals = currentApprovals(next, approvals);
+      if (englishChanged) stage = "draft";
+    } else {
+      if (day.revision === 0) throw new Error("Save the draft first");
+      if (action === "submit") {
+        if (stories.length === 0) throw new Error("Add at least one story");
+        if (stage !== "draft") throw new Error("Only a draft can be sent to review");
+        stage = "review";
+      } else if (action === "return") {
+        if (stage === "draft") throw new Error("This is already a draft");
+        if (!comment) throw new Error("Say what needs to change");
+        approvals = {};
+        stage = "draft";
+      } else if (action === "approve") {
+        if (stage === "draft") throw new Error("Send it to review first");
+        const language = args.language ?? "en";
+        approve(language);
+        detail = [language.toUpperCase(), comment].filter(Boolean).join(" — ");
+        if (stage === "review") stage = "approved";
+      } else if (action === "publish") {
+        // A publisher publishing directly is approving the English version.
+        if (!approvals.en) approve("en");
+        const published: string[] = [];
+        for (const language of LANGUAGES) {
+          if (approvals[language]) {
+            await publishLanguage(client, date, language, stories, actorUserId);
+            published.push(language.toUpperCase());
+          } else {
+            // Never leave an out-of-date translation beside newer English.
+            await withdrawLanguage(client, date, language, actorUserId);
+          }
+        }
+        detail = [published.join(", "), comment].filter(Boolean).join(" — ");
+        stage = "published";
+      } else {
+        let withdrawn = 0;
+        for (const language of LANGUAGES) withdrawn += Number(await withdrawLanguage(client, date, language, actorUserId));
+        if (!withdrawn) throw new Error("This date has nothing published from the Quick Desk");
+        stage = approvals.en ? "approved" : "draft";
+      }
+    }
+
+    const document = JSON.stringify({ stories, approvals });
+    const revision = day.revision + 1;
+    // Cast from text so the driver does not encode the JSON a second time.
     await client`
-      INSERT INTO content.learning_resources (
-        id, public_code, category, format, title, summary, language_code, content_date,
-        body_markdown, status, created_by, updated_by, created_at, updated_at
-      ) VALUES (
-        ${randomUUID()}::uuid, ${code}, 'current_affairs', 'article', ${`Quick Desk draft: ${args.date}`},
-        'Working draft. Publish it from the Quick Desk.', 'en', ${args.date}::date,
-        ${renderQuickDeskMarkdown(items)}, 'draft', ${args.actorUserId}::uuid, ${args.actorUserId}::uuid, now(), now()
-      )
-      ON CONFLICT (public_code) DO UPDATE SET
-        body_markdown=EXCLUDED.body_markdown,
-        status='draft',
-        published_at=NULL,
-        updated_by=EXCLUDED.updated_by,
-        updated_at=clock_timestamp()
+      INSERT INTO content.current_affairs_desk_days (desk_date, stage, document, revision, updated_by)
+      VALUES (${date}::date, ${stage}, ${document}::text::jsonb, ${revision}, ${actorUserId}::uuid)
+      ON CONFLICT (desk_date) DO UPDATE SET
+        stage=EXCLUDED.stage, document=EXCLUDED.document, revision=EXCLUDED.revision,
+        updated_by=EXCLUDED.updated_by, updated_at=now()
+    `;
+    await client`
+      INSERT INTO content.current_affairs_desk_history (desk_date, revision, action, stage, detail, document, actor_user_id)
+      VALUES (${date}::date, ${revision}, ${action}, ${stage}, ${detail}, ${document}::text::jsonb, ${actorUserId}::uuid)
     `;
   });
-  return { date: args.date, version };
-}
-
-export async function publishQuickDesk(args: { date: string; items: unknown; version: string; actorUserId: string }) {
-  const items = normalizeQuickDeskItems(args.items);
-  const body = renderQuickDeskMarkdown(items);
-  const summary = `${items.length} ${items.length === 1 ? "story" : "stories"}`;
-  const code = publicCode(args.date);
-  const version = await changeDate(args.date, args.version, async (client) => {
-    const rows = await client`
-      INSERT INTO content.learning_resources (
-        id, public_code, category, format, title, summary, language_code, content_date,
-        body_markdown, status, published_at, created_by, updated_by, created_at, updated_at
-      ) VALUES (
-        ${randomUUID()}::uuid, ${code}, 'current_affairs', 'article', ${title(args.date)}, ${summary}, 'en',
-        ${args.date}::date, ${body}, 'published', now(),
-        ${args.actorUserId}::uuid, ${args.actorUserId}::uuid, now(), now()
-      )
-      ON CONFLICT (public_code) DO UPDATE SET
-        summary=EXCLUDED.summary,
-        body_markdown=EXCLUDED.body_markdown,
-        published_at=CASE WHEN content.learning_resources.status='published'
-          THEN content.learning_resources.published_at ELSE now() END,
-        status='published',
-        updated_by=EXCLUDED.updated_by,
-        updated_at=now()
-      RETURNING id::text AS id
-    `;
-    await client`DELETE FROM content.learning_resources WHERE public_code=${draftCode(args.date)} AND status='draft'`;
-    await writeAudit(client, args.actorUserId, "current_affairs.quick_desk.published", String(rows[0].id), `Published ${code} with ${summary}`);
-  });
-  return { date: args.date, storyCount: items.length, version };
-}
-
-export async function unpublishQuickDesk(args: { date: string; version: string; actorUserId: string }) {
-  const code = publicCode(args.date);
-  const version = await changeDate(args.date, args.version, async (client) => {
-    const rows = await client`
-      UPDATE content.learning_resources
-      SET status='draft', published_at=NULL, updated_by=${args.actorUserId}::uuid, updated_at=now()
-      WHERE public_code=${code} AND status='published'
-      RETURNING id::text AS id
-    `;
-    if (!rows[0]) throw new Error("This date has nothing published from the Quick Desk");
-    await writeAudit(client, args.actorUserId, "current_affairs.quick_desk.unpublished", String(rows[0].id), `Unpublished ${code}`);
-  });
-  return { date: args.date, version };
+  return { date, revision: args.revision + 1 };
 }

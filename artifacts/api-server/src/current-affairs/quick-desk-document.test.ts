@@ -1,0 +1,37 @@
+import assert from "node:assert/strict";
+
+import { approvalProblems, contentHash, currentApprovals, describeChanges, normalizeStories, renderDeskMarkdown } from "./quick-desk-document";
+
+const mcq = { question: "Repo rate?", options: ["1", "2", "3", "4"], answer: 2, explanation: "As noted." };
+const stories = normalizeStories([
+  { id: "a", title: "RBI keeps [repo] rate", note: "# **Pointer** | x", url: "https://example.org/a_(1)", sourceName: "RBI", mcqs: [mcq], tags: { subject: "General Awareness", exams: ["SBI_PO", "SBI_PO"], relevantOn: "bad" }, editorNote: "check" },
+]);
+assert.equal(stories[0].title, "RBI keeps (repo) rate");
+assert.equal(stories[0].note, "Pointer x");
+assert.equal(stories[0].url, "https://example.org/a_%281%29");
+assert.deepEqual(stories[0].tags.exams, ["SBI_PO"]);
+assert.equal(stories[0].tags.relevantOn, "");
+assert.deepEqual(approvalProblems(stories, "en"), []);
+assert.equal(approvalProblems(stories, "hi").length, 1);
+assert.equal(approvalProblems([], "en").length, 1);
+
+const translated = normalizeStories([{ ...stories[0], translations: { hi: { title: "शीर्षक", note: "नोट", mcqs: [mcq] } } }]);
+assert.deepEqual(approvalProblems(translated, "hi"), []);
+const wrongAnswer = normalizeStories([{ ...translated[0], translations: { hi: { ...translated[0].translations.hi, mcqs: [{ ...mcq, answer: 0 }] } } }]);
+assert.equal(approvalProblems(wrongAnswer, "hi").length, 1);
+
+const approvals = { en: { hash: contentHash(translated, "en"), by: "u", at: "t" }, hi: { hash: contentHash(translated, "hi"), by: "u", at: "t" } };
+const internalOnly = [{ ...translated[0], editorNote: "other", assigneeId: "someone" }];
+assert.deepEqual(Object.keys(currentApprovals(internalOnly, approvals)), ["en", "hi"]);
+const hindiEdit = normalizeStories([{ ...translated[0], translations: { hi: { ...translated[0].translations.hi, title: "नया" } } }]);
+assert.deepEqual(Object.keys(currentApprovals(hindiEdit, approvals)), ["en"]);
+assert.deepEqual(Object.keys(currentApprovals([{ ...translated[0], title: "Changed" }], approvals)), []);
+
+assert.deepEqual(normalizeStories(translated), translated, "normalising is idempotent");
+assert.equal(describeChanges(stories, []), "1 removed");
+const markdown = renderDeskMarkdown(translated, "hi");
+assert.match(markdown, /## 1\. शीर्षक/);
+assert.match(markdown, /\*\*उत्तर:\*\* \(C\)/);
+assert.doesNotMatch(renderDeskMarkdown(stories, "en"), /check/);
+assert.throws(() => normalizeStories([{ title: "x", url: "javascript:alert(1)" }]), /web addresses/);
+console.log("quick desk document: ok");
