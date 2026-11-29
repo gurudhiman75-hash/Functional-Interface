@@ -10,6 +10,7 @@ import { languageV1QuestionStudioAdapter } from "./engines/language-v1-adapter";
 import { quantV4QuestionStudioAdapter } from "./engines/quant-v4-adapter";
 import { reasoningV1QuestionStudioAdapter } from "./engines/reasoning-v1-adapter";
 import { enrichQuestionStudioPackageCpTitles } from "./package-metadata";
+import { localizePersonNames } from "./localized-person-names";
 
 const adapters = new Map<QuestionStudioEngineId, QuestionStudioEngineAdapter>([
   [quantV4QuestionStudioAdapter.engineId, quantV4QuestionStudioAdapter],
@@ -197,6 +198,7 @@ export async function generateQuestionStudioQuestions(
   const result = await adapter.generate(request);
   return {
     ...result,
+    questions: localizePersonNames(result.questions, request.language),
     engineId: adapter.engineId,
   };
 }

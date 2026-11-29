@@ -5,6 +5,8 @@ import { runAvg001Cp004LocalizationPilot } from "./cp004-localization-quality-ru
 import { runAvg001Cp005LocalizationPilot } from "./cp005-localization-quality-runtime";
 import { runAvg001Cp006LocalizationPilot } from "./cp006-localization-quality-runtime";
 import { getAvg001QuestionEntry } from "./library";
+import { formatIndianNumber } from "./presentation-quality-v2";
+import { runAvg001EditorialV2Pipeline } from "./editorial-v2-release";
 import type { Avg001QuestionPackage, Avg001ValidationCheck } from "./types";
 
 export type Avg001ReleasedLocalizedLanguage = "hi" | "pa";
@@ -60,6 +62,16 @@ function localizedReleaseValidation(pkg: Avg001QuestionPackage) {
   return { valid: checks.every((check) => check.passed), checks };
 }
 
+/**
+ * The localized runtimes can emit rupee amounts without grouping ("₹390000") next to
+ * grouped distractors ("₹3,90,000"). Group every bare amount of five or more digits so
+ * the correct option is not distinguishable by formatting and the stem matches English.
+ */
+export function groupBareRupeeAmounts(text: string): string {
+  return text.replace(/₹(\d{5,})(\.\d+)?(?![\d,])/g, (_match, integer: string, decimal = "") =>
+    `₹${formatIndianNumber(integer)}${decimal}`);
+}
+
 export function applyAvg001LocalizedRelease(
   pkg: Avg001QuestionPackage,
 ): Avg001QuestionPackage {
@@ -75,9 +87,16 @@ export function applyAvg001LocalizedRelease(
   }
 
   const release = AVG_001_LOCALIZED_RELEASE.releases[pkg.language];
-  const validation = localizedReleaseValidation(pkg);
-  return {
+  const grouped: Avg001QuestionPackage = {
     ...pkg,
+    stem: groupBareRupeeAmounts(pkg.stem),
+    options: pkg.options.map(groupBareRupeeAmounts),
+    answer: groupBareRupeeAmounts(pkg.answer),
+    explanation: { ...pkg.explanation, lines: pkg.explanation.lines.map(groupBareRupeeAmounts) },
+  };
+  const validation = localizedReleaseValidation(grouped);
+  return {
+    ...grouped,
     maturity: "FROZEN",
     publiclyPublishable: true,
     validation,
@@ -108,5 +127,31 @@ export function runAvg001LocalizedRelease(input: {
     seed,
     language: input.language,
   });
-  return applyAvg001LocalizedRelease(localized);
+  return applyAvg001LocalizedRelease(adoptEnglishOptionFormatting(localized, input.questionLanguageId, seed));
+}
+
+const digitsOf = (value: string) => value.replace(/[^\d.-]/g, "");
+
+/**
+ * Localized runtimes build options from the base English package, before the English
+ * editorial pass adds the rupee sign and Indian grouping. When the two option sets hold
+ * exactly the same numbers in the same order, show the learner the English-formatted
+ * options so hi/pa never differ from the approved English presentation.
+ */
+function adoptEnglishOptionFormatting(
+  localized: Avg001QuestionPackage,
+  questionLanguageId: string,
+  seed: string,
+): Avg001QuestionPackage {
+  try {
+    const english = runAvg001EditorialV2Pipeline({ questionLanguageId, seed, language: "en" });
+    const same =
+      english.options.length === localized.options.length &&
+      english.correctIndex === localized.correctIndex &&
+      english.options.every((option, index) => digitsOf(option) === digitsOf(localized.options[index]!));
+    if (!same) return localized;
+    return { ...localized, options: [...english.options], answer: english.options[english.correctIndex]! };
+  } catch {
+    return localized;
+  }
 }
