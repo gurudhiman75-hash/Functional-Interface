@@ -84,11 +84,40 @@ function wrapSegment(segment: string): string {
   return output + segment.slice(cursor);
 }
 
-/** Wraps bare LaTeX runs inside running text (stems, prose). */
+// Plain-text exponents such as "(3^5 × 3^4)/3^1" or "8^(2/3)" (no LaTeX at all).
+const EXP_ATOM = String.raw`(?:\d+(?:\.\d+)?|(?<![A-Za-z])[A-Za-z](?![A-Za-z]))`;
+const EXP_GROUP = String.raw`\([0-9A-Za-z.+\-−×÷/^ ]*\)`;
+const EXP_POWER = String.raw`\^(?:\([^()]*\)|-?${EXP_ATOM})`;
+const EXP_UNIT = String.raw`(?:${EXP_GROUP}(?:${EXP_POWER})?|\(*${EXP_ATOM}(?:${EXP_POWER})?\)*)`;
+const EXP_RUN = new RegExp(String.raw`${EXP_UNIT}(?:\s?[×÷+\-−=/]\s?${EXP_UNIT})*`, "g");
+
+function exponentToLatex(exponent: string): string {
+  const inner = exponent.startsWith("(") ? exponent.slice(1, -1) : exponent;
+  const fraction = /^(-?\d+)\/(\d+)$/.exec(inner);
+  return fraction ? `\\frac{${fraction[1]}}{${fraction[2]}}` : inner;
+}
+
+function plainExponentsInSegment(segment: string): string {
+  if (!segment.includes("^")) return segment;
+  return segment.replace(EXP_RUN, (run) => {
+    if (!run.includes("^")) return run;
+    const latex = run
+      .replace(/\^(\([^()]*\)|-?[\w.]+)/g, (_m, exponent: string) => `^{${exponentToLatex(exponent)}}`)
+      .replace(/×/g, "\\times")
+      .replace(/÷/g, "\\div")
+      .replace(/−/g, "-");
+    return `\\(${latex}\\)`;
+  });
+}
+
+/** Wraps bare LaTeX runs and plain-text exponents inside running text (stems, prose). */
 export function wrapBareLatexInText(text: string): string {
   return String(text ?? "")
     .split(DELIMITED)
     .map((part, index) => (index % 2 === 1 ? part : wrapSegment(part)))
+    .join("")
+    .split(DELIMITED)
+    .map((part, index) => (index % 2 === 1 ? part : plainExponentsInSegment(part)))
     .join("");
 }
 
@@ -96,6 +125,6 @@ export function wrapBareLatexInText(text: string): string {
 export function wrapBareLatexOption(option: string): string {
   const value = String(option ?? "");
   const undelimited = value.split(DELIMITED).filter((_, index) => index % 2 === 0).join(" ");
-  if (!COMMAND.test(undelimited)) return value;
+  if (!COMMAND.test(undelimited)) return wrapBareLatexInText(value);
   return `\\(${value.trim()}\\)`;
 }

@@ -279,6 +279,12 @@ function buildStimulus(seed: string): Di003V2Stimulus {
   };
 }
 
+const WEEKDAYS = new Set(["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]);
+/** "on Wednesday" for weekday categories, "in 2021" / "in March" for everything else. */
+function inOn(category: string): string {
+  return `${WEEKDAYS.has(category) ? "on" : "in"} ${category}`;
+}
+
 function buildDrafts(seed: string, stimulus: Di003V2Stimulus): Draft[] {
   const points = stimulus.points;
   const aLabel = stimulus.series[0].label;
@@ -297,7 +303,7 @@ function buildDrafts(seed: string, stimulus: Di003V2Stimulus): Draft[] {
   const otherSeriesValue = directSeriesA ? directPoint.seriesB : directPoint.seriesA;
   const directSurface = surface(`${seed}:DIRECT_BAR_VALUE:stem`, [
     `How many ${stimulus.unit} did ${directLabel} record for ${directPoint.category}?`,
-    `According to the chart, how many ${stimulus.unit} are shown for ${directLabel} in ${directPoint.category}?`,
+    `According to the chart, how many ${stimulus.unit} are shown for ${directLabel} ${inOn(directPoint.category)}?`,
     `For ${directPoint.category}, how many ${stimulus.unit} did ${directLabel} record?`,
   ]);
 
@@ -325,7 +331,7 @@ function buildDrafts(seed: string, stimulus: Di003V2Stimulus): Draft[] {
   const crossDifference = differenceEntry.value;
   const differenceSurface = surface(`${seed}:CROSS_SERIES_DIFFERENCE:stem`, [
     `What is the difference in ${measure} between ${aLabel} and ${bLabel} for ${differencePoint.category}?`,
-    `In ${differencePoint.category}, what was the difference in ${measure} between ${aLabel} and ${bLabel}?`,
+    `${inOn(differencePoint.category).replace(/^on/, "On").replace(/^in/, "In")}, what was the difference in ${measure} between ${aLabel} and ${bLabel}?`,
     `Find the absolute difference in ${measure} between ${aLabel} and ${bLabel} for ${differencePoint.category}.`,
   ]);
 
@@ -333,8 +339,8 @@ function buildDrafts(seed: string, stimulus: Di003V2Stimulus): Draft[] {
   const combinedPoint = points[combinedIndex]!;
   const combinedTotal = combinedPoint.seriesA + combinedPoint.seriesB;
   const combinedSurface = surface(`${seed}:COMBINED_CATEGORY_TOTAL:stem`, [
-    `What was the combined ${measure} for ${aLabel} and ${bLabel} in ${combinedPoint.category}?`,
-    `Find the combined ${measure} for ${aLabel} and ${bLabel} in ${combinedPoint.category}.`,
+    `What was the combined ${measure} for ${aLabel} and ${bLabel} ${inOn(combinedPoint.category)}?`,
+    `Find the combined ${measure} for ${aLabel} and ${bLabel} ${inOn(combinedPoint.category)}.`,
     `Together, how many ${stimulus.unit} did ${aLabel} and ${bLabel} record for ${combinedPoint.category}?`,
   ]);
 
@@ -357,8 +363,8 @@ function buildDrafts(seed: string, stimulus: Di003V2Stimulus): Draft[] {
   const ratioB = ratioSeriesA ? points[ratioRight]!.seriesA : points[ratioRight]!.seriesB;
   const categoryRatio = ratioDisplay(ratioA, ratioB);
   const ratioSurface = surface(`${seed}:CATEGORY_RATIO_WITHIN_SERIES:stem`, [
-    `What is the ratio of ${ratioLabel}'s ${measure} in ${points[ratioLeft]!.category} to its ${measure} in ${points[ratioRight]!.category}?`,
-    `For ${ratioLabel}, compare the ${measure} in ${points[ratioLeft]!.category} and ${points[ratioRight]!.category}, in that order.`,
+    `What is the ratio of ${ratioLabel}'s ${measure} ${inOn(points[ratioLeft]!.category)} to its ${measure} ${inOn(points[ratioRight]!.category)}?`,
+    `For ${ratioLabel}, compare the ${measure} ${inOn(points[ratioLeft]!.category)} and ${points[ratioRight]!.category}, in that order.`,
     `What is the ${points[ratioLeft]!.category} : ${points[ratioRight]!.category} ratio of ${measure} for ${ratioLabel}?`,
   ]);
 
@@ -376,9 +382,9 @@ function buildDrafts(seed: string, stimulus: Di003V2Stimulus): Draft[] {
   const secondCombined = points[secondIndex]!.seriesA + points[secondIndex]!.seriesB;
   const combinedRatio = ratioDisplay(firstCombined, secondCombined);
   const combinedRatioSurface = surface(`${seed}:COMBINED_CATEGORY_RATIO:stem`, [
-    `What is the ratio of the combined ${measure} in ${points[firstIndex]!.category} to that in ${points[secondIndex]!.category}?`,
-    `Compare the combined ${measure} in ${points[firstIndex]!.category} and ${points[secondIndex]!.category}, in that order.`,
-    `What is the ratio of total ${measure} in ${points[firstIndex]!.category} to total ${measure} in ${points[secondIndex]!.category}?`,
+    `What is the ratio of the combined ${measure} ${inOn(points[firstIndex]!.category)} to that ${inOn(points[secondIndex]!.category)}?`,
+    `Compare the combined ${measure} ${inOn(points[firstIndex]!.category)} and ${points[secondIndex]!.category}, in that order.`,
+    `What is the ratio of total ${measure} ${inOn(points[firstIndex]!.category)} to total ${measure} ${inOn(points[secondIndex]!.category)}?`,
   ]);
 
   const [changeLeft, changeRight] = pair(`${seed}:percent-change`, points.length);
@@ -389,7 +395,7 @@ function buildDrafts(seed: string, stimulus: Di003V2Stimulus): Draft[] {
   const changeDifference = higherValue - lowerValue;
   const percentChange = formatPercent(changeDifference, lowerValue);
   const percentSurface = surface(`${seed}:PERCENT_CHANGE_WITHIN_SERIES:stem`, [
-    `By approximately what percentage were ${aLabel}’s ${measure} in ${points[higherIndex]!.category} higher than in ${points[lowerIndex]!.category}?`,
+    `By approximately what percentage were ${aLabel}’s ${measure} ${inOn(points[higherIndex]!.category)} higher than ${inOn(points[lowerIndex]!.category)}?`,
     `By approximately what percentage did ${aLabel}’s ${measure} increase from ${points[lowerIndex]!.category} to ${points[higherIndex]!.category}?`,
     `What was the approximate percentage increase in ${aLabel}’s ${measure} from ${points[lowerIndex]!.category} to ${points[higherIndex]!.category}?`,
   ]);
@@ -443,13 +449,13 @@ function buildDrafts(seed: string, stimulus: Di003V2Stimulus): Draft[] {
     {
       kind: "HIGHEST_CATEGORY_FOR_SERIES", difficulty: "Easy", stemSurfaceId: highestSurface.id, stem: highestSurface.text, answer: highestPoint.category,
       candidates: categoryTextCandidates(highestPoint.category),
-      explanation: { keyIdea: `Compare the five ${highestLabel} values and identify the largest one.`, steps: [`The largest ${highestLabel} value is ${highestSeriesA ? highestPoint.seriesA : highestPoint.seriesB}.`, `It occurs in ${highestPoint.category}.`] },
+      explanation: { keyIdea: `Compare the five ${highestLabel} values and identify the largest one.`, steps: [`The largest ${highestLabel} value is ${highestSeriesA ? highestPoint.seriesA : highestPoint.seriesB}.`, `It occurs ${inOn(highestPoint.category)}.`] },
       evidence: { seriesId: highestSeriesA ? "SERIES_A" : "SERIES_B", categoryIndex: points.indexOf(highestPoint) },
     },
     {
       kind: "LOWEST_CATEGORY_FOR_SERIES", difficulty: "Easy", stemSurfaceId: lowestSurface.id, stem: lowestSurface.text, answer: lowestPoint.category,
       candidates: categoryTextCandidates(lowestPoint.category),
-      explanation: { keyIdea: `Compare the five ${lowestLabel} values and identify the smallest one.`, steps: [`The smallest ${lowestLabel} value is ${lowestSeriesA ? lowestPoint.seriesA : lowestPoint.seriesB}.`, `It occurs in ${lowestPoint.category}.`] },
+      explanation: { keyIdea: `Compare the five ${lowestLabel} values and identify the smallest one.`, steps: [`The smallest ${lowestLabel} value is ${lowestSeriesA ? lowestPoint.seriesA : lowestPoint.seriesB}.`, `It occurs ${inOn(lowestPoint.category)}.`] },
       evidence: { seriesId: lowestSeriesA ? "SERIES_A" : "SERIES_B", categoryIndex: points.indexOf(lowestPoint) },
     },
     {
