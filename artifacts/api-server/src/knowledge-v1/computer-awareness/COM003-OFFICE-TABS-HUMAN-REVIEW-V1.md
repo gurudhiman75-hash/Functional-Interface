@@ -461,7 +461,7 @@ D. Cells
 **Trace:** COM003-OFFICE-TABS-009 · com003-excel-home-clipboard
 
 #### 2. COM003-OFFICE-TABS-010 — EASY
-**Question:** कक्ष का फ़ॉन्ट, फ़ॉन्ट आकार और पाठ शैली बदलने वाला Home टैबटैब समूह कौन-सा है?
+**Question:** कक्ष का फ़ॉन्ट, फ़ॉन्ट आकार और पाठ शैली बदलने वाला Home टैब समूह कौन-सा है?
 
 A. संरेखण
 B. Font
@@ -473,7 +473,7 @@ D. संपादन
 **Trace:** COM003-OFFICE-TABS-010 · com003-excel-home-font
 
 #### 3. COM003-OFFICE-TABS-011 — EASY
-**Question:** कक्ष सामग्री की संरेखण नियंत्रित करने वाला Home टैबटैब समूह कौन-सा है?
+**Question:** कक्ष सामग्री की संरेखण नियंत्रित करने वाला Home टैब समूह कौन-सा है?
 
 A. Clipboard
 B. Font
@@ -485,7 +485,7 @@ D. Styles
 **Trace:** COM003-OFFICE-TABS-011 · com003-excel-home-alignment
 
 #### 4. COM003-OFFICE-TABS-012 — EASY
-**Question:** मुद्रा, प्रतिशत या तिथि स्वरूप लगाने वाला Home टैबटैब समूह कौन-सा है?
+**Question:** मुद्रा, प्रतिशत या तिथि स्वरूप लगाने वाला Home टैब समूह कौन-सा है?
 
 A. Cells
 B. संपादन
@@ -497,7 +497,7 @@ D. Number
 **Trace:** COM003-OFFICE-TABS-012 · com003-excel-home-number-format
 
 #### 5. COM003-OFFICE-TABS-013 — EASY
-**Question:** चयनित कक्ष को मिलाना करके परिणाम को केंद्र करने वाला Home टैबटैब कमांड कौन-सा है?
+**Question:** चयनित कक्ष को मिलाना करके परिणाम को केंद्र करने वाला Home टैब कमांड कौन-सा है?
 
 A. Merge & Center
 B. लपेटना पाठ
@@ -509,7 +509,7 @@ D. Clear
 **Trace:** COM003-OFFICE-TABS-013 · com003-excel-home-merge-center
 
 #### 6. COM003-OFFICE-TABS-014 — EASY
-**Question:** कक्ष की लंबी पाठ को कक्ष के अंदर कई पंक्तियाँ में दिखाने वाला Home टैबटैब विकल्प कौन-सा है?
+**Question:** कक्ष की लंबी पाठ को कक्ष के अंदर कई पंक्तियाँ में दिखाने वाला Home टैब विकल्प कौन-सा है?
 
 A. Merge & Center
 B. लपेटना पाठ
@@ -521,7 +521,7 @@ D. Sort
 **Trace:** COM003-OFFICE-TABS-014 · com003-excel-home-wrap-text
 
 #### 7. COM003-OFFICE-TABS-015 — MEDIUM
-**Question:** कक्ष मान किसी नियम को पूरा करें तो स्वरूपण लगाने वाला Home टैबटैब सुविधा कौन-सा है?
+**Question:** कक्ष मान किसी नियम को पूरा करें तो स्वरूपण लगाने वाला Home टैब सुविधा कौन-सा है?
 
 A. Format Painter
 B. ढूँढना & चुनना
@@ -533,7 +533,7 @@ D. Clear
 **Trace:** COM003-OFFICE-TABS-015 · com003-excel-home-conditional-formatting
 
 #### 8. COM003-OFFICE-TABS-016 — MEDIUM
-**Question:** चयनित समीपवर्ती कक्ष में मान या सूत्र कॉपी करने वाला Home टैबटैब कमांड कौन-सा है?
+**Question:** चयनित समीपवर्ती कक्ष में मान या सूत्र कॉपी करने वाला Home टैब कमांड कौन-सा है?
 
 A. Sort
 B. Clear
@@ -559,7 +559,7 @@ D. Cells
 **Trace:** COM003-OFFICE-TABS-009 · com003-excel-home-clipboard
 
 #### 2. COM003-OFFICE-TABS-010 — EASY
-**Question:** ਸੈੱਲ ਦਾ ਫੌਂਟ, ਫੌਂਟ ਆਕਾਰ ਅਤੇ ਲਿਖਤ ਸ਼ੈਲੀ ਬਦਲਣ ਵਾਲਾ Home ਟੈਬਟੈਬ ਸਮੂਹ ਕਿਹੜਾ ਹੈ?
+**Question:** ਸੈੱਲ ਦਾ ਫੌਂਟ, ਫੌਂਟ ਆਕਾਰ ਅਤੇ ਲਿਖਤ ਸ਼ੈਲੀ ਬਦਲਣ ਵਾਲਾ Home ਟੈਬ ਸਮੂਹ ਕਿਹੜਾ ਹੈ?
 
 A. ਸੰਰેખਣ
 B. Font
@@ -571,7 +571,7 @@ D. ਸੋਧ
 **Trace:** COM003-OFFICE-TABS-010 · com003-excel-home-font
 
 #### 3. COM003-OFFICE-TABS-011 — EASY
-**Question:** ਸੈੱਲ ਸਮੱਗਰੀ ਦੀ ਸੰਰેખਣ ਨਿਯੰਤਰਿਤ ਕਰਨ ਵਾਲਾ Home ਟੈਬਟੈਬ ਸਮੂਹ ਕਿਹੜਾ ਹੈ?
+**Question:** ਸੈੱਲ ਸਮੱਗਰੀ ਦੀ ਸੰਰેખਣ ਨਿਯੰਤਰਿਤ ਕਰਨ ਵਾਲਾ Home ਟੈਬ ਸਮੂਹ ਕਿਹੜਾ ਹੈ?
 
 A. Clipboard
 B. Font
@@ -583,7 +583,7 @@ D. Styles
 **Trace:** COM003-OFFICE-TABS-011 · com003-excel-home-alignment
 
 #### 4. COM003-OFFICE-TABS-012 — EASY
-**Question:** ਮੁਦਰਾ, ਫੀਸਦੀ ਜਾਂ ਤਾਰੀਖ ਰੂਪ ਲਗਾਉਣ ਵਾਲਾ Home ਟੈਬਟੈਬ ਸਮੂਹ ਕਿਹੜਾ ਹੈ?
+**Question:** ਮੁਦਰਾ, ਫੀਸਦੀ ਜਾਂ ਤਾਰੀਖ ਰੂਪ ਲਗਾਉਣ ਵਾਲਾ Home ਟੈਬ ਸਮੂਹ ਕਿਹੜਾ ਹੈ?
 
 A. Cells
 B. ਸੋਧ
@@ -595,7 +595,7 @@ D. Number
 **Trace:** COM003-OFFICE-TABS-012 · com003-excel-home-number-format
 
 #### 5. COM003-OFFICE-TABS-013 — EASY
-**Question:** ਚੁਣਿਆ ਹੋਇਆ ਸੈੱਲ ਨੂੰ ਜੋੜ ਕੇ ਨਤੀਜਾ ਨੂੰ ਕੇਂਦਰ ਕਰਨ ਵਾਲਾ Home ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਚੁਣਿਆ ਹੋਇਆ ਸੈੱਲ ਨੂੰ ਜੋੜ ਕੇ ਨਤੀਜਾ ਨੂੰ ਕੇਂਦਰ ਕਰਨ ਵਾਲਾ Home ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Merge & Center
 B. ਲਪੇਟਣਾ ਲਿਖਤ
@@ -607,7 +607,7 @@ D. Clear
 **Trace:** COM003-OFFICE-TABS-013 · com003-excel-home-merge-center
 
 #### 6. COM003-OFFICE-TABS-014 — EASY
-**Question:** ਸੈੱਲ ਦੀ ਲੰਮੀ ਲਿਖਤ ਨੂੰ ਸੈੱਲ ਦੇ ਅੰਦਰ ਕਈ ਲਾਈਨਾਂ ਵਿੱਚ ਦਿਖਾਉਣ ਵਾਲਾ Home ਟੈਬਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
+**Question:** ਸੈੱਲ ਦੀ ਲੰਮੀ ਲਿਖਤ ਨੂੰ ਸੈੱਲ ਦੇ ਅੰਦਰ ਕਈ ਲਾਈਨਾਂ ਵਿੱਚ ਦਿਖਾਉਣ ਵਾਲਾ Home ਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
 
 A. Merge & Center
 B. ਲਪੇਟਣਾ ਲਿਖਤ
@@ -619,7 +619,7 @@ D. Sort
 **Trace:** COM003-OFFICE-TABS-014 · com003-excel-home-wrap-text
 
 #### 7. COM003-OFFICE-TABS-015 — MEDIUM
-**Question:** ਸੈੱਲ ਮੁੱਲ ਕਿਸੇ ਨਿਯਮ ਨੂੰ ਪੂਰਾ ਕਰਨ ਤਾਂ ਸਜਾਵਟ ਲਗਾਉਣ ਵਾਲਾ Home ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਸੈੱਲ ਮੁੱਲ ਕਿਸੇ ਨਿਯਮ ਨੂੰ ਪੂਰਾ ਕਰਨ ਤਾਂ ਸਜਾਵਟ ਲਗਾਉਣ ਵਾਲਾ Home ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. Format Painter
 B. ਲੱਭਣਾ & ਚੁਣਨਾ
@@ -631,7 +631,7 @@ D. Clear
 **Trace:** COM003-OFFICE-TABS-015 · com003-excel-home-conditional-formatting
 
 #### 8. COM003-OFFICE-TABS-016 — MEDIUM
-**Question:** ਚੁਣਿਆ ਹੋਇਆ ਨਾਲ ਲੱਗਦਾ ਸੈੱਲ ਵਿੱਚ ਮੁੱਲ ਜਾਂ ਫਾਰਮੂਲਾ ਕਾਪੀ ਕਰਨ ਵਾਲਾ Home ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਚੁਣਿਆ ਹੋਇਆ ਨਾਲ ਲੱਗਦਾ ਸੈੱਲ ਵਿੱਚ ਮੁੱਲ ਜਾਂ ਫਾਰਮੂਲਾ ਕਾਪੀ ਕਰਨ ਵਾਲਾ Home ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Sort
 B. Clear
@@ -745,7 +745,7 @@ D. Header & Footer
 #### Hindi
 
 #### 1. COM003-OFFICE-TABS-017 — EASY
-**Question:** चयनित श्रेणी को संरचित Excel तालिका में बदलने वाला Insert टैबटैब सुविधा कौन-सा है?
+**Question:** चयनित श्रेणी को संरचित Excel तालिका में बदलने वाला Insert टैब सुविधा कौन-सा है?
 
 A. तालिका
 B. WordArt
@@ -757,7 +757,7 @@ D. स्क्रीनशॉट
 **Trace:** COM003-OFFICE-TABS-017 · com003-excel-insert-table
 
 #### 2. COM003-OFFICE-TABS-018 — MEDIUM
-**Question:** फ़ील्ड के आधार पर कार्यपत्रक डेटा को सारांश बनाना और विश्लेषण करना करने वाला Insert टैबटैब सुविधा कौन-सा है?
+**Question:** फ़ील्ड के आधार पर कार्यपत्रक डेटा को सारांश बनाना और विश्लेषण करना करने वाला Insert टैब सुविधा कौन-सा है?
 
 A. स्पार्कलाइन
 B. PivotTable
@@ -769,7 +769,7 @@ D. Shape
 **Trace:** COM003-OFFICE-TABS-018 · com003-excel-insert-pivottable
 
 #### 3. COM003-OFFICE-TABS-019 — EASY
-**Question:** कार्यपत्रक डेटा को चित्रात्मक रूप में दिखाने वाला Insert टैबटैब सुविधा कौन-सा है?
+**Question:** कार्यपत्रक डेटा को चित्रात्मक रूप में दिखाने वाला Insert टैब सुविधा कौन-सा है?
 
 A. तालिका
 B. Name Manager
@@ -805,7 +805,7 @@ D. सूत्र त्रुटि
 **Trace:** COM003-OFFICE-TABS-021 · com003-excel-insert-sparkline
 
 #### 6. COM003-OFFICE-TABS-022 — EASY
-**Question:** Excel कार्यपत्रक में चित्र रखने वाला Insert टैबटैब कमांड कौन-सा है?
+**Question:** Excel कार्यपत्रक में चित्र रखने वाला Insert टैब कमांड कौन-सा है?
 
 A. PivotTable
 B. Pictures
@@ -817,7 +817,7 @@ D. Slicer
 **Trace:** COM003-OFFICE-TABS-022 · com003-excel-insert-picture
 
 #### 7. COM003-OFFICE-TABS-023 — MEDIUM
-**Question:** तालिका या PivotTable को बटन से फ़िल्टर करने वाला Insert टैबटैब सुविधा कौन-सा है?
+**Question:** तालिका या PivotTable को बटन से फ़िल्टर करने वाला Insert टैब सुविधा कौन-सा है?
 
 A. शीर्षलेख
 B. Shape
@@ -829,7 +829,7 @@ D. Symbol
 **Trace:** COM003-OFFICE-TABS-023 · com003-excel-insert-slicer
 
 #### 8. COM003-OFFICE-TABS-024 — EASY
-**Question:** मुद्रित पृष्ठ पर शीर्षलेख या पादलेख जोड़ने वाला Insert टैबटैब कमांड कौन-सा है?
+**Question:** मुद्रित पृष्ठ पर शीर्षलेख या पादलेख जोड़ने वाला Insert टैब कमांड कौन-सा है?
 
 A. Chart
 B. तालिका
@@ -843,7 +843,7 @@ D. Header & Footer
 #### Punjabi
 
 #### 1. COM003-OFFICE-TABS-017 — EASY
-**Question:** ਚੁਣਿਆ ਹੋਇਆ ਸ਼੍ਰੇਣੀ ਨੂੰ ਬਣਤਰਬੱਧ Excel ਟੇਬਲ ਵਿੱਚ ਬਦਲਣ ਵਾਲਾ Insert ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਚੁਣਿਆ ਹੋਇਆ ਸ਼੍ਰੇਣੀ ਨੂੰ ਬਣਤਰਬੱਧ Excel ਟੇਬਲ ਵਿੱਚ ਬਦਲਣ ਵਾਲਾ Insert ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. ਟੇਬਲ
 B. WordArt
@@ -855,7 +855,7 @@ D. ਸਕ੍ਰੀਨਸ਼ਾਟ
 **Trace:** COM003-OFFICE-TABS-017 · com003-excel-insert-table
 
 #### 2. COM003-OFFICE-TABS-018 — MEDIUM
-**Question:** ਫੀਲਡ ਦੇ ਆਧਾਰ ਉੱਤੇ ਵਰਕਸ਼ੀਟ ਡਾਟਾ ਨੂੰ ਸਾਰ ਬਣਾਉਣਾ ਅਤੇ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਨਾ ਕਰਨ ਵਾਲਾ Insert ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਫੀਲਡ ਦੇ ਆਧਾਰ ਉੱਤੇ ਵਰਕਸ਼ੀਟ ਡਾਟਾ ਨੂੰ ਸਾਰ ਬਣਾਉਣਾ ਅਤੇ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਨਾ ਕਰਨ ਵਾਲਾ Insert ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. ਸਪਾਰਕਲਾਈਨ
 B. PivotTable
@@ -867,7 +867,7 @@ D. Shape
 **Trace:** COM003-OFFICE-TABS-018 · com003-excel-insert-pivottable
 
 #### 3. COM003-OFFICE-TABS-019 — EASY
-**Question:** ਵਰਕਸ਼ੀਟ ਡਾਟਾ ਨੂੰ ਚਿੱਤਰਾਤਮਕ ਰੂਪ ਵਿੱਚ ਦਿਖਾਉਣ ਵਾਲਾ Insert ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਵਰਕਸ਼ੀਟ ਡਾਟਾ ਨੂੰ ਚਿੱਤਰਾਤਮਕ ਰੂਪ ਵਿੱਚ ਦਿਖਾਉਣ ਵਾਲਾ Insert ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. ਟੇਬਲ
 B. Name Manager
@@ -903,7 +903,7 @@ D. ਫਾਰਮੂਲਾ ਗਲਤੀ
 **Trace:** COM003-OFFICE-TABS-021 · com003-excel-insert-sparkline
 
 #### 6. COM003-OFFICE-TABS-022 — EASY
-**Question:** Excel ਵਰਕਸ਼ੀਟ ਵਿੱਚ ਤਸਵੀਰ ਰੱਖਣ ਵਾਲਾ Insert ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** Excel ਵਰਕਸ਼ੀਟ ਵਿੱਚ ਤਸਵੀਰ ਰੱਖਣ ਵਾਲਾ Insert ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. PivotTable
 B. Pictures
@@ -915,7 +915,7 @@ D. Slicer
 **Trace:** COM003-OFFICE-TABS-022 · com003-excel-insert-picture
 
 #### 7. COM003-OFFICE-TABS-023 — MEDIUM
-**Question:** ਟੇਬਲ ਜਾਂ PivotTable ਨੂੰ ਬਟਨ ਨਾਲ ਫਿਲਟਰ ਕਰਨ ਵਾਲਾ Insert ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਟੇਬਲ ਜਾਂ PivotTable ਨੂੰ ਬਟਨ ਨਾਲ ਫਿਲਟਰ ਕਰਨ ਵਾਲਾ Insert ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. ਉੱਪਰਲਾ ਸਿਰਲੇਖ
 B. Shape
@@ -927,7 +927,7 @@ D. Symbol
 **Trace:** COM003-OFFICE-TABS-023 · com003-excel-insert-slicer
 
 #### 8. COM003-OFFICE-TABS-024 — EASY
-**Question:** ਛਪੇ ਹੋਏ ਪੰਨੇ ਉੱਤੇ ਉੱਪਰਲਾ ਸਿਰਲੇਖ ਜਾਂ ਹੇਠਲਾ ਸਿਰਲੇਖ ਜੋੜਨ ਵਾਲਾ Insert ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਛਪੇ ਹੋਏ ਪੰਨੇ ਉੱਤੇ ਉੱਪਰਲਾ ਸਿਰਲੇਖ ਜਾਂ ਹੇਠਲਾ ਸਿਰਲੇਖ ਜੋੜਨ ਵਾਲਾ Insert ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Chart
 B. ਟੇਬਲ
@@ -1041,7 +1041,7 @@ D. Scale to Fit
 #### Hindi
 
 #### 1. COM003-OFFICE-TABS-025 — EASY
-**Question:** कार्यपुस्तिका पर समन्वित फ़ॉन्ट, रंग और प्रभाव लगाने वाला Page Layout टैबटैब सुविधा कौन-सा है?
+**Question:** कार्यपुस्तिका पर समन्वित फ़ॉन्ट, रंग और प्रभाव लगाने वाला Page Layout टैब सुविधा कौन-सा है?
 
 A. Themes
 B. Sort
@@ -1053,7 +1053,7 @@ D. Name Manager
 **Trace:** COM003-OFFICE-TABS-025 · com003-excel-page-layout-themes
 
 #### 2. COM003-OFFICE-TABS-026 — EASY
-**Question:** मुद्रित पृष्ठ के चारों ओर रिक्त स्थान नियंत्रित करने वाला Page Layout टैबटैब कमांड कौन-सा है?
+**Question:** मुद्रित पृष्ठ के चारों ओर रिक्त स्थान नियंत्रित करने वाला Page Layout टैब कमांड कौन-सा है?
 
 A. Orientation
 B. हाशिये
@@ -1065,7 +1065,7 @@ D. विराम
 **Trace:** COM003-OFFICE-TABS-026 · com003-excel-page-layout-margins
 
 #### 3. COM003-OFFICE-TABS-027 — EASY
-**Question:** पत्रक को पोर्ट्रेट और लैंडस्केप मुद्रण के बीच बदलने वाला Page Layout टैबटैब विकल्प कौन-सा है?
+**Question:** पत्रक को पोर्ट्रेट और लैंडस्केप मुद्रण के बीच बदलने वाला Page Layout टैब विकल्प कौन-सा है?
 
 A. आकार
 B. हाशिये
@@ -1077,7 +1077,7 @@ D. Print Area
 **Trace:** COM003-OFFICE-TABS-027 · com003-excel-page-layout-orientation
 
 #### 4. COM003-OFFICE-TABS-028 — EASY
-**Question:** मुद्रण के लिए कागज़ आकार चुनने वाला Page Layout टैबटैब विकल्प कौन-सा है?
+**Question:** मुद्रण के लिए कागज़ आकार चुनने वाला Page Layout टैब विकल्प कौन-सा है?
 
 A. हाशिये
 B. Themes
@@ -1089,7 +1089,7 @@ D. आकार
 **Trace:** COM003-OFFICE-TABS-028 · com003-excel-page-layout-size
 
 #### 5. COM003-OFFICE-TABS-029 — MEDIUM
-**Question:** मुद्रण को चयनित कक्ष की श्रेणी तक सीमित करने वाला Page Layout टैबटैब कमांड कौन-सा है?
+**Question:** मुद्रण को चयनित कक्ष की श्रेणी तक सीमित करने वाला Page Layout टैब कमांड कौन-सा है?
 
 A. Print Area
 B. Print Titles
@@ -1101,7 +1101,7 @@ D. Scale to Fit
 **Trace:** COM003-OFFICE-TABS-029 · com003-excel-page-layout-print-area
 
 #### 6. COM003-OFFICE-TABS-030 — MEDIUM
-**Question:** मैनुअल पृष्ठ विराम डालना या हटाना करने वाला Page Layout टैबटैब कमांड कौन-सा है?
+**Question:** मैनुअल पृष्ठ विराम डालना या हटाना करने वाला Page Layout टैब कमांड कौन-सा है?
 
 A. हाशिये
 B. विराम
@@ -1125,7 +1125,7 @@ D. Themes
 **Trace:** COM003-OFFICE-TABS-031 · com003-excel-page-layout-gridlines
 
 #### 8. COM003-OFFICE-TABS-032 — MEDIUM
-**Question:** कार्यपत्रक को चुने हुए पृष्ठ की चौड़ाई या ऊँचाई में समायोजित करना करने वाला Page Layout टैबटैब क्षेत्र कौन-सा है?
+**Question:** कार्यपत्रक को चुने हुए पृष्ठ की चौड़ाई या ऊँचाई में समायोजित करना करने वाला Page Layout टैब क्षेत्र कौन-सा है?
 
 A. Themes
 B. पृष्ठ सेटअप
@@ -1139,7 +1139,7 @@ D. Scale to Fit
 #### Punjabi
 
 #### 1. COM003-OFFICE-TABS-025 — EASY
-**Question:** ਵਰਕਬੁੱਕ ਉੱਤੇ ਸਮਨਵਿਤ ਫੌਂਟ, ਰੰਗ ਅਤੇ ਪ੍ਰਭਾਵ ਲਗਾਉਣ ਵਾਲਾ Page Layout ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਵਰਕਬੁੱਕ ਉੱਤੇ ਸਮਨਵਿਤ ਫੌਂਟ, ਰੰਗ ਅਤੇ ਪ੍ਰਭਾਵ ਲਗਾਉਣ ਵਾਲਾ Page Layout ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. Themes
 B. Sort
@@ -1151,7 +1151,7 @@ D. Name Manager
 **Trace:** COM003-OFFICE-TABS-025 · com003-excel-page-layout-themes
 
 #### 2. COM003-OFFICE-TABS-026 — EASY
-**Question:** ਛਪੇ ਹੋਏ ਪੰਨਾ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਖਾਲੀ ਥਾਂ ਨਿਯੰਤਰਿਤ ਕਰਨ ਵਾਲਾ Page Layout ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਛਪੇ ਹੋਏ ਪੰਨਾ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਖਾਲੀ ਥਾਂ ਨਿਯੰਤਰਿਤ ਕਰਨ ਵਾਲਾ Page Layout ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Orientation
 B. ਹਾਸ਼ੀਏ
@@ -1163,7 +1163,7 @@ D. ਵਿਰਾਮ
 **Trace:** COM003-OFFICE-TABS-026 · com003-excel-page-layout-margins
 
 #### 3. COM003-OFFICE-TABS-027 — EASY
-**Question:** ਵਰਕਸ਼ੀਟ ਨੂੰ ਪੋਰਟਰੇਟ ਅਤੇ ਲੈਂਡਸਕੇਪ ਛਪਾਈ ਵਿਚਕਾਰ ਬਦਲਣ ਵਾਲਾ Page Layout ਟੈਬਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
+**Question:** ਵਰਕਸ਼ੀਟ ਨੂੰ ਪੋਰਟਰੇਟ ਅਤੇ ਲੈਂਡਸਕੇਪ ਛਪਾਈ ਵਿਚਕਾਰ ਬਦਲਣ ਵਾਲਾ Page Layout ਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
 
 A. ਆਕਾਰ
 B. ਹਾਸ਼ੀਏ
@@ -1175,7 +1175,7 @@ D. Print Area
 **Trace:** COM003-OFFICE-TABS-027 · com003-excel-page-layout-orientation
 
 #### 4. COM003-OFFICE-TABS-028 — EASY
-**Question:** ਛਪਾਈ ਲਈ ਕਾਗਜ਼ ਆਕਾਰ ਚੁਣਨ ਵਾਲਾ Page Layout ਟੈਬਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
+**Question:** ਛਪਾਈ ਲਈ ਕਾਗਜ਼ ਆਕਾਰ ਚੁਣਨ ਵਾਲਾ Page Layout ਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
 
 A. ਹਾਸ਼ੀਏ
 B. Themes
@@ -1187,7 +1187,7 @@ D. ਆਕਾਰ
 **Trace:** COM003-OFFICE-TABS-028 · com003-excel-page-layout-size
 
 #### 5. COM003-OFFICE-TABS-029 — MEDIUM
-**Question:** ਛਪਾਈ ਨੂੰ ਚੁਣਿਆ ਹੋਇਆ ਸੈੱਲ ਦੀ ਸ਼੍ਰੇਣੀ ਤੱਕ ਸੀਮਿਤ ਕਰਨ ਵਾਲਾ Page Layout ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਛਪਾਈ ਨੂੰ ਚੁਣਿਆ ਹੋਇਆ ਸੈੱਲ ਦੀ ਸ਼੍ਰੇਣੀ ਤੱਕ ਸੀਮਿਤ ਕਰਨ ਵਾਲਾ Page Layout ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Print Area
 B. Print Titles
@@ -1199,7 +1199,7 @@ D. Scale to Fit
 **Trace:** COM003-OFFICE-TABS-029 · com003-excel-page-layout-print-area
 
 #### 6. COM003-OFFICE-TABS-030 — MEDIUM
-**Question:** ਹੱਥੋਂ ਪੰਨਾ ਵਿਰਾਮ ਸ਼ਾਮਲ ਕਰਨਾ ਜਾਂ ਹਟਾਉਣਾ ਕਰਨ ਵਾਲਾ Page Layout ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਹੱਥੋਂ ਪੰਨਾ ਵਿਰਾਮ ਸ਼ਾਮਲ ਕਰਨਾ ਜਾਂ ਹਟਾਉਣਾ ਕਰਨ ਵਾਲਾ Page Layout ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. ਹਾਸ਼ੀਏ
 B. ਵਿਰਾਮ
@@ -1223,7 +1223,7 @@ D. Themes
 **Trace:** COM003-OFFICE-TABS-031 · com003-excel-page-layout-gridlines
 
 #### 8. COM003-OFFICE-TABS-032 — MEDIUM
-**Question:** ਵਰਕਸ਼ੀਟ ਨੂੰ ਚੁਣੇ ਪੰਨੇ ਦੀ ਚੌੜਾਈ ਜਾਂ ਉਚਾਈ ਵਿੱਚ ਮਿਲਾਉਣਾ ਕਰਨ ਵਾਲਾ Page Layout ਟੈਬਟੈਬ ਖੇਤਰ ਕਿਹੜਾ ਹੈ?
+**Question:** ਵਰਕਸ਼ੀਟ ਨੂੰ ਚੁਣੇ ਪੰਨੇ ਦੀ ਚੌੜਾਈ ਜਾਂ ਉਚਾਈ ਵਿੱਚ ਮਿਲਾਉਣਾ ਕਰਨ ਵਾਲਾ Page Layout ਟੈਬ ਖੇਤਰ ਕਿਹੜਾ ਹੈ?
 
 A. Themes
 B. ਪੰਨਾ ਸੈਟਅਪ
@@ -1337,7 +1337,7 @@ D. Function Library
 #### Hindi
 
 #### 1. COM003-OFFICE-TABS-033 — EASY
-**Question:** अंतर्निहितमें Excel फ़ंक्शन की श्रेणियाँ रखने वाला सूत्र टैबटैब समूह कौन-सा है?
+**Question:** अंतर्निहितमें Excel फ़ंक्शन की श्रेणियाँ रखने वाला सूत्र टैब समूह कौन-सा है?
 
 A. Function Library
 B. कार्यपुस्तिका Views
@@ -1349,7 +1349,7 @@ D. पृष्ठ सेटअप
 **Trace:** COM003-OFFICE-TABS-033 · com003-excel-formulas-function-library
 
 #### 2. COM003-OFFICE-TABS-034 — EASY
-**Question:** फ़ंक्शन खोज करके डालना करने में मदद करने वाला सूत्र टैबटैब कमांड कौन-सा है?
+**Question:** फ़ंक्शन खोज करके डालना करने में मदद करने वाला सूत्र टैब कमांड कौन-सा है?
 
 A. Name Manager
 B. Insert Function
@@ -1361,7 +1361,7 @@ D. Show Formulas
 **Trace:** COM003-OFFICE-TABS-034 · com003-excel-formulas-insert-function
 
 #### 3. COM003-OFFICE-TABS-035 — EASY
-**Question:** पास का श्रेणी के लिए जल्दी से SUM सूत्र डालना करने वाला सूत्र टैबटैब कमांड कौन-सा है?
+**Question:** पास का श्रेणी के लिए जल्दी से SUM सूत्र डालना करने वाला सूत्र टैब कमांड कौन-सा है?
 
 A. मूल्यांकन करना सूत्र
 B. Name Manager
@@ -1373,7 +1373,7 @@ D. Error Checking
 **Trace:** COM003-OFFICE-TABS-035 · com003-excel-formulas-autosum
 
 #### 4. COM003-OFFICE-TABS-036 — MEDIUM
-**Question:** परिभाषित नाम बनाना, संपादित करें या हटाना करने वाला सूत्र टैबटैब कमांड कौन-सा है?
+**Question:** परिभाषित नाम बनाना, संपादित करें या हटाना करने वाला सूत्र टैब कमांड कौन-सा है?
 
 A. Insert Function
 B. Calculate Now
@@ -1409,7 +1409,7 @@ D. Error Checking
 **Trace:** COM003-OFFICE-TABS-038 · com003-excel-formulas-trace-dependents
 
 #### 7. COM003-OFFICE-TABS-039 — EASY
-**Question:** गणना किया गया परिणाम के बजाय कक्ष में सूत्र दिखाने वाला सूत्र टैबटैब कमांड कौन-सा है?
+**Question:** गणना किया गया परिणाम के बजाय कक्ष में सूत्र दिखाने वाला सूत्र टैब कमांड कौन-सा है?
 
 A. निरीक्षण विंडो
 B. Calculate पत्रक
@@ -1435,7 +1435,7 @@ D. Function Library
 #### Punjabi
 
 #### 1. COM003-OFFICE-TABS-033 — EASY
-**Question:** ਅੰਦਰੂਨੀਵਿੱਚ Excel ਫੰਕਸ਼ਨ ਦੀਆਂ ਸ਼੍ਰੇਣੀਆਂ ਰੱਖਣ ਵਾਲਾ ਫਾਰਮੂਲੇ ਟੈਬਟੈਬ ਸਮੂਹ ਕਿਹੜਾ ਹੈ?
+**Question:** ਅੰਦਰੂਨੀਵਿੱਚ Excel ਫੰਕਸ਼ਨ ਦੀਆਂ ਸ਼੍ਰੇਣੀਆਂ ਰੱਖਣ ਵਾਲਾ ਫਾਰਮੂਲੇ ਟੈਬ ਸਮੂਹ ਕਿਹੜਾ ਹੈ?
 
 A. Function Library
 B. ਵਰਕਬੁੱਕ Views
@@ -1447,7 +1447,7 @@ D. ਪੰਨਾ ਸੈਟਅਪ
 **Trace:** COM003-OFFICE-TABS-033 · com003-excel-formulas-function-library
 
 #### 2. COM003-OFFICE-TABS-034 — EASY
-**Question:** ਫੰਕਸ਼ਨ ਖੋਜ ਕਰਕੇ ਸ਼ਾਮਲ ਕਰਨਾ ਕਰਨ ਵਿੱਚ ਮਦਦ ਕਰਨ ਵਾਲਾ ਫਾਰਮੂਲੇ ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਫੰਕਸ਼ਨ ਖੋਜ ਕਰਕੇ ਸ਼ਾਮਲ ਕਰਨਾ ਕਰਨ ਵਿੱਚ ਮਦਦ ਕਰਨ ਵਾਲਾ ਫਾਰਮੂਲੇ ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Name Manager
 B. Insert Function
@@ -1459,7 +1459,7 @@ D. Show Formulas
 **Trace:** COM003-OFFICE-TABS-034 · com003-excel-formulas-insert-function
 
 #### 3. COM003-OFFICE-TABS-035 — EASY
-**Question:** ਨੇੜਲਾ ਸ਼੍ਰੇਣੀ ਲਈ ਜਲਦੀ SUM ਫਾਰਮੂਲਾ ਸ਼ਾਮਲ ਕਰਨਾ ਕਰਨ ਵਾਲਾ ਫਾਰਮੂਲੇ ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਨੇੜਲਾ ਸ਼੍ਰੇਣੀ ਲਈ ਜਲਦੀ SUM ਫਾਰਮੂਲਾ ਸ਼ਾਮਲ ਕਰਨਾ ਕਰਨ ਵਾਲਾ ਫਾਰਮੂਲੇ ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. ਮੁਲਾਂਕਣ ਕਰਨਾ ਫਾਰਮੂਲਾ
 B. Name Manager
@@ -1471,7 +1471,7 @@ D. Error Checking
 **Trace:** COM003-OFFICE-TABS-035 · com003-excel-formulas-autosum
 
 #### 4. COM003-OFFICE-TABS-036 — MEDIUM
-**Question:** ਪਰਿਭਾਸ਼ਿਤ ਨਾਮ ਬਣਾਉਣਾ, ਸੋਧੋ ਜਾਂ ਮਿਟਾਉਣਾ ਕਰਨ ਵਾਲਾ ਫਾਰਮੂਲੇ ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਪਰਿਭਾਸ਼ਿਤ ਨਾਮ ਬਣਾਉਣਾ, ਸੋਧੋ ਜਾਂ ਮਿਟਾਉਣਾ ਕਰਨ ਵਾਲਾ ਫਾਰਮੂਲੇ ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Insert Function
 B. Calculate Now
@@ -1507,7 +1507,7 @@ D. Error Checking
 **Trace:** COM003-OFFICE-TABS-038 · com003-excel-formulas-trace-dependents
 
 #### 7. COM003-OFFICE-TABS-039 — EASY
-**Question:** ਗਣਨਾ ਕੀਤਾ ਨਤੀਜੇ ਦੀ ਬਜਾਏ ਸੈੱਲ ਵਿੱਚ ਫਾਰਮੂਲੇ ਦਿਖਾਉਣ ਵਾਲਾ ਫਾਰਮੂਲੇ ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਗਣਨਾ ਕੀਤਾ ਨਤੀਜੇ ਦੀ ਬਜਾਏ ਸੈੱਲ ਵਿੱਚ ਫਾਰਮੂਲੇ ਦਿਖਾਉਣ ਵਾਲਾ ਫਾਰਮੂਲੇ ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. ਨਿਗਰਾਨੀ ਵਿੰਡੋ
 B. Calculate ਵਰਕਸ਼ੀਟ
@@ -1633,7 +1633,7 @@ D. Refresh All
 #### Hindi
 
 #### 1. COM003-OFFICE-TABS-041 — EASY
-**Question:** अभिलेख को आरोही या अवरोही क्रम में लगाने वाला Data टैबटैब कमांड कौन-सा है?
+**Question:** अभिलेख को आरोही या अवरोही क्रम में लगाने वाला Data टैब कमांड कौन-सा है?
 
 A. Sort
 B. फ़िल्टर
@@ -1645,7 +1645,7 @@ D. समूह
 **Trace:** COM003-OFFICE-TABS-041 · com003-excel-data-sort
 
 #### 2. COM003-OFFICE-TABS-042 — EASY
-**Question:** चयनित शर्तें पूरी करने वाले अभिलेख ही दिखाने वाला Data टैबटैब कमांड कौन-सा है?
+**Question:** चयनित शर्तें पूरी करने वाले अभिलेख ही दिखाने वाला Data टैब कमांड कौन-सा है?
 
 A. Sort
 B. फ़िल्टर
@@ -1657,7 +1657,7 @@ D. Flash Fill
 **Trace:** COM003-OFFICE-TABS-042 · com003-excel-data-filter
 
 #### 3. COM003-OFFICE-TABS-043 — MEDIUM
-**Question:** कक्ष में डाली जा सकने वाली मान या डेटा प्रकार को सीमित करना करने वाला Data टैबटैब सुविधा कौन-सा है?
+**Question:** कक्ष में डाली जा सकने वाली मान या डेटा प्रकार को सीमित करना करने वाला Data टैब सुविधा कौन-सा है?
 
 A. Sort
 B. Flash Fill
@@ -1669,7 +1669,7 @@ D. समेकित करना
 **Trace:** COM003-OFFICE-TABS-043 · com003-excel-data-validation
 
 #### 4. COM003-OFFICE-TABS-044 — EASY
-**Question:** कक्ष के अंदर ड्रॉप-डाउन सूची बनाने वाला Data टैबटैब सुविधा कौन-सा है?
+**Question:** कक्ष के अंदर ड्रॉप-डाउन सूची बनाने वाला Data टैब सुविधा कौन-सा है?
 
 A. Remove Duplicates
 B. Sort
@@ -1681,7 +1681,7 @@ D. Data Validation
 **Trace:** COM003-OFFICE-TABS-044 · com003-excel-data-drop-down
 
 #### 5. COM003-OFFICE-TABS-045 — MEDIUM
-**Question:** एक स्तंभ की पाठ को कई स्तंभ में विभाजित करें करने वाला Data टैबटैब कमांड कौन-सा है?
+**Question:** एक स्तंभ की पाठ को कई स्तंभ में विभाजित करें करने वाला Data टैब कमांड कौन-सा है?
 
 A. Text to Columns
 B. Flash Fill
@@ -1693,7 +1693,7 @@ D. Data Validation
 **Trace:** COM003-OFFICE-TABS-045 · com003-excel-data-text-to-columns
 
 #### 6. COM003-OFFICE-TABS-046 — EASY
-**Question:** चयनित श्रेणी से दोहराई गई अभिलेख हटाने वाला Data टैबटैब कमांड कौन-सा है?
+**Question:** चयनित श्रेणी से दोहराई गई अभिलेख हटाने वाला Data टैब कमांड कौन-सा है?
 
 A. Flash Fill
 B. Remove Duplicates
@@ -1705,7 +1705,7 @@ D. समूह
 **Trace:** COM003-OFFICE-TABS-046 · com003-excel-data-remove-duplicates
 
 #### 7. COM003-OFFICE-TABS-047 — MEDIUM
-**Question:** पैटर्न पहचानकर बाकी मान स्वचालित रूप से भरने वाला Data टैबटैब सुविधा कौन-सा है?
+**Question:** पैटर्न पहचानकर बाकी मान स्वचालित रूप से भरने वाला Data टैब सुविधा कौन-सा है?
 
 A. समेकित करना
 B. Sort
@@ -1717,7 +1717,7 @@ D. फ़िल्टर
 **Trace:** COM003-OFFICE-TABS-047 · com003-excel-data-flash-fill
 
 #### 8. COM003-OFFICE-TABS-048 — MEDIUM
-**Question:** जुड़ा हुआ प्रश्न और बाहरी डेटा को अद्यतन करने वाला Data टैबटैब कमांड कौन-सा है?
+**Question:** जुड़ा हुआ प्रश्न और बाहरी डेटा को अद्यतन करने वाला Data टैब कमांड कौन-सा है?
 
 A. What-If Analysis
 B. Text to Columns
@@ -1731,7 +1731,7 @@ D. ताज़ा करना सभी
 #### Punjabi
 
 #### 1. COM003-OFFICE-TABS-041 — EASY
-**Question:** ਰਿਕਾਰਡ ਨੂੰ ਵੱਧਦੇ ਕ੍ਰਮ ਵਿੱਚ ਜਾਂ ਘਟਦੇ ਕ੍ਰਮ ਵਿੱਚ ਕ੍ਰਮ ਵਿੱਚ ਲਗਾਉਣ ਵਾਲਾ Data ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਰਿਕਾਰਡ ਨੂੰ ਵੱਧਦੇ ਕ੍ਰਮ ਵਿੱਚ ਜਾਂ ਘਟਦੇ ਕ੍ਰਮ ਵਿੱਚ ਕ੍ਰਮ ਵਿੱਚ ਲਗਾਉਣ ਵਾਲਾ Data ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Sort
 B. ਫਿਲਟਰ
@@ -1743,7 +1743,7 @@ D. ਸਮੂਹ
 **Trace:** COM003-OFFICE-TABS-041 · com003-excel-data-sort
 
 #### 2. COM003-OFFICE-TABS-042 — EASY
-**Question:** ਚੁਣਿਆ ਹੋਇਆ ਸ਼ਰਤਾਂ ਪੂਰੀਆਂ ਕਰਨ ਵਾਲੇ ਰਿਕਾਰਡ ਹੀ ਦਿਖਾਉਣ ਵਾਲਾ Data ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਚੁਣਿਆ ਹੋਇਆ ਸ਼ਰਤਾਂ ਪੂਰੀਆਂ ਕਰਨ ਵਾਲੇ ਰਿਕਾਰਡ ਹੀ ਦਿਖਾਉਣ ਵਾਲਾ Data ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Sort
 B. ਫਿਲਟਰ
@@ -1755,7 +1755,7 @@ D. Flash Fill
 **Trace:** COM003-OFFICE-TABS-042 · com003-excel-data-filter
 
 #### 3. COM003-OFFICE-TABS-043 — MEDIUM
-**Question:** ਸੈੱਲ ਵਿੱਚ ਪਾਈਆਂ ਜਾ ਸਕਣ ਵਾਲੀਆਂ ਮੁੱਲ ਜਾਂ ਡਾਟਾ ਕਿਸਮ ਨੂੰ ਸੀਮਿਤ ਕਰਨਾ ਕਰਨ ਵਾਲਾ Data ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਸੈੱਲ ਵਿੱਚ ਪਾਈਆਂ ਜਾ ਸਕਣ ਵਾਲੀਆਂ ਮੁੱਲ ਜਾਂ ਡਾਟਾ ਕਿਸਮ ਨੂੰ ਸੀਮਿਤ ਕਰਨਾ ਕਰਨ ਵਾਲਾ Data ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. Sort
 B. Flash Fill
@@ -1767,7 +1767,7 @@ D. ਇਕੱਠਾ ਕਰਨਾ
 **Trace:** COM003-OFFICE-TABS-043 · com003-excel-data-validation
 
 #### 4. COM003-OFFICE-TABS-044 — EASY
-**Question:** ਸੈੱਲ ਦੇ ਅੰਦਰ ਡ੍ਰੌਪ-ਡਾਊਨ ਸੂਚੀ ਬਣਾਉਣ ਵਾਲਾ Data ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਸੈੱਲ ਦੇ ਅੰਦਰ ਡ੍ਰੌਪ-ਡਾਊਨ ਸੂਚੀ ਬਣਾਉਣ ਵਾਲਾ Data ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. Remove Duplicates
 B. Sort
@@ -1779,7 +1779,7 @@ D. Data Validation
 **Trace:** COM003-OFFICE-TABS-044 · com003-excel-data-drop-down
 
 #### 5. COM003-OFFICE-TABS-045 — MEDIUM
-**Question:** ਇੱਕ ਕਾਲਮ ਦੀ ਲਿਖਤ ਨੂੰ ਕਈ ਕਾਲਮ ਵਿੱਚ ਵੰਡੋ ਕਰਨ ਵਾਲਾ Data ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਇੱਕ ਕਾਲਮ ਦੀ ਲਿਖਤ ਨੂੰ ਕਈ ਕਾਲਮ ਵਿੱਚ ਵੰਡੋ ਕਰਨ ਵਾਲਾ Data ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Text to Columns
 B. Flash Fill
@@ -1791,7 +1791,7 @@ D. Data Validation
 **Trace:** COM003-OFFICE-TABS-045 · com003-excel-data-text-to-columns
 
 #### 6. COM003-OFFICE-TABS-046 — EASY
-**Question:** ਚੁਣਿਆ ਹੋਇਆ ਸ਼੍ਰੇਣੀ ਵਿੱਚੋਂ ਦੁਹਰਾਈ ਗਈ ਰਿਕਾਰਡ ਹਟਾਉਣ ਵਾਲਾ Data ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਚੁਣਿਆ ਹੋਇਆ ਸ਼੍ਰੇਣੀ ਵਿੱਚੋਂ ਦੁਹਰਾਈ ਗਈ ਰਿਕਾਰਡ ਹਟਾਉਣ ਵਾਲਾ Data ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Flash Fill
 B. Remove Duplicates
@@ -1803,7 +1803,7 @@ D. ਸਮੂਹ
 **Trace:** COM003-OFFICE-TABS-046 · com003-excel-data-remove-duplicates
 
 #### 7. COM003-OFFICE-TABS-047 — MEDIUM
-**Question:** ਨਮੂਨਾ ਪਛਾਣ ਕੇ ਬਾਕੀ ਮੁੱਲ ਆਪਣੇ ਆਪ ਭਰਨ ਵਾਲਾ Data ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਨਮੂਨਾ ਪਛਾਣ ਕੇ ਬਾਕੀ ਮੁੱਲ ਆਪਣੇ ਆਪ ਭਰਨ ਵਾਲਾ Data ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. ਇਕੱਠਾ ਕਰਨਾ
 B. Sort
@@ -1815,7 +1815,7 @@ D. ਫਿਲਟਰ
 **Trace:** COM003-OFFICE-TABS-047 · com003-excel-data-flash-fill
 
 #### 8. COM003-OFFICE-TABS-048 — MEDIUM
-**Question:** ਜੁੜਿਆ ਹੋਇਆ ਸਵਾਲ ਅਤੇ ਬਾਹਰੀ ਡਾਟਾ ਨੂੰ ਅਪਡੇਟ ਕਰਨ ਵਾਲਾ Data ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਜੁੜਿਆ ਹੋਇਆ ਸਵਾਲ ਅਤੇ ਬਾਹਰੀ ਡਾਟਾ ਨੂੰ ਅਪਡੇਟ ਕਰਨ ਵਾਲਾ Data ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. What-If Analysis
 B. Text to Columns
@@ -1929,7 +1929,7 @@ D. Notes
 #### Hindi
 
 #### 1. COM003-OFFICE-TABS-049 — EASY
-**Question:** कार्यपत्रक पाठ में वर्तनी त्रुटियाँ जाँच करने वाला समीक्षा टैबटैब कमांड कौन-सा है?
+**Question:** कार्यपत्रक पाठ में वर्तनी त्रुटियाँ जाँच करने वाला समीक्षा टैब कमांड कौन-सा है?
 
 A. Spelling
 B. सुरक्षित करना पत्रक
@@ -1941,7 +1941,7 @@ D. Thesaurus
 **Trace:** COM003-OFFICE-TABS-049 · com003-excel-review-spelling
 
 #### 2. COM003-OFFICE-TABS-050 — EASY
-**Question:** चयनित कक्ष में टिप्पणी जोड़ने वाला समीक्षा टैबटैब कमांड कौन-सा है?
+**Question:** चयनित कक्ष में टिप्पणी जोड़ने वाला समीक्षा टैब कमांड कौन-सा है?
 
 A. सुरक्षित करना कार्यपुस्तिका
 B. New Comment
@@ -1953,7 +1953,7 @@ D. सुगम्यता
 **Trace:** COM003-OFFICE-TABS-050 · com003-excel-review-new-comment
 
 #### 3. COM003-OFFICE-TABS-051 — EASY
-**Question:** वर्तमान कार्यपत्रक के कक्ष को अनचाहा बदलाव से सुरक्षित करना करने वाला समीक्षा टैबटैब कमांड कौन-सा है?
+**Question:** वर्तमान कार्यपत्रक के कक्ष को अनचाहा बदलाव से सुरक्षित करना करने वाला समीक्षा टैब कमांड कौन-सा है?
 
 A. सुरक्षित करना कार्यपुस्तिका
 B. Track Changes
@@ -1965,7 +1965,7 @@ D. साझा करें
 **Trace:** COM003-OFFICE-TABS-051 · com003-excel-review-protect-sheet
 
 #### 4. COM003-OFFICE-TABS-052 — MEDIUM
-**Question:** कार्यपत्रक जोड़ना या हटाना करने जैसे कार्यपुस्तिका-संरचना बदलाव को सुरक्षित करना करने वाला समीक्षा टैबटैब कमांड कौन-सा है?
+**Question:** कार्यपत्रक जोड़ना या हटाना करने जैसे कार्यपुस्तिका-संरचना बदलाव को सुरक्षित करना करने वाला समीक्षा टैब कमांड कौन-सा है?
 
 A. सुरक्षित करना पत्रक
 B. New Comment
@@ -1977,7 +1977,7 @@ D. सुरक्षित करना कार्यपुस्तिका
 **Trace:** COM003-OFFICE-TABS-052 · com003-excel-review-protect-workbook
 
 #### 5. COM003-OFFICE-TABS-053 — EASY
-**Question:** कार्यपुस्तिका में सुगम्यता समस्याएँ जाँच करने वाला समीक्षा टैबटैब सुविधा कौन-सा है?
+**Question:** कार्यपुस्तिका में सुगम्यता समस्याएँ जाँच करने वाला समीक्षा टैब सुविधा कौन-सा है?
 
 A. जाँच सुगम्यता
 B. Name Manager
@@ -1989,7 +1989,7 @@ D. लक्ष्य खोजें
 **Trace:** COM003-OFFICE-TABS-053 · com003-excel-review-accessibility
 
 #### 6. COM003-OFFICE-TABS-054 — MEDIUM
-**Question:** चयनित कार्यपत्रक पाठ का अनुवाद करने में मदद वाला समीक्षा टैबटैब कमांड कौन-सा है?
+**Question:** चयनित कार्यपत्रक पाठ का अनुवाद करने में मदद वाला समीक्षा टैब कमांड कौन-सा है?
 
 A. Spelling
 B. Translate
@@ -2001,7 +2001,7 @@ D. New Comment
 **Trace:** COM003-OFFICE-TABS-054 · com003-excel-review-translate
 
 #### 7. COM003-OFFICE-TABS-055 — EASY
-**Question:** चयनित शब्द के समान अर्थ वाले शब्द सुझाव करने वाला समीक्षा टैबटैब कमांड कौन-सा है?
+**Question:** चयनित शब्द के समान अर्थ वाले शब्द सुझाव करने वाला समीक्षा टैब कमांड कौन-सा है?
 
 A. Spelling
 B. New Comment
@@ -2013,7 +2013,7 @@ D. सुरक्षित करना पत्रक
 **Trace:** COM003-OFFICE-TABS-055 · com003-excel-review-thesaurus
 
 #### 8. COM003-OFFICE-TABS-056 — MEDIUM
-**Question:** Cells से संलग्न टिप्पणियाँ को पढ़ना, संपादित करें या हटाना करने वाला समीक्षा टैबटैब सुविधा कौन-सा है?
+**Question:** Cells से संलग्न टिप्पणियाँ को पढ़ना, संपादित करें या हटाना करने वाला समीक्षा टैब सुविधा कौन-सा है?
 
 A. फ़िल्टर
 B. निरीक्षण विंडो
@@ -2027,7 +2027,7 @@ D. टिप्पणियाँ
 #### Punjabi
 
 #### 1. COM003-OFFICE-TABS-049 — EASY
-**Question:** ਵਰਕਸ਼ੀਟ ਲਿਖਤ ਵਿੱਚ ਸ਼ਬਦ-ਜੋੜ ਗਲਤੀਆਂ ਜਾਂਚ ਕਰਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਵਰਕਸ਼ੀਟ ਲਿਖਤ ਵਿੱਚ ਸ਼ਬਦ-ਜੋੜ ਗਲਤੀਆਂ ਜਾਂਚ ਕਰਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Spelling
 B. ਸੁਰੱਖਿਅਤ ਕਰਨਾ ਵਰਕਸ਼ੀਟ
@@ -2039,7 +2039,7 @@ D. Thesaurus
 **Trace:** COM003-OFFICE-TABS-049 · com003-excel-review-spelling
 
 #### 2. COM003-OFFICE-TABS-050 — EASY
-**Question:** ਚੁਣਿਆ ਹੋਇਆ ਸੈੱਲ ਵਿੱਚ ਟਿੱਪਣੀ ਜੋੜਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਚੁਣਿਆ ਹੋਇਆ ਸੈੱਲ ਵਿੱਚ ਟਿੱਪਣੀ ਜੋੜਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. ਸੁਰੱਖਿਅਤ ਕਰਨਾ ਵਰਕਬੁੱਕ
 B. New Comment
@@ -2051,7 +2051,7 @@ D. ਪਹੁੰਚਯੋਗਤਾ
 **Trace:** COM003-OFFICE-TABS-050 · com003-excel-review-new-comment
 
 #### 3. COM003-OFFICE-TABS-051 — EASY
-**Question:** ਮੌਜੂਦਾ ਵਰਕਸ਼ੀਟ ਦੇ ਸੈੱਲ ਨੂੰ ਅਣਚਾਹਿਆ ਤਬਦੀਲੀਆਂ ਤੋਂ ਸੁਰੱਖਿਅਤ ਕਰਨਾ ਕਰਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਮੌਜੂਦਾ ਵਰਕਸ਼ੀਟ ਦੇ ਸੈੱਲ ਨੂੰ ਅਣਚਾਹਿਆ ਤਬਦੀਲੀਆਂ ਤੋਂ ਸੁਰੱਖਿਅਤ ਕਰਨਾ ਕਰਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. ਸੁਰੱਖਿਅਤ ਕਰਨਾ ਵਰਕਬੁੱਕ
 B. Track Changes
@@ -2063,7 +2063,7 @@ D. ਸਾਂਝਾ ਕਰੋ
 **Trace:** COM003-OFFICE-TABS-051 · com003-excel-review-protect-sheet
 
 #### 4. COM003-OFFICE-TABS-052 — MEDIUM
-**Question:** ਵਰਕਸ਼ੀਟਾਂ ਜੋੜਨਾ ਜਾਂ ਮਿਟਾਉਣਾ ਕਰਨ ਵਰਗੀਆਂ ਵਰਕਬੁੱਕ-ਬਣਤਰ ਤਬਦੀਲੀਆਂ ਨੂੰ ਸੁਰੱਖਿਅਤ ਕਰਨਾ ਕਰਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਵਰਕਸ਼ੀਟਾਂ ਜੋੜਨਾ ਜਾਂ ਮਿਟਾਉਣਾ ਕਰਨ ਵਰਗੀਆਂ ਵਰਕਬੁੱਕ-ਬਣਤਰ ਤਬਦੀਲੀਆਂ ਨੂੰ ਸੁਰੱਖਿਅਤ ਕਰਨਾ ਕਰਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. ਸੁਰੱਖਿਅਤ ਕਰਨਾ ਵਰਕਸ਼ੀਟ
 B. New Comment
@@ -2075,7 +2075,7 @@ D. ਸੁਰੱਖਿਅਤ ਕਰਨਾ ਵਰਕਬੁੱਕ
 **Trace:** COM003-OFFICE-TABS-052 · com003-excel-review-protect-workbook
 
 #### 5. COM003-OFFICE-TABS-053 — EASY
-**Question:** ਵਰਕਬੁੱਕ ਵਿੱਚ ਪਹੁੰਚਯੋਗਤਾ ਸਮੱਸਿਆਵਾਂ ਜਾਂਚ ਕਰਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਵਰਕਬੁੱਕ ਵਿੱਚ ਪਹੁੰਚਯੋਗਤਾ ਸਮੱਸਿਆਵਾਂ ਜਾਂਚ ਕਰਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. ਜਾਂਚ ਪਹੁੰਚਯੋਗਤਾ
 B. Name Manager
@@ -2087,7 +2087,7 @@ D. ਟੀਚਾ ਲੱਭੋ
 **Trace:** COM003-OFFICE-TABS-053 · com003-excel-review-accessibility
 
 #### 6. COM003-OFFICE-TABS-054 — MEDIUM
-**Question:** ਚੁਣਿਆ ਹੋਇਆ ਵਰਕਸ਼ੀਟ ਲਿਖਤ ਦਾ ਅਨੁਵਾਦ ਕਰਨ ਵਿੱਚ ਮਦਦ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਚੁਣਿਆ ਹੋਇਆ ਵਰਕਸ਼ੀਟ ਲਿਖਤ ਦਾ ਅਨੁਵਾਦ ਕਰਨ ਵਿੱਚ ਮਦਦ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Spelling
 B. Translate
@@ -2099,7 +2099,7 @@ D. New Comment
 **Trace:** COM003-OFFICE-TABS-054 · com003-excel-review-translate
 
 #### 7. COM003-OFFICE-TABS-055 — EASY
-**Question:** ਚੁਣਿਆ ਹੋਇਆ ਸ਼ਬਦ ਦੇ ਸਮਾਨ ਅਰਥ ਵਾਲੇ ਸ਼ਬਦ ਸੁਝਾਅ ਦੇਣਾ ਕਰਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਚੁਣਿਆ ਹੋਇਆ ਸ਼ਬਦ ਦੇ ਸਮਾਨ ਅਰਥ ਵਾਲੇ ਸ਼ਬਦ ਸੁਝਾਅ ਦੇਣਾ ਕਰਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Spelling
 B. New Comment
@@ -2111,7 +2111,7 @@ D. ਸੁਰੱਖਿਅਤ ਕਰਨਾ ਵਰਕਸ਼ੀਟ
 **Trace:** COM003-OFFICE-TABS-055 · com003-excel-review-thesaurus
 
 #### 8. COM003-OFFICE-TABS-056 — MEDIUM
-**Question:** Cells ਨਾਲ ਜੁੜਿਆ ਹੋਇਆ ਨੋਟ ਨੂੰ ਪੜ੍ਹਨਾ, ਸੋਧੋ ਜਾਂ ਮਿਟਾਉਣਾ ਕਰਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** Cells ਨਾਲ ਜੁੜਿਆ ਹੋਇਆ ਨੋਟ ਨੂੰ ਪੜ੍ਹਨਾ, ਸੋਧੋ ਜਾਂ ਮਿਟਾਉਣਾ ਕਰਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. ਫਿਲਟਰ
 B. ਨਿਗਰਾਨੀ ਵਿੰਡੋ
@@ -2225,7 +2225,7 @@ D. Hide
 #### Hindi
 
 #### 1. COM003-OFFICE-TABS-057 — EASY
-**Question:** कार्यपत्रक संपादन के लिए सामान्य Excel दृश्य टैबटैब विकल्प कौन-सा है?
+**Question:** कार्यपत्रक संपादन के लिए सामान्य Excel दृश्य टैब विकल्प कौन-सा है?
 
 A. सामान्य
 B. Page Break Preview
@@ -2237,7 +2237,7 @@ D. पूर्ण स्क्रीन
 **Trace:** COM003-OFFICE-TABS-057 · com003-excel-view-normal
 
 #### 2. COM003-OFFICE-TABS-058 — EASY
-**Question:** मुद्रण के समय कार्यपत्रक पृष्ठ कहाँ विराम होंगी, यह दिखाने वाला दृश्य टैबटैब विकल्प कौन-सा है?
+**Question:** मुद्रण के समय कार्यपत्रक पृष्ठ कहाँ विराम होंगी, यह दिखाने वाला दृश्य टैब विकल्प कौन-सा है?
 
 A. सामान्य
 B. Page Layout
@@ -2261,7 +2261,7 @@ D. सूत्र दृश्य
 **Trace:** COM003-OFFICE-TABS-059 · com003-excel-view-page-layout
 
 #### 4. COM003-OFFICE-TABS-060 — EASY
-**Question:** स्क्रॉल करना के दौरान ऊपर पंक्तियाँ या बायाँ स्तंभ दृश्यमान रखने वाला दृश्य टैबटैब कमांड कौन-सा है?
+**Question:** स्क्रॉल करना के दौरान ऊपर पंक्तियाँ या बायाँ स्तंभ दृश्यमान रखने वाला दृश्य टैब कमांड कौन-सा है?
 
 A. विभाजित करें
 B. Arrange All
@@ -2273,7 +2273,7 @@ D. Freeze Panes
 **Trace:** COM003-OFFICE-TABS-060 · com003-excel-view-freeze-panes
 
 #### 5. COM003-OFFICE-TABS-061 — EASY
-**Question:** कार्यपत्रक कक्ष को अलग दिखाने वाली पंक्तियाँ दिखाना या छिपाना करने वाली दृश्य टैबटैब सेटिंग कौन-सी है?
+**Question:** कार्यपत्रक कक्ष को अलग दिखाने वाली पंक्तियाँ दिखाना या छिपाना करने वाली दृश्य टैब सेटिंग कौन-सी है?
 
 A. ग्रिडलाइनें
 B. Headings
@@ -2285,7 +2285,7 @@ D. Zoom
 **Trace:** COM003-OFFICE-TABS-061 · com003-excel-view-gridlines
 
 #### 6. COM003-OFFICE-TABS-062 — EASY
-**Question:** सक्रिय कक्ष सूत्र दिखाने वाले क्षेत्र को दिखाना या छिपाना करने वाली दृश्य टैबटैब सेटिंग कौन-सी है?
+**Question:** सक्रिय कक्ष सूत्र दिखाने वाले क्षेत्र को दिखाना या छिपाना करने वाली दृश्य टैब सेटिंग कौन-सी है?
 
 A. ग्रिडलाइनें
 B. Formula Bar
@@ -2297,7 +2297,7 @@ D. Zoom
 **Trace:** COM003-OFFICE-TABS-062 · com003-excel-view-formula-bar
 
 #### 7. COM003-OFFICE-TABS-063 — EASY
-**Question:** कार्यपत्रक की पर-स्क्रीन आवर्धन बदलने वाला दृश्य टैबटैब नियंत्रण कौन-सा है?
+**Question:** कार्यपत्रक की पर-स्क्रीन आवर्धन बदलने वाला दृश्य टैब नियंत्रण कौन-सा है?
 
 A. Freeze Panes
 B. विभाजित करें
@@ -2323,7 +2323,7 @@ D. छिपाना
 #### Punjabi
 
 #### 1. COM003-OFFICE-TABS-057 — EASY
-**Question:** ਵਰਕਸ਼ੀਟ ਸੋਧ ਲਈ ਆਮ Excel ਦ੍ਰਿਸ਼ ਟੈਬਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
+**Question:** ਵਰਕਸ਼ੀਟ ਸੋਧ ਲਈ ਆਮ Excel ਦ੍ਰਿਸ਼ ਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
 
 A. ਆਮ
 B. Page Break Preview
@@ -2335,7 +2335,7 @@ D. ਪੂਰਾ ਸਕ੍ਰੀਨ
 **Trace:** COM003-OFFICE-TABS-057 · com003-excel-view-normal
 
 #### 2. COM003-OFFICE-TABS-058 — EASY
-**Question:** ਛਪਾਈ ਸਮੇਂ ਵਰਕਸ਼ੀਟ ਪੰਨੇ ਕਿੱਥੇ ਵਿਰਾਮ ਹੋਣਗੀਆਂ, ਇਹ ਦਿਖਾਉਣ ਵਾਲਾ ਦ੍ਰਿਸ਼ ਟੈਬਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
+**Question:** ਛਪਾਈ ਸਮੇਂ ਵਰਕਸ਼ੀਟ ਪੰਨੇ ਕਿੱਥੇ ਵਿਰਾਮ ਹੋਣਗੀਆਂ, ਇਹ ਦਿਖਾਉਣ ਵਾਲਾ ਦ੍ਰਿਸ਼ ਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
 
 A. ਆਮ
 B. Page Layout
@@ -2359,7 +2359,7 @@ D. ਫਾਰਮੂਲਾ ਦ੍ਰਿਸ਼
 **Trace:** COM003-OFFICE-TABS-059 · com003-excel-view-page-layout
 
 #### 4. COM003-OFFICE-TABS-060 — EASY
-**Question:** ਸਕ੍ਰੋਲ ਕਰਨਾ ਦੌਰਾਨ ਉੱਪਰ ਕਤਾਰਾਂ ਜਾਂ ਖੱਬਾ ਕਾਲਮ ਦਿੱਖਣਯੋਗ ਰੱਖਣ ਵਾਲਾ ਦ੍ਰਿਸ਼ ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਸਕ੍ਰੋਲ ਕਰਨਾ ਦੌਰਾਨ ਉੱਪਰ ਕਤਾਰਾਂ ਜਾਂ ਖੱਬਾ ਕਾਲਮ ਦਿੱਖਣਯੋਗ ਰੱਖਣ ਵਾਲਾ ਦ੍ਰਿਸ਼ ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. ਵੰਡੋ
 B. Arrange All
@@ -2371,7 +2371,7 @@ D. Freeze Panes
 **Trace:** COM003-OFFICE-TABS-060 · com003-excel-view-freeze-panes
 
 #### 5. COM003-OFFICE-TABS-061 — EASY
-**Question:** ਵਰਕਸ਼ੀਟ ਸੈੱਲ ਨੂੰ ਵੱਖ ਦਿਖਾਉਣ ਵਾਲੀਆਂ ਲਾਈਨਾਂ ਦਿਖਾਉਣਾ ਜਾਂ ਲੁਕਾਉਣਾ ਕਰਨ ਵਾਲੀ ਦ੍ਰਿਸ਼ ਟੈਬਟੈਬ ਸੈਟਿੰਗ ਕਿਹੜੀ ਹੈ?
+**Question:** ਵਰਕਸ਼ੀਟ ਸੈੱਲ ਨੂੰ ਵੱਖ ਦਿਖਾਉਣ ਵਾਲੀਆਂ ਲਾਈਨਾਂ ਦਿਖਾਉਣਾ ਜਾਂ ਲੁਕਾਉਣਾ ਕਰਨ ਵਾਲੀ ਦ੍ਰਿਸ਼ ਟੈਬ ਸੈਟਿੰਗ ਕਿਹੜੀ ਹੈ?
 
 A. ਗ੍ਰਿਡਲਾਈਨਾਂ
 B. Headings
@@ -2383,7 +2383,7 @@ D. Zoom
 **Trace:** COM003-OFFICE-TABS-061 · com003-excel-view-gridlines
 
 #### 6. COM003-OFFICE-TABS-062 — EASY
-**Question:** ਸਰਗਰਮ ਸੈੱਲ ਫਾਰਮੂਲਾ ਦਿਖਾਉਣ ਵਾਲੇ ਖੇਤਰ ਨੂੰ ਦਿਖਾਉਣਾ ਜਾਂ ਲੁਕਾਉਣਾ ਕਰਨ ਵਾਲੀ ਦ੍ਰਿਸ਼ ਟੈਬਟੈਬ ਸੈਟਿੰਗ ਕਿਹੜੀ ਹੈ?
+**Question:** ਸਰਗਰਮ ਸੈੱਲ ਫਾਰਮੂਲਾ ਦਿਖਾਉਣ ਵਾਲੇ ਖੇਤਰ ਨੂੰ ਦਿਖਾਉਣਾ ਜਾਂ ਲੁਕਾਉਣਾ ਕਰਨ ਵਾਲੀ ਦ੍ਰਿਸ਼ ਟੈਬ ਸੈਟਿੰਗ ਕਿਹੜੀ ਹੈ?
 
 A. ਗ੍ਰਿਡਲਾਈਨਾਂ
 B. Formula Bar
@@ -2395,7 +2395,7 @@ D. Zoom
 **Trace:** COM003-OFFICE-TABS-062 · com003-excel-view-formula-bar
 
 #### 7. COM003-OFFICE-TABS-063 — EASY
-**Question:** ਵਰਕਸ਼ੀਟ ਦੀ ਉੱਤੇ-ਸਕ੍ਰੀਨ ਵੱਡਾ ਕਰਨਾ ਬਦਲਣ ਵਾਲਾ ਦ੍ਰਿਸ਼ ਟੈਬਟੈਬ ਨਿਯੰਤਰਣ ਕਿਹੜਾ ਹੈ?
+**Question:** ਵਰਕਸ਼ੀਟ ਦੀ ਉੱਤੇ-ਸਕ੍ਰੀਨ ਵੱਡਾ ਕਰਨਾ ਬਦਲਣ ਵਾਲਾ ਦ੍ਰਿਸ਼ ਟੈਬ ਨਿਯੰਤਰਣ ਕਿਹੜਾ ਹੈ?
 
 A. Freeze Panes
 B. ਵੰਡੋ
@@ -2521,7 +2521,7 @@ D. Close
 #### Hindi
 
 #### 1. COM003-OFFICE-TABS-065 — EASY
-**Question:** रिक्त कार्यपुस्तिका या टेम्पलेट से नया कार्यपुस्तिका बनाने वाला File टैबटैब कमांड कौन-सा है?
+**Question:** रिक्त कार्यपुस्तिका या टेम्पलेट से नया कार्यपुस्तिका बनाने वाला File टैब कमांड कौन-सा है?
 
 A. नया
 B. Open
@@ -2533,7 +2533,7 @@ D. Export
 **Trace:** COM003-OFFICE-TABS-065 · com003-excel-file-new
 
 #### 2. COM003-OFFICE-TABS-066 — EASY
-**Question:** मौजूदा Excel कार्यपुस्तिका खोलने वाला File टैबटैब कमांड कौन-सा है?
+**Question:** मौजूदा Excel कार्यपुस्तिका खोलने वाला File टैब कमांड कौन-सा है?
 
 A. नया
 B. Open
@@ -2545,7 +2545,7 @@ D. Print
 **Trace:** COM003-OFFICE-TABS-066 · com003-excel-file-open
 
 #### 3. COM003-OFFICE-TABS-067 — EASY
-**Question:** कार्यपुस्तिका को नए नाम, स्थान या स्वरूप के साथ सहेजना करने वाला File टैबटैब कमांड कौन-सा है?
+**Question:** कार्यपुस्तिका को नए नाम, स्थान या स्वरूप के साथ सहेजना करने वाला File टैब कमांड कौन-सा है?
 
 A. नया
 B. Open
@@ -2557,7 +2557,7 @@ D. Close
 **Trace:** COM003-OFFICE-TABS-067 · com003-excel-file-save-as
 
 #### 4. COM003-OFFICE-TABS-068 — EASY
-**Question:** कार्यपुस्तिका की मुद्रण सेटिंग्स और मुद्रण पूर्वावलोकन खोलने वाला File टैबटैब कमांड कौन-सा है?
+**Question:** कार्यपुस्तिका की मुद्रण सेटिंग्स और मुद्रण पूर्वावलोकन खोलने वाला File टैब कमांड कौन-सा है?
 
 A. Info
 B. साझा करें
@@ -2569,7 +2569,7 @@ D. Print
 **Trace:** COM003-OFFICE-TABS-068 · com003-excel-file-print
 
 #### 5. COM003-OFFICE-TABS-069 — EASY
-**Question:** कार्यपुस्तिका गुण और सुरक्षा विकल्प दिखाने वाला File टैबटैब क्षेत्र कौन-सा है?
+**Question:** कार्यपुस्तिका गुण और सुरक्षा विकल्प दिखाने वाला File टैब क्षेत्र कौन-सा है?
 
 A. Info
 B. Open
@@ -2581,7 +2581,7 @@ D. Print
 **Trace:** COM003-OFFICE-TABS-069 · com003-excel-file-info
 
 #### 6. COM003-OFFICE-TABS-070 — EASY
-**Question:** कार्यपुस्तिका की कॉपी को दूसरे समर्थित स्वरूप में बनाने वाला File टैबटैब कमांड कौन-सा है?
+**Question:** कार्यपुस्तिका की कॉपी को दूसरे समर्थित स्वरूप में बनाने वाला File टैब कमांड कौन-सा है?
 
 A. Open
 B. Export
@@ -2593,7 +2593,7 @@ D. Close
 **Trace:** COM003-OFFICE-TABS-070 · com003-excel-file-export
 
 #### 7. COM003-OFFICE-TABS-071 — EASY
-**Question:** दूसरों के साथ कार्यपुस्तिका साझा करें करने के विकल्प देने वाला File टैबटैब कमांड कौन-सा है?
+**Question:** दूसरों के साथ कार्यपुस्तिका साझा करें करने के विकल्प देने वाला File टैब कमांड कौन-सा है?
 
 A. Print
 B. Info
@@ -2605,7 +2605,7 @@ D. Page Layout
 **Trace:** COM003-OFFICE-TABS-071 · com003-excel-file-share
 
 #### 8. COM003-OFFICE-TABS-072 — EASY
-**Question:** वर्तमान कार्यपुस्तिका बंद करने वाला File टैबटैब कमांड कौन-सा है?
+**Question:** वर्तमान कार्यपुस्तिका बंद करने वाला File टैब कमांड कौन-सा है?
 
 A. Export
 B. Save जैसे
@@ -2619,7 +2619,7 @@ D. Close
 #### Punjabi
 
 #### 1. COM003-OFFICE-TABS-065 — EASY
-**Question:** ਖਾਲੀ ਵਰਕਬੁੱਕ ਜਾਂ ਟੈਂਪਲੇਟ ਤੋਂ ਨਵਾਂ ਵਰਕਬੁੱਕ ਬਣਾਉਣ ਵਾਲਾ File ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਖਾਲੀ ਵਰਕਬੁੱਕ ਜਾਂ ਟੈਂਪਲੇਟ ਤੋਂ ਨਵਾਂ ਵਰਕਬੁੱਕ ਬਣਾਉਣ ਵਾਲਾ File ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. ਨਵਾਂ
 B. Open
@@ -2631,7 +2631,7 @@ D. Export
 **Trace:** COM003-OFFICE-TABS-065 · com003-excel-file-new
 
 #### 2. COM003-OFFICE-TABS-066 — EASY
-**Question:** ਮੌਜੂਦਾ Excel ਵਰਕਬੁੱਕ ਖੋਲ੍ਹਣ ਵਾਲਾ File ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਮੌਜੂਦਾ Excel ਵਰਕਬੁੱਕ ਖੋਲ੍ਹਣ ਵਾਲਾ File ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. ਨਵਾਂ
 B. Open
@@ -2643,7 +2643,7 @@ D. Print
 **Trace:** COM003-OFFICE-TABS-066 · com003-excel-file-open
 
 #### 3. COM003-OFFICE-TABS-067 — EASY
-**Question:** ਵਰਕਬੁੱਕ ਨੂੰ ਨਵੇਂ ਨਾਮ, ਥਾਂ ਜਾਂ ਰੂਪ ਨਾਲ ਸੰਭਾਲਣਾ ਕਰਨ ਵਾਲਾ File ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਵਰਕਬੁੱਕ ਨੂੰ ਨਵੇਂ ਨਾਮ, ਥਾਂ ਜਾਂ ਰੂਪ ਨਾਲ ਸੰਭਾਲਣਾ ਕਰਨ ਵਾਲਾ File ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. ਨਵਾਂ
 B. Open
@@ -2655,7 +2655,7 @@ D. Close
 **Trace:** COM003-OFFICE-TABS-067 · com003-excel-file-save-as
 
 #### 4. COM003-OFFICE-TABS-068 — EASY
-**Question:** ਵਰਕਬੁੱਕ ਦੀਆਂ ਛਪਾਈ ਸੈਟਿੰਗਾਂ ਅਤੇ ਛਪਾਈ ਪੂਰਵ-ਦ੍ਰਿਸ਼ ਖੋਲ੍ਹਣ ਵਾਲਾ File ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਵਰਕਬੁੱਕ ਦੀਆਂ ਛਪਾਈ ਸੈਟਿੰਗਾਂ ਅਤੇ ਛਪਾਈ ਪੂਰਵ-ਦ੍ਰਿਸ਼ ਖੋਲ੍ਹਣ ਵਾਲਾ File ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Info
 B. ਸਾਂਝਾ ਕਰੋ
@@ -2667,7 +2667,7 @@ D. Print
 **Trace:** COM003-OFFICE-TABS-068 · com003-excel-file-print
 
 #### 5. COM003-OFFICE-TABS-069 — EASY
-**Question:** ਵਰਕਬੁੱਕ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਅਤੇ ਸੁਰੱਖਿਆ ਵਿਕਲਪ ਦਿਖਾਉਣ ਵਾਲਾ File ਟੈਬਟੈਬ ਖੇਤਰ ਕਿਹੜਾ ਹੈ?
+**Question:** ਵਰਕਬੁੱਕ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਅਤੇ ਸੁਰੱਖਿਆ ਵਿਕਲਪ ਦਿਖਾਉਣ ਵਾਲਾ File ਟੈਬ ਖੇਤਰ ਕਿਹੜਾ ਹੈ?
 
 A. Info
 B. Open
@@ -2679,7 +2679,7 @@ D. Print
 **Trace:** COM003-OFFICE-TABS-069 · com003-excel-file-info
 
 #### 6. COM003-OFFICE-TABS-070 — EASY
-**Question:** ਵਰਕਬੁੱਕ ਦੀ ਕਾਪੀ ਨੂੰ ਹੋਰ ਸਮਰਥਿਤ ਰੂਪ ਵਿੱਚ ਬਣਾਉਣ ਵਾਲਾ File ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਵਰਕਬੁੱਕ ਦੀ ਕਾਪੀ ਨੂੰ ਹੋਰ ਸਮਰਥਿਤ ਰੂਪ ਵਿੱਚ ਬਣਾਉਣ ਵਾਲਾ File ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Open
 B. Export
@@ -2691,7 +2691,7 @@ D. Close
 **Trace:** COM003-OFFICE-TABS-070 · com003-excel-file-export
 
 #### 7. COM003-OFFICE-TABS-071 — EASY
-**Question:** ਹੋਰਾਂ ਨਾਲ ਵਰਕਬੁੱਕ ਸਾਂਝਾ ਕਰੋ ਕਰਨ ਦੇ ਵਿਕਲਪ ਦੇਣ ਵਾਲਾ File ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਹੋਰਾਂ ਨਾਲ ਵਰਕਬੁੱਕ ਸਾਂਝਾ ਕਰੋ ਕਰਨ ਦੇ ਵਿਕਲਪ ਦੇਣ ਵਾਲਾ File ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Print
 B. Info
@@ -2703,7 +2703,7 @@ D. Page Layout
 **Trace:** COM003-OFFICE-TABS-071 · com003-excel-file-share
 
 #### 8. COM003-OFFICE-TABS-072 — EASY
-**Question:** ਮੌਜੂਦਾ ਵਰਕਬੁੱਕ ਬੰਦ ਕਰਨ ਵਾਲਾ File ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਮੌਜੂਦਾ ਵਰਕਬੁੱਕ ਬੰਦ ਕਰਨ ਵਾਲਾ File ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Export
 B. Save ਵਜੋਂ
@@ -3113,7 +3113,7 @@ D. Replace
 #### Hindi
 
 #### 1. COM003-OFFICE-TABS-081 — EASY
-**Question:** PowerPoint प्रस्तुति में नया स्लाइड जोड़ने वाला Home टैबटैब कमांड कौन-सा है?
+**Question:** PowerPoint प्रस्तुति में नया स्लाइड जोड़ने वाला Home टैब कमांड कौन-सा है?
 
 A. नया स्लाइड
 B. Layout
@@ -3125,7 +3125,7 @@ D. Section
 **Trace:** COM003-OFFICE-TABS-081 · com003-powerpoint-home-new-slide
 
 #### 2. COM003-OFFICE-TABS-082 — EASY
-**Question:** स्लाइड पर स्थान-धारक की व्यवस्था बदलने वाला Home टैबटैब कमांड कौन-सा है?
+**Question:** स्लाइड पर स्थान-धारक की व्यवस्था बदलने वाला Home टैब कमांड कौन-सा है?
 
 A. नया स्लाइड
 B. Layout
@@ -3137,7 +3137,7 @@ D. Section
 **Trace:** COM003-OFFICE-TABS-082 · com003-powerpoint-home-layout
 
 #### 3. COM003-OFFICE-TABS-083 — MEDIUM
-**Question:** स्लाइड के स्थान-धारक को चयनित लेआउट के अनुसार पुनर्स्थापित करना करने वाला Home टैबटैब कमांड कौन-सा है?
+**Question:** स्लाइड के स्थान-धारक को चयनित लेआउट के अनुसार पुनर्स्थापित करना करने वाला Home टैब कमांड कौन-सा है?
 
 A. नया स्लाइड
 B. Layout
@@ -3149,7 +3149,7 @@ D. Section
 **Trace:** COM003-OFFICE-TABS-083 · com003-powerpoint-home-reset
 
 #### 4. COM003-OFFICE-TABS-084 — EASY
-**Question:** संबंधित स्लाइडें को नामित शीर्षक के नीचे समूह करने वाला Home टैबटैब सुविधा कौन-सा है?
+**Question:** संबंधित स्लाइडें को नामित शीर्षक के नीचे समूह करने वाला Home टैब सुविधा कौन-सा है?
 
 A. व्यवस्थित करना
 B. Replace
@@ -3161,7 +3161,7 @@ D. Section
 **Trace:** COM003-OFFICE-TABS-084 · com003-powerpoint-home-section
 
 #### 5. COM003-OFFICE-TABS-085 — EASY
-**Question:** चयनित स्लाइड पाठ का फ़ॉन्ट और आकार बदलने वाला Home टैबटैब समूह कौन-सा है?
+**Question:** चयनित स्लाइड पाठ का फ़ॉन्ट और आकार बदलने वाला Home टैब समूह कौन-सा है?
 
 A. Font
 B. Paragraph
@@ -3173,7 +3173,7 @@ D. संपादन
 **Trace:** COM003-OFFICE-TABS-085 · com003-powerpoint-home-font
 
 #### 6. COM003-OFFICE-TABS-086 — EASY
-**Question:** स्लाइड पाठ के बुलेट, संरेखण और पंक्ति अंतराल को नियंत्रित करने वाला Home टैबटैब समूह कौन-सा है?
+**Question:** स्लाइड पाठ के बुलेट, संरेखण और पंक्ति अंतराल को नियंत्रित करने वाला Home टैब समूह कौन-सा है?
 
 A. Font
 B. Paragraph
@@ -3185,7 +3185,7 @@ D. Clipboard
 **Trace:** COM003-OFFICE-TABS-086 · com003-powerpoint-home-paragraph
 
 #### 7. COM003-OFFICE-TABS-087 — MEDIUM
-**Question:** चयनित वस्तुएँ का आगेको-पीछे क्रम बदलने वाला Home टैबटैब कमांड कौन-सा है?
+**Question:** चयनित वस्तुएँ का आगेको-पीछे क्रम बदलने वाला Home टैब कमांड कौन-सा है?
 
 A. Layout
 B. रीसेट
@@ -3197,7 +3197,7 @@ D. नया स्लाइड
 **Trace:** COM003-OFFICE-TABS-087 · com003-powerpoint-home-arrange
 
 #### 8. COM003-OFFICE-TABS-088 — EASY
-**Question:** प्रस्तुति में पाठ ढूँढना करके उसे दूसरे पाठ से बदलने वाला Home टैबटैब संपादन कमांड कौन-सा है?
+**Question:** प्रस्तुति में पाठ ढूँढना करके उसे दूसरे पाठ से बदलने वाला Home टैब संपादन कमांड कौन-सा है?
 
 A. नया स्लाइड
 B. रीसेट
@@ -3211,7 +3211,7 @@ D. Replace
 #### Punjabi
 
 #### 1. COM003-OFFICE-TABS-081 — EASY
-**Question:** PowerPoint ਪੇਸ਼ਕਾਰੀ ਵਿੱਚ ਨਵਾਂ ਸਲਾਈਡ ਜੋੜਨ ਵਾਲਾ Home ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** PowerPoint ਪੇਸ਼ਕਾਰੀ ਵਿੱਚ ਨਵਾਂ ਸਲਾਈਡ ਜੋੜਨ ਵਾਲਾ Home ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. ਨਵਾਂ ਸਲਾਈਡ
 B. Layout
@@ -3223,7 +3223,7 @@ D. Section
 **Trace:** COM003-OFFICE-TABS-081 · com003-powerpoint-home-new-slide
 
 #### 2. COM003-OFFICE-TABS-082 — EASY
-**Question:** ਸਲਾਈਡ ਉੱਤੇ ਥਾਂ-ਧਾਰਕ ਦੀ ਬਣਤਰ ਬਦਲਣ ਵਾਲਾ Home ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਸਲਾਈਡ ਉੱਤੇ ਥਾਂ-ਧਾਰਕ ਦੀ ਬਣਤਰ ਬਦਲਣ ਵਾਲਾ Home ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. ਨਵਾਂ ਸਲਾਈਡ
 B. Layout
@@ -3235,7 +3235,7 @@ D. Section
 **Trace:** COM003-OFFICE-TABS-082 · com003-powerpoint-home-layout
 
 #### 3. COM003-OFFICE-TABS-083 — MEDIUM
-**Question:** ਸਲਾਈਡ ਦੇ ਥਾਂ-ਧਾਰਕ ਨੂੰ ਚੁਣਿਆ ਹੋਇਆ ਲੇਆਉਟ ਦੇ ਅਨੁਸਾਰ ਮੁੜ ਸਥਾਪਿਤ ਕਰਨਾ ਕਰਨ ਵਾਲਾ Home ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਸਲਾਈਡ ਦੇ ਥਾਂ-ਧਾਰਕ ਨੂੰ ਚੁਣਿਆ ਹੋਇਆ ਲੇਆਉਟ ਦੇ ਅਨੁਸਾਰ ਮੁੜ ਸਥਾਪਿਤ ਕਰਨਾ ਕਰਨ ਵਾਲਾ Home ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. ਨਵਾਂ ਸਲਾਈਡ
 B. Layout
@@ -3247,7 +3247,7 @@ D. Section
 **Trace:** COM003-OFFICE-TABS-083 · com003-powerpoint-home-reset
 
 #### 4. COM003-OFFICE-TABS-084 — EASY
-**Question:** ਸੰਬੰਧਿਤ ਸਲਾਈਡਾਂ ਨੂੰ ਨਾਮਿਤ ਸਿਰਲੇਖ ਹੇਠ ਸਮੂਹ ਕਰਨ ਵਾਲਾ Home ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਸੰਬੰਧਿਤ ਸਲਾਈਡਾਂ ਨੂੰ ਨਾਮਿਤ ਸਿਰਲੇਖ ਹੇਠ ਸਮੂਹ ਕਰਨ ਵਾਲਾ Home ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. ਵਿਵਸਥਿਤ ਕਰਨਾ
 B. Replace
@@ -3259,7 +3259,7 @@ D. Section
 **Trace:** COM003-OFFICE-TABS-084 · com003-powerpoint-home-section
 
 #### 5. COM003-OFFICE-TABS-085 — EASY
-**Question:** ਚੁਣਿਆ ਹੋਇਆ ਸਲਾਈਡ ਲਿਖਤ ਦਾ ਫੌਂਟ ਅਤੇ ਆਕਾਰ ਬਦਲਣ ਵਾਲਾ Home ਟੈਬਟੈਬ ਸਮੂਹ ਕਿਹੜਾ ਹੈ?
+**Question:** ਚੁਣਿਆ ਹੋਇਆ ਸਲਾਈਡ ਲਿਖਤ ਦਾ ਫੌਂਟ ਅਤੇ ਆਕਾਰ ਬਦਲਣ ਵਾਲਾ Home ਟੈਬ ਸਮੂਹ ਕਿਹੜਾ ਹੈ?
 
 A. Font
 B. Paragraph
@@ -3271,7 +3271,7 @@ D. ਸੋਧ
 **Trace:** COM003-OFFICE-TABS-085 · com003-powerpoint-home-font
 
 #### 6. COM003-OFFICE-TABS-086 — EASY
-**Question:** ਸਲਾਈਡ ਲਿਖਤ ਦੇ ਬੁਲੇਟ, ਸੰਰેખਣ ਅਤੇ ਲਾਈਨ ਫ਼ਾਸਲਾ ਨੂੰ ਨਿਯੰਤਰਿਤ ਕਰਨ ਵਾਲਾ Home ਟੈਬਟੈਬ ਸਮੂਹ ਕਿਹੜਾ ਹੈ?
+**Question:** ਸਲਾਈਡ ਲਿਖਤ ਦੇ ਬੁਲੇਟ, ਸੰਰેખਣ ਅਤੇ ਲਾਈਨ ਫ਼ਾਸਲਾ ਨੂੰ ਨਿਯੰਤਰਿਤ ਕਰਨ ਵਾਲਾ Home ਟੈਬ ਸਮੂਹ ਕਿਹੜਾ ਹੈ?
 
 A. Font
 B. Paragraph
@@ -3283,7 +3283,7 @@ D. Clipboard
 **Trace:** COM003-OFFICE-TABS-086 · com003-powerpoint-home-paragraph
 
 #### 7. COM003-OFFICE-TABS-087 — MEDIUM
-**Question:** ਚੁਣਿਆ ਹੋਇਆ ਵਸਤੂਆਂ ਦਾ ਅੱਗੇਨੂੰ-ਪਿੱਛੇ ਕ੍ਰਮ ਬਦਲਣ ਵਾਲਾ Home ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਚੁਣਿਆ ਹੋਇਆ ਵਸਤੂਆਂ ਦਾ ਅੱਗੇਨੂੰ-ਪਿੱਛੇ ਕ੍ਰਮ ਬਦਲਣ ਵਾਲਾ Home ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Layout
 B. ਰੀਸੈੱਟ
@@ -3295,7 +3295,7 @@ D. ਨਵਾਂ ਸਲਾਈਡ
 **Trace:** COM003-OFFICE-TABS-087 · com003-powerpoint-home-arrange
 
 #### 8. COM003-OFFICE-TABS-088 — EASY
-**Question:** ਪੇਸ਼ਕਾਰੀ ਵਿੱਚ ਲਿਖਤ ਲੱਭਣਾ ਕਰਕੇ ਉਸ ਨੂੰ ਹੋਰ ਲਿਖਤ ਨਾਲ ਬਦਲਣ ਵਾਲਾ Home ਟੈਬਟੈਬ ਸੋਧ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਪੇਸ਼ਕਾਰੀ ਵਿੱਚ ਲਿਖਤ ਲੱਭਣਾ ਕਰਕੇ ਉਸ ਨੂੰ ਹੋਰ ਲਿਖਤ ਨਾਲ ਬਦਲਣ ਵਾਲਾ Home ਟੈਬ ਸੋਧ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. ਨਵਾਂ ਸਲਾਈਡ
 B. ਰੀਸੈੱਟ
@@ -3409,7 +3409,7 @@ D. Header & Footer
 #### Hindi
 
 #### 1. COM003-OFFICE-TABS-089 — EASY
-**Question:** PowerPoint स्लाइड में पंक्तियाँ और स्तंभ रखने वाला Insert टैबटैब सुविधा कौन-सा है?
+**Question:** PowerPoint स्लाइड में पंक्तियाँ और स्तंभ रखने वाला Insert टैब सुविधा कौन-सा है?
 
 A. तालिका
 B. Chart
@@ -3421,7 +3421,7 @@ D. WordArt
 **Trace:** COM003-OFFICE-TABS-089 · com003-powerpoint-insert-table
 
 #### 2. COM003-OFFICE-TABS-090 — EASY
-**Question:** PowerPoint स्लाइड में चित्र जोड़ने वाला Insert टैबटैब कमांड कौन-सा है?
+**Question:** PowerPoint स्लाइड में चित्र जोड़ने वाला Insert टैब कमांड कौन-सा है?
 
 A. Chart
 B. Pictures
@@ -3433,7 +3433,7 @@ D. वस्तु
 **Trace:** COM003-OFFICE-TABS-090 · com003-powerpoint-insert-pictures
 
 #### 3. COM003-OFFICE-TABS-091 — EASY
-**Question:** आयत, तीर और अन्य ज्यामितीय वस्तुएँ जोड़ने वाला Insert टैबटैब सुविधा कौन-सा है?
+**Question:** आयत, तीर और अन्य ज्यामितीय वस्तुएँ जोड़ने वाला Insert टैब सुविधा कौन-सा है?
 
 A. तालिका
 B. Icons
@@ -3445,7 +3445,7 @@ D. स्क्रीनशॉट
 **Trace:** COM003-OFFICE-TABS-091 · com003-powerpoint-insert-shapes
 
 #### 4. COM003-OFFICE-TABS-092 — EASY
-**Question:** संबंध या प्रक्रियाएँ को पहले से तैयार आरेख से दिखाने वाला Insert टैबटैब सुविधा कौन-सा है?
+**Question:** संबंध या प्रक्रियाएँ को पहले से तैयार आरेख से दिखाने वाला Insert टैब सुविधा कौन-सा है?
 
 A. Chart
 B. WordArt
@@ -3457,7 +3457,7 @@ D. SmartArt
 **Trace:** COM003-OFFICE-TABS-092 · com003-powerpoint-insert-smartart
 
 #### 5. COM003-OFFICE-TABS-093 — EASY
-**Question:** संख्यात्मक जानकारी को ग्राफ़ के रूप में दिखाने वाला Insert टैबटैब सुविधा कौन-सा है?
+**Question:** संख्यात्मक जानकारी को ग्राफ़ के रूप में दिखाने वाला Insert टैब सुविधा कौन-सा है?
 
 A. Chart
 B. तालिका
@@ -3469,7 +3469,7 @@ D. Symbol
 **Trace:** COM003-OFFICE-TABS-093 · com003-powerpoint-insert-chart
 
 #### 6. COM003-OFFICE-TABS-094 — EASY
-**Question:** स्लाइड पर पाठ लिखने के लिए स्थानांतरित करने योग्य क्षेत्र बनाने वाला Insert टैबटैब कमांड कौन-सा है?
+**Question:** स्लाइड पर पाठ लिखने के लिए स्थानांतरित करने योग्य क्षेत्र बनाने वाला Insert टैब कमांड कौन-सा है?
 
 A. WordArt
 B. Text Box
@@ -3481,7 +3481,7 @@ D. Equation
 **Trace:** COM003-OFFICE-TABS-094 · com003-powerpoint-insert-text-box
 
 #### 7. COM003-OFFICE-TABS-095 — EASY
-**Question:** प्रस्तुति में ध्वनि या फ़िल्म जोड़ने वाले Insert टैबटैब कमांड कौन-से हैं?
+**Question:** प्रस्तुति में ध्वनि या फ़िल्म जोड़ने वाले Insert टैब कमांड कौन-से हैं?
 
 A. तालिका और Chart
 B. Shapes और Icons
@@ -3493,7 +3493,7 @@ D. शीर्षलेख और पादलेख
 **Trace:** COM003-OFFICE-TABS-095 · com003-powerpoint-insert-audio-video
 
 #### 8. COM003-OFFICE-TABS-096 — EASY
-**Question:** स्लाइड संख्याएँ, तिथि/समय या पादलेख पाठ जोड़ने में मदद वाला Insert टैबटैब संवाद कौन-सा है?
+**Question:** स्लाइड संख्याएँ, तिथि/समय या पादलेख पाठ जोड़ने में मदद वाला Insert टैब संवाद कौन-सा है?
 
 A. Chart
 B. SmartArt
@@ -3507,7 +3507,7 @@ D. Header & Footer
 #### Punjabi
 
 #### 1. COM003-OFFICE-TABS-089 — EASY
-**Question:** PowerPoint ਸਲਾਈਡ ਵਿੱਚ ਕਤਾਰਾਂ ਅਤੇ ਕਾਲਮ ਰੱਖਣ ਵਾਲਾ Insert ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** PowerPoint ਸਲਾਈਡ ਵਿੱਚ ਕਤਾਰਾਂ ਅਤੇ ਕਾਲਮ ਰੱਖਣ ਵਾਲਾ Insert ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. ਟੇਬਲ
 B. Chart
@@ -3519,7 +3519,7 @@ D. WordArt
 **Trace:** COM003-OFFICE-TABS-089 · com003-powerpoint-insert-table
 
 #### 2. COM003-OFFICE-TABS-090 — EASY
-**Question:** PowerPoint ਸਲਾਈਡ ਵਿੱਚ ਤਸਵੀਰ ਜੋੜਨ ਵਾਲਾ Insert ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** PowerPoint ਸਲਾਈਡ ਵਿੱਚ ਤਸਵੀਰ ਜੋੜਨ ਵਾਲਾ Insert ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Chart
 B. Pictures
@@ -3531,7 +3531,7 @@ D. ਵਸਤੂ
 **Trace:** COM003-OFFICE-TABS-090 · com003-powerpoint-insert-pictures
 
 #### 3. COM003-OFFICE-TABS-091 — EASY
-**Question:** ਆਇਤ, ਤੀਰ ਅਤੇ ਹੋਰ ਜਿਆਮਿਤੀ ਵਸਤੂਆਂ ਜੋੜਨ ਵਾਲਾ Insert ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਆਇਤ, ਤੀਰ ਅਤੇ ਹੋਰ ਜਿਆਮਿਤੀ ਵਸਤੂਆਂ ਜੋੜਨ ਵਾਲਾ Insert ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. ਟੇਬਲ
 B. Icons
@@ -3543,7 +3543,7 @@ D. ਸਕ੍ਰੀਨਸ਼ਾਟ
 **Trace:** COM003-OFFICE-TABS-091 · com003-powerpoint-insert-shapes
 
 #### 4. COM003-OFFICE-TABS-092 — EASY
-**Question:** ਸੰਬੰਧ ਜਾਂ ਪ੍ਰਕਿਰਿਆਵਾਂ ਨੂੰ ਪਹਿਲਾਂ ਤੋਂ ਤਿਆਰ ਚਿੱਤਰ ਨਾਲ ਦਿਖਾਉਣ ਵਾਲਾ Insert ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਸੰਬੰਧ ਜਾਂ ਪ੍ਰਕਿਰਿਆਵਾਂ ਨੂੰ ਪਹਿਲਾਂ ਤੋਂ ਤਿਆਰ ਚਿੱਤਰ ਨਾਲ ਦਿਖਾਉਣ ਵਾਲਾ Insert ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. Chart
 B. WordArt
@@ -3555,7 +3555,7 @@ D. SmartArt
 **Trace:** COM003-OFFICE-TABS-092 · com003-powerpoint-insert-smartart
 
 #### 5. COM003-OFFICE-TABS-093 — EASY
-**Question:** ਅੰਕੀ ਜਾਣਕਾਰੀ ਨੂੰ ਗ੍ਰਾਫ ਦੇ ਰੂਪ ਵਿੱਚ ਦਿਖਾਉਣ ਵਾਲਾ Insert ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਅੰਕੀ ਜਾਣਕਾਰੀ ਨੂੰ ਗ੍ਰਾਫ ਦੇ ਰੂਪ ਵਿੱਚ ਦਿਖਾਉਣ ਵਾਲਾ Insert ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. Chart
 B. ਟੇਬਲ
@@ -3567,7 +3567,7 @@ D. Symbol
 **Trace:** COM003-OFFICE-TABS-093 · com003-powerpoint-insert-chart
 
 #### 6. COM003-OFFICE-TABS-094 — EASY
-**Question:** ਸਲਾਈਡ ਉੱਤੇ ਲਿਖਤ ਲਿਖਣ ਲਈ ਹਿਲਾਉਣਯੋਗ ਖੇਤਰ ਬਣਾਉਣ ਵਾਲਾ Insert ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਸਲਾਈਡ ਉੱਤੇ ਲਿਖਤ ਲਿਖਣ ਲਈ ਹਿਲਾਉਣਯੋਗ ਖੇਤਰ ਬਣਾਉਣ ਵਾਲਾ Insert ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. WordArt
 B. Text Box
@@ -3579,7 +3579,7 @@ D. Equation
 **Trace:** COM003-OFFICE-TABS-094 · com003-powerpoint-insert-text-box
 
 #### 7. COM003-OFFICE-TABS-095 — EASY
-**Question:** ਪੇਸ਼ਕਾਰੀ ਵਿੱਚ ਧੁਨੀ ਜਾਂ ਫ਼ਿਲਮ ਜੋੜਨ ਵਾਲੇ Insert ਟੈਬਟੈਬ ਕਮਾਂਡਾਂ ਕਿਹੜੇ ਹਨ?
+**Question:** ਪੇਸ਼ਕਾਰੀ ਵਿੱਚ ਧੁਨੀ ਜਾਂ ਫ਼ਿਲਮ ਜੋੜਨ ਵਾਲੇ Insert ਟੈਬ ਕਮਾਂਡਾਂ ਕਿਹੜੇ ਹਨ?
 
 A. ਟੇਬਲ ਅਤੇ Chart
 B. Shapes ਅਤੇ Icons
@@ -3591,7 +3591,7 @@ D. ਉੱਪਰਲਾ ਸਿਰਲੇਖ ਅਤੇ ਹੇਠਲਾ ਸਿਰਲ�
 **Trace:** COM003-OFFICE-TABS-095 · com003-powerpoint-insert-audio-video
 
 #### 8. COM003-OFFICE-TABS-096 — EASY
-**Question:** ਸਲਾਈਡ ਅੰਕ, ਤਾਰੀਖ/ਸਮਾਂ ਜਾਂ ਹੇਠਲਾ ਸਿਰਲੇਖ ਲਿਖਤ ਜੋੜਨ ਵਿੱਚ ਮਦਦ ਵਾਲਾ Insert ਟੈਬਟੈਬ ਸੰਵਾਦ ਕਿਹੜਾ ਹੈ?
+**Question:** ਸਲਾਈਡ ਅੰਕ, ਤਾਰੀਖ/ਸਮਾਂ ਜਾਂ ਹੇਠਲਾ ਸਿਰਲੇਖ ਲਿਖਤ ਜੋੜਨ ਵਿੱਚ ਮਦਦ ਵਾਲਾ Insert ਟੈਬ ਸੰਵਾਦ ਕਿਹੜਾ ਹੈ?
 
 A. Chart
 B. SmartArt
@@ -3705,7 +3705,7 @@ D. A theme is a coordinated design; a Slide Master controls common layouts and f
 #### Hindi
 
 #### 1. COM003-OFFICE-TABS-097 — EASY
-**Question:** स्लाइडें पर समन्वित रंग, फ़ॉन्ट और प्रभाव लगाने वाला डिज़ाइन टैबटैब सुविधा कौन-सा है?
+**Question:** स्लाइडें पर समन्वित रंग, फ़ॉन्ट और प्रभाव लगाने वाला डिज़ाइन टैब सुविधा कौन-सा है?
 
 A. Themes
 B. Animations
@@ -3717,7 +3717,7 @@ D. टिप्पणियाँ
 **Trace:** COM003-OFFICE-TABS-097 · com003-powerpoint-design-themes
 
 #### 2. COM003-OFFICE-TABS-098 — MEDIUM
-**Question:** वर्तमान थीम के लिए वैकल्पिक रंग, फ़ॉन्ट या शैली विकल्प देने वाला डिज़ाइन टैबटैब क्षेत्र कौन-सा है?
+**Question:** वर्तमान थीम के लिए वैकल्पिक रंग, फ़ॉन्ट या शैली विकल्प देने वाला डिज़ाइन टैब क्षेत्र कौन-सा है?
 
 A. Slide Size
 B. Variants
@@ -3729,7 +3729,7 @@ D. व्यवस्थित करना
 **Trace:** COM003-OFFICE-TABS-098 · com003-powerpoint-design-variants
 
 #### 3. COM003-OFFICE-TABS-099 — EASY
-**Question:** स्लाइड का पृष्ठभूमि भरना या चित्र बदलने वाला डिज़ाइन टैबटैब कमांड कौन-सा है?
+**Question:** स्लाइड का पृष्ठभूमि भरना या चित्र बदलने वाला डिज़ाइन टैब कमांड कौन-सा है?
 
 A. Themes
 B. Variants
@@ -3741,7 +3741,7 @@ D. Slide Master
 **Trace:** COM003-OFFICE-TABS-099 · com003-powerpoint-design-format-background
 
 #### 4. COM003-OFFICE-TABS-100 — EASY
-**Question:** स्लाइडें की आयाम या पहलू अनुपात बदलने वाला डिज़ाइन टैबटैब कमांड कौन-सा है?
+**Question:** स्लाइडें की आयाम या पहलू अनुपात बदलने वाला डिज़ाइन टैब कमांड कौन-सा है?
 
 A. Themes
 B. Variants
@@ -3753,7 +3753,7 @@ D. Slide Size
 **Trace:** COM003-OFFICE-TABS-100 · com003-powerpoint-design-slide-size
 
 #### 5. COM003-OFFICE-TABS-101 — MEDIUM
-**Question:** स्लाइडें में समन्वित टाइपफेस बदलने वाला डिज़ाइन टैबटैब थीम घटक कौन-सा है?
+**Question:** स्लाइडें में समन्वित टाइपफेस बदलने वाला डिज़ाइन टैब थीम घटक कौन-सा है?
 
 A. फ़ॉन्ट
 B. रंग
@@ -3765,7 +3765,7 @@ D. पृष्ठभूमि Styles
 **Trace:** COM003-OFFICE-TABS-101 · com003-powerpoint-design-theme-fonts
 
 #### 6. COM003-OFFICE-TABS-102 — EASY
-**Question:** समन्वित रंग पैलेट बदलने वाला डिज़ाइन टैबटैब थीम घटक कौन-सा है?
+**Question:** समन्वित रंग पैलेट बदलने वाला डिज़ाइन टैब थीम घटक कौन-सा है?
 
 A. फ़ॉन्ट
 B. रंग
@@ -3777,7 +3777,7 @@ D. Slide Size
 **Trace:** COM003-OFFICE-TABS-102 · com003-powerpoint-design-theme-colors
 
 #### 7. COM003-OFFICE-TABS-103 — MEDIUM
-**Question:** चयनित स्लाइड पर पृष्ठभूमि ग्राफ़िक्स छिपाने वाला डिज़ाइन टैबटैब विकल्प कौन-सा है?
+**Question:** चयनित स्लाइड पर पृष्ठभूमि ग्राफ़िक्स छिपाने वाला डिज़ाइन टैब विकल्प कौन-सा है?
 
 A. Variants
 B. Themes
@@ -3803,7 +3803,7 @@ D. थीम समन्वित डिज़ाइन है; Slide Master �
 #### Punjabi
 
 #### 1. COM003-OFFICE-TABS-097 — EASY
-**Question:** ਸਲਾਈਡਾਂ ਉੱਤੇ ਸਮਨਵਿਤ ਰੰਗ, ਫੌਂਟ ਅਤੇ ਪ੍ਰਭਾਵ ਲਗਾਉਣ ਵਾਲਾ ਡਿਜ਼ਾਈਨ ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਸਲਾਈਡਾਂ ਉੱਤੇ ਸਮਨਵਿਤ ਰੰਗ, ਫੌਂਟ ਅਤੇ ਪ੍ਰਭਾਵ ਲਗਾਉਣ ਵਾਲਾ ਡਿਜ਼ਾਈਨ ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. Themes
 B. Animations
@@ -3815,7 +3815,7 @@ D. ਨੋਟ
 **Trace:** COM003-OFFICE-TABS-097 · com003-powerpoint-design-themes
 
 #### 2. COM003-OFFICE-TABS-098 — MEDIUM
-**Question:** ਮੌਜੂਦਾ ਥੀਮ ਲਈ ਵਿਕਲਪਕ ਰੰਗ, ਫੌਂਟ ਜਾਂ ਸ਼ੈਲੀ ਵਿਕਲਪ ਦੇਣ ਵਾਲਾ ਡਿਜ਼ਾਈਨ ਟੈਬਟੈਬ ਖੇਤਰ ਕਿਹੜਾ ਹੈ?
+**Question:** ਮੌਜੂਦਾ ਥੀਮ ਲਈ ਵਿਕਲਪਕ ਰੰਗ, ਫੌਂਟ ਜਾਂ ਸ਼ੈਲੀ ਵਿਕਲਪ ਦੇਣ ਵਾਲਾ ਡਿਜ਼ਾਈਨ ਟੈਬ ਖੇਤਰ ਕਿਹੜਾ ਹੈ?
 
 A. Slide Size
 B. Variants
@@ -3827,7 +3827,7 @@ D. ਵਿਵਸਥਿਤ ਕਰਨਾ
 **Trace:** COM003-OFFICE-TABS-098 · com003-powerpoint-design-variants
 
 #### 3. COM003-OFFICE-TABS-099 — EASY
-**Question:** ਸਲਾਈਡ ਦਾ ਪਿਛੋਕੜ ਭਰਨਾ ਜਾਂ ਤਸਵੀਰ ਬਦਲਣ ਵਾਲਾ ਡਿਜ਼ਾਈਨ ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਸਲਾਈਡ ਦਾ ਪਿਛੋਕੜ ਭਰਨਾ ਜਾਂ ਤਸਵੀਰ ਬਦਲਣ ਵਾਲਾ ਡਿਜ਼ਾਈਨ ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Themes
 B. Variants
@@ -3839,7 +3839,7 @@ D. Slide Master
 **Trace:** COM003-OFFICE-TABS-099 · com003-powerpoint-design-format-background
 
 #### 4. COM003-OFFICE-TABS-100 — EASY
-**Question:** ਸਲਾਈਡਾਂ ਦੀਆਂ ਮਾਪ ਜਾਂ ਪੱਖ ਅਨੁਪਾਤ ਬਦਲਣ ਵਾਲਾ ਡਿਜ਼ਾਈਨ ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਸਲਾਈਡਾਂ ਦੀਆਂ ਮਾਪ ਜਾਂ ਪੱਖ ਅਨੁਪਾਤ ਬਦਲਣ ਵਾਲਾ ਡਿਜ਼ਾਈਨ ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Themes
 B. Variants
@@ -3851,7 +3851,7 @@ D. Slide Size
 **Trace:** COM003-OFFICE-TABS-100 · com003-powerpoint-design-slide-size
 
 #### 5. COM003-OFFICE-TABS-101 — MEDIUM
-**Question:** ਸਲਾਈਡਾਂ ਵਿੱਚ ਸਮਨਵਿਤ ਅੱਖਰ-ਸ਼ੈਲੀਆਂ ਬਦਲਣ ਵਾਲਾ ਡਿਜ਼ਾਈਨ ਟੈਬਟੈਬ ਥੀਮ ਹਿੱਸਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਸਲਾਈਡਾਂ ਵਿੱਚ ਸਮਨਵਿਤ ਅੱਖਰ-ਸ਼ੈਲੀਆਂ ਬਦਲਣ ਵਾਲਾ ਡਿਜ਼ਾਈਨ ਟੈਬ ਥੀਮ ਹਿੱਸਾ ਕਿਹੜਾ ਹੈ?
 
 A. ਫੌਂਟ
 B. ਰੰਗ
@@ -3863,7 +3863,7 @@ D. ਪਿਛੋਕੜ Styles
 **Trace:** COM003-OFFICE-TABS-101 · com003-powerpoint-design-theme-fonts
 
 #### 6. COM003-OFFICE-TABS-102 — EASY
-**Question:** ਸਮਨਵਿਤ ਰੰਗ ਰੰਗ-ਪੱਟੀ ਬਦਲਣ ਵਾਲਾ ਡਿਜ਼ਾਈਨ ਟੈਬਟੈਬ ਥੀਮ ਹਿੱਸਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਸਮਨਵਿਤ ਰੰਗ ਰੰਗ-ਪੱਟੀ ਬਦਲਣ ਵਾਲਾ ਡਿਜ਼ਾਈਨ ਟੈਬ ਥੀਮ ਹਿੱਸਾ ਕਿਹੜਾ ਹੈ?
 
 A. ਫੌਂਟ
 B. ਰੰਗ
@@ -3875,7 +3875,7 @@ D. Slide Size
 **Trace:** COM003-OFFICE-TABS-102 · com003-powerpoint-design-theme-colors
 
 #### 7. COM003-OFFICE-TABS-103 — MEDIUM
-**Question:** ਚੁਣਿਆ ਹੋਇਆ ਸਲਾਈਡ ਉੱਤੇ ਪਿਛੋਕੜ ਗ੍ਰਾਫਿਕਸ ਲੁਕਾਉਣ ਵਾਲਾ ਡਿਜ਼ਾਈਨ ਟੈਬਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
+**Question:** ਚੁਣਿਆ ਹੋਇਆ ਸਲਾਈਡ ਉੱਤੇ ਪਿਛੋਕੜ ਗ੍ਰਾਫਿਕਸ ਲੁਕਾਉਣ ਵਾਲਾ ਡਿਜ਼ਾਈਨ ਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
 
 A. Variants
 B. Themes
@@ -4013,7 +4013,7 @@ D. कार्यपुस्तिका
 **Trace:** COM003-OFFICE-TABS-105 · com003-powerpoint-transitions-scope
 
 #### 2. COM003-OFFICE-TABS-106 — EASY
-**Question:** स्लाइडें के बीच दृश्य प्रभाव चुनने के लिए Transitions टैबटैब का कौन-सा क्षेत्र उपयोग होता है?
+**Question:** स्लाइडें के बीच दृश्य प्रभाव चुनने के लिए Transitions टैब का कौन-सा क्षेत्र उपयोग होता है?
 
 A. Animation Pane
 B. Transition गैलरी
@@ -4025,7 +4025,7 @@ D. व्यवस्थित करना समूह
 **Trace:** COM003-OFFICE-TABS-106 · com003-powerpoint-transitions-gallery
 
 #### 3. COM003-OFFICE-TABS-107 — MEDIUM
-**Question:** चयनित संक्रमण की दिशा या भिन्नता बदलने वाला Transitions टैबटैब कमांड कौन-सा है?
+**Question:** चयनित संक्रमण की दिशा या भिन्नता बदलने वाला Transitions टैब कमांड कौन-सा है?
 
 A. Apply to All
 B. पूर्वावलोकन
@@ -4037,7 +4037,7 @@ D. Duration
 **Trace:** COM003-OFFICE-TABS-107 · com003-powerpoint-transitions-effect-options
 
 #### 4. COM003-OFFICE-TABS-108 — EASY
-**Question:** Transition प्रभाव कितनी देर चले, यह नियंत्रित करने वाली Transitions टैबटैब सेटिंग कौन-सी है?
+**Question:** Transition प्रभाव कितनी देर चले, यह नियंत्रित करने वाली Transitions टैब सेटिंग कौन-सी है?
 
 A. ध्वनि
 B. आगे बढ़ाना स्लाइड
@@ -4049,7 +4049,7 @@ D. Duration
 **Trace:** COM003-OFFICE-TABS-108 · com003-powerpoint-transitions-duration
 
 #### 5. COM003-OFFICE-TABS-109 — EASY
-**Question:** चयनित संक्रमण को हर स्लाइड पर लागू करने वाला Transitions टैबटैब कमांड कौन-सा है?
+**Question:** चयनित संक्रमण को हर स्लाइड पर लागू करने वाला Transitions टैब कमांड कौन-सा है?
 
 A. Apply to All
 B. Effect Options
@@ -4085,7 +4085,7 @@ D. Apply to All
 **Trace:** COM003-OFFICE-TABS-111 · com003-powerpoint-transitions-advance-after
 
 #### 8. COM003-OFFICE-TABS-112 — EASY
-**Question:** चयनित स्लाइड से संक्रमण हटाने वाला Transitions टैबटैब चयन कौन-सा है?
+**Question:** चयनित स्लाइड से संक्रमण हटाने वाला Transitions टैब चयन कौन-सा है?
 
 A. फेड
 B. पुश
@@ -4111,7 +4111,7 @@ D. ਵਰਕਬੁੱਕ
 **Trace:** COM003-OFFICE-TABS-105 · com003-powerpoint-transitions-scope
 
 #### 2. COM003-OFFICE-TABS-106 — EASY
-**Question:** ਸਲਾਈਡਾਂ ਵਿਚਕਾਰ ਦ੍ਰਿਸ਼ ਪ੍ਰਭਾਵ ਚੁਣਨ ਲਈ Transitions ਟੈਬਟੈਬ ਦਾ ਕਿਹੜਾ ਖੇਤਰ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?
+**Question:** ਸਲਾਈਡਾਂ ਵਿਚਕਾਰ ਦ੍ਰਿਸ਼ ਪ੍ਰਭਾਵ ਚੁਣਨ ਲਈ Transitions ਟੈਬ ਦਾ ਕਿਹੜਾ ਖੇਤਰ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?
 
 A. Animation Pane
 B. Transition ਗੈਲਰੀ
@@ -4123,7 +4123,7 @@ D. ਵਿਵਸਥਿਤ ਕਰਨਾ ਸਮੂਹ
 **Trace:** COM003-OFFICE-TABS-106 · com003-powerpoint-transitions-gallery
 
 #### 3. COM003-OFFICE-TABS-107 — MEDIUM
-**Question:** ਚੁਣਿਆ ਹੋਇਆ ਤਬਦੀਲੀ ਦੀ ਦਿਸ਼ਾ ਜਾਂ ਫਰਕ ਬਦਲਣ ਵਾਲਾ Transitions ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਚੁਣਿਆ ਹੋਇਆ ਤਬਦੀਲੀ ਦੀ ਦਿਸ਼ਾ ਜਾਂ ਫਰਕ ਬਦਲਣ ਵਾਲਾ Transitions ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Apply to All
 B. ਪੂਰਵ-ਦ੍ਰਿਸ਼
@@ -4135,7 +4135,7 @@ D. Duration
 **Trace:** COM003-OFFICE-TABS-107 · com003-powerpoint-transitions-effect-options
 
 #### 4. COM003-OFFICE-TABS-108 — EASY
-**Question:** Transition ਪ੍ਰਭਾਵ ਕਿੰਨੀ ਦੇਰ ਚੱਲੇ, ਇਹ ਨਿਯੰਤਰਿਤ ਕਰਨ ਵਾਲੀ Transitions ਟੈਬਟੈਬ ਸੈਟਿੰਗ ਕਿਹੜੀ ਹੈ?
+**Question:** Transition ਪ੍ਰਭਾਵ ਕਿੰਨੀ ਦੇਰ ਚੱਲੇ, ਇਹ ਨਿਯੰਤਰਿਤ ਕਰਨ ਵਾਲੀ Transitions ਟੈਬ ਸੈਟਿੰਗ ਕਿਹੜੀ ਹੈ?
 
 A. ਧੁਨੀ
 B. ਅੱਗੇ ਵਧਾਉਣਾ ਸਲਾਈਡ
@@ -4147,7 +4147,7 @@ D. Duration
 **Trace:** COM003-OFFICE-TABS-108 · com003-powerpoint-transitions-duration
 
 #### 5. COM003-OFFICE-TABS-109 — EASY
-**Question:** ਚੁਣਿਆ ਹੋਇਆ ਤਬਦੀਲੀ ਨੂੰ ਹਰ ਸਲਾਈਡ ਉੱਤੇ ਲਾਗੂ ਕਰਨ ਵਾਲਾ Transitions ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਚੁਣਿਆ ਹੋਇਆ ਤਬਦੀਲੀ ਨੂੰ ਹਰ ਸਲਾਈਡ ਉੱਤੇ ਲਾਗੂ ਕਰਨ ਵਾਲਾ Transitions ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Apply to All
 B. Effect Options
@@ -4183,7 +4183,7 @@ D. Apply to All
 **Trace:** COM003-OFFICE-TABS-111 · com003-powerpoint-transitions-advance-after
 
 #### 8. COM003-OFFICE-TABS-112 — EASY
-**Question:** ਚੁਣਿਆ ਹੋਇਆ ਸਲਾਈਡ ਤੋਂ ਤਬਦੀਲੀ ਹਟਾਉਣ ਵਾਲਾ Transitions ਟੈਬਟੈਬ ਚੋਣ ਕਿਹੜਾ ਹੈ?
+**Question:** ਚੁਣਿਆ ਹੋਇਆ ਸਲਾਈਡ ਤੋਂ ਤਬਦੀਲੀ ਹਟਾਉਣ ਵਾਲਾ Transitions ਟੈਬ ਚੋਣ ਕਿਹੜਾ ਹੈ?
 
 A. ਫੇਡ
 B. ਪੁਸ਼
@@ -4321,7 +4321,7 @@ D. Data उपकरण
 **Trace:** COM003-OFFICE-TABS-114 · com003-powerpoint-animations-effect-category
 
 #### 3. COM003-OFFICE-TABS-115 — MEDIUM
-**Question:** स्लाइड पर प्रभाव को दिखाने और क्रम बदलना करने वाला Animations टैबटैब कमांड कौन-सा है?
+**Question:** स्लाइड पर प्रभाव को दिखाने और क्रम बदलना करने वाला Animations टैब कमांड कौन-सा है?
 
 A. Effect Options
 B. पूर्वावलोकन
@@ -4333,7 +4333,7 @@ D. Apply to All
 **Trace:** COM003-OFFICE-TABS-115 · com003-powerpoint-animations-animation-pane
 
 #### 4. COM003-OFFICE-TABS-116 — EASY
-**Question:** पहले से एनिमेटेड वस्तु में दूसरा प्रभाव जोड़ने वाला Animations टैबटैब कमांड कौन-सा है?
+**Question:** पहले से एनिमेटेड वस्तु में दूसरा प्रभाव जोड़ने वाला Animations टैब कमांड कौन-सा है?
 
 A. हटाना
 B. पूर्वावलोकन
@@ -4419,7 +4419,7 @@ D. Data ਸਾਧਨ
 **Trace:** COM003-OFFICE-TABS-114 · com003-powerpoint-animations-effect-category
 
 #### 3. COM003-OFFICE-TABS-115 — MEDIUM
-**Question:** ਸਲਾਈਡ ਉੱਤੇ ਪ੍ਰਭਾਵ ਦਿਖਾਉਣ ਅਤੇ ਕ੍ਰਮ ਬਦਲਣਾ ਕਰਨ ਵਾਲਾ Animations ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਸਲਾਈਡ ਉੱਤੇ ਪ੍ਰਭਾਵ ਦਿਖਾਉਣ ਅਤੇ ਕ੍ਰਮ ਬਦਲਣਾ ਕਰਨ ਵਾਲਾ Animations ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Effect Options
 B. ਪੂਰਵ-ਦ੍ਰਿਸ਼
@@ -4431,7 +4431,7 @@ D. Apply to All
 **Trace:** COM003-OFFICE-TABS-115 · com003-powerpoint-animations-animation-pane
 
 #### 4. COM003-OFFICE-TABS-116 — EASY
-**Question:** ਪਹਿਲਾਂ ਹੀ ਐਨੀਮੇਟ ਕੀਤਾ ਵਸਤੂ ਵਿੱਚ ਹੋਰ ਪ੍ਰਭਾਵ ਜੋੜਨ ਵਾਲਾ Animations ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਪਹਿਲਾਂ ਹੀ ਐਨੀਮੇਟ ਕੀਤਾ ਵਸਤੂ ਵਿੱਚ ਹੋਰ ਪ੍ਰਭਾਵ ਜੋੜਨ ਵਾਲਾ Animations ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. ਹਟਾਉਣਾ
 B. ਪੂਰਵ-ਦ੍ਰਿਸ਼
@@ -4593,7 +4593,7 @@ D. Hide Slide
 #### Hindi
 
 #### 1. COM003-OFFICE-TABS-121 — EASY
-**Question:** प्रस्तुति को पहला स्लाइड से शुरू करने वाला Slide Show टैबटैब कमांड कौन-सा है?
+**Question:** प्रस्तुति को पहला स्लाइड से शुरू करने वाला Slide Show टैब कमांड कौन-सा है?
 
 A. From Beginning
 B. From Current Slide
@@ -4605,7 +4605,7 @@ D. Rehearse Timings
 **Trace:** COM003-OFFICE-TABS-121 · com003-powerpoint-slideshow-from-beginning
 
 #### 2. COM003-OFFICE-TABS-122 — EASY
-**Question:** प्रस्तुति को चयनित स्लाइड से शुरू करने वाला Slide Show टैबटैब कमांड कौन-सा है?
+**Question:** प्रस्तुति को चयनित स्लाइड से शुरू करने वाला Slide Show टैब कमांड कौन-सा है?
 
 A. From Beginning
 B. From Current Slide
@@ -4617,7 +4617,7 @@ D. Set Up Slide Show
 **Trace:** COM003-OFFICE-TABS-122 · com003-powerpoint-slideshow-from-current
 
 #### 3. COM003-OFFICE-TABS-123 — EASY
-**Question:** दर्शक को स्लाइड दिखाना दिखाते हुए प्रस्तुतकर्ता को टिप्पणियाँ दिखाने वाला Slide Show टैबटैब विकल्प कौन-सा है?
+**Question:** दर्शक को स्लाइड दिखाना दिखाते हुए प्रस्तुतकर्ता को टिप्पणियाँ दिखाने वाला Slide Show टैब विकल्प कौन-सा है?
 
 A. छिपाना स्लाइड
 B. उपयोग करना समय
@@ -4629,7 +4629,7 @@ D. Rehearse Timings
 **Trace:** COM003-OFFICE-TABS-123 · com003-powerpoint-slideshow-presenter-view
 
 #### 4. COM003-OFFICE-TABS-124 — MEDIUM
-**Question:** हर स्लाइड पर अभ्यास में लगा समय अभिलेख करने में मदद वाला Slide Show टैबटैब कमांड कौन-सा है?
+**Question:** हर स्लाइड पर अभ्यास में लगा समय अभिलेख करने में मदद वाला Slide Show टैब कमांड कौन-सा है?
 
 A. Set Up Slide Show
 B. Record Slide Show
@@ -4641,7 +4641,7 @@ D. Rehearse Timings
 **Trace:** COM003-OFFICE-TABS-124 · com003-powerpoint-slideshow-rehearse-timings
 
 #### 5. COM003-OFFICE-TABS-125 — EASY
-**Question:** वाचन, समय या सूचक गतियाँ अभिलेख करने वाला Slide Show टैबटैब कमांड कौन-सा है?
+**Question:** वाचन, समय या सूचक गतियाँ अभिलेख करने वाला Slide Show टैब कमांड कौन-सा है?
 
 A. Record Slide Show
 B. From Current Slide
@@ -4653,7 +4653,7 @@ D. Set Up Slide Show
 **Trace:** COM003-OFFICE-TABS-125 · com003-powerpoint-slideshow-record
 
 #### 6. COM003-OFFICE-TABS-126 — MEDIUM
-**Question:** प्रस्तुति चलाते समय रिकॉर्ड किया गया समय उपयोग करने वाला Slide Show टैबटैब विकल्प कौन-सा है?
+**Question:** प्रस्तुति चलाते समय रिकॉर्ड किया गया समय उपयोग करने वाला Slide Show टैब विकल्प कौन-सा है?
 
 A. उपयोग करना समय
 B. Presenter View
@@ -4665,7 +4665,7 @@ D. From Beginning
 **Trace:** COM003-OFFICE-TABS-126 · com003-powerpoint-slideshow-use-timings
 
 #### 7. COM003-OFFICE-TABS-127 — MEDIUM
-**Question:** Show प्रकार, निगरानी करना और प्रस्तुति विकल्प निर्धारित करना करने वाला Slide Show टैबटैब कमांड कौन-सा है?
+**Question:** Show प्रकार, निगरानी करना और प्रस्तुति विकल्प निर्धारित करना करने वाला Slide Show टैब कमांड कौन-सा है?
 
 A. Rehearse Timings
 B. Record Slide Show
@@ -4677,7 +4677,7 @@ D. From Current Slide
 **Trace:** COM003-OFFICE-TABS-127 · com003-powerpoint-slideshow-set-up
 
 #### 8. COM003-OFFICE-TABS-128 — EASY
-**Question:** चयनित स्लाइड को हटाना किए बिना चल रहा दिखाना से बाहर रखना करने वाला Slide Show टैबटैब कमांड कौन-सा है?
+**Question:** चयनित स्लाइड को हटाना किए बिना चल रहा दिखाना से बाहर रखना करने वाला Slide Show टैब कमांड कौन-सा है?
 
 A. उपयोग करना समय
 B. Set Up Slide Show
@@ -4691,7 +4691,7 @@ D. छिपाना स्लाइड
 #### Punjabi
 
 #### 1. COM003-OFFICE-TABS-121 — EASY
-**Question:** ਪੇਸ਼ਕਾਰੀ ਨੂੰ ਪਹਿਲਾ ਸਲਾਈਡ ਤੋਂ ਸ਼ੁਰੂ ਕਰਨ ਵਾਲਾ Slide Show ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਪੇਸ਼ਕਾਰੀ ਨੂੰ ਪਹਿਲਾ ਸਲਾਈਡ ਤੋਂ ਸ਼ੁਰੂ ਕਰਨ ਵਾਲਾ Slide Show ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. From Beginning
 B. From Current Slide
@@ -4703,7 +4703,7 @@ D. Rehearse Timings
 **Trace:** COM003-OFFICE-TABS-121 · com003-powerpoint-slideshow-from-beginning
 
 #### 2. COM003-OFFICE-TABS-122 — EASY
-**Question:** ਪੇਸ਼ਕਾਰੀ ਨੂੰ ਚੁਣਿਆ ਹੋਇਆ ਸਲਾਈਡ ਤੋਂ ਸ਼ੁਰੂ ਕਰਨ ਵਾਲਾ Slide Show ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਪੇਸ਼ਕਾਰੀ ਨੂੰ ਚੁਣਿਆ ਹੋਇਆ ਸਲਾਈਡ ਤੋਂ ਸ਼ੁਰੂ ਕਰਨ ਵਾਲਾ Slide Show ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. From Beginning
 B. From Current Slide
@@ -4715,7 +4715,7 @@ D. Set Up Slide Show
 **Trace:** COM003-OFFICE-TABS-122 · com003-powerpoint-slideshow-from-current
 
 #### 3. COM003-OFFICE-TABS-123 — EASY
-**Question:** ਦਰਸ਼ਕ ਨੂੰ ਸਲਾਈਡ ਦਿਖਾਉਣਾ ਦਿਖਾਉਂਦੇ ਹੋਏ ਪੇਸ਼ਕਾਰ ਨੂੰ ਨੋਟ ਦਿਖਾਉਣ ਵਾਲਾ Slide Show ਟੈਬਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
+**Question:** ਦਰਸ਼ਕ ਨੂੰ ਸਲਾਈਡ ਦਿਖਾਉਣਾ ਦਿਖਾਉਂਦੇ ਹੋਏ ਪੇਸ਼ਕਾਰ ਨੂੰ ਨੋਟ ਦਿਖਾਉਣ ਵਾਲਾ Slide Show ਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
 
 A. ਲੁਕਾਉਣਾ ਸਲਾਈਡ
 B. ਵਰਤਣਾ ਸਮਾਂ
@@ -4727,7 +4727,7 @@ D. Rehearse Timings
 **Trace:** COM003-OFFICE-TABS-123 · com003-powerpoint-slideshow-presenter-view
 
 #### 4. COM003-OFFICE-TABS-124 — MEDIUM
-**Question:** ਹਰ ਸਲਾਈਡ ਉੱਤੇ ਅਭਿਆਸ ਵਿੱਚ ਲੱਗਿਆ ਸਮਾਂ ਰਿਕਾਰਡ ਕਰਨ ਵਿੱਚ ਮਦਦ ਵਾਲਾ Slide Show ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਹਰ ਸਲਾਈਡ ਉੱਤੇ ਅਭਿਆਸ ਵਿੱਚ ਲੱਗਿਆ ਸਮਾਂ ਰਿਕਾਰਡ ਕਰਨ ਵਿੱਚ ਮਦਦ ਵਾਲਾ Slide Show ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Set Up Slide Show
 B. Record Slide Show
@@ -4739,7 +4739,7 @@ D. Rehearse Timings
 **Trace:** COM003-OFFICE-TABS-124 · com003-powerpoint-slideshow-rehearse-timings
 
 #### 5. COM003-OFFICE-TABS-125 — EASY
-**Question:** ਵਰਣਨ, ਸਮਾਂ ਜਾਂ ਸੂਚਕ ਹਿਲਚਲ ਰਿਕਾਰਡ ਕਰਨ ਵਾਲਾ Slide Show ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਵਰਣਨ, ਸਮਾਂ ਜਾਂ ਸੂਚਕ ਹਿਲਚਲ ਰਿਕਾਰਡ ਕਰਨ ਵਾਲਾ Slide Show ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Record Slide Show
 B. From Current Slide
@@ -4751,7 +4751,7 @@ D. Set Up Slide Show
 **Trace:** COM003-OFFICE-TABS-125 · com003-powerpoint-slideshow-record
 
 #### 6. COM003-OFFICE-TABS-126 — MEDIUM
-**Question:** ਪੇਸ਼ਕਾਰੀ ਚਲਾਉਂਦੇ ਸਮੇਂ ਰਿਕਾਰਡ ਕੀਤਾ ਗਿਆ ਸਮਾਂ ਵਰਤਣ ਵਾਲਾ Slide Show ਟੈਬਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
+**Question:** ਪੇਸ਼ਕਾਰੀ ਚਲਾਉਂਦੇ ਸਮੇਂ ਰਿਕਾਰਡ ਕੀਤਾ ਗਿਆ ਸਮਾਂ ਵਰਤਣ ਵਾਲਾ Slide Show ਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
 
 A. ਵਰਤਣਾ ਸਮਾਂ
 B. Presenter View
@@ -4763,7 +4763,7 @@ D. From Beginning
 **Trace:** COM003-OFFICE-TABS-126 · com003-powerpoint-slideshow-use-timings
 
 #### 7. COM003-OFFICE-TABS-127 — MEDIUM
-**Question:** Show ਕਿਸਮ, ਨਿਗਰਾਨੀ ਕਰਨਾ ਅਤੇ ਪੇਸ਼ਕਾਰੀ ਵਿਕਲਪ ਨਿਰਧਾਰਤ ਕਰਨਾ ਕਰਨ ਵਾਲਾ Slide Show ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** Show ਕਿਸਮ, ਨਿਗਰਾਨੀ ਕਰਨਾ ਅਤੇ ਪੇਸ਼ਕਾਰੀ ਵਿਕਲਪ ਨਿਰਧਾਰਤ ਕਰਨਾ ਕਰਨ ਵਾਲਾ Slide Show ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Rehearse Timings
 B. Record Slide Show
@@ -4775,7 +4775,7 @@ D. From Current Slide
 **Trace:** COM003-OFFICE-TABS-127 · com003-powerpoint-slideshow-set-up
 
 #### 8. COM003-OFFICE-TABS-128 — EASY
-**Question:** ਚੁਣਿਆ ਹੋਇਆ ਸਲਾਈਡ ਨੂੰ ਮਿਟਾਉਣਾ ਕੀਤੇ ਬਿਨਾਂ ਚੱਲ ਰਿਹਾ ਦਿਖਾਉਣਾ ਤੋਂ ਬਾਹਰ ਰੱਖਣਾ ਕਰਨ ਵਾਲਾ Slide Show ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਚੁਣਿਆ ਹੋਇਆ ਸਲਾਈਡ ਨੂੰ ਮਿਟਾਉਣਾ ਕੀਤੇ ਬਿਨਾਂ ਚੱਲ ਰਿਹਾ ਦਿਖਾਉਣਾ ਤੋਂ ਬਾਹਰ ਰੱਖਣਾ ਕਰਨ ਵਾਲਾ Slide Show ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. ਵਰਤਣਾ ਸਮਾਂ
 B. Set Up Slide Show
@@ -4889,7 +4889,7 @@ D. Delete Comment
 #### Hindi
 
 #### 1. COM003-OFFICE-TABS-129 — EASY
-**Question:** प्रस्तुति पाठ में वर्तनी त्रुटियाँ जाँच करने वाला समीक्षा टैबटैब कमांड कौन-सा है?
+**Question:** प्रस्तुति पाठ में वर्तनी त्रुटियाँ जाँच करने वाला समीक्षा टैब कमांड कौन-सा है?
 
 A. Spelling
 B. New Comment
@@ -4901,7 +4901,7 @@ D. Translate
 **Trace:** COM003-OFFICE-TABS-129 · com003-powerpoint-review-spelling
 
 #### 2. COM003-OFFICE-TABS-130 — EASY
-**Question:** चयनित स्लाइड या वस्तु पर टिप्पणी जोड़ने वाला समीक्षा टैबटैब कमांड कौन-सा है?
+**Question:** चयनित स्लाइड या वस्तु पर टिप्पणी जोड़ने वाला समीक्षा टैब कमांड कौन-सा है?
 
 A. Spelling
 B. New Comment
@@ -4913,7 +4913,7 @@ D. सुरक्षित करना
 **Trace:** COM003-OFFICE-TABS-130 · com003-powerpoint-review-new-comment
 
 #### 3. COM003-OFFICE-TABS-131 — MEDIUM
-**Question:** वर्तमान प्रस्तुति की दूसरी प्रस्तुति से तुलना करने वाला समीक्षा टैबटैब कमांड कौन-सा है?
+**Question:** वर्तमान प्रस्तुति की दूसरी प्रस्तुति से तुलना करने वाला समीक्षा टैब कमांड कौन-सा है?
 
 A. Spelling
 B. New Comment
@@ -4925,7 +4925,7 @@ D. Translate
 **Trace:** COM003-OFFICE-TABS-131 · com003-powerpoint-review-compare
 
 #### 4. COM003-OFFICE-TABS-132 — EASY
-**Question:** प्रस्तुति में सुगम्यता समस्याएँ जाँच करने वाला समीक्षा टैबटैब सुविधा कौन-सा है?
+**Question:** प्रस्तुति में सुगम्यता समस्याएँ जाँच करने वाला समीक्षा टैब सुविधा कौन-सा है?
 
 A. Compare
 B. Spelling
@@ -4937,7 +4937,7 @@ D. जाँच सुगम्यता
 **Trace:** COM003-OFFICE-TABS-132 · com003-powerpoint-review-accessibility
 
 #### 5. COM003-OFFICE-TABS-133 — MEDIUM
-**Question:** चयनित प्रस्तुति पाठ के अशुद्धि-जाँच भाषा को निर्धारित करना करने वाला समीक्षा टैबटैब विकल्प कौन-सा है?
+**Question:** चयनित प्रस्तुति पाठ के अशुद्धि-जाँच भाषा को निर्धारित करना करने वाला समीक्षा टैब विकल्प कौन-सा है?
 
 A. भाषा
 B. Compare
@@ -4949,7 +4949,7 @@ D. New Comment
 **Trace:** COM003-OFFICE-TABS-133 · com003-powerpoint-review-language
 
 #### 6. COM003-OFFICE-TABS-134 — EASY
-**Question:** चयनित स्लाइड पाठ का अनुवाद करने में मदद वाला समीक्षा टैबटैब कमांड कौन-सा है?
+**Question:** चयनित स्लाइड पाठ का अनुवाद करने में मदद वाला समीक्षा टैब कमांड कौन-सा है?
 
 A. भाषा
 B. Translate
@@ -4961,7 +4961,7 @@ D. Spelling
 **Trace:** COM003-OFFICE-TABS-134 · com003-powerpoint-review-translate
 
 #### 7. COM003-OFFICE-TABS-135 — EASY
-**Question:** चयनित प्रस्तुति पाठ के पर्यायवाची सुझाव करने वाला समीक्षा टैबटैब कमांड कौन-सा है?
+**Question:** चयनित प्रस्तुति पाठ के पर्यायवाची सुझाव करने वाला समीक्षा टैब कमांड कौन-सा है?
 
 A. Spelling
 B. भाषा
@@ -4973,7 +4973,7 @@ D. Compare
 **Trace:** COM003-OFFICE-TABS-135 · com003-powerpoint-review-thesaurus
 
 #### 8. COM003-OFFICE-TABS-136 — MEDIUM
-**Question:** स्लाइड से मौजूदा टिप्पणी हटाने वाली समीक्षा टैबटैब क्रिया कौन-सी है?
+**Question:** स्लाइड से मौजूदा टिप्पणी हटाने वाली समीक्षा टैब क्रिया कौन-सी है?
 
 A. New Comment
 B. Compare
@@ -4987,7 +4987,7 @@ D. हटाना टिप्पणी
 #### Punjabi
 
 #### 1. COM003-OFFICE-TABS-129 — EASY
-**Question:** ਪੇਸ਼ਕਾਰੀ ਲਿਖਤ ਵਿੱਚ ਸ਼ਬਦ-ਜੋੜ ਗਲਤੀਆਂ ਜਾਂਚ ਕਰਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਪੇਸ਼ਕਾਰੀ ਲਿਖਤ ਵਿੱਚ ਸ਼ਬਦ-ਜੋੜ ਗਲਤੀਆਂ ਜਾਂਚ ਕਰਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Spelling
 B. New Comment
@@ -4999,7 +4999,7 @@ D. Translate
 **Trace:** COM003-OFFICE-TABS-129 · com003-powerpoint-review-spelling
 
 #### 2. COM003-OFFICE-TABS-130 — EASY
-**Question:** ਚੁਣਿਆ ਹੋਇਆ ਸਲਾਈਡ ਜਾਂ ਵਸਤੂ ਉੱਤੇ ਟਿੱਪਣੀ ਜੋੜਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਚੁਣਿਆ ਹੋਇਆ ਸਲਾਈਡ ਜਾਂ ਵਸਤੂ ਉੱਤੇ ਟਿੱਪਣੀ ਜੋੜਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Spelling
 B. New Comment
@@ -5011,7 +5011,7 @@ D. ਸੁਰੱਖਿਅਤ ਕਰਨਾ
 **Trace:** COM003-OFFICE-TABS-130 · com003-powerpoint-review-new-comment
 
 #### 3. COM003-OFFICE-TABS-131 — MEDIUM
-**Question:** ਮੌਜੂਦਾ ਪੇਸ਼ਕਾਰੀ ਦੀ ਹੋਰ ਪੇਸ਼ਕਾਰੀ ਨਾਲ ਤੁਲਨਾ ਕਰਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਮੌਜੂਦਾ ਪੇਸ਼ਕਾਰੀ ਦੀ ਹੋਰ ਪੇਸ਼ਕਾਰੀ ਨਾਲ ਤੁਲਨਾ ਕਰਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Spelling
 B. New Comment
@@ -5023,7 +5023,7 @@ D. Translate
 **Trace:** COM003-OFFICE-TABS-131 · com003-powerpoint-review-compare
 
 #### 4. COM003-OFFICE-TABS-132 — EASY
-**Question:** ਪੇਸ਼ਕਾਰੀ ਵਿੱਚ ਪਹੁੰਚਯੋਗਤਾ ਸਮੱਸਿਆਵਾਂ ਜਾਂਚ ਕਰਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
+**Question:** ਪੇਸ਼ਕਾਰੀ ਵਿੱਚ ਪਹੁੰਚਯੋਗਤਾ ਸਮੱਸਿਆਵਾਂ ਜਾਂਚ ਕਰਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜਾ ਹੈ?
 
 A. Compare
 B. Spelling
@@ -5035,7 +5035,7 @@ D. ਜਾਂਚ ਪਹੁੰਚਯੋਗਤਾ
 **Trace:** COM003-OFFICE-TABS-132 · com003-powerpoint-review-accessibility
 
 #### 5. COM003-OFFICE-TABS-133 — MEDIUM
-**Question:** ਚੁਣਿਆ ਹੋਇਆ ਪੇਸ਼ਕਾਰੀ ਲਿਖਤ ਦੀ ਸ਼ੁੱਧ-ਜਾਂਚ ਭਾਸ਼ਾ ਨਿਰਧਾਰਤ ਕਰਨਾ ਕਰਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
+**Question:** ਚੁਣਿਆ ਹੋਇਆ ਪੇਸ਼ਕਾਰੀ ਲਿਖਤ ਦੀ ਸ਼ੁੱਧ-ਜਾਂਚ ਭਾਸ਼ਾ ਨਿਰਧਾਰਤ ਕਰਨਾ ਕਰਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
 
 A. ਭਾਸ਼ਾ
 B. Compare
@@ -5047,7 +5047,7 @@ D. New Comment
 **Trace:** COM003-OFFICE-TABS-133 · com003-powerpoint-review-language
 
 #### 6. COM003-OFFICE-TABS-134 — EASY
-**Question:** ਚੁਣਿਆ ਹੋਇਆ ਸਲਾਈਡ ਲਿਖਤ ਦਾ ਅਨੁਵਾਦ ਕਰਨ ਵਿੱਚ ਮਦਦ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਚੁਣਿਆ ਹੋਇਆ ਸਲਾਈਡ ਲਿਖਤ ਦਾ ਅਨੁਵਾਦ ਕਰਨ ਵਿੱਚ ਮਦਦ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. ਭਾਸ਼ਾ
 B. Translate
@@ -5059,7 +5059,7 @@ D. Spelling
 **Trace:** COM003-OFFICE-TABS-134 · com003-powerpoint-review-translate
 
 #### 7. COM003-OFFICE-TABS-135 — EASY
-**Question:** ਚੁਣਿਆ ਹੋਇਆ ਪੇਸ਼ਕਾਰੀ ਲਿਖਤ ਦੇ ਸਮਾਨਾਰਥਕ ਸੁਝਾਅ ਦੇਣਾ ਕਰਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਚੁਣਿਆ ਹੋਇਆ ਪੇਸ਼ਕਾਰੀ ਲਿਖਤ ਦੇ ਸਮਾਨਾਰਥਕ ਸੁਝਾਅ ਦੇਣਾ ਕਰਨ ਵਾਲਾ ਸਮੀਖਿਆ ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Spelling
 B. ਭਾਸ਼ਾ
@@ -5071,7 +5071,7 @@ D. Compare
 **Trace:** COM003-OFFICE-TABS-135 · com003-powerpoint-review-thesaurus
 
 #### 8. COM003-OFFICE-TABS-136 — MEDIUM
-**Question:** ਸਲਾਈਡ ਤੋਂ ਮੌਜੂਦਾ ਟਿੱਪਣੀ ਹਟਾਉਣ ਵਾਲੀ ਸਮੀਖਿਆ ਟੈਬਟੈਬ ਕਾਰਵਾਈ ਕਿਹੜੀ ਹੈ?
+**Question:** ਸਲਾਈਡ ਤੋਂ ਮੌਜੂਦਾ ਟਿੱਪਣੀ ਹਟਾਉਣ ਵਾਲੀ ਸਮੀਖਿਆ ਟੈਬ ਕਾਰਵਾਈ ਕਿਹੜੀ ਹੈ?
 
 A. New Comment
 B. Compare
@@ -5185,7 +5185,7 @@ D. Reading View
 #### Hindi
 
 #### 1. COM003-OFFICE-TABS-137 — EASY
-**Question:** PowerPoint स्लाइड संपादन के लिए मुख्य दृश्य टैबटैब विकल्प कौन-सा है?
+**Question:** PowerPoint स्लाइड संपादन के लिए मुख्य दृश्य टैब विकल्प कौन-सा है?
 
 A. सामान्य
 B. Slide Sorter
@@ -5197,7 +5197,7 @@ D. टिप्पणियाँ पृष्ठ
 **Trace:** COM003-OFFICE-TABS-137 · com003-powerpoint-view-normal
 
 #### 2. COM003-OFFICE-TABS-138 — EASY
-**Question:** सभी स्लाइडें को लघु-चित्र के रूप में दिखाकर क्रम बदलना करने वाला दृश्य टैबटैब विकल्प कौन-सा है?
+**Question:** सभी स्लाइडें को लघु-चित्र के रूप में दिखाकर क्रम बदलना करने वाला दृश्य टैब विकल्प कौन-सा है?
 
 A. सामान्य
 B. Slide Sorter
@@ -5209,7 +5209,7 @@ D. टिप्पणियाँ पृष्ठ
 **Trace:** COM003-OFFICE-TABS-138 · com003-powerpoint-view-slide-sorter
 
 #### 3. COM003-OFFICE-TABS-139 — EASY
-**Question:** प्रस्तुति की पाठ रूपरेखा पर केंद्र करने वाला दृश्य टैबटैब विकल्प कौन-सा है?
+**Question:** प्रस्तुति की पाठ रूपरेखा पर केंद्र करने वाला दृश्य टैब विकल्प कौन-सा है?
 
 A. सामान्य
 B. Slide Sorter
@@ -5221,7 +5221,7 @@ D. Reading View
 **Trace:** COM003-OFFICE-TABS-139 · com003-powerpoint-view-outline
 
 #### 4. COM003-OFFICE-TABS-140 — EASY
-**Question:** स्लाइड को स्पीकर टिप्पणियाँ के साथ दिखाने वाला दृश्य टैबटैब विकल्प कौन-सा है?
+**Question:** स्लाइड को स्पीकर टिप्पणियाँ के साथ दिखाने वाला दृश्य टैब विकल्प कौन-सा है?
 
 A. Slide Sorter
 B. सामान्य
@@ -5233,7 +5233,7 @@ D. टिप्पणियाँ पृष्ठ
 **Trace:** COM003-OFFICE-TABS-140 · com003-powerpoint-view-notes-page
 
 #### 5. COM003-OFFICE-TABS-141 — MEDIUM
-**Question:** सामान्य स्लाइड लेआउट और स्वरूपण नियंत्रण करने वाले मास्टर को खोलने वाला दृश्य टैबटैब कमांड कौन-सा है?
+**Question:** सामान्य स्लाइड लेआउट और स्वरूपण नियंत्रण करने वाले मास्टर को खोलने वाला दृश्य टैब कमांड कौन-सा है?
 
 A. Slide Master
 B. Reading View
@@ -5245,7 +5245,7 @@ D. Zoom
 **Trace:** COM003-OFFICE-TABS-141 · com003-powerpoint-view-slide-master
 
 #### 6. COM003-OFFICE-TABS-142 — EASY
-**Question:** वस्तुएँ संरेखित करना करने में मदद के लिए माप या संरेखण पंक्तियाँ दिखाने वाले दृश्य टैबटैब उपकरण कौन-से हैं?
+**Question:** वस्तुएँ संरेखित करना करने में मदद के लिए माप या संरेखण पंक्तियाँ दिखाने वाले दृश्य टैब उपकरण कौन-से हैं?
 
 A. टिप्पणियाँ और Comments
 B. स्केल, ग्रिडलाइनें और मार्गदर्शक
@@ -5257,7 +5257,7 @@ D. Transitions और Animations
 **Trace:** COM003-OFFICE-TABS-142 · com003-powerpoint-view-ruler-guides
 
 #### 7. COM003-OFFICE-TABS-143 — EASY
-**Question:** स्लाइड को स्क्रीन पर बड़ा या छोटा दिखाने वाला दृश्य टैबटैब नियंत्रण कौन-सा है?
+**Question:** स्लाइड को स्क्रीन पर बड़ा या छोटा दिखाने वाला दृश्य टैब नियंत्रण कौन-सा है?
 
 A. Slide Master
 B. ग्रिडलाइनें
@@ -5269,7 +5269,7 @@ D. टिप्पणियाँ पृष्ठ
 **Trace:** COM003-OFFICE-TABS-143 · com003-powerpoint-view-zoom
 
 #### 8. COM003-OFFICE-TABS-144 — EASY
-**Question:** पूर्ण Slide Show मोड के बजाय प्रस्तुति को विंडो में देखने वाला दृश्य टैबटैब विकल्प कौन-सा है?
+**Question:** पूर्ण Slide Show मोड के बजाय प्रस्तुति को विंडो में देखने वाला दृश्य टैब विकल्प कौन-सा है?
 
 A. सामान्य
 B. Slide Sorter
@@ -5283,7 +5283,7 @@ D. Reading View
 #### Punjabi
 
 #### 1. COM003-OFFICE-TABS-137 — EASY
-**Question:** PowerPoint ਸਲਾਈਡ ਸੋਧ ਲਈ ਮੁੱਖ ਦ੍ਰਿਸ਼ ਟੈਬਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
+**Question:** PowerPoint ਸਲਾਈਡ ਸੋਧ ਲਈ ਮੁੱਖ ਦ੍ਰਿਸ਼ ਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
 
 A. ਆਮ
 B. Slide Sorter
@@ -5295,7 +5295,7 @@ D. ਨੋਟ ਪੰਨਾ
 **Trace:** COM003-OFFICE-TABS-137 · com003-powerpoint-view-normal
 
 #### 2. COM003-OFFICE-TABS-138 — EASY
-**Question:** ਸਾਰੀਆਂ ਸਲਾਈਡਾਂ ਨੂੰ ਛੋਟੇ ਚਿੱਤਰ ਵਜੋਂ ਦਿਖਾ ਕੇ ਕ੍ਰਮ ਬਦਲਣਾ ਕਰਨ ਵਾਲਾ ਦ੍ਰਿਸ਼ ਟੈਬਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
+**Question:** ਸਾਰੀਆਂ ਸਲਾਈਡਾਂ ਨੂੰ ਛੋਟੇ ਚਿੱਤਰ ਵਜੋਂ ਦਿਖਾ ਕੇ ਕ੍ਰਮ ਬਦਲਣਾ ਕਰਨ ਵਾਲਾ ਦ੍ਰਿਸ਼ ਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
 
 A. ਆਮ
 B. Slide Sorter
@@ -5307,7 +5307,7 @@ D. ਨੋਟ ਪੰਨਾ
 **Trace:** COM003-OFFICE-TABS-138 · com003-powerpoint-view-slide-sorter
 
 #### 3. COM003-OFFICE-TABS-139 — EASY
-**Question:** ਪੇਸ਼ਕਾਰੀ ਦੀ ਲਿਖਤ ਰੂਪ-ਰੇਖਾ ਉੱਤੇ ਕੇਂਦਰ ਕਰਨ ਵਾਲਾ ਦ੍ਰਿਸ਼ ਟੈਬਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
+**Question:** ਪੇਸ਼ਕਾਰੀ ਦੀ ਲਿਖਤ ਰੂਪ-ਰੇਖਾ ਉੱਤੇ ਕੇਂਦਰ ਕਰਨ ਵਾਲਾ ਦ੍ਰਿਸ਼ ਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
 
 A. ਆਮ
 B. Slide Sorter
@@ -5319,7 +5319,7 @@ D. Reading View
 **Trace:** COM003-OFFICE-TABS-139 · com003-powerpoint-view-outline
 
 #### 4. COM003-OFFICE-TABS-140 — EASY
-**Question:** ਸਲਾਈਡ ਨੂੰ ਸਪੀਕਰ ਨੋਟ ਨਾਲ ਦਿਖਾਉਣ ਵਾਲਾ ਦ੍ਰਿਸ਼ ਟੈਬਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
+**Question:** ਸਲਾਈਡ ਨੂੰ ਸਪੀਕਰ ਨੋਟ ਨਾਲ ਦਿਖਾਉਣ ਵਾਲਾ ਦ੍ਰਿਸ਼ ਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
 
 A. Slide Sorter
 B. ਆਮ
@@ -5331,7 +5331,7 @@ D. ਨੋਟ ਪੰਨਾ
 **Trace:** COM003-OFFICE-TABS-140 · com003-powerpoint-view-notes-page
 
 #### 5. COM003-OFFICE-TABS-141 — MEDIUM
-**Question:** ਆਮ ਸਲਾਈਡ ਲੇਆਉਟ ਅਤੇ ਸਜਾਵਟ ਨਿਯੰਤਰਣ ਕਰਨ ਵਾਲਾ ਮਾਸਟਰ ਖੋਲ੍ਹਣ ਵਾਲਾ ਦ੍ਰਿਸ਼ ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਆਮ ਸਲਾਈਡ ਲੇਆਉਟ ਅਤੇ ਸਜਾਵਟ ਨਿਯੰਤਰਣ ਕਰਨ ਵਾਲਾ ਮਾਸਟਰ ਖੋਲ੍ਹਣ ਵਾਲਾ ਦ੍ਰਿਸ਼ ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Slide Master
 B. Reading View
@@ -5343,7 +5343,7 @@ D. Zoom
 **Trace:** COM003-OFFICE-TABS-141 · com003-powerpoint-view-slide-master
 
 #### 6. COM003-OFFICE-TABS-142 — EASY
-**Question:** ਵਸਤੂਆਂ ਸੰਰેખਿਤ ਕਰਨਾ ਕਰਨ ਵਿੱਚ ਮਦਦ ਲਈ ਮਾਪ ਜਾਂ ਸੰਰેખਣ ਲਾਈਨਾਂ ਦਿਖਾਉਣ ਵਾਲੇ ਦ੍ਰਿਸ਼ ਟੈਬਟੈਬ ਸਾਧਨ ਕਿਹੜੇ ਹਨ?
+**Question:** ਵਸਤੂਆਂ ਸੰਰેખਿਤ ਕਰਨਾ ਕਰਨ ਵਿੱਚ ਮਦਦ ਲਈ ਮਾਪ ਜਾਂ ਸੰਰેખਣ ਲਾਈਨਾਂ ਦਿਖਾਉਣ ਵਾਲੇ ਦ੍ਰਿਸ਼ ਟੈਬ ਸਾਧਨ ਕਿਹੜੇ ਹਨ?
 
 A. ਨੋਟ ਅਤੇ Comments
 B. ਪੈਮਾਨਾ, ਗ੍ਰਿਡਲਾਈਨਾਂ ਅਤੇ ਗਾਈਡ
@@ -5355,7 +5355,7 @@ D. Transitions ਅਤੇ Animations
 **Trace:** COM003-OFFICE-TABS-142 · com003-powerpoint-view-ruler-guides
 
 #### 7. COM003-OFFICE-TABS-143 — EASY
-**Question:** ਸਲਾਈਡ ਨੂੰ ਸਕ੍ਰੀਨ ਉੱਤੇ ਵੱਡਾ ਜਾਂ ਛੋਟਾ ਦਿਖਾਉਣ ਵਾਲਾ ਦ੍ਰਿਸ਼ ਟੈਬਟੈਬ ਨਿਯੰਤਰਣ ਕਿਹੜਾ ਹੈ?
+**Question:** ਸਲਾਈਡ ਨੂੰ ਸਕ੍ਰੀਨ ਉੱਤੇ ਵੱਡਾ ਜਾਂ ਛੋਟਾ ਦਿਖਾਉਣ ਵਾਲਾ ਦ੍ਰਿਸ਼ ਟੈਬ ਨਿਯੰਤਰਣ ਕਿਹੜਾ ਹੈ?
 
 A. Slide Master
 B. ਗ੍ਰਿਡਲਾਈਨਾਂ
@@ -5367,7 +5367,7 @@ D. ਨੋਟ ਪੰਨਾ
 **Trace:** COM003-OFFICE-TABS-143 · com003-powerpoint-view-zoom
 
 #### 8. COM003-OFFICE-TABS-144 — EASY
-**Question:** ਪੂਰਾ Slide Show ਮੋਡ ਦੀ ਬਜਾਏ ਪੇਸ਼ਕਾਰੀ ਨੂੰ ਵਿੰਡੋ ਵਿੱਚ ਦੇਖਣ ਵਾਲਾ ਦ੍ਰਿਸ਼ ਟੈਬਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
+**Question:** ਪੂਰਾ Slide Show ਮੋਡ ਦੀ ਬਜਾਏ ਪੇਸ਼ਕਾਰੀ ਨੂੰ ਵਿੰਡੋ ਵਿੱਚ ਦੇਖਣ ਵਾਲਾ ਦ੍ਰਿਸ਼ ਟੈਬ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?
 
 A. ਆਮ
 B. Slide Sorter
@@ -5481,7 +5481,7 @@ D. Close
 #### Hindi
 
 #### 1. COM003-OFFICE-TABS-145 — EASY
-**Question:** रिक्त प्रस्तुति या टेम्पलेट से नई प्रस्तुति बनाने वाला File टैबटैब कमांड कौन-सा है?
+**Question:** रिक्त प्रस्तुति या टेम्पलेट से नई प्रस्तुति बनाने वाला File टैब कमांड कौन-सा है?
 
 A. नया
 B. Open
@@ -5493,7 +5493,7 @@ D. Export
 **Trace:** COM003-OFFICE-TABS-145 · com003-powerpoint-file-new
 
 #### 2. COM003-OFFICE-TABS-146 — EASY
-**Question:** मौजूदा PowerPoint प्रस्तुति खोलने वाला File टैबटैब कमांड कौन-सा है?
+**Question:** मौजूदा PowerPoint प्रस्तुति खोलने वाला File टैब कमांड कौन-सा है?
 
 A. नया
 B. Open
@@ -5505,7 +5505,7 @@ D. Print
 **Trace:** COM003-OFFICE-TABS-146 · com003-powerpoint-file-open
 
 #### 3. COM003-OFFICE-TABS-147 — EASY
-**Question:** प्रस्तुति को नए नाम, स्थान या स्वरूप के साथ सहेजना करने वाला File टैबटैब कमांड कौन-सा है?
+**Question:** प्रस्तुति को नए नाम, स्थान या स्वरूप के साथ सहेजना करने वाला File टैब कमांड कौन-सा है?
 
 A. नया
 B. Open
@@ -5517,7 +5517,7 @@ D. Close
 **Trace:** COM003-OFFICE-TABS-147 · com003-powerpoint-file-save-as
 
 #### 4. COM003-OFFICE-TABS-148 — EASY
-**Question:** प्रस्तुति की मुद्रण सेटिंग्स और पूर्वावलोकन खोलने वाला File टैबटैब कमांड कौन-सा है?
+**Question:** प्रस्तुति की मुद्रण सेटिंग्स और पूर्वावलोकन खोलने वाला File टैब कमांड कौन-सा है?
 
 A. Info
 B. साझा करें
@@ -5529,7 +5529,7 @@ D. Print
 **Trace:** COM003-OFFICE-TABS-148 · com003-powerpoint-file-print
 
 #### 5. COM003-OFFICE-TABS-149 — EASY
-**Question:** प्रस्तुति गुण और सुरक्षा विकल्प दिखाने वाला File टैबटैब क्षेत्र कौन-सा है?
+**Question:** प्रस्तुति गुण और सुरक्षा विकल्प दिखाने वाला File टैब क्षेत्र कौन-सा है?
 
 A. Info
 B. Open
@@ -5541,7 +5541,7 @@ D. Print
 **Trace:** COM003-OFFICE-TABS-149 · com003-powerpoint-file-info
 
 #### 6. COM003-OFFICE-TABS-150 — EASY
-**Question:** प्रस्तुति की कॉपी को दूसरे समर्थित स्वरूप में बनाने वाला File टैबटैब कमांड कौन-सा है?
+**Question:** प्रस्तुति की कॉपी को दूसरे समर्थित स्वरूप में बनाने वाला File टैब कमांड कौन-सा है?
 
 A. Open
 B. Export
@@ -5553,7 +5553,7 @@ D. Close
 **Trace:** COM003-OFFICE-TABS-150 · com003-powerpoint-file-export
 
 #### 7. COM003-OFFICE-TABS-151 — EASY
-**Question:** दूसरों के साथ प्रस्तुति साझा करें करने के विकल्प देने वाला File टैबटैब कमांड कौन-सा है?
+**Question:** दूसरों के साथ प्रस्तुति साझा करें करने के विकल्प देने वाला File टैब कमांड कौन-सा है?
 
 A. Print
 B. Info
@@ -5565,7 +5565,7 @@ D. डिज़ाइन
 **Trace:** COM003-OFFICE-TABS-151 · com003-powerpoint-file-share
 
 #### 8. COM003-OFFICE-TABS-152 — EASY
-**Question:** वर्तमान प्रस्तुति बंद करने वाला File टैबटैब कमांड कौन-सा है?
+**Question:** वर्तमान प्रस्तुति बंद करने वाला File टैब कमांड कौन-सा है?
 
 A. Export
 B. Save जैसे
@@ -5579,7 +5579,7 @@ D. Close
 #### Punjabi
 
 #### 1. COM003-OFFICE-TABS-145 — EASY
-**Question:** ਖਾਲੀ ਪੇਸ਼ਕਾਰੀ ਜਾਂ ਟੈਂਪਲੇਟ ਤੋਂ ਨਵੀਂ ਪੇਸ਼ਕਾਰੀ ਬਣਾਉਣ ਵਾਲਾ File ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਖਾਲੀ ਪੇਸ਼ਕਾਰੀ ਜਾਂ ਟੈਂਪਲੇਟ ਤੋਂ ਨਵੀਂ ਪੇਸ਼ਕਾਰੀ ਬਣਾਉਣ ਵਾਲਾ File ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. ਨਵਾਂ
 B. Open
@@ -5591,7 +5591,7 @@ D. Export
 **Trace:** COM003-OFFICE-TABS-145 · com003-powerpoint-file-new
 
 #### 2. COM003-OFFICE-TABS-146 — EASY
-**Question:** ਮੌਜੂਦਾ PowerPoint ਪੇਸ਼ਕਾਰੀ ਖੋਲ੍ਹਣ ਵਾਲਾ File ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਮੌਜੂਦਾ PowerPoint ਪੇਸ਼ਕਾਰੀ ਖੋਲ੍ਹਣ ਵਾਲਾ File ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. ਨਵਾਂ
 B. Open
@@ -5603,7 +5603,7 @@ D. Print
 **Trace:** COM003-OFFICE-TABS-146 · com003-powerpoint-file-open
 
 #### 3. COM003-OFFICE-TABS-147 — EASY
-**Question:** ਪੇਸ਼ਕਾਰੀ ਨੂੰ ਨਵੇਂ ਨਾਮ, ਥਾਂ ਜਾਂ ਰੂਪ ਨਾਲ ਸੰਭਾਲਣਾ ਕਰਨ ਵਾਲਾ File ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਪੇਸ਼ਕਾਰੀ ਨੂੰ ਨਵੇਂ ਨਾਮ, ਥਾਂ ਜਾਂ ਰੂਪ ਨਾਲ ਸੰਭਾਲਣਾ ਕਰਨ ਵਾਲਾ File ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. ਨਵਾਂ
 B. Open
@@ -5615,7 +5615,7 @@ D. Close
 **Trace:** COM003-OFFICE-TABS-147 · com003-powerpoint-file-save-as
 
 #### 4. COM003-OFFICE-TABS-148 — EASY
-**Question:** ਪੇਸ਼ਕਾਰੀ ਦੀਆਂ ਛਪਾਈ ਸੈਟਿੰਗਾਂ ਅਤੇ ਪੂਰਵ-ਦ੍ਰਿਸ਼ ਖੋਲ੍ਹਣ ਵਾਲਾ File ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਪੇਸ਼ਕਾਰੀ ਦੀਆਂ ਛਪਾਈ ਸੈਟਿੰਗਾਂ ਅਤੇ ਪੂਰਵ-ਦ੍ਰਿਸ਼ ਖੋਲ੍ਹਣ ਵਾਲਾ File ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Info
 B. ਸਾਂਝਾ ਕਰੋ
@@ -5627,7 +5627,7 @@ D. Print
 **Trace:** COM003-OFFICE-TABS-148 · com003-powerpoint-file-print
 
 #### 5. COM003-OFFICE-TABS-149 — EASY
-**Question:** ਪੇਸ਼ਕਾਰੀ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਅਤੇ ਸੁਰੱਖਿਆ ਵਿਕਲਪ ਦਿਖਾਉਣ ਵਾਲਾ File ਟੈਬਟੈਬ ਖੇਤਰ ਕਿਹੜਾ ਹੈ?
+**Question:** ਪੇਸ਼ਕਾਰੀ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਅਤੇ ਸੁਰੱਖਿਆ ਵਿਕਲਪ ਦਿਖਾਉਣ ਵਾਲਾ File ਟੈਬ ਖੇਤਰ ਕਿਹੜਾ ਹੈ?
 
 A. Info
 B. Open
@@ -5639,7 +5639,7 @@ D. Print
 **Trace:** COM003-OFFICE-TABS-149 · com003-powerpoint-file-info
 
 #### 6. COM003-OFFICE-TABS-150 — EASY
-**Question:** ਪੇਸ਼ਕਾਰੀ ਦੀ ਕਾਪੀ ਨੂੰ ਹੋਰ ਸਮਰਥਿਤ ਰੂਪ ਵਿੱਚ ਬਣਾਉਣ ਵਾਲਾ File ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਪੇਸ਼ਕਾਰੀ ਦੀ ਕਾਪੀ ਨੂੰ ਹੋਰ ਸਮਰਥਿਤ ਰੂਪ ਵਿੱਚ ਬਣਾਉਣ ਵਾਲਾ File ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Open
 B. Export
@@ -5651,7 +5651,7 @@ D. Close
 **Trace:** COM003-OFFICE-TABS-150 · com003-powerpoint-file-export
 
 #### 7. COM003-OFFICE-TABS-151 — EASY
-**Question:** ਹੋਰਾਂ ਨਾਲ ਪੇਸ਼ਕਾਰੀ ਸਾਂਝਾ ਕਰੋ ਕਰਨ ਦੇ ਵਿਕਲਪ ਦੇਣ ਵਾਲਾ File ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਹੋਰਾਂ ਨਾਲ ਪੇਸ਼ਕਾਰੀ ਸਾਂਝਾ ਕਰੋ ਕਰਨ ਦੇ ਵਿਕਲਪ ਦੇਣ ਵਾਲਾ File ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Print
 B. Info
@@ -5663,7 +5663,7 @@ D. ਡਿਜ਼ਾਈਨ
 **Trace:** COM003-OFFICE-TABS-151 · com003-powerpoint-file-share
 
 #### 8. COM003-OFFICE-TABS-152 — EASY
-**Question:** ਮੌਜੂਦਾ ਪੇਸ਼ਕਾਰੀ ਬੰਦ ਕਰਨ ਵਾਲਾ File ਟੈਬਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
+**Question:** ਮੌਜੂਦਾ ਪੇਸ਼ਕਾਰੀ ਬੰਦ ਕਰਨ ਵਾਲਾ File ਟੈਬ ਕਮਾਂਡ ਕਿਹੜਾ ਹੈ?
 
 A. Export
 B. Save ਵਜੋਂ

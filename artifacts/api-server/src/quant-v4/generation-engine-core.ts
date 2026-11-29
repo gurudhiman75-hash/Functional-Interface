@@ -1,3 +1,4 @@
+import { unescapePercentInProse } from "./common/explanation-engine";
 import { pctNativeReviewLifecycle, withPctNativeReviewContract } from "./topics/Arithmetic/subtopics/Percentage/native-review-contract";
 import {
   getPct001ActiveCanonicalProblemIds,
@@ -633,8 +634,26 @@ function normalizeMathBody(value: string) {
 }
 
 function toDisplayMath(value: string) {
-  const normalized = normalizeMathBody(value).replace(/%/g, "\\%");
+  const normalized = normalizeMathBody(value).replace(/(?<!\\)%/g, "\\%");
   return normalized ? `$$${normalized}$$` : "";
+}
+
+// Plain-text options must not carry LaTeX escapes: the correct option used to
+// arrive as "10.71" + backslash + "%" while its distractors were "9.71%", so the
+// backslash showed up on screen. Math options (with delimiters) keep theirs.
+function toPlainTextOption(option: string): string {
+  return /\$|\\\(|\\\[/.test(option) ? option : option.replace(/\\%/g, "%");
+}
+
+// The correct option must stay equal to canonicalAnswer.display, so the same
+// normalization is applied to the canonical answer's visible forms.
+function plainTextCanonicalAnswer<T>(canonicalAnswer: T): T {
+  if (!canonicalAnswer || typeof canonicalAnswer !== "object") return canonicalAnswer;
+  const record = { ...(canonicalAnswer as Record<string, unknown>) };
+  for (const key of ["display", "rendered"]) {
+    if (typeof record[key] === "string") record[key] = toPlainTextOption(record[key] as string);
+  }
+  return record as T;
 }
 
 function formatPreviewNumber(value: number) {
@@ -850,7 +869,7 @@ function formatExplanationForQuestionStudio(explanation: unknown) {
     }
   }
 
-  return formatted
+  const cleaned = formatted
     .filter(Boolean)
     .join("\n\n")
     .replace(
@@ -864,6 +883,7 @@ function formatExplanationForQuestionStudio(explanation: unknown) {
     .replace(/\$\$\s*=\s*/g, "$$")
     .replace(/\n{3,}/g, "\n\n")
     .trim();
+  return unescapePercentInProse(cleaned);
 }
 
 function buildQuestionStudioResult(
@@ -975,7 +995,9 @@ export function toQuestionStudioPreview(
   const correct = optionResult.correct;
   return {
     text: polishGeneratedEnglishText(pkg.stem),
-    options: options.map((option) => polishGeneratedEnglishText(option)),
+    options: options.map((option) =>
+      polishGeneratedEnglishText(toPlainTextOption(option)),
+    ),
     correct,
     correctIndex: correct,
     explanation: polishGeneratedEnglishText(
@@ -997,7 +1019,7 @@ export function toQuestionStudioPreview(
     questionId: pkg.questionId,
     seed: context.seed ?? pkg.questionId,
     answer: pkg.answer,
-    canonicalAnswer: optionResult.canonicalAnswer,
+    canonicalAnswer: plainTextCanonicalAnswer(optionResult.canonicalAnswer),
     ...pctNativeReviewLifecycle(pkg.archetypeId, language),
     runtimeMode,
     reviewStatus,

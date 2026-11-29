@@ -1,3 +1,4 @@
+import { wrapBareLatexInText, wrapBareLatexOption } from "../../../../common/bare-latex";
 import { createHash, randomUUID } from "node:crypto";
 
 import { QUESTION_STUDIO_STANDARD_REVIEW_ONLY_LIFECYCLE_V1 } from "../../../../../question-studio/standard-lifecycle";
@@ -307,24 +308,31 @@ function normalizeFrozenQuestion(
 }
 
 function toPreview(pkg: ReturnType<typeof normalizeFrozenQuestion>, index: number, count: number) {
+  // The frozen SRI content carries LaTeX commands with no math delimiters;
+  // delimit them here so learners do not see raw "\\frac{..}" / "\\sqrt{..}".
+  const stem = wrapBareLatexInText(pkg.stem);
+  const options = pkg.options.map(wrapBareLatexOption);
+  const answer = wrapBareLatexOption(pkg.answer);
+  const explanationLines = pkg.explanation.lines.map(wrapBareLatexInText);
+  const packageExplanation = Object.freeze({ ...pkg.explanation, lines: Object.freeze(explanationLines) });
   const canonicalAnswer = Object.freeze({
     kind: "symbolic",
     value: pkg.answer,
-    display: pkg.answer,
-    rendered: pkg.answer,
+    display: answer,
+    rendered: answer,
     key: pkg.canonicalAnswerKey,
     rounding: "exact",
   });
   return Object.freeze({
-    text: pkg.stem,
-    stem: pkg.stem,
-    options: pkg.options,
+    text: stem,
+    stem,
+    options,
     correct: pkg.correctIndex,
     correctIndex: pkg.correctIndex,
-    answer: pkg.answer,
+    answer,
     canonicalAnswer,
-    explanation: pkg.explanation.lines.join("\n\n"),
-    packageExplanation: pkg.explanation,
+    explanation: explanationLines.join("\n\n"),
+    packageExplanation,
     explanationStandard: pkg.explanationStandard,
     difficulty: pkg.difficultyBand,
     difficultyLabel: pkg.difficultyBand,
