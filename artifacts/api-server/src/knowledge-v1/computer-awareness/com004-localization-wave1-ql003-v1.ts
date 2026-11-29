@@ -124,16 +124,16 @@ export const COM004_LOCALIZATION_WAVE1_QL003_COPY_V1: readonly Com004BilingualCo
   {
     sourceQuestionId: "COM004-EN-W1-003-09",
     hi: {
-      stem: "Browser किसी specific Web address पर एक article दिखाता है। दिखाया गया article सबसे सीधे किस रूप में वर्गीकृत होगा?",
+      stem: "Browser किसी निश्चित Web address पर एक लेख दिखाता है। दिखाया गया लेख सबसे सीधे किस रूप में वर्गीकृत होगा?",
       canonicalAnswer: "Web page",
       distractors: ["पूरा Internet", "Internet Service Provider", "Search engine category"],
-      explanation: "किसी specific Web address पर दिखाया गया individual article एक web page है। वह बड़ी website का हिस्सा हो सकता है, लेकिन अकेला resource पूरी website या Internet नहीं है।",
+      explanation: "किसी निश्चित Web address पर दिखाया गया individual article एक web page है। वह बड़ी website का हिस्सा हो सकता है, लेकिन अकेला resource पूरी website या Internet नहीं है।",
     },
     pa: {
-      stem: "Browser ਕਿਸੇ specific Web address ਉੱਤੇ ਇੱਕ article ਦਿਖਾਉਂਦਾ ਹੈ। ਦਿਖਾਇਆ ਗਿਆ article ਸਭ ਤੋਂ ਸਿੱਧੇ ਤੌਰ ਉੱਤੇ ਕਿਸ ਰੂਪ ਵਿੱਚ ਵਰਗੀਕ੍ਰਿਤ ਹੋਵੇਗਾ?",
+      stem: "Browser ਕਿਸੇ ਖ਼ਾਸ Web address ਉੱਤੇ ਇੱਕ ਲੇਖ ਦਿਖਾਉਂਦਾ ਹੈ। ਦਿਖਾਇਆ ਗਿਆ ਲੇਖ ਸਭ ਤੋਂ ਸਿੱਧੇ ਤੌਰ ਉੱਤੇ ਕਿਸ ਰੂਪ ਵਿੱਚ ਵਰਗੀਕ੍ਰਿਤ ਹੋਵੇਗਾ?",
       canonicalAnswer: "Web page",
       distractors: ["ਪੂਰਾ Internet", "Internet Service Provider", "Search engine category"],
-      explanation: "ਕਿਸੇ specific Web address ਉੱਤੇ ਦਿਖਾਇਆ ਗਿਆ individual article ਇੱਕ web page ਹੈ। ਇਹ ਵੱਡੀ website ਦਾ ਹਿੱਸਾ ਹੋ ਸਕਦਾ ਹੈ, ਪਰ ਇਕੱਲਾ resource ਪੂਰੀ website ਜਾਂ Internet ਨਹੀਂ ਹੈ।",
+      explanation: "ਕਿਸੇ ਖ਼ਾਸ Web address ਉੱਤੇ ਦਿਖਾਇਆ ਗਿਆ individual article ਇੱਕ web page ਹੈ। ਇਹ ਵੱਡੀ website ਦਾ ਹਿੱਸਾ ਹੋ ਸਕਦਾ ਹੈ, ਪਰ ਇਕੱਲਾ resource ਪੂਰੀ website ਜਾਂ Internet ਨਹੀਂ ਹੈ।",
     },
   },
   {
