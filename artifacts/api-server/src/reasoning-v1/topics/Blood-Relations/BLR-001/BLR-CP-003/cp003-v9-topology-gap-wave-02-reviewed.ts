@@ -88,7 +88,7 @@ function reviewedPassage(
   ) {
     return record.sharedPrompt;
   }
-  return `Study the following information. Treat an unnamed spouse as unknown, not as proof of being unmarried.\n\nAmong the three children of ${names.A} and ${names.B}, ${names.F} is explicitly unmarried and has no child. ${names.D} is not the mother of ${names.I}; she is the mother of ${names.J}, and her spouse is not identified. ${names.J} is neither ${names.I}'s sibling nor ${names.C}'s child. ${names.A} and ${names.B} are married. ${names.C} and ${names.E} are married and have one daughter, ${names.I}.`;
+  return `Study the following information.\n\nAmong the three children of ${names.A} and ${names.B}, ${names.F} is explicitly unmarried and has no child. ${names.D} is not the mother of ${names.I}; she is the mother of ${names.J}, and her spouse is not identified. ${names.J} is neither ${names.I}'s sibling nor ${names.C}'s child. ${names.A} and ${names.B} are married. ${names.C} and ${names.E} are married and have one daughter, ${names.I}.`;
 }
 
 function reviewedStem(record: BlrCp003V9Wave02CandidateRecord): string {
