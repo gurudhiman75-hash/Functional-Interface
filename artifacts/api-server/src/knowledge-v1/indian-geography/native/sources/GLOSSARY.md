@@ -181,3 +181,11 @@
 | Tahiti-Darwin pressure difference | ताहिती-डार्विन वायुदाब अंतर | ਤਾਹੀਤੀ-ਡਾਰਵਿਨ ਹਵਾਈ ਦਬਾਅ ਦਾ ਫ਼ਰਕ |
 | El Niño | एल नीनो | ਐਲ ਨੀਨੋ |
 | El Niño-Southern Oscillation (ENSO) | एल नीनो-दक्षिणी दोलन (ENSO) | ਐਲ ਨੀਨੋ-ਦੱਖਣੀ ਦੋਲਨ (ENSO) |
+| Arid belt | शुष्क क्षेत्र | ਸੁੱਕਾ ਖੇਤਰ |
+| Inadequate rainfall | अपर्याप्त वर्षा | ਨਾਕਾਫ਼ੀ ਮੀਂਹ |
+| Rain-shadow conditions | वर्षाछाया की दशाएँ | ਮੀਂਹ-ਛਾਂ ਵਾਲੀਆਂ ਹਾਲਤਾਂ |
+| Meghalaya | मेघालय | ਮੇਘਾਲਿਆ |
+| Mawsynram | मॉसिनराम | ਮਾਵਸਿਨਰਾਮ |
+| Aravalli range | अरावली पर्वतमाला | ਅਰਾਵਲੀ ਪਰਬਤ-ਲੜੀ |
+| Tamil Nadu coast | तमिलनाडु तट | ਤਮਿਲਨਾਡੂ ਦਾ ਤੱਟ |
+| Rabi season | रबी ऋतु | ਰਬੀ ਰੁੱਤ |
