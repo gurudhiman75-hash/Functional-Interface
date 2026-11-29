@@ -32,6 +32,9 @@ const adminCurrentAffairsEditorialActivationRouter = lazyRouter(
 const adminCurrentAffairsSelectedProcessingRouter = lazyRouter(
   () => import("./routes/admin-current-affairs-selected-processing"),
 );
+const adminCurrentAffairsQuickDeskRouter = lazyRouter(
+  () => import("./routes/admin-current-affairs-quick-desk"),
+);
 const adminCurrentAffairsPackEditorialRouter = lazyRouter(
   () => import("./routes/admin-current-affairs-pack-editorial"),
 );
@@ -219,6 +222,7 @@ app.use("/api/admin/support/tickets", adminRequestObservability, lazyRouter(() =
 // Production-activation mounts stay separate from the large legacy router so
 // only the validated Current Affairs operations and bounded editorial surfaces
 // are exposed here.
+app.use("/api/admin/current-affairs", adminRequestObservability, adminCurrentAffairsQuickDeskRouter);
 app.use("/api/admin/current-affairs", adminRequestObservability, adminCurrentAffairsProductionOpsRouter);
 app.use("/api/admin/current-affairs", adminRequestObservability, adminCurrentAffairsEditorialActivationRouter);
 app.use("/api/admin/current-affairs", adminRequestObservability, adminCurrentAffairsSelectedProcessingRouter);
