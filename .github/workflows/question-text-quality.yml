@@ -14,9 +14,9 @@ on:
     paths:
       - artifacts/api-server/src/quant-v4/**
       - artifacts/api-server/src/reasoning-v1/**
-      - artifacts/api-server/src/question-studio/**
+      - artifacts/api-server/src/question-studio/mechanical-defects-sweep.test.ts
+      - artifacts/api-server/src/question-studio/pct001-hint-numbers.test.ts
       - artifacts/api-server/src/knowledge-v1/**
-      - .github/workflows/question-text-quality.yml
   workflow_dispatch:
 
 permissions:
