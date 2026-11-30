@@ -92,9 +92,9 @@ function localizedSharedPrompt(record: GeneratedBlrCp005Question, locale: Locale
     case "BLR-CP005-SCN-UNKNOWN-PARENT-SIDE":
       return localeText(locale, `${name("P")} ${name("T")} के माता-पिता में से एक हैं। ${name("U")} ${name("P")} का भाई है।`, `${name("P")} ${name("T")} ਦੇ ਮਾਤਾ-ਪਿਤਾ ਵਿੱਚੋਂ ਇੱਕ ਹੈ। ${name("U")} ${name("P")} ਦਾ ਭਰਾ ਹੈ।`);
     case "BLR-CP005-SCN-OLD-WOMAN-POINTER":
-      return localeText(locale, `${name("O")} की ओर इशारा करते हुए ${name("A")} ने कहा, “उसकी बेटी मेरी बेटी की मौसी/बुआ है।”`, `${name("O")} ਵੱਲ ਇਸ਼ਾਰਾ ਕਰਦਿਆਂ ${name("A")} ਨੇ ਕਿਹਾ, “ਉਸਦੀ ਧੀ ਮੇਰੀ ਧੀ ਦੀ ਮਾਸੀ/ਭੂਆ ਹੈ।”`);
+      return localeText(locale, `${name("O")} की ओर इशारा करते हुए ${name("A")} ने कहा, “उसकी बेटी मेरी बेटी की मौसी या बुआ है।”`, `${name("O")} ਵੱਲ ਇਸ਼ਾਰਾ ਕਰਦਿਆਂ ${name("A")} ਨੇ ਕਿਹਾ, “ਉਸਦੀ ਧੀ ਮੇਰੀ ਧੀ ਦੀ ਮਾਸੀ ਜਾਂ ਭੂਆ ਹੈ।”`);
     case "BLR-CP005-SCN-THREE-WAY-MALE-RELATIVE":
-      return localeText(locale, `${name("S")} ${name("R")} का भाई, ${name("R")} के भाई/बहन का पुत्र, या ${name("R")} के जीवनसाथी का पिता हो सकता है।`, `${name("S")} ${name("R")} ਦਾ ਭਰਾ, ${name("R")} ਦੇ ਭਰਾ/ਭੈਣ ਦਾ ਪੁੱਤਰ, ਜਾਂ ${name("R")} ਦੇ ਜੀਵਨਸਾਥੀ ਦਾ ਪਿਤਾ ਹੋ ਸਕਦਾ ਹੈ।`);
+      return localeText(locale, `${name("S")} ${name("R")} का भाई, ${name("R")} के भाई या बहन का पुत्र, या ${name("R")} के जीवनसाथी का पिता हो सकता है।`, `${name("S")} ${name("R")} ਦਾ ਭਰਾ, ${name("R")} ਦੇ ਭਰਾ ਜਾਂ ਭੈਣ ਦਾ ਪੁੱਤਰ, ਜਾਂ ${name("R")} ਦੇ ਜੀਵਨਸਾਥੀ ਦਾ ਪਿਤਾ ਹੋ ਸਕਦਾ ਹੈ।`);
     case "BLR-CP005-SCN-BROTHER-IN-LAW-ROUTE-OPEN":
       return localeText(locale, `${name("S")} या तो ${name("R")} की बहन का पति है या ${name("R")} के पति का भाई है।`, `${name("S")} ਜਾਂ ਤਾਂ ${name("R")} ਦੀ ਭੈਣ ਦਾ ਪਤੀ ਹੈ ਜਾਂ ${name("R")} ਦੇ ਪਤੀ ਦਾ ਭਰਾ ਹੈ।`);
     case "BLR-CP005-SCN-SPOUSE-ONE-OF-TWO":
@@ -129,8 +129,8 @@ function assignmentSummary(record: GeneratedBlrCp005Question, assignment: Readon
     if (key === "childGender" || key === "secondChildGender") return localeText(locale, `खुली संतान ${localizedGender(value, locale)} है`, `ਖੁੱਲੀ ਸੰਤਾਨ ${localizedGender(value, locale)} ਹੈ`);
     if (key === "parentGender") return localeText(locale, `माता-पिता वाला व्यक्ति ${localizedGender(value, locale)} है`, `ਮਾਤਾ-ਪਿਤਾ ਵਾਲਾ ਵਿਅਕਤੀ ${localizedGender(value, locale)} ਹੈ`);
     if (key === "auntRoute") return value === "SPEAKER_SISTER"
-      ? localeText(locale, "मौसी/बुआ वक्ता की बहन है", "ਮਾਸੀ/ਭੂਆ ਬੋਲਣ ਵਾਲੇ ਦੀ ਭੈਣ ਹੈ")
-      : localeText(locale, "मौसी/बुआ पति की बहन है", "ਮਾਸੀ/ਭੂਆ ਪਤੀ ਦੀ ਭੈਣ ਹੈ");
+      ? localeText(locale, "मौसी या बुआ वक्ता की बहन है", "ਮਾਸੀ ਜਾਂ ਭੂਆ ਬੋਲਣ ਵਾਲੇ ਦੀ ਭੈਣ ਹੈ")
+      : localeText(locale, "मौसी या बुआ पति की बहन है", "ਮਾਸੀ ਜਾਂ ਭੂਆ ਪਤੀ ਦੀ ਭੈਣ ਹੈ");
     if (key === "role") return localeText(locale, `पुरुष रिश्तेदार ${localizedRelationLabel(value, locale)} है`, `ਪੁਰਸ਼ ਰਿਸ਼ਤੇਦਾਰ ${localizedRelationLabel(value, locale)} ਹੈ`);
     if (key === "affinalRoute") return value === "SISTERS_HUSBAND"
       ? localeText(locale, "रास्ता बहन के पति से है", "ਰਸਤਾ ਭੈਣ ਦੇ ਪਤੀ ਰਾਹੀਂ ਹੈ")

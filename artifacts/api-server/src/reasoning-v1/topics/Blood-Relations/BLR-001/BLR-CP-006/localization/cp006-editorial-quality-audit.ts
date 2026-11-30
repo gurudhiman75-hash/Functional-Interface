@@ -48,12 +48,12 @@ function expectedLabels(locale: BlrCp006TranslatedLocale) {
     ? {
         parent: "माता या पिता",
         grandparent: "दादा, दादी, नाना या नानी",
-        grandchild: "पोता/पोती/नाती/नातिन",
+        grandchild: "पोता, पोती, नाती या नातिन",
       }
     : {
         parent: "ਮਾਤਾ ਜਾਂ ਪਿਤਾ",
         grandparent: "ਦਾਦਾ, ਦਾਦੀ, ਨਾਨਾ ਜਾਂ ਨਾਨੀ",
-        grandchild: "ਪੋਤਾ/ਪੋਤੀ/ਨਾਤੀ/ਨਾਤਿਨ",
+        grandchild: "ਪੋਤਾ, ਪੋਤੀ, ਨਾਤੀ ਜਾਂ ਨਾਤਿਨ",
       };
 }
 
