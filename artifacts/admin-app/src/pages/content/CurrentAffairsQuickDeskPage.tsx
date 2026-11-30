@@ -1,0 +1,249 @@
+import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
+import { Check, Copy, History, Loader2, Newspaper, Plus, RefreshCw, Save, Send } from 'lucide-react';
+import { Link } from 'react-router-dom';
+
+import { PageHeader } from '@/components/shared/PageHeader';
+import { showToast } from '@/components/shared/toast';
+import { Button } from '@/components/ui/button';
+import { Card, CardContent } from '@/components/ui/card';
+import { Input } from '@/components/ui/input';
+import { QuickDeskStoryCard } from '@/features/current-affairs/QuickDeskStoryCard';
+import {
+  LANGUAGE_NAMES, changeDesk, emptyStory, fetchQuickDeskFeeds, getHistory, getQuickDesk, getRevision,
+  type DeskAction, type HistoryEntry, type Language, type QuickDesk, type Stage, type Story,
+} from '@/features/current-affairs/quick-desk-api';
+import { useAdminPermissions } from '@/integrations/AdminPermissionContext';
+
+const todayInIndia = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kolkata' }).format(new Date());
+const draftStorageKey = (date: string) => `examtree.quick-desk.v2.${date}`;
+const STAGES: Stage[] = ['draft', 'review', 'approved', 'published'];
+const STAGE_NAMES: Record<Stage, string> = { draft: 'Draft', review: 'Review', approved: 'Approved', published: 'Published' };
+const languageCodes = (languages: Language[]) => languages.map((language) => language.toUpperCase()).join(', ');
+
+// The browser keeps unsaved edits as a backup, tied to the revision they started from.
+function readLocalDraft(date: string, revision: number): Story[] | null {
+  try {
+    const parsed = JSON.parse(window.localStorage.getItem(draftStorageKey(date)) ?? 'null') as { revision?: number; stories?: Story[] } | null;
+    return parsed?.revision === revision && Array.isArray(parsed.stories) ? parsed.stories : null;
+  } catch { return null; }
+}
+
+function writeLocalDraft(date: string, draft: { revision: number; stories: Story[] } | null) {
+  try {
+    if (draft) window.localStorage.setItem(draftStorageKey(date), JSON.stringify(draft));
+    else window.localStorage.removeItem(draftStorageKey(date));
+  } catch { /* The browser backup is only a convenience. */ }
+}
+
+export function CurrentAffairsQuickDeskPage() {
+  const { hasPermission } = useAdminPermissions();
+  const canEdit = hasPermission('content.questions.update');
+  const canPublish = hasPermission('content.questions.publish');
+  const [date, setDate] = useState(todayInIndia);
+  const [desk, setDesk] = useState<QuickDesk | null>(null);
+  // `revision` is what the editor's stories are based on; saving is refused if it is outdated.
+  const [editor, setEditor] = useState<{ date: string; stories: Story[]; dirty: boolean; revision: number }>({ date: '', stories: [], dirty: false, revision: 0 });
+  const [history, setHistory] = useState<HistoryEntry[] | null>(null);
+  const [search, setSearch] = useState('');
+  const [source, setSource] = useState('');
+  const [busy, setBusy] = useState<DeskAction | 'fetch' | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  const latest = useRef(0);
+  const { stories, dirty, revision } = editor;
+
+  // Reloading headlines must never overwrite stories the admin is editing.
+  const load = useCallback(async (replaceStories: boolean) => {
+    const request = ++latest.current;
+    try {
+      const result = await getQuickDesk(date);
+      if (request !== latest.current) return;
+      setDesk(result);
+      setError(null);
+      if (replaceStories) {
+        const local = readLocalDraft(date, result.revision);
+        setEditor({ date, stories: local ?? result.stories, dirty: Boolean(local), revision: result.revision });
+        setHistory(null);
+      }
+    } catch (caught) {
+      if (request === latest.current) setError(caught instanceof Error ? caught.message : 'Unable to load this date.');
+    }
+  }, [date]);
+
+  useEffect(() => { setDesk(null); setEditor({ date: '', stories: [], dirty: false, revision: 0 }); setHistory(null); void load(true); }, [load]);
+  useEffect(() => { if (editor.dirty) writeLocalDraft(editor.date, { revision: editor.revision, stories: editor.stories }); }, [editor]);
+
+  const change = (next: (current: Story[]) => Story[]) => setEditor((current) => ({ ...current, stories: next(current.stories), dirty: true }));
+  const move = (index: number, step: -1 | 1) => change((current) => {
+    const next = [...current];
+    [next[index], next[index + step]] = [next[index + step]!, next[index]!];
+    return next;
+  });
+
+  const fail = (caught: unknown) => showToast.error('Action failed', caught instanceof Error ? caught.message : 'Unknown error');
+
+  /** Saves any pending edits first, then performs the requested workflow step. */
+  const act = async (action: DeskAction, extra: { language?: Language; comment?: string } = {}) => {
+    setBusy(action);
+    let base = revision;
+    let saveRefused = dirty && action !== 'unpublish';
+    try {
+      if (dirty && action !== 'unpublish') {
+        base = (await changeDesk('save', { date, revision: base, stories })).revision;
+        saveRefused = false;
+        writeLocalDraft(date, null);
+        // Keep the editor in step even if the next step is refused.
+        setEditor((current) => ({ ...current, dirty: false, revision: base }));
+      }
+      if (action !== 'save') {
+        const next = (await changeDesk(action, { date, revision: base, ...extra })).revision;
+        if (dirty && action === 'unpublish') writeLocalDraft(date, { revision: next, stories });
+      }
+      await load(true);
+      showToast.success({ save: 'Draft saved', submit: 'Sent to review', return: 'Returned to draft', approve: 'Approved', publish: 'Published to students', unpublish: 'Unpublished' }[action]);
+    } catch (caught) {
+      fail(caught);
+      if (!saveRefused) await load(true);
+    } finally { setBusy(null); }
+  };
+
+  const stage = desk?.stage ?? 'draft';
+  const approved = desk?.approved ?? [];
+  const published = desk?.published ?? [];
+  const needsPublish = dirty || stage !== 'published' || approved.join() !== published.join();
+  const idle = busy === null;
+  const added = new Set(stories.map((item) => item.url).filter(Boolean));
+  const sources = [...new Set((desk?.headlines ?? []).flatMap((item) => [item, ...item.duplicates].map((story) => story.sourceName)))].sort();
+  const query = search.trim().toLowerCase();
+  const visible = (desk?.headlines ?? []).filter((item) =>
+    (!source || [item, ...item.duplicates].some((story) => story.sourceName === source)) && (!query || item.title.toLowerCase().includes(query)));
+  const spin = (kind: typeof busy, icon: ReactNode) => busy === kind ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : icon;
+
+  const copyText = async () => {
+    const text = [`Current Affairs ${date}`, ...stories.map((item, index) =>
+      [`${index + 1}. ${item.title}`, item.note, item.url].filter(Boolean).join('\n'))].join('\n\n');
+    try { await navigator.clipboard.writeText(text); showToast.success('Copied'); }
+    catch { showToast.error('Copy failed', 'Your browser blocked clipboard access.'); }
+  };
+
+  return (
+    <div className="space-y-4">
+      <PageHeader
+        title="Current Affairs"
+        description="Pick headlines, add your note, publish to students."
+        icon={<Newspaper className="h-5 w-5" />}
+        actions={<Input type="date" aria-label="Date" value={date} max={todayInIndia()} disabled={!idle} onChange={(event) => event.target.value && setDate(event.target.value)} className="w-[160px]" />}
+      />
+      <nav className="flex flex-wrap gap-4 text-sm">
+        <Link className="underline" to="/content/current-affairs/sources">Sources</Link>
+        <Link className="underline" to="/content/current-affairs/export">Export briefs</Link>
+        <Link className="underline" to="/content/current-affairs/full">Full pipeline desk</Link>
+      </nav>
+      {error ? <div role="alert" className="rounded-lg border border-destructive/30 bg-destructive/10 px-4 py-3 text-sm text-destructive">{error} <button className="underline" onClick={() => void load(desk === null)}>Retry</button></div> : null}
+      {!desk && !error ? <p className="flex items-center gap-2 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin" />Loading…</p> : null}
+
+      {desk ? <div className="grid items-start gap-4 lg:grid-cols-2">
+        <Card><CardContent className="space-y-3 p-4">
+          <div className="flex items-center justify-between gap-2">
+            <h2 className="font-semibold">Headlines ({visible.length})</h2>
+            <Button size="sm" variant="outline" disabled={!canEdit || !idle} onClick={() => {
+              setBusy('fetch');
+              fetchQuickDeskFeeds().then(async (result) => {
+                await load(false);
+                showToast.success(`${result.created} new headlines`, result.failed ? `${result.failed} source(s) failed. See Sources.` : undefined);
+              }).catch(fail).finally(() => setBusy(null));
+            }}>{spin('fetch', <RefreshCw className="mr-2 h-4 w-4" />)}Fetch latest</Button>
+          </div>
+          <div className="flex flex-wrap gap-2">
+            <Input aria-label="Search headlines" placeholder="Search headlines" value={search} onChange={(event) => setSearch(event.target.value)} className="min-w-[160px] flex-1" />
+            <select aria-label="Source" value={source} onChange={(event) => setSource(event.target.value)} className="h-9 rounded-md border bg-background px-2 text-sm">
+              <option value="">All sources</option>
+              {sources.map((name) => <option key={name}>{name}</option>)}
+            </select>
+          </div>
+          <ul className="max-h-[55vh] divide-y overflow-y-auto lg:max-h-[65vh]">
+            {visible.map((item) => {
+              const isAdded = [item, ...item.duplicates].some((story) => added.has(story.url));
+              return <li key={item.id} className="flex items-start gap-3 py-2.5">
+                <div className="min-w-0 flex-1">
+                  <p className="text-sm font-medium">{item.title}</p>
+                  <a href={item.url} target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground underline">{item.sourceName}</a>
+                  {item.duplicates.length > 0 ? <p className="mt-1 text-xs text-amber-700 dark:text-amber-400">
+                    Same story ×{item.duplicates.length + 1}. Also: {item.duplicates.map((story, index) => <span key={story.id}>{index ? ', ' : ''}<a href={story.url} target="_blank" rel="noopener noreferrer" className="underline">{story.sourceName}</a></span>)}
+                  </p> : null}
+                </div>
+                <Button size="sm" variant={isAdded ? 'ghost' : 'outline'} disabled={!canEdit || !idle || isAdded} aria-label={`Add: ${item.title}`}
+                  onClick={() => change((current) => [...current, emptyStory({ title: item.title, url: item.url, sourceName: item.sourceName })])}>
+                  {isAdded ? <Check className="h-4 w-4" /> : <Plus className="h-4 w-4" />}
+                </Button>
+              </li>;
+            })}
+            {visible.length === 0 ? <li className="py-8 text-center text-sm text-muted-foreground">No headlines for this date. Try Fetch latest.</li> : null}
+          </ul>
+        </CardContent></Card>
+
+        <Card><CardContent className="space-y-3 p-4">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h2 className="font-semibold">Your post ({stories.length})</h2>
+            <Button size="sm" variant="ghost" disabled={!canEdit || !idle} onClick={() => change((current) => [...current, emptyStory()])}><Plus className="mr-1 h-4 w-4" />Own story</Button>
+          </div>
+          <ol className="flex flex-wrap items-center gap-1 text-xs" aria-label="Stage">
+            {STAGES.map((name) => <li key={name} aria-current={name === stage ? 'step' : undefined} className={`rounded-full border px-2.5 py-1 ${name === stage ? 'border-primary bg-primary font-semibold text-primary-foreground' : 'text-muted-foreground'}`}>{STAGE_NAMES[name]}</li>)}
+          </ol>
+          <p className="text-xs text-muted-foreground">
+            {dirty ? 'Unsaved changes. ' : ''}
+            {approved.length ? `Approved: ${languageCodes(approved)}. ` : ''}
+            {published.length ? `Students see: ${languageCodes(published)}.` : 'Not visible to students.'}
+          </p>
+          {stories.length === 0 ? <p className="py-6 text-center text-sm text-muted-foreground">Add stories from the headlines.</p> : null}
+          <ol className="space-y-3">
+            {stories.map((item, index) => <QuickDeskStoryCard key={item.id} story={item} index={index} count={stories.length}
+              references={desk.references} aiAvailable={desk.aiAvailable} disabled={!canEdit || !idle}
+              update={(update) => change((current) => current.map((entry) => entry.id === item.id ? update(entry) : entry))}
+              move={(step) => move(index, step)} remove={() => change((current) => current.filter((entry) => entry.id !== item.id))} />)}
+          </ol>
+          <div className="flex flex-wrap gap-2 border-t pt-3">
+            <Button disabled={!canPublish || !idle || stories.length === 0 || !needsPublish} onClick={() => {
+              if (window.confirm(`Publish ${date} to students? English is published, plus any approved translation. Unapproved translations are removed from students.`)) void act('publish');
+            }}>{spin('publish', <Send className="mr-2 h-4 w-4" />)}{published.length ? 'Update post' : 'Publish'}</Button>
+            <Button variant="outline" disabled={!canEdit || !idle || !dirty} onClick={() => void act('save')}>{spin('save', <Save className="mr-2 h-4 w-4" />)}Save draft</Button>
+            {dirty ? <Button variant="ghost" disabled={!idle} onClick={() => {
+              if (!window.confirm('Discard unsaved changes?')) return;
+              writeLocalDraft(date, null);
+              void load(true);
+            }}>Discard</Button> : null}
+            <Button variant="outline" disabled={stories.length === 0} onClick={() => void copyText()}><Copy className="mr-2 h-4 w-4" />Copy text</Button>
+          </div>
+          <div className="flex flex-wrap gap-2">
+            {stage === 'draft' ? <Button size="sm" variant="outline" disabled={!canEdit || !idle || stories.length === 0} onClick={() => void act('submit')}>{spin('submit', null)}Send to review</Button> : null}
+            {stage !== 'draft' && !dirty ? (['en', 'hi', 'pa'] as const).filter((language) => !approved.includes(language)).map((language) =>
+              <Button key={language} size="sm" variant="outline" disabled={!canPublish || !idle} onClick={() => void act('approve', { language })}>Approve {LANGUAGE_NAMES[language]}</Button>) : null}
+            {stage !== 'draft' && !dirty ? <Button size="sm" variant="ghost" disabled={!canPublish || !idle} onClick={() => {
+              const comment = window.prompt('What needs to change?')?.trim();
+              if (comment) void act('return', { comment });
+            }}>Return to draft</Button> : null}
+            {published.length ? <Button size="sm" variant="ghost" disabled={!canPublish || !idle} onClick={() => {
+              if (window.confirm('Remove this date from the student app?')) void act('unpublish');
+            }}>{spin('unpublish', null)}Unpublish</Button> : null}
+            <Button size="sm" variant="ghost" disabled={!idle || revision === 0} onClick={() => {
+              if (history) setHistory(null);
+              else getHistory(date).then((result) => setHistory(result.entries)).catch(fail);
+            }}><History className="mr-1 h-4 w-4" />History</Button>
+          </div>
+          {history ? <ul className="max-h-64 divide-y overflow-y-auto rounded-md border text-xs">
+            {history.map((entry) => <li key={entry.revision} className="flex items-start gap-2 p-2">
+              <div className="min-w-0 flex-1">
+                <p className="font-medium">#{entry.revision} {entry.action} → {STAGE_NAMES[entry.stage]}</p>
+                {entry.detail ? <p>{entry.detail}</p> : null}
+                <p className="text-muted-foreground">{entry.actor} · {new Date(entry.createdAt).toLocaleString('en-IN')}</p>
+              </div>
+              <Button size="sm" variant="ghost" disabled={!canEdit || !idle} onClick={() => getRevision(date, entry.revision).then((result) => {
+                change(() => result.stories);
+                showToast.success(`Version #${entry.revision} loaded`, 'Save the draft to keep it.');
+              }).catch(fail)}>Restore</Button>
+            </li>)}
+          </ul> : null}
+        </CardContent></Card>
+      </div> : null}
+    </div>
+  );
+}

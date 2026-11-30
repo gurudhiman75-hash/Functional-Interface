@@ -7,7 +7,7 @@ set -euo pipefail
 PROJECT="sarbedutech"
 REGION="asia-south1"
 IMAGE="${1:-}"
-SA="examtree-api-runtime@$PROJECT.iam.gserviceaccount.com"
+SA="examtree-api-prod-runtime@$PROJECT.iam.gserviceaccount.com"
 SCHEDULER_SA="examtree-cloud-scheduler@$PROJECT.iam.gserviceaccount.com"
 DB_SECRET="examtree-api-database-url"
 TAVILY_SECRET="${EXAMTREE_TAVILY_SECRET:-}"

@@ -43,6 +43,7 @@ const migrationFiles = [
   "20260926_current_affairs_coverage_discovery.sql",
   "20261128_current_affairs_hindu_headline_feed.sql",
   "20261129_current_affairs_master_pack_publication.sql",
+  "20261130_current_affairs_quick_desk.sql",
 ];
 
 const here = path.dirname(fileURLToPath(import.meta.url));

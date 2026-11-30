@@ -1,0 +1,206 @@
+// The editable Quick Desk document for one date: cleaning, approval state,
+// change summaries and the Markdown published to students.
+import { createHash } from "node:crypto";
+
+export const LANGUAGES = ["en", "hi", "pa"] as const;
+export type DeskLanguage = (typeof LANGUAGES)[number];
+export type Translation = Exclude<DeskLanguage, "en">;
+export const TRANSLATIONS: Translation[] = ["hi", "pa"];
+
+export type Mcq = { question: string; options: string[]; answer: number; explanation: string };
+/** Learner-facing text of a story in one language. */
+export type StoryText = { title: string; note: string; why: string; keyFacts: string[]; revision: string; mcqs: Mcq[] };
+export type StoryTags = {
+  subjectId: string; subject: string; topicId: string; topic: string; chapter: string;
+  exams: string[]; relevantOn: string;
+};
+export type Story = StoryText & {
+  id: string; url: string; sourceName: string; tags: StoryTags;
+  assigneeId: string; editorNote: string;
+  translations: Partial<Record<Translation, StoryText>>;
+};
+export type Approval = { hash: string; by: string; at: string };
+export type DeskDocument = { stories: Story[]; approvals: Partial<Record<DeskLanguage, Approval>> };
+
+export const MAX_STORIES = 60;
+const MAX_FACTS = 10;
+const MAX_MCQS = 5;
+
+const record = (value: unknown) => (value && typeof value === "object" && !Array.isArray(value) ? value : {}) as Record<string, unknown>;
+const list = (value: unknown, max: number) => (Array.isArray(value) ? value.slice(0, max) : []);
+
+// The student renderer treats these characters as formatting, so they are
+// neutralised in typed, fetched or generated text.
+const clean = (value: unknown, max: number) => String(value ?? "")
+  .replace(/\[/g, "(").replace(/\]/g, ")").replace(/[`*|]/g, "")
+  .replace(/\s+/g, " ").trim().replace(/^[#>\s-]+/, "").slice(0, max).trim();
+
+function cleanUrl(value: unknown) {
+  const text = String(value ?? "").trim();
+  if (!text) return "";
+  let url: URL;
+  try { url = new URL(text); } catch { throw new Error("A story has an invalid source link"); }
+  if (url.protocol !== "https:" && url.protocol !== "http:") throw new Error("Source links must be web addresses");
+  return url.toString().replace(/\(/g, "%28").replace(/\)/g, "%29");
+}
+
+function cleanMcq(value: unknown): Mcq {
+  const item = record(value);
+  const options = list(item.options, 4).map((option) => clean(option, 300));
+  while (options.length < 4) options.push("");
+  const answer = Number(item.answer);
+  return {
+    question: clean(item.question, 600),
+    options,
+    answer: Number.isInteger(answer) && answer >= 0 && answer < 4 ? answer : 0,
+    explanation: clean(item.explanation, 800),
+  };
+}
+
+/** Translations stay positional so each line lines up with its English original. */
+export function cleanStoryText(value: unknown, positional = false): StoryText {
+  const item = record(value);
+  const facts = list(item.keyFacts, MAX_FACTS).map((fact) => clean(fact, 400));
+  const questions = list(item.mcqs, MAX_MCQS).map(cleanMcq);
+  const filled = (mcq: Mcq) => Boolean(mcq.question || mcq.options.some(Boolean));
+  const trim = <T,>(values: T[], keep: (value: T) => boolean) => values.slice(0, values.reduce((end, value, i) => (keep(value) ? i + 1 : end), 0));
+  return {
+    title: clean(item.title, 300),
+    note: clean(item.note, 4000),
+    why: clean(item.why, 1500),
+    keyFacts: positional ? trim(facts, Boolean) : facts.filter(Boolean),
+    revision: clean(item.revision, 1500),
+    mcqs: positional ? trim(questions, filled) : questions.filter(filled),
+  };
+}
+
+const hasText = (text: StoryText) => Boolean(text.title || text.note || text.why || text.revision || text.keyFacts.length || text.mcqs.length);
+
+function cleanTags(value: unknown): StoryTags {
+  const item = record(value);
+  const relevantOn = String(item.relevantOn ?? "");
+  return {
+    subjectId: clean(item.subjectId, 60), subject: clean(item.subject, 120),
+    topicId: clean(item.topicId, 60), topic: clean(item.topic, 160),
+    chapter: clean(item.chapter, 160),
+    exams: [...new Set(list(item.exams, 40).map((exam) => clean(exam, 60)).filter(Boolean))],
+    relevantOn: /^\d{4}-\d{2}-\d{2}$/.test(relevantOn) ? relevantOn : "",
+  };
+}
+
+export function normalizeStories(input: unknown): Story[] {
+  if (!Array.isArray(input)) throw new Error("Stories are missing");
+  if (input.length > MAX_STORIES) throw new Error(`Keep at most ${MAX_STORIES} stories in one day`);
+  const seen = new Set<string>();
+  return input.map((raw, index) => {
+    const item = record(raw);
+    let id = clean(item.id, 60) || `story-${index + 1}`;
+    while (seen.has(id)) id = `${id}x`;
+    seen.add(id);
+    const url = cleanUrl(item.url);
+    const translations: Story["translations"] = {};
+    for (const language of TRANSLATIONS) {
+      const text = cleanStoryText(record(item.translations)[language], true);
+      if (hasText(text)) translations[language] = text;
+    }
+    return {
+      ...cleanStoryText(item),
+      id, url,
+      sourceName: url ? clean(item.sourceName, 120) || "Source" : "",
+      tags: cleanTags(item.tags),
+      assigneeId: clean(item.assigneeId, 60),
+      editorNote: String(item.editorNote ?? "").trim().slice(0, 2000),
+      translations,
+    };
+  });
+}
+
+const textOf = ({ title, note, why, keyFacts, revision, mcqs }: StoryText) => [title, note, why, keyFacts, revision, mcqs];
+
+/** Fingerprint of everything a student would see; a translation also depends on the English. */
+export function contentHash(stories: Story[], language: DeskLanguage) {
+  const content = stories.map((story) => {
+    const { subject, topic, chapter, exams, relevantOn } = story.tags;
+    return [
+      story.id, story.url, story.sourceName, textOf(story), [subject, topic, chapter, exams, relevantOn],
+      language === "en" ? null : story.translations[language] ? textOf(story.translations[language]!) : null,
+    ];
+  });
+  return createHash("sha256").update(JSON.stringify(content)).digest("hex");
+}
+
+/** Approvals survive only while the approved content is unchanged. */
+export function currentApprovals(stories: Story[], approvals: DeskDocument["approvals"]) {
+  const result: DeskDocument["approvals"] = {};
+  for (const language of LANGUAGES) {
+    const approval = approvals[language];
+    if (approval && approval.hash === contentHash(stories, language)) result[language] = approval;
+  }
+  return result;
+}
+
+/** What still has to be filled in before a language can be approved. */
+export function approvalProblems(stories: Story[], language: DeskLanguage): string[] {
+  if (stories.length === 0) return ["Add at least one story"];
+  const problems: string[] = [];
+  stories.forEach((story, index) => {
+    const label = `Story ${index + 1}`;
+    if (!story.title) problems.push(`${label}: headline is empty`);
+    if (story.mcqs.some((mcq) => !mcq.question || mcq.options.some((option) => !option))) {
+      problems.push(`${label}: complete or remove the unfinished question`);
+    }
+    if (language === "en") return;
+    const text = story.translations[language];
+    const complete = text && text.title
+      && (!story.note || text.note) && (!story.why || text.why) && (!story.revision || text.revision)
+      && text.keyFacts.length === story.keyFacts.length && text.keyFacts.every(Boolean)
+      && text.mcqs.length === story.mcqs.length
+      && text.mcqs.every((mcq, i) => mcq.question && mcq.options.every(Boolean) && mcq.answer === story.mcqs[i].answer);
+    if (!complete) problems.push(`${label}: translation is incomplete or its answers differ from English`);
+  });
+  return problems;
+}
+
+export function describeChanges(before: Story[], after: Story[]) {
+  const old = new Map(before.map((story) => [story.id, story]));
+  const added = after.filter((story) => !old.has(story.id)).length;
+  const removed = before.filter((story) => !after.some((next) => next.id === story.id)).length;
+  const edited = after.filter((story) => old.has(story.id) && JSON.stringify(old.get(story.id)) !== JSON.stringify(story))
+    .map((story) => story.title || "untitled");
+  const reordered = !added && !removed && before.some((story, index) => after[index]?.id !== story.id);
+  return [
+    added ? `${added} added` : "",
+    removed ? `${removed} removed` : "",
+    edited.length ? `edited: ${edited.slice(0, 3).join("; ")}${edited.length > 3 ? ` +${edited.length - 3} more` : ""}` : "",
+    reordered ? "reordered" : "",
+  ].filter(Boolean).join(", ").slice(0, 600);
+}
+
+const LABELS: Record<DeskLanguage, { why: string; facts: string; revision: string; practice: string; answer: string; source: string; tags: string }> = {
+  en: { why: "Why it matters", facts: "Key facts", revision: "Revision note", practice: "Practice questions", answer: "Answer", source: "Source", tags: "Study tags" },
+  hi: { why: "यह क्यों महत्वपूर्ण है", facts: "मुख्य तथ्य", revision: "पुनरावृत्ति नोट", practice: "अभ्यास प्रश्न", answer: "उत्तर", source: "स्रोत", tags: "विषय टैग" },
+  pa: { why: "ਇਹ ਕਿਉਂ ਮਹੱਤਵਪੂਰਨ ਹੈ", facts: "ਮੁੱਖ ਤੱਥ", revision: "ਦੁਹਰਾਈ ਨੋਟ", practice: "ਅਭਿਆਸ ਪ੍ਰਸ਼ਨ", answer: "ਉੱਤਰ", source: "ਸਰੋਤ", tags: "ਵਿਸ਼ਾ ਟੈਗ" },
+};
+
+export function renderDeskMarkdown(stories: Story[], language: DeskLanguage) {
+  const label = LABELS[language];
+  return stories.map((story, index) => {
+    const text: StoryText = language === "en" ? story : story.translations[language]!;
+    const { subject, topic, chapter, exams } = story.tags;
+    const tags = [subject, topic, chapter, ...exams.map((exam) => exam.replaceAll("_", " "))].filter(Boolean);
+    return [
+      `## ${index + 1}. ${text.title}`,
+      text.note,
+      text.why ? `**${label.why}:** ${text.why}` : "",
+      text.keyFacts.length ? `**${label.facts}**\n\n${text.keyFacts.map((fact) => `- ${fact}`).join("\n")}` : "",
+      text.revision ? `> **${label.revision}:** ${text.revision}` : "",
+      ...text.mcqs.map((mcq, number) => [
+        `**${label.practice} ${number + 1}.** ${mcq.question}`,
+        mcq.options.map((option, i) => `- (${"ABCD"[i]}) ${option}`).join("\n"),
+        `**${label.answer}:** (${"ABCD"[mcq.answer]}) ${mcq.explanation}`.trim(),
+      ].join("\n\n")),
+      tags.length ? `**${label.tags}:** ${tags.join(" · ")}` : "",
+      story.url ? `[${label.source}: ${story.sourceName}](${story.url})` : "",
+    ].filter(Boolean).join("\n\n");
+  }).join("\n\n---\n\n");
+}

@@ -35,6 +35,8 @@ export type ScheduledSourceResult = {
 export type FeedIngestionTrigger = "scheduled" | "on_demand";
 
 export type FeedIngestionOptions = {
+  /** Skip slow official page listings; fetch RSS feeds only. */
+  feedsOnly?: boolean;
   runKey?: string;
   trigger?: FeedIngestionTrigger;
 };
@@ -269,6 +271,7 @@ export async function runScheduledFeedIngestion(now = new Date(), options: FeedI
         content_policy AS "contentPolicy"
       FROM content.current_affairs_sources
       WHERE is_active = true
+        AND (${options.feedsOnly ?? false}::boolean = false OR ingestion_mode IN ('feed', 'feed_and_pdf'))
         AND (
           (ingestion_mode IN ('feed', 'feed_and_pdf') AND feed_url IS NOT NULL)
           OR
