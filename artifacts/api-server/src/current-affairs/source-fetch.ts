@@ -1,3 +1,7 @@
+import { constants } from "node:crypto";
+import { request } from "node:https";
+
+const MAX_LEGACY_BYTES = 6_000_000;
 const MAX_OFFICIAL_REDIRECTS = 5;
 const MAX_HTTP_ATTEMPTS_PER_HOST = 2;
 const ATTEMPT_TIMEOUT_MS = 12_000;
@@ -182,10 +186,47 @@ async function fetchWithTransientRetry(
   throw new Error(networkFailureMessage(args.label, sourceUrl, lastError));
 }
 
+/** Punjab government servers still need TLS legacy renegotiation. No other host gets it. */
+export function needsLegacyTls(value: string): boolean {
+  const url = new URL(value);
+  const host = url.hostname.toLowerCase();
+  return url.protocol === "https:" && (host === "punjab.gov.in" || host.endsWith(".punjab.gov.in"));
+}
+
+// Certificate verification stays on; only the renegotiation rule is relaxed.
+const legacyTlsFetch: FetchLike = (input, init) => new Promise((resolve, reject) => {
+  const req = request(String(input), {
+    headers: { ...(init?.headers as Record<string, string>), "accept-encoding": "identity" },
+    secureOptions: constants.SSL_OP_LEGACY_SERVER_CONNECT,
+    signal: init?.signal ?? undefined,
+  }, (res) => {
+    const chunks: Buffer[] = [];
+    let size = 0;
+    res.on("data", (chunk: Buffer) => {
+      size += chunk.length;
+      if (size > MAX_LEGACY_BYTES) req.destroy(new Error("Response is too large"));
+      else chunks.push(chunk);
+    });
+    res.on("error", reject);
+    res.on("end", () => {
+      const status = res.statusCode ?? 502;
+      const headers = new Headers();
+      for (const [name, value] of Object.entries(res.headers)) if (value !== undefined) headers.set(name, String(value));
+      resolve(new Response([204, 304].includes(status) ? null : Buffer.concat(chunks), { status, headers }));
+    });
+  });
+  // fetch reports network failures through `cause`, which the error message reads.
+  req.on("error", (error) => reject(new TypeError("fetch failed", { cause: error })));
+  req.end();
+});
+
+const officialFetch: FetchLike = (input, init) =>
+  needsLegacyTls(String(input)) ? legacyTlsFetch(input, init) : fetch(input, init);
+
 export async function fetchBoundedOfficialText(
   sourceUrl: string,
   args: BoundedOfficialFetchArgs,
-  fetchImpl: FetchLike = fetch,
+  fetchImpl: FetchLike = officialFetch,
 ): Promise<string> {
   let currentUrl = assertPublicHttpsSourceUrl(sourceUrl);
 

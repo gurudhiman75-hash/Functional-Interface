@@ -1,0 +1,19 @@
+import assert from "node:assert/strict";
+
+process.env.DATABASE_URL ??= "postgresql://user:pass@localhost:5432/examtree";
+
+(async () => {
+  const { briefSummary, releaseSummary } = await import("./quick-desk-summaries");
+  assert.equal(briefSummary("The RBI &lsquo;released&rsquo;  data on bank credit today."), "The RBI ‘released’ data on bank credit today.");
+  assert.equal(briefSummary("Bank credit data released today", "Bank Credit Data Released Today"), "");
+  assert.equal(briefSummary("short"), "");
+  assert.equal(briefSummary(`${"a".repeat(30)}. ${"b".repeat(60)}`, "", 50), `${"a".repeat(30)}.`);
+  assert.ok(briefSummary("word ".repeat(100)).endsWith("…"));
+
+  const page = `<body><form><div><h2>Solar mission expanded</h2><p>Ministry of Power. Posted On: 30 NOV 2026 5:00PM by PIB Delhi</p><p>The solar mission has been expanded to more districts. ${"More detail follows here. ".repeat(5)}</p></div></form></body>`;
+  assert.ok(releaseSummary(page, "Solar mission expanded").startsWith("The solar mission has been expanded"));
+  assert.equal(releaseSummary("<body><p>Access denied, please enable scripts.</p></body>", "Solar mission expanded"), "");
+  assert.equal(releaseSummary("<body><p>Solar mission expanded. Menu and links only here.</p></body>", "Solar mission expanded"), "");
+  console.log("quick desk summaries: ok");
+  process.exit(0);
+})().catch((error) => { console.error(error); process.exit(1); });

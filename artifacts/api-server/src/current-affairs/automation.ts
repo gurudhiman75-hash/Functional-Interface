@@ -11,8 +11,10 @@ import {
   assertPublicHttpsSourceUrl,
   fetchBoundedOfficialText,
 } from "./source-fetch";
+import { briefSummary } from "./quick-desk-summaries";
 
 const MAX_FEED_BYTES = 2_500_000;
+const SOURCE_CONCURRENCY = 6;
 const MAX_LISTING_BYTES = 5_000_000;
 const LISTING_ADAPTERS = new Set<OfficialListingAdapter>([
   "sebi_press_releases",
@@ -91,6 +93,7 @@ async function upsertCandidate(args: {
   title: string;
   publishedAt?: string;
   externalId?: string;
+  summary?: string;
   payload: Record<string, unknown>;
 }) {
   const sourceKey = String(args.source.sourceKey);
@@ -107,7 +110,7 @@ async function upsertCandidate(args: {
       null,
       ${args.externalId ?? null},
       ${args.title},
-      '',
+      ${args.summary ?? ""},
       ${args.publishedAt ?? null},
       ${dedupeKey},
       'queued',
@@ -117,6 +120,7 @@ async function upsertCandidate(args: {
     )
     ON CONFLICT (source_url) DO UPDATE
     SET raw_title = EXCLUDED.raw_title,
+        raw_summary = COALESCE(NULLIF(EXCLUDED.raw_summary, ''), content.current_affairs_ingestion_candidates.raw_summary),
         published_at = COALESCE(EXCLUDED.published_at, content.current_affairs_ingestion_candidates.published_at),
         dedupe_key = EXCLUDED.dedupe_key,
         payload = EXCLUDED.payload,
@@ -156,6 +160,7 @@ async function ingestFeedSource(source: Record<string, unknown>, trigger: FeedIn
       title: entry.title,
       publishedAt: entry.publishedAt,
       externalId: entry.id,
+      summary: briefSummary(entry.discoveryText ?? "", entry.title),
       payload: {
         ingestionChannel: trigger === "on_demand" ? "on_demand_feed" : "scheduled_feed",
         discoveryKeywords: discoveryKeywords(`${entry.title} ${entry.discoveryText ?? ""}`),
@@ -280,9 +285,11 @@ export async function runScheduledFeedIngestion(now = new Date(), options: FeedI
       ORDER BY is_primary_source DESC, trust_score DESC, source_key
     `;
 
+    // A few sources at a time, so a long source list finishes within request limits.
     const results: ScheduledSourceResult[] = [];
-    for (const source of sources) {
-      results.push(await ingestScheduledSource(source as Record<string, unknown>, trigger));
+    for (let start = 0; start < sources.length; start += SOURCE_CONCURRENCY) {
+      results.push(...await Promise.all(sources.slice(start, start + SOURCE_CONCURRENCY)
+        .map((source) => ingestScheduledSource(source as Record<string, unknown>, trigger))));
     }
     const summary = summarizeScheduledSourceResults(results);
 

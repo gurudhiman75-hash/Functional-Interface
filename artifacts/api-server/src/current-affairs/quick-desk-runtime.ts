@@ -8,6 +8,7 @@ import {
   renderDeskMarkdown, type DeskDocument, type DeskLanguage, type Story,
 } from "./quick-desk-document";
 import { groupDuplicateHeadlines } from "./quick-desk-duplicates";
+import { fillReleaseSummaries } from "./quick-desk-summaries";
 
 export type DeskStage = "draft" | "review" | "approved" | "published";
 export type DeskAction = "save" | "submit" | "return" | "approve" | "publish" | "unpublish";
@@ -89,7 +90,8 @@ export async function loadQuickDesk(date: string) {
   const [headlines, day, published, references] = await Promise.all([
     sqlClient`
       SELECT candidate.id::text AS id, candidate.raw_title AS title,
-        candidate.source_url AS url, source.name AS "sourceName"
+        candidate.source_url AS url, source.name AS "sourceName",
+        COALESCE(candidate.raw_summary, '') AS summary
       FROM content.current_affairs_ingestion_candidates candidate
       JOIN content.current_affairs_sources source ON source.id=candidate.source_id
       WHERE source.ingestion_mode <> 'api'
@@ -100,7 +102,7 @@ export async function loadQuickDesk(date: string) {
           (candidate.published_at AT TIME ZONE 'Asia/Kolkata')::date::text
         )=${date}
       ORDER BY candidate.published_at DESC NULLS LAST, candidate.created_at DESC
-      LIMIT 500
+      LIMIT 1500
     `,
     readDay(sqlClient, date),
     publishedLanguages(sqlClient, date),
@@ -113,6 +115,7 @@ export async function loadQuickDesk(date: string) {
       title: String(row.title ?? "").replace(/\s+/g, " ").trim(),
       url: String(row.url ?? ""),
       sourceName: String(row.sourceName),
+      summary: String(row.summary ?? "").replace(/\s+/g, " ").trim().slice(0, 300),
     }))),
     stage: day.stage,
     revision: day.revision,
@@ -173,8 +176,8 @@ export async function fetchQuickDeskFeeds(now = new Date()) {
   const result = await runScheduledFeedIngestion(now, {
     runKey: onDemandFeedRunKey(now, randomUUID()),
     trigger: "on_demand",
-    feedsOnly: true,
   });
+  await fillReleaseSummaries().catch((error) => console.error("Quick Desk summaries failed", error));
   return {
     created: "candidateCreatedCount" in result ? Number(result.candidateCreatedCount) : 0,
     failed: "failureCount" in result ? Number(result.failureCount) : 0,
