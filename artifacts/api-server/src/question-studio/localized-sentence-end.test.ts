@@ -9,4 +9,10 @@ assert.equal(f("ਫ਼ਰਕ = 10 ਪ੍ਰਤੀਸ਼ਤ ਅੰਕ.", "pa"), "
 assert.equal(f("यह उत्तर है.", "hi"), "यह उत्तर है।");
 assert.equal(f("The answer is 5.", "pa"), "The answer is 5.");
 assert.equal(f("ਹਾਂ.", "en"), "ਹਾਂ.");
+assert.equal(f("x ਲਈ ਹੱਲ ਕਰੋ: 3(x - 1) = 2x - 11.", "pa"), "x ਲਈ ਹੱਲ ਕਰੋ: 3(x - 1) = 2x - 11।");
+assert.equal(f("ਇੱਕ sheet ਹੈ 42 cm. ਇਸ ਦਾ ਖੇਤਰਫਲ?", "pa"), "ਇੱਕ sheet ਹੈ 42 cm। ਇਸ ਦਾ ਖੇਤਰਫਲ?");
+assert.equal(f("1. ਪਹਿਲਾ ਕਥਨ ਸਹੀ ਹੈ", "pa"), "1. ਪਹਿਲਾ ਕਥਨ ਸਹੀ ਹੈ");
+assert.equal(f("ਮੁੱਲ ਕੱਢੋ \\(7^{-3}\\).", "pa"), "ਮੁੱਲ ਕੱਢੋ \\(7^{-3}\\)।");
+assert.equal(f("Find x = 11.", "pa"), "Find x = 11.");
+assert.equal(f("मान 3.5 है और 2. यह", "hi"), "मान 3.5 है और 2. यह".replace("2. यह","2। यह"));
 console.log("localized-sentence-end tests passed");

@@ -330,7 +330,7 @@ function localizedFamilyTree(
   const edges = [
     ...record.graph.parents.map((edge) => localeText(locale, `${edge.parentId} → संतान → ${edge.childId}`, `${edge.parentId} → ਸੰਤਾਨ → ${edge.childId}`)),
     ...record.graph.spouses.map((edge) => localeText(locale, `${edge.personAId} ↔ जीवनसाथी ↔ ${edge.personBId}`, `${edge.personAId} ↔ ਜੀਵਨਸਾਥੀ ↔ ${edge.personBId}`)),
-    ...record.graph.siblings.map((edge) => localeText(locale, `${edge.personAId} ↔ भाई/बहन ↔ ${edge.personBId}`, `${edge.personAId} ↔ ਭਰਾ/ਭੈਣ ↔ ${edge.personBId}`)),
+    ...record.graph.siblings.map((edge) => localeText(locale, `${edge.personAId} ↔ भाई या बहन ↔ ${edge.personBId}`, `${edge.personAId} ↔ ਭਰਾ ਜਾਂ ਭੈਣ ↔ ${edge.personBId}`)),
   ];
   return {
     ...tree,

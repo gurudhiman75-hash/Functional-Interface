@@ -19,23 +19,23 @@ const RELATION_LABELS: Readonly<Record<BlrRelationId, LocalePair>> = {
   WIFE: { hi: "पत्नी", pa: "ਪਤਨੀ" },
   GRANDFATHER: { hi: "दादा या नाना", pa: "ਦਾਦਾ ਜਾਂ ਨਾਨਾ" },
   GRANDMOTHER: { hi: "दादी या नानी", pa: "ਦਾਦੀ ਜਾਂ ਨਾਨੀ" },
-  GRANDSON: { hi: "पोता/नाती", pa: "ਪੋਤਾ/ਦੋਹਤਾ" },
-  GRANDDAUGHTER: { hi: "पोती/नातिन", pa: "ਪੋਤੀ/ਦੋਹਤੀ" },
+  GRANDSON: { hi: "पोता या नाती", pa: "ਪੋਤਾ ਜਾਂ ਦੋਹਤਾ" },
+  GRANDDAUGHTER: { hi: "पोती या नातिन", pa: "ਪੋਤੀ ਜਾਂ ਦੋਹਤੀ" },
   GREAT_GRANDFATHER: { hi: "परदादा या परनाना", pa: "ਪਰਦਾਦਾ ਜਾਂ ਪਰਨਾਨਾ" },
   GREAT_GRANDMOTHER: { hi: "परदादी या परनानी", pa: "ਪਰਦਾਦੀ ਜਾਂ ਪਰਨਾਨੀ" },
-  GREAT_GRANDSON: { hi: "परपोता/परनाती", pa: "ਪਰਪੋਤਾ/ਪਰਦੋਹਤਾ" },
-  GREAT_GRANDDAUGHTER: { hi: "परपोती/परनातिन", pa: "ਪਰਪੋਤੀ/ਪਰਦੋਹਤੀ" },
-  UNCLE: { hi: "चाचा/मामा", pa: "ਚਾਚਾ/ਮਾਮਾ" },
-  AUNT: { hi: "बुआ/मौसी", pa: "ਭੂਆ/ਮਾਸੀ" },
-  NEPHEW: { hi: "भतीजा/भांजा", pa: "ਭਤੀਜਾ/ਭਾਣਜਾ" },
-  NIECE: { hi: "भतीजी/भांजी", pa: "ਭਤੀਜੀ/ਭਾਣਜੀ" },
+  GREAT_GRANDSON: { hi: "परपोता या परनाती", pa: "ਪਰਪੋਤਾ ਜਾਂ ਪਰਦੋਹਤਾ" },
+  GREAT_GRANDDAUGHTER: { hi: "परपोती या परनातिन", pa: "ਪਰਪੋਤੀ ਜਾਂ ਪਰਦੋਹਤੀ" },
+  UNCLE: { hi: "चाचा या मामा", pa: "ਚਾਚਾ ਜਾਂ ਮਾਮਾ" },
+  AUNT: { hi: "बुआ या मौसी", pa: "ਭੂਆ ਜਾਂ ਮਾਸੀ" },
+  NEPHEW: { hi: "भतीजा या भांजा", pa: "ਭਤੀਜਾ ਜਾਂ ਭਾਣਜਾ" },
+  NIECE: { hi: "भतीजी या भांजी", pa: "ਭਤੀਜੀ ਜਾਂ ਭਾਣਜੀ" },
   COUSIN: { hi: "कज़िन", pa: "ਕਜ਼ਨ" },
   FATHER_IN_LAW: { hi: "ससुर", pa: "ਸਹੁਰਾ" },
   MOTHER_IN_LAW: { hi: "सास", pa: "ਸੱਸ" },
   SON_IN_LAW: { hi: "दामाद", pa: "ਜਵਾਈ" },
   DAUGHTER_IN_LAW: { hi: "बहू", pa: "ਨੂੰਹ" },
-  BROTHER_IN_LAW: { hi: "बहनोई/साला", pa: "ਭੈਣੋਈ/ਸਾਲਾ" },
-  SISTER_IN_LAW: { hi: "भाभी/साली", pa: "ਭਾਬੀ/ਸਾਲੀ" },
+  BROTHER_IN_LAW: { hi: "बहनोई या साला", pa: "ਭੈਣੋਈ ਜਾਂ ਸਾਲਾ" },
+  SISTER_IN_LAW: { hi: "भाभी या साली", pa: "ਭਾਬੀ ਜਾਂ ਸਾਲੀ" },
 };
 
 export function localizedBlrCp003RelationLabel(
@@ -97,11 +97,11 @@ export function localizedBlrCp003Stem(
       return localeText(locale, "निम्न में से कौन-सा युग्म कज़िन का है?", "ਹੇਠਾਂ ਦਿੱਤਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਕਜ਼ਨ ਦਾ ਹੈ?");
     case "BLR-CP003-PROT-V8-IDENTIFY-UNMARRIED-RELATIVE": {
       const a = requireName(p, 0, id);
-      return localeText(locale, `${a} का अविवाहित चाचा/ताऊ कौन है?`, `${a} ਦਾ ਅਵਿਵਾਹਿਤ ਚਾਚਾ/ਤਾਇਆ ਕੌਣ ਹੈ?`);
+      return localeText(locale, `${a} का अविवाहित चाचा या ताऊ कौन है?`, `${a} ਦਾ ਅਵਿਵਾਹਿਤ ਚਾਚਾ ਜਾਂ ਤਾਇਆ ਕੌਣ ਹੈ?`);
     }
     case "BLR-CP003-PROT-V8-IN-LAW-SET": {
-      if (p.length >= 2) return localeText(locale, `${p[0]} और ${p[1]} के सभी दामाद/बहू वाला विकल्प चुनिए।`, `${p[0]} ਅਤੇ ${p[1]} ਦੇ ਸਾਰੇ ਜਵਾਈ/ਨੂੰਹ ਵਾਲਾ ਵਿਕਲਪ ਚੁਣੋ।`);
-      return localeText(locale, "सबसे ऊपर वाली पीढ़ी के दंपती के सभी दामाद/बहू वाला विकल्प चुनिए।", "ਸਭ ਤੋਂ ਉੱਪਰਲੀ ਪੀੜ੍ਹੀ ਦੇ ਜੋੜੇ ਦੇ ਸਾਰੇ ਜਵਾਈ/ਨੂੰਹ ਵਾਲਾ ਵਿਕਲਪ ਚੁਣੋ।");
+      if (p.length >= 2) return localeText(locale, `${p[0]} और ${p[1]} के सभी दामाद या बहू वाला विकल्प चुनिए।`, `${p[0]} ਅਤੇ ${p[1]} ਦੇ ਸਾਰੇ ਜਵਾਈ ਜਾਂ ਨੂੰਹ ਵਾਲਾ ਵਿਕਲਪ ਚੁਣੋ।`);
+      return localeText(locale, "सबसे ऊपर वाली पीढ़ी के दंपती के सभी दामाद या बहू वाला विकल्प चुनिए।", "ਸਭ ਤੋਂ ਉੱਪਰਲੀ ਪੀੜ੍ਹੀ ਦੇ ਜੋੜੇ ਦੇ ਸਾਰੇ ਜਵਾਈ ਜਾਂ ਨੂੰਹ ਵਾਲਾ ਵਿਕਲਪ ਚੁਣੋ।");
     }
     case "BLR-CP003-PROT-V8-PATERNAL-RELATIVE-SET": {
       const a = requireName(p, 0, id);
@@ -147,7 +147,7 @@ export function localizedBlrCp003Stem(
     }
     case "BLR-CP003-PROT-V9-UNMARRIED-BROTHER-IN-LAW": {
       const a = requireName(p, 0, id);
-      return localeText(locale, `${a} का अविवाहित साला/बहनोई कौन है?`, `${a} ਦਾ ਅਵਿਵਾਹਿਤ ਸਾਲਾ/ਭੈਣੋਈ ਕੌਣ ਹੈ?`);
+      return localeText(locale, `${a} का अविवाहित साला या बहनोई कौन है?`, `${a} ਦਾ ਅਵਿਵਾਹਿਤ ਸਾਲਾ ਜਾਂ ਭੈਣੋਈ ਕੌਣ ਹੈ?`);
     }
     case "BLR-CP003-PROT-V9-UNMARRIED-PATERNAL-AUNT": {
       const a = requireName(p, 0, id);
@@ -155,11 +155,11 @@ export function localizedBlrCp003Stem(
     }
     case "BLR-CP003-PROT-V9W2-AUNT-COUSIN-MIXED-PAIR": {
       const a = requireName(p, 0, id);
-      return localeText(locale, `${a} की बुआ/मौसी और उसके कज़िन वाला युग्म चुनिए।`, `${a} ਦੀ ਭੂਆ/ਮਾਸੀ ਅਤੇ ਉਸ ਦੇ ਕਜ਼ਨ ਵਾਲਾ ਜੋੜਾ ਚੁਣੋ।`);
+      return localeText(locale, `${a} की बुआ या मौसी और उसके कज़िन वाला युग्म चुनिए।`, `${a} ਦੀ ਭੂਆ ਜਾਂ ਮਾਸੀ ਅਤੇ ਉਸ ਦੇ ਕਜ਼ਨ ਵਾਲਾ ਜੋੜਾ ਚੁਣੋ।`);
     }
     case "BLR-CP003-PROT-V9W2-BROTHER-IN-LAW-NEPHEW-PAIR": {
       const a = requireName(p, 0, id);
-      return localeText(locale, `${a} के साला/बहनोई और भतीजा/भांजा वाला युग्म चुनिए।`, `${a} ਦੇ ਸਾਲਾ/ਭੈਣੋਈ ਅਤੇ ਭਤੀਜਾ/ਭਾਣਜਾ ਵਾਲਾ ਜੋੜਾ ਚੁਣੋ।`);
+      return localeText(locale, `${a} के साला या बहनोई और भतीजा या भांजा वाला युग्म चुनिए।`, `${a} ਦੇ ਸਾਲਾ ਜਾਂ ਭੈਣੋਈ ਅਤੇ ਭਤੀਜਾ ਜਾਂ ਭਾਣਜਾ ਵਾਲਾ ਜੋੜਾ ਚੁਣੋ।`);
     }
     case "BLR-CP003-PROT-V9W2-COMPLETE-PARENTS-AFTER-EXCLUSION": {
       const a = requireName(p, 0, id);
@@ -189,7 +189,7 @@ export function localizedBlrCp003Stem(
     }
     case "BLR-CP003-PROT-V9W2-TWO-NEPHEW-BRANCH-SET": {
       const a = requireName(p, 0, id);
-      return localeText(locale, `${a} के दोनों भतीजे/भांजे वाला विकल्प चुनिए।`, `${a} ਦੇ ਦੋਵੇਂ ਭਤੀਜੇ/ਭਾਣਜੇ ਵਾਲਾ ਵਿਕਲਪ ਚੁਣੋ।`);
+      return localeText(locale, `${a} के दोनों भतीजे या भांजे वाला विकल्प चुनिए।`, `${a} ਦੇ ਦੋਵੇਂ ਭਤੀਜੇ ਜਾਂ ਭਾਣਜੇ ਵਾਲਾ ਵਿਕਲਪ ਚੁਣੋ।`);
     }
     case "BLR-CP003-PROT-V9W2-UNRESOLVED-SINGLE-PARENT-STATUS":
       return localeText(locale, "किस व्यक्ति की वैवाहिक स्थिति जानकारी से निर्धारित नहीं होती?", "ਕਿਸ ਵਿਅਕਤੀ ਦੀ ਵਿਆਹੀ ਸਥਿਤੀ ਦਿੱਤੀ ਜਾਣਕਾਰੀ ਤੋਂ ਨਿਰਧਾਰਤ ਨਹੀਂ ਹੁੰਦੀ?");
