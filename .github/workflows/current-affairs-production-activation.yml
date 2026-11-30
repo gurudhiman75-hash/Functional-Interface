@@ -82,6 +82,8 @@ jobs:
           pnpm dlx tsx@4.20.6 artifacts/api-server/src/current-affairs/quick-desk-document.test.ts
           pnpm dlx tsx@4.20.6 artifacts/api-server/src/current-affairs/quick-desk-duplicates.test.ts
           pnpm dlx tsx@4.20.6 artifacts/api-server/src/current-affairs/quick-desk-sources.test.ts
+          pnpm dlx tsx@4.20.6 artifacts/api-server/src/current-affairs/quick-desk-summaries.test.ts
+          pnpm dlx tsx@4.20.6 artifacts/api-server/src/current-affairs/source-fetch-legacy.test.ts
           pnpm dlx tsx@4.20.6 artifacts/api-server/src/current-affairs/daily-master-pack-publication-policy.test.ts
 
       - name: Verify ordered production schema bootstrap

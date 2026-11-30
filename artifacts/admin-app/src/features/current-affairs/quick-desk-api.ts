@@ -16,7 +16,7 @@ export type Story = StoryText & {
 };
 export type Stage = 'draft' | 'review' | 'approved' | 'published';
 export type DeskAction = 'save' | 'submit' | 'return' | 'approve' | 'publish' | 'unpublish';
-export type Headline = { id: string; title: string; url: string; sourceName: string };
+export type Headline = { id: string; title: string; url: string; sourceName: string; summary: string };
 export type References = {
   subjects: { id: string; name: string }[];
   topics: { id: string; name: string; subjectId: string | null }[];
@@ -63,6 +63,8 @@ export const draftStudy = (story: Story) =>
   post<{ draft: Pick<StoryText, 'why' | 'keyFacts' | 'revision' | 'mcqs'>; warnings: string[] }>('/assist', { kind: 'study', story });
 export const draftTranslation = (story: Story, language: Translation) =>
   post<{ draft: StoryText; warnings: string[] }>('/assist', { kind: 'translate', language, story });
+/** PIB and RBI allow reuse with acknowledgement. */
+export const allowsReuse = (url: string) => /^https:\/\/((www\.)?pib\.gov\.in|((www|m)\.)?rbi\.org\.in)\//i.test(url);
 export const getSources = () => get<{ sources: FeedSource[]; domains: string[]; types: string[] }>('/sources');
 export const testFeed = (feedUrl: string) => post<FeedTest>('/sources/test', { feedUrl });
 export const saveSource = (source: Record<string, unknown>) => post('/sources/save', source);

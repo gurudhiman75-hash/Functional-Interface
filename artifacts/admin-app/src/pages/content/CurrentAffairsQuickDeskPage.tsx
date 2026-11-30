@@ -9,7 +9,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import { QuickDeskStoryCard } from '@/features/current-affairs/QuickDeskStoryCard';
 import {
-  LANGUAGE_NAMES, changeDesk, emptyStory, fetchQuickDeskFeeds, getHistory, getQuickDesk, getRevision,
+  LANGUAGE_NAMES, allowsReuse, changeDesk, emptyStory, fetchQuickDeskFeeds, getHistory, getQuickDesk, getRevision,
   type DeskAction, type HistoryEntry, type Language, type QuickDesk, type Stage, type Story,
 } from '@/features/current-affairs/quick-desk-api';
 import { useAdminPermissions } from '@/integrations/AdminPermissionContext';
@@ -166,13 +166,18 @@ export function CurrentAffairsQuickDeskPage() {
               return <li key={item.id} className="flex items-start gap-3 py-2.5">
                 <div className="min-w-0 flex-1">
                   <p className="text-sm font-medium">{item.title}</p>
+                  {item.summary ? <p className="my-1 text-xs text-muted-foreground">{item.summary}</p> : null}
                   <a href={item.url} target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground underline">{item.sourceName}</a>
                   {item.duplicates.length > 0 ? <p className="mt-1 text-xs text-amber-700 dark:text-amber-400">
                     Same story ×{item.duplicates.length + 1}. Also: {item.duplicates.map((story, index) => <span key={story.id}>{index ? ', ' : ''}<a href={story.url} target="_blank" rel="noopener noreferrer" className="underline">{story.sourceName}</a></span>)}
                   </p> : null}
                 </div>
                 <Button size="sm" variant={isAdded ? 'ghost' : 'outline'} disabled={!canEdit || !idle || isAdded} aria-label={`Add: ${item.title}`}
-                  onClick={() => change((current) => [...current, emptyStory({ title: item.title, url: item.url, sourceName: item.sourceName })])}>
+                  onClick={() => change((current) => [...current, emptyStory({
+                    title: item.title, url: item.url, sourceName: item.sourceName,
+                    // Only publishers that allow reuse fill the student-facing note.
+                    note: allowsReuse(item.url) ? item.summary : '',
+                  })])}>
                   {isAdded ? <Check className="h-4 w-4" /> : <Plus className="h-4 w-4" />}
                 </Button>
               </li>;
