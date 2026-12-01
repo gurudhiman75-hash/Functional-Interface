@@ -91,6 +91,7 @@ export async function loadQuickDesk(date: string) {
     sqlClient`
       SELECT candidate.id::text AS id, candidate.raw_title AS title,
         candidate.source_url AS url, source.name AS "sourceName",
+        source.coverage_domain AS domain, source.source_type AS "sourceType",
         COALESCE(candidate.raw_summary, '') AS summary
       FROM content.current_affairs_ingestion_candidates candidate
       JOIN content.current_affairs_sources source ON source.id=candidate.source_id
@@ -115,6 +116,8 @@ export async function loadQuickDesk(date: string) {
       title: String(row.title ?? "").replace(/\s+/g, " ").trim(),
       url: String(row.url ?? ""),
       sourceName: String(row.sourceName),
+      domain: String(row.domain ?? ""),
+      sourceType: String(row.sourceType ?? ""),
       summary: String(row.summary ?? "").replace(/\s+/g, " ").trim().slice(0, 300),
     }))),
     stage: day.stage,

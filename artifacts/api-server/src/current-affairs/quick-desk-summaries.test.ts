@@ -14,6 +14,17 @@ process.env.DATABASE_URL ??= "postgresql://user:pass@localhost:5432/examtree";
   assert.ok(releaseSummary(page, "Solar mission expanded").startsWith("The solar mission has been expanded"));
   assert.equal(releaseSummary("<body><p>Access denied, please enable scripts.</p></body>", "Solar mission expanded"), "");
   assert.equal(releaseSummary("<body><p>Solar mission expanded. Menu and links only here.</p></body>", "Solar mission expanded"), "");
+  const { releaseBody, officialSourceKey } = await import("./quick-desk-summaries");
+  assert.ok(releaseBody(page, "Solar mission expanded").length > 100);
+  assert.equal(officialSourceKey("https://rbi.org.in/a"), "rbi");
+  assert.equal(officialSourceKey("https://rbi.org.in.evil.example/a"), null);
+
+  const { contentHash, normalizeStories, renderDeskMarkdown } = await import("./quick-desk-document");
+  const plain = normalizeStories([{ title: "T", note: "N" }]);
+  const full = normalizeStories([{ title: "T", note: "N", background: "B" }]);
+  assert.notEqual(contentHash(plain, "en"), contentHash(full, "en"));
+  assert.ok(!renderDeskMarkdown(plain, "en").includes("Why in news"));
+  assert.match(renderDeskMarkdown(full, "en"), /Why in news:\*\* N[\s\S]*Background:\*\* B/);
   console.log("quick desk summaries: ok");
   process.exit(0);
 })().catch((error) => { console.error(error); process.exit(1); });

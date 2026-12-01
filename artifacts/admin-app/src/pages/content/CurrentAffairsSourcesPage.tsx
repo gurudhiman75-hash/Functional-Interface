@@ -8,6 +8,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import { getSources, saveSource, testFeed, type FeedSource, type FeedTest } from '@/features/current-affairs/quick-desk-api';
+import { CATEGORIES, subjectCategory } from '@/features/current-affairs/quick-desk-categories';
 import { useAdminPermissions } from '@/integrations/AdminPermissionContext';
 
 type Form = { id: string; name: string; feedUrl: string; domain: string; sourceType: string; active: boolean; fetchFeed: boolean; mode: string };
@@ -84,11 +85,16 @@ export function CurrentAffairsSourcesPage() {
     {error ? <div role="alert" className="text-sm text-destructive">{error} <button className="underline" onClick={() => void load()}>Retry</button></div> : null}
     {!data && !error ? <p className="flex items-center gap-2 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin" />Loading…</p> : null}
     {form && !form.id ? <Card><CardContent className="p-4">{editor(form)}</CardContent></Card> : null}
-    <ul className="grid gap-3 lg:grid-cols-2">
-      {data?.sources.map((source) => <li key={source.id}><Card><CardContent className="space-y-2 p-4">
+    {data ? CATEGORIES.filter((group) => group.key !== 'official').map((group) => {
+      const members = data.sources.filter((source) => subjectCategory(source.domain) === group.key);
+      const failed = members.filter((source) => source.active && source.lastStatus === 'failure').length;
+      return members.length === 0 ? null : <section key={group.key} className="space-y-2">
+        <h2 className="text-sm font-semibold">{group.label} ({members.length}){failed ? <span className="ml-2 font-normal text-destructive">{failed} failed</span> : null}</h2>
+        <ul className="grid gap-3 lg:grid-cols-2">
+      {members.map((source) => <li key={source.id}><Card><CardContent className="space-y-2 p-4">
         {form?.id === source.id ? editor(form) : <>
           <div className="flex items-start justify-between gap-2">
-            <h2 className="font-semibold">{source.name}</h2>
+            <h3 className="font-semibold">{source.name}</h3>
             <span className={`text-xs ${!source.active ? 'text-muted-foreground' : source.lastStatus === 'failure' ? 'text-destructive' : 'text-emerald-700 dark:text-emerald-400'}`}>
               {!source.active ? 'Disabled' : source.lastStatus === 'failure' ? 'Last sync failed' : source.lastStatus === 'success' ? 'Last sync OK' : 'Not synced yet'}
             </span>
@@ -104,6 +110,8 @@ export function CurrentAffairsSourcesPage() {
           {source.feedUrl ? testReport(source.feedUrl) : null}
         </>}
       </CardContent></Card></li>)}
-    </ul>
+        </ul>
+      </section>;
+    }) : null}
   </div>;
 }

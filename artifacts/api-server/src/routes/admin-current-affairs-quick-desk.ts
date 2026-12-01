@@ -80,6 +80,9 @@ for (const [action, permission] of [
     })));
 }
 
+router.post("/quick/source-text", authenticate, edit, (req, res) =>
+  respond(res, async () => (await import("../current-affairs/quick-desk-summaries")).getReleaseText(req.body?.url)));
+
 router.get("/quick/sources", authenticate, read, (_req, res) =>
   respond(res, async () => (await sources()).listFeedSources()));
 router.post("/quick/sources/test", authenticate, publish, (req, res) =>
