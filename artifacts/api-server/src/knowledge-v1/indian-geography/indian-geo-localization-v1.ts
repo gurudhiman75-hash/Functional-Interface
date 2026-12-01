@@ -8,6 +8,7 @@ import { GEO_LOC_CP003_NATIVE_STEMS_V1 } from "./location-extent-neighbours/geo-
 import { GEO_LOC_CP004_NATIVE_STEMS_V1 } from "./location-extent-neighbours/geo-loc-001-native-cp004-stems-v1";
 import { GEO_LOC_CP005_NATIVE_STEMS_V1 } from "./location-extent-neighbours/geo-loc-001-native-cp005-stems-v1";
 import { GEO_LOC_CP006_NATIVE_STEMS_V1 } from "./location-extent-neighbours/geo-loc-001-native-cp006-stems-v1";
+import { GEO_LOC_NATIVE_EXPLANATION_GROUPS_V1 } from "./location-extent-neighbours/geo-loc-001-native-explanation-groups-v1";
 import { localizeGeoSoi001ExactCp001PartA } from "./soils/geo-soi-001-localization-cp001-part-a-v1";
 import { localizeGeoSoi001ExactCp001PartB } from "./soils/geo-soi-001-localization-cp001-part-b-v1";
 import { localizeGeoSoi001ExactCp001PartC } from "./soils/geo-soi-001-localization-cp001-part-c-v1";
@@ -1235,7 +1236,10 @@ function localizeGeoLocBulkV1(question:CanonicalQuestion, language:"hi"|"pa") {
   const stem=nativeFirst?.[language==="hi"?0:1] ?? nativeStem?.[language==="hi"?0:1] ?? polishGeoLocBulkTextV1(stemBase,language);
   const options=Object.freeze(question.options.map(local));
   const canonicalAnswer=options[question.correctIndex]!;
-  const explanation=nativeFirst?.[language==="hi"?2:3] ?? local(question.explanation);
+  const cpGroup=question.questionId.match(/^GEO-LOC-001-CP(\d{3})-Q(\d{3})$/);
+  const groupKey=cpGroup ? `${cpGroup[1]}-${Math.ceil(Number(cpGroup[2])/6)}` : "";
+  const nativeGroup=GEO_LOC_NATIVE_EXPLANATION_GROUPS_V1[groupKey];
+  const explanation=nativeFirst?.[language==="hi"?2:3] ?? nativeGroup?.[language==="hi"?0:1] ?? local(question.explanation);
   return Object.freeze({stem,options,canonicalAnswer,explanation});
 }
 
