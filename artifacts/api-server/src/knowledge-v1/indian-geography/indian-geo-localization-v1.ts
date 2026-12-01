@@ -1,4 +1,5 @@
 import { GEO_PHY_NATIVE_STEMS_V1 } from "./geo-phy-001-native-stems-v1";
+import { GEO_VEG_NATIVE_REVIEW_V1 } from "./natural-vegetation-wildlife/geo-veg-001-native-review-v1";
 import { indianGeoNativeResidueCountV1 } from "./native/native-record-v1";
 import { hasIndianGeoNativeRecordV1, localizeIndianGeoNativeV1 } from "./native/indian-geo-native-v1";
 import { GEO_MIN_NATIVE_STEMS_V1 } from "./geo-min-001-native-stems-v1";
@@ -1066,6 +1067,20 @@ function polishGeoVegBulkTextV1(text:string, language:"hi"|"pa") {
 
 function localizeGeoVegBulkV1(question:CanonicalQuestion, language:"hi"|"pa") {
   if(!/^GEO-VEG-001-CP0(?:0[1-9]|1[0-2])-Q/.test(question.questionId)) return null;
+  const reviewed = GEO_VEG_NATIVE_REVIEW_V1[question.questionId]?.[language];
+  if (reviewed) {
+    const options = question.options.map((source) => {
+      const translated = reviewed.options[source];
+      if (!translated) throw new Error(`Missing Vegetation option translation for ${question.questionId}: ${source}`);
+      return translated;
+    });
+    return Object.freeze({
+      stem: reviewed.stem,
+      options: Object.freeze(options),
+      canonicalAnswer: options[question.correctIndex]!,
+      explanation: reviewed.explanation,
+    });
+  }
   const local=(source:string)=>polishGeoVegBulkTextV1(localizeText(source,language),language);
   const stemBase=localizeNaturalStem(question.stem,language,"GEO-VEG-001") ?? localizeText(question.stem,language);
   const stem=polishGeoVegBulkTextV1(stemBase,language);
