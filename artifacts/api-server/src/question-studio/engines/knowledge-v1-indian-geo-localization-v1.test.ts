@@ -50,8 +50,14 @@ for (const [packageId, adapter] of cases) {
     assert.equal(q.options.length, 4);
     assert.equal(q.options[q.correctIndex], q.canonicalAnswer);
     assert.equal(q.productionReleased, false);
-    assert.equal(q.testEligible, false);
-    assert.equal(q.mockTestEligible, false);
+    const internallyActivated = packageId === "GEO-LOC-001";
+    assert.equal(q.testEligible, internallyActivated);
+    assert.equal(q.mockTestEligible, internallyActivated);
+    if (internallyActivated) {
+      assert.equal(q.publiclyPublishable, true);
+      assert.equal(q.automaticStudentPublication, false);
+      assert.equal(q.productionReleased, false);
+    }
     if (language === "hi") assert.match(String(q.stem), /[\u0900-\u097F]/);
     else assert.match(String(q.stem), /[\u0A00-\u0A7F]/);
   }
