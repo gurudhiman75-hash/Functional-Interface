@@ -22,6 +22,11 @@ ALLOWED_PRODUCTION_HOSTS = frozenset({
     PRODUCTION_POOLER_HOST,
     PRODUCTION_COMPUTE_HOST,
     PRODUCTION_COMPUTE_POOLER_HOST,
+    # Singapore production database (neon project wandering-frog-08189485)
+    "ep-quiet-silence-bi023mls.c-5.ap-southeast-1.aws.neon.tech",
+    "ep-quiet-silence-bi023mls-pooler.c-5.ap-southeast-1.aws.neon.tech",
+    "ep-quiet-silence-bi023mls-wxz.c-5.ap-southeast-1.aws.neon.tech",
+    "ep-quiet-silence-bi023mls-wxz-pooler.c-5.ap-southeast-1.aws.neon.tech",
 })
 
 

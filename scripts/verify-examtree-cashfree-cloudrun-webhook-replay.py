@@ -28,6 +28,8 @@ CASHFREE_SECRET = "examtree-cashfree-sandbox-client-secret"
 HOSTS = {
     "ep-polished-king-atj47i5y.c-9.us-east-1.aws.neon.tech",
     "ep-polished-king-atj47i5y-pooler.c-9.us-east-1.aws.neon.tech",
+    "ep-quiet-silence-bi023mls.c-5.ap-southeast-1.aws.neon.tech",
+    "ep-quiet-silence-bi023mls-pooler.c-5.ap-southeast-1.aws.neon.tech",
 }
 SQL = """
 SELECT row_to_json(t)::text FROM (
