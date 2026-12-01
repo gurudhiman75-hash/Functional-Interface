@@ -181,13 +181,15 @@ router.get("/items/:itemId/native-localizations",
           // approved question. Its old generated HI/PA must not be reused;
           // show explicit manual-localization cards instead.
           if(expectedVersion>1){
+            // Rebuild Hindi/Punjabi from the same seed so a fix in one language never
+            // hides the others; a locale that no longer matches the edited English
+            // answer/format stays an independent blocked card.
+            const variants=(await variantTasks).map(v=>v.status==="blocked"
+              ? {...v,reason:"English was revised; create and review a fresh manual translation."} : v);
             return {itemId,version:expectedVersion,packageId,
               source:{language:"en",status:"verified",...source},
-              variants:(["hi","pa"] as const)
-                .filter(locale=>pkg.supportedLanguages.includes(locale))
-                .map(language=>({language,status:"blocked" as const,
-                  reason:"English was revised; create and review a fresh manual translation."})),
-              saved:false,approved:false};
+              variants,saved:false,approved:false,sourceRevised:true,
+              notice:"English was edited after these translations were generated. Compare each language with the revised English before approving."};
           }
           throw {status:409,code:"NATIVE_REVIEW_SOURCE_PARITY_FAILED",
             error:"Source no longer matches the saved native generator. Linked locales cannot be verified for this version."};
