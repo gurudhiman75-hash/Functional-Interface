@@ -1,6 +1,7 @@
 // Brief summaries shown under collected headlines. Feed sources supply their own
 // teaser; PIB feeds carry none, so the opening of the release is used.
 import { sqlClient } from "../lib/db";
+import { articleText, hasHeadline } from "./article-text";
 import { parseSyndicationFeed } from "./ingestion";
 import { assertAllowedPrimaryPageUrl, extractPrimaryPageText } from "./primary-fact-extraction";
 import { fetchBoundedOfficialText } from "./source-fetch";
@@ -32,9 +33,7 @@ export function pageText(html: string, headline: string): string {
   // ASP.NET pages wrap everything in one form, so keep what is inside it.
   const text = extractPrimaryPageText(html.replace(/<\/?form\b[^>]*>/gi, " ")).replace(/\s+/g, " ");
   // Guards against block pages and menus: most headline words must appear.
-  const words = [...new Set(headline.toLowerCase().match(/[\p{L}\p{M}\p{N}]{4,}/gu) ?? [])];
-  const lower = text.toLowerCase();
-  return words.length && words.filter((word) => lower.includes(word)).length / words.length >= 0.6 ? text : "";
+  return hasHeadline(text, headline) ? text : "";
 }
 
 /** A PIB release from the end of its ministry and posting-date banner. */
@@ -57,37 +56,55 @@ export function officialSourceKey(value: string): "pib" | "rbi" | null {
   return null;
 }
 
-/** Full text of a collected PIB or RBI release, for drafting. Nothing is stored. */
-export async function getReleaseText(value: unknown) {
+// Open-web discovery returns arbitrary publishers, so their pages are not fetched.
+const DISCOVERY_FAMILIES = new Set(["gdelt", "tavily_open_web"]);
+const PASTE = "Open the source and paste its text.";
+
+/** Text of a collected headline's article, for drafting. Nothing is stored. */
+export async function getSourceText(value: unknown) {
   const requested = String(value ?? "").trim();
-  if (!officialSourceKey(requested)) throw new Error("Official text is available only for PIB and RBI releases");
   // Only addresses already collected as headlines are opened.
   const rows = await sqlClient`
-    SELECT candidate.raw_title AS title, source.feed_url AS "feedUrl"
+    SELECT candidate.raw_title AS title, source.feed_url AS "feedUrl", source.source_family AS family
     FROM content.current_affairs_ingestion_candidates candidate
     JOIN content.current_affairs_sources source ON source.id=candidate.source_id
-    WHERE candidate.source_url=${requested}
+    WHERE candidate.source_url=${requested} AND source.is_active
     LIMIT 1
   `;
   if (!rows[0]) throw new Error("Add this story from the headline list to get its text");
-  const key = officialSourceKey(requested)!;
+  if (DISCOVERY_FAMILIES.has(String(rows[0].family))) throw new Error(`This headline came from open-web discovery. ${PASTE}`);
+  const key = officialSourceKey(requested);
   const headline = String(rows[0].title ?? "");
   let text = "";
-  // RBI feeds carry the whole release, which is more reliable than its web page.
-  if (key === "rbi" && rows[0].feedUrl) {
+  // Some feeds, RBI's among them, carry the whole article.
+  if (rows[0].feedUrl) {
     try {
       const feedUrl = String(rows[0].feedUrl);
       const entry = parseSyndicationFeed(await fetchPage(feedUrl), feedUrl).find((item) => item.link === requested);
       text = entry?.discoveryText ?? "";
+      // A short teaser is not enough for notes.
+      if (text.length < (key === "rbi" ? 200 : 800)) text = "";
     } catch (error) {
       console.error("Quick Desk feed text unavailable", error);
     }
   }
-  if (text.length < 200) {
-    const html = await fetchPage(assertAllowedPrimaryPageUrl(key, requested));
-    text = key === "pib" ? releaseBody(html, headline) : pageText(html, headline);
+  if (!text) {
+    let html: string;
+    try {
+      html = await fetchPage(key ? assertAllowedPrimaryPageUrl(key, requested) : requested);
+    } catch (error) {
+      console.error("Quick Desk article unavailable", error);
+      throw new Error(`The site did not give us this page. ${PASTE}`);
+    }
+    if (key === "pib") text = releaseBody(html, headline);
+    else if (key === "rbi") text = pageText(html, headline);
+    else if (hasHeadline(html, headline)) {
+      const article = articleText(html);
+      if (article.paywalled) throw new Error("This article is for subscribers only, so it was not read.");
+      text = article.text;
+    }
   }
-  if (text.length < 200) throw new Error("Could not read the release. Open the source and paste its text.");
+  if (text.length < 200) throw new Error(`Could not read this article. ${PASTE}`);
   return { text: text.slice(0, 20_000) };
 }
 

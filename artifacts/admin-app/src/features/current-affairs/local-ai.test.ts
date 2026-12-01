@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 
-import { draftWithLocalModel, inventedFigures, listModels, parseDraft } from './local-ai';
+import { buildPrompt, draftWithLocalModel, inventedFigures, listModels, parseDraft } from './local-ai';
 
 const mcq = { question: 'Q?', options: ['a', 'b', 'c', 'd'], answer: 1, explanation: 'e' };
 const reply = JSON.stringify({ whyInNews: 'News of 2026.', keyPoints: ['Rate is 6.5 per cent', ''], background: '', examRelevance: 'Economy.', mcqs: [mcq, { ...mcq, answer: 7 }, { ...mcq, options: ['a', 'a', 'b', 'c'] }] });
@@ -13,6 +13,11 @@ describe('local AI drafting', () => {
     expect(draft.keyFacts).toEqual(['Rate is 6.5 per cent']);
     expect(draft.mcqs).toHaveLength(1);
     expect(() => parseDraft('sorry')).toThrow(/unreadable/);
+  });
+  it('follows the chosen format', () => {
+    const format = { instructions: 'Use short bullets.', points: 3, questions: 0 };
+    expect(buildPrompt('H', 'S', format)).toContain('Use short bullets.');
+    expect(parseDraft(reply, format).mcqs).toEqual([]);
   });
   it('flags figures missing from the source', () => {
     expect(inventedFigures('In 2026 the total was 1,200.', { ...parseDraft(reply), note: 'Total 1200 in 2026.' })).toEqual(['6.5']);
