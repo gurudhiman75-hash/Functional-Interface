@@ -73,7 +73,7 @@ function normalizeSelectors(request: QuestionStudioGenerationRequest) {
   return { qlId, cpId: explicitCpId ?? qlCpId };
 }
 
-export const GEO_LOC_001_STANDARD_REVIEW_ONLY_PACKAGE_V1: QuestionStudioPackageDefinition = {
+export const GEO_LOC_001_QUESTION_STUDIO_PACKAGE_V1: QuestionStudioPackageDefinition = {
   engineId: "knowledge-v1",
   packageId: GEO_LOC_001_QUESTION_STUDIO_PACKAGE_ID_V1,
   subject: "Static GK",
@@ -124,7 +124,7 @@ export function isGeoLoc001QuestionStudioRequestV1(request: QuestionStudioGenera
 
 export const knowledgeV1GeoLoc001QuestionStudioAdapterV1: QuestionStudioEngineAdapter = {
   engineId: "knowledge-v1",
-  listPackages() { return [GEO_LOC_001_STANDARD_REVIEW_ONLY_PACKAGE_V1]; },
+  listPackages() { return [GEO_LOC_001_QUESTION_STUDIO_PACKAGE_V1]; },
   async generate(request: QuestionStudioGenerationRequest): Promise<QuestionStudioGenerationResult> {
     const packageId = String(request.packageId ?? "").trim().toUpperCase();
     if (packageId && packageId !== GEO_LOC_001_QUESTION_STUDIO_PACKAGE_ID_V1) throw new Error("GEO-LOC-001 adapter cannot generate package " + packageId);
