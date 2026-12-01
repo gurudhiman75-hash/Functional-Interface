@@ -4,7 +4,7 @@ export type Language = 'en' | 'hi' | 'pa';
 export type Translation = Exclude<Language, 'en'>;
 export const LANGUAGE_NAMES: Record<Language, string> = { en: 'English', hi: 'हिन्दी (Hindi)', pa: 'ਪੰਜਾਬੀ (Punjabi)' };
 export type Mcq = { question: string; options: string[]; answer: number; explanation: string };
-export type StoryText = { title: string; note: string; why: string; keyFacts: string[]; revision: string; mcqs: Mcq[] };
+export type StoryText = { title: string; note: string; why: string; keyFacts: string[]; background: string; revision: string; mcqs: Mcq[] };
 export type StoryTags = {
   subjectId: string; subject: string; topicId: string; topic: string; chapter: string;
   exams: string[]; relevantOn: string;
@@ -16,7 +16,7 @@ export type Story = StoryText & {
 };
 export type Stage = 'draft' | 'review' | 'approved' | 'published';
 export type DeskAction = 'save' | 'submit' | 'return' | 'approve' | 'publish' | 'unpublish';
-export type Headline = { id: string; title: string; url: string; sourceName: string; summary: string };
+export type Headline = { id: string; title: string; url: string; sourceName: string; summary: string; domain: string; sourceType: string };
 export type References = {
   subjects: { id: string; name: string }[];
   topics: { id: string; name: string; subjectId: string | null }[];
@@ -37,7 +37,7 @@ export type FeedSource = {
 };
 export type FeedTest = { count: number; undated: number; sample: { title: string; publishedAt: string | null }[] };
 
-export const emptyText = (): StoryText => ({ title: '', note: '', why: '', keyFacts: [], revision: '', mcqs: [] });
+export const emptyText = (): StoryText => ({ title: '', note: '', why: '', keyFacts: [], background: '', revision: '', mcqs: [] });
 export const emptyStory = (patch: Partial<Story> = {}): Story => ({
   ...emptyText(),
   id: `s-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`,
@@ -65,6 +65,7 @@ export const draftTranslation = (story: Story, language: Translation) =>
   post<{ draft: StoryText; warnings: string[] }>('/assist', { kind: 'translate', language, story });
 /** PIB and RBI allow reuse with acknowledgement. */
 export const allowsReuse = (url: string) => /^https:\/\/((www\.)?pib\.gov\.in|((www|m)\.)?rbi\.org\.in)\//i.test(url);
+export const getSourceText = (url: string) => post<{ text: string }>('/source-text', { url });
 export const getSources = () => get<{ sources: FeedSource[]; domains: string[]; types: string[] }>('/sources');
 export const testFeed = (feedUrl: string) => post<FeedTest>('/sources/test', { feedUrl });
 export const saveSource = (source: Record<string, unknown>) => post('/sources/save', source);

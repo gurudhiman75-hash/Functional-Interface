@@ -1,6 +1,7 @@
 // Brief summaries shown under collected headlines. Feed sources supply their own
 // teaser; PIB feeds carry none, so the opening of the release is used.
 import { sqlClient } from "../lib/db";
+import { parseSyndicationFeed } from "./ingestion";
 import { assertAllowedPrimaryPageUrl, extractPrimaryPageText } from "./primary-fact-extraction";
 import { fetchBoundedOfficialText } from "./source-fetch";
 
@@ -26,17 +27,68 @@ export function briefSummary(text: string, headline = "", limit = LIMIT): string
   return end > limit / 3 ? cut.slice(0, end + 1) : `${cut.slice(0, cut.lastIndexOf(" "))}…`;
 }
 
-/** Opening of a PIB release, without the ministry and posting-date banner. */
-export function releaseSummary(html: string, headline: string): string {
+/** Readable text of an official page, or nothing if it is not the expected release. */
+export function pageText(html: string, headline: string): string {
   // ASP.NET pages wrap everything in one form, so keep what is inside it.
   const text = extractPrimaryPageText(html.replace(/<\/?form\b[^>]*>/gi, " ")).replace(/\s+/g, " ");
   // Guards against block pages and menus: most headline words must appear.
   const words = [...new Set(headline.toLowerCase().match(/[\p{L}\p{M}\p{N}]{4,}/gu) ?? [])];
   const lower = text.toLowerCase();
-  if (!words.length || words.filter((word) => lower.includes(word)).length / words.length < 0.6) return "";
-  // Without the banner there is no reliable start of the release.
+  return words.length && words.filter((word) => lower.includes(word)).length / words.length >= 0.6 ? text : "";
+}
+
+/** A PIB release from the end of its ministry and posting-date banner. */
+export function releaseBody(html: string, headline: string): string {
+  const text = pageText(html, headline);
   const banner = text.match(/Posted On:.{0,80}?by PIB [\p{L}]+/u);
-  return banner ? briefSummary(text.slice(banner.index! + banner[0].length), headline) : "";
+  return banner ? text.slice(banner.index! + banner[0].length).trim() : "";
+}
+
+export const releaseSummary = (html: string, headline: string) => briefSummary(releaseBody(html, headline), headline);
+
+const fetchPage = (url: string) => fetchBoundedOfficialText(url, {
+  accept: "text/html,application/xhtml+xml,application/rss+xml,application/xml;q=0.9", maxBytes: 3_500_000, label: "Release page",
+});
+
+export function officialSourceKey(value: string): "pib" | "rbi" | null {
+  for (const key of ["pib", "rbi"] as const) {
+    try { assertAllowedPrimaryPageUrl(key, value); return key; } catch { /* not this publisher */ }
+  }
+  return null;
+}
+
+/** Full text of a collected PIB or RBI release, for drafting. Nothing is stored. */
+export async function getReleaseText(value: unknown) {
+  const requested = String(value ?? "").trim();
+  if (!officialSourceKey(requested)) throw new Error("Official text is available only for PIB and RBI releases");
+  // Only addresses already collected as headlines are opened.
+  const rows = await sqlClient`
+    SELECT candidate.raw_title AS title, source.feed_url AS "feedUrl"
+    FROM content.current_affairs_ingestion_candidates candidate
+    JOIN content.current_affairs_sources source ON source.id=candidate.source_id
+    WHERE candidate.source_url=${requested}
+    LIMIT 1
+  `;
+  if (!rows[0]) throw new Error("Add this story from the headline list to get its text");
+  const key = officialSourceKey(requested)!;
+  const headline = String(rows[0].title ?? "");
+  let text = "";
+  // RBI feeds carry the whole release, which is more reliable than its web page.
+  if (key === "rbi" && rows[0].feedUrl) {
+    try {
+      const feedUrl = String(rows[0].feedUrl);
+      const entry = parseSyndicationFeed(await fetchPage(feedUrl), feedUrl).find((item) => item.link === requested);
+      text = entry?.discoveryText ?? "";
+    } catch (error) {
+      console.error("Quick Desk feed text unavailable", error);
+    }
+  }
+  if (text.length < 200) {
+    const html = await fetchPage(assertAllowedPrimaryPageUrl(key, requested));
+    text = key === "pib" ? releaseBody(html, headline) : pageText(html, headline);
+  }
+  if (text.length < 200) throw new Error("Could not read the release. Open the source and paste its text.");
+  return { text: text.slice(0, 20_000) };
 }
 
 /** Fills missing PIB summaries for recent headlines within a short time budget. */
@@ -55,9 +107,7 @@ export async function fillReleaseSummaries() {
   await Promise.all(Array.from({ length: CONCURRENCY }, async () => {
     for (let row = queue.shift(); row && Date.now() < deadline; row = queue.shift()) {
       try {
-        const html = await fetchBoundedOfficialText(assertAllowedPrimaryPageUrl("pib", String(row.url)), {
-          accept: "text/html,application/xhtml+xml", maxBytes: 3_500_000, label: "Release page",
-        });
+        const html = await fetchPage(assertAllowedPrimaryPageUrl("pib", String(row.url)));
         const summary = releaseSummary(html, String(row.title));
         if (summary) await sqlClient`
           UPDATE content.current_affairs_ingestion_candidates SET raw_summary=${summary}, updated_at=now() WHERE id=${String(row.id)}::uuid

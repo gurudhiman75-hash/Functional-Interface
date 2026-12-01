@@ -7,10 +7,10 @@ export type BriefOptions = { title: string; subtitle: string; accent: string; la
 export type ExportStory = RangeDay['stories'][number] & { date: string };
 export type Block = { kind: 'cover' | 'subtitle' | 'day' | 'heading' | 'text' | 'label' | 'bullet' | 'source' | 'pagebreak'; text: string };
 
-const LABELS: Record<Language, { why: string; facts: string; revision: string; question: string; answers: string; source: string }> = {
-  en: { why: 'Why it matters', facts: 'Key facts', revision: 'Revision note', question: 'Question', answers: 'Answers', source: 'Source' },
-  hi: { why: 'यह क्यों महत्वपूर्ण है', facts: 'मुख्य तथ्य', revision: 'पुनरावृत्ति नोट', question: 'प्रश्न', answers: 'उत्तर', source: 'स्रोत' },
-  pa: { why: 'ਇਹ ਕਿਉਂ ਮਹੱਤਵਪੂਰਨ ਹੈ', facts: 'ਮੁੱਖ ਤੱਥ', revision: 'ਦੁਹਰਾਈ ਨੋਟ', question: 'ਪ੍ਰਸ਼ਨ', answers: 'ਉੱਤਰ', source: 'ਸਰੋਤ' },
+const LABELS: Record<Language, { news: string; background: string; why: string; facts: string; revision: string; question: string; answers: string; source: string }> = {
+  en: { news: 'Why in news', background: 'Background', why: 'Why it matters', facts: 'Key facts', revision: 'Revision note', question: 'Question', answers: 'Answers', source: 'Source' },
+  hi: { news: 'चर्चा में क्यों', background: 'पृष्ठभूमि', why: 'यह क्यों महत्वपूर्ण है', facts: 'मुख्य तथ्य', revision: 'पुनरावृत्ति नोट', question: 'प्रश्न', answers: 'उत्तर', source: 'स्रोत' },
+  pa: { news: 'ਚਰਚਾ ਵਿੱਚ ਕਿਉਂ', background: 'ਪਿਛੋਕੜ', why: 'ਇਹ ਕਿਉਂ ਮਹੱਤਵਪੂਰਨ ਹੈ', facts: 'ਮੁੱਖ ਤੱਥ', revision: 'ਦੁਹਰਾਈ ਨੋਟ', question: 'ਪ੍ਰਸ਼ਨ', answers: 'ਉੱਤਰ', source: 'ਸਰੋਤ' },
 };
 
 export const textFor = (story: ExportStory, language: Language): StoryText | null =>
@@ -31,10 +31,14 @@ export function buildBlocks(stories: ExportStory[], options: BriefOptions): Bloc
       blocks.push({ kind: 'day', text: date });
     }
     blocks.push({ kind: 'heading', text: `${++number}. ${text.title}` });
-    if (text.note) blocks.push({ kind: 'text', text: text.note });
+    if (text.note) {
+      if (text.background) blocks.push({ kind: 'label', text: label.news });
+      blocks.push({ kind: 'text', text: text.note });
+    }
     if (options.layout !== 'compact') {
-      if (text.why) blocks.push({ kind: 'label', text: label.why }, { kind: 'text', text: text.why });
       if (text.keyFacts.length) blocks.push({ kind: 'label', text: label.facts }, ...text.keyFacts.map((fact): Block => ({ kind: 'bullet', text: fact })));
+      if (text.background) blocks.push({ kind: 'label', text: label.background }, { kind: 'text', text: text.background });
+      if (text.why) blocks.push({ kind: 'label', text: label.why }, { kind: 'text', text: text.why });
       if (text.revision) blocks.push({ kind: 'label', text: label.revision }, { kind: 'text', text: text.revision });
     }
     if (options.layout === 'practice') {

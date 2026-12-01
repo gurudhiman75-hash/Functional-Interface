@@ -9,7 +9,7 @@ export const TRANSLATIONS: Translation[] = ["hi", "pa"];
 
 export type Mcq = { question: string; options: string[]; answer: number; explanation: string };
 /** Learner-facing text of a story in one language. */
-export type StoryText = { title: string; note: string; why: string; keyFacts: string[]; revision: string; mcqs: Mcq[] };
+export type StoryText = { title: string; note: string; why: string; keyFacts: string[]; background: string; revision: string; mcqs: Mcq[] };
 export type StoryTags = {
   subjectId: string; subject: string; topicId: string; topic: string; chapter: string;
   exams: string[]; relevantOn: string;
@@ -69,12 +69,13 @@ export function cleanStoryText(value: unknown, positional = false): StoryText {
     note: clean(item.note, 4000),
     why: clean(item.why, 1500),
     keyFacts: positional ? trim(facts, Boolean) : facts.filter(Boolean),
+    background: clean(item.background, 2000),
     revision: clean(item.revision, 1500),
     mcqs: positional ? trim(questions, filled) : questions.filter(filled),
   };
 }
 
-const hasText = (text: StoryText) => Boolean(text.title || text.note || text.why || text.revision || text.keyFacts.length || text.mcqs.length);
+const hasText = (text: StoryText) => Boolean(text.title || text.note || text.why || text.background || text.revision || text.keyFacts.length || text.mcqs.length);
 
 function cleanTags(value: unknown): StoryTags {
   const item = record(value);
@@ -115,7 +116,9 @@ export function normalizeStories(input: unknown): Story[] {
   });
 }
 
-const textOf = ({ title, note, why, keyFacts, revision, mcqs }: StoryText) => [title, note, why, keyFacts, revision, mcqs];
+// An empty background is left out so approvals saved before it existed stay valid.
+const textOf = ({ title, note, why, keyFacts, background, revision, mcqs }: StoryText) =>
+  [title, note, why, keyFacts, revision, mcqs, ...(background ? [background] : [])];
 
 /** Fingerprint of everything a student would see; a translation also depends on the English. */
 export function contentHash(stories: Story[], language: DeskLanguage) {
@@ -152,7 +155,7 @@ export function approvalProblems(stories: Story[], language: DeskLanguage): stri
     if (language === "en") return;
     const text = story.translations[language];
     const complete = text && text.title
-      && (!story.note || text.note) && (!story.why || text.why) && (!story.revision || text.revision)
+      && (!story.note || text.note) && (!story.why || text.why) && (!story.background || text.background) && (!story.revision || text.revision)
       && text.keyFacts.length === story.keyFacts.length && text.keyFacts.every(Boolean)
       && text.mcqs.length === story.mcqs.length
       && text.mcqs.every((mcq, i) => mcq.question && mcq.options.every(Boolean) && mcq.answer === story.mcqs[i].answer);
@@ -176,10 +179,10 @@ export function describeChanges(before: Story[], after: Story[]) {
   ].filter(Boolean).join(", ").slice(0, 600);
 }
 
-const LABELS: Record<DeskLanguage, { why: string; facts: string; revision: string; practice: string; answer: string; source: string; tags: string }> = {
-  en: { why: "Why it matters", facts: "Key facts", revision: "Revision note", practice: "Practice questions", answer: "Answer", source: "Source", tags: "Study tags" },
-  hi: { why: "यह क्यों महत्वपूर्ण है", facts: "मुख्य तथ्य", revision: "पुनरावृत्ति नोट", practice: "अभ्यास प्रश्न", answer: "उत्तर", source: "स्रोत", tags: "विषय टैग" },
-  pa: { why: "ਇਹ ਕਿਉਂ ਮਹੱਤਵਪੂਰਨ ਹੈ", facts: "ਮੁੱਖ ਤੱਥ", revision: "ਦੁਹਰਾਈ ਨੋਟ", practice: "ਅਭਿਆਸ ਪ੍ਰਸ਼ਨ", answer: "ਉੱਤਰ", source: "ਸਰੋਤ", tags: "ਵਿਸ਼ਾ ਟੈਗ" },
+const LABELS: Record<DeskLanguage, { news: string; background: string; why: string; facts: string; revision: string; practice: string; answer: string; source: string; tags: string }> = {
+  en: { news: "Why in news", background: "Background", why: "Why it matters", facts: "Key facts", revision: "Revision note", practice: "Practice questions", answer: "Answer", source: "Source", tags: "Study tags" },
+  hi: { news: "चर्चा में क्यों", background: "पृष्ठभूमि", why: "यह क्यों महत्वपूर्ण है", facts: "मुख्य तथ्य", revision: "पुनरावृत्ति नोट", practice: "अभ्यास प्रश्न", answer: "उत्तर", source: "स्रोत", tags: "विषय टैग" },
+  pa: { news: "ਚਰਚਾ ਵਿੱਚ ਕਿਉਂ", background: "ਪਿਛੋਕੜ", why: "ਇਹ ਕਿਉਂ ਮਹੱਤਵਪੂਰਨ ਹੈ", facts: "ਮੁੱਖ ਤੱਥ", revision: "ਦੁਹਰਾਈ ਨੋਟ", practice: "ਅਭਿਆਸ ਪ੍ਰਸ਼ਨ", answer: "ਉੱਤਰ", source: "ਸਰੋਤ", tags: "ਵਿਸ਼ਾ ਟੈਗ" },
 };
 
 export function renderDeskMarkdown(stories: Story[], language: DeskLanguage) {
@@ -190,9 +193,11 @@ export function renderDeskMarkdown(stories: Story[], language: DeskLanguage) {
     const tags = [subject, topic, chapter, ...exams.map((exam) => exam.replaceAll("_", " "))].filter(Boolean);
     return [
       `## ${index + 1}. ${text.title}`,
-      text.note,
-      text.why ? `**${label.why}:** ${text.why}` : "",
+      // A story with a background uses the structured exam format.
+      text.note && text.background ? `**${label.news}:** ${text.note}` : text.note,
       text.keyFacts.length ? `**${label.facts}**\n\n${text.keyFacts.map((fact) => `- ${fact}`).join("\n")}` : "",
+      text.background ? `**${label.background}:** ${text.background}` : "",
+      text.why ? `**${label.why}:** ${text.why}` : "",
       text.revision ? `> **${label.revision}:** ${text.revision}` : "",
       ...text.mcqs.map((mcq, number) => [
         `**${label.practice} ${number + 1}.** ${mcq.question}`,

@@ -12,6 +12,7 @@ import {
   LANGUAGE_NAMES, allowsReuse, changeDesk, emptyStory, fetchQuickDeskFeeds, getHistory, getQuickDesk, getRevision,
   type DeskAction, type HistoryEntry, type Language, type QuickDesk, type Stage, type Story,
 } from '@/features/current-affairs/quick-desk-api';
+import { CATEGORIES, inCategory, type CategoryKey } from '@/features/current-affairs/quick-desk-categories';
 import { useAdminPermissions } from '@/integrations/AdminPermissionContext';
 
 const todayInIndia = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kolkata' }).format(new Date());
@@ -46,6 +47,7 @@ export function CurrentAffairsQuickDeskPage() {
   const [history, setHistory] = useState<HistoryEntry[] | null>(null);
   const [search, setSearch] = useState('');
   const [source, setSource] = useState('');
+  const [category, setCategory] = useState<CategoryKey | ''>('');
   const [busy, setBusy] = useState<DeskAction | 'fetch' | null>(null);
   const [error, setError] = useState<string | null>(null);
   const latest = useRef(0);
@@ -112,10 +114,17 @@ export function CurrentAffairsQuickDeskPage() {
   const needsPublish = dirty || stage !== 'published' || approved.join() !== published.join();
   const idle = busy === null;
   const added = new Set(stories.map((item) => item.url).filter(Boolean));
-  const sources = [...new Set((desk?.headlines ?? []).flatMap((item) => [item, ...item.duplicates].map((story) => story.sourceName)))].sort();
+  const matches = (item: QuickDesk['headlines'][number], key: CategoryKey | '') =>
+    !key || [item, ...item.duplicates].some((story) => inCategory(story, key));
+  const inChosen = (desk?.headlines ?? []).filter((item) => matches(item, category));
+  const sources = [...new Set(inChosen.flatMap((item) => [item, ...item.duplicates]
+    .filter((story) => !category || inCategory(story, category)).map((story) => story.sourceName)))].sort();
   const query = search.trim().toLowerCase();
-  const visible = (desk?.headlines ?? []).filter((item) =>
+  const visible = inChosen.filter((item) =>
     (!source || [item, ...item.duplicates].some((story) => story.sourceName === source)) && (!query || item.title.toLowerCase().includes(query)));
+  const chips = [{ key: '' as const, label: 'All' }, ...CATEGORIES]
+    .map((chip) => ({ ...chip, count: (desk?.headlines ?? []).filter((item) => matches(item, chip.key)).length }))
+    .filter((chip) => !chip.key || chip.count > 0 || chip.key === category);
   const spin = (kind: typeof busy, icon: ReactNode) => busy === kind ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : icon;
 
   const copyText = async () => {
@@ -152,6 +161,10 @@ export function CurrentAffairsQuickDeskPage() {
                 showToast.success(`${result.created} new headlines`, result.failed ? `${result.failed} source(s) failed. See Sources.` : undefined);
               }).catch(fail).finally(() => setBusy(null));
             }}>{spin('fetch', <RefreshCw className="mr-2 h-4 w-4" />)}Fetch latest</Button>
+          </div>
+          <div className="flex flex-wrap gap-2" role="group" aria-label="Categories">
+            {chips.map((chip) => <Button key={chip.key || 'all'} size="sm" variant={category === chip.key ? 'default' : 'outline'} aria-pressed={category === chip.key}
+              onClick={() => { setCategory(chip.key); setSource(''); }}>{chip.label} ({chip.count})</Button>)}
           </div>
           <div className="flex flex-wrap gap-2">
             <Input aria-label="Search headlines" placeholder="Search headlines" value={search} onChange={(event) => setSearch(event.target.value)} className="min-w-[160px] flex-1" />

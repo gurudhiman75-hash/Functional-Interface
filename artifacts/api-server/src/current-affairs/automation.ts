@@ -14,7 +14,18 @@ import {
 import { briefSummary } from "./quick-desk-summaries";
 
 const MAX_FEED_BYTES = 2_500_000;
-const SOURCE_CONCURRENCY = 6;
+const SOURCE_CONCURRENCY = 8;
+const ENTRY_CONCURRENCY = 5;
+
+/** Runs work with a fixed number of workers and keeps the input order. */
+async function mapPooled<T, R>(items: readonly T[], workers: number, work: (item: T) => Promise<R>): Promise<R[]> {
+  const results = new Array<R>(items.length);
+  let next = 0;
+  await Promise.all(Array.from({ length: Math.min(workers, items.length) }, async () => {
+    for (let index = next++; index < items.length; index = next++) results[index] = await work(items[index]!);
+  }));
+  return results;
+}
 const MAX_LISTING_BYTES = 5_000_000;
 const LISTING_ADAPTERS = new Set<OfficialListingAdapter>([
   "sebi_press_releases",
@@ -153,20 +164,22 @@ async function ingestFeedSource(source: Record<string, unknown>, trigger: FeedIn
   let created = 0;
   let updated = 0;
 
-  for (const entry of entries) {
-    const inserted = await upsertCandidate({
-      source,
-      sourceUrl: entry.link,
-      title: entry.title,
-      publishedAt: entry.publishedAt,
-      externalId: entry.id,
-      summary: briefSummary(entry.discoveryText ?? "", entry.title),
-      payload: {
-        ingestionChannel: trigger === "on_demand" ? "on_demand_feed" : "scheduled_feed",
-        discoveryKeywords: discoveryKeywords(`${entry.title} ${entry.discoveryText ?? ""}`),
-        ...sourceProvenance(source),
-      },
-    });
+  // One entry per address, so parallel writes never compete for the same row.
+  const unique = [...new Map(entries.map((entry) => [entry.link, entry])).values()];
+  const outcomes = await mapPooled(unique, ENTRY_CONCURRENCY, (entry) => upsertCandidate({
+    source,
+    sourceUrl: entry.link,
+    title: entry.title,
+    publishedAt: entry.publishedAt,
+    externalId: entry.id,
+    summary: briefSummary(entry.discoveryText ?? "", entry.title),
+    payload: {
+      ingestionChannel: trigger === "on_demand" ? "on_demand_feed" : "scheduled_feed",
+      discoveryKeywords: discoveryKeywords(`${entry.title} ${entry.discoveryText ?? ""}`),
+      ...sourceProvenance(source),
+    },
+  }));
+  for (const inserted of outcomes) {
     if (inserted) created += 1;
     else updated += 1;
   }
@@ -285,12 +298,9 @@ export async function runScheduledFeedIngestion(now = new Date(), options: FeedI
       ORDER BY is_primary_source DESC, trust_score DESC, source_key
     `;
 
-    // A few sources at a time, so a long source list finishes within request limits.
-    const results: ScheduledSourceResult[] = [];
-    for (let start = 0; start < sources.length; start += SOURCE_CONCURRENCY) {
-      results.push(...await Promise.all(sources.slice(start, start + SOURCE_CONCURRENCY)
-        .map((source) => ingestScheduledSource(source as Record<string, unknown>, trigger))));
-    }
+    // Several sources at once, each worker moving on as soon as it is free.
+    const results = await mapPooled(sources, SOURCE_CONCURRENCY, (source) =>
+      ingestScheduledSource(source as Record<string, unknown>, trigger));
     const summary = summarizeScheduledSourceResults(results);
 
     await sqlClient`

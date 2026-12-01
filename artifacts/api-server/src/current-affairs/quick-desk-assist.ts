@@ -70,11 +70,11 @@ export async function draftStudyMaterial(input: unknown) {
 export async function draftTranslation(input: unknown, language: Translation) {
   const story = normalizeStories([input])[0];
   if (!story.title) throw new Error("Add the English headline first");
-  const { title, note, why, keyFacts, revision, mcqs: questions } = story;
-  const source: StoryText = { title, note, why, keyFacts, revision, mcqs: questions };
+  const { title, note, why, keyFacts, background, revision, mcqs: questions } = story;
+  const source: StoryText = { title, note, why, keyFacts, background, revision, mcqs: questions };
   const result = await ask(
     `Translate every text value into ${LANGUAGE_NAMES[language]} for Indian competitive exam students. Keep all figures in Western digits, keep names and abbreviations accurate, keep the same number and order of facts, questions and options, and keep each answer index. Leave empty values empty.\n\nStory: ${JSON.stringify(source)}`,
-    schema({ title: { type: "string" }, note: { type: "string" }, why: { type: "string" }, keyFacts: strings, revision: { type: "string" }, mcqs }),
+    schema({ title: { type: "string" }, note: { type: "string" }, why: { type: "string" }, keyFacts: strings, background: { type: "string" }, revision: { type: "string" }, mcqs }),
     "quick_desk_translation",
   );
   const draft = cleanStoryText(result, true);
