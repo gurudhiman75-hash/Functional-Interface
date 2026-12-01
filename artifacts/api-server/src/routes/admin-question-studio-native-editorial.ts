@@ -3,7 +3,7 @@ import { sqlClient } from "../lib/db";
 import { requireAdminPermission } from "../lib/admin-rbac";
 
 import { evaluateTranslationQuality, type TranslationOptionInput } from "../lib/admin-translation-operations";
-import { supportsExactNativeReplay, readPersistedNativeSnapshot, nativeSourceQuestion } from "../question-studio/persisted-native-review-format";
+import { supportsExactNativeReplay, readPersistedNativeSnapshot, readRevisedNativeSnapshot, nativeSourceQuestion } from "../question-studio/persisted-native-review-format";
 
 const router = Router();
 // Separate opt-in from the existing read-only native preview. Schema migration
@@ -55,7 +55,7 @@ async function sourceFor(itemId: string, expectedVersion: number) {
   // A generator-verified immutable snapshot is bound to a sha256 fingerprint
   // of the original English question. Editing or replacing the source
   // invalidates the snapshot, forcing the existing exact native parity check.
-  if(!readPersistedNativeSnapshot(payload)){
+  if(!readPersistedNativeSnapshot(payload) && !readRevisedNativeSnapshot(payload)){
     const {nativeLocalizedQuestion,assertNativeEnglishSourceParity}=await import("../question-studio/native-linked-localization");
     try {assertNativeEnglishSourceParity(source,await nativeLocalizedQuestion(payload,"en"));}
     catch {
@@ -297,7 +297,8 @@ async function approveNativeLanguages(
   // A persisted generator-verified snapshot avoids any expensive work.
   // Legacy questions are reconstructed once on demand using the same
   // immutable CP/QL/seed. No machine translation or alternate question.
-  const embedded=readPersistedNativeSnapshot(result.payload);
+  const embedded=readPersistedNativeSnapshot(result.payload) ?? readRevisedNativeSnapshot(result.payload);
+  const revisedSource=!readPersistedNativeSnapshot(result.payload) && Boolean(embedded);
   const precomputed:Record<string,{stem:string;explanation:string;options:string[];correctIndex:number}>={};
   const existingRows=await sqlClient`
     SELECT language_code AS language, revision, status
@@ -363,8 +364,8 @@ async function approveNativeLanguages(
       const q=old?{stem:String(old.stem),explanation:String(old.explanation),
         options:old.options as string[],correctIndex:Number(old.correctIndex)}
         :precomputed[language];
-      if(!q||!validQuestion(q)||q.correctIndex!==result.source.correctIndex||
-         q.options.length!==result.source.options.length)
+      if(!q||!validQuestion(q)||(!revisedSource&&(q.correctIndex!==result.source.correctIndex||
+         q.options.length!==result.source.options.length)))
         abortNativeReview("NATIVE_APPROVE_ANSWER_MAPPING_CHANGED");
       const quality=evaluateTranslationQuality({
         allowIndependentExplanation: true,

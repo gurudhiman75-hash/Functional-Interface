@@ -5,7 +5,7 @@ import { authenticate } from "../middlewares/auth";
 import { requireAdminPermission } from "../lib/admin-rbac";
 import nativeEditorialRouter from "./admin-question-studio-native-editorial";
 import { NativeReviewSnapshotCache } from "../question-studio/native-review-snapshot-cache";
-import { supportsExactNativeReplay, hasNativeReplaySeed, nativeSourceQuestion, readPersistedNativeSnapshot } from "../question-studio/persisted-native-review-format";
+import { supportsExactNativeReplay, hasNativeReplaySeed, nativeSourceQuestion, readPersistedNativeSnapshot, readRevisedNativeSnapshot} from "../question-studio/persisted-native-review-format";
 
 const router = Router();
 
@@ -92,6 +92,25 @@ router.get("/items/:itemId/native-localizations",
           variants:persisted.variants,saved:true,approved:false,
         });
         return;
+      }
+      // An editor corrected the English after generation. Keep the generated Hindi/Punjabi
+      // available (flagged as revised) instead of failing the whole page, so a fix in one
+      // language never hides the others.
+      if(!persisted && expectedVersion>1) {
+        const revised=readRevisedNativeSnapshot(savedPayload);
+        if(revised) {
+          const source=nativeSourceQuestion(savedPayload);
+          res.setHeader("Cache-Control","private, no-store");
+          res.setHeader("X-Native-Review-Cache","persisted-revised");
+          res.json({
+            itemId,version:expectedVersion,packageId:asString(savedPayload.packageId),
+            source:{language:"en",status:"verified",...source},
+            variants:revised.variants,saved:true,approved:false,
+            sourceRevised:true,
+            notice:"English was edited after these translations were generated. Compare each language with the revised English before approving.",
+          });
+          return;
+        }
       }
       const dbMs=Date.now()-started;
       const cacheKey=itemId+":"+expectedVersion;

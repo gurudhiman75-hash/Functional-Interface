@@ -91,3 +91,40 @@ export function readPersistedNativeSnapshot(payload:Record<string,unknown>):Pers
   }
   return snap as PersistedNativeSnapshot;
 }
+
+/**
+ * English can be corrected by an editor after generation. The edited version keeps the
+ * generated Hindi/Punjabi snapshot in its payload, but the snapshot's source fingerprint
+ * no longer matches. This reader accepts such a snapshot as long as it still belongs to
+ * the same question identity (package/CP/QL/seed), so a fix to one language does not make
+ * the other languages disappear. It deliberately does NOT check that the translation still
+ * agrees with the edited English: reviewers compare languages and own that decision.
+ */
+export function readRevisedNativeSnapshot(payload:Record<string,unknown>):PersistedNativeSnapshot|null {
+  if(readPersistedNativeSnapshot(payload))return null; // unedited source: use the strict reader
+  const raw=payload.nativeReviewSnapshot;
+  if(!raw||typeof raw!=="object"||Array.isArray(raw))return null;
+  const snap=raw as Partial<PersistedNativeSnapshot>;
+  const source=nativeSourceQuestion(payload);
+  if(!source.stem||!source.explanation||source.options.length<2||
+    !Number.isInteger(source.correctIndex)||source.correctIndex<0||
+    source.correctIndex>=source.options.length||
+    snap.schemaVersion!==1||snap.sourceVerified!==true||
+    snap.identityHash!==nativeIdentityHash(payload)||
+    !Array.isArray(snap.variants)||snap.variants.length<1||snap.variants.length>2)return null;
+  const languages=new Set<string>();
+  for(const v of snap.variants){
+    if(!v||!["hi","pa"].includes(v.language)||languages.has(v.language))return null;
+    languages.add(v.language);
+    if(v.status==="blocked"){
+      if(typeof v.reason!=="string"||!v.reason.trim())return null;
+    }else if(v.status==="verified"){
+      if(typeof v.stem!=="string"||!v.stem.trim()||
+         typeof v.explanation!=="string"||!v.explanation.trim()||
+         !Array.isArray(v.options)||v.options.length<2||
+         !v.options.every(option=>typeof option==="string"&&option.trim())||
+         !Number.isInteger(v.correctIndex)||v.correctIndex<0||v.correctIndex>=v.options.length)return null;
+    }else return null;
+  }
+  return snap as PersistedNativeSnapshot;
+}
