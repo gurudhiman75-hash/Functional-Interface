@@ -7,11 +7,13 @@ import { showToast } from '@/components/shared/toast';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
+import { DraftAll } from '@/features/current-affairs/DraftAll';
 import { QuickDeskStoryCard } from '@/features/current-affairs/QuickDeskStoryCard';
 import {
   LANGUAGE_NAMES, allowsReuse, changeDesk, emptyStory, fetchQuickDeskFeeds, getHistory, getQuickDesk, getRevision,
   type DeskAction, type HistoryEntry, type Language, type QuickDesk, type Stage, type Story,
 } from '@/features/current-affairs/quick-desk-api';
+import { needsDraft } from '@/features/current-affairs/local-ai-batch';
 import { CATEGORIES, inCategory, type CategoryKey } from '@/features/current-affairs/quick-desk-categories';
 import { useAdminPermissions } from '@/integrations/AdminPermissionContext';
 
@@ -49,6 +51,7 @@ export function CurrentAffairsQuickDeskPage() {
   const [source, setSource] = useState('');
   const [category, setCategory] = useState<CategoryKey | ''>('');
   const [busy, setBusy] = useState<DeskAction | 'fetch' | null>(null);
+  const [drafting, setDrafting] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const latest = useRef(0);
   const { stories, dirty, revision } = editor;
@@ -112,7 +115,8 @@ export function CurrentAffairsQuickDeskPage() {
   const approved = desk?.approved ?? [];
   const published = desk?.published ?? [];
   const needsPublish = dirty || stage !== 'published' || approved.join() !== published.join();
-  const idle = busy === null;
+  const idle = busy === null && !drafting;
+  const summaries = new Set((desk?.headlines ?? []).flatMap((item) => [item, ...item.duplicates]).map((item) => item.summary ?? '').filter(Boolean));
   const added = new Set(stories.map((item) => item.url).filter(Boolean));
   const matches = (item: QuickDesk['headlines'][number], key: CategoryKey | '') =>
     !key || [item, ...item.duplicates].some((story) => inCategory(story, key));
@@ -213,6 +217,9 @@ export function CurrentAffairsQuickDeskPage() {
             {published.length ? `Students see: ${languageCodes(published)}.` : 'Not visible to students.'}
           </p>
           {stories.length === 0 ? <p className="py-6 text-center text-sm text-muted-foreground">Add stories from the headlines.</p> : null}
+          {/* Keyed by date so one day's results never show under another. */}
+          <DraftAll key={date} stories={stories} summaries={summaries} disabled={!canEdit || !idle} onRunning={setDrafting}
+            apply={(id, draft) => change((current) => current.map((entry) => entry.id === id && needsDraft(entry, summaries) ? { ...entry, ...draft } : entry))} />
           <ol className="space-y-3">
             {stories.map((item, index) => <QuickDeskStoryCard key={item.id} story={item} index={index} count={stories.length}
               references={desk.references} aiAvailable={desk.aiAvailable} disabled={!canEdit || !idle}
