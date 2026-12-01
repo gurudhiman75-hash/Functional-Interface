@@ -180,7 +180,7 @@ router.get("/items/:itemId/native-localizations",
           // English revision v2+ may be a deliberately corrected, separately
           // approved question. Its old generated HI/PA must not be reused;
           // show explicit manual-localization cards instead.
-          if(expectedVersion>1 && row.status==="approved"){
+          if(expectedVersion>1){
             return {itemId,version:expectedVersion,packageId,
               source:{language:"en",status:"verified",...source},
               variants:(["hi","pa"] as const)
