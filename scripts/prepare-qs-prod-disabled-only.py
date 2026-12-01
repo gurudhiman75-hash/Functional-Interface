@@ -191,7 +191,8 @@ def check_preflight():
     u=urlsplit(value.strip())
     ensure(u.scheme in ("postgres","postgresql") and
            u.hostname in ("ep-polished-king-atj47i5y.c-9.us-east-1.aws.neon.tech",
-                          "ep-polished-king-atj47i5y-pooler.c-9.us-east-1.aws.neon.tech")
+                          "ep-polished-king-atj47i5y-pooler.c-9.us-east-1.aws.neon.tech",
+                          "ep-quiet-silence-bi023mls.c-5.ap-southeast-1.aws.neon.tech","ep-quiet-silence-bi023mls-pooler.c-5.ap-southeast-1.aws.neon.tech")
            and u.path=="/neondb" and u.username and u.password,
            "database secret does not point to canonical production Neon main")
     del value
@@ -304,7 +305,8 @@ def diagnose():
         u=urlsplit(text.strip())
         ensure(u.scheme in ("postgres","postgresql") and
                u.hostname in ("ep-polished-king-atj47i5y.c-9.us-east-1.aws.neon.tech",
-                              "ep-polished-king-atj47i5y-pooler.c-9.us-east-1.aws.neon.tech") and
+                              "ep-polished-king-atj47i5y-pooler.c-9.us-east-1.aws.neon.tech",
+                          "ep-quiet-silence-bi023mls.c-5.ap-southeast-1.aws.neon.tech","ep-quiet-silence-bi023mls-pooler.c-5.ap-southeast-1.aws.neon.tech") and
                u.path=="/neondb" and u.username and u.password,
                "DB secret is not the canonical production Neon main")
         del text

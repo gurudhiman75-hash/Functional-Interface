@@ -38,6 +38,9 @@ u = urlsplit(os.environ['DATABASE_URL'])
 allowed = {
   'ep-polished-king-atj47i5y.c-9.us-east-1.aws.neon.tech',
   'ep-polished-king-atj47i5y-pooler.c-9.us-east-1.aws.neon.tech',
+  # Singapore production database (neon project wandering-frog-08189485)
+  'ep-quiet-silence-bi023mls.c-5.ap-southeast-1.aws.neon.tech',
+  'ep-quiet-silence-bi023mls-pooler.c-5.ap-southeast-1.aws.neon.tech',
 }
 if u.scheme not in ('postgres', 'postgresql') or u.hostname not in allowed or u.path != '/neondb':
     sys.exit('Refusing noncanonical Examtree Neon database endpoint')
