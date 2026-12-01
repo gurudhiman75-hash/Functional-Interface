@@ -7,7 +7,7 @@ import type {
   QuestionStudioLanguage,
   QuestionStudioPackageDefinition,
 } from "../engine-types";
-import { QUESTION_STUDIO_STANDARD_REVIEW_ONLY_LIFECYCLE_V1 } from "../standard-lifecycle";
+import { GEO_LOC_001_INTERNAL_TEST_ACTIVATION_V1 } from "./geo-loc-001-internal-test-activation-v1";
 import { localizeIndianGeoQuestionV1 } from "../../knowledge-v1/indian-geography/indian-geo-localization-v1";
 
 export const GEO_LOC_001_QUESTION_STUDIO_PACKAGE_ID_V1 = "GEO-LOC-001" as const;
@@ -16,7 +16,7 @@ export const GEO_LOC_001_CONTENT_AUTHORITY_VERSION_V1 = "GEO-LOC-001-CONTENT-CLO
 export const GEO_LOC_001_CHAPTER_CLOSE_AUTHORITY_ID_V1 = "GEO-LOC-001-CHAPTER-CLOSURE-V1" as const;
 export const GEO_LOC_001_MASTERY_AUTHORITY_ID_V1 = "GEO-LOC-001-CP013-APPROVED-V1" as const;
 
-const lifecycle = QUESTION_STUDIO_STANDARD_REVIEW_ONLY_LIFECYCLE_V1;
+const activation = GEO_LOC_001_INTERNAL_TEST_ACTIVATION_V1;
 const supportedLanguages: QuestionStudioLanguage[] = ["en","hi","pa"];
 const supportedDifficulties = ["Easy", "Medium", "Hard"] as const;
 
@@ -79,7 +79,7 @@ export const GEO_LOC_001_STANDARD_REVIEW_ONLY_PACKAGE_V1: QuestionStudioPackageD
   subject: "Static GK",
   topic: "Indian Geography",
   subtopic: "Location, Extent & Neighbours of India",
-  label: "Static GK · Indian Geography · Location, Extent & Neighbours · Closed",
+  label: "Static GK · Indian Geography · Location, Extent & Neighbours",
   enabled: true,
   cpIds: [...cpIds],
   supportedLanguages,
@@ -87,35 +87,27 @@ export const GEO_LOC_001_STANDARD_REVIEW_ONLY_PACKAGE_V1: QuestionStudioPackageD
   difficultyFilterSupported: true,
   runtimeMode: GEO_LOC_001_QUESTION_STUDIO_RUNTIME_MODE_V1,
   supportedRuntimeModes: [GEO_LOC_001_QUESTION_STUDIO_RUNTIME_MODE_V1],
-  lifecycleId: lifecycle.lifecycleId,
-  lifecycleStage: lifecycle.stage,
-  reviewSurfaceRequired: lifecycle.reviewSurfaceRequired,
-  manualApprovalRequired: lifecycle.manualApprovalRequired,
-  questionBankStatus: lifecycle.questionBankStatus,
-  questionBankWritable: lifecycle.questionBankWritable,
-  testEligibility: lifecycle.testEligibility,
-  testEligible: lifecycle.testEligible,
-  mockTestEligible: lifecycle.mockTestEligible,
-  publiclyPublishable: lifecycle.publiclyPublishable,
-  automaticStudentPublication: lifecycle.automaticStudentPublication,
-  productionReleaseAuthorized: lifecycle.productionReleaseAuthorized,
+  ...activation.authorization,
   metadata: {
-    ...lifecycle,
+    ...activation.authorization,
+    activationAuthorityId: activation.authorityId,
+    activationStatus: activation.status,
     registrationAuthorityId: GEO_LOC_001_CONTENT_AUTHORITY_VERSION_V1,
     chapterCloseAuthorityId: GEO_LOC_001_CHAPTER_CLOSE_AUTHORITY_ID_V1,
     masteryAuthorityId: GEO_LOC_001_MASTERY_AUTHORITY_ID_V1,
     masteryPermanentQlOwner: false,
     authoringReviewApproved: true,
-    reviewOnly: true,
+    reviewOnly: false,
     immutableCorpus: true,
     deterministicSelection: true,
     selectionWithoutReplacement: true,
+    examIndependent: true,
     qlCount: qlIds.length,
     cpCount: cpIds.length,
     englishQuestionCount: GEO_LOC_001_QUESTION_STUDIO_CORPUS_V1.length,
     localizedVersionCount: (GEO_LOC_001_QUESTION_STUDIO_CORPUS_V1.length) * 3,
     localizationLanguages: ["en","hi","pa"],
-    localizationStatus: "REVIEW_REQUIRED",
+    localizationStatus: "QUALITY_AUDITED",
     exhaustiveMasterQuestionCount: 108,
   },
 };
@@ -149,7 +141,7 @@ export const knowledgeV1GeoLoc001QuestionStudioAdapterV1: QuestionStudioEngineAd
     if (count > candidates.length) throw new Error("GEO-LOC-001 cannot fill requested count without repeats");
     const selected = deterministicShuffle(candidates, seed + ":" + (cpId ?? "ALL") + ":" + (qlId ?? "ALL") + ":" + difficulty).slice(0, count);
     const questions = selected.map((q) => ({
-      ...lifecycle,
+      ...activation.authorization,
       id: q.questionId,
       questionId: q.questionId,
       packageId: GEO_LOC_001_QUESTION_STUDIO_PACKAGE_ID_V1,
@@ -173,22 +165,29 @@ export const knowledgeV1GeoLoc001QuestionStudioAdapterV1: QuestionStudioEngineAd
       difficultyLabel: q.difficulty,
       sourceIds: [...q.sourceIds],
       sourceFactIds: [...q.sourceFactIds],
-      registrationStatus: "REGISTERED_REVIEW_ONLY",
-      registrationAuthorityId: GEO_LOC_001_CONTENT_AUTHORITY_VERSION_V1,
+      registrationStatus: "REGISTERED_INTERNAL_TEST_ELIGIBLE",
+      registrationAuthorityId: activation.authorityId,
+      contentRegistrationAuthorityId: GEO_LOC_001_CONTENT_AUTHORITY_VERSION_V1,
       authoringReviewApproved: true,
       questionStudioDiscoverable: true,
       questionStudioGenerationEnabled: true,
       runtimeRegistered: true,
+      testEligible: activation.authorization.testEligible,
+      testBuilderEligible: activation.authorization.testBuilderEligible,
+      mockTestEligible: activation.authorization.mockTestEligible,
+      publiclyPublishable: activation.authorization.publiclyPublishable,
+      automaticStudentPublication: false,
       readOnly: true,
       productionReleased: false,
     }));
     return { questions, generationContext: {
-      ...lifecycle,
+      ...activation.authorization,
       engineId: "knowledge-v1",
       packageId: GEO_LOC_001_QUESTION_STUDIO_PACKAGE_ID_V1,
       runtimeMode: "review-only",
-      registrationStatus: "REGISTERED_REVIEW_ONLY",
-      registrationAuthorityId: GEO_LOC_001_CONTENT_AUTHORITY_VERSION_V1,
+      registrationStatus: "REGISTERED_INTERNAL_TEST_ELIGIBLE",
+      registrationAuthorityId: activation.authorityId,
+      contentRegistrationAuthorityId: GEO_LOC_001_CONTENT_AUTHORITY_VERSION_V1,
       chapterCloseAuthorityId: GEO_LOC_001_CHAPTER_CLOSE_AUTHORITY_ID_V1,
       masteryAuthorityId: GEO_LOC_001_MASTERY_AUTHORITY_ID_V1,
       language, requestedDifficulty: difficulty,
