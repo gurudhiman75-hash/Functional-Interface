@@ -25,6 +25,12 @@ export const GEO_LOC_001_INTERNAL_TEST_ACTIVATION_V1 = Object.freeze({
     supportedLanguages: Object.freeze(["en", "hi", "pa"] as const),
   }),
   authorization: Object.freeze({
+    activationStatus: "ACTIVE_INTERNAL_TEST_ELIGIBLE" as const,
+    authoringReviewApproved: true as const,
+    localizationStatus: "QUALITY_AUDITED" as const,
+    reviewOnly: false as const,
+    productionReleased: false as const,
+    examIndependent: true as const,
     questionStudioDiscoverable: true as const,
     questionStudioGenerationEnabled: true as const,
     reviewSurfaceRequired: true as const,
