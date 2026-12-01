@@ -2,6 +2,21 @@ import { GEO_PHY_NATIVE_STEMS_V1 } from "./geo-phy-001-native-stems-v1";
 import { indianGeoNativeResidueCountV1 } from "./native/native-record-v1";
 import { hasIndianGeoNativeRecordV1, localizeIndianGeoNativeV1 } from "./native/indian-geo-native-v1";
 import { GEO_MIN_NATIVE_STEMS_V1 } from "./geo-min-001-native-stems-v1";
+import { GEO_LOC_CP001_NATIVE_V1 } from "./location-extent-neighbours/geo-loc-001-native-cp001-v1";
+import { GEO_LOC_CP002_NATIVE_STEMS_V1 } from "./location-extent-neighbours/geo-loc-001-native-cp002-stems-v1";
+import { GEO_LOC_CP003_NATIVE_STEMS_V1 } from "./location-extent-neighbours/geo-loc-001-native-cp003-stems-v1";
+import { GEO_LOC_CP004_NATIVE_STEMS_V1 } from "./location-extent-neighbours/geo-loc-001-native-cp004-stems-v1";
+import { GEO_LOC_CP005_NATIVE_STEMS_V1 } from "./location-extent-neighbours/geo-loc-001-native-cp005-stems-v1";
+import { GEO_LOC_CP006_NATIVE_STEMS_V1 } from "./location-extent-neighbours/geo-loc-001-native-cp006-stems-v1";
+import { GEO_LOC_CP007_NATIVE_STEMS_V1 } from "./location-extent-neighbours/geo-loc-001-native-cp007-stems-v1";
+import { GEO_LOC_CP008_NATIVE_STEMS_V1 } from "./location-extent-neighbours/geo-loc-001-native-cp008-stems-v1";
+import { GEO_LOC_CP009_NATIVE_STEMS_V1 } from "./location-extent-neighbours/geo-loc-001-native-cp009-stems-v1";
+import { GEO_LOC_CP010_NATIVE_STEMS_V1 } from "./location-extent-neighbours/geo-loc-001-native-cp010-stems-v1";
+import { GEO_LOC_CP011_NATIVE_STEMS_V1 } from "./location-extent-neighbours/geo-loc-001-native-cp011-stems-v1";
+import { GEO_LOC_CP012_NATIVE_STEMS_V1 } from "./location-extent-neighbours/geo-loc-001-native-cp012-stems-v1";
+import { GEO_LOC_NATIVE_EXPLANATION_GROUPS_V1 } from "./location-extent-neighbours/geo-loc-001-native-explanation-groups-v1";
+import { GEO_LOC_NATIVE_OPTIONS_V1 } from "./location-extent-neighbours/geo-loc-001-native-options-v1";
+import { GEO_LOC_NATIVE_OPTION_REVIEW_V1 } from "./location-extent-neighbours/geo-loc-001-native-option-review-v1";
 import { localizeGeoSoi001ExactCp001PartA } from "./soils/geo-soi-001-localization-cp001-part-a-v1";
 import { localizeGeoSoi001ExactCp001PartB } from "./soils/geo-soi-001-localization-cp001-part-b-v1";
 import { localizeGeoSoi001ExactCp001PartC } from "./soils/geo-soi-001-localization-cp001-part-c-v1";
@@ -1222,10 +1237,20 @@ function localizeGeoLocBulkV1(question:CanonicalQuestion, language:"hi"|"pa") {
   if(!/^GEO-LOC-001-CP0(?:0[1-9]|1[0-2])-Q/.test(question.questionId)) return null;
   const local=(source:string)=>polishGeoLocBulkTextV1(localizeText(source,language),language);
   const stemBase=localizeNaturalStem(question.stem,language,"GEO-LOC-001") ?? localizeText(question.stem,language);
-  const stem=polishGeoLocBulkTextV1(stemBase,language);
-  const options=Object.freeze(question.options.map(local));
+  const nativeFirst=GEO_LOC_CP001_NATIVE_V1[question.questionId];
+  const nativeStem=GEO_LOC_CP002_NATIVE_STEMS_V1[question.questionId] ?? GEO_LOC_CP003_NATIVE_STEMS_V1[question.questionId]
+    ?? GEO_LOC_CP004_NATIVE_STEMS_V1[question.questionId] ?? GEO_LOC_CP005_NATIVE_STEMS_V1[question.questionId]
+    ?? GEO_LOC_CP006_NATIVE_STEMS_V1[question.questionId] ?? GEO_LOC_CP007_NATIVE_STEMS_V1[question.questionId]
+    ?? GEO_LOC_CP008_NATIVE_STEMS_V1[question.questionId] ?? GEO_LOC_CP009_NATIVE_STEMS_V1[question.questionId]
+    ?? GEO_LOC_CP010_NATIVE_STEMS_V1[question.questionId] ?? GEO_LOC_CP011_NATIVE_STEMS_V1[question.questionId]
+    ?? GEO_LOC_CP012_NATIVE_STEMS_V1[question.questionId];
+  const stem=nativeFirst?.[language==="hi"?0:1] ?? nativeStem?.[language==="hi"?0:1] ?? polishGeoLocBulkTextV1(stemBase,language);
+  const options=Object.freeze(question.options.map((source) => GEO_LOC_NATIVE_OPTION_REVIEW_V1[source]?.[language==="hi"?0:1] ?? GEO_LOC_NATIVE_OPTIONS_V1[source]?.[language==="hi"?0:1] ?? local(source)));
   const canonicalAnswer=options[question.correctIndex]!;
-  const explanation=local(question.explanation);
+  const cpGroup=question.questionId.match(/^GEO-LOC-001-CP(\d{3})-Q(\d{3})$/);
+  const groupKey=cpGroup ? `${cpGroup[1]}-${Math.ceil(Number(cpGroup[2])/6)}` : "";
+  const nativeGroup=GEO_LOC_NATIVE_EXPLANATION_GROUPS_V1[groupKey];
+  const explanation=nativeFirst?.[language==="hi"?2:3] ?? nativeGroup?.[language==="hi"?0:1] ?? local(question.explanation);
   return Object.freeze({stem,options,canonicalAnswer,explanation});
 }
 
