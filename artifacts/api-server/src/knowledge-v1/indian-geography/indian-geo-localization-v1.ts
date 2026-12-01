@@ -12,6 +12,8 @@ import { GEO_LOC_CP007_NATIVE_STEMS_V1 } from "./location-extent-neighbours/geo-
 import { GEO_LOC_CP008_NATIVE_STEMS_V1 } from "./location-extent-neighbours/geo-loc-001-native-cp008-stems-v1";
 import { GEO_LOC_CP009_NATIVE_STEMS_V1 } from "./location-extent-neighbours/geo-loc-001-native-cp009-stems-v1";
 import { GEO_LOC_CP010_NATIVE_STEMS_V1 } from "./location-extent-neighbours/geo-loc-001-native-cp010-stems-v1";
+import { GEO_LOC_CP011_NATIVE_STEMS_V1 } from "./location-extent-neighbours/geo-loc-001-native-cp011-stems-v1";
+import { GEO_LOC_CP012_NATIVE_STEMS_V1 } from "./location-extent-neighbours/geo-loc-001-native-cp012-stems-v1";
 import { GEO_LOC_NATIVE_EXPLANATION_GROUPS_V1 } from "./location-extent-neighbours/geo-loc-001-native-explanation-groups-v1";
 import { localizeGeoSoi001ExactCp001PartA } from "./soils/geo-soi-001-localization-cp001-part-a-v1";
 import { localizeGeoSoi001ExactCp001PartB } from "./soils/geo-soi-001-localization-cp001-part-b-v1";
@@ -1238,7 +1240,8 @@ function localizeGeoLocBulkV1(question:CanonicalQuestion, language:"hi"|"pa") {
     ?? GEO_LOC_CP004_NATIVE_STEMS_V1[question.questionId] ?? GEO_LOC_CP005_NATIVE_STEMS_V1[question.questionId]
     ?? GEO_LOC_CP006_NATIVE_STEMS_V1[question.questionId] ?? GEO_LOC_CP007_NATIVE_STEMS_V1[question.questionId]
     ?? GEO_LOC_CP008_NATIVE_STEMS_V1[question.questionId] ?? GEO_LOC_CP009_NATIVE_STEMS_V1[question.questionId]
-    ?? GEO_LOC_CP010_NATIVE_STEMS_V1[question.questionId];
+    ?? GEO_LOC_CP010_NATIVE_STEMS_V1[question.questionId] ?? GEO_LOC_CP011_NATIVE_STEMS_V1[question.questionId]
+    ?? GEO_LOC_CP012_NATIVE_STEMS_V1[question.questionId];
   const stem=nativeFirst?.[language==="hi"?0:1] ?? nativeStem?.[language==="hi"?0:1] ?? polishGeoLocBulkTextV1(stemBase,language);
   const options=Object.freeze(question.options.map(local));
   const canonicalAnswer=options[question.correctIndex]!;
