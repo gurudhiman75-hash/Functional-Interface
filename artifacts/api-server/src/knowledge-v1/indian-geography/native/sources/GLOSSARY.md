@@ -336,3 +336,18 @@
 | Gharial | घड़ियाल | ਘੜਿਆਲ |
 
 GEO-VEG-001 native coverage: CP001–CP012, 648 owning questions, each with explicit Hindi and Punjabi stems, all four canonical options, and explanations. CP013 is the non-owning mastery set rather than an additional owning checkpoint.
+
+## GEO-SOI-001 — red and yellow soils
+
+| English | Hindi | Punjabi |
+| --- | --- | --- |
+| Red and yellow soil | लाल और पीली मिट्टी | ਲਾਲ ਅਤੇ ਪੀਲੀ ਮਿੱਟੀ |
+| Crystalline igneous rock | स्फटिकीय आग्नेय चट्टान | ਸਫ਼ਟਿਕੀ ਅਗਨੀ ਚੱਟਾਨ |
+| Parent rock | मूल चट्टान | ਮੂਲ ਚੱਟਾਨ |
+| Weathering | अपक्षय | ਅਪਖੰਡਨ |
+| Oxidation | ऑक्सीकरण | ਆਕਸੀਕਰਨ |
+| Hydration | जलयोजन | ਜਲਯੋਜਨ (ਪਾਣੀ ਨਾਲ ਜੁੜਨਾ) |
+| Red loamy soil | लाल दोमट मिट्टी | ਲਾਲ ਦੋਮਟ ਮਿੱਟੀ |
+| Piedmont | तलहटी | ਪਹਾੜ ਦੇ ਪੈਰਾਂ ਵਾਲੀ ਪੱਟੀ |
+
+Native editorial coverage: pre-existing exact CP001–CP003 (162 questions), plus CP004 (54 explicit keyed records). CP005–CP012 remain pending; phrase-replacement output is not native review evidence.

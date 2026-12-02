@@ -1,3 +1,4 @@
+import { GEO_SOI_NATIVE_REVIEW_V1 } from "./soils/geo-soi-001-native-review-v1";
 import { GEO_PHY_NATIVE_STEMS_V1 } from "./geo-phy-001-native-stems-v1";
 import { GEO_VEG_NATIVE_REVIEW_V1 } from "./natural-vegetation-wildlife/geo-veg-001-native-review-v1";
 import { indianGeoNativeResidueCountV1 } from "./native/native-record-v1";
@@ -859,6 +860,15 @@ function localizeGeoTrnBulkV1(question:CanonicalQuestion,language:"hi"|"pa"){
 }
 function localizeGeoSoiBulkCp004Cp008V1(question:CanonicalQuestion, language:"hi"|"pa") {
   if (!/^GEO-SOI-001-CP(?:00[4-9]|01[0-2])-Q/.test(question.questionId)) return null;
+  const reviewed = GEO_SOI_NATIVE_REVIEW_V1[question.questionId]?.[language];
+  if (reviewed) {
+    const options = Object.freeze(question.options.map((source) => {
+      const translated = reviewed.options[source];
+      if (!translated) throw new Error(`Missing Soils option translation for ${question.questionId}: ${source}`);
+      return translated;
+    }));
+    return Object.freeze({stem:reviewed.stem,options,canonicalAnswer:options[question.correctIndex]!,explanation:reviewed.explanation});
+  }
   const safe = (source:string) => {
     const exact=EXACT[language][source];
     if (exact) return exact;
