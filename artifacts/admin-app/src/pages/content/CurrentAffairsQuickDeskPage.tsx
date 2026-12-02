@@ -15,6 +15,7 @@ import {
   LANGUAGE_NAMES, allowsReuse, changeDesk, emptyStory, fetchQuickDeskFeeds, getHistory, getQuickDesk, getRevision,
   type DeskAction, type HistoryEntry, type Language, type QuickDesk, type Stage, type Story,
 } from '@/features/current-affairs/quick-desk-api';
+import { TAGS, suggestTags, tagLabel } from '@/features/current-affairs/quick-desk-tags';
 import { needsDraft } from '@/features/current-affairs/local-ai-batch';
 import { CATEGORIES, inCategory, type CategoryKey } from '@/features/current-affairs/quick-desk-categories';
 import { useAdminPermissions } from '@/integrations/AdminPermissionContext';
@@ -52,6 +53,7 @@ export function CurrentAffairsQuickDeskPage() {
   const [search, setSearch] = useState('');
   const [source, setSource] = useState('');
   const [category, setCategory] = useState<CategoryKey | ''>('');
+  const [tag, setTag] = useState('');
   const [busy, setBusy] = useState<DeskAction | 'fetch' | null>(null);
   const [drafting, setDrafting] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -127,7 +129,8 @@ export function CurrentAffairsQuickDeskPage() {
     .filter((story) => !category || inCategory(story, category)).map((story) => story.sourceName)))].sort();
   const query = search.trim().toLowerCase();
   const visible = inChosen.filter((item) =>
-    (!source || [item, ...item.duplicates].some((story) => story.sourceName === source)) && (!query || item.title.toLowerCase().includes(query)));
+    (!source || [item, ...item.duplicates].some((story) => story.sourceName === source)) && (!query || item.title.toLowerCase().includes(query))
+    && (!tag || suggestTags(item.title, item.summary).includes(tag)));
   const chips = [{ key: '' as const, label: 'All' }, ...CATEGORIES]
     .map((chip) => ({ ...chip, count: (desk?.headlines ?? []).filter((item) => matches(item, chip.key)).length }))
     .filter((chip) => !chip.key || chip.count > 0 || chip.key === category);
@@ -174,6 +177,10 @@ export function CurrentAffairsQuickDeskPage() {
               <option value="">All sources</option>
               {sources.map((name) => <option key={name}>{name}</option>)}
             </select>
+            <select aria-label="Topic tag" value={tag} onChange={(event) => setTag(event.target.value)} className="h-9 rounded-md border bg-background px-2 text-sm">
+              <option value="">All topics</option>
+              {TAGS.map((entry) => <option key={entry.key} value={entry.key}>{entry.label.en}</option>)}
+            </select>
           </div>
           <ul className="max-h-[55vh] divide-y overflow-y-auto lg:max-h-[65vh]">
             {visible.map((item) => {
@@ -183,6 +190,7 @@ export function CurrentAffairsQuickDeskPage() {
                   <p className="text-sm font-medium">{item.title}</p>
                   {item.summary ? <p className="my-1 text-xs text-muted-foreground">{item.summary}</p> : null}
                   <a href={item.url} target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground underline">{item.sourceName}</a>
+                  {suggestTags(item.title, item.summary).map((key) => <span key={key} className="ml-2 rounded-full border px-2 py-0.5 text-[11px] text-muted-foreground">{tagLabel(key)}</span>)}
                   {item.duplicates.length > 0 ? <p className="mt-1 text-xs text-amber-700 dark:text-amber-400">
                     Same story ×{item.duplicates.length + 1}. Also: {item.duplicates.map((story, index) => <span key={story.id}>{index ? ', ' : ''}<a href={story.url} target="_blank" rel="noopener noreferrer" className="underline">{story.sourceName}</a></span>)}
                   </p> : null}
@@ -192,6 +200,7 @@ export function CurrentAffairsQuickDeskPage() {
                     title: item.title, url: item.url, sourceName: item.sourceName,
                     // Only publishers that allow reuse fill the student-facing note.
                     note: allowsReuse(item.url) ? item.summary : '',
+                    categories: suggestTags(item.title, item.summary),
                   })])}>
                   {isAdded ? <Check className="h-4 w-4" /> : <Plus className="h-4 w-4" />}
                 </Button>

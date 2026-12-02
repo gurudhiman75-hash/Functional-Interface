@@ -309,6 +309,9 @@ router.get("/review-page", requireAdminPermission("content.generation.read"), as
       SELECT COUNT(*)::int AS total
       FROM content.generation_runs r
       WHERE
+        -- Current Affairs runs are reviewed in the Current Affairs module.
+        (${selectedRunIds}::uuid[] IS NOT NULL OR COALESCE(r.request_snapshot ->> 'source', '') NOT LIKE 'current\_affairs%')
+        AND
         (${selectedRunIds}::uuid[] IS NULL OR r.id = ANY(${selectedRunIds}::uuid[]))
         AND (${subject}::text IS NULL OR COALESCE(r.request_snapshot ->> 'subject', r.request_snapshot -> 'request' ->> 'subject') = ${subject})
         AND (
@@ -412,6 +415,9 @@ router.get("/review-page", requireAdminPermission("content.generation.read"), as
         ) AS "reviewSummary"
       FROM content.generation_runs r
       WHERE
+        -- Current Affairs runs are reviewed in the Current Affairs module.
+        (${selectedRunIds}::uuid[] IS NOT NULL OR COALESCE(r.request_snapshot ->> 'source', '') NOT LIKE 'current\_affairs%')
+        AND
         (${selectedRunIds}::uuid[] IS NULL OR r.id = ANY(${selectedRunIds}::uuid[]))
         AND (${subject}::text IS NULL OR COALESCE(r.request_snapshot ->> 'subject', r.request_snapshot -> 'request' ->> 'subject') = ${subject})
         AND (

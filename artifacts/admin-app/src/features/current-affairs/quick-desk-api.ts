@@ -11,7 +11,7 @@ export type StoryTags = {
   exams: string[]; relevantOn: string;
 };
 export type Story = StoryText & {
-  id: string; url: string; sourceName: string; tags: StoryTags;
+  id: string; url: string; sourceName: string; tags: StoryTags; categories: string[];
   assigneeId: string; editorNote: string;
   translations: Partial<Record<Translation, StoryText>>;
 };
@@ -42,7 +42,7 @@ export const emptyText = (): StoryText => ({ title: '', note: '', why: '', keyFa
 export const emptyStory = (patch: Partial<Story> = {}): Story => ({
   ...emptyText(),
   id: `s-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`,
-  url: '', sourceName: '', assigneeId: '', editorNote: '', translations: {},
+  url: '', sourceName: '', categories: [], assigneeId: '', editorNote: '', translations: {},
   tags: { subjectId: '', subject: '', topicId: '', topic: '', chapter: '', exams: [], relevantOn: '' },
   ...patch,
 });

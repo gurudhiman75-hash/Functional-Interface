@@ -8,6 +8,7 @@ import {
   LANGUAGE_NAMES, draftStudy, draftTranslation, emptyText,
   type Mcq, type References, type Story, type StoryTags, type StoryText, type Translation,
 } from '@/features/current-affairs/quick-desk-api';
+import { TAGS } from '@/features/current-affairs/quick-desk-tags';
 import { LocalAiDraft } from '@/features/current-affairs/LocalAiDraft';
 import { LocalTranslateButton } from '@/features/current-affairs/LocalTranslateButton';
 
@@ -110,6 +111,16 @@ function TagFields({ story, references, disabled, update }: { story: Story; refe
   const topics = references.topics.filter((topic, index, all) =>
     (!tags.subjectId || topic.subjectId === tags.subjectId) && all.findIndex((other) => other.id === topic.id && (!tags.subjectId || other.subjectId === tags.subjectId)) === index);
   return <>
+    <fieldset className="rounded-md border p-2"><legend className="px-1 text-xs text-muted-foreground">Topic tags (up to 4, used to group the brief)</legend>
+      <div className="flex flex-wrap gap-1.5">
+        {TAGS.map((entry) => {
+          const on = story.categories.includes(entry.key);
+          return <button key={entry.key} type="button" aria-pressed={on} disabled={disabled || (!on && story.categories.length >= 4)}
+            onClick={() => update((current) => ({ ...current, categories: on ? current.categories.filter((key) => key !== entry.key) : [...current.categories, entry.key] }))}
+            className={`rounded-full border px-2.5 py-1 text-xs ${on ? 'border-primary bg-primary text-primary-foreground' : 'text-muted-foreground'}`}>{entry.label.en}</button>;
+        })}
+      </div>
+    </fieldset>
     <select aria-label="Subject" className={boxClass} value={tags.subjectId} disabled={disabled} onChange={(event) => set({
       subjectId: event.target.value, subject: references.subjects.find((item) => item.id === event.target.value)?.name ?? '', topicId: '', topic: '',
     })}><option value="">Subject</option>{references.subjects.map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}</select>
@@ -134,7 +145,7 @@ export function QuickDeskStoryCard({ story, index, count, references, aiAvailabl
   update: Update; move: (step: -1 | 1) => void; remove: () => void;
 }) {
   const patch = (value: Partial<Story>) => update((current) => ({ ...current, ...value }));
-  const tagCount = [story.tags.subject, story.tags.topic, story.tags.chapter, ...story.tags.exams].filter(Boolean).length;
+  const tagCount = [story.tags.subject, story.tags.topic, story.tags.chapter, ...story.tags.exams, ...story.categories].filter(Boolean).length;
   return <li className="space-y-2 rounded-lg border p-3">
     <div className="flex items-center gap-1">
       <span className="flex-1 text-xs font-semibold text-muted-foreground">{index + 1}. {story.sourceName || 'Own story'}</span>
