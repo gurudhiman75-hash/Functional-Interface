@@ -665,4 +665,136 @@ export const GEO_VEG_NATIVE_REVIEW_V1: Readonly<Record<string, Record<"hi" | "pa
       explanation: "ਭਾਰਤ ਵਿੱਚ ਚੰਗੀ ਤਰ੍ਹਾਂ ਉੱਗਣ ਨਾਲ ਬਾਹਰੋਂ ਲਿਆਂਦੀ ਪ੍ਰਜਾਤੀ ਦੇਸੀ ਨਹੀਂ ਬਣ ਜਾਂਦੀ। ਉਸ ਦੇ ਮੂਲ ਸਥਾਨ ਦੇ ਆਧਾਰ ਉੱਤੇ ਉਸ ਨੂੰ ਵਿਦੇਸ਼ੀ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।",
     },
   },
+  "GEO-VEG-001-CP001-Q031": {
+    hi: {
+      stem: "ढाल और ऊँचाई वाला कौन-सा भौतिक कारक वनस्पति और भूमि उपयोग दोनों को प्रभावित करता है?",
+      options: {
+        "Relief": "धरातलीय बनावट",
+        "Soil": "मिट्टी",
+        "Precipitation": "वर्षण",
+        "Photoperiod": "दिन की अवधि",
+      },
+      explanation: "ढाल, ऊँचाई और भूमि की बनावट पौधों की वृद्धि तथा भूमि उपयोग पर असर डालती हैं। मिट्टी और जलवायु का भी प्रभाव होता है।",
+    },
+    pa: {
+      stem: "ਢਲਾਣ ਅਤੇ ਉਚਾਈ ਵਾਲਾ ਕਿਹੜਾ ਭੌਤਿਕ ਕਾਰਕ ਬਨਸਪਤੀ ਤੇ ਜ਼ਮੀਨ ਦੀ ਵਰਤੋਂ ਦੋਵਾਂ ਉੱਤੇ ਅਸਰ ਪਾਉਂਦਾ ਹੈ?",
+      options: {
+        "Relief": "ਧਰਾਤਲ ਦੀ ਬਣਤਰ",
+        "Soil": "ਮਿੱਟੀ",
+        "Precipitation": "ਵਰਖਾ",
+        "Photoperiod": "ਦਿਨ ਦੀ ਮਿਆਦ",
+      },
+      explanation: "ਢਲਾਣ, ਉਚਾਈ ਤੇ ਜ਼ਮੀਨ ਦੀ ਬਣਤਰ ਪੌਦਿਆਂ ਦੇ ਵਾਧੇ ਅਤੇ ਜ਼ਮੀਨ ਦੀ ਵਰਤੋਂ ਉੱਤੇ ਅਸਰ ਪਾਉਂਦੀਆਂ ਹਨ। ਮਿੱਟੀ ਤੇ ਜਲਵਾਯੂ ਦਾ ਵੀ ਅਸਰ ਹੁੰਦਾ ਹੈ।",
+    },
+  },
+  "GEO-VEG-001-CP001-Q032": {
+    hi: {
+      stem: "समतल और उपजाऊ भूमि का आम तौर पर किस काम के लिए इस्तेमाल होता है, जिससे प्राकृतिक वनस्पति के लिए जगह कम पड़ती है?",
+      options: {
+        "Agriculture": "खेती",
+        "Glacial erosion": "हिमनदीय अपरदन",
+        "Coral growth": "मूँगों की वृद्धि",
+        "Volcanic activity": "ज्वालामुखीय गतिविधि",
+      },
+      explanation: "उपजाऊ और समतल भूमि पर खेती करना आसान होता है। इसलिए वहाँ ऊबड़-खाबड़ इलाकों की तुलना में कम प्राकृतिक वनस्पति बच सकती है।",
+    },
+    pa: {
+      stem: "ਉਪਜਾਊ ਤੇ ਪੱਧਰੀ ਜ਼ਮੀਨ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਸ ਕੰਮ ਲਈ ਵਰਤੀ ਜਾਂਦੀ ਹੈ, ਜਿਸ ਕਰਕੇ ਕੁਦਰਤੀ ਬਨਸਪਤੀ ਲਈ ਥਾਂ ਘਟਦੀ ਹੈ?",
+      options: {
+        "Agriculture": "ਖੇਤੀ",
+        "Glacial erosion": "ਹਿਮਨਦਾਂ ਨਾਲ ਭੌਂ-ਖੋਰ",
+        "Coral growth": "ਮੂੰਗਿਆਂ ਦਾ ਵਾਧਾ",
+        "Volcanic activity": "ਜਵਾਲਾਮੁਖੀ ਸਰਗਰਮੀ",
+      },
+      explanation: "ਉਪਜਾਊ ਤੇ ਪੱਧਰੀ ਜ਼ਮੀਨ ਉੱਤੇ ਖੇਤੀ ਕਰਨੀ ਸੌਖੀ ਹੁੰਦੀ ਹੈ। ਇਸ ਕਰਕੇ ਉੱਥੇ ਉੱਚੀ-ਨੀਵੀਂ ਜ਼ਮੀਨ ਨਾਲੋਂ ਘੱਟ ਕੁਦਰਤੀ ਬਨਸਪਤੀ ਬਚ ਸਕਦੀ ਹੈ।",
+    },
+  },
+  "GEO-VEG-001-CP001-Q033": {
+    hi: {
+      stem: "उपजाऊ मैदानों के मुकाबले ऊबड़-खाबड़ ज़मीन पर अक्सर अधिक घास के मैदान या वन क्यों बचते हैं?",
+      options: {
+        "They are less suitable for intensive cultivation and can support natural cover": "वहाँ गहन खेती कठिन है और प्राकृतिक वनस्पति बनी रह सकती है",
+        "They always receive more than 200 cm of rain": "वहाँ हमेशा 200 सेमी से अधिक वर्षा होती है",
+        "They contain no soil": "वहाँ मिट्टी नहीं होती",
+        "They remain permanently snow-covered": "वह हमेशा बर्फ से ढकी रहती है",
+      },
+      explanation: "समतल उपजाऊ मैदानों की तुलना में ऊबड़-खाबड़ ज़मीन पर गहन खेती कठिन होती है। वहाँ बचे घास के मैदान और वन वन्यजीवों को आवास देते हैं।",
+    },
+    pa: {
+      stem: "ਉਪਜਾਊ ਮੈਦਾਨਾਂ ਨਾਲੋਂ ਉੱਚੀ-ਨੀਵੀਂ ਜ਼ਮੀਨ ਉੱਤੇ ਅਕਸਰ ਵੱਧ ਘਾਹ ਦੇ ਮੈਦਾਨ ਜਾਂ ਜੰਗਲ ਕਿਉਂ ਬਚੇ ਰਹਿੰਦੇ ਹਨ?",
+      options: {
+        "They are less suitable for intensive cultivation and can support natural cover": "ਉੱਥੇ ਸੰਘਣੀ ਖੇਤੀ ਕਰਨੀ ਔਖੀ ਹੈ ਅਤੇ ਕੁਦਰਤੀ ਬਨਸਪਤੀ ਬਣੀ ਰਹਿ ਸਕਦੀ ਹੈ",
+        "They always receive more than 200 cm of rain": "ਉੱਥੇ ਹਮੇਸ਼ਾ 200 ਸੈਂਟੀਮੀਟਰ ਤੋਂ ਵੱਧ ਵਰਖਾ ਹੁੰਦੀ ਹੈ",
+        "They contain no soil": "ਉੱਥੇ ਮਿੱਟੀ ਨਹੀਂ ਹੁੰਦੀ",
+        "They remain permanently snow-covered": "ਉਹ ਹਮੇਸ਼ਾ ਬਰਫ਼ ਨਾਲ ਢਕੀ ਰਹਿੰਦੀ ਹੈ",
+      },
+      explanation: "ਪੱਧਰੇ ਉਪਜਾਊ ਮੈਦਾਨਾਂ ਨਾਲੋਂ ਉੱਚੀ-ਨੀਵੀਂ ਜ਼ਮੀਨ ਉੱਤੇ ਸੰਘਣੀ ਖੇਤੀ ਔਖੀ ਹੁੰਦੀ ਹੈ। ਉੱਥੇ ਬਚੇ ਘਾਹ ਦੇ ਮੈਦਾਨ ਤੇ ਜੰਗਲ ਜੰਗਲੀ ਜੀਵਾਂ ਨੂੰ ਰਹਿਣ ਦੀ ਥਾਂ ਦਿੰਦੇ ਹਨ।",
+    },
+  },
+  "GEO-VEG-001-CP001-Q034": {
+    hi: {
+      stem: "कौन-सी तुलना वनस्पति पर भू-आकृति का असर सबसे अच्छी तरह दिखाती है?",
+      options: {
+        "Level fertile plains are often cultivated, while rough terrain may retain grassland and woodland": "समतल उपजाऊ मैदानों में अक्सर खेती होती है, जबकि ऊबड़-खाबड़ भूमि पर घास के मैदान और वन बचे रह सकते हैं",
+        "Both landforms always carry identical vegetation": "दोनों भू-आकृतियों पर हमेशा एक जैसी वनस्पति होती है",
+        "Rough terrain is always used for paddy cultivation": "ऊबड़-खाबड़ भूमि पर हमेशा धान उगाया जाता है",
+        "Level plains can never support plants": "समतल मैदानों में पौधे कभी नहीं उग सकते",
+      },
+      explanation: "भू-आकृति पौधों की प्राकृतिक वृद्धि और भूमि के मानवीय उपयोग पर असर डालती है। खेती के लिए समतल उपजाऊ मैदानों का इस्तेमाल अधिक होता है।",
+    },
+    pa: {
+      stem: "ਕਿਹੜੀ ਤੁਲਨਾ ਬਨਸਪਤੀ ਉੱਤੇ ਜ਼ਮੀਨ ਦੀ ਬਣਤਰ ਦਾ ਅਸਰ ਸਭ ਤੋਂ ਚੰਗੀ ਤਰ੍ਹਾਂ ਦਿਖਾਉਂਦੀ ਹੈ?",
+      options: {
+        "Level fertile plains are often cultivated, while rough terrain may retain grassland and woodland": "ਪੱਧਰੇ ਉਪਜਾਊ ਮੈਦਾਨਾਂ ਵਿੱਚ ਅਕਸਰ ਖੇਤੀ ਹੁੰਦੀ ਹੈ, ਜਦਕਿ ਉੱਚੀ-ਨੀਵੀਂ ਜ਼ਮੀਨ ਉੱਤੇ ਘਾਹ ਦੇ ਮੈਦਾਨ ਤੇ ਜੰਗਲ ਬਚ ਸਕਦੇ ਹਨ",
+        "Both landforms always carry identical vegetation": "ਦੋਵਾਂ ਕਿਸਮਾਂ ਦੀ ਜ਼ਮੀਨ ਉੱਤੇ ਹਮੇਸ਼ਾ ਇੱਕੋ ਜਿਹੀ ਬਨਸਪਤੀ ਹੁੰਦੀ ਹੈ",
+        "Rough terrain is always used for paddy cultivation": "ਉੱਚੀ-ਨੀਵੀਂ ਜ਼ਮੀਨ ਉੱਤੇ ਹਮੇਸ਼ਾ ਝੋਨਾ ਲਾਇਆ ਜਾਂਦਾ ਹੈ",
+        "Level plains can never support plants": "ਪੱਧਰੇ ਮੈਦਾਨਾਂ ਵਿੱਚ ਪੌਦੇ ਕਦੇ ਨਹੀਂ ਉੱਗ ਸਕਦੇ",
+      },
+      explanation: "ਜ਼ਮੀਨ ਦੀ ਬਣਤਰ ਪੌਦਿਆਂ ਦੇ ਕੁਦਰਤੀ ਵਾਧੇ ਅਤੇ ਲੋਕਾਂ ਵੱਲੋਂ ਜ਼ਮੀਨ ਦੀ ਵਰਤੋਂ ਉੱਤੇ ਅਸਰ ਪਾਉਂਦੀ ਹੈ। ਖੇਤੀ ਲਈ ਪੱਧਰੇ ਉਪਜਾਊ ਮੈਦਾਨ ਵੱਧ ਵਰਤੇ ਜਾਂਦੇ ਹਨ।",
+    },
+  },
+  "GEO-VEG-001-CP001-Q035": {
+    hi: {
+      stem: "धरातलीय बनावट का वन्यजीवों के आवास पर अप्रत्यक्ष असर कैसे पड़ सकता है?",
+      options: {
+        "By helping determine where grassland and woodland remain": "वह प्रभावित करती है कि घास के मैदान और वन कहाँ बचे रहते हैं",
+        "By changing animals into plants": "वह जीव-जंतुओं को पौधों में बदल देती है",
+        "By removing all soil from every slope": "वह हर ढाल से सारी मिट्टी हटा देती है",
+        "By making rainfall unnecessary": "वह वर्षा की ज़रूरत खत्म कर देती है",
+      },
+      explanation: "धरातलीय बनावट तय करने में भूमिका निभाती है कि प्राकृतिक वनस्पति कहाँ रहेगी। वनस्पति वन्यजीवों को भोजन और आश्रय देती है।",
+    },
+    pa: {
+      stem: "ਧਰਾਤਲ ਦੀ ਬਣਤਰ ਜੰਗਲੀ ਜੀਵਾਂ ਦੇ ਰਹਿਣ ਦੀਆਂ ਥਾਵਾਂ ਉੱਤੇ ਅਸਿੱਧਾ ਅਸਰ ਕਿਵੇਂ ਪਾ ਸਕਦੀ ਹੈ?",
+      options: {
+        "By helping determine where grassland and woodland remain": "ਇਸ ਦਾ ਅਸਰ ਪੈਂਦਾ ਹੈ ਕਿ ਘਾਹ ਦੇ ਮੈਦਾਨ ਤੇ ਜੰਗਲ ਕਿੱਥੇ ਬਚਦੇ ਹਨ",
+        "By changing animals into plants": "ਇਹ ਜੀਵ-ਜੰਤੂਆਂ ਨੂੰ ਪੌਦਿਆਂ ਵਿੱਚ ਬਦਲ ਦਿੰਦੀ ਹੈ",
+        "By removing all soil from every slope": "ਇਹ ਹਰ ਢਲਾਣ ਤੋਂ ਸਾਰੀ ਮਿੱਟੀ ਹਟਾ ਦਿੰਦੀ ਹੈ",
+        "By making rainfall unnecessary": "ਇਹ ਮੀਂਹ ਦੀ ਲੋੜ ਖ਼ਤਮ ਕਰ ਦਿੰਦੀ ਹੈ",
+      },
+      explanation: "ਧਰਾਤਲ ਦੀ ਬਣਤਰ ਦਾ ਅਸਰ ਇਸ ਗੱਲ ਉੱਤੇ ਪੈਂਦਾ ਹੈ ਕਿ ਕੁਦਰਤੀ ਬਨਸਪਤੀ ਕਿੱਥੇ ਰਹੇਗੀ। ਬਨਸਪਤੀ ਜੰਗਲੀ ਜੀਵਾਂ ਨੂੰ ਖੁਰਾਕ ਤੇ ਆਸਰਾ ਦਿੰਦੀ ਹੈ।",
+    },
+  },
+  "GEO-VEG-001-CP001-Q036": {
+    hi: {
+      stem: "दो क्षेत्रों की जलवायु मिलती-जुलती है। क्षेत्र A समतल और उपजाऊ है, जबकि क्षेत्र B ऊबड़-खाबड़ है। क्षेत्र B में अधिक प्राकृतिक वन क्यों बच सकते हैं?",
+      options: {
+        "Area A is more likely to be converted to cultivation, while rough Area B is less suitable for intensive farming": "क्षेत्र A में खेती की संभावना अधिक है, जबकि क्षेत्र B गहन खेती के लिए कम उपयुक्त है",
+        "Area B must receive twice as much rainfall": "क्षेत्र B में दोगुनी वर्षा होती ही होगी",
+        "Area A cannot support any vegetation": "क्षेत्र A में कोई वनस्पति नहीं उग सकती",
+        "Rough land automatically becomes evergreen forest": "ऊबड़-खाबड़ भूमि अपने आप सदाबहार वन बन जाती है",
+      },
+      explanation: "समान जलवायु में भी भूमि की बनावट उसके उपयोग को प्रभावित करती है। ऊबड़-खाबड़ भूमि पर खेती कठिन होने से अधिक प्राकृतिक वनस्पति बच सकती है।",
+    },
+    pa: {
+      stem: "ਦੋ ਖੇਤਰਾਂ ਦੀ ਜਲਵਾਯੂ ਮਿਲਦੀ-ਜੁਲਦੀ ਹੈ। ਖੇਤਰ A ਪੱਧਰਾ ਤੇ ਉਪਜਾਊ ਹੈ ਅਤੇ ਖੇਤਰ B ਉੱਚਾ-ਨੀਵਾਂ ਹੈ। ਖੇਤਰ B ਵਿੱਚ ਵੱਧ ਕੁਦਰਤੀ ਜੰਗਲ ਕਿਉਂ ਬਚ ਸਕਦੇ ਹਨ?",
+      options: {
+        "Area A is more likely to be converted to cultivation, while rough Area B is less suitable for intensive farming": "ਖੇਤਰ A ਵਿੱਚ ਖੇਤੀ ਦੀ ਸੰਭਾਵਨਾ ਵੱਧ ਹੈ, ਜਦਕਿ ਖੇਤਰ B ਸੰਘਣੀ ਖੇਤੀ ਲਈ ਘੱਟ ਢੁਕਵਾਂ ਹੈ",
+        "Area B must receive twice as much rainfall": "ਖੇਤਰ B ਵਿੱਚ ਦੁੱਗਣਾ ਮੀਂਹ ਜ਼ਰੂਰ ਪੈਂਦਾ ਹੋਵੇਗਾ",
+        "Area A cannot support any vegetation": "ਖੇਤਰ A ਵਿੱਚ ਕੋਈ ਬਨਸਪਤੀ ਨਹੀਂ ਉੱਗ ਸਕਦੀ",
+        "Rough land automatically becomes evergreen forest": "ਉੱਚੀ-ਨੀਵੀਂ ਜ਼ਮੀਨ ਆਪਣੇ ਆਪ ਸਦਾਬਹਾਰ ਜੰਗਲ ਬਣ ਜਾਂਦੀ ਹੈ",
+      },
+      explanation: "ਇੱਕੋ ਜਿਹੀ ਜਲਵਾਯੂ ਵਿੱਚ ਵੀ ਜ਼ਮੀਨ ਦੀ ਬਣਤਰ ਉਸ ਦੀ ਵਰਤੋਂ ਉੱਤੇ ਅਸਰ ਪਾਉਂਦੀ ਹੈ। ਉੱਚੀ-ਨੀਵੀਂ ਜ਼ਮੀਨ ਉੱਤੇ ਖੇਤੀ ਔਖੀ ਹੋਣ ਕਰਕੇ ਵੱਧ ਕੁਦਰਤੀ ਬਨਸਪਤੀ ਬਚ ਸਕਦੀ ਹੈ।",
+    },
+  },
 };
