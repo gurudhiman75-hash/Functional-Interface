@@ -3,30 +3,24 @@ import { FileText, Loader2, Sparkles } from 'lucide-react';
 
 import { showToast } from '@/components/shared/toast';
 import { Button } from '@/components/ui/button';
-import { Input } from '@/components/ui/input';
-import { MAX_SOURCE, MIN_SOURCE, draftWithLocalModel, listModels, readModel, readPunjabiModel, rememberModel, rememberPunjabiModel } from '@/features/current-affairs/local-ai';
+import { providerOf, readAiSettings, setupProblem, useAiSettings } from '@/features/current-affairs/ai-models';
+import { MAX_SOURCE, MIN_SOURCE, draftWithAi } from '@/features/current-affairs/local-ai';
 import { DEFAULT_FORMAT, saveFormat, useDraftFormat } from '@/features/current-affairs/local-ai-format';
 import { getSourceText, type Story } from '@/features/current-affairs/quick-desk-api';
 
 const message = (error: unknown) => error instanceof Error ? error.message : 'Unknown error';
 
 export function LocalAiDraft({ story, disabled, update }: { story: Story; disabled: boolean; update: (change: (story: Story) => Story) => void }) {
-  const [model, setModel] = useState(readModel);
-  const [punjabi, setPunjabi] = useState(readPunjabiModel);
-  const [models, setModels] = useState<string[]>([]);
+  const ai = useAiSettings();
   // The source text is working material only; it is never saved with the story.
   const [source, setSource] = useState('');
-  const [busy, setBusy] = useState<'text' | 'models' | 'draft' | null>(null);
+  const [busy, setBusy] = useState<'text' | 'draft' | null>(null);
   const [notes, setNotes] = useState<string[]>([]);
   const format = useDraftFormat();
 
   const run = (kind: NonNullable<typeof busy>, title: string, work: () => Promise<void>) => {
     setBusy(kind);
     work().catch((error) => showToast.error(title, message(error))).finally(() => setBusy(null));
-  };
-  const choose = (value: string) => {
-    setModel(value);
-    rememberModel(value);
   };
   const spin = (kind: typeof busy, icon: ReactNode) => busy === kind ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : icon;
 
@@ -52,29 +46,17 @@ export function LocalAiDraft({ story, disabled, update }: { story: Story; disabl
         </div>
       </div>
     </details>
-    <div className="flex flex-wrap gap-2">
-      <Input aria-label="Local model" list={`models-${story.id}`} value={model} disabled={disabled} onChange={(event) => choose(event.target.value)} className="min-w-[160px] flex-1" />
-      <datalist id={`models-${story.id}`}>{models.map((name) => <option key={name} value={name} />)}</datalist>
-      <Button size="sm" variant="ghost" disabled={busy !== null} onClick={() => run('models', 'Not connected', async () => {
-        const found = await listModels();
-        setModels(found);
-        setNotes([found.length ? `Connected. Installed: ${found.join(', ')}` : 'Connected, but no models are installed.']);
-      })}>{spin('models', <></>)}Check connection</Button>
-    </div>
-    <label className="block text-xs text-muted-foreground">Punjabi translation model (leave empty to use the model above)
-      <Input aria-label="Punjabi model" list={`models-${story.id}`} value={punjabi} disabled={disabled}
-        onChange={(event) => { setPunjabi(event.target.value); rememberPunjabiModel(event.target.value); }} />
-    </label>
-    <Button size="sm" disabled={disabled || busy !== null || source.trim().length < MIN_SOURCE || !model.trim()} onClick={() => {
+    <p className="text-xs text-muted-foreground">Model: {providerOf(ai.provider).label} · {ai.model}. Change it under AI model settings at the top of the page.{providerOf(ai.provider).hosted ? ' The source text is sent to this provider.' : ''}</p>
+    <Button size="sm" disabled={disabled || busy !== null || source.trim().length < MIN_SOURCE || Boolean(setupProblem(ai))} onClick={() => {
       if ((story.note || story.why || story.background || story.keyFacts.length || story.mcqs.length)
         && !window.confirm('Replace the note, key points, background, relevance and questions? Translations of this story will be cleared.')) return;
-      run('draft', 'Local draft failed', async () => {
-        const { draft, invented } = await draftWithLocalModel(model.trim(), story.title, source, format);
+      run('draft', 'Draft failed', async () => {
+        const { draft, invented } = await draftWithAi(readAiSettings(), story.title, source, format);
         update((current) => ({ ...current, ...draft, translations: {} }));
         setNotes(['Draft added. Check every fact and answer before approving.',
           ...(invented.length ? [`Check these figures, not found in the source: ${invented.join(', ')}`] : [])]);
       });
-    }}>{spin('draft', <Sparkles className="mr-2 h-4 w-4" />)}Draft with local AI</Button>
+    }}>{spin('draft', <Sparkles className="mr-2 h-4 w-4" />)}Draft with AI</Button>
     {notes.map((note) => <p key={note} className="text-xs text-amber-700 dark:text-amber-400">{note}</p>)}
   </div>;
 }

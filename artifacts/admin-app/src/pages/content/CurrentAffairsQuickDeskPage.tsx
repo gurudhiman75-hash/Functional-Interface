@@ -8,6 +8,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import { CurrentAffairsTabs } from '@/features/current-affairs/CurrentAffairsTabs';
+import { AiModelSettings } from '@/features/current-affairs/AiModelSettings';
 import { TranslateAll } from '@/features/current-affairs/TranslateAll';
 import { DraftAll } from '@/features/current-affairs/DraftAll';
 import { QuickDeskStoryCard } from '@/features/current-affairs/QuickDeskStoryCard';
@@ -224,6 +225,7 @@ export function CurrentAffairsQuickDeskPage() {
             {published.length ? `Students see: ${languageCodes(published)}.` : 'Not visible to students.'}
           </p>
           {stories.length === 0 ? <p className="py-6 text-center text-sm text-muted-foreground">Add stories from the headlines.</p> : null}
+          <AiModelSettings />
           {/* Keyed by date so one day's results never show under another. */}
           <DraftAll key={date} stories={stories} summaries={summaries} disabled={!canEdit || !idle} onRunning={setDrafting}
             apply={(id, draft) => change((current) => current.map((entry) => entry.id === id && needsDraft(entry, summaries) ? { ...entry, ...draft } : entry))} />
