@@ -279,3 +279,60 @@
 | Cross-equatorial flow | भूमध्य रेखा पार प्रवाह | ਭੂ-ਮੱਧ ਰੇਖਾ ਪਾਰ ਵਹਾਅ |
 | Coriolis deflection | कोरिऑलिस विक्षेपण | ਕੋਰੀਓਲਿਸ ਵਿਕਸ਼ੇਪਣ |
 | Land–sea pressure gradient | स्थल-समुद्र वायुदाब-ढाल | ਧਰਤੀ-ਸਮੁੰਦਰ ਦਬਾਅ-ਢਲਾਣ |
+
+## GEO-VEG-001 — forest terminology
+
+| English | Hindi | Punjabi |
+| --- | --- | --- |
+| Tropical evergreen forest | उष्णकटिबंधीय सदाबहार वन | ਗਰਮ ਖੰਡੀ ਸਦਾਬਹਾਰ ਜੰਗਲ |
+| Semi-evergreen forest | अर्ध-सदाबहार वन | ਅਰਧ-ਸਦਾਬਹਾਰ ਜੰਗਲ |
+| Moist deciduous forest | आर्द्र पर्णपाती वन | ਸਿੱਲ੍ਹਾ ਪਤਝੜੀ ਜੰਗਲ |
+| Dry deciduous forest | शुष्क पर्णपाती वन | ਖ਼ੁਸ਼ਕ ਪਤਝੜੀ ਜੰਗਲ |
+| Thorn scrub | कंटीली झाड़ियाँ | ਕੰਡਿਆਲੀਆਂ ਝਾੜੀਆਂ |
+| Canopy | पर्णावरण | ਰੁੱਖਾਂ ਦਾ ਛੱਤਰ |
+| Seasonal leaf fall | मौसमी पर्णपात | ਮੌਸਮੀ ਪਤਝੜ |
+| Windward slope | पवनाभिमुख ढाल | ਹਵਾ ਵਾਲੇ ਪਾਸੇ ਦੀ ਢਲਾਣ |
+| Leeward slope | पवनविमुख ढाल | ਹਵਾ ਦੇ ਉਲਟ ਪਾਸੇ ਦੀ ਢਲਾਣ |
+| Rain shadow | वृष्टिछाया | ਵਰਖਾ-ਛਾਂ |
+| Teak | सागौन | ਸਾਗਵਾਨ |
+| Shisham | शीशम | ਟਾਹਲੀ |
+| Ebony | आबनूस | ਆਬਨੂਸ |
+| Acacia | कीकर | ਕਿੱਕਰ |
+| Deodar | देवदार | ਦਿਆਰ |
+| Water-holding capacity | जलधारण क्षमता | ਪਾਣੀ ਸੰਭਾਲਣ ਦੀ ਸਮਰੱਥਾ |
+
+### Montane and tidal habitats
+
+| English | Hindi | Punjabi |
+| --- | --- | --- |
+| Altitudinal zonation | ऊँचाई के अनुसार क्षेत्रीकरण | ਉਚਾਈ ਅਨੁਸਾਰ ਪੱਟੀਬੰਦੀ |
+| Temperate coniferous forest | शीतोष्ण शंकुधारी वन | ਸਮਸ਼ੀਤੋਸ਼ਣ ਸ਼ੰਕੂਧਾਰੀ ਜੰਗਲ |
+| Tree line | वृक्ष-रेखा | ਰੁੱਖ-ਰੇਖਾ |
+| Growing season | वृद्धि का मौसम | ਵਧਣ ਦਾ ਮੌਸਮ |
+| Breathing roots | श्वसन जड़ें | ਸਾਹ ਲੈਣ ਵਾਲੀਆਂ ਜੜ੍ਹਾਂ |
+| Waterlogging | जलभराव | ਪਾਣੀ ਦਾ ਭਰਾਅ |
+| Brackish water | खारे-मीठे पानी का मिश्रण | ਖਾਰੇ-ਮਿੱਠੇ ਪਾਣੀ ਦਾ ਮਿਸ਼ਰਣ |
+| Mudflat | पंक-मैदान | ਚਿੱਕੜ-ਮੈਦਾਨ |
+| Sundari | सुंदरी | ਸੁੰਦਰੀ |
+| Pine | चीड़ | ਚੀੜ |
+| Juniper | जूनिपर | ਜੂਨੀਪਰ |
+| Birch | बर्च | ਬਰਚ |
+
+### Wildlife and conservation
+
+| English | Hindi | Punjabi |
+| --- | --- | --- |
+| Biodiversity | जैव विविधता | ਜੈਵਿਕ ਵੰਨ-ਸੁਵੰਨਤਾ |
+| Habitat fragmentation | आवास विखंडन | ਆਵਾਸ ਦਾ ਖੰਡਨ |
+| Habitat restoration | आवास बहाली | ਆਵਾਸ ਬਹਾਲੀ |
+| Wildlife corridor | वन्यजीव गलियारा | ਜੰਗਲੀ ਜੀਵਾਂ ਦਾ ਲਾਂਘਾ |
+| In-situ conservation | स्वस्थाने संरक्षण | ਕੁਦਰਤੀ ਥਾਂ ਉੱਤੇ ਸੰਭਾਲ |
+| Ex-situ conservation | बाह्यस्थाने संरक्षण | ਕੁਦਰਤੀ ਆਵਾਸ ਤੋਂ ਬਾਹਰ ਸੰਭਾਲ |
+| Endemic | स्थानिक | ਸਥਾਨਕ (ਕੁਦਰਤੀ ਵੰਡ ਖ਼ਾਸ ਖੇਤਰ ਤੱਕ ਸੀਮਤ) |
+| Endangered | संकटग्रस्त | ਲੋਪ ਦੇ ਖ਼ਤਰੇ ਹੇਠ |
+| Biosphere reserve | जैवमंडल आरक्षित क्षेत्र | ਜੀਵਮੰਡਲ ਰਾਖਵਾਂ ਖੇਤਰ |
+| Asiatic lion | एशियाई सिंह | ਏਸ਼ੀਆਈ ਸ਼ੇਰ |
+| Snow leopard | हिम तेंदुआ | ਬਰਫ਼ਾਨੀ ਚੀਤਾ |
+| Gharial | घड़ियाल | ਘੜਿਆਲ |
+
+GEO-VEG-001 native coverage: CP001–CP012, 648 owning questions, each with explicit Hindi and Punjabi stems, all four canonical options, and explanations. CP013 is the non-owning mastery set rather than an additional owning checkpoint.
