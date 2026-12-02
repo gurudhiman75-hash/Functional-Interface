@@ -304,7 +304,7 @@ export function QuestionStudioCockpitPage() {
   const [search, setSearch] = useState('');
   const [serverSearch, setServerSearch] = useState('');
   const [reviewPageNumber, setReviewPageNumber] = useState(1);
-  const [reviewPageSize, setReviewPageSize] = useState(20);
+  const [reviewPageSize, setReviewPageSize] = useState(50);
   const [reviewSubjectFilter, setReviewSubjectFilter] = useState(ALL);
   const [reviewChapterFilter, setReviewChapterFilter] = useState(ALL);
   const [reviewPackageFilter, setReviewPackageFilter] = useState(ALL);
@@ -314,7 +314,9 @@ export function QuestionStudioCockpitPage() {
   const [selectedIds, setSelectedIds] = useState<Set<string>>(() => new Set());
   const [expandedRuns, setExpandedRuns] = useState<Set<string>>(() => new Set());
   const [expandedItems, setExpandedItems] = useState<Set<string>>(() => new Set());
-  const [focusedReview, setFocusedReview] = useState(true);
+  const [focusedReview, setFocusedReview] = useState(() => {
+    try { return window.localStorage.getItem('qs-review-view') === 'focus'; } catch { return false; }
+  });
   const [focusedIndex, setFocusedIndex] = useState(0);
   const [editingItemId, setEditingItemId] = useState<string | null>(null);
 
@@ -1766,7 +1768,7 @@ export function QuestionStudioCockpitPage() {
           <div className="flex flex-col justify-between gap-3 lg:flex-row lg:items-start"><div><CardTitle className="text-base">Multilingual Review Studio</CardTitle><p className="mt-1 text-xs text-muted-foreground">Review each canonical question once. For released multilingual engines, expand a question to inspect its dedicated Hindi and Punjabi versions side by side with the English source. Parity verification never implies approval. Subject, chapter, status and search are filtered server-side; quality signals are evaluated on the current page.</p></div><div className="flex flex-wrap items-center gap-2">
             <Badge variant="outline">{selectedIds.size} selected</Badge>
             <Button size="sm" type="button" variant={focusedReview?'secondary':'outline'}
-              onClick={()=>{setFocusedReview(v=>!v);setSelectedIds(new Set());}}>
+              onClick={()=>{const next=!focusedReview;setFocusedReview(next);setSelectedIds(new Set());try{window.localStorage.setItem('qs-review-view',next?'focus':'list');}catch{/* private mode */}}}>
               {focusedReview?'Show full queue':'Focus one question'}
             </Button>
           </div></div>
@@ -1810,7 +1812,7 @@ export function QuestionStudioCockpitPage() {
               return <li key={failure.itemId}>{item ? firstText(item.payload, ['stem', 'text'], failure.itemId) : failure.itemId} · {failure.message}</li>;
             })}</ul>
           </div>}
-          <div className="flex items-center gap-3 border-y bg-muted/20 px-4 py-2.5 text-xs text-muted-foreground"><Checkbox checked={allVisibleSelected} onCheckedChange={(checked) => toggleAllVisible(checked === true)} aria-label="Select all visible generated items" /><span>{visibleItemIds.length} visible item(s) across {filteredRuns.length} run(s)</span>{updating && <Loader2 className="ml-auto h-4 w-4 animate-spin" />}</div>
+          <div className="flex items-center gap-3 border-y bg-muted/20 px-4 py-2.5 text-xs text-muted-foreground"><Checkbox checked={allVisibleSelected} onCheckedChange={(checked) => toggleAllVisible(checked === true)} aria-label="Select all visible generated items" /><span>{visibleItemIds.length} visible item(s) across {filteredRuns.length} run(s)</span>{updating && <Loader2 className="ml-auto h-4 w-4 animate-spin" />}</div>{selectedIds.size>0&&canReview&&<div className="fixed inset-x-0 bottom-0 z-30 border-t bg-background/95 p-3 shadow-lg backdrop-blur"><div className="mx-auto flex max-w-5xl flex-wrap items-center gap-2"><Badge variant="outline">{selectedIds.size} selected</Badge><Input value={reason} onChange={(event)=>setReason(event.target.value)} placeholder="Reason (required for Needs fix / Reject)" className="min-w-40 flex-1" /><Button size="sm" onClick={()=>void applyStatus('approved')} disabled={updating||loadingReviewPage||Boolean(revisingItemId)}><CheckCircle2 className="mr-1.5 h-4 w-4" /> Approve</Button><Button size="sm" variant="outline" onClick={()=>void applyStatus('needs_fix')} disabled={updating||loadingReviewPage||Boolean(revisingItemId)}><AlertTriangle className="mr-1.5 h-4 w-4" /> Needs fix</Button><Button size="sm" variant="destructive" onClick={()=>void applyStatus('rejected')} disabled={updating||loadingReviewPage||Boolean(revisingItemId)}><XCircle className="mr-1.5 h-4 w-4" /> Reject</Button></div></div>}
           {focusedReview && focusEntries.length>0 && <div className="flex flex-wrap items-center justify-between gap-3 border-b bg-background p-3">
             <div>
               <p className="text-sm font-semibold">Review question {safeFocusedIndex+1} of {focusEntries.length}</p>
