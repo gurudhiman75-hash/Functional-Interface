@@ -1920,7 +1920,7 @@ function ReviewItem({ item, supportedLanguages, quality, duplicate, selected, ex
                 firstText(item.payload, ['language', 'locale'], 'en').toLowerCase() === 'en' &&
                 (['hi', 'pa'] as const).filter(language=>supportedLanguages.includes(language)).map((language) => (
                   <Button key={language} asChild size="sm" variant="outline">
-                    <Link to={`/settings/languages?questionVersionId=${encodeURIComponent(item.acceptedQuestionVersionId!)}&languageCode=${language}`}>
+                    <Link to={`/settings/languages?questionVersionId=${encodeURIComponent(item.currentApprovedQuestionVersionId ?? item.acceptedQuestionVersionId!)}&languageCode=${language}`}>
                       {language === 'hi' ? 'Add Hindi' : 'Add Punjabi'}
                     </Link>
                   </Button>

@@ -472,6 +472,8 @@ router.get("/review-page", requireAdminPermission("content.generation.read"), as
             i.reviewer_user_id AS "reviewerUserId",
             i.accepted_question_id AS "acceptedQuestionId",
             i.accepted_question_version_id AS "acceptedQuestionVersionId",
+            (SELECT bq.approved_version_id FROM content.questions bq
+              WHERE bq.id = i.accepted_question_id AND bq.deleted_at IS NULL) AS "currentApprovedQuestionVersionId",
             i.created_at AS "createdAt",
             i.updated_at AS "updatedAt",
             v.id AS "versionId",
