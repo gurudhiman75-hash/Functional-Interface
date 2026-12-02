@@ -281,7 +281,7 @@ export const GEO_VEG_NATIVE_REVIEW_V1: Readonly<Record<string, Record<"hi" | "pa
       explanation: "फ्लोरा किसी क्षेत्र या काल के समस्त पादप जीवन को कहते हैं। इसमें कई प्रकार के पौधे शामिल होते हैं।",
     },
     pa: {
-      stem: "ਕਿਸੇ ਖੇਤਰ ਜਾਂ ਕਾਲ ਦੀ ‘ਫਲੋਰਾ’ ਤੋਂ ਕੀ ਭਾਵ ਹੈ?",
+      stem: "‘ਫਲੋਰਾ’ ਸ਼ਬਦ ਦਾ ਕੀ ਅਰਥ ਹੈ?",
       options: {
         "Plants of a particular region or period": "ਕਿਸੇ ਖੇਤਰ ਜਾਂ ਕਾਲ ਦੇ ਪੌਦੇ",
         "Animals of a particular region": "ਕਿਸੇ ਖੇਤਰ ਦੇ ਜੀਵ-ਜੰਤੂ",
