@@ -3,7 +3,9 @@ import { Loader2, Sparkles, Square } from 'lucide-react';
 
 import { showToast } from '@/components/shared/toast';
 import { Button } from '@/components/ui/button';
-import { draftWithLocalModel, listModels, readModel, type LocalDraft } from '@/features/current-affairs/local-ai';
+import { readAiSettings, setupProblem } from '@/features/current-affairs/ai-models';
+import { draftWithAi, type LocalDraft } from '@/features/current-affairs/local-ai';
+import { listModels } from '@/features/current-affairs/ollama';
 import { draftAll, needsDraft, type BatchResult } from '@/features/current-affairs/local-ai-batch';
 import { useDraftFormat } from '@/features/current-affairs/local-ai-format';
 import { getSourceText, type Story } from '@/features/current-affairs/quick-desk-api';
@@ -26,13 +28,14 @@ export function DraftAll({ stories, summaries, disabled, onRunning, apply }: {
     setRunning(true);
     onRunning(true);
     setResults([]);
-    setStatus('Connecting to Ollama…');
     try {
-      const model = readModel().trim();
-      await listModels();
+      const settings = readAiSettings();
+      const problem = setupProblem(settings);
+      if (problem) throw new Error(problem);
+      if (settings.provider === 'ollama') { setStatus('Connecting to Ollama…'); await listModels(); }
       await draftAll(pending, {
         getText: async (url) => (await getSourceText(url)).text,
-        draft: (headline, source) => draftWithLocalModel(model, headline, source, format),
+        draft: (headline, source) => draftWithAi(settings, headline, source, format),
         apply,
         report: (result) => setResults((current) => [...current, result]),
         progress: (position, total) => setStatus(`Drafting ${position} of ${total}…`),
@@ -51,7 +54,7 @@ export function DraftAll({ stories, summaries, disabled, onRunning, apply }: {
   return <div className="space-y-2">
     <div className="flex flex-wrap gap-2">
       <Button size="sm" variant="outline" disabled={disabled || running || pending.length === 0} onClick={() => void start()}>
-        {running ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : <Sparkles className="mr-2 h-4 w-4" />}Draft all with local AI ({pending.length})
+        {running ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : <Sparkles className="mr-2 h-4 w-4" />}Draft all with AI ({pending.length})
       </Button>
       {running ? <Button size="sm" variant="ghost" onClick={() => { stop.current = true; setStatus('Stopping after the current step…'); }}><Square className="mr-2 h-4 w-4" />Stop</Button> : null}
     </div>

@@ -3,8 +3,9 @@ import { Languages, Loader2, Square } from 'lucide-react';
 
 import { showToast } from '@/components/shared/toast';
 import { Button } from '@/components/ui/button';
-import { listModels, readModel } from '@/features/current-affairs/local-ai';
-import { englishOf, isComplete, translateWithLocalModel } from '@/features/current-affairs/local-translate';
+import { readAiSettings, setupProblem } from '@/features/current-affairs/ai-models';
+import { listModels } from '@/features/current-affairs/ollama';
+import { englishOf, isComplete, translateWithAi } from '@/features/current-affairs/local-translate';
 import { TRANSLATIONS, type Story, type StoryText, type Translation } from '@/features/current-affairs/quick-desk-api';
 
 type Job = { story: Story; language: Translation };
@@ -27,13 +28,15 @@ export function TranslateAll({ stories, disabled, onRunning, apply }: {
     setRunning(true); onRunning(true); setSkipped([]);
     let failures = 0;
     try {
-      const model = readModel().trim();
-      await listModels();
+      const settings = readAiSettings();
+      const problem = setupProblem(settings);
+      if (problem) throw new Error(problem);
+      if (settings.provider === 'ollama') await listModels();
       for (const [index, { story, language }] of jobs.entries()) {
         if (stop.current) break;
         setStatus(`Translating ${index + 1} of ${jobs.length}…`);
         try {
-          const { translated, missing } = await translateWithLocalModel(model, story, language);
+          const { translated, missing } = await translateWithAi(settings, story, language);
           if (stop.current) break;
           apply(story.id, language, translated);
           failures = 0;
@@ -53,7 +56,7 @@ export function TranslateAll({ stories, disabled, onRunning, apply }: {
   return <div className="space-y-2">
     <div className="flex flex-wrap gap-2">
       <Button size="sm" variant="outline" disabled={disabled || running || jobs.length === 0} onClick={() => void start()}>
-        {running ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : <Languages className="mr-2 h-4 w-4" />}Translate all with local AI ({jobs.length})
+        {running ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : <Languages className="mr-2 h-4 w-4" />}Translate all with AI ({jobs.length})
       </Button>
       {running ? <Button size="sm" variant="ghost" onClick={() => { stop.current = true; setStatus('Stopping after the current step…'); }}><Square className="mr-2 h-4 w-4" />Stop</Button> : null}
     </div>

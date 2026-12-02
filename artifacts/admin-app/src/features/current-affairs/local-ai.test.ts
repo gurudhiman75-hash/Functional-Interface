@@ -1,6 +1,7 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 
-import { buildPrompt, draftWithLocalModel, inventedFigures, listModels, parseDraft } from './local-ai';
+import { buildPrompt, draftWithAi, inventedFigures, parseDraft } from './local-ai';
+import { listModels } from './ollama';
 
 const mcq = { question: 'Q?', options: ['a', 'b', 'c', 'd'], answer: 1, explanation: 'e' };
 const reply = JSON.stringify({ whyInNews: 'News of 2026.', keyPoints: ['Rate is 6.5 per cent', ''], background: '', examRelevance: 'Economy.', mcqs: [mcq, { ...mcq, answer: 7 }, { ...mcq, options: ['a', 'a', 'b', 'c'] }] });
@@ -25,7 +26,7 @@ describe('local AI drafting', () => {
   it('calls the model on this computer', async () => {
     const fetchMock = vi.fn().mockResolvedValue(new Response(JSON.stringify({ message: { content: reply } })));
     vi.stubGlobal('fetch', fetchMock);
-    const result = await draftWithLocalModel('m', 'Head', 'In 2026 the rate is 6.5 per cent.');
+    const result = await draftWithAi({ provider: 'ollama', model: 'm', apiKey: '', punjabiModel: '' }, 'Head', 'In 2026 the rate is 6.5 per cent.');
     expect(fetchMock.mock.calls[0]![0]).toBe('http://localhost:11434/api/chat');
     expect(result.invented).toEqual([]);
   });

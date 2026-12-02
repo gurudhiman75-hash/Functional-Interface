@@ -1,5 +1,7 @@
 // Translates a finished English story into Hindi or Punjabi with the local model.
-import { call, readPunjabiModel } from './local-ai';
+import { generateJson } from './ai-client';
+import type { AiSettings } from './ai-models';
+import { call } from './ollama';
 import type { Mcq, Story, StoryText, Translation } from './quick-desk-api';
 
 const NAMES: Record<Translation, string> = { hi: 'Hindi (Devanagari script)', pa: 'Punjabi (Gurmukhi script)' };
@@ -118,24 +120,14 @@ export async function translateByPiece(model: string, english: StoryText, langua
   };
 }
 
-export async function translateWithLocalModel(model: string, story: Story, language: Translation) {
+/** Hosted and general local models translate the whole story in one JSON call. */
+export async function translateWithAi(settings: AiSettings, story: Story, language: Translation) {
   const english = englishOf(story);
-  const dedicated = language === 'pa' ? readPunjabiModel().trim() : '';
-  if (dedicated) {
-    const translated = await translateByPiece(dedicated, english, language);
-    if (!translated.title) throw new Error('The translation had no headline. Try again.');
-    return { translated, missing: missingFigures(english, translated) };
-  }
-  const result = await call<{ message?: { content?: string } }>('/api/chat', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      model, stream: false, think: false, format: schemaFor(english),
-      options: { temperature: 0, num_ctx: 8192 },
-      messages: [{ role: 'user', content: buildTranslationPrompt(english, language) }],
-    }),
-  }, 300_000);
-  const translated = parseTranslation(westernDigits(result.message?.content ?? ''), english);
+  // A dedicated Punjabi model is an Ollama setting; hosted models use the normal path.
+  const dedicated = language === 'pa' && settings.provider === 'ollama' ? settings.punjabiModel.trim() : '';
+  const translated = dedicated
+    ? await translateByPiece(dedicated, english, language)
+    : parseTranslation(westernDigits(await generateJson(settings, { prompt: buildTranslationPrompt(english, language), schema: schemaFor(english), timeout: 300_000 })), english);
   if (!translated.title) throw new Error('The translation had no headline. Try again.');
   return { translated, missing: missingFigures(english, translated) };
 }
