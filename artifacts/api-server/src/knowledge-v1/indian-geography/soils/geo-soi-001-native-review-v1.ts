@@ -1,5 +1,21 @@
+import { GEO_SOI_NATIVE_CP012_V1 } from "./geo-soi-001-native-cp012-v1";
+import { GEO_SOI_NATIVE_CP011_V1 } from "./geo-soi-001-native-cp011-v1";
+import { GEO_SOI_NATIVE_CP010_V1 } from "./geo-soi-001-native-cp010-v1";
+import { GEO_SOI_NATIVE_CP009_V1 } from "./geo-soi-001-native-cp009-v1";
+import { GEO_SOI_NATIVE_CP008_V1 } from "./geo-soi-001-native-cp008-v1";
+import { GEO_SOI_NATIVE_CP007_V1 } from "./geo-soi-001-native-cp007-v1";
+import { GEO_SOI_NATIVE_CP006_V1 } from "./geo-soi-001-native-cp006-v1";
+import { GEO_SOI_NATIVE_CP005_V1 } from "./geo-soi-001-native-cp005-v1";
 type Fields = Readonly<{stem:string;options:Readonly<Record<string,string>>;explanation:string}>;
 export const GEO_SOI_NATIVE_REVIEW_V1: Readonly<Record<string,Readonly<Record<"hi"|"pa",Fields>>>> = {
+  ...GEO_SOI_NATIVE_CP012_V1,
+  ...GEO_SOI_NATIVE_CP011_V1,
+  ...GEO_SOI_NATIVE_CP010_V1,
+  ...GEO_SOI_NATIVE_CP009_V1,
+  ...GEO_SOI_NATIVE_CP008_V1,
+  ...GEO_SOI_NATIVE_CP007_V1,
+  ...GEO_SOI_NATIVE_CP006_V1,
+  ...GEO_SOI_NATIVE_CP005_V1,
   "GEO-SOI-001-CP004-Q001": {
     "hi": {
       "stem": "लाल और पीली मिट्टी सामान्यतः किस मूल चट्टान से विकसित होती है?",
@@ -735,7 +751,7 @@ export const GEO_SOI_NATIVE_REVIEW_V1: Readonly<Record<string,Readonly<Record<"h
         "Lakshadweep, Andaman reefs and Thar dunes only": "केवल लक्षद्वीप, अंडमान प्रवाल भित्तियाँ और थार टीले",
         "Kashmir snowfields, Ladakh and Siachen only": "केवल कश्मीर हिमक्षेत्र, लद्दाख और सियाचिन"
       },
-      "explanation": "पहले समूह के क्षेत्र लाल-पीली मिट्टी के मानक वितरण से मेल खाते हैं।"
+      "explanation": "ओडिशा, छत्तीसगढ़ और मध्य गंगा मैदान के दक्षिणी भागों में लाल–पीली मिट्टी मिलती है।"
     },
     "pa": {
       "stem": "ਕਿਹੜੇ ਸਮੂਹ ਵਿੱਚ ਲਾਲ-ਪੀਲੀ ਮਿੱਟੀ ਦੇ ਮੰਨੇ ਹੋਏ ਖੇਤਰ ਹਨ?",
@@ -745,7 +761,7 @@ export const GEO_SOI_NATIVE_REVIEW_V1: Readonly<Record<string,Readonly<Record<"h
         "Lakshadweep, Andaman reefs and Thar dunes only": "ਸਿਰਫ਼ ਲਕਸ਼ਦੀਪ, ਅੰਡਮਾਨ ਦੀਆਂ ਮੂੰਗੇ ਦੀਆਂ ਚੱਟਾਨਾਂ ਅਤੇ ਥਾਰ ਟਿੱਬੇ",
         "Kashmir snowfields, Ladakh and Siachen only": "ਸਿਰਫ਼ ਕਸ਼ਮੀਰ ਦੇ ਬਰਫ਼ੀਲੇ ਖੇਤਰ, ਲੱਦਾਖ ਅਤੇ ਸਿਆਚਿਨ"
       },
-      "explanation": "ਪਹਿਲੇ ਸਮੂਹ ਦੇ ਖੇਤਰ ਲਾਲ-ਪੀਲੀ ਮਿੱਟੀ ਦੀ ਮਿਆਰੀ ਵੰਡ ਨਾਲ ਮੇਲ ਖਾਂਦੇ ਹਨ।"
+      "explanation": "ਓਡੀਸ਼ਾ, ਛੱਤੀਸਗੜ੍ਹ ਅਤੇ ਮੱਧ ਗੰਗਾ ਮੈਦਾਨ ਦੇ ਦੱਖਣੀ ਹਿੱਸਿਆਂ ਵਿੱਚ ਲਾਲ–ਪੀਲੀ ਮਿੱਟੀ ਮਿਲਦੀ ਹੈ।"
     }
   },
   "GEO-SOI-001-CP004-Q035": {
@@ -1109,7 +1125,7 @@ export const GEO_SOI_NATIVE_REVIEW_V1: Readonly<Record<string,Readonly<Record<"h
         "Basaltic clay, self-ploughing and cotton as the only clues": "केवल बेसाल्टी चिकनी मिट्टी, स्वतः जुताई और कपास के संकेत",
         "Desert dunes, high salinity and no iron": "मरुस्थलीय टीले, अधिक लवणता और लोहे का अभाव"
       },
-      "explanation": "पहला संयोजन इस मिट्टी की उत्पत्ति, जलवायु और रंग साथ पहचानता है।"
+      "explanation": "लाल–पीली मिट्टी कम वर्षा वाले क्षेत्रों की क्रिस्टलीय चट्टानों पर बनती है और इसका रंग लौह से जुड़ा है।"
     },
     "pa": {
       "stem": "ਕਿਹੜਾ ਸੁਮੇਲ ਲਾਲ ਅਤੇ ਪੀਲੀ ਮਿੱਟੀ ਦੀ ਸਹੀ ਪਛਾਣ ਹੈ?",
@@ -1119,7 +1135,7 @@ export const GEO_SOI_NATIVE_REVIEW_V1: Readonly<Record<string,Readonly<Record<"h
         "Basaltic clay, self-ploughing and cotton as the only clues": "ਸਿਰਫ਼ ਬਸਾਲਟੀ ਚੀਕਣੀ ਮਿੱਟੀ, ਆਪਣੇ ਆਪ ਵਾਹੀ ਅਤੇ ਕਪਾਹ ਦੇ ਸੰਕੇਤ",
         "Desert dunes, high salinity and no iron": "ਮਾਰੂਥਲੀ ਟਿੱਬੇ, ਵੱਧ ਖਾਰਾਪਣ ਅਤੇ ਲੋਹੇ ਦਾ ਅਭਾਵ"
       },
-      "explanation": "ਪਹਿਲਾ ਸੁਮੇਲ ਇਸ ਮਿੱਟੀ ਦੀ ਉਤਪੱਤੀ, ਜਲਵਾਯੂ ਅਤੇ ਰੰਗ ਇਕੱਠੇ ਪਛਾਣਦਾ ਹੈ।"
+      "explanation": "ਲਾਲ–ਪੀਲੀ ਮਿੱਟੀ ਘੱਟ ਮੀਂਹ ਵਾਲੇ ਖੇਤਰਾਂ ਦੀਆਂ ਕ੍ਰਿਸਟਲੀ ਚੱਟਾਨਾਂ ਉੱਤੇ ਬਣਦੀ ਹੈ ਅਤੇ ਇਸ ਦਾ ਰੰਗ ਲੋਹੇ ਨਾਲ ਜੁੜਿਆ ਹੈ।"
     }
   },
   "GEO-SOI-001-CP004-Q052": {

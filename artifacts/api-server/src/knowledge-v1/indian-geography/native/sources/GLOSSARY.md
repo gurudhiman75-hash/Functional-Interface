@@ -350,4 +350,23 @@ GEO-VEG-001 native coverage: CP001–CP012, 648 owning questions, each with expl
 | Red loamy soil | लाल दोमट मिट्टी | ਲਾਲ ਦੋਮਟ ਮਿੱਟੀ |
 | Piedmont | तलहटी | ਪਹਾੜ ਦੇ ਪੈਰਾਂ ਵਾਲੀ ਪੱਟੀ |
 
-Native editorial coverage: pre-existing exact CP001–CP003 (162 questions), plus CP004 (54 explicit keyed records). CP005–CP012 remain pending; phrase-replacement output is not native review evidence.
+Native editorial coverage: CP001–CP012, all 648 owning questions. Pre-existing exact CP001–CP003 contain 162 questions; CP004–CP012 add 486 explicit records keyed by canonical English options. All owning checkpoints have native Hindi and Punjabi stems, four options and explanations. CP013 is non-owning mastery material. The native-review audit requires zero pending owning questions by default.
+
+| English | Hindi | Punjabi |
+| --- | --- | --- |
+| Laterite soil | लैटेराइट मिट्टी | ਲੈਟਰਾਈਟ ਮਿੱਟੀ |
+| Arid soil | शुष्क मिट्टी | ਖ਼ੁਸ਼ਕ ਮਿੱਟੀ |
+| Forest soil | वन मिट्टी | ਜੰਗਲੀ ਮਿੱਟੀ |
+| Leaching | निक्षालन | ਧੁਲਾਈ (ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥਾਂ ਦਾ ਰਿਸਦੇ ਪਾਣੀ ਨਾਲ ਹਟਣਾ) |
+| Saline | लवणीय | ਲੂਣੀ |
+| Acidic | अम्लीय | ਤੇਜ਼ਾਬੀ |
+| Clayey | चिकनी | ਚੀਕਣੀ |
+| Soil erosion | मृदा अपरदन | ਮਿੱਟੀ ਦਾ ਖੁਰਨ |
+| Gully erosion | अवनालिका अपरदन | ਡੂੰਘੇ ਨਾਲਿਆਂ ਵਾਲਾ ਖੁਰਨ |
+| Sheet erosion | परत अपरदन | ਪਰਤੀ ਖੁਰਨ |
+| Contour ploughing | समोच्च जुताई | ਸਮ-ਉਚਾਈ ਰੇਖਾਵਾਂ ਅਨੁਸਾਰ ਵਾਹੀ |
+| Terrace cultivation | सीढ़ीदार खेती | ਪੌੜੀਦਾਰ ਖੇਤੀ |
+| Strip cropping | पट्टीदार खेती | ਪੱਟੀਦਾਰ ਖੇਤੀ |
+| Shelter belts | रक्षक वृक्ष-पट्टियाँ | ਰੁੱਖਾਂ ਦੀਆਂ ਰੱਖਿਆ ਪੱਟੀਆਂ |
+| Overgrazing | अतिचारण | ਹੱਦੋਂ ਵੱਧ ਚਰਾਈ |
+| Deccan | दक्कन | ਦੱਕਣ |

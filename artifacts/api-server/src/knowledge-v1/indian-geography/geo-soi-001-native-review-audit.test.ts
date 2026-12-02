@@ -15,6 +15,7 @@ for (const q of corpus) {
     assert.equal(version.stem, source.stem);
     assert.equal(version.explanation, source.explanation);
     assert.deepEqual(version.options, q.options.map(option => source.options[option]));
+    assert.doesNotMatch(version.explanation, /(?:पहला (?:विकल्प|समूह|क्रम|संयोजन|युग्म|मेल)|पहले (?:विकल्प|समूह)|ਪਹਿਲਾ (?:ਵਿਕਲਪ|ਸਮੂਹ|ਕ੍ਰਮ|ਸੁਮੇਲ|ਜੋੜਾ|ਮੇਲ)|ਪਹਿਲੇ (?:ਵਿਕਲਪ|ਸਮੂਹ))/, `${q.questionId}/${language} explanation depends on shuffled position`);
     assert.equal(new Set(version.options).size, 4, `${q.questionId}/${language} duplicate options`);
     assert.equal(version.canonicalAnswer, version.options[q.correctIndex]);
     for (const field of [version.stem, ...version.options, version.explanation]) {
@@ -26,4 +27,5 @@ for (const q of corpus) {
 }
 assert.equal(reviewedIds.size, 0, "Soils review contains IDs outside the owning corpus");
 console.log(JSON.stringify({scope:"GEO-SOI-001",canonicalQuestionCount:corpus.length,existingExactCp001Cp003:162,newNativeReviewCount:Object.keys(GEO_SOI_NATIVE_REVIEW_V1).length,nativeReviewCount:corpus.length-pending.length,nativeReviewPending:pending.length,qualityReadyForFreeze:pending.length===0}, null, 2));
-if (process.argv.includes("--require-complete-native-review")) assert.equal(pending.length, 0, "Finish Soils native review before declaring completion");
+assert.equal(pending.length, 0, "Complete native Soils coverage is required");
+assert.equal(Object.keys(GEO_SOI_NATIVE_REVIEW_V1).length, 486, "CP004–CP012 require 54 native records per checkpoint");
