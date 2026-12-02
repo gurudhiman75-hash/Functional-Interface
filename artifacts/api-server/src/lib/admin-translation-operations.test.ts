@@ -148,3 +148,21 @@ test("localized LaTeX math labels are not treated as immutable runtime placehold
   assert.ok(evaluateTranslationQuality({source,target:changedNumber,languageCode:"hi"})
     .issues.some(issue=>issue.code==="PROTECTED_TOKEN_MISSING"));
 });
+
+test("number grouping and digit script do not count as different values", () => {
+  const en = { ...source, options: [
+    { key: "A", text: "₹44500", sortOrder: 1 }, { key: "B", text: "₹40600", sortOrder: 2 },
+    { key: "C", text: "₹40400", sortOrder: 3 }, { key: "D", text: "₹40500", sortOrder: 4 },
+  ] };
+  const hi = (a: string, b: string) => ({ ...target, stem: "औसत वेतन ₹45,000 है।", explanation: "उत्तर ₹40500 है।", options: [
+    { key: "A", text: a, sortOrder: 1 }, { key: "B", text: b, sortOrder: 2 },
+    { key: "C", text: "₹40400", sortOrder: 3 }, { key: "D", text: "₹40500", sortOrder: 4 },
+  ] });
+  const missing = (t: ReturnType<typeof hi>) => evaluateTranslationQuality({
+    source: { ...en, stem: "Average is ₹45000.", explanation: "Answer is ₹40,500." }, target: t, languageCode: "hi",
+  }).issues.some((issue) => issue.code === "PROTECTED_TOKEN_MISSING");
+  assert.equal(missing(hi("₹44,500", "₹40600")), false);
+  assert.equal(missing(hi("₹४४५००", "₹40600")), false);
+  assert.equal(missing(hi("₹44,500", "₹40,600")), false);
+  assert.equal(missing(hi("₹44,600", "₹40600")), true);
+});
