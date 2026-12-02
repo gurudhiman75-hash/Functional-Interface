@@ -1,3 +1,7 @@
+import { GEO_VEG_NATIVE_CP008_V1 } from "./geo-veg-001-native-cp008-v1";
+import { GEO_VEG_NATIVE_CP007_V1 } from "./geo-veg-001-native-cp007-v1";
+import { GEO_VEG_NATIVE_CP006_V1 } from "./geo-veg-001-native-cp006-v1";
+import { GEO_VEG_NATIVE_CP005_V1 } from "./geo-veg-001-native-cp005-v1";
 import { GEO_VEG_NATIVE_CP004_V1 } from "./geo-veg-001-native-cp004-v1";
 import { GEO_VEG_NATIVE_CP003_V1 } from "./geo-veg-001-native-cp003-v1";
 import { GEO_VEG_NATIVE_CP002_V1 } from "./geo-veg-001-native-cp002-v1";
@@ -9,6 +13,10 @@ type LocalizedFields = {
 };
 
 export const GEO_VEG_NATIVE_REVIEW_V1: Readonly<Record<string, Record<"hi" | "pa", LocalizedFields>>> = {
+  ...GEO_VEG_NATIVE_CP008_V1,
+  ...GEO_VEG_NATIVE_CP007_V1,
+  ...GEO_VEG_NATIVE_CP006_V1,
+  ...GEO_VEG_NATIVE_CP005_V1,
   ...GEO_VEG_NATIVE_CP002_V1,
   ...GEO_VEG_NATIVE_CP003_V1,
   ...GEO_VEG_NATIVE_CP004_V1,

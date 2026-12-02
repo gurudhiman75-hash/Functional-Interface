@@ -300,3 +300,20 @@
 | Acacia | कीकर | ਕਿੱਕਰ |
 | Deodar | देवदार | ਦਿਆਰ |
 | Water-holding capacity | जलधारण क्षमता | ਪਾਣੀ ਸੰਭਾਲਣ ਦੀ ਸਮਰੱਥਾ |
+
+### Montane and tidal habitats
+
+| English | Hindi | Punjabi |
+| --- | --- | --- |
+| Altitudinal zonation | ऊँचाई के अनुसार क्षेत्रीकरण | ਉਚਾਈ ਅਨੁਸਾਰ ਪੱਟੀਬੰਦੀ |
+| Temperate coniferous forest | शीतोष्ण शंकुधारी वन | ਸਮਸ਼ੀਤੋਸ਼ਣ ਸ਼ੰਕੂਧਾਰੀ ਜੰਗਲ |
+| Tree line | वृक्ष-रेखा | ਰੁੱਖ-ਰੇਖਾ |
+| Growing season | वृद्धि का मौसम | ਵਧਣ ਦਾ ਮੌਸਮ |
+| Breathing roots | श्वसन जड़ें | ਸਾਹ ਲੈਣ ਵਾਲੀਆਂ ਜੜ੍ਹਾਂ |
+| Waterlogging | जलभराव | ਪਾਣੀ ਦਾ ਭਰਾਅ |
+| Brackish water | खारे-मीठे पानी का मिश्रण | ਖਾਰੇ-ਮਿੱਠੇ ਪਾਣੀ ਦਾ ਮਿਸ਼ਰਣ |
+| Mudflat | पंक-मैदान | ਚਿੱਕੜ-ਮੈਦਾਨ |
+| Sundari | सुंदरी | ਸੁੰਦਰੀ |
+| Pine | चीड़ | ਚੀੜ |
+| Juniper | जूनिपर | ਜੂਨੀਪਰ |
+| Birch | बर्च | ਬਰਚ |
