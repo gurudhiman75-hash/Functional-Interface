@@ -279,3 +279,24 @@
 | Cross-equatorial flow | भूमध्य रेखा पार प्रवाह | ਭੂ-ਮੱਧ ਰੇਖਾ ਪਾਰ ਵਹਾਅ |
 | Coriolis deflection | कोरिऑलिस विक्षेपण | ਕੋਰੀਓਲਿਸ ਵਿਕਸ਼ੇਪਣ |
 | Land–sea pressure gradient | स्थल-समुद्र वायुदाब-ढाल | ਧਰਤੀ-ਸਮੁੰਦਰ ਦਬਾਅ-ਢਲਾਣ |
+
+## GEO-VEG-001 — forest terminology
+
+| English | Hindi | Punjabi |
+| --- | --- | --- |
+| Tropical evergreen forest | उष्णकटिबंधीय सदाबहार वन | ਗਰਮ ਖੰਡੀ ਸਦਾਬਹਾਰ ਜੰਗਲ |
+| Semi-evergreen forest | अर्ध-सदाबहार वन | ਅਰਧ-ਸਦਾਬਹਾਰ ਜੰਗਲ |
+| Moist deciduous forest | आर्द्र पर्णपाती वन | ਸਿੱਲ੍ਹਾ ਪਤਝੜੀ ਜੰਗਲ |
+| Dry deciduous forest | शुष्क पर्णपाती वन | ਖ਼ੁਸ਼ਕ ਪਤਝੜੀ ਜੰਗਲ |
+| Thorn scrub | कंटीली झाड़ियाँ | ਕੰਡਿਆਲੀਆਂ ਝਾੜੀਆਂ |
+| Canopy | पर्णावरण | ਰੁੱਖਾਂ ਦਾ ਛੱਤਰ |
+| Seasonal leaf fall | मौसमी पर्णपात | ਮੌਸਮੀ ਪਤਝੜ |
+| Windward slope | पवनाभिमुख ढाल | ਹਵਾ ਵਾਲੇ ਪਾਸੇ ਦੀ ਢਲਾਣ |
+| Leeward slope | पवनविमुख ढाल | ਹਵਾ ਦੇ ਉਲਟ ਪਾਸੇ ਦੀ ਢਲਾਣ |
+| Rain shadow | वृष्टिछाया | ਵਰਖਾ-ਛਾਂ |
+| Teak | सागौन | ਸਾਗਵਾਨ |
+| Shisham | शीशम | ਟਾਹਲੀ |
+| Ebony | आबनूस | ਆਬਨੂਸ |
+| Acacia | कीकर | ਕਿੱਕਰ |
+| Deodar | देवदार | ਦਿਆਰ |
+| Water-holding capacity | जलधारण क्षमता | ਪਾਣੀ ਸੰਭਾਲਣ ਦੀ ਸਮਰੱਥਾ |

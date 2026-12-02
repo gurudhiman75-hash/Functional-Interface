@@ -1,3 +1,7 @@
+import { GEO_VEG_NATIVE_CP004_V1 } from "./geo-veg-001-native-cp004-v1";
+import { GEO_VEG_NATIVE_CP003_V1 } from "./geo-veg-001-native-cp003-v1";
+import { GEO_VEG_NATIVE_CP002_V1 } from "./geo-veg-001-native-cp002-v1";
+
 type LocalizedFields = {
   stem: string;
   options: Readonly<Record<string, string>>;
@@ -5,6 +9,9 @@ type LocalizedFields = {
 };
 
 export const GEO_VEG_NATIVE_REVIEW_V1: Readonly<Record<string, Record<"hi" | "pa", LocalizedFields>>> = {
+  ...GEO_VEG_NATIVE_CP002_V1,
+  ...GEO_VEG_NATIVE_CP003_V1,
+  ...GEO_VEG_NATIVE_CP004_V1,
   "GEO-VEG-001-CP001-Q001": {
     hi: {
       stem: "प्राकृतिक वनस्पति की सबसे सही परिभाषा कौन-सी है?",
