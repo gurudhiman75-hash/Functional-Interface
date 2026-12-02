@@ -71,7 +71,9 @@ export function CurrentAffairsQuickDeskPage() {
       setError(null);
       if (replaceStories) {
         const local = readLocalDraft(date, result.revision);
-        setEditor({ date, stories: local ?? result.stories, dirty: Boolean(local), revision: result.revision });
+        // Stories saved before a field existed (tags, background) must not crash the page.
+        const complete = (list: Story[]) => list.map((story) => ({ ...emptyStory(), ...story, tags: { ...emptyStory().tags, ...story.tags }, categories: story.categories ?? [] }));
+        setEditor({ date, stories: complete(local ?? result.stories), dirty: Boolean(local), revision: result.revision });
         setHistory(null);
       }
     } catch (caught) {
