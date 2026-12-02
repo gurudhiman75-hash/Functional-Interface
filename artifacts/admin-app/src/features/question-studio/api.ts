@@ -28,6 +28,7 @@ export interface QuestionStudioItem {
   reviewerUserId: string | null;
   acceptedQuestionId: string | null;
   acceptedQuestionVersionId: string | null;
+  currentApprovedQuestionVersionId?: string | null;
   createdAt: string;
   updatedAt: string;
   versionId: string | null;

@@ -224,6 +224,7 @@ router.post(
           q.approved_version_id::text AS "approvedVersionId",
           q.published_version_id::text AS "publishedVersionId",
           qv.answer_model AS "answerModel",
+          qv.version_number AS "versionNumber",
           qv.stem,
           qv.explanation,
           COALESCE(json_agg(json_build_object(
@@ -233,7 +234,7 @@ router.post(
           giv.payload
         FROM content.question_versions qv
         JOIN content.questions q ON q.id=qv.question_id
-        JOIN content.generation_run_items gi ON gi.accepted_question_version_id=qv.id
+        JOIN content.generation_run_items gi ON gi.accepted_question_id=q.id
         JOIN content.generation_item_versions giv
           ON giv.generation_item_id=gi.id
           AND giv.version_number=gi.current_version_number
@@ -287,9 +288,17 @@ router.post(
         options: sourceOptions.map(option=>option.text),correctIndex,
       };
       let en, localized;
+      // An edited (version 2+) bank question no longer matches the generator's
+      // English. The draft is still regenerated from the saved seed and the
+      // reviewer compares it with the revised English; the answer key must match.
+      let sourceRevised=false;
       try {
         en=await nativeLocalizedQuestion(source.payload,"en");
-        assertNativeEnglishSourceParity(canonical,en);
+        try { assertNativeEnglishSourceParity(canonical,en); }
+        catch (parityError) {
+          if (Number(source.versionNumber)<=1) throw parityError;
+          sourceRevised=true;
+        }
         localized=await nativeLocalizedQuestion(source.payload,languageCode as "hi"|"pa");
         assertNativeLocalizedAnswerParity(canonical,localized);
       } catch (cause) {
@@ -309,7 +318,8 @@ router.post(
       });
       res.setHeader("Cache-Control","no-store");
       res.json({ questionVersionId,languageCode,draft,quality,saved:false,approved:false,
-        source:"NATIVE_RELEASED_LOCALIZATION" });
+        source:"NATIVE_RELEASED_LOCALIZATION",sourceRevised,
+        ...(sourceRevised?{notice:"English was edited after this draft was generated. Compare every line and number with the revised English before approving."}:{}) });
     } catch(error) { sendError(res,error,"Unable to load existing localization"); }
   },
 );

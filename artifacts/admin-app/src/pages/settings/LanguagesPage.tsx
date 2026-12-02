@@ -253,7 +253,7 @@ export function LanguagesPage() {
         !['hi', 'pa'].includes(linkedLanguageCode)) return;
     let active = true;
     setQuestionBusy(true);
-    void getQuestionTranslation(linkedQuestionVersionId, linkedLanguageCode).then((detail) => {
+    void getQuestionTranslation(linkedQuestionVersionId, linkedLanguageCode).then(async (detail) => {
       if (!active) return;
       const source = detail.source;
       const target = detail.target;
@@ -298,6 +298,21 @@ export function LanguagesPage() {
         : source.options.map(({ key, sortOrder }) => ({ key, text: '', sortOrder })));
       setQuestionTranslator(target?.translatorUserId ?? '');
       setQuestionReviewer(target?.reviewerUserId ?? '');
+      // No saved translation yet: prefill an unsaved draft from the released
+      // localization so the reviewer compares instead of typing from scratch.
+      if (!target) {
+        try {
+          const suggestion = await loadExistingLinkedLocalization(
+            linkedQuestionVersionId, linkedLanguageCode as 'hi' | 'pa');
+          if (!active) return;
+          setStem(suggestion.draft.stem);
+          setExplanation(suggestion.draft.explanation);
+          setOptions(suggestion.draft.options.map(({ key, text, sortOrder }) => ({ key, text, sortOrder })));
+          setQuestionReason('Draft prefilled from the released localization; reviewed against the English source');
+          showToast.info('Draft prefilled — not saved',
+            suggestion.notice ?? `Check every line and number against the English. ${suggestion.quality.errorCount} automatic blocker(s).`);
+        } catch { /* no verified draft available: the empty form stays usable */ }
+      }
     }).catch((error: unknown) => {
       if (active) showToast.error('Linked translation unavailable', error instanceof Error ? error.message : 'Unable to open linked translation.');
     }).finally(() => { if (active) setQuestionBusy(false); });

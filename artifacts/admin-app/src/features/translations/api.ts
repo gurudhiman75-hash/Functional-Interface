@@ -349,6 +349,8 @@ export function loadExistingLinkedLocalization(questionVersionId: string, langua
     saved: false;
     approved: false;
     source: 'NATIVE_RELEASED_LOCALIZATION';
+    sourceRevised?: boolean;
+    notice?: string;
   }>(
     `/admin/translations/questions/${encodeURIComponent(questionVersionId)}/languages/${encodeURIComponent(languageCode)}/existing-localization`,
     { method: 'POST', body: JSON.stringify({}) },
