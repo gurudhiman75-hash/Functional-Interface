@@ -196,7 +196,20 @@ function normalizedComparable(value: string): string {
     .trim();
 }
 
-function protectedTokens(value: string): string[] {
+function asciiDigits(value: string): string {
+  return value
+    .replace(/[\u0966-\u096F]/g, (digit) => String(digit.charCodeAt(0) - 0x0966))
+    .replace(/[\u0A66-\u0A6F]/g, (digit) => String(digit.charCodeAt(0) - 0x0A66));
+}
+
+// 44,500 / 4,45,000 / 44500 are the same value; only the thousands grouping differs.
+function withoutThousandsGrouping(token: string): string {
+  const match = /^(\d{1,3}(?:,\d{2,3})*,\d{3})(?![\d,])(.*)$/s.exec(token);
+  return match ? match[1].replace(/,/g, "") + match[2] : token;
+}
+
+function protectedTokens(rawValue: string): string[] {
+  const value = asciiDigits(rawValue);
   // LaTeX uses braces for math grouping and translatable words:
   // \(20\,\text{kg}\) -> \(20\,\text{किग्रा}\) is valid localization.
   // Do not confuse those braces with runtime placeholders like {studentId}
@@ -207,7 +220,7 @@ function protectedTokens(value: string): string[] {
     .replace(/\\(?:text|mathrm|operatorname|textbf|textrm|mathbf|mathit)\{[^{}]*\}/g,
       (label) => label.replace(/[{}]/g, " "));
   const matches = withoutMathBraces.match(/\{\{[^{}]+\}\}|\{[^{}]+\}|\b\d+(?:[.,]\d+)*(?:%|°|₹|rs\.?|km|kg|m|cm|hr|hrs|min|mins|sec|secs)?\b/gi) ?? [];
-  return matches.map((token) => normalizedComparable(token)).sort();
+  return matches.map((token) => normalizedComparable(withoutThousandsGrouping(token))).sort();
 }
 
 function tokenDifference(source: string[], target: string[]): { missing: string[]; extra: string[] } {
