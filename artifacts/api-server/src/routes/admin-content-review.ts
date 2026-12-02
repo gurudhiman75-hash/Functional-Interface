@@ -147,6 +147,10 @@ router.get(
          AND pv.version_number = i.current_version_number - 1
         WHERE i.accepted_question_id IS NULL
           AND r.status <> 'cancelled'::generation_run_status
+          -- Current Affairs questions are reviewed in the Current Affairs module.
+          AND NOT EXISTS (
+            SELECT 1 FROM content.current_affairs_question_links link WHERE link.generation_item_id = i.id
+          )
         ORDER BY i.updated_at DESC, r.created_at DESC, i.item_number
         LIMIT 3000
       `;
