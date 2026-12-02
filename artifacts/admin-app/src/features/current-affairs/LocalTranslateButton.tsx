@@ -19,10 +19,11 @@ export function LocalTranslateButton({ story, language, disabled, apply }: {
       const problem = setupProblem(settings);
       if (problem) { showToast.error('AI model not ready', problem); return; }
       setBusy(true);
-      translateWithAi(settings, story, language).then(({ translated, missing }) => {
+      translateWithAi(settings, story, language).then(({ translated, missing, wrongScript }) => {
         apply(translated);
         setWarnings([
           'Translated. Have a Hindi or Punjabi reader check every line before approving.',
+          ...(wrongScript.length ? [`Words in the wrong script, fix them: ${wrongScript.join(', ')}`] : []),
           ...(missing.length ? [`Check these figures, missing from the translation: ${missing.join(', ')}`] : []),
         ]);
       }).catch((error) => showToast.error('Translation failed', error instanceof Error ? error.message : 'Unknown error'))

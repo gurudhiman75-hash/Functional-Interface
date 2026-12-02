@@ -24,3 +24,13 @@ describe('text clean-up', () => {
     expect(buildTranslationPrompt(emptyText(), 'hi')).toMatch(/Do not put English words in brackets/);
   });
 });
+
+describe('wrong script check', () => {
+  it('finds Devanagari words in Punjabi and Gurmukhi words in Hindi, but not the shared danda', async () => {
+    const { wrongScriptWords } = await import('./local-translate');
+    const base = emptyText();
+    expect(wrongScriptWords({ ...base, title: 'ਮਿਆਦ अवधि ਲਈ।' }, 'pa')).toEqual(['अवधि']);
+    expect(wrongScriptWords({ ...base, title: 'अवधि ਮਿਆਦ है।' }, 'hi')).toEqual(['ਮਿਆਦ']);
+    expect(wrongScriptWords({ ...base, title: 'ਮਿਆਦ ਲਈ।' }, 'pa')).toEqual([]);
+  });
+});

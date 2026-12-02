@@ -122,6 +122,19 @@ export async function translateByPiece(model: string, english: StoryText, langua
   };
 }
 
+const WRONG_SCRIPT: Record<Translation, RegExp> = {
+  // The danda (U+0964, U+0965) is shared by both scripts, so it is left out.
+  hi: /[\p{L}\p{M}]*[\u0A00-\u0A7F][\p{L}\p{M}]*/gu,
+  pa: /[\p{L}\p{M}]*[\u0900-\u0963\u0966-\u097F][\p{L}\p{M}]*/gu,
+};
+
+/** Words written in the other language's script, such as Devanagari inside Punjabi. */
+export function wrongScriptWords(translated: StoryText, language: Translation) {
+  const all = [translated.title, translated.note, translated.why, translated.background, translated.revision, ...translated.keyFacts,
+    ...translated.mcqs.flatMap((mcq) => [mcq.question, ...mcq.options, mcq.explanation])].join(' \n ');
+  return [...new Set(all.match(WRONG_SCRIPT[language]) ?? [])];
+}
+
 /** Drops English words a model left in brackets, unless the English had them. */
 export function withoutEnglishBrackets(translated: StoryText, english: StoryText): StoryText {
   const reference = JSON.stringify(english);
@@ -143,5 +156,5 @@ export async function translateWithAi(settings: AiSettings, story: Story, langua
     : parseTranslation(westernDigits(await generateJson(settings, { prompt: buildTranslationPrompt(english, language), schema: schemaFor(english), timeout: 300_000 })), english);
   if (!translated.title) throw new Error('The translation had no headline. Try again.');
   const cleaned = withoutEnglishBrackets(translated, english);
-  return { translated: cleaned, missing: missingFigures(english, cleaned) };
+  return { translated: cleaned, missing: missingFigures(english, cleaned), wrongScript: wrongScriptWords(cleaned, language) };
 }

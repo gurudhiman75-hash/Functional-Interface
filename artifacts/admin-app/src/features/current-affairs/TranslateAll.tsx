@@ -36,10 +36,11 @@ export function TranslateAll({ stories, disabled, onRunning, apply }: {
         if (stop.current) break;
         setStatus(`Translating ${index + 1} of ${jobs.length}…`);
         try {
-          const { translated, missing } = await translateWithAi(settings, story, language);
+          const { translated, missing, wrongScript } = await translateWithAi(settings, story, language);
           if (stop.current) break;
           apply(story.id, language, translated);
           failures = 0;
+          if (wrongScript.length) setSkipped((current) => [...current, `${story.title} (${language.toUpperCase()}): words in the wrong script ${wrongScript.join(', ')}`]);
           if (missing.length) setSkipped((current) => [...current, `${story.title} (${language.toUpperCase()}): check figures ${missing.join(', ')}`]);
         } catch (error) {
           setSkipped((current) => [...current, `${story.title} (${language.toUpperCase()}): ${error instanceof Error ? error.message : 'failed'}`]);
