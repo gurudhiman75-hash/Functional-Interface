@@ -126,12 +126,29 @@ export async function nativeLocalizedQuestion(
       throw new Error("NATIVE_LOCALIZATION_AVERAGE_NOT_VALIDATED");
     }
     const preview = toQuestionStudioPreview(pkg, { seed }) as Record<string, unknown>;
-    return {
+    const localized = {
       stem: string(preview.text),
       explanation: string(preview.explanation),
       options: asOptions(preview.options),
       correctIndex: Number(preview.correctIndex),
     };
+    if (language === "en") return localized;
+    // Hindi/Punjabi releases can carry older distractors than the approved
+    // English v2 (AVG-CP-005). When every option is a bare number/currency
+    // value, numbers are language-independent: reuse the English options so
+    // the three languages share one answer key and one distractor set.
+    const english = runAvg001QuestionStudioPipeline(cpId as Avg001QuestionStudioCpId, {
+      questionLanguageId: qlId, seed, language: "en",
+    });
+    const englishPreview = toQuestionStudioPreview(english, { seed }) as Record<string, unknown>;
+    const englishOptions = asOptions(englishPreview.options);
+    const englishCorrect = Number(englishPreview.correctIndex);
+    if (englishOptions.length === localized.options.length && englishOptions.length > 0 &&
+        englishOptions.every(option => !/\p{L}/u.test(option)) &&
+        englishCorrect >= 0 && englishCorrect < englishOptions.length) {
+      return { ...localized, options: englishOptions, correctIndex: englishCorrect };
+    }
+    return localized;
   }
   if (packageId === "INT-001") {
     const match = /^(INT-QL-\d{3})(?::(?:en|hi|pa))?$/i.exec(qlId);
