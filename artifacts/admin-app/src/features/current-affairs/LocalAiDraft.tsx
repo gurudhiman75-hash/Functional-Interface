@@ -4,7 +4,7 @@ import { FileText, Loader2, Sparkles } from 'lucide-react';
 import { showToast } from '@/components/shared/toast';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
-import { MAX_SOURCE, MIN_SOURCE, draftWithLocalModel, listModels, readModel, rememberModel } from '@/features/current-affairs/local-ai';
+import { MAX_SOURCE, MIN_SOURCE, draftWithLocalModel, listModels, readModel, readPunjabiModel, rememberModel, rememberPunjabiModel } from '@/features/current-affairs/local-ai';
 import { DEFAULT_FORMAT, saveFormat, useDraftFormat } from '@/features/current-affairs/local-ai-format';
 import { getSourceText, type Story } from '@/features/current-affairs/quick-desk-api';
 
@@ -12,6 +12,7 @@ const message = (error: unknown) => error instanceof Error ? error.message : 'Un
 
 export function LocalAiDraft({ story, disabled, update }: { story: Story; disabled: boolean; update: (change: (story: Story) => Story) => void }) {
   const [model, setModel] = useState(readModel);
+  const [punjabi, setPunjabi] = useState(readPunjabiModel);
   const [models, setModels] = useState<string[]>([]);
   // The source text is working material only; it is never saved with the story.
   const [source, setSource] = useState('');
@@ -60,6 +61,10 @@ export function LocalAiDraft({ story, disabled, update }: { story: Story; disabl
         setNotes([found.length ? `Connected. Installed: ${found.join(', ')}` : 'Connected, but no models are installed.']);
       })}>{spin('models', <></>)}Check connection</Button>
     </div>
+    <label className="block text-xs text-muted-foreground">Punjabi translation model (leave empty to use the model above)
+      <Input aria-label="Punjabi model" list={`models-${story.id}`} value={punjabi} disabled={disabled}
+        onChange={(event) => { setPunjabi(event.target.value); rememberPunjabiModel(event.target.value); }} />
+    </label>
     <Button size="sm" disabled={disabled || busy !== null || source.trim().length < MIN_SOURCE || !model.trim()} onClick={() => {
       if ((story.note || story.why || story.background || story.keyFacts.length || story.mcqs.length)
         && !window.confirm('Replace the note, key points, background, relevance and questions? Translations of this story will be cleared.')) return;

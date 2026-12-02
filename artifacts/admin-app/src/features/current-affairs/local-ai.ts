@@ -8,6 +8,11 @@ export const DEFAULT_MODEL = 'qwen3.5:9b';
 const MODEL_KEY = 'examtree.local-model';
 export const readModel = () => { try { return window.localStorage.getItem(MODEL_KEY) || DEFAULT_MODEL; } catch { return DEFAULT_MODEL; } };
 export const rememberModel = (model: string) => { try { window.localStorage.setItem(MODEL_KEY, model); } catch { /* Only a convenience. */ } };
+// Punjabi can use a dedicated translation model. Empty means: use the main model.
+export const DEFAULT_PUNJABI_MODEL = 'hf.co/Savyasaachin/sarvam-translate-Q8_0-GGUF';
+const PUNJABI_KEY = 'examtree.local-punjabi-model';
+export const readPunjabiModel = () => { try { return window.localStorage.getItem(PUNJABI_KEY) ?? DEFAULT_PUNJABI_MODEL; } catch { return DEFAULT_PUNJABI_MODEL; } };
+export const rememberPunjabiModel = (model: string) => { try { window.localStorage.setItem(PUNJABI_KEY, model); } catch { /* Only a convenience. */ } };
 export const MIN_SOURCE = 200;
 export const MAX_SOURCE = 12_000;
 const UNREACHABLE = 'Cannot reach Ollama. Use the computer that runs it, start Ollama, set OLLAMA_ORIGINS for this site, and allow the browser to connect if asked.';

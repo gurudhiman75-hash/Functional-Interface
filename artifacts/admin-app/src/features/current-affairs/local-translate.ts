@@ -1,5 +1,5 @@
 // Translates a finished English story into Hindi or Punjabi with the local model.
-import { call } from './local-ai';
+import { call, readPunjabiModel } from './local-ai';
 import type { Mcq, Story, StoryText, Translation } from './quick-desk-api';
 
 const NAMES: Record<Translation, string> = { hi: 'Hindi (Devanagari script)', pa: 'Punjabi (Gurmukhi script)' };
@@ -80,8 +80,52 @@ export function isComplete(english: StoryText, translated: StoryText | undefined
     && translated.mcqs.length === english.mcqs.length && translated.mcqs.every((mcq) => mcq.question && mcq.options.every(Boolean)));
 }
 
+const DIGITS: Record<string, string> = Object.fromEntries([...'०१२३४५६७८९'].map((d, i) => [d, String(i)]).concat([...'੦੧੨੩੪੫੬੭੮੯'].map((d, i) => [d, String(i)])));
+/** Figures are kept in Western digits so they can be checked against the English. */
+export const westernDigits = (value: string) => value.replace(/[०-९੦-੯]/g, (digit) => DIGITS[digit] ?? digit);
+
+/** A translation model that takes plain text, one piece at a time. */
+async function translatePiece(model: string, value: string, language: Translation) {
+  if (!value.trim()) return '';
+  const result = await call<{ message?: { content?: string } }>('/api/chat', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      model, stream: false, think: false, options: { temperature: 0, num_ctx: 4096 },
+      messages: [
+        { role: 'system', content: `Translate the text below to ${language === 'pa' ? 'Punjabi' : 'Hindi'}.` },
+        { role: 'user', content: value },
+      ],
+    }),
+  }, 120_000);
+  return westernDigits((result.message?.content ?? '').trim());
+}
+
+/** Field by field, so structure and answers cannot drift from the English. */
+export async function translateByPiece(model: string, english: StoryText, language: Translation): Promise<StoryText> {
+  const piece = (value: string) => translatePiece(model, value, language);
+  const keyFacts: string[] = [];
+  for (const fact of english.keyFacts) keyFacts.push(await piece(fact));
+  const mcqs: Mcq[] = [];
+  for (const mcq of english.mcqs) {
+    const options: string[] = [];
+    for (const option of mcq.options) options.push(await piece(option));
+    mcqs.push({ question: await piece(mcq.question), options, answer: mcq.answer, explanation: await piece(mcq.explanation) });
+  }
+  return {
+    title: await piece(english.title), note: await piece(english.note), why: await piece(english.why),
+    keyFacts, background: await piece(english.background), revision: await piece(english.revision), mcqs,
+  };
+}
+
 export async function translateWithLocalModel(model: string, story: Story, language: Translation) {
   const english = englishOf(story);
+  const dedicated = language === 'pa' ? readPunjabiModel().trim() : '';
+  if (dedicated) {
+    const translated = await translateByPiece(dedicated, english, language);
+    if (!translated.title) throw new Error('The translation had no headline. Try again.');
+    return { translated, missing: missingFigures(english, translated) };
+  }
   const result = await call<{ message?: { content?: string } }>('/api/chat', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
@@ -91,7 +135,7 @@ export async function translateWithLocalModel(model: string, story: Story, langu
       messages: [{ role: 'user', content: buildTranslationPrompt(english, language) }],
     }),
   }, 300_000);
-  const translated = parseTranslation(result.message?.content ?? '', english);
+  const translated = parseTranslation(westernDigits(result.message?.content ?? ''), english);
   if (!translated.title) throw new Error('The translation had no headline. Try again.');
   return { translated, missing: missingFigures(english, translated) };
 }

@@ -1,11 +1,12 @@
 // Builds the daily or monthly brief once, then writes it as printable HTML
 // (saved as PDF by the browser), Word, or JSON.
 import type { Language, RangeDay, StoryText } from './quick-desk-api';
+import { TAGS, tagIndex, tagLabel } from './quick-desk-tags';
 
 export type Layout = 'compact' | 'detailed' | 'practice';
-export type BriefOptions = { title: string; subtitle: string; accent: string; language: Language; layout: Layout };
+export type BriefOptions = { title: string; subtitle: string; accent: string; language: Language; layout: Layout; groupByTag?: boolean };
 export type ExportStory = RangeDay['stories'][number] & { date: string };
-export type Block = { kind: 'cover' | 'subtitle' | 'day' | 'heading' | 'text' | 'label' | 'bullet' | 'source' | 'pagebreak'; text: string };
+export type Block = { kind: 'cover' | 'subtitle' | 'day' | 'group' | 'heading' | 'text' | 'label' | 'bullet' | 'source' | 'pagebreak'; text: string };
 
 const LABELS: Record<Language, { news: string; background: string; why: string; facts: string; revision: string; question: string; answers: string; source: string }> = {
   en: { news: 'Why in news', background: 'Background', why: 'Why it matters', facts: 'Key facts', revision: 'Revision note', question: 'Question', answers: 'Answers', source: 'Source' },
@@ -21,14 +22,23 @@ export function buildBlocks(stories: ExportStory[], options: BriefOptions): Bloc
   const blocks: Block[] = [{ kind: 'cover', text: options.title }, { kind: 'subtitle', text: options.subtitle }, { kind: 'pagebreak', text: '' }];
   const answers: string[] = [];
   let date = '';
+  let group = '';
   let number = 0;
   let question = 0;
-  for (const story of stories) {
+  // Within a day, stories are grouped by their first tag in the fixed order; untagged ones come last.
+  const rank = (story: ExportStory) => { const index = tagIndex(story.categories?.[0]); return index < 0 ? TAGS.length : index; };
+  const ordered = options.groupByTag ? [...stories].sort((a, b) => a.date.localeCompare(b.date) || rank(a) - rank(b)) : stories;
+  for (const story of ordered) {
     const text = textFor(story, options.language);
     if (!text) continue;
     if (story.date !== date) {
       date = story.date;
+      group = '';
       blocks.push({ kind: 'day', text: date });
+    }
+    if (options.groupByTag) {
+      const name = rank(story) === TAGS.length ? (options.language === 'hi' ? 'अन्य' : options.language === 'pa' ? 'ਹੋਰ' : 'Other') : tagLabel(story.categories[0]!, options.language);
+      if (name !== group) { group = name; blocks.push({ kind: 'group', text: name }); }
     }
     blocks.push({ kind: 'heading', text: `${++number}. ${text.title}` });
     if (text.note) {
@@ -62,14 +72,14 @@ const escapeXml = (value: string) => value
 const safeAccent = (value: string) => (/^#[0-9a-f]{6}$/i.test(value) ? value : '#0f766e');
 
 export function briefHtml(blocks: Block[], options: BriefOptions) {
-  const tags: Record<Block['kind'], string> = { cover: 'h1', subtitle: 'p', day: 'h2', heading: 'h3', text: 'p', label: 'h4', bullet: 'li', source: 'p', pagebreak: 'div' };
+  const tags: Record<Block['kind'], string> = { cover: 'h1', subtitle: 'p', day: 'h2', group: 'h3', heading: 'h4', text: 'p', label: 'h5', bullet: 'li', source: 'p', pagebreak: 'div' };
   const body = blocks.map((block) => `<${tags[block.kind]} class="${block.kind}">${escapeXml(block.text)}</${tags[block.kind]}>`).join('\n');
   const accent = safeAccent(options.accent);
   return `<!doctype html><html lang="${options.language}"><head><meta charset="utf-8"><title>${escapeXml(options.title)}</title><style>
 @page{margin:18mm}body{font-family:system-ui,"Noto Sans","Noto Sans Devanagari","Noto Sans Gurmukhi","Nirmala UI",sans-serif;color:#17202a;line-height:1.55;font-size:11pt}
 .cover{margin:70mm 0 4mm;padding-left:6mm;border-left:3mm solid ${accent};font-size:30pt;line-height:1.2}.subtitle{padding-left:9mm;font-size:13pt;color:#52606d}
 .pagebreak{break-after:page}.day{color:${accent};border-bottom:1px solid ${accent};font-size:15pt}.heading{font-size:12.5pt;margin:14px 0 4px;break-after:avoid}
-.label{color:${accent};font-size:10pt;margin:8px 0 2px;break-after:avoid}.bullet{margin-left:18px}p{margin:3px 0}.source{font-size:8.5pt;color:#6b7280;overflow-wrap:anywhere}
+.group{color:#17202a;font-size:12.5pt;margin:16px 0 2px;border-left:3px solid ${accent};padding-left:8px;break-after:avoid}.label{color:${accent};font-size:10pt;margin:8px 0 2px;break-after:avoid}.bullet{margin-left:18px}p{margin:3px 0}.source{font-size:8.5pt;color:#6b7280;overflow-wrap:anywhere}
 </style></head><body>
 ${body}
 </body></html>`;
@@ -127,7 +137,7 @@ export function briefDocx(blocks: Block[], options: BriefOptions): Uint8Array {
   // id, name, half-point size, colour, bold, space before
   const styles: [Block['kind'], string, number, string, boolean, number][] = [
     ['cover', 'Title', 56, accent, true, 3600], ['subtitle', 'Subtitle', 26, '52606D', false, 120],
-    ['day', 'heading 1', 30, accent, true, 240], ['heading', 'heading 2', 25, '17202A', true, 200],
+    ['day', 'heading 1', 30, accent, true, 240], ['group', 'Group', 26, accent, true, 220], ['heading', 'heading 2', 25, '17202A', true, 200],
     ['text', 'Body Text', 22, '17202A', false, 40], ['label', 'heading 3', 20, accent, true, 100],
     ['bullet', 'List Bullet', 22, '17202A', false, 20], ['source', 'Source', 16, '6B7280', false, 60],
   ];

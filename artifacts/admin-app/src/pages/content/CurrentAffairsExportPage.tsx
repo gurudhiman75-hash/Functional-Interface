@@ -42,7 +42,7 @@ export function CurrentAffairsExportPage() {
   const [days, setDays] = useState<RangeDay[] | null>(null);
   const [chosen, setChosen] = useState<Set<string>>(new Set());
   const [busy, setBusy] = useState(false);
-  const [options, setOptions] = useState<BriefOptions>({ title: 'ExamTree Current Affairs', subtitle: '', accent: '#0f766e', language: 'en', layout: 'detailed' });
+  const [options, setOptions] = useState<BriefOptions>({ title: 'ExamTree Current Affairs', subtitle: '', accent: '#0f766e', language: 'en', layout: 'detailed', groupByTag: true });
 
   const loadRange = (start: string, end: string) => {
     setBusy(true);
@@ -82,6 +82,7 @@ export function CurrentAffairsExportPage() {
         <select aria-label="Layout" className={selectClass} value={options.layout} onChange={(event) => set({ layout: event.target.value as Layout })}>
           <option value="compact">Headlines and notes</option><option value="detailed">Detailed revision</option><option value="practice">Revision with questions</option>
         </select>
+        <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={Boolean(options.groupByTag)} onChange={(event) => set({ groupByTag: event.target.checked })} />Group by topic</label>
       </div>
       <div className="flex flex-wrap items-center gap-2">
         <Button disabled={!usable.length} onClick={() => printHtml(briefHtml(buildBlocks(usable, options), options))}>PDF (print)</Button>

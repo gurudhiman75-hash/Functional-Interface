@@ -14,8 +14,15 @@ export type StoryTags = {
   subjectId: string; subject: string; topicId: string; topic: string; chapter: string;
   exams: string[]; relevantOn: string;
 };
+/** Fixed topic tags for grouping a brief. Keep in step with the admin list. */
+export const STORY_CATEGORIES = [
+  "national", "economy_banking", "international", "sports", "science_tech", "environment", "punjab", "defence_security",
+  "appointments", "awards", "obituaries", "schemes_policy", "reports_indices", "agreements", "summits", "important_days",
+] as const;
+const MAX_CATEGORIES = 4;
+
 export type Story = StoryText & {
-  id: string; url: string; sourceName: string; tags: StoryTags;
+  id: string; url: string; sourceName: string; tags: StoryTags; categories: string[];
   assigneeId: string; editorNote: string;
   translations: Partial<Record<Translation, StoryText>>;
 };
@@ -109,6 +116,7 @@ export function normalizeStories(input: unknown): Story[] {
       id, url,
       sourceName: url ? clean(item.sourceName, 120) || "Source" : "",
       tags: cleanTags(item.tags),
+      categories: [...new Set(list(item.categories, 20).map((key) => String(key)).filter((key) => (STORY_CATEGORIES as readonly string[]).includes(key)))].slice(0, MAX_CATEGORIES),
       assigneeId: clean(item.assigneeId, 60),
       editorNote: String(item.editorNote ?? "").trim().slice(0, 2000),
       translations,
@@ -127,6 +135,7 @@ export function contentHash(stories: Story[], language: DeskLanguage) {
     return [
       story.id, story.url, story.sourceName, textOf(story), [subject, topic, chapter, exams, relevantOn],
       language === "en" ? null : story.translations[language] ? textOf(story.translations[language]!) : null,
+      ...(story.categories.length ? [story.categories] : []),
     ];
   });
   return createHash("sha256").update(JSON.stringify(content)).digest("hex");
