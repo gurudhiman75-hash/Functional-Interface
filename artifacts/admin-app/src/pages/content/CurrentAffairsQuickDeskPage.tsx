@@ -7,6 +7,7 @@ import { showToast } from '@/components/shared/toast';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
+import { CurrentAffairsTabs } from '@/features/current-affairs/CurrentAffairsTabs';
 import { DraftAll } from '@/features/current-affairs/DraftAll';
 import { QuickDeskStoryCard } from '@/features/current-affairs/QuickDeskStoryCard';
 import {
@@ -146,11 +147,7 @@ export function CurrentAffairsQuickDeskPage() {
         icon={<Newspaper className="h-5 w-5" />}
         actions={<Input type="date" aria-label="Date" value={date} max={todayInIndia()} disabled={!idle} onChange={(event) => event.target.value && setDate(event.target.value)} className="w-[160px]" />}
       />
-      <nav className="flex flex-wrap gap-4 text-sm">
-        <Link className="underline" to="/content/current-affairs/sources">Sources</Link>
-        <Link className="underline" to="/content/current-affairs/export">Export briefs</Link>
-        <Link className="underline" to="/content/current-affairs/full">Full pipeline desk</Link>
-      </nav>
+      <CurrentAffairsTabs />
       {error ? <div role="alert" className="rounded-lg border border-destructive/30 bg-destructive/10 px-4 py-3 text-sm text-destructive">{error} <button className="underline" onClick={() => void load(desk === null)}>Retry</button></div> : null}
       {!desk && !error ? <p className="flex items-center gap-2 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin" />Loading…</p> : null}
 

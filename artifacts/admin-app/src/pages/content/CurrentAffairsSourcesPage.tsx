@@ -1,12 +1,12 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Loader2, Rss } from 'lucide-react';
-import { Link } from 'react-router-dom';
 
 import { PageHeader } from '@/components/shared/PageHeader';
 import { showToast } from '@/components/shared/toast';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
+import { CurrentAffairsTabs } from '@/features/current-affairs/CurrentAffairsTabs';
 import { getSources, saveSource, testFeed, type FeedSource, type FeedTest } from '@/features/current-affairs/quick-desk-api';
 import { CATEGORIES, subjectCategory } from '@/features/current-affairs/quick-desk-categories';
 import { useAdminPermissions } from '@/integrations/AdminPermissionContext';
@@ -81,7 +81,7 @@ export function CurrentAffairsSourcesPage() {
   return <div className="space-y-4">
     <PageHeader title="News sources" description="Add, test and switch feeds on or off." icon={<Rss className="h-5 w-5" />}
       actions={<Button disabled={!canManage || !data} onClick={() => { setTest(null); setForm(blank); }}>Add feed</Button>} />
-    <Link className="text-sm underline" to="/content/current-affairs">Back to Quick Desk</Link>
+    <CurrentAffairsTabs />
     {error ? <div role="alert" className="text-sm text-destructive">{error} <button className="underline" onClick={() => void load()}>Retry</button></div> : null}
     {!data && !error ? <p className="flex items-center gap-2 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin" />Loading…</p> : null}
     {form && !form.id ? <Card><CardContent className="p-4">{editor(form)}</CardContent></Card> : null}

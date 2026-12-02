@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { FileDown, Loader2 } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import { CurrentAffairsTabs } from '@/features/current-affairs/CurrentAffairsTabs';
 
 import { PageHeader } from '@/components/shared/PageHeader';
 import { showToast } from '@/components/shared/toast';
@@ -64,7 +64,7 @@ export function CurrentAffairsExportPage() {
 
   return <div className="space-y-4">
     <PageHeader title="Export briefs" description="Choose stories for a daily or monthly brief." icon={<FileDown className="h-5 w-5" />} />
-    <Link className="text-sm underline" to="/content/current-affairs">Back to Quick Desk</Link>
+    <CurrentAffairsTabs />
     <Card><CardContent className="space-y-3 p-4">
       <div className="flex flex-wrap items-end gap-2">
         <label className="text-xs text-muted-foreground">From<Input type="date" value={from} onChange={(event) => setFrom(event.target.value)} /></label>
