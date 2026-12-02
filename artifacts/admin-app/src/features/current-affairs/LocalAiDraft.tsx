@@ -59,5 +59,12 @@ export function LocalAiDraft({ story, disabled, update }: { story: Story; disabl
       });
     }}>{spin('draft', <Sparkles className="mr-2 h-4 w-4" />)}Draft with AI</Button>
     {notes.map((note) => <p key={note} className="text-xs text-amber-700 dark:text-amber-400">{note}</p>)}
+    {story.keyFacts.length || story.background || story.why || story.mcqs.length ? <div className="space-y-1 rounded-md border bg-muted/30 p-2 text-xs">
+      <p className="font-medium">In this story now (edit it under Study material)</p>
+      {story.why ? <p><span className="font-medium">Why it matters:</span> {story.why}</p> : null}
+      {story.background ? <p><span className="font-medium">Background:</span> {story.background}</p> : null}
+      {story.keyFacts.length ? <ul className="list-disc space-y-0.5 pl-4">{story.keyFacts.map((fact, index) => <li key={index}>{fact}</li>)}</ul> : null}
+      {story.mcqs.length ? <p>{story.mcqs.length} question(s)</p> : null}
+    </div> : null}
   </div>;
 }
