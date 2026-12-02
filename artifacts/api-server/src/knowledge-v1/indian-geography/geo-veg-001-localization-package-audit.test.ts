@@ -44,6 +44,4 @@ for (const question of corpus) {
   }
 }
 assert.equal(reviewedIds.size, 0, "Vegetation review contains IDs outside the owning corpus");
-if (process.argv.includes("--require-complete-native-review")) {
-  assert.equal(pending.length, 0, "Complete the native Vegetation review before enabling exam use");
-}
+assert.equal(pending.length, 0, "Every Vegetation question must retain explicit native Hindi and Punjabi coverage");

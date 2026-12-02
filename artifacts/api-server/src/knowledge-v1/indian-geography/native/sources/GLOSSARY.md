@@ -317,3 +317,22 @@
 | Pine | चीड़ | ਚੀੜ |
 | Juniper | जूनिपर | ਜੂਨੀਪਰ |
 | Birch | बर्च | ਬਰਚ |
+
+### Wildlife and conservation
+
+| English | Hindi | Punjabi |
+| --- | --- | --- |
+| Biodiversity | जैव विविधता | ਜੈਵਿਕ ਵੰਨ-ਸੁਵੰਨਤਾ |
+| Habitat fragmentation | आवास विखंडन | ਆਵਾਸ ਦਾ ਖੰਡਨ |
+| Habitat restoration | आवास बहाली | ਆਵਾਸ ਬਹਾਲੀ |
+| Wildlife corridor | वन्यजीव गलियारा | ਜੰਗਲੀ ਜੀਵਾਂ ਦਾ ਲਾਂਘਾ |
+| In-situ conservation | स्वस्थाने संरक्षण | ਕੁਦਰਤੀ ਥਾਂ ਉੱਤੇ ਸੰਭਾਲ |
+| Ex-situ conservation | बाह्यस्थाने संरक्षण | ਕੁਦਰਤੀ ਆਵਾਸ ਤੋਂ ਬਾਹਰ ਸੰਭਾਲ |
+| Endemic | स्थानिक | ਸਥਾਨਕ (ਕੁਦਰਤੀ ਵੰਡ ਖ਼ਾਸ ਖੇਤਰ ਤੱਕ ਸੀਮਤ) |
+| Endangered | संकटग्रस्त | ਲੋਪ ਦੇ ਖ਼ਤਰੇ ਹੇਠ |
+| Biosphere reserve | जैवमंडल आरक्षित क्षेत्र | ਜੀਵਮੰਡਲ ਰਾਖਵਾਂ ਖੇਤਰ |
+| Asiatic lion | एशियाई सिंह | ਏਸ਼ੀਆਈ ਸ਼ੇਰ |
+| Snow leopard | हिम तेंदुआ | ਬਰਫ਼ਾਨੀ ਚੀਤਾ |
+| Gharial | घड़ियाल | ਘੜਿਆਲ |
+
+GEO-VEG-001 native coverage: CP001–CP012, 648 owning questions, each with explicit Hindi and Punjabi stems, all four canonical options, and explanations. CP013 is the non-owning mastery set rather than an additional owning checkpoint.
