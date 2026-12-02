@@ -533,4 +533,136 @@ export const GEO_VEG_NATIVE_REVIEW_V1: Readonly<Record<string, Record<"hi" | "pa
       explanation: "ਦੋਵੇਂ ਕਥਨ ਮੂਲ ਸਥਾਨ ਉੱਤੇ ਆਧਾਰਿਤ ਵਰਗੀਕਰਨ ਨਾਲ ਮੇਲ ਖਾਂਦੇ ਹਨ। ਦੇਸੀ ਬਨਸਪਤੀ ਭਾਰਤ ਦੀ ਮੂਲ ਬਨਸਪਤੀ ਹੈ ਅਤੇ ਬਾਹਰੋਂ ਲਿਆਂਦੇ ਪੌਦੇ ਵਿਦੇਸ਼ੀ ਮੰਨੇ ਜਾਂਦੇ ਹਨ।",
     },
   },
+  "GEO-VEG-001-CP001-Q025": {
+    hi: {
+      stem: "भारत के बाहर से आए पौधों को क्या कहते हैं?",
+      options: {
+        "Exotic plants": "विदेशी पौधे",
+        "Indigenous plants": "देशज पौधे",
+        "Virgin vegetation only": "केवल अक्षत वनस्पति",
+        "Endemic animals": "स्थानिक जीव-जंतु",
+      },
+      explanation: "जिन पौधों का मूल स्थान भारत के बाहर है और जिन्हें यहाँ लाया गया है, वे विदेशी पौधे कहलाते हैं। यह पहचान उनके मूल स्थान पर निर्भर है।",
+    },
+    pa: {
+      stem: "ਭਾਰਤ ਤੋਂ ਬਾਹਰੋਂ ਆਏ ਪੌਦਿਆਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      options: {
+        "Exotic plants": "ਵਿਦੇਸ਼ੀ ਪੌਦੇ",
+        "Indigenous plants": "ਦੇਸੀ ਪੌਦੇ",
+        "Virgin vegetation only": "ਸਿਰਫ਼ ਅਛੂਤੀ ਬਨਸਪਤੀ",
+        "Endemic animals": "ਸਥਾਨਕ ਜੀਵ-ਜੰਤੂ",
+      },
+      explanation: "ਜਿਨ੍ਹਾਂ ਪੌਦਿਆਂ ਦਾ ਮੂਲ ਸਥਾਨ ਭਾਰਤ ਤੋਂ ਬਾਹਰ ਹੈ ਅਤੇ ਜਿਨ੍ਹਾਂ ਨੂੰ ਇੱਥੇ ਲਿਆਂਦਾ ਗਿਆ ਹੈ, ਉਹ ਵਿਦੇਸ਼ੀ ਪੌਦੇ ਹਨ। ਇਹ ਪਛਾਣ ਉਨ੍ਹਾਂ ਦੇ ਮੂਲ ਸਥਾਨ ਨਾਲ ਜੁੜੀ ਹੈ।",
+    },
+  },
+  "GEO-VEG-001-CP001-Q026": {
+    hi: {
+      stem: "किसी दूसरे देश से भारत लाए गए पौधे के लिए कौन-सा शब्द सबसे उपयुक्त है?",
+      options: {
+        "Exotic": "विदेशी",
+        "Indigenous": "देशज",
+        "Endemic in the chapter's usage": "अध्याय के अनुसार स्थानिक",
+        "Native": "मूल निवासी",
+      },
+      explanation: "दूसरे देश से लाया गया पौधा विदेशी है, क्योंकि उसका मूल स्थान भारत के बाहर है। देशज पौधे देश में स्वाभाविक रूप से पाए जाते हैं।",
+    },
+    pa: {
+      stem: "ਕਿਸੇ ਹੋਰ ਦੇਸ਼ ਤੋਂ ਭਾਰਤ ਲਿਆਂਦੇ ਪੌਦੇ ਲਈ ਕਿਹੜਾ ਸ਼ਬਦ ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਹੈ?",
+      options: {
+        "Exotic": "ਵਿਦੇਸ਼ੀ",
+        "Indigenous": "ਦੇਸੀ",
+        "Endemic in the chapter's usage": "ਅਧਿਆਇ ਅਨੁਸਾਰ ਸਥਾਨਕ",
+        "Native": "ਮੂਲ ਵਾਸੀ",
+      },
+      explanation: "ਦੂਜੇ ਦੇਸ਼ ਤੋਂ ਲਿਆਂਦਾ ਪੌਦਾ ਵਿਦੇਸ਼ੀ ਹੈ ਕਿਉਂਕਿ ਉਸ ਦਾ ਮੂਲ ਸਥਾਨ ਭਾਰਤ ਤੋਂ ਬਾਹਰ ਹੈ। ਦੇਸੀ ਪੌਦੇ ਦੇਸ਼ ਵਿੱਚ ਕੁਦਰਤੀ ਤੌਰ ਉੱਤੇ ਮਿਲਦੇ ਹਨ।",
+    },
+  },
+  "GEO-VEG-001-CP001-Q027": {
+    hi: {
+      stem: "किस आधार पर किसी पौधे को विदेशी माना जाता है?",
+      options: {
+        "It originated outside India and was introduced into the country": "उसका मूल स्थान भारत के बाहर है और उसे यहाँ लाया गया है",
+        "It grows in a forest": "वह जंगल में उगता है",
+        "It needs heavy rainfall": "उसे भारी वर्षा की आवश्यकता है",
+        "It is commercially valuable": "उसका व्यावसायिक मूल्य है",
+      },
+      explanation: "विदेशी होने का आधार पौधे का भौगोलिक मूल और बाहर से उसका लाया जाना है। जंगल में उगना, बारिश की ज़रूरत या व्यावसायिक मूल्य अपने आप में यह पहचान तय नहीं करते।",
+    },
+    pa: {
+      stem: "ਕਿਸ ਆਧਾਰ ਉੱਤੇ ਕਿਸੇ ਪੌਦੇ ਨੂੰ ਵਿਦੇਸ਼ੀ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ?",
+      options: {
+        "It originated outside India and was introduced into the country": "ਉਸ ਦਾ ਮੂਲ ਸਥਾਨ ਭਾਰਤ ਤੋਂ ਬਾਹਰ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ਇੱਥੇ ਲਿਆਂਦਾ ਗਿਆ ਹੈ",
+        "It grows in a forest": "ਉਹ ਜੰਗਲ ਵਿੱਚ ਉੱਗਦਾ ਹੈ",
+        "It needs heavy rainfall": "ਉਸ ਨੂੰ ਭਾਰੀ ਮੀਂਹ ਦੀ ਲੋੜ ਹੈ",
+        "It is commercially valuable": "ਉਸ ਦਾ ਵਪਾਰਕ ਮੁੱਲ ਹੈ",
+      },
+      explanation: "ਵਿਦੇਸ਼ੀ ਹੋਣ ਦਾ ਆਧਾਰ ਪੌਦੇ ਦਾ ਭੂਗੋਲਿਕ ਮੂਲ ਅਤੇ ਉਸ ਨੂੰ ਬਾਹਰੋਂ ਲਿਆਂਦਾ ਜਾਣਾ ਹੈ। ਜੰਗਲ ਵਿੱਚ ਉੱਗਣਾ, ਮੀਂਹ ਦੀ ਲੋੜ ਜਾਂ ਵਪਾਰਕ ਮੁੱਲ ਆਪਣੇ ਆਪ ਇਹ ਪਛਾਣ ਤੈਅ ਨਹੀਂ ਕਰਦੇ।",
+    },
+  },
+  "GEO-VEG-001-CP001-Q028": {
+    hi: {
+      stem: "कौन-सा कथन सही है?",
+      options: {
+        "A plant can be cultivated in India and still be exotic if its origin is outside India": "भारत में उगाया जाने वाला पौधा भी विदेशी हो सकता है यदि उसका मूल स्थान भारत के बाहर हो",
+        "Every cultivated plant is indigenous": "खेती में उगाया जाने वाला हर पौधा देशज है",
+        "Every forest plant is exotic": "जंगल का हर पौधा विदेशी है",
+        "Exotic plants must grow only in deserts": "विदेशी पौधे केवल रेगिस्तान में उगते हैं",
+      },
+      explanation: "भारत में खेती करने से प्रजाति का मूल स्थान नहीं बदलता। बाहर से लाया गया पौधा यहाँ बड़े पैमाने पर उगाए जाने पर भी विदेशी माना जाता है।",
+    },
+    pa: {
+      stem: "ਕਿਹੜਾ ਕਥਨ ਸਹੀ ਹੈ?",
+      options: {
+        "A plant can be cultivated in India and still be exotic if its origin is outside India": "ਭਾਰਤ ਵਿੱਚ ਉਗਾਇਆ ਜਾਣ ਵਾਲਾ ਪੌਦਾ ਵੀ ਵਿਦੇਸ਼ੀ ਹੋ ਸਕਦਾ ਹੈ ਜੇ ਉਸ ਦਾ ਮੂਲ ਸਥਾਨ ਭਾਰਤ ਤੋਂ ਬਾਹਰ ਹੋਵੇ",
+        "Every cultivated plant is indigenous": "ਕਾਸ਼ਤ ਕੀਤਾ ਜਾਣ ਵਾਲਾ ਹਰ ਪੌਦਾ ਦੇਸੀ ਹੈ",
+        "Every forest plant is exotic": "ਜੰਗਲ ਦਾ ਹਰ ਪੌਦਾ ਵਿਦੇਸ਼ੀ ਹੈ",
+        "Exotic plants must grow only in deserts": "ਵਿਦੇਸ਼ੀ ਪੌਦੇ ਸਿਰਫ਼ ਮਾਰੂਥਲਾਂ ਵਿੱਚ ਉੱਗਦੇ ਹਨ",
+      },
+      explanation: "ਭਾਰਤ ਵਿੱਚ ਕਾਸ਼ਤ ਕਰਨ ਨਾਲ ਪ੍ਰਜਾਤੀ ਦਾ ਮੂਲ ਸਥਾਨ ਨਹੀਂ ਬਦਲਦਾ। ਬਾਹਰੋਂ ਲਿਆਂਦਾ ਪੌਦਾ ਇੱਥੇ ਵੱਡੇ ਪੱਧਰ ਉੱਤੇ ਉਗਾਏ ਜਾਣ ਦੇ ਬਾਵਜੂਦ ਵਿਦੇਸ਼ੀ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।",
+    },
+  },
+  "GEO-VEG-001-CP001-Q029": {
+    hi: {
+      stem: "देशज और विदेशी पौधों के बीच सही अंतर क्या है?",
+      options: {
+        "The distinction concerns native versus introduced origin": "कुछ पौधे देश के मूल निवासी हैं, जबकि कुछ बाहर से लाए गए हैं",
+        "The distinction concerns tall versus short plants": "कुछ पौधे लंबे हैं, जबकि कुछ छोटे हैं",
+        "The distinction concerns trees versus grasses": "कुछ पेड़ हैं, जबकि कुछ घास हैं",
+        "The distinction concerns wet versus dry climate": "कुछ नम जलवायु में उगते हैं, जबकि कुछ शुष्क जलवायु में",
+      },
+      explanation: "देशज और विदेशी श्रेणियाँ पौधों के मूल स्थान पर आधारित हैं। ऊँचाई, पौधे की बनावट या वर्तमान स्थान की वर्षा से ये श्रेणियाँ तय नहीं होतीं।",
+    },
+    pa: {
+      stem: "ਦੇਸੀ ਅਤੇ ਵਿਦੇਸ਼ੀ ਪੌਦਿਆਂ ਵਿੱਚ ਸਹੀ ਫ਼ਰਕ ਕੀ ਹੈ?",
+      options: {
+        "The distinction concerns native versus introduced origin": "ਕੁਝ ਪੌਦੇ ਦੇਸ਼ ਦੇ ਮੂਲ ਵਾਸੀ ਹਨ, ਜਦਕਿ ਕੁਝ ਬਾਹਰੋਂ ਲਿਆਂਦੇ ਗਏ ਹਨ",
+        "The distinction concerns tall versus short plants": "ਕੁਝ ਪੌਦੇ ਉੱਚੇ ਹਨ, ਜਦਕਿ ਕੁਝ ਛੋਟੇ ਹਨ",
+        "The distinction concerns trees versus grasses": "ਕੁਝ ਰੁੱਖ ਹਨ, ਜਦਕਿ ਕੁਝ ਘਾਹ ਹਨ",
+        "The distinction concerns wet versus dry climate": "ਕੁਝ ਨਮੀ ਵਾਲੀ ਜਲਵਾਯੂ ਵਿੱਚ ਉੱਗਦੇ ਹਨ, ਜਦਕਿ ਕੁਝ ਖ਼ੁਸ਼ਕ ਜਲਵਾਯੂ ਵਿੱਚ",
+      },
+      explanation: "ਦੇਸੀ ਅਤੇ ਵਿਦੇਸ਼ੀ ਵਰਗ ਪੌਦਿਆਂ ਦੇ ਮੂਲ ਸਥਾਨ ਉੱਤੇ ਆਧਾਰਿਤ ਹਨ। ਉਚਾਈ, ਪੌਦੇ ਦੀ ਬਣਤਰ ਜਾਂ ਮੌਜੂਦਾ ਥਾਂ ਦੇ ਮੀਂਹ ਤੋਂ ਇਹ ਵਰਗ ਤੈਅ ਨਹੀਂ ਹੁੰਦੇ।",
+    },
+  },
+  "GEO-VEG-001-CP001-Q030": {
+    hi: {
+      stem: "एक प्रजाति भारत में अच्छी तरह उगती है, लेकिन ऐतिहासिक प्रमाण बताते हैं कि उसे विदेश से लाया गया था। इस अध्याय में उसे किस श्रेणी में रखेंगे?",
+      options: {
+        "Exotic": "विदेशी",
+        "Indigenous solely because it grows in India": "देशज, केवल इसलिए कि वह भारत में उगती है",
+        "Virgin solely because it is old": "अक्षत, केवल इसलिए कि वह पुरानी है",
+        "Fauna": "जीव-जंतु",
+      },
+      explanation: "भारत में अच्छी तरह उगने से बाहर से लाई गई प्रजाति देशज नहीं बन जाती। उसके मूल स्थान के आधार पर उसे विदेशी माना जाता है।",
+    },
+    pa: {
+      stem: "ਇੱਕ ਪ੍ਰਜਾਤੀ ਭਾਰਤ ਵਿੱਚ ਚੰਗੀ ਤਰ੍ਹਾਂ ਉੱਗਦੀ ਹੈ, ਪਰ ਇਤਿਹਾਸਕ ਸਬੂਤ ਦੱਸਦੇ ਹਨ ਕਿ ਇਸ ਨੂੰ ਵਿਦੇਸ਼ ਤੋਂ ਲਿਆਂਦਾ ਗਿਆ ਸੀ। ਇਸ ਅਧਿਆਇ ਵਿੱਚ ਇਸ ਨੂੰ ਕਿਸ ਵਰਗ ਵਿੱਚ ਰੱਖਾਂਗੇ?",
+      options: {
+        "Exotic": "ਵਿਦੇਸ਼ੀ",
+        "Indigenous solely because it grows in India": "ਦੇਸੀ, ਸਿਰਫ਼ ਇਸ ਲਈ ਕਿ ਇਹ ਭਾਰਤ ਵਿੱਚ ਉੱਗਦੀ ਹੈ",
+        "Virgin solely because it is old": "ਅਛੂਤੀ, ਸਿਰਫ਼ ਇਸ ਲਈ ਕਿ ਇਹ ਪੁਰਾਣੀ ਹੈ",
+        "Fauna": "ਜੀਵ-ਜੰਤੂ",
+      },
+      explanation: "ਭਾਰਤ ਵਿੱਚ ਚੰਗੀ ਤਰ੍ਹਾਂ ਉੱਗਣ ਨਾਲ ਬਾਹਰੋਂ ਲਿਆਂਦੀ ਪ੍ਰਜਾਤੀ ਦੇਸੀ ਨਹੀਂ ਬਣ ਜਾਂਦੀ। ਉਸ ਦੇ ਮੂਲ ਸਥਾਨ ਦੇ ਆਧਾਰ ਉੱਤੇ ਉਸ ਨੂੰ ਵਿਦੇਸ਼ੀ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।",
+    },
+  },
 };
