@@ -155,7 +155,7 @@ export function QuickDeskStoryCard({ story, index, count, references, aiAvailabl
     </div>
     <Input aria-label={`Headline ${index + 1}`} placeholder="Headline" value={story.title} disabled={disabled} onChange={(event) => patch({ title: event.target.value })} />
     <Area label="Your note or exam pointer (optional)" value={story.note} disabled={disabled} onChange={(note) => patch({ note })} />
-    <Section title="Local AI draft" hint="runs on your computer"><LocalAiDraft story={story} disabled={disabled} update={update} /></Section>
+    <Section title="AI draft" hint="model chosen in AI model settings"><LocalAiDraft story={story} disabled={disabled} update={update} /></Section>
     <Section title="Tags" hint={tagCount ? `${tagCount} added` : undefined}><TagFields story={story} references={references} disabled={disabled} update={update} /></Section>
     <Section title="Study material" hint={story.mcqs.length ? `${story.mcqs.length} question(s)` : undefined}><StudyFields story={story} disabled={disabled} update={update} aiAvailable={aiAvailable} /></Section>
     {(['hi', 'pa'] as const).map((language) => <Section key={language} title={LANGUAGE_NAMES[language]} hint={story.translations[language]?.title ? 'started' : undefined}>

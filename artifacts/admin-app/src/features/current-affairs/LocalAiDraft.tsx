@@ -6,6 +6,7 @@ import { Button } from '@/components/ui/button';
 import { providerOf, readAiSettings, setupProblem, useAiSettings } from '@/features/current-affairs/ai-models';
 import { MAX_SOURCE, MIN_SOURCE, draftWithAi } from '@/features/current-affairs/local-ai';
 import { DEFAULT_FORMAT, saveFormat, useDraftFormat } from '@/features/current-affairs/local-ai-format';
+import { decodeEntities } from '@/features/current-affairs/text-clean';
 import { getSourceText, type Story } from '@/features/current-affairs/quick-desk-api';
 
 const message = (error: unknown) => error instanceof Error ? error.message : 'Unknown error';
@@ -26,7 +27,7 @@ export function LocalAiDraft({ story, disabled, update }: { story: Story; disabl
 
   return <div className="space-y-2">
     {story.url ? <Button size="sm" variant="outline" disabled={disabled || busy !== null} onClick={() => run('text', 'Could not get the text', async () => {
-      setSource((await getSourceText(story.url)).text);
+      setSource(decodeEntities((await getSourceText(story.url)).text));
     })}>{spin('text', <FileText className="mr-2 h-4 w-4" />)}Get source text</Button> : null}
     <textarea aria-label="Source text" rows={6} value={source} disabled={disabled} onChange={(event) => setSource(event.target.value)}
       placeholder="Source text: paste your notes, or text you are permitted to use" className="w-full rounded-md border bg-background px-3 py-2 text-sm" />

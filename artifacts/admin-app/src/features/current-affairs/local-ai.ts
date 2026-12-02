@@ -3,6 +3,7 @@ import { generateJson } from './ai-client';
 import type { AiSettings } from './ai-models';
 import { DEFAULT_FORMAT, type DraftFormat } from './local-ai-format';
 import type { Mcq } from './quick-desk-api';
+import { decodeEntities } from './text-clean';
 
 export const MIN_SOURCE = 200;
 export const MAX_SOURCE = 12_000;
@@ -82,7 +83,8 @@ export function inventedFigures(source: string, draft: LocalDraft) {
   return [...used].filter((figure) => !known.has(figure));
 }
 
-export async function draftWithAi(settings: AiSettings, headline: string, source: string, format: DraftFormat = DEFAULT_FORMAT) {
+export async function draftWithAi(settings: AiSettings, headline: string, rawSource: string, format: DraftFormat = DEFAULT_FORMAT) {
+  const source = decodeEntities(rawSource);
   const content = await generateJson(settings, { prompt: buildPrompt(headline, source, format), schema: schemaFor(format), timeout: 240_000 });
   const draft = parseDraft(content, format);
   return { draft, invented: inventedFigures(`${headline} ${source.slice(0, MAX_SOURCE)}`, draft) };
