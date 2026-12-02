@@ -1,0 +1,30 @@
+import { useState } from 'react';
+import { Languages, Loader2 } from 'lucide-react';
+
+import { showToast } from '@/components/shared/toast';
+import { Button } from '@/components/ui/button';
+import { readModel } from '@/features/current-affairs/local-ai';
+import { translateWithLocalModel } from '@/features/current-affairs/local-translate';
+import type { Story, StoryText, Translation } from '@/features/current-affairs/quick-desk-api';
+
+export function LocalTranslateButton({ story, language, disabled, apply }: {
+  story: Story; language: Translation; disabled: boolean; apply: (text: StoryText) => void;
+}) {
+  const [busy, setBusy] = useState(false);
+  const [warnings, setWarnings] = useState<string[]>([]);
+  return <div className="space-y-1">
+    <Button size="sm" variant="outline" disabled={disabled || busy || !story.title} onClick={() => {
+      if (story.translations[language] && !window.confirm('Replace the text in this language for this story?')) return;
+      setBusy(true);
+      translateWithLocalModel(readModel().trim(), story, language).then(({ translated, missing }) => {
+        apply(translated);
+        setWarnings([
+          'Translated. Have a Hindi or Punjabi reader check every line before approving.',
+          ...(missing.length ? [`Check these figures, missing from the translation: ${missing.join(', ')}`] : []),
+        ]);
+      }).catch((error) => showToast.error('Local translation failed', error instanceof Error ? error.message : 'Unknown error'))
+        .finally(() => setBusy(false));
+    }}>{busy ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : <Languages className="mr-2 h-4 w-4" />}Translate with local AI</Button>
+    {warnings.map((warning) => <p key={warning} className="text-xs text-amber-700 dark:text-amber-400">{warning}</p>)}
+  </div>;
+}

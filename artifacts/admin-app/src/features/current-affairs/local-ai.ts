@@ -87,7 +87,7 @@ export function inventedFigures(source: string, draft: LocalDraft) {
   return [...used].filter((figure) => !known.has(figure));
 }
 
-async function call<T>(path: string, init: RequestInit, timeout: number): Promise<T> {
+export async function call<T>(path: string, init: RequestInit, timeout: number): Promise<T> {
   let response: Response;
   try {
     response = await fetch(`${BASE}${path}`, { ...init, signal: AbortSignal.timeout(timeout) });

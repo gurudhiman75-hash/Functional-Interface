@@ -8,6 +8,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import { CurrentAffairsTabs } from '@/features/current-affairs/CurrentAffairsTabs';
+import { TranslateAll } from '@/features/current-affairs/TranslateAll';
 import { DraftAll } from '@/features/current-affairs/DraftAll';
 import { QuickDeskStoryCard } from '@/features/current-affairs/QuickDeskStoryCard';
 import {
@@ -217,6 +218,8 @@ export function CurrentAffairsQuickDeskPage() {
           {/* Keyed by date so one day's results never show under another. */}
           <DraftAll key={date} stories={stories} summaries={summaries} disabled={!canEdit || !idle} onRunning={setDrafting}
             apply={(id, draft) => change((current) => current.map((entry) => entry.id === id && needsDraft(entry, summaries) ? { ...entry, ...draft } : entry))} />
+          <TranslateAll key={`t-${date}`} stories={stories} disabled={!canEdit || !idle} onRunning={setDrafting}
+            apply={(id, language, text) => change((current) => current.map((entry) => entry.id === id ? { ...entry, translations: { ...entry.translations, [language]: text } } : entry))} />
           <ol className="space-y-3">
             {stories.map((item, index) => <QuickDeskStoryCard key={item.id} story={item} index={index} count={stories.length}
               references={desk.references} aiAvailable={desk.aiAvailable} disabled={!canEdit || !idle}
