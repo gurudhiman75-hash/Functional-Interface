@@ -9,6 +9,7 @@ import {
   type Mcq, type References, type Story, type StoryTags, type StoryText, type Translation,
 } from '@/features/current-affairs/quick-desk-api';
 import { LocalAiDraft } from '@/features/current-affairs/LocalAiDraft';
+import { LocalTranslateButton } from '@/features/current-affairs/LocalTranslateButton';
 
 type Update = (change: (story: Story) => Story) => void;
 
@@ -88,6 +89,7 @@ function TranslationFields({ story, language, disabled, update, aiAvailable }: {
       set(result.draft);
       return result.warnings;
     }} />
+    <LocalTranslateButton story={story} language={language} disabled={disabled} apply={(translated) => set(translated)} />
     <Area label={`${name} headline`} value={text.title} disabled={disabled} onChange={(title) => set({ title })} />
     {story.note ? <Area label={`${name} note: ${story.note}`} rows={3} value={text.note} disabled={disabled} onChange={(note) => set({ note })} /> : null}
     {story.background ? <Area label={`Background: ${story.background}`} rows={3} value={text.background} disabled={disabled} onChange={(background) => set({ background })} /> : null}

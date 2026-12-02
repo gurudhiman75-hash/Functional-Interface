@@ -2,6 +2,7 @@ import { adminRequest } from '@/lib/admin-request';
 
 export type Language = 'en' | 'hi' | 'pa';
 export type Translation = Exclude<Language, 'en'>;
+export const TRANSLATIONS: Translation[] = ['hi', 'pa'];
 export const LANGUAGE_NAMES: Record<Language, string> = { en: 'English', hi: 'हिन्दी (Hindi)', pa: 'ਪੰਜਾਬੀ (Punjabi)' };
 export type Mcq = { question: string; options: string[]; answer: number; explanation: string };
 export type StoryText = { title: string; note: string; why: string; keyFacts: string[]; background: string; revision: string; mcqs: Mcq[] };
