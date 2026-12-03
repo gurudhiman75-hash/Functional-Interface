@@ -1,3 +1,4 @@
+import CurrentAffairsPage from "./current-affairs";
 import { useMemo, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { Link, useLocation } from "wouter";
@@ -135,12 +136,14 @@ export default function ResourcesPage() {
   const [location] = useLocation();
   const [query, setQuery] = useState("");
   const activeType = routeType(location);
-  const resourcesQuery = useQuery({ queryKey: ["published-learning-resources"], queryFn: () => getLearningResources({ limit: 100 }), staleTime: 60_000, retry: 1 });
+  const resourcesQuery = useQuery({ queryKey: ["published-learning-resources"], enabled: activeType !== "current-affairs", queryFn: () => getLearningResources({ limit: 100 }), staleTime: 60_000, retry: 1 });
   const resources = resourcesQuery.data?.resources ?? [];
   const currentAffairs = useMemo(() => resources.filter((resource) => resource.category === "current_affairs"), [resources]);
   const latestCurrentAffairs = currentAffairs[0] ?? null;
   const visibleResources = useMemo(() => resources.filter((resource) => matchesActiveType(resource, activeType) && matchesQuery(resource, query)), [activeType, query, resources]);
   const activeHasCanonicalFeed = activeType === "all" || activeType === "current-affairs" || activeType === "notes";
+
+  if (activeType === "current-affairs") return <CurrentAffairsPage />;
 
   return (
     <div className="sites-page-shell resources-page min-h-screen bg-[#f5f6fb] text-slate-950 dark:bg-background dark:text-foreground" data-testid="resources-page">
@@ -190,7 +193,7 @@ export default function ResourcesPage() {
           ) : query.trim() ? (
             <div className="mt-6 rounded-[24px] border border-dashed border-[#d4d7e4] bg-white px-6 py-10 text-center dark:border-border dark:bg-card"><Search className="mx-auto h-7 w-7 text-slate-400" /><h3 className="mt-4 text-lg font-black">No published resources match “{query.trim()}”</h3><button type="button" onClick={() => setQuery("")} className="et-interactive mt-3 min-h-11 rounded-xl px-4 text-sm font-black text-[#6657e8] hover:bg-[#f1edff]">Clear search</button></div>
           ) : (
-            <div className="mt-6 rounded-[24px] border border-dashed border-[#d4d7e4] bg-white px-6 py-10 text-center dark:border-border dark:bg-card" data-testid="resource-library-empty"><FileText className="mx-auto h-7 w-7 text-[#6657e8]" /><h3 className="mt-4 text-lg font-black text-slate-950 dark:text-foreground">No published {activeType === "current-affairs" ? "current affairs" : activeType === "notes" ? "Study Notes" : "learning resources"} are available yet.</h3><p className="mx-auto mt-2 max-w-xl text-sm leading-6 text-slate-600 dark:text-muted-foreground">This library reads directly from the learner publishing catalog. Newly published content will appear here automatically.</p></div>
+            <div className="mt-6 rounded-[24px] border border-dashed border-[#d4d7e4] bg-white px-6 py-10 text-center dark:border-border dark:bg-card" data-testid="resource-library-empty"><FileText className="mx-auto h-7 w-7 text-[#6657e8]" /><h3 className="mt-4 text-lg font-black text-slate-950 dark:text-foreground">No published {activeType === "notes" ? "Study Notes" : "learning resources"} are available yet.</h3><p className="mx-auto mt-2 max-w-xl text-sm leading-6 text-slate-600 dark:text-muted-foreground">This library reads directly from the learner publishing catalog. Newly published content will appear here automatically.</p></div>
           )}
         </section>
       </div>
