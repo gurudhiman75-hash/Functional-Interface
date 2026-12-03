@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { Link } from "wouter";
-import { Bookmark, CalendarDays, Check, ChevronDown, ExternalLink, FileText, Link2, Newspaper, Printer, RotateCcw } from "lucide-react";
+import { Bookmark, CalendarDays, Check, ChevronDown, FileText, Link2, Newspaper, Printer, RotateCcw } from "lucide-react";
 import {
   formatLearningResourceDate,
   getLearningResource,
@@ -61,11 +61,8 @@ function StoryCard({ story, date, language, saved, onSave }: { story: DayStory; 
         </details>
       )}
       <div className="ca-story-footer">
-        {story.source ? (
-          <a className="ca-source" href={story.source.url} target="_blank" rel="noopener noreferrer">
-            <ExternalLink size={15} aria-hidden="true" /> {story.source.name || "Source"}
-          </a>
-        ) : <span />}
+        {/* The source link is hidden for now; the saved story still keeps it. */}
+        <span />
         <button type="button" className="ca-save" aria-pressed={saved} onClick={onSave} aria-label={`${saved ? "Remove from saved" : "Save"}: ${story.title}`} data-date={date} data-lang={language}>
           <Bookmark size={19} fill={saved ? "currentColor" : "none"} aria-hidden="true" /> {saved ? "Saved" : "Save"}
         </button>
