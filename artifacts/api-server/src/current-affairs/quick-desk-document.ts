@@ -208,13 +208,23 @@ export function renderDeskMarkdown(stories: Story[], language: DeskLanguage) {
       text.background ? `**${label.background}:** ${text.background}` : "",
       text.why ? `**${label.why}:** ${text.why}` : "",
       text.revision ? `> **${label.revision}:** ${text.revision}` : "",
-      ...text.mcqs.map((mcq, number) => [
-        `**${label.practice} ${number + 1}.** ${mcq.question}`,
-        mcq.options.map((option, i) => `- (${"ABCD"[i]}) ${option}`).join("\n"),
-        `**${label.answer}:** (${"ABCD"[mcq.answer]}) ${mcq.explanation}`.trim(),
-      ].join("\n\n")),
       tags.length ? `**${label.tags}:** ${tags.join(" · ")}` : "",
       story.url ? `[${label.source}: ${story.sourceName}](${story.url})` : "",
     ].filter(Boolean).join("\n\n");
+  }).join("\n\n---\n\n");
+}
+
+/** The day's questions on their own, numbered through the day, each with its answer. */
+export function renderQuizMarkdown(stories: Story[], language: DeskLanguage) {
+  const label = LABELS[language];
+  let number = 0;
+  return stories.flatMap((story) => {
+    const text: StoryText = language === "en" ? story : story.translations[language]!;
+    return text.mcqs.map((mcq) => [
+      `**${++number}.** ${mcq.question}`,
+      mcq.options.map((option, i) => `- (${"ABCD"[i]}) ${option}`).join("\n"),
+      `**${label.answer}:** (${"ABCD"[mcq.answer]}) ${mcq.explanation}`.trim(),
+      `*${text.title}*`,
+    ].join("\n\n"));
   }).join("\n\n---\n\n");
 }
