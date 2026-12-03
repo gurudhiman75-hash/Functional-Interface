@@ -1,3 +1,4 @@
+import { GEO_PHY_NATIVE_FULL_V1 } from "./physiography/geo-phy-001-native-full-v1";
 import { GEO_NATIVE_CORRECTIONS_V1 } from "./geo-native-corrections-v1";
 import { GEO_PHY_REGION_TEXT_V1 } from "./geo-phy-001-native-region-text-v1";
 import { GEO_SOI_NATIVE_REVIEW_V1 } from "./soils/geo-soi-001-native-review-v1";
@@ -1532,7 +1533,7 @@ export function localizeIndianGeoQuestionV1(
     });
   }
 
-  const correction = GEO_NATIVE_CORRECTIONS_V1[question.questionId];
+  const correction = GEO_PHY_NATIVE_FULL_V1[question.questionId] ?? GEO_NATIVE_CORRECTIONS_V1[question.questionId];
   if (correction) {
     if (question.stem !== correction.englishStem) throw new Error(`${question.questionId}: English changed since native correction; review required`);
     const reviewed = correction[language];
@@ -1543,6 +1544,8 @@ export function localizeIndianGeoQuestionV1(
     }));
     return Object.freeze({stem: reviewed.stem, options, canonicalAnswer: options[question.correctIndex]!, explanation: reviewed.explanation});
   }
+
+  if (question.questionId.startsWith("GEO-PHY-001-")) throw new Error(`${question.questionId}: missing reviewed native ${language} text`);
 
   // Per-question native translations take precedence over every generated path.
   const native = localizeIndianGeoNativeV1(question, language);
