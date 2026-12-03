@@ -199,7 +199,7 @@
 | Irrigation | सिंचाई | ਸਿੰਜਾਈ |
 | Groundwater | भूजल | ਧਰਤੀ ਹੇਠਲਾ ਪਾਣੀ |
 | Aquifer | जलभृत | ਜਲਧਾਰੀ ਪਰਤ |
-| Tube-well | नलकूप | ਨਲਕੂਪ |
+| Tube-well | नलकूप | ਟਿਊਬਵੈੱਲ |
 | Cropping intensity | फ़सल सघनता | ਫ਼ਸਲੀ ਤੀਬਰਤਾ |
 | Multiple cropping | बहुफ़सली खेती | ਬਹੁ-ਫ਼ਸਲੀ ਖੇਤੀ |
 | High-yielding variety (HYV) | अधिक उपज देने वाली किस्म | ਵੱਧ ਝਾੜ ਦੇਣ ਵਾਲੀ ਕਿਸਮ |
@@ -207,6 +207,8 @@
 | Golden fibre | सुनहरा रेशा | ਸੁਨਹਿਰੀ ਰੇਸ਼ਾ |
 | Rice–wheat rotation | धान–गेहूँ चक्र | ਝੋਨਾ–ਕਣਕ ਚੱਕਰ |
 | Perennial crop | बहुवर्षीय फ़सल | ਬਹੁ-ਸਾਲਾ ਫ਼ਸਲ |
+
+Punjabi usage: retain familiar loanwords such as **ਟਿਊਬਵੈੱਲ**. Do not replace them with formal equivalents such as ਨਲਕੂਪ when everyday Punjabi is more natural.
 
 ## GEO-CLI-001
 
