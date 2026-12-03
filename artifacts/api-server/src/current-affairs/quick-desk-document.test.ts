@@ -38,4 +38,9 @@ assert.match(quiz, /\*\*1\.\*\*/);
 assert.equal(renderQuizMarkdown([], "en"), "");
 assert.doesNotMatch(renderDeskMarkdown(stories, "en"), /check/);
 assert.throws(() => normalizeStories([{ title: "x", url: "javascript:alert(1)" }]), /web addresses/);
+{
+  const topical = normalizeStories([{ ...stories[0], categories: ["economy_banking", "national"] }]);
+  assert.match(renderDeskMarkdown(topical, "en"), /\*\*Topics:\*\* \[Economy & Banking\]\(topic:economy_banking\) · \[National\]\(topic:national\)/);
+  assert.doesNotMatch(renderDeskMarkdown(normalizeStories([{ ...stories[0], categories: [] }]), "en"), /Topics/);
+}
 console.log("quick desk document: ok");

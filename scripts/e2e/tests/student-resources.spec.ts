@@ -100,7 +100,7 @@ test.describe("free resources hub", () => {
 
     await page.getByRole("link", { name: /Current Affairs Daily news/i }).first().click();
     await expect(page).toHaveURL(/\/resources\/current-affairs$/);
-    await expect(page.getByRole("heading", { name: "Current affairs, without the noise." })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Current Affairs", level: 1 })).toBeVisible();
     await expect(page.getByText(currentAffairs.title, { exact: true }).first()).toBeVisible();
     await expect(page.getByText(studyNote.title, { exact: true })).toHaveCount(0);
   });
@@ -123,9 +123,8 @@ test.describe("free resources hub", () => {
     await installResourceFixtures(page, []);
     await page.goto("/resources/current-affairs");
 
-    await expect(page.getByTestId("resource-library-empty")).toBeVisible();
-    await expect(page.getByText(/No published current affairs are available yet/i)).toBeVisible();
-    await expect(page.getByTestId("latest-resource-brief")).toContainText(/No current-affairs brief is published right now/i);
+    await expect(page.getByRole("heading", { name: /No stories published yet/i })).toBeVisible();
+    await expect(page.getByText(/New stories appear here as soon as they are published/i)).toBeVisible();
   });
 
   test("keeps unconnected resource categories truthful instead of manufacturing feed records", async ({ page }) => {
