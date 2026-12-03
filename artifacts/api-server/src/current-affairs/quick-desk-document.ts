@@ -21,6 +21,9 @@ export const STORY_CATEGORIES = [
 ] as const;
 const MAX_CATEGORIES = 4;
 
+/** The source link is kept in the desk and exports, but is not shown to readers for now. */
+const SHOW_SOURCE_TO_READERS = false;
+
 /** Topic names as readers see them. Keep in step with the admin list. */
 export const CATEGORY_LABELS: Record<(typeof STORY_CATEGORIES)[number], Record<DeskLanguage, string>> = {
   national: { en: "National", hi: "राष्ट्रीय", pa: "ਰਾਸ਼ਟਰੀ" },
@@ -231,7 +234,7 @@ export function renderDeskMarkdown(stories: Story[], language: DeskLanguage) {
       // The topic: links carry the key for filters; other readers just see the names.
       story.categories.length ? `**${label.topics}:** ${story.categories.map((key) => `[${CATEGORY_LABELS[key as keyof typeof CATEGORY_LABELS]?.[language] ?? key}](topic:${key})`).join(" · ")}` : "",
       tags.length ? `**${label.tags}:** ${tags.join(" · ")}` : "",
-      story.url ? `[${label.source}: ${story.sourceName}](${story.url})` : "",
+      SHOW_SOURCE_TO_READERS && story.url ? `[${label.source}: ${story.sourceName}](${story.url})` : "",
     ].filter(Boolean).join("\n\n");
   }).join("\n\n---\n\n");
 }

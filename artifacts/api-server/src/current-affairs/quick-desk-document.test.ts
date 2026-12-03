@@ -43,4 +43,5 @@ assert.throws(() => normalizeStories([{ title: "x", url: "javascript:alert(1)" }
   assert.match(renderDeskMarkdown(topical, "en"), /\*\*Topics:\*\* \[Economy & Banking\]\(topic:economy_banking\) · \[National\]\(topic:national\)/);
   assert.doesNotMatch(renderDeskMarkdown(normalizeStories([{ ...stories[0], categories: [] }]), "en"), /Topics/);
 }
+assert.doesNotMatch(renderDeskMarkdown(stories, "en"), /Source:/, "readers do not see the source link for now");
 console.log("quick desk document: ok");
