@@ -5,7 +5,7 @@ import { onDemandFeedRunKey, runScheduledFeedIngestion } from "./automation";
 import { quickDeskAIAvailable } from "./quick-desk-assist";
 import {
   LANGUAGES, approvalProblems, contentHash, currentApprovals, describeChanges, normalizeStories,
-  renderDeskMarkdown, type DeskDocument, type DeskLanguage, type Story,
+  renderDeskMarkdown, renderQuizMarkdown, type DeskDocument, type DeskLanguage, type Story,
 } from "./quick-desk-document";
 import { groupDuplicateHeadlines } from "./quick-desk-duplicates";
 import { fillReleaseSummaries } from "./quick-desk-summaries";
@@ -16,14 +16,18 @@ export type DeskAction = "save" | "submit" | "return" | "approve" | "publish" | 
 const publicCode = (date: string, language: DeskLanguage) =>
   `CA-QUICK-${date.replaceAll("-", "")}${language === "en" ? "" : `-${language.toUpperCase()}`}`;
 
-const TITLES: Record<DeskLanguage, { text: string; locale: string }> = {
-  en: { text: "Current Affairs", locale: "en-IN" },
-  hi: { text: "करेंट अफेयर्स", locale: "hi-IN" },
-  pa: { text: "ਕਰੰਟ ਅਫੇਅਰਜ਼", locale: "pa-IN" },
+const TITLES: Record<DeskLanguage, { text: string; quiz: string; locale: string }> = {
+  en: { text: "Current Affairs", quiz: "Current Affairs Quiz", locale: "en-IN" },
+  hi: { text: "करेंट अफेयर्स", quiz: "करेंट अफेयर्स प्रश्नोत्तरी", locale: "hi-IN" },
+  pa: { text: "ਕਰੰਟ ਅਫੇਅਰਜ਼", quiz: "ਕਰੰਟ ਅਫੇਅਰਜ਼ ਕੁਇਜ਼", locale: "pa-IN" },
 };
-const resourceTitle = (date: string, language: DeskLanguage) => `${TITLES[language].text}: ${new Intl.DateTimeFormat(TITLES[language].locale, {
+// The day's questions are a second resource beside the article.
+const quizCode = (date: string, language: DeskLanguage) => `${publicCode(date, language)}-QUIZ`;
+const titled = (name: string, date: string, language: DeskLanguage) => `${name}: ${new Intl.DateTimeFormat(TITLES[language].locale, {
   day: "numeric", month: "long", year: "numeric", timeZone: "UTC",
 }).format(new Date(`${date}T00:00:00Z`))}`;
+const resourceTitle = (date: string, language: DeskLanguage) => titled(TITLES[language].text, date, language);
+const quizTitle = (date: string, language: DeskLanguage) => titled(TITLES[language].quiz, date, language);
 
 type Client = typeof sqlClient;
 
@@ -223,10 +227,41 @@ async function publishLanguage(client: Client, date: string, language: DeskLangu
     RETURNING id::text AS id
   `;
   await writeAudit(client, actorUserId, "current_affairs.quick_desk.published", String(rows[0].id), `Published ${code}`);
+  await publishQuiz(client, date, language, stories, actorUserId);
 }
 
-async function withdrawLanguage(client: Client, date: string, language: DeskLanguage, actorUserId: string) {
-  const code = publicCode(date, language);
+/** The day's questions, in their own resource. With no questions, any earlier quiz is withdrawn. */
+async function publishQuiz(client: Client, date: string, language: DeskLanguage, stories: Story[], actorUserId: string) {
+  const body = renderQuizMarkdown(stories, language);
+  const code = quizCode(date, language);
+  if (!body.trim()) {
+    await withdrawCode(client, code, actorUserId);
+    return;
+  }
+  const count = stories.reduce((total, story) => total + (language === "en" ? story : story.translations[language]!).mcqs.length, 0);
+  const rows = await client`
+    INSERT INTO content.learning_resources (
+      id, public_code, category, format, title, summary, language_code, content_date,
+      body_markdown, status, published_at, created_by, updated_by, created_at, updated_at
+    ) VALUES (
+      ${randomUUID()}::uuid, ${code}, 'current_affairs', 'article', ${quizTitle(date, language)}, ${`${count} ${count === 1 ? "question" : "questions"}`}, ${language},
+      ${date}::date, ${body}, 'published', now(),
+      ${actorUserId}::uuid, ${actorUserId}::uuid, now(), now()
+    )
+    ON CONFLICT (public_code) DO UPDATE SET
+      summary=EXCLUDED.summary,
+      body_markdown=EXCLUDED.body_markdown,
+      published_at=CASE WHEN content.learning_resources.status='published'
+        THEN content.learning_resources.published_at ELSE now() END,
+      status='published',
+      updated_by=EXCLUDED.updated_by,
+      updated_at=now()
+    RETURNING id::text AS id
+  `;
+  await writeAudit(client, actorUserId, "current_affairs.quick_desk.published", String(rows[0].id), `Published ${code}`);
+}
+
+async function withdrawCode(client: Client, code: string, actorUserId: string) {
   const rows = await client`
     UPDATE content.learning_resources
     SET status='draft', published_at=NULL, updated_by=${actorUserId}::uuid, updated_at=now()
@@ -235,6 +270,13 @@ async function withdrawLanguage(client: Client, date: string, language: DeskLang
   `;
   if (rows[0]) await writeAudit(client, actorUserId, "current_affairs.quick_desk.unpublished", String(rows[0].id), `Unpublished ${code}`);
   return Boolean(rows[0]);
+}
+
+async function withdrawLanguage(client: Client, date: string, language: DeskLanguage, actorUserId: string) {
+  const withdrawn = await withdrawCode(client, publicCode(date, language), actorUserId);
+  // The quiz goes with its article.
+  await withdrawCode(client, quizCode(date, language), actorUserId);
+  return withdrawn;
 }
 
 /**

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 
-import { approvalProblems, contentHash, currentApprovals, describeChanges, normalizeStories, renderDeskMarkdown } from "./quick-desk-document";
+import { approvalProblems, contentHash, currentApprovals, describeChanges, normalizeStories, renderDeskMarkdown, renderQuizMarkdown } from "./quick-desk-document";
 
 const mcq = { question: "Repo rate?", options: ["1", "2", "3", "4"], answer: 2, explanation: "As noted." };
 const stories = normalizeStories([
@@ -31,7 +31,11 @@ assert.deepEqual(normalizeStories(translated), translated, "normalising is idemp
 assert.equal(describeChanges(stories, []), "1 removed");
 const markdown = renderDeskMarkdown(translated, "hi");
 assert.match(markdown, /## 1\. शीर्षक/);
-assert.match(markdown, /\*\*उत्तर:\*\* \(C\)/);
+assert.doesNotMatch(markdown, /उत्तर/, "questions are not part of the article");
+const quiz = renderQuizMarkdown(translated, "hi");
+assert.match(quiz, /\*\*उत्तर:\*\* \(C\)/);
+assert.match(quiz, /\*\*1\.\*\*/);
+assert.equal(renderQuizMarkdown([], "en"), "");
 assert.doesNotMatch(renderDeskMarkdown(stories, "en"), /check/);
 assert.throws(() => normalizeStories([{ title: "x", url: "javascript:alert(1)" }]), /web addresses/);
 console.log("quick desk document: ok");

@@ -8,10 +8,10 @@ export type BriefOptions = { title: string; subtitle: string; accent: string; la
 export type ExportStory = RangeDay['stories'][number] & { date: string };
 export type Block = { kind: 'cover' | 'subtitle' | 'day' | 'group' | 'heading' | 'text' | 'label' | 'bullet' | 'source' | 'pagebreak'; text: string };
 
-const LABELS: Record<Language, { news: string; background: string; why: string; facts: string; revision: string; question: string; answers: string; source: string }> = {
-  en: { news: 'Why in news', background: 'Background', why: 'Why it matters', facts: 'Key facts', revision: 'Revision note', question: 'Question', answers: 'Answers', source: 'Source' },
-  hi: { news: 'चर्चा में क्यों', background: 'पृष्ठभूमि', why: 'यह क्यों महत्वपूर्ण है', facts: 'मुख्य तथ्य', revision: 'पुनरावृत्ति नोट', question: 'प्रश्न', answers: 'उत्तर', source: 'स्रोत' },
-  pa: { news: 'ਚਰਚਾ ਵਿੱਚ ਕਿਉਂ', background: 'ਪਿਛੋਕੜ', why: 'ਇਹ ਕਿਉਂ ਮਹੱਤਵਪੂਰਨ ਹੈ', facts: 'ਮੁੱਖ ਤੱਥ', revision: 'ਦੁਹਰਾਈ ਨੋਟ', question: 'ਪ੍ਰਸ਼ਨ', answers: 'ਉੱਤਰ', source: 'ਸਰੋਤ' },
+const LABELS: Record<Language, { news: string; background: string; why: string; facts: string; revision: string; question: string; practice: string; answers: string; source: string }> = {
+  en: { news: 'Why in news', background: 'Background', why: 'Why it matters', facts: 'Key facts', revision: 'Revision note', question: 'Question', practice: 'Practice questions', answers: 'Answers', source: 'Source' },
+  hi: { news: 'चर्चा में क्यों', background: 'पृष्ठभूमि', why: 'यह क्यों महत्वपूर्ण है', facts: 'मुख्य तथ्य', revision: 'पुनरावृत्ति नोट', question: 'प्रश्न', practice: 'अभ्यास प्रश्न', answers: 'उत्तर', source: 'स्रोत' },
+  pa: { news: 'ਚਰਚਾ ਵਿੱਚ ਕਿਉਂ', background: 'ਪਿਛੋਕੜ', why: 'ਇਹ ਕਿਉਂ ਮਹੱਤਵਪੂਰਨ ਹੈ', facts: 'ਮੁੱਖ ਤੱਥ', revision: 'ਦੁਹਰਾਈ ਨੋਟ', question: 'ਪ੍ਰਸ਼ਨ', practice: 'ਅਭਿਆਸ ਪ੍ਰਸ਼ਨ', answers: 'ਉੱਤਰ', source: 'ਸਰੋਤ' },
 };
 
 export const textFor = (story: ExportStory, language: Language): StoryText | null =>
@@ -21,6 +21,9 @@ export function buildBlocks(stories: ExportStory[], options: BriefOptions): Bloc
   const label = LABELS[options.language];
   const blocks: Block[] = [{ kind: 'cover', text: options.title }, { kind: 'subtitle', text: options.subtitle }, { kind: 'pagebreak', text: '' }];
   const answers: string[] = [];
+  // A day's questions are collected and printed after that day's stories.
+  let dayQuestions: Block[] = [];
+  const endDay = () => { if (dayQuestions.length) blocks.push({ kind: 'group', text: label.practice }, ...dayQuestions); dayQuestions = []; };
   let date = '';
   let group = '';
   let number = 0;
@@ -32,6 +35,7 @@ export function buildBlocks(stories: ExportStory[], options: BriefOptions): Bloc
     const text = textFor(story, options.language);
     if (!text) continue;
     if (story.date !== date) {
+      endDay();
       date = story.date;
       group = '';
       blocks.push({ kind: 'day', text: date });
@@ -53,13 +57,14 @@ export function buildBlocks(stories: ExportStory[], options: BriefOptions): Bloc
     }
     if (options.layout === 'practice') {
       for (const mcq of text.mcqs) {
-        blocks.push({ kind: 'label', text: `${label.question} ${++question}` }, { kind: 'text', text: mcq.question },
+        dayQuestions.push({ kind: 'label', text: `${label.question} ${++question}` }, { kind: 'text', text: mcq.question },
           ...mcq.options.map((option, i): Block => ({ kind: 'text', text: `(${'ABCD'[i]}) ${option}` })));
         answers.push(`${question}. (${'ABCD'[mcq.answer]}) ${mcq.explanation}`.trim());
       }
     }
     if (story.url) blocks.push({ kind: 'source', text: `${label.source}: ${story.sourceName} — ${story.url}` });
   }
+  endDay();
   if (answers.length) blocks.push({ kind: 'pagebreak', text: '' }, { kind: 'day', text: label.answers }, ...answers.map((text): Block => ({ kind: 'text', text })));
   return blocks;
 }
