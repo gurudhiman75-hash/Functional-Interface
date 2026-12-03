@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { FileDown, Loader2 } from 'lucide-react';
+import { ChevronDown, ChevronUp, FileDown, Loader2 } from 'lucide-react';
 import { CurrentAffairsTabs } from '@/features/current-affairs/CurrentAffairsTabs';
 
 import { PageHeader } from '@/components/shared/PageHeader';
@@ -7,12 +7,30 @@ import { showToast } from '@/components/shared/toast';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
-import { LANGUAGE_NAMES, getRange, type Language, type RangeDay } from '@/features/current-affairs/quick-desk-api';
+import { LANGUAGE_NAMES, getRange, type Language, type RangeDay, type StoryText } from '@/features/current-affairs/quick-desk-api';
 import { briefDocx, briefHtml, briefJson, buildBlocks, textFor, type BriefOptions, type ExportStory, type Layout } from '@/features/current-affairs/quick-desk-export';
 
 const todayInIndia = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kolkata' }).format(new Date());
 const keyOf = (date: string, id: string) => `${date}/${id}`;
 const selectClass = 'h-9 rounded-md border bg-background px-2 text-sm';
+
+/** The full text of one story in the chosen language, as it would appear in the brief. */
+function StoryPreview({ text, language }: { text: StoryText | null; language: Language }) {
+  if (!text) return <p className="text-xs text-amber-700 dark:text-amber-400">No {LANGUAGE_NAMES[language]} translation yet. This story is left out of the export.</p>;
+  return <div className="space-y-2 rounded-md border bg-muted/30 p-3 text-sm">
+    <p className="font-semibold">{text.title}</p>
+    {text.note ? <p>{text.note}</p> : null}
+    {text.keyFacts.length ? <ul className="list-disc space-y-0.5 pl-5">{text.keyFacts.map((fact, index) => <li key={index}>{fact}</li>)}</ul> : null}
+    {text.background ? <p><span className="font-medium">Background:</span> {text.background}</p> : null}
+    {text.why ? <p><span className="font-medium">Why it matters:</span> {text.why}</p> : null}
+    {text.revision ? <p><span className="font-medium">Revision note:</span> {text.revision}</p> : null}
+    {text.mcqs.map((mcq, number) => <div key={number} className="space-y-0.5">
+      <p className="font-medium">Q{number + 1}. {mcq.question}</p>
+      <ul className="pl-4">{mcq.options.map((option, index) => <li key={index} className={index === mcq.answer ? 'font-medium text-success' : ''}>({'ABCD'[index]}) {option}</li>)}</ul>
+      {mcq.explanation ? <p className="text-xs text-muted-foreground">{mcq.explanation}</p> : null}
+    </div>)}
+  </div>;
+}
 
 function download(name: string, data: BlobPart, type: string) {
   const url = URL.createObjectURL(new Blob([data], { type }));
@@ -42,6 +60,7 @@ export function CurrentAffairsExportPage() {
   const [days, setDays] = useState<RangeDay[] | null>(null);
   const [chosen, setChosen] = useState<Set<string>>(new Set());
   const [busy, setBusy] = useState(false);
+  const [open, setOpen] = useState<Set<string>>(new Set());
   const [options, setOptions] = useState<BriefOptions>({ title: 'ExamTree Current Affairs', subtitle: '', accent: '#0f766e', language: 'en', layout: 'detailed', groupByTag: true });
 
   const loadRange = (start: string, end: string) => {
@@ -50,6 +69,7 @@ export function CurrentAffairsExportPage() {
     setTo(end);
     getRange(start, end).then((result) => {
       setDays(result.days);
+      setOpen(new Set());
       // Only reviewed days are ticked to begin with.
       setChosen(new Set(result.days.filter((day) => day.stage === 'approved' || day.stage === 'published').flatMap((day) => day.stories.map((story) => keyOf(day.date, story.id)))));
       setOptions((current) => ({ ...current, subtitle: start === end ? start : `${start} to ${end}` }));
@@ -94,15 +114,35 @@ export function CurrentAffairsExportPage() {
     </CardContent></Card>
     {days?.length === 0 ? <p className="text-sm text-muted-foreground">No saved posts in this range.</p> : null}
     {days?.map((day) => <Card key={day.date}><CardContent className="space-y-2 p-4">
-      <h2 className="font-semibold">{day.date} <span className="text-xs font-normal capitalize text-muted-foreground">{day.stage}</span></h2>
-      {day.stories.map((story) => <label key={story.id} className="flex items-start gap-2 text-sm">
-        <input type="checkbox" className="mt-1" checked={chosen.has(keyOf(day.date, story.id))} onChange={(event) => setChosen((current) => {
+      <div className="flex items-center gap-2">
+        <h2 className="flex-1 font-semibold">{day.date} <span className="text-xs font-normal capitalize text-muted-foreground">{day.stage}</span></h2>
+        <Button size="sm" variant="ghost" onClick={() => setOpen((current) => {
+          const keys = day.stories.map((story) => keyOf(day.date, story.id));
           const next = new Set(current);
-          if (event.target.checked) next.add(keyOf(day.date, story.id));
-          else next.delete(keyOf(day.date, story.id));
+          const all = keys.every((key) => next.has(key));
+          keys.forEach((key) => (all ? next.delete(key) : next.add(key)));
           return next;
-        })} />{story.title || 'Untitled'}
-      </label>)}
+        })}>{day.stories.every((story) => open.has(keyOf(day.date, story.id))) ? 'Collapse all' : 'Expand all'}</Button>
+      </div>
+      {day.stories.map((story) => {
+        const key = keyOf(day.date, story.id);
+        const expanded = open.has(key);
+        return <div key={story.id} className="space-y-2">
+          <div className="flex items-start gap-2 text-sm">
+            <input type="checkbox" aria-label={`Include ${story.title || 'untitled story'}`} className="mt-1" checked={chosen.has(key)} onChange={(event) => setChosen((current) => {
+              const next = new Set(current);
+              if (event.target.checked) next.add(key);
+              else next.delete(key);
+              return next;
+            })} />
+            <span className="flex-1">{story.title || 'Untitled'}</span>
+            <Button size="sm" variant="ghost" aria-expanded={expanded} aria-label={expanded ? `Hide full text of ${story.title || 'story'}` : `Show full text of ${story.title || 'story'}`}
+              onClick={() => setOpen((current) => { const next = new Set(current); if (next.has(key)) next.delete(key); else next.add(key); return next; })}>
+              {expanded ? <ChevronUp className="h-4 w-4" /> : <ChevronDown className="h-4 w-4" />}</Button>
+          </div>
+          {expanded ? <StoryPreview text={textFor(story as ExportStory, options.language)} language={options.language} /> : null}
+        </div>;
+      })}
     </CardContent></Card>)}
   </div>;
 }
