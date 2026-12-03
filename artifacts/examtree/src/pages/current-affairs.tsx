@@ -133,6 +133,7 @@ export default function CurrentAffairsPage() {
     const byDay = new Map<string, { article?: LearningResourceSummary; quiz?: LearningResourceSummary }>();
     const other: LearningResourceSummary[] = [];
     for (const item of feed.data?.resources ?? []) {
+      if (item.category !== "current_affairs") continue;
       const parsed = quickDay(item.publicCode);
       if (!parsed) { other.push(item); continue; }
       byDay.set(parsed.date, { ...byDay.get(parsed.date), [parsed.quiz ? "quiz" : "article"]: item });
