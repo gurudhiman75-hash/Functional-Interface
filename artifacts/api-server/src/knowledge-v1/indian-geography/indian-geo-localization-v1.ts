@@ -1,3 +1,5 @@
+import { GEO_NATIVE_CORRECTIONS_V1 } from "./geo-native-corrections-v1";
+import { GEO_PHY_REGION_TEXT_V1 } from "./geo-phy-001-native-region-text-v1";
 import { GEO_SOI_NATIVE_REVIEW_V1 } from "./soils/geo-soi-001-native-review-v1";
 import { GEO_PHY_NATIVE_STEMS_V1 } from "./geo-phy-001-native-stems-v1";
 import { GEO_VEG_NATIVE_REVIEW_V1 } from "./natural-vegetation-wildlife/geo-veg-001-native-review-v1";
@@ -314,10 +316,10 @@ const WORDS: Record<"hi"|"pa", Record<string,string>> = {
   },
 };
 
-function replaceTerms(text: string, language: "hi"|"pa") {
+function replaceTerms(text: string, language: "hi"|"pa", wholeTerms = false) {
   let out = text;
   for (const [from,to] of Object.entries(TERMS[language]).sort((a,b)=>b[0].length-a[0].length)) {
-    out = out.replace(new RegExp(regexEscape(from), "gi"), to);
+    out = out.replace(new RegExp(wholeTerms ? "(?<![A-Za-z])" + regexEscape(from) + "(?![A-Za-z])" : regexEscape(from), "gi"), to);
   }
   return out;
 }
@@ -334,12 +336,16 @@ function replaceWords(text: string, language: "hi"|"pa") {
   return out;
 }
 
-function localizeText(text: string, language: "hi"|"pa") {
+function localizeText(text: string, language: "hi"|"pa", wholeTerms = false) {
   const exact = EXACT[language][text];
   if (exact) return exact;
   let out = text;
-  for (const [from,to] of PHRASES[language]) out = out.split(from).join(to);
-  out = replaceTerms(out, language);
+  for (const [from,to] of PHRASES[language]) {
+    out = wholeTerms
+      ? out.replace(new RegExp("(?<![A-Za-z])" + regexEscape(from) + "(?![A-Za-z])", "g"), to)
+      : out.split(from).join(to);
+  }
+  out = replaceTerms(out, language, wholeTerms);
   out = replaceWords(out, language);
   return out.replace(/\s+/g," ").replace(/\s+([,.;:?])/g,"$1").trim();
 }
@@ -1345,8 +1351,8 @@ function polishGeoPhyBulkTextV1(text:string, language:"hi"|"pa") {
 
 function localizeGeoPhyBulkV1(question:CanonicalQuestion, language:"hi"|"pa") {
   if(!/^GEO-PHY-001-CP(?:00[1-9]|01[0-2])-/.test(question.questionId)) return null;
-  const local=(source:string)=>polishGeoPhyBulkTextV1(localizeText(source,language),language);
-  const stemBase=localizeNaturalStem(question.stem,language,"GEO-PHY-001") ?? localizeText(question.stem,language);
+  const local=(source:string)=>GEO_PHY_REGION_TEXT_V1[source]?.[language === "hi" ? 0 : 1] ?? polishGeoPhyBulkTextV1(localizeText(source,language,true),language);
+  const stemBase=localizeNaturalStem(question.stem,language,"GEO-PHY-001") ?? localizeText(question.stem,language,true);
   const stem = GEO_PHY_NATIVE_STEMS_V1[question.stem]?.[language === "hi" ? 0 : 1] ?? polishGeoPhyBulkTextV1(stemBase, language);
   const options=Object.freeze(question.options.map(local));
   const canonicalAnswer=options[question.correctIndex]!;
@@ -1426,8 +1432,8 @@ function polishGeoMinBulkTextV1(text:string, language:"hi"|"pa") {
 
 function localizeGeoMinBulkV1(question:CanonicalQuestion, language:"hi"|"pa") {
   if(!/^GEO-MIN-001-CP(?:00[1-9]|01[0-2])-/.test(question.questionId)) return null;
-  const local=(source:string)=>polishGeoMinBulkTextV1(localizeText(source,language),language);
-  const stemBase=localizeNaturalStem(question.stem,language,"GEO-MIN-001") ?? localizeText(question.stem,language);
+  const local=(source:string)=>polishGeoMinBulkTextV1(localizeText(source,language,true),language);
+  const stemBase=localizeNaturalStem(question.stem,language,"GEO-MIN-001") ?? localizeText(question.stem,language,true);
   const stem=GEO_MIN_NATIVE_STEMS_V1[question.stem]?.[language === "hi" ? 0 : 1]
     ?? polishGeoMinBulkTextV1(stemBase,language);
   const options=Object.freeze(question.options.map(local));
@@ -1524,6 +1530,18 @@ export function localizeIndianGeoQuestionV1(
       canonicalAnswer: question.canonicalAnswer,
       explanation: question.explanation,
     });
+  }
+
+  const correction = GEO_NATIVE_CORRECTIONS_V1[question.questionId];
+  if (correction) {
+    if (question.stem !== correction.englishStem) throw new Error(`${question.questionId}: English changed since native correction; review required`);
+    const reviewed = correction[language];
+    const options = Object.freeze(question.options.map((source) => {
+      const translated = reviewed.options[source];
+      if (!translated) throw new Error(`${question.questionId}: missing reviewed ${language} option: ${source}`);
+      return translated;
+    }));
+    return Object.freeze({stem: reviewed.stem, options, canonicalAnswer: options[question.correctIndex]!, explanation: reviewed.explanation});
   }
 
   // Per-question native translations take precedence over every generated path.
