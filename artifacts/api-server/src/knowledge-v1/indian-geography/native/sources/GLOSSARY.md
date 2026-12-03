@@ -336,3 +336,37 @@
 | Gharial | घड़ियाल | ਘੜਿਆਲ |
 
 GEO-VEG-001 native coverage: CP001–CP012, 648 owning questions, each with explicit Hindi and Punjabi stems, all four canonical options, and explanations. CP013 is the non-owning mastery set rather than an additional owning checkpoint.
+
+## GEO-SOI-001 — red and yellow soils
+
+| English | Hindi | Punjabi |
+| --- | --- | --- |
+| Red and yellow soil | लाल और पीली मिट्टी | ਲਾਲ ਅਤੇ ਪੀਲੀ ਮਿੱਟੀ |
+| Crystalline igneous rock | स्फटिकीय आग्नेय चट्टान | ਸਫ਼ਟਿਕੀ ਅਗਨੀ ਚੱਟਾਨ |
+| Parent rock | मूल चट्टान | ਮੂਲ ਚੱਟਾਨ |
+| Weathering | अपक्षय | ਅਪਖੰਡਨ |
+| Oxidation | ऑक्सीकरण | ਆਕਸੀਕਰਨ |
+| Hydration | जलयोजन | ਜਲਯੋਜਨ (ਪਾਣੀ ਨਾਲ ਜੁੜਨਾ) |
+| Red loamy soil | लाल दोमट मिट्टी | ਲਾਲ ਦੋਮਟ ਮਿੱਟੀ |
+| Piedmont | तलहटी | ਪਹਾੜ ਦੇ ਪੈਰਾਂ ਵਾਲੀ ਪੱਟੀ |
+
+Native editorial coverage: CP001–CP012, all 648 owning questions. Pre-existing exact CP001–CP003 contain 162 questions; CP004–CP012 add 486 explicit records keyed by canonical English options. All owning checkpoints have native Hindi and Punjabi stems, four options and explanations. CP013 is non-owning mastery material. The native-review audit requires zero pending owning questions by default.
+
+| English | Hindi | Punjabi |
+| --- | --- | --- |
+| Laterite soil | लैटेराइट मिट्टी | ਲੈਟਰਾਈਟ ਮਿੱਟੀ |
+| Arid soil | शुष्क मिट्टी | ਖ਼ੁਸ਼ਕ ਮਿੱਟੀ |
+| Forest soil | वन मिट्टी | ਜੰਗਲੀ ਮਿੱਟੀ |
+| Leaching | निक्षालन | ਧੁਲਾਈ (ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥਾਂ ਦਾ ਰਿਸਦੇ ਪਾਣੀ ਨਾਲ ਹਟਣਾ) |
+| Saline | लवणीय | ਲੂਣੀ |
+| Acidic | अम्लीय | ਤੇਜ਼ਾਬੀ |
+| Clayey | चिकनी | ਚੀਕਣੀ |
+| Soil erosion | मृदा अपरदन | ਮਿੱਟੀ ਦਾ ਖੁਰਨ |
+| Gully erosion | अवनालिका अपरदन | ਡੂੰਘੇ ਨਾਲਿਆਂ ਵਾਲਾ ਖੁਰਨ |
+| Sheet erosion | परत अपरदन | ਪਰਤੀ ਖੁਰਨ |
+| Contour ploughing | समोच्च जुताई | ਸਮ-ਉਚਾਈ ਰੇਖਾਵਾਂ ਅਨੁਸਾਰ ਵਾਹੀ |
+| Terrace cultivation | सीढ़ीदार खेती | ਪੌੜੀਦਾਰ ਖੇਤੀ |
+| Strip cropping | पट्टीदार खेती | ਪੱਟੀਦਾਰ ਖੇਤੀ |
+| Shelter belts | रक्षक वृक्ष-पट्टियाँ | ਰੁੱਖਾਂ ਦੀਆਂ ਰੱਖਿਆ ਪੱਟੀਆਂ |
+| Overgrazing | अतिचारण | ਹੱਦੋਂ ਵੱਧ ਚਰਾਈ |
+| Deccan | दक्कन | ਦੱਕਣ |
