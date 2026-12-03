@@ -32,3 +32,9 @@
 | GEO-AGR-001-CP005-Q002 | The stem asks for a cereal more suitable than paddy, but one distractor names rice itself and two others are not cereals. |
 | GEO-AGR-001-CP005-Q049, Q051 | The stems name a crop category, but several options fall outside that category. The translations preserve each distractor in its original position. |
 | GEO-AGR-001-CP005-Q094 | The explanation refers to conflicting climate requirements for apple and jute, but the incorrect options also include rubber in cold, dry Ladakh. The translations retain the English explanation's scope. |
+
+## GEO-MIN-001
+
+| Question ID | English-source issue |
+| --- | --- |
+| GEO-MIN-001-CP001-Q031 | The stem describes each listed mineral as containing iron. This overstates the basis for grouping manganese with iron ore and chromite. The intended exam classification groups these resources by their role in iron, steel and ferro-alloys. |
