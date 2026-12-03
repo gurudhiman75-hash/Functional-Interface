@@ -63,7 +63,6 @@ function StudyFields({ story, disabled, update, aiAvailable }: { story: Story; d
     }} />
     <Area label="Background" rows={3} value={story.background} disabled={disabled} onChange={(background) => patch({ background })} />
     <Area label="Why it matters" value={story.why} disabled={disabled} onChange={(why) => patch({ why })} />
-    <Area label="Key facts (one per line)" rows={4} value={story.keyFacts.join('\n')} disabled={disabled} onChange={(text) => patch({ keyFacts: text ? text.split('\n') : [] })} />
     <Area label="Revision note" value={story.revision} disabled={disabled} onChange={(revision) => patch({ revision })} />
     {story.mcqs.map((mcq, index) => <div key={index} className="rounded-md border p-2">
       <McqFields mcq={mcq} label={`Question ${index + 1}`} disabled={disabled} onChange={(next) => patch({ mcqs: story.mcqs.map((item, i) => i === index ? next : item) })} />
@@ -92,11 +91,11 @@ function TranslationFields({ story, language, disabled, update, aiAvailable }: {
     }} />
     <LocalTranslateButton story={story} language={language} disabled={disabled} apply={(translated) => set(translated)} />
     <Area label={`${name} headline`} value={text.title} disabled={disabled} onChange={(title) => set({ title })} />
-    {story.note ? <Area label={`${name} note: ${story.note}`} rows={3} value={text.note} disabled={disabled} onChange={(note) => set({ note })} /> : null}
+    {story.note ? <Area label={`${name} summary: ${story.note}`} rows={3} value={text.note} disabled={disabled} onChange={(note) => set({ note })} /> : null}
+    {story.keyFacts.map((fact, index) => <Area key={index} label={`Bullet: ${fact}`} value={text.keyFacts[index] ?? ''} disabled={disabled}
+      onChange={(value) => set({ keyFacts: story.keyFacts.map((_, i) => i === index ? value : text.keyFacts[i] ?? '') })} />)}
     {story.background ? <Area label={`Background: ${story.background}`} rows={3} value={text.background} disabled={disabled} onChange={(background) => set({ background })} /> : null}
     {story.why ? <Area label={`Why it matters: ${story.why}`} value={text.why} disabled={disabled} onChange={(why) => set({ why })} /> : null}
-    {story.keyFacts.map((fact, index) => <Area key={index} label={`Fact: ${fact}`} value={text.keyFacts[index] ?? ''} disabled={disabled}
-      onChange={(value) => set({ keyFacts: story.keyFacts.map((_, i) => i === index ? value : text.keyFacts[i] ?? '') })} />)}
     {story.revision ? <Area label={`Revision note: ${story.revision}`} value={text.revision} disabled={disabled} onChange={(revision) => set({ revision })} /> : null}
     {story.mcqs.map((source, index) => <div key={index} className="rounded-md border p-2">
       <McqFields mcq={text.mcqs[index] ?? emptyMcq(source.answer)} source={source} label={`Question ${index + 1}`} disabled={disabled}
@@ -154,10 +153,11 @@ export function QuickDeskStoryCard({ story, index, count, references, aiAvailabl
       <Button size="icon" variant="ghost" aria-label="Remove" disabled={disabled} onClick={remove}><Trash2 className="h-4 w-4" /></Button>
     </div>
     <Input aria-label={`Headline ${index + 1}`} placeholder="Headline" value={story.title} disabled={disabled} onChange={(event) => patch({ title: event.target.value })} />
-    <Area label="Your note or exam pointer (optional)" value={story.note} disabled={disabled} onChange={(note) => patch({ note })} />
+    <Area label="Summary of the event" rows={3} value={story.note} disabled={disabled} onChange={(note) => patch({ note })} />
+    <Area label="Key points (one bullet per line)" rows={5} value={story.keyFacts.join('\n')} disabled={disabled} onChange={(text) => patch({ keyFacts: text ? text.split('\n') : [] })} />
     <Section title="AI draft" hint="model chosen in AI model settings"><LocalAiDraft story={story} disabled={disabled} update={update} /></Section>
     <Section title="Tags" hint={tagCount ? `${tagCount} added` : undefined}><TagFields story={story} references={references} disabled={disabled} update={update} /></Section>
-    <Section title="Study material" hint={story.mcqs.length ? `${story.mcqs.length} question(s)` : undefined}><StudyFields story={story} disabled={disabled} update={update} aiAvailable={aiAvailable} /></Section>
+    <Section title="Background, relevance and questions" hint={story.mcqs.length ? `${story.mcqs.length} question(s)` : undefined}><StudyFields story={story} disabled={disabled} update={update} aiAvailable={aiAvailable} /></Section>
     {(['hi', 'pa'] as const).map((language) => <Section key={language} title={LANGUAGE_NAMES[language]} hint={story.translations[language]?.title ? 'started' : undefined}>
       <TranslationFields story={story} language={language} disabled={disabled} update={update} aiAvailable={aiAvailable} />
     </Section>)}

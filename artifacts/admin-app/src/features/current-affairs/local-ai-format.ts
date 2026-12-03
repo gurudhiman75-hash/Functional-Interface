@@ -5,16 +5,16 @@ export type DraftFormat = { instructions: string; points: number; questions: num
 
 export const DEFAULT_FORMAT: DraftFormat = {
   instructions: `Write in simple, direct English.
-whyInNews: 2 sentences saying what happened, who did it and when.
-keyPoints: one fact each, under 25 words. Put figures, dates, places and organisations first.
-background: 2 or 3 sentences of context.
-examRelevance: 1 sentence naming the subject area.
+whyInNews: the summary of the event in 2 or 3 sentences: what happened, who did it and when.
+keyPoints: bullet points, one fact each, under 25 words. Put figures, dates, places and organisations first.
+background: leave empty.
+examRelevance: leave empty.
 Questions: prelims style, testing a specific fact.`,
   points: 5,
   questions: 2,
 };
 
-const KEY = 'examtree.local-draft-format';
+const KEY = 'examtree.draft-format-v2';
 const count = (value: unknown, min: number, max: number, fallback: number) =>
   typeof value === 'number' && Number.isInteger(value) && value >= min && value <= max ? value : fallback;
 
