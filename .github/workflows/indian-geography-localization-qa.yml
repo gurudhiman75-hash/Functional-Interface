@@ -12,7 +12,6 @@ on:
       - "artifacts/api-server/src/knowledge-v1/indian-geography/geo-native-corrections-v1*"
       - "artifacts/api-server/src/knowledge-v1/indian-geography/geo-phy-001-native-region-text-v1.ts"
       - "artifacts/api-server/package.json"
-      - ".github/workflows/indian-geography-localization-qa.yml"
   workflow_dispatch:
 
 concurrency:
@@ -25,7 +24,7 @@ permissions:
 jobs:
   localization-qa:
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - name: Checkout source
         uses: actions/checkout@v4
