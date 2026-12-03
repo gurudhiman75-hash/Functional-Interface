@@ -5,6 +5,16 @@ import { requireAdminPermission } from "../lib/admin-rbac";
 import { evaluateTranslationQuality, type TranslationOptionInput } from "../lib/admin-translation-operations";
 import { supportsExactNativeReplay, readPersistedNativeSnapshot, readRevisedNativeSnapshot, nativeSourceQuestion } from "../question-studio/persisted-native-review-format";
 
+/** Two-person rule exception for small teams. Empty by default: nobody may approve or
+ * promote their own manual Hindi/Punjabi edit. Set EXAMTREE_NATIVE_SELF_REVIEW_USER_IDS
+ * to a comma-separated list of admin user ids to allow those accounts to review
+ * their own edits. Every such approval is recorded in the audit event. */
+function selfReviewPermitted(userId: string | undefined): boolean {
+  const allowed = (process.env.EXAMTREE_NATIVE_SELF_REVIEW_USER_IDS ?? "")
+    .split(",").map((value) => value.trim().toLowerCase()).filter(Boolean);
+  return Boolean(userId) && allowed.includes(String(userId).toLowerCase());
+}
+
 const router = Router();
 // Separate opt-in from the existing read-only native preview. Schema migration
 // must be verified before enabling editorial persistence in a candidate.
@@ -384,7 +394,7 @@ async function approveNativeLanguages(
       if(old){
         // An actual human edit requires a different reviewer. The machine
         // generated no-edit draft is distinguishable by its audited origin.
-        if(String(old.editorUserId)===actor){
+        if(String(old.editorUserId)===actor && !selfReviewPermitted(actor)){
           const audit=await tx`
             SELECT snapshot->>'machineGenerated' AS "machineGenerated"
             FROM content.question_studio_native_locale_events
@@ -419,7 +429,7 @@ async function approveNativeLanguages(
         INSERT INTO content.question_studio_native_locale_events
           (native_locale_id,revision,action,actor_user_id,reason,snapshot)
         VALUES(${nativeId}::uuid,${newRevision},'approve',${actor}::uuid,${reason},
-          ${JSON.stringify({language,...q,status:"approved",machineGenerated:!old,quality})}::jsonb)`;
+          ${JSON.stringify({language,...q,status:"approved",machineGenerated:!old,quality,selfReviewedByPolicy:Boolean(old&&String(old.editorUserId)===actor&&selfReviewPermitted(actor))})}::jsonb)`;
       outcome.push({language,status:"approved",revision:newRevision});
     }
     return {approved:outcome,englishStatus:"approved"};
@@ -525,6 +535,8 @@ async function promoteNativeLanguages(
     const machineAuthored=new Set<string>();
     for(const d of drafts) {
       if(d.editorUserId!==d.reviewerUserId)continue;
+      // Accounts on the self-review allowlist may promote their own approved edits.
+      if(selfReviewPermitted(userId)){machineAuthored.add(String(d.language));continue;}
       // Generated language content has no human translator. Only a
       // machine-origin audit event for this exact approved revision
       // qualifies; manually edited self-reviews never qualify.
