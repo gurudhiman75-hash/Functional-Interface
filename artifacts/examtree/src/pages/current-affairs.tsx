@@ -303,7 +303,7 @@ export default function CurrentAffairsPage() {
                 <h2>Earlier briefings</h2>
                 <ul>
                   {earlier.map((item) => (
-                    <li key={item.id}><Link href={learningResourceHref(item)}>{item.title}<small>{formatLearningResourceDate(item)}</small></Link></li>
+                    <li key={item.id}><Link href={learningResourceHref(item)} data-testid={`open-learning-resource-${item.id}`}><span>{item.title}</span><small>{formatLearningResourceDate(item)}</small></Link></li>
                   ))}
                 </ul>
               </section>
