@@ -21,6 +21,26 @@ export const STORY_CATEGORIES = [
 ] as const;
 const MAX_CATEGORIES = 4;
 
+/** Topic names as readers see them. Keep in step with the admin list. */
+export const CATEGORY_LABELS: Record<(typeof STORY_CATEGORIES)[number], Record<DeskLanguage, string>> = {
+  national: { en: "National", hi: "राष्ट्रीय", pa: "ਰਾਸ਼ਟਰੀ" },
+  economy_banking: { en: "Economy & Banking", hi: "अर्थव्यवस्था और बैंकिंग", pa: "ਅਰਥਵਿਵਸਥਾ ਅਤੇ ਬੈਂਕਿੰਗ" },
+  international: { en: "International", hi: "अंतरराष्ट्रीय", pa: "ਅੰਤਰਰਾਸ਼ਟਰੀ" },
+  sports: { en: "Sports", hi: "खेल", pa: "ਖੇਡਾਂ" },
+  science_tech: { en: "Science & Tech", hi: "विज्ञान और प्रौद्योगिकी", pa: "ਵਿਗਿਆਨ ਅਤੇ ਤਕਨਾਲੋਜੀ" },
+  environment: { en: "Environment", hi: "पर्यावरण", pa: "ਵਾਤਾਵਰਣ" },
+  punjab: { en: "Punjab", hi: "पंजाब", pa: "ਪੰਜਾਬ" },
+  defence_security: { en: "Defence & Security", hi: "रक्षा और सुरक्षा", pa: "ਰੱਖਿਆ ਅਤੇ ਸੁਰੱਖਿਆ" },
+  appointments: { en: "Appointments", hi: "नियुक्तियां", pa: "ਨਿਯੁਕਤੀਆਂ" },
+  awards: { en: "Awards & Honours", hi: "पुरस्कार और सम्मान", pa: "ਪੁਰਸਕਾਰ ਅਤੇ ਸਨਮਾਨ" },
+  obituaries: { en: "Obituaries", hi: "निधन", pa: "ਦੇਹਾਂਤ" },
+  schemes_policy: { en: "Schemes & Policy", hi: "योजनाएं और नीति", pa: "ਯੋਜਨਾਵਾਂ ਅਤੇ ਨੀਤੀ" },
+  reports_indices: { en: "Reports & Indices", hi: "रिपोर्ट और सूचकांक", pa: "ਰਿਪੋਰਟਾਂ ਅਤੇ ਸੂਚਕਾਂਕ" },
+  agreements: { en: "MoUs & Agreements", hi: "समझौते", pa: "ਸਮਝੌਤੇ" },
+  summits: { en: "Summits & Conferences", hi: "शिखर सम्मेलन", pa: "ਸਿਖਰ ਸੰਮੇਲਨ" },
+  important_days: { en: "Important Days", hi: "महत्वपूर्ण दिवस", pa: "ਮਹੱਤਵਪੂਰਨ ਦਿਨ" },
+};
+
 export type Story = StoryText & {
   id: string; url: string; sourceName: string; tags: StoryTags; categories: string[];
   assigneeId: string; editorNote: string;
@@ -188,10 +208,10 @@ export function describeChanges(before: Story[], after: Story[]) {
   ].filter(Boolean).join(", ").slice(0, 600);
 }
 
-const LABELS: Record<DeskLanguage, { news: string; background: string; why: string; facts: string; revision: string; practice: string; answer: string; source: string; tags: string }> = {
-  en: { news: "Why in news", background: "Background", why: "Why it matters", facts: "Key facts", revision: "Revision note", practice: "Practice questions", answer: "Answer", source: "Source", tags: "Study tags" },
-  hi: { news: "चर्चा में क्यों", background: "पृष्ठभूमि", why: "यह क्यों महत्वपूर्ण है", facts: "मुख्य तथ्य", revision: "पुनरावृत्ति नोट", practice: "अभ्यास प्रश्न", answer: "उत्तर", source: "स्रोत", tags: "विषय टैग" },
-  pa: { news: "ਚਰਚਾ ਵਿੱਚ ਕਿਉਂ", background: "ਪਿਛੋਕੜ", why: "ਇਹ ਕਿਉਂ ਮਹੱਤਵਪੂਰਨ ਹੈ", facts: "ਮੁੱਖ ਤੱਥ", revision: "ਦੁਹਰਾਈ ਨੋਟ", practice: "ਅਭਿਆਸ ਪ੍ਰਸ਼ਨ", answer: "ਉੱਤਰ", source: "ਸਰੋਤ", tags: "ਵਿਸ਼ਾ ਟੈਗ" },
+const LABELS: Record<DeskLanguage, { news: string; background: string; why: string; facts: string; revision: string; practice: string; answer: string; source: string; tags: string; topics: string }> = {
+  en: { news: "Why in news", background: "Background", why: "Why it matters", facts: "Key facts", revision: "Revision note", practice: "Practice questions", answer: "Answer", source: "Source", tags: "Study tags", topics: "Topics" },
+  hi: { news: "चर्चा में क्यों", background: "पृष्ठभूमि", why: "यह क्यों महत्वपूर्ण है", facts: "मुख्य तथ्य", revision: "पुनरावृत्ति नोट", practice: "अभ्यास प्रश्न", answer: "उत्तर", source: "स्रोत", tags: "विषय टैग", topics: "विषय" },
+  pa: { news: "ਚਰਚਾ ਵਿੱਚ ਕਿਉਂ", background: "ਪਿਛੋਕੜ", why: "ਇਹ ਕਿਉਂ ਮਹੱਤਵਪੂਰਨ ਹੈ", facts: "ਮੁੱਖ ਤੱਥ", revision: "ਦੁਹਰਾਈ ਨੋਟ", practice: "ਅਭਿਆਸ ਪ੍ਰਸ਼ਨ", answer: "ਉੱਤਰ", source: "ਸਰੋਤ", tags: "ਵਿਸ਼ਾ ਟੈਗ", topics: "ਵਿਸ਼ੇ" },
 };
 
 export function renderDeskMarkdown(stories: Story[], language: DeskLanguage) {
@@ -208,6 +228,8 @@ export function renderDeskMarkdown(stories: Story[], language: DeskLanguage) {
       text.background ? `**${label.background}:** ${text.background}` : "",
       text.why ? `**${label.why}:** ${text.why}` : "",
       text.revision ? `> **${label.revision}:** ${text.revision}` : "",
+      // The topic: links carry the key for filters; other readers just see the names.
+      story.categories.length ? `**${label.topics}:** ${story.categories.map((key) => `[${CATEGORY_LABELS[key as keyof typeof CATEGORY_LABELS]?.[language] ?? key}](topic:${key})`).join(" · ")}` : "",
       tags.length ? `**${label.tags}:** ${tags.join(" · ")}` : "",
       story.url ? `[${label.source}: ${story.sourceName}](${story.url})` : "",
     ].filter(Boolean).join("\n\n");
