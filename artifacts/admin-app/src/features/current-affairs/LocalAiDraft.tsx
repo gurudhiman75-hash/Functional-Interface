@@ -6,6 +6,7 @@ import { Button } from '@/components/ui/button';
 import { providerOf, readAiSettings, setupProblem, useAiSettings } from '@/features/current-affairs/ai-models';
 import { MAX_SOURCE, MIN_SOURCE, draftWithAi } from '@/features/current-affairs/local-ai';
 import { DEFAULT_FORMAT, saveFormat, useDraftFormat } from '@/features/current-affairs/local-ai-format';
+import { decodeEntities } from '@/features/current-affairs/text-clean';
 import { getSourceText, type Story } from '@/features/current-affairs/quick-desk-api';
 
 const message = (error: unknown) => error instanceof Error ? error.message : 'Unknown error';
@@ -26,7 +27,7 @@ export function LocalAiDraft({ story, disabled, update }: { story: Story; disabl
 
   return <div className="space-y-2">
     {story.url ? <Button size="sm" variant="outline" disabled={disabled || busy !== null} onClick={() => run('text', 'Could not get the text', async () => {
-      setSource((await getSourceText(story.url)).text);
+      setSource(decodeEntities((await getSourceText(story.url)).text));
     })}>{spin('text', <FileText className="mr-2 h-4 w-4" />)}Get source text</Button> : null}
     <textarea aria-label="Source text" rows={6} value={source} disabled={disabled} onChange={(event) => setSource(event.target.value)}
       placeholder="Source text: paste your notes, or text you are permitted to use" className="w-full rounded-md border bg-background px-3 py-2 text-sm" />
@@ -58,5 +59,12 @@ export function LocalAiDraft({ story, disabled, update }: { story: Story; disabl
       });
     }}>{spin('draft', <Sparkles className="mr-2 h-4 w-4" />)}Draft with AI</Button>
     {notes.map((note) => <p key={note} className="text-xs text-amber-700 dark:text-amber-400">{note}</p>)}
+    {story.keyFacts.length || story.background || story.why || story.mcqs.length ? <div className="space-y-1 rounded-md border bg-muted/30 p-2 text-xs">
+      <p className="font-medium">In this story now (edit it under Study material)</p>
+      {story.why ? <p><span className="font-medium">Why it matters:</span> {story.why}</p> : null}
+      {story.background ? <p><span className="font-medium">Background:</span> {story.background}</p> : null}
+      {story.keyFacts.length ? <ul className="list-disc space-y-0.5 pl-4">{story.keyFacts.map((fact, index) => <li key={index}>{fact}</li>)}</ul> : null}
+      {story.mcqs.length ? <p>{story.mcqs.length} question(s)</p> : null}
+    </div> : null}
   </div>;
 }
