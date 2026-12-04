@@ -7,7 +7,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import { CurrentAffairsTabs } from '@/features/current-affairs/CurrentAffairsTabs';
-import { getSources, saveSource, testFeed, type FeedSource, type FeedTest } from '@/features/current-affairs/quick-desk-api';
+import { getSources, importSourceDirectory, saveSource, testFeed, type FeedSource, type FeedTest } from '@/features/current-affairs/quick-desk-api';
 import { CATEGORIES, subjectCategory } from '@/features/current-affairs/quick-desk-categories';
 import { useAdminPermissions } from '@/integrations/AdminPermissionContext';
 
@@ -27,6 +27,8 @@ export function CurrentAffairsSourcesPage() {
   const [form, setForm] = useState<Form | null>(null);
   const [test, setTest] = useState<{ url: string; result?: FeedTest; error?: string } | null>(null);
   const [busy, setBusy] = useState(false);
+  const [query, setQuery] = useState('');
+  const [track, setTrack] = useState('');
 
   const load = useCallback(() => getSources().then((result) => { setData(result); setError(null); }).catch((caught) => setError(message(caught))), []);
   useEffect(() => { void load(); }, [load]);
@@ -41,6 +43,18 @@ export function CurrentAffairsSourcesPage() {
       showToast.success('Source saved');
     } catch (caught) { showToast.error('Not saved', message(caught)); } finally { setBusy(false); }
   };
+  const importDirectory = async () => {
+    setBusy(true);
+    try {
+      const result = await importSourceDirectory();
+      await load();
+      showToast.success('Source directory imported', `${result.added} added, ${result.updated} updated. Feeds needing a rights check stay off.`);
+    } catch (caught) { showToast.error('Import failed', message(caught)); } finally { setBusy(false); }
+  };
+  const needle = query.trim().toLowerCase();
+  const matches = (source: FeedSource) =>
+    (!track || source.directory?.tracks.includes(track)) &&
+    (!needle || `${source.name} ${source.directory?.capture ?? ''} ${source.directory?.category ?? ''}`.toLowerCase().includes(needle));
   const runTest = (url: string) => {
     setBusy(true);
     setTest({ url });
@@ -80,13 +94,22 @@ export function CurrentAffairsSourcesPage() {
 
   return <div className="space-y-4">
     <PageHeader title="News sources" description="Add, test and switch feeds on or off." icon={<Rss className="h-5 w-5" />}
-      actions={<Button disabled={!canManage || !data} onClick={() => { setTest(null); setForm(blank); }}>Add feed</Button>} />
+      actions={<div className="flex gap-2">
+        <Button variant="outline" disabled={!canManage || !data || busy} onClick={() => void importDirectory()}>Import source directory</Button>
+        <Button disabled={!canManage || !data} onClick={() => { setTest(null); setForm(blank); }}>Add feed</Button>
+      </div>} />
     <CurrentAffairsTabs />
     {error ? <div role="alert" className="text-sm text-destructive">{error} <button className="underline" onClick={() => void load()}>Retry</button></div> : null}
     {!data && !error ? <p className="flex items-center gap-2 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin" />Loading…</p> : null}
+    {data ? <div className="flex flex-wrap gap-2">
+      <Input aria-label="Search sources" className="max-w-xs" placeholder="Search sources or topics" value={query} onChange={(event) => setQuery(event.target.value)} />
+      <select aria-label="Exam track" className="h-9 rounded-md border bg-background px-2 text-sm" value={track} onChange={(event) => setTrack(event.target.value)}>
+        <option value="">All exams</option><option value="Punjab">Punjab exams</option><option value="SSC">SSC</option><option value="Banking">Banking</option>
+      </select>
+    </div> : null}
     {form && !form.id ? <Card><CardContent className="p-4">{editor(form)}</CardContent></Card> : null}
     {data ? CATEGORIES.filter((group) => group.key !== 'official').map((group) => {
-      const members = data.sources.filter((source) => subjectCategory(source.domain) === group.key);
+      const members = data.sources.filter((source) => subjectCategory(source.domain) === group.key && matches(source));
       const failed = members.filter((source) => source.active && source.lastStatus === 'failure').length;
       return members.length === 0 ? null : <section key={group.key} className="space-y-2">
         <h2 className="text-sm font-semibold">{group.label} ({members.length}){failed ? <span className="ml-2 font-normal text-destructive">{failed} failed</span> : null}</h2>
@@ -99,12 +122,18 @@ export function CurrentAffairsSourcesPage() {
               {!source.active ? 'Disabled' : source.lastStatus === 'failure' ? 'Last sync failed' : source.lastStatus === 'success' ? 'Last sync OK' : 'Not synced yet'}
             </span>
           </div>
+          {source.directory ? <>
+            <p className="text-xs">{source.directory.capture}</p>
+            <p className="text-xs text-muted-foreground">{source.directory.category} · {source.directory.tracks.join(', ')}</p>
+            {source.directory.notes ? <p className="text-xs text-muted-foreground">{source.directory.notes}</p> : null}
+          </> : null}
           <p className="break-all text-xs text-muted-foreground">{source.mode === 'manual' ? 'Not fetched directly' : words(source.mode)} · {source.feedUrl || source.pageUrl}</p>
           <p className="text-xs text-muted-foreground">{source.lastSyncedAt ? `Last attempt ${new Date(source.lastSyncedAt).toLocaleString('en-IN')}` : 'Never attempted'}</p>
           {source.lastStatus === 'failure' && source.lastError ? <p className="break-words text-xs text-destructive">{source.lastError.slice(0, 240)}</p> : null}
           <div className="flex flex-wrap gap-2">
             <Button size="sm" variant="outline" disabled={!canManage || busy} onClick={() => { setTest(null); setForm(formFor(source)); }}>Edit</Button>
             <Button size="sm" variant="outline" disabled={!canManage || busy} onClick={() => void save({ ...formFor(source), active: !source.active })}>{source.active ? 'Disable' : 'Enable'}</Button>
+            <Button size="sm" variant="ghost" asChild><a href={source.pageUrl} target="_blank" rel="noopener noreferrer">Open page</a></Button>
             {source.feedUrl ? <Button size="sm" variant="ghost" disabled={!canManage || busy} onClick={() => runTest(source.feedUrl)}>Test</Button> : null}
           </div>
           {source.feedUrl ? testReport(source.feedUrl) : null}

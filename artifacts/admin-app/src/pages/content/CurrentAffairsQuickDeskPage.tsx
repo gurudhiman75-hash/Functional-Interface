@@ -10,6 +10,7 @@ import { Input } from '@/components/ui/input';
 import { CurrentAffairsTabs } from '@/features/current-affairs/CurrentAffairsTabs';
 import { AiModelSettings } from '@/features/current-affairs/AiModelSettings';
 import { TranslateAll } from '@/features/current-affairs/TranslateAll';
+import { AiPick } from '@/features/current-affairs/AiPick';
 import { DraftAll } from '@/features/current-affairs/DraftAll';
 import { QuickDeskStoryCard } from '@/features/current-affairs/QuickDeskStoryCard';
 import {
@@ -52,6 +53,7 @@ export function CurrentAffairsQuickDeskPage() {
   const [editor, setEditor] = useState<{ date: string; stories: Story[]; dirty: boolean; revision: number }>({ date: '', stories: [], dirty: false, revision: 0 });
   const [history, setHistory] = useState<HistoryEntry[] | null>(null);
   const [search, setSearch] = useState('');
+  const [showHidden, setShowHidden] = useState(false);
   const [source, setSource] = useState('');
   const [category, setCategory] = useState<CategoryKey | ''>('');
   const [tag, setTag] = useState('');
@@ -170,10 +172,19 @@ export function CurrentAffairsQuickDeskPage() {
               }).catch(fail).finally(() => setBusy(null));
             }}>{spin('fetch', <RefreshCw className="mr-2 h-4 w-4" />)}Fetch latest</Button>
           </div>
+          <AiPick items={(desk?.headlines ?? []).map(({ id, title, url, sourceName }) => ({ id, title, url, sourceName }))} added={added} disabled={!canEdit || !idle}
+            onAdd={(picked) => change((current) => [...current, ...picked.filter((item) => !current.some((story) => story.url === item.url)).map((item) => {
+              const lead = (desk?.headlines ?? []).find((headline) => headline.id === item.id);
+              return emptyStory({ title: item.title, url: item.url, sourceName: item.sourceName, note: lead && allowsReuse(lead.url) ? lead.summary : '', categories: suggestTags(item.title, lead?.summary ?? '') });
+            })])} />
           <div className="flex flex-wrap gap-2" role="group" aria-label="Categories">
             {chips.map((chip) => <Button key={chip.key || 'all'} size="sm" variant={category === chip.key ? 'default' : 'outline'} aria-pressed={category === chip.key}
               onClick={() => { setCategory(chip.key); setSource(''); }}>{chip.label} ({chip.count})</Button>)}
           </div>
+          {(desk?.hiddenCount ?? 0) > 0 ? <p className="text-xs text-muted-foreground">
+            {desk?.hiddenCount} headlines hidden as unlikely to matter for exams (crime, celebrity, daily chatter).{' '}
+            <button type="button" className="underline" onClick={() => setShowHidden((value) => !value)}>{showHidden ? 'Hide them' : 'Review them'}</button>
+          </p> : null}
           <div className="flex flex-wrap gap-2">
             <Input aria-label="Search headlines" placeholder="Search headlines" value={search} onChange={(event) => setSearch(event.target.value)} className="min-w-[160px] flex-1" />
             <select aria-label="Source" value={source} onChange={(event) => setSource(event.target.value)} className="h-9 rounded-md border bg-background px-2 text-sm">
@@ -209,6 +220,17 @@ export function CurrentAffairsQuickDeskPage() {
                 </Button>
               </li>;
             })}
+            {showHidden ? (desk?.hidden ?? []).map((item) => <li key={item.id} className="flex items-start gap-3 py-2.5 opacity-80">
+              <div className="min-w-0 flex-1">
+                <p className="text-sm">{item.title}</p>
+                <a href={item.url} target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground underline">{item.sourceName}</a>
+                <span className="ml-2 rounded-full border px-2 py-0.5 text-[11px] text-muted-foreground">{item.hiddenReason}</span>
+              </div>
+              <Button size="sm" variant="outline" disabled={!canEdit || !idle} aria-label={`Add anyway: ${item.title}`}
+                onClick={() => change((current) => [...current, emptyStory({ title: item.title, url: item.url, sourceName: item.sourceName, note: '', categories: suggestTags(item.title, item.summary) })])}>
+                <Plus className="h-4 w-4" />
+              </Button>
+            </li>) : null}
             {visible.length === 0 ? <li className="py-8 text-center text-sm text-muted-foreground">No headlines for this date. Try Fetch latest.</li> : null}
           </ul>
         </CardContent></Card>

@@ -26,6 +26,7 @@ export type References = {
 };
 export type QuickDesk = {
   date: string; headlines: (Headline & { duplicates: Headline[] })[];
+  hidden?: (Headline & { hiddenReason: string })[]; hiddenCount?: number;
   stage: Stage; revision: number; stories: Story[];
   approved: Language[]; published: Language[];
   references: References; aiAvailable: boolean;
@@ -35,6 +36,7 @@ export type RangeDay = { date: string; stage: Stage; approved: Language[]; stori
 export type FeedSource = {
   id: string; name: string; sourceType: string; domain: string | null; mode: string; feedUrl: string; pageUrl: string;
   active: boolean; lastSyncedAt: string | null; lastStatus: string | null; lastError: string | null;
+  directory?: { category: string; tracks: string[]; capture: string; access: string; notes: string } | null;
 };
 export type FeedTest = { count: number; undated: number; sample: { title: string; publishedAt: string | null }[] };
 
@@ -69,4 +71,5 @@ export const allowsReuse = (url: string) => /^https:\/\/((www\.)?pib\.gov\.in|((
 export const getSourceText = (url: string) => post<{ text: string }>('/source-text', { url });
 export const getSources = () => get<{ sources: FeedSource[]; domains: string[]; types: string[] }>('/sources');
 export const testFeed = (feedUrl: string) => post<FeedTest>('/sources/test', { feedUrl });
+export const importSourceDirectory = () => post<{ added: number; updated: number; feeds: number; total: number }>('/sources/import-directory', {});
 export const saveSource = (source: Record<string, unknown>) => post('/sources/save', source);

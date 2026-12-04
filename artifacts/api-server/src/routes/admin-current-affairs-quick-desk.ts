@@ -87,6 +87,8 @@ router.get("/quick/sources", authenticate, read, (_req, res) =>
   respond(res, async () => (await sources()).listFeedSources()));
 router.post("/quick/sources/test", authenticate, publish, (req, res) =>
   respond(res, async () => (await sources()).testFeed(req.body?.feedUrl)));
+router.post("/quick/sources/import-directory", authenticate, publish, (req, res) =>
+  respond(res, async () => (await sources()).importSourceDirectory(actor(req))));
 router.post("/quick/sources/save", authenticate, publish, (req, res) =>
   respond(res, async () => (await sources()).saveFeedSource(req.body ?? {}, actor(req))));
 

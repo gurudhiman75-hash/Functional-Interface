@@ -1,9 +1,10 @@
 // Feed source manager: list, add, edit, switch off and test RSS/Atom sources.
-import { randomUUID } from "node:crypto";
+import { createHash, randomUUID } from "node:crypto";
 
 import { sqlClient } from "../lib/db";
 import { parseSyndicationFeed } from "./ingestion";
 import { fetchBoundedOfficialText } from "./source-fetch";
+import sourceDirectory from "./source-directory.json";
 
 const DOMAINS = ["national", "economy_banking", "science_space", "punjab", "international", "sports", "environment", "other"];
 const TYPES = ["newspaper", "official", "regulator", "state_government", "international_organization", "newswire", "other"];
@@ -29,7 +30,8 @@ export async function listFeedSources() {
       SELECT id::text AS id, name, source_type AS "sourceType", coverage_domain AS "domain",
         ingestion_mode AS mode, COALESCE(feed_url, '') AS "feedUrl", COALESCE(listing_url, base_url) AS "pageUrl",
         is_active AS active, last_ingested_at::text AS "lastSyncedAt",
-        last_ingestion_status AS "lastStatus", last_ingestion_error AS "lastError"
+        last_ingestion_status AS "lastStatus", last_ingestion_error AS "lastError",
+        metadata->'directory' AS "directory"
       FROM content.current_affairs_sources
       ORDER BY is_active DESC, name
     `,
@@ -114,4 +116,70 @@ export async function saveFeedSource(input: Record<string, unknown>, actorUserId
     `;
   });
   return { saved: true };
+}
+
+type DirectoryEntry = {
+  name: string; category: string; domain: string; tracks: string[]; capture: string; access: string;
+  page: string; feed: string | null; notes: string; type: string;
+};
+
+export const keyFor = (name: string, page: string) => {
+  const slug = name.toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_+|_+$/g, "").slice(0, 50) || "source";
+  return `dir_${slug}_${createHash("sha1").update(page).digest("hex").slice(0, 6)}`;
+};
+
+/**
+ * Loads the curated ExamTree source directory (reference pages, portals and feeds).
+ * Existing sources are only given directory details; their on/off state and fetch
+ * settings are never changed. Feeds that need a rights review stay switched off.
+ */
+export async function importSourceDirectory(actorUserId: string) {
+  const entries = sourceDirectory as DirectoryEntry[];
+  let added = 0, updated = 0, feeds = 0;
+  await sqlClient.begin(async (tx) => {
+    const client = tx as unknown as typeof sqlClient;
+    for (const entry of entries) {
+      const rightsReview = /rights|licens/i.test(entry.access);
+      const feedUrl = entry.feed && /^RSS$|Rights review RSS/i.test(entry.access) ? entry.feed : null;
+      const details = JSON.stringify({
+        directory: { category: entry.category, tracks: entry.tracks, capture: entry.capture, access: entry.access, notes: entry.notes },
+      });
+      const existing = await client`
+        SELECT id::text AS id FROM content.current_affairs_sources
+        WHERE lower(name) = ${entry.name.toLowerCase()} ${feedUrl ? client`OR feed_url = ${feedUrl}` : client``}
+        LIMIT 1
+      `;
+      if (existing[0]) {
+        await client`
+          UPDATE content.current_affairs_sources
+          SET metadata = metadata || ${details}::jsonb, listing_url = COALESCE(listing_url, ${entry.page}),
+            coverage_domain = COALESCE(coverage_domain, ${entry.domain}), updated_at = now()
+          WHERE id = ${existing[0].id}::uuid
+        `;
+        updated += 1;
+        continue;
+      }
+      const id = randomUUID();
+      const key = keyFor(entry.name, entry.page);
+      const fetchable = Boolean(feedUrl) && !rightsReview;
+      if (fetchable) feeds += 1;
+      await client`
+        INSERT INTO content.current_affairs_sources (
+          id, source_key, name, source_type, base_url, listing_url, feed_url, is_active, content_policy,
+          ingestion_mode, source_family, source_tier, coverage_domain, metadata
+        ) VALUES (
+          ${id}::uuid, ${key}, ${entry.name.slice(0, 120)}, ${entry.type}, ${new URL(entry.page).origin}, ${entry.page},
+          ${feedUrl}, ${fetchable}, 'discovery_only', ${fetchable ? "feed" : "manual"}, ${key}, 'specialist',
+          ${entry.domain}, ${JSON.stringify({ metadataOnly: true, addedFrom: "source_directory" })}::jsonb || ${details}::jsonb
+        )
+      `;
+      added += 1;
+    }
+    await client`
+      INSERT INTO platform.audit_events (id, actor_type, actor_user_id, action_key, entity_type, entity_id, summary)
+      VALUES (${randomUUID()}::uuid, 'user'::audit_actor_type, ${actorUserId}::uuid, 'current_affairs.source.directory_imported',
+        'current_affairs_source', ${randomUUID()}::uuid, ${`Source directory: ${added} added, ${updated} updated`})
+    `;
+  });
+  return { added, updated, feeds, total: entries.length };
 }

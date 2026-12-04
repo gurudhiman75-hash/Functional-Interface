@@ -8,6 +8,7 @@ import {
   renderDeskMarkdown, renderQuizMarkdown, type DeskDocument, type DeskLanguage, type Story,
 } from "./quick-desk-document";
 import { groupDuplicateHeadlines } from "./quick-desk-duplicates";
+import { splitByRelevance } from "./quick-desk-relevance";
 import { fillReleaseSummaries } from "./quick-desk-summaries";
 
 export type DeskStage = "draft" | "review" | "approved" | "published";
@@ -113,17 +114,21 @@ export async function loadQuickDesk(date: string) {
     publishedLanguages(sqlClient, date),
     loadReferences(),
   ]);
+  const cleaned = headlines.map((row) => ({
+    id: String(row.id),
+    title: String(row.title ?? "").replace(/\s+/g, " ").trim(),
+    url: String(row.url ?? ""),
+    sourceName: String(row.sourceName),
+    domain: String(row.domain ?? ""),
+    sourceType: String(row.sourceType ?? ""),
+    summary: String(row.summary ?? "").replace(/\s+/g, " ").trim().slice(0, 300),
+  }));
+  const { visible, hidden } = splitByRelevance(cleaned);
   return {
     date,
-    headlines: groupDuplicateHeadlines(headlines.map((row) => ({
-      id: String(row.id),
-      title: String(row.title ?? "").replace(/\s+/g, " ").trim(),
-      url: String(row.url ?? ""),
-      sourceName: String(row.sourceName),
-      domain: String(row.domain ?? ""),
-      sourceType: String(row.sourceType ?? ""),
-      summary: String(row.summary ?? "").replace(/\s+/g, " ").trim().slice(0, 300),
-    }))),
+    headlines: groupDuplicateHeadlines(visible),
+    hidden: hidden.slice(0, 300),
+    hiddenCount: hidden.length,
     stage: day.stage,
     revision: day.revision,
     stories: day.document.stories,
