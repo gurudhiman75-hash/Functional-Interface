@@ -10,8 +10,8 @@ const LANGUAGES = ["en", "hi", "pa"] as const;
 const SEEDS_PER_QL = 12;
 const qlIds = [...INT_001_CHAPTER_ADMIN_QUESTION_STUDIO_PACKAGE.permanentQlIds].sort();
 
-assert.equal(qlIds.length, 133, "INT-001 permanent QL count drifted.");
-assert.equal(new Set(qlIds).size, 133, "INT-001 permanent QL ownership contains duplicates.");
+assert.equal(qlIds.length, 139, "INT-001 permanent QL count drifted.");
+assert.equal(new Set(qlIds).size, 139, "INT-001 permanent QL ownership contains duplicates.");
 
 function stable(value: unknown): string {
   return JSON.stringify(value, (_key, item) =>

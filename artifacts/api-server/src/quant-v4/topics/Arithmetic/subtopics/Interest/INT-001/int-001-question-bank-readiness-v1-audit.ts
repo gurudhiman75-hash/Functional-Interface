@@ -28,7 +28,7 @@ assert.equal(authority.enablesQuestionBankWrites, false);
 assert.equal(authority.enablesTests, false);
 assert.equal(authority.enablesMocks, false);
 assert.equal(authority.enablesPublication, false);
-assert.equal(livePackage.permanentQlCount, 133);
+assert.equal(livePackage.permanentQlCount, 139);
 assert.equal(livePackage.questionBankStatus, "NOT_STORED");
 assert.equal(livePackage.questionBankWritable, false);
 assert.equal(livePackage.testEligible, false);
@@ -131,8 +131,8 @@ for (const checkpoint of livePackage.checkpoints) {
   }
 }
 
-assert.equal(reached.size, 399);
-assert.equal(generated, 399 * SEEDS_PER_SURFACE);
+assert.equal(reached.size, 417);
+assert.equal(generated, 417 * SEEDS_PER_SURFACE);
 assert.equal(normalizedFingerprints.size, generated);
 
 // Pin the real manual approval/conversion/publication safety chain used by the app.

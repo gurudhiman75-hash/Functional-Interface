@@ -40,16 +40,16 @@ jobs:
           version: 10.33.0
       - name: Install locked workspace dependencies
         run: pnpm install --frozen-lockfile
-      - name: Audit all 399 chapter-admin surfaces
+      - name: Audit all 417 chapter-admin surfaces
         shell: bash
         run: |
           set -o pipefail
           pnpm dlx tsx@4.20.6 artifacts/api-server/src/quant-v4/topics/Arithmetic/subtopics/Interest/INT-001/int-001-chapter-question-studio-admin-v1-audit.ts | tee int-001-chapter-question-studio-admin-v1.log
           grep -q 'PASS_INT_001_CHAPTER_ADMIN_QUESTION_STUDIO_V1_AUDIT' int-001-chapter-question-studio-admin-v1.log
           grep -q '"checkpointCount": 10' int-001-chapter-question-studio-admin-v1.log
-          grep -q '"permanentQlCount": 133' int-001-chapter-question-studio-admin-v1.log
-          grep -q '"qlLanguageSurfaceCount": 399' int-001-chapter-question-studio-admin-v1.log
-          grep -q '"generated": 399' int-001-chapter-question-studio-admin-v1.log
+          grep -q '"permanentQlCount": 139' int-001-chapter-question-studio-admin-v1.log
+          grep -q '"qlLanguageSurfaceCount": 417' int-001-chapter-question-studio-admin-v1.log
+          grep -q '"generated": 417' int-001-chapter-question-studio-admin-v1.log
           grep -q '"questionIdCollisions": 0' int-001-chapter-question-studio-admin-v1.log
           grep -q '"questionBankWritable": false' int-001-chapter-question-studio-admin-v1.log
       - name: Preserve 399-surface Question Studio closure
