@@ -18,7 +18,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-023": {
-        "template": "ਜੇ {knownValue} {partLabel}, {wholeLabel} ਦਾ {knownRate}% ਹਨ, ਤਾਂ {wholeLabel} ਦੀ ਕੁੱਲ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
+        "template": "ਜੇ {knownValue} {partLabel} ਕੁੱਲ {wholeLabel} ਦਾ {knownRate}% ਹਨ, ਤਾਂ {wholeLabel} ਦੀ ਕੁੱਲ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-051": {
@@ -78,11 +78,11 @@
         "difficulty": "Easy"
       },
       "PCT-QL-025": {
-        "template": "ਇੱਕ ਸਕੂਲ ਵਿੱਚ ਕੁੱਲ {wholeLabel} ਦਾ {knownRate}% {knownValue} ਹੈ। ਉਸੇ ਕੁੱਲ ਦੇ {targetRate}% ਨਾਲ ਦਰਸਾਈ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਸਕੂਲ ਵਿੱਚ ਕੁੱਲ {wholeLabel} ਦਾ {knownRate}% {knownValue} ਹੈ। ਉਸੇ ਕੁੱਲ ਦਾ {targetRate}% ਕਿੰਨਾ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-026": {
-        "template": "ਜੇ ਸਾਲਾਨਾ {wholeLabel} ਦਾ {knownRate}% {knownValue} ਹੈ, ਤਾਂ ਉਸੇ ਕੁੱਲ ਦੇ {targetRate}% ਨਾਲ ਦਰਸਾਈ ਰਕਮ ਪਤਾ ਕਰੋ।",
+        "template": "ਜੇ ਸਾਲਾਨਾ {wholeLabel} ਦਾ {knownRate}% {knownValue} ਹੈ, ਤਾਂ ਉਸੇ ਕੁੱਲ ਦਾ {targetRate}% ਕਿੰਨਾ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-061": {
@@ -110,7 +110,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-067": {
-        "template": "ਜੇ ਉਤਪਾਦਨ {wholeLabel} ਦਾ {knownRate}% {knownValue} ਹੈ, ਤਾਂ ਉਸੇ ਲਕਸ਼ ਦੇ {targetRate}% ਨਾਲ ਦਰਸਾਈ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
+        "template": "ਜੇ ਉਤਪਾਦਨ {wholeLabel} ਦਾ {knownRate}% {knownValue} ਹੈ, ਤਾਂ ਉਸੇ ਟੀਚਾ ਦਾ {targetRate}% ਕਿੰਨਾ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-068": {
@@ -130,7 +130,7 @@
   "PCT-CP-003": {
     "families": {
       "PCT-QL-005": {
-        "template": "ਕੁੱਲ {wholeValue} {wholeLabel} ਵਿੱਚੋਂ {partValue} {partLabel} ਹਨ। ਪਤਾ ਕਰੋ ਕਿ {partLabel}, {wholeLabel} ਦਾ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਹਨ।",
+        "template": "ਕੁੱਲ {wholeValue} {wholeLabel} ਵਿੱਚੋਂ {partValue} {partLabel} ਹਨ। ਪਤਾ ਕਰੋ ਕਿ {partLabel} ਕੁੱਲ {wholeLabel} ਦਾ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਹਨ।",
         "difficulty": "Easy"
       },
       "PCT-QL-006": {
@@ -206,7 +206,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-031": {
-        "template": "ਜੇ {wholeLabel} ਦਾ {knownRate}% {knownValue} ਹੈ, ਤਾਂ {targetValue} ਨਾਲ ਦਰਸਾਇਆ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਜੇ {wholeLabel} ਦਾ {knownRate}% {knownValue} ਹੈ, ਤਾਂ {targetValue} ਉਸੇ ਕੁੱਲ ਦਾ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਹੈ?",
         "difficulty": "Medium"
       },
       "PCT-QL-032": {
@@ -230,7 +230,7 @@
         "difficulty": "Hard"
       },
       "PCT-QL-085": {
-        "template": "ਜੇ {wholeLabel} ਦਾ {knownRate}% {valuePrefix}{knownValue} ਹੈ, ਤਾਂ {valuePrefix}{targetValue} ਨਾਲ ਦਰਸਾਇਆ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਜੇ {wholeLabel} ਦਾ {knownRate}% {valuePrefix}{knownValue} ਹੈ, ਤਾਂ {valuePrefix}{targetValue} ਉਸੇ ਕੁੱਲ ਦਾ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਹੈ?",
         "difficulty": "Medium"
       },
       "PCT-QL-086": {
@@ -242,7 +242,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-088": {
-        "template": "ਜੇ ਬੁਕਿੰਗ {wholeLabel} ਦਾ {knownRate}% {knownValue} ਹੈ, ਤਾਂ {targetValue} ਨਾਲ ਦਰਸਾਇਆ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਜੇ ਬੁਕਿੰਗ {wholeLabel} ਦਾ {knownRate}% {knownValue} ਹੈ, ਤਾਂ {targetValue} ਉਸੇ ਕੁੱਲ ਦਾ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਹੈ?",
         "difficulty": "Hard"
       },
       "PCT-QL-089": {
@@ -250,7 +250,7 @@
         "difficulty": "Hard"
       },
       "PCT-QL-090": {
-        "template": "ਜੇ ਕੁੱਲ {wholeLabel} ਦਾ {knownRate}% {knownValue} ਹੈ, ਤਾਂ {targetValue} ਨਾਲ ਦਰਸਾਇਆ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਜੇ ਕੁੱਲ {wholeLabel} ਦਾ {knownRate}% {knownValue} ਹੈ, ਤਾਂ {targetValue} ਉਸੇ ਕੁੱਲ ਦਾ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਹੈ?",
         "difficulty": "Medium"
       }
     }
@@ -514,19 +514,19 @@
   "PCT-CP-009": {
     "families": {
       "PCT-QL-017": {
-        "template": "{rate1}% {partLabel} ਉੱਤੇ, {rate2}% {otherLabel} ਉੱਤੇ ਅਤੇ {rate3}% {thirdLabel} ਉੱਤੇ ਖਰਚ ਹੁੰਦਾ ਹੈ। {complementLabel} ਲਈ ਬਚਿਆ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "{rate1}% {partLabel} ਉੱਤੇ, {rate2}% {otherLabel} ਉੱਤੇ ਅਤੇ {rate3}% {thirdLabel} ਉੱਤੇ ਖਰਚ ਹੁੰਦਾ ਹੈ। {complementLabel} ਦਾ ਬਚਿਆ ਹੋਇਆ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-018": {
-        "template": "ਇੱਕ ਬਜਟ ਵਿੱਚ {rate1}% {partLabel} ਉੱਤੇ, {rate2}% {otherLabel} ਉੱਤੇ ਅਤੇ {rate3}% {thirdLabel} ਉੱਤੇ ਜਾਂਦਾ ਹੈ। {complementLabel} ਲਈ ਬਚਿਆ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਬਜਟ ਵਿੱਚ {rate1}% {partLabel} ਉੱਤੇ, {rate2}% {otherLabel} ਉੱਤੇ ਅਤੇ {rate3}% {thirdLabel} ਉੱਤੇ ਜਾਂਦਾ ਹੈ। {complementLabel} ਦਾ ਬਚਿਆ ਹੋਇਆ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-045": {
-        "template": "ਇੱਕ ਸਰਵੇਖਣ ਵਿੱਚ {rate1}% ਲੋਕ {partLabel} ਨੂੰ ਪਸੰਦ ਕਰਦੇ ਹਨ, {rate2}% {otherLabel} ਨੂੰ ਪਸੰਦ ਕਰਦੇ ਹਨ ਅਤੇ {rate3}% {thirdLabel} ਨੂੰ ਪਸੰਦ ਕਰਦੇ ਹਨ। {complementLabel} ਲਈ ਬਚਿਆ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਸਰਵੇਖਣ ਵਿੱਚ {rate1}% ਲੋਕ {partLabel} ਨੂੰ ਪਸੰਦ ਕਰਦੇ ਹਨ, {rate2}% {otherLabel} ਨੂੰ ਪਸੰਦ ਕਰਦੇ ਹਨ ਅਤੇ {rate3}% {thirdLabel} ਨੂੰ ਪਸੰਦ ਕਰਦੇ ਹਨ। {complementLabel} ਦਾ ਬਚਿਆ ਹੋਇਆ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-046": {
-        "template": "ਇੱਕ ਚੋਣ ਵਿੱਚ {rate1}% ਵੋਟ {partLabel} ਨੂੰ, {rate2}% ਵੋਟ {otherLabel} ਨੂੰ ਅਤੇ {rate3}% ਵੋਟ {thirdLabel} ਨੂੰ ਜਾਂਦੇ ਹਨ। {complementLabel} ਲਈ ਬਚਿਆ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਚੋਣ ਵਿੱਚ {rate1}% ਵੋਟ {partLabel} ਨੂੰ, {rate2}% ਵੋਟ {otherLabel} ਨੂੰ ਅਤੇ {rate3}% ਵੋਟ {thirdLabel} ਨੂੰ ਜਾਂਦੇ ਹਨ। {complementLabel} ਦਾ ਬਚਿਆ ਹੋਇਆ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-047": {
@@ -534,11 +534,11 @@
         "difficulty": "Medium"
       },
       "PCT-QL-131": {
-        "template": "ਇੱਕ ਸਰਵੇਖਣ ਵਿੱਚ {rate1}% ਨੇ {partLabel} ਚੁਣਿਆ, {rate2}% ਨੇ {otherLabel} ਚੁਣਿਆ ਅਤੇ {rate3}% ਨੇ {thirdLabel} ਚੁਣਿਆ। {complementLabel} ਲਈ ਬਚਿਆ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਸਰਵੇਖਣ ਵਿੱਚ {rate1}% ਨੇ {partLabel} ਚੁਣਿਆ, {rate2}% ਨੇ {otherLabel} ਚੁਣਿਆ ਅਤੇ {rate3}% ਨੇ {thirdLabel} ਚੁਣਿਆ। {complementLabel} ਦਾ ਬਚਿਆ ਹੋਇਆ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-132": {
-        "template": "ਇੱਕ ਚੋਣ ਵਿੱਚ {rate1}% ਵੋਟ {partLabel} ਨੂੰ, {rate2}% {otherLabel} ਨੂੰ ਅਤੇ {rate3}% {thirdLabel} ਨੂੰ ਗਈਆਂ। {complementLabel} ਲਈ ਬਚਿਆ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਚੋਣ ਵਿੱਚ {rate1}% ਵੋਟ {partLabel} ਨੂੰ, {rate2}% {otherLabel} ਨੂੰ ਅਤੇ {rate3}% {thirdLabel} ਨੂੰ ਗਈਆਂ। {complementLabel} ਦਾ ਬਚਿਆ ਹੋਇਆ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-133": {
@@ -546,7 +546,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-134": {
-        "template": "ਕ੍ਰਿਸ਼ੀਯੋਗ ਜ਼ਮੀਨ ਵਿੱਚ {rate1}% {partLabel} ਹੇਠ, {rate2}% {otherLabel} ਹੇਠ ਅਤੇ {rate3}% {thirdLabel} ਹੇਠ ਹੈ। {complementLabel} ਲਈ ਬਚਿਆ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਕ੍ਰਿਸ਼ੀਯੋਗ ਜ਼ਮੀਨ ਵਿੱਚ {rate1}% {partLabel} ਹੇਠ, {rate2}% {otherLabel} ਹੇਠ ਅਤੇ {rate3}% {thirdLabel} ਹੇਠ ਹੈ। {complementLabel} ਦਾ ਬਚਿਆ ਹੋਇਆ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-135": {
@@ -554,7 +554,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-136": {
-        "template": "ਇੱਕ ਬਜਟ ਵਿੱਚ {rate1}% {partLabel} ਉੱਤੇ, {rate2}% {otherLabel} ਉੱਤੇ ਅਤੇ {rate3}% {thirdLabel} ਉੱਤੇ ਜਾਂਦਾ ਹੈ। {complementLabel} ਲਈ ਬਚਿਆ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਬਜਟ ਵਿੱਚ {rate1}% {partLabel} ਉੱਤੇ, {rate2}% {otherLabel} ਉੱਤੇ ਅਤੇ {rate3}% {thirdLabel} ਉੱਤੇ ਜਾਂਦਾ ਹੈ। {complementLabel} ਦਾ ਬਚਿਆ ਹੋਇਆ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-137": {
@@ -562,7 +562,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-138": {
-        "template": "ਇੱਕ ਬਸ ਰੂਟ 'ਤੇ ਯਾਤਰੀਆਂ ਵਿੱਚੋਂ {rate1}% {partLabel} ਹਨ, {rate2}% {otherLabel} ਹਨ ਅਤੇ {rate3}% {thirdLabel} ਹਨ। {complementLabel} ਲਈ ਬਚਿਆ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਬਸ ਰੂਟ 'ਤੇ ਯਾਤਰੀਆਂ ਵਿੱਚੋਂ {rate1}% {partLabel} ਹਨ, {rate2}% {otherLabel} ਹਨ ਅਤੇ {rate3}% {thirdLabel} ਹਨ। {complementLabel} ਦਾ ਬਚਿਆ ਹੋਇਆ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-139": {
@@ -570,7 +570,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-140": {
-        "template": "ਆਵੇਦਕਾਂ ਵਿੱਚੋਂ {rate1}% {partLabel} ਹਨ, {rate2}% {otherLabel} ਹਨ ਅਤੇ {rate3}% {thirdLabel} ਹਨ। {complementLabel} ਲਈ ਬਚਿਆ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਆਵੇਦਕਾਂ ਵਿੱਚੋਂ {rate1}% {partLabel} ਹਨ, {rate2}% {otherLabel} ਹਨ ਅਤੇ {rate3}% {thirdLabel} ਹਨ। {complementLabel} ਦਾ ਬਚਿਆ ਹੋਇਆ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       }
     }

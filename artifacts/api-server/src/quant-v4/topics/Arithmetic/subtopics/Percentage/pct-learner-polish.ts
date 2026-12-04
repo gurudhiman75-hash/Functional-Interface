@@ -115,17 +115,85 @@ function trimFloatNoise(text: string): string {
 
 export function polishPctStem(stem: string, language: PctPolishLanguage): string {
   const fixed = FIXES[language].reduce((text, [pattern, replacement]) => text.replace(pattern, replacement), trimFloatNoise(stem));
-  const named = translateLabels(fixed, language);
+  const named = translateLabels(agreeGrammar(fixed, language), language);
   return mapSegments(rupees(named), (s) => groupNumbers(s, ","), (m) => groupNumbers(m, "{,}"));
 }
 
 export function polishPctOption(option: string, language: PctPolishLanguage): string {
-  const named = translateLabels(trimFloatNoise(option), language);
+  const named = translateLabels(agreeGrammar(optionPhrase(trimFloatNoise(option), language), language), language);
   return mapSegments(rupees(named), (s) => groupNumbers(s, ","), (m) => groupNumbers(m, "{,}"));
 }
 
+
+// ---------------------------------------------------------------------------
+// Hindi/Punjabi grammar: oblique plurals and feminine agreement.
+// Labels and templates are shared across many nouns, so agreement is applied
+// to the finished prose (never to formulas).
+// ---------------------------------------------------------------------------
+const HI_OBLIQUE: Record<string, string> = {
+  "छात्र": "छात्रों", "विद्यार्थी": "विद्यार्थियों", "लोग": "लोगों", "कर्मचारी": "कर्मचारियों", "यात्री": "यात्रियों",
+  "श्रमिक": "श्रमिकों", "उत्तरदाता": "उत्तरदाताओं", "निवासी": "निवासियों", "आवेदक": "आवेदकों",
+  "उपयोगकर्ता": "उपयोगकर्ताओं", "लड़के": "लड़कों", "लड़कियां": "लड़कियों", "लड़कियाँ": "लड़कियों", "बच्चे": "बच्चों",
+  "पुरुष": "पुरुषों", "महिलाएं": "महिलाओं", "महिलाएँ": "महिलाओं", "मतदाता": "मतदाताओं", "डिब्बे": "डिब्बों",
+  "इकाइयाँ": "इकाइयों", "वस्तुएँ": "वस्तुओं", "परिवार": "परिवारों", "प्रतिक्रियाएँ": "प्रतिक्रियाओं",
+  "प्रतिक्रियाएं": "प्रतिक्रियाओं", "बोरियां": "बोरियों", "अभ्यर्थी": "अभ्यर्थियों", "सदस्य": "सदस्यों", "किसान": "किसानों",
+};
+const PA_OBLIQUE: Record<string, string> = {
+  "ਵਿਦਿਆਰਥੀ": "ਵਿਦਿਆਰਥੀਆਂ", "ਕਰਮਚਾਰੀ": "ਕਰਮਚਾਰੀਆਂ", "ਯਾਤਰੀ": "ਯਾਤਰੀਆਂ", "ਮਜ਼ਦੂਰ": "ਮਜ਼ਦੂਰਾਂ", "ਲੋਕ": "ਲੋਕਾਂ",
+  "ਲੜਕੇ": "ਲੜਕਿਆਂ", "ਬੱਚੇ": "ਬੱਚਿਆਂ", "ਮਰਦ": "ਮਰਦਾਂ", "ਮਤਦਾਤਾ": "ਮਤਦਾਤਿਆਂ", "ਨਿਵਾਸੀ": "ਨਿਵਾਸੀਆਂ",
+  "ਵਰਤੋਂਕਾਰ": "ਵਰਤੋਂਕਾਰਾਂ", "ਉੱਤਰਦਾਤਾ": "ਉੱਤਰਦਾਤਿਆਂ", "ਅਰਜ਼ੀਕਾਰ": "ਅਰਜ਼ੀਕਾਰਾਂ", "ਡੱਬੇ": "ਡੱਬਿਆਂ", "ਪਰਿਵਾਰ": "ਪਰਿਵਾਰਾਂ",
+};
+const HI_FEM = "जनसंख्या|संख्या|आय|आमदनी|बिक्री|उपस्थिति|खपत|उपज|वर्षा|जमा|राशि|मांग|क्षमता|वसूली|मात्रा|बचत";
+const PA_FEM = "ਤਨਖ਼ਾਹ|ਤਨਖਾਹ|ਆਮਦਨ|ਆਬਾਦੀ|ਵਿਕਰੀ|ਹਾਜ਼ਰੀ|ਗਿਣਤੀ|ਖਪਤ|ਵਰਖਾ|ਕੀਮਤ|ਰਕਮ|ਮੰਗ|ਸਮਰੱਥਾ|ਵਸੂਲੀ|ਮਾਤਰਾ|ਬਚਤ";
+const HI_W = "[\\u0900-\\u0963\\u0966-\\u097f]";
+const PA_W = "[\\u0a00-\\u0a7f]";
+
+function obliquePlural(text: string, table: Record<string, string>, word: string, post: string, guard: string[], same: [string, string]): string {
+  const nouns = Object.keys(table).sort((a, b) => b.length - a.length).join("|");
+  const re = new RegExp(`(?<!${word})((?:${guard.join("|")}|${same[0]})\\s+)?(${nouns})(?=\\s+(?:${post})(?!${word}))`, "gu");
+  return text.replace(re, (match, lead: string | undefined, noun: string) => {
+    if (!lead) return table[noun]!;
+    const lw = lead.trim();
+    return lw === same[0] ? `${same[1]} ${table[noun]}` : match;
+  });
+}
+
+function agreeHindi(text: string): string {
+  let t = obliquePlural(text, HI_OBLIQUE, HI_W, "में से|में|की|का|के|को|से|पर|ने", ["एक", "प्रत्येक", "हर", "किसी", "कोई", "इस", "उस"], ["उसी", "उन्हीं"]);
+  const fem = `(?<!${HI_W})(?:${HI_FEM})(?!${HI_W})`;
+  t = t.replace(new RegExp(`(नया|पुराना) ((?:${HI_W}+ ){0,2}?)(${HI_FEM})(?!${HI_W})`, "gu"), (_m, a: string, mid: string, n: string) => `${a === "नया" ? "नई" : "पुरानी"} ${mid}${n}`);
+  t = t.replace(new RegExp(`(${fem})(?:,| )\\s*(?:अपने )?(?:मूल )?(?:मान )?(?:का|के) (\\d[\\d,.]*%) (हो जाता|रह जाता|होता)`, "gu"),
+    (m, n: string, pct: string, v: string) => m.replace(v, v.replace("ता", "ती")));
+  t = t.replace(new RegExp(`(${fem}) ((?:₹)?[\\d,.]+) (था|हो जाता|रह जाता)(?!${HI_W})`, "gu"),
+    (m, _n: string, _v: string, verb: string) => m.replace(new RegExp(`${verb}$`, "u"), verb === "था" ? "थी" : verb.replace("ता", "ती")));
+  t = t.replace(new RegExp(`(${fem}) (को (?:[^।]{0,30}?))(बढ़ाया|घटाया) गया`, "gu"), (_m, n: string, mid: string, v: string) => `${n} ${mid}${v === "बढ़ाया" ? "बढ़ाई" : "घटाई"} गई`);
+  return t;
+}
+
+function agreePunjabi(text: string): string {
+  let t = obliquePlural(text, PA_OBLIQUE, PA_W, "ਵਿੱਚੋਂ|ਵਿੱਚ|ਦੀ|ਦਾ|ਦੇ|ਨੂੰ|ਤੋਂ|ਤੇ|ਨੇ", ["ਇੱਕ", "ਹਰ", "ਕਿਸੇ", "ਕੋਈ", "ਇਸ", "ਉਸ"], ["ਉਸੇ", "ਉਹਨਾਂ"]);
+  const fem = `(?<!${PA_W})(?:${PA_FEM})(?!${PA_W})`;
+  t = t.replace(new RegExp(`(ਨਵਾਂ|ਪੁਰਾਣਾ) ((?:${PA_W}+ ){0,2}?)(${PA_FEM})(?!${PA_W})`, "gu"), (_m, a: string, mid: string, n: string) => `${a === "ਨਵਾਂ" ? "ਨਵੀਂ" : "ਪੁਰਾਣੀ"} ${mid}${n}`);
+  t = t.replace(new RegExp(`(${fem}) ((?:₹)?[\\d,.]+) (ਹੋ ਜਾਂਦਾ|ਰਹਿ ਜਾਂਦਾ)(?!${PA_W})`, "gu"), (m, _n: string, _v: string, verb: string) => m.replace(verb, verb.replace("ਦਾ", "ਦੀ")));
+  t = t.replace(new RegExp(`(${fem})(?:,| )\\s*(?:ਆਪਣੇ )?(?:ਮੂਲ )?(?:ਮੁੱਲ )?(?:ਦਾ|ਦੇ) (\\d[\\d,.]*%) (ਹੋ ਜਾਂਦਾ|ਰਹਿ ਜਾਂਦਾ|ਹੁੰਦਾ)`, "gu"), (m, _n: string, _p: string, v: string) => m.replace(v, v.replace("ਦਾ", "ਦੀ")));
+  return t;
+}
+
+// "₹750 राशि से अधिक" -> "₹750 से अधिक": the unit word adds nothing after a currency amount.
+function optionPhrase(text: string, language: PctPolishLanguage): string {
+  if (language === "hi") return text.replace(/(₹\s?[\d,.]+|Rs\.\s?[\d,.]+) राशि (से|के)/gu, "$1 $2").replace(/, (₹|Rs\.)/gu, " $1");
+  if (language === "pa") return text.replace(/(₹\s?[\d,.]+|Rs\.\s?[\d,.]+) ਰਕਮ (ਨਾਲ|ਦੇ)/gu, "$1 $2").replace(/, (₹|Rs\.)/gu, " $1");
+  return text;
+}
+
+function agreeGrammar(text: string, language: PctPolishLanguage): string {
+  if (language === "en") return text;
+  const fix = language === "hi" ? agreeHindi : agreePunjabi;
+  return mapSegments(text, fix, (m) => m);
+}
+
 function polishLine(line: string, language: PctPolishLanguage): string {
-  const labelled = translateLabels(line, language);
+  const labelled = translateLabels(agreeGrammar(line, language), language);
   const cleaned = mapSegments(
     rupees(labelled),
     (s) => groupNumbers(s, ","),

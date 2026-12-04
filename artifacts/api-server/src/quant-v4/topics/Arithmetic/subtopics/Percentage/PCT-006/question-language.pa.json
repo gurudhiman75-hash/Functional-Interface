@@ -2,203 +2,203 @@
   "PCT-CP-001": {
     "families": {
       "PCT-QL-001": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-002": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-003": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-004": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-005": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-006": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-007": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-008": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-009": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-010": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-011": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-012": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-013": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-014": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-015": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-016": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-017": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-018": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-019": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-020": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-021": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-022": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-023": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-024": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-025": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-026": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-027": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-028": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-029": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-030": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-031": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-032": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-033": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-034": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-035": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-036": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-037": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-038": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-039": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-040": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-041": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-042": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-043": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-044": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-045": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-046": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-047": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-048": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-049": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-050": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       }
     }
@@ -206,203 +206,203 @@
   "PCT-CP-002": {
     "families": {
       "PCT-QL-051": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-052": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-053": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-054": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-055": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-056": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-057": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-058": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-059": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-060": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-061": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-062": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-063": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-064": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-065": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-066": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-067": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-068": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-069": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-070": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-071": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-072": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-073": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-074": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-075": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-076": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-077": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-078": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-079": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-080": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ ਦੋਹਾਂ ਵਿਚਲਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-081": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-082": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-083": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-084": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-085": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-086": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-087": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-088": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-089": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-090": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ B {baseValue} ਹੈ, ਤਾਂ A ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-091": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-092": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-093": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-094": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-095": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-096": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-097": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-098": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-099": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-100": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਲੱਭੋ।",
+        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਜੇ A {baseValue} ਹੈ, ਤਾਂ B ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       }
     }
@@ -1062,43 +1062,43 @@
         "difficulty": "Easy"
       },
       "PCT-QL-261": {
-        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਘਾਟ ਚਾਹੀਦੀ ਹੈ।",
+        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਮੀ ਚਾਹੀਦੀ ਹੈ।",
         "difficulty": "Easy"
       },
       "PCT-QL-262": {
-        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਘਾਟ ਚਾਹੀਦੀ ਹੈ।",
+        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਮੀ ਚਾਹੀਦੀ ਹੈ।",
         "difficulty": "Easy"
       },
       "PCT-QL-263": {
-        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਘਾਟ ਚਾਹੀਦੀ ਹੈ।",
+        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਮੀ ਚਾਹੀਦੀ ਹੈ।",
         "difficulty": "Easy"
       },
       "PCT-QL-264": {
-        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਘਾਟ ਚਾਹੀਦੀ ਹੈ।",
+        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਮੀ ਚਾਹੀਦੀ ਹੈ।",
         "difficulty": "Easy"
       },
       "PCT-QL-265": {
-        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਘਾਟ ਚਾਹੀਦੀ ਹੈ।",
+        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਮੀ ਚਾਹੀਦੀ ਹੈ।",
         "difficulty": "Easy"
       },
       "PCT-QL-266": {
-        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਘਾਟ ਚਾਹੀਦੀ ਹੈ।",
+        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਮੀ ਚਾਹੀਦੀ ਹੈ।",
         "difficulty": "Easy"
       },
       "PCT-QL-267": {
-        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਘਾਟ ਚਾਹੀਦੀ ਹੈ।",
+        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਮੀ ਚਾਹੀਦੀ ਹੈ।",
         "difficulty": "Easy"
       },
       "PCT-QL-268": {
-        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਘਾਟ ਚਾਹੀਦੀ ਹੈ।",
+        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਮੀ ਚਾਹੀਦੀ ਹੈ।",
         "difficulty": "Easy"
       },
       "PCT-QL-269": {
-        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਘਾਟ ਚਾਹੀਦੀ ਹੈ।",
+        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਮੀ ਚਾਹੀਦੀ ਹੈ।",
         "difficulty": "Easy"
       },
       "PCT-QL-270": {
-        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਘਾਟ ਚਾਹੀਦੀ ਹੈ।",
+        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਮੀ ਚਾਹੀਦੀ ਹੈ।",
         "difficulty": "Easy"
       },
       "PCT-QL-271": {
@@ -1142,43 +1142,43 @@
         "difficulty": "Medium"
       },
       "PCT-QL-281": {
-        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਘਾਟ ਚਾਹੀਦੀ ਹੈ।",
+        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਮੀ ਚਾਹੀਦੀ ਹੈ।",
         "difficulty": "Medium"
       },
       "PCT-QL-282": {
-        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਘਾਟ ਚਾਹੀਦੀ ਹੈ।",
+        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਮੀ ਚਾਹੀਦੀ ਹੈ।",
         "difficulty": "Medium"
       },
       "PCT-QL-283": {
-        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਘਾਟ ਚਾਹੀਦੀ ਹੈ।",
+        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਮੀ ਚਾਹੀਦੀ ਹੈ।",
         "difficulty": "Medium"
       },
       "PCT-QL-284": {
-        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਘਾਟ ਚਾਹੀਦੀ ਹੈ।",
+        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਮੀ ਚਾਹੀਦੀ ਹੈ।",
         "difficulty": "Medium"
       },
       "PCT-QL-285": {
-        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਘਾਟ ਚਾਹੀਦੀ ਹੈ।",
+        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਮੀ ਚਾਹੀਦੀ ਹੈ।",
         "difficulty": "Medium"
       },
       "PCT-QL-286": {
-        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਘਾਟ ਚਾਹੀਦੀ ਹੈ।",
+        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਮੀ ਚਾਹੀਦੀ ਹੈ।",
         "difficulty": "Medium"
       },
       "PCT-QL-287": {
-        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਘਾਟ ਚਾਹੀਦੀ ਹੈ।",
+        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਮੀ ਚਾਹੀਦੀ ਹੈ।",
         "difficulty": "Medium"
       },
       "PCT-QL-288": {
-        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਘਾਟ ਚਾਹੀਦੀ ਹੈ।",
+        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਮੀ ਚਾਹੀਦੀ ਹੈ।",
         "difficulty": "Medium"
       },
       "PCT-QL-289": {
-        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਘਾਟ ਚਾਹੀਦੀ ਹੈ।",
+        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਮੀ ਚਾਹੀਦੀ ਹੈ।",
         "difficulty": "Medium"
       },
       "PCT-QL-290": {
-        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਘਾਟ ਚਾਹੀਦੀ ਹੈ।",
+        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਮੀ ਚਾਹੀਦੀ ਹੈ।",
         "difficulty": "Medium"
       },
       "PCT-QL-291": {
@@ -1186,7 +1186,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-292": {
-        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਘਾਟ ਚਾਹੀਦੀ ਹੈ।",
+        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਮੀ ਚਾਹੀਦੀ ਹੈ।",
         "difficulty": "Medium"
       },
       "PCT-QL-293": {
@@ -1194,7 +1194,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-294": {
-        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਘਾਟ ਚਾਹੀਦੀ ਹੈ।",
+        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਮੀ ਚਾਹੀਦੀ ਹੈ।",
         "difficulty": "Medium"
       },
       "PCT-QL-295": {
@@ -1202,7 +1202,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-296": {
-        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਘਾਟ ਚਾਹੀਦੀ ਹੈ।",
+        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਮੀ ਚਾਹੀਦੀ ਹੈ।",
         "difficulty": "Medium"
       },
       "PCT-QL-297": {
@@ -1210,7 +1210,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-298": {
-        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਘਾਟ ਚਾਹੀਦੀ ਹੈ।",
+        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਮੀ ਚਾਹੀਦੀ ਹੈ।",
         "difficulty": "Medium"
       },
       "PCT-QL-299": {
@@ -1218,7 +1218,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-300": {
-        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਘਾਟ ਚਾਹੀਦੀ ਹੈ।",
+        "template": "A {value1} ਹੈ ਅਤੇ B {value2} ਹੈ। B ਦੇ ਬਰਾਬਰ ਹੋਣ ਲਈ ਪਹਿਲੇ ਮਾਨ ਵਿੱਚ ਕਿੰਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਮੀ ਚਾਹੀਦੀ ਹੈ।",
         "difficulty": "Medium"
       }
     }
@@ -1266,123 +1266,123 @@
         "difficulty": "Medium"
       },
       "PCT-QL-311": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਘਾਟ ਹੁੰਦੀ ਹੈ ਅਤੇ {subjectB} ਵਿੱਚ {rate2}% ਘਾਟ ਹੁੰਦੀ ਹੈ। ਜੇ ਉਹਨਾਂ ਦੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਕਮੀ ਹੁੰਦੀ ਹੈ ਅਤੇ {subjectB} ਵਿੱਚ {rate2}% ਕਮੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਉਹਨਾਂ ਦੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-312": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਘਾਟ ਹੁੰਦੀ ਹੈ ਅਤੇ {subjectB} ਵਿੱਚ {rate2}% ਘਾਟ ਹੁੰਦੀ ਹੈ। ਜੇ ਉਹਨਾਂ ਦੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਕਮੀ ਹੁੰਦੀ ਹੈ ਅਤੇ {subjectB} ਵਿੱਚ {rate2}% ਕਮੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਉਹਨਾਂ ਦੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-313": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਘਾਟ ਹੁੰਦੀ ਹੈ ਅਤੇ {subjectB} ਵਿੱਚ {rate2}% ਘਾਟ ਹੁੰਦੀ ਹੈ। ਜੇ ਉਹਨਾਂ ਦੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਕਮੀ ਹੁੰਦੀ ਹੈ ਅਤੇ {subjectB} ਵਿੱਚ {rate2}% ਕਮੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਉਹਨਾਂ ਦੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-314": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਘਾਟ ਹੁੰਦੀ ਹੈ ਅਤੇ {subjectB} ਵਿੱਚ {rate2}% ਘਾਟ ਹੁੰਦੀ ਹੈ। ਜੇ ਉਹਨਾਂ ਦੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਕਮੀ ਹੁੰਦੀ ਹੈ ਅਤੇ {subjectB} ਵਿੱਚ {rate2}% ਕਮੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਉਹਨਾਂ ਦੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-315": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਘਾਟ ਹੁੰਦੀ ਹੈ ਅਤੇ {subjectB} ਵਿੱਚ {rate2}% ਘਾਟ ਹੁੰਦੀ ਹੈ। ਜੇ ਉਹਨਾਂ ਦੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਕਮੀ ਹੁੰਦੀ ਹੈ ਅਤੇ {subjectB} ਵਿੱਚ {rate2}% ਕਮੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਉਹਨਾਂ ਦੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-316": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਘਾਟ ਹੁੰਦੀ ਹੈ ਅਤੇ {subjectB} ਵਿੱਚ {rate2}% ਘਾਟ ਹੁੰਦੀ ਹੈ। ਜੇ ਉਹਨਾਂ ਦੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਕਮੀ ਹੁੰਦੀ ਹੈ ਅਤੇ {subjectB} ਵਿੱਚ {rate2}% ਕਮੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਉਹਨਾਂ ਦੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-317": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਘਾਟ ਹੁੰਦੀ ਹੈ ਅਤੇ {subjectB} ਵਿੱਚ {rate2}% ਘਾਟ ਹੁੰਦੀ ਹੈ। ਜੇ ਉਹਨਾਂ ਦੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਕਮੀ ਹੁੰਦੀ ਹੈ ਅਤੇ {subjectB} ਵਿੱਚ {rate2}% ਕਮੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਉਹਨਾਂ ਦੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-318": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਘਾਟ ਹੁੰਦੀ ਹੈ ਅਤੇ {subjectB} ਵਿੱਚ {rate2}% ਘਾਟ ਹੁੰਦੀ ਹੈ। ਜੇ ਉਹਨਾਂ ਦੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਕਮੀ ਹੁੰਦੀ ਹੈ ਅਤੇ {subjectB} ਵਿੱਚ {rate2}% ਕਮੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਉਹਨਾਂ ਦੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-319": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਘਾਟ ਹੁੰਦੀ ਹੈ ਅਤੇ {subjectB} ਵਿੱਚ {rate2}% ਘਾਟ ਹੁੰਦੀ ਹੈ। ਜੇ ਉਹਨਾਂ ਦੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਕਮੀ ਹੁੰਦੀ ਹੈ ਅਤੇ {subjectB} ਵਿੱਚ {rate2}% ਕਮੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਉਹਨਾਂ ਦੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-320": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਘਾਟ ਹੁੰਦੀ ਹੈ ਅਤੇ {subjectB} ਵਿੱਚ {rate2}% ਘਾਟ ਹੁੰਦੀ ਹੈ। ਜੇ ਉਹਨਾਂ ਦੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਕਮੀ ਹੁੰਦੀ ਹੈ ਅਤੇ {subjectB} ਵਿੱਚ {rate2}% ਕਮੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਉਹਨਾਂ ਦੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-321": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਘਾਟ ਹੁੰਦੀ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਕਮੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-322": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਘਾਟ ਹੁੰਦੀ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਕਮੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-323": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਘਾਟ ਹੁੰਦੀ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਕਮੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-324": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਘਾਟ ਹੁੰਦੀ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਕਮੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-325": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਘਾਟ ਹੁੰਦੀ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਕਮੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-326": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਘਾਟ ਹੁੰਦੀ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਕਮੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-327": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਘਾਟ ਹੁੰਦੀ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਕਮੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-328": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਘਾਟ ਹੁੰਦੀ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਕਮੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-329": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਘਾਟ ਹੁੰਦੀ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਕਮੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-330": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਘਾਟ ਹੁੰਦੀ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਕਮੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-331": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਘਾਟ ਹੁੰਦੀ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਕਮੀ ਹੁੰਦੀ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-332": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਘਾਟ ਹੁੰਦੀ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਕਮੀ ਹੁੰਦੀ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-333": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਘਾਟ ਹੁੰਦੀ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਕਮੀ ਹੁੰਦੀ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-334": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਘਾਟ ਹੁੰਦੀ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਕਮੀ ਹੁੰਦੀ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-335": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਘਾਟ ਹੁੰਦੀ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਕਮੀ ਹੁੰਦੀ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-336": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਘਾਟ ਹੁੰਦੀ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਕਮੀ ਹੁੰਦੀ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-337": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਘਾਟ ਹੁੰਦੀ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਕਮੀ ਹੁੰਦੀ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-338": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਘਾਟ ਹੁੰਦੀ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਕਮੀ ਹੁੰਦੀ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-339": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਘਾਟ ਹੁੰਦੀ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਕਮੀ ਹੁੰਦੀ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-340": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਘਾਟ ਹੁੰਦੀ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਕਮੀ ਹੁੰਦੀ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-341": {
@@ -1390,15 +1390,15 @@
         "difficulty": "Hard"
       },
       "PCT-QL-342": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਘਾਟ ਹੁੰਦੀ ਹੈ ਅਤੇ {subjectB} ਵਿੱਚ {rate2}% ਘਾਟ ਹੁੰਦੀ ਹੈ। ਜੇ ਉਹਨਾਂ ਦੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਕਮੀ ਹੁੰਦੀ ਹੈ ਅਤੇ {subjectB} ਵਿੱਚ {rate2}% ਕਮੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਉਹਨਾਂ ਦੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-343": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਘਾਟ ਹੁੰਦੀ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਕਮੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-344": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਘਾਟ ਹੁੰਦੀ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਕਮੀ ਹੁੰਦੀ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-345": {
@@ -1406,15 +1406,15 @@
         "difficulty": "Hard"
       },
       "PCT-QL-346": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਘਾਟ ਹੁੰਦੀ ਹੈ ਅਤੇ {subjectB} ਵਿੱਚ {rate2}% ਘਾਟ ਹੁੰਦੀ ਹੈ। ਜੇ ਉਹਨਾਂ ਦੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਕਮੀ ਹੁੰਦੀ ਹੈ ਅਤੇ {subjectB} ਵਿੱਚ {rate2}% ਕਮੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਉਹਨਾਂ ਦੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-347": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਘਾਟ ਹੁੰਦੀ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਕਮੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-348": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਘਾਟ ਹੁੰਦੀ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਕਮੀ ਹੁੰਦੀ ਹੈ, ਜਦਕਿ {subjectB} ਵਿੱਚ {rate2}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਜੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-349": {
@@ -1422,7 +1422,7 @@
         "difficulty": "Hard"
       },
       "PCT-QL-350": {
-        "template": "{subjectA} ਵਿੱਚ {rate1}% ਘਾਟ ਹੁੰਦੀ ਹੈ ਅਤੇ {subjectB} ਵਿੱਚ {rate2}% ਘਾਟ ਹੁੰਦੀ ਹੈ। ਜੇ ਉਹਨਾਂ ਦੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {rate1}% ਕਮੀ ਹੁੰਦੀ ਹੈ ਅਤੇ {subjectB} ਵਿੱਚ {rate2}% ਕਮੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਉਹਨਾਂ ਦੇ ਮੌਜੂਦਾ ਮਾਨ {value1} ਅਤੇ {value2} ਹਨ, ਤਾਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
         "difficulty": "Hard"
       }
     }
@@ -1634,203 +1634,203 @@
   "PCT-CP-009": {
     "families": {
       "PCT-QL-401": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-402": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-403": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-404": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-405": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-406": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-407": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-408": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-409": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-410": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-411": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪੁਰਾਣੀ ਦਰ ਦੇ ਮੁਕਾਬਲੇ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪੁਰਾਣੀ ਦਰ ਦੇ ਮੁਕਾਬਲੇ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-412": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪੁਰਾਣੀ ਦਰ ਦੇ ਮੁਕਾਬਲੇ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪੁਰਾਣੀ ਦਰ ਦੇ ਮੁਕਾਬਲੇ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-413": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪੁਰਾਣੀ ਦਰ ਦੇ ਮੁਕਾਬਲੇ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪੁਰਾਣੀ ਦਰ ਦੇ ਮੁਕਾਬਲੇ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-414": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪੁਰਾਣੀ ਦਰ ਦੇ ਮੁਕਾਬਲੇ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪੁਰਾਣੀ ਦਰ ਦੇ ਮੁਕਾਬਲੇ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-415": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪੁਰਾਣੀ ਦਰ ਦੇ ਮੁਕਾਬਲੇ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪੁਰਾਣੀ ਦਰ ਦੇ ਮੁਕਾਬਲੇ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-416": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪੁਰਾਣੀ ਦਰ ਦੇ ਮੁਕਾਬਲੇ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪੁਰਾਣੀ ਦਰ ਦੇ ਮੁਕਾਬਲੇ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-417": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪੁਰਾਣੀ ਦਰ ਦੇ ਮੁਕਾਬਲੇ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪੁਰਾਣੀ ਦਰ ਦੇ ਮੁਕਾਬਲੇ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-418": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪੁਰਾਣੀ ਦਰ ਦੇ ਮੁਕਾਬਲੇ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪੁਰਾਣੀ ਦਰ ਦੇ ਮੁਕਾਬਲੇ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-419": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪੁਰਾਣੀ ਦਰ ਦੇ ਮੁਕਾਬਲੇ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪੁਰਾਣੀ ਦਰ ਦੇ ਮੁਕਾਬਲੇ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-420": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪੁਰਾਣੀ ਦਰ ਦੇ ਮੁਕਾਬਲੇ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪੁਰਾਣੀ ਦਰ ਦੇ ਮੁਕਾਬਲੇ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-421": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਅਤੇ ਸਾਪੇਖ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਦੋਵੇਂ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਅਤੇ ਸਾਪੇਖ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਦੋਵੇਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-422": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਅਤੇ ਸਾਪੇਖ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਦੋਵੇਂ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਅਤੇ ਸਾਪੇਖ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਦੋਵੇਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-423": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਅਤੇ ਸਾਪੇਖ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਦੋਵੇਂ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਅਤੇ ਸਾਪੇਖ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਦੋਵੇਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-424": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਅਤੇ ਸਾਪੇਖ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਦੋਵੇਂ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਅਤੇ ਸਾਪੇਖ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਦੋਵੇਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-425": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਅਤੇ ਸਾਪੇਖ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਦੋਵੇਂ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਅਤੇ ਸਾਪੇਖ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਦੋਵੇਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-426": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਅਤੇ ਸਾਪੇਖ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਦੋਵੇਂ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਅਤੇ ਸਾਪੇਖ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਦੋਵੇਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-427": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਅਤੇ ਸਾਪੇਖ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਦੋਵੇਂ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਅਤੇ ਸਾਪੇਖ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਦੋਵੇਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-428": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਅਤੇ ਸਾਪੇਖ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਦੋਵੇਂ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਅਤੇ ਸਾਪੇਖ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਦੋਵੇਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-429": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਅਤੇ ਸਾਪੇਖ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਦੋਵੇਂ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਅਤੇ ਸਾਪੇਖ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਦੋਵੇਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-430": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਅਤੇ ਸਾਪੇਖ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਦੋਵੇਂ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਅਤੇ ਸਾਪੇਖ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਦੋਵੇਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-431": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-432": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-433": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-434": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-435": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-436": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-437": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-438": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-439": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-440": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-441": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪੁਰਾਣੀ ਦਰ ਦੇ ਮੁਕਾਬਲੇ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪੁਰਾਣੀ ਦਰ ਦੇ ਮੁਕਾਬਲੇ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-442": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਅਤੇ ਸਾਪੇਖ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਦੋਵੇਂ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਅਤੇ ਸਾਪੇਖ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਦੋਵੇਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-443": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪੁਰਾਣੀ ਦਰ ਦੇ ਮੁਕਾਬਲੇ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪੁਰਾਣੀ ਦਰ ਦੇ ਮੁਕਾਬਲੇ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-444": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਅਤੇ ਸਾਪੇਖ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਦੋਵੇਂ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਅਤੇ ਸਾਪੇਖ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਦੋਵੇਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-445": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪੁਰਾਣੀ ਦਰ ਦੇ ਮੁਕਾਬਲੇ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪੁਰਾਣੀ ਦਰ ਦੇ ਮੁਕਾਬਲੇ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-446": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਅਤੇ ਸਾਪੇਖ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਦੋਵੇਂ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਅਤੇ ਸਾਪੇਖ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਦੋਵੇਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-447": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪੁਰਾਣੀ ਦਰ ਦੇ ਮੁਕਾਬਲੇ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪੁਰਾਣੀ ਦਰ ਦੇ ਮੁਕਾਬਲੇ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-448": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਅਤੇ ਸਾਪੇਖ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਦੋਵੇਂ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਅਤੇ ਸਾਪੇਖ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਦੋਵੇਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-449": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪੁਰਾਣੀ ਦਰ ਦੇ ਮੁਕਾਬਲੇ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪੁਰਾਣੀ ਦਰ ਦੇ ਮੁਕਾਬਲੇ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-450": {
-        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਅਤੇ ਸਾਪੇਖ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਦੋਵੇਂ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਤੀਸ਼ਤ ਦਰ {oldRate}% ਤੋਂ ਵੱਧ ਕੇ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਵਾਧਾ ਅਤੇ ਸਾਪੇਖ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਦੋਵੇਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       }
     }
@@ -1878,43 +1878,43 @@
         "difficulty": "Medium"
       },
       "PCT-QL-461": {
-        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-462": {
-        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-463": {
-        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-464": {
-        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-465": {
-        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-466": {
-        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-467": {
-        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-468": {
-        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-469": {
-        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-470": {
-        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-471": {
@@ -2002,7 +2002,7 @@
         "difficulty": "Hard"
       },
       "PCT-QL-492": {
-        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-493": {
@@ -2010,7 +2010,7 @@
         "difficulty": "Hard"
       },
       "PCT-QL-494": {
-        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-495": {
@@ -2018,7 +2018,7 @@
         "difficulty": "Hard"
       },
       "PCT-QL-496": {
-        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-497": {
@@ -2026,7 +2026,7 @@
         "difficulty": "Hard"
       },
       "PCT-QL-498": {
-        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-499": {
@@ -2034,7 +2034,7 @@
         "difficulty": "Hard"
       },
       "PCT-QL-500": {
-        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       }
     }
