@@ -11,10 +11,10 @@ import {
 
 const pkg = INT_001_CHAPTER_ADMIN_QUESTION_STUDIO_PACKAGE;
 assert.equal(pkg.packageId, "INT-001");
-assert.equal(pkg.permanentQlCount, 133);
+assert.equal(pkg.permanentQlCount, 139);
 assert.equal(pkg.checkpointCount, 10);
-assert.equal(pkg.permanentQlIds.length, 133);
-assert.equal(new Set(pkg.permanentQlIds).size, 133);
+assert.equal(pkg.permanentQlIds.length, 139);
+assert.equal(new Set(pkg.permanentQlIds).size, 139);
 assert.equal(pkg.permanentQlIds.includes("INT-QL-094"), false);
 assert.equal(pkg.questionBankWritable, false);
 assert.equal(pkg.testEligible, false);
@@ -23,10 +23,13 @@ assert.equal(pkg.publiclyPublishable, false);
 assert.equal(pkg.automaticStudentPublication, false);
 assert.deepEqual([...pkg.supportedLanguages], ["en", "hi", "pa"]);
 assert.deepEqual(pkg.checkpoints.map((entry) => entry.checkpointId), [...INT_001_CHAPTER_ADMIN_QUESTION_STUDIO_CHECKPOINTS]);
-assert.equal(pkg.checkpoints.reduce((sum, entry) => sum + entry.permanentQlCount, 0), 133);
+assert.equal(pkg.checkpoints.reduce((sum, entry) => sum + entry.permanentQlCount, 0), 139);
 assert.equal(ownerOfInt001PermanentQl("INT-QL-132"), "INT-CP-010");
 assert.equal(ownerOfInt001PermanentQl("INT-QL-133"), "INT-CP-010");
 assert.equal(ownerOfInt001PermanentQl("INT-QL-134"), "INT-CP-007");
+for (const [ql, owner] of Object.entries({ "INT-QL-135": "INT-CP-003", "INT-QL-136": "INT-CP-003", "INT-QL-137": "INT-CP-003", "INT-QL-138": "INT-CP-003", "INT-QL-139": "INT-CP-001", "INT-QL-140": "INT-CP-001" })) {
+  assert.equal(ownerOfInt001PermanentQl(ql), owner, `${ql} owner`);
+}
 assert.equal(ownerOfInt001PermanentQl("INT-QL-094"), null);
 
 let generated = 0;
@@ -86,9 +89,9 @@ for (const checkpoint of pkg.checkpoints) {
   }
 }
 
-assert.equal(generated, 399);
-assert.equal(reached.size, 399);
-assert.equal(questionIds.size, 399);
+assert.equal(generated, 417);
+assert.equal(reached.size, 417);
+assert.equal(questionIds.size, 417);
 
 const chapterBatch = await generateInt001ChapterAdminQuestionStudioBatch({ language: "en", seed: "INT-001-CHAPTER-ADMIN-V1:chapter-smoke", count: 50 });
 assert.equal(chapterBatch.questions.length, 50);

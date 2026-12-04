@@ -15,8 +15,8 @@ export const INT_001_QUESTION_BANK_READINESS_V1 = Object.freeze({
   packageId: "INT-001" as const,
   sourceQuestionStudioAuthority: INT_001_CHAPTER_ADMIN_QUESTION_STUDIO_VERSION,
   status: "READINESS_CERTIFICATION_ONLY" as const,
-  permanentQlCount: 133 as const,
-  qlLanguageSurfaceCount: 399 as const,
+  permanentQlCount: 139 as const,
+  qlLanguageSurfaceCount: 417 as const,
   supportedLanguages: Object.freeze(["en", "hi", "pa"] as const),
 
   currentLifecycle: Object.freeze({
