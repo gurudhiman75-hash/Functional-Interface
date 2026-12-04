@@ -26,6 +26,7 @@ export type References = {
 };
 export type QuickDesk = {
   date: string; headlines: (Headline & { duplicates: Headline[] })[];
+  hidden?: (Headline & { hiddenReason: string })[]; hiddenCount?: number;
   stage: Stage; revision: number; stories: Story[];
   approved: Language[]; published: Language[];
   references: References; aiAvailable: boolean;
