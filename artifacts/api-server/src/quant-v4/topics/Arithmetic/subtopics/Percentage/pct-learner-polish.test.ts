@@ -61,3 +61,8 @@ test("live questions for every checkpoint: no Rs., no stray labels, no broken ma
     }
   } finally { console.info = info; }
 });
+
+test("floating-point noise is rounded away", () => {
+  assert.equal(polishPctStem("यदि 5560.000000000002 किलोग्राम पानी उड़ जाए, चीनी 75% हो जाती है।", "hi"), "यदि 5,560 किलोग्राम पानी उड़ जाए, चीनी 75% हो जाती है।".replace("5,560", "5560"));
+  assert.equal(polishPctStem("66.66% sugar", "en"), "66.66% sugar");
+});

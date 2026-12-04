@@ -105,14 +105,22 @@ const FIXES: Record<PctPolishLanguage, ReadonlyArray<readonly [RegExp, string]>>
   pa: [[/ਬਾਕੀ ਲਈ ਬਚਿਆ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ/gu, "ਬਚਿਆ ਹੋਇਆ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ"]],
 };
 
+// Floating-point noise such as 5560.000000000002 must never reach a learner.
+function trimFloatNoise(text: string): string {
+  return text.replace(/(?<![\d.])(\d+)\.(\d{7,})(?!\d)/gu, (match) => {
+    const rounded = Math.round(Number(match) * 10000) / 10000;
+    return Number.isFinite(rounded) ? String(rounded) : match;
+  });
+}
+
 export function polishPctStem(stem: string, language: PctPolishLanguage): string {
-  const fixed = FIXES[language].reduce((text, [pattern, replacement]) => text.replace(pattern, replacement), stem);
+  const fixed = FIXES[language].reduce((text, [pattern, replacement]) => text.replace(pattern, replacement), trimFloatNoise(stem));
   const named = translateLabels(fixed, language);
   return mapSegments(rupees(named), (s) => groupNumbers(s, ","), (m) => groupNumbers(m, "{,}"));
 }
 
 export function polishPctOption(option: string, language: PctPolishLanguage): string {
-  const named = translateLabels(option, language);
+  const named = translateLabels(trimFloatNoise(option), language);
   return mapSegments(rupees(named), (s) => groupNumbers(s, ","), (m) => groupNumbers(m, "{,}"));
 }
 
@@ -137,7 +145,7 @@ function finalValue(mathOnlyLine: string): string | null {
 const MATH_ONLY = /^\s*(?:\$\$[\s\S]*\$\$|\\\[[\s\S]*\\\])\s*$/u;
 
 export function polishPctExplanationLines(lines: readonly string[], language: PctPolishLanguage): string[] {
-  const polished = lines.map((line) => polishLine(String(line ?? ""), language));
+  const polished = lines.map((line) => polishLine(trimFloatNoise(String(line ?? "")), language));
   const last = polished[polished.length - 1];
   const before = polished[polished.length - 2];
   if (polished.length >= 2 && last && before && MATH_ONLY.test(last) && !MATH_ONLY.test(before)) {
