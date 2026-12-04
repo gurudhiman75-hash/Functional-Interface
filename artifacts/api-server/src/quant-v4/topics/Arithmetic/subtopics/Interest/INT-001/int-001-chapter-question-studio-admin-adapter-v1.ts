@@ -14,6 +14,7 @@ import { generateInt001Wave06QuestionStudioBatch } from "./int-001-wave06-questi
 import {
   dropRepeatedAnswerLine, polishInterestExplanationLine, polishInterestOption, polishInterestStem,
 } from "./int-001-learner-text-polish";
+import { friendlyInterestExplanation } from "./int-001-friendly-explanation";
 
 export const INT_001_CHAPTER_ADMIN_QUESTION_STUDIO_VERSION = "INT-001-CHAPTER-ADMIN-QS-v1" as const;
 export const INT_001_CHAPTER_ADMIN_QUESTION_STUDIO_PACKAGE_ID = "INT-001" as const;
@@ -189,7 +190,7 @@ function normalizeQuestion(source: any, checkpointId: Int001ChapterAdminCheckpoi
   const options = Object.freeze((source?.options ?? []).map(optionText).map(polishInterestOption));
   const correctIndex = Number(source?.correctIndex ?? source?.correct);
   const answer = polishInterestOption(String(source?.answer ?? source?.correctAnswer ?? source?.canonicalAnswer?.display ?? source?.canonicalAnswer?.value ?? options[correctIndex] ?? "").trim());
-  const lines = Object.freeze(dropRepeatedAnswerLine(explanationLines(source).map(polishInterestExplanationLine), answer));
+  const lines = Object.freeze(dropRepeatedAnswerLine(friendlyInterestExplanation(explanationLines(source).map(polishInterestExplanationLine), { checkpointId, language, answer }), answer));
   if (stem.length < 10) throw new Error(`${qlId}/${language}: learner stem is empty or too thin.`);
   if (options.length !== 4 || options.some((option) => !option) || new Set(options).size !== 4) throw new Error(`${qlId}/${language}: expected four unique options.`);
   if (!Number.isInteger(correctIndex) || correctIndex < 0 || correctIndex > 3 || options[correctIndex] !== answer) throw new Error(`${qlId}/${language}: answer ownership is invalid.`);

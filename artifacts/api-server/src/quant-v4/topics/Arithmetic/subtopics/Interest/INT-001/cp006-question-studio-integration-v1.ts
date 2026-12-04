@@ -2,7 +2,7 @@ import {
   INT_CP006_QL_IDS,
   type IntCp006QlId,
 } from "./cp006-si-ci-relations-runtime-v4-final";
-import { generateIntCp006EnglishFrozenQuestion } from "./cp006-si-ci-relations-v1-frozen";
+import { generateIntCp006EnglishExplanationFrozenQuestion } from "./cp006-english-explanation-amendment-v1-frozen";
 import { generateIntCp006LocalizedV7FrozenQuestion } from "./cp006-si-ci-relations-localized-v7-frozen";
 import {
   createInterestFrozenQuestionStudioAdapter,
@@ -26,7 +26,8 @@ const adapter = createInterestFrozenQuestionStudioAdapter({
   languages: INT_CP006_QUESTION_STUDIO_LANGUAGES,
   generateSource: (qlId, seed, language) => retrofitInterestFrozenSourceExplanation(
     language === "en"
-      ? generateIntCp006EnglishFrozenQuestion(qlId as IntCp006QlId, seed)
+      // The approved English explanation matches the Hindi and Punjabi ones (same steps, same numbers).
+      ? generateIntCp006EnglishExplanationFrozenQuestion(qlId as IntCp006QlId, seed)
       : generateIntCp006LocalizedV7FrozenQuestion(
           qlId as IntCp006QlId,
           seed,
