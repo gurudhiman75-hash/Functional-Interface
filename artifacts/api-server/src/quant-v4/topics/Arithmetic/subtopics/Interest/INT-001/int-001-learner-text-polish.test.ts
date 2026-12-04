@@ -61,3 +61,14 @@ test("the answer is dropped only when the line before already states it", () => 
   assert.deepEqual(dropRepeatedAnswerLine(["Work", "₹2,880"], "₹2,880"), ["Work", "₹2,880"]);
   assert.deepEqual(dropRepeatedAnswerLine(["₹2,880"], "₹2,880"), ["₹2,880"]);
 });
+
+test("Hindi and Punjabi stems do not state the unknown and then ask for it again", () => {
+  assert.equal(
+    polishInterestStem("हरप्रीत को ₹18,000 पर समान ब्याज मिलता है। दूसरी अवधि अज्ञात है। दूसरी अवधि ज्ञात कीजिए।", "hi"),
+    "हरप्रीत को ₹18,000 पर समान ब्याज मिलता है। दूसरी अवधि ज्ञात कीजिए।",
+  );
+  assert.equal(
+    polishInterestStem("ਹਰਪ੍ਰੀਤ ਨੂੰ ਬਰਾਬਰ ਵਿਆਜ ਮਿਲਦਾ ਹੈ। ਦੂਜੀ ਮਿਆਦ ਅਣਜਾਣ ਹੈ। ਦੂਜੀ ਮਿਆਦ ਕੱਢੋ।", "pa"),
+    "ਹਰਪ੍ਰੀਤ ਨੂੰ ਬਰਾਬਰ ਵਿਆਜ ਮਿਲਦਾ ਹੈ। ਦੂਜੀ ਮਿਆਦ ਕੱਢੋ।",
+  );
+});
