@@ -301,7 +301,14 @@ export async function generateInt001ExistingLocalizedQuestion(
   if (!canonicalQl || !seed.trim()) throw new Error("Interest localization requires an exact QL and seed.");
   const owner = qlOwnerMap.get(canonicalQl);
   if (!owner) throw new Error("Interest localization QL owner is missing.");
-  return normalizeQuestion(await sourceQuestion(canonicalQl, language, seed), owner, canonicalQl, language, seed);
+  // Persisted seeds are *item* seeds: the surface generators derive them from a
+  // batch seed as "<batch>:<QL>:<index>" (CP-001/002…) or "<batch>:<round>:<QL>"
+  // (CP-004/007). Replaying the item seed as a batch seed appended the suffix a
+  // second time and regenerated a different question, so every saved Interest
+  // question failed English source parity.
+  const escapedQl = canonicalQl.replace(/[^A-Z0-9-]/g, "");
+  const batchSeed = seed.trim().replace(new RegExp(`:(?:${escapedQl}:\\d+|\\d+:${escapedQl})$`), "");
+  return normalizeQuestion(await sourceQuestion(canonicalQl, language, batchSeed), owner, canonicalQl, language, seed);
 }
 
 export async function generateInt001ChapterAdminQuestionStudioBatch(request: Int001ChapterAdminRequest = {}) {
