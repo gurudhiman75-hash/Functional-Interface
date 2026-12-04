@@ -372,3 +372,24 @@ Native editorial coverage: CP001–CP012, all 648 owning questions. Pre-existing
 | Shelter belts | रक्षक वृक्ष-पट्टियाँ | ਰੁੱਖਾਂ ਦੀਆਂ ਰੱਖਿਆ ਪੱਟੀਆਂ |
 | Overgrazing | अतिचारण | ਹੱਦੋਂ ਵੱਧ ਚਰਾਈ |
 | Deccan | दक्कन | ਦੱਕਣ |
+
+
+## GEO-PHY-001 — Physical Features
+
+Native Hindi/Punjabi coverage: all 648 owning questions across CP001–CP012. The per-checkpoint source modules in `physiography/geo-phy-001-native-cpNNN-v1.ts` contain complete stems, four options keyed by canonical English, and explanations. Runtime checks source stems and fails when an owning native record is missing. The full audit checks every learner-facing field for untranslated Latin prose, script correctness, distinct options, and shuffled-answer parity. CP013 is non-owning mastery material.
+
+| English | Hindi | Punjabi |
+| --- | --- | --- |
+| Peninsular Plateau | प्रायद्वीपीय पठार | ਪ੍ਰਾਇਦੀਪੀ ਪਠਾਰ |
+| Deccan | दक्कन | ਦੱਕਣ |
+| Bhabar | भाबर | ਭਾਬਰ |
+| Terai | तराई | ਤਰਾਈ |
+| Bhangar | बांगर | ਬਾਂਗਰ |
+| Khadar | खादर | ਖਾਦਰ |
+| Pass | दर्रा | ਦੱਰਾ |
+| Coral islands | प्रवाल द्वीप | ਮੂੰਗੇ ਦੇ ਟਾਪੂ |
+| Backwaters | बैकवाटर / कयाल | ਬੈਕਵਾਟਰ / ਕਯਾਲ |
+| Barchan | बरखान | ਬਰਖਾਨ |
+| Oasis | मरुद्यान | ਨਖ਼ਲਿਸਤਾਨ |
+
+Retain familiar names and standard terms. Translate complete ideas naturally, without replacing substrings inside unrelated words. Localisation completion does not resolve the English-source issues recorded in FLAGGED.md or authorise production publication.
