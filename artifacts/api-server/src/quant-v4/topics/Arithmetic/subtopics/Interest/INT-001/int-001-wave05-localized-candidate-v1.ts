@@ -103,7 +103,7 @@ function localizeStep(step: string, locale: Int001Wave05LocalizedLocale): string
     .replace(/; number of periods =/u, "; अवधियों की संख्या =")
     .replace(/^For ₹100, CI amount =/u, "₹100 पर CI राशि =")
     .replace(/^Difference on ₹100 =/u, "₹100 पर अंतर =")
-    .replace(/^Actual difference is ([^,]+), so principal =/u, "वास्तविक अंतर $1 है, इसलिए मूलधन =")
+    .replace(/^Actual difference is (.+?), so principal =/u, "वास्तविक अंतर $1 है, इसलिए मूलधन =")
     .replace(/^Therefore, final amount =/u, "अतः अंतिम राशि =")
     .replace(/^Therefore, original principal =/u, "अतः मूलधन =")
     .replace(/^Therefore, principal =/u, "अतः मूलधन =");
@@ -122,7 +122,7 @@ function localizeStep(step: string, locale: Int001Wave05LocalizedLocale): string
     .replace(/; number of periods =/u, "; ਅਵਧੀਆਂ ਦੀ ਗਿਣਤੀ =")
     .replace(/^For ₹100, CI amount =/u, "₹100 ਉੱਤੇ CI ਰਕਮ =")
     .replace(/^Difference on ₹100 =/u, "₹100 ਉੱਤੇ ਅੰਤਰ =")
-    .replace(/^Actual difference is ([^,]+), so principal =/u, "ਅਸਲ ਅੰਤਰ $1 ਹੈ, ਇਸ ਲਈ ਮੂਲਧਨ =")
+    .replace(/^Actual difference is (.+?), so principal =/u, "ਅਸਲ ਅੰਤਰ $1 ਹੈ, ਇਸ ਲਈ ਮੂਲਧਨ =")
     .replace(/^Therefore, final amount =/u, "ਇਸ ਲਈ ਅੰਤਿਮ ਰਕਮ =")
     .replace(/^Therefore, original principal =/u, "ਇਸ ਲਈ ਮੂਲਧਨ =")
     .replace(/^Therefore, principal =/u, "ਇਸ ਲਈ ਮੂਲਧਨ =");

@@ -11,6 +11,9 @@ import { generateIntCp008QuestionStudioBatch, listIntCp008QuestionStudioPackages
 import { generateIntCp009QuestionStudioBatch, listIntCp009QuestionStudioPackages } from "./cp009-question-studio-integration-v2";
 import { generateIntCp010QuestionStudioBatch, listIntCp010QuestionStudioPackages } from "./cp010-question-studio-integration-v1";
 import { generateInt001Wave06QuestionStudioBatch } from "./int-001-wave06-question-studio-integration-v1";
+import {
+  dropRepeatedAnswerLine, polishInterestExplanationLine, polishInterestOption, polishInterestStem,
+} from "./int-001-learner-text-polish";
 
 export const INT_001_CHAPTER_ADMIN_QUESTION_STUDIO_VERSION = "INT-001-CHAPTER-ADMIN-QS-v1" as const;
 export const INT_001_CHAPTER_ADMIN_QUESTION_STUDIO_PACKAGE_ID = "INT-001" as const;
@@ -182,11 +185,11 @@ async function sourceQuestion(qlId: string, language: Int001ChapterAdminLanguage
 }
 
 function normalizeQuestion(source: any, checkpointId: Int001ChapterAdminCheckpoint, qlId: string, language: Int001ChapterAdminLanguage, requestSeed: string) {
-  const stem = String(source?.stem ?? source?.text ?? "").trim();
-  const options = Object.freeze((source?.options ?? []).map(optionText));
+  const stem = polishInterestStem(String(source?.stem ?? source?.text ?? "").trim(), language);
+  const options = Object.freeze((source?.options ?? []).map(optionText).map(polishInterestOption));
   const correctIndex = Number(source?.correctIndex ?? source?.correct);
-  const answer = String(source?.answer ?? source?.correctAnswer ?? source?.canonicalAnswer?.display ?? source?.canonicalAnswer?.value ?? options[correctIndex] ?? "").trim();
-  const lines = explanationLines(source);
+  const answer = polishInterestOption(String(source?.answer ?? source?.correctAnswer ?? source?.canonicalAnswer?.display ?? source?.canonicalAnswer?.value ?? options[correctIndex] ?? "").trim());
+  const lines = Object.freeze(dropRepeatedAnswerLine(explanationLines(source).map(polishInterestExplanationLine), answer));
   if (stem.length < 10) throw new Error(`${qlId}/${language}: learner stem is empty or too thin.`);
   if (options.length !== 4 || options.some((option) => !option) || new Set(options).size !== 4) throw new Error(`${qlId}/${language}: expected four unique options.`);
   if (!Number.isInteger(correctIndex) || correctIndex < 0 || correctIndex > 3 || options[correctIndex] !== answer) throw new Error(`${qlId}/${language}: answer ownership is invalid.`);
