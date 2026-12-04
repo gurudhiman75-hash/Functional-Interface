@@ -1,5 +1,6 @@
 import { unescapePercentInProse } from "./common/explanation-engine";
 import { pctNativeReviewLifecycle, withPctNativeReviewContract } from "./topics/Arithmetic/subtopics/Percentage/native-review-contract";
+import { polishPctExplanationLines, polishPctOption, polishPctStem, type PctPolishLanguage } from "./topics/Arithmetic/subtopics/Percentage/pct-learner-polish";
 import {
   getPct001ActiveCanonicalProblemIds,
   runPct001Pipeline,
@@ -938,6 +939,26 @@ function buildQuestionStudioResult(
   };
 }
 
+/** Presentation-only clean-up for Percentage questions (see pct-learner-polish.ts). Runs after options are built. */
+function polishPctPreview(preview: any, packageId: unknown, language: unknown) {
+  if (!/^PCT-00[1-7]$/u.test(String(packageId ?? ""))) return preview;
+  const lang: PctPolishLanguage = language === "hi" || language === "pa" ? language : "en";
+  const lines = Array.isArray(preview.packageExplanation?.lines) ? preview.packageExplanation.lines : undefined;
+  const polishedLines = lines ? polishPctExplanationLines(lines, lang) : undefined;
+  const canonical = preview.canonicalAnswer && typeof preview.canonicalAnswer === "object"
+    ? Object.fromEntries(Object.entries(preview.canonicalAnswer).map(([k, v]) => [k, (k === "display" || k === "rendered" || k === "value") && typeof v === "string" ? polishPctOption(v, lang) : v]))
+    : preview.canonicalAnswer;
+  return {
+    ...preview,
+    text: polishPctStem(String(preview.text ?? ""), lang),
+    options: preview.options.map((option: string) => polishPctOption(option, lang)),
+    explanation: polishedLines ? formatExplanationForQuestionStudio({ ...preview.packageExplanation, lines: polishedLines }) : preview.explanation,
+    packageExplanation: polishedLines ? { ...preview.packageExplanation, lines: polishedLines } : preview.packageExplanation,
+    canonicalAnswer: canonical,
+    answer: typeof preview.answer === "string" ? polishPctOption(preview.answer, lang) : preview.answer,
+  };
+}
+
 export function toQuestionStudioPreview(
   pkg: any,
   context: {
@@ -993,7 +1014,7 @@ export function toQuestionStudioPreview(
   });
   const options = optionResult.options;
   const correct = optionResult.correct;
-  return {
+  return polishPctPreview({
     text: polishGeneratedEnglishText(pkg.stem),
     options: options.map((option) =>
       polishGeneratedEnglishText(toPlainTextOption(option)),
@@ -1071,7 +1092,7 @@ export function toQuestionStudioPreview(
       semanticMetadata: pkg.traceability,
       validatorReports: pkg.validation,
     },
-  };
+  }, pkg.archetypeId, language);
 }
 
 /**
