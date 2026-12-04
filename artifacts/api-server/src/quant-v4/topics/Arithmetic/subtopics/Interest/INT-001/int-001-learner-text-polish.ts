@@ -59,10 +59,117 @@ const SAID_TWICE: Partial<Record<InterestPolishLanguage, readonly [RegExp, strin
   pa: [/([^।\n]+?) ਅਣਜਾਣ ਹੈ। \1 ਕੱਢੋ।/u, "$1 ਕੱਢੋ।"],
 };
 
-export function polishInterestStem(stem: string, language: InterestPolishLanguage): string {
+
+/** `\(10\%\)` and `$2^{\text{nd}}$` are just a percentage / "2nd"; show them as plain text. */
+export function unwrapPlainPercentAndOrdinals(text: string): string {
+  return text
+    .replace(/\\\(\s*(\d+(?:\.\d+)?)\\%\s*\\\)/gu, "$1%")
+    .replace(/\$(\d+)\^\{\\text\{(st|nd|rd|th)\}\}\$/gu, "$1$2");
+}
+
+const ARTICLE_FIX: ReadonlyArray<readonly [RegExp, string]> = [[/\ba (investment|instalment|interest|amount)\b/gu, "an $1"]];
+const WORDING_FIX: Record<InterestPolishLanguage, ReadonlyArray<readonly [RegExp, string]>> = {
+  en: ARTICLE_FIX,
+  hi: [
+    [/पहला दिया गया वर्ष/gu, "पहला वर्ष"], [/पहले दिए गए वर्ष/gu, "पहले वर्ष"], [/बाद वाले दिए गए वर्ष/gu, "बाद वाले वर्ष"],
+    [/\bCI\b/gu, "चक्रवृद्धि ब्याज"], [/\bSI\b/gu, "साधारण ब्याज"],
+  ],
+  pa: [
+    [/ਪਹਿਲਾਂ ਦਿੱਤਾ ਸਾਲ/gu, "ਪਹਿਲਾ ਸਾਲ"], [/ਪਹਿਲਾਂ ਦਿੱਤੇ ਸਾਲ/gu, "ਪਹਿਲੇ ਸਾਲ"], [/ਬਾਅਦ ਵਾਲੇ ਦਿੱਤੇ ਸਾਲ/gu, "ਬਾਅਦ ਵਾਲੇ ਸਾਲ"],
+    [/\bCI\b/gu, "ਮਿਸ਼ਰਤ ਵਿਆਜ"], [/\bSI\b/gu, "ਸਧਾਰਣ ਵਿਆਜ"],
+  ],
+};
+
+function tableCells(line: string): string[] {
+  return line.trim().replace(/^\|/u, "").replace(/\|$/u, "").split("|").map((cell) => cell.trim());
+}
+
+/**
+ * A small "record" table (one row of data, or a two-column list) reads better as
+ * a line of facts: `Principal: ₹80,000; Annual rate: 5%`. The cell that holds
+ * "?" is dropped because the question line already says what to find. Real grids
+ * (several rows and columns, such as year-by-year plans) are left as tables.
+ */
+const BELOW = /below|following|नीचे|निम्न|ਹੇਠਾਂ|ਹੇਠ/iu;
+const STOP: Record<InterestPolishLanguage, string> = { en: ".", hi: "।", pa: "।" };
+
+export function tablesToFactLines(stem: string, language: InterestPolishLanguage = "en"): string {
+  const stop = STOP[language];
+  const lines = stem.split("\n");
+  const out: string[] = [];
+  let i = 0;
+  while (i < lines.length) {
+    if (!/^\s*\|/u.test(lines[i]!)) { out.push(lines[i]!); i += 1; continue; }
+    let j = i;
+    while (j < lines.length && /^\s*\|/u.test(lines[j]!)) j += 1;
+    const rows = lines.slice(i, j).map(tableCells).filter((cells) => !cells.every((c) => /^:?-{2,}:?$/u.test(c)));
+    const header = rows[0]!;
+    const data = rows.slice(1);
+    let pairs: Array<[string, string]> | null = null;
+    if (header.length === 2 && data.length >= 1) pairs = data.map((r) => [r[0]!, r[1]!] as [string, string]);
+    else if (header.length >= 2 && data.length === 1) pairs = header.map((h, k) => [h, data[0]![k] ?? ""] as [string, string]);
+    if (!pairs) { out.push(...lines.slice(i, j)); i = j; continue; }
+    const known = pairs.filter(([, v]) => v !== "?" && v !== "");
+    const short = known.filter(([, v]) => v.length <= 45).map(([k, v]) => `${k.charAt(0).toUpperCase()}${k.slice(1)}: ${v}`);
+    const long = known.filter(([, v]) => v.length > 45).map(([k, v]) => `${k.charAt(0).toUpperCase()}${k.slice(1)}: ${v.replace(/[.।\s]+$/u, "")}${stop}`);
+    const sentence = [short.length ? `${short.join("; ")}${stop}` : "", ...long].filter(Boolean).join(" ");
+    // The sentence that only introduced the table ("...shown below.") has nothing left to introduce.
+    let lead = out.length - 1;
+    while (lead >= 0 && out[lead] === "") lead -= 1;
+    if (lead >= 0 && BELOW.test(out[lead]!) && !/\d/u.test(out[lead]!)) out.splice(lead);
+    while (out.length && out[out.length - 1] === "") out.pop();
+    if (out.length) out.push("");
+    out.push(sentence);
+    i = j;
+  }
+  return out.join("\n").replace(/\n{3,}/gu, "\n\n").trim();
+}
+
+/** Stems whose numbers fit simple interest as well as compound interest unless the stem says "compounded". */
+const NEEDS_COMPOUND_STATEMENT = new Set(["INT-QL-055", "INT-QL-057", "INT-QL-058", "INT-QL-061", "INT-QL-062", "INT-QL-064", "INT-QL-065", "INT-QL-066"]);
+const COMPOUND_MARK: Record<InterestPolishLanguage, RegExp> = {
+  en: /compound/iu, hi: /चक्रवृद्धि|जोड़/u, pa: /ਮਿਸ਼ਰਤ|ਜੋੜ/u,
+};
+const COMPOUND_SENTENCE: Record<InterestPolishLanguage, string> = {
+  en: "Interest is compounded annually.",
+  hi: "ब्याज हर वर्ष चक्रवृद्धि होता है।",
+  pa: "ਵਿਆਜ ਹਰ ਸਾਲ ਮਿਸ਼ਰਤ ਹੁੰਦਾ ਹੈ।",
+};
+
+/** QL-066: a four-cell card (earlier year, its interest, rate, later year) reads better as two sentences. */
+function rewriteTwoYearCard(text: string, language: InterestPolishLanguage): string {
+  if (language === "en") {
+    return text.replace(/Earlier year: ([^;]+); Interest in that year: ([^;]+); Annual rate: ([^;]+); Later year: ([^.\n]+)\./u,
+      "The interest earned in the $1 year is $2. The annual compound interest rate is $3.");
+  }
+  if (language === "hi") {
+    const card = /पहला वर्ष: ([^;]+); पहले वर्ष का ब्याज: ([^;]+); वार्षिक दर: ([^;]+); बाद वाला वर्ष: ([^।\n]+)।/u.exec(text);
+    if (!card) return text;
+    return text.replace(card[0], `${card[1]} का ब्याज ${card[2]} है। वार्षिक चक्रवृद्धि दर ${card[3]} है।`)
+      .replace("बाद वाले वर्ष का ब्याज", `${card[4]} का ब्याज`);
+  }
+  const card = /ਪਹਿਲਾ ਸਾਲ: ([^;]+); ਪਹਿਲੇ ਸਾਲ ਦਾ ਵਿਆਜ: ([^;]+); ਸਾਲਾਨਾ ਦਰ: ([^;]+); ਬਾਅਦ ਵਾਲਾ ਸਾਲ: ([^।\n]+)।/u.exec(text);
+  if (!card) return text;
+  return text.replace(card[0], `${card[1]} ਦਾ ਵਿਆਜ ${card[2]} ਹੈ। ਸਾਲਾਨਾ ਮਿਸ਼ਰਤ ਦਰ ${card[3]} ਹੈ।`)
+    .replace("ਬਾਅਦ ਵਾਲੇ ਸਾਲ ਦਾ ਵਿਆਜ", `${card[4]} ਦਾ ਵਿਆਜ`);
+}
+
+const DURATION_KEYS: Partial<Record<InterestPolishLanguage, ReadonlyArray<readonly [RegExp, string]>>> = {
+  hi: [[/पहला वर्ष: (\d+ वर्ष)/gu, "पहली अवधि: $1"], [/बाद वाला वर्ष: (\d+ वर्ष)/gu, "बाद की अवधि: $1"]],
+  pa: [[/ਪਹਿਲਾ ਸਾਲ: (\d+ ਸਾਲ)/gu, "ਪਹਿਲੀ ਮਿਆਦ: $1"], [/ਬਾਅਦ ਵਾਲਾ ਸਾਲ: (\d+ ਸਾਲ)/gu, "ਬਾਅਦ ਦੀ ਮਿਆਦ: $1"]],
+};
+
+export function polishInterestStem(stem: string, language: InterestPolishLanguage, qlId?: string): string {
   const rule = SAID_TWICE[language];
   const deduped = rule ? stem.replace(rule[0], rule[1]) : stem;
-  return addDayCountNote(groupRupeeAmounts(unwrapPlainMathTokens(deduped)), language);
+  const plain = unwrapPlainPercentAndOrdinals(tablesToFactLines(deduped, language));
+  const worded = WORDING_FIX[language].reduce((text, [pattern, replacement]) => text.replace(pattern, replacement), plain);
+  const durations = (DURATION_KEYS[language] ?? []).reduce((text, [pattern, replacement]) => text.replace(pattern, replacement), worded);
+  const rewritten = rewriteTwoYearCard(durations, language);
+  const clear = qlId && NEEDS_COMPOUND_STATEMENT.has(qlId) && !COMPOUND_MARK[language].test(rewritten)
+    ? `${COMPOUND_SENTENCE[language]} ${rewritten}`
+    : rewritten;
+  return addDayCountNote(groupRupeeAmounts(unwrapPlainMathTokens(clear)), language);
 }
 
 export function polishInterestOption(option: string): string {
