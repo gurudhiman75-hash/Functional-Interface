@@ -186,7 +186,7 @@ async function sourceQuestion(qlId: string, language: Int001ChapterAdminLanguage
 }
 
 function normalizeQuestion(source: any, checkpointId: Int001ChapterAdminCheckpoint, qlId: string, language: Int001ChapterAdminLanguage, requestSeed: string) {
-  const stem = polishInterestStem(String(source?.stem ?? source?.text ?? "").trim(), language);
+  const stem = polishInterestStem(String(source?.stem ?? source?.text ?? "").trim(), language, qlId);
   const options = Object.freeze((source?.options ?? []).map(optionText).map(polishInterestOption));
   const correctIndex = Number(source?.correctIndex ?? source?.correct);
   const answer = polishInterestOption(String(source?.answer ?? source?.correctAnswer ?? source?.canonicalAnswer?.display ?? source?.canonicalAnswer?.value ?? options[correctIndex] ?? "").trim());
