@@ -372,3 +372,14 @@ Native editorial coverage: CP001–CP012, all 648 owning questions. Pre-existing
 | Shelter belts | रक्षक वृक्ष-पट्टियाँ | ਰੁੱਖਾਂ ਦੀਆਂ ਰੱਖਿਆ ਪੱਟੀਆਂ |
 | Overgrazing | अतिचारण | ਹੱਦੋਂ ਵੱਧ ਚਰਾਈ |
 | Deccan | दक्कन | ਦੱਕਣ |
+
+## GEO-MIN-001 — Mineral resources
+
+| English | Hindi | Punjabi |
+| --- | --- | --- |
+| Ore | अयस्क | ਅਯਸਕ |
+| Iron ore | लौह अयस्क | ਲੋਹ ਅਯਸਕ |
+| Hematite | हेमेटाइट | ਹੈਮਾਟਾਈਟ |
+| Magnetite | मैग्नेटाइट | ਮੈਗਨੇਟਾਈਟ |
+| Placer deposit | प्लेसर निक्षेप | ਪਲੇਸਰ ਜਮ੍ਹਾਂਵਾਂ |
+| Recycling | पुनर्चक्रण | ਰੀਸਾਈਕਲਿੰਗ |

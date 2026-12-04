@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { auditIndianGeoLocalizationV1 } from "./indian-geo-localization-v1";
+import { auditIndianGeoLocalizationV1, localizeIndianGeoQuestionV1 } from "./indian-geo-localization-v1";
 import { GEO_MIN_001_QUESTION_STUDIO_CORPUS_V1 } from "../../question-studio/engines/knowledge-v1-geo-min-001-adapter-v1";
 
 const audit=auditIndianGeoLocalizationV1(GEO_MIN_001_QUESTION_STUDIO_CORPUS_V1,"GEO-MIN-001");
@@ -13,3 +13,27 @@ assert.equal(audit.punjabiOptionResidueCount,0);
 assert.equal(audit.genericExplanationFallbackCount,0);
 assert.equal(audit.mixedScriptCount,0);
 assert.equal(audit.qualityReadyForFreeze,true);
+
+// Legacy residue checks allow English prose inside mixed-language fields.
+// Require complete native fields for the checkpoints with explicit translations.
+const reviewed = GEO_MIN_001_QUESTION_STUDIO_CORPUS_V1.filter(({questionId}) =>
+  /^GEO-MIN-001-CP00[12]-Q/.test(questionId)
+);
+assert.equal(reviewed.length, 114);
+for (const question of reviewed) {
+  for (const language of ["hi", "pa"] as const) {
+    const localized = localizeIndianGeoQuestionV1(question, language, "GEO-MIN-001");
+    for (const field of [localized.stem, ...localized.options, localized.explanation]) {
+      const where = `${question.questionId}/${language}: ${field}`;
+      assert.match(field, language === "hi" ? /\p{Script=Devanagari}/u : /\p{Script=Gurmukhi}/u, where);
+      assert.doesNotMatch(field, language === "hi" ? /\p{Script=Gurmukhi}/u : /\p{Script=Devanagari}/u, where);
+      assert.doesNotMatch(field.replace(/\b(?:I|II|III|IV|X|Y)\b/g, ""), /[A-Za-z]/, where);
+    }
+    const reversed = {...question, options: [...question.options].reverse(), correctIndex: 3 - question.correctIndex};
+    const shuffled = localizeIndianGeoQuestionV1(reversed, language, "GEO-MIN-001");
+    assert.equal(new Set(localized.options).size, 4);
+    assert.deepEqual(shuffled.options, [...localized.options].reverse());
+    assert.equal(shuffled.canonicalAnswer, localized.options[question.correctIndex]);
+  }
+}
+console.log("Minerals: 114 native Hindi/Punjabi questions verified");

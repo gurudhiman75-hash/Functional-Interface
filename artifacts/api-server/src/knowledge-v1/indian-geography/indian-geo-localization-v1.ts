@@ -5,6 +5,8 @@ import { GEO_PHY_NATIVE_STEMS_V1 } from "./geo-phy-001-native-stems-v1";
 import { GEO_VEG_NATIVE_REVIEW_V1 } from "./natural-vegetation-wildlife/geo-veg-001-native-review-v1";
 import { indianGeoNativeResidueCountV1 } from "./native/native-record-v1";
 import { hasIndianGeoNativeRecordV1, localizeIndianGeoNativeV1 } from "./native/indian-geo-native-v1";
+import { GEO_MIN_NATIVE_CP001_V1 } from "./minerals-energy/geo-min-001-native-cp001-v1";
+import { GEO_MIN_NATIVE_CP002_V1 } from "./minerals-energy/geo-min-001-native-cp002-v1";
 import { GEO_MIN_NATIVE_STEMS_V1 } from "./geo-min-001-native-stems-v1";
 import { GEO_LOC_CP001_NATIVE_V1 } from "./location-extent-neighbours/geo-loc-001-native-cp001-v1";
 import { GEO_LOC_CP002_NATIVE_STEMS_V1 } from "./location-extent-neighbours/geo-loc-001-native-cp002-stems-v1";
@@ -1533,9 +1535,10 @@ export function localizeIndianGeoQuestionV1(
   }
 
   const correction = GEO_NATIVE_CORRECTIONS_V1[question.questionId];
-  if (correction) {
-    if (question.stem !== correction.englishStem) throw new Error(`${question.questionId}: English changed since native correction; review required`);
-    const reviewed = correction[language];
+  const reviewedQuestion = GEO_MIN_NATIVE_CP001_V1[question.questionId] ?? GEO_MIN_NATIVE_CP002_V1[question.questionId] ?? correction;
+  if (reviewedQuestion) {
+    if (question.stem !== reviewedQuestion.englishStem) throw new Error(`${question.questionId}: English changed since native correction; review required`);
+    const reviewed = reviewedQuestion[language];
     const options = Object.freeze(question.options.map((source) => {
       const translated = reviewed.options[source];
       if (!translated) throw new Error(`${question.questionId}: missing reviewed ${language} option: ${source}`);
