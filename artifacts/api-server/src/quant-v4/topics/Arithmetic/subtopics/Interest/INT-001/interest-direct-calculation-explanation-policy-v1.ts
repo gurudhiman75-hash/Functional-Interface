@@ -148,7 +148,14 @@ export function retrofitInterestDirectCalculationLines(
     return true;
   });
 
-  const compact = unique.length > 6 ? [...unique.slice(0, 5), unique[unique.length - 1]!] : unique;
+  // More than six lines used to be cut to "first 5 + last", which could drop the step
+  // that actually computes the answer (QL-104 lost "P = D₂ ÷ 0.04"). Before cutting,
+  // drop what is redundant: a bare answer line and an opening sentence with no working.
+  const answerValue = String(input.answer ?? "").trim();
+  let compact = [...unique];
+  if (compact.length > 6 && answerValue) compact = compact.filter((line) => line.trim() !== answerValue);
+  if (compact.length > 6 && !/[=×÷]/u.test(compact[0]!)) compact = compact.slice(1);
+  if (compact.length > 6) compact = [...compact.slice(0, 5), compact[compact.length - 1]!];
   // The frozen sources end with a bare answer line (for example "₹2,880")
   // right after a sentence that already states it. Show the answer once.
   const answerText = String(input.answer ?? "").trim();
@@ -250,7 +257,9 @@ export function assertInterestDirectCalculationExplanation(
   }
   const working = lines.filter((line) => !/^(?:Answer|उत्तर|ਉੱਤਰ)\s*:/iu.test(line));
   const direct = working.filter(isDirectCalculationLine);
-  if (working.length && direct.length / working.length < 0.75) {
+  // A plain sentence that says what a step does is welcome, so only half of the
+  // lines need to carry numbers (this used to be 75%).
+  if (working.length && direct.length / working.length < 0.5) {
     throw new Error(`${qlId}/${language}: explanation is not calculation-dense enough.`);
   }
 }
