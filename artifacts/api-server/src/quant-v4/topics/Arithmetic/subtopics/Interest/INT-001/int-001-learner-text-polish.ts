@@ -53,8 +53,16 @@ export function addDayCountNote(stem: string, language: InterestPolishLanguage):
   return `${stem.slice(0, cut)}${DAY_NOTE[language]}${stem.slice(cut)}`;
 }
 
+/** "X अज्ञात है। X ज्ञात कीजिए।" says the same thing twice; keep the instruction. */
+const SAID_TWICE: Partial<Record<InterestPolishLanguage, readonly [RegExp, string]>> = {
+  hi: [/([^।\n]+?) अज्ञात है। \1 ज्ञात कीजिए।/u, "$1 ज्ञात कीजिए।"],
+  pa: [/([^।\n]+?) ਅਣਜਾਣ ਹੈ। \1 ਕੱਢੋ।/u, "$1 ਕੱਢੋ।"],
+};
+
 export function polishInterestStem(stem: string, language: InterestPolishLanguage): string {
-  return addDayCountNote(groupRupeeAmounts(unwrapPlainMathTokens(stem)), language);
+  const rule = SAID_TWICE[language];
+  const deduped = rule ? stem.replace(rule[0], rule[1]) : stem;
+  return addDayCountNote(groupRupeeAmounts(unwrapPlainMathTokens(deduped)), language);
 }
 
 export function polishInterestOption(option: string): string {
