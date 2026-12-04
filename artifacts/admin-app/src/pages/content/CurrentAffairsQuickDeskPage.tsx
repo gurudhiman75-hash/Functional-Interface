@@ -10,6 +10,7 @@ import { Input } from '@/components/ui/input';
 import { CurrentAffairsTabs } from '@/features/current-affairs/CurrentAffairsTabs';
 import { AiModelSettings } from '@/features/current-affairs/AiModelSettings';
 import { TranslateAll } from '@/features/current-affairs/TranslateAll';
+import { AiPick } from '@/features/current-affairs/AiPick';
 import { DraftAll } from '@/features/current-affairs/DraftAll';
 import { QuickDeskStoryCard } from '@/features/current-affairs/QuickDeskStoryCard';
 import {
@@ -171,6 +172,11 @@ export function CurrentAffairsQuickDeskPage() {
               }).catch(fail).finally(() => setBusy(null));
             }}>{spin('fetch', <RefreshCw className="mr-2 h-4 w-4" />)}Fetch latest</Button>
           </div>
+          <AiPick items={(desk?.headlines ?? []).map(({ id, title, url, sourceName }) => ({ id, title, url, sourceName }))} added={added} disabled={!canEdit || !idle}
+            onAdd={(picked) => change((current) => [...current, ...picked.filter((item) => !current.some((story) => story.url === item.url)).map((item) => {
+              const lead = (desk?.headlines ?? []).find((headline) => headline.id === item.id);
+              return emptyStory({ title: item.title, url: item.url, sourceName: item.sourceName, note: lead && allowsReuse(lead.url) ? lead.summary : '', categories: suggestTags(item.title, lead?.summary ?? '') });
+            })])} />
           <div className="flex flex-wrap gap-2" role="group" aria-label="Categories">
             {chips.map((chip) => <Button key={chip.key || 'all'} size="sm" variant={category === chip.key ? 'default' : 'outline'} aria-pressed={category === chip.key}
               onClick={() => { setCategory(chip.key); setSource(''); }}>{chip.label} ({chip.count})</Button>)}
