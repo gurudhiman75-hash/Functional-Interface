@@ -24,7 +24,9 @@ function flatten(lines: readonly string[]) {
 function cleanMarkdown(line: string) {
   return line
     .replace(/^\s*[-*]\s+/u, "")
-    .replace(/^\s*\d+[.)]\s*/u, "")
+    // A list marker needs a space after it. Without that, "16.55%" lost its "16."
+    // and a bare decimal answer line became "55%".
+    .replace(/^\s*\d+[.)]\s+/u, "")
     .replace(/^\s*#{1,6}\s*/u, "")
     .trim();
 }
@@ -147,6 +149,14 @@ export function retrofitInterestDirectCalculationLines(
   });
 
   const compact = unique.length > 6 ? [...unique.slice(0, 5), unique[unique.length - 1]!] : unique;
+  // The frozen sources end with a bare answer line (for example "₹2,880")
+  // right after a sentence that already states it. Show the answer once.
+  const answerText = String(input.answer ?? "").trim();
+  if (answerText && compact.length >= 2) {
+    const last = compact[compact.length - 1]!.trim();
+    const before = compact[compact.length - 2]!;
+    if (last === answerText && before.includes(answerText)) compact.pop();
+  }
   const final = answerLine(input.answer, input.language);
   if (final && !compact.some((line) => line.includes(String(input.answer)))) compact.push(final);
 
