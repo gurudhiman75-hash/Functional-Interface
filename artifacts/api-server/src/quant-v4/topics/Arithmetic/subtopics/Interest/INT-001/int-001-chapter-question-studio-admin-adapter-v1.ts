@@ -11,6 +11,7 @@ import { generateIntCp008QuestionStudioBatch, listIntCp008QuestionStudioPackages
 import { generateIntCp009QuestionStudioBatch, listIntCp009QuestionStudioPackages } from "./cp009-question-studio-integration-v2";
 import { generateIntCp010QuestionStudioBatch, listIntCp010QuestionStudioPackages } from "./cp010-question-studio-integration-v1";
 import { generateInt001Wave06QuestionStudioBatch } from "./int-001-wave06-question-studio-integration-v1";
+import { INT_001_WAVE07_QL_OWNER, generateInt001Wave07QuestionStudioBatch, isInt001Wave07Ql } from "./int-001-wave07-growth-multiples-v1";
 import {
   dropRepeatedAnswerLine, polishInterestExplanationLine, polishInterestOption, polishInterestStem,
 } from "./int-001-learner-text-polish";
@@ -87,6 +88,8 @@ const NEW_QL_OWNER = Object.freeze({
   "INT-QL-132": "INT-CP-010",
   "INT-QL-133": "INT-CP-010",
   "INT-QL-134": "INT-CP-007",
+  // Wave 07: question types real exams ask that the chapter lacked.
+  ...INT_001_WAVE07_QL_OWNER,
 } satisfies Record<string, Int001ChapterAdminCheckpoint>);
 
 const NEW_QLS = new Set(Object.keys(NEW_QL_OWNER));
@@ -178,6 +181,9 @@ function explanationLines(question: any): readonly string[] {
 async function sourceQuestion(qlId: string, language: Int001ChapterAdminLanguage, seed: string) {
   const owner = qlOwnerMap.get(qlId);
   if (!owner) throw new Error(`${qlId}: missing Interest checkpoint owner.`);
+  if (isInt001Wave07Ql(qlId)) {
+    return fromBatch(generateInt001Wave07QuestionStudioBatch, qlId, language, seed);
+  }
   if (NEW_QLS.has(qlId)) {
     return fromBatch(generateInt001Wave06QuestionStudioBatch, qlId, language, seed);
   }
@@ -252,7 +258,7 @@ export const INT_001_CHAPTER_ADMIN_QUESTION_STUDIO_PACKAGE = Object.freeze({
   packageId: INT_001_CHAPTER_ADMIN_QUESTION_STUDIO_PACKAGE_ID,
   chapterId: INT_001_CHAPTER_ADMIN_QUESTION_STUDIO_PACKAGE_ID,
   name: "INT-001 Interest — Complete Trilingual Question Studio",
-  label: "Interest · 133 permanent QLs · EN/HI/PA",
+  label: `Interest · ${qlOwnerMap.size} permanent QLs · EN/HI/PA`,
   subject: "Quantitative Aptitude",
   topic: "Arithmetic",
   subtopic: "Interest",

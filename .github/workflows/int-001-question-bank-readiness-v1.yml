@@ -49,8 +49,8 @@ jobs:
           grep -q 'PASS_INT_001_QUESTION_BANK_READINESS_V1_AUDIT' int-001-question-bank-readiness-v1.log
           grep -q '"status": "READINESS_CERTIFICATION_ONLY"' int-001-question-bank-readiness-v1.log
           grep -q '"activationAuthorized": false' int-001-question-bank-readiness-v1.log
-          grep -q '"permanentQlCount": 133' int-001-question-bank-readiness-v1.log
-          grep -q '"qlLanguageSurfaceCount": 399' int-001-question-bank-readiness-v1.log
+          grep -q '"permanentQlCount": 139' int-001-question-bank-readiness-v1.log
+          grep -q '"qlLanguageSurfaceCount": 417' int-001-question-bank-readiness-v1.log
           grep -q '"seedsPerSurface": 2' int-001-question-bank-readiness-v1.log
           grep -q '"generated": 798' int-001-question-bank-readiness-v1.log
           grep -q '"proposedAcceptanceMode": "BANK_ONLY"' int-001-question-bank-readiness-v1.log
@@ -66,7 +66,7 @@ jobs:
           set -o pipefail
           pnpm dlx tsx@4.20.6 artifacts/api-server/src/quant-v4/topics/Arithmetic/subtopics/Interest/INT-001/int-001-chapter-question-studio-admin-v1-audit.ts | tee int-001-chapter-admin-regression.log
           grep -q 'PASS_INT_001_CHAPTER_ADMIN_QUESTION_STUDIO_V1_AUDIT' int-001-chapter-admin-regression.log
-          grep -q '"qlLanguageSurfaceCount": 399' int-001-chapter-admin-regression.log
+          grep -q '"qlLanguageSurfaceCount": 417' int-001-chapter-admin-regression.log
           grep -q '"questionBankWritable": false' int-001-chapter-admin-regression.log
       - name: Preserve full 2,394-question chapter soak
         shell: bash
