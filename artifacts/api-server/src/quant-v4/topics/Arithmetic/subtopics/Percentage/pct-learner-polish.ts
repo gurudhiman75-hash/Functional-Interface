@@ -105,6 +105,25 @@ const FIXES: Record<PctPolishLanguage, ReadonlyArray<readonly [RegExp, string]>>
   pa: [[/ਬਾਕੀ ਲਈ ਬਚਿਆ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ/gu, "ਬਚਿਆ ਹੋਇਆ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ"]],
 };
 
+// Applied after labels are translated, so these see the finished Hindi/Punjabi words.
+const POST_FIXES: Record<PctPolishLanguage, ReadonlyArray<readonly [RegExp, string]>> = {
+  en: [],
+  hi: [
+    [/(पहला|दूसरा|तीसरा|चौथा) (भाग|हिस्सा|उम्मीदवार|समूह|वर्ग|व्यक्ति) (के हिस्से का|का|के|की|को|से|ने)/gu,
+      (_m: string, a: string, b: string, c: string) => `${a.slice(0, -1)}े ${b} ${c === "के हिस्से का" ? "का" : c}`] as never,
+    [/किराया (पर|का|की|के|में|से)/gu, "किराये $1"],
+    [/ना बिका का प्रतिशत/gu, "न बिके हुए भाग का प्रतिशत"],
+    [/(शेष|अन्य[^।?]*?) का शेष प्रतिशत/gu, "$1 का प्रतिशत"],
+  ],
+  pa: [
+    [/(ਪਹਿਲਾ|ਦੂਜਾ|ਤੀਜਾ|ਚੌਥਾ) (ਭਾਗ|ਹਿੱਸਾ|ਉਮੀਦਵਾਰ|ਸਮੂਹ|ਵਰਗ|ਵਿਅਕਤੀ) (ਦੇ ਹਿੱਸੇ ਦਾ|ਨਾਲ ਸੰਬੰਧਿਤ|ਦਾ|ਦੇ|ਦੀ|ਨੂੰ|ਤੋਂ|ਨੇ)/gu,
+      (_m: string, a: string, b: string, c: string) =>
+        `${a.slice(0, -1)}ੇ ${b} ${c === "ਦੇ ਹਿੱਸੇ ਦਾ" ? "ਦਾ" : c === "ਨਾਲ ਸੰਬੰਧਿਤ" ? "ਦਾ" : c}`] as never,
+    [/ਕਿਰਾਇਆ (ਉੱਤੇ|ਤੇ|ਦਾ|ਦੀ|ਦੇ|ਵਿੱਚ)/gu, "ਕਿਰਾਏ $1"],
+    [/ਨਾ ਵਿਕਿਆ ਦਾ ਪ੍ਰਤੀਸ਼ਤ/gu, "ਨਾ ਵਿਕੇ ਹੋਏ ਹਿੱਸੇ ਦਾ ਪ੍ਰਤੀਸ਼ਤ"],
+  ],
+};
+
 // Floating-point noise such as 5560.000000000002 must never reach a learner.
 function trimFloatNoise(text: string): string {
   return text.replace(/(?<![\d.])(\d+)\.(\d{7,})(?!\d)/gu, (match) => {
@@ -115,7 +134,8 @@ function trimFloatNoise(text: string): string {
 
 export function polishPctStem(stem: string, language: PctPolishLanguage): string {
   const fixed = FIXES[language].reduce((text, [pattern, replacement]) => text.replace(pattern, replacement), trimFloatNoise(stem));
-  const named = translateLabels(agreeGrammar(fixed, language), language);
+  const named0 = translateLabels(agreeGrammar(fixed, language), language);
+  const named = POST_FIXES[language].reduce((text, [pattern, replacement]) => text.replace(pattern, replacement as string), named0);
   return mapSegments(rupees(named), (s) => groupNumbers(s, ","), (m) => groupNumbers(m, "{,}"));
 }
 
