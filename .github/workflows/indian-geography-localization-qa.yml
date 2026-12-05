@@ -11,6 +11,8 @@ on:
       - "artifacts/api-server/src/question-studio/engines/knowledge-v1-geo-*-adapter-v1.ts"
       - "artifacts/api-server/src/knowledge-v1/indian-geography/geo-native-corrections-v1*"
       - "artifacts/api-server/src/knowledge-v1/indian-geography/geo-phy-001-native-region-text-v1.ts"
+      - "artifacts/api-server/src/knowledge-v1/indian-geography/geo-phy-001-native-full-audit.test.ts"
+      - "artifacts/api-server/src/knowledge-v1/indian-geography/physiography/geo-phy-001-native-*.ts"
       - "artifacts/api-server/package.json"
   workflow_dispatch:
 
@@ -48,3 +50,9 @@ jobs:
         run: |
           pnpm exec esbuild src/knowledge-v1/indian-geography/geo-native-corrections-v1.test.ts --bundle --platform=node --format=cjs --outfile=dist/geography-localization/native-corrections.cjs
           node dist/geography-localization/native-corrections.cjs
+
+      - name: Require complete Physical Features native coverage
+        working-directory: artifacts/api-server
+        run: |
+          pnpm exec esbuild src/knowledge-v1/indian-geography/geo-phy-001-native-full-audit.test.ts --bundle --platform=node --format=cjs --outfile=dist/geography-localization/phy-native-full.cjs
+          node dist/geography-localization/phy-native-full.cjs

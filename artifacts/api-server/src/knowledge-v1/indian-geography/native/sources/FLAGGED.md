@@ -32,3 +32,5 @@
 | GEO-AGR-001-CP005-Q002 | The stem asks for a cereal more suitable than paddy, but one distractor names rice itself and two others are not cereals. |
 | GEO-AGR-001-CP005-Q049, Q051 | The stems name a crop category, but several options fall outside that category. The translations preserve each distractor in its original position. |
 | GEO-AGR-001-CP005-Q094 | The explanation refers to conflicting climate requirements for apple and jute, but the incorrect options also include rubber in cold, dry Ladakh. The translations retain the English explanation's scope. |
+
+| GEO-PHY-001-CP001-V1-017 | The stem asks for one correctly matched pair, but all four canonical options are valid region–feature matches (Coastal Plains/coastal lowlands, Himalayan Mountains/young fold mountains, Peninsular Plateau/old stable plateau, Indian Desert/dry sandy region). Native localisation preserves the English options and existing answer index; the English item needs separate editorial correction. |
