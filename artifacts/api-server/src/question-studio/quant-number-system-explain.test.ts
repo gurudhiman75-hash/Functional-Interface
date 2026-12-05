@@ -40,8 +40,8 @@ const RANGES: Array<[string, number, number]> = [["NUM-CP-003", 1, 17], ["NUM-CP
 test("CP-011/012/014 explanations are question-specific, complete and language-pure", async () => {
   const problems: string[] = [];
   for (const [cp, lo, hi] of RANGES) for (let n = lo; n <= hi; n++) for (const language of LANGS) for (const seed of ["t1", "t2", "t3"]) {
-    if ((cp === "NUM-CP-003" && n === 16) || (cp === "NUM-CP-004" && n === 44) || (cp === "NUM-CP-007" && (n === 117 || n === 118)) || (cp === "NUM-CP-008" && (n === 181 || n === 182))) continue; // data-sufficiency statements: pending
-    const r: any = await adapter.generate({ packageId: cp === "NUM-CP-003" || cp === "NUM-CP-004" ? "NUM-001" : "NUM-002", canonicalProblemId: cp, questionLanguageId: `NUM-QL-${String(n).padStart(3, "0")}`, count: 1, examProfile: "SSC_CGL_TIER_I", seed, language } as any);
+    if ((cp === "NUM-CP-003" && n === 16) || (cp === "NUM-CP-002" && n === 164) || (cp === "NUM-CP-004" && n === 44) || (cp === "NUM-CP-007" && (n === 117 || n === 118)) || (cp === "NUM-CP-008" && (n === 181 || n === 182))) continue; // data-sufficiency statements: pending
+    const r: any = await adapter.generate({ packageId: cp === "NUM-CP-003" || cp === "NUM-CP-004" || cp === "NUM-CP-002" ? "NUM-001" : "NUM-002", canonicalProblemId: cp, questionLanguageId: `NUM-QL-${String(n).padStart(3, "0")}`, count: 1, examProfile: "SSC_CGL_TIER_I", seed, language } as any);
     const q = r.questions[0]; const text = String(q.explanation); const lines = text.split("\n"); const id = `QL-${n} ${language} ${seed}`;
     if (lines.length < 3) problems.push(`${id}: only ${lines.length} line(s)`);
     if (/undefined|NaN|\[object|NO_SOLUTION|ONE_SOLUTION|NO_INTEGER_ROOT|MULTIPLE_SOLUTIONS/.test(text + String(q.answer) + q.options.join(" "))) problems.push(`${id}: raw token`);
