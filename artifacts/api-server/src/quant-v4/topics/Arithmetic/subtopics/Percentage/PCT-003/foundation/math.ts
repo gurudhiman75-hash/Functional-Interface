@@ -6,7 +6,7 @@ export function roundTo(value: number, places = 4): number {
 }
 
 export function formatNumber(value: number): string {
-  const rounded = roundTo(value, 4);
+  const rounded = roundTo(value, 2);
   if (Number.isInteger(rounded)) return String(rounded);
   return String(rounded).replace(/\.?0+$/, "");
 }
