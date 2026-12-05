@@ -526,6 +526,112 @@ function compose({ qlId, language: l, answer, state: s, stem = "" }: Input): Com
     }
   }
 
+
+  // ───────────────────────── CP-009: unit digits, last digits, cycles ─────────────────────────
+  if (n >= 185 && n <= 196) {
+    const mp = (b: bigint, e: bigint, m: bigint) => { let r = 1n % m, x = b % m, k = e; while (k > 0n) { if (k & 1n) r = (r * x) % m; x = (x * x) % m; k >>= 1n; } return r; };
+    const cycleOf = (b: number) => { const d = b % 10; const c: number[] = []; let x = d; do { c.push(x); x = (x * d) % 10; } while (x !== d && c.length < 12); return c; };
+    const udOf = (b: number, e: number) => { const c = cycleOf(b); return c[(e - 1) % c.length]; };
+    const cyc = (b: number) => cycleOf(b).join(", ");
+    const cycLine = (b: number) => { const c = cycleOf(b); return P(`Powers of ${b} end in ${c.join(", ")} and then repeat — a cycle of length ${c.length}.`, `${b} की घातों का इकाई अंक ${c.join(", ")} है और फिर दोहराता है — चक्र की लंबाई ${c.length}।`, `${b} ਦੀਆਂ ਘਾਤਾਂ ਦਾ ਇਕਾਈ ਅੰਕ ${c.join(", ")} ਹੈ ਅਤੇ ਫਿਰ ਦੁਹਰਾਉਂਦਾ ਹੈ — ਚੱਕਰ ਦੀ ਲੰਬਾਈ ${c.length}।`); };
+    const cyRule = P(`Only the last digit of the base matters, and the last digits of its powers repeat in a short cycle.`, `केवल आधार का अंतिम अंक मायने रखता है, और उसकी घातों के अंतिम अंक एक छोटे चक्र में दोहराते हैं।`, `ਸਿਰਫ਼ ਆਧਾਰ ਦਾ ਆਖ਼ਰੀ ਅੰਕ ਮਾਇਨੇ ਰੱਖਦਾ ਹੈ, ਅਤੇ ਉਸਦੀਆਂ ਘਾਤਾਂ ਦੇ ਆਖ਼ਰੀ ਅੰਕ ਇੱਕ ਛੋਟੇ ਚੱਕਰ ਵਿੱਚ ਦੁਹਰਾਉਂਦੇ ਹਨ।`);
+    const posLine = (b: number, e: number) => { const L = cycleOf(b).length; const r = e % L; const pos = r === 0 ? L : r; const d = udOf(b, e); return P(`Exponent ${e} ÷ ${L} leaves remainder ${r}${r === 0 ? ` (use the last position, ${L})` : ""} → position ${pos} in the cycle → ${d}.`, `घात ${e} ÷ ${L} का शेष ${r}${r === 0 ? ` (अंतिम स्थान ${L} लें)` : ""} → चक्र में स्थान ${pos} → ${d}।`, `ਘਾਤ ${e} ÷ ${L} ਦਾ ਬਾਕੀ ${r}${r === 0 ? ` (ਆਖ਼ਰੀ ਥਾਂ ${L} ਲਓ)` : ""} → ਚੱਕਰ ਵਿੱਚ ਥਾਂ ${pos} → ${d}।`); };
+    const zeroTrap = P(`If the remainder is 0, take the LAST digit of the cycle, not the first.`, `यदि शेष 0 हो तो चक्र का अंतिम अंक लें, पहला नहीं।`, `ਜੇ ਬਾਕੀ 0 ਹੋਵੇ ਤਾਂ ਚੱਕਰ ਦਾ ਆਖ਼ਰੀ ਅੰਕ ਲਓ, ਪਹਿਲਾ ਨਹੀਂ।`);
+    const fast = P(`Write the cycle once, divide the exponent by its length, and read off the position.`, `चक्र एक बार लिखें, घात को उसकी लंबाई से भाग दें और स्थान पढ़ लें।`, `ਚੱਕਰ ਇੱਕ ਵਾਰ ਲਿਖੋ, ਘਾਤ ਨੂੰ ਉਸਦੀ ਲੰਬਾਈ ਨਾਲ ਭਾਗ ਦਿਓ ਅਤੇ ਥਾਂ ਪੜ੍ਹ ਲਓ।`);
+    const strOK = (v: string) => String(answer).trim() === v;
+    const setTxt = (xs: number[]) => xs.length ? `{${xs.join(", ")}}` : "∅";
+    if (n === 185 && s.base !== undefined) {
+      const b = num(s.base), e = num(s.exponent); const d = udOf(b, e);
+      return done(cyRule, [`${b} → ${P("last digit", "अंतिम अंक", "ਆਖ਼ਰੀ ਅੰਕ")} ${b % 10}`, cycLine(b), posLine(b, e)], fast, zeroTrap, d);
+    }
+    if (n === 186 && (s.bases || s.firstBase !== undefined)) {
+      const bs: number[] = s.bases ? (s.bases as any[]).map(num) : [num(s.firstBase), num(s.secondBase)]; const es: number[] = s.exponents ? (s.exponents as any[]).map(num) : [num(s.firstExponent), num(s.secondExponent)];
+      const ds = bs.map((b, i) => udOf(b, es[i])); const op = String(s.operator ?? "PRODUCT"); const isSum = op === "+" || op === "SUM"; const isSub = op === "−" || op === "-";
+      const raw = isSum ? ds[0] + ds[1] : isSub ? ds[0] - ds[1] : ds.reduce((a, d) => a * d, 1); const comb = ((raw % 10) + 10) % 10; const opSym = isSum ? "+" : isSub ? "−" : "×";
+      const verb: [string, string, string] = isSum ? ["add", "जोड़ें", "ਜੋੜੋ"] : isSub ? ["subtract", "घटाएँ", "ਘਟਾਓ"] : ["multiply", "गुणा करें", "ਗੁਣਾ ਕਰੋ"];
+      return done(P(`Find the unit digit of each power separately, then ${verb[0]} those digits and keep only the last digit.`, `हर घात का इकाई अंक अलग-अलग निकालें, फिर उन अंकों को ${verb[1]} और केवल अंतिम अंक रखें।`, `ਹਰ ਘਾਤ ਦਾ ਇਕਾਈ ਅੰਕ ਵੱਖ-ਵੱਖ ਕੱਢੋ, ਫਿਰ ਉਨ੍ਹਾਂ ਅੰਕਾਂ ਨੂੰ ${verb[2]} ਅਤੇ ਸਿਰਫ਼ ਆਖ਼ਰੀ ਅੰਕ ਰੱਖੋ।`),
+        [...bs.map((b, i) => `${b}${sup(es[i])}:  ${cyc(b)}  →  ${P("position", "स्थान", "ਥਾਂ")} ${((es[i] - 1) % cycleOf(b).length) + 1}  →  ${ds[i]}`), `${ds.join(` ${opSym} `)} = ${raw}  →  ${P("last digit", "अंतिम अंक", "ਆਖ਼ਰੀ ਅੰਕ")} ${comb}`], undefined,
+        isSub && raw < 0 ? P(`If the digit subtraction is negative, add 10 (borrow from the tens).`, `यदि अंकों का घटाव ऋणात्मक हो तो 10 जोड़ें (दहाई से उधार लें)।`, `ਜੇ ਅੰਕਾਂ ਦਾ ਘਟਾਓ ਰਿਣਾਤਮਕ ਹੋਵੇ ਤਾਂ 10 ਜੋੜੋ (ਦਹਾਈ ਤੋਂ ਉਧਾਰ ਲਓ)।`) : P(`Keep only the last digit after combining — do not carry the whole number forward.`, `जोड़ने/घटाने/गुणा करने के बाद केवल अंतिम अंक रखें — पूरी संख्या आगे न ले जाएँ।`, `ਜੋੜਨ/ਘਟਾਉਣ/ਗੁਣਾ ਕਰਨ ਤੋਂ ਬਾਅਦ ਸਿਰਫ਼ ਆਖ਼ਰੀ ਅੰਕ ਰੱਖੋ — ਪੂਰੀ ਸੰਖਿਆ ਅੱਗੇ ਨਾ ਲੈ ਜਾਓ।`), comb);
+    }
+    if (n === 187 && s.outerBase !== undefined) {
+      const ob = num(s.outerBase), ib = num(s.innerBase), ie = num(s.innerExponent); const X = BigInt(ib) ** BigInt(ie); const L = cycleOf(ob).length; const r = Number(X % BigInt(L)); const pos = r === 0 ? L : r; const d = cycleOf(ob)[pos - 1];
+      if (X !== BigInt(num(s.actualExponent))) return null;
+      return done(P(`Work out the top exponent first, then reduce it using the cycle length of the outer base.`, `पहले ऊपरी घात निकालें, फिर बाहरी आधार के चक्र की लंबाई से उसे घटाएँ।`, `ਪਹਿਲਾਂ ਉੱਪਰਲੀ ਘਾਤ ਕੱਢੋ, ਫਿਰ ਬਾਹਰੀ ਆਧਾਰ ਦੇ ਚੱਕਰ ਦੀ ਲੰਬਾਈ ਨਾਲ ਉਸਨੂੰ ਘਟਾਓ।`),
+        [`${ib}${sup(ie)} = ${X}`, cycLine(ob), P(`${X} ÷ ${L} leaves remainder ${r}${r === 0 ? ` (use position ${L})` : ""} → position ${pos} → ${d}.`, `${X} ÷ ${L} का शेष ${r}${r === 0 ? ` (स्थान ${L} लें)` : ""} → स्थान ${pos} → ${d}।`, `${X} ÷ ${L} ਦਾ ਬਾਕੀ ${r}${r === 0 ? ` (ਥਾਂ ${L} ਲਓ)` : ""} → ਥਾਂ ${pos} → ${d}।`)], P(`You need only the remainder of the top exponent by ${L}, not its full value.`, `ऊपरी घात का पूरा मान नहीं, केवल ${L} से भाग का शेष चाहिए।`, `ਉੱਪਰਲੀ ਘਾਤ ਦਾ ਪੂਰਾ ਮੁੱਲ ਨਹੀਂ, ਸਿਰਫ਼ ${L} ਨਾਲ ਭਾਗ ਦਾ ਬਾਕੀ ਚਾਹੀਦਾ ਹੈ।`),
+        P(`Do not compute ${ob}^${ib} first; a tower is evaluated from the top down.`, `पहले ${ob}^${ib} न निकालें; टावर ऊपर से नीचे हल किया जाता है।`, `ਪਹਿਲਾਂ ${ob}^${ib} ਨਾ ਕੱਢੋ; ਟਾਵਰ ਉੱਪਰੋਂ ਹੇਠਾਂ ਹੱਲ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।`), d);
+    }
+    if (n === 188 && s.base !== undefined) {
+      const b = num(s.base); const L = cycleOf(b).length;
+      return done(P(`The cycle length is how many different last digits appear before the pattern repeats.`, `चक्र की लंबाई = पैटर्न दोहराने से पहले आने वाले अलग-अलग अंतिम अंकों की संख्या।`, `ਚੱਕਰ ਦੀ ਲੰਬਾਈ = ਪੈਟਰਨ ਦੁਹਰਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਆਉਣ ਵਾਲੇ ਵੱਖ-ਵੱਖ ਆਖ਼ਰੀ ਅੰਕਾਂ ਦੀ ਗਿਣਤੀ।`),
+        [`${b} → ${P("last digit", "अंतिम अंक", "ਆਖ਼ਰੀ ਅੰਕ")} ${b % 10}`, cycleOf(b).map((d, i) => `${b % 10}${sup(i + 1)} → ${d}`).join(",  "), P(`The cycle is ${cyc(b)}, so its length is ${L}.`, `चक्र ${cyc(b)} है, इसलिए लंबाई ${L} है।`, `ਚੱਕਰ ${cyc(b)} ਹੈ, ਇਸ ਲਈ ਲੰਬਾਈ ${L} ਹੈ।`)],
+        P(`Memorise: digits 0, 1, 5, 6 → 1; digits 4, 9 → 2; digits 2, 3, 7, 8 → 4.`, `याद रखें: अंक 0, 1, 5, 6 → 1; अंक 4, 9 → 2; अंक 2, 3, 7, 8 → 4।`, `ਯਾਦ ਰੱਖੋ: ਅੰਕ 0, 1, 5, 6 → 1; ਅੰਕ 4, 9 → 2; ਅੰਕ 2, 3, 7, 8 → 4।`), P(`Look at the last digit of the base only, not the whole number.`, `केवल आधार का अंतिम अंक देखें, पूरी संख्या नहीं।`, `ਸਿਰਫ਼ ਆਧਾਰ ਦਾ ਆਖ਼ਰੀ ਅੰਕ ਵੇਖੋ, ਪੂਰੀ ਸੰਖਿਆ ਨਹੀਂ।`), L);
+    }
+    if (n === 189 && s.base !== undefined) {
+      const b = num(s.base), c = cycleOf(b), L = c.length; const targets: number[] = s.allowedDigits ? (s.allowedDigits as any[]).map(num) : [num(s.targetDigit)];
+      const res = [...new Set(targets.flatMap(t => c.map((d, i) => d === t ? ((i + 1) % L) : -1).filter(x => x >= 0)))].sort((x, y) => x - y);
+      const got = [...String(answer).matchAll(/≡\s*(\d+)/g)].map(m => Number(m[1])).sort((x, y) => x - y); if (got.join() !== res.join()) return null;
+      return done(P(`Match the required digit(s) with positions in the cycle, then turn each position into a remainder of n divided by ${L}.`, `आवश्यक अंक को चक्र के स्थानों से मिलाएँ, फिर हर स्थान को n ÷ ${L} के शेष में बदलें।`, `ਲੋੜੀਂਦੇ ਅੰਕ ਨੂੰ ਚੱਕਰ ਦੀਆਂ ਥਾਵਾਂ ਨਾਲ ਮਿਲਾਓ, ਫਿਰ ਹਰ ਥਾਂ ਨੂੰ n ÷ ${L} ਦੇ ਬਾਕੀ ਵਿੱਚ ਬਦਲੋ।`),
+        [cycLine(b), ...targets.map(t => { const ps = c.map((d, i) => d === t ? i + 1 : 0).filter(Boolean); return P(`Digit ${t} is at position ${ps.join(", ") || "—"}.`, `अंक ${t} स्थान ${ps.join(", ") || "—"} पर है।`, `ਅੰਕ ${t} ਥਾਂ ${ps.join(", ") || "—"} 'ਤੇ ਹੈ।`); }), P(`${res.includes(0) ? `Position ${L} means remainder 0, so n` : "So n"} ≡ ${res.join(", ")} (mod ${L}).`, `${res.includes(0) ? `स्थान ${L} का अर्थ शेष 0, इसलिए n` : "अतः n"} ≡ ${res.join(", ")} (mod ${L})।`, `${res.includes(0) ? `ਥਾਂ ${L} ਦਾ ਅਰਥ ਬਾਕੀ 0, ਇਸ ਲਈ n` : "ਇਸ ਲਈ n"} ≡ ${res.join(", ")} (mod ${L})।`)], undefined,
+        P(`The last position of the cycle corresponds to remainder 0, not remainder ${L}.`, `चक्र का अंतिम स्थान शेष 0 के संगत है, शेष ${L} के नहीं।`, `ਚੱਕਰ ਦੀ ਆਖ਼ਰੀ ਥਾਂ ਬਾਕੀ 0 ਦੇ ਅਨੁਸਾਰ ਹੈ, ਬਾਕੀ ${L} ਦੇ ਨਹੀਂ।`));
+    }
+    if (n === 190 && s.base !== undefined) {
+      const b = num(s.base), lo = num(s.lower), hi = num(s.upper), t = num(s.targetDigit); const c = cycleOf(b), L = c.length; const hits: number[] = []; for (let e = lo; e <= hi; e++) if (udOf(b, e) === t) hits.push(e);
+      if (hits.length !== num(s.answer)) return null; const rs = [...new Set(hits.map(e => e % L))].sort((x, y) => x - y);
+      return done(P(`The unit digit repeats every ${L} powers, so count the exponents in the range that sit at the right position of the cycle.`, `इकाई अंक हर ${L} घात पर दोहराता है, इसलिए सीमा में वे घातें गिनें जो चक्र के सही स्थान पर हों।`, `ਇਕਾਈ ਅੰਕ ਹਰ ${L} ਘਾਤ 'ਤੇ ਦੁਹਰਾਉਂਦਾ ਹੈ, ਇਸ ਲਈ ਹੱਦ ਵਿੱਚ ਉਹ ਘਾਤਾਂ ਗਿਣੋ ਜੋ ਚੱਕਰ ਦੀ ਸਹੀ ਥਾਂ 'ਤੇ ਹੋਣ।`),
+        [cycLine(b), P(`Digit ${t} occurs when n ≡ ${rs.join(" or ")} (mod ${L}).`, `अंक ${t} तब आता है जब n ≡ ${rs.join(" या ")} (mod ${L})।`, `ਅੰਕ ${t} ਤਦ ਆਉਂਦਾ ਹੈ ਜਦੋਂ n ≡ ${rs.join(" ਜਾਂ ")} (mod ${L})।`), P(`From ${lo} to ${hi} (${hi - lo + 1} numbers) such n: ${hits.length <= 8 ? hits.join(", ") : `${hits.slice(0, 4).join(", ")}, …, ${hits[hits.length - 1]}`} → ${hits.length}.`, `${lo} से ${hi} तक (${hi - lo + 1} संख्याएँ) ऐसे n: ${hits.length <= 8 ? hits.join(", ") : `${hits.slice(0, 4).join(", ")}, …, ${hits[hits.length - 1]}`} → ${hits.length}।`, `${lo} ਤੋਂ ${hi} ਤੱਕ (${hi - lo + 1} ਸੰਖਿਆਵਾਂ) ਅਜਿਹੇ n: ${hits.length <= 8 ? hits.join(", ") : `${hits.slice(0, 4).join(", ")}, …, ${hits[hits.length - 1]}`} → ${hits.length}।`)],
+        P(`Count full cycles inside the range first, then check the leftover numbers at the ends.`, `पहले सीमा में पूरे चक्र गिनें, फिर सिरों पर बचे हुए अंक जाँचें।`, `ਪਹਿਲਾਂ ਹੱਦ ਵਿੱਚ ਪੂਰੇ ਚੱਕਰ ਗਿਣੋ, ਫਿਰ ਸਿਰਿਆਂ 'ਤੇ ਬਚੇ ਹੋਏ ਅੰਕ ਜਾਂਚੋ।`), P(`Both end values ${lo} and ${hi} are included.`, `दोनों सिरे ${lo} और ${hi} शामिल हैं।`, `ਦੋਵੇਂ ਸਿਰੇ ${lo} ਅਤੇ ${hi} ਸ਼ਾਮਲ ਹਨ।`), hits.length);
+    }
+    if ((n === 191 || n === 192) && (s.terms || s.base !== undefined)) {
+      const M = BigInt(n === 191 ? 100 : 1000); const w = n === 191 ? 2 : 3; const pad = (x: bigint) => String(x).padStart(w, "0");
+      const termList: Array<{ b: number; e: number }> = s.terms ? (s.terms as any[]).map(t => ({ b: num(t.base), e: num(t.exponent) })) : [{ b: num(s.base), e: num(s.exponent) }];
+      const rs = termList.map(t => mp(BigInt(t.b), BigInt(t.e), M)); const isSum = s.operator === "SUM"; const isProd = s.operator === "PRODUCT";
+      const total = termList.length === 1 ? rs[0] : isSum ? rs.reduce((a, b) => (a + b) % M, 0n) : isProd ? rs.reduce((a, b) => (a * b) % M, 1n) : null; if (total === null || !strOK(pad(total))) return null;
+      const seq = (b: number) => { const out: bigint[] = []; let x = 1n; for (let i = 0; i < 6; i++) { x = (x * BigInt(b)) % M; out.push(x); } return out; };
+      const lines: string[] = []; const t0 = termList[0];
+      if (termList.length === 1) {
+        const g = gcd(t0.b, Number(M)); const sq = seq(t0.b).map(pad);
+        lines.push(P(`Last ${w} digits = the remainder on division by ${M}.`, `अंतिम ${w} अंक = ${M} से भाग का शेष।`, `ਆਖ਼ਰੀ ${w} ਅੰਕ = ${M} ਨਾਲ ਭਾਗ ਦਾ ਬਾਕੀ।`));
+        lines.push(P(`First powers of ${t0.b} mod ${M}: ${sq.slice(0, 5).join(", ")}, …`, `${t0.b} की पहली घातें (mod ${M}): ${sq.slice(0, 5).join(", ")}, …`, `${t0.b} ਦੀਆਂ ਪਹਿਲੀਆਂ ਘਾਤਾਂ (mod ${M}): ${sq.slice(0, 5).join(", ")}, …`));
+        if (g === 1) { let ord = 1; let x = BigInt(t0.b) % M; while (x !== 1n && ord < 500) { x = (x * BigInt(t0.b)) % M; ord++; } lines.push(P(`${t0.b} and ${M} share no factor, so the powers cycle back to 01: ${t0.b}${sup(ord)} ≡ 1. Then ${t0.e} = ${ord} × ${Math.floor(t0.e / ord)} + ${t0.e % ord}.`, `${t0.b} और ${M} में कोई उभयनिष्ठ गुणनखंड नहीं, इसलिए घातें 01 पर लौटती हैं: ${t0.b}${sup(ord)} ≡ 1। फिर ${t0.e} = ${ord} × ${Math.floor(t0.e / ord)} + ${t0.e % ord}।`, `${t0.b} ਅਤੇ ${M} ਵਿੱਚ ਕੋਈ ਸਾਂਝਾ ਗੁਣਨਖੰਡ ਨਹੀਂ, ਇਸ ਲਈ ਘਾਤਾਂ 01 'ਤੇ ਮੁੜਦੀਆਂ ਹਨ: ${t0.b}${sup(ord)} ≡ 1। ਫਿਰ ${t0.e} = ${ord} × ${Math.floor(t0.e / ord)} + ${t0.e % ord}।`)); }
+        else lines.push(P(`${t0.b} shares the factor ${g} with ${M}, so the powers do not return to 1; read the pattern of the remainders instead.`, `${t0.b} का ${M} के साथ उभयनिष्ठ गुणनखंड ${g} है, इसलिए घातें 1 पर नहीं लौटतीं; शेषों का पैटर्न देखें।`, `${t0.b} ਦਾ ${M} ਨਾਲ ਸਾਂਝਾ ਗੁਣਨਖੰਡ ${g} ਹੈ, ਇਸ ਲਈ ਘਾਤਾਂ 1 'ਤੇ ਨਹੀਂ ਮੁੜਦੀਆਂ; ਬਾਕੀਆਂ ਦਾ ਪੈਟਰਨ ਵੇਖੋ।`));
+        lines.push(`${t0.b}${sup(t0.e)} ≡ ${pad(total)} (mod ${M})`);
+      } else {
+        lines.push(P(`Find the last ${w} digits of each power, then ${isSum ? "add" : "multiply"} them and keep the last ${w} digits.`, `हर घात के अंतिम ${w} अंक निकालें, फिर उन्हें ${isSum ? "जोड़ें" : "गुणा करें"} और अंतिम ${w} अंक रखें।`, `ਹਰ ਘਾਤ ਦੇ ਆਖ਼ਰੀ ${w} ਅੰਕ ਕੱਢੋ, ਫਿਰ ਉਨ੍ਹਾਂ ਨੂੰ ${isSum ? "ਜੋੜੋ" : "ਗੁਣਾ ਕਰੋ"} ਅਤੇ ਆਖ਼ਰੀ ${w} ਅੰਕ ਰੱਖੋ।`));
+        termList.forEach((t, i) => lines.push(`${t.b}${sup(t.e)} ≡ ${pad(rs[i])}`));
+        lines.push(`${rs.map(pad).join(isSum ? " + " : " × ")} ≡ ${pad(total)} (mod ${M})`);
+      }
+      return done(P(`Use remainders on division by ${M}; keep leading zeros when the block is shorter than ${w} digits.`, `${M} से भाग के शेष लें; यदि खंड ${w} अंकों से छोटा हो तो आगे के शून्य रखें।`, `${M} ਨਾਲ ਭਾਗ ਦੇ ਬਾਕੀ ਲਓ; ਜੇ ਖੰਡ ${w} ਅੰਕਾਂ ਤੋਂ ਛੋਟਾ ਹੋਵੇ ਤਾਂ ਅੱਗੇ ਦੇ ਸਿਫ਼ਰ ਰੱਖੋ।`), lines, undefined,
+        pad(total) !== String(total) ? P(`Write ${pad(total)}, not ${Number(total)} — the leading zeros are part of the answer.`, `${Number(total)} नहीं, ${pad(total)} लिखें — आगे के शून्य उत्तर का भाग हैं।`, `${Number(total)} ਨਹੀਂ, ${pad(total)} ਲਿਖੋ — ਅੱਗੇ ਦੇ ਸਿਫ਼ਰ ਉੱਤਰ ਦਾ ਹਿੱਸਾ ਹਨ।`) : P(`Reduce the remainders at every step so the numbers stay small.`, `हर चरण पर शेष घटाते चलें ताकि संख्याएँ छोटी रहें।`, `ਹਰ ਪੜਾਅ 'ਤੇ ਬਾਕੀ ਘਟਾਉਂਦੇ ਚੱਲੋ ਤਾਂ ਜੋ ਸੰਖਿਆਵਾਂ ਛੋਟੀਆਂ ਰਹਿਣ।`));
+    }
+    if (n === 193 && s.base !== undefined) {
+      const b = num(s.base), lo = num(s.lower), hi = num(s.upper), t = num(s.targetDigit); const hits: number[] = []; for (let e = lo; e <= hi; e++) if (udOf(b, e) === t) hits.push(e);
+      const got = (String(answer).match(/\d+/g) ?? []).map(Number); if (got.join() !== hits.join()) return null; const c = cycleOf(b), L = c.length; const rs = [...new Set(c.map((d, i) => d === t ? (i + 1) % L : -1).filter(x => x >= 0))];
+      return done(P(`Find which positions of the cycle give digit ${t}, then list every n in the range with that remainder.`, `देखें चक्र के किन स्थानों पर अंक ${t} आता है, फिर सीमा में उस शेष वाले सभी n लिखें।`, `ਵੇਖੋ ਚੱਕਰ ਦੀਆਂ ਕਿਹੜੀਆਂ ਥਾਵਾਂ 'ਤੇ ਅੰਕ ${t} ਆਉਂਦਾ ਹੈ, ਫਿਰ ਹੱਦ ਵਿੱਚ ਉਸ ਬਾਕੀ ਵਾਲੇ ਸਾਰੇ n ਲਿਖੋ।`),
+        [cycLine(b), rs.length ? P(`Digit ${t} appears when n ≡ ${rs.join(" or ")} (mod ${L}).`, `अंक ${t} तब आता है जब n ≡ ${rs.join(" या ")} (mod ${L})।`, `ਅੰਕ ${t} ਤਦ ਆਉਂਦਾ ਹੈ ਜਦੋਂ n ≡ ${rs.join(" ਜਾਂ ")} (mod ${L})।`) : P(`Digit ${t} never appears in this cycle.`, `अंक ${t} इस चक्र में कभी नहीं आता।`, `ਅੰਕ ${t} ਇਸ ਚੱਕਰ ਵਿੱਚ ਕਦੇ ਨਹੀਂ ਆਉਂਦਾ।`), P(`Such n from ${lo} to ${hi}: ${setTxt(hits)}.`, `${lo} से ${hi} तक ऐसे n: ${setTxt(hits)}।`, `${lo} ਤੋਂ ${hi} ਤੱਕ ਅਜਿਹੇ n: ${setTxt(hits)}।`)], undefined,
+        P(`Check the end values ${lo} and ${hi} too; an empty set (∅) is a valid answer.`, `सिरों ${lo} और ${hi} को भी जाँचें; खाली समुच्चय (∅) भी वैध उत्तर है।`, `ਸਿਰਿਆਂ ${lo} ਅਤੇ ${hi} ਨੂੰ ਵੀ ਜਾਂਚੋ; ਖਾਲੀ ਸਮੂਹ (∅) ਵੀ ਠੀਕ ਉੱਤਰ ਹੈ।`));
+    }
+    if (n === 194 && s.base !== undefined) {
+      const b = num(s.base), c = cycleOf(b); const imp = s.asksImpossible === true; const a = num(answer); if (imp ? c.includes(a) : !c.includes(a)) return null;
+      return done(P(`List the repeating unit digits of ${b}^n; only these digits can ever occur.`, `${b}^n के दोहराने वाले इकाई अंक लिखें; केवल यही अंक कभी आ सकते हैं।`, `${b}^n ਦੇ ਦੁਹਰਾਉਣ ਵਾਲੇ ਇਕਾਈ ਅੰਕ ਲਿਖੋ; ਸਿਰਫ਼ ਇਹੀ ਅੰਕ ਕਦੇ ਆ ਸਕਦੇ ਹਨ।`),
+        [cycLine(b), imp ? P(`${a} is not in {${c.join(", ")}}, so it can never be the unit digit.`, `${a}, {${c.join(", ")}} में नहीं है, इसलिए यह कभी इकाई अंक नहीं हो सकता।`, `${a}, {${c.join(", ")}} ਵਿੱਚ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਇਹ ਕਦੇ ਇਕਾਈ ਅੰਕ ਨਹੀਂ ਹੋ ਸਕਦਾ।`) : P(`${a} is in {${c.join(", ")}}, so it can occur.`, `${a}, {${c.join(", ")}} में है, इसलिए यह आ सकता है।`, `${a}, {${c.join(", ")}} ਵਿੱਚ ਹੈ, ਇਸ ਲਈ ਇਹ ਆ ਸਕਦਾ ਹੈ।`)], undefined,
+        P(`Do not use the digits of the base itself — use the whole cycle.`, `केवल आधार के अंक नहीं, पूरे चक्र का उपयोग करें।`, `ਸਿਰਫ਼ ਆਧਾਰ ਦੇ ਅੰਕ ਨਹੀਂ, ਪੂਰਾ ਚੱਕਰ ਵਰਤੋ।`), a);
+    }
+    if (n === 195 && s.base !== undefined) {
+      const b = num(s.base), N = num(s.n), kind = String(s.exponentKind); const ex = kind === "SUM_OF_SQUARES" ? N * (N + 1) * (2 * N + 1) / 6 : kind === "TRIANGULAR_SUM" ? N * (N + 1) / 2 : kind === "SUM_OF_CUBES" ? (N * (N + 1) / 2) ** 2 : NaN; if (ex !== num(s.exponent)) return null;
+      const L = cycleOf(b).length; const r = ex % L; const pos = r === 0 ? L : r; const d = cycleOf(b)[pos - 1];
+      const fl = kind === "SUM_OF_SQUARES" ? `n(n+1)(2n+1)/6 = ${N}×${N + 1}×${2 * N + 1}/6 = ${ex}` : kind === "TRIANGULAR_SUM" ? `n(n+1)/2 = ${N}×${N + 1}/2 = ${ex}` : `[n(n+1)/2]² = ${ex}`;
+      return done(P(`First turn the exponent into a single number with the sum formula, then use the unit-digit cycle of ${b}.`, `पहले योग-सूत्र से घात को एक संख्या में बदलें, फिर ${b} के इकाई-अंक चक्र का उपयोग करें।`, `ਪਹਿਲਾਂ ਜੋੜ-ਸੂਤਰ ਨਾਲ ਘਾਤ ਨੂੰ ਇੱਕ ਸੰਖਿਆ ਵਿੱਚ ਬਦਲੋ, ਫਿਰ ${b} ਦੇ ਇਕਾਈ-ਅੰਕ ਚੱਕਰ ਦੀ ਵਰਤੋਂ ਕਰੋ।`),
+        [fl, cycLine(b), P(`${ex} ÷ ${L} leaves remainder ${r}${r === 0 ? ` (use position ${L})` : ""} → position ${pos} → ${d}.`, `${ex} ÷ ${L} का शेष ${r}${r === 0 ? ` (स्थान ${L} लें)` : ""} → स्थान ${pos} → ${d}।`, `${ex} ÷ ${L} ਦਾ ਬਾਕੀ ${r}${r === 0 ? ` (ਥਾਂ ${L} ਲਓ)` : ""} → ਥਾਂ ${pos} → ${d}।`)], undefined,
+        P(`Use the sum formula — adding all the terms one by one wastes time and invites errors.`, `योग-सूत्र का उपयोग करें — सभी पद एक-एक करके जोड़ने में समय जाता है और गलती होती है।`, `ਜੋੜ-ਸੂਤਰ ਵਰਤੋ — ਸਾਰੇ ਪਦ ਇੱਕ-ਇੱਕ ਕਰਕੇ ਜੋੜਨ ਵਿੱਚ ਸਮਾਂ ਲੱਗਦਾ ਹੈ ਅਤੇ ਗਲਤੀ ਹੁੰਦੀ ਹੈ।`), d);
+    }
+    if (n === 196 && s.base !== undefined) {
+      const b = num(s.base), T = num(s.termCount), c = cycleOf(b), L = c.length; const cs = c.reduce((x, y) => x + y, 0); const blocks = Math.floor(T / L), left = T % L; const ls = c.slice(0, left).reduce((x, y) => x + y, 0); const d = (blocks * cs + ls) % 10;
+      return done(P(`The unit digits of the powers repeat in a cycle, so add one full cycle, multiply by the number of full cycles, and add the leftover terms.`, `घातों के इकाई अंक चक्र में दोहराते हैं, इसलिए एक पूरे चक्र का योग लें, पूर्ण चक्रों की संख्या से गुणा करें और बचे हुए पद जोड़ें।`, `ਘਾਤਾਂ ਦੇ ਇਕਾਈ ਅੰਕ ਚੱਕਰ ਵਿੱਚ ਦੁਹਰਾਉਂਦੇ ਹਨ, ਇਸ ਲਈ ਇੱਕ ਪੂਰੇ ਚੱਕਰ ਦਾ ਜੋੜ ਲਓ, ਪੂਰੇ ਚੱਕਰਾਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਗੁਣਾ ਕਰੋ ਅਤੇ ਬਚੇ ਹੋਏ ਪਦ ਜੋੜੋ।`),
+        [cycLine(b), P(`One cycle adds up to ${c.join(" + ")} = ${cs}.`, `एक चक्र का योग ${c.join(" + ")} = ${cs}।`, `ਇੱਕ ਚੱਕਰ ਦਾ ਜੋੜ ${c.join(" + ")} = ${cs}।`), P(`${T} terms = ${blocks} full cycles + ${left} leftover term${left === 1 ? "" : "s"}.`, `${T} पद = ${blocks} पूर्ण चक्र + ${left} बचे पद।`, `${T} ਪਦ = ${blocks} ਪੂਰੇ ਚੱਕਰ + ${left} ਬਚੇ ਪਦ।`), `${blocks} × ${cs} + ${ls} = ${blocks * cs + ls}  →  ${P("last digit", "अंतिम अंक", "ਆਖ਼ਰੀ ਅੰਕ")} ${d}`], undefined,
+        P(`Do not forget the leftover terms after the full cycles.`, `पूर्ण चक्रों के बाद बचे हुए पदों को न भूलें।`, `ਪੂਰੇ ਚੱਕਰਾਂ ਤੋਂ ਬਾਅਦ ਬਚੇ ਹੋਏ ਪਦਾਂ ਨੂੰ ਨਾ ਭੁੱਲੋ।`), d);
+    }
+  }
+
   // ───────────────────────── CP-011: factorials, valuation, trailing zeros ─────────────────────────
   const vpInt = (m: number, pp: number) => { let c = 0; while (m % pp === 0 && m > 0) { m /= pp; c++; } return c; };
   const legTerms = (nn: number, pp: number) => { const t: number[] = []; for (let d = pp; d <= nn; d *= pp) t.push(Math.floor(nn / d)); return t; };

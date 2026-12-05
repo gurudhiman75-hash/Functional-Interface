@@ -35,7 +35,7 @@ test("CP-005/006 explanations are question-specific, complete and language-pure"
   assert.deepEqual(problems, []);
 });
 
-const RANGES: Array<[string, number, number]> = [["NUM-CP-011", 213, 225], ["NUM-CP-012", 226, 236], ["NUM-CP-014", 248, 253]];
+const RANGES: Array<[string, number, number]> = [["NUM-CP-009", 185, 196], ["NUM-CP-011", 213, 225], ["NUM-CP-012", 226, 236], ["NUM-CP-014", 248, 253]];
 
 test("CP-011/012/014 explanations are question-specific, complete and language-pure", async () => {
   const problems: string[] = [];
