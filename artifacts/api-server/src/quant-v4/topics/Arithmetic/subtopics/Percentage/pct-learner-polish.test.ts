@@ -74,3 +74,11 @@ test("Hindi and Punjabi stems use oblique plurals and feminine agreement", () =>
   assert.equal(polishPctStem("ਜੇ ਆਮਦਨ ₹48,000 ਹੋ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਨਵਾਂ ਮਾਸਿਕ ਤਨਖ਼ਾਹ ਪਤਾ ਕਰੋ। ਲੜਕੇ ਦਾ ਪ੍ਰਤੀਸ਼ਤ।", "pa"), "ਜੇ ਆਮਦਨ ₹48,000 ਹੋ ਜਾਂਦੀ ਹੈ, ਤਾਂ ਨਵੀਂ ਮਾਸਿਕ ਤਨਖ਼ਾਹ ਪਤਾ ਕਰੋ। ਲੜਕਿਆਂ ਦਾ ਪ੍ਰਤੀਸ਼ਤ।");
   assert.deepEqual(polishPctExplanationLines(["मूल जनसंख्या 8000 था।"], "hi"), ["मूल जनसंख्या 8000 थी।"]);
 });
+
+test("fixed English answer phrases and repeated label words are cleaned in Hindi and Punjabi", () => {
+  assert.equal(polishPctOption("Cannot be determined", "hi"), "निर्धारित नहीं किया जा सकता");
+  assert.equal(polishPctOption("Both are equal", "pa"), "ਦੋਵੇਂ ਬਰਾਬਰ ਹਨ");
+  assert.equal(polishPctOption("None of these", "hi"), "इनमें से कोई नहीं");
+  assert.equal(polishPctOption("Cannot be determined", "en"), "Cannot be determined");
+  assert.equal(polishPctStem("यदि उत्पादन उत्पादन बैच का 30% 240 है", "hi"), "यदि उत्पादन बैच का 30% 240 है");
+});

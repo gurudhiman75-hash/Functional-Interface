@@ -494,7 +494,7 @@ function percentagePointDistractors(value: string) {
 }
 
 function numericTextDistractors(value: string) {
-  const match = value.match(/(?<amount>-?[\d,]+(?:\.\d+)?)/);
+  const match = value.match(/(?<amount>-?\d[\d,]*(?:\.\d+)?)/);
   if (!match?.groups) return [];
   const amountText = match.groups.amount;
   const amount = Number(amountText.replace(/,/g, ""));
