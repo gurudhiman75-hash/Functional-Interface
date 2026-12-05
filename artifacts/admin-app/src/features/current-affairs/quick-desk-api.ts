@@ -5,7 +5,8 @@ export type Translation = Exclude<Language, 'en'>;
 export const TRANSLATIONS: Translation[] = ['hi', 'pa'];
 export const LANGUAGE_NAMES: Record<Language, string> = { en: 'English', hi: 'हिन्दी (Hindi)', pa: 'ਪੰਜਾਬੀ (Punjabi)' };
 export type Mcq = { question: string; options: string[]; answer: number; explanation: string };
-export type StoryText = { title: string; note: string; why: string; keyFacts: string[]; background: string; revision: string; mcqs: Mcq[] };
+export type Profile = { name: string; rows: { label: string; value: string }[] };
+export type StoryText = { title: string; note: string; why: string; keyFacts: string[]; background: string; revision: string; mcqs: Mcq[]; profile?: Profile };
 export type StoryTags = {
   subjectId: string; subject: string; topicId: string; topic: string; chapter: string;
   exams: string[]; relevantOn: string;

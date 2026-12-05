@@ -9,7 +9,9 @@ export const TRANSLATIONS: Translation[] = ["hi", "pa"];
 
 export type Mcq = { question: string; options: string[]; answer: number; explanation: string };
 /** Learner-facing text of a story in one language. */
-export type StoryText = { title: string; note: string; why: string; keyFacts: string[]; background: string; revision: string; mcqs: Mcq[] };
+/** A small "quick facts" box about the story's institution or country: name, then label/value rows. */
+export type Profile = { name: string; rows: { label: string; value: string }[] };
+export type StoryText = { title: string; note: string; why: string; keyFacts: string[]; background: string; revision: string; mcqs: Mcq[]; profile?: Profile };
 export type StoryTags = {
   subjectId: string; subject: string; topicId: string; topic: string; chapter: string;
   exams: string[]; relevantOn: string;
@@ -59,6 +61,7 @@ export type DeskDocument = { stories: Story[]; approvals: Partial<Record<DeskLan
 export const MAX_STORIES = 60;
 const MAX_FACTS = 10;
 const MAX_MCQS = 5;
+const MAX_PROFILE_ROWS = 8;
 
 const record = (value: unknown) => (value && typeof value === "object" && !Array.isArray(value) ? value : {}) as Record<string, unknown>;
 const list = (value: unknown, max: number) => (Array.isArray(value) ? value.slice(0, max) : []);
@@ -102,6 +105,18 @@ function cleanMcq(value: unknown): Mcq {
   };
 }
 
+function cleanProfile(value: unknown, positional: boolean): Profile | undefined {
+  const item = record(value);
+  const name = clean(item.name, 120);
+  const rows = list(item.rows, MAX_PROFILE_ROWS).map((raw) => {
+    const row = record(raw);
+    // The label ends at the first colon when the box is rendered, so it cannot contain one.
+    return { label: clean(row.label, 60).replace(/:/g, ""), value: clean(row.value, 200) };
+  });
+  const kept = positional ? rows : rows.filter((row) => row.label && row.value);
+  return name || kept.some((row) => row.label || row.value) ? { name, rows: kept } : undefined;
+}
+
 /** Translations stay positional so each line lines up with its English original. */
 export function cleanStoryText(value: unknown, positional = false): StoryText {
   const item = record(value);
@@ -109,7 +124,9 @@ export function cleanStoryText(value: unknown, positional = false): StoryText {
   const questions = list(item.mcqs, MAX_MCQS).map(cleanMcq);
   const filled = (mcq: Mcq) => Boolean(mcq.question || mcq.options.some(Boolean));
   const trim = <T,>(values: T[], keep: (value: T) => boolean) => values.slice(0, values.reduce((end, value, i) => (keep(value) ? i + 1 : end), 0));
+  const profile = cleanProfile(item.profile, positional);
   return {
+    ...(profile ? { profile } : {}),
     title: clean(item.title, 300),
     note: clean(item.note, 4000),
     why: clean(item.why, 1500),
@@ -120,7 +137,7 @@ export function cleanStoryText(value: unknown, positional = false): StoryText {
   };
 }
 
-const hasText = (text: StoryText) => Boolean(text.title || text.note || text.why || text.background || text.revision || text.keyFacts.length || text.mcqs.length);
+const hasText = (text: StoryText) => Boolean(text.profile || text.title || text.note || text.why || text.background || text.revision || text.keyFacts.length || text.mcqs.length);
 
 function cleanTags(value: unknown): StoryTags {
   const item = record(value);
@@ -165,8 +182,8 @@ export function normalizeStories(input: unknown): Story[] {
 }
 
 // An empty background is left out so approvals saved before it existed stay valid.
-const textOf = ({ title, note, why, keyFacts, background, revision, mcqs }: StoryText) =>
-  [title, note, why, keyFacts, revision, mcqs, ...(background ? [background] : [])];
+const textOf = ({ title, note, why, keyFacts, background, revision, mcqs, profile }: StoryText) =>
+  [title, note, why, keyFacts, revision, mcqs, ...(background ? [background] : []), ...(profile ? [profile] : [])];
 
 /** Fingerprint of everything a student would see; a translation also depends on the English. */
 export function contentHash(stories: Story[], language: DeskLanguage) {
@@ -229,6 +246,15 @@ export function describeChanges(before: Story[], after: Story[]) {
   ].filter(Boolean).join(", ").slice(0, 600);
 }
 
+const PROFILE_LABEL: Record<DeskLanguage, string> = { en: "Quick facts", hi: "संक्षिप्त जानकारी", pa: "ਸੰਖੇਪ ਜਾਣਕਾਰੀ" };
+
+/** A quote block: "> **Quick facts:** Name", then one "> Label: Value" line per row. */
+function renderProfile(profile: Profile | undefined, language: DeskLanguage) {
+  const rows = (profile?.rows ?? []).filter((row) => row.label && row.value);
+  if (!profile || !profile.name || rows.length === 0) return "";
+  return [`> **${PROFILE_LABEL[language]}:** ${profile.name}`, ...rows.map((row) => `> ${row.label}: ${row.value}`)].join("\n");
+}
+
 const LABELS: Record<DeskLanguage, { news: string; background: string; why: string; facts: string; revision: string; practice: string; answer: string; source: string; tags: string; topics: string }> = {
   en: { news: "Why in news", background: "Background", why: "Why it matters", facts: "Key facts", revision: "Revision note", practice: "Practice questions", answer: "Answer", source: "Source", tags: "Study tags", topics: "Topics" },
   hi: { news: "चर्चा में क्यों", background: "पृष्ठभूमि", why: "यह क्यों महत्वपूर्ण है", facts: "मुख्य तथ्य", revision: "पुनरावृत्ति नोट", practice: "अभ्यास प्रश्न", answer: "उत्तर", source: "स्रोत", tags: "विषय टैग", topics: "विषय" },
@@ -247,6 +273,7 @@ export function renderDeskMarkdown(stories: Story[], language: DeskLanguage) {
       story.image ? `![${story.image.caption}](${story.image.url}${story.image.credit ? ` "${story.image.credit}"` : ""})` : "",
       // A story with a background uses the structured exam format.
       text.note && text.background ? `**${label.news}:** ${text.note}` : text.note,
+      renderProfile(text.profile, language),
       text.keyFacts.length ? `**${label.facts}**\n\n${text.keyFacts.map((fact) => `- ${fact}`).join("\n")}` : "",
       text.background ? `**${label.background}:** ${text.background}` : "",
       text.why ? `**${label.why}:** ${text.why}` : "",

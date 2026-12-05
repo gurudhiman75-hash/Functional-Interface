@@ -118,3 +118,20 @@ assert.equal(pictured[0]!.summary, 'Summary text.');
 assert.deepEqual(pictured[1]!.image, { url: 'https://example.org/b.png', caption: '', credit: '' });
 assert.equal(parseDay('## 1. Plain\n\nText.')[0]!.image, null);
 console.log('current affairs day parsing: ok');
+
+const boxed = parseDay(`## 1. RBI cuts rate
+
+> **Quick facts:** Reserve Bank of India
+> Headquarters: Mumbai
+> Governor: Someone Name
+
+**Why in news:** The RBI cut the rate.
+
+**Key facts**
+
+- Repo at 5.25%
+`);
+assert.deepEqual(boxed[0]!.profile, { name: 'Reserve Bank of India', rows: [{ label: 'Headquarters', value: 'Mumbai' }, { label: 'Governor', value: 'Someone Name' }] });
+assert.equal(boxed[0]!.summary, 'The RBI cut the rate.');
+assert.deepEqual(boxed[0]!.points, ['Repo at 5.25%']);
+assert.equal(parseDay('## 1. X\n\n> **Quick facts:** भारत\n> राजधानी: नई दिल्ली')[0]!.profile!.rows[0]!.value, 'नई दिल्ली');

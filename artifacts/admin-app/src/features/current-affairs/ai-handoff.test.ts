@@ -1,24 +1,49 @@
 import { describe, expect, it } from 'vitest';
 
-import { buildHandoff, extractJson, readHandoff } from './ai-handoff';
+import { buildPickRequest, buildWriteRequest, extractJson, permutationFor, readHandoff, readPicks, shuffleMcq } from './ai-handoff';
 
 const headlines = [
   { id: 'h1', title: 'Cabinet approves scheme', url: 'https://a.example/1', sourceName: 'PIB', summary: 'The Union Cabinet approved X.' },
   { id: 'h2', title: 'RBI holds repo rate', url: 'https://a.example/2', sourceName: 'RBI', summary: '' },
+  { id: 'h3', title: 'Cheetah count hits 66', url: 'https://a.example/3', sourceName: 'The Hindu', summary: '' },
 ];
-const mcq = { question: 'Who approved?', options: ['A) Cabinet', 'B) Court', 'C) RBI', 'D) SEBI'], answer: 0, explanation: 'Cabinet.' };
+const mcq = { question: 'Who approved the scheme?', options: ['Cabinet', 'Court', 'RBI', 'SEBI'], answer: 0, explanation: 'Cabinet.' };
 const hi = { headline: 'कैबिनेट ने योजना को मंजूरी दी', summary: 'केंद्रीय कैबिनेट ने मंजूरी दी।', keyPoints: ['बिंदु'], mcqs: [{ ...mcq, question: 'किसने मंजूरी दी?', options: ['कैबिनेट', 'अदालत', 'आरबीआई', 'सेबी'] }] };
-const reply = { stories: [{ id: 'h1', headline: 'Cabinet approves scheme', summary: 'It was approved.', keyPoints: ['Point one', 'Point two'], whyItMatters: 'Scheme question.', categories: ['national', 'bogus'], mcqs: [mcq], hi }] };
+const reply = { stories: [{ id: 'h1', headline: 'Cabinet approves scheme', summary: 'It was approved.', keyPoints: ['Point one', 'Point two'], whyItMatters: 'Scheme question.', categories: ['national', 'bogus'], pictureIdea: 'Parliament House', mcqs: [{ ...mcq, options: ['A) Cabinet', 'B) Court', 'C) RBI', 'D) SEBI'] }], hi }] };
 
-describe('ai handoff', () => {
-  it('lists headlines and the reply format for the outside AI', () => {
-    const text = buildHandoff('2026-12-05', headlines, 15);
+describe('step 1: choosing the news', () => {
+  it('asks for picks only, with the reply format', () => {
+    const text = buildPickRequest('2026-12-05', headlines, 15);
     expect(text).toContain('"id":"h1"');
-    expect(text).toContain('stories-2026-12-05.json');
-    expect(text).toContain('HEADLINES (2)');
-    expect(buildHandoff('2026-12-05', headlines, 15, new Set(['https://a.example/1']))).toContain('HEADLINES (1)');
+    expect(text).toContain('picks-2026-12-05.json');
+    expect(text).toContain('HEADLINES (3)');
+    expect(text).toContain('no more than 3 stories on routine RBI');
+    expect(buildPickRequest('2026-12-05', headlines, 15, new Set(['https://a.example/1']))).toContain('HEADLINES (2)');
   });
 
+  it('reads picks, ranks them and drops unknown or repeated ids', () => {
+    const { picks, skipped } = readPicks(JSON.stringify({ picks: [{ id: 'h2', score: 4, reason: 'routine' }, { id: 'h3', score: 9, reason: 'figure', alsoSee: ['h2', 'zzz'] }, { id: 'h3', score: 9 }, { id: 'nope', score: 8 }] }), headlines);
+    expect(picks.map((pick) => pick.id)).toEqual(['h3', 'h2']);
+    expect(picks[0]).toMatchObject({ title: 'Cheetah count hits 66', alsoSee: ['h2'], reason: 'figure' });
+    expect(skipped).toHaveLength(2);
+    expect(() => readPicks('{"picks":[]}', headlines)).toThrow(/no picks/);
+  });
+});
+
+describe('step 2: writing request', () => {
+  it('includes article text, the glossary and the quality rules', () => {
+    const text = buildWriteRequest('2026-12-05', [{ id: 'h1', title: 'Cabinet approves scheme', sourceName: 'PIB', text: 'Full article text here.' }, { id: 'h2', title: 'RBI holds repo rate', sourceName: 'RBI', text: '' }]);
+    expect(text).toContain('Full article text here.');
+    expect(text).toContain('no article text available');
+    expect(text).toContain('repo rate = रेपो दर (Hindi) = ਰੈਪੋ ਦਰ (Punjabi)');
+    expect(text).toContain('crore and lakh instead of million');
+    expect(text).toContain('should not always be 0');
+    expect(text).toContain('pictureIdea');
+    expect(text).toContain('STORIES (2)');
+  });
+});
+
+describe('step 3: reading the stories', () => {
   it('finds JSON in files, code blocks and chat text', () => {
     const json = JSON.stringify(reply);
     expect(extractJson(json)).toEqual(reply);
@@ -27,34 +52,72 @@ describe('ai handoff', () => {
     expect(() => extractJson('no json here')).toThrow(/readable JSON/);
   });
 
-  it('turns the reply into desk stories with translations and checks', () => {
+  it('shuffles options the same way in every language and keeps the right answer', () => {
+    const order = permutationFor('h1:0');
+    expect([...order].sort()).toEqual([0, 1, 2, 3]);
+    expect(permutationFor('h1:0')).toEqual(order);
+    const { stories } = readHandoff(JSON.stringify(reply), headlines);
+    const story = stories[0]!;
+    const english = story.mcqs[0]!;
+    expect(english.options[english.answer]).toBe('Cabinet');
+    expect([...english.options].sort()).toEqual(['Cabinet', 'Court', 'RBI', 'SEBI']);
+    const hindi = story.translations.hi!.mcqs[0]!;
+    expect(hindi.options[hindi.answer]).toBe('कैबिनेट');
+    expect(hindi.answer).toBe(english.answer);
+    expect(shuffleMcq(mcq, [0, 1, 2, 3])).toEqual(mcq);
+  });
+
+  it('spreads correct answers over positions across questions', () => {
+    const positions = new Set(Array.from({ length: 24 }, (_, index) => permutationFor(`s${index}:0`).indexOf(0)));
+    expect(positions.size).toBeGreaterThan(1);
+  });
+
+  it('turns the reply into desk stories with picture idea, translations and checks', () => {
     const { stories, skipped, warnings } = readHandoff(JSON.stringify(reply), headlines);
     expect(skipped).toEqual([]);
-    expect(stories).toHaveLength(1);
     const story = stories[0]!;
-    expect(story).toMatchObject({ title: 'Cabinet approves scheme', note: 'It was approved.', keyFacts: ['Point one', 'Point two'], why: 'Scheme question.', url: 'https://a.example/1', sourceName: 'PIB', categories: ['national'] });
-    expect(story.mcqs[0]).toEqual({ question: 'Who approved?', options: ['Cabinet', 'Court', 'RBI', 'SEBI'], answer: 0, explanation: 'Cabinet.' });
+    expect(story).toMatchObject({ title: 'Cabinet approves scheme', note: 'It was approved.', keyFacts: ['Point one', 'Point two'], why: 'Scheme question.', url: 'https://a.example/1', sourceName: 'PIB', categories: ['national'], editorNote: 'Picture idea: Parliament House' });
     expect(story.translations.hi?.title).toBe('कैबिनेट ने योजना को मंजूरी दी');
     expect(warnings).toContain('Cabinet approves scheme: no Punjabi version');
   });
 
-  it('skips unknown, repeated and already-added stories, and flags the wrong script', () => {
+  it('warns when a question can be answered from the headline alone', () => {
+    const trivial = { stories: [{ id: 'h1', headline: 'Cabinet approves scheme', summary: 'S', keyPoints: ['a'], mcqs: [{ question: 'Who approved the scheme?', options: ['Cabinet', 'Court', 'RBI', 'SEBI'], answer: 0 }] }] };
+    expect(readHandoff(JSON.stringify(trivial), headlines).warnings.some((note) => /answered from the headline alone/.test(note))).toBe(true);
+  });
+
+  it('skips unknown, repeated and already-added stories, and flags the wrong script and mismatched questions', () => {
     const wrong = { ...reply.stories[0]!, pa: { ...hi } };
     const result = readHandoff(JSON.stringify({ stories: [wrong, { ...wrong }, { id: 'zzz', headline: 'Invented' }, { ...wrong, id: 'h2' }] }), headlines, new Set(['https://a.example/2']));
     expect(result.stories).toHaveLength(1);
     expect(result.skipped).toHaveLength(3);
     expect(result.warnings.some((note) => /Punjabi has words in the wrong script/.test(note))).toBe(true);
+    const mismatch = { stories: [{ ...reply.stories[0]!, hi: { ...hi, mcqs: [] } }] };
+    expect(readHandoff(JSON.stringify(mismatch), headlines).warnings.some((note) => /Hindi has 0 questions, English has 1/.test(note))).toBe(true);
   });
 
   it('drops malformed questions and accepts letter answers', () => {
     const odd = { stories: [{ id: 'h1', headline: 'T', summary: 'S', keyPoints: ['a'], mcqs: [{ question: 'Q', options: ['1', '2', '3'], answer: 1 }, { question: 'Q2', options: ['1', '2', '3', '4'], answer: 'C' }] }] };
     const { stories, warnings } = readHandoff(JSON.stringify(odd), headlines);
     expect(stories[0]!.mcqs).toHaveLength(1);
-    expect(stories[0]!.mcqs[0]!.answer).toBe(2);
+    const kept = stories[0]!.mcqs[0]!;
+    expect(kept.options[kept.answer]).toBe('3');
     expect(warnings.some((note) => /question was dropped/.test(note))).toBe(true);
   });
 
   it('rejects replies with no stories', () => {
     expect(() => readHandoff('{"stories":[]}', headlines)).toThrow(/no stories/);
   });
+});
+
+it('reads a quick facts box in every language and warns to check it', () => {
+  const heads = [{ id: 'h1', title: 'RBI keeps rate', url: 'https://x.test/1', sourceName: 'RBI', summary: '' }];
+  const box = { name: 'Reserve Bank of India', rows: [{ label: 'Headquarters:', value: 'Mumbai' }] };
+  const reply = JSON.stringify({ stories: [{ id: 'h1', headline: 'RBI', summary: 's', keyPoints: ['a'], quickFacts: box,
+    hi: { headline: 'आरबीआई', summary: 'सा', keyPoints: ['क'], quickFacts: { name: 'भारतीय रिज़र्व बैंक', rows: [{ label: 'मुख्यालय', value: 'मुंबई' }] } } }] });
+  const { stories, warnings } = readHandoff(reply, heads);
+  expect(stories[0]!.profile).toEqual({ name: 'Reserve Bank of India', rows: [{ label: 'Headquarters', value: 'Mumbai' }] });
+  expect(stories[0]!.translations.hi!.profile!.rows[0]!.value).toBe('मुंबई');
+  expect(warnings.some((warning) => warning.includes('quick facts'))).toBe(true);
+  expect(readHandoff(JSON.stringify({ stories: [{ id: 'h1', headline: 'x', summary: 's', keyPoints: ['a'], quickFacts: { name: '', rows: [] } }] }), heads).stories[0]!.profile).toBeUndefined();
 });

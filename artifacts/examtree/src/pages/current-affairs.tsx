@@ -60,6 +60,12 @@ function StoryCard({ story, date, language, saved, onSave }: { story: DayStory; 
           )}
         </figure>
       )}
+      {story.profile && (
+        <dl className="ca-profile" aria-label={story.profile.name}>
+          <dt className="ca-profile-name">{story.profile.name}</dt>
+          {story.profile.rows.map((row) => <div key={row.label}><dt>{row.label}</dt><dd>{row.value}</dd></div>)}
+        </dl>
+      )}
       {story.summary && <p className="ca-summary">{story.summary}</p>}
       {story.points.length > 0 && <ul className="ca-points">{story.points.map((point, index) => <li key={index}>{point}</li>)}</ul>}
       {story.more.length > 0 && (
