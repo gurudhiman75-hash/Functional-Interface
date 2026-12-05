@@ -80,11 +80,16 @@ const ENUM_LABELS: Record<string, [string, string, string]> = {
   INDETERMINATE: ["Cannot be determined", "निर्धारित नहीं किया जा सकता", "ਤੈਅ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ"],
   CANNOT_BE_DETERMINED: ["Cannot be determined", "निर्धारित नहीं किया जा सकता", "ਤੈਅ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ"],
   ALL_VALUES: ["Every value in the range", "सीमा का प्रत्येक मान", "ਹੱਦ ਦਾ ਹਰ ਮੁੱਲ"],
+  PRIME: ["Prime", "अभाज्य", "ਅਭਾਜ"],
+  COMPOSITE: ["Composite", "संयोज्य", "ਸੰਯੁਕਤ"],
+  NEITHER: ["Neither prime nor composite", "न अभाज्य, न संयोज्य", "ਨਾ ਅਭਾਜ, ਨਾ ਸੰਯੁਕਤ"],
+  UNIT: ["Unit", "इकाई", "ਇਕਾਈ"],
+  EQUAL: ["Equal", "बराबर", "ਬਰਾਬਰ"],
 };
 export function humanizeNumberSystemLabels(text: unknown, language: string): any {
   if (typeof text !== "string") return text;
   const idx = language === "hi" ? 1 : language === "pa" ? 2 : 0;
-  return text.replace(/\b(NO_INTEGER_ROOT|NO_SOLUTION|ONE_SOLUTION|MULTIPLE_SOLUTIONS|INDETERMINATE|CANNOT_BE_DETERMINED|ALL_VALUES)\b/g, (m) => ENUM_LABELS[m]![idx]);
+  return text.replace(/\b(NO_INTEGER_ROOT|NO_SOLUTION|ONE_SOLUTION|MULTIPLE_SOLUTIONS|INDETERMINATE|CANNOT_BE_DETERMINED|ALL_VALUES|PRIME|COMPOSITE|NEITHER|UNIT|EQUAL)\b/g, (m) => ENUM_LABELS[m]![idx]);
 }
 /** Delivery-layer finish for questions that arrive straight from a checkpoint provider. */
 function finalizeDelivered(question: Record<string, any>, language: string) {
