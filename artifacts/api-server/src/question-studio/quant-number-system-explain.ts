@@ -410,6 +410,296 @@ function compose({ qlId, language: l, answer, state: s, stem = "" }: Input): Com
       [`n = ${nStr}`, ...ac.map((v, i) => `${rom[i]}. ${P(names[i][0], names[i][1], names[i][2])}: ${P("actual", "वास्तविक", "ਅਸਲ")} ${v}, ${P("claimed", "दावा", "ਦਾਅਵਾ")} ${cl[i]} → ${v === cl[i] ? P("true", "सत्य", "ਸਹੀ") : P("false", "असत्य", "ਗਲਤ")}`)],
       P(`Total = ∏(e + 1); odd = ignore the prime 2; square = ∏(⌊e/2⌋ + 1).`, `कुल = ∏(e + 1); विषम = 2 को छोड़ें; वर्ग = ∏(⌊e/2⌋ + 1)।`, `ਕੁੱਲ = ∏(e + 1); ਟਾਂਕ = 2 ਨੂੰ ਛੱਡੋ; ਵਰਗ = ∏(⌊e/2⌋ + 1)।`), undefined);
   }
+
+  // ───────────────────────── CP-012: perfect squares / cubes / k-th powers ─────────────────────────
+  if (n >= 226 && n <= 236 && s.k !== undefined) {
+    const k = num(s.k); const B = (v: any) => BigInt(String(v)); const bpow = (b: bigint, e: number) => b ** BigInt(e);
+    const iroot = (v: bigint, kk: number): bigint => { if (v < 0n) return -iroot(-v, kk); let lo = 0n, hi = 1n; while (hi ** BigInt(kk) <= v) hi *= 2n; while (lo < hi - 1n) { const mid = (lo + hi) / 2n; if (mid ** BigInt(kk) <= v) lo = mid; else hi = mid; } return lo; };
+    const kn: [string, string, string] = k === 2 ? ["perfect square", "पूर्ण वर्ग", "ਪੂਰਨ ਵਰਗ"] : k === 3 ? ["perfect cube", "पूर्ण घन", "ਪੂਰਨ ਘਣ"] : k === 4 ? ["perfect 4th power", "पूर्ण चौथी घात", "ਪੂਰਨ ਚੌਥੀ ਘਾਤ"] : [`perfect ${k}th power`, `पूर्ण ${k}वीं घात`, `ਪੂਰਨ ${k}ਵੀਂ ਘਾਤ`];
+    const KN = P(kn[0], kn[1], kn[2]);
+    const ruleK = P(`A number is a ${kn[0]} only when every prime in its factorisation has an exponent that is a multiple of ${k}.`, `कोई संख्या ${kn[1]} तभी होती है जब उसके अभाज्य गुणनखंडों की हर घात ${k} का गुणज हो।`, `ਕੋਈ ਸੰਖਿਆ ${kn[2]} ਤਦ ਹੀ ਹੁੰਦੀ ਹੈ ਜਦੋਂ ਉਸਦੇ ਅਭਾਜ ਗੁਣਨਖੰਡਾਂ ਦੀ ਹਰ ਘਾਤ ${k} ਦਾ ਗੁਣਜ ਹੋਵੇ।`);
+    const fl: Array<[bigint, number]> = Array.isArray(s.factors) ? (s.factors as any[]).map(f => [B(f[0]), Number(f[1])] as [bigint, number]) : [];
+    const fstr = (f: Array<[bigint, number]>) => f.map(([pp, e]) => `${pp}${sup(e)}`).join(" × ") || "1";
+    const prod = (f: Array<[bigint, number]>) => f.reduce((t, [pp, e]) => t * bpow(pp, e), 1n);
+    const sameBig = (v: bigint) => String(answer).replace(/[,\s]/g, "").replace(/^[^\d-]*/, "").startsWith(String(v)) || sameNumber(answer, String(v));
+    const kth = (v: bigint) => `${v}${sup(k)}`;
+    if (n === 226 && s.modulus !== undefined) {
+      const m = num(s.modulus); const res = new Set<number>(); const trail: string[] = [];
+      for (let x = 0; x < m; x++) { const r = Number((BigInt(x) ** BigInt(k)) % BigInt(m)); res.add(r); trail.push(`${x}${sup(k)} → ${r}`); }
+      const bad = num(s.correctResidue); if (res.has(bad) || !sameNumber(answer, bad)) return null; const sorted = [...res].sort((a, b) => a - b);
+      return done(P(`The last digit of a ${kn[0]} depends only on the last digit of the number, so check the last digits 0 to ${m - 1}.`, `${KN} का अंतिम अंक केवल संख्या के अंतिम अंक पर निर्भर करता है, इसलिए अंतिम अंक 0 से ${m - 1} जाँचें।`, `${kn[2]} ਦਾ ਆਖ਼ਰੀ ਅੰਕ ਸਿਰਫ਼ ਸੰਖਿਆ ਦੇ ਆਖ਼ਰੀ ਅੰਕ 'ਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ, ਇਸ ਲਈ ਆਖ਼ਰੀ ਅੰਕ 0 ਤੋਂ ${m - 1} ਜਾਂਚੋ।`),
+        [`${P("Last digits", "अंतिम अंक", "ਆਖ਼ਰੀ ਅੰਕ")}: ${trail.join(",  ")}`, P(`Possible last digits of a ${kn[0]}: ${sorted.join(", ")}.`, `${KN} के संभव अंतिम अंक: ${sorted.join(", ")}।`, `${kn[2]} ਦੇ ਸੰਭਵ ਆਖ਼ਰੀ ਅੰਕ: ${sorted.join(", ")}।`), P(`${bad} is not in this list, so it cannot be the last digit.`, `${bad} इस सूची में नहीं है, इसलिए यह अंतिम अंक नहीं हो सकता।`, `${bad} ਇਸ ਸੂਚੀ ਵਿੱਚ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਇਹ ਆਖ਼ਰੀ ਅੰਕ ਨਹੀਂ ਹੋ ਸਕਦਾ।`)],
+        P(`Remember: a square never ends in 2, 3, 7 or 8.`, `याद रखें: वर्ग कभी 2, 3, 7 या 8 पर समाप्त नहीं होता।`, `ਯਾਦ ਰੱਖੋ: ਵਰਗ ਕਦੇ 2, 3, 7 ਜਾਂ 8 'ਤੇ ਖ਼ਤਮ ਨਹੀਂ ਹੁੰਦਾ।`),
+        P(`A last digit that is possible does not prove a number is a ${kn[0]}; this only rules digits out.`, `संभव अंतिम अंक यह सिद्ध नहीं करता कि संख्या ${KN} है; यह केवल अंकों को बाहर करता है।`, `ਸੰਭਵ ਆਖ਼ਰੀ ਅੰਕ ਇਹ ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ ਕਿ ਸੰਖਿਆ ${kn[2]} ਹੈ; ਇਹ ਸਿਰਫ਼ ਅੰਕਾਂ ਨੂੰ ਬਾਹਰ ਕਰਦਾ ਹੈ।`), bad);
+    }
+    if (n === 226 && Array.isArray(s.candidates)) {
+      const root = B(s.root); const v = root ** BigInt(k); if (!sameBig(v) || prod(fl) !== v) return null;
+      const per = fl.map(([pp, e]) => `${pp}${sup(e)} = (${pp}${sup(e / k)})${sup(k)}`).join(",  ");
+      return done(ruleK, [`${v} = ${fstr(fl)}`, per, `${v} = (${fl.map(([pp, e]) => pp ** BigInt(e / k)).join(" × ")})${sup(k)} = ${kth(root)}`,
+        P(`The other options lie just above ${v}, strictly between ${kth(root)} and ${kth(root + 1n)} = ${(root + 1n) ** BigInt(k)}, so they cannot be ${KN}s.`, `अन्य विकल्प ${v} से ठीक ऊपर हैं, ${kth(root)} और ${kth(root + 1n)} = ${(root + 1n) ** BigInt(k)} के बीच, इसलिए वे ${KN} नहीं हो सकते।`, `ਹੋਰ ਵਿਕਲਪ ${v} ਤੋਂ ਠੀਕ ਉੱਪਰ ਹਨ, ${kth(root)} ਅਤੇ ${kth(root + 1n)} = ${(root + 1n) ** BigInt(k)} ਦੇ ਵਿਚਕਾਰ, ਇਸ ਲਈ ਉਹ ${KN} ਨਹੀਂ ਹੋ ਸਕਦੇ।`)],
+        P(`Check the last digit and the cube roots of nearby values before factorising everything.`, `सब कुछ गुणनखंड करने से पहले अंतिम अंक और आसपास के घनों की जाँच करें।`, `ਸਭ ਕੁਝ ਗੁਣਨਖੰਡ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਆਖ਼ਰੀ ਅੰਕ ਅਤੇ ਆਸ-ਪਾਸ ਦੇ ਘਣਾਂ ਦੀ ਜਾਂਚ ਕਰੋ।`));
+    }
+    if (n === 227 && s.value !== undefined) {
+      const v = B(s.value); const r = iroot(v, k); const exact = r ** BigInt(k) === v; const a = exact ? String(r) : "NO";
+      if (exact ? !sameBig(r) : !/NO_INTEGER_ROOT|No integer|कोई|ਕੋਈ/i.test(String(answer))) return null;
+      const absr = r < 0n ? -r : r;
+      return done(P(`The k-th root of a negative number exists as an integer only for odd k, and then it is negative.`, `ऋणात्मक संख्या का पूर्णांक मूल केवल विषम k के लिए होता है, और वह ऋणात्मक होता है।`, `ਰਿਣਾਤਮਕ ਸੰਖਿਆ ਦਾ ਪੂਰਨ ਅੰਕ ਮੂਲ ਸਿਰਫ਼ ਟਾਂਕ k ਲਈ ਹੁੰਦਾ ਹੈ, ਅਤੇ ਉਹ ਰਿਣਾਤਮਕ ਹੁੰਦਾ ਹੈ।`),
+        exact ? [P(`Ignore the sign first: |${v}| lies between ${absr - 1n}${sup(k)} and ${absr + 1n}${sup(k)}, and ${kth(absr)} = ${absr ** BigInt(k)}.`, `पहले चिह्न छोड़ें: |${v}|, ${absr - 1n}${sup(k)} और ${absr + 1n}${sup(k)} के बीच है, और ${kth(absr)} = ${absr ** BigInt(k)}।`, `ਪਹਿਲਾਂ ਚਿੰਨ੍ਹ ਛੱਡੋ: |${v}|, ${absr - 1n}${sup(k)} ਅਤੇ ${absr + 1n}${sup(k)} ਦੇ ਵਿਚਕਾਰ ਹੈ, ਅਤੇ ${kth(absr)} = ${absr ** BigInt(k)}।`),
+                 v < 0n ? P(`Odd root of a negative number is negative: root = −${absr} = ${r}.`, `ऋणात्मक संख्या का विषम मूल ऋणात्मक होता है: मूल = −${absr} = ${r}।`, `ਰਿਣਾਤਮਕ ਸੰਖਿਆ ਦਾ ਟਾਂਕ ਮੂਲ ਰਿਣਾਤਮਕ ਹੁੰਦਾ ਹੈ: ਮੂਲ = −${absr} = ${r}।`) : P(`So the root is ${r}.`, `अतः मूल ${r} है।`, `ਇਸ ਲਈ ਮੂਲ ${r} ਹੈ।`)]
+              : [P(`|${v}| lies strictly between ${absr}${sup(k)} = ${absr ** BigInt(k)} and ${absr + 1n}${sup(k)} = ${(absr + 1n) ** BigInt(k)}, so it is not a perfect power of that degree.`, `|${v}|, ${absr}${sup(k)} = ${absr ** BigInt(k)} और ${absr + 1n}${sup(k)} = ${(absr + 1n) ** BigInt(k)} के ठीक बीच है, इसलिए यह उस घात का पूर्ण मान नहीं है।`, `|${v}|, ${absr}${sup(k)} = ${absr ** BigInt(k)} ਅਤੇ ${absr + 1n}${sup(k)} = ${(absr + 1n) ** BigInt(k)} ਦੇ ਠੀਕ ਵਿਚਕਾਰ ਹੈ, ਇਸ ਲਈ ਇਹ ਉਸ ਘਾਤ ਦਾ ਪੂਰਨ ਮੁੱਲ ਨਹੀਂ।`)],
+        P(`Use the last digit to guess the root, then confirm by cubing.`, `अंतिम अंक से मूल का अनुमान लगाएँ, फिर घन करके पुष्टि करें।`, `ਆਖ਼ਰੀ ਅੰਕ ਤੋਂ ਮੂਲ ਦਾ ਅੰਦਾਜ਼ਾ ਲਗਾਓ, ਫਿਰ ਘਣ ਕਰਕੇ ਪੁਸ਼ਟੀ ਕਰੋ।`),
+        P(`Do not drop the minus sign for an odd root.`, `विषम मूल में ऋण चिह्न न छोड़ें।`, `ਟਾਂਕ ਮੂਲ ਵਿੱਚ ਘਟਾਓ ਦਾ ਚਿੰਨ੍ਹ ਨਾ ਛੱਡੋ।`));
+    }
+    if ((n === 228 || n === 236) && fl.length) {
+      const need = fl.map(([pp, e]) => ({ pp, e, add: (k - (e % k)) % k })); const mult = need.reduce((t, x) => t * bpow(x.pp, x.add), 1n); const val = B(s.value);
+      if (prod(fl) !== val) return null; const res = n === 228 ? mult : val * mult;
+      if (!sameBig(res)) return null;
+      const tab = need.map(x => P(`${x.pp}${sup(x.e)}: exponent ${x.e} → remainder ${x.e % k} on dividing by ${k}; needs ${x.add} more`, `${x.pp}${sup(x.e)}: घात ${x.e} → ${k} से भाग देने पर शेष ${x.e % k}; ${x.add} और चाहिए`, `${x.pp}${sup(x.e)}: ਘਾਤ ${x.e} → ${k} ਨਾਲ ਭਾਗ ਦੇਣ 'ਤੇ ਬਾਕੀ ${x.e % k}; ${x.add} ਹੋਰ ਚਾਹੀਦੇ`)).join("\n");
+      const mfs = need.filter(x => x.add > 0).map(x => `${x.pp}${sup(x.add)}`).join(" × ") || "1";
+      return done(P(`Factorise the number; for each prime, raise the exponent to the next multiple of ${k}. The extra primes give the least multiplier.`, `संख्या का गुणनखंड करें; हर अभाज्य की घात को ${k} के अगले गुणज तक बढ़ाएँ। अतिरिक्त अभाज्य ही सबसे छोटा गुणक देते हैं।`, `ਸੰਖਿਆ ਦਾ ਗੁਣਨਖੰਡ ਕਰੋ; ਹਰ ਅਭਾਜ ਦੀ ਘਾਤ ਨੂੰ ${k} ਦੇ ਅਗਲੇ ਗੁਣਜ ਤੱਕ ਵਧਾਓ। ਵਾਧੂ ਅਭਾਜ ਹੀ ਸਭ ਤੋਂ ਛੋਟਾ ਗੁਣਕ ਦਿੰਦੇ ਹਨ।`),
+        [`${val} = ${fstr(fl)}`, tab, P(`Least multiplier = ${mfs} = ${mult}.`, `सबसे छोटा गुणक = ${mfs} = ${mult}।`, `ਸਭ ਤੋਂ ਛੋਟਾ ਗੁਣਕ = ${mfs} = ${mult}।`),
+         ...(n === 236 ? [P(`Least multiple = ${val} × ${mult} = ${res}.`, `सबसे छोटा गुणज = ${val} × ${mult} = ${res}।`, `ਸਭ ਤੋਂ ਛੋਟਾ ਗੁਣਜ = ${val} × ${mult} = ${res}।`)] : [])],
+        P(`Only exponents that are not already multiples of ${k} need extra primes.`, `केवल वही घातें जो पहले से ${k} की गुणज नहीं हैं, अतिरिक्त अभाज्य माँगती हैं।`, `ਸਿਰਫ਼ ਉਹੀ ਘਾਤਾਂ ਜੋ ਪਹਿਲਾਂ ਤੋਂ ${k} ਦੀਆਂ ਗੁਣਜ ਨਹੀਂ, ਵਾਧੂ ਅਭਾਜ ਮੰਗਦੀਆਂ ਹਨ।`),
+        P(`Do not multiply by the whole remaining factor — only the missing powers.`, `पूरे शेष गुणनखंड से गुणा न करें — केवल कमी वाली घातों से।`, `ਪੂਰੇ ਬਾਕੀ ਗੁਣਨਖੰਡ ਨਾਲ ਗੁਣਾ ਨਾ ਕਰੋ — ਸਿਰਫ਼ ਘਾਟ ਵਾਲੀਆਂ ਘਾਤਾਂ ਨਾਲ।`));
+    }
+    if (n === 229 && fl.length) {
+      const rem = fl.map(([pp, e]) => ({ pp, e, r: e % k })); const d = rem.reduce((t, x) => t * bpow(x.pp, x.r), 1n); const val = B(s.value);
+      if (prod(fl) !== val || !sameBig(d)) return null;
+      return done(P(`Factorise the number; for each prime, remove the leftover exponent (the remainder when the exponent is divided by ${k}). What is removed is the least divisor.`, `संख्या का गुणनखंड करें; हर अभाज्य की बची हुई घात (घात को ${k} से भाग देने पर शेष) हटाएँ। जो हटता है वही सबसे छोटा भाजक है।`, `ਸੰਖਿਆ ਦਾ ਗੁਣਨਖੰਡ ਕਰੋ; ਹਰ ਅਭਾਜ ਦੀ ਬਚੀ ਘਾਤ (ਘਾਤ ਨੂੰ ${k} ਨਾਲ ਭਾਗ ਦੇਣ 'ਤੇ ਬਾਕੀ) ਹਟਾਓ। ਜੋ ਹਟਦਾ ਹੈ ਉਹੀ ਸਭ ਤੋਂ ਛੋਟਾ ਭਾਜਕ ਹੈ।`),
+        [`${val} = ${fstr(fl)}`, rem.map(x => P(`${x.pp}${sup(x.e)}: ${x.e} = ${k} × ${Math.floor(x.e / k)} + ${x.r} → remove ${x.pp}${sup(x.r)}`, `${x.pp}${sup(x.e)}: ${x.e} = ${k} × ${Math.floor(x.e / k)} + ${x.r} → ${x.pp}${sup(x.r)} हटाएँ`, `${x.pp}${sup(x.e)}: ${x.e} = ${k} × ${Math.floor(x.e / k)} + ${x.r} → ${x.pp}${sup(x.r)} ਹਟਾਓ`)).join("\n"), P(`Least divisor = ${rem.filter(x => x.r > 0).map(x => `${x.pp}${sup(x.r)}`).join(" × ") || "1"} = ${d}.`, `सबसे छोटा भाजक = ${rem.filter(x => x.r > 0).map(x => `${x.pp}${sup(x.r)}`).join(" × ") || "1"} = ${d}।`, `ਸਭ ਤੋਂ ਛੋਟਾ ਭਾਜਕ = ${rem.filter(x => x.r > 0).map(x => `${x.pp}${sup(x.r)}`).join(" × ") || "1"} = ${d}।`)],
+        P(`Work on the exponents only — dividing the big number directly is never needed.`, `केवल घातों पर काम करें — बड़ी संख्या को सीधे भाग देने की जरूरत नहीं।`, `ਸਿਰਫ਼ ਘਾਤਾਂ 'ਤੇ ਕੰਮ ਕਰੋ — ਵੱਡੀ ਸੰਖਿਆ ਨੂੰ ਸਿੱਧਾ ਭਾਗ ਦੇਣ ਦੀ ਲੋੜ ਨਹੀਂ।`),
+        P(`Dividing removes the leftover powers; multiplying (a different question) would add the missing ones.`, `भाग देने से बची हुई घातें हटती हैं; गुणा करने (अलग प्रश्न) से कमी वाली घातें जुड़ती हैं।`, `ਭਾਗ ਦੇਣ ਨਾਲ ਬਚੀਆਂ ਘਾਤਾਂ ਹਟਦੀਆਂ ਹਨ; ਗੁਣਾ ਕਰਨ (ਵੱਖਰਾ ਸਵਾਲ) ਨਾਲ ਘਾਟ ਵਾਲੀਆਂ ਘਾਤਾਂ ਜੁੜਦੀਆਂ ਹਨ।`));
+    }
+    if (n === 230 && s.prime !== undefined && s.target !== undefined) {
+      const fp = B(s.fixedPrime), fe = num(s.fixedExponent), lo = num(s.low), hi = num(s.high), tg = num(s.target);
+      const valid: number[] = []; for (let x = lo; x <= hi; x++) if (fe % k === 0 && x % k === 0) valid.push(x); if (valid.length !== 1 || valid[0] !== tg || !sameNumber(answer, tg)) return null;
+      return done(ruleK,
+        [P(`${fp}${sup(fe)} already has exponent ${fe}, a multiple of ${k}.`, `${fp}${sup(fe)} की घात ${fe} पहले से ${k} का गुणज है।`, `${fp}${sup(fe)} ਦੀ ਘਾਤ ${fe} ਪਹਿਲਾਂ ਹੀ ${k} ਦਾ ਗੁਣਜ ਹੈ।`),
+         P(`So ${s.prime}^x needs x to be a multiple of ${k}. Multiples of ${k} between ${lo} and ${hi}: ${tg}.`, `इसलिए ${s.prime}^x के लिए x, ${k} का गुणज होना चाहिए। ${lo} और ${hi} के बीच ${k} के गुणज: ${tg}।`, `ਇਸ ਲਈ ${s.prime}^x ਲਈ x, ${k} ਦਾ ਗੁਣਜ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ। ${lo} ਅਤੇ ${hi} ਵਿਚਕਾਰ ${k} ਦੇ ਗੁਣਜ: ${tg}।`),
+         `x = ${tg}`],
+        P(`List the multiples of ${k} in the allowed range; only they work.`, `अनुमत सीमा में ${k} के गुणज लिखें; केवल वही काम करते हैं।`, `ਮਨਜ਼ੂਰ ਹੱਦ ਵਿੱਚ ${k} ਦੇ ਗੁਣਜ ਲਿਖੋ; ਸਿਰਫ਼ ਉਹੀ ਕੰਮ ਕਰਦੇ ਹਨ।`),
+        P(`The other options may look close but are not multiples of ${k}.`, `अन्य विकल्प पास दिख सकते हैं पर ${k} के गुणज नहीं हैं।`, `ਹੋਰ ਵਿਕਲਪ ਨੇੜੇ ਦਿਖ ਸਕਦੇ ਹਨ ਪਰ ${k} ਦੇ ਗੁਣਜ ਨਹੀਂ ਹਨ।`), tg);
+    }
+    if (n === 230 && s.prime !== undefined) {
+      const fp = B(s.fixedPrime), fe = num(s.fixedExponent), lo = num(s.low), hi = num(s.high); const valid: number[] = []; for (let x = lo; x <= hi; x++) if (fe % k === 0 && x % k === 0) valid.push(x);
+      const cls = valid.length === 0 ? "NO" : valid.length === 1 ? "ONE" : "MULTIPLE"; if (!new RegExp(cls, "i").test(String(answer)) && !/[^\x00-\x7f]/.test(String(answer))) return null;
+      return done(ruleK,
+        [P(`The fixed part ${fp}${sup(fe)} has exponent ${fe}: ${fe % k === 0 ? `a multiple of ${k}, so it is fine` : `not a multiple of ${k}, and x cannot change the prime ${fp}, so no value of x works`}.`, `निश्चित भाग ${fp}${sup(fe)} की घात ${fe} है: ${fe % k === 0 ? `${k} का गुणज, इसलिए ठीक है` : `${k} का गुणज नहीं, और x अभाज्य ${fp} को नहीं बदल सकता, इसलिए x का कोई मान काम नहीं करता`}।`, `ਨਿਸ਼ਚਿਤ ਹਿੱਸੇ ${fp}${sup(fe)} ਦੀ ਘਾਤ ${fe} ਹੈ: ${fe % k === 0 ? `${k} ਦਾ ਗੁਣਜ, ਇਸ ਲਈ ਠੀਕ ਹੈ` : `${k} ਦਾ ਗੁਣਜ ਨਹੀਂ, ਅਤੇ x ਅਭਾਜ ${fp} ਨੂੰ ਨਹੀਂ ਬਦਲ ਸਕਦਾ, ਇਸ ਲਈ x ਦਾ ਕੋਈ ਮੁੱਲ ਕੰਮ ਨਹੀਂ ਕਰਦਾ`}।`),
+         P(`The other part ${s.prime}^x needs x to be a multiple of ${k}; in the range ${lo} ≤ x ≤ ${hi} the valid x are: ${valid.length ? valid.join(", ") : "none"}.`, `दूसरे भाग ${s.prime}^x के लिए x, ${k} का गुणज होना चाहिए; ${lo} ≤ x ≤ ${hi} में मान्य x: ${valid.length ? valid.join(", ") : "कोई नहीं"}।`, `ਦੂਜੇ ਹਿੱਸੇ ${s.prime}^x ਲਈ x, ${k} ਦਾ ਗੁਣਜ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ; ${lo} ≤ x ≤ ${hi} ਵਿੱਚ ਠੀਕ x: ${valid.length ? valid.join(", ") : "ਕੋਈ ਨਹੀਂ"}।`),
+         valid.length === 0 ? P(`No value works, so there are no solutions.`, `कोई मान काम नहीं करता, इसलिए कोई हल नहीं है।`, `ਕੋਈ ਮੁੱਲ ਕੰਮ ਨਹੀਂ ਕਰਦਾ, ਇਸ ਲਈ ਕੋਈ ਹੱਲ ਨਹੀਂ।`) : valid.length === 1 ? P(`Exactly one value works.`, `ठीक एक मान काम करता है।`, `ਠੀਕ ਇੱਕ ਮੁੱਲ ਕੰਮ ਕਰਦਾ ਹੈ।`) : P(`More than one value works.`, `एक से अधिक मान काम करते हैं।`, `ਇੱਕ ਤੋਂ ਵੱਧ ਮੁੱਲ ਕੰਮ ਕਰਦੇ ਹਨ।`)],
+        undefined, fe % k !== 0 ? P(`Changing x cannot repair the exponent of ${fp}; it must already be a multiple of ${k}.`, `x बदलने से ${fp} की घात ठीक नहीं हो सकती; वह पहले से ${k} का गुणज होनी चाहिए।`, `x ਬਦਲਣ ਨਾਲ ${fp} ਦੀ ਘਾਤ ਠੀਕ ਨਹੀਂ ਹੋ ਸਕਦੀ; ਉਹ ਪਹਿਲਾਂ ਤੋਂ ${k} ਦਾ ਗੁਣਜ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ।`)
+          : lo <= 0 && hi >= 0 ? P(`x = 0 is a multiple of ${k} and counts when 0 lies in the range.`, `x = 0, ${k} का गुणज है और 0 सीमा में हो तो गिना जाता है।`, `x = 0, ${k} ਦਾ ਗੁਣਜ ਹੈ ਅਤੇ 0 ਹੱਦ ਵਿੱਚ ਹੋਵੇ ਤਾਂ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ।`)
+          : P(`Both ends of the range are included when they are multiples of ${k}.`, `सीमा के दोनों सिरे ${k} के गुणज हों तो शामिल हैं।`, `ਹੱਦ ਦੇ ਦੋਵੇਂ ਸਿਰੇ ${k} ਦੇ ਗੁਣਜ ਹੋਣ ਤਾਂ ਸ਼ਾਮਲ ਹਨ।`));
+    }
+    if (n === 231 && fl.length) {
+      const val = B(s.value); if (prod(fl) !== val) return null; const keep = fl.map(([pp, e]) => [pp, Math.floor(e / k) * k] as [bigint, number]); const g = prod(keep);
+      if (!sameBig(g)) return null;
+      return done(P(`The greatest divisor that is a ${kn[0]} keeps, for every prime, the largest exponent not above the given one that is a multiple of ${k}.`, `सबसे बड़ा भाजक जो ${kn[1]} हो, हर अभाज्य की वह सबसे बड़ी घात रखता है जो दी गई घात से अधिक न हो और ${k} का गुणज हो।`, `ਸਭ ਤੋਂ ਵੱਡਾ ਭਾਜਕ ਜੋ ${kn[2]} ਹੋਵੇ, ਹਰ ਅਭਾਜ ਦੀ ਉਹ ਸਭ ਤੋਂ ਵੱਡੀ ਘਾਤ ਰੱਖਦਾ ਹੈ ਜੋ ਦਿੱਤੀ ਘਾਤ ਤੋਂ ਵੱਧ ਨਾ ਹੋਵੇ ਅਤੇ ${k} ਦਾ ਗੁਣਜ ਹੋਵੇ।`),
+        [`${val} = ${fstr(fl)}`, fl.map(([pp, e], i) => P(`${pp}${sup(e)}: largest multiple of ${k} not above ${e} is ${keep[i][1]}`, `${pp}${sup(e)}: ${e} से अधिक न होने वाला ${k} का सबसे बड़ा गुणज ${keep[i][1]}`, `${pp}${sup(e)}: ${e} ਤੋਂ ਵੱਧ ਨਾ ਹੋਣ ਵਾਲਾ ${k} ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਗੁਣਜ ${keep[i][1]}`)).join("\n"), `${P("Greatest divisor", "सबसे बड़ा भाजक", "ਸਭ ਤੋਂ ਵੱਡਾ ਭਾਜਕ")} = ${fstr(keep.filter(x => x[1] > 0))} = ${g}`],
+        P(`Round each exponent DOWN to a multiple of ${k}.`, `हर घात को नीचे की ओर ${k} के गुणज तक लाएँ।`, `ਹਰ ਘਾਤ ਨੂੰ ਹੇਠਾਂ ਵੱਲ ${k} ਦੇ ਗੁਣਜ ਤੱਕ ਲਿਆਓ।`),
+        P(`Rounding up would give a number that no longer divides the original.`, `ऊपर की ओर पूर्ण करने पर संख्या मूल संख्या की भाजक नहीं रहती।`, `ਉੱਪਰ ਵੱਲ ਪੂਰਾ ਕਰਨ 'ਤੇ ਸੰਖਿਆ ਅਸਲ ਸੰਖਿਆ ਦੀ ਭਾਜਕ ਨਹੀਂ ਰਹਿੰਦੀ।`));
+    }
+    if (n === 232 && s.low !== undefined) {
+      const lo = B(s.low), hi = B(s.high); let a = iroot(lo, k); if (a ** BigInt(k) < lo) a += 1n; const b = iroot(hi, k); const cnt = b - a + 1n; if (!sameBig(cnt)) return null;
+      return done(P(`${KN}s in an interval are the k-th powers of consecutive integers, so find the smallest and largest roots inside it.`, `किसी अंतराल में ${KN} क्रमागत पूर्णांकों की ${k}वीं घातें होती हैं, इसलिए अंतराल के भीतर सबसे छोटा और सबसे बड़ा मूल ढूँढें।`, `ਕਿਸੇ ਅੰਤਰਾਲ ਵਿੱਚ ${kn[2]} ਲਗਾਤਾਰ ਪੂਰਨ ਅੰਕਾਂ ਦੀਆਂ ${k}ਵੀਂ ਘਾਤਾਂ ਹੁੰਦੀਆਂ ਹਨ, ਇਸ ਲਈ ਅੰਤਰਾਲ ਦੇ ਅੰਦਰ ਸਭ ਤੋਂ ਛੋਟਾ ਅਤੇ ਸਭ ਤੋਂ ਵੱਡਾ ਮੂਲ ਲੱਭੋ।`),
+        [P(`Smallest: ${a - 1n}${sup(k)} = ${(a - 1n) ** BigInt(k)} < ${lo} ≤ ${kth(a)} = ${a ** BigInt(k)}, so the first root is ${a}.`, `सबसे छोटा: ${a - 1n}${sup(k)} = ${(a - 1n) ** BigInt(k)} < ${lo} ≤ ${kth(a)} = ${a ** BigInt(k)}, अतः पहला मूल ${a}।`, `ਸਭ ਤੋਂ ਛੋਟਾ: ${a - 1n}${sup(k)} = ${(a - 1n) ** BigInt(k)} < ${lo} ≤ ${kth(a)} = ${a ** BigInt(k)}, ਇਸ ਲਈ ਪਹਿਲਾ ਮੂਲ ${a}।`),
+         P(`Largest: ${kth(b)} = ${b ** BigInt(k)} ≤ ${hi} < ${b + 1n}${sup(k)} = ${(b + 1n) ** BigInt(k)}, so the last root is ${b}.`, `सबसे बड़ा: ${kth(b)} = ${b ** BigInt(k)} ≤ ${hi} < ${b + 1n}${sup(k)} = ${(b + 1n) ** BigInt(k)}, अतः अंतिम मूल ${b}।`, `ਸਭ ਤੋਂ ਵੱਡਾ: ${kth(b)} = ${b ** BigInt(k)} ≤ ${hi} < ${b + 1n}${sup(k)} = ${(b + 1n) ** BigInt(k)}, ਇਸ ਲਈ ਆਖ਼ਰੀ ਮੂਲ ${b}।`),
+         P(`Count = ${b} − ${a} + 1 = ${cnt}.`, `गिनती = ${b} − ${a} + 1 = ${cnt}।`, `ਗਿਣਤੀ = ${b} − ${a} + 1 = ${cnt}।`)],
+        P(`Count = (last root − first root) + 1.`, `गिनती = (अंतिम मूल − पहला मूल) + 1।`, `ਗਿਣਤੀ = (ਆਖ਼ਰੀ ਮੂਲ − ਪਹਿਲਾ ਮੂਲ) + 1।`),
+        P(`Round the first root UP and the last root DOWN; both ends are included.`, `पहले मूल को ऊपर और अंतिम मूल को नीचे पूर्ण करें; दोनों सिरे शामिल हैं।`, `ਪਹਿਲੇ ਮੂਲ ਨੂੰ ਉੱਪਰ ਅਤੇ ਆਖ਼ਰੀ ਮੂਲ ਨੂੰ ਹੇਠਾਂ ਪੂਰਾ ਕਰੋ; ਦੋਵੇਂ ਸਿਰੇ ਸ਼ਾਮਲ ਹਨ।`));
+    }
+    if ((n === 233 || n === 234 || n === 235) && (s.n !== undefined || s.bound !== undefined || s.value !== undefined)) {
+      const N = B(s.n ?? s.bound ?? s.value); const r = iroot(N, k); const lowP = r ** BigInt(k); const upP = (r + 1n) ** BigInt(k); const exact = lowP === N;
+      const dir = String(s.direction ?? "");
+      let res: bigint | null = null; let mode = "";
+      if (n === 233) { mode = /ADD/.test(dir) ? "ADD" : "SUBTRACT"; res = mode === "SUBTRACT" ? N - lowP : (exact ? 0n : upP - N); }
+      else if (n === 234) { mode = /MOST|BELOW|LEAST_NOT|AT_MOST/.test(dir) ? "MOST" : "LEAST"; res = mode === "LEAST" ? (exact ? N : upP) : lowP; }
+      else { mode = "NEAREST"; res = (N - lowP) <= (upP - N) ? lowP : upP; }
+      if (res === null || !sameBig(res)) return null;
+      const body = [P(`${kth(r)} = ${lowP} ≤ ${N} < ${kth(r + 1n)} = ${upP}`, `${kth(r)} = ${lowP} ≤ ${N} < ${kth(r + 1n)} = ${upP}`, `${kth(r)} = ${lowP} ≤ ${N} < ${kth(r + 1n)} = ${upP}`)];
+      if (n === 233) body.push(mode === "SUBTRACT" ? P(`Nearest ${KN} below: ${lowP}. Subtract ${N} − ${lowP} = ${res}.`, `नीचे का निकटतम ${KN}: ${lowP}। घटाएँ ${N} − ${lowP} = ${res}।`, `ਹੇਠਾਂ ਦਾ ਨੇੜਲਾ ${kn[2]}: ${lowP}। ਘਟਾਓ ${N} − ${lowP} = ${res}।`) : P(`Next ${KN} above: ${upP}. Add ${upP} − ${N} = ${res}.`, `ऊपर का अगला ${KN}: ${upP}। जोड़ें ${upP} − ${N} = ${res}।`, `ਉੱਪਰ ਦਾ ਅਗਲਾ ${kn[2]}: ${upP}। ਜੋੜੋ ${upP} − ${N} = ${res}।`));
+      if (n === 234) body.push(mode === "LEAST" ? (exact ? P(`${N} is itself a ${KN}, so it is the least one that is at least ${N}.`, `${N} स्वयं ${KN} है, इसलिए यही ${N} से कम न होने वाला सबसे छोटा है।`, `${N} ਆਪ ${kn[2]} ਹੈ, ਇਸ ਲਈ ਇਹੀ ${N} ਤੋਂ ਘੱਟ ਨਾ ਹੋਣ ਵਾਲਾ ਸਭ ਤੋਂ ਛੋਟਾ ਹੈ।`) : P(`The least ${KN} that is at least ${N} is the next one up: ${kth(r + 1n)} = ${upP}.`, `${N} से कम न होने वाला सबसे छोटा ${KN} अगला है: ${kth(r + 1n)} = ${upP}।`, `${N} ਤੋਂ ਘੱਟ ਨਾ ਹੋਣ ਵਾਲਾ ਸਭ ਤੋਂ ਛੋਟਾ ${kn[2]} ਅਗਲਾ ਹੈ: ${kth(r + 1n)} = ${upP}।`)) : P(`The greatest ${KN} not above ${N} is ${kth(r)} = ${lowP}.`, `${N} से अधिक न होने वाला सबसे बड़ा ${KN} ${kth(r)} = ${lowP} है।`, `${N} ਤੋਂ ਵੱਧ ਨਾ ਹੋਣ ਵਾਲਾ ਸਭ ਤੋਂ ਵੱਡਾ ${kn[2]} ${kth(r)} = ${lowP} ਹੈ।`));
+      if (n === 235) body.push(P(`Distances: ${N} − ${lowP} = ${N - lowP} and ${upP} − ${N} = ${upP - N}. The smaller distance wins → ${res}.`, `दूरी: ${N} − ${lowP} = ${N - lowP} और ${upP} − ${N} = ${upP - N}। छोटी दूरी वाला विजेता → ${res}।`, `ਦੂਰੀ: ${N} − ${lowP} = ${N - lowP} ਅਤੇ ${upP} − ${N} = ${upP - N}। ਛੋਟੀ ਦੂਰੀ ਵਾਲਾ ਜੇਤੂ → ${res}।`));
+      return done(P(`Find the two ${KN}s on either side of ${N}, then use the one the question asks for.`, `${N} के दोनों ओर के ${KN} ढूँढें, फिर प्रश्न में माँगे गए का उपयोग करें।`, `${N} ਦੇ ਦੋਵੇਂ ਪਾਸੇ ਦੇ ${kn[2]} ਲੱਭੋ, ਫਿਰ ਸਵਾਲ ਵਿੱਚ ਮੰਗੇ ਗਏ ਦੀ ਵਰਤੋਂ ਕਰੋ।`), body,
+        P(`Estimate the root by rounding, then confirm with the neighbouring powers.`, `मूल का अनुमान लगाकर पड़ोसी घातों से पुष्टि करें।`, `ਮੂਲ ਦਾ ਅੰਦਾਜ਼ਾ ਲਗਾ ਕੇ ਗੁਆਂਢੀ ਘਾਤਾਂ ਨਾਲ ਪੁਸ਼ਟੀ ਕਰੋ।`),
+        n === 233 ? P(`If the number is already a ${KN}, the least amount to change is 0.`, `यदि संख्या पहले से ${KN} है, तो न्यूनतम परिवर्तन 0 है।`, `ਜੇ ਸੰਖਿਆ ਪਹਿਲਾਂ ਹੀ ${kn[2]} ਹੈ, ਤਾਂ ਘੱਟੋ-ਘੱਟ ਬਦਲਾਅ 0 ਹੈ।`) : P(`The nearest one is chosen by distance, not by which neighbour looks closer.`, `निकटतम का चयन दूरी से होता है, इस अंदाज से नहीं कि कौन-सा पड़ोसी पास दिखता है।`, `ਨੇੜਲੇ ਦੀ ਚੋਣ ਦੂਰੀ ਨਾਲ ਹੁੰਦੀ ਹੈ, ਇਸ ਅੰਦਾਜ਼ੇ ਨਾਲ ਨਹੀਂ ਕਿ ਕਿਹੜਾ ਗੁਆਂਢੀ ਨੇੜੇ ਦਿਸਦਾ ਹੈ।`));
+    }
+  }
+
+  // ───────────────────────── CP-011: factorials, valuation, trailing zeros ─────────────────────────
+  const vpInt = (m: number, pp: number) => { let c = 0; while (m % pp === 0 && m > 0) { m /= pp; c++; } return c; };
+  const legTerms = (nn: number, pp: number) => { const t: number[] = []; for (let d = pp; d <= nn; d *= pp) t.push(Math.floor(nn / d)); return t; };
+  const vpFact = (nn: number, pp: number) => legTerms(nn, pp).reduce((a, b) => a + b, 0);
+  const sumTxt = (t: number[]) => t.length ? `${t.join(" + ")} = ${t.reduce((a, b) => a + b, 0)}` : "0";
+  const legRule = P(`The exponent of a prime p in n! is ⌊n/p⌋ + ⌊n/p²⌋ + ⌊n/p³⌋ + … — keep dividing by p and add the whole parts.`, `n! में अभाज्य p की घात = ⌊n/p⌋ + ⌊n/p²⌋ + ⌊n/p³⌋ + … — बार-बार p से भाग देते जाएँ और पूर्ण भाग जोड़ते जाएँ।`, `n! ਵਿੱਚ ਅਭਾਜ p ਦੀ ਘਾਤ = ⌊n/p⌋ + ⌊n/p²⌋ + ⌊n/p³⌋ + … — ਵਾਰ-ਵਾਰ p ਨਾਲ ਭਾਗ ਦਿੰਦੇ ਜਾਓ ਅਤੇ ਪੂਰਨ ਹਿੱਸੇ ਜੋੜਦੇ ਜਾਓ।`);
+  const stepsOf = (nn: number, pp: number) => P(`Divide ${nn} by ${pp} repeatedly (whole parts): ${sumTxt(legTerms(nn, pp))}.`, `${nn} को बार-बार ${pp} से भाग दें (पूर्ण भाग): ${sumTxt(legTerms(nn, pp))}।`, `${nn} ਨੂੰ ਵਾਰ-ਵਾਰ ${pp} ਨਾਲ ਭਾਗ ਦਿਓ (ਪੂਰਨ ਹਿੱਸੇ): ${sumTxt(legTerms(nn, pp))}।`);
+  if (n >= 213 && n <= 225) {
+    if (n === 213 && Array.isArray(s.terms)) {
+      const pp = num(s.prime), ts = (s.terms as any[]).map(Number), ex = ts.map(t => vpInt(t, pp)); const tot = ex.reduce((a, b) => a + b, 0);
+      return done(P(`The exponent of a prime in a product is the sum of its exponents in the factors.`, `गुणनफल में किसी अभाज्य की घात, गुणनखंडों में उसकी घातों का योग होती है।`, `ਗੁਣਨਫਲ ਵਿੱਚ ਕਿਸੇ ਅਭਾਜ ਦੀ ਘਾਤ, ਗੁਣਨਖੰਡਾਂ ਵਿੱਚ ਉਸਦੀਆਂ ਘਾਤਾਂ ਦਾ ਜੋੜ ਹੁੰਦੀ ਹੈ।`),
+        [ts.map((t, i) => `${t} = ${ex[i] ? `${pp}${sup(ex[i])}` : "1"}${t / pp ** ex[i] !== 1 ? ` × ${t / pp ** ex[i]}` : ""}  →  ${ex[i]}`).join("\n"), `${P("Total", "कुल", "ਕੁੱਲ")} = ${ex.join(" + ")} = ${tot}`],
+        P(`Only the powers of ${pp} matter; ignore the other primes.`, `केवल ${pp} की घातें मायने रखती हैं; अन्य अभाज्य छोड़ दें।`, `ਸਿਰਫ਼ ${pp} ਦੀਆਂ ਘਾਤਾਂ ਮਾਇਨੇ ਰੱਖਦੀਆਂ ਹਨ; ਹੋਰ ਅਭਾਜ ਛੱਡ ਦਿਓ।`),
+        P(`Add the exponents; do not multiply them.`, `घातों को जोड़ें, गुणा न करें।`, `ਘਾਤਾਂ ਨੂੰ ਜੋੜੋ, ਗੁਣਾ ਨਾ ਕਰੋ।`), tot);
+    }
+    if (n === 214 || n === 217) {
+      const nn = num(s.n), pp = n === 217 ? 5 : num(s.prime); const v = vpFact(nn, pp); if (!sameNumber(answer, v)) return null;
+      return done(legRule, [stepsOf(nn, pp),
+        ...(n === 217 ? [P(`Each trailing zero needs one 2 and one 5. There are far more 2s (${vpFact(nn, 2)}) than 5s (${v}), so the 5s decide: ${v} zeroes.`, `हर अंतिम शून्य के लिए एक 2 और एक 5 चाहिए। 2 (${vpFact(nn, 2)}) की संख्या 5 (${v}) से कहीं अधिक है, इसलिए 5 तय करते हैं: ${v} शून्य।`, `ਹਰ ਅੰਤਲੇ ਸਿਫ਼ਰ ਲਈ ਇੱਕ 2 ਅਤੇ ਇੱਕ 5 ਚਾਹੀਦਾ ਹੈ। 2 (${vpFact(nn, 2)}) ਦੀ ਗਿਣਤੀ 5 (${v}) ਤੋਂ ਕਿਤੇ ਵੱਧ ਹੈ, ਇਸ ਲਈ 5 ਫ਼ੈਸਲਾ ਕਰਦੇ ਹਨ: ${v} ਸਿਫ਼ਰ।`)] : [P(`So the greatest k is ${v}.`, `अतः सबसे बड़ा k = ${v}।`, `ਇਸ ਲਈ ਸਭ ਤੋਂ ਵੱਡਾ k = ${v}।`)])],
+        P(`Quick method: keep dividing by ${pp} and add the quotients — no need to compute ${nn}!.`, `शीघ्र विधि: ${pp} से भाग देते जाएँ और भागफल जोड़ें — ${nn}! निकालने की जरूरत नहीं।`, `ਤੇਜ਼ ਤਰੀਕਾ: ${pp} ਨਾਲ ਭਾਗ ਦਿੰਦੇ ਜਾਓ ਅਤੇ ਭਾਗਫਲ ਜੋੜੋ — ${nn}! ਕੱਢਣ ਦੀ ਲੋੜ ਨਹੀਂ।`),
+        P(`Stop at the first quotient that is 0; do not use only ⌊${nn}/${pp}⌋.`, `पहला भागफल 0 आने पर रुकें; केवल ⌊${nn}/${pp}⌋ पर न रुकें।`, `ਪਹਿਲਾ ਭਾਗਫਲ 0 ਆਉਣ 'ਤੇ ਰੁਕੋ; ਸਿਰਫ਼ ⌊${nn}/${pp}⌋ 'ਤੇ ਨਾ ਰੁਕੋ।`), v);
+    }
+    if (n === 215) {
+      const pp = num(s.prime), N = num(s.n), M = num(s.m); const a = vpFact(N, pp), b = vpFact(M, pp); if (!sameNumber(answer, a - b)) return null;
+      return done(P(`${N}!/${M}! = ${N} × ${N - 1} × … × ${M + 1}, so its exponent of ${pp} is (exponent in ${N}!) − (exponent in ${M}!).`, `${N}!/${M}! = ${N} × ${N - 1} × … × ${M + 1}, इसलिए इसमें ${pp} की घात = (${N}! में घात) − (${M}! में घात)।`, `${N}!/${M}! = ${N} × ${N - 1} × … × ${M + 1}, ਇਸ ਲਈ ਇਸ ਵਿੱਚ ${pp} ਦੀ ਘਾਤ = (${N}! ਵਿੱਚ ਘਾਤ) − (${M}! ਵਿੱਚ ਘਾਤ)।`),
+        [`${N}!: ${sumTxt(legTerms(N, pp))}`, `${M}!: ${sumTxt(legTerms(M, pp))}`, `${a} − ${b} = ${a - b}`], P(`Check by listing the multiples of ${pp} between ${M + 1} and ${N}.`, `${M + 1} और ${N} के बीच ${pp} के गुणज लिखकर जाँचें।`, `${M + 1} ਅਤੇ ${N} ਵਿਚਕਾਰ ${pp} ਦੇ ਗੁਣਜ ਲਿਖ ਕੇ ਜਾਂਚੋ।`), P(`Subtract the two valuations; do not divide ${N} by ${M}.`, `दोनों घातों को घटाएँ; ${N} को ${M} से भाग न दें।`, `ਦੋਵਾਂ ਘਾਤਾਂ ਨੂੰ ਘਟਾਓ; ${N} ਨੂੰ ${M} ਨਾਲ ਭਾਗ ਨਾ ਦਿਓ।`), a - b);
+    }
+    if ((n === 216 || n === 218) && Array.isArray(s.factors)) {
+      const base = num(s.base), N = num(s.n); const f = (s.factors as any[]).map(x => [Number(x[0]), Number(x[1])] as [number, number]);
+      const rows = f.map(([pp, e]) => ({ pp, e, av: vpFact(N, pp), q: Math.floor(vpFact(N, pp) / e) })); const best = Math.min(...rows.map(r => r.q)); if (!sameNumber(answer, best)) return null;
+      const zero = n === 218;
+      return done(zero ? P(`Trailing zeroes of ${N}! in base ${base} = the largest k with ${base}^k dividing ${N}!.`, `आधार ${base} में ${N}! के अंतिम शून्य = सबसे बड़ा k जिसके लिए ${base}^k, ${N}! को विभाजित करे।`, `ਆਧਾਰ ${base} ਵਿੱਚ ${N}! ਦੇ ਅੰਤਲੇ ਸਿਫ਼ਰ = ਸਭ ਤੋਂ ਵੱਡਾ k ਜਿਸ ਲਈ ${base}^k, ${N}! ਨੂੰ ਵੰਡੇ।`)
+                  : P(`Split ${base} into primes; every prime of ${base} must be available in ${N}! often enough. The scarcest prime decides.`, `${base} को अभाज्यों में तोड़ें; ${base} का हर अभाज्य ${N}! में पर्याप्त बार होना चाहिए। सबसे कम उपलब्ध अभाज्य उत्तर तय करता है।`, `${base} ਨੂੰ ਅਭਾਜਾਂ ਵਿੱਚ ਤੋੜੋ; ${base} ਦਾ ਹਰ ਅਭਾਜ ${N}! ਵਿੱਚ ਕਾਫ਼ੀ ਵਾਰ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ। ਸਭ ਤੋਂ ਘੱਟ ਉਪਲਬਧ ਅਭਾਜ ਉੱਤਰ ਤੈਅ ਕਰਦਾ ਹੈ।`),
+        [`${base} = ${f.map(([pp, e]) => `${pp}${sup(e)}`).join(" × ")}`, ...rows.map(r => P(`${r.pp}: available in ${N}! = ${sumTxt(legTerms(N, r.pp))}; each copy of ${base} needs ${r.e} → ⌊${r.av}/${r.e}⌋ = ${r.q}`, `${r.pp}: ${N}! में उपलब्ध = ${sumTxt(legTerms(N, r.pp))}; ${base} की हर प्रति को ${r.e} चाहिए → ⌊${r.av}/${r.e}⌋ = ${r.q}`, `${r.pp}: ${N}! ਵਿੱਚ ਉਪਲਬਧ = ${sumTxt(legTerms(N, r.pp))}; ${base} ਦੀ ਹਰ ਕਾਪੀ ਨੂੰ ${r.e} ਚਾਹੀਦੇ → ⌊${r.av}/${r.e}⌋ = ${r.q}`)), P(`The smaller value is the limit: k = ${best}.`, `छोटा मान सीमा है: k = ${best}।`, `ਛੋਟਾ ਮੁੱਲ ਹੱਦ ਹੈ: k = ${best}।`)],
+        P(`Compute for each prime separately, then take the minimum.`, `हर अभाज्य के लिए अलग-अलग निकालें, फिर न्यूनतम लें।`, `ਹਰ ਅਭਾਜ ਲਈ ਵੱਖ-ਵੱਖ ਕੱਢੋ, ਫਿਰ ਘੱਟੋ-ਘੱਟ ਲਓ।`),
+        P(`Do not add or multiply the per-prime answers — the smallest one limits k.`, `प्रत्येक अभाज्य के उत्तरों को जोड़ें या गुणा न करें — सबसे छोटा k को सीमित करता है।`, `ਹਰ ਅਭਾਜ ਦੇ ਉੱਤਰਾਂ ਨੂੰ ਜੋੜੋ ਜਾਂ ਗੁਣਾ ਨਾ ਕਰੋ — ਸਭ ਤੋਂ ਛੋਟਾ k ਨੂੰ ਸੀਮਿਤ ਕਰਦਾ ਹੈ।`), best);
+    }
+    if (n === 219 && s.target !== undefined) {
+      const pp = num(s.prime), t = num(s.target); const c = num(s.correct); const a = vpFact(c, pp), b = vpFact(c - pp, pp);
+      if (!(a >= t && b < t) || !sameNumber(answer, c)) return null;
+      return done(P(`The exponent of ${pp} in n! only increases when n reaches a multiple of ${pp}, so the least n is a multiple of ${pp}.`, `n! में ${pp} की घात केवल तब बढ़ती है जब n, ${pp} का गुणज बने, इसलिए सबसे छोटा n, ${pp} का गुणज होगा।`, `n! ਵਿੱਚ ${pp} ਦੀ ਘਾਤ ਸਿਰਫ਼ ਉਦੋਂ ਵਧਦੀ ਹੈ ਜਦੋਂ n, ${pp} ਦਾ ਗੁਣਜ ਬਣੇ, ਇਸ ਲਈ ਸਭ ਤੋਂ ਛੋਟਾ n, ${pp} ਦਾ ਗੁਣਜ ਹੋਵੇਗਾ।`),
+        [P(`n = ${c}: ${sumTxt(legTerms(c, pp))} ≥ ${t} ✓`, `n = ${c}: ${sumTxt(legTerms(c, pp))} ≥ ${t} ✓`, `n = ${c}: ${sumTxt(legTerms(c, pp))} ≥ ${t} ✓`), P(`n = ${c - pp} (the previous multiple of ${pp}): ${sumTxt(legTerms(c - pp, pp))} < ${t}, not enough.`, `n = ${c - pp} (${pp} का पिछला गुणज): ${sumTxt(legTerms(c - pp, pp))} < ${t}, पर्याप्त नहीं।`, `n = ${c - pp} (${pp} ਦਾ ਪਿਛਲਾ ਗੁਣਜ): ${sumTxt(legTerms(c - pp, pp))} < ${t}, ਕਾਫ਼ੀ ਨਹੀਂ।`)],
+        P(`Estimate n ≈ ${pp} × ${t} ÷ (1 + 1/${pp} + …), then test the nearest multiples of ${pp}.`, `अनुमान लगाएँ n ≈ ${pp} × ${t} ÷ (1 + 1/${pp} + …), फिर ${pp} के निकटतम गुणज जाँचें।`, `ਅੰਦਾਜ਼ਾ ਲਗਾਓ n ≈ ${pp} × ${t} ÷ (1 + 1/${pp} + …), ਫਿਰ ${pp} ਦੇ ਨੇੜਲੇ ਗੁਣਜ ਜਾਂਚੋ।`),
+        P(`n = ${pp} × ${t} is too small whenever higher powers of ${pp} also contribute.`, `जब ${pp} की ऊँची घातें भी योगदान देती हैं, तब n = ${pp} × ${t} बहुत छोटा होता है।`, `ਜਦੋਂ ${pp} ਦੀਆਂ ਉੱਚੀਆਂ ਘਾਤਾਂ ਵੀ ਯੋਗਦਾਨ ਪਾਉਂਦੀਆਂ ਹਨ, ਤਦ n = ${pp} × ${t} ਬਹੁਤ ਛੋਟਾ ਹੁੰਦਾ ਹੈ।`), c);
+    }
+    if (n === 220 && s.target !== undefined) {
+      const pp = num(s.prime), t = num(s.target); const set: number[] = []; for (let nn = 1; nn <= (t + 2) * pp * 2; nn++) if (vpFact(nn, pp) === t) set.push(nn);
+      const answerNums = (String(answer).match(/\d+/g) ?? []).map(Number); const none = set.length === 0;
+      if (none ? answerNums.length !== 0 && !/No|कोई|ਕੋਈ/i.test(String(answer)) : set.join() !== answerNums.join()) return null;
+      const jump = none ? (() => { for (let nn = pp; nn < 100000; nn += pp) { if (vpFact(nn, pp) > t) return nn; } return 0; })() : 0;
+      return done(P(`The exponent of ${pp} in n! changes only at multiples of ${pp}, and at multiples of higher powers it can jump by more than 1.`, `n! में ${pp} की घात केवल ${pp} के गुणजों पर बदलती है, और ऊँची घातों के गुणजों पर यह 1 से अधिक छलाँग लगा सकती है।`, `n! ਵਿੱਚ ${pp} ਦੀ ਘਾਤ ਸਿਰਫ਼ ${pp} ਦੇ ਗੁਣਜਾਂ 'ਤੇ ਬਦਲਦੀ ਹੈ, ਅਤੇ ਉੱਚੀਆਂ ਘਾਤਾਂ ਦੇ ਗੁਣਜਾਂ 'ਤੇ ਇਹ 1 ਤੋਂ ਵੱਧ ਛਾਲ ਮਾਰ ਸਕਦੀ ਹੈ।`),
+        none ? [P(`Just before the jump, n = ${jump - pp}: exponent ${vpFact(jump - pp, pp)}.`, `छलाँग से ठीक पहले, n = ${jump - pp}: घात ${vpFact(jump - pp, pp)}।`, `ਛਾਲ ਤੋਂ ਠੀਕ ਪਹਿਲਾਂ, n = ${jump - pp}: ਘਾਤ ${vpFact(jump - pp, pp)}।`), P(`At n = ${jump}: exponent ${vpFact(jump, pp)}, which skips ${t}.`, `n = ${jump} पर: घात ${vpFact(jump, pp)}, जो ${t} को छोड़ देती है।`, `n = ${jump} 'ਤੇ: ਘਾਤ ${vpFact(jump, pp)}, ਜੋ ${t} ਨੂੰ ਛੱਡ ਦਿੰਦੀ ਹੈ।`), P(`The exponent never equals ${t}, so no positive integer n works.`, `घात कभी ${t} के बराबर नहीं होती, इसलिए कोई धनात्मक पूर्णांक n काम नहीं करता।`, `ਘਾਤ ਕਦੇ ${t} ਦੇ ਬਰਾਬਰ ਨਹੀਂ ਹੁੰਦੀ, ਇਸ ਲਈ ਕੋਈ ਧਨਾਤਮਕ ਪੂਰਨ ਅੰਕ n ਕੰਮ ਨਹੀਂ ਕਰਦਾ।`)]
+             : [P(`The exponent equals ${t} for n = ${set[0]} to ${set[set.length - 1]}.`, `घात ${t} के बराबर n = ${set[0]} से ${set[set.length - 1]} तक है।`, `ਘਾਤ ${t} ਦੇ ਬਰਾਬਰ n = ${set[0]} ਤੋਂ ${set[set.length - 1]} ਤੱਕ ਹੈ।`)],
+        undefined, P(`Do not assume every target value is reachable — check the jumps.`, `यह न मानें कि हर लक्ष्य मान प्राप्त हो सकता है — छलाँगें जाँचें।`, `ਇਹ ਨਾ ਮੰਨੋ ਕਿ ਹਰ ਟੀਚਾ ਮੁੱਲ ਪ੍ਰਾਪਤ ਹੋ ਸਕਦਾ ਹੈ — ਛਾਲਾਂ ਜਾਂਚੋ।`));
+    }
+    if ((n === 221 || n === 222) && Array.isArray(s.factors)) {
+      const f = (s.factors as any[]).map(x => [Number(x[0]), Number(x[1])] as [number, number]); const T = n === 221 ? num(s.target) : 1;
+      const leastFor = (pp: number, need: number) => { let nn = 0; while (vpFact(nn, pp) < need) nn++; return nn; };
+      const rows = f.map(([pp, e]) => ({ pp, e, need: e * T, ln: leastFor(pp, e * T) })); const res = Math.max(...rows.map(r => r.ln)); if (!sameNumber(answer, res)) return null;
+      const what = n === 221 ? num(s.base) : num(s.integer);
+      return done(P(`For ${n === 221 ? `at least ${T} trailing zeroes in base ${what}, ${what}^${T} must divide n!` : `${what} to divide n!, every prime power in ${what} must fit inside n!`}. Find the least n for each prime and take the largest.`, `${n === 221 ? `आधार ${what} में कम से कम ${T} अंतिम शून्यों के लिए ${what}^${T}, n! को विभाजित करना चाहिए` : `${what} के n! को विभाजित करने के लिए ${what} की हर अभाज्य घात n! में समा जानी चाहिए`}। हर अभाज्य के लिए सबसे छोटा n निकालें और उनमें से सबसे बड़ा लें।`, `${n === 221 ? `ਆਧਾਰ ${what} ਵਿੱਚ ਘੱਟੋ-ਘੱਟ ${T} ਅੰਤਲੇ ਸਿਫ਼ਰਾਂ ਲਈ ${what}^${T}, n! ਨੂੰ ਵੰਡਣਾ ਚਾਹੀਦਾ ਹੈ` : `${what} ਦੇ n! ਨੂੰ ਵੰਡਣ ਲਈ ${what} ਦੀ ਹਰ ਅਭਾਜ ਘਾਤ n! ਵਿੱਚ ਸਮਾ ਜਾਣੀ ਚਾਹੀਦੀ ਹੈ`}। ਹਰ ਅਭਾਜ ਲਈ ਸਭ ਤੋਂ ਛੋਟਾ n ਕੱਢੋ ਅਤੇ ਉਨ੍ਹਾਂ ਵਿੱਚੋਂ ਸਭ ਤੋਂ ਵੱਡਾ ਲਓ।`),
+        [`${what} = ${f.map(([pp, e]) => `${pp}${sup(e)}`).join(" × ")}`, ...rows.map(r => P(`Prime ${r.pp}: need exponent ≥ ${r.need} in n! → least n = ${r.ln}`, `अभाज्य ${r.pp}: n! में घात ≥ ${r.need} चाहिए → सबसे छोटा n = ${r.ln}`, `ਅਭਾਜ ${r.pp}: n! ਵਿੱਚ ਘਾਤ ≥ ${r.need} ਚਾਹੀਦੀ → ਸਭ ਤੋਂ ਛੋਟਾ n = ${r.ln}`)), P(`The largest of these is n = ${res}.`, `इनमें सबसे बड़ा n = ${res} है।`, `ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਸਭ ਤੋਂ ਵੱਡਾ n = ${res} ਹੈ।`)],
+        P(`The biggest prime usually decides — start with it.`, `प्रायः सबसे बड़ा अभाज्य निर्णायक होता है — उसी से शुरू करें।`, `ਆਮ ਤੌਰ 'ਤੇ ਸਭ ਤੋਂ ਵੱਡਾ ਅਭਾਜ ਫ਼ੈਸਲਾਕੁੰਨ ਹੁੰਦਾ ਹੈ — ਉਸੇ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ।`),
+        P(`The answer is the maximum of the per-prime values, not their sum.`, `उत्तर प्रत्येक अभाज्य के मानों का अधिकतम है, योग नहीं।`, `ਉੱਤਰ ਹਰ ਅਭਾਜ ਦੇ ਮੁੱਲਾਂ ਦਾ ਵੱਧ ਤੋਂ ਵੱਧ ਹੈ, ਜੋੜ ਨਹੀਂ।`), res);
+    }
+    if (n === 223 && s.multiplier !== undefined) {
+      const pp = num(s.prime), b = num(s.baseValuation), m = num(s.multiplierValuation), t = num(s.target); const x = (t - b) / m; if (!Number.isInteger(x) || !sameNumber(answer, x)) return null;
+      return done(P(`The exponent of ${pp} in a product is the sum of the exponents; the repeated factor contributes its exponent × x.`, `गुणनफल में ${pp} की घात, घातों का योग होती है; दोहराया गया गुणनखंड अपनी घात × x योगदान देता है।`, `ਗੁਣਨਫਲ ਵਿੱਚ ${pp} ਦੀ ਘਾਤ, ਘਾਤਾਂ ਦਾ ਜੋੜ ਹੁੰਦੀ ਹੈ; ਦੁਹਰਾਇਆ ਗਿਆ ਗੁਣਨਖੰਡ ਆਪਣੀ ਘਾਤ × x ਯੋਗਦਾਨ ਦਿੰਦਾ ਹੈ।`),
+        [P(`${num(s.base)} has ${pp}-exponent ${b}; ${num(s.multiplier)} has ${pp}-exponent ${m}.`, `${num(s.base)} में ${pp} की घात ${b} है; ${num(s.multiplier)} में ${pp} की घात ${m} है।`, `${num(s.base)} ਵਿੱਚ ${pp} ਦੀ ਘਾਤ ${b} ਹੈ; ${num(s.multiplier)} ਵਿੱਚ ${pp} ਦੀ ਘਾਤ ${m} ਹੈ।`), `${b} + ${m}x = ${t}`, `x = (${t} − ${b}) ÷ ${m} = ${x}`], undefined,
+        P(`Subtract the fixed part first, then divide by the exponent of one copy.`, `पहले स्थिर भाग घटाएँ, फिर एक प्रति की घात से भाग दें।`, `ਪਹਿਲਾਂ ਸਥਿਰ ਹਿੱਸਾ ਘਟਾਓ, ਫਿਰ ਇੱਕ ਕਾਪੀ ਦੀ ਘਾਤ ਨਾਲ ਭਾਗ ਦਿਓ।`), x);
+    }
+    if ((n === 224 || n === 225) && Array.isArray(s.baseFactors || s.factors)) {
+      const bf = ((s.baseFactors ?? s.factors) as any[]).map(x => [Number(x[0]), Number(x[1])] as [number, number]);
+      if (n === 224) {
+        const N = num(s.n), M = num(s.m); const rows = bf.map(([pp, e]) => ({ pp, e, a: vpFact(N, pp), b: vpFact(M, pp) })); const res = Math.min(...rows.map(r => Math.floor((r.a - r.b) / r.e))); if (!sameNumber(answer, res)) return null;
+        return done(P(`${N}!/${M}! has exponent (in ${N}!) − (in ${M}!) of each prime. Trailing zeroes are limited by the scarcer of 2 and 5.`, `${N}!/${M}! में हर अभाज्य की घात = (${N}! में) − (${M}! में)। अंतिम शून्य 2 और 5 में से कम उपलब्ध द्वारा सीमित होते हैं।`, `${N}!/${M}! ਵਿੱਚ ਹਰ ਅਭਾਜ ਦੀ ਘਾਤ = (${N}! ਵਿੱਚ) − (${M}! ਵਿੱਚ)। ਅੰਤਲੇ ਸਿਫ਼ਰ 2 ਅਤੇ 5 ਵਿੱਚੋਂ ਘੱਟ ਉਪਲਬਧ ਨਾਲ ਸੀਮਿਤ ਹੁੰਦੇ ਹਨ।`),
+          [...rows.map(r => `${r.pp}: ${r.a} − ${r.b} = ${r.a - r.b}`), P(`Pairs of 2 and 5: min(${rows.map(r => r.a - r.b).join(", ")}) = ${res}.`, `2 और 5 की जोड़ियाँ: न्यूनतम(${rows.map(r => r.a - r.b).join(", ")}) = ${res}।`, `2 ਅਤੇ 5 ਦੀਆਂ ਜੋੜੀਆਂ: ਘੱਟੋ-ਘੱਟ(${rows.map(r => r.a - r.b).join(", ")}) = ${res}।`)], undefined,
+          P(`Do not count zeroes of ${N}! and ${M}! separately and subtract — subtract the exponents of 2 and 5 first.`, `${N}! और ${M}! के शून्य अलग गिनकर न घटाएँ — पहले 2 और 5 की घातें घटाएँ।`, `${N}! ਅਤੇ ${M}! ਦੇ ਸਿਫ਼ਰ ਵੱਖ ਗਿਣ ਕੇ ਨਾ ਘਟਾਓ — ਪਹਿਲਾਂ 2 ਅਤੇ 5 ਦੀਆਂ ਘਾਤਾਂ ਘਟਾਓ।`), res);
+      }
+      const terms = (s.terms as any[]).map(t => ({ c: Number(t.coefficient), e: Number(t.exponent) }));
+      const rows = bf.map(([pp, e]) => ({ pp, e, tot: terms.reduce((a, t) => a + t.e * vpInt(t.c, pp), 0) })).map(r => ({ ...r, g: Math.floor(r.tot / r.e) })); const res = Math.min(...rows.map(r => r.g)); if (!sameNumber(answer, res)) return null;
+      const bb = bf.reduce((t, [pp, e]) => t * pp ** e, 1);
+      return done(P(`Trailing zeroes in base ${bb} = how many full copies of ${bb} = ${bf.map(([pp, e]) => `${pp}${sup(e)}`).join(" × ")} fit into the product. Count each prime from every term, remembering the powers.`, `आधार ${bb} में अंतिम शून्य = गुणनफल में ${bb} = ${bf.map(([pp, e]) => `${pp}${sup(e)}`).join(" × ")} की कितनी पूरी प्रतियाँ समाती हैं। हर पद से हर अभाज्य गिनें, घातों का ध्यान रखें।`, `ਆਧਾਰ ${bb} ਵਿੱਚ ਅੰਤਲੇ ਸਿਫ਼ਰ = ਗੁਣਨਫਲ ਵਿੱਚ ${bb} = ${bf.map(([pp, e]) => `${pp}${sup(e)}`).join(" × ")} ਦੀਆਂ ਕਿੰਨੀਆਂ ਪੂਰੀਆਂ ਕਾਪੀਆਂ ਸਮਾਉਂਦੀਆਂ ਹਨ। ਹਰ ਪਦ ਤੋਂ ਹਰ ਅਭਾਜ ਗਿਣੋ, ਘਾਤਾਂ ਦਾ ਧਿਆਨ ਰੱਖੋ।`),
+        [...terms.map(t => `${t.c}${t.e > 1 ? sup(t.e) : ""}:  ${bf.map(([pp]) => `${pp} → ${t.e * vpInt(t.c, pp)}`).join(",  ")}`),
+         ...rows.map(r => P(`Prime ${r.pp}: total ${r.tot}; each copy of ${bb} needs ${r.e} → ⌊${r.tot}/${r.e}⌋ = ${r.g}`, `अभाज्य ${r.pp}: कुल ${r.tot}; ${bb} की हर प्रति को ${r.e} चाहिए → ⌊${r.tot}/${r.e}⌋ = ${r.g}`, `ਅਭਾਜ ${r.pp}: ਕੁੱਲ ${r.tot}; ${bb} ਦੀ ਹਰ ਕਾਪੀ ਨੂੰ ${r.e} ਚਾਹੀਦੇ → ⌊${r.tot}/${r.e}⌋ = ${r.g}`)),
+         P(`Zeroes = minimum = ${res}.`, `शून्य = न्यूनतम = ${res}।`, `ਸਿਫ਼ਰ = ਘੱਟੋ-ਘੱਟ = ${res}।`)], undefined,
+        P(`Count every prime of the base from every term (for base 10: both the 2s, e.g. from 20 and 4, and the 5s).`, `आधार के हर अभाज्य को हर पद से गिनें (आधार 10 में: 2 भी, जैसे 20 और 4 से, और 5 भी)।`, `ਆਧਾਰ ਦੇ ਹਰ ਅਭਾਜ ਨੂੰ ਹਰ ਪਦ ਤੋਂ ਗਿਣੋ (ਆਧਾਰ 10 ਵਿੱਚ: 2 ਵੀ, ਜਿਵੇਂ 20 ਅਤੇ 4 ਤੋਂ, ਅਤੇ 5 ਵੀ)।`), res);
+    }
+  }
+
+  // ───────────────────────── CP-014: combined conditions over a bounded range ─────────────────────────
+  if (n === 250 && s.digit !== undefined && s.valid && s.divisible && s.hi !== undefined) {
+    const d = num(s.digit), dv = num(s.divisor), hiB = num(s.hi); const valid: number[] = []; for (let b = d + 1; b <= hiB; b++) valid.push(b); const divisible = valid.filter(b => (b + d) % dv === 0);
+    if (valid.join() !== (s.valid as any[]).map(Number).join() || !sameNumber(answer, divisible.length)) return null; const set0 = (xs: number[]) => `{${xs.join(", ")}}`;
+    return done(P(`In base b the numeral (1${d})_b equals b + ${d}. It is valid only if every digit is less than b.`, `आधार b में अंक-संख्या (1${d})_b का मान b + ${d} होता है। यह तभी मान्य है जब हर अंक b से छोटा हो।`, `ਆਧਾਰ b ਵਿੱਚ ਅੰਕ-ਸੰਖਿਆ (1${d})_b ਦਾ ਮੁੱਲ b + ${d} ਹੁੰਦਾ ਹੈ। ਇਹ ਤਦ ਹੀ ਠੀਕ ਹੈ ਜਦੋਂ ਹਰ ਅੰਕ b ਤੋਂ ਛੋਟਾ ਹੋਵੇ।`),
+      [P(`Digit ${d} needs b > ${d}: valid bases = ${set0(valid)}.`, `अंक ${d} के लिए b > ${d}: मान्य आधार = ${set0(valid)}।`, `ਅੰਕ ${d} ਲਈ b > ${d}: ਠੀਕ ਆਧਾਰ = ${set0(valid)}।`), P(`Decimal values b + ${d}: ${valid.map(b => b + d).join(", ")}.`, `दशमलव मान b + ${d}: ${valid.map(b => b + d).join(", ")}।`, `ਦਸ਼ਮਲਵ ਮੁੱਲ b + ${d}: ${valid.map(b => b + d).join(", ")}।`), P(`Divisible by ${dv}: b = ${set0(divisible)} → ${divisible.length}.`, `${dv} से विभाज्य: b = ${set0(divisible)} → ${divisible.length}।`, `${dv} ਨਾਲ ਭਾਜਯ: b = ${set0(divisible)} → ${divisible.length}।`)],
+      P(`First fix the smallest allowed base from the digit, then test divisibility.`, `पहले अंक से न्यूनतम अनुमत आधार तय करें, फिर विभाज्यता जाँचें।`, `ਪਹਿਲਾਂ ਅੰਕ ਤੋਂ ਘੱਟੋ-ਘੱਟ ਮਨਜ਼ੂਰ ਆਧਾਰ ਤੈਅ ਕਰੋ, ਫਿਰ ਭਾਜਯਤਾ ਜਾਂਚੋ।`), P(`A base equal to the digit (b = ${d}) is not valid.`, `अंक के बराबर आधार (b = ${d}) मान्य नहीं है।`, `ਅੰਕ ਦੇ ਬਰਾਬਰ ਆਧਾਰ (b = ${d}) ਠੀਕ ਨਹੀਂ।`), divisible.length);
+  }
+  if (n >= 248 && n <= 253 && (s.lo !== undefined || s.fullPairs) && (s.cubeCandidates || s.squareCandidates || s.squareSet || s.cubeSet || s.hcfSet || s.primeSet || s.powerSet || s.divisorCountSet || s.remainderSet || s.fullPairs)) {
+    const lo0 = s.lo !== undefined ? num(s.lo) : 0, hi0 = s.hi !== undefined ? num(s.hi) : 0; const set = (xs: Array<number | string>) => `{${xs.join(", ")}}`; const nm = P("Condition", "शर्त", "ਸ਼ਰਤ"); const conds: Array<{ t: string; l: Array<number | string> }> = []; const num2 = (xs: any[]) => xs.map(Number);
+    const kindName = String(s.powerKind ?? "") === "CUBE" ? ["perfect cube", "पूर्ण घन", "ਪੂਰਨ ਘਣ"] : ["perfect square", "पूर्ण वर्ग", "ਪੂਰਨ ਵਰਗ"];
+    if (s.fullPairs) {
+      const dv = num(s.divisor), md = num(s.modulus), rm = num(s.remainder);
+      conds.push({ t: P(`5xy divisible by ${dv}`, `5xy, ${dv} से विभाज्य`, `5xy, ${dv} ਨਾਲ ਭਾਜਯ`), l: (s.divisibilityPairs as any[]).map(String).map(z => `(${z[0]},${z[1]})`) });
+      conds.push({ t: P(`5xy leaves remainder ${rm} on division by ${md}`, `5xy को ${md} से भाग देने पर शेष ${rm}`, `5xy ਨੂੰ ${md} ਨਾਲ ਭਾਗ ਦੇਣ 'ਤੇ ਬਾਕੀ ${rm}`), l: (s.remainderPairs as any[]).map(String).map(z => `(${z[0]},${z[1]})`) });
+      const full = (s.fullPairs as any[]).map(String).map(z => `(${z[0]},${z[1]})`); const a0 = conds[0].l.filter(x => conds[1].l.includes(x)); if (a0.join() !== full.join() || !sameNumber(answer, full.length)) return null;
+      return done(P(`Write the number as 500 + 10x + y. Find the digit pairs for each condition separately, then keep the common ones.`, `संख्या को 500 + 10x + y लिखें। हर शर्त के अंक-युग्म अलग-अलग निकालें, फिर उभयनिष्ठ रखें।`, `ਸੰਖਿਆ ਨੂੰ 500 + 10x + y ਲਿਖੋ। ਹਰ ਸ਼ਰਤ ਦੇ ਅੰਕ-ਜੋੜੇ ਵੱਖ-ਵੱਖ ਕੱਢੋ, ਫਿਰ ਸਾਂਝੇ ਰੱਖੋ।`),
+        [...conds.map((c, i) => `${nm} ${i + 1}: ${c.t}  →  ${set(c.l)}`), P(`Common pairs: ${set(full)} → ${full.length}.`, `उभयनिष्ठ युग्म: ${set(full)} → ${full.length}।`, `ਸਾਂਝੇ ਜੋੜੇ: ${set(full)} → ${full.length}।`)],
+        P(`Use the divisibility rule for 8 on the last three digits to list pairs quickly.`, `जोड़ियाँ जल्दी लिखने के लिए अंतिम तीन अंकों पर 8 की विभाज्यता का नियम लगाएँ।`, `ਜੋੜੇ ਜਲਦੀ ਲਿਖਣ ਲਈ ਆਖ਼ਰੀ ਤਿੰਨ ਅੰਕਾਂ 'ਤੇ 8 ਦੀ ਭਾਜਯਤਾ ਦਾ ਨਿਯਮ ਲਗਾਓ।`),
+        P(`(x, y) are ordered digits — (7, 6) and (6, 7) are different pairs.`, `(x, y) क्रमित अंक हैं — (7, 6) और (6, 7) भिन्न युग्म हैं।`, `(x, y) ਕ੍ਰਮਵਾਰ ਅੰਕ ਹਨ — (7, 6) ਅਤੇ (6, 7) ਵੱਖਰੇ ਜੋੜੇ ਹਨ।`));
+    }
+    if (s.divisorCandidates) conds.push({ t: P(`n has exactly ${num(s.tau)} positive divisors`, `n के ठीक ${num(s.tau)} धनात्मक भाजक हैं`, `n ਦੇ ਠੀਕ ${num(s.tau)} ਧਨਾਤਮਕ ਭਾਜਕ ਹਨ`), l: num2(s.divisorCandidates as any[]) });
+    if (s.cubeCandidates) conds.push({ t: P(`perfect cube`, `पूर्ण घन`, `ਪੂਰਨ ਘਣ`), l: num2(s.cubeCandidates as any[]) });
+    if (s.squareCandidates) conds.push({ t: P(`perfect square`, `पूर्ण वर्ग`, `ਪੂਰਨ ਵਰਗ`), l: num2(s.squareCandidates as any[]) });
+    if (s.squareSet) conds.push({ t: P(`perfect square`, `पूर्ण वर्ग`, `ਪੂਰਨ ਵਰਗ`), l: num2(s.squareSet as any[]) });
+    if (s.cubeSet) conds.push({ t: P(`perfect cube`, `पूर्ण घन`, `ਪੂਰਨ ਘਣ`), l: num2(s.cubeSet as any[]) });
+    if (s.powerSet) conds.push({ t: P(`${kindName[0]}`, kindName[1], kindName[2]), l: num2(s.powerSet as any[]) });
+    if (s.hcfSet) conds.push({ t: `${HCF}(n, ${num(s.anchor)}) = ${num(s.hcf)}`, l: num2(s.hcfSet as any[]) });
+    if (s.primeSet) { const sh = num(s.shift); conds.push({ t: P(`${sh >= 0 ? `n + ${sh}` : `n − ${-sh}`} is prime`, `${sh >= 0 ? `n + ${sh}` : `n − ${-sh}`} अभाज्य है`, `${sh >= 0 ? `n + ${sh}` : `n − ${-sh}`} ਅਭਾਜ ਹੈ`), l: num2(s.primeSet as any[]) }); }
+    if (s.divisorCountSet) conds.push({ t: P(`n has exactly ${num(s.divisorCount)} positive divisors`, `n के ठीक ${num(s.divisorCount)} धनात्मक भाजक हैं`, `n ਦੇ ਠੀਕ ${num(s.divisorCount)} ਧਨਾਤਮਕ ਭਾਜਕ ਹਨ`), l: num2(s.divisorCountSet as any[]) });
+    if (s.remainderSet) conds.push({ t: P(`n leaves remainder ${num(s.remainder)} on division by ${num(s.modulus)}`, `n को ${num(s.modulus)} से भाग देने पर शेष ${num(s.remainder)}`, `n ਨੂੰ ${num(s.modulus)} ਨਾਲ ਭਾਗ ਦੇਣ 'ਤੇ ਬਾਕੀ ${num(s.remainder)}`), l: num2(s.remainderSet as any[]) });
+    // recompute the survivors from the first listed condition onwards and compare with the state
+    const survivors = conds.map(c => c.l as number[]).reduce((a, b) => a.filter(x => b.includes(x))); const given = s.full ? num2(s.full as any[]) : survivors; if (survivors.join() !== given.join()) return null;
+    const first = given[0], last = given[given.length - 1]; const ans = String(answer);
+    const kindAns = given.length === 1 ? (sameNumber(ans, first) ? "ONE" : "") : /\{/.test(ans) ? "SET" : sameNumber(ans, first) ? "LEAST" : sameNumber(ans, last) ? "GREATEST" : sameNumber(ans, given.length) ? "COUNT" : "";
+    if (!kindAns) return null; const resText = kindAns === "SET" ? set(given) : kindAns === "COUNT" ? String(given.length) : kindAns === "LEAST" ? String(first) : kindAns === "GREATEST" ? String(last) : String(first);
+    if (kindAns === "SET" && digitsOf(ans).join() !== given.join()) return null;
+    return done(P(`Apply each condition on its own over ${lo0} ≤ n ≤ ${hi0}, then keep only the numbers that satisfy all of them.`, `${lo0} ≤ n ≤ ${hi0} में हर शर्त अलग-अलग लगाएँ, फिर केवल वे संख्याएँ रखें जो सभी शर्तें पूरी करती हैं।`, `${lo0} ≤ n ≤ ${hi0} ਵਿੱਚ ਹਰ ਸ਼ਰਤ ਵੱਖ-ਵੱਖ ਲਾਓ, ਫਿਰ ਸਿਰਫ਼ ਉਹ ਸੰਖਿਆਵਾਂ ਰੱਖੋ ਜੋ ਸਾਰੀਆਂ ਸ਼ਰਤਾਂ ਪੂਰੀਆਂ ਕਰਦੀਆਂ ਹਨ।`),
+      [...conds.map((c, i) => `${nm} ${i + 1}: ${c.t}  →  ${set(c.l)}`), P(`Common to all: ${set(given)}${kindAns === "LEAST" ? `; the least is ${first}` : kindAns === "GREATEST" ? `; the greatest is ${last}` : kindAns === "COUNT" ? ` → ${given.length} numbers` : kindAns === "ONE" ? `, so n = ${first}` : ""}.`, `सभी में उभयनिष्ठ: ${set(given)}${kindAns === "LEAST" ? `; सबसे छोटा ${first}` : kindAns === "GREATEST" ? `; सबसे बड़ा ${last}` : kindAns === "COUNT" ? ` → ${given.length} संख्याएँ` : kindAns === "ONE" ? `, अतः n = ${first}` : ""}।`, `ਸਭ ਵਿੱਚ ਸਾਂਝੇ: ${set(given)}${kindAns === "LEAST" ? `; ਸਭ ਤੋਂ ਛੋਟਾ ${first}` : kindAns === "GREATEST" ? `; ਸਭ ਤੋਂ ਵੱਡਾ ${last}` : kindAns === "COUNT" ? ` → ${given.length} ਸੰਖਿਆਵਾਂ` : kindAns === "ONE" ? `, ਇਸ ਲਈ n = ${first}` : ""}।`)],
+      P(`Start with the condition that leaves the fewest numbers (usually a perfect power or an HCF), then test the others only on those.`, `जो शर्त सबसे कम संख्याएँ छोड़ती है (प्रायः पूर्ण घात या HCF) उससे शुरू करें, फिर बाकी शर्तें केवल उन पर जाँचें।`, `ਜੋ ਸ਼ਰਤ ਸਭ ਤੋਂ ਘੱਟ ਸੰਖਿਆਵਾਂ ਛੱਡਦੀ ਹੈ (ਆਮ ਤੌਰ 'ਤੇ ਪੂਰਨ ਘਾਤ ਜਾਂ HCF) ਉਸ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ, ਫਿਰ ਬਾਕੀ ਸ਼ਰਤਾਂ ਸਿਰਫ਼ ਉਨ੍ਹਾਂ 'ਤੇ ਜਾਂਚੋ।`),
+      P(`A number that fits only some of the conditions is not an answer; read ${kindAns === "LEAST" ? "'least'" : kindAns === "GREATEST" ? "'greatest'" : "the question"} carefully after filtering.`, `जो संख्या केवल कुछ शर्तें पूरी करे वह उत्तर नहीं; छानने के बाद प्रश्न को ध्यान से पढ़ें।`, `ਜੋ ਸੰਖਿਆ ਸਿਰਫ਼ ਕੁਝ ਸ਼ਰਤਾਂ ਪੂਰੀਆਂ ਕਰੇ ਉਹ ਉੱਤਰ ਨਹੀਂ; ਛਾਣਨ ਤੋਂ ਬਾਅਦ ਸਵਾਲ ਧਿਆਨ ਨਾਲ ਪੜ੍ਹੋ।`));
+  }
+  if (n >= 248 && n <= 253 && s.lo !== undefined) {
+    const lo = num(s.lo), hi = num(s.hi); const range: number[] = []; for (let x = lo; x <= hi; x++) range.push(x);
+    const isPrime = (m: number) => m > 1 && fac(m).length === 1 && fac(m)[0][1] === 1; const set = (xs: number[]) => `{${xs.join(", ")}}`;
+    const inter = (...ls: number[][]) => ls.reduce((a, b) => a.filter(x => b.includes(x)));
+    const both = P(`Apply each condition on its own over the whole range, then keep only the numbers that satisfy all of them.`, `पूरी सीमा में हर शर्त अलग-अलग लगाएँ, फिर केवल वे संख्याएँ रखें जो सभी शर्तें पूरी करती हैं।`, `ਪੂਰੀ ਹੱਦ ਵਿੱਚ ਹਰ ਸ਼ਰਤ ਵੱਖ-ਵੱਖ ਲਾਓ, ਫਿਰ ਸਿਰਫ਼ ਉਹ ਸੰਖਿਆਵਾਂ ਰੱਖੋ ਜੋ ਸਾਰੀਆਂ ਸ਼ਰਤਾਂ ਪੂਰੀਆਂ ਕਰਦੀਆਂ ਹਨ।`);
+    const nm = P("Condition", "शर्त", "ਸ਼ਰਤ");
+    if ((n === 248 || n === 252) && s.anchor !== undefined) {
+      const A = num(s.anchor), h = num(s.hcf), sh = num(s.shift); const c1 = range.filter(x => gcd(x, A) === h); const c2 = range.filter(x => isPrime(x + sh)); const lists = [c1, c2]; let extra: number[] | null = null;
+      if (n === 252) { const m = num(s.modulus), r = num(s.remainder); extra = range.filter(x => x % m === r); lists.push(extra); }
+      const full = inter(...lists); if (full.length !== 1 || !sameNumber(answer, full[0])) return null;
+      const primeTxt = sh >= 0 ? `n + ${sh}` : `n − ${-sh}`;
+      return done(both, [`${nm} 1:  ${HCF}(n, ${A}) = ${h}  →  ${set(c1)}`, `${nm} 2:  ${primeTxt} ${P("is prime", "अभाज्य है", "ਅਭਾਜ ਹੈ")}  →  ${set(c2)}`, ...(extra ? [`${nm} 3:  n ≡ ${num(s.remainder)} (${P("remainder when divided by", "शेष जब भाग दें", "ਬਾਕੀ ਜਦੋਂ ਭਾਗ ਦਿਓ")} ${num(s.modulus)})  →  ${set(extra)}`] : []), P(`Common to all: ${set(full)}, so n = ${full[0]}.`, `सभी में उभयनिष्ठ: ${set(full)}, अतः n = ${full[0]}।`, `ਸਭ ਵਿੱਚ ਸਾਂਝਾ: ${set(full)}, ਇਸ ਲਈ n = ${full[0]}।`),
+        P(`Check: HCF(${full[0]}, ${A}) = ${gcd(full[0], A)} and ${full[0] + sh} is prime.`, `जाँच: HCF(${full[0]}, ${A}) = ${gcd(full[0], A)} और ${full[0] + sh} अभाज्य है।`, `ਜਾਂਚ: HCF(${full[0]}, ${A}) = ${gcd(full[0], A)} ਅਤੇ ${full[0] + sh} ਅਭਾਜ ਹੈ।`)],
+        P(`List the numbers with the strictest condition first (the HCF one), then test the rest.`, `सबसे कड़ी शर्त (HCF वाली) की संख्याएँ पहले लिखें, फिर शेष शर्तें जाँचें।`, `ਸਭ ਤੋਂ ਸਖ਼ਤ ਸ਼ਰਤ (HCF ਵਾਲੀ) ਦੀਆਂ ਸੰਖਿਆਵਾਂ ਪਹਿਲਾਂ ਲਿਖੋ, ਫਿਰ ਬਾਕੀ ਸ਼ਰਤਾਂ ਜਾਂਚੋ।`),
+        P(`One condition alone leaves several candidates; the answer must pass every condition.`, `एक शर्त अकेली कई उम्मीदवार छोड़ती है; उत्तर को हर शर्त पूरी करनी होगी।`, `ਇੱਕ ਸ਼ਰਤ ਇਕੱਲੀ ਕਈ ਉਮੀਦਵਾਰ ਛੱਡਦੀ ਹੈ; ਉੱਤਰ ਨੂੰ ਹਰ ਸ਼ਰਤ ਪੂਰੀ ਕਰਨੀ ਪਵੇਗੀ।`));
+    }
+    if ((n === 249 || n === 251 || n === 253) && s.modulus !== undefined) {
+      const m = num(s.modulus), r = num(s.remainder); const kk = n === 249 ? 2 : n === 251 ? 3 : 2; const pw = range.filter(x => { const root = Math.round(Math.pow(x, 1 / kk)); return root ** kk === x; });
+      const rem = range.filter(x => ((x % m) + m) % m === r); const full = inter(pw, rem);
+      const pwName: [string, string, string] = kk === 3 ? ["perfect cubes", "पूर्ण घन", "ਪੂਰਨ ਘਣ"] : ["perfect squares", "पूर्ण वर्ग", "ਪੂਰਨ ਵਰਗ"];
+      const body = [`${nm} 1:  ${P(pwName[0], pwName[1], pwName[2])}  →  ${set(pw)}`, `${nm} 2:  n ≡ ${r} (${P("remainder when divided by", "शेष जब भाग दें", "ਬਾਕੀ ਜਦੋਂ ਭਾਗ ਦਿਓ")} ${m})  →  ${set(rem)}`];
+      if (n === 249) { if (full.length < 1 || !sameNumber(answer, full[0])) return null; body.push(P(`Common: ${set(full)}; the least is ${full[0]}.`, `उभयनिष्ठ: ${set(full)}; सबसे छोटा ${full[0]} है।`, `ਸਾਂਝੇ: ${set(full)}; ਸਭ ਤੋਂ ਛੋਟਾ ${full[0]} ਹੈ।`)); }
+      else if (n === 251) { const cls = full.length === 0 ? 0 : full.length === 1 ? 1 : 2; const ans = String(answer); const okAns = cls === 0 ? /NO_SOL|No solution|कोई हल नहीं|ਕੋਈ ਹੱਲ ਨਹੀਂ/i.test(ans) : cls === 1 ? /ONE_SOL|one solution|ठीक एक|एक हल|ਠੀਕ ਇੱਕ|ਇੱਕ ਹੱਲ/i.test(ans) : /MULTIPLE|More than one|एक से अधिक|ਇੱਕ ਤੋਂ ਵੱਧ/i.test(ans); if (!okAns) return null;
+        body.push(P(`Common to both: ${set(full)} → ${full.length === 0 ? "no solution" : full.length === 1 ? "exactly one solution" : "more than one solution"}.`, `दोनों में उभयनिष्ठ: ${set(full)} → ${full.length === 0 ? "कोई हल नहीं" : full.length === 1 ? "ठीक एक हल" : "एक से अधिक हल"}।`, `ਦੋਵਾਂ ਵਿੱਚ ਸਾਂਝੇ: ${set(full)} → ${full.length === 0 ? "ਕੋਈ ਹੱਲ ਨਹੀਂ" : full.length === 1 ? "ਠੀਕ ਇੱਕ ਹੱਲ" : "ਇੱਕ ਤੋਂ ਵੱਧ ਹੱਲ"}।`)); }
+      else { const got = (String(answer).match(/\d+/g) ?? []).map(Number); if (got.join() !== full.join()) return null; body.push(P(`Common to both: ${set(full)}.`, `दोनों में उभयनिष्ठ: ${set(full)}।`, `ਦੋਵਾਂ ਵਿੱਚ ਸਾਂਝੇ: ${set(full)}।`)); }
+      return done(both, body, P(`Write the ${pwName[0]} first (there are few of them), then test the remainder condition only on those.`, `पहले ${pwName[1]} लिखें (ये कम होते हैं), फिर शेष वाली शर्त केवल उन्हीं पर जाँचें।`, `ਪਹਿਲਾਂ ${pwName[2]} ਲਿਖੋ (ਇਹ ਘੱਟ ਹੁੰਦੇ ਹਨ), ਫਿਰ ਬਾਕੀ ਵਾਲੀ ਸ਼ਰਤ ਸਿਰਫ਼ ਉਨ੍ਹਾਂ 'ਤੇ ਜਾਂਚੋ।`),
+        P(`A number that fits only one condition is not enough.`, `जो संख्या केवल एक शर्त पर खरी उतरे, वह पर्याप्त नहीं।`, `ਜੋ ਸੰਖਿਆ ਸਿਰਫ਼ ਇੱਕ ਸ਼ਰਤ 'ਤੇ ਖਰੀ ਉਤਰੇ, ਉਹ ਕਾਫ਼ੀ ਨਹੀਂ।`));
+    }
+    if (n === 248 && s.digit !== undefined && s.target !== undefined) {
+      const d = num(s.digit), dv = num(s.divisor), tg = num(s.target); const valid = range.filter(b => b > d); const ok = valid.filter(b => (b + d) % dv === 0); if (ok.join() !== (s.b as any[]).filter((b: any) => valid.includes(Number(b))).map(Number).join() && ok.length !== 1) return null; if (ok.length !== 1 || ok[0] !== tg || !sameNumber(answer, tg)) return null;
+      return done(P(`In base b the numeral (1${d})_b equals b + ${d}, and it is valid only if b > ${d}.`, `आधार b में (1${d})_b का मान b + ${d} है, और यह तभी मान्य है जब b > ${d}।`, `ਆਧਾਰ b ਵਿੱਚ (1${d})_b ਦਾ ਮੁੱਲ b + ${d} ਹੈ, ਅਤੇ ਇਹ ਤਦ ਹੀ ਠੀਕ ਹੈ ਜਦੋਂ b > ${d}।`),
+        [P(`Valid bases: ${set(valid)}.`, `मान्य आधार: ${set(valid)}।`, `ਠੀਕ ਆਧਾਰ: ${set(valid)}।`), P(`b + ${d} must be a multiple of ${dv}: ${valid.map(b => `${b + d}`).join(", ")} → divisible: b = ${set(ok)}.`, `b + ${d}, ${dv} का गुणज होना चाहिए: ${valid.map(b => `${b + d}`).join(", ")} → विभाज्य: b = ${set(ok)}।`, `b + ${d}, ${dv} ਦਾ ਗੁਣਜ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ: ${valid.map(b => `${b + d}`).join(", ")} → ਭਾਜਯ: b = ${set(ok)}।`), `b = ${tg}`],
+        P(`Fix the smallest valid base from the digit, then test b + ${d}.`, `अंक से न्यूनतम मान्य आधार तय करें, फिर b + ${d} जाँचें।`, `ਅੰਕ ਤੋਂ ਘੱਟੋ-ਘੱਟ ਠੀਕ ਆਧਾਰ ਤੈਅ ਕਰੋ, ਫਿਰ b + ${d} ਜਾਂਚੋ।`), P(`A base not larger than the digit is invalid.`, `अंक से बड़ा न होने वाला आधार अमान्य है।`, `ਅੰਕ ਤੋਂ ਵੱਡਾ ਨਾ ਹੋਣ ਵਾਲਾ ਆਧਾਰ ਗਲਤ ਹੈ।`), tg);
+    }
+    if (n === 250 && s.digit !== undefined) {
+      const d = num(s.digit), dv = num(s.divisor); const valid: number[] = range.filter(b => b > d); const divisible = valid.filter(b => (b + d) % dv === 0); if (!sameNumber(answer, divisible.length)) return null;
+      return done(P(`In base b the numeral (1${d})_b equals b + ${d}. It is valid only if every digit is less than b.`, `आधार b में अंक-संख्या (1${d})_b का मान b + ${d} होता है। यह तभी मान्य है जब हर अंक b से छोटा हो।`, `ਆਧਾਰ b ਵਿੱਚ ਅੰਕ-ਸੰਖਿਆ (1${d})_b ਦਾ ਮੁੱਲ b + ${d} ਹੁੰਦਾ ਹੈ। ਇਹ ਤਦ ਹੀ ਠੀਕ ਹੈ ਜਦੋਂ ਹਰ ਅੰਕ b ਤੋਂ ਛੋਟਾ ਹੋਵੇ।`),
+        [P(`Digit ${d} needs b > ${d}: valid bases = ${set(valid)}.`, `अंक ${d} के लिए b > ${d}: मान्य आधार = ${set(valid)}।`, `ਅੰਕ ${d} ਲਈ b > ${d}: ਠੀਕ ਆਧਾਰ = ${set(valid)}।`), P(`Decimal values b + ${d}: ${valid.map(b => `${b + d}`).join(", ")}.`, `दशमलव मान b + ${d}: ${valid.map(b => `${b + d}`).join(", ")}।`, `ਦਸ਼ਮਲਵ ਮੁੱਲ b + ${d}: ${valid.map(b => `${b + d}`).join(", ")}।`), P(`Divisible by ${dv}: b = ${set(divisible)} → ${divisible.length}.`, `${dv} से विभाज्य: b = ${set(divisible)} → ${divisible.length}।`, `${dv} ਨਾਲ ਭਾਜਯ: b = ${set(divisible)} → ${divisible.length}।`)],
+        P(`First fix the smallest allowed base from the largest digit, then test divisibility.`, `पहले सबसे बड़े अंक से न्यूनतम अनुमत आधार तय करें, फिर विभाज्यता जाँचें।`, `ਪਹਿਲਾਂ ਸਭ ਤੋਂ ਵੱਡੇ ਅੰਕ ਤੋਂ ਘੱਟੋ-ਘੱਟ ਮਨਜ਼ੂਰ ਆਧਾਰ ਤੈਅ ਕਰੋ, ਫਿਰ ਭਾਜਯਤਾ ਜਾਂਚੋ।`),
+        P(`A base equal to the digit (b = ${d}) is not valid.`, `अंक के बराबर आधार (b = ${d}) मान्य नहीं है।`, `ਅੰਕ ਦੇ ਬਰਾਬਰ ਆਧਾਰ (b = ${d}) ਠੀਕ ਨਹੀਂ।`), divisible.length);
+    }
+  }
   const metricVal = (f: Array<[number, number]>, kind: string) => kind === "TOTAL_DIVISORS" ? f.reduce((t, [, e]) => t * (e + 1), 1)
     : kind === "ODD_DIVISORS" ? f.filter(([pp]) => pp !== 2).reduce((t, [, e]) => t * (e + 1), 1)
     : kind === "SQUARE_DIVISORS" ? f.reduce((t, [, e]) => t * (Math.floor(e / 2) + 1), 1)

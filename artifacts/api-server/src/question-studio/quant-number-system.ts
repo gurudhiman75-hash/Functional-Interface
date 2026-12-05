@@ -70,6 +70,34 @@ function normalizeQuestion(source: any, packageId: string, cpId: string, languag
     runtimeMode: "QUESTION_STUDIO_ACTIVE", questionStudioDiscoverable: true,
     traceability: { ...source.traceability, sourceRuntimeLifecycle: source.lifecycle, sourceReviewStatus: source.reviewStatus } };
 }
+
+// Internal answer-class labels must never reach learners; show readable text in the learner's language.
+const ENUM_LABELS: Record<string, [string, string, string]> = {
+  NO_INTEGER_ROOT: ["No integer root", "कोई पूर्णांक मूल नहीं", "ਕੋਈ ਪੂਰਨ ਅੰਕ ਮੂਲ ਨਹੀਂ"],
+  NO_SOLUTION: ["No solution", "कोई हल नहीं", "ਕੋਈ ਹੱਲ ਨਹੀਂ"],
+  ONE_SOLUTION: ["Exactly one solution", "ठीक एक हल", "ਠੀਕ ਇੱਕ ਹੱਲ"],
+  MULTIPLE_SOLUTIONS: ["More than one solution", "एक से अधिक हल", "ਇੱਕ ਤੋਂ ਵੱਧ ਹੱਲ"],
+  INDETERMINATE: ["Cannot be determined", "निर्धारित नहीं किया जा सकता", "ਤੈਅ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ"],
+  CANNOT_BE_DETERMINED: ["Cannot be determined", "निर्धारित नहीं किया जा सकता", "ਤੈਅ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ"],
+  ALL_VALUES: ["Every value in the range", "सीमा का प्रत्येक मान", "ਹੱਦ ਦਾ ਹਰ ਮੁੱਲ"],
+};
+export function humanizeNumberSystemLabels(text: unknown, language: string): any {
+  if (typeof text !== "string") return text;
+  const idx = language === "hi" ? 1 : language === "pa" ? 2 : 0;
+  return text.replace(/\b(NO_INTEGER_ROOT|NO_SOLUTION|ONE_SOLUTION|MULTIPLE_SOLUTIONS|INDETERMINATE|CANNOT_BE_DETERMINED|ALL_VALUES)\b/g, (m) => ENUM_LABELS[m]![idx]);
+}
+/** Delivery-layer finish for questions that arrive straight from a checkpoint provider. */
+function finalizeDelivered(question: Record<string, any>, language: string) {
+  const composed = composeNumberSystemExplanation({ qlId: String(question.qlId), language: language as "en" | "hi" | "pa", answer: String(question.answer), state: question.sourceMathematicalState, stem: String(question.stem ?? question.text ?? "") });
+  const h = (v: unknown) => humanizeNumberSystemLabels(v, language);
+  const out: Record<string, any> = { ...question, text: h(question.text), stem: h(question.stem), answer: h(question.answer), canonicalAnswer: h(question.canonicalAnswer ?? question.answer), options: Array.isArray(question.options) ? question.options.map(h) : question.options };
+  if (composed) {
+    const lines = [composed.concept, ...composed.steps, composed.shortcut, composed.trap, h(composed.answerLine)].filter(Boolean) as string[];
+    out.explanation = lines.join("\n");
+    out.richExplanation = { coreConcept: composed.concept, stepByStep: composed.steps, examSpeedMethod: composed.shortcut, commonTraps: composed.trap ? [composed.trap] : [], finalAnswer: h(composed.answerLine) };
+  }
+  return out;
+}
 export async function generateNumberSystemEngineBatch(request: QuestionStudioGenerationRequest): Promise<QuestionStudioGenerationResult | null> {
   const matches = /^NUM-/i.test(request.packageId ?? "") || /^NUM-/i.test(request.canonicalProblemId ?? "") || /^NUM-/i.test(request.questionLanguageId ?? "")
     || /^num[ -]/i.test(request.patternId ?? "") || /^(number system|numbers|number theory)$/i.test(request.subtopic ?? request.topic ?? "");
@@ -104,11 +132,11 @@ export async function generateNumberSystemEngineBatch(request: QuestionStudioGen
       const input = {questionLanguageId: qlId, seed: numericSeed, locale: language === "hi" ? "hi-IN" : "pa-IN"} as any;
       if (cpNumber === 1 || language === "en" && [3,4].includes(cpNumber)) {
         const result = await generateNum001EngineBatch({...request, packageId: "NUM-001", canonicalProblemId: cp, questionLanguageId: qlId, seed, count: 1, difficulty: undefined});
-        questions.push({...result!.questions[0], sourceMathematicalState: (result!.questionPackages as any[])[0].hiddenState, qlId, permanentQlId: qlId, questionLanguageId: qlId, canonicalProblemId: cp, checkpointId: cp, stem: result!.questions[0].stem ?? result!.questions[0].text});
+        questions.push(finalizeDelivered({...result!.questions[0], sourceMathematicalState: (result!.questionPackages as any[])[0].hiddenState, qlId, permanentQlId: qlId, questionLanguageId: qlId, canonicalProblemId: cp, checkpointId: cp, stem: result!.questions[0].stem ?? result!.questions[0].text}, language));
       } else if (cpNumber >= 8) {
         const provider = checkpointProviders[cpNumber]!;
         const result = await provider({...request, packageId: "NUM-002", canonicalProblemId: cp, questionLanguageId: qlId, seed, count: 1, difficulty: undefined});
-        questions.push({...result.questions[0], sourceMathematicalState: result.questions[0].proceduralLogic ?? result.questionPackages[0].hiddenState, qlId, permanentQlId: qlId, questionLanguageId: qlId, canonicalProblemId: cp, checkpointId: cp, stem: result.questions[0].stem ?? result.questions[0].text});
+        questions.push(finalizeDelivered({...result.questions[0], sourceMathematicalState: result.questions[0].proceduralLogic ?? result.questionPackages[0].hiddenState, qlId, permanentQlId: qlId, questionLanguageId: qlId, canonicalProblemId: cp, checkpointId: cp, stem: result.questions[0].stem ?? result.questions[0].text}, language));
       } else {
         let source: any;
         if (cpNumber === 2) source = language === "en" ? runNumCp002PermanentPipeline(input) : runNumCp002LocalizedFinalPipeline(input);
