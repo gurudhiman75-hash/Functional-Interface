@@ -35,16 +35,17 @@ export const NUMBER_SYSTEM_FINAL_CHECKPOINT_ALLOCATIONS = Object.freeze([
   Object.freeze({ cpId: "NUM-CP-012", packageId: "NUM-002", title: "Perfect Squares, Cubes and General Perfect Powers", firstQlNumber: 226, lastQlNumber: 236, permanentQlCount: 11, frozenSolveModeCount: 11, authorityRoute: "NUM-002/NUM-CP-012/permanent-allocation.ts" }),
   Object.freeze({ cpId: "NUM-CP-013", packageId: "NUM-002", title: "Positional Bases and Numeral Conversion", firstQlNumber: 237, lastQlNumber: 247, permanentQlCount: 11, frozenSolveModeCount: 11, authorityRoute: "NUM-002/NUM-CP-013/permanent-allocation.ts" }),
   Object.freeze({ cpId: "NUM-CP-014", packageId: "NUM-002", title: "Mixed Inverse, Optimisation and Number-Theory Synthesis", firstQlNumber: 248, lastQlNumber: 253, permanentQlCount: 6, frozenSolveModeCount: 6, authorityRoute: "NUM-002/NUM-CP-014/permanent-allocation.ts" }),
+  Object.freeze({ cpId: "NUM-CP-015", packageId: "NUM-002", title: "Counting, Series and Digit-Usage Applications", firstQlNumber: 254, lastQlNumber: 259, permanentQlCount: 6, frozenSolveModeCount: 6, authorityRoute: "question-studio-integration" }),
 ] as const satisfies readonly NumberSystemFinalCheckpointAllocation[]);
 
 export const NUMBER_SYSTEM_FINAL_PERMANENT_QL_RANGE = Object.freeze({
   first: 1,
-  last: 253,
-  count: 253,
+  last: 259,
+  count: 259,
 } as const);
 
-export const NUMBER_SYSTEM_FINAL_NEXT_PERMANENT_QL_NUMBER = 254 as const;
-export const NUMBER_SYSTEM_FINAL_CHECKPOINT_COUNT = 14 as const;
+export const NUMBER_SYSTEM_FINAL_NEXT_PERMANENT_QL_NUMBER = 260 as const;
+export const NUMBER_SYSTEM_FINAL_CHECKPOINT_COUNT = 15 as const;
 
 export function formatNumberSystemQlId(number: number) {
   return `NUM-QL-${String(number).padStart(3, "0")}` as const;

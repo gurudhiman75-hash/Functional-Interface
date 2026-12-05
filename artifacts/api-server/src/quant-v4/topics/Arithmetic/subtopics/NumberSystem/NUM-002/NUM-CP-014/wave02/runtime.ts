@@ -274,7 +274,7 @@ function p010(seed: number): NumCp014Wave02Package {
     { PERFECT_POWER: s.residue, REMAINDER: s.cubes }, answer,
     { PERFECT_POWER: noCube, REMAINDER: noRemainder });
   return finish({ checkpointId: "NUM-CP-014", temporaryPrototypeId: "NUM-CP014-PROT-010", seed, answerSemantic: "SOLUTION_CLASS",
-    stem: `How many-solution class applies to integers n from ${s.lo} to ${s.hi} that are perfect cubes and satisfy n ≡ ${s.remainder} (mod ${s.modulus})?`,
+    stem: `Among integers n from ${s.lo} to ${s.hi}, how many are perfect cubes with n ≡ ${s.remainder} (mod ${s.modulus})? Choose the option that describes the solutions.`,
     canonicalAnswer: answer, hiddenState: Object.freeze({ ...s, mode: answer }), ablation,
     explanation: Object.freeze({ standard: "FULL_DERIVATION_AND_EXAM_SHORTCUT_V1",
       fullDerivation: Object.freeze([

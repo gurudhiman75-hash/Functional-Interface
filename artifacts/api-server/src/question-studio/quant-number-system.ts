@@ -19,6 +19,7 @@ import { generateNumCp010QuestionStudioBatch } from "../quant-v4/topics/Arithmet
 import { generateNumCp011QuestionStudioBatch } from "../quant-v4/topics/Arithmetic/subtopics/NumberSystem/NUM-002/NUM-CP-011/question-studio-integration";
 import { generateNumCp012QuestionStudioBatch } from "../quant-v4/topics/Arithmetic/subtopics/NumberSystem/NUM-002/NUM-CP-012/question-studio-integration";
 import { generateNumCp013QuestionStudioBatch } from "../quant-v4/topics/Arithmetic/subtopics/NumberSystem/NUM-002/NUM-CP-013/question-studio-integration";
+import { generateNumCp015QuestionStudioBatch } from "../quant-v4/topics/Arithmetic/subtopics/NumberSystem/NUM-002/NUM-CP-015/question-studio-integration";
 import { generateNumCp014QuestionStudioBatch } from "../quant-v4/topics/Arithmetic/subtopics/NumberSystem/NUM-002/NUM-CP-014/question-studio-integration";
 
 const locks = { lifecycleStage: "REVIEW_ONLY", reviewSurfaceRequired: true, manualApprovalRequired: true,
@@ -79,6 +80,7 @@ const ENUM_LABELS: Record<string, [string, string, string]> = {
   MULTIPLE_SOLUTIONS: ["More than one solution", "एक से अधिक हल", "ਇੱਕ ਤੋਂ ਵੱਧ ਹੱਲ"],
   INDETERMINATE: ["Cannot be determined", "निर्धारित नहीं किया जा सकता", "ਤੈਅ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ"],
   CANNOT_BE_DETERMINED: ["Cannot be determined", "निर्धारित नहीं किया जा सकता", "ਤੈਅ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ"],
+  CANNOT_DETERMINE: ["Cannot be determined", "निर्धारित नहीं किया जा सकता", "ਤੈਅ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ"],
   ALL_VALUES: ["Every value in the range", "सीमा का प्रत्येक मान", "ਹੱਦ ਦਾ ਹਰ ਮੁੱਲ"],
   PRIME: ["Prime", "अभाज्य", "ਅਭਾਜ"],
   COMPOSITE: ["Composite", "संयोज्य", "ਸੰਯੁਕਤ"],
@@ -89,7 +91,7 @@ const ENUM_LABELS: Record<string, [string, string, string]> = {
 export function humanizeNumberSystemLabels(text: unknown, language: string): any {
   if (typeof text !== "string") return text;
   const idx = language === "hi" ? 1 : language === "pa" ? 2 : 0;
-  return text.replace(/\b(NO_INTEGER_ROOT|NO_SOLUTION|ONE_SOLUTION|MULTIPLE_SOLUTIONS|INDETERMINATE|CANNOT_BE_DETERMINED|ALL_VALUES|PRIME|COMPOSITE|NEITHER|UNIT|EQUAL)\b/g, (m) => ENUM_LABELS[m]![idx]);
+  return text.replace(/\bin decimal\b/g, idx === 1 ? "दशमलव में" : idx === 2 ? "ਦਸ਼ਮਲਵ ਵਿੱਚ" : "in decimal").replace(/\b(NO_INTEGER_ROOT|NO_SOLUTION|ONE_SOLUTION|MULTIPLE_SOLUTIONS|INDETERMINATE|CANNOT_BE_DETERMINED|CANNOT_DETERMINE|ALL_VALUES|PRIME|COMPOSITE|NEITHER|UNIT|EQUAL)\b/g, (m) => ENUM_LABELS[m]![idx]);
 }
 /** Delivery-layer finish for questions that arrive straight from a checkpoint provider. */
 function finalizeDelivered(question: Record<string, any>, language: string) {
@@ -172,4 +174,5 @@ const checkpointProviders: Record<number, (request: any) => Promise<any>> = {
   12: generateNumCp012QuestionStudioBatch,
   13: generateNumCp013QuestionStudioBatch,
   14: generateNumCp014QuestionStudioBatch,
+  15: generateNumCp015QuestionStudioBatch as any,
 };

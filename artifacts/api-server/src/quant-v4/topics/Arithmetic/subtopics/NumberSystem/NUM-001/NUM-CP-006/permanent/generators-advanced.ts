@@ -317,7 +317,9 @@ export function generateQl096(seed: number): NumCp006GeneratedContent {
   const h = gcd(a, b);
   const L = lcm(a, b);
   const product = a * b;
-  const mode = rng.int(0, 3);
+  // "divisible by 1" is vacuous: when HCF is 1 the weak-statement case becomes the HCF + LCM case.
+  const rawMode = rng.int(0, 3);
+  const mode = rawMode === 3 && h === 1n ? 2 : rawMode;
   let statementI: string;
   let statementII: string;
   let correct: string;

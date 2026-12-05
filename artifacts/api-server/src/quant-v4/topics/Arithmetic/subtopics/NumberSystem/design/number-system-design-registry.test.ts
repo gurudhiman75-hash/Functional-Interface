@@ -22,16 +22,16 @@ const equal = (actual: unknown, expected: unknown, message: string): void => {
 };
 
 const expectedCpIds = Array.from(
-  { length: 14 },
+  { length: 15 },
   (_unused, index) => `NUM-CP-${String(index + 1).padStart(3, "0")}`,
 );
 
 const cpIds = NUMBER_SYSTEM_CHECKPOINT_DESIGNS.map((checkpoint) => checkpoint.cpId);
-equal(NUMBER_SYSTEM_CHECKPOINT_DESIGNS.length, 14, "checkpoint blueprint count");
-equal(NUMBER_SYSTEM_FINAL_CHECKPOINT_COUNT, 14, "final checkpoint count");
+equal(NUMBER_SYSTEM_CHECKPOINT_DESIGNS.length, 15, "checkpoint blueprint count");
+equal(NUMBER_SYSTEM_FINAL_CHECKPOINT_COUNT, 15, "final checkpoint count");
 equal(JSON.stringify(cpIds), JSON.stringify(expectedCpIds), "continuous CP identity");
 equal(new Set(cpIds).size, cpIds.length, "unique CP identity");
-equal(new Set(NUMBER_SYSTEM_CHECKPOINT_DESIGNS.map((checkpoint) => checkpoint.title)).size, 14, "unique checkpoint titles");
+equal(new Set(NUMBER_SYSTEM_CHECKPOINT_DESIGNS.map((checkpoint) => checkpoint.title)).size, 15, "unique checkpoint titles");
 
 for (const [index, checkpoint] of NUMBER_SYSTEM_CHECKPOINT_DESIGNS.entries()) {
   const expectedPackage = index < 6 ? "NUM-001" : "NUM-002";
@@ -77,12 +77,12 @@ function visit(cpId: NumberSystemCpId): void {
   visited.add(cpId);
 }
 for (const cpId of cpIds) visit(cpId);
-equal(visited.size, 14, "dependency graph coverage");
+equal(visited.size, 15, "dependency graph coverage");
 
 // The design objects remain the mathematical blueprint. Live implementation
 // status/ranges are governed by the final allocation authority, which supersedes
 // historical discovery-status fields retained inside the blueprint file.
-equal(NUMBER_SYSTEM_FINAL_CHECKPOINT_ALLOCATIONS.length, 14, "final permanent checkpoint count");
+equal(NUMBER_SYSTEM_FINAL_CHECKPOINT_ALLOCATIONS.length, 15, "final permanent checkpoint count");
 const finalByCp = new Map(NUMBER_SYSTEM_FINAL_CHECKPOINT_ALLOCATIONS.map((entry) => [entry.cpId, entry]));
 for (const checkpoint of NUMBER_SYSTEM_CHECKPOINT_DESIGNS) {
   const finalAllocation = finalByCp.get(checkpoint.cpId);
@@ -94,9 +94,9 @@ for (const checkpoint of NUMBER_SYSTEM_CHECKPOINT_DESIGNS) {
 }
 
 equal(NUMBER_SYSTEM_FINAL_PERMANENT_QL_RANGE.first, 1, "final chapter first QL");
-equal(NUMBER_SYSTEM_FINAL_PERMANENT_QL_RANGE.last, 253, "final chapter last QL");
-equal(NUMBER_SYSTEM_FINAL_PERMANENT_QL_RANGE.count, 253, "final chapter QL count");
-equal(NUMBER_SYSTEM_FINAL_NEXT_PERMANENT_QL_NUMBER, 254, "next permanent QL number");
+equal(NUMBER_SYSTEM_FINAL_PERMANENT_QL_RANGE.last, 259, "final chapter last QL");
+equal(NUMBER_SYSTEM_FINAL_PERMANENT_QL_RANGE.count, 259, "final chapter QL count");
+equal(NUMBER_SYSTEM_FINAL_NEXT_PERMANENT_QL_NUMBER, 260, "next permanent QL number");
 
 let nextExpected = 1;
 for (const allocation of NUMBER_SYSTEM_FINAL_CHECKPOINT_ALLOCATIONS) {
@@ -104,7 +104,7 @@ for (const allocation of NUMBER_SYSTEM_FINAL_CHECKPOINT_ALLOCATIONS) {
   equal(allocation.lastQlNumber - allocation.firstQlNumber + 1, allocation.permanentQlCount, `${allocation.cpId}: range/count drift`);
   nextExpected = allocation.lastQlNumber + 1;
 }
-equal(nextExpected, 254, "contiguous final ledger endpoint");
+equal(nextExpected, 260, "contiguous final ledger endpoint");
 
 const cp014 = checkpointById.get("NUM-CP-014");
 ok(cp014, "missing CP-014");

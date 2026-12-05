@@ -19,13 +19,14 @@ const LANGUAGE_BY_CP = Object.freeze({
   "NUM-CP-012": "en/hi/pa",
   "NUM-CP-013": "en/hi/pa",
   "NUM-CP-014": "en/hi/pa",
+  "NUM-CP-015": "en/hi/pa",
 } as const);
 
 /**
  * Backward-compatible live allocation registry.
  *
  * Allocation maturity is deliberately separate from product activation. All
- * fourteen CPs own permanent identities, but this registry does not authorize
+ * fifteen CPs own permanent identities, but this registry does not authorize
  * Question Bank writes, scored tests, mocks or public publication.
  */
 export const NUMBER_SYSTEM_COMPLETED_CHECKPOINT_ALLOCATIONS = Object.freeze(
