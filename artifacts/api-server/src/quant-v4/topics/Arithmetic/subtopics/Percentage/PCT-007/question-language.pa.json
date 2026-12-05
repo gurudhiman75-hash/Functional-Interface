@@ -2,203 +2,203 @@
   "PCT-CP-001": {
     "families": {
       "PCT-QL-001": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ {baseValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਖਰਚ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਬਚਤ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਕਲਰਕ ਦੀ ਮਾਸਿਕ ਆਮਦਨ ₹{baseValue} ਹੈ ਅਤੇ ਉਹ ਉਸ ਦਾ {percentageRate}% ਖਰਚ ਕਰਦਾ ਹੈ। ਬੱਚਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-002": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ {baseValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਖਰਚ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਬਚਤ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਅਧਿਆਪਕ ਦੀ ਮਾਸਿਕ ਆਮਦਨ ₹{baseValue} ਹੈ ਅਤੇ ਉਹ ਉਸ ਦਾ {percentageRate}% ਖਰਚ ਕਰਦਾ ਹੈ। ਬੱਚਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-003": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ {baseValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਖਰਚ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਬਚਤ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਦਰਜ਼ੀ ਦੀ ਮਾਸਿਕ ਆਮਦਨ ₹{baseValue} ਹੈ ਅਤੇ ਉਹ ਉਸ ਦਾ {percentageRate}% ਖਰਚ ਕਰਦਾ ਹੈ। ਬੱਚਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-004": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ {baseValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਖਰਚ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਬਚਤ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਡਰਾਈਵਰ ਦੀ ਮਾਸਿਕ ਆਮਦਨ ₹{baseValue} ਹੈ ਅਤੇ ਉਹ ਉਸ ਦਾ {percentageRate}% ਖਰਚ ਕਰਦਾ ਹੈ। ਬੱਚਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-005": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ {baseValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਖਰਚ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਬਚਤ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਦੀ ਮਾਸਿਕ ਆਮਦਨ ₹{baseValue} ਹੈ ਅਤੇ ਉਹ ਉਸ ਦਾ {percentageRate}% ਖਰਚ ਕਰਦਾ ਹੈ। ਬੱਚਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-006": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ {baseValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਖਰਚ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਬਚਤ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਨਰਸ ਦੀ ਮਾਸਿਕ ਆਮਦਨ ₹{baseValue} ਹੈ ਅਤੇ ਉਹ ਉਸ ਦਾ {percentageRate}% ਖਰਚ ਕਰਦੀ ਹੈ। ਬੱਚਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-007": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ {baseValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਖਰਚ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਬਚਤ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਇਲੈਕਟ੍ਰੀਸ਼ੀਅਨ ਦੀ ਮਾਸਿਕ ਆਮਦਨ ₹{baseValue} ਹੈ ਅਤੇ ਉਹ ਉਸ ਦਾ {percentageRate}% ਖਰਚ ਕਰਦਾ ਹੈ। ਬੱਚਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-008": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ {baseValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਖਰਚ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਬਚਤ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਸਕੂਲ ਕਰਮਚਾਰੀ ਦੀ ਮਾਸਿਕ ਆਮਦਨ ₹{baseValue} ਹੈ ਅਤੇ ਉਹ ਉਸ ਦਾ {percentageRate}% ਖਰਚ ਕਰਦਾ ਹੈ। ਬੱਚਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-009": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ {baseValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਖਰਚ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਬਚਤ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਕਿਸਾਨ ਦੀ ਮਾਸਿਕ ਆਮਦਨ ₹{baseValue} ਹੈ ਅਤੇ ਉਹ ਉਸ ਦਾ {percentageRate}% ਖਰਚ ਕਰਦਾ ਹੈ। ਬੱਚਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-010": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ {baseValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਖਰਚ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਬਚਤ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਟਿਊਟਰ ਦੀ ਮਾਸਿਕ ਆਮਦਨ ₹{baseValue} ਹੈ ਅਤੇ ਉਹ ਉਸ ਦਾ {percentageRate}% ਖਰਚ ਕਰਦਾ ਹੈ। ਬੱਚਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-011": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ {baseValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਬਚਾਇਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਖਰਚ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਕਲਰਕ ਦੀ ਮਾਸਿਕ ਆਮਦਨ ₹{baseValue} ਹੈ ਅਤੇ ਉਹ ਉਸ ਦਾ {percentageRate}% ਬਚਾਉਂਦਾ ਹੈ। ਖਰਚ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-012": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ {baseValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਬਚਾਇਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਖਰਚ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਅਧਿਆਪਕ ਦੀ ਮਾਸਿਕ ਆਮਦਨ ₹{baseValue} ਹੈ ਅਤੇ ਉਹ ਉਸ ਦਾ {percentageRate}% ਬਚਾਉਂਦਾ ਹੈ। ਖਰਚ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-013": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ {baseValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਬਚਾਇਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਖਰਚ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਦਰਜ਼ੀ ਦੀ ਮਾਸਿਕ ਆਮਦਨ ₹{baseValue} ਹੈ ਅਤੇ ਉਹ ਉਸ ਦਾ {percentageRate}% ਬਚਾਉਂਦਾ ਹੈ। ਖਰਚ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-014": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ {baseValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਬਚਾਇਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਖਰਚ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਡਰਾਈਵਰ ਦੀ ਮਾਸਿਕ ਆਮਦਨ ₹{baseValue} ਹੈ ਅਤੇ ਉਹ ਉਸ ਦਾ {percentageRate}% ਬਚਾਉਂਦਾ ਹੈ। ਖਰਚ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-015": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ {baseValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਬਚਾਇਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਖਰਚ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਦੀ ਮਾਸਿਕ ਆਮਦਨ ₹{baseValue} ਹੈ ਅਤੇ ਉਹ ਉਸ ਦਾ {percentageRate}% ਬਚਾਉਂਦਾ ਹੈ। ਖਰਚ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-016": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ {baseValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਬਚਾਇਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਖਰਚ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਨਰਸ ਦੀ ਮਾਸਿਕ ਆਮਦਨ ₹{baseValue} ਹੈ ਅਤੇ ਉਹ ਉਸ ਦਾ {percentageRate}% ਬਚਾਉਂਦੀ ਹੈ। ਖਰਚ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-017": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ {baseValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਬਚਾਇਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਖਰਚ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਇਲੈਕਟ੍ਰੀਸ਼ੀਅਨ ਦੀ ਮਾਸਿਕ ਆਮਦਨ ₹{baseValue} ਹੈ ਅਤੇ ਉਹ ਉਸ ਦਾ {percentageRate}% ਬਚਾਉਂਦਾ ਹੈ। ਖਰਚ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-018": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ {baseValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਬਚਾਇਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਖਰਚ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਸਕੂਲ ਕਰਮਚਾਰੀ ਦੀ ਮਾਸਿਕ ਆਮਦਨ ₹{baseValue} ਹੈ ਅਤੇ ਉਹ ਉਸ ਦਾ {percentageRate}% ਬਚਾਉਂਦਾ ਹੈ। ਖਰਚ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-019": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ {baseValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਬਚਾਇਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਖਰਚ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਕਿਸਾਨ ਦੀ ਮਾਸਿਕ ਆਮਦਨ ₹{baseValue} ਹੈ ਅਤੇ ਉਹ ਉਸ ਦਾ {percentageRate}% ਬਚਾਉਂਦਾ ਹੈ। ਖਰਚ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-020": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ {baseValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਬਚਾਇਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਖਰਚ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਟਿਊਟਰ ਦੀ ਮਾਸਿਕ ਆਮਦਨ ₹{baseValue} ਹੈ ਅਤੇ ਉਹ ਉਸ ਦਾ {percentageRate}% ਬਚਾਉਂਦਾ ਹੈ। ਖਰਚ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-021": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਬਚਾਇਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਬਚਤ {value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਕਲਰਕ ਆਪਣੀ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਬਚਾਉਂਦਾ ਹੈ। ਜੇ ਬੱਚਤ ₹{value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-022": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਬਚਾਇਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਬਚਤ {value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਅਧਿਆਪਕ ਆਪਣੀ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਬਚਾਉਂਦਾ ਹੈ। ਜੇ ਬੱਚਤ ₹{value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-023": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਬਚਾਇਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਬਚਤ {value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਦਰਜ਼ੀ ਆਪਣੀ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਬਚਾਉਂਦਾ ਹੈ। ਜੇ ਬੱਚਤ ₹{value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-024": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਬਚਾਇਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਬਚਤ {value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਡਰਾਈਵਰ ਆਪਣੀ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਬਚਾਉਂਦਾ ਹੈ। ਜੇ ਬੱਚਤ ₹{value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-025": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਬਚਾਇਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਬਚਤ {value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਆਪਣੀ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਬਚਾਉਂਦਾ ਹੈ। ਜੇ ਬੱਚਤ ₹{value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-026": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਬਚਾਇਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਬਚਤ {value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਨਰਸ ਆਪਣੀ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਬਚਾਉਂਦੀ ਹੈ। ਜੇ ਬੱਚਤ ₹{value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-027": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਬਚਾਇਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਬਚਤ {value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਇਲੈਕਟ੍ਰੀਸ਼ੀਅਨ ਆਪਣੀ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਬਚਾਉਂਦਾ ਹੈ। ਜੇ ਬੱਚਤ ₹{value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-028": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਬਚਾਇਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਬਚਤ {value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਸਕੂਲ ਕਰਮਚਾਰੀ ਆਪਣੀ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਬਚਾਉਂਦਾ ਹੈ। ਜੇ ਬੱਚਤ ₹{value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-029": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਬਚਾਇਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਬਚਤ {value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਕਿਸਾਨ ਆਪਣੀ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਬਚਾਉਂਦਾ ਹੈ। ਜੇ ਬੱਚਤ ₹{value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-030": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਬਚਾਇਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਬਚਤ {value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਟਿਊਟਰ ਆਪਣੀ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਬਚਾਉਂਦਾ ਹੈ। ਜੇ ਬੱਚਤ ₹{value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-031": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਖਰਚ ਹੁੰਦਾ ਹੈ ਅਤੇ ਖਰਚ {value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਕਲਰਕ ਆਪਣੀ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਖਰਚ ਕਰਦਾ ਹੈ। ਜੇ ਖਰਚ ₹{value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-032": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਖਰਚ ਹੁੰਦਾ ਹੈ ਅਤੇ ਖਰਚ {value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਅਧਿਆਪਕ ਆਪਣੀ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਖਰਚ ਕਰਦਾ ਹੈ। ਜੇ ਖਰਚ ₹{value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-033": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਖਰਚ ਹੁੰਦਾ ਹੈ ਅਤੇ ਖਰਚ {value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਦਰਜ਼ੀ ਆਪਣੀ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਖਰਚ ਕਰਦਾ ਹੈ। ਜੇ ਖਰਚ ₹{value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-034": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਖਰਚ ਹੁੰਦਾ ਹੈ ਅਤੇ ਖਰਚ {value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਡਰਾਈਵਰ ਆਪਣੀ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਖਰਚ ਕਰਦਾ ਹੈ। ਜੇ ਖਰਚ ₹{value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-035": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਖਰਚ ਹੁੰਦਾ ਹੈ ਅਤੇ ਖਰਚ {value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਆਪਣੀ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਖਰਚ ਕਰਦਾ ਹੈ। ਜੇ ਖਰਚ ₹{value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-036": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਖਰਚ ਹੁੰਦਾ ਹੈ ਅਤੇ ਖਰਚ {value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਨਰਸ ਆਪਣੀ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਖਰਚ ਕਰਦੀ ਹੈ। ਜੇ ਖਰਚ ₹{value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-037": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਖਰਚ ਹੁੰਦਾ ਹੈ ਅਤੇ ਖਰਚ {value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਇਲੈਕਟ੍ਰੀਸ਼ੀਅਨ ਆਪਣੀ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਖਰਚ ਕਰਦਾ ਹੈ। ਜੇ ਖਰਚ ₹{value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-038": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਖਰਚ ਹੁੰਦਾ ਹੈ ਅਤੇ ਖਰਚ {value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਸਕੂਲ ਕਰਮਚਾਰੀ ਆਪਣੀ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਖਰਚ ਕਰਦਾ ਹੈ। ਜੇ ਖਰਚ ₹{value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-039": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਖਰਚ ਹੁੰਦਾ ਹੈ ਅਤੇ ਖਰਚ {value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਕਿਸਾਨ ਆਪਣੀ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਖਰਚ ਕਰਦਾ ਹੈ। ਜੇ ਖਰਚ ₹{value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-040": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਖਰਚ ਹੁੰਦਾ ਹੈ ਅਤੇ ਖਰਚ {value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਟਿਊਟਰ ਆਪਣੀ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਖਰਚ ਕਰਦਾ ਹੈ। ਜੇ ਖਰਚ ₹{value1} ਹੈ, ਤਾਂ ਆਮਦਨ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-041": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਹਿੱਸਾ ਬਚਤ ਹੈ ਅਤੇ ਬਚਤ {value1} ਹੈ, ਤਾਂ ਖਰਚ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਕਲਰਕ ਆਪਣੀ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਬਚਾਉਂਦਾ ਹੈ। ਜੇ ਬੱਚਤ ₹{value1} ਹੈ, ਤਾਂ ਖਰਚ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-042": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਹਿੱਸਾ ਬਚਤ ਹੈ ਅਤੇ ਬਚਤ {value1} ਹੈ, ਤਾਂ ਖਰਚ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਅਧਿਆਪਕ ਆਪਣੀ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਬਚਾਉਂਦਾ ਹੈ। ਜੇ ਬੱਚਤ ₹{value1} ਹੈ, ਤਾਂ ਖਰਚ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-043": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਹਿੱਸਾ ਬਚਤ ਹੈ ਅਤੇ ਬਚਤ {value1} ਹੈ, ਤਾਂ ਖਰਚ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਦਰਜ਼ੀ ਆਪਣੀ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਬਚਾਉਂਦਾ ਹੈ। ਜੇ ਬੱਚਤ ₹{value1} ਹੈ, ਤਾਂ ਖਰਚ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-044": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਹਿੱਸਾ ਬਚਤ ਹੈ ਅਤੇ ਬਚਤ {value1} ਹੈ, ਤਾਂ ਖਰਚ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਡਰਾਈਵਰ ਆਪਣੀ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਬਚਾਉਂਦਾ ਹੈ। ਜੇ ਬੱਚਤ ₹{value1} ਹੈ, ਤਾਂ ਖਰਚ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-045": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਹਿੱਸਾ ਬਚਤ ਹੈ ਅਤੇ ਬਚਤ {value1} ਹੈ, ਤਾਂ ਖਰਚ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਆਪਣੀ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਬਚਾਉਂਦਾ ਹੈ। ਜੇ ਬੱਚਤ ₹{value1} ਹੈ, ਤਾਂ ਖਰਚ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-046": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਹਿੱਸਾ ਬਚਤ ਹੈ ਅਤੇ ਬਚਤ {value1} ਹੈ, ਤਾਂ ਖਰਚ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਨਰਸ ਆਪਣੀ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਬਚਾਉਂਦੀ ਹੈ। ਜੇ ਬੱਚਤ ₹{value1} ਹੈ, ਤਾਂ ਖਰਚ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-047": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਹਿੱਸਾ ਬਚਤ ਹੈ ਅਤੇ ਬਚਤ {value1} ਹੈ, ਤਾਂ ਖਰਚ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਇਲੈਕਟ੍ਰੀਸ਼ੀਅਨ ਆਪਣੀ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਬਚਾਉਂਦਾ ਹੈ। ਜੇ ਬੱਚਤ ₹{value1} ਹੈ, ਤਾਂ ਖਰਚ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-048": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਹਿੱਸਾ ਬਚਤ ਹੈ ਅਤੇ ਬਚਤ {value1} ਹੈ, ਤਾਂ ਖਰਚ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਸਕੂਲ ਕਰਮਚਾਰੀ ਆਪਣੀ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਬਚਾਉਂਦਾ ਹੈ। ਜੇ ਬੱਚਤ ₹{value1} ਹੈ, ਤਾਂ ਖਰਚ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-049": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਹਿੱਸਾ ਬਚਤ ਹੈ ਅਤੇ ਬਚਤ {value1} ਹੈ, ਤਾਂ ਖਰਚ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਕਿਸਾਨ ਆਪਣੀ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਬਚਾਉਂਦਾ ਹੈ। ਜੇ ਬੱਚਤ ₹{value1} ਹੈ, ਤਾਂ ਖਰਚ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-050": {
-        "template": "ਜੇ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਹਿੱਸਾ ਬਚਤ ਹੈ ਅਤੇ ਬਚਤ {value1} ਹੈ, ਤਾਂ ਖਰਚ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਟਿਊਟਰ ਆਪਣੀ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% ਬਚਾਉਂਦਾ ਹੈ। ਜੇ ਬੱਚਤ ₹{value1} ਹੈ, ਤਾਂ ਖਰਚ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       }
     }
@@ -206,203 +206,203 @@
   "PCT-CP-002": {
     "families": {
       "PCT-QL-051": {
-        "template": "ਜੇ ਕੁੱਲ ਅੰਕ {totalMarks} ਹਨ ਅਤੇ ਪ੍ਰਾਪਤ ਅੰਕ {percentageRate}% ਹਨ, ਤਾਂ ਪ੍ਰਾਪਤ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਸਕੂਲੀ ਪ੍ਰੀਖਿਆ ਵਿੱਚ {totalMarks} ਅੰਕਾਂ ਵਿੱਚੋਂ {percentageRate}% ਅੰਕ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ। ਪ੍ਰਾਪਤ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-052": {
-        "template": "ਜੇ ਕੁੱਲ ਅੰਕ {totalMarks} ਹਨ ਅਤੇ ਪ੍ਰਾਪਤ ਅੰਕ {percentageRate}% ਹਨ, ਤਾਂ ਪ੍ਰਾਪਤ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਬੋਰਡ ਪ੍ਰੀਖਿਆ ਵਿੱਚ {totalMarks} ਅੰਕਾਂ ਵਿੱਚੋਂ {percentageRate}% ਅੰਕ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ। ਪ੍ਰਾਪਤ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-053": {
-        "template": "ਜੇ ਕੁੱਲ ਅੰਕ {totalMarks} ਹਨ ਅਤੇ ਪ੍ਰਾਪਤ ਅੰਕ {percentageRate}% ਹਨ, ਤਾਂ ਪ੍ਰਾਪਤ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਭਰਤੀ ਪ੍ਰੀਖਿਆ ਵਿੱਚ {totalMarks} ਅੰਕਾਂ ਵਿੱਚੋਂ {percentageRate}% ਅੰਕ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ। ਪ੍ਰਾਪਤ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-054": {
-        "template": "ਜੇ ਕੁੱਲ ਅੰਕ {totalMarks} ਹਨ ਅਤੇ ਪ੍ਰਾਪਤ ਅੰਕ {percentageRate}% ਹਨ, ਤਾਂ ਪ੍ਰਾਪਤ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਵਜ਼ੀਫ਼ਾ ਪ੍ਰੀਖਿਆ ਵਿੱਚ {totalMarks} ਅੰਕਾਂ ਵਿੱਚੋਂ {percentageRate}% ਅੰਕ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ। ਪ੍ਰਾਪਤ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-055": {
-        "template": "ਜੇ ਕੁੱਲ ਅੰਕ {totalMarks} ਹਨ ਅਤੇ ਪ੍ਰਾਪਤ ਅੰਕ {percentageRate}% ਹਨ, ਤਾਂ ਪ੍ਰਾਪਤ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਯੋਗਤਾ ਪ੍ਰੀਖਿਆ ਵਿੱਚ {totalMarks} ਅੰਕਾਂ ਵਿੱਚੋਂ {percentageRate}% ਅੰਕ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ। ਪ੍ਰਾਪਤ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-056": {
-        "template": "ਜੇ ਕੁੱਲ ਅੰਕ {totalMarks} ਹਨ ਅਤੇ ਪ੍ਰਾਪਤ ਅੰਕ {percentageRate}% ਹਨ, ਤਾਂ ਪ੍ਰਾਪਤ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਦਾਖ਼ਲਾ ਪ੍ਰੀਖਿਆ ਵਿੱਚ {totalMarks} ਅੰਕਾਂ ਵਿੱਚੋਂ {percentageRate}% ਅੰਕ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ। ਪ੍ਰਾਪਤ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-057": {
-        "template": "ਜੇ ਕੁੱਲ ਅੰਕ {totalMarks} ਹਨ ਅਤੇ ਪ੍ਰਾਪਤ ਅੰਕ {percentageRate}% ਹਨ, ਤਾਂ ਪ੍ਰਾਪਤ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਲਿਖਤੀ ਪ੍ਰੀਖਿਆ ਵਿੱਚ {totalMarks} ਅੰਕਾਂ ਵਿੱਚੋਂ {percentageRate}% ਅੰਕ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ। ਪ੍ਰਾਪਤ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-058": {
-        "template": "ਜੇ ਕੁੱਲ ਅੰਕ {totalMarks} ਹਨ ਅਤੇ ਪ੍ਰਾਪਤ ਅੰਕ {percentageRate}% ਹਨ, ਤਾਂ ਪ੍ਰਾਪਤ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਜਮਾਤੀ ਟੈਸਟ ਵਿੱਚ {totalMarks} ਅੰਕਾਂ ਵਿੱਚੋਂ {percentageRate}% ਅੰਕ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ। ਪ੍ਰਾਪਤ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-059": {
-        "template": "ਜੇ ਕੁੱਲ ਅੰਕ {totalMarks} ਹਨ ਅਤੇ ਪ੍ਰਾਪਤ ਅੰਕ {percentageRate}% ਹਨ, ਤਾਂ ਪ੍ਰਾਪਤ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਮੁਕਾਬਲਾ ਪ੍ਰੀਖਿਆ ਵਿੱਚ {totalMarks} ਅੰਕਾਂ ਵਿੱਚੋਂ {percentageRate}% ਅੰਕ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ। ਪ੍ਰਾਪਤ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-060": {
-        "template": "ਜੇ ਕੁੱਲ ਅੰਕ {totalMarks} ਹਨ ਅਤੇ ਪ੍ਰਾਪਤ ਅੰਕ {percentageRate}% ਹਨ, ਤਾਂ ਪ੍ਰਾਪਤ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਸਕ੍ਰੀਨਿੰਗ ਟੈਸਟ ਵਿੱਚ {totalMarks} ਅੰਕਾਂ ਵਿੱਚੋਂ {percentageRate}% ਅੰਕ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ। ਪ੍ਰਾਪਤ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-061": {
-        "template": "ਜੇ ਪ੍ਰਾਪਤ ਅੰਕ {marksObtained} ਹਨ ਅਤੇ ਉਹ ਕੁੱਲ ਅੰਕਾਂ ਦੇ {percentageRate}% ਹਨ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਸਕੂਲੀ ਪ੍ਰੀਖਿਆ ਵਿੱਚ {marksObtained} ਅੰਕ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ, ਜੋ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {percentageRate}% ਹੈ। ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-062": {
-        "template": "ਜੇ ਪ੍ਰਾਪਤ ਅੰਕ {marksObtained} ਹਨ ਅਤੇ ਉਹ ਕੁੱਲ ਅੰਕਾਂ ਦੇ {percentageRate}% ਹਨ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਬੋਰਡ ਪ੍ਰੀਖਿਆ ਵਿੱਚ {marksObtained} ਅੰਕ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ, ਜੋ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {percentageRate}% ਹੈ। ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-063": {
-        "template": "ਜੇ ਪ੍ਰਾਪਤ ਅੰਕ {marksObtained} ਹਨ ਅਤੇ ਉਹ ਕੁੱਲ ਅੰਕਾਂ ਦੇ {percentageRate}% ਹਨ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਭਰਤੀ ਪ੍ਰੀਖਿਆ ਵਿੱਚ {marksObtained} ਅੰਕ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ, ਜੋ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {percentageRate}% ਹੈ। ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-064": {
-        "template": "ਜੇ ਪ੍ਰਾਪਤ ਅੰਕ {marksObtained} ਹਨ ਅਤੇ ਉਹ ਕੁੱਲ ਅੰਕਾਂ ਦੇ {percentageRate}% ਹਨ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਵਜ਼ੀਫ਼ਾ ਪ੍ਰੀਖਿਆ ਵਿੱਚ {marksObtained} ਅੰਕ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ, ਜੋ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {percentageRate}% ਹੈ। ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-065": {
-        "template": "ਜੇ ਪ੍ਰਾਪਤ ਅੰਕ {marksObtained} ਹਨ ਅਤੇ ਉਹ ਕੁੱਲ ਅੰਕਾਂ ਦੇ {percentageRate}% ਹਨ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਯੋਗਤਾ ਪ੍ਰੀਖਿਆ ਵਿੱਚ {marksObtained} ਅੰਕ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ, ਜੋ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {percentageRate}% ਹੈ। ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-066": {
-        "template": "ਜੇ ਪ੍ਰਾਪਤ ਅੰਕ {marksObtained} ਹਨ ਅਤੇ ਉਹ ਕੁੱਲ ਅੰਕਾਂ ਦੇ {percentageRate}% ਹਨ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਦਾਖ਼ਲਾ ਪ੍ਰੀਖਿਆ ਵਿੱਚ {marksObtained} ਅੰਕ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ, ਜੋ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {percentageRate}% ਹੈ। ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-067": {
-        "template": "ਜੇ ਪ੍ਰਾਪਤ ਅੰਕ {marksObtained} ਹਨ ਅਤੇ ਉਹ ਕੁੱਲ ਅੰਕਾਂ ਦੇ {percentageRate}% ਹਨ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਲਿਖਤੀ ਪ੍ਰੀਖਿਆ ਵਿੱਚ {marksObtained} ਅੰਕ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ, ਜੋ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {percentageRate}% ਹੈ। ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-068": {
-        "template": "ਜੇ ਪ੍ਰਾਪਤ ਅੰਕ {marksObtained} ਹਨ ਅਤੇ ਉਹ ਕੁੱਲ ਅੰਕਾਂ ਦੇ {percentageRate}% ਹਨ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਜਮਾਤੀ ਟੈਸਟ ਵਿੱਚ {marksObtained} ਅੰਕ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ, ਜੋ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {percentageRate}% ਹੈ। ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-069": {
-        "template": "ਜੇ ਪ੍ਰਾਪਤ ਅੰਕ {marksObtained} ਹਨ ਅਤੇ ਉਹ ਕੁੱਲ ਅੰਕਾਂ ਦੇ {percentageRate}% ਹਨ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਮੁਕਾਬਲਾ ਪ੍ਰੀਖਿਆ ਵਿੱਚ {marksObtained} ਅੰਕ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ, ਜੋ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {percentageRate}% ਹੈ। ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-070": {
-        "template": "ਜੇ ਪ੍ਰਾਪਤ ਅੰਕ {marksObtained} ਹਨ ਅਤੇ ਉਹ ਕੁੱਲ ਅੰਕਾਂ ਦੇ {percentageRate}% ਹਨ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਸਕ੍ਰੀਨਿੰਗ ਟੈਸਟ ਵਿੱਚ {marksObtained} ਅੰਕ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ, ਜੋ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {percentageRate}% ਹੈ। ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-071": {
-        "template": "ਜੇ ਕੁੱਲ ਅੰਕ {totalMarks} ਹਨ ਅਤੇ ਪਾਸ ਹੋਣ ਲਈ {passRate}% ਅੰਕ ਚਾਹੀਦੇ ਹਨ, ਤਾਂ ਪਾਸ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਸਕੂਲੀ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਪਾਸ ਅੰਕ {totalMarks} ਅੰਕਾਂ ਦੇ {passRate}% ਹਨ। ਪਾਸ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-072": {
-        "template": "ਜੇ ਕੁੱਲ ਅੰਕ {totalMarks} ਹਨ ਅਤੇ ਪਾਸ ਹੋਣ ਲਈ {passRate}% ਅੰਕ ਚਾਹੀਦੇ ਹਨ, ਤਾਂ ਪਾਸ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਬੋਰਡ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਪਾਸ ਅੰਕ {totalMarks} ਅੰਕਾਂ ਦੇ {passRate}% ਹਨ। ਪਾਸ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-073": {
-        "template": "ਜੇ ਕੁੱਲ ਅੰਕ {totalMarks} ਹਨ ਅਤੇ ਪਾਸ ਹੋਣ ਲਈ {passRate}% ਅੰਕ ਚਾਹੀਦੇ ਹਨ, ਤਾਂ ਪਾਸ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਭਰਤੀ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਪਾਸ ਅੰਕ {totalMarks} ਅੰਕਾਂ ਦੇ {passRate}% ਹਨ। ਪਾਸ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-074": {
-        "template": "ਜੇ ਕੁੱਲ ਅੰਕ {totalMarks} ਹਨ ਅਤੇ ਪਾਸ ਹੋਣ ਲਈ {passRate}% ਅੰਕ ਚਾਹੀਦੇ ਹਨ, ਤਾਂ ਪਾਸ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਵਜ਼ੀਫ਼ਾ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਪਾਸ ਅੰਕ {totalMarks} ਅੰਕਾਂ ਦੇ {passRate}% ਹਨ। ਪਾਸ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-075": {
-        "template": "ਜੇ ਕੁੱਲ ਅੰਕ {totalMarks} ਹਨ ਅਤੇ ਪਾਸ ਹੋਣ ਲਈ {passRate}% ਅੰਕ ਚਾਹੀਦੇ ਹਨ, ਤਾਂ ਪਾਸ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਯੋਗਤਾ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਪਾਸ ਅੰਕ {totalMarks} ਅੰਕਾਂ ਦੇ {passRate}% ਹਨ। ਪਾਸ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-076": {
-        "template": "ਜੇ ਕੁੱਲ ਅੰਕ {totalMarks} ਹਨ ਅਤੇ ਪਾਸ ਹੋਣ ਲਈ {passRate}% ਅੰਕ ਚਾਹੀਦੇ ਹਨ, ਤਾਂ ਪਾਸ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਦਾਖ਼ਲਾ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਪਾਸ ਅੰਕ {totalMarks} ਅੰਕਾਂ ਦੇ {passRate}% ਹਨ। ਪਾਸ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-077": {
-        "template": "ਜੇ ਕੁੱਲ ਅੰਕ {totalMarks} ਹਨ ਅਤੇ ਪਾਸ ਹੋਣ ਲਈ {passRate}% ਅੰਕ ਚਾਹੀਦੇ ਹਨ, ਤਾਂ ਪਾਸ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਲਿਖਤੀ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਪਾਸ ਅੰਕ {totalMarks} ਅੰਕਾਂ ਦੇ {passRate}% ਹਨ। ਪਾਸ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-078": {
-        "template": "ਜੇ ਕੁੱਲ ਅੰਕ {totalMarks} ਹਨ ਅਤੇ ਪਾਸ ਹੋਣ ਲਈ {passRate}% ਅੰਕ ਚਾਹੀਦੇ ਹਨ, ਤਾਂ ਪਾਸ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਜਮਾਤੀ ਟੈਸਟ ਵਿੱਚ ਪਾਸ ਅੰਕ {totalMarks} ਅੰਕਾਂ ਦੇ {passRate}% ਹਨ। ਪਾਸ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-079": {
-        "template": "ਜੇ ਕੁੱਲ ਅੰਕ {totalMarks} ਹਨ ਅਤੇ ਪਾਸ ਹੋਣ ਲਈ {passRate}% ਅੰਕ ਚਾਹੀਦੇ ਹਨ, ਤਾਂ ਪਾਸ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਮੁਕਾਬਲਾ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਪਾਸ ਅੰਕ {totalMarks} ਅੰਕਾਂ ਦੇ {passRate}% ਹਨ। ਪਾਸ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-080": {
-        "template": "ਜੇ ਕੁੱਲ ਅੰਕ {totalMarks} ਹਨ ਅਤੇ ਪਾਸ ਹੋਣ ਲਈ {passRate}% ਅੰਕ ਚਾਹੀਦੇ ਹਨ, ਤਾਂ ਪਾਸ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਸਕ੍ਰੀਨਿੰਗ ਟੈਸਟ ਵਿੱਚ ਪਾਸ ਅੰਕ {totalMarks} ਅੰਕਾਂ ਦੇ {passRate}% ਹਨ। ਪਾਸ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-081": {
-        "template": "ਜੇ ਪਾਸ ਹੋਣ ਲਈ {passRate}% ਅੰਕ ਚਾਹੀਦੇ ਹਨ, ਵਿਦਿਆਰਥੀ {percentageRate}% ਅੰਕ ਲੈਂਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਫੇਲ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਸਕੂਲੀ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {percentageRate}% ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਫੇਲ੍ਹ ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਪਾਸ ਅੰਕ ਕੁੱਲ ਅੰਕਾਂ ਦੇ {passRate}% ਹਨ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-082": {
-        "template": "ਜੇ ਪਾਸ ਹੋਣ ਲਈ {passRate}% ਅੰਕ ਚਾਹੀਦੇ ਹਨ, ਵਿਦਿਆਰਥੀ {percentageRate}% ਅੰਕ ਲੈਂਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਫੇਲ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਬੋਰਡ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {percentageRate}% ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਫੇਲ੍ਹ ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਪਾਸ ਅੰਕ ਕੁੱਲ ਅੰਕਾਂ ਦੇ {passRate}% ਹਨ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-083": {
-        "template": "ਜੇ ਪਾਸ ਹੋਣ ਲਈ {passRate}% ਅੰਕ ਚਾਹੀਦੇ ਹਨ, ਵਿਦਿਆਰਥੀ {percentageRate}% ਅੰਕ ਲੈਂਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਫੇਲ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਭਰਤੀ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {percentageRate}% ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਫੇਲ੍ਹ ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਪਾਸ ਅੰਕ ਕੁੱਲ ਅੰਕਾਂ ਦੇ {passRate}% ਹਨ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-084": {
-        "template": "ਜੇ ਪਾਸ ਹੋਣ ਲਈ {passRate}% ਅੰਕ ਚਾਹੀਦੇ ਹਨ, ਵਿਦਿਆਰਥੀ {percentageRate}% ਅੰਕ ਲੈਂਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਫੇਲ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਵਜ਼ੀਫ਼ਾ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {percentageRate}% ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਫੇਲ੍ਹ ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਪਾਸ ਅੰਕ ਕੁੱਲ ਅੰਕਾਂ ਦੇ {passRate}% ਹਨ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-085": {
-        "template": "ਜੇ ਪਾਸ ਹੋਣ ਲਈ {passRate}% ਅੰਕ ਚਾਹੀਦੇ ਹਨ, ਵਿਦਿਆਰਥੀ {percentageRate}% ਅੰਕ ਲੈਂਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਫੇਲ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਯੋਗਤਾ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {percentageRate}% ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਫੇਲ੍ਹ ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਪਾਸ ਅੰਕ ਕੁੱਲ ਅੰਕਾਂ ਦੇ {passRate}% ਹਨ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-086": {
-        "template": "ਜੇ ਪਾਸ ਹੋਣ ਲਈ {passRate}% ਅੰਕ ਚਾਹੀਦੇ ਹਨ, ਵਿਦਿਆਰਥੀ {percentageRate}% ਅੰਕ ਲੈਂਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਫੇਲ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਦਾਖ਼ਲਾ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {percentageRate}% ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਫੇਲ੍ਹ ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਪਾਸ ਅੰਕ ਕੁੱਲ ਅੰਕਾਂ ਦੇ {passRate}% ਹਨ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-087": {
-        "template": "ਜੇ ਪਾਸ ਹੋਣ ਲਈ {passRate}% ਅੰਕ ਚਾਹੀਦੇ ਹਨ, ਵਿਦਿਆਰਥੀ {percentageRate}% ਅੰਕ ਲੈਂਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਫੇਲ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਲਿਖਤੀ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {percentageRate}% ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਫੇਲ੍ਹ ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਪਾਸ ਅੰਕ ਕੁੱਲ ਅੰਕਾਂ ਦੇ {passRate}% ਹਨ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-088": {
-        "template": "ਜੇ ਪਾਸ ਹੋਣ ਲਈ {passRate}% ਅੰਕ ਚਾਹੀਦੇ ਹਨ, ਵਿਦਿਆਰਥੀ {percentageRate}% ਅੰਕ ਲੈਂਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਫੇਲ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਜਮਾਤੀ ਟੈਸਟ ਵਿੱਚ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {percentageRate}% ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਫੇਲ੍ਹ ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਪਾਸ ਅੰਕ ਕੁੱਲ ਅੰਕਾਂ ਦੇ {passRate}% ਹਨ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-089": {
-        "template": "ਜੇ ਪਾਸ ਹੋਣ ਲਈ {passRate}% ਅੰਕ ਚਾਹੀਦੇ ਹਨ, ਵਿਦਿਆਰਥੀ {percentageRate}% ਅੰਕ ਲੈਂਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਫੇਲ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਮੁਕਾਬਲਾ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {percentageRate}% ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਫੇਲ੍ਹ ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਪਾਸ ਅੰਕ ਕੁੱਲ ਅੰਕਾਂ ਦੇ {passRate}% ਹਨ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-090": {
-        "template": "ਜੇ ਪਾਸ ਹੋਣ ਲਈ {passRate}% ਅੰਕ ਚਾਹੀਦੇ ਹਨ, ਵਿਦਿਆਰਥੀ {percentageRate}% ਅੰਕ ਲੈਂਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਫੇਲ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਸਕ੍ਰੀਨਿੰਗ ਟੈਸਟ ਵਿੱਚ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {percentageRate}% ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਫੇਲ੍ਹ ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਪਾਸ ਅੰਕ ਕੁੱਲ ਅੰਕਾਂ ਦੇ {passRate}% ਹਨ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-091": {
-        "template": "ਜੇ ਪਾਸ ਹੋਣ ਲਈ {passRate}% ਅੰਕ ਚਾਹੀਦੇ ਹਨ, ਵਿਦਿਆਰਥੀ {percentageRate}% ਅੰਕ ਲੈਂਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਪਾਸ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਸਕੂਲੀ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {percentageRate}% ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਪਾਸ ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਪਾਸ ਅੰਕ ਕੁੱਲ ਅੰਕਾਂ ਦੇ {passRate}% ਹਨ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-092": {
-        "template": "ਜੇ ਪਾਸ ਹੋਣ ਲਈ {passRate}% ਅੰਕ ਚਾਹੀਦੇ ਹਨ, ਵਿਦਿਆਰਥੀ {percentageRate}% ਅੰਕ ਲੈਂਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਪਾਸ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਬੋਰਡ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {percentageRate}% ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਪਾਸ ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਪਾਸ ਅੰਕ ਕੁੱਲ ਅੰਕਾਂ ਦੇ {passRate}% ਹਨ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-093": {
-        "template": "ਜੇ ਪਾਸ ਹੋਣ ਲਈ {passRate}% ਅੰਕ ਚਾਹੀਦੇ ਹਨ, ਵਿਦਿਆਰਥੀ {percentageRate}% ਅੰਕ ਲੈਂਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਪਾਸ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਭਰਤੀ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {percentageRate}% ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਪਾਸ ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਪਾਸ ਅੰਕ ਕੁੱਲ ਅੰਕਾਂ ਦੇ {passRate}% ਹਨ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-094": {
-        "template": "ਜੇ ਪਾਸ ਹੋਣ ਲਈ {passRate}% ਅੰਕ ਚਾਹੀਦੇ ਹਨ, ਵਿਦਿਆਰਥੀ {percentageRate}% ਅੰਕ ਲੈਂਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਪਾਸ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਵਜ਼ੀਫ਼ਾ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {percentageRate}% ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਪਾਸ ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਪਾਸ ਅੰਕ ਕੁੱਲ ਅੰਕਾਂ ਦੇ {passRate}% ਹਨ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-095": {
-        "template": "ਜੇ ਪਾਸ ਹੋਣ ਲਈ {passRate}% ਅੰਕ ਚਾਹੀਦੇ ਹਨ, ਵਿਦਿਆਰਥੀ {percentageRate}% ਅੰਕ ਲੈਂਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਪਾਸ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਯੋਗਤਾ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {percentageRate}% ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਪਾਸ ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਪਾਸ ਅੰਕ ਕੁੱਲ ਅੰਕਾਂ ਦੇ {passRate}% ਹਨ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-096": {
-        "template": "ਜੇ ਪਾਸ ਹੋਣ ਲਈ {passRate}% ਅੰਕ ਚਾਹੀਦੇ ਹਨ, ਵਿਦਿਆਰਥੀ {percentageRate}% ਅੰਕ ਲੈਂਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਪਾਸ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਦਾਖ਼ਲਾ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {percentageRate}% ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਪਾਸ ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਪਾਸ ਅੰਕ ਕੁੱਲ ਅੰਕਾਂ ਦੇ {passRate}% ਹਨ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-097": {
-        "template": "ਜੇ ਪਾਸ ਹੋਣ ਲਈ {passRate}% ਅੰਕ ਚਾਹੀਦੇ ਹਨ, ਵਿਦਿਆਰਥੀ {percentageRate}% ਅੰਕ ਲੈਂਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਪਾਸ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਲਿਖਤੀ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {percentageRate}% ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਪਾਸ ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਪਾਸ ਅੰਕ ਕੁੱਲ ਅੰਕਾਂ ਦੇ {passRate}% ਹਨ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-098": {
-        "template": "ਜੇ ਪਾਸ ਹੋਣ ਲਈ {passRate}% ਅੰਕ ਚਾਹੀਦੇ ਹਨ, ਵਿਦਿਆਰਥੀ {percentageRate}% ਅੰਕ ਲੈਂਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਪਾਸ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਜਮਾਤੀ ਟੈਸਟ ਵਿੱਚ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {percentageRate}% ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਪਾਸ ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਪਾਸ ਅੰਕ ਕੁੱਲ ਅੰਕਾਂ ਦੇ {passRate}% ਹਨ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-099": {
-        "template": "ਜੇ ਪਾਸ ਹੋਣ ਲਈ {passRate}% ਅੰਕ ਚਾਹੀਦੇ ਹਨ, ਵਿਦਿਆਰਥੀ {percentageRate}% ਅੰਕ ਲੈਂਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਪਾਸ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਮੁਕਾਬਲਾ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {percentageRate}% ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਪਾਸ ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਪਾਸ ਅੰਕ ਕੁੱਲ ਅੰਕਾਂ ਦੇ {passRate}% ਹਨ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-100": {
-        "template": "ਜੇ ਪਾਸ ਹੋਣ ਲਈ {passRate}% ਅੰਕ ਚਾਹੀਦੇ ਹਨ, ਵਿਦਿਆਰਥੀ {percentageRate}% ਅੰਕ ਲੈਂਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਪਾਸ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਸਕ੍ਰੀਨਿੰਗ ਟੈਸਟ ਵਿੱਚ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {percentageRate}% ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ ਅਤੇ {value1} ਅੰਕਾਂ ਨਾਲ ਪਾਸ ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਪਾਸ ਅੰਕ ਕੁੱਲ ਅੰਕਾਂ ਦੇ {passRate}% ਹਨ, ਤਾਂ ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       }
     }
@@ -410,203 +410,203 @@
   "PCT-CP-003": {
     "families": {
       "PCT-QL-101": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ ਅਤੇ ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ, ਤਾਂ ਪਏ ਹੋਏ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਨਗਰ ਪਾਲਿਕਾ ਚੋਣ ਵਿੱਚ {totalVoters} ਰਜਿਸਟਰਡ ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਪਈਆਂ ਵੋਟਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-102": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ ਅਤੇ ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ, ਤਾਂ ਪਏ ਹੋਏ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਵਾਰਡ ਚੋਣ ਵਿੱਚ {totalVoters} ਰਜਿਸਟਰਡ ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਪਈਆਂ ਵੋਟਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-103": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ ਅਤੇ ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ, ਤਾਂ ਪਏ ਹੋਏ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪੰਚਾਇਤ ਚੋਣ ਵਿੱਚ {totalVoters} ਰਜਿਸਟਰਡ ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਪਈਆਂ ਵੋਟਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-104": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ ਅਤੇ ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ, ਤਾਂ ਪਏ ਹੋਏ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਸਹਿਕਾਰੀ ਸਭਾ ਚੋਣ ਵਿੱਚ {totalVoters} ਰਜਿਸਟਰਡ ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਪਈਆਂ ਵੋਟਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-105": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ ਅਤੇ ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ, ਤਾਂ ਪਏ ਹੋਏ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਯੂਨੀਅਨ ਚੋਣ ਵਿੱਚ {totalVoters} ਰਜਿਸਟਰਡ ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਪਈਆਂ ਵੋਟਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-106": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ ਅਤੇ ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ, ਤਾਂ ਪਏ ਹੋਏ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਕਲੋਨੀ ਚੋਣ ਵਿੱਚ {totalVoters} ਰਜਿਸਟਰਡ ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਪਈਆਂ ਵੋਟਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-107": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ ਅਤੇ ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ, ਤਾਂ ਪਏ ਹੋਏ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਮੰਡੀ ਕਮੇਟੀ ਚੋਣ ਵਿੱਚ {totalVoters} ਰਜਿਸਟਰਡ ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਪਈਆਂ ਵੋਟਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-108": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ ਅਤੇ ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ, ਤਾਂ ਪਏ ਹੋਏ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਰਿਹਾਇਸ਼ੀ ਭਲਾਈ ਸੰਸਥਾ ਚੋਣ ਵਿੱਚ {totalVoters} ਰਜਿਸਟਰਡ ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਪਈਆਂ ਵੋਟਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-109": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ ਅਤੇ ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ, ਤਾਂ ਪਏ ਹੋਏ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਕਾਲਜ ਯੂਨੀਅਨ ਚੋਣ ਵਿੱਚ {totalVoters} ਰਜਿਸਟਰਡ ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਪਈਆਂ ਵੋਟਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-110": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ ਅਤੇ ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ, ਤਾਂ ਪਏ ਹੋਏ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਬਲਾਕ-ਪੱਧਰੀ ਚੋਣ ਵਿੱਚ {totalVoters} ਰਜਿਸਟਰਡ ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਪਈਆਂ ਵੋਟਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-111": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ ਅਤੇ ਪਏ ਵੋਟਾਂ ਵਿੱਚ {invalidRate}% ਅਵੈਧ ਹਨ, ਤਾਂ ਵੈਧ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਨਗਰ ਪਾਲਿਕਾ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ ਅਤੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਸਨ। ਜਾਇਜ਼ ਵੋਟਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-112": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ ਅਤੇ ਪਏ ਵੋਟਾਂ ਵਿੱਚ {invalidRate}% ਅਵੈਧ ਹਨ, ਤਾਂ ਵੈਧ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਵਾਰਡ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ ਅਤੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਸਨ। ਜਾਇਜ਼ ਵੋਟਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-113": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ ਅਤੇ ਪਏ ਵੋਟਾਂ ਵਿੱਚ {invalidRate}% ਅਵੈਧ ਹਨ, ਤਾਂ ਵੈਧ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪੰਚਾਇਤ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ ਅਤੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਸਨ। ਜਾਇਜ਼ ਵੋਟਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-114": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ ਅਤੇ ਪਏ ਵੋਟਾਂ ਵਿੱਚ {invalidRate}% ਅਵੈਧ ਹਨ, ਤਾਂ ਵੈਧ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਸਹਿਕਾਰੀ ਸਭਾ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ ਅਤੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਸਨ। ਜਾਇਜ਼ ਵੋਟਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-115": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ ਅਤੇ ਪਏ ਵੋਟਾਂ ਵਿੱਚ {invalidRate}% ਅਵੈਧ ਹਨ, ਤਾਂ ਵੈਧ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਯੂਨੀਅਨ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ ਅਤੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਸਨ। ਜਾਇਜ਼ ਵੋਟਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-116": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ ਅਤੇ ਪਏ ਵੋਟਾਂ ਵਿੱਚ {invalidRate}% ਅਵੈਧ ਹਨ, ਤਾਂ ਵੈਧ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਕਲੋਨੀ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ ਅਤੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਸਨ। ਜਾਇਜ਼ ਵੋਟਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-117": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ ਅਤੇ ਪਏ ਵੋਟਾਂ ਵਿੱਚ {invalidRate}% ਅਵੈਧ ਹਨ, ਤਾਂ ਵੈਧ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਮੰਡੀ ਕਮੇਟੀ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ ਅਤੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਸਨ। ਜਾਇਜ਼ ਵੋਟਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-118": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ ਅਤੇ ਪਏ ਵੋਟਾਂ ਵਿੱਚ {invalidRate}% ਅਵੈਧ ਹਨ, ਤਾਂ ਵੈਧ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਰਿਹਾਇਸ਼ੀ ਭਲਾਈ ਸੰਸਥਾ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ ਅਤੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਸਨ। ਜਾਇਜ਼ ਵੋਟਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-119": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ ਅਤੇ ਪਏ ਵੋਟਾਂ ਵਿੱਚ {invalidRate}% ਅਵੈਧ ਹਨ, ਤਾਂ ਵੈਧ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਕਾਲਜ ਯੂਨੀਅਨ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ ਅਤੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਸਨ। ਜਾਇਜ਼ ਵੋਟਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-120": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ ਅਤੇ ਪਏ ਵੋਟਾਂ ਵਿੱਚ {invalidRate}% ਅਵੈਧ ਹਨ, ਤਾਂ ਵੈਧ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਬਲਾਕ-ਪੱਧਰੀ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ ਅਤੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਸਨ। ਜਾਇਜ਼ ਵੋਟਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-121": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ, {invalidRate}% ਵੋਟ ਅਵੈਧ ਹਨ ਅਤੇ ਕਿਸੇ ਉਮੀਦਵਾਰ ਨੂੰ ਵੈਧ ਵੋਟਾਂ ਦਾ {candidateRate}% ਮਿਲਦਾ ਹੈ, ਤਾਂ ਉਸਦੇ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਨਗਰ ਪਾਲਿਕਾ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਜੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਸਨ ਅਤੇ ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {candidateRate}% ਮਿਲਿਆ, ਤਾਂ ਉਸ ਉਮੀਦਵਾਰ ਦੀਆਂ ਵੋਟਾਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-122": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ, {invalidRate}% ਵੋਟ ਅਵੈਧ ਹਨ ਅਤੇ ਕਿਸੇ ਉਮੀਦਵਾਰ ਨੂੰ ਵੈਧ ਵੋਟਾਂ ਦਾ {candidateRate}% ਮਿਲਦਾ ਹੈ, ਤਾਂ ਉਸਦੇ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਵਾਰਡ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਜੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਸਨ ਅਤੇ ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {candidateRate}% ਮਿਲਿਆ, ਤਾਂ ਉਸ ਉਮੀਦਵਾਰ ਦੀਆਂ ਵੋਟਾਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-123": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ, {invalidRate}% ਵੋਟ ਅਵੈਧ ਹਨ ਅਤੇ ਕਿਸੇ ਉਮੀਦਵਾਰ ਨੂੰ ਵੈਧ ਵੋਟਾਂ ਦਾ {candidateRate}% ਮਿਲਦਾ ਹੈ, ਤਾਂ ਉਸਦੇ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪੰਚਾਇਤ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਜੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਸਨ ਅਤੇ ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {candidateRate}% ਮਿਲਿਆ, ਤਾਂ ਉਸ ਉਮੀਦਵਾਰ ਦੀਆਂ ਵੋਟਾਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-124": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ, {invalidRate}% ਵੋਟ ਅਵੈਧ ਹਨ ਅਤੇ ਕਿਸੇ ਉਮੀਦਵਾਰ ਨੂੰ ਵੈਧ ਵੋਟਾਂ ਦਾ {candidateRate}% ਮਿਲਦਾ ਹੈ, ਤਾਂ ਉਸਦੇ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਸਹਿਕਾਰੀ ਸਭਾ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਜੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਸਨ ਅਤੇ ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {candidateRate}% ਮਿਲਿਆ, ਤਾਂ ਉਸ ਉਮੀਦਵਾਰ ਦੀਆਂ ਵੋਟਾਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-125": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ, {invalidRate}% ਵੋਟ ਅਵੈਧ ਹਨ ਅਤੇ ਕਿਸੇ ਉਮੀਦਵਾਰ ਨੂੰ ਵੈਧ ਵੋਟਾਂ ਦਾ {candidateRate}% ਮਿਲਦਾ ਹੈ, ਤਾਂ ਉਸਦੇ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਯੂਨੀਅਨ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਜੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਸਨ ਅਤੇ ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {candidateRate}% ਮਿਲਿਆ, ਤਾਂ ਉਸ ਉਮੀਦਵਾਰ ਦੀਆਂ ਵੋਟਾਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-126": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ, {invalidRate}% ਵੋਟ ਅਵੈਧ ਹਨ ਅਤੇ ਕਿਸੇ ਉਮੀਦਵਾਰ ਨੂੰ ਵੈਧ ਵੋਟਾਂ ਦਾ {candidateRate}% ਮਿਲਦਾ ਹੈ, ਤਾਂ ਉਸਦੇ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਕਲੋਨੀ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਜੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਸਨ ਅਤੇ ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {candidateRate}% ਮਿਲਿਆ, ਤਾਂ ਉਸ ਉਮੀਦਵਾਰ ਦੀਆਂ ਵੋਟਾਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-127": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ, {invalidRate}% ਵੋਟ ਅਵੈਧ ਹਨ ਅਤੇ ਕਿਸੇ ਉਮੀਦਵਾਰ ਨੂੰ ਵੈਧ ਵੋਟਾਂ ਦਾ {candidateRate}% ਮਿਲਦਾ ਹੈ, ਤਾਂ ਉਸਦੇ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਮੰਡੀ ਕਮੇਟੀ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਜੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਸਨ ਅਤੇ ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {candidateRate}% ਮਿਲਿਆ, ਤਾਂ ਉਸ ਉਮੀਦਵਾਰ ਦੀਆਂ ਵੋਟਾਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-128": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ, {invalidRate}% ਵੋਟ ਅਵੈਧ ਹਨ ਅਤੇ ਕਿਸੇ ਉਮੀਦਵਾਰ ਨੂੰ ਵੈਧ ਵੋਟਾਂ ਦਾ {candidateRate}% ਮਿਲਦਾ ਹੈ, ਤਾਂ ਉਸਦੇ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਰਿਹਾਇਸ਼ੀ ਭਲਾਈ ਸੰਸਥਾ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਜੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਸਨ ਅਤੇ ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {candidateRate}% ਮਿਲਿਆ, ਤਾਂ ਉਸ ਉਮੀਦਵਾਰ ਦੀਆਂ ਵੋਟਾਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-129": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ, {invalidRate}% ਵੋਟ ਅਵੈਧ ਹਨ ਅਤੇ ਕਿਸੇ ਉਮੀਦਵਾਰ ਨੂੰ ਵੈਧ ਵੋਟਾਂ ਦਾ {candidateRate}% ਮਿਲਦਾ ਹੈ, ਤਾਂ ਉਸਦੇ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਕਾਲਜ ਯੂਨੀਅਨ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਜੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਸਨ ਅਤੇ ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {candidateRate}% ਮਿਲਿਆ, ਤਾਂ ਉਸ ਉਮੀਦਵਾਰ ਦੀਆਂ ਵੋਟਾਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-130": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ, {invalidRate}% ਵੋਟ ਅਵੈਧ ਹਨ ਅਤੇ ਕਿਸੇ ਉਮੀਦਵਾਰ ਨੂੰ ਵੈਧ ਵੋਟਾਂ ਦਾ {candidateRate}% ਮਿਲਦਾ ਹੈ, ਤਾਂ ਉਸਦੇ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਬਲਾਕ-ਪੱਧਰੀ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਜੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਸਨ ਅਤੇ ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {candidateRate}% ਮਿਲਿਆ, ਤਾਂ ਉਸ ਉਮੀਦਵਾਰ ਦੀਆਂ ਵੋਟਾਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-131": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ, {invalidRate}% ਵੋਟ ਅਵੈਧ ਹਨ ਅਤੇ ਦੋ ਉਮੀਦਵਾਰਾਂ ਨੂੰ ਕ੍ਰਮਵਾਰ {rate1}% ਅਤੇ {rate2}% ਵੈਧ ਵੋਟ ਮਿਲਦੇ ਹਨ, ਤਾਂ ਜਿੱਤ ਦਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਨਗਰ ਪਾਲਿਕਾ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ ਅਤੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਸਨ। ਜੇ ਉਮੀਦਵਾਰ A ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {rate1}% ਅਤੇ ਉਮੀਦਵਾਰ B ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {rate2}% ਮਿਲਿਆ, ਤਾਂ ਜਿੱਤ ਦਾ ਫ਼ਰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-132": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ, {invalidRate}% ਵੋਟ ਅਵੈਧ ਹਨ ਅਤੇ ਦੋ ਉਮੀਦਵਾਰਾਂ ਨੂੰ ਕ੍ਰਮਵਾਰ {rate1}% ਅਤੇ {rate2}% ਵੈਧ ਵੋਟ ਮਿਲਦੇ ਹਨ, ਤਾਂ ਜਿੱਤ ਦਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਵਾਰਡ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ ਅਤੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਸਨ। ਜੇ ਉਮੀਦਵਾਰ A ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {rate1}% ਅਤੇ ਉਮੀਦਵਾਰ B ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {rate2}% ਮਿਲਿਆ, ਤਾਂ ਜਿੱਤ ਦਾ ਫ਼ਰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-133": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ, {invalidRate}% ਵੋਟ ਅਵੈਧ ਹਨ ਅਤੇ ਦੋ ਉਮੀਦਵਾਰਾਂ ਨੂੰ ਕ੍ਰਮਵਾਰ {rate1}% ਅਤੇ {rate2}% ਵੈਧ ਵੋਟ ਮਿਲਦੇ ਹਨ, ਤਾਂ ਜਿੱਤ ਦਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪੰਚਾਇਤ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ ਅਤੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਸਨ। ਜੇ ਉਮੀਦਵਾਰ A ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {rate1}% ਅਤੇ ਉਮੀਦਵਾਰ B ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {rate2}% ਮਿਲਿਆ, ਤਾਂ ਜਿੱਤ ਦਾ ਫ਼ਰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-134": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ, {invalidRate}% ਵੋਟ ਅਵੈਧ ਹਨ ਅਤੇ ਦੋ ਉਮੀਦਵਾਰਾਂ ਨੂੰ ਕ੍ਰਮਵਾਰ {rate1}% ਅਤੇ {rate2}% ਵੈਧ ਵੋਟ ਮਿਲਦੇ ਹਨ, ਤਾਂ ਜਿੱਤ ਦਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਸਹਿਕਾਰੀ ਸਭਾ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ ਅਤੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਸਨ। ਜੇ ਉਮੀਦਵਾਰ A ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {rate1}% ਅਤੇ ਉਮੀਦਵਾਰ B ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {rate2}% ਮਿਲਿਆ, ਤਾਂ ਜਿੱਤ ਦਾ ਫ਼ਰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-135": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ, {invalidRate}% ਵੋਟ ਅਵੈਧ ਹਨ ਅਤੇ ਦੋ ਉਮੀਦਵਾਰਾਂ ਨੂੰ ਕ੍ਰਮਵਾਰ {rate1}% ਅਤੇ {rate2}% ਵੈਧ ਵੋਟ ਮਿਲਦੇ ਹਨ, ਤਾਂ ਜਿੱਤ ਦਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਯੂਨੀਅਨ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ ਅਤੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਸਨ। ਜੇ ਉਮੀਦਵਾਰ A ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {rate1}% ਅਤੇ ਉਮੀਦਵਾਰ B ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {rate2}% ਮਿਲਿਆ, ਤਾਂ ਜਿੱਤ ਦਾ ਫ਼ਰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-136": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ, {invalidRate}% ਵੋਟ ਅਵੈਧ ਹਨ ਅਤੇ ਦੋ ਉਮੀਦਵਾਰਾਂ ਨੂੰ ਕ੍ਰਮਵਾਰ {rate1}% ਅਤੇ {rate2}% ਵੈਧ ਵੋਟ ਮਿਲਦੇ ਹਨ, ਤਾਂ ਜਿੱਤ ਦਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਕਲੋਨੀ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ ਅਤੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਸਨ। ਜੇ ਉਮੀਦਵਾਰ A ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {rate1}% ਅਤੇ ਉਮੀਦਵਾਰ B ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {rate2}% ਮਿਲਿਆ, ਤਾਂ ਜਿੱਤ ਦਾ ਫ਼ਰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-137": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ, {invalidRate}% ਵੋਟ ਅਵੈਧ ਹਨ ਅਤੇ ਦੋ ਉਮੀਦਵਾਰਾਂ ਨੂੰ ਕ੍ਰਮਵਾਰ {rate1}% ਅਤੇ {rate2}% ਵੈਧ ਵੋਟ ਮਿਲਦੇ ਹਨ, ਤਾਂ ਜਿੱਤ ਦਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਮੰਡੀ ਕਮੇਟੀ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ ਅਤੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਸਨ। ਜੇ ਉਮੀਦਵਾਰ A ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {rate1}% ਅਤੇ ਉਮੀਦਵਾਰ B ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {rate2}% ਮਿਲਿਆ, ਤਾਂ ਜਿੱਤ ਦਾ ਫ਼ਰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-138": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ, {invalidRate}% ਵੋਟ ਅਵੈਧ ਹਨ ਅਤੇ ਦੋ ਉਮੀਦਵਾਰਾਂ ਨੂੰ ਕ੍ਰਮਵਾਰ {rate1}% ਅਤੇ {rate2}% ਵੈਧ ਵੋਟ ਮਿਲਦੇ ਹਨ, ਤਾਂ ਜਿੱਤ ਦਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਰਿਹਾਇਸ਼ੀ ਭਲਾਈ ਸੰਸਥਾ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ ਅਤੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਸਨ। ਜੇ ਉਮੀਦਵਾਰ A ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {rate1}% ਅਤੇ ਉਮੀਦਵਾਰ B ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {rate2}% ਮਿਲਿਆ, ਤਾਂ ਜਿੱਤ ਦਾ ਫ਼ਰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-139": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ, {invalidRate}% ਵੋਟ ਅਵੈਧ ਹਨ ਅਤੇ ਦੋ ਉਮੀਦਵਾਰਾਂ ਨੂੰ ਕ੍ਰਮਵਾਰ {rate1}% ਅਤੇ {rate2}% ਵੈਧ ਵੋਟ ਮਿਲਦੇ ਹਨ, ਤਾਂ ਜਿੱਤ ਦਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਕਾਲਜ ਯੂਨੀਅਨ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ ਅਤੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਸਨ। ਜੇ ਉਮੀਦਵਾਰ A ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {rate1}% ਅਤੇ ਉਮੀਦਵਾਰ B ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {rate2}% ਮਿਲਿਆ, ਤਾਂ ਜਿੱਤ ਦਾ ਫ਼ਰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-140": {
-        "template": "ਜੇ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ, {invalidRate}% ਵੋਟ ਅਵੈਧ ਹਨ ਅਤੇ ਦੋ ਉਮੀਦਵਾਰਾਂ ਨੂੰ ਕ੍ਰਮਵਾਰ {rate1}% ਅਤੇ {rate2}% ਵੈਧ ਵੋਟ ਮਿਲਦੇ ਹਨ, ਤਾਂ ਜਿੱਤ ਦਾ ਅੰਤਰ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਬਲਾਕ-ਪੱਧਰੀ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ ਅਤੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਸਨ। ਜੇ ਉਮੀਦਵਾਰ A ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {rate1}% ਅਤੇ ਉਮੀਦਵਾਰ B ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {rate2}% ਮਿਲਿਆ, ਤਾਂ ਜਿੱਤ ਦਾ ਫ਼ਰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-141": {
-        "template": "ਜੇ ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ ਅਤੇ ਪਏ ਹੋਏ ਵੋਟ {value1} ਹਨ, ਤਾਂ ਕੁੱਲ ਮਤਦਾਤਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਨਗਰ ਪਾਲਿਕਾ ਚੋਣ ਵਿੱਚ ਰਜਿਸਟਰਡ ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਜੇ ਪਈਆਂ ਵੋਟਾਂ {value1} ਹਨ, ਤਾਂ ਕੁੱਲ ਰਜਿਸਟਰਡ ਵੋਟਰਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-142": {
-        "template": "ਜੇ ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ ਅਤੇ ਪਏ ਹੋਏ ਵੋਟ {value1} ਹਨ, ਤਾਂ ਕੁੱਲ ਮਤਦਾਤਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਵਾਰਡ ਚੋਣ ਵਿੱਚ ਰਜਿਸਟਰਡ ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਜੇ ਪਈਆਂ ਵੋਟਾਂ {value1} ਹਨ, ਤਾਂ ਕੁੱਲ ਰਜਿਸਟਰਡ ਵੋਟਰਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-143": {
-        "template": "ਜੇ ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ ਅਤੇ ਪਏ ਹੋਏ ਵੋਟ {value1} ਹਨ, ਤਾਂ ਕੁੱਲ ਮਤਦਾਤਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪੰਚਾਇਤ ਚੋਣ ਵਿੱਚ ਰਜਿਸਟਰਡ ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਜੇ ਪਈਆਂ ਵੋਟਾਂ {value1} ਹਨ, ਤਾਂ ਕੁੱਲ ਰਜਿਸਟਰਡ ਵੋਟਰਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-144": {
-        "template": "ਜੇ ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ ਅਤੇ ਪਏ ਹੋਏ ਵੋਟ {value1} ਹਨ, ਤਾਂ ਕੁੱਲ ਮਤਦਾਤਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਸਹਿਕਾਰੀ ਸਭਾ ਚੋਣ ਵਿੱਚ ਰਜਿਸਟਰਡ ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਜੇ ਪਈਆਂ ਵੋਟਾਂ {value1} ਹਨ, ਤਾਂ ਕੁੱਲ ਰਜਿਸਟਰਡ ਵੋਟਰਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-145": {
-        "template": "ਜੇ ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ ਅਤੇ ਪਏ ਹੋਏ ਵੋਟ {value1} ਹਨ, ਤਾਂ ਕੁੱਲ ਮਤਦਾਤਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਯੂਨੀਅਨ ਚੋਣ ਵਿੱਚ ਰਜਿਸਟਰਡ ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਜੇ ਪਈਆਂ ਵੋਟਾਂ {value1} ਹਨ, ਤਾਂ ਕੁੱਲ ਰਜਿਸਟਰਡ ਵੋਟਰਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-146": {
-        "template": "ਜੇ ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ ਅਤੇ ਪਏ ਹੋਏ ਵੋਟ {value1} ਹਨ, ਤਾਂ ਕੁੱਲ ਮਤਦਾਤਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਕਲੋਨੀ ਚੋਣ ਵਿੱਚ ਰਜਿਸਟਰਡ ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਜੇ ਪਈਆਂ ਵੋਟਾਂ {value1} ਹਨ, ਤਾਂ ਕੁੱਲ ਰਜਿਸਟਰਡ ਵੋਟਰਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-147": {
-        "template": "ਜੇ ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ ਅਤੇ ਪਏ ਹੋਏ ਵੋਟ {value1} ਹਨ, ਤਾਂ ਕੁੱਲ ਮਤਦਾਤਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਮੰਡੀ ਕਮੇਟੀ ਚੋਣ ਵਿੱਚ ਰਜਿਸਟਰਡ ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਜੇ ਪਈਆਂ ਵੋਟਾਂ {value1} ਹਨ, ਤਾਂ ਕੁੱਲ ਰਜਿਸਟਰਡ ਵੋਟਰਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-148": {
-        "template": "ਜੇ ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ ਅਤੇ ਪਏ ਹੋਏ ਵੋਟ {value1} ਹਨ, ਤਾਂ ਕੁੱਲ ਮਤਦਾਤਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਰਿਹਾਇਸ਼ੀ ਭਲਾਈ ਸੰਸਥਾ ਚੋਣ ਵਿੱਚ ਰਜਿਸਟਰਡ ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਜੇ ਪਈਆਂ ਵੋਟਾਂ {value1} ਹਨ, ਤਾਂ ਕੁੱਲ ਰਜਿਸਟਰਡ ਵੋਟਰਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-149": {
-        "template": "ਜੇ ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ ਅਤੇ ਪਏ ਹੋਏ ਵੋਟ {value1} ਹਨ, ਤਾਂ ਕੁੱਲ ਮਤਦਾਤਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਕਾਲਜ ਯੂਨੀਅਨ ਚੋਣ ਵਿੱਚ ਰਜਿਸਟਰਡ ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਜੇ ਪਈਆਂ ਵੋਟਾਂ {value1} ਹਨ, ਤਾਂ ਕੁੱਲ ਰਜਿਸਟਰਡ ਵੋਟਰਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-150": {
-        "template": "ਜੇ ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ {turnoutRate}% ਹੈ ਅਤੇ ਪਏ ਹੋਏ ਵੋਟ {value1} ਹਨ, ਤਾਂ ਕੁੱਲ ਮਤਦਾਤਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਬਲਾਕ-ਪੱਧਰੀ ਚੋਣ ਵਿੱਚ ਰਜਿਸਟਰਡ ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਜੇ ਪਈਆਂ ਵੋਟਾਂ {value1} ਹਨ, ਤਾਂ ਕੁੱਲ ਰਜਿਸਟਰਡ ਵੋਟਰਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       }
     }
@@ -614,203 +614,203 @@
   "PCT-CP-004": {
     "families": {
       "PCT-QL-151": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ {percentageRate}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਨਵਾਂ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਕਸਬੇ ਦੀ ਆਬਾਦੀ {totalValue} ਹੈ। ਜੇ ਇਸ ਵਿੱਚ {percentageRate}% ਵਾਧਾ ਹੋ ਜਾਵੇ, ਤਾਂ ਨਵੀਂ ਆਬਾਦੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-152": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ {percentageRate}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਨਵਾਂ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਕਾਰਖਾਨੇ ਦਾ ਉਤਪਾਦਨ {totalValue} ਇਕਾਈਆਂ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ {percentageRate}% ਵਾਧਾ ਹੋ ਜਾਵੇ, ਤਾਂ ਨਵਾਂ ਉਤਪਾਦਨ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-153": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ {percentageRate}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਨਵਾਂ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਬਲਾਕ ਦੀ ਬਿਜਲੀ ਦੀ ਖਪਤ {totalValue} ਯੂਨਿਟ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ {percentageRate}% ਵਾਧਾ ਹੋ ਜਾਵੇ, ਤਾਂ ਨਵੀਂ ਬਿਜਲੀ ਖਪਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-154": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ {percentageRate}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਨਵਾਂ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਗੋਦਾਮ ਵਿੱਚ {totalValue} ਵਸਤਾਂ ਦਾ ਸਟਾਕ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ {percentageRate}% ਵਾਧਾ ਹੋ ਜਾਵੇ, ਤਾਂ ਨਵਾਂ ਸਟਾਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-155": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ {percentageRate}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਨਵਾਂ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਪਿੰਡ ਦੀ ਰੋਜ਼ਾਨਾ ਪਾਣੀ ਦੀ ਸਪਲਾਈ {totalValue} ਲੀਟਰ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ {percentageRate}% ਵਾਧਾ ਹੋ ਜਾਵੇ, ਤਾਂ ਨਵੀਂ ਪਾਣੀ ਸਪਲਾਈ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-156": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ {percentageRate}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਨਵਾਂ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਸਕੂਲ ਵਿੱਚ {totalValue} ਵਿਦਿਆਰਥੀ ਹਨ। ਜੇ ਇਸ ਵਿੱਚ {percentageRate}% ਵਾਧਾ ਹੋ ਜਾਵੇ, ਤਾਂ ਨਵੀਂ ਵਿਦਿਆਰਥੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-157": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ {percentageRate}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਨਵਾਂ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਖੇਤ ਦੀ ਫ਼ਸਲ ਦੀ ਪੈਦਾਵਾਰ {totalValue} ਕੁਇੰਟਲ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ {percentageRate}% ਵਾਧਾ ਹੋ ਜਾਵੇ, ਤਾਂ ਨਵੀਂ ਪੈਦਾਵਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-158": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ {percentageRate}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਨਵਾਂ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਬੂਥ ਦੀ ਦੁੱਧ ਦੀ ਸਪਲਾਈ {totalValue} ਲੀਟਰ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ {percentageRate}% ਵਾਧਾ ਹੋ ਜਾਵੇ, ਤਾਂ ਨਵੀਂ ਦੁੱਧ ਸਪਲਾਈ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-159": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ {percentageRate}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਨਵਾਂ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਰੂਟ ਉੱਤੇ {totalValue} ਯਾਤਰੀ ਹਨ। ਜੇ ਇਸ ਵਿੱਚ {percentageRate}% ਵਾਧਾ ਹੋ ਜਾਵੇ, ਤਾਂ ਨਵੀਂ ਯਾਤਰੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-160": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ {percentageRate}% ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਨਵਾਂ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਡਿਪੂ ਵਿੱਚ {totalValue} ਬੋਰੀਆਂ ਅਨਾਜ ਦਾ ਸਟਾਕ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ {percentageRate}% ਵਾਧਾ ਹੋ ਜਾਵੇ, ਤਾਂ ਨਵਾਂ ਸਟਾਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-161": {
-        "template": "ਜੇ ਮਾਨ ਵਿੱਚ {percentageRate}% ਵਾਧੇ ਤੋਂ ਬਾਅਦ ਮਾਨ {value1} ਹੋ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਮੂਲ ਮਾਨ ਲੱਭੋ।",
+        "template": "{percentageRate}% ਵਾਧੇ ਤੋਂ ਬਾਅਦ ਕਿਸੇ ਕਸਬੇ ਦੀ ਆਬਾਦੀ {value1} ਹੈ। ਮੂਲ ਆਬਾਦੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-162": {
-        "template": "ਜੇ ਮਾਨ ਵਿੱਚ {percentageRate}% ਵਾਧੇ ਤੋਂ ਬਾਅਦ ਮਾਨ {value1} ਹੋ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਮੂਲ ਮਾਨ ਲੱਭੋ।",
+        "template": "{percentageRate}% ਵਾਧੇ ਤੋਂ ਬਾਅਦ ਕਿਸੇ ਕਾਰਖਾਨੇ ਦਾ ਉਤਪਾਦਨ {value1} ਇਕਾਈਆਂ ਹੈ। ਮੂਲ ਉਤਪਾਦਨ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-163": {
-        "template": "ਜੇ ਮਾਨ ਵਿੱਚ {percentageRate}% ਵਾਧੇ ਤੋਂ ਬਾਅਦ ਮਾਨ {value1} ਹੋ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਮੂਲ ਮਾਨ ਲੱਭੋ।",
+        "template": "{percentageRate}% ਵਾਧੇ ਤੋਂ ਬਾਅਦ ਕਿਸੇ ਬਲਾਕ ਦੀ ਬਿਜਲੀ ਦੀ ਖਪਤ {value1} ਯੂਨਿਟ ਹੈ। ਮੂਲ ਬਿਜਲੀ ਖਪਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-164": {
-        "template": "ਜੇ ਮਾਨ ਵਿੱਚ {percentageRate}% ਵਾਧੇ ਤੋਂ ਬਾਅਦ ਮਾਨ {value1} ਹੋ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਮੂਲ ਮਾਨ ਲੱਭੋ।",
+        "template": "{percentageRate}% ਵਾਧੇ ਤੋਂ ਬਾਅਦ ਕਿਸੇ ਗੋਦਾਮ ਵਿੱਚ {value1} ਵਸਤਾਂ ਦਾ ਸਟਾਕ ਹੈ। ਮੂਲ ਸਟਾਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-165": {
-        "template": "ਜੇ ਮਾਨ ਵਿੱਚ {percentageRate}% ਵਾਧੇ ਤੋਂ ਬਾਅਦ ਮਾਨ {value1} ਹੋ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਮੂਲ ਮਾਨ ਲੱਭੋ।",
+        "template": "{percentageRate}% ਵਾਧੇ ਤੋਂ ਬਾਅਦ ਕਿਸੇ ਪਿੰਡ ਦੀ ਰੋਜ਼ਾਨਾ ਪਾਣੀ ਦੀ ਸਪਲਾਈ {value1} ਲੀਟਰ ਹੈ। ਮੂਲ ਪਾਣੀ ਸਪਲਾਈ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-166": {
-        "template": "ਜੇ ਮਾਨ ਵਿੱਚ {percentageRate}% ਵਾਧੇ ਤੋਂ ਬਾਅਦ ਮਾਨ {value1} ਹੋ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਮੂਲ ਮਾਨ ਲੱਭੋ।",
+        "template": "{percentageRate}% ਵਾਧੇ ਤੋਂ ਬਾਅਦ ਕਿਸੇ ਸਕੂਲ ਵਿੱਚ {value1} ਵਿਦਿਆਰਥੀ ਹਨ। ਮੂਲ ਵਿਦਿਆਰਥੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-167": {
-        "template": "ਜੇ ਮਾਨ ਵਿੱਚ {percentageRate}% ਵਾਧੇ ਤੋਂ ਬਾਅਦ ਮਾਨ {value1} ਹੋ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਮੂਲ ਮਾਨ ਲੱਭੋ।",
+        "template": "{percentageRate}% ਵਾਧੇ ਤੋਂ ਬਾਅਦ ਕਿਸੇ ਖੇਤ ਦੀ ਫ਼ਸਲ ਦੀ ਪੈਦਾਵਾਰ {value1} ਕੁਇੰਟਲ ਹੈ। ਮੂਲ ਪੈਦਾਵਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-168": {
-        "template": "ਜੇ ਮਾਨ ਵਿੱਚ {percentageRate}% ਵਾਧੇ ਤੋਂ ਬਾਅਦ ਮਾਨ {value1} ਹੋ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਮੂਲ ਮਾਨ ਲੱਭੋ।",
+        "template": "{percentageRate}% ਵਾਧੇ ਤੋਂ ਬਾਅਦ ਕਿਸੇ ਬੂਥ ਦੀ ਦੁੱਧ ਦੀ ਸਪਲਾਈ {value1} ਲੀਟਰ ਹੈ। ਮੂਲ ਦੁੱਧ ਸਪਲਾਈ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-169": {
-        "template": "ਜੇ ਮਾਨ ਵਿੱਚ {percentageRate}% ਵਾਧੇ ਤੋਂ ਬਾਅਦ ਮਾਨ {value1} ਹੋ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਮੂਲ ਮਾਨ ਲੱਭੋ।",
+        "template": "{percentageRate}% ਵਾਧੇ ਤੋਂ ਬਾਅਦ ਕਿਸੇ ਰੂਟ ਉੱਤੇ {value1} ਯਾਤਰੀ ਹਨ। ਮੂਲ ਯਾਤਰੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-170": {
-        "template": "ਜੇ ਮਾਨ ਵਿੱਚ {percentageRate}% ਵਾਧੇ ਤੋਂ ਬਾਅਦ ਮਾਨ {value1} ਹੋ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਮੂਲ ਮਾਨ ਲੱਭੋ।",
+        "template": "{percentageRate}% ਵਾਧੇ ਤੋਂ ਬਾਅਦ ਕਿਸੇ ਡਿਪੂ ਵਿੱਚ {value1} ਬੋਰੀਆਂ ਅਨਾਜ ਦਾ ਸਟਾਕ ਹੈ। ਮੂਲ ਸਟਾਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-171": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ {percentageRate}% ਘਾਟ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਨਵਾਂ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਕਸਬੇ ਦੀ ਆਬਾਦੀ {totalValue} ਹੈ। ਜੇ ਇਸ ਵਿੱਚ {percentageRate}% ਕਮੀ ਹੋ ਜਾਵੇ, ਤਾਂ ਨਵੀਂ ਆਬਾਦੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-172": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ {percentageRate}% ਘਾਟ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਨਵਾਂ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਕਾਰਖਾਨੇ ਦਾ ਉਤਪਾਦਨ {totalValue} ਇਕਾਈਆਂ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ {percentageRate}% ਕਮੀ ਹੋ ਜਾਵੇ, ਤਾਂ ਨਵਾਂ ਉਤਪਾਦਨ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-173": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ {percentageRate}% ਘਾਟ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਨਵਾਂ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਬਲਾਕ ਦੀ ਬਿਜਲੀ ਦੀ ਖਪਤ {totalValue} ਯੂਨਿਟ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ {percentageRate}% ਕਮੀ ਹੋ ਜਾਵੇ, ਤਾਂ ਨਵੀਂ ਬਿਜਲੀ ਖਪਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-174": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ {percentageRate}% ਘਾਟ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਨਵਾਂ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਗੋਦਾਮ ਵਿੱਚ {totalValue} ਵਸਤਾਂ ਦਾ ਸਟਾਕ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ {percentageRate}% ਕਮੀ ਹੋ ਜਾਵੇ, ਤਾਂ ਨਵਾਂ ਸਟਾਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-175": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ {percentageRate}% ਘਾਟ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਨਵਾਂ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਪਿੰਡ ਦੀ ਰੋਜ਼ਾਨਾ ਪਾਣੀ ਦੀ ਸਪਲਾਈ {totalValue} ਲੀਟਰ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ {percentageRate}% ਕਮੀ ਹੋ ਜਾਵੇ, ਤਾਂ ਨਵੀਂ ਪਾਣੀ ਸਪਲਾਈ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-176": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ {percentageRate}% ਘਾਟ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਨਵਾਂ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਸਕੂਲ ਵਿੱਚ {totalValue} ਵਿਦਿਆਰਥੀ ਹਨ। ਜੇ ਇਸ ਵਿੱਚ {percentageRate}% ਕਮੀ ਹੋ ਜਾਵੇ, ਤਾਂ ਨਵੀਂ ਵਿਦਿਆਰਥੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-177": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ {percentageRate}% ਘਾਟ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਨਵਾਂ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਖੇਤ ਦੀ ਫ਼ਸਲ ਦੀ ਪੈਦਾਵਾਰ {totalValue} ਕੁਇੰਟਲ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ {percentageRate}% ਕਮੀ ਹੋ ਜਾਵੇ, ਤਾਂ ਨਵੀਂ ਪੈਦਾਵਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-178": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ {percentageRate}% ਘਾਟ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਨਵਾਂ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਬੂਥ ਦੀ ਦੁੱਧ ਦੀ ਸਪਲਾਈ {totalValue} ਲੀਟਰ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ {percentageRate}% ਕਮੀ ਹੋ ਜਾਵੇ, ਤਾਂ ਨਵੀਂ ਦੁੱਧ ਸਪਲਾਈ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-179": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ {percentageRate}% ਘਾਟ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਨਵਾਂ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਰੂਟ ਉੱਤੇ {totalValue} ਯਾਤਰੀ ਹਨ। ਜੇ ਇਸ ਵਿੱਚ {percentageRate}% ਕਮੀ ਹੋ ਜਾਵੇ, ਤਾਂ ਨਵੀਂ ਯਾਤਰੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-180": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ {percentageRate}% ਘਾਟ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਨਵਾਂ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਡਿਪੂ ਵਿੱਚ {totalValue} ਬੋਰੀਆਂ ਅਨਾਜ ਦਾ ਸਟਾਕ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ {percentageRate}% ਕਮੀ ਹੋ ਜਾਵੇ, ਤਾਂ ਨਵਾਂ ਸਟਾਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-181": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਵਰਤੀ ਗਈ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਕਸਬੇ ਦੀ ਆਬਾਦੀ {totalValue} ਹੈ। ਜੇ {percentageRate}% ਲੋਕ ਬਾਹਰ ਚਲੇ ਜਾਂਦੇ ਹਨ, ਤਾਂ ਬਾਹਰ ਜਾਣ ਵਾਲੇ ਲੋਕਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-182": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਵਰਤੀ ਗਈ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਕਾਰਖਾਨੇ ਦਾ ਉਤਪਾਦਨ {totalValue} ਇਕਾਈਆਂ ਹੈ। ਜੇ {percentageRate}% ਇਕਾਈਆਂ ਭੇਜ ਦਿੱਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ, ਤਾਂ ਭੇਜੀਆਂ ਗਈਆਂ ਇਕਾਈਆਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-183": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਵਰਤੀ ਗਈ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਬਲਾਕ ਦੀ ਬਿਜਲੀ ਦੀ ਖਪਤ {totalValue} ਯੂਨਿਟ ਹੈ। ਜੇ ਇਸ ਦਾ {percentageRate}% ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਵਰਤੀ ਗਈ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-184": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਵਰਤੀ ਗਈ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਗੋਦਾਮ ਵਿੱਚ {totalValue} ਵਸਤਾਂ ਦਾ ਸਟਾਕ ਹੈ। ਜੇ ਸਟਾਕ ਦਾ {percentageRate}% ਜਾਰੀ ਕਰ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਜਾਰੀ ਕੀਤੀਆਂ ਵਸਤਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-185": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਵਰਤੀ ਗਈ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਪਿੰਡ ਦੀ ਰੋਜ਼ਾਨਾ ਪਾਣੀ ਦੀ ਸਪਲਾਈ {totalValue} ਲੀਟਰ ਹੈ। ਜੇ ਇਸ ਦਾ {percentageRate}% ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਵਰਤੇ ਗਏ ਪਾਣੀ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-186": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਵਰਤੀ ਗਈ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਸਕੂਲ ਵਿੱਚ {totalValue} ਵਿਦਿਆਰਥੀ ਹਨ। ਜੇ {percentageRate}% ਵਿਦਿਆਰਥੀ ਗੈਰ-ਹਾਜ਼ਰ ਰਹਿੰਦੇ ਹਨ, ਤਾਂ ਗੈਰ-ਹਾਜ਼ਰ ਵਿਦਿਆਰਥੀਆਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-187": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਵਰਤੀ ਗਈ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਖੇਤ ਦੀ ਫ਼ਸਲ ਦੀ ਪੈਦਾਵਾਰ {totalValue} ਕੁਇੰਟਲ ਹੈ। ਜੇ ਇਸ ਦਾ {percentageRate}% ਵੇਚ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਵੇਚੀ ਗਈ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-188": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਵਰਤੀ ਗਈ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਬੂਥ ਦੀ ਦੁੱਧ ਦੀ ਸਪਲਾਈ {totalValue} ਲੀਟਰ ਹੈ। ਜੇ ਇਸ ਦਾ {percentageRate}% ਵੰਡ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਵੰਡੇ ਗਏ ਦੁੱਧ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-189": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਵਰਤੀ ਗਈ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਰੂਟ ਉੱਤੇ {totalValue} ਯਾਤਰੀ ਹਨ। ਜੇ {percentageRate}% ਯਾਤਰੀ ਸਫ਼ਰ ਪੂਰਾ ਕਰ ਲੈਂਦੇ ਹਨ, ਤਾਂ ਸਫ਼ਰ ਪੂਰਾ ਕਰਨ ਵਾਲੇ ਯਾਤਰੀਆਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-190": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਵਰਤੀ ਗਈ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਡਿਪੂ ਵਿੱਚ {totalValue} ਬੋਰੀਆਂ ਅਨਾਜ ਦਾ ਸਟਾਕ ਹੈ। ਜੇ ਸਟਾਕ ਦਾ {percentageRate}% ਜਾਰੀ ਕਰ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਜਾਰੀ ਕੀਤੇ ਅਨਾਜ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-191": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਹਟ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਕਸਬੇ ਦੀ ਆਬਾਦੀ {totalValue} ਹੈ। ਜੇ {percentageRate}% ਲੋਕ ਬਾਹਰ ਚਲੇ ਜਾਂਦੇ ਹਨ, ਤਾਂ ਬਾਕੀ ਆਬਾਦੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-192": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਹਟ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਕਾਰਖਾਨੇ ਦਾ ਉਤਪਾਦਨ {totalValue} ਇਕਾਈਆਂ ਹੈ। ਜੇ {percentageRate}% ਇਕਾਈਆਂ ਭੇਜ ਦਿੱਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ, ਤਾਂ ਬਾਕੀ ਇਕਾਈਆਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-193": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਹਟ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਬਲਾਕ ਦੀ ਬਿਜਲੀ ਦੀ ਖਪਤ {totalValue} ਯੂਨਿਟ ਹੈ। ਜੇ ਇਸ ਦਾ {percentageRate}% ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-194": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਹਟ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਗੋਦਾਮ ਵਿੱਚ {totalValue} ਵਸਤਾਂ ਦਾ ਸਟਾਕ ਹੈ। ਜੇ ਸਟਾਕ ਦਾ {percentageRate}% ਜਾਰੀ ਕਰ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਬਾਕੀ ਸਟਾਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-195": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਹਟ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਪਿੰਡ ਦੀ ਰੋਜ਼ਾਨਾ ਪਾਣੀ ਦੀ ਸਪਲਾਈ {totalValue} ਲੀਟਰ ਹੈ। ਜੇ ਇਸ ਦਾ {percentageRate}% ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਬਾਕੀ ਪਾਣੀ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-196": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਹਟ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਸਕੂਲ ਵਿੱਚ {totalValue} ਵਿਦਿਆਰਥੀ ਹਨ। ਜੇ {percentageRate}% ਵਿਦਿਆਰਥੀ ਗੈਰ-ਹਾਜ਼ਰ ਰਹਿੰਦੇ ਹਨ, ਤਾਂ ਹਾਜ਼ਰ ਵਿਦਿਆਰਥੀਆਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-197": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਹਟ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਖੇਤ ਦੀ ਫ਼ਸਲ ਦੀ ਪੈਦਾਵਾਰ {totalValue} ਕੁਇੰਟਲ ਹੈ। ਜੇ ਇਸ ਦਾ {percentageRate}% ਵੇਚ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-198": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਹਟ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਬੂਥ ਦੀ ਦੁੱਧ ਦੀ ਸਪਲਾਈ {totalValue} ਲੀਟਰ ਹੈ। ਜੇ ਇਸ ਦਾ {percentageRate}% ਵੰਡ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਬਾਕੀ ਦੁੱਧ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-199": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਹਟ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਰੂਟ ਉੱਤੇ {totalValue} ਯਾਤਰੀ ਹਨ। ਜੇ {percentageRate}% ਯਾਤਰੀ ਸਫ਼ਰ ਪੂਰਾ ਕਰ ਲੈਂਦੇ ਹਨ, ਤਾਂ ਰੂਟ ਉੱਤੇ ਬਾਕੀ ਯਾਤਰੀਆਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-200": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਨ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਹਟ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਕਿਸੇ ਡਿਪੂ ਵਿੱਚ {totalValue} ਬੋਰੀਆਂ ਅਨਾਜ ਦਾ ਸਟਾਕ ਹੈ। ਜੇ ਸਟਾਕ ਦਾ {percentageRate}% ਜਾਰੀ ਕਰ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਬਾਕੀ ਸਟਾਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       }
     }
@@ -818,203 +818,203 @@
   "PCT-CP-005": {
     "families": {
       "PCT-QL-201": {
-        "template": "ਜੇ ਕੁੱਲ ਮਿਸ਼ਰਣ {totalValue} ਹੈ ਅਤੇ ਉਸ ਵਿੱਚ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {componentRate}% ਹੈ, ਤਾਂ ਉਸ ਘਟਕ ਦੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਨਮਕ ਦੇ ਘੋਲ ਵਿੱਚ {componentRate}% ਨਮਕ ਹੈ। {totalValue} ਲੀਟਰ ਘੋਲ ਵਿੱਚ ਨਮਕ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-202": {
-        "template": "ਜੇ ਕੁੱਲ ਮਿਸ਼ਰਣ {totalValue} ਹੈ ਅਤੇ ਉਸ ਵਿੱਚ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {componentRate}% ਹੈ, ਤਾਂ ਉਸ ਘਟਕ ਦੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਖੰਡ ਦੇ ਘੋਲ ਵਿੱਚ {componentRate}% ਖੰਡ ਹੈ। {totalValue} ਲੀਟਰ ਘੋਲ ਵਿੱਚ ਖੰਡ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-203": {
-        "template": "ਜੇ ਕੁੱਲ ਮਿਸ਼ਰਣ {totalValue} ਹੈ ਅਤੇ ਉਸ ਵਿੱਚ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {componentRate}% ਹੈ, ਤਾਂ ਉਸ ਘਟਕ ਦੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਦੁੱਧ-ਪਾਣੀ ਦੇ ਮਿਸ਼ਰਣ ਵਿੱਚ {componentRate}% ਦੁੱਧ ਹੈ। {totalValue} ਲੀਟਰ ਮਿਸ਼ਰਣ ਵਿੱਚ ਦੁੱਧ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-204": {
-        "template": "ਜੇ ਕੁੱਲ ਮਿਸ਼ਰਣ {totalValue} ਹੈ ਅਤੇ ਉਸ ਵਿੱਚ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {componentRate}% ਹੈ, ਤਾਂ ਉਸ ਘਟਕ ਦੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਤੇਜ਼ਾਬ ਦੇ ਘੋਲ ਵਿੱਚ {componentRate}% ਤੇਜ਼ਾਬ ਹੈ। {totalValue} ਲੀਟਰ ਘੋਲ ਵਿੱਚ ਤੇਜ਼ਾਬ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-205": {
-        "template": "ਜੇ ਕੁੱਲ ਮਿਸ਼ਰਣ {totalValue} ਹੈ ਅਤੇ ਉਸ ਵਿੱਚ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {componentRate}% ਹੈ, ਤਾਂ ਉਸ ਘਟਕ ਦੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਅਲਕੋਹਲ ਦੇ ਘੋਲ ਵਿੱਚ {componentRate}% ਅਲਕੋਹਲ ਹੈ। {totalValue} ਲੀਟਰ ਘੋਲ ਵਿੱਚ ਅਲਕੋਹਲ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-206": {
-        "template": "ਜੇ ਕੁੱਲ ਮਿਸ਼ਰਣ {totalValue} ਹੈ ਅਤੇ ਉਸ ਵਿੱਚ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {componentRate}% ਹੈ, ਤਾਂ ਉਸ ਘਟਕ ਦੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਪੇਂਟ ਦੇ ਮਿਸ਼ਰਣ ਵਿੱਚ {componentRate}% ਰੰਗਦ੍ਰਵ ਹੈ। {totalValue} ਲੀਟਰ ਮਿਸ਼ਰਣ ਵਿੱਚ ਰੰਗਦ੍ਰਵ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-207": {
-        "template": "ਜੇ ਕੁੱਲ ਮਿਸ਼ਰਣ {totalValue} ਹੈ ਅਤੇ ਉਸ ਵਿੱਚ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {componentRate}% ਹੈ, ਤਾਂ ਉਸ ਘਟਕ ਦੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਖੰਡ ਦੇ ਸ਼ਰਬਤ ਵਿੱਚ {componentRate}% ਖੰਡ ਹੈ। {totalValue} ਲੀਟਰ ਸ਼ਰਬਤ ਵਿੱਚ ਖੰਡ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-208": {
-        "template": "ਜੇ ਕੁੱਲ ਮਿਸ਼ਰਣ {totalValue} ਹੈ ਅਤੇ ਉਸ ਵਿੱਚ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {componentRate}% ਹੈ, ਤਾਂ ਉਸ ਘਟਕ ਦੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਖਾਦ ਦੇ ਮਿਸ਼ਰਣ ਵਿੱਚ {componentRate}% ਪੋਸ਼ਕ ਤੱਤ ਹੈ। {totalValue} ਕਿਲੋ ਮਿਸ਼ਰਣ ਵਿੱਚ ਪੋਸ਼ਕ ਤੱਤ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-209": {
-        "template": "ਜੇ ਕੁੱਲ ਮਿਸ਼ਰਣ {totalValue} ਹੈ ਅਤੇ ਉਸ ਵਿੱਚ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {componentRate}% ਹੈ, ਤਾਂ ਉਸ ਘਟਕ ਦੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਧਾਤ ਦੇ ਮਿਸ਼ਰਣ ਵਿੱਚ {componentRate}% ਤਾਂਬਾ ਹੈ। {totalValue} ਕਿਲੋ ਮਿਸ਼ਰਣ ਵਿੱਚ ਤਾਂਬਾ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-210": {
-        "template": "ਜੇ ਕੁੱਲ ਮਿਸ਼ਰਣ {totalValue} ਹੈ ਅਤੇ ਉਸ ਵਿੱਚ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {componentRate}% ਹੈ, ਤਾਂ ਉਸ ਘਟਕ ਦੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਰਸਾਇਣਕ ਘੋਲ ਵਿੱਚ {componentRate}% ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ ਹੈ। {totalValue} ਲੀਟਰ ਘੋਲ ਵਿੱਚ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-211": {
-        "template": "ਜੇ ਕੁੱਲ ਮਿਸ਼ਰਣ {totalValue} ਹੈ ਅਤੇ ਉਸ ਵਿੱਚ ਕਿਸੇ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {componentRate}% ਹੈ, ਤਾਂ ਬਾਕੀ ਘਟਕ ਦੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਨਮਕ ਦੇ ਘੋਲ ਵਿੱਚ {componentRate}% ਨਮਕ ਹੈ। {totalValue} ਲੀਟਰ ਘੋਲ ਵਿੱਚ ਪਾਣੀ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-212": {
-        "template": "ਜੇ ਕੁੱਲ ਮਿਸ਼ਰਣ {totalValue} ਹੈ ਅਤੇ ਉਸ ਵਿੱਚ ਕਿਸੇ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {componentRate}% ਹੈ, ਤਾਂ ਬਾਕੀ ਘਟਕ ਦੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਖੰਡ ਦੇ ਘੋਲ ਵਿੱਚ {componentRate}% ਖੰਡ ਹੈ। {totalValue} ਲੀਟਰ ਘੋਲ ਵਿੱਚ ਪਾਣੀ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-213": {
-        "template": "ਜੇ ਕੁੱਲ ਮਿਸ਼ਰਣ {totalValue} ਹੈ ਅਤੇ ਉਸ ਵਿੱਚ ਕਿਸੇ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {componentRate}% ਹੈ, ਤਾਂ ਬਾਕੀ ਘਟਕ ਦੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਦੁੱਧ-ਪਾਣੀ ਦੇ ਮਿਸ਼ਰਣ ਵਿੱਚ {componentRate}% ਦੁੱਧ ਹੈ। {totalValue} ਲੀਟਰ ਮਿਸ਼ਰਣ ਵਿੱਚ ਪਾਣੀ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-214": {
-        "template": "ਜੇ ਕੁੱਲ ਮਿਸ਼ਰਣ {totalValue} ਹੈ ਅਤੇ ਉਸ ਵਿੱਚ ਕਿਸੇ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {componentRate}% ਹੈ, ਤਾਂ ਬਾਕੀ ਘਟਕ ਦੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਤੇਜ਼ਾਬ ਦੇ ਘੋਲ ਵਿੱਚ {componentRate}% ਤੇਜ਼ਾਬ ਹੈ। {totalValue} ਲੀਟਰ ਘੋਲ ਵਿੱਚ ਪਾਣੀ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-215": {
-        "template": "ਜੇ ਕੁੱਲ ਮਿਸ਼ਰਣ {totalValue} ਹੈ ਅਤੇ ਉਸ ਵਿੱਚ ਕਿਸੇ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {componentRate}% ਹੈ, ਤਾਂ ਬਾਕੀ ਘਟਕ ਦੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਅਲਕੋਹਲ ਦੇ ਘੋਲ ਵਿੱਚ {componentRate}% ਅਲਕੋਹਲ ਹੈ। {totalValue} ਲੀਟਰ ਘੋਲ ਵਿੱਚ ਪਾਣੀ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-216": {
-        "template": "ਜੇ ਕੁੱਲ ਮਿਸ਼ਰਣ {totalValue} ਹੈ ਅਤੇ ਉਸ ਵਿੱਚ ਕਿਸੇ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {componentRate}% ਹੈ, ਤਾਂ ਬਾਕੀ ਘਟਕ ਦੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਪੇਂਟ ਦੇ ਮਿਸ਼ਰਣ ਵਿੱਚ {componentRate}% ਰੰਗਦ੍ਰਵ ਹੈ। {totalValue} ਲੀਟਰ ਮਿਸ਼ਰਣ ਵਿੱਚ ਥਿਨਰ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-217": {
-        "template": "ਜੇ ਕੁੱਲ ਮਿਸ਼ਰਣ {totalValue} ਹੈ ਅਤੇ ਉਸ ਵਿੱਚ ਕਿਸੇ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {componentRate}% ਹੈ, ਤਾਂ ਬਾਕੀ ਘਟਕ ਦੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਖੰਡ ਦੇ ਸ਼ਰਬਤ ਵਿੱਚ {componentRate}% ਖੰਡ ਹੈ। {totalValue} ਲੀਟਰ ਸ਼ਰਬਤ ਵਿੱਚ ਪਾਣੀ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-218": {
-        "template": "ਜੇ ਕੁੱਲ ਮਿਸ਼ਰਣ {totalValue} ਹੈ ਅਤੇ ਉਸ ਵਿੱਚ ਕਿਸੇ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {componentRate}% ਹੈ, ਤਾਂ ਬਾਕੀ ਘਟਕ ਦੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਖਾਦ ਦੇ ਮਿਸ਼ਰਣ ਵਿੱਚ {componentRate}% ਪੋਸ਼ਕ ਤੱਤ ਹੈ। {totalValue} ਕਿਲੋ ਮਿਸ਼ਰਣ ਵਿੱਚ ਆਧਾਰ ਪਦਾਰਥ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-219": {
-        "template": "ਜੇ ਕੁੱਲ ਮਿਸ਼ਰਣ {totalValue} ਹੈ ਅਤੇ ਉਸ ਵਿੱਚ ਕਿਸੇ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {componentRate}% ਹੈ, ਤਾਂ ਬਾਕੀ ਘਟਕ ਦੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਧਾਤ ਦੇ ਮਿਸ਼ਰਣ ਵਿੱਚ {componentRate}% ਤਾਂਬਾ ਹੈ। {totalValue} ਕਿਲੋ ਮਿਸ਼ਰਣ ਵਿੱਚ ਹੋਰ ਧਾਤ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-220": {
-        "template": "ਜੇ ਕੁੱਲ ਮਿਸ਼ਰਣ {totalValue} ਹੈ ਅਤੇ ਉਸ ਵਿੱਚ ਕਿਸੇ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {componentRate}% ਹੈ, ਤਾਂ ਬਾਕੀ ਘਟਕ ਦੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਰਸਾਇਣਕ ਘੋਲ ਵਿੱਚ {componentRate}% ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ ਹੈ। {totalValue} ਲੀਟਰ ਘੋਲ ਵਿੱਚ ਘੋਲਕ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-221": {
-        "template": "ਜੇ ਕਿਸੇ ਘਟਕ ਦੀ ਮਾਤਰਾ {value1} ਹੈ ਅਤੇ ਉਹ ਕੁੱਲ ਮਿਸ਼ਰਣ ਦਾ {componentRate}% ਹੈ, ਤਾਂ ਕੁੱਲ ਮਿਸ਼ਰਣ ਲੱਭੋ।",
+        "template": "ਨਮਕ ਦੇ ਘੋਲ ਵਿੱਚ {componentRate}% ਨਮਕ ਹੈ। ਜੇ ਨਮਕ ਦੀ ਮਾਤਰਾ {value1} ਲੀਟਰ ਹੈ, ਤਾਂ ਘੋਲ ਦੀ ਕੁੱਲ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-222": {
-        "template": "ਜੇ ਕਿਸੇ ਘਟਕ ਦੀ ਮਾਤਰਾ {value1} ਹੈ ਅਤੇ ਉਹ ਕੁੱਲ ਮਿਸ਼ਰਣ ਦਾ {componentRate}% ਹੈ, ਤਾਂ ਕੁੱਲ ਮਿਸ਼ਰਣ ਲੱਭੋ।",
+        "template": "ਖੰਡ ਦੇ ਘੋਲ ਵਿੱਚ {componentRate}% ਖੰਡ ਹੈ। ਜੇ ਖੰਡ ਦੀ ਮਾਤਰਾ {value1} ਲੀਟਰ ਹੈ, ਤਾਂ ਘੋਲ ਦੀ ਕੁੱਲ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-223": {
-        "template": "ਜੇ ਕਿਸੇ ਘਟਕ ਦੀ ਮਾਤਰਾ {value1} ਹੈ ਅਤੇ ਉਹ ਕੁੱਲ ਮਿਸ਼ਰਣ ਦਾ {componentRate}% ਹੈ, ਤਾਂ ਕੁੱਲ ਮਿਸ਼ਰਣ ਲੱਭੋ।",
+        "template": "ਦੁੱਧ-ਪਾਣੀ ਦੇ ਮਿਸ਼ਰਣ ਵਿੱਚ {componentRate}% ਦੁੱਧ ਹੈ। ਜੇ ਦੁੱਧ ਦੀ ਮਾਤਰਾ {value1} ਲੀਟਰ ਹੈ, ਤਾਂ ਮਿਸ਼ਰਣ ਦੀ ਕੁੱਲ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-224": {
-        "template": "ਜੇ ਕਿਸੇ ਘਟਕ ਦੀ ਮਾਤਰਾ {value1} ਹੈ ਅਤੇ ਉਹ ਕੁੱਲ ਮਿਸ਼ਰਣ ਦਾ {componentRate}% ਹੈ, ਤਾਂ ਕੁੱਲ ਮਿਸ਼ਰਣ ਲੱਭੋ।",
+        "template": "ਤੇਜ਼ਾਬ ਦੇ ਘੋਲ ਵਿੱਚ {componentRate}% ਤੇਜ਼ਾਬ ਹੈ। ਜੇ ਤੇਜ਼ਾਬ ਦੀ ਮਾਤਰਾ {value1} ਲੀਟਰ ਹੈ, ਤਾਂ ਘੋਲ ਦੀ ਕੁੱਲ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-225": {
-        "template": "ਜੇ ਕਿਸੇ ਘਟਕ ਦੀ ਮਾਤਰਾ {value1} ਹੈ ਅਤੇ ਉਹ ਕੁੱਲ ਮਿਸ਼ਰਣ ਦਾ {componentRate}% ਹੈ, ਤਾਂ ਕੁੱਲ ਮਿਸ਼ਰਣ ਲੱਭੋ।",
+        "template": "ਅਲਕੋਹਲ ਦੇ ਘੋਲ ਵਿੱਚ {componentRate}% ਅਲਕੋਹਲ ਹੈ। ਜੇ ਅਲਕੋਹਲ ਦੀ ਮਾਤਰਾ {value1} ਲੀਟਰ ਹੈ, ਤਾਂ ਘੋਲ ਦੀ ਕੁੱਲ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-226": {
-        "template": "ਜੇ ਕਿਸੇ ਘਟਕ ਦੀ ਮਾਤਰਾ {value1} ਹੈ ਅਤੇ ਉਹ ਕੁੱਲ ਮਿਸ਼ਰਣ ਦਾ {componentRate}% ਹੈ, ਤਾਂ ਕੁੱਲ ਮਿਸ਼ਰਣ ਲੱਭੋ।",
+        "template": "ਪੇਂਟ ਦੇ ਮਿਸ਼ਰਣ ਵਿੱਚ {componentRate}% ਰੰਗਦ੍ਰਵ ਹੈ। ਜੇ ਰੰਗਦ੍ਰਵ ਦੀ ਮਾਤਰਾ {value1} ਲੀਟਰ ਹੈ, ਤਾਂ ਮਿਸ਼ਰਣ ਦੀ ਕੁੱਲ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-227": {
-        "template": "ਜੇ ਕਿਸੇ ਘਟਕ ਦੀ ਮਾਤਰਾ {value1} ਹੈ ਅਤੇ ਉਹ ਕੁੱਲ ਮਿਸ਼ਰਣ ਦਾ {componentRate}% ਹੈ, ਤਾਂ ਕੁੱਲ ਮਿਸ਼ਰਣ ਲੱਭੋ।",
+        "template": "ਖੰਡ ਦੇ ਸ਼ਰਬਤ ਵਿੱਚ {componentRate}% ਖੰਡ ਹੈ। ਜੇ ਖੰਡ ਦੀ ਮਾਤਰਾ {value1} ਲੀਟਰ ਹੈ, ਤਾਂ ਸ਼ਰਬਤ ਦੀ ਕੁੱਲ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-228": {
-        "template": "ਜੇ ਕਿਸੇ ਘਟਕ ਦੀ ਮਾਤਰਾ {value1} ਹੈ ਅਤੇ ਉਹ ਕੁੱਲ ਮਿਸ਼ਰਣ ਦਾ {componentRate}% ਹੈ, ਤਾਂ ਕੁੱਲ ਮਿਸ਼ਰਣ ਲੱਭੋ।",
+        "template": "ਖਾਦ ਦੇ ਮਿਸ਼ਰਣ ਵਿੱਚ {componentRate}% ਪੋਸ਼ਕ ਤੱਤ ਹੈ। ਜੇ ਪੋਸ਼ਕ ਤੱਤ ਦੀ ਮਾਤਰਾ {value1} ਕਿਲੋ ਹੈ, ਤਾਂ ਮਿਸ਼ਰਣ ਦੀ ਕੁੱਲ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-229": {
-        "template": "ਜੇ ਕਿਸੇ ਘਟਕ ਦੀ ਮਾਤਰਾ {value1} ਹੈ ਅਤੇ ਉਹ ਕੁੱਲ ਮਿਸ਼ਰਣ ਦਾ {componentRate}% ਹੈ, ਤਾਂ ਕੁੱਲ ਮਿਸ਼ਰਣ ਲੱਭੋ।",
+        "template": "ਧਾਤ ਦੇ ਮਿਸ਼ਰਣ ਵਿੱਚ {componentRate}% ਤਾਂਬਾ ਹੈ। ਜੇ ਤਾਂਬਾ ਦੀ ਮਾਤਰਾ {value1} ਕਿਲੋ ਹੈ, ਤਾਂ ਮਿਸ਼ਰਣ ਦੀ ਕੁੱਲ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-230": {
-        "template": "ਜੇ ਕਿਸੇ ਘਟਕ ਦੀ ਮਾਤਰਾ {value1} ਹੈ ਅਤੇ ਉਹ ਕੁੱਲ ਮਿਸ਼ਰਣ ਦਾ {componentRate}% ਹੈ, ਤਾਂ ਕੁੱਲ ਮਿਸ਼ਰਣ ਲੱਭੋ।",
+        "template": "ਰਸਾਇਣਕ ਘੋਲ ਵਿੱਚ {componentRate}% ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ ਹੈ। ਜੇ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ ਦੀ ਮਾਤਰਾ {value1} ਲੀਟਰ ਹੈ, ਤਾਂ ਘੋਲ ਦੀ ਕੁੱਲ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-231": {
-        "template": "ਜੇ ਕੁੱਲ ਮਿਸ਼ਰਣ {totalValue} ਹੈ ਅਤੇ ਕਿਸੇ ਘਟਕ ਦੀ ਮਾਤਰਾ {value1} ਹੈ, ਤਾਂ ਉਸ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਲੱਭੋ।",
+        "template": "ਨਮਕ ਦੇ ਘੋਲ ਵਿੱਚ ਕੁੱਲ {totalValue} ਲੀਟਰ ਵਿੱਚੋਂ {value1} ਲੀਟਰ ਨਮਕ ਹੈ। ਨਮਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-232": {
-        "template": "ਜੇ ਕੁੱਲ ਮਿਸ਼ਰਣ {totalValue} ਹੈ ਅਤੇ ਕਿਸੇ ਘਟਕ ਦੀ ਮਾਤਰਾ {value1} ਹੈ, ਤਾਂ ਉਸ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਲੱਭੋ।",
+        "template": "ਖੰਡ ਦੇ ਘੋਲ ਵਿੱਚ ਕੁੱਲ {totalValue} ਲੀਟਰ ਵਿੱਚੋਂ {value1} ਲੀਟਰ ਖੰਡ ਹੈ। ਖੰਡ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-233": {
-        "template": "ਜੇ ਕੁੱਲ ਮਿਸ਼ਰਣ {totalValue} ਹੈ ਅਤੇ ਕਿਸੇ ਘਟਕ ਦੀ ਮਾਤਰਾ {value1} ਹੈ, ਤਾਂ ਉਸ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਲੱਭੋ।",
+        "template": "ਦੁੱਧ-ਪਾਣੀ ਦੇ ਮਿਸ਼ਰਣ ਵਿੱਚ ਕੁੱਲ {totalValue} ਲੀਟਰ ਵਿੱਚੋਂ {value1} ਲੀਟਰ ਦੁੱਧ ਹੈ। ਦੁੱਧ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-234": {
-        "template": "ਜੇ ਕੁੱਲ ਮਿਸ਼ਰਣ {totalValue} ਹੈ ਅਤੇ ਕਿਸੇ ਘਟਕ ਦੀ ਮਾਤਰਾ {value1} ਹੈ, ਤਾਂ ਉਸ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਲੱਭੋ।",
+        "template": "ਤੇਜ਼ਾਬ ਦੇ ਘੋਲ ਵਿੱਚ ਕੁੱਲ {totalValue} ਲੀਟਰ ਵਿੱਚੋਂ {value1} ਲੀਟਰ ਤੇਜ਼ਾਬ ਹੈ। ਤੇਜ਼ਾਬ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-235": {
-        "template": "ਜੇ ਕੁੱਲ ਮਿਸ਼ਰਣ {totalValue} ਹੈ ਅਤੇ ਕਿਸੇ ਘਟਕ ਦੀ ਮਾਤਰਾ {value1} ਹੈ, ਤਾਂ ਉਸ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਲੱਭੋ।",
+        "template": "ਅਲਕੋਹਲ ਦੇ ਘੋਲ ਵਿੱਚ ਕੁੱਲ {totalValue} ਲੀਟਰ ਵਿੱਚੋਂ {value1} ਲੀਟਰ ਅਲਕੋਹਲ ਹੈ। ਅਲਕੋਹਲ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-236": {
-        "template": "ਜੇ ਕੁੱਲ ਮਿਸ਼ਰਣ {totalValue} ਹੈ ਅਤੇ ਕਿਸੇ ਘਟਕ ਦੀ ਮਾਤਰਾ {value1} ਹੈ, ਤਾਂ ਉਸ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਲੱਭੋ।",
+        "template": "ਪੇਂਟ ਦੇ ਮਿਸ਼ਰਣ ਵਿੱਚ ਕੁੱਲ {totalValue} ਲੀਟਰ ਵਿੱਚੋਂ {value1} ਲੀਟਰ ਰੰਗਦ੍ਰਵ ਹੈ। ਰੰਗਦ੍ਰਵ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-237": {
-        "template": "ਜੇ ਕੁੱਲ ਮਿਸ਼ਰਣ {totalValue} ਹੈ ਅਤੇ ਕਿਸੇ ਘਟਕ ਦੀ ਮਾਤਰਾ {value1} ਹੈ, ਤਾਂ ਉਸ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਲੱਭੋ।",
+        "template": "ਖੰਡ ਦੇ ਸ਼ਰਬਤ ਵਿੱਚ ਕੁੱਲ {totalValue} ਲੀਟਰ ਵਿੱਚੋਂ {value1} ਲੀਟਰ ਖੰਡ ਹੈ। ਖੰਡ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-238": {
-        "template": "ਜੇ ਕੁੱਲ ਮਿਸ਼ਰਣ {totalValue} ਹੈ ਅਤੇ ਕਿਸੇ ਘਟਕ ਦੀ ਮਾਤਰਾ {value1} ਹੈ, ਤਾਂ ਉਸ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਲੱਭੋ।",
+        "template": "ਖਾਦ ਦੇ ਮਿਸ਼ਰਣ ਵਿੱਚ ਕੁੱਲ {totalValue} ਕਿਲੋ ਵਿੱਚੋਂ {value1} ਕਿਲੋ ਪੋਸ਼ਕ ਤੱਤ ਹੈ। ਪੋਸ਼ਕ ਤੱਤ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-239": {
-        "template": "ਜੇ ਕੁੱਲ ਮਿਸ਼ਰਣ {totalValue} ਹੈ ਅਤੇ ਕਿਸੇ ਘਟਕ ਦੀ ਮਾਤਰਾ {value1} ਹੈ, ਤਾਂ ਉਸ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਲੱਭੋ।",
+        "template": "ਧਾਤ ਦੇ ਮਿਸ਼ਰਣ ਵਿੱਚ ਕੁੱਲ {totalValue} ਕਿਲੋ ਵਿੱਚੋਂ {value1} ਕਿਲੋ ਤਾਂਬਾ ਹੈ। ਤਾਂਬਾ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-240": {
-        "template": "ਜੇ ਕੁੱਲ ਮਿਸ਼ਰਣ {totalValue} ਹੈ ਅਤੇ ਕਿਸੇ ਘਟਕ ਦੀ ਮਾਤਰਾ {value1} ਹੈ, ਤਾਂ ਉਸ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਲੱਭੋ।",
+        "template": "ਰਸਾਇਣਕ ਘੋਲ ਵਿੱਚ ਕੁੱਲ {totalValue} ਲੀਟਰ ਵਿੱਚੋਂ {value1} ਲੀਟਰ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ ਹੈ। ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-241": {
-        "template": "ਜੇ ਬਾਕੀ ਘਟਕ ਦੀ ਮਾਤਰਾ {value1} ਹੈ ਅਤੇ ਮੁੱਖ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {componentRate}% ਹੈ, ਤਾਂ ਕੁੱਲ ਮਿਸ਼ਰਣ ਲੱਭੋ।",
+        "template": "ਨਮਕ ਦੇ ਘੋਲ ਵਿੱਚ {componentRate}% ਨਮਕ ਹੈ। ਜੇ ਪਾਣੀ ਦੀ ਮਾਤਰਾ {value1} ਲੀਟਰ ਹੈ, ਤਾਂ ਘੋਲ ਦੀ ਕੁੱਲ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-242": {
-        "template": "ਜੇ ਬਾਕੀ ਘਟਕ ਦੀ ਮਾਤਰਾ {value1} ਹੈ ਅਤੇ ਮੁੱਖ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {componentRate}% ਹੈ, ਤਾਂ ਕੁੱਲ ਮਿਸ਼ਰਣ ਲੱਭੋ।",
+        "template": "ਖੰਡ ਦੇ ਘੋਲ ਵਿੱਚ {componentRate}% ਖੰਡ ਹੈ। ਜੇ ਪਾਣੀ ਦੀ ਮਾਤਰਾ {value1} ਲੀਟਰ ਹੈ, ਤਾਂ ਘੋਲ ਦੀ ਕੁੱਲ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-243": {
-        "template": "ਜੇ ਬਾਕੀ ਘਟਕ ਦੀ ਮਾਤਰਾ {value1} ਹੈ ਅਤੇ ਮੁੱਖ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {componentRate}% ਹੈ, ਤਾਂ ਕੁੱਲ ਮਿਸ਼ਰਣ ਲੱਭੋ।",
+        "template": "ਦੁੱਧ-ਪਾਣੀ ਦੇ ਮਿਸ਼ਰਣ ਵਿੱਚ {componentRate}% ਦੁੱਧ ਹੈ। ਜੇ ਪਾਣੀ ਦੀ ਮਾਤਰਾ {value1} ਲੀਟਰ ਹੈ, ਤਾਂ ਮਿਸ਼ਰਣ ਦੀ ਕੁੱਲ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-244": {
-        "template": "ਜੇ ਬਾਕੀ ਘਟਕ ਦੀ ਮਾਤਰਾ {value1} ਹੈ ਅਤੇ ਮੁੱਖ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {componentRate}% ਹੈ, ਤਾਂ ਕੁੱਲ ਮਿਸ਼ਰਣ ਲੱਭੋ।",
+        "template": "ਤੇਜ਼ਾਬ ਦੇ ਘੋਲ ਵਿੱਚ {componentRate}% ਤੇਜ਼ਾਬ ਹੈ। ਜੇ ਪਾਣੀ ਦੀ ਮਾਤਰਾ {value1} ਲੀਟਰ ਹੈ, ਤਾਂ ਘੋਲ ਦੀ ਕੁੱਲ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-245": {
-        "template": "ਜੇ ਬਾਕੀ ਘਟਕ ਦੀ ਮਾਤਰਾ {value1} ਹੈ ਅਤੇ ਮੁੱਖ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {componentRate}% ਹੈ, ਤਾਂ ਕੁੱਲ ਮਿਸ਼ਰਣ ਲੱਭੋ।",
+        "template": "ਅਲਕੋਹਲ ਦੇ ਘੋਲ ਵਿੱਚ {componentRate}% ਅਲਕੋਹਲ ਹੈ। ਜੇ ਪਾਣੀ ਦੀ ਮਾਤਰਾ {value1} ਲੀਟਰ ਹੈ, ਤਾਂ ਘੋਲ ਦੀ ਕੁੱਲ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-246": {
-        "template": "ਜੇ ਬਾਕੀ ਘਟਕ ਦੀ ਮਾਤਰਾ {value1} ਹੈ ਅਤੇ ਮੁੱਖ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {componentRate}% ਹੈ, ਤਾਂ ਕੁੱਲ ਮਿਸ਼ਰਣ ਲੱਭੋ।",
+        "template": "ਪੇਂਟ ਦੇ ਮਿਸ਼ਰਣ ਵਿੱਚ {componentRate}% ਰੰਗਦ੍ਰਵ ਹੈ। ਜੇ ਥਿਨਰ ਦੀ ਮਾਤਰਾ {value1} ਲੀਟਰ ਹੈ, ਤਾਂ ਮਿਸ਼ਰਣ ਦੀ ਕੁੱਲ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-247": {
-        "template": "ਜੇ ਬਾਕੀ ਘਟਕ ਦੀ ਮਾਤਰਾ {value1} ਹੈ ਅਤੇ ਮੁੱਖ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {componentRate}% ਹੈ, ਤਾਂ ਕੁੱਲ ਮਿਸ਼ਰਣ ਲੱਭੋ।",
+        "template": "ਖੰਡ ਦੇ ਸ਼ਰਬਤ ਵਿੱਚ {componentRate}% ਖੰਡ ਹੈ। ਜੇ ਪਾਣੀ ਦੀ ਮਾਤਰਾ {value1} ਲੀਟਰ ਹੈ, ਤਾਂ ਸ਼ਰਬਤ ਦੀ ਕੁੱਲ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-248": {
-        "template": "ਜੇ ਬਾਕੀ ਘਟਕ ਦੀ ਮਾਤਰਾ {value1} ਹੈ ਅਤੇ ਮੁੱਖ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {componentRate}% ਹੈ, ਤਾਂ ਕੁੱਲ ਮਿਸ਼ਰਣ ਲੱਭੋ।",
+        "template": "ਖਾਦ ਦੇ ਮਿਸ਼ਰਣ ਵਿੱਚ {componentRate}% ਪੋਸ਼ਕ ਤੱਤ ਹੈ। ਜੇ ਆਧਾਰ ਪਦਾਰਥ ਦੀ ਮਾਤਰਾ {value1} ਕਿਲੋ ਹੈ, ਤਾਂ ਮਿਸ਼ਰਣ ਦੀ ਕੁੱਲ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-249": {
-        "template": "ਜੇ ਬਾਕੀ ਘਟਕ ਦੀ ਮਾਤਰਾ {value1} ਹੈ ਅਤੇ ਮੁੱਖ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {componentRate}% ਹੈ, ਤਾਂ ਕੁੱਲ ਮਿਸ਼ਰਣ ਲੱਭੋ।",
+        "template": "ਧਾਤ ਦੇ ਮਿਸ਼ਰਣ ਵਿੱਚ {componentRate}% ਤਾਂਬਾ ਹੈ। ਜੇ ਹੋਰ ਧਾਤ ਦੀ ਮਾਤਰਾ {value1} ਕਿਲੋ ਹੈ, ਤਾਂ ਮਿਸ਼ਰਣ ਦੀ ਕੁੱਲ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-250": {
-        "template": "ਜੇ ਬਾਕੀ ਘਟਕ ਦੀ ਮਾਤਰਾ {value1} ਹੈ ਅਤੇ ਮੁੱਖ ਘਟਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {componentRate}% ਹੈ, ਤਾਂ ਕੁੱਲ ਮਿਸ਼ਰਣ ਲੱਭੋ।",
+        "template": "ਰਸਾਇਣਕ ਘੋਲ ਵਿੱਚ {componentRate}% ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ ਹੈ। ਜੇ ਘੋਲਕ ਦੀ ਮਾਤਰਾ {value1} ਲੀਟਰ ਹੈ, ਤਾਂ ਘੋਲ ਦੀ ਕੁੱਲ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       }
     }
@@ -1022,203 +1022,203 @@
   "PCT-CP-006": {
     "families": {
       "PCT-QL-251": {
-        "template": "ਜੇ ਕਿਸੇ ਵਸਤੂ ਵਿੱਚ ਪਾਣੀ {waterRate}% ਹੈ ਅਤੇ ਸੁਕਾਉਣ ਤੋਂ ਬਾਅਦ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਭਾਰ {baseValue} ਹੈ, ਤਾਂ ਅੰਤਿਮ ਭਾਰ ਲੱਭੋ।",
+        "template": "ਤਾਜ਼ੇ ਅੰਗੂਰਾਂ ਵਿੱਚ {waterRate}% ਪਾਣੀ ਹੁੰਦਾ ਹੈ। ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਭਾਰ ਵਿੱਚ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ। ਜੇ ਤਾਜ਼ੇ ਅੰਗੂਰਾਂ ਦਾ ਭਾਰ {baseValue} ਕਿਲੋ ਹੈ, ਤਾਂ ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਭਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-252": {
-        "template": "ਜੇ ਕਿਸੇ ਵਸਤੂ ਵਿੱਚ ਪਾਣੀ {waterRate}% ਹੈ ਅਤੇ ਸੁਕਾਉਣ ਤੋਂ ਬਾਅਦ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਭਾਰ {baseValue} ਹੈ, ਤਾਂ ਅੰਤਿਮ ਭਾਰ ਲੱਭੋ।",
+        "template": "ਤਾਜ਼ੇ ਸੇਬਾਂ ਵਿੱਚ {waterRate}% ਪਾਣੀ ਹੁੰਦਾ ਹੈ। ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਭਾਰ ਵਿੱਚ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ। ਜੇ ਤਾਜ਼ੇ ਸੇਬਾਂ ਦਾ ਭਾਰ {baseValue} ਕਿਲੋ ਹੈ, ਤਾਂ ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਭਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-253": {
-        "template": "ਜੇ ਕਿਸੇ ਵਸਤੂ ਵਿੱਚ ਪਾਣੀ {waterRate}% ਹੈ ਅਤੇ ਸੁਕਾਉਣ ਤੋਂ ਬਾਅਦ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਭਾਰ {baseValue} ਹੈ, ਤਾਂ ਅੰਤਿਮ ਭਾਰ ਲੱਭੋ।",
+        "template": "ਤਾਜ਼ੇ ਟਮਾਟਰਾਂ ਵਿੱਚ {waterRate}% ਪਾਣੀ ਹੁੰਦਾ ਹੈ। ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਭਾਰ ਵਿੱਚ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ। ਜੇ ਤਾਜ਼ੇ ਟਮਾਟਰਾਂ ਦਾ ਭਾਰ {baseValue} ਕਿਲੋ ਹੈ, ਤਾਂ ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਭਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-254": {
-        "template": "ਜੇ ਕਿਸੇ ਵਸਤੂ ਵਿੱਚ ਪਾਣੀ {waterRate}% ਹੈ ਅਤੇ ਸੁਕਾਉਣ ਤੋਂ ਬਾਅਦ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਭਾਰ {baseValue} ਹੈ, ਤਾਂ ਅੰਤਿਮ ਭਾਰ ਲੱਭੋ।",
+        "template": "ਤਾਜ਼ੇ ਆਲੂਬੁਖ਼ਾਰਿਆਂ ਵਿੱਚ {waterRate}% ਪਾਣੀ ਹੁੰਦਾ ਹੈ। ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਭਾਰ ਵਿੱਚ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ। ਜੇ ਤਾਜ਼ੇ ਆਲੂਬੁਖ਼ਾਰਿਆਂ ਦਾ ਭਾਰ {baseValue} ਕਿਲੋ ਹੈ, ਤਾਂ ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਭਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-255": {
-        "template": "ਜੇ ਕਿਸੇ ਵਸਤੂ ਵਿੱਚ ਪਾਣੀ {waterRate}% ਹੈ ਅਤੇ ਸੁਕਾਉਣ ਤੋਂ ਬਾਅਦ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਭਾਰ {baseValue} ਹੈ, ਤਾਂ ਅੰਤਿਮ ਭਾਰ ਲੱਭੋ।",
+        "template": "ਤਾਜ਼ੀਆਂ ਖੁਰਮਾਨੀਆਂ ਵਿੱਚ {waterRate}% ਪਾਣੀ ਹੁੰਦਾ ਹੈ। ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਭਾਰ ਵਿੱਚ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ। ਜੇ ਤਾਜ਼ੀਆਂ ਖੁਰਮਾਨੀਆਂ ਦਾ ਭਾਰ {baseValue} ਕਿਲੋ ਹੈ, ਤਾਂ ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਭਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-256": {
-        "template": "ਜੇ ਕਿਸੇ ਵਸਤੂ ਵਿੱਚ ਪਾਣੀ {waterRate}% ਹੈ ਅਤੇ ਸੁਕਾਉਣ ਤੋਂ ਬਾਅਦ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਭਾਰ {baseValue} ਹੈ, ਤਾਂ ਅੰਤਿਮ ਭਾਰ ਲੱਭੋ।",
+        "template": "ਤਾਜ਼ੇ ਬੇਰਾਂ ਵਿੱਚ {waterRate}% ਪਾਣੀ ਹੁੰਦਾ ਹੈ। ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਭਾਰ ਵਿੱਚ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ। ਜੇ ਤਾਜ਼ੇ ਬੇਰਾਂ ਦਾ ਭਾਰ {baseValue} ਕਿਲੋ ਹੈ, ਤਾਂ ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਭਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-257": {
-        "template": "ਜੇ ਕਿਸੇ ਵਸਤੂ ਵਿੱਚ ਪਾਣੀ {waterRate}% ਹੈ ਅਤੇ ਸੁਕਾਉਣ ਤੋਂ ਬਾਅਦ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਭਾਰ {baseValue} ਹੈ, ਤਾਂ ਅੰਤਿਮ ਭਾਰ ਲੱਭੋ।",
+        "template": "ਗਿੱਲੇ ਅਨਾਜ ਵਿੱਚ {waterRate}% ਪਾਣੀ ਹੁੰਦਾ ਹੈ। ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਭਾਰ ਵਿੱਚ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ। ਜੇ ਗਿੱਲੇ ਅਨਾਜ ਦਾ ਭਾਰ {baseValue} ਕਿਲੋ ਹੈ, ਤਾਂ ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਭਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-258": {
-        "template": "ਜੇ ਕਿਸੇ ਵਸਤੂ ਵਿੱਚ ਪਾਣੀ {waterRate}% ਹੈ ਅਤੇ ਸੁਕਾਉਣ ਤੋਂ ਬਾਅਦ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਭਾਰ {baseValue} ਹੈ, ਤਾਂ ਅੰਤਿਮ ਭਾਰ ਲੱਭੋ।",
+        "template": "ਤਾਜ਼ੇ ਛੁਹਾਰਿਆਂ ਵਿੱਚ {waterRate}% ਪਾਣੀ ਹੁੰਦਾ ਹੈ। ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਭਾਰ ਵਿੱਚ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ। ਜੇ ਤਾਜ਼ੇ ਛੁਹਾਰਿਆਂ ਦਾ ਭਾਰ {baseValue} ਕਿਲੋ ਹੈ, ਤਾਂ ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਭਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-259": {
-        "template": "ਜੇ ਕਿਸੇ ਵਸਤੂ ਵਿੱਚ ਪਾਣੀ {waterRate}% ਹੈ ਅਤੇ ਸੁਕਾਉਣ ਤੋਂ ਬਾਅਦ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਭਾਰ {baseValue} ਹੈ, ਤਾਂ ਅੰਤਿਮ ਭਾਰ ਲੱਭੋ।",
+        "template": "ਤਾਜ਼ੇ ਅੰਜੀਰਾਂ ਵਿੱਚ {waterRate}% ਪਾਣੀ ਹੁੰਦਾ ਹੈ। ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਭਾਰ ਵਿੱਚ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ। ਜੇ ਤਾਜ਼ੇ ਅੰਜੀਰਾਂ ਦਾ ਭਾਰ {baseValue} ਕਿਲੋ ਹੈ, ਤਾਂ ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਭਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-260": {
-        "template": "ਜੇ ਕਿਸੇ ਵਸਤੂ ਵਿੱਚ ਪਾਣੀ {waterRate}% ਹੈ ਅਤੇ ਸੁਕਾਉਣ ਤੋਂ ਬਾਅਦ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਭਾਰ {baseValue} ਹੈ, ਤਾਂ ਅੰਤਿਮ ਭਾਰ ਲੱਭੋ।",
+        "template": "ਤਾਜ਼ੀਆਂ ਮਿਰਚਾਂ ਵਿੱਚ {waterRate}% ਪਾਣੀ ਹੁੰਦਾ ਹੈ। ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਭਾਰ ਵਿੱਚ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ। ਜੇ ਤਾਜ਼ੀਆਂ ਮਿਰਚਾਂ ਦਾ ਭਾਰ {baseValue} ਕਿਲੋ ਹੈ, ਤਾਂ ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਭਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-261": {
-        "template": "ਜੇ ਕਿਸੇ ਵਸਤੂ ਵਿੱਚ ਪਾਣੀ {waterRate}% ਹੈ ਅਤੇ ਸੁਕਾਉਣ ਤੋਂ ਬਾਅਦ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਭਾਰ {baseValue} ਹੈ, ਤਾਂ ਨਿਕਲਿਆ ਪਾਣੀ ਲੱਭੋ।",
+        "template": "ਤਾਜ਼ੇ ਅੰਗੂਰਾਂ ਵਿੱਚ {waterRate}% ਪਾਣੀ ਹੁੰਦਾ ਹੈ। ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਭਾਰ ਵਿੱਚ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ। ਜੇ ਤਾਜ਼ੇ ਅੰਗੂਰਾਂ ਦਾ ਭਾਰ {baseValue} ਕਿਲੋ ਹੈ, ਤਾਂ ਸੁੱਕਣ ਵਿੱਚ ਘਟੇ ਪਾਣੀ ਦਾ ਭਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-262": {
-        "template": "ਜੇ ਕਿਸੇ ਵਸਤੂ ਵਿੱਚ ਪਾਣੀ {waterRate}% ਹੈ ਅਤੇ ਸੁਕਾਉਣ ਤੋਂ ਬਾਅਦ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਭਾਰ {baseValue} ਹੈ, ਤਾਂ ਨਿਕਲਿਆ ਪਾਣੀ ਲੱਭੋ।",
+        "template": "ਤਾਜ਼ੇ ਸੇਬਾਂ ਵਿੱਚ {waterRate}% ਪਾਣੀ ਹੁੰਦਾ ਹੈ। ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਭਾਰ ਵਿੱਚ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ। ਜੇ ਤਾਜ਼ੇ ਸੇਬਾਂ ਦਾ ਭਾਰ {baseValue} ਕਿਲੋ ਹੈ, ਤਾਂ ਸੁੱਕਣ ਵਿੱਚ ਘਟੇ ਪਾਣੀ ਦਾ ਭਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-263": {
-        "template": "ਜੇ ਕਿਸੇ ਵਸਤੂ ਵਿੱਚ ਪਾਣੀ {waterRate}% ਹੈ ਅਤੇ ਸੁਕਾਉਣ ਤੋਂ ਬਾਅਦ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਭਾਰ {baseValue} ਹੈ, ਤਾਂ ਨਿਕਲਿਆ ਪਾਣੀ ਲੱਭੋ।",
+        "template": "ਤਾਜ਼ੇ ਟਮਾਟਰਾਂ ਵਿੱਚ {waterRate}% ਪਾਣੀ ਹੁੰਦਾ ਹੈ। ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਭਾਰ ਵਿੱਚ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ। ਜੇ ਤਾਜ਼ੇ ਟਮਾਟਰਾਂ ਦਾ ਭਾਰ {baseValue} ਕਿਲੋ ਹੈ, ਤਾਂ ਸੁੱਕਣ ਵਿੱਚ ਘਟੇ ਪਾਣੀ ਦਾ ਭਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-264": {
-        "template": "ਜੇ ਕਿਸੇ ਵਸਤੂ ਵਿੱਚ ਪਾਣੀ {waterRate}% ਹੈ ਅਤੇ ਸੁਕਾਉਣ ਤੋਂ ਬਾਅਦ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਭਾਰ {baseValue} ਹੈ, ਤਾਂ ਨਿਕਲਿਆ ਪਾਣੀ ਲੱਭੋ।",
+        "template": "ਤਾਜ਼ੇ ਆਲੂਬੁਖ਼ਾਰਿਆਂ ਵਿੱਚ {waterRate}% ਪਾਣੀ ਹੁੰਦਾ ਹੈ। ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਭਾਰ ਵਿੱਚ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ। ਜੇ ਤਾਜ਼ੇ ਆਲੂਬੁਖ਼ਾਰਿਆਂ ਦਾ ਭਾਰ {baseValue} ਕਿਲੋ ਹੈ, ਤਾਂ ਸੁੱਕਣ ਵਿੱਚ ਘਟੇ ਪਾਣੀ ਦਾ ਭਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-265": {
-        "template": "ਜੇ ਕਿਸੇ ਵਸਤੂ ਵਿੱਚ ਪਾਣੀ {waterRate}% ਹੈ ਅਤੇ ਸੁਕਾਉਣ ਤੋਂ ਬਾਅਦ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਭਾਰ {baseValue} ਹੈ, ਤਾਂ ਨਿਕਲਿਆ ਪਾਣੀ ਲੱਭੋ।",
+        "template": "ਤਾਜ਼ੀਆਂ ਖੁਰਮਾਨੀਆਂ ਵਿੱਚ {waterRate}% ਪਾਣੀ ਹੁੰਦਾ ਹੈ। ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਭਾਰ ਵਿੱਚ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ। ਜੇ ਤਾਜ਼ੀਆਂ ਖੁਰਮਾਨੀਆਂ ਦਾ ਭਾਰ {baseValue} ਕਿਲੋ ਹੈ, ਤਾਂ ਸੁੱਕਣ ਵਿੱਚ ਘਟੇ ਪਾਣੀ ਦਾ ਭਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-266": {
-        "template": "ਜੇ ਕਿਸੇ ਵਸਤੂ ਵਿੱਚ ਪਾਣੀ {waterRate}% ਹੈ ਅਤੇ ਸੁਕਾਉਣ ਤੋਂ ਬਾਅਦ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਭਾਰ {baseValue} ਹੈ, ਤਾਂ ਨਿਕਲਿਆ ਪਾਣੀ ਲੱਭੋ।",
+        "template": "ਤਾਜ਼ੇ ਬੇਰਾਂ ਵਿੱਚ {waterRate}% ਪਾਣੀ ਹੁੰਦਾ ਹੈ। ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਭਾਰ ਵਿੱਚ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ। ਜੇ ਤਾਜ਼ੇ ਬੇਰਾਂ ਦਾ ਭਾਰ {baseValue} ਕਿਲੋ ਹੈ, ਤਾਂ ਸੁੱਕਣ ਵਿੱਚ ਘਟੇ ਪਾਣੀ ਦਾ ਭਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-267": {
-        "template": "ਜੇ ਕਿਸੇ ਵਸਤੂ ਵਿੱਚ ਪਾਣੀ {waterRate}% ਹੈ ਅਤੇ ਸੁਕਾਉਣ ਤੋਂ ਬਾਅਦ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਭਾਰ {baseValue} ਹੈ, ਤਾਂ ਨਿਕਲਿਆ ਪਾਣੀ ਲੱਭੋ।",
+        "template": "ਗਿੱਲੇ ਅਨਾਜ ਵਿੱਚ {waterRate}% ਪਾਣੀ ਹੁੰਦਾ ਹੈ। ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਭਾਰ ਵਿੱਚ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ। ਜੇ ਗਿੱਲੇ ਅਨਾਜ ਦਾ ਭਾਰ {baseValue} ਕਿਲੋ ਹੈ, ਤਾਂ ਸੁੱਕਣ ਵਿੱਚ ਘਟੇ ਪਾਣੀ ਦਾ ਭਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-268": {
-        "template": "ਜੇ ਕਿਸੇ ਵਸਤੂ ਵਿੱਚ ਪਾਣੀ {waterRate}% ਹੈ ਅਤੇ ਸੁਕਾਉਣ ਤੋਂ ਬਾਅਦ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਭਾਰ {baseValue} ਹੈ, ਤਾਂ ਨਿਕਲਿਆ ਪਾਣੀ ਲੱਭੋ।",
+        "template": "ਤਾਜ਼ੇ ਛੁਹਾਰਿਆਂ ਵਿੱਚ {waterRate}% ਪਾਣੀ ਹੁੰਦਾ ਹੈ। ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਭਾਰ ਵਿੱਚ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ। ਜੇ ਤਾਜ਼ੇ ਛੁਹਾਰਿਆਂ ਦਾ ਭਾਰ {baseValue} ਕਿਲੋ ਹੈ, ਤਾਂ ਸੁੱਕਣ ਵਿੱਚ ਘਟੇ ਪਾਣੀ ਦਾ ਭਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-269": {
-        "template": "ਜੇ ਕਿਸੇ ਵਸਤੂ ਵਿੱਚ ਪਾਣੀ {waterRate}% ਹੈ ਅਤੇ ਸੁਕਾਉਣ ਤੋਂ ਬਾਅਦ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਭਾਰ {baseValue} ਹੈ, ਤਾਂ ਨਿਕਲਿਆ ਪਾਣੀ ਲੱਭੋ।",
+        "template": "ਤਾਜ਼ੇ ਅੰਜੀਰਾਂ ਵਿੱਚ {waterRate}% ਪਾਣੀ ਹੁੰਦਾ ਹੈ। ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਭਾਰ ਵਿੱਚ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ। ਜੇ ਤਾਜ਼ੇ ਅੰਜੀਰਾਂ ਦਾ ਭਾਰ {baseValue} ਕਿਲੋ ਹੈ, ਤਾਂ ਸੁੱਕਣ ਵਿੱਚ ਘਟੇ ਪਾਣੀ ਦਾ ਭਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-270": {
-        "template": "ਜੇ ਕਿਸੇ ਵਸਤੂ ਵਿੱਚ ਪਾਣੀ {waterRate}% ਹੈ ਅਤੇ ਸੁਕਾਉਣ ਤੋਂ ਬਾਅਦ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਭਾਰ {baseValue} ਹੈ, ਤਾਂ ਨਿਕਲਿਆ ਪਾਣੀ ਲੱਭੋ।",
+        "template": "ਤਾਜ਼ੀਆਂ ਮਿਰਚਾਂ ਵਿੱਚ {waterRate}% ਪਾਣੀ ਹੁੰਦਾ ਹੈ। ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਭਾਰ ਵਿੱਚ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਜਾਂਦਾ ਹੈ। ਜੇ ਤਾਜ਼ੀਆਂ ਮਿਰਚਾਂ ਦਾ ਭਾਰ {baseValue} ਕਿਲੋ ਹੈ, ਤਾਂ ਸੁੱਕਣ ਵਿੱਚ ਘਟੇ ਪਾਣੀ ਦਾ ਭਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-271": {
-        "template": "ਜੇ ਕਿਸੇ ਘੋਲ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ ਵਿੱਲੀਨ ਪਦਾਰਥ {oldRate}% ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਆਇਤਨ {baseValue} ਹੈ, ਤਾਂ ਅੰਤਿਮ ਆਇਤਨ ਲੱਭੋ।",
+        "template": "ਖੰਡ ਦੇ ਘੋਲ ਵਿੱਚ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {oldRate}% ਹੈ। ਕੁਝ ਪਾਣੀ ਵਾਸ਼ਪ ਬਣਨ ਤੋਂ ਬਾਅਦ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਸ਼ੁਰੂਆਤੀ ਮਾਤਰਾ {baseValue} ਲੀਟਰ ਹੈ, ਤਾਂ ਘੋਲ ਦੀ ਅੰਤਿਮ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-272": {
-        "template": "ਜੇ ਕਿਸੇ ਘੋਲ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ ਵਿੱਲੀਨ ਪਦਾਰਥ {oldRate}% ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਆਇਤਨ {baseValue} ਹੈ, ਤਾਂ ਅੰਤਿਮ ਆਇਤਨ ਲੱਭੋ।",
+        "template": "ਨਮਕ ਦੇ ਘੋਲ ਵਿੱਚ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {oldRate}% ਹੈ। ਕੁਝ ਪਾਣੀ ਵਾਸ਼ਪ ਬਣਨ ਤੋਂ ਬਾਅਦ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਸ਼ੁਰੂਆਤੀ ਮਾਤਰਾ {baseValue} ਲੀਟਰ ਹੈ, ਤਾਂ ਘੋਲ ਦੀ ਅੰਤਿਮ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-273": {
-        "template": "ਜੇ ਕਿਸੇ ਘੋਲ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ ਵਿੱਲੀਨ ਪਦਾਰਥ {oldRate}% ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਆਇਤਨ {baseValue} ਹੈ, ਤਾਂ ਅੰਤਿਮ ਆਇਤਨ ਲੱਭੋ।",
+        "template": "ਤੇਜ਼ਾਬ ਦੇ ਘੋਲ ਵਿੱਚ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {oldRate}% ਹੈ। ਕੁਝ ਪਾਣੀ ਵਾਸ਼ਪ ਬਣਨ ਤੋਂ ਬਾਅਦ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਸ਼ੁਰੂਆਤੀ ਮਾਤਰਾ {baseValue} ਲੀਟਰ ਹੈ, ਤਾਂ ਘੋਲ ਦੀ ਅੰਤਿਮ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-274": {
-        "template": "ਜੇ ਕਿਸੇ ਘੋਲ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ ਵਿੱਲੀਨ ਪਦਾਰਥ {oldRate}% ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਆਇਤਨ {baseValue} ਹੈ, ਤਾਂ ਅੰਤਿਮ ਆਇਤਨ ਲੱਭੋ।",
+        "template": "ਸਿਆਹੀ ਦੇ ਘੋਲ ਵਿੱਚ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {oldRate}% ਹੈ। ਕੁਝ ਪਾਣੀ ਵਾਸ਼ਪ ਬਣਨ ਤੋਂ ਬਾਅਦ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਸ਼ੁਰੂਆਤੀ ਮਾਤਰਾ {baseValue} ਲੀਟਰ ਹੈ, ਤਾਂ ਘੋਲ ਦੀ ਅੰਤਿਮ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-275": {
-        "template": "ਜੇ ਕਿਸੇ ਘੋਲ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ ਵਿੱਲੀਨ ਪਦਾਰਥ {oldRate}% ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਆਇਤਨ {baseValue} ਹੈ, ਤਾਂ ਅੰਤਿਮ ਆਇਤਨ ਲੱਭੋ।",
+        "template": "ਦਵਾਈ ਦੇ ਘੋਲ ਵਿੱਚ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {oldRate}% ਹੈ। ਕੁਝ ਪਾਣੀ ਵਾਸ਼ਪ ਬਣਨ ਤੋਂ ਬਾਅਦ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਸ਼ੁਰੂਆਤੀ ਮਾਤਰਾ {baseValue} ਲੀਟਰ ਹੈ, ਤਾਂ ਘੋਲ ਦੀ ਅੰਤਿਮ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-276": {
-        "template": "ਜੇ ਕਿਸੇ ਘੋਲ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ ਵਿੱਲੀਨ ਪਦਾਰਥ {oldRate}% ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਆਇਤਨ {baseValue} ਹੈ, ਤਾਂ ਅੰਤਿਮ ਆਇਤਨ ਲੱਭੋ।",
+        "template": "ਰਸਾਇਣਕ ਘੋਲ ਵਿੱਚ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {oldRate}% ਹੈ। ਕੁਝ ਪਾਣੀ ਵਾਸ਼ਪ ਬਣਨ ਤੋਂ ਬਾਅਦ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਸ਼ੁਰੂਆਤੀ ਮਾਤਰਾ {baseValue} ਲੀਟਰ ਹੈ, ਤਾਂ ਘੋਲ ਦੀ ਅੰਤਿਮ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-277": {
-        "template": "ਜੇ ਕਿਸੇ ਘੋਲ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ ਵਿੱਲੀਨ ਪਦਾਰਥ {oldRate}% ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਆਇਤਨ {baseValue} ਹੈ, ਤਾਂ ਅੰਤਿਮ ਆਇਤਨ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਯੋਗਸ਼ਾਲਾ ਦੇ ਨਮੂਨੇ ਵਿੱਚ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {oldRate}% ਹੈ। ਕੁਝ ਪਾਣੀ ਵਾਸ਼ਪ ਬਣਨ ਤੋਂ ਬਾਅਦ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਸ਼ੁਰੂਆਤੀ ਮਾਤਰਾ {baseValue} ਲੀਟਰ ਹੈ, ਤਾਂ ਘੋਲ ਦੀ ਅੰਤਿਮ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-278": {
-        "template": "ਜੇ ਕਿਸੇ ਘੋਲ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ ਵਿੱਲੀਨ ਪਦਾਰਥ {oldRate}% ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਆਇਤਨ {baseValue} ਹੈ, ਤਾਂ ਅੰਤਿਮ ਆਇਤਨ ਲੱਭੋ।",
+        "template": "ਸ਼ਰਬਤ ਵਿੱਚ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {oldRate}% ਹੈ। ਕੁਝ ਪਾਣੀ ਵਾਸ਼ਪ ਬਣਨ ਤੋਂ ਬਾਅਦ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਸ਼ੁਰੂਆਤੀ ਮਾਤਰਾ {baseValue} ਲੀਟਰ ਹੈ, ਤਾਂ ਘੋਲ ਦੀ ਅੰਤਿਮ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-279": {
-        "template": "ਜੇ ਕਿਸੇ ਘੋਲ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ ਵਿੱਲੀਨ ਪਦਾਰਥ {oldRate}% ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਆਇਤਨ {baseValue} ਹੈ, ਤਾਂ ਅੰਤਿਮ ਆਇਤਨ ਲੱਭੋ।",
+        "template": "ਰੰਗ ਦੇ ਘੋਲ ਵਿੱਚ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {oldRate}% ਹੈ। ਕੁਝ ਪਾਣੀ ਵਾਸ਼ਪ ਬਣਨ ਤੋਂ ਬਾਅਦ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਸ਼ੁਰੂਆਤੀ ਮਾਤਰਾ {baseValue} ਲੀਟਰ ਹੈ, ਤਾਂ ਘੋਲ ਦੀ ਅੰਤਿਮ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-280": {
-        "template": "ਜੇ ਕਿਸੇ ਘੋਲ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ ਵਿੱਲੀਨ ਪਦਾਰਥ {oldRate}% ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਆਇਤਨ {baseValue} ਹੈ, ਤਾਂ ਅੰਤਿਮ ਆਇਤਨ ਲੱਭੋ।",
+        "template": "ਗਲੂਕੋਜ਼ ਦੇ ਘੋਲ ਵਿੱਚ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {oldRate}% ਹੈ। ਕੁਝ ਪਾਣੀ ਵਾਸ਼ਪ ਬਣਨ ਤੋਂ ਬਾਅਦ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਸ਼ੁਰੂਆਤੀ ਮਾਤਰਾ {baseValue} ਲੀਟਰ ਹੈ, ਤਾਂ ਘੋਲ ਦੀ ਅੰਤਿਮ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-281": {
-        "template": "ਜੇ ਕਿਸੇ ਘੋਲ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ ਵਿੱਲੀਨ ਪਦਾਰਥ {oldRate}% ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਆਇਤਨ {baseValue} ਹੈ, ਤਾਂ ਭਾਫ਼ ਬਣੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਖੰਡ ਦੇ ਘੋਲ ਵਿੱਚ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {oldRate}% ਹੈ। ਕੁਝ ਪਾਣੀ ਵਾਸ਼ਪ ਬਣਨ ਤੋਂ ਬਾਅਦ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਸ਼ੁਰੂਆਤੀ ਮਾਤਰਾ {baseValue} ਲੀਟਰ ਹੈ, ਤਾਂ ਵਾਸ਼ਪ ਬਣੇ ਪਾਣੀ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-282": {
-        "template": "ਜੇ ਕਿਸੇ ਘੋਲ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ ਵਿੱਲੀਨ ਪਦਾਰਥ {oldRate}% ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਆਇਤਨ {baseValue} ਹੈ, ਤਾਂ ਭਾਫ਼ ਬਣੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਨਮਕ ਦੇ ਘੋਲ ਵਿੱਚ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {oldRate}% ਹੈ। ਕੁਝ ਪਾਣੀ ਵਾਸ਼ਪ ਬਣਨ ਤੋਂ ਬਾਅਦ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਸ਼ੁਰੂਆਤੀ ਮਾਤਰਾ {baseValue} ਲੀਟਰ ਹੈ, ਤਾਂ ਵਾਸ਼ਪ ਬਣੇ ਪਾਣੀ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-283": {
-        "template": "ਜੇ ਕਿਸੇ ਘੋਲ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ ਵਿੱਲੀਨ ਪਦਾਰਥ {oldRate}% ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਆਇਤਨ {baseValue} ਹੈ, ਤਾਂ ਭਾਫ਼ ਬਣੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਤੇਜ਼ਾਬ ਦੇ ਘੋਲ ਵਿੱਚ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {oldRate}% ਹੈ। ਕੁਝ ਪਾਣੀ ਵਾਸ਼ਪ ਬਣਨ ਤੋਂ ਬਾਅਦ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਸ਼ੁਰੂਆਤੀ ਮਾਤਰਾ {baseValue} ਲੀਟਰ ਹੈ, ਤਾਂ ਵਾਸ਼ਪ ਬਣੇ ਪਾਣੀ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-284": {
-        "template": "ਜੇ ਕਿਸੇ ਘੋਲ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ ਵਿੱਲੀਨ ਪਦਾਰਥ {oldRate}% ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਆਇਤਨ {baseValue} ਹੈ, ਤਾਂ ਭਾਫ਼ ਬਣੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਸਿਆਹੀ ਦੇ ਘੋਲ ਵਿੱਚ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {oldRate}% ਹੈ। ਕੁਝ ਪਾਣੀ ਵਾਸ਼ਪ ਬਣਨ ਤੋਂ ਬਾਅਦ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਸ਼ੁਰੂਆਤੀ ਮਾਤਰਾ {baseValue} ਲੀਟਰ ਹੈ, ਤਾਂ ਵਾਸ਼ਪ ਬਣੇ ਪਾਣੀ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-285": {
-        "template": "ਜੇ ਕਿਸੇ ਘੋਲ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ ਵਿੱਲੀਨ ਪਦਾਰਥ {oldRate}% ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਆਇਤਨ {baseValue} ਹੈ, ਤਾਂ ਭਾਫ਼ ਬਣੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਦਵਾਈ ਦੇ ਘੋਲ ਵਿੱਚ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {oldRate}% ਹੈ। ਕੁਝ ਪਾਣੀ ਵਾਸ਼ਪ ਬਣਨ ਤੋਂ ਬਾਅਦ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਸ਼ੁਰੂਆਤੀ ਮਾਤਰਾ {baseValue} ਲੀਟਰ ਹੈ, ਤਾਂ ਵਾਸ਼ਪ ਬਣੇ ਪਾਣੀ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-286": {
-        "template": "ਜੇ ਕਿਸੇ ਘੋਲ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ ਵਿੱਲੀਨ ਪਦਾਰਥ {oldRate}% ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਆਇਤਨ {baseValue} ਹੈ, ਤਾਂ ਭਾਫ਼ ਬਣੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਰਸਾਇਣਕ ਘੋਲ ਵਿੱਚ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {oldRate}% ਹੈ। ਕੁਝ ਪਾਣੀ ਵਾਸ਼ਪ ਬਣਨ ਤੋਂ ਬਾਅਦ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਸ਼ੁਰੂਆਤੀ ਮਾਤਰਾ {baseValue} ਲੀਟਰ ਹੈ, ਤਾਂ ਵਾਸ਼ਪ ਬਣੇ ਪਾਣੀ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-287": {
-        "template": "ਜੇ ਕਿਸੇ ਘੋਲ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ ਵਿੱਲੀਨ ਪਦਾਰਥ {oldRate}% ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਆਇਤਨ {baseValue} ਹੈ, ਤਾਂ ਭਾਫ਼ ਬਣੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਯੋਗਸ਼ਾਲਾ ਦੇ ਨਮੂਨੇ ਵਿੱਚ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {oldRate}% ਹੈ। ਕੁਝ ਪਾਣੀ ਵਾਸ਼ਪ ਬਣਨ ਤੋਂ ਬਾਅਦ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਸ਼ੁਰੂਆਤੀ ਮਾਤਰਾ {baseValue} ਲੀਟਰ ਹੈ, ਤਾਂ ਵਾਸ਼ਪ ਬਣੇ ਪਾਣੀ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-288": {
-        "template": "ਜੇ ਕਿਸੇ ਘੋਲ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ ਵਿੱਲੀਨ ਪਦਾਰਥ {oldRate}% ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਆਇਤਨ {baseValue} ਹੈ, ਤਾਂ ਭਾਫ਼ ਬਣੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਸ਼ਰਬਤ ਵਿੱਚ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {oldRate}% ਹੈ। ਕੁਝ ਪਾਣੀ ਵਾਸ਼ਪ ਬਣਨ ਤੋਂ ਬਾਅਦ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਸ਼ੁਰੂਆਤੀ ਮਾਤਰਾ {baseValue} ਲੀਟਰ ਹੈ, ਤਾਂ ਵਾਸ਼ਪ ਬਣੇ ਪਾਣੀ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-289": {
-        "template": "ਜੇ ਕਿਸੇ ਘੋਲ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ ਵਿੱਲੀਨ ਪਦਾਰਥ {oldRate}% ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਆਇਤਨ {baseValue} ਹੈ, ਤਾਂ ਭਾਫ਼ ਬਣੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਰੰਗ ਦੇ ਘੋਲ ਵਿੱਚ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {oldRate}% ਹੈ। ਕੁਝ ਪਾਣੀ ਵਾਸ਼ਪ ਬਣਨ ਤੋਂ ਬਾਅਦ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਸ਼ੁਰੂਆਤੀ ਮਾਤਰਾ {baseValue} ਲੀਟਰ ਹੈ, ਤਾਂ ਵਾਸ਼ਪ ਬਣੇ ਪਾਣੀ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-290": {
-        "template": "ਜੇ ਕਿਸੇ ਘੋਲ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ ਵਿੱਲੀਨ ਪਦਾਰਥ {oldRate}% ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਆਇਤਨ {baseValue} ਹੈ, ਤਾਂ ਭਾਫ਼ ਬਣੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਗਲੂਕੋਜ਼ ਦੇ ਘੋਲ ਵਿੱਚ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {oldRate}% ਹੈ। ਕੁਝ ਪਾਣੀ ਵਾਸ਼ਪ ਬਣਨ ਤੋਂ ਬਾਅਦ ਘੁਲਣਸ਼ੀਲ ਪਦਾਰਥ {newRate}% ਹੋ ਜਾਂਦਾ ਹੈ। ਜੇ ਸ਼ੁਰੂਆਤੀ ਮਾਤਰਾ {baseValue} ਲੀਟਰ ਹੈ, ਤਾਂ ਵਾਸ਼ਪ ਬਣੇ ਪਾਣੀ ਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-291": {
-        "template": "ਜੇ ਕਿਸੇ ਵਸਤੂ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ ਪਾਣੀ {waterRate}% ਸੀ ਅਤੇ ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਗਿਆ। ਜੇ ਅੰਤਿਮ ਭਾਰ {value1} ਹੈ, ਤਾਂ ਸ਼ੁਰੂਆਤੀ ਭਾਰ ਲੱਭੋ।",
+        "template": "ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਤਾਜ਼ੇ ਅੰਗੂਰਾਂ ਦਾ ਭਾਰ {value1} ਕਿਲੋ ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਵਿੱਚ {dryWaterRate}% ਪਾਣੀ ਹੈ। ਜੇ ਸ਼ੁਰੂ ਵਿੱਚ ਉਨ੍ਹਾਂ ਵਿੱਚ {waterRate}% ਪਾਣੀ ਸੀ, ਤਾਂ ਮੂਲ ਭਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-292": {
-        "template": "ਜੇ ਕਿਸੇ ਵਸਤੂ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ ਪਾਣੀ {waterRate}% ਸੀ ਅਤੇ ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਗਿਆ। ਜੇ ਅੰਤਿਮ ਭਾਰ {value1} ਹੈ, ਤਾਂ ਸ਼ੁਰੂਆਤੀ ਭਾਰ ਲੱਭੋ।",
+        "template": "ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਤਾਜ਼ੇ ਸੇਬਾਂ ਦਾ ਭਾਰ {value1} ਕਿਲੋ ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਵਿੱਚ {dryWaterRate}% ਪਾਣੀ ਹੈ। ਜੇ ਸ਼ੁਰੂ ਵਿੱਚ ਉਨ੍ਹਾਂ ਵਿੱਚ {waterRate}% ਪਾਣੀ ਸੀ, ਤਾਂ ਮੂਲ ਭਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-293": {
-        "template": "ਜੇ ਕਿਸੇ ਵਸਤੂ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ ਪਾਣੀ {waterRate}% ਸੀ ਅਤੇ ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਗਿਆ। ਜੇ ਅੰਤਿਮ ਭਾਰ {value1} ਹੈ, ਤਾਂ ਸ਼ੁਰੂਆਤੀ ਭਾਰ ਲੱਭੋ।",
+        "template": "ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਤਾਜ਼ੇ ਟਮਾਟਰਾਂ ਦਾ ਭਾਰ {value1} ਕਿਲੋ ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਵਿੱਚ {dryWaterRate}% ਪਾਣੀ ਹੈ। ਜੇ ਸ਼ੁਰੂ ਵਿੱਚ ਉਨ੍ਹਾਂ ਵਿੱਚ {waterRate}% ਪਾਣੀ ਸੀ, ਤਾਂ ਮੂਲ ਭਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-294": {
-        "template": "ਜੇ ਕਿਸੇ ਵਸਤੂ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ ਪਾਣੀ {waterRate}% ਸੀ ਅਤੇ ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਗਿਆ। ਜੇ ਅੰਤਿਮ ਭਾਰ {value1} ਹੈ, ਤਾਂ ਸ਼ੁਰੂਆਤੀ ਭਾਰ ਲੱਭੋ।",
+        "template": "ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਤਾਜ਼ੇ ਆਲੂਬੁਖ਼ਾਰਿਆਂ ਦਾ ਭਾਰ {value1} ਕਿਲੋ ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਵਿੱਚ {dryWaterRate}% ਪਾਣੀ ਹੈ। ਜੇ ਸ਼ੁਰੂ ਵਿੱਚ ਉਨ੍ਹਾਂ ਵਿੱਚ {waterRate}% ਪਾਣੀ ਸੀ, ਤਾਂ ਮੂਲ ਭਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-295": {
-        "template": "ਜੇ ਕਿਸੇ ਵਸਤੂ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ ਪਾਣੀ {waterRate}% ਸੀ ਅਤੇ ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਗਿਆ। ਜੇ ਅੰਤਿਮ ਭਾਰ {value1} ਹੈ, ਤਾਂ ਸ਼ੁਰੂਆਤੀ ਭਾਰ ਲੱਭੋ।",
+        "template": "ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਤਾਜ਼ੀਆਂ ਖੁਰਮਾਨੀਆਂ ਦਾ ਭਾਰ {value1} ਕਿਲੋ ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਵਿੱਚ {dryWaterRate}% ਪਾਣੀ ਹੈ। ਜੇ ਸ਼ੁਰੂ ਵਿੱਚ ਉਨ੍ਹਾਂ ਵਿੱਚ {waterRate}% ਪਾਣੀ ਸੀ, ਤਾਂ ਮੂਲ ਭਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-296": {
-        "template": "ਜੇ ਕਿਸੇ ਵਸਤੂ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ ਪਾਣੀ {waterRate}% ਸੀ ਅਤੇ ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਗਿਆ। ਜੇ ਅੰਤਿਮ ਭਾਰ {value1} ਹੈ, ਤਾਂ ਸ਼ੁਰੂਆਤੀ ਭਾਰ ਲੱਭੋ।",
+        "template": "ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਤਾਜ਼ੇ ਬੇਰਾਂ ਦਾ ਭਾਰ {value1} ਕਿਲੋ ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਵਿੱਚ {dryWaterRate}% ਪਾਣੀ ਹੈ। ਜੇ ਸ਼ੁਰੂ ਵਿੱਚ ਉਨ੍ਹਾਂ ਵਿੱਚ {waterRate}% ਪਾਣੀ ਸੀ, ਤਾਂ ਮੂਲ ਭਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-297": {
-        "template": "ਜੇ ਕਿਸੇ ਵਸਤੂ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ ਪਾਣੀ {waterRate}% ਸੀ ਅਤੇ ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਗਿਆ। ਜੇ ਅੰਤਿਮ ਭਾਰ {value1} ਹੈ, ਤਾਂ ਸ਼ੁਰੂਆਤੀ ਭਾਰ ਲੱਭੋ।",
+        "template": "ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਗਿੱਲੇ ਅਨਾਜ ਦਾ ਭਾਰ {value1} ਕਿਲੋ ਹੈ ਅਤੇ ਉਸ ਵਿੱਚ {dryWaterRate}% ਪਾਣੀ ਹੈ। ਜੇ ਸ਼ੁਰੂ ਵਿੱਚ ਉਸ ਵਿੱਚ {waterRate}% ਪਾਣੀ ਸੀ, ਤਾਂ ਮੂਲ ਭਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-298": {
-        "template": "ਜੇ ਕਿਸੇ ਵਸਤੂ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ ਪਾਣੀ {waterRate}% ਸੀ ਅਤੇ ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਗਿਆ। ਜੇ ਅੰਤਿਮ ਭਾਰ {value1} ਹੈ, ਤਾਂ ਸ਼ੁਰੂਆਤੀ ਭਾਰ ਲੱਭੋ।",
+        "template": "ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਤਾਜ਼ੇ ਛੁਹਾਰਿਆਂ ਦਾ ਭਾਰ {value1} ਕਿਲੋ ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਵਿੱਚ {dryWaterRate}% ਪਾਣੀ ਹੈ। ਜੇ ਸ਼ੁਰੂ ਵਿੱਚ ਉਨ੍ਹਾਂ ਵਿੱਚ {waterRate}% ਪਾਣੀ ਸੀ, ਤਾਂ ਮੂਲ ਭਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-299": {
-        "template": "ਜੇ ਕਿਸੇ ਵਸਤੂ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ ਪਾਣੀ {waterRate}% ਸੀ ਅਤੇ ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਗਿਆ। ਜੇ ਅੰਤਿਮ ਭਾਰ {value1} ਹੈ, ਤਾਂ ਸ਼ੁਰੂਆਤੀ ਭਾਰ ਲੱਭੋ।",
+        "template": "ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਤਾਜ਼ੇ ਅੰਜੀਰਾਂ ਦਾ ਭਾਰ {value1} ਕਿਲੋ ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਵਿੱਚ {dryWaterRate}% ਪਾਣੀ ਹੈ। ਜੇ ਸ਼ੁਰੂ ਵਿੱਚ ਉਨ੍ਹਾਂ ਵਿੱਚ {waterRate}% ਪਾਣੀ ਸੀ, ਤਾਂ ਮੂਲ ਭਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-300": {
-        "template": "ਜੇ ਕਿਸੇ ਵਸਤੂ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ ਪਾਣੀ {waterRate}% ਸੀ ਅਤੇ ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਪਾਣੀ {dryWaterRate}% ਰਹਿ ਗਿਆ। ਜੇ ਅੰਤਿਮ ਭਾਰ {value1} ਹੈ, ਤਾਂ ਸ਼ੁਰੂਆਤੀ ਭਾਰ ਲੱਭੋ।",
+        "template": "ਸੁੱਕਣ ਤੋਂ ਬਾਅਦ ਤਾਜ਼ੀਆਂ ਮਿਰਚਾਂ ਦਾ ਭਾਰ {value1} ਕਿਲੋ ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਵਿੱਚ {dryWaterRate}% ਪਾਣੀ ਹੈ। ਜੇ ਸ਼ੁਰੂ ਵਿੱਚ ਉਨ੍ਹਾਂ ਵਿੱਚ {waterRate}% ਪਾਣੀ ਸੀ, ਤਾਂ ਮੂਲ ਭਾਰ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       }
     }
@@ -1226,203 +1226,203 @@
   "PCT-CP-007": {
     "families": {
       "PCT-QL-301": {
-        "template": "ਜੇ ਅੰਕਿਤ ਮੁੱਲ {baseValue} ਹੈ ਅਤੇ {discountRate}% ਛੂਟ ਮਿਲਦੀ ਹੈ, ਤਾਂ ਛੂਟ ਦੀ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਦੁਕਾਨ ਦੀ ਇੱਕ ਵਸਤੂ ₹{baseValue} ਦੀ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {discountRate}% ਛੋਟ ਮਿਲਦੀ ਹੈ। ਛੋਟ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-302": {
-        "template": "ਜੇ ਅੰਕਿਤ ਮੁੱਲ {baseValue} ਹੈ ਅਤੇ {discountRate}% ਛੂਟ ਮਿਲਦੀ ਹੈ, ਤਾਂ ਛੂਟ ਦੀ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਸ਼ੋਅਰੂਮ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {discountRate}% ਛੋਟ ਮਿਲਦੀ ਹੈ। ਛੋਟ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-303": {
-        "template": "ਜੇ ਅੰਕਿਤ ਮੁੱਲ {baseValue} ਹੈ ਅਤੇ {discountRate}% ਛੂਟ ਮਿਲਦੀ ਹੈ, ਤਾਂ ਛੂਟ ਦੀ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਕੱਪੜਿਆਂ ਦੀ ਖਰੀਦ ₹{baseValue} ਦੀ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {discountRate}% ਛੋਟ ਮਿਲਦੀ ਹੈ। ਛੋਟ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-304": {
-        "template": "ਜੇ ਅੰਕਿਤ ਮੁੱਲ {baseValue} ਹੈ ਅਤੇ {discountRate}% ਛੂਟ ਮਿਲਦੀ ਹੈ, ਤਾਂ ਛੂਟ ਦੀ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਉਪਕਰਨ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {discountRate}% ਛੋਟ ਮਿਲਦੀ ਹੈ। ਛੋਟ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-305": {
-        "template": "ਜੇ ਅੰਕਿਤ ਮੁੱਲ {baseValue} ਹੈ ਅਤੇ {discountRate}% ਛੂਟ ਮਿਲਦੀ ਹੈ, ਤਾਂ ਛੂਟ ਦੀ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਕਿਤਾਬ ਦੀ ਖਰੀਦ ₹{baseValue} ਦੀ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {discountRate}% ਛੋਟ ਮਿਲਦੀ ਹੈ। ਛੋਟ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-306": {
-        "template": "ਜੇ ਅੰਕਿਤ ਮੁੱਲ {baseValue} ਹੈ ਅਤੇ {discountRate}% ਛੂਟ ਮਿਲਦੀ ਹੈ, ਤਾਂ ਛੂਟ ਦੀ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਫਰਨੀਚਰ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {discountRate}% ਛੋਟ ਮਿਲਦੀ ਹੈ। ਛੋਟ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-307": {
-        "template": "ਜੇ ਅੰਕਿਤ ਮੁੱਲ {baseValue} ਹੈ ਅਤੇ {discountRate}% ਛੂਟ ਮਿਲਦੀ ਹੈ, ਤਾਂ ਛੂਟ ਦੀ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਮੋਬਾਈਲ ਐਕਸੈਸਰੀ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {discountRate}% ਛੋਟ ਮਿਲਦੀ ਹੈ। ਛੋਟ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-308": {
-        "template": "ਜੇ ਅੰਕਿਤ ਮੁੱਲ {baseValue} ਹੈ ਅਤੇ {discountRate}% ਛੂਟ ਮਿਲਦੀ ਹੈ, ਤਾਂ ਛੂਟ ਦੀ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਕਰਿਆਨੇ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {discountRate}% ਛੋਟ ਮਿਲਦੀ ਹੈ। ਛੋਟ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-309": {
-        "template": "ਜੇ ਅੰਕਿਤ ਮੁੱਲ {baseValue} ਹੈ ਅਤੇ {discountRate}% ਛੂਟ ਮਿਲਦੀ ਹੈ, ਤਾਂ ਛੂਟ ਦੀ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਖੇਡ-ਸਮਾਨ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {discountRate}% ਛੋਟ ਮਿਲਦੀ ਹੈ। ਛੋਟ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-310": {
-        "template": "ਜੇ ਅੰਕਿਤ ਮੁੱਲ {baseValue} ਹੈ ਅਤੇ {discountRate}% ਛੂਟ ਮਿਲਦੀ ਹੈ, ਤਾਂ ਛੂਟ ਦੀ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਸਟੇਸ਼ਨਰੀ ਦੀ ਖਰੀਦ ₹{baseValue} ਦੀ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {discountRate}% ਛੋਟ ਮਿਲਦੀ ਹੈ। ਛੋਟ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-311": {
-        "template": "ਜੇ ਬਿੱਲ {baseValue} ਹੈ ਅਤੇ {discountRate}% ਛੂਟ ਮਿਲਦੀ ਹੈ, ਤਾਂ ਦੇਯ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਦੁਕਾਨ ਦੀ ਇੱਕ ਵਸਤੂ ₹{baseValue} ਦੀ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {discountRate}% ਛੋਟ ਮਿਲਦੀ ਹੈ। ਛੋਟ ਤੋਂ ਬਾਅਦ ਦੇਣਯੋਗ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-312": {
-        "template": "ਜੇ ਬਿੱਲ {baseValue} ਹੈ ਅਤੇ {discountRate}% ਛੂਟ ਮਿਲਦੀ ਹੈ, ਤਾਂ ਦੇਯ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਸ਼ੋਅਰੂਮ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {discountRate}% ਛੋਟ ਮਿਲਦੀ ਹੈ। ਛੋਟ ਤੋਂ ਬਾਅਦ ਦੇਣਯੋਗ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-313": {
-        "template": "ਜੇ ਬਿੱਲ {baseValue} ਹੈ ਅਤੇ {discountRate}% ਛੂਟ ਮਿਲਦੀ ਹੈ, ਤਾਂ ਦੇਯ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਕੱਪੜਿਆਂ ਦੀ ਖਰੀਦ ₹{baseValue} ਦੀ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {discountRate}% ਛੋਟ ਮਿਲਦੀ ਹੈ। ਛੋਟ ਤੋਂ ਬਾਅਦ ਦੇਣਯੋਗ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-314": {
-        "template": "ਜੇ ਬਿੱਲ {baseValue} ਹੈ ਅਤੇ {discountRate}% ਛੂਟ ਮਿਲਦੀ ਹੈ, ਤਾਂ ਦੇਯ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਉਪਕਰਨ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {discountRate}% ਛੋਟ ਮਿਲਦੀ ਹੈ। ਛੋਟ ਤੋਂ ਬਾਅਦ ਦੇਣਯੋਗ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-315": {
-        "template": "ਜੇ ਬਿੱਲ {baseValue} ਹੈ ਅਤੇ {discountRate}% ਛੂਟ ਮਿਲਦੀ ਹੈ, ਤਾਂ ਦੇਯ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਕਿਤਾਬ ਦੀ ਖਰੀਦ ₹{baseValue} ਦੀ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {discountRate}% ਛੋਟ ਮਿਲਦੀ ਹੈ। ਛੋਟ ਤੋਂ ਬਾਅਦ ਦੇਣਯੋਗ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-316": {
-        "template": "ਜੇ ਬਿੱਲ {baseValue} ਹੈ ਅਤੇ {discountRate}% ਛੂਟ ਮਿਲਦੀ ਹੈ, ਤਾਂ ਦੇਯ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਫਰਨੀਚਰ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {discountRate}% ਛੋਟ ਮਿਲਦੀ ਹੈ। ਛੋਟ ਤੋਂ ਬਾਅਦ ਦੇਣਯੋਗ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-317": {
-        "template": "ਜੇ ਬਿੱਲ {baseValue} ਹੈ ਅਤੇ {discountRate}% ਛੂਟ ਮਿਲਦੀ ਹੈ, ਤਾਂ ਦੇਯ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਮੋਬਾਈਲ ਐਕਸੈਸਰੀ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {discountRate}% ਛੋਟ ਮਿਲਦੀ ਹੈ। ਛੋਟ ਤੋਂ ਬਾਅਦ ਦੇਣਯੋਗ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-318": {
-        "template": "ਜੇ ਬਿੱਲ {baseValue} ਹੈ ਅਤੇ {discountRate}% ਛੂਟ ਮਿਲਦੀ ਹੈ, ਤਾਂ ਦੇਯ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਕਰਿਆਨੇ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {discountRate}% ਛੋਟ ਮਿਲਦੀ ਹੈ। ਛੋਟ ਤੋਂ ਬਾਅਦ ਦੇਣਯੋਗ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-319": {
-        "template": "ਜੇ ਬਿੱਲ {baseValue} ਹੈ ਅਤੇ {discountRate}% ਛੂਟ ਮਿਲਦੀ ਹੈ, ਤਾਂ ਦੇਯ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਖੇਡ-ਸਮਾਨ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {discountRate}% ਛੋਟ ਮਿਲਦੀ ਹੈ। ਛੋਟ ਤੋਂ ਬਾਅਦ ਦੇਣਯੋਗ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-320": {
-        "template": "ਜੇ ਬਿੱਲ {baseValue} ਹੈ ਅਤੇ {discountRate}% ਛੂਟ ਮਿਲਦੀ ਹੈ, ਤਾਂ ਦੇਯ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਸਟੇਸ਼ਨਰੀ ਦੀ ਖਰੀਦ ₹{baseValue} ਦੀ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {discountRate}% ਛੋਟ ਮਿਲਦੀ ਹੈ। ਛੋਟ ਤੋਂ ਬਾਅਦ ਦੇਣਯੋਗ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-321": {
-        "template": "ਜੇ ਮੁੱਢਲੀ ਰਕਮ {baseValue} ਹੈ ਅਤੇ ਉਸ ਉੱਤੇ {percentageRate}% ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ, ਤਾਂ ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਦੀ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਹੋਟਲ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {percentageRate}% ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ। ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-322": {
-        "template": "ਜੇ ਮੁੱਢਲੀ ਰਕਮ {baseValue} ਹੈ ਅਤੇ ਉਸ ਉੱਤੇ {percentageRate}% ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ, ਤਾਂ ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਦੀ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਰੈਸਟੋਰੈਂਟ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {percentageRate}% ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ। ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-323": {
-        "template": "ਜੇ ਮੁੱਢਲੀ ਰਕਮ {baseValue} ਹੈ ਅਤੇ ਉਸ ਉੱਤੇ {percentageRate}% ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ, ਤਾਂ ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਦੀ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਬਿਜਲੀ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {percentageRate}% ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ। ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-324": {
-        "template": "ਜੇ ਮੁੱਢਲੀ ਰਕਮ {baseValue} ਹੈ ਅਤੇ ਉਸ ਉੱਤੇ {percentageRate}% ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ, ਤਾਂ ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਦੀ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਸੇਵਾ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {percentageRate}% ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ। ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-325": {
-        "template": "ਜੇ ਮੁੱਢਲੀ ਰਕਮ {baseValue} ਹੈ ਅਤੇ ਉਸ ਉੱਤੇ {percentageRate}% ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ, ਤਾਂ ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਦੀ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਰੱਖ-ਰਖਾਅ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {percentageRate}% ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ। ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-326": {
-        "template": "ਜੇ ਮੁੱਢਲੀ ਰਕਮ {baseValue} ਹੈ ਅਤੇ ਉਸ ਉੱਤੇ {percentageRate}% ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ, ਤਾਂ ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਦੀ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਸਹੂਲਤ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {percentageRate}% ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ। ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-327": {
-        "template": "ਜੇ ਮੁੱਢਲੀ ਰਕਮ {baseValue} ਹੈ ਅਤੇ ਉਸ ਉੱਤੇ {percentageRate}% ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ, ਤਾਂ ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਦੀ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਸਿਨੇਮਾ ਬੁਕਿੰਗ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {percentageRate}% ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ। ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-328": {
-        "template": "ਜੇ ਮੁੱਢਲੀ ਰਕਮ {baseValue} ਹੈ ਅਤੇ ਉਸ ਉੱਤੇ {percentageRate}% ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ, ਤਾਂ ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਦੀ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਕੋਰੀਅਰ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {percentageRate}% ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ। ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-329": {
-        "template": "ਜੇ ਮੁੱਢਲੀ ਰਕਮ {baseValue} ਹੈ ਅਤੇ ਉਸ ਉੱਤੇ {percentageRate}% ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ, ਤਾਂ ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਦੀ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਮੁਰੰਮਤ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {percentageRate}% ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ। ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-330": {
-        "template": "ਜੇ ਮੁੱਢਲੀ ਰਕਮ {baseValue} ਹੈ ਅਤੇ ਉਸ ਉੱਤੇ {percentageRate}% ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ, ਤਾਂ ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਦੀ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਕਲੱਬ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {percentageRate}% ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ। ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-331": {
-        "template": "ਜੇ ਮੁੱਢਲਾ ਬਿੱਲ {baseValue} ਹੈ, ਪਹਿਲਾਂ {rate1}% ਛੂਟ ਅਤੇ ਫਿਰ {rate2}% ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ ਬਿੱਲ ਲੱਭੋ।",
+        "template": "ਹੋਟਲ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ। {rate1}% ਛੋਟ ਤੋਂ ਬਾਅਦ ਇਸ ਉੱਤੇ {rate2}% ਟੈਕਸ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ। ਅੰਤਿਮ ਬਿੱਲ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-332": {
-        "template": "ਜੇ ਮੁੱਢਲਾ ਬਿੱਲ {baseValue} ਹੈ, ਪਹਿਲਾਂ {rate1}% ਛੂਟ ਅਤੇ ਫਿਰ {rate2}% ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ ਬਿੱਲ ਲੱਭੋ।",
+        "template": "ਰੈਸਟੋਰੈਂਟ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ। {rate1}% ਛੋਟ ਤੋਂ ਬਾਅਦ ਇਸ ਉੱਤੇ {rate2}% ਟੈਕਸ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ। ਅੰਤਿਮ ਬਿੱਲ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-333": {
-        "template": "ਜੇ ਮੁੱਢਲਾ ਬਿੱਲ {baseValue} ਹੈ, ਪਹਿਲਾਂ {rate1}% ਛੂਟ ਅਤੇ ਫਿਰ {rate2}% ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ ਬਿੱਲ ਲੱਭੋ।",
+        "template": "ਬਿਜਲੀ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ। {rate1}% ਛੋਟ ਤੋਂ ਬਾਅਦ ਇਸ ਉੱਤੇ {rate2}% ਟੈਕਸ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ। ਅੰਤਿਮ ਬਿੱਲ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-334": {
-        "template": "ਜੇ ਮੁੱਢਲਾ ਬਿੱਲ {baseValue} ਹੈ, ਪਹਿਲਾਂ {rate1}% ਛੂਟ ਅਤੇ ਫਿਰ {rate2}% ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ ਬਿੱਲ ਲੱਭੋ।",
+        "template": "ਸੇਵਾ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ। {rate1}% ਛੋਟ ਤੋਂ ਬਾਅਦ ਇਸ ਉੱਤੇ {rate2}% ਟੈਕਸ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ। ਅੰਤਿਮ ਬਿੱਲ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-335": {
-        "template": "ਜੇ ਮੁੱਢਲਾ ਬਿੱਲ {baseValue} ਹੈ, ਪਹਿਲਾਂ {rate1}% ਛੂਟ ਅਤੇ ਫਿਰ {rate2}% ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ ਬਿੱਲ ਲੱਭੋ।",
+        "template": "ਰੱਖ-ਰਖਾਅ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ। {rate1}% ਛੋਟ ਤੋਂ ਬਾਅਦ ਇਸ ਉੱਤੇ {rate2}% ਟੈਕਸ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ। ਅੰਤਿਮ ਬਿੱਲ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-336": {
-        "template": "ਜੇ ਮੁੱਢਲਾ ਬਿੱਲ {baseValue} ਹੈ, ਪਹਿਲਾਂ {rate1}% ਛੂਟ ਅਤੇ ਫਿਰ {rate2}% ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ ਬਿੱਲ ਲੱਭੋ।",
+        "template": "ਸਹੂਲਤ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ। {rate1}% ਛੋਟ ਤੋਂ ਬਾਅਦ ਇਸ ਉੱਤੇ {rate2}% ਟੈਕਸ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ। ਅੰਤਿਮ ਬਿੱਲ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-337": {
-        "template": "ਜੇ ਮੁੱਢਲਾ ਬਿੱਲ {baseValue} ਹੈ, ਪਹਿਲਾਂ {rate1}% ਛੂਟ ਅਤੇ ਫਿਰ {rate2}% ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ ਬਿੱਲ ਲੱਭੋ।",
+        "template": "ਸਿਨੇਮਾ ਬੁਕਿੰਗ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ। {rate1}% ਛੋਟ ਤੋਂ ਬਾਅਦ ਇਸ ਉੱਤੇ {rate2}% ਟੈਕਸ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ। ਅੰਤਿਮ ਬਿੱਲ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-338": {
-        "template": "ਜੇ ਮੁੱਢਲਾ ਬਿੱਲ {baseValue} ਹੈ, ਪਹਿਲਾਂ {rate1}% ਛੂਟ ਅਤੇ ਫਿਰ {rate2}% ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ ਬਿੱਲ ਲੱਭੋ।",
+        "template": "ਕੋਰੀਅਰ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ। {rate1}% ਛੋਟ ਤੋਂ ਬਾਅਦ ਇਸ ਉੱਤੇ {rate2}% ਟੈਕਸ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ। ਅੰਤਿਮ ਬਿੱਲ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-339": {
-        "template": "ਜੇ ਮੁੱਢਲਾ ਬਿੱਲ {baseValue} ਹੈ, ਪਹਿਲਾਂ {rate1}% ਛੂਟ ਅਤੇ ਫਿਰ {rate2}% ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ ਬਿੱਲ ਲੱਭੋ।",
+        "template": "ਮੁਰੰਮਤ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ। {rate1}% ਛੋਟ ਤੋਂ ਬਾਅਦ ਇਸ ਉੱਤੇ {rate2}% ਟੈਕਸ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ। ਅੰਤਿਮ ਬਿੱਲ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-340": {
-        "template": "ਜੇ ਮੁੱਢਲਾ ਬਿੱਲ {baseValue} ਹੈ, ਪਹਿਲਾਂ {rate1}% ਛੂਟ ਅਤੇ ਫਿਰ {rate2}% ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ ਬਿੱਲ ਲੱਭੋ।",
+        "template": "ਕਲੱਬ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ। {rate1}% ਛੋਟ ਤੋਂ ਬਾਅਦ ਇਸ ਉੱਤੇ {rate2}% ਟੈਕਸ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ। ਅੰਤਿਮ ਬਿੱਲ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-341": {
-        "template": "ਜੇ ਵਿਕਰੀ {baseValue} ਹੈ ਅਤੇ ਕਮੀਸ਼ਨ {commissionRate}% ਹੈ, ਤਾਂ ਕਮੀਸ਼ਨ ਦੀ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਵਿਕਰੀ ਏਜੰਟ ₹{baseValue} ਦੀ ਵਿਕਰੀ ਉੱਤੇ {commissionRate}% ਕਮਿਸ਼ਨ ਕਮਾਉਂਦਾ ਹੈ। ਕਮਿਸ਼ਨ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-342": {
-        "template": "ਜੇ ਵਿਕਰੀ {baseValue} ਹੈ ਅਤੇ ਕਮੀਸ਼ਨ {commissionRate}% ਹੈ, ਤਾਂ ਕਮੀਸ਼ਨ ਦੀ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਬੀਮਾ ਏਜੰਟ ₹{baseValue} ਦੀ ਵਿਕਰੀ ਉੱਤੇ {commissionRate}% ਕਮਿਸ਼ਨ ਕਮਾਉਂਦਾ ਹੈ। ਕਮਿਸ਼ਨ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-343": {
-        "template": "ਜੇ ਵਿਕਰੀ {baseValue} ਹੈ ਅਤੇ ਕਮੀਸ਼ਨ {commissionRate}% ਹੈ, ਤਾਂ ਕਮੀਸ਼ਨ ਦੀ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰਾਪਰਟੀ ਦਲਾਲ ₹{baseValue} ਦੀ ਵਿਕਰੀ ਉੱਤੇ {commissionRate}% ਕਮਿਸ਼ਨ ਕਮਾਉਂਦਾ ਹੈ। ਕਮਿਸ਼ਨ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-344": {
-        "template": "ਜੇ ਵਿਕਰੀ {baseValue} ਹੈ ਅਤੇ ਕਮੀਸ਼ਨ {commissionRate}% ਹੈ, ਤਾਂ ਕਮੀਸ਼ਨ ਦੀ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਕਮਿਸ਼ਨ ਏਜੰਟ ₹{baseValue} ਦੀ ਵਿਕਰੀ ਉੱਤੇ {commissionRate}% ਕਮਿਸ਼ਨ ਕਮਾਉਂਦਾ ਹੈ। ਕਮਿਸ਼ਨ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-345": {
-        "template": "ਜੇ ਵਿਕਰੀ {baseValue} ਹੈ ਅਤੇ ਕਮੀਸ਼ਨ {commissionRate}% ਹੈ, ਤਾਂ ਕਮੀਸ਼ਨ ਦੀ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਬੁਕਿੰਗ ਏਜੰਟ ₹{baseValue} ਦੀ ਵਿਕਰੀ ਉੱਤੇ {commissionRate}% ਕਮਿਸ਼ਨ ਕਮਾਉਂਦਾ ਹੈ। ਕਮਿਸ਼ਨ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-346": {
-        "template": "ਜੇ ਵਿਕਰੀ {baseValue} ਹੈ ਅਤੇ ਕਮੀਸ਼ਨ {commissionRate}% ਹੈ, ਤਾਂ ਕਮੀਸ਼ਨ ਦੀ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਟੂਰ ਏਜੰਟ ₹{baseValue} ਦੀ ਵਿਕਰੀ ਉੱਤੇ {commissionRate}% ਕਮਿਸ਼ਨ ਕਮਾਉਂਦਾ ਹੈ। ਕਮਿਸ਼ਨ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-347": {
-        "template": "ਜੇ ਵਿਕਰੀ {baseValue} ਹੈ ਅਤੇ ਕਮੀਸ਼ਨ {commissionRate}% ਹੈ, ਤਾਂ ਕਮੀਸ਼ਨ ਦੀ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਵਾਹਨ ਵਿਕਰੇਤਾ ₹{baseValue} ਦੀ ਵਿਕਰੀ ਉੱਤੇ {commissionRate}% ਕਮਿਸ਼ਨ ਕਮਾਉਂਦਾ ਹੈ। ਕਮਿਸ਼ਨ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-348": {
-        "template": "ਜੇ ਵਿਕਰੀ {baseValue} ਹੈ ਅਤੇ ਕਮੀਸ਼ਨ {commissionRate}% ਹੈ, ਤਾਂ ਕਮੀਸ਼ਨ ਦੀ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਥੋਕ ਪ੍ਰਤੀਨਿਧ ₹{baseValue} ਦੀ ਵਿਕਰੀ ਉੱਤੇ {commissionRate}% ਕਮਿਸ਼ਨ ਕਮਾਉਂਦਾ ਹੈ। ਕਮਿਸ਼ਨ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-349": {
-        "template": "ਜੇ ਵਿਕਰੀ {baseValue} ਹੈ ਅਤੇ ਕਮੀਸ਼ਨ {commissionRate}% ਹੈ, ਤਾਂ ਕਮੀਸ਼ਨ ਦੀ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਟਿਕਟ ਏਜੰਟ ₹{baseValue} ਦੀ ਵਿਕਰੀ ਉੱਤੇ {commissionRate}% ਕਮਿਸ਼ਨ ਕਮਾਉਂਦਾ ਹੈ। ਕਮਿਸ਼ਨ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-350": {
-        "template": "ਜੇ ਵਿਕਰੀ {baseValue} ਹੈ ਅਤੇ ਕਮੀਸ਼ਨ {commissionRate}% ਹੈ, ਤਾਂ ਕਮੀਸ਼ਨ ਦੀ ਰਕਮ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਉਤਪਾਦ ਪ੍ਰਮੋਟਰ ₹{baseValue} ਦੀ ਵਿਕਰੀ ਉੱਤੇ {commissionRate}% ਕਮਿਸ਼ਨ ਕਮਾਉਂਦਾ ਹੈ। ਕਮਿਸ਼ਨ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       }
     }
@@ -1430,203 +1430,203 @@
   "PCT-CP-008": {
     "families": {
       "PCT-QL-351": {
-        "template": "ਜੇ ਗਲਤ ਮਾਨ {wrongValue} ਹੈ ਅਤੇ ਸਹੀ ਮਾਨ {correctValue} ਹੈ, ਤਾਂ ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਮਾਨ {wrongValue} ਦਰਜ ਕੀਤਾ ਗਿਆ ਹੈ, ਜਦਕਿ ਸਹੀ ਮਾਨ {correctValue} ਹੈ। ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-352": {
-        "template": "ਜੇ ਗਲਤ ਮਾਨ {wrongValue} ਹੈ ਅਤੇ ਸਹੀ ਮਾਨ {correctValue} ਹੈ, ਤਾਂ ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਬਿੱਲ ₹{wrongValue} ਦਾ ਬਣਾਇਆ ਗਿਆ ਹੈ, ਜਦਕਿ ਸਹੀ ਰਕਮ ₹{correctValue} ਹੈ। ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-353": {
-        "template": "ਜੇ ਗਲਤ ਮਾਨ {wrongValue} ਹੈ ਅਤੇ ਸਹੀ ਮਾਨ {correctValue} ਹੈ, ਤਾਂ ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਵਜ਼ਨ {wrongValue} ਕਿਲੋ ਦਰਜ ਕੀਤਾ ਗਿਆ ਹੈ, ਜਦਕਿ ਸਹੀ ਵਜ਼ਨ {correctValue} ਕਿਲੋ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-354": {
-        "template": "ਜੇ ਗਲਤ ਮਾਨ {wrongValue} ਹੈ ਅਤੇ ਸਹੀ ਮਾਨ {correctValue} ਹੈ, ਤਾਂ ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਲੱਭੋ।",
+        "template": "ਆਬਾਦੀ ਦਾ ਇੱਕ ਅੰਕੜਾ {wrongValue} ਦਰਜ ਕੀਤਾ ਗਿਆ ਹੈ, ਜਦਕਿ ਸਹੀ ਅੰਕੜਾ {correctValue} ਹੈ। ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-355": {
-        "template": "ਜੇ ਗਲਤ ਮਾਨ {wrongValue} ਹੈ ਅਤੇ ਸਹੀ ਮਾਨ {correctValue} ਹੈ, ਤਾਂ ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਮਾਪ {wrongValue} ਦਰਜ ਕੀਤਾ ਗਿਆ ਹੈ, ਜਦਕਿ ਸਹੀ ਮਾਪ {correctValue} ਹੈ। ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-356": {
-        "template": "ਜੇ ਗਲਤ ਮਾਨ {wrongValue} ਹੈ ਅਤੇ ਸਹੀ ਮਾਨ {correctValue} ਹੈ, ਤਾਂ ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਲੱਭੋ।",
+        "template": "ਅੰਕ {wrongValue} ਦਰਜ ਕੀਤੇ ਗਏ ਹਨ, ਜਦਕਿ ਸਹੀ ਅੰਕ {correctValue} ਹਨ। ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-357": {
-        "template": "ਜੇ ਗਲਤ ਮਾਨ {wrongValue} ਹੈ ਅਤੇ ਸਹੀ ਮਾਨ {correctValue} ਹੈ, ਤਾਂ ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਲੱਭੋ।",
+        "template": "ਸਟਾਕ ਵਿੱਚ {wrongValue} ਵਸਤਾਂ ਦਰਜ ਕੀਤੀਆਂ ਗਈਆਂ ਹਨ, ਜਦਕਿ ਸਹੀ ਗਿਣਤੀ {correctValue} ਹੈ। ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-358": {
-        "template": "ਜੇ ਗਲਤ ਮਾਨ {wrongValue} ਹੈ ਅਤੇ ਸਹੀ ਮਾਨ {correctValue} ਹੈ, ਤਾਂ ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਲੱਭੋ।",
+        "template": "ਤਨਖਾਹ ₹{wrongValue} ਦਰਜ ਕੀਤੀ ਗਈ ਹੈ, ਜਦਕਿ ਸਹੀ ਤਨਖਾਹ ₹{correctValue} ਹੈ। ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-359": {
-        "template": "ਜੇ ਗਲਤ ਮਾਨ {wrongValue} ਹੈ ਅਤੇ ਸਹੀ ਮਾਨ {correctValue} ਹੈ, ਤਾਂ ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਲੱਭੋ।",
+        "template": "ਫੀਸ ₹{wrongValue} ਦਰਜ ਕੀਤੀ ਗਈ ਹੈ, ਜਦਕਿ ਸਹੀ ਫੀਸ ₹{correctValue} ਹੈ। ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-360": {
-        "template": "ਜੇ ਗਲਤ ਮਾਨ {wrongValue} ਹੈ ਅਤੇ ਸਹੀ ਮਾਨ {correctValue} ਹੈ, ਤਾਂ ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਲੱਭੋ।",
+        "template": "ਉਤਪਾਦਨ ਦਾ ਅੰਕੜਾ {wrongValue} ਇਕਾਈਆਂ ਦਰਜ ਕੀਤਾ ਗਿਆ ਹੈ, ਜਦਕਿ ਸਹੀ ਅੰਕੜਾ {correctValue} ਇਕਾਈਆਂ ਹੈ। ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-361": {
-        "template": "ਜੇ ਕੋਈ ਮਾਨ {percentageRate}% ਵੱਧ ਲਿਖਿਆ ਗਿਆ ਹੈ ਅਤੇ ਗਲਤ ਮਾਨ {wrongValue} ਹੈ, ਤਾਂ ਸਹੀ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਮਾਨ {wrongValue} ਦਰਜ ਕੀਤਾ ਗਿਆ ਹੈ, ਜੋ ਸਹੀ ਮਾਨ ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਸਹੀ ਮਾਨ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-362": {
-        "template": "ਜੇ ਕੋਈ ਮਾਨ {percentageRate}% ਵੱਧ ਲਿਖਿਆ ਗਿਆ ਹੈ ਅਤੇ ਗਲਤ ਮਾਨ {wrongValue} ਹੈ, ਤਾਂ ਸਹੀ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਬਿੱਲ ਦੀ ਰਕਮ ₹{wrongValue} ਦਰਜ ਕੀਤੀ ਗਈ ਹੈ, ਜੋ ਸਹੀ ਰਕਮ ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਸਹੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-363": {
-        "template": "ਜੇ ਕੋਈ ਮਾਨ {percentageRate}% ਵੱਧ ਲਿਖਿਆ ਗਿਆ ਹੈ ਅਤੇ ਗਲਤ ਮਾਨ {wrongValue} ਹੈ, ਤਾਂ ਸਹੀ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਵਜ਼ਨ {wrongValue} ਕਿਲੋ ਦਰਜ ਕੀਤਾ ਗਿਆ ਹੈ, ਜੋ ਸਹੀ ਵਜ਼ਨ ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਸਹੀ ਵਜ਼ਨ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-364": {
-        "template": "ਜੇ ਕੋਈ ਮਾਨ {percentageRate}% ਵੱਧ ਲਿਖਿਆ ਗਿਆ ਹੈ ਅਤੇ ਗਲਤ ਮਾਨ {wrongValue} ਹੈ, ਤਾਂ ਸਹੀ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਆਬਾਦੀ ਦਾ ਅੰਕੜਾ {wrongValue} ਦਰਜ ਕੀਤਾ ਗਿਆ ਹੈ, ਜੋ ਸਹੀ ਅੰਕੜੇ ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਸਹੀ ਅੰਕੜਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-365": {
-        "template": "ਜੇ ਕੋਈ ਮਾਨ {percentageRate}% ਵੱਧ ਲਿਖਿਆ ਗਿਆ ਹੈ ਅਤੇ ਗਲਤ ਮਾਨ {wrongValue} ਹੈ, ਤਾਂ ਸਹੀ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਮਾਪ {wrongValue} ਦਰਜ ਕੀਤਾ ਗਿਆ ਹੈ, ਜੋ ਸਹੀ ਮਾਪ ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਸਹੀ ਮਾਪ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-366": {
-        "template": "ਜੇ ਕੋਈ ਮਾਨ {percentageRate}% ਵੱਧ ਲਿਖਿਆ ਗਿਆ ਹੈ ਅਤੇ ਗਲਤ ਮਾਨ {wrongValue} ਹੈ, ਤਾਂ ਸਹੀ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਅੰਕ {wrongValue} ਦਰਜ ਕੀਤੇ ਗਏ ਹਨ, ਜੋ ਸਹੀ ਅੰਕਾਂ ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹਨ। ਸਹੀ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-367": {
-        "template": "ਜੇ ਕੋਈ ਮਾਨ {percentageRate}% ਵੱਧ ਲਿਖਿਆ ਗਿਆ ਹੈ ਅਤੇ ਗਲਤ ਮਾਨ {wrongValue} ਹੈ, ਤਾਂ ਸਹੀ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਸਟਾਕ ਵਿੱਚ {wrongValue} ਵਸਤਾਂ ਦਰਜ ਕੀਤੀਆਂ ਗਈਆਂ ਹਨ, ਜੋ ਸਹੀ ਗਿਣਤੀ ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਸਹੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-368": {
-        "template": "ਜੇ ਕੋਈ ਮਾਨ {percentageRate}% ਵੱਧ ਲਿਖਿਆ ਗਿਆ ਹੈ ਅਤੇ ਗਲਤ ਮਾਨ {wrongValue} ਹੈ, ਤਾਂ ਸਹੀ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਤਨਖਾਹ ₹{wrongValue} ਦਰਜ ਕੀਤੀ ਗਈ ਹੈ, ਜੋ ਸਹੀ ਤਨਖਾਹ ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਸਹੀ ਤਨਖਾਹ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-369": {
-        "template": "ਜੇ ਕੋਈ ਮਾਨ {percentageRate}% ਵੱਧ ਲਿਖਿਆ ਗਿਆ ਹੈ ਅਤੇ ਗਲਤ ਮਾਨ {wrongValue} ਹੈ, ਤਾਂ ਸਹੀ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਫੀਸ ₹{wrongValue} ਦਰਜ ਕੀਤੀ ਗਈ ਹੈ, ਜੋ ਸਹੀ ਫੀਸ ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਸਹੀ ਫੀਸ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-370": {
-        "template": "ਜੇ ਕੋਈ ਮਾਨ {percentageRate}% ਵੱਧ ਲਿਖਿਆ ਗਿਆ ਹੈ ਅਤੇ ਗਲਤ ਮਾਨ {wrongValue} ਹੈ, ਤਾਂ ਸਹੀ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਉਤਪਾਦਨ ਦਾ ਅੰਕੜਾ {wrongValue} ਇਕਾਈਆਂ ਦਰਜ ਕੀਤਾ ਗਿਆ ਹੈ, ਜੋ ਸਹੀ ਅੰਕੜੇ ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਸਹੀ ਅੰਕੜਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-371": {
-        "template": "ਜੇ ਕੋਈ ਮਾਨ {percentageRate}% ਘੱਟ ਲਿਖਿਆ ਗਿਆ ਹੈ ਅਤੇ ਗਲਤ ਮਾਨ {wrongValue} ਹੈ, ਤਾਂ ਸਹੀ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਮਾਨ {wrongValue} ਦਰਜ ਕੀਤਾ ਗਿਆ ਹੈ, ਜੋ ਸਹੀ ਮਾਨ ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਸਹੀ ਮਾਨ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-372": {
-        "template": "ਜੇ ਕੋਈ ਮਾਨ {percentageRate}% ਘੱਟ ਲਿਖਿਆ ਗਿਆ ਹੈ ਅਤੇ ਗਲਤ ਮਾਨ {wrongValue} ਹੈ, ਤਾਂ ਸਹੀ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਬਿੱਲ ਦੀ ਰਕਮ ₹{wrongValue} ਦਰਜ ਕੀਤੀ ਗਈ ਹੈ, ਜੋ ਸਹੀ ਰਕਮ ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਸਹੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-373": {
-        "template": "ਜੇ ਕੋਈ ਮਾਨ {percentageRate}% ਘੱਟ ਲਿਖਿਆ ਗਿਆ ਹੈ ਅਤੇ ਗਲਤ ਮਾਨ {wrongValue} ਹੈ, ਤਾਂ ਸਹੀ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਵਜ਼ਨ {wrongValue} ਕਿਲੋ ਦਰਜ ਕੀਤਾ ਗਿਆ ਹੈ, ਜੋ ਸਹੀ ਵਜ਼ਨ ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਸਹੀ ਵਜ਼ਨ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-374": {
-        "template": "ਜੇ ਕੋਈ ਮਾਨ {percentageRate}% ਘੱਟ ਲਿਖਿਆ ਗਿਆ ਹੈ ਅਤੇ ਗਲਤ ਮਾਨ {wrongValue} ਹੈ, ਤਾਂ ਸਹੀ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਆਬਾਦੀ ਦਾ ਅੰਕੜਾ {wrongValue} ਦਰਜ ਕੀਤਾ ਗਿਆ ਹੈ, ਜੋ ਸਹੀ ਅੰਕੜੇ ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਸਹੀ ਅੰਕੜਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-375": {
-        "template": "ਜੇ ਕੋਈ ਮਾਨ {percentageRate}% ਘੱਟ ਲਿਖਿਆ ਗਿਆ ਹੈ ਅਤੇ ਗਲਤ ਮਾਨ {wrongValue} ਹੈ, ਤਾਂ ਸਹੀ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਮਾਪ {wrongValue} ਦਰਜ ਕੀਤਾ ਗਿਆ ਹੈ, ਜੋ ਸਹੀ ਮਾਪ ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਸਹੀ ਮਾਪ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-376": {
-        "template": "ਜੇ ਕੋਈ ਮਾਨ {percentageRate}% ਘੱਟ ਲਿਖਿਆ ਗਿਆ ਹੈ ਅਤੇ ਗਲਤ ਮਾਨ {wrongValue} ਹੈ, ਤਾਂ ਸਹੀ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਅੰਕ {wrongValue} ਦਰਜ ਕੀਤੇ ਗਏ ਹਨ, ਜੋ ਸਹੀ ਅੰਕਾਂ ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹਨ। ਸਹੀ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-377": {
-        "template": "ਜੇ ਕੋਈ ਮਾਨ {percentageRate}% ਘੱਟ ਲਿਖਿਆ ਗਿਆ ਹੈ ਅਤੇ ਗਲਤ ਮਾਨ {wrongValue} ਹੈ, ਤਾਂ ਸਹੀ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਸਟਾਕ ਵਿੱਚ {wrongValue} ਵਸਤਾਂ ਦਰਜ ਕੀਤੀਆਂ ਗਈਆਂ ਹਨ, ਜੋ ਸਹੀ ਗਿਣਤੀ ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਸਹੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-378": {
-        "template": "ਜੇ ਕੋਈ ਮਾਨ {percentageRate}% ਘੱਟ ਲਿਖਿਆ ਗਿਆ ਹੈ ਅਤੇ ਗਲਤ ਮਾਨ {wrongValue} ਹੈ, ਤਾਂ ਸਹੀ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਤਨਖਾਹ ₹{wrongValue} ਦਰਜ ਕੀਤੀ ਗਈ ਹੈ, ਜੋ ਸਹੀ ਤਨਖਾਹ ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਸਹੀ ਤਨਖਾਹ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-379": {
-        "template": "ਜੇ ਕੋਈ ਮਾਨ {percentageRate}% ਘੱਟ ਲਿਖਿਆ ਗਿਆ ਹੈ ਅਤੇ ਗਲਤ ਮਾਨ {wrongValue} ਹੈ, ਤਾਂ ਸਹੀ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਫੀਸ ₹{wrongValue} ਦਰਜ ਕੀਤੀ ਗਈ ਹੈ, ਜੋ ਸਹੀ ਫੀਸ ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਸਹੀ ਫੀਸ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-380": {
-        "template": "ਜੇ ਕੋਈ ਮਾਨ {percentageRate}% ਘੱਟ ਲਿਖਿਆ ਗਿਆ ਹੈ ਅਤੇ ਗਲਤ ਮਾਨ {wrongValue} ਹੈ, ਤਾਂ ਸਹੀ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਉਤਪਾਦਨ ਦਾ ਅੰਕੜਾ {wrongValue} ਇਕਾਈਆਂ ਦਰਜ ਕੀਤਾ ਗਿਆ ਹੈ, ਜੋ ਸਹੀ ਅੰਕੜੇ ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। ਸਹੀ ਅੰਕੜਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-381": {
-        "template": "ਜੇ ਬਿੱਲ ਵਿੱਚ ਗਲਤ ਰਕਮ {wrongValue} ਅਤੇ ਸਹੀ ਰਕਮ {correctValue} ਹੈ, ਤਾਂ ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਬਿੱਲ ₹{wrongValue} ਦਾ ਬਣਾਇਆ ਗਿਆ ਹੈ, ਜਦਕਿ ਸਹੀ ਰਕਮ ₹{correctValue} ਹੈ। ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-382": {
-        "template": "ਜੇ ਬਿੱਲ ਵਿੱਚ ਗਲਤ ਰਕਮ {wrongValue} ਅਤੇ ਸਹੀ ਰਕਮ {correctValue} ਹੈ, ਤਾਂ ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਲੱਭੋ।",
+        "template": "ਇਨਵੌਇਸ ਦੀ ਰਕਮ ₹{wrongValue} ਦਰਜ ਕੀਤੀ ਗਈ ਹੈ, ਜਦਕਿ ਸਹੀ ਰਕਮ ₹{correctValue} ਹੈ। ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-383": {
-        "template": "ਜੇ ਬਿੱਲ ਵਿੱਚ ਗਲਤ ਰਕਮ {wrongValue} ਅਤੇ ਸਹੀ ਰਕਮ {correctValue} ਹੈ, ਤਾਂ ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਲੱਭੋ।",
+        "template": "ਭਾੜਾ ₹{wrongValue} ਦਰਜ ਕੀਤਾ ਗਿਆ ਹੈ, ਜਦਕਿ ਸਹੀ ਰਕਮ ₹{correctValue} ਹੈ। ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-384": {
-        "template": "ਜੇ ਬਿੱਲ ਵਿੱਚ ਗਲਤ ਰਕਮ {wrongValue} ਅਤੇ ਸਹੀ ਰਕਮ {correctValue} ਹੈ, ਤਾਂ ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਲੱਭੋ।",
+        "template": "ਸਹੂਲਤ ਦਾ ਬਿੱਲ ₹{wrongValue} ਦਾ ਬਣਾਇਆ ਗਿਆ ਹੈ, ਜਦਕਿ ਸਹੀ ਰਕਮ ₹{correctValue} ਹੈ। ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-385": {
-        "template": "ਜੇ ਬਿੱਲ ਵਿੱਚ ਗਲਤ ਰਕਮ {wrongValue} ਅਤੇ ਸਹੀ ਰਕਮ {correctValue} ਹੈ, ਤਾਂ ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਲੱਭੋ।",
+        "template": "ਪ੍ਰਯੋਗਸ਼ਾਲਾ ਫੀਸ ₹{wrongValue} ਦਰਜ ਕੀਤੀ ਗਈ ਹੈ, ਜਦਕਿ ਸਹੀ ਰਕਮ ₹{correctValue} ਹੈ। ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-386": {
-        "template": "ਜੇ ਬਿੱਲ ਵਿੱਚ ਗਲਤ ਰਕਮ {wrongValue} ਅਤੇ ਸਹੀ ਰਕਮ {correctValue} ਹੈ, ਤਾਂ ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਲੱਭੋ।",
+        "template": "ਪ੍ਰੀਖਿਆ ਫੀਸ ₹{wrongValue} ਦਰਜ ਕੀਤੀ ਗਈ ਹੈ, ਜਦਕਿ ਸਹੀ ਰਕਮ ₹{correctValue} ਹੈ। ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-387": {
-        "template": "ਜੇ ਬਿੱਲ ਵਿੱਚ ਗਲਤ ਰਕਮ {wrongValue} ਅਤੇ ਸਹੀ ਰਕਮ {correctValue} ਹੈ, ਤਾਂ ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਲੱਭੋ।",
+        "template": "ਸਟਾਕ ਮੁੱਲਾਂਕਣ ₹{wrongValue} ਦਰਜ ਕੀਤਾ ਗਿਆ ਹੈ, ਜਦਕਿ ਸਹੀ ਰਕਮ ₹{correctValue} ਹੈ। ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-388": {
-        "template": "ਜੇ ਬਿੱਲ ਵਿੱਚ ਗਲਤ ਰਕਮ {wrongValue} ਅਤੇ ਸਹੀ ਰਕਮ {correctValue} ਹੈ, ਤਾਂ ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਲੱਭੋ।",
+        "template": "ਤਨਖਾਹ ਦਾ ਭੁਗਤਾਨ ₹{wrongValue} ਦਰਜ ਕੀਤਾ ਗਿਆ ਹੈ, ਜਦਕਿ ਸਹੀ ਰਕਮ ₹{correctValue} ਹੈ। ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-389": {
-        "template": "ਜੇ ਬਿੱਲ ਵਿੱਚ ਗਲਤ ਰਕਮ {wrongValue} ਅਤੇ ਸਹੀ ਰਕਮ {correctValue} ਹੈ, ਤਾਂ ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਲੱਭੋ।",
+        "template": "ਟਿਊਸ਼ਨ ਫੀਸ ₹{wrongValue} ਦਰਜ ਕੀਤੀ ਗਈ ਹੈ, ਜਦਕਿ ਸਹੀ ਰਕਮ ₹{correctValue} ਹੈ। ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-390": {
-        "template": "ਜੇ ਬਿੱਲ ਵਿੱਚ ਗਲਤ ਰਕਮ {wrongValue} ਅਤੇ ਸਹੀ ਰਕਮ {correctValue} ਹੈ, ਤਾਂ ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਲੱਭੋ।",
+        "template": "ਉਤਪਾਦਨ ਲਾਗਤ ₹{wrongValue} ਦਰਜ ਕੀਤੀ ਗਈ ਹੈ, ਜਦਕਿ ਸਹੀ ਰਕਮ ₹{correctValue} ਹੈ। ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-391": {
-        "template": "ਜੇ ਦਰਜ ਮਾਨ {wrongValue} ਹੈ ਅਤੇ ਇਹ ਸਹੀ ਮਾਨ ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ, ਤਾਂ ਸਹੀ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਮਾਨ {wrongValue} ਦਰਜ ਕੀਤਾ ਗਿਆ ਹੈ, ਜੋ ਸਹੀ ਮਾਨ ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਸਹੀ ਮਾਨ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-392": {
-        "template": "ਜੇ ਦਰਜ ਮਾਨ {wrongValue} ਹੈ ਅਤੇ ਇਹ ਸਹੀ ਮਾਨ ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ, ਤਾਂ ਸਹੀ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਬਿੱਲ ਦੀ ਰਕਮ ₹{wrongValue} ਦਰਜ ਕੀਤੀ ਗਈ ਹੈ, ਜੋ ਸਹੀ ਰਕਮ ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਸਹੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-393": {
-        "template": "ਜੇ ਦਰਜ ਮਾਨ {wrongValue} ਹੈ ਅਤੇ ਇਹ ਸਹੀ ਮਾਨ ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ, ਤਾਂ ਸਹੀ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਵਜ਼ਨ {wrongValue} ਕਿਲੋ ਦਰਜ ਕੀਤਾ ਗਿਆ ਹੈ, ਜੋ ਸਹੀ ਵਜ਼ਨ ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਸਹੀ ਵਜ਼ਨ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-394": {
-        "template": "ਜੇ ਦਰਜ ਮਾਨ {wrongValue} ਹੈ ਅਤੇ ਇਹ ਸਹੀ ਮਾਨ ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ, ਤਾਂ ਸਹੀ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਆਬਾਦੀ ਦਾ ਅੰਕੜਾ {wrongValue} ਦਰਜ ਕੀਤਾ ਗਿਆ ਹੈ, ਜੋ ਸਹੀ ਅੰਕੜੇ ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਸਹੀ ਅੰਕੜਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-395": {
-        "template": "ਜੇ ਦਰਜ ਮਾਨ {wrongValue} ਹੈ ਅਤੇ ਇਹ ਸਹੀ ਮਾਨ ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ, ਤਾਂ ਸਹੀ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਮਾਪ {wrongValue} ਦਰਜ ਕੀਤਾ ਗਿਆ ਹੈ, ਜੋ ਸਹੀ ਮਾਪ ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਸਹੀ ਮਾਪ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-396": {
-        "template": "ਜੇ ਦਰਜ ਮਾਨ {wrongValue} ਹੈ ਅਤੇ ਇਹ ਸਹੀ ਮਾਨ ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ, ਤਾਂ ਸਹੀ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਅੰਕ {wrongValue} ਦਰਜ ਕੀਤੇ ਗਏ ਹਨ, ਜੋ ਸਹੀ ਅੰਕਾਂ ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹਨ। ਸਹੀ ਅੰਕ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-397": {
-        "template": "ਜੇ ਦਰਜ ਮਾਨ {wrongValue} ਹੈ ਅਤੇ ਇਹ ਸਹੀ ਮਾਨ ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ, ਤਾਂ ਸਹੀ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਸਟਾਕ ਵਿੱਚ {wrongValue} ਵਸਤਾਂ ਦਰਜ ਕੀਤੀਆਂ ਗਈਆਂ ਹਨ, ਜੋ ਸਹੀ ਗਿਣਤੀ ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਸਹੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-398": {
-        "template": "ਜੇ ਦਰਜ ਮਾਨ {wrongValue} ਹੈ ਅਤੇ ਇਹ ਸਹੀ ਮਾਨ ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ, ਤਾਂ ਸਹੀ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਤਨਖਾਹ ₹{wrongValue} ਦਰਜ ਕੀਤੀ ਗਈ ਹੈ, ਜੋ ਸਹੀ ਤਨਖਾਹ ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਸਹੀ ਤਨਖਾਹ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-399": {
-        "template": "ਜੇ ਦਰਜ ਮਾਨ {wrongValue} ਹੈ ਅਤੇ ਇਹ ਸਹੀ ਮਾਨ ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ, ਤਾਂ ਸਹੀ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਫੀਸ ₹{wrongValue} ਦਰਜ ਕੀਤੀ ਗਈ ਹੈ, ਜੋ ਸਹੀ ਫੀਸ ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਸਹੀ ਫੀਸ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-400": {
-        "template": "ਜੇ ਦਰਜ ਮਾਨ {wrongValue} ਹੈ ਅਤੇ ਇਹ ਸਹੀ ਮਾਨ ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ, ਤਾਂ ਸਹੀ ਮਾਨ ਲੱਭੋ।",
+        "template": "ਉਤਪਾਦਨ ਦਾ ਅੰਕੜਾ {wrongValue} ਇਕਾਈਆਂ ਦਰਜ ਕੀਤਾ ਗਿਆ ਹੈ, ਜੋ ਸਹੀ ਅੰਕੜੇ ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। ਸਹੀ ਅੰਕੜਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       }
     }
@@ -1634,203 +1634,203 @@
   "PCT-CP-009": {
     "families": {
       "PCT-QL-401": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਹਟ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪਾਣੀ ਦੀ ਟੈਂਕੀ ਵਿੱਚ {totalValue} ਲੀਟਰ ਪਾਣੀ ਹੈ। ਜੇ ਇਸ ਦਾ {percentageRate}% ਵਰਤ ਲਿਆ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-402": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਹਟ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਗੋਦਾਮ ਵਿੱਚ {totalValue} ਵਸਤਾਂ ਦਾ ਸਟਾਕ ਹੈ। ਜੇ ਇਸ ਦਾ {percentageRate}% ਵਰਤ ਲਿਆ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-403": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਹਟ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਅਨਾਜ ਭੰਡਾਰ ਵਿੱਚ {totalValue} ਬੋਰੀਆਂ ਅਨਾਜ ਹੈ। ਜੇ ਇਸ ਦਾ {percentageRate}% ਵਰਤ ਲਿਆ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-404": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਹਟ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਬੈਟਰੀ ਪੈਕ ਵਿੱਚ {totalValue} ਯੂਨਿਟ ਚਾਰਜ ਹੈ। ਜੇ ਇਸ ਦਾ {percentageRate}% ਵਰਤ ਲਿਆ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-405": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਹਟ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਬਾਲਣ ਭੰਡਾਰ ਵਿੱਚ {totalValue} ਲੀਟਰ ਬਾਲਣ ਹੈ। ਜੇ ਇਸ ਦਾ {percentageRate}% ਵਰਤ ਲਿਆ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-406": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਹਟ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਕਾਗਜ਼ ਸਟਾਕ ਵਿੱਚ {totalValue} ਰੀਮ ਕਾਗਜ਼ ਹਨ। ਜੇ ਇਸ ਦਾ {percentageRate}% ਵਰਤ ਲਿਆ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-407": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਹਟ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਰਾਸ਼ਨ ਭੰਡਾਰ ਵਿੱਚ {totalValue} ਕਿਲੋ ਰਾਸ਼ਨ ਹੈ। ਜੇ ਇਸ ਦਾ {percentageRate}% ਵਰਤ ਲਿਆ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-408": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਹਟ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਦਵਾਈ ਸਟਾਕ ਵਿੱਚ {totalValue} ਡੱਬੇ ਦਵਾਈਆਂ ਹਨ। ਜੇ ਇਸ ਦਾ {percentageRate}% ਵਰਤ ਲਿਆ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-409": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਹਟ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਫਲ ਸਟਾਕ ਵਿੱਚ {totalValue} ਕਰੇਟ ਫਲ ਹਨ। ਜੇ ਇਸ ਦਾ {percentageRate}% ਵਰਤ ਲਿਆ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-410": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਹਟ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ {totalValue} ਕਿਤਾਬਾਂ ਹਨ। ਜੇ ਇਸ ਦਾ {percentageRate}% ਵਰਤ ਲਿਆ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-411": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਲਗਾਤਾਰ ਦੋ ਵਾਰ ਹਟਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪਾਣੀ ਦੀ ਟੈਂਕੀ ਵਿੱਚ {totalValue} ਲੀਟਰ ਪਾਣੀ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ {percentageRate}% ਦੀ ਕਮੀ ਕੀਤੀ ਜਾਵੇ ਅਤੇ ਫਿਰ ਓਨੇ ਹੀ ਪ੍ਰਤੀਸ਼ਤ ਦੀ ਇੱਕ ਵਾਰ ਹੋਰ ਕਮੀ ਕੀਤੀ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-412": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਲਗਾਤਾਰ ਦੋ ਵਾਰ ਹਟਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਗੋਦਾਮ ਵਿੱਚ {totalValue} ਵਸਤਾਂ ਦਾ ਸਟਾਕ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ {percentageRate}% ਦੀ ਕਮੀ ਕੀਤੀ ਜਾਵੇ ਅਤੇ ਫਿਰ ਓਨੇ ਹੀ ਪ੍ਰਤੀਸ਼ਤ ਦੀ ਇੱਕ ਵਾਰ ਹੋਰ ਕਮੀ ਕੀਤੀ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-413": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਲਗਾਤਾਰ ਦੋ ਵਾਰ ਹਟਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਅਨਾਜ ਭੰਡਾਰ ਵਿੱਚ {totalValue} ਬੋਰੀਆਂ ਅਨਾਜ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ {percentageRate}% ਦੀ ਕਮੀ ਕੀਤੀ ਜਾਵੇ ਅਤੇ ਫਿਰ ਓਨੇ ਹੀ ਪ੍ਰਤੀਸ਼ਤ ਦੀ ਇੱਕ ਵਾਰ ਹੋਰ ਕਮੀ ਕੀਤੀ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-414": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਲਗਾਤਾਰ ਦੋ ਵਾਰ ਹਟਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਬੈਟਰੀ ਪੈਕ ਵਿੱਚ {totalValue} ਯੂਨਿਟ ਚਾਰਜ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ {percentageRate}% ਦੀ ਕਮੀ ਕੀਤੀ ਜਾਵੇ ਅਤੇ ਫਿਰ ਓਨੇ ਹੀ ਪ੍ਰਤੀਸ਼ਤ ਦੀ ਇੱਕ ਵਾਰ ਹੋਰ ਕਮੀ ਕੀਤੀ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-415": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਲਗਾਤਾਰ ਦੋ ਵਾਰ ਹਟਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਬਾਲਣ ਭੰਡਾਰ ਵਿੱਚ {totalValue} ਲੀਟਰ ਬਾਲਣ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ {percentageRate}% ਦੀ ਕਮੀ ਕੀਤੀ ਜਾਵੇ ਅਤੇ ਫਿਰ ਓਨੇ ਹੀ ਪ੍ਰਤੀਸ਼ਤ ਦੀ ਇੱਕ ਵਾਰ ਹੋਰ ਕਮੀ ਕੀਤੀ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-416": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਲਗਾਤਾਰ ਦੋ ਵਾਰ ਹਟਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਕਾਗਜ਼ ਸਟਾਕ ਵਿੱਚ {totalValue} ਰੀਮ ਕਾਗਜ਼ ਹਨ। ਜੇ ਇਸ ਵਿੱਚ {percentageRate}% ਦੀ ਕਮੀ ਕੀਤੀ ਜਾਵੇ ਅਤੇ ਫਿਰ ਓਨੇ ਹੀ ਪ੍ਰਤੀਸ਼ਤ ਦੀ ਇੱਕ ਵਾਰ ਹੋਰ ਕਮੀ ਕੀਤੀ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-417": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਲਗਾਤਾਰ ਦੋ ਵਾਰ ਹਟਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਰਾਸ਼ਨ ਭੰਡਾਰ ਵਿੱਚ {totalValue} ਕਿਲੋ ਰਾਸ਼ਨ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ {percentageRate}% ਦੀ ਕਮੀ ਕੀਤੀ ਜਾਵੇ ਅਤੇ ਫਿਰ ਓਨੇ ਹੀ ਪ੍ਰਤੀਸ਼ਤ ਦੀ ਇੱਕ ਵਾਰ ਹੋਰ ਕਮੀ ਕੀਤੀ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-418": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਲਗਾਤਾਰ ਦੋ ਵਾਰ ਹਟਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਦਵਾਈ ਸਟਾਕ ਵਿੱਚ {totalValue} ਡੱਬੇ ਦਵਾਈਆਂ ਹਨ। ਜੇ ਇਸ ਵਿੱਚ {percentageRate}% ਦੀ ਕਮੀ ਕੀਤੀ ਜਾਵੇ ਅਤੇ ਫਿਰ ਓਨੇ ਹੀ ਪ੍ਰਤੀਸ਼ਤ ਦੀ ਇੱਕ ਵਾਰ ਹੋਰ ਕਮੀ ਕੀਤੀ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-419": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਲਗਾਤਾਰ ਦੋ ਵਾਰ ਹਟਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਫਲ ਸਟਾਕ ਵਿੱਚ {totalValue} ਕਰੇਟ ਫਲ ਹਨ। ਜੇ ਇਸ ਵਿੱਚ {percentageRate}% ਦੀ ਕਮੀ ਕੀਤੀ ਜਾਵੇ ਅਤੇ ਫਿਰ ਓਨੇ ਹੀ ਪ੍ਰਤੀਸ਼ਤ ਦੀ ਇੱਕ ਵਾਰ ਹੋਰ ਕਮੀ ਕੀਤੀ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-420": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਲਗਾਤਾਰ ਦੋ ਵਾਰ ਹਟਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ {totalValue} ਕਿਤਾਬਾਂ ਹਨ। ਜੇ ਇਸ ਵਿੱਚ {percentageRate}% ਦੀ ਕਮੀ ਕੀਤੀ ਜਾਵੇ ਅਤੇ ਫਿਰ ਓਨੇ ਹੀ ਪ੍ਰਤੀਸ਼ਤ ਦੀ ਇੱਕ ਵਾਰ ਹੋਰ ਕਮੀ ਕੀਤੀ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-421": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਲਗਾਤਾਰ ਤਿੰਨ ਵਾਰ ਹਟਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪਾਣੀ ਦੀ ਟੈਂਕੀ ਵਿੱਚ {totalValue} ਲੀਟਰ ਪਾਣੀ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ ਲਗਾਤਾਰ ਤਿੰਨ ਵਾਰ {percentageRate}% ਦੀ ਕਮੀ ਕੀਤੀ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-422": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਲਗਾਤਾਰ ਤਿੰਨ ਵਾਰ ਹਟਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਗੋਦਾਮ ਵਿੱਚ {totalValue} ਵਸਤਾਂ ਦਾ ਸਟਾਕ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ ਲਗਾਤਾਰ ਤਿੰਨ ਵਾਰ {percentageRate}% ਦੀ ਕਮੀ ਕੀਤੀ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-423": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਲਗਾਤਾਰ ਤਿੰਨ ਵਾਰ ਹਟਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਅਨਾਜ ਭੰਡਾਰ ਵਿੱਚ {totalValue} ਬੋਰੀਆਂ ਅਨਾਜ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ ਲਗਾਤਾਰ ਤਿੰਨ ਵਾਰ {percentageRate}% ਦੀ ਕਮੀ ਕੀਤੀ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-424": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਲਗਾਤਾਰ ਤਿੰਨ ਵਾਰ ਹਟਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਬੈਟਰੀ ਪੈਕ ਵਿੱਚ {totalValue} ਯੂਨਿਟ ਚਾਰਜ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ ਲਗਾਤਾਰ ਤਿੰਨ ਵਾਰ {percentageRate}% ਦੀ ਕਮੀ ਕੀਤੀ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-425": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਲਗਾਤਾਰ ਤਿੰਨ ਵਾਰ ਹਟਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਬਾਲਣ ਭੰਡਾਰ ਵਿੱਚ {totalValue} ਲੀਟਰ ਬਾਲਣ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ ਲਗਾਤਾਰ ਤਿੰਨ ਵਾਰ {percentageRate}% ਦੀ ਕਮੀ ਕੀਤੀ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-426": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਲਗਾਤਾਰ ਤਿੰਨ ਵਾਰ ਹਟਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਕਾਗਜ਼ ਸਟਾਕ ਵਿੱਚ {totalValue} ਰੀਮ ਕਾਗਜ਼ ਹਨ। ਜੇ ਇਸ ਵਿੱਚ ਲਗਾਤਾਰ ਤਿੰਨ ਵਾਰ {percentageRate}% ਦੀ ਕਮੀ ਕੀਤੀ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-427": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਲਗਾਤਾਰ ਤਿੰਨ ਵਾਰ ਹਟਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਰਾਸ਼ਨ ਭੰਡਾਰ ਵਿੱਚ {totalValue} ਕਿਲੋ ਰਾਸ਼ਨ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ ਲਗਾਤਾਰ ਤਿੰਨ ਵਾਰ {percentageRate}% ਦੀ ਕਮੀ ਕੀਤੀ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-428": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਲਗਾਤਾਰ ਤਿੰਨ ਵਾਰ ਹਟਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਦਵਾਈ ਸਟਾਕ ਵਿੱਚ {totalValue} ਡੱਬੇ ਦਵਾਈਆਂ ਹਨ। ਜੇ ਇਸ ਵਿੱਚ ਲਗਾਤਾਰ ਤਿੰਨ ਵਾਰ {percentageRate}% ਦੀ ਕਮੀ ਕੀਤੀ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-429": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਲਗਾਤਾਰ ਤਿੰਨ ਵਾਰ ਹਟਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਫਲ ਸਟਾਕ ਵਿੱਚ {totalValue} ਕਰੇਟ ਫਲ ਹਨ। ਜੇ ਇਸ ਵਿੱਚ ਲਗਾਤਾਰ ਤਿੰਨ ਵਾਰ {percentageRate}% ਦੀ ਕਮੀ ਕੀਤੀ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-430": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਲਗਾਤਾਰ ਤਿੰਨ ਵਾਰ ਹਟਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ {totalValue} ਕਿਤਾਬਾਂ ਹਨ। ਜੇ ਇਸ ਵਿੱਚ ਲਗਾਤਾਰ ਤਿੰਨ ਵਾਰ {percentageRate}% ਦੀ ਕਮੀ ਕੀਤੀ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-431": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਹਟਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪਾਣੀ ਦੀ ਟੈਂਕੀ ਵਿੱਚ {totalValue} ਲੀਟਰ ਪਾਣੀ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਕੀਤੀ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-432": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਹਟਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਗੋਦਾਮ ਵਿੱਚ {totalValue} ਵਸਤਾਂ ਦਾ ਸਟਾਕ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਕੀਤੀ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-433": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਹਟਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਅਨਾਜ ਭੰਡਾਰ ਵਿੱਚ {totalValue} ਬੋਰੀਆਂ ਅਨਾਜ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਕੀਤੀ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-434": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਹਟਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਬੈਟਰੀ ਪੈਕ ਵਿੱਚ {totalValue} ਯੂਨਿਟ ਚਾਰਜ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਕੀਤੀ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-435": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਹਟਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਬਾਲਣ ਭੰਡਾਰ ਵਿੱਚ {totalValue} ਲੀਟਰ ਬਾਲਣ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਕੀਤੀ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-436": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਹਟਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਕਾਗਜ਼ ਸਟਾਕ ਵਿੱਚ {totalValue} ਰੀਮ ਕਾਗਜ਼ ਹਨ। ਜੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਕੀਤੀ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-437": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਹਟਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਰਾਸ਼ਨ ਭੰਡਾਰ ਵਿੱਚ {totalValue} ਕਿਲੋ ਰਾਸ਼ਨ ਹੈ। ਜੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਕੀਤੀ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-438": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਹਟਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਦਵਾਈ ਸਟਾਕ ਵਿੱਚ {totalValue} ਡੱਬੇ ਦਵਾਈਆਂ ਹਨ। ਜੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਕੀਤੀ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-439": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਹਟਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਫਲ ਸਟਾਕ ਵਿੱਚ {totalValue} ਕਰੇਟ ਫਲ ਹਨ। ਜੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਕੀਤੀ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-440": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਹਟਦਾ ਹੈ, ਤਾਂ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ {totalValue} ਕਿਤਾਬਾਂ ਹਨ। ਜੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਕੀਤੀ ਜਾਵੇ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-441": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਹਟਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਹਟਾਈ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪਾਣੀ ਦੀ ਟੈਂਕੀ ਵਿੱਚ {totalValue} ਲੀਟਰ ਪਾਣੀ ਹੈ। ਜੇ ਪਹਿਲਾਂ {rate1}% ਵਰਤਿਆ ਜਾਵੇ ਅਤੇ ਫਿਰ ਬਾਕੀ ਦਾ {rate2}% ਵਰਤਿਆ ਜਾਵੇ, ਤਾਂ ਵਰਤੀ ਗਈ ਕੁੱਲ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-442": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਹਟਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਹਟਾਈ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਗੋਦਾਮ ਵਿੱਚ {totalValue} ਵਸਤਾਂ ਦਾ ਸਟਾਕ ਹੈ। ਜੇ ਪਹਿਲਾਂ {rate1}% ਵਰਤਿਆ ਜਾਵੇ ਅਤੇ ਫਿਰ ਬਾਕੀ ਦਾ {rate2}% ਵਰਤਿਆ ਜਾਵੇ, ਤਾਂ ਵਰਤੀ ਗਈ ਕੁੱਲ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-443": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਹਟਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਹਟਾਈ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਅਨਾਜ ਭੰਡਾਰ ਵਿੱਚ {totalValue} ਬੋਰੀਆਂ ਅਨਾਜ ਹੈ। ਜੇ ਪਹਿਲਾਂ {rate1}% ਵਰਤਿਆ ਜਾਵੇ ਅਤੇ ਫਿਰ ਬਾਕੀ ਦਾ {rate2}% ਵਰਤਿਆ ਜਾਵੇ, ਤਾਂ ਵਰਤੀ ਗਈ ਕੁੱਲ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-444": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਹਟਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਹਟਾਈ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਬੈਟਰੀ ਪੈਕ ਵਿੱਚ {totalValue} ਯੂਨਿਟ ਚਾਰਜ ਹੈ। ਜੇ ਪਹਿਲਾਂ {rate1}% ਵਰਤਿਆ ਜਾਵੇ ਅਤੇ ਫਿਰ ਬਾਕੀ ਦਾ {rate2}% ਵਰਤਿਆ ਜਾਵੇ, ਤਾਂ ਵਰਤੀ ਗਈ ਕੁੱਲ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-445": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਹਟਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਹਟਾਈ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਬਾਲਣ ਭੰਡਾਰ ਵਿੱਚ {totalValue} ਲੀਟਰ ਬਾਲਣ ਹੈ। ਜੇ ਪਹਿਲਾਂ {rate1}% ਵਰਤਿਆ ਜਾਵੇ ਅਤੇ ਫਿਰ ਬਾਕੀ ਦਾ {rate2}% ਵਰਤਿਆ ਜਾਵੇ, ਤਾਂ ਵਰਤੀ ਗਈ ਕੁੱਲ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-446": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਹਟਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਹਟਾਈ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਕਾਗਜ਼ ਸਟਾਕ ਵਿੱਚ {totalValue} ਰੀਮ ਕਾਗਜ਼ ਹਨ। ਜੇ ਪਹਿਲਾਂ {rate1}% ਵਰਤਿਆ ਜਾਵੇ ਅਤੇ ਫਿਰ ਬਾਕੀ ਦਾ {rate2}% ਵਰਤਿਆ ਜਾਵੇ, ਤਾਂ ਵਰਤੀ ਗਈ ਕੁੱਲ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-447": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਹਟਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਹਟਾਈ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਰਾਸ਼ਨ ਭੰਡਾਰ ਵਿੱਚ {totalValue} ਕਿਲੋ ਰਾਸ਼ਨ ਹੈ। ਜੇ ਪਹਿਲਾਂ {rate1}% ਵਰਤਿਆ ਜਾਵੇ ਅਤੇ ਫਿਰ ਬਾਕੀ ਦਾ {rate2}% ਵਰਤਿਆ ਜਾਵੇ, ਤਾਂ ਵਰਤੀ ਗਈ ਕੁੱਲ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-448": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਹਟਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਹਟਾਈ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਦਵਾਈ ਸਟਾਕ ਵਿੱਚ {totalValue} ਡੱਬੇ ਦਵਾਈਆਂ ਹਨ। ਜੇ ਪਹਿਲਾਂ {rate1}% ਵਰਤਿਆ ਜਾਵੇ ਅਤੇ ਫਿਰ ਬਾਕੀ ਦਾ {rate2}% ਵਰਤਿਆ ਜਾਵੇ, ਤਾਂ ਵਰਤੀ ਗਈ ਕੁੱਲ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-449": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਹਟਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਹਟਾਈ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਫਲ ਸਟਾਕ ਵਿੱਚ {totalValue} ਕਰੇਟ ਫਲ ਹਨ। ਜੇ ਪਹਿਲਾਂ {rate1}% ਵਰਤਿਆ ਜਾਵੇ ਅਤੇ ਫਿਰ ਬਾਕੀ ਦਾ {rate2}% ਵਰਤਿਆ ਜਾਵੇ, ਤਾਂ ਵਰਤੀ ਗਈ ਕੁੱਲ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-450": {
-        "template": "ਜੇ ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ ਅਤੇ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਹਟਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਹਟਾਈ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ {totalValue} ਕਿਤਾਬਾਂ ਹਨ। ਜੇ ਪਹਿਲਾਂ {rate1}% ਵਰਤਿਆ ਜਾਵੇ ਅਤੇ ਫਿਰ ਬਾਕੀ ਦਾ {rate2}% ਵਰਤਿਆ ਜਾਵੇ, ਤਾਂ ਵਰਤੀ ਗਈ ਕੁੱਲ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       }
     }
@@ -1838,203 +1838,203 @@
   "PCT-CP-010": {
     "families": {
       "PCT-QL-451": {
-        "template": "ਕਿਸੇ ਆਮਦਨ-ਖਰਚ ਸਥਿਤੀ ਵਿੱਚ ਮਾਸਿਕ ਆਮਦਨ {baseValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਖਰਚ ਹੁੰਦਾ ਹੈ। ਬਚਤ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਕਲਰਕ ਦੀ ਮਾਸਿਕ ਆਮਦਨ ₹{baseValue} ਹੈ ਅਤੇ ਉਹ ਉਸ ਦਾ {percentageRate}% ਖਰਚ ਕਰਦਾ ਹੈ। ਮਾਸਿਕ ਬੱਚਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-452": {
-        "template": "ਕਿਸੇ ਆਮਦਨ-ਖਰਚ ਸਥਿਤੀ ਵਿੱਚ ਮਾਸਿਕ ਆਮਦਨ {baseValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਖਰਚ ਹੁੰਦਾ ਹੈ। ਬਚਤ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਅਧਿਆਪਕ ਦੀ ਮਾਸਿਕ ਆਮਦਨ ₹{baseValue} ਹੈ ਅਤੇ ਉਹ ਉਸ ਦਾ {percentageRate}% ਖਰਚ ਕਰਦਾ ਹੈ। ਮਾਸਿਕ ਬੱਚਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-453": {
-        "template": "ਕਿਸੇ ਆਮਦਨ-ਖਰਚ ਸਥਿਤੀ ਵਿੱਚ ਮਾਸਿਕ ਆਮਦਨ {baseValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਖਰਚ ਹੁੰਦਾ ਹੈ। ਬਚਤ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਦਰਜ਼ੀ ਦੀ ਮਾਸਿਕ ਆਮਦਨ ₹{baseValue} ਹੈ ਅਤੇ ਉਹ ਉਸ ਦਾ {percentageRate}% ਖਰਚ ਕਰਦਾ ਹੈ। ਮਾਸਿਕ ਬੱਚਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-454": {
-        "template": "ਕਿਸੇ ਆਮਦਨ-ਖਰਚ ਸਥਿਤੀ ਵਿੱਚ ਮਾਸਿਕ ਆਮਦਨ {baseValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਖਰਚ ਹੁੰਦਾ ਹੈ। ਬਚਤ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਡਰਾਈਵਰ ਦੀ ਮਾਸਿਕ ਆਮਦਨ ₹{baseValue} ਹੈ ਅਤੇ ਉਹ ਉਸ ਦਾ {percentageRate}% ਖਰਚ ਕਰਦਾ ਹੈ। ਮਾਸਿਕ ਬੱਚਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-455": {
-        "template": "ਕਿਸੇ ਆਮਦਨ-ਖਰਚ ਸਥਿਤੀ ਵਿੱਚ ਮਾਸਿਕ ਆਮਦਨ {baseValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਖਰਚ ਹੁੰਦਾ ਹੈ। ਬਚਤ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਦੀ ਮਾਸਿਕ ਆਮਦਨ ₹{baseValue} ਹੈ ਅਤੇ ਉਹ ਉਸ ਦਾ {percentageRate}% ਖਰਚ ਕਰਦਾ ਹੈ। ਮਾਸਿਕ ਬੱਚਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-456": {
-        "template": "ਕਿਸੇ ਆਮਦਨ-ਖਰਚ ਸਥਿਤੀ ਵਿੱਚ ਮਾਸਿਕ ਆਮਦਨ {baseValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਖਰਚ ਹੁੰਦਾ ਹੈ। ਬਚਤ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਨਰਸ ਦੀ ਮਾਸਿਕ ਆਮਦਨ ₹{baseValue} ਹੈ ਅਤੇ ਉਹ ਉਸ ਦਾ {percentageRate}% ਖਰਚ ਕਰਦੀ ਹੈ। ਮਾਸਿਕ ਬੱਚਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-457": {
-        "template": "ਕਿਸੇ ਆਮਦਨ-ਖਰਚ ਸਥਿਤੀ ਵਿੱਚ ਮਾਸਿਕ ਆਮਦਨ {baseValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਖਰਚ ਹੁੰਦਾ ਹੈ। ਬਚਤ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਇਲੈਕਟ੍ਰੀਸ਼ੀਅਨ ਦੀ ਮਾਸਿਕ ਆਮਦਨ ₹{baseValue} ਹੈ ਅਤੇ ਉਹ ਉਸ ਦਾ {percentageRate}% ਖਰਚ ਕਰਦਾ ਹੈ। ਮਾਸਿਕ ਬੱਚਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-458": {
-        "template": "ਕਿਸੇ ਆਮਦਨ-ਖਰਚ ਸਥਿਤੀ ਵਿੱਚ ਮਾਸਿਕ ਆਮਦਨ {baseValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਖਰਚ ਹੁੰਦਾ ਹੈ। ਬਚਤ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਸਕੂਲ ਕਰਮਚਾਰੀ ਦੀ ਮਾਸਿਕ ਆਮਦਨ ₹{baseValue} ਹੈ ਅਤੇ ਉਹ ਉਸ ਦਾ {percentageRate}% ਖਰਚ ਕਰਦਾ ਹੈ। ਮਾਸਿਕ ਬੱਚਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-459": {
-        "template": "ਕਿਸੇ ਆਮਦਨ-ਖਰਚ ਸਥਿਤੀ ਵਿੱਚ ਮਾਸਿਕ ਆਮਦਨ {baseValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਖਰਚ ਹੁੰਦਾ ਹੈ। ਬਚਤ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਕਿਸਾਨ ਦੀ ਮਾਸਿਕ ਆਮਦਨ ₹{baseValue} ਹੈ ਅਤੇ ਉਹ ਉਸ ਦਾ {percentageRate}% ਖਰਚ ਕਰਦਾ ਹੈ। ਮਾਸਿਕ ਬੱਚਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-460": {
-        "template": "ਕਿਸੇ ਆਮਦਨ-ਖਰਚ ਸਥਿਤੀ ਵਿੱਚ ਮਾਸਿਕ ਆਮਦਨ {baseValue} ਹੈ ਅਤੇ ਉਸਦਾ {percentageRate}% ਖਰਚ ਹੁੰਦਾ ਹੈ। ਬਚਤ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਟਿਊਟਰ ਦੀ ਮਾਸਿਕ ਆਮਦਨ ₹{baseValue} ਹੈ ਅਤੇ ਉਹ ਉਸ ਦਾ {percentageRate}% ਖਰਚ ਕਰਦਾ ਹੈ। ਮਾਸਿਕ ਬੱਚਤ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-461": {
-        "template": "ਕਿਸੇ ਚੋਣ ਸਥਿਤੀ ਵਿੱਚ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ {turnoutRate}% ਹੈ, {invalidRate}% ਵੋਟ ਅਵੈਧ ਹਨ ਅਤੇ ਉਮੀਦਵਾਰ ਨੂੰ {candidateRate}% ਵੈਧ ਵੋਟ ਮਿਲਦੇ ਹਨ। ਉਮੀਦਵਾਰ ਦੇ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਵਾਰਡ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਜੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਹਨ ਅਤੇ ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {candidateRate}% ਮਿਲਦਾ ਹੈ, ਤਾਂ ਉਸ ਉਮੀਦਵਾਰ ਦੀਆਂ ਵੋਟਾਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-462": {
-        "template": "ਕਿਸੇ ਚੋਣ ਸਥਿਤੀ ਵਿੱਚ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ {turnoutRate}% ਹੈ, {invalidRate}% ਵੋਟ ਅਵੈਧ ਹਨ ਅਤੇ ਉਮੀਦਵਾਰ ਨੂੰ {candidateRate}% ਵੈਧ ਵੋਟ ਮਿਲਦੇ ਹਨ। ਉਮੀਦਵਾਰ ਦੇ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪੰਚਾਇਤ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਜੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਹਨ ਅਤੇ ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {candidateRate}% ਮਿਲਦਾ ਹੈ, ਤਾਂ ਉਸ ਉਮੀਦਵਾਰ ਦੀਆਂ ਵੋਟਾਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-463": {
-        "template": "ਕਿਸੇ ਚੋਣ ਸਥਿਤੀ ਵਿੱਚ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ {turnoutRate}% ਹੈ, {invalidRate}% ਵੋਟ ਅਵੈਧ ਹਨ ਅਤੇ ਉਮੀਦਵਾਰ ਨੂੰ {candidateRate}% ਵੈਧ ਵੋਟ ਮਿਲਦੇ ਹਨ। ਉਮੀਦਵਾਰ ਦੇ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਨਗਰ ਪਾਲਿਕਾ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਜੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਹਨ ਅਤੇ ਉਮੀਦਵਾਰ A ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {candidateRate}% ਮਿਲਦਾ ਹੈ, ਤਾਂ ਉਮੀਦਵਾਰ A ਦੀਆਂ ਵੋਟਾਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-464": {
-        "template": "ਕਿਸੇ ਚੋਣ ਸਥਿਤੀ ਵਿੱਚ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ {turnoutRate}% ਹੈ, {invalidRate}% ਵੋਟ ਅਵੈਧ ਹਨ ਅਤੇ ਉਮੀਦਵਾਰ ਨੂੰ {candidateRate}% ਵੈਧ ਵੋਟ ਮਿਲਦੇ ਹਨ। ਉਮੀਦਵਾਰ ਦੇ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਸਹਿਕਾਰੀ ਸਭਾ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਜੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਹਨ ਅਤੇ ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {candidateRate}% ਮਿਲਦਾ ਹੈ, ਤਾਂ ਉਸ ਉਮੀਦਵਾਰ ਦੀਆਂ ਵੋਟਾਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-465": {
-        "template": "ਕਿਸੇ ਚੋਣ ਸਥਿਤੀ ਵਿੱਚ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ {turnoutRate}% ਹੈ, {invalidRate}% ਵੋਟ ਅਵੈਧ ਹਨ ਅਤੇ ਉਮੀਦਵਾਰ ਨੂੰ {candidateRate}% ਵੈਧ ਵੋਟ ਮਿਲਦੇ ਹਨ। ਉਮੀਦਵਾਰ ਦੇ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਕਾਲਜ ਯੂਨੀਅਨ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਜੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਹਨ ਅਤੇ ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {candidateRate}% ਮਿਲਦਾ ਹੈ, ਤਾਂ ਉਸ ਉਮੀਦਵਾਰ ਦੀਆਂ ਵੋਟਾਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-466": {
-        "template": "ਕਿਸੇ ਚੋਣ ਸਥਿਤੀ ਵਿੱਚ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ {turnoutRate}% ਹੈ, {invalidRate}% ਵੋਟ ਅਵੈਧ ਹਨ ਅਤੇ ਉਮੀਦਵਾਰ ਨੂੰ {candidateRate}% ਵੈਧ ਵੋਟ ਮਿਲਦੇ ਹਨ। ਉਮੀਦਵਾਰ ਦੇ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਕਲੋਨੀ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਜੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਹਨ ਅਤੇ ਉਮੀਦਵਾਰ B ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {candidateRate}% ਮਿਲਦਾ ਹੈ, ਤਾਂ ਉਮੀਦਵਾਰ B ਦੀਆਂ ਵੋਟਾਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-467": {
-        "template": "ਕਿਸੇ ਚੋਣ ਸਥਿਤੀ ਵਿੱਚ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ {turnoutRate}% ਹੈ, {invalidRate}% ਵੋਟ ਅਵੈਧ ਹਨ ਅਤੇ ਉਮੀਦਵਾਰ ਨੂੰ {candidateRate}% ਵੈਧ ਵੋਟ ਮਿਲਦੇ ਹਨ। ਉਮੀਦਵਾਰ ਦੇ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਰਿਹਾਇਸ਼ੀ ਭਲਾਈ ਸੰਸਥਾ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਜੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਹਨ ਅਤੇ ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {candidateRate}% ਮਿਲਦਾ ਹੈ, ਤਾਂ ਉਸ ਉਮੀਦਵਾਰ ਦੀਆਂ ਵੋਟਾਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-468": {
-        "template": "ਕਿਸੇ ਚੋਣ ਸਥਿਤੀ ਵਿੱਚ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ {turnoutRate}% ਹੈ, {invalidRate}% ਵੋਟ ਅਵੈਧ ਹਨ ਅਤੇ ਉਮੀਦਵਾਰ ਨੂੰ {candidateRate}% ਵੈਧ ਵੋਟ ਮਿਲਦੇ ਹਨ। ਉਮੀਦਵਾਰ ਦੇ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਮੰਡੀ ਕਮੇਟੀ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਜੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਹਨ ਅਤੇ ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {candidateRate}% ਮਿਲਦਾ ਹੈ, ਤਾਂ ਉਸ ਉਮੀਦਵਾਰ ਦੀਆਂ ਵੋਟਾਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-469": {
-        "template": "ਕਿਸੇ ਚੋਣ ਸਥਿਤੀ ਵਿੱਚ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ {turnoutRate}% ਹੈ, {invalidRate}% ਵੋਟ ਅਵੈਧ ਹਨ ਅਤੇ ਉਮੀਦਵਾਰ ਨੂੰ {candidateRate}% ਵੈਧ ਵੋਟ ਮਿਲਦੇ ਹਨ। ਉਮੀਦਵਾਰ ਦੇ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਬਲਾਕ-ਪੱਧਰੀ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਜੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਹਨ ਅਤੇ ਉਮੀਦਵਾਰ C ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {candidateRate}% ਮਿਲਦਾ ਹੈ, ਤਾਂ ਉਮੀਦਵਾਰ C ਦੀਆਂ ਵੋਟਾਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-470": {
-        "template": "ਕਿਸੇ ਚੋਣ ਸਥਿਤੀ ਵਿੱਚ ਕੁੱਲ ਮਤਦਾਤਾ {totalVoters} ਹਨ, ਮਤਦਾਨ {turnoutRate}% ਹੈ, {invalidRate}% ਵੋਟ ਅਵੈਧ ਹਨ ਅਤੇ ਉਮੀਦਵਾਰ ਨੂੰ {candidateRate}% ਵੈਧ ਵੋਟ ਮਿਲਦੇ ਹਨ। ਉਮੀਦਵਾਰ ਦੇ ਵੋਟ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਯੂਨੀਅਨ ਚੋਣ ਵਿੱਚ {totalVoters} ਵੋਟਰਾਂ ਵਿੱਚੋਂ {turnoutRate}% ਨੇ ਵੋਟ ਪਾਈ। ਜੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ {invalidRate}% ਅਯੋਗ ਹਨ ਅਤੇ ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ {candidateRate}% ਮਿਲਦਾ ਹੈ, ਤਾਂ ਉਸ ਉਮੀਦਵਾਰ ਦੀਆਂ ਵੋਟਾਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-471": {
-        "template": "ਕਿਸੇ ਬਿੱਲ ਤੇ ਮੁੱਢਲੀ ਰਕਮ {baseValue} ਹੈ, ਪਹਿਲਾਂ {rate1}% ਛੂਟ ਅਤੇ ਫਿਰ {rate2}% ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ। ਅੰਤਿਮ ਬਿੱਲ ਲੱਭੋ।",
+        "template": "ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ। ਇਸ ਉੱਤੇ {rate1}% ਛੋਟ ਮਿਲਦੀ ਹੈ ਅਤੇ ਉਸ ਤੋਂ ਬਾਅਦ {rate2}% ਟੈਕਸ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ। ਅੰਤਿਮ ਦੇਣਯੋਗ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-472": {
-        "template": "ਕਿਸੇ ਬਿੱਲ ਤੇ ਮੁੱਢਲੀ ਰਕਮ {baseValue} ਹੈ, ਪਹਿਲਾਂ {rate1}% ਛੂਟ ਅਤੇ ਫਿਰ {rate2}% ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ। ਅੰਤਿਮ ਬਿੱਲ ਲੱਭੋ।",
+        "template": "ਵਸਤੂ ₹{baseValue} ਦਾ ਹੈ। ਇਸ ਉੱਤੇ {rate1}% ਛੋਟ ਮਿਲਦੀ ਹੈ ਅਤੇ ਉਸ ਤੋਂ ਬਾਅਦ {rate2}% ਟੈਕਸ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ। ਅੰਤਿਮ ਦੇਣਯੋਗ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-473": {
-        "template": "ਕਿਸੇ ਬਿੱਲ ਤੇ ਮੁੱਢਲੀ ਰਕਮ {baseValue} ਹੈ, ਪਹਿਲਾਂ {rate1}% ਛੂਟ ਅਤੇ ਫਿਰ {rate2}% ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ। ਅੰਤਿਮ ਬਿੱਲ ਲੱਭੋ।",
+        "template": "ਹੋਟਲ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ। ਇਸ ਉੱਤੇ {rate1}% ਛੋਟ ਮਿਲਦੀ ਹੈ ਅਤੇ ਉਸ ਤੋਂ ਬਾਅਦ {rate2}% ਟੈਕਸ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ। ਅੰਤਿਮ ਦੇਣਯੋਗ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-474": {
-        "template": "ਕਿਸੇ ਬਿੱਲ ਤੇ ਮੁੱਢਲੀ ਰਕਮ {baseValue} ਹੈ, ਪਹਿਲਾਂ {rate1}% ਛੂਟ ਅਤੇ ਫਿਰ {rate2}% ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ। ਅੰਤਿਮ ਬਿੱਲ ਲੱਭੋ।",
+        "template": "ਰੈਸਟੋਰੈਂਟ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ। ਇਸ ਉੱਤੇ {rate1}% ਛੋਟ ਮਿਲਦੀ ਹੈ ਅਤੇ ਉਸ ਤੋਂ ਬਾਅਦ {rate2}% ਟੈਕਸ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ। ਅੰਤਿਮ ਦੇਣਯੋਗ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-475": {
-        "template": "ਕਿਸੇ ਬਿੱਲ ਤੇ ਮੁੱਢਲੀ ਰਕਮ {baseValue} ਹੈ, ਪਹਿਲਾਂ {rate1}% ਛੂਟ ਅਤੇ ਫਿਰ {rate2}% ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ। ਅੰਤਿਮ ਬਿੱਲ ਲੱਭੋ।",
+        "template": "ਸ਼ੋਅਰੂਮ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ। ਇਸ ਉੱਤੇ {rate1}% ਛੋਟ ਮਿਲਦੀ ਹੈ ਅਤੇ ਉਸ ਤੋਂ ਬਾਅਦ {rate2}% ਟੈਕਸ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ। ਅੰਤਿਮ ਦੇਣਯੋਗ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-476": {
-        "template": "ਕਿਸੇ ਬਿੱਲ ਤੇ ਮੁੱਢਲੀ ਰਕਮ {baseValue} ਹੈ, ਪਹਿਲਾਂ {rate1}% ਛੂਟ ਅਤੇ ਫਿਰ {rate2}% ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ। ਅੰਤਿਮ ਬਿੱਲ ਲੱਭੋ।",
+        "template": "ਫਰਨੀਚਰ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ। ਇਸ ਉੱਤੇ {rate1}% ਛੋਟ ਮਿਲਦੀ ਹੈ ਅਤੇ ਉਸ ਤੋਂ ਬਾਅਦ {rate2}% ਟੈਕਸ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ। ਅੰਤਿਮ ਦੇਣਯੋਗ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-477": {
-        "template": "ਕਿਸੇ ਬਿੱਲ ਤੇ ਮੁੱਢਲੀ ਰਕਮ {baseValue} ਹੈ, ਪਹਿਲਾਂ {rate1}% ਛੂਟ ਅਤੇ ਫਿਰ {rate2}% ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ। ਅੰਤਿਮ ਬਿੱਲ ਲੱਭੋ।",
+        "template": "ਕੱਪੜਿਆਂ ਦੀ ਖਰੀਦ ₹{baseValue} ਦਾ ਹੈ। ਇਸ ਉੱਤੇ {rate1}% ਛੋਟ ਮਿਲਦੀ ਹੈ ਅਤੇ ਉਸ ਤੋਂ ਬਾਅਦ {rate2}% ਟੈਕਸ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ। ਅੰਤਿਮ ਦੇਣਯੋਗ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-478": {
-        "template": "ਕਿਸੇ ਬਿੱਲ ਤੇ ਮੁੱਢਲੀ ਰਕਮ {baseValue} ਹੈ, ਪਹਿਲਾਂ {rate1}% ਛੂਟ ਅਤੇ ਫਿਰ {rate2}% ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ। ਅੰਤਿਮ ਬਿੱਲ ਲੱਭੋ।",
+        "template": "ਕਰਿਆਨੇ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ। ਇਸ ਉੱਤੇ {rate1}% ਛੋਟ ਮਿਲਦੀ ਹੈ ਅਤੇ ਉਸ ਤੋਂ ਬਾਅਦ {rate2}% ਟੈਕਸ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ। ਅੰਤਿਮ ਦੇਣਯੋਗ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-479": {
-        "template": "ਕਿਸੇ ਬਿੱਲ ਤੇ ਮੁੱਢਲੀ ਰਕਮ {baseValue} ਹੈ, ਪਹਿਲਾਂ {rate1}% ਛੂਟ ਅਤੇ ਫਿਰ {rate2}% ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ। ਅੰਤਿਮ ਬਿੱਲ ਲੱਭੋ।",
+        "template": "ਸਿਨੇਮਾ ਬੁਕਿੰਗ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ। ਇਸ ਉੱਤੇ {rate1}% ਛੋਟ ਮਿਲਦੀ ਹੈ ਅਤੇ ਉਸ ਤੋਂ ਬਾਅਦ {rate2}% ਟੈਕਸ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ। ਅੰਤਿਮ ਦੇਣਯੋਗ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-480": {
-        "template": "ਕਿਸੇ ਬਿੱਲ ਤੇ ਮੁੱਢਲੀ ਰਕਮ {baseValue} ਹੈ, ਪਹਿਲਾਂ {rate1}% ਛੂਟ ਅਤੇ ਫਿਰ {rate2}% ਕਰ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ। ਅੰਤਿਮ ਬਿੱਲ ਲੱਭੋ।",
+        "template": "ਸੇਵਾ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ। ਇਸ ਉੱਤੇ {rate1}% ਛੋਟ ਮਿਲਦੀ ਹੈ ਅਤੇ ਉਸ ਤੋਂ ਬਾਅਦ {rate2}% ਟੈਕਸ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ। ਅੰਤਿਮ ਦੇਣਯੋਗ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Medium"
       },
       "PCT-QL-481": {
-        "template": "ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ। ਉਸ ਵਿੱਚ {percentageRate}% ਖਰਾਬ ਹੈ ਅਤੇ ਬਚੀ ਚੰਗੀ ਮਾਤਰਾ ਵਿੱਚੋਂ {rate1}% ਹੋਰ ਹਟ ਜਾਂਦੀ ਹੈ। ਬਚੀ ਚੰਗੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਕਾਰਖਾਨੇ ਵਿੱਚ {totalValue} ਇਕਾਈਆਂ ਬਣਦੀਆਂ ਹਨ। ਜੇ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ {percentageRate}% ਨੁਕਸਦਾਰ ਹਨ ਅਤੇ ਚੰਗੀਆਂ ਇਕਾਈਆਂ ਵਿੱਚੋਂ {rate1}% ਵਿਕ ਜਾਂਦੀਆਂ ਹਨ, ਤਾਂ ਬਾਕੀ ਚੰਗੀਆਂ ਇਕਾਈਆਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-482": {
-        "template": "ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ। ਉਸ ਵਿੱਚ {percentageRate}% ਖਰਾਬ ਹੈ ਅਤੇ ਬਚੀ ਚੰਗੀ ਮਾਤਰਾ ਵਿੱਚੋਂ {rate1}% ਹੋਰ ਹਟ ਜਾਂਦੀ ਹੈ। ਬਚੀ ਚੰਗੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪਲਾਂਟ ਵਿੱਚ {totalValue} ਇਕਾਈਆਂ ਬਣਦੀਆਂ ਹਨ। ਜੇ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ {percentageRate}% ਨੁਕਸਦਾਰ ਹਨ ਅਤੇ ਚੰਗੀਆਂ ਇਕਾਈਆਂ ਵਿੱਚੋਂ {rate1}% ਭੇਜ ਦਿੱਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ, ਤਾਂ ਬਾਕੀ ਚੰਗੀਆਂ ਇਕਾਈਆਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-483": {
-        "template": "ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ। ਉਸ ਵਿੱਚ {percentageRate}% ਖਰਾਬ ਹੈ ਅਤੇ ਬਚੀ ਚੰਗੀ ਮਾਤਰਾ ਵਿੱਚੋਂ {rate1}% ਹੋਰ ਹਟ ਜਾਂਦੀ ਹੈ। ਬਚੀ ਚੰਗੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਵਰਕਸ਼ਾਪ ਵਿੱਚ {totalValue} ਪੀਸ ਬਣਦੇ ਹਨ। ਜੇ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ {percentageRate}% ਰੱਦ ਕੀਤੇ ਜਾਂਦੇ ਹਨ ਅਤੇ ਚੰਗੇ ਪੀਸਾਂ ਵਿੱਚੋਂ {rate1}% ਸਪਲਾਈ ਕਰ ਦਿੱਤੇ ਜਾਂਦੇ ਹਨ, ਤਾਂ ਬਾਕੀ ਚੰਗੇ ਪੀਸ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-484": {
-        "template": "ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ। ਉਸ ਵਿੱਚ {percentageRate}% ਖਰਾਬ ਹੈ ਅਤੇ ਬਚੀ ਚੰਗੀ ਮਾਤਰਾ ਵਿੱਚੋਂ {rate1}% ਹੋਰ ਹਟ ਜਾਂਦੀ ਹੈ। ਬਚੀ ਚੰਗੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਇਕਾਈ ਵਿੱਚ {totalValue} ਵਸਤਾਂ ਬਣਦੀਆਂ ਹਨ। ਜੇ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ {percentageRate}% ਨੁਕਸਦਾਰ ਹਨ ਅਤੇ ਚੰਗੀਆਂ ਵਸਤਾਂ ਵਿੱਚੋਂ {rate1}% ਵਿਕ ਜਾਂਦੀਆਂ ਹਨ, ਤਾਂ ਬਾਕੀ ਚੰਗੀਆਂ ਵਸਤਾਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-485": {
-        "template": "ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ। ਉਸ ਵਿੱਚ {percentageRate}% ਖਰਾਬ ਹੈ ਅਤੇ ਬਚੀ ਚੰਗੀ ਮਾਤਰਾ ਵਿੱਚੋਂ {rate1}% ਹੋਰ ਹਟ ਜਾਂਦੀ ਹੈ। ਬਚੀ ਚੰਗੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪੈਕਿੰਗ ਇਕਾਈ ਵਿੱਚ {totalValue} ਡੱਬੇ ਤਿਆਰ ਹੁੰਦੇ ਹਨ। ਜੇ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ {percentageRate}% ਖਰਾਬ ਹੋ ਜਾਂਦੇ ਹਨ ਅਤੇ ਚੰਗੇ ਡੱਬਿਆਂ ਵਿੱਚੋਂ {rate1}% ਜਾਰੀ ਕਰ ਦਿੱਤੇ ਜਾਂਦੇ ਹਨ, ਤਾਂ ਬਾਕੀ ਚੰਗੇ ਡੱਬੇ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-486": {
-        "template": "ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ। ਉਸ ਵਿੱਚ {percentageRate}% ਖਰਾਬ ਹੈ ਅਤੇ ਬਚੀ ਚੰਗੀ ਮਾਤਰਾ ਵਿੱਚੋਂ {rate1}% ਹੋਰ ਹਟ ਜਾਂਦੀ ਹੈ। ਬਚੀ ਚੰਗੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਪ੍ਰਿੰਟਰ {totalValue} ਕਾਪੀਆਂ ਛਾਪਦਾ ਹੈ। ਜੇ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ {percentageRate}% ਖਰਾਬ ਹੋ ਜਾਂਦੀਆਂ ਹਨ ਅਤੇ ਵਰਤੋਂਯੋਗ ਕਾਪੀਆਂ ਵਿੱਚੋਂ {rate1}% ਬਾਹਰ ਭੇਜ ਦਿੱਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ, ਤਾਂ ਬਾਕੀ ਵਰਤੋਂਯੋਗ ਕਾਪੀਆਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-487": {
-        "template": "ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ। ਉਸ ਵਿੱਚ {percentageRate}% ਖਰਾਬ ਹੈ ਅਤੇ ਬਚੀ ਚੰਗੀ ਮਾਤਰਾ ਵਿੱਚੋਂ {rate1}% ਹੋਰ ਹਟ ਜਾਂਦੀ ਹੈ। ਬਚੀ ਚੰਗੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਡੇਅਰੀ ਵਿੱਚ {totalValue} ਪਾਊਚ ਪੈਕ ਹੁੰਦੇ ਹਨ। ਜੇ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ {percentageRate}% ਰੱਦ ਕੀਤੇ ਜਾਂਦੇ ਹਨ ਅਤੇ ਚੰਗੇ ਪਾਊਚਾਂ ਵਿੱਚੋਂ {rate1}% ਵਿਕ ਜਾਂਦੇ ਹਨ, ਤਾਂ ਬਾਕੀ ਚੰਗੇ ਪਾਊਚ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-488": {
-        "template": "ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ। ਉਸ ਵਿੱਚ {percentageRate}% ਖਰਾਬ ਹੈ ਅਤੇ ਬਚੀ ਚੰਗੀ ਮਾਤਰਾ ਵਿੱਚੋਂ {rate1}% ਹੋਰ ਹਟ ਜਾਂਦੀ ਹੈ। ਬਚੀ ਚੰਗੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਬੋਤਲਿੰਗ ਇਕਾਈ ਵਿੱਚ {totalValue} ਬੋਤਲਾਂ ਭਰੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਜੇ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ {percentageRate}% ਨੁਕਸਦਾਰ ਹਨ ਅਤੇ ਚੰਗੀਆਂ ਬੋਤਲਾਂ ਵਿੱਚੋਂ {rate1}% ਭੇਜ ਦਿੱਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ, ਤਾਂ ਬਾਕੀ ਚੰਗੀਆਂ ਬੋਤਲਾਂ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-489": {
-        "template": "ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ। ਉਸ ਵਿੱਚ {percentageRate}% ਖਰਾਬ ਹੈ ਅਤੇ ਬਚੀ ਚੰਗੀ ਮਾਤਰਾ ਵਿੱਚੋਂ {rate1}% ਹੋਰ ਹਟ ਜਾਂਦੀ ਹੈ। ਬਚੀ ਚੰਗੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਬੇਕਰੀ ਵਿੱਚ {totalValue} ਪੈਕੇਟ ਤਿਆਰ ਹੁੰਦੇ ਹਨ। ਜੇ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ {percentageRate}% ਖਰਾਬ ਹੋ ਜਾਂਦੇ ਹਨ ਅਤੇ ਚੰਗੇ ਪੈਕੇਟਾਂ ਵਿੱਚੋਂ {rate1}% ਵਿਕ ਜਾਂਦੇ ਹਨ, ਤਾਂ ਬਾਕੀ ਚੰਗੇ ਪੈਕੇਟ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-490": {
-        "template": "ਕੁੱਲ ਮਾਤਰਾ {totalValue} ਹੈ। ਉਸ ਵਿੱਚ {percentageRate}% ਖਰਾਬ ਹੈ ਅਤੇ ਬਚੀ ਚੰਗੀ ਮਾਤਰਾ ਵਿੱਚੋਂ {rate1}% ਹੋਰ ਹਟ ਜਾਂਦੀ ਹੈ। ਬਚੀ ਚੰਗੀ ਮਾਤਰਾ ਲੱਭੋ।",
+        "template": "ਇੱਕ ਗੋਦਾਮ ਵਿੱਚ {totalValue} ਕਾਰਟਨ ਪ੍ਰੋਸੈਸ ਹੁੰਦੇ ਹਨ। ਜੇ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ {percentageRate}% ਨੁਕਸਦਾਰ ਹਨ ਅਤੇ ਚੰਗੇ ਕਾਰਟਨਾਂ ਵਿੱਚੋਂ {rate1}% ਭੇਜ ਦਿੱਤੇ ਜਾਂਦੇ ਹਨ, ਤਾਂ ਬਾਕੀ ਚੰਗੇ ਕਾਰਟਨ ਪਤਾ ਕਰੋ।",
         "difficulty": "Hard"
       },
       "PCT-QL-491": {
-        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਦੇ ਅੰਕ {baseValue1} ਅੰਕਾਂ ਦੇ {rate1}% ਹਨ, ਜਦਕਿ {subjectB} ਦੇ ਅੰਕ {baseValue2} ਅੰਕਾਂ ਦੇ {rate2}% ਹਨ। ਅਸਲ ਅੰਕਾਂ ਵਿੱਚ ਕਿਸ ਦੇ ਅੰਕ ਵੱਧ ਹਨ, ਅਤੇ ਕਿੰਨੇ ਵੱਧ?",
         "difficulty": "Hard"
       },
       "PCT-QL-492": {
-        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਦੀ ਹਾਜ਼ਰੀ {baseValue1} ਵਿਦਿਆਰਥੀਆਂ ਦਾ {rate1}% ਹੈ, ਜਦਕਿ {subjectB} ਦੀ ਹਾਜ਼ਰੀ {baseValue2} ਵਿਦਿਆਰਥੀਆਂ ਦਾ {rate2}% ਹੈ। ਕਿਸ ਸੈਕਸ਼ਨ ਦੀ ਅਸਲ ਹਾਜ਼ਰੀ ਵੱਧ ਹੈ, ਅਤੇ ਕਿੰਨੀ ਵੱਧ?",
         "difficulty": "Hard"
       },
       "PCT-QL-493": {
-        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਵਿੱਚ {baseValue1} ਲੋਕਾਂ ਵਿੱਚੋਂ {rate1}% ਸਾਖਰ ਹਨ, ਜਦਕਿ {subjectB} ਵਿੱਚ {baseValue2} ਲੋਕਾਂ ਵਿੱਚੋਂ {rate2}% ਸਾਖਰ ਹਨ। ਕਿਸ ਥਾਂ ਸਾਖਰ ਲੋਕ ਵੱਧ ਹਨ, ਅਤੇ ਕਿੰਨੇ ਵੱਧ?",
         "difficulty": "Hard"
       },
       "PCT-QL-494": {
-        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਦੀ ਵਿਕਰੀ {baseValue1} ਇਕਾਈਆਂ ਦਾ {rate1}% ਹੈ, ਜਦਕਿ {subjectB} ਦੀ ਵਿਕਰੀ {baseValue2} ਇਕਾਈਆਂ ਦਾ {rate2}% ਹੈ। ਕਿਸ ਦੀ ਅਸਲ ਵਿਕਰੀ ਵੱਧ ਹੈ, ਅਤੇ ਕਿੰਨੀ ਵੱਧ?",
         "difficulty": "Hard"
       },
       "PCT-QL-495": {
-        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਦੀ ਵਿਕਰੀ ₹{baseValue1} ਦਾ {rate1}% ਹੈ, ਜਦਕਿ {subjectB} ਦੀ ਵਿਕਰੀ ₹{baseValue2} ਦਾ {rate2}% ਹੈ। ਕਿਸ ਦੁਕਾਨ ਦੀ ਅਸਲ ਵਿਕਰੀ ਵੱਧ ਹੈ, ਅਤੇ ਕਿੰਨੀ ਵੱਧ?",
         "difficulty": "Hard"
       },
       "PCT-QL-496": {
-        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਉੱਤੇ {baseValue1} ਯਾਤਰੀਆਂ ਵਿੱਚੋਂ {rate1}% ਨੇ ਸਫ਼ਰ ਕੀਤਾ, ਜਦਕਿ {subjectB} ਉੱਤੇ {baseValue2} ਯਾਤਰੀਆਂ ਵਿੱਚੋਂ {rate2}% ਨੇ ਸਫ਼ਰ ਕੀਤਾ। ਕਿਸ ਰੂਟ ਉੱਤੇ ਵੱਧ ਯਾਤਰੀਆਂ ਨੇ ਸਫ਼ਰ ਕੀਤਾ, ਅਤੇ ਕਿੰਨੇ ਵੱਧ?",
         "difficulty": "Hard"
       },
       "PCT-QL-497": {
-        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਨੂੰ {baseValue1} ਜਾਇਜ਼ ਵੋਟਾਂ ਵਿੱਚੋਂ {rate1}% ਵੋਟਾਂ ਮਿਲੀਆਂ, ਜਦਕਿ {subjectB} ਨੂੰ {baseValue2} ਜਾਇਜ਼ ਵੋਟਾਂ ਵਿੱਚੋਂ {rate2}% ਵੋਟਾਂ ਮਿਲੀਆਂ। ਕਿਸ ਨੂੰ ਵੱਧ ਵੋਟਾਂ ਮਿਲੀਆਂ, ਅਤੇ ਕਿੰਨੀਆਂ ਵੱਧ?",
         "difficulty": "Hard"
       },
       "PCT-QL-498": {
-        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਦੀ ਵਿਕਰੀ {baseValue1} ਵਸਤਾਂ ਦਾ {rate1}% ਹੈ, ਜਦਕਿ {subjectB} ਦੀ ਵਿਕਰੀ {baseValue2} ਵਸਤਾਂ ਦਾ {rate2}% ਹੈ। ਕਿਸ ਗੋਦਾਮ ਦੀ ਅਸਲ ਵਿਕਰੀ ਵੱਧ ਹੈ, ਅਤੇ ਕਿੰਨੀ ਵੱਧ?",
         "difficulty": "Hard"
       },
       "PCT-QL-499": {
-        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਦੀ ਖਪਤ {baseValue1} ਯੂਨਿਟ ਦਾ {rate1}% ਹੈ, ਜਦਕਿ {subjectB} ਦੀ ਖਪਤ {baseValue2} ਯੂਨਿਟ ਦਾ {rate2}% ਹੈ। ਕਿਸ ਬਲਾਕ ਦੀ ਅਸਲ ਖਪਤ ਵੱਧ ਹੈ, ਅਤੇ ਕਿੰਨੀ ਵੱਧ?",
         "difficulty": "Hard"
       },
       "PCT-QL-500": {
-        "template": "{subjectA} ਲਈ {baseValue1} ਦਾ {rate1}% ਅਤੇ {subjectB} ਲਈ {baseValue2} ਦਾ {rate2}% ਲਿਆ ਗਿਆ ਹੈ। ਦੋਹਾਂ ਅਸਲ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
+        "template": "{subjectA} ਦਾ ਚੰਗਾ ਉਤਪਾਦਨ {baseValue1} ਇਕਾਈਆਂ ਦਾ {rate1}% ਹੈ, ਜਦਕਿ {subjectB} ਦਾ ਚੰਗਾ ਉਤਪਾਦਨ {baseValue2} ਇਕਾਈਆਂ ਦਾ {rate2}% ਹੈ। ਕਿਸ ਕਾਰਖਾਨੇ ਦਾ ਚੰਗਾ ਉਤਪਾਦਨ ਵੱਧ ਹੈ, ਅਤੇ ਕਿੰਨਾ ਵੱਧ?",
         "difficulty": "Hard"
       }
     }

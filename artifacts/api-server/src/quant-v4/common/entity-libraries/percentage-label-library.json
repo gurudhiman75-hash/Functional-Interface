@@ -47,7 +47,7 @@
     "id": "adult_passengers",
     "en": "adult passengers",
     "hi": "वयस्क यात्री",
-    "pa": "ਵਯਸਕ ਯਾਤਰੀ",
+    "pa": "ਬਾਲਗ ਯਾਤਰੀ",
     "frequency": "common",
     "tags": [
       "percentage",
@@ -80,7 +80,7 @@
     "id": "assessed_value",
     "en": "assessed value",
     "hi": "आकलित मूल्य",
-    "pa": "ਅੰਕਿਤ ਮੁੱਲ",
+    "pa": "ਮੁਲਾਂਕਣ ਕੀਤਾ ਮੁੱਲ",
     "frequency": "common",
     "tags": [
       "percentage",
@@ -322,7 +322,7 @@
     "id": "cattle_population",
     "en": "cattle population",
     "hi": "पशुधन की संख्या",
-    "pa": "ਪਸ਼ੂ ਸੰਖਿਆ",
+    "pa": "ਪਸ਼ੂਆਂ ਦੀ ਗਿਣਤੀ",
     "frequency": "common",
     "tags": [
       "percentage",
@@ -783,7 +783,7 @@
   {
     "id": "market_demand",
     "en": "market demand",
-    "hi": "बाज़ार मांग",
+    "hi": "बाज़ार की मांग",
     "pa": "ਬਾਜ਼ਾਰ ਮੰਗ",
     "frequency": "common",
     "tags": [
@@ -806,7 +806,7 @@
     "id": "milk_production",
     "en": "milk production",
     "hi": "दूध उत्पादन",
-    "pa": "ਦੂਧ ਉਤਪਾਦਨ",
+    "pa": "ਦੁੱਧ ਉਤਪਾਦਨ",
     "frequency": "common",
     "tags": [
       "percentage",
@@ -916,7 +916,7 @@
     "id": "number_of_visitors",
     "en": "number of visitors",
     "hi": "आगंतुकों की संख्या",
-    "pa": "ਆਗੰਤੁਕਾਂ ਦੀ ਗਿਣਤੀ",
+    "pa": "ਵਿਜ਼ਟਰਾਂ ਦੀ ਗਿਣਤੀ",
     "frequency": "common",
     "tags": [
       "percentage",
@@ -1025,8 +1025,8 @@
   {
     "id": "premium_collection",
     "en": "premium collection",
-    "hi": "प्रीमियम संग्रह",
-    "pa": "ਪ੍ਰੀਮੀਅਮ ਇਕੱਠ",
+    "hi": "प्रीमियम वसूली",
+    "pa": "ਪ੍ਰੀਮੀਅਮ ਵਸੂਲੀ",
     "frequency": "common",
     "tags": [
       "percentage",
@@ -1179,8 +1179,8 @@
   {
     "id": "rent_collection",
     "en": "rent collection",
-    "hi": "किराया संग्रह",
-    "pa": "ਕਿਰਾਇਆ ਇਕੱਠ",
+    "hi": "किराये की वसूली",
+    "pa": "ਕਿਰਾਏ ਦੀ ਵਸੂਲੀ",
     "frequency": "common",
     "tags": [
       "percentage",
@@ -1202,7 +1202,7 @@
     "id": "revenue",
     "en": "revenue",
     "hi": "राजस्व",
-    "pa": "ਰਾਜਸਵ",
+    "pa": "ਮਾਲੀਆ",
     "frequency": "common",
     "tags": [
       "percentage",
@@ -1289,8 +1289,8 @@
   {
     "id": "sales_target",
     "en": "sales target",
-    "hi": "बिक्री लक्ष्य",
-    "pa": "ਵਿਕਰੀ ਲਕਸ਼",
+    "hi": "बिक्री का लक्ष्य",
+    "pa": "ਵਿਕਰੀ ਟੀਚਾ",
     "frequency": "common",
     "tags": [
       "percentage",
@@ -1323,7 +1323,7 @@
     "id": "seating_capacity",
     "en": "seating capacity",
     "hi": "बैठने की क्षमता",
-    "pa": "ਬੈਠਕ ਸਮਰੱਥਾ",
+    "pa": "ਬੈਠਣ ਦੀ ਸਮਰੱਥਾ",
     "frequency": "common",
     "tags": [
       "percentage",
@@ -1498,8 +1498,8 @@
   {
     "id": "subscriber_count",
     "en": "subscriber count",
-    "hi": "सदस्य संख्या",
-    "pa": "ਗ੍ਰਾਹਕ ਗਿਣਤੀ",
+    "hi": "सदस्यों की संख्या",
+    "pa": "ਗਾਹਕਾਂ ਦੀ ਗਿਣਤੀ",
     "frequency": "common",
     "tags": [
       "percentage",
@@ -1520,8 +1520,8 @@
   {
     "id": "tax_collection",
     "en": "tax collection",
-    "hi": "कर संग्रह",
-    "pa": "ਕਰ ਇਕੱਠ",
+    "hi": "कर वसूली",
+    "pa": "ਕਰ ਵਸੂਲੀ",
     "frequency": "common",
     "tags": [
       "percentage",
@@ -1553,8 +1553,8 @@
   {
     "id": "traffic_volume",
     "en": "traffic volume",
-    "hi": "यातायात मात्रा",
-    "pa": "ਯਾਤਾਯਾਤ ਮਾਤਰਾ",
+    "hi": "यातायात की मात्रा",
+    "pa": "ਆਵਾਜਾਈ ਦੀ ਮਾਤਰਾ",
     "frequency": "common",
     "tags": [
       "percentage",
@@ -1565,7 +1565,7 @@
     "id": "trained_employees",
     "en": "trained employees",
     "hi": "प्रशिक्षित कर्मचारी",
-    "pa": "ਤਿਆਰ ਕੀਤੇ ਕਰਮਚਾਰੀ",
+    "pa": "ਸਿਖਲਾਈ ਪ੍ਰਾਪਤ ਕਰਮਚਾਰੀ",
     "frequency": "common",
     "tags": [
       "percentage",
@@ -1576,7 +1576,7 @@
     "id": "turnout",
     "en": "turnout",
     "hi": "मतदान प्रतिशत",
-    "pa": "ਮਤਦਾਨ ਹਾਜ਼ਰੀ",
+    "pa": "ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ",
     "frequency": "common",
     "tags": [
       "percentage",
@@ -1642,7 +1642,7 @@
     "id": "untrained_employees",
     "en": "untrained employees",
     "hi": "अप्रशिक्षित कर्मचारी",
-    "pa": "ਬਿਨਾ ਤਰਬੀਅਤ ਕਰਮਚਾਰੀ",
+    "pa": "ਬਿਨਾਂ ਸਿਖਲਾਈ ਵਾਲੇ ਕਰਮਚਾਰੀ",
     "frequency": "common",
     "tags": [
       "percentage",

@@ -138,7 +138,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-027": {
-        "template": "Out of {wholeValue} {wholeLabel}, {partValue} are {partLabel}. Find the percentage of {partLabel}.",
+        "template": "Out of {wholeValue} {wholeLabel}, {partValue} are {partLabel}. Find the percentage of the {wholeLabel} that are {partLabel}.",
         "difficulty": "Easy"
       },
       "PCT-QL-028": {
@@ -146,11 +146,11 @@
         "difficulty": "Easy"
       },
       "PCT-QL-029": {
-        "template": "At a venue with {wholeValue} {wholeLabel}, {partValue} are {partLabel}. Find the percentage of {partLabel}.",
+        "template": "At a venue with {wholeValue} {wholeLabel}, {partValue} are {partLabel}. Find the percentage of the {wholeLabel} that are {partLabel}.",
         "difficulty": "Medium"
       },
       "PCT-QL-071": {
-        "template": "A factory made {wholeValue} {wholeLabel}, of which {partValue} were {partLabel}. Find the percentage of {partLabel}.",
+        "template": "A factory made {wholeValue} {wholeLabel}, of which {partValue} were {partLabel}. Find the percentage of the {wholeLabel} that were {partLabel}.",
         "difficulty": "Easy"
       },
       "PCT-QL-072": {
@@ -158,11 +158,11 @@
         "difficulty": "Easy"
       },
       "PCT-QL-073": {
-        "template": "Out of {wholeValue} total {wholeLabel}, {partValue} were {partLabel}. Find the percentage of booked seats.",
+        "template": "Out of {wholeValue} total {wholeLabel}, {partValue} were {partLabel}. Find the percentage of the {wholeLabel} that were {partLabel}.",
         "difficulty": "Easy"
       },
       "PCT-QL-074": {
-        "template": "Out of {wholeValue} {wholeLabel}, {partValue} were {partLabel}. Find the percentage of {partLabel}.",
+        "template": "Out of {wholeValue} {wholeLabel}, {partValue} were {partLabel}. Find the percentage of the {wholeLabel} that were {partLabel}.",
         "difficulty": "Easy"
       },
       "PCT-QL-075": {
@@ -174,7 +174,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-077": {
-        "template": "Out of {wholeValue} total {wholeLabel}, {partValue} were {partLabel}. Find the percentage of {partLabel}.",
+        "template": "Out of {wholeValue} total {wholeLabel}, {partValue} were {partLabel}. Find the percentage of the {wholeLabel} that were {partLabel}.",
         "difficulty": "Medium"
       },
       "PCT-QL-078": {
@@ -182,11 +182,11 @@
         "difficulty": "Medium"
       },
       "PCT-QL-079": {
-        "template": "A warehouse had {wholeValue} {wholeLabel}, and {partValue} were {partLabel}. Find the percentage of {partLabel}.",
+        "template": "A warehouse had {wholeValue} {wholeLabel}, and {partValue} were {partLabel}. Find the percentage of the {wholeLabel} that were {partLabel}.",
         "difficulty": "Medium"
       },
       "PCT-QL-080": {
-        "template": "Out of {wholeValue} submitted {wholeLabel}, {partValue} were {partLabel}. Find the percentage of {partLabel}.",
+        "template": "Out of {wholeValue} submitted {wholeLabel}, {partValue} were {partLabel}. Find the percentage of the {wholeLabel} that were {partLabel}.",
         "difficulty": "Medium"
       }
     }
@@ -462,7 +462,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-043": {
-        "template": "A stock of {totalValue} {wholeLabel} is divided into {targetRate}% {targetLabel}, {otherRate}% {otherLabel}, and {thirdRate}% {thirdLabel}. Find the number of {targetLabel}.",
+        "template": "A lot of {totalValue} {wholeLabel} is divided into {targetRate}% {targetLabel}, {otherRate}% {otherLabel}, and {thirdRate}% {thirdLabel}. Find the number of {targetLabel}.",
         "difficulty": "Medium"
       },
       "PCT-QL-044": {

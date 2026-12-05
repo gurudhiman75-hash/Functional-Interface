@@ -18,7 +18,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-023": {
-        "template": "यदि {knownValue} {partLabel}, {wholeLabel} का {knownRate}% हैं, तो {wholeLabel} की कुल संख्या ज्ञात कीजिए।",
+        "template": "यदि {knownValue} {partLabel} कुल {wholeLabel} का {knownRate}% हैं, तो {wholeLabel} की कुल संख्या ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-051": {
@@ -74,35 +74,35 @@
         "difficulty": "Medium"
       },
       "PCT-QL-024": {
-        "template": "{wholeLabel} का {knownRate}% {knownValue} है। उसी {wholeLabel} का {targetRate}% के अनुरूप राशि ज्ञात कीजिए।",
+        "template": "{wholeLabel} का {knownRate}% {knownValue} है। उसी {wholeLabel} का {targetRate}% कितना होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-025": {
-        "template": "एक स्कूल में कुल {wholeLabel} का {knownRate}% {knownValue} है। उसी कुल का {targetRate}% द्वारा निरूपित संख्या ज्ञात कीजिए।",
+        "template": "एक स्कूल में कुल {wholeLabel} का {knownRate}% {knownValue} है। उसी कुल का {targetRate}% कितना होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-026": {
-        "template": "यदि वार्षिक {wholeLabel} का {knownRate}% {knownValue} है, तो उसी कुल का {targetRate}% द्वारा निरूपित राशि ज्ञात कीजिए।",
+        "template": "यदि वार्षिक {wholeLabel} का {knownRate}% {knownValue} है, तो उसी कुल का {targetRate}% कितना होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-061": {
-        "template": "यदि मासिक {wholeLabel} का {knownRate}% {valuePrefix}{knownValue} है, तो उसी {wholeLabel} का {targetRate}% का मान ज्ञात कीजिए।",
+        "template": "यदि मासिक {wholeLabel} का {knownRate}% {valuePrefix}{knownValue} है, तो उसी {wholeLabel} का {targetRate}% कितना होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-062": {
-        "template": "एक स्कूल में कुल {wholeLabel} का {knownRate}% {knownValue} है। उसी कुल का {targetRate}% द्वारा निरूपित संख्या ज्ञात कीजिए।",
+        "template": "एक स्कूल में कुल {wholeLabel} का {knownRate}% {knownValue} है। उसी कुल का {targetRate}% कितना होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-063": {
-        "template": "यदि गोदाम के {wholeLabel} का {knownRate}% {knownValue} है, तो उसी स्टॉक का {targetRate}% के अनुरूप मात्रा ज्ञात कीजिए।",
+        "template": "यदि गोदाम के {wholeLabel} का {knownRate}% {knownValue} है, तो उसी स्टॉक का {targetRate}% कितना होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-064": {
-        "template": "यदि मासिक {wholeLabel} का {knownRate}% {knownValue} है, तो उसी कुल का {targetRate}% के अनुरूप राशि ज्ञात कीजिए।",
+        "template": "यदि मासिक {wholeLabel} का {knownRate}% {knownValue} है, तो उसी कुल का {targetRate}% कितना होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-065": {
-        "template": "यदि मौसम के {wholeLabel} का {knownRate}% {knownValue} है, तो उसी कुल का {targetRate}% के अनुरूप राशि ज्ञात कीजिए।",
+        "template": "यदि मौसम के {wholeLabel} का {knownRate}% {knownValue} है, तो उसी कुल का {targetRate}% कितना होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-066": {
@@ -110,19 +110,19 @@
         "difficulty": "Easy"
       },
       "PCT-QL-067": {
-        "template": "यदि उत्पादन {wholeLabel} का {knownRate}% {knownValue} है, तो उसी लक्ष्य का {targetRate}% द्वारा निरूपित मात्रा ज्ञात कीजिए।",
+        "template": "यदि उत्पादन {wholeLabel} का {knownRate}% {knownValue} है, तो उसी लक्ष्य का {targetRate}% कितना होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-068": {
-        "template": "यदि मार्ग के {wholeLabel} का {knownRate}% {knownValue} है, तो उसी कुल का {targetRate}% द्वारा निरूपित संख्या ज्ञात कीजिए।",
+        "template": "यदि मार्ग के {wholeLabel} का {knownRate}% {knownValue} है, तो उसी कुल का {targetRate}% कितना होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-069": {
-        "template": "यदि कुल {wholeLabel} का {knownRate}% {knownValue} है, तो उसी कुल के {targetRate}% के अनुरूप कितने {wholeLabel} होंगे?",
+        "template": "यदि कुल {wholeLabel} का {knownRate}% {knownValue} है, तो उसी कुल के {targetRate}% में कितने {wholeLabel} होंगे?",
         "difficulty": "Medium"
       },
       "PCT-QL-070": {
-        "template": "यदि अस्पताल की {wholeLabel} का {knownRate}% {knownValue} है, तो उसी कुल का {targetRate}% द्वारा निरूपित संख्या ज्ञात कीजिए।",
+        "template": "यदि अस्पताल की {wholeLabel} का {knownRate}% {knownValue} है, तो उसी कुल का {targetRate}% कितना होगा?",
         "difficulty": "Medium"
       }
     }
@@ -130,7 +130,7 @@
   "PCT-CP-003": {
     "families": {
       "PCT-QL-005": {
-        "template": "कुल {wholeValue} {wholeLabel} में से {partValue} {partLabel} हैं। ज्ञात कीजिए कि {partLabel}, {wholeLabel} का कितने प्रतिशत हैं।",
+        "template": "कुल {wholeValue} {wholeLabel} में से {partValue} {partLabel} हैं। ज्ञात कीजिए कि {partLabel} कुल {wholeLabel} का कितने प्रतिशत हैं।",
         "difficulty": "Easy"
       },
       "PCT-QL-006": {
@@ -206,7 +206,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-031": {
-        "template": "यदि {wholeLabel} का {knownRate}% {knownValue} है, तो {targetValue} द्वारा निरूपित प्रतिशत ज्ञात कीजिए।",
+        "template": "यदि {wholeLabel} का {knownRate}% {knownValue} है, तो {targetValue} उसी कुल का कितने प्रतिशत है?",
         "difficulty": "Medium"
       },
       "PCT-QL-032": {
@@ -230,7 +230,7 @@
         "difficulty": "Hard"
       },
       "PCT-QL-085": {
-        "template": "यदि {wholeLabel} का {knownRate}% {valuePrefix}{knownValue} है, तो {valuePrefix}{targetValue} द्वारा निरूपित प्रतिशत ज्ञात कीजिए।",
+        "template": "यदि {wholeLabel} का {knownRate}% {valuePrefix}{knownValue} है, तो {valuePrefix}{targetValue} उसी कुल का कितने प्रतिशत है?",
         "difficulty": "Medium"
       },
       "PCT-QL-086": {
@@ -242,7 +242,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-088": {
-        "template": "यदि बुकिंग {wholeLabel} का {knownRate}% {knownValue} है, तो {targetValue} द्वारा निरूपित प्रतिशत ज्ञात कीजिए।",
+        "template": "यदि बुकिंग {wholeLabel} का {knownRate}% {knownValue} है, तो {targetValue} उसी कुल का कितने प्रतिशत है?",
         "difficulty": "Hard"
       },
       "PCT-QL-089": {
@@ -250,7 +250,7 @@
         "difficulty": "Hard"
       },
       "PCT-QL-090": {
-        "template": "यदि कुल {wholeLabel} का {knownRate}% {knownValue} है, तो {targetValue} द्वारा निरूपित प्रतिशत ज्ञात कीजिए।",
+        "template": "यदि कुल {wholeLabel} का {knownRate}% {knownValue} है, तो {targetValue} उसी कुल का कितने प्रतिशत है?",
         "difficulty": "Medium"
       }
     }
@@ -258,11 +258,11 @@
   "PCT-CP-005": {
     "families": {
       "PCT-QL-009": {
-        "template": "किसी मात्रा को {partA}:{partB} के अनुपात में बाँटा गया है। {targetPartLabel} के अनुरूप प्रतिशत ज्ञात कीजिए।",
+        "template": "किसी मात्रा को {partA}:{partB} के अनुपात में बाँटा गया है। {targetPartLabel} का प्रतिशत ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-010": {
-        "template": "दो भागों का अनुपात {partA}:{partB} है। {targetPartLabel} को पूर्ण का प्रतिशत के रूप में व्यक्त कीजिए।",
+        "template": "दो भागों का अनुपात {partA}:{partB} है। {targetPartLabel} को कुल के प्रतिशत के रूप में व्यक्त कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-033": {
@@ -514,19 +514,19 @@
   "PCT-CP-009": {
     "families": {
       "PCT-QL-017": {
-        "template": "{rate1}% {partLabel} पर, {rate2}% {otherLabel} पर और {rate3}% {thirdLabel} पर खर्च होता है। {complementLabel} के लिए शेष प्रतिशत ज्ञात कीजिए।",
+        "template": "{rate1}% {partLabel} पर, {rate2}% {otherLabel} पर और {rate3}% {thirdLabel} पर खर्च होता है। {complementLabel} का शेष प्रतिशत ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-018": {
-        "template": "एक बजट में {rate1}% {partLabel} पर, {rate2}% {otherLabel} पर और {rate3}% {thirdLabel} पर जाता है। {complementLabel} के लिए शेष प्रतिशत ज्ञात कीजिए।",
+        "template": "एक बजट में {rate1}% {partLabel} पर, {rate2}% {otherLabel} पर और {rate3}% {thirdLabel} पर जाता है। {complementLabel} का शेष प्रतिशत ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-045": {
-        "template": "एक सर्वेक्षण में {rate1}% लोग {partLabel} को पसंद करते हैं, {rate2}% {otherLabel} को पसंद करते हैं और {rate3}% {thirdLabel} को पसंद करते हैं। {complementLabel} के लिए शेष प्रतिशत ज्ञात कीजिए।",
+        "template": "एक सर्वेक्षण में {rate1}% लोग {partLabel} को पसंद करते हैं, {rate2}% {otherLabel} को पसंद करते हैं और {rate3}% {thirdLabel} को पसंद करते हैं। {complementLabel} का शेष प्रतिशत ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-046": {
-        "template": "एक चुनाव में {rate1}% वोट {partLabel} को, {rate2}% वोट {otherLabel} को और {rate3}% वोट {thirdLabel} को जाते हैं। {complementLabel} के लिए शेष प्रतिशत ज्ञात कीजिए।",
+        "template": "एक चुनाव में {rate1}% वोट {partLabel} को, {rate2}% वोट {otherLabel} को और {rate3}% वोट {thirdLabel} को जाते हैं। {complementLabel} का शेष प्रतिशत ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-047": {
@@ -534,11 +534,11 @@
         "difficulty": "Medium"
       },
       "PCT-QL-131": {
-        "template": "एक सर्वेक्षण में {rate1}% ने {partLabel} चुना, {rate2}% ने {otherLabel} चुना और {rate3}% ने {thirdLabel} चुना। {complementLabel} के लिए शेष प्रतिशत ज्ञात कीजिए।",
+        "template": "एक सर्वेक्षण में {rate1}% ने {partLabel} चुना, {rate2}% ने {otherLabel} चुना और {rate3}% ने {thirdLabel} चुना। {complementLabel} का शेष प्रतिशत ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-132": {
-        "template": "एक चुनाव में {rate1}% वोट {partLabel} को, {rate2}% {otherLabel} को और {rate3}% {thirdLabel} को गए। {complementLabel} के लिए शेष प्रतिशत ज्ञात कीजिए।",
+        "template": "एक चुनाव में {rate1}% वोट {partLabel} को, {rate2}% {otherLabel} को और {rate3}% {thirdLabel} को गए। {complementLabel} का शेष प्रतिशत ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-133": {
@@ -546,7 +546,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-134": {
-        "template": "कृषि योग्य भूमि में {rate1}% {partLabel} के अंतर्गत, {rate2}% {otherLabel} के अंतर्गत और {rate3}% {thirdLabel} के अंतर्गत है। {complementLabel} के लिए शेष प्रतिशत ज्ञात कीजिए।",
+        "template": "कृषि योग्य भूमि में {rate1}% {partLabel} के अंतर्गत, {rate2}% {otherLabel} के अंतर्गत और {rate3}% {thirdLabel} के अंतर्गत है। {complementLabel} का शेष प्रतिशत ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-135": {
@@ -554,7 +554,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-136": {
-        "template": "एक बजट में {rate1}% {partLabel} पर, {rate2}% {otherLabel} पर और {rate3}% {thirdLabel} पर जाता है। {complementLabel} के लिए शेष प्रतिशत ज्ञात कीजिए।",
+        "template": "एक बजट में {rate1}% {partLabel} पर, {rate2}% {otherLabel} पर और {rate3}% {thirdLabel} पर जाता है। {complementLabel} का शेष प्रतिशत ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-137": {
@@ -562,7 +562,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-138": {
-        "template": "एक बस मार्ग पर यात्रियों में से {rate1}% {partLabel} हैं, {rate2}% {otherLabel} हैं और {rate3}% {thirdLabel} हैं। {complementLabel} के लिए शेष प्रतिशत ज्ञात कीजिए।",
+        "template": "एक बस मार्ग पर यात्रियों में से {rate1}% {partLabel} हैं, {rate2}% {otherLabel} हैं और {rate3}% {thirdLabel} हैं। {complementLabel} का शेष प्रतिशत ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-139": {
@@ -570,7 +570,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-140": {
-        "template": "आवेदकों में से {rate1}% {partLabel} हैं, {rate2}% {otherLabel} हैं और {rate3}% {thirdLabel} हैं। {complementLabel} के लिए शेष प्रतिशत ज्ञात कीजिए।",
+        "template": "आवेदकों में से {rate1}% {partLabel} हैं, {rate2}% {otherLabel} हैं और {rate3}% {thirdLabel} हैं। {complementLabel} का शेष प्रतिशत ज्ञात कीजिए।",
         "difficulty": "Easy"
       }
     }

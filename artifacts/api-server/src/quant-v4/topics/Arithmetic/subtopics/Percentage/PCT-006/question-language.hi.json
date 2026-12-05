@@ -2,203 +2,203 @@
   "PCT-CP-001": {
     "families": {
       "PCT-QL-001": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "A का वेतन B के वेतन से {percentageRate}% अधिक है। यदि B का वेतन ₹{baseValue} है, तो A का वेतन ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-002": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "रिया के अंक करण के अंकों से {percentageRate}% अधिक हैं। यदि करण के अंक {baseValue} हैं, तो रिया के अंक ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-003": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "कस्बा A की जनसंख्या कस्बा B की जनसंख्या से {percentageRate}% अधिक है। यदि कस्बा B की जनसंख्या {baseValue} है, तो कस्बा A की जनसंख्या ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-004": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "कारखाना A का उत्पादन कारखाना B के उत्पादन से {percentageRate}% अधिक है। यदि कारखाना B का उत्पादन {baseValue} इकाई है, तो कारखाना A का उत्पादन ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-005": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "वस्तु A की कीमत वस्तु B की कीमत से {percentageRate}% अधिक है। यदि वस्तु B की कीमत ₹{baseValue} है, तो वस्तु A की कीमत ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-006": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "दुकान A की बिक्री दुकान B की बिक्री से {percentageRate}% अधिक है। यदि दुकान B की बिक्री ₹{baseValue} है, तो दुकान A की बिक्री ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-007": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "सेक्शन A की उपस्थिति सेक्शन B की उपस्थिति से {percentageRate}% अधिक है। यदि सेक्शन B की उपस्थिति {baseValue} है, तो सेक्शन A की उपस्थिति ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-008": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "गोदाम A का स्टॉक गोदाम B के स्टॉक से {percentageRate}% अधिक है। यदि गोदाम B का स्टॉक {baseValue} है, तो गोदाम A का स्टॉक ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-009": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "मार्ग A की यात्रियों की संख्या मार्ग B की यात्रियों की संख्या से {percentageRate}% अधिक है। यदि मार्ग B की यात्रियों की संख्या {baseValue} है, तो मार्ग A की यात्रियों की संख्या ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-010": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "ब्लॉक A की बिजली की खपत ब्लॉक B की बिजली की खपत से {percentageRate}% अधिक है। यदि ब्लॉक B की बिजली की खपत {baseValue} यूनिट है, तो ब्लॉक A की बिजली की खपत ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-011": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "A का वेतन B के वेतन से {percentageRate}% अधिक है। यदि A का वेतन ₹{baseValue} है, तो B का वेतन ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-012": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "रिया के अंक करण के अंकों से {percentageRate}% अधिक हैं। यदि रिया के अंक {baseValue} हैं, तो करण के अंक ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-013": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "कस्बा A की जनसंख्या कस्बा B की जनसंख्या से {percentageRate}% अधिक है। यदि कस्बा A की जनसंख्या {baseValue} है, तो कस्बा B की जनसंख्या ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-014": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "कारखाना A का उत्पादन कारखाना B के उत्पादन से {percentageRate}% अधिक है। यदि कारखाना A का उत्पादन {baseValue} इकाई है, तो कारखाना B का उत्पादन ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-015": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "वस्तु A की कीमत वस्तु B की कीमत से {percentageRate}% अधिक है। यदि वस्तु A की कीमत ₹{baseValue} है, तो वस्तु B की कीमत ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-016": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "दुकान A की बिक्री दुकान B की बिक्री से {percentageRate}% अधिक है। यदि दुकान A की बिक्री ₹{baseValue} है, तो दुकान B की बिक्री ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-017": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "सेक्शन A की उपस्थिति सेक्शन B की उपस्थिति से {percentageRate}% अधिक है। यदि सेक्शन A की उपस्थिति {baseValue} है, तो सेक्शन B की उपस्थिति ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-018": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "गोदाम A का स्टॉक गोदाम B के स्टॉक से {percentageRate}% अधिक है। यदि गोदाम A का स्टॉक {baseValue} है, तो गोदाम B का स्टॉक ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-019": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "मार्ग A की यात्रियों की संख्या मार्ग B की यात्रियों की संख्या से {percentageRate}% अधिक है। यदि मार्ग A की यात्रियों की संख्या {baseValue} है, तो मार्ग B की यात्रियों की संख्या ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-020": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "ब्लॉक A की बिजली की खपत ब्लॉक B की बिजली की खपत से {percentageRate}% अधिक है। यदि ब्लॉक A की बिजली की खपत {baseValue} यूनिट है, तो ब्लॉक B की बिजली की खपत ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-021": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि B {baseValue} है, तो दोनों के बीच का अंतर ज्ञात कीजिए।",
+        "template": "A का वेतन B के वेतन से {percentageRate}% अधिक है। यदि B का वेतन ₹{baseValue} है, तो दोनों के वेतन का अंतर ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-022": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि B {baseValue} है, तो दोनों के बीच का अंतर ज्ञात कीजिए।",
+        "template": "रिया के अंक करण के अंकों से {percentageRate}% अधिक हैं। यदि करण के अंक {baseValue} हैं, तो दोनों के अंकों का अंतर ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-023": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि B {baseValue} है, तो दोनों के बीच का अंतर ज्ञात कीजिए।",
+        "template": "कस्बा A की जनसंख्या कस्बा B की जनसंख्या से {percentageRate}% अधिक है। यदि कस्बा B की जनसंख्या {baseValue} है, तो दोनों की जनसंख्या का अंतर ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-024": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि B {baseValue} है, तो दोनों के बीच का अंतर ज्ञात कीजिए।",
+        "template": "कारखाना A का उत्पादन कारखाना B के उत्पादन से {percentageRate}% अधिक है। यदि कारखाना B का उत्पादन {baseValue} इकाई है, तो दोनों के उत्पादन का अंतर ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-025": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि B {baseValue} है, तो दोनों के बीच का अंतर ज्ञात कीजिए।",
+        "template": "वस्तु A की कीमत वस्तु B की कीमत से {percentageRate}% अधिक है। यदि वस्तु B की कीमत ₹{baseValue} है, तो दोनों की कीमत का अंतर ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-026": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि B {baseValue} है, तो दोनों के बीच का अंतर ज्ञात कीजिए।",
+        "template": "दुकान A की बिक्री दुकान B की बिक्री से {percentageRate}% अधिक है। यदि दुकान B की बिक्री ₹{baseValue} है, तो दोनों की बिक्री का अंतर ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-027": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि B {baseValue} है, तो दोनों के बीच का अंतर ज्ञात कीजिए।",
+        "template": "सेक्शन A की उपस्थिति सेक्शन B की उपस्थिति से {percentageRate}% अधिक है। यदि सेक्शन B की उपस्थिति {baseValue} है, तो दोनों की उपस्थिति का अंतर ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-028": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि B {baseValue} है, तो दोनों के बीच का अंतर ज्ञात कीजिए।",
+        "template": "गोदाम A का स्टॉक गोदाम B के स्टॉक से {percentageRate}% अधिक है। यदि गोदाम B का स्टॉक {baseValue} है, तो दोनों के स्टॉक का अंतर ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-029": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि B {baseValue} है, तो दोनों के बीच का अंतर ज्ञात कीजिए।",
+        "template": "मार्ग A की यात्रियों की संख्या मार्ग B की यात्रियों की संख्या से {percentageRate}% अधिक है। यदि मार्ग B की यात्रियों की संख्या {baseValue} है, तो दोनों की यात्रियों की संख्या का अंतर ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-030": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि B {baseValue} है, तो दोनों के बीच का अंतर ज्ञात कीजिए।",
+        "template": "ब्लॉक A की बिजली की खपत ब्लॉक B की बिजली की खपत से {percentageRate}% अधिक है। यदि ब्लॉक B की बिजली की खपत {baseValue} यूनिट है, तो दोनों की बिजली की खपत का अंतर ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-031": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "A का वेतन B के वेतन से {percentageRate}% अधिक है। B का वेतन ₹{baseValue} है। A का वेतन कितना है?",
         "difficulty": "Easy"
       },
       "PCT-QL-032": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "रिया के अंक करण के अंकों से {percentageRate}% अधिक हैं। करण के अंक {baseValue} हैं। रिया के अंक कितने हैं?",
         "difficulty": "Easy"
       },
       "PCT-QL-033": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "कस्बा A की जनसंख्या कस्बा B की जनसंख्या से {percentageRate}% अधिक है। कस्बा B की जनसंख्या {baseValue} है। कस्बा A की जनसंख्या कितनी है?",
         "difficulty": "Easy"
       },
       "PCT-QL-034": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "कारखाना A का उत्पादन कारखाना B के उत्पादन से {percentageRate}% अधिक है। कारखाना B का उत्पादन {baseValue} इकाई है। कारखाना A का उत्पादन कितना है?",
         "difficulty": "Easy"
       },
       "PCT-QL-035": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "वस्तु A की कीमत वस्तु B की कीमत से {percentageRate}% अधिक है। वस्तु B की कीमत ₹{baseValue} है। वस्तु A की कीमत कितनी है?",
         "difficulty": "Easy"
       },
       "PCT-QL-036": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "दुकान A की बिक्री दुकान B की बिक्री से {percentageRate}% अधिक है। दुकान B की बिक्री ₹{baseValue} है। दुकान A की बिक्री कितनी है?",
         "difficulty": "Easy"
       },
       "PCT-QL-037": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "सेक्शन A की उपस्थिति सेक्शन B की उपस्थिति से {percentageRate}% अधिक है। सेक्शन B की उपस्थिति {baseValue} है। सेक्शन A की उपस्थिति कितनी है?",
         "difficulty": "Easy"
       },
       "PCT-QL-038": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "गोदाम A का स्टॉक गोदाम B के स्टॉक से {percentageRate}% अधिक है। गोदाम B का स्टॉक {baseValue} है। गोदाम A का स्टॉक कितना है?",
         "difficulty": "Easy"
       },
       "PCT-QL-039": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "मार्ग A की यात्रियों की संख्या मार्ग B की यात्रियों की संख्या से {percentageRate}% अधिक है। मार्ग B की यात्रियों की संख्या {baseValue} है। मार्ग A की यात्रियों की संख्या कितनी है?",
         "difficulty": "Easy"
       },
       "PCT-QL-040": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "ब्लॉक A की बिजली की खपत ब्लॉक B की बिजली की खपत से {percentageRate}% अधिक है। ब्लॉक B की बिजली की खपत {baseValue} यूनिट है। ब्लॉक A की बिजली की खपत कितनी है?",
         "difficulty": "Easy"
       },
       "PCT-QL-041": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "A का वेतन B के वेतन से {percentageRate}% अधिक है। A का वेतन ₹{baseValue} है। B का वेतन कितना है?",
         "difficulty": "Medium"
       },
       "PCT-QL-042": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "रिया के अंक करण के अंकों से {percentageRate}% अधिक हैं। रिया के अंक {baseValue} हैं। करण के अंक कितने हैं?",
         "difficulty": "Medium"
       },
       "PCT-QL-043": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "कस्बा A की जनसंख्या कस्बा B की जनसंख्या से {percentageRate}% अधिक है। कस्बा A की जनसंख्या {baseValue} है। कस्बा B की जनसंख्या कितनी है?",
         "difficulty": "Medium"
       },
       "PCT-QL-044": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "कारखाना A का उत्पादन कारखाना B के उत्पादन से {percentageRate}% अधिक है। कारखाना A का उत्पादन {baseValue} इकाई है। कारखाना B का उत्पादन कितना है?",
         "difficulty": "Medium"
       },
       "PCT-QL-045": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "वस्तु A की कीमत वस्तु B की कीमत से {percentageRate}% अधिक है। वस्तु A की कीमत ₹{baseValue} है। वस्तु B की कीमत कितनी है?",
         "difficulty": "Medium"
       },
       "PCT-QL-046": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "दुकान A की बिक्री दुकान B की बिक्री से {percentageRate}% अधिक है। दुकान A की बिक्री ₹{baseValue} है। दुकान B की बिक्री कितनी है?",
         "difficulty": "Medium"
       },
       "PCT-QL-047": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "सेक्शन A की उपस्थिति सेक्शन B की उपस्थिति से {percentageRate}% अधिक है। सेक्शन A की उपस्थिति {baseValue} है। सेक्शन B की उपस्थिति कितनी है?",
         "difficulty": "Medium"
       },
       "PCT-QL-048": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "गोदाम A का स्टॉक गोदाम B के स्टॉक से {percentageRate}% अधिक है। गोदाम A का स्टॉक {baseValue} है। गोदाम B का स्टॉक कितना है?",
         "difficulty": "Medium"
       },
       "PCT-QL-049": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "मार्ग A की यात्रियों की संख्या मार्ग B की यात्रियों की संख्या से {percentageRate}% अधिक है। मार्ग A की यात्रियों की संख्या {baseValue} है। मार्ग B की यात्रियों की संख्या कितनी है?",
         "difficulty": "Medium"
       },
       "PCT-QL-050": {
-        "template": "A, B से {percentageRate}% अधिक है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "ब्लॉक A की बिजली की खपत ब्लॉक B की बिजली की खपत से {percentageRate}% अधिक है। ब्लॉक A की बिजली की खपत {baseValue} यूनिट है। ब्लॉक B की बिजली की खपत कितनी है?",
         "difficulty": "Medium"
       }
     }
@@ -206,203 +206,203 @@
   "PCT-CP-002": {
     "families": {
       "PCT-QL-051": {
-        "template": "A, B से {percentageRate}% कम है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "A का वेतन B के वेतन से {percentageRate}% कम है। यदि B का वेतन ₹{baseValue} है, तो A का वेतन ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-052": {
-        "template": "A, B से {percentageRate}% कम है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "रिया के अंक करण के अंकों से {percentageRate}% कम हैं। यदि करण के अंक {baseValue} हैं, तो रिया के अंक ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-053": {
-        "template": "A, B से {percentageRate}% कम है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "कस्बा A की जनसंख्या कस्बा B की जनसंख्या से {percentageRate}% कम है। यदि कस्बा B की जनसंख्या {baseValue} है, तो कस्बा A की जनसंख्या ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-054": {
-        "template": "A, B से {percentageRate}% कम है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "कारखाना A का उत्पादन कारखाना B के उत्पादन से {percentageRate}% कम है। यदि कारखाना B का उत्पादन {baseValue} इकाई है, तो कारखाना A का उत्पादन ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-055": {
-        "template": "A, B से {percentageRate}% कम है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "वस्तु A की कीमत वस्तु B की कीमत से {percentageRate}% कम है। यदि वस्तु B की कीमत ₹{baseValue} है, तो वस्तु A की कीमत ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-056": {
-        "template": "A, B से {percentageRate}% कम है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "दुकान A की बिक्री दुकान B की बिक्री से {percentageRate}% कम है। यदि दुकान B की बिक्री ₹{baseValue} है, तो दुकान A की बिक्री ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-057": {
-        "template": "A, B से {percentageRate}% कम है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "सेक्शन A की उपस्थिति सेक्शन B की उपस्थिति से {percentageRate}% कम है। यदि सेक्शन B की उपस्थिति {baseValue} है, तो सेक्शन A की उपस्थिति ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-058": {
-        "template": "A, B से {percentageRate}% कम है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "गोदाम A का स्टॉक गोदाम B के स्टॉक से {percentageRate}% कम है। यदि गोदाम B का स्टॉक {baseValue} है, तो गोदाम A का स्टॉक ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-059": {
-        "template": "A, B से {percentageRate}% कम है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "मार्ग A की यात्रियों की संख्या मार्ग B की यात्रियों की संख्या से {percentageRate}% कम है। यदि मार्ग B की यात्रियों की संख्या {baseValue} है, तो मार्ग A की यात्रियों की संख्या ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-060": {
-        "template": "A, B से {percentageRate}% कम है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "ब्लॉक A की बिजली की खपत ब्लॉक B की बिजली की खपत से {percentageRate}% कम है। यदि ब्लॉक B की बिजली की खपत {baseValue} यूनिट है, तो ब्लॉक A की बिजली की खपत ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-061": {
-        "template": "A, B से {percentageRate}% कम है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "A का वेतन B के वेतन से {percentageRate}% कम है। यदि A का वेतन ₹{baseValue} है, तो B का वेतन ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-062": {
-        "template": "A, B से {percentageRate}% कम है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "रिया के अंक करण के अंकों से {percentageRate}% कम हैं। यदि रिया के अंक {baseValue} हैं, तो करण के अंक ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-063": {
-        "template": "A, B से {percentageRate}% कम है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "कस्बा A की जनसंख्या कस्बा B की जनसंख्या से {percentageRate}% कम है। यदि कस्बा A की जनसंख्या {baseValue} है, तो कस्बा B की जनसंख्या ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-064": {
-        "template": "A, B से {percentageRate}% कम है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "कारखाना A का उत्पादन कारखाना B के उत्पादन से {percentageRate}% कम है। यदि कारखाना A का उत्पादन {baseValue} इकाई है, तो कारखाना B का उत्पादन ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-065": {
-        "template": "A, B से {percentageRate}% कम है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "वस्तु A की कीमत वस्तु B की कीमत से {percentageRate}% कम है। यदि वस्तु A की कीमत ₹{baseValue} है, तो वस्तु B की कीमत ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-066": {
-        "template": "A, B से {percentageRate}% कम है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "दुकान A की बिक्री दुकान B की बिक्री से {percentageRate}% कम है। यदि दुकान A की बिक्री ₹{baseValue} है, तो दुकान B की बिक्री ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-067": {
-        "template": "A, B से {percentageRate}% कम है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "सेक्शन A की उपस्थिति सेक्शन B की उपस्थिति से {percentageRate}% कम है। यदि सेक्शन A की उपस्थिति {baseValue} है, तो सेक्शन B की उपस्थिति ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-068": {
-        "template": "A, B से {percentageRate}% कम है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "गोदाम A का स्टॉक गोदाम B के स्टॉक से {percentageRate}% कम है। यदि गोदाम A का स्टॉक {baseValue} है, तो गोदाम B का स्टॉक ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-069": {
-        "template": "A, B से {percentageRate}% कम है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "मार्ग A की यात्रियों की संख्या मार्ग B की यात्रियों की संख्या से {percentageRate}% कम है। यदि मार्ग A की यात्रियों की संख्या {baseValue} है, तो मार्ग B की यात्रियों की संख्या ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-070": {
-        "template": "A, B से {percentageRate}% कम है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "ब्लॉक A की बिजली की खपत ब्लॉक B की बिजली की खपत से {percentageRate}% कम है। यदि ब्लॉक A की बिजली की खपत {baseValue} यूनिट है, तो ब्लॉक B की बिजली की खपत ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-071": {
-        "template": "A, B से {percentageRate}% कम है। यदि B {baseValue} है, तो दोनों के बीच का अंतर ज्ञात कीजिए।",
+        "template": "A का वेतन B के वेतन से {percentageRate}% कम है। यदि B का वेतन ₹{baseValue} है, तो दोनों के वेतन का अंतर ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-072": {
-        "template": "A, B से {percentageRate}% कम है। यदि B {baseValue} है, तो दोनों के बीच का अंतर ज्ञात कीजिए।",
+        "template": "रिया के अंक करण के अंकों से {percentageRate}% कम हैं। यदि करण के अंक {baseValue} हैं, तो दोनों के अंकों का अंतर ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-073": {
-        "template": "A, B से {percentageRate}% कम है। यदि B {baseValue} है, तो दोनों के बीच का अंतर ज्ञात कीजिए।",
+        "template": "कस्बा A की जनसंख्या कस्बा B की जनसंख्या से {percentageRate}% कम है। यदि कस्बा B की जनसंख्या {baseValue} है, तो दोनों की जनसंख्या का अंतर ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-074": {
-        "template": "A, B से {percentageRate}% कम है। यदि B {baseValue} है, तो दोनों के बीच का अंतर ज्ञात कीजिए।",
+        "template": "कारखाना A का उत्पादन कारखाना B के उत्पादन से {percentageRate}% कम है। यदि कारखाना B का उत्पादन {baseValue} इकाई है, तो दोनों के उत्पादन का अंतर ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-075": {
-        "template": "A, B से {percentageRate}% कम है। यदि B {baseValue} है, तो दोनों के बीच का अंतर ज्ञात कीजिए।",
+        "template": "वस्तु A की कीमत वस्तु B की कीमत से {percentageRate}% कम है। यदि वस्तु B की कीमत ₹{baseValue} है, तो दोनों की कीमत का अंतर ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-076": {
-        "template": "A, B से {percentageRate}% कम है। यदि B {baseValue} है, तो दोनों के बीच का अंतर ज्ञात कीजिए।",
+        "template": "दुकान A की बिक्री दुकान B की बिक्री से {percentageRate}% कम है। यदि दुकान B की बिक्री ₹{baseValue} है, तो दोनों की बिक्री का अंतर ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-077": {
-        "template": "A, B से {percentageRate}% कम है। यदि B {baseValue} है, तो दोनों के बीच का अंतर ज्ञात कीजिए।",
+        "template": "सेक्शन A की उपस्थिति सेक्शन B की उपस्थिति से {percentageRate}% कम है। यदि सेक्शन B की उपस्थिति {baseValue} है, तो दोनों की उपस्थिति का अंतर ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-078": {
-        "template": "A, B से {percentageRate}% कम है। यदि B {baseValue} है, तो दोनों के बीच का अंतर ज्ञात कीजिए।",
+        "template": "गोदाम A का स्टॉक गोदाम B के स्टॉक से {percentageRate}% कम है। यदि गोदाम B का स्टॉक {baseValue} है, तो दोनों के स्टॉक का अंतर ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-079": {
-        "template": "A, B से {percentageRate}% कम है। यदि B {baseValue} है, तो दोनों के बीच का अंतर ज्ञात कीजिए।",
+        "template": "मार्ग A की यात्रियों की संख्या मार्ग B की यात्रियों की संख्या से {percentageRate}% कम है। यदि मार्ग B की यात्रियों की संख्या {baseValue} है, तो दोनों की यात्रियों की संख्या का अंतर ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-080": {
-        "template": "A, B से {percentageRate}% कम है। यदि B {baseValue} है, तो दोनों के बीच का अंतर ज्ञात कीजिए।",
+        "template": "ब्लॉक A की बिजली की खपत ब्लॉक B की बिजली की खपत से {percentageRate}% कम है। यदि ब्लॉक B की बिजली की खपत {baseValue} यूनिट है, तो दोनों की बिजली की खपत का अंतर ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-081": {
-        "template": "A, B से {percentageRate}% कम है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "A का वेतन B के वेतन से {percentageRate}% कम है। B का वेतन ₹{baseValue} है। A का वेतन कितना है?",
         "difficulty": "Easy"
       },
       "PCT-QL-082": {
-        "template": "A, B से {percentageRate}% कम है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "रिया के अंक करण के अंकों से {percentageRate}% कम हैं। करण के अंक {baseValue} हैं। रिया के अंक कितने हैं?",
         "difficulty": "Easy"
       },
       "PCT-QL-083": {
-        "template": "A, B से {percentageRate}% कम है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "कस्बा A की जनसंख्या कस्बा B की जनसंख्या से {percentageRate}% कम है। कस्बा B की जनसंख्या {baseValue} है। कस्बा A की जनसंख्या कितनी है?",
         "difficulty": "Easy"
       },
       "PCT-QL-084": {
-        "template": "A, B से {percentageRate}% कम है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "कारखाना A का उत्पादन कारखाना B के उत्पादन से {percentageRate}% कम है। कारखाना B का उत्पादन {baseValue} इकाई है। कारखाना A का उत्पादन कितना है?",
         "difficulty": "Easy"
       },
       "PCT-QL-085": {
-        "template": "A, B से {percentageRate}% कम है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "वस्तु A की कीमत वस्तु B की कीमत से {percentageRate}% कम है। वस्तु B की कीमत ₹{baseValue} है। वस्तु A की कीमत कितनी है?",
         "difficulty": "Easy"
       },
       "PCT-QL-086": {
-        "template": "A, B से {percentageRate}% कम है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "दुकान A की बिक्री दुकान B की बिक्री से {percentageRate}% कम है। दुकान B की बिक्री ₹{baseValue} है। दुकान A की बिक्री कितनी है?",
         "difficulty": "Easy"
       },
       "PCT-QL-087": {
-        "template": "A, B से {percentageRate}% कम है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "सेक्शन A की उपस्थिति सेक्शन B की उपस्थिति से {percentageRate}% कम है। सेक्शन B की उपस्थिति {baseValue} है। सेक्शन A की उपस्थिति कितनी है?",
         "difficulty": "Easy"
       },
       "PCT-QL-088": {
-        "template": "A, B से {percentageRate}% कम है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "गोदाम A का स्टॉक गोदाम B के स्टॉक से {percentageRate}% कम है। गोदाम B का स्टॉक {baseValue} है। गोदाम A का स्टॉक कितना है?",
         "difficulty": "Easy"
       },
       "PCT-QL-089": {
-        "template": "A, B से {percentageRate}% कम है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "मार्ग A की यात्रियों की संख्या मार्ग B की यात्रियों की संख्या से {percentageRate}% कम है। मार्ग B की यात्रियों की संख्या {baseValue} है। मार्ग A की यात्रियों की संख्या कितनी है?",
         "difficulty": "Easy"
       },
       "PCT-QL-090": {
-        "template": "A, B से {percentageRate}% कम है। यदि B {baseValue} है, तो A ज्ञात कीजिए।",
+        "template": "ब्लॉक A की बिजली की खपत ब्लॉक B की बिजली की खपत से {percentageRate}% कम है। ब्लॉक B की बिजली की खपत {baseValue} यूनिट है। ब्लॉक A की बिजली की खपत कितनी है?",
         "difficulty": "Easy"
       },
       "PCT-QL-091": {
-        "template": "A, B से {percentageRate}% कम है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "A का वेतन B के वेतन से {percentageRate}% कम है। A का वेतन ₹{baseValue} है। B का वेतन कितना है?",
         "difficulty": "Medium"
       },
       "PCT-QL-092": {
-        "template": "A, B से {percentageRate}% कम है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "रिया के अंक करण के अंकों से {percentageRate}% कम हैं। रिया के अंक {baseValue} हैं। करण के अंक कितने हैं?",
         "difficulty": "Medium"
       },
       "PCT-QL-093": {
-        "template": "A, B से {percentageRate}% कम है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "कस्बा A की जनसंख्या कस्बा B की जनसंख्या से {percentageRate}% कम है। कस्बा A की जनसंख्या {baseValue} है। कस्बा B की जनसंख्या कितनी है?",
         "difficulty": "Medium"
       },
       "PCT-QL-094": {
-        "template": "A, B से {percentageRate}% कम है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "कारखाना A का उत्पादन कारखाना B के उत्पादन से {percentageRate}% कम है। कारखाना A का उत्पादन {baseValue} इकाई है। कारखाना B का उत्पादन कितना है?",
         "difficulty": "Medium"
       },
       "PCT-QL-095": {
-        "template": "A, B से {percentageRate}% कम है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "वस्तु A की कीमत वस्तु B की कीमत से {percentageRate}% कम है। वस्तु A की कीमत ₹{baseValue} है। वस्तु B की कीमत कितनी है?",
         "difficulty": "Medium"
       },
       "PCT-QL-096": {
-        "template": "A, B से {percentageRate}% कम है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "दुकान A की बिक्री दुकान B की बिक्री से {percentageRate}% कम है। दुकान A की बिक्री ₹{baseValue} है। दुकान B की बिक्री कितनी है?",
         "difficulty": "Medium"
       },
       "PCT-QL-097": {
-        "template": "A, B से {percentageRate}% कम है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "सेक्शन A की उपस्थिति सेक्शन B की उपस्थिति से {percentageRate}% कम है। सेक्शन A की उपस्थिति {baseValue} है। सेक्शन B की उपस्थिति कितनी है?",
         "difficulty": "Medium"
       },
       "PCT-QL-098": {
-        "template": "A, B से {percentageRate}% कम है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "गोदाम A का स्टॉक गोदाम B के स्टॉक से {percentageRate}% कम है। गोदाम A का स्टॉक {baseValue} है। गोदाम B का स्टॉक कितना है?",
         "difficulty": "Medium"
       },
       "PCT-QL-099": {
-        "template": "A, B से {percentageRate}% कम है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "मार्ग A की यात्रियों की संख्या मार्ग B की यात्रियों की संख्या से {percentageRate}% कम है। मार्ग A की यात्रियों की संख्या {baseValue} है। मार्ग B की यात्रियों की संख्या कितनी है?",
         "difficulty": "Medium"
       },
       "PCT-QL-100": {
-        "template": "A, B से {percentageRate}% कम है। यदि A {baseValue} है, तो B ज्ञात कीजिए।",
+        "template": "ब्लॉक A की बिजली की खपत ब्लॉक B की बिजली की खपत से {percentageRate}% कम है। ब्लॉक A की बिजली की खपत {baseValue} यूनिट है। ब्लॉक B की बिजली की खपत कितनी है?",
         "difficulty": "Medium"
       }
     }
@@ -410,203 +410,203 @@
   "PCT-CP-003": {
     "families": {
       "PCT-QL-101": {
-        "template": "यदि A, B से {percentageRate}% अधिक है, तो B, A से कितने प्रतिशत कम है।",
+        "template": "यदि A का वेतन B के वेतन से {percentageRate}% अधिक है, तो B का वेतन A के वेतन से कितने प्रतिशत कम है?",
         "difficulty": "Medium"
       },
       "PCT-QL-102": {
-        "template": "यदि A, B से {percentageRate}% अधिक है, तो B, A से कितने प्रतिशत कम है।",
+        "template": "यदि रिया के अंक करण के अंकों से {percentageRate}% अधिक हैं, तो करण के अंक रिया के अंकों से कितने प्रतिशत कम हैं?",
         "difficulty": "Medium"
       },
       "PCT-QL-103": {
-        "template": "यदि A, B से {percentageRate}% अधिक है, तो B, A से कितने प्रतिशत कम है।",
+        "template": "यदि कस्बा A की जनसंख्या कस्बा B की जनसंख्या से {percentageRate}% अधिक है, तो कस्बा B की जनसंख्या कस्बा A की जनसंख्या से कितने प्रतिशत कम है?",
         "difficulty": "Medium"
       },
       "PCT-QL-104": {
-        "template": "यदि A, B से {percentageRate}% अधिक है, तो B, A से कितने प्रतिशत कम है।",
+        "template": "यदि कारखाना A का उत्पादन कारखाना B के उत्पादन से {percentageRate}% अधिक है, तो कारखाना B का उत्पादन कारखाना A के उत्पादन से कितने प्रतिशत कम है?",
         "difficulty": "Medium"
       },
       "PCT-QL-105": {
-        "template": "यदि A, B से {percentageRate}% अधिक है, तो B, A से कितने प्रतिशत कम है।",
+        "template": "यदि वस्तु A की कीमत वस्तु B की कीमत से {percentageRate}% अधिक है, तो वस्तु B की कीमत वस्तु A की कीमत से कितने प्रतिशत कम है?",
         "difficulty": "Medium"
       },
       "PCT-QL-106": {
-        "template": "यदि A, B से {percentageRate}% अधिक है, तो B, A से कितने प्रतिशत कम है।",
+        "template": "यदि दुकान A की बिक्री दुकान B की बिक्री से {percentageRate}% अधिक है, तो दुकान B की बिक्री दुकान A की बिक्री से कितने प्रतिशत कम है?",
         "difficulty": "Medium"
       },
       "PCT-QL-107": {
-        "template": "यदि A, B से {percentageRate}% अधिक है, तो B, A से कितने प्रतिशत कम है।",
+        "template": "यदि सेक्शन A की उपस्थिति सेक्शन B की उपस्थिति से {percentageRate}% अधिक है, तो सेक्शन B की उपस्थिति सेक्शन A की उपस्थिति से कितने प्रतिशत कम है?",
         "difficulty": "Medium"
       },
       "PCT-QL-108": {
-        "template": "यदि A, B से {percentageRate}% अधिक है, तो B, A से कितने प्रतिशत कम है।",
+        "template": "यदि गोदाम A का स्टॉक गोदाम B के स्टॉक से {percentageRate}% अधिक है, तो गोदाम B का स्टॉक गोदाम A के स्टॉक से कितने प्रतिशत कम है?",
         "difficulty": "Medium"
       },
       "PCT-QL-109": {
-        "template": "यदि A, B से {percentageRate}% अधिक है, तो B, A से कितने प्रतिशत कम है।",
+        "template": "यदि मार्ग A की यात्रियों की संख्या मार्ग B की यात्रियों की संख्या से {percentageRate}% अधिक है, तो मार्ग B की यात्रियों की संख्या मार्ग A की यात्रियों की संख्या से कितने प्रतिशत कम है?",
         "difficulty": "Medium"
       },
       "PCT-QL-110": {
-        "template": "यदि A, B से {percentageRate}% अधिक है, तो B, A से कितने प्रतिशत कम है।",
+        "template": "यदि ब्लॉक A की बिजली की खपत ब्लॉक B की बिजली की खपत से {percentageRate}% अधिक है, तो ब्लॉक B की बिजली की खपत ब्लॉक A की बिजली की खपत से कितने प्रतिशत कम है?",
         "difficulty": "Medium"
       },
       "PCT-QL-111": {
-        "template": "यदि A, B से {percentageRate}% कम है, तो B, A से कितने प्रतिशत अधिक है।",
+        "template": "यदि A का वेतन B के वेतन से {percentageRate}% कम है, तो B का वेतन A के वेतन से कितने प्रतिशत अधिक है?",
         "difficulty": "Medium"
       },
       "PCT-QL-112": {
-        "template": "यदि A, B से {percentageRate}% कम है, तो B, A से कितने प्रतिशत अधिक है।",
+        "template": "यदि रिया के अंक करण के अंकों से {percentageRate}% कम हैं, तो करण के अंक रिया के अंकों से कितने प्रतिशत अधिक हैं?",
         "difficulty": "Medium"
       },
       "PCT-QL-113": {
-        "template": "यदि A, B से {percentageRate}% कम है, तो B, A से कितने प्रतिशत अधिक है।",
+        "template": "यदि कस्बा A की जनसंख्या कस्बा B की जनसंख्या से {percentageRate}% कम है, तो कस्बा B की जनसंख्या कस्बा A की जनसंख्या से कितने प्रतिशत अधिक है?",
         "difficulty": "Medium"
       },
       "PCT-QL-114": {
-        "template": "यदि A, B से {percentageRate}% कम है, तो B, A से कितने प्रतिशत अधिक है।",
+        "template": "यदि कारखाना A का उत्पादन कारखाना B के उत्पादन से {percentageRate}% कम है, तो कारखाना B का उत्पादन कारखाना A के उत्पादन से कितने प्रतिशत अधिक है?",
         "difficulty": "Medium"
       },
       "PCT-QL-115": {
-        "template": "यदि A, B से {percentageRate}% कम है, तो B, A से कितने प्रतिशत अधिक है।",
+        "template": "यदि वस्तु A की कीमत वस्तु B की कीमत से {percentageRate}% कम है, तो वस्तु B की कीमत वस्तु A की कीमत से कितने प्रतिशत अधिक है?",
         "difficulty": "Medium"
       },
       "PCT-QL-116": {
-        "template": "यदि A, B से {percentageRate}% कम है, तो B, A से कितने प्रतिशत अधिक है।",
+        "template": "यदि दुकान A की बिक्री दुकान B की बिक्री से {percentageRate}% कम है, तो दुकान B की बिक्री दुकान A की बिक्री से कितने प्रतिशत अधिक है?",
         "difficulty": "Medium"
       },
       "PCT-QL-117": {
-        "template": "यदि A, B से {percentageRate}% कम है, तो B, A से कितने प्रतिशत अधिक है।",
+        "template": "यदि सेक्शन A की उपस्थिति सेक्शन B की उपस्थिति से {percentageRate}% कम है, तो सेक्शन B की उपस्थिति सेक्शन A की उपस्थिति से कितने प्रतिशत अधिक है?",
         "difficulty": "Medium"
       },
       "PCT-QL-118": {
-        "template": "यदि A, B से {percentageRate}% कम है, तो B, A से कितने प्रतिशत अधिक है।",
+        "template": "यदि गोदाम A का स्टॉक गोदाम B के स्टॉक से {percentageRate}% कम है, तो गोदाम B का स्टॉक गोदाम A के स्टॉक से कितने प्रतिशत अधिक है?",
         "difficulty": "Medium"
       },
       "PCT-QL-119": {
-        "template": "यदि A, B से {percentageRate}% कम है, तो B, A से कितने प्रतिशत अधिक है।",
+        "template": "यदि मार्ग A की यात्रियों की संख्या मार्ग B की यात्रियों की संख्या से {percentageRate}% कम है, तो मार्ग B की यात्रियों की संख्या मार्ग A की यात्रियों की संख्या से कितने प्रतिशत अधिक है?",
         "difficulty": "Medium"
       },
       "PCT-QL-120": {
-        "template": "यदि A, B से {percentageRate}% कम है, तो B, A से कितने प्रतिशत अधिक है।",
+        "template": "यदि ब्लॉक A की बिजली की खपत ब्लॉक B की बिजली की खपत से {percentageRate}% कम है, तो ब्लॉक B की बिजली की खपत ब्लॉक A की बिजली की खपत से कितने प्रतिशत अधिक है?",
         "difficulty": "Medium"
       },
       "PCT-QL-121": {
-        "template": "यदि A, B से {percentageRate}% अधिक है, तो B, A से कितने प्रतिशत कम है।",
+        "template": "A का वेतन B के वेतन से {percentageRate}% अधिक है। B का वेतन A के वेतन से कितने प्रतिशत कम है, ज्ञात कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-122": {
-        "template": "यदि A, B से {percentageRate}% अधिक है, तो B, A से कितने प्रतिशत कम है।",
+        "template": "रिया के अंक करण के अंकों से {percentageRate}% अधिक हैं। करण के अंक रिया के अंकों से कितने प्रतिशत कम हैं, ज्ञात कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-123": {
-        "template": "यदि A, B से {percentageRate}% अधिक है, तो B, A से कितने प्रतिशत कम है।",
+        "template": "कस्बा A की जनसंख्या कस्बा B की जनसंख्या से {percentageRate}% अधिक है। कस्बा B की जनसंख्या कस्बा A की जनसंख्या से कितने प्रतिशत कम है, ज्ञात कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-124": {
-        "template": "यदि A, B से {percentageRate}% अधिक है, तो B, A से कितने प्रतिशत कम है।",
+        "template": "कारखाना A का उत्पादन कारखाना B के उत्पादन से {percentageRate}% अधिक है। कारखाना B का उत्पादन कारखाना A के उत्पादन से कितने प्रतिशत कम है, ज्ञात कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-125": {
-        "template": "यदि A, B से {percentageRate}% अधिक है, तो B, A से कितने प्रतिशत कम है।",
+        "template": "वस्तु A की कीमत वस्तु B की कीमत से {percentageRate}% अधिक है। वस्तु B की कीमत वस्तु A की कीमत से कितने प्रतिशत कम है, ज्ञात कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-126": {
-        "template": "यदि A, B से {percentageRate}% अधिक है, तो B, A से कितने प्रतिशत कम है।",
+        "template": "दुकान A की बिक्री दुकान B की बिक्री से {percentageRate}% अधिक है। दुकान B की बिक्री दुकान A की बिक्री से कितने प्रतिशत कम है, ज्ञात कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-127": {
-        "template": "यदि A, B से {percentageRate}% अधिक है, तो B, A से कितने प्रतिशत कम है।",
+        "template": "सेक्शन A की उपस्थिति सेक्शन B की उपस्थिति से {percentageRate}% अधिक है। सेक्शन B की उपस्थिति सेक्शन A की उपस्थिति से कितने प्रतिशत कम है, ज्ञात कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-128": {
-        "template": "यदि A, B से {percentageRate}% अधिक है, तो B, A से कितने प्रतिशत कम है।",
+        "template": "गोदाम A का स्टॉक गोदाम B के स्टॉक से {percentageRate}% अधिक है। गोदाम B का स्टॉक गोदाम A के स्टॉक से कितने प्रतिशत कम है, ज्ञात कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-129": {
-        "template": "यदि A, B से {percentageRate}% अधिक है, तो B, A से कितने प्रतिशत कम है।",
+        "template": "मार्ग A की यात्रियों की संख्या मार्ग B की यात्रियों की संख्या से {percentageRate}% अधिक है। मार्ग B की यात्रियों की संख्या मार्ग A की यात्रियों की संख्या से कितने प्रतिशत कम है, ज्ञात कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-130": {
-        "template": "यदि A, B से {percentageRate}% अधिक है, तो B, A से कितने प्रतिशत कम है।",
+        "template": "ब्लॉक A की बिजली की खपत ब्लॉक B की बिजली की खपत से {percentageRate}% अधिक है। ब्लॉक B की बिजली की खपत ब्लॉक A की बिजली की खपत से कितने प्रतिशत कम है, ज्ञात कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-131": {
-        "template": "यदि A, B से {percentageRate}% कम है, तो B, A से कितने प्रतिशत अधिक है।",
+        "template": "A का वेतन B के वेतन से {percentageRate}% कम है। B का वेतन A के वेतन से कितने प्रतिशत अधिक है, ज्ञात कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-132": {
-        "template": "यदि A, B से {percentageRate}% कम है, तो B, A से कितने प्रतिशत अधिक है।",
+        "template": "रिया के अंक करण के अंकों से {percentageRate}% कम हैं। करण के अंक रिया के अंकों से कितने प्रतिशत अधिक हैं, ज्ञात कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-133": {
-        "template": "यदि A, B से {percentageRate}% कम है, तो B, A से कितने प्रतिशत अधिक है।",
+        "template": "कस्बा A की जनसंख्या कस्बा B की जनसंख्या से {percentageRate}% कम है। कस्बा B की जनसंख्या कस्बा A की जनसंख्या से कितने प्रतिशत अधिक है, ज्ञात कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-134": {
-        "template": "यदि A, B से {percentageRate}% कम है, तो B, A से कितने प्रतिशत अधिक है।",
+        "template": "कारखाना A का उत्पादन कारखाना B के उत्पादन से {percentageRate}% कम है। कारखाना B का उत्पादन कारखाना A के उत्पादन से कितने प्रतिशत अधिक है, ज्ञात कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-135": {
-        "template": "यदि A, B से {percentageRate}% कम है, तो B, A से कितने प्रतिशत अधिक है।",
+        "template": "वस्तु A की कीमत वस्तु B की कीमत से {percentageRate}% कम है। वस्तु B की कीमत वस्तु A की कीमत से कितने प्रतिशत अधिक है, ज्ञात कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-136": {
-        "template": "यदि A, B से {percentageRate}% कम है, तो B, A से कितने प्रतिशत अधिक है।",
+        "template": "दुकान A की बिक्री दुकान B की बिक्री से {percentageRate}% कम है। दुकान B की बिक्री दुकान A की बिक्री से कितने प्रतिशत अधिक है, ज्ञात कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-137": {
-        "template": "यदि A, B से {percentageRate}% कम है, तो B, A से कितने प्रतिशत अधिक है।",
+        "template": "सेक्शन A की उपस्थिति सेक्शन B की उपस्थिति से {percentageRate}% कम है। सेक्शन B की उपस्थिति सेक्शन A की उपस्थिति से कितने प्रतिशत अधिक है, ज्ञात कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-138": {
-        "template": "यदि A, B से {percentageRate}% कम है, तो B, A से कितने प्रतिशत अधिक है।",
+        "template": "गोदाम A का स्टॉक गोदाम B के स्टॉक से {percentageRate}% कम है। गोदाम B का स्टॉक गोदाम A के स्टॉक से कितने प्रतिशत अधिक है, ज्ञात कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-139": {
-        "template": "यदि A, B से {percentageRate}% कम है, तो B, A से कितने प्रतिशत अधिक है।",
+        "template": "मार्ग A की यात्रियों की संख्या मार्ग B की यात्रियों की संख्या से {percentageRate}% कम है। मार्ग B की यात्रियों की संख्या मार्ग A की यात्रियों की संख्या से कितने प्रतिशत अधिक है, ज्ञात कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-140": {
-        "template": "यदि A, B से {percentageRate}% कम है, तो B, A से कितने प्रतिशत अधिक है।",
+        "template": "ब्लॉक A की बिजली की खपत ब्लॉक B की बिजली की खपत से {percentageRate}% कम है। ब्लॉक B की बिजली की खपत ब्लॉक A की बिजली की खपत से कितने प्रतिशत अधिक है, ज्ञात कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-141": {
-        "template": "यदि A, B से {percentageRate}% अधिक है, तो B, A से कितने प्रतिशत कम है।",
+        "template": "A का वेतन B के वेतन से {percentageRate}% अधिक है। A को आधार मानकर B का वेतन A के वेतन से कितने प्रतिशत कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-142": {
-        "template": "यदि A, B से {percentageRate}% कम है, तो B, A से कितने प्रतिशत अधिक है।",
+        "template": "रिया के अंक करण के अंकों से {percentageRate}% कम हैं। रिया को आधार मानकर करण के अंक रिया के अंकों से कितने प्रतिशत अधिक हैं?",
         "difficulty": "Hard"
       },
       "PCT-QL-143": {
-        "template": "यदि A, B से {percentageRate}% अधिक है, तो B, A से कितने प्रतिशत कम है।",
+        "template": "कस्बा A की जनसंख्या कस्बा B की जनसंख्या से {percentageRate}% अधिक है। कस्बा B की जनसंख्या कस्बा A की जनसंख्या से कितने प्रतिशत कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-144": {
-        "template": "यदि A, B से {percentageRate}% कम है, तो B, A से कितने प्रतिशत अधिक है।",
+        "template": "कारखाना A का उत्पादन कारखाना B के उत्पादन से {percentageRate}% कम है। कारखाना B का उत्पादन कारखाना A के उत्पादन से कितने प्रतिशत अधिक है?",
         "difficulty": "Hard"
       },
       "PCT-QL-145": {
-        "template": "यदि A, B से {percentageRate}% अधिक है, तो B, A से कितने प्रतिशत कम है।",
+        "template": "वस्तु A की कीमत वस्तु B की कीमत से {percentageRate}% अधिक है। वस्तु B की कीमत वस्तु A की कीमत से कितने प्रतिशत कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-146": {
-        "template": "यदि A, B से {percentageRate}% कम है, तो B, A से कितने प्रतिशत अधिक है।",
+        "template": "दुकान A की बिक्री दुकान B की बिक्री से {percentageRate}% कम है। दुकान B की बिक्री दुकान A की बिक्री से कितने प्रतिशत अधिक है?",
         "difficulty": "Hard"
       },
       "PCT-QL-147": {
-        "template": "यदि A, B से {percentageRate}% अधिक है, तो B, A से कितने प्रतिशत कम है।",
+        "template": "सेक्शन A की उपस्थिति सेक्शन B की उपस्थिति से {percentageRate}% अधिक है। सेक्शन B की उपस्थिति सेक्शन A की उपस्थिति से कितने प्रतिशत कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-148": {
-        "template": "यदि A, B से {percentageRate}% कम है, तो B, A से कितने प्रतिशत अधिक है।",
+        "template": "गोदाम A का स्टॉक गोदाम B के स्टॉक से {percentageRate}% कम है। गोदाम B का स्टॉक गोदाम A के स्टॉक से कितने प्रतिशत अधिक है?",
         "difficulty": "Hard"
       },
       "PCT-QL-149": {
-        "template": "यदि A, B से {percentageRate}% अधिक है, तो B, A से कितने प्रतिशत कम है।",
+        "template": "मार्ग A की यात्रियों की संख्या मार्ग B की यात्रियों की संख्या से {percentageRate}% अधिक है। मार्ग B की यात्रियों की संख्या मार्ग A की यात्रियों की संख्या से कितने प्रतिशत कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-150": {
-        "template": "यदि A, B से {percentageRate}% कम है, तो B, A से कितने प्रतिशत अधिक है।",
+        "template": "ब्लॉक A की बिजली की खपत ब्लॉक B की बिजली की खपत से {percentageRate}% कम है। ब्लॉक B की बिजली की खपत ब्लॉक A की बिजली की खपत से कितने प्रतिशत अधिक है?",
         "difficulty": "Hard"
       }
     }
@@ -614,203 +614,203 @@
   "PCT-CP-004": {
     "families": {
       "PCT-QL-151": {
-        "template": "A {value1} है और B {value2} है। अंतर, पहले मान का कितने प्रतिशत है।",
+        "template": "A का वेतन ₹{value1} और B का वेतन ₹{value2} है। अंतर, A के वेतन का कितना प्रतिशत है?",
         "difficulty": "Easy"
       },
       "PCT-QL-152": {
-        "template": "A {value1} है और B {value2} है। अंतर, पहले मान का कितने प्रतिशत है।",
+        "template": "रिया के अंक {value1} और करण के अंक {value2} हैं। अंतर, रिया के अंकों का कितना प्रतिशत हैं?",
         "difficulty": "Easy"
       },
       "PCT-QL-153": {
-        "template": "A {value1} है और B {value2} है। अंतर, पहले मान का कितने प्रतिशत है।",
+        "template": "कस्बा A की जनसंख्या {value1} और कस्बा B की जनसंख्या {value2} है। अंतर, कस्बा A की जनसंख्या का कितना प्रतिशत है?",
         "difficulty": "Easy"
       },
       "PCT-QL-154": {
-        "template": "A {value1} है और B {value2} है। अंतर, पहले मान का कितने प्रतिशत है।",
+        "template": "कारखाना A का उत्पादन {value1} इकाई और कारखाना B का उत्पादन {value2} इकाई है। अंतर, कारखाना A के उत्पादन का कितना प्रतिशत है?",
         "difficulty": "Easy"
       },
       "PCT-QL-155": {
-        "template": "A {value1} है और B {value2} है। अंतर, पहले मान का कितने प्रतिशत है।",
+        "template": "वस्तु A की कीमत ₹{value1} और वस्तु B की कीमत ₹{value2} है। अंतर, वस्तु A की कीमत का कितना प्रतिशत है?",
         "difficulty": "Easy"
       },
       "PCT-QL-156": {
-        "template": "A {value1} है और B {value2} है। अंतर, पहले मान का कितने प्रतिशत है।",
+        "template": "दुकान A की बिक्री ₹{value1} और दुकान B की बिक्री ₹{value2} है। अंतर, दुकान A की बिक्री का कितना प्रतिशत है?",
         "difficulty": "Easy"
       },
       "PCT-QL-157": {
-        "template": "A {value1} है और B {value2} है। अंतर, पहले मान का कितने प्रतिशत है।",
+        "template": "सेक्शन A की उपस्थिति {value1} और सेक्शन B की उपस्थिति {value2} है। अंतर, सेक्शन A की उपस्थिति का कितना प्रतिशत है?",
         "difficulty": "Easy"
       },
       "PCT-QL-158": {
-        "template": "A {value1} है और B {value2} है। अंतर, पहले मान का कितने प्रतिशत है।",
+        "template": "गोदाम A का स्टॉक {value1} और गोदाम B का स्टॉक {value2} है। अंतर, गोदाम A के स्टॉक का कितना प्रतिशत है?",
         "difficulty": "Easy"
       },
       "PCT-QL-159": {
-        "template": "A {value1} है और B {value2} है। अंतर, पहले मान का कितने प्रतिशत है।",
+        "template": "मार्ग A की यात्रियों की संख्या {value1} और मार्ग B की यात्रियों की संख्या {value2} है। अंतर, मार्ग A की यात्रियों की संख्या का कितना प्रतिशत है?",
         "difficulty": "Easy"
       },
       "PCT-QL-160": {
-        "template": "A {value1} है और B {value2} है। अंतर, पहले मान का कितने प्रतिशत है।",
+        "template": "ब्लॉक A की बिजली की खपत {value1} यूनिट और ब्लॉक B की बिजली की खपत {value2} यूनिट है। अंतर, ब्लॉक A की बिजली की खपत का कितना प्रतिशत है?",
         "difficulty": "Easy"
       },
       "PCT-QL-161": {
-        "template": "A {value1} है और B {value2} है। अंतर, दूसरे मान का कितने प्रतिशत है।",
+        "template": "A का वेतन ₹{value1} और B का वेतन ₹{value2} है। अंतर, B के वेतन का कितना प्रतिशत है?",
         "difficulty": "Easy"
       },
       "PCT-QL-162": {
-        "template": "A {value1} है और B {value2} है। अंतर, दूसरे मान का कितने प्रतिशत है।",
+        "template": "रिया के अंक {value1} और करण के अंक {value2} हैं। अंतर, करण के अंकों का कितना प्रतिशत हैं?",
         "difficulty": "Easy"
       },
       "PCT-QL-163": {
-        "template": "A {value1} है और B {value2} है। अंतर, दूसरे मान का कितने प्रतिशत है।",
+        "template": "कस्बा A की जनसंख्या {value1} और कस्बा B की जनसंख्या {value2} है। अंतर, कस्बा B की जनसंख्या का कितना प्रतिशत है?",
         "difficulty": "Easy"
       },
       "PCT-QL-164": {
-        "template": "A {value1} है और B {value2} है। अंतर, दूसरे मान का कितने प्रतिशत है।",
+        "template": "कारखाना A का उत्पादन {value1} इकाई और कारखाना B का उत्पादन {value2} इकाई है। अंतर, कारखाना B के उत्पादन का कितना प्रतिशत है?",
         "difficulty": "Easy"
       },
       "PCT-QL-165": {
-        "template": "A {value1} है और B {value2} है। अंतर, दूसरे मान का कितने प्रतिशत है।",
+        "template": "वस्तु A की कीमत ₹{value1} और वस्तु B की कीमत ₹{value2} है। अंतर, वस्तु B की कीमत का कितना प्रतिशत है?",
         "difficulty": "Easy"
       },
       "PCT-QL-166": {
-        "template": "A {value1} है और B {value2} है। अंतर, दूसरे मान का कितने प्रतिशत है।",
+        "template": "दुकान A की बिक्री ₹{value1} और दुकान B की बिक्री ₹{value2} है। अंतर, दुकान B की बिक्री का कितना प्रतिशत है?",
         "difficulty": "Easy"
       },
       "PCT-QL-167": {
-        "template": "A {value1} है और B {value2} है। अंतर, दूसरे मान का कितने प्रतिशत है।",
+        "template": "सेक्शन A की उपस्थिति {value1} और सेक्शन B की उपस्थिति {value2} है। अंतर, सेक्शन B की उपस्थिति का कितना प्रतिशत है?",
         "difficulty": "Easy"
       },
       "PCT-QL-168": {
-        "template": "A {value1} है और B {value2} है। अंतर, दूसरे मान का कितने प्रतिशत है।",
+        "template": "गोदाम A का स्टॉक {value1} और गोदाम B का स्टॉक {value2} है। अंतर, गोदाम B के स्टॉक का कितना प्रतिशत है?",
         "difficulty": "Easy"
       },
       "PCT-QL-169": {
-        "template": "A {value1} है और B {value2} है। अंतर, दूसरे मान का कितने प्रतिशत है।",
+        "template": "मार्ग A की यात्रियों की संख्या {value1} और मार्ग B की यात्रियों की संख्या {value2} है। अंतर, मार्ग B की यात्रियों की संख्या का कितना प्रतिशत है?",
         "difficulty": "Easy"
       },
       "PCT-QL-170": {
-        "template": "A {value1} है और B {value2} है। अंतर, दूसरे मान का कितने प्रतिशत है।",
+        "template": "ब्लॉक A की बिजली की खपत {value1} यूनिट और ब्लॉक B की बिजली की खपत {value2} यूनिट है। अंतर, ब्लॉक B की बिजली की खपत का कितना प्रतिशत है?",
         "difficulty": "Easy"
       },
       "PCT-QL-171": {
-        "template": "A {value1} है और B {value2} है। बड़ी मात्रा, छोटी मात्रा से कितने प्रतिशत अधिक है।",
+        "template": "A और B के वेतन क्रमशः ₹{value1} और ₹{value2} हैं। बड़ा मान, छोटे मान से कितने प्रतिशत अधिक है?",
         "difficulty": "Medium"
       },
       "PCT-QL-172": {
-        "template": "A {value1} है और B {value2} है। बड़ी मात्रा, छोटी मात्रा से कितने प्रतिशत अधिक है।",
+        "template": "रिया और करण के अंक क्रमशः {value1} और {value2} हैं। बड़ा मान, छोटे मान से कितने प्रतिशत अधिक है?",
         "difficulty": "Medium"
       },
       "PCT-QL-173": {
-        "template": "A {value1} है और B {value2} है। बड़ी मात्रा, छोटी मात्रा से कितने प्रतिशत अधिक है।",
+        "template": "कस्बा A और कस्बा B की जनसंख्या क्रमशः {value1} और {value2} हैं। बड़ा मान, छोटे मान से कितने प्रतिशत अधिक है?",
         "difficulty": "Medium"
       },
       "PCT-QL-174": {
-        "template": "A {value1} है और B {value2} है। बड़ी मात्रा, छोटी मात्रा से कितने प्रतिशत अधिक है।",
+        "template": "कारखाना A और कारखाना B के उत्पादन क्रमशः {value1} इकाई और {value2} इकाई हैं। बड़ा मान, छोटे मान से कितने प्रतिशत अधिक है?",
         "difficulty": "Medium"
       },
       "PCT-QL-175": {
-        "template": "A {value1} है और B {value2} है। बड़ी मात्रा, छोटी मात्रा से कितने प्रतिशत अधिक है।",
+        "template": "वस्तु A और वस्तु B की कीमत क्रमशः ₹{value1} और ₹{value2} हैं। बड़ा मान, छोटे मान से कितने प्रतिशत अधिक है?",
         "difficulty": "Medium"
       },
       "PCT-QL-176": {
-        "template": "A {value1} है और B {value2} है। बड़ी मात्रा, छोटी मात्रा से कितने प्रतिशत अधिक है।",
+        "template": "दुकान A और दुकान B की बिक्री क्रमशः ₹{value1} और ₹{value2} हैं। बड़ा मान, छोटे मान से कितने प्रतिशत अधिक है?",
         "difficulty": "Medium"
       },
       "PCT-QL-177": {
-        "template": "A {value1} है और B {value2} है। बड़ी मात्रा, छोटी मात्रा से कितने प्रतिशत अधिक है।",
+        "template": "सेक्शन A और सेक्शन B की उपस्थिति क्रमशः {value1} और {value2} हैं। बड़ा मान, छोटे मान से कितने प्रतिशत अधिक है?",
         "difficulty": "Medium"
       },
       "PCT-QL-178": {
-        "template": "A {value1} है और B {value2} है। बड़ी मात्रा, छोटी मात्रा से कितने प्रतिशत अधिक है।",
+        "template": "गोदाम A और गोदाम B के स्टॉक क्रमशः {value1} और {value2} हैं। बड़ा मान, छोटे मान से कितने प्रतिशत अधिक है?",
         "difficulty": "Medium"
       },
       "PCT-QL-179": {
-        "template": "A {value1} है और B {value2} है। बड़ी मात्रा, छोटी मात्रा से कितने प्रतिशत अधिक है।",
+        "template": "मार्ग A और मार्ग B की यात्रियों की संख्या क्रमशः {value1} और {value2} हैं। बड़ा मान, छोटे मान से कितने प्रतिशत अधिक है?",
         "difficulty": "Medium"
       },
       "PCT-QL-180": {
-        "template": "A {value1} है और B {value2} है। बड़ी मात्रा, छोटी मात्रा से कितने प्रतिशत अधिक है।",
+        "template": "ब्लॉक A और ब्लॉक B की बिजली की खपत क्रमशः {value1} यूनिट और {value2} यूनिट हैं। बड़ा मान, छोटे मान से कितने प्रतिशत अधिक है?",
         "difficulty": "Medium"
       },
       "PCT-QL-181": {
-        "template": "A {value1} है और B {value2} है। छोटी मात्रा, बड़ी मात्रा से कितने प्रतिशत कम है।",
+        "template": "A और B के वेतन क्रमशः ₹{value1} और ₹{value2} हैं। छोटा मान, बड़े मान से कितने प्रतिशत कम है?",
         "difficulty": "Medium"
       },
       "PCT-QL-182": {
-        "template": "A {value1} है और B {value2} है। छोटी मात्रा, बड़ी मात्रा से कितने प्रतिशत कम है।",
+        "template": "रिया और करण के अंक क्रमशः {value1} और {value2} हैं। छोटा मान, बड़े मान से कितने प्रतिशत कम है?",
         "difficulty": "Medium"
       },
       "PCT-QL-183": {
-        "template": "A {value1} है और B {value2} है। छोटी मात्रा, बड़ी मात्रा से कितने प्रतिशत कम है।",
+        "template": "कस्बा A और कस्बा B की जनसंख्या क्रमशः {value1} और {value2} हैं। छोटा मान, बड़े मान से कितने प्रतिशत कम है?",
         "difficulty": "Medium"
       },
       "PCT-QL-184": {
-        "template": "A {value1} है और B {value2} है। छोटी मात्रा, बड़ी मात्रा से कितने प्रतिशत कम है।",
+        "template": "कारखाना A और कारखाना B के उत्पादन क्रमशः {value1} इकाई और {value2} इकाई हैं। छोटा मान, बड़े मान से कितने प्रतिशत कम है?",
         "difficulty": "Medium"
       },
       "PCT-QL-185": {
-        "template": "A {value1} है और B {value2} है। छोटी मात्रा, बड़ी मात्रा से कितने प्रतिशत कम है।",
+        "template": "वस्तु A और वस्तु B की कीमत क्रमशः ₹{value1} और ₹{value2} हैं। छोटा मान, बड़े मान से कितने प्रतिशत कम है?",
         "difficulty": "Medium"
       },
       "PCT-QL-186": {
-        "template": "A {value1} है और B {value2} है। छोटी मात्रा, बड़ी मात्रा से कितने प्रतिशत कम है।",
+        "template": "दुकान A और दुकान B की बिक्री क्रमशः ₹{value1} और ₹{value2} हैं। छोटा मान, बड़े मान से कितने प्रतिशत कम है?",
         "difficulty": "Medium"
       },
       "PCT-QL-187": {
-        "template": "A {value1} है और B {value2} है। छोटी मात्रा, बड़ी मात्रा से कितने प्रतिशत कम है।",
+        "template": "सेक्शन A और सेक्शन B की उपस्थिति क्रमशः {value1} और {value2} हैं। छोटा मान, बड़े मान से कितने प्रतिशत कम है?",
         "difficulty": "Medium"
       },
       "PCT-QL-188": {
-        "template": "A {value1} है और B {value2} है। छोटी मात्रा, बड़ी मात्रा से कितने प्रतिशत कम है।",
+        "template": "गोदाम A और गोदाम B के स्टॉक क्रमशः {value1} और {value2} हैं। छोटा मान, बड़े मान से कितने प्रतिशत कम है?",
         "difficulty": "Medium"
       },
       "PCT-QL-189": {
-        "template": "A {value1} है और B {value2} है। छोटी मात्रा, बड़ी मात्रा से कितने प्रतिशत कम है।",
+        "template": "मार्ग A और मार्ग B की यात्रियों की संख्या क्रमशः {value1} और {value2} हैं। छोटा मान, बड़े मान से कितने प्रतिशत कम है?",
         "difficulty": "Medium"
       },
       "PCT-QL-190": {
-        "template": "A {value1} है और B {value2} है। छोटी मात्रा, बड़ी मात्रा से कितने प्रतिशत कम है।",
+        "template": "ब्लॉक A और ब्लॉक B की बिजली की खपत क्रमशः {value1} यूनिट और {value2} यूनिट हैं। छोटा मान, बड़े मान से कितने प्रतिशत कम है?",
         "difficulty": "Medium"
       },
       "PCT-QL-191": {
-        "template": "A {value1} है और B {value2} है। अंतर, पहले मान का कितने प्रतिशत है।",
+        "template": "A का वेतन ₹{value1} और B का वेतन ₹{value2} है। अंतर को A के वेतन के प्रतिशत के रूप में व्यक्त कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-192": {
-        "template": "A {value1} है और B {value2} है। अंतर, दूसरे मान का कितने प्रतिशत है।",
+        "template": "रिया के अंक {value1} और करण के अंक {value2} हैं। अंतर को करण के अंकों के प्रतिशत के रूप में व्यक्त कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-193": {
-        "template": "A {value1} है और B {value2} है। अंतर, पहले मान का कितने प्रतिशत है।",
+        "template": "कस्बा A की जनसंख्या {value1} और कस्बा B की जनसंख्या {value2} है। अंतर को कस्बा A की जनसंख्या के प्रतिशत के रूप में व्यक्त कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-194": {
-        "template": "A {value1} है और B {value2} है। अंतर, दूसरे मान का कितने प्रतिशत है।",
+        "template": "कारखाना A का उत्पादन {value1} इकाई और कारखाना B का उत्पादन {value2} इकाई है। अंतर को कारखाना B के उत्पादन के प्रतिशत के रूप में व्यक्त कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-195": {
-        "template": "A {value1} है और B {value2} है। अंतर, पहले मान का कितने प्रतिशत है।",
+        "template": "वस्तु A की कीमत ₹{value1} और वस्तु B की कीमत ₹{value2} है। अंतर को वस्तु A की कीमत के प्रतिशत के रूप में व्यक्त कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-196": {
-        "template": "A {value1} है और B {value2} है। अंतर, दूसरे मान का कितने प्रतिशत है।",
+        "template": "दुकान A की बिक्री ₹{value1} और दुकान B की बिक्री ₹{value2} है। अंतर को दुकान B की बिक्री के प्रतिशत के रूप में व्यक्त कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-197": {
-        "template": "A {value1} है और B {value2} है। अंतर, पहले मान का कितने प्रतिशत है।",
+        "template": "सेक्शन A की उपस्थिति {value1} और सेक्शन B की उपस्थिति {value2} है। अंतर को सेक्शन A की उपस्थिति के प्रतिशत के रूप में व्यक्त कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-198": {
-        "template": "A {value1} है और B {value2} है। अंतर, दूसरे मान का कितने प्रतिशत है।",
+        "template": "गोदाम A का स्टॉक {value1} और गोदाम B का स्टॉक {value2} है। अंतर को गोदाम B के स्टॉक के प्रतिशत के रूप में व्यक्त कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-199": {
-        "template": "A {value1} है और B {value2} है। अंतर, पहले मान का कितने प्रतिशत है।",
+        "template": "मार्ग A की यात्रियों की संख्या {value1} और मार्ग B की यात्रियों की संख्या {value2} है। अंतर को मार्ग A की यात्रियों की संख्या के प्रतिशत के रूप में व्यक्त कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-200": {
-        "template": "A {value1} है और B {value2} है। अंतर, दूसरे मान का कितने प्रतिशत है।",
+        "template": "ब्लॉक A की बिजली की खपत {value1} यूनिट और ब्लॉक B की बिजली की खपत {value2} यूनिट है। अंतर को ब्लॉक B की बिजली की खपत के प्रतिशत के रूप में व्यक्त कीजिए।",
         "difficulty": "Medium"
       }
     }
@@ -818,203 +818,203 @@
   "PCT-CP-005": {
     "families": {
       "PCT-QL-201": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। पहला मान, दूसरे मान से कितने प्रतिशत अधिक है।",
+        "template": "A और B के वेतन का अनुपात {ratioA} : {ratioB} है। A का वेतन B के वेतन से कितने प्रतिशत अधिक है?",
         "difficulty": "Medium"
       },
       "PCT-QL-202": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। पहला मान, दूसरे मान से कितने प्रतिशत अधिक है।",
+        "template": "रिया और करण के अंक का अनुपात {ratioA} : {ratioB} है। रिया के अंक करण के अंकों से कितने प्रतिशत अधिक हैं?",
         "difficulty": "Medium"
       },
       "PCT-QL-203": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। पहला मान, दूसरे मान से कितने प्रतिशत अधिक है।",
+        "template": "कस्बा A और कस्बा B की जनसंख्या का अनुपात {ratioA} : {ratioB} है। कस्बा A की जनसंख्या कस्बा B की जनसंख्या से कितने प्रतिशत अधिक है?",
         "difficulty": "Medium"
       },
       "PCT-QL-204": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। पहला मान, दूसरे मान से कितने प्रतिशत अधिक है।",
+        "template": "कारखाना A और कारखाना B के उत्पादन का अनुपात {ratioA} : {ratioB} है। कारखाना A का उत्पादन कारखाना B के उत्पादन से कितने प्रतिशत अधिक है?",
         "difficulty": "Medium"
       },
       "PCT-QL-205": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। पहला मान, दूसरे मान से कितने प्रतिशत अधिक है।",
+        "template": "वस्तु A और वस्तु B की कीमत का अनुपात {ratioA} : {ratioB} है। वस्तु A की कीमत वस्तु B की कीमत से कितने प्रतिशत अधिक है?",
         "difficulty": "Medium"
       },
       "PCT-QL-206": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। पहला मान, दूसरे मान से कितने प्रतिशत अधिक है।",
+        "template": "दुकान A और दुकान B की बिक्री का अनुपात {ratioA} : {ratioB} है। दुकान A की बिक्री दुकान B की बिक्री से कितने प्रतिशत अधिक है?",
         "difficulty": "Medium"
       },
       "PCT-QL-207": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। पहला मान, दूसरे मान से कितने प्रतिशत अधिक है।",
+        "template": "सेक्शन A और सेक्शन B की उपस्थिति का अनुपात {ratioA} : {ratioB} है। सेक्शन A की उपस्थिति सेक्शन B की उपस्थिति से कितने प्रतिशत अधिक है?",
         "difficulty": "Medium"
       },
       "PCT-QL-208": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। पहला मान, दूसरे मान से कितने प्रतिशत अधिक है।",
+        "template": "गोदाम A और गोदाम B के स्टॉक का अनुपात {ratioA} : {ratioB} है। गोदाम A का स्टॉक गोदाम B के स्टॉक से कितने प्रतिशत अधिक है?",
         "difficulty": "Medium"
       },
       "PCT-QL-209": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। पहला मान, दूसरे मान से कितने प्रतिशत अधिक है।",
+        "template": "मार्ग A और मार्ग B की यात्रियों की संख्या का अनुपात {ratioA} : {ratioB} है। मार्ग A की यात्रियों की संख्या मार्ग B की यात्रियों की संख्या से कितने प्रतिशत अधिक है?",
         "difficulty": "Medium"
       },
       "PCT-QL-210": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। पहला मान, दूसरे मान से कितने प्रतिशत अधिक है।",
+        "template": "ब्लॉक A और ब्लॉक B की बिजली की खपत का अनुपात {ratioA} : {ratioB} है। ब्लॉक A की बिजली की खपत ब्लॉक B की बिजली की खपत से कितने प्रतिशत अधिक है?",
         "difficulty": "Medium"
       },
       "PCT-QL-211": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। दूसरा मान, पहले मान से कितने प्रतिशत कम है।",
+        "template": "A और B के वेतन का अनुपात {ratioA} : {ratioB} है। B का वेतन A के वेतन से कितने प्रतिशत कम है?",
         "difficulty": "Medium"
       },
       "PCT-QL-212": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। दूसरा मान, पहले मान से कितने प्रतिशत कम है।",
+        "template": "रिया और करण के अंक का अनुपात {ratioA} : {ratioB} है। करण के अंक रिया के अंकों से कितने प्रतिशत कम हैं?",
         "difficulty": "Medium"
       },
       "PCT-QL-213": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। दूसरा मान, पहले मान से कितने प्रतिशत कम है।",
+        "template": "कस्बा A और कस्बा B की जनसंख्या का अनुपात {ratioA} : {ratioB} है। कस्बा B की जनसंख्या कस्बा A की जनसंख्या से कितने प्रतिशत कम है?",
         "difficulty": "Medium"
       },
       "PCT-QL-214": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। दूसरा मान, पहले मान से कितने प्रतिशत कम है।",
+        "template": "कारखाना A और कारखाना B के उत्पादन का अनुपात {ratioA} : {ratioB} है। कारखाना B का उत्पादन कारखाना A के उत्पादन से कितने प्रतिशत कम है?",
         "difficulty": "Medium"
       },
       "PCT-QL-215": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। दूसरा मान, पहले मान से कितने प्रतिशत कम है।",
+        "template": "वस्तु A और वस्तु B की कीमत का अनुपात {ratioA} : {ratioB} है। वस्तु B की कीमत वस्तु A की कीमत से कितने प्रतिशत कम है?",
         "difficulty": "Medium"
       },
       "PCT-QL-216": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। दूसरा मान, पहले मान से कितने प्रतिशत कम है।",
+        "template": "दुकान A और दुकान B की बिक्री का अनुपात {ratioA} : {ratioB} है। दुकान B की बिक्री दुकान A की बिक्री से कितने प्रतिशत कम है?",
         "difficulty": "Medium"
       },
       "PCT-QL-217": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। दूसरा मान, पहले मान से कितने प्रतिशत कम है।",
+        "template": "सेक्शन A और सेक्शन B की उपस्थिति का अनुपात {ratioA} : {ratioB} है। सेक्शन B की उपस्थिति सेक्शन A की उपस्थिति से कितने प्रतिशत कम है?",
         "difficulty": "Medium"
       },
       "PCT-QL-218": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। दूसरा मान, पहले मान से कितने प्रतिशत कम है।",
+        "template": "गोदाम A और गोदाम B के स्टॉक का अनुपात {ratioA} : {ratioB} है। गोदाम B का स्टॉक गोदाम A के स्टॉक से कितने प्रतिशत कम है?",
         "difficulty": "Medium"
       },
       "PCT-QL-219": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। दूसरा मान, पहले मान से कितने प्रतिशत कम है।",
+        "template": "मार्ग A और मार्ग B की यात्रियों की संख्या का अनुपात {ratioA} : {ratioB} है। मार्ग B की यात्रियों की संख्या मार्ग A की यात्रियों की संख्या से कितने प्रतिशत कम है?",
         "difficulty": "Medium"
       },
       "PCT-QL-220": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। दूसरा मान, पहले मान से कितने प्रतिशत कम है।",
+        "template": "ब्लॉक A और ब्लॉक B की बिजली की खपत का अनुपात {ratioA} : {ratioB} है। ब्लॉक B की बिजली की खपत ब्लॉक A की बिजली की खपत से कितने प्रतिशत कम है?",
         "difficulty": "Medium"
       },
       "PCT-QL-221": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। पहला मान, दूसरे मान से कितने प्रतिशत अधिक है।",
+        "template": "A के वेतन और B के वेतन का अनुपात {ratioA} : {ratioB} है। ज्ञात कीजिए कि A का वेतन B के वेतन से कितने प्रतिशत अधिक है।",
         "difficulty": "Medium"
       },
       "PCT-QL-222": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। पहला मान, दूसरे मान से कितने प्रतिशत अधिक है।",
+        "template": "रिया के अंकों और करण के अंकों का अनुपात {ratioA} : {ratioB} है। ज्ञात कीजिए कि रिया के अंक करण के अंकों से कितने प्रतिशत अधिक हैं।",
         "difficulty": "Medium"
       },
       "PCT-QL-223": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। पहला मान, दूसरे मान से कितने प्रतिशत अधिक है।",
+        "template": "कस्बा A की जनसंख्या और कस्बा B की जनसंख्या का अनुपात {ratioA} : {ratioB} है। ज्ञात कीजिए कि कस्बा A की जनसंख्या कस्बा B की जनसंख्या से कितने प्रतिशत अधिक है।",
         "difficulty": "Medium"
       },
       "PCT-QL-224": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। पहला मान, दूसरे मान से कितने प्रतिशत अधिक है।",
+        "template": "कारखाना A के उत्पादन और कारखाना B के उत्पादन का अनुपात {ratioA} : {ratioB} है। ज्ञात कीजिए कि कारखाना A का उत्पादन कारखाना B के उत्पादन से कितने प्रतिशत अधिक है।",
         "difficulty": "Medium"
       },
       "PCT-QL-225": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। पहला मान, दूसरे मान से कितने प्रतिशत अधिक है।",
+        "template": "वस्तु A की कीमत और वस्तु B की कीमत का अनुपात {ratioA} : {ratioB} है। ज्ञात कीजिए कि वस्तु A की कीमत वस्तु B की कीमत से कितने प्रतिशत अधिक है।",
         "difficulty": "Medium"
       },
       "PCT-QL-226": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। पहला मान, दूसरे मान से कितने प्रतिशत अधिक है।",
+        "template": "दुकान A की बिक्री और दुकान B की बिक्री का अनुपात {ratioA} : {ratioB} है। ज्ञात कीजिए कि दुकान A की बिक्री दुकान B की बिक्री से कितने प्रतिशत अधिक है।",
         "difficulty": "Medium"
       },
       "PCT-QL-227": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। पहला मान, दूसरे मान से कितने प्रतिशत अधिक है।",
+        "template": "सेक्शन A की उपस्थिति और सेक्शन B की उपस्थिति का अनुपात {ratioA} : {ratioB} है। ज्ञात कीजिए कि सेक्शन A की उपस्थिति सेक्शन B की उपस्थिति से कितने प्रतिशत अधिक है।",
         "difficulty": "Medium"
       },
       "PCT-QL-228": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। पहला मान, दूसरे मान से कितने प्रतिशत अधिक है।",
+        "template": "गोदाम A के स्टॉक और गोदाम B के स्टॉक का अनुपात {ratioA} : {ratioB} है। ज्ञात कीजिए कि गोदाम A का स्टॉक गोदाम B के स्टॉक से कितने प्रतिशत अधिक है।",
         "difficulty": "Medium"
       },
       "PCT-QL-229": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। पहला मान, दूसरे मान से कितने प्रतिशत अधिक है।",
+        "template": "मार्ग A की यात्रियों की संख्या और मार्ग B की यात्रियों की संख्या का अनुपात {ratioA} : {ratioB} है। ज्ञात कीजिए कि मार्ग A की यात्रियों की संख्या मार्ग B की यात्रियों की संख्या से कितने प्रतिशत अधिक है।",
         "difficulty": "Medium"
       },
       "PCT-QL-230": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। पहला मान, दूसरे मान से कितने प्रतिशत अधिक है।",
+        "template": "ब्लॉक A की बिजली की खपत और ब्लॉक B की बिजली की खपत का अनुपात {ratioA} : {ratioB} है। ज्ञात कीजिए कि ब्लॉक A की बिजली की खपत ब्लॉक B की बिजली की खपत से कितने प्रतिशत अधिक है।",
         "difficulty": "Medium"
       },
       "PCT-QL-231": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। दूसरा मान, पहले मान से कितने प्रतिशत कम है।",
+        "template": "A के वेतन और B के वेतन का अनुपात {ratioA} : {ratioB} है। ज्ञात कीजिए कि B का वेतन A के वेतन से कितने प्रतिशत कम है।",
         "difficulty": "Easy"
       },
       "PCT-QL-232": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। दूसरा मान, पहले मान से कितने प्रतिशत कम है।",
+        "template": "रिया के अंकों और करण के अंकों का अनुपात {ratioA} : {ratioB} है। ज्ञात कीजिए कि करण के अंक रिया के अंकों से कितने प्रतिशत कम हैं।",
         "difficulty": "Easy"
       },
       "PCT-QL-233": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। दूसरा मान, पहले मान से कितने प्रतिशत कम है।",
+        "template": "कस्बा A की जनसंख्या और कस्बा B की जनसंख्या का अनुपात {ratioA} : {ratioB} है। ज्ञात कीजिए कि कस्बा B की जनसंख्या कस्बा A की जनसंख्या से कितने प्रतिशत कम है।",
         "difficulty": "Easy"
       },
       "PCT-QL-234": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। दूसरा मान, पहले मान से कितने प्रतिशत कम है।",
+        "template": "कारखाना A के उत्पादन और कारखाना B के उत्पादन का अनुपात {ratioA} : {ratioB} है। ज्ञात कीजिए कि कारखाना B का उत्पादन कारखाना A के उत्पादन से कितने प्रतिशत कम है।",
         "difficulty": "Easy"
       },
       "PCT-QL-235": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। दूसरा मान, पहले मान से कितने प्रतिशत कम है।",
+        "template": "वस्तु A की कीमत और वस्तु B की कीमत का अनुपात {ratioA} : {ratioB} है। ज्ञात कीजिए कि वस्तु B की कीमत वस्तु A की कीमत से कितने प्रतिशत कम है।",
         "difficulty": "Easy"
       },
       "PCT-QL-236": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। दूसरा मान, पहले मान से कितने प्रतिशत कम है।",
+        "template": "दुकान A की बिक्री और दुकान B की बिक्री का अनुपात {ratioA} : {ratioB} है। ज्ञात कीजिए कि दुकान B की बिक्री दुकान A की बिक्री से कितने प्रतिशत कम है।",
         "difficulty": "Easy"
       },
       "PCT-QL-237": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। दूसरा मान, पहले मान से कितने प्रतिशत कम है।",
+        "template": "सेक्शन A की उपस्थिति और सेक्शन B की उपस्थिति का अनुपात {ratioA} : {ratioB} है। ज्ञात कीजिए कि सेक्शन B की उपस्थिति सेक्शन A की उपस्थिति से कितने प्रतिशत कम है।",
         "difficulty": "Easy"
       },
       "PCT-QL-238": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। दूसरा मान, पहले मान से कितने प्रतिशत कम है।",
+        "template": "गोदाम A के स्टॉक और गोदाम B के स्टॉक का अनुपात {ratioA} : {ratioB} है। ज्ञात कीजिए कि गोदाम B का स्टॉक गोदाम A के स्टॉक से कितने प्रतिशत कम है।",
         "difficulty": "Easy"
       },
       "PCT-QL-239": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। दूसरा मान, पहले मान से कितने प्रतिशत कम है।",
+        "template": "मार्ग A की यात्रियों की संख्या और मार्ग B की यात्रियों की संख्या का अनुपात {ratioA} : {ratioB} है। ज्ञात कीजिए कि मार्ग B की यात्रियों की संख्या मार्ग A की यात्रियों की संख्या से कितने प्रतिशत कम है।",
         "difficulty": "Easy"
       },
       "PCT-QL-240": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। दूसरा मान, पहले मान से कितने प्रतिशत कम है।",
+        "template": "ब्लॉक A की बिजली की खपत और ब्लॉक B की बिजली की खपत का अनुपात {ratioA} : {ratioB} है। ज्ञात कीजिए कि ब्लॉक B की बिजली की खपत ब्लॉक A की बिजली की खपत से कितने प्रतिशत कम है।",
         "difficulty": "Easy"
       },
       "PCT-QL-241": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। पहला मान, दूसरे मान से कितने प्रतिशत अधिक है।",
+        "template": "A और B के वेतन का अनुपात {ratioA} : {ratioB} है। A का वेतन B के वेतन से कितने प्रतिशत अधिक है?",
         "difficulty": "Easy"
       },
       "PCT-QL-242": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। दूसरा मान, पहले मान से कितने प्रतिशत कम है।",
+        "template": "रिया और करण के अंक का अनुपात {ratioA} : {ratioB} है। करण के अंक रिया के अंकों से कितने प्रतिशत कम हैं?",
         "difficulty": "Easy"
       },
       "PCT-QL-243": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। पहला मान, दूसरे मान से कितने प्रतिशत अधिक है।",
+        "template": "कस्बा A और कस्बा B की जनसंख्या का अनुपात {ratioA} : {ratioB} है। कस्बा A की जनसंख्या कस्बा B की जनसंख्या से कितने प्रतिशत अधिक है?",
         "difficulty": "Easy"
       },
       "PCT-QL-244": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। दूसरा मान, पहले मान से कितने प्रतिशत कम है।",
+        "template": "कारखाना A और कारखाना B के उत्पादन का अनुपात {ratioA} : {ratioB} है। कारखाना B का उत्पादन कारखाना A के उत्पादन से कितने प्रतिशत कम है?",
         "difficulty": "Easy"
       },
       "PCT-QL-245": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। पहला मान, दूसरे मान से कितने प्रतिशत अधिक है।",
+        "template": "वस्तु A और वस्तु B की कीमत का अनुपात {ratioA} : {ratioB} है। वस्तु A की कीमत वस्तु B की कीमत से कितने प्रतिशत अधिक है?",
         "difficulty": "Easy"
       },
       "PCT-QL-246": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। दूसरा मान, पहले मान से कितने प्रतिशत कम है।",
+        "template": "दुकान A और दुकान B की बिक्री का अनुपात {ratioA} : {ratioB} है। दुकान B की बिक्री दुकान A की बिक्री से कितने प्रतिशत कम है?",
         "difficulty": "Easy"
       },
       "PCT-QL-247": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। पहला मान, दूसरे मान से कितने प्रतिशत अधिक है।",
+        "template": "सेक्शन A और सेक्शन B की उपस्थिति का अनुपात {ratioA} : {ratioB} है। सेक्शन A की उपस्थिति सेक्शन B की उपस्थिति से कितने प्रतिशत अधिक है?",
         "difficulty": "Easy"
       },
       "PCT-QL-248": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। दूसरा मान, पहले मान से कितने प्रतिशत कम है।",
+        "template": "गोदाम A और गोदाम B के स्टॉक का अनुपात {ratioA} : {ratioB} है। गोदाम B का स्टॉक गोदाम A के स्टॉक से कितने प्रतिशत कम है?",
         "difficulty": "Easy"
       },
       "PCT-QL-249": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। पहला मान, दूसरे मान से कितने प्रतिशत अधिक है।",
+        "template": "मार्ग A और मार्ग B की यात्रियों की संख्या का अनुपात {ratioA} : {ratioB} है। मार्ग A की यात्रियों की संख्या मार्ग B की यात्रियों की संख्या से कितने प्रतिशत अधिक है?",
         "difficulty": "Easy"
       },
       "PCT-QL-250": {
-        "template": "A और B का अनुपात {ratioA}:{ratioB} है। दूसरा मान, पहले मान से कितने प्रतिशत कम है।",
+        "template": "ब्लॉक A और ब्लॉक B की बिजली की खपत का अनुपात {ratioA} : {ratioB} है। ब्लॉक B की बिजली की खपत ब्लॉक A की बिजली की खपत से कितने प्रतिशत कम है?",
         "difficulty": "Easy"
       }
     }
@@ -1022,203 +1022,203 @@
   "PCT-CP-006": {
     "families": {
       "PCT-QL-251": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत वृद्धि चाहिए।",
+        "template": "A का वेतन ₹{value1} और B का वेतन ₹{value2} है। A के वेतन में कितने प्रतिशत वृद्धि की जाए कि वह B के वेतन के बराबर हो जाए?",
         "difficulty": "Easy"
       },
       "PCT-QL-252": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत वृद्धि चाहिए।",
+        "template": "रिया के अंक {value1} और करण के अंक {value2} हैं। रिया के अंकों में कितने प्रतिशत वृद्धि की जाए कि वह करण के अंकों के बराबर हो जाए?",
         "difficulty": "Easy"
       },
       "PCT-QL-253": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत वृद्धि चाहिए।",
+        "template": "कस्बा A की जनसंख्या {value1} और कस्बा B की जनसंख्या {value2} है। कस्बा A की जनसंख्या में कितने प्रतिशत वृद्धि की जाए कि वह कस्बा B की जनसंख्या के बराबर हो जाए?",
         "difficulty": "Easy"
       },
       "PCT-QL-254": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत वृद्धि चाहिए।",
+        "template": "कारखाना A का उत्पादन {value1} इकाई और कारखाना B का उत्पादन {value2} इकाई है। कारखाना A के उत्पादन में कितने प्रतिशत वृद्धि की जाए कि वह कारखाना B के उत्पादन के बराबर हो जाए?",
         "difficulty": "Easy"
       },
       "PCT-QL-255": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत वृद्धि चाहिए।",
+        "template": "वस्तु A की कीमत ₹{value1} और वस्तु B की कीमत ₹{value2} है। वस्तु A की कीमत में कितने प्रतिशत वृद्धि की जाए कि वह वस्तु B की कीमत के बराबर हो जाए?",
         "difficulty": "Easy"
       },
       "PCT-QL-256": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत वृद्धि चाहिए।",
+        "template": "दुकान A की बिक्री ₹{value1} और दुकान B की बिक्री ₹{value2} है। दुकान A की बिक्री में कितने प्रतिशत वृद्धि की जाए कि वह दुकान B की बिक्री के बराबर हो जाए?",
         "difficulty": "Easy"
       },
       "PCT-QL-257": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत वृद्धि चाहिए।",
+        "template": "सेक्शन A की उपस्थिति {value1} और सेक्शन B की उपस्थिति {value2} है। सेक्शन A की उपस्थिति में कितने प्रतिशत वृद्धि की जाए कि वह सेक्शन B की उपस्थिति के बराबर हो जाए?",
         "difficulty": "Easy"
       },
       "PCT-QL-258": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत वृद्धि चाहिए।",
+        "template": "गोदाम A का स्टॉक {value1} और गोदाम B का स्टॉक {value2} है। गोदाम A के स्टॉक में कितने प्रतिशत वृद्धि की जाए कि वह गोदाम B के स्टॉक के बराबर हो जाए?",
         "difficulty": "Easy"
       },
       "PCT-QL-259": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत वृद्धि चाहिए।",
+        "template": "मार्ग A की यात्रियों की संख्या {value1} और मार्ग B की यात्रियों की संख्या {value2} है। मार्ग A की यात्रियों की संख्या में कितने प्रतिशत वृद्धि की जाए कि वह मार्ग B की यात्रियों की संख्या के बराबर हो जाए?",
         "difficulty": "Easy"
       },
       "PCT-QL-260": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत वृद्धि चाहिए।",
+        "template": "ब्लॉक A की बिजली की खपत {value1} यूनिट और ब्लॉक B की बिजली की खपत {value2} यूनिट है। ब्लॉक A की बिजली की खपत में कितने प्रतिशत वृद्धि की जाए कि वह ब्लॉक B की बिजली की खपत के बराबर हो जाए?",
         "difficulty": "Easy"
       },
       "PCT-QL-261": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत कमी चाहिए।",
+        "template": "A का वेतन ₹{value1} और B का वेतन ₹{value2} है। A के वेतन में कितने प्रतिशत कमी की जाए कि वह B के वेतन के बराबर हो जाए?",
         "difficulty": "Easy"
       },
       "PCT-QL-262": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत कमी चाहिए।",
+        "template": "रिया के अंक {value1} और करण के अंक {value2} हैं। रिया के अंकों में कितने प्रतिशत कमी की जाए कि वह करण के अंकों के बराबर हो जाए?",
         "difficulty": "Easy"
       },
       "PCT-QL-263": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत कमी चाहिए।",
+        "template": "कस्बा A की जनसंख्या {value1} और कस्बा B की जनसंख्या {value2} है। कस्बा A की जनसंख्या में कितने प्रतिशत कमी की जाए कि वह कस्बा B की जनसंख्या के बराबर हो जाए?",
         "difficulty": "Easy"
       },
       "PCT-QL-264": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत कमी चाहिए।",
+        "template": "कारखाना A का उत्पादन {value1} इकाई और कारखाना B का उत्पादन {value2} इकाई है। कारखाना A के उत्पादन में कितने प्रतिशत कमी की जाए कि वह कारखाना B के उत्पादन के बराबर हो जाए?",
         "difficulty": "Easy"
       },
       "PCT-QL-265": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत कमी चाहिए।",
+        "template": "वस्तु A की कीमत ₹{value1} और वस्तु B की कीमत ₹{value2} है। वस्तु A की कीमत में कितने प्रतिशत कमी की जाए कि वह वस्तु B की कीमत के बराबर हो जाए?",
         "difficulty": "Easy"
       },
       "PCT-QL-266": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत कमी चाहिए।",
+        "template": "दुकान A की बिक्री ₹{value1} और दुकान B की बिक्री ₹{value2} है। दुकान A की बिक्री में कितने प्रतिशत कमी की जाए कि वह दुकान B की बिक्री के बराबर हो जाए?",
         "difficulty": "Easy"
       },
       "PCT-QL-267": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत कमी चाहिए।",
+        "template": "सेक्शन A की उपस्थिति {value1} और सेक्शन B की उपस्थिति {value2} है। सेक्शन A की उपस्थिति में कितने प्रतिशत कमी की जाए कि वह सेक्शन B की उपस्थिति के बराबर हो जाए?",
         "difficulty": "Easy"
       },
       "PCT-QL-268": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत कमी चाहिए।",
+        "template": "गोदाम A का स्टॉक {value1} और गोदाम B का स्टॉक {value2} है। गोदाम A के स्टॉक में कितने प्रतिशत कमी की जाए कि वह गोदाम B के स्टॉक के बराबर हो जाए?",
         "difficulty": "Easy"
       },
       "PCT-QL-269": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत कमी चाहिए।",
+        "template": "मार्ग A की यात्रियों की संख्या {value1} और मार्ग B की यात्रियों की संख्या {value2} है। मार्ग A की यात्रियों की संख्या में कितने प्रतिशत कमी की जाए कि वह मार्ग B की यात्रियों की संख्या के बराबर हो जाए?",
         "difficulty": "Easy"
       },
       "PCT-QL-270": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत कमी चाहिए।",
+        "template": "ब्लॉक A की बिजली की खपत {value1} यूनिट और ब्लॉक B की बिजली की खपत {value2} यूनिट है। ब्लॉक A की बिजली की खपत में कितने प्रतिशत कमी की जाए कि वह ब्लॉक B की बिजली की खपत के बराबर हो जाए?",
         "difficulty": "Easy"
       },
       "PCT-QL-271": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत वृद्धि चाहिए।",
+        "template": "B के वेतन ₹{value2} के बराबर करने के लिए A को अपने वर्तमान वेतन ₹{value1} में कितने प्रतिशत वृद्धि करनी होगी?",
         "difficulty": "Medium"
       },
       "PCT-QL-272": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत वृद्धि चाहिए।",
+        "template": "करण के अंकों {value2} के बराबर करने के लिए रिया को अपने वर्तमान अंकों {value1} में कितने प्रतिशत वृद्धि करनी होगी?",
         "difficulty": "Medium"
       },
       "PCT-QL-273": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत वृद्धि चाहिए।",
+        "template": "कस्बा B की जनसंख्या {value2} के बराबर करने के लिए कस्बा A को अपनी वर्तमान जनसंख्या {value1} में कितने प्रतिशत वृद्धि करनी होगी?",
         "difficulty": "Medium"
       },
       "PCT-QL-274": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत वृद्धि चाहिए।",
+        "template": "कारखाना B के उत्पादन {value2} इकाई के बराबर करने के लिए कारखाना A को अपने वर्तमान उत्पादन {value1} इकाई में कितने प्रतिशत वृद्धि करनी होगी?",
         "difficulty": "Medium"
       },
       "PCT-QL-275": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत वृद्धि चाहिए।",
+        "template": "वस्तु B की कीमत ₹{value2} के बराबर करने के लिए वस्तु A को अपनी वर्तमान कीमत ₹{value1} में कितने प्रतिशत वृद्धि करनी होगी?",
         "difficulty": "Medium"
       },
       "PCT-QL-276": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत वृद्धि चाहिए।",
+        "template": "दुकान B की बिक्री ₹{value2} के बराबर करने के लिए दुकान A को अपनी वर्तमान बिक्री ₹{value1} में कितने प्रतिशत वृद्धि करनी होगी?",
         "difficulty": "Medium"
       },
       "PCT-QL-277": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत वृद्धि चाहिए।",
+        "template": "सेक्शन B की उपस्थिति {value2} के बराबर करने के लिए सेक्शन A को अपनी वर्तमान उपस्थिति {value1} में कितने प्रतिशत वृद्धि करनी होगी?",
         "difficulty": "Medium"
       },
       "PCT-QL-278": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत वृद्धि चाहिए।",
+        "template": "गोदाम B के स्टॉक {value2} के बराबर करने के लिए गोदाम A को अपने वर्तमान स्टॉक {value1} में कितने प्रतिशत वृद्धि करनी होगी?",
         "difficulty": "Medium"
       },
       "PCT-QL-279": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत वृद्धि चाहिए।",
+        "template": "मार्ग B की यात्रियों की संख्या {value2} के बराबर करने के लिए मार्ग A को अपनी वर्तमान यात्रियों की संख्या {value1} में कितने प्रतिशत वृद्धि करनी होगी?",
         "difficulty": "Medium"
       },
       "PCT-QL-280": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत वृद्धि चाहिए।",
+        "template": "ब्लॉक B की बिजली की खपत {value2} यूनिट के बराबर करने के लिए ब्लॉक A को अपनी वर्तमान बिजली की खपत {value1} यूनिट में कितने प्रतिशत वृद्धि करनी होगी?",
         "difficulty": "Medium"
       },
       "PCT-QL-281": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत कमी चाहिए।",
+        "template": "B के वेतन ₹{value2} के बराबर करने के लिए A को अपने वर्तमान वेतन ₹{value1} में कितने प्रतिशत कमी करनी होगी?",
         "difficulty": "Medium"
       },
       "PCT-QL-282": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत कमी चाहिए।",
+        "template": "करण के अंकों {value2} के बराबर करने के लिए रिया को अपने वर्तमान अंकों {value1} में कितने प्रतिशत कमी करनी होगी?",
         "difficulty": "Medium"
       },
       "PCT-QL-283": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत कमी चाहिए।",
+        "template": "कस्बा B की जनसंख्या {value2} के बराबर करने के लिए कस्बा A को अपनी वर्तमान जनसंख्या {value1} में कितने प्रतिशत कमी करनी होगी?",
         "difficulty": "Medium"
       },
       "PCT-QL-284": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत कमी चाहिए।",
+        "template": "कारखाना B के उत्पादन {value2} इकाई के बराबर करने के लिए कारखाना A को अपने वर्तमान उत्पादन {value1} इकाई में कितने प्रतिशत कमी करनी होगी?",
         "difficulty": "Medium"
       },
       "PCT-QL-285": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत कमी चाहिए।",
+        "template": "वस्तु B की कीमत ₹{value2} के बराबर करने के लिए वस्तु A को अपनी वर्तमान कीमत ₹{value1} में कितने प्रतिशत कमी करनी होगी?",
         "difficulty": "Medium"
       },
       "PCT-QL-286": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत कमी चाहिए।",
+        "template": "दुकान B की बिक्री ₹{value2} के बराबर करने के लिए दुकान A को अपनी वर्तमान बिक्री ₹{value1} में कितने प्रतिशत कमी करनी होगी?",
         "difficulty": "Medium"
       },
       "PCT-QL-287": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत कमी चाहिए।",
+        "template": "सेक्शन B की उपस्थिति {value2} के बराबर करने के लिए सेक्शन A को अपनी वर्तमान उपस्थिति {value1} में कितने प्रतिशत कमी करनी होगी?",
         "difficulty": "Medium"
       },
       "PCT-QL-288": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत कमी चाहिए।",
+        "template": "गोदाम B के स्टॉक {value2} के बराबर करने के लिए गोदाम A को अपने वर्तमान स्टॉक {value1} में कितने प्रतिशत कमी करनी होगी?",
         "difficulty": "Medium"
       },
       "PCT-QL-289": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत कमी चाहिए।",
+        "template": "मार्ग B की यात्रियों की संख्या {value2} के बराबर करने के लिए मार्ग A को अपनी वर्तमान यात्रियों की संख्या {value1} में कितने प्रतिशत कमी करनी होगी?",
         "difficulty": "Medium"
       },
       "PCT-QL-290": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत कमी चाहिए।",
+        "template": "ब्लॉक B की बिजली की खपत {value2} यूनिट के बराबर करने के लिए ब्लॉक A को अपनी वर्तमान बिजली की खपत {value1} यूनिट में कितने प्रतिशत कमी करनी होगी?",
         "difficulty": "Medium"
       },
       "PCT-QL-291": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत वृद्धि चाहिए।",
+        "template": "A का वेतन ₹{value1} और B का वेतन ₹{value2} है। A के वेतन में कितने प्रतिशत वृद्धि की जाए कि वह B के वेतन के बराबर हो जाए?",
         "difficulty": "Medium"
       },
       "PCT-QL-292": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत कमी चाहिए।",
+        "template": "रिया के अंक {value1} और करण के अंक {value2} हैं। रिया के अंकों में कितने प्रतिशत कमी की जाए कि वह करण के अंकों के बराबर हो जाए?",
         "difficulty": "Medium"
       },
       "PCT-QL-293": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत वृद्धि चाहिए।",
+        "template": "कस्बा A की जनसंख्या {value1} और कस्बा B की जनसंख्या {value2} है। कस्बा A की जनसंख्या में कितने प्रतिशत वृद्धि की जाए कि वह कस्बा B की जनसंख्या के बराबर हो जाए?",
         "difficulty": "Medium"
       },
       "PCT-QL-294": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत कमी चाहिए।",
+        "template": "कारखाना A का उत्पादन {value1} इकाई और कारखाना B का उत्पादन {value2} इकाई है। कारखाना A के उत्पादन में कितने प्रतिशत कमी की जाए कि वह कारखाना B के उत्पादन के बराबर हो जाए?",
         "difficulty": "Medium"
       },
       "PCT-QL-295": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत वृद्धि चाहिए।",
+        "template": "वस्तु A की कीमत ₹{value1} और वस्तु B की कीमत ₹{value2} है। वस्तु A की कीमत में कितने प्रतिशत वृद्धि की जाए कि वह वस्तु B की कीमत के बराबर हो जाए?",
         "difficulty": "Medium"
       },
       "PCT-QL-296": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत कमी चाहिए।",
+        "template": "दुकान A की बिक्री ₹{value1} और दुकान B की बिक्री ₹{value2} है। दुकान A की बिक्री में कितने प्रतिशत कमी की जाए कि वह दुकान B की बिक्री के बराबर हो जाए?",
         "difficulty": "Medium"
       },
       "PCT-QL-297": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत वृद्धि चाहिए।",
+        "template": "सेक्शन A की उपस्थिति {value1} और सेक्शन B की उपस्थिति {value2} है। सेक्शन A की उपस्थिति में कितने प्रतिशत वृद्धि की जाए कि वह सेक्शन B की उपस्थिति के बराबर हो जाए?",
         "difficulty": "Medium"
       },
       "PCT-QL-298": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत कमी चाहिए।",
+        "template": "गोदाम A का स्टॉक {value1} और गोदाम B का स्टॉक {value2} है। गोदाम A के स्टॉक में कितने प्रतिशत कमी की जाए कि वह गोदाम B के स्टॉक के बराबर हो जाए?",
         "difficulty": "Medium"
       },
       "PCT-QL-299": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत वृद्धि चाहिए।",
+        "template": "मार्ग A की यात्रियों की संख्या {value1} और मार्ग B की यात्रियों की संख्या {value2} है। मार्ग A की यात्रियों की संख्या में कितने प्रतिशत वृद्धि की जाए कि वह मार्ग B की यात्रियों की संख्या के बराबर हो जाए?",
         "difficulty": "Medium"
       },
       "PCT-QL-300": {
-        "template": "A {value1} है और B {value2} है। B के बराबर होने के लिए पहले मान में कितने प्रतिशत कमी चाहिए।",
+        "template": "ब्लॉक A की बिजली की खपत {value1} यूनिट और ब्लॉक B की बिजली की खपत {value2} यूनिट है। ब्लॉक A की बिजली की खपत में कितने प्रतिशत कमी की जाए कि वह ब्लॉक B की बिजली की खपत के बराबर हो जाए?",
         "difficulty": "Medium"
       }
     }
@@ -1226,203 +1226,203 @@
   "PCT-CP-007": {
     "families": {
       "PCT-QL-301": {
-        "template": "{subjectA} में {rate1}% वृद्धि होती है और {subjectB} में {rate2}% वृद्धि होती है। यदि उनके वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} का वेतन {rate1}% बढ़ता है और {subjectB} का वेतन {rate2}% बढ़ता है। यदि इनके वर्तमान मान क्रमशः ₹{value1} और ₹{value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-302": {
-        "template": "{subjectA} में {rate1}% वृद्धि होती है और {subjectB} में {rate2}% वृद्धि होती है। यदि उनके वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} के अंक {rate1}% बढ़ते हैं और {subjectB} के अंक {rate2}% बढ़ते हैं। यदि इनके वर्तमान मान क्रमशः {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-303": {
-        "template": "{subjectA} में {rate1}% वृद्धि होती है और {subjectB} में {rate2}% वृद्धि होती है। यदि उनके वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} की जनसंख्या {rate1}% बढ़ती है और {subjectB} की जनसंख्या {rate2}% बढ़ती है। यदि इनके वर्तमान मान क्रमशः {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-304": {
-        "template": "{subjectA} में {rate1}% वृद्धि होती है और {subjectB} में {rate2}% वृद्धि होती है। यदि उनके वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} का उत्पादन {rate1}% बढ़ता है और {subjectB} का उत्पादन {rate2}% बढ़ता है। यदि इनके वर्तमान मान क्रमशः {value1} इकाई और {value2} इकाई हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-305": {
-        "template": "{subjectA} में {rate1}% वृद्धि होती है और {subjectB} में {rate2}% वृद्धि होती है। यदि उनके वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} की कीमत {rate1}% बढ़ती है और {subjectB} की कीमत {rate2}% बढ़ती है। यदि इनके वर्तमान मान क्रमशः ₹{value1} और ₹{value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-306": {
-        "template": "{subjectA} में {rate1}% वृद्धि होती है और {subjectB} में {rate2}% वृद्धि होती है। यदि उनके वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} की बिक्री {rate1}% बढ़ती है और {subjectB} की बिक्री {rate2}% बढ़ती है। यदि इनके वर्तमान मान क्रमशः ₹{value1} और ₹{value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-307": {
-        "template": "{subjectA} में {rate1}% वृद्धि होती है और {subjectB} में {rate2}% वृद्धि होती है। यदि उनके वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} की उपस्थिति {rate1}% बढ़ती है और {subjectB} की उपस्थिति {rate2}% बढ़ती है। यदि इनके वर्तमान मान क्रमशः {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-308": {
-        "template": "{subjectA} में {rate1}% वृद्धि होती है और {subjectB} में {rate2}% वृद्धि होती है। यदि उनके वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} का स्टॉक {rate1}% बढ़ता है और {subjectB} का स्टॉक {rate2}% बढ़ता है। यदि इनके वर्तमान मान क्रमशः {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-309": {
-        "template": "{subjectA} में {rate1}% वृद्धि होती है और {subjectB} में {rate2}% वृद्धि होती है। यदि उनके वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} की यात्रियों की संख्या {rate1}% बढ़ती है और {subjectB} की यात्रियों की संख्या {rate2}% बढ़ती है। यदि इनके वर्तमान मान क्रमशः {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-310": {
-        "template": "{subjectA} में {rate1}% वृद्धि होती है और {subjectB} में {rate2}% वृद्धि होती है। यदि उनके वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} की बिजली की खपत {rate1}% बढ़ती है और {subjectB} की बिजली की खपत {rate2}% बढ़ती है। यदि इनके वर्तमान मान क्रमशः {value1} यूनिट और {value2} यूनिट हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-311": {
-        "template": "{subjectA} में {rate1}% कमी होती है और {subjectB} में {rate2}% कमी होती है। यदि उनके वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} का वेतन {rate1}% घटता है और {subjectB} का वेतन {rate2}% घटता है। यदि इनके वर्तमान मान क्रमशः ₹{value1} और ₹{value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-312": {
-        "template": "{subjectA} में {rate1}% कमी होती है और {subjectB} में {rate2}% कमी होती है। यदि उनके वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} के अंक {rate1}% घटते हैं और {subjectB} के अंक {rate2}% घटते हैं। यदि इनके वर्तमान मान क्रमशः {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-313": {
-        "template": "{subjectA} में {rate1}% कमी होती है और {subjectB} में {rate2}% कमी होती है। यदि उनके वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} की जनसंख्या {rate1}% घटती है और {subjectB} की जनसंख्या {rate2}% घटती है। यदि इनके वर्तमान मान क्रमशः {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-314": {
-        "template": "{subjectA} में {rate1}% कमी होती है और {subjectB} में {rate2}% कमी होती है। यदि उनके वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} का उत्पादन {rate1}% घटता है और {subjectB} का उत्पादन {rate2}% घटता है। यदि इनके वर्तमान मान क्रमशः {value1} इकाई और {value2} इकाई हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-315": {
-        "template": "{subjectA} में {rate1}% कमी होती है और {subjectB} में {rate2}% कमी होती है। यदि उनके वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} की कीमत {rate1}% घटती है और {subjectB} की कीमत {rate2}% घटती है। यदि इनके वर्तमान मान क्रमशः ₹{value1} और ₹{value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-316": {
-        "template": "{subjectA} में {rate1}% कमी होती है और {subjectB} में {rate2}% कमी होती है। यदि उनके वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} की बिक्री {rate1}% घटती है और {subjectB} की बिक्री {rate2}% घटती है। यदि इनके वर्तमान मान क्रमशः ₹{value1} और ₹{value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-317": {
-        "template": "{subjectA} में {rate1}% कमी होती है और {subjectB} में {rate2}% कमी होती है। यदि उनके वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} की उपस्थिति {rate1}% घटती है और {subjectB} की उपस्थिति {rate2}% घटती है। यदि इनके वर्तमान मान क्रमशः {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-318": {
-        "template": "{subjectA} में {rate1}% कमी होती है और {subjectB} में {rate2}% कमी होती है। यदि उनके वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} का स्टॉक {rate1}% घटता है और {subjectB} का स्टॉक {rate2}% घटता है। यदि इनके वर्तमान मान क्रमशः {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-319": {
-        "template": "{subjectA} में {rate1}% कमी होती है और {subjectB} में {rate2}% कमी होती है। यदि उनके वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} की यात्रियों की संख्या {rate1}% घटती है और {subjectB} की यात्रियों की संख्या {rate2}% घटती है। यदि इनके वर्तमान मान क्रमशः {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-320": {
-        "template": "{subjectA} में {rate1}% कमी होती है और {subjectB} में {rate2}% कमी होती है। यदि उनके वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} की बिजली की खपत {rate1}% घटती है और {subjectB} की बिजली की खपत {rate2}% घटती है। यदि इनके वर्तमान मान क्रमशः {value1} यूनिट और {value2} यूनिट हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-321": {
-        "template": "{subjectA} में {rate1}% वृद्धि होती है, जबकि {subjectB} में {rate2}% कमी होती है। यदि वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} का वेतन {rate1}% बढ़ता है जबकि {subjectB} का वेतन {rate2}% घटता है। यदि इनके वर्तमान मान क्रमशः ₹{value1} और ₹{value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-322": {
-        "template": "{subjectA} में {rate1}% वृद्धि होती है, जबकि {subjectB} में {rate2}% कमी होती है। यदि वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} के अंक {rate1}% बढ़ते हैं जबकि {subjectB} के अंक {rate2}% घटते हैं। यदि इनके वर्तमान मान क्रमशः {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-323": {
-        "template": "{subjectA} में {rate1}% वृद्धि होती है, जबकि {subjectB} में {rate2}% कमी होती है। यदि वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} की जनसंख्या {rate1}% बढ़ती है जबकि {subjectB} की जनसंख्या {rate2}% घटती है। यदि इनके वर्तमान मान क्रमशः {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-324": {
-        "template": "{subjectA} में {rate1}% वृद्धि होती है, जबकि {subjectB} में {rate2}% कमी होती है। यदि वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} का उत्पादन {rate1}% बढ़ता है जबकि {subjectB} का उत्पादन {rate2}% घटता है। यदि इनके वर्तमान मान क्रमशः {value1} इकाई और {value2} इकाई हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-325": {
-        "template": "{subjectA} में {rate1}% वृद्धि होती है, जबकि {subjectB} में {rate2}% कमी होती है। यदि वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} की कीमत {rate1}% बढ़ती है जबकि {subjectB} की कीमत {rate2}% घटती है। यदि इनके वर्तमान मान क्रमशः ₹{value1} और ₹{value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-326": {
-        "template": "{subjectA} में {rate1}% वृद्धि होती है, जबकि {subjectB} में {rate2}% कमी होती है। यदि वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} की बिक्री {rate1}% बढ़ती है जबकि {subjectB} की बिक्री {rate2}% घटती है। यदि इनके वर्तमान मान क्रमशः ₹{value1} और ₹{value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-327": {
-        "template": "{subjectA} में {rate1}% वृद्धि होती है, जबकि {subjectB} में {rate2}% कमी होती है। यदि वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} की उपस्थिति {rate1}% बढ़ती है जबकि {subjectB} की उपस्थिति {rate2}% घटती है। यदि इनके वर्तमान मान क्रमशः {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-328": {
-        "template": "{subjectA} में {rate1}% वृद्धि होती है, जबकि {subjectB} में {rate2}% कमी होती है। यदि वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} का स्टॉक {rate1}% बढ़ता है जबकि {subjectB} का स्टॉक {rate2}% घटता है। यदि इनके वर्तमान मान क्रमशः {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-329": {
-        "template": "{subjectA} में {rate1}% वृद्धि होती है, जबकि {subjectB} में {rate2}% कमी होती है। यदि वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} की यात्रियों की संख्या {rate1}% बढ़ती है जबकि {subjectB} की यात्रियों की संख्या {rate2}% घटती है। यदि इनके वर्तमान मान क्रमशः {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-330": {
-        "template": "{subjectA} में {rate1}% वृद्धि होती है, जबकि {subjectB} में {rate2}% कमी होती है। यदि वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} की बिजली की खपत {rate1}% बढ़ती है जबकि {subjectB} की बिजली की खपत {rate2}% घटती है। यदि इनके वर्तमान मान क्रमशः {value1} यूनिट और {value2} यूनिट हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-331": {
-        "template": "{subjectA} में {rate1}% कमी होती है, जबकि {subjectB} में {rate2}% वृद्धि होती है। यदि वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} का वेतन {rate1}% घटता है जबकि {subjectB} का वेतन {rate2}% बढ़ता है। यदि इनके वर्तमान मान क्रमशः ₹{value1} और ₹{value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-332": {
-        "template": "{subjectA} में {rate1}% कमी होती है, जबकि {subjectB} में {rate2}% वृद्धि होती है। यदि वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} के अंक {rate1}% घटते हैं जबकि {subjectB} के अंक {rate2}% बढ़ते हैं। यदि इनके वर्तमान मान क्रमशः {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-333": {
-        "template": "{subjectA} में {rate1}% कमी होती है, जबकि {subjectB} में {rate2}% वृद्धि होती है। यदि वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} की जनसंख्या {rate1}% घटती है जबकि {subjectB} की जनसंख्या {rate2}% बढ़ती है। यदि इनके वर्तमान मान क्रमशः {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-334": {
-        "template": "{subjectA} में {rate1}% कमी होती है, जबकि {subjectB} में {rate2}% वृद्धि होती है। यदि वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} का उत्पादन {rate1}% घटता है जबकि {subjectB} का उत्पादन {rate2}% बढ़ता है। यदि इनके वर्तमान मान क्रमशः {value1} इकाई और {value2} इकाई हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-335": {
-        "template": "{subjectA} में {rate1}% कमी होती है, जबकि {subjectB} में {rate2}% वृद्धि होती है। यदि वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} की कीमत {rate1}% घटती है जबकि {subjectB} की कीमत {rate2}% बढ़ती है। यदि इनके वर्तमान मान क्रमशः ₹{value1} और ₹{value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-336": {
-        "template": "{subjectA} में {rate1}% कमी होती है, जबकि {subjectB} में {rate2}% वृद्धि होती है। यदि वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} की बिक्री {rate1}% घटती है जबकि {subjectB} की बिक्री {rate2}% बढ़ती है। यदि इनके वर्तमान मान क्रमशः ₹{value1} और ₹{value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-337": {
-        "template": "{subjectA} में {rate1}% कमी होती है, जबकि {subjectB} में {rate2}% वृद्धि होती है। यदि वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} की उपस्थिति {rate1}% घटती है जबकि {subjectB} की उपस्थिति {rate2}% बढ़ती है। यदि इनके वर्तमान मान क्रमशः {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-338": {
-        "template": "{subjectA} में {rate1}% कमी होती है, जबकि {subjectB} में {rate2}% वृद्धि होती है। यदि वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} का स्टॉक {rate1}% घटता है जबकि {subjectB} का स्टॉक {rate2}% बढ़ता है। यदि इनके वर्तमान मान क्रमशः {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-339": {
-        "template": "{subjectA} में {rate1}% कमी होती है, जबकि {subjectB} में {rate2}% वृद्धि होती है। यदि वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} की यात्रियों की संख्या {rate1}% घटती है जबकि {subjectB} की यात्रियों की संख्या {rate2}% बढ़ती है। यदि इनके वर्तमान मान क्रमशः {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-340": {
-        "template": "{subjectA} में {rate1}% कमी होती है, जबकि {subjectB} में {rate2}% वृद्धि होती है। यदि वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "{subjectA} की बिजली की खपत {rate1}% घटती है जबकि {subjectB} की बिजली की खपत {rate2}% बढ़ती है। यदि इनके वर्तमान मान क्रमशः {value1} यूनिट और {value2} यूनिट हैं, तो अंतिम मानों की तुलना कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-341": {
-        "template": "{subjectA} में {rate1}% वृद्धि होती है और {subjectB} में {rate2}% वृद्धि होती है। यदि उनके वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "यदि {subjectA} का वेतन अभी ₹{value1} है और {rate1}% वृद्धि होती है, जबकि {subjectB} का वेतन अभी ₹{value2} है और {rate2}% वृद्धि होती है, तो किसका अंतिम वेतन अधिक है और कितना अधिक?",
         "difficulty": "Hard"
       },
       "PCT-QL-342": {
-        "template": "{subjectA} में {rate1}% कमी होती है और {subjectB} में {rate2}% कमी होती है। यदि उनके वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "यदि {subjectA} के अंक अभी {value1} हैं और {rate1}% कमी होती है, जबकि {subjectB} के अंक अभी {value2} हैं और {rate2}% कमी होती है, तो किसके अंतिम अंक अधिक हैं और कितना अधिक?",
         "difficulty": "Hard"
       },
       "PCT-QL-343": {
-        "template": "{subjectA} में {rate1}% वृद्धि होती है, जबकि {subjectB} में {rate2}% कमी होती है। यदि वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "यदि {subjectA} की जनसंख्या अभी {value1} है और {rate1}% वृद्धि होती है, जबकि {subjectB} की जनसंख्या अभी {value2} है और {rate2}% कमी होती है, तो किसकी अंतिम जनसंख्या अधिक है और कितना अधिक?",
         "difficulty": "Hard"
       },
       "PCT-QL-344": {
-        "template": "{subjectA} में {rate1}% कमी होती है, जबकि {subjectB} में {rate2}% वृद्धि होती है। यदि वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "यदि {subjectA} का उत्पादन अभी {value1} इकाई है और {rate1}% कमी होती है, जबकि {subjectB} का उत्पादन अभी {value2} इकाई है और {rate2}% वृद्धि होती है, तो किसका अंतिम उत्पादन अधिक है और कितना अधिक?",
         "difficulty": "Hard"
       },
       "PCT-QL-345": {
-        "template": "{subjectA} में {rate1}% वृद्धि होती है और {subjectB} में {rate2}% वृद्धि होती है। यदि उनके वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "यदि {subjectA} की कीमत अभी ₹{value1} है और {rate1}% वृद्धि होती है, जबकि {subjectB} की कीमत अभी ₹{value2} है और {rate2}% वृद्धि होती है, तो किसकी अंतिम कीमत अधिक है और कितना अधिक?",
         "difficulty": "Hard"
       },
       "PCT-QL-346": {
-        "template": "{subjectA} में {rate1}% कमी होती है और {subjectB} में {rate2}% कमी होती है। यदि उनके वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "यदि {subjectA} की बिक्री अभी ₹{value1} है और {rate1}% कमी होती है, जबकि {subjectB} की बिक्री अभी ₹{value2} है और {rate2}% कमी होती है, तो किसकी अंतिम बिक्री अधिक है और कितना अधिक?",
         "difficulty": "Hard"
       },
       "PCT-QL-347": {
-        "template": "{subjectA} में {rate1}% वृद्धि होती है, जबकि {subjectB} में {rate2}% कमी होती है। यदि वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "यदि {subjectA} की उपस्थिति अभी {value1} है और {rate1}% वृद्धि होती है, जबकि {subjectB} की उपस्थिति अभी {value2} है और {rate2}% कमी होती है, तो किसकी अंतिम उपस्थिति अधिक है और कितना अधिक?",
         "difficulty": "Hard"
       },
       "PCT-QL-348": {
-        "template": "{subjectA} में {rate1}% कमी होती है, जबकि {subjectB} में {rate2}% वृद्धि होती है। यदि वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "यदि {subjectA} का स्टॉक अभी {value1} है और {rate1}% कमी होती है, जबकि {subjectB} का स्टॉक अभी {value2} है और {rate2}% वृद्धि होती है, तो किसका अंतिम स्टॉक अधिक है और कितना अधिक?",
         "difficulty": "Hard"
       },
       "PCT-QL-349": {
-        "template": "{subjectA} में {rate1}% वृद्धि होती है और {subjectB} में {rate2}% वृद्धि होती है। यदि उनके वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "यदि {subjectA} की यात्रियों की संख्या अभी {value1} है और {rate1}% वृद्धि होती है, जबकि {subjectB} की यात्रियों की संख्या अभी {value2} है और {rate2}% वृद्धि होती है, तो किसकी अंतिम यात्रियों की संख्या अधिक है और कितना अधिक?",
         "difficulty": "Hard"
       },
       "PCT-QL-350": {
-        "template": "{subjectA} में {rate1}% कमी होती है और {subjectB} में {rate2}% कमी होती है। यदि उनके वर्तमान मान {value1} और {value2} हैं, तो अंतिम मानों की तुलना कीजिए।",
+        "template": "यदि {subjectA} की बिजली की खपत अभी {value1} यूनिट है और {rate1}% कमी होती है, जबकि {subjectB} की बिजली की खपत अभी {value2} यूनिट है और {rate2}% कमी होती है, तो किसकी अंतिम बिजली की खपत अधिक है और कितना अधिक?",
         "difficulty": "Hard"
       }
     }
@@ -1430,203 +1430,203 @@
   "PCT-CP-008": {
     "families": {
       "PCT-QL-351": {
-        "template": "{subjectA}, {subjectB} से {rate1}% अधिक है और {subjectB}, {subjectC} से {rate2}% कम है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} का वेतन {subjectB} के वेतन से {rate1}% अधिक है और {subjectB} का वेतन {subjectC} के वेतन से {rate2}% कम है। {subjectA} का वेतन {subjectC} के वेतन से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-352": {
-        "template": "{subjectA}, {subjectB} से {rate1}% अधिक है और {subjectB}, {subjectC} से {rate2}% कम है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} के अंक {subjectB} के अंकों से {rate1}% अधिक हैं और {subjectB} के अंक {subjectC} के अंकों से {rate2}% कम हैं। {subjectA} के अंक {subjectC} के अंकों से कितने प्रतिशत अधिक या कम हैं?",
         "difficulty": "Hard"
       },
       "PCT-QL-353": {
-        "template": "{subjectA}, {subjectB} से {rate1}% अधिक है और {subjectB}, {subjectC} से {rate2}% कम है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} की जनसंख्या {subjectB} की जनसंख्या से {rate1}% अधिक है और {subjectB} की जनसंख्या {subjectC} की जनसंख्या से {rate2}% कम है। {subjectA} की जनसंख्या {subjectC} की जनसंख्या से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-354": {
-        "template": "{subjectA}, {subjectB} से {rate1}% अधिक है और {subjectB}, {subjectC} से {rate2}% कम है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} का उत्पादन {subjectB} के उत्पादन से {rate1}% अधिक है और {subjectB} का उत्पादन {subjectC} के उत्पादन से {rate2}% कम है। {subjectA} का उत्पादन {subjectC} के उत्पादन से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-355": {
-        "template": "{subjectA}, {subjectB} से {rate1}% अधिक है और {subjectB}, {subjectC} से {rate2}% कम है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} की कीमत {subjectB} की कीमत से {rate1}% अधिक है और {subjectB} की कीमत {subjectC} की कीमत से {rate2}% कम है। {subjectA} की कीमत {subjectC} की कीमत से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-356": {
-        "template": "{subjectA}, {subjectB} से {rate1}% अधिक है और {subjectB}, {subjectC} से {rate2}% कम है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} की बिक्री {subjectB} की बिक्री से {rate1}% अधिक है और {subjectB} की बिक्री {subjectC} की बिक्री से {rate2}% कम है। {subjectA} की बिक्री {subjectC} की बिक्री से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-357": {
-        "template": "{subjectA}, {subjectB} से {rate1}% अधिक है और {subjectB}, {subjectC} से {rate2}% कम है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} की उपस्थिति {subjectB} की उपस्थिति से {rate1}% अधिक है और {subjectB} की उपस्थिति {subjectC} की उपस्थिति से {rate2}% कम है। {subjectA} की उपस्थिति {subjectC} की उपस्थिति से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-358": {
-        "template": "{subjectA}, {subjectB} से {rate1}% अधिक है और {subjectB}, {subjectC} से {rate2}% कम है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} का स्टॉक {subjectB} के स्टॉक से {rate1}% अधिक है और {subjectB} का स्टॉक {subjectC} के स्टॉक से {rate2}% कम है। {subjectA} का स्टॉक {subjectC} के स्टॉक से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-359": {
-        "template": "{subjectA}, {subjectB} से {rate1}% अधिक है और {subjectB}, {subjectC} से {rate2}% कम है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} की यात्रियों की संख्या {subjectB} की यात्रियों की संख्या से {rate1}% अधिक है और {subjectB} की यात्रियों की संख्या {subjectC} की यात्रियों की संख्या से {rate2}% कम है। {subjectA} की यात्रियों की संख्या {subjectC} की यात्रियों की संख्या से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-360": {
-        "template": "{subjectA}, {subjectB} से {rate1}% अधिक है और {subjectB}, {subjectC} से {rate2}% कम है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} की बिजली की खपत {subjectB} की बिजली की खपत से {rate1}% अधिक है और {subjectB} की बिजली की खपत {subjectC} की बिजली की खपत से {rate2}% कम है। {subjectA} की बिजली की खपत {subjectC} की बिजली की खपत से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-361": {
-        "template": "{subjectA}, {subjectB} से {rate1}% कम है और {subjectB}, {subjectC} से {rate2}% अधिक है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} का वेतन {subjectB} के वेतन से {rate1}% कम है और {subjectB} का वेतन {subjectC} के वेतन से {rate2}% अधिक है। {subjectA} का वेतन {subjectC} के वेतन से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-362": {
-        "template": "{subjectA}, {subjectB} से {rate1}% कम है और {subjectB}, {subjectC} से {rate2}% अधिक है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} के अंक {subjectB} के अंकों से {rate1}% कम हैं और {subjectB} के अंक {subjectC} के अंकों से {rate2}% अधिक हैं। {subjectA} के अंक {subjectC} के अंकों से कितने प्रतिशत अधिक या कम हैं?",
         "difficulty": "Hard"
       },
       "PCT-QL-363": {
-        "template": "{subjectA}, {subjectB} से {rate1}% कम है और {subjectB}, {subjectC} से {rate2}% अधिक है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} की जनसंख्या {subjectB} की जनसंख्या से {rate1}% कम है और {subjectB} की जनसंख्या {subjectC} की जनसंख्या से {rate2}% अधिक है। {subjectA} की जनसंख्या {subjectC} की जनसंख्या से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-364": {
-        "template": "{subjectA}, {subjectB} से {rate1}% कम है और {subjectB}, {subjectC} से {rate2}% अधिक है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} का उत्पादन {subjectB} के उत्पादन से {rate1}% कम है और {subjectB} का उत्पादन {subjectC} के उत्पादन से {rate2}% अधिक है। {subjectA} का उत्पादन {subjectC} के उत्पादन से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-365": {
-        "template": "{subjectA}, {subjectB} से {rate1}% कम है और {subjectB}, {subjectC} से {rate2}% अधिक है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} की कीमत {subjectB} की कीमत से {rate1}% कम है और {subjectB} की कीमत {subjectC} की कीमत से {rate2}% अधिक है। {subjectA} की कीमत {subjectC} की कीमत से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-366": {
-        "template": "{subjectA}, {subjectB} से {rate1}% कम है और {subjectB}, {subjectC} से {rate2}% अधिक है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} की बिक्री {subjectB} की बिक्री से {rate1}% कम है और {subjectB} की बिक्री {subjectC} की बिक्री से {rate2}% अधिक है। {subjectA} की बिक्री {subjectC} की बिक्री से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-367": {
-        "template": "{subjectA}, {subjectB} से {rate1}% कम है और {subjectB}, {subjectC} से {rate2}% अधिक है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} की उपस्थिति {subjectB} की उपस्थिति से {rate1}% कम है और {subjectB} की उपस्थिति {subjectC} की उपस्थिति से {rate2}% अधिक है। {subjectA} की उपस्थिति {subjectC} की उपस्थिति से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-368": {
-        "template": "{subjectA}, {subjectB} से {rate1}% कम है और {subjectB}, {subjectC} से {rate2}% अधिक है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} का स्टॉक {subjectB} के स्टॉक से {rate1}% कम है और {subjectB} का स्टॉक {subjectC} के स्टॉक से {rate2}% अधिक है। {subjectA} का स्टॉक {subjectC} के स्टॉक से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-369": {
-        "template": "{subjectA}, {subjectB} से {rate1}% कम है और {subjectB}, {subjectC} से {rate2}% अधिक है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} की यात्रियों की संख्या {subjectB} की यात्रियों की संख्या से {rate1}% कम है और {subjectB} की यात्रियों की संख्या {subjectC} की यात्रियों की संख्या से {rate2}% अधिक है। {subjectA} की यात्रियों की संख्या {subjectC} की यात्रियों की संख्या से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-370": {
-        "template": "{subjectA}, {subjectB} से {rate1}% कम है और {subjectB}, {subjectC} से {rate2}% अधिक है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} की बिजली की खपत {subjectB} की बिजली की खपत से {rate1}% कम है और {subjectB} की बिजली की खपत {subjectC} की बिजली की खपत से {rate2}% अधिक है। {subjectA} की बिजली की खपत {subjectC} की बिजली की खपत से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-371": {
-        "template": "{subjectA}, {subjectB} से {rate1}% अधिक है और {subjectB}, {subjectC} से {rate2}% अधिक है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} का वेतन {subjectB} के वेतन से {rate1}% अधिक है और {subjectB} का वेतन {subjectC} के वेतन से {rate2}% अधिक है। {subjectA} का वेतन {subjectC} के वेतन से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-372": {
-        "template": "{subjectA}, {subjectB} से {rate1}% अधिक है और {subjectB}, {subjectC} से {rate2}% अधिक है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} के अंक {subjectB} के अंकों से {rate1}% अधिक हैं और {subjectB} के अंक {subjectC} के अंकों से {rate2}% अधिक हैं। {subjectA} के अंक {subjectC} के अंकों से कितने प्रतिशत अधिक या कम हैं?",
         "difficulty": "Hard"
       },
       "PCT-QL-373": {
-        "template": "{subjectA}, {subjectB} से {rate1}% अधिक है और {subjectB}, {subjectC} से {rate2}% अधिक है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} की जनसंख्या {subjectB} की जनसंख्या से {rate1}% अधिक है और {subjectB} की जनसंख्या {subjectC} की जनसंख्या से {rate2}% अधिक है। {subjectA} की जनसंख्या {subjectC} की जनसंख्या से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-374": {
-        "template": "{subjectA}, {subjectB} से {rate1}% अधिक है और {subjectB}, {subjectC} से {rate2}% अधिक है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} का उत्पादन {subjectB} के उत्पादन से {rate1}% अधिक है और {subjectB} का उत्पादन {subjectC} के उत्पादन से {rate2}% अधिक है। {subjectA} का उत्पादन {subjectC} के उत्पादन से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-375": {
-        "template": "{subjectA}, {subjectB} से {rate1}% अधिक है और {subjectB}, {subjectC} से {rate2}% अधिक है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} की कीमत {subjectB} की कीमत से {rate1}% अधिक है और {subjectB} की कीमत {subjectC} की कीमत से {rate2}% अधिक है। {subjectA} की कीमत {subjectC} की कीमत से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-376": {
-        "template": "{subjectA}, {subjectB} से {rate1}% अधिक है और {subjectB}, {subjectC} से {rate2}% अधिक है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} की बिक्री {subjectB} की बिक्री से {rate1}% अधिक है और {subjectB} की बिक्री {subjectC} की बिक्री से {rate2}% अधिक है। {subjectA} की बिक्री {subjectC} की बिक्री से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-377": {
-        "template": "{subjectA}, {subjectB} से {rate1}% अधिक है और {subjectB}, {subjectC} से {rate2}% अधिक है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} की उपस्थिति {subjectB} की उपस्थिति से {rate1}% अधिक है और {subjectB} की उपस्थिति {subjectC} की उपस्थिति से {rate2}% अधिक है। {subjectA} की उपस्थिति {subjectC} की उपस्थिति से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-378": {
-        "template": "{subjectA}, {subjectB} से {rate1}% अधिक है और {subjectB}, {subjectC} से {rate2}% अधिक है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} का स्टॉक {subjectB} के स्टॉक से {rate1}% अधिक है और {subjectB} का स्टॉक {subjectC} के स्टॉक से {rate2}% अधिक है। {subjectA} का स्टॉक {subjectC} के स्टॉक से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-379": {
-        "template": "{subjectA}, {subjectB} से {rate1}% अधिक है और {subjectB}, {subjectC} से {rate2}% अधिक है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} की यात्रियों की संख्या {subjectB} की यात्रियों की संख्या से {rate1}% अधिक है और {subjectB} की यात्रियों की संख्या {subjectC} की यात्रियों की संख्या से {rate2}% अधिक है। {subjectA} की यात्रियों की संख्या {subjectC} की यात्रियों की संख्या से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-380": {
-        "template": "{subjectA}, {subjectB} से {rate1}% अधिक है और {subjectB}, {subjectC} से {rate2}% अधिक है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} की बिजली की खपत {subjectB} की बिजली की खपत से {rate1}% अधिक है और {subjectB} की बिजली की खपत {subjectC} की बिजली की खपत से {rate2}% अधिक है। {subjectA} की बिजली की खपत {subjectC} की बिजली की खपत से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-381": {
-        "template": "{subjectA}, {subjectB} से {rate1}% कम है और {subjectB}, {subjectC} से {rate2}% कम है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} का वेतन {subjectB} के वेतन से {rate1}% कम है और {subjectB} का वेतन {subjectC} के वेतन से {rate2}% कम है। {subjectA} का वेतन {subjectC} के वेतन से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-382": {
-        "template": "{subjectA}, {subjectB} से {rate1}% कम है और {subjectB}, {subjectC} से {rate2}% कम है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} के अंक {subjectB} के अंकों से {rate1}% कम हैं और {subjectB} के अंक {subjectC} के अंकों से {rate2}% कम हैं। {subjectA} के अंक {subjectC} के अंकों से कितने प्रतिशत अधिक या कम हैं?",
         "difficulty": "Hard"
       },
       "PCT-QL-383": {
-        "template": "{subjectA}, {subjectB} से {rate1}% कम है और {subjectB}, {subjectC} से {rate2}% कम है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} की जनसंख्या {subjectB} की जनसंख्या से {rate1}% कम है और {subjectB} की जनसंख्या {subjectC} की जनसंख्या से {rate2}% कम है। {subjectA} की जनसंख्या {subjectC} की जनसंख्या से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-384": {
-        "template": "{subjectA}, {subjectB} से {rate1}% कम है और {subjectB}, {subjectC} से {rate2}% कम है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} का उत्पादन {subjectB} के उत्पादन से {rate1}% कम है और {subjectB} का उत्पादन {subjectC} के उत्पादन से {rate2}% कम है। {subjectA} का उत्पादन {subjectC} के उत्पादन से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-385": {
-        "template": "{subjectA}, {subjectB} से {rate1}% कम है और {subjectB}, {subjectC} से {rate2}% कम है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} की कीमत {subjectB} की कीमत से {rate1}% कम है और {subjectB} की कीमत {subjectC} की कीमत से {rate2}% कम है। {subjectA} की कीमत {subjectC} की कीमत से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-386": {
-        "template": "{subjectA}, {subjectB} से {rate1}% कम है और {subjectB}, {subjectC} से {rate2}% कम है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} की बिक्री {subjectB} की बिक्री से {rate1}% कम है और {subjectB} की बिक्री {subjectC} की बिक्री से {rate2}% कम है। {subjectA} की बिक्री {subjectC} की बिक्री से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-387": {
-        "template": "{subjectA}, {subjectB} से {rate1}% कम है और {subjectB}, {subjectC} से {rate2}% कम है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} की उपस्थिति {subjectB} की उपस्थिति से {rate1}% कम है और {subjectB} की उपस्थिति {subjectC} की उपस्थिति से {rate2}% कम है। {subjectA} की उपस्थिति {subjectC} की उपस्थिति से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-388": {
-        "template": "{subjectA}, {subjectB} से {rate1}% कम है और {subjectB}, {subjectC} से {rate2}% कम है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} का स्टॉक {subjectB} के स्टॉक से {rate1}% कम है और {subjectB} का स्टॉक {subjectC} के स्टॉक से {rate2}% कम है। {subjectA} का स्टॉक {subjectC} के स्टॉक से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-389": {
-        "template": "{subjectA}, {subjectB} से {rate1}% कम है और {subjectB}, {subjectC} से {rate2}% कम है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} की यात्रियों की संख्या {subjectB} की यात्रियों की संख्या से {rate1}% कम है और {subjectB} की यात्रियों की संख्या {subjectC} की यात्रियों की संख्या से {rate2}% कम है। {subjectA} की यात्रियों की संख्या {subjectC} की यात्रियों की संख्या से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-390": {
-        "template": "{subjectA}, {subjectB} से {rate1}% कम है और {subjectB}, {subjectC} से {rate2}% कम है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "{subjectA} की बिजली की खपत {subjectB} की बिजली की खपत से {rate1}% कम है और {subjectB} की बिजली की खपत {subjectC} की बिजली की खपत से {rate2}% कम है। {subjectA} की बिजली की खपत {subjectC} की बिजली की खपत से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-391": {
-        "template": "{subjectA}, {subjectB} से {rate1}% अधिक है और {subjectB}, {subjectC} से {rate2}% कम है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "वेतन-सूची के अनुसार, {subjectA} का वेतन {subjectB} के वेतन से {rate1}% अधिक है और {subjectB} का वेतन {subjectC} के वेतन से {rate2}% कम है। {subjectA} का वेतन {subjectC} के वेतन से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-392": {
-        "template": "{subjectA}, {subjectB} से {rate1}% कम है और {subjectB}, {subjectC} से {rate2}% अधिक है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "अंक-सारांश के अनुसार, {subjectA} के अंक {subjectB} के अंकों से {rate1}% कम हैं और {subjectB} के अंक {subjectC} के अंकों से {rate2}% अधिक हैं। {subjectA} के अंक {subjectC} के अंकों से कितने प्रतिशत अधिक या कम हैं?",
         "difficulty": "Hard"
       },
       "PCT-QL-393": {
-        "template": "{subjectA}, {subjectB} से {rate1}% अधिक है और {subjectB}, {subjectC} से {rate2}% अधिक है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "नगर के रिकॉर्ड के अनुसार, {subjectA} की जनसंख्या {subjectB} की जनसंख्या से {rate1}% अधिक है और {subjectB} की जनसंख्या {subjectC} की जनसंख्या से {rate2}% अधिक है। {subjectA} की जनसंख्या {subjectC} की जनसंख्या से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-394": {
-        "template": "{subjectA}, {subjectB} से {rate1}% कम है और {subjectB}, {subjectC} से {rate2}% कम है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "उत्पादन रिपोर्ट के अनुसार, {subjectA} का उत्पादन {subjectB} के उत्पादन से {rate1}% कम है और {subjectB} का उत्पादन {subjectC} के उत्पादन से {rate2}% कम है। {subjectA} का उत्पादन {subjectC} के उत्पादन से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-395": {
-        "template": "{subjectA}, {subjectB} से {rate1}% अधिक है और {subjectB}, {subjectC} से {rate2}% कम है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "मूल्य-सूची के अनुसार, {subjectA} की कीमत {subjectB} की कीमत से {rate1}% अधिक है और {subjectB} की कीमत {subjectC} की कीमत से {rate2}% कम है। {subjectA} की कीमत {subjectC} की कीमत से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-396": {
-        "template": "{subjectA}, {subjectB} से {rate1}% कम है और {subjectB}, {subjectC} से {rate2}% अधिक है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "बिक्री नोट के अनुसार, {subjectA} की बिक्री {subjectB} की बिक्री से {rate1}% कम है और {subjectB} की बिक्री {subjectC} की बिक्री से {rate2}% अधिक है। {subjectA} की बिक्री {subjectC} की बिक्री से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-397": {
-        "template": "{subjectA}, {subjectB} से {rate1}% अधिक है और {subjectB}, {subjectC} से {rate2}% अधिक है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "उपस्थिति रिकॉर्ड के अनुसार, {subjectA} की उपस्थिति {subjectB} की उपस्थिति से {rate1}% अधिक है और {subjectB} की उपस्थिति {subjectC} की उपस्थिति से {rate2}% अधिक है। {subjectA} की उपस्थिति {subjectC} की उपस्थिति से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-398": {
-        "template": "{subjectA}, {subjectB} से {rate1}% कम है और {subjectB}, {subjectC} से {rate2}% कम है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "स्टॉक विवरण के अनुसार, {subjectA} का स्टॉक {subjectB} के स्टॉक से {rate1}% कम है और {subjectB} का स्टॉक {subjectC} के स्टॉक से {rate2}% कम है। {subjectA} का स्टॉक {subjectC} के स्टॉक से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-399": {
-        "template": "{subjectA}, {subjectB} से {rate1}% अधिक है और {subjectB}, {subjectC} से {rate2}% कम है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "परिवहन सारांश के अनुसार, {subjectA} की यात्रियों की संख्या {subjectB} की यात्रियों की संख्या से {rate1}% अधिक है और {subjectB} की यात्रियों की संख्या {subjectC} की यात्रियों की संख्या से {rate2}% कम है। {subjectA} की यात्रियों की संख्या {subjectC} की यात्रियों की संख्या से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       },
       "PCT-QL-400": {
-        "template": "{subjectA}, {subjectB} से {rate1}% कम है और {subjectB}, {subjectC} से {rate2}% अधिक है। {subjectA}, {subjectC} से कितने प्रतिशत अधिक या कम है।",
+        "template": "बिजली रिकॉर्ड के अनुसार, {subjectA} की बिजली की खपत {subjectB} की बिजली की खपत से {rate1}% कम है और {subjectB} की बिजली की खपत {subjectC} की बिजली की खपत से {rate2}% अधिक है। {subjectA} की बिजली की खपत {subjectC} की बिजली की खपत से कितने प्रतिशत अधिक या कम है?",
         "difficulty": "Hard"
       }
     }
@@ -1634,203 +1634,203 @@
   "PCT-CP-009": {
     "families": {
       "PCT-QL-401": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि ज्ञात कीजिए।",
+        "template": "किसी विद्यालय का उत्तीर्ण प्रतिशत {oldRate}% से बढ़कर {newRate}% हो जाता है। प्रतिशत-बिंदु वृद्धि ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-402": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि ज्ञात कीजिए।",
+        "template": "किसी कक्षा का उपस्थिति प्रतिशत {oldRate}% से बढ़कर {newRate}% हो जाता है। प्रतिशत-बिंदु वृद्धि ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-403": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि ज्ञात कीजिए।",
+        "template": "किसी कस्बे की साक्षरता दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-404": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि ज्ञात कीजिए।",
+        "template": "भर्ती बोर्ड की चयन दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-405": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि ज्ञात कीजिए।",
+        "template": "प्रशिक्षण बैच की सफलता दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-406": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि ज्ञात कीजिए।",
+        "template": "कारखाने का दोष प्रतिशत {oldRate}% से बढ़कर {newRate}% हो जाता है। प्रतिशत-बिंदु वृद्धि ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-407": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि ज्ञात कीजिए।",
+        "template": "किसी कंपनी की बाज़ार हिस्सेदारी {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-408": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि ज्ञात कीजिए।",
+        "template": "होटल की अधिभोग दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-409": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि ज्ञात कीजिए।",
+        "template": "मतदान प्रतिशत {oldRate}% से बढ़कर {newRate}% हो जाता है। प्रतिशत-बिंदु वृद्धि ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-410": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि ज्ञात कीजिए।",
+        "template": "अनुमोदन दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-411": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। पुरानी दर के सापेक्ष प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "किसी विद्यालय का उत्तीर्ण प्रतिशत {oldRate}% से बढ़कर {newRate}% हो जाता है। पुरानी दर के सापेक्ष प्रतिशत वृद्धि ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-412": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। पुरानी दर के सापेक्ष प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "किसी कक्षा का उपस्थिति प्रतिशत {oldRate}% से बढ़कर {newRate}% हो जाता है। पुरानी दर के सापेक्ष प्रतिशत वृद्धि ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-413": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। पुरानी दर के सापेक्ष प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "किसी कस्बे की साक्षरता दर {oldRate}% से बढ़कर {newRate}% हो जाती है। पुरानी दर के सापेक्ष प्रतिशत वृद्धि ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-414": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। पुरानी दर के सापेक्ष प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "भर्ती बोर्ड की चयन दर {oldRate}% से बढ़कर {newRate}% हो जाती है। पुरानी दर के सापेक्ष प्रतिशत वृद्धि ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-415": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। पुरानी दर के सापेक्ष प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "प्रशिक्षण बैच की सफलता दर {oldRate}% से बढ़कर {newRate}% हो जाती है। पुरानी दर के सापेक्ष प्रतिशत वृद्धि ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-416": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। पुरानी दर के सापेक्ष प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "कारखाने का दोष प्रतिशत {oldRate}% से बढ़कर {newRate}% हो जाता है। पुरानी दर के सापेक्ष प्रतिशत वृद्धि ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-417": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। पुरानी दर के सापेक्ष प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "किसी कंपनी की बाज़ार हिस्सेदारी {oldRate}% से बढ़कर {newRate}% हो जाती है। पुरानी दर के सापेक्ष प्रतिशत वृद्धि ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-418": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। पुरानी दर के सापेक्ष प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "होटल की अधिभोग दर {oldRate}% से बढ़कर {newRate}% हो जाती है। पुरानी दर के सापेक्ष प्रतिशत वृद्धि ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-419": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। पुरानी दर के सापेक्ष प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "मतदान प्रतिशत {oldRate}% से बढ़कर {newRate}% हो जाता है। पुरानी दर के सापेक्ष प्रतिशत वृद्धि ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-420": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। पुरानी दर के सापेक्ष प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "अनुमोदन दर {oldRate}% से बढ़कर {newRate}% हो जाती है। पुरानी दर के सापेक्ष प्रतिशत वृद्धि ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-421": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि और सापेक्ष प्रतिशत परिवर्तन दोनों ज्ञात कीजिए।",
+        "template": "किसी विद्यालय का उत्तीर्ण प्रतिशत {oldRate}% से बढ़कर {newRate}% हो जाता है। प्रतिशत-बिंदु वृद्धि और सापेक्ष प्रतिशत वृद्धि दोनों बताइए।",
         "difficulty": "Hard"
       },
       "PCT-QL-422": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि और सापेक्ष प्रतिशत परिवर्तन दोनों ज्ञात कीजिए।",
+        "template": "किसी कक्षा का उपस्थिति प्रतिशत {oldRate}% से बढ़कर {newRate}% हो जाता है। प्रतिशत-बिंदु वृद्धि और सापेक्ष प्रतिशत वृद्धि दोनों बताइए।",
         "difficulty": "Hard"
       },
       "PCT-QL-423": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि और सापेक्ष प्रतिशत परिवर्तन दोनों ज्ञात कीजिए।",
+        "template": "किसी कस्बे की साक्षरता दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि और सापेक्ष प्रतिशत वृद्धि दोनों बताइए।",
         "difficulty": "Hard"
       },
       "PCT-QL-424": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि और सापेक्ष प्रतिशत परिवर्तन दोनों ज्ञात कीजिए।",
+        "template": "भर्ती बोर्ड की चयन दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि और सापेक्ष प्रतिशत वृद्धि दोनों बताइए।",
         "difficulty": "Hard"
       },
       "PCT-QL-425": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि और सापेक्ष प्रतिशत परिवर्तन दोनों ज्ञात कीजिए।",
+        "template": "प्रशिक्षण बैच की सफलता दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि और सापेक्ष प्रतिशत वृद्धि दोनों बताइए।",
         "difficulty": "Hard"
       },
       "PCT-QL-426": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि और सापेक्ष प्रतिशत परिवर्तन दोनों ज्ञात कीजिए।",
+        "template": "कारखाने का दोष प्रतिशत {oldRate}% से बढ़कर {newRate}% हो जाता है। प्रतिशत-बिंदु वृद्धि और सापेक्ष प्रतिशत वृद्धि दोनों बताइए।",
         "difficulty": "Hard"
       },
       "PCT-QL-427": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि और सापेक्ष प्रतिशत परिवर्तन दोनों ज्ञात कीजिए।",
+        "template": "किसी कंपनी की बाज़ार हिस्सेदारी {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि और सापेक्ष प्रतिशत वृद्धि दोनों बताइए।",
         "difficulty": "Hard"
       },
       "PCT-QL-428": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि और सापेक्ष प्रतिशत परिवर्तन दोनों ज्ञात कीजिए।",
+        "template": "होटल की अधिभोग दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि और सापेक्ष प्रतिशत वृद्धि दोनों बताइए।",
         "difficulty": "Hard"
       },
       "PCT-QL-429": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि और सापेक्ष प्रतिशत परिवर्तन दोनों ज्ञात कीजिए।",
+        "template": "मतदान प्रतिशत {oldRate}% से बढ़कर {newRate}% हो जाता है। प्रतिशत-बिंदु वृद्धि और सापेक्ष प्रतिशत वृद्धि दोनों बताइए।",
         "difficulty": "Hard"
       },
       "PCT-QL-430": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि और सापेक्ष प्रतिशत परिवर्तन दोनों ज्ञात कीजिए।",
+        "template": "अनुमोदन दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि और सापेक्ष प्रतिशत वृद्धि दोनों बताइए।",
         "difficulty": "Hard"
       },
       "PCT-QL-431": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि ज्ञात कीजिए।",
+        "template": "किसी विद्यालय का उत्तीर्ण प्रतिशत {oldRate}% से बढ़कर {newRate}% हो जाता है। प्रतिशत-बिंदुओं में कितनी वृद्धि हुई?",
         "difficulty": "Hard"
       },
       "PCT-QL-432": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि ज्ञात कीजिए।",
+        "template": "किसी कक्षा का उपस्थिति प्रतिशत {oldRate}% से बढ़कर {newRate}% हो जाता है। प्रतिशत-बिंदुओं में कितनी वृद्धि हुई?",
         "difficulty": "Hard"
       },
       "PCT-QL-433": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि ज्ञात कीजिए।",
+        "template": "किसी कस्बे की साक्षरता दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदुओं में कितनी वृद्धि हुई?",
         "difficulty": "Hard"
       },
       "PCT-QL-434": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि ज्ञात कीजिए।",
+        "template": "भर्ती बोर्ड की चयन दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदुओं में कितनी वृद्धि हुई?",
         "difficulty": "Hard"
       },
       "PCT-QL-435": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि ज्ञात कीजिए।",
+        "template": "प्रशिक्षण बैच की सफलता दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदुओं में कितनी वृद्धि हुई?",
         "difficulty": "Hard"
       },
       "PCT-QL-436": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि ज्ञात कीजिए।",
+        "template": "कारखाने का दोष प्रतिशत {oldRate}% से बढ़कर {newRate}% हो जाता है। प्रतिशत-बिंदुओं में कितनी वृद्धि हुई?",
         "difficulty": "Hard"
       },
       "PCT-QL-437": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि ज्ञात कीजिए।",
+        "template": "किसी कंपनी की बाज़ार हिस्सेदारी {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदुओं में कितनी वृद्धि हुई?",
         "difficulty": "Hard"
       },
       "PCT-QL-438": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि ज्ञात कीजिए।",
+        "template": "होटल की अधिभोग दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदुओं में कितनी वृद्धि हुई?",
         "difficulty": "Hard"
       },
       "PCT-QL-439": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि ज्ञात कीजिए।",
+        "template": "मतदान प्रतिशत {oldRate}% से बढ़कर {newRate}% हो जाता है। प्रतिशत-बिंदुओं में कितनी वृद्धि हुई?",
         "difficulty": "Hard"
       },
       "PCT-QL-440": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि ज्ञात कीजिए।",
+        "template": "अनुमोदन दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदुओं में कितनी वृद्धि हुई?",
         "difficulty": "Hard"
       },
       "PCT-QL-441": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। पुरानी दर के सापेक्ष प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "किसी विद्यालय का उत्तीर्ण प्रतिशत {oldRate}% से बढ़कर {newRate}% हो जाता है। पुरानी दर के सापेक्ष प्रतिशत वृद्धि ज्ञात कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-442": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि और सापेक्ष प्रतिशत परिवर्तन दोनों ज्ञात कीजिए।",
+        "template": "किसी कक्षा का उपस्थिति प्रतिशत {oldRate}% से बढ़कर {newRate}% हो जाता है। प्रतिशत-बिंदु वृद्धि और सापेक्ष प्रतिशत वृद्धि दोनों बताइए।",
         "difficulty": "Hard"
       },
       "PCT-QL-443": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। पुरानी दर के सापेक्ष प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "किसी कस्बे की साक्षरता दर {oldRate}% से बढ़कर {newRate}% हो जाती है। पुरानी दर के सापेक्ष प्रतिशत वृद्धि ज्ञात कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-444": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि और सापेक्ष प्रतिशत परिवर्तन दोनों ज्ञात कीजिए।",
+        "template": "भर्ती बोर्ड की चयन दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि और सापेक्ष प्रतिशत वृद्धि दोनों बताइए।",
         "difficulty": "Hard"
       },
       "PCT-QL-445": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। पुरानी दर के सापेक्ष प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "प्रशिक्षण बैच की सफलता दर {oldRate}% से बढ़कर {newRate}% हो जाती है। पुरानी दर के सापेक्ष प्रतिशत वृद्धि ज्ञात कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-446": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि और सापेक्ष प्रतिशत परिवर्तन दोनों ज्ञात कीजिए।",
+        "template": "कारखाने का दोष प्रतिशत {oldRate}% से बढ़कर {newRate}% हो जाता है। प्रतिशत-बिंदु वृद्धि और सापेक्ष प्रतिशत वृद्धि दोनों बताइए।",
         "difficulty": "Hard"
       },
       "PCT-QL-447": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। पुरानी दर के सापेक्ष प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "किसी कंपनी की बाज़ार हिस्सेदारी {oldRate}% से बढ़कर {newRate}% हो जाती है। पुरानी दर के सापेक्ष प्रतिशत वृद्धि ज्ञात कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-448": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि और सापेक्ष प्रतिशत परिवर्तन दोनों ज्ञात कीजिए।",
+        "template": "होटल की अधिभोग दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि और सापेक्ष प्रतिशत वृद्धि दोनों बताइए।",
         "difficulty": "Hard"
       },
       "PCT-QL-449": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। पुरानी दर के सापेक्ष प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "मतदान प्रतिशत {oldRate}% से बढ़कर {newRate}% हो जाता है। पुरानी दर के सापेक्ष प्रतिशत वृद्धि ज्ञात कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-450": {
-        "template": "प्रतिशत दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि और सापेक्ष प्रतिशत परिवर्तन दोनों ज्ञात कीजिए।",
+        "template": "अनुमोदन दर {oldRate}% से बढ़कर {newRate}% हो जाती है। प्रतिशत-बिंदु वृद्धि और सापेक्ष प्रतिशत वृद्धि दोनों बताइए।",
         "difficulty": "Hard"
       }
     }
@@ -1838,203 +1838,203 @@
   "PCT-CP-010": {
     "families": {
       "PCT-QL-451": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। वास्तविक मान किसका अधिक है।",
+        "template": "{subjectA} की कमाई ₹{baseValue1} का {rate1}% है, जबकि {subjectB} की कमाई ₹{baseValue2} का {rate2}% है। किसकी वास्तविक कमाई अधिक है, और कितना अधिक?",
         "difficulty": "Medium"
       },
       "PCT-QL-452": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। वास्तविक मान किसका अधिक है।",
+        "template": "{subjectA} के अंक {baseValue1} अंकों के {rate1}% हैं, जबकि {subjectB} के अंक {baseValue2} अंकों के {rate2}% हैं। किसके वास्तविक अंक अधिक हैं, और कितना अधिक?",
         "difficulty": "Medium"
       },
       "PCT-QL-453": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। वास्तविक मान किसका अधिक है।",
+        "template": "{subjectA} में {baseValue1} लोगों में से {rate1}% साक्षर हैं, जबकि {subjectB} में {baseValue2} लोगों में से {rate2}% साक्षर हैं। किसकी वास्तविक साक्षर लोगों की संख्या अधिक है, और कितना अधिक?",
         "difficulty": "Medium"
       },
       "PCT-QL-454": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। वास्तविक मान किसका अधिक है।",
+        "template": "{subjectA} का उत्पादन {baseValue1} इकाइयों का {rate1}% है, जबकि {subjectB} का उत्पादन {baseValue2} इकाइयों का {rate2}% है। किसका वास्तविक उत्पादन अधिक है, और कितना अधिक?",
         "difficulty": "Medium"
       },
       "PCT-QL-455": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। वास्तविक मान किसका अधिक है।",
+        "template": "{subjectA} की बिक्री-कीमत ₹{baseValue1} का {rate1}% है, जबकि {subjectB} की बिक्री-कीमत ₹{baseValue2} का {rate2}% है। किसकी वास्तविक बिक्री-कीमत अधिक है, और कितना अधिक?",
         "difficulty": "Medium"
       },
       "PCT-QL-456": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। वास्तविक मान किसका अधिक है।",
+        "template": "{subjectA} की बिक्री ₹{baseValue1} का {rate1}% है, जबकि {subjectB} की बिक्री ₹{baseValue2} का {rate2}% है। वास्तविक बिक्री की तुलना कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-457": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। वास्तविक मान किसका अधिक है।",
+        "template": "{subjectA} में {baseValue1} विद्यार्थियों में से {rate1}% उपस्थित थे, जबकि {subjectB} में {baseValue2} विद्यार्थियों में से {rate2}% उपस्थित थे। किसकी वास्तविक उपस्थिति अधिक है, और कितना अधिक?",
         "difficulty": "Medium"
       },
       "PCT-QL-458": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। वास्तविक मान किसका अधिक है।",
+        "template": "{subjectA} की बिक्री {baseValue1} वस्तुओं का {rate1}% है, जबकि {subjectB} की बिक्री {baseValue2} वस्तुओं का {rate2}% है। वास्तविक बिकी वस्तुओं की संख्या की तुलना कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-459": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। वास्तविक मान किसका अधिक है।",
+        "template": "{subjectA} पर {baseValue1} यात्रियों में से {rate1}% ने यात्रा की, जबकि {subjectB} पर {baseValue2} यात्रियों में से {rate2}% ने यात्रा की। किसकी वास्तविक यात्रियों की संख्या अधिक है, और कितना अधिक?",
         "difficulty": "Medium"
       },
       "PCT-QL-460": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। वास्तविक मान किसका अधिक है।",
+        "template": "{subjectA} की खपत {baseValue1} यूनिट का {rate1}% है, जबकि {subjectB} की खपत {baseValue2} यूनिट का {rate2}% है। किसकी वास्तविक खपत अधिक है, और कितना अधिक?",
         "difficulty": "Medium"
       },
       "PCT-QL-461": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। दोनों वास्तविक मानों का अंतर ज्ञात कीजिए।",
+        "template": "{subjectA} की कमाई ₹{baseValue1} का {rate1}% है, जबकि {subjectB} की कमाई ₹{baseValue2} का {rate2}% है। दोनों की वास्तविक कमाई का अंतर ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-462": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। दोनों वास्तविक मानों का अंतर ज्ञात कीजिए।",
+        "template": "{subjectA} के अंक {baseValue1} अंकों के {rate1}% हैं, जबकि {subjectB} के अंक {baseValue2} अंकों के {rate2}% हैं। किसके वास्तविक अंक अधिक हैं, और कितना अधिक?",
         "difficulty": "Medium"
       },
       "PCT-QL-463": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। दोनों वास्तविक मानों का अंतर ज्ञात कीजिए।",
+        "template": "{subjectA} में {baseValue1} लोगों में से {rate1}% साक्षर हैं, जबकि {subjectB} में {baseValue2} लोगों में से {rate2}% साक्षर हैं। दोनों की वास्तविक साक्षर लोगों की संख्या का अंतर ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-464": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। दोनों वास्तविक मानों का अंतर ज्ञात कीजिए।",
+        "template": "{subjectA} का उत्पादन {baseValue1} इकाइयों का {rate1}% है, जबकि {subjectB} का उत्पादन {baseValue2} इकाइयों का {rate2}% है। किसका वास्तविक उत्पादन अधिक है, और कितना अधिक?",
         "difficulty": "Medium"
       },
       "PCT-QL-465": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। दोनों वास्तविक मानों का अंतर ज्ञात कीजिए।",
+        "template": "{subjectA} की बिक्री-कीमत ₹{baseValue1} का {rate1}% है, जबकि {subjectB} की बिक्री-कीमत ₹{baseValue2} का {rate2}% है। दोनों की वास्तविक बिक्री-कीमत का अंतर ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-466": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। दोनों वास्तविक मानों का अंतर ज्ञात कीजिए।",
+        "template": "{subjectA} की बिक्री ₹{baseValue1} का {rate1}% है, जबकि {subjectB} की बिक्री ₹{baseValue2} का {rate2}% है। किसकी वास्तविक बिक्री अधिक है, और कितना अधिक?",
         "difficulty": "Medium"
       },
       "PCT-QL-467": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। दोनों वास्तविक मानों का अंतर ज्ञात कीजिए।",
+        "template": "{subjectA} में {baseValue1} विद्यार्थियों में से {rate1}% उपस्थित थे, जबकि {subjectB} में {baseValue2} विद्यार्थियों में से {rate2}% उपस्थित थे। दोनों की वास्तविक उपस्थिति का अंतर ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-468": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। दोनों वास्तविक मानों का अंतर ज्ञात कीजिए।",
+        "template": "{subjectA} की बिक्री {baseValue1} वस्तुओं का {rate1}% है, जबकि {subjectB} की बिक्री {baseValue2} वस्तुओं का {rate2}% है। किसकी वास्तविक बिकी वस्तुओं की संख्या अधिक है, और कितना अधिक?",
         "difficulty": "Medium"
       },
       "PCT-QL-469": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। दोनों वास्तविक मानों का अंतर ज्ञात कीजिए।",
+        "template": "{subjectA} पर {baseValue1} यात्रियों में से {rate1}% ने यात्रा की, जबकि {subjectB} पर {baseValue2} यात्रियों में से {rate2}% ने यात्रा की। दोनों की वास्तविक यात्रियों की संख्या का अंतर ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-470": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। दोनों वास्तविक मानों का अंतर ज्ञात कीजिए।",
+        "template": "{subjectA} की खपत {baseValue1} यूनिट का {rate1}% है, जबकि {subjectB} की खपत {baseValue2} यूनिट का {rate2}% है। दोनों की वास्तविक खपत का अंतर ज्ञात कीजिए।",
         "difficulty": "Medium"
       },
       "PCT-QL-471": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। वास्तविक मान किसका अधिक है।",
+        "template": "{subjectA} की कमाई ₹{baseValue1} का {rate1}% है, जबकि {subjectB} की कमाई ₹{baseValue2} का {rate2}% है। वास्तविक कमाई की तुलना कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-472": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। वास्तविक मान किसका अधिक है।",
+        "template": "{subjectA} के अंक {baseValue1} अंकों के {rate1}% हैं, जबकि {subjectB} के अंक {baseValue2} अंकों के {rate2}% हैं। वास्तविक अंक की तुलना कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-473": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। वास्तविक मान किसका अधिक है।",
+        "template": "{subjectA} में {baseValue1} लोगों में से {rate1}% साक्षर हैं, जबकि {subjectB} में {baseValue2} लोगों में से {rate2}% साक्षर हैं। वास्तविक साक्षर लोगों की संख्या की तुलना कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-474": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। वास्तविक मान किसका अधिक है।",
+        "template": "{subjectA} का उत्पादन {baseValue1} इकाइयों का {rate1}% है, जबकि {subjectB} का उत्पादन {baseValue2} इकाइयों का {rate2}% है। वास्तविक उत्पादन की तुलना कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-475": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। वास्तविक मान किसका अधिक है।",
+        "template": "{subjectA} की बिक्री-कीमत ₹{baseValue1} का {rate1}% है, जबकि {subjectB} की बिक्री-कीमत ₹{baseValue2} का {rate2}% है। वास्तविक बिक्री-कीमत की तुलना कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-476": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। वास्तविक मान किसका अधिक है।",
+        "template": "{subjectA} की बिक्री ₹{baseValue1} का {rate1}% है, जबकि {subjectB} की बिक्री ₹{baseValue2} का {rate2}% है। वास्तविक बिक्री की तुलना कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-477": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। वास्तविक मान किसका अधिक है।",
+        "template": "{subjectA} में {baseValue1} विद्यार्थियों में से {rate1}% उपस्थित थे, जबकि {subjectB} में {baseValue2} विद्यार्थियों में से {rate2}% उपस्थित थे। वास्तविक उपस्थिति की तुलना कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-478": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। वास्तविक मान किसका अधिक है।",
+        "template": "{subjectA} की बिक्री {baseValue1} वस्तुओं का {rate1}% है, जबकि {subjectB} की बिक्री {baseValue2} वस्तुओं का {rate2}% है। वास्तविक बिकी वस्तुओं की संख्या की तुलना कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-479": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। वास्तविक मान किसका अधिक है।",
+        "template": "{subjectA} पर {baseValue1} यात्रियों में से {rate1}% ने यात्रा की, जबकि {subjectB} पर {baseValue2} यात्रियों में से {rate2}% ने यात्रा की। वास्तविक यात्रियों की संख्या की तुलना कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-480": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। वास्तविक मान किसका अधिक है।",
+        "template": "{subjectA} की खपत {baseValue1} यूनिट का {rate1}% है, जबकि {subjectB} की खपत {baseValue2} यूनिट का {rate2}% है। वास्तविक खपत की तुलना कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-481": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। बड़ा वास्तविक मान, छोटे वास्तविक मान से कितने प्रतिशत अधिक है।",
+        "template": "{subjectA} की कमाई ₹{baseValue1} का {rate1}% है, जबकि {subjectB} की कमाई ₹{baseValue2} का {rate2}% है। वास्तविक मानों में बड़ा मान छोटे मान से कितने प्रतिशत अधिक है?",
         "difficulty": "Hard"
       },
       "PCT-QL-482": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। बड़ा वास्तविक मान, छोटे वास्तविक मान से कितने प्रतिशत अधिक है।",
+        "template": "{subjectA} के अंक {baseValue1} अंकों के {rate1}% हैं, जबकि {subjectB} के अंक {baseValue2} अंकों के {rate2}% हैं। वास्तविक मानों में बड़ा मान छोटे मान से कितने प्रतिशत अधिक है?",
         "difficulty": "Hard"
       },
       "PCT-QL-483": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। बड़ा वास्तविक मान, छोटे वास्तविक मान से कितने प्रतिशत अधिक है।",
+        "template": "{subjectA} में {baseValue1} लोगों में से {rate1}% साक्षर हैं, जबकि {subjectB} में {baseValue2} लोगों में से {rate2}% साक्षर हैं। वास्तविक मानों में बड़ा मान छोटे मान से कितने प्रतिशत अधिक है?",
         "difficulty": "Hard"
       },
       "PCT-QL-484": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। बड़ा वास्तविक मान, छोटे वास्तविक मान से कितने प्रतिशत अधिक है।",
+        "template": "{subjectA} का उत्पादन {baseValue1} इकाइयों का {rate1}% है, जबकि {subjectB} का उत्पादन {baseValue2} इकाइयों का {rate2}% है। वास्तविक मानों में बड़ा मान छोटे मान से कितने प्रतिशत अधिक है?",
         "difficulty": "Hard"
       },
       "PCT-QL-485": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। बड़ा वास्तविक मान, छोटे वास्तविक मान से कितने प्रतिशत अधिक है।",
+        "template": "{subjectA} की बिक्री-कीमत ₹{baseValue1} का {rate1}% है, जबकि {subjectB} की बिक्री-कीमत ₹{baseValue2} का {rate2}% है। वास्तविक मानों में बड़ा मान छोटे मान से कितने प्रतिशत अधिक है?",
         "difficulty": "Hard"
       },
       "PCT-QL-486": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। बड़ा वास्तविक मान, छोटे वास्तविक मान से कितने प्रतिशत अधिक है।",
+        "template": "{subjectA} की बिक्री ₹{baseValue1} का {rate1}% है, जबकि {subjectB} की बिक्री ₹{baseValue2} का {rate2}% है। वास्तविक मानों में बड़ा मान छोटे मान से कितने प्रतिशत अधिक है?",
         "difficulty": "Hard"
       },
       "PCT-QL-487": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। बड़ा वास्तविक मान, छोटे वास्तविक मान से कितने प्रतिशत अधिक है।",
+        "template": "{subjectA} में {baseValue1} विद्यार्थियों में से {rate1}% उपस्थित थे, जबकि {subjectB} में {baseValue2} विद्यार्थियों में से {rate2}% उपस्थित थे। वास्तविक मानों में बड़ा मान छोटे मान से कितने प्रतिशत अधिक है?",
         "difficulty": "Hard"
       },
       "PCT-QL-488": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। बड़ा वास्तविक मान, छोटे वास्तविक मान से कितने प्रतिशत अधिक है।",
+        "template": "{subjectA} की बिक्री {baseValue1} वस्तुओं का {rate1}% है, जबकि {subjectB} की बिक्री {baseValue2} वस्तुओं का {rate2}% है। वास्तविक मानों में बड़ा मान छोटे मान से कितने प्रतिशत अधिक है?",
         "difficulty": "Hard"
       },
       "PCT-QL-489": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। बड़ा वास्तविक मान, छोटे वास्तविक मान से कितने प्रतिशत अधिक है।",
+        "template": "{subjectA} पर {baseValue1} यात्रियों में से {rate1}% ने यात्रा की, जबकि {subjectB} पर {baseValue2} यात्रियों में से {rate2}% ने यात्रा की। वास्तविक मानों में बड़ा मान छोटे मान से कितने प्रतिशत अधिक है?",
         "difficulty": "Hard"
       },
       "PCT-QL-490": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। बड़ा वास्तविक मान, छोटे वास्तविक मान से कितने प्रतिशत अधिक है।",
+        "template": "{subjectA} की खपत {baseValue1} यूनिट का {rate1}% है, जबकि {subjectB} की खपत {baseValue2} यूनिट का {rate2}% है। वास्तविक मानों में बड़ा मान छोटे मान से कितने प्रतिशत अधिक है?",
         "difficulty": "Hard"
       },
       "PCT-QL-491": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। वास्तविक मान किसका अधिक है।",
+        "template": "{subjectA} की कमाई ₹{baseValue1} का {rate1}% है, जबकि {subjectB} की कमाई ₹{baseValue2} का {rate2}% है। किसकी वास्तविक कमाई अधिक है?",
         "difficulty": "Hard"
       },
       "PCT-QL-492": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। दोनों वास्तविक मानों का अंतर ज्ञात कीजिए।",
+        "template": "{subjectA} के अंक {baseValue1} अंकों के {rate1}% हैं, जबकि {subjectB} के अंक {baseValue2} अंकों के {rate2}% हैं। दोनों के वास्तविक अंक का अंतर ज्ञात कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-493": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। वास्तविक मान किसका अधिक है।",
+        "template": "{subjectA} में {baseValue1} लोगों में से {rate1}% साक्षर हैं, जबकि {subjectB} में {baseValue2} लोगों में से {rate2}% साक्षर हैं। किसकी वास्तविक साक्षर लोगों की संख्या अधिक है?",
         "difficulty": "Hard"
       },
       "PCT-QL-494": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। दोनों वास्तविक मानों का अंतर ज्ञात कीजिए।",
+        "template": "{subjectA} का उत्पादन {baseValue1} इकाइयों का {rate1}% है, जबकि {subjectB} का उत्पादन {baseValue2} इकाइयों का {rate2}% है। दोनों के वास्तविक उत्पादन का अंतर ज्ञात कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-495": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। वास्तविक मान किसका अधिक है।",
+        "template": "{subjectA} की बिक्री-कीमत ₹{baseValue1} का {rate1}% है, जबकि {subjectB} की बिक्री-कीमत ₹{baseValue2} का {rate2}% है। किसकी वास्तविक बिक्री-कीमत अधिक है?",
         "difficulty": "Hard"
       },
       "PCT-QL-496": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। दोनों वास्तविक मानों का अंतर ज्ञात कीजिए।",
+        "template": "{subjectA} की बिक्री ₹{baseValue1} का {rate1}% है, जबकि {subjectB} की बिक्री ₹{baseValue2} का {rate2}% है। दोनों की वास्तविक बिक्री का अंतर ज्ञात कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-497": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। वास्तविक मान किसका अधिक है।",
+        "template": "{subjectA} में {baseValue1} विद्यार्थियों में से {rate1}% उपस्थित थे, जबकि {subjectB} में {baseValue2} विद्यार्थियों में से {rate2}% उपस्थित थे। किसकी वास्तविक उपस्थिति अधिक है?",
         "difficulty": "Hard"
       },
       "PCT-QL-498": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। दोनों वास्तविक मानों का अंतर ज्ञात कीजिए।",
+        "template": "{subjectA} की बिक्री {baseValue1} वस्तुओं का {rate1}% है, जबकि {subjectB} की बिक्री {baseValue2} वस्तुओं का {rate2}% है। दोनों की वास्तविक बिकी वस्तुओं की संख्या का अंतर ज्ञात कीजिए।",
         "difficulty": "Hard"
       },
       "PCT-QL-499": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। वास्तविक मान किसका अधिक है।",
+        "template": "{subjectA} पर {baseValue1} यात्रियों में से {rate1}% ने यात्रा की, जबकि {subjectB} पर {baseValue2} यात्रियों में से {rate2}% ने यात्रा की। किसकी वास्तविक यात्रियों की संख्या अधिक है?",
         "difficulty": "Hard"
       },
       "PCT-QL-500": {
-        "template": "{subjectA} के लिए {baseValue1} का {rate1}% और {subjectB} के लिए {baseValue2} का {rate2}% लिया गया है। दोनों वास्तविक मानों का अंतर ज्ञात कीजिए।",
+        "template": "{subjectA} की खपत {baseValue1} यूनिट का {rate1}% है, जबकि {subjectB} की खपत {baseValue2} यूनिट का {rate2}% है। दोनों की वास्तविक खपत का अंतर ज्ञात कीजिए।",
         "difficulty": "Hard"
       }
     }
