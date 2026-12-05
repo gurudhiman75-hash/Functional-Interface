@@ -60,3 +60,16 @@ assert.doesNotMatch(renderDeskMarkdown(stories, "en"), /Source:/, "readers do no
   assert.equal(contentHash(normalizeStories([base]), "en"), contentHash(normalizeStories([{ ...base, image: undefined }]), "en"));
 }
 console.log("quick desk document: ok");
+
+// Quick facts box
+{
+  const profile = { name: "Reserve Bank of India", rows: [{ label: "Headquarters:", value: "Mumbai" }, { label: "Governor", value: "A | B" }, { label: "", value: "dropped" }] };
+  const withBox = normalizeStories([{ ...stories[0], profile, translations: { hi: { title: "शीर्षक", note: "नोट", profile: { name: "भारतीय रिज़र्व बैंक", rows: [{ label: "मुख्यालय", value: "मुंबई" }, { label: "गवर्नर", value: "ए बी" }] } } } }]);
+  assert.deepEqual(withBox[0].profile, { name: "Reserve Bank of India", rows: [{ label: "Headquarters", value: "Mumbai" }, { label: "Governor", value: "A B" }] });
+  assert.match(renderDeskMarkdown(withBox, "en"), /> \*\*Quick facts:\*\* Reserve Bank of India\n> Headquarters: Mumbai\n> Governor: A B/);
+  assert.match(renderDeskMarkdown(withBox, "hi"), /> \*\*संक्षिप्त जानकारी:\*\* भारतीय रिज़र्व बैंक\n> मुख्यालय: मुंबई/);
+  assert.notEqual(contentHash(withBox, "en"), contentHash(translated, "en"));
+  // Stories without a box keep their old fingerprint, so earlier approvals stay valid.
+  assert.equal(contentHash(translated, "en"), contentHash(normalizeStories([{ ...translated[0], profile: { name: "", rows: [] } }]), "en"));
+  assert.doesNotMatch(renderDeskMarkdown(translated, "en"), /Quick facts/);
+}

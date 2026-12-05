@@ -1,5 +1,5 @@
 // Hand the day's headlines to any outside AI (such as the Gemini app), then read its finished stories back.
-import { emptyStory, TRANSLATIONS, type Mcq, type Story, type StoryText, type Translation } from './quick-desk-api';
+import { emptyStory, TRANSLATIONS, type Mcq, type Profile, type Story, type StoryText, type Translation } from './quick-desk-api';
 import { englishOf, wrongScriptWords, withoutEnglishBrackets } from './local-translate';
 import { TAGS } from './quick-desk-tags';
 import { glossaryLines } from './translation-glossary';
@@ -50,6 +50,7 @@ RULES
 7. Use these preferred terms. If you are not sure of a Hindi or Punjabi term, write the English word in that script instead of inventing a word:
 ${glossaryLines()}
 8. "pictureIdea": 2-5 words to search for a freely licensed photo of the place, institution, building or public figure involved (for example "Ezhimala Naval Academy"), or "" if no photo fits. Never give web addresses.
+9. "quickFacts": only when the story is mainly about ONE institution, organisation, body or country, give a small fact box about it: {"name":"","rows":[{"label":"","value":""}]} with 3-6 rows. Institutions: Headquarters, Established, Type, Head. Countries: Capital, Currency, Head of state or government. Use only well-established static facts (headquarters, capital, currency, year founded). Give a current head (Governor, Chairman, President, Prime Minister) ONLY if the article text names them; otherwise leave that row out. Use {"name":"","rows":[]} when no single entity fits. Never guess.
 
 STORY FORMAT (plain text, no markdown):
 - "headline": short, clear headline
@@ -60,11 +61,12 @@ STORY FORMAT (plain text, no markdown):
 - "revision": one short revision line, or ""
 - "categories": up to 3 keys from: ${TAGS.map((tag) => tag.key).join(', ')}
 - "pictureIdea": see rule 8
+- "quickFacts": see rule 9 (also give it in "hi" and "pa", in their script, with the same rows in the same order)
 - "mcqs": each has "question", "options" (exactly 4), "answer" (0-3) and "explanation"
 - "hi" and "pa": the same fields (headline, summary, keyPoints, background, whyItMatters, revision, mcqs), with the same number of questions and the same option order as English
 
 REPLY FORMAT: one JSON object only, in a code block, and if you can also offer it as a downloadable file named stories-${date}.json:
-{"stories":[{"id":"<id from the list>","headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","categories":[""],"pictureIdea":"","mcqs":[{"question":"","options":["","","",""],"answer":0,"explanation":""}],"hi":{"headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","mcqs":[]},"pa":{"headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","mcqs":[]}}]}
+{"stories":[{"id":"<id from the list>","headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","categories":[""],"pictureIdea":"","quickFacts":{"name":"","rows":[{"label":"","value":""}]},"mcqs":[{"question":"","options":["","","",""],"answer":0,"explanation":""}],"hi":{"headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","quickFacts":{"name":"","rows":[]},"mcqs":[]},"pa":{"headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","quickFacts":{"name":"","rows":[]},"mcqs":[]}}]}
 
 STORIES (${items.length}):
 ${stories.join('\n')}
@@ -130,9 +132,21 @@ function parseMcqs(value: unknown, notes: string[]): Mcq[] {
   return result;
 }
 
+function parseProfile(value: unknown): Profile | undefined {
+  const item = record(value);
+  const name = asText(item.name);
+  const rows = (Array.isArray(item.rows) ? item.rows : []).map((raw) => {
+    const row = record(raw);
+    return { label: asText(row.label).replace(/:/g, ''), value: asText(row.value) };
+  }).filter((row) => row.label && row.value);
+  return name && rows.length ? { name, rows } : undefined;
+}
+
 function parseText(value: unknown, notes: string[]): StoryText {
   const item = record(value);
+  const profile = parseProfile(first(item, 'quickFacts', 'profile'));
   return {
+    ...(profile ? { profile } : {}),
     title: asText(first(item, 'headline', 'title')),
     note: asText(first(item, 'summary', 'note', 'whyInNews')),
     keyFacts: asList(first(item, 'keyPoints', 'keyFacts', 'points')),
@@ -204,6 +218,7 @@ export function readHandoff(text: string, headlines: HandoffHeadline[], existing
       if (!aligned) notes.push(`${LANGUAGE_NAME[language].split(' ')[0]} has ${raw.mcqs.length} questions, English has ${text.mcqs.length}`);
       translations[language] = translated;
     }
+    if (text.profile) notes.push('quick facts box added from the AI’s own knowledge, so check the headquarters, head and dates');
     const categories = asList(item.categories).filter((key) => keys.has(key)).slice(0, 4);
     const idea = asText(item.pictureIdea).slice(0, 80);
     stories.push(emptyStory({ ...text, url: source.url, sourceName: source.sourceName, categories, translations, ...(idea ? { editorNote: `Picture idea: ${idea}` } : {}) }));

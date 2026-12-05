@@ -109,3 +109,15 @@ describe('step 3: reading the stories', () => {
     expect(() => readHandoff('{"stories":[]}', headlines)).toThrow(/no stories/);
   });
 });
+
+it('reads a quick facts box in every language and warns to check it', () => {
+  const heads = [{ id: 'h1', title: 'RBI keeps rate', url: 'https://x.test/1', sourceName: 'RBI', summary: '' }];
+  const box = { name: 'Reserve Bank of India', rows: [{ label: 'Headquarters:', value: 'Mumbai' }] };
+  const reply = JSON.stringify({ stories: [{ id: 'h1', headline: 'RBI', summary: 's', keyPoints: ['a'], quickFacts: box,
+    hi: { headline: 'आरबीआई', summary: 'सा', keyPoints: ['क'], quickFacts: { name: 'भारतीय रिज़र्व बैंक', rows: [{ label: 'मुख्यालय', value: 'मुंबई' }] } } }] });
+  const { stories, warnings } = readHandoff(reply, heads);
+  expect(stories[0]!.profile).toEqual({ name: 'Reserve Bank of India', rows: [{ label: 'Headquarters', value: 'Mumbai' }] });
+  expect(stories[0]!.translations.hi!.profile!.rows[0]!.value).toBe('मुंबई');
+  expect(warnings.some((warning) => warning.includes('quick facts'))).toBe(true);
+  expect(readHandoff(JSON.stringify({ stories: [{ id: 'h1', headline: 'x', summary: 's', keyPoints: ['a'], quickFacts: { name: '', rows: [] } }] }), heads).stories[0]!.profile).toBeUndefined();
+});

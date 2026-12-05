@@ -7,7 +7,7 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import {
   LANGUAGE_NAMES, draftStudy, draftTranslation, emptyText,
-  type Mcq, type References, type Story, type StoryTags, type StoryText, type Translation,
+  type Mcq, type Profile, type References, type Story, type StoryTags, type StoryText, type Translation,
 } from '@/features/current-affairs/quick-desk-api';
 import { TAGS } from '@/features/current-affairs/quick-desk-tags';
 import { LocalAiDraft } from '@/features/current-affairs/LocalAiDraft';
@@ -53,6 +53,25 @@ function AiButton({ available, disabled, label, run }: { available: boolean; dis
   </div>;
 }
 
+/** The quick-facts box: a name and label/value rows. A translation follows the English rows one by one. */
+function ProfileFields({ profile, source, disabled, onChange }: { profile?: Profile; source?: Profile; disabled: boolean; onChange: (profile: Profile | undefined) => void }) {
+  const current: Profile = profile ?? { name: '', rows: [] };
+  const rowCount = source ? source.rows.length : current.rows.length;
+  const rows = Array.from({ length: rowCount }, (_, index) => current.rows[index] ?? { label: '', value: '' });
+  const set = (next: Profile) => onChange(next.name || next.rows.some((row) => row.label || row.value) ? next : undefined);
+  const setRow = (index: number, value: Partial<{ label: string; value: string }>) => set({ ...current, rows: rows.map((row, i) => i === index ? { ...row, ...value } : row) });
+  return <div className="space-y-1.5 rounded-md border p-2">
+    <p className="text-xs text-muted-foreground">Quick facts box{source ? `: ${source.name}` : ' (an institution or country in the story)'}</p>
+    <Input aria-label="Quick facts name" placeholder="Name, e.g. Reserve Bank of India" value={current.name} disabled={disabled} onChange={(event) => set({ ...current, name: event.target.value })} />
+    {rows.map((row, index) => <div key={index} className="flex gap-1.5">
+      <Input aria-label={`Fact ${index + 1} label`} placeholder={source?.rows[index]?.label ?? 'Label, e.g. Headquarters'} value={row.label} disabled={disabled} onChange={(event) => setRow(index, { label: event.target.value })} />
+      <Input aria-label={`Fact ${index + 1} value`} placeholder={source?.rows[index]?.value ?? 'Value, e.g. Mumbai'} value={row.value} disabled={disabled} onChange={(event) => setRow(index, { value: event.target.value })} />
+      {!source && <Button size="icon" variant="ghost" aria-label={`Remove fact ${index + 1}`} disabled={disabled} onClick={() => set({ ...current, rows: rows.filter((_, i) => i !== index) })}><Trash2 className="h-4 w-4" /></Button>}
+    </div>)}
+    {!source && rows.length < 8 && <Button size="sm" variant="outline" disabled={disabled} onClick={() => set({ ...current, rows: [...rows, { label: '', value: '' }] })}><Plus className="mr-1 h-4 w-4" />Add fact</Button>}
+  </div>;
+}
+
 function StudyFields({ story, disabled, update, aiAvailable }: { story: Story; disabled: boolean; update: Update; aiAvailable: boolean }) {
   const patch = (value: Partial<Story>) => update((current) => ({ ...current, ...value }));
   return <>
@@ -92,6 +111,7 @@ function TranslationFields({ story, language, disabled, update, aiAvailable }: {
     }} />
     <LocalTranslateButton story={story} language={language} disabled={disabled} apply={(translated) => set(translated)} />
     <Area label={`${name} headline`} value={text.title} disabled={disabled} onChange={(title) => set({ title })} />
+    {story.profile ? <ProfileFields profile={text.profile} source={story.profile} disabled={disabled} onChange={(profile) => set({ profile })} /> : null}
     {story.note ? <Area label={`${name} summary: ${story.note}`} rows={3} value={text.note} disabled={disabled} onChange={(note) => set({ note })} /> : null}
     {story.keyFacts.map((fact, index) => <Area key={index} label={`Bullet: ${fact}`} value={text.keyFacts[index] ?? ''} disabled={disabled}
       onChange={(value) => set({ keyFacts: story.keyFacts.map((_, i) => i === index ? value : text.keyFacts[i] ?? '') })} />)}
@@ -155,6 +175,7 @@ export function QuickDeskStoryCard({ story, index, count, references, aiAvailabl
     </div>
     <Input aria-label={`Headline ${index + 1}`} placeholder="Headline" value={story.title} disabled={disabled} onChange={(event) => patch({ title: event.target.value })} />
     <StoryImage image={story.image} disabled={disabled} idea={story.editorNote.replace(/^Picture idea:\s*/i, '').trim() || story.title} onChange={(image) => patch({ image })} />
+    <Section title="Quick facts box" hint={story.profile?.name}><ProfileFields profile={story.profile} disabled={disabled} onChange={(profile) => patch({ profile })} /></Section>
     <Area label="Summary of the event" rows={3} value={story.note} disabled={disabled} onChange={(note) => patch({ note })} />
     <Area label="Key points (one bullet per line)" rows={5} value={story.keyFacts.join('\n')} disabled={disabled} onChange={(text) => patch({ keyFacts: text ? text.split('\n') : [] })} />
     <Section title="AI draft" hint="model chosen in AI model settings"><LocalAiDraft story={story} disabled={disabled} update={update} /></Section>
