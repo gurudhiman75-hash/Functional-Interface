@@ -1,5 +1,6 @@
 import { unescapePercentInProse } from "./common/explanation-engine";
 import { pctNativeReviewLifecycle, withPctNativeReviewContract } from "./topics/Arithmetic/subtopics/Percentage/native-review-contract";
+import { buildPctMistakeOptions } from "./topics/Arithmetic/subtopics/Percentage/pct-distractors";
 import { polishPctExplanationLines, polishPctOption, polishPctStem, type PctPolishLanguage } from "./topics/Arithmetic/subtopics/Percentage/pct-learner-polish";
 import {
   getPct001ActiveCanonicalProblemIds,
@@ -993,9 +994,13 @@ export function toQuestionStudioPreview(
   const testEligibility = parameters.testEligibility ?? traceability.testEligibility;
   const publiclyPublishable =
     parameters.publiclyPublishable ?? traceability.publiclyPublishable;
-  const packageOptions = Array.isArray(pkg.options)
+  let packageOptions = Array.isArray(pkg.options)
     ? pkg.options.map((option: unknown) => String(option ?? ""))
     : [];
+  if (packageOptions.length === 0 && /^PCT-00[1-7]$/u.test(String(pkg.archetypeId ?? "")) && typeof pkg.answer === "string") {
+    const plainAnswer = pkg.answer.replaceAll("$$", "").replaceAll("\\%", "%").trim();
+    packageOptions = buildPctMistakeOptions(plainAnswer, String(pkg.stem ?? ""), `${pkg.questionId ?? pkg.stem}:distractors`);
+  }
   const optionResult = buildQuantV4AnswerOptions(pkg.answer, {
     existingOptions: packageOptions,
     seed: context.seed ?? pkg.questionId ?? pkg.stem ?? "quant-v4",
