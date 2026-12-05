@@ -1,3 +1,4 @@
+import { getPct007Extra, renderPct007ExtraLines } from "./exam-extras";
 import { formatNumber, formatPercent, mathJaxBlock } from "./math";
 import type { Pct007Explanation, Pct007Parameters, Pct007ReasoningGraph, Pct007SolverResult } from "./types";
 
@@ -515,6 +516,17 @@ export function renderPct007Explanation(
   solver: Pct007SolverResult,
   _graph: Pct007ReasoningGraph,
 ): Pct007Explanation {
+  if (getPct007Extra(parameters.solveMode)) {
+    return {
+      explanationId: parameters.explanationId,
+      lines: renderPct007ExtraLines(
+        parameters.solveMode,
+        parameters.variables as Record<string, number | string>,
+        parameters.language as "en" | "hi" | "pa",
+        solver.answer,
+      ),
+    };
+  }
   const localizedLines = renderLocalizedPct007Explanation(parameters, solver);
   if (localizedLines) {
     return {

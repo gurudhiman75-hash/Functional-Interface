@@ -1,3 +1,4 @@
+import { getPct007Extra, pickPct007ExtraCase } from "./exam-extras";
 import {
   getAnswerType,
   getContextTag,
@@ -558,6 +559,11 @@ function buildCaseletVariables(questionLanguageId: string, solveMode: string, co
   return { ...meta, baseValue1, baseValue2, rate1, rate2 };
 }
 
+function buildExtraVariables(questionLanguageId: string, solveMode: string, contextTag: string, seed: string, language: Pct007Language): Pct007Variables {
+  const meta = localizedBaseMeta(questionLanguageId, contextTag, language);
+  return { ...meta, ...pickPct007ExtraCase(solveMode, `${seed}:extra`) };
+}
+
 function buildVariables(
   cpId: Pct007CanonicalProblemId,
   questionLanguageId: string,
@@ -566,6 +572,7 @@ function buildVariables(
   seed: string,
   language: Pct007Language,
 ): Pct007Variables {
+  if (getPct007Extra(solveMode)) return buildExtraVariables(questionLanguageId, solveMode, contextTag, seed, language);
   switch (cpId) {
     case "PCT-CP-001":
       return buildSavingsVariables(questionLanguageId, solveMode, contextTag, seed, language);

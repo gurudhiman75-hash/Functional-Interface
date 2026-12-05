@@ -185,16 +185,16 @@ const comparisonExplanationPkg = runPct007Pipeline("PCT-CP-010", {
 });
 assert.ok(!/\.\./.test(comparisonExplanationPkg.explanation.lines.join(" ")), "Comparison explanation must not contain double periods.");
 
-const batch = generatePct007Batch(500, "en");
+const batch = generatePct007Batch(514, "en");
 const audit = auditPct007Packages(batch);
 
-assert.equal(batch.length, 500);
+assert.equal(batch.length, 514);
 assert.equal(audit.generationFailures, 0);
 assert.equal(audit.validationFailures, 0);
 assert.equal(audit.renderFailures, 0);
 assert.equal(audit.solverFailures, 0);
 assert.equal(Object.keys(audit.cpCoverage).length, 10);
-assert.equal(Object.keys(audit.qlCoverage).length, 500);
+assert.equal(Object.keys(audit.qlCoverage).length, 514);
 assert.equal(Object.keys(audit.esCoverage).length, 10);
 assert.equal(audit.unusedQlIds.length, 0);
 assert.equal(audit.unusedEsIds.length, 0);

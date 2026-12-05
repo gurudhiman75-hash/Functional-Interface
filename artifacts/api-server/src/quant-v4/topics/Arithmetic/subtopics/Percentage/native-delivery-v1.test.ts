@@ -113,7 +113,7 @@ for (const { packageId, run, library } of [
       }
     }
 }
-assert.equal(qlCount, 1950);
+assert.equal(qlCount, 1964);
 assert.equal(cpCount, 66);
 console.log(
   "PCT_NATIVE_DELIVERY_V1",

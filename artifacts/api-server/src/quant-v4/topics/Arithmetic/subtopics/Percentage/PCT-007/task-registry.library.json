@@ -6243,6 +6243,179 @@
       ],
       "scenarioFamily": "caselet_comparison",
       "contextTag": "units|output|plain"
+    },
+    "PCT-QL-501": {
+      "cpId": "PCT-CP-001",
+      "taskKind": "incomeExpenditureSavingsApplication",
+      "solveMode": "findSavingsChangeFromRises",
+      "answerType": "PERCENT",
+      "requiredVariables": [
+        "percentageRate",
+        "rate1",
+        "rate2"
+      ],
+      "scenarioFamily": "savings_change_after_rises",
+      "contextTag": "|value|plain"
+    },
+    "PCT-QL-502": {
+      "cpId": "PCT-CP-002",
+      "taskKind": "marksPassFailApplication",
+      "solveMode": "findTotalFromTwoMarkScenarios",
+      "answerType": "AMOUNT",
+      "requiredVariables": [
+        "rate1",
+        "rate2",
+        "value1",
+        "value2"
+      ],
+      "scenarioFamily": "two_scenario_pass_fail",
+      "contextTag": "|value|plain"
+    },
+    "PCT-QL-503": {
+      "cpId": "PCT-CP-002",
+      "taskKind": "marksPassFailApplication",
+      "solveMode": "findScoreWithNegativeMarking",
+      "answerType": "AMOUNT",
+      "requiredVariables": [
+        "totalValue",
+        "rate1",
+        "rate2"
+      ],
+      "scenarioFamily": "negative_marking_score",
+      "contextTag": "|value|plain"
+    },
+    "PCT-QL-504": {
+      "cpId": "PCT-CP-004",
+      "taskKind": "populationProductionConsumptionApplication",
+      "solveMode": "findPopulationAfterBirthsAndDeaths",
+      "answerType": "COUNT",
+      "requiredVariables": [
+        "baseValue",
+        "rate1",
+        "rate2"
+      ],
+      "scenarioFamily": "population_births_deaths",
+      "contextTag": "|value|plain"
+    },
+    "PCT-QL-505": {
+      "cpId": "PCT-CP-004",
+      "taskKind": "populationProductionConsumptionApplication",
+      "solveMode": "findPopulationTwoYearsAgo",
+      "answerType": "COUNT",
+      "requiredVariables": [
+        "baseValue",
+        "rate1"
+      ],
+      "scenarioFamily": "population_years_ago",
+      "contextTag": "|value|plain"
+    },
+    "PCT-QL-506": {
+      "cpId": "PCT-CP-010",
+      "taskKind": "miniDiMixedPercentageCaselet",
+      "solveMode": "findNeitherFromTwoSets",
+      "answerType": "PERCENT",
+      "requiredVariables": [
+        "rate1",
+        "rate2",
+        "rate3"
+      ],
+      "scenarioFamily": "neither_of_two_sets",
+      "contextTag": "|value|plain"
+    },
+    "PCT-QL-507": {
+      "cpId": "PCT-CP-008",
+      "taskKind": "errorMiscalculationPercentageErrorApplication",
+      "solveMode": "findBreadthDecreaseForSameArea",
+      "answerType": "PERCENT",
+      "requiredVariables": [
+        "rate1"
+      ],
+      "scenarioFamily": "same_area_breadth_change",
+      "contextTag": "|value|plain"
+    },
+    "PCT-QL-508": {
+      "cpId": "PCT-CP-008",
+      "taskKind": "errorMiscalculationPercentageErrorApplication",
+      "solveMode": "findAreaIncreaseFromRadius",
+      "answerType": "PERCENT",
+      "requiredVariables": [
+        "rate1"
+      ],
+      "scenarioFamily": "circle_radius_area_change",
+      "contextTag": "|value|plain"
+    },
+    "PCT-QL-509": {
+      "cpId": "PCT-CP-008",
+      "taskKind": "errorMiscalculationPercentageErrorApplication",
+      "solveMode": "findVolumeIncreaseFromEdge",
+      "answerType": "PERCENT",
+      "requiredVariables": [
+        "rate1"
+      ],
+      "scenarioFamily": "cube_edge_volume_change",
+      "contextTag": "|value|plain"
+    },
+    "PCT-QL-510": {
+      "cpId": "PCT-CP-004",
+      "taskKind": "populationProductionConsumptionApplication",
+      "solveMode": "findRunsByRunning",
+      "answerType": "COUNT",
+      "requiredVariables": [
+        "baseValue",
+        "rate1",
+        "rate2"
+      ],
+      "scenarioFamily": "cricket_runs_by_running",
+      "contextTag": "|value|plain"
+    },
+    "PCT-QL-511": {
+      "cpId": "PCT-CP-004",
+      "taskKind": "populationProductionConsumptionApplication",
+      "solveMode": "findPercentFromFraction",
+      "answerType": "PERCENT",
+      "requiredVariables": [
+        "value1",
+        "value2"
+      ],
+      "scenarioFamily": "fraction_to_percent",
+      "contextTag": "|value|plain"
+    },
+    "PCT-QL-512": {
+      "cpId": "PCT-CP-004",
+      "taskKind": "populationProductionConsumptionApplication",
+      "solveMode": "findValueFromFractionalRate",
+      "answerType": "AMOUNT",
+      "requiredVariables": [
+        "baseValue",
+        "rateText"
+      ],
+      "scenarioFamily": "fractional_rate_value",
+      "contextTag": "|value|plain"
+    },
+    "PCT-QL-513": {
+      "cpId": "PCT-CP-009",
+      "taskKind": "replacementRepeatedPercentageApplication",
+      "solveMode": "findPercentOfPercentValue",
+      "answerType": "AMOUNT",
+      "requiredVariables": [
+        "baseValue",
+        "rate1",
+        "rate2"
+      ],
+      "scenarioFamily": "percent_of_percent",
+      "contextTag": "|value|plain"
+    },
+    "PCT-QL-514": {
+      "cpId": "PCT-CP-010",
+      "taskKind": "miniDiMixedPercentageCaselet",
+      "solveMode": "findSmallerNumberFromSum",
+      "answerType": "AMOUNT",
+      "requiredVariables": [
+        "rate1",
+        "value1"
+      ],
+      "scenarioFamily": "two_numbers_sum_percent",
+      "contextTag": "|value|plain"
     }
   }
 }

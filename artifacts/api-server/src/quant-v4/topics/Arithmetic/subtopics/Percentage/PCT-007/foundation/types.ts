@@ -93,7 +93,21 @@ export type Pct007SolveMode =
   | "findCaseletCandidateVotes"
   | "findCaseletFinalBill"
   | "findCaseletRemainingGoodUnits"
-  | "findCaseletComparison";
+  | "findCaseletComparison"
+  | "findSavingsChangeFromRises"
+  | "findTotalFromTwoMarkScenarios"
+  | "findScoreWithNegativeMarking"
+  | "findPopulationAfterBirthsAndDeaths"
+  | "findPopulationTwoYearsAgo"
+  | "findNeitherFromTwoSets"
+  | "findBreadthDecreaseForSameArea"
+  | "findAreaIncreaseFromRadius"
+  | "findVolumeIncreaseFromEdge"
+  | "findRunsByRunning"
+  | "findPercentFromFraction"
+  | "findValueFromFractionalRate"
+  | "findPercentOfPercentValue"
+  | "findSmallerNumberFromSum";
 
 export interface Pct007TaskRegistryEntry {
   cpId: Pct007CanonicalProblemId;
