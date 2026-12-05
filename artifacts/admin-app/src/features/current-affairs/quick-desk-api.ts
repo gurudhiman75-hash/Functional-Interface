@@ -12,6 +12,7 @@ export type StoryTags = {
 };
 export type Story = StoryText & {
   id: string; url: string; sourceName: string; tags: StoryTags; categories: string[];
+  image?: { url: string; caption: string; credit: string };
   assigneeId: string; editorNote: string;
   translations: Partial<Record<Translation, StoryText>>;
 };

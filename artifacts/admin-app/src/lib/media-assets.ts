@@ -4,7 +4,7 @@ const apiBase=((import.meta.env.VITE_API_URL as string|undefined)?.trim()||'/api
 
 export const MEDIA_TYPES=[
   'Question Image','DI Chart','Passage Image','Package Banner','Exam Icon',
-  'Notification Image','Home Banner','Home Icon','Promotion Image',
+  'Notification Image','Home Banner','Home Icon','Promotion Image','Current Affairs Image',
 ] as const;
 
 export type MediaAssetType=typeof MEDIA_TYPES[number];
