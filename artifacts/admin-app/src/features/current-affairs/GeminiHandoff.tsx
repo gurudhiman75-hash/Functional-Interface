@@ -1,46 +1,93 @@
-import { useRef, useState } from 'react';
-import { Download, Upload } from 'lucide-react';
+import { useRef, useState, type ReactNode } from 'react';
+import { Download, Loader2, Upload } from 'lucide-react';
 
 import { showToast } from '@/components/shared/toast';
 import { Button } from '@/components/ui/button';
-import { buildHandoff, readHandoff, type HandoffHeadline, type HandoffResult } from '@/features/current-affairs/ai-handoff';
-import type { Story } from '@/features/current-affairs/quick-desk-api';
+import {
+  buildPickRequest, buildWriteRequest, readHandoff, readPicks, type HandoffHeadline, type HandoffResult, type Picked, type WriteItem,
+} from '@/features/current-affairs/ai-handoff';
+import { getSourceText, type Story } from '@/features/current-affairs/quick-desk-api';
 
-/** Work with an outside AI (the Gemini app, say): download the day's headlines, upload the finished stories. */
+const save = (name: string, text: string) => {
+  const link = document.createElement('a');
+  link.href = URL.createObjectURL(new Blob([text], { type: 'text/plain;charset=utf-8' }));
+  link.download = name;
+  link.click();
+  URL.revokeObjectURL(link.href);
+};
+
+function Pick({ label, accept, disabled, onText, children }: { label: string; accept: string; disabled: boolean; onText: (text: string) => void; children?: ReactNode }) {
+  const file = useRef<HTMLInputElement>(null);
+  const [paste, setPaste] = useState(false);
+  const [text, setText] = useState('');
+  return <div className="space-y-2">
+    <div className="flex flex-wrap items-center gap-2">
+      <input ref={file} type="file" accept={accept} className="sr-only" aria-label={label} onChange={async (event) => { const picked = event.target.files?.[0]; if (picked) onText(await picked.text()); if (file.current) file.current.value = ''; }} />
+      <Button size="sm" variant="outline" disabled={disabled} onClick={() => file.current?.click()}><Upload className="mr-2 h-4 w-4" />{label}</Button>
+      <button type="button" className="text-xs underline" onClick={() => setPaste((value) => !value)}>{paste ? 'Hide paste box' : 'Paste instead'}</button>
+      {children}
+    </div>
+    {paste ? <div className="space-y-2">
+      <textarea aria-label={`${label}: paste here`} className="min-h-24 w-full rounded-md border bg-background p-2 text-sm" placeholder="Paste Gemini's reply here" value={text} onChange={(event) => setText(event.target.value)} />
+      <Button size="sm" variant="outline" disabled={disabled || !text.trim()} onClick={() => onText(text)}>Read reply</Button>
+    </div> : null}
+  </div>;
+}
+
+/** Work with an outside AI (the Gemini app, say) in three steps: choose the news, write the stories, bring them back. */
 export function GeminiHandoff({ date, headlines, added, disabled, onAdd }: {
   date: string; headlines: HandoffHeadline[]; added: ReadonlySet<string>; disabled: boolean; onAdd: (stories: Story[]) => void;
 }) {
   const [count, setCount] = useState(15);
+  const [picks, setPicks] = useState<Picked[] | null>(null);
+  const [skippedPicks, setSkippedPicks] = useState<string[]>([]);
+  const [chosen, setChosen] = useState<Set<string>>(new Set());
+  const [preparing, setPreparing] = useState('');
   const [result, setResult] = useState<HandoffResult | null>(null);
-  const [pasted, setPasted] = useState('');
-  const [showPaste, setShowPaste] = useState(false);
-  const file = useRef<HTMLInputElement>(null);
 
-  const download = () => {
-    const blob = new Blob([buildHandoff(date, headlines, count, added)], { type: 'text/plain;charset=utf-8' });
-    const link = document.createElement('a');
-    link.href = URL.createObjectURL(blob);
-    link.download = `headlines-for-ai-${date}.txt`;
-    link.click();
-    URL.revokeObjectURL(link.href);
-    showToast.success('Downloaded', 'Upload this file to Gemini, then bring its reply back here.');
+  const fail = (title: string, error: unknown) => showToast.error(title, error instanceof Error ? error.message : 'Unknown error');
+
+  const readPickReply = (text: string) => {
+    try {
+      const parsed = readPicks(text, headlines, added);
+      setPicks(parsed.picks);
+      setSkippedPicks(parsed.skipped);
+      setChosen(new Set(parsed.picks.map((pick) => pick.id)));
+      setResult(null);
+    } catch (error) { setPicks(null); fail('Could not read the picks', error); }
   };
 
-  const read = (text: string) => {
+  const downloadStories = async () => {
+    const list = (picks ?? []).filter((pick) => chosen.has(pick.id));
+    const byId = new Map(headlines.map((item) => [item.id, item]));
+    const items: WriteItem[] = [];
+    let next = 0;
+    let done = 0;
+    setPreparing(`Reading articles… 0 of ${list.length}`);
+    // A few articles at a time; an article that cannot be read falls back to its short summary.
+    const worker = async () => {
+      while (next < list.length) {
+        const pick = list[next++]!;
+        const headline = byId.get(pick.id)!;
+        let text = headline.summary;
+        try { text = (await getSourceText(headline.url)).text || text; } catch { /* keep the summary */ }
+        items.push({ id: pick.id, title: headline.title, sourceName: headline.sourceName, text });
+        setPreparing(`Reading articles… ${++done} of ${list.length}`);
+      }
+    };
+    await Promise.all([worker(), worker(), worker(), worker()]);
+    setPreparing('');
+    save(`stories-for-ai-${date}.txt`, buildWriteRequest(date, list.map((pick) => items.find((item) => item.id === pick.id)!)));
+    const unread = items.filter((item) => !item.text).length;
+    showToast.success('Downloaded', unread ? `${unread} articles had no text, so Gemini will write those from the headline only.` : 'Give this file to Gemini, then bring its reply to step 3.');
+  };
+
+  const readStories = (text: string) => {
     try {
       const parsed = readHandoff(text, headlines, added);
       setResult(parsed);
       if (parsed.stories.length === 0) showToast.error('Nothing to add', 'No story in the reply matched a headline on this day.');
-    } catch (error) {
-      setResult(null);
-      showToast.error('Could not read the reply', error instanceof Error ? error.message : 'Unknown error');
-    }
-  };
-
-  const upload = async (picked: File | undefined) => {
-    if (!picked) return;
-    read(await picked.text());
-    if (file.current) file.current.value = '';
+    } catch (error) { setResult(null); fail('Could not read the reply', error); }
   };
 
   const add = () => {
@@ -48,25 +95,43 @@ export function GeminiHandoff({ date, headlines, added, disabled, onAdd }: {
     onAdd(result.stories);
     showToast.success(`${result.stories.length} stories added`, 'Check each one, then save the draft.');
     setResult(null);
-    setPasted('');
-    setShowPaste(false);
   };
 
-  return <div className="space-y-2 rounded-md border p-3">
-    <div className="flex flex-wrap items-center gap-2">
-      <Button size="sm" variant="outline" disabled={headlines.length === 0} onClick={download}><Download className="mr-2 h-4 w-4" />Download for Gemini</Button>
-      <select aria-label="How many stories to ask for" className="h-8 rounded-md border bg-background px-2 text-sm" value={count} onChange={(event) => setCount(Number(event.target.value))}>
-        {[10, 15, 20, 30].map((value) => <option key={value} value={value}>Ask for {value}</option>)}
-      </select>
-      <input ref={file} type="file" accept=".json,.txt,.md,application/json,text/plain" className="sr-only" aria-label="Upload AI result" onChange={(event) => void upload(event.target.files?.[0])} />
-      <Button size="sm" variant="outline" disabled={disabled} onClick={() => file.current?.click()}><Upload className="mr-2 h-4 w-4" />Upload Gemini's result</Button>
-      <button type="button" className="text-xs underline" onClick={() => setShowPaste((value) => !value)}>{showPaste ? 'Hide paste box' : 'Paste instead'}</button>
+  return <div className="space-y-3 rounded-md border p-3">
+    <p className="text-sm font-semibold">Use Gemini (or any AI app) to prepare the day</p>
+
+    <div className="space-y-2">
+      <p className="text-xs font-semibold text-muted-foreground">Step 1. Choose the news</p>
+      <div className="flex flex-wrap items-center gap-2">
+        <Button size="sm" variant="outline" disabled={headlines.length === 0} onClick={() => save(`headlines-for-ai-${date}.txt`, buildPickRequest(date, headlines, count, added))}><Download className="mr-2 h-4 w-4" />Download headlines</Button>
+        <select aria-label="How many stories to ask for" className="h-8 rounded-md border bg-background px-2 text-sm" value={count} onChange={(event) => setCount(Number(event.target.value))}>
+          {[10, 15, 20, 30].map((value) => <option key={value} value={value}>Pick {value}</option>)}
+        </select>
+        <span className="text-xs text-muted-foreground">Give the file to Gemini. It replies with the stories worth covering.</span>
+      </div>
+      <Pick label="Upload Gemini's picks" accept=".json,.txt,.md,application/json,text/plain" disabled={disabled} onText={readPickReply} />
     </div>
-    <p className="text-xs text-muted-foreground">Gemini chooses the relevant news and writes the stories in English, Hindi and Punjabi. You check them here before publishing.</p>
-    {showPaste ? <div className="space-y-2">
-      <textarea aria-label="Paste Gemini's reply" className="min-h-28 w-full rounded-md border bg-background p-2 text-sm" placeholder="Paste Gemini's reply here" value={pasted} onChange={(event) => setPasted(event.target.value)} />
-      <Button size="sm" variant="outline" disabled={disabled || !pasted.trim()} onClick={() => read(pasted)}>Read reply</Button>
+
+    {picks ? <div className="space-y-2">
+      <p className="text-xs font-semibold text-muted-foreground">Step 2. Check the picks, then get the writing file</p>
+      <ul className="max-h-64 divide-y overflow-y-auto text-sm">
+        {picks.map((pick) => <li key={pick.id} className="flex items-start gap-2 py-1.5">
+          <input type="checkbox" className="mt-1" aria-label={`Include: ${pick.title}`} checked={chosen.has(pick.id)} onChange={(event) => setChosen((current) => { const copy = new Set(current); if (event.target.checked) copy.add(pick.id); else copy.delete(pick.id); return copy; })} />
+          <span className="mt-0.5 w-7 shrink-0 rounded bg-muted text-center text-xs font-semibold">{pick.score}</span>
+          <span className="min-w-0 flex-1"><span className="block">{pick.title}</span><span className="block text-xs text-muted-foreground">{pick.reason} · {pick.sourceName}</span></span>
+        </li>)}
+      </ul>
+      {skippedPicks.length > 0 ? <p className="text-xs text-muted-foreground">{skippedPicks.length} entries were left out (repeats or unknown ids).</p> : null}
+      <Button size="sm" disabled={disabled || chosen.size === 0 || Boolean(preparing)} onClick={() => void downloadStories()}>
+        {preparing ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : <Download className="mr-2 h-4 w-4" />}{preparing || `Download ${chosen.size} stories for Gemini to write`}
+      </Button>
     </div> : null}
+
+    <div className="space-y-2">
+      <p className="text-xs font-semibold text-muted-foreground">Step 3. Bring the finished stories back</p>
+      <Pick label="Upload Gemini's stories" accept=".json,.txt,.md,application/json,text/plain" disabled={disabled} onText={readStories} />
+    </div>
+
     {result ? <div className="space-y-2 text-sm">
       <p className="font-medium">{result.stories.length} stories ready to add{result.skipped.length ? `, ${result.skipped.length} left out` : ''}.</p>
       {result.stories.length > 0 ? <ul className="list-disc pl-5 text-xs">{result.stories.map((story) => <li key={story.id}>{story.title}</li>)}</ul> : null}

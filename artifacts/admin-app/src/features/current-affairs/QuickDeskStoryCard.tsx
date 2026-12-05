@@ -154,7 +154,7 @@ export function QuickDeskStoryCard({ story, index, count, references, aiAvailabl
       <Button size="icon" variant="ghost" aria-label="Remove" disabled={disabled} onClick={remove}><Trash2 className="h-4 w-4" /></Button>
     </div>
     <Input aria-label={`Headline ${index + 1}`} placeholder="Headline" value={story.title} disabled={disabled} onChange={(event) => patch({ title: event.target.value })} />
-    <StoryImage image={story.image} disabled={disabled} onChange={(image) => patch({ image })} />
+    <StoryImage image={story.image} disabled={disabled} idea={story.editorNote.replace(/^Picture idea:\s*/i, '').trim() || story.title} onChange={(image) => patch({ image })} />
     <Area label="Summary of the event" rows={3} value={story.note} disabled={disabled} onChange={(note) => patch({ note })} />
     <Area label="Key points (one bullet per line)" rows={5} value={story.keyFacts.join('\n')} disabled={disabled} onChange={(text) => patch({ keyFacts: text ? text.split('\n') : [] })} />
     <Section title="AI draft" hint="model chosen in AI model settings"><LocalAiDraft story={story} disabled={disabled} update={update} /></Section>

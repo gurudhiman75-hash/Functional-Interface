@@ -2,41 +2,111 @@
 import { emptyStory, TRANSLATIONS, type Mcq, type Story, type StoryText, type Translation } from './quick-desk-api';
 import { englishOf, wrongScriptWords, withoutEnglishBrackets } from './local-translate';
 import { TAGS } from './quick-desk-tags';
+import { glossaryLines } from './translation-glossary';
 
 export type HandoffHeadline = { id: string; title: string; url: string; sourceName: string; summary: string };
 
 const MAX_HEADLINES = 250;
 const LANGUAGE_NAME: Record<Translation, string> = { hi: 'Hindi (Devanagari script only)', pa: 'Punjabi (Gurmukhi script only)' };
 
-export function buildHandoff(date: string, headlines: HandoffHeadline[], count: number, skipUrls: ReadonlySet<string> = new Set()) {
+const crore = 'Write Indian figures the Indian way in Hindi and Punjabi: crore and lakh instead of million (75.6 crore, not 756 million), and keep rupee signs and digits as in English.';
+
+export function buildPickRequest(date: string, headlines: HandoffHeadline[], count: number, skipUrls: ReadonlySet<string> = new Set()) {
   const open = headlines.filter((item) => !skipUrls.has(item.url)).slice(0, MAX_HEADLINES);
-  const keys = TAGS.map((tag) => tag.key).join(', ');
   const lines = open.map((item) => JSON.stringify({ id: item.id, headline: item.title, source: item.sourceName, summary: item.summary }));
-  return `TASK: Build the Current Affairs briefing for ${date} for Indian government exam preparation (SSC, Banking, Punjab state exams).
+  return `TASK: Pick the most exam-relevant news for ${date} for Indian government exam preparation (SSC, Banking, Punjab state exams).
 
-Below is a list of news headlines, one JSON object per line. Do this:
-1. Choose the ${count} headlines most likely to be asked in these exams: government decisions, schemes, laws and court rulings, RBI and economy figures, appointments, awards, summits and treaties, science and space, important sports results, reports and rankings, Punjab state policy. Skip crime stories about individuals, gossip and routine local news.
-2. For each chosen headline write a finished story in English, Hindi and Punjabi.
-3. Use ONLY facts found in the headline and summary given. Do not invent names, dates or figures. If a detail is not given, leave that field empty or write less.
-4. Hindi must use only Devanagari script and Punjabi only Gurmukhi script. No English words in brackets. Keep numbers, names and dates the same as English.
+Below are news headlines, one JSON object per line. Choose the ${count} that are most likely to be asked in exams. Do NOT write stories yet; only choose.
 
-STORY FORMAT (all fields are plain text, no markdown):
-- "headline": short, clear headline
-- "summary": 2-3 sentences explaining the event
-- "keyPoints": 3-5 short bullet points with the examinable facts
-- "background": one or two sentences, or "" if there is nothing to add
-- "whyItMatters": one sentence on exam relevance, or ""
-- "revision": one short revision line, or ""
-- "categories": up to 3 keys from: ${keys}
-- "mcqs": 1-2 practice questions. Each has "question", "options" (exactly 4), "answer" (0 for the first option, 1 for the second, 2, or 3) and "explanation"
-- "hi" and "pa": the same fields (headline, summary, keyPoints, background, whyItMatters, revision, mcqs) written in that language
+PREFER (highest first): Parliament, Constitution, laws, bills and court rulings; Union Cabinet and government schemes; RBI rate decisions and economy figures (GDP, inflation, rates, budget numbers); international summits, treaties and visits; appointments; awards and rankings; reports and indices with figures; science, space and defence; national-level sports results and squads; Punjab state policy and Punjab-related news.
+AVOID: crime or accidents involving individuals, gossip, local civic news, party-political rows and quotes, routine notices (bank-specific directions, auction results, weekly statistics) unless they carry an examinable change.
+BALANCE: no more than 3 stories on routine RBI or regulator notices, and no more than 4 from one source. Cover as many different subjects as you can.
+If several headlines are about the same event, choose the one with the most information and mention the others' ids in "alsoSee".
 
-REPLY FORMAT: reply with one JSON object only, in a code block, and if you can also offer it as a downloadable file named stories-${date}.json. Use exactly this shape:
-{"stories":[{"id":"<id from the list>","headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","categories":[""],"mcqs":[{"question":"","options":["","","",""],"answer":0,"explanation":""}],"hi":{"headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","mcqs":[]},"pa":{"headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","mcqs":[]}}]}
+REPLY FORMAT: one JSON object only, in a code block, and if you can also offer it as a downloadable file named picks-${date}.json:
+{"picks":[{"id":"<id from the list>","score":<1-10, how likely to be asked>,"reason":"<at most 12 words>","alsoSee":["<id>"]}]}
 
 HEADLINES (${open.length}):
 ${lines.join('\n')}
 `;
+}
+
+export type WriteItem = { id: string; title: string; sourceName: string; text: string };
+const MAX_TEXT = 3500;
+
+export function buildWriteRequest(date: string, items: WriteItem[]) {
+  const stories = items.map((item) => JSON.stringify({ id: item.id, headline: item.title, source: item.sourceName, text: item.text.slice(0, MAX_TEXT) || '(no article text available, so use the headline only and write less)' }));
+  return `TASK: Write the Current Affairs stories for ${date} for Indian government exam preparation (SSC, Banking, Punjab state exams), in English, Hindi and Punjabi.
+
+Below are the chosen news items, one JSON object per line, with the article text. Write one finished story for each.
+
+RULES
+1. Facts about the event come ONLY from the given text. Never invent names, dates, figures or reasons. If the text does not say something, leave it out.
+2. "background" may add one or two sentences of well-known STATIC context (what the body, law, ratio, place or scheme is). It must not add new facts about this event. Use "" when nothing is needed.
+3. Make every bullet add something. Do not write bullets such as "Issued by X" or "Titled Y" that repeat the headline.
+4. "whyItMatters" must say something specific to this story, not a generic line about exams.
+5. Practice questions (1-2 per story) must test a fact worth remembering: a figure, date, name, place, body, article/section or concept. They must not be answerable just by reading the headline. All four options must be plausible and of the same kind. Never use options from unrelated stories. Vary the position of the correct answer: "answer" is 0, 1, 2 or 3 and should not always be 0.
+6. Hindi uses only Devanagari script and Punjabi only Gurmukhi script. No English words in brackets. Keep names, numbers and dates the same as English. ${crore}
+7. Use these preferred terms. If you are not sure of a Hindi or Punjabi term, write the English word in that script instead of inventing a word:
+${glossaryLines()}
+8. "pictureIdea": 2-5 words to search for a freely licensed photo of the place, institution, building or public figure involved (for example "Ezhimala Naval Academy"), or "" if no photo fits. Never give web addresses.
+
+STORY FORMAT (plain text, no markdown):
+- "headline": short, clear headline
+- "summary": 2-3 sentences explaining the event
+- "keyPoints": 3-5 short bullets with the examinable facts
+- "background": see rule 2
+- "whyItMatters": one specific sentence, or ""
+- "revision": one short revision line, or ""
+- "categories": up to 3 keys from: ${TAGS.map((tag) => tag.key).join(', ')}
+- "pictureIdea": see rule 8
+- "mcqs": each has "question", "options" (exactly 4), "answer" (0-3) and "explanation"
+- "hi" and "pa": the same fields (headline, summary, keyPoints, background, whyItMatters, revision, mcqs), with the same number of questions and the same option order as English
+
+REPLY FORMAT: one JSON object only, in a code block, and if you can also offer it as a downloadable file named stories-${date}.json:
+{"stories":[{"id":"<id from the list>","headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","categories":[""],"pictureIdea":"","mcqs":[{"question":"","options":["","","",""],"answer":0,"explanation":""}],"hi":{"headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","mcqs":[]},"pa":{"headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","mcqs":[]}}]}
+
+STORIES (${items.length}):
+${stories.join('\n')}
+`;
+}
+
+export type Picked = { id: string; title: string; sourceName: string; score: number; reason: string; alsoSee: string[] };
+
+/** Reads the first reply: which headlines the outside AI chose. */
+export function readPicks(text: string, headlines: HandoffHeadline[], existingUrls: ReadonlySet<string> = new Set()): { picks: Picked[]; skipped: string[] } {
+  const data = extractJson(text);
+  const list = Array.isArray(data) ? data : record(data).picks;
+  if (!Array.isArray(list) || list.length === 0) throw new Error('The reply has no picks. It should look like {"picks":[…]}.');
+  const byId = new Map(headlines.map((item) => [item.id, item]));
+  const seen = new Set<string>();
+  const picks: Picked[] = [];
+  const skipped: string[] = [];
+  for (const raw of list) {
+    const item = record(raw);
+    const id = asText(item.id);
+    const headline = byId.get(id);
+    if (!headline) { skipped.push(`An id in the reply matches no headline on this day`); continue; }
+    if (seen.has(id) || existingUrls.has(headline.url)) { skipped.push(`"${headline.title.slice(0, 50)}": repeated or already on the desk`); continue; }
+    seen.add(id);
+    picks.push({ id, title: headline.title, sourceName: headline.sourceName, score: Math.min(10, Math.max(1, Math.round(Number(item.score) || 5))), reason: asText(item.reason).slice(0, 120), alsoSee: asList(item.alsoSee).filter((other) => byId.has(other)) });
+  }
+  return { picks: picks.sort((a, b) => b.score - a.score), skipped };
+}
+
+/** The same shuffle every time for one story and question, so re-reading a reply never changes the answer position. */
+export function permutationFor(seed: string): number[] {
+  let state = 2166136261;
+  for (const char of seed) state = Math.imul(state ^ char.charCodeAt(0), 16777619) >>> 0;
+  const next = () => { state = (Math.imul(state, 1664525) + 1013904223) >>> 0; return state / 4294967296; };
+  const order = [0, 1, 2, 3];
+  for (let i = 3; i > 0; i -= 1) { const j = Math.floor(next() * (i + 1)); [order[i], order[j]] = [order[j]!, order[i]!]; }
+  return order;
+}
+
+export function shuffleMcq(mcq: Mcq, order: number[]): Mcq {
+  if (mcq.options.length !== 4) return mcq;
+  return { ...mcq, options: order.map((from) => mcq.options[from]!), answer: order.indexOf(mcq.answer) };
 }
 
 const asText = (value: unknown) => (typeof value === 'string' ? value : typeof value === 'number' ? String(value) : '').replace(/\s+/g, ' ').trim();
@@ -113,18 +183,30 @@ export function readHandoff(text: string, headlines: HandoffHeadline[], existing
     if (!text.title) text.title = source.title;
     if (!text.note) notes.push('no summary');
     if (text.keyFacts.length === 0) notes.push('no bullet points');
+    // Questions get their options shuffled the same way in every language, so the answer is not always A.
+    const orders = text.mcqs.map((_, number) => permutationFor(`${id}:${number}`));
+    const headlineWords = new Set(source.title.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter((word) => word.length > 2));
+    text.mcqs.forEach((mcq, number) => {
+      const answerWords = (mcq.options[mcq.answer] ?? '').toLowerCase().split(/[^\p{L}\p{N}]+/u).filter((word) => word.length > 2);
+      if (answerWords.length > 0 && answerWords.every((word) => headlineWords.has(word))) notes.push(`question ${number + 1} can be answered from the headline alone`);
+    });
+    text.mcqs = text.mcqs.map((mcq, number) => shuffleMcq(mcq, orders[number]!));
     const translations: Story['translations'] = {};
     for (const language of TRANSLATIONS) {
       const piece = record(item[language]);
       if (Object.keys(piece).length === 0) { notes.push(`no ${language === 'hi' ? 'Hindi' : 'Punjabi'} version`); continue; }
-      const translated = withoutEnglishBrackets(parseText(piece, notes), englishOf({ ...emptyStory(), ...text }));
+      const raw = parseText(piece, notes);
+      const aligned = raw.mcqs.length === text.mcqs.length;
+      // The English was shuffled, so a translation is shuffled the same way (question by question).
+      const translated = withoutEnglishBrackets({ ...raw, mcqs: aligned ? raw.mcqs.map((mcq, number) => shuffleMcq(mcq, orders[number]!)) : raw.mcqs }, englishOf({ ...emptyStory(), ...text }));
       const wrong = wrongScriptWords(translated, language);
       if (wrong.length) notes.push(`${LANGUAGE_NAME[language].split(' ')[0]} has words in the wrong script (${wrong.slice(0, 3).join(', ')})`);
-      if (translated.mcqs.length !== text.mcqs.length) notes.push(`${LANGUAGE_NAME[language].split(' ')[0]} has ${translated.mcqs.length} questions, English has ${text.mcqs.length}`);
+      if (!aligned) notes.push(`${LANGUAGE_NAME[language].split(' ')[0]} has ${raw.mcqs.length} questions, English has ${text.mcqs.length}`);
       translations[language] = translated;
     }
     const categories = asList(item.categories).filter((key) => keys.has(key)).slice(0, 4);
-    stories.push(emptyStory({ ...text, url: source.url, sourceName: source.sourceName, categories, translations }));
+    const idea = asText(item.pictureIdea).slice(0, 80);
+    stories.push(emptyStory({ ...text, url: source.url, sourceName: source.sourceName, categories, translations, ...(idea ? { editorNote: `Picture idea: ${idea}` } : {}) }));
     for (const note of [...new Set(notes)]) warnings.push(`${text.title.slice(0, 60)}: ${note}`);
   });
   return { stories, skipped, warnings };
