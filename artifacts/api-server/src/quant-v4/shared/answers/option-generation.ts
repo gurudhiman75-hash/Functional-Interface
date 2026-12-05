@@ -47,7 +47,9 @@ function shuffleDeterministically<T>(items: T[], seed: string) {
   let state = seededHash(seed) || 1;
   for (let index = shuffled.length - 1; index > 0; index--) {
     state = (Math.imul(state, 1664525) + 1013904223) >>> 0;
-    const swapIndex = state % (index + 1);
+    // Use the high bits: the low bits of this LCG cycle with a tiny period, which
+    // used to put the correct answer in position A about a third of the time.
+    const swapIndex = Math.floor((state / 4294967296) * (index + 1));
     [shuffled[index], shuffled[swapIndex]] = [
       shuffled[swapIndex]!,
       shuffled[index]!,
