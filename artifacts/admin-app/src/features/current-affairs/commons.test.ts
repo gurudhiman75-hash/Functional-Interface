@@ -35,3 +35,13 @@ describe('commons search', () => {
     expect(parseCommons({ query: {} })).toEqual([]);
   });
 });
+
+import { rankByRelevance } from './commons';
+describe('rankByRelevance', () => {
+  const pic = (id: string, title: string, description = '') => ({ id, title, thumb: 't', page: 'p', license: 'CC BY 4.0', author: '', description });
+  it('drops loose matches and puts title matches first', () => {
+    const list = [pic('1', 'Mumbai street food'), pic('2', 'Beach', 'Reserve Bank of India office'), pic('3', 'Reserve Bank of India building Mumbai')];
+    expect(rankByRelevance(list, 'Reserve Bank of India').map((p) => p.id)).toEqual(['3', '2']);
+    expect(rankByRelevance([pic('1', 'Sunset over sea')], 'Kovalam port')).toEqual([]);
+  });
+});
