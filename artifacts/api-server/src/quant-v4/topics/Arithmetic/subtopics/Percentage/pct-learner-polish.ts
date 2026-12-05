@@ -82,9 +82,21 @@ function wrapBareWords(math: string): string {
     .join("");
 }
 
+/** Fixed answer phrases that the shared option builder writes in English. */
+const FIXED_PHRASES: Record<"hi" | "pa", ReadonlyArray<readonly [RegExp, string]>> = {
+  hi: [[/\bCannot be determined\b/gu, "निर्धारित नहीं किया जा सकता"], [/\bBoth are equal\b/gu, "दोनों बराबर हैं"], [/\bNone of these\b/gu, "इनमें से कोई नहीं"]],
+  pa: [[/\bCannot be determined\b/gu, "ਨਿਰਧਾਰਤ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ"], [/\bBoth are equal\b/gu, "ਦੋਵੇਂ ਬਰਾਬਰ ਹਨ"], [/\bNone of these\b/gu, "ਇਹਨਾਂ ਵਿੱਚੋਂ ਕੋਈ ਨਹੀਂ"]],
+};
+
+/** "उत्पादन उत्पादन बैच" -> "उत्पादन बैच": a label repeats the word the item already starts with. */
+function collapseRepeatedWords(text: string): string {
+  return text.replace(/(^|[\s(])([\u0900-\u097F\u0A00-\u0A7F]{3,})\s+\2(?=[\s,.?।)]|$)/gu, "$1$2");
+}
+
 function translateLabels(text: string, language: PctPolishLanguage): string {
   if (language === "en") return text;
   const labels = FORMULA_LABELS[language];
+  text = collapseRepeatedWords(FIXED_PHRASES[language].reduce((t, [re, to]) => t.replace(re, to), text));
   let out = text.replace(/\\text\{\s*of\s*\}/gu, "\\times ");
   out = out.replace(/\\text\{([^}]*)\}/gu, (whole, label: string) => (labels[label] ? `\\text{${labels[label]}}` : whole));
   const nouns = NOUNS[language];

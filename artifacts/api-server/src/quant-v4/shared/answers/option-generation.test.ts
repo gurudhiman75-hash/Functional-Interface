@@ -169,3 +169,8 @@ function assertExactlyOneCorrect(options: readonly string[], correct: number) {
 }
 
 console.info("quant-v4 option-generation smoke passed");
+
+{
+  const result: any = buildQuantV4AnswerOptions("Riya, Meera से 20% अधिक है।", { seed: "comma-guard" } as any);
+  for (const option of result.options ?? []) assert.ok(!/Riya1/.test(option), option);
+}
