@@ -24,7 +24,7 @@ BALANCE: no more than 3 stories on routine RBI or regulator notices, and no more
 If several headlines are about the same event, choose the one with the most information and mention the others' ids in "alsoSee".
 
 REPLY FORMAT: one JSON object only, in a code block, and if you can also offer it as a downloadable file named picks-${date}.json:
-{"picks":[{"id":"<id from the list>","score":<1-10, how likely to be asked>,"reason":"<at most 12 words>","alsoSee":["<id>"]}]}
+{"picks":[{"id":"<id from the list, copied exactly>","headline":"<the headline, copied exactly>","score":<1-10, how likely to be asked>,"reason":"<at most 12 words>","alsoSee":["<id>"]}]}
 
 HEADLINES (${open.length}):
 ${lines.join('\n')}
@@ -81,15 +81,19 @@ export function readPicks(text: string, headlines: HandoffHeadline[], existingUr
   const list = Array.isArray(data) ? data : record(data).picks;
   if (!Array.isArray(list) || list.length === 0) throw new Error('The reply has no picks. It should look like {"picks":[…]}.');
   const byId = new Map(headlines.map((item) => [item.id, item]));
+  const normalTitle = (text: string) => text.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  const byTitle = new Map(headlines.map((item) => [normalTitle(item.title), item]));
   const seen = new Set<string>();
   const picks: Picked[] = [];
   const skipped: string[] = [];
   for (const raw of list) {
     const item = record(raw);
-    const id = asText(item.id);
-    const headline = byId.get(id);
-    if (!headline) { skipped.push(`An id in the reply matches no headline on this day`); continue; }
-    if (seen.has(id) || existingUrls.has(headline.url)) { skipped.push(`"${headline.title.slice(0, 50)}": repeated or already on the desk`); continue; }
+    // An id the AI copied wrongly still matches when it also echoed the headline.
+    const headline = byId.get(asText(item.id)) ?? byTitle.get(normalTitle(asText(item.headline)));
+    const id = headline?.id ?? asText(item.id);
+    if (!headline) { skipped.push(`id "${asText(item.id).slice(0, 40)}" matches no headline on this day (is this reply for another day?)`); continue; }
+    if (seen.has(id)) { skipped.push(`"${headline.title.slice(0, 50)}": picked twice`); continue; }
+    if (existingUrls.has(headline.url)) { skipped.push(`"${headline.title.slice(0, 50)}": already on the desk`); continue; }
     seen.add(id);
     picks.push({ id, title: headline.title, sourceName: headline.sourceName, score: Math.min(10, Math.max(1, Math.round(Number(item.score) || 5))), reason: asText(item.reason).slice(0, 120), alsoSee: asList(item.alsoSee).filter((other) => byId.has(other)) });
   }
