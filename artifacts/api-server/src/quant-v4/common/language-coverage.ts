@@ -100,10 +100,10 @@ const LOCALIZED_QUESTION_LANGUAGE_REGISTRY: LocalizedQuestionLanguageRegistry = 
     ),
   },
   "PCT-007": {
-    hi: Array.from({ length: 500 }, (_, index) =>
+    hi: Array.from({ length: 514 }, (_, index) =>
       `PCT-QL-${String(index + 1).padStart(3, "0")}`,
     ),
-    pa: Array.from({ length: 500 }, (_, index) =>
+    pa: Array.from({ length: 514 }, (_, index) =>
       `PCT-QL-${String(index + 1).padStart(3, "0")}`,
     ),
   },

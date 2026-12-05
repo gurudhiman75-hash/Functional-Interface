@@ -200,6 +200,10 @@
       "PCT-QL-050": {
         "template": "A tutor saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, find the expenditure.",
         "difficulty": "Medium"
+      },
+      "PCT-QL-501": {
+        "template": "A family spends {percentageRate}% of its income. If its income increases by {rate1}% and its expenditure increases by {rate2}%, find the percentage increase in its savings.",
+        "difficulty": "Hard"
       }
     }
   },
@@ -403,6 +407,14 @@
       },
       "PCT-QL-100": {
         "template": "A candidate secures {percentageRate}% of the total marks in a screening test and passes by {value1} marks. If pass marks are {passRate}% of the total, find the total marks.",
+        "difficulty": "Hard"
+      },
+      "PCT-QL-502": {
+        "template": "A student who scores {rate1}% marks in an exam fails by {value1} marks, while another student who scores {rate2}% marks passes by {value2} marks. Find the total marks of the exam.",
+        "difficulty": "Hard"
+      },
+      "PCT-QL-503": {
+        "template": "In an exam of {totalValue} questions, a student attempts {rate1}% of the questions and gets {rate2}% of the attempted questions right. Each correct answer gives 1 mark and each wrong answer deducts 1/4 mark. Find the student's score.",
         "difficulty": "Hard"
       }
     }
@@ -811,6 +823,26 @@
       },
       "PCT-QL-200": {
         "template": "The grain stock of a depot is {totalValue} bags. If {percentageRate}% of the stock is issued, find the stock remaining.",
+        "difficulty": "Easy"
+      },
+      "PCT-QL-504": {
+        "template": "The population of a town is {baseValue}. In one year, the number of births is {rate1}% of the population and the number of deaths is {rate2}% of the population. Find the population at the end of the year.",
+        "difficulty": "Medium"
+      },
+      "PCT-QL-505": {
+        "template": "The present population of a town is {baseValue}. If the population grows by {rate1}% every year, what was the population 2 years ago?",
+        "difficulty": "Hard"
+      },
+      "PCT-QL-510": {
+        "template": "A batsman scored {baseValue} runs in a match. {rate1}% of his runs came from fours and {rate2}% from sixes. How many runs did he score by running between the wickets?",
+        "difficulty": "Easy"
+      },
+      "PCT-QL-511": {
+        "template": "Express the fraction {value1}/{value2} as a percentage.",
+        "difficulty": "Easy"
+      },
+      "PCT-QL-512": {
+        "template": "Find {rateText}% of {baseValue}.",
         "difficulty": "Easy"
       }
     }
@@ -1628,6 +1660,18 @@
       "PCT-QL-400": {
         "template": "A production figure is recorded as {wrongValue} units, which is {percentageRate}% above the actual production. Find the actual value.",
         "difficulty": "Medium"
+      },
+      "PCT-QL-507": {
+        "template": "The length of a rectangle is increased by {rate1}%. By what percent must its breadth be decreased so that the area remains unchanged?",
+        "difficulty": "Medium"
+      },
+      "PCT-QL-508": {
+        "template": "The radius of a circle is increased by {rate1}%. Find the percentage increase in its area.",
+        "difficulty": "Medium"
+      },
+      "PCT-QL-509": {
+        "template": "The edge of a cube is increased by {rate1}%. Find the percentage increase in its volume.",
+        "difficulty": "Medium"
       }
     }
   },
@@ -1832,6 +1876,10 @@
       "PCT-QL-450": {
         "template": "A library stock contains {totalValue} books. If {rate1}% is used first and {rate2}% of the remainder is used next, find the total quantity used.",
         "difficulty": "Hard"
+      },
+      "PCT-QL-513": {
+        "template": "Find {rate1}% of {rate2}% of {baseValue}.",
+        "difficulty": "Easy"
       }
     }
   },
@@ -2036,6 +2084,14 @@
       "PCT-QL-500": {
         "template": "{subjectA} reports {rate1}% good output out of {baseValue1} units, while {subjectB} reports {rate2}% good output out of {baseValue2} units. Which factory has higher good output, and by how many units?",
         "difficulty": "Hard"
+      },
+      "PCT-QL-506": {
+        "template": "In a survey, {rate1}% of the people like tea, {rate2}% like coffee and {rate3}% like both. What percent of the people like neither?",
+        "difficulty": "Medium"
+      },
+      "PCT-QL-514": {
+        "template": "The sum of two numbers is {value1}. If one number is {rate1}% of the other, find the smaller number.",
+        "difficulty": "Medium"
       }
     }
   }

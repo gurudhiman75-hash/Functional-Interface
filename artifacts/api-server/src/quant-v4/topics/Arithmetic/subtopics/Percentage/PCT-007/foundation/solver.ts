@@ -9,6 +9,7 @@ import {
   prefixedValue,
   roundTo,
 } from "./math";
+import { getPct007Extra } from "./exam-extras";
 import type { Pct007Parameters, Pct007SolverResult } from "./types";
 
 function asNumber(parameters: Pct007Parameters, key: string) {
@@ -36,6 +37,14 @@ export function solvePct007(parameters: Pct007Parameters): Pct007SolverResult {
     solveMode,
   };
   const mathJax: Record<string, string> = {};
+
+  const extra = getPct007Extra(solveMode);
+  if (extra) {
+    const run = extra.run(parameters.variables as Record<string, number | string>);
+    Object.assign(evidence, run.evidence);
+    mathJax.core = run.steps[run.steps.length - 1]!.math;
+    return numericResult(parameters, run.value, evidence, mathJax);
+  }
 
   switch (solveMode) {
     case "findSavingsFromSpendRate": {
@@ -619,5 +628,7 @@ export function solvePct007(parameters: Pct007Parameters): Pct007SolverResult {
         mathJax,
       };
     }
+     default:
+      throw new Error(`Unsupported PCT-007 solve mode ${solveMode}`);
   }
 }
