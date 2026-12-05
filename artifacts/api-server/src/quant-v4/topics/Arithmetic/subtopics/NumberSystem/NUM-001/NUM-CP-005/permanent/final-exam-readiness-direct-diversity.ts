@@ -100,7 +100,7 @@ export function applyNumCp005FinalQl053Diversity(source, result) {
   const difficulty = divisors.length <= 4 ? "EASY" : divisors.length <= 9 ? "MEDIUM" : "HARD";
   return {
     ...result,
-    stem: `The prime factorisation is ${factorMath(state)}. Select the complete set of positive divisors of n.`,
+    stem: `A positive integer n has prime factorisation ${factorMath(state)}. Select the complete set of positive divisors of n.`,
     options,
     canonicalAnswer: correct,
     verifierAnswer: correct,

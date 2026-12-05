@@ -263,7 +263,7 @@ export function polishNumberSystemEnglishStem(
       break;
     }
     case "NUM-QL-032":
-      stem = stem.replace(/^Among these four pairs built around (.+), which pair is co-prime\?$/, "Which of the following pairs containing $1 is co-prime?");
+      stem = stem.replace(/^Among these four pairs built around (.+), which pair is co-prime\?$/, "Which of the following pairs is co-prime?");
       break;
     case "NUM-QL-033":
       stem = stem.replace(/^From (\{.+\}), select the complete set of values co-prime to (.+)\.$/, "Which set contains all numbers from $1 that are co-prime to $2?");
