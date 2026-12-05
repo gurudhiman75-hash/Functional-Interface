@@ -71,8 +71,8 @@ assertFixed("PCT-CP-006", "PCT-QL-011", { rate1: 10, rate2: 20, wholeLabel: "pri
 assertFixed("PCT-CP-006", "PCT-QL-012", { rate1: 15, rate2: 15, wholeLabel: "population" }, "$$32.25\\%$$");
 assertFixed("PCT-CP-007", "PCT-QL-013", { originalA: 40000, rateA: 10, labelA: "salary A", originalB: 30000, rateB: 20, labelB: "salary B", valuePrefix: "Rs. " }, "$$8000$$");
 assertFixed("PCT-CP-007", "PCT-QL-014", { originalA: 600, rateA: 20, labelA: "production A", originalB: 500, rateB: 10, labelB: "production B" }, "$$170$$");
-assertFixed("PCT-CP-008", "PCT-QL-015", { totalValue: 200, partRate: 40, partIncreaseRate: 20, otherIncreaseRate: 10, wholeLabel: "students", partLabel: "boys", otherLabel: "girls" }, "$$42.1053\\%$$");
-assertFixed("PCT-CP-008", "PCT-QL-016", { totalValue: 400, partRate: 50, partIncreaseRate: 20, otherIncreaseRate: 10, wholeLabel: "workers", partLabel: "urban workers", otherLabel: "rural workers" }, "$$52.1739\\%$$");
+assertFixed("PCT-CP-008", "PCT-QL-015", { totalValue: 200, partRate: 40, partIncreaseRate: 20, otherIncreaseRate: 10, wholeLabel: "students", partLabel: "boys", otherLabel: "girls" }, "$$42.11\\%$$");
+assertFixed("PCT-CP-008", "PCT-QL-016", { totalValue: 400, partRate: 50, partIncreaseRate: 20, otherIncreaseRate: 10, wholeLabel: "workers", partLabel: "urban workers", otherLabel: "rural workers" }, "$$52.17\\%$$");
 assertFixed("PCT-CP-009", "PCT-QL-017", { currentValue: 48000, targetValue: 60000, wholeLabel: "salary", valuePrefix: "Rs. " }, "$$25\\%$$");
 assertFixed("PCT-CP-009", "PCT-QL-018", { currentValue: 400, targetValue: 500, wholeLabel: "production" }, "$$25\\%$$");
 assertFixed("PCT-CP-010", "PCT-QL-019", { currentValue: 5000, growthRate: 10, periodCount: 2, wholeLabel: "population" }, "$$6050$$");

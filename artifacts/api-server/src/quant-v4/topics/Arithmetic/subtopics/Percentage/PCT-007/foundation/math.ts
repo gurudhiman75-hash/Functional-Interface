@@ -63,13 +63,13 @@ export function comparisonAnswer(
 ) {
   if (language === "hi") {
     if (direction === "equal") return `${leftLabel} और ${rightLabel} बराबर हैं।`;
-    if (direction === "greater") return `${leftLabel}, ${magnitude} से अधिक है।`;
-    return `${rightLabel}, ${magnitude} से अधिक है।`;
+    if (direction === "greater") return `${leftLabel} अधिक है; अंतर ${magnitude} है।`;
+    return `${rightLabel} अधिक है; अंतर ${magnitude} है।`;
   }
   if (language === "pa") {
     if (direction === "equal") return `${leftLabel} ਅਤੇ ${rightLabel} ਬਰਾਬਰ ਹਨ।`;
-    if (direction === "greater") return `${leftLabel}, ${magnitude} ਨਾਲ ਵੱਧ ਹੈ।`;
-    return `${rightLabel}, ${magnitude} ਨਾਲ ਵੱਧ ਹੈ।`;
+    if (direction === "greater") return `${leftLabel} ਵੱਧ ਹੈ; ਅੰਤਰ ${magnitude} ਹੈ।`;
+    return `${rightLabel} ਵੱਧ ਹੈ; ਅੰਤਰ ${magnitude} ਹੈ।`;
   }
   if (direction === "equal") return `${leftLabel} and ${rightLabel} are equal.`;
   if (direction === "greater") return `${leftLabel} is greater by ${magnitude}.`;

@@ -388,7 +388,7 @@ export function renderPct006Explanation(
   if (localizedLines) {
     return {
       explanationId: parameters.explanationId,
-      lines: localizedLines,
+      lines: localizedLines.map((line) => line.replace(/(ਹੈ|ਹਨ|है|हैं)।\s*(ਹੈ|ਹਨ|है|हैं)।/g, "$1।")),
     };
   }
 

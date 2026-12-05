@@ -77,8 +77,8 @@ export function comparisonText(
         : `${left}, ${right} से ${magnitude} कम है।`;
     }
     return direction === "more"
-      ? `${left}, ${magnitude} से अधिक है।`
-      : `${right}, ${magnitude} से अधिक है।`;
+      ? `${left} अधिक है; अंतर ${magnitude} है।`
+      : `${right} अधिक है; अंतर ${magnitude} है।`;
   }
   if (language === "pa") {
     if (direction === "equal") return `${left} ਅਤੇ ${right} ਬਰਾਬਰ ਹਨ।`;
@@ -88,8 +88,8 @@ export function comparisonText(
         : `${left}, ${right} ਨਾਲੋਂ ${magnitude} ਘੱਟ ਹੈ।`;
     }
     return direction === "more"
-      ? `${left}, ${magnitude} ਨਾਲ ਵੱਧ ਹੈ।`
-      : `${right}, ${magnitude} ਨਾਲ ਵੱਧ ਹੈ।`;
+      ? `${left} ਵੱਧ ਹੈ; ਅੰਤਰ ${magnitude} ਹੈ।`
+      : `${right} ਵੱਧ ਹੈ; ਅੰਤਰ ${magnitude} ਹੈ।`;
   }
   if (direction === "equal") return `${left} and ${right} are equal.`;
   if (basis === "percent") {
