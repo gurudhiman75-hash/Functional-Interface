@@ -121,7 +121,7 @@ export function GeminiHandoff({ date, headlines, added, disabled, onAdd }: {
           <span className="min-w-0 flex-1"><span className="block">{pick.title}</span><span className="block text-xs text-muted-foreground">{pick.reason} · {pick.sourceName}</span></span>
         </li>)}
       </ul>
-      {skippedPicks.length > 0 ? <p className="text-xs text-muted-foreground">{skippedPicks.length} entries were left out (repeats or unknown ids).</p> : null}
+      {skippedPicks.length > 0 ? <p className="text-xs text-muted-foreground">{skippedPicks.length} entries were left out. {skippedPicks.slice(0, 2).join('; ')}{skippedPicks.length > 2 ? '…' : ''}</p> : null}
       <Button size="sm" disabled={disabled || chosen.size === 0 || Boolean(preparing)} onClick={() => void downloadStories()}>
         {preparing ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : <Download className="mr-2 h-4 w-4" />}{preparing || `Download ${chosen.size} stories for Gemini to write`}
       </Button>

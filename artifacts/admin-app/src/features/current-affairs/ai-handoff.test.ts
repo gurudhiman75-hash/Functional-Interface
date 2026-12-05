@@ -121,3 +121,12 @@ it('reads a quick facts box in every language and warns to check it', () => {
   expect(warnings.some((warning) => warning.includes('quick facts'))).toBe(true);
   expect(readHandoff(JSON.stringify({ stories: [{ id: 'h1', headline: 'x', summary: 's', keyPoints: ['a'], quickFacts: { name: '', rows: [] } }] }), heads).stories[0]!.profile).toBeUndefined();
 });
+
+describe('picks with a mangled id', () => {
+  it('matches on the echoed headline and says why an entry was left out', () => {
+    const heads = [{ id: 'aaaa-1111', title: 'RBI keeps repo rate at 5.25%', url: 'https://x.test/1', sourceName: 'RBI', summary: '' }];
+    const { picks, skipped } = readPicks(JSON.stringify({ picks: [{ id: 'aaaa-11', headline: 'RBI keeps repo rate at 5.25 %', score: 8 }, { id: 'zzz', score: 5 }] }), heads);
+    expect(picks.map((pick) => pick.id)).toEqual(['aaaa-1111']);
+    expect(skipped[0]).toContain('zzz');
+  });
+});
