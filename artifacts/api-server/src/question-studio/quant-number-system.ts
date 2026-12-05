@@ -1,5 +1,6 @@
 import { createHash } from "node:crypto";
 import type { QuestionStudioGenerationRequest, QuestionStudioGenerationResult } from "./engine-types";
+import { composeNumberSystemExplanation } from "./quant-number-system-explain";
 import { generateNum001EngineBatch } from "./quant-number-system-num001";
 import { NUMBER_SYSTEM_FINAL_CHECKPOINT_ALLOCATIONS as allocations, formatNumberSystemQlId } from "../quant-v4/topics/Arithmetic/subtopics/NumberSystem/design/number-system-final-allocation-authority";
 import { runNumCp002PermanentPipeline } from "../quant-v4/topics/Arithmetic/subtopics/NumberSystem/NUM-001/NUM-CP-002/permanent/runtime";
@@ -43,15 +44,26 @@ function normalizeQuestion(source: any, packageId: string, cpId: string, languag
   const options = source.options.map((option: any) => typeof option === "string" ? option : option.value ?? option.text);
   const answer = source.canonicalAnswer ?? source.answer;
   if (options[source.correctIndex] !== answer || (source.verifierAnswer !== undefined && source.verifierAnswer !== answer && source.verifierAnswer !== source.localization?.canonicalAnswer)) throw new Error(`${source.permanentQlId}: answer binding drift`);
+  const localizeOption = (text: string) => {
+    const m = /^The claim is (correct|incorrect); the actual value is (.+)\.$/.exec(String(text));
+    if (!m || language === "en") return text;
+    const ok = m[1] === "correct";
+    return language === "hi" ? `दावा ${ok ? "सही" : "गलत"} है; वास्तविक मान ${m[2]} है।` : `ਦਾਅਵਾ ${ok ? "ਸਹੀ" : "ਗਲਤ"} ਹੈ; ਅਸਲ ਮੁੱਲ ${m[2]} ਹੈ।`;
+  };
+  const shownOptions = options.map(localizeOption); const shownAnswer = localizeOption(answer);
   const explanation = source.explanation;
-  const lines = [explanation.coreConcept ?? explanation.concept, explanation.strategy,
-    ...(explanation.solution ?? explanation.steps ?? []), explanation.finalAnswer].filter(Boolean);
+  const lines = [explanation.coreConcept ?? explanation.concept, explanation.strategy ?? explanation.givenDataAndStrategy,
+    ...(explanation.solution ?? explanation.steps ?? explanation.stepByStep ?? []), explanation.examSpeedMethod,
+    ...(Array.isArray(explanation.commonTraps) ? explanation.commonTraps : []), explanation.finalAnswer].filter(Boolean);
+  const composed = composeNumberSystemExplanation({ qlId: String(source.permanentQlId), language: language as "en" | "hi" | "pa", answer: String(shownAnswer), state: source.hiddenState, stem: String(source.stem ?? "") });
+  const deliveredLines = composed ? [composed.concept, ...composed.steps, composed.shortcut, composed.trap, composed.answerLine].filter(Boolean) as string[] : lines;
+  const deliveredRich = composed ? { coreConcept: composed.concept, stepByStep: composed.steps, examSpeedMethod: composed.shortcut, commonTraps: composed.trap ? [composed.trap] : [], finalAnswer: composed.answerLine } : explanation;
   const reviewIdentity = createHash("sha256").update(JSON.stringify({sourceQuestionId: source.questionId, language, seed, policy: "NUMBER-SYSTEM-UNIFIED-REVIEW-V1"})).digest("hex").slice(0, 20);
   return { ...source, ...locks, questionId: `NUM-QS-${source.permanentQlId}-${language}-${reviewIdentity}`, canonicalQuestionId: source.questionId, packageId, canonicalProblemId: cpId, checkpointId: cpId,
     qlId: source.permanentQlId, questionLanguageId: source.permanentQlId,
     language, seed, sourceSeed: source.seed, topic: "Arithmetic", subtopic: "Number System", subject: "Quantitative Aptitude",
-    text: source.stem, options, optionMetadata: source.options, correct: source.correctIndex, answer,
-    canonicalAnswer: answer, richExplanation: explanation, explanation: lines.join("\n"),
+    text: source.stem, options: shownOptions, optionMetadata: source.options, correct: source.correctIndex, answer: shownAnswer,
+    canonicalAnswer: shownAnswer, richExplanation: deliveredRich, explanation: deliveredLines.join("\n"),
     difficulty: String(source.difficulty).toLowerCase().replace(/^./, (s: string) => s.toUpperCase()),
     difficultyLabel: String(source.difficulty).toLowerCase().replace(/^./, (s: string) => s.toUpperCase()),
     sourceMathematicalState: source.hiddenState, sourceLifecycle: source.lifecycle, sourceVerifierAnswer: source.verifierAnswer, sourceReviewStatus: source.reviewStatus,

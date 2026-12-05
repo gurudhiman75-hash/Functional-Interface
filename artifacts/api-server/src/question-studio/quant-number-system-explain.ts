@@ -1,0 +1,534 @@
+/**
+ * Exam-grade, question-specific explanations for Number System (delivery layer).
+ *
+ * Each composer rebuilds the working from the question's own mathematical state, recomputes the
+ * answer, and is used only when the recomputed answer equals the delivered answer. Anything the
+ * composer does not recognise returns null and the source explanation is kept unchanged.
+ */
+export type NumLang = "en" | "hi" | "pa";
+export interface ComposedExplanation { concept: string; steps: string[]; shortcut?: string; trap?: string; answerLine: string }
+interface Input { qlId: string; language: NumLang; answer: string; state: any; stem?: string }
+
+const SUP = "⁰¹²³⁴⁵⁶⁷⁸⁹";
+const sup = (e: number) => (e === 1 ? "" : String(e).split("").map(d => SUP[+d]).join(""));
+const gcd = (a: number, b: number): number => (b === 0 ? Math.abs(a) : gcd(b, a % b));
+const lcm = (a: number, b: number) => (a / gcd(a, b)) * b;
+const gcdAll = (xs: number[]) => xs.reduce(gcd);
+const lcmAll = (xs: number[]) => xs.reduce(lcm);
+const num = (v: any) => Number(String(v).replace(/[^\d.-]/g, ""));
+function fac(n: number): Array<[number, number]> {
+  const out: Array<[number, number]> = []; let m = n;
+  for (let p = 2; p * p <= m; p++) { let e = 0; while (m % p === 0) { m /= p; e++; } if (e) out.push([p, e]); }
+  if (m > 1) out.push([m, 1]); return out;
+}
+const facStr = (n: number) => n === 1 ? "1" : fac(n).map(([p, e]) => `${p}${sup(e)}`).join(" × ");
+const facMapStr = (f: Array<[number, number]>) => f.length ? f.map(([p, e]) => `${p}${sup(e)}`).join(" × ") : "1";
+const divisorsOf = (n: number) => { const d: number[] = []; for (let i = 1; i * i <= n; i++) if (n % i === 0) { d.push(i); if (i * i !== n) d.push(n / i); } return d.sort((a, b) => a - b); };
+const dcount = (n: number) => fac(n).reduce((t, [, e]) => t * (e + 1), 1);
+const join = (xs: Array<string | number>, sep = ", ") => xs.join(sep);
+
+function words(l: NumLang) {
+  const P = (en: string, hi: string, pa: string) => (l === "en" ? en : l === "hi" ? hi : pa);
+  return {
+    P,
+    HCF: P("HCF", "महत्तम समापवर्तक", "ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ"),
+    LCM: P("LCM", "लघुत्तम समापवर्त्य", "ਲਘੁਤਮ ਸਾਂਝਾ ਗੁਣਜ"),
+    ans: P("Answer", "उत्तर", "ਉੱਤਰ"),
+    divisors: P("positive divisors", "धनात्मक भाजक", "ਧਨਾਤਮਕ ਭਾਜਕ"),
+  };
+}
+const digitsOf = (t: string) => (String(t).match(/\d+/g) ?? []).map(Number);
+const sameNumber = (delivered: string, value: number | string) => {
+  const d = String(delivered).replace(/\\\(|\\\)|\$|,/g, "").match(/-?\d+(?:\.\d+)?(?:\/\d+)?/);
+  return !!d && d[0] === String(value);
+};
+
+export function composeNumberSystemExplanation(input: Input): ComposedExplanation | null {
+  try {
+    const out = compose(input);
+    return out;
+  } catch (e) { if (process.env.NUM_EXPLAIN_DEBUG) throw e; return null; }
+}
+
+function compose({ qlId, language: l, answer, state: s, stem = "" }: Input): ComposedExplanation | null {
+  const w = words(l); const { P, HCF, LCM } = w;
+  const n = Number(qlId.replace(/\D/g, ""));
+  const done = (concept: string, steps: string[], shortcut?: string, trap?: string, check?: number | string): ComposedExplanation | null => {
+    if (check !== undefined && !sameNumber(answer, check)) return null;
+    return { concept, steps, shortcut, trap, answerLine: `${w.ans}: ${answer}` };
+  };
+  // "proper" variants exclude n itself; detect from the delivered answer.
+  const properLine = (sub: number, what: "count" | "sum") => what === "count"
+    ? P(`"Proper" divisors exclude n itself, so subtract 1 from the full count.`, `"उचित" भाजकों में n स्वयं शामिल नहीं होता, इसलिए पूरी गिनती में से 1 घटाएँ।`, `"ਉਚਿਤ" ਭਾਜਕਾਂ ਵਿੱਚ n ਆਪ ਸ਼ਾਮਲ ਨਹੀਂ ਹੁੰਦਾ, ਇਸ ਲਈ ਪੂਰੀ ਗਿਣਤੀ ਵਿੱਚੋਂ 1 ਘਟਾਓ।`)
+    : P(`"Proper" divisors exclude n itself, so subtract n = ${sub} from the total.`, `"उचित" भाजकों में n स्वयं शामिल नहीं होता, इसलिए योग में से n = ${sub} घटाएँ।`, `"ਉਚਿਤ" ਭਾਜਕਾਂ ਵਿੱਚ n ਆਪ ਸ਼ਾਮਲ ਨਹੀਂ ਹੁੰਦਾ, ਇਸ ਲਈ ਜੋੜ ਵਿੱਚੋਂ n = ${sub} ਘਟਾਓ।`);
+  const resolve = (base: number, sub: number, nQualifies = true) => sameNumber(answer, base) ? { v: base, proper: false } : (nQualifies && sameNumber(answer, base - sub) ? { v: base - sub, proper: true } : null);
+  const nums = (key = "numbers") => (s[key] as any[]).map(num);
+
+  // ───────────────────────── CP-006: HCF / LCM ─────────────────────────
+  if (n === 70 || n === 72) {
+    const xs = nums(); const h = gcdAll(xs);
+    const fs = xs.map(x => `${x} = ${facStr(x)}`);
+    const common = fac(h);
+    return done(P(`${HCF} takes only the primes common to every number, each with its smallest power.`, `${HCF} में केवल वे अभाज्य गुणनखंड आते हैं जो सभी संख्याओं में हों, और घात सबसे छोटी ली जाती है।`, `${HCF} ਵਿੱਚ ਸਿਰਫ਼ ਉਹ ਅਭਾਜ ਗੁਣਨਖੰਡ ਆਉਂਦੇ ਹਨ ਜੋ ਸਾਰੀਆਂ ਸੰਖਿਆਵਾਂ ਵਿੱਚ ਹੋਣ, ਤੇ ਘਾਤ ਸਭ ਤੋਂ ਛੋਟੀ ਲਈ ਜਾਂਦੀ ਹੈ।`),
+      [fs.join(";  "),
+       P(`Common part with the smallest powers: ${facMapStr(common)} = ${h}.`, `सामान्य भाग (सबसे छोटी घात): ${facMapStr(common)} = ${h}।`, `ਸਾਂਝਾ ਹਿੱਸਾ (ਸਭ ਤੋਂ ਛੋਟੀ ਘਾਤ): ${facMapStr(common)} = ${h}।`)],
+      P(`Check: ${xs.map(x => `${x} ÷ ${h} = ${x / h}`).join(", ")} — the quotients have no common factor left.`, `जाँच: ${xs.map(x => `${x} ÷ ${h} = ${x / h}`).join(", ")} — भागफलों में अब कोई उभयनिष्ठ गुणनखंड नहीं बचता।`, `ਜਾਂਚ: ${xs.map(x => `${x} ÷ ${h} = ${x / h}`).join(", ")} — ਭਾਗਫਲਾਂ ਵਿੱਚ ਹੁਣ ਕੋਈ ਸਾਂਝਾ ਗੁਣਨਖੰਡ ਨਹੀਂ ਬਚਦਾ।`),
+      P(`Do not pick the smaller number or a common factor that is not the greatest.`, `छोटी संख्या या कोई ऐसा उभयनिष्ठ गुणनखंड न चुनें जो सबसे बड़ा नहीं है।`, `ਛੋਟੀ ਸੰਖਿਆ ਜਾਂ ਕੋਈ ਅਜਿਹਾ ਸਾਂਝਾ ਗੁਣਨਖੰਡ ਨਾ ਚੁਣੋ ਜੋ ਸਭ ਤੋਂ ਵੱਡਾ ਨਹੀਂ।`), h);
+  }
+  if (n === 71 || n === 73) {
+    const xs = nums(); const L = lcmAll(xs);
+    const fs = xs.map(x => `${x} = ${facStr(x)}`);
+    const all = new Map<number, number>(); xs.forEach(x => fac(x).forEach(([p, e]) => all.set(p, Math.max(all.get(p) ?? 0, e))));
+    const top = [...all.entries()].sort((a, b) => a[0] - b[0]);
+    return done(P(`${LCM} takes every prime that appears, each with its highest power.`, `${LCM} में हर आने वाला अभाज्य गुणनखंड उसकी सबसे बड़ी घात के साथ लिया जाता है।`, `${LCM} ਵਿੱਚ ਹਰ ਆਉਣ ਵਾਲਾ ਅਭਾਜ ਗੁਣਨਖੰਡ ਉਸਦੀ ਸਭ ਤੋਂ ਵੱਡੀ ਘਾਤ ਨਾਲ ਲਿਆ ਜਾਂਦਾ ਹੈ।`),
+      [fs.join(";  "),
+       P(`Highest powers: ${facMapStr(top)} = ${L}.`, `सबसे बड़ी घातें: ${facMapStr(top)} = ${L}।`, `ਸਭ ਤੋਂ ਵੱਡੀਆਂ ਘਾਤਾਂ: ${facMapStr(top)} = ${L}।`)],
+      P(`Check: ${L} ÷ ${xs.join(", ")} = ${xs.map(x => L / x).join(", ")} — all exact.`, `जाँच: ${L} ÷ ${xs.join(", ")} = ${xs.map(x => L / x).join(", ")} — सभी पूरे भाग।`, `ਜਾਂਚ: ${L} ÷ ${xs.join(", ")} = ${xs.map(x => L / x).join(", ")} — ਸਾਰੇ ਪੂਰੇ ਭਾਗ।`),
+      P(`The LCM must be a multiple of the largest number, so it cannot be smaller than ${Math.max(...xs)}.`, `लघुत्तम समापवर्त्य सबसे बड़ी संख्या का गुणज होता है, इसलिए यह ${Math.max(...xs)} से छोटा नहीं हो सकता।`, `ਲਘੁਤਮ ਸਾਂਝਾ ਗੁਣਜ ਸਭ ਤੋਂ ਵੱਡੀ ਸੰਖਿਆ ਦਾ ਗੁਣਜ ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ ਇਹ ${Math.max(...xs)} ਤੋਂ ਛੋਟਾ ਨਹੀਂ ਹੋ ਸਕਦਾ।`), L);
+  }
+  if (n === 74) {
+    const rows = s.rows as any[]; const last = rows[rows.length - 1]; const h = num(last.divisor);
+    return done(P(`In Euclid's division ladder the last non-zero remainder is the HCF.`, `यूक्लिड की भाग-सीढ़ी में अंतिम शून्येतर शेष ही महत्तम समापवर्तक होता है।`, `ਯੂਕਲਿਡ ਦੀ ਭਾਗ-ਪੌੜੀ ਵਿੱਚ ਆਖ਼ਰੀ ਗੈਰ-ਸਿਫ਼ਰ ਬਾਕੀ ਹੀ ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ ਹੁੰਦਾ ਹੈ।`),
+      [rows.map((r, i) => `${P("Step", "चरण", "ਪੜਾਅ")} ${i + 1}: ${r.dividend} = ${r.divisor} × ${r.quotient} + ${r.remainder}`).join("\n"),
+       P(`The remainder becomes 0 at the last step, and the divisor there is ${h}.`, `अंतिम चरण में शेष 0 हो जाता है और उस चरण का भाजक ${h} है।`, `ਆਖ਼ਰੀ ਪੜਾਅ ਵਿੱਚ ਬਾਕੀ 0 ਹੋ ਜਾਂਦਾ ਹੈ ਅਤੇ ਉਸ ਪੜਾਅ ਦਾ ਭਾਜਕ ${h} ਹੈ।`)],
+      P(`Read the last divisor, not the last quotient.`, `अंतिम भाजक पढ़ें, अंतिम भागफल नहीं।`, `ਆਖ਼ਰੀ ਭਾਜਕ ਪੜ੍ਹੋ, ਆਖ਼ਰੀ ਭਾਗਫਲ ਨਹੀਂ।`), undefined, h);
+  }
+  if (n === 75 && String(s.target) === "LCM") {
+    const [a, b] = nums().sort((x, y) => x - y); if (b % a !== 0) return null;
+    return done(P(`If the smaller number divides the larger exactly, the larger number is itself a multiple of the smaller, so it is the LCM.`, `यदि छोटी संख्या बड़ी संख्या को पूरा भाग दे, तो बड़ी संख्या स्वयं छोटी का गुणज है, इसलिए वही लघुत्तम समापवर्त्य है।`, `ਜੇ ਛੋਟੀ ਸੰਖਿਆ ਵੱਡੀ ਸੰਖਿਆ ਨੂੰ ਪੂਰਾ ਭਾਗ ਦੇਵੇ, ਤਾਂ ਵੱਡੀ ਸੰਖਿਆ ਆਪ ਛੋਟੀ ਦਾ ਗੁਣਜ ਹੈ, ਇਸ ਲਈ ਉਹੀ ਲਘੁਤਮ ਸਾਂਝਾ ਗੁਣਜ ਹੈ।`),
+      [`${b} ÷ ${a} = ${b / a}`, P(`${b} is a multiple of both ${a} and ${b}, and nothing smaller than ${b} can be a multiple of ${b}.`, `${b}, ${a} और ${b} दोनों का गुणज है, और ${b} का गुणज ${b} से छोटा नहीं हो सकता।`, `${b}, ${a} ਅਤੇ ${b} ਦੋਵਾਂ ਦਾ ਗੁਣਜ ਹੈ, ਅਤੇ ${b} ਦਾ ਗੁਣਜ ${b} ਤੋਂ ਛੋਟਾ ਨਹੀਂ ਹੋ ਸਕਦਾ।`)],
+      undefined, P(`Do not multiply the two numbers (${a * b}); that is a common multiple but not the least one.`, `दोनों संख्याओं को गुणा न करें (${a * b}); वह उभयनिष्ठ गुणज है पर सबसे छोटा नहीं।`, `ਦੋਵਾਂ ਸੰਖਿਆਵਾਂ ਨੂੰ ਗੁਣਾ ਨਾ ਕਰੋ (${a * b}); ਉਹ ਸਾਂਝਾ ਗੁਣਜ ਹੈ ਪਰ ਸਭ ਤੋਂ ਛੋਟਾ ਨਹੀਂ।`), b);
+  }
+  if (n === 75) {
+    const [a, b] = nums().sort((x, y) => x - y);
+    if (b % a !== 0) return null;
+    return done(P(`If the smaller number divides the larger exactly, the smaller number is the HCF.`, `यदि छोटी संख्या बड़ी संख्या को पूरा भाग दे, तो छोटी संख्या ही महत्तम समापवर्तक होती है।`, `ਜੇ ਛੋਟੀ ਸੰਖਿਆ ਵੱਡੀ ਸੰਖਿਆ ਨੂੰ ਪੂਰਾ ਭਾਗ ਦੇਵੇ, ਤਾਂ ਛੋਟੀ ਸੰਖਿਆ ਹੀ ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ ਹੁੰਦੀ ਹੈ।`),
+      [P(`${b} ÷ ${a} = ${b / a} exactly, so ${a} is a factor of both ${a} and ${b}.`, `${b} ÷ ${a} = ${b / a} पूरा भाग है, इसलिए ${a}, ${a} और ${b} दोनों का गुणनखंड है।`, `${b} ÷ ${a} = ${b / a} ਪੂਰਾ ਭਾਗ ਹੈ, ਇਸ ਲਈ ${a}, ${a} ਅਤੇ ${b} ਦੋਵਾਂ ਦਾ ਗੁਣਨਖੰਡ ਹੈ।`),
+       P(`No factor of ${a} can exceed ${a}, so the greatest common factor is ${a}.`, `${a} का कोई गुणनखंड ${a} से बड़ा नहीं हो सकता, इसलिए सबसे बड़ा उभयनिष्ठ गुणनखंड ${a} है।`, `${a} ਦਾ ਕੋਈ ਗੁਣਨਖੰਡ ${a} ਤੋਂ ਵੱਡਾ ਨਹੀਂ ਹੋ ਸਕਦਾ, ਇਸ ਲਈ ਸਭ ਤੋਂ ਵੱਡਾ ਸਾਂਝਾ ਗੁਣਨਖੰਡ ${a} ਹੈ।`)],
+      undefined, undefined, a);
+  }
+  if (n === 76 && String(s.target) === "HCF") {
+    const [a, b] = nums(); if (gcd(a, b) !== 1) return null;
+    return done(P(`Co-prime numbers have no common factor other than 1, so their HCF is 1.`, `सह-अभाज्य संख्याओं का 1 के अलावा कोई उभयनिष्ठ गुणनखंड नहीं होता, इसलिए उनका महत्तम समापवर्तक 1 है।`, `ਆਪਸੀ ਅਭਾਜ ਸੰਖਿਆਵਾਂ ਦਾ 1 ਤੋਂ ਇਲਾਵਾ ਕੋਈ ਸਾਂਝਾ ਗੁਣਨਖੰਡ ਨਹੀਂ ਹੁੰਦਾ, ਇਸ ਲਈ ਉਨ੍ਹਾਂ ਦਾ ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ 1 ਹੈ।`),
+      [`${a} = ${facStr(a)},  ${b} = ${facStr(b)}`, P(`No prime appears in both, so ${HCF} = 1.`, `कोई अभाज्य दोनों में नहीं है, इसलिए महत्तम समापवर्तक = 1।`, `ਕੋਈ ਅਭਾਜ ਦੋਵਾਂ ਵਿੱਚ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ = 1।`)],
+      undefined, P(`Co-prime does not mean prime — ${a} and ${b} need not be prime themselves.`, `सह-अभाज्य का अर्थ अभाज्य नहीं है — ${a} और ${b} स्वयं अभाज्य होना जरूरी नहीं।`, `ਆਪਸੀ ਅਭਾਜ ਦਾ ਅਰਥ ਅਭਾਜ ਨਹੀਂ — ${a} ਅਤੇ ${b} ਦਾ ਆਪ ਅਭਾਜ ਹੋਣਾ ਜ਼ਰੂਰੀ ਨਹੀਂ।`), 1);
+  }
+  if (n === 76) {
+    const [a, b] = nums();
+    if (gcd(a, b) !== 1) return null;
+    return done(P(`For co-prime numbers the HCF is 1, so LCM = product of the numbers.`, `सह-अभाज्य संख्याओं का महत्तम समापवर्तक 1 होता है, इसलिए लघुत्तम समापवर्त्य = दोनों का गुणनफल।`, `ਆਪਸੀ ਅਭਾਜ ਸੰਖਿਆਵਾਂ ਦਾ ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ 1 ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ ਲਘੁਤਮ ਸਾਂਝਾ ਗੁਣਜ = ਦੋਵਾਂ ਦਾ ਗੁਣਨਫਲ।`),
+      [P(`${a} = ${facStr(a)} and ${b} = ${facStr(b)} share no prime, so they are co-prime.`, `${a} = ${facStr(a)} और ${b} = ${facStr(b)} में कोई साझा अभाज्य नहीं, अतः ये सह-अभाज्य हैं।`, `${a} = ${facStr(a)} ਅਤੇ ${b} = ${facStr(b)} ਵਿੱਚ ਕੋਈ ਸਾਂਝਾ ਅਭਾਜ ਨਹੀਂ, ਇਸ ਲਈ ਇਹ ਆਪਸੀ ਅਭਾਜ ਹਨ।`),
+       `${LCM} = ${a} × ${b} = ${a * b}`], undefined, undefined, a * b);
+  }
+  if (n === 77) {
+    const known = num(s.known), h = num(s.hcf), L = num(s.lcm); const other = (h * L) / known;
+    if (!Number.isInteger(other)) return null;
+    return done(P(`For two numbers, HCF × LCM = product of the numbers.`, `दो संख्याओं के लिए महत्तम समापवर्तक × लघुत्तम समापवर्त्य = दोनों संख्याओं का गुणनफल।`, `ਦੋ ਸੰਖਿਆਵਾਂ ਲਈ ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ × ਲਘੁਤਮ ਸਾਂਝਾ ਗੁਣਜ = ਦੋਵਾਂ ਸੰਖਿਆਵਾਂ ਦਾ ਗੁਣਨਫਲ।`),
+      [`${h} × ${L} = ${h * L}`, P(`Other number = ${h * L} ÷ ${known} = ${other}.`, `दूसरी संख्या = ${h * L} ÷ ${known} = ${other}।`, `ਦੂਜੀ ਸੰਖਿਆ = ${h * L} ÷ ${known} = ${other}।`)],
+      P(`Check: ${h} divides ${other} and ${other} divides ${L}.`, `जाँच: ${h}, ${other} को भाग देता है और ${other}, ${L} को भाग देता है।`, `ਜਾਂਚ: ${h}, ${other} ਨੂੰ ਭਾਗ ਦਿੰਦਾ ਹੈ ਅਤੇ ${other}, ${L} ਨੂੰ ਭਾਗ ਦਿੰਦਾ ਹੈ।`), undefined, other);
+  }
+  if (n === 78) {
+    const h = num(s.hcf), L = num(s.lcm);
+    const pairs = (s.optionPairs as string[]).map(t => (t.match(/\d+/g) as string[]).map(Number));
+    const rows = pairs.map(([a, b]) => ({ a, b, g: gcd(a, b), l: lcm(a, b) }));
+    const good = rows.find(r => r.g === h && r.l === L); if (!good) return null;
+    if (digitsOf(answer).sort((x, y) => x - y).join() !== [good.a, good.b].sort((x, y) => x - y).join()) return null;
+    return done(P(`A valid pair must have the given HCF and LCM, so its product must equal HCF × LCM = ${h * L}.`, `सही जोड़ी का महत्तम समापवर्तक और लघुत्तम समापवर्त्य दिए गए मानों के बराबर होना चाहिए, इसलिए उसका गुणनफल ${h} × ${L} = ${h * L} होना चाहिए।`, `ਸਹੀ ਜੋੜੀ ਦਾ ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ ਅਤੇ ਲਘੁਤਮ ਸਾਂਝਾ ਗੁਣਜ ਦਿੱਤੇ ਮੁੱਲਾਂ ਦੇ ਬਰਾਬਰ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ, ਇਸ ਲਈ ਗੁਣਨਫਲ ${h} × ${L} = ${h * L} ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ।`),
+      [rows.map(r => `(${r.a}, ${r.b}):  ${r.a} × ${r.b} = ${r.a * r.b};  ${HCF} = ${r.g};  ${LCM} = ${r.l}  ${r.g === h && r.l === L ? "✓" : "✗"}`).join("\n"),
+       P(`Only (${good.a}, ${good.b}) gives both HCF ${h} and LCM ${L}.`, `केवल (${good.a}, ${good.b}) से ${h} और ${L} दोनों मिलते हैं।`, `ਸਿਰਫ਼ (${good.a}, ${good.b}) ਤੋਂ ${h} ਅਤੇ ${L} ਦੋਵੇਂ ਮਿਲਦੇ ਹਨ।`)],
+      P(`Test the product first — it removes wrong options without factorising.`, `पहले गुणनफल जाँचें — इससे गलत विकल्प बिना गुणनखंड किए हट जाते हैं।`, `ਪਹਿਲਾਂ ਗੁਣਨਫਲ ਜਾਂਚੋ — ਇਸ ਨਾਲ ਗਲਤ ਵਿਕਲਪ ਬਿਨਾਂ ਗੁਣਨਖੰਡ ਕੀਤੇ ਹਟ ਜਾਂਦੇ ਹਨ।`),
+      P(`A pair with the right product can still fail on HCF or LCM, so check both.`, `सही गुणनफल वाली जोड़ी भी महत्तम समापवर्तक या लघुत्तम समापवर्त्य में गलत हो सकती है, इसलिए दोनों जाँचें।`, `ਸਹੀ ਗੁਣਨਫਲ ਵਾਲੀ ਜੋੜੀ ਵੀ ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ ਜਾਂ ਲਘੁਤਮ ਸਾਂਝਾ ਗੁਣਜ ਵਿੱਚ ਗਲਤ ਹੋ ਸਕਦੀ ਹੈ, ਇਸ ਲਈ ਦੋਵੇਂ ਜਾਂਚੋ।`));
+  }
+  if (n === 79) {
+    const h = num(s.hcf), L = num(s.lcm); const q = L / h; if (!Number.isInteger(q)) return null;
+    const f = fac(q); const count = q === 1 ? 1 : 2 ** (f.length - 1);
+    return done(P(`Write the numbers as ${h === 1 ? "" : h}x and ${h === 1 ? "" : h}y with x, y co-prime and xy = LCM ÷ HCF.`, `संख्याओं को ${h === 1 ? "" : h}x और ${h === 1 ? "" : h}y लिखें, जहाँ x, y सह-अभाज्य हों और xy = लघुत्तम समापवर्त्य ÷ महत्तम समापवर्तक।`, `ਸੰਖਿਆਵਾਂ ਨੂੰ ${h === 1 ? "" : h}x ਅਤੇ ${h === 1 ? "" : h}y ਲਿਖੋ, ਜਿੱਥੇ x, y ਆਪਸੀ ਅਭਾਜ ਹੋਣ ਅਤੇ xy = ਲਘੁਤਮ ਸਾਂਝਾ ਗੁਣਜ ÷ ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ।`),
+      [`xy = ${L} ÷ ${h} = ${q} = ${facStr(q)}`,
+       P(`Co-prime x, y: each prime power of ${q} goes wholly to x or wholly to y. With ${f.length} distinct prime(s), that gives 2^${f.length} ordered splits, so 2^${Math.max(f.length - 1, 0)} = ${count} unordered pairs.`, `सह-अभाज्य x, y के लिए ${q} की हर अभाज्य घात पूरी x में या पूरी y में जाती है। ${f.length} भिन्न अभाज्य होने पर क्रमित विभाजन 2^${f.length} होते हैं, अतः अक्रमित जोड़ियाँ 2^${Math.max(f.length - 1, 0)} = ${count}।`, `ਆਪਸੀ ਅਭਾਜ x, y ਲਈ ${q} ਦੀ ਹਰ ਅਭਾਜ ਘਾਤ ਪੂਰੀ x ਵਿੱਚ ਜਾਂ ਪੂਰੀ y ਵਿੱਚ ਜਾਂਦੀ ਹੈ। ${f.length} ਵੱਖਰੇ ਅਭਾਜ ਹੋਣ 'ਤੇ ਕ੍ਰਮਵਾਰ ਵੰਡ 2^${f.length} ਹੁੰਦੀ ਹੈ, ਇਸ ਲਈ ਬਿਨਾਂ ਕ੍ਰਮ ਜੋੜੀਆਂ 2^${Math.max(f.length - 1, 0)} = ${count}।`)],
+      P(`Count distinct primes of the quotient, then use 2^(k−1) for unordered pairs.`, `भागफल के भिन्न अभाज्य गिनें, फिर अक्रमित जोड़ियों के लिए 2^(k−1) लगाएँ।`, `ਭਾਗਫਲ ਦੇ ਵੱਖਰੇ ਅਭਾਜ ਗਿਣੋ, ਫਿਰ ਬਿਨਾਂ ਕ੍ਰਮ ਜੋੜੀਆਂ ਲਈ 2^(k−1) ਵਰਤੋ।`),
+      P(`Do not split one prime power between x and y — they would no longer be co-prime.`, `एक अभाज्य घात को x और y में न बाँटें — तब वे सह-अभाज्य नहीं रहेंगी।`, `ਇੱਕ ਅਭਾਜ ਘਾਤ ਨੂੰ x ਅਤੇ y ਵਿੱਚ ਨਾ ਵੰਡੋ — ਫਿਰ ਉਹ ਆਪਸੀ ਅਭਾਜ ਨਹੀਂ ਰਹਿਣਗੇ।`), count);
+  }
+  if (n === 80 || n === 81) {
+    const key = n === 80 ? "values" : "intervals"; const xs = nums(key); const unit = s.unit ?? "";
+    const r = n === 80 ? gcdAll(xs) : lcmAll(xs);
+    return done(n === 80
+      ? P(`"Equal, largest, no waste" means the HCF of the lengths.`, `"बराबर, सबसे बड़े, बिना शेष" का अर्थ है लंबाइयों का महत्तम समापवर्तक।`, `"ਬਰਾਬਰ, ਸਭ ਤੋਂ ਵੱਡੇ, ਬਿਨਾਂ ਬਚਤ" ਦਾ ਅਰਥ ਹੈ ਲੰਬਾਈਆਂ ਦਾ ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ।`)
+      : P(`"Together again" means the LCM of the intervals — the first common multiple.`, `"फिर साथ" का अर्थ है अंतरालों का लघुत्तम समापवर्त्य — पहला उभयनिष्ठ गुणज।`, `"ਮੁੜ ਇਕੱਠੇ" ਦਾ ਅਰਥ ਹੈ ਅੰਤਰਾਲਾਂ ਦਾ ਲਘੁਤਮ ਸਾਂਝਾ ਗੁਣਜ — ਪਹਿਲਾ ਸਾਂਝਾ ਗੁਣਜ।`),
+      [xs.map(x => `${x} = ${facStr(x)}`).join(";  "),
+       n === 80 ? P(`${HCF} = ${r}, so each portion is ${r} ${unit}.`, `महत्तम समापवर्तक = ${r}, इसलिए प्रत्येक भाग ${r} ${unit} का है।`, `ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ = ${r}, ਇਸ ਲਈ ਹਰ ਹਿੱਸਾ ${r} ${unit} ਦਾ ਹੈ।`)
+               : P(`${LCM} = ${r}, so they next coincide after ${r} ${unit}.`, `लघुत्तम समापवर्त्य = ${r}, इसलिए वे अगली बार ${r} ${unit} बाद साथ होंगी।`, `ਲਘੁਤਮ ਸਾਂਝਾ ਗੁਣਜ = ${r}, ਇਸ ਲਈ ਉਹ ਅਗਲੀ ਵਾਰ ${r} ${unit} ਬਾਅਦ ਇਕੱਠੀਆਂ ਹੋਣਗੀਆਂ।`)],
+      n === 80 ? P(`Check: ${xs.map(x => `${x} ÷ ${r} = ${x / r}`).join(", ")} pieces — all whole numbers.`, `जाँच: ${xs.map(x => `${x} ÷ ${r} = ${x / r}`).join(", ")} भाग — सभी पूर्ण संख्याएँ।`, `ਜਾਂਚ: ${xs.map(x => `${x} ÷ ${r} = ${x / r}`).join(", ")} ਹਿੱਸੇ — ਸਾਰੇ ਪੂਰਨ ਅੰਕ।`) : undefined,
+      n === 80 ? P(`Do not use the LCM here: a piece cannot be longer than the shortest length.`, `यहाँ लघुत्तम समापवर्त्य न लें: कोई भाग सबसे छोटी लंबाई से बड़ा नहीं हो सकता।`, `ਇੱਥੇ ਲਘੁਤਮ ਸਾਂਝਾ ਗੁਣਜ ਨਾ ਲਓ: ਕੋਈ ਹਿੱਸਾ ਸਭ ਤੋਂ ਛੋਟੀ ਲੰਬਾਈ ਤੋਂ ਵੱਡਾ ਨਹੀਂ ਹੋ ਸਕਦਾ।`)
+              : P(`Time 0 is the starting moment; the question asks for the next meeting, so take the first positive common multiple.`, `समय 0 शुरुआती क्षण है; प्रश्न अगली बार पूछता है, इसलिए पहला धनात्मक उभयनिष्ठ गुणज लें।`, `ਸਮਾਂ 0 ਸ਼ੁਰੂਆਤੀ ਪਲ ਹੈ; ਸਵਾਲ ਅਗਲੀ ਵਾਰ ਪੁੱਛਦਾ ਹੈ, ਇਸ ਲਈ ਪਹਿਲਾ ਧਨਾਤਮਕ ਸਾਂਝਾ ਗੁਣਜ ਲਓ।`), r);
+  }
+  if (n === 82 || n === 83) {
+    const ds = nums("divisors"); const L = lcmAll(ds); const up = n === 82; const bound = num(up ? s.lowerBound : s.upperBound);
+    const k = Math.floor(bound / L), r = bound - k * L; const res = up ? (r === 0 ? bound : (k + 1) * L) : k * L;
+    return done(P(`A number divisible by ${ds.join(", ")} must be a multiple of their LCM.`, `${ds.join(", ")} से विभाज्य संख्या इनके लघुत्तम समापवर्त्य का गुणज होती है।`, `${ds.join(", ")} ਨਾਲ ਭਾਜਯ ਸੰਖਿਆ ਇਨ੍ਹਾਂ ਦੇ ਲਘੁਤਮ ਸਾਂਝੇ ਗੁਣਜ ਦਾ ਗੁਣਜ ਹੁੰਦੀ ਹੈ।`),
+      [`${LCM}(${ds.join(", ")}) = ${L}`,
+       P(`${bound} = ${L} × ${k} + ${r}.`, `${bound} = ${L} × ${k} + ${r}।`, `${bound} = ${L} × ${k} + ${r}।`),
+       up ? P(`${r === 0 ? "The bound is itself a multiple" : `Next multiple above: ${L} × ${k + 1}`} = ${res}.`, `${r === 0 ? "सीमा स्वयं गुणज है" : `ऊपर का अगला गुणज: ${L} × ${k + 1}`} = ${res}।`, `${r === 0 ? "ਹੱਦ ਆਪ ਗੁਣਜ ਹੈ" : `ਉੱਪਰਲਾ ਅਗਲਾ ਗੁਣਜ: ${L} × ${k + 1}`} = ${res}।`)
+          : P(`Largest multiple not above ${bound}: ${L} × ${k} = ${res}.`, `${bound} से अधिक न होने वाला सबसे बड़ा गुणज: ${L} × ${k} = ${res}।`, `${bound} ਤੋਂ ਵੱਧ ਨਾ ਹੋਣ ਵਾਲਾ ਸਭ ਤੋਂ ਵੱਡਾ ਗੁਣਜ: ${L} × ${k} = ${res}।`)],
+      up ? P(`"Not less than" includes the bound itself if it is already a multiple.`, `"से कम नहीं" में सीमा स्वयं भी शामिल है यदि वह पहले से गुणज हो।`, `"ਤੋਂ ਘੱਟ ਨਹੀਂ" ਵਿੱਚ ਹੱਦ ਆਪ ਵੀ ਸ਼ਾਮਲ ਹੈ ਜੇ ਉਹ ਪਹਿਲਾਂ ਹੀ ਗੁਣਜ ਹੋਵੇ।`)
+         : P(`"Not exceeding" includes the bound itself if it is already a multiple.`, `"से अधिक नहीं" में सीमा स्वयं भी शामिल है यदि वह पहले से गुणज हो।`, `"ਤੋਂ ਵੱਧ ਨਹੀਂ" ਵਿੱਚ ਹੱਦ ਆਪ ਵੀ ਸ਼ਾਮਲ ਹੈ ਜੇ ਉਹ ਪਹਿਲਾਂ ਹੀ ਗੁਣਜ ਹੋਵੇ।`), undefined, res);
+  }
+  if (n === 84) {
+    const xs = nums().sort((a, b) => a - b); const diffs = xs.slice(1).map((x, i) => x - xs[i]); const d = gcdAll(diffs);
+    return done(P(`Numbers leaving the same remainder when divided by d have differences divisible by d, so d = HCF of the differences.`, `जो संख्याएँ d से भाग देने पर समान शेष छोड़ती हैं, उनके अंतर d से विभाज्य होते हैं; इसलिए d = अंतरों का महत्तम समापवर्तक।`, `ਜੋ ਸੰਖਿਆਵਾਂ d ਨਾਲ ਭਾਗ ਦੇਣ 'ਤੇ ਇੱਕੋ ਬਾਕੀ ਛੱਡਦੀਆਂ ਹਨ, ਉਨ੍ਹਾਂ ਦੇ ਅੰਤਰ d ਨਾਲ ਭਾਜਯ ਹੁੰਦੇ ਹਨ; ਇਸ ਲਈ d = ਅੰਤਰਾਂ ਦਾ ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ।`),
+      [P(`Differences: ${diffs.map((x, i) => `${xs[i + 1]} − ${xs[i]} = ${x}`).join(", ")}.`, `अंतर: ${diffs.map((x, i) => `${xs[i + 1]} − ${xs[i]} = ${x}`).join(", ")}।`, `ਅੰਤਰ: ${diffs.map((x, i) => `${xs[i + 1]} − ${xs[i]} = ${x}`).join(", ")}।`),
+       `${HCF}(${diffs.join(", ")}) = ${d}`,
+       P(`Check: ${xs.join(", ")} each leave remainder ${xs[0] % d} on division by ${d}.`, `जाँच: ${xs.join(", ")} को ${d} से भाग देने पर प्रत्येक का शेष ${xs[0] % d} है।`, `ਜਾਂਚ: ${xs.join(", ")} ਨੂੰ ${d} ਨਾਲ ਭਾਗ ਦੇਣ 'ਤੇ ਹਰੇਕ ਦਾ ਬਾਕੀ ${xs[0] % d} ਹੈ।`)],
+      undefined, P(`Take the HCF of the differences, not of the numbers themselves.`, `संख्याओं का नहीं, उनके अंतरों का महत्तम समापवर्तक लें।`, `ਸੰਖਿਆਵਾਂ ਦਾ ਨਹੀਂ, ਉਨ੍ਹਾਂ ਦੇ ਅੰਤਰਾਂ ਦਾ ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ ਲਓ।`), d);
+  }
+  if (n === 85) {
+    const xs = nums(), rs = nums("remainders"); const adj = xs.map((x, i) => x - rs[i]); const d = gcdAll(adj);
+    if (d <= Math.max(...rs)) return null;
+    return done(P(`If d leaves remainder r on dividing N, then d divides N − r. So d is the HCF of the numbers after removing their remainders, and d must exceed every remainder.`, `यदि d से N को भाग देने पर शेष r बचे, तो d, N − r को भाग देता है। इसलिए शेष घटाने के बाद की संख्याओं का महत्तम समापवर्तक ही d है, और d प्रत्येक शेष से बड़ा होना चाहिए।`, `ਜੇ d ਨਾਲ N ਨੂੰ ਭਾਗ ਦੇਣ 'ਤੇ ਬਾਕੀ r ਬਚੇ, ਤਾਂ d, N − r ਨੂੰ ਭਾਗ ਦਿੰਦਾ ਹੈ। ਇਸ ਲਈ ਬਾਕੀ ਘਟਾਉਣ ਮਗਰੋਂ ਦੀਆਂ ਸੰਖਿਆਵਾਂ ਦਾ ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ ਹੀ d ਹੈ, ਅਤੇ d ਹਰ ਬਾਕੀ ਤੋਂ ਵੱਡਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ।`),
+      [xs.map((x, i) => `${x} − ${rs[i]} = ${adj[i]}`).join(";  "), `${HCF}(${adj.join(", ")}) = ${d}`,
+       P(`${d} is greater than the largest remainder ${Math.max(...rs)}, so it is valid.`, `${d}, सबसे बड़े शेष ${Math.max(...rs)} से बड़ा है, इसलिए मान्य है।`, `${d}, ਸਭ ਤੋਂ ਵੱਡੇ ਬਾਕੀ ${Math.max(...rs)} ਤੋਂ ਵੱਡਾ ਹੈ, ਇਸ ਲਈ ਠੀਕ ਹੈ।`)],
+      undefined, P(`A divisor must be larger than its remainder — reject any HCF that is not.`, `भाजक अपने शेष से बड़ा होना चाहिए — जो महत्तम समापवर्तक ऐसा न हो उसे छोड़ दें।`, `ਭਾਜਕ ਆਪਣੇ ਬਾਕੀ ਤੋਂ ਵੱਡਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ — ਜੋ ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ ਅਜਿਹਾ ਨਾ ਹੋਵੇ ਉਸਨੂੰ ਛੱਡ ਦਿਓ।`), d);
+  }
+  if (n === 86) {
+    const ds = nums("divisors"); const r = num(s.commonRemainder); const L = lcmAll(ds); const res = L + r;
+    if (r >= Math.min(...ds)) return null;
+    return done(P(`A number leaving remainder r on division by each divisor is (a multiple of the LCM) + r.`, `प्रत्येक भाजक से भाग देने पर शेष r देने वाली संख्या = (लघुत्तम समापवर्त्य का गुणज) + r।`, `ਹਰ ਭਾਜਕ ਨਾਲ ਭਾਗ ਦੇਣ 'ਤੇ ਬਾਕੀ r ਦੇਣ ਵਾਲੀ ਸੰਖਿਆ = (ਲਘੁਤਮ ਸਾਂਝੇ ਗੁਣਜ ਦਾ ਗੁਣਜ) + r।`),
+      [`${LCM}(${ds.join(", ")}) = ${L}`,
+       P(`Least such number = ${L} + ${r} = ${res}.`, `ऐसी सबसे छोटी संख्या = ${L} + ${r} = ${res}।`, `ਅਜਿਹੀ ਸਭ ਤੋਂ ਛੋਟੀ ਸੰਖਿਆ = ${L} + ${r} = ${res}।`),
+       P(`Check: ${res} ÷ ${ds.join(" and ")} leaves remainder ${r} each time, and ${res} is greater than every divisor.`, `जाँच: ${res} को ${ds.join(" और ")} से भाग देने पर हर बार शेष ${r} बचता है, और ${res} प्रत्येक भाजक से बड़ा है।`, `ਜਾਂਚ: ${res} ਨੂੰ ${ds.join(" ਅਤੇ ")} ਨਾਲ ਭਾਗ ਦੇਣ 'ਤੇ ਹਰ ਵਾਰ ਬਾਕੀ ${r} ਬਚਦਾ ਹੈ, ਅਤੇ ${res} ਹਰ ਭਾਜਕ ਤੋਂ ਵੱਡਾ ਹੈ।`)],
+      undefined, P(`The multiple of the LCM itself (remainder 0) is not the answer; add the remainder.`, `लघुत्तम समापवर्त्य स्वयं (शेष 0) उत्तर नहीं है; शेष जोड़ना जरूरी है।`, `ਲਘੁਤਮ ਸਾਂਝਾ ਗੁਣਜ ਆਪ (ਬਾਕੀ 0) ਉੱਤਰ ਨਹੀਂ; ਬਾਕੀ ਜੋੜਨਾ ਜ਼ਰੂਰੀ ਹੈ।`), res);
+  }
+  if (n === 87 || n === 88) {
+    const N = num(s.number), ds = nums("divisors"); const L = lcmAll(ds); const r = N % L; const add = n === 87;
+    const res = add ? (r === 0 ? 0 : L - r) : r; if (res === 0) return null;
+    return done(add
+      ? P(`To make a number divisible by several divisors, add just enough to reach the next multiple of their LCM.`, `किसी संख्या को कई भाजकों से विभाज्य बनाने के लिए लघुत्तम समापवर्त्य के अगले गुणज तक पहुँचने जितना जोड़ें।`, `ਕਿਸੇ ਸੰਖਿਆ ਨੂੰ ਕਈ ਭਾਜਕਾਂ ਨਾਲ ਭਾਜਯ ਬਣਾਉਣ ਲਈ ਲਘੁਤਮ ਸਾਂਝੇ ਗੁਣਜ ਦੇ ਅਗਲੇ ਗੁਣਜ ਤੱਕ ਪਹੁੰਚਣ ਜਿੰਨਾ ਜੋੜੋ।`)
+      : P(`To make a number divisible by several divisors, subtract the remainder left on division by their LCM.`, `किसी संख्या को कई भाजकों से विभाज्य बनाने के लिए लघुत्तम समापवर्त्य से भाग देने पर बचा शेष घटाएँ।`, `ਕਿਸੇ ਸੰਖਿਆ ਨੂੰ ਕਈ ਭਾਜਕਾਂ ਨਾਲ ਭਾਜਯ ਬਣਾਉਣ ਲਈ ਲਘੁਤਮ ਸਾਂਝੇ ਗੁਣਜ ਨਾਲ ਭਾਗ ਦੇਣ 'ਤੇ ਬਚਿਆ ਬਾਕੀ ਘਟਾਓ।`),
+      [`${LCM}(${ds.join(", ")}) = ${L}`, `${N} = ${L} × ${Math.floor(N / L)} + ${r}`,
+       add ? P(`Number to add = ${L} − ${r} = ${res}  (giving ${N + res}).`, `जोड़ने वाली संख्या = ${L} − ${r} = ${res}  (परिणाम ${N + res})।`, `ਜੋੜਨ ਵਾਲੀ ਸੰਖਿਆ = ${L} − ${r} = ${res}  (ਨਤੀਜਾ ${N + res})।`)
+           : P(`Number to subtract = the remainder ${r}  (giving ${N - res}).`, `घटाने वाली संख्या = शेष ${r}  (परिणाम ${N - res})।`, `ਘਟਾਉਣ ਵਾਲੀ ਸੰਖਿਆ = ਬਾਕੀ ${r}  (ਨਤੀਜਾ ${N - res})।`)],
+      undefined, add ? P(`Adding the remainder ${r} itself is a common mistake; the amount needed is ${L} − ${r}.`, `शेष ${r} स्वयं जोड़ना आम गलती है; आवश्यक राशि ${L} − ${r} है।`, `ਬਾਕੀ ${r} ਆਪ ਜੋੜਨਾ ਆਮ ਗਲਤੀ ਹੈ; ਲੋੜੀਂਦੀ ਮਾਤਰਾ ${L} − ${r} ਹੈ।`)
+                  : P(`Subtracting ${L} − ${r} instead of ${r} is a common mistake.`, `${r} की जगह ${L} − ${r} घटाना आम गलती है।`, `${r} ਦੀ ਥਾਂ ${L} − ${r} ਘਟਾਉਣਾ ਆਮ ਗਲਤੀ ਹੈ।`), res);
+  }
+  if (n === 89) {
+    const ds = nums("divisors"); const k = num(s.deficiency), lo = num(s.lowerBound); const L = lcmAll(ds);
+    let m = 1; while (m * L - k <= lo) m++; const res = m * L - k;
+    return done(P(`"${k} less than a multiple of the LCM" means the number is (multiple of LCM) − ${k}.`, `"लघुत्तम समापवर्त्य के गुणज से ${k} कम" का अर्थ है: संख्या = (लघुत्तम समापवर्त्य का गुणज) − ${k}।`, `"ਲਘੁਤਮ ਸਾਂਝੇ ਗੁਣਜ ਦੇ ਗੁਣਜ ਤੋਂ ${k} ਘੱਟ" ਦਾ ਅਰਥ ਹੈ: ਸੰਖਿਆ = (ਲਘੁਤਮ ਸਾਂਝੇ ਗੁਣਜ ਦਾ ਗੁਣਜ) − ${k}।`),
+      [`${LCM}(${ds.join(", ")}) = ${L}`, `${L}m − ${k} > ${lo}  →  ${L} × ${m} − ${k} = ${res}`,
+       P(`Check: ${res} + ${k} = ${res + k} = ${L} × ${m}, and the previous value ${(m - 1) * L - k} is not greater than ${lo}.`, `जाँच: ${res} + ${k} = ${res + k} = ${L} × ${m}, और पिछला मान ${(m - 1) * L - k}, ${lo} से बड़ा नहीं है।`, `ਜਾਂਚ: ${res} + ${k} = ${res + k} = ${L} × ${m}, ਅਤੇ ਪਿਛਲਾ ਮੁੱਲ ${(m - 1) * L - k}, ${lo} ਤੋਂ ਵੱਡਾ ਨਹੀਂ ਹੈ।`)],
+      undefined, P(`Do not stop at the multiple itself — subtract ${k} and then re-check the lower limit.`, `गुणज पर न रुकें — ${k} घटाएँ और फिर निचली सीमा दोबारा जाँचें।`, `ਗੁਣਜ 'ਤੇ ਨਾ ਰੁਕੋ — ${k} ਘਟਾਓ ਅਤੇ ਫਿਰ ਹੇਠਲੀ ਹੱਦ ਦੁਬਾਰਾ ਜਾਂਚੋ।`), res);
+  }
+  if (n === 90) {
+    const ds = nums("divisors"); const lo = num(s.lower), hi = num(s.upper); const L = lcmAll(ds);
+    const first = Math.ceil(lo / L) * L, last = Math.floor(hi / L) * L; const cnt = last >= first ? (last - first) / L + 1 : 0;
+    return done(P(`Numbers divisible by ${ds.join(" and ")} are exactly the multiples of their LCM.`, `${ds.join(" और ")} से विभाज्य संख्याएँ ठीक उनके लघुत्तम समापवर्त्य के गुणज होती हैं।`, `${ds.join(" ਅਤੇ ")} ਨਾਲ ਭਾਜਯ ਸੰਖਿਆਵਾਂ ਠੀਕ ਉਨ੍ਹਾਂ ਦੇ ਲਘੁਤਮ ਸਾਂਝੇ ਗੁਣਜ ਦੇ ਗੁਣਜ ਹੁੰਦੀਆਂ ਹਨ।`),
+      [`${LCM}(${ds.join(", ")}) = ${L}`,
+       P(`First multiple in range: ${first}; last multiple in range: ${last}.`, `सीमा में पहला गुणज: ${first}; अंतिम गुणज: ${last}।`, `ਹੱਦ ਵਿੱਚ ਪਹਿਲਾ ਗੁਣਜ: ${first}; ਆਖ਼ਰੀ ਗੁਣਜ: ${last}।`),
+       P(`Count = (${last} − ${first}) ÷ ${L} + 1 = ${cnt}.`, `गिनती = (${last} − ${first}) ÷ ${L} + 1 = ${cnt}।`, `ਗਿਣਤੀ = (${last} − ${first}) ÷ ${L} + 1 = ${cnt}।`)],
+      P(`Count = (last − first) ÷ LCM + 1 — add 1 because both ends are included.`, `गिनती = (अंतिम − पहला) ÷ लघुत्तम समापवर्त्य + 1 — दोनों सिरे शामिल हैं, इसलिए 1 जोड़ें।`, `ਗਿਣਤੀ = (ਆਖ਼ਰੀ − ਪਹਿਲਾ) ÷ ਲਘੁਤਮ ਸਾਂਝਾ ਗੁਣਜ + 1 — ਦੋਵੇਂ ਸਿਰੇ ਸ਼ਾਮਲ ਹਨ, ਇਸ ਲਈ 1 ਜੋੜੋ।`), undefined, cnt);
+  }
+  if (n === 91 || n === 92) {
+    const rs = (s.rationals as any[]).map(r => [num(r.numerator), num(r.denominator)]); const nu = rs.map(r => r[0]), de = rs.map(r => r[1]);
+    const hcfMode = n === 91; const top = hcfMode ? gcdAll(nu) : lcmAll(nu), bot = hcfMode ? lcmAll(de) : gcdAll(de); const g = gcd(top, bot);
+    const res = bot / g === 1 ? String(top / g) : `${top / g}/${bot / g}`;
+    if (String(answer).replace(/\s/g, "") !== res) return null;
+    const shown = (s.displayValues as string[]).join(", ");
+    return done(hcfMode
+      ? P(`For fractions in lowest terms: HCF = HCF of numerators ÷ LCM of denominators.`, `न्यूनतम रूप के भिन्नों के लिए: महत्तम समापवर्तक = अंशों का महत्तम समापवर्तक ÷ हरों का लघुत्तम समापवर्त्य।`, `ਨਿਊਨਤਮ ਰੂਪ ਦੇ ਭਿੰਨਾਂ ਲਈ: ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ = ਅੰਸ਼ਾਂ ਦਾ ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ ÷ ਹਰਾਂ ਦਾ ਲਘੁਤਮ ਸਾਂਝਾ ਗੁਣਜ।`)
+      : P(`For fractions in lowest terms: LCM = LCM of numerators ÷ HCF of denominators.`, `न्यूनतम रूप के भिन्नों के लिए: लघुत्तम समापवर्त्य = अंशों का लघुत्तम समापवर्त्य ÷ हरों का महत्तम समापवर्तक।`, `ਨਿਊਨਤਮ ਰੂਪ ਦੇ ਭਿੰਨਾਂ ਲਈ: ਲਘੁਤਮ ਸਾਂਝਾ ਗੁਣਜ = ਅੰਸ਼ਾਂ ਦਾ ਲਘੁਤਮ ਸਾਂਝਾ ਗੁਣਜ ÷ ਹਰਾਂ ਦਾ ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ।`),
+      [P(`Write ${shown} as fractions: ${rs.map(r => `${r[0]}/${r[1]}`).join(", ")}.`, `${shown} को भिन्न में लिखें: ${rs.map(r => `${r[0]}/${r[1]}`).join(", ")}।`, `${shown} ਨੂੰ ਭਿੰਨ ਵਜੋਂ ਲਿਖੋ: ${rs.map(r => `${r[0]}/${r[1]}`).join(", ")}।`),
+       hcfMode ? `${HCF}(${nu.join(", ")}) = ${top};  ${LCM}(${de.join(", ")}) = ${bot}` : `${LCM}(${nu.join(", ")}) = ${top};  ${HCF}(${de.join(", ")}) = ${bot}`,
+       `${top}/${bot} = ${res}`], undefined,
+      P(`Convert decimals to fractions in lowest terms first; the rule fails otherwise.`, `पहले दशमलव को न्यूनतम रूप के भिन्न में बदलें; अन्यथा यह नियम गलत हो जाता है।`, `ਪਹਿਲਾਂ ਦਸ਼ਮਲਵ ਨੂੰ ਨਿਊਨਤਮ ਰੂਪ ਦੇ ਭਿੰਨ ਵਿੱਚ ਬਦਲੋ; ਨਹੀਂ ਤਾਂ ਇਹ ਨਿਯਮ ਗਲਤ ਹੋ ਜਾਂਦਾ ਹੈ।`));
+  }
+  if (n === 93 && s.claimMode !== undefined) {
+    const mode = Number(s.claimMode); const truth = String(s.correctTruth); const sn = (stem.match(/\d+/g) ?? []).map(Number);
+    if (mode === 0) { const a = num(s.a), b = num(s.b); const g = gcd(a, b), L = lcm(a, b); if (g * L !== a * b) return null;
+      return done(P(`For two positive integers, HCF × LCM = their product — always.`, `दो धनात्मक पूर्णांकों के लिए महत्तम समापवर्तक × लघुत्तम समापवर्त्य = उनका गुणनफल — सदैव।`, `ਦੋ ਧਨਾਤਮਕ ਪੂਰਨ ਅੰਕਾਂ ਲਈ ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ × ਲਘੁਤਮ ਸਾਂਝਾ ਗੁਣਜ = ਉਨ੍ਹਾਂ ਦਾ ਗੁਣਨਫਲ — ਹਮੇਸ਼ਾ।`),
+        [`${HCF}(${a}, ${b}) = ${g};  ${LCM}(${a}, ${b}) = ${L}`, `${g} × ${L} = ${g * L} = ${a} × ${b}`, P(`So the claim is true.`, `अतः दावा सत्य है।`, `ਇਸ ਲਈ ਦਾਅਵਾ ਸਹੀ ਹੈ।`)], undefined, P(`This identity holds for two numbers only.`, `यह सर्वसमिका केवल दो संख्याओं के लिए सत्य है।`, `ਇਹ ਸਮੀਕਰਨ ਸਿਰਫ਼ ਦੋ ਸੰਖਿਆਵਾਂ ਲਈ ਸੱਚ ਹੈ।`)); }
+    if (mode === 1) { const t = [num(s.a), num(s.b), num(s.c)]; const g = gcdAll(t), L = lcmAll(t), pr = t[0] * t[1] * t[2]; if (g * L === pr) return null;
+      return done(P(`HCF × LCM = product holds only for two numbers. For three numbers, test a case.`, `महत्तम समापवर्तक × लघुत्तम समापवर्त्य = गुणनफल केवल दो संख्याओं के लिए सत्य है। तीन संख्याओं के लिए एक उदाहरण जाँचें।`, `ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ × ਲਘੁਤਮ ਸਾਂਝਾ ਗੁਣਜ = ਗੁਣਨਫਲ ਸਿਰਫ਼ ਦੋ ਸੰਖਿਆਵਾਂ ਲਈ ਸੱਚ ਹੈ। ਤਿੰਨ ਸੰਖਿਆਵਾਂ ਲਈ ਇੱਕ ਉਦਾਹਰਣ ਜਾਂਚੋ।`),
+        [`${t.join(", ")}: ${HCF} = ${g};  ${LCM} = ${L}`, `${g} × ${L} = ${g * L},  ${P("but the product is", "पर गुणनफल है", "ਪਰ ਗੁਣਨਫਲ ਹੈ")} ${t.join(" × ")} = ${pr}`, P(`They differ, so the claim is false.`, `दोनों भिन्न हैं, इसलिए दावा असत्य है।`, `ਦੋਵੇਂ ਵੱਖਰੇ ਹਨ, ਇਸ ਲਈ ਦਾਅਵਾ ਗਲਤ ਹੈ।`)], undefined, P(`One counter-example is enough to reject a "for any numbers" claim.`, `"किन्हीं भी संख्याओं के लिए" वाले दावे को गलत सिद्ध करने के लिए एक प्रतिउदाहरण पर्याप्त है।`, `"ਕਿਸੇ ਵੀ ਸੰਖਿਆਵਾਂ ਲਈ" ਵਾਲੇ ਦਾਅਵੇ ਨੂੰ ਗਲਤ ਸਾਬਤ ਕਰਨ ਲਈ ਇੱਕ ਉਲਟ-ਉਦਾਹਰਣ ਕਾਫ਼ੀ ਹੈ।`)); }
+    if (mode === 2 && truth === "True") {
+      return done(P(`For co-prime numbers HCF = 1, and LCM = (product) ÷ HCF.`, `सह-अभाज्य संख्याओं का महत्तम समापवर्तक 1 होता है और लघुत्तम समापवर्त्य = (गुणनफल) ÷ महत्तम समापवर्तक।`, `ਆਪਸੀ ਅਭਾਜ ਸੰਖਿਆਵਾਂ ਦਾ ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ 1 ਹੁੰਦਾ ਹੈ ਅਤੇ ਲਘੁਤਮ ਸਾਂਝਾ ਗੁਣਜ = (ਗੁਣਨਫਲ) ÷ ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ।`),
+        [P(`LCM = product ÷ 1 = product, so the claim is true.`, `लघुत्तम समापवर्त्य = गुणनफल ÷ 1 = गुणनफल, इसलिए दावा सत्य है।`, `ਲਘੁਤਮ ਸਾਂਝਾ ਗੁਣਜ = ਗੁਣਨਫਲ ÷ 1 = ਗੁਣਨਫਲ, ਇਸ ਲਈ ਦਾਅਵਾ ਸਹੀ ਹੈ।`), P(`Example: 8 and 9 are co-prime and LCM = 72 = 8 × 9.`, `उदाहरण: 8 और 9 सह-अभाज्य हैं और लघुत्तम समापवर्त्य = 72 = 8 × 9।`, `ਉਦਾਹਰਣ: 8 ਅਤੇ 9 ਆਪਸੀ ਅਭਾਜ ਹਨ ਅਤੇ ਲਘੁਤਮ ਸਾਂਝਾ ਗੁਣਜ = 72 = 8 × 9।`)], undefined, undefined); }
+    if (mode === 3 && truth === "False" && sn.length >= 2) { const [p1, q1] = sn.slice(0, 2).sort((x, y) => x - y); if (q1 % p1 !== 0) return null;
+      return done(P(`If the smaller number divides the larger, the HCF is the smaller number, not the larger.`, `यदि छोटी संख्या बड़ी को भाग दे, तो महत्तम समापवर्तक छोटी संख्या होती है, बड़ी नहीं।`, `ਜੇ ਛੋਟੀ ਸੰਖਿਆ ਵੱਡੀ ਨੂੰ ਭਾਗ ਦੇਵੇ, ਤਾਂ ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ ਛੋਟੀ ਸੰਖਿਆ ਹੁੰਦੀ ਹੈ, ਵੱਡੀ ਨਹੀਂ।`),
+        [`${q1} ÷ ${p1} = ${q1 / p1}`, P(`HCF(${p1}, ${q1}) = ${p1}, not ${q1}. The larger number is the LCM.`, `महत्तम समापवर्तक(${p1}, ${q1}) = ${p1}, ${q1} नहीं। बड़ी संख्या लघुत्तम समापवर्त्य है।`, `ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ(${p1}, ${q1}) = ${p1}, ${q1} ਨਹੀਂ। ਵੱਡੀ ਸੰਖਿਆ ਲਘੁਤਮ ਸਾਂਝਾ ਗੁਣਜ ਹੈ।`), P(`So the claim is false.`, `अतः दावा असत्य है।`, `ਇਸ ਲਈ ਦਾਅਵਾ ਗਲਤ ਹੈ।`)], undefined, P(`HCF can never exceed the smaller number.`, `महत्तम समापवर्तक छोटी संख्या से बड़ा नहीं हो सकता।`, `ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ ਛੋਟੀ ਸੰਖਿਆ ਤੋਂ ਵੱਡਾ ਨਹੀਂ ਹੋ ਸਕਦਾ।`)); }
+  }
+  if (n === 94) {
+    const A = nums("setA"), B = nums("setB"); const isH = String(s.target) === "HCF"; const op = isH ? gcdAll : lcmAll; const va = op(A), vb = op(B); const NAME = isH ? HCF : LCM;
+    if (!digitsOf(answer).includes(va) || !digitsOf(answer).includes(vb)) return null;
+    return done(isH ? P(`Find the HCF of each set separately, then match the pair of values.`, `प्रत्येक समुच्चय का महत्तम समापवर्तक अलग-अलग निकालें, फिर मानों की जोड़ी मिलाएँ।`, `ਹਰ ਸਮੂਹ ਦਾ ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ ਵੱਖ-ਵੱਖ ਕੱਢੋ, ਫਿਰ ਮੁੱਲਾਂ ਦੀ ਜੋੜੀ ਮਿਲਾਓ।`)
+                    : P(`Find the LCM of each set separately, then match the pair of values.`, `प्रत्येक समुच्चय का लघुत्तम समापवर्त्य अलग-अलग निकालें, फिर मानों की जोड़ी मिलाएँ।`, `ਹਰ ਸਮੂਹ ਦਾ ਲਘੁਤਮ ਸਾਂਝਾ ਗੁਣਜ ਵੱਖ-ਵੱਖ ਕੱਢੋ, ਫਿਰ ਮੁੱਲਾਂ ਦੀ ਜੋੜੀ ਮਿਲਾਓ।`),
+      [`A: ${A.map(x => `${x} = ${facStr(x)}`).join(", ")}  →  ${NAME} = ${va}`, `B: ${B.map(x => `${x} = ${facStr(x)}`).join(", ")}  →  ${NAME} = ${vb}`],
+      isH ? P(`A set with no common prime has HCF 1.`, `जिस समुच्चय में कोई उभयनिष्ठ अभाज्य नहीं होता उसका महत्तम समापवर्तक 1 होता है।`, `ਜਿਸ ਸਮੂਹ ਵਿੱਚ ਕੋਈ ਸਾਂਝਾ ਅਭਾਜ ਨਹੀਂ ਹੁੰਦਾ ਉਸਦਾ ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ 1 ਹੁੰਦਾ ਹੈ।`) : undefined,
+      P(`Do not mix the values of the two sets — each result comes only from its own numbers.`, `दोनों समुच्चयों के मान न मिलाएँ — प्रत्येक परिणाम केवल अपनी संख्याओं से आता है।`, `ਦੋਵਾਂ ਸਮੂਹਾਂ ਦੇ ਮੁੱਲ ਨਾ ਮਿਲਾਓ — ਹਰ ਨਤੀਜਾ ਸਿਰਫ਼ ਆਪਣੀਆਂ ਸੰਖਿਆਵਾਂ ਤੋਂ ਆਉਂਦਾ ਹੈ।`));
+  }
+  if (n === 95) {
+    const a = num(s.a), b = num(s.b); const g = gcd(a, b), L = lcm(a, b);
+    return done(P(`Compute HCF, LCM and their product, then test each statement.`, `महत्तम समापवर्तक, लघुत्तम समापवर्त्य और उनका गुणनफल निकालकर प्रत्येक कथन जाँचें।`, `ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ, ਲਘੁਤਮ ਸਾਂਝਾ ਗੁਣਜ ਅਤੇ ਉਨ੍ਹਾਂ ਦਾ ਗੁਣਨਫਲ ਕੱਢ ਕੇ ਹਰ ਕਥਨ ਜਾਂਚੋ।`),
+      [`${a} = ${facStr(a)},  ${b} = ${facStr(b)}`, `${HCF}(${a}, ${b}) = ${g};  ${LCM}(${a}, ${b}) = ${L}`, `${HCF} × ${LCM} = ${g * L} = ${a} × ${b}`,
+       P(`Compare each stated value with these results; a statement is correct only if its number matches.`, `प्रत्येक कथन के मान की इन परिणामों से तुलना करें; कथन तभी सही है जब उसकी संख्या मेल खाए।`, `ਹਰ ਕਥਨ ਦੇ ਮੁੱਲ ਦੀ ਇਨ੍ਹਾਂ ਨਤੀਜਿਆਂ ਨਾਲ ਤੁਲਨਾ ਕਰੋ; ਕਥਨ ਤਦ ਹੀ ਸਹੀ ਹੈ ਜਦੋਂ ਉਸਦੀ ਸੰਖਿਆ ਮੇਲ ਖਾਵੇ।`)],
+      P(`HCF × LCM = a × b always holds, so a statement of that form is true if the product is right.`, `महत्तम समापवर्तक × लघुत्तम समापवर्त्य = a × b सदैव सत्य है, इसलिए गुणनफल सही हो तो इस रूप का कथन सही है।`, `ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ × ਲਘੁਤਮ ਸਾਂਝਾ ਗੁਣਜ = a × b ਹਮੇਸ਼ਾ ਸੱਚ ਹੈ, ਇਸ ਲਈ ਗੁਣਨਫਲ ਸਹੀ ਹੋਵੇ ਤਾਂ ਇਸ ਰੂਪ ਦਾ ਕਥਨ ਸਹੀ ਹੈ।`));
+  }
+  if (n === 97 && s.caseletMode === "EVENT") {
+    const xs = nums("intervals"); const D = num(s.duration); const L = lcmAll(xs); const cnt = Math.floor(D / L);
+    return done(P(`The lights flash together at multiples of the LCM of their intervals.`, `बत्तियाँ अपने अंतरालों के लघुत्तम समापवर्त्य के गुणजों पर साथ चमकती हैं।`, `ਬੱਤੀਆਂ ਆਪਣੇ ਅੰਤਰਾਲਾਂ ਦੇ ਲਘੁਤਮ ਸਾਂਝੇ ਗੁਣਜ ਦੇ ਗੁਣਜਾਂ 'ਤੇ ਇਕੱਠੀਆਂ ਚਮਕਦੀਆਂ ਹਨ।`),
+      [`${LCM}(${xs.join(", ")}) = ${L}`, P(`Together at ${L}, ${2 * L}, ${3 * L}, … up to ${D}: ${D} ÷ ${L} = ${cnt} (whole part).`, `साथ में ${L}, ${2 * L}, ${3 * L}, … पर, ${D} तक: ${D} ÷ ${L} = ${cnt} (पूर्णांक भाग)।`, `ਇਕੱਠੇ ${L}, ${2 * L}, ${3 * L}, … 'ਤੇ, ${D} ਤੱਕ: ${D} ÷ ${L} = ${cnt} (ਪੂਰਨ ਅੰਕ ਹਿੱਸਾ)।`)],
+      P(`Time 0 is not counted because the question says "after time 0"; the next one is at ${L}.`, `समय 0 नहीं गिना जाता क्योंकि प्रश्न में "समय 0 के बाद" है; अगली बार ${L} पर होगी।`, `ਸਮਾਂ 0 ਨਹੀਂ ਗਿਣਿਆ ਜਾਂਦਾ ਕਿਉਂਕਿ ਸਵਾਲ ਵਿੱਚ "ਸਮਾਂ 0 ਤੋਂ ਬਾਅਦ" ਹੈ; ਅਗਲੀ ਵਾਰ ${L} 'ਤੇ ਹੋਵੇਗੀ।`),
+      P(`Do not add 1 for time 0 and do not round the quotient up.`, `समय 0 के लिए 1 न जोड़ें और भागफल को ऊपर न पूरा करें।`, `ਸਮਾਂ 0 ਲਈ 1 ਨਾ ਜੋੜੋ ਅਤੇ ਭਾਗਫਲ ਨੂੰ ਉੱਪਰ ਨਾ ਪੂਰਾ ਕਰੋ।`), cnt);
+  }
+  if (n === 97) {
+    const xs = nums("lengths"); const h = gcdAll(xs); const parts = xs.map(x => x / h); const total = parts.reduce((a, b) => a + b, 0);
+    return done(P(`Equal longest pieces without waste means the piece length is the HCF; then count the pieces from each rod.`, `बिना शेष बराबर सबसे लंबे टुकड़ों का अर्थ है कि टुकड़े की लंबाई महत्तम समापवर्तक है; फिर प्रत्येक छड़ से टुकड़े गिनें।`, `ਬਿਨਾਂ ਬਚਤ ਬਰਾਬਰ ਸਭ ਤੋਂ ਲੰਬੇ ਟੁਕੜਿਆਂ ਦਾ ਅਰਥ ਹੈ ਕਿ ਟੁਕੜੇ ਦੀ ਲੰਬਾਈ ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ ਹੈ; ਫਿਰ ਹਰ ਛੜ ਤੋਂ ਟੁਕੜੇ ਗਿਣੋ।`),
+      [`${HCF}(${xs.join(", ")}) = ${h} ${s.unit ?? ""}`,
+       P(`Pieces: ${xs.map((x, i) => `${x} ÷ ${h} = ${parts[i]}`).join(", ")}.`, `टुकड़े: ${xs.map((x, i) => `${x} ÷ ${h} = ${parts[i]}`).join(", ")}।`, `ਟੁਕੜੇ: ${xs.map((x, i) => `${x} ÷ ${h} = ${parts[i]}`).join(", ")}।`),
+       P(`Total pieces = ${parts.join(" + ")} = ${total}.`, `कुल टुकड़े = ${parts.join(" + ")} = ${total}।`, `ਕੁੱਲ ਟੁਕੜੇ = ${parts.join(" + ")} = ${total}।`)],
+      undefined, P(`The question asks for the number of pieces, not the length of a piece (${h}).`, `प्रश्न टुकड़ों की संख्या पूछता है, टुकड़े की लंबाई (${h}) नहीं।`, `ਸਵਾਲ ਟੁਕੜਿਆਂ ਦੀ ਗਿਣਤੀ ਪੁੱਛਦਾ ਹੈ, ਟੁਕੜੇ ਦੀ ਲੰਬਾਈ (${h}) ਨਹੀਂ।`), total);
+  }
+
+  // ───────────────────────── CP-005: divisors of n ─────────────────────────
+  const fs: Array<[number, number]> | null = Array.isArray(s.factorState) ? s.factorState.map((f: any) => [Number(f.prime), Number(f.exponent)]) : null;
+  const intN = fs && fs.length ? fs.reduce((t, [p, e]) => t * p ** e, 1) : null;
+  const nStr = fs && fs.length ? facMapStr(fs) : "";
+  const divCount = fs ? fs.reduce((t, [, e]) => t * (e + 1), 1) : 0;
+  if (n === 46 && fs) {
+    const rv = resolve(divCount, 1); if (!rv) return null;
+    return done(P(`Each prime power p^e contributes (e + 1) choices of exponent: 0, 1, …, e.`, `हर अभाज्य घात p^e से घातांक के (e + 1) विकल्प मिलते हैं: 0, 1, …, e।`, `ਹਰ ਅਭਾਜ ਘਾਤ p^e ਤੋਂ ਘਾਤ-ਅੰਕ ਦੇ (e + 1) ਵਿਕਲਪ ਮਿਲਦੇ ਹਨ: 0, 1, …, e।`),
+      [`n = ${nStr}`, `${P("Number of divisors", "भाजकों की संख्या", "ਭਾਜਕਾਂ ਦੀ ਗਿਣਤੀ")} = ${fs.map(([, e]) => `(${e} + 1)`).join(" × ")} = ${fs.map(([, e]) => e + 1).join(" × ")} = ${divCount}`, ...(rv.proper ? [properLine(1, "count"), `${divCount} − 1 = ${rv.v}`] : [])],
+      P(`Add 1 to each power and multiply — no need to find n.`, `हर घात में 1 जोड़कर गुणा करें — n निकालने की जरूरत नहीं।`, `ਹਰ ਘਾਤ ਵਿੱਚ 1 ਜੋੜ ਕੇ ਗੁਣਾ ਕਰੋ — n ਕੱਢਣ ਦੀ ਲੋੜ ਨਹੀਂ।`),
+      P(`Using the power itself (${fs.map(f => f[1]).join(" × ")}) instead of power + 1 is the usual error.`, `घात + 1 की जगह घात (${fs.map(f => f[1]).join(" × ")}) लेना आम गलती है।`, `ਘਾਤ + 1 ਦੀ ਥਾਂ ਘਾਤ (${fs.map(f => f[1]).join(" × ")}) ਲੈਣਾ ਆਮ ਗਲਤੀ ਹੈ।`), rv.v);
+  }
+  const parseReq = (t: string) => String(t).split("×").map(x => x.trim()).reduce((acc, tok) => { const [pp, ee] = tok.split("^"); return acc * Number(pp) ** Number(ee ?? 1); }, 1);
+  const reqMap = (t: string) => { const m = new Map<number, number>(); fac(parseReq(t)).forEach(([pp, ee]) => m.set(pp, ee)); return m; };
+  const countDiv = (f: Array<[number, number]>, req: Map<number, number>) => f.reduce((t, [pp, e]) => t * (e - (req.get(pp) ?? 0) + 1), 1);
+  if (n === 47 && fs) {
+    const two = fs.find(([pp]) => pp === 2); const odd = fs.filter(([pp]) => pp !== 2); const oddCnt = odd.reduce((t, [, e]) => t * (e + 1), 1);
+    const evenCnt = two ? divCount - oddCnt : 0;
+    const wantEven = !sameNumber(answer, oddCnt) || oddCnt === evenCnt; const base = wantEven ? evenCnt : oddCnt;
+    const rv = resolve(base, 1, wantEven ? !!two : !two); if (!rv) return null; const cnt = rv.v;
+    const props = [`n = ${nStr}`, wantEven
+      ? P(`Total divisors = ${fs.map(([, e]) => `(${e} + 1)`).join(" × ")} = ${divCount};  odd divisors (no factor 2) = ${oddCnt};  even divisors = ${divCount} − ${oddCnt} = ${evenCnt}.`, `कुल भाजक = ${fs.map(([, e]) => `(${e} + 1)`).join(" × ")} = ${divCount};  विषम भाजक (2 का गुणनखंड नहीं) = ${oddCnt};  सम भाजक = ${divCount} − ${oddCnt} = ${evenCnt}।`, `ਕੁੱਲ ਭਾਜਕ = ${fs.map(([, e]) => `(${e} + 1)`).join(" × ")} = ${divCount};  ਟਾਂਕ ਭਾਜਕ (2 ਦਾ ਗੁਣਨਖੰਡ ਨਹੀਂ) = ${oddCnt};  ਜਿਸਤ ਭਾਜਕ = ${divCount} − ${oddCnt} = ${evenCnt}।`)
+      : `${P("Odd divisors", "विषम भाजक", "ਟਾਂਕ ਭਾਜਕ")} = ${odd.map(([, e]) => `(${e} + 1)`).join(" × ") || "1"} = ${oddCnt}`,
+      ...(rv.proper ? [properLine(1, "count"), `${base} − 1 = ${cnt}`] : [])];
+    return done(wantEven
+      ? P(`Every divisor is either odd or even, so even divisors = total − odd divisors.`, `हर भाजक या तो विषम होता है या सम, इसलिए सम भाजक = कुल भाजक − विषम भाजक।`, `ਹਰ ਭਾਜਕ ਜਾਂ ਤਾਂ ਟਾਂਕ ਹੁੰਦਾ ਹੈ ਜਾਂ ਜਿਸਤ, ਇਸ ਲਈ ਜਿਸਤ ਭਾਜਕ = ਕੁੱਲ ਭਾਜਕ − ਟਾਂਕ ਭਾਜਕ।`)
+      : P(`An odd divisor cannot contain the prime 2, so use exponent 0 for 2 and count only the odd primes.`, `विषम भाजक में अभाज्य 2 नहीं हो सकता, इसलिए 2 की घात 0 रखें और केवल विषम अभाज्यों से गिनें।`, `ਟਾਂਕ ਭਾਜਕ ਵਿੱਚ ਅਭਾਜ 2 ਨਹੀਂ ਹੋ ਸਕਦਾ, ਇਸ ਲਈ 2 ਦੀ ਘਾਤ 0 ਰੱਖੋ ਅਤੇ ਸਿਰਫ਼ ਟਾਂਕ ਅਭਾਜਾਂ ਤੋਂ ਗਿਣੋ।`),
+      props,
+      wantEven ? P(`Quick check: the factor 2 must appear at least once, so its exponent has e choices instead of e + 1.`, `त्वरित जाँच: 2 कम से कम एक बार आना चाहिए, इसलिए उसकी घात के (e + 1) की जगह e विकल्प होते हैं।`, `ਤੁਰੰਤ ਜਾਂਚ: 2 ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵਾਰ ਆਉਣਾ ਚਾਹੀਦਾ ਹੈ, ਇਸ ਲਈ ਉਸਦੀ ਘਾਤ ਦੇ (e + 1) ਦੀ ਥਾਂ e ਵਿਕਲਪ ਹਨ।`)
+              : P(`Drop the factor of 2 completely, then multiply (power + 1) over the remaining primes.`, `2 वाला गुणनखंड पूरा हटाएँ, फिर शेष अभाज्यों के (घात + 1) गुणा करें।`, `2 ਵਾਲਾ ਗੁਣਨਖੰਡ ਪੂਰਾ ਹਟਾਓ, ਫਿਰ ਬਾਕੀ ਅਭਾਜਾਂ ਦੇ (ਘਾਤ + 1) ਗੁਣਾ ਕਰੋ।`),
+      wantEven ? P(`Do not answer with the total ${divCount}; odd divisors must be removed.`, `कुल ${divCount} को उत्तर न मानें; विषम भाजक हटाने होंगे।`, `ਕੁੱਲ ${divCount} ਨੂੰ ਉੱਤਰ ਨਾ ਮੰਨੋ; ਟਾਂਕ ਭਾਜਕ ਹਟਾਉਣੇ ਪੈਣਗੇ।`) : undefined, cnt);
+  }
+  if (n === 48 && fs && s.requirementFactorisation) {
+    const req = reqMap(String(s.requirementFactorisation)); const divBy = countDiv(fs, req);
+    const notMode = sameNumber(answer, divCount - divBy) && divCount - divBy !== divBy; const base = notMode ? divCount - divBy : divBy;
+    const rv = resolve(base, 1, notMode ? false : true); const cnt = rv ? rv.v : (sameNumber(answer, base) ? base : null); if (cnt === null) return null;
+    const prop = rv?.proper ?? false;
+    const lines = [`n = ${nStr}`, ...fs.map(([pp, e]) => P(`Prime ${pp}: exponent from ${req.get(pp) ?? 0} to ${e} → ${e - (req.get(pp) ?? 0) + 1} choices`, `अभाज्य ${pp}: घातांक ${req.get(pp) ?? 0} से ${e} → ${e - (req.get(pp) ?? 0) + 1} विकल्प`, `ਅਭਾਜ ${pp}: ਘਾਤ-ਅੰਕ ${req.get(pp) ?? 0} ਤੋਂ ${e} → ${e - (req.get(pp) ?? 0) + 1} ਵਿਕਲਪ`)),
+      `${P("Divisible by", "से विभाज्य", "ਨਾਲ ਭਾਜਯ")} ${s.requirementFactorisation}: ${fs.map(([pp, e]) => e - (req.get(pp) ?? 0) + 1).join(" × ")} = ${divBy}`];
+    if (notMode) lines.push(P(`Not divisible = total − divisible = ${divCount} − ${divBy} = ${divCount - divBy}.`, `विभाज्य नहीं = कुल − विभाज्य = ${divCount} − ${divBy} = ${divCount - divBy}।`, `ਭਾਜਯ ਨਹੀਂ = ਕੁੱਲ − ਭਾਜਯ = ${divCount} − ${divBy} = ${divCount - divBy}।`));
+    if (prop) lines.push(properLine(1, "count"), `${base} − 1 = ${cnt}`);
+    return done(notMode
+      ? P(`Count the divisors that ARE divisible by ${s.requirementFactorisation}, then subtract from the total number of divisors.`, `पहले ${s.requirementFactorisation} से विभाज्य भाजक गिनें, फिर कुल भाजकों में से घटाएँ।`, `ਪਹਿਲਾਂ ${s.requirementFactorisation} ਨਾਲ ਭਾਜਯ ਭਾਜਕ ਗਿਣੋ, ਫਿਰ ਕੁੱਲ ਭਾਜਕਾਂ ਵਿੱਚੋਂ ਘਟਾਓ।`)
+      : P(`A divisor divisible by ${s.requirementFactorisation} must contain at least that much of each prime; only the remaining powers are free.`, `${s.requirementFactorisation} से विभाज्य भाजक में हर अभाज्य कम से कम उतनी घात में होना चाहिए; केवल शेष घातें स्वतंत्र रहती हैं।`, `${s.requirementFactorisation} ਨਾਲ ਭਾਜਯ ਭਾਜਕ ਵਿੱਚ ਹਰ ਅਭਾਜ ਘੱਟੋ-ਘੱਟ ਓਨੀ ਘਾਤ ਵਿੱਚ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ; ਸਿਰਫ਼ ਬਾਕੀ ਘਾਤਾਂ ਖੁੱਲ੍ਹੀਆਂ ਹਨ।`),
+      lines, P(`Subtract the required powers first, then add 1 and multiply.`, `पहले आवश्यक घातें घटाएँ, फिर 1 जोड़कर गुणा करें।`, `ਪਹਿਲਾਂ ਲੋੜੀਂਦੀਆਂ ਘਾਤਾਂ ਘਟਾਓ, ਫਿਰ 1 ਜੋੜ ਕੇ ਗੁਣਾ ਕਰੋ।`),
+      notMode ? P(`Do not stop at the count of divisible divisors (${divBy}); the question asks for those that are not.`, `विभाज्य भाजकों की गिनती (${divBy}) पर न रुकें; प्रश्न उनके बारे में है जो विभाज्य नहीं हैं।`, `ਭਾਜਯ ਭਾਜਕਾਂ ਦੀ ਗਿਣਤੀ (${divBy}) 'ਤੇ ਨਾ ਰੁਕੋ; ਸਵਾਲ ਉਨ੍ਹਾਂ ਬਾਰੇ ਹੈ ਜੋ ਭਾਜਯ ਨਹੀਂ ਹਨ।`) : undefined, cnt);
+  }
+  if (n === 49 && fs && s.firstRequirement !== undefined) {
+    const A = reqMap(String(s.firstRequirement)), B = reqMap(String(s.secondRequirement)); const aV = parseReq(String(s.firstRequirement)), bV = parseReq(String(s.secondRequirement));
+    const both = new Map<number, number>(); [...A.keys(), ...B.keys()].forEach(pp => both.set(pp, Math.max(A.get(pp) ?? 0, B.get(pp) ?? 0)));
+    const cA = countDiv(fs, A), cBoth = countDiv(fs, both); const cnt = cA - cBoth;
+    return done(P(`Divisible by ${s.firstRequirement} but not by ${s.secondRequirement} = (divisible by ${s.firstRequirement}) − (divisible by both).`, `${s.firstRequirement} से विभाज्य पर ${s.secondRequirement} से नहीं = (${s.firstRequirement} से विभाज्य) − (दोनों से विभाज्य)।`, `${s.firstRequirement} ਨਾਲ ਭਾਜਯ ਪਰ ${s.secondRequirement} ਨਾਲ ਨਹੀਂ = (${s.firstRequirement} ਨਾਲ ਭਾਜਯ) − (ਦੋਵਾਂ ਨਾਲ ਭਾਜਯ)।`),
+      [`n = ${nStr}`,
+       P(`Divisible by ${s.firstRequirement}: ${fs.map(([pp, e]) => e - (A.get(pp) ?? 0) + 1).join(" × ")} = ${cA}.`, `${s.firstRequirement} से विभाज्य: ${fs.map(([pp, e]) => e - (A.get(pp) ?? 0) + 1).join(" × ")} = ${cA}।`, `${s.firstRequirement} ਨਾਲ ਭਾਜਯ: ${fs.map(([pp, e]) => e - (A.get(pp) ?? 0) + 1).join(" × ")} = ${cA}।`),
+       P(`Divisible by both (needs the larger power of each prime, i.e. by ${aV === bV ? aV : lcm(aV, bV)}): ${fs.map(([pp, e]) => e - (both.get(pp) ?? 0) + 1).join(" × ")} = ${cBoth}.`, `दोनों से विभाज्य (हर अभाज्य की बड़ी घात चाहिए, अर्थात् ${aV === bV ? aV : lcm(aV, bV)} से): ${fs.map(([pp, e]) => e - (both.get(pp) ?? 0) + 1).join(" × ")} = ${cBoth}।`, `ਦੋਵਾਂ ਨਾਲ ਭਾਜਯ (ਹਰ ਅਭਾਜ ਦੀ ਵੱਡੀ ਘਾਤ ਚਾਹੀਦੀ, ਭਾਵ ${aV === bV ? aV : lcm(aV, bV)} ਨਾਲ): ${fs.map(([pp, e]) => e - (both.get(pp) ?? 0) + 1).join(" × ")} = ${cBoth}।`),
+       `${cA} − ${cBoth} = ${cnt}`],
+      undefined, P(`"Divisible by both" means divisible by the LCM of the two requirements — do not simply multiply them.`, `"दोनों से विभाज्य" का अर्थ है दोनों शर्तों के लघुत्तम समापवर्त्य से विभाज्य — केवल गुणा न करें।`, `"ਦੋਵਾਂ ਨਾਲ ਭਾਜਯ" ਦਾ ਅਰਥ ਹੈ ਦੋਵਾਂ ਸ਼ਰਤਾਂ ਦੇ ਲਘੁਤਮ ਸਾਂਝੇ ਗੁਣਜ ਨਾਲ ਭਾਜਯ — ਸਿਰਫ਼ ਗੁਣਾ ਨਾ ਕਰੋ।`), cnt);
+  }
+  if (n === 50 && fs) {
+    const k = s.power ? num(s.power) : 2; const kw: Record<number, [string, string, string]> = { 2: ["perfect-square", "पूर्ण वर्ग", "ਪੂਰਨ ਵਰਗ"], 3: ["perfect-cube", "पूर्ण घन", "ਪੂਰਨ ਘਣ"] };
+    const label = kw[k] ?? [`perfect ${k}th-power`, `पूर्ण ${k}वीं घात`, `ਪੂਰਨ ${k}ਵੀਂ ਘਾਤ`];
+    const base = fs.reduce((t, [, e]) => t * (Math.floor(e / k) + 1), 1);
+    const rv = resolve(base, 1, fs.every(([, e]) => e % k === 0)); if (!rv) return null; const cnt = rv.v;
+    return done(P(`A divisor is a ${label[0]} only when every prime has an exponent that is a multiple of ${k}.`, `भाजक ${label[1]} तभी होता है जब हर अभाज्य की घात ${k} का गुणज हो।`, `ਭਾਜਕ ${label[2]} ਤਦ ਹੀ ਹੁੰਦਾ ਹੈ ਜਦੋਂ ਹਰ ਅਭਾਜ ਦੀ ਘਾਤ ${k} ਦਾ ਗੁਣਜ ਹੋਵੇ।`),
+      [`n = ${nStr}`, ...fs.map(([pp, e]) => { const list = Array.from({ length: Math.floor(e / k) + 1 }, (_, i) => k * i).join(", "); return P(`Prime ${pp}: exponents (multiples of ${k}, up to ${e}) ${list} → ${Math.floor(e / k) + 1} choices`, `अभाज्य ${pp}: घातांक (${k} के गुणज, ${e} तक) ${list} → ${Math.floor(e / k) + 1} विकल्प`, `ਅਭਾਜ ${pp}: ਘਾਤ-ਅੰਕ (${k} ਦੇ ਗੁਣਜ, ${e} ਤੱਕ) ${list} → ${Math.floor(e / k) + 1} ਵਿਕਲਪ`); }),
+       `${fs.map(([, e]) => Math.floor(e / k) + 1).join(" × ")} = ${base}`, ...(rv.proper ? [properLine(1, "count"), `${base} − 1 = ${cnt}`] : [])],
+      P(`Use ⌊power ÷ ${k}⌋ + 1 for each prime.`, `हर अभाज्य के लिए ⌊घात ÷ ${k}⌋ + 1 लें।`, `ਹਰ ਅਭਾਜ ਲਈ ⌊ਘਾਤ ÷ ${k}⌋ + 1 ਲਓ।`),
+      P(`The exponent 0 is always allowed, so 1 is always counted.`, `घातांक 0 सदैव मान्य है, इसलिए 1 सदैव गिना जाता है।`, `ਘਾਤ-ਅੰਕ 0 ਹਮੇਸ਼ਾ ਠੀਕ ਹੈ, ਇਸ ਲਈ 1 ਹਮੇਸ਼ਾ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ।`), cnt);
+  }
+  if (n === 51 && fs) {
+    const factors = fs.map(([p, e]) => ({ p, e, v: (p ** (e + 1) - 1) / (p - 1), terms: Array.from({ length: e + 1 }, (_, i) => p ** i) }));
+    const base = factors.reduce((t, f) => t * f.v, 1);
+    const rv = resolve(base, intN ?? 0); if (!rv) return null; const tot = rv.v;
+    return done(P(`Sum of divisors = product over primes of (1 + p + p² + … + p^e).`, `भाजकों का योग = प्रत्येक अभाज्य के लिए (1 + p + p² + … + p^e) का गुणनफल।`, `ਭਾਜਕਾਂ ਦਾ ਜੋੜ = ਹਰ ਅਭਾਜ ਲਈ (1 + p + p² + … + p^e) ਦਾ ਗੁਣਨਫਲ।`),
+      [`n = ${nStr}`, factors.map(f => `${f.terms.join(" + ")} = ${f.v}`).join(";  "), `${P("Sum", "योग", "ਜੋੜ")} = ${factors.map(f => f.v).join(" × ")} = ${base}`, ...(rv.proper ? [properLine(intN ?? 0, "sum"), `${base} − ${intN} = ${tot}`] : [])],
+      P(`Check: the sum must be larger than n = ${intN}.`, `जाँच: योग n = ${intN} से बड़ा होना चाहिए।`, `ਜਾਂਚ: ਜੋੜ n = ${intN} ਤੋਂ ਵੱਡਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ।`),
+      P(`Do not multiply the divisors; add each prime's powers first, then multiply the totals.`, `भाजकों को गुणा न करें; पहले प्रत्येक अभाज्य की घातें जोड़ें, फिर योगों को गुणा करें।`, `ਭਾਜਕਾਂ ਨੂੰ ਗੁਣਾ ਨਾ ਕਰੋ; ਪਹਿਲਾਂ ਹਰ ਅਭਾਜ ਦੀਆਂ ਘਾਤਾਂ ਜੋੜੋ, ਫਿਰ ਜੋੜਾਂ ਨੂੰ ਗੁਣਾ ਕਰੋ।`), tot);
+  }
+  if (n === 52 && fs) {
+    const sq = fs.every(([, e]) => e % 2 === 0); const d = divCount; const m = /n\^\{(\d+)\}/.exec(String(answer)); const ex = sq ? (d - 1) / 2 : d / 2;
+    if (!m || Number(m[1]) !== ex || /sqrt/.test(String(answer)) !== sq) return null;
+    return done(P(`Divisors pair up as (d, n ÷ d), each pair multiplying to n. With d(n) divisors there are d(n) ÷ 2 pairs.`, `भाजक (d, n ÷ d) की जोड़ियों में आते हैं, हर जोड़ी का गुणनफल n है। d(n) भाजकों से d(n) ÷ 2 जोड़ियाँ बनती हैं।`, `ਭਾਜਕ (d, n ÷ d) ਦੀਆਂ ਜੋੜੀਆਂ ਵਿੱਚ ਆਉਂਦੇ ਹਨ, ਹਰ ਜੋੜੀ ਦਾ ਗੁਣਨਫਲ n ਹੈ। d(n) ਭਾਜਕਾਂ ਤੋਂ d(n) ÷ 2 ਜੋੜੀਆਂ ਬਣਦੀਆਂ ਹਨ।`),
+      [`n = ${nStr},  d(n) = ${fs.map(([, e]) => `(${e} + 1)`).join(" × ")} = ${d}`,
+       sq ? P(`Every exponent is even, so n is a perfect square and √n pairs with itself: ${(d - 1) / 2} full pairs plus the single divisor √n.`, `हर घात सम है, इसलिए n पूर्ण वर्ग है और √n अपने साथ ही जोड़ी बनाता है: ${(d - 1) / 2} पूरी जोड़ियाँ और एक अकेला भाजक √n।`, `ਹਰ ਘਾਤ ਜਿਸਤ ਹੈ, ਇਸ ਲਈ n ਪੂਰਨ ਵਰਗ ਹੈ ਅਤੇ √n ਆਪਣੇ ਨਾਲ ਹੀ ਜੋੜੀ ਬਣਾਉਂਦਾ ਹੈ: ${(d - 1) / 2} ਪੂਰੀਆਂ ਜੋੜੀਆਂ ਅਤੇ ਇੱਕ ਇਕੱਲਾ ਭਾਜਕ √n।`)
+          : P(`n is not a perfect square, so all ${d} divisors form ${d / 2} pairs.`, `n पूर्ण वर्ग नहीं है, इसलिए सभी ${d} भाजक ${d / 2} जोड़ियाँ बनाते हैं।`, `n ਪੂਰਨ ਵਰਗ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਸਾਰੇ ${d} ਭਾਜਕ ${d / 2} ਜੋੜੀਆਂ ਬਣਾਉਂਦੇ ਹਨ।`),
+       sq ? `${P("Product", "गुणनफल", "ਗੁਣਨਫਲ")} = n^${ex} × √n` : `${P("Product", "गुणनफल", "ਗੁਣਨਫਲ")} = n^${ex}`],
+      P(`Check the parity of d(n): even → n^(d/2); odd (perfect square) → n^((d−1)/2) × √n.`, `d(n) की समता देखें: सम → n^(d/2); विषम (पूर्ण वर्ग) → n^((d−1)/2) × √n।`, `d(n) ਦੀ ਸਮਤਾ ਵੇਖੋ: ਜਿਸਤ → n^(d/2); ਟਾਂਕ (ਪੂਰਨ ਵਰਗ) → n^((d−1)/2) × √n।`),
+      sq ? P(`Writing n^(${d}/2) is not an option here because ${d} is odd.`, `यहाँ n^(${d}/2) लिखना सही नहीं क्योंकि ${d} विषम है।`, `ਇੱਥੇ n^(${d}/2) ਲਿਖਣਾ ਸਹੀ ਨਹੀਂ ਕਿਉਂਕਿ ${d} ਟਾਂਕ ਹੈ।`) : undefined);
+  }
+  if (n === 55 && fs && fs.length === 1) {
+    const t = num(s.targetDivisorCount); const m = /\^\{(\d+)\}|\^(\d+)/.exec(String(answer)); const pw = m ? Number(m[1] ?? m[2]) : (/^\\?\(?\d+\\?\)?$/.test(String(answer).trim()) ? 1 : NaN);
+    if (pw !== t - 1) return null;
+    return done(P(`The prime power p^e has exactly (e + 1) divisors: 1, p, p², …, p^e.`, `अभाज्य घात p^e के ठीक (e + 1) भाजक होते हैं: 1, p, p², …, p^e।`, `ਅਭਾਜ ਘਾਤ p^e ਦੇ ਠੀਕ (e + 1) ਭਾਜਕ ਹੁੰਦੇ ਹਨ: 1, p, p², …, p^e।`),
+      [`e + 1 = ${t}  →  e = ${t - 1}`, P(`So the number is ${fs[0][0]}${sup(t - 1)}${t - 1 === 1 ? "" : ` = ${fs[0][0] ** (t - 1)}`}.`, `अतः संख्या ${fs[0][0]}${sup(t - 1)}${t - 1 === 1 ? "" : ` = ${fs[0][0] ** (t - 1)}`} है।`, `ਇਸ ਲਈ ਸੰਖਿਆ ${fs[0][0]}${sup(t - 1)}${t - 1 === 1 ? "" : ` = ${fs[0][0] ** (t - 1)}`} ਹੈ।`)],
+      P(`Exponent = (number of divisors) − 1.`, `घातांक = (भाजकों की संख्या) − 1।`, `ਘਾਤ-ਅੰਕ = (ਭਾਜਕਾਂ ਦੀ ਗਿਣਤੀ) − 1।`),
+      P(`Do not give the exponent ${t} — that would make ${t + 1} divisors.`, `घातांक ${t} न लें — उससे ${t + 1} भाजक बनेंगे।`, `ਘਾਤ-ਅੰਕ ${t} ਨਾ ਲਓ — ਉਸ ਤੋਂ ${t + 1} ਭਾਜਕ ਬਣਨਗੇ।`));
+  }
+  if (n === 61 && fs && s.propertyKind) {
+    const kind = String(s.propertyKind); const odd = fs.filter(([pp]) => pp !== 2);
+    const val: Record<string, number> = { TOTAL_DIVISORS: divCount, ODD_DIVISORS: odd.reduce((t, [, e]) => t * (e + 1), 1), SQUARE_DIVISORS: fs.reduce((t, [, e]) => t * (Math.floor(e / 2) + 1), 1), DIVISOR_SUM: fs.reduce((t, [pp, e]) => t * ((pp ** (e + 1) - 1) / (pp - 1)), 1) };
+    const how: Record<string, [string, string, string]> = {
+      TOTAL_DIVISORS: [`${fs.map(([, e]) => `(${e} + 1)`).join(" × ")}`, "(घात + 1) का गुणनफल", "(ਘਾਤ + 1) ਦਾ ਗੁਣਨਫਲ"],
+      ODD_DIVISORS: [`${odd.map(([, e]) => `(${e} + 1)`).join(" × ") || "1"} (ignore the prime 2)`, "2 को छोड़कर (घात + 1) का गुणनफल", "2 ਨੂੰ ਛੱਡ ਕੇ (ਘਾਤ + 1) ਦਾ ਗੁਣਨਫਲ"],
+      SQUARE_DIVISORS: [`${fs.map(([, e]) => `(⌊${e}/2⌋ + 1)`).join(" × ")}`, "हर घात के लिए (⌊घात/2⌋ + 1) का गुणनफल", "ਹਰ ਘਾਤ ਲਈ (⌊ਘਾਤ/2⌋ + 1) ਦਾ ਗੁਣਨਫਲ"],
+      DIVISOR_SUM: [`${fs.map(([pp, e]) => `(${Array.from({ length: e + 1 }, (_, i) => pp ** i).join(" + ")})`).join(" × ")}`, "हर अभाज्य के लिए (1 + p + … + p^e) का गुणनफल", "ਹਰ ਅਭਾਜ ਲਈ (1 + p + … + p^e) ਦਾ ਗੁਣਨਫਲ"] };
+    const actual = val[kind]; const claimed = num(s.claimedValue); if (actual === undefined || String(actual) !== String(s.actualValue) || !String(answer).includes(String(actual))) return null;
+    const ok = actual === claimed;
+    return done(P(`Compute the property from the prime factorisation and compare it with the claim.`, `अभाज्य गुणनखंड से गुण का मान निकालें और दावे से तुलना करें।`, `ਅਭਾਜ ਗੁਣਨਖੰਡ ਤੋਂ ਗੁਣ ਦਾ ਮੁੱਲ ਕੱਢੋ ਅਤੇ ਦਾਅਵੇ ਨਾਲ ਤੁਲਨਾ ਕਰੋ।`),
+      [`n = ${nStr}`, `${P(how[kind][0], how[kind][1] + ": " + how[kind][0], how[kind][2] + ": " + how[kind][0])} = ${actual}`,
+       ok ? P(`The claim says ${claimed}, which equals the actual value ${actual}, so the claim is correct.`, `दावा ${claimed} कहता है, जो वास्तविक मान ${actual} के बराबर है, इसलिए दावा सही है।`, `ਦਾਅਵਾ ${claimed} ਕਹਿੰਦਾ ਹੈ, ਜੋ ਅਸਲ ਮੁੱਲ ${actual} ਦੇ ਬਰਾਬਰ ਹੈ, ਇਸ ਲਈ ਦਾਅਵਾ ਸਹੀ ਹੈ।`)
+          : P(`The claim says ${claimed}, but the actual value is ${actual}, so the claim is incorrect.`, `दावा ${claimed} कहता है, पर वास्तविक मान ${actual} है, इसलिए दावा गलत है।`, `ਦਾਅਵਾ ${claimed} ਕਹਿੰਦਾ ਹੈ, ਪਰ ਅਸਲ ਮੁੱਲ ${actual} ਹੈ, ਇਸ ਲਈ ਦਾਅਵਾ ਗਲਤ ਹੈ।`)],
+      undefined, P(`Always compute the true value first; a claimed number that looks plausible is often one step off.`, `पहले सही मान निकालें; विश्वसनीय दिखने वाली संख्या अक्सर एक चरण गलत होती है।`, `ਪਹਿਲਾਂ ਸਹੀ ਮੁੱਲ ਕੱਢੋ; ਭਰੋਸੇਯੋਗ ਦਿਖਣ ਵਾਲੀ ਸੰਖਿਆ ਅਕਸਰ ਇੱਕ ਕਦਮ ਗਲਤ ਹੁੰਦੀ ਹੈ।`));
+  }
+  if (n === 62 && fs && Array.isArray(s.claims) && Array.isArray(s.actuals)) {
+    const names: Array<[string, string, string]> = [["positive divisors", "धनात्मक भाजकों की संख्या", "ਧਨਾਤਮਕ ਭਾਜਕਾਂ ਦੀ ਗਿਣਤੀ"], ["odd positive divisors", "विषम धनात्मक भाजकों की संख्या", "ਟਾਂਕ ਧਨਾਤਮਕ ਭਾਜਕਾਂ ਦੀ ਗਿਣਤੀ"], ["perfect-square positive divisors", "पूर्ण-वर्ग धनात्मक भाजकों की संख्या", "ਪੂਰਨ-ਵਰਗ ਧਨਾਤਮਕ ਭਾਜਕਾਂ ਦੀ ਗਿਣਤੀ"]];
+    const odd = fs.filter(([pp]) => pp !== 2); const calc = [divCount, odd.reduce((t, [, e]) => t * (e + 1), 1), fs.reduce((t, [, e]) => t * (Math.floor(e / 2) + 1), 1)];
+    const cl = (s.claims as any[]).map(Number), ac = (s.actuals as any[]).map(Number);
+    if (calc.some((v, i) => v !== ac[i])) return null;
+    const rom = ["I", "II", "III"];
+    return done(P(`Compute all three divisor counts from the factorisation, then compare each with its claim.`, `गुणनखंड से तीनों भाजक-गिनतियाँ निकालें और प्रत्येक की दावे से तुलना करें।`, `ਗੁਣਨਖੰਡ ਤੋਂ ਤਿੰਨੋਂ ਭਾਜਕ-ਗਿਣਤੀਆਂ ਕੱਢੋ ਅਤੇ ਹਰੇਕ ਦੀ ਦਾਅਵੇ ਨਾਲ ਤੁਲਨਾ ਕਰੋ।`),
+      [`n = ${nStr}`, ...ac.map((v, i) => `${rom[i]}. ${P(names[i][0], names[i][1], names[i][2])}: ${P("actual", "वास्तविक", "ਅਸਲ")} ${v}, ${P("claimed", "दावा", "ਦਾਅਵਾ")} ${cl[i]} → ${v === cl[i] ? P("true", "सत्य", "ਸਹੀ") : P("false", "असत्य", "ਗਲਤ")}`)],
+      P(`Total = ∏(e + 1); odd = ignore the prime 2; square = ∏(⌊e/2⌋ + 1).`, `कुल = ∏(e + 1); विषम = 2 को छोड़ें; वर्ग = ∏(⌊e/2⌋ + 1)।`, `ਕੁੱਲ = ∏(e + 1); ਟਾਂਕ = 2 ਨੂੰ ਛੱਡੋ; ਵਰਗ = ∏(⌊e/2⌋ + 1)।`), undefined);
+  }
+  const metricVal = (f: Array<[number, number]>, kind: string) => kind === "TOTAL_DIVISORS" ? f.reduce((t, [, e]) => t * (e + 1), 1)
+    : kind === "ODD_DIVISORS" ? f.filter(([pp]) => pp !== 2).reduce((t, [, e]) => t * (e + 1), 1)
+    : kind === "SQUARE_DIVISORS" ? f.reduce((t, [, e]) => t * (Math.floor(e / 2) + 1), 1)
+    : kind === "DIVISOR_SUM" ? f.reduce((t, [pp, e]) => t * ((pp ** (e + 1) - 1) / (pp - 1)), 1) : NaN;
+  const metricName = (kind: string) => ({ TOTAL_DIVISORS: P("number of positive divisors", "धनात्मक भाजकों की संख्या", "ਧਨਾਤਮਕ ਭਾਜਕਾਂ ਦੀ ਗਿਣਤੀ"), ODD_DIVISORS: P("number of odd positive divisors", "विषम धनात्मक भाजकों की संख्या", "ਟਾਂਕ ਧਨਾਤਮਕ ਭਾਜਕਾਂ ਦੀ ਗਿਣਤੀ"), SQUARE_DIVISORS: P("number of perfect-square divisors", "पूर्ण-वर्ग भाजकों की संख्या", "ਪੂਰਨ-ਵਰਗ ਭਾਜਕਾਂ ਦੀ ਗਿਣਤੀ"), DIVISOR_SUM: P("sum of positive divisors", "धनात्मक भाजकों का योग", "ਧਨਾਤਮਕ ਭਾਜਕਾਂ ਦਾ ਜੋੜ") } as Record<string, string>)[kind] ?? "";
+  const pairsFor = (t: number, M: number) => { const r: Array<[number, number]> = []; for (let x = 0; x <= M; x++) for (let y = 0; y <= M; y++) if ((x + 1) * (y + 1) === t) r.push([x, y]); return r; };
+  if ((n === 64 || n === 65) && s.targetDivisorCount !== undefined) {
+    const t = num(s.targetDivisorCount), M = num(s.maximumExponent); const prs = pairsFor(t, M);
+    const fmt = (a: Array<[number, number]>) => a.map(([x, y]) => `(${x}, ${y})`).join(", ");
+    const given = (String(answer).match(/\(\s*\d+\s*,\s*\d+\s*\)/g) ?? []).map(z => z.replace(/\s/g, ""));
+    if (n === 65 ? (given.length !== prs.length || prs.some(([x, y]) => !given.includes(`(${x},${y})`))) : !sameNumber(answer, prs.length)) return null;
+    const ways = divisorsOf(t).map(d => [d, t / d]).filter(([a]) => a - 1 <= M && t / a - 1 <= M);
+    return done(P(`For n = p^x q^y the divisor count is (x + 1)(y + 1), so we need (x + 1)(y + 1) = ${t} with 0 ≤ x, y ≤ ${M}.`, `n = p^x q^y के लिए भाजकों की संख्या (x + 1)(y + 1) होती है, इसलिए 0 ≤ x, y ≤ ${M} में (x + 1)(y + 1) = ${t} चाहिए।`, `n = p^x q^y ਲਈ ਭਾਜਕਾਂ ਦੀ ਗਿਣਤੀ (x + 1)(y + 1) ਹੁੰਦੀ ਹੈ, ਇਸ ਲਈ 0 ≤ x, y ≤ ${M} ਵਿੱਚ (x + 1)(y + 1) = ${t} ਚਾਹੀਦਾ ਹੈ।`),
+      [P(`Factor pairs of ${t}: ${divisorsOf(t).map(d => `${d} × ${t / d}`).join(", ")}.`, `${t} के गुणनखंड-युग्म: ${divisorsOf(t).map(d => `${d} × ${t / d}`).join(", ")}।`, `${t} ਦੇ ਗੁਣਨਖੰਡ-ਜੋੜੇ: ${divisorsOf(t).map(d => `${d} × ${t / d}`).join(", ")}।`),
+       P(`Keep those where each factor − 1 is at most ${M}: ${ways.map(([a, b]) => `${a} × ${b}`).join(", ") || "none"}.`, `जिनमें प्रत्येक गुणनखंड − 1, ${M} से अधिक न हो उन्हें रखें: ${ways.map(([a, b]) => `${a} × ${b}`).join(", ") || "कोई नहीं"}।`, `ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਹਰ ਗੁਣਨਖੰਡ − 1, ${M} ਤੋਂ ਵੱਧ ਨਾ ਹੋਵੇ ਉਨ੍ਹਾਂ ਨੂੰ ਰੱਖੋ: ${ways.map(([a, b]) => `${a} × ${b}`).join(", ") || "ਕੋਈ ਨਹੀਂ"}।`),
+       P(`Ordered pairs (x, y) = (factor − 1, other factor − 1): ${fmt(prs)} → ${prs.length}.`, `क्रमित युग्म (x, y) = (गुणनखंड − 1, दूसरा गुणनखंड − 1): ${fmt(prs)} → ${prs.length}।`, `ਕ੍ਰਮਵਾਰ ਜੋੜੇ (x, y) = (ਗੁਣਨਖੰਡ − 1, ਦੂਜਾ ਗੁਣਨਖੰਡ − 1): ${fmt(prs)} → ${prs.length}।`)],
+      P(`Subtract 1 from each factor of ${t} to get the exponents.`, `${t} के हर गुणनखंड में से 1 घटाकर घातांक पाएँ।`, `${t} ਦੇ ਹਰ ਗੁਣਨਖੰਡ ਵਿੱਚੋਂ 1 ਘਟਾ ਕੇ ਘਾਤ-ਅੰਕ ਪਾਓ।`),
+      P(`(x, y) and (y, x) are different ordered pairs unless x = y; do not forget the reverse pair.`, `(x, y) और (y, x) तब तक भिन्न क्रमित युग्म हैं जब तक x = y न हो; उलटा युग्म न भूलें।`, `(x, y) ਅਤੇ (y, x) ਉਦੋਂ ਤੱਕ ਵੱਖਰੇ ਕ੍ਰਮਵਾਰ ਜੋੜੇ ਹਨ ਜਦ ਤੱਕ x = y ਨਾ ਹੋਵੇ; ਉਲਟਾ ਜੋੜਾ ਨਾ ਭੁੱਲੋ।`));
+  }
+  if (n === 66 && s.totalDivisors !== undefined) {
+    const T = num(s.totalDivisors), O = num(s.oddDivisors); if (T % O !== 0) return null; const a = T / O - 1, b = O - 1; const ps = (s.oddPrimes as any[]).map(Number);
+    const vals = b === 0 ? [2 ** a] : ps.map(pp => 2 ** a * pp ** b); const want = (s.possibleIntegers as any[]).map(Number).sort((x, y) => x - y);
+    const uniq = [...new Set(vals)].sort((x, y) => x - y); if (uniq.join() !== [...new Set(want)].join()) return null;
+    return done(P(`For n = 2^a × p^b with p odd: odd divisors come only from p^b, so odd divisors = b + 1; total divisors = (a + 1)(b + 1).`, `n = 2^a × p^b (p विषम) में विषम भाजक केवल p^b से आते हैं, इसलिए विषम भाजक = b + 1; कुल भाजक = (a + 1)(b + 1)।`, `n = 2^a × p^b (p ਟਾਂਕ) ਵਿੱਚ ਟਾਂਕ ਭਾਜਕ ਸਿਰਫ਼ p^b ਤੋਂ ਆਉਂਦੇ ਹਨ, ਇਸ ਲਈ ਟਾਂਕ ਭਾਜਕ = b + 1; ਕੁੱਲ ਭਾਜਕ = (a + 1)(b + 1)।`),
+      [`b + 1 = ${O}  →  b = ${b}`, `(a + 1) × ${O} = ${T}  →  a + 1 = ${T / O}  →  a = ${a}`,
+       b === 0 ? P(`With b = 0 the number is 2^${a} = ${2 ** a}, whatever the odd prime p is.`, `b = 0 होने पर संख्या 2^${a} = ${2 ** a} है, चाहे विषम अभाज्य p कोई भी हो।`, `b = 0 ਹੋਣ 'ਤੇ ਸੰਖਿਆ 2^${a} = ${2 ** a} ਹੈ, ਭਾਵੇਂ ਟਾਂਕ ਅਭਾਜ p ਕੋਈ ਵੀ ਹੋਵੇ।`)
+               : P(`Try each allowed p: ${ps.map(pp => `2^${a} × ${pp}^${b} = ${2 ** a * pp ** b}`).join(", ")}.`, `प्रत्येक अनुमत p लें: ${ps.map(pp => `2^${a} × ${pp}^${b} = ${2 ** a * pp ** b}`).join(", ")}।`, `ਹਰ ਮਨਜ਼ੂਰ p ਲਓ: ${ps.map(pp => `2^${a} × ${pp}^${b} = ${2 ** a * pp ** b}`).join(", ")}।`)],
+      undefined, P(`Check every allowed prime — the answer set contains one number for each valid p.`, `हर अनुमत अभाज्य जाँचें — उत्तर-समुच्चय में प्रत्येक वैध p के लिए एक संख्या होती है।`, `ਹਰ ਮਨਜ਼ੂਰ ਅਭਾਜ ਜਾਂਚੋ — ਉੱਤਰ-ਸਮੂਹ ਵਿੱਚ ਹਰ ਠੀਕ p ਲਈ ਇੱਕ ਸੰਖਿਆ ਹੁੰਦੀ ਹੈ।`));
+  }
+  if (n === 67 && Array.isArray(s.candidateStates)) {
+    const T = num(s.totalDivisors), Q = num(s.squareDivisors);
+    const rows = (s.candidateStates as string[]).map(c => { const f = c.split("×").map(x => x.trim()).map(tok => { const [pp, ee] = tok.split("^"); return [Number(pp), Number(ee ?? 1)] as [number, number]; }); return { c, tot: metricVal(f, "TOTAL_DIVISORS"), sq: metricVal(f, "SQUARE_DIVISORS") }; });
+    const good = rows.filter(r => r.tot === T && r.sq === Q); if (good.length !== 1) return null;
+    return done(P(`For each candidate p^a q^b: total divisors = (a + 1)(b + 1), perfect-square divisors = (⌊a/2⌋ + 1)(⌊b/2⌋ + 1). Both must match.`, `प्रत्येक विकल्प p^a q^b के लिए: कुल भाजक = (a + 1)(b + 1), पूर्ण-वर्ग भाजक = (⌊a/2⌋ + 1)(⌊b/2⌋ + 1)। दोनों मेल खाने चाहिए।`, `ਹਰ ਵਿਕਲਪ p^a q^b ਲਈ: ਕੁੱਲ ਭਾਜਕ = (a + 1)(b + 1), ਪੂਰਨ-ਵਰਗ ਭਾਜਕ = (⌊a/2⌋ + 1)(⌊b/2⌋ + 1)। ਦੋਵੇਂ ਮੇਲ ਖਾਣੇ ਚਾਹੀਦੇ ਹਨ।`),
+      [P(`Required: total ${T}, square divisors ${Q}.`, `अपेक्षित: कुल ${T}, वर्ग भाजक ${Q}।`, `ਲੋੜੀਂਦਾ: ਕੁੱਲ ${T}, ਵਰਗ ਭਾਜਕ ${Q}।`), ...rows.map(r => `${r.c}:  ${r.tot},  ${r.sq}  ${r.tot === T && r.sq === Q ? "✓" : "✗"}`)],
+      undefined, P(`A candidate with the right total can still fail on square divisors — check both counts.`, `सही कुल वाला विकल्प भी वर्ग भाजकों में गलत हो सकता है — दोनों गिनतियाँ जाँचें।`, `ਸਹੀ ਕੁੱਲ ਵਾਲਾ ਵਿਕਲਪ ਵੀ ਵਰਗ ਭਾਜਕਾਂ ਵਿੱਚ ਗਲਤ ਹੋ ਸਕਦਾ ਹੈ — ਦੋਵੇਂ ਗਿਣਤੀਆਂ ਜਾਂਚੋ।`));
+  }
+  if (n === 68 && s.metricKind) {
+    const kind = String(s.metricKind); const fa = (s.factorState as any[]).map(f => [Number(f.prime), Number(f.exponent)] as [number, number]); const fb = (s.secondFactorState as any[]).map(f => [Number(f.prime), Number(f.exponent)] as [number, number]);
+    const va = metricVal(fa, kind), vb = metricVal(fb, kind); if (va !== num(s.firstValue) || vb !== num(s.secondValue)) return null;
+    return done(P(`Compute the ${metricName(kind)} for each number from its prime factorisation, then compare the two values.`, `प्रत्येक संख्या के अभाज्य गुणनखंड से ${metricName(kind)} निकालें, फिर दोनों मानों की तुलना करें।`, `ਹਰ ਸੰਖਿਆ ਦੇ ਅਭਾਜ ਗੁਣਨਖੰਡ ਤੋਂ ${metricName(kind)} ਕੱਢੋ, ਫਿਰ ਦੋਵਾਂ ਮੁੱਲਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।`),
+      [`A = ${facMapStr(fa)}:  ${metricName(kind)} = ${va}`, `B = ${facMapStr(fb)}:  ${metricName(kind)} = ${vb}`,
+       va === vb ? P(`${va} = ${vb}, so both numbers have the same value.`, `${va} = ${vb}, इसलिए दोनों संख्याओं का मान समान है।`, `${va} = ${vb}, ਇਸ ਲਈ ਦੋਵਾਂ ਸੰਖਿਆਵਾਂ ਦਾ ਮੁੱਲ ਇੱਕੋ ਹੈ।`)
+       : P(`${Math.max(va, vb)} > ${Math.min(va, vb)}, so Number ${va > vb ? "A" : "B"} has more.`, `${Math.max(va, vb)} > ${Math.min(va, vb)}, इसलिए संख्या ${va > vb ? "A" : "B"} का मान अधिक है।`, `${Math.max(va, vb)} > ${Math.min(va, vb)}, ਇਸ ਲਈ ਸੰਖਿਆ ${va > vb ? "A" : "B"} ਦਾ ਮੁੱਲ ਵੱਧ ਹੈ।`)],
+      kind === "ODD_DIVISORS" ? P(`Ignore the factor of 2 in both numbers before counting.`, `गिनने से पहले दोनों संख्याओं में 2 वाला गुणनखंड छोड़ दें।`, `ਗਿਣਨ ਤੋਂ ਪਹਿਲਾਂ ਦੋਵਾਂ ਸੰਖਿਆਵਾਂ ਵਿੱਚ 2 ਵਾਲਾ ਗੁਣਨਖੰਡ ਛੱਡ ਦਿਓ।`) : undefined,
+      P(`Do not judge by which number is larger — compare the computed values.`, `कौन-सी संख्या बड़ी है, इससे निर्णय न लें — निकाले गए मानों की तुलना करें।`, `ਕਿਹੜੀ ਸੰਖਿਆ ਵੱਡੀ ਹੈ, ਇਸ ਤੋਂ ਫ਼ੈਸਲਾ ਨਾ ਕਰੋ — ਕੱਢੇ ਮੁੱਲਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।`));
+  }
+  if (n === 69 && Array.isArray(s.firstCandidates)) {
+    const A = (s.firstCandidates as any[]).map(Number), B = (s.secondCandidates as any[]).map(Number), C = (s.combinedCandidates as any[]).map(Number);
+    if (A.filter(x => B.includes(x)).join() !== C.join()) return null;
+    const set = (xs: number[]) => `{${xs.join(", ")}}`;
+    const verdict = A.length === 1 && B.length !== 1 ? P("Statement I alone is sufficient.", "केवल कथन I पर्याप्त है।", "ਸਿਰਫ਼ ਕਥਨ I ਕਾਫ਼ੀ ਹੈ।") : B.length === 1 && A.length !== 1 ? P("Statement II alone is sufficient.", "केवल कथन II पर्याप्त है।", "ਸਿਰਫ਼ ਕਥਨ II ਕਾਫ਼ੀ ਹੈ।") : A.length === 1 && B.length === 1 ? P("Each statement alone is sufficient.", "प्रत्येक कथन अकेले पर्याप्त है।", "ਹਰ ਕਥਨ ਇਕੱਲਾ ਕਾਫ਼ੀ ਹੈ।") : C.length === 1 ? P("Neither alone is sufficient, but together they are.", "कोई भी अकेला पर्याप्त नहीं, पर दोनों मिलकर पर्याप्त हैं।", "ਕੋਈ ਵੀ ਇਕੱਲਾ ਕਾਫ਼ੀ ਨਹੀਂ, ਪਰ ਦੋਵੇਂ ਮਿਲ ਕੇ ਕਾਫ਼ੀ ਹਨ।") : P("Even together they leave more than one value.", "दोनों मिलकर भी एक से अधिक मान छोड़ते हैं।", "ਦੋਵੇਂ ਮਿਲ ਕੇ ਵੀ ਇੱਕ ਤੋਂ ਵੱਧ ਮੁੱਲ ਛੱਡਦੇ ਹਨ।");
+    return done(P(`x can be found only if the conditions leave exactly one possible value.`, `x तभी ज्ञात हो सकता है जब शर्तें ठीक एक संभव मान छोड़ें।`, `x ਤਦ ਹੀ ਲੱਭਿਆ ਜਾ ਸਕਦਾ ਹੈ ਜਦੋਂ ਸ਼ਰਤਾਂ ਠੀਕ ਇੱਕ ਸੰਭਵ ਮੁੱਲ ਛੱਡਣ।`),
+      [P(`Statement I allows x = ${set(A)}.`, `कथन I से x = ${set(A)}।`, `ਕਥਨ I ਤੋਂ x = ${set(A)}।`), P(`Statement II allows x = ${set(B)}.`, `कथन II से x = ${set(B)}।`, `ਕਥਨ II ਤੋਂ x = ${set(B)}।`), P(`Together: ${set(A)} ∩ ${set(B)} = ${set(C)}.`, `दोनों साथ: ${set(A)} ∩ ${set(B)} = ${set(C)}।`, `ਦੋਵੇਂ ਇਕੱਠੇ: ${set(A)} ∩ ${set(B)} = ${set(C)}।`), verdict],
+      undefined, P(`"Sufficient" means exactly one value remains — a shorter list of several values is still not sufficient.`, `"पर्याप्त" का अर्थ है ठीक एक मान बचे — कई मानों की छोटी सूची भी पर्याप्त नहीं होती।`, `"ਕਾਫ਼ੀ" ਦਾ ਅਰਥ ਹੈ ਠੀਕ ਇੱਕ ਮੁੱਲ ਬਚੇ — ਕਈ ਮੁੱਲਾਂ ਦੀ ਛੋਟੀ ਸੂਚੀ ਵੀ ਕਾਫ਼ੀ ਨਹੀਂ ਹੁੰਦੀ।`));
+  }
+  if (n === 53 && intN) {
+    const ds = divisorsOf(intN);
+    if (digitsOf(answer).sort((x, y) => x - y).join() !== ds.join()) return null;
+    return done(P(`List every number that divides n exactly, in pairs whose product is n.`, `n को पूरा भाग देने वाली हर संख्या सूचीबद्ध करें, ऐसी जोड़ियों में जिनका गुणनफल n हो।`, `n ਨੂੰ ਪੂਰਾ ਭਾਗ ਦੇਣ ਵਾਲੀ ਹਰ ਸੰਖਿਆ ਸੂਚੀਬੱਧ ਕਰੋ, ਅਜਿਹੀਆਂ ਜੋੜੀਆਂ ਵਿੱਚ ਜਿਨ੍ਹਾਂ ਦਾ ਗੁਣਨਫਲ n ਹੋਵੇ।`),
+      [`n = ${nStr} = ${intN}`, P(`Divisor pairs: ${ds.slice(0, Math.ceil(ds.length / 2)).map(d => `${d} × ${intN / d}`).join(", ")}.`, `भाजक जोड़ियाँ: ${ds.slice(0, Math.ceil(ds.length / 2)).map(d => `${d} × ${intN / d}`).join(", ")}।`, `ਭਾਜਕ ਜੋੜੀਆਂ: ${ds.slice(0, Math.ceil(ds.length / 2)).map(d => `${d} × ${intN / d}`).join(", ")}।`), `${P("Complete set", "पूरा समुच्चय", "ਪੂਰਾ ਸਮੂਹ")} = {${join(ds)}}  (${ds.length})`],
+      P(`The count of divisors should match (power + 1) multiplied: ${divCount}.`, `भाजकों की गिनती (घात + 1) के गुणनफल ${divCount} से मेल खानी चाहिए।`, `ਭਾਜਕਾਂ ਦੀ ਗਿਣਤੀ (ਘਾਤ + 1) ਦੇ ਗੁਣਨਫਲ ${divCount} ਨਾਲ ਮੇਲ ਖਾਣੀ ਚਾਹੀਦੀ ਹੈ।`),
+      P(`Do not leave out 1 or n itself.`, `1 या n को छोड़ें नहीं।`, `1 ਜਾਂ n ਨੂੰ ਛੱਡੋ ਨਹੀਂ।`));
+  }
+  if (n === 54 && fs) {
+    const t = num(s.targetDivisorCount), known = num(s.knownChoiceProduct), choices = num(s.hiddenChoiceCount);
+    return done(P(`The divisor count is the product of (power + 1); the unknown power x appears as (x + 1).`, `भाजकों की संख्या (घात + 1) का गुणनफल होती है; अज्ञात घात x से (x + 1) आता है।`, `ਭਾਜਕਾਂ ਦੀ ਗਿਣਤੀ (ਘਾਤ + 1) ਦਾ ਗੁਣਨਫਲ ਹੁੰਦੀ ਹੈ; ਅਣਜਾਣ ਘਾਤ x ਤੋਂ (x + 1) ਆਉਂਦਾ ਹੈ।`),
+      [`(x + 1) × ${known} = ${t}`, `x + 1 = ${t} ÷ ${known} = ${choices}`, `x = ${choices} − 1 = ${choices - 1}`],
+      P(`Check: (${choices - 1} + 1) × ${known} = ${t}.`, `जाँच: (${choices - 1} + 1) × ${known} = ${t}।`, `ਜਾਂਚ: (${choices - 1} + 1) × ${known} = ${t}।`),
+      P(`Answer is x, not x + 1.`, `उत्तर x है, x + 1 नहीं।`, `ਉੱਤਰ x ਹੈ, x + 1 ਨਹੀਂ।`), choices - 1);
+  }
+  if (n === 56 && fs && fs.length) {
+    const t = num(s.targetDivisorCount); const exps = fs.map(f => f[1]).sort((a, b) => b - a); const odd = fs[0][0] !== 2;
+    const val = fs.reduce((x, [p, e]) => x * p ** e, 1);
+    return done(P(`Write the divisor count ${t} as a product of (power + 1) terms, then give the biggest powers to the smallest primes.`, `भाजक-संख्या ${t} को (घात + 1) के गुणनफल के रूप में लिखें, फिर सबसे बड़ी घातें सबसे छोटे अभाज्यों को दें।`, `ਭਾਜਕ-ਗਿਣਤੀ ${t} ਨੂੰ (ਘਾਤ + 1) ਦੇ ਗੁਣਨਫਲ ਵਜੋਂ ਲਿਖੋ, ਫਿਰ ਸਭ ਤੋਂ ਵੱਡੀਆਂ ਘਾਤਾਂ ਸਭ ਤੋਂ ਛੋਟੇ ਅਭਾਜਾਂ ਨੂੰ ਦਿਓ।`),
+      [`${t} = ${exps.map(e => e + 1).join(" × ")}  →  ${P("powers", "घातें", "ਘਾਤਾਂ")} ${exps.join(", ")}`,
+       odd ? P(`The number must be odd, so use the odd primes ${fs.map(f => f[0]).join(", ")} in order.`, `संख्या विषम होनी चाहिए, इसलिए विषम अभाज्य ${fs.map(f => f[0]).join(", ")} क्रम से लें।`, `ਸੰਖਿਆ ਟਾਂਕ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ, ਇਸ ਲਈ ਟਾਂਕ ਅਭਾਜ ${fs.map(f => f[0]).join(", ")} ਕ੍ਰਮ ਨਾਲ ਲਓ।`)
+           : P(`Use the smallest primes ${fs.map(f => f[0]).join(", ")} in order.`, `सबसे छोटे अभाज्य ${fs.map(f => f[0]).join(", ")} क्रम से लें।`, `ਸਭ ਤੋਂ ਛੋਟੇ ਅਭਾਜ ${fs.map(f => f[0]).join(", ")} ਕ੍ਰਮ ਨਾਲ ਲਓ।`),
+       `${facMapStr(fs)} = ${val}`],
+      P(`Largest power on the smallest prime always gives the least number.`, `सबसे छोटे अभाज्य पर सबसे बड़ी घात रखने से सबसे छोटी संख्या मिलती है।`, `ਸਭ ਤੋਂ ਛੋਟੇ ਅਭਾਜ 'ਤੇ ਸਭ ਤੋਂ ਵੱਡੀ ਘਾਤ ਰੱਖਣ ਨਾਲ ਸਭ ਤੋਂ ਛੋਟੀ ਸੰਖਿਆ ਮਿਲਦੀ ਹੈ।`), undefined, val);
+  }
+  if (n === 57 && fs && s.bound !== undefined) {
+    const t = num(s.targetDivisorCount), b = num(s.bound); const res = fs.reduce((x, [p, e]) => x * p ** e, 1);
+    if (dcount(res) !== t) return null;
+    const trail: string[] = []; for (let m = b; m >= res && trail.length < 9; m--) trail.push(`${m} (${dcount(m)})`);
+    return done(P(`Check numbers downwards from the bound and count their divisors until one has exactly ${t}.`, `सीमा से नीचे की ओर संख्याएँ लेकर उनके भाजक गिनें, जब तक ठीक ${t} भाजक वाली संख्या न मिले।`, `ਹੱਦ ਤੋਂ ਹੇਠਾਂ ਵੱਲ ਸੰਖਿਆਵਾਂ ਲੈ ਕੇ ਉਨ੍ਹਾਂ ਦੇ ਭਾਜਕ ਗਿਣੋ, ਜਦ ਤੱਕ ਠੀਕ ${t} ਭਾਜਕਾਂ ਵਾਲੀ ਸੰਖਿਆ ਨਾ ਮਿਲੇ।`),
+      [P(`Number (divisor count): ${trail.join(", ")}.`, `संख्या (भाजकों की संख्या): ${trail.join(", ")}।`, `ਸੰਖਿਆ (ਭਾਜਕਾਂ ਦੀ ਗਿਣਤੀ): ${trail.join(", ")}।`), `${res} = ${facMapStr(fs)} → ${fs.map(([, e]) => `(${e} + 1)`).join(" × ")} = ${t}`],
+      undefined, undefined, res);
+  }
+  if (n === 58 && intN && s.bound !== undefined) {
+    const b = num(s.bound); const ds = divisorsOf(intN); const ok = ds.filter(d => d <= b);
+    return done(P(`List all divisors of n and pick the largest one that does not exceed the limit.`, `n के सभी भाजक सूचीबद्ध करें और सीमा से अधिक न होने वाला सबसे बड़ा भाजक चुनें।`, `n ਦੇ ਸਾਰੇ ਭਾਜਕ ਸੂਚੀਬੱਧ ਕਰੋ ਅਤੇ ਹੱਦ ਤੋਂ ਵੱਧ ਨਾ ਹੋਣ ਵਾਲਾ ਸਭ ਤੋਂ ਵੱਡਾ ਭਾਜਕ ਚੁਣੋ।`),
+      [`n = ${nStr} = ${intN}`, `${P("Divisors", "भाजक", "ਭਾਜਕ")}: ${join(ds)}`, P(`Not exceeding ${b}: ${join(ok)}  →  greatest = ${ok[ok.length - 1]}.`, `${b} से अधिक नहीं: ${join(ok)}  →  सबसे बड़ा = ${ok[ok.length - 1]}।`, `${b} ਤੋਂ ਵੱਧ ਨਹੀਂ: ${join(ok)}  →  ਸਭ ਤੋਂ ਵੱਡਾ = ${ok[ok.length - 1]}।`)],
+      undefined, P(`The answer must itself be a divisor of n — the number just below the limit is usually not.`, `उत्तर स्वयं n का भाजक होना चाहिए — सीमा से ठीक नीचे की संख्या प्रायः नहीं होती।`, `ਉੱਤਰ ਆਪ n ਦਾ ਭਾਜਕ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ — ਹੱਦ ਤੋਂ ਠੀਕ ਹੇਠਾਂ ਵਾਲੀ ਸੰਖਿਆ ਆਮ ਤੌਰ 'ਤੇ ਨਹੀਂ ਹੁੰਦੀ।`), ok[ok.length - 1]);
+  }
+  if (n === 59 && s.orderedDivisors) {
+    const ds = (s.orderedDivisors as string[]).map(Number); const k = num(s.requestedIndex);
+    return done(P(`Write all divisors in increasing order and count to the required position.`, `सभी भाजक बढ़ते क्रम में लिखें और अभीष्ट स्थान तक गिनें।`, `ਸਾਰੇ ਭਾਜਕ ਵੱਧਦੇ ਕ੍ਰਮ ਵਿੱਚ ਲਿਖੋ ਅਤੇ ਲੋੜੀਂਦੀ ਥਾਂ ਤੱਕ ਗਿਣੋ।`),
+      [`${P("Divisors in order", "क्रम में भाजक", "ਕ੍ਰਮ ਵਿੱਚ ਭਾਜਕ")}: ${ds.map((d, i) => `${i + 1}: ${d}`).join(",  ")}`, P(`Position ${k} is ${ds[k - 1]}.`, `स्थान ${k} पर ${ds[k - 1]} है।`, `ਥਾਂ ${k} 'ਤੇ ${ds[k - 1]} ਹੈ।`)],
+      undefined, P(`Count from the smallest divisor 1 as position 1.`, `सबसे छोटे भाजक 1 को स्थान 1 मानकर गिनें।`, `ਸਭ ਤੋਂ ਛੋਟੇ ਭਾਜਕ 1 ਨੂੰ ਥਾਂ 1 ਮੰਨ ਕੇ ਗਿਣੋ।`), ds[k - 1]);
+  }
+  if (n === 60 && s.lower !== undefined && num(s.targetDivisorCount) !== 3) {
+    const t = num(s.targetDivisorCount), lo = num(s.lower), hi = num(s.upper); const ms: number[] = []; for (let m = lo; m <= hi; m++) if (dcount(m) === t) ms.push(m);
+    const shown: string[] = []; for (let m = lo; m <= hi && shown.length < 14; m++) shown.push(`${m} (${dcount(m)})`);
+    return done(P(`Count the divisors of every integer in the interval and keep those with exactly ${t}.`, `अंतराल की हर पूर्णांक संख्या के भाजक गिनें और ठीक ${t} भाजकों वाली संख्याएँ रखें।`, `ਅੰਤਰਾਲ ਦੀ ਹਰ ਪੂਰਨ ਅੰਕ ਸੰਖਿਆ ਦੇ ਭਾਜਕ ਗਿਣੋ ਅਤੇ ਠੀਕ ${t} ਭਾਜਕਾਂ ਵਾਲੀਆਂ ਸੰਖਿਆਵਾਂ ਰੱਖੋ।`),
+      [P(`Number (divisor count): ${shown.join(", ")}${hi - lo + 1 > shown.length ? ", …" : ""}.`, `संख्या (भाजकों की संख्या): ${shown.join(", ")}${hi - lo + 1 > shown.length ? ", …" : ""}।`, `ਸੰਖਿਆ (ਭਾਜਕਾਂ ਦੀ ਗਿਣਤੀ): ${shown.join(", ")}${hi - lo + 1 > shown.length ? ", …" : ""}।`), P(`Numbers with exactly ${t} divisors: ${ms.length ? ms.join(", ") : "none"} → ${ms.length}.`, `ठीक ${t} भाजकों वाली संख्याएँ: ${ms.length ? ms.join(", ") : "कोई नहीं"} → ${ms.length}।`, `ਠੀਕ ${t} ਭਾਜਕਾਂ ਵਾਲੀਆਂ ਸੰਖਿਆਵਾਂ: ${ms.length ? ms.join(", ") : "ਕੋਈ ਨਹੀਂ"} → ${ms.length}।`)],
+      undefined, P(`Count 1 and the number itself among the divisors.`, `भाजकों में 1 और संख्या स्वयं को भी गिनें।`, `ਭਾਜਕਾਂ ਵਿੱਚ 1 ਅਤੇ ਸੰਖਿਆ ਆਪ ਨੂੰ ਵੀ ਗਿਣੋ।`), ms.length);
+  }
+  if (n === 60 && s.lower !== undefined && num(s.targetDivisorCount) === 3) {
+    const lo = num(s.lower), hi = num(s.upper); const sq: string[] = []; let cnt = 0;
+    for (let r = 2; r * r <= hi; r++) if (r * r >= lo) { const isP = fac(r).length === 1 && fac(r)[0][1] === 1; sq.push(`${r}² = ${r * r}${isP ? " ✓" : " ✗"}`); if (isP) cnt++; }
+    return done(P(`A number has exactly 3 divisors only when it is the square of a prime (p² has 1, p, p²).`, `ठीक 3 भाजकों वाली संख्या केवल किसी अभाज्य का वर्ग होती है (p² के भाजक 1, p, p²)।`, `ਠੀਕ 3 ਭਾਜਕਾਂ ਵਾਲੀ ਸੰਖਿਆ ਸਿਰਫ਼ ਕਿਸੇ ਅਭਾਜ ਦਾ ਵਰਗ ਹੁੰਦੀ ਹੈ (p² ਦੇ ਭਾਜਕ 1, p, p²)।`),
+      [P(`Squares in [${lo}, ${hi}]: ${sq.length ? sq.join(", ") : "none"}.`, `[${lo}, ${hi}] में वर्ग: ${sq.length ? sq.join(", ") : "कोई नहीं"}।`, `[${lo}, ${hi}] ਵਿੱਚ ਵਰਗ: ${sq.length ? sq.join(", ") : "ਕੋਈ ਨਹੀਂ"}।`), P(`Keep only those whose root is prime → ${cnt}.`, `केवल वही रखें जिनका मूल अभाज्य हो → ${cnt}।`, `ਸਿਰਫ਼ ਉਹੀ ਰੱਖੋ ਜਿਨ੍ਹਾਂ ਦਾ ਮੂਲ ਅਭਾਜ ਹੋਵੇ → ${cnt}।`)],
+      undefined, P(`Squares of composite numbers (like 4² = 16) have more than 3 divisors.`, `संयुक्त संख्याओं के वर्ग (जैसे 4² = 16) के 3 से अधिक भाजक होते हैं।`, `ਸੰਯੁਕਤ ਸੰਖਿਆਵਾਂ ਦੇ ਵਰਗ (ਜਿਵੇਂ 4² = 16) ਦੇ 3 ਤੋਂ ਵੱਧ ਭਾਜਕ ਹੁੰਦੇ ਹਨ।`), cnt);
+  }
+  if (n === 63 && intN && s.visiblePartner) {
+    const v = num(s.visiblePartner); const p = intN / v;
+    return done(P(`Divisors of n come in pairs whose product is n.`, `n के भाजक ऐसी जोड़ियों में आते हैं जिनका गुणनफल n होता है।`, `n ਦੇ ਭਾਜਕ ਅਜਿਹੀਆਂ ਜੋੜੀਆਂ ਵਿੱਚ ਆਉਂਦੇ ਹਨ ਜਿਨ੍ਹਾਂ ਦਾ ਗੁਣਨਫਲ n ਹੁੰਦਾ ਹੈ।`),
+      [`${v} × ? = ${intN}`, `? = ${intN} ÷ ${v} = ${p}`], undefined, undefined, p);
+  }
+  return null;
+}
