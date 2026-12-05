@@ -527,6 +527,107 @@ function compose({ qlId, language: l, answer, state: s, stem = "" }: Input): Com
   }
 
 
+
+  // ───────────────────────── CP-003: divisibility rules and missing digits ─────────────────────────
+  if (n >= 1 && n <= 17 && s.kind !== undefined) {
+    const ruleOf = (d: number) => {
+      const f = fac(d); const parts = f.map(([p, e]) => p ** e);
+      const one = (m: number): [string, string, string] => m === 2 ? ["the last digit is even", "अंतिम अंक सम है", "ਆਖ਼ਰੀ ਅੰਕ ਜਿਸਤ ਹੈ"] : m === 4 ? ["the last two digits form a multiple of 4", "अंतिम दो अंकों से बनी संख्या 4 का गुणज है", "ਆਖ਼ਰੀ ਦੋ ਅੰਕਾਂ ਤੋਂ ਬਣੀ ਸੰਖਿਆ 4 ਦਾ ਗੁਣਜ ਹੈ"]
+        : m === 8 ? ["the last three digits form a multiple of 8", "अंतिम तीन अंकों से बनी संख्या 8 का गुणज है", "ਆਖ਼ਰੀ ਤਿੰਨ ਅੰਕਾਂ ਤੋਂ ਬਣੀ ਸੰਖਿਆ 8 ਦਾ ਗੁਣਜ ਹੈ"] : m === 16 ? ["the last four digits form a multiple of 16", "अंतिम चार अंकों से बनी संख्या 16 का गुणज है", "ਆਖ਼ਰੀ ਚਾਰ ਅੰਕਾਂ ਤੋਂ ਬਣੀ ਸੰਖਿਆ 16 ਦਾ ਗੁਣਜ ਹੈ"]
+        : m === 3 ? ["the digit sum is a multiple of 3", "अंकों का योग 3 का गुणज है", "ਅੰਕਾਂ ਦਾ ਜੋੜ 3 ਦਾ ਗੁਣਜ ਹੈ"] : m === 9 ? ["the digit sum is a multiple of 9", "अंकों का योग 9 का गुणज है", "ਅੰਕਾਂ ਦਾ ਜੋੜ 9 ਦਾ ਗੁਣਜ ਹੈ"]
+        : m === 5 ? ["the last digit is 0 or 5", "अंतिम अंक 0 या 5 है", "ਆਖ਼ਰੀ ਅੰਕ 0 ਜਾਂ 5 ਹੈ"] : m === 25 ? ["the last two digits are 00, 25, 50 or 75", "अंतिम दो अंक 00, 25, 50 या 75 हैं", "ਆਖ਼ਰੀ ਦੋ ਅੰਕ 00, 25, 50 ਜਾਂ 75 ਹਨ"]
+        : m === 11 ? ["(sum of digits at odd places) − (sum at even places) is 0 or a multiple of 11", "(विषम स्थानों के अंकों का योग) − (सम स्थानों के अंकों का योग) 0 या 11 का गुणज है", "(ਬੇਜੋੜ ਥਾਵਾਂ ਦੇ ਅੰਕਾਂ ਦਾ ਜੋੜ) − (ਜੋੜ ਥਾਵਾਂ ਦੇ ਅੰਕਾਂ ਦਾ ਜੋੜ) 0 ਜਾਂ 11 ਦਾ ਗੁਣਜ ਹੈ"]
+        : [`dividing by ${m} leaves no remainder`, `${m} से भाग देने पर शेष 0 आता है`, `${m} ਨਾਲ ਭਾਗ ਦੇਣ 'ਤੇ ਬਾਕੀ 0 ਆਉਂਦਾ ਹੈ`];
+      return { parts, text: (m: number) => P(...one(m)) };
+    };
+    const divBy = (nStr: string, m: number) => BigInt(nStr) % BigInt(m) === 0n;
+    const rl = (d: number) => { const r = ruleOf(d); return r.parts.length === 1 ? P(`For ${d}: ${r.text(r.parts[0])}.`, `${d} के लिए: ${r.text(r.parts[0])}।`, `${d} ਲਈ: ${r.text(r.parts[0])}।`) : P(`${d} = ${r.parts.join(" × ")} (co-prime parts), so the number must satisfy every part: ${r.parts.map(m => `[${m}] ${r.text(m)}`).join("; ")}.`, `${d} = ${r.parts.join(" × ")} (सह-अभाज्य भाग), इसलिए संख्या को हर भाग की शर्त पूरी करनी होगी: ${r.parts.map(m => `[${m}] ${r.text(m)}`).join("; ")}।`, `${d} = ${r.parts.join(" × ")} (ਸਹਿ-ਅਭਾਜ ਭਾਗ), ਇਸ ਲਈ ਸੰਖਿਆ ਨੂੰ ਹਰ ਭਾਗ ਦੀ ਸ਼ਰਤ ਪੂਰੀ ਕਰਨੀ ਪਵੇਗੀ: ${r.parts.map(m => `[${m}] ${r.text(m)}`).join("; ")}।`); };
+    const setT = (xs: Array<number | string>) => xs.length ? `{${xs.join(", ")}}` : "∅";
+    const dsum = (str: string) => str.split("").filter(c => /\d/.test(c)).reduce((a, c) => a + Number(c), 0);
+    const ansDigits = () => (String(answer).match(/\d+/g) ?? []).map(Number);
+    const trapDigits = P(`Test every digit 0–9 against each rule; stopping at the first digit that works can miss others.`, `हर नियम पर 0–9 सभी अंक जाँचें; पहले सही अंक पर रुकने से अन्य छूट सकते हैं।`, `ਹਰ ਨਿਯਮ 'ਤੇ 0–9 ਸਾਰੇ ਅੰਕ ਜਾਂਚੋ; ਪਹਿਲੇ ਸਹੀ ਅੰਕ 'ਤੇ ਰੁਕਣ ਨਾਲ ਹੋਰ ਛੁੱਟ ਸਕਦੇ ਹਨ।`);
+    const kind = String(s.kind);
+
+    if (kind === "SINGLE_DIGIT_CANDIDATE_SET" && s.template) {
+      const tpl = String(s.template); const divs = (s.divisors as any[]).map(num); const dom = (s.domain as any[]).map(num); const lcmD = lcmAll(divs);
+      const valid = dom.filter(x => divBy(tpl.replace("X", String(x)), lcmD)); if (valid.join() !== (s.validDigits as any[]).map(Number).join()) return null;
+      const proj = String(s.projection); const dir = String(s.extremumDirection ?? ""); const lines: string[] = [];
+      const parts = [...new Set(divs.flatMap(d => ruleOf(d).parts))];
+      const known = tpl.replace("X", "").split("").reduce((a, c) => a + Number(c), 0);
+      lines.push(rl(divs.length === 1 ? divs[0] : lcmD));
+      if (parts.some(m => m === 3 || m === 9)) { const m = parts.includes(9) ? 9 : 3; lines.push(P(`Digit sum = ${known} + X, which must be a multiple of ${m}.`, `अंकों का योग = ${known} + X, जो ${m} का गुणज होना चाहिए।`, `ਅੰਕਾਂ ਦਾ ਜੋੜ = ${known} + X, ਜੋ ${m} ਦਾ ਗੁਣਜ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ।`)); }
+      for (const m of parts) { const vm = dom.filter(x => divBy(tpl.replace("X", String(x)), m)); lines.push(P(`Rule for ${m}: X ∈ ${setT(vm)}.`, `${m} का नियम: X ∈ ${setT(vm)}।`, `${m} ਦਾ ਨਿਯਮ: X ∈ ${setT(vm)}।`)); }
+      lines.push(P(`Digits satisfying all rules: ${setT(valid)}.`, `सभी नियम पूरे करने वाले अंक: ${setT(valid)}।`, `ਸਾਰੇ ਨਿਯਮ ਪੂਰੇ ਕਰਨ ਵਾਲੇ ਅੰਕ: ${setT(valid)}।`));
+      let ok = false;
+      if (proj === "UNIQUE_VALID_DIGIT") { ok = valid.length === 1 && sameNumber(answer, valid[0]); }
+      else if (proj === "EXTREMUM_VALID_DIGIT") { const v = dir.startsWith("SMALLEST") ? Math.min(...valid) : Math.max(...valid); ok = sameNumber(answer, v); lines.push(P(`The ${dir.startsWith("SMALLEST") ? "smallest" : "greatest"} is ${v}.`, `${dir.startsWith("SMALLEST") ? "सबसे छोटा" : "सबसे बड़ा"} ${v} है।`, `${dir.startsWith("SMALLEST") ? "ਸਭ ਤੋਂ ਛੋਟਾ" : "ਸਭ ਤੋਂ ਵੱਡਾ"} ${v} ਹੈ।`)); }
+      else if (proj === "VALID_DIGIT_COUNT") { ok = sameNumber(answer, valid.length); lines.push(P(`Count = ${valid.length}.`, `गिनती = ${valid.length}।`, `ਗਿਣਤੀ = ${valid.length}।`)); }
+      else if (proj === "VALID_DIGIT_SUM") { const t = valid.reduce((a, b) => a + b, 0); ok = sameNumber(answer, t); lines.push(`${valid.join(" + ")} = ${t}`); }
+      else if (proj === "COMPLETE_VALID_DIGIT_SET") { ok = ansDigits().join() === valid.join(); }
+      else if (proj === "EXTREMUM_COMPLETED_NUMBER") { const v = dir.startsWith("SMALLEST") ? Math.min(...valid) : Math.max(...valid); const full = tpl.replace("X", String(v)); ok = sameNumber(answer, full); lines.push(P(`Put X = ${v}: the ${dir.startsWith("SMALLEST") ? "smallest" : "greatest"} number is ${full}.`, `X = ${v} रखने पर ${dir.startsWith("SMALLEST") ? "सबसे छोटी" : "सबसे बड़ी"} संख्या ${full} है।`, `X = ${v} ਰੱਖਣ 'ਤੇ ${dir.startsWith("SMALLEST") ? "ਸਭ ਤੋਂ ਛੋਟੀ" : "ਸਭ ਤੋਂ ਵੱਡੀ"} ਸੰਖਿਆ ${full} ਹੈ।`)); }
+      if (!ok) return null;
+      return done(P(`Replace X by each possible digit and keep only those for which the number follows every divisibility rule.`, `X के स्थान पर हर संभव अंक रखें और केवल वही रखें जिनसे संख्या हर विभाज्यता नियम पूरा करे।`, `X ਦੀ ਥਾਂ ਹਰ ਸੰਭਵ ਅੰਕ ਰੱਖੋ ਅਤੇ ਸਿਰਫ਼ ਉਹੀ ਰੱਖੋ ਜਿਨ੍ਹਾਂ ਨਾਲ ਸੰਖਿਆ ਹਰ ਭਾਜਯਤਾ ਨਿਯਮ ਪੂਰਾ ਕਰੇ।`), lines,
+        P(`Apply the rule that involves the last digits first — it usually leaves very few digits to test.`, `पहले अंतिम अंकों वाला नियम लगाएँ — इससे प्रायः बहुत कम अंक जाँचने रह जाते हैं।`, `ਪਹਿਲਾਂ ਆਖ਼ਰੀ ਅੰਕਾਂ ਵਾਲਾ ਨਿਯਮ ਲਾਓ — ਇਸ ਨਾਲ ਆਮ ਤੌਰ 'ਤੇ ਬਹੁਤ ਘੱਟ ਅੰਕ ਜਾਂਚਣ ਲਈ ਬਚਦੇ ਹਨ।`), trapDigits);
+    }
+    if (kind === "ORDERED_PAIR_CANDIDATE_SET" && s.template) {
+      const tpl = String(s.template); const divs = (s.divisors as any[]).map(num); const lcmD = lcmAll(divs); const rel = s.relation as any;
+      const lead = tpl[0]; let pairs: number[][] = []; for (let x = 0; x <= 9; x++) for (let y = 0; y <= 9; y++) { if ((lead === "X" && x === 0) || (lead === "Y" && y === 0)) continue; if (rel && rel.kind === "DIGIT_SUM" && x + y !== num(rel.value)) continue; if (divBy(tpl.replace("X", String(x)).replace("Y", String(y)), lcmD)) pairs.push([x, y]); }
+      const given = (s.validPairs as any[]).map(p => [Number(p[0]), Number(p[1])]); if (JSON.stringify(pairs) !== JSON.stringify(given)) return null;
+      const pt = (ps: number[][]) => ps.map(q => `(${q[0]}, ${q[1]})`); const parts = [...new Set(divs.flatMap(d => ruleOf(d).parts))];
+      const lines: string[] = [rl(divs.length === 1 ? divs[0] : lcmD)];
+      if (rel) lines.push(P(`Given X + Y = ${num(rel.value)}.`, `दिया है X + Y = ${num(rel.value)}।`, `ਦਿੱਤਾ ਹੈ X + Y = ${num(rel.value)}।`));
+      let cur: number[][] = []; for (let x = 0; x <= 9; x++) for (let y = 0; y <= 9; y++) { if ((lead === "X" && x === 0) || (lead === "Y" && y === 0)) continue; if (rel && x + y !== num(rel.value)) continue; cur.push([x, y]); }
+      for (const m of parts) { cur = cur.filter(q => divBy(tpl.replace("X", String(q[0])).replace("Y", String(q[1])), m)); lines.push(P(`After the rule for ${m}: ${cur.length <= 8 ? setT(pt(cur)) : `${cur.length} pairs remain`}.`, `${m} के नियम के बाद: ${cur.length <= 8 ? setT(pt(cur)) : `${cur.length} युग्म बचते हैं`}।`, `${m} ਦੇ ਨਿਯਮ ਤੋਂ ਬਾਅਦ: ${cur.length <= 8 ? setT(pt(cur)) : `${cur.length} ਜੋੜੇ ਬਚਦੇ ਹਨ`}।`)); }
+      const proj = String(s.projection); let ok = false;
+      if (proj === "UNIQUE_VALID_ORDERED_PAIR") { ok = pairs.length === 1 && ansDigits().join() === pairs[0].join(); lines.push(P(`So (X, Y) = ${pt(pairs)[0]}.`, `अतः (X, Y) = ${pt(pairs)[0]}।`, `ਇਸ ਲਈ (X, Y) = ${pt(pairs)[0]}।`)); }
+      else if (proj === "VALID_ORDERED_PAIR_COUNT") { ok = sameNumber(answer, pairs.length); lines.push(P(`Valid pairs: ${setT(pt(pairs))} → ${pairs.length}.`, `मान्य युग्म: ${setT(pt(pairs))} → ${pairs.length}।`, `ਠੀਕ ਜੋੜੇ: ${setT(pt(pairs))} → ${pairs.length}।`)); }
+      else if (proj === "COMPLETE_VALID_ORDERED_PAIR_SET") { ok = ansDigits().join() === pairs.flat().join(); lines.push(P(`Valid pairs: ${setT(pt(pairs))}.`, `मान्य युग्म: ${setT(pt(pairs))}।`, `ਠੀਕ ਜੋੜੇ: ${setT(pt(pairs))}।`)); }
+      else if (proj === "PAIR_SOLUTION_CLASS") { const a = String(answer); ok = pairs.length === 0 ? /No solution|कोई हल नहीं|ਕੋਈ ਹੱਲ ਨਹੀਂ/i.test(a) : pairs.length === 1 ? /Exactly one|ठीक एक|एक ही|ਠੀਕ ਇੱਕ|ਇੱਕ ਹੀ/i.test(a) : /More than one|एक से अधिक|ਇੱਕ ਤੋਂ ਵੱਧ/i.test(a); lines.push(P(`Valid pairs: ${setT(pt(pairs))} → ${pairs.length === 0 ? "no solution" : pairs.length === 1 ? "exactly one solution" : "more than one solution"}.`, `मान्य युग्म: ${setT(pt(pairs))} → ${pairs.length === 0 ? "कोई हल नहीं" : pairs.length === 1 ? "ठीक एक हल" : "एक से अधिक हल"}।`, `ਠੀਕ ਜੋੜੇ: ${setT(pt(pairs))} → ${pairs.length === 0 ? "ਕੋਈ ਹੱਲ ਨਹੀਂ" : pairs.length === 1 ? "ਠੀਕ ਇੱਕ ਹੱਲ" : "ਇੱਕ ਤੋਂ ਵੱਧ ਹੱਲ"}।`)); }
+      if (!ok) return null;
+      return done(P(`Apply each divisibility rule to the digits X and Y, narrowing the possible pairs step by step.`, `अंकों X और Y पर हर विभाज्यता नियम लगाएँ और संभावित युग्मों को चरण-दर-चरण घटाते जाएँ।`, `ਅੰਕਾਂ X ਅਤੇ Y 'ਤੇ ਹਰ ਭਾਜਯਤਾ ਨਿਯਮ ਲਾਓ ਅਤੇ ਸੰਭਵ ਜੋੜਿਆਂ ਨੂੰ ਪੜਾਅ-ਦਰ-ਪੜਾਅ ਘਟਾਉਂਦੇ ਜਾਓ।`), lines,
+        P(`Use the rule on the last digits first to fix one letter, then use the digit-sum or alternating-sum rule for the other.`, `पहले अंतिम अंकों के नियम से एक अक्षर तय करें, फिर अंक-योग या एकांतर-योग वाले नियम से दूसरा।`, `ਪਹਿਲਾਂ ਆਖ਼ਰੀ ਅੰਕਾਂ ਦੇ ਨਿਯਮ ਨਾਲ ਇੱਕ ਅੱਖਰ ਤੈਅ ਕਰੋ, ਫਿਰ ਅੰਕ-ਜੋੜ ਜਾਂ ਇੱਕਾਂਤਰ-ਜੋੜ ਵਾਲੇ ਨਿਯਮ ਨਾਲ ਦੂਜਾ।`),
+        P(`(X, Y) is an ordered pair — (2, 5) and (5, 2) are different.`, `(X, Y) क्रमित युग्म है — (2, 5) और (5, 2) भिन्न हैं।`, `(X, Y) ਕ੍ਰਮਵਾਰ ਜੋੜਾ ਹੈ — (2, 5) ਅਤੇ (5, 2) ਵੱਖਰੇ ਹਨ।`));
+    }
+    if (kind === "DIGIT_BOUND_MULTIPLE") {
+      const d = num(s.digits), dv = num(s.divisor); const lo = 10 ** (d - 1), hi = 10 ** d - 1; const great = String(s.direction) === "GREATEST";
+      const r = great ? hi % dv : (dv - (lo % dv)) % dv; const v = great ? hi - r : lo + r; if (String(v) !== String(s.answer) || !sameNumber(answer, v)) return null;
+      return done(great ? P(`Take the largest ${d}-digit number, ${hi}, and subtract the remainder when it is divided by ${dv}.`, `सबसे बड़ी ${d} अंकों की संख्या ${hi} लें और उसे ${dv} से भाग देने पर आया शेष घटाएँ।`, `ਸਭ ਤੋਂ ਵੱਡੀ ${d} ਅੰਕਾਂ ਦੀ ਸੰਖਿਆ ${hi} ਲਓ ਅਤੇ ਉਸਨੂੰ ${dv} ਨਾਲ ਭਾਗ ਦੇਣ 'ਤੇ ਆਇਆ ਬਾਕੀ ਘਟਾਓ।`) : P(`Take the smallest ${d}-digit number, ${lo}, and add what is needed to reach the next multiple of ${dv}.`, `सबसे छोटी ${d} अंकों की संख्या ${lo} लें और ${dv} के अगले गुणज तक पहुँचने के लिए जो चाहिए वह जोड़ें।`, `ਸਭ ਤੋਂ ਛੋਟੀ ${d} ਅੰਕਾਂ ਦੀ ਸੰਖਿਆ ${lo} ਲਓ ਅਤੇ ${dv} ਦੇ ਅਗਲੇ ਗੁਣਜ ਤੱਕ ਪਹੁੰਚਣ ਲਈ ਜੋ ਚਾਹੀਦਾ ਹੈ ਉਹ ਜੋੜੋ।`),
+        [great ? `${hi} ÷ ${dv}: ${P("remainder", "शेष", "ਬਾਕੀ")} ${hi % dv}` : `${lo} ÷ ${dv}: ${P("remainder", "शेष", "ਬਾਕੀ")} ${lo % dv}`, great ? `${hi} − ${r} = ${v}` : `${lo} + ${r} = ${v}`, P(`Check: ${v} ÷ ${dv} = ${v / dv}.`, `जाँच: ${v} ÷ ${dv} = ${v / dv}।`, `ਜਾਂਚ: ${v} ÷ ${dv} = ${v / dv}।`)], undefined,
+        P(`Do not subtract/add the divisor itself — only the remainder (or the shortfall).`, `भाजक को घटाएँ/जोड़ें नहीं — केवल शेष (या कमी) घटाएँ/जोड़ें।`, `ਭਾਜਕ ਨੂੰ ਘਟਾਓ/ਜੋੜੋ ਨਹੀਂ — ਸਿਰਫ਼ ਬਾਕੀ (ਜਾਂ ਘਾਟ) ਘਟਾਓ/ਜੋੜੋ।`), v);
+    }
+    if (kind === "ONE_DIVISOR_RANGE") {
+      const lo = num(s.lower), hi = num(s.upper), dv = num(s.divisor); const c = Math.floor(hi / dv) - Math.floor((lo - 1) / dv); if (c !== num(s.count)) return null;
+      return done(P(`The number of multiples of ${dv} up to N is ⌊N/${dv}⌋; subtract the multiples below the lower limit.`, `${dv} के गुणजों की संख्या N तक ⌊N/${dv}⌋ होती है; निचली सीमा से पहले वाले गुणज घटाएँ।`, `${dv} ਦੇ ਗੁਣਜਾਂ ਦੀ ਗਿਣਤੀ N ਤੱਕ ⌊N/${dv}⌋ ਹੁੰਦੀ ਹੈ; ਹੇਠਲੀ ਹੱਦ ਤੋਂ ਪਹਿਲਾਂ ਵਾਲੇ ਗੁਣਜ ਘਟਾਓ।`),
+        [`⌊${hi}/${dv}⌋ = ${Math.floor(hi / dv)}`, `⌊${lo - 1}/${dv}⌋ = ${Math.floor((lo - 1) / dv)}`, `${Math.floor(hi / dv)} − ${Math.floor((lo - 1) / dv)} = ${c}`], P(`Subtract using ${lo - 1} (one less than the lower limit) because ${lo} itself is included.`, `निचली सीमा से एक कम ${lo - 1} प्रयोग करें क्योंकि ${lo} स्वयं शामिल है।`, `ਹੇਠਲੀ ਹੱਦ ਤੋਂ ਇੱਕ ਘੱਟ ${lo - 1} ਵਰਤੋ ਕਿਉਂਕਿ ${lo} ਆਪ ਸ਼ਾਮਲ ਹੈ।`), P(`Both ends are included — using ${lo} instead of ${lo - 1} would lose a multiple.`, `दोनों सिरे शामिल हैं — ${lo - 1} की जगह ${lo} लेने पर एक गुणज छूट सकता है।`, `ਦੋਵੇਂ ਸਿਰੇ ਸ਼ਾਮਲ ਹਨ — ${lo - 1} ਦੀ ਥਾਂ ${lo} ਲੈਣ 'ਤੇ ਇੱਕ ਗੁਣਜ ਛੁੱਟ ਸਕਦਾ ਹੈ।`), c);
+    }
+    if (kind === "DIRECT_DIVISIBILITY" || kind === "IMPLICIT_REPEATED_NUMERAL") {
+      const N = String(s.number); const opts = (s.divisorOptions as any[]).map(num); const pol = String(s.requestedPolarity ?? "DIVISIBLE"); const want = pol !== "NOT_DIVISIBLE"; const a = num(answer);
+      if (!opts.includes(a) || divBy(N, a) !== want) return null; const rep = kind === "IMPLICIT_REPEATED_NUMERAL";
+      const blk = rep ? String(s.block) : ""; const lastTwo = N.slice(-2), lastThree = N.slice(-3);
+      const mark = (m: number) => `${m} ${divBy(N, m) ? "✓" : "✗"}`;
+      return done(P(`Use the divisibility rule of each option on the number${rep ? ` (the block ${blk} repeated ${num(s.repeats)} times, so its ending is the same as the block's ending)` : ""}.`, `संख्या पर हर विकल्प का विभाज्यता नियम लगाएँ${rep ? ` (खंड ${blk} को ${num(s.repeats)} बार दोहराया गया है, इसलिए इसका अंत खंड के अंत जैसा ही है)` : ""}।`, `ਸੰਖਿਆ 'ਤੇ ਹਰ ਵਿਕਲਪ ਦਾ ਭਾਜਯਤਾ ਨਿਯਮ ਲਾਓ${rep ? ` (ਖੰਡ ${blk} ਨੂੰ ${num(s.repeats)} ਵਾਰ ਦੁਹਰਾਇਆ ਗਿਆ ਹੈ, ਇਸ ਲਈ ਇਸਦਾ ਅੰਤ ਖੰਡ ਦੇ ਅੰਤ ਵਰਗਾ ਹੀ ਹੈ)` : ""}।`),
+        [`${P("Number", "संख्या", "ਸੰਖਿਆ")}: ${rep ? P(`${blk} repeated ${num(s.repeats)} times`, `${blk} को ${num(s.repeats)} बार दोहराया`, `${blk} ਨੂੰ ${num(s.repeats)} ਵਾਰ ਦੁਹਰਾਇਆ`) : N}`, `${P("Last two digits", "अंतिम दो अंक", "ਆਖ਼ਰੀ ਦੋ ਅੰਕ")}: ${lastTwo}; ${P("last three", "अंतिम तीन", "ਆਖ਼ਰੀ ਤਿੰਨ")}: ${lastThree}; ${P("digit sum", "अंकों का योग", "ਅੰਕਾਂ ਦਾ ਜੋੜ")}: ${dsum(N)}`, opts.map(mark).join(",  "), want ? P(`Only ${a} divides the number.`, `केवल ${a} संख्या को विभाजित करता है।`, `ਸਿਰਫ਼ ${a} ਸੰਖਿਆ ਨੂੰ ਵੰਡਦਾ ਹੈ।`) : P(`${a} does not divide the number.`, `${a} संख्या को विभाजित नहीं करता।`, `${a} ਸੰਖਿਆ ਨੂੰ ਨਹੀਂ ਵੰਡਦਾ।`)], undefined,
+        P(`For a composite divisor such as 12 or 24, check every co-prime part (3 and 4, or 3 and 8) — one part is not enough.`, `12 या 24 जैसे भाजक के लिए हर सह-अभाज्य भाग (3 और 4, या 3 और 8) जाँचें — केवल एक भाग पर्याप्त नहीं।`, `12 ਜਾਂ 24 ਵਰਗੇ ਭਾਜਕ ਲਈ ਹਰ ਸਹਿ-ਅਭਾਜ ਭਾਗ (3 ਅਤੇ 4, ਜਾਂ 3 ਅਤੇ 8) ਜਾਂਚੋ — ਸਿਰਫ਼ ਇੱਕ ਭਾਗ ਕਾਫ਼ੀ ਨਹੀਂ।`), a);
+    }
+    if (kind === "CLAIM_VALIDATION") {
+      const claims = s.claims as any[]; const nums2 = (String(answer).match(/\d+/g) ?? []).map(String); const pol = String(s.requestedPolarity) === "CORRECT"; const hit = claims.find(c => String(c.number) === nums2[0] && String(c.divisor) === nums2[1]); if (!hit || hit.isTrue !== pol) return null;
+      const line = (c: any) => { const dv = divBy(String(c.number), num(c.divisor)); const neg = /not divisible/.test(String(c.text)); const holds = neg ? !dv : dv; if (holds !== (c.isTrue === true)) throw new Error("claim mismatch"); return P(`${c.number} ÷ ${c.divisor}: ${dv ? "divisible" : "not divisible"} → the statement is ${holds ? "true" : "false"}.`, `${c.number} ÷ ${c.divisor}: ${dv ? "विभाज्य" : "विभाज्य नहीं"} → कथन ${holds ? "सत्य" : "असत्य"} है।`, `${c.number} ÷ ${c.divisor}: ${dv ? "ਭਾਜਯ" : "ਭਾਜਯ ਨਹੀਂ"} → ਕਥਨ ${holds ? "ਸਹੀ" : "ਗਲਤ"} ਹੈ।`); };
+      let ls: string[]; try { ls = claims.map(line); } catch { return null; }
+      return done(P(`Test each statement with the divisibility rule of its divisor, then pick the ${pol ? "correct" : "incorrect"} one as asked.`, `हर कथन को उसके भाजक के विभाज्यता नियम से जाँचें, फिर प्रश्न के अनुसार ${pol ? "सही" : "गलत"} कथन चुनें।`, `ਹਰ ਕਥਨ ਨੂੰ ਉਸਦੇ ਭਾਜਕ ਦੇ ਭਾਜਯਤਾ ਨਿਯਮ ਨਾਲ ਜਾਂਚੋ, ਫਿਰ ਸਵਾਲ ਅਨੁਸਾਰ ${pol ? "ਸਹੀ" : "ਗਲਤ"} ਕਥਨ ਚੁਣੋ।`),
+        [...ls, P(`The ${pol ? "correct" : "incorrect"} statement is about ${hit.number} and ${hit.divisor}.`, `${pol ? "सही" : "गलत"} कथन ${hit.number} और ${hit.divisor} वाला है।`, `${pol ? "ਸਹੀ" : "ਗਲਤ"} ਕਥਨ ${hit.number} ਅਤੇ ${hit.divisor} ਵਾਲਾ ਹੈ।`)], undefined,
+        P(`Read the statement carefully: "is not divisible" is true when the number is NOT divisible.`, `कथन ध्यान से पढ़ें: "विभाज्य नहीं है" तब सत्य है जब संख्या विभाज्य न हो।`, `ਕਥਨ ਧਿਆਨ ਨਾਲ ਪੜ੍ਹੋ: "ਭਾਜਯ ਨਹੀਂ ਹੈ" ਤਦ ਸਹੀ ਹੈ ਜਦੋਂ ਸੰਖਿਆ ਭਾਜਯ ਨਾ ਹੋਵੇ।`));
+    }
+    if (kind === "LINKED_ARITHMETIC_DIVISIBILITY") {
+      const add = num(s.addend), src = String(s.sourcePattern), res = String(s.resultPattern), dv = num(s.divisor); const dir = String(s.direction);
+      const pairs: number[][] = []; for (let A = 0; A <= 9; A++) for (let B = 0; B <= 9; B++) { if (Number(src.replace("A", String(A))) + add === Number(res.replace("B", String(B)))) pairs.push([A, B]); }
+      const valid = pairs.filter(([, B]) => Number(res.replace("B", String(B))) % dv === 0); if (JSON.stringify(valid) !== JSON.stringify((s.validPairs as any[]).map(p => [Number(p[0]), Number(p[1])]))) return null;
+      const As = valid.map(q => q[0]); const v = dir === "LARGEST" ? Math.max(...As) : Math.min(...As); if (!sameNumber(answer, v)) return null;
+      return done(P(`The addition links A and B; first list the pairs that make the sum correct, then apply the divisibility rule to the result.`, `जोड़ A और B को जोड़ता है; पहले वे युग्म लिखें जिनसे जोड़ सही हो, फिर परिणाम पर विभाज्यता नियम लगाएँ।`, `ਜੋੜ A ਅਤੇ B ਨੂੰ ਜੋੜਦਾ ਹੈ; ਪਹਿਲਾਂ ਉਹ ਜੋੜੇ ਲਿਖੋ ਜਿਨ੍ਹਾਂ ਨਾਲ ਜੋੜ ਠੀਕ ਹੋਵੇ, ਫਿਰ ਨਤੀਜੇ 'ਤੇ ਭਾਜਯਤਾ ਨਿਯਮ ਲਾਓ।`),
+        [P(`${src} + ${add} = ${res}: possible (A, B): ${pairs.map(q => `(${q[0]}, ${q[1]})`).join(", ")}.`, `${src} + ${add} = ${res}: संभव (A, B): ${pairs.map(q => `(${q[0]}, ${q[1]})`).join(", ")}।`, `${src} + ${add} = ${res}: ਸੰਭਵ (A, B): ${pairs.map(q => `(${q[0]}, ${q[1]})`).join(", ")}।`), P(`${res} divisible by ${dv}: ${valid.map(q => `${res.replace("B", String(q[1]))} (A = ${q[0]})`).join(", ")}.`, `${res}, ${dv} से विभाज्य: ${valid.map(q => `${res.replace("B", String(q[1]))} (A = ${q[0]})`).join(", ")}।`, `${res}, ${dv} ਨਾਲ ਭਾਜਯ: ${valid.map(q => `${res.replace("B", String(q[1]))} (A = ${q[0]})`).join(", ")}।`), P(`The ${dir === "LARGEST" ? "largest" : "smallest"} A is ${v}.`, `${dir === "LARGEST" ? "सबसे बड़ा" : "सबसे छोटा"} A = ${v}।`, `${dir === "LARGEST" ? "ਸਭ ਤੋਂ ਵੱਡਾ" : "ਸਭ ਤੋਂ ਛੋਟਾ"} A = ${v}।`)], undefined,
+        P(`Only the result number (with B) must be divisible; do not test the first number.`, `केवल परिणाम वाली संख्या विभाज्य होनी चाहिए; पहली संख्या जाँचने की जरूरत नहीं।`, `ਸਿਰਫ਼ ਨਤੀਜੇ ਵਾਲੀ ਸੰਖਿਆ ਭਾਜਯ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ; ਪਹਿਲੀ ਸੰਖਿਆ ਜਾਂਚਣ ਦੀ ਲੋੜ ਨਹੀਂ।`), v);
+    }
+  }
+
   // ───────────────────────── CP-009: unit digits, last digits, cycles ─────────────────────────
   if (n >= 185 && n <= 196) {
     const mp = (b: bigint, e: bigint, m: bigint) => { let r = 1n % m, x = b % m, k = e; while (k > 0n) { if (k & 1n) r = (r * x) % m; x = (x * x) % m; k >>= 1n; } return r; };

@@ -35,12 +35,13 @@ test("CP-005/006 explanations are question-specific, complete and language-pure"
   assert.deepEqual(problems, []);
 });
 
-const RANGES: Array<[string, number, number]> = [["NUM-CP-009", 185, 196], ["NUM-CP-011", 213, 225], ["NUM-CP-012", 226, 236], ["NUM-CP-014", 248, 253]];
+const RANGES: Array<[string, number, number]> = [["NUM-CP-003", 1, 17], ["NUM-CP-009", 185, 196], ["NUM-CP-011", 213, 225], ["NUM-CP-012", 226, 236], ["NUM-CP-014", 248, 253]];
 
 test("CP-011/012/014 explanations are question-specific, complete and language-pure", async () => {
   const problems: string[] = [];
   for (const [cp, lo, hi] of RANGES) for (let n = lo; n <= hi; n++) for (const language of LANGS) for (const seed of ["t1", "t2", "t3"]) {
-    const r: any = await adapter.generate({ packageId: "NUM-002", canonicalProblemId: cp, questionLanguageId: `NUM-QL-${n}`, count: 1, examProfile: "SSC_CGL_TIER_I", seed, language } as any);
+    if (cp === "NUM-CP-003" && n === 16) continue; // data-sufficiency statements: pending
+    const r: any = await adapter.generate({ packageId: cp === "NUM-CP-003" ? "NUM-001" : "NUM-002", canonicalProblemId: cp, questionLanguageId: `NUM-QL-${String(n).padStart(3, "0")}`, count: 1, examProfile: "SSC_CGL_TIER_I", seed, language } as any);
     const q = r.questions[0]; const text = String(q.explanation); const lines = text.split("\n"); const id = `QL-${n} ${language} ${seed}`;
     if (lines.length < 3) problems.push(`${id}: only ${lines.length} line(s)`);
     if (/undefined|NaN|\[object|NO_SOLUTION|ONE_SOLUTION|NO_INTEGER_ROOT|MULTIPLE_SOLUTIONS/.test(text + String(q.answer) + q.options.join(" "))) problems.push(`${id}: raw token`);
