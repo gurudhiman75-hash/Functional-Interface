@@ -19,6 +19,7 @@ import { generateNumCp010QuestionStudioBatch } from "../quant-v4/topics/Arithmet
 import { generateNumCp011QuestionStudioBatch } from "../quant-v4/topics/Arithmetic/subtopics/NumberSystem/NUM-002/NUM-CP-011/question-studio-integration";
 import { generateNumCp012QuestionStudioBatch } from "../quant-v4/topics/Arithmetic/subtopics/NumberSystem/NUM-002/NUM-CP-012/question-studio-integration";
 import { generateNumCp013QuestionStudioBatch } from "../quant-v4/topics/Arithmetic/subtopics/NumberSystem/NUM-002/NUM-CP-013/question-studio-integration";
+import { generateNumCp015QuestionStudioBatch } from "../quant-v4/topics/Arithmetic/subtopics/NumberSystem/NUM-002/NUM-CP-015/question-studio-integration";
 import { generateNumCp014QuestionStudioBatch } from "../quant-v4/topics/Arithmetic/subtopics/NumberSystem/NUM-002/NUM-CP-014/question-studio-integration";
 
 const locks = { lifecycleStage: "REVIEW_ONLY", reviewSurfaceRequired: true, manualApprovalRequired: true,
@@ -173,4 +174,5 @@ const checkpointProviders: Record<number, (request: any) => Promise<any>> = {
   12: generateNumCp012QuestionStudioBatch,
   13: generateNumCp013QuestionStudioBatch,
   14: generateNumCp014QuestionStudioBatch,
+  15: generateNumCp015QuestionStudioBatch as any,
 };

@@ -395,6 +395,27 @@ export const NUMBER_SYSTEM_CHECKPOINT_DESIGNS = [
     frozenSolveModeCount: null,
     ...locked,
   },
+  {
+    cpId: "NUM-CP-015",
+    packageId: "NUM-002",
+    title: "Counting, Series and Digit-Usage Applications",
+    designStatus: "DESIGN_COMPLETE_DISCOVERY_OPEN",
+    primaryInvariant: "Exam-gap counting and summation over integer ranges whose answer is a closed-form count or sum, independently recomputed by enumeration.",
+    taskClusters: ["MULTIPLES_INCLUSION_EXCLUSION", "PAGE_DIGIT_COUNT", "ARITHMETIC_SERIES_SUM", "FACTORIAL_SUM_REMAINDER", "ODD_DIVISOR_SQUARES", "EULER_TOTIENT"],
+    inverseDirections: ["COUNT_FORWARD", "PAGES_FROM_DIGITS", "SUM_FROM_RANGE", "REMAINDER_OF_SUM", "COUNT_COPRIME"],
+    answerSemantics: ["INTEGER_COUNT_OR_SUM"],
+    edgeClusters: ["RANGE_NOT_STARTING_AT_ONE", "COMMON_MULTIPLES_DOUBLE_COUNT", "BOUNDARY_PAGE_COUNTS", "FACTORIAL_BECOMES_ZERO_MOD", "WILSON_PRIME_MODULUS"],
+    representationClusters: ["PLAIN_STEM", "WORD_PROBLEM", "SERIES_NOTATION"],
+    misconceptionClusters: ["DOUBLE_COUNTING_COMMON_MULTIPLES", "DIGITS_TIMES_PAGES", "WRONG_FIRST_TERM", "ODD_NUMBERS_NOT_SQUARES", "SUBTRACT_PRIMES_WITHOUT_OVERLAP"],
+    dependencies: ["NUM-CP-004", "NUM-CP-005", "NUM-CP-006", "NUM-CP-007", "NUM-CP-011"],
+    competingOwners: ["SET_THEORY", "SERIES", "CP-006_MULTIPLE_COUNT"],
+    advancedHolds: ["SURD_AND_INDICES_VARIANTS"],
+    canonicalRoute: "Closed-form floor-count, arithmetic-series, factorial-residue, Wilson and totient formulas.",
+    independentVerifierRoute: "Brute-force enumeration over the stated range.",
+    permanentRange: null,
+    frozenSolveModeCount: null,
+    ...locked,
+  },
 ] as const satisfies readonly NumberSystemCheckpointDesign[];
 
 export const NUMBER_SYSTEM_CROSS_CHAPTER_BOUNDARIES = [
