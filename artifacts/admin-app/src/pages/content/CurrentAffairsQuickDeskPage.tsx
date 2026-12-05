@@ -11,6 +11,7 @@ import { CurrentAffairsTabs } from '@/features/current-affairs/CurrentAffairsTab
 import { AiModelSettings } from '@/features/current-affairs/AiModelSettings';
 import { TranslateAll } from '@/features/current-affairs/TranslateAll';
 import { AiPick } from '@/features/current-affairs/AiPick';
+import { GeminiHandoff } from '@/features/current-affairs/GeminiHandoff';
 import { DraftAll } from '@/features/current-affairs/DraftAll';
 import { QuickDeskStoryCard } from '@/features/current-affairs/QuickDeskStoryCard';
 import {
@@ -172,6 +173,8 @@ export function CurrentAffairsQuickDeskPage() {
               }).catch(fail).finally(() => setBusy(null));
             }}>{spin('fetch', <RefreshCw className="mr-2 h-4 w-4" />)}Fetch latest</Button>
           </div>
+          <GeminiHandoff date={date} headlines={(desk?.headlines ?? []).map(({ id, title, url, sourceName, summary }) => ({ id, title, url, sourceName, summary }))} added={added} disabled={!canEdit || !idle}
+            onAdd={(incoming) => change((current) => [...current, ...incoming.filter((item) => !current.some((story) => story.url === item.url))])} />
           <AiPick items={(desk?.headlines ?? []).map(({ id, title, url, sourceName }) => ({ id, title, url, sourceName }))} added={added} disabled={!canEdit || !idle}
             onAdd={(picked) => change((current) => [...current, ...picked.filter((item) => !current.some((story) => story.url === item.url)).map((item) => {
               const lead = (desk?.headlines ?? []).find((headline) => headline.id === item.id);
