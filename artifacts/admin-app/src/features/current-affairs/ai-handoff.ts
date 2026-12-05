@@ -49,7 +49,7 @@ RULES
 6. Hindi uses only Devanagari script and Punjabi only Gurmukhi script. No English words in brackets. Keep names, numbers and dates the same as English. ${crore}
 7. Use these preferred terms. If you are not sure of a Hindi or Punjabi term, write the English word in that script instead of inventing a word:
 ${glossaryLines()}
-8. "pictureIdea": 2-5 words to search for a freely licensed photo of the place, institution, building or public figure involved (for example "Ezhimala Naval Academy"), or "" if no photo fits. Never give web addresses.
+8. "pictureIdea": the exact proper name of the ONE real, photographable subject of the story: an institution or building ("Reserve Bank of India headquarters Mumbai"), a named place ("Kovalam Vizhinjam port"), a named person who holds office, a named ship, aircraft, satellite or monument. 2-5 words. Do NOT use events, topics, agreements, reports or concepts ("rate cut", "trade deal", "inflation"), and do not describe a scene. If the story has no such subject, use "". An empty idea is better than a loose one. Never give web addresses.
 9. "quickFacts": only when the story is mainly about ONE institution, organisation, body or country, give a small fact box about it: {"name":"","rows":[{"label":"","value":""}]} with 3-6 rows. Institutions: Headquarters, Established, Type, Head. Countries: Capital, Currency, Head of state or government. Use only well-established static facts (headquarters, capital, currency, year founded). Give a current head (Governor, Chairman, President, Prime Minister) ONLY if the article text names them; otherwise leave that row out. Use {"name":"","rows":[]} when no single entity fits. Never guess.
 
 STORY FORMAT (plain text, no markdown):
