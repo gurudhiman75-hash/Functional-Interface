@@ -44,8 +44,12 @@ export const CATEGORY_LABELS: Record<(typeof STORY_CATEGORIES)[number], Record<D
   important_days: { en: "Important Days", hi: "महत्वपूर्ण दिवस", pa: "ਮਹੱਤਵਪੂਰਨ ਦਿਨ" },
 };
 
+export type StoryImage = { url: string; caption: string; credit: string };
+
 export type Story = StoryText & {
   id: string; url: string; sourceName: string; tags: StoryTags; categories: string[];
+  /** An optional picture; the credit is optional too. */
+  image?: StoryImage;
   assigneeId: string; editorNote: string;
   translations: Partial<Record<Translation, StoryText>>;
 };
@@ -72,6 +76,17 @@ function cleanUrl(value: unknown) {
   try { url = new URL(text); } catch { throw new Error("A story has an invalid source link"); }
   if (url.protocol !== "https:" && url.protocol !== "http:") throw new Error("Source links must be web addresses");
   return url.toString().replace(/\(/g, "%28").replace(/\)/g, "%29");
+}
+
+function cleanImage(value: unknown): StoryImage | undefined {
+  const item = record(value);
+  const text = String(item.url ?? "").trim();
+  if (!text) return undefined;
+  let url: URL;
+  try { url = new URL(text); } catch { throw new Error("A story has an invalid image link"); }
+  if (url.protocol !== "https:") throw new Error("Image links must start with https://");
+  const quoteless = (input: unknown) => clean(input, 160).replace(/"/g, "'");
+  return { url: url.toString().replace(/\(/g, "%28").replace(/\)/g, "%29").replace(/ /g, "%20"), caption: quoteless(item.caption), credit: quoteless(item.credit) };
 }
 
 function cleanMcq(value: unknown): Mcq {
@@ -134,9 +149,11 @@ export function normalizeStories(input: unknown): Story[] {
       const text = cleanStoryText(record(item.translations)[language], true);
       if (hasText(text)) translations[language] = text;
     }
+    const image = cleanImage(item.image);
     return {
       ...cleanStoryText(item),
       id, url,
+      ...(image ? { image } : {}),
       sourceName: url ? clean(item.sourceName, 120) || "Source" : "",
       tags: cleanTags(item.tags),
       categories: [...new Set(list(item.categories, 20).map((key) => String(key)).filter((key) => (STORY_CATEGORIES as readonly string[]).includes(key)))].slice(0, MAX_CATEGORIES),
@@ -159,6 +176,7 @@ export function contentHash(stories: Story[], language: DeskLanguage) {
       story.id, story.url, story.sourceName, textOf(story), [subject, topic, chapter, exams, relevantOn],
       language === "en" ? null : story.translations[language] ? textOf(story.translations[language]!) : null,
       ...(story.categories.length ? [story.categories] : []),
+      ...(story.image ? [story.image] : []),
     ];
   });
   return createHash("sha256").update(JSON.stringify(content)).digest("hex");
@@ -225,6 +243,8 @@ export function renderDeskMarkdown(stories: Story[], language: DeskLanguage) {
     const tags = [subject, topic, chapter, ...exams.map((exam) => exam.replaceAll("_", " "))].filter(Boolean);
     return [
       `## ${index + 1}. ${text.title}`,
+      // Standard markdown image: the title carries the optional credit.
+      story.image ? `![${story.image.caption}](${story.image.url}${story.image.credit ? ` "${story.image.credit}"` : ""})` : "",
       // A story with a background uses the structured exam format.
       text.note && text.background ? `**${label.news}:** ${text.note}` : text.note,
       text.keyFacts.length ? `**${label.facts}**\n\n${text.keyFacts.map((fact) => `- ${fact}`).join("\n")}` : "",

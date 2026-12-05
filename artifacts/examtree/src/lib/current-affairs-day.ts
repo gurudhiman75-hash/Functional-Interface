@@ -1,6 +1,8 @@
 // Reads the markdown that the Quick Desk publishes for one day: the stories, and the day's quiz.
 export type DayStory = {
   title: string;
+  /** Optional picture, with an optional credit. */
+  image: { url: string; caption: string; credit: string } | null;
   summary: string;
   points: string[];
   /** Background, why it matters and revision note, each with the label the editor's language uses. */
@@ -27,11 +29,13 @@ const blocksOf = (text: string) => text.replace(/\r\n/g, "\n").split(/\n\s*\n/).
 
 export function parseDay(markdown: string): DayStory[] {
   return markdown.replace(/\r\n/g, "\n").split(/\n\s*---+\s*\n/).map((chunk) => {
-    const story: DayStory = { title: "", summary: "", points: [], more: [], topics: [], topicLabels: {}, source: null };
+    const story: DayStory = { title: "", image: null, summary: "", points: [], more: [], topics: [], topicLabels: {}, source: null };
     const summary: string[] = [];
     for (const block of blocksOf(chunk)) {
       const heading = /^##\s+(?:\d+\.\s*)?(.+)$/.exec(block);
       if (heading) { story.title = heading[1]!.trim(); continue; }
+      const picture = /^!\[([^\]]*)\]\((https:\/\/[^)\s]+)(?:\s+"([^"]*)")?\)$/.exec(block);
+      if (picture) { story.image = { url: picture[2]!, caption: picture[1]!.trim(), credit: (picture[3] ?? "").trim() }; continue; }
       if (block.includes("(topic:")) {
         for (const match of block.matchAll(/\[([^\]]+)\]\(topic:([a-z_]+)\)/g)) { story.topics.push(match[2]!); story.topicLabels[match[2]!] = match[1]!; }
         continue;

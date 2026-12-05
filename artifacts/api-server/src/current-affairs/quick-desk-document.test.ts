@@ -44,4 +44,19 @@ assert.throws(() => normalizeStories([{ title: "x", url: "javascript:alert(1)" }
   assert.doesNotMatch(renderDeskMarkdown(normalizeStories([{ ...stories[0], categories: [] }]), "en"), /Topics/);
 }
 assert.doesNotMatch(renderDeskMarkdown(stories, "en"), /Source:/, "readers do not see the source link for now");
+
+{
+  // Pictures: credit is optional, only https links are accepted, and changing the picture voids approvals.
+  const base = { ...stories[0] };
+  const withCredit = normalizeStories([{ ...base, image: { url: "https://res.cloudinary.com/x/a b.jpg", caption: "New [bridge]", credit: 'Photo "PIB"' } }]);
+  assert.deepEqual(withCredit[0]!.image, { url: "https://res.cloudinary.com/x/a%20b.jpg", caption: "New (bridge)", credit: "Photo 'PIB'" });
+  assert.match(renderDeskMarkdown(withCredit, "en"), /!\[New \(bridge\)\]\(https:\/\/res\.cloudinary\.com\/x\/a%20b\.jpg "Photo 'PIB'"\)/);
+  const noCredit = normalizeStories([{ ...base, image: { url: "https://example.org/p.png" } }]);
+  assert.deepEqual(noCredit[0]!.image, { url: "https://example.org/p.png", caption: "", credit: "" });
+  assert.match(renderDeskMarkdown(noCredit, "en"), /!\[\]\(https:\/\/example\.org\/p\.png\)/);
+  assert.equal(normalizeStories([{ ...base, image: { url: "  " } }])[0]!.image, undefined);
+  assert.throws(() => normalizeStories([{ ...base, image: { url: "http://example.org/p.png" } }]), /https/);
+  assert.notEqual(contentHash(withCredit, "en"), contentHash(normalizeStories([base]), "en"));
+  assert.equal(contentHash(normalizeStories([base]), "en"), contentHash(normalizeStories([{ ...base, image: undefined }]), "en"));
+}
 console.log("quick desk document: ok");

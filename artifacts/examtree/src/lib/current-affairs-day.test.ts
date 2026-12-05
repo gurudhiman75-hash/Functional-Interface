@@ -100,4 +100,21 @@ assert.equal(quiz.length, 2);
 assert.deepEqual(quiz[0], { number: 1, question: 'Which period?', options: ['2024', '2025', '2026', '2027'], answer: 1, explanation: 'The report says so.', from: 'RBI releases report' });
 assert.equal(quiz[1]!.answer, 3);
 assert.deepEqual(parseQuiz(''), []);
+const pictured = parseDay(`## 1. With a picture
+
+![The new bridge](https://res.cloudinary.com/x/a%20b.jpg "Photo: PIB")
+
+Summary text.
+
+---
+
+## 2. No credit
+
+![](https://example.org/b.png)
+
+Another summary.`);
+assert.deepEqual(pictured[0]!.image, { url: 'https://res.cloudinary.com/x/a%20b.jpg', caption: 'The new bridge', credit: 'Photo: PIB' });
+assert.equal(pictured[0]!.summary, 'Summary text.');
+assert.deepEqual(pictured[1]!.image, { url: 'https://example.org/b.png', caption: '', credit: '' });
+assert.equal(parseDay('## 1. Plain\n\nText.')[0]!.image, null);
 console.log('current affairs day parsing: ok');

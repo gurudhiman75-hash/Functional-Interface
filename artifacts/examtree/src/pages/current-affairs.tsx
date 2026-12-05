@@ -52,6 +52,14 @@ function StoryCard({ story, date, language, saved, onSave }: { story: DayStory; 
         <p className="ca-topics">{story.topics.map((key) => <span key={key}>{story.topicLabels[key] ?? key}</span>)}</p>
       )}
       <h3>{story.title}</h3>
+      {story.image && (
+        <figure className="ca-figure">
+          <img src={story.image.url} alt={story.image.caption || story.title} loading="lazy" decoding="async" />
+          {(story.image.caption || story.image.credit) && (
+            <figcaption>{story.image.caption}{story.image.caption && story.image.credit ? " · " : ""}{story.image.credit}</figcaption>
+          )}
+        </figure>
+      )}
       {story.summary && <p className="ca-summary">{story.summary}</p>}
       {story.points.length > 0 && <ul className="ca-points">{story.points.map((point, index) => <li key={index}>{point}</li>)}</ul>}
       {story.more.length > 0 && (

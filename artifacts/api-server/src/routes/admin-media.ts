@@ -9,7 +9,7 @@ import { authenticate } from "../middlewares/auth";
 const router = Router();
 const ALLOWED_TYPES = new Set([
   "Question Image","DI Chart","Passage Image","Package Banner","Exam Icon",
-  "Notification Image","Home Banner","Home Icon","Promotion Image",
+  "Notification Image","Home Banner","Home Icon","Promotion Image","Current Affairs Image",
 ]);
 const ALLOWED_MIME = new Set(["image/png","image/jpeg","image/webp","image/svg+xml"]);
 const MAX_BYTES = 10 * 1024 * 1024;
