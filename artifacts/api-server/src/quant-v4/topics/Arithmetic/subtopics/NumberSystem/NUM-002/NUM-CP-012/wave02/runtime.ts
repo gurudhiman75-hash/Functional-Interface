@@ -551,7 +551,7 @@ function p014(seed: number): NumCp012Wave02Package {
     difficulty: "HARD",
     answerSemantic: "BOUNDED_EXPONENT_SOLUTION_CLASS",
     representation: "NONE_ONE_MULTIPLE_CLASSIFICATION",
-    stem: `For how many solution classes does x make ${fixedPrime}^${fixedExponent} × ${prime}^x a ${perfectPowerLabel(k)} when ${low} ≤ x ≤ ${high}? Choose NO_SOLUTION, ONE_SOLUTION or MULTIPLE_SOLUTIONS.`,
+    stem: `For integers x with ${low} ≤ x ≤ ${high}, how many values of x make ${fixedPrime}^${fixedExponent} × ${prime}^x a ${perfectPowerLabel(k)}? Choose the option that describes the solutions.`,
     canonicalAnswer: canonical,
     verifierAnswer: verifier,
     optionDefinitions,
