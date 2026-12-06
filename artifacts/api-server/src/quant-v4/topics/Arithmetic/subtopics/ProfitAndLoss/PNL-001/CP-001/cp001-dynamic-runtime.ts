@@ -1,3 +1,4 @@
+import { composePnlNumericExplanation } from "../pnl-numeric-explain";
 import taskRegistryJson from "./task-registry.library.json";
 import editorialContentJson from "./editorial-content.en.json";
 
@@ -1742,12 +1743,20 @@ export function runPnlCp001DynamicPipeline(input: PnlCp001DynamicInput = {}) {
     editorial.explanation,
     generated.context,
   );
-  const explanationText = `${baseExplanation}\n\n${valueSpecificWorking(
+  const numericExplanation = composePnlNumericExplanation(generated.registry.solveMode, {
     qlId,
-    generated,
-    solverResult,
-    correctAnswer,
-  )}`;
+    language: "en",
+    variables: generated.context as Readonly<Record<string, unknown>>,
+    answer: correctAnswer,
+  });
+  const explanationText =
+    numericExplanation ??
+    `${baseExplanation}\n\n${valueSpecificWorking(
+      qlId,
+      generated,
+      solverResult,
+      correctAnswer,
+    )}`;
   const inputValidation = validateRequest(generated.request);
   const optionValidation = validateOptions(optionSet.options, correctAnswer);
   const containsUnresolvedProsePlaceholder = (value: string) => {

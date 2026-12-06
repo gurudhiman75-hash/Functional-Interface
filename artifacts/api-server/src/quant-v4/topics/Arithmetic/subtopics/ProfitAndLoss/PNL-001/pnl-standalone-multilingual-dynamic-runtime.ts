@@ -1,3 +1,4 @@
+import { composePnlNumericExplanation } from "./pnl-numeric-explain";
 import {
   listPnlCp001DynamicQlIds,
   runPnlCp001DynamicPipeline,
@@ -233,7 +234,15 @@ function buildNativePackage(
     localizePnl001StandaloneChoice(option, language),
   ) as [string, string, string, string];
   const answer = localizePnl001StandaloneChoice(englishPackage.answer, language);
-  const explanationText = `${nativeEditorialExplanation}\n\n**${nativeFinalAnswerLabel(language)}:** ${answer}`;
+  const numericExplanation = composePnlNumericExplanation(String(englishPackage.parameters?.taskKind ?? ""), {
+    qlId,
+    language,
+    variables: englishContext as Readonly<Record<string, unknown>>,
+    answer,
+  });
+  const explanationText =
+    numericExplanation ??
+    `${nativeEditorialExplanation}\n\n**${nativeFinalAnswerLabel(language)}:** ${answer}`;
   const unresolved = unresolvedProsePlaceholders(`${stem}\n${explanationText}`);
   const scriptPattern = nativeScriptPattern(language);
   const questionId = `${englishPackage.questionId}:${language}`;
