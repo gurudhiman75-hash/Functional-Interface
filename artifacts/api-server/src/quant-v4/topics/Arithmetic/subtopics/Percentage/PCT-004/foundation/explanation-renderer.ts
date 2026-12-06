@@ -100,7 +100,7 @@ function renderLocalizedPct004Explanation(parameters: Pct004Parameters, solver: 
       break;
     case "originalValueFromDecreasedValue":
       lines.push(
-        ...sentenceWithMath(localizedText(parameters, `After a decrease of ${formatNumber(decreaseRate)}%, the new value becomes ${formatNumber(remainingPercent)}% of the original.`, `${formatNumber(decreaseRate)}% की कमी के बाद नया मान मूल का ${formatNumber(remainingPercent)}% रह जाता है।`, `${formatNumber(decreaseRate)}% ਦੀ ਘਟਾਉ ਤੋਂ ਬਾਅਦ ਨਵਾਂ ਮਾਨ ਮੂਲ ਦਾ ${formatNumber(remainingPercent)}% ਰਹਿ ਜਾਂਦਾ ਹੈ।`), `${percent(remainingPercent)}\\rightarrow${displayValue(parameters, decreasedValue)}`),
+        ...sentenceWithMath(localizedText(parameters, `After a decrease of ${formatNumber(decreaseRate)}%, the new value becomes ${formatNumber(remainingPercent)}% of the original.`, `${formatNumber(decreaseRate)}% की कमी के बाद नया मान मूल का ${formatNumber(remainingPercent)}% रह जाता है।`, `${formatNumber(decreaseRate)}% ਦੀ ਘਟਾਉ ਤੋਂ ਬਾਅਦ ਨਵਾਂ ਮਾਨ ਮੂਲ ਦਾ ${formatNumber(remainingPercent)}% ਰਹਿ ਜਾਂਦਾ ਹੈ।`), `${percent(remainingPercent)}\\rightarrow ${displayValue(parameters, decreasedValue)}`),
         ...fractionShortcut(parameters, remainingPercent),
         ...sentenceWithMath(localizedText(parameters, `First find the value of 1% by dividing ${displayValue(parameters, decreasedValue)} by ${formatNumber(remainingPercent)}.`, `1% का मान पाने के लिए ${displayValue(parameters, decreasedValue)} को ${formatNumber(remainingPercent)} से भाग दीजिए।`, `1% ਦਾ ਮਾਨ ਲੱਭਣ ਲਈ ${displayValue(parameters, decreasedValue)} ਨੂੰ ${formatNumber(remainingPercent)} ਨਾਲ ਭਾਗ ਦਿਓ।`), `1\\%=\\frac{${formatNumber(decreasedValue)}}{${formatNumber(remainingPercent)}}=${formatNumber(onePercentValue)}`),
         ...sentenceWithMath(localizedText(parameters, `Now multiply the value of 1% by 100 to get the original value.`, `अब मूल मान पाने के लिए 1% के मान को 100 से गुणा कीजिए।`, `ਹੁਣ ਮੂਲ ਮਾਨ ਲੱਭਣ ਲਈ 1% ਦੇ ਮਾਨ ਨੂੰ 100 ਨਾਲ ਗੁਣਾ ਕਰੋ।`), `100\\%=${formatNumber(onePercentValue)}\\times100=${formatNumber(solver.numericAnswer ?? 0)}`),
@@ -259,7 +259,7 @@ export function renderPct004Explanation(
       lines.push(
         ...sentenceWithMath(
           `After a decrease of ${formatNumber(decreaseRate)}%, the new value becomes ${formatNumber(remainingPercent)}% of the original.`,
-          `${percent(remainingPercent)}\\rightarrow${displayValue(parameters, decreasedValue)}`,
+          `${percent(remainingPercent)}\\rightarrow ${displayValue(parameters, decreasedValue)}`,
         ),
         ...fractionShortcut(parameters, remainingPercent),
         ...sentenceWithMath(

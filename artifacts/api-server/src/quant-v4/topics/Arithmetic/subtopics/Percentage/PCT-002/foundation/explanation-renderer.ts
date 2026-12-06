@@ -10,6 +10,18 @@ function displayValue(parameters: Pct002Parameters, numeric: number) {
   return `${prefix}${formatNumber(numeric)}`;
 }
 
+function gcdInt(a: number, b: number): number {
+  return b === 0 ? a : gcdInt(b, a % b);
+}
+
+function reducedFraction(part: number, whole: number) {
+  if (Number.isInteger(part) && Number.isInteger(whole) && whole > 0) {
+    const g = gcdInt(part, whole);
+    return `\\frac{${part / g}}{${whole / g}}`;
+  }
+  return formatNumber(part / whole);
+}
+
 function percent(numeric: number) {
   return `${formatNumber(numeric)}\\%`;
 }
@@ -35,7 +47,7 @@ function renderLocalizedWholeFromPartExplanation(
     return [
       ...sentenceWithMath(
         `यहाँ ${formatNumber(knownRate)}% ${wholeLabel} का मान ${displayValue(parameters, knownValue)} है।`,
-        `${percent(knownRate)}\\rightarrow${displayValue(parameters, knownValue)}`,
+        `${percent(knownRate)}\\rightarrow ${displayValue(parameters, knownValue)}`,
       ),
       ...sentenceWithMath(
         `1% का मान निकालने के लिए ${displayValue(parameters, knownValue)} को ${formatNumber(knownRate)} से भाग दें।`,
@@ -56,7 +68,7 @@ function renderLocalizedWholeFromPartExplanation(
     return [
       ...sentenceWithMath(
         `ਇੱਥੇ ${formatNumber(knownRate)}% ${wholeLabel} ਦਾ ਮਾਨ ${displayValue(parameters, knownValue)} ਹੈ।`,
-        `${percent(knownRate)}\\rightarrow${displayValue(parameters, knownValue)}`,
+        `${percent(knownRate)}\\rightarrow ${displayValue(parameters, knownValue)}`,
       ),
       ...sentenceWithMath(
         `1% ਦਾ ਮਾਨ ਕੱਢਣ ਲਈ ${displayValue(parameters, knownValue)} ਨੂੰ ${formatNumber(knownRate)} ਨਾਲ ਭਾਗ ਕਰੋ।`,
@@ -93,7 +105,7 @@ function renderLocalizedAnotherPercentageExplanation(
     return [
       ...sentenceWithMath(
         `यहाँ ${formatNumber(knownRate)}% ${wholeLabel} का मान ${displayValue(parameters, knownValue)} है।`,
-        `${percent(knownRate)}\\rightarrow${displayValue(parameters, knownValue)}`,
+        `${percent(knownRate)}\\rightarrow ${displayValue(parameters, knownValue)}`,
       ),
       ...sentenceWithMath(
         `पहले 1% का मान निकालने के लिए ${displayValue(parameters, knownValue)} को ${formatNumber(knownRate)} से भाग दें।`,
@@ -114,7 +126,7 @@ function renderLocalizedAnotherPercentageExplanation(
     return [
       ...sentenceWithMath(
         `ਇੱਥੇ ${formatNumber(knownRate)}% ${wholeLabel} ਦਾ ਮਾਨ ${displayValue(parameters, knownValue)} ਹੈ।`,
-        `${percent(knownRate)}\\rightarrow${displayValue(parameters, knownValue)}`,
+        `${percent(knownRate)}\\rightarrow ${displayValue(parameters, knownValue)}`,
       ),
       ...sentenceWithMath(
         `ਪਹਿਲਾਂ 1% ਦਾ ਮਾਨ ਕੱਢਣ ਲਈ ${displayValue(parameters, knownValue)} ਨੂੰ ${formatNumber(knownRate)} ਨਾਲ ਭਾਗ ਕਰੋ।`,
@@ -144,45 +156,29 @@ function renderLocalizedPercentageFromPartAndWholeExplanation(
   partLabel: string,
   renderedAnswer: string,
 ) {
+  const ratio = `\\frac{${formatNumber(partValue)}}{${formatNumber(wholeValue)}}`;
+  const worked = `${reducedFraction(partValue, wholeValue)}\\times100=${percent(solver.numericAnswer ?? 0)}`;
+  void onePercentValue;
+  void renderedAnswer;
   if (parameters.language === "hi") {
     return [
       ...sentenceWithMath(
-        `कुल ${wholeLabel} 100% के बराबर है।`,
-        `100\\%\\rightarrow${displayValue(parameters, wholeValue)}`,
+        `प्रतिशत = (भाग ÷ कुल) × 100। यहाँ भाग ${displayValue(parameters, partValue)} है और कुल ${displayValue(parameters, wholeValue)} है।`,
+        ratio,
       ),
-      ...sentenceWithMath(
-        `इसलिए 1% का मान ज्ञात करने के लिए ${displayValue(parameters, wholeValue)} को 100 से भाग दें।`,
-        `1\\%=\\frac{${formatNumber(wholeValue)}}{100}=${formatNumber(onePercentValue)}`,
-      ),
-      ...sentenceWithMath(
-        `अब ${displayValue(parameters, partValue)} की तुलना 1% के मान से करके आवश्यक प्रतिशत ज्ञात करें।`,
-        `\\text{आवश्यक प्रतिशत}=\\frac{${formatNumber(partValue)}}{${formatNumber(onePercentValue)}}=${percent(solver.numericAnswer ?? 0)}`,
-      ),
-      ...sentenceWithMath(
-        `अतः ${partLabel}, ${wholeLabel} का ${formatNumber(solver.numericAnswer ?? 0)}% है।`,
-        `\\text{${partLabel}}=${renderedAnswer}`,
-      ),
+      ...sentenceWithMath(`भिन्न को सरल करें और 100 से गुणा करें।`, worked),
+      ...sentenceWithMath(`अतः ${partLabel}, ${wholeLabel} का ${formatNumber(solver.numericAnswer ?? 0)}% है।`, percent(solver.numericAnswer ?? 0)),
     ];
   }
 
   if (parameters.language === "pa") {
     return [
       ...sentenceWithMath(
-        `ਕੁੱਲ ${wholeLabel} 100% ਦੇ ਬਰਾਬਰ ਹੈ।`,
-        `100\\%\\rightarrow${displayValue(parameters, wholeValue)}`,
+        `ਪ੍ਰਤੀਸ਼ਤ = (ਹਿੱਸਾ ÷ ਕੁੱਲ) × 100। ਇੱਥੇ ਹਿੱਸਾ ${displayValue(parameters, partValue)} ਹੈ ਅਤੇ ਕੁੱਲ ${displayValue(parameters, wholeValue)} ਹੈ।`,
+        ratio,
       ),
-      ...sentenceWithMath(
-        `ਇਸ ਲਈ 1% ਦਾ ਮਾਨ ਕੱਢਣ ਲਈ ${displayValue(parameters, wholeValue)} ਨੂੰ 100 ਨਾਲ ਭਾਗ ਦਿਓ।`,
-        `1\\%=\\frac{${formatNumber(wholeValue)}}{100}=${formatNumber(onePercentValue)}`,
-      ),
-      ...sentenceWithMath(
-        `ਹੁਣ ${displayValue(parameters, partValue)} ਦੀ ਤੁਲਨਾ 1% ਦੇ ਮਾਨ ਨਾਲ ਕਰਕੇ ਲੋੜੀਂਦਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।`,
-        `\\text{ਲੋੜੀਂਦਾ ਪ੍ਰਤੀਸ਼ਤ}=\\frac{${formatNumber(partValue)}}{${formatNumber(onePercentValue)}}=${percent(solver.numericAnswer ?? 0)}`,
-      ),
-      ...sentenceWithMath(
-        `ਇਸ ਲਈ ${partLabel}, ${wholeLabel} ਦਾ ${formatNumber(solver.numericAnswer ?? 0)}% ਹੈ।`,
-        `\\text{${partLabel}}=${renderedAnswer}`,
-      ),
+      ...sentenceWithMath(`ਭਿੰਨ ਨੂੰ ਸਰਲ ਕਰੋ ਅਤੇ 100 ਨਾਲ ਗੁਣਾ ਕਰੋ।`, worked),
+      ...sentenceWithMath(`ਇਸ ਲਈ ${partLabel}, ${wholeLabel} ਦਾ ${formatNumber(solver.numericAnswer ?? 0)}% ਹੈ।`, percent(solver.numericAnswer ?? 0)),
     ];
   }
 
@@ -203,7 +199,7 @@ function renderLocalizedReversePercentageMappingExplanation(
     return [
       ...sentenceWithMath(
         `यहाँ ${wholeLabel} का ${formatNumber(knownRate)}% ${displayValue(parameters, knownValue)} है।`,
-        `${percent(knownRate)}\\rightarrow${displayValue(parameters, knownValue)}`,
+        `${percent(knownRate)}\\rightarrow ${displayValue(parameters, knownValue)}`,
       ),
       ...sentenceWithMath(
         `1% का मान ज्ञात करने के लिए ${displayValue(parameters, knownValue)} को ${formatNumber(knownRate)} से भाग दें।`,
@@ -224,7 +220,7 @@ function renderLocalizedReversePercentageMappingExplanation(
     return [
       ...sentenceWithMath(
         `ਇੱਥੇ ${wholeLabel} ਦਾ ${formatNumber(knownRate)}% ${displayValue(parameters, knownValue)} ਹੈ।`,
-        `${percent(knownRate)}\\rightarrow${displayValue(parameters, knownValue)}`,
+        `${percent(knownRate)}\\rightarrow ${displayValue(parameters, knownValue)}`,
       ),
       ...sentenceWithMath(
         `1% ਦਾ ਮਾਨ ਕੱਢਣ ਲਈ ${displayValue(parameters, knownValue)} ਨੂੰ ${formatNumber(knownRate)} ਨਾਲ ਭਾਗ ਦਿਓ।`,
@@ -404,7 +400,7 @@ function renderLocalizedPercentagePartitionExplanation(
     return [
       ...sentenceWithMath(
         `कुल ${wholeLabel} 100% के बराबर है।`,
-        `100\\%\\rightarrow${displayValue(parameters, totalValue)}`,
+        `100\\%\\rightarrow ${displayValue(parameters, totalValue)}`,
       ),
       ...sentenceWithMath(
         `इसलिए 1% का मान ज्ञात करने के लिए ${displayValue(parameters, totalValue)} को 100 से भाग दें।`,
@@ -425,7 +421,7 @@ function renderLocalizedPercentagePartitionExplanation(
     return [
       ...sentenceWithMath(
         `ਕੁੱਲ ${wholeLabel} 100% ਦੇ ਬਰਾਬਰ ਹੈ।`,
-        `100\\%\\rightarrow${displayValue(parameters, totalValue)}`,
+        `100\\%\\rightarrow ${displayValue(parameters, totalValue)}`,
       ),
       ...sentenceWithMath(
         `ਇਸ ਲਈ 1% ਦਾ ਮਾਨ ਕੱਢਣ ਲਈ ${displayValue(parameters, totalValue)} ਨੂੰ 100 ਨਾਲ ਭਾਗ ਦਿਓ।`,
@@ -518,7 +514,7 @@ function renderLocalizedMultiCategoryDistributionExplanation(
     return [
       ...sentenceWithMath(
         `कुल ${wholeLabel} 100% के बराबर है।`,
-        `100\\%\\rightarrow${displayValue(parameters, totalValue)}`,
+        `100\\%\\rightarrow ${displayValue(parameters, totalValue)}`,
       ),
       ...sentenceWithMath(
         `इसलिए 1% का मान ज्ञात करने के लिए ${displayValue(parameters, totalValue)} को 100 से भाग दें।`,
@@ -539,7 +535,7 @@ function renderLocalizedMultiCategoryDistributionExplanation(
     return [
       ...sentenceWithMath(
         `ਕੁੱਲ ${wholeLabel} 100% ਦੇ ਬਰਾਬਰ ਹੈ।`,
-        `100\\%\\rightarrow${displayValue(parameters, totalValue)}`,
+        `100\\%\\rightarrow ${displayValue(parameters, totalValue)}`,
       ),
       ...sentenceWithMath(
         `ਇਸ ਲਈ 1% ਦਾ ਮਾਨ ਕੱਢਣ ਲਈ ${displayValue(parameters, totalValue)} ਨੂੰ 100 ਨਾਲ ਭਾਗ ਦਿਓ।`,
@@ -600,7 +596,7 @@ export function renderPct002Explanation(parameters: Pct002Parameters, solver: Pc
         ...(localizedLines ?? [
         ...sentenceWithMath(
           `Here, ${formatNumber(knownRate)}% of the ${wholeLabel} equals ${displayValue(parameters, knownValue)}.`,
-          `${percent(knownRate)}\\rightarrow${displayValue(parameters, knownValue)}`,
+          `${percent(knownRate)}\\rightarrow ${displayValue(parameters, knownValue)}`,
         ),
         ...sentenceWithMath(
           `To determine the value of 1%, divide ${displayValue(parameters, knownValue)} by ${formatNumber(knownRate)}.`,
@@ -638,7 +634,7 @@ export function renderPct002Explanation(parameters: Pct002Parameters, solver: Pc
         ...(localizedLines ?? [
         ...sentenceWithMath(
           `Here, ${formatNumber(knownRate)}% of the ${wholeLabel} equals ${displayValue(parameters, knownValue)}.`,
-          `${percent(knownRate)}\\rightarrow${displayValue(parameters, knownValue)}`,
+          `${percent(knownRate)}\\rightarrow ${displayValue(parameters, knownValue)}`,
         ),
         ...sentenceWithMath(
           `First find the value corresponding to 1% by dividing ${displayValue(parameters, knownValue)} by ${formatNumber(knownRate)}.`,
@@ -671,21 +667,11 @@ export function renderPct002Explanation(parameters: Pct002Parameters, solver: Pc
         lines.push(
           ...(localizedLines ?? [
         ...sentenceWithMath(
-          `The whole ${wholeLabel} corresponds to 100%.`,
-          `100\\%\\rightarrow${displayValue(parameters, wholeValue)}`,
+          `Percentage = (part ÷ whole) × 100. Here the part is ${displayValue(parameters, partValue)} and the whole is ${displayValue(parameters, wholeValue)}.`,
+          `\\frac{${formatNumber(partValue)}}{${formatNumber(wholeValue)}}`,
         ),
-        ...sentenceWithMath(
-          `So 1% is obtained by dividing ${displayValue(parameters, wholeValue)} by 100.`,
-          `1\\%=\\frac{${formatNumber(wholeValue)}}{100}=${formatNumber(onePercentValue)}`,
-        ),
-        ...sentenceWithMath(
-          `Now compare ${displayValue(parameters, partValue)} with the value of 1% to get the required percentage.`,
-          `\\text{Required percent}=\\frac{${formatNumber(partValue)}}{${formatNumber(onePercentValue)}}=${percent(solver.numericAnswer ?? 0)}`,
-        ),
-        ...sentenceWithMath(
-          `Therefore ${displayValue(parameters, partValue)} is ${formatNumber(solver.numericAnswer ?? 0)}% of the ${wholeLabel}.`,
-          `\\text{${partLabel}}=${renderedAnswer}`,
-        ),
+        ...sentenceWithMath(`Simplify the fraction and multiply by 100.`, `${reducedFraction(partValue, wholeValue)}\\times100=${percent(solver.numericAnswer ?? 0)}`),
+        ...sentenceWithMath(`Therefore ${displayValue(parameters, partValue)} is ${formatNumber(solver.numericAnswer ?? 0)}% of the ${wholeLabel}.`, percent(solver.numericAnswer ?? 0)),
           ])
         );
       }
@@ -706,7 +692,7 @@ export function renderPct002Explanation(parameters: Pct002Parameters, solver: Pc
           ...(localizedLines ?? [
         ...sentenceWithMath(
           `Here, ${formatNumber(knownRate)}% of the ${wholeLabel} equals ${displayValue(parameters, knownValue)}.`,
-          `${percent(knownRate)}\\rightarrow${displayValue(parameters, knownValue)}`,
+          `${percent(knownRate)}\\rightarrow ${displayValue(parameters, knownValue)}`,
         ),
         ...sentenceWithMath(
           `To determine the value of 1%, divide ${displayValue(parameters, knownValue)} by ${formatNumber(knownRate)}.`,
@@ -834,7 +820,7 @@ export function renderPct002Explanation(parameters: Pct002Parameters, solver: Pc
           ...(localizedLines ?? [
         ...sentenceWithMath(
           `The whole ${wholeLabel} corresponds to 100%.`,
-          `100\\%\\rightarrow${displayValue(parameters, totalValue)}`,
+          `100\\%\\rightarrow ${displayValue(parameters, totalValue)}`,
         ),
         ...sentenceWithMath(
           `So the value corresponding to 1% is obtained by dividing ${displayValue(parameters, totalValue)} by 100.`,
@@ -907,7 +893,7 @@ export function renderPct002Explanation(parameters: Pct002Parameters, solver: Pc
           ...(localizedLines ?? [
         ...sentenceWithMath(
           `The whole ${wholeLabel} corresponds to 100%.`,
-          `100\\%\\rightarrow${displayValue(parameters, totalValue)}`,
+          `100\\%\\rightarrow ${displayValue(parameters, totalValue)}`,
         ),
         ...sentenceWithMath(
           `So the value corresponding to 1% is obtained by dividing ${displayValue(parameters, totalValue)} by 100.`,

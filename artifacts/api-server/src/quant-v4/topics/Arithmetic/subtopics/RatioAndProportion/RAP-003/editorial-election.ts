@@ -84,7 +84,7 @@ function votersFromMargin(parameters: Rap003Parameters, solver: Rap003SolverResu
     line("Recover the total valid votes.", `\\text{valid votes}=${margin}\\times\\frac{${sum}}{${difference}}=${shown(validVotes)}`),
     line("Valid votes are only part of the polled votes.", `\\text{polled votes}=${shown(validVotes)}\\times\\frac{100}{${validPercent}}=${shown(polledVotes)}`),
     line("Polled votes are the turnout fraction of the electorate.", `\\text{total voters}=${shown(polledVotes)}\\times\\frac{100}{${turnoutPercent}}=${shown(totalVoters)}`),
-    line("The complete reverse chain is", `${margin}\\rightarrow${shown(validVotes)}\\rightarrow${shown(polledVotes)}\\rightarrow${shown(totalVoters)}`),
+    line("The complete reverse chain is", `${margin}\\rightarrow ${shown(validVotes)}\\rightarrow ${shown(polledVotes)}\\rightarrow ${shown(totalVoters)}`),
     "Each percentage is reversed exactly once.",
     `So, the total number of voters is ${final}.`,
   ]);
@@ -269,7 +269,7 @@ function electorateFromCandidate(parameters: Rap003Parameters, solver: Rap003Sol
     line("Recover total valid votes from the candidate's ratio share.", `${candidateVotes}\\times\\frac{${ratioA + ratioB}}{${ratioA}}=${shown(validVotes)}`),
     line("Reverse the valid-vote percentage.", `${shown(validVotes)}\\times\\frac{100}{${validPercent}}=${shown(polled)}`),
     line("Reverse the turnout percentage.", `${shown(polled)}\\times\\frac{100}{${turnout}}=${shown(electorate)}`),
-    line("The reverse chain is", `${candidateVotes}\\rightarrow${shown(validVotes)}\\rightarrow${shown(polled)}\\rightarrow${shown(electorate)}`),
+    line("The reverse chain is", `${candidateVotes}\\rightarrow ${shown(validVotes)}\\rightarrow ${shown(polled)}\\rightarrow ${shown(electorate)}`),
     "The candidate's votes are first expanded to all valid votes.",
     "Each later percentage is reversed exactly once.",
     `So, the total electorate is ${final}.`,
@@ -361,7 +361,7 @@ function marginChain(parameters: Rap003Parameters, solver: Rap003SolverResult) {
     line("Convert invalid rate to valid-vote rate.", `100-${invalid}=${100 - invalid}\\%`),
     line("Reverse the valid-vote rate to find polled votes.", `${shown(valid)}\\times\\frac{100}{${100 - invalid}}=${shown(polled)}`),
     line("Reverse turnout to find the electorate.", `${shown(polled)}\\times\\frac{100}{${turnout}}=${shown(total)}`),
-    line("The reverse chain is", `${margin}\\rightarrow${shown(valid)}\\rightarrow${shown(polled)}\\rightarrow${shown(total)}`),
+    line("The reverse chain is", `${margin}\\rightarrow ${shown(valid)}\\rightarrow ${shown(polled)}\\rightarrow ${shown(total)}`),
     "Margin, valid votes, polled votes, and electorate are four different levels.",
     `So, the total number of voters is ${final}.`,
   ]);

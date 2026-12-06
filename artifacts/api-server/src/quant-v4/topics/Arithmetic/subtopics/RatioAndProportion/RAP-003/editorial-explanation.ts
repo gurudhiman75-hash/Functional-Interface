@@ -224,7 +224,7 @@ function electorateFromCandidateVotes(parameters: Rap003Parameters, solver: Rap0
       line("Reverse the valid-vote percentage.", `\\text{polled votes}=${shown(validVotes)}\\times\\frac{100}{${validPercent}}=${shown(polledVotes)}`),
       `The polled votes are ${turnout}% of the total electorate.`,
       line("Reverse the turnout percentage.", `\\text{total voters}=${shown(polledVotes)}\\times\\frac{100}{${turnout}}=${shown(electorate)}`),
-      line("The full chain is", `${votes}\\rightarrow${shown(validVotes)}\\rightarrow${shown(polledVotes)}\\rightarrow${shown(electorate)}`),
+      line("The full chain is", `${votes}\\rightarrow ${shown(validVotes)}\\rightarrow ${shown(polledVotes)}\\rightarrow ${shown(electorate)}`),
       `So, the total number of voters is ${answer}.`,
     ],
   };

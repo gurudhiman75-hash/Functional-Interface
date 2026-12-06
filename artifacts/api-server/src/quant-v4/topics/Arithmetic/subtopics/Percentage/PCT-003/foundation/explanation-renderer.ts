@@ -148,7 +148,7 @@ function renderLocalizedPct003Explanation(parameters: Pct003Parameters, solver: 
             `${formatNumber(increaseRate)}% वृद्धि के बाद नया ${wholeLabel}, मूल का ${formatNumber(100 + increaseRate)}% होता है।`,
             `${formatNumber(increaseRate)}% ਵਾਧੇ ਤੋਂ ਬਾਅਦ ਨਵਾਂ ${wholeLabel}, ਮੂਲ ਦਾ ${formatNumber(100 + increaseRate)}% ਹੁੰਦਾ ਹੈ।`,
           ),
-          `${percent(100 + increaseRate)}\\rightarrow${displayValue(parameters, increasedValue)}`,
+          `${percent(100 + increaseRate)}\\rightarrow ${displayValue(parameters, increasedValue)}`,
         ),
         ...sentenceWithMath(
           localizedText(parameters, `So divide ${displayValue(parameters, increasedValue)} by ${formatNumber(100 + increaseRate)} to find the value of 1%.`, `1% का मान पाने के लिए ${displayValue(parameters, increasedValue)} को ${formatNumber(100 + increaseRate)} से भाग दीजिए।`, `1% ਦਾ ਮਾਨ ਲੱਭਣ ਲਈ ${displayValue(parameters, increasedValue)} ਨੂੰ ${formatNumber(100 + increaseRate)} ਨਾਲ ਭਾਗ ਦਿਓ।`),
@@ -320,7 +320,7 @@ export function renderPct003Explanation(
       lines.push(
         ...sentenceWithMath(
           `After a ${formatNumber(increaseRate)}% rise, the new ${wholeLabel} represents ${formatNumber(100 + increaseRate)}% of the original.`,
-          `${percent(100 + increaseRate)}\\rightarrow${displayValue(parameters, increasedValue)}`,
+          `${percent(100 + increaseRate)}\\rightarrow ${displayValue(parameters, increasedValue)}`,
         ),
         ...sentenceWithMath(
           `So divide ${displayValue(parameters, increasedValue)} by ${formatNumber(100 + increaseRate)} to find the value of 1%.`,
