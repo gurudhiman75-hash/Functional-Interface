@@ -116,7 +116,7 @@ export const GEO_MIN_001_STANDARD_REVIEW_ONLY_PACKAGE_V1: QuestionStudioPackageD
     englishQuestionCount: GEO_MIN_001_QUESTION_STUDIO_CORPUS_V1.length,
     localizedVersionCount: GEO_MIN_001_QUESTION_STUDIO_CORPUS_V1.length * 3,
     localizationLanguages: ["en","hi","pa"],
-    localizationStatus: "REVIEW_REQUIRED",
+    localizationStatus: "QUALITY_AUDITED",
     exhaustiveMasterQuestionCount: 122,
   },
 };

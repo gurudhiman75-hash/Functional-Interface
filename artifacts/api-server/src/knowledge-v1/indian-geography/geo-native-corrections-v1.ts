@@ -1,8 +1,8 @@
-type Reviewed = Readonly<{ englishStem: string; hi: Fields; pa: Fields }>;
+export type ReviewedGeoQuestionV1 = Readonly<{ englishStem: string; hi: Fields; pa: Fields }>;
 type Fields = Readonly<{ stem: string; options: Readonly<Record<string, string>>; explanation: string }>;
 
 // Complete native text for reviewed questions; options are keyed by canonical English.
-export const GEO_NATIVE_CORRECTIONS_V1: Readonly<Record<string, Reviewed>> = {
+export const GEO_NATIVE_CORRECTIONS_V1: Readonly<Record<string, ReviewedGeoQuestionV1>> = {
   "GEO-PHY-001-CP001-V1-001": {
     "englishStem": "Which major physical region of India matches this description: young fold mountains along the northern border of India?",
     "hi": {
