@@ -97,7 +97,8 @@ export async function loadQuickDesk(date: string) {
       SELECT candidate.id::text AS id, candidate.raw_title AS title,
         candidate.source_url AS url, source.name AS "sourceName",
         source.coverage_domain AS domain, source.source_type AS "sourceType",
-        COALESCE(candidate.raw_summary, '') AS summary
+        COALESCE(candidate.raw_summary, '') AS summary,
+        to_char(candidate.published_at AT TIME ZONE 'Asia/Kolkata', 'HH12:MI AM') AS "publishedTime"
       FROM content.current_affairs_ingestion_candidates candidate
       JOIN content.current_affairs_sources source ON source.id=candidate.source_id
       WHERE source.ingestion_mode <> 'api'

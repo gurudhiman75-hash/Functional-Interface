@@ -206,7 +206,7 @@ export function CurrentAffairsQuickDeskPage() {
                 <div className="min-w-0 flex-1">
                   <p className="text-sm font-medium">{item.title}</p>
                   {item.summary ? <p className="my-1 text-xs text-muted-foreground">{item.summary}</p> : null}
-                  <a href={item.url} target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground underline">{item.sourceName}</a>
+                  <a href={item.url} target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground underline">{item.sourceName}</a>{item.publishedTime ? <span className="text-xs text-muted-foreground" title="Published, India time"> · {item.publishedTime.replace(/^0/, '')}</span> : null}
                   {suggestTags(item.title, item.summary).map((key) => <span key={key} className="ml-2 rounded-full border px-2 py-0.5 text-[11px] text-muted-foreground">{tagLabel(key)}</span>)}
                   {item.duplicates.length > 0 ? <p className="mt-1 text-xs text-amber-700 dark:text-amber-400">
                     Same story ×{item.duplicates.length + 1}. Also: {item.duplicates.map((story, index) => <span key={story.id}>{index ? ', ' : ''}<a href={story.url} target="_blank" rel="noopener noreferrer" className="underline">{story.sourceName}</a></span>)}
@@ -226,7 +226,7 @@ export function CurrentAffairsQuickDeskPage() {
             {showHidden ? (desk?.hidden ?? []).map((item) => <li key={item.id} className="flex items-start gap-3 py-2.5 opacity-80">
               <div className="min-w-0 flex-1">
                 <p className="text-sm">{item.title}</p>
-                <a href={item.url} target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground underline">{item.sourceName}</a>
+                <a href={item.url} target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground underline">{item.sourceName}</a>{item.publishedTime ? <span className="text-xs text-muted-foreground" title="Published, India time"> · {item.publishedTime.replace(/^0/, '')}</span> : null}
                 <span className="ml-2 rounded-full border px-2 py-0.5 text-[11px] text-muted-foreground">{item.hiddenReason}</span>
               </div>
               <Button size="sm" variant="outline" disabled={!canEdit || !idle} aria-label={`Add anyway: ${item.title}`}

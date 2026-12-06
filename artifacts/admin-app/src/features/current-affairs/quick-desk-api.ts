@@ -19,7 +19,7 @@ export type Story = StoryText & {
 };
 export type Stage = 'draft' | 'review' | 'approved' | 'published';
 export type DeskAction = 'save' | 'submit' | 'return' | 'approve' | 'publish' | 'unpublish';
-export type Headline = { id: string; title: string; url: string; sourceName: string; summary: string; domain: string; sourceType: string };
+export type Headline = { id: string; title: string; url: string; sourceName: string; summary: string; domain: string; sourceType: string; /** Time published, India time, e.g. "09:42 PM". */ publishedTime?: string | null };
 export type References = {
   subjects: { id: string; name: string }[];
   topics: { id: string; name: string; subjectId: string | null }[];
