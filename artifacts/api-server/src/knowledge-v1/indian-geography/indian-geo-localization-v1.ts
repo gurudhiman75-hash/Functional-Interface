@@ -12,6 +12,7 @@ import { GEO_MIN_NATIVE_CP004_V1 } from "./minerals-energy/geo-min-001-native-cp
 import { GEO_MIN_NATIVE_CP005_V1 } from "./minerals-energy/geo-min-001-native-cp005-v1";
 import { GEO_MIN_NATIVE_CP006_V1 } from "./minerals-energy/geo-min-001-native-cp006-v1";
 import { GEO_MIN_NATIVE_CP007_V1 } from "./minerals-energy/geo-min-001-native-cp007-v1";
+import { GEO_MIN_NATIVE_CP008_V1 } from "./minerals-energy/geo-min-001-native-cp008-v1";
 import { GEO_MIN_NATIVE_STEMS_V1 } from "./geo-min-001-native-stems-v1";
 import { GEO_LOC_CP001_NATIVE_V1 } from "./location-extent-neighbours/geo-loc-001-native-cp001-v1";
 import { GEO_LOC_CP002_NATIVE_STEMS_V1 } from "./location-extent-neighbours/geo-loc-001-native-cp002-stems-v1";
@@ -1540,7 +1541,7 @@ export function localizeIndianGeoQuestionV1(
   }
 
   const correction = GEO_NATIVE_CORRECTIONS_V1[question.questionId];
-  const reviewedQuestion = GEO_MIN_NATIVE_CP001_V1[question.questionId] ?? GEO_MIN_NATIVE_CP002_V1[question.questionId] ?? GEO_MIN_NATIVE_CP003_V1[question.questionId] ?? GEO_MIN_NATIVE_CP004_V1[question.questionId] ?? GEO_MIN_NATIVE_CP005_V1[question.questionId] ?? GEO_MIN_NATIVE_CP006_V1[question.questionId] ?? GEO_MIN_NATIVE_CP007_V1[question.questionId] ?? correction;
+  const reviewedQuestion = GEO_MIN_NATIVE_CP001_V1[question.questionId] ?? GEO_MIN_NATIVE_CP002_V1[question.questionId] ?? GEO_MIN_NATIVE_CP003_V1[question.questionId] ?? GEO_MIN_NATIVE_CP004_V1[question.questionId] ?? GEO_MIN_NATIVE_CP005_V1[question.questionId] ?? GEO_MIN_NATIVE_CP006_V1[question.questionId] ?? GEO_MIN_NATIVE_CP007_V1[question.questionId] ?? GEO_MIN_NATIVE_CP008_V1[question.questionId] ?? correction;
   if (reviewedQuestion) {
     if (question.stem !== reviewedQuestion.englishStem) throw new Error(`${question.questionId}: English changed since native correction; review required`);
     const reviewed = reviewedQuestion[language];
