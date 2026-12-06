@@ -83,7 +83,7 @@ for (const qlId of qlIds) {
     );
     assert.match(
       explanation,
-      /\*\*Generated-value check:\*\*/,
+      /\$\$[\s\S]*\$\$/,
       `${qlId}: generated-value working paragraph is missing.`,
     );
 
@@ -137,9 +137,9 @@ for (const qlId of qlIds) {
     language: "en",
     seed: "cp002-working-fingerprint",
   });
-  const working = pkg.explanation.lines.find((line) =>
-    line.includes("Generated-value check:"),
-  );
+  const working = pkg.explanation.lines
+    .filter((line) => !line.startsWith("**Final answer"))
+    .join(" | ");
   assert.ok(working, `${qlId}: working paragraph is missing.`);
   const fingerprint = normalizedWorkingParagraph(working);
   workingFingerprintOwners.set(fingerprint, [

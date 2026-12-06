@@ -7,6 +7,8 @@
  * one, so a mismatch falls back to the existing explanation rather than showing a wrong one.
  */
 
+import { CP002_COMPOSERS } from "./pnl-numeric-explain-cp002";
+
 export type PnlExplainLanguage = "en" | "hi" | "pa";
 
 export type PnlExplainInput = Readonly<{
@@ -428,7 +430,7 @@ const REGISTRY: Record<string, Composer> = {
 
 /** Returns a number-specific explanation, or null to keep the existing one. */
 export function composePnlNumericExplanation(taskKind: string, input: PnlExplainInput): string | null {
-  const composer = REGISTRY[taskKind];
+  const composer = REGISTRY[taskKind] ?? CP002_COMPOSERS[taskKind];
   if (!composer) return null;
   try {
     const out = composer(input);
