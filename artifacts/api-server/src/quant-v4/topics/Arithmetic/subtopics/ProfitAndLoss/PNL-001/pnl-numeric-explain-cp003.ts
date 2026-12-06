@@ -55,7 +55,7 @@ const signed = (dir: unknown, rate: unknown) => (String(dir) === "loss" ? -num(r
 const rows = (x: unknown): unknown[][] => (Array.isArray(x) ? (x as unknown[][]) : []);
 
 /** Closing lines: totals -> profit/loss amount -> percentage. Returns null when the answer disagrees. */
-function totalsToResult(l: Lang, totalCost: number, totalSell: number, answer: string, qlId = ""): string[] | null {
+export function totalsToResult(l: Lang, totalCost: number, totalSell: number, answer: string, qlId = ""): string[] | null {
   const diff = totalSell - totalCost, rate = (Math.abs(diff) / totalCost) * 100;
   const none = Math.abs(diff) < 1e-9;
   if (!none && !(hasNum(answer, rate) || hasNum(answer, Math.abs(diff)))) return null;
