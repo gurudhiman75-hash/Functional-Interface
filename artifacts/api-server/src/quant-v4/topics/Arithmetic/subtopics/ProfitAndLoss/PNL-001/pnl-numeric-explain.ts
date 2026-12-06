@@ -11,6 +11,7 @@ import { CP002_COMPOSERS } from "./pnl-numeric-explain-cp002";
 import { CP003_COMPOSERS } from "./pnl-numeric-explain-cp003";
 import { CP004_COMPOSERS } from "./pnl-numeric-explain-cp004";
 import { CP005_COMPOSERS } from "./pnl-numeric-explain-cp005";
+import { CP006_COMPOSERS } from "./pnl-numeric-explain-cp006";
 
 export type PnlExplainLanguage = "en" | "hi" | "pa";
 
@@ -433,7 +434,7 @@ const REGISTRY: Record<string, Composer> = {
 
 /** Returns a number-specific explanation, or null to keep the existing one. */
 export function composePnlNumericExplanation(taskKind: string, input: PnlExplainInput): string | null {
-  const composer = REGISTRY[taskKind] ?? CP002_COMPOSERS[taskKind] ?? CP003_COMPOSERS[taskKind] ?? CP004_COMPOSERS[taskKind] ?? CP005_COMPOSERS[taskKind];
+  const composer = REGISTRY[taskKind] ?? CP002_COMPOSERS[taskKind] ?? CP003_COMPOSERS[taskKind] ?? CP004_COMPOSERS[taskKind] ?? CP005_COMPOSERS[taskKind] ?? CP006_COMPOSERS[taskKind];
   if (!composer) return null;
   try {
     const out = composer(input);
