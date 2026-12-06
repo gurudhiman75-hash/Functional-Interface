@@ -17,9 +17,9 @@ assert.equal(audit.qualityReadyForFreeze,true);
 // Legacy residue checks allow English prose inside mixed-language fields.
 // Require complete native fields for the checkpoints with explicit translations.
 const reviewed = GEO_MIN_001_QUESTION_STUDIO_CORPUS_V1.filter(({questionId}) =>
-  /^GEO-MIN-001-CP00[12]-Q/.test(questionId)
+  /^GEO-MIN-001-CP00[1-3]-Q/.test(questionId)
 );
-assert.equal(reviewed.length, 114);
+assert.equal(reviewed.length, 174);
 for (const question of reviewed) {
   for (const language of ["hi", "pa"] as const) {
     const localized = localizeIndianGeoQuestionV1(question, language, "GEO-MIN-001");
@@ -36,4 +36,4 @@ for (const question of reviewed) {
     assert.equal(shuffled.canonicalAnswer, localized.options[question.correctIndex]);
   }
 }
-console.log("Minerals: 114 native Hindi/Punjabi questions verified");
+console.log("Minerals: 174 native Hindi/Punjabi questions verified");
