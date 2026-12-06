@@ -1,3 +1,4 @@
+import { composePnlNumericExplanation } from "../pnl-numeric-explain";
 import taskRegistryJson from "./task-registry.library.json";
 import editorialContentJson from "./editorial-content.en.json";
 
@@ -1454,7 +1455,15 @@ export function runPnlCp002DynamicPipeline(input: PnlCp002DynamicInput = {}) {
     generated.request,
     answer,
   );
-  const explanationText = `${baseExplanation}\n\n${generatedWorking}\n\n**Final answer:** ${answer}`;
+  const numericExplanation = composePnlNumericExplanation(generated.registry.solveMode, {
+    qlId,
+    language: "en",
+    variables: generated.context as Readonly<Record<string, unknown>>,
+    answer,
+  });
+  const explanationText =
+    numericExplanation ??
+    `${baseExplanation}\n\n${generatedWorking}\n\n**Final answer:** ${answer}`;
 
   const checks = [
     {

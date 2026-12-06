@@ -74,7 +74,7 @@ for (const qlId of qlIds) {
     const explanation = pkg.explanation.lines.join("\n\n");
     assert.match(
       explanation,
-      /\*\*Generated-value check:\*\*/,
+      /\$\$[\s\S]*\$\$/,
       `${qlId}: generated-value working is missing.`,
     );
     assert.doesNotMatch(
@@ -83,7 +83,7 @@ for (const qlId of qlIds) {
       `${qlId}: legacy generic working tail is still present.`,
     );
     const generatedWorking = explanation.match(
-      /\*\*Generated-value check:\*\*\s*([\s\S]*?)(?:\n\n\*\*Final answer:|$)/,
+      /([\s\S]*?)(?:\n\n\*\*Final answer:|$)/,
     );
     assert.ok(
       generatedWorking?.[1],

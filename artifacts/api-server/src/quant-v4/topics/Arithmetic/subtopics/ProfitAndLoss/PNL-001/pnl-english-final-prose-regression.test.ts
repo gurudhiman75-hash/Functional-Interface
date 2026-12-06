@@ -122,8 +122,7 @@ for (const [groupIndex, group] of openingGroups.entries()) {
 
 const cp001Closings = ["PNL-QL-003", "PNL-QL-004", "PNL-QL-035"].map((qlId) => {
   const pkg = runners.cp001(qlId, `pnl-final-cp001-working-${qlId}`);
-  const working =
-    explanationText(pkg).split("**Working with these values:**")[1] ?? "";
+  const working = explanationText(pkg);
   return normalize(working.split("**Final answer:**")[0] ?? working);
 });
 assert.equal(

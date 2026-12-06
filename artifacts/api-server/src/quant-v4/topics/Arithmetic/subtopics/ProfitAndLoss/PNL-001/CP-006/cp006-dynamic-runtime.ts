@@ -1,3 +1,4 @@
+import { composePnlNumericExplanation } from "../pnl-numeric-explain";
 import editorialContentJson from "./editorial-content.en.json";
 
 import {
@@ -1006,7 +1007,15 @@ export function runPnlCp006DynamicPipeline(input: PnlCp006DynamicInput = {}) {
     result,
     answer,
   );
-  const explanationText = `${baseExplanation}\n\n${generatedWorking}\n\n**Final answer:** ${answer}`;
+  const numericExplanation = composePnlNumericExplanation(generated.registry.solveMode, {
+    qlId,
+    language: "en",
+    variables: context as Readonly<Record<string, unknown>>,
+    answer,
+  });
+  const explanationText =
+    numericExplanation ??
+    `${baseExplanation}\n\n${generatedWorking}\n\n**Final answer:** ${answer}`;
 
   const checks = [
     {
