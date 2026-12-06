@@ -58,10 +58,11 @@ function ProfileFields({ profile, source, disabled, onChange }: { profile?: Prof
   const current: Profile = profile ?? { name: '', rows: [] };
   const rowCount = source ? source.rows.length : current.rows.length;
   const rows = Array.from({ length: rowCount }, (_, index) => current.rows[index] ?? { label: '', value: '' });
-  const set = (next: Profile) => onChange(next.name || next.rows.some((row) => row.label || row.value) ? next : undefined);
+  // Blank rows stay while you type; the server drops empty rows and an empty box when saving.
+  const set = (next: Profile) => onChange(next);
   const setRow = (index: number, value: Partial<{ label: string; value: string }>) => set({ ...current, rows: rows.map((row, i) => i === index ? { ...row, ...value } : row) });
   return <div className="space-y-1.5 rounded-md border p-2">
-    <p className="text-xs text-muted-foreground">Quick facts box{source ? `: ${source.name}` : ' (an institution or country in the story)'}</p>
+    <p className="text-xs text-muted-foreground">Quick facts box{source ? `: ${source.name}` : ' (an institution or country in the story). Shown to students once it has a name and at least one filled row.'}</p>
     <Input aria-label="Quick facts name" placeholder="Name, e.g. Reserve Bank of India" value={current.name} disabled={disabled} onChange={(event) => set({ ...current, name: event.target.value })} />
     {rows.map((row, index) => <div key={index} className="flex gap-1.5">
       <Input aria-label={`Fact ${index + 1} label`} placeholder={source?.rows[index]?.label ?? 'Label, e.g. Headquarters'} value={row.label} disabled={disabled} onChange={(event) => setRow(index, { label: event.target.value })} />
