@@ -1191,7 +1191,7 @@ export const GEO_MIN_NATIVE_CP009_V1: Readonly<Record<string, ReviewedGeoQuestio
       "options": {
         "Monazite → thorium → advanced nuclear fuel-cycle potential": "ਮੋਨਾਜ਼ਾਈਟ → ਥੋਰੀਅਮ → ਉੱਨਤ ਪਰਮਾਣੂ ਬਾਲਣ ਚੱਕਰ ਦੀ ਸੰਭਾਵਨਾ",
         "Jharia coal → thorium → nuclear fuel": "ਝਾਰੀਆ ਦਾ ਕੋਇਲਾ → ਥੋਰੀਅਮ → ਪਰਮਾਣੂ ਬਾਲਣ",
-        "Mica → uranium → cement": "ਅਭਰਕ → ਯੂਰੇਨੀਅਮ → ਸੀਮਿੰਟ",
+        "Mica → uranium → cement": "ਅਭਰਕ → ਯੂਰੇਨੀਅਮ → ਸੀਮੈਂਟ",
         "Barytes → plutonium → hydropower": "ਬੈਰਾਈਟ → ਪਲੂਟੋਨੀਅਮ → ਪਣ-ਬਿਜਲੀ"
       },
       "explanation": "ਮੋਨਾਜ਼ਾਈਟ ਤੋਂ ਥੋਰੀਅਮ ਮਿਲ ਸਕਦਾ ਹੈ, ਜਿਸ ਨੂੰ ਉੱਨਤ ਪਰਮਾਣੂ ਬਾਲਣ ਚੱਕਰਾਂ ਵਿੱਚ ਵਰਤਣ ਦੀ ਸੰਭਾਵਨਾ ਹੈ।"

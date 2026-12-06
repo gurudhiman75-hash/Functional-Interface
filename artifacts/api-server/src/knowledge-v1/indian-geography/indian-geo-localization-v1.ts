@@ -5,6 +5,7 @@ import { GEO_PHY_NATIVE_STEMS_V1 } from "./geo-phy-001-native-stems-v1";
 import { GEO_VEG_NATIVE_REVIEW_V1 } from "./natural-vegetation-wildlife/geo-veg-001-native-review-v1";
 import { indianGeoNativeResidueCountV1 } from "./native/native-record-v1";
 import { hasIndianGeoNativeRecordV1, localizeIndianGeoNativeV1 } from "./native/indian-geo-native-v1";
+import { GEO_MIN_001_CP013_MASTERY_V1 } from "./minerals-energy/geo-min-001-cp013-mastery-v1";
 import { GEO_MIN_NATIVE_CP001_V1 } from "./minerals-energy/geo-min-001-native-cp001-v1";
 import { GEO_MIN_NATIVE_CP002_V1 } from "./minerals-energy/geo-min-001-native-cp002-v1";
 import { GEO_MIN_NATIVE_CP003_V1 } from "./minerals-energy/geo-min-001-native-cp003-v1";
@@ -15,6 +16,8 @@ import { GEO_MIN_NATIVE_CP007_V1 } from "./minerals-energy/geo-min-001-native-cp
 import { GEO_MIN_NATIVE_CP008_V1 } from "./minerals-energy/geo-min-001-native-cp008-v1";
 import { GEO_MIN_NATIVE_CP009_V1 } from "./minerals-energy/geo-min-001-native-cp009-v1";
 import { GEO_MIN_NATIVE_CP010_V1 } from "./minerals-energy/geo-min-001-native-cp010-v1";
+import { GEO_MIN_NATIVE_CP011_V1 } from "./minerals-energy/geo-min-001-native-cp011-v1";
+import { GEO_MIN_NATIVE_CP012_V1 } from "./minerals-energy/geo-min-001-native-cp012-v1";
 import { GEO_MIN_NATIVE_STEMS_V1 } from "./geo-min-001-native-stems-v1";
 import { GEO_LOC_CP001_NATIVE_V1 } from "./location-extent-neighbours/geo-loc-001-native-cp001-v1";
 import { GEO_LOC_CP002_NATIVE_STEMS_V1 } from "./location-extent-neighbours/geo-loc-001-native-cp002-stems-v1";
@@ -84,6 +87,25 @@ import { localizeGeoTrn001Cp005PartA } from "./transport-communication/geo-trn-0
 import { localizeGeoTrn001Cp005PartB } from "./transport-communication/geo-trn-001-localization-cp005-part-b-v1";
 import { GEO_TRN_NATIVE_OPTIONS_V1 } from "./transport-communication/geo-trn-001-native-options-v1";
 import { GEO_TRN_NATIVE_OPTIONS_MORE_V1 } from "./transport-communication/geo-trn-001-native-options-more-v1";
+
+const reviewedMineralsQuestions = {
+  ...GEO_MIN_NATIVE_CP001_V1,
+  ...GEO_MIN_NATIVE_CP002_V1,
+  ...GEO_MIN_NATIVE_CP003_V1,
+  ...GEO_MIN_NATIVE_CP004_V1,
+  ...GEO_MIN_NATIVE_CP005_V1,
+  ...GEO_MIN_NATIVE_CP006_V1,
+  ...GEO_MIN_NATIVE_CP007_V1,
+  ...GEO_MIN_NATIVE_CP008_V1,
+  ...GEO_MIN_NATIVE_CP009_V1,
+  ...GEO_MIN_NATIVE_CP010_V1,
+  ...GEO_MIN_NATIVE_CP011_V1,
+  ...GEO_MIN_NATIVE_CP012_V1,
+};
+
+const mineralsMasterySourceIds = new Map(
+  GEO_MIN_001_CP013_MASTERY_V1.map(({ questionId, sourceOwningQuestionId }) => [questionId, sourceOwningQuestionId]),
+);
 
 export type IndianGeoLocalizationLanguageV1 = "en" | "hi" | "pa";
 type CanonicalQuestion = Readonly<{
@@ -1542,8 +1564,9 @@ export function localizeIndianGeoQuestionV1(
     });
   }
 
-  const correction = GEO_NATIVE_CORRECTIONS_V1[question.questionId];
-  const reviewedQuestion = GEO_MIN_NATIVE_CP001_V1[question.questionId] ?? GEO_MIN_NATIVE_CP002_V1[question.questionId] ?? GEO_MIN_NATIVE_CP003_V1[question.questionId] ?? GEO_MIN_NATIVE_CP004_V1[question.questionId] ?? GEO_MIN_NATIVE_CP005_V1[question.questionId] ?? GEO_MIN_NATIVE_CP006_V1[question.questionId] ?? GEO_MIN_NATIVE_CP007_V1[question.questionId] ?? GEO_MIN_NATIVE_CP008_V1[question.questionId] ?? GEO_MIN_NATIVE_CP009_V1[question.questionId] ?? GEO_MIN_NATIVE_CP010_V1[question.questionId] ?? correction;
+  const mineralsSourceId = mineralsMasterySourceIds.get(question.questionId) ?? question.questionId;
+  const reviewedQuestion = reviewedMineralsQuestions[mineralsSourceId]
+    ?? GEO_NATIVE_CORRECTIONS_V1[question.questionId];
   if (reviewedQuestion) {
     if (question.stem !== reviewedQuestion.englishStem) throw new Error(`${question.questionId}: English changed since native correction; review required`);
     const reviewed = reviewedQuestion[language];

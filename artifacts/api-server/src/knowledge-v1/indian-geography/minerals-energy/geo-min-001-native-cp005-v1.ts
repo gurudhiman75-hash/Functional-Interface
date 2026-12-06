@@ -106,7 +106,7 @@ export const GEO_MIN_NATIVE_CP005_V1: Readonly<Record<string, ReviewedGeoQuestio
       "explanation": "पतली, लचीली परतें और कम विद्युत चालकता अभ्रक की पहचान हैं।"
     },
     "pa": {
-      "stem": "ਪਤਲੀਆਂ ਪਰਤਾਂ ਵਿੱਚ ਲਚਕਦਾਰ ਅਤੇ ਬਿਜਲੀ ਦਾ ਕੁਚਾਲਕ ਖਣਿਜ ਕਿਹੜਾ ਹੈ?",
+      "stem": "ਪਤਲੀਆਂ ਪਰਤਾਂ ਵਾਲਾ ਕਿਹੜਾ ਲਚਕਦਾਰ ਖਣਿਜ ਬਿਜਲੀ ਘੱਟ ਚਲਾਉਂਦਾ ਹੈ?",
       "options": {
         "Copper": "ਤਾਂਬਾ",
         "Magnetite": "ਮੈਗਨੈਟਾਈਟ",
@@ -566,7 +566,7 @@ export const GEO_MIN_NATIVE_CP005_V1: Readonly<Record<string, ReviewedGeoQuestio
       "explanation": "चूना पत्थर सीमेंट बनाने के लिए कैल्शियम देने वाला प्रमुख अधात्विक कच्चा माल है।"
     },
     "pa": {
-      "stem": "ਸੀਮਿੰਟ ਉਦਯੋਗ ਦਾ ਮੁੱਢਲਾ ਗੈਰ-ਧਾਤੂ ਕੱਚਾ ਮਾਲ ਕਿਹੜਾ ਖਣਿਜ ਹੈ?",
+      "stem": "ਸੀਮੈਂਟ ਉਦਯੋਗ ਦਾ ਮੁੱਢਲਾ ਗੈਰ-ਧਾਤੂ ਕੱਚਾ ਮਾਲ ਕਿਹੜਾ ਖਣਿਜ ਹੈ?",
       "options": {
         "Mica": "ਅਭਰਕ",
         "Copper ore": "ਤਾਂਬਾ ਕੱਚੀ ਧਾਤ",
@@ -589,7 +589,7 @@ export const GEO_MIN_NATIVE_CP005_V1: Readonly<Record<string, ReviewedGeoQuestio
       "explanation": "सीमेंट कारखाने में चूना पत्थर बड़ी मात्रा में लगता है, इसलिए उसकी नजदीकी आपूर्ति उपयोगी होती है।"
     },
     "pa": {
-      "stem": "ਸੀਮਿੰਟ ਕਾਰਖ਼ਾਨਾ ਕਿਹੜੇ ਖਣਿਜ ਦੀ ਨਿਯਮਤ ਨੇੜਲੀ ਸਪਲਾਈ ਚਾਹੇਗਾ?",
+      "stem": "ਸੀਮੈਂਟ ਕਾਰਖ਼ਾਨਾ ਕਿਹੜੇ ਖਣਿਜ ਦੀ ਨਿਯਮਤ ਨੇੜਲੀ ਸਪਲਾਈ ਚਾਹੇਗਾ?",
       "options": {
         "Bauxite only": "ਬਾਕਸਾਈਟ ਕੇਵਲ",
         "Mica only": "ਕੇਵਲ ਅਭਰਕ",
@@ -612,7 +612,7 @@ export const GEO_MIN_NATIVE_CP005_V1: Readonly<Record<string, ReviewedGeoQuestio
       "explanation": "दोनों कथन सही हैं। चूना पत्थर अधात्विक है और सीमेंट का प्रमुख कच्चा माल है।"
     },
     "pa": {
-      "stem": "ਕਥਨ ਪੜ੍ਹੋ: I. ਚੂਨਾ ਪੱਥਰ ਗੈਰ-ਧਾਤੂ ਹੈ। II. ਸੀਮਿੰਟ ਬਣਾਉਣ ਵਿੱਚ ਇਹ ਮਹੱਤਵਪੂਰਨ ਹੈ। ਕਿਹੜਾ ਕਥਨ ਸਹੀ ਹੈ?",
+      "stem": "ਕਥਨ ਪੜ੍ਹੋ: I. ਚੂਨਾ ਪੱਥਰ ਗੈਰ-ਧਾਤੂ ਹੈ। II. ਸੀਮੈਂਟ ਬਣਾਉਣ ਵਿੱਚ ਇਹ ਮਹੱਤਵਪੂਰਨ ਹੈ। ਕਿਹੜਾ ਕਥਨ ਸਹੀ ਹੈ?",
       "options": {
         "Both I and II are correct": "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ",
         "Only I is correct": "ਕੇਵਲ I ਸਹੀ ਹੈ",
@@ -635,7 +635,7 @@ export const GEO_MIN_NATIVE_CP005_V1: Readonly<Record<string, ReviewedGeoQuestio
       "explanation": "चूना पत्थर–सीमेंट का कच्चा माल सही जोड़ी है।"
     },
     "pa": {
-      "stem": "ਚੂਨਾ ਪੱਥਰ ਅਤੇ ਸੀਮਿੰਟ ਨਾਲ ਸੰਬੰਧਿਤ ਕਿਹੜੀ ਜੋੜੀ ਸਹੀ ਹੈ?",
+      "stem": "ਚੂਨਾ ਪੱਥਰ ਅਤੇ ਸੀਮੈਂਟ ਨਾਲ ਸੰਬੰਧਿਤ ਕਿਹੜੀ ਜੋੜੀ ਸਹੀ ਹੈ?",
       "options": {
         "Limestone — principal aluminium ore": "ਚੂਨਾ ਪੱਥਰ — ਐਲੂਮੀਨੀਅਮ ਦੀ ਮੁੱਖ ਕੱਚੀ ਧਾਤ",
         "Limestone — cement raw material": "ਚੂਨਾ ਪੱਥਰ — ਸੀਮੈਂਟ ਦਾ ਕੱਚਾ ਮਾਲ",
@@ -658,7 +658,7 @@ export const GEO_MIN_NATIVE_CP005_V1: Readonly<Record<string, ReviewedGeoQuestio
       "explanation": "भारी चूना पत्थर बड़ी मात्रा में चाहिए। खदान पास होने से उसकी ढुलाई कम पड़ती है।"
     },
     "pa": {
-      "stem": "ਬਹੁਤ ਸਾਰੇ ਸੀਮਿੰਟ ਕਾਰਖ਼ਾਨੇ ਚੂਨਾ ਪੱਥਰ ਦੇ ਭੰਡਾਰਾਂ ਨੇੜੇ ਕਿਉਂ ਲਗਦੇ ਹਨ?",
+      "stem": "ਬਹੁਤ ਸਾਰੇ ਸੀਮੈਂਟ ਕਾਰਖ਼ਾਨੇ ਚੂਨਾ ਪੱਥਰ ਦੇ ਭੰਡਾਰਾਂ ਨੇੜੇ ਕਿਉਂ ਲਗਦੇ ਹਨ?",
       "options": {
         "Limestone is a liquid fuel": "ਚੂਨਾ ਪੱਥਰ ਤਰਲ ਬਾਲਣ ਹੈ",
         "It must be transported only by air": "ਇਸ ਦੀ ਢੋਆ-ਢੁਆਈ ਸਿਰਫ਼ ਹਵਾਈ ਰਸਤੇ ਕਰਨੀ ਪੈਂਦੀ ਹੈ",
@@ -704,7 +704,7 @@ export const GEO_MIN_NATIVE_CP005_V1: Readonly<Record<string, ReviewedGeoQuestio
       "explanation": "लोहा और इस्पात बनाने में चूना पत्थर फ्लक्स के रूप में अशुद्धियाँ अलग करने में मदद करता है।"
     },
     "pa": {
-      "stem": "ਸੀਮਿੰਟ ਤੋਂ ਇਲਾਵਾ ਚੂਨਾ ਪੱਥਰ ਕਿਹੜੇ ਮੁੱਖ ਧਾਤ ਉਦਯੋਗ ਦੇ ਕੰਮ ਵਿੱਚ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",
+      "stem": "ਸੀਮੈਂਟ ਤੋਂ ਇਲਾਵਾ ਚੂਨਾ ਪੱਥਰ ਕਿਹੜੇ ਮੁੱਖ ਧਾਤ ਉਦਯੋਗ ਦੇ ਕੰਮ ਵਿੱਚ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",
       "options": {
         "As the principal source of copper": "ਤਾਂਬੇ ਦੇ ਮੁੱਖ ਸਰੋਤ ਵਜੋਂ",
         "As an electrical insulator replacing mica": "ਅਭਰਕ ਦੀ ਥਾਂ ਬਿਜਲੀ ਤੋਂ ਇਨਸੂਲੇਸ਼ਨ ਲਈ",
@@ -750,7 +750,7 @@ export const GEO_MIN_NATIVE_CP005_V1: Readonly<Record<string, ReviewedGeoQuestio
       "explanation": "दोनों कथन सही हैं। चूना पत्थर सीमेंट का कच्चा माल और धातु गलाने में फ्लक्स है।"
     },
     "pa": {
-      "stem": "ਕਥਨ ਪੜ੍ਹੋ: I. ਸੀਮਿੰਟ ਬਣਾਉਣ ਵਿੱਚ ਚੂਨਾ ਪੱਥਰ ਦੀ ਭੂਮਿਕਾ ਹੈ। II. ਧਾਤ ਉਦਯੋਗ ਵਿੱਚ ਇਹ ਗਾਲਕ ਦਾ ਕੰਮ ਵੀ ਕਰਦਾ ਹੈ। ਕਿਹੜਾ ਕਥਨ ਸਹੀ ਹੈ?",
+      "stem": "ਕਥਨ ਪੜ੍ਹੋ: I. ਸੀਮੈਂਟ ਬਣਾਉਣ ਵਿੱਚ ਚੂਨਾ ਪੱਥਰ ਦੀ ਭੂਮਿਕਾ ਹੈ। II. ਧਾਤ ਉਦਯੋਗ ਵਿੱਚ ਇਹ ਗਾਲਕ ਦਾ ਕੰਮ ਵੀ ਕਰਦਾ ਹੈ। ਕਿਹੜਾ ਕਥਨ ਸਹੀ ਹੈ?",
       "options": {
         "Both I and II are correct": "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ",
         "Only I is correct": "ਕੇਵਲ I ਸਹੀ ਹੈ",
@@ -796,7 +796,7 @@ export const GEO_MIN_NATIVE_CP005_V1: Readonly<Record<string, ReviewedGeoQuestio
       "explanation": "सीमेंट कारखाना चूना पत्थर को कच्चे माल के रूप में और इस्पात कारखाना फ्लक्स के रूप में इस्तेमाल करता है।"
     },
     "pa": {
-      "stem": "ਸੀਮਿੰਟ ਅਤੇ ਏਕੀਕ੍ਰਿਤ ਇਸਪਾਤ, ਦੋਵੇਂ ਕਾਰਖ਼ਾਨਿਆਂ ਵਿੱਚ ਵੱਖ-ਵੱਖ ਕੰਮ ਆਉਣ ਵਾਲਾ ਖਣਿਜ ਕਿਹੜਾ ਹੈ?",
+      "stem": "ਸੀਮੈਂਟ ਤੇ ਸਟੀਲ ਦੇ ਕਾਰਖ਼ਾਨਿਆਂ ਵਿੱਚ ਵੱਖ-ਵੱਖ ਕੰਮਾਂ ਲਈ ਕਿਹੜਾ ਖਣਿਜ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",
       "options": {
         "Mica": "ਅਭਰਕ",
         "Bauxite": "ਬਾਕਸਾਈਟ",
@@ -842,7 +842,7 @@ export const GEO_MIN_NATIVE_CP005_V1: Readonly<Record<string, ReviewedGeoQuestio
       "explanation": "जिप्सम से प्लास्टर बनता है और यह सीमेंट का जमना नियंत्रित करने के लिए भी मिलाया जाता है।"
     },
     "pa": {
-      "stem": "ਪਲਾਸਟਰ ਅਤੇ ਸੀਮਿੰਟ ਦੋਵਾਂ ਵਿੱਚ ਵਰਤਿਆ ਜਾਣ ਵਾਲਾ ਗੈਰ-ਧਾਤੂ ਖਣਿਜ ਕਿਹੜਾ ਹੈ?",
+      "stem": "ਪਲਾਸਟਰ ਅਤੇ ਸੀਮੈਂਟ ਦੋਵਾਂ ਵਿੱਚ ਵਰਤਿਆ ਜਾਣ ਵਾਲਾ ਗੈਰ-ਧਾਤੂ ਖਣਿਜ ਕਿਹੜਾ ਹੈ?",
       "options": {
         "Gypsum": "ਜਿਪਸਮ",
         "Chromite": "ਕ੍ਰੋਮਾਈਟ",
@@ -888,7 +888,7 @@ export const GEO_MIN_NATIVE_CP005_V1: Readonly<Record<string, ReviewedGeoQuestio
       "explanation": "दोनों कथन सही हैं। जिप्सम अधात्विक खनिज है और प्लास्टर तथा सीमेंट में काम आता है।"
     },
     "pa": {
-      "stem": "ਕਥਨ ਪੜ੍ਹੋ: I. ਜਿਪਸਮ ਗੈਰ-ਧਾਤੂ ਹੈ। II. ਸੀਮਿੰਟ ਅਤੇ ਪਲਾਸਟਰ ਵਿੱਚ ਇਸ ਦੀ ਵਰਤੋਂ ਹੁੰਦੀ ਹੈ। ਕਿਹੜਾ ਕਥਨ ਸਹੀ ਹੈ?",
+      "stem": "ਕਥਨ ਪੜ੍ਹੋ: I. ਜਿਪਸਮ ਗੈਰ-ਧਾਤੂ ਹੈ। II. ਸੀਮੈਂਟ ਅਤੇ ਪਲਾਸਟਰ ਵਿੱਚ ਇਸ ਦੀ ਵਰਤੋਂ ਹੁੰਦੀ ਹੈ। ਕਿਹੜਾ ਕਥਨ ਸਹੀ ਹੈ?",
       "options": {
         "Only I is correct": "ਕੇਵਲ I ਸਹੀ ਹੈ",
         "Only II is correct": "ਕੇਵਲ II ਸਹੀ ਹੈ",
@@ -934,7 +934,7 @@ export const GEO_MIN_NATIVE_CP005_V1: Readonly<Record<string, ReviewedGeoQuestio
       "explanation": "जिप्सम की थोड़ी मात्रा सीमेंट को बहुत जल्दी जमने से रोकती है।"
     },
     "pa": {
-      "stem": "ਸੀਮਿੰਟ ਦੇ ਜੰਮਣ ਦੀ ਗਤੀ ਕਾਬੂ ਕਰਨ ਲਈ ਉਸ ਵਿੱਚ ਥੋੜ੍ਹੀ ਮਾਤਰਾ ਵਿੱਚ ਕਿਹੜਾ ਖਣਿਜ ਮਿਲਾਇਆ ਜਾਂਦਾ ਹੈ?",
+      "stem": "ਸੀਮੈਂਟ ਦੇ ਜੰਮਣ ਦੀ ਗਤੀ ਕਾਬੂ ਕਰਨ ਲਈ ਉਸ ਵਿੱਚ ਥੋੜ੍ਹੀ ਮਾਤਰਾ ਵਿੱਚ ਕਿਹੜਾ ਖਣਿਜ ਮਿਲਾਇਆ ਜਾਂਦਾ ਹੈ?",
       "options": {
         "Gypsum": "ਜਿਪਸਮ",
         "Magnetite": "ਮੈਗਨੈਟਾਈਟ",
@@ -1072,7 +1072,7 @@ export const GEO_MIN_NATIVE_CP005_V1: Readonly<Record<string, ReviewedGeoQuestio
       "explanation": "राजस्थान के जिप्सम निक्षेप प्लास्टर बनाने और सीमेंट का जमना नियंत्रित करने के लिए कच्चा माल देते हैं।"
     },
     "pa": {
-      "stem": "ਪੱਛਮੀ ਭਾਰਤ ਵਿੱਚ ਪਲਾਸਟਰ ਅਤੇ ਸੀਮਿੰਟ ਉਦਯੋਗਾਂ ਲਈ ਕਿਹੜਾ ਸਰੋਤ-ਥਾਂ ਦਾ ਜੋੜ ਢੁਕਵਾਂ ਹੈ?",
+      "stem": "ਪੱਛਮੀ ਭਾਰਤ ਵਿੱਚ ਪਲਾਸਟਰ ਅਤੇ ਸੀਮੈਂਟ ਉਦਯੋਗਾਂ ਲਈ ਕਿਹੜਾ ਸਰੋਤ-ਥਾਂ ਦਾ ਜੋੜ ਢੁਕਵਾਂ ਹੈ?",
       "options": {
         "Offshore petroleum of Mumbai High": "ਮੁੰਬਈ ਹਾਈ ਦਾ ਸਮੁੰਦਰੀ ਪੈਟਰੋਲੀਅਮ",
         "Iron ore of Bailadila": "ਲੋਹੇ ਦੀ ਕੱਚੀ ਧਾਤ ਦਾ ਬੈਲਾਡੀਲਾ",
@@ -1164,7 +1164,7 @@ export const GEO_MIN_NATIVE_CP005_V1: Readonly<Record<string, ReviewedGeoQuestio
       "explanation": "तीनों कथन सही हैं। अभ्रक विद्युतरोधन, चूना पत्थर सीमेंट और जिप्सम प्लास्टर के लिए उपयोगी हैं।"
     },
     "pa": {
-      "stem": "ਕਥਨ ਪੜ੍ਹੋ: I. ਅਭਰਕ ਬਿਜਲੀ ਦਾ ਕੁਚਾਲਕ ਹੈ। II. ਚੂਨਾ ਪੱਥਰ ਸੀਮਿੰਟ ਵਿੱਚ ਮਹੱਤਵਪੂਰਨ ਹੈ। III. ਜਿਪਸਮ ਪਲਾਸਟਰ ਵਿੱਚ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ। ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "stem": "ਕਥਨ ਪੜ੍ਹੋ: I. ਅਭਰਕ ਬਿਜਲੀ ਦਾ ਕੁਚਾਲਕ ਹੈ। II. ਚੂਨਾ ਪੱਥਰ ਸੀਮੈਂਟ ਵਿੱਚ ਮਹੱਤਵਪੂਰਨ ਹੈ। III. ਜਿਪਸਮ ਪਲਾਸਟਰ ਵਿੱਚ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ। ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
       "options": {
         "I and II only": "ਕੇਵਲ I ਅਤੇ II",
         "II and III only": "ਕੇਵਲ II ਅਤੇ III",
@@ -1808,7 +1808,7 @@ export const GEO_MIN_NATIVE_CP005_V1: Readonly<Record<string, ReviewedGeoQuestio
       "explanation": "राजस्थान की सांभर झील समुद्र से दूर नमक उत्पादन का प्रमुख केंद्र है।"
     },
     "pa": {
-      "stem": "ਰਾਜਸਥਾਨ ਵਿੱਚ ਜ਼ਮੀਨ ਦੇ ਅੰਦਰਲੇ ਹਿੱਸੇ ਵਿੱਚ ਲੂਣ ਬਣਾਉਣ ਦਾ ਮੁੱਖ ਕੇਂਦਰ ਕਿਹੜਾ ਹੈ?",
+      "stem": "ਰਾਜਸਥਾਨ ਵਿੱਚ ਸਮੁੰਦਰ ਤੋਂ ਦੂਰ ਲੂਣ ਬਣਾਉਣ ਦਾ ਮੁੱਖ ਕੇਂਦਰ ਕਿਹੜਾ ਹੈ?",
       "options": {
         "Noamundi": "ਨੋਆਮੁੰਡੀ",
         "Sukinda": "ਸੁਕਿੰਦਾ",

@@ -261,7 +261,7 @@ export const GEO_MIN_NATIVE_CP007_V1: Readonly<Record<string, ReviewedGeoQuestio
       "options": {
         "Both are in Rajasthan": "दोनों राजस्थान में हैं",
         "Digboi is in Assam, while Ankleshwar is in Gujarat": "डिगबोई असम में और अंकलेश्वर गुजरात में है",
-        "Digboi is in Gujarat and Ankleshwar in Assam": "डिगबोई है में गुजरात और अंकलेश्वर में असम",
+        "Digboi is in Gujarat and Ankleshwar in Assam": "डिगबोई गुजरात में और अंकलेश्वर असम में है",
         "Both are offshore fields": "दोनों समुद्र में स्थित क्षेत्र हैं"
       },
       "explanation": "डिगबोई असम का तेल क्षेत्र है और अंकलेश्वर गुजरात का तेल क्षेत्र है।"
@@ -271,7 +271,7 @@ export const GEO_MIN_NATIVE_CP007_V1: Readonly<Record<string, ReviewedGeoQuestio
       "options": {
         "Both are in Rajasthan": "ਦੋਵੇਂ ਰਾਜਸਥਾਨ ਵਿੱਚ ਹਨ",
         "Digboi is in Assam, while Ankleshwar is in Gujarat": "ਡਿਗਬੋਈ ਅਸਾਮ ਵਿੱਚ ਅਤੇ ਅੰਕਲੇਸ਼ਵਰ ਗੁਜਰਾਤ ਵਿੱਚ ਹੈ",
-        "Digboi is in Gujarat and Ankleshwar in Assam": "ਡਿਗਬੋਈ ਹੈ ਵਿੱਚ ਗੁਜਰਾਤ ਅਤੇ ਅੰਕਲੇਸ਼ਵਰ ਵਿੱਚ ਅਸਾਮ",
+        "Digboi is in Gujarat and Ankleshwar in Assam": "ਡਿਗਬੋਈ ਗੁਜਰਾਤ ਵਿੱਚ ਅਤੇ ਅੰਕਲੇਸ਼ਵਰ ਅਸਾਮ ਵਿੱਚ ਹੈ",
         "Both are offshore fields": "ਦੋਵੇਂ ਸਮੁੰਦਰ ਵਿੱਚ ਸਥਿਤ ਖੇਤਰ ਹਨ"
       },
       "explanation": "ਡਿਗਬੋਈ ਅਸਾਮ ਦਾ ਤੇਲ ਖੇਤਰ ਹੈ ਅਤੇ ਅੰਕਲੇਸ਼ਵਰ ਗੁਜਰਾਤ ਦਾ ਤੇਲ ਖੇਤਰ ਹੈ।"
@@ -812,7 +812,7 @@ export const GEO_MIN_NATIVE_CP007_V1: Readonly<Record<string, ReviewedGeoQuestio
       "stem": "कृष्णा-गोदावरी बेसिन के बारे में कौन-सी तुलना सही है?",
       "options": {
         "Both are inland coal basins": "दोनों अंतर्देशीय कोयला बेसिन हैं",
-        "KG basin is in Rajasthan": "कृष्णा–गोदावरी बेसिन है में राजस्थान",
+        "KG basin is in Rajasthan": "कृष्णा–गोदावरी बेसिन राजस्थान में है",
         "KG basin is on the east coast, while Mumbai Offshore is on the west coast": "कृष्णा–गोदावरी बेसिन पूर्वी तट पर और मुंबई अपतटीय क्षेत्र पश्चिमी तट पर है",
         "Mumbai Offshore is in the Bay of Bengal": "मुंबई अपतटीय क्षेत्र बंगाल की खाड़ी में है"
       },
@@ -822,7 +822,7 @@ export const GEO_MIN_NATIVE_CP007_V1: Readonly<Record<string, ReviewedGeoQuestio
       "stem": "ਕ੍ਰਿਸ਼ਨਾ-ਗੋਦਾਵਰੀ ਬੇਸਿਨ ਬਾਰੇ ਕਿਹੜੀ ਤੁਲਨਾ ਸਹੀ ਹੈ?",
       "options": {
         "Both are inland coal basins": "ਦੋਵੇਂ ਦੇਸ਼ ਦੇ ਅੰਦਰਲੇ ਹਿੱਸੇ ਦੇ ਕੋਇਲਾ ਬੇਸਿਨ ਹਨ",
-        "KG basin is in Rajasthan": "ਕ੍ਰਿਸ਼ਨਾ–ਗੋਦਾਵਰੀ ਬੇਸਿਨ ਹੈ ਵਿੱਚ ਰਾਜਸਥਾਨ",
+        "KG basin is in Rajasthan": "ਕ੍ਰਿਸ਼ਨਾ–ਗੋਦਾਵਰੀ ਬੇਸਿਨ ਰਾਜਸਥਾਨ ਵਿੱਚ ਹੈ",
         "KG basin is on the east coast, while Mumbai Offshore is on the west coast": "ਕ੍ਰਿਸ਼ਨਾ–ਗੋਦਾਵਰੀ ਬੇਸਿਨ ਪੂਰਬੀ ਤੱਟ ਉੱਤੇ ਅਤੇ ਮੁੰਬਈ ਦਾ ਸਮੁੰਦਰੀ ਖੇਤਰ ਪੱਛਮੀ ਤੱਟ ਉੱਤੇ ਹੈ",
         "Mumbai Offshore is in the Bay of Bengal": "ਮੁੰਬਈ ਦਾ ਸਮੁੰਦਰੀ ਖੇਤਰ ਬੰਗਾਲ ਦੀ ਖਾੜੀ ਵਿੱਚ ਹੈ"
       },
@@ -985,9 +985,9 @@ export const GEO_MIN_NATIVE_CP007_V1: Readonly<Record<string, ReviewedGeoQuestio
         "Lignite gas": "ਲਿਗਨਾਈਟ ਗੈਸ",
         "Producer gas only": "ਸਿਰਫ਼ ਪ੍ਰੋਡਿਊਸਰ ਗੈਸ",
         "Biogas": "ਬਾਇਓਗੈਸ",
-        "Associated gas": "ਤੇਲ ਨਾਲ ਮਿਲਣ ਵਾਲੀ ਗੈਸ"
+        "Associated gas": "ਸਹਵਰਤੀ ਗੈਸ"
       },
-      "explanation": "ਕੱਚੇ ਤੇਲ ਦੇ ਨਾਲ ਉਸੇ ਭੰਡਾਰ ਵਿੱਚ ਮਿਲਣ ਵਾਲੀ ਕੁਦਰਤੀ ਗੈਸ ਨੂੰ ਤੇਲ ਨਾਲ ਮਿਲਣ ਵਾਲੀ ਗੈਸ ਕਹਿੰਦੇ ਹਨ।"
+      "explanation": "ਕੱਚੇ ਤੇਲ ਦੇ ਨਾਲ ਉਸੇ ਭੰਡਾਰ ਵਿੱਚ ਮਿਲਣ ਵਾਲੀ ਕੁਦਰਤੀ ਗੈਸ ਨੂੰ ਸਹਵਰਤੀ ਗੈਸ ਕਹਿੰਦੇ ਹਨ।"
     }
   },
   "GEO-MIN-001-CP007-Q044": {
@@ -1049,7 +1049,7 @@ export const GEO_MIN_NATIVE_CP007_V1: Readonly<Record<string, ReviewedGeoQuestio
       "explanation": "प्राकृतिक गैस और मीथेन से भरपूर ईंधन सही जोड़ी है।"
     },
     "pa": {
-      "stem": "ਕੁਦਰਤੀ ਗੈਸ ਅਤੇ ਤੇਲ ਨਾਲ ਮਿਲਣ ਵਾਲੀ ਗੈਸ ਵਿੱਚ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਹੈ?",
+      "stem": "ਕੁਦਰਤੀ ਗੈਸ ਅਤੇ ਸਹਵਰਤੀ ਗੈਸ ਵਿੱਚ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਹੈ?",
       "options": {
         "Natural gas — iron ore": "ਕੁਦਰਤੀ ਗੈਸ — ਲੋਹੇ ਦੀ ਕੱਚੀ ਧਾਤ",
         "Natural gas — non-metallic mineral": "ਕੁਦਰਤੀ ਗੈਸ — ਗੈਰ-ਧਾਤੂ ਖਣਿਜ",

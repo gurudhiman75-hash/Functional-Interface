@@ -934,7 +934,7 @@ export const GEO_MIN_NATIVE_CP004_V1: Readonly<Record<string, ReviewedGeoQuestio
       "explanation": "जावर और रामपुरा अगूचा दोनों अरावली क्षेत्र में राजस्थान की सीसा-जस्ता पट्टी के प्रमुख स्थान हैं।"
     },
     "pa": {
-      "stem": "ਅਰਾਵਲੀ ਖੇਤਰ ਵਿੱਚ ਜ਼ਾਵਰ ਅਤੇ ਰਾਮਪੁਰਾ ਆਗੂਚਾ ਦਰਸਾਉਂਦੇ ਨਕਸ਼ੇ ਦਾ ਮੁੱਖ ਸਰੋਤ ਕਿਹੜਾ ਹੈ?",
+      "stem": "ਅਰਾਵਲੀ ਖੇਤਰ ਵਿੱਚ ਜ਼ਾਵਰ ਅਤੇ ਰਾਮਪੁਰਾ ਅਗੂਚਾ ਦਰਸਾਉਂਦੇ ਨਕਸ਼ੇ ਦਾ ਮੁੱਖ ਸਰੋਤ ਕਿਹੜਾ ਹੈ?",
       "options": {
         "Offshore petroleum": "ਸਮੁੰਦਰ ਵਿਚਲਾ ਪੈਟਰੋਲੀਅਮ",
         "Lead-zinc": "ਸੀਸਾ-ਜ਼ਿੰਕ",
@@ -1215,7 +1215,7 @@ export const GEO_MIN_NATIVE_CP004_V1: Readonly<Record<string, ReviewedGeoQuestio
         "Khetri → bauxite → aluminium": "ਖੇਤੜੀ → ਬਾਕਸਾਈਟ → ਐਲੂਮੀਨੀਅਮ",
         "Panchpatmali → bauxite → aluminium": "ਪੰਚਪਟਮਾਲੀ → ਬਾਕਸਾਈਟ → ਐਲੂਮੀਨੀਅਮ",
         "Zawar → copper → electrical wiring": "ਜ਼ਾਵਰ → ਤਾਂਬਾ → ਬਿਜਲੀ ਦੀਆਂ ਤਾਰਾਂ",
-        "Singhbhum → gypsum → cement": "ਸਿੰਘਭੂਮ → ਜਿਪਸਮ → ਸੀਮਿੰਟ"
+        "Singhbhum → gypsum → cement": "ਸਿੰਘਭੂਮ → ਜਿਪਸਮ → ਸੀਮੈਂਟ"
       },
       "explanation": "ਪੰਚਪਟਮਾਲੀ ਵਿੱਚ ਬਾਕਸਾਈਟ ਮਿਲਦਾ ਹੈ ਅਤੇ ਬਾਕਸਾਈਟ ਐਲੂਮੀਨੀਅਮ ਦੀ ਮੁੱਖ ਕੱਚੀ ਧਾਤ ਹੈ।"
     }

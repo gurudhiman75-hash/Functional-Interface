@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { auditIndianGeoLocalizationV1, localizeIndianGeoQuestionV1 } from "./indian-geo-localization-v1";
+import { GEO_MIN_001_CP013_MASTERY_V1 } from "./minerals-energy/geo-min-001-cp013-mastery-v1";
 import { GEO_MIN_001_QUESTION_STUDIO_CORPUS_V1 } from "../../question-studio/engines/knowledge-v1-geo-min-001-adapter-v1";
 
 const audit=auditIndianGeoLocalizationV1(GEO_MIN_001_QUESTION_STUDIO_CORPUS_V1,"GEO-MIN-001");
@@ -15,12 +16,8 @@ assert.equal(audit.mixedScriptCount,0);
 assert.equal(audit.qualityReadyForFreeze,true);
 
 // Legacy residue checks allow English prose inside mixed-language fields.
-// Require complete native fields for the checkpoints with explicit translations.
-const reviewed = GEO_MIN_001_QUESTION_STUDIO_CORPUS_V1.filter(({questionId}) =>
-  /^GEO-MIN-001-CP(?:00[1-9]|01[0-0])-Q/.test(questionId)
-);
-assert.equal(reviewed.length, 660);
-for (const question of reviewed) {
+// Require complete native fields across the entire chapter.
+for (const question of [...GEO_MIN_001_QUESTION_STUDIO_CORPUS_V1, ...GEO_MIN_001_CP013_MASTERY_V1]) {
   for (const language of ["hi", "pa"] as const) {
     const localized = localizeIndianGeoQuestionV1(question, language, "GEO-MIN-001");
     for (const field of [localized.stem, ...localized.options, localized.explanation]) {
@@ -39,4 +36,4 @@ for (const question of reviewed) {
     assert.equal(shuffled.canonicalAnswer, localized.options[question.correctIndex]);
   }
 }
-console.log("Minerals: 660 native Hindi/Punjabi questions verified");
+console.log("Minerals: 732 owning questions and 122 mastery representatives verified in Hindi and Punjabi");

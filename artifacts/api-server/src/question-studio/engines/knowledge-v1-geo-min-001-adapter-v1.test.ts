@@ -16,7 +16,7 @@ assert.equal(GEO_MIN_001_STANDARD_REVIEW_ONLY_PACKAGE_V1.mockTestEligible, false
 assert.equal(GEO_MIN_001_STANDARD_REVIEW_ONLY_PACKAGE_V1.publiclyPublishable, false);
 assert.deepEqual(GEO_MIN_001_STANDARD_REVIEW_ONLY_PACKAGE_V1.supportedLanguages, ["en","hi","pa"]);
 assert.equal(GEO_MIN_001_STANDARD_REVIEW_ONLY_PACKAGE_V1.metadata?.localizedVersionCount, 2196);
-assert.equal(GEO_MIN_001_STANDARD_REVIEW_ONLY_PACKAGE_V1.metadata?.localizationStatus, "REVIEW_REQUIRED");
+assert.equal(GEO_MIN_001_STANDARD_REVIEW_ONLY_PACKAGE_V1.metadata?.localizationStatus, "QUALITY_AUDITED");
 assert.equal(isGeoMin001QuestionStudioRequestV1({ packageId: "GEO-MIN-001" }), true);
 
 const req = { packageId: "GEO-MIN-001", language: "en" as const, count: 8, seed: "geo-min-001-test" };

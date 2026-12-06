@@ -376,7 +376,7 @@ export const GEO_MIN_NATIVE_CP008_V1: Readonly<Record<string, ReviewedGeoQuestio
       "options": {
         "Korba is in Chhattisgarh, while Talcher is in Odisha": "कोरबा छत्तीसगढ़ में और तालचेर ओडिशा में है",
         "Both are in Assam": "दोनों असम में हैं",
-        "Korba is in Odisha and Talcher in Chhattisgarh": "कोरबा है में ओडिशा और तालचर में छत्तीसगढ़",
+        "Korba is in Odisha and Talcher in Chhattisgarh": "कोरबा ओडिशा में और तालचेर छत्तीसगढ़ में है",
         "Both are nuclear-only centres": "दोनों केवल परमाणु ऊर्जा केंद्र हैं"
       },
       "explanation": "कोरबा छत्तीसगढ़ में है और तालचेर ओडिशा में है। दोनों का संबंध कोयले और ताप विद्युत से है।"
@@ -386,7 +386,7 @@ export const GEO_MIN_NATIVE_CP008_V1: Readonly<Record<string, ReviewedGeoQuestio
       "options": {
         "Korba is in Chhattisgarh, while Talcher is in Odisha": "ਕੋਰਬਾ ਛੱਤੀਸਗੜ੍ਹ ਵਿੱਚ ਅਤੇ ਤਾਲਚੇਰ ਓਡੀਸ਼ਾ ਵਿੱਚ ਹੈ",
         "Both are in Assam": "ਦੋਵੇਂ ਅਸਾਮ ਵਿੱਚ ਹਨ",
-        "Korba is in Odisha and Talcher in Chhattisgarh": "ਕੋਰਬਾ ਹੈ ਵਿੱਚ ਓਡੀਸ਼ਾ ਅਤੇ ਤਾਲਚੇਰ ਵਿੱਚ ਛੱਤੀਸਗੜ੍ਹ",
+        "Korba is in Odisha and Talcher in Chhattisgarh": "ਕੋਰਬਾ ਓਡੀਸ਼ਾ ਵਿੱਚ ਅਤੇ ਤਾਲਚੇਰ ਛੱਤੀਸਗੜ੍ਹ ਵਿੱਚ ਹੈ",
         "Both are nuclear-only centres": "ਦੋਵੇਂ ਸਿਰਫ਼ ਪਰਮਾਣੂ ਊਰਜਾ ਕੇਂਦਰ ਹਨ"
       },
       "explanation": "ਕੋਰਬਾ ਛੱਤੀਸਗੜ੍ਹ ਵਿੱਚ ਅਤੇ ਤਾਲਚੇਰ ਓਡੀਸ਼ਾ ਵਿੱਚ ਹੈ। ਦੋਵਾਂ ਦਾ ਸਬੰਧ ਕੋਇਲੇ ਅਤੇ ਤਾਪ ਬਿਜਲੀ ਨਾਲ ਹੈ।"
@@ -418,7 +418,7 @@ export const GEO_MIN_NATIVE_CP008_V1: Readonly<Record<string, ReviewedGeoQuestio
   "GEO-MIN-001-CP008-Q019": {
     "englishStem": "Talcher thermal-power region is located in which state?",
     "hi": {
-      "stem": "तालचर का ताप विद्युत क्षेत्र किस राज्य में है?",
+      "stem": "तालचेर का ताप विद्युत क्षेत्र किस राज्य में है?",
       "options": {
         "Odisha": "ओडिशा",
         "Jharkhand": "झारखंड",
@@ -490,9 +490,9 @@ export const GEO_MIN_NATIVE_CP008_V1: Readonly<Record<string, ReviewedGeoQuestio
       "stem": "तालचेर कोयला-विद्युत क्षेत्र में कौन-सा युग्म सही है?",
       "options": {
         "Talcher — Assam oil": "तालचेर — असम का तेल",
-        "Talcher — Rajasthan lead-zinc": "तालचर — राजस्थान सीसा-जस्ता",
+        "Talcher — Rajasthan lead-zinc": "तालचेर — राजस्थान सीसा-जस्ता",
         "Talcher — Kerala beach sand": "तालचेर — केरल की तटीय रेत",
-        "Talcher — Odisha coal and power": "तालचर — ओडिशा कोयला और बिजली"
+        "Talcher — Odisha coal and power": "तालचेर — ओडिशा कोयला और बिजली"
       },
       "explanation": "तालचेर ओडिशा में कोयला खनन और उससे बिजली उत्पादन के लिए जाना जाता है।"
     },
@@ -790,7 +790,7 @@ export const GEO_MIN_NATIVE_CP008_V1: Readonly<Record<string, ReviewedGeoQuestio
       "options": {
         "Bhakra-Nangal": "भाखड़ा-नांगल",
         "Neyveli": "नेवेली",
-        "Talcher": "तालचर",
+        "Talcher": "तालचेर",
         "Korba": "कोरबा"
       },
       "explanation": "भाखड़ा–नांगल सतलुज पर उत्तर भारत की सिंचाई और जलविद्युत परियोजना है।"

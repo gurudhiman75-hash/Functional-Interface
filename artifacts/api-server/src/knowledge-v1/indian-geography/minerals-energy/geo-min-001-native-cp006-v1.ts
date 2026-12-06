@@ -198,7 +198,7 @@ export const GEO_MIN_NATIVE_CP006_V1: Readonly<Record<string, ReviewedGeoQuestio
       "explanation": "दोनों कथन सही हैं। झरिया गोंडवाना क्षेत्र है और असम का माकुम टर्शियरी कोयले का क्षेत्र है।"
     },
     "pa": {
-      "stem": "ਕਥਨ ਪੜ੍ਹੋ: I. ਝਰੀਆ ਗੋਂਡਵਾਨਾ ਯੁੱਗ ਦਾ ਕੋਇਲਾ ਖੇਤਰ ਹੈ। II. ਮਾਕੁਮ ਤੀਜੇ ਭੂ-ਵਿਗਿਆਨਕ ਯੁੱਗ ਦੇ ਕੋਇਲੇ ਨਾਲ ਜੁੜਿਆ ਹੈ। ਕਿਹੜਾ ਕਥਨ ਸਹੀ ਹੈ?",
+      "stem": "ਕਥਨ ਪੜ੍ਹੋ: I. ਝਾਰੀਆ ਗੋਂਡਵਾਨਾ ਯੁੱਗ ਦਾ ਕੋਇਲਾ ਖੇਤਰ ਹੈ। II. ਮਾਕੁਮ ਤੀਜੇ ਭੂ-ਵਿਗਿਆਨਕ ਯੁੱਗ ਦੇ ਕੋਇਲੇ ਨਾਲ ਜੁੜਿਆ ਹੈ। ਕਿਹੜਾ ਕਥਨ ਸਹੀ ਹੈ?",
       "options": {
         "Only I is correct": "ਕੇਵਲ I ਸਹੀ ਹੈ",
         "Only II is correct": "ਕੇਵਲ II ਸਹੀ ਹੈ",
@@ -290,7 +290,7 @@ export const GEO_MIN_NATIVE_CP006_V1: Readonly<Record<string, ReviewedGeoQuestio
       "explanation": "झरिया कोयला क्षेत्र झारखंड के धनबाद इलाके में है।"
     },
     "pa": {
-      "stem": "ਝਰੀਆ ਕੋਇਲਾ ਖੇਤਰ ਕਿਹੜੇ ਸੂਬੇ ਵਿੱਚ ਹੈ?",
+      "stem": "ਝਾਰੀਆ ਕੋਇਲਾ ਖੇਤਰ ਕਿਹੜੇ ਸੂਬੇ ਵਿੱਚ ਹੈ?",
       "options": {
         "Jharkhand": "ਝਾਰਖੰਡ",
         "Odisha": "ਓਡੀਸ਼ਾ",
@@ -313,7 +313,7 @@ export const GEO_MIN_NATIVE_CP006_V1: Readonly<Record<string, ReviewedGeoQuestio
       "explanation": "झरिया का कोकिंग कोयला इस्पात बनाने में काम आने वाला कोक तैयार करने के लिए महत्वपूर्ण है।"
     },
     "pa": {
-      "stem": "ਝਰੀਆ ਦਾ ਕਿਹੜਾ ਕੋਇਲਾ ਇਸਪਾਤ ਉਦਯੋਗ ਲਈ ਖ਼ਾਸ ਤੌਰ ’ਤੇ ਮਹੱਤਵਪੂਰਨ ਹੈ?",
+      "stem": "ਝਾਰੀਆ ਦਾ ਕਿਹੜਾ ਕੋਇਲਾ ਇਸਪਾਤ ਉਦਯੋਗ ਲਈ ਖ਼ਾਸ ਤੌਰ ’ਤੇ ਮਹੱਤਵਪੂਰਨ ਹੈ?",
       "options": {
         "Lignite": "ਲਿਗਨਾਈਟ",
         "Coking coal": "ਕੋਕ ਬਣਾਉਣ ਵਾਲਾ ਕੋਇਲਾ",
@@ -336,7 +336,7 @@ export const GEO_MIN_NATIVE_CP006_V1: Readonly<Record<string, ReviewedGeoQuestio
       "explanation": "दोनों कथन सही हैं। झरिया दामोदर घाटी में है और कोकिंग कोयले के लिए प्रसिद्ध है।"
     },
     "pa": {
-      "stem": "ਕਥਨ ਪੜ੍ਹੋ: I. ਝਰੀਆ ਦਾਮੋਦਰ ਘਾਟੀ ਵਿੱਚ ਹੈ। II. ਇਹ ਕੋਕਿੰਗ ਕੋਇਲੇ ਲਈ ਮਹੱਤਵਪੂਰਨ ਹੈ। ਕਿਹੜਾ ਕਥਨ ਸਹੀ ਹੈ?",
+      "stem": "ਕਥਨ ਪੜ੍ਹੋ: I. ਝਾਰੀਆ ਦਾਮੋਦਰ ਘਾਟੀ ਵਿੱਚ ਹੈ। II. ਇਹ ਕੋਕਿੰਗ ਕੋਇਲੇ ਲਈ ਮਹੱਤਵਪੂਰਨ ਹੈ। ਕਿਹੜਾ ਕਥਨ ਸਹੀ ਹੈ?",
       "options": {
         "Only I is correct": "ਕੇਵਲ I ਸਹੀ ਹੈ",
         "Only II is correct": "ਕੇਵਲ II ਸਹੀ ਹੈ",
@@ -359,7 +359,7 @@ export const GEO_MIN_NATIVE_CP006_V1: Readonly<Record<string, ReviewedGeoQuestio
       "explanation": "झरिया और कोकिंग कोयला सही जोड़ी है। इस कोयले से धमन भट्ठियों के लिए कोक बनाया जाता है।"
     },
     "pa": {
-      "stem": "ਝਰੀਆ ਕੋਇਲਾ ਖੇਤਰ ਨਾਲ ਸੰਬੰਧਿਤ ਕਿਹੜੀ ਜੋੜੀ ਸਹੀ ਹੈ?",
+      "stem": "ਝਾਰੀਆ ਕੋਇਲਾ ਖੇਤਰ ਨਾਲ ਸੰਬੰਧਿਤ ਕਿਹੜੀ ਜੋੜੀ ਸਹੀ ਹੈ?",
       "options": {
         "Jharia — lignite only": "ਝਾਰੀਆ — ਲਿਗਨਾਈਟ ਕੇਵਲ",
         "Jharia — petroleum": "ਝਾਰੀਆ — ਪੈਟਰੋਲਿਅਮ",
@@ -382,7 +382,7 @@ export const GEO_MIN_NATIVE_CP006_V1: Readonly<Record<string, ReviewedGeoQuestio
       "explanation": "लोहा और इस्पात उद्योग झरिया के कोकिंग कोयले से धमन भट्ठियों के लिए कोक बनाता है।"
     },
     "pa": {
-      "stem": "ਕਿਹੜਾ ਭਾਰੀ ਉਦਯੋਗ ਝਰੀਆ ਦੇ ਕੋਇਲੇ ਉੱਤੇ ਸਭ ਤੋਂ ਸਿੱਧਾ ਨਿਰਭਰ ਹੈ?",
+      "stem": "ਕਿਹੜਾ ਭਾਰੀ ਉਦਯੋਗ ਝਾਰੀਆ ਦੇ ਕੋਇਲੇ ਉੱਤੇ ਸਭ ਤੋਂ ਸਿੱਧਾ ਨਿਰਭਰ ਹੈ?",
       "options": {
         "Iron and steel industry": "ਲੋਹਾ-ਇਸਪਾਤ ਉਦਯੋਗ",
         "Tea processing": "ਚਾਹ ਦੀ ਪ੍ਰੋਸੈਸਿੰਗ",
@@ -405,7 +405,7 @@ export const GEO_MIN_NATIVE_CP006_V1: Readonly<Record<string, ReviewedGeoQuestio
       "explanation": "धनबाद और झरिया झारखंड के प्रमुख कोयला खनन इलाके का संकेत देते हैं।"
     },
     "pa": {
-      "stem": "ਧਨਬਾਦ ਅਤੇ ਝਰੀਆ ਨਾਲ ਜੁੜੇ ਨਕਸ਼ੇ ਦਾ ਮੁੱਖ ਸਰੋਤ ਕਿਹੜਾ ਹੈ?",
+      "stem": "ਧਨਬਾਦ ਅਤੇ ਝਾਰੀਆ ਨਾਲ ਜੁੜੇ ਨਕਸ਼ੇ ਦਾ ਮੁੱਖ ਸਰੋਤ ਕਿਹੜਾ ਹੈ?",
       "options": {
         "Bauxite": "ਬਾਕਸਾਈਟ",
         "Coal": "ਕੋਇਲਾ",
@@ -520,7 +520,7 @@ export const GEO_MIN_NATIVE_CP006_V1: Readonly<Record<string, ReviewedGeoQuestio
       "explanation": "पश्चिम बंगाल का रानीगंज झारखंड के झरिया से पूर्व में है।"
     },
     "pa": {
-      "stem": "ਝਰੀਆ ਅਤੇ ਰਾਣੀਗੰਜ ਵਿੱਚੋਂ ਕਿਹੜਾ ਖੇਤਰ ਵਧੇਰੇ ਪੂਰਬ ਵੱਲ ਹੈ?",
+      "stem": "ਝਾਰੀਆ ਅਤੇ ਰਾਣੀਗੰਜ ਵਿੱਚੋਂ ਕਿਹੜਾ ਖੇਤਰ ਵਧੇਰੇ ਪੂਰਬ ਵੱਲ ਹੈ?",
       "options": {
         "Jharia": "ਝਾਰੀਆ",
         "Raniganj": "ਰਾਨੀਗੰਜ",
@@ -652,7 +652,7 @@ export const GEO_MIN_NATIVE_CP006_V1: Readonly<Record<string, ReviewedGeoQuestio
       "options": {
         "Neyveli, Makum and Jharia": "नेवेली, माकुम और झरिया",
         "Jharia, Raniganj and Bokaro": "झरिया, रानीगंज और बोकारो",
-        "Talcher, Neyveli and Bokaro": "तालचर, नेवेली और बोकारो",
+        "Talcher, Neyveli and Bokaro": "तालचेर, नेवेली और बोकारो",
         "Singrauli, Makum and Raniganj": "सिंगरौली, माकुम और रानीगंज"
       },
       "explanation": "झरिया, रानीगंज और बोकारो तीनों दामोदर क्षेत्र के गोंडवाना कोयला क्षेत्र हैं।"
@@ -694,7 +694,7 @@ export const GEO_MIN_NATIVE_CP006_V1: Readonly<Record<string, ReviewedGeoQuestio
   "GEO-MIN-001-CP006-Q031": {
     "englishStem": "Talcher coalfield is located in which state?",
     "hi": {
-      "stem": "तालचर कोयला क्षेत्र किस राज्य में है?",
+      "stem": "तालचेर कोयला क्षेत्र किस राज्य में है?",
       "options": {
         "Jharkhand": "झारखंड",
         "Assam": "असम",
@@ -740,7 +740,7 @@ export const GEO_MIN_NATIVE_CP006_V1: Readonly<Record<string, ReviewedGeoQuestio
   "GEO-MIN-001-CP006-Q033": {
     "englishStem": "Consider the statements: I. Talcher and Ib Valley are both in Odisha. II. Both are Gondwana coalfields. Which is correct?",
     "hi": {
-      "stem": "कथन पढ़िए: I. तालचर और इब घाटी दोनों ओडिशा में हैं। II. दोनों गोंडवाना कोयला क्षेत्र हैं। कौन-सा कथन सही है?",
+      "stem": "कथन पढ़िए: I. तालचेर और इब घाटी दोनों ओडिशा में हैं। II. दोनों गोंडवाना कोयला क्षेत्र हैं। कौन-सा कथन सही है?",
       "options": {
         "Only I is correct": "केवल I सही है",
         "Both I and II are correct": "I और II दोनों सही हैं",
@@ -763,12 +763,12 @@ export const GEO_MIN_NATIVE_CP006_V1: Readonly<Record<string, ReviewedGeoQuestio
   "GEO-MIN-001-CP006-Q034": {
     "englishStem": "Which pair is correctly matched in Talcher and Ib Valley coalfields?",
     "hi": {
-      "stem": "तालचर और इब घाटी के कोयला क्षेत्रों की कौन-सी जोड़ी सही है?",
+      "stem": "तालचेर और इब घाटी के कोयला क्षेत्रों की कौन-सी जोड़ी सही है?",
       "options": {
         "Talcher — Assam petroleum field": "तालचेर — असम का पेट्रोलियम क्षेत्र",
         "Ib Valley — Tamil Nadu lignite only": "ईब घाटी — केवल तमिलनाडु का लिग्नाइट",
-        "Talcher — Odisha coalfield": "तालचर — ओडिशा कोयला क्षेत्र",
-        "Talcher — Rajasthan copper": "तालचर — राजस्थान तांबा"
+        "Talcher — Odisha coalfield": "तालचेर — ओडिशा कोयला क्षेत्र",
+        "Talcher — Rajasthan copper": "तालचेर — राजस्थान तांबा"
       },
       "explanation": "तालचेर और ओडिशा का कोयला क्षेत्र सही जोड़ी है। ईब घाटी भी इसी राज्य में है।"
     },
@@ -786,7 +786,7 @@ export const GEO_MIN_NATIVE_CP006_V1: Readonly<Record<string, ReviewedGeoQuestio
   "GEO-MIN-001-CP006-Q035": {
     "englishStem": "A map marks Talcher and Ib Valley. Which resource is the common theme?",
     "hi": {
-      "stem": "तालचर और इब घाटी के मानचित्र में मुख्य संसाधन क्या है?",
+      "stem": "तालचेर और इब घाटी के मानचित्र में मुख्य संसाधन क्या है?",
       "options": {
         "Mica": "अभ्रक",
         "Bauxite only": "बॉक्साइट केवल",
@@ -809,7 +809,7 @@ export const GEO_MIN_NATIVE_CP006_V1: Readonly<Record<string, ReviewedGeoQuestio
   "GEO-MIN-001-CP006-Q036": {
     "englishStem": "Which state combines Talcher coal with major iron ore and chromite resources?",
     "hi": {
-      "stem": "तालचर का कोयला, लौह अयस्क और क्रोमाइट किस राज्य में साथ मिलते हैं?",
+      "stem": "तालचेर का कोयला, लौह अयस्क और क्रोमाइट किस राज्य में साथ मिलते हैं?",
       "options": {
         "Odisha": "ओडिशा",
         "Punjab": "पंजाब",
@@ -1089,7 +1089,7 @@ export const GEO_MIN_NATIVE_CP006_V1: Readonly<Record<string, ReviewedGeoQuestio
       "options": {
         "Korba is in Chhattisgarh, while Talcher is in Odisha": "कोरबा छत्तीसगढ़ में और तालचेर ओडिशा में है",
         "Both are in Assam": "दोनों असम में हैं",
-        "Korba is in Odisha and Talcher in Chhattisgarh": "कोरबा है में ओडिशा और तालचर में छत्तीसगढ़",
+        "Korba is in Odisha and Talcher in Chhattisgarh": "कोरबा ओडिशा में और तालचेर छत्तीसगढ़ में है",
         "Both are lignite fields in Tamil Nadu": "दोनों तमिलनाडु के लिग्नाइट क्षेत्र हैं"
       },
       "explanation": "कोरबा छत्तीसगढ़ में और तालचेर ओडिशा में है। दोनों गोंडवाना कोयला क्षेत्र हैं।"
@@ -1099,7 +1099,7 @@ export const GEO_MIN_NATIVE_CP006_V1: Readonly<Record<string, ReviewedGeoQuestio
       "options": {
         "Korba is in Chhattisgarh, while Talcher is in Odisha": "ਕੋਰਬਾ ਛੱਤੀਸਗੜ੍ਹ ਵਿੱਚ ਅਤੇ ਤਾਲਚੇਰ ਓਡੀਸ਼ਾ ਵਿੱਚ ਹੈ",
         "Both are in Assam": "ਦੋਵੇਂ ਅਸਾਮ ਵਿੱਚ ਹਨ",
-        "Korba is in Odisha and Talcher in Chhattisgarh": "ਕੋਰਬਾ ਹੈ ਵਿੱਚ ਓਡੀਸ਼ਾ ਅਤੇ ਤਾਲਚੇਰ ਵਿੱਚ ਛੱਤੀਸਗੜ੍ਹ",
+        "Korba is in Odisha and Talcher in Chhattisgarh": "ਕੋਰਬਾ ਓਡੀਸ਼ਾ ਵਿੱਚ ਅਤੇ ਤਾਲਚੇਰ ਛੱਤੀਸਗੜ੍ਹ ਵਿੱਚ ਹੈ",
         "Both are lignite fields in Tamil Nadu": "ਦੋਵੇਂ ਤਮਿਲਨਾਡੂ ਦੇ ਲਿਗਨਾਈਟ ਖੇਤਰ ਹਨ"
       },
       "explanation": "ਕੋਰਬਾ ਛੱਤੀਸਗੜ੍ਹ ਵਿੱਚ ਅਤੇ ਤਾਲਚੇਰ ਓਡੀਸ਼ਾ ਵਿੱਚ ਹੈ। ਦੋਵੇਂ ਗੋਂਡਵਾਨਾ ਕੋਇਲਾ ਖੇਤਰ ਹਨ।"
