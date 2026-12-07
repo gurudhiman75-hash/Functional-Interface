@@ -6,7 +6,9 @@ import { glossaryLines } from './translation-glossary';
 
 export type HandoffHeadline = { id: string; title: string; url: string; sourceName: string; summary: string };
 
-const MAX_HEADLINES = 250;
+const MAX_HEADLINES = 400;
+/** Stories per writing file: three languages each make a long reply, so big days are split. */
+export const WRITE_BATCH = 12;
 const LANGUAGE_NAME: Record<Translation, string> = { hi: 'Hindi (Devanagari script only)', pa: 'Punjabi (Gurmukhi script only)' };
 
 const crore = 'Write Indian figures the Indian way in Hindi and Punjabi: crore and lakh instead of million (75.6 crore, not 756 million), and keep rupee signs and digits as in English.';
@@ -16,7 +18,7 @@ export function buildPickRequest(date: string, headlines: HandoffHeadline[], cou
   const lines = open.map((item) => JSON.stringify({ id: item.id, headline: item.title, source: item.sourceName, summary: item.summary }));
   return `TASK: Pick the most exam-relevant news for ${date} for Indian government exam preparation (SSC, Banking, Punjab state exams).
 
-Below are news headlines, one JSON object per line. Choose the ${count} that are most likely to be asked in exams. Do NOT write stories yet; only choose.
+Below are news headlines, one JSON object per line. ${count > 0 ? `Choose the ${count} that are most likely to be asked in exams.` : 'Choose every headline that deserves a place in an exam-prep daily brief. There is NO fixed number: a quiet day may have 20, a busy day 50 or more. Include anything likely to be asked; skip routine, repeated and weak items, and never pad the list.'} Do NOT write stories yet; only choose.
 
 PREFER (highest first): Parliament, Constitution, laws, bills and court rulings; Union Cabinet and government schemes; RBI rate decisions and economy figures (GDP, inflation, rates, budget numbers); international summits, treaties and visits; appointments; awards and rankings; reports and indices with figures; science, space and defence; national-level sports results and squads; Punjab state policy and Punjab-related news.
 AVOID: crime or accidents involving individuals, gossip, local civic news, party-political rows and quotes, routine notices (bank-specific directions, auction results, weekly statistics) unless they carry an examinable change.

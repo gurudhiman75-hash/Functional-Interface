@@ -4,7 +4,7 @@ import { Download, Loader2, Upload } from 'lucide-react';
 import { showToast } from '@/components/shared/toast';
 import { Button } from '@/components/ui/button';
 import {
-  buildPickRequest, buildWriteRequest, readHandoff, readPicks, type HandoffHeadline, type HandoffResult, type Picked, type WriteItem,
+  buildPickRequest, buildWriteRequest, readHandoff, readPicks, WRITE_BATCH, type HandoffHeadline, type HandoffResult, type Picked, type WriteItem,
 } from '@/features/current-affairs/ai-handoff';
 import { getSourceText, type Story } from '@/features/current-affairs/quick-desk-api';
 
@@ -38,7 +38,7 @@ function Pick({ label, accept, disabled, onText, children }: { label: string; ac
 export function GeminiHandoff({ date, headlines, added, disabled, onAdd }: {
   date: string; headlines: HandoffHeadline[]; added: ReadonlySet<string>; disabled: boolean; onAdd: (stories: Story[]) => void;
 }) {
-  const [count, setCount] = useState(15);
+  const [count, setCount] = useState(0);
   const [picks, setPicks] = useState<Picked[] | null>(null);
   const [skippedPicks, setSkippedPicks] = useState<string[]>([]);
   const [chosen, setChosen] = useState<Set<string>>(new Set());
@@ -57,8 +57,9 @@ export function GeminiHandoff({ date, headlines, added, disabled, onAdd }: {
     } catch (error) { setPicks(null); fail('Could not read the picks', error); }
   };
 
-  const downloadStories = async () => {
-    const list = (picks ?? []).filter((pick) => chosen.has(pick.id));
+  const downloadStories = async (part: number) => {
+    const all = (picks ?? []).filter((pick) => chosen.has(pick.id));
+    const list = all.slice(part * WRITE_BATCH, (part + 1) * WRITE_BATCH);
     const byId = new Map(headlines.map((item) => [item.id, item]));
     const items: WriteItem[] = [];
     let next = 0;
@@ -77,9 +78,9 @@ export function GeminiHandoff({ date, headlines, added, disabled, onAdd }: {
     };
     await Promise.all([worker(), worker(), worker(), worker()]);
     setPreparing('');
-    save(`stories-for-ai-${date}.txt`, buildWriteRequest(date, list.map((pick) => items.find((item) => item.id === pick.id)!)));
+    save(`stories-for-ai-${date}${all.length > WRITE_BATCH ? `-part${part + 1}` : ''}.txt`, buildWriteRequest(date, list.map((pick) => items.find((item) => item.id === pick.id)!)));
     const unread = items.filter((item) => !item.text).length;
-    showToast.success('Downloaded', unread ? `${unread} articles had no text, so Gemini will write those from the headline only.` : 'Give this file to Gemini, then bring its reply to step 3.');
+    showToast.success('Downloaded', unread ? `${unread} articles had no text, so Gemini will write those from the headline only.` : all.length > WRITE_BATCH ? `Part ${part + 1} of ${Math.ceil(all.length / WRITE_BATCH)}. Give it to Gemini, add its stories in step 3, then download the next part.` : 'Give this file to Gemini, then bring its reply to step 3.');
   };
 
   const readStories = (text: string) => {
@@ -105,7 +106,8 @@ export function GeminiHandoff({ date, headlines, added, disabled, onAdd }: {
       <div className="flex flex-wrap items-center gap-2">
         <Button size="sm" variant="outline" disabled={headlines.length === 0} onClick={() => save(`headlines-for-ai-${date}.txt`, buildPickRequest(date, headlines, count, added))}><Download className="mr-2 h-4 w-4" />Download headlines</Button>
         <select aria-label="How many stories to ask for" className="h-8 rounded-md border bg-background px-2 text-sm" value={count} onChange={(event) => setCount(Number(event.target.value))}>
-          {[10, 15, 20, 30].map((value) => <option key={value} value={value}>Pick {value}</option>)}
+          <option value={0}>Gemini decides how many</option>
+          {[15, 25, 40, 60].map((value) => <option key={value} value={value}>Pick {value}</option>)}
         </select>
         <span className="text-xs text-muted-foreground">Give the file to Gemini. It replies with the stories worth covering.</span>
       </div>
@@ -122,9 +124,13 @@ export function GeminiHandoff({ date, headlines, added, disabled, onAdd }: {
         </li>)}
       </ul>
       {skippedPicks.length > 0 ? <p className="text-xs text-muted-foreground">{skippedPicks.length} entries were left out. {skippedPicks.slice(0, 2).join('; ')}{skippedPicks.length > 2 ? '…' : ''}</p> : null}
-      <Button size="sm" disabled={disabled || chosen.size === 0 || Boolean(preparing)} onClick={() => void downloadStories()}>
-        {preparing ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : <Download className="mr-2 h-4 w-4" />}{preparing || `Download ${chosen.size} stories for Gemini to write`}
-      </Button>
+      {chosen.size > WRITE_BATCH ? <p className="text-xs text-muted-foreground">{chosen.size} stories is a lot for one reply, so the writing is split into files of up to {WRITE_BATCH}. Do one file at a time: Gemini, then step 3, then the next.</p> : null}
+      <div className="flex flex-wrap gap-2">
+        {Array.from({ length: Math.max(1, Math.ceil(chosen.size / WRITE_BATCH)) }, (_, part) => <Button key={part} size="sm" disabled={disabled || chosen.size === 0 || Boolean(preparing)} onClick={() => void downloadStories(part)}>
+          {preparing ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : <Download className="mr-2 h-4 w-4" />}
+          {preparing || (chosen.size > WRITE_BATCH ? `Part ${part + 1} of ${Math.ceil(chosen.size / WRITE_BATCH)} (${Math.min(WRITE_BATCH, chosen.size - part * WRITE_BATCH)} stories)` : `Download ${chosen.size} stories for Gemini to write`)}
+        </Button>)}
+      </div>
     </div> : null}
 
     <div className="space-y-2">

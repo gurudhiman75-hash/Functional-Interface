@@ -130,3 +130,16 @@ describe('picks with a mangled id', () => {
     expect(skipped[0]).toContain('zzz');
   });
 });
+
+describe('pick request without a fixed count', () => {
+  const heads = [{ id: 'h1', title: 'RBI keeps rate', url: 'https://x.test/1', sourceName: 'RBI', summary: '' }];
+  it('lets the AI decide when the count is 0, and names a number otherwise', () => {
+    expect(buildPickRequest('2026-12-07', heads, 0)).toContain('NO fixed number');
+    expect(buildPickRequest('2026-12-07', heads, 0)).not.toMatch(/Choose the \d+/);
+    expect(buildPickRequest('2026-12-07', heads, 25)).toContain('Choose the 25 that');
+  });
+  it('sends more than 250 headlines', () => {
+    const many = Array.from({ length: 330 }, (_, index) => ({ ...heads[0]!, id: `h${index}`, url: `https://x.test/${index}` }));
+    expect(buildPickRequest('2026-12-07', many, 0).split('\n').filter((line) => /^\{"id":"h\d+"/.test(line)).length).toBe(330);
+  });
+});
