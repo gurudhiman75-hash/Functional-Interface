@@ -3,6 +3,7 @@ import { Download, Loader2, Upload } from 'lucide-react';
 
 import { showToast } from '@/components/shared/toast';
 import { Button } from '@/components/ui/button';
+import { checkPictures } from '@/features/current-affairs/picture-check';
 import {
   buildPickRequest, buildWriteRequest, readHandoff, readPicks, WRITE_BATCH, type HandoffHeadline, type HandoffResult, type Picked, type WriteItem,
 } from '@/features/current-affairs/ai-handoff';
@@ -83,9 +84,13 @@ export function GeminiHandoff({ date, headlines, added, disabled, onAdd }: {
     showToast.success('Downloaded', unread ? `${unread} articles had no text, so Gemini will write those from the headline only.` : all.length > WRITE_BATCH ? `Part ${part + 1} of ${Math.ceil(all.length / WRITE_BATCH)}. Give it to Gemini, add its stories in step 3, then download the next part.` : 'Give this file to Gemini, then bring its reply to step 3.');
   };
 
-  const readStories = (text: string) => {
+  const readStories = async (text: string) => {
     try {
       const parsed = readHandoff(text, headlines, added);
+      // Picture links from the AI are checked in this browser; ones that do not load are dropped.
+      const checked = await checkPictures(parsed.stories);
+      parsed.stories = checked.stories;
+      parsed.warnings = [...parsed.warnings, ...checked.warnings];
       setResult(parsed);
       if (parsed.stories.length === 0) showToast.error('Nothing to add', 'No story in the reply matched a headline on this day.');
     } catch (error) { setResult(null); fail('Could not read the reply', error); }
