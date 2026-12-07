@@ -119,6 +119,8 @@ it('reads a quick facts box in every language and warns to check it', () => {
   expect(stories[0]!.profile).toEqual({ name: 'Reserve Bank of India', rows: [{ label: 'Headquarters', value: 'Mumbai' }] });
   expect(stories[0]!.translations.hi!.profile!.rows[0]!.value).toBe('मुंबई');
   expect(warnings.some((warning) => warning.includes('quick facts'))).toBe(true);
+  const headed = readHandoff(JSON.stringify({ stories: [{ id: 'h1', headline: 'RBI', summary: 's', keyPoints: ['a'], quickFacts: { name: 'RBI', rows: [{ label: 'Governor', value: 'A B' }, { label: 'Headquarters', value: 'Mumbai' }] } }] }), heads);
+  expect(headed.warnings.some((warning) => warning.includes('CHECK the current head (Governor: A B)'))).toBe(true);
   expect(readHandoff(JSON.stringify({ stories: [{ id: 'h1', headline: 'x', summary: 's', keyPoints: ['a'], quickFacts: { name: '', rows: [] } }] }), heads).stories[0]!.profile).toBeUndefined();
 });
 
