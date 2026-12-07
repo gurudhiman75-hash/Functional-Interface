@@ -1,3 +1,4 @@
+import { translateRap003Sentence } from "./rap003-line-translations";
 import type { Rap003Explanation, Rap003Parameters, Rap003SolverResult } from "./types";
 
 type Language = "hi" | "pa";
@@ -98,6 +99,26 @@ function conclusion(parameters: Rap003Parameters, solver: Rap003SolverResult, la
   return (language === "hi" ? hi : pa)[d];
 }
 
+/**
+ * Translates each English "sentence + calculation" line into the target language, keeping the calculation.
+ * Returns null as soon as one sentence has no translation, so the caller can use the older wording for that question.
+ */
+function translateSpecificLines(parameters: Rap003Parameters, explanation: Rap003Explanation, language: Language) {
+  const lines: string[] = [];
+  for (const line of explanation.lines) {
+    if (!line.trim()) { lines.push(""); continue; }
+    const [first = "", ...rest] = line.split("\n\n");
+    const hasProse = !first.trim().startsWith("$$");
+    const prose = hasProse ? translateRap003Sentence(first, language, parameters) : "";
+    if (prose === null) { return null; }
+    const mathText = (hasProse ? rest : [first, ...rest]).join("\n\n");
+    const math = extractMath(mathText, parameters).join("\n\n");
+    lines.push([prose, math].filter(Boolean).join("\n\n"));
+  }
+  while (lines.length && !lines[lines.length - 1]) lines.pop();
+  return lines;
+}
+
 export function renderLocalizedRap003Explanation(
   parameters: Rap003Parameters,
   solver: Rap003SolverResult,
@@ -105,6 +126,8 @@ export function renderLocalizedRap003Explanation(
 ): Rap003Explanation {
   if (parameters.language === "en") return explanation;
   const language = parameters.language as Language;
+  const specific = translateSpecificLines(parameters, explanation, language);
+  if (specific) return { ...explanation, lines: specific };
   const narratives = (language === "hi" ? HI : PA)[domain(parameters.canonicalProblemId)];
   const math = [...new Set(explanation.lines.flatMap((line) => extractMath(line, parameters)))].slice(0, 5);
   const lines = [narratives[0], ...math.slice(0, 2), narratives[1], ...math.slice(2), conclusion(parameters, solver, language)];
