@@ -50,8 +50,8 @@ export function renderLocalizedRap002Stem(parameters: Rap002Parameters) {
   if (task === "chainAlignment" || task === "extendedChainAlignment") {
     const relation = has(parameters, "ratioC3") ? chain4(parameters, language) : (hi ? chain3(parameters) : chain3Pa(parameters));
     return hi
-      ? `${relation} हैं। साझा पद बराबर करके मांगा गया संयुक्त अनुपात ज्ञात करें।`
-      : `${relation} ਹਨ। ਸਾਂਝੇ ਪਦ ਬਰਾਬਰ ਕਰਕੇ ਮੰਗਿਆ ਸਾਂਝਾ ਅਨੁਪਾਤ ਲੱਭੋ।`;
+      ? `${relation} हैं। इनका संयुक्त अनुपात ज्ञात करें।`
+      : `${relation} ਹਨ। ਇਨ੍ਹਾਂ ਦਾ ਸੰਯੁਕਤ ਅਨੁਪਾਤ ਲੱਭੋ।`;
   }
 
   if (task === "missingChainRatio") {
@@ -105,21 +105,46 @@ export function renderLocalizedRap002Stem(parameters: Rap002Parameters) {
 
   if (["nestedPartition", "conditionalDistribution", "weightedNestedPartition"].includes(task)) {
     const { branch, sub } = targetPart(parameters);
-    const condition = task === "conditionalDistribution"
-      ? (hi ? ` चुने हिस्से की शर्त ${n(parameters, "thresholdValue")} भी पूरी होती है।` : ` ਚੁਣੇ ਹਿੱਸੇ ਦੀ ਸ਼ਰਤ ${n(parameters, "thresholdValue")} ਵੀ ਪੂਰੀ ਹੁੰਦੀ ਹੈ।`)
-      : "";
+    const ql = String(parameters.questionLanguageId ?? "");
+    const threshold = ql === "RAP-QL-503" || ql === "RAP-QL-504" ? n(parameters, "thresholdValue") : undefined;
+    const exceeds = ql === "RAP-QL-503";
     const weights = task === "weightedNestedPartition"
       ? (hi ? ` C और D के भार ${n(parameters, "weightC")} और ${n(parameters, "weightD")} हैं।` : ` C ਅਤੇ D ਦੇ ਭਾਰ ${n(parameters, "weightC")} ਅਤੇ ${n(parameters, "weightD")} ਹਨ।`)
       : "";
+    const sub1 = `C:D = ${n(parameters, "subRatioC")}:${n(parameters, "subRatioD")}`;
+    const first = hi
+      ? `कुल ${n(parameters, "totalValue")} को A:B = ${n(parameters, "ratioA")}:${n(parameters, "ratioB")} में बांटा गया है।`
+      : `ਕੁੱਲ ${n(parameters, "totalValue")} ਨੂੰ A:B = ${n(parameters, "ratioA")}:${n(parameters, "ratioB")} ਵਿੱਚ ਵੰਡਿਆ ਗਿਆ ਹੈ।`;
+    const second = threshold === undefined
+      ? (hi ? ` ${branch} वाला हिस्सा ${sub1} में बांटा जाता है।` : ` ${branch} ਵਾਲਾ ਹਿੱਸਾ ${sub1} ਵਿੱਚ ਵੰਡਿਆ ਜਾਂਦਾ ਹੈ।`)
+      : (hi
+        ? ` चूंकि ${branch} का हिस्सा ${threshold} ${exceeds ? "से अधिक" : "या उससे अधिक"} है, इसलिए उसे ${sub1} में बांटा जाता है।`
+        : ` ਕਿਉਂਕਿ ${branch} ਦਾ ਹਿੱਸਾ ${threshold} ${exceeds ? "ਤੋਂ ਵੱਧ" : "ਜਾਂ ਉਸ ਤੋਂ ਵੱਧ"} ਹੈ, ਇਸ ਲਈ ਉਸਨੂੰ ${sub1} ਵਿੱਚ ਵੰਡਿਆ ਜਾਂਦਾ ਹੈ।`);
     return hi
-      ? `कुल ${n(parameters, "totalValue")} को A:B = ${n(parameters, "ratioA")}:${n(parameters, "ratioB")} में बांटा गया है। ${branch} वाला हिस्सा C:D = ${n(parameters, "subRatioC")}:${n(parameters, "subRatioD")} में बांटा जाता है।${condition}${weights} ${sub} का मान ज्ञात करें।`
-      : `ਕੁੱਲ ${n(parameters, "totalValue")} ਨੂੰ A:B = ${n(parameters, "ratioA")}:${n(parameters, "ratioB")} ਵਿੱਚ ਵੰਡਿਆ ਗਿਆ ਹੈ। ${branch} ਵਾਲਾ ਹਿੱਸਾ C:D = ${n(parameters, "subRatioC")}:${n(parameters, "subRatioD")} ਵਿੱਚ ਵੰਡਿਆ ਜਾਂਦਾ ਹੈ।${condition}${weights} ${sub} ਦਾ ਮੁੱਲ ਲੱਭੋ।`;
+      ? `${first}${second}${weights} ${sub} का मान ज्ञात करें।`
+      : `${first}${second}${weights} ${sub} ਦਾ ਮੁੱਲ ਲੱਭੋ।`;
   }
 
   if (task === "inverseChainWork" || task === "inverseChainSpeed") {
-    const relation = has(parameters, "ratioA1") ? (hi ? chain3(parameters) : chain3Pa(parameters)) : `A:B = ${n(parameters, "ratioA")}:${n(parameters, "ratioB")}`;
+    const work = task === "inverseChainWork";
+    if (has(parameters, "ratioA1")) {
+      const knownIsA = has(parameters, "valueA");
+      const known = knownIsA ? "A" : "C";
+      const target = knownIsA ? "C" : "A";
+      const value = knownIsA ? n(parameters, "valueA") : n(parameters, "valueC");
+      const r = `A:B = ${n(parameters, "ratioA1")}:${n(parameters, "ratioB1")} ${hi ? "और" : "ਅਤੇ"} B:C = ${n(parameters, "ratioB2")}:${n(parameters, "ratioC2")}`;
+      if (hi) {
+        return work
+          ? `A, B और C में कामगारों की संख्या का अनुपात ${r} है। यदि ${known} एक निश्चित काम को ${value} दिनों में पूरा करता है, तो ${target} उसे कितने दिनों में पूरा करेगा?`
+          : `A, B और C की गति का अनुपात ${r} है। यदि ${known} एक निश्चित दूरी को ${value} घंटों में तय करता है, तो ${target} उसे कितने घंटों में तय करेगा?`;
+      }
+      return work
+        ? `A, B ਅਤੇ C ਵਿੱਚ ਮਜ਼ਦੂਰਾਂ ਦੀ ਗਿਣਤੀ ਦਾ ਅਨੁਪਾਤ ${r} ਹੈ। ਜੇ ${known} ਇੱਕ ਨਿਸ਼ਚਿਤ ਕੰਮ ਨੂੰ ${value} ਦਿਨਾਂ ਵਿੱਚ ਪੂਰਾ ਕਰਦਾ ਹੈ, ਤਾਂ ${target} ਉਸਨੂੰ ਕਿੰਨੇ ਦਿਨਾਂ ਵਿੱਚ ਪੂਰਾ ਕਰੇਗਾ?`
+        : `A, B ਅਤੇ C ਦੀ ਗਤੀ ਦਾ ਅਨੁਪਾਤ ${r} ਹੈ। ਜੇ ${known} ਇੱਕ ਨਿਸ਼ਚਿਤ ਦੂਰੀ ਨੂੰ ${value} ਘੰਟਿਆਂ ਵਿੱਚ ਤੈਅ ਕਰਦਾ ਹੈ, ਤਾਂ ${target} ਉਸਨੂੰ ਕਿੰਨੇ ਘੰਟਿਆਂ ਵਿੱਚ ਤੈਅ ਕਰੇਗਾ?`;
+    }
+    const relation = `A:B = ${n(parameters, "ratioA")}:${n(parameters, "ratioB")}`;
     const known = has(parameters, "valueA") ? `A = ${n(parameters, "valueA")}` : `C = ${n(parameters, "valueC")}`;
-    return hi ? `${relation} है और ${known} है। उल्टे अनुपात से मांगा गया समय ज्ञात करें।` : `${relation} ਹੈ ਅਤੇ ${known} ਹੈ। ਉਲਟ ਅਨੁਪਾਤ ਨਾਲ ਮੰਗਿਆ ਸਮਾਂ ਲੱਭੋ।`;
+    return hi ? `${relation} है और ${known} है। उल्टे अनुपात से समय ज्ञात करें।` : `${relation} ਹੈ ਅਤੇ ${known} ਹੈ। ਉਲਟ ਅਨੁਪਾਤ ਨਾਲ ਸਮਾਂ ਲੱਭੋ।`;
   }
 
   if (task === "combinedInverseChain") {
@@ -135,8 +160,19 @@ export function renderLocalizedRap002Stem(parameters: Rap002Parameters) {
   }
 
   if (task === "chainOrdering" || task === "chainInequality") {
-    const relation = has(parameters, "ratioC3") ? chain4(parameters, language) : (hi ? chain3(parameters) : chain3Pa(parameters));
-    return hi ? `${relation} हैं। अनुपात बराबर करके राशियों की सही तुलना करें।` : `${relation} ਹਨ। ਅਨੁਪਾਤ ਬਰਾਬਰ ਕਰਕੇ ਰਾਸ਼ੀਆਂ ਦੀ ਸਹੀ ਤੁਲਨਾ ਕਰੋ।`;
+    const four = has(parameters, "ratioC3");
+    const relation = four ? chain4(parameters, language) : (hi ? chain3(parameters) : chain3Pa(parameters));
+    if (task === "chainOrdering") {
+      const names = four ? "A, B, C और D" : "A, B और C";
+      const namesPa = four ? "A, B, C ਅਤੇ D" : "A, B ਅਤੇ C";
+      return hi
+        ? `${relation} हैं। ${names} को बड़े से छोटे क्रम में लिखिए।`
+        : `${relation} ਹਨ। ${namesPa} ਨੂੰ ਵੱਡੇ ਤੋਂ ਛੋਟੇ ਕ੍ਰਮ ਵਿੱਚ ਲਿਖੋ।`;
+    }
+    const pair = four && String(parameters.questionLanguageId ?? "") === "RAP-QL-704" ? ["B", "D"] : ["A", "C"];
+    return hi
+      ? `${relation} हैं। ${pair[0]} और ${pair[1]} में से कौन बड़ा है?`
+      : `${relation} ਹਨ। ${pair[0]} ਅਤੇ ${pair[1]} ਵਿੱਚੋਂ ਕਿਹੜਾ ਵੱਡਾ ਹੈ?`;
   }
 
   if (task === "chainEquivalence") {
@@ -144,8 +180,11 @@ export function renderLocalizedRap002Stem(parameters: Rap002Parameters) {
       return hi ? `जांचें कि ${n(parameters, "ratioA")}:${n(parameters, "ratioB")} और ${n(parameters, "equivalentA")}:${n(parameters, "equivalentB")} बराबर अनुपात हैं या नहीं।` : `ਜਾਂਚੋ ਕਿ ${n(parameters, "ratioA")}:${n(parameters, "ratioB")} ਅਤੇ ${n(parameters, "equivalentA")}:${n(parameters, "equivalentB")} ਬਰਾਬਰ ਅਨੁਪਾਤ ਹਨ ਜਾਂ ਨਹੀਂ।`;
     }
     const relation = hi ? chain3(parameters) : chain3Pa(parameters);
-    return hi ? `${relation} हैं। दिए गए अंतिम अनुपात की सत्यता जांचें।` : `${relation} ਹਨ। ਦਿੱਤੇ ਅੰਤਿਮ ਅਨੁਪਾਤ ਦੀ ਸਹੀਤਾ ਜਾਂਚੋ।`;
+    const ea = n(parameters, "endpointA"), ec = n(parameters, "endpointC");
+    return hi
+      ? `${relation} हैं। जांचें कि A:C और ${ea}:${ec} समतुल्य अनुपात हैं या नहीं।`
+      : `${relation} ਹਨ। ਜਾਂਚੋ ਕਿ A:C ਅਤੇ ${ea}:${ec} ਸਮਤੁੱਲ ਅਨੁਪਾਤ ਹਨ ਜਾਂ ਨਹੀਂ।`;
   }
 
-  return hi ? "दिए गए अनुपातों से मांगा गया मान ज्ञात करें।" : "ਦਿੱਤੇ ਅਨੁਪਾਤਾਂ ਤੋਂ ਮੰਗਿਆ ਮੁੱਲ ਲੱਭੋ।";
+  return hi ? "दिए गए अनुपातों से अभीष्ट मान ज्ञात करें।" : "ਦਿੱਤੇ ਅਨੁਪਾਤਾਂ ਤੋਂ ਲੋੜੀਂਦਾ ਮੁੱਲ ਲੱਭੋ।";
 }

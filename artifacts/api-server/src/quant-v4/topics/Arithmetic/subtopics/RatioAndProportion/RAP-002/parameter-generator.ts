@@ -80,13 +80,19 @@ function scenarioEntitySet(kind: keyof typeof SCENARIO_POOLS, seed: string) {
   return pick([...SCENARIO_POOLS[kind]], `${seed}:scenario:${kind}`);
 }
 
+/** Exam ratios are given in lowest terms and never as equal parts (33:33 reads as a typo, not a problem). */
+function tidyRatio(first: number, second: number): [number, number] {
+  const gcdOf = (x: number, y: number): number => (y === 0 ? x : gcdOf(y, x % y));
+  let a = first, b = second;
+  if (a === b) b += 1 + (a % 3);
+  const d = gcdOf(a, b);
+  return [a / d, b / d];
+}
+
 function baseChainVariables(seed: string, difficulty: Rap002DifficultyBand, entities = scenarioEntitySet("neutral", seed)): Rap002Variables {
-  const ratioA1 = ratioTerm(difficulty, `${seed}:a1`);
-  const ratioB1 = ratioTerm(difficulty, `${seed}:b1`);
-  const ratioB2 = ratioTerm(difficulty, `${seed}:b2`);
-  const ratioC2 = ratioTerm(difficulty, `${seed}:c2`);
-  const ratioC3 = ratioTerm(difficulty, `${seed}:c3`);
-  const ratioD3 = ratioTerm(difficulty, `${seed}:d3`);
+  const [ratioA1, ratioB1] = tidyRatio(ratioTerm(difficulty, `${seed}:a1`), ratioTerm(difficulty, `${seed}:b1`));
+  const [ratioB2, ratioC2] = tidyRatio(ratioTerm(difficulty, `${seed}:b2`), ratioTerm(difficulty, `${seed}:c2`));
+  const [ratioC3, ratioD3] = tidyRatio(ratioTerm(difficulty, `${seed}:c3`), ratioTerm(difficulty, `${seed}:d3`));
 
   return {
     personA: entities[0]!,

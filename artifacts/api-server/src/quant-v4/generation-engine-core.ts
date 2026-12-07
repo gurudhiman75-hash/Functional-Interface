@@ -1,3 +1,4 @@
+import { polishRapPreview } from "./topics/Arithmetic/subtopics/RatioAndProportion/rap-logic-localization";
 import { unescapePercentInProse } from "./common/explanation-engine";
 import { pctNativeReviewLifecycle, withPctNativeReviewContract } from "./topics/Arithmetic/subtopics/Percentage/native-review-contract";
 import { buildPctMistakeOptions } from "./topics/Arithmetic/subtopics/Percentage/pct-distractors";
@@ -1019,7 +1020,7 @@ export function toQuestionStudioPreview(
   });
   const options = optionResult.options;
   const correct = optionResult.correct;
-  return polishPctPreview({
+  return polishRapPreview(polishPctPreview({
     text: polishGeneratedEnglishText(pkg.stem),
     options: options.map((option) =>
       polishGeneratedEnglishText(toPlainTextOption(option)),
@@ -1097,7 +1098,7 @@ export function toQuestionStudioPreview(
       semanticMetadata: pkg.traceability,
       validatorReports: pkg.validation,
     },
-  }, pkg.archetypeId, language);
+  }, pkg.archetypeId, language), pkg.archetypeId, language);
 }
 
 /**
