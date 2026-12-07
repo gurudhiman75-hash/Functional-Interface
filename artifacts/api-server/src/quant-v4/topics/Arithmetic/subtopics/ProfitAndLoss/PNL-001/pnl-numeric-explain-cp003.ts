@@ -106,7 +106,7 @@ const multipleLots: Composer = (i) => {
     const c = parseCost(r[1]), s = parseSoldAt(r[2]);
     if (!c || s === null) return null;
     cost += c[0] * c[1]; sell += c[0] * s;
-    lines.push(math(`\\text{${String(r[0]).replace(/[^A-Za-z0-9 ]/g, "")}}:\\ ${m(c[0])}\\times${m(c[1])}=${m(c[0] * c[1])},\\quad ${m(c[0])}\\times${m(s)}=${m(c[0] * s)}`));
+    lines.push(math(`\\text{${String(r[0]).replace(/[^A-Za-z0-9 ]/g, "").replace(/^Lot\b/, l === "hi" ? "लॉट" : l === "pa" ? "ਲਾਟ" : "Lot")}}:\\ ${m(c[0])}\\times${m(c[1])}=${m(c[0] * c[1])},\\quad ${m(c[0])}\\times${m(s)}=${m(c[0] * s)}`));
   }
   const tail = totalsToResult(l, cost, sell, i.answer, i.qlId);
   if (!tail) return null;
