@@ -51,7 +51,8 @@ RULES
 6. Hindi uses only Devanagari script and Punjabi only Gurmukhi script. No English words in brackets. Keep names, numbers and dates the same as English. ${crore}
 7. Use these preferred terms. If you are not sure of a Hindi or Punjabi term, write the English word in that script instead of inventing a word:
 ${glossaryLines()}
-8. "pictureIdea": the exact proper name of the ONE real, photographable subject of the story: an institution or building ("Reserve Bank of India headquarters Mumbai"), a named place ("Kovalam Vizhinjam port"), a named person who holds office, a named ship, aircraft, satellite or monument. 2-5 words. Do NOT use events, topics, agreements, reports or concepts ("rate cut", "trade deal", "inflation"), and do not describe a scene. If the story has no such subject, use "". An empty idea is better than a loose one. Never give web addresses.
+8. "pictureIdea": the exact proper name of the ONE real, photographable subject of the story: an institution or building ("Reserve Bank of India headquarters Mumbai"), a named place ("Kovalam Vizhinjam port"), a named person who holds office, a named ship, aircraft, satellite or monument. 2-5 words. Do NOT use events, topics, agreements, reports or concepts ("rate cut", "trade deal", "inflation"), and do not describe a scene. If the story has no such subject, use "". An empty idea is better than a loose one.
+8b. "pictureUrl": a direct https link to ONE image file (ending .jpg, .jpeg, .png or .webp) of that subject, only from a place where you are confident the exact file exists: Wikimedia Commons (upload.wikimedia.org), or an official site such as pib.gov.in, rbi.org.in, isro.gov.in, a ministry or the institution itself. If you are not sure the exact file exists, use "". NEVER invent or guess a link: a wrong link is worse than none, and the panel checks every link and drops the ones that do not load. "pictureCredit": the site or photographer name, for example "Wikimedia Commons" or "PIB".
 9. "quickFacts": only when the story is mainly about ONE institution, organisation, body or country, give a small fact box about it: {"name":"","rows":[{"label":"","value":""}]} with 3-6 rows. Institutions: Headquarters, Established, Type, Head. Countries: Capital, Currency, Head of state or government. Use only well-established static facts (headquarters, capital, currency, year founded). Give a current head (Governor, Chairman, President, Prime Minister) ONLY if the article text names them; otherwise leave that row out. Use {"name":"","rows":[]} when no single entity fits. Never guess.
 
 STORY FORMAT (plain text, no markdown):
@@ -63,12 +64,13 @@ STORY FORMAT (plain text, no markdown):
 - "revision": one short revision line, or ""
 - "categories": up to 3 keys from: ${TAGS.map((tag) => tag.key).join(', ')}
 - "pictureIdea": see rule 8
+- "pictureUrl" and "pictureCredit": see rule 8b
 - "quickFacts": see rule 9 (also give it in "hi" and "pa", in their script, with the same rows in the same order)
 - "mcqs": each has "question", "options" (exactly 4), "answer" (0-3) and "explanation"
 - "hi" and "pa": the same fields (headline, summary, keyPoints, background, whyItMatters, revision, mcqs), with the same number of questions and the same option order as English
 
 REPLY FORMAT: one JSON object only, in a code block, and if you can also offer it as a downloadable file named stories-${date}.json:
-{"stories":[{"id":"<id from the list>","headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","categories":[""],"pictureIdea":"","quickFacts":{"name":"","rows":[{"label":"","value":""}]},"mcqs":[{"question":"","options":["","","",""],"answer":0,"explanation":""}],"hi":{"headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","quickFacts":{"name":"","rows":[]},"mcqs":[]},"pa":{"headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","quickFacts":{"name":"","rows":[]},"mcqs":[]}}]}
+{"stories":[{"id":"<id from the list>","headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","categories":[""],"pictureIdea":"","pictureUrl":"","pictureCredit":"","quickFacts":{"name":"","rows":[{"label":"","value":""}]},"mcqs":[{"question":"","options":["","","",""],"answer":0,"explanation":""}],"hi":{"headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","quickFacts":{"name":"","rows":[]},"mcqs":[]},"pa":{"headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","quickFacts":{"name":"","rows":[]},"mcqs":[]}}]}
 
 STORIES (${items.length}):
 ${stories.join('\n')}
@@ -227,7 +229,10 @@ export function readHandoff(text: string, headlines: HandoffHeadline[], existing
     if (text.profile) notes.push('quick facts box added from the AI’s own knowledge, so check the headquarters, head and dates');
     const categories = asList(item.categories).filter((key) => keys.has(key)).slice(0, 4);
     const idea = asText(item.pictureIdea).slice(0, 80);
-    stories.push(emptyStory({ ...text, url: source.url, sourceName: source.sourceName, categories, translations, ...(idea ? { editorNote: `Picture idea: ${idea}` } : {}) }));
+    const pictureUrl = asText(item.pictureUrl);
+    const image = /^https:\/\/[^\s"]+\.(?:jpe?g|png|webp)(?:\?[^\s"]*)?$/i.test(pictureUrl)
+      ? { url: pictureUrl, caption: idea, credit: asText(item.pictureCredit).slice(0, 80) } : undefined;
+    stories.push(emptyStory({ ...text, url: source.url, sourceName: source.sourceName, categories, translations, ...(idea ? { editorNote: `Picture idea: ${idea}` } : {}), ...(image ? { image } : {}) }));
     for (const note of [...new Set(notes)]) warnings.push(`${text.title.slice(0, 60)}: ${note}`);
   });
   return { stories, skipped, warnings };

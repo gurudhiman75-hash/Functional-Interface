@@ -143,3 +143,17 @@ describe('pick request without a fixed count', () => {
     expect(buildPickRequest('2026-12-07', many, 0).split('\n').filter((line) => /^\{"id":"h\d+"/.test(line)).length).toBe(330);
   });
 });
+
+describe('picture links from the AI', () => {
+  const heads = [{ id: 'h1', title: 'RBI keeps rate', url: 'https://x.test/1', sourceName: 'RBI', summary: '' }];
+  const read = (extra: object) => readHandoff(JSON.stringify({ stories: [{ id: 'h1', headline: 'RBI', summary: 's', keyPoints: ['a'], pictureIdea: 'RBI headquarters Mumbai', ...extra }] }), heads).stories[0]!;
+  it('fills the picture from a direct https image link', () => {
+    expect(read({ pictureUrl: 'https://upload.wikimedia.org/a/ab/RBI.jpg', pictureCredit: 'Wikimedia Commons' }).image)
+      .toEqual({ url: 'https://upload.wikimedia.org/a/ab/RBI.jpg', caption: 'RBI headquarters Mumbai', credit: 'Wikimedia Commons' });
+  });
+  it('ignores links that are not https image files', () => {
+    expect(read({ pictureUrl: 'http://x.test/a.jpg' }).image).toBeUndefined();
+    expect(read({ pictureUrl: 'https://x.test/page.html' }).image).toBeUndefined();
+    expect(read({ pictureUrl: '' }).image).toBeUndefined();
+  });
+});
