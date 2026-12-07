@@ -70,8 +70,11 @@ const pctAnswer = (p: number, profit: boolean): Tri => ({
 const moneyAnswer = (x: number): Tri => ({ en: rs(x), hi: rs(x), pa: rs(x) });
 const perLang = <T>(f: (l: Lang) => T): Record<Lang, T> => ({ en: f("en"), hi: f("hi"), pa: f("pa") });
 
-const ARTICLES = T3("articles", "वस्तुओं", "ਵਸਤਾਂ");
-const ARTICLES_NOM = T3("articles", "वस्तुएँ", "ਵਸਤਾਂ");
+const ARTICLES = T3("articles", "वस्तुओं", "ਵਸਤੂਆਂ");
+/** "1 वस्तु" / "1 ਵਸਤੂ" for a count of one, plural otherwise. */
+const artN = (n: number, l: "hi" | "pa"): string =>
+  n === 1 ? (l === "hi" ? "1 वस्तु" : "1 ਵਸਤੂ") : `${n} ${ARTICLES[l]}`;
+const ARTICLES_NOM = T3("articles", "वस्तुएँ", "ਵਸਤੂਆਂ");
 const GOODS = [
   T3("shirt", "कमीज़", "ਕਮੀਜ਼"),
   T3("television", "टेलीविज़न", "ਟੈਲੀਵਿਜ਼ਨ"),
@@ -164,7 +167,7 @@ function equalityLines(x: number, y: number): Record<Lang, string[]> {
     pa: [
       `ਦੋਵਾਂ ਸਮੂਹਾਂ ਦਾ ਮੁੱਲ ਬਰਾਬਰ ਹੈ, ਇਸ ਲਈ ਉਸ ਸਾਂਝੇ ਮੁੱਲ ਨੂੰ ${rs(L)} ਮੰਨ ਲਓ।`,
       math(`\\frac{${L}}{${x}}=${y},\\qquad \\frac{${L}}{${y}}=${x}`),
-      `ਇਸ ਲਈ ਇੱਕ ਵਸਤ ਦਾ ਖਰੀਦ ਮੁੱਲ ${rs(y)} ਅਤੇ ਵਿਕਰੀ ਮੁੱਲ ${rs(x)} ਹੈ।`,
+      `ਇਸ ਲਈ ਇੱਕ ਵਸਤੂ ਦਾ ਖਰੀਦ ਮੁੱਲ ${rs(y)} ਅਤੇ ਵਿਕਰੀ ਮੁੱਲ ${rs(x)} ਹੈ।`,
       profit
         ? `ਵਿਕਰੀ ਮੁੱਲ ਵੱਧ ਹੈ, ਇਸ ਲਈ ${rs(y)} ਦੀ ਲਾਗਤ 'ਤੇ ${rs(diff)} ਦਾ ਲਾਭ ਹੈ।`
         : `ਵਿਕਰੀ ਮੁੱਲ ਘੱਟ ਹੈ, ਇਸ ਲਈ ${rs(y)} ਦੀ ਲਾਗਤ 'ਤੇ ${rs(diff)} ਦੀ ਹਾਨੀ ਹੈ।`,
@@ -222,16 +225,16 @@ function ql003(rng: Rng): Pnl002Case {
   const p = (n / m) * 100;
   const lead: Record<Lang, string> = {
     en: `The gain on ${x} articles equals the selling price of ${n} articles. So the cost of ${x} articles equals the selling price of the other ${m} articles.`,
-    hi: `${x} ${ARTICLES.hi} पर लाभ ${n} ${ARTICLES.hi} के विक्रय मूल्य के बराबर है। इसलिए ${x} ${ARTICLES.hi} का क्रय मूल्य शेष ${m} ${ARTICLES.hi} के विक्रय मूल्य के बराबर है।`,
-    pa: `${x} ${ARTICLES.pa} 'ਤੇ ਲਾਭ ${n} ${ARTICLES.pa} ਦੇ ਵਿਕਰੀ ਮੁੱਲ ਦੇ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ${x} ${ARTICLES.pa} ਦਾ ਖਰੀਦ ਮੁੱਲ ਬਾਕੀ ${m} ${ARTICLES.pa} ਦੇ ਵਿਕਰੀ ਮੁੱਲ ਦੇ ਬਰਾਬਰ ਹੈ।`,
+    hi: `${x} ${ARTICLES.hi} पर लाभ ${artN(n, "hi")} के विक्रय मूल्य के बराबर है। इसलिए ${x} ${ARTICLES.hi} का क्रय मूल्य शेष ${m} ${ARTICLES.hi} के विक्रय मूल्य के बराबर है।`,
+    pa: `${x} ${ARTICLES.pa} 'ਤੇ ਲਾਭ ${artN(n, "pa")} ਦੇ ਵਿਕਰੀ ਮੁੱਲ ਦੇ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ${x} ${ARTICLES.pa} ਦਾ ਖਰੀਦ ਮੁੱਲ ਬਾਕੀ ${m} ${ARTICLES.pa} ਦੇ ਵਿਕਰੀ ਮੁੱਲ ਦੇ ਬਰਾਬਰ ਹੈ।`,
   };
   const body = equalityLines(x, m);
   return {
     qlId: "PNL2-QL-003", cpId: "PNL2-CP-001", taskKind: "ARTICLE_GAIN_EQUALS_SP_OF_ARTICLES_TO_RATE",
     stem: T3(
       `By selling ${x} articles, a shopkeeper gains an amount equal to the selling price of ${n} articles. Find the gain percentage.`,
-      `${x} ${ARTICLES_NOM.hi} बेचने पर एक दुकानदार को ${n} ${ARTICLES.hi} के विक्रय मूल्य के बराबर लाभ होता है। लाभ प्रतिशत ज्ञात कीजिए।`,
-      `${x} ${ARTICLES_NOM.pa} ਵੇਚਣ 'ਤੇ ਇੱਕ ਦੁਕਾਨਦਾਰ ਨੂੰ ${n} ${ARTICLES.pa} ਦੇ ਵਿਕਰੀ ਮੁੱਲ ਦੇ ਬਰਾਬਰ ਲਾਭ ਹੁੰਦਾ ਹੈ। ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।`,
+      `${x} ${ARTICLES_NOM.hi} बेचने पर एक दुकानदार को ${artN(n, "hi")} के विक्रय मूल्य के बराबर लाभ होता है। लाभ प्रतिशत ज्ञात कीजिए।`,
+      `${x} ${ARTICLES_NOM.pa} ਵੇਚਣ 'ਤੇ ਇੱਕ ਦੁਕਾਨਦਾਰ ਨੂੰ ${artN(n, "pa")} ਦੇ ਵਿਕਰੀ ਮੁੱਲ ਦੇ ਬਰਾਬਰ ਲਾਭ ਹੁੰਦਾ ਹੈ। ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।`,
     ),
     answer: pctAnswer(p, true),
     distractors: percentWrongs(p, true, [(n / x) * 100, n]),
@@ -248,16 +251,16 @@ function ql004(rng: Rng): Pnl002Case {
   const p = (n / M) * 100;
   const lead: Record<Lang, string> = {
     en: `The loss on ${x} articles equals the selling price of ${n} articles. So the cost of ${x} articles equals the selling price of ${x} + ${n} = ${M} articles.`,
-    hi: `${x} ${ARTICLES.hi} पर हानि ${n} ${ARTICLES.hi} के विक्रय मूल्य के बराबर है। इसलिए ${x} ${ARTICLES.hi} का क्रय मूल्य ${x} + ${n} = ${M} ${ARTICLES.hi} के विक्रय मूल्य के बराबर है।`,
-    pa: `${x} ${ARTICLES.pa} 'ਤੇ ਹਾਨੀ ${n} ${ARTICLES.pa} ਦੇ ਵਿਕਰੀ ਮੁੱਲ ਦੇ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ${x} ${ARTICLES.pa} ਦਾ ਖਰੀਦ ਮੁੱਲ ${x} + ${n} = ${M} ${ARTICLES.pa} ਦੇ ਵਿਕਰੀ ਮੁੱਲ ਦੇ ਬਰਾਬਰ ਹੈ।`,
+    hi: `${x} ${ARTICLES.hi} पर हानि ${artN(n, "hi")} के विक्रय मूल्य के बराबर है। इसलिए ${x} ${ARTICLES.hi} का क्रय मूल्य ${x} + ${n} = ${M} ${ARTICLES.hi} के विक्रय मूल्य के बराबर है।`,
+    pa: `${x} ${ARTICLES.pa} 'ਤੇ ਹਾਨੀ ${artN(n, "pa")} ਦੇ ਵਿਕਰੀ ਮੁੱਲ ਦੇ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ${x} ${ARTICLES.pa} ਦਾ ਖਰੀਦ ਮੁੱਲ ${x} + ${n} = ${M} ${ARTICLES.pa} ਦੇ ਵਿਕਰੀ ਮੁੱਲ ਦੇ ਬਰਾਬਰ ਹੈ।`,
   };
   const body = equalityLines(x, M);
   return {
     qlId: "PNL2-QL-004", cpId: "PNL2-CP-001", taskKind: "ARTICLE_LOSS_EQUALS_SP_OF_ARTICLES_TO_RATE",
     stem: T3(
       `By selling ${x} articles, a trader suffers a loss equal to the selling price of ${n} articles. Find the loss percentage.`,
-      `${x} ${ARTICLES_NOM.hi} बेचने पर एक व्यापारी को ${n} ${ARTICLES.hi} के विक्रय मूल्य के बराबर हानि होती है। हानि प्रतिशत ज्ञात कीजिए।`,
-      `${x} ${ARTICLES_NOM.pa} ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਪਾਰੀ ਨੂੰ ${n} ${ARTICLES.pa} ਦੇ ਵਿਕਰੀ ਮੁੱਲ ਦੇ ਬਰਾਬਰ ਹਾਨੀ ਹੁੰਦੀ ਹੈ। ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।`,
+      `${x} ${ARTICLES_NOM.hi} बेचने पर एक व्यापारी को ${artN(n, "hi")} के विक्रय मूल्य के बराबर हानि होती है। हानि प्रतिशत ज्ञात कीजिए।`,
+      `${x} ${ARTICLES_NOM.pa} ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਪਾਰੀ ਨੂੰ ${artN(n, "pa")} ਦੇ ਵਿਕਰੀ ਮੁੱਲ ਦੇ ਬਰਾਬਰ ਹਾਨੀ ਹੁੰਦੀ ਹੈ। ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।`,
     ),
     answer: pctAnswer(p, false),
     distractors: percentWrongs(p, false, [(n / x) * 100, n]),
@@ -461,7 +464,7 @@ function ql012(rng: Rng): Pnl002Case {
     answer: pctAnswer(p, profit),
     distractors: percentWrongs(p, profit, [(diff / s) * 100, diff]),
     explanation: perLang((l) => [
-      l === "en" ? `Find the price of one piece on each side.` : l === "hi" ? `दोनों ओर एक नग का मूल्य निकालें।` : `ਦੋਵਾਂ ਪਾਸਿਆਂ ਇੱਕ ਨਗ ਦਾ ਮੁੱਲ ਕੱਢੋ।`,
+      l === "en" ? `Find the price of one piece on each side.` : l === "hi" ? `दोनों ओर एक नग का मूल्य निकालें।` : `ਦੋਵੇਂ ਪਾਸੇ ਇੱਕ ਨਗ ਦਾ ਮੁੱਲ ਕੱਢੋ।`,
       math(`\\frac{${R1}}{${x}}=${c}\\ (${l === "en" ? "cost" : l === "hi" ? "क्रय" : "ਖਰੀਦ"}),\\qquad \\frac{${R2}}{${y}}=${s}\\ (${l === "en" ? "selling" : l === "hi" ? "विक्रय" : "ਵਿਕਰੀ"})`),
       l === "en" ? `So the ${dirWord(l, profit)} on one piece is ${rs(diff)} on a cost of ${rs(c)}.` : l === "hi" ? `अतः एक नग पर ${rs(c)} की लागत पर ${rs(diff)} का ${dirWord(l, profit)} है।` : `ਇਸ ਲਈ ਇੱਕ ਨਗ 'ਤੇ ${rs(c)} ਦੀ ਲਾਗਤ 'ਤੇ ${rs(diff)} ਦਾ ${dirWord(l, profit)} ਹੈ।`,
       math(`\\frac{${diff}}{${c}}\\times100=${g(p)}\\%`),
