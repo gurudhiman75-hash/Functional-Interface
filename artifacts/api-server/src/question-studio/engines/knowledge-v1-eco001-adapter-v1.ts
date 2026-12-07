@@ -26,8 +26,31 @@ const locales: Readonly<Record<EcoLocaleV1, string>> = Object.freeze({
   pa: "pa-IN",
 });
 
+/**
+ * ECO-CP-019 and ECO-CP-020 were authored with the correct option first, so 86 of 88 answers were "A".
+ * The rotation depends only on the question's order inside its CP, so English, Hindi and Punjabi get the
+ * identical permutation and the frozen cross-language correctIndex parity is preserved.
+ */
+const ROTATED_CP_IDS: ReadonlySet<string> = new Set(["ECO-CP-019", "ECO-CP-020"]);
+
+function rotateCorrectPositions(
+  questions: readonly EcoLocalizedQuestionV1[],
+): readonly EcoLocalizedQuestionV1[] {
+  const seen = new Map<string, number>();
+  return questions.map((question) => {
+    if (!ROTATED_CP_IDS.has(question.cpId)) return question;
+    const order = seen.get(question.cpId) ?? 0;
+    seen.set(question.cpId, order + 1);
+    const target = (order + (question.cpId === "ECO-CP-020" ? 2 : 0)) % 4;
+    const options = [...question.options];
+    const [correct] = options.splice(question.correctIndex, 1);
+    options.splice(target, 0, correct!);
+    return { ...question, options, correctIndex: target };
+  });
+}
+
 function materialize(locale: EcoLocaleV1): readonly EcoLocalizedQuestionV1[] {
-  return Object.freeze(generateEcoCp001Cp028LocalizedReviewV1(locale));
+  return Object.freeze(rotateCorrectPositions(generateEcoCp001Cp028LocalizedReviewV1(locale)));
 }
 
 const corpusByLanguage: Readonly<Record<EcoLocaleV1, readonly EcoLocalizedQuestionV1[]>> =
