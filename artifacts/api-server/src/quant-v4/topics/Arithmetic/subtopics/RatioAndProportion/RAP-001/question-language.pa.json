@@ -154,15 +154,15 @@
   "RAP-CP-002": {
     "families": {
       "RAP-QL-008": {
-        "template": "Rs. {totalAmount} ਨੂੰ {personA}, {personB} ਅਤੇ {personC} ਵਿੱਚ {ratioA}:{ratioB}:{ratioC} ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਵੰਡਿਆ ਜਾਂਦਾ ਹੈ। {personA} ਨੂੰ {personC} ਨਾਲੋਂ ਕਿੰਨੇ ਰੁਪਏ ਵੱਧ ਮਿਲਦੇ ਹਨ।",
+        "template": "₹{totalAmount} ਨੂੰ {personA}, {personB} ਅਤੇ {personC} ਵਿੱਚ {ratioA}:{ratioB}:{ratioC} ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਵੰਡਿਆ ਜਾਂਦਾ ਹੈ। {personA} ਨੂੰ {personC} ਨਾਲੋਂ ਕਿੰਨੇ ਰੁਪਏ ਵੱਧ ਮਿਲਦੇ ਹਨ।",
         "difficulty": "Medium"
       },
       "RAP-QL-009": {
-        "template": "{personA}, {personB} ਅਤੇ {personC} ਦੇ ਹਿੱਸੇ {ratioA}:{ratioB}:{ratioC} ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਹਨ। ਜੇ {personA} ਨੂੰ {personC} ਨਾਲੋਂ Rs. {shareDifference} ਵੱਧ ਮਿਲਦੇ ਹਨ, ਤਾਂ ਕੁੱਲ ਕਿੰਨੀ ਰਕਮ ਵੰਡੀ ਗਈ ਸੀ।",
+        "template": "{personA}, {personB} ਅਤੇ {personC} ਦੇ ਹਿੱਸੇ {ratioA}:{ratioB}:{ratioC} ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਹਨ। ਜੇ {personA} ਨੂੰ {personC} ਨਾਲੋਂ ₹{shareDifference} ਵੱਧ ਮਿਲਦੇ ਹਨ, ਤਾਂ ਕੁੱਲ ਕਿੰਨੀ ਰਕਮ ਵੰਡੀ ਗਈ ਸੀ।",
         "difficulty": "Hard"
       },
       "RAP-QL-011": {
-        "template": "{personA} ਦੇ ਮਹੀਨਾਵਾਰ ਖਰਚੇ ਅਤੇ ਬਚਤ ਦਾ ਅਨੁਪਾਤ {ratioExp}:{ratioSav} ਹੈ। ਜੇ ਕੁੱਲ ਤਨਖਾਹ Rs. {totalSalary} ਹੈ, ਤਾਂ {personA} ਹਰ ਮਹੀਨੇ ਕਿੰਨੀ ਬਚਤ ਕਰਦਾ ਹੈ।",
+        "template": "{personA} ਦੇ ਮਹੀਨਾਵਾਰ ਖਰਚੇ ਅਤੇ ਬਚਤ ਦਾ ਅਨੁਪਾਤ {ratioExp}:{ratioSav} ਹੈ। ਜੇ ਕੁੱਲ ਤਨਖਾਹ ₹{totalSalary} ਹੈ, ਤਾਂ {personA} ਹਰ ਮਹੀਨੇ ਕਿੰਨੀ ਬਚਤ ਕਰਦਾ ਹੈ।",
         "difficulty": "Easy"
       },
       "RAP-QL-107": {
@@ -186,7 +186,7 @@
         "difficulty": "Medium"
       },
       "RAP-QL-015": {
-        "template": "{personA} ਅਤੇ {personB} ਦੀ ਆਮਦਨ ਦਾ ਅਨੁਪਾਤ {incomeRatioA}:{incomeRatioB} ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਖਰਚਿਆਂ ਦਾ ਅਨੁਪਾਤ {expRatioA}:{expRatioB} ਹੈ। ਜੇ ਦੋਵੇਂ Rs. {savingsAmount} ਦੀ ਬਚਤ ਕਰਦੇ ਹਨ, ਤਾਂ {personA} ਦੀ ਆਮਦਨ ਕਿੰਨੀ ਹੈ।",
+        "template": "{personA} ਅਤੇ {personB} ਦੀ ਆਮਦਨ ਦਾ ਅਨੁਪਾਤ {incomeRatioA}:{incomeRatioB} ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਖਰਚਿਆਂ ਦਾ ਅਨੁਪਾਤ {expRatioA}:{expRatioB} ਹੈ। ਜੇ ਦੋਵੇਂ ₹{savingsAmount} ਦੀ ਬਚਤ ਕਰਦੇ ਹਨ, ਤਾਂ {personA} ਦੀ ਆਮਦਨ ਕਿੰਨੀ ਹੈ।",
         "difficulty": "Hard"
       },
       "RAP-QL-016": {
@@ -238,7 +238,7 @@
   "RAP-CP-005": {
     "families": {
       "RAP-QL-022": {
-        "template": "ਇੱਕ ਬੈਗ ਵਿੱਚ {denom1}, {denom2} ਅਤੇ {denom3} ਦੇ ਸਿੱਕੇ {ratio1}:{ratio2}:{ratio3} ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਹਨ। ਜੇ ਕੁੱਲ ਮੁੱਲ Rs. {totalValue} ਹੈ, ਤਾਂ {targetDenom} ਦੇ ਕਿੰਨੇ ਸਿੱਕੇ ਹਨ।",
+        "template": "ਇੱਕ ਬੈਗ ਵਿੱਚ {denom1}, {denom2} ਅਤੇ {denom3} ਦੇ ਸਿੱਕੇ {ratio1}:{ratio2}:{ratio3} ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਹਨ। ਜੇ ਕੁੱਲ ਮੁੱਲ ₹{totalValue} ਹੈ, ਤਾਂ {targetDenom} ਦੇ ਕਿੰਨੇ ਸਿੱਕੇ ਹਨ।",
         "difficulty": "Hard"
       },
       "RAP-QL-023": {
