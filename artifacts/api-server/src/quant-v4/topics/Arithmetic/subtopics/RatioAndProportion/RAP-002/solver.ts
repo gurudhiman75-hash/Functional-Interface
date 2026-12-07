@@ -663,7 +663,9 @@ export function solveRap002(parameters: Rap002Parameters): Rap002SolverResult {
         ? (() => {
             const aligned = solveThreePartChain(parameters);
             const endpoint = simplifyRatio([aligned[0]!, aligned[2]!]);
-            return endpoint[0] === n(parameters, "endpointA") && endpoint[1] === n(parameters, "endpointC");
+            // the given ratio may be written in larger numbers (32:60), so compare in lowest terms
+            const given = simplifyRatio([n(parameters, "endpointA"), n(parameters, "endpointC")]);
+            return endpoint[0] === given[0] && endpoint[1] === given[1];
           })()
         : (() => {
             const first = simplifyRatio([n(parameters, "ratioA"), n(parameters, "ratioB")]);
