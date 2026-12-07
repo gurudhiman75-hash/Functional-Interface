@@ -24,6 +24,7 @@ import {
 } from "./types";
 import { validateRap001QuestionPackage } from "./validator";
 import { renderStemWithNumericDisplayPolicy } from "../numeric-display-policy";
+import { fixRap001ObliqueCase } from "./rap-001-oblique-case";
 import { naturalizeEnglishRapExplanation } from "../naturalize-explanation";
 import { normalizeRap001EditorialParameters } from "./editorial-parameter-normalizer";
 import { normalizeRap001EditorialSolver } from "./editorial-solver-normalizer";
@@ -98,11 +99,15 @@ export function runRap001Pipeline(
       { cause: error },
     );
   }
-  const explanation = naturalizeEnglishRapExplanation(
+  const naturalizedExplanation = naturalizeEnglishRapExplanation(
     renderedExplanation,
     parameters.language,
     solver.answer,
   );
+  const explanation = {
+    ...naturalizedExplanation,
+    lines: naturalizedExplanation.lines.map((line: string) => fixRap001ObliqueCase(line, parameters.language)),
+  };
   const renderVariables = resolveRap001EntityVariables(
     parameters.variables,
     parameters.language,
@@ -116,11 +121,14 @@ export function runRap001Pipeline(
     ).template,
     renderVariables,
   );
-  const stem = polishEnglishRapStem(
-    renderStemWithNumericDisplayPolicy(
-      renderedStem,
-      solver.answer,
-      solver.answerType,
+  const stem = fixRap001ObliqueCase(
+    polishEnglishRapStem(
+      renderStemWithNumericDisplayPolicy(
+        renderedStem,
+        solver.answer,
+        solver.answerType,
+        parameters.language,
+      ),
       parameters.language,
     ),
     parameters.language,
