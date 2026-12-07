@@ -84,7 +84,7 @@ const BANK_RATE_IDS = new Set(["R04", "R05", "R0625", "R08", "R10", "R125", "R15
 const INVERSE_RATE_QLS = new Set<IntCp003QlId>(["INT-QL-057", "INT-QL-061"]);
 const WEIGHTS: Readonly<Record<string, number>> = Object.freeze({
   R04: 2, R05: 5, R0625: 3, R08: 3, R0833: 1, R10: 7, R125: 6, R142857: 1,
-  R15: 4, R1667: 2, R20: 7, R25: 6, R30: 3, R3333: 3, R40: 2, R50: 4,
+  R15: 4, R1667: 2, R20: 7, R25: 6, R30: 1, R3333: 3, R40: 1, R50: 1,
 });
 
 function allowedQlIdsFor(rateId: string): readonly IntCp003QlId[] {
