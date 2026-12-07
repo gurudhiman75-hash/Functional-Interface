@@ -7,10 +7,7 @@ import {
 
 const pnl = listQuantV4Packages().find((pkg) => pkg.packageId === "PNL-001");
 assert.ok(pnl, "PNL-001 must remain visible as one Question Studio package.");
-assert.deepEqual((pnl as any).dynamicCandidateCpIds, [
-  "PNL-CP-001",
-  "PNL-CP-002",
-]);
+assert.deepEqual((pnl as any).dynamicCandidateCpIds, ["PNL-CP-001", "PNL-CP-002", "PNL-CP-003", "PNL-CP-004", "PNL-CP-005", "PNL-CP-006"]);
 
 const mixed = await generateQuestion({
   packageId: "PNL-001",
@@ -35,15 +32,12 @@ assert.deepEqual(
       mixed.questionPackages.map((pkg: any) => pkg.canonicalProblemId),
     ),
   ].sort(),
-  ["PNL-CP-001", "PNL-CP-002"],
-  "Mixed dynamic batches must rotate across both proven CP runtimes.",
+  ["PNL-CP-001", "PNL-CP-002", "PNL-CP-003", "PNL-CP-004", "PNL-CP-005", "PNL-CP-006"],
+  "Mixed dynamic batches must rotate across all six CP runtimes.",
 );
 
 for (const pkg of mixed.questionPackages as any[]) {
-  assert.ok(
-    pkg.canonicalProblemId === "PNL-CP-001" ||
-      pkg.canonicalProblemId === "PNL-CP-002",
-  );
+  assert.ok(/^PNL-CP-00[1-6]$/.test(pkg.canonicalProblemId));
   assert.equal(pkg.archetypeId, "PNL-001");
   assert.equal(pkg.language, "en");
   assert.equal(pkg.validation.valid, true);
@@ -122,10 +116,10 @@ await assert.rejects(
     generateQuestion({
       packageId: "PNL-001",
       runtimeMode: "DYNAMIC_CANDIDATE",
-      canonicalProblemId: "PNL-CP-003",
+      canonicalProblemId: "PNL-CP-007",
       seed: "pnl-unproved-dynamic-cp-safety",
     }),
-  /Unknown canonical problem 'PNL-CP-003'/,
+  /Unknown canonical problem 'PNL-CP-007'/,
 );
 
 console.log(
@@ -133,7 +127,7 @@ console.log(
     {
       status: "PASS",
       packageId: "PNL-001",
-      dynamicCandidateCpIds: ["PNL-CP-001", "PNL-CP-002"],
+      dynamicCandidateCpIds: ["PNL-CP-001", "PNL-CP-002", "PNL-CP-003", "PNL-CP-004", "PNL-CP-005", "PNL-CP-006"],
       mixedBatchSize: mixed.questionPackages.length,
       cp002DeterministicQl: "PNL-QL-037",
       questionBankStatus: "NOT_STORED",

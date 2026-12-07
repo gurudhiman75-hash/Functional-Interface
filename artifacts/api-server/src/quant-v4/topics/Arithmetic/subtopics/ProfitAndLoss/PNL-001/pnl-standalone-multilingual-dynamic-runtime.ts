@@ -192,6 +192,24 @@ function replaceAnswerNodeValues(
   };
 }
 
+/** Indian digit grouping (1,50,000) for rupee amounts of 5+ digits in Hindi/Punjabi prose; math blocks are left alone. */
+function indianGroup(digits: string): string {
+  if (digits.length <= 3) return digits;
+  const last3 = digits.slice(-3);
+  const rest = digits.slice(0, -3).replace(/\B(?=(\d{2})+(?!\d))/g, ",");
+  return `${rest},${last3}`;
+}
+function groupRupeesIndian(text: string): string {
+  return text
+    .split(/(\$\$[\s\S]*?\$\$)/g)
+    .map((part) =>
+      part.startsWith("$$")
+        ? part
+        : part.replace(/₹\s?(\d{5,})(?!\d)(\.\d+)?/g, (_m, d: string, f?: string) => `₹${indianGroup(d)}${f ?? ""}`),
+    )
+    .join("");
+}
+
 function buildNativePackage(
   englishPackage: any,
   language: Pnl001NativeDynamicLanguage,
@@ -224,25 +242,26 @@ function buildNativePackage(
     variables: nativeContext,
     canonicalStem,
   });
-  const stem = selectedStem.stem;
+  const stem = groupRupeesIndian(selectedStem.stem);
   const nativeEditorialExplanation = renderLocalizedFriendlyExplanationMarkdown(
     nativeEntry.explanation,
     language,
     nativeContext,
   );
   const options = englishPackage.options.map((option: string) =>
-    localizePnl001StandaloneChoice(option, language),
+    groupRupeesIndian(localizePnl001StandaloneChoice(option, language)),
   ) as [string, string, string, string];
-  const answer = localizePnl001StandaloneChoice(englishPackage.answer, language);
+  const answer = groupRupeesIndian(localizePnl001StandaloneChoice(englishPackage.answer, language));
   const numericExplanation = composePnlNumericExplanation(String(englishPackage.parameters?.taskKind ?? ""), {
     qlId,
     language,
     variables: englishContext as Readonly<Record<string, unknown>>,
     answer,
   });
-  const explanationText =
+  const explanationText = groupRupeesIndian(
     numericExplanation ??
-    `${nativeEditorialExplanation}\n\n**${nativeFinalAnswerLabel(language)}:** ${answer}`;
+      `${nativeEditorialExplanation}\n\n**${nativeFinalAnswerLabel(language)}:** ${answer}`,
+  );
   const unresolved = unresolvedProsePlaceholders(`${stem}\n${explanationText}`);
   const scriptPattern = nativeScriptPattern(language);
   const questionId = `${englishPackage.questionId}:${language}`;
