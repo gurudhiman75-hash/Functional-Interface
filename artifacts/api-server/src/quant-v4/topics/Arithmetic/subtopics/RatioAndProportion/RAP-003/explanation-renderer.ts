@@ -223,7 +223,7 @@ function renderRap003ExplanationDraft(parameters: Rap003Parameters, solver: Rap0
           : block(`\\text{Common unit}=${String(solver.workingValues.commonUnit)}`),
         parameters.taskKind === "denominationSwapValue"
           ? block(`\\text{Swap delta}=${String(solver.workingValues.swapDelta)}`)
-          : localizedIntro(parameters, "Method 1: use the common multiplier to get the requested value or count.", "मांगे गए मूल्य या संख्या के लिए सामान्य गुणक लगाएं.", "ਮੰਗਿਆ ਮੁੱਲ ਜਾਂ ਗਿਣਤੀ ਲੈਣ ਲਈ ਸਾਂਝਾ ਗੁਣਕ ਵਰਤੋ."),
+          : localizedIntro(parameters, "Method 1: use the common multiplier to get the requested value or count.", "पूछे गए मूल्य या संख्या के लिए सामान्य गुणक लगाएं.", "ਪੁੱਛਿਆ ਮੁੱਲ ਜਾਂ ਗਿਣਤੀ ਲੈਣ ਲਈ ਸਾਂਝਾ ਗੁਣਕ ਵਰਤੋ."),
         block(`\\text{Calculation}=${solver.mathJax.calculationLatex}`),
         block(`\\text{Answer}=${solver.answer.replaceAll("$$", "")}`),
       ],
@@ -265,7 +265,7 @@ function renderRap003ExplanationDraft(parameters: Rap003Parameters, solver: Rap0
         block(`\\text{Setup}=${String(solver.workingValues.setup)}`),
         parameters.taskKind === "sdtRaceLead"
           ? localizedIntro(parameters, "Method 1: when the faster runner finishes, compare how far the slower runner has covered.", "तेज धावक के समाप्त करने पर धीमे धावक द्वारा तय दूरी की तुलना करें.", "ਤੇਜ਼ ਦੌੜਾਕ ਦੇ ਮੁਕੰਮਲ ਕਰਨ ਤੇ ਹੌਲੇ ਦੌੜਾਕ ਵੱਲੋਂ ਤੈਅ ਦੂਰੀ ਦੀ ਤੁਲਨਾ ਕਰੋ.")
-          : localizedIntro(parameters, "Method 1: rearrange the relation to the requested ratio or time.", "संबंध को मांगे गए अनुपात या समय के अनुसार व्यवस्थित करें.", "ਸੰਬੰਧ ਨੂੰ ਮੰਗੇ ਅਨੁਪਾਤ ਜਾਂ ਸਮੇਂ ਅਨੁਸਾਰ ਬਦਲੋ."),
+          : localizedIntro(parameters, "Method 1: rearrange the relation to the requested ratio or time.", "संबंध को पूछे गए अनुपात या समय के अनुसार व्यवस्थित करें.", "ਸੰਬੰਧ ਨੂੰ ਪੁੱਛੇ ਅਨੁਪਾਤ ਜਾਂ ਸਮੇਂ ਅਨੁਸਾਰ ਬਦਲੋ."),
         block(`\\text{Calculation}=${solver.mathJax.calculationLatex}`),
         block(`\\text{Answer}=${solver.answer.replaceAll("$$", "")}`),
       ],

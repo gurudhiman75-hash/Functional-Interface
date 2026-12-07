@@ -22,7 +22,22 @@ function capitalizeSentenceStarts(value: string) {
 }
 
 /** Applies small grammar corrections after variables have been rendered. */
+const HI_QUESTION_WORD = /(?<![\u0900-\u097F])(?:कितन[ाीेों]*|क्या|कौन|कब|कहाँ|कहां)(?![\u0900-\u097F])/;
+const PA_QUESTION_WORD = /(?<![\u0A00-\u0A7F])(?:ਕਿੰਨ[ਾੀੇਿਆਂ]*|ਕੀ|ਕੌਣ|ਕਦੋਂ|ਕਿੱਥੇ)(?![\u0A00-\u0A7F])/;
+
+/** Hindi and Punjabi stems: ₹ instead of "Rs.", and a "?" at the end of every sentence that asks something. */
+function polishLocalizedRapStem(stem: string, language: "hi" | "pa") {
+  const question = language === "hi" ? HI_QUESTION_WORD : PA_QUESTION_WORD;
+  return stem
+    .replace(/Rs\.\s*(?=\d)/g, "₹")
+    .split(/(?<=।)/)
+    .map((sentence) => (question.test(sentence) && /।\s*$/.test(sentence) ? sentence.replace(/।(\s*)$/, "?$1") : sentence))
+    .join("")
+    .trim();
+}
+
 export function polishEnglishRapStem(stem: string, language: string) {
+  if (language === "hi" || language === "pa") return polishLocalizedRapStem(stem, language);
   if (language !== "en") return stem;
   let result = stem.trim();
 

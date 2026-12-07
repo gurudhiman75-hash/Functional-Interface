@@ -16,7 +16,7 @@ function replacement(p: Rap003Parameters, language: Language) {
           : (hi ? "मूल द्रव का बचा प्रतिशत ज्ञात करें।" : "ਮੂਲ ਤਰਲ ਦਾ ਬਚਿਆ ਪ੍ਰਤੀਸ਼ਤ ਲੱਭੋ।");
     return hi
       ? `पात्र में ${v(p, "initialVolume")} लीटर मूल द्रव है। हर बार ${v(p, "removedVolume")} लीटर निकालकर उतना ही नया द्रव भरा जाता है। यह प्रक्रिया ${v(p, "replacementCount")} बार होती है। ${ask}`
-      : `ਭਾਂਡੇ ਵਿੱਚ ${v(p, "initialVolume")} ਲੀਟਰ ਮੂਲ ਤਰਲ ਹੈ। ਹਰ ਵਾਰ ${v(p, "removedVolume")} ਲੀਟਰ ਕੱਢ ਕੇ ਉਤਨਾ ਹੀ ਨਵਾਂ ਤਰਲ ਭਰਿਆ ਜਾਂਦਾ ਹੈ। ਇਹ ਪ੍ਰਕਿਰਿਆ ${v(p, "replacementCount")} ਵਾਰ ਹੁੰਦੀ ਹੈ। ${ask}`;
+      : `ਭਾਂਡੇ ਵਿੱਚ ${v(p, "initialVolume")} ਲੀਟਰ ਮੂਲ ਤਰਲ ਹੈ। ਹਰ ਵਾਰ ${v(p, "removedVolume")} ਲੀਟਰ ਕੱਢ ਕੇ ਓਨਾ ਹੀ ਨਵਾਂ ਤਰਲ ਭਰਿਆ ਜਾਂਦਾ ਹੈ। ਇਹ ਪ੍ਰਕਿਰਿਆ ${v(p, "replacementCount")} ਵਾਰ ਹੁੰਦੀ ਹੈ। ${ask}`;
   }
   if (task === "replacementIterationsFromFinalRatio") {
     return hi

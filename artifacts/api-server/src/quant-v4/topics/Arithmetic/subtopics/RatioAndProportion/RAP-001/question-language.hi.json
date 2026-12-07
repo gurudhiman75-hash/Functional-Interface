@@ -154,15 +154,15 @@
   "RAP-CP-002": {
     "families": {
       "RAP-QL-008": {
-        "template": "Rs. {totalAmount} को {personA}, {personB} और {personC} के बीच {ratioA}:{ratioB}:{ratioC} के अनुपात में बांटा जाता है। {personA} को {personC} से कितने रुपये अधिक मिलते हैं।",
+        "template": "₹{totalAmount} को {personA}, {personB} और {personC} के बीच {ratioA}:{ratioB}:{ratioC} के अनुपात में बांटा जाता है। {personA} को {personC} से कितने रुपये अधिक मिलते हैं।",
         "difficulty": "Medium"
       },
       "RAP-QL-009": {
-        "template": "{personA}, {personB} और {personC} के हिस्से {ratioA}:{ratioB}:{ratioC} के अनुपात में हैं। यदि {personA} को {personC} से Rs. {shareDifference} अधिक मिलते हैं, तो कुल कितनी राशि बांटी गई थी।",
+        "template": "{personA}, {personB} और {personC} के हिस्से {ratioA}:{ratioB}:{ratioC} के अनुपात में हैं। यदि {personA} को {personC} से ₹{shareDifference} अधिक मिलते हैं, तो कुल कितनी राशि बांटी गई थी।",
         "difficulty": "Hard"
       },
       "RAP-QL-011": {
-        "template": "{personA} के मासिक खर्च और बचत का अनुपात {ratioExp}:{ratioSav} है। यदि कुल वेतन Rs. {totalSalary} है, तो {personA} हर महीने कितनी बचत करता है।",
+        "template": "{personA} के मासिक खर्च और बचत का अनुपात {ratioExp}:{ratioSav} है। यदि कुल वेतन ₹{totalSalary} है, तो {personA} हर महीने कितनी बचत करता है।",
         "difficulty": "Easy"
       },
       "RAP-QL-107": {
@@ -186,7 +186,7 @@
         "difficulty": "Medium"
       },
       "RAP-QL-015": {
-        "template": "{personA} और {personB} की आय का अनुपात {incomeRatioA}:{incomeRatioB} है और उनके खर्चों का अनुपात {expRatioA}:{expRatioB} है। यदि दोनों Rs. {savingsAmount} की बचत करते हैं, तो {personA} की आय कितनी है।",
+        "template": "{personA} और {personB} की आय का अनुपात {incomeRatioA}:{incomeRatioB} है और उनके खर्चों का अनुपात {expRatioA}:{expRatioB} है। यदि दोनों ₹{savingsAmount} की बचत करते हैं, तो {personA} की आय कितनी है।",
         "difficulty": "Hard"
       },
       "RAP-QL-016": {
@@ -238,7 +238,7 @@
   "RAP-CP-005": {
     "families": {
       "RAP-QL-022": {
-        "template": "एक बैग में {denom1}, {denom2} और {denom3} के सिक्के {ratio1}:{ratio2}:{ratio3} के अनुपात में हैं। यदि कुल मूल्य Rs. {totalValue} है, तो {targetDenom} के कितने सिक्के हैं।",
+        "template": "एक बैग में {denom1}, {denom2} और {denom3} के सिक्के {ratio1}:{ratio2}:{ratio3} के अनुपात में हैं। यदि कुल मूल्य ₹{totalValue} है, तो {targetDenom} के कितने सिक्के हैं।",
         "difficulty": "Hard"
       },
       "RAP-QL-023": {

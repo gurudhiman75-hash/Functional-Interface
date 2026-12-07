@@ -18,7 +18,7 @@ const HI: Record<Family, readonly [string, string]> = {
   reverse: ["पहले पूरी अनुपात श्रृंखला बनाएं।", "दिए गए कुल या अंतर से एक भाग का मान निकालें।"],
   change: ["शुरुआती संख्याओं को अनुपात के रूप में मानें।", "जोड़, घटाव या स्थानांतरण के बाद नया अनुपात बनाएं।"],
   partition: ["पहले मुख्य हिस्से को दिए अनुपात में बांटें।", "फिर चुने हुए हिस्से को दूसरे अनुपात में बांटें।"],
-  inverse: ["समान काम या दूरी में समय, दर के उल्टे अनुपात में होता है।", "स्थिर गुणनफल का उपयोग करके मांगा गया मान निकालें।"],
+  inverse: ["समान काम या दूरी में समय, दर के उल्टे अनुपात में होता है।", "स्थिर गुणनफल का उपयोग करके पूछा गया मान निकालें।"],
   comparison: ["सभी अनुपातों को एक ही पैमाने पर लाएं।", "अब बराबर किए गए पदों की तुलना करें।"],
   election: ["कुल मतों से डाले गए और फिर वैध मत निकालें।", "वैध मतों को उम्मीदवारों के अनुपात में बांटें।"],
 };
@@ -28,7 +28,7 @@ const PA: Record<Family, readonly [string, string]> = {
   reverse: ["ਪਹਿਲਾਂ ਪੂਰੀ ਅਨੁਪਾਤ ਲੜੀ ਬਣਾਓ।", "ਦਿੱਤੇ ਕੁੱਲ ਜਾਂ ਅੰਤਰ ਤੋਂ ਇੱਕ ਭਾਗ ਦਾ ਮੁੱਲ ਕੱਢੋ।"],
   change: ["ਸ਼ੁਰੂਆਤੀ ਗਿਣਤੀਆਂ ਨੂੰ ਅਨੁਪਾਤ ਦੇ ਰੂਪ ਵਿੱਚ ਮੰਨੋ।", "ਜੋੜ, ਘਟਾਅ ਜਾਂ ਤਬਦੀਲੀ ਤੋਂ ਬਾਅਦ ਨਵਾਂ ਅਨੁਪਾਤ ਬਣਾਓ।"],
   partition: ["ਪਹਿਲਾਂ ਮੁੱਖ ਹਿੱਸਾ ਦਿੱਤੇ ਅਨੁਪਾਤ ਵਿੱਚ ਵੰਡੋ।", "ਫਿਰ ਚੁਣੇ ਹਿੱਸੇ ਨੂੰ ਦੂਜੇ ਅਨੁਪਾਤ ਵਿੱਚ ਵੰਡੋ।"],
-  inverse: ["ਇੱਕੋ ਕੰਮ ਜਾਂ ਦੂਰੀ ਲਈ ਸਮਾਂ, ਦਰ ਦੇ ਉਲਟ ਅਨੁਪਾਤ ਵਿੱਚ ਹੁੰਦਾ ਹੈ।", "ਸਥਿਰ ਗੁਣਨਫਲ ਨਾਲ ਮੰਗਿਆ ਮੁੱਲ ਕੱਢੋ।"],
+  inverse: ["ਇੱਕੋ ਕੰਮ ਜਾਂ ਦੂਰੀ ਲਈ ਸਮਾਂ, ਦਰ ਦੇ ਉਲਟ ਅਨੁਪਾਤ ਵਿੱਚ ਹੁੰਦਾ ਹੈ।", "ਸਥਿਰ ਗੁਣਨਫਲ ਨਾਲ ਪੁੱਛਿਆ ਮੁੱਲ ਕੱਢੋ।"],
   comparison: ["ਸਾਰੇ ਅਨੁਪਾਤ ਇੱਕੋ ਪੈਮਾਨੇ ਉੱਤੇ ਲਿਆਓ।", "ਹੁਣ ਬਰਾਬਰ ਕੀਤੇ ਪਦਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।"],
   election: ["ਕੁੱਲ ਵੋਟਾਂ ਤੋਂ ਪਈਆਂ ਅਤੇ ਫਿਰ ਵੈਧ ਵੋਟਾਂ ਕੱਢੋ।", "ਵੈਧ ਵੋਟਾਂ ਨੂੰ ਉਮੀਦਵਾਰਾਂ ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਵੰਡੋ।"],
 };
@@ -74,15 +74,15 @@ function conclusion(parameters: Rap002Parameters, solver: Rap002SolverResult, la
     if (task === "chainOrdering") return `इसलिए सही घटता क्रम ${value} है।`;
     if (task === "chainInequality") return `इसलिए बड़ी राशि ${value} है।`;
     if (task === "chainEquivalence") return `इसलिए दोनों अनुपात ${value} हैं।`;
-    if (parameters.answerType === "RATIO") return `इसलिए मांगा गया अनुपात ${value} है।`;
-    if (parameters.answerType === "COUNT") return `इसलिए मांगी गई संख्या ${value} है।`;
+    if (parameters.answerType === "RATIO") return `इसलिए पूछा गया अनुपात ${value} है।`;
+    if (parameters.answerType === "COUNT") return `इसलिए पूछी गई संख्या ${value} है।`;
     return `इसलिए उत्तर ${value} है।`;
   }
   if (task === "chainOrdering") return `ਇਸ ਲਈ ਸਹੀ ਘਟਦਾ ਕ੍ਰਮ ${value} ਹੈ।`;
   if (task === "chainInequality") return `ਇਸ ਲਈ ਵੱਡੀ ਰਾਸ਼ੀ ${value} ਹੈ।`;
   if (task === "chainEquivalence") return `ਇਸ ਲਈ ਦੋਵੇਂ ਅਨੁਪਾਤ ${value} ਹਨ।`;
-  if (parameters.answerType === "RATIO") return `ਇਸ ਲਈ ਮੰਗਿਆ ਅਨੁਪਾਤ ${value} ਹੈ।`;
-  if (parameters.answerType === "COUNT") return `ਇਸ ਲਈ ਮੰਗੀ ਗਿਣਤੀ ${value} ਹੈ।`;
+  if (parameters.answerType === "RATIO") return `ਇਸ ਲਈ ਪੁੱਛਿਆ ਅਨੁਪਾਤ ${value} ਹੈ।`;
+  if (parameters.answerType === "COUNT") return `ਇਸ ਲਈ ਪੁੱਛੀ ਗਿਣਤੀ ${value} ਹੈ।`;
   return `ਇਸ ਲਈ ਉੱਤਰ ${value} ਹੈ।`;
 }
 
