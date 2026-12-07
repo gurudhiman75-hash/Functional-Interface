@@ -57,6 +57,8 @@ import {
   isMensurationStandardQuestionStudioRequest,
   type MensurationStandardQuestionStudioRequest,
 } from "./topics/AdvancedMathematics/subtopics/Mensuration/mensuration-question-studio-standard-runtime-v3";
+import { PNL002_CP_IDS, PNL002_LANGUAGES } from "./topics/Arithmetic/subtopics/ProfitAndLoss/PNL-002/pnl002-generator";
+import { runPnl002Pipeline } from "./topics/Arithmetic/subtopics/ProfitAndLoss/PNL-002/pnl002-runtime";
 import {
   CAL_001_QUESTION_STUDIO_PACKAGE,
   generateCal001QuestionStudioBatch,
@@ -67,6 +69,7 @@ import {
 export type QuantV4PackageId =
   | CoreQuantV4PackageId
   | "PNL-001"
+  | "PNL-002"
   | "PRB-001"
   | "PRB-002"
   | "MEN-002"
@@ -97,6 +100,7 @@ type RuntimePackageId =
   | "RAP-002"
   | "RAP-003"
   | "PNL-001"
+  | "PNL-002"
   | "PRB-001"
   | "PRB-002";
 
@@ -176,6 +180,23 @@ const PNL_RUNTIME_PACKAGE: RuntimeDefinition = {
     runPnl001ReviewPipeline(cpId as Pnl001CanonicalProblemId, {
       difficultyBand: input.difficulty,
       language: input.language,
+      questionLanguageId: input.questionLanguageId,
+      seed: input.seed,
+    }),
+};
+
+const PNL002_RUNTIME_PACKAGE: RuntimeDefinition = {
+  packageId: "PNL-002",
+  topic: "Arithmetic",
+  subtopic: "Profit & Loss",
+  label: "Profit & Loss — Article Equality, GST & Dozen Rates",
+  cpIds: [...PNL002_CP_IDS],
+  supportedLanguages: [...PNL002_LANGUAGES],
+  run: (cpId, input) =>
+    runPnl002Pipeline({
+      canonicalProblemId: cpId,
+      difficultyBand: input.difficulty,
+      language: input.language as "en" | "hi" | "pa" | undefined,
       questionLanguageId: input.questionLanguageId,
       seed: input.seed,
     }),
@@ -321,6 +342,17 @@ function resolvePnlPackage(request: QuantV4GenerationRequest) {
   return undefined;
 }
 
+function resolvePnl002Package(request: QuantV4GenerationRequest) {
+  // PNL-002 is only reached by an explicit package or pattern id, so subtopic-based lookups still land on PNL-001.
+  const explicit = request.packageId ?? request.archetypeId;
+  if (explicit === PNL002_RUNTIME_PACKAGE.packageId) return PNL002_RUNTIME_PACKAGE;
+  const pattern = String(request.patternId ?? "").toUpperCase();
+  if (pattern === PNL002_RUNTIME_PACKAGE.packageId || pattern.includes(PNL002_RUNTIME_PACKAGE.packageId)) {
+    return PNL002_RUNTIME_PACKAGE;
+  }
+  return undefined;
+}
+
 function resolvePrbPackage(request: QuantV4GenerationRequest) {
   const direct = resolveByPackageOrPattern(request, PRB_RUNTIME_PACKAGES);
   if (direct) return direct;
@@ -404,6 +436,32 @@ function pnlPackageForQuestionStudio() {
   };
 }
 
+function pnl002PackageForQuestionStudio() {
+  const pkg = PNL002_RUNTIME_PACKAGE;
+  return {
+    id: pkg.packageId,
+    packageId: pkg.packageId,
+    type: "quant-v4",
+    section: "Quant",
+    domain: "quant",
+    topic: pkg.topic,
+    subtopic: pkg.subtopic,
+    name: `${pkg.packageId} ${pkg.label}`,
+    label: pkg.label,
+    generationDomain: "quant-v4",
+    canonicalProblems: pkg.cpIds.map((cpId) => ({ id: cpId, label: cpId })),
+    supportedDifficulties: ["easy", "medium", "hard"],
+    supportedLanguages: [...PNL002_LANGUAGES],
+    enabled: true,
+    runtimeMode: "DYNAMIC_CANDIDATE",
+    supportedRuntimeModes: ["DYNAMIC_CANDIDATE"],
+    reviewStatus: "UNREVIEWED_DYNAMIC_CANDIDATE",
+    questionBankStatus: "NOT_STORED",
+    testEligibility: "INELIGIBLE",
+    publiclyPublishable: false,
+  };
+}
+
 function probabilityPackageForQuestionStudio(pkg: RuntimeDefinition) {
   return {
     id: pkg.packageId,
@@ -435,7 +493,7 @@ function probabilityPackageForQuestionStudio(pkg: RuntimeDefinition) {
 }
 
 export function listQuantV4Packages() {
-  const specialIds = new Set(["PNL-001", "PRB-001", "PRB-002", "MEN-002", "MENSURATION", "CAL-001"]);
+  const specialIds = new Set(["PNL-001", "PNL-002", "PRB-001", "PRB-002", "MEN-002", "MENSURATION", "CAL-001"]);
   const corePackages = listCorePackages()
     .filter((pkg) => !isRawPnlCheckpointPackage(pkg))
     .filter((pkg) => !specialIds.has(pkg.packageId))
@@ -451,6 +509,7 @@ export function listQuantV4Packages() {
     MENSURATION_STANDARD_QUESTION_STUDIO_PACKAGE,
     MEN_CP009_STANDARD_QUESTION_STUDIO_PACKAGE,
     pnlPackageForQuestionStudio(),
+    pnl002PackageForQuestionStudio(),
     ...PRB_RUNTIME_PACKAGES.map(probabilityPackageForQuestionStudio),
   ].sort((left, right) => left.packageId.localeCompare(right.packageId));
 }
@@ -469,6 +528,7 @@ async function generateWithRuntimePackage(
 
   const isPnl = pkg.packageId === PNL_RUNTIME_PACKAGE.packageId;
   const isProbability = pkg.packageId === "PRB-001" || pkg.packageId === "PRB-002";
+  const isPnl002 = pkg.packageId === PNL002_RUNTIME_PACKAGE.packageId;
   const pnlRuntimeMode = isPnl ? normalizePnlRuntimeMode(request.runtimeMode) : undefined;
   const runtimeCpIds =
     pnlRuntimeMode === "DYNAMIC_CANDIDATE"
@@ -532,6 +592,14 @@ async function generateWithRuntimePackage(
       seed: batchSeed,
       timestamp: Date.now(),
       runtimeMode: pnlRuntimeMode ?? (isProbability ? "ENGLISH_MOCK_READY" : "DYNAMIC"),
+      ...(isPnl002
+        ? {
+            reviewStatus: "UNREVIEWED_DYNAMIC_CANDIDATE",
+            questionBankStatus: "NOT_STORED",
+            testEligibility: "INELIGIBLE",
+            publiclyPublishable: false,
+          }
+        : {}),
       ...(isPnl
         ? {
             reviewStatus: pnlRuntimeMode === "DYNAMIC_CANDIDATE" ? "UNREVIEWED_DYNAMIC_CANDIDATE" : "APPROVED_EDITORIAL_CANONICAL",
@@ -577,6 +645,9 @@ export async function generateQuestion(request: QuantV4GenerationRequest = {}) {
   }
 
   const language = request.language ?? "en";
+  const pnl002Package = resolvePnl002Package(request);
+  if (pnl002Package) return generateWithRuntimePackage(pnl002Package, request, language);
+
   const pnlPackage = resolvePnlPackage(request);
   if (pnlPackage) return generateWithRuntimePackage(pnlPackage, request, language);
 
