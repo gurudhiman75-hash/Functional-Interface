@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
-import { Check, Copy, History, Loader2, Newspaper, Plus, RefreshCw, Save, Send } from 'lucide-react';
+import { Check, Copy, History, Loader2, Newspaper, Plus, RefreshCw, Save, Send, Trash2 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 import { PageHeader } from '@/components/shared/PageHeader';
@@ -241,7 +241,12 @@ export function CurrentAffairsQuickDeskPage() {
         <Card><CardContent className="space-y-3 p-4">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <h2 className="font-semibold">Your post ({stories.length})</h2>
-            <Button size="sm" variant="ghost" disabled={!canEdit || !idle} onClick={() => change((current) => [...current, emptyStory()])}><Plus className="mr-1 h-4 w-4" />Own story</Button>
+            <div className="flex items-center gap-1">
+              <Button size="sm" variant="ghost" disabled={!canEdit || !idle || stories.length === 0} onClick={() => {
+                if (window.confirm(`Remove all ${stories.length} stories from this draft? Their headlines go back to the list. Nothing changes for students until you save and publish.`)) change(() => []);
+              }}><Trash2 className="mr-1 h-4 w-4" />Clear all</Button>
+              <Button size="sm" variant="ghost" disabled={!canEdit || !idle} onClick={() => change((current) => [...current, emptyStory()])}><Plus className="mr-1 h-4 w-4" />Own story</Button>
+            </div>
           </div>
           <ol className="flex flex-wrap items-center gap-1 text-xs" aria-label="Stage">
             {STAGES.map((name) => <li key={name} aria-current={name === stage ? 'step' : undefined} className={`rounded-full border px-2.5 py-1 ${name === stage ? 'border-primary bg-primary font-semibold text-primary-foreground' : 'text-muted-foreground'}`}>{STAGE_NAMES[name]}</li>)}
