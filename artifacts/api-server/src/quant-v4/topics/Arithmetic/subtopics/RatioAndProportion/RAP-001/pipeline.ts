@@ -25,6 +25,7 @@ import {
 import { validateRap001QuestionPackage } from "./validator";
 import { renderStemWithNumericDisplayPolicy } from "../numeric-display-policy";
 import { fixRap001ObliqueCase } from "./rap-001-oblique-case";
+import { buildRap001StepExplanation } from "./rap001-step-explanations";
 import { naturalizeEnglishRapExplanation } from "../naturalize-explanation";
 import { normalizeRap001EditorialParameters } from "./editorial-parameter-normalizer";
 import { normalizeRap001EditorialSolver } from "./editorial-solver-normalizer";
@@ -104,9 +105,12 @@ export function runRap001Pipeline(
     parameters.language,
     solver.answer,
   );
+  // Hindi and Punjabi get a step-by-step explanation written from this question's own numbers;
+  // it is used only when it re-derives the solver answer.
+  const stepLines = buildRap001StepExplanation(parameters, solver);
   const explanation = {
     ...naturalizedExplanation,
-    lines: naturalizedExplanation.lines.map((line: string) => fixRap001ObliqueCase(line, parameters.language)),
+    lines: stepLines ?? naturalizedExplanation.lines.map((line: string) => fixRap001ObliqueCase(line, parameters.language)),
   };
   const renderVariables = resolveRap001EntityVariables(
     parameters.variables,

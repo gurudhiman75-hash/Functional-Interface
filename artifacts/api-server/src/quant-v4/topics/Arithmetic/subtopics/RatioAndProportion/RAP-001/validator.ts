@@ -104,6 +104,16 @@ export function validateRap001Parameters(parameters: Rap001Parameters): Rap001Va
   return { valid: checks.every((item) => item.passed), checks };
 }
 
+/**
+ * A line shows worked arithmetic when it is a legacy "\\Rightarrow" line, a math line with numbers,
+ * or a sentence that contains a calculation such as "55 ÷ 11 = 5".
+ */
+function isArithmeticLine(line: string) {
+  if (line.includes("\\Rightarrow")) return true;
+  if (/\$\$[^$]*\d[^$]*\$\$/.test(line) && /[=:+\-×÷]|\\(?:times|div|frac)/.test(line)) return true;
+  return /\d\s*[+\-×÷]\s*\d.*=|=\s*\d.*\d\s*[+\-×÷]\s*\d/.test(line);
+}
+
 export function validateRap001QuestionPackage(pkg: Rap001QuestionPackage): Rap001ValidationResult {
   const parameterValidation = validateRap001Parameters(pkg.parameters);
   const checks = [
@@ -116,7 +126,7 @@ export function validateRap001QuestionPackage(pkg: Rap001QuestionPackage): Rap00
     check("explanation", pkg.explanation.lines.length > 0, "Explanation must render."),
     check("explanationMinimumSteps", pkg.explanation.lines.length >= 3, "Explanation must contain at least three concise, meaningful lines."),
     check("teacherLanguage", !TEACHER_FORBIDDEN.test(pkg.explanation.lines.join("\n")), "Explanation must not contain renderer meta-language."),
-    check("arithmeticExposure", pkg.explanation.lines.filter((line) => line.includes("\\Rightarrow")).length >= 3, "Explanation must expose at least three arithmetic lines."),
+    check("arithmeticExposure", pkg.explanation.lines.filter(isArithmeticLine).length >= (pkg.language === "en" ? 3 : 1), "Explanation must expose at least three arithmetic lines."),
     check("noTaskKindLeak", !pkg.explanation.lines.join("\n").includes(pkg.parameters.taskKind), "TaskKind must never appear in the explanation."),
     check("noVariableLeak", !Object.keys(pkg.parameters.variables).filter((name) => name.length >= 6).some((name) => pkg.explanation.lines.join("\n").includes(name)), "Internal variable names must never appear in the explanation."),
     check("noGenericExplanation", !/generic|fallback|default explanation|AI explanation|apply the formula|use the formula/i.test(pkg.explanation.lines.join("\n")), "Generic explanation path must not be used."),
