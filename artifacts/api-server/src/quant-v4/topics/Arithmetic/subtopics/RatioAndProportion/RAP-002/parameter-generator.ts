@@ -809,6 +809,10 @@ export function generateRap002Parameters(input: Rap002ParameterInput = {}): Rap0
   const difficulty = input.difficultyBand ?? registry.difficulty ?? pickDifficulty(seed);
   const fixedVariables = phase2FixedVariables(qlId);
   let variables = fixedVariables ? diversifyFixedVariables(seed, fixedVariables) : baseChainVariables(seed, difficulty);
+  // The fixed endpoint check always has the same true answer, so half the seeds get a ratio that is off by one.
+  if (fixedVariables && registry.taskKind === "chainEquivalence" && variables.endpointC !== undefined && seedIndexParity(seed, "fixedEndpointEquivalence") === 1) {
+    variables = { ...variables, endpointC: Number(variables.endpointC) + 1 };
+  }
   if (!fixedVariables && cpId === "RAP-CP-008") {
     variables = baseReverseChainVariables(seed, difficulty, qlId);
   } else if (!fixedVariables && cpId === "RAP-CP-009") {

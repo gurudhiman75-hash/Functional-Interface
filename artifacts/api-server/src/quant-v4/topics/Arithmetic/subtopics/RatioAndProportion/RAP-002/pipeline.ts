@@ -11,6 +11,7 @@ import { compactEnglishRapExplanation } from "../editorial-compactor";
 import { polishEnglishRapStem } from "../editorial-stem";
 import { renderLocalizedRap002Explanation } from "./localized-explanation";
 import { renderEffectiveLocalizedRap002Stem } from "./effective-localized-stem";
+import { buildRap002StepExplanation } from "./rap002-step-explanations";
 
 export function runRap002Pipeline(cpId: Rap002CanonicalProblemId = "RAP-CP-007", input: Rap002ParameterInput = {}): Rap002QuestionPackage {
   const parameters = generateRap002Parameters({ ...input, canonicalProblemId: cpId });
@@ -18,10 +19,15 @@ export function runRap002Pipeline(cpId: Rap002CanonicalProblemId = "RAP-CP-007",
   const localizedExplanation = renderLocalizedRap002Explanation(parameters, solver, renderRap002Explanation(parameters, solver));
   const naturalizedExplanation = naturalizeEnglishRapExplanation(localizedExplanation, parameters.language, solver.answer);
   const editorialExplanation = renderRap002EditorialExplanation(parameters, solver, naturalizedExplanation);
-  const explanation = compactEnglishRapExplanation(editorialExplanation, parameters.language, {
+  const compacted = compactEnglishRapExplanation(editorialExplanation, parameters.language, {
     maxMeaningfulLines: 5,
     padToLength: 7,
   });
+  // Step-by-step explanation built from this question's own numbers; kept only when it re-derives the solver answer.
+  const stepLines = buildRap002StepExplanation(parameters, solver);
+  const explanation = stepLines
+    ? { ...compacted, lines: [...stepLines, ...Array<string>(Math.max(0, 7 - stepLines.length)).fill("")] }
+    : compacted;
   const sourceStem = parameters.language === "en"
     ? renderRap002Template(getRap002QuestionEntry(cpId, parameters.questionLanguageId, "en").template, parameters.variables)
     : renderEffectiveLocalizedRap002Stem(parameters)!;
