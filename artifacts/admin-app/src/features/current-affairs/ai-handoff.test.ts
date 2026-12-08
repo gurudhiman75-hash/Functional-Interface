@@ -32,7 +32,7 @@ describe('step 1: choosing the news', () => {
 
 describe('step 2: writing request', () => {
   it('includes article text, the glossary and the quality rules', () => {
-    const text = buildWriteRequest('2026-12-05', [{ id: 'h1', title: 'Cabinet approves scheme', sourceName: 'PIB', text: 'Full article text here.' }, { id: 'h2', title: 'RBI holds repo rate', sourceName: 'RBI', text: '' }], true);
+    const text = buildWriteRequest('2026-12-05', [{ id: 'h1', title: 'Cabinet approves scheme', sourceName: 'PIB', text: 'Full article text here.' }, { id: 'h2', title: 'RBI holds repo rate', sourceName: 'RBI', text: '' }]);
     expect(text).toContain('Full article text here.');
     expect(text).toContain('no article text available');
     expect(text).toContain('repo rate = रेपो दर (Hindi) = ਰੈਪੋ ਦਰ (Punjabi)');
@@ -162,13 +162,13 @@ describe('picture links from the AI', () => {
 
 describe('English-only writing file', () => {
   const items = [{ id: 'h1', title: 'Cabinet approves scheme', sourceName: 'PIB', text: 'Full article text here.' }];
-  it('leaves out Hindi and Punjabi unless asked', () => {
-    const english = buildWriteRequest('2026-12-08', items);
+  it('asks for all three languages by default and leaves them out on request', () => {
+    const english = buildWriteRequest('2026-12-08', items, false);
     expect(english).toContain('English only');
     expect(english).not.toContain('Devanagari');
     expect(english).not.toContain('"hi":{');
-    expect(buildWriteRequest('2026-12-08', items, true)).toContain('"hi":{');
-    expect(buildWriteRequest('2026-12-08', items, true)).toContain('Devanagari');
+    expect(buildWriteRequest('2026-12-08', items)).toContain('"hi":{');
+    expect(buildWriteRequest('2026-12-08', items)).toContain('Devanagari');
   });
   it('does not warn about missing translations when the reply is English only', () => {
     const heads = [{ id: 'h1', title: 'Cabinet approves scheme', url: 'https://x.test/1', sourceName: 'PIB', summary: '' }];
