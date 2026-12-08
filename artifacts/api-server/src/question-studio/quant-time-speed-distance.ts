@@ -20,6 +20,7 @@ import {
   previewTsdCp009QuestionStudioReview,
 } from "../quant-v4/topics/Arithmetic/subtopics/TimeSpeedDistance/TSD-002/cp009/question-studio-review-adapter";
 import { tsd002WorkedExplanation } from "./tsd-002-worked-explanations";
+import { tsd002LateWorkedExplanation } from "./tsd-002-late-worked-explanations";
 import { buildTsdStepExplanation } from "../quant-v4/topics/Arithmetic/subtopics/TimeSpeedDistance/TSD-001/tsd-step-explanations";
 import { polishTsdExplanationLines } from "./tsd-explanation-polish";
 import { TSD_CANONICAL_LIFECYCLE } from "../quant-v4/topics/Arithmetic/subtopics/TimeSpeedDistance/canonical-lifecycle";
@@ -266,6 +267,11 @@ function withReviewLifecycle(
     flatExplanation: flattenExplanation(source.explanation),
     parameters: source.parameters as Record<string, unknown> | undefined,
     familyId: typeof source.familyId === "string" ? source.familyId : undefined,
+  }) ?? tsd002LateWorkedExplanation({
+    language,
+    input: source.input,
+    answer: String(answer ?? ""),
+    flatExplanation: flattenExplanation(source.explanation),
   });
   const polishedLines = polishTsdExplanationLines(
     workedLines ?? flattenExplanation(source.explanation).split(/\n\n/u),
