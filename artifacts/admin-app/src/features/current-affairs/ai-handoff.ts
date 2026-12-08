@@ -9,7 +9,10 @@ export type HandoffHeadline = { id: string; title: string; url: string; sourceNa
 const HEAD_LABEL = /governor|chairman|chairperson|president|prime minister|chief|director|\bhead\b|minister|secretary|ceo|managing|commissioner|speaker|leader|general/i;
 const MAX_HEADLINES = 400;
 /** Stories per writing file: three languages each make a long reply, so big days are split. */
-export const WRITE_BATCH = 12;
+export const WRITE_BATCH = 15;
+/** With Hindi and Punjabi in the same reply a story is about five times longer, so far fewer fit. */
+export const WRITE_BATCH_ALL_LANGUAGES = 4;
+export const writeBatchSize = (withTranslations: boolean) => (withTranslations ? WRITE_BATCH_ALL_LANGUAGES : WRITE_BATCH);
 const LANGUAGE_NAME: Record<Translation, string> = { hi: 'Hindi (Devanagari script only)', pa: 'Punjabi (Gurmukhi script only)' };
 
 const crore = 'Write Indian figures the Indian way in Hindi and Punjabi: crore and lakh instead of million (75.6 crore, not 756 million), and keep rupee signs and digits as in English.';
@@ -37,9 +40,9 @@ ${lines.join('\n')}
 export type WriteItem = { id: string; title: string; sourceName: string; text: string };
 const MAX_TEXT = 3500;
 
-export function buildWriteRequest(date: string, items: WriteItem[]) {
+export function buildWriteRequest(date: string, items: WriteItem[], withTranslations = false) {
   const stories = items.map((item) => JSON.stringify({ id: item.id, headline: item.title, source: item.sourceName, text: item.text.slice(0, MAX_TEXT) || '(no article text available, so use the headline only and write less)' }));
-  return `TASK: Write the Current Affairs stories for ${date} for Indian government exam preparation (SSC, Banking, Punjab state exams), in English, Hindi and Punjabi.
+  return `TASK: Write the Current Affairs stories for ${date} for Indian government exam preparation (SSC, Banking, Punjab state exams), ${withTranslations ? 'in English, Hindi and Punjabi' : 'in English only (Hindi and Punjabi are made later, so do not write them)'}.
 
 Below are the chosen news items, one JSON object per line, with the article text. Write one finished story for each.
 
@@ -49,10 +52,12 @@ RULES
 3. Make every bullet add something. Do not write bullets such as "Issued by X" or "Titled Y" that repeat the headline.
 4. "whyItMatters" must say something specific to this story, not a generic line about exams.
 5. Practice questions (1-2 per story) must test a fact worth remembering: a figure, date, name, place, body, article/section or concept. They must not be answerable just by reading the headline. All four options must be plausible and of the same kind. Never use options from unrelated stories. Vary the position of the correct answer: "answer" is 0, 1, 2 or 3 and should not always be 0.
-6. Hindi uses only Devanagari script and Punjabi only Gurmukhi script. No English words in brackets. Keep names, numbers and dates the same as English. ${crore}
+${withTranslations ? `6. Hindi uses only Devanagari script and Punjabi only Gurmukhi script. No English words in brackets. Keep names, numbers and dates the same as English. ${crore}
 7. Use these preferred terms. If you are not sure of a Hindi or Punjabi term, write the English word in that script instead of inventing a word:
 ${glossaryLines()}
-8. "pictureIdea": the exact proper name of the ONE real, photographable subject of the story: an institution or building ("Reserve Bank of India headquarters Mumbai"), a named place ("Kovalam Vizhinjam port"), a named person who holds office, a named ship, aircraft, satellite or monument. 2-5 words. Do NOT use events, topics, agreements, reports or concepts ("rate cut", "trade deal", "inflation"), and do not describe a scene. If the story has no such subject, use "". An empty idea is better than a loose one.
+` : `6. Write clear, simple English. Do not write Hindi or Punjabi.
+7. Write Indian figures the Indian way: crore and lakh instead of million where natural.
+`}8. "pictureIdea": the exact proper name of the ONE real, photographable subject of the story: an institution or building ("Reserve Bank of India headquarters Mumbai"), a named place ("Kovalam Vizhinjam port"), a named person who holds office, a named ship, aircraft, satellite or monument. 2-5 words. Do NOT use events, topics, agreements, reports or concepts ("rate cut", "trade deal", "inflation"), and do not describe a scene. If the story has no such subject, use "". An empty idea is better than a loose one.
 8b. "pictureUrl": a direct https link to ONE image file (ending .jpg, .jpeg, .png or .webp) of that subject, only from a place where you are confident the exact file exists: Wikimedia Commons (upload.wikimedia.org), or an official site such as pib.gov.in, rbi.org.in, isro.gov.in, a ministry or the institution itself. If you are not sure the exact file exists, use "". NEVER invent or guess a link: a wrong link is worse than none, and the panel checks every link and drops the ones that do not load. "pictureCredit": the site or photographer name, for example "Wikimedia Commons" or "PIB".
 9. "quickFacts": only when the story is mainly about ONE institution, organisation, body or country, give a small fact box about it: {"name":"","rows":[{"label":"","value":""}]} with 3-6 rows. Institutions: Headquarters, Established, Type, Head. Countries: Capital, Currency, Head of state or government. Other rows: well-established facts (headquarters, capital, currency, year founded). Always include the CURRENT head (Governor, Chairman, President, Director-General, Chief, Lieutenant Governor, Prime Minister), because exams ask who heads an institution. Take the name from the article if it gives one; otherwise find the present holder with Google Search, because appointments change and an out-of-date head is a serious error. If you are not sure who holds the post today, leave that one row out instead of guessing. Use {"name":"","rows":[]} when no single entity fits. Never guess.
 
@@ -66,12 +71,12 @@ STORY FORMAT (plain text, no markdown):
 - "categories": up to 3 keys from: ${TAGS.map((tag) => tag.key).join(', ')}
 - "pictureIdea": see rule 8
 - "pictureUrl" and "pictureCredit": see rule 8b
-- "quickFacts": see rule 9 (also give it in "hi" and "pa", in their script, with the same rows in the same order)
+- "quickFacts": see rule 9${withTranslations ? ' (also give it in "hi" and "pa", in their script, with the same rows in the same order)' : ''}
 - "mcqs": each has "question", "options" (exactly 4), "answer" (0-3) and "explanation"
-- "hi" and "pa": the same fields (headline, summary, keyPoints, background, whyItMatters, revision, mcqs), with the same number of questions and the same option order as English
+${withTranslations ? `- "hi" and "pa": the same fields (headline, summary, keyPoints, background, whyItMatters, revision, mcqs), with the same number of questions and the same option order as English` : ''}
 
 REPLY FORMAT: one JSON object only, in a code block, and if you can also offer it as a downloadable file named stories-${date}.json:
-{"stories":[{"id":"<id from the list>","headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","categories":[""],"pictureIdea":"","pictureUrl":"","pictureCredit":"","quickFacts":{"name":"","rows":[{"label":"","value":""}]},"mcqs":[{"question":"","options":["","","",""],"answer":0,"explanation":""}],"hi":{"headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","quickFacts":{"name":"","rows":[]},"mcqs":[]},"pa":{"headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","quickFacts":{"name":"","rows":[]},"mcqs":[]}}]}
+{"stories":[{"id":"<id from the list>","headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","categories":[""],"pictureIdea":"","pictureUrl":"","pictureCredit":"","quickFacts":{"name":"","rows":[{"label":"","value":""}]},"mcqs":[{"question":"","options":["","","",""],"answer":0,"explanation":""}]${withTranslations ? `,"hi":{"headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","quickFacts":{"name":"","rows":[]},"mcqs":[]},"pa":{"headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","quickFacts":{"name":"","rows":[]},"mcqs":[]}` : ''}}]}
 
 STORIES (${items.length}):
 ${stories.join('\n')}
@@ -184,6 +189,8 @@ export function readHandoff(text: string, headlines: HandoffHeadline[], existing
   const data = extractJson(text);
   const list = Array.isArray(data) ? data : record(data).stories;
   if (!Array.isArray(list) || list.length === 0) throw new Error('The reply has no stories. It should look like {"stories":[…]}.');
+  // An English-only reply is expected, not a mistake: only complain about missing translations when some story has them.
+  const replyHasTranslations = list.some((entry) => TRANSLATIONS.some((language) => Object.keys(record(record(entry)[language])).length > 0));
   const byId = new Map(headlines.map((item) => [item.id, item]));
   const stories: Story[] = [];
   const skipped: string[] = [];
@@ -217,7 +224,7 @@ export function readHandoff(text: string, headlines: HandoffHeadline[], existing
     const translations: Story['translations'] = {};
     for (const language of TRANSLATIONS) {
       const piece = record(item[language]);
-      if (Object.keys(piece).length === 0) { notes.push(`no ${language === 'hi' ? 'Hindi' : 'Punjabi'} version`); continue; }
+      if (Object.keys(piece).length === 0) { if (replyHasTranslations) notes.push(`no ${language === 'hi' ? 'Hindi' : 'Punjabi'} version`); continue; }
       const raw = parseText(piece, notes);
       const aligned = raw.mcqs.length === text.mcqs.length;
       // The English was shuffled, so a translation is shuffled the same way (question by question).
