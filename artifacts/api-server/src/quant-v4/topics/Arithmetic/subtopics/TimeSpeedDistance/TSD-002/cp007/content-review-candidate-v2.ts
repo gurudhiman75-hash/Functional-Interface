@@ -213,3 +213,31 @@ export function buildCp007ContentReviewCandidateV2() {
   }
   return Object.freeze(out);
 }
+
+
+/**
+ * Worked calculation lines for one CP-007 case, in the same labels and units as
+ * the content-review candidate. Used by Question Studio to show the numbers.
+ * Returns the display answer so callers can check it against the frozen answer.
+ */
+export function cp007WorkedStepLines(
+  authorityKey: Parameters<typeof generateCp007ExecutableCase>[0],
+  caseIndex: number,
+  language: TsdCp007QuestionStudioLanguage,
+  stem: string,
+  answerText: string,
+): { steps: string[]; answer: string } {
+  const localeIndex = language === "en" ? 0 : language === "hi" ? 1 : 2;
+  const g = generateCp007ExecutableCase(authorityKey, `cp007:${authorityKey}:${caseIndex}`);
+  const { lines, actual } = calculations(g);
+  const outputKmh = /(?:km\/h|किमी\/घंटा|ਕਿਮੀ\/ਘੰਟਾ)\s*\.?$/u.test(answerText.trim());
+  const unit = outputKmh ? "KMH" : g.solution.unit;
+  const shown = (v: Rational) => (outputKmh ? multiply(v, KMH) : v);
+  const answer = unit === "CLOCK_SECOND" ? clock(actual) : text(shown(actual));
+  const steps = lines.filter((line) => line.calculation !== text(line.value)).map((line) => `${LABELS[line.label][localeIndex]} = ${line.calculation} = ${line.unit === "CLOCK_SECOND" ? clock(line.value) : text(line.value)}${UNIT[line.unit][localeIndex] ? ` ${UNIT[line.unit][localeIndex]}` : ""}.`);
+  if (/km\/h|किमी\/घंटा|ਕਿਮੀ\/ਘੰਟਾ/u.test(stem) && g.input.speed) {
+    steps.unshift(`${LABELS.speed[localeIndex]} = ${text(multiply(g.input.speed, KMH))} × 5/18 = ${text(g.input.speed)} ${UNIT.METRE_PER_SECOND[localeIndex]}.`);
+  }
+  if (outputKmh) steps.push(`${LABELS.speed[localeIndex]} = ${text(actual)} × 18/5 = ${text(shown(actual))} km/h.`);
+  return { steps, answer };
+}
