@@ -5,7 +5,7 @@ import { showToast } from '@/components/shared/toast';
 import { Button } from '@/components/ui/button';
 import { checkPictures } from '@/features/current-affairs/picture-check';
 import {
-  buildPickRequest, buildWriteRequest, readHandoff, readPicks, writeBatchSize, type HandoffHeadline, type HandoffResult, type Picked, type WriteItem,
+  buildPickRequest, buildWriteRequest, readHandoff, readPicks, BATCH_OPTIONS, DEFAULT_BATCH, type HandoffHeadline, type HandoffResult, type Picked, type WriteItem,
 } from '@/features/current-affairs/ai-handoff';
 import { getSourceText, type Story } from '@/features/current-affairs/quick-desk-api';
 
@@ -19,7 +19,7 @@ const save = (name: string, text: string) => {
 
 function Pick({ label, accept, disabled, onText, children }: { label: string; accept: string; disabled: boolean; onText: (text: string) => void; children?: ReactNode }) {
   const file = useRef<HTMLInputElement>(null);
-  const [paste, setPaste] = useState(false);
+  const [paste, setPaste] = useState(true);
   const [text, setText] = useState('');
   return <div className="space-y-2">
     <div className="flex flex-wrap items-center gap-2">
@@ -40,7 +40,8 @@ export function GeminiHandoff({ date, headlines, added, disabled, onAdd }: {
   date: string; headlines: HandoffHeadline[]; added: ReadonlySet<string>; disabled: boolean; onAdd: (stories: Story[]) => void;
 }) {
   const [count, setCount] = useState(0);
-  const [withTranslations, setWithTranslations] = useState(false);
+  const [withTranslations, setWithTranslations] = useState(true);
+  const [batch, setBatch] = useState<number>(DEFAULT_BATCH);
   const [picks, setPicks] = useState<Picked[] | null>(null);
   const [skippedPicks, setSkippedPicks] = useState<string[]>([]);
   const [chosen, setChosen] = useState<Set<string>>(new Set());
@@ -59,7 +60,6 @@ export function GeminiHandoff({ date, headlines, added, disabled, onAdd }: {
     } catch (error) { setPicks(null); fail('Could not read the picks', error); }
   };
 
-  const batch = writeBatchSize(withTranslations);
   const downloadStories = async (part: number) => {
     const all = (picks ?? []).filter((pick) => chosen.has(pick.id));
     const list = all.slice(part * batch, (part + 1) * batch);
@@ -131,10 +131,19 @@ export function GeminiHandoff({ date, headlines, added, disabled, onAdd }: {
         </li>)}
       </ul>
       {skippedPicks.length > 0 ? <p className="text-xs text-muted-foreground">{skippedPicks.length} entries were left out. {skippedPicks.slice(0, 2).join('; ')}{skippedPicks.length > 2 ? '…' : ''}</p> : null}
-      <label className="flex items-start gap-2 text-xs">
-        <input type="checkbox" className="mt-0.5" checked={withTranslations} onChange={(event) => setWithTranslations(event.target.checked)} />
-        <span>Also ask Gemini for Hindi and Punjabi. This makes each reply about five times longer and often fails, so only {writeBatchSize(true)} stories fit per file. Unticked, Gemini writes English only ({writeBatchSize(false)} per file), and you translate afterwards with <strong>Translate all with AI</strong> in the panel.</span>
-      </label>
+      <div className="space-y-1.5 text-xs">
+        <label className="flex items-start gap-2">
+          <input type="checkbox" className="mt-0.5" checked={withTranslations} onChange={(event) => setWithTranslations(event.target.checked)} />
+          <span>Ask Gemini for Hindi and Punjabi too. Untick for English only: much shorter replies, then translate with <strong>Translate all with AI</strong> in the panel.</span>
+        </label>
+        <label className="flex items-center gap-2">
+          <span>Stories per file</span>
+          <select className="rounded-md border bg-background px-2 py-1" aria-label="Stories per file" value={batch} onChange={(event) => setBatch(Number(event.target.value))}>
+            {BATCH_OPTIONS.map((value) => <option key={value} value={value}>{value}</option>)}
+          </select>
+          <span className="text-muted-foreground">Use fewer if Gemini fails; task mode can often take more.</span>
+        </label>
+      </div>
       {chosen.size > batch ? <p className="text-xs text-muted-foreground">{chosen.size} stories is a lot for one reply, so the writing is split into files of up to {batch}. Do one file at a time: Gemini, then step 3, then the next.</p> : null}
       <div className="flex flex-wrap gap-2">
         {Array.from({ length: Math.max(1, Math.ceil(chosen.size / batch)) }, (_, part) => <Button key={part} size="sm" disabled={disabled || chosen.size === 0 || Boolean(preparing)} onClick={() => void downloadStories(part)}>

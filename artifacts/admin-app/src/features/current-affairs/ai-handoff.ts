@@ -9,10 +9,9 @@ export type HandoffHeadline = { id: string; title: string; url: string; sourceNa
 const HEAD_LABEL = /governor|chairman|chairperson|president|prime minister|chief|director|\bhead\b|minister|secretary|ceo|managing|commissioner|speaker|leader|general/i;
 const MAX_HEADLINES = 400;
 /** Stories per writing file: three languages each make a long reply, so big days are split. */
-export const WRITE_BATCH = 15;
-/** With Hindi and Punjabi in the same reply a story is about five times longer, so far fewer fit. */
-export const WRITE_BATCH_ALL_LANGUAGES = 4;
-export const writeBatchSize = (withTranslations: boolean) => (withTranslations ? WRITE_BATCH_ALL_LANGUAGES : WRITE_BATCH);
+/** Stories per writing file. A reply with Hindi and Punjabi is far longer, so fewer fit; task mode may manage more. */
+export const BATCH_OPTIONS = [4, 8, 12, 15] as const;
+export const DEFAULT_BATCH = 12;
 const LANGUAGE_NAME: Record<Translation, string> = { hi: 'Hindi (Devanagari script only)', pa: 'Punjabi (Gurmukhi script only)' };
 
 const crore = 'Write Indian figures the Indian way in Hindi and Punjabi: crore and lakh instead of million (75.6 crore, not 756 million), and keep rupee signs and digits as in English.';
@@ -40,7 +39,7 @@ ${lines.join('\n')}
 export type WriteItem = { id: string; title: string; sourceName: string; text: string };
 const MAX_TEXT = 3500;
 
-export function buildWriteRequest(date: string, items: WriteItem[], withTranslations = false) {
+export function buildWriteRequest(date: string, items: WriteItem[], withTranslations = true) {
   const stories = items.map((item) => JSON.stringify({ id: item.id, headline: item.title, source: item.sourceName, text: item.text.slice(0, MAX_TEXT) || '(no article text available, so use the headline only and write less)' }));
   return `TASK: Write the Current Affairs stories for ${date} for Indian government exam preparation (SSC, Banking, Punjab state exams), ${withTranslations ? 'in English, Hindi and Punjabi' : 'in English only (Hindi and Punjabi are made later, so do not write them)'}.
 
