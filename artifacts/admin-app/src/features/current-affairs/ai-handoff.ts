@@ -57,7 +57,7 @@ ${glossaryLines()}
 ` : `6. Write clear, simple English. Do not write Hindi or Punjabi.
 7. Write Indian figures the Indian way: crore and lakh instead of million where natural.
 `}8. "pictureIdea": the exact proper name of the ONE real, photographable subject of the story: an institution or building ("Reserve Bank of India headquarters Mumbai"), a named place ("Kovalam Vizhinjam port"), a named person who holds office, a named ship, aircraft, satellite or monument. 2-5 words. Do NOT use events, topics, agreements, reports or concepts ("rate cut", "trade deal", "inflation"), and do not describe a scene. If the story has no such subject, use "". An empty idea is better than a loose one.
-8b. "pictureUrl": a direct https link to ONE image file (ending .jpg, .jpeg, .png or .webp) of that subject, only from a place where you are confident the exact file exists: Wikimedia Commons (upload.wikimedia.org), or an official site such as pib.gov.in, rbi.org.in, isro.gov.in, a ministry or the institution itself. If you are not sure the exact file exists, use "". NEVER invent or guess a link: a wrong link is worse than none, and the panel checks every link and drops the ones that do not load. "pictureCredit": the site or photographer name, for example "Wikimedia Commons" or "PIB".
+8b. "pictureUrl": a direct https link to ONE image file of the subject in rule 8, taken from any relevant, reachable source: Wikimedia Commons, official government or institution sites (pib.gov.in, rbi.org.in, isro.gov.in, ministries), news agencies, Wikipedia, or any other site. Search the web for it and give the best real image you actually found for EVERY story that has a picture idea; do not leave it blank just because it is not from a preferred site. The link must open the image file itself (usually ending .jpg, .jpeg, .png or .webp), not a web page. Never invent or guess a link; the panel checks every link and drops any that do not load. "pictureCredit": the site or photographer name, for example "Wikimedia Commons", "PIB" or "The Hindu".
 9. "quickFacts": only when the story is mainly about ONE institution, organisation, body or country, give a small fact box about it: {"name":"","rows":[{"label":"","value":""}]} with 3-6 rows. Institutions: Headquarters, Established, Type, Head. Countries: Capital, Currency, Head of state or government. Other rows: well-established facts (headquarters, capital, currency, year founded). Always include the CURRENT head (Governor, Chairman, President, Director-General, Chief, Lieutenant Governor, Prime Minister), because exams ask who heads an institution. Take the name from the article if it gives one; otherwise find the present holder with Google Search, because appointments change and an out-of-date head is a serious error. If you are not sure who holds the post today, leave that one row out instead of guessing. Use {"name":"","rows":[]} when no single entity fits. Never guess.
 
 STORY FORMAT (plain text, no markdown):
@@ -239,8 +239,9 @@ export function readHandoff(text: string, headlines: HandoffHeadline[], existing
     }
     const categories = asList(item.categories).filter((key) => keys.has(key)).slice(0, 4);
     const idea = asText(item.pictureIdea).slice(0, 80);
+    // Any https address is accepted here; the browser check afterwards drops anything that is not a loadable picture.
     const pictureUrl = asText(item.pictureUrl);
-    const image = /^https:\/\/[^\s"]+\.(?:jpe?g|png|webp)(?:\?[^\s"]*)?$/i.test(pictureUrl)
+    const image = /^https:\/\/[^\s"<>]+$/i.test(pictureUrl)
       ? { url: pictureUrl, caption: idea, credit: asText(item.pictureCredit).slice(0, 80) } : undefined;
     stories.push(emptyStory({ ...text, url: source.url, sourceName: source.sourceName, categories, translations, ...(idea ? { editorNote: `Picture idea: ${idea}` } : {}), ...(image ? { image } : {}) }));
     for (const note of [...new Set(notes)]) warnings.push(`${text.title.slice(0, 60)}: ${note}`);
