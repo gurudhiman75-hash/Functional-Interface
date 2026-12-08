@@ -14,6 +14,6 @@ for (const cp of ["TSD-CP-010", "TSD-CP-011", "TSD-CP-012"]) {
     }
   }
   log(cp, "worked", worked, "of", total);
-  assert.ok(worked / total > (cp === "TSD-CP-010" ? 0.4 : cp === "TSD-CP-012" ? 0.8 : 0.9), `${cp} too few worked`);
+  assert.ok(worked / total > (cp === "TSD-CP-010" ? 0.95 : cp === "TSD-CP-012" ? 0.8 : 0.9), `${cp} too few worked`);
 }
 log("tsd-002-late-worked-explanations ok");
