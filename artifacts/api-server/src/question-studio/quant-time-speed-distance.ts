@@ -81,6 +81,8 @@ function inferCheckpointFromQl(value: unknown): string | undefined {
   const match = String(value ?? "").trim().toUpperCase().match(/^TSD-QL-(\d{3})$/u);
   if (!match) return undefined;
   const ordinal = Number(match[1]);
+  if ([8, 23, 24, 26, 27, 29, 34, 36].includes(ordinal) || (ordinal >= 38 && ordinal <= 47)) return "TSD-CP-003";
+  if (ordinal >= 48 && ordinal <= 57) return "TSD-CP-004";
   if (ordinal >= 58 && ordinal <= 70) return "TSD-CP-005";
   if (ordinal >= 71 && ordinal <= 83) return "TSD-CP-006";
   if (ordinal >= 84 && ordinal <= 94) return "TSD-CP-007";
@@ -158,9 +160,9 @@ export function tsd001EnginePackage(): QuestionStudioPackageDefinition {
     metadata: {
       canonicalLifecycle: "FROZEN",
       studioCheckpointIds: [...TSD_001_QUESTION_STUDIO_CP_IDS],
-      frozenButNotStudioCheckpointIds: ["TSD-CP-003", "TSD-CP-004"],
-      permanentQlRange: "TSD-QL-058..TSD-QL-083",
-      sourceAuthority: "TSD-001 frozen multilingual CP005-CP006 authorities",
+      frozenButNotStudioCheckpointIds: [],
+      permanentQlRange: "TSD-QL-008..TSD-QL-083",
+      sourceAuthority: "TSD-001 frozen multilingual CP003-CP006 authorities",
     },
   };
 }
@@ -515,7 +517,7 @@ export async function generateTsdEngineBatch(
   const packageId = normalizeSelector(request.packageId);
   const checkpoint = requestedCheckpoint(request);
   const inferredPackage = checkpoint && (
-    checkpoint === "TSD-CP-005" || checkpoint === "TSD-CP-006"
+    checkpoint === "TSD-CP-003" || checkpoint === "TSD-CP-004" || checkpoint === "TSD-CP-005" || checkpoint === "TSD-CP-006"
   )
     ? "TSD-001"
     : checkpoint?.startsWith("TSD-CP-")

@@ -141,7 +141,7 @@ for (const entry of TSD_CANONICAL_LIFECYCLE) {
 
 const package1 = tsd001EnginePackage();
 const package2 = tsd002EnginePackage();
-assert.deepEqual(package1.cpIds, ["TSD-CP-005", "TSD-CP-006"]);
+assert.deepEqual(package1.cpIds, ["TSD-CP-003", "TSD-CP-004", "TSD-CP-005", "TSD-CP-006"]);
 assert.deepEqual(package2.cpIds, ["TSD-CP-007", "TSD-CP-008", "TSD-CP-009", "TSD-CP-010", "TSD-CP-011", "TSD-CP-012"]);
 for (const pkg of [package1, package2]) {
   assert.equal(pkg.lifecycleStage, "REVIEW_ONLY");
@@ -164,7 +164,7 @@ for (const lockedCp of ["TSD-CP-010", "TSD-CP-011", "TSD-CP-012"]) {
 let registeredStudioCases = 0;
 for (const [cpId, qlIds] of Object.entries(CP_QL_IDS).filter(([cp]) => {
   const ordinal = Number(cp.slice(-3));
-  return ordinal >= 5 && ordinal <= 12;
+  return ordinal >= 3 && ordinal <= 12;
 })) {
   const ordinal = Number(cpId.slice(-3));
   const packageId = ordinal <= 6 ? "TSD-001" : "TSD-002";
@@ -193,7 +193,7 @@ for (const [cpId, qlIds] of Object.entries(CP_QL_IDS).filter(([cp]) => {
     }
   }
 }
-assert.equal(registeredStudioCases, 255, "Expected 85 registered TSD QLs across three languages");
+assert.equal(registeredStudioCases, 315, "Expected 105 registered TSD QLs across three languages");
 
 for (const pkg of [
   TSD_CP010_STUDIO_CANDIDATE_PACKAGE,
