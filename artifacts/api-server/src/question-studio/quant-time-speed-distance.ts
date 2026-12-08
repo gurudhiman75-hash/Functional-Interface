@@ -19,6 +19,7 @@ import {
   TSD_CP009_QUESTION_STUDIO_DETERMINISTIC_REVIEW_COMBINATIONS,
   previewTsdCp009QuestionStudioReview,
 } from "../quant-v4/topics/Arithmetic/subtopics/TimeSpeedDistance/TSD-002/cp009/question-studio-review-adapter";
+import { buildTsdStepExplanation } from "../quant-v4/topics/Arithmetic/subtopics/TimeSpeedDistance/TSD-001/tsd-step-explanations";
 import { polishTsdExplanationLines } from "./tsd-explanation-polish";
 import { TSD_CANONICAL_LIFECYCLE } from "../quant-v4/topics/Arithmetic/subtopics/TimeSpeedDistance/canonical-lifecycle";
 import {
@@ -249,8 +250,14 @@ function withReviewLifecycle(
   const qlId = String(source.qlId ?? source.questionLanguageId ?? "").trim();
   const language = normalizeLanguage(source.language);
   const difficulty = normalizeDifficulty(source.difficultyBand ?? source.difficulty) ?? "Medium";
+  const stepLines = buildTsdStepExplanation(
+    String(source.taskKind ?? ""),
+    source.proceduralLogic ?? source.logic,
+    language,
+    String(answer ?? ""),
+  );
   const polishedLines = polishTsdExplanationLines(
-    flattenExplanation(source.explanation).split(/\n\n/u),
+    stepLines ?? flattenExplanation(source.explanation).split(/\n\n/u),
     language,
     String(answer ?? ""),
   );
