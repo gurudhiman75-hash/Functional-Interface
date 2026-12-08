@@ -179,3 +179,11 @@ describe('English-only writing file', () => {
     expect(readHandoff(reply, heads).warnings.filter((warning) => warning.includes('version'))).toEqual([]);
   });
 });
+
+describe('picture source rule', () => {
+  it('tells Gemini not to use Wikimedia or Wikipedia', () => {
+    const text = buildWriteRequest('2026-12-08', [{ id: 'h1', title: 'X', sourceName: 'PIB', text: 'T' }]);
+    expect(text).toContain('Do NOT use Wikimedia');
+    expect(text).toContain('wikipedia.org');
+  });
+});
