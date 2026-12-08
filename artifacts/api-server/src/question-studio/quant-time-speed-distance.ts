@@ -19,6 +19,7 @@ import {
   TSD_CP009_QUESTION_STUDIO_DETERMINISTIC_REVIEW_COMBINATIONS,
   previewTsdCp009QuestionStudioReview,
 } from "../quant-v4/topics/Arithmetic/subtopics/TimeSpeedDistance/TSD-002/cp009/question-studio-review-adapter";
+import { polishTsdExplanationLines } from "./tsd-explanation-polish";
 import { TSD_CANONICAL_LIFECYCLE } from "../quant-v4/topics/Arithmetic/subtopics/TimeSpeedDistance/canonical-lifecycle";
 import {
   QUESTION_STUDIO_STANDARD_REVIEW_ONLY_LIFECYCLE_V1,
@@ -248,7 +249,18 @@ function withReviewLifecycle(
   const qlId = String(source.qlId ?? source.questionLanguageId ?? "").trim();
   const language = normalizeLanguage(source.language);
   const difficulty = normalizeDifficulty(source.difficultyBand ?? source.difficulty) ?? "Medium";
-  const explanation = flattenExplanation(source.explanation);
+  const polishedLines = polishTsdExplanationLines(
+    flattenExplanation(source.explanation).split(/\n\n/u),
+    language,
+    String(answer ?? ""),
+  );
+  const explanation = polishedLines.join("\n\n");
+  const rawPackageExplanation = source.packageExplanation
+    ?? (source.explanation && typeof source.explanation === "object" ? source.explanation : undefined);
+  const packageExplanation = rawPackageExplanation && typeof rawPackageExplanation === "object"
+    && Array.isArray((rawPackageExplanation as { lines?: unknown }).lines)
+    ? { ...(rawPackageExplanation as Record<string, unknown>), lines: polishedLines }
+    : rawPackageExplanation;
   const validationSource =
     source.validation && typeof source.validation === "object"
       ? source.validation as Record<string, unknown>
@@ -274,9 +286,7 @@ function withReviewLifecycle(
       rounding: "exact",
     },
     explanation,
-    packageExplanation:
-      source.packageExplanation
-      ?? (source.explanation && typeof source.explanation === "object" ? source.explanation : undefined),
+    packageExplanation,
     difficulty,
     difficultyLabel: difficulty,
     patternId: packageId,
