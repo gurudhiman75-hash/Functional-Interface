@@ -434,3 +434,8 @@ export function previewTsdCp008QuestionStudioReview(request: TsdCp008QuestionStu
     questions: Object.freeze(questions),
   });
 }
+
+/** Exact review case behind a generated CP-008 Studio question (used for worked explanations). */
+export function cp008ReviewCaseFor(qlId: string, caseNumber: number): TsdCp008EnglishReviewCase | undefined {
+  return casesByQl.get(qlId as TsdCp008QuestionStudioQlId)?.[caseNumber - 1];
+}

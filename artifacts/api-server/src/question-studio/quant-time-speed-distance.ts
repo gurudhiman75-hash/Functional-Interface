@@ -19,8 +19,7 @@ import {
   TSD_CP009_QUESTION_STUDIO_DETERMINISTIC_REVIEW_COMBINATIONS,
   previewTsdCp009QuestionStudioReview,
 } from "../quant-v4/topics/Arithmetic/subtopics/TimeSpeedDistance/TSD-002/cp009/question-studio-review-adapter";
-import { cp007WorkedStepLines } from "../quant-v4/topics/Arithmetic/subtopics/TimeSpeedDistance/TSD-002/cp007/content-review-candidate-v2";
-import { TSD_CP007_PERMANENT_QL_ALLOCATIONS } from "../quant-v4/topics/Arithmetic/subtopics/TimeSpeedDistance/TSD-002/cp007/ql-allocation";
+import { tsd002WorkedExplanation } from "./tsd-002-worked-explanations";
 import { buildTsdStepExplanation } from "../quant-v4/topics/Arithmetic/subtopics/TimeSpeedDistance/TSD-001/tsd-step-explanations";
 import { polishTsdExplanationLines } from "./tsd-explanation-polish";
 import { TSD_CANONICAL_LIFECYCLE } from "../quant-v4/topics/Arithmetic/subtopics/TimeSpeedDistance/canonical-lifecycle";
@@ -241,41 +240,6 @@ function transportSafe(value: unknown): unknown {
   return value;
 }
 
-const ANSWER_SENTENCE = /\s*(?:Therefore, the answer is|अतः उत्तर|ਇਸ ਲਈ ਉੱਤਰ)[^]*$/u;
-
-/** CP-007: keep the question-specific reasoning sentence, then show the worked numbers. */
-function cp007WorkedExplanation(
-  source: Readonly<Record<string, unknown>>,
-  checkpointId: string,
-  qlId: string,
-  language: QuestionStudioLanguage,
-  answer: string,
-): string[] | null {
-  if (checkpointId !== "TSD-CP-007") return null;
-  const parameters = source.parameters as { caseIndex?: unknown } | undefined;
-  const allocation = TSD_CP007_PERMANENT_QL_ALLOCATIONS.find((entry) => entry.permanentQlId === qlId);
-  if (!allocation || typeof parameters?.caseIndex !== "number") return null;
-  try {
-    const worked = cp007WorkedStepLines(
-      allocation.authorityKey as never,
-      parameters.caseIndex,
-      language,
-      String(source.stem ?? source.text ?? ""),
-      answer,
-    );
-    const digits = (value: string) => (value.match(/\d+/gu) ?? []).join(",");
-    if (!worked.steps.length || digits(worked.answer) !== digits(answer)) return null;
-    const paragraphs = flattenExplanation(source.explanation).split(/\n\n/u);
-    const reasoning = paragraphs
-      .slice(1)
-      .map((paragraph) => paragraph.replace(ANSWER_SENTENCE, "").trim())
-      .filter(Boolean);
-    return [...reasoning, ...worked.steps];
-  } catch {
-    return null;
-  }
-}
-
 function withReviewLifecycle(
   source: Readonly<Record<string, unknown>>,
   checkpointId: string,
@@ -293,7 +257,16 @@ function withReviewLifecycle(
     language,
     String(answer ?? ""),
   );
-  const workedLines = stepLines ?? cp007WorkedExplanation(source, checkpointId, qlId, language, String(answer ?? ""));
+  const workedLines = stepLines ?? tsd002WorkedExplanation({
+    checkpointId,
+    qlId,
+    language,
+    answer: String(answer ?? ""),
+    stem: String(source.stem ?? source.text ?? ""),
+    flatExplanation: flattenExplanation(source.explanation),
+    parameters: source.parameters as Record<string, unknown> | undefined,
+    familyId: typeof source.familyId === "string" ? source.familyId : undefined,
+  });
   const polishedLines = polishTsdExplanationLines(
     workedLines ?? flattenExplanation(source.explanation).split(/\n\n/u),
     language,
