@@ -10,7 +10,7 @@ const ANSWER_SENTENCE = /\s*(?:Therefore, the answer is|अतः उत्त�
 
 /** Hindi/Punjabi stems in this chapter say गति/ਗਤੀ; keep the worked lines consistent with them. */
 function localise(text: string, language: Lang): string {
-  text = text.replace(/\((\d+(?:\.\d+)?(?:\/\d+)?)\)/gu, "$1");
+  text = text.replace(/\((\d+(?: \d+\/\d+|\.\d+|\/\d+)?)\)/gu, "$1");
   if (language === "hi") return text.replace(/चाल/gu, "गति");
   if (language === "pa") return text.replace(/ਚਾਲ/gu, "ਗਤੀ").replace(/ਰਫ਼ਤਾਰ/gu, "ਗਤੀ");
   return text;
