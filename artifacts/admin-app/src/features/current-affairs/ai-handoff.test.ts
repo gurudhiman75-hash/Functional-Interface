@@ -153,9 +153,12 @@ describe('picture links from the AI', () => {
     expect(read({ pictureUrl: 'https://upload.wikimedia.org/a/ab/RBI.jpg', pictureCredit: 'Wikimedia Commons' }).image)
       .toEqual({ url: 'https://upload.wikimedia.org/a/ab/RBI.jpg', caption: 'RBI headquarters Mumbai', credit: 'Wikimedia Commons' });
   });
-  it('ignores links that are not https image files', () => {
+  it('accepts any https address, since the browser check decides if it is a picture', () => {
+    expect(read({ pictureUrl: 'https://cdn.example.com/images/abc?w=1200' }).image?.url).toBe('https://cdn.example.com/images/abc?w=1200');
+  });
+  it('ignores empty and non-https links', () => {
     expect(read({ pictureUrl: 'http://x.test/a.jpg' }).image).toBeUndefined();
-    expect(read({ pictureUrl: 'https://x.test/page.html' }).image).toBeUndefined();
+    expect(read({ pictureUrl: 'see the PIB website' }).image).toBeUndefined();
     expect(read({ pictureUrl: '' }).image).toBeUndefined();
   });
 });
