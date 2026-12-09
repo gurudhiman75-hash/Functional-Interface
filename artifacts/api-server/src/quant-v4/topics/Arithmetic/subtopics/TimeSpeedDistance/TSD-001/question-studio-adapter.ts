@@ -11,10 +11,10 @@ import {
   TSD_CP006_HI_PA_APPROVED_SOURCE_HEAD,
 } from "./cp006/localization/native-approved-freeze-v7";
 
-import { tsd001BasicQlIds, tsd001BasicRowsFor, type Tsd001BasicRow } from "./question-studio-adapter-cp003-cp004";
+import { TSD_001_ENGLISH_ONLY_STUDIO_CP_IDS, tsd001BasicQlIds, tsd001BasicRowsFor, type Tsd001BasicRow } from "./question-studio-adapter-cp003-cp004";
 
 export const TSD_001_QUESTION_STUDIO_PACKAGE_ID = "TSD-001" as const;
-export const TSD_001_QUESTION_STUDIO_CP_IDS = ["TSD-CP-003", "TSD-CP-004", "TSD-CP-005", "TSD-CP-006"] as const;
+export const TSD_001_QUESTION_STUDIO_CP_IDS = ["TSD-CP-001", "TSD-CP-002", "TSD-CP-003", "TSD-CP-004", "TSD-CP-005", "TSD-CP-006"] as const;
 export const TSD_001_QUESTION_STUDIO_LANGUAGES = ["en", "hi", "pa"] as const;
 export const TSD_001_QUESTION_STUDIO_RUNTIME_MODE = "QUESTION_STUDIO_REVIEW_ACTIVE" as const;
 export const TSD_001_QUESTION_STUDIO_REVIEW_STATUS = "FROZEN_MULTILINGUAL_REVIEW_SURFACE" as const;
@@ -119,6 +119,8 @@ const ENGLISH_BY_CP = new Map<Tsd001QuestionStudioCheckpointId, readonly English
 ]);
 
 const QL_IDS_BY_CP = new Map<Tsd001QuestionStudioCheckpointId, readonly Tsd001QuestionStudioQlId[]>();
+QL_IDS_BY_CP.set("TSD-CP-001", tsd001BasicQlIds("TSD-CP-001") as readonly Tsd001QuestionStudioQlId[]);
+QL_IDS_BY_CP.set("TSD-CP-002", tsd001BasicQlIds("TSD-CP-002") as readonly Tsd001QuestionStudioQlId[]);
 QL_IDS_BY_CP.set("TSD-CP-003", tsd001BasicQlIds("TSD-CP-003") as readonly Tsd001QuestionStudioQlId[]);
 QL_IDS_BY_CP.set("TSD-CP-004", tsd001BasicQlIds("TSD-CP-004") as readonly Tsd001QuestionStudioQlId[]);
 for (const cpId of ["TSD-CP-005", "TSD-CP-006"] as const) {
@@ -141,7 +143,13 @@ if (CP003_QL_IDS.length !== 18 || CP004_QL_IDS.length !== 10) {
   throw new Error("TSD-001 Question Studio adapter lost frozen CP003/CP004 QL coverage.");
 }
 
-const ALL_QL_IDS = Object.freeze([...CP003_QL_IDS, ...CP004_QL_IDS, ...CP005_QL_IDS, ...CP006_QL_IDS]) as readonly Tsd001QuestionStudioQlId[];
+const CP001_QL_IDS = QL_IDS_BY_CP.get("TSD-CP-001")!;
+const CP002_QL_IDS = QL_IDS_BY_CP.get("TSD-CP-002")!;
+if (CP001_QL_IDS.length !== 21 || CP002_QL_IDS.length !== 8) {
+  throw new Error("TSD-001 Question Studio adapter lost frozen CP001/CP002 QL coverage.");
+}
+
+const ALL_QL_IDS = Object.freeze([...CP001_QL_IDS, ...CP002_QL_IDS, ...CP003_QL_IDS, ...CP004_QL_IDS, ...CP005_QL_IDS, ...CP006_QL_IDS]) as readonly Tsd001QuestionStudioQlId[];
 
 export const TSD_001_QUESTION_STUDIO_PACKAGE = Object.freeze({
   id: TSD_001_QUESTION_STUDIO_PACKAGE_ID,
@@ -166,8 +174,10 @@ export const TSD_001_QUESTION_STUDIO_PACKAGE = Object.freeze({
   testEligibility: "INELIGIBLE",
   publiclyPublishable: false,
   questionStudioReviewOnly: true,
-  frozenQlRange: "TSD-QL-008..TSD-QL-083",
+  frozenQlRange: "TSD-QL-001..TSD-QL-083",
   frozenQlRangesByCheckpoint: Object.freeze({
+    "TSD-CP-001": "TSD-QL-001..TSD-QL-023 except carried QL-008, 023 (English only)",
+    "TSD-CP-002": "TSD-QL-024..TSD-QL-037 except carried QL-024, 026, 027, 029, 034, 036 (English only)",
     "TSD-CP-003": "TSD-QL-038..TSD-QL-047 plus carried QL-008, 023, 024, 026, 027, 029, 034, 036",
     "TSD-CP-004": "TSD-QL-048..TSD-QL-057",
     "TSD-CP-005": "TSD-QL-058..TSD-QL-070",
@@ -178,6 +188,8 @@ export const TSD_001_QUESTION_STUDIO_PACKAGE = Object.freeze({
 });
 
 function cpForQl(qlId: string): Tsd001QuestionStudioCheckpointId | undefined {
+  if (CP001_QL_IDS.includes(qlId as Tsd001QuestionStudioQlId)) return "TSD-CP-001";
+  if (CP002_QL_IDS.includes(qlId as Tsd001QuestionStudioQlId)) return "TSD-CP-002";
   if (CP003_QL_IDS.includes(qlId as Tsd001QuestionStudioQlId)) return "TSD-CP-003";
   if (CP004_QL_IDS.includes(qlId as Tsd001QuestionStudioQlId)) return "TSD-CP-004";
   if (CP005_QL_IDS.includes(qlId as Tsd001QuestionStudioQlId)) return "TSD-CP-005";
@@ -215,7 +227,7 @@ function basicRowAsFrozen(row: Tsd001BasicRow) {
 }
 
 function rowsFor(cpId: Tsd001QuestionStudioCheckpointId, language: Tsd001QuestionStudioLanguage, qlId: string): readonly any[] {
-  if (cpId === "TSD-CP-003" || cpId === "TSD-CP-004") {
+  if (cpId === "TSD-CP-001" || cpId === "TSD-CP-002" || cpId === "TSD-CP-003" || cpId === "TSD-CP-004") {
     return tsd001BasicRowsFor(cpId, language, qlId).map(basicRowAsFrozen);
   }
   if (language === "en") {
@@ -228,6 +240,14 @@ function rowsFor(cpId: Tsd001QuestionStudioCheckpointId, language: Tsd001Questio
 }
 
 function freezeTrace(cpId: Tsd001QuestionStudioCheckpointId) {
+  if (cpId === "TSD-CP-001" || cpId === "TSD-CP-002") {
+    return Object.freeze({
+      releaseId: `${cpId.replace("-CP-", "-CP")}-ENGLISH-FROZEN-STUDIO-REVIEW-V1`,
+      englishFreezeId: "TSD-001-ENGLISH-FROZEN",
+      nativeFreezeId: "NOT_AUTHORED",
+      nativeApprovedSourceHead: "NOT_AUTHORED",
+    });
+  }
   if (cpId === "TSD-CP-003") {
     return Object.freeze({
       releaseId: "TSD-CP003-MULTILINGUAL-FROZEN-STUDIO-REVIEW-V1",
@@ -402,7 +422,7 @@ export function generateTsd001QuestionStudioBatch(request: Tsd001QuestionStudioR
 
   const requestedCp = request.canonicalProblemId ?? request.cpId;
   if (requestedCp && !TSD_001_QUESTION_STUDIO_CP_IDS.includes(requestedCp as Tsd001QuestionStudioCheckpointId)) {
-    throw new Error(`TSD-001 Question Studio exposes frozen TSD-CP-003 to TSD-CP-006 only, not '${requestedCp}'.`);
+    throw new Error(`TSD-001 Question Studio exposes frozen TSD-CP-001 to TSD-CP-006 only, not '${requestedCp}'.`);
   }
 
   const explicitQl = request.questionLanguageId as Tsd001QuestionStudioQlId | undefined;
@@ -423,12 +443,18 @@ export function generateTsd001QuestionStudioBatch(request: Tsd001QuestionStudioR
     for (const qlId of QL_IDS_BY_CP.get(cpId) ?? []) {
       if (explicitQl && qlId !== explicitQl) continue;
       const rows = rowsFor(cpId, "en", qlId);
+      if (language !== "en" && !rowsFor(cpId, language, qlId).length) continue;
       if (!difficulty || rows.some((row: any) => difficultyOf(String((row.source ?? row).difficulty)) === difficulty)) {
         candidates.push({ cpId, qlId });
       }
     }
   }
-  if (!candidates.length) throw new Error("No frozen TSD-001 Question Studio rows match the requested filters.");
+  if (!candidates.length) {
+    if (language !== "en" && eligibleCpIds.every((id) => (TSD_001_ENGLISH_ONLY_STUDIO_CP_IDS as readonly string[]).includes(id))) {
+      throw new Error(`TSD-001 ${eligibleCpIds.join("/")} is English-only in Question Studio: Hindi and Punjabi text is not authored yet.`);
+    }
+    throw new Error("No frozen TSD-001 Question Studio rows match the requested filters.");
+  }
 
   const count = Math.min(1000, Math.max(1, Math.floor(Number(request.count ?? 1) || 1)));
   const batchSeed = request.seed ?? `tsd-001-studio:${Date.now()}`;
@@ -436,7 +462,9 @@ export function generateTsd001QuestionStudioBatch(request: Tsd001QuestionStudioR
   for (let index = 0; index < count; index += 1) {
     const candidate = candidates[hash(`${batchSeed}:candidate:${index}`) % candidates.length]!;
     const allVariants = rowsFor(candidate.cpId, language, candidate.qlId);
-    const expectedVariants = candidate.cpId === "TSD-CP-003" ? (allVariants.length === 6 ? 6 : 3) : 6;
+    const expectedVariants = candidate.cpId === "TSD-CP-001" || candidate.cpId === "TSD-CP-002"
+      ? rowsFor(candidate.cpId, "en", candidate.qlId).length
+      : candidate.cpId === "TSD-CP-003" ? (allVariants.length === 6 ? 6 : 3) : 6;
     if (allVariants.length !== expectedVariants) {
       throw new Error(`${candidate.qlId}/${language}: expected ${expectedVariants} frozen review variants, found ${allVariants.length}.`);
     }
@@ -454,7 +482,7 @@ export function generateTsd001QuestionStudioBatch(request: Tsd001QuestionStudioR
     generationContext: Object.freeze({
       generationDomain: "quant-v4",
       packageId: TSD_001_QUESTION_STUDIO_PACKAGE_ID,
-      checkpointId: checkpointsUsed.length === 1 ? checkpointsUsed[0] : "TSD-CP-003+TSD-CP-004+TSD-CP-005+TSD-CP-006",
+      checkpointId: checkpointsUsed.length === 1 ? checkpointsUsed[0] : "TSD-CP-001+TSD-CP-002+TSD-CP-003+TSD-CP-004+TSD-CP-005+TSD-CP-006",
       checkpointIds: checkpointsUsed,
       seed: batchSeed,
       timestamp: Date.now(),
@@ -465,7 +493,7 @@ export function generateTsd001QuestionStudioBatch(request: Tsd001QuestionStudioR
       publiclyPublishable: false,
       questionStudioReviewOnly: true,
       uniqueFrozenSurfacePerLanguage: 279,
-      frozenQlRange: "TSD-QL-008..TSD-QL-083",
+      frozenQlRange: "TSD-QL-001..TSD-QL-083",
     }),
     questionPackages: Object.freeze(results.map((item) => item.questionPackage)),
     questions: Object.freeze(results.map((item) => item.question)),

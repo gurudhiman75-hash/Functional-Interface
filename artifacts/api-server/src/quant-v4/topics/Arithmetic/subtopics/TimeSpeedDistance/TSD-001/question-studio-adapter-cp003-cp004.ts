@@ -1,3 +1,8 @@
+import { generateTsdEnglishFrozenRecords } from "./english-frozen";
+import { tidyCp001Cp002Stem } from "./cp001-cp002-stem-tidy";
+import { cp12WorkedLines, tidyCp12ExplanationLines } from "./cp001-cp002-worked-explanations";
+import { TSD_CP001_FROZEN_AUTHORITIES } from "./cp001/freeze-registry";
+import { TSD_CP002_FROZEN_AUTHORITIES } from "./cp002/freeze-registry";
 import { generateCp003EnglishFrozenRecords } from "./cp003/english-frozen";
 import { generateCp003AllApprovedNativeFrozenRows } from "./cp003/localization/native-approved-freeze";
 import { TSD_CP004_APPROVED_ENGLISH_FROZEN_60Q } from "./cp004/english-approved-freeze";
@@ -10,7 +15,11 @@ import { TSD_CP004_NATIVE_REVIEW_V2 } from "./cp004/localization/native-review-v
  * artifacts; nothing is generated or rewritten here, only normalised into the
  * same review-only package shape that CP-005..CP-012 use.
  */
-export const TSD_001_BASIC_STUDIO_CP_IDS = ["TSD-CP-003", "TSD-CP-004"] as const;
+export const TSD_001_BASIC_STUDIO_CP_IDS = ["TSD-CP-001", "TSD-CP-002", "TSD-CP-003", "TSD-CP-004"] as const;
+/** CP-001/CP-002 Hindi and Punjabi text is not authored yet: these checkpoints are English-only in Studio. */
+export const TSD_001_ENGLISH_ONLY_STUDIO_CP_IDS = ["TSD-CP-001", "TSD-CP-002"] as const;
+/** QLs first frozen in CP-001/002 but presented (with Hindi/Punjabi) under CP-003; they stay there. */
+export const TSD_001_CARRIED_INTO_CP003_QL_IDS = ["TSD-QL-008", "TSD-QL-023", "TSD-QL-024", "TSD-QL-026", "TSD-QL-027", "TSD-QL-029", "TSD-QL-034", "TSD-QL-036"] as const;
 export type Tsd001BasicStudioCpId = (typeof TSD_001_BASIC_STUDIO_CP_IDS)[number];
 type Lang = "en" | "hi" | "pa";
 
@@ -92,6 +101,38 @@ for (const r of TSD_CP004_NATIVE_REVIEW_V2 as readonly any[]) {
     seed: `${r.parity?.englishSeed ?? r.mathematicalFingerprint}:${r.language}`, difficulty: difficultyLabel(r.difficulty),
     stem: String(r.stem), options: r.options.map(String), correctIndex: Number(r.correctIndex), answerText: String(r.answerText),
     explanationLines: cp3EnglishLines(r.explanation), fingerprint: String(r.mathematicalFingerprint), input: r.input,
+  });
+}
+
+
+function cp12Lines(e: any): string[] {
+  const steps = Array.isArray(e?.steps) ? (e.steps as string[]) : [];
+  // the first listed step is a generic "write the formula" lead-in that repeats the concept line
+  const body = steps.filter((step) => !/^write the needed formula/iu.test(step.trim()));
+  return lines(e?.concept, body, e?.shortcut, e?.conclusion);
+}
+
+function cp12Explanation(r: any): string[] {
+  const base = cp12Lines(r.explanation);
+  const worked = cp12WorkedLines(String(r.solveMode), r.input, String(r.answerText));
+  if (!worked) return tidyCp12ExplanationLines(base);
+  const concept = String(r.explanation?.concept ?? "").trim();
+  const conclusion = String(r.explanation?.conclusion ?? `Answer = ${String(r.answerText)}.`).trim();
+  return tidyCp12ExplanationLines([concept, ...worked, conclusion].filter(Boolean));
+}
+
+const qlByAuthority = new Map<string, { qlId: string; cpId: "TSD-CP-001" | "TSD-CP-002" }>();
+for (const a of TSD_CP001_FROZEN_AUTHORITIES as readonly any[]) qlByAuthority.set(String(a.provisionalAuthorityId), { qlId: String(a.permanentQlId), cpId: "TSD-CP-001" });
+for (const a of TSD_CP002_FROZEN_AUTHORITIES as readonly any[]) qlByAuthority.set(String(a.provisionalAuthorityId), { qlId: String(a.permanentQlId), cpId: "TSD-CP-002" });
+
+for (const r of generateTsdEnglishFrozenRecords() as readonly any[]) {
+  const owner = qlByAuthority.get(String(r.provisionalAuthorityId));
+  if (!owner || (TSD_001_CARRIED_INTO_CP003_QL_IDS as readonly string[]).includes(owner.qlId)) continue;
+  rows.push({
+    cpId: owner.cpId, qlId: owner.qlId, language: "en", solveMode: String(r.solveMode),
+    seed: String(r.seed), difficulty: difficultyLabel(r.difficulty), stem: tidyCp001Cp002Stem(String(r.stem)),
+    options: r.options.map(String), correctIndex: Number(r.correctIndex), answerText: String(r.answerText),
+    explanationLines: cp12Explanation(r), fingerprint: String(r.mathematicalFingerprint ?? r.seed), input: r.input,
   });
 }
 

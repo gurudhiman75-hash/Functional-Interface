@@ -64,11 +64,11 @@ function localizedReleaseValidation(pkg: Avg001QuestionPackage) {
 
 /**
  * The localized runtimes can emit rupee amounts without grouping ("₹390000") next to
- * grouped distractors ("₹3,90,000"). Group every bare amount of five or more digits so
+ * grouped distractors ("₹3,90,000"). Group every bare amount of four or more digits so
  * the correct option is not distinguishable by formatting and the stem matches English.
  */
 export function groupBareRupeeAmounts(text: string): string {
-  return text.replace(/₹(\d{5,})(\.\d+)?(?![\d,])/g, (_match, integer: string, decimal = "") =>
+  return text.replace(/₹(\d{4,})(\.\d+)?(?!\d|,\d)/g, (_match, integer: string, decimal = "") =>
     `₹${formatIndianNumber(integer)}${decimal}`);
 }
 

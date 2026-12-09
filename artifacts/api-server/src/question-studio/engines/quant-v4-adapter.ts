@@ -15,6 +15,7 @@ import {
 } from "../../quant-v4/question-studio-generation-engine";
 import {
   AVG_001_QUESTION_STUDIO_CP_IDS,
+  AVG_001_SELECTABLE_CP_IDS,
   AVG_001_QUESTION_STUDIO_LANGUAGES,
 } from "../../quant-v4/topics/Arithmetic/subtopics/Average/AVG-001/question-studio-adapter";
 import {
@@ -680,10 +681,11 @@ export const quantV4QuestionStudioAdapter: QuestionStudioEngineAdapter = {
     if (avgPackage) {
       replaceOrPush("AVG-001", {
         ...(avgPackage as Record<string, unknown>),
-        cpIds: [...AVG_001_QUESTION_STUDIO_CP_IDS],
-        canonicalProblems: AVG_001_QUESTION_STUDIO_CP_IDS.map((cpId) => ({
+        // AVG-CP-007 (exam-gap types) is selectable but never part of the chapter mix.
+        cpIds: [...AVG_001_SELECTABLE_CP_IDS],
+        canonicalProblems: AVG_001_SELECTABLE_CP_IDS.map((cpId) => ({
           id: cpId,
-          label: cpId,
+          label: cpId === "AVG-CP-007" ? "AVG-CP-007 · exam-gap types (on request)" : cpId,
         })),
         supportedLanguages: [...AVG_001_QUESTION_STUDIO_LANGUAGES],
         supportedDifficulties: ["Easy", "Medium", "Hard"],

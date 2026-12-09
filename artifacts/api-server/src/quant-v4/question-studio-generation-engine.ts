@@ -13,6 +13,7 @@ import {
 } from "./common/specialized-profile-selection";
 import {
   AVG_001_QUESTION_STUDIO_CP_IDS,
+  AVG_001_SELECTABLE_CP_IDS,
   AVG_001_QUESTION_STUDIO_LANGUAGES,
   runAvg001QuestionStudioPipeline,
   type Avg001QuestionStudioCpId,
@@ -648,7 +649,7 @@ async function generateAverageQuestion(
   const explicitCp = request.canonicalProblemId ?? request.cpId;
   if (
     explicitCp &&
-    !AVG_001_QUESTION_STUDIO_CP_IDS.includes(
+    !AVG_001_SELECTABLE_CP_IDS.includes(
       explicitCp as Avg001QuestionStudioCpId,
     )
   ) {

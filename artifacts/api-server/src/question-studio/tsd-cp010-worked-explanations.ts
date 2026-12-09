@@ -1,23 +1,23 @@
-type Lang = "en" | "hi" | "pa";
-type Q = { n: bigint; d: bigint };
+export type Lang = "en" | "hi" | "pa";
+export type Q = { n: bigint; d: bigint };
 const gcd = (a: bigint, b: bigint): bigint => (b === 0n ? (a < 0n ? -a : a) : gcd(b, a % b));
-const q = (n: bigint, d: bigint = 1n): Q => { if (d < 0n) { n = -n; d = -d; } const g = gcd(n, d) || 1n; return { n: n / g, d: d / g }; };
-const add = (a: Q, b: Q) => q(a.n * b.d + b.n * a.d, a.d * b.d);
-const sub = (a: Q, b: Q) => q(a.n * b.d - b.n * a.d, a.d * b.d);
-const mul = (a: Q, b: Q) => q(a.n * b.n, a.d * b.d);
-const div = (a: Q, b: Q) => q(a.n * b.d, a.d * b.n);
-const fmt = (a: Q): string => {
+export const q = (n: bigint, d: bigint = 1n): Q => { if (d < 0n) { n = -n; d = -d; } const g = gcd(n, d) || 1n; return { n: n / g, d: d / g }; };
+export const add = (a: Q, b: Q) => q(a.n * b.d + b.n * a.d, a.d * b.d);
+export const sub = (a: Q, b: Q) => q(a.n * b.d - b.n * a.d, a.d * b.d);
+export const mul = (a: Q, b: Q) => q(a.n * b.n, a.d * b.d);
+export const div = (a: Q, b: Q) => q(a.n * b.d, a.d * b.n);
+export const fmt = (a: Q): string => {
   if (a.d === 1n) return String(a.n);
   const whole = a.n / a.d; const rem = a.n % a.d;
   return whole === 0n ? `${a.n}/${a.d}` : `${whole} ${rem}/${a.d}`;
 };
-const digits = (s: string) => (s.match(/\d+/gu) ?? []).join(",");
-const read = (v: unknown): Q | null => {
+export const digits = (s: string) => (s.match(/\d+/gu) ?? []).join(",");
+export const read = (v: unknown): Q | null => {
   const r = v as { numerator?: unknown; denominator?: unknown } | undefined;
   try { return r && r.numerator !== undefined ? q(BigInt(r.numerator as string), BigInt(r.denominator as string)) : null; } catch { return null; }
 };
 
-const UNIT = {
+export const UNIT = {
   en: { m: "m", s: "s", v: "m/s" },
   hi: { m: "मीटर", s: "सेकंड", v: "मीटर/सेकंड" },
   pa: { m: "ਮੀਟਰ", s: "ਸਕਿੰਟ", v: "ਮੀਟਰ/ਸਕਿੰਟ" },

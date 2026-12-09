@@ -1,0 +1,56 @@
+name: Validate AVG-001 Average (production grade)
+
+on:
+  pull_request:
+    branches:
+      - New-main
+    types: [opened, reopened, synchronize]
+    paths:
+      - artifacts/api-server/src/quant-v4/topics/Arithmetic/subtopics/Average/**
+      - artifacts/api-server/src/question-studio/quant-average-unified.test.ts
+      - artifacts/api-server/src/question-studio/avg001-localized-option-parity.test.ts
+      - artifacts/api-server/src/question-studio/native-linked-localization.ts
+      - artifacts/api-server/src/quant-v4/generation-engine-core.ts
+
+permissions:
+  contents: read
+
+concurrency:
+  group: avg-001-production-grade-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-avg-001:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Enable pnpm
+        run: corepack enable
+      - name: Install locked workspace dependencies
+        run: pnpm install --frozen-lockfile
+      - name: Run AVG-001 tests and audits
+        working-directory: artifacts/api-server
+        run: |
+          set -euo pipefail
+          mkdir -p dist/avg-001-ci
+          bundle() {
+            pnpm exec esbuild "$1" --bundle --platform=node --format=esm \
+              --banner:js="import {createRequire as __cr} from 'module'; const require = __cr(import.meta.url);" \
+              --outfile="dist/avg-001-ci/$2.mjs"
+          }
+          AVG=src/quant-v4/topics/Arithmetic/subtopics/Average/AVG-001
+          bundle "$AVG/avg-001.test.ts" runtime
+          bundle "$AVG/avg-001-complete-explanation-audit.ts" explanation-audit
+          bundle "$AVG/avg-001-delivery.test.ts" delivery
+          bundle src/question-studio/quant-average-unified.test.ts unified
+          bundle src/question-studio/avg001-localized-option-parity.test.ts parity
+          echo "== runtime (5,100 generated questions) =="; node dist/avg-001-ci/runtime.mjs | tail -5
+          echo "== explanation audit (425 QLs x en/hi/pa x 3 seeds) =="; node dist/avg-001-ci/explanation-audit.mjs
+          echo "== learner delivery (CP-001..007) =="; node --test dist/avg-001-ci/delivery.mjs
+          echo "== Question Studio integration =="; node --test dist/avg-001-ci/unified.mjs dist/avg-001-ci/parity.mjs

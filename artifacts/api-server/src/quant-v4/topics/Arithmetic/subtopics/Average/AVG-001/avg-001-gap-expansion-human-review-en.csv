@@ -1,0 +1,365 @@
+"packageId","cpId","qlId","taskKind","solveMode","difficulty","answerType","questionId","seed","parameterFingerprint","stem","options","correctIndex","correctAnswer","explanation","stemRealism","mathematicalValidity","solverCorrect","optionQuality","explanationQuality","difficultyAccuracy","examRelevance","editorialStatus","defectCategory","reviewNotes","reviewer","reviewedAt"
+"AVG-001","AVG-CP-001","AVG-QL-374","sumCountMappingApplication","findAverageAfterUniformTransformation","Easy","AVERAGE","AVG-001:AVG-QL-374:avg-gap-review:AVG-QL-374:0","avg-gap-review:AVG-QL-374:0","gap|findAverageAfterUniformTransformation|12|45|1|7|0|least|0|0|0|0|0|units|0|0|0|0|0|0|0|0|0","The average of 12 test marks is 45. If each mark is increased by 7, find the new average.","A. 38
+B. 59
+C. 52
+D. 46","2","52","A uniform change in every observation changes the average by the same amount; calculate the average.
+$$New average = 45 + 7$$
+$$New average = 52$$
+Therefore, the simplified result tells us that the new average is 52 marks.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-001","AVG-QL-375","sumCountMappingApplication","findAverageAfterUniformTransformation","Easy","AVERAGE","AVG-001:AVG-QL-375:avg-gap-review:AVG-QL-375:0","avg-gap-review:AVG-QL-375:0","gap|findAverageAfterUniformTransformation|15|50|3|0|0|least|0|0|0|0|0|units|0|0|0|0|0|0|0|0|0","The average of 15 observations is 50. If every observation is multiplied by 3, what is the new average?","A. 150
+B. 50
+C. 53
+D. 100","0","150","To get the average, a uniform change in every observation changes the average by the same amount.
+$$New average = 50 × 3$$
+$$New average = 150$$
+Therefore, the simplified result tells us that the new average is 150.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-001","AVG-QL-376","sumCountMappingApplication","findAverageAfterUniformTransformation","Medium","AVERAGE","AVG-001:AVG-QL-376:avg-gap-review:AVG-QL-376:0","avg-gap-review:AVG-QL-376:0","gap|findAverageAfterUniformTransformation|12|50|2|7|0|least|0|0|0|0|0|units|0|0|0|0|0|0|0|0|0","The average of 12 readings is 50. Each reading is multiplied by 2 and then increased by 7. Find the new average.","A. 43
+B. 64
+C. 107
+D. 52","2","107","A uniform change in every observation changes the average by the same amount; get the average.
+$$New average = 50 × 2 + 7$$
+$$New average = 107$$
+Therefore, the simplified result tells us that the new average is 107.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-001","AVG-QL-377","sumCountMappingApplication","findAverageAfterUniformTransformation","Easy","AVERAGE","AVG-001:AVG-QL-377:avg-gap-review:AVG-QL-377:0","avg-gap-review:AVG-QL-377:0","gap|findAverageAfterUniformTransformation|20|36|1|3|0|least|0|0|0|0|0|units|0|0|0|0|0|0|0|0|0","The average of 20 selected values is 36. If 3 is added to each value, find the new average.","A. 39
+B. 33
+C. 42
+D. 37","0","39","The average comes from this: a uniform change in every observation changes the average by the same amount.
+$$New average = 36 + 3$$
+$$New average = 39$$
+Therefore, the simplified result tells us that the new average is 39.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-001","AVG-QL-378","sumCountMappingApplication","findAverageAfterUniformTransformation","Easy","AVERAGE","AVG-001:AVG-QL-378:avg-gap-review:AVG-QL-378:0","avg-gap-review:AVG-QL-378:0","gap|findAverageAfterUniformTransformation|8|50|4|0|0|least|0|0|0|0|0|units|0|0|0|0|0|0|0|0|0","The average of 8 observations is 50. If each observation is multiplied by 4, find the new average.","A. 50
+B. 54
+C. 200
+D. 150","2","200","For the average: a uniform change in every observation changes the average by the same amount.
+$$New average = 50 × 4$$
+$$New average = 200$$
+Therefore, the simplified result tells us that the new average is 200.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-001","AVG-QL-379","sumCountMappingApplication","findAverageAfterUniformTransformation","Medium","AVERAGE","AVG-001:AVG-QL-379:avg-gap-review:AVG-QL-379:0","avg-gap-review:AVG-QL-379:0","gap|findAverageAfterUniformTransformation|8|50|4|7|0|least|0|0|0|0|0|marks|0|0|0|0|0|0|0|0|0","The average of 8 scores is 50. Each score is multiplied by 4 and then increased by 7. Find the new average.","A. 207
+B. 43
+C. 64
+D. 54","0","207","Compute the average: a uniform change in every observation changes the average by the same amount.
+$$New average = 50 × 4 + 7$$
+$$New average = 207$$
+Therefore, the simplified result tells us that the new average is 207.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-001","AVG-QL-380","sumCountMappingApplication","findAverageAfterUniformTransformation","Easy","AVERAGE","AVG-001:AVG-QL-380:avg-gap-review:AVG-QL-380:0","avg-gap-review:AVG-QL-380:0","gap|findAverageAfterUniformTransformation|12|24|1|5|0|least|0|0|0|0|0|units|0|0|0|0|0|0|0|0|0","The average of 12 recorded values is 24. If every value is increased by 5, find the new average.","A. 29
+B. 19
+C. 34
+D. 25","0","29","A uniform change in every observation changes the average by the same amount; solve for the average.
+$$New average = 24 + 5$$
+$$New average = 29$$
+Therefore, the simplified result tells us that the new average is 29.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-001","AVG-QL-381","sumCountMappingApplication","findAverageAfterUniformTransformation","Easy","AVERAGE","AVG-001:AVG-QL-381:avg-gap-review:AVG-QL-381:0","avg-gap-review:AVG-QL-381:0","gap|findAverageAfterUniformTransformation|20|40|3|0|0|least|0|0|0|0|0|units|0|0|0|0|0|0|0|0|0","The average of 20 measurements is 40. If each measurement is multiplied by 3, what is the new average?","A. 40
+B. 43
+C. 120
+D. 80","2","120","Use this for the average: a uniform change in every observation changes the average by the same amount.
+$$New average = 40 × 3$$
+$$New average = 120$$
+Therefore, the simplified result tells us that the new average is 120.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-382","symmetricApPropertiesApplication","findTermCountFromAverageAndExtreme","Medium","COUNT","AVG-001:AVG-QL-382:avg-gap-review:AVG-QL-382:0","avg-gap-review:AVG-QL-382:0","gap|findTermCountFromAverageAndExtreme|9|0|1|0|40|greatest|52|3|0|0|0|runs|0|0|0|0|0|0|0|0|0","An equally spaced number set has an average of 40, a greatest term of 52, and a common difference of 3. How many terms does it contain?","A. 4
+B. 8
+C. 5
+D. 9","3","9","The count calculation: the distance from the average to an extreme term gives the number of equal gaps.
+$$One-side gaps = |52 - 40| ÷ 3 = 4$$
+$$Terms = 2 × 4 + 1 = 9$$
+Therefore, the simplified result tells us that the number of terms is 9.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-383","symmetricApPropertiesApplication","findTermCountFromAverageAndExtreme","Medium","COUNT","AVG-001:AVG-QL-383:avg-gap-review:AVG-QL-383:0","avg-gap-review:AVG-QL-383:0","gap|findTermCountFromAverageAndExtreme|5|0|1|0|25|least|17|4|0|0|0|units|0|0|0|0|0|0|0|0|0","An equally spaced score series has an average of 25, a least term of 17, and a common difference of 4. How many terms does it contain?","A. 2
+B. 5
+C. 4
+D. 3","1","5","The distance from the average to an extreme term gives the number of equal gaps; obtain the count.
+$$One-side gaps = |17 - 25| ÷ 4 = 2$$
+$$Terms = 2 × 2 + 1 = 5$$
+Therefore, the simplified result tells us that the number of terms is 5.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-384","symmetricApPropertiesApplication","findTermCountFromAverageAndExtreme","Medium","COUNT","AVG-001:AVG-QL-384:avg-gap-review:AVG-QL-384:0","avg-gap-review:AVG-QL-384:0","gap|findTermCountFromAverageAndExtreme|9|0|1|0|40|greatest|56|4|0|0|0|units|0|0|0|0|0|0|0|0|0","A set of equally spaced readings has an average of 40, a greatest term of 56, and a common difference of 4. How many terms does it contain?","A. 4
+B. 8
+C. 5
+D. 9","3","9","Obtain the count: the distance from the average to an extreme term gives the number of equal gaps.
+$$One-side gaps = |56 - 40| ÷ 4 = 4$$
+$$Terms = 2 × 4 + 1 = 9$$
+Therefore, the simplified result tells us that the number of terms is 9.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-385","symmetricApPropertiesApplication","findTermCountFromAverageAndExtreme","Medium","COUNT","AVG-001:AVG-QL-385:avg-gap-review:AVG-QL-385:0","avg-gap-review:AVG-QL-385:0","gap|findTermCountFromAverageAndExtreme|11|0|1|0|25|least|5|4|0|0|0|units|0|0|0|0|0|0|0|0|0","An equally spaced number series has an average of 25, a least term of 5, and a common difference of 4. How many terms does it contain?","A. 5
+B. 11
+C. 10
+D. 6","1","11","Find the count from this: the distance from the average to an extreme term gives the number of equal gaps.
+$$One-side gaps = |5 - 25| ÷ 4 = 5$$
+$$Terms = 2 × 5 + 1 = 11$$
+Therefore, the simplified result tells us that the number of terms is 11.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-386","symmetricApPropertiesApplication","findTermCountFromAverageAndExtreme","Medium","COUNT","AVG-001:AVG-QL-386:avg-gap-review:AVG-QL-386:0","avg-gap-review:AVG-QL-386:0","gap|findTermCountFromAverageAndExtreme|11|0|1|0|40|greatest|60|4|0|0|0|marks|0|0|0|0|0|0|0|0|0","An equally spaced value series has an average of 40, a greatest term of 60, and a common difference of 4. How many terms does it contain?","A. 5
+B. 10
+C. 6
+D. 11","3","11","The distance from the average to an extreme term gives the number of equal gaps; evaluate the count.
+$$One-side gaps = |60 - 40| ÷ 4 = 5$$
+$$Terms = 2 × 5 + 1 = 11$$
+Therefore, the simplified result tells us that the number of terms is 11.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-387","symmetricApPropertiesApplication","findTermCountFromAverageAndExtreme","Medium","COUNT","AVG-001:AVG-QL-387:avg-gap-review:AVG-QL-387:0","avg-gap-review:AVG-QL-387:0","gap|findTermCountFromAverageAndExtreme|7|0|1|0|40|least|25|5|0|0|0|units|0|0|0|0|0|0|0|0|0","A set of equally spaced values has an average of 40, a least term of 25, and a common difference of 5. How many terms does it contain?","A. 3
+B. 7
+C. 6
+D. 4","1","7","For the count, start here: the distance from the average to an extreme term gives the number of equal gaps.
+$$One-side gaps = |25 - 40| ÷ 5 = 3$$
+$$Terms = 2 × 3 + 1 = 7$$
+Therefore, the simplified result tells us that the number of terms is 7.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-388","symmetricApPropertiesApplication","findCommonDifferenceFromAverageCountAndExtreme","Medium","DIFFERENCE","AVG-001:AVG-QL-388:avg-gap-review:AVG-QL-388:0","avg-gap-review:AVG-QL-388:0","gap|findCommonDifferenceFromAverageCountAndExtreme|7|0|1|0|25|greatest|40|5|0|0|0|runs|0|0|0|0|0|0|0|0|0","An equally spaced number set contains 7 terms and has an average of 25. Its greatest term is 40. Find the common difference.","A. 5
+B. 15
+C. 3
+D. 4","0","5","The difference starts here: the half-span is divided by the number of equal gaps.
+$$One-side gaps = (7 - 1) ÷ 2 = 3$$
+$$Common difference = |40 - 25| ÷ 3 = 5$$
+Therefore, the simplified result tells us that the common difference is 5.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-389","symmetricApPropertiesApplication","findCommonDifferenceFromAverageCountAndExtreme","Medium","DIFFERENCE","AVG-001:AVG-QL-389:avg-gap-review:AVG-QL-389:0","avg-gap-review:AVG-QL-389:0","gap|findCommonDifferenceFromAverageCountAndExtreme|11|0|1|0|45|least|30|3|0|0|0|units|0|0|0|0|0|0|0|0|0","An equally spaced score series contains 11 terms and has an average of 45. Its least term is 30. Find the common difference.","A. 15
+B. 5
+C. 3
+D. 2","2","3","Apply this for the difference: the half-span is divided by the number of equal gaps.
+$$One-side gaps = (11 - 1) ÷ 2 = 5$$
+$$Common difference = |30 - 45| ÷ 5 = 3$$
+Therefore, the simplified result tells us that the common difference is 3.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-390","symmetricApPropertiesApplication","findCommonDifferenceFromAverageCountAndExtreme","Medium","DIFFERENCE","AVG-001:AVG-QL-390:avg-gap-review:AVG-QL-390:0","avg-gap-review:AVG-QL-390:0","gap|findCommonDifferenceFromAverageCountAndExtreme|7|0|1|0|40|greatest|55|5|0|0|0|units|0|0|0|0|0|0|0|0|0","A set of equally spaced readings contains 7 terms and has an average of 40. Its greatest term is 55. Find the common difference.","A. 15
+B. 3
+C. 5
+D. 4","2","5","The half-span is divided by the number of equal gaps; work out the difference.
+$$One-side gaps = (7 - 1) ÷ 2 = 3$$
+$$Common difference = |55 - 40| ÷ 3 = 5$$
+Therefore, the simplified result tells us that the common difference is 5.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-391","symmetricApPropertiesApplication","findCommonDifferenceFromAverageCountAndExtreme","Medium","DIFFERENCE","AVG-001:AVG-QL-391:avg-gap-review:AVG-QL-391:0","avg-gap-review:AVG-QL-391:0","gap|findCommonDifferenceFromAverageCountAndExtreme|7|0|1|0|25|least|10|5|0|0|0|units|0|0|0|0|0|0|0|0|0","An equally spaced number series contains 7 terms and has an average of 25. Its least term is 10. Find the common difference.","A. 5
+B. 15
+C. 3
+D. 4","0","5","Start here for the difference: the half-span is divided by the number of equal gaps.
+$$One-side gaps = (7 - 1) ÷ 2 = 3$$
+$$Common difference = |10 - 25| ÷ 3 = 5$$
+Therefore, the simplified result tells us that the common difference is 5.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-392","symmetricApPropertiesApplication","findCommonDifferenceFromAverageCountAndExtreme","Medium","DIFFERENCE","AVG-001:AVG-QL-392:avg-gap-review:AVG-QL-392:0","avg-gap-review:AVG-QL-392:0","gap|findCommonDifferenceFromAverageCountAndExtreme|9|0|1|0|40|greatest|64|6|0|0|0|marks|0|0|0|0|0|0|0|0|0","An equally spaced value series contains 9 terms and has an average of 40. Its greatest term is 64. Find the common difference.","A. 24
+B. 4
+C. 6
+D. 5","2","6","The half-span is divided by the number of equal gaps.
+$$One-side gaps = (9 - 1) ÷ 2 = 4$$
+$$Common difference = |64 - 40| ÷ 4 = 6$$
+Hence, the completed calculation shows that the common difference is 6.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-393","symmetricApPropertiesApplication","findCommonDifferenceFromAverageCountAndExtreme","Medium","DIFFERENCE","AVG-001:AVG-QL-393:avg-gap-review:AVG-QL-393:0","avg-gap-review:AVG-QL-393:0","gap|findCommonDifferenceFromAverageCountAndExtreme|7|0|1|0|35|least|29|2|0|0|0|units|0|0|0|0|0|0|0|0|0","A set of equally spaced values contains 7 terms and has an average of 35. Its least term is 29. Find the common difference.","A. 2
+B. 6
+C. 3
+D. 1","0","2","The difference: the half-span is divided by the number of equal gaps.
+$$One-side gaps = (7 - 1) ÷ 2 = 3$$
+$$Common difference = |29 - 35| ÷ 3 = 2$$
+Hence, the completed calculation shows that the common difference is 2.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-394","incrementDecrementReplacementApplication","findOriginalCountFromJoiningMemberShift","Hard","COUNT","AVG-001:AVG-QL-394:avg-gap-review:AVG-QL-394:0","avg-gap-review:AVG-QL-394:0","gap|findOriginalCountFromJoiningMemberShift|10|45|1|0|0|least|0|0|67|2|47|marks|0|0|0|0|0|0|0|0|0","A class has an average of 45 marks. A new student with 67 marks joins, raising the average by 2 marks. How many students were there originally?","A. 11
+B. 10
+C. 12
+D. 9","1","10","For the count, the change in average spreads the gain or loss across the original group size.
+$$Excess value = 67 - 45 = 22$$
+$$Original count = 22 ÷ 2 - 1 = 10$$
+Hence, the completed calculation shows that the original student count is 10. Exam shortcut: divide the member's excess over the old average by the average rise, then subtract one. Trap: a joining-member count needs the final minus one.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-395","incrementDecrementReplacementApplication","findOriginalCountFromJoiningMemberShift","Hard","COUNT","AVG-001:AVG-QL-395:avg-gap-review:AVG-QL-395:0","avg-gap-review:AVG-QL-395:0","gap|findOriginalCountFromJoiningMemberShift|11|39|1|0|0|least|0|0|63|2|41|runs|0|0|0|0|0|0|0|0|0","A cricket squad has an average of 39 runs. A new player scoring 63 runs joins, raising the average by 2 runs. How many players were there originally?","A. 12
+B. 13
+C. 10
+D. 11","3","11","The change in average spreads the gain or loss across the original group size; find the count.
+$$Excess value = 63 - 39 = 24$$
+$$Original count = 24 ÷ 2 - 1 = 11$$
+Hence, the completed calculation shows that the original player count is 11. Exam shortcut: divide the member's excess over the old average by the average rise, then subtract one. Trap: a joining-member count needs the final minus one.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-396","incrementDecrementReplacementApplication","findOriginalCountFromJoiningMemberShift","Hard","COUNT","AVG-001:AVG-QL-396:avg-gap-review:AVG-QL-396:0","avg-gap-review:AVG-QL-396:0","gap|findOriginalCountFromJoiningMemberShift|22|26|1|0|0|least|0|0|72|2|28|units|0|0|0|0|0|0|0|0|0","A work team has an average of 26 units. A new worker producing 72 units joins, raising the average by 2 units. How many workers were there originally?","A. 23
+B. 22
+C. 24
+D. 21","1","22","Find the count: the change in average spreads the gain or loss across the original group size.
+$$Excess value = 72 - 26 = 46$$
+$$Original count = 46 ÷ 2 - 1 = 22$$
+Hence, the completed calculation shows that the original worker count is 22. Exam shortcut: divide the member's excess over the old average by the average rise, then subtract one. Trap: a joining-member count needs the final minus one.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-397","incrementDecrementReplacementApplication","findOriginalCountFromJoiningMemberShift","Hard","COUNT","AVG-001:AVG-QL-397:avg-gap-review:AVG-QL-397:0","avg-gap-review:AVG-QL-397:0","gap|findOriginalCountFromJoiningMemberShift|16|47|1|0|0|least|0|0|98|3|50|units|0|0|0|0|0|0|0|0|0","A production unit has an average of 47 units. A new machine producing 98 units joins, raising the average by 3 units. How many machines were there originally?","A. 17
+B. 18
+C. 15
+D. 16","3","16","The change in average spreads the gain or loss across the original group size; calculate the count.
+$$Excess value = 98 - 47 = 51$$
+$$Original count = 51 ÷ 3 - 1 = 16$$
+Hence, the completed calculation shows that the original machine count is 16. Exam shortcut: divide the member's excess over the old average by the average rise, then subtract one. Trap: a joining-member count needs the final minus one.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-398","incrementDecrementReplacementApplication","findOriginalCountFromJoiningMemberShift","Hard","COUNT","AVG-001:AVG-QL-398:avg-gap-review:AVG-QL-398:0","avg-gap-review:AVG-QL-398:0","gap|findOriginalCountFromJoiningMemberShift|24|47|1|0|0|least|0|0|72|1|48|marks|0|0|0|0|0|0|0|0|0","A training batch has an average of 47 marks. A new trainee with 72 marks joins, raising the average by 1 marks. How many trainees were there originally?","A. 25
+B. 24
+C. 26
+D. 23","1","24","To get the count, the change in average spreads the gain or loss across the original group size.
+$$Excess value = 72 - 47 = 25$$
+$$Original count = 25 ÷ 1 - 1 = 24$$
+Hence, the completed calculation shows that the original student count is 24. Exam shortcut: divide the member's excess over the old average by the average rise, then subtract one. Trap: a joining-member count needs the final minus one.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-399","incrementDecrementReplacementApplication","findOriginalCountFromJoiningMemberShift","Hard","COUNT","AVG-001:AVG-QL-399:avg-gap-review:AVG-QL-399:0","avg-gap-review:AVG-QL-399:0","gap|findOriginalCountFromJoiningMemberShift|20|51|1|0|0|least|0|0|93|2|53|runs|0|0|0|0|0|0|0|0|0","A batting group has an average of 51 runs. A new batter scoring 93 runs joins, raising the average by 2 runs. How many batters were there originally?","A. 21
+B. 22
+C. 19
+D. 20","3","20","The change in average spreads the gain or loss across the original group size; get the count.
+$$Excess value = 93 - 51 = 42$$
+$$Original count = 42 ÷ 2 - 1 = 20$$
+Hence, the completed calculation shows that the original player count is 20. Exam shortcut: divide the member's excess over the old average by the average rise, then subtract one. Trap: a joining-member count needs the final minus one.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-400","incrementDecrementReplacementApplication","findOriginalCountFromLeavingMemberShift","Hard","COUNT","AVG-001:AVG-QL-400:avg-gap-review:AVG-QL-400:0","avg-gap-review:AVG-QL-400:0","gap|findOriginalCountFromLeavingMemberShift|9|63|1|0|0|least|0|0|47|2|65|marks|0|0|0|0|0|0|0|0|0","A class has an average of 63 marks. A student with 47 marks leaves, and the average becomes 65 marks. How many students were there originally?","A. 8
+B. 9
+C. 7
+D. 10","1","9","The count comes from this: the change in average spreads the gain or loss across the original group size.
+$$Value gap = |47 - 63| = 16$$
+$$Original count = 16 ÷ 2 + 1 = 9$$
+Hence, the completed calculation shows that the original student count is 9. Exam shortcut: divide the member's gap from the old average by the average change, then add one. Trap: a leaving-member count needs plus one, not minus one.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-401","incrementDecrementReplacementApplication","findOriginalCountFromLeavingMemberShift","Hard","COUNT","AVG-001:AVG-QL-401:avg-gap-review:AVG-QL-401:0","avg-gap-review:AVG-QL-401:0","gap|findOriginalCountFromLeavingMemberShift|16|52|1|0|0|least|0|0|37|1|53|runs|0|0|0|0|0|0|0|0|0","A cricket squad has an average of 52 runs. A player scoring 37 runs leaves, and the average becomes 53 runs. How many players were there originally?","A. 15
+B. 14
+C. 17
+D. 16","3","16","For the count: the change in average spreads the gain or loss across the original group size.
+$$Value gap = |37 - 52| = 15$$
+$$Original count = 15 ÷ 1 + 1 = 16$$
+Hence, the completed calculation shows that the original player count is 16. Exam shortcut: divide the member's gap from the old average by the average change, then add one. Trap: a leaving-member count needs plus one, not minus one.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-402","incrementDecrementReplacementApplication","findOriginalCountFromLeavingMemberShift","Hard","COUNT","AVG-001:AVG-QL-402:avg-gap-review:AVG-QL-402:0","avg-gap-review:AVG-QL-402:0","gap|findOriginalCountFromLeavingMemberShift|22|62|1|0|0|least|0|0|20|2|64|units|0|0|0|0|0|0|0|0|0","A work team has an average of 62 units. A worker producing 20 units leaves, and the average becomes 64 units. How many workers were there originally?","A. 21
+B. 22
+C. 20
+D. 23","1","22","Compute the count: the change in average spreads the gain or loss across the original group size.
+$$Value gap = |20 - 62| = 42$$
+$$Original count = 42 ÷ 2 + 1 = 22$$
+Hence, the completed calculation shows that the original worker count is 22. Exam shortcut: divide the member's gap from the old average by the average change, then add one. Trap: a leaving-member count needs plus one, not minus one.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-403","incrementDecrementReplacementApplication","findOriginalCountFromLeavingMemberShift","Hard","COUNT","AVG-001:AVG-QL-403:avg-gap-review:AVG-QL-403:0","avg-gap-review:AVG-QL-403:0","gap|findOriginalCountFromLeavingMemberShift|7|32|1|0|0|least|0|0|50|3|29|units|0|0|0|0|0|0|0|0|0","A production unit has an average of 32 units. A machine producing 50 units leaves, and the average becomes 29 units. How many machines were there originally?","A. 6
+B. 5
+C. 8
+D. 7","3","7","The change in average spreads the gain or loss across the original group size; solve for the count.
+$$Value gap = |50 - 32| = 18$$
+$$Original count = 18 ÷ 3 + 1 = 7$$
+Hence, the completed calculation shows that the original machine count is 7. Exam shortcut: divide the member's gap from the old average by the average change, then add one. Trap: a leaving-member count needs plus one, not minus one.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-404","incrementDecrementReplacementApplication","findOriginalCountFromLeavingMemberShift","Hard","COUNT","AVG-001:AVG-QL-404:avg-gap-review:AVG-QL-404:0","avg-gap-review:AVG-QL-404:0","gap|findOriginalCountFromLeavingMemberShift|16|51|1|0|0|least|0|0|81|2|49|marks|0|0|0|0|0|0|0|0|0","A training batch has an average of 51 marks. A trainee with 81 marks leaves, and the average becomes 49 marks. How many trainees were there originally?","A. 15
+B. 16
+C. 14
+D. 17","1","16","Use this for the count: the change in average spreads the gain or loss across the original group size.
+$$Value gap = |81 - 51| = 30$$
+$$Original count = 30 ÷ 2 + 1 = 16$$
+Hence, the completed calculation shows that the original student count is 16. Exam shortcut: divide the member's gap from the old average by the average change, then add one. Trap: a leaving-member count needs plus one, not minus one.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-405","incrementDecrementReplacementApplication","findOriginalCountFromLeavingMemberShift","Hard","COUNT","AVG-001:AVG-QL-405:avg-gap-review:AVG-QL-405:0","avg-gap-review:AVG-QL-405:0","gap|findOriginalCountFromLeavingMemberShift|9|43|1|0|0|least|0|0|19|3|46|runs|0|0|0|0|0|0|0|0|0","A batting group has an average of 43 runs. A batter scoring 19 runs leaves, and the average becomes 46 runs. How many batters were there originally?","A. 8
+B. 7
+C. 10
+D. 9","3","9","The count calculation: the change in average spreads the gain or loss across the original group size.
+$$Value gap = |19 - 43| = 24$$
+$$Original count = 24 ÷ 3 + 1 = 9$$
+Hence, the completed calculation shows that the original player count is 9. Exam shortcut: divide the member's gap from the old average by the average change, then add one. Trap: a leaving-member count needs plus one, not minus one.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-406","weightedCombinedAggregationApplication","findGroupCountRatioFromCombinedAverage","Medium","RATIO","AVG-001:AVG-QL-406:avg-gap-review:AVG-QL-406:0","avg-gap-review:AVG-QL-406:0","gap|findGroupCountRatioFromCombinedAverage|0|0|1|0|0|least|0|0|0|0|0|marks|30|43|39|0|0|0|0|0|0","Two classes have average marks of 30 and 43. Their combined average is 39. Find the ratio of the numbers of students in the two classes.","A. 4:9
+B. 9:4
+C. 13:9
+D. 4:13","0","4:9","Each group total contributes according to its member count, so the group sizes act as weights; obtain the ratio.
+$$Upper distance = 43 - 39 = 4$$
+$$Group-size ratio = (43 - 39) : (39 - 30) = 4:9$$
+Hence, the completed calculation shows that the ratio of group sizes is 4:9. Exam shortcut: inverse distances from the combined average give the group-count ratio. Trap: pair each group with the opposite distance.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-407","weightedCombinedAggregationApplication","findGroupCountRatioFromCombinedAverage","Medium","RATIO","AVG-001:AVG-QL-407:avg-gap-review:AVG-QL-407:0","avg-gap-review:AVG-QL-407:0","gap|findGroupCountRatioFromCombinedAverage|0|0|1|0|0|least|0|0|0|0|0|units|50|68|54|0|0|0|0|0|0","Two departments have average outputs of 50 units and 68 units. Their combined average output is 54 units. Find the ratio of their staff strengths.","A. 2:7
+B. 9:2
+C. 7:2
+D. 7:9","2","7:2","Obtain the ratio: each group total contributes according to its member count, so the group sizes act as weights.
+$$Upper distance = 68 - 54 = 14$$
+$$Group-size ratio = (68 - 54) : (54 - 50) = 7:2$$
+Hence, the completed calculation shows that the ratio of group sizes is 7:2. Exam shortcut: inverse distances from the combined average give the group-count ratio. Trap: pair each group with the opposite distance.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-408","weightedCombinedAggregationApplication","findGroupCountRatioFromCombinedAverage","Medium","RATIO","AVG-001:AVG-QL-408:avg-gap-review:AVG-QL-408:0","avg-gap-review:AVG-QL-408:0","gap|findGroupCountRatioFromCombinedAverage|0|0|1|0|0|least|0|0|0|0|0|runs|70|78|76|0|0|0|0|0|0","Two teams average 70 runs and 78 runs. Their combined average is 76 runs. Find the ratio of the numbers of players in the teams.","A. 1:3
+B. 3:1
+C. 4:3
+D. 1:4","0","1:3","Find the ratio from this: each group total contributes according to its member count, so the group sizes act as weights.
+$$Upper distance = 78 - 76 = 2$$
+$$Group-size ratio = (78 - 76) : (76 - 70) = 1:3$$
+Hence, the completed calculation shows that the ratio of group sizes is 1:3. Exam shortcut: inverse distances from the combined average give the group-count ratio. Trap: pair each group with the opposite distance.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-409","weightedCombinedAggregationApplication","findGroupCountRatioFromCombinedAverage","Medium","RATIO","AVG-001:AVG-QL-409:avg-gap-review:AVG-QL-409:0","avg-gap-review:AVG-QL-409:0","gap|findGroupCountRatioFromCombinedAverage|0|0|1|0|0|least|0|0|0|0|0|units|45|61|49|0|0|0|0|0|0","Two employee groups have average ages of 45 years and 61 years. Their combined average age is 49 years. Find the ratio of their sizes.","A. 1:3
+B. 4:1
+C. 3:1
+D. 3:4","2","3:1","Each group total contributes according to its member count, so the group sizes act as weights; evaluate the ratio.
+$$Upper distance = 61 - 49 = 12$$
+$$Group-size ratio = (61 - 49) : (49 - 45) = 3:1$$
+Hence, the completed calculation shows that the ratio of group sizes is 3:1. Exam shortcut: inverse distances from the combined average give the group-count ratio. Trap: pair each group with the opposite distance.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-410","weightedCombinedAggregationApplication","findGroupCountRatioFromCombinedAverage","Medium","RATIO","AVG-001:AVG-QL-410:avg-gap-review:AVG-QL-410:0","avg-gap-review:AVG-QL-410:0","gap|findGroupCountRatioFromCombinedAverage|0|0|1|0|0|least|0|0|0|0|0|units|60|67|65|0|0|0|0|0|0","Two production units have average outputs of 60 units and 67 units. Their combined average output is 65 units. Find the ratio of their numbers of machines.","A. 5:2
+B. 7:5
+C. 2:5
+D. 2:7","2","2:5","For the ratio, start here: each group total contributes according to its member count, so the group sizes act as weights.
+$$Upper distance = 67 - 65 = 2$$
+$$Group-size ratio = (67 - 65) : (65 - 60) = 2:5$$
+Hence, the completed calculation shows that the ratio of group sizes is 2:5. Exam shortcut: inverse distances from the combined average give the group-count ratio. Trap: pair each group with the opposite distance.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-411","weightedCombinedAggregationApplication","findGroupCountRatioFromCombinedAverage","Medium","RATIO","AVG-001:AVG-QL-411:avg-gap-review:AVG-QL-411:0","avg-gap-review:AVG-QL-411:0","gap|findGroupCountRatioFromCombinedAverage|0|0|1|0|0|least|0|0|0|0|0|units|40|65|55|0|0|0|0|0|0","Two districts record average rainfall of 40 cm and 65 cm. Their combined average rainfall is 55 cm. Find the ratio of the numbers of observations.","A. 2:3
+B. 3:2
+C. 5:3
+D. 2:5","0","2:3","The ratio starts here: each group total contributes according to its member count, so the group sizes act as weights.
+$$Upper distance = 65 - 55 = 10$$
+$$Group-size ratio = (65 - 55) : (55 - 40) = 2:3$$
+Hence, the completed calculation shows that the ratio of group sizes is 2:3. Exam shortcut: inverse distances from the combined average give the group-count ratio. Trap: pair each group with the opposite distance.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-412","weightedCombinedAggregationApplication","findGroupCountRatioFromCombinedAverage","Medium","RATIO","AVG-001:AVG-QL-412:avg-gap-review:AVG-QL-412:0","avg-gap-review:AVG-QL-412:0","gap|findGroupCountRatioFromCombinedAverage|0|0|1|0|0|least|0|0|0|0|0|marks|65|83|68|0|0|0|0|0|0","Two training batches have average marks of 65 and 83. Their combined average is 68. Find the ratio of the numbers of trainees.","A. 1:5
+B. 6:1
+C. 5:1
+D. 5:6","2","5:1","Apply this for the ratio: each group total contributes according to its member count, so the group sizes act as weights.
+$$Upper distance = 83 - 68 = 15$$
+$$Group-size ratio = (83 - 68) : (68 - 65) = 5:1$$
+Hence, the completed calculation shows that the ratio of group sizes is 5:1. Exam shortcut: inverse distances from the combined average give the group-count ratio. Trap: pair each group with the opposite distance.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-413","weightedCombinedAggregationApplication","findGroupCountRatioFromCombinedAverage","Medium","RATIO","AVG-001:AVG-QL-413:avg-gap-review:AVG-QL-413:0","avg-gap-review:AVG-QL-413:0","gap|findGroupCountRatioFromCombinedAverage|0|0|1|0|0|least|0|0|0|0|0|units|70|79|73|0|0|0|0|0|0","Two groups of accounts have average balances of ₹70 thousand and ₹79 thousand. Their combined average balance is ₹73 thousand. Find the ratio of the numbers of accounts.","A. 2:1
+B. 1:2
+C. 3:1
+D. 2:3","0","2:1","Each group total contributes according to its member count, so the group sizes act as weights; work out the ratio.
+$$Upper distance = 79 - 73 = 6$$
+$$Group-size ratio = (79 - 73) : (73 - 70) = 2:1$$
+Hence, the completed calculation shows that the ratio of group sizes is 2:1. Exam shortcut: inverse distances from the combined average give the group-count ratio. Trap: pair each group with the opposite distance.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-414","weightedCombinedAggregationApplication","findAverageSpeedForUnequalDistances","Hard","AVERAGE","AVG-001:AVG-QL-414:avg-gap-review:AVG-QL-414:0","avg-gap-review:AVG-QL-414:0","gap|findAverageSpeedForUnequalDistances|0|0|1|0|0|least|0|0|0|0|0|units|0|0|0|60|90|20|30|0|0","A bus travels 60 km at 20 km/h and then 90 km at 30 km/h. Find the average speed for the whole journey.","A. 24
+B. 26
+C. 20
+D. 25","3","25","Start here for the average: average speed must use total distance divided by total time.
+$$Total time = 60 ÷ 20 + 90 ÷ 30$$
+$$Average speed = (60 + 90) ÷ Total time = 25$$
+Hence, the completed calculation shows that the average speed is 25 km/h. Exam shortcut: divide total distance by the sum of the times taken on each stage. Trap: do not average the speeds directly.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-415","weightedCombinedAggregationApplication","findAverageSpeedForUnequalDistances","Hard","AVERAGE","AVG-001:AVG-QL-415:avg-gap-review:AVG-QL-415:0","avg-gap-review:AVG-QL-415:0","gap|findAverageSpeedForUnequalDistances|0|0|1|0|0|least|0|0|0|0|0|units|0|0|0|20|160|20|80|0|0","A delivery van travels 20 km at 20 km/h and then 160 km at 80 km/h. Find the average speed for the whole journey.","A. 50
+B. 60
+C. 32
+D. 20","1","60","Average speed must use total distance divided by total time.
+$$Total time = 20 ÷ 20 + 160 ÷ 80$$
+$$Average speed = (20 + 160) ÷ Total time = 60$$
+Thus, the final value confirms that the average speed is 60 km/h. Exam shortcut: divide total distance by the sum of the times taken on each stage. Trap: do not average the speeds directly.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-416","weightedCombinedAggregationApplication","findAverageSpeedForUnequalDistances","Hard","AVERAGE","AVG-001:AVG-QL-416:avg-gap-review:AVG-QL-416:0","avg-gap-review:AVG-QL-416:0","gap|findAverageSpeedForUnequalDistances|0|0|1|0|0|least|0|0|0|0|0|units|0|0|0|60|120|60|40|0|0","A train travels 60 km at 60 km/h and then 120 km at 40 km/h. Find the average speed for the whole journey.","A. 50
+B. 48
+C. 60
+D. 45","3","45","The average: average speed must use total distance divided by total time.
+$$Total time = 60 ÷ 60 + 120 ÷ 40$$
+$$Average speed = (60 + 120) ÷ Total time = 45$$
+Thus, the final value confirms that the average speed is 45 km/h. Exam shortcut: divide total distance by the sum of the times taken on each stage. Trap: do not average the speeds directly.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-417","weightedCombinedAggregationApplication","findAverageSpeedForUnequalDistances","Hard","AVERAGE","AVG-001:AVG-QL-417:avg-gap-review:AVG-QL-417:0","avg-gap-review:AVG-QL-417:0","gap|findAverageSpeedForUnequalDistances|0|0|1|0|0|least|0|0|0|0|0|units|0|0|0|70|80|70|40|0|0","A car travels 70 km at 70 km/h and then 80 km at 40 km/h. Find the average speed for the whole journey.","A. 55
+B. 50
+C. 54
+D. 70","1","50","For the average, average speed must use total distance divided by total time.
+$$Total time = 70 ÷ 70 + 80 ÷ 40$$
+$$Average speed = (70 + 80) ÷ Total time = 50$$
+Thus, the final value confirms that the average speed is 50 km/h. Exam shortcut: divide total distance by the sum of the times taken on each stage. Trap: do not average the speeds directly.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-418","weightedCombinedAggregationApplication","findAverageSpeedForUnequalDistances","Hard","AVERAGE","AVG-001:AVG-QL-418:avg-gap-review:AVG-QL-418:0","avg-gap-review:AVG-QL-418:0","gap|findAverageSpeedForUnequalDistances|0|0|1|0|0|least|0|0|0|0|0|units|0|0|0|90|70|30|70|0|0","A service vehicle travels 90 km at 30 km/h and then 70 km at 70 km/h. Find the average speed for the whole journey.","A. 50
+B. 42
+C. 30
+D. 40","3","40","Average speed must use total distance divided by total time; find the average.
+$$Total time = 90 ÷ 30 + 70 ÷ 70$$
+$$Average speed = (90 + 70) ÷ Total time = 40$$
+Thus, the final value confirms that the average speed is 40 km/h. Exam shortcut: divide total distance by the sum of the times taken on each stage. Trap: do not average the speeds directly.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-419","weightedCombinedAggregationApplication","findAverageSpeedForUnequalDistances","Hard","AVERAGE","AVG-001:AVG-QL-419:avg-gap-review:AVG-QL-419:0","avg-gap-review:AVG-QL-419:0","gap|findAverageSpeedForUnequalDistances|0|0|1|0|0|least|0|0|0|0|0|units|0|0|0|240|80|60|20|0|0","An inspection vehicle travels 240 km at 60 km/h and then 80 km at 20 km/h. Find the average speed for the whole journey.","A. 30
+B. 40
+C. 50
+D. 60","1","40","Find the average: average speed must use total distance divided by total time.
+$$Total time = 240 ÷ 60 + 80 ÷ 20$$
+$$Average speed = (240 + 80) ÷ Total time = 40$$
+Thus, the final value confirms that the average speed is 40 km/h. Exam shortcut: divide total distance by the sum of the times taken on each stage. Trap: do not average the speeds directly.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-420","weightedCombinedAggregationApplication","findAverageSpeedForUnequalTimes","Hard","AVERAGE","AVG-001:AVG-QL-420:avg-gap-review:AVG-QL-420:0","avg-gap-review:AVG-QL-420:0","gap|findAverageSpeedForUnequalTimes|0|0|1|0|0|least|0|0|0|0|0|units|0|0|0|0|0|70|80|4|4","A bus travels at 70 km/h for 4 h and at 80 km/h for 4 h. Find the average speed for the whole journey.","A. 70
+B. 75
+C. 80
+D. 74","1","75","Average speed must use total distance divided by total time; calculate the average.
+$$Total distance = 70 × 4 + 80 × 4$$
+$$Average speed = Total distance ÷ (4 + 4) = 75$$
+Thus, the final value confirms that the average speed is 75 km/h. Exam shortcut: weight each speed by its travel time. Trap: the simple mean works only when the times are equal.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-421","weightedCombinedAggregationApplication","findAverageSpeedForUnequalTimes","Hard","AVERAGE","AVG-001:AVG-QL-421:avg-gap-review:AVG-QL-421:0","avg-gap-review:AVG-QL-421:0","gap|findAverageSpeedForUnequalTimes|0|0|1|0|0|least|0|0|0|0|0|units|0|0|0|0|0|85|55|2|2","A delivery van travels at 85 km/h for 2 h and at 55 km/h for 2 h. Find the average speed for the whole journey.","A. 85
+B. 55
+C. 69
+D. 70","3","70","To get the average, average speed must use total distance divided by total time.
+$$Total distance = 85 × 2 + 55 × 2$$
+$$Average speed = Total distance ÷ (2 + 2) = 70$$
+Thus, the final value confirms that the average speed is 70 km/h. Exam shortcut: weight each speed by its travel time. Trap: the simple mean works only when the times are equal.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-422","weightedCombinedAggregationApplication","findAverageSpeedForUnequalTimes","Hard","AVERAGE","AVG-001:AVG-QL-422:avg-gap-review:AVG-QL-422:0","avg-gap-review:AVG-QL-422:0","gap|findAverageSpeedForUnequalTimes|0|0|1|0|0|least|0|0|0|0|0|units|0|0|0|0|0|30|60|3|2","A train travels at 30 km/h for 3 h and at 60 km/h for 2 h. Find the average speed for the whole journey.","A. 45
+B. 42
+C. 40
+D. 30","1","42","Average speed must use total distance divided by total time; get the average.
+$$Total distance = 30 × 3 + 60 × 2$$
+$$Average speed = Total distance ÷ (3 + 2) = 42$$
+Thus, the final value confirms that the average speed is 42 km/h. Exam shortcut: weight each speed by its travel time. Trap: the simple mean works only when the times are equal.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-423","weightedCombinedAggregationApplication","findAverageSpeedForUnequalTimes","Hard","AVERAGE","AVG-001:AVG-QL-423:avg-gap-review:AVG-QL-423:0","avg-gap-review:AVG-QL-423:0","gap|findAverageSpeedForUnequalTimes|0|0|1|0|0|least|0|0|0|0|0|units|0|0|0|0|0|50|25|2|3","A car travels at 50 km/h for 2 h and at 25 km/h for 3 h. Find the average speed for the whole journey.","A. 50
+B. 25
+C. 34
+D. 35","3","35","The average comes from this: average speed must use total distance divided by total time.
+$$Total distance = 50 × 2 + 25 × 3$$
+$$Average speed = Total distance ÷ (2 + 3) = 35$$
+Thus, the final value confirms that the average speed is 35 km/h. Exam shortcut: weight each speed by its travel time. Trap: the simple mean works only when the times are equal.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-424","weightedCombinedAggregationApplication","findAverageSpeedForUnequalTimes","Hard","AVERAGE","AVG-001:AVG-QL-424:avg-gap-review:AVG-QL-424:0","avg-gap-review:AVG-QL-424:0","gap|findAverageSpeedForUnequalTimes|0|0|1|0|0|least|0|0|0|0|0|units|0|0|0|0|0|40|20|2|2","A service vehicle travels at 40 km/h for 2 h and at 20 km/h for 2 h. Find the average speed for the whole journey.","A. 40
+B. 30
+C. 20
+D. 29","1","30","For the average: average speed must use total distance divided by total time.
+$$Total distance = 40 × 2 + 20 × 2$$
+$$Average speed = Total distance ÷ (2 + 2) = 30$$
+Thus, the final value confirms that the average speed is 30 km/h. Exam shortcut: weight each speed by its travel time. Trap: the simple mean works only when the times are equal.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-425","weightedCombinedAggregationApplication","findAverageSpeedForUnequalTimes","Hard","AVERAGE","AVG-001:AVG-QL-425:avg-gap-review:AVG-QL-425:0","avg-gap-review:AVG-QL-425:0","gap|findAverageSpeedForUnequalTimes|0|0|1|0|0|least|0|0|0|0|0|units|0|0|0|0|0|90|30|1|3","An inspection vehicle travels at 90 km/h for 1 h and at 30 km/h for 3 h. Find the average speed for the whole journey.","A. 60
+B. 90
+C. 30
+D. 45","3","45","Compute the average: average speed must use total distance divided by total time.
+$$Total distance = 90 × 1 + 30 × 3$$
+$$Average speed = Total distance ÷ (1 + 3) = 45$$
+Thus, the final value confirms that the average speed is 45 km/h. Exam shortcut: weight each speed by its travel time. Trap: the simple mean works only when the times are equal.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"

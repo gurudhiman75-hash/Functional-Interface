@@ -1,0 +1,561 @@
+"packageId","cpId","qlId","language","solveMode","difficulty","answerType","questionId","seed","parameterFingerprint","stem","options","correctIndex","correctAnswer","explanation","stemNaturalness","placeholderAccuracy","mathematicalParity","optionQuality","explanationQuality","scriptAccuracy","examRelevance","editorialStatus","defectCategory","reviewNotes","reviewer","reviewedAt"
+"AVG-001","AVG-CP-001","AVG-QL-001","pa","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-001:avg-cp001-multilingual-review:AVG-QL-001:0:pa","avg-cp001-multilingual-review:AVG-QL-001:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":45,""average"":{""numerator"":76,""denominator"":1},""total"":{""numerator"":3420,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":3420,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","45 ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਅੰਕਾਂ ਦੀ ਔਸਤ 76 ਹੈ। ਉਨ੍ਹਾਂ ਦੇ ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।","A. 3344
+B. 3496
+C. 121
+D. 3420","3","3420","ਕੁੱਲ, ਔਸਤ ਅਤੇ ਗਿਣਤੀ ਦੇ ਗੁਣਨਫਲ ਦੇ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ।
+ਔਸਤ ਅੰਕਾਂ ਨੂੰ ਵਿਦਿਆਰਥੀਆਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਗੁਣਾ ਕਰਨ ਉੱਤੇ ਜਮਾਤ ਦੇ ਕੁੱਲ ਅੰਕ ਮਿਲਦੇ ਹਨ।
+$$76\times45=3420$$
+ਇਸ ਲਈ ਕੁੱਲ ਅੰਕ 3420 ਹਨ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-002","pa","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-002:avg-cp001-multilingual-review:AVG-QL-002:0:pa","avg-cp001-multilingual-review:AVG-QL-002:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":10,""average"":{""numerator"":15,""denominator"":1},""total"":{""numerator"":150,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":150,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਇਕਾਈ 10 ਦਿਨਾਂ ਤੱਕ ਹਰ ਰੋਜ਼ ਔਸਤਨ 15 ਵਸਤਾਂ ਬਣਾਉਂਦੀ ਹੈ। ਕੁੱਲ ਉਤਪਾਦਨ ਪਤਾ ਕਰੋ।","A. 135
+B. 150
+C. 165
+D. 25","1","150","ਇੱਥੇ ਕੁੱਲ, ਔਸਤ ਅਤੇ ਗਿਣਤੀ ਦੇ ਗੁਣਨਫਲ ਦੇ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ।
+ਔਸਤ ਰੋਜ਼ਾਨਾ ਉਤਪਾਦਨ ਨੂੰ ਸਾਰੇ ਕੰਮ ਦੇ ਦਿਨਾਂ ਲਈ ਲੈਣ ਉੱਤੇ ਕੁੱਲ ਉਤਪਾਦਨ ਮਿਲਦਾ ਹੈ।
+$$15\times10=150$$
+ਇਸ ਲਈ ਕੁੱਲ ਉਤਪਾਦਨ 150 ਇਕਾਈਆਂ ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-003","pa","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-003:avg-cp001-multilingual-review:AVG-QL-003:0:pa","avg-cp001-multilingual-review:AVG-QL-003:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":16,""average"":{""numerator"":4200,""denominator"":1},""total"":{""numerator"":67200,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":67200,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਦੁਕਾਨ ਦੀ 16 ਦਿਨਾਂ ਦੀ ਔਸਤ ਰੋਜ਼ਾਨਾ ਵਿਕਰੀ ₹4,200 ਹੈ। ਕੁੱਲ ਵਿਕਰੀ ਪਤਾ ਕਰੋ।","A. 63000
+B. 71400
+C. 4216
+D. 67200","3","67200","ਸਿੱਧਾ ਨਿਯਮ ਹੈ: ਕੁੱਲ, ਔਸਤ ਅਤੇ ਗਿਣਤੀ ਦੇ ਗੁਣਨਫਲ ਦੇ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ।
+ਔਸਤ ਰੋਜ਼ਾਨਾ ਵਿਕਰੀ ਨੂੰ ਦਿੱਤੇ ਹਰ ਦਿਨ ਲਈ ਜੋੜੋ।
+$$4,200\times16=67200$$
+ਇਸ ਲਈ ਕੁੱਲ ਵਿਕਰੀ ₹67200 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-004","pa","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-004:avg-cp001-multilingual-review:AVG-QL-004:0:pa","avg-cp001-multilingual-review:AVG-QL-004:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":25,""average"":{""numerator"":25000,""denominator"":1},""total"":{""numerator"":625000,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":625000,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","25 ਕਰਮਚਾਰੀਆਂ ਦੀ ਔਸਤ ਮਹੀਨਾਵਾਰ ਤਨਖਾਹ ₹25,000 ਹੈ। ਕੁੱਲ ਮਹੀਨਾਵਾਰ ਤਨਖਾਹ ਪਤਾ ਕਰੋ।","A. 600000
+B. 625000
+C. 650000
+D. 25025","1","625000","ਗਣਨਾ ਦਾ ਆਧਾਰ ਹੈ: ਕੁੱਲ, ਔਸਤ ਅਤੇ ਗਿਣਤੀ ਦੇ ਗੁਣਨਫਲ ਦੇ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ।
+ਹਰ ਕਰਮਚਾਰੀ ਲਈ ਇੱਕ ਔਸਤ ਤਨਖਾਹ ਲੈਣ ਉੱਤੇ ਕੁੱਲ ਮਹੀਨਾਵਾਰ ਤਨਖਾਹ ਮਿਲਦੀ ਹੈ।
+$$25,000\times25=625000$$
+ਇਸ ਲਈ ਕੁੱਲ ਤਨਖਾਹ ₹625000 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-005","pa","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-005:avg-cp001-multilingual-review:AVG-QL-005:0:pa","avg-cp001-multilingual-review:AVG-QL-005:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":12,""average"":{""numerator"":56,""denominator"":1},""total"":{""numerator"":672,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":672,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਵਾਹਨ 12 ਚੱਕਰਾਂ ਵਿੱਚ ਪ੍ਰਤੀ ਚੱਕਰ ਔਸਤਨ 56 ਯਾਤਰੀ ਲੈ ਜਾਂਦਾ ਹੈ। ਕੁੱਲ ਯਾਤਰੀਆਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।","A. 616
+B. 728
+C. 68
+D. 672","3","672","ਪਹਿਲਾਂ ਇਹ ਸੰਬੰਧ ਲਵੋ: ਕੁੱਲ, ਔਸਤ ਅਤੇ ਗਿਣਤੀ ਦੇ ਗੁਣਨਫਲ ਦੇ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ।
+ਚੱਕਰਾਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਪ੍ਰਤੀ ਚੱਕਰ ਔਸਤ ਯਾਤਰੀਆਂ ਨਾਲ ਗੁਣਾ ਕਰੋ।
+$$56\times12=672$$
+ਇਸ ਲਈ ਕੁੱਲ ਯਾਤਰੀਆਂ ਦੀ ਗਿਣਤੀ 672 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-006","pa","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-006:avg-cp001-multilingual-review:AVG-QL-006:0:pa","avg-cp001-multilingual-review:AVG-QL-006:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":7,""average"":{""numerator"":750,""denominator"":1},""total"":{""numerator"":5250,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":5250,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਪਰਿਵਾਰ 7 ਦਿਨਾਂ ਤੱਕ ਹਰ ਰੋਜ਼ ਔਸਤਨ ₹750 ਖਰਚ ਕਰਦਾ ਹੈ। ਕੁੱਲ ਖਰਚ ਪਤਾ ਕਰੋ।","A. 4500
+B. 5250
+C. 6000
+D. 757","1","5250","ਹੱਲ ਸ਼ੁਰੂ ਕਰਦੇ ਸਮੇਂ ਕੁੱਲ, ਔਸਤ ਅਤੇ ਗਿਣਤੀ ਦੇ ਗੁਣਨਫਲ ਦੇ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ।
+ਔਸਤ ਰੋਜ਼ਾਨਾ ਖਰਚ ਨੂੰ ਸਾਰੇ ਦਿੱਤੇ ਦਿਨਾਂ ਲਈ ਜੋੜੋ।
+$$750\times7=5250$$
+ਇਸ ਲਈ ਕੁੱਲ ਖਰਚ ₹5250 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-007","pa","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-007:avg-cp001-multilingual-review:AVG-QL-007:0:pa","avg-cp001-multilingual-review:AVG-QL-007:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":10,""average"":{""numerator"":45,""denominator"":1},""total"":{""numerator"":450,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":45,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","10 ਪ੍ਰੀਖਿਆਵਾਂ ਵਿੱਚ ਕੁੱਲ 450 ਅੰਕ ਮਿਲੇ। ਪ੍ਰਤੀ ਪ੍ਰੀਖਿਆ ਔਸਤ ਅੰਕ ਪਤਾ ਕਰੋ।","A. 45
+B. 450
+C. 440
+D. 460","0","45","ਮੁੱਖ ਗਣਿਤਕ ਤੱਥ ਹੈ: ਔਸਤ, ਕੁੱਲ ਨੂੰ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਕੁੱਲ ਅੰਕਾਂ ਨੂੰ ਪ੍ਰੀਖਿਆਵਾਂ ਦੀ ਗਿਣਤੀ ਵਿੱਚ ਬਰਾਬਰ ਵੰਡੋ।
+$$450\div10=45$$
+ਇਸ ਲਈ ਪ੍ਰਤੀ ਪ੍ਰੀਖਿਆ ਔਸਤ 45 ਅੰਕ ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-008","pa","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-008:avg-cp001-multilingual-review:AVG-QL-008:0:pa","avg-cp001-multilingual-review:AVG-QL-008:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":6,""average"":{""numerator"":24,""denominator"":1},""total"":{""numerator"":144,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":24,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","6 ਘੰਟਿਆਂ ਵਿੱਚ ਕੁੱਲ 144 ਇਕਾਈਆਂ ਬਣੀਆਂ। ਪ੍ਰਤੀ ਘੰਟਾ ਔਸਤ ਉਤਪਾਦਨ ਪਤਾ ਕਰੋ।","A. 144
+B. 138
+C. 24
+D. 150","2","24","ਸ਼ੁਰੂ ਵਿੱਚ ਇਹ ਸੰਬੰਧ ਲਵੋ: ਔਸਤ, ਕੁੱਲ ਨੂੰ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਕੁੱਲ ਉਤਪਾਦਨ ਨੂੰ ਘੰਟਿਆਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਪ੍ਰਤੀ ਘੰਟਾ ਉਤਪਾਦਨ ਕੱਢੋ।
+$$144\div6=24$$
+ਇਸ ਲਈ ਪ੍ਰਤੀ ਘੰਟਾ ਔਸਤ ਉਤਪਾਦਨ 24 ਇਕਾਈਆਂ ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-009","pa","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-009:avg-cp001-multilingual-review:AVG-QL-009:0:pa","avg-cp001-multilingual-review:AVG-QL-009:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":14,""average"":{""numerator"":3200,""denominator"":1},""total"":{""numerator"":44800,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":3200,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","14 ਦਿਨਾਂ ਦੀ ਕੁੱਲ ਵਿਕਰੀ ₹44,800 ਹੈ। ਔਸਤ ਰੋਜ਼ਾਨਾ ਵਿਕਰੀ ਪਤਾ ਕਰੋ।","A. 3200
+B. 44800
+C. 44786
+D. 44814","0","3200","ਪਹਿਲੀ ਗਣਨਾ ਦਾ ਨਿਯਮ ਹੈ: ਔਸਤ, ਕੁੱਲ ਨੂੰ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਕੁੱਲ ਵਿਕਰੀ ਨੂੰ ਦਿੱਤੇ ਦਿਨਾਂ ਵਿੱਚ ਬਰਾਬਰ ਵੰਡੋ।
+$$44,800\div14=3200$$
+ਇਸ ਲਈ ਔਸਤ ਰੋਜ਼ਾਨਾ ਵਿਕਰੀ ₹3200 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-010","pa","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-010:avg-cp001-multilingual-review:AVG-QL-010:0:pa","avg-cp001-multilingual-review:AVG-QL-010:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":9,""average"":{""numerator"":400,""denominator"":1},""total"":{""numerator"":3600,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":400,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","9 ਦਿਨਾਂ ਵਿੱਚ ਕੁੱਲ ₹3,600 ਖਰਚ ਹੋਏ। ਔਸਤ ਰੋਜ਼ਾਨਾ ਖਰਚ ਪਤਾ ਕਰੋ।","A. 400
+B. 3600
+C. 3591
+D. 3609","0","400","ਇਸ ਸਥਿਤੀ ਵਿੱਚ ਔਸਤ, ਕੁੱਲ ਨੂੰ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਪੂਰੇ ਖਰਚ ਨੂੰ ਦਿਨਾਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।
+$$3,600\div9=400$$
+ਇਸ ਲਈ ਔਸਤ ਰੋਜ਼ਾਨਾ ਖਰਚ ₹400 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-011","pa","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-011:avg-cp001-multilingual-review:AVG-QL-011:0:pa","avg-cp001-multilingual-review:AVG-QL-011:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":10,""average"":{""numerator"":102,""denominator"":5},""total"":{""numerator"":204,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":102,""denominator"":5},""displayPolicy"":""EXACT_DECIMAL_1""}","10 ਦਿਨਾਂ ਵਿੱਚ ਕੁੱਲ 204 ਕਿ.ਮੀ. ਦੂਰੀ ਤੈਅ ਕੀਤੀ ਗਈ। ਔਸਤ ਰੋਜ਼ਾਨਾ ਦੂਰੀ ਪਤਾ ਕਰੋ।","A. 204.0
+B. 194.0
+C. 20.4
+D. 214.0","2","20.4","ਸਿੱਧੇ ਹੱਲ ਲਈ ਔਸਤ, ਕੁੱਲ ਨੂੰ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਕੁੱਲ ਦੂਰੀ ਨੂੰ ਯਾਤਰਾ ਦੇ ਦਿਨਾਂ ਵਿੱਚ ਬਰਾਬਰ ਵੰਡੋ।
+$$204.0\div10=20.4$$
+ਇਸ ਲਈ ਔਸਤ ਰੋਜ਼ਾਨਾ ਦੂਰੀ 20.4 ਕਿ.ਮੀ. ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-012","pa","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-012:avg-cp001-multilingual-review:AVG-QL-012:0:pa","avg-cp001-multilingual-review:AVG-QL-012:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":8,""average"":{""numerator"":24,""denominator"":1},""total"":{""numerator"":192,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":24,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","8 ਸੰਖਿਆਵਾਂ ਦਾ ਜੋੜ 192 ਹੈ। ਉਨ੍ਹਾਂ ਦੀ ਔਸਤ ਪਤਾ ਕਰੋ।","A. 24
+B. 192
+C. 184
+D. 200","0","24","ਅਗਲੀ ਗਣਨਾ ਤੋਂ ਪਹਿਲਾਂ ਔਸਤ, ਕੁੱਲ ਨੂੰ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਸੰਖਿਆਵਾਂ ਦੇ ਜੋੜ ਨੂੰ ਉਨ੍ਹਾਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।
+$$192\div8=24$$
+ਇਸ ਲਈ ਅੰਕਗਣਿਤ ਔਸਤ 24 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-013","pa","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-013:avg-cp001-multilingual-review:AVG-QL-013:0:pa","avg-cp001-multilingual-review:AVG-QL-013:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":5,""average"":{""numerator"":12,""denominator"":1},""total"":{""numerator"":60,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":5,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਉਤਪਾਦਨ ਇਕਾਈ ਨੇ ਕੁੱਲ 60 ਵਸਤਾਂ ਬਣਾਈਆਂ। ਹਰ ਦਿਨ ਔਸਤਨ 12 ਵਸਤਾਂ ਬਣੀਆਂ। ਕੰਮ ਦੇ ਦਿਨਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।","A. 4
+B. 5
+C. 6
+D. 10","1","5","ਪਹਿਲਾ ਗਣਿਤਕ ਸੰਬੰਧ ਹੈ: ਗਿਣਤੀ, ਕੁੱਲ ਨੂੰ ਔਸਤ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਕੁੱਲ ਉਤਪਾਦਨ ਵਿੱਚ ਹਰ ਕੰਮ ਦੇ ਦਿਨ ਲਈ ਇੱਕ ਔਸਤ-ਰੋਜ਼ਾਨਾ ਹਿੱਸਾ ਹੁੰਦਾ ਹੈ।
+$$60\div12=5$$
+ਇਸ ਲਈ ਕੰਮ ਦੇ ਦਿਨਾਂ ਦੀ ਗਿਣਤੀ 5 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-014","pa","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-014:avg-cp001-multilingual-review:AVG-QL-014:0:pa","avg-cp001-multilingual-review:AVG-QL-014:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":32,""average"":{""numerator"":72,""denominator"":1},""total"":{""numerator"":2304,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":32,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਜਮਾਤ ਦੇ ਕੁੱਲ ਅੰਕ 2,304 ਹਨ ਅਤੇ ਪ੍ਰਤੀ ਵਿਦਿਆਰਥੀ ਔਸਤ 72 ਅੰਕ ਹੈ। ਵਿਦਿਆਰਥੀਆਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।","A. 31
+B. 33
+C. 64
+D. 32","3","32","ਇਸ ਸਵਾਲ ਵਿੱਚ ਲਾਭਦਾਇਕ ਨਿਯਮ ਹੈ: ਗਿਣਤੀ, ਕੁੱਲ ਨੂੰ ਔਸਤ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਜਮਾਤ ਦੇ ਕੁੱਲ ਅੰਕਾਂ ਵਿੱਚ ਹਰ ਵਿਦਿਆਰਥੀ ਦਾ ਇੱਕ ਔਸਤ-ਅੰਕ ਹਿੱਸਾ ਹੈ।
+$$2,304\div72=32$$
+ਇਸ ਲਈ ਵਿਦਿਆਰਥੀਆਂ ਦੀ ਗਿਣਤੀ 32 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-015","pa","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-015:avg-cp001-multilingual-review:AVG-QL-015:0:pa","avg-cp001-multilingual-review:AVG-QL-015:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":16,""average"":{""numerator"":2200,""denominator"":1},""total"":{""numerator"":35200,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":16,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਲੈਣ-ਦੇਣ ਦੀ ਕੁੱਲ ਰਕਮ ₹35,200 ਹੈ ਅਤੇ ਪ੍ਰਤੀ ਲੈਣ-ਦੇਣ ਔਸਤ ਰਕਮ ₹2,200 ਹੈ। ਲੈਣ-ਦੇਣ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।","A. 15
+B. 16
+C. 17
+D. 32","1","16","ਮੁੱਲ ਰੱਖਣ ਤੋਂ ਪਹਿਲਾਂ ਗਿਣਤੀ, ਕੁੱਲ ਨੂੰ ਔਸਤ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਕੁੱਲ ਲੈਣ-ਦੇਣ ਮੁੱਲ ਨੂੰ ਔਸਤ ਲੈਣ-ਦੇਣ ਮੁੱਲ ਦੇ ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡੋ।
+$$35,200\div2,200=16$$
+ਇਸ ਲਈ ਲੈਣ-ਦੇਣ ਦੀ ਗਿਣਤੀ 16 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-016","pa","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-016:avg-cp001-multilingual-review:AVG-QL-016:0:pa","avg-cp001-multilingual-review:AVG-QL-016:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":10,""average"":{""numerator"":50000,""denominator"":1},""total"":{""numerator"":500000,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":10,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਕੁੱਲ ਮਹੀਨਾਵਾਰ ਤਨਖਾਹ ₹5,00,000 ਅਤੇ ਔਸਤ ਤਨਖਾਹ ₹50,000 ਹੈ। ਕਰਮਚਾਰੀਆਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।","A. 9
+B. 11
+C. 20
+D. 10","3","10","ਹੱਲ ਦਾ ਆਧਾਰ ਇਹ ਹੈ: ਗਿਣਤੀ, ਕੁੱਲ ਨੂੰ ਔਸਤ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਕੁੱਲ ਤਨਖਾਹ ਵਿੱਚ ਹਰ ਕਰਮਚਾਰੀ ਲਈ ਇੱਕ ਔਸਤ-ਤਨਖਾਹ ਹਿੱਸਾ ਹੁੰਦਾ ਹੈ।
+$$5,00,000\div50,000=10$$
+ਇਸ ਲਈ ਕਰਮਚਾਰੀਆਂ ਦੀ ਗਿਣਤੀ 10 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-017","pa","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-017:avg-cp001-multilingual-review:AVG-QL-017:0:pa","avg-cp001-multilingual-review:AVG-QL-017:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":20,""average"":{""numerator"":28,""denominator"":1},""total"":{""numerator"":560,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":20,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਵਾਹਨ ਨੇ ਕੁੱਲ 560 ਯਾਤਰੀ ਲਿਜਾਏ। ਪ੍ਰਤੀ ਚੱਕਰ ਔਸਤਨ 28 ਯਾਤਰੀ ਸਨ। ਚੱਕਰਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।","A. 19
+B. 20
+C. 21
+D. 40","1","20","ਗਣਨਾ ਸ਼ੁਰੂ ਕਰਦੇ ਹੋਏ ਗਿਣਤੀ, ਕੁੱਲ ਨੂੰ ਔਸਤ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਕੁੱਲ ਯਾਤਰੀਆਂ ਨੂੰ ਪ੍ਰਤੀ ਚੱਕਰ ਔਸਤ ਯਾਤਰੀਆਂ ਨਾਲ ਭਾਗ ਦਿਓ।
+$$560\div28=20$$
+ਇਸ ਲਈ ਚੱਕਰਾਂ ਦੀ ਗਿਣਤੀ 20 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-018","pa","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-018:avg-cp001-multilingual-review:AVG-QL-018:0:pa","avg-cp001-multilingual-review:AVG-QL-018:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":14,""average"":{""numerator"":280,""denominator"":1},""total"":{""numerator"":3920,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":14,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਕੁੱਲ ਖਰਚ ₹3,920 ਅਤੇ ਔਸਤ ਰੋਜ਼ਾਨਾ ਖਰਚ ₹280 ਹੈ। ਦਿਨਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।","A. 13
+B. 15
+C. 28
+D. 14","3","14","ਇਸ ਪੜਾਅ ਦਾ ਨਿਯਮ ਹੈ: ਗਿਣਤੀ, ਕੁੱਲ ਨੂੰ ਔਸਤ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਕੁੱਲ ਰਕਮ ਨੂੰ ਔਸਤ ਰੋਜ਼ਾਨਾ ਖਰਚ ਦੇ ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡੋ।
+$$3,920\div280=14$$
+ਇਸ ਲਈ ਦਿਨਾਂ ਦੀ ਗਿਣਤੀ 14 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-019","pa","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-019:avg-cp001-multilingual-review:AVG-QL-019:0:pa","avg-cp001-multilingual-review:AVG-QL-019:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":8,""average"":{""numerator"":75,""denominator"":1},""total"":{""numerator"":600,""denominator"":1},""knownCount"":7,""knownTotal"":{""numerator"":501,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":99,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","8 ਪ੍ਰੀਖਿਆਵਾਂ ਦੇ ਅੰਕਾਂ ਦੀ ਔਸਤ 75 ਹੈ। ਪਹਿਲੀਆਂ 7 ਪ੍ਰੀਖਿਆਵਾਂ ਦੇ ਕੁੱਲ ਅੰਕ 501 ਹਨ। ਬਾਕੀ ਪ੍ਰੀਖਿਆ ਦਾ ਅੰਕ ਪਤਾ ਕਰੋ।","A. 24
+B. 99
+C. 75
+D. 174","1","99","ਸ਼ੁਰੂ ਵਿੱਚ ਧਿਆਨ ਦਿਓ: ਗੁੰਮ ਮੁੱਲ, ਲੋੜੀਂਦੇ ਕੁੱਲ ਵਿੱਚੋਂ ਜਾਣਿਆ ਉਪ-ਕੁੱਲ ਘਟਾ ਕੇ ਮਿਲਦਾ ਹੈ।
+ਸਾਰੀਆਂ ਪ੍ਰੀਖਿਆਵਾਂ ਲਈ ਲੋੜੀਂਦੇ ਕੁੱਲ ਅੰਕ ਕੱਢ ਕੇ ਪਹਿਲਾਂ ਮਿਲੇ ਅੰਕ ਘਟਾਓ।
+$$600\mathbin{-}501=99$$
+ਇਸ ਲਈ ਬਾਕੀ ਪ੍ਰੀਖਿਆ ਦਾ ਅੰਕ 99 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-020","pa","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-020:avg-cp001-multilingual-review:AVG-QL-020:0:pa","avg-cp001-multilingual-review:AVG-QL-020:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":6,""average"":{""numerator"":40,""denominator"":1},""total"":{""numerator"":240,""denominator"":1},""knownCount"":5,""knownTotal"":{""numerator"":204,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":36,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","6 ਸ਼ਿਫਟਾਂ ਦਾ ਔਸਤ ਉਤਪਾਦਨ 40 ਇਕਾਈਆਂ ਹੈ। ਪਹਿਲੀਆਂ 5 ਸ਼ਿਫਟਾਂ ਦਾ ਕੁੱਲ 204 ਹੈ। ਬਾਕੀ ਸ਼ਿਫਟ ਦਾ ਉਤਪਾਦਨ ਪਤਾ ਕਰੋ।","A. -4
+B. 36
+C. 40
+D. 76","1","36","ਇੱਥੇ ਲੋੜੀਂਦਾ ਨਿਯਮ ਹੈ: ਗੁੰਮ ਮੁੱਲ, ਲੋੜੀਂਦੇ ਕੁੱਲ ਵਿੱਚੋਂ ਜਾਣਿਆ ਉਪ-ਕੁੱਲ ਘਟਾ ਕੇ ਮਿਲਦਾ ਹੈ।
+ਆਖਰੀ ਸ਼ਿਫਟ ਦਾ ਉਤਪਾਦਨ ਲੋੜੀਂਦੇ ਕੁੱਲ ਅਤੇ ਜਾਣੇ ਉਤਪਾਦਨ ਦੇ ਫਰਕ ਦੇ ਬਰਾਬਰ ਹੈ।
+$$240\mathbin{-}204=36$$
+ਇਸ ਲਈ ਬਾਕੀ ਸ਼ਿਫਟ ਦਾ ਉਤਪਾਦਨ 36 ਇਕਾਈਆਂ ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-021","pa","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-021:avg-cp001-multilingual-review:AVG-QL-021:0:pa","avg-cp001-multilingual-review:AVG-QL-021:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":11,""average"":{""numerator"":2800,""denominator"":1},""total"":{""numerator"":30800,""denominator"":1},""knownCount"":10,""knownTotal"":{""numerator"":28500,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":2300,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","11 ਦਿਨਾਂ ਦੀ ਔਸਤ ਰੋਜ਼ਾਨਾ ਵਿਕਰੀ ₹2,800 ਹੈ। ਪਹਿਲੇ 10 ਦਿਨਾਂ ਦੀ ਕੁੱਲ ਵਿਕਰੀ ₹28,500 ਹੈ। ਬਾਕੀ ਦਿਨ ਦੀ ਵਿਕਰੀ ਪਤਾ ਕਰੋ।","A. -500
+B. 2800
+C. 5100
+D. 2300","3","2300","ਸਿੱਧੀ ਗਣਨਾ ਦਾ ਨਿਯਮ ਹੈ: ਗੁੰਮ ਮੁੱਲ, ਲੋੜੀਂਦੇ ਕੁੱਲ ਵਿੱਚੋਂ ਜਾਣਿਆ ਉਪ-ਕੁੱਲ ਘਟਾ ਕੇ ਮਿਲਦਾ ਹੈ।
+ਆਖਰੀ ਦਿਨ ਦੀ ਵਿਕਰੀ ਲੋੜੀਂਦੀ ਕੁੱਲ ਵਿਕਰੀ ਅਤੇ ਜਾਣੇ ਦਿਨਾਂ ਦੀ ਵਿਕਰੀ ਦਾ ਫਰਕ ਹੈ।
+$$30,800\mathbin{-}28,500=2300$$
+ਇਸ ਲਈ ਬਾਕੀ ਦਿਨ ਦੀ ਵਿਕਰੀ ₹2300 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-022","pa","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-022:avg-cp001-multilingual-review:AVG-QL-022:0:pa","avg-cp001-multilingual-review:AVG-QL-022:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":7,""average"":{""numerator"":500,""denominator"":1},""total"":{""numerator"":3500,""denominator"":1},""knownCount"":6,""knownTotal"":{""numerator"":2800,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":700,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","7 ਦਿਨਾਂ ਦਾ ਔਸਤ ਰੋਜ਼ਾਨਾ ਖਰਚ ₹500 ਹੈ। ਪਹਿਲੇ 6 ਦਿਨਾਂ ਵਿੱਚ ₹2,800 ਖਰਚ ਹੋਏ। ਬਾਕੀ ਦਿਨ ਦਾ ਖਰਚ ਪਤਾ ਕਰੋ।","A. 200
+B. 700
+C. 500
+D. 1200","1","700","ਪਹਿਲਾਂ ਇਹ ਗਣਿਤਕ ਸੰਬੰਧ ਤੈਅ ਕਰੋ: ਗੁੰਮ ਮੁੱਲ, ਲੋੜੀਂਦੇ ਕੁੱਲ ਵਿੱਚੋਂ ਜਾਣਿਆ ਉਪ-ਕੁੱਲ ਘਟਾ ਕੇ ਮਿਲਦਾ ਹੈ।
+ਸਾਰੇ ਦਿਨਾਂ ਦੇ ਲੋੜੀਂਦੇ ਖਰਚ ਵਿੱਚੋਂ ਜਾਣੇ ਦਿਨਾਂ ਦਾ ਖਰਚ ਘਟਾਓ।
+$$3,500\mathbin{-}2,800=700$$
+ਇਸ ਲਈ ਬਾਕੀ ਦਿਨ ਦਾ ਖਰਚ ₹700 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-023","pa","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-023:avg-cp001-multilingual-review:AVG-QL-023:0:pa","avg-cp001-multilingual-review:AVG-QL-023:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":8,""average"":{""numerator"":301,""denominator"":10},""total"":{""numerator"":1204,""denominator"":5},""knownCount"":7,""knownTotal"":{""numerator"":202,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":194,""denominator"":5},""displayPolicy"":""EXACT_DECIMAL_1""}","8 ਦਿਨਾਂ ਦੀ ਔਸਤ ਰੋਜ਼ਾਨਾ ਦੂਰੀ 30.1 ਕਿ.ਮੀ. ਹੈ। ਪਹਿਲੇ 7 ਦਿਨਾਂ ਦੀ ਦੂਰੀ 202 ਕਿ.ਮੀ. ਹੈ। ਬਾਕੀ ਦਿਨ ਦੀ ਦੂਰੀ ਪਤਾ ਕਰੋ।","A. 8.7
+B. 30.1
+C. 68.9
+D. 38.8","3","38.8","ਹੱਲ ਦੇ ਪਹਿਲੇ ਪੜਾਅ ਦਾ ਆਧਾਰ ਹੈ: ਗੁੰਮ ਮੁੱਲ, ਲੋੜੀਂਦੇ ਕੁੱਲ ਵਿੱਚੋਂ ਜਾਣਿਆ ਉਪ-ਕੁੱਲ ਘਟਾ ਕੇ ਮਿਲਦਾ ਹੈ।
+ਲੋੜੀਂਦੀ ਕੁੱਲ ਦੂਰੀ ਵਿੱਚੋਂ ਜਾਣੇ ਦਿਨਾਂ ਦੀ ਦੂਰੀ ਘਟਾਓ; ਬਾਕੀ ਦੂਰੀ ਆਖਰੀ ਦਿਨ ਤੈਅ ਕੀਤੀ ਗਈ ਹੈ।
+$$240.8\mathbin{-}202.0=38.8$$
+ਇਸ ਲਈ ਬਾਕੀ ਦਿਨ ਦੀ ਦੂਰੀ 38.8 ਕਿ.ਮੀ. ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-024","pa","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-024:avg-cp001-multilingual-review:AVG-QL-024:0:pa","avg-cp001-multilingual-review:AVG-QL-024:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":10,""average"":{""numerator"":30,""denominator"":1},""total"":{""numerator"":300,""denominator"":1},""knownCount"":9,""knownTotal"":{""numerator"":274,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":26,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","10 ਸੰਖਿਆਵਾਂ ਦੀ ਔਸਤ 30 ਹੈ। 9 ਸੰਖਿਆਵਾਂ ਦਾ ਜੋੜ 274 ਹੈ। ਬਾਕੀ ਸੰਖਿਆ ਪਤਾ ਕਰੋ।","A. -4
+B. 26
+C. 30
+D. 56","1","26","ਗੁੰਮ ਮੁੱਲ, ਲੋੜੀਂਦੇ ਕੁੱਲ ਵਿੱਚੋਂ ਜਾਣਿਆ ਉਪ-ਕੁੱਲ ਘਟਾ ਕੇ ਮਿਲਦਾ ਹੈ।
+ਗੁੰਮ ਸੰਖਿਆ ਲੋੜੀਂਦੇ ਜੋੜ ਅਤੇ ਜਾਣੇ ਜੋੜ ਦੇ ਫਰਕ ਦੇ ਬਰਾਬਰ ਹੈ।
+$$300\mathbin{-}274=26$$
+ਅਤੇ ਇਸ ਤਰ੍ਹਾਂ ਬਾਕੀ ਸੰਖਿਆ 26 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-025","pa","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-025:avg-cp001-multilingual-review:AVG-QL-025:0:pa","avg-cp001-multilingual-review:AVG-QL-025:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":30,""average"":{""numerator"":55,""denominator"":1},""total"":{""numerator"":1650,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":1650,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਪ੍ਰੀਖਿਆ ਵਿੱਚ 30 ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਅੰਕਾਂ ਦੀ ਔਸਤ 55 ਹੈ। ਜਮਾਤ ਦੇ ਕੁੱਲ ਅੰਕ ਕੱਢੋ।","A. 1595
+B. 1705
+C. 85
+D. 1650","3","1650","ਇੱਥੇ ਕੁੱਲ, ਔਸਤ ਅਤੇ ਗਿਣਤੀ ਦੇ ਗੁਣਨਫਲ ਦੇ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ।
+ਔਸਤ ਅੰਕਾਂ ਨੂੰ ਵਿਦਿਆਰਥੀਆਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਗੁਣਾ ਕਰਨ ਉੱਤੇ ਜਮਾਤ ਦੇ ਕੁੱਲ ਅੰਕ ਮਿਲਦੇ ਹਨ।
+$$55\times30=1650$$
+ਅਤੇ ਇਸ ਤਰ੍ਹਾਂ ਕੁੱਲ ਅੰਕ 1650 ਹਨ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-026","pa","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-026:avg-cp001-multilingual-review:AVG-QL-026:0:pa","avg-cp001-multilingual-review:AVG-QL-026:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":8,""average"":{""numerator"":24,""denominator"":1},""total"":{""numerator"":192,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":192,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਪੈਕੇਜਿੰਗ ਇਕਾਈ 8 ਦਿਨਾਂ ਵਿੱਚ ਹਰ ਰੋਜ਼ ਔਸਤਨ 24 ਡੱਬੇ ਬਣਾਉਂਦੀ ਹੈ। ਕੁੱਲ ਉਤਪਾਦਨ ਕੱਢੋ।","A. 168
+B. 192
+C. 216
+D. 32","1","192","ਸਿੱਧਾ ਨਿਯਮ ਹੈ: ਕੁੱਲ, ਔਸਤ ਅਤੇ ਗਿਣਤੀ ਦੇ ਗੁਣਨਫਲ ਦੇ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ।
+ਔਸਤ ਰੋਜ਼ਾਨਾ ਉਤਪਾਦਨ ਨੂੰ ਸਾਰੇ ਕੰਮ ਦੇ ਦਿਨਾਂ ਲਈ ਲੈਣ ਉੱਤੇ ਕੁੱਲ ਉਤਪਾਦਨ ਮਿਲਦਾ ਹੈ।
+$$24\times8=192$$
+ਅਤੇ ਇਸ ਤਰ੍ਹਾਂ ਕੁੱਲ ਉਤਪਾਦਨ 192 ਇਕਾਈਆਂ ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-027","pa","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-027:avg-cp001-multilingual-review:AVG-QL-027:0:pa","avg-cp001-multilingual-review:AVG-QL-027:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":9,""average"":{""numerator"":2500,""denominator"":1},""total"":{""numerator"":22500,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":22500,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਖੁਦਰਾ ਕਾਊਂਟਰ ਉੱਤੇ 9 ਦਿਨਾਂ ਤੱਕ ਹਰ ਰੋਜ਼ ਔਸਤਨ ₹2,500 ਦੀ ਵਿਕਰੀ ਹੁੰਦੀ ਹੈ। ਕੁੱਲ ਵਿਕਰੀ ਕੱਢੋ।","A. 20000
+B. 25000
+C. 2509
+D. 22500","3","22500","ਗਣਨਾ ਦਾ ਆਧਾਰ ਹੈ: ਕੁੱਲ, ਔਸਤ ਅਤੇ ਗਿਣਤੀ ਦੇ ਗੁਣਨਫਲ ਦੇ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ।
+ਔਸਤ ਰੋਜ਼ਾਨਾ ਵਿਕਰੀ ਨੂੰ ਦਿੱਤੇ ਹਰ ਦਿਨ ਲਈ ਜੋੜੋ।
+$$2,500\times9=22500$$
+ਅਤੇ ਇਸ ਤਰ੍ਹਾਂ ਕੁੱਲ ਵਿਕਰੀ ₹22500 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-028","pa","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-028:avg-cp001-multilingual-review:AVG-QL-028:0:pa","avg-cp001-multilingual-review:AVG-QL-028:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":12,""average"":{""numerator"":25000,""denominator"":1},""total"":{""numerator"":300000,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":300000,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","12 ਠੇਕੇ ਦੇ ਕਰਮਚਾਰੀਆਂ ਦੀ ਔਸਤ ਤਨਖਾਹ ₹25,000 ਹੈ। ਉਨ੍ਹਾਂ ਦੀ ਕੁੱਲ ਤਨਖਾਹ ਕੱਢੋ।","A. 275000
+B. 300000
+C. 325000
+D. 25012","1","300000","ਪਹਿਲਾਂ ਇਹ ਸੰਬੰਧ ਲਵੋ: ਕੁੱਲ, ਔਸਤ ਅਤੇ ਗਿਣਤੀ ਦੇ ਗੁਣਨਫਲ ਦੇ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ।
+ਹਰ ਕਰਮਚਾਰੀ ਲਈ ਇੱਕ ਔਸਤ ਤਨਖਾਹ ਲੈਣ ਉੱਤੇ ਕੁੱਲ ਮਹੀਨਾਵਾਰ ਤਨਖਾਹ ਮਿਲਦੀ ਹੈ।
+$$25,000\times12=300000$$
+ਅਤੇ ਇਸ ਤਰ੍ਹਾਂ ਕੁੱਲ ਤਨਖਾਹ ₹300000 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-029","pa","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-029:avg-cp001-multilingual-review:AVG-QL-029:0:pa","avg-cp001-multilingual-review:AVG-QL-029:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":12,""average"":{""numerator"":36,""denominator"":1},""total"":{""numerator"":432,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":432,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਸ਼ਟਲ 12 ਚੱਕਰਾਂ ਵਿੱਚ ਪ੍ਰਤੀ ਚੱਕਰ ਔਸਤਨ 36 ਯਾਤਰੀ ਲੈ ਜਾਂਦੀ ਹੈ। ਕੁੱਲ ਯਾਤਰੀ ਕੱਢੋ।","A. 396
+B. 468
+C. 48
+D. 432","3","432","ਹੱਲ ਸ਼ੁਰੂ ਕਰਦੇ ਸਮੇਂ ਕੁੱਲ, ਔਸਤ ਅਤੇ ਗਿਣਤੀ ਦੇ ਗੁਣਨਫਲ ਦੇ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ।
+ਚੱਕਰਾਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਪ੍ਰਤੀ ਚੱਕਰ ਔਸਤ ਯਾਤਰੀਆਂ ਨਾਲ ਗੁਣਾ ਕਰੋ।
+$$36\times12=432$$
+ਅਤੇ ਇਸ ਤਰ੍ਹਾਂ ਕੁੱਲ ਯਾਤਰੀਆਂ ਦੀ ਗਿਣਤੀ 432 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-030","pa","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-030:avg-cp001-multilingual-review:AVG-QL-030:0:pa","avg-cp001-multilingual-review:AVG-QL-030:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":15,""average"":{""numerator"":450,""denominator"":1},""total"":{""numerator"":6750,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":6750,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਹੋਸਟਲ 15 ਦਿਨਾਂ ਤੱਕ ਭੋਜਨ ਉੱਤੇ ਹਰ ਰੋਜ਼ ਔਸਤਨ ₹450 ਖਰਚ ਕਰਦਾ ਹੈ। ਕੁੱਲ ਖਰਚ ਕੱਢੋ।","A. 6300
+B. 7200
+C. 465
+D. 6750","3","6750","ਮੁੱਖ ਗਣਿਤਕ ਤੱਥ ਹੈ: ਕੁੱਲ, ਔਸਤ ਅਤੇ ਗਿਣਤੀ ਦੇ ਗੁਣਨਫਲ ਦੇ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ।
+ਔਸਤ ਰੋਜ਼ਾਨਾ ਖਰਚ ਨੂੰ ਸਾਰੇ ਦਿੱਤੇ ਦਿਨਾਂ ਲਈ ਜੋੜੋ।
+$$450\times15=6750$$
+ਅਤੇ ਇਸ ਤਰ੍ਹਾਂ ਕੁੱਲ ਖਰਚ ₹6750 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-031","pa","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-031:avg-cp001-multilingual-review:AVG-QL-031:0:pa","avg-cp001-multilingual-review:AVG-QL-031:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":24,""average"":{""numerator"":55,""denominator"":1},""total"":{""numerator"":1320,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":1320,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਕੋਚਿੰਗ ਬੈਚ ਵਿੱਚ 24 ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਅੰਕਾਂ ਦੀ ਔਸਤ 55 ਹੈ। ਜਮਾਤ ਦੇ ਕੁੱਲ ਅੰਕ ਕੱਢੋ।","A. 1265
+B. 1320
+C. 1375
+D. 79","1","1320","ਸ਼ੁਰੂ ਵਿੱਚ ਇਹ ਸੰਬੰਧ ਲਵੋ: ਕੁੱਲ, ਔਸਤ ਅਤੇ ਗਿਣਤੀ ਦੇ ਗੁਣਨਫਲ ਦੇ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ।
+ਔਸਤ ਅੰਕਾਂ ਨੂੰ ਵਿਦਿਆਰਥੀਆਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਗੁਣਾ ਕਰਨ ਉੱਤੇ ਜਮਾਤ ਦੇ ਕੁੱਲ ਅੰਕ ਮਿਲਦੇ ਹਨ।
+$$55\times24=1320$$
+ਅਤੇ ਇਸ ਤਰ੍ਹਾਂ ਕੁੱਲ ਅੰਕ 1320 ਹਨ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-032","pa","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-032:avg-cp001-multilingual-review:AVG-QL-032:0:pa","avg-cp001-multilingual-review:AVG-QL-032:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":5,""average"":{""numerator"":15,""denominator"":1},""total"":{""numerator"":75,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":75,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਛਪਾਈ ਪ੍ਰੈੱਸ 5 ਦਿਨਾਂ ਵਿੱਚ ਹਰ ਰੋਜ਼ ਔਸਤਨ 15 ਇਕਾਈਆਂ ਬਣਾਉਂਦੀ ਹੈ। ਕੁੱਲ ਉਤਪਾਦਨ ਕੱਢੋ।","A. 60
+B. 90
+C. 20
+D. 75","3","75","ਪਹਿਲੀ ਗਣਨਾ ਦਾ ਨਿਯਮ ਹੈ: ਕੁੱਲ, ਔਸਤ ਅਤੇ ਗਿਣਤੀ ਦੇ ਗੁਣਨਫਲ ਦੇ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ।
+ਔਸਤ ਰੋਜ਼ਾਨਾ ਉਤਪਾਦਨ ਨੂੰ ਸਾਰੇ ਕੰਮ ਦੇ ਦਿਨਾਂ ਲਈ ਲੈਣ ਉੱਤੇ ਕੁੱਲ ਉਤਪਾਦਨ ਮਿਲਦਾ ਹੈ।
+$$15\times5=75$$
+ਅਤੇ ਇਸ ਤਰ੍ਹਾਂ ਕੁੱਲ ਉਤਪਾਦਨ 75 ਇਕਾਈਆਂ ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-033","pa","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-033:avg-cp001-multilingual-review:AVG-QL-033:0:pa","avg-cp001-multilingual-review:AVG-QL-033:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":16,""average"":{""numerator"":4500,""denominator"":1},""total"":{""numerator"":72000,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":72000,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਆਨਲਾਈਨ ਸਟੋਰ ਵਿੱਚ 16 ਦਿਨਾਂ ਤੱਕ ਹਰ ਰੋਜ਼ ਔਸਤਨ ₹4,500 ਦੇ ਆਰਡਰ ਮਿਲਦੇ ਹਨ। ਆਰਡਰਾਂ ਦੀ ਕੁੱਲ ਕੀਮਤ ਕੱਢੋ।","A. 67500
+B. 72000
+C. 76500
+D. 4516","1","72000","ਇਸ ਸਥਿਤੀ ਵਿੱਚ ਕੁੱਲ, ਔਸਤ ਅਤੇ ਗਿਣਤੀ ਦੇ ਗੁਣਨਫਲ ਦੇ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ।
+ਔਸਤ ਰੋਜ਼ਾਨਾ ਵਿਕਰੀ ਨੂੰ ਦਿੱਤੇ ਹਰ ਦਿਨ ਲਈ ਜੋੜੋ।
+$$4,500\times16=72000$$
+ਅਤੇ ਇਸ ਤਰ੍ਹਾਂ ਕੁੱਲ ਵਿਕਰੀ ₹72000 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-034","pa","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-034:avg-cp001-multilingual-review:AVG-QL-034:0:pa","avg-cp001-multilingual-review:AVG-QL-034:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":10,""average"":{""numerator"":40000,""denominator"":1},""total"":{""numerator"":400000,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":400000,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਵਿਭਾਗ ਦੇ 10 ਕਰਮਚਾਰੀਆਂ ਦੀ ਔਸਤ ਤਨਖਾਹ ₹40,000 ਹੈ। ਉਨ੍ਹਾਂ ਦੀ ਕੁੱਲ ਤਨਖਾਹ ਕੱਢੋ।","A. 360000
+B. 440000
+C. 40010
+D. 400000","3","400000","ਸਿੱਧੇ ਹੱਲ ਲਈ ਕੁੱਲ, ਔਸਤ ਅਤੇ ਗਿਣਤੀ ਦੇ ਗੁਣਨਫਲ ਦੇ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ।
+ਹਰ ਕਰਮਚਾਰੀ ਲਈ ਇੱਕ ਔਸਤ ਤਨਖਾਹ ਲੈਣ ਉੱਤੇ ਕੁੱਲ ਮਹੀਨਾਵਾਰ ਤਨਖਾਹ ਮਿਲਦੀ ਹੈ।
+$$40,000\times10=400000$$
+ਅਤੇ ਇਸ ਤਰ੍ਹਾਂ ਕੁੱਲ ਤਨਖਾਹ ₹400000 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-035","pa","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-035:avg-cp001-multilingual-review:AVG-QL-035:0:pa","avg-cp001-multilingual-review:AVG-QL-035:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":18,""average"":{""numerator"":40,""denominator"":1},""total"":{""numerator"":720,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":720,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਫੈਰੀ ਕਿਸ਼ਤੀ 18 ਚੱਕਰਾਂ ਵਿੱਚ ਪ੍ਰਤੀ ਚੱਕਰ ਔਸਤਨ 40 ਯਾਤਰੀ ਲੈ ਜਾਂਦੀ ਹੈ। ਕੁੱਲ ਯਾਤਰੀ ਕੱਢੋ।","A. 680
+B. 720
+C. 760
+D. 58","1","720","ਅਗਲੀ ਗਣਨਾ ਤੋਂ ਪਹਿਲਾਂ ਕੁੱਲ, ਔਸਤ ਅਤੇ ਗਿਣਤੀ ਦੇ ਗੁਣਨਫਲ ਦੇ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ।
+ਚੱਕਰਾਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਪ੍ਰਤੀ ਚੱਕਰ ਔਸਤ ਯਾਤਰੀਆਂ ਨਾਲ ਗੁਣਾ ਕਰੋ।
+$$40\times18=720$$
+ਅਤੇ ਇਸ ਤਰ੍ਹਾਂ ਕੁੱਲ ਯਾਤਰੀਆਂ ਦੀ ਗਿਣਤੀ 720 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-036","pa","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-036:avg-cp001-multilingual-review:AVG-QL-036:0:pa","avg-cp001-multilingual-review:AVG-QL-036:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":14,""average"":{""numerator"":750,""denominator"":1},""total"":{""numerator"":10500,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":10500,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਪਰਿਵਾਰ 14 ਦਿਨਾਂ ਤੱਕ ਹਰ ਰੋਜ਼ ਔਸਤਨ ₹750 ਖਰਚ ਕਰਦਾ ਹੈ। ਕੁੱਲ ਖਰਚ ਕੱਢੋ।","A. 9750
+B. 11250
+C. 764
+D. 10500","3","10500","ਪਹਿਲਾ ਗਣਿਤਕ ਸੰਬੰਧ ਹੈ: ਕੁੱਲ, ਔਸਤ ਅਤੇ ਗਿਣਤੀ ਦੇ ਗੁਣਨਫਲ ਦੇ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ।
+ਔਸਤ ਰੋਜ਼ਾਨਾ ਖਰਚ ਨੂੰ ਸਾਰੇ ਦਿੱਤੇ ਦਿਨਾਂ ਲਈ ਜੋੜੋ।
+$$750\times14=10500$$
+ਅਤੇ ਇਸ ਤਰ੍ਹਾਂ ਕੁੱਲ ਖਰਚ ₹10500 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-037","pa","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-037:avg-cp001-multilingual-review:AVG-QL-037:0:pa","avg-cp001-multilingual-review:AVG-QL-037:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":10,""average"":{""numerator"":70,""denominator"":1},""total"":{""numerator"":700,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":70,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","10 ਮੌਕ ਪ੍ਰੀਖਿਆਵਾਂ ਦੇ ਕੁੱਲ ਅੰਕ 700 ਹਨ। ਔਸਤ ਅੰਕ ਕੱਢੋ।","A. 700
+B. 690
+C. 70
+D. 710","2","70","ਇਸ ਸਵਾਲ ਵਿੱਚ ਲਾਭਦਾਇਕ ਨਿਯਮ ਹੈ: ਔਸਤ, ਕੁੱਲ ਨੂੰ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਕੁੱਲ ਅੰਕਾਂ ਨੂੰ ਪ੍ਰੀਖਿਆਵਾਂ ਦੀ ਗਿਣਤੀ ਵਿੱਚ ਬਰਾਬਰ ਵੰਡੋ।
+$$700\div10=70$$
+ਅਤੇ ਇਸ ਤਰ੍ਹਾਂ ਪ੍ਰਤੀ ਪ੍ਰੀਖਿਆ ਔਸਤ 70 ਅੰਕ ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-038","pa","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-038:avg-cp001-multilingual-review:AVG-QL-038:0:pa","avg-cp001-multilingual-review:AVG-QL-038:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":5,""average"":{""numerator"":15,""denominator"":1},""total"":{""numerator"":75,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":15,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਮਸ਼ੀਨ ਨੇ 5 ਘੰਟਿਆਂ ਵਿੱਚ 75 ਪੁਰਜ਼ੇ ਬਣਾਏ। ਪ੍ਰਤੀ ਘੰਟਾ ਔਸਤ ਉਤਪਾਦਨ ਕੱਢੋ।","A. 15
+B. 75
+C. 70
+D. 80","0","15","ਮੁੱਲ ਰੱਖਣ ਤੋਂ ਪਹਿਲਾਂ ਔਸਤ, ਕੁੱਲ ਨੂੰ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਕੁੱਲ ਉਤਪਾਦਨ ਨੂੰ ਘੰਟਿਆਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਪ੍ਰਤੀ ਘੰਟਾ ਉਤਪਾਦਨ ਕੱਢੋ।
+$$75\div5=15$$
+ਅਤੇ ਇਸ ਤਰ੍ਹਾਂ ਪ੍ਰਤੀ ਘੰਟਾ ਔਸਤ ਉਤਪਾਦਨ 15 ਇਕਾਈਆਂ ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-039","pa","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-039:avg-cp001-multilingual-review:AVG-QL-039:0:pa","avg-cp001-multilingual-review:AVG-QL-039:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":7,""average"":{""numerator"":2800,""denominator"":1},""total"":{""numerator"":19600,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":2800,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਕਿਓਸਕ ਦੀ 7 ਦਿਨਾਂ ਦੀ ਕੁੱਲ ਵਿਕਰੀ ₹19,600 ਹੈ। ਪ੍ਰਤੀ ਦਿਨ ਔਸਤ ਕੱਢੋ।","A. 19600
+B. 19593
+C. 2800
+D. 19607","2","2800","ਹੱਲ ਦਾ ਆਧਾਰ ਇਹ ਹੈ: ਔਸਤ, ਕੁੱਲ ਨੂੰ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਕੁੱਲ ਵਿਕਰੀ ਨੂੰ ਦਿੱਤੇ ਦਿਨਾਂ ਵਿੱਚ ਬਰਾਬਰ ਵੰਡੋ।
+$$19,600\div7=2800$$
+ਅਤੇ ਇਸ ਤਰ੍ਹਾਂ ਔਸਤ ਰੋਜ਼ਾਨਾ ਵਿਕਰੀ ₹2800 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-040","pa","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-040:avg-cp001-multilingual-review:AVG-QL-040:0:pa","avg-cp001-multilingual-review:AVG-QL-040:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":15,""average"":{""numerator"":450,""denominator"":1},""total"":{""numerator"":6750,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":450,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਪਰਿਵਾਰ ਨੇ ਯਾਤਰਾ ਉੱਤੇ 15 ਦਿਨਾਂ ਵਿੱਚ ₹6,750 ਖਰਚ ਕੀਤੇ। ਪ੍ਰਤੀ ਦਿਨ ਔਸਤ ਕੱਢੋ।","A. 6750
+B. 6735
+C. 450
+D. 6765","2","450","ਗਣਨਾ ਸ਼ੁਰੂ ਕਰਦੇ ਹੋਏ ਔਸਤ, ਕੁੱਲ ਨੂੰ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਪੂਰੇ ਖਰਚ ਨੂੰ ਦਿਨਾਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।
+$$6,750\div15=450$$
+ਅਤੇ ਇਸ ਤਰ੍ਹਾਂ ਔਸਤ ਰੋਜ਼ਾਨਾ ਖਰਚ ₹450 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-041","pa","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-041:avg-cp001-multilingual-review:AVG-QL-041:0:pa","avg-cp001-multilingual-review:AVG-QL-041:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":8,""average"":{""numerator"":79,""denominator"":5},""total"":{""numerator"":632,""denominator"":5}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":79,""denominator"":5},""displayPolicy"":""EXACT_DECIMAL_1""}","ਇੱਕ ਵਾਹਨ ਨੇ 8 ਦਿਨਾਂ ਵਿੱਚ 126.4 ਕਿ.ਮੀ. ਦੂਰੀ ਤੈਅ ਕੀਤੀ। ਪ੍ਰਤੀ ਦਿਨ ਔਸਤ ਦੂਰੀ ਕੱਢੋ।","A. 15.8
+B. 126.4
+C. 118.4
+D. 134.4","0","15.8","ਇਸ ਪੜਾਅ ਦਾ ਨਿਯਮ ਹੈ: ਔਸਤ, ਕੁੱਲ ਨੂੰ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਕੁੱਲ ਦੂਰੀ ਨੂੰ ਯਾਤਰਾ ਦੇ ਦਿਨਾਂ ਵਿੱਚ ਬਰਾਬਰ ਵੰਡੋ।
+$$126.4\div8=15.8$$
+ਅਤੇ ਇਸ ਤਰ੍ਹਾਂ ਔਸਤ ਰੋਜ਼ਾਨਾ ਦੂਰੀ 15.8 ਕਿ.ਮੀ. ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-042","pa","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-042:avg-cp001-multilingual-review:AVG-QL-042:0:pa","avg-cp001-multilingual-review:AVG-QL-042:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":12,""average"":{""numerator"":30,""denominator"":1},""total"":{""numerator"":360,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":30,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","12 ਦਰਜ ਮੁੱਲਾਂ ਦਾ ਜੋੜ 360 ਹੈ। ਔਸਤ ਕੱਢੋ।","A. 360
+B. 348
+C. 30
+D. 372","2","30","ਸ਼ੁਰੂ ਵਿੱਚ ਧਿਆਨ ਦਿਓ: ਔਸਤ, ਕੁੱਲ ਨੂੰ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਸੰਖਿਆਵਾਂ ਦੇ ਜੋੜ ਨੂੰ ਉਨ੍ਹਾਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।
+$$360\div12=30$$
+ਅਤੇ ਇਸ ਤਰ੍ਹਾਂ ਅੰਕਗਣਿਤ ਔਸਤ 30 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-043","pa","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-043:avg-cp001-multilingual-review:AVG-QL-043:0:pa","avg-cp001-multilingual-review:AVG-QL-043:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":10,""average"":{""numerator"":50,""denominator"":1},""total"":{""numerator"":500,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":50,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","10 ਮੌਕ ਪ੍ਰੀਖਿਆਵਾਂ ਵਿੱਚ ਕੁੱਲ 500 ਅੰਕ ਮਿਲੇ। ਪ੍ਰਤੀ ਪ੍ਰੀਖਿਆ ਔਸਤ ਅੰਕ ਪਤਾ ਕਰੋ।","A. 50
+B. 500
+C. 490
+D. 510","0","50","ਇੱਥੇ ਲੋੜੀਂਦਾ ਨਿਯਮ ਹੈ: ਔਸਤ, ਕੁੱਲ ਨੂੰ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਕੁੱਲ ਅੰਕਾਂ ਨੂੰ ਪ੍ਰੀਖਿਆਵਾਂ ਦੀ ਗਿਣਤੀ ਵਿੱਚ ਬਰਾਬਰ ਵੰਡੋ।
+$$500\div10=50$$
+ਅਤੇ ਇਸ ਤਰ੍ਹਾਂ ਪ੍ਰਤੀ ਪ੍ਰੀਖਿਆ ਔਸਤ 50 ਅੰਕ ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-044","pa","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-044:avg-cp001-multilingual-review:AVG-QL-044:0:pa","avg-cp001-multilingual-review:AVG-QL-044:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":10,""average"":{""numerator"":24,""denominator"":1},""total"":{""numerator"":240,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":24,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਅਸੈਂਬਲੀ ਲਾਈਨ ਨੇ 10 ਘੰਟਿਆਂ ਵਿੱਚ 240 ਇਕਾਈਆਂ ਤਿਆਰ ਕੀਤੀਆਂ। ਪ੍ਰਤੀ ਘੰਟਾ ਔਸਤ ਉਤਪਾਦਨ ਕੱਢੋ।","A. 240
+B. 230
+C. 24
+D. 250","2","24","ਸਿੱਧੀ ਗਣਨਾ ਦਾ ਨਿਯਮ ਹੈ: ਔਸਤ, ਕੁੱਲ ਨੂੰ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਕੁੱਲ ਉਤਪਾਦਨ ਨੂੰ ਘੰਟਿਆਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਪ੍ਰਤੀ ਘੰਟਾ ਉਤਪਾਦਨ ਕੱਢੋ।
+$$240\div10=24$$
+ਅਤੇ ਇਸ ਤਰ੍ਹਾਂ ਪ੍ਰਤੀ ਘੰਟਾ ਔਸਤ ਉਤਪਾਦਨ 24 ਇਕਾਈਆਂ ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-045","pa","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-045:avg-cp001-multilingual-review:AVG-QL-045:0:pa","avg-cp001-multilingual-review:AVG-QL-045:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":18,""average"":{""numerator"":2500,""denominator"":1},""total"":{""numerator"":45000,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":2500,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਆਨਲਾਈਨ ਵਿਕਰੇਤਾ ਨੂੰ 18 ਦਿਨਾਂ ਵਿੱਚ ਮਿਲੇ ਆਰਡਰਾਂ ਦੀ ਕੁੱਲ ਕੀਮਤ ₹45,000 ਹੈ। ਔਸਤ ਰੋਜ਼ਾਨਾ ਆਰਡਰ-ਮੁੱਲ ਕੱਢੋ।","A. 2500
+B. 45000
+C. 44982
+D. 45018","0","2500","ਪਹਿਲਾਂ ਇਹ ਗਣਿਤਕ ਸੰਬੰਧ ਤੈਅ ਕਰੋ: ਔਸਤ, ਕੁੱਲ ਨੂੰ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਕੁੱਲ ਵਿਕਰੀ ਨੂੰ ਦਿੱਤੇ ਦਿਨਾਂ ਵਿੱਚ ਬਰਾਬਰ ਵੰਡੋ।
+$$45,000\div18=2500$$
+ਅਤੇ ਇਸ ਤਰ੍ਹਾਂ ਔਸਤ ਰੋਜ਼ਾਨਾ ਆਰਡਰ-ਮੁੱਲ ₹2500 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-046","pa","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-046:avg-cp001-multilingual-review:AVG-QL-046:0:pa","avg-cp001-multilingual-review:AVG-QL-046:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":20,""average"":{""numerator"":500,""denominator"":1},""total"":{""numerator"":10000,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":500,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਹੋਸਟਲ ਨੇ ਸਮੱਗਰੀ ਉੱਤੇ 20 ਦਿਨਾਂ ਵਿੱਚ ₹10,000 ਖਰਚ ਕੀਤੇ। ਪ੍ਰਤੀ ਦਿਨ ਔਸਤ ਕੱਢੋ।","A. 10000
+B. 9980
+C. 500
+D. 10020","2","500","ਹੱਲ ਦੇ ਪਹਿਲੇ ਪੜਾਅ ਦਾ ਆਧਾਰ ਹੈ: ਔਸਤ, ਕੁੱਲ ਨੂੰ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਪੂਰੇ ਖਰਚ ਨੂੰ ਦਿਨਾਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।
+$$10,000\div20=500$$
+ਅਤੇ ਇਸ ਤਰ੍ਹਾਂ ਔਸਤ ਰੋਜ਼ਾਨਾ ਖਰਚ ₹500 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-047","pa","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-047:avg-cp001-multilingual-review:AVG-QL-047:0:pa","avg-cp001-multilingual-review:AVG-QL-047:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":5,""average"":{""numerator"":94,""denominator"":5},""total"":{""numerator"":94,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":94,""denominator"":5},""displayPolicy"":""EXACT_DECIMAL_1""}","ਇੱਕ ਸਾਈਕਲ ਸਵਾਰ ਨੇ 5 ਦਿਨਾਂ ਵਿੱਚ 94 ਕਿ.ਮੀ. ਦੂਰੀ ਤੈਅ ਕੀਤੀ। ਪ੍ਰਤੀ ਦਿਨ ਔਸਤ ਦੂਰੀ ਕੱਢੋ।","A. 18.8
+B. 94.0
+C. 89.0
+D. 99.0","0","18.8","ਔਸਤ, ਕੁੱਲ ਨੂੰ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਕੁੱਲ ਦੂਰੀ ਨੂੰ ਯਾਤਰਾ ਦੇ ਦਿਨਾਂ ਵਿੱਚ ਬਰਾਬਰ ਵੰਡੋ।
+$$94.0\div5=18.8$$
+ਇਸ ਪ੍ਰਕਾਰ ਔਸਤ ਰੋਜ਼ਾਨਾ ਦੂਰੀ 18.8 ਕਿ.ਮੀ. ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-048","pa","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-048:avg-cp001-multilingual-review:AVG-QL-048:0:pa","avg-cp001-multilingual-review:AVG-QL-048:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":8,""average"":{""numerator"":24,""denominator"":1},""total"":{""numerator"":192,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":24,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","8 ਮੁੱਲ ਦਰਜ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਦਾ ਕੁੱਲ 192 ਹੈ। ਪ੍ਰਤੀ ਮੁੱਲ ਔਸਤ ਕੀ ਹੈ?","A. 192
+B. 184
+C. 24
+D. 200","2","24","ਇੱਥੇ ਔਸਤ, ਕੁੱਲ ਨੂੰ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਸੰਖਿਆਵਾਂ ਦੇ ਜੋੜ ਨੂੰ ਉਨ੍ਹਾਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।
+$$192\div8=24$$
+ਇਸ ਪ੍ਰਕਾਰ ਅੰਕਗਣਿਤ ਔਸਤ 24 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-049","pa","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-049:avg-cp001-multilingual-review:AVG-QL-049:0:pa","avg-cp001-multilingual-review:AVG-QL-049:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":8,""average"":{""numerator"":15,""denominator"":1},""total"":{""numerator"":120,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":8,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਉਤਪਾਦਨ ਇਕਾਈ ਨੇ ਕੁੱਲ 120 ਵਸਤਾਂ ਬਣਾਈਆਂ ਅਤੇ ਪ੍ਰਤੀ ਦਿਨ ਔਸਤਨ 15 ਵਸਤਾਂ ਬਣੀਆਂ। ਇਸ ਨੇ ਕਿੰਨੇ ਦਿਨ ਕੰਮ ਕੀਤਾ?","A. 7
+B. 9
+C. 16
+D. 8","3","8","ਸਿੱਧਾ ਨਿਯਮ ਹੈ: ਗਿਣਤੀ, ਕੁੱਲ ਨੂੰ ਔਸਤ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਕੁੱਲ ਉਤਪਾਦਨ ਵਿੱਚ ਹਰ ਕੰਮ ਦੇ ਦਿਨ ਲਈ ਇੱਕ ਔਸਤ-ਰੋਜ਼ਾਨਾ ਹਿੱਸਾ ਹੁੰਦਾ ਹੈ।
+$$120\div15=8$$
+ਇਸ ਪ੍ਰਕਾਰ ਕੰਮ ਦੇ ਦਿਨਾਂ ਦੀ ਗਿਣਤੀ 8 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-050","pa","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-050:avg-cp001-multilingual-review:AVG-QL-050:0:pa","avg-cp001-multilingual-review:AVG-QL-050:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":24,""average"":{""numerator"":84,""denominator"":1},""total"":{""numerator"":2016,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":24,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਜਮਾਤ ਦੇ ਕੁੱਲ ਅੰਕ 2,016 ਹਨ ਅਤੇ ਪ੍ਰਤੀ ਵਿਦਿਆਰਥੀ ਔਸਤ ਅੰਕ 84 ਹੈ। ਜਮਾਤ ਵਿੱਚ ਕਿੰਨੇ ਵਿਦਿਆਰਥੀ ਹਨ?","A. 23
+B. 25
+C. 48
+D. 24","3","24","ਗਣਨਾ ਦਾ ਆਧਾਰ ਹੈ: ਗਿਣਤੀ, ਕੁੱਲ ਨੂੰ ਔਸਤ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਜਮਾਤ ਦੇ ਕੁੱਲ ਅੰਕਾਂ ਵਿੱਚ ਹਰ ਵਿਦਿਆਰਥੀ ਦਾ ਇੱਕ ਔਸਤ-ਅੰਕ ਹਿੱਸਾ ਹੈ।
+$$2,016\div84=24$$
+ਇਸ ਪ੍ਰਕਾਰ ਵਿਦਿਆਰਥੀਆਂ ਦੀ ਗਿਣਤੀ 24 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-051","pa","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-051:avg-cp001-multilingual-review:AVG-QL-051:0:pa","avg-cp001-multilingual-review:AVG-QL-051:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":16,""average"":{""numerator"":2800,""denominator"":1},""total"":{""numerator"":44800,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":16,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਕਿਸੇ ਪ੍ਰਣਾਲੀ ਵਿੱਚ ਲੈਣ-ਦੇਣ ਦੀ ਕੁੱਲ ਰਕਮ ₹44,800 ਹੈ ਅਤੇ ਪ੍ਰਤੀ ਲੈਣ-ਦੇਣ ਔਸਤ ₹2,800 ਹੈ। ਲੈਣ-ਦੇਣ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।","A. 15
+B. 16
+C. 17
+D. 32","1","16","ਪਹਿਲਾਂ ਇਹ ਸੰਬੰਧ ਲਵੋ: ਗਿਣਤੀ, ਕੁੱਲ ਨੂੰ ਔਸਤ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਕੁੱਲ ਲੈਣ-ਦੇਣ ਮੁੱਲ ਨੂੰ ਔਸਤ ਲੈਣ-ਦੇਣ ਮੁੱਲ ਦੇ ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡੋ।
+$$44,800\div2,800=16$$
+ਇਸ ਪ੍ਰਕਾਰ ਲੈਣ-ਦੇਣ ਦੀ ਗਿਣਤੀ 16 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-052","pa","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-052:avg-cp001-multilingual-review:AVG-QL-052:0:pa","avg-cp001-multilingual-review:AVG-QL-052:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":20,""average"":{""numerator"":32000,""denominator"":1},""total"":{""numerator"":640000,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":20,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਮਹੀਨਾਵਾਰ ਤਨਖਾਹ-ਭੁਗਤਾਨ ₹6,40,000 ਹੈ ਅਤੇ ਪ੍ਰਤੀ ਕਰਮਚਾਰੀ ਔਸਤ ₹32,000 ਹੈ। ਕਿੰਨੇ ਕਰਮਚਾਰੀ ਹਨ?","A. 19
+B. 21
+C. 40
+D. 20","3","20","ਹੱਲ ਸ਼ੁਰੂ ਕਰਦੇ ਸਮੇਂ ਗਿਣਤੀ, ਕੁੱਲ ਨੂੰ ਔਸਤ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਕੁੱਲ ਤਨਖਾਹ ਵਿੱਚ ਹਰ ਕਰਮਚਾਰੀ ਲਈ ਇੱਕ ਔਸਤ-ਤਨਖਾਹ ਹਿੱਸਾ ਹੁੰਦਾ ਹੈ।
+$$6,40,000\div32,000=20$$
+ਇਸ ਪ੍ਰਕਾਰ ਕਰਮਚਾਰੀਆਂ ਦੀ ਗਿਣਤੀ 20 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-053","pa","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-053:avg-cp001-multilingual-review:AVG-QL-053:0:pa","avg-cp001-multilingual-review:AVG-QL-053:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":12,""average"":{""numerator"":44,""denominator"":1},""total"":{""numerator"":528,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":12,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਸ਼ਟਲ ਨੇ ਕੁੱਲ 528 ਯਾਤਰੀ ਲਿਜਾਏ ਅਤੇ ਪ੍ਰਤੀ ਚੱਕਰ ਔਸਤ 44 ਸੀ। ਕਿੰਨੇ ਚੱਕਰ ਹੋਏ?","A. 11
+B. 12
+C. 13
+D. 24","1","12","ਮੁੱਖ ਗਣਿਤਕ ਤੱਥ ਹੈ: ਗਿਣਤੀ, ਕੁੱਲ ਨੂੰ ਔਸਤ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਕੁੱਲ ਯਾਤਰੀਆਂ ਨੂੰ ਪ੍ਰਤੀ ਚੱਕਰ ਔਸਤ ਯਾਤਰੀਆਂ ਨਾਲ ਭਾਗ ਦਿਓ।
+$$528\div44=12$$
+ਇਸ ਪ੍ਰਕਾਰ ਚੱਕਰਾਂ ਦੀ ਗਿਣਤੀ 12 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-054","pa","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-054:avg-cp001-multilingual-review:AVG-QL-054:0:pa","avg-cp001-multilingual-review:AVG-QL-054:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":9,""average"":{""numerator"":500,""denominator"":1},""total"":{""numerator"":4500,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":9,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਪਰਿਵਾਰ ਕੁੱਲ ₹4,500 ਖਰਚ ਕਰਦਾ ਹੈ ਅਤੇ ਉਸ ਦਾ ਔਸਤ ਰੋਜ਼ਾਨਾ ਖਰਚ ₹500 ਹੈ। ਇਹ ਖਰਚ ਕਿੰਨੇ ਦਿਨਾਂ ਦਾ ਹੈ?","A. 8
+B. 10
+C. 18
+D. 9","3","9","ਸ਼ੁਰੂ ਵਿੱਚ ਇਹ ਸੰਬੰਧ ਲਵੋ: ਗਿਣਤੀ, ਕੁੱਲ ਨੂੰ ਔਸਤ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਕੁੱਲ ਰਕਮ ਨੂੰ ਔਸਤ ਰੋਜ਼ਾਨਾ ਖਰਚ ਦੇ ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡੋ।
+$$4,500\div500=9$$
+ਇਸ ਪ੍ਰਕਾਰ ਦਿਨਾਂ ਦੀ ਗਿਣਤੀ 9 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-055","pa","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-055:avg-cp001-multilingual-review:AVG-QL-055:0:pa","avg-cp001-multilingual-review:AVG-QL-055:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":12,""average"":{""numerator"":15,""denominator"":1},""total"":{""numerator"":180,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":12,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਵਰਕਸ਼ਾਪ ਨੇ ਕੁੱਲ 180 ਪੁਰਜ਼ੇ ਬਣਾਏ ਅਤੇ ਪ੍ਰਤੀ ਦਿਨ ਔਸਤਨ 15 ਪੁਰਜ਼ੇ ਬਣੇ। ਇਸ ਨੇ ਕਿੰਨੇ ਦਿਨ ਕੰਮ ਕੀਤਾ?","A. 11
+B. 12
+C. 13
+D. 24","1","12","ਪਹਿਲੀ ਗਣਨਾ ਦਾ ਨਿਯਮ ਹੈ: ਗਿਣਤੀ, ਕੁੱਲ ਨੂੰ ਔਸਤ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਕੁੱਲ ਉਤਪਾਦਨ ਵਿੱਚ ਹਰ ਕੰਮ ਦੇ ਦਿਨ ਲਈ ਇੱਕ ਔਸਤ-ਰੋਜ਼ਾਨਾ ਹਿੱਸਾ ਹੁੰਦਾ ਹੈ।
+$$180\div15=12$$
+ਇਸ ਪ੍ਰਕਾਰ ਕੰਮ ਦੇ ਦਿਨਾਂ ਦੀ ਗਿਣਤੀ 12 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-056","pa","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-056:avg-cp001-multilingual-review:AVG-QL-056:0:pa","avg-cp001-multilingual-review:AVG-QL-056:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":24,""average"":{""numerator"":68,""denominator"":1},""total"":{""numerator"":1632,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":24,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਬੈਚ ਦਾ ਕੁੱਲ ਸਕੋਰ 1,632 ਹੈ ਅਤੇ ਔਸਤ 68 ਹੈ। ਬੈਚ ਵਿੱਚ ਕਿੰਨੇ ਵਿਦਿਆਰਥੀ ਹਨ?","A. 23
+B. 25
+C. 48
+D. 24","3","24","ਇਸ ਸਥਿਤੀ ਵਿੱਚ ਗਿਣਤੀ, ਕੁੱਲ ਨੂੰ ਔਸਤ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਜਮਾਤ ਦੇ ਕੁੱਲ ਅੰਕਾਂ ਵਿੱਚ ਹਰ ਵਿਦਿਆਰਥੀ ਦਾ ਇੱਕ ਔਸਤ-ਅੰਕ ਹਿੱਸਾ ਹੈ।
+$$1,632\div68=24$$
+ਇਸ ਪ੍ਰਕਾਰ ਵਿਦਿਆਰਥੀਆਂ ਦੀ ਗਿਣਤੀ 24 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-057","pa","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-057:avg-cp001-multilingual-review:AVG-QL-057:0:pa","avg-cp001-multilingual-review:AVG-QL-057:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":12,""average"":{""numerator"":2200,""denominator"":1},""total"":{""numerator"":26400,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":12,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਲੈਣ-ਦੇਣ ਦੀ ਕੁੱਲ ਰਕਮ ₹26,400 ਹੈ ਅਤੇ ਪ੍ਰਤੀ ਲੈਣ-ਦੇਣ ਔਸਤ ₹2,200 ਹੈ। ਲੈਣ-ਦੇਣ ਦੀ ਗਿਣਤੀ ਕੱਢੋ।","A. 11
+B. 12
+C. 13
+D. 24","1","12","ਸਿੱਧੇ ਹੱਲ ਲਈ ਗਿਣਤੀ, ਕੁੱਲ ਨੂੰ ਔਸਤ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਕੁੱਲ ਲੈਣ-ਦੇਣ ਮੁੱਲ ਨੂੰ ਔਸਤ ਲੈਣ-ਦੇਣ ਮੁੱਲ ਦੇ ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡੋ।
+$$26,400\div2,200=12$$
+ਇਸ ਪ੍ਰਕਾਰ ਲੈਣ-ਦੇਣ ਦੀ ਗਿਣਤੀ 12 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-058","pa","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-058:avg-cp001-multilingual-review:AVG-QL-058:0:pa","avg-cp001-multilingual-review:AVG-QL-058:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":24,""average"":{""numerator"":32000,""denominator"":1},""total"":{""numerator"":768000,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":24,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","₹7,68,000 ਦਾ ਮਹੀਨਾਵਾਰ ਤਨਖਾਹ-ਭੁਗਤਾਨ ਪ੍ਰਤੀ ਕਰਮਚਾਰੀ ਔਸਤਨ ₹32,000 ਹੈ। ਕਰਮਚਾਰੀਆਂ ਦੀ ਗਿਣਤੀ ਕੱਢੋ।","A. 23
+B. 25
+C. 48
+D. 24","3","24","ਅਗਲੀ ਗਣਨਾ ਤੋਂ ਪਹਿਲਾਂ ਗਿਣਤੀ, ਕੁੱਲ ਨੂੰ ਔਸਤ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਕੁੱਲ ਤਨਖਾਹ ਵਿੱਚ ਹਰ ਕਰਮਚਾਰੀ ਲਈ ਇੱਕ ਔਸਤ-ਤਨਖਾਹ ਹਿੱਸਾ ਹੁੰਦਾ ਹੈ।
+$$7,68,000\div32,000=24$$
+ਇਸ ਪ੍ਰਕਾਰ ਕਰਮਚਾਰੀਆਂ ਦੀ ਗਿਣਤੀ 24 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-059","pa","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-059:avg-cp001-multilingual-review:AVG-QL-059:0:pa","avg-cp001-multilingual-review:AVG-QL-059:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":24,""average"":{""numerator"":44,""denominator"":1},""total"":{""numerator"":1056,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":24,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਫੈਰੀ ਕਿਸ਼ਤੀ ਨੇ ਕੁੱਲ 1,056 ਯਾਤਰੀ ਲਿਜਾਏ ਅਤੇ ਪ੍ਰਤੀ ਚੱਕਰ ਔਸਤ 44 ਸੀ। ਕਿੰਨੇ ਚੱਕਰ ਹੋਏ?","A. 23
+B. 24
+C. 25
+D. 48","1","24","ਪਹਿਲਾ ਗਣਿਤਕ ਸੰਬੰਧ ਹੈ: ਗਿਣਤੀ, ਕੁੱਲ ਨੂੰ ਔਸਤ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਕੁੱਲ ਯਾਤਰੀਆਂ ਨੂੰ ਪ੍ਰਤੀ ਚੱਕਰ ਔਸਤ ਯਾਤਰੀਆਂ ਨਾਲ ਭਾਗ ਦਿਓ।
+$$1,056\div44=24$$
+ਇਸ ਪ੍ਰਕਾਰ ਚੱਕਰਾਂ ਦੀ ਗਿਣਤੀ 24 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-060","pa","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-060:avg-cp001-multilingual-review:AVG-QL-060:0:pa","avg-cp001-multilingual-review:AVG-QL-060:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":18,""average"":{""numerator"":500,""denominator"":1},""total"":{""numerator"":9000,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":18,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਹੋਸਟਲ ਕੋਲ ₹9,000 ਹਨ ਅਤੇ ਔਸਤ ਰੋਜ਼ਾਨਾ ਖਰਚ ₹500 ਹੈ। ਰਕਮ ਕਿੰਨੇ ਦਿਨ ਚੱਲੇਗੀ?","A. 17
+B. 18
+C. 19
+D. 36","1","18","ਇਸ ਸਵਾਲ ਵਿੱਚ ਲਾਭਦਾਇਕ ਨਿਯਮ ਹੈ: ਗਿਣਤੀ, ਕੁੱਲ ਨੂੰ ਔਸਤ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਮਿਲਦੀ ਹੈ।
+ਕੁੱਲ ਰਕਮ ਨੂੰ ਔਸਤ ਰੋਜ਼ਾਨਾ ਖਰਚ ਦੇ ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡੋ।
+$$9,000\div500=18$$
+ਇਸ ਪ੍ਰਕਾਰ ਦਿਨਾਂ ਦੀ ਗਿਣਤੀ 18 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-061","pa","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-061:avg-cp001-multilingual-review:AVG-QL-061:0:pa","avg-cp001-multilingual-review:AVG-QL-061:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":6,""average"":{""numerator"":55,""denominator"":1},""total"":{""numerator"":330,""denominator"":1},""knownCount"":5,""knownTotal"":{""numerator"":285,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":45,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਉਮੀਦਵਾਰ ਦੀਆਂ 6 ਪ੍ਰੀਖਿਆਵਾਂ ਦੀ ਔਸਤ 55 ਹੈ। 5 ਪ੍ਰੀਖਿਆਵਾਂ ਦੇ ਅੰਕ 285 ਹਨ। ਆਖਰੀ ਪ੍ਰੀਖਿਆ ਦਾ ਅੰਕ ਪਤਾ ਕਰੋ।","A. -10
+B. 55
+C. 100
+D. 45","3","45","ਮੁੱਲ ਰੱਖਣ ਤੋਂ ਪਹਿਲਾਂ ਗੁੰਮ ਮੁੱਲ, ਲੋੜੀਂਦੇ ਕੁੱਲ ਵਿੱਚੋਂ ਜਾਣਿਆ ਉਪ-ਕੁੱਲ ਘਟਾ ਕੇ ਮਿਲਦਾ ਹੈ।
+ਸਾਰੀਆਂ ਪ੍ਰੀਖਿਆਵਾਂ ਲਈ ਲੋੜੀਂਦੇ ਕੁੱਲ ਅੰਕ ਕੱਢ ਕੇ ਪਹਿਲਾਂ ਮਿਲੇ ਅੰਕ ਘਟਾਓ।
+$$330\mathbin{-}285=45$$
+ਇਸ ਪ੍ਰਕਾਰ ਬਾਕੀ ਪ੍ਰੀਖਿਆ ਦਾ ਅੰਕ 45 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-062","pa","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-062:avg-cp001-multilingual-review:AVG-QL-062:0:pa","avg-cp001-multilingual-review:AVG-QL-062:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":15,""average"":{""numerator"":20,""denominator"":1},""total"":{""numerator"":300,""denominator"":1},""knownCount"":14,""knownTotal"":{""numerator"":279,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":21,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਪਲਾਂਟ ਦੀਆਂ 15 ਸ਼ਿਫਟਾਂ ਦਾ ਔਸਤ 20 ਇਕਾਈਆਂ ਹੈ। 14 ਸ਼ਿਫਟਾਂ ਦਾ ਉਤਪਾਦਨ 279 ਹੈ। ਬਾਕੀ ਸ਼ਿਫਟ ਦਾ ਉਤਪਾਦਨ ਪਤਾ ਕਰੋ।","A. 1
+B. 21
+C. 20
+D. 41","1","21","ਹੱਲ ਦਾ ਆਧਾਰ ਇਹ ਹੈ: ਗੁੰਮ ਮੁੱਲ, ਲੋੜੀਂਦੇ ਕੁੱਲ ਵਿੱਚੋਂ ਜਾਣਿਆ ਉਪ-ਕੁੱਲ ਘਟਾ ਕੇ ਮਿਲਦਾ ਹੈ।
+ਆਖਰੀ ਸ਼ਿਫਟ ਦਾ ਉਤਪਾਦਨ ਲੋੜੀਂਦੇ ਕੁੱਲ ਅਤੇ ਜਾਣੇ ਉਤਪਾਦਨ ਦੇ ਫਰਕ ਦੇ ਬਰਾਬਰ ਹੈ।
+$$300\mathbin{-}279=21$$
+ਇਸ ਪ੍ਰਕਾਰ ਬਾਕੀ ਸ਼ਿਫਟ ਦਾ ਉਤਪਾਦਨ 21 ਇਕਾਈਆਂ ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-063","pa","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-063:avg-cp001-multilingual-review:AVG-QL-063:0:pa","avg-cp001-multilingual-review:AVG-QL-063:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":20,""average"":{""numerator"":2500,""denominator"":1},""total"":{""numerator"":50000,""denominator"":1},""knownCount"":19,""knownTotal"":{""numerator"":48600,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":1400,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਦੁਕਾਨ ਦੀ 20 ਦਿਨਾਂ ਦੀ ਔਸਤ ਰੋਜ਼ਾਨਾ ਵਿਕਰੀ ₹2,500 ਹੈ। ਪਹਿਲੇ 19 ਦਿਨਾਂ ਵਿੱਚ ₹48,600 ਦੀ ਵਿਕਰੀ ਹੋਈ। ਆਖਰੀ ਦਿਨ ਦੀ ਵਿਕਰੀ ਪਤਾ ਕਰੋ।","A. -1100
+B. 2500
+C. 3900
+D. 1400","3","1400","ਗਣਨਾ ਸ਼ੁਰੂ ਕਰਦੇ ਹੋਏ ਗੁੰਮ ਮੁੱਲ, ਲੋੜੀਂਦੇ ਕੁੱਲ ਵਿੱਚੋਂ ਜਾਣਿਆ ਉਪ-ਕੁੱਲ ਘਟਾ ਕੇ ਮਿਲਦਾ ਹੈ।
+ਆਖਰੀ ਦਿਨ ਦੀ ਵਿਕਰੀ ਲੋੜੀਂਦੀ ਕੁੱਲ ਵਿਕਰੀ ਅਤੇ ਜਾਣੇ ਦਿਨਾਂ ਦੀ ਵਿਕਰੀ ਦਾ ਫਰਕ ਹੈ।
+$$50,000\mathbin{-}48,600=1400$$
+ਇਸ ਪ੍ਰਕਾਰ ਬਾਕੀ ਦਿਨ ਦੀ ਵਿਕਰੀ ₹1400 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-064","pa","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-064:avg-cp001-multilingual-review:AVG-QL-064:0:pa","avg-cp001-multilingual-review:AVG-QL-064:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":15,""average"":{""numerator"":550,""denominator"":1},""total"":{""numerator"":8250,""denominator"":1},""knownCount"":14,""knownTotal"":{""numerator"":7800,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":450,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਪਰਿਵਾਰ 15 ਦਿਨਾਂ ਤੱਕ ਹਰ ਰੋਜ਼ ਔਸਤਨ ₹550 ਖਰਚ ਕਰਦਾ ਹੈ। ਪਹਿਲੇ 14 ਦਿਨਾਂ ਵਿੱਚ ₹7,800 ਖਰਚ ਹੋਏ। ਆਖਰੀ ਦਿਨ ਦਾ ਖਰਚ ਪਤਾ ਕਰੋ।","A. -100
+B. 450
+C. 550
+D. 1000","1","450","ਇਸ ਪੜਾਅ ਦਾ ਨਿਯਮ ਹੈ: ਗੁੰਮ ਮੁੱਲ, ਲੋੜੀਂਦੇ ਕੁੱਲ ਵਿੱਚੋਂ ਜਾਣਿਆ ਉਪ-ਕੁੱਲ ਘਟਾ ਕੇ ਮਿਲਦਾ ਹੈ।
+ਸਾਰੇ ਦਿਨਾਂ ਦੇ ਲੋੜੀਂਦੇ ਖਰਚ ਵਿੱਚੋਂ ਜਾਣੇ ਦਿਨਾਂ ਦਾ ਖਰਚ ਘਟਾਓ।
+$$8,250\mathbin{-}7,800=450$$
+ਇਸ ਪ੍ਰਕਾਰ ਬਾਕੀ ਦਿਨ ਦਾ ਖਰਚ ₹450 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-065","pa","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-065:avg-cp001-multilingual-review:AVG-QL-065:0:pa","avg-cp001-multilingual-review:AVG-QL-065:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":8,""average"":{""numerator"":49,""denominator"":2},""total"":{""numerator"":196,""denominator"":1},""knownCount"":7,""knownTotal"":{""numerator"":325,""denominator"":2}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":67,""denominator"":2},""displayPolicy"":""EXACT_DECIMAL_1""}","ਇੱਕ ਵਾਹਨ ਦੀ 8 ਦਿਨਾਂ ਦੀ ਔਸਤ ਰੋਜ਼ਾਨਾ ਦੂਰੀ 24.5 ਕਿ.ਮੀ. ਹੈ। ਪਹਿਲੇ 7 ਦਿਨਾਂ ਦੀ ਦੂਰੀ 162.5 ਕਿ.ਮੀ. ਹੈ। ਆਖਰੀ ਦਿਨ ਦੀ ਦੂਰੀ ਪਤਾ ਕਰੋ।","A. 9.0
+B. 24.5
+C. 58.0
+D. 33.5","3","33.5","ਸ਼ੁਰੂ ਵਿੱਚ ਧਿਆਨ ਦਿਓ: ਗੁੰਮ ਮੁੱਲ, ਲੋੜੀਂਦੇ ਕੁੱਲ ਵਿੱਚੋਂ ਜਾਣਿਆ ਉਪ-ਕੁੱਲ ਘਟਾ ਕੇ ਮਿਲਦਾ ਹੈ।
+ਲੋੜੀਂਦੀ ਕੁੱਲ ਦੂਰੀ ਵਿੱਚੋਂ ਜਾਣੇ ਦਿਨਾਂ ਦੀ ਦੂਰੀ ਘਟਾਓ; ਬਾਕੀ ਦੂਰੀ ਆਖਰੀ ਦਿਨ ਤੈਅ ਕੀਤੀ ਗਈ ਹੈ।
+$$196.0\mathbin{-}162.5=33.5$$
+ਇਸ ਪ੍ਰਕਾਰ ਬਾਕੀ ਦਿਨ ਦੀ ਦੂਰੀ 33.5 ਕਿ.ਮੀ. ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-066","pa","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-066:avg-cp001-multilingual-review:AVG-QL-066:0:pa","avg-cp001-multilingual-review:AVG-QL-066:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":6,""average"":{""numerator"":12,""denominator"":1},""total"":{""numerator"":72,""denominator"":1},""knownCount"":5,""knownTotal"":{""numerator"":65,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":7,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","6 ਪ੍ਰੇਖਣਾਂ ਦੀ ਔਸਤ 12 ਹੈ। 5 ਪ੍ਰੇਖਣਾਂ ਦਾ ਜੋੜ 65 ਹੈ। ਆਖਰੀ ਪ੍ਰੇਖਣ ਪਤਾ ਕਰੋ।","A. -5
+B. 7
+C. 12
+D. 19","1","7","ਇੱਥੇ ਲੋੜੀਂਦਾ ਨਿਯਮ ਹੈ: ਗੁੰਮ ਮੁੱਲ, ਲੋੜੀਂਦੇ ਕੁੱਲ ਵਿੱਚੋਂ ਜਾਣਿਆ ਉਪ-ਕੁੱਲ ਘਟਾ ਕੇ ਮਿਲਦਾ ਹੈ।
+ਗੁੰਮ ਸੰਖਿਆ ਲੋੜੀਂਦੇ ਜੋੜ ਅਤੇ ਜਾਣੇ ਜੋੜ ਦੇ ਫਰਕ ਦੇ ਬਰਾਬਰ ਹੈ।
+$$72\mathbin{-}65=7$$
+ਇਸ ਪ੍ਰਕਾਰ ਬਾਕੀ ਸੰਖਿਆ 7 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-067","pa","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-067:avg-cp001-multilingual-review:AVG-QL-067:0:pa","avg-cp001-multilingual-review:AVG-QL-067:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":12,""average"":{""numerator"":65,""denominator"":1},""total"":{""numerator"":780,""denominator"":1},""knownCount"":11,""knownTotal"":{""numerator"":694,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":86,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","12 ਪ੍ਰੀਖਿਆਵਾਂ ਵਿੱਚ ਉਮੀਦਵਾਰ ਦੇ ਔਸਤ ਅੰਕ 65 ਹਨ। ਪਹਿਲੀਆਂ 11 ਪ੍ਰੀਖਿਆਵਾਂ ਵਿੱਚ ਕੁੱਲ 694 ਅੰਕ ਮਿਲੇ; ਆਖਰੀ ਪ੍ਰੀਖਿਆ ਦਾ ਸਕੋਰ ਕੱਢੋ।","A. 21
+B. 65
+C. 151
+D. 86","3","86","ਸਿੱਧੀ ਗਣਨਾ ਦਾ ਨਿਯਮ ਹੈ: ਗੁੰਮ ਮੁੱਲ, ਲੋੜੀਂਦੇ ਕੁੱਲ ਵਿੱਚੋਂ ਜਾਣਿਆ ਉਪ-ਕੁੱਲ ਘਟਾ ਕੇ ਮਿਲਦਾ ਹੈ।
+ਸਾਰੀਆਂ ਪ੍ਰੀਖਿਆਵਾਂ ਲਈ ਲੋੜੀਂਦੇ ਕੁੱਲ ਅੰਕ ਕੱਢ ਕੇ ਪਹਿਲਾਂ ਮਿਲੇ ਅੰਕ ਘਟਾਓ।
+$$780\mathbin{-}694=86$$
+ਇਸ ਪ੍ਰਕਾਰ ਬਾਕੀ ਪ੍ਰੀਖਿਆ ਦਾ ਅੰਕ 86 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-068","pa","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-068:avg-cp001-multilingual-review:AVG-QL-068:0:pa","avg-cp001-multilingual-review:AVG-QL-068:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":8,""average"":{""numerator"":12,""denominator"":1},""total"":{""numerator"":96,""denominator"":1},""knownCount"":7,""knownTotal"":{""numerator"":83,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":13,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਪਲਾਂਟ ਵਿੱਚ 8 ਸ਼ਿਫਟਾਂ ਦੌਰਾਨ ਪ੍ਰਤੀ ਸ਼ਿਫਟ ਔਸਤਨ 12 ਇਕਾਈਆਂ ਦਾ ਉਤਪਾਦਨ ਹੋਇਆ। 7 ਸ਼ਿਫਟਾਂ ਦਾ ਕੁੱਲ ਉਤਪਾਦਨ 83 ਹੈ; ਆਖਰੀ ਸ਼ਿਫਟ ਦਾ ਉਤਪਾਦਨ ਕੱਢੋ।","A. 1
+B. 13
+C. 12
+D. 25","1","13","ਪਹਿਲਾਂ ਇਹ ਗਣਿਤਕ ਸੰਬੰਧ ਤੈਅ ਕਰੋ: ਗੁੰਮ ਮੁੱਲ, ਲੋੜੀਂਦੇ ਕੁੱਲ ਵਿੱਚੋਂ ਜਾਣਿਆ ਉਪ-ਕੁੱਲ ਘਟਾ ਕੇ ਮਿਲਦਾ ਹੈ।
+ਆਖਰੀ ਸ਼ਿਫਟ ਦਾ ਉਤਪਾਦਨ ਲੋੜੀਂਦੇ ਕੁੱਲ ਅਤੇ ਜਾਣੇ ਉਤਪਾਦਨ ਦੇ ਫਰਕ ਦੇ ਬਰਾਬਰ ਹੈ।
+$$96\mathbin{-}83=13$$
+ਇਸ ਪ੍ਰਕਾਰ ਬਾਕੀ ਸ਼ਿਫਟ ਦਾ ਉਤਪਾਦਨ 13 ਇਕਾਈਆਂ ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-069","pa","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-069:avg-cp001-multilingual-review:AVG-QL-069:0:pa","avg-cp001-multilingual-review:AVG-QL-069:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":18,""average"":{""numerator"":5000,""denominator"":1},""total"":{""numerator"":90000,""denominator"":1},""knownCount"":17,""knownTotal"":{""numerator"":86900,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":3100,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਦੁਕਾਨ ਵਿੱਚ 18 ਦਿਨਾਂ ਦੀ ਔਸਤ ਰੋਜ਼ਾਨਾ ਵਿਕਰੀ ₹5,000 ਹੈ। ਸ਼ੁਰੂਆਤੀ 17 ਦਿਨਾਂ ਦੀ ਕੁੱਲ ਵਿਕਰੀ ₹86,900 ਹੈ; ਆਖਰੀ ਦਿਨ ਦੀ ਵਿਕਰੀ ਕੱਢੋ।","A. -1900
+B. 5000
+C. 8100
+D. 3100","3","3100","ਹੱਲ ਦੇ ਪਹਿਲੇ ਪੜਾਅ ਦਾ ਆਧਾਰ ਹੈ: ਗੁੰਮ ਮੁੱਲ, ਲੋੜੀਂਦੇ ਕੁੱਲ ਵਿੱਚੋਂ ਜਾਣਿਆ ਉਪ-ਕੁੱਲ ਘਟਾ ਕੇ ਮਿਲਦਾ ਹੈ।
+ਆਖਰੀ ਦਿਨ ਦੀ ਵਿਕਰੀ ਲੋੜੀਂਦੀ ਕੁੱਲ ਵਿਕਰੀ ਅਤੇ ਜਾਣੇ ਦਿਨਾਂ ਦੀ ਵਿਕਰੀ ਦਾ ਫਰਕ ਹੈ।
+$$90,000\mathbin{-}86,900=3100$$
+ਇਸ ਪ੍ਰਕਾਰ ਬਾਕੀ ਦਿਨ ਦੀ ਵਿਕਰੀ ₹3100 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-070","pa","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-070:avg-cp001-multilingual-review:AVG-QL-070:0:pa","avg-cp001-multilingual-review:AVG-QL-070:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":9,""average"":{""numerator"":650,""denominator"":1},""total"":{""numerator"":5850,""denominator"":1},""knownCount"":8,""knownTotal"":{""numerator"":5400,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":450,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","ਇੱਕ ਹੋਸਟਲ 9 ਦਿਨਾਂ ਤੱਕ ਹਰ ਰੋਜ਼ ਔਸਤਨ ₹650 ਖਰਚ ਕਰਦਾ ਹੈ। ਪਹਿਲੇ 8 ਦਿਨਾਂ ਵਿੱਚ ₹5,400 ਖਰਚ ਹੋਏ। ਆਖਰੀ ਦਿਨ ਦਾ ਖਰਚ ਪਤਾ ਕਰੋ।","A. -200
+B. 650
+C. 1100
+D. 450","3","450","ਗੁੰਮ ਮੁੱਲ, ਲੋੜੀਂਦੇ ਕੁੱਲ ਵਿੱਚੋਂ ਜਾਣਿਆ ਉਪ-ਕੁੱਲ ਘਟਾ ਕੇ ਮਿਲਦਾ ਹੈ।
+ਸਾਰੇ ਦਿਨਾਂ ਦੇ ਲੋੜੀਂਦੇ ਖਰਚ ਵਿੱਚੋਂ ਜਾਣੇ ਦਿਨਾਂ ਦਾ ਖਰਚ ਘਟਾਓ।
+$$5,850\mathbin{-}5,400=450$$
+ਫਲਸਰੂਪ ਬਾਕੀ ਦਿਨ ਦਾ ਖਰਚ ₹450 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-071","pa","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-071:avg-cp001-multilingual-review:AVG-QL-071:0:pa","avg-cp001-multilingual-review:AVG-QL-071:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":12,""average"":{""numerator"":128,""denominator"":5},""total"":{""numerator"":1536,""denominator"":5},""knownCount"":11,""knownTotal"":{""numerator"":1418,""denominator"":5}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":118,""denominator"":5},""displayPolicy"":""EXACT_DECIMAL_1""}","ਇੱਕ ਸਾਈਕਲ ਸਵਾਰ ਦੀ 12 ਦਿਨਾਂ ਦੀ ਔਸਤ ਰੋਜ਼ਾਨਾ ਦੂਰੀ 25.6 ਕਿ.ਮੀ. ਹੈ। ਪਹਿਲੇ 11 ਦਿਨਾਂ ਦੀ ਦੂਰੀ 283.6 ਕਿ.ਮੀ. ਹੈ। ਆਖਰੀ ਦਿਨ ਦੀ ਦੂਰੀ ਪਤਾ ਕਰੋ।","A. -2.0
+B. 23.6
+C. 25.6
+D. 49.2","1","23.6","ਇੱਥੇ ਗੁੰਮ ਮੁੱਲ, ਲੋੜੀਂਦੇ ਕੁੱਲ ਵਿੱਚੋਂ ਜਾਣਿਆ ਉਪ-ਕੁੱਲ ਘਟਾ ਕੇ ਮਿਲਦਾ ਹੈ।
+ਲੋੜੀਂਦੀ ਕੁੱਲ ਦੂਰੀ ਵਿੱਚੋਂ ਜਾਣੇ ਦਿਨਾਂ ਦੀ ਦੂਰੀ ਘਟਾਓ; ਬਾਕੀ ਦੂਰੀ ਆਖਰੀ ਦਿਨ ਤੈਅ ਕੀਤੀ ਗਈ ਹੈ।
+$$307.2\mathbin{-}283.6=23.6$$
+ਫਲਸਰੂਪ ਬਾਕੀ ਦਿਨ ਦੀ ਦੂਰੀ 23.6 ਕਿ.ਮੀ. ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-072","pa","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-072:avg-cp001-multilingual-review:AVG-QL-072:0:pa","avg-cp001-multilingual-review:AVG-QL-072:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":6,""average"":{""numerator"":40,""denominator"":1},""total"":{""numerator"":240,""denominator"":1},""knownCount"":5,""knownTotal"":{""numerator"":191,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":49,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","6 ਪ੍ਰੇਖਣਾਂ ਦੀ ਔਸਤ 40 ਹੈ। ਪਹਿਲੇ 5 ਪ੍ਰੇਖਣਾਂ ਦਾ ਕੁੱਲ 191 ਹੈ; ਬਾਕੀ ਪ੍ਰੇਖਣ ਦਾ ਮੁੱਲ ਕੱਢੋ।","A. 9
+B. 40
+C. 89
+D. 49","3","49","ਸਿੱਧਾ ਨਿਯਮ ਹੈ: ਗੁੰਮ ਮੁੱਲ, ਲੋੜੀਂਦੇ ਕੁੱਲ ਵਿੱਚੋਂ ਜਾਣਿਆ ਉਪ-ਕੁੱਲ ਘਟਾ ਕੇ ਮਿਲਦਾ ਹੈ।
+ਗੁੰਮ ਸੰਖਿਆ ਲੋੜੀਂਦੇ ਜੋੜ ਅਤੇ ਜਾਣੇ ਜੋੜ ਦੇ ਫਰਕ ਦੇ ਬਰਾਬਰ ਹੈ।
+$$240\mathbin{-}191=49$$
+ਫਲਸਰੂਪ ਬਾਕੀ ਸੰਖਿਆ 49 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-374","pa","findAverageAfterUniformTransformation","Easy","AVERAGE","AVG-001:AVG-QL-374:avg-cp001-multilingual-review:AVG-QL-374:0:pa","avg-cp001-multilingual-review:AVG-QL-374:0","gap|findAverageAfterUniformTransformation|15|50|1|5|0|least|0|0|0|0|0|units|0|0|0|0|0|0|0|0|0","15 ਪ੍ਰੀਖਿਆ ਦੇ ਅੰਕਾਂ ਦੀ ਔਸਤ 50 ਹੈ। ਜੇ ਹਰ ਅੰਕ ਵਿੱਚ 5 ਜੋੜਿਆ ਜਾਵੇ, ਤਾਂ ਨਵੀਂ ਔਸਤ ਪਤਾ ਕਰੋ।","A. 45
+B. 60
+C. 55
+D. 51","2","55","ਹੱਲ ਸ਼ੁਰੂ ਕਰਦੇ ਸਮੇਂ ਹਰ ਮੁੱਲ ਵਿੱਚ ਇੱਕੋ ਬਦਲਾਅ ਹੋਣ ਉੱਤੇ ਔਸਤ ਵੀ ਉਤਨੀ ਹੀ ਬਦਲਦੀ ਹੈ।
+ਹਰ ਪ੍ਰੀਖਿਆ-ਅੰਕ ਵਿੱਚ ਇੱਕੋ ਰਕਮ ਜੋੜਨ ਉੱਤੇ ਔਸਤ ਵਿੱਚ ਵੀ ਉੱਨਾ ਹੀ ਵਾਧਾ ਹੁੰਦਾ ਹੈ।
+$$50\mathbin{+}5=55$$
+ਇਸ ਲਈ ਸਰਲ ਨਤੀਜਾ ਦੱਸਦਾ ਹੈ ਕਿ ਨਵੀਂ ਔਸਤ 55 ਅੰਕ ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-375","pa","findAverageAfterUniformTransformation","Easy","AVERAGE","AVG-001:AVG-QL-375:avg-cp001-multilingual-review:AVG-QL-375:0:pa","avg-cp001-multilingual-review:AVG-QL-375:0","gap|findAverageAfterUniformTransformation|15|30|3|0|0|least|0|0|0|0|0|units|0|0|0|0|0|0|0|0|0","15 ਮੁੱਲਾਂ ਦੀ ਔਸਤ 30 ਹੈ। ਜੇ ਹਰ ਮੁੱਲ ਨੂੰ 3 ਨਾਲ ਗੁਣਾ ਕੀਤਾ ਜਾਵੇ, ਤਾਂ ਨਵੀਂ ਔਸਤ ਕੀ ਹੋਵੇਗੀ?","A. 90
+B. 30
+C. 33
+D. 60","0","90","ਮੁੱਖ ਗਣਿਤਕ ਤੱਥ ਹੈ: ਹਰ ਮੁੱਲ ਵਿੱਚ ਇੱਕੋ ਬਦਲਾਅ ਹੋਣ ਉੱਤੇ ਔਸਤ ਵੀ ਉਤਨੀ ਹੀ ਬਦਲਦੀ ਹੈ।
+ਹਰ ਮੁੱਲ ਨੂੰ ਇੱਕੋ ਗੁਣਕ ਨਾਲ ਗੁਣਾ ਕਰਨ ਉੱਤੇ ਔਸਤ ਵੀ ਉਸੇ ਗੁਣਕ ਨਾਲ ਗੁਣਾ ਹੁੰਦੀ ਹੈ।
+$$30\times3=90$$
+ਇਸ ਲਈ ਸਰਲ ਨਤੀਜਾ ਦੱਸਦਾ ਹੈ ਕਿ ਨਵੀਂ ਔਸਤ 90 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-376","pa","findAverageAfterUniformTransformation","Medium","AVERAGE","AVG-001:AVG-QL-376:avg-cp001-multilingual-review:AVG-QL-376:0:pa","avg-cp001-multilingual-review:AVG-QL-376:0","gap|findAverageAfterUniformTransformation|10|40|4|7|0|least|0|0|0|0|0|units|0|0|0|0|0|0|0|0|0","10 ਦਰਜ ਮਾਪਾਂ ਦੀ ਔਸਤ 40 ਹੈ। ਹਰ ਮਾਪ ਨੂੰ 3 ਨਾਲ ਗੁਣਾ ਕਰਕੇ ਉਸ ਵਿੱਚ 3 ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ। ਨਵੀਂ ਔਸਤ ਪਤਾ ਕਰੋ।","A. 33
+B. 54
+C. 167
+D. 44","2","167","ਸ਼ੁਰੂ ਵਿੱਚ ਇਹ ਸੰਬੰਧ ਲਵੋ: ਹਰ ਮੁੱਲ ਵਿੱਚ ਇੱਕੋ ਬਦਲਾਅ ਹੋਣ ਉੱਤੇ ਔਸਤ ਵੀ ਉਤਨੀ ਹੀ ਬਦਲਦੀ ਹੈ।
+ਹਰ ਮਾਪ ਉੱਤੇ ਕੀਤੇ ਗੁਣਾ ਅਤੇ ਜੋੜ ਨੂੰ ਉਸੇ ਕ੍ਰਮ ਵਿੱਚ ਔਸਤ ਉੱਤੇ ਲਗਾਓ।
+$$40\times4\mathbin{+}7=167$$
+ਇਸ ਲਈ ਸਰਲ ਨਤੀਜਾ ਦੱਸਦਾ ਹੈ ਕਿ ਨਵੀਂ ਔਸਤ 167 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-377","pa","findAverageAfterUniformTransformation","Easy","AVERAGE","AVG-001:AVG-QL-377:avg-cp001-multilingual-review:AVG-QL-377:0:pa","avg-cp001-multilingual-review:AVG-QL-377:0","gap|findAverageAfterUniformTransformation|12|40|1|5|0|least|0|0|0|0|0|units|0|0|0|0|0|0|0|0|0","12 ਚੁਣੇ ਹੋਏ ਮੁੱਲਾਂ ਦੀ ਔਸਤ 40 ਹੈ। ਜੇ ਹਰ ਮੁੱਲ ਵਿੱਚ 5 ਜੋੜਿਆ ਜਾਵੇ, ਤਾਂ ਨਵੀਂ ਔਸਤ ਪਤਾ ਕਰੋ।","A. 45
+B. 35
+C. 50
+D. 41","0","45","ਪਹਿਲੀ ਗਣਨਾ ਦਾ ਨਿਯਮ ਹੈ: ਹਰ ਮੁੱਲ ਵਿੱਚ ਇੱਕੋ ਬਦਲਾਅ ਹੋਣ ਉੱਤੇ ਔਸਤ ਵੀ ਉਤਨੀ ਹੀ ਬਦਲਦੀ ਹੈ।
+ਹਰ ਚੁਣੇ ਮੁੱਲ ਵਿੱਚ ਇੱਕੋ ਰਕਮ ਜੋੜਨ ਉੱਤੇ ਔਸਤ ਵਿੱਚ ਵੀ ਉਹੀ ਰਕਮ ਜੁੜਦੀ ਹੈ।
+$$40\mathbin{+}5=45$$
+ਇਸ ਲਈ ਸਰਲ ਨਤੀਜਾ ਦੱਸਦਾ ਹੈ ਕਿ ਨਵੀਂ ਔਸਤ 45 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-378","pa","findAverageAfterUniformTransformation","Easy","AVERAGE","AVG-001:AVG-QL-378:avg-cp001-multilingual-review:AVG-QL-378:0:pa","avg-cp001-multilingual-review:AVG-QL-378:0","gap|findAverageAfterUniformTransformation|8|50|4|0|0|least|0|0|0|0|0|units|0|0|0|0|0|0|0|0|0","8 ਮੁੱਲਾਂ ਦੀ ਔਸਤ 50 ਹੈ। ਜੇ ਹਰ ਮੁੱਲ ਨੂੰ 4 ਨਾਲ ਗੁਣਾ ਕੀਤਾ ਜਾਵੇ, ਤਾਂ ਨਵੀਂ ਔਸਤ ਪਤਾ ਕਰੋ।","A. 50
+B. 54
+C. 200
+D. 150","2","200","ਇਸ ਸਥਿਤੀ ਵਿੱਚ ਹਰ ਮੁੱਲ ਵਿੱਚ ਇੱਕੋ ਬਦਲਾਅ ਹੋਣ ਉੱਤੇ ਔਸਤ ਵੀ ਉਤਨੀ ਹੀ ਬਦਲਦੀ ਹੈ।
+ਸਾਰੇ ਮੁੱਲਾਂ ਉੱਤੇ ਇੱਕੋ ਗੁਣਕ ਲਗਾਉਣ ਨਾਲ ਔਸਤ ਵੀ ਉਸੇ ਅਨੁਪਾਤ ਵਿੱਚ ਬਦਲਦੀ ਹੈ।
+$$50\times4=200$$
+ਇਸ ਲਈ ਸਰਲ ਨਤੀਜਾ ਦੱਸਦਾ ਹੈ ਕਿ ਨਵੀਂ ਔਸਤ 200 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-379","pa","findAverageAfterUniformTransformation","Medium","AVERAGE","AVG-001:AVG-QL-379:avg-cp001-multilingual-review:AVG-QL-379:0:pa","avg-cp001-multilingual-review:AVG-QL-379:0","gap|findAverageAfterUniformTransformation|8|24|2|10|0|least|0|0|0|0|0|marks|0|0|0|0|0|0|0|0|0","8 ਅੰਕਾਂ ਦੀ ਔਸਤ 24 ਹੈ। ਹਰ ਅੰਕ ਨੂੰ 2 ਨਾਲ ਗੁਣਾ ਕਰਕੇ ਫਿਰ 10 ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ। ਨਵੀਂ ਔਸਤ ਪਤਾ ਕਰੋ।","A. 58
+B. 14
+C. 44
+D. 26","0","58","ਸਿੱਧੇ ਹੱਲ ਲਈ ਹਰ ਮੁੱਲ ਵਿੱਚ ਇੱਕੋ ਬਦਲਾਅ ਹੋਣ ਉੱਤੇ ਔਸਤ ਵੀ ਉਤਨੀ ਹੀ ਬਦਲਦੀ ਹੈ।
+ਪਹਿਲਾਂ ਅੰਕਾਂ ਦੀ ਔਸਤ ਨੂੰ ਦਿੱਤੇ ਗੁਣਕ ਨਾਲ ਗੁਣਾ ਕਰੋ, ਫਿਰ ਇੱਕੋ ਵਾਧਾ ਜੋੜੋ।
+$$24\times2\mathbin{+}10=58$$
+ਇਸ ਲਈ ਸਰਲ ਨਤੀਜਾ ਦੱਸਦਾ ਹੈ ਕਿ ਨਵੀਂ ਔਸਤ 58 ਅੰਕ ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-380","pa","findAverageAfterUniformTransformation","Easy","AVERAGE","AVG-001:AVG-QL-380:avg-cp001-multilingual-review:AVG-QL-380:0:pa","avg-cp001-multilingual-review:AVG-QL-380:0","gap|findAverageAfterUniformTransformation|15|40|1|3|0|least|0|0|0|0|0|units|0|0|0|0|0|0|0|0|0","15 ਦਰਜ ਮੁੱਲਾਂ ਦੀ ਔਸਤ 40 ਹੈ। ਜੇ ਹਰ ਮੁੱਲ ਵਿੱਚ 3 ਦਾ ਵਾਧਾ ਕੀਤਾ ਜਾਵੇ, ਤਾਂ ਨਵੀਂ ਔਸਤ ਪਤਾ ਕਰੋ।","A. 43
+B. 37
+C. 46
+D. 41","0","43","ਅਗਲੀ ਗਣਨਾ ਤੋਂ ਪਹਿਲਾਂ ਹਰ ਮੁੱਲ ਵਿੱਚ ਇੱਕੋ ਬਦਲਾਅ ਹੋਣ ਉੱਤੇ ਔਸਤ ਵੀ ਉਤਨੀ ਹੀ ਬਦਲਦੀ ਹੈ।
+ਹਰ ਦਰਜ ਮੁੱਲ ਵਿੱਚ ਬਰਾਬਰ ਵਾਧਾ ਕਰਨ ਉੱਤੇ ਔਸਤ ਵੀ ਉਤਨੀ ਹੀ ਵਧਦੀ ਹੈ।
+$$40\mathbin{+}3=43$$
+ਇਸ ਲਈ ਸਰਲ ਨਤੀਜਾ ਦੱਸਦਾ ਹੈ ਕਿ ਨਵੀਂ ਔਸਤ 43 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-381","pa","findAverageAfterUniformTransformation","Easy","AVERAGE","AVG-001:AVG-QL-381:avg-cp001-multilingual-review:AVG-QL-381:0:pa","avg-cp001-multilingual-review:AVG-QL-381:0","gap|findAverageAfterUniformTransformation|15|45|3|0|0|least|0|0|0|0|0|units|0|0|0|0|0|0|0|0|0","15 ਮਾਪਾਂ ਦੀ ਔਸਤ 45 ਹੈ। ਜੇ ਹਰ ਮਾਪ ਨੂੰ 3 ਨਾਲ ਗੁਣਾ ਕੀਤਾ ਜਾਵੇ, ਤਾਂ ਨਵੀਂ ਔਸਤ ਕੀ ਹੋਵੇਗੀ?","A. 45
+B. 48
+C. 135
+D. 90","2","135","ਪਹਿਲਾ ਗਣਿਤਕ ਸੰਬੰਧ ਹੈ: ਹਰ ਮੁੱਲ ਵਿੱਚ ਇੱਕੋ ਬਦਲਾਅ ਹੋਣ ਉੱਤੇ ਔਸਤ ਵੀ ਉਤਨੀ ਹੀ ਬਦਲਦੀ ਹੈ।
+ਹਰ ਮਾਪ ਨੂੰ ਇੱਕੋ ਗੁਣਕ ਨਾਲ ਗੁਣਾ ਕਰਨ ਉੱਤੇ ਔਸਤ ਵੀ ਉਸੇ ਗੁਣਕ ਨਾਲ ਗੁਣਾ ਹੁੰਦੀ ਹੈ।
+$$45\times3=135$$
+ਇਸ ਲਈ ਸਰਲ ਨਤੀਜਾ ਦੱਸਦਾ ਹੈ ਕਿ ਨਵੀਂ ਔਸਤ 135 ਹੈ।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""

@@ -1,0 +1,561 @@
+"qlId","solveMode","difficulty","contextDomain","scenarioVariant","originalStem","revisedStem","revisedOptions","optionMisconceptionTags","correctIndex","revisedAnswer","revisedExplanation","mathematicalFingerprint","validation","releaseCandidate","reviewRemediation"
+"AVG-QL-274","findCorrectedAverageFromMistake","Easy","Classroom","examMarksCorrection_findCorrectedAverageFromMistake_1","The average for 20 students was reported as 51 marks. One entry was 62 marks instead of 42 marks. Find the correct average.","During the tabulation of examination marks, the average score of 20 students was reported as 51 marks. It was later found that one student's score had been recorded as 62 marks instead of 42 marks. What is the correct average score?","50 marks
+51 marks
+52 marks
+49 marks","CORRECT
+IGNORE_CORRECTION
+CORRECTION_SIGN_REVERSED
+CORRECTION_APPLIED_TWICE","0","50 marks","📌 Key rule: A single correction changes the total by correct value minus recorded value; divide that signed change by the number of observations.
+📝 Step-by-step solution: The signed correction is 42\text{ marks}-62\text{ marks}=-20\text{ marks}. $$\Delta A=\frac{-20\text{ marks}}{20}=-1\text{ mark},\quad A_{\text{correct}}=51-1=\mathbf{50\text{ marks}}$$
+⚡ Exam speed shortcut: $$A_{\text{correct}}=51+\frac{42-62}{20}=51-1=\mathbf{50\text{ marks}}$$
+⚠️ Common traps and distractors: B (51 marks) [IGNORE_CORRECTION]; C (52 marks) [CORRECTION_SIGN_REVERSED]; D (49 marks) [CORRECTION_APPLIED_TWICE]. Therefore, the required answer is 50 marks.","cp005|findCorrectedAverageFromMistake|20|51/1|-20/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-275","findCorrectedAverageFromMistake","Easy","Workplace","salaryRegisterCorrection_findCorrectedAverageFromMistake_2","While finding the average monthly salary for 15 employees, ₹30000 was used instead of ₹75000. The reported average was ₹17000. Find the correct average.","During verification of a payroll register, the average monthly salary of 15 employees was reported as ₹17,000. It was later found that one employee's monthly salary had been recorded as ₹30,000 instead of ₹75,000. What is the correct average monthly salary?","₹17,000
+₹14,000
+₹20,000
+₹23,000","IGNORE_CORRECTION
+CORRECTION_SIGN_REVERSED
+CORRECT
+CORRECTION_APPLIED_TWICE","2","₹20,000","📌 Key rule: A single correction changes the total by correct value minus recorded value; divide that signed change by the number of observations.
+📝 Step-by-step solution: The signed correction is \text{₹}75{,}000-\text{₹}30{,}000=\text{₹}45{,}000. $$\Delta A=\frac{\text{₹}45{,}000}{15}=\text{₹}3{,}000,\quad A_{\text{correct}}=17{,}000+3{,}000=\mathbf{\text{₹}20{,}000}$$
+⚡ Exam speed shortcut: $$A_{\text{correct}}=17{,}000+\frac{75{,}000-30{,}000}{15}=17{,}000+3{,}000=\mathbf{\text{₹}20{,}000}$$
+⚠️ Common traps and distractors: A (₹17,000) [IGNORE_CORRECTION]; B (₹14,000) [CORRECTION_SIGN_REVERSED]; D (₹23,000) [CORRECTION_APPLIED_TWICE]. Therefore, the required answer is ₹20,000.","cp005|findCorrectedAverageFromMistake|15|17000/1|45000/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-276","findCorrectedAverageFromMistake","Easy","Community","ageRegisterCorrection_findCorrectedAverageFromMistake_3","For 8 people, the reported average age was 39 years. After correcting 52 years to 60 years, find the new average.","During verification of a survey register, the average age of 8 people was reported as 39 years. It was later found that one person's age had been recorded as 52 years instead of 60 years. What is the correct average age?","40 years
+39 years
+38 years
+41 years","CORRECT
+IGNORE_CORRECTION
+CORRECTION_SIGN_REVERSED
+CORRECTION_APPLIED_TWICE","0","40 years","📌 Key rule: A single correction changes the total by correct value minus recorded value; divide that signed change by the number of observations.
+📝 Step-by-step solution: The signed correction is 60\text{ years}-52\text{ years}=8\text{ years}. $$\Delta A=\frac{8\text{ years}}{8}=1\text{ year},\quad A_{\text{correct}}=39+1=\mathbf{40\text{ years}}$$
+⚡ Exam speed shortcut: $$A_{\text{correct}}=39+\frac{60-52}{8}=39+1=\mathbf{40\text{ years}}$$
+⚠️ Common traps and distractors: B (39 years) [IGNORE_CORRECTION]; C (38 years) [CORRECTION_SIGN_REVERSED]; D (41 years) [CORRECTION_APPLIED_TWICE]. Therefore, the required answer is 40 years.","cp005|findCorrectedAverageFromMistake|8|39/1|8/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-277","findCorrectedAverageFromMistake","Easy","Factory","factoryOutputCorrection_findCorrectedAverageFromMistake_4","The average output of 12 machines was calculated as 18 units. One value should be 62 units, not 38 units. Find the revised average.","During an audit of a factory production log, the average daily output of 12 machines was reported as 18 units. It was later found that one machine's daily output had been recorded as 38 units instead of 62 units. What is the correct average daily output?","18 units
+16 units
+20 units
+22 units","IGNORE_CORRECTION
+CORRECTION_SIGN_REVERSED
+CORRECT
+CORRECTION_APPLIED_TWICE","2","20 units","📌 Key rule: A single correction changes the total by correct value minus recorded value; divide that signed change by the number of observations.
+📝 Step-by-step solution: The signed correction is 62\text{ units}-38\text{ units}=24\text{ units}. $$\Delta A=\frac{24\text{ units}}{12}=2\text{ units},\quad A_{\text{correct}}=18+2=\mathbf{20\text{ units}}$$
+⚡ Exam speed shortcut: $$A_{\text{correct}}=18+\frac{62-38}{12}=18+2=\mathbf{20\text{ units}}$$
+⚠️ Common traps and distractors: A (18 units) [IGNORE_CORRECTION]; B (16 units) [CORRECTION_SIGN_REVERSED]; D (22 units) [CORRECTION_APPLIED_TWICE]. Therefore, the required answer is 20 units.","cp005|findCorrectedAverageFromMistake|12|18/1|24/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-278","findCorrectedAverageFromMistake","Easy","Commerce","shopSalesCorrection_findCorrectedAverageFromMistake_5","A register shows an average daily sales figure of ₹47000 for 12 shops. One entry of ₹70000 should be ₹106000. Find the correct average.","During verification of a sales register, the average daily sales of 12 shops was reported as ₹47,000. It was later found that one shop's daily sales figure had been recorded as ₹70,000 instead of ₹1,06,000. What is the correct average daily sales?","₹50,000
+₹47,000
+₹44,000
+₹53,000","CORRECT
+IGNORE_CORRECTION
+CORRECTION_SIGN_REVERSED
+CORRECTION_APPLIED_TWICE","0","₹50,000","📌 Key rule: A single correction changes the total by correct value minus recorded value; divide that signed change by the number of observations.
+📝 Step-by-step solution: The signed correction is \text{₹}1{,}06{,}000-\text{₹}70{,}000=\text{₹}36{,}000. $$\Delta A=\frac{\text{₹}36{,}000}{12}=\text{₹}3{,}000,\quad A_{\text{correct}}=47{,}000+3{,}000=\mathbf{\text{₹}50{,}000}$$
+⚡ Exam speed shortcut: $$A_{\text{correct}}=47{,}000+\frac{1{,}06{,}000-70{,}000}{12}=47{,}000+3{,}000=\mathbf{\text{₹}50{,}000}$$
+⚠️ Common traps and distractors: B (₹47,000) [IGNORE_CORRECTION]; C (₹44,000) [CORRECTION_SIGN_REVERSED]; D (₹53,000) [CORRECTION_APPLIED_TWICE]. Therefore, the required answer is ₹50,000.","cp005|findCorrectedAverageFromMistake|12|47000/1|36000/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-279","findCorrectedAverageFromMistake","Easy","Sports","inningsRunsCorrection_findCorrectedAverageFromMistake_6","For 10 innings, the calculated average was 37 runs. After replacing 53 runs with 33 runs, find the new average.","During verification of a batter's score record, the batting average of 10 innings was reported as 37 runs. It was later found that the score in one innings had been recorded as 53 runs instead of 33 runs. What is the correct batting average?","37 runs
+39 runs
+35 runs
+33 runs","IGNORE_CORRECTION
+CORRECTION_SIGN_REVERSED
+CORRECT
+CORRECTION_APPLIED_TWICE","2","35 runs","📌 Key rule: A single correction changes the total by correct value minus recorded value; divide that signed change by the number of observations.
+📝 Step-by-step solution: The signed correction is 33\text{ runs}-53\text{ runs}=-20\text{ runs}. $$\Delta A=\frac{-20\text{ runs}}{10}=-2\text{ runs},\quad A_{\text{correct}}=37-2=\mathbf{35\text{ runs}}$$
+⚡ Exam speed shortcut: $$A_{\text{correct}}=37+\frac{33-53}{10}=37-2=\mathbf{35\text{ runs}}$$
+⚠️ Common traps and distractors: A (37 runs) [IGNORE_CORRECTION]; B (39 runs) [CORRECTION_SIGN_REVERSED]; D (33 runs) [CORRECTION_APPLIED_TWICE]. Therefore, the required answer is 35 runs.","cp005|findCorrectedAverageFromMistake|10|37/1|-20/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-280","findCorrectedAverageFromMistake","Easy","Logistics","parcelWeightCorrection_findCorrectedAverageFromMistake_7","The average weight for 20 parcels was reported as 26 kg. One value was recorded as 40 kg instead of 20 kg. Find the correct average.","During verification of a consignment register, the average weight of 20 parcels was reported as 26 kg. It was later found that one parcel's weight had been recorded as 40 kg instead of 20 kg. What is the correct average weight?","26 kg
+27 kg
+25 kg
+24 kg","IGNORE_CORRECTION
+CORRECTION_SIGN_REVERSED
+CORRECT
+CORRECTION_APPLIED_TWICE","2","25 kg","📌 Key rule: A single correction changes the total by correct value minus recorded value; divide that signed change by the number of observations.
+📝 Step-by-step solution: The signed correction is 20\text{ kg}-40\text{ kg}=-20\text{ kg}. $$\Delta A=\frac{-20\text{ kg}}{20}=-1\text{ kg},\quad A_{\text{correct}}=26-1=\mathbf{25\text{ kg}}$$
+⚡ Exam speed shortcut: $$A_{\text{correct}}=26+\frac{20-40}{20}=26-1=\mathbf{25\text{ kg}}$$
+⚠️ Common traps and distractors: A (26 kg) [IGNORE_CORRECTION]; B (27 kg) [CORRECTION_SIGN_REVERSED]; D (24 kg) [CORRECTION_APPLIED_TWICE]. Therefore, the required answer is 25 kg.","cp005|findCorrectedAverageFromMistake|20|26/1|-20/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-281","findCorrectedAverageFromMistake","Easy","Administration","recordCountCorrection_findCorrectedAverageFromMistake_8","An entry of 78 was used for 8 records; it should have been 110. The reported average was 56. Find the correct average.","During verification of a numerical data set, the average of 8 recorded values was reported as 56. It was later found that one value had been recorded as 78 instead of 110. What is the correct average?","60
+56
+52
+64","CORRECT
+IGNORE_CORRECTION
+CORRECTION_SIGN_REVERSED
+CORRECTION_APPLIED_TWICE","0","60","📌 Key rule: A single correction changes the total by correct value minus recorded value; divide that signed change by the number of observations.
+📝 Step-by-step solution: The signed correction is 110-78=32. $$\Delta A=\frac{32}{8}=4,\quad A_{\text{correct}}=56+4=\mathbf{60}$$
+⚡ Exam speed shortcut: $$A_{\text{correct}}=56+\frac{110-78}{8}=56+4=\mathbf{60}$$
+⚠️ Common traps and distractors: B (56) [IGNORE_CORRECTION]; C (52) [CORRECTION_SIGN_REVERSED]; D (64) [CORRECTION_APPLIED_TWICE]. Therefore, the required answer is 60.","cp005|findCorrectedAverageFromMistake|8|56/1|32/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-282","findCorrectedAverageFromMistake","Easy","Agriculture","cropYieldCorrection_findCorrectedAverageFromMistake_9","The reported average for 8 records is 59 units. One value changes from 78 units to 86 units. Find the revised average.","During verification of a numerical data set, the average of 8 recorded values was reported as 59 units. It was later found that one value had been recorded as 78 units instead of 86 units. What is the correct average?","59 units
+58 units
+60 units
+61 units","IGNORE_CORRECTION
+CORRECTION_SIGN_REVERSED
+CORRECT
+CORRECTION_APPLIED_TWICE","2","60 units","📌 Key rule: A single correction changes the total by correct value minus recorded value; divide that signed change by the number of observations.
+📝 Step-by-step solution: The signed correction is 86\text{ units}-78\text{ units}=8\text{ units}. $$\Delta A=\frac{8\text{ units}}{8}=1\text{ unit},\quad A_{\text{correct}}=59+1=\mathbf{60\text{ units}}$$
+⚡ Exam speed shortcut: $$A_{\text{correct}}=59+\frac{86-78}{8}=59+1=\mathbf{60\text{ units}}$$
+⚠️ Common traps and distractors: A (59 units) [IGNORE_CORRECTION]; B (58 units) [CORRECTION_SIGN_REVERSED]; D (61 units) [CORRECTION_APPLIED_TWICE]. Therefore, the required answer is 60 units.","cp005|findCorrectedAverageFromMistake|8|59/1|8/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-283","findCorrectedAverageFromMistake","Easy","Logistics","warehouseStockCorrection_findCorrectedAverageFromMistake_10","A list of 40 records has a reported average of 26.3 kg. Correct 37.5 kg to 5.5 kg and find the actual average.","During verification of a numerical data set, the average of 40 recorded values was reported as 26.3 kg. It was later found that one value had been recorded as 37.5 kg instead of 5.5 kg. What is the correct average?","25.5 kg
+26.3 kg
+27.1 kg
+24.7 kg","CORRECT
+IGNORE_CORRECTION
+CORRECTION_SIGN_REVERSED
+CORRECTION_APPLIED_TWICE","0","25.5 kg","📌 Key rule: A single correction changes the total by correct value minus recorded value; divide that signed change by the number of observations.
+📝 Step-by-step solution: The signed correction is 5.5\text{ kg}-37.5\text{ kg}=-32.0\text{ kg}. $$\Delta A=\frac{-32.0\text{ kg}}{40}=-0.8\text{ kg},\quad A_{\text{correct}}=26.3-0.8=\mathbf{25.5\text{ kg}}$$
+⚡ Exam speed shortcut: $$A_{\text{correct}}=26.3+\frac{5.5-37.5}{40}=26.3-0.8=\mathbf{25.5\text{ kg}}$$
+⚠️ Common traps and distractors: B (26.3 kg) [IGNORE_CORRECTION]; C (27.1 kg) [CORRECTION_SIGN_REVERSED]; D (24.7 kg) [CORRECTION_APPLIED_TWICE]. Therefore, the required answer is 25.5 kg.","cp005|findCorrectedAverageFromMistake|40|263/10|-32/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-284","findReportedAverageBeforeCorrection","Medium","Healthcare","hospitalAgeCorrection_findReportedAverageBeforeCorrection_1","After 32 years was corrected to 16 years, the average for 16 records became 24 years. What average had been reported earlier?","During verification of a numerical data set, one value was corrected from 32 years to 16 years. After this correction, the average of 16 recorded values became 24 years. What average had been reported before the correction?","24 years
+23 years
+25 years
+26 years","FINAL_AVERAGE_REPORTED
+CORRECTION_DIRECTION_NOT_REVERSED
+CORRECT
+CORRECTION_REVERSED_TWICE","2","25 years","📌 Key rule: To recover the earlier average, reverse the per-observation effect of the correction from the final correct average.
+📝 Step-by-step solution: The correction changed the average by -1\text{ year}. $$A_{\text{reported}}=A_{\text{correct}}-\frac{-16\text{ years}}{16}=24+1=\mathbf{25\text{ years}}$$
+⚡ Exam speed shortcut: $$A_{\text{reported}}=24-\frac{16-32}{16}=\mathbf{25\text{ years}}$$
+⚠️ Common traps and distractors: A (24 years) [FINAL_AVERAGE_REPORTED]; B (23 years) [CORRECTION_DIRECTION_NOT_REVERSED]; D (26 years) [CORRECTION_REVERSED_TWICE]. Therefore, the required answer is 25 years.","cp005|findReportedAverageBeforeCorrection|16|25/1|-16/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-285","findReportedAverageBeforeCorrection","Medium","Transport","ticketCollectionCorrection_findReportedAverageBeforeCorrection_2","The correct average for 24 records is ₹30000. The earlier calculation used ₹50000 instead of ₹98000. Find the reported average.","During verification of a numerical data set, one value was corrected from ₹50,000 to ₹98,000. After this correction, the average of 24 recorded values became ₹30,000. What average had been reported before the correction?","₹28,000
+₹30,000
+₹32,000
+₹26,000","CORRECT
+FINAL_AVERAGE_REPORTED
+CORRECTION_DIRECTION_NOT_REVERSED
+CORRECTION_REVERSED_TWICE","0","₹28,000","📌 Key rule: To recover the earlier average, reverse the per-observation effect of the correction from the final correct average.
+📝 Step-by-step solution: The correction changed the average by \text{₹}2{,}000. $$A_{\text{reported}}=A_{\text{correct}}-\frac{\text{₹}48{,}000}{24}=30{,}000-2{,}000=\mathbf{\text{₹}28{,}000}$$
+⚡ Exam speed shortcut: $$A_{\text{reported}}=30{,}000-\frac{98{,}000-50{,}000}{24}=\mathbf{\text{₹}28{,}000}$$
+⚠️ Common traps and distractors: B (₹30,000) [FINAL_AVERAGE_REPORTED]; C (₹32,000) [CORRECTION_DIRECTION_NOT_REVERSED]; D (₹26,000) [CORRECTION_REVERSED_TWICE]. Therefore, the required answer is ₹28,000.","cp005|findReportedAverageBeforeCorrection|24|28000/1|48000/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-286","findReportedAverageBeforeCorrection","Medium","Classroom","examMarksCorrection_findReportedAverageBeforeCorrection_3","A wrong entry of 67 marks was corrected to 99 marks, giving an average of 55 marks for 16 students. Find the average before correction.","During the tabulation of examination marks, one student's score was corrected from 67 marks to 99 marks. After this correction, the average score of 16 students became 55 marks. What average had been reported before the correction?","55 marks
+57 marks
+53 marks
+51 marks","FINAL_AVERAGE_REPORTED
+CORRECTION_DIRECTION_NOT_REVERSED
+CORRECT
+CORRECTION_REVERSED_TWICE","2","53 marks","📌 Key rule: To recover the earlier average, reverse the per-observation effect of the correction from the final correct average.
+📝 Step-by-step solution: The correction changed the average by 2\text{ marks}. $$A_{\text{reported}}=A_{\text{correct}}-\frac{32\text{ marks}}{16}=55-2=\mathbf{53\text{ marks}}$$
+⚡ Exam speed shortcut: $$A_{\text{reported}}=55-\frac{99-67}{16}=\mathbf{53\text{ marks}}$$
+⚠️ Common traps and distractors: A (55 marks) [FINAL_AVERAGE_REPORTED]; B (57 marks) [CORRECTION_DIRECTION_NOT_REVERSED]; D (51 marks) [CORRECTION_REVERSED_TWICE]. Therefore, the required answer is 53 marks.","cp005|findReportedAverageBeforeCorrection|16|53/1|32/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-287","findReportedAverageBeforeCorrection","Medium","Workplace","salaryRegisterCorrection_findReportedAverageBeforeCorrection_4","For 20 employees, replacing ₹55000 with ₹35000 gives the correct average ₹30000. What average was reported earlier?","During verification of a payroll register, one employee's monthly salary was corrected from ₹55,000 to ₹35,000. After this correction, the average monthly salary of 20 employees became ₹30,000. What average had been reported before the correction?","₹31,000
+₹30,000
+₹29,000
+₹32,000","CORRECT
+FINAL_AVERAGE_REPORTED
+CORRECTION_DIRECTION_NOT_REVERSED
+CORRECTION_REVERSED_TWICE","0","₹31,000","📌 Key rule: To recover the earlier average, reverse the per-observation effect of the correction from the final correct average.
+📝 Step-by-step solution: The correction changed the average by -\text{₹}1{,}000. $$A_{\text{reported}}=A_{\text{correct}}-\frac{-\text{₹}20{,}000}{20}=30{,}000+1{,}000=\mathbf{\text{₹}31{,}000}$$
+⚡ Exam speed shortcut: $$A_{\text{reported}}=30{,}000-\frac{35{,}000-55{,}000}{20}=\mathbf{\text{₹}31{,}000}$$
+⚠️ Common traps and distractors: B (₹30,000) [FINAL_AVERAGE_REPORTED]; C (₹29,000) [CORRECTION_DIRECTION_NOT_REVERSED]; D (₹32,000) [CORRECTION_REVERSED_TWICE]. Therefore, the required answer is ₹31,000.","cp005|findReportedAverageBeforeCorrection|20|31000/1|-20000/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-288","findReportedAverageBeforeCorrection","Medium","Community","ageRegisterCorrection_findReportedAverageBeforeCorrection_5","The correct average age for 50 people is 32.5 years. Before 47.5 years was changed to 27.5 years, what was the reported average?","During verification of a survey register, one person's age was corrected from 47.5 years to 27.5 years. After this correction, the average age of 50 people became 32.5 years. What average had been reported before the correction?","32.5 years
+32.1 year
+32.9 years
+33.3 years","FINAL_AVERAGE_REPORTED
+CORRECTION_DIRECTION_NOT_REVERSED
+CORRECT
+CORRECTION_REVERSED_TWICE","2","32.9 years","📌 Key rule: To recover the earlier average, reverse the per-observation effect of the correction from the final correct average.
+📝 Step-by-step solution: The correction changed the average by -0.4\text{ years}. $$A_{\text{reported}}=A_{\text{correct}}-\frac{-20.0\text{ years}}{50}=32.5+0.4=\mathbf{32.9\text{ years}}$$
+⚡ Exam speed shortcut: $$A_{\text{reported}}=32.5-\frac{27.5-47.5}{50}=\mathbf{32.9\text{ years}}$$
+⚠️ Common traps and distractors: A (32.5 years) [FINAL_AVERAGE_REPORTED]; B (32.1 year) [CORRECTION_DIRECTION_NOT_REVERSED]; D (33.3 years) [CORRECTION_REVERSED_TWICE]. Therefore, the required answer is 32.9 years.","cp005|findReportedAverageBeforeCorrection|50|329/10|-20/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-289","findReportedAverageBeforeCorrection","Medium","Factory","factoryOutputCorrection_findReportedAverageBeforeCorrection_6","Changing 49 units to 1 unit makes the average of 16 machines equal to 20 units. Find the original reported average.","During an audit of a factory production log, one machine's daily output was corrected from 49 units to 1 unit. After this correction, the average daily output of 16 machines became 20 units. What average had been reported before the correction?","23 units
+20 units
+17 units
+26 units","CORRECT
+FINAL_AVERAGE_REPORTED
+CORRECTION_DIRECTION_NOT_REVERSED
+CORRECTION_REVERSED_TWICE","0","23 units","📌 Key rule: To recover the earlier average, reverse the per-observation effect of the correction from the final correct average.
+📝 Step-by-step solution: The correction changed the average by -3\text{ units}. $$A_{\text{reported}}=A_{\text{correct}}-\frac{-48\text{ units}}{16}=20+3=\mathbf{23\text{ units}}$$
+⚡ Exam speed shortcut: $$A_{\text{reported}}=20-\frac{1-49}{16}=\mathbf{23\text{ units}}$$
+⚠️ Common traps and distractors: B (20 units) [FINAL_AVERAGE_REPORTED]; C (17 units) [CORRECTION_DIRECTION_NOT_REVERSED]; D (26 units) [CORRECTION_REVERSED_TWICE]. Therefore, the required answer is 23 units.","cp005|findReportedAverageBeforeCorrection|16|23/1|-48/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-290","findCorrectValueFromAverageShift","Medium","Commerce","shopSalesCorrection_findCorrectValueFromAverageShift_1","The average daily sales of 24 shops was ₹51000 because one value was entered as ₹65000. After correction, it became ₹50000. Find the correct value.","During verification of a sales register, the average daily sales of 24 shops was reported as ₹51,000 because one shop's daily sales figure had been entered as ₹65,000. After correction, the average became ₹50,000. What should the recorded value have been?","₹41,000
+₹65,000
+₹89,000
+₹64,000","CORRECT
+WRONG_VALUE_REUSED
+TOTAL_CORRECTION_SIGN_REVERSED
+AVERAGE_CHANGE_NOT_SCALED","0","₹41,000","📌 Key rule: The full correction to one value equals the change in average multiplied by the number of observations.
+📝 Step-by-step solution: The total correction is the average shift multiplied by the count. $$\Delta T=(\text{₹}50{,}000-\text{₹}51{,}000)\times24=-\text{₹}24{,}000,\quad V_{\text{correct}}=65{,}000-24{,}000=\mathbf{\text{₹}41{,}000}$$
+⚡ Exam speed shortcut: $$V_{\text{correct}}=65{,}000+(50{,}000-51{,}000)\times24=\mathbf{\text{₹}41{,}000}$$
+⚠️ Common traps and distractors: B (₹65,000) [WRONG_VALUE_REUSED]; C (₹89,000) [TOTAL_CORRECTION_SIGN_REVERSED]; D (₹64,000) [AVERAGE_CHANGE_NOT_SCALED]. Therefore, the required answer is ₹41,000.","cp005|findCorrectValueFromAverageShift|24|51000/1|-24000/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-291","findCorrectValueFromAverageShift","Medium","Sports","inningsRunsCorrection_findCorrectValueFromAverageShift_2","For 25 innings, an entry of 50 runs gave an average of 41 runs. The correct average is 40 runs. What should the entry be?","During verification of a batter's score record, the batting average of 25 innings was reported as 41 runs because the score in one innings had been entered as 50 runs. After correction, the average became 40 runs. What should the recorded value have been?","50 runs
+75 runs
+25 runs
+49 runs","WRONG_VALUE_REUSED
+TOTAL_CORRECTION_SIGN_REVERSED
+CORRECT
+AVERAGE_CHANGE_NOT_SCALED","2","25 runs","📌 Key rule: The full correction to one value equals the change in average multiplied by the number of observations.
+📝 Step-by-step solution: The total correction is the average shift multiplied by the count. $$\Delta T=(40\text{ runs}-41\text{ runs})\times25=-25\text{ runs},\quad V_{\text{correct}}=50-25=\mathbf{25\text{ runs}}$$
+⚡ Exam speed shortcut: $$V_{\text{correct}}=50+(40-41)\times25=\mathbf{25\text{ runs}}$$
+⚠️ Common traps and distractors: A (50 runs) [WRONG_VALUE_REUSED]; B (75 runs) [TOTAL_CORRECTION_SIGN_REVERSED]; D (49 runs) [AVERAGE_CHANGE_NOT_SCALED]. Therefore, the required answer is 25 runs.","cp005|findCorrectValueFromAverageShift|25|41/1|-25/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-292","findCorrectValueFromAverageShift","Medium","Logistics","parcelWeightCorrection_findCorrectValueFromAverageShift_3","One value was recorded as 48 kg. Correcting it changed the average of 24 parcels from 29 kg to 30 kg. Find the correct value.","During verification of a consignment register, the average weight of 24 parcels was reported as 29 kg because one parcel's weight had been entered as 48 kg. After correction, the average became 30 kg. What should the recorded value have been?","72 kg
+48 kg
+24 kg
+49 kg","CORRECT
+WRONG_VALUE_REUSED
+TOTAL_CORRECTION_SIGN_REVERSED
+AVERAGE_CHANGE_NOT_SCALED","0","72 kg","📌 Key rule: The full correction to one value equals the change in average multiplied by the number of observations.
+📝 Step-by-step solution: The total correction is the average shift multiplied by the count. $$\Delta T=(30\text{ kg}-29\text{ kg})\times24=24\text{ kg},\quad V_{\text{correct}}=48+24=\mathbf{72\text{ kg}}$$
+⚡ Exam speed shortcut: $$V_{\text{correct}}=48+(30-29)\times24=\mathbf{72\text{ kg}}$$
+⚠️ Common traps and distractors: B (48 kg) [WRONG_VALUE_REUSED]; C (24 kg) [TOTAL_CORRECTION_SIGN_REVERSED]; D (49 kg) [AVERAGE_CHANGE_NOT_SCALED]. Therefore, the required answer is 72 kg.","cp005|findCorrectValueFromAverageShift|24|29/1|24/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-293","findCorrectValueFromAverageShift","Medium","Administration","recordCountCorrection_findCorrectValueFromAverageShift_4","The average output of 24 machines changes from 49 units to 50 units when an entry of 58 units is corrected. Find the actual value.","During verification of a numerical data set, the average of 24 recorded values was reported as 49 because one value had been entered as 58. After correction, the average became 50. What should the recorded value have been?","58
+34
+82
+59","WRONG_VALUE_REUSED
+TOTAL_CORRECTION_SIGN_REVERSED
+CORRECT
+AVERAGE_CHANGE_NOT_SCALED","2","82","📌 Key rule: The full correction to one value equals the change in average multiplied by the number of observations.
+📝 Step-by-step solution: The total correction is the average shift multiplied by the count. $$\Delta T=(50-49)\times24=24,\quad V_{\text{correct}}=58+24=\mathbf{82}$$
+⚡ Exam speed shortcut: $$V_{\text{correct}}=58+(50-49)\times24=\mathbf{82}$$
+⚠️ Common traps and distractors: A (58) [WRONG_VALUE_REUSED]; B (34) [TOTAL_CORRECTION_SIGN_REVERSED]; D (59) [AVERAGE_CHANGE_NOT_SCALED]. Therefore, the required answer is 82.","cp005|findCorrectValueFromAverageShift|24|49/1|24/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-294","findCorrectValueFromAverageShift","Medium","Agriculture","cropYieldCorrection_findCorrectValueFromAverageShift_5","A list of 20 records has a reported average of 50.3 units, with one value entered as 65.8 units. The correct average is 50.8 units. Find the correct entry.","During verification of a numerical data set, the average of 20 recorded values was reported as 50.3 units because one value had been entered as 65.8 units. After correction, the average became 50.8 units. What should the recorded value have been?","75.8 units
+65.8 units
+55.8 units
+66.3 units","CORRECT
+WRONG_VALUE_REUSED
+TOTAL_CORRECTION_SIGN_REVERSED
+AVERAGE_CHANGE_NOT_SCALED","0","75.8 units","📌 Key rule: The full correction to one value equals the change in average multiplied by the number of observations.
+📝 Step-by-step solution: The total correction is the average shift multiplied by the count. $$\Delta T=(50.8\text{ units}-50.3\text{ units})\times20=10.0\text{ units},\quad V_{\text{correct}}=65.8+10.0=\mathbf{75.8\text{ units}}$$
+⚡ Exam speed shortcut: $$V_{\text{correct}}=65.8+(50.8-50.3)\times20=\mathbf{75.8\text{ units}}$$
+⚠️ Common traps and distractors: B (65.8 units) [WRONG_VALUE_REUSED]; C (55.8 units) [TOTAL_CORRECTION_SIGN_REVERSED]; D (66.3 units) [AVERAGE_CHANGE_NOT_SCALED]. Therefore, the required answer is 75.8 units.","cp005|findCorrectValueFromAverageShift|20|503/10|10/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-295","findCorrectValueFromAverageShift","Medium","Logistics","warehouseStockCorrection_findCorrectValueFromAverageShift_6","Using 45 kg for one entry gives an average of 29 kg for 30 records. The correct average is 30 kg. Find the correct entry.","During verification of a numerical data set, the average of 30 recorded values was reported as 29 kg because one value had been entered as 45 kg. After correction, the average became 30 kg. What should the recorded value have been?","45 kg
+15 kg
+75 kg
+46 kg","WRONG_VALUE_REUSED
+TOTAL_CORRECTION_SIGN_REVERSED
+CORRECT
+AVERAGE_CHANGE_NOT_SCALED","2","75 kg","📌 Key rule: The full correction to one value equals the change in average multiplied by the number of observations.
+📝 Step-by-step solution: The total correction is the average shift multiplied by the count. $$\Delta T=(30\text{ kg}-29\text{ kg})\times30=30\text{ kg},\quad V_{\text{correct}}=45+30=\mathbf{75\text{ kg}}$$
+⚡ Exam speed shortcut: $$V_{\text{correct}}=45+(30-29)\times30=\mathbf{75\text{ kg}}$$
+⚠️ Common traps and distractors: A (45 kg) [WRONG_VALUE_REUSED]; B (15 kg) [TOTAL_CORRECTION_SIGN_REVERSED]; D (46 kg) [AVERAGE_CHANGE_NOT_SCALED]. Therefore, the required answer is 75 kg.","cp005|findCorrectValueFromAverageShift|30|29/1|30/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-296","findCorrectValueFromAverageShift","Medium","Healthcare","hospitalAgeCorrection_findCorrectValueFromAverageShift_7","One wrong value of 48 years made the average of 16 records equal to 35 years instead of 36 years. What is the correct value?","During verification of a numerical data set, the average of 16 recorded values was reported as 35 years because one value had been entered as 48 years. After correction, the average became 36 years. What should the recorded value have been?","64 years
+48 years
+32 years
+49 years","CORRECT
+WRONG_VALUE_REUSED
+TOTAL_CORRECTION_SIGN_REVERSED
+AVERAGE_CHANGE_NOT_SCALED","0","64 years","📌 Key rule: The full correction to one value equals the change in average multiplied by the number of observations.
+📝 Step-by-step solution: The total correction is the average shift multiplied by the count. $$\Delta T=(36\text{ years}-35\text{ years})\times16=16\text{ years},\quad V_{\text{correct}}=48+16=\mathbf{64\text{ years}}$$
+⚡ Exam speed shortcut: $$V_{\text{correct}}=48+(36-35)\times16=\mathbf{64\text{ years}}$$
+⚠️ Common traps and distractors: B (48 years) [WRONG_VALUE_REUSED]; C (32 years) [TOTAL_CORRECTION_SIGN_REVERSED]; D (49 years) [AVERAGE_CHANGE_NOT_SCALED]. Therefore, the required answer is 64 years.","cp005|findCorrectValueFromAverageShift|16|35/1|16/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-297","findCorrectValueFromAverageShift","Medium","Transport","ticketCollectionCorrection_findCorrectValueFromAverageShift_8","For 20 records, the reported and correct averages are ₹62000 and ₹60000. If ₹75000 was entered, find the correct value.","During verification of a numerical data set, the average of 20 recorded values was reported as ₹62,000 because one value had been entered as ₹75,000. After correction, the average became ₹60,000. What should the recorded value have been?","₹75,000
+₹1,15,000
+₹35,000
+₹73,000","WRONG_VALUE_REUSED
+TOTAL_CORRECTION_SIGN_REVERSED
+CORRECT
+AVERAGE_CHANGE_NOT_SCALED","2","₹35,000","📌 Key rule: The full correction to one value equals the change in average multiplied by the number of observations.
+📝 Step-by-step solution: The total correction is the average shift multiplied by the count. $$\Delta T=(\text{₹}60{,}000-\text{₹}62{,}000)\times20=-\text{₹}40{,}000,\quad V_{\text{correct}}=75{,}000-40{,}000=\mathbf{\text{₹}35{,}000}$$
+⚡ Exam speed shortcut: $$V_{\text{correct}}=75{,}000+(60{,}000-62{,}000)\times20=\mathbf{\text{₹}35{,}000}$$
+⚠️ Common traps and distractors: A (₹75,000) [WRONG_VALUE_REUSED]; B (₹1,15,000) [TOTAL_CORRECTION_SIGN_REVERSED]; D (₹73,000) [AVERAGE_CHANGE_NOT_SCALED]. Therefore, the required answer is ₹35,000.","cp005|findCorrectValueFromAverageShift|20|62000/1|-40000/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-298","findCorrectValueFromAverageShift","Medium","Classroom","examMarksCorrection_findCorrectValueFromAverageShift_9","Correcting one entry of 52 marks changes the average of 24 students from 38 marks to 40 marks. Find the corrected entry.","During the tabulation of examination marks, the average score of 24 students was reported as 38 marks because one student's score had been entered as 52 marks. After correction, the average became 40 marks. What should the recorded value have been?","100 marks
+52 marks
+4 marks
+54 marks","CORRECT
+WRONG_VALUE_REUSED
+TOTAL_CORRECTION_SIGN_REVERSED
+AVERAGE_CHANGE_NOT_SCALED","0","100 marks","📌 Key rule: The full correction to one value equals the change in average multiplied by the number of observations.
+📝 Step-by-step solution: The total correction is the average shift multiplied by the count. $$\Delta T=(40\text{ marks}-38\text{ marks})\times24=48\text{ marks},\quad V_{\text{correct}}=52+48=\mathbf{100\text{ marks}}$$
+⚡ Exam speed shortcut: $$V_{\text{correct}}=52+(40-38)\times24=\mathbf{100\text{ marks}}$$
+⚠️ Common traps and distractors: B (52 marks) [WRONG_VALUE_REUSED]; C (4 marks) [TOTAL_CORRECTION_SIGN_REVERSED]; D (54 marks) [AVERAGE_CHANGE_NOT_SCALED]. Therefore, the required answer is 100 marks.","cp005|findCorrectValueFromAverageShift|24|38/1|48/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-299","findIncorrectValueFromCorrection","Medium","Workplace","salaryRegisterCorrection_findIncorrectValueFromCorrection_1","The average monthly salary of 16 employees changed from ₹71000 to ₹70000 after one entry was corrected to ₹79000. What value had been entered wrongly?","During verification of a payroll register, the average monthly salary of 16 employees changed from ₹71,000 to ₹70,000 after one employee's monthly salary was corrected to ₹79,000. What value had been recorded incorrectly?","₹79,000
+₹63,000
+₹95,000
+₹80,000","CORRECT_VALUE_REUSED
+TOTAL_CORRECTION_DIRECTION_REVERSED
+CORRECT
+AVERAGE_CHANGE_NOT_SCALED","2","₹95,000","📌 Key rule: Work backwards from the correct value by removing the total effect of the average change.
+📝 Step-by-step solution: The total correction equals the average shift multiplied by the count. $$\Delta T=(\text{₹}70{,}000-\text{₹}71{,}000)\times16=-\text{₹}16{,}000,\quad V_{\text{wrong}}=79{,}000+16{,}000=\mathbf{\text{₹}95{,}000}$$
+⚡ Exam speed shortcut: $$V_{\text{wrong}}=79{,}000-(70{,}000-71{,}000)\times16=\mathbf{\text{₹}95{,}000}$$
+⚠️ Common traps and distractors: A (₹79,000) [CORRECT_VALUE_REUSED]; B (₹63,000) [TOTAL_CORRECTION_DIRECTION_REVERSED]; D (₹80,000) [AVERAGE_CHANGE_NOT_SCALED]. Therefore, the required answer is ₹95,000.","cp005|findIncorrectValueFromCorrection|16|71000/1|-16000/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-300","findIncorrectValueFromCorrection","Medium","Community","ageRegisterCorrection_findIncorrectValueFromCorrection_2","For 25 people, one entry was corrected to 61 years, changing the average from 27 years to 28 years. Find the wrong entry.","During verification of a survey register, the average age of 25 people changed from 27 years to 28 years after one person's age was corrected to 61 years. What value had been recorded incorrectly?","36 years
+61 years
+86 years
+60 years","CORRECT
+CORRECT_VALUE_REUSED
+TOTAL_CORRECTION_DIRECTION_REVERSED
+AVERAGE_CHANGE_NOT_SCALED","0","36 years","📌 Key rule: Work backwards from the correct value by removing the total effect of the average change.
+📝 Step-by-step solution: The total correction equals the average shift multiplied by the count. $$\Delta T=(28\text{ years}-27\text{ years})\times25=25\text{ years},\quad V_{\text{wrong}}=61-25=\mathbf{36\text{ years}}$$
+⚡ Exam speed shortcut: $$V_{\text{wrong}}=61-(28-27)\times25=\mathbf{36\text{ years}}$$
+⚠️ Common traps and distractors: B (61 years) [CORRECT_VALUE_REUSED]; C (86 years) [TOTAL_CORRECTION_DIRECTION_REVERSED]; D (60 years) [AVERAGE_CHANGE_NOT_SCALED]. Therefore, the required answer is 36 years.","cp005|findIncorrectValueFromCorrection|25|27/1|25/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-301","findIncorrectValueFromCorrection","Medium","Factory","factoryOutputCorrection_findIncorrectValueFromCorrection_3","One value should have been 138 units. Correcting it changed the average of 25 machines from 68 units to 70 units. Find the value used earlier.","During an audit of a factory production log, the average daily output of 25 machines changed from 68 units to 70 units after one machine's daily output was corrected to 138 units. What value had been recorded incorrectly?","138 units
+188 units
+88 units
+136 units","CORRECT_VALUE_REUSED
+TOTAL_CORRECTION_DIRECTION_REVERSED
+CORRECT
+AVERAGE_CHANGE_NOT_SCALED","2","88 units","📌 Key rule: Work backwards from the correct value by removing the total effect of the average change.
+📝 Step-by-step solution: The total correction equals the average shift multiplied by the count. $$\Delta T=(70\text{ units}-68\text{ units})\times25=50\text{ units},\quad V_{\text{wrong}}=138-50=\mathbf{88\text{ units}}$$
+⚡ Exam speed shortcut: $$V_{\text{wrong}}=138-(70-68)\times25=\mathbf{88\text{ units}}$$
+⚠️ Common traps and distractors: A (138 units) [CORRECT_VALUE_REUSED]; B (188 units) [TOTAL_CORRECTION_DIRECTION_REVERSED]; D (136 units) [AVERAGE_CHANGE_NOT_SCALED]. Therefore, the required answer is 88 units.","cp005|findIncorrectValueFromCorrection|25|68/1|50/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-302","findIncorrectValueFromCorrection","Medium","Commerce","shopSalesCorrection_findIncorrectValueFromCorrection_4","The average for 25 shops was ₹21000 and became ₹20000 after one entry was corrected to ₹10000. What was the wrong entry?","During verification of a sales register, the average daily sales of 25 shops changed from ₹21,000 to ₹20,000 after one shop's daily sales figure was corrected to ₹10,000. What value had been recorded incorrectly?","₹35,000
+₹10,000
+₹1,000
+₹11,000","CORRECT
+CORRECT_VALUE_REUSED
+TOTAL_CORRECTION_DIRECTION_REVERSED
+AVERAGE_CHANGE_NOT_SCALED","0","₹35,000","📌 Key rule: Work backwards from the correct value by removing the total effect of the average change.
+📝 Step-by-step solution: The total correction equals the average shift multiplied by the count. $$\Delta T=(\text{₹}20{,}000-\text{₹}21{,}000)\times25=-\text{₹}25{,}000,\quad V_{\text{wrong}}=10{,}000+25{,}000=\mathbf{\text{₹}35{,}000}$$
+⚡ Exam speed shortcut: $$V_{\text{wrong}}=10{,}000-(20{,}000-21{,}000)\times25=\mathbf{\text{₹}35{,}000}$$
+⚠️ Common traps and distractors: B (₹10,000) [CORRECT_VALUE_REUSED]; C (₹1,000) [TOTAL_CORRECTION_DIRECTION_REVERSED]; D (₹11,000) [AVERAGE_CHANGE_NOT_SCALED]. Therefore, the required answer is ₹35,000.","cp005|findIncorrectValueFromCorrection|25|21000/1|-25000/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-303","findIncorrectValueFromCorrection","Medium","Sports","inningsRunsCorrection_findIncorrectValueFromCorrection_5","Correcting one entry to 53.5 runs changed the average of 40 innings from 35.3 runs to 35.5 runs. Find the incorrect value.","During verification of a batter's score record, the batting average of 40 innings changed from 35.3 runs to 35.5 runs after the score in one innings was corrected to 53.5 runs. What value had been recorded incorrectly?","53.5 runs
+61.5 runs
+45.5 runs
+53.3 runs","CORRECT_VALUE_REUSED
+TOTAL_CORRECTION_DIRECTION_REVERSED
+CORRECT
+AVERAGE_CHANGE_NOT_SCALED","2","45.5 runs","📌 Key rule: Work backwards from the correct value by removing the total effect of the average change.
+📝 Step-by-step solution: The total correction equals the average shift multiplied by the count. $$\Delta T=(35.5\text{ runs}-35.3\text{ runs})\times40=8.0\text{ runs},\quad V_{\text{wrong}}=53.5-8.0=\mathbf{45.5\text{ runs}}$$
+⚡ Exam speed shortcut: $$V_{\text{wrong}}=53.5-(35.5-35.3)\times40=\mathbf{45.5\text{ runs}}$$
+⚠️ Common traps and distractors: A (53.5 runs) [CORRECT_VALUE_REUSED]; B (61.5 runs) [TOTAL_CORRECTION_DIRECTION_REVERSED]; D (53.3 runs) [AVERAGE_CHANGE_NOT_SCALED]. Therefore, the required answer is 45.5 runs.","cp005|findIncorrectValueFromCorrection|40|353/10|8/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-304","findIncorrectValueFromCorrection","Medium","Logistics","parcelWeightCorrection_findIncorrectValueFromCorrection_6","For 16 parcels, the correct average is 45 kg rather than 43 kg. One entry should be 87 kg. Find the value recorded wrongly.","During verification of a consignment register, the average weight of 16 parcels changed from 43 kg to 45 kg after one parcel's weight was corrected to 87 kg. What value had been recorded incorrectly?","55 kg
+87 kg
+119 kg
+85 kg","CORRECT
+CORRECT_VALUE_REUSED
+TOTAL_CORRECTION_DIRECTION_REVERSED
+AVERAGE_CHANGE_NOT_SCALED","0","55 kg","📌 Key rule: Work backwards from the correct value by removing the total effect of the average change.
+📝 Step-by-step solution: The total correction equals the average shift multiplied by the count. $$\Delta T=(45\text{ kg}-43\text{ kg})\times16=32\text{ kg},\quad V_{\text{wrong}}=87-32=\mathbf{55\text{ kg}}$$
+⚡ Exam speed shortcut: $$V_{\text{wrong}}=87-(45-43)\times16=\mathbf{55\text{ kg}}$$
+⚠️ Common traps and distractors: B (87 kg) [CORRECT_VALUE_REUSED]; C (119 kg) [TOTAL_CORRECTION_DIRECTION_REVERSED]; D (85 kg) [AVERAGE_CHANGE_NOT_SCALED]. Therefore, the required answer is 55 kg.","cp005|findIncorrectValueFromCorrection|16|43/1|32/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-305","findIncorrectValueFromCorrection","Medium","Administration","recordCountCorrection_findIncorrectValueFromCorrection_7","Correcting one value to 100 changes the average of 30 records from 59 to 60. What value was replaced?","During verification of a numerical data set, the average of 30 recorded values changed from 59 to 60 after one value was corrected to 100. What value had been recorded incorrectly?","100
+130
+70
+99","CORRECT_VALUE_REUSED
+TOTAL_CORRECTION_DIRECTION_REVERSED
+CORRECT
+AVERAGE_CHANGE_NOT_SCALED","2","70","📌 Key rule: Work backwards from the correct value by removing the total effect of the average change.
+📝 Step-by-step solution: The total correction equals the average shift multiplied by the count. $$\Delta T=(60-59)\times30=30,\quad V_{\text{wrong}}=100-30=\mathbf{70}$$
+⚡ Exam speed shortcut: $$V_{\text{wrong}}=100-(60-59)\times30=\mathbf{70}$$
+⚠️ Common traps and distractors: A (100) [CORRECT_VALUE_REUSED]; B (130) [TOTAL_CORRECTION_DIRECTION_REVERSED]; D (99) [AVERAGE_CHANGE_NOT_SCALED]. Therefore, the required answer is 70.","cp005|findIncorrectValueFromCorrection|30|59/1|30/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-306","findIncorrectValueFromCorrection","Medium","Agriculture","cropYieldCorrection_findIncorrectValueFromCorrection_8","Among 20 records, one entry should be 40 units. Correcting it changes the average from 51 units to 50 units. Find the old entry.","During verification of a numerical data set, the average of 20 recorded values changed from 51 units to 50 units after one value was corrected to 40 units. What value had been recorded incorrectly?","60 units
+40 units
+20 units
+41 units","CORRECT
+CORRECT_VALUE_REUSED
+TOTAL_CORRECTION_DIRECTION_REVERSED
+AVERAGE_CHANGE_NOT_SCALED","0","60 units","📌 Key rule: Work backwards from the correct value by removing the total effect of the average change.
+📝 Step-by-step solution: The total correction equals the average shift multiplied by the count. $$\Delta T=(50\text{ units}-51\text{ units})\times20=-20\text{ units},\quad V_{\text{wrong}}=40+20=\mathbf{60\text{ units}}$$
+⚡ Exam speed shortcut: $$V_{\text{wrong}}=40-(50-51)\times20=\mathbf{60\text{ units}}$$
+⚠️ Common traps and distractors: B (40 units) [CORRECT_VALUE_REUSED]; C (20 units) [TOTAL_CORRECTION_DIRECTION_REVERSED]; D (41 units) [AVERAGE_CHANGE_NOT_SCALED]. Therefore, the required answer is 60 units.","cp005|findIncorrectValueFromCorrection|20|51/1|-20/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-307","findIncorrectValueFromCorrection","Medium","Logistics","warehouseStockCorrection_findIncorrectValueFromCorrection_9","The average of 24 records changes from 44 kg to 45 kg when one entry is corrected to 79 kg. Find the value used before correction.","During verification of a numerical data set, the average of 24 recorded values changed from 44 kg to 45 kg after one value was corrected to 79 kg. What value had been recorded incorrectly?","79 kg
+103 kg
+55 kg
+78 kg","CORRECT_VALUE_REUSED
+TOTAL_CORRECTION_DIRECTION_REVERSED
+CORRECT
+AVERAGE_CHANGE_NOT_SCALED","2","55 kg","📌 Key rule: Work backwards from the correct value by removing the total effect of the average change.
+📝 Step-by-step solution: The total correction equals the average shift multiplied by the count. $$\Delta T=(45\text{ kg}-44\text{ kg})\times24=24\text{ kg},\quad V_{\text{wrong}}=79-24=\mathbf{55\text{ kg}}$$
+⚡ Exam speed shortcut: $$V_{\text{wrong}}=79-(45-44)\times24=\mathbf{55\text{ kg}}$$
+⚠️ Common traps and distractors: A (79 kg) [CORRECT_VALUE_REUSED]; B (103 kg) [TOTAL_CORRECTION_DIRECTION_REVERSED]; D (78 kg) [AVERAGE_CHANGE_NOT_SCALED]. Therefore, the required answer is 55 kg.","cp005|findIncorrectValueFromCorrection|24|44/1|24/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-308","findEntryDifferenceFromAverageCorrection","Easy","Healthcare","hospitalAgeCorrection_findEntryDifferenceFromAverageCorrection_1","Correcting one entry changed the average of 8 records from 23 years to 24 years. By how much do the wrong and correct entries differ?","During verification of a numerical data set, correcting one value changed the average of 8 recorded values from 23 years to 24 years. By how much did the incorrect and correct values differ?","8 years
+1 year
+7 years
+9 years","CORRECT
+AVERAGE_CHANGE_NOT_SCALED
+COUNT_MINUS_ONE_USED
+COUNT_PLUS_ONE_USED","0","8 years","📌 Key rule: The difference between the correct and incorrect values equals the absolute change in average multiplied by the count.
+📝 Step-by-step solution: The recording error alone caused the average shift. $$|V_{\text{correct}}-V_{\text{wrong}}|=1\text{ year}\times8=\mathbf{8\text{ years}}$$
+⚡ Exam speed shortcut: $$|24-23|\times8=\mathbf{8\text{ years}}$$
+⚠️ Common traps and distractors: B (1 year) [AVERAGE_CHANGE_NOT_SCALED]; C (7 years) [COUNT_MINUS_ONE_USED]; D (9 years) [COUNT_PLUS_ONE_USED]. Therefore, the required answer is 8 years.","cp005|findEntryDifferenceFromAverageCorrection|8|23/1|8/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-309","findEntryDifferenceFromAverageCorrection","Easy","Transport","ticketCollectionCorrection_findEntryDifferenceFromAverageCorrection_2","The average of 8 records changed by ₹2000 after one value was corrected. Find the difference between the wrong and correct entries.","During verification of a numerical data set, correcting one value changed the average of 8 recorded values from ₹18,000 to ₹20,000. By how much did the incorrect and correct values differ?","₹2,000
+₹14,000
+₹16,000
+₹18,000","AVERAGE_CHANGE_NOT_SCALED
+COUNT_MINUS_ONE_USED
+CORRECT
+COUNT_PLUS_ONE_USED","2","₹16,000","📌 Key rule: The difference between the correct and incorrect values equals the absolute change in average multiplied by the count.
+📝 Step-by-step solution: The recording error alone caused the average shift. $$|V_{\text{correct}}-V_{\text{wrong}}|=\text{₹}2{,}000\times8=\mathbf{\text{₹}16{,}000}$$
+⚡ Exam speed shortcut: $$|20{,}000-18{,}000|\times8=\mathbf{\text{₹}16{,}000}$$
+⚠️ Common traps and distractors: A (₹2,000) [AVERAGE_CHANGE_NOT_SCALED]; B (₹14,000) [COUNT_MINUS_ONE_USED]; D (₹18,000) [COUNT_PLUS_ONE_USED]. Therefore, the required answer is ₹16,000.","cp005|findEntryDifferenceFromAverageCorrection|8|18000/1|16000/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-310","findEntryDifferenceFromAverageCorrection","Easy","Classroom","examMarksCorrection_findEntryDifferenceFromAverageCorrection_3","A single correction changed the average from 52 marks to 50 marks for 8 students. Find the difference between the two entries.","During the tabulation of examination marks, correcting one student's score changed the average score of 8 students from 52 marks to 50 marks. By how much did the incorrect and correct values differ?","2 marks
+14 marks
+16 marks
+18 marks","AVERAGE_CHANGE_NOT_SCALED
+COUNT_MINUS_ONE_USED
+CORRECT
+COUNT_PLUS_ONE_USED","2","16 marks","📌 Key rule: The difference between the correct and incorrect values equals the absolute change in average multiplied by the count.
+📝 Step-by-step solution: The recording error alone caused the average shift. $$|V_{\text{correct}}-V_{\text{wrong}}|=2\text{ marks}\times8=\mathbf{16\text{ marks}}$$
+⚡ Exam speed shortcut: $$|50-52|\times8=\mathbf{16\text{ marks}}$$
+⚠️ Common traps and distractors: A (2 marks) [AVERAGE_CHANGE_NOT_SCALED]; B (14 marks) [COUNT_MINUS_ONE_USED]; D (18 marks) [COUNT_PLUS_ONE_USED]. Therefore, the required answer is 16 marks.","cp005|findEntryDifferenceFromAverageCorrection|8|52/1|-16/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-311","findEntryDifferenceFromAverageCorrection","Easy","Sports","inningsRunsCorrection_findEntryDifferenceFromAverageCorrection_4","For 15 innings, one correction changed the average from 36 runs to 35 runs. By how much did the corrected value differ from the wrong value?","During verification of a batter's score record, correcting the score in one innings changed the batting average of 15 innings from 36 runs to 35 runs. By how much did the incorrect and correct values differ?","15 runs
+1 run
+14 runs
+16 runs","CORRECT
+AVERAGE_CHANGE_NOT_SCALED
+COUNT_MINUS_ONE_USED
+COUNT_PLUS_ONE_USED","0","15 runs","📌 Key rule: The difference between the correct and incorrect values equals the absolute change in average multiplied by the count.
+📝 Step-by-step solution: The recording error alone caused the average shift. $$|V_{\text{correct}}-V_{\text{wrong}}|=1\text{ run}\times15=\mathbf{15\text{ runs}}$$
+⚡ Exam speed shortcut: $$|35-36|\times15=\mathbf{15\text{ runs}}$$
+⚠️ Common traps and distractors: B (1 run) [AVERAGE_CHANGE_NOT_SCALED]; C (14 runs) [COUNT_MINUS_ONE_USED]; D (16 runs) [COUNT_PLUS_ONE_USED]. Therefore, the required answer is 15 runs.","cp005|findEntryDifferenceFromAverageCorrection|15|36/1|-15/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-312","findEntryDifferenceFromAverageCorrection","Easy","Community","ageRegisterCorrection_findEntryDifferenceFromAverageCorrection_5","One wrong entry changed the average of 30 people by 0.5 years. Find the difference between the wrong and correct values.","During verification of a survey register, correcting one person's age changed the average age of 30 people from 32.3 years to 32.8 years. By how much did the incorrect and correct values differ?","1.0 year
+14.5 years
+15.0 years
+15.5 years","AVERAGE_CHANGE_NOT_SCALED
+COUNT_MINUS_ONE_USED
+CORRECT
+COUNT_PLUS_ONE_USED","2","15.0 years","📌 Key rule: The difference between the correct and incorrect values equals the absolute change in average multiplied by the count.
+📝 Step-by-step solution: The recording error alone caused the average shift. $$|V_{\text{correct}}-V_{\text{wrong}}|=0.5\text{ years}\times30=\mathbf{15.0\text{ years}}$$
+⚡ Exam speed shortcut: $$|32.8-32.3|\times30=\mathbf{15.0\text{ years}}$$
+⚠️ Common traps and distractors: A (1.0 year) [AVERAGE_CHANGE_NOT_SCALED]; B (14.5 years) [COUNT_MINUS_ONE_USED]; D (15.5 years) [COUNT_PLUS_ONE_USED]. Therefore, the required answer is 15.0 years.","cp005|findEntryDifferenceFromAverageCorrection|30|323/10|15/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-313","findEntryDifferenceFromAverageCorrection","Easy","Factory","factoryOutputCorrection_findEntryDifferenceFromAverageCorrection_6","The reported and corrected averages for 10 machines are 31 units and 30 units. Find the error in the single entry.","During an audit of a factory production log, correcting one machine's daily output changed the average daily output of 10 machines from 31 units to 30 units. By how much did the incorrect and correct values differ?","10 units
+1 unit
+9 units
+11 units","CORRECT
+AVERAGE_CHANGE_NOT_SCALED
+COUNT_MINUS_ONE_USED
+COUNT_PLUS_ONE_USED","0","10 units","📌 Key rule: The difference between the correct and incorrect values equals the absolute change in average multiplied by the count.
+📝 Step-by-step solution: The recording error alone caused the average shift. $$|V_{\text{correct}}-V_{\text{wrong}}|=1\text{ unit}\times10=\mathbf{10\text{ units}}$$
+⚡ Exam speed shortcut: $$|30-31|\times10=\mathbf{10\text{ units}}$$
+⚠️ Common traps and distractors: B (1 unit) [AVERAGE_CHANGE_NOT_SCALED]; C (9 units) [COUNT_MINUS_ONE_USED]; D (11 units) [COUNT_PLUS_ONE_USED]. Therefore, the required answer is 10 units.","cp005|findEntryDifferenceFromAverageCorrection|10|31/1|-10/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-314","findAverageChangeFromEntryCorrection","Easy","Commerce","shopSalesCorrection_findAverageChangeFromEntryCorrection_1","Among 20 shops, one value was ₹90000 instead of ₹110000. By how much does the average change after correction?","During verification of a sales register, for 20 shops, one shop's daily sales figure was recorded as ₹90,000 instead of ₹1,10,000. By how much does correcting this value change the average daily sales?","₹20,000
+₹2,000
+₹1,000
+₹3,000","TOTAL_DIFFERENCE_NOT_DIVIDED
+HALF_COUNT_USED
+CORRECT
+ONE_THIRD_COUNT_USED","2","₹1,000","📌 Key rule: The change in average equals the absolute correction to the value divided by the full count.
+📝 Step-by-step solution: The two recorded values differ by \text{₹}20{,}000. $$|\Delta A|=\frac{\text{₹}20{,}000}{20}=\mathbf{\text{₹}1{,}000}$$
+⚡ Exam speed shortcut: $$|\Delta A|=\frac{|1{,}10{,}000-90{,}000|}{20}=\mathbf{\text{₹}1{,}000}$$
+⚠️ Common traps and distractors: A (₹20,000) [TOTAL_DIFFERENCE_NOT_DIVIDED]; B (₹2,000) [HALF_COUNT_USED]; D (₹3,000) [ONE_THIRD_COUNT_USED]. Therefore, the required answer is ₹1,000.","cp005|findAverageChangeFromEntryCorrection|20|69000/1|20000/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-315","findAverageChangeFromEntryCorrection","Easy","Sports","inningsRunsCorrection_findAverageChangeFromEntryCorrection_2","A value of 43 runs is replaced by 19 runs in a set of 8 innings. Find the change in the average.","During verification of a batter's score record, for 8 innings, the score in one innings was recorded as 43 runs instead of 19 runs. By how much does correcting this value change the batting average?","3 runs
+24 runs
+6 runs
+9 runs","CORRECT
+TOTAL_DIFFERENCE_NOT_DIVIDED
+HALF_COUNT_USED
+ONE_THIRD_COUNT_USED","0","3 runs","📌 Key rule: The change in average equals the absolute correction to the value divided by the full count.
+📝 Step-by-step solution: The two recorded values differ by 24\text{ runs}. $$|\Delta A|=\frac{24\text{ runs}}{8}=\mathbf{3\text{ runs}}$$
+⚡ Exam speed shortcut: $$|\Delta A|=\frac{|19-43|}{8}=\mathbf{3\text{ runs}}$$
+⚠️ Common traps and distractors: B (24 runs) [TOTAL_DIFFERENCE_NOT_DIVIDED]; C (6 runs) [HALF_COUNT_USED]; D (9 runs) [ONE_THIRD_COUNT_USED]. Therefore, the required answer is 3 runs.","cp005|findAverageChangeFromEntryCorrection|8|38/1|-24/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-316","findAverageChangeFromEntryCorrection","Easy","Logistics","parcelWeightCorrection_findAverageChangeFromEntryCorrection_3","Correcting one entry changes the total by 4.0 kg for 10 parcels. How much does the average change?","During verification of a consignment register, for 10 parcels, one parcel's weight was recorded as 50.2 kg instead of 54.2 kg. By how much does correcting this value change the average weight?","4.0 kg
+1.0 kg
+0.4 kg
+1.2 kg","TOTAL_DIFFERENCE_NOT_DIVIDED
+HALF_COUNT_USED
+CORRECT
+ONE_THIRD_COUNT_USED","2","0.4 kg","📌 Key rule: The change in average equals the absolute correction to the value divided by the full count.
+📝 Step-by-step solution: The two recorded values differ by 4.0\text{ kg}. $$|\Delta A|=\frac{4.0\text{ kg}}{10}=\mathbf{0.4\text{ kg}}$$
+⚡ Exam speed shortcut: $$|\Delta A|=\frac{|54.2-50.2|}{10}=\mathbf{0.4\text{ kg}}$$
+⚠️ Common traps and distractors: A (4.0 kg) [TOTAL_DIFFERENCE_NOT_DIVIDED]; B (1.0 kg) [HALF_COUNT_USED]; D (1.2 kg) [ONE_THIRD_COUNT_USED]. Therefore, the required answer is 0.4 kg.","cp005|findAverageChangeFromEntryCorrection|10|174/5|4/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-317","findAverageChangeFromEntryCorrection","Easy","Administration","recordCountCorrection_findAverageChangeFromEntryCorrection_4","For 20 machines, one entry is corrected from 45 units to 5 units. Find the change in the average.","During verification of a numerical data set, for 20 recorded values, one value was recorded as 45 instead of 5. By how much does correcting this value change the average?","2
+40
+4
+6","CORRECT
+TOTAL_DIFFERENCE_NOT_DIVIDED
+HALF_COUNT_USED
+ONE_THIRD_COUNT_USED","0","2","📌 Key rule: The change in average equals the absolute correction to the value divided by the full count.
+📝 Step-by-step solution: The two recorded values differ by 40. $$|\Delta A|=\frac{40}{20}=\mathbf{2}$$
+⚡ Exam speed shortcut: $$|\Delta A|=\frac{|5-45|}{20}=\mathbf{2}$$
+⚠️ Common traps and distractors: B (40) [TOTAL_DIFFERENCE_NOT_DIVIDED]; C (4) [HALF_COUNT_USED]; D (6) [ONE_THIRD_COUNT_USED]. Therefore, the required answer is 2.","cp005|findAverageChangeFromEntryCorrection|20|32/1|-40/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-318","findAverageChangeFromEntryCorrection","Easy","Agriculture","cropYieldCorrection_findAverageChangeFromEntryCorrection_5","One entry among 20 records changes from 32.4 units to 48.4 units. Find the change in the average.","During verification of a numerical data set, for 20 recorded values, one value was recorded as 32.4 units instead of 48.4 units. By how much does correcting this value change the average?","16.0 units
+1.6 units
+0.8 units
+2.4 units","TOTAL_DIFFERENCE_NOT_DIVIDED
+HALF_COUNT_USED
+CORRECT
+ONE_THIRD_COUNT_USED","2","0.8 units","📌 Key rule: The change in average equals the absolute correction to the value divided by the full count.
+📝 Step-by-step solution: The two recorded values differ by 16.0\text{ units}. $$|\Delta A|=\frac{16.0\text{ units}}{20}=\mathbf{0.8\text{ units}}$$
+⚡ Exam speed shortcut: $$|\Delta A|=\frac{|48.4-32.4|}{20}=\mathbf{0.8\text{ units}}$$
+⚠️ Common traps and distractors: A (16.0 units) [TOTAL_DIFFERENCE_NOT_DIVIDED]; B (1.6 units) [HALF_COUNT_USED]; D (2.4 units) [ONE_THIRD_COUNT_USED]. Therefore, the required answer is 0.8 units.","cp005|findAverageChangeFromEntryCorrection|20|98/5|16/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-319","findNumberOfItemsFromTotalCorrection","Medium","Logistics","warehouseStockCorrection_findNumberOfItemsFromTotalCorrection_1","One entry was 43 kg instead of 73 kg, changing the average by 1 kg. How many records were included?","During verification of a numerical data set, one value was corrected from 43 kg to 73 kg, causing the average to change by 1 kg. How many values were included in the calculation?","30 values
+29 values
+31 values
+60 values","CORRECT
+COUNT_MINUS_ONE
+COUNT_PLUS_ONE
+DOUBLE_COUNT_ERROR","0","30 values","📌 Key rule: The number of observations equals the total correction divided by the resulting change in average.
+📝 Step-by-step solution: The full recording error is 30\text{ kg}, and it changes the average by 1\text{ kg}. $$N=\frac{30\text{ kg}}{1\text{ kg}}=\mathbf{30\text{ values}}$$
+⚡ Exam speed shortcut: $$N=\frac{|73-43|}{1}=\mathbf{30\text{ values}}$$
+⚠️ Common traps and distractors: B (29 values) [COUNT_MINUS_ONE]; C (31 values) [COUNT_PLUS_ONE]; D (60 values) [DOUBLE_COUNT_ERROR]. Therefore, the required answer is 30 values.","cp005|findNumberOfItemsFromTotalCorrection|30|34/1|30/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-320","findNumberOfItemsFromTotalCorrection","Medium","Healthcare","hospitalAgeCorrection_findNumberOfItemsFromTotalCorrection_2","Correcting 46 years to 22 years changed the average by 1 year. Find the number of records.","During verification of a numerical data set, one value was corrected from 46 years to 22 years, causing the average to change by 1 year. How many values were included in the calculation?","24 values
+23 values
+25 values
+48 values","CORRECT
+COUNT_MINUS_ONE
+COUNT_PLUS_ONE
+DOUBLE_COUNT_ERROR","0","24 values","📌 Key rule: The number of observations equals the total correction divided by the resulting change in average.
+📝 Step-by-step solution: The full recording error is 24\text{ years}, and it changes the average by 1\text{ year}. $$N=\frac{24\text{ years}}{1\text{ year}}=\mathbf{24\text{ values}}$$
+⚡ Exam speed shortcut: $$N=\frac{|22-46|}{1}=\mathbf{24\text{ values}}$$
+⚠️ Common traps and distractors: B (23 values) [COUNT_MINUS_ONE]; C (25 values) [COUNT_PLUS_ONE]; D (48 values) [DOUBLE_COUNT_ERROR]. Therefore, the required answer is 24 values.","cp005|findNumberOfItemsFromTotalCorrection|24|37/1|-24/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-321","findNumberOfItemsFromTotalCorrection","Medium","Transport","ticketCollectionCorrection_findNumberOfItemsFromTotalCorrection_3","The correction changes the total by ₹60000 and the average by ₹3000. How many records are in the group?","During verification of a numerical data set, one value was corrected from ₹70,000 to ₹10,000, causing the average to change by ₹3,000. How many values were included in the calculation?","19 values
+21 values
+20 values
+40 values","COUNT_MINUS_ONE
+COUNT_PLUS_ONE
+CORRECT
+DOUBLE_COUNT_ERROR","2","20 values","📌 Key rule: The number of observations equals the total correction divided by the resulting change in average.
+📝 Step-by-step solution: The full recording error is \text{₹}60{,}000, and it changes the average by \text{₹}3{,}000. $$N=\frac{\text{₹}60{,}000}{\text{₹}3{,}000}=\mathbf{20\text{ values}}$$
+⚡ Exam speed shortcut: $$N=\frac{|10{,}000-70{,}000|}{3{,}000}=\mathbf{20\text{ values}}$$
+⚠️ Common traps and distractors: A (19 values) [COUNT_MINUS_ONE]; B (21 values) [COUNT_PLUS_ONE]; D (40 values) [DOUBLE_COUNT_ERROR]. Therefore, the required answer is 20 values.","cp005|findNumberOfItemsFromTotalCorrection|20|33000/1|-60000/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-322","findNumberOfItemsFromTotalCorrection","Medium","Classroom","examMarksCorrection_findNumberOfItemsFromTotalCorrection_4","A value changes from 43 marks to 75 marks, shifting the average by 2 marks. Find the number of students.","During the tabulation of examination marks, one student's score was corrected from 43 marks to 75 marks, causing the average score to change by 2 marks. How many students were included in the calculation?","16 students
+15 students
+17 students
+32 students","CORRECT
+COUNT_MINUS_ONE
+COUNT_PLUS_ONE
+DOUBLE_COUNT_ERROR","0","16 students","📌 Key rule: The number of observations equals the total correction divided by the resulting change in average.
+📝 Step-by-step solution: The full recording error is 32\text{ marks}, and it changes the average by 2\text{ marks}. $$N=\frac{32\text{ marks}}{2\text{ marks}}=\mathbf{16\text{ students}}$$
+⚡ Exam speed shortcut: $$N=\frac{|75-43|}{2}=\mathbf{16\text{ students}}$$
+⚠️ Common traps and distractors: B (15 students) [COUNT_MINUS_ONE]; C (17 students) [COUNT_PLUS_ONE]; D (32 students) [DOUBLE_COUNT_ERROR]. Therefore, the required answer is 16 students.","cp005|findNumberOfItemsFromTotalCorrection|16|33/1|32/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-323","findNumberOfItemsFromTotalCorrection","Medium","Workplace","salaryRegisterCorrection_findNumberOfItemsFromTotalCorrection_5","The wrong and correct entries differ by ₹75000. If the average changes by ₹3000, find the number of employees.","During verification of a payroll register, one employee's monthly salary was corrected from ₹85,000 to ₹10,000, causing the average monthly salary to change by ₹3,000. How many employees were included in the calculation?","24 employees
+26 employees
+25 employees
+50 employees","COUNT_MINUS_ONE
+COUNT_PLUS_ONE
+CORRECT
+DOUBLE_COUNT_ERROR","2","25 employees","📌 Key rule: The number of observations equals the total correction divided by the resulting change in average.
+📝 Step-by-step solution: The full recording error is \text{₹}75{,}000, and it changes the average by \text{₹}3{,}000. $$N=\frac{\text{₹}75{,}000}{\text{₹}3{,}000}=\mathbf{25\text{ employees}}$$
+⚡ Exam speed shortcut: $$N=\frac{|10{,}000-85{,}000|}{3{,}000}=\mathbf{25\text{ employees}}$$
+⚠️ Common traps and distractors: A (24 employees) [COUNT_MINUS_ONE]; B (26 employees) [COUNT_PLUS_ONE]; D (50 employees) [DOUBLE_COUNT_ERROR]. Therefore, the required answer is 25 employees.","cp005|findNumberOfItemsFromTotalCorrection|25|53000/1|-75000/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-324","findNumberOfItemsFromTotalCorrection","Medium","Community","ageRegisterCorrection_findNumberOfItemsFromTotalCorrection_6","Replacing 54 years with 79 years changes the average by 1 year. How many people were included?","During verification of a survey register, one person's age was corrected from 54 years to 79 years, causing the average age to change by 1 year. How many people were included in the calculation?","25 people
+24 people
+26 people
+50 people","CORRECT
+COUNT_MINUS_ONE
+COUNT_PLUS_ONE
+DOUBLE_COUNT_ERROR","0","25 people","📌 Key rule: The number of observations equals the total correction divided by the resulting change in average.
+📝 Step-by-step solution: The full recording error is 25\text{ years}, and it changes the average by 1\text{ year}. $$N=\frac{25\text{ years}}{1\text{ year}}=\mathbf{25\text{ people}}$$
+⚡ Exam speed shortcut: $$N=\frac{|79-54|}{1}=\mathbf{25\text{ people}}$$
+⚠️ Common traps and distractors: B (24 people) [COUNT_MINUS_ONE]; C (26 people) [COUNT_PLUS_ONE]; D (50 people) [DOUBLE_COUNT_ERROR]. Therefore, the required answer is 25 people.","cp005|findNumberOfItemsFromTotalCorrection|25|35/1|25/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-325","findCorrectedAverageFromMultipleMistakes","Hard","Factory","factoryOutputCorrection_findCorrectedAverageFromMultipleMistakes_1","For 25 machines, the reported average output is 37 units. Values 52 and 64 should be 89 and 102. Find the correct average.","During an audit of a factory production log, the average daily output of 25 machines was reported as 37 units. Two daily output figures had been recorded as 52 units and 64 units instead of 89 units and 102 units, respectively. What is the correct average daily output?","37 units
+34 units
+40 units
+43 units","ALL_CORRECTIONS_IGNORED
+NET_CORRECTION_SIGN_REVERSED
+CORRECT
+NET_CORRECTION_APPLIED_TWICE","2","40 units","📌 Key rule: Add all signed value corrections first, divide the net correction by the count and apply it to the reported average.
+📝 Step-by-step solution: The two signed corrections are 37\text{ units} and 38\text{ units}, giving a net correction of 75\text{ units}. $$\Delta A=\frac{75\text{ units}}{25}=3\text{ units},\quad A_{\text{correct}}=37+3=\mathbf{40\text{ units}}$$
+⚡ Exam speed shortcut: $$(89-52)+(102-64)=75,\quad 37+\frac{75}{25}=\mathbf{40\text{ units}}$$
+⚠️ Common traps and distractors: A (37 units) [ALL_CORRECTIONS_IGNORED]; B (34 units) [NET_CORRECTION_SIGN_REVERSED]; D (43 units) [NET_CORRECTION_APPLIED_TWICE]. Therefore, the required answer is 40 units.","cp005|findCorrectedAverageFromMultipleMistakes|25|37/1|75/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-326","findCorrectedAverageFromMultipleMistakes","Hard","Commerce","shopSalesCorrection_findCorrectedAverageFromMultipleMistakes_2","Among 50 shops, ₹90000 and ₹110000 were used instead of ₹165000 and ₹185000. The reported average is ₹67000. Find the correct average.","During verification of a sales register, the average daily sales of 50 shops was reported as ₹67,000. Two daily sales figures had been recorded as ₹90,000 and ₹1,10,000 instead of ₹1,65,000 and ₹1,85,000, respectively. What is the correct average daily sales?","₹70,000
+₹67,000
+₹64,000
+₹73,000","CORRECT
+ALL_CORRECTIONS_IGNORED
+NET_CORRECTION_SIGN_REVERSED
+NET_CORRECTION_APPLIED_TWICE","0","₹70,000","📌 Key rule: Add all signed value corrections first, divide the net correction by the count and apply it to the reported average.
+📝 Step-by-step solution: The two signed corrections are \text{₹}75{,}000 and \text{₹}75{,}000, giving a net correction of \text{₹}1{,}50{,}000. $$\Delta A=\frac{\text{₹}1{,}50{,}000}{50}=\text{₹}3{,}000,\quad A_{\text{correct}}=67{,}000+3{,}000=\mathbf{\text{₹}70{,}000}$$
+⚡ Exam speed shortcut: $$(1{,}65{,}000-90{,}000)+(1{,}85{,}000-1{,}10{,}000)=1{,}50{,}000,\quad 67{,}000+\frac{1{,}50{,}000}{50}=\mathbf{\text{₹}70{,}000}$$
+⚠️ Common traps and distractors: B (₹67,000) [ALL_CORRECTIONS_IGNORED]; C (₹64,000) [NET_CORRECTION_SIGN_REVERSED]; D (₹73,000) [NET_CORRECTION_APPLIED_TWICE]. Therefore, the required answer is ₹70,000.","cp005|findCorrectedAverageFromMultipleMistakes|50|67000/1|150000/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-327","findCorrectedAverageFromMultipleMistakes","Hard","Sports","inningsRunsCorrection_findCorrectedAverageFromMultipleMistakes_3","The average of 36 innings was reported as 52 runs. Correct 60 runs to 24 runs and 70 runs to 34 runs. Find the revised average.","During verification of a batter's score record, the batting average of 36 innings was reported as 52 runs. Two innings scores had been recorded as 60 runs and 70 runs instead of 24 runs and 34 runs, respectively. What is the correct batting average?","52 runs
+54 runs
+50 runs
+48 runs","ALL_CORRECTIONS_IGNORED
+NET_CORRECTION_SIGN_REVERSED
+CORRECT
+NET_CORRECTION_APPLIED_TWICE","2","50 runs","📌 Key rule: Add all signed value corrections first, divide the net correction by the count and apply it to the reported average.
+📝 Step-by-step solution: The two signed corrections are -36\text{ runs} and -36\text{ runs}, giving a net correction of -72\text{ runs}. $$\Delta A=\frac{-72\text{ runs}}{36}=-2\text{ runs},\quad A_{\text{correct}}=52-2=\mathbf{50\text{ runs}}$$
+⚡ Exam speed shortcut: $$(24-60)+(34-70)=-72,\quad 52+\frac{-72}{36}=\mathbf{50\text{ runs}}$$
+⚠️ Common traps and distractors: A (52 runs) [ALL_CORRECTIONS_IGNORED]; B (54 runs) [NET_CORRECTION_SIGN_REVERSED]; D (48 runs) [NET_CORRECTION_APPLIED_TWICE]. Therefore, the required answer is 50 runs.","cp005|findCorrectedAverageFromMultipleMistakes|36|52/1|-72/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-328","findCorrectedAverageFromMultipleMistakes","Hard","Logistics","parcelWeightCorrection_findCorrectedAverageFromMultipleMistakes_4","A list of 25 parcels averages 47 kg. Correct 57 kg to 32 kg and 69 kg to 44 kg. Find the correct average.","During verification of a consignment register, the average weight of 25 parcels was reported as 47 kg. Two parcel weights had been recorded as 57 kg and 69 kg instead of 32 kg and 44 kg, respectively. What is the correct average weight?","45 kg
+47 kg
+49 kg
+43 kg","CORRECT
+ALL_CORRECTIONS_IGNORED
+NET_CORRECTION_SIGN_REVERSED
+NET_CORRECTION_APPLIED_TWICE","0","45 kg","📌 Key rule: Add all signed value corrections first, divide the net correction by the count and apply it to the reported average.
+📝 Step-by-step solution: The two signed corrections are -25\text{ kg} and -25\text{ kg}, giving a net correction of -50\text{ kg}. $$\Delta A=\frac{-50\text{ kg}}{25}=-2\text{ kg},\quad A_{\text{correct}}=47-2=\mathbf{45\text{ kg}}$$
+⚡ Exam speed shortcut: $$(32-57)+(44-69)=-50,\quad 47+\frac{-50}{25}=\mathbf{45\text{ kg}}$$
+⚠️ Common traps and distractors: B (47 kg) [ALL_CORRECTIONS_IGNORED]; C (49 kg) [NET_CORRECTION_SIGN_REVERSED]; D (43 kg) [NET_CORRECTION_APPLIED_TWICE]. Therefore, the required answer is 45 kg.","cp005|findCorrectedAverageFromMultipleMistakes|25|47/1|-50/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"
+"AVG-QL-329","findCorrectedAverageFromMultipleMistakes","Hard","Administration","recordCountCorrection_findCorrectedAverageFromMultipleMistakes_5","For 40 records, the reported average is 51.3. After correcting 68.5 to 52.5 and 86.5 to 70.5, find the new average.","During verification of a numerical data set, the average of 40 recorded values was reported as 51.3. Two values had been recorded as 68.5 and 86.5 instead of 52.5 and 70.5, respectively. What is the correct average?","51.3
+52.1
+50.5
+49.7","ALL_CORRECTIONS_IGNORED
+NET_CORRECTION_SIGN_REVERSED
+CORRECT
+NET_CORRECTION_APPLIED_TWICE","2","50.5","📌 Key rule: Add all signed value corrections first, divide the net correction by the count and apply it to the reported average.
+📝 Step-by-step solution: The two signed corrections are -16.0 and -16.0, giving a net correction of -32.0. $$\Delta A=\frac{-32.0}{40}=-0.8,\quad A_{\text{correct}}=51.3-0.8=\mathbf{50.5}$$
+⚡ Exam speed shortcut: $$(52.5-68.5)+(70.5-86.5)=-32.0,\quad 51.3+\frac{-32.0}{40}=\mathbf{50.5}$$
+⚠️ Common traps and distractors: A (51.3) [ALL_CORRECTIONS_IGNORED]; B (52.1) [NET_CORRECTION_SIGN_REVERSED]; D (49.7) [NET_CORRECTION_APPLIED_TWICE]. Therefore, the required answer is 50.5.","cp005|findCorrectedAverageFromMultipleMistakes|40|513/10|-32/1","PASS","AVG-001-EN-v2","AVG-CP-005 adversarial review remediation v1"

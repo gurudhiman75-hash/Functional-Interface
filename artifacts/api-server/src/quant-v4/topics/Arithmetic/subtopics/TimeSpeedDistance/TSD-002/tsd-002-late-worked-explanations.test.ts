@@ -10,7 +10,7 @@ for (const cp of ["TSD-CP-010", "TSD-CP-011", "TSD-CP-012"]) {
       const lines = String(q.explanation).split(/\n\n/u);
       assert.equal(new Set(lines).size, lines.length, `repeated line ${q.qlId}`);
       if (language !== "en") assert.ok(!/[A-Za-z]{2,}/u.test(lines.join(" ").replace(/\b(?:km\/h|m\/s|km)\b/gu, "")), `English leak ${q.qlId} ${language}: ${lines.join(" | ")}`);
-      if (lines.some((l) => /\d\s*[÷×−+]\s*\d/u.test(l))) worked++;
+      if (lines.some((l) => /\d\s*[÷×−+]\s*[\d(]|\d\)\s*[÷×−+]/u.test(l))) worked++;
     }
   }
   log(cp, "worked", worked, "of", total);

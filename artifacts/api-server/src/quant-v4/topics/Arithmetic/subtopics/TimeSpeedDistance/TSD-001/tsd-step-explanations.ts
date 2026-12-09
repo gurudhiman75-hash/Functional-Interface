@@ -504,6 +504,117 @@ BUILDERS.findMeetingWithStaggeredStarts = (x, l, t) => {
 };
 void eq; void sq;
 
+
+// ---- additional kinds: same-direction first meeting, meeting-point ratio, repeated shuttle meetings, three runners ----
+BUILDERS.findCircularFirstMeetingTimeSameDirection = first("e");
+
+BUILDERS.findSpeedRatioFromMeetingPoint = (x, l, t) => {
+  const dA = parse(x.distanceA), dB = parse(x.distanceB);
+  const r = div(dA, dB);
+  return {
+    answer: `${r.n}:${r.d}`,
+    lines: [
+      t("Both vehicles travel for exactly the same time before meeting, so at a fixed time speed is directly proportional to distance.",
+        "दोनों वाहन मिलने तक ठीक समान समय चलते हैं, इसलिए समान समय में गति दूरी के समानुपाती होती है।",
+        "ਦੋਵੇਂ ਵਾਹਨ ਮਿਲਣ ਤੱਕ ਬਿਲਕੁਲ ਇੱਕੋ ਸਮਾਂ ਚੱਲਦੇ ਹਨ, ਇਸ ਲਈ ਇੱਕੋ ਸਮੇਂ ਵਿੱਚ ਗਤੀ ਦੂਰੀ ਦੇ ਅਨੁਪਾਤੀ ਹੁੰਦੀ ਹੈ।"),
+      t(`Speed ratio A : B = ${mixed(dA)} : ${mixed(dB)} = ${r.n} : ${r.d} in lowest terms.`,
+        `गति का अनुपात A : B = ${mixed(dA)} : ${mixed(dB)} = ${r.n} : ${r.d} (सबसे सरल रूप में)।`,
+        `ਗਤੀ ਦਾ ਅਨੁਪਾਤ A : B = ${mixed(dA)} : ${mixed(dB)} = ${r.n} : ${r.d} (ਸਭ ਤੋਂ ਸਰਲ ਰੂਪ ਵਿੱਚ)।`),
+    ],
+  };
+};
+
+function shuttleTimes(x: Record<string, unknown>) {
+  const D = parse(x.routeDistance), a = parse(x.speedA), b = parse(x.speedB);
+  const s = add(a, b), first = div(D, s);
+  return { D, a, b, s, first, gap: mul(fr(2), first) };
+}
+function shuttleIntro(c: ReturnType<typeof shuttleTimes>, l: TsdLang, t: Pick): string[] {
+  return [
+    t(`They start from opposite ends, so before the first meeting they cover the whole route together: ${mixed(c.D)} ÷ (${mixed(c.a)} + ${mixed(c.b)}) = ${hours(c.first, "en")}.`,
+      `वे विपरीत सिरों से चलते हैं, इसलिए पहली मुलाकात तक दोनों मिलकर पूरा रास्ता तय करते हैं: ${mixed(c.D)} ÷ (${mixed(c.a)} + ${mixed(c.b)}) = ${hours(c.first, "hi")}।`,
+      `ਉਹ ਉਲਟ ਸਿਰਿਆਂ ਤੋਂ ਚੱਲਦੇ ਹਨ, ਇਸ ਲਈ ਪਹਿਲੀ ਮੁਲਾਕਾਤ ਤੱਕ ਦੋਵੇਂ ਮਿਲ ਕੇ ਪੂਰਾ ਰਸਤਾ ਤੈਅ ਕਰਦੇ ਹਨ: ${mixed(c.D)} ÷ (${mixed(c.a)} + ${mixed(c.b)}) = ${hours(c.first, "pa")}।`),
+    t(`After meeting they reach the ends, turn back and together cover the route twice (2 × ${mixed(c.D)}) before the next meeting, so meetings are 2 × ${hours(c.first, "en")} = ${hours(c.gap, "en")} apart.`,
+      `मिलने के बाद वे सिरों तक पहुँचकर लौटते हैं और अगली मुलाकात से पहले मिलकर रास्ता दो बार (2 × ${mixed(c.D)}) तय करते हैं, इसलिए मुलाकातों के बीच 2 × ${hours(c.first, "hi")} = ${hours(c.gap, "hi")} का अंतर होता है।`,
+      `ਮਿਲਣ ਤੋਂ ਬਾਅਦ ਉਹ ਸਿਰਿਆਂ ਤੱਕ ਪਹੁੰਚ ਕੇ ਮੁੜਦੇ ਹਨ ਅਤੇ ਅਗਲੀ ਮੁਲਾਕਾਤ ਤੋਂ ਪਹਿਲਾਂ ਮਿਲ ਕੇ ਰਸਤਾ ਦੋ ਵਾਰ (2 × ${mixed(c.D)}) ਤੈਅ ਕਰਦੇ ਹਨ, ਇਸ ਲਈ ਮੁਲਾਕਾਤਾਂ ਵਿੱਚ 2 × ${hours(c.first, "pa")} = ${hours(c.gap, "pa")} ਦਾ ਅੰਤਰ ਹੁੰਦਾ ਹੈ।`),
+  ];
+}
+const nthShuttle = (fixedN: number | null): Builder => (x, l, t) => {
+  const c = shuttleTimes(x);
+  const n = fixedN ?? Number(x.nthMeeting ?? 2);
+  const tn = add(c.first, mul(fr(n - 1), c.gap));
+  return {
+    answer: hours(tn, l),
+    lines: [...shuttleIntro(c, l, t),
+      t(`Meeting number ${n}: ${hours(c.first, "en")} + ${n - 1} × ${hours(c.gap, "en")} = ${hours(tn, "en")}.`,
+        `${n}वीं मुलाकात: ${hours(c.first, "hi")} + ${n - 1} × ${hours(c.gap, "hi")} = ${hours(tn, "hi")}।`,
+        `${n}ਵੀਂ ਮੁਲਾਕਾਤ: ${hours(c.first, "pa")} + ${n - 1} × ${hours(c.gap, "pa")} = ${hours(tn, "pa")}।`)],
+  };
+};
+BUILDERS.findSecondMeetingTimeAfterEndpointTurnaround = nthShuttle(2);
+BUILDERS.findMeetingAfterBothTurnAtEndpoints = nthShuttle(2);
+BUILDERS.findNthMeetingTimeOnLine = nthShuttle(null);
+
+BUILDERS.findRepeatedMeetingCountInTimeWindow = (x, l, t) => {
+  const c = shuttleTimes(x);
+  const T = parse(x.timeWindow);
+  const oddCount = (r: Fr) => Math.max(0, floorFr(div(add(r, fr(1)), fr(2))));
+  const r1 = div(T, c.first);
+  const head = oddCount(r1);
+  const diff = fr(Math.abs(val(sub(c.a, c.b))));
+  let over = 0, r2 = fr(0), overUnit = fr(0), coincide = 0;
+  if (diff.n !== 0) {
+    overUnit = div(c.D, diff);
+    r2 = div(T, overUnit);
+    over = oddCount(r2);
+    for (let i = 1; i <= head; i += 1) for (let j = 1; j <= over; j += 1) {
+      if (eq(mul(fr(2 * i - 1), c.first), mul(fr(2 * j - 1), overUnit))) coincide += 1;
+    }
+  }
+  const total = head + over - coincide;
+  const lines = [...shuttleIntro(c, l, t),
+    t(`Head-on meetings happen at 1, 3, 5, … times ${hours(c.first, "en")}. The window ${hours(T, "en")} holds ${mixed(T)} ÷ ${mixed(c.first)} = ${mixed(r1)} such units, and (${mixed(r1)} + 1) ÷ 2 gives ${head} whole head-on meetings.`,
+      `आमने-सामने की मुलाकातें ${hours(c.first, "hi")} के 1, 3, 5, … गुना पर होती हैं। समय-सीमा ${hours(T, "hi")} में ${mixed(T)} ÷ ${mixed(c.first)} = ${mixed(r1)} ऐसी इकाइयाँ हैं, और (${mixed(r1)} + 1) ÷ 2 से ${head} पूरी आमने-सामने की मुलाकातें मिलती हैं।`,
+      `ਆਮ੍ਹੋ-ਸਾਹਮਣੇ ਦੀਆਂ ਮੁਲਾਕਾਤਾਂ ${hours(c.first, "pa")} ਦੇ 1, 3, 5, … ਗੁਣਾ ਉੱਤੇ ਹੁੰਦੀਆਂ ਹਨ। ਸਮਾਂ-ਸੀਮਾ ${hours(T, "pa")} ਵਿੱਚ ${mixed(T)} ÷ ${mixed(c.first)} = ${mixed(r1)} ਅਜਿਹੀਆਂ ਇਕਾਈਆਂ ਹਨ, ਅਤੇ (${mixed(r1)} + 1) ÷ 2 ਤੋਂ ${head} ਪੂਰੀਆਂ ਆਮ੍ਹੋ-ਸਾਹਮਣੇ ਦੀਆਂ ਮੁਲਾਕਾਤਾਂ ਮਿਲਦੀਆਂ ਹਨ।`)];
+  if (diff.n !== 0) lines.push(
+    t(`After turning, the faster one also catches the slower one from behind at 1, 3, 5, … times ${mixed(c.D)} ÷ (${mixed(sub(val(c.a) >= val(c.b) ? c.a : c.b, val(c.a) >= val(c.b) ? c.b : c.a))}) = ${hours(overUnit, "en")}. ${mixed(T)} ÷ ${mixed(overUnit)} = ${mixed(r2)}, and (${mixed(r2)} + 1) ÷ 2 gives ${over} such overtakes.`,
+      `मुड़ने के बाद तेज़ वाहन धीमे को पीछे से भी ${mixed(c.D)} ÷ (${mixed(diff)}) = ${hours(overUnit, "hi")} के 1, 3, 5, … गुना पर पकड़ता है। ${mixed(T)} ÷ ${mixed(overUnit)} = ${mixed(r2)}, और (${mixed(r2)} + 1) ÷ 2 से ${over} ऐसी मुलाकातें मिलती हैं।`,
+      `ਮੁੜਨ ਤੋਂ ਬਾਅਦ ਤੇਜ਼ ਵਾਹਨ ਹੌਲੇ ਨੂੰ ਪਿੱਛੋਂ ਵੀ ${mixed(c.D)} ÷ (${mixed(diff)}) = ${hours(overUnit, "pa")} ਦੇ 1, 3, 5, … ਗੁਣਾ ਉੱਤੇ ਫੜਦਾ ਹੈ। ${mixed(T)} ÷ ${mixed(overUnit)} = ${mixed(r2)}, ਅਤੇ (${mixed(r2)} + 1) ÷ 2 ਤੋਂ ${over} ਅਜਿਹੀਆਂ ਮੁਲਾਕਾਤਾਂ ਮਿਲਦੀਆਂ ਹਨ।`));
+  if (coincide > 0) lines.push(
+    t(`${coincide} of these happen at the very same instant as a head-on meeting, so they are one meeting each and are counted once.`,
+      `इनमें से ${coincide} आमने-सामने की मुलाकात के ठीक उसी क्षण होती हैं, इसलिए वे एक ही मुलाकात हैं और एक बार गिनी जाती हैं।`,
+      `ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ${coincide} ਆਮ੍ਹੋ-ਸਾਹਮਣੇ ਦੀ ਮੁਲਾਕਾਤ ਦੇ ਬਿਲਕੁਲ ਉਸੇ ਪਲ ਹੁੰਦੀਆਂ ਹਨ, ਇਸ ਲਈ ਉਹ ਇੱਕੋ ਮੁਲਾਕਾਤ ਹਨ ਅਤੇ ਇੱਕ ਵਾਰ ਗਿਣੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।`));
+  lines.push(coincide > 0
+    ? t(`Total meetings = ${head} + ${over} − ${coincide} = ${total}.`, `कुल मुलाकातें = ${head} + ${over} − ${coincide} = ${total}।`, `ਕੁੱਲ ਮੁਲਾਕਾਤਾਂ = ${head} + ${over} − ${coincide} = ${total}।`)
+    : t(`Total meetings = ${head} + ${over} = ${total}.`, `कुल मुलाकातें = ${head} + ${over} = ${total}।`, `ਕੁੱਲ ਮੁਲਾਕਾਤਾਂ = ${head} + ${over} = ${total}।`));
+  return { answer: String(total), lines };
+};
+
+BUILDERS.findThreeRunnerFirstCommonMeeting = (x, l, t) => {
+  const L = parse(x.trackLength), sA = parse(x.speedA), sB = parse(x.speedB), sC = parse(x.speedC);
+  const dA = dirOf(x, "directionA"), dB = dirOf(x, "directionB"), dC = dirOf(x, "directionC");
+  const rel = (p: Fr, dp: number, q2: Fr, dq: number) => dp !== dq ? add(p, q2) : fr(Math.abs(val(sub(p, q2))));
+  const rAB = rel(sA, dA, sB, dB), rAC = rel(sA, dA, sC, dC);
+  if (rAB.n === 0 || rAC.n === 0) return null;
+  const pAB = div(L, rAB), pAC = div(L, rAC);
+  const common = lcmFr([pAB, pAC]);
+  const m = (a: Fr, lang: TsdLang) => mins(a, lang);
+  return {
+    answer: m(common, l),
+    lines: [
+      t(`A and B come together every ${mixed(L)} ÷ ${mixed(rAB)} = ${m(pAB, "en")} (their relative speed is ${mixed(rAB)} m/min).`,
+        `A और B हर ${mixed(L)} ÷ ${mixed(rAB)} = ${m(pAB, "hi")} में साथ आते हैं (उनकी सापेक्ष गति ${mixed(rAB)} m/min है)।`,
+        `A ਅਤੇ B ਹਰ ${mixed(L)} ÷ ${mixed(rAB)} = ${m(pAB, "pa")} ਬਾਅਦ ਇਕੱਠੇ ਆਉਂਦੇ ਹਨ (ਉਨ੍ਹਾਂ ਦੀ ਸਾਪੇਖ ਗਤੀ ${mixed(rAB)} m/min ਹੈ)।`),
+      t(`A and C come together every ${mixed(L)} ÷ ${mixed(rAC)} = ${m(pAC, "en")} (relative speed ${mixed(rAC)} m/min).`,
+        `A और C हर ${mixed(L)} ÷ ${mixed(rAC)} = ${m(pAC, "hi")} में साथ आते हैं (सापेक्ष गति ${mixed(rAC)} m/min)।`,
+        `A ਅਤੇ C ਹਰ ${mixed(L)} ÷ ${mixed(rAC)} = ${m(pAC, "pa")} ਬਾਅਦ ਇਕੱਠੇ ਆਉਂਦੇ ਹਨ (ਸਾਪੇਖ ਗਤੀ ${mixed(rAC)} m/min)।`),
+      t(`All three are together only when both happen at once: the smallest common multiple of ${m(pAB, "en")} and ${m(pAC, "en")} is ${m(common, "en")}.`,
+        `तीनों साथ तभी होते हैं जब दोनों घटनाएँ एक साथ हों: ${m(pAB, "hi")} और ${m(pAC, "hi")} का लघुत्तम समापवर्त्य ${m(common, "hi")} है।`,
+        `ਤਿੰਨੇ ਤਦ ਹੀ ਇਕੱਠੇ ਹੁੰਦੇ ਹਨ ਜਦੋਂ ਦੋਵੇਂ ਘਟਨਾਵਾਂ ਇੱਕੋ ਵੇਲੇ ਹੋਣ: ${m(pAB, "pa")} ਅਤੇ ${m(pAC, "pa")} ਦਾ ਲਘੂਤਮ ਸਮਾਪਵਰਤਕ ${m(common, "pa")} ਹੈ।`),
+    ],
+  };
+};
+
 export function buildTsdStepExplanation(
   taskKind: string,
   input: unknown,

@@ -1,0 +1,687 @@
+"packageId","cpId","qlId","taskKind","solveMode","difficulty","answerType","questionId","seed","parameterFingerprint","stem","options","correctIndex","correctAnswer","explanation","stemRealism","mathematicalValidity","solverCorrect","optionQuality","explanationQuality","difficultyAccuracy","examRelevance","editorialStatus","defectCategory","reviewNotes","reviewer","reviewedAt"
+"AVG-001","AVG-CP-003","AVG-QL-123","incrementDecrementReplacementApplication","findNewAverageAfterAddition","Easy","AVERAGE","AVG-001:AVG-QL-123:avg-cp003-review:AVG-QL-123:0","avg-cp003-review:AVG-QL-123:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterAddition"",""scenarioVariant"":""addNumber"",""oldCount"":15,""newCount"":16,""oldAverage"":{""numerator"":25,""denominator"":1},""currentAverage"":{""numerator"":25,""denominator"":1},""newAverage"":{""numerator"":26,""denominator"":1},""addedValue"":{""numerator"":41,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":26,""denominator"":1}}","The average of 15 numbers is 25. If 41 is added, find the new average.","A. 25
+B. 26
+C. 41
+D. 27","1","26","Convert the old average into an old total before adding the new value; get the average.
+The enlarged group uses one additional observation after the incoming value is added.
+$$\text{New average}=(375+41)\div16=26$$
+Hence, after simplification, the average is 26. Exam shortcut: spread the added value's difference from the old average over the new count. Trap: divide by the new count, not the old count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-124","incrementDecrementReplacementApplication","findNewAverageAfterAddition","Easy","AVERAGE","AVG-001:AVG-QL-124:avg-cp003-review:AVG-QL-124:0","avg-cp003-review:AVG-QL-124:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterAddition"",""scenarioVariant"":""addTestScore"",""oldCount"":5,""newCount"":6,""oldAverage"":{""numerator"":50,""denominator"":1},""currentAverage"":{""numerator"":50,""denominator"":1},""newAverage"":{""numerator"":52,""denominator"":1},""addedValue"":{""numerator"":62,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":52,""denominator"":1}}","A student has an average of 50 marks in 5 tests. After obtaining 62 marks in the next test, what is the new average?","A. 50
+B. 62
+C. 51
+D. 52","3","52","The average comes from this: convert the old average into an old total before adding the new value.
+The enlarged group uses one additional observation after the incoming value is added.
+$$312\div6=52$$
+Hence, after simplification, the average mark is 52 marks. Exam shortcut: spread the added value's difference from the old average over the new count. Trap: divide by the new count, not the old count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-125","incrementDecrementReplacementApplication","findNewAverageAfterAddition","Easy","AVERAGE","AVG-001:AVG-QL-125:avg-cp003-review:AVG-QL-125:0","avg-cp003-review:AVG-QL-125:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterAddition"",""scenarioVariant"":""employeeJoinsSalary"",""oldCount"":10,""newCount"":11,""oldAverage"":{""numerator"":35000,""denominator"":1},""currentAverage"":{""numerator"":35000,""denominator"":1},""newAverage"":{""numerator"":35500,""denominator"":1},""addedValue"":{""numerator"":40500,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":35500,""denominator"":1}}","The average salary of 10 employees is ₹35,000. A new employee earning ₹40,500 joins. Find the new average salary.","A. 39050
+B. 35500
+C. 35000
+D. 40500","1","35500","For the average: convert the old average into an old total before adding the new value.
+$$35000\times10=350000$$
+$$New average=(350000+40500)\div11=35500$$
+Hence, after simplification, the average salary is ₹35500. Exam shortcut: spread the added value's difference from the old average over the new count. Trap: divide by the new count, not the old count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-126","incrementDecrementReplacementApplication","findNewAverageAfterAddition","Easy","AVERAGE","AVG-001:AVG-QL-126:avg-cp003-review:AVG-QL-126:0","avg-cp003-review:AVG-QL-126:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterAddition"",""scenarioVariant"":""machineAddedOutput"",""oldCount"":12,""newCount"":13,""oldAverage"":{""numerator"":50,""denominator"":1},""currentAverage"":{""numerator"":50,""denominator"":1},""newAverage"":{""numerator"":48,""denominator"":1},""addedValue"":{""numerator"":24,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":48,""denominator"":1}}","The average output of 12 machines is 50 units. Another machine producing 24 units is added. Find the new average.","A. 52
+B. 50
+C. 24
+D. 48","3","48","Compute the average: convert the old average into an old total before adding the new value.
+The enlarged group uses one additional observation after the incoming value is added.
+$$\text{New average}=(600+24)\div13=48$$
+Hence, after simplification, the average output is 48 units. Exam shortcut: spread the added value's difference from the old average over the new count. Trap: divide by the new count, not the old count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-127","incrementDecrementReplacementApplication","findNewAverageAfterAddition","Easy","AVERAGE","AVG-001:AVG-QL-127:avg-cp003-review:AVG-QL-127:0","avg-cp003-review:AVG-QL-127:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterAddition"",""scenarioVariant"":""parcelAddedWeight"",""oldCount"":6,""newCount"":7,""oldAverage"":{""numerator"":28,""denominator"":1},""currentAverage"":{""numerator"":28,""denominator"":1},""newAverage"":{""numerator"":26,""denominator"":1},""addedValue"":{""numerator"":14,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":26,""denominator"":1}}","6 parcels have an average weight of 28 kg. A parcel weighing 14 kg is added. Find the new average weight.","A. 24
+B. 26
+C. 28
+D. 14","1","26","Convert the old average into an old total before adding the new value; solve for the average.
+The enlarged group uses one additional observation after the incoming value is added.
+$$182\div7=26$$
+Hence, after simplification, the average parcel weight is 26 kg. Exam shortcut: spread the added value's difference from the old average over the new count. Trap: divide by the new count, not the old count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-128","incrementDecrementReplacementApplication","findNewAverageAfterAddition","Easy","AVERAGE","AVG-001:AVG-QL-128:avg-cp003-review:AVG-QL-128:0","avg-cp003-review:AVG-QL-128:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterAddition"",""scenarioVariant"":""newDaySales"",""oldCount"":15,""newCount"":16,""oldAverage"":{""numerator"":4000,""denominator"":1},""currentAverage"":{""numerator"":4000,""denominator"":1},""newAverage"":{""numerator"":4100,""denominator"":1},""addedValue"":{""numerator"":5600,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":4100,""denominator"":1}}","A shop's average sale for 15 days is ₹4,000. On the next day, sales are ₹5,600. Find the new daily average.","A. 3750
+B. 4000
+C. 5600
+D. 4100","3","4100","Use this for the average: convert the old average into an old total before adding the new value.
+$$4000\times15=60000$$
+$$New average=(60000+5600)\div16=4100$$
+Hence, after simplification, the average daily sales is ₹4100. Exam shortcut: spread the added value's difference from the old average over the new count. Trap: divide by the new count, not the old count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-129","incrementDecrementReplacementApplication","findNewAverageAfterAddition","Easy","AVERAGE","AVG-001:AVG-QL-129:avg-cp003-review:AVG-QL-129:0","avg-cp003-review:AVG-QL-129:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterAddition"",""scenarioVariant"":""familyMemberJoinsAge"",""oldCount"":12,""newCount"":13,""oldAverage"":{""numerator"":45,""denominator"":1},""currentAverage"":{""numerator"":45,""denominator"":1},""newAverage"":{""numerator"":43,""denominator"":1},""addedValue"":{""numerator"":19,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":43,""denominator"":1}}","The average age of 12 family members is 45 years. A member aged 19 years joins them. Find the new average age.","A. 45
+B. 43
+C. 19
+D. 42","1","43","The average calculation: convert the old average into an old total before adding the new value.
+The enlarged group uses one additional observation after the incoming value is added.
+$$\text{New average}=(540+19)\div13=43$$
+Hence, after simplification, the average family age is 43 years. Exam shortcut: spread the added value's difference from the old average over the new count. Trap: divide by the new count, not the old count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-130","incrementDecrementReplacementApplication","findNewAverageAfterAddition","Easy","AVERAGE","AVG-001:AVG-QL-130:avg-cp003-review:AVG-QL-130:0","avg-cp003-review:AVG-QL-130:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterAddition"",""scenarioVariant"":""playerJoinsSquadAge"",""oldCount"":11,""newCount"":12,""oldAverage"":{""numerator"":25,""denominator"":1},""currentAverage"":{""numerator"":25,""denominator"":1},""newAverage"":{""numerator"":26,""denominator"":1},""addedValue"":{""numerator"":37,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":26,""denominator"":1}}","The average age of 11 players is 25 years. A player aged 37 joins the squad. Find the new average age.","A. 25
+B. 26
+C. 37
+D. 27","1","26","Convert the old average into an old total before adding the new value; obtain the average.
+The enlarged group uses one additional observation after the incoming value is added.
+$$312\div12=26$$
+Hence, after simplification, the average player age is 26 years. Exam shortcut: spread the added value's difference from the old average over the new count. Trap: divide by the new count, not the old count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-131","incrementDecrementReplacementApplication","findNewAverageAfterAddition","Medium","AVERAGE","AVG-001:AVG-QL-131:avg-cp003-review:AVG-QL-131:0","avg-cp003-review:AVG-QL-131:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterAddition"",""scenarioVariant"":""teacherJoinsClassAfterYears"",""oldCount"":18,""newCount"":19,""oldAverage"":{""numerator"":14,""denominator"":1},""currentAverage"":{""numerator"":16,""denominator"":1},""newAverage"":{""numerator"":17,""denominator"":1},""addedValue"":{""numerator"":35,""denominator"":1},""yearsElapsed"":2,""exactAnswer"":{""numerator"":17,""denominator"":1}}","The average age of 18 students is 14 years. After 2 years, a teacher aged 35 joins them. Find the new average age.","A. 16
+B. 35
+C. 18
+D. 17","3","17","After 2 years, update every original age before forming the old total.
+The enlarged group uses one additional observation after the incoming value is added.
+$$New average=(288+35)\div19=17$$
+Hence, after simplification, the average teacher age is 17 years. Exam shortcut: spread the added value's difference from the old average over the new count. Trap: divide by the new count, not the old count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-132","incrementDecrementReplacementApplication","findNewAverageAfterAddition","Medium","AVERAGE","AVG-001:AVG-QL-132:avg-cp003-review:AVG-QL-132:0","avg-cp003-review:AVG-QL-132:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterAddition"",""scenarioVariant"":""newbornAfterElapsedYears"",""oldCount"":5,""newCount"":6,""oldAverage"":{""numerator"":27,""denominator"":1},""currentAverage"":{""numerator"":30,""denominator"":1},""newAverage"":{""numerator"":25,""denominator"":1},""addedValue"":{""numerator"":0,""denominator"":1},""yearsElapsed"":3,""exactAnswer"":{""numerator"":25,""denominator"":1}}","The average age of 5 family members is 27 years. After 3 years, a baby is born. Find the new average age.","A. 30
+B. 25
+C. 0
+D. 24","1","25","After 3 years, update the original ages to form the old total; the newborn adds zero years.
+The enlarged group uses one additional observation after the incoming value is added.
+$$New average=(150+0)\div6=25$$
+Hence, after simplification, the average family age is 25 years. Exam shortcut: spread the added value's difference from the old average over the new count. Trap: divide by the new count, not the old count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-133","incrementDecrementReplacementApplication","findNewAverageAfterAddition","Medium","AVERAGE","AVG-001:AVG-QL-133:avg-cp003-review:AVG-QL-133:0","avg-cp003-review:AVG-QL-133:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterAddition"",""scenarioVariant"":""childJoinsFamilyAfterYears"",""oldCount"":5,""newCount"":6,""oldAverage"":{""numerator"":28,""denominator"":1},""currentAverage"":{""numerator"":30,""denominator"":1},""newAverage"":{""numerator"":26,""denominator"":1},""addedValue"":{""numerator"":6,""denominator"":1},""yearsElapsed"":2,""exactAnswer"":{""numerator"":26,""denominator"":1}}","The average age of 5 people is 28 years. After 2 years, a child aged 6 joins them. Find the new average.","A. 25
+B. 30
+C. 6
+D. 26","3","26","After 2 years, update the original ages before adding the joining child's age to the old total.
+The enlarged group uses one additional observation after the incoming value is added.
+$$New average=(150+6)\div6=26$$
+Hence, after simplification, the average family age is 26 years. Exam shortcut: spread the added value's difference from the old average over the new count. Trap: divide by the new count, not the old count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-134","incrementDecrementReplacementApplication","findNewAverageAfterAddition","Medium","AVERAGE","AVG-001:AVG-QL-134:avg-cp003-review:AVG-QL-134:0","avg-cp003-review:AVG-QL-134:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterAddition"",""scenarioVariant"":""employeeJoinsAfterYears"",""oldCount"":8,""newCount"":9,""oldAverage"":{""numerator"":35,""denominator"":1},""currentAverage"":{""numerator"":38,""denominator"":1},""newAverage"":{""numerator"":39,""denominator"":1},""addedValue"":{""numerator"":47,""denominator"":1},""yearsElapsed"":3,""exactAnswer"":{""numerator"":39,""denominator"":1}}","The average age of 8 workers is 35 years. After 3 years, a worker aged 47 joins. Find the new average age.","A. 38
+B. 39
+C. 47
+D. 40","1","39","After 3 years, update every original age before forming the old total.
+The enlarged group uses one additional observation after the incoming value is added.
+$$New average=(304+47)\div9=39$$
+Hence, after simplification, the average worker age is 39 years. Exam shortcut: spread the added value's difference from the old average over the new count. Trap: divide by the new count, not the old count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-135","incrementDecrementReplacementApplication","findNewAverageAfterAddition","Easy","AVERAGE","AVG-001:AVG-QL-135:avg-cp003-review:AVG-QL-135:0","avg-cp003-review:AVG-QL-135:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterAddition"",""scenarioVariant"":""addLowValue"",""oldCount"":5,""newCount"":6,""oldAverage"":{""numerator"":30,""denominator"":1},""currentAverage"":{""numerator"":30,""denominator"":1},""newAverage"":{""numerator"":28,""denominator"":1},""addedValue"":{""numerator"":18,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":28,""denominator"":1}}","The average of 5 values is 30. One more value, 18, is included. Find the new average.","A. 25
+B. 30
+C. 18
+D. 28","3","28","The average starts here: convert the old average into an old total before adding the new value.
+The enlarged group uses one additional observation after the incoming value is added.
+$$168\div6=28$$
+Hence, after simplification, the average reading is 28. Exam shortcut: spread the added value's difference from the old average over the new count. Trap: divide by the new count, not the old count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-136","incrementDecrementReplacementApplication","findNewAverageAfterRemoval","Easy","AVERAGE","AVG-001:AVG-QL-136:avg-cp003-review:AVG-QL-136:0","avg-cp003-review:AVG-QL-136:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterRemoval"",""scenarioVariant"":""removeNumber"",""oldCount"":6,""newCount"":5,""oldAverage"":{""numerator"":50,""denominator"":1},""currentAverage"":{""numerator"":50,""denominator"":1},""newAverage"":{""numerator"":51,""denominator"":1},""removedValue"":{""numerator"":45,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":51,""denominator"":1}}","The average of 6 numbers is 50. If 45 is removed, find the new average.","A. 60
+B. 51
+C. 50
+D. 45","1","51","Apply this for the average: subtract the removed value from the old total before dividing by the remaining count.
+The reduced group uses one fewer observation after the outgoing value is removed.
+$$(300-45)\div5=51$$
+Hence, after simplification, the average is 51. Exam shortcut: spread the gap between the old average and removed value over the remaining count. Trap: use the remaining count and keep the direction of the difference.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-137","incrementDecrementReplacementApplication","findNewAverageAfterRemoval","Easy","AVERAGE","AVG-001:AVG-QL-137:avg-cp003-review:AVG-QL-137:0","avg-cp003-review:AVG-QL-137:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterRemoval"",""scenarioVariant"":""removeTestScore"",""oldCount"":8,""newCount"":7,""oldAverage"":{""numerator"":60,""denominator"":1},""currentAverage"":{""numerator"":60,""denominator"":1},""newAverage"":{""numerator"":61,""denominator"":1},""removedValue"":{""numerator"":53,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":61,""denominator"":1}}","A student's average in 8 tests is 60 marks. One mark of 53 is removed. Find the new average.","A. 60
+B. 53
+C. 62
+D. 61","3","61","Subtract the removed value from the old total before dividing by the remaining count; work out the average.
+The reduced group uses one fewer observation after the outgoing value is removed.
+$$427\div7=61$$
+Hence, after simplification, the average mark is 61 marks. Exam shortcut: spread the gap between the old average and removed value over the remaining count. Trap: use the remaining count and keep the direction of the difference.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-138","incrementDecrementReplacementApplication","findNewAverageAfterRemoval","Easy","AVERAGE","AVG-001:AVG-QL-138:avg-cp003-review:AVG-QL-138:0","avg-cp003-review:AVG-QL-138:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterRemoval"",""scenarioVariant"":""employeeLeavesSalary"",""oldCount"":15,""newCount"":14,""oldAverage"":{""numerator"":35000,""denominator"":1},""currentAverage"":{""numerator"":35000,""denominator"":1},""newAverage"":{""numerator"":36500,""denominator"":1},""removedValue"":{""numerator"":14000,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":36500,""denominator"":1}}","The average salary of 15 employees is ₹35,000. An employee earning ₹14,000 leaves. Find the new average salary.","A. 37500
+B. 36500
+C. 35000
+D. 14000","1","36500","Start here for the average: subtract the removed value from the old total before dividing by the remaining count.
+The reduced group uses one fewer observation after the outgoing value is removed.
+$$\text{New average}=511000\div14=36500$$
+Hence, after simplification, the average salary is ₹36500. Exam shortcut: spread the gap between the old average and removed value over the remaining count. Trap: use the remaining count and keep the direction of the difference.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-139","incrementDecrementReplacementApplication","findNewAverageAfterRemoval","Easy","AVERAGE","AVG-001:AVG-QL-139:avg-cp003-review:AVG-QL-139:0","avg-cp003-review:AVG-QL-139:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterRemoval"",""scenarioVariant"":""personLeavesWeight"",""oldCount"":8,""newCount"":7,""oldAverage"":{""numerator"":70,""denominator"":1},""currentAverage"":{""numerator"":70,""denominator"":1},""newAverage"":{""numerator"":68,""denominator"":1},""removedValue"":{""numerator"":84,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":68,""denominator"":1}}","The average weight of 8 people is 70 kg. A person weighing 84 kg leaves. Find the new average weight.","A. 80
+B. 70
+C. 84
+D. 68","3","68","Subtract the removed value from the old total before dividing by the remaining count.
+The reduced group uses one fewer observation after the outgoing value is removed.
+$$(560-84)\div7=68$$
+Thus, after substitution, the average weight is 68 kg. Exam shortcut: spread the gap between the old average and removed value over the remaining count. Trap: use the remaining count and keep the direction of the difference.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-140","incrementDecrementReplacementApplication","findNewAverageAfterRemoval","Easy","AVERAGE","AVG-001:AVG-QL-140:avg-cp003-review:AVG-QL-140:0","avg-cp003-review:AVG-QL-140:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterRemoval"",""scenarioVariant"":""dayRemovedSales"",""oldCount"":10,""newCount"":9,""oldAverage"":{""numerator"":1500,""denominator"":1},""currentAverage"":{""numerator"":1500,""denominator"":1},""newAverage"":{""numerator"":1600,""denominator"":1},""removedValue"":{""numerator"":600,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":1600,""denominator"":1}}","A shop's average sale for 10 days is ₹1,500. A day with sales of ₹600 is excluded. Find the new average.","A. 1440
+B. 1500
+C. 600
+D. 1600","3","1600","The average: subtract the removed value from the old total before dividing by the remaining count.
+The reduced group uses one fewer observation after the outgoing value is removed.
+$$14400\div9=1600$$
+Thus, after substitution, the average daily sales is ₹1600. Exam shortcut: spread the gap between the old average and removed value over the remaining count. Trap: use the remaining count and keep the direction of the difference.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-141","incrementDecrementReplacementApplication","findNewAverageAfterRemoval","Easy","AVERAGE","AVG-001:AVG-QL-141:avg-cp003-review:AVG-QL-141:0","avg-cp003-review:AVG-QL-141:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterRemoval"",""scenarioVariant"":""machineRemovedOutput"",""oldCount"":5,""newCount"":4,""oldAverage"":{""numerator"":90,""denominator"":1},""currentAverage"":{""numerator"":90,""denominator"":1},""newAverage"":{""numerator"":87,""denominator"":1},""removedValue"":{""numerator"":102,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":87,""denominator"":1}}","The average output of 5 machines is 90 units. A machine producing 102 units is removed. Find the new average.","A. 90
+B. 87
+C. 102
+D. 86","1","87","For the average, subtract the removed value from the old total before dividing by the remaining count.
+The reduced group uses one fewer observation after the outgoing value is removed.
+$$\text{New average}=348\div4=87$$
+Thus, after substitution, the average output is 87 units. Exam shortcut: spread the gap between the old average and removed value over the remaining count. Trap: use the remaining count and keep the direction of the difference.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-142","incrementDecrementReplacementApplication","findNewAverageAfterRemoval","Easy","AVERAGE","AVG-001:AVG-QL-142:avg-cp003-review:AVG-QL-142:0","avg-cp003-review:AVG-QL-142:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterRemoval"",""scenarioVariant"":""familyMemberLeavesAge"",""oldCount"":5,""newCount"":4,""oldAverage"":{""numerator"":45,""denominator"":1},""currentAverage"":{""numerator"":45,""denominator"":1},""newAverage"":{""numerator"":44,""denominator"":1},""removedValue"":{""numerator"":49,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":44,""denominator"":1}}","The average age of 5 family members is 45 years. A member aged 49 leaves. Find the new average age.","A. 45
+B. 49
+C. 43
+D. 44","3","44","Subtract the removed value from the old total before dividing by the remaining count; find the average.
+The reduced group uses one fewer observation after the outgoing value is removed.
+$$(225-49)\div4=44$$
+Thus, after substitution, the average family age is 44 years. Exam shortcut: spread the gap between the old average and removed value over the remaining count. Trap: use the remaining count and keep the direction of the difference.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-143","incrementDecrementReplacementApplication","findNewAverageAfterRemoval","Easy","AVERAGE","AVG-001:AVG-QL-143:avg-cp003-review:AVG-QL-143:0","avg-cp003-review:AVG-QL-143:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterRemoval"",""scenarioVariant"":""playerLeavesSquadAge"",""oldCount"":11,""newCount"":10,""oldAverage"":{""numerator"":30,""denominator"":1},""currentAverage"":{""numerator"":30,""denominator"":1},""newAverage"":{""numerator"":29,""denominator"":1},""removedValue"":{""numerator"":40,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":29,""denominator"":1}}","The average age of 11 players is 30 years. A player aged 40 leaves. Find the new average age.","A. 33
+B. 29
+C. 30
+D. 40","1","29","Find the average: subtract the removed value from the old total before dividing by the remaining count.
+The reduced group uses one fewer observation after the outgoing value is removed.
+$$290\div10=29$$
+Thus, after substitution, the average player age is 29 years. Exam shortcut: spread the gap between the old average and removed value over the remaining count. Trap: use the remaining count and keep the direction of the difference.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-144","incrementDecrementReplacementApplication","findNewAverageAfterRemoval","Medium","AVERAGE","AVG-001:AVG-QL-144:avg-cp003-review:AVG-QL-144:0","avg-cp003-review:AVG-QL-144:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterRemoval"",""scenarioVariant"":""memberLeavesAfterYears"",""oldCount"":12,""newCount"":11,""oldAverage"":{""numerator"":30,""denominator"":1},""currentAverage"":{""numerator"":32,""denominator"":1},""newAverage"":{""numerator"":30,""denominator"":1},""removedValue"":{""numerator"":54,""denominator"":1},""yearsElapsed"":2,""exactAnswer"":{""numerator"":30,""denominator"":1}}","The average age of 12 people is 30 years. After 2 years, a person aged 54 leaves. Find the new average age.","A. 32
+B. 54
+C. 29
+D. 30","3","30","After 2 years, update every original age before forming the old total.
+The reduced group uses one fewer observation after the outgoing value is removed.
+$$New average=(384-54)\div11=30$$
+Thus, after substitution, the average family age is 30 years. Exam shortcut: spread the gap between the old average and removed value over the remaining count. Trap: use the remaining count and keep the direction of the difference.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-145","incrementDecrementReplacementApplication","findNewAverageAfterRemoval","Medium","AVERAGE","AVG-001:AVG-QL-145:avg-cp003-review:AVG-QL-145:0","avg-cp003-review:AVG-QL-145:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterRemoval"",""scenarioVariant"":""employeeRetiresAfterYears"",""oldCount"":10,""newCount"":9,""oldAverage"":{""numerator"":28,""denominator"":1},""currentAverage"":{""numerator"":33,""denominator"":1},""newAverage"":{""numerator"":31,""denominator"":1},""removedValue"":{""numerator"":51,""denominator"":1},""yearsElapsed"":5,""exactAnswer"":{""numerator"":31,""denominator"":1}}","The average age of 10 employees is 28 years. After 5 years, an employee aged 51 retires. Find the new average age.","A. 33
+B. 31
+C. 51
+D. 30","1","31","After 5 years, update every original age before forming the old total.
+The reduced group uses one fewer observation after the outgoing value is removed.
+$$New average=(330-51)\div9=31$$
+Thus, after substitution, the average worker age is 31 years. Exam shortcut: spread the gap between the old average and removed value over the remaining count. Trap: use the remaining count and keep the direction of the difference.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-146","incrementDecrementReplacementApplication","findNewAverageAfterRemoval","Medium","AVERAGE","AVG-001:AVG-QL-146:avg-cp003-review:AVG-QL-146:0","avg-cp003-review:AVG-QL-146:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterRemoval"",""scenarioVariant"":""studentLeavesAfterYears"",""oldCount"":6,""newCount"":5,""oldAverage"":{""numerator"":13,""denominator"":1},""currentAverage"":{""numerator"":14,""denominator"":1},""newAverage"":{""numerator"":13,""denominator"":1},""removedValue"":{""numerator"":19,""denominator"":1},""yearsElapsed"":1,""exactAnswer"":{""numerator"":13,""denominator"":1}}","The average age of 6 students is 13 years. After 1 year, a student aged 19 leaves. Find the new average age.","A. 14
+B. 19
+C. 12
+D. 13","3","13","After 1 years, update every original age before forming the old total.
+The reduced group uses one fewer observation after the outgoing value is removed.
+$$New average=(84-19)\div5=13$$
+Thus, after substitution, the average student age is 13 years. Exam shortcut: spread the gap between the old average and removed value over the remaining count. Trap: use the remaining count and keep the direction of the difference.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-147","incrementDecrementReplacementApplication","findNewAverageAfterRemoval","Easy","AVERAGE","AVG-001:AVG-QL-147:avg-cp003-review:AVG-QL-147:0","avg-cp003-review:AVG-QL-147:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterRemoval"",""scenarioVariant"":""removeHighValue"",""oldCount"":6,""newCount"":5,""oldAverage"":{""numerator"":40,""denominator"":1},""currentAverage"":{""numerator"":40,""denominator"":1},""newAverage"":{""numerator"":41,""denominator"":1},""removedValue"":{""numerator"":35,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":41,""denominator"":1}}","The average of 6 observations is 40. After removing 35, what is the new average?","A. 48
+B. 41
+C. 40
+D. 35","1","41","The average comes from this: subtract the removed value from the old total before dividing by the remaining count.
+The reduced group uses one fewer observation after the outgoing value is removed.
+$$\text{New average}=205\div5=41$$
+Thus, after substitution, the average reading is 41. Exam shortcut: spread the gap between the old average and removed value over the remaining count. Trap: use the remaining count and keep the direction of the difference.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-148","incrementDecrementReplacementApplication","findNewAverageAfterReplacement","Easy","AVERAGE","AVG-001:AVG-QL-148:avg-cp003-review:AVG-QL-148:0","avg-cp003-review:AVG-QL-148:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterReplacement"",""scenarioVariant"":""replaceNumber"",""oldCount"":8,""newCount"":8,""oldAverage"":{""numerator"":30,""denominator"":1},""currentAverage"":{""numerator"":30,""denominator"":1},""newAverage"":{""numerator"":33,""denominator"":1},""oldValue"":{""numerator"":24,""denominator"":1},""newValue"":{""numerator"":48,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":33,""denominator"":1}}","The average of 8 numbers is 30. If 24 is replaced by 48, find the new average.","A. 36
+B. 27
+C. 30
+D. 33","3","33","For the average: replace the old value inside the old total while the count stays unchanged.
+Only the total changes because replacement leaves the group size unchanged.
+$$\text{New average}=264\div8=33$$
+Thus, after substitution, the average is 33. Exam shortcut: divide new value minus old value by the unchanged count and adjust the average. Trap: replacement does not change the group count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-149","incrementDecrementReplacementApplication","findNewAverageAfterReplacement","Easy","AVERAGE","AVG-001:AVG-QL-149:avg-cp003-review:AVG-QL-149:0","avg-cp003-review:AVG-QL-149:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterReplacement"",""scenarioVariant"":""replaceTestScore"",""oldCount"":8,""newCount"":8,""oldAverage"":{""numerator"":55,""denominator"":1},""currentAverage"":{""numerator"":55,""denominator"":1},""newAverage"":{""numerator"":53,""denominator"":1},""oldValue"":{""numerator"":59,""denominator"":1},""newValue"":{""numerator"":43,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":53,""denominator"":1}}","The average of 8 test marks is 55. A mark of 59 is replaced by 43. Find the new average.","A. 55
+B. 53
+C. 43
+D. 52","1","53","Compute the average: replace the old value inside the old total while the count stays unchanged.
+Only the total changes because replacement leaves the group size unchanged.
+$$424\div8=53$$
+Thus, after substitution, the average mark is 53. Exam shortcut: divide new value minus old value by the unchanged count and adjust the average. Trap: replacement does not change the group count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-150","incrementDecrementReplacementApplication","findNewAverageAfterReplacement","Easy","AVERAGE","AVG-001:AVG-QL-150:avg-cp003-review:AVG-QL-150:0","avg-cp003-review:AVG-QL-150:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterReplacement"",""scenarioVariant"":""replaceSalary"",""oldCount"":10,""newCount"":10,""oldAverage"":{""numerator"":45000,""denominator"":1},""currentAverage"":{""numerator"":45000,""denominator"":1},""newAverage"":{""numerator"":45500,""denominator"":1},""oldValue"":{""numerator"":44000,""denominator"":1},""newValue"":{""numerator"":49000,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":45500,""denominator"":1}}","The average salary of 10 employees is ₹45,000. A salary of ₹44,000 is replaced by ₹49,000. Find the new average.","A. 49900
+B. 45500
+C. 40600
+D. 45000","1","45500","Replace the old value inside the old total while the count stays unchanged; solve for the average.
+Only the total changes because replacement leaves the group size unchanged.
+$$455000\div10=45500$$
+Thus, after substitution, the average salary is ₹45500. Exam shortcut: divide new value minus old value by the unchanged count and adjust the average. Trap: replacement does not change the group count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-151","incrementDecrementReplacementApplication","findNewAverageAfterReplacement","Easy","AVERAGE","AVG-001:AVG-QL-151:avg-cp003-review:AVG-QL-151:0","avg-cp003-review:AVG-QL-151:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterReplacement"",""scenarioVariant"":""replaceMachineOutput"",""oldCount"":5,""newCount"":5,""oldAverage"":{""numerator"":75,""denominator"":1},""currentAverage"":{""numerator"":75,""denominator"":1},""newAverage"":{""numerator"":71,""denominator"":1},""oldValue"":{""numerator"":83,""denominator"":1},""newValue"":{""numerator"":63,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":71,""denominator"":1}}","The average output of 5 machines is 75 units. Output 83 is replaced by 63. Find the new average.","A. 75
+B. 63
+C. 70
+D. 71","3","71","Use this for the average: replace the old value inside the old total while the count stays unchanged.
+Only the total changes because replacement leaves the group size unchanged.
+$$\text{New average}=355\div5=71$$
+Thus, after substitution, the average output is 71 units. Exam shortcut: divide new value minus old value by the unchanged count and adjust the average. Trap: replacement does not change the group count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-152","incrementDecrementReplacementApplication","findNewAverageAfterReplacement","Easy","AVERAGE","AVG-001:AVG-QL-152:avg-cp003-review:AVG-QL-152:0","avg-cp003-review:AVG-QL-152:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterReplacement"",""scenarioVariant"":""replaceParcelWeight"",""oldCount"":10,""newCount"":10,""oldAverage"":{""numerator"":18,""denominator"":1},""currentAverage"":{""numerator"":18,""denominator"":1},""newAverage"":{""numerator"":20,""denominator"":1},""oldValue"":{""numerator"":14,""denominator"":1},""newValue"":{""numerator"":34,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":20,""denominator"":1}}","The average weight of 10 parcels is 18 kg. A parcel of 14 kg is replaced by one of 34 kg. Find the new average.","A. 18
+B. 20
+C. 34
+D. 19","1","20","The average calculation: replace the old value inside the old total while the count stays unchanged.
+Only the total changes because replacement leaves the group size unchanged.
+$$200\div10=20$$
+Thus, after substitution, the average parcel weight is 20 kg. Exam shortcut: divide new value minus old value by the unchanged count and adjust the average. Trap: replacement does not change the group count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-153","incrementDecrementReplacementApplication","findNewAverageAfterReplacement","Easy","AVERAGE","AVG-001:AVG-QL-153:avg-cp003-review:AVG-QL-153:0","avg-cp003-review:AVG-QL-153:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterReplacement"",""scenarioVariant"":""replacePrice"",""oldCount"":5,""newCount"":5,""oldAverage"":{""numerator"":800,""denominator"":1},""currentAverage"":{""numerator"":800,""denominator"":1},""newAverage"":{""numerator"":770,""denominator"":1},""oldValue"":{""numerator"":860,""denominator"":1},""newValue"":{""numerator"":710,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":770,""denominator"":1}}","The average of 5 prices is ₹800. One price, ₹860, is replaced by ₹710. Find the new average price.","A. 942
+B. 628
+C. 800
+D. 770","3","770","Replace the old value inside the old total while the count stays unchanged; obtain the average.
+Only the total changes because replacement leaves the group size unchanged.
+$$3850\div5=770$$
+Thus, after substitution, the average price is ₹770. Exam shortcut: divide new value minus old value by the unchanged count and adjust the average. Trap: replacement does not change the group count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-154","incrementDecrementReplacementApplication","findNewAverageAfterReplacement","Easy","AVERAGE","AVG-001:AVG-QL-154:avg-cp003-review:AVG-QL-154:0","avg-cp003-review:AVG-QL-154:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterReplacement"",""scenarioVariant"":""replacePlayerAge"",""oldCount"":11,""newCount"":11,""oldAverage"":{""numerator"":30,""denominator"":1},""currentAverage"":{""numerator"":30,""denominator"":1},""newAverage"":{""numerator"":31,""denominator"":1},""oldValue"":{""numerator"":28,""denominator"":1},""newValue"":{""numerator"":39,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":31,""denominator"":1}}","The average age of 11 players is 30 years. A player aged 28 is replaced by one aged 39. Find the new average.","A. 30
+B. 31
+C. 39
+D. 32","1","31","Obtain the average: replace the old value inside the old total while the count stays unchanged.
+Only the total changes because replacement leaves the group size unchanged.
+$$\text{New average}=341\div11=31$$
+Thus, after substitution, the average player age is 31 years. Exam shortcut: divide new value minus old value by the unchanged count and adjust the average. Trap: replacement does not change the group count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-155","incrementDecrementReplacementApplication","findNewAverageAfterReplacement","Easy","AVERAGE","AVG-001:AVG-QL-155:avg-cp003-review:AVG-QL-155:0","avg-cp003-review:AVG-QL-155:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterReplacement"",""scenarioVariant"":""replaceDaySales"",""oldCount"":15,""newCount"":15,""oldAverage"":{""numerator"":2500,""denominator"":1},""currentAverage"":{""numerator"":2500,""denominator"":1},""newAverage"":{""numerator"":2400,""denominator"":1},""oldValue"":{""numerator"":2700,""denominator"":1},""newValue"":{""numerator"":1200,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":2400,""denominator"":1}}","The average sale for 15 days is ₹2,500. Sales of ₹2,700 are replaced by ₹1,200. Find the corrected average.","A. 2580
+B. 2320
+C. 2500
+D. 2400","3","2400","Find the average from this: replace the old value inside the old total while the count stays unchanged.
+Only the total changes because replacement leaves the group size unchanged.
+$$36000\div15=2400$$
+Thus, after substitution, the average daily sales is ₹2400. Exam shortcut: divide new value minus old value by the unchanged count and adjust the average. Trap: replacement does not change the group count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-156","incrementDecrementReplacementApplication","findNewAverageAfterReplacement","Easy","AVERAGE","AVG-001:AVG-QL-156:avg-cp003-review:AVG-QL-156:0","avg-cp003-review:AVG-QL-156:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterReplacement"",""scenarioVariant"":""replaceReading"",""oldCount"":6,""newCount"":6,""oldAverage"":{""numerator"":75,""denominator"":1},""currentAverage"":{""numerator"":75,""denominator"":1},""newAverage"":{""numerator"":74,""denominator"":1},""oldValue"":{""numerator"":77,""denominator"":1},""newValue"":{""numerator"":71,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":74,""denominator"":1}}","The average of 6 readings is 75. A reading of 77 is changed to 71. Find the new average.","A. 75
+B. 74
+C. 71
+D. 73","1","74","Replace the old value inside the old total while the count stays unchanged; evaluate the average.
+Only the total changes because replacement leaves the group size unchanged.
+$$444\div6=74$$
+Thus, after substitution, the average reading is 74. Exam shortcut: divide new value minus old value by the unchanged count and adjust the average. Trap: replacement does not change the group count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-157","incrementDecrementReplacementApplication","findNewAverageAfterReplacement","Medium","AVERAGE","AVG-001:AVG-QL-157:avg-cp003-review:AVG-QL-157:0","avg-cp003-review:AVG-QL-157:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterReplacement"",""scenarioVariant"":""replaceMemberAfterYears"",""oldCount"":10,""newCount"":10,""oldAverage"":{""numerator"":42,""denominator"":1},""currentAverage"":{""numerator"":47,""denominator"":1},""newAverage"":{""numerator"":49,""denominator"":1},""oldValue"":{""numerator"":43,""denominator"":1},""newValue"":{""numerator"":63,""denominator"":1},""yearsElapsed"":5,""exactAnswer"":{""numerator"":49,""denominator"":1}}","The average age of 10 family members is 42 years. After 5 years, a member aged 43 is replaced by one aged 63. Find the new average.","A. 47
+B. 63
+C. 48
+D. 49","3","49","After 5 years, update every original age before forming the old total.
+Only the total changes because replacement leaves the group size unchanged.
+$$490\div10=49$$
+Thus, after substitution, the average family age is 49 years. Exam shortcut: divide new value minus old value by the unchanged count and adjust the average. Trap: replacement does not change the group count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-158","incrementDecrementReplacementApplication","findNewAverageAfterReplacement","Medium","AVERAGE","AVG-001:AVG-QL-158:avg-cp003-review:AVG-QL-158:0","avg-cp003-review:AVG-QL-158:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterReplacement"",""scenarioVariant"":""teacherReplacedAfterYears"",""oldCount"":5,""newCount"":5,""oldAverage"":{""numerator"":40,""denominator"":1},""currentAverage"":{""numerator"":42,""denominator"":1},""newAverage"":{""numerator"":43,""denominator"":1},""oldValue"":{""numerator"":40,""denominator"":1},""newValue"":{""numerator"":45,""denominator"":1},""yearsElapsed"":2,""exactAnswer"":{""numerator"":43,""denominator"":1}}","The average age of 5 people is 40 years. After 2 years, a teacher aged 40 is replaced by one aged 45. Find the new average.","A. 51
+B. 43
+C. 34
+D. 42","1","43","After 2 years, update every original age before forming the old total.
+Only the total changes because replacement leaves the group size unchanged.
+$$215\div5=43$$
+Thus, after substitution, the average teacher age is 43 years. Exam shortcut: divide new value minus old value by the unchanged count and adjust the average. Trap: replacement does not change the group count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-159","incrementDecrementReplacementApplication","findNewAverageAfterReplacement","Medium","AVERAGE","AVG-001:AVG-QL-159:avg-cp003-review:AVG-QL-159:0","avg-cp003-review:AVG-QL-159:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterReplacement"",""scenarioVariant"":""workerReplacedAfterYears"",""oldCount"":12,""newCount"":12,""oldAverage"":{""numerator"":35,""denominator"":1},""currentAverage"":{""numerator"":38,""denominator"":1},""newAverage"":{""numerator"":40,""denominator"":1},""oldValue"":{""numerator"":34,""denominator"":1},""newValue"":{""numerator"":58,""denominator"":1},""yearsElapsed"":3,""exactAnswer"":{""numerator"":40,""denominator"":1}}","The average age of 12 workers is 35 years. After 3 years, a worker aged 34 is replaced by one aged 58. Find the new average.","A. 38
+B. 58
+C. 39
+D. 40","3","40","After 3 years, update every original age before forming the old total.
+Only the total changes because replacement leaves the group size unchanged.
+$$480\div12=40$$
+Thus, after substitution, the average worker age is 40 years. Exam shortcut: divide new value minus old value by the unchanged count and adjust the average. Trap: replacement does not change the group count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-160","incrementDecrementReplacementApplication","findNewAverageAfterReplacement","Easy","AVERAGE","AVG-001:AVG-QL-160:avg-cp003-review:AVG-QL-160:0","avg-cp003-review:AVG-QL-160:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findNewAverageAfterReplacement"",""scenarioVariant"":""replaceValueDecrease"",""oldCount"":6,""newCount"":6,""oldAverage"":{""numerator"":40,""denominator"":1},""currentAverage"":{""numerator"":40,""denominator"":1},""newAverage"":{""numerator"":38,""denominator"":1},""oldValue"":{""numerator"":44,""denominator"":1},""newValue"":{""numerator"":32,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":38,""denominator"":1}}","The average of 6 values is 40. Replacing 44 with 32 changes the set. Find the new average.","A. 40
+B. 32
+C. 37
+D. 38","3","38","Replace the old value inside the old total while the count stays unchanged; work out the average.
+Only the total changes because replacement leaves the group size unchanged.
+$$\text{New average}=228\div6=38$$
+Thus, after substitution, the average reading is 38. Exam shortcut: divide new value minus old value by the unchanged count and adjust the average. Trap: replacement does not change the group count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-161","incrementDecrementReplacementApplication","findAddedMemberValueFromShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-161:avg-cp003-review:AVG-QL-161:0","avg-cp003-review:AVG-QL-161:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findAddedMemberValueFromShift"",""scenarioVariant"":""findAddedNumber"",""oldCount"":6,""newCount"":7,""oldAverage"":{""numerator"":40,""denominator"":1},""currentAverage"":{""numerator"":40,""denominator"":1},""newAverage"":{""numerator"":36,""denominator"":1},""addedValue"":{""numerator"":12,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":12,""denominator"":1}}","The average of 6 numbers is 40. After one number is added, the average becomes 36. Find the added number.","A. -24
+B. 12
+C. 36
+D. -4","1","12","Start here for the missing value: the changed value comes from the difference between the old and new totals.
+The enlarged group uses one additional observation after the incoming value is added.
+$$Added value=252-240=12$$
+Thus, after substitution, the added number is 12. Exam shortcut: multiply the average rise by the old count, then add the new average. Trap: use the old count in the product and include the new average.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-162","incrementDecrementReplacementApplication","findAddedMemberValueFromShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-162:avg-cp003-review:AVG-QL-162:0","avg-cp003-review:AVG-QL-162:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findAddedMemberValueFromShift"",""scenarioVariant"":""findNextTestScore"",""oldCount"":10,""newCount"":11,""oldAverage"":{""numerator"":70,""denominator"":1},""currentAverage"":{""numerator"":70,""denominator"":1},""newAverage"":{""numerator"":67,""denominator"":1},""addedValue"":{""numerator"":37,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":37,""denominator"":1}}","A student's average after 10 tests is 70. After one more test, it becomes 67. Find the marks in the next test.","A. -30
+B. 67
+C. -3
+D. 37","3","37","The changed value comes from the difference between the old and new totals.
+The enlarged group uses one additional observation after the incoming value is added.
+$$Added value=737-700=37$$
+So, evaluating the expression gives the marks in the next test is 37. Exam shortcut: multiply the average rise by the old count, then add the new average. Trap: use the old count in the product and include the new average.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-163","incrementDecrementReplacementApplication","findAddedMemberValueFromShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-163:avg-cp003-review:AVG-QL-163:0","avg-cp003-review:AVG-QL-163:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findAddedMemberValueFromShift"",""scenarioVariant"":""findEmployeeSalary"",""oldCount"":12,""newCount"":13,""oldAverage"":{""numerator"":25000,""denominator"":1},""currentAverage"":{""numerator"":25000,""denominator"":1},""newAverage"":{""numerator"":25500,""denominator"":1},""addedValue"":{""numerator"":31500,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":31500,""denominator"":1}}","The average salary of 12 employees is ₹25,000. After a new employee joins, it becomes ₹25,500. Find the new salary.","A. 6000
+B. 31500
+C. 25500
+D. 500","1","31500","The missing value: the changed value comes from the difference between the old and new totals.
+The enlarged group uses one additional observation after the incoming value is added.
+$$Added value=331500-300000=31500$$
+So, evaluating the expression gives the new employee's salary is ₹31500. Exam shortcut: multiply the average rise by the old count, then add the new average. Trap: use the old count in the product and include the new average.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-164","incrementDecrementReplacementApplication","findAddedMemberValueFromShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-164:avg-cp003-review:AVG-QL-164:0","avg-cp003-review:AVG-QL-164:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findAddedMemberValueFromShift"",""scenarioVariant"":""findPersonWeight"",""oldCount"":10,""newCount"":11,""oldAverage"":{""numerator"":50,""denominator"":1},""currentAverage"":{""numerator"":50,""denominator"":1},""newAverage"":{""numerator"":49,""denominator"":1},""addedValue"":{""numerator"":39,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":39,""denominator"":1}}","The average weight of 10 people is 50 kg. After another person joins, it becomes 49 kg. Find the person's weight.","A. -10
+B. 49
+C. -1
+D. 39","3","39","For the missing value, the changed value comes from the difference between the old and new totals.
+The enlarged group uses one additional observation after the incoming value is added.
+$$Added value=539-500=39$$
+So, evaluating the expression gives the new person's weight is 39 kg. Exam shortcut: multiply the average rise by the old count, then add the new average. Trap: use the old count in the product and include the new average.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-165","incrementDecrementReplacementApplication","findAddedMemberValueFromShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-165:avg-cp003-review:AVG-QL-165:0","avg-cp003-review:AVG-QL-165:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findAddedMemberValueFromShift"",""scenarioVariant"":""findNewDaySales"",""oldCount"":7,""newCount"":8,""oldAverage"":{""numerator"":3000,""denominator"":1},""currentAverage"":{""numerator"":3000,""denominator"":1},""newAverage"":{""numerator"":2700,""denominator"":1},""addedValue"":{""numerator"":600,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":600,""denominator"":1}}","A shop's average sale for 7 days is ₹3,000. After the next day, it becomes ₹2,700. Find that day's sales.","A. -2100
+B. 600
+C. 2700
+D. -300","1","600","The changed value comes from the difference between the old and new totals; find the missing value.
+The enlarged group uses one additional observation after the incoming value is added.
+$$Added value=21600-21000=600$$
+So, evaluating the expression gives the next day's sales is ₹600. Exam shortcut: multiply the average rise by the old count, then add the new average. Trap: use the old count in the product and include the new average.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-166","incrementDecrementReplacementApplication","findAddedMemberValueFromShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-166:avg-cp003-review:AVG-QL-166:0","avg-cp003-review:AVG-QL-166:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findAddedMemberValueFromShift"",""scenarioVariant"":""findMachineOutput"",""oldCount"":12,""newCount"":13,""oldAverage"":{""numerator"":90,""denominator"":1},""currentAverage"":{""numerator"":90,""denominator"":1},""newAverage"":{""numerator"":92,""denominator"":1},""addedValue"":{""numerator"":116,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":116,""denominator"":1}}","The average output of 12 machines is 90 units. After adding one machine, it becomes 92. Find its output.","A. 24
+B. 92
+C. 2
+D. 116","3","116","Find the missing value: the changed value comes from the difference between the old and new totals.
+The enlarged group uses one additional observation after the incoming value is added.
+$$Added value=1196-1080=116$$
+So, evaluating the expression gives the new machine's output is 116 units. Exam shortcut: multiply the average rise by the old count, then add the new average. Trap: use the old count in the product and include the new average.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-167","incrementDecrementReplacementApplication","findAddedMemberValueFromShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-167:avg-cp003-review:AVG-QL-167:0","avg-cp003-review:AVG-QL-167:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findAddedMemberValueFromShift"",""scenarioVariant"":""findFamilyMemberAge"",""oldCount"":10,""newCount"":11,""oldAverage"":{""numerator"":35,""denominator"":1},""currentAverage"":{""numerator"":35,""denominator"":1},""newAverage"":{""numerator"":36,""denominator"":1},""addedValue"":{""numerator"":46,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":46,""denominator"":1}}","The average age of 10 people is 35 years. After another person joins, it becomes 36. Find the person's age.","A. 10
+B. 46
+C. 36
+D. 1","1","46","The changed value comes from the difference between the old and new totals; calculate the missing value.
+The enlarged group uses one additional observation after the incoming value is added.
+$$Added value=396-350=46$$
+So, evaluating the expression gives the joining member's age is 46 years. Exam shortcut: multiply the average rise by the old count, then add the new average. Trap: use the old count in the product and include the new average.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-168","incrementDecrementReplacementApplication","findAddedMemberValueFromShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-168:avg-cp003-review:AVG-QL-168:0","avg-cp003-review:AVG-QL-168:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findAddedMemberValueFromShift"",""scenarioVariant"":""findPlayerAge"",""oldCount"":11,""newCount"":12,""oldAverage"":{""numerator"":32,""denominator"":1},""currentAverage"":{""numerator"":32,""denominator"":1},""newAverage"":{""numerator"":31,""denominator"":1},""addedValue"":{""numerator"":20,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":20,""denominator"":1}}","The average age of 11 players is 32 years. A new player changes it to 31. Find the player's age.","A. -11
+B. 31
+C. -1
+D. 20","3","20","To get the missing value, the changed value comes from the difference between the old and new totals.
+The enlarged group uses one additional observation after the incoming value is added.
+$$Added value=372-352=20$$
+So, evaluating the expression gives the joining player's age is 20 years. Exam shortcut: multiply the average rise by the old count, then add the new average. Trap: use the old count in the product and include the new average.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-169","incrementDecrementReplacementApplication","findAddedMemberValueFromShift","Hard","MEMBER_VALUE","AVG-001:AVG-QL-169:avg-cp003-review:AVG-QL-169:0","avg-cp003-review:AVG-QL-169:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findAddedMemberValueFromShift"",""scenarioVariant"":""findTeacherAgeAfterYears"",""oldCount"":15,""newCount"":16,""oldAverage"":{""numerator"":17,""denominator"":1},""currentAverage"":{""numerator"":19,""denominator"":1},""newAverage"":{""numerator"":20,""denominator"":1},""addedValue"":{""numerator"":35,""denominator"":1},""yearsElapsed"":2,""exactAnswer"":{""numerator"":35,""denominator"":1}}","The average age of 15 students is 17 years. After 2 years, a teacher joins and the average becomes 20. Find the teacher's age.","A. 15
+B. 35
+C. 20
+D. 1","1","35","After 2 years, update every original age before forming the old total.
+The enlarged group uses one additional observation after the incoming value is added.
+$$Added value=320-285=35$$
+So, evaluating the expression gives the joining teacher's age is 35 years. Exam shortcut: multiply the average rise by the old count, then add the new average. Trap: use the old count in the product and include the new average.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-170","incrementDecrementReplacementApplication","findAddedMemberValueFromShift","Hard","MEMBER_VALUE","AVG-001:AVG-QL-170:avg-cp003-review:AVG-QL-170:0","avg-cp003-review:AVG-QL-170:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findAddedMemberValueFromShift"",""scenarioVariant"":""findChildAgeAfterYears"",""oldCount"":4,""newCount"":5,""oldAverage"":{""numerator"":30,""denominator"":1},""currentAverage"":{""numerator"":32,""denominator"":1},""newAverage"":{""numerator"":27,""denominator"":1},""addedValue"":{""numerator"":7,""denominator"":1},""yearsElapsed"":2,""exactAnswer"":{""numerator"":7,""denominator"":1}}","The average age of 4 family members is 30 years. After 2 years, a child joins and the average becomes 27. Find the child's age.","A. 2
+B. 6
+C. 8
+D. 7","3","7","After 2 years, update every original age before forming the old total.
+The enlarged group uses one additional observation after the incoming value is added.
+$$Added value=135-128=7$$
+So, evaluating the expression gives the child's age is 7 years. Exam shortcut: multiply the average rise by the old count, then add the new average. Trap: use the old count in the product and include the new average.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-171","incrementDecrementReplacementApplication","findAddedMemberValueFromShift","Hard","MEMBER_VALUE","AVG-001:AVG-QL-171:avg-cp003-review:AVG-QL-171:0","avg-cp003-review:AVG-QL-171:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findAddedMemberValueFromShift"",""scenarioVariant"":""findWorkerAgeAfterYears"",""oldCount"":8,""newCount"":9,""oldAverage"":{""numerator"":35,""denominator"":1},""currentAverage"":{""numerator"":38,""denominator"":1},""newAverage"":{""numerator"":40,""denominator"":1},""addedValue"":{""numerator"":56,""denominator"":1},""yearsElapsed"":3,""exactAnswer"":{""numerator"":56,""denominator"":1}}","The average age of 8 workers is 35 years. After 3 years, a new worker makes the average 40. Find the worker's age.","A. 16
+B. 40
+C. 2
+D. 56","3","56","After 3 years, update every original age before forming the old total.
+The enlarged group uses one additional observation after the incoming value is added.
+$$Added value=360-304=56$$
+So, evaluating the expression gives the joining worker's age is 56 years. Exam shortcut: multiply the average rise by the old count, then add the new average. Trap: use the old count in the product and include the new average.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-172","incrementDecrementReplacementApplication","findAddedMemberValueFromShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-172:avg-cp003-review:AVG-QL-172:0","avg-cp003-review:AVG-QL-172:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findAddedMemberValueFromShift"",""scenarioVariant"":""findParcelWeight"",""oldCount"":10,""newCount"":11,""oldAverage"":{""numerator"":15,""denominator"":1},""currentAverage"":{""numerator"":15,""denominator"":1},""newAverage"":{""numerator"":17,""denominator"":1},""addedValue"":{""numerator"":37,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":37,""denominator"":1}}","10 parcels have an average weight of 15 kg. After one parcel is added, the average is 17 kg. Find its weight.","A. 20
+B. 37
+C. 17
+D. 2","1","37","Compute the missing value: the changed value comes from the difference between the old and new totals.
+The enlarged group uses one additional observation after the incoming value is added.
+$$Added value=187-150=37$$
+So, evaluating the expression gives the new parcel's weight is 37 kg. Exam shortcut: multiply the average rise by the old count, then add the new average. Trap: use the old count in the product and include the new average.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-173","incrementDecrementReplacementApplication","findAddedMemberValueFromShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-173:avg-cp003-review:AVG-QL-173:0","avg-cp003-review:AVG-QL-173:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findAddedMemberValueFromShift"",""scenarioVariant"":""findAddedPrice"",""oldCount"":10,""newCount"":11,""oldAverage"":{""numerator"":400,""denominator"":1},""currentAverage"":{""numerator"":400,""denominator"":1},""newAverage"":{""numerator"":420,""denominator"":1},""addedValue"":{""numerator"":620,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":620,""denominator"":1}}","The average of 10 prices is ₹400. After another price is included, the average becomes ₹420. Find the added price.","A. 200
+B. 420
+C. 20
+D. 620","3","620","The changed value comes from the difference between the old and new totals; solve for the missing value.
+The enlarged group uses one additional observation after the incoming value is added.
+$$Added value=4620-4000=620$$
+So, evaluating the expression gives the new item's price is ₹620. Exam shortcut: multiply the average rise by the old count, then add the new average. Trap: use the old count in the product and include the new average.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-174","incrementDecrementReplacementApplication","findRemovedMemberValueFromShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-174:avg-cp003-review:AVG-QL-174:0","avg-cp003-review:AVG-QL-174:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findRemovedMemberValueFromShift"",""scenarioVariant"":""findRemovedNumber"",""oldCount"":12,""newCount"":11,""oldAverage"":{""numerator"":30,""denominator"":1},""currentAverage"":{""numerator"":30,""denominator"":1},""newAverage"":{""numerator"":26,""denominator"":1},""removedValue"":{""numerator"":74,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":74,""denominator"":1}}","The average of 12 numbers is 30. After one is removed, the average becomes 26. Find the removed number.","A. 48
+B. 74
+C. 44
+D. 26","1","74","Use this for the missing value: the changed value comes from the difference between the old and new totals.
+The reduced group uses one fewer observation after the outgoing value is removed.
+$$Removed value=360-286=74$$
+So, evaluating the expression gives the removed number is 74. Exam shortcut: multiply old average minus new average by the old count, then add the new average. Trap: multiply by the old count, not the remaining count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-175","incrementDecrementReplacementApplication","findRemovedMemberValueFromShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-175:avg-cp003-review:AVG-QL-175:0","avg-cp003-review:AVG-QL-175:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findRemovedMemberValueFromShift"",""scenarioVariant"":""findRemovedScore"",""oldCount"":12,""newCount"":11,""oldAverage"":{""numerator"":50,""denominator"":1},""currentAverage"":{""numerator"":50,""denominator"":1},""newAverage"":{""numerator"":53,""denominator"":1},""removedValue"":{""numerator"":17,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":17,""denominator"":1}}","A student's average in 12 tests is 50. After one mark is removed, it becomes 53. Find the removed mark.","A. -36
+B. 33
+C. 53
+D. 17","3","17","The missing value calculation: the changed value comes from the difference between the old and new totals.
+The reduced group uses one fewer observation after the outgoing value is removed.
+$$Removed value=600-583=17$$
+So, evaluating the expression gives the excluded mark is 17. Exam shortcut: multiply old average minus new average by the old count, then add the new average. Trap: multiply by the old count, not the remaining count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-176","incrementDecrementReplacementApplication","findRemovedMemberValueFromShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-176:avg-cp003-review:AVG-QL-176:0","avg-cp003-review:AVG-QL-176:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findRemovedMemberValueFromShift"",""scenarioVariant"":""findLeavingSalary"",""oldCount"":10,""newCount"":9,""oldAverage"":{""numerator"":30000,""denominator"":1},""currentAverage"":{""numerator"":30000,""denominator"":1},""newAverage"":{""numerator"":29500,""denominator"":1},""removedValue"":{""numerator"":34500,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":34500,""denominator"":1}}","The average salary of 10 employees is ₹30,000. After one leaves, it becomes ₹29,500. Find the employee's salary.","A. 5000
+B. 34500
+C. 4500
+D. 29500","1","34500","The changed value comes from the difference between the old and new totals; obtain the missing value.
+The reduced group uses one fewer observation after the outgoing value is removed.
+$$Removed value=300000-265500=34500$$
+So, evaluating the expression gives the departing employee's salary is ₹34500. Exam shortcut: multiply old average minus new average by the old count, then add the new average. Trap: multiply by the old count, not the remaining count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-177","incrementDecrementReplacementApplication","findRemovedMemberValueFromShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-177:avg-cp003-review:AVG-QL-177:0","avg-cp003-review:AVG-QL-177:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findRemovedMemberValueFromShift"",""scenarioVariant"":""findLeavingWeight"",""oldCount"":10,""newCount"":9,""oldAverage"":{""numerator"":50,""denominator"":1},""currentAverage"":{""numerator"":50,""denominator"":1},""newAverage"":{""numerator"":48,""denominator"":1},""removedValue"":{""numerator"":68,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":68,""denominator"":1}}","The average weight of 10 people is 50 kg. After one leaves, it becomes 48 kg. Find that person's weight.","A. 20
+B. 18
+C. 48
+D. 68","3","68","Obtain the missing value: the changed value comes from the difference between the old and new totals.
+The reduced group uses one fewer observation after the outgoing value is removed.
+$$Removed value=500-432=68$$
+So, evaluating the expression gives the departing person's weight is 68 kg. Exam shortcut: multiply old average minus new average by the old count, then add the new average. Trap: multiply by the old count, not the remaining count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-178","incrementDecrementReplacementApplication","findRemovedMemberValueFromShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-178:avg-cp003-review:AVG-QL-178:0","avg-cp003-review:AVG-QL-178:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findRemovedMemberValueFromShift"",""scenarioVariant"":""findRemovedDaySales"",""oldCount"":15,""newCount"":14,""oldAverage"":{""numerator"":3000,""denominator"":1},""currentAverage"":{""numerator"":3000,""denominator"":1},""newAverage"":{""numerator"":2900,""denominator"":1},""removedValue"":{""numerator"":4400,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":4400,""denominator"":1}}","A shop's average sale for 15 days is ₹3,000. After one day is excluded, it becomes ₹2,900. Find that day's sales.","A. 1500
+B. 4400
+C. 1400
+D. 2900","1","4400","Find the missing value from this: the changed value comes from the difference between the old and new totals.
+The reduced group uses one fewer observation after the outgoing value is removed.
+$$Removed value=45000-40600=4400$$
+So, evaluating the expression gives the excluded day's sales is ₹4400. Exam shortcut: multiply old average minus new average by the old count, then add the new average. Trap: multiply by the old count, not the remaining count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-179","incrementDecrementReplacementApplication","findRemovedMemberValueFromShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-179:avg-cp003-review:AVG-QL-179:0","avg-cp003-review:AVG-QL-179:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findRemovedMemberValueFromShift"",""scenarioVariant"":""findRemovedMachineOutput"",""oldCount"":6,""newCount"":5,""oldAverage"":{""numerator"":90,""denominator"":1},""currentAverage"":{""numerator"":90,""denominator"":1},""newAverage"":{""numerator"":88,""denominator"":1},""removedValue"":{""numerator"":100,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":100,""denominator"":1}}","The average output of 6 machines is 90 units. After one is removed, it becomes 88. Find its output.","A. 12
+B. 10
+C. 88
+D. 100","3","100","The changed value comes from the difference between the old and new totals; evaluate the missing value.
+The reduced group uses one fewer observation after the outgoing value is removed.
+$$Removed value=540-440=100$$
+So, evaluating the expression gives the removed machine's output is 100 units. Exam shortcut: multiply old average minus new average by the old count, then add the new average. Trap: multiply by the old count, not the remaining count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-180","incrementDecrementReplacementApplication","findRemovedMemberValueFromShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-180:avg-cp003-review:AVG-QL-180:0","avg-cp003-review:AVG-QL-180:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findRemovedMemberValueFromShift"",""scenarioVariant"":""findLeavingAge"",""oldCount"":6,""newCount"":5,""oldAverage"":{""numerator"":28,""denominator"":1},""currentAverage"":{""numerator"":28,""denominator"":1},""newAverage"":{""numerator"":26,""denominator"":1},""removedValue"":{""numerator"":38,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":38,""denominator"":1}}","The average age of 6 people is 28 years. After one leaves, it becomes 26. Find the person's age.","A. 12
+B. 10
+C. 26
+D. 38","3","38","For the missing value, start here: the changed value comes from the difference between the old and new totals.
+The reduced group uses one fewer observation after the outgoing value is removed.
+$$Removed value=168-130=38$$
+So, evaluating the expression gives the departing member's age is 38 years. Exam shortcut: multiply old average minus new average by the old count, then add the new average. Trap: multiply by the old count, not the remaining count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-181","incrementDecrementReplacementApplication","findRemovedMemberValueFromShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-181:avg-cp003-review:AVG-QL-181:0","avg-cp003-review:AVG-QL-181:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findRemovedMemberValueFromShift"",""scenarioVariant"":""findLeavingPlayerAge"",""oldCount"":11,""newCount"":10,""oldAverage"":{""numerator"":26,""denominator"":1},""currentAverage"":{""numerator"":26,""denominator"":1},""newAverage"":{""numerator"":25,""denominator"":1},""removedValue"":{""numerator"":36,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":36,""denominator"":1}}","The average age of 11 players is 26 years. After one leaves, it becomes 25. Find the player's age.","A. 11
+B. 36
+C. 10
+D. 25","1","36","The missing value starts here: the changed value comes from the difference between the old and new totals.
+The reduced group uses one fewer observation after the outgoing value is removed.
+$$Removed value=286-250=36$$
+So, evaluating the expression gives the departing player's age is 36 years. Exam shortcut: multiply old average minus new average by the old count, then add the new average. Trap: multiply by the old count, not the remaining count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-182","incrementDecrementReplacementApplication","findRemovedMemberValueFromShift","Hard","MEMBER_VALUE","AVG-001:AVG-QL-182:avg-cp003-review:AVG-QL-182:0","avg-cp003-review:AVG-QL-182:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findRemovedMemberValueFromShift"",""scenarioVariant"":""findLeavingAgeAfterYears"",""oldCount"":5,""newCount"":4,""oldAverage"":{""numerator"":42,""denominator"":1},""currentAverage"":{""numerator"":45,""denominator"":1},""newAverage"":{""numerator"":47,""denominator"":1},""removedValue"":{""numerator"":37,""denominator"":1},""yearsElapsed"":3,""exactAnswer"":{""numerator"":37,""denominator"":1}}","The average age of 5 family members is 42 years. After 3 years, one leaves and the average becomes 47. Find that person's age.","A. -10
+B. 8
+C. 47
+D. 37","3","37","After 3 years, update every original age before forming the old total.
+The reduced group uses one fewer observation after the outgoing value is removed.
+$$Removed value=225-188=37$$
+So, evaluating the expression gives the departing member's age is 37 years. Exam shortcut: multiply old average minus new average by the old count, then add the new average. Trap: multiply by the old count, not the remaining count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-183","incrementDecrementReplacementApplication","findRemovedMemberValueFromShift","Hard","MEMBER_VALUE","AVG-001:AVG-QL-183:avg-cp003-review:AVG-QL-183:0","avg-cp003-review:AVG-QL-183:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findRemovedMemberValueFromShift"",""scenarioVariant"":""findRetiringAgeAfterYears"",""oldCount"":5,""newCount"":4,""oldAverage"":{""numerator"":40,""denominator"":1},""currentAverage"":{""numerator"":44,""denominator"":1},""newAverage"":{""numerator"":42,""denominator"":1},""removedValue"":{""numerator"":52,""denominator"":1},""yearsElapsed"":4,""exactAnswer"":{""numerator"":52,""denominator"":1}}","The average age of 5 employees is 40 years. After 4 years, one retires and the average becomes 42. Find the retiree's age.","A. 10
+B. 52
+C. 8
+D. 42","1","52","After 4 years, update every original age before forming the old total.
+The reduced group uses one fewer observation after the outgoing value is removed.
+$$Removed value=220-168=52$$
+So, evaluating the expression gives the departing worker's age is 52 years. Exam shortcut: multiply old average minus new average by the old count, then add the new average. Trap: multiply by the old count, not the remaining count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-184","incrementDecrementReplacementApplication","findRemovedMemberValueFromShift","Hard","MEMBER_VALUE","AVG-001:AVG-QL-184:avg-cp003-review:AVG-QL-184:0","avg-cp003-review:AVG-QL-184:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findRemovedMemberValueFromShift"",""scenarioVariant"":""findStudentAgeAfterYears"",""oldCount"":10,""newCount"":9,""oldAverage"":{""numerator"":16,""denominator"":1},""currentAverage"":{""numerator"":17,""denominator"":1},""newAverage"":{""numerator"":18,""denominator"":1},""removedValue"":{""numerator"":8,""denominator"":1},""yearsElapsed"":1,""exactAnswer"":{""numerator"":8,""denominator"":1}}","The average age of 10 students is 16 years. After 1 year, one leaves and the average becomes 18. Find the student's age.","A. -10
+B. 9
+C. 18
+D. 8","3","8","After 1 years, update every original age before forming the old total.
+The reduced group uses one fewer observation after the outgoing value is removed.
+$$Removed value=170-162=8$$
+So, evaluating the expression gives the departing student's age is 8 years. Exam shortcut: multiply old average minus new average by the old count, then add the new average. Trap: multiply by the old count, not the remaining count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-185","incrementDecrementReplacementApplication","findRemovedMemberValueFromShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-185:avg-cp003-review:AVG-QL-185:0","avg-cp003-review:AVG-QL-185:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findRemovedMemberValueFromShift"",""scenarioVariant"":""findRemovedPrice"",""oldCount"":6,""newCount"":5,""oldAverage"":{""numerator"":500,""denominator"":1},""currentAverage"":{""numerator"":500,""denominator"":1},""newAverage"":{""numerator"":520,""denominator"":1},""removedValue"":{""numerator"":400,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":400,""denominator"":1}}","The average of 6 prices is ₹500. After one price is removed, the average becomes ₹520. Find the removed price.","A. -120
+B. 400
+C. 100
+D. 520","1","400","The changed value comes from the difference between the old and new totals.
+The reduced group uses one fewer observation after the outgoing value is removed.
+$$Removed value=3000-2600=400$$
+Therefore, we obtain the removed item's price is ₹400. Exam shortcut: multiply old average minus new average by the old count, then add the new average. Trap: multiply by the old count, not the remaining count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-186","incrementDecrementReplacementApplication","findReplacementValueFromShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-186:avg-cp003-review:AVG-QL-186:0","avg-cp003-review:AVG-QL-186:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findReplacementValueFromShift"",""scenarioVariant"":""findNewReplacementNumber"",""oldCount"":15,""newCount"":15,""oldAverage"":{""numerator"":45,""denominator"":1},""currentAverage"":{""numerator"":45,""denominator"":1},""newAverage"":{""numerator"":42,""denominator"":1},""oldValue"":{""numerator"":51,""denominator"":1},""newValue"":{""numerator"":6,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":6,""denominator"":1}}","The average of 15 numbers is 45. Replacing 51 makes the average 42. Find the new value.","A. 96
+B. 48
+C. 51
+D. 6","3","6","The missing value: the changed value comes from the difference between the old and new totals.
+Only the total changes because replacement leaves the group size unchanged.
+$$51-45=6$$
+Therefore, we obtain the replacement number is 6. Exam shortcut: multiply the average change by the group count and add it to the replaced value. Trap: the count stays unchanged during replacement.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-187","incrementDecrementReplacementApplication","findReplacementValueFromShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-187:avg-cp003-review:AVG-QL-187:0","avg-cp003-review:AVG-QL-187:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findReplacementValueFromShift"",""scenarioVariant"":""findCorrectScore"",""oldCount"":12,""newCount"":12,""oldAverage"":{""numerator"":50,""denominator"":1},""currentAverage"":{""numerator"":50,""denominator"":1},""newAverage"":{""numerator"":47,""denominator"":1},""oldValue"":{""numerator"":56,""denominator"":1},""newValue"":{""numerator"":20,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":20,""denominator"":1}}","The average of 12 marks is 50. Replacing 56 makes it 47. Find the new mark.","A. 92
+B. 20
+C. 53
+D. 56","1","20","For the missing value, the changed value comes from the difference between the old and new totals.
+Only the total changes because replacement leaves the group size unchanged.
+$$56-36=20$$
+Therefore, we obtain the corrected mark is 20. Exam shortcut: multiply the average change by the group count and add it to the replaced value. Trap: the count stays unchanged during replacement.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-188","incrementDecrementReplacementApplication","findReplacementValueFromShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-188:avg-cp003-review:AVG-QL-188:0","avg-cp003-review:AVG-QL-188:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findReplacementValueFromShift"",""scenarioVariant"":""findNewSalary"",""oldCount"":15,""newCount"":15,""oldAverage"":{""numerator"":45000,""denominator"":1},""currentAverage"":{""numerator"":45000,""denominator"":1},""newAverage"":{""numerator"":45500,""denominator"":1},""oldValue"":{""numerator"":44000,""denominator"":1},""newValue"":{""numerator"":51500,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":51500,""denominator"":1}}","The average salary of 15 employees is ₹45,000. Replacing ₹44,000 changes it to ₹45,500. Find the new salary.","A. 36500
+B. 44500
+C. 44000
+D. 51500","3","51500","The changed value comes from the difference between the old and new totals; find the missing value.
+Only the total changes because replacement leaves the group size unchanged.
+$$44000+7500=51500$$
+Therefore, we obtain the replacement employee's salary is ₹51500. Exam shortcut: multiply the average change by the group count and add it to the replaced value. Trap: the count stays unchanged during replacement.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-189","incrementDecrementReplacementApplication","findReplacementValueFromShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-189:avg-cp003-review:AVG-QL-189:0","avg-cp003-review:AVG-QL-189:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findReplacementValueFromShift"",""scenarioVariant"":""findNewOutput"",""oldCount"":10,""newCount"":10,""oldAverage"":{""numerator"":40,""denominator"":1},""currentAverage"":{""numerator"":40,""denominator"":1},""newAverage"":{""numerator"":45,""denominator"":1},""oldValue"":{""numerator"":30,""denominator"":1},""newValue"":{""numerator"":80,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":80,""denominator"":1}}","The average output of 10 machines is 40 units. Replacing output 30 changes it to 45. Find the new output.","A. -20
+B. 80
+C. 35
+D. 30","1","80","Find the missing value: the changed value comes from the difference between the old and new totals.
+Only the total changes because replacement leaves the group size unchanged.
+$$30+50=80$$
+Therefore, we obtain the replacement machine's output is 80 units. Exam shortcut: multiply the average change by the group count and add it to the replaced value. Trap: the count stays unchanged during replacement.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-190","incrementDecrementReplacementApplication","findReplacementValueFromShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-190:avg-cp003-review:AVG-QL-190:0","avg-cp003-review:AVG-QL-190:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findReplacementValueFromShift"",""scenarioVariant"":""findNewParcelWeight"",""oldCount"":6,""newCount"":6,""oldAverage"":{""numerator"":28,""denominator"":1},""currentAverage"":{""numerator"":28,""denominator"":1},""newAverage"":{""numerator"":29,""denominator"":1},""oldValue"":{""numerator"":26,""denominator"":1},""newValue"":{""numerator"":32,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":32,""denominator"":1}}","The average weight of 6 parcels is 28 kg. Replacing a 26 kg parcel makes it 29 kg. Find the new weight.","A. 20
+B. 32
+C. 27
+D. 26","1","32","The changed value comes from the difference between the old and new totals; calculate the missing value.
+Only the total changes because replacement leaves the group size unchanged.
+$$26+6=32$$
+Therefore, we obtain the replacement parcel's weight is 32 kg. Exam shortcut: multiply the average change by the group count and add it to the replaced value. Trap: the count stays unchanged during replacement.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-191","incrementDecrementReplacementApplication","findReplacementValueFromShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-191:avg-cp003-review:AVG-QL-191:0","avg-cp003-review:AVG-QL-191:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findReplacementValueFromShift"",""scenarioVariant"":""findOldPrice"",""oldCount"":6,""newCount"":6,""oldAverage"":{""numerator"":300,""denominator"":1},""currentAverage"":{""numerator"":300,""denominator"":1},""newAverage"":{""numerator"":350,""denominator"":1},""oldValue"":{""numerator"":200,""denominator"":1},""newValue"":{""numerator"":500,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":200,""denominator"":1}}","The average of 6 prices was ₹300. After replacing one price by ₹500, it becomes ₹350. Find the old price.","A. 550
+B. 500
+C. 300
+D. 200","3","200","To get the missing value, the changed value comes from the difference between the old and new totals.
+Only the total changes because replacement leaves the group size unchanged.
+$$500-300=200$$
+Therefore, we obtain the original item price is ₹200. Exam shortcut: multiply the average change by the group count and add it to the replaced value. Trap: the count stays unchanged during replacement.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-192","incrementDecrementReplacementApplication","findReplacementValueFromShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-192:avg-cp003-review:AVG-QL-192:0","avg-cp003-review:AVG-QL-192:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findReplacementValueFromShift"",""scenarioVariant"":""findOldScore"",""oldCount"":5,""newCount"":5,""oldAverage"":{""numerator"":75,""denominator"":1},""currentAverage"":{""numerator"":75,""denominator"":1},""newAverage"":{""numerator"":72,""denominator"":1},""oldValue"":{""numerator"":81,""denominator"":1},""newValue"":{""numerator"":66,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":81,""denominator"":1}}","The average of 5 marks was 75. After replacing one mark by 66, it becomes 72. Find the old mark.","A. 63
+B. 81
+C. 66
+D. 15","1","81","The changed value comes from the difference between the old and new totals; get the missing value.
+Only the total changes because replacement leaves the group size unchanged.
+$$66+15=81$$
+Therefore, we obtain the original test mark is 81. Exam shortcut: multiply the average change by the group count and add it to the replaced value. Trap: the count stays unchanged during replacement.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-193","incrementDecrementReplacementApplication","findReplacementValueFromShift","Hard","MEMBER_VALUE","AVG-001:AVG-QL-193:avg-cp003-review:AVG-QL-193:0","avg-cp003-review:AVG-QL-193:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findReplacementValueFromShift"",""scenarioVariant"":""findNewAgeAfterYears"",""oldCount"":12,""newCount"":12,""oldAverage"":{""numerator"":38,""denominator"":1},""currentAverage"":{""numerator"":41,""denominator"":1},""newAverage"":{""numerator"":43,""denominator"":1},""oldValue"":{""numerator"":37,""denominator"":1},""newValue"":{""numerator"":61,""denominator"":1},""yearsElapsed"":3,""exactAnswer"":{""numerator"":61,""denominator"":1}}","The average age of 12 people is 38 years. After 3 years, a person aged 37 is replaced and the average becomes 43. Find the new person's age.","A. 13
+B. 39
+C. 37
+D. 61","3","61","After 3 years, update every original age before forming the old total.
+Only the total changes because replacement leaves the group size unchanged.
+$$37+24=61$$
+Therefore, we obtain the new member's age is 61 years. Exam shortcut: multiply the average change by the group count and add it to the replaced value. Trap: the count stays unchanged during replacement.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-194","incrementDecrementReplacementApplication","findReplacementValueFromShift","Hard","MEMBER_VALUE","AVG-001:AVG-QL-194:avg-cp003-review:AVG-QL-194:0","avg-cp003-review:AVG-QL-194:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findReplacementValueFromShift"",""scenarioVariant"":""findTeacherReplacementAgeAfterYears"",""oldCount"":6,""newCount"":6,""oldAverage"":{""numerator"":42,""denominator"":1},""currentAverage"":{""numerator"":45,""denominator"":1},""newAverage"":{""numerator"":46,""denominator"":1},""oldValue"":{""numerator"":43,""denominator"":1},""newValue"":{""numerator"":49,""denominator"":1},""yearsElapsed"":3,""exactAnswer"":{""numerator"":49,""denominator"":1}}","The average age of 6 people is 42 years. After 3 years, a teacher aged 43 is replaced and the average becomes 46. Find the new teacher's age.","A. 37
+B. 49
+C. 44
+D. 43","1","49","After 3 years, update every original age before forming the old total.
+Only the total changes because replacement leaves the group size unchanged.
+$$43+6=49$$
+Therefore, we obtain the new teacher's age is 49 years. Exam shortcut: multiply the average change by the group count and add it to the replaced value. Trap: the count stays unchanged during replacement.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-195","incrementDecrementReplacementApplication","findReplacementValueFromShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-195:avg-cp003-review:AVG-QL-195:0","avg-cp003-review:AVG-QL-195:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findReplacementValueFromShift"",""scenarioVariant"":""findNewDaySales"",""oldCount"":15,""newCount"":15,""oldAverage"":{""numerator"":3000,""denominator"":1},""currentAverage"":{""numerator"":3000,""denominator"":1},""newAverage"":{""numerator"":2800,""denominator"":1},""oldValue"":{""numerator"":3400,""denominator"":1},""newValue"":{""numerator"":400,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":400,""denominator"":1}}","The average sale for 15 days is ₹3,000. Replacing sales of ₹3,400 makes the average ₹2,800. Find the new sales figure.","A. 6400
+B. 3200
+C. 3400
+D. 400","3","400","Compute the missing value: the changed value comes from the difference between the old and new totals.
+Only the total changes because replacement leaves the group size unchanged.
+$$3400-3000=400$$
+Therefore, we obtain the replacement sales figure is ₹400. Exam shortcut: multiply the average change by the group count and add it to the replaced value. Trap: the count stays unchanged during replacement.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-196","incrementDecrementReplacementApplication","findReplacementValueFromShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-196:avg-cp003-review:AVG-QL-196:0","avg-cp003-review:AVG-QL-196:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findReplacementValueFromShift"",""scenarioVariant"":""findOldReading"",""oldCount"":12,""newCount"":12,""oldAverage"":{""numerator"":60,""denominator"":1},""currentAverage"":{""numerator"":60,""denominator"":1},""newAverage"":{""numerator"":58,""denominator"":1},""oldValue"":{""numerator"":64,""denominator"":1},""newValue"":{""numerator"":40,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":64,""denominator"":1}}","The average of 12 readings was 60. After replacing one reading by 40, it becomes 58. Find the old reading.","A. 38
+B. 64
+C. 40
+D. 24","1","64","The changed value comes from the difference between the old and new totals; solve for the missing value.
+Only the total changes because replacement leaves the group size unchanged.
+$$40+24=64$$
+Therefore, we obtain the original reading is 64. Exam shortcut: multiply the average change by the group count and add it to the replaced value. Trap: the count stays unchanged during replacement.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-197","incrementDecrementReplacementApplication","findInningsValueOrNewCricketAverage","Medium","MEMBER_VALUE","AVG-001:AVG-QL-197:avg-cp003-review:AVG-QL-197:0","avg-cp003-review:AVG-QL-197:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findInningsValueOrNewCricketAverage"",""scenarioVariant"":""cricketRequiredRuns1"",""oldCount"":5,""newCount"":6,""oldAverage"":{""numerator"":35,""denominator"":1},""currentAverage"":{""numerator"":35,""denominator"":1},""newAverage"":{""numerator"":37,""denominator"":1},""addedValue"":{""numerator"":47,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":47,""denominator"":1}}","A batter averages 35 runs after 5 innings. Find the score needed in the next innings to make the average 37.","A. 10
+B. 37
+C. 2
+D. 47","3","47","Use this for the missing value: the required runs equal the target run total minus the current runs.
+Use the updated run total with the updated innings count.
+$$Required score=222-175=47$$
+Therefore, we obtain the next-innings score is 47 runs. Exam shortcut: multiply the target average rise by the current innings, then add the target average. Trap: the target total includes one additional innings.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-198","incrementDecrementReplacementApplication","findInningsValueOrNewCricketAverage","Medium","MEMBER_VALUE","AVG-001:AVG-QL-198:avg-cp003-review:AVG-QL-198:0","avg-cp003-review:AVG-QL-198:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findInningsValueOrNewCricketAverage"",""scenarioVariant"":""cricketRequiredRuns2"",""oldCount"":5,""newCount"":6,""oldAverage"":{""numerator"":25,""denominator"":1},""currentAverage"":{""numerator"":25,""denominator"":1},""newAverage"":{""numerator"":27,""denominator"":1},""addedValue"":{""numerator"":37,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":37,""denominator"":1}}","After 5 innings, a batter's average is 25. Find the next score needed to raise it to 27.","A. 10
+B. 37
+C. 27
+D. 2","1","37","The missing value calculation: the required runs equal the target run total minus the current runs.
+Use the updated run total with the updated innings count.
+$$Required score=162-125=37$$
+Therefore, we obtain the next-innings score is 37 runs. Exam shortcut: multiply the target average rise by the current innings, then add the target average. Trap: the target total includes one additional innings.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-199","incrementDecrementReplacementApplication","findInningsValueOrNewCricketAverage","Medium","MEMBER_VALUE","AVG-001:AVG-QL-199:avg-cp003-review:AVG-QL-199:0","avg-cp003-review:AVG-QL-199:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findInningsValueOrNewCricketAverage"",""scenarioVariant"":""cricketRequiredRuns3"",""oldCount"":10,""newCount"":11,""oldAverage"":{""numerator"":50,""denominator"":1},""currentAverage"":{""numerator"":50,""denominator"":1},""newAverage"":{""numerator"":51,""denominator"":1},""addedValue"":{""numerator"":61,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":61,""denominator"":1}}","A player averages 50 runs in 10 innings. How many runs are needed in the next innings for an average of 51?","A. 10
+B. 51
+C. 1
+D. 61","3","61","The required runs equal the target run total minus the current runs; obtain the missing value.
+Use the updated run total with the updated innings count.
+$$Required score=561-500=61$$
+Therefore, we obtain the next-innings score is 61 runs. Exam shortcut: multiply the target average rise by the current innings, then add the target average. Trap: the target total includes one additional innings.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-200","incrementDecrementReplacementApplication","findInningsValueOrNewCricketAverage","Medium","MEMBER_VALUE","AVG-001:AVG-QL-200:avg-cp003-review:AVG-QL-200:0","avg-cp003-review:AVG-QL-200:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findInningsValueOrNewCricketAverage"",""scenarioVariant"":""cricketRequiredRuns4"",""oldCount"":8,""newCount"":9,""oldAverage"":{""numerator"":40,""denominator"":1},""currentAverage"":{""numerator"":40,""denominator"":1},""newAverage"":{""numerator"":42,""denominator"":1},""addedValue"":{""numerator"":58,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":58,""denominator"":1}}","A batter's average is 40 after 8 innings. Find the next innings score needed for an average of 42.","A. 16
+B. 58
+C. 42
+D. 2","1","58","Obtain the missing value: the required runs equal the target run total minus the current runs.
+Use the updated run total with the updated innings count.
+$$Required score=378-320=58$$
+Therefore, we obtain the next-innings score is 58 runs. Exam shortcut: multiply the target average rise by the current innings, then add the target average. Trap: the target total includes one additional innings.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-201","incrementDecrementReplacementApplication","findInningsValueOrNewCricketAverage","Medium","MEMBER_VALUE","AVG-001:AVG-QL-201:avg-cp003-review:AVG-QL-201:0","avg-cp003-review:AVG-QL-201:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findInningsValueOrNewCricketAverage"",""scenarioVariant"":""cricketRequiredRuns5"",""oldCount"":8,""newCount"":9,""oldAverage"":{""numerator"":35,""denominator"":1},""currentAverage"":{""numerator"":35,""denominator"":1},""newAverage"":{""numerator"":36,""denominator"":1},""addedValue"":{""numerator"":44,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":44,""denominator"":1}}","A cricketer has scored at an average of 35 in 8 innings. What next score will make the average 36?","A. 8
+B. 36
+C. 1
+D. 44","3","44","Find the missing value from this: the required runs equal the target run total minus the current runs.
+Use the updated run total with the updated innings count.
+$$Required score=324-280=44$$
+Therefore, we obtain the next-innings score is 44 runs. Exam shortcut: multiply the target average rise by the current innings, then add the target average. Trap: the target total includes one additional innings.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-202","incrementDecrementReplacementApplication","findInningsValueOrNewCricketAverage","Medium","MEMBER_VALUE","AVG-001:AVG-QL-202:avg-cp003-review:AVG-QL-202:0","avg-cp003-review:AVG-QL-202:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findInningsValueOrNewCricketAverage"",""scenarioVariant"":""cricketRequiredRuns6"",""oldCount"":6,""newCount"":7,""oldAverage"":{""numerator"":45,""denominator"":1},""currentAverage"":{""numerator"":45,""denominator"":1},""newAverage"":{""numerator"":46,""denominator"":1},""addedValue"":{""numerator"":52,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":52,""denominator"":1}}","The batting average after 6 innings is 45. Find the score required in the next innings to reach 46.","A. 6
+B. 52
+C. 46
+D. 1","1","52","The required runs equal the target run total minus the current runs; evaluate the missing value.
+Use the updated run total with the updated innings count.
+$$Required score=322-270=52$$
+Therefore, we obtain the next-innings score is 52 runs. Exam shortcut: multiply the target average rise by the current innings, then add the target average. Trap: the target total includes one additional innings.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-203","incrementDecrementReplacementApplication","findInningsValueOrNewCricketAverage","Easy","AVERAGE","AVG-001:AVG-QL-203:avg-cp003-review:AVG-QL-203:0","avg-cp003-review:AVG-QL-203:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findInningsValueOrNewCricketAverage"",""scenarioVariant"":""cricketNewAverage1"",""oldCount"":8,""newCount"":9,""oldAverage"":{""numerator"":35,""denominator"":1},""currentAverage"":{""numerator"":35,""denominator"":1},""newAverage"":{""numerator"":38,""denominator"":1},""addedValue"":{""numerator"":62,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":38,""denominator"":1}}","A batter averages 35 runs after 8 innings and scores 62 next. Find the new average.","A. 35
+B. 62
+C. 37
+D. 38","3","38","For the average, start here: the previous run total and next score must be combined before division by the new innings count.
+Use the updated run total with the updated innings count.
+$$\text{New average}=342\div9=38$$
+Therefore, we obtain the batting average is 38 runs. Exam shortcut: spread the next score's difference from the old average over the new innings count. Trap: include the new innings in the denominator.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-204","incrementDecrementReplacementApplication","findInningsValueOrNewCricketAverage","Easy","AVERAGE","AVG-001:AVG-QL-204:avg-cp003-review:AVG-QL-204:0","avg-cp003-review:AVG-QL-204:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findInningsValueOrNewCricketAverage"",""scenarioVariant"":""cricketNewAverage2"",""oldCount"":6,""newCount"":7,""oldAverage"":{""numerator"":30,""denominator"":1},""currentAverage"":{""numerator"":30,""denominator"":1},""newAverage"":{""numerator"":33,""denominator"":1},""addedValue"":{""numerator"":51,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":33,""denominator"":1}}","A player has an average of 30 after 6 innings. After scoring 51, what is the new average?","A. 30
+B. 33
+C. 51
+D. 32","1","33","The average starts here: the previous run total and next score must be combined before division by the new innings count.
+Use the updated run total with the updated innings count.
+$$231\div7=33$$
+Therefore, we obtain the batting average is 33 runs. Exam shortcut: spread the next score's difference from the old average over the new innings count. Trap: include the new innings in the denominator.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-205","incrementDecrementReplacementApplication","findInningsValueOrNewCricketAverage","Easy","AVERAGE","AVG-001:AVG-QL-205:avg-cp003-review:AVG-QL-205:0","avg-cp003-review:AVG-QL-205:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findInningsValueOrNewCricketAverage"",""scenarioVariant"":""cricketNewAverage3"",""oldCount"":6,""newCount"":7,""oldAverage"":{""numerator"":50,""denominator"":1},""currentAverage"":{""numerator"":50,""denominator"":1},""newAverage"":{""numerator"":53,""denominator"":1},""addedValue"":{""numerator"":71,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":53,""denominator"":1}}","The batting average is 50 after 6 innings. A score of 71 is added. Find the new average.","A. 50
+B. 71
+C. 52
+D. 53","3","53","Apply this for the average: the previous run total and next score must be combined before division by the new innings count.
+Use the updated run total with the updated innings count.
+$$\text{Average}=371\div7=53$$
+Therefore, we obtain the batting average is 53 runs. Exam shortcut: spread the next score's difference from the old average over the new innings count. Trap: include the new innings in the denominator.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-206","incrementDecrementReplacementApplication","findInningsValueOrNewCricketAverage","Easy","AVERAGE","AVG-001:AVG-QL-206:avg-cp003-review:AVG-QL-206:0","avg-cp003-review:AVG-QL-206:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findInningsValueOrNewCricketAverage"",""scenarioVariant"":""cricketNewAverage4"",""oldCount"":6,""newCount"":7,""oldAverage"":{""numerator"":30,""denominator"":1},""currentAverage"":{""numerator"":30,""denominator"":1},""newAverage"":{""numerator"":33,""denominator"":1},""addedValue"":{""numerator"":51,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":33,""denominator"":1}}","A batter has played 6 innings at an average of 30. The next score is 51. Find the updated average.","A. 30
+B. 33
+C. 51
+D. 32","1","33","The previous run total and next score must be combined before division by the new innings count; work out the average.
+Use the updated run total with the updated innings count.
+$$\text{New average}=231\div7=33$$
+Therefore, we obtain the batting average is 33 runs. Exam shortcut: spread the next score's difference from the old average over the new innings count. Trap: include the new innings in the denominator.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-207","incrementDecrementReplacementApplication","findInningsValueOrNewCricketAverage","Medium","MEMBER_VALUE","AVG-001:AVG-QL-207:avg-cp003-review:AVG-QL-207:0","avg-cp003-review:AVG-QL-207:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findInningsValueOrNewCricketAverage"",""scenarioVariant"":""cricketRequiredRuns7"",""oldCount"":10,""newCount"":11,""oldAverage"":{""numerator"":25,""denominator"":1},""currentAverage"":{""numerator"":25,""denominator"":1},""newAverage"":{""numerator"":27,""denominator"":1},""addedValue"":{""numerator"":47,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":47,""denominator"":1}}","A batter's average after 10 innings is 25. What score in the next innings will change it to 27?","A. 20
+B. 27
+C. 2
+D. 47","3","47","Start here for the missing value: the required runs equal the target run total minus the current runs.
+Use the updated run total with the updated innings count.
+$$Required score=297-250=47$$
+Therefore, we obtain the next-innings score is 47 runs. Exam shortcut: multiply the target average rise by the current innings, then add the target average. Trap: the target total includes one additional innings.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-208","incrementDecrementReplacementApplication","findInningsValueOrNewCricketAverage","Easy","AVERAGE","AVG-001:AVG-QL-208:avg-cp003-review:AVG-QL-208:0","avg-cp003-review:AVG-QL-208:0","{""cpId"":""AVG-CP-003"",""solveMode"":""findInningsValueOrNewCricketAverage"",""scenarioVariant"":""cricketNewAverage5"",""oldCount"":6,""newCount"":7,""oldAverage"":{""numerator"":35,""denominator"":1},""currentAverage"":{""numerator"":35,""denominator"":1},""newAverage"":{""numerator"":36,""denominator"":1},""addedValue"":{""numerator"":42,""denominator"":1},""yearsElapsed"":0,""exactAnswer"":{""numerator"":36,""denominator"":1}}","A player averages 35 in 6 innings and then scores 42. What is the new batting average?","A. 42
+B. 36
+C. 30
+D. 35","1","36","The previous run total and next score must be combined before division by the new innings count.
+Use the updated run total with the updated innings count.
+$$252\div7=36$$
+Hence, the resulting statement is that the batting average is 36 runs. Exam shortcut: spread the next score's difference from the old average over the new innings count. Trap: include the new innings in the denominator.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-394","incrementDecrementReplacementApplication","findOriginalCountFromJoiningMemberShift","Hard","COUNT","AVG-001:AVG-QL-394:avg-cp003-review:AVG-QL-394:0","avg-cp003-review:AVG-QL-394:0","gap|findOriginalCountFromJoiningMemberShift|9|60|1|0|0|least|0|0|90|3|63|marks|0|0|0|0|0|0|0|0|0","A class has an average of 60 marks. A new student with 90 marks joins, raising the average by 3 marks. How many students were there originally?","A. 10
+B. 9
+C. 11
+D. 8","1","9","For the count, the change in average spreads the gain or loss across the original group size.
+$$Excess value = 90 - 60 = 30$$
+$$Original count = 30 ÷ 3 - 1 = 9$$
+Hence, the completed calculation shows that the original student count is 9. Exam shortcut: divide the member's excess over the old average by the average rise, then subtract one. Trap: a joining-member count needs the final minus one.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-395","incrementDecrementReplacementApplication","findOriginalCountFromJoiningMemberShift","Hard","COUNT","AVG-001:AVG-QL-395:avg-cp003-review:AVG-QL-395:0","avg-cp003-review:AVG-QL-395:0","gap|findOriginalCountFromJoiningMemberShift|19|26|1|0|0|least|0|0|86|3|29|runs|0|0|0|0|0|0|0|0|0","A cricket squad has an average of 26 runs. A new player scoring 86 runs joins, raising the average by 3 runs. How many players were there originally?","A. 20
+B. 21
+C. 18
+D. 19","3","19","The change in average spreads the gain or loss across the original group size; find the count.
+$$Excess value = 86 - 26 = 60$$
+$$Original count = 60 ÷ 3 - 1 = 19$$
+Hence, the completed calculation shows that the original player count is 19. Exam shortcut: divide the member's excess over the old average by the average rise, then subtract one. Trap: a joining-member count needs the final minus one.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-396","incrementDecrementReplacementApplication","findOriginalCountFromJoiningMemberShift","Hard","COUNT","AVG-001:AVG-QL-396:avg-cp003-review:AVG-QL-396:0","avg-cp003-review:AVG-QL-396:0","gap|findOriginalCountFromJoiningMemberShift|13|44|1|0|0|least|0|0|72|2|46|units|0|0|0|0|0|0|0|0|0","A work team has an average of 44 units. A new worker producing 72 units joins, raising the average by 2 units. How many workers were there originally?","A. 14
+B. 13
+C. 15
+D. 12","1","13","Find the count: the change in average spreads the gain or loss across the original group size.
+$$Excess value = 72 - 44 = 28$$
+$$Original count = 28 ÷ 2 - 1 = 13$$
+Hence, the completed calculation shows that the original worker count is 13. Exam shortcut: divide the member's excess over the old average by the average rise, then subtract one. Trap: a joining-member count needs the final minus one.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-397","incrementDecrementReplacementApplication","findOriginalCountFromJoiningMemberShift","Hard","COUNT","AVG-001:AVG-QL-397:avg-cp003-review:AVG-QL-397:0","avg-cp003-review:AVG-QL-397:0","gap|findOriginalCountFromJoiningMemberShift|8|28|1|0|0|least|0|0|64|4|32|units|0|0|0|0|0|0|0|0|0","A production unit has an average of 28 units. A new machine producing 64 units joins, raising the average by 4 units. How many machines were there originally?","A. 9
+B. 10
+C. 7
+D. 8","3","8","The change in average spreads the gain or loss across the original group size; calculate the count.
+$$Excess value = 64 - 28 = 36$$
+$$Original count = 36 ÷ 4 - 1 = 8$$
+Hence, the completed calculation shows that the original machine count is 8. Exam shortcut: divide the member's excess over the old average by the average rise, then subtract one. Trap: a joining-member count needs the final minus one.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-398","incrementDecrementReplacementApplication","findOriginalCountFromJoiningMemberShift","Hard","COUNT","AVG-001:AVG-QL-398:avg-cp003-review:AVG-QL-398:0","avg-cp003-review:AVG-QL-398:0","gap|findOriginalCountFromJoiningMemberShift|16|30|1|0|0|least|0|0|98|4|34|marks|0|0|0|0|0|0|0|0|0","A training batch has an average of 30 marks. A new trainee with 98 marks joins, raising the average by 4 marks. How many trainees were there originally?","A. 17
+B. 16
+C. 18
+D. 15","1","16","To get the count, the change in average spreads the gain or loss across the original group size.
+$$Excess value = 98 - 30 = 68$$
+$$Original count = 68 ÷ 4 - 1 = 16$$
+Hence, the completed calculation shows that the original student count is 16. Exam shortcut: divide the member's excess over the old average by the average rise, then subtract one. Trap: a joining-member count needs the final minus one.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-399","incrementDecrementReplacementApplication","findOriginalCountFromJoiningMemberShift","Hard","COUNT","AVG-001:AVG-QL-399:avg-cp003-review:AVG-QL-399:0","avg-cp003-review:AVG-QL-399:0","gap|findOriginalCountFromJoiningMemberShift|21|55|1|0|0|least|0|0|99|2|57|runs|0|0|0|0|0|0|0|0|0","A batting group has an average of 55 runs. A new batter scoring 99 runs joins, raising the average by 2 runs. How many batters were there originally?","A. 22
+B. 23
+C. 20
+D. 21","3","21","The change in average spreads the gain or loss across the original group size; get the count.
+$$Excess value = 99 - 55 = 44$$
+$$Original count = 44 ÷ 2 - 1 = 21$$
+Hence, the completed calculation shows that the original player count is 21. Exam shortcut: divide the member's excess over the old average by the average rise, then subtract one. Trap: a joining-member count needs the final minus one.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-400","incrementDecrementReplacementApplication","findOriginalCountFromLeavingMemberShift","Hard","COUNT","AVG-001:AVG-QL-400:avg-cp003-review:AVG-QL-400:0","avg-cp003-review:AVG-QL-400:0","gap|findOriginalCountFromLeavingMemberShift|14|62|1|0|0|least|0|0|49|1|63|marks|0|0|0|0|0|0|0|0|0","A class has an average of 62 marks. A student with 49 marks leaves, and the average becomes 63 marks. How many students were there originally?","A. 13
+B. 14
+C. 12
+D. 15","1","14","The count comes from this: the change in average spreads the gain or loss across the original group size.
+$$Value gap = |49 - 62| = 13$$
+$$Original count = 13 ÷ 1 + 1 = 14$$
+Hence, the completed calculation shows that the original student count is 14. Exam shortcut: divide the member's gap from the old average by the average change, then add one. Trap: a leaving-member count needs plus one, not minus one.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-401","incrementDecrementReplacementApplication","findOriginalCountFromLeavingMemberShift","Hard","COUNT","AVG-001:AVG-QL-401:avg-cp003-review:AVG-QL-401:0","avg-cp003-review:AVG-QL-401:0","gap|findOriginalCountFromLeavingMemberShift|19|30|1|0|0|least|0|0|48|1|29|runs|0|0|0|0|0|0|0|0|0","A cricket squad has an average of 30 runs. A player scoring 48 runs leaves, and the average becomes 29 runs. How many players were there originally?","A. 18
+B. 17
+C. 20
+D. 19","3","19","For the count: the change in average spreads the gain or loss across the original group size.
+$$Value gap = |48 - 30| = 18$$
+$$Original count = 18 ÷ 1 + 1 = 19$$
+Hence, the completed calculation shows that the original player count is 19. Exam shortcut: divide the member's gap from the old average by the average change, then add one. Trap: a leaving-member count needs plus one, not minus one.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-402","incrementDecrementReplacementApplication","findOriginalCountFromLeavingMemberShift","Hard","COUNT","AVG-001:AVG-QL-402:avg-cp003-review:AVG-QL-402:0","avg-cp003-review:AVG-QL-402:0","gap|findOriginalCountFromLeavingMemberShift|20|50|1|0|0|least|0|0|12|2|52|units|0|0|0|0|0|0|0|0|0","A work team has an average of 50 units. A worker producing 12 units leaves, and the average becomes 52 units. How many workers were there originally?","A. 19
+B. 20
+C. 18
+D. 21","1","20","Compute the count: the change in average spreads the gain or loss across the original group size.
+$$Value gap = |12 - 50| = 38$$
+$$Original count = 38 ÷ 2 + 1 = 20$$
+Hence, the completed calculation shows that the original worker count is 20. Exam shortcut: divide the member's gap from the old average by the average change, then add one. Trap: a leaving-member count needs plus one, not minus one.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-403","incrementDecrementReplacementApplication","findOriginalCountFromLeavingMemberShift","Hard","COUNT","AVG-001:AVG-QL-403:avg-cp003-review:AVG-QL-403:0","avg-cp003-review:AVG-QL-403:0","gap|findOriginalCountFromLeavingMemberShift|15|52|1|0|0|least|0|0|94|3|49|units|0|0|0|0|0|0|0|0|0","A production unit has an average of 52 units. A machine producing 94 units leaves, and the average becomes 49 units. How many machines were there originally?","A. 14
+B. 13
+C. 16
+D. 15","3","15","The change in average spreads the gain or loss across the original group size; solve for the count.
+$$Value gap = |94 - 52| = 42$$
+$$Original count = 42 ÷ 3 + 1 = 15$$
+Hence, the completed calculation shows that the original machine count is 15. Exam shortcut: divide the member's gap from the old average by the average change, then add one. Trap: a leaving-member count needs plus one, not minus one.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-404","incrementDecrementReplacementApplication","findOriginalCountFromLeavingMemberShift","Hard","COUNT","AVG-001:AVG-QL-404:avg-cp003-review:AVG-QL-404:0","avg-cp003-review:AVG-QL-404:0","gap|findOriginalCountFromLeavingMemberShift|24|34|1|0|0|least|0|0|11|1|35|marks|0|0|0|0|0|0|0|0|0","A training batch has an average of 34 marks. A trainee with 11 marks leaves, and the average becomes 35 marks. How many trainees were there originally?","A. 23
+B. 24
+C. 22
+D. 25","1","24","Use this for the count: the change in average spreads the gain or loss across the original group size.
+$$Value gap = |11 - 34| = 23$$
+$$Original count = 23 ÷ 1 + 1 = 24$$
+Hence, the completed calculation shows that the original student count is 24. Exam shortcut: divide the member's gap from the old average by the average change, then add one. Trap: a leaving-member count needs plus one, not minus one.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-003","AVG-QL-405","incrementDecrementReplacementApplication","findOriginalCountFromLeavingMemberShift","Hard","COUNT","AVG-001:AVG-QL-405:avg-cp003-review:AVG-QL-405:0","avg-cp003-review:AVG-QL-405:0","gap|findOriginalCountFromLeavingMemberShift|13|33|1|0|0|least|0|0|69|3|30|runs|0|0|0|0|0|0|0|0|0","A batting group has an average of 33 runs. A batter scoring 69 runs leaves, and the average becomes 30 runs. How many batters were there originally?","A. 12
+B. 11
+C. 14
+D. 13","3","13","The count calculation: the change in average spreads the gain or loss across the original group size.
+$$Value gap = |69 - 33| = 36$$
+$$Original count = 36 ÷ 3 + 1 = 13$$
+Hence, the completed calculation shows that the original player count is 13. Exam shortcut: divide the member's gap from the old average by the average change, then add one. Trap: a leaving-member count needs plus one, not minus one.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"

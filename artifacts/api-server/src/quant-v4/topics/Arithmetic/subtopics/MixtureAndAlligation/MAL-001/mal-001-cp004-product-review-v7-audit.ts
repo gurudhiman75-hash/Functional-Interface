@@ -1,3 +1,4 @@
+import { withTidyMal001Explanation } from "./mal-001-display-tidy";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { MAL_CP004_PRODUCT_REVIEW_RUNTIME_V4 } from "./foundation/cp004-product-review-runtime-v4";
@@ -182,12 +183,16 @@ for (const allocation of MAL_CP004_PERMANENT_ALLOCATION) {
       studio.parameters.requestedSeed === seed,
       `${allocation.qlId}/${seed}: Question Studio requested-seed trace drifted.`,
     );
-    const expectedStudio = applyMal001DualMethodExplanationV2(
-      runMalCp004EnglishChapterClosureV9Pipeline({
-        questionLanguageId: allocation.qlId,
-        seed,
-        language: "en",
-      }),
+    // The adapter applies a display-only tidy pass on top of the overlay.
+    const expectedStudio = withTidyMal001Explanation(
+      applyMal001DualMethodExplanationV2(
+        runMalCp004EnglishChapterClosureV9Pipeline({
+          questionLanguageId: allocation.qlId,
+          seed,
+          language: "en",
+        }),
+      ),
+      "en",
     ) as MalCp004ProductReviewQuestion;
     assert(
       questionStudioParityShape(studio) === questionStudioParityShape(expectedStudio),
