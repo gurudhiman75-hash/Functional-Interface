@@ -8,6 +8,7 @@ import { runAvg001LocalizedRelease } from "./foundation/localized-release";
 import { applyAvg001CompleteLearnerExplanation } from "./foundation/complete-learner-explanation";
 import { applyAvg001Delivery } from "./foundation/delivery-finalizer";
 import { runAvg001Cp006V2Pipeline } from "./foundation/cp006-v2-runtime";
+import { applyAvg001StemPresentation } from "./foundation/localized-stem-polish";
 
 export const AVG_001_QUESTION_STUDIO_CP_IDS = [
   "AVG-CP-001",
@@ -74,14 +75,14 @@ export function runAvg001QuestionStudioPipeline(
   // CP-006 uses the native v2 runtime in every language (asymmetric data, native hi/pa stems).
   const seed = input.seed ?? `avg-001-question-studio:${questionLanguageId}`;
   const cp006 = cpId === "AVG-CP-006";
-  const english = applyAvg001CompleteLearnerExplanation(cp006
+  const english = applyAvg001CompleteLearnerExplanation(applyAvg001StemPresentation(cp006
     ? runAvg001Cp006V2Pipeline({ questionLanguageId, seed, language: "en" })
-    : runAvg001EditorialV2Pipeline({ questionLanguageId, seed: input.seed, language: "en" }));
+    : runAvg001EditorialV2Pipeline({ questionLanguageId, seed: input.seed, language: "en" })));
   if (language === "en") return applyAvg001Delivery(english);
 
-  const localized = applyAvg001CompleteLearnerExplanation(cp006
+  const localized = applyAvg001CompleteLearnerExplanation(applyAvg001StemPresentation(cp006
     ? runAvg001Cp006V2Pipeline({ questionLanguageId, seed, language })
-    : runAvg001LocalizedRelease({ questionLanguageId, seed: input.seed, language }));
+    : runAvg001LocalizedRelease({ questionLanguageId, seed: input.seed, language })));
   return applyAvg001Delivery(localized, english);
 }
 

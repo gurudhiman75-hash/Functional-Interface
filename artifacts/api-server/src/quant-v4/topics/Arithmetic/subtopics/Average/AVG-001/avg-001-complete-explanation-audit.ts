@@ -3,6 +3,7 @@ import { getAvg001QuestionEntries } from "./foundation/library";
 import { runAvg001EditorialV2Pipeline } from "./foundation/editorial-v2-release";
 import { runAvg001LocalizedRelease } from "./foundation/localized-release";
 import { runAvg001Cp006V2Pipeline } from "./foundation/cp006-v2-runtime";
+import { applyAvg001StemPresentation } from "./foundation/localized-stem-polish";
 import { applyAvg001CompleteLearnerExplanation } from "./foundation/complete-learner-explanation";
 import { runAvg001QuestionStudioPipeline } from "./question-studio-adapter";
 import type { Avg001QuestionPackage } from "./foundation/types";
@@ -22,12 +23,26 @@ function mathematicalSurface(pkg: Avg001QuestionPackage) {
 }
 const optionValue = (option: string) => option.includes(":") ? option.replace(/\s/g, "") : Number((/-?₹?-?[\d,]+(?:\.\d+)?/.exec(option)?.[0] ?? "NaN").replace(/[₹,]/g, ""));
 
+const cp005EnglishNumbers = new Map<string, string[]>();
 for (const entry of entries) for (const language of languages) for (const seed of seeds) {
-  const source = entry.cpId === "AVG-CP-006"
+  const original = entry.cpId === "AVG-CP-006"
     ? runAvg001Cp006V2Pipeline({ questionLanguageId: entry.qlId, language, seed })
     : language === "en"
     ? runAvg001EditorialV2Pipeline({ questionLanguageId: entry.qlId, language, seed })
     : runAvg001LocalizedRelease({ questionLanguageId: entry.qlId, language, seed });
+  // CP-005 stems are re-rendered natively; the rewrite must keep every number of the original stem.
+  const source = applyAvg001StemPresentation(original);
+  if (entry.cpId === "AVG-CP-005") {
+    const numbers = (text: string) => (text.match(/\d[\d,]*(?:\.\d+)?/g) ?? []).map(n => n.replace(/,/g, "")).sort();
+    assert.equal(source.traceability.cp005NativeStem, true, `${entry.qlId}:${language}: CP-005 native stem missing`);
+    // English is the number authority: en keeps its own numbers, hi/pa show exactly the English numbers.
+    if (language === "en") {
+      assert.deepEqual(numbers(source.stem), numbers(original.stem), `${entry.qlId}:en: CP-005 stem numbers changed`);
+      cp005EnglishNumbers.set(`${entry.qlId}:${seed}`, numbers(source.stem));
+    } else {
+      assert.deepEqual(numbers(source.stem), cp005EnglishNumbers.get(`${entry.qlId}:${seed}`), `${entry.qlId}:${language}: CP-005 stem numbers differ from English`);
+    }
+  }
   const revised = runAvg001QuestionStudioPipeline(entry.cpId, { questionLanguageId: entry.qlId, language, seed });
   assert.deepEqual(mathematicalSurface(revised), mathematicalSurface(source), `${entry.qlId}:${language}: changed mathematical or question authority`);
   assert(revised.validation.valid, `${entry.qlId}:${language}: invalid package`);

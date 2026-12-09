@@ -30,8 +30,8 @@ function pairStem(pkg: Avg001QuestionPackage, language: Avg001Cp004PilotLanguage
   const average1 = display(shown(pkg, "average1"), unit, language);
   const combinedAverage = display(shown(pkg, "combinedAverage"), unit, language);
   return language === "hi"
-    ? `${count1} ${words.first} हैं और ${words.firstMeasure} ${average1} है। ${count2} ${words.second} को मिलाने पर संयुक्त औसत ${combinedAverage} हो जाता है। ${words.secondMeasure} ज्ञात कीजिए।`
-    : `${count1} ${words.first} ਹਨ ਅਤੇ ${words.firstMeasure} ${average1} ਹੈ। ${count2} ${words.second} ਨੂੰ ਮਿਲਾਉਣ ਉੱਤੇ ਸੰਯੁਕਤ ਔਸਤ ${combinedAverage} ਹੋ ਜਾਂਦੀ ਹੈ। ${words.secondMeasure} ਪਤਾ ਕਰੋ।`;
+    ? `${count1} ${words.first} हैं और ${words.firstMeasure} ${average1} है। इनके साथ ${count2} ${words.second} भी हैं, और सभी का संयुक्त औसत ${combinedAverage} है। ${words.secondMeasure} ज्ञात कीजिए।`
+    : `${count1} ${words.first} ਹਨ ਅਤੇ ${words.firstMeasure} ${average1} ਹੈ। ਇਨ੍ਹਾਂ ਦੇ ਨਾਲ ${count2} ${words.second} ਵੀ ਹਨ, ਅਤੇ ਸਾਰਿਆਂ ਦੀ ਸੰਯੁਕਤ ਔਸਤ ${combinedAverage} ਹੈ। ${words.secondMeasure} ਪਤਾ ਕਰੋ।`;
 }
 
 function multiStem(pkg: Avg001QuestionPackage, language: Avg001Cp004PilotLanguage) {
