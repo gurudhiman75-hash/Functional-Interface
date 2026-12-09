@@ -1,0 +1,10 @@
+import assert from "node:assert/strict";
+import { tidyCp001Cp002Stem as t } from "./cp001-cp002-stem-tidy";
+assert.equal(t("a minibus covers 900 metres in 3 minutes. What is the motorcyclist's speed in m/s?"), "A minibus covers 900 metres in 3 minutes. What is the minibus's speed in m/s?");
+assert.equal(t("a courier van's pace is 200 seconds per kilometre. How far will the runner travel in 500 seconds? Give the answer in m."), "A courier van's pace is 200 seconds per kilometre. How far will the courier van travel in 500 seconds? Give the answer in m.");
+assert.equal(t("a athlete takes 200 seconds to cover 1 km. Find the corresponding speed in m/s."), "An athlete takes 200 seconds to cover 1 km. Find the corresponding speed in m/s.");
+assert.equal(t("a utility vehicle maintains a constant speed of 36 km/h for 1.5 minutes."), "A utility vehicle maintains a constant speed of 36 km/h for 1.5 minutes.");
+assert.equal(t("a shuttle bus covers 3 km in 200 seconds. Find its speed in m/s."), "A shuttle bus covers 3 km in 200 seconds. Find its speed in m/s.");
+assert.equal(t("Convert 2400 m into km."), "Convert 2400 m into km.");
+assert.equal(t("a staff bus completes a journey in 4 hours; the bus then rests."), "A staff bus completes a journey in 4 hours; the bus then rests.");
+console.log("cp001-cp002-stem-tidy ok");
