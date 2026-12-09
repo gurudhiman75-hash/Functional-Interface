@@ -1,0 +1,596 @@
+"packageId","cpId","qlId","taskKind","solveMode","difficulty","answerType","questionId","seed","parameterFingerprint","stem","options","correctIndex","correctAnswer","explanation","stemRealism","mathematicalValidity","solverCorrect","optionQuality","explanationQuality","difficultyAccuracy","examRelevance","editorialStatus","defectCategory","reviewNotes","reviewer","reviewedAt"
+"AVG-001","AVG-CP-004","AVG-QL-209","weightedCombinedAggregationApplication","findCombinedAverageOfTwoGroups","Medium","AVERAGE","AVG-001:AVG-QL-209:avg-cp004-review:AVG-QL-209:0","avg-cp004-review:AVG-QL-209:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findCombinedAverageOfTwoGroups"",""scenarioVariant"":""boysGirlsMarks"",""groupCounts"":[12,32],""groupAverages"":[{""numerator"":32,""denominator"":1},{""numerator"":54,""denominator"":1}],""combinedAverage"":{""numerator"":48,""denominator"":1},""answer"":{""numerator"":48,""denominator"":1}}","12 boys have average 32 marks. Another 32 girls have average 54 marks. Find the average marks when both groups are taken together.","A. 43
+B. 32
+C. 54
+D. 48","3","48","The average: each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$(32\times12+54\times32)\div44=48$$
+Hence, the resulting statement is that Combined average marks = 48 marks. Exam shortcut: use the group-count ratio to split the gap between the two averages. Trap: do not take the simple mean unless the group counts are equal.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-210","weightedCombinedAggregationApplication","findCombinedAverageOfTwoGroups","Medium","AVERAGE","AVG-001:AVG-QL-210:avg-cp004-review:AVG-QL-210:0","avg-cp004-review:AVG-QL-210:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findCombinedAverageOfTwoGroups"",""scenarioVariant"":""morningEveningOutput"",""groupCounts"":[36,24],""groupAverages"":[{""numerator"":47,""denominator"":1},{""numerator"":42,""denominator"":1}],""combinedAverage"":{""numerator"":45,""denominator"":1},""answer"":{""numerator"":45,""denominator"":1}}","36 morning-shift workers average 47 units, while 24 evening-shift workers average 42 units. Find the average for all workers.","A. 47
+B. 42
+C. 44
+D. 45","3","45","For the average, each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$47-2=45$$
+Hence, the resulting statement is that Combined average output = 45 units. Exam shortcut: use the group-count ratio to split the gap between the two averages. Trap: do not take the simple mean unless the group counts are equal.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-211","weightedCombinedAggregationApplication","findCombinedAverageOfTwoGroups","Medium","AVERAGE","AVG-001:AVG-QL-211:avg-cp004-review:AVG-QL-211:0","avg-cp004-review:AVG-QL-211:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findCombinedAverageOfTwoGroups"",""scenarioVariant"":""permanentContractSalary"",""groupCounts"":[15,32],""groupAverages"":[{""numerator"":84000,""denominator"":1},{""numerator"":13500,""denominator"":1}],""combinedAverage"":{""numerator"":36000,""denominator"":1},""answer"":{""numerator"":36000,""denominator"":1}}","The average salary of 15 permanent employees is ₹84,000. For 32 contract employees, it is ₹13,500. Find the average for all employees.","A. 48750
+B. 36000
+C. 84000
+D. 13500","1","36000","Each group total contributes according to its member count, so the group sizes act as weights; find the average.
+Add the separate group totals before dividing by the combined count.
+$$84000-48000=36000$$
+Hence, the resulting statement is that Combined average salary = ₹36000. Exam shortcut: use the group-count ratio to split the gap between the two averages. Trap: do not take the simple mean unless the group counts are equal.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-212","weightedCombinedAggregationApplication","findCombinedAverageOfTwoGroups","Medium","AVERAGE","AVG-001:AVG-QL-212:avg-cp004-review:AVG-QL-212:0","avg-cp004-review:AVG-QL-212:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findCombinedAverageOfTwoGroups"",""scenarioVariant"":""urbanRuralSales"",""groupCounts"":[18,20],""groupAverages"":[{""numerator"":31000,""denominator"":1},{""numerator"":40500,""denominator"":1}],""combinedAverage"":{""numerator"":36000,""denominator"":1},""answer"":{""numerator"":36000,""denominator"":1}}","18 urban outlets have an average sales of ₹31,000, and 20 rural outlets have an average of ₹40,500. What is the average for all outlets?","A. 35750
+B. 31000
+C. 40500
+D. 36000","3","36000","Find the average: each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$(31000\times18+40500\times20)\div38=36000$$
+Hence, the resulting statement is that Overall average sales = ₹36000. Exam shortcut: use the group-count ratio to split the gap between the two averages. Trap: do not take the simple mean unless the group counts are equal.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-213","weightedCombinedAggregationApplication","findCombinedAverageOfTwoGroups","Medium","AVERAGE","AVG-001:AVG-QL-213:avg-cp004-review:AVG-QL-213:0","avg-cp004-review:AVG-QL-213:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findCombinedAverageOfTwoGroups"",""scenarioVariant"":""twoBatchesWeight"",""groupCounts"":[36,15],""groupAverages"":[{""numerator"":46,""denominator"":1},{""numerator"":12,""denominator"":1}],""combinedAverage"":{""numerator"":36,""denominator"":1},""answer"":{""numerator"":36,""denominator"":1}}","When 36 parcels in the first lot averaging 46 kg are taken together with 15 parcels in the second lot averaging 12 kg, what is the average weight?","A. 29
+B. 36
+C. 46
+D. 12","1","36","Each group total contributes according to its member count, so the group sizes act as weights; calculate the average.
+Add the separate group totals before dividing by the combined count.
+$$46-10=36$$
+Hence, the resulting statement is that Combined average weight = 36 kg. Exam shortcut: use the group-count ratio to split the gap between the two averages. Trap: do not take the simple mean unless the group counts are equal.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-214","weightedCombinedAggregationApplication","findCombinedAverageOfTwoGroups","Medium","AVERAGE","AVG-001:AVG-QL-214:avg-cp004-review:AVG-QL-214:0","avg-cp004-review:AVG-QL-214:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findCombinedAverageOfTwoGroups"",""scenarioVariant"":""dayNightPassengers"",""groupCounts"":[18,36],""groupAverages"":[{""numerator"":37,""denominator"":1},{""numerator"":49,""denominator"":1}],""combinedAverage"":{""numerator"":45,""denominator"":1},""answer"":{""numerator"":45,""denominator"":1}}","There are 18 day trips and 36 night trips. Their averages are 37 and 49. Find the average passenger count for all trips.","A. 43
+B. 37
+C. 49
+D. 45","3","45","To get the average, each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$37+8=45$$
+Hence, the resulting statement is that Average passengers per trip = 45. Exam shortcut: use the group-count ratio to split the gap between the two averages. Trap: do not take the simple mean unless the group counts are equal.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-215","weightedCombinedAggregationApplication","findCombinedAverageOfTwoGroups","Medium","AVERAGE","AVG-001:AVG-QL-215:avg-cp004-review:AVG-QL-215:0","avg-cp004-review:AVG-QL-215:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findCombinedAverageOfTwoGroups"",""scenarioVariant"":""menWomenAge"",""groupCounts"":[20,24],""groupAverages"":[{""numerator"":30,""denominator"":1},{""numerator"":19,""denominator"":1}],""combinedAverage"":{""numerator"":24,""denominator"":1},""answer"":{""numerator"":24,""denominator"":1}}","20 men have average 30 years. Another 24 women have average 19 years. Find the average age when both groups are taken together.","A. 25
+B. 24
+C. 30
+D. 19","1","24","Each group total contributes according to its member count, so the group sizes act as weights; get the average.
+Add the separate group totals before dividing by the combined count.
+$$(30\times20+19\times24)\div44=24$$
+Hence, the resulting statement is that Combined average age = 24 years. Exam shortcut: use the group-count ratio to split the gap between the two averages. Trap: do not take the simple mean unless the group counts are equal.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-216","weightedCombinedAggregationApplication","findCombinedAverageOfTwoGroups","Medium","AVERAGE","AVG-001:AVG-QL-216:avg-cp004-review:AVG-QL-216:0","avg-cp004-review:AVG-QL-216:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findCombinedAverageOfTwoGroups"",""scenarioVariant"":""twoSectionsScores"",""groupCounts"":[18,30],""groupAverages"":[{""numerator"":165,""denominator"":2},{""numerator"":101,""denominator"":2}],""combinedAverage"":{""numerator"":125,""denominator"":2},""answer"":{""numerator"":125,""denominator"":2}}","18 students in Section A average 82.5 marks, while 30 students in Section B average 50.5 marks. Find the average for all students.","A. 66.5
+B. 82.5
+C. 50.5
+D. 62.5","3","62.5","The average comes from this: each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$82.5-20=62.5$$
+Hence, the resulting statement is that Class average mark = 62.5 marks. Exam shortcut: use the group-count ratio to split the gap between the two averages. Trap: do not take the simple mean unless the group counts are equal.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-217","weightedCombinedAggregationApplication","findCombinedAverageOfTwoGroups","Medium","AVERAGE","AVG-001:AVG-QL-217:avg-cp004-review:AVG-QL-217:0","avg-cp004-review:AVG-QL-217:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findCombinedAverageOfTwoGroups"",""scenarioVariant"":""branchesRevenue"",""groupCounts"":[24,28],""groupAverages"":[{""numerator"":39500,""denominator"":1},{""numerator"":59000,""denominator"":1}],""combinedAverage"":{""numerator"":50000,""denominator"":1},""answer"":{""numerator"":50000,""denominator"":1}}","The average revenue of 24 branches in the first region is ₹39,500. For 28 branches in the second region, it is ₹59,000. Find the average for all branches.","A. 49250
+B. 50000
+C. 39500
+D. 59000","1","50000","For the average: each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$39500+10500=50000$$
+Hence, the resulting statement is that Combined average revenue = ₹50000. Exam shortcut: use the group-count ratio to split the gap between the two averages. Trap: do not take the simple mean unless the group counts are equal.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-218","weightedCombinedAggregationApplication","findCombinedAverageOfTwoGroups","Medium","AVERAGE","AVG-001:AVG-QL-218:avg-cp004-review:AVG-QL-218:0","avg-cp004-review:AVG-QL-218:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findCombinedAverageOfTwoGroups"",""scenarioVariant"":""machinesOutput"",""groupCounts"":[20,24],""groupAverages"":[{""numerator"":26,""denominator"":1},{""numerator"":70,""denominator"":1}],""combinedAverage"":{""numerator"":50,""denominator"":1},""answer"":{""numerator"":50,""denominator"":1}}","20 older machines have an average output of 26 units, and 24 newer machines have an average of 70 units. What is the average for all machines?","A. 48
+B. 26
+C. 70
+D. 50","3","50","Compute the average: each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$(26\times20+70\times24)\div44=50$$
+Hence, the resulting statement is that Overall average output = 50 units. Exam shortcut: use the group-count ratio to split the gap between the two averages. Trap: do not take the simple mean unless the group counts are equal.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-219","weightedCombinedAggregationApplication","findCombinedAverageOfTwoGroups","Medium","AVERAGE","AVG-001:AVG-QL-219:avg-cp004-review:AVG-QL-219:0","avg-cp004-review:AVG-QL-219:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findCombinedAverageOfTwoGroups"",""scenarioVariant"":""departmentsSalary"",""groupCounts"":[28,20],""groupAverages"":[{""numerator"":34000,""denominator"":1},{""numerator"":10000,""denominator"":1}],""combinedAverage"":{""numerator"":24000,""denominator"":1},""answer"":{""numerator"":24000,""denominator"":1}}","When 28 employees in Department A averaging ₹34,000 are taken together with 20 employees in Department B averaging ₹10,000, what is the average salary?","A. 22000
+B. 24000
+C. 34000
+D. 10000","1","24000","Each group total contributes according to its member count, so the group sizes act as weights; solve for the average.
+Add the separate group totals before dividing by the combined count.
+$$34000-10000=24000$$
+Hence, the resulting statement is that Combined average salary = ₹24000. Exam shortcut: use the group-count ratio to split the gap between the two averages. Trap: do not take the simple mean unless the group counts are equal.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-220","weightedCombinedAggregationApplication","findCombinedAverageOfTwoGroups","Medium","AVERAGE","AVG-001:AVG-QL-220:avg-cp004-review:AVG-QL-220:0","avg-cp004-review:AVG-QL-220:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findCombinedAverageOfTwoGroups"",""scenarioVariant"":""parcelsWeight"",""groupCounts"":[28,36],""groupAverages"":[{""numerator"":75,""denominator"":2},{""numerator"":171,""denominator"":2}],""combinedAverage"":{""numerator"":129,""denominator"":2},""answer"":{""numerator"":129,""denominator"":2}}","There are 28 packages in Batch A and 36 packages in Batch B. Their averages are 37.5 kg and 85.5 kg. Find the average weight for all packages.","A. 61.5
+B. 64.5
+C. 37.5
+D. 85.5","1","64.5","Use this for the average: each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$37.5+27=64.5$$
+Hence, the resulting statement is that Average package weight = 64.5 kg. Exam shortcut: use the group-count ratio to split the gap between the two averages. Trap: do not take the simple mean unless the group counts are equal.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-221","weightedCombinedAggregationApplication","findCombinedAverageOfTwoGroups","Medium","AVERAGE","AVG-001:AVG-QL-221:avg-cp004-review:AVG-QL-221:0","avg-cp004-review:AVG-QL-221:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findCombinedAverageOfTwoGroups"",""scenarioVariant"":""teamsRuns"",""groupCounts"":[25,30],""groupAverages"":[{""numerator"":50,""denominator"":1},{""numerator"":61,""denominator"":1}],""combinedAverage"":{""numerator"":56,""denominator"":1},""answer"":{""numerator"":56,""denominator"":1}}","25 players in Team A have average 50 runs. Another 30 players in Team B have average 61 runs. Find the average batting score when both groups are taken together.","A. 50
+B. 61
+C. 54
+D. 56","3","56","The average calculation: each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$(50\times25+61\times30)\div55=56$$
+Hence, the resulting statement is that Combined batting average = 56 runs. Exam shortcut: use the group-count ratio to split the gap between the two averages. Trap: do not take the simple mean unless the group counts are equal.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-222","weightedCombinedAggregationApplication","findCombinedAverageOfTwoGroups","Medium","AVERAGE","AVG-001:AVG-QL-222:avg-cp004-review:AVG-QL-222:0","avg-cp004-review:AVG-QL-222:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findCombinedAverageOfTwoGroups"",""scenarioVariant"":""hostelGroupsExpense"",""groupCounts"":[28,12],""groupAverages"":[{""numerator"":27500,""denominator"":1},{""numerator"":42500,""denominator"":1}],""combinedAverage"":{""numerator"":32000,""denominator"":1},""answer"":{""numerator"":32000,""denominator"":1}}","28 residents in Hostel A average ₹27,500, while 12 residents in Hostel B average ₹42,500. Find the average for all residents.","A. 35000
+B. 32000
+C. 27500
+D. 42500","1","32000","Each group total contributes according to its member count, so the group sizes act as weights; obtain the average.
+Add the separate group totals before dividing by the combined count.
+$$27500+4500=32000$$
+Hence, the resulting statement is that Combined average daily expense = ₹32000. Exam shortcut: use the group-count ratio to split the gap between the two averages. Trap: do not take the simple mean unless the group counts are equal.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-223","weightedCombinedAggregationApplication","findCombinedAverageOfTwoGroups","Medium","AVERAGE","AVG-001:AVG-QL-223:avg-cp004-review:AVG-QL-223:0","avg-cp004-review:AVG-QL-223:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findCombinedAverageOfTwoGroups"",""scenarioVariant"":""villagesYield"",""groupCounts"":[36,30],""groupAverages"":[{""numerator"":70,""denominator"":1},{""numerator"":114,""denominator"":1}],""combinedAverage"":{""numerator"":90,""denominator"":1},""answer"":{""numerator"":90,""denominator"":1}}","The average yield of 36 farms in Village A is 70 units. For 30 farms in Village B, it is 114 units. Find the average for all farms.","A. 92
+B. 70
+C. 114
+D. 90","3","90","Obtain the average: each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$70+20=90$$
+Hence, the resulting statement is that Combined average yield = 90 units. Exam shortcut: use the group-count ratio to split the gap between the two averages. Trap: do not take the simple mean unless the group counts are equal.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-224","weightedCombinedAggregationApplication","findCombinedAverageOfTwoGroups","Medium","AVERAGE","AVG-001:AVG-QL-224:avg-cp004-review:AVG-QL-224:0","avg-cp004-review:AVG-QL-224:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findCombinedAverageOfTwoGroups"",""scenarioVariant"":""abstractTwoGroups"",""groupCounts"":[32,32],""groupAverages"":[{""numerator"":73,""denominator"":2},{""numerator"":89,""denominator"":2}],""combinedAverage"":{""numerator"":81,""denominator"":2},""answer"":{""numerator"":81,""denominator"":2}}","32 values in the first group have an average value of 36.5, and 32 values in the second group have an average of 44.5. What is the average for all values?","A. 36.5
+B. 40.5
+C. 44.5
+D. 39.2","1","40.5","Find the average from this: each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$(36.5\times32+44.5\times32)\div64=40.5$$
+Hence, the resulting statement is that Combined average = 40.5. Exam shortcut: use the group-count ratio to split the gap between the two averages. Trap: do not take the simple mean unless the group counts are equal.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-225","weightedCombinedAggregationApplication","findCombinedAverageOfThreeOrFourGroups","Medium","AVERAGE","AVG-001:AVG-QL-225:avg-cp004-review:AVG-QL-225:0","avg-cp004-review:AVG-QL-225:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findCombinedAverageOfThreeOrFourGroups"",""scenarioVariant"":""threeClassesMarks"",""groupCounts"":[28,20,15],""groupAverages"":[{""numerator"":75,""denominator"":1},{""numerator"":78,""denominator"":1},{""numerator"":292,""denominator"":5}],""combinedAverage"":{""numerator"":72,""denominator"":1},""answer"":{""numerator"":72,""denominator"":1}}","3 groups contain 28, 20, 15 students. Their averages are 75 marks, 78 marks, 58.4 marks. What is the average when all are taken together?","A. 70
+B. 75
+C. 78
+D. 72","3","72","Each group total contributes according to its member count, so the group sizes act as weights; evaluate the average.
+Add the separate group totals before dividing by the combined count.
+$$(75\times28+78\times20+58.4\times15)\div63=72$$
+Hence, the resulting statement is that Combined average marks = 72 marks. Exam shortcut: choose a nearby base and divide the signed weighted differences by the total count. Trap: group averages must carry their group counts.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-226","weightedCombinedAggregationApplication","findCombinedAverageOfThreeOrFourGroups","Medium","AVERAGE","AVG-001:AVG-QL-226:avg-cp004-review:AVG-QL-226:0","avg-cp004-review:AVG-QL-226:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findCombinedAverageOfThreeOrFourGroups"",""scenarioVariant"":""threeShiftsOutput"",""groupCounts"":[15,28,30],""groupAverages"":[{""numerator"":161,""denominator"":2},{""numerator"":169,""denominator"":2},{""numerator"":1011,""denominator"":10}],""combinedAverage"":{""numerator"":181,""denominator"":2},""answer"":{""numerator"":181,""denominator"":2}}","The three groups have 15, 28, 30 workers, with averages 80.5 units, 84.5 units, 101.1 units. Find the average when all are taken together.","A. 88.7
+B. 90.5
+C. 80.5
+D. 84.5","1","90.5","For the average, start here: each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$6606.5\div73=90.5$$
+Hence, the resulting statement is that Overall average output = 90.5 units. Exam shortcut: choose a nearby base and divide the signed weighted differences by the total count. Trap: group averages must carry their group counts.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-227","weightedCombinedAggregationApplication","findCombinedAverageOfThreeOrFourGroups","Medium","AVERAGE","AVG-001:AVG-QL-227:avg-cp004-review:AVG-QL-227:0","avg-cp004-review:AVG-QL-227:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findCombinedAverageOfThreeOrFourGroups"",""scenarioVariant"":""threeDepartmentsSalary"",""groupCounts"":[32,18,24],""groupAverages"":[{""numerator"":42000,""denominator"":1},{""numerator"":35500,""denominator"":1},{""numerator"":28375,""denominator"":1}],""combinedAverage"":{""numerator"":36000,""denominator"":1},""answer"":{""numerator"":36000,""denominator"":1}}","For the three groups, the numbers are 32, 18, 24 and the averages are ₹42,000, ₹35,500, ₹28,375. Find the average when all are taken together.","A. 35292
+B. 42000
+C. 35500
+D. 36000","3","36000","The average starts here: each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$42000-6000=36000$$
+Hence, the resulting statement is that Combined average salary = ₹36000. Exam shortcut: choose a nearby base and divide the signed weighted differences by the total count. Trap: group averages must carry their group counts.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-228","weightedCombinedAggregationApplication","findCombinedAverageOfThreeOrFourGroups","Medium","AVERAGE","AVG-001:AVG-QL-228:avg-cp004-review:AVG-QL-228:0","avg-cp004-review:AVG-QL-228:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findCombinedAverageOfThreeOrFourGroups"",""scenarioVariant"":""threeWarehouseWeights"",""groupCounts"":[30,36,32],""groupAverages"":[{""numerator"":42,""denominator"":1},{""numerator"":37,""denominator"":1},{""numerator"":83,""denominator"":2}],""combinedAverage"":{""numerator"":40,""denominator"":1},""answer"":{""numerator"":40,""denominator"":1}}","The three groups have 30, 36, 32 packages. Their averages are 42 kg, 37 kg, 41.5 kg. Find the average for all packages.","A. 42
+B. 40
+C. 37
+D. 36","1","40","Apply this for the average: each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$(42\times30+37\times36+41.5\times32)\div98=40$$
+Hence, the resulting statement is that Combined average weight = 40 kg. Exam shortcut: choose a nearby base and divide the signed weighted differences by the total count. Trap: group averages must carry their group counts.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-229","weightedCombinedAggregationApplication","findCombinedAverageOfThreeOrFourGroups","Medium","AVERAGE","AVG-001:AVG-QL-229:avg-cp004-review:AVG-QL-229:0","avg-cp004-review:AVG-QL-229:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findCombinedAverageOfThreeOrFourGroups"",""scenarioVariant"":""threeBranchSales"",""groupCounts"":[28,32,12],""groupAverages"":[{""numerator"":38000,""denominator"":1},{""numerator"":29000,""denominator"":1},{""numerator"":26000,""denominator"":1}],""combinedAverage"":{""numerator"":32000,""denominator"":1},""answer"":{""numerator"":32000,""denominator"":1}}","3 groups contain 28, 32, 12 outlets. Their averages are ₹38,000, ₹29,000, ₹26,000. What is the average when all are taken together?","A. 31000
+B. 38000
+C. 29000
+D. 32000","3","32000","Each group total contributes according to its member count, so the group sizes act as weights; work out the average.
+Add the separate group totals before dividing by the combined count.
+$$2304000\div72=32000$$
+Hence, the resulting statement is that Overall average sales = ₹32000. Exam shortcut: choose a nearby base and divide the signed weighted differences by the total count. Trap: group averages must carry their group counts.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-230","weightedCombinedAggregationApplication","findCombinedAverageOfThreeOrFourGroups","Medium","AVERAGE","AVG-001:AVG-QL-230:avg-cp004-review:AVG-QL-230:0","avg-cp004-review:AVG-QL-230:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findCombinedAverageOfThreeOrFourGroups"",""scenarioVariant"":""threeAgeGroups"",""groupCounts"":[15,36,30],""groupAverages"":[{""numerator"":37,""denominator"":1},{""numerator"":31,""denominator"":1},{""numerator"":523,""denominator"":10}],""combinedAverage"":{""numerator"":40,""denominator"":1},""answer"":{""numerator"":40,""denominator"":1}}","The three groups have 15, 36, 30 people, with averages 37 years, 31 years, 52.3 years. Find the average when all are taken together.","A. 37
+B. 31
+C. 52
+D. 40","3","40","Start here for the average: each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$37+3=40$$
+Hence, the resulting statement is that Combined average age = 40 years. Exam shortcut: choose a nearby base and divide the signed weighted differences by the total count. Trap: group averages must carry their group counts.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-231","weightedCombinedAggregationApplication","findCombinedAverageOfThreeOrFourGroups","Hard","AVERAGE","AVG-001:AVG-QL-231:avg-cp004-review:AVG-QL-231:0","avg-cp004-review:AVG-QL-231:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findCombinedAverageOfThreeOrFourGroups"",""scenarioVariant"":""fourBatchesMarks"",""groupCounts"":[45,21,16,18],""groupAverages"":[{""numerator"":78,""denominator"":1},{""numerator"":71,""denominator"":1},{""numerator"":75,""denominator"":1},{""numerator"":111,""denominator"":2}],""combinedAverage"":{""numerator"":72,""denominator"":1},""answer"":{""numerator"":72,""denominator"":1}}","Four candidate groups have 45, 21, 16, and 18 members. Their averages are 78, 71, 75, and 55.5 marks. Find the average for all candidates.","A. 70
+B. 72
+C. 78
+D. 71","1","72","Each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$(78\times45+71\times21+75\times16+55.5\times18)\div100=72$$
+Thus, the figures show that Combined average mark = 72 marks. Exam shortcut: choose a nearby base and divide the signed weighted differences by the total count. Trap: group averages must carry their group counts.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-232","weightedCombinedAggregationApplication","findCombinedAverageOfThreeOrFourGroups","Hard","AVERAGE","AVG-001:AVG-QL-232:avg-cp004-review:AVG-QL-232:0","avg-cp004-review:AVG-QL-232:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findCombinedAverageOfThreeOrFourGroups"",""scenarioVariant"":""fourUnitsOutput"",""groupCounts"":[21,32,16,18],""groupAverages"":[{""numerator"":189,""denominator"":2},{""numerator"":177,""denominator"":2},{""numerator"":183,""denominator"":2},{""numerator"":177,""denominator"":2}],""combinedAverage"":{""numerator"":181,""denominator"":2},""answer"":{""numerator"":181,""denominator"":2}}","The four groups have 21, 32, 16, 18 machines. Their averages are 94.5 units, 88.5 units, 91.5 units, 88.5 units. Find the average for all machines.","A. 90.8
+B. 94.5
+C. 88.5
+D. 90.5","3","90.5","The average: each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$7873.5\div87=90.5$$
+Thus, the figures show that Overall average output = 90.5 units. Exam shortcut: choose a nearby base and divide the signed weighted differences by the total count. Trap: group averages must carry their group counts.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-233","weightedCombinedAggregationApplication","findCombinedAverageOfThreeOrFourGroups","Hard","AVERAGE","AVG-001:AVG-QL-233:avg-cp004-review:AVG-QL-233:0","avg-cp004-review:AVG-QL-233:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findCombinedAverageOfThreeOrFourGroups"",""scenarioVariant"":""fourTeamsRuns"",""groupCounts"":[35,16,32,40],""groupAverages"":[{""numerator"":40,""denominator"":1},{""numerator"":40,""denominator"":1},{""numerator"":28,""denominator"":1},{""numerator"":373,""denominator"":10}],""combinedAverage"":{""numerator"":36,""denominator"":1},""answer"":{""numerator"":36,""denominator"":1}}","4 groups contain 35, 16, 32, 40 players. Their averages are 40 runs, 40 runs, 28 runs, 37.3 runs. What is the average when all are taken together?","A. 40
+B. 36
+C. 37
+D. 27","1","36","For the average, each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$40-4=36$$
+Thus, the figures show that Combined batting average = 36 runs. Exam shortcut: choose a nearby base and divide the signed weighted differences by the total count. Trap: group averages must carry their group counts.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-234","weightedCombinedAggregationApplication","findCombinedAverageOfThreeOrFourGroups","Hard","AVERAGE","AVG-001:AVG-QL-234:avg-cp004-review:AVG-QL-234:0","avg-cp004-review:AVG-QL-234:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findCombinedAverageOfThreeOrFourGroups"",""scenarioVariant"":""fourDepartmentsSalary"",""groupCounts"":[30,45,24,40],""groupAverages"":[{""numerator"":43000,""denominator"":1},{""numerator"":41000,""denominator"":1},{""numerator"":46500,""denominator"":1},{""numerator"":50100,""denominator"":1}],""combinedAverage"":{""numerator"":45000,""denominator"":1},""answer"":{""numerator"":45000,""denominator"":1}}","The four groups have 30, 45, 24, 40 employees, with averages ₹43,000, ₹41,000, ₹46,500, ₹50,100. Find the average when all are taken together.","A. 45150
+B. 43000
+C. 41000
+D. 45000","3","45000","Each group total contributes according to its member count, so the group sizes act as weights; find the average.
+Add the separate group totals before dividing by the combined count.
+$$(43000\times30+41000\times45+46500\times24+50100\times40)\div139=45000$$
+Thus, the figures show that Combined average salary = ₹45000. Exam shortcut: choose a nearby base and divide the signed weighted differences by the total count. Trap: group averages must carry their group counts.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-235","weightedCombinedAggregationApplication","findCombinedAverageOfThreeOrFourGroups","Hard","AVERAGE","AVG-001:AVG-QL-235:avg-cp004-review:AVG-QL-235:0","avg-cp004-review:AVG-QL-235:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findCombinedAverageOfThreeOrFourGroups"",""scenarioVariant"":""fourParcelLots"",""groupCounts"":[45,27,21,30],""groupAverages"":[{""numerator"":125,""denominator"":2},{""numerator"":123,""denominator"":2},{""numerator"":117,""denominator"":2},{""numerator"":372,""denominator"":5}],""combinedAverage"":{""numerator"":129,""denominator"":2},""answer"":{""numerator"":129,""denominator"":2}}","For the four groups, the numbers are 45, 27, 21, 30 and the averages are 62.5 kg, 61.5 kg, 58.5 kg, 74.4 kg. Find the average when all are taken together.","A. 64.2
+B. 64.5
+C. 62.5
+D. 61.5","1","64.5","Find the average: each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$7933.5\div123=64.5$$
+Thus, the figures show that Combined average weight = 64.5 kg. Exam shortcut: choose a nearby base and divide the signed weighted differences by the total count. Trap: group averages must carry their group counts.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-236","weightedCombinedAggregationApplication","findCombinedAverageOfThreeOrFourGroups","Hard","AVERAGE","AVG-001:AVG-QL-236:avg-cp004-review:AVG-QL-236:0","avg-cp004-review:AVG-QL-236:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findCombinedAverageOfThreeOrFourGroups"",""scenarioVariant"":""fourAbstractGroups"",""groupCounts"":[21,27,30,45],""groupAverages"":[{""numerator"":26,""denominator"":1},{""numerator"":27,""denominator"":1},{""numerator"":16,""denominator"":1},{""numerator"":133,""denominator"":5}],""combinedAverage"":{""numerator"":24,""denominator"":1},""answer"":{""numerator"":24,""denominator"":1}}","The four groups have 21, 27, 30, 45 values. Their averages are 26, 27, 16, 26.6. Find the average for all values.","A. 26
+B. 27
+C. 15
+D. 24","3","24","Each group total contributes according to its member count, so the group sizes act as weights; calculate the average.
+Add the separate group totals before dividing by the combined count.
+$$26-2=24$$
+Thus, the figures show that Overall average = 24. Exam shortcut: choose a nearby base and divide the signed weighted differences by the total count. Trap: group averages must carry their group counts.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-237","weightedCombinedAggregationApplication","findGroupCountFromCombinedAverage","Medium","COUNT","AVG-001:AVG-QL-237:avg-cp004-review:AVG-QL-237:0","avg-cp004-review:AVG-QL-237:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findGroupCountFromCombinedAverage"",""scenarioVariant"":""findCount_boysGirlsMarks"",""groupCounts"":[25,30],""groupAverages"":[{""numerator"":34,""denominator"":1},{""numerator"":67,""denominator"":1}],""combinedAverage"":{""numerator"":52,""denominator"":1},""answer"":{""numerator"":30,""denominator"":1}}","25 boys and some girls average 52 marks together. Their averages are 34 marks and 67 marks. How many girls?","A. 30
+B. 25
+C. 55
+D. 29","0","30","To get the count, each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$450\div15=30$$
+Thus, the figures show that Number of girls = 30. Exam shortcut: use inverse distances from the combined average, then match the known count. Trap: the average farther from the combined value belongs to the smaller group.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-238","weightedCombinedAggregationApplication","findGroupCountFromCombinedAverage","Medium","COUNT","AVG-001:AVG-QL-238:avg-cp004-review:AVG-QL-238:0","avg-cp004-review:AVG-QL-238:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findGroupCountFromCombinedAverage"",""scenarioVariant"":""findCount_morningEveningOutput"",""groupCounts"":[12,12],""groupAverages"":[{""numerator"":45,""denominator"":1},{""numerator"":55,""denominator"":1}],""combinedAverage"":{""numerator"":50,""denominator"":1},""answer"":{""numerator"":12,""denominator"":1}}","12 morning-shift workers average 45 units; evening-shift workers average 55 units. Together, they average 50 units. How many evening-shift workers?","A. 24
+B. 11
+C. 12
+D. 13","2","12","Each group total contributes according to its member count, so the group sizes act as weights; get the count.
+Add the separate group totals before dividing by the combined count.
+$$45\times12+55x=50(12+x)\Rightarrow x=12$$
+Thus, the figures show that Number of evening-shift workers = 12. Exam shortcut: use inverse distances from the combined average, then match the known count. Trap: the average farther from the combined value belongs to the smaller group.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-239","weightedCombinedAggregationApplication","findGroupCountFromCombinedAverage","Medium","COUNT","AVG-001:AVG-QL-239:avg-cp004-review:AVG-QL-239:0","avg-cp004-review:AVG-QL-239:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findGroupCountFromCombinedAverage"",""scenarioVariant"":""findCount_permanentContractSalary"",""groupCounts"":[32,20],""groupAverages"":[{""numerator"":18000,""denominator"":1},{""numerator"":44000,""denominator"":1}],""combinedAverage"":{""numerator"":28000,""denominator"":1},""answer"":{""numerator"":20,""denominator"":1}}","Some contract employees averaging ₹44,000 join 32 permanent employees averaging ₹18,000. The average becomes ₹28,000. How many joined?","A. 20
+B. 32
+C. 52
+D. 19","0","20","The count comes from this: each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$32\times10000\div16000=20$$
+Thus, the figures show that Number of contract employees = 20. Exam shortcut: use inverse distances from the combined average, then match the known count. Trap: the average farther from the combined value belongs to the smaller group.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-240","weightedCombinedAggregationApplication","findGroupCountFromCombinedAverage","Medium","COUNT","AVG-001:AVG-QL-240:avg-cp004-review:AVG-QL-240:0","avg-cp004-review:AVG-QL-240:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findGroupCountFromCombinedAverage"",""scenarioVariant"":""findCount_urbanRuralSales"",""groupCounts"":[30,32],""groupAverages"":[{""numerator"":37000,""denominator"":1},{""numerator"":52500,""denominator"":1}],""combinedAverage"":{""numerator"":45000,""denominator"":1},""answer"":{""numerator"":32,""denominator"":1}}","30 urban outlets average ₹37,000. rural outlets average ₹52,500. Together, they average ₹45,000. How many rural outlets are there?","A. 32
+B. 30
+C. 62
+D. 31","0","32","For the count: each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$240000\div7500=32$$
+Thus, the figures show that Number of rural outlets = 32. Exam shortcut: use inverse distances from the combined average, then match the known count. Trap: the average farther from the combined value belongs to the smaller group.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-241","weightedCombinedAggregationApplication","findGroupCountFromCombinedAverage","Medium","COUNT","AVG-001:AVG-QL-241:avg-cp004-review:AVG-QL-241:0","avg-cp004-review:AVG-QL-241:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findGroupCountFromCombinedAverage"",""scenarioVariant"":""findCount_twoBatchesWeight"",""groupCounts"":[28,18],""groupAverages"":[{""numerator"":27,""denominator"":1},{""numerator"":73,""denominator"":1}],""combinedAverage"":{""numerator"":45,""denominator"":1},""answer"":{""numerator"":18,""denominator"":1}}","28 parcels in the first lot average 27 kg. Some parcels in the second lot averaging 73 kg are added, making the average 45 kg. Find their number.","A. 28
+B. 46
+C. 18
+D. 17","2","18","Compute the count: each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$27\times28+73x=45(28+x)\Rightarrow x=18$$
+Thus, the figures show that Number of parcels in the second lot = 18. Exam shortcut: use inverse distances from the combined average, then match the known count. Trap: the average farther from the combined value belongs to the smaller group.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-242","weightedCombinedAggregationApplication","findGroupCountFromCombinedAverage","Medium","COUNT","AVG-001:AVG-QL-242:avg-cp004-review:AVG-QL-242:0","avg-cp004-review:AVG-QL-242:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findGroupCountFromCombinedAverage"",""scenarioVariant"":""findCount_dayNightPassengers"",""groupCounts"":[24,15],""groupAverages"":[{""numerator"":16,""denominator"":1},{""numerator"":68,""denominator"":1}],""combinedAverage"":{""numerator"":36,""denominator"":1},""answer"":{""numerator"":15,""denominator"":1}}","24 day trips and some night trips average 36 together. Their averages are 16 and 68. How many night trips?","A. 15
+B. 24
+C. 39
+D. 14","0","15","Each group total contributes according to its member count, so the group sizes act as weights; solve for the count.
+Add the separate group totals before dividing by the combined count.
+$$24\times20\div32=15$$
+Thus, the figures show that Number of night trips = 15. Exam shortcut: use inverse distances from the combined average, then match the known count. Trap: the average farther from the combined value belongs to the smaller group.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-243","weightedCombinedAggregationApplication","findGroupCountFromCombinedAverage","Medium","COUNT","AVG-001:AVG-QL-243:avg-cp004-review:AVG-QL-243:0","avg-cp004-review:AVG-QL-243:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findGroupCountFromCombinedAverage"",""scenarioVariant"":""findCount_menWomenAge"",""groupCounts"":[20,12],""groupAverages"":[{""numerator"":23,""denominator"":1},{""numerator"":47,""denominator"":1}],""combinedAverage"":{""numerator"":32,""denominator"":1},""answer"":{""numerator"":12,""denominator"":1}}","20 men average 23 years; women average 47 years. Together, they average 32 years. How many women?","A. 20
+B. 32
+C. 12
+D. 11","2","12","Use this for the count: each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$180\div15=12$$
+Thus, the figures show that Number of women = 12. Exam shortcut: use inverse distances from the combined average, then match the known count. Trap: the average farther from the combined value belongs to the smaller group.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-244","weightedCombinedAggregationApplication","findGroupCountFromCombinedAverage","Medium","COUNT","AVG-001:AVG-QL-244:avg-cp004-review:AVG-QL-244:0","avg-cp004-review:AVG-QL-244:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findGroupCountFromCombinedAverage"",""scenarioVariant"":""findCount_twoSectionsScores"",""groupCounts"":[30,15],""groupAverages"":[{""numerator"":67,""denominator"":1},{""numerator"":70,""denominator"":1}],""combinedAverage"":{""numerator"":68,""denominator"":1},""answer"":{""numerator"":15,""denominator"":1}}","Some students in Section B averaging 70 marks join 30 students in Section A averaging 67 marks. The average becomes 68 marks. How many joined?","A. 15
+B. 30
+C. 45
+D. 14","0","15","The count calculation: each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$67\times30+70x=68(30+x)\Rightarrow x=15$$
+Thus, the figures show that Number of students in Section B = 15. Exam shortcut: use inverse distances from the combined average, then match the known count. Trap: the average farther from the combined value belongs to the smaller group.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-245","weightedCombinedAggregationApplication","findGroupCountFromCombinedAverage","Medium","COUNT","AVG-001:AVG-QL-245:avg-cp004-review:AVG-QL-245:0","avg-cp004-review:AVG-QL-245:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findGroupCountFromCombinedAverage"",""scenarioVariant"":""findCount_branchesRevenue"",""groupCounts"":[25,12],""groupAverages"":[{""numerator"":28000,""denominator"":1},{""numerator"":65000,""denominator"":1}],""combinedAverage"":{""numerator"":40000,""denominator"":1},""answer"":{""numerator"":12,""denominator"":1}}","25 first-region branches average ₹28,000. Second-region branches average ₹65,000; all branches average ₹40,000. How many are in the second region?","A. 25
+B. 37
+C. 12
+D. 11","2","12","Each group total contributes according to its member count, so the group sizes act as weights; obtain the count.
+Add the separate group totals before dividing by the combined count.
+$$25\times12000\div25000=12$$
+Thus, the figures show that Number of branches in the second region = 12. Exam shortcut: use inverse distances from the combined average, then match the known count. Trap: the average farther from the combined value belongs to the smaller group.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-246","weightedCombinedAggregationApplication","findGroupCountFromCombinedAverage","Medium","COUNT","AVG-001:AVG-QL-246:avg-cp004-review:AVG-QL-246:0","avg-cp004-review:AVG-QL-246:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findGroupCountFromCombinedAverage"",""scenarioVariant"":""findCount_machinesOutput"",""groupCounts"":[36,30],""groupAverages"":[{""numerator"":40,""denominator"":1},{""numerator"":62,""denominator"":1}],""combinedAverage"":{""numerator"":50,""denominator"":1},""answer"":{""numerator"":30,""denominator"":1}}","36 older machines average 40 units. Some newer machines averaging 62 units are added, making the average 50 units. Find their number.","A. 30
+B. 36
+C. 66
+D. 29","0","30","Obtain the count: each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$360\div12=30$$
+Thus, the figures show that Number of newer machines = 30. Exam shortcut: use inverse distances from the combined average, then match the known count. Trap: the average farther from the combined value belongs to the smaller group.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-247","weightedCombinedAggregationApplication","findGroupCountFromCombinedAverage","Medium","COUNT","AVG-001:AVG-QL-247:avg-cp004-review:AVG-QL-247:0","avg-cp004-review:AVG-QL-247:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findGroupCountFromCombinedAverage"",""scenarioVariant"":""findCount_departmentsSalary"",""groupCounts"":[20,18],""groupAverages"":[{""numerator"":19500,""denominator"":1},{""numerator"":29000,""denominator"":1}],""combinedAverage"":{""numerator"":24000,""denominator"":1},""answer"":{""numerator"":18,""denominator"":1}}","20 employees in Department A and some employees in Department B average ₹24,000 together. Their averages are ₹19,500 and ₹29,000. How many employees in Department B?","A. 20
+B. 38
+C. 18
+D. 17","2","18","Find the count from this: each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$19500\times20+29000x=24000(20+x)\Rightarrow x=18$$
+Thus, the figures show that Number of employees in Department B = 18. Exam shortcut: use inverse distances from the combined average, then match the known count. Trap: the average farther from the combined value belongs to the smaller group.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-248","weightedCombinedAggregationApplication","findMissingGroupAverage","Medium","AVERAGE","AVG-001:AVG-QL-248:avg-cp004-review:AVG-QL-248:0","avg-cp004-review:AVG-QL-248:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findMissingGroupAverage"",""scenarioVariant"":""findAverage_boysGirlsMarks"",""groupCounts"":[30,12],""groupAverages"":[{""numerator"":52,""denominator"":1},{""numerator"":73,""denominator"":1}],""combinedAverage"":{""numerator"":58,""denominator"":1},""answer"":{""numerator"":73,""denominator"":1}}","30 boys averaging 52 marks are joined by 12 girls. The average becomes 58 marks. Find the average of the girls.","A. 73
+B. 58
+C. 52
+D. 64","0","73","Each group total contributes according to its member count, so the group sizes act as weights; evaluate the average.
+Add the separate group totals before dividing by the combined count.
+$$876\div12=73$$
+Thus, the figures show that average of girls = 73 marks. Exam shortcut: balance signed weighted differences around the combined average to find the missing average. Trap: do not ignore either group count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-249","weightedCombinedAggregationApplication","findMissingGroupAverage","Medium","AVERAGE","AVG-001:AVG-QL-249:avg-cp004-review:AVG-QL-249:0","avg-cp004-review:AVG-QL-249:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findMissingGroupAverage"",""scenarioVariant"":""findAverage_morningEveningOutput"",""groupCounts"":[12,25],""groupAverages"":[{""numerator"":82,""denominator"":1},{""numerator"":8,""denominator"":1}],""combinedAverage"":{""numerator"":32,""denominator"":1},""answer"":{""numerator"":8,""denominator"":1}}","All workers average 32 units. There are 12 morning-shift workers averaging 82 units and 25 evening-shift workers. Find the average of the evening-shift workers.","A. 32
+B. 82
+C. 8
+D. -18","2","8","For the average, start here: each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$82\times12+25x=32\times37\Rightarrow x=8$$
+Thus, the figures show that Average output of evening-shift workers = 8 units. Exam shortcut: balance signed weighted differences around the combined average to find the missing average. Trap: do not ignore either group count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-250","weightedCombinedAggregationApplication","findMissingGroupAverage","Medium","AVERAGE","AVG-001:AVG-QL-250:avg-cp004-review:AVG-QL-250:0","avg-cp004-review:AVG-QL-250:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findMissingGroupAverage"",""scenarioVariant"":""findAverage_permanentContractSalary"",""groupCounts"":[30,28],""groupAverages"":[{""numerator"":45000,""denominator"":1},{""numerator"":1500,""denominator"":1}],""combinedAverage"":{""numerator"":24000,""denominator"":1},""answer"":{""numerator"":1500,""denominator"":1}}","30 permanent employees average ₹45,000. With 28 contract employees, all employees average ₹24,000. Find the average of the contract employees.","A. 24000
+B. 45000
+C. 1500
+D. 3000","2","1500","The average starts here: each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$24000-22500=1500$$
+Thus, the figures show that Average salary of contract employees = ₹1500. Exam shortcut: balance signed weighted differences around the combined average to find the missing average. Trap: do not ignore either group count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-251","weightedCombinedAggregationApplication","findMissingGroupAverage","Medium","AVERAGE","AVG-001:AVG-QL-251:avg-cp004-review:AVG-QL-251:0","avg-cp004-review:AVG-QL-251:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findMissingGroupAverage"",""scenarioVariant"":""findAverage_urbanRuralSales"",""groupCounts"":[28,30],""groupAverages"":[{""numerator"":47500,""denominator"":1},{""numerator"":33000,""denominator"":1}],""combinedAverage"":{""numerator"":40000,""denominator"":1},""answer"":{""numerator"":33000,""denominator"":1}}","28 urban outlets average ₹47,500. Adding 30 rural outlets makes the average ₹40,000. Find the average of the rural outlets.","A. 33000
+B. 40000
+C. 47500
+D. 32500","0","33000","Apply this for the average: each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$990000\div30=33000$$
+Thus, the figures show that Average sales of rural outlets = ₹33000. Exam shortcut: balance signed weighted differences around the combined average to find the missing average. Trap: do not ignore either group count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-252","weightedCombinedAggregationApplication","findMissingGroupAverage","Medium","AVERAGE","AVG-001:AVG-QL-252:avg-cp004-review:AVG-QL-252:0","avg-cp004-review:AVG-QL-252:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findMissingGroupAverage"",""scenarioVariant"":""findAverage_twoBatchesWeight"",""groupCounts"":[20,32],""groupAverages"":[{""numerator"":76,""denominator"":1},{""numerator"":50,""denominator"":1}],""combinedAverage"":{""numerator"":60,""denominator"":1},""answer"":{""numerator"":50,""denominator"":1}}","20 parcels in the first lot and 32 parcels in the second lot average 60 kg together. The parcels in the first lot average 76 kg. What do the parcels in the second lot average?","A. 60
+B. 76
+C. 50
+D. 44","2","50","Each group total contributes according to its member count, so the group sizes act as weights; work out the average.
+Add the separate group totals before dividing by the combined count.
+$$76\times20+32x=60\times52\Rightarrow x=50$$
+Thus, the figures show that Average weight of parcels in the second lot = 50 kg. Exam shortcut: balance signed weighted differences around the combined average to find the missing average. Trap: do not ignore either group count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-253","weightedCombinedAggregationApplication","findMissingGroupAverage","Medium","AVERAGE","AVG-001:AVG-QL-253:avg-cp004-review:AVG-QL-253:0","avg-cp004-review:AVG-QL-253:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findMissingGroupAverage"",""scenarioVariant"":""findAverage_dayNightPassengers"",""groupCounts"":[24,30],""groupAverages"":[{""numerator"":21,""denominator"":1},{""numerator"":48,""denominator"":1}],""combinedAverage"":{""numerator"":36,""denominator"":1},""answer"":{""numerator"":48,""denominator"":1}}","24 day trips averaging 21 are joined by 30 night trips. The average becomes 36. Find the average of the night trips.","A. 48
+B. 36
+C. 21
+D. 51","0","48","Start here for the average: each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$36+12=48$$
+Thus, the figures show that Average passenger count of night trips = 48. Exam shortcut: balance signed weighted differences around the combined average to find the missing average. Trap: do not ignore either group count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-254","weightedCombinedAggregationApplication","findMissingGroupAverage","Medium","AVERAGE","AVG-001:AVG-QL-254:avg-cp004-review:AVG-QL-254:0","avg-cp004-review:AVG-QL-254:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findMissingGroupAverage"",""scenarioVariant"":""findAverage_menWomenAge"",""groupCounts"":[15,12],""groupAverages"":[{""numerator"":49,""denominator"":2},{""numerator"":67,""denominator"":2}],""combinedAverage"":{""numerator"":57,""denominator"":2},""answer"":{""numerator"":67,""denominator"":2}}","All people average 28.5 years. There are 15 men averaging 24.5 years and 12 women. Find the average of the women.","A. 28.5
+B. 24.5
+C. 33.5
+D. 32.5","2","33.5","Each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$402\div12=33.5$$
+So, the computed value confirms that Average age of women = 33.5 years. Exam shortcut: balance signed weighted differences around the combined average to find the missing average. Trap: do not ignore either group count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-255","weightedCombinedAggregationApplication","findMissingGroupAverage","Medium","AVERAGE","AVG-001:AVG-QL-255:avg-cp004-review:AVG-QL-255:0","avg-cp004-review:AVG-QL-255:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findMissingGroupAverage"",""scenarioVariant"":""findAverage_twoSectionsScores"",""groupCounts"":[36,20],""groupAverages"":[{""numerator"":55,""denominator"":1},{""numerator"":83,""denominator"":1}],""combinedAverage"":{""numerator"":65,""denominator"":1},""answer"":{""numerator"":83,""denominator"":1}}","36 students in Section A average 55 marks. With 20 students in Section B, all students average 65 marks. Find the average of the students in Section B.","A. 83
+B. 65
+C. 55
+D. 75","0","83","The average: each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$55\times36+20x=65\times56\Rightarrow x=83$$
+So, the computed value confirms that average of students in Section B = 83 marks. Exam shortcut: balance signed weighted differences around the combined average to find the missing average. Trap: do not ignore either group count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-256","weightedCombinedAggregationApplication","findMissingGroupAverage","Medium","AVERAGE","AVG-001:AVG-QL-256:avg-cp004-review:AVG-QL-256:0","avg-cp004-review:AVG-QL-256:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findMissingGroupAverage"",""scenarioVariant"":""findAverage_branchesRevenue"",""groupCounts"":[30,18],""groupAverages"":[{""numerator"":29000,""denominator"":1},{""numerator"":37000,""denominator"":1}],""combinedAverage"":{""numerator"":32000,""denominator"":1},""answer"":{""numerator"":37000,""denominator"":1}}","30 branches in the first region average ₹29,000. Adding 18 branches in the second region makes the average ₹32,000. Find the average of the branches in the second region.","A. 32000
+B. 29000
+C. 37000
+D. 35000","2","37000","For the average, each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$32000+5000=37000$$
+So, the computed value confirms that Average revenue of branches in the second region = ₹37000. Exam shortcut: balance signed weighted differences around the combined average to find the missing average. Trap: do not ignore either group count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-257","weightedCombinedAggregationApplication","findMissingGroupAverage","Medium","AVERAGE","AVG-001:AVG-QL-257:avg-cp004-review:AVG-QL-257:0","avg-cp004-review:AVG-QL-257:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findMissingGroupAverage"",""scenarioVariant"":""findAverage_machinesOutput"",""groupCounts"":[36,28],""groupAverages"":[{""numerator"":10,""denominator"":1},{""numerator"":90,""denominator"":1}],""combinedAverage"":{""numerator"":45,""denominator"":1},""answer"":{""numerator"":90,""denominator"":1}}","36 older machines and 28 newer machines average 45 units together. The older machines average 10 units. What do the newer machines average?","A. 90
+B. 45
+C. 10
+D. 80","0","90","Each group total contributes according to its member count, so the group sizes act as weights; find the average.
+Add the separate group totals before dividing by the combined count.
+$$2520\div28=90$$
+So, the computed value confirms that Average output of newer machines = 90 units. Exam shortcut: balance signed weighted differences around the combined average to find the missing average. Trap: do not ignore either group count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-258","weightedCombinedAggregationApplication","findMissingGroupAverage","Medium","AVERAGE","AVG-001:AVG-QL-258:avg-cp004-review:AVG-QL-258:0","avg-cp004-review:AVG-QL-258:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findMissingGroupAverage"",""scenarioVariant"":""findAverage_departmentsSalary"",""groupCounts"":[30,24],""groupAverages"":[{""numerator"":46000,""denominator"":1},{""numerator"":55000,""denominator"":1}],""combinedAverage"":{""numerator"":50000,""denominator"":1},""answer"":{""numerator"":55000,""denominator"":1}}","30 employees in Department A averaging ₹46,000 are joined by 24 employees in Department B. The average becomes ₹50,000. Find the average of the employees in Department B.","A. 50000
+B. 46000
+C. 55000
+D. 54000","2","55000","Find the average: each group total contributes according to its member count, so the group sizes act as weights.
+Add the separate group totals before dividing by the combined count.
+$$46000\times30+24x=50000\times54\Rightarrow x=55000$$
+So, the computed value confirms that Average salary of employees in Department B = ₹55000. Exam shortcut: balance signed weighted differences around the combined average to find the missing average. Trap: do not ignore either group count.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-259","weightedCombinedAggregationApplication","findAverageSpeedEqualDistance","Medium","AVERAGE","AVG-001:AVG-QL-259:avg-cp004-review:AVG-QL-259:0","avg-cp004-review:AVG-QL-259:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findAverageSpeedEqualDistance"",""scenarioVariant"":""roundTripCar"",""groupCounts"":[],""groupAverages"":[],""combinedAverage"":{""numerator"":24,""denominator"":1},""speed1"":{""numerator"":20,""denominator"":1},""speed2"":{""numerator"":30,""denominator"":1},""answer"":{""numerator"":24,""denominator"":1}}","A car travels the same distance at 20 km/h and 30 km/h. Find its average speed for the whole journey.","A. 24
+B. 25
+C. 12
+D. 20","0","24","Average speed must use total distance divided by total time; calculate the average.
+Weight each speed by the distance or time attached to that stage.
+$$1200\div50=24$$
+So, the computed value confirms that Average speed = 24 km/h. Exam shortcut: use the harmonic mean of the two speeds for equal distances. Trap: the simple mean is wrong for equal distances.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-260","weightedCombinedAggregationApplication","findAverageSpeedEqualDistance","Medium","AVERAGE","AVG-001:AVG-QL-260:avg-cp004-review:AVG-QL-260:0","avg-cp004-review:AVG-QL-260:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findAverageSpeedEqualDistance"",""scenarioVariant"":""outAndBackBus"",""groupCounts"":[],""groupAverages"":[],""combinedAverage"":{""numerator"":30,""denominator"":1},""speed1"":{""numerator"":24,""denominator"":1},""speed2"":{""numerator"":40,""denominator"":1},""answer"":{""numerator"":30,""denominator"":1}}","A bus covers equal distances at 24 km/h and 40 km/h. Find the average speed.","A. 30
+B. 32
+C. 15
+D. 24","0","30","To get the average, average speed must use total distance divided by total time.
+Weight each speed by the distance or time attached to that stage.
+$$\frac{2\times24\times40}{24+40}=30$$
+So, the computed value confirms that Average bus speed = 30 km/h. Exam shortcut: use the harmonic mean of the two speeds for equal distances. Trap: the simple mean is wrong for equal distances.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-261","weightedCombinedAggregationApplication","findAverageSpeedEqualDistance","Medium","AVERAGE","AVG-001:AVG-QL-261:avg-cp004-review:AVG-QL-261:0","avg-cp004-review:AVG-QL-261:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findAverageSpeedEqualDistance"",""scenarioVariant"":""twoEqualRoadSections"",""groupCounts"":[],""groupAverages"":[],""combinedAverage"":{""numerator"":55,""denominator"":2},""speed1"":{""numerator"":20,""denominator"":1},""speed2"":{""numerator"":44,""denominator"":1},""answer"":{""numerator"":55,""denominator"":2}}","A vehicle covers two equal road sections at 20 km/h and 44 km/h. Find the journey's average speed.","A. 32.0
+B. 20.0
+C. 27.5
+D. 44.0","2","27.5","Average speed must use total distance divided by total time; get the average.
+Weight each speed by the distance or time attached to that stage.
+$$2\times20\times44\div(20+44)=27.5$$
+So, the computed value confirms that Average journey speed = 27.5 km/h. Exam shortcut: use the harmonic mean of the two speeds for equal distances. Trap: the simple mean is wrong for equal distances.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-262","weightedCombinedAggregationApplication","findAverageSpeedEqualDistance","Medium","AVERAGE","AVG-001:AVG-QL-262:avg-cp004-review:AVG-QL-262:0","avg-cp004-review:AVG-QL-262:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findAverageSpeedEqualDistance"",""scenarioVariant"":""trainEqualDistances"",""groupCounts"":[],""groupAverages"":[],""combinedAverage"":{""numerator"":42,""denominator"":1},""speed1"":{""numerator"":30,""denominator"":1},""speed2"":{""numerator"":70,""denominator"":1},""answer"":{""numerator"":42,""denominator"":1}}","A train runs equal distances at 30 km/h and 70 km/h. Find its average speed.","A. 42
+B. 50
+C. 21
+D. 30","0","42","The average comes from this: average speed must use total distance divided by total time.
+Weight each speed by the distance or time attached to that stage.
+$$4200\div100=42$$
+So, the computed value confirms that Average train speed = 42 km/h. Exam shortcut: use the harmonic mean of the two speeds for equal distances. Trap: the simple mean is wrong for equal distances.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-263","weightedCombinedAggregationApplication","findAverageSpeedEqualDistance","Medium","AVERAGE","AVG-001:AVG-QL-263:avg-cp004-review:AVG-QL-263:0","avg-cp004-review:AVG-QL-263:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findAverageSpeedEqualDistance"",""scenarioVariant"":""cyclistReturnTrip"",""groupCounts"":[],""groupAverages"":[],""combinedAverage"":{""numerator"":81,""denominator"":2},""speed1"":{""numerator"":27,""denominator"":1},""speed2"":{""numerator"":81,""denominator"":1},""answer"":{""numerator"":81,""denominator"":2}}","A cyclist goes and returns over the same distance at 27 km/h and 81 km/h. Find the average speed.","A. 54.0
+B. 27.0
+C. 40.5
+D. 81.0","2","40.5","For the average: average speed must use total distance divided by total time.
+Weight each speed by the distance or time attached to that stage.
+$$\frac{2\times27\times81}{27+81}=40.5$$
+So, the computed value confirms that Average cycling speed = 40.5 km/h. Exam shortcut: use the harmonic mean of the two speeds for equal distances. Trap: the simple mean is wrong for equal distances.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-264","weightedCombinedAggregationApplication","findAverageSpeedEqualDistance","Medium","AVERAGE","AVG-001:AVG-QL-264:avg-cp004-review:AVG-QL-264:0","avg-cp004-review:AVG-QL-264:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findAverageSpeedEqualDistance"",""scenarioVariant"":""deliveryEqualLegs"",""groupCounts"":[],""groupAverages"":[],""combinedAverage"":{""numerator"":297,""denominator"":10},""speed1"":{""numerator"":27,""denominator"":1},""speed2"":{""numerator"":33,""denominator"":1},""answer"":{""numerator"":297,""denominator"":10}}","A delivery van covers two equal-distance legs at 27 km/h and 33 km/h. Find its average speed.","A. 29.7
+B. 30.0
+C. 27.0
+D. 33.0","0","29.7","Compute the average: average speed must use total distance divided by total time.
+Weight each speed by the distance or time attached to that stage.
+$$2\times27\times33\div(27+33)=29.7$$
+So, the computed value confirms that Average delivery speed = 29.7 km/h. Exam shortcut: use the harmonic mean of the two speeds for equal distances. Trap: the simple mean is wrong for equal distances.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-265","weightedCombinedAggregationApplication","findAverageSpeedEqualDistance","Medium","AVERAGE","AVG-001:AVG-QL-265:avg-cp004-review:AVG-QL-265:0","avg-cp004-review:AVG-QL-265:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findAverageSpeedEqualDistance"",""scenarioVariant"":""boatEqualRiverLegs"",""groupCounts"":[],""groupAverages"":[],""combinedAverage"":{""numerator"":63,""denominator"":2},""speed1"":{""numerator"":28,""denominator"":1},""speed2"":{""numerator"":36,""denominator"":1},""answer"":{""numerator"":63,""denominator"":2}}","A boat covers two equal-distance legs at 28 km/h and 36 km/h. Find the average speed for both legs.","A. 32.0
+B. 28.0
+C. 31.5
+D. 36.0","2","31.5","Average speed must use total distance divided by total time; solve for the average.
+Weight each speed by the distance or time attached to that stage.
+$$2016\div64=31.5$$
+So, the computed value confirms that Average boat speed = 31.5 km/h. Exam shortcut: use the harmonic mean of the two speeds for equal distances. Trap: the simple mean is wrong for equal distances.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-266","weightedCombinedAggregationApplication","findAverageSpeedEqualDistance","Medium","AVERAGE","AVG-001:AVG-QL-266:avg-cp004-review:AVG-QL-266:0","avg-cp004-review:AVG-QL-266:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findAverageSpeedEqualDistance"",""scenarioVariant"":""runnerEqualLaps"",""groupCounts"":[],""groupAverages"":[],""combinedAverage"":{""numerator"":63,""denominator"":2},""speed1"":{""numerator"":21,""denominator"":1},""speed2"":{""numerator"":63,""denominator"":1},""answer"":{""numerator"":63,""denominator"":2}}","A runner covers two equal-distance laps at 21 km/h and 63 km/h. Find the average speed.","A. 31.5
+B. 42.0
+C. 21.0
+D. 63.0","0","31.5","Use this for the average: average speed must use total distance divided by total time.
+Weight each speed by the distance or time attached to that stage.
+$$\frac{2\times21\times63}{21+63}=31.5$$
+So, the computed value confirms that Average running speed = 31.5 km/h. Exam shortcut: use the harmonic mean of the two speeds for equal distances. Trap: the simple mean is wrong for equal distances.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-267","weightedCombinedAggregationApplication","findAverageSpeedEqualTime","Easy","AVERAGE","AVG-001:AVG-QL-267:avg-cp004-review:AVG-QL-267:0","avg-cp004-review:AVG-QL-267:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findAverageSpeedEqualTime"",""scenarioVariant"":""carEqualHours"",""groupCounts"":[],""groupAverages"":[],""combinedAverage"":{""numerator"":40,""denominator"":1},""speed1"":{""numerator"":24,""denominator"":1},""speed2"":{""numerator"":56,""denominator"":1},""answer"":{""numerator"":40,""denominator"":1}}","A car travels for equal time at 24 km/h and 56 km/h. Find its average speed.","A. 24
+B. 56
+C. 40
+D. 32","2","40","The average calculation: average speed must use total distance divided by total time.
+Weight each speed by the distance or time attached to that stage.
+$$(24+56)\div2=40$$
+So, the computed value confirms that Average speed = 40 km/h. Exam shortcut: use the ordinary mean because both travel times are equal. Trap: do not use the harmonic mean here.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-268","weightedCombinedAggregationApplication","findAverageSpeedEqualTime","Easy","AVERAGE","AVG-001:AVG-QL-268:avg-cp004-review:AVG-QL-268:0","avg-cp004-review:AVG-QL-268:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findAverageSpeedEqualTime"",""scenarioVariant"":""busEqualTime"",""groupCounts"":[],""groupAverages"":[],""combinedAverage"":{""numerator"":36,""denominator"":1},""speed1"":{""numerator"":32,""denominator"":1},""speed2"":{""numerator"":40,""denominator"":1},""answer"":{""numerator"":36,""denominator"":1}}","A bus runs for the same amount of time at 32 km/h and 40 km/h. Find the average speed.","A. 36
+B. 32
+C. 40
+D. 8","0","36","Average speed must use total distance divided by total time; obtain the average.
+Weight each speed by the distance or time attached to that stage.
+$$(32+40)\div2=36$$
+So, the computed value confirms that Average bus speed = 36 km/h. Exam shortcut: use the ordinary mean because both travel times are equal. Trap: do not use the harmonic mean here.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-269","weightedCombinedAggregationApplication","findAverageSpeedEqualTime","Easy","AVERAGE","AVG-001:AVG-QL-269:avg-cp004-review:AVG-QL-269:0","avg-cp004-review:AVG-QL-269:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findAverageSpeedEqualTime"",""scenarioVariant"":""trainEqualTime"",""groupCounts"":[],""groupAverages"":[],""combinedAverage"":{""numerator"":73,""denominator"":2},""speed1"":{""numerator"":32,""denominator"":1},""speed2"":{""numerator"":41,""denominator"":1},""answer"":{""numerator"":73,""denominator"":2}}","A train travels for equal durations at 32 km/h and 41 km/h. Find its average speed.","A. 32.0
+B. 41.0
+C. 36.5
+D. 9.0","2","36.5","Obtain the average: average speed must use total distance divided by total time.
+Weight each speed by the distance or time attached to that stage.
+$$32+4.5=36.5$$
+So, the computed value confirms that Average train speed = 36.5 km/h. Exam shortcut: use the ordinary mean because both travel times are equal. Trap: do not use the harmonic mean here.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-270","weightedCombinedAggregationApplication","findAverageSpeedEqualTime","Easy","AVERAGE","AVG-001:AVG-QL-270:avg-cp004-review:AVG-QL-270:0","avg-cp004-review:AVG-QL-270:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findAverageSpeedEqualTime"",""scenarioVariant"":""bikeEqualTime"",""groupCounts"":[],""groupAverages"":[],""combinedAverage"":{""numerator"":72,""denominator"":1},""speed1"":{""numerator"":62,""denominator"":1},""speed2"":{""numerator"":82,""denominator"":1},""answer"":{""numerator"":72,""denominator"":1}}","A motorbike is ridden for equal time at 62 km/h and 82 km/h. Find the average speed.","A. 62
+B. 82
+C. 72
+D. 20","2","72","Find the average from this: average speed must use total distance divided by total time.
+Weight each speed by the distance or time attached to that stage.
+$$(62+82)\div2=72$$
+So, the computed value confirms that Average riding speed = 72 km/h. Exam shortcut: use the ordinary mean because both travel times are equal. Trap: do not use the harmonic mean here.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-271","weightedCombinedAggregationApplication","findAverageSpeedEqualTime","Easy","AVERAGE","AVG-001:AVG-QL-271:avg-cp004-review:AVG-QL-271:0","avg-cp004-review:AVG-QL-271:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findAverageSpeedEqualTime"",""scenarioVariant"":""machineEqualTimeRates"",""groupCounts"":[],""groupAverages"":[],""combinedAverage"":{""numerator"":80,""denominator"":1},""speed1"":{""numerator"":68,""denominator"":1},""speed2"":{""numerator"":92,""denominator"":1},""answer"":{""numerator"":80,""denominator"":1}}","A machine operates for equal time at 68 units per hour and 92 units per hour. Find its average production rate.","A. 80
+B. 68
+C. 92
+D. 24","0","80","Average speed must use total distance divided by total time; evaluate the average.
+Weight each speed by the distance or time attached to that stage.
+$$(68+92)\div2=80$$
+So, the computed value confirms that Average production rate = 80 units per hour. Exam shortcut: use the ordinary mean because both travel times are equal. Trap: do not use the harmonic mean here.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-272","weightedCombinedAggregationApplication","findAverageSpeedEqualTime","Easy","AVERAGE","AVG-001:AVG-QL-272:avg-cp004-review:AVG-QL-272:0","avg-cp004-review:AVG-QL-272:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findAverageSpeedEqualTime"",""scenarioVariant"":""workerEqualTimeRates"",""groupCounts"":[],""groupAverages"":[],""combinedAverage"":{""numerator"":73,""denominator"":2},""speed1"":{""numerator"":28,""denominator"":1},""speed2"":{""numerator"":45,""denominator"":1},""answer"":{""numerator"":73,""denominator"":2}}","A worker produces for equal time at 28 units per hour and 45 units per hour. Find the average output rate.","A. 28.0
+B. 45.0
+C. 36.5
+D. 17.0","2","36.5","For the average, start here: average speed must use total distance divided by total time.
+Weight each speed by the distance or time attached to that stage.
+$$28+8.5=36.5$$
+So, the computed value confirms that Average output rate = 36.5 units per hour. Exam shortcut: use the ordinary mean because both travel times are equal. Trap: do not use the harmonic mean here.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-273","weightedCombinedAggregationApplication","findAverageSpeedEqualTime","Easy","AVERAGE","AVG-001:AVG-QL-273:avg-cp004-review:AVG-QL-273:0","avg-cp004-review:AVG-QL-273:0","{""cpId"":""AVG-CP-004"",""solveMode"":""findAverageSpeedEqualTime"",""scenarioVariant"":""abstractEqualWeights"",""groupCounts"":[],""groupAverages"":[],""combinedAverage"":{""numerator"":60,""denominator"":1},""speed1"":{""numerator"":44,""denominator"":1},""speed2"":{""numerator"":76,""denominator"":1},""answer"":{""numerator"":60,""denominator"":1}}","Two rates, 44 and 76, apply for equal time. Find their average rate.","A. 60
+B. 44
+C. 76
+D. 32","0","60","The average starts here: average speed must use total distance divided by total time.
+Weight each speed by the distance or time attached to that stage.
+$$(44+76)\div2=60$$
+So, the computed value confirms that Average rate = 60. Exam shortcut: use the ordinary mean because both travel times are equal. Trap: do not use the harmonic mean here.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-406","weightedCombinedAggregationApplication","findGroupCountRatioFromCombinedAverage","Medium","RATIO","AVG-001:AVG-QL-406:avg-cp004-review:AVG-QL-406:0","avg-cp004-review:AVG-QL-406:0","gap|findGroupCountRatioFromCombinedAverage|0|0|1|0|0|least|0|0|0|0|0|marks|55|71|62|0|0|0|0|0|0","Two classes have average marks of 55 and 71. Their combined average is 62. Find the ratio of the numbers of students in the two classes.","A. 7:9
+B. 16:7
+C. 9:16
+D. 9:7","3","9:7","Each group total contributes according to its member count, so the group sizes act as weights; obtain the ratio.
+$$Upper distance = 71 - 62 = 9$$
+$$Group-size ratio = (71 - 62) : (62 - 55) = 9:7$$
+Hence, the completed calculation shows that the ratio of group sizes is 9:7. Exam shortcut: inverse distances from the combined average give the group-count ratio. Trap: pair each group with the opposite distance.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-407","weightedCombinedAggregationApplication","findGroupCountRatioFromCombinedAverage","Medium","RATIO","AVG-001:AVG-QL-407:avg-cp004-review:AVG-QL-407:0","avg-cp004-review:AVG-QL-407:0","gap|findGroupCountRatioFromCombinedAverage|0|0|1|0|0|least|0|0|0|0|0|units|60|76|66|0|0|0|0|0|0","Two departments have average outputs of 60 units and 76 units. Their combined average output is 66 units. Find the ratio of their staff strengths.","A. 3:5
+B. 5:3
+C. 8:3
+D. 5:8","1","5:3","Obtain the ratio: each group total contributes according to its member count, so the group sizes act as weights.
+$$Upper distance = 76 - 66 = 10$$
+$$Group-size ratio = (76 - 66) : (66 - 60) = 5:3$$
+Hence, the completed calculation shows that the ratio of group sizes is 5:3. Exam shortcut: inverse distances from the combined average give the group-count ratio. Trap: pair each group with the opposite distance.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-408","weightedCombinedAggregationApplication","findGroupCountRatioFromCombinedAverage","Medium","RATIO","AVG-001:AVG-QL-408:avg-cp004-review:AVG-QL-408:0","avg-cp004-review:AVG-QL-408:0","gap|findGroupCountRatioFromCombinedAverage|0|0|1|0|0|least|0|0|0|0|0|runs|70|90|75|0|0|0|0|0|0","Two teams average 70 runs and 90 runs. Their combined average is 75 runs. Find the ratio of the numbers of players in the teams.","A. 1:3
+B. 4:1
+C. 3:4
+D. 3:1","3","3:1","Find the ratio from this: each group total contributes according to its member count, so the group sizes act as weights.
+$$Upper distance = 90 - 75 = 15$$
+$$Group-size ratio = (90 - 75) : (75 - 70) = 3:1$$
+Hence, the completed calculation shows that the ratio of group sizes is 3:1. Exam shortcut: inverse distances from the combined average give the group-count ratio. Trap: pair each group with the opposite distance.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-409","weightedCombinedAggregationApplication","findGroupCountRatioFromCombinedAverage","Medium","RATIO","AVG-001:AVG-QL-409:avg-cp004-review:AVG-QL-409:0","avg-cp004-review:AVG-QL-409:0","gap|findGroupCountRatioFromCombinedAverage|0|0|1|0|0|least|0|0|0|0|0|units|35|49|45|0|0|0|0|0|0","Two employee groups have average ages of 35 years and 49 years. Their combined average age is 45 years. Find the ratio of their sizes.","A. 5:2
+B. 2:5
+C. 7:5
+D. 2:7","1","2:5","Each group total contributes according to its member count, so the group sizes act as weights; evaluate the ratio.
+$$Upper distance = 49 - 45 = 4$$
+$$Group-size ratio = (49 - 45) : (45 - 35) = 2:5$$
+Hence, the completed calculation shows that the ratio of group sizes is 2:5. Exam shortcut: inverse distances from the combined average give the group-count ratio. Trap: pair each group with the opposite distance.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-410","weightedCombinedAggregationApplication","findGroupCountRatioFromCombinedAverage","Medium","RATIO","AVG-001:AVG-QL-410:avg-cp004-review:AVG-QL-410:0","avg-cp004-review:AVG-QL-410:0","gap|findGroupCountRatioFromCombinedAverage|0|0|1|0|0|least|0|0|0|0|0|units|55|68|59|0|0|0|0|0|0","Two production units have average outputs of 55 units and 68 units. Their combined average output is 59 units. Find the ratio of their numbers of machines.","A. 4:9
+B. 9:4
+C. 13:4
+D. 9:13","1","9:4","For the ratio, start here: each group total contributes according to its member count, so the group sizes act as weights.
+$$Upper distance = 68 - 59 = 9$$
+$$Group-size ratio = (68 - 59) : (59 - 55) = 9:4$$
+Hence, the completed calculation shows that the ratio of group sizes is 9:4. Exam shortcut: inverse distances from the combined average give the group-count ratio. Trap: pair each group with the opposite distance.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-411","weightedCombinedAggregationApplication","findGroupCountRatioFromCombinedAverage","Medium","RATIO","AVG-001:AVG-QL-411:avg-cp004-review:AVG-QL-411:0","avg-cp004-review:AVG-QL-411:0","gap|findGroupCountRatioFromCombinedAverage|0|0|1|0|0|least|0|0|0|0|0|units|35|51|41|0|0|0|0|0|0","Two districts record average rainfall of 35 cm and 51 cm. Their combined average rainfall is 41 cm. Find the ratio of the numbers of observations.","A. 3:5
+B. 8:3
+C. 5:8
+D. 5:3","3","5:3","The ratio starts here: each group total contributes according to its member count, so the group sizes act as weights.
+$$Upper distance = 51 - 41 = 10$$
+$$Group-size ratio = (51 - 41) : (41 - 35) = 5:3$$
+Hence, the completed calculation shows that the ratio of group sizes is 5:3. Exam shortcut: inverse distances from the combined average give the group-count ratio. Trap: pair each group with the opposite distance.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-412","weightedCombinedAggregationApplication","findGroupCountRatioFromCombinedAverage","Medium","RATIO","AVG-001:AVG-QL-412:avg-cp004-review:AVG-QL-412:0","avg-cp004-review:AVG-QL-412:0","gap|findGroupCountRatioFromCombinedAverage|0|0|1|0|0|least|0|0|0|0|0|marks|35|51|39|0|0|0|0|0|0","Two training batches have average marks of 35 and 51. Their combined average is 39. Find the ratio of the numbers of trainees.","A. 1:3
+B. 3:1
+C. 4:1
+D. 3:4","1","3:1","Apply this for the ratio: each group total contributes according to its member count, so the group sizes act as weights.
+$$Upper distance = 51 - 39 = 12$$
+$$Group-size ratio = (51 - 39) : (39 - 35) = 3:1$$
+Hence, the completed calculation shows that the ratio of group sizes is 3:1. Exam shortcut: inverse distances from the combined average give the group-count ratio. Trap: pair each group with the opposite distance.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-413","weightedCombinedAggregationApplication","findGroupCountRatioFromCombinedAverage","Medium","RATIO","AVG-001:AVG-QL-413:avg-cp004-review:AVG-QL-413:0","avg-cp004-review:AVG-QL-413:0","gap|findGroupCountRatioFromCombinedAverage|0|0|1|0|0|least|0|0|0|0|0|units|50|55|53|0|0|0|0|0|0","Two groups of accounts have average balances of ₹50 thousand and ₹55 thousand. Their combined average balance is ₹53 thousand. Find the ratio of the numbers of accounts.","A. 3:2
+B. 5:3
+C. 2:5
+D. 2:3","3","2:3","Each group total contributes according to its member count, so the group sizes act as weights; work out the ratio.
+$$Upper distance = 55 - 53 = 2$$
+$$Group-size ratio = (55 - 53) : (53 - 50) = 2:3$$
+Hence, the completed calculation shows that the ratio of group sizes is 2:3. Exam shortcut: inverse distances from the combined average give the group-count ratio. Trap: pair each group with the opposite distance.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-414","weightedCombinedAggregationApplication","findAverageSpeedForUnequalDistances","Hard","AVERAGE","AVG-001:AVG-QL-414:avg-cp004-review:AVG-QL-414:0","avg-cp004-review:AVG-QL-414:0","gap|findAverageSpeedForUnequalDistances|0|0|1|0|0|least|0|0|0|0|0|units|0|0|0|270|60|90|30|0|0","A bus travels 270 km at 90 km/h and then 60 km at 30 km/h. Find the average speed for the whole journey.","A. 60
+B. 45
+C. 66
+D. 90","2","66","Start here for the average: average speed must use total distance divided by total time.
+$$Total time = 270 ÷ 90 + 60 ÷ 30$$
+$$Average speed = (270 + 60) ÷ Total time = 66$$
+Hence, the completed calculation shows that the average speed is 66 km/h. Exam shortcut: divide total distance by the sum of the times taken on each stage. Trap: do not average the speeds directly.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-415","weightedCombinedAggregationApplication","findAverageSpeedForUnequalDistances","Hard","AVERAGE","AVG-001:AVG-QL-415:avg-cp004-review:AVG-QL-415:0","avg-cp004-review:AVG-QL-415:0","gap|findAverageSpeedForUnequalDistances|0|0|1|0|0|least|0|0|0|0|0|units|0|0|0|360|90|90|45|0|0","A delivery van travels 360 km at 90 km/h and then 90 km at 45 km/h. Find the average speed for the whole journey.","A. 75
+B. 60
+C. 81
+D. 90","0","75","Average speed must use total distance divided by total time.
+$$Total time = 360 ÷ 90 + 90 ÷ 45$$
+$$Average speed = (360 + 90) ÷ Total time = 75$$
+Thus, the final value confirms that the average speed is 75 km/h. Exam shortcut: divide total distance by the sum of the times taken on each stage. Trap: do not average the speeds directly.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-416","weightedCombinedAggregationApplication","findAverageSpeedForUnequalDistances","Hard","AVERAGE","AVG-001:AVG-QL-416:avg-cp004-review:AVG-QL-416:0","avg-cp004-review:AVG-QL-416:0","gap|findAverageSpeedForUnequalDistances|0|0|1|0|0|least|0|0|0|0|0|units|0|0|0|60|360|30|90|0|0","A train travels 60 km at 30 km/h and then 360 km at 90 km/h. Find the average speed for the whole journey.","A. 60
+B. 45
+C. 70
+D. 30","2","70","The average: average speed must use total distance divided by total time.
+$$Total time = 60 ÷ 30 + 360 ÷ 90$$
+$$Average speed = (60 + 360) ÷ Total time = 70$$
+Thus, the final value confirms that the average speed is 70 km/h. Exam shortcut: divide total distance by the sum of the times taken on each stage. Trap: do not average the speeds directly.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-417","weightedCombinedAggregationApplication","findAverageSpeedForUnequalDistances","Hard","AVERAGE","AVG-001:AVG-QL-417:avg-cp004-review:AVG-QL-417:0","avg-cp004-review:AVG-QL-417:0","gap|findAverageSpeedForUnequalDistances|0|0|1|0|0|least|0|0|0|0|0|units|0|0|0|60|120|60|40|0|0","A car travels 60 km at 60 km/h and then 120 km at 40 km/h. Find the average speed for the whole journey.","A. 45
+B. 50
+C. 48
+D. 60","0","45","For the average, average speed must use total distance divided by total time.
+$$Total time = 60 ÷ 60 + 120 ÷ 40$$
+$$Average speed = (60 + 120) ÷ Total time = 45$$
+Thus, the final value confirms that the average speed is 45 km/h. Exam shortcut: divide total distance by the sum of the times taken on each stage. Trap: do not average the speeds directly.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-418","weightedCombinedAggregationApplication","findAverageSpeedForUnequalDistances","Hard","AVERAGE","AVG-001:AVG-QL-418:avg-cp004-review:AVG-QL-418:0","avg-cp004-review:AVG-QL-418:0","gap|findAverageSpeedForUnequalDistances|0|0|1|0|0|least|0|0|0|0|0|units|0|0|0|20|120|20|30|0|0","A service vehicle travels 20 km at 20 km/h and then 120 km at 30 km/h. Find the average speed for the whole journey.","A. 25
+B. 24
+C. 28
+D. 20","2","28","Average speed must use total distance divided by total time; find the average.
+$$Total time = 20 ÷ 20 + 120 ÷ 30$$
+$$Average speed = (20 + 120) ÷ Total time = 28$$
+Thus, the final value confirms that the average speed is 28 km/h. Exam shortcut: divide total distance by the sum of the times taken on each stage. Trap: do not average the speeds directly.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-419","weightedCombinedAggregationApplication","findAverageSpeedForUnequalDistances","Hard","AVERAGE","AVG-001:AVG-QL-419:avg-cp004-review:AVG-QL-419:0","avg-cp004-review:AVG-QL-419:0","gap|findAverageSpeedForUnequalDistances|0|0|1|0|0|least|0|0|0|0|0|units|0|0|0|80|240|80|60|0|0","An inspection vehicle travels 80 km at 80 km/h and then 240 km at 60 km/h. Find the average speed for the whole journey.","A. 64
+B. 70
+C. 65
+D. 80","0","64","Find the average: average speed must use total distance divided by total time.
+$$Total time = 80 ÷ 80 + 240 ÷ 60$$
+$$Average speed = (80 + 240) ÷ Total time = 64$$
+Thus, the final value confirms that the average speed is 64 km/h. Exam shortcut: divide total distance by the sum of the times taken on each stage. Trap: do not average the speeds directly.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-420","weightedCombinedAggregationApplication","findAverageSpeedForUnequalTimes","Hard","AVERAGE","AVG-001:AVG-QL-420:avg-cp004-review:AVG-QL-420:0","avg-cp004-review:AVG-QL-420:0","gap|findAverageSpeedForUnequalTimes|0|0|1|0|0|least|0|0|0|0|0|units|0|0|0|0|0|50|30|2|2","A bus travels at 50 km/h for 2 h and at 30 km/h for 2 h. Find the average speed for the whole journey.","A. 40
+B. 50
+C. 30
+D. 39","0","40","Average speed must use total distance divided by total time; calculate the average.
+$$Total distance = 50 × 2 + 30 × 2$$
+$$Average speed = Total distance ÷ (2 + 2) = 40$$
+Thus, the final value confirms that the average speed is 40 km/h. Exam shortcut: weight each speed by its travel time. Trap: the simple mean works only when the times are equal.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-421","weightedCombinedAggregationApplication","findAverageSpeedForUnequalTimes","Hard","AVERAGE","AVG-001:AVG-QL-421:avg-cp004-review:AVG-QL-421:0","avg-cp004-review:AVG-QL-421:0","gap|findAverageSpeedForUnequalTimes|0|0|1|0|0|least|0|0|0|0|0|units|0|0|0|0|0|45|30|2|3","A delivery van travels at 45 km/h for 2 h and at 30 km/h for 3 h. Find the average speed for the whole journey.","A. 45
+B. 30
+C. 36
+D. 35","2","36","To get the average, average speed must use total distance divided by total time.
+$$Total distance = 45 × 2 + 30 × 3$$
+$$Average speed = Total distance ÷ (2 + 3) = 36$$
+Thus, the final value confirms that the average speed is 36 km/h. Exam shortcut: weight each speed by its travel time. Trap: the simple mean works only when the times are equal.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-422","weightedCombinedAggregationApplication","findAverageSpeedForUnequalTimes","Hard","AVERAGE","AVG-001:AVG-QL-422:avg-cp004-review:AVG-QL-422:0","avg-cp004-review:AVG-QL-422:0","gap|findAverageSpeedForUnequalTimes|0|0|1|0|0|least|0|0|0|0|0|units|0|0|0|0|0|30|60|2|2","A train travels at 30 km/h for 2 h and at 60 km/h for 2 h. Find the average speed for the whole journey.","A. 45
+B. 40
+C. 30
+D. 60","0","45","Average speed must use total distance divided by total time; get the average.
+$$Total distance = 30 × 2 + 60 × 2$$
+$$Average speed = Total distance ÷ (2 + 2) = 45$$
+Thus, the final value confirms that the average speed is 45 km/h. Exam shortcut: weight each speed by its travel time. Trap: the simple mean works only when the times are equal.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-423","weightedCombinedAggregationApplication","findAverageSpeedForUnequalTimes","Hard","AVERAGE","AVG-001:AVG-QL-423:avg-cp004-review:AVG-QL-423:0","avg-cp004-review:AVG-QL-423:0","gap|findAverageSpeedForUnequalTimes|0|0|1|0|0|least|0|0|0|0|0|units|0|0|0|0|0|55|25|2|4","A car travels at 55 km/h for 2 h and at 25 km/h for 4 h. Find the average speed for the whole journey.","A. 40
+B. 55
+C. 35
+D. 25","2","35","The average comes from this: average speed must use total distance divided by total time.
+$$Total distance = 55 × 2 + 25 × 4$$
+$$Average speed = Total distance ÷ (2 + 4) = 35$$
+Thus, the final value confirms that the average speed is 35 km/h. Exam shortcut: weight each speed by its travel time. Trap: the simple mean works only when the times are equal.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-424","weightedCombinedAggregationApplication","findAverageSpeedForUnequalTimes","Hard","AVERAGE","AVG-001:AVG-QL-424:avg-cp004-review:AVG-QL-424:0","avg-cp004-review:AVG-QL-424:0","gap|findAverageSpeedForUnequalTimes|0|0|1|0|0|least|0|0|0|0|0|units|0|0|0|0|0|30|70|1|3","A service vehicle travels at 30 km/h for 1 h and at 70 km/h for 3 h. Find the average speed for the whole journey.","A. 60
+B. 50
+C. 42
+D. 30","0","60","For the average: average speed must use total distance divided by total time.
+$$Total distance = 30 × 1 + 70 × 3$$
+$$Average speed = Total distance ÷ (1 + 3) = 60$$
+Thus, the final value confirms that the average speed is 60 km/h. Exam shortcut: weight each speed by its travel time. Trap: the simple mean works only when the times are equal.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-004","AVG-QL-425","weightedCombinedAggregationApplication","findAverageSpeedForUnequalTimes","Hard","AVERAGE","AVG-001:AVG-QL-425:avg-cp004-review:AVG-QL-425:0","avg-cp004-review:AVG-QL-425:0","gap|findAverageSpeedForUnequalTimes|0|0|1|0|0|least|0|0|0|0|0|units|0|0|0|0|0|85|45|2|2","An inspection vehicle travels at 85 km/h for 2 h and at 45 km/h for 2 h. Find the average speed for the whole journey.","A. 85
+B. 45
+C. 65
+D. 64","2","65","Compute the average: average speed must use total distance divided by total time.
+$$Total distance = 85 × 2 + 45 × 2$$
+$$Average speed = Total distance ÷ (2 + 2) = 65$$
+Thus, the final value confirms that the average speed is 65 km/h. Exam shortcut: weight each speed by its travel time. Trap: the simple mean works only when the times are equal.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"

@@ -21,8 +21,40 @@ test("AVG-001 is exposed through shared engine capabilities", () => {
     "AVG-CP-004",
     "AVG-CP-005",
     "AVG-CP-006",
+    "AVG-CP-007",
   ]);
   assert.deepEqual(pkg!.supportedLanguages, ["en", "hi", "pa"]);
+});
+
+test("AVG-CP-007 exam-gap types are served on explicit request in en/hi/pa", async () => {
+  for (const language of ["en", "hi", "pa"] as const) {
+    const batch: any = await generateQuestionStudioQuestions({
+      engineId: "quant-v4",
+      packageId: "AVG-001",
+      canonicalProblemId: "AVG-CP-007",
+      language,
+      count: 10,
+      seed: `avg-cp007:${language}`,
+    } as any);
+    assert.equal(batch.questions.length, 10);
+    for (const question of batch.questions) {
+      assert.equal(question.canonicalProblemId, "AVG-CP-007");
+      assert.equal(new Set(question.options).size, (question.options as unknown[]).length);
+      if (language !== "en") assert.ok((question.options as string[]).every((option) => !/[A-Za-z]/.test(option)));
+    }
+  }
+});
+
+test("AVG-CP-007 never enters the Average chapter mix", async () => {
+  const batch: any = await generateQuestionStudioQuestions({
+    engineId: "quant-v4",
+    packageId: "AVG-001",
+    language: "en",
+    count: 60,
+    seed: "avg-cp007:mix",
+  } as any);
+  assert.equal(batch.questions.length, 60);
+  assert.ok(batch.questions.every((question: any) => question.canonicalProblemId !== "AVG-CP-007"));
 });
 
 test("legacy Quant profile mapping preserves the former Average route semantics", () => {

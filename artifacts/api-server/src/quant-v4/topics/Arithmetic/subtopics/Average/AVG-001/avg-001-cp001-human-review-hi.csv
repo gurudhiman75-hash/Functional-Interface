@@ -1,0 +1,561 @@
+"packageId","cpId","qlId","language","solveMode","difficulty","answerType","questionId","seed","parameterFingerprint","stem","options","correctIndex","correctAnswer","explanation","stemNaturalness","placeholderAccuracy","mathematicalParity","optionQuality","explanationQuality","scriptAccuracy","examRelevance","editorialStatus","defectCategory","reviewNotes","reviewer","reviewedAt"
+"AVG-001","AVG-CP-001","AVG-QL-001","hi","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-001:avg-cp001-multilingual-review:AVG-QL-001:0:hi","avg-cp001-multilingual-review:AVG-QL-001:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":45,""average"":{""numerator"":76,""denominator"":1},""total"":{""numerator"":3420,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":3420,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","45 विद्यार्थियों के अंकों का औसत 76 है। उनके कुल अंक ज्ञात कीजिए।","A. 3344
+B. 3496
+C. 121
+D. 3420","3","3420","कुल, औसत और संख्या के गुणनफल के बराबर होता है।
+औसत अंक को विद्यार्थियों की संख्या से गुणा करने पर कक्षा के कुल अंक मिलते हैं।
+$$76\times45=3420$$
+अतः कुल अंक 3420 हैं।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-002","hi","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-002:avg-cp001-multilingual-review:AVG-QL-002:0:hi","avg-cp001-multilingual-review:AVG-QL-002:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":10,""average"":{""numerator"":15,""denominator"":1},""total"":{""numerator"":150,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":150,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक इकाई 10 दिनों तक प्रतिदिन औसतन 15 वस्तुएँ बनाती है। कुल उत्पादन ज्ञात कीजिए।","A. 135
+B. 150
+C. 165
+D. 25","1","150","यहाँ कुल, औसत और संख्या के गुणनफल के बराबर होता है।
+औसत दैनिक उत्पादन को सभी कार्य-दिवसों के लिए लेने पर कुल उत्पादन मिलता है।
+$$15\times10=150$$
+अतः कुल उत्पादन 150 इकाइयाँ है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-003","hi","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-003:avg-cp001-multilingual-review:AVG-QL-003:0:hi","avg-cp001-multilingual-review:AVG-QL-003:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":16,""average"":{""numerator"":4200,""denominator"":1},""total"":{""numerator"":67200,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":67200,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक दुकान की 16 दिनों की औसत दैनिक बिक्री ₹4,200 है। कुल बिक्री ज्ञात कीजिए।","A. 63000
+B. 71400
+C. 4216
+D. 67200","3","67200","सीधा नियम है: कुल, औसत और संख्या के गुणनफल के बराबर होता है।
+औसत दैनिक बिक्री को दिए गए प्रत्येक दिन के लिए जोड़ें।
+$$4,200\times16=67200$$
+अतः कुल बिक्री ₹67200 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-004","hi","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-004:avg-cp001-multilingual-review:AVG-QL-004:0:hi","avg-cp001-multilingual-review:AVG-QL-004:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":25,""average"":{""numerator"":25000,""denominator"":1},""total"":{""numerator"":625000,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":625000,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","25 कर्मचारियों का औसत मासिक वेतन ₹25,000 है। कुल मासिक वेतन ज्ञात कीजिए।","A. 600000
+B. 625000
+C. 650000
+D. 25025","1","625000","गणना का आधार है: कुल, औसत और संख्या के गुणनफल के बराबर होता है।
+प्रत्येक कर्मचारी के लिए एक औसत वेतन लेने पर कुल मासिक वेतन मिलता है।
+$$25,000\times25=625000$$
+अतः कुल वेतन ₹625000 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-005","hi","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-005:avg-cp001-multilingual-review:AVG-QL-005:0:hi","avg-cp001-multilingual-review:AVG-QL-005:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":12,""average"":{""numerator"":56,""denominator"":1},""total"":{""numerator"":672,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":672,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक वाहन 12 फेरों में प्रति फेरा औसतन 56 यात्रियों को ले जाता है। कुल यात्रियों की संख्या ज्ञात कीजिए।","A. 616
+B. 728
+C. 68
+D. 672","3","672","पहले यह संबंध लें: कुल, औसत और संख्या के गुणनफल के बराबर होता है।
+फेरों की संख्या को प्रति फेरा औसत यात्रियों से गुणा करें।
+$$56\times12=672$$
+अतः कुल यात्रियों की संख्या 672 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-006","hi","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-006:avg-cp001-multilingual-review:AVG-QL-006:0:hi","avg-cp001-multilingual-review:AVG-QL-006:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":7,""average"":{""numerator"":750,""denominator"":1},""total"":{""numerator"":5250,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":5250,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक परिवार 7 दिनों तक प्रतिदिन औसतन ₹750 खर्च करता है। कुल खर्च ज्ञात कीजिए।","A. 4500
+B. 5250
+C. 6000
+D. 757","1","5250","हल शुरू करते समय कुल, औसत और संख्या के गुणनफल के बराबर होता है।
+औसत दैनिक खर्च को सभी दिए गए दिनों के लिए जोड़ें।
+$$750\times7=5250$$
+अतः कुल खर्च ₹5250 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-007","hi","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-007:avg-cp001-multilingual-review:AVG-QL-007:0:hi","avg-cp001-multilingual-review:AVG-QL-007:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":10,""average"":{""numerator"":45,""denominator"":1},""total"":{""numerator"":450,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":45,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","10 परीक्षाओं में कुल 450 अंक मिले। प्रति परीक्षा औसत अंक ज्ञात कीजिए।","A. 45
+B. 450
+C. 440
+D. 460","0","45","मुख्य गणितीय तथ्य है: औसत, कुल को संख्या से भाग देकर मिलता है।
+कुल अंकों को परीक्षाओं की संख्या में बराबर बाँटें।
+$$450\div10=45$$
+अतः प्रति परीक्षा औसत 45 अंक है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-008","hi","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-008:avg-cp001-multilingual-review:AVG-QL-008:0:hi","avg-cp001-multilingual-review:AVG-QL-008:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":6,""average"":{""numerator"":24,""denominator"":1},""total"":{""numerator"":144,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":24,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","6 घंटों में कुल 144 इकाइयाँ बनीं। प्रति घंटा औसत उत्पादन ज्ञात कीजिए।","A. 144
+B. 138
+C. 24
+D. 150","2","24","आरंभ में यह संबंध लें: औसत, कुल को संख्या से भाग देकर मिलता है।
+कुल उत्पादन को घंटों की संख्या से भाग देकर प्रति घंटा उत्पादन निकालें।
+$$144\div6=24$$
+अतः प्रति घंटा औसत उत्पादन 24 इकाइयाँ है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-009","hi","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-009:avg-cp001-multilingual-review:AVG-QL-009:0:hi","avg-cp001-multilingual-review:AVG-QL-009:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":14,""average"":{""numerator"":3200,""denominator"":1},""total"":{""numerator"":44800,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":3200,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","14 दिनों की कुल बिक्री ₹44,800 है। औसत दैनिक बिक्री ज्ञात कीजिए।","A. 3200
+B. 44800
+C. 44786
+D. 44814","0","3200","पहली गणना का नियम है: औसत, कुल को संख्या से भाग देकर मिलता है।
+कुल बिक्री को दिए गए दिनों में बराबर बाँटें।
+$$44,800\div14=3200$$
+अतः औसत दैनिक बिक्री ₹3200 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-010","hi","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-010:avg-cp001-multilingual-review:AVG-QL-010:0:hi","avg-cp001-multilingual-review:AVG-QL-010:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":9,""average"":{""numerator"":400,""denominator"":1},""total"":{""numerator"":3600,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":400,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","9 दिनों में कुल ₹3,600 खर्च हुए। औसत दैनिक खर्च ज्ञात कीजिए।","A. 400
+B. 3600
+C. 3591
+D. 3609","0","400","इस स्थिति में औसत, कुल को संख्या से भाग देकर मिलता है।
+पूरे खर्च को दिनों की संख्या से भाग दें।
+$$3,600\div9=400$$
+अतः औसत दैनिक खर्च ₹400 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-011","hi","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-011:avg-cp001-multilingual-review:AVG-QL-011:0:hi","avg-cp001-multilingual-review:AVG-QL-011:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":10,""average"":{""numerator"":102,""denominator"":5},""total"":{""numerator"":204,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":102,""denominator"":5},""displayPolicy"":""EXACT_DECIMAL_1""}","10 दिनों में कुल 204 किमी दूरी तय की गई। औसत दैनिक दूरी ज्ञात कीजिए।","A. 204.0
+B. 194.0
+C. 20.4
+D. 214.0","2","20.4","सीधे हल के लिए औसत, कुल को संख्या से भाग देकर मिलता है।
+कुल दूरी को यात्रा के दिनों में बराबर बाँटें।
+$$204.0\div10=20.4$$
+अतः औसत दैनिक दूरी 20.4 किमी है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-012","hi","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-012:avg-cp001-multilingual-review:AVG-QL-012:0:hi","avg-cp001-multilingual-review:AVG-QL-012:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":8,""average"":{""numerator"":24,""denominator"":1},""total"":{""numerator"":192,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":24,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","8 संख्याओं का योग 192 है। उनका औसत ज्ञात कीजिए।","A. 24
+B. 192
+C. 184
+D. 200","0","24","अगली गणना से पहले औसत, कुल को संख्या से भाग देकर मिलता है।
+संख्याओं के योग को उनकी संख्या से भाग दें।
+$$192\div8=24$$
+अतः अंकगणितीय औसत 24 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-013","hi","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-013:avg-cp001-multilingual-review:AVG-QL-013:0:hi","avg-cp001-multilingual-review:AVG-QL-013:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":5,""average"":{""numerator"":12,""denominator"":1},""total"":{""numerator"":60,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":5,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक उत्पादन इकाई ने कुल 60 वस्तुएँ बनाईं। प्रतिदिन औसतन 12 वस्तुएँ बनीं। कार्य-दिवसों की संख्या ज्ञात कीजिए।","A. 4
+B. 5
+C. 6
+D. 10","1","5","पहला गणितीय संबंध है: संख्या, कुल को औसत से भाग देकर मिलती है।
+कुल उत्पादन में प्रत्येक कार्य-दिन के लिए एक औसत-दैनिक हिस्सा होता है।
+$$60\div12=5$$
+अतः कार्य-दिवसों की संख्या 5 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-014","hi","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-014:avg-cp001-multilingual-review:AVG-QL-014:0:hi","avg-cp001-multilingual-review:AVG-QL-014:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":32,""average"":{""numerator"":72,""denominator"":1},""total"":{""numerator"":2304,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":32,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","कक्षा के कुल अंक 2,304 हैं और प्रति विद्यार्थी औसत 72 अंक है। विद्यार्थियों की संख्या ज्ञात कीजिए।","A. 31
+B. 33
+C. 64
+D. 32","3","32","इस प्रश्न में उपयोगी नियम है: संख्या, कुल को औसत से भाग देकर मिलती है।
+कक्षा के कुल अंकों में प्रत्येक विद्यार्थी का एक औसत-अंक हिस्सा है।
+$$2,304\div72=32$$
+अतः विद्यार्थियों की संख्या 32 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-015","hi","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-015:avg-cp001-multilingual-review:AVG-QL-015:0:hi","avg-cp001-multilingual-review:AVG-QL-015:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":16,""average"":{""numerator"":2200,""denominator"":1},""total"":{""numerator"":35200,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":16,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","लेन-देन की कुल राशि ₹35,200 है और प्रति लेन-देन औसत राशि ₹2,200 है। लेन-देन की संख्या ज्ञात कीजिए।","A. 15
+B. 16
+C. 17
+D. 32","1","16","मान रखने से पहले संख्या, कुल को औसत से भाग देकर मिलती है।
+कुल लेन-देन मूल्य को औसत लेन-देन मूल्य के बराबर हिस्सों में बाँटें।
+$$35,200\div2,200=16$$
+अतः लेन-देन की संख्या 16 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-016","hi","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-016:avg-cp001-multilingual-review:AVG-QL-016:0:hi","avg-cp001-multilingual-review:AVG-QL-016:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":10,""average"":{""numerator"":50000,""denominator"":1},""total"":{""numerator"":500000,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":10,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","कुल मासिक वेतन ₹5,00,000 और औसत वेतन ₹50,000 है। कर्मचारियों की संख्या ज्ञात कीजिए।","A. 9
+B. 11
+C. 20
+D. 10","3","10","हल का आधार यह है: संख्या, कुल को औसत से भाग देकर मिलती है।
+कुल वेतन में प्रत्येक कर्मचारी के लिए एक औसत-वेतन हिस्सा होता है।
+$$5,00,000\div50,000=10$$
+अतः कर्मचारियों की संख्या 10 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-017","hi","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-017:avg-cp001-multilingual-review:AVG-QL-017:0:hi","avg-cp001-multilingual-review:AVG-QL-017:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":20,""average"":{""numerator"":28,""denominator"":1},""total"":{""numerator"":560,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":20,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक वाहन ने कुल 560 यात्रियों को ले जाया। प्रति फेरा औसतन 28 यात्री थे। फेरों की संख्या ज्ञात कीजिए।","A. 19
+B. 20
+C. 21
+D. 40","1","20","गणना शुरू करते हुए संख्या, कुल को औसत से भाग देकर मिलती है।
+कुल यात्रियों को प्रति फेरा औसत यात्रियों से भाग दें।
+$$560\div28=20$$
+अतः फेरों की संख्या 20 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-018","hi","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-018:avg-cp001-multilingual-review:AVG-QL-018:0:hi","avg-cp001-multilingual-review:AVG-QL-018:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":14,""average"":{""numerator"":280,""denominator"":1},""total"":{""numerator"":3920,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":14,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","कुल खर्च ₹3,920 और औसत दैनिक खर्च ₹280 है। दिनों की संख्या ज्ञात कीजिए।","A. 13
+B. 15
+C. 28
+D. 14","3","14","इस चरण का नियम है: संख्या, कुल को औसत से भाग देकर मिलती है।
+कुल राशि को औसत दैनिक खर्च के बराबर हिस्सों में बाँटें।
+$$3,920\div280=14$$
+अतः दिनों की संख्या 14 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-019","hi","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-019:avg-cp001-multilingual-review:AVG-QL-019:0:hi","avg-cp001-multilingual-review:AVG-QL-019:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":8,""average"":{""numerator"":75,""denominator"":1},""total"":{""numerator"":600,""denominator"":1},""knownCount"":7,""knownTotal"":{""numerator"":501,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":99,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","8 परीक्षाओं का औसत अंक 75 है। पहली 7 परीक्षाओं के कुल अंक 501 हैं। शेष परीक्षा का अंक ज्ञात कीजिए।","A. 24
+B. 99
+C. 75
+D. 174","1","99","प्रारंभ में ध्यान दें: लापता मान, आवश्यक कुल में से ज्ञात उप-कुल घटाकर मिलता है।
+सभी परीक्षाओं के आवश्यक कुल अंक निकालकर पहले से मिले अंक घटाएँ।
+$$600\mathbin{-}501=99$$
+अतः शेष परीक्षा का अंक 99 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-020","hi","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-020:avg-cp001-multilingual-review:AVG-QL-020:0:hi","avg-cp001-multilingual-review:AVG-QL-020:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":6,""average"":{""numerator"":40,""denominator"":1},""total"":{""numerator"":240,""denominator"":1},""knownCount"":5,""knownTotal"":{""numerator"":204,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":36,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","6 पालियों का औसत उत्पादन 40 इकाइयाँ है। पहली 5 पालियों का कुल 204 है। शेष पाली का उत्पादन ज्ञात कीजिए।","A. -4
+B. 36
+C. 40
+D. 76","1","36","यहाँ आवश्यक नियम है: लापता मान, आवश्यक कुल में से ज्ञात उप-कुल घटाकर मिलता है।
+अंतिम पाली का उत्पादन आवश्यक कुल और ज्ञात उत्पादन के अंतर के बराबर है।
+$$240\mathbin{-}204=36$$
+अतः शेष पाली का उत्पादन 36 इकाइयाँ है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-021","hi","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-021:avg-cp001-multilingual-review:AVG-QL-021:0:hi","avg-cp001-multilingual-review:AVG-QL-021:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":11,""average"":{""numerator"":2800,""denominator"":1},""total"":{""numerator"":30800,""denominator"":1},""knownCount"":10,""knownTotal"":{""numerator"":28500,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":2300,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","11 दिनों की औसत दैनिक बिक्री ₹2,800 है। पहले 10 दिनों की कुल बिक्री ₹28,500 है। शेष दिन की बिक्री ज्ञात कीजिए।","A. -500
+B. 2800
+C. 5100
+D. 2300","3","2300","सीधी गणना का नियम है: लापता मान, आवश्यक कुल में से ज्ञात उप-कुल घटाकर मिलता है।
+अंतिम दिन की बिक्री आवश्यक कुल बिक्री और ज्ञात दिनों की बिक्री का अंतर है।
+$$30,800\mathbin{-}28,500=2300$$
+अतः शेष दिन की बिक्री ₹2300 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-022","hi","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-022:avg-cp001-multilingual-review:AVG-QL-022:0:hi","avg-cp001-multilingual-review:AVG-QL-022:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":7,""average"":{""numerator"":500,""denominator"":1},""total"":{""numerator"":3500,""denominator"":1},""knownCount"":6,""knownTotal"":{""numerator"":2800,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":700,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","7 दिनों का औसत दैनिक खर्च ₹500 है। पहले 6 दिनों में ₹2,800 खर्च हुए। शेष दिन का खर्च ज्ञात कीजिए।","A. 200
+B. 700
+C. 500
+D. 1200","1","700","पहले यह गणितीय संबंध तय करें: लापता मान, आवश्यक कुल में से ज्ञात उप-कुल घटाकर मिलता है।
+सभी दिनों के आवश्यक खर्च में से ज्ञात दिनों का खर्च घटाएँ।
+$$3,500\mathbin{-}2,800=700$$
+अतः शेष दिन का खर्च ₹700 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-023","hi","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-023:avg-cp001-multilingual-review:AVG-QL-023:0:hi","avg-cp001-multilingual-review:AVG-QL-023:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":8,""average"":{""numerator"":301,""denominator"":10},""total"":{""numerator"":1204,""denominator"":5},""knownCount"":7,""knownTotal"":{""numerator"":202,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":194,""denominator"":5},""displayPolicy"":""EXACT_DECIMAL_1""}","8 दिनों की औसत दैनिक दूरी 30.1 किमी है। पहले 7 दिनों की दूरी 202 किमी है। शेष दिन की दूरी ज्ञात कीजिए।","A. 8.7
+B. 30.1
+C. 68.9
+D. 38.8","3","38.8","हल के पहले चरण का आधार है: लापता मान, आवश्यक कुल में से ज्ञात उप-कुल घटाकर मिलता है।
+आवश्यक कुल दूरी में से ज्ञात दिनों की दूरी घटाएँ; शेष दूरी अंतिम दिन तय की गई है।
+$$240.8\mathbin{-}202.0=38.8$$
+अतः शेष दिन की दूरी 38.8 किमी है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-024","hi","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-024:avg-cp001-multilingual-review:AVG-QL-024:0:hi","avg-cp001-multilingual-review:AVG-QL-024:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":10,""average"":{""numerator"":30,""denominator"":1},""total"":{""numerator"":300,""denominator"":1},""knownCount"":9,""knownTotal"":{""numerator"":274,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":26,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","10 संख्याओं का औसत 30 है। 9 संख्याओं का योग 274 है। शेष संख्या ज्ञात कीजिए।","A. -4
+B. 26
+C. 30
+D. 56","1","26","लापता मान, आवश्यक कुल में से ज्ञात उप-कुल घटाकर मिलता है।
+लापता संख्या आवश्यक योग और ज्ञात योग के अंतर के बराबर है।
+$$300\mathbin{-}274=26$$
+इसलिए शेष संख्या 26 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-025","hi","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-025:avg-cp001-multilingual-review:AVG-QL-025:0:hi","avg-cp001-multilingual-review:AVG-QL-025:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":30,""average"":{""numerator"":55,""denominator"":1},""total"":{""numerator"":1650,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":1650,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक परीक्षा में 30 विद्यार्थियों का औसत अंक 55 है। कक्षा के कुल अंक निकालिए।","A. 1595
+B. 1705
+C. 85
+D. 1650","3","1650","यहाँ कुल, औसत और संख्या के गुणनफल के बराबर होता है।
+औसत अंक को विद्यार्थियों की संख्या से गुणा करने पर कक्षा के कुल अंक मिलते हैं।
+$$55\times30=1650$$
+इसलिए कुल अंक 1650 हैं।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-026","hi","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-026:avg-cp001-multilingual-review:AVG-QL-026:0:hi","avg-cp001-multilingual-review:AVG-QL-026:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":8,""average"":{""numerator"":24,""denominator"":1},""total"":{""numerator"":192,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":192,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक पैकेजिंग इकाई 8 दिनों में प्रतिदिन औसतन 24 डिब्बे बनाती है। कुल उत्पादन निकालिए।","A. 168
+B. 192
+C. 216
+D. 32","1","192","सीधा नियम है: कुल, औसत और संख्या के गुणनफल के बराबर होता है।
+औसत दैनिक उत्पादन को सभी कार्य-दिवसों के लिए लेने पर कुल उत्पादन मिलता है।
+$$24\times8=192$$
+इसलिए कुल उत्पादन 192 इकाइयाँ है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-027","hi","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-027:avg-cp001-multilingual-review:AVG-QL-027:0:hi","avg-cp001-multilingual-review:AVG-QL-027:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":9,""average"":{""numerator"":2500,""denominator"":1},""total"":{""numerator"":22500,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":22500,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक खुदरा काउंटर पर 9 दिनों तक प्रतिदिन औसतन ₹2,500 की बिक्री होती है। कुल बिक्री निकालिए।","A. 20000
+B. 25000
+C. 2509
+D. 22500","3","22500","गणना का आधार है: कुल, औसत और संख्या के गुणनफल के बराबर होता है।
+औसत दैनिक बिक्री को दिए गए प्रत्येक दिन के लिए जोड़ें।
+$$2,500\times9=22500$$
+इसलिए कुल बिक्री ₹22500 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-028","hi","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-028:avg-cp001-multilingual-review:AVG-QL-028:0:hi","avg-cp001-multilingual-review:AVG-QL-028:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":12,""average"":{""numerator"":25000,""denominator"":1},""total"":{""numerator"":300000,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":300000,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","12 संविदा कर्मचारियों का औसत वेतन ₹25,000 है। उनका कुल वेतन निकालिए।","A. 275000
+B. 300000
+C. 325000
+D. 25012","1","300000","पहले यह संबंध लें: कुल, औसत और संख्या के गुणनफल के बराबर होता है।
+प्रत्येक कर्मचारी के लिए एक औसत वेतन लेने पर कुल मासिक वेतन मिलता है।
+$$25,000\times12=300000$$
+इसलिए कुल वेतन ₹300000 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-029","hi","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-029:avg-cp001-multilingual-review:AVG-QL-029:0:hi","avg-cp001-multilingual-review:AVG-QL-029:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":12,""average"":{""numerator"":36,""denominator"":1},""total"":{""numerator"":432,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":432,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक शटल 12 फेरों में प्रति फेरा औसतन 36 यात्री ले जाती है। कुल यात्री निकालिए।","A. 396
+B. 468
+C. 48
+D. 432","3","432","हल शुरू करते समय कुल, औसत और संख्या के गुणनफल के बराबर होता है।
+फेरों की संख्या को प्रति फेरा औसत यात्रियों से गुणा करें।
+$$36\times12=432$$
+इसलिए कुल यात्रियों की संख्या 432 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-030","hi","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-030:avg-cp001-multilingual-review:AVG-QL-030:0:hi","avg-cp001-multilingual-review:AVG-QL-030:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":15,""average"":{""numerator"":450,""denominator"":1},""total"":{""numerator"":6750,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":6750,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक छात्रावास 15 दिनों तक भोजन पर प्रतिदिन औसतन ₹450 खर्च करता है। कुल खर्च निकालिए।","A. 6300
+B. 7200
+C. 465
+D. 6750","3","6750","मुख्य गणितीय तथ्य है: कुल, औसत और संख्या के गुणनफल के बराबर होता है।
+औसत दैनिक खर्च को सभी दिए गए दिनों के लिए जोड़ें।
+$$450\times15=6750$$
+इसलिए कुल खर्च ₹6750 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-031","hi","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-031:avg-cp001-multilingual-review:AVG-QL-031:0:hi","avg-cp001-multilingual-review:AVG-QL-031:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":24,""average"":{""numerator"":55,""denominator"":1},""total"":{""numerator"":1320,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":1320,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक कोचिंग बैच में 24 विद्यार्थियों का औसत अंक 55 है। कक्षा के कुल अंक निकालिए।","A. 1265
+B. 1320
+C. 1375
+D. 79","1","1320","आरंभ में यह संबंध लें: कुल, औसत और संख्या के गुणनफल के बराबर होता है।
+औसत अंक को विद्यार्थियों की संख्या से गुणा करने पर कक्षा के कुल अंक मिलते हैं।
+$$55\times24=1320$$
+इसलिए कुल अंक 1320 हैं।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-032","hi","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-032:avg-cp001-multilingual-review:AVG-QL-032:0:hi","avg-cp001-multilingual-review:AVG-QL-032:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":5,""average"":{""numerator"":15,""denominator"":1},""total"":{""numerator"":75,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":75,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक मुद्रण प्रेस 5 दिनों में प्रतिदिन औसतन 15 इकाइयाँ बनाती है। कुल उत्पादन निकालिए।","A. 60
+B. 90
+C. 20
+D. 75","3","75","पहली गणना का नियम है: कुल, औसत और संख्या के गुणनफल के बराबर होता है।
+औसत दैनिक उत्पादन को सभी कार्य-दिवसों के लिए लेने पर कुल उत्पादन मिलता है।
+$$15\times5=75$$
+इसलिए कुल उत्पादन 75 इकाइयाँ है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-033","hi","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-033:avg-cp001-multilingual-review:AVG-QL-033:0:hi","avg-cp001-multilingual-review:AVG-QL-033:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":16,""average"":{""numerator"":4500,""denominator"":1},""total"":{""numerator"":72000,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":72000,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक ऑनलाइन स्टोर में 16 दिनों तक प्रतिदिन औसतन ₹4,500 के ऑर्डर मिलते हैं। ऑर्डरों का कुल मूल्य निकालिए।","A. 67500
+B. 72000
+C. 76500
+D. 4516","1","72000","इस स्थिति में कुल, औसत और संख्या के गुणनफल के बराबर होता है।
+औसत दैनिक बिक्री को दिए गए प्रत्येक दिन के लिए जोड़ें।
+$$4,500\times16=72000$$
+इसलिए कुल बिक्री ₹72000 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-034","hi","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-034:avg-cp001-multilingual-review:AVG-QL-034:0:hi","avg-cp001-multilingual-review:AVG-QL-034:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":10,""average"":{""numerator"":40000,""denominator"":1},""total"":{""numerator"":400000,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":400000,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक विभाग के 10 कर्मचारियों का औसत वेतन ₹40,000 है। उनका कुल वेतन निकालिए।","A. 360000
+B. 440000
+C. 40010
+D. 400000","3","400000","सीधे हल के लिए कुल, औसत और संख्या के गुणनफल के बराबर होता है।
+प्रत्येक कर्मचारी के लिए एक औसत वेतन लेने पर कुल मासिक वेतन मिलता है।
+$$40,000\times10=400000$$
+इसलिए कुल वेतन ₹400000 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-035","hi","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-035:avg-cp001-multilingual-review:AVG-QL-035:0:hi","avg-cp001-multilingual-review:AVG-QL-035:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":18,""average"":{""numerator"":40,""denominator"":1},""total"":{""numerator"":720,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":720,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक फेरी नाव 18 फेरों में प्रति फेरा औसतन 40 यात्री ले जाती है। कुल यात्री निकालिए।","A. 680
+B. 720
+C. 760
+D. 58","1","720","अगली गणना से पहले कुल, औसत और संख्या के गुणनफल के बराबर होता है।
+फेरों की संख्या को प्रति फेरा औसत यात्रियों से गुणा करें।
+$$40\times18=720$$
+इसलिए कुल यात्रियों की संख्या 720 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-036","hi","findSumFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-036:avg-cp001-multilingual-review:AVG-QL-036:0:hi","avg-cp001-multilingual-review:AVG-QL-036:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findSumFromAverageAndCount"",""givens"":{""count"":14,""average"":{""numerator"":750,""denominator"":1},""total"":{""numerator"":10500,""denominator"":1}},""requestedTarget"":""ABSOLUTE"",""exactAnswer"":{""numerator"":10500,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक परिवार 14 दिनों तक प्रतिदिन औसतन ₹750 खर्च करता है। कुल खर्च निकालिए।","A. 9750
+B. 11250
+C. 764
+D. 10500","3","10500","पहला गणितीय संबंध है: कुल, औसत और संख्या के गुणनफल के बराबर होता है।
+औसत दैनिक खर्च को सभी दिए गए दिनों के लिए जोड़ें।
+$$750\times14=10500$$
+इसलिए कुल खर्च ₹10500 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-037","hi","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-037:avg-cp001-multilingual-review:AVG-QL-037:0:hi","avg-cp001-multilingual-review:AVG-QL-037:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":10,""average"":{""numerator"":70,""denominator"":1},""total"":{""numerator"":700,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":70,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","10 मॉक परीक्षाओं के कुल अंक 700 हैं। औसत अंक निकालिए।","A. 700
+B. 690
+C. 70
+D. 710","2","70","इस प्रश्न में उपयोगी नियम है: औसत, कुल को संख्या से भाग देकर मिलता है।
+कुल अंकों को परीक्षाओं की संख्या में बराबर बाँटें।
+$$700\div10=70$$
+इसलिए प्रति परीक्षा औसत 70 अंक है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-038","hi","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-038:avg-cp001-multilingual-review:AVG-QL-038:0:hi","avg-cp001-multilingual-review:AVG-QL-038:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":5,""average"":{""numerator"":15,""denominator"":1},""total"":{""numerator"":75,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":15,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक मशीन ने 5 घंटों में 75 पुर्जे बनाए। औसत प्रति घंटा उत्पादन निकालिए।","A. 15
+B. 75
+C. 70
+D. 80","0","15","मान रखने से पहले औसत, कुल को संख्या से भाग देकर मिलता है।
+कुल उत्पादन को घंटों की संख्या से भाग देकर प्रति घंटा उत्पादन निकालें।
+$$75\div5=15$$
+इसलिए प्रति घंटा औसत उत्पादन 15 इकाइयाँ है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-039","hi","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-039:avg-cp001-multilingual-review:AVG-QL-039:0:hi","avg-cp001-multilingual-review:AVG-QL-039:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":7,""average"":{""numerator"":2800,""denominator"":1},""total"":{""numerator"":19600,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":2800,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक कियोस्क की 7 दिनों की कुल बिक्री ₹19,600 है। प्रतिदिन का औसत निकालिए।","A. 19600
+B. 19593
+C. 2800
+D. 19607","2","2800","हल का आधार यह है: औसत, कुल को संख्या से भाग देकर मिलता है।
+कुल बिक्री को दिए गए दिनों में बराबर बाँटें।
+$$19,600\div7=2800$$
+इसलिए औसत दैनिक बिक्री ₹2800 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-040","hi","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-040:avg-cp001-multilingual-review:AVG-QL-040:0:hi","avg-cp001-multilingual-review:AVG-QL-040:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":15,""average"":{""numerator"":450,""denominator"":1},""total"":{""numerator"":6750,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":450,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक परिवार ने यात्रा पर 15 दिनों में ₹6,750 खर्च किए। प्रतिदिन का औसत निकालिए।","A. 6750
+B. 6735
+C. 450
+D. 6765","2","450","गणना शुरू करते हुए औसत, कुल को संख्या से भाग देकर मिलता है।
+पूरे खर्च को दिनों की संख्या से भाग दें।
+$$6,750\div15=450$$
+इसलिए औसत दैनिक खर्च ₹450 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-041","hi","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-041:avg-cp001-multilingual-review:AVG-QL-041:0:hi","avg-cp001-multilingual-review:AVG-QL-041:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":8,""average"":{""numerator"":79,""denominator"":5},""total"":{""numerator"":632,""denominator"":5}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":79,""denominator"":5},""displayPolicy"":""EXACT_DECIMAL_1""}","एक वाहन ने 8 दिनों में 126.4 किमी दूरी तय की। प्रतिदिन की औसत दूरी निकालिए।","A. 15.8
+B. 126.4
+C. 118.4
+D. 134.4","0","15.8","इस चरण का नियम है: औसत, कुल को संख्या से भाग देकर मिलता है।
+कुल दूरी को यात्रा के दिनों में बराबर बाँटें।
+$$126.4\div8=15.8$$
+इसलिए औसत दैनिक दूरी 15.8 किमी है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-042","hi","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-042:avg-cp001-multilingual-review:AVG-QL-042:0:hi","avg-cp001-multilingual-review:AVG-QL-042:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":12,""average"":{""numerator"":30,""denominator"":1},""total"":{""numerator"":360,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":30,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","12 दर्ज मानों का योग 360 है। औसत निकालिए।","A. 360
+B. 348
+C. 30
+D. 372","2","30","प्रारंभ में ध्यान दें: औसत, कुल को संख्या से भाग देकर मिलता है।
+संख्याओं के योग को उनकी संख्या से भाग दें।
+$$360\div12=30$$
+इसलिए अंकगणितीय औसत 30 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-043","hi","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-043:avg-cp001-multilingual-review:AVG-QL-043:0:hi","avg-cp001-multilingual-review:AVG-QL-043:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":10,""average"":{""numerator"":50,""denominator"":1},""total"":{""numerator"":500,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":50,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","10 मॉक परीक्षाओं में कुल 500 अंक मिले। प्रति परीक्षा औसत अंक ज्ञात कीजिए।","A. 50
+B. 500
+C. 490
+D. 510","0","50","यहाँ आवश्यक नियम है: औसत, कुल को संख्या से भाग देकर मिलता है।
+कुल अंकों को परीक्षाओं की संख्या में बराबर बाँटें।
+$$500\div10=50$$
+इसलिए प्रति परीक्षा औसत 50 अंक है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-044","hi","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-044:avg-cp001-multilingual-review:AVG-QL-044:0:hi","avg-cp001-multilingual-review:AVG-QL-044:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":10,""average"":{""numerator"":24,""denominator"":1},""total"":{""numerator"":240,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":24,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक असेंबली लाइन ने 10 घंटों में 240 इकाइयाँ तैयार कीं। औसत प्रति घंटा उत्पादन निकालिए।","A. 240
+B. 230
+C. 24
+D. 250","2","24","सीधी गणना का नियम है: औसत, कुल को संख्या से भाग देकर मिलता है।
+कुल उत्पादन को घंटों की संख्या से भाग देकर प्रति घंटा उत्पादन निकालें।
+$$240\div10=24$$
+इसलिए प्रति घंटा औसत उत्पादन 24 इकाइयाँ है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-045","hi","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-045:avg-cp001-multilingual-review:AVG-QL-045:0:hi","avg-cp001-multilingual-review:AVG-QL-045:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":18,""average"":{""numerator"":2500,""denominator"":1},""total"":{""numerator"":45000,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":2500,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक ऑनलाइन विक्रेता को 18 दिनों में मिले ऑर्डरों का कुल मूल्य ₹45,000 है। औसत दैनिक ऑर्डर-मूल्य निकालिए।","A. 2500
+B. 45000
+C. 44982
+D. 45018","0","2500","पहले यह गणितीय संबंध तय करें: औसत, कुल को संख्या से भाग देकर मिलता है।
+कुल बिक्री को दिए गए दिनों में बराबर बाँटें।
+$$45,000\div18=2500$$
+इसलिए औसत दैनिक ऑर्डर-मूल्य ₹2500 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-046","hi","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-046:avg-cp001-multilingual-review:AVG-QL-046:0:hi","avg-cp001-multilingual-review:AVG-QL-046:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":20,""average"":{""numerator"":500,""denominator"":1},""total"":{""numerator"":10000,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":500,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक छात्रावास ने सामग्री पर 20 दिनों में ₹10,000 खर्च किए। प्रतिदिन का औसत निकालिए।","A. 10000
+B. 9980
+C. 500
+D. 10020","2","500","हल के पहले चरण का आधार है: औसत, कुल को संख्या से भाग देकर मिलता है।
+पूरे खर्च को दिनों की संख्या से भाग दें।
+$$10,000\div20=500$$
+इसलिए औसत दैनिक खर्च ₹500 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-047","hi","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-047:avg-cp001-multilingual-review:AVG-QL-047:0:hi","avg-cp001-multilingual-review:AVG-QL-047:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":5,""average"":{""numerator"":94,""denominator"":5},""total"":{""numerator"":94,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":94,""denominator"":5},""displayPolicy"":""EXACT_DECIMAL_1""}","एक साइकिल चालक ने 5 दिनों में 94 किमी दूरी तय की। प्रतिदिन की औसत दूरी निकालिए।","A. 18.8
+B. 94.0
+C. 89.0
+D. 99.0","0","18.8","औसत, कुल को संख्या से भाग देकर मिलता है।
+कुल दूरी को यात्रा के दिनों में बराबर बाँटें।
+$$94.0\div5=18.8$$
+इस प्रकार औसत दैनिक दूरी 18.8 किमी है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-048","hi","findAverageFromSumAndCount","Easy","AVERAGE","AVG-001:AVG-QL-048:avg-cp001-multilingual-review:AVG-QL-048:0:hi","avg-cp001-multilingual-review:AVG-QL-048:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findAverageFromSumAndCount"",""givens"":{""count"":8,""average"":{""numerator"":24,""denominator"":1},""total"":{""numerator"":192,""denominator"":1}},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":24,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","8 मान दर्ज हैं और उनका कुल 192 है। प्रति मान औसत क्या है?","A. 192
+B. 184
+C. 24
+D. 200","2","24","यहाँ औसत, कुल को संख्या से भाग देकर मिलता है।
+संख्याओं के योग को उनकी संख्या से भाग दें।
+$$192\div8=24$$
+इस प्रकार अंकगणितीय औसत 24 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-049","hi","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-049:avg-cp001-multilingual-review:AVG-QL-049:0:hi","avg-cp001-multilingual-review:AVG-QL-049:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":8,""average"":{""numerator"":15,""denominator"":1},""total"":{""numerator"":120,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":8,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक उत्पादन इकाई ने कुल 120 वस्तुएँ बनाईं और प्रतिदिन औसतन 15 वस्तुएँ बनीं। उसने कितने दिन काम किया?","A. 7
+B. 9
+C. 16
+D. 8","3","8","सीधा नियम है: संख्या, कुल को औसत से भाग देकर मिलती है।
+कुल उत्पादन में प्रत्येक कार्य-दिन के लिए एक औसत-दैनिक हिस्सा होता है।
+$$120\div15=8$$
+इस प्रकार कार्य-दिवसों की संख्या 8 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-050","hi","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-050:avg-cp001-multilingual-review:AVG-QL-050:0:hi","avg-cp001-multilingual-review:AVG-QL-050:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":24,""average"":{""numerator"":84,""denominator"":1},""total"":{""numerator"":2016,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":24,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक कक्षा के कुल अंक 2,016 हैं और प्रति विद्यार्थी औसत अंक 84 है। कक्षा में कितने विद्यार्थी हैं?","A. 23
+B. 25
+C. 48
+D. 24","3","24","गणना का आधार है: संख्या, कुल को औसत से भाग देकर मिलती है।
+कक्षा के कुल अंकों में प्रत्येक विद्यार्थी का एक औसत-अंक हिस्सा है।
+$$2,016\div84=24$$
+इस प्रकार विद्यार्थियों की संख्या 24 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-051","hi","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-051:avg-cp001-multilingual-review:AVG-QL-051:0:hi","avg-cp001-multilingual-review:AVG-QL-051:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":16,""average"":{""numerator"":2800,""denominator"":1},""total"":{""numerator"":44800,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":16,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","किसी प्रणाली में लेन-देन की कुल राशि ₹44,800 है और प्रति लेन-देन औसत ₹2,800 है। लेन-देन की संख्या ज्ञात कीजिए।","A. 15
+B. 16
+C. 17
+D. 32","1","16","पहले यह संबंध लें: संख्या, कुल को औसत से भाग देकर मिलती है।
+कुल लेन-देन मूल्य को औसत लेन-देन मूल्य के बराबर हिस्सों में बाँटें।
+$$44,800\div2,800=16$$
+इस प्रकार लेन-देन की संख्या 16 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-052","hi","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-052:avg-cp001-multilingual-review:AVG-QL-052:0:hi","avg-cp001-multilingual-review:AVG-QL-052:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":20,""average"":{""numerator"":32000,""denominator"":1},""total"":{""numerator"":640000,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":20,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","मासिक वेतन-भुगतान ₹6,40,000 है और प्रति कर्मचारी औसत ₹32,000 है। कितने कर्मचारी हैं?","A. 19
+B. 21
+C. 40
+D. 20","3","20","हल शुरू करते समय संख्या, कुल को औसत से भाग देकर मिलती है।
+कुल वेतन में प्रत्येक कर्मचारी के लिए एक औसत-वेतन हिस्सा होता है।
+$$6,40,000\div32,000=20$$
+इस प्रकार कर्मचारियों की संख्या 20 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-053","hi","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-053:avg-cp001-multilingual-review:AVG-QL-053:0:hi","avg-cp001-multilingual-review:AVG-QL-053:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":12,""average"":{""numerator"":44,""denominator"":1},""total"":{""numerator"":528,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":12,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक शटल ने कुल 528 यात्रियों को ले जाया और प्रति फेरा औसत 44 था। कितने फेरे हुए?","A. 11
+B. 12
+C. 13
+D. 24","1","12","मुख्य गणितीय तथ्य है: संख्या, कुल को औसत से भाग देकर मिलती है।
+कुल यात्रियों को प्रति फेरा औसत यात्रियों से भाग दें।
+$$528\div44=12$$
+इस प्रकार फेरों की संख्या 12 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-054","hi","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-054:avg-cp001-multilingual-review:AVG-QL-054:0:hi","avg-cp001-multilingual-review:AVG-QL-054:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":9,""average"":{""numerator"":500,""denominator"":1},""total"":{""numerator"":4500,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":9,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक परिवार कुल ₹4,500 खर्च करता है और उसका औसत दैनिक खर्च ₹500 है। यह खर्च कितने दिनों का है?","A. 8
+B. 10
+C. 18
+D. 9","3","9","आरंभ में यह संबंध लें: संख्या, कुल को औसत से भाग देकर मिलती है।
+कुल राशि को औसत दैनिक खर्च के बराबर हिस्सों में बाँटें।
+$$4,500\div500=9$$
+इस प्रकार दिनों की संख्या 9 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-055","hi","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-055:avg-cp001-multilingual-review:AVG-QL-055:0:hi","avg-cp001-multilingual-review:AVG-QL-055:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":12,""average"":{""numerator"":15,""denominator"":1},""total"":{""numerator"":180,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":12,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक कार्यशाला ने कुल 180 पुर्जे बनाए और प्रतिदिन औसतन 15 पुर्जे बने। उसने कितने दिन काम किया?","A. 11
+B. 12
+C. 13
+D. 24","1","12","पहली गणना का नियम है: संख्या, कुल को औसत से भाग देकर मिलती है।
+कुल उत्पादन में प्रत्येक कार्य-दिन के लिए एक औसत-दैनिक हिस्सा होता है।
+$$180\div15=12$$
+इस प्रकार कार्य-दिवसों की संख्या 12 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-056","hi","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-056:avg-cp001-multilingual-review:AVG-QL-056:0:hi","avg-cp001-multilingual-review:AVG-QL-056:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":24,""average"":{""numerator"":68,""denominator"":1},""total"":{""numerator"":1632,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":24,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक बैच का कुल स्कोर 1,632 है और औसत 68 है। बैच में कितने विद्यार्थी हैं?","A. 23
+B. 25
+C. 48
+D. 24","3","24","इस स्थिति में संख्या, कुल को औसत से भाग देकर मिलती है।
+कक्षा के कुल अंकों में प्रत्येक विद्यार्थी का एक औसत-अंक हिस्सा है।
+$$1,632\div68=24$$
+इस प्रकार विद्यार्थियों की संख्या 24 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-057","hi","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-057:avg-cp001-multilingual-review:AVG-QL-057:0:hi","avg-cp001-multilingual-review:AVG-QL-057:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":12,""average"":{""numerator"":2200,""denominator"":1},""total"":{""numerator"":26400,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":12,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","लेन-देन की कुल राशि ₹26,400 है और प्रति लेन-देन औसत ₹2,200 है। लेन-देन की संख्या निकालिए।","A. 11
+B. 12
+C. 13
+D. 24","1","12","सीधे हल के लिए संख्या, कुल को औसत से भाग देकर मिलती है।
+कुल लेन-देन मूल्य को औसत लेन-देन मूल्य के बराबर हिस्सों में बाँटें।
+$$26,400\div2,200=12$$
+इस प्रकार लेन-देन की संख्या 12 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-058","hi","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-058:avg-cp001-multilingual-review:AVG-QL-058:0:hi","avg-cp001-multilingual-review:AVG-QL-058:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":24,""average"":{""numerator"":32000,""denominator"":1},""total"":{""numerator"":768000,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":24,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","₹7,68,000 का मासिक वेतन-भुगतान प्रति कर्मचारी औसतन ₹32,000 है। कर्मचारियों की संख्या निकालिए।","A. 23
+B. 25
+C. 48
+D. 24","3","24","अगली गणना से पहले संख्या, कुल को औसत से भाग देकर मिलती है।
+कुल वेतन में प्रत्येक कर्मचारी के लिए एक औसत-वेतन हिस्सा होता है।
+$$7,68,000\div32,000=24$$
+इस प्रकार कर्मचारियों की संख्या 24 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-059","hi","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-059:avg-cp001-multilingual-review:AVG-QL-059:0:hi","avg-cp001-multilingual-review:AVG-QL-059:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":24,""average"":{""numerator"":44,""denominator"":1},""total"":{""numerator"":1056,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":24,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक फेरी नाव ने कुल 1,056 यात्रियों को ले जाया और प्रति फेरा औसत 44 था। कितने फेरे हुए?","A. 23
+B. 24
+C. 25
+D. 48","1","24","पहला गणितीय संबंध है: संख्या, कुल को औसत से भाग देकर मिलती है।
+कुल यात्रियों को प्रति फेरा औसत यात्रियों से भाग दें।
+$$1,056\div44=24$$
+इस प्रकार फेरों की संख्या 24 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-060","hi","findCountFromSumAndAverage","Easy","COUNT","AVG-001:AVG-QL-060:avg-cp001-multilingual-review:AVG-QL-060:0:hi","avg-cp001-multilingual-review:AVG-QL-060:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findCountFromSumAndAverage"",""givens"":{""count"":18,""average"":{""numerator"":500,""denominator"":1},""total"":{""numerator"":9000,""denominator"":1}},""requestedTarget"":""COUNT"",""exactAnswer"":{""numerator"":18,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक छात्रावास के पास ₹9,000 हैं और औसत दैनिक खर्च ₹500 है। राशि कितने दिन चलेगी?","A. 17
+B. 18
+C. 19
+D. 36","1","18","इस प्रश्न में उपयोगी नियम है: संख्या, कुल को औसत से भाग देकर मिलती है।
+कुल राशि को औसत दैनिक खर्च के बराबर हिस्सों में बाँटें।
+$$9,000\div500=18$$
+इस प्रकार दिनों की संख्या 18 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-061","hi","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-061:avg-cp001-multilingual-review:AVG-QL-061:0:hi","avg-cp001-multilingual-review:AVG-QL-061:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":6,""average"":{""numerator"":55,""denominator"":1},""total"":{""numerator"":330,""denominator"":1},""knownCount"":5,""knownTotal"":{""numerator"":285,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":45,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक अभ्यर्थी की 6 परीक्षाओं का औसत 55 है। 5 परीक्षाओं के अंक 285 हैं। अंतिम परीक्षा का अंक ज्ञात कीजिए।","A. -10
+B. 55
+C. 100
+D. 45","3","45","मान रखने से पहले लापता मान, आवश्यक कुल में से ज्ञात उप-कुल घटाकर मिलता है।
+सभी परीक्षाओं के आवश्यक कुल अंक निकालकर पहले से मिले अंक घटाएँ।
+$$330\mathbin{-}285=45$$
+इस प्रकार शेष परीक्षा का अंक 45 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-062","hi","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-062:avg-cp001-multilingual-review:AVG-QL-062:0:hi","avg-cp001-multilingual-review:AVG-QL-062:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":15,""average"":{""numerator"":20,""denominator"":1},""total"":{""numerator"":300,""denominator"":1},""knownCount"":14,""knownTotal"":{""numerator"":279,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":21,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक संयंत्र की 15 पालियों का औसत 20 इकाइयाँ है। 14 पालियों का उत्पादन 279 है। शेष पाली का उत्पादन ज्ञात कीजिए।","A. 1
+B. 21
+C. 20
+D. 41","1","21","हल का आधार यह है: लापता मान, आवश्यक कुल में से ज्ञात उप-कुल घटाकर मिलता है।
+अंतिम पाली का उत्पादन आवश्यक कुल और ज्ञात उत्पादन के अंतर के बराबर है।
+$$300\mathbin{-}279=21$$
+इस प्रकार शेष पाली का उत्पादन 21 इकाइयाँ है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-063","hi","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-063:avg-cp001-multilingual-review:AVG-QL-063:0:hi","avg-cp001-multilingual-review:AVG-QL-063:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":20,""average"":{""numerator"":2500,""denominator"":1},""total"":{""numerator"":50000,""denominator"":1},""knownCount"":19,""knownTotal"":{""numerator"":48600,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":1400,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक दुकान की 20 दिनों की औसत दैनिक बिक्री ₹2,500 है। पहले 19 दिनों में ₹48,600 की बिक्री हुई। अंतिम दिन की बिक्री ज्ञात कीजिए।","A. -1100
+B. 2500
+C. 3900
+D. 1400","3","1400","गणना शुरू करते हुए लापता मान, आवश्यक कुल में से ज्ञात उप-कुल घटाकर मिलता है।
+अंतिम दिन की बिक्री आवश्यक कुल बिक्री और ज्ञात दिनों की बिक्री का अंतर है।
+$$50,000\mathbin{-}48,600=1400$$
+इस प्रकार शेष दिन की बिक्री ₹1400 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-064","hi","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-064:avg-cp001-multilingual-review:AVG-QL-064:0:hi","avg-cp001-multilingual-review:AVG-QL-064:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":15,""average"":{""numerator"":550,""denominator"":1},""total"":{""numerator"":8250,""denominator"":1},""knownCount"":14,""knownTotal"":{""numerator"":7800,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":450,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक परिवार 15 दिनों तक प्रतिदिन औसतन ₹550 खर्च करता है। पहले 14 दिनों में ₹7,800 खर्च हुए। अंतिम दिन का खर्च ज्ञात कीजिए।","A. -100
+B. 450
+C. 550
+D. 1000","1","450","इस चरण का नियम है: लापता मान, आवश्यक कुल में से ज्ञात उप-कुल घटाकर मिलता है।
+सभी दिनों के आवश्यक खर्च में से ज्ञात दिनों का खर्च घटाएँ।
+$$8,250\mathbin{-}7,800=450$$
+इस प्रकार शेष दिन का खर्च ₹450 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-065","hi","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-065:avg-cp001-multilingual-review:AVG-QL-065:0:hi","avg-cp001-multilingual-review:AVG-QL-065:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":8,""average"":{""numerator"":49,""denominator"":2},""total"":{""numerator"":196,""denominator"":1},""knownCount"":7,""knownTotal"":{""numerator"":325,""denominator"":2}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":67,""denominator"":2},""displayPolicy"":""EXACT_DECIMAL_1""}","एक वाहन की 8 दिनों की औसत दैनिक दूरी 24.5 किमी है। पहले 7 दिनों की दूरी 162.5 किमी है। अंतिम दिन की दूरी ज्ञात कीजिए।","A. 9.0
+B. 24.5
+C. 58.0
+D. 33.5","3","33.5","प्रारंभ में ध्यान दें: लापता मान, आवश्यक कुल में से ज्ञात उप-कुल घटाकर मिलता है।
+आवश्यक कुल दूरी में से ज्ञात दिनों की दूरी घटाएँ; शेष दूरी अंतिम दिन तय की गई है।
+$$196.0\mathbin{-}162.5=33.5$$
+इस प्रकार शेष दिन की दूरी 33.5 किमी है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-066","hi","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-066:avg-cp001-multilingual-review:AVG-QL-066:0:hi","avg-cp001-multilingual-review:AVG-QL-066:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":6,""average"":{""numerator"":12,""denominator"":1},""total"":{""numerator"":72,""denominator"":1},""knownCount"":5,""knownTotal"":{""numerator"":65,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":7,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","6 प्रेक्षणों का औसत 12 है। 5 प्रेक्षणों का योग 65 है। अंतिम प्रेक्षण ज्ञात कीजिए।","A. -5
+B. 7
+C. 12
+D. 19","1","7","यहाँ आवश्यक नियम है: लापता मान, आवश्यक कुल में से ज्ञात उप-कुल घटाकर मिलता है।
+लापता संख्या आवश्यक योग और ज्ञात योग के अंतर के बराबर है।
+$$72\mathbin{-}65=7$$
+इस प्रकार शेष संख्या 7 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-067","hi","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-067:avg-cp001-multilingual-review:AVG-QL-067:0:hi","avg-cp001-multilingual-review:AVG-QL-067:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":12,""average"":{""numerator"":65,""denominator"":1},""total"":{""numerator"":780,""denominator"":1},""knownCount"":11,""knownTotal"":{""numerator"":694,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":86,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","12 परीक्षाओं में अभ्यर्थी का औसत 65 अंक है। पहली 11 परीक्षाओं में कुल 694 अंक मिले; अंतिम परीक्षा का स्कोर निकालिए।","A. 21
+B. 65
+C. 151
+D. 86","3","86","सीधी गणना का नियम है: लापता मान, आवश्यक कुल में से ज्ञात उप-कुल घटाकर मिलता है।
+सभी परीक्षाओं के आवश्यक कुल अंक निकालकर पहले से मिले अंक घटाएँ।
+$$780\mathbin{-}694=86$$
+इस प्रकार शेष परीक्षा का अंक 86 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-068","hi","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-068:avg-cp001-multilingual-review:AVG-QL-068:0:hi","avg-cp001-multilingual-review:AVG-QL-068:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":8,""average"":{""numerator"":12,""denominator"":1},""total"":{""numerator"":96,""denominator"":1},""knownCount"":7,""knownTotal"":{""numerator"":83,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":13,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","संयंत्र में 8 पालियों के दौरान प्रति पाली औसतन 12 इकाइयों का उत्पादन हुआ। 7 पालियों का कुल उत्पादन 83 है; अंतिम पाली का उत्पादन निकालिए।","A. 1
+B. 13
+C. 12
+D. 25","1","13","पहले यह गणितीय संबंध तय करें: लापता मान, आवश्यक कुल में से ज्ञात उप-कुल घटाकर मिलता है।
+अंतिम पाली का उत्पादन आवश्यक कुल और ज्ञात उत्पादन के अंतर के बराबर है।
+$$96\mathbin{-}83=13$$
+इस प्रकार शेष पाली का उत्पादन 13 इकाइयाँ है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-069","hi","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-069:avg-cp001-multilingual-review:AVG-QL-069:0:hi","avg-cp001-multilingual-review:AVG-QL-069:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":18,""average"":{""numerator"":5000,""denominator"":1},""total"":{""numerator"":90000,""denominator"":1},""knownCount"":17,""knownTotal"":{""numerator"":86900,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":3100,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","दुकान में 18 दिनों की औसत दैनिक बिक्री ₹5,000 है। शुरुआती 17 दिनों की कुल बिक्री ₹86,900 है; अंतिम दिन की बिक्री निकालिए।","A. -1900
+B. 5000
+C. 8100
+D. 3100","3","3100","हल के पहले चरण का आधार है: लापता मान, आवश्यक कुल में से ज्ञात उप-कुल घटाकर मिलता है।
+अंतिम दिन की बिक्री आवश्यक कुल बिक्री और ज्ञात दिनों की बिक्री का अंतर है।
+$$90,000\mathbin{-}86,900=3100$$
+इस प्रकार शेष दिन की बिक्री ₹3100 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-070","hi","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-070:avg-cp001-multilingual-review:AVG-QL-070:0:hi","avg-cp001-multilingual-review:AVG-QL-070:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":9,""average"":{""numerator"":650,""denominator"":1},""total"":{""numerator"":5850,""denominator"":1},""knownCount"":8,""knownTotal"":{""numerator"":5400,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":450,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","एक छात्रावास 9 दिनों तक प्रतिदिन औसतन ₹650 खर्च करता है। पहले 8 दिनों में ₹5,400 खर्च हुए। अंतिम दिन का खर्च ज्ञात कीजिए।","A. -200
+B. 650
+C. 1100
+D. 450","3","450","लापता मान, आवश्यक कुल में से ज्ञात उप-कुल घटाकर मिलता है।
+सभी दिनों के आवश्यक खर्च में से ज्ञात दिनों का खर्च घटाएँ।
+$$5,850\mathbin{-}5,400=450$$
+फलतः शेष दिन का खर्च ₹450 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-071","hi","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-071:avg-cp001-multilingual-review:AVG-QL-071:0:hi","avg-cp001-multilingual-review:AVG-QL-071:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":12,""average"":{""numerator"":128,""denominator"":5},""total"":{""numerator"":1536,""denominator"":5},""knownCount"":11,""knownTotal"":{""numerator"":1418,""denominator"":5}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":118,""denominator"":5},""displayPolicy"":""EXACT_DECIMAL_1""}","एक साइकिल चालक की 12 दिनों की औसत दैनिक दूरी 25.6 किमी है। पहले 11 दिनों की दूरी 283.6 किमी है। अंतिम दिन की दूरी ज्ञात कीजिए।","A. -2.0
+B. 23.6
+C. 25.6
+D. 49.2","1","23.6","यहाँ लापता मान, आवश्यक कुल में से ज्ञात उप-कुल घटाकर मिलता है।
+आवश्यक कुल दूरी में से ज्ञात दिनों की दूरी घटाएँ; शेष दूरी अंतिम दिन तय की गई है।
+$$307.2\mathbin{-}283.6=23.6$$
+फलतः शेष दिन की दूरी 23.6 किमी है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-072","hi","findMissingValueFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-072:avg-cp001-multilingual-review:AVG-QL-072:0:hi","avg-cp001-multilingual-review:AVG-QL-072:0","{""cpId"":""AVG-CP-001"",""solveMode"":""findMissingValueFromAverage"",""givens"":{""count"":6,""average"":{""numerator"":40,""denominator"":1},""total"":{""numerator"":240,""denominator"":1},""knownCount"":5,""knownTotal"":{""numerator"":191,""denominator"":1}},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":49,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","6 प्रेक्षणों का औसत 40 है। पहले 5 प्रेक्षणों का कुल 191 है; शेष प्रेक्षण का मान निकालिए।","A. 9
+B. 40
+C. 89
+D. 49","3","49","सीधा नियम है: लापता मान, आवश्यक कुल में से ज्ञात उप-कुल घटाकर मिलता है।
+लापता संख्या आवश्यक योग और ज्ञात योग के अंतर के बराबर है।
+$$240\mathbin{-}191=49$$
+फलतः शेष संख्या 49 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-374","hi","findAverageAfterUniformTransformation","Easy","AVERAGE","AVG-001:AVG-QL-374:avg-cp001-multilingual-review:AVG-QL-374:0:hi","avg-cp001-multilingual-review:AVG-QL-374:0","gap|findAverageAfterUniformTransformation|15|50|1|5|0|least|0|0|0|0|0|units|0|0|0|0|0|0|0|0|0","15 परीक्षा अंकों का औसत 50 है। यदि हर अंक में 5 जोड़ा जाए, तो नया औसत ज्ञात कीजिए।","A. 45
+B. 60
+C. 55
+D. 51","2","55","हल शुरू करते समय हर मान में समान परिवर्तन होने पर औसत भी उतना ही बदलता है।
+हर परीक्षा-अंक में समान राशि जोड़ने पर औसत में भी उतनी ही वृद्धि होती है।
+$$50\mathbin{+}5=55$$
+अतः सरल परिणाम बताता है कि नया औसत 55 अंक है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-375","hi","findAverageAfterUniformTransformation","Easy","AVERAGE","AVG-001:AVG-QL-375:avg-cp001-multilingual-review:AVG-QL-375:0:hi","avg-cp001-multilingual-review:AVG-QL-375:0","gap|findAverageAfterUniformTransformation|15|30|3|0|0|least|0|0|0|0|0|units|0|0|0|0|0|0|0|0|0","15 मानों का औसत 30 है। यदि हर प्रेक्षण को 3 से गुणा किया जाए, तो नया औसत क्या होगा?","A. 90
+B. 30
+C. 33
+D. 60","0","90","मुख्य गणितीय तथ्य है: हर मान में समान परिवर्तन होने पर औसत भी उतना ही बदलता है।
+हर मान को दिए गुणक से गुणा करने पर औसत भी उसी गुणक से गुणा होता है।
+$$30\times3=90$$
+अतः सरल परिणाम बताता है कि नया औसत 90 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-376","hi","findAverageAfterUniformTransformation","Medium","AVERAGE","AVG-001:AVG-QL-376:avg-cp001-multilingual-review:AVG-QL-376:0:hi","avg-cp001-multilingual-review:AVG-QL-376:0","gap|findAverageAfterUniformTransformation|10|40|4|7|0|least|0|0|0|0|0|units|0|0|0|0|0|0|0|0|0","10 दर्ज मापों का औसत 40 है। हर माप को 3 से गुणा करके उसमें 3 जोड़ा जाता है। नया औसत ज्ञात कीजिए।","A. 33
+B. 54
+C. 167
+D. 44","2","167","आरंभ में यह संबंध लें: हर मान में समान परिवर्तन होने पर औसत भी उतना ही बदलता है।
+हर माप पर किए गए गुणा और जोड़ को उसी क्रम में औसत पर लागू करें।
+$$40\times4\mathbin{+}7=167$$
+अतः सरल परिणाम बताता है कि नया औसत 167 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-377","hi","findAverageAfterUniformTransformation","Easy","AVERAGE","AVG-001:AVG-QL-377:avg-cp001-multilingual-review:AVG-QL-377:0:hi","avg-cp001-multilingual-review:AVG-QL-377:0","gap|findAverageAfterUniformTransformation|12|40|1|5|0|least|0|0|0|0|0|units|0|0|0|0|0|0|0|0|0","12 चुने हुए मानों का औसत 40 है। यदि हर मान में 5 जोड़ा जाए, तो नया औसत ज्ञात कीजिए।","A. 45
+B. 35
+C. 50
+D. 41","0","45","पहली गणना का नियम है: हर मान में समान परिवर्तन होने पर औसत भी उतना ही बदलता है।
+हर चुने हुए मान में समान राशि जोड़ने पर औसत में भी वही राशि जुड़ती है।
+$$40\mathbin{+}5=45$$
+अतः सरल परिणाम बताता है कि नया औसत 45 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-378","hi","findAverageAfterUniformTransformation","Easy","AVERAGE","AVG-001:AVG-QL-378:avg-cp001-multilingual-review:AVG-QL-378:0:hi","avg-cp001-multilingual-review:AVG-QL-378:0","gap|findAverageAfterUniformTransformation|8|50|4|0|0|least|0|0|0|0|0|units|0|0|0|0|0|0|0|0|0","8 मानों का औसत 50 है। यदि हर प्रेक्षण को 4 से गुणा किया जाए, तो नया औसत ज्ञात कीजिए।","A. 50
+B. 54
+C. 200
+D. 150","2","200","इस स्थिति में हर मान में समान परिवर्तन होने पर औसत भी उतना ही बदलता है।
+सभी मानों पर समान गुणक लागू करने से उनका औसत भी उसी अनुपात में बदलता है।
+$$50\times4=200$$
+अतः सरल परिणाम बताता है कि नया औसत 200 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-379","hi","findAverageAfterUniformTransformation","Medium","AVERAGE","AVG-001:AVG-QL-379:avg-cp001-multilingual-review:AVG-QL-379:0:hi","avg-cp001-multilingual-review:AVG-QL-379:0","gap|findAverageAfterUniformTransformation|8|24|2|10|0|least|0|0|0|0|0|marks|0|0|0|0|0|0|0|0|0","8 अंकों का औसत 24 है। हर अंक को 2 से गुणा करके फिर 10 जोड़ा जाता है। नया औसत ज्ञात कीजिए।","A. 58
+B. 14
+C. 44
+D. 26","0","58","सीधे हल के लिए हर मान में समान परिवर्तन होने पर औसत भी उतना ही बदलता है।
+पहले अंकों के औसत को दिए गुणक से गुणा करें, फिर समान वृद्धि जोड़ें।
+$$24\times2\mathbin{+}10=58$$
+अतः सरल परिणाम बताता है कि नया औसत 58 अंक है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-380","hi","findAverageAfterUniformTransformation","Easy","AVERAGE","AVG-001:AVG-QL-380:avg-cp001-multilingual-review:AVG-QL-380:0:hi","avg-cp001-multilingual-review:AVG-QL-380:0","gap|findAverageAfterUniformTransformation|15|40|1|3|0|least|0|0|0|0|0|units|0|0|0|0|0|0|0|0|0","15 दर्ज मानों का औसत 40 है। यदि हर मान में 3 की वृद्धि की जाए, तो नया औसत ज्ञात कीजिए।","A. 43
+B. 37
+C. 46
+D. 41","0","43","अगली गणना से पहले हर मान में समान परिवर्तन होने पर औसत भी उतना ही बदलता है।
+हर दर्ज मान में बराबर वृद्धि करने पर औसत भी उतना ही बढ़ता है।
+$$40\mathbin{+}3=43$$
+अतः सरल परिणाम बताता है कि नया औसत 43 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""
+"AVG-001","AVG-CP-001","AVG-QL-381","hi","findAverageAfterUniformTransformation","Easy","AVERAGE","AVG-001:AVG-QL-381:avg-cp001-multilingual-review:AVG-QL-381:0:hi","avg-cp001-multilingual-review:AVG-QL-381:0","gap|findAverageAfterUniformTransformation|15|45|3|0|0|least|0|0|0|0|0|units|0|0|0|0|0|0|0|0|0","15 मापों का औसत 45 है। यदि हर माप को 3 से गुणा किया जाए, तो नया औसत क्या होगा?","A. 45
+B. 48
+C. 135
+D. 90","2","135","पहला गणितीय संबंध है: हर मान में समान परिवर्तन होने पर औसत भी उतना ही बदलता है।
+हर माप को समान गुणक से गुणा करने पर औसत भी उसी गुणक से गुणा होता है।
+$$45\times3=135$$
+अतः सरल परिणाम बताता है कि नया औसत 135 है।","","","","","","","","PENDING","","Candidate AVG-001-CP001-HI-PA-v1-CANDIDATE; not publishable until product-owner language review.","",""

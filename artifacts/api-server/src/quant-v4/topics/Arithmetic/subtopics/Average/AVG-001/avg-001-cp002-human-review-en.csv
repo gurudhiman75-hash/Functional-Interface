@@ -1,0 +1,435 @@
+"packageId","cpId","qlId","taskKind","solveMode","difficulty","answerType","questionId","seed","parameterFingerprint","stem","options","correctIndex","correctAnswer","explanation","stemRealism","mathematicalValidity","solverCorrect","optionQuality","explanationQuality","difficultyAccuracy","examRelevance","editorialStatus","defectCategory","reviewNotes","reviewer","reviewedAt"
+"AVG-001","AVG-CP-002","AVG-QL-073","symmetricApPropertiesApplication","findAverageOfConsecutiveSet","Easy","AVERAGE","AVG-001:AVG-QL-073:avg-cp002-review:AVG-QL-073:0","avg-cp002-review:AVG-QL-073:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findAverageOfConsecutiveSet"",""givens"":{""count"":5,""firstTerm"":{""numerator"":12,""denominator"":1},""lastTerm"":{""numerator"":16,""denominator"":1},""average"":{""numerator"":14,""denominator"":1},""commonDifference"":{""numerator"":1,""denominator"":1},""sequenceParity"":""any""},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":14,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","What is the mean of the 5 consecutive integers from 12 to 16?","A. 28
+B. 12
+C. 14
+D. 16","2","14","The average of equally spaced terms lies halfway between the first and last terms; find the average.
+The first and last integers are equally far from the set's midpoint, so that midpoint is the average.
+$$\text{Average}=(12+16)\div2=14$$
+So, average of the consecutive integers = 14.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-074","symmetricApPropertiesApplication","findAverageOfConsecutiveSet","Easy","AVERAGE","AVG-001:AVG-QL-074:avg-cp002-review:AVG-QL-074:0","avg-cp002-review:AVG-QL-074:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findAverageOfConsecutiveSet"",""givens"":{""count"":5,""firstTerm"":{""numerator"":8,""denominator"":1},""lastTerm"":{""numerator"":12,""denominator"":1},""average"":{""numerator"":10,""denominator"":1},""commonDifference"":{""numerator"":1,""denominator"":1},""sequenceParity"":""any""},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":10,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","A row contains 5 seats numbered consecutively from 8 to 12. Find the mean seat number.","A. 10
+B. 20
+C. 8
+D. 12","0","10","Find the average: the average of equally spaced terms lies halfway between the first and last terms.
+The lowest and highest seat numbers balance around the row's average seat number.
+$$(8+12)\div2=10$$
+So, average seat number = 10.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-075","symmetricApPropertiesApplication","findAverageOfConsecutiveSet","Easy","AVERAGE","AVG-001:AVG-QL-075:avg-cp002-review:AVG-QL-075:0","avg-cp002-review:AVG-QL-075:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findAverageOfConsecutiveSet"",""givens"":{""count"":5,""firstTerm"":{""numerator"":8,""denominator"":1},""lastTerm"":{""numerator"":12,""denominator"":1},""average"":{""numerator"":10,""denominator"":1},""commonDifference"":{""numerator"":1,""denominator"":1},""sequenceParity"":""any""},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":10,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","The house numbers from 8 to 12 are consecutive. Find their mean.","A. 20
+B. 8
+C. 10
+D. 12","2","10","The average of equally spaced terms lies halfway between the first and last terms; calculate the average.
+The first and last house numbers are equally distant from the lane's average house number.
+$$\text{Average}=(8+12)\div2=10$$
+So, average house number = 10.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-076","symmetricApPropertiesApplication","findAverageOfConsecutiveSet","Easy","AVERAGE","AVG-001:AVG-QL-076:avg-cp002-review:AVG-QL-076:0","avg-cp002-review:AVG-QL-076:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findAverageOfConsecutiveSet"",""givens"":{""count"":4,""firstTerm"":{""numerator"":60,""denominator"":1},""lastTerm"":{""numerator"":63,""denominator"":1},""average"":{""numerator"":123,""denominator"":2},""commonDifference"":{""numerator"":1,""denominator"":1},""sequenceParity"":""any""},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":123,""denominator"":2},""displayPolicy"":""EXACT_DECIMAL_1""}","The first and last of 4 consecutive integers are 60 and 63. Find their mean.","A. 61.5
+B. 123.0
+C. 60.0
+D. 63.0","0","61.5","To get the average, the average of equally spaced terms lies halfway between the first and last terms.
+With an even count, the two central integers have the same midpoint as the endpoints.
+$$\text{Average}=(60+63)\div2=61.5$$
+So, average of the consecutive integers = 61.5.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-077","symmetricApPropertiesApplication","findAverageOfConsecutiveSet","Easy","AVERAGE","AVG-001:AVG-QL-077:avg-cp002-review:AVG-QL-077:0","avg-cp002-review:AVG-QL-077:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findAverageOfConsecutiveSet"",""givens"":{""count"":7,""firstTerm"":{""numerator"":15,""denominator"":1},""lastTerm"":{""numerator"":27,""denominator"":1},""average"":{""numerator"":21,""denominator"":1},""commonDifference"":{""numerator"":2,""denominator"":1},""sequenceParity"":""any""},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":21,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","An arithmetic progression begins at 15, ends at 27, and has common difference 2. Find its mean.","A. 42
+B. 15
+C. 21
+D. 27","2","21","The average of equally spaced terms lies halfway between the first and last terms; get the average.
+The first and last serial numbers are equally far from the average serial number.
+$$(15+27)\div2=21$$
+So, average serial number = 21.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-078","symmetricApPropertiesApplication","findAverageOfConsecutiveSet","Easy","AVERAGE","AVG-001:AVG-QL-078:avg-cp002-review:AVG-QL-078:0","avg-cp002-review:AVG-QL-078:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findAverageOfConsecutiveSet"",""givens"":{""count"":9,""firstTerm"":{""numerator"":15,""denominator"":1},""lastTerm"":{""numerator"":31,""denominator"":1},""average"":{""numerator"":23,""denominator"":1},""commonDifference"":{""numerator"":2,""denominator"":1},""sequenceParity"":""any""},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":23,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","Production targets rise uniformly from 15 to 31 in steps of 2. Find the mean target.","A. 23
+B. 46
+C. 15
+D. 31","0","23","The average comes from this: the average of equally spaced terms lies halfway between the first and last terms.
+Early and late daily targets pair to the same total, giving one average target.
+$$\text{Average}=(15+31)\div2=23$$
+So, average daily production target = 23.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-079","symmetricApPropertiesApplication","findAverageOfConsecutiveSet","Easy","AVERAGE","AVG-001:AVG-QL-079:avg-cp002-review:AVG-QL-079:0","avg-cp002-review:AVG-QL-079:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findAverageOfConsecutiveSet"",""givens"":{""count"":8,""firstTerm"":{""numerator"":30,""denominator"":1},""lastTerm"":{""numerator"":58,""denominator"":1},""average"":{""numerator"":44,""denominator"":1},""commonDifference"":{""numerator"":4,""denominator"":1},""sequenceParity"":""any""},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":44,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","The equally spaced numbers 30, 34, …, 58 differ by 4. Find their mean.","A. 88
+B. 30
+C. 44
+D. 58","2","44","For the average: the average of equally spaced terms lies halfway between the first and last terms.
+Opposite progression terms have the same sum, so every pair has the same midpoint.
+$$\text{Average}=(30+58)\div2=44$$
+So, average of the progression = 44.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-080","symmetricApPropertiesApplication","findAverageOfConsecutiveSet","Easy","AVERAGE","AVG-001:AVG-QL-080:avg-cp002-review:AVG-QL-080:0","avg-cp002-review:AVG-QL-080:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findAverageOfConsecutiveSet"",""givens"":{""count"":6,""firstTerm"":{""numerator"":20,""denominator"":1},""lastTerm"":{""numerator"":45,""denominator"":1},""average"":{""numerator"":65,""denominator"":2},""commonDifference"":{""numerator"":5,""denominator"":1},""sequenceParity"":""any""},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":65,""denominator"":2},""displayPolicy"":""EXACT_DECIMAL_1""}","A student's marks in 6 tests increase by 5 each time, from 20 to 45. Find the mean mark.","A. 65.0
+B. 20.0
+C. 32.5
+D. 45.0","2","32.5","Compute the average: the average of equally spaced terms lies halfway between the first and last terms.
+The lowest and highest test marks balance around the student's average mark.
+$$(20+45)\div2=32.5$$
+So, average practice-test mark = 32.5 marks.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-081","symmetricApPropertiesApplication","findAverageOfConsecutiveSet","Easy","AVERAGE","AVG-001:AVG-QL-081:avg-cp002-review:AVG-QL-081:0","avg-cp002-review:AVG-QL-081:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findAverageOfConsecutiveSet"",""givens"":{""count"":6,""firstTerm"":{""numerator"":30,""denominator"":1},""lastTerm"":{""numerator"":55,""denominator"":1},""average"":{""numerator"":85,""denominator"":2},""commonDifference"":{""numerator"":5,""denominator"":1},""sequenceParity"":""any""},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":85,""denominator"":2},""displayPolicy"":""EXACT_DECIMAL_1""}","Across 6 shifts, the targets increase uniformly from 30 units to 55 units, by 5 each shift. Find the mean target.","A. 42.5
+B. 85.0
+C. 30.0
+D. 55.0","0","42.5","The average of equally spaced terms lies halfway between the first and last terms; solve for the average.
+The first and last shift targets are equally distant from the average target.
+$$\text{Average}=(30+55)\div2=42.5$$
+So, average shift target = 42.5 units.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-082","symmetricApPropertiesApplication","findAverageOfConsecutiveSet","Easy","AVERAGE","AVG-001:AVG-QL-082:avg-cp002-review:AVG-QL-082:0","avg-cp002-review:AVG-QL-082:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findAverageOfConsecutiveSet"",""givens"":{""count"":5,""firstTerm"":{""numerator"":20,""denominator"":1},""lastTerm"":{""numerator"":40,""denominator"":1},""average"":{""numerator"":30,""denominator"":1},""commonDifference"":{""numerator"":5,""denominator"":1},""sequenceParity"":""any""},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":30,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","The 5 equally spaced terms from 20 to 40 differ by 5. Find their mean.","A. 60
+B. 20
+C. 30
+D. 40","2","30","Use this for the average: the average of equally spaced terms lies halfway between the first and last terms.
+Terms equally far from the two ends share the sequence's midpoint.
+$$\text{Average}=(20+40)\div2=30$$
+So, average = 30.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-083","symmetricApPropertiesApplication","findAverageOfConsecutiveSet","Easy","AVERAGE","AVG-001:AVG-QL-083:avg-cp002-review:AVG-QL-083:0","avg-cp002-review:AVG-QL-083:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findAverageOfConsecutiveSet"",""givens"":{""count"":5,""firstTerm"":{""numerator"":50,""denominator"":1},""lastTerm"":{""numerator"":66,""denominator"":1},""average"":{""numerator"":58,""denominator"":1},""commonDifference"":{""numerator"":4,""denominator"":1},""sequenceParity"":""any""},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":58,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","The 5 prices are equally spaced from ₹50 to ₹66, differing by ₹4. Find the mean price.","A. 58
+B. 116
+C. 50
+D. 66","0","58","The average calculation: the average of equally spaced terms lies halfway between the first and last terms.
+The lowest and highest prices balance around the average price.
+$$(50+66)\div2=58$$
+So, average price = ₹58.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-084","symmetricApPropertiesApplication","findAverageOfConsecutiveSet","Easy","AVERAGE","AVG-001:AVG-QL-084:avg-cp002-review:AVG-QL-084:0","avg-cp002-review:AVG-QL-084:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findAverageOfConsecutiveSet"",""givens"":{""count"":7,""firstTerm"":{""numerator"":24,""denominator"":1},""lastTerm"":{""numerator"":48,""denominator"":1},""average"":{""numerator"":36,""denominator"":1},""commonDifference"":{""numerator"":4,""denominator"":1},""sequenceParity"":""any""},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":36,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","A set of 7 equally spaced numbers has first term 24 and last term 48. Find its mean.","A. 72
+B. 24
+C. 36
+D. 48","2","36","The average of equally spaced terms lies halfway between the first and last terms; obtain the average.
+The first and last terms find the midpoint of the arithmetic progression.
+$$\text{Average}=(24+48)\div2=36$$
+So, average = 36.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-085","symmetricApPropertiesApplication","findAverageOfConsecutiveSet","Easy","AVERAGE","AVG-001:AVG-QL-085:avg-cp002-review:AVG-QL-085:0","avg-cp002-review:AVG-QL-085:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findAverageOfConsecutiveSet"",""givens"":{""count"":6,""firstTerm"":{""numerator"":8,""denominator"":1},""lastTerm"":{""numerator"":23,""denominator"":1},""average"":{""numerator"":31,""denominator"":2},""commonDifference"":{""numerator"":3,""denominator"":1},""sequenceParity"":""any""},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":31,""denominator"":2},""displayPolicy"":""EXACT_DECIMAL_1""}","Output in 6 successive periods changes by a fixed amount from 8 units to 23 units. Find the mean output.","A. 15.5
+B. 31.0
+C. 8.0
+D. 23.0","0","15.5","Obtain the average: the average of equally spaced terms lies halfway between the first and last terms.
+The first and last period outputs are equally distant from the average output.
+$$\text{Average}=(8+23)\div2=15.5$$
+So, average output per period = 15.5 units.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-086","symmetricApPropertiesApplication","findAverageOfConsecutiveSet","Easy","AVERAGE","AVG-001:AVG-QL-086:avg-cp002-review:AVG-QL-086:0","avg-cp002-review:AVG-QL-086:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findAverageOfConsecutiveSet"",""givens"":{""count"":5,""firstTerm"":{""numerator"":0,""denominator"":1},""lastTerm"":{""numerator"":4,""denominator"":1},""average"":{""numerator"":2,""denominator"":1},""commonDifference"":{""numerator"":1,""denominator"":1},""sequenceParity"":""any""},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":2,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","There are 5 consecutive integers from 0 to 4. Find their mean.","A. 4
+B. 0
+C. 2
+D. 1","2","2","Find the average from this: the average of equally spaced terms lies halfway between the first and last terms.
+The negative and positive endpoints balance around their midpoint, which is the set's average.
+$$(0+4)\div2=2$$
+So, average of the consecutive integers = 2.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-087","symmetricApPropertiesApplication","findMiddleTermFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-087:avg-cp002-review:AVG-QL-087:0","avg-cp002-review:AVG-QL-087:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findMiddleTermFromAverage"",""givens"":{""count"":9,""firstTerm"":{""numerator"":68,""denominator"":1},""lastTerm"":{""numerator"":76,""denominator"":1},""average"":{""numerator"":72,""denominator"":1},""commonDifference"":{""numerator"":1,""denominator"":1},""sequenceParity"":""any""},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":72,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","The mean of 9 consecutive integers is 72. Find the middle integer.","A. 72
+B. 71
+C. 73
+D. 68","0","72","The middle term of an odd equally spaced set equals its average; evaluate the missing value.
+$$Middle term = (68 + 76) \div 2 = 72$$
+$$\text{Middle term}=72$$
+So, middle integer = 72.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-088","symmetricApPropertiesApplication","findMiddleTermFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-088:avg-cp002-review:AVG-QL-088:0","avg-cp002-review:AVG-QL-088:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findMiddleTermFromAverage"",""givens"":{""count"":9,""firstTerm"":{""numerator"":40,""denominator"":1},""lastTerm"":{""numerator"":56,""denominator"":1},""average"":{""numerator"":48,""denominator"":1},""commonDifference"":{""numerator"":2,""denominator"":1},""sequenceParity"":""even""},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":48,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","The mean of 9 consecutive even numbers is 48. Find the middle term.","A. 46
+B. 50
+C. 48
+D. 40","2","48","For the missing value, start here: the middle term of an odd equally spaced set equals its average.
+$$Middle term = (40 + 56) \div 2 = 48$$
+$$Middle term = 48$$
+So, middle even number = 48.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-089","symmetricApPropertiesApplication","findMiddleTermFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-089:avg-cp002-review:AVG-QL-089:0","avg-cp002-review:AVG-QL-089:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findMiddleTermFromAverage"",""givens"":{""count"":5,""firstTerm"":{""numerator"":15,""denominator"":1},""lastTerm"":{""numerator"":23,""denominator"":1},""average"":{""numerator"":19,""denominator"":1},""commonDifference"":{""numerator"":2,""denominator"":1},""sequenceParity"":""odd""},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":19,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","The mean of 5 consecutive odd numbers is 19. Find the middle term.","A. 19
+B. 17
+C. 21
+D. 15","0","19","The missing value starts here: the middle term of an odd equally spaced set equals its average.
+$$Middle term = (15 + 23) \div 2 = 19$$
+$$Middle term = 19$$
+So, middle odd number = 19.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-090","symmetricApPropertiesApplication","findMiddleTermFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-090:avg-cp002-review:AVG-QL-090:0","avg-cp002-review:AVG-QL-090:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findMiddleTermFromAverage"",""givens"":{""count"":5,""firstTerm"":{""numerator"":23,""denominator"":1},""lastTerm"":{""numerator"":27,""denominator"":1},""average"":{""numerator"":25,""denominator"":1},""commonDifference"":{""numerator"":1,""denominator"":1},""sequenceParity"":""any""},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":25,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","The mean of 5 consecutive seat numbers is 25. Find the middle seat number.","A. 25
+B. 24
+C. 26
+D. 23","0","25","Apply this for the missing value: the middle term of an odd equally spaced set equals its average.
+$$Middle term = (23 + 27) \div 2 = 25$$
+$$\text{Middle term}=25$$
+So, middle seat number = 25.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-091","symmetricApPropertiesApplication","findMiddleTermFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-091:avg-cp002-review:AVG-QL-091:0","avg-cp002-review:AVG-QL-091:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findMiddleTermFromAverage"",""givens"":{""count"":7,""firstTerm"":{""numerator"":15,""denominator"":1},""lastTerm"":{""numerator"":21,""denominator"":1},""average"":{""numerator"":18,""denominator"":1},""commonDifference"":{""numerator"":1,""denominator"":1},""sequenceParity"":""any""},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":18,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","The mean of 7 consecutive house numbers is 18. Find the middle house number.","A. 17
+B. 19
+C. 18
+D. 15","2","18","The middle term of an odd equally spaced set equals its average; work out the missing value.
+$$Middle term = (15 + 21) \div 2 = 18$$
+$$Middle term = 18$$
+So, middle house number = 18.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-092","symmetricApPropertiesApplication","findMiddleTermFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-092:avg-cp002-review:AVG-QL-092:0","avg-cp002-review:AVG-QL-092:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findMiddleTermFromAverage"",""givens"":{""count"":5,""firstTerm"":{""numerator"":18,""denominator"":1},""lastTerm"":{""numerator"":42,""denominator"":1},""average"":{""numerator"":30,""denominator"":1},""commonDifference"":{""numerator"":6,""denominator"":1},""sequenceParity"":""any""},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":30,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","The 5 production targets are equally spaced by 6 units and have mean 30. Find the middle target.","A. 30
+B. 24
+C. 36
+D. 18","0","30","Start here for the missing value: the middle term of an odd equally spaced set equals its average.
+$$Middle term = (18 + 42) \div 2 = 30$$
+$$Middle term = 30$$
+So, middle production target = 30 units.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-093","symmetricApPropertiesApplication","findMiddleTermFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-093:avg-cp002-review:AVG-QL-093:0","avg-cp002-review:AVG-QL-093:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findMiddleTermFromAverage"",""givens"":{""count"":9,""firstTerm"":{""numerator"":4,""denominator"":1},""lastTerm"":{""numerator"":52,""denominator"":1},""average"":{""numerator"":28,""denominator"":1},""commonDifference"":{""numerator"":6,""denominator"":1},""sequenceParity"":""any""},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":28,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","The 9 equally spaced marks have mean 28. Find the middle mark.","A. 22
+B. 34
+C. 28
+D. 4","2","28","The middle term of an odd equally spaced set equals its average.
+$$Middle term = (4 + 52) \div 2 = 28$$
+$$\text{Middle term}=28$$
+Therefore, the calculation gives middle mark = 28 marks.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-094","symmetricApPropertiesApplication","findMiddleTermFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-094:avg-cp002-review:AVG-QL-094:0","avg-cp002-review:AVG-QL-094:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findMiddleTermFromAverage"",""givens"":{""count"":9,""firstTerm"":{""numerator"":8,""denominator"":1},""lastTerm"":{""numerator"":48,""denominator"":1},""average"":{""numerator"":28,""denominator"":1},""commonDifference"":{""numerator"":5,""denominator"":1},""sequenceParity"":""any""},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":28,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","An arithmetic progression has 9 terms, common difference 5, and mean 28. Find its middle term.","A. 28
+B. 23
+C. 33
+D. 8","0","28","The missing value: the middle term of an odd equally spaced set equals its average.
+$$Middle term = (8 + 48) \div 2 = 28$$
+$$Middle term = 28$$
+Therefore, the calculation gives middle term = 28.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-095","symmetricApPropertiesApplication","findMiddleTermFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-095:avg-cp002-review:AVG-QL-095:0","avg-cp002-review:AVG-QL-095:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findMiddleTermFromAverage"",""givens"":{""count"":5,""firstTerm"":{""numerator"":21,""denominator"":1},""lastTerm"":{""numerator"":29,""denominator"":1},""average"":{""numerator"":25,""denominator"":1},""commonDifference"":{""numerator"":2,""denominator"":1},""sequenceParity"":""any""},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":25,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","A 5-day target schedule changes by an equal amount each day and has mean 25 units. Find the middle day's target.","A. 23
+B. 27
+C. 25
+D. 21","2","25","For the missing value, the middle term of an odd equally spaced set equals its average.
+$$Middle term = (21 + 29) \div 2 = 25$$
+$$Middle term = 25$$
+Therefore, the calculation gives target on the middle day = 25 units.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-096","symmetricApPropertiesApplication","findMiddleTermFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-096:avg-cp002-review:AVG-QL-096:0","avg-cp002-review:AVG-QL-096:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findMiddleTermFromAverage"",""givens"":{""count"":7,""firstTerm"":{""numerator"":69,""denominator"":1},""lastTerm"":{""numerator"":75,""denominator"":1},""average"":{""numerator"":72,""denominator"":1},""commonDifference"":{""numerator"":1,""denominator"":1},""sequenceParity"":""any""},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":72,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","The 7 equally spaced terms have mean 72. Find the middle term.","A. 72
+B. 71
+C. 73
+D. 69","0","72","The middle term of an odd equally spaced set equals its average; find the missing value.
+$$Middle term = (69 + 75) \div 2 = 72$$
+$$\text{Middle term}=72$$
+Therefore, the calculation gives middle term = 72.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-097","symmetricApPropertiesApplication","findMiddleTermFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-097:avg-cp002-review:AVG-QL-097:0","avg-cp002-review:AVG-QL-097:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findMiddleTermFromAverage"",""givens"":{""count"":5,""firstTerm"":{""numerator"":34,""denominator"":1},""lastTerm"":{""numerator"":50,""denominator"":1},""average"":{""numerator"":42,""denominator"":1},""commonDifference"":{""numerator"":4,""denominator"":1},""sequenceParity"":""any""},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":42,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","The 5 equally spaced prices have mean ₹42. Find the middle price.","A. 38
+B. 46
+C. 42
+D. 34","2","42","Find the missing value: the middle term of an odd equally spaced set equals its average.
+$$Middle term = (34 + 50) \div 2 = 42$$
+$$Middle term = 42$$
+Therefore, the calculation gives middle price = ₹42.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-098","symmetricApPropertiesApplication","findMiddleTermFromAverage","Easy","MEMBER_VALUE","AVG-001:AVG-QL-098:avg-cp002-review:AVG-QL-098:0","avg-cp002-review:AVG-QL-098:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findMiddleTermFromAverage"",""givens"":{""count"":9,""firstTerm"":{""numerator"":26,""denominator"":1},""lastTerm"":{""numerator"":34,""denominator"":1},""average"":{""numerator"":30,""denominator"":1},""commonDifference"":{""numerator"":1,""denominator"":1},""sequenceParity"":""any""},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":30,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","The 9 equally spaced merit marks have mean 30. Find the central mark.","A. 30
+B. 29
+C. 31
+D. 26","0","30","The middle term of an odd equally spaced set equals its average; calculate the missing value.
+$$Middle term = (26 + 34) \div 2 = 30$$
+$$Middle term = 30$$
+Therefore, the calculation gives central mark = 30 marks.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-099","symmetricApPropertiesApplication","findExtremeFromAverageAndCount","Medium","MEMBER_VALUE","AVG-001:AVG-QL-099:avg-cp002-review:AVG-QL-099:0","avg-cp002-review:AVG-QL-099:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findExtremeFromAverageAndCount"",""givens"":{""count"":11,""firstTerm"":{""numerator"":28,""denominator"":1},""lastTerm"":{""numerator"":38,""denominator"":1},""average"":{""numerator"":33,""denominator"":1},""commonDifference"":{""numerator"":1,""denominator"":1},""targetExtreme"":""largest"",""sequenceParity"":""any""},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":38,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","The mean of 11 consecutive integers is 33. Find the greatest integer.","A. 28
+B. 33
+C. 38
+D. 37","2","38","To get the missing value, equally spaced terms extend symmetrically on both sides of their average.
+$$\text{Total span}=(11-1)\times1=10$$
+$$Largest value = 33 + [(11 - 1) \times 1 \div 2] = 38$$
+Therefore, the calculation gives largest integer = 38.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-100","symmetricApPropertiesApplication","findExtremeFromAverageAndCount","Medium","MEMBER_VALUE","AVG-001:AVG-QL-100:avg-cp002-review:AVG-QL-100:0","avg-cp002-review:AVG-QL-100:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findExtremeFromAverageAndCount"",""givens"":{""count"":9,""firstTerm"":{""numerator"":60,""denominator"":1},""lastTerm"":{""numerator"":68,""denominator"":1},""average"":{""numerator"":64,""denominator"":1},""commonDifference"":{""numerator"":1,""denominator"":1},""targetExtreme"":""smallest"",""sequenceParity"":""any""},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":60,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","The mean of 9 consecutive integers is 64. Find the least integer.","A. 60
+B. 68
+C. 64
+D. 61","0","60","Equally spaced terms extend symmetrically on both sides of their average; get the missing value.
+For an odd count, the average is the middle integer; move equal steps downward to the smallest.
+$$64-4=60$$
+Therefore, the calculation gives smallest integer = 60.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-101","symmetricApPropertiesApplication","findExtremeFromAverageAndCount","Medium","MEMBER_VALUE","AVG-001:AVG-QL-101:avg-cp002-review:AVG-QL-101:0","avg-cp002-review:AVG-QL-101:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findExtremeFromAverageAndCount"",""givens"":{""count"":13,""firstTerm"":{""numerator"":30,""denominator"":1},""lastTerm"":{""numerator"":54,""denominator"":1},""average"":{""numerator"":42,""denominator"":1},""commonDifference"":{""numerator"":2,""denominator"":1},""targetExtreme"":""largest"",""sequenceParity"":""even""},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":54,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","The mean of 13 consecutive even numbers is 42. Find the greatest term.","A. 30
+B. 42
+C. 54
+D. 55","2","54","The missing value comes from this: equally spaced terms extend symmetrically on both sides of their average.
+The average is the middle even number; move upward by two for each remaining position.
+$$42 + 12 = 54$$
+Therefore, the calculation gives largest even number = 54.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-102","symmetricApPropertiesApplication","findExtremeFromAverageAndCount","Medium","MEMBER_VALUE","AVG-001:AVG-QL-102:avg-cp002-review:AVG-QL-102:0","avg-cp002-review:AVG-QL-102:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findExtremeFromAverageAndCount"",""givens"":{""count"":11,""firstTerm"":{""numerator"":31,""denominator"":1},""lastTerm"":{""numerator"":51,""denominator"":1},""average"":{""numerator"":41,""denominator"":1},""commonDifference"":{""numerator"":2,""denominator"":1},""targetExtreme"":""smallest"",""sequenceParity"":""odd""},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":31,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","The mean of 11 consecutive odd numbers is 41. Find the least term.","A. 31
+B. 51
+C. 41
+D. 30","0","31","For the missing value: equally spaced terms extend symmetrically on both sides of their average.
+$$\text{Total span}=(11-1)\times2=20$$
+$$Smallest value = 41 - [(11 - 1) \times 2 \div 2] = 31$$
+Therefore, the calculation gives smallest odd number = 31.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-103","symmetricApPropertiesApplication","findExtremeFromAverageAndCount","Medium","MEMBER_VALUE","AVG-001:AVG-QL-103:avg-cp002-review:AVG-QL-103:0","avg-cp002-review:AVG-QL-103:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findExtremeFromAverageAndCount"",""givens"":{""count"":13,""firstTerm"":{""numerator"":20,""denominator"":1},""lastTerm"":{""numerator"":44,""denominator"":1},""average"":{""numerator"":32,""denominator"":1},""commonDifference"":{""numerator"":2,""denominator"":1},""targetExtreme"":""largest"",""sequenceParity"":""any""},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":44,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","The 13 seat numbers are equally spaced by 2 and have mean 32. Find the greatest seat number.","A. 20
+B. 32
+C. 44
+D. 45","2","44","Compute the missing value: equally spaced terms extend symmetrically on both sides of their average.
+Half the equal seat-number gaps lie above the average; add their total span.
+$$32+12=44$$
+Therefore, the calculation gives largest seat number = 44.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-104","symmetricApPropertiesApplication","findExtremeFromAverageAndCount","Medium","MEMBER_VALUE","AVG-001:AVG-QL-104:avg-cp002-review:AVG-QL-104:0","avg-cp002-review:AVG-QL-104:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findExtremeFromAverageAndCount"",""givens"":{""count"":10,""firstTerm"":{""numerator"":36,""denominator"":1},""lastTerm"":{""numerator"":72,""denominator"":1},""average"":{""numerator"":54,""denominator"":1},""commonDifference"":{""numerator"":4,""denominator"":1},""targetExtreme"":""smallest"",""sequenceParity"":""any""},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":36,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","The 10 production targets are equally spaced by 4 units and have mean 54. Find the least target.","A. 36
+B. 72
+C. 54
+D. 34","0","36","Equally spaced terms extend symmetrically on both sides of their average; solve for the missing value.
+Half the production-target gaps lie below the average; subtract their total span.
+$$54 - 18 = 36$$
+Therefore, the calculation gives smallest production target = 36 units.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-105","symmetricApPropertiesApplication","findExtremeFromAverageAndCount","Medium","MEMBER_VALUE","AVG-001:AVG-QL-105:avg-cp002-review:AVG-QL-105:0","avg-cp002-review:AVG-QL-105:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findExtremeFromAverageAndCount"",""givens"":{""count"":8,""firstTerm"":{""numerator"":15,""denominator"":1},""lastTerm"":{""numerator"":29,""denominator"":1},""average"":{""numerator"":22,""denominator"":1},""commonDifference"":{""numerator"":2,""denominator"":1},""targetExtreme"":""largest"",""sequenceParity"":""any""},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":29,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","An arithmetic progression has 8 terms, common difference 2, and mean 22. Find its greatest term.","A. 15
+B. 22
+C. 29
+D. 30","2","29","Use this for the missing value: equally spaced terms extend symmetrically on both sides of their average.
+$$\text{Total span}=(8-1)\times2=14$$
+$$Largest value = 22 + [(8 - 1) \times 2 \div 2] = 29$$
+Therefore, the calculation gives largest term = 29.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-106","symmetricApPropertiesApplication","findExtremeFromAverageAndCount","Medium","MEMBER_VALUE","AVG-001:AVG-QL-106:avg-cp002-review:AVG-QL-106:0","avg-cp002-review:AVG-QL-106:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findExtremeFromAverageAndCount"",""givens"":{""count"":12,""firstTerm"":{""numerator"":36,""denominator"":1},""lastTerm"":{""numerator"":80,""denominator"":1},""average"":{""numerator"":58,""denominator"":1},""commonDifference"":{""numerator"":4,""denominator"":1},""targetExtreme"":""smallest"",""sequenceParity"":""any""},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":36,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","The 12 prices are equally spaced by ₹4 and have mean ₹58. Find the least price.","A. 36
+B. 80
+C. 58
+D. 34","0","36","The missing value calculation: equally spaced terms extend symmetrically on both sides of their average.
+The smallest price lies half the price progression's full span below the average.
+$$58-22=36$$
+Therefore, the calculation gives smallest price = ₹36.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-107","symmetricApPropertiesApplication","findExtremeFromAverageAndCount","Medium","MEMBER_VALUE","AVG-001:AVG-QL-107:avg-cp002-review:AVG-QL-107:0","avg-cp002-review:AVG-QL-107:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findExtremeFromAverageAndCount"",""givens"":{""count"":10,""firstTerm"":{""numerator"":50,""denominator"":1},""lastTerm"":{""numerator"":59,""denominator"":1},""average"":{""numerator"":109,""denominator"":2},""commonDifference"":{""numerator"":1,""denominator"":1},""targetExtreme"":""largest"",""sequenceParity"":""any""},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":59,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","If the mean of 10 consecutive integers is 54.5, what is the greatest integer?","A. 50
+B. 58
+C. 59
+D. 60","2","59","Equally spaced terms extend symmetrically on both sides of their average; obtain the missing value.
+With an even count, the average lies between the central integers; move to the upper endpoint.
+$$54.5 + 4.5 = 59$$
+Therefore, the calculation gives largest integer = 59.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-108","symmetricApPropertiesApplication","findExtremeFromAverageAndCount","Medium","MEMBER_VALUE","AVG-001:AVG-QL-108:avg-cp002-review:AVG-QL-108:0","avg-cp002-review:AVG-QL-108:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findExtremeFromAverageAndCount"",""givens"":{""count"":10,""firstTerm"":{""numerator"":24,""denominator"":1},""lastTerm"":{""numerator"":33,""denominator"":1},""average"":{""numerator"":57,""denominator"":2},""commonDifference"":{""numerator"":1,""denominator"":1},""targetExtreme"":""smallest"",""sequenceParity"":""any""},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":24,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","If 10 consecutive integers have mean 28.5, what is the least integer?","A. 24
+B. 33
+C. 25
+D. 23","0","24","Obtain the missing value: equally spaced terms extend symmetrically on both sides of their average.
+$$\text{Total span}=(10-1)\times1=9$$
+$$Smallest value = 28.5 - [(10 - 1) \times 1 \div 2] = 24$$
+Therefore, the calculation gives smallest integer = 24.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-109","symmetricApPropertiesApplication","findExtremeFromAverageAndCount","Medium","MEMBER_VALUE","AVG-001:AVG-QL-109:avg-cp002-review:AVG-QL-109:0","avg-cp002-review:AVG-QL-109:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findExtremeFromAverageAndCount"",""givens"":{""count"":8,""firstTerm"":{""numerator"":8,""denominator"":1},""lastTerm"":{""numerator"":43,""denominator"":1},""average"":{""numerator"":51,""denominator"":2},""commonDifference"":{""numerator"":5,""denominator"":1},""targetExtreme"":""largest"",""sequenceParity"":""any""},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":43,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","Targets for 8 shifts rise by 5 units each time and have mean 25.5 units. Find the greatest target.","A. 8
+B. 38
+C. 43
+D. 42","2","43","Find the missing value from this: equally spaced terms extend symmetrically on both sides of their average.
+The largest shift target lies half the target progression's full span above the average.
+$$25.5+17.5=43$$
+Therefore, the calculation gives largest shift target = 43 units.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-110","symmetricApPropertiesApplication","findExtremeFromAverageAndCount","Medium","MEMBER_VALUE","AVG-001:AVG-QL-110:avg-cp002-review:AVG-QL-110:0","avg-cp002-review:AVG-QL-110:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findExtremeFromAverageAndCount"",""givens"":{""count"":12,""firstTerm"":{""numerator"":40,""denominator"":1},""lastTerm"":{""numerator"":95,""denominator"":1},""average"":{""numerator"":135,""denominator"":2},""commonDifference"":{""numerator"":5,""denominator"":1},""targetExtreme"":""smallest"",""sequenceParity"":""any""},""requestedTarget"":""MEMBER_VALUE"",""exactAnswer"":{""numerator"":40,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","The 12 marks are equally spaced by 5 and have mean 67.5. Find the least mark.","A. 95
+B. 45
+C. 40
+D. 39","2","40","Equally spaced terms extend symmetrically on both sides of their average; evaluate the missing value.
+The smallest mark lies half the mark progression's full span below the average.
+$$67.5 - 27.5 = 40$$
+Therefore, the calculation gives smallest mark = 40 marks.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-111","symmetricApPropertiesApplication","findAverageOfOddOrEvenSet","Easy","AVERAGE","AVG-001:AVG-QL-111:avg-cp002-review:AVG-QL-111:0","avg-cp002-review:AVG-QL-111:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findAverageOfOddOrEvenSet"",""givens"":{""count"":5,""firstTerm"":{""numerator"":8,""denominator"":1},""lastTerm"":{""numerator"":16,""denominator"":1},""average"":{""numerator"":12,""denominator"":1},""commonDifference"":{""numerator"":2,""denominator"":1},""sequenceParity"":""even""},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":12,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","Find the mean of the 5 consecutive even numbers from 8 to 16.","A. 12
+B. 24
+C. 8
+D. 16","0","12","For the average, start here: the average of equally spaced terms lies halfway between the first and last terms.
+The smallest and largest even numbers balance around the sequence's average.
+$$(8+16)\div2=12$$
+Therefore, the calculation gives average of the consecutive even numbers = 12.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-112","symmetricApPropertiesApplication","findAverageOfOddOrEvenSet","Easy","AVERAGE","AVG-001:AVG-QL-112:avg-cp002-review:AVG-QL-112:0","avg-cp002-review:AVG-QL-112:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findAverageOfOddOrEvenSet"",""givens"":{""count"":5,""firstTerm"":{""numerator"":51,""denominator"":1},""lastTerm"":{""numerator"":59,""denominator"":1},""average"":{""numerator"":55,""denominator"":1},""commonDifference"":{""numerator"":2,""denominator"":1},""sequenceParity"":""odd""},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":55,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","Find the mean of the 5 consecutive odd numbers from 51 to 59.","A. 110
+B. 51
+C. 55
+D. 59","2","55","The average starts here: the average of equally spaced terms lies halfway between the first and last terms.
+The smallest and largest odd numbers balance around the sequence's average.
+$$(51 + 59) ÷ 2 = 55$$
+Therefore, the calculation gives average of the consecutive odd numbers = 55.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-113","symmetricApPropertiesApplication","findAverageOfOddOrEvenSet","Easy","AVERAGE","AVG-001:AVG-QL-113:avg-cp002-review:AVG-QL-113:0","avg-cp002-review:AVG-QL-113:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findAverageOfOddOrEvenSet"",""givens"":{""count"":5,""firstTerm"":{""numerator"":46,""denominator"":1},""lastTerm"":{""numerator"":54,""denominator"":1},""average"":{""numerator"":50,""denominator"":1},""commonDifference"":{""numerator"":2,""denominator"":1},""sequenceParity"":""even""},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":50,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","Find the mean of 5 consecutive even numbers beginning with 46.","A. 50
+B. 100
+C. 46
+D. 54","0","50","Apply this for the average: the average of equally spaced terms lies halfway between the first and last terms.
+After finding the last even number, average it with the first number.
+$$\text{Average}=(46+54)\div2=50$$
+Therefore, the calculation gives average of the consecutive even numbers = 50.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-114","symmetricApPropertiesApplication","findAverageOfOddOrEvenSet","Easy","AVERAGE","AVG-001:AVG-QL-114:avg-cp002-review:AVG-QL-114:0","avg-cp002-review:AVG-QL-114:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findAverageOfOddOrEvenSet"",""givens"":{""count"":5,""firstTerm"":{""numerator"":41,""denominator"":1},""lastTerm"":{""numerator"":49,""denominator"":1},""average"":{""numerator"":45,""denominator"":1},""commonDifference"":{""numerator"":2,""denominator"":1},""sequenceParity"":""odd""},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":45,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","Find the mean of 5 consecutive odd numbers beginning with 41.","A. 90
+B. 41
+C. 45
+D. 49","2","45","The average of equally spaced terms lies halfway between the first and last terms; work out the average.
+After finding the last odd number, average it with the first number.
+$$(41+49)\div2=45$$
+Therefore, the calculation gives average of the consecutive odd numbers = 45.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-115","symmetricApPropertiesApplication","findAverageOfOddOrEvenSet","Easy","AVERAGE","AVG-001:AVG-QL-115:avg-cp002-review:AVG-QL-115:0","avg-cp002-review:AVG-QL-115:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findAverageOfOddOrEvenSet"",""givens"":{""count"":5,""firstTerm"":{""numerator"":30,""denominator"":1},""lastTerm"":{""numerator"":38,""denominator"":1},""average"":{""numerator"":34,""denominator"":1},""commonDifference"":{""numerator"":2,""denominator"":1},""sequenceParity"":""even""},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":34,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","A block contains 5 consecutive even-numbered seats from 30 to 38. Find the mean seat number.","A. 34
+B. 68
+C. 30
+D. 38","0","34","Start here for the average: the average of equally spaced terms lies halfway between the first and last terms.
+The first and last even seat numbers balance around the block's average seat number.
+$$(30 + 38) ÷ 2 = 34$$
+Therefore, the calculation gives average seat number = 34.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-116","symmetricApPropertiesApplication","findAverageOfOddOrEvenSet","Easy","AVERAGE","AVG-001:AVG-QL-116:avg-cp002-review:AVG-QL-116:0","avg-cp002-review:AVG-QL-116:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findAverageOfOddOrEvenSet"",""givens"":{""count"":4,""firstTerm"":{""numerator"":36,""denominator"":1},""lastTerm"":{""numerator"":42,""denominator"":1},""average"":{""numerator"":39,""denominator"":1},""commonDifference"":{""numerator"":2,""denominator"":1},""sequenceParity"":""even""},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":39,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","The first of 4 consecutive even numbers is 36. Find their mean.","A. 78
+B. 36
+C. 39
+D. 42","2","39","The average of equally spaced terms lies halfway between the first and last terms.
+For an even count, the two central even numbers share the same midpoint as the endpoints.
+$$\text{Average}=(36+42)\div2=39$$
+Hence, after simplification, , average of the consecutive even numbers = 39.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-117","symmetricApPropertiesApplication","findAverageOfOddOrEvenSet","Easy","AVERAGE","AVG-001:AVG-QL-117:avg-cp002-review:AVG-QL-117:0","avg-cp002-review:AVG-QL-117:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findAverageOfOddOrEvenSet"",""givens"":{""count"":8,""firstTerm"":{""numerator"":37,""denominator"":1},""lastTerm"":{""numerator"":51,""denominator"":1},""average"":{""numerator"":44,""denominator"":1},""commonDifference"":{""numerator"":2,""denominator"":1},""sequenceParity"":""odd""},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":44,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","The last of 8 consecutive odd numbers is 51. Find their mean.","A. 44
+B. 88
+C. 37
+D. 51","0","44","The average: the average of equally spaced terms lies halfway between the first and last terms.
+For an even count, the two central odd numbers share the same midpoint as the endpoints.
+$$(37+51)\div2=44$$
+Hence, after simplification, , average of the consecutive odd numbers = 44.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-118","symmetricApPropertiesApplication","findAverageOfOddOrEvenSet","Easy","AVERAGE","AVG-001:AVG-QL-118:avg-cp002-review:AVG-QL-118:0","avg-cp002-review:AVG-QL-118:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findAverageOfOddOrEvenSet"",""givens"":{""count"":7,""firstTerm"":{""numerator"":31,""denominator"":1},""lastTerm"":{""numerator"":43,""denominator"":1},""average"":{""numerator"":37,""denominator"":1},""commonDifference"":{""numerator"":2,""denominator"":1},""sequenceParity"":""odd""},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":37,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","Odd-numbered houses range from 31 to 43. Find the mean house number.","A. 74
+B. 31
+C. 37
+D. 43","2","37","For the average, the average of equally spaced terms lies halfway between the first and last terms.
+The first and last odd house numbers balance around the average house number.
+$$(31 + 43) ÷ 2 = 37$$
+Hence, after simplification, , average house number = 37.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-119","symmetricApPropertiesApplication","findAverageOfOddOrEvenSet","Easy","AVERAGE","AVG-001:AVG-QL-119:avg-cp002-review:AVG-QL-119:0","avg-cp002-review:AVG-QL-119:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findAverageOfOddOrEvenSet"",""givens"":{""count"":9,""firstTerm"":{""numerator"":50,""denominator"":1},""lastTerm"":{""numerator"":66,""denominator"":1},""average"":{""numerator"":58,""denominator"":1},""commonDifference"":{""numerator"":2,""denominator"":1},""sequenceParity"":""even""},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":58,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","Even roll numbers range from 50 to 66. Find their mean.","A. 58
+B. 116
+C. 50
+D. 66","0","58","The average of equally spaced terms lies halfway between the first and last terms; find the average.
+The first and last even roll numbers balance around the average roll number.
+$$\text{Average}=(50+66)\div2=58$$
+Hence, after simplification, , average roll number = 58.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-120","symmetricApPropertiesApplication","findAverageOfOddOrEvenSet","Easy","AVERAGE","AVG-001:AVG-QL-120:avg-cp002-review:AVG-QL-120:0","avg-cp002-review:AVG-QL-120:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findAverageOfOddOrEvenSet"",""givens"":{""count"":5,""firstTerm"":{""numerator"":45,""denominator"":1},""lastTerm"":{""numerator"":53,""denominator"":1},""average"":{""numerator"":49,""denominator"":1},""commonDifference"":{""numerator"":2,""denominator"":1},""sequenceParity"":""odd""},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":49,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","The first of 5 consecutive odd numbers is 45. Find their mean.","A. 49
+B. 98
+C. 45
+D. 53","0","49","Find the average: the average of equally spaced terms lies halfway between the first and last terms.
+For the longer odd-number sequence, the first and last numbers still share the average as their midpoint.
+$$(45+53)\div2=49$$
+Hence, after simplification, , average of the odd numbers = 49.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-121","symmetricApPropertiesApplication","findAverageOfOddOrEvenSet","Easy","AVERAGE","AVG-001:AVG-QL-121:avg-cp002-review:AVG-QL-121:0","avg-cp002-review:AVG-QL-121:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findAverageOfOddOrEvenSet"",""givens"":{""count"":9,""firstTerm"":{""numerator"":30,""denominator"":1},""lastTerm"":{""numerator"":46,""denominator"":1},""average"":{""numerator"":38,""denominator"":1},""commonDifference"":{""numerator"":2,""denominator"":1},""sequenceParity"":""even""},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":38,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","The last of 9 consecutive even numbers is 46. Find their mean.","A. 76
+B. 30
+C. 38
+D. 46","2","38","The average of equally spaced terms lies halfway between the first and last terms; calculate the average.
+After finding the first even number, average it with the last number.
+$$(30 + 46) ÷ 2 = 38$$
+Hence, after simplification, , average of the even numbers = 38.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-122","symmetricApPropertiesApplication","findAverageOfOddOrEvenSet","Easy","AVERAGE","AVG-001:AVG-QL-122:avg-cp002-review:AVG-QL-122:0","avg-cp002-review:AVG-QL-122:0","{""cpId"":""AVG-CP-002"",""solveMode"":""findAverageOfOddOrEvenSet"",""givens"":{""count"":7,""firstTerm"":{""numerator"":60,""denominator"":1},""lastTerm"":{""numerator"":72,""denominator"":1},""average"":{""numerator"":66,""denominator"":1},""commonDifference"":{""numerator"":2,""denominator"":1},""sequenceParity"":""even""},""requestedTarget"":""AVERAGE"",""exactAnswer"":{""numerator"":66,""denominator"":1},""displayPolicy"":""EXACT_INTEGER""}","A factory labels 7 batches with consecutive even numbers from 60 to 72. Find the mean batch number.","A. 66
+B. 132
+C. 60
+D. 72","0","66","To get the average, the average of equally spaced terms lies halfway between the first and last terms.
+The first and last production codes are equally distant from the average code.
+$$\text{Average}=(60+72)\div2=66$$
+Hence, after simplification, , average batch number = 66.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-382","symmetricApPropertiesApplication","findTermCountFromAverageAndExtreme","Medium","COUNT","AVG-001:AVG-QL-382:avg-cp002-review:AVG-QL-382:0","avg-cp002-review:AVG-QL-382:0","gap|findTermCountFromAverageAndExtreme|9|0|1|0|35|greatest|55|5|0|0|0|runs|0|0|0|0|0|0|0|0|0","An equally spaced number set has an average of 35, a greatest term of 55, and a common difference of 5. How many terms does it contain?","A. 9
+B. 4
+C. 8
+D. 5","0","9","The count calculation: the distance from the average to an extreme term gives the number of equal gaps.
+$$One-side gaps = |55 - 35| ÷ 5 = 4$$
+$$Terms = 2 × 4 + 1 = 9$$
+Therefore, the simplified result tells us that the number of terms is 9.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-383","symmetricApPropertiesApplication","findTermCountFromAverageAndExtreme","Medium","COUNT","AVG-001:AVG-QL-383:avg-cp002-review:AVG-QL-383:0","avg-cp002-review:AVG-QL-383:0","gap|findTermCountFromAverageAndExtreme|5|0|1|0|35|least|33|1|0|0|0|units|0|0|0|0|0|0|0|0|0","An equally spaced score series has an average of 35, a least term of 33, and a common difference of 1. How many terms does it contain?","A. 2
+B. 4
+C. 5
+D. 3","2","5","The distance from the average to an extreme term gives the number of equal gaps; obtain the count.
+$$One-side gaps = |33 - 35| ÷ 1 = 2$$
+$$Terms = 2 × 2 + 1 = 5$$
+Therefore, the simplified result tells us that the number of terms is 5.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-384","symmetricApPropertiesApplication","findTermCountFromAverageAndExtreme","Medium","COUNT","AVG-001:AVG-QL-384:avg-cp002-review:AVG-QL-384:0","avg-cp002-review:AVG-QL-384:0","gap|findTermCountFromAverageAndExtreme|7|0|1|0|35|greatest|50|5|0|0|0|units|0|0|0|0|0|0|0|0|0","A set of equally spaced readings has an average of 35, a greatest term of 50, and a common difference of 5. How many terms does it contain?","A. 7
+B. 3
+C. 6
+D. 4","0","7","Obtain the count: the distance from the average to an extreme term gives the number of equal gaps.
+$$One-side gaps = |50 - 35| ÷ 5 = 3$$
+$$Terms = 2 × 3 + 1 = 7$$
+Therefore, the simplified result tells us that the number of terms is 7.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-385","symmetricApPropertiesApplication","findTermCountFromAverageAndExtreme","Medium","COUNT","AVG-001:AVG-QL-385:avg-cp002-review:AVG-QL-385:0","avg-cp002-review:AVG-QL-385:0","gap|findTermCountFromAverageAndExtreme|5|0|1|0|35|least|31|2|0|0|0|units|0|0|0|0|0|0|0|0|0","An equally spaced number series has an average of 35, a least term of 31, and a common difference of 2. How many terms does it contain?","A. 2
+B. 4
+C. 5
+D. 3","2","5","Find the count from this: the distance from the average to an extreme term gives the number of equal gaps.
+$$One-side gaps = |31 - 35| ÷ 2 = 2$$
+$$Terms = 2 × 2 + 1 = 5$$
+Therefore, the simplified result tells us that the number of terms is 5.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-386","symmetricApPropertiesApplication","findTermCountFromAverageAndExtreme","Medium","COUNT","AVG-001:AVG-QL-386:avg-cp002-review:AVG-QL-386:0","avg-cp002-review:AVG-QL-386:0","gap|findTermCountFromAverageAndExtreme|9|0|1|0|25|greatest|45|5|0|0|0|marks|0|0|0|0|0|0|0|0|0","An equally spaced value series has an average of 25, a greatest term of 45, and a common difference of 5. How many terms does it contain?","A. 9
+B. 4
+C. 8
+D. 5","0","9","The distance from the average to an extreme term gives the number of equal gaps; evaluate the count.
+$$One-side gaps = |45 - 25| ÷ 5 = 4$$
+$$Terms = 2 × 4 + 1 = 9$$
+Therefore, the simplified result tells us that the number of terms is 9.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-387","symmetricApPropertiesApplication","findTermCountFromAverageAndExtreme","Medium","COUNT","AVG-001:AVG-QL-387:avg-cp002-review:AVG-QL-387:0","avg-cp002-review:AVG-QL-387:0","gap|findTermCountFromAverageAndExtreme|9|0|1|0|25|least|17|2|0|0|0|units|0|0|0|0|0|0|0|0|0","A set of equally spaced values has an average of 25, a least term of 17, and a common difference of 2. How many terms does it contain?","A. 4
+B. 8
+C. 9
+D. 5","2","9","For the count, start here: the distance from the average to an extreme term gives the number of equal gaps.
+$$One-side gaps = |17 - 25| ÷ 2 = 4$$
+$$Terms = 2 × 4 + 1 = 9$$
+Therefore, the simplified result tells us that the number of terms is 9.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-388","symmetricApPropertiesApplication","findCommonDifferenceFromAverageCountAndExtreme","Medium","DIFFERENCE","AVG-001:AVG-QL-388:avg-cp002-review:AVG-QL-388:0","avg-cp002-review:AVG-QL-388:0","gap|findCommonDifferenceFromAverageCountAndExtreme|7|0|1|0|45|greatest|57|4|0|0|0|runs|0|0|0|0|0|0|0|0|0","An equally spaced number set contains 7 terms and has an average of 45. Its greatest term is 57. Find the common difference.","A. 12
+B. 4
+C. 3
+D. 5","1","4","The difference starts here: the half-span is divided by the number of equal gaps.
+$$One-side gaps = (7 - 1) ÷ 2 = 3$$
+$$Common difference = |57 - 45| ÷ 3 = 4$$
+Therefore, the simplified result tells us that the common difference is 4.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-389","symmetricApPropertiesApplication","findCommonDifferenceFromAverageCountAndExtreme","Medium","DIFFERENCE","AVG-001:AVG-QL-389:avg-cp002-review:AVG-QL-389:0","avg-cp002-review:AVG-QL-389:0","gap|findCommonDifferenceFromAverageCountAndExtreme|7|0|1|0|25|least|10|5|0|0|0|units|0|0|0|0|0|0|0|0|0","An equally spaced score series contains 7 terms and has an average of 25. Its least term is 10. Find the common difference.","A. 15
+B. 3
+C. 4
+D. 5","3","5","Apply this for the difference: the half-span is divided by the number of equal gaps.
+$$One-side gaps = (7 - 1) ÷ 2 = 3$$
+$$Common difference = |10 - 25| ÷ 3 = 5$$
+Therefore, the simplified result tells us that the common difference is 5.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-390","symmetricApPropertiesApplication","findCommonDifferenceFromAverageCountAndExtreme","Medium","DIFFERENCE","AVG-001:AVG-QL-390:avg-cp002-review:AVG-QL-390:0","avg-cp002-review:AVG-QL-390:0","gap|findCommonDifferenceFromAverageCountAndExtreme|5|0|1|0|35|greatest|45|5|0|0|0|units|0|0|0|0|0|0|0|0|0","A set of equally spaced readings contains 5 terms and has an average of 35. Its greatest term is 45. Find the common difference.","A. 10
+B. 2
+C. 4
+D. 5","3","5","The half-span is divided by the number of equal gaps; work out the difference.
+$$One-side gaps = (5 - 1) ÷ 2 = 2$$
+$$Common difference = |45 - 35| ÷ 2 = 5$$
+Therefore, the simplified result tells us that the common difference is 5.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-391","symmetricApPropertiesApplication","findCommonDifferenceFromAverageCountAndExtreme","Medium","DIFFERENCE","AVG-001:AVG-QL-391:avg-cp002-review:AVG-QL-391:0","avg-cp002-review:AVG-QL-391:0","gap|findCommonDifferenceFromAverageCountAndExtreme|7|0|1|0|45|least|30|5|0|0|0|units|0|0|0|0|0|0|0|0|0","An equally spaced number series contains 7 terms and has an average of 45. Its least term is 30. Find the common difference.","A. 15
+B. 5
+C. 3
+D. 4","1","5","Start here for the difference: the half-span is divided by the number of equal gaps.
+$$One-side gaps = (7 - 1) ÷ 2 = 3$$
+$$Common difference = |30 - 45| ÷ 3 = 5$$
+Therefore, the simplified result tells us that the common difference is 5.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-392","symmetricApPropertiesApplication","findCommonDifferenceFromAverageCountAndExtreme","Medium","DIFFERENCE","AVG-001:AVG-QL-392:avg-cp002-review:AVG-QL-392:0","avg-cp002-review:AVG-QL-392:0","gap|findCommonDifferenceFromAverageCountAndExtreme|11|0|1|0|45|greatest|75|6|0|0|0|marks|0|0|0|0|0|0|0|0|0","An equally spaced value series contains 11 terms and has an average of 45. Its greatest term is 75. Find the common difference.","A. 30
+B. 5
+C. 7
+D. 6","3","6","The half-span is divided by the number of equal gaps.
+$$One-side gaps = (11 - 1) ÷ 2 = 5$$
+$$Common difference = |75 - 45| ÷ 5 = 6$$
+Hence, the completed calculation shows that the common difference is 6.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-002","AVG-QL-393","symmetricApPropertiesApplication","findCommonDifferenceFromAverageCountAndExtreme","Medium","DIFFERENCE","AVG-001:AVG-QL-393:avg-cp002-review:AVG-QL-393:0","avg-cp002-review:AVG-QL-393:0","gap|findCommonDifferenceFromAverageCountAndExtreme|11|0|1|0|35|least|25|2|0|0|0|units|0|0|0|0|0|0|0|0|0","A set of equally spaced values contains 11 terms and has an average of 35. Its least term is 25. Find the common difference.","A. 10
+B. 2
+C. 5
+D. 1","1","2","The difference: the half-span is divided by the number of equal gaps.
+$$One-side gaps = (11 - 1) ÷ 2 = 5$$
+$$Common difference = |25 - 35| ÷ 5 = 2$$
+Hence, the completed calculation shows that the common difference is 2.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
