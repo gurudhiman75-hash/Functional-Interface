@@ -1,7 +1,7 @@
 /**
  * Step-by-step explanations for TMW-CP-001 (basic rate × time = work) and
- * TMW-CP-002 (combined work, LCM total-units method) and TMW-CP-003
- * (efficiency) in English, Hindi and Punjabi, built from each question's own numbers.
+ * TMW-CP-002 (combined work, LCM total-units method), TMW-CP-003
+ * (efficiency) and TMW-CP-004 (staged join/leave work) in English, Hindi and Punjabi, built from each question's own numbers.
  *
  * Same policy as the TSD step explanations: every builder re-derives the
  * answer from the frozen parameters and returns null if it disagrees with the
@@ -1090,7 +1090,384 @@ function timesFromRatio(p: Record<string, unknown>, { t, dur }: Ctx, kind: "diff
   };
 }
 
-const ALL_BUILDERS: Record<string, Builder> = { ...BUILDERS, ...CP002_BUILDERS, ...CP003_BUILDERS };
+/* ------------------------------------------------------------------------ */
+/* TMW-CP-004: staged work (join / leave / replace), total-units method      */
+/* ------------------------------------------------------------------------ */
+
+interface Phase { who: string; rate: Fr; days: Fr }
+const DAY_WORDS = {
+  en: (n: Fr, u: string) => `${F(n)} ${n.n === n.d ? u : `${u}s`}`,
+};
+/** "A + B work for 3 days: 5 × 3 = 15 units." */
+function phaseLine(t: Pick, c: Ctx, ph: Phase): string {
+  const done = mul(ph.rate, ph.days);
+  return t(`${ph.who} work${ph.who.length === 1 ? "s" : ""} for ${c.dur(ph.days)}: ${F(ph.rate)} × ${F(ph.days)} = ${F(done)} units.`,
+    `${ph.who} ${c.durO(ph.days).replace(/ (दिनों|घंटों|दिन|घंटे)$/u, " $1")} तक काम करते हैं: ${F(ph.rate)} × ${F(ph.days)} = ${F(done)} इकाई।`,
+    `${ph.who} ${c.dur(ph.days)} ਕੰਮ ਕਰਦੇ ਹਨ: ${F(ph.rate)} × ${F(ph.days)} = ${F(done)} ਇਕਾਈਆਂ।`);
+}
+function leftLine(t: Pick, L: Fr, doneParts: Fr[], left: Fr): string {
+  const expr = doneParts.length ? `${F(L)} − ${doneParts.length > 1 ? `(${plus(doneParts)})` : F(doneParts[0]!)}` : F(L);
+  return t(`Work left = ${expr} = ${F(left)} units.`, `बचा काम = ${expr} = ${F(left)} इकाई।`, `ਬਾਕੀ ਕੰਮ = ${expr} = ${F(left)} ਇਕਾਈਆਂ।`);
+}
+function finishLine(t: Pick, c: Ctx, who: string, left: Fr, rate: Fr): string {
+  const d = div(left, rate);
+  return t(`${who} finish${who.length === 1 ? "es" : ""} it at ${F(rate)} units per ${c.u1}: ${F(left)} ÷ ${F(rate)} = ${c.dur(d)}.`,
+    `${who} इसे ${F(rate)} इकाई प्रति ${c.u1} से पूरा करते हैं: ${F(left)} ÷ ${F(rate)} = ${c.dur(d)}।`,
+    `${who} ਇਸਨੂੰ ${F(rate)} ਇਕਾਈਆਂ ਪ੍ਰਤੀ ${c.u1} ਨਾਲ ਪੂਰਾ ਕਰਦੇ ਹਨ: ${F(left)} ÷ ${F(rate)} = ${c.dur(d)}।`);
+}
+function totalTimeLine(t: Pick, c: Ctx, parts: Fr[]): string {
+  const total = sum(parts);
+  return t(`Total time = ${plus(parts)} = ${c.dur(total)}.`, `कुल समय = ${plus(parts)} = ${c.dur(total)}।`, `ਕੁੱਲ ਸਮਾਂ = ${plus(parts)} = ${c.dur(total)}।`);
+}
+
+/** generic staged schedule: fixed phases, then `finisher` completes the rest */
+function staged(p: Record<string, unknown>, c: Ctx, phases: (r: Record<string, Fr>) => Phase[], finisher: (r: Record<string, Fr>) => { who: string; rate: Fr }, extraDays: Fr = fr(0)): TmwStepResult | null {
+  const keys = ["timeA", "timeB", "timeC"].filter((k) => p[k] !== undefined);
+  const times = keys.map((k) => parse(p[k]));
+  const L = lcmFr(times);
+  const r: Record<string, Fr> = {};
+  ["A", "B", "C"].slice(0, times.length).forEach((name, i) => { r[name] = div(L, times[i]!); });
+  const ph = phases(r), fin = finisher(r);
+  const doneParts = ph.map((x) => mul(x.rate, x.days));
+  const left = sub(L, sum(doneParts));
+  if (left.n <= 0 || fin.rate.n <= 0) return null;
+  const last = div(left, fin.rate);
+  const parts = [...ph.map((x) => x.days), ...(extraDays.n ? [extraDays] : []), last];
+  return {
+    answer: c.dur(sum(parts)),
+    lines: [
+      totalLine(c.t, times, L),
+      perLine(c.t, c.u1, ["A", "B", "C"].slice(0, times.length), times, L),
+      ...ph.map((x) => phaseLine(c.t, c, x)),
+      leftLine(c.t, L, doneParts, left),
+      finishLine(c.t, c, fin.who, left, fin.rate),
+      totalTimeLine(c.t, c, parts),
+    ],
+  };
+}
+
+const CP004_BUILDERS: Record<string, Builder> = {
+  findRemainingWorkAfterInitialPhase: (p, c) => {
+    const tA = parse(p.timeA), d = parse(p.durationA), L = tA, ra = fr(1), done = mul(ra, d), left = sub(L, done), frac = div(left, L);
+    return {
+      answer: F(frac),
+      lines: [
+        c.t(`Let the total work = ${F(L)} units, so A does 1 unit per ${c.u1}.`, `कुल काम = ${F(L)} इकाई मानें, तो A प्रति ${c.u1} 1 इकाई करता है।`, `ਕੁੱਲ ਕੰਮ = ${F(L)} ਇਕਾਈਆਂ ਮੰਨੋ, ਤਾਂ A ਪ੍ਰਤੀ ${c.u1} 1 ਇਕਾਈ ਕਰਦਾ ਹੈ।`),
+        phaseLine(c.t, c, { who: "A", rate: ra, days: d }),
+        c.t(`Work left = ${F(L)} − ${F(done)} = ${F(left)} units = ${F(left)}/${F(L)} = ${F(frac)} of the work.`,
+          `बचा काम = ${F(L)} − ${F(done)} = ${F(left)} इकाई = ${F(left)}/${F(L)} = काम का ${F(frac)} भाग।`,
+          `ਬਾਕੀ ਕੰਮ = ${F(L)} − ${F(done)} = ${F(left)} ਇਕਾਈਆਂ = ${F(left)}/${F(L)} = ਕੰਮ ਦਾ ${F(frac)} ਹਿੱਸਾ।`),
+      ],
+    };
+  },
+
+  findWorkCompletedBeforeEvent: (p, c) => {
+    const tA = parse(p.timeA), tB = parse(p.timeB), d = parse(p.durationA);
+    const L = lcmFr([tA, tB]), ra = div(L, tA), rb = div(L, tB), done = mul(add(ra, rb), d), frac = div(done, L);
+    return {
+      answer: F(frac),
+      lines: [
+        totalLine(c.t, [tA, tB], L),
+        perLine(c.t, c.u1, ["A", "B"], [tA, tB], L),
+        phaseLine(c.t, c, { who: "A + B", rate: add(ra, rb), days: d }),
+        c.t(`Fraction completed = ${F(done)} ÷ ${F(L)} = ${F(frac)} of the work.`, `पूरा हुआ भाग = ${F(done)} ÷ ${F(L)} = काम का ${F(frac)} भाग।`, `ਪੂਰਾ ਹੋਇਆ ਹਿੱਸਾ = ${F(done)} ÷ ${F(L)} = ਕੰਮ ਦਾ ${F(frac)} ਹਿੱਸਾ।`),
+      ],
+    };
+  },
+
+  findTotalTimeWhenFirstAgentStartsThenSecondFinishes: (p, c) =>
+    staged(p, c, (r) => [{ who: "A", rate: r.A!, days: parse(p.durationA) }], (r) => ({ who: "B", rate: r.B! })),
+  findTotalTimeWhenTeamStartsThenOneLeaves: (p, c) =>
+    staged(p, c, (r) => [{ who: "A + B", rate: add(r.A!, r.B!), days: parse(p.durationA) }], (r) => ({ who: "A", rate: r.A! })),
+  findTotalTimeWhenOneStartsThenAnotherJoins: (p, c) =>
+    staged(p, c, (r) => [{ who: "A", rate: r.A!, days: parse(p.durationA) }], (r) => ({ who: "A + B", rate: add(r.A!, r.B!) })),
+  findTotalTimeWithStaggeredJoins: (p, c) =>
+    staged(p, c, (r) => [
+      { who: "A", rate: r.A!, days: parse(p.durationA) },
+      { who: "A + B", rate: add(r.A!, r.B!), days: parse(p.durationB) },
+    ], (r) => ({ who: "A + B + C", rate: add(add(r.A!, r.B!), r.C!) })),
+  findTotalTimeWithStaggeredExits: (p, c) =>
+    staged(p, c, (r) => [
+      { who: "A + B + C", rate: add(add(r.A!, r.B!), r.C!), days: parse(p.durationA) },
+      { who: "A + B", rate: add(r.A!, r.B!), days: parse(p.durationB) },
+    ], (r) => ({ who: "A", rate: r.A! })),
+  findTotalTimeWithJoinAndLeaveEvents: (p, c) =>
+    staged(p, c, (r) => [
+      { who: "A", rate: r.A!, days: parse(p.durationA) },
+      { who: "A + B", rate: add(r.A!, r.B!), days: parse(p.durationB) },
+    ], (r) => ({ who: "B", rate: r.B! })),
+
+  findJoinTimeFromFinalCompletion: (p, c) => {
+    const tA = parse(p.timeA), tB = parse(p.timeB), T = parse(p.totalCompletionTime);
+    const L = lcmFr([tA, tB]), ra = div(L, tA), rb = div(L, tB), aDone = mul(ra, T), bDone = sub(L, aDone);
+    if (bDone.n <= 0) return null;
+    const bDays = div(bDone, rb), x = sub(T, bDays);
+    return {
+      answer: c.dur(x),
+      lines: [
+        totalLine(c.t, [tA, tB], L),
+        perLine(c.t, c.u1, ["A", "B"], [tA, tB], L),
+        c.t(`A works all ${c.dur(T)}: ${F(ra)} × ${F(T)} = ${F(aDone)} units. B does the rest: ${F(L)} − ${F(aDone)} = ${F(bDone)} units.`,
+          `A पूरे ${c.dur(T)} काम करता है: ${F(ra)} × ${F(T)} = ${F(aDone)} इकाई। बाकी B करता है: ${F(L)} − ${F(aDone)} = ${F(bDone)} इकाई।`,
+          `A ਪੂਰੇ ${c.dur(T)} ਕੰਮ ਕਰਦਾ ਹੈ: ${F(ra)} × ${F(T)} = ${F(aDone)} ਇਕਾਈਆਂ। ਬਾਕੀ B ਕਰਦਾ ਹੈ: ${F(L)} − ${F(aDone)} = ${F(bDone)} ਇਕਾਈਆਂ।`),
+        c.t(`B worked ${F(bDone)} ÷ ${F(rb)} = ${c.dur(bDays)}, so B joined after ${F(T)} − ${F(bDays)} = ${c.dur(x)}.`,
+          `B ने ${F(bDone)} ÷ ${F(rb)} = ${c.dur(bDays)} काम किया, इसलिए B ${F(T)} − ${F(bDays)} = ${c.dur(x)} बाद जुड़ा।`,
+          `B ਨੇ ${F(bDone)} ÷ ${F(rb)} = ${c.dur(bDays)} ਕੰਮ ਕੀਤਾ, ਇਸ ਲਈ B ${F(T)} − ${F(bDays)} = ${c.dur(x)} ਬਾਅਦ ਜੁੜਿਆ।`),
+      ],
+    };
+  },
+
+  findLeaveTimeFromFinalCompletion: (p, c) => {
+    const tA = parse(p.timeA), tB = parse(p.timeB), T = parse(p.totalCompletionTime);
+    const L = lcmFr([tA, tB]), ra = div(L, tA), rb = div(L, tB), bDone = mul(rb, T), aDone = sub(L, bDone);
+    if (aDone.n <= 0) return null;
+    const x = div(aDone, ra);
+    return {
+      answer: c.dur(x),
+      lines: [
+        totalLine(c.t, [tA, tB], L),
+        perLine(c.t, c.u1, ["A", "B"], [tA, tB], L),
+        c.t(`B works all ${c.dur(T)}: ${F(rb)} × ${F(T)} = ${F(bDone)} units. A did the rest: ${F(L)} − ${F(bDone)} = ${F(aDone)} units.`,
+          `B पूरे ${c.dur(T)} काम करता है: ${F(rb)} × ${F(T)} = ${F(bDone)} इकाई। बाकी A ने किया: ${F(L)} − ${F(bDone)} = ${F(aDone)} इकाई।`,
+          `B ਪੂਰੇ ${c.dur(T)} ਕੰਮ ਕਰਦਾ ਹੈ: ${F(rb)} × ${F(T)} = ${F(bDone)} ਇਕਾਈਆਂ। ਬਾਕੀ A ਨੇ ਕੀਤਾ: ${F(L)} − ${F(bDone)} = ${F(aDone)} ਇਕਾਈਆਂ।`),
+        c.t(`A worked ${F(aDone)} ÷ ${F(ra)} = ${c.dur(x)}, so A left after ${c.dur(x)}.`,
+          `A ने ${F(aDone)} ÷ ${F(ra)} = ${c.dur(x)} काम किया, यानी A ${c.dur(x)} बाद गया।`,
+          `A ਨੇ ${F(aDone)} ÷ ${F(ra)} = ${c.dur(x)} ਕੰਮ ਕੀਤਾ, ਭਾਵ A ${c.dur(x)} ਬਾਅਦ ਗਿਆ।`),
+      ],
+    };
+  },
+
+  findUnknownInitialPhaseDuration: (p, c) => {
+    const rA = parse(p.rateA), rB = parse(p.rateB), y = parse(p.durationB);
+    const L = fr(lcmInt(rA.d, rB.d)), ra = mul(rA, L), rb = mul(rB, L), second = mul(rb, y), first = sub(L, second);
+    if (first.n <= 0) return null;
+    const x = div(first, ra);
+    return {
+      answer: c.dur(x),
+      lines: [
+        c.t(`Let the total work = ${F(L)} units. Then ${F(rA)} of the work = ${F(ra)} units and ${F(rB)} = ${F(rb)} units per ${c.u1}.`,
+          `कुल काम = ${F(L)} इकाई मानें। तब काम का ${F(rA)} भाग = ${F(ra)} इकाई और ${F(rB)} भाग = ${F(rb)} इकाई प्रति ${c.u1}।`,
+          `ਕੁੱਲ ਕੰਮ = ${F(L)} ਇਕਾਈਆਂ ਮੰਨੋ। ਤਦ ਕੰਮ ਦਾ ${F(rA)} ਹਿੱਸਾ = ${F(ra)} ਇਕਾਈਆਂ ਅਤੇ ${F(rB)} ਹਿੱਸਾ = ${F(rb)} ਇਕਾਈਆਂ ਪ੍ਰਤੀ ${c.u1}।`),
+        c.t(`The second phase does ${F(rb)} × ${F(y)} = ${F(second)} units, so the first phase did ${F(L)} − ${F(second)} = ${F(first)} units.`,
+          `दूसरे चरण में ${F(rb)} × ${F(y)} = ${F(second)} इकाई काम हुआ, इसलिए पहले चरण में ${F(L)} − ${F(second)} = ${F(first)} इकाई।`,
+          `ਦੂਜੇ ਪੜਾਅ ਵਿੱਚ ${F(rb)} × ${F(y)} = ${F(second)} ਇਕਾਈਆਂ ਕੰਮ ਹੋਇਆ, ਇਸ ਲਈ ਪਹਿਲੇ ਪੜਾਅ ਵਿੱਚ ${F(L)} − ${F(second)} = ${F(first)} ਇਕਾਈਆਂ।`),
+        c.t(`First phase length = ${F(first)} ÷ ${F(ra)} = ${c.dur(x)}.`, `पहले चरण की अवधि = ${F(first)} ÷ ${F(ra)} = ${c.dur(x)}।`, `ਪਹਿਲੇ ਪੜਾਅ ਦੀ ਮਿਆਦ = ${F(first)} ÷ ${F(ra)} = ${c.dur(x)}।`),
+      ],
+    };
+  },
+
+  findUnknownFinalPhaseDuration: (p, c) => {
+    const tA = parse(p.timeA), tB = parse(p.timeB), d = parse(p.durationA);
+    const L = lcmFr([tA, tB]), ra = div(L, tA), rb = div(L, tB), done = mul(ra, d), left = sub(L, done);
+    if (left.n <= 0) return null;
+    return {
+      answer: c.dur(div(left, rb)),
+      lines: [
+        totalLine(c.t, [tA, tB], L),
+        perLine(c.t, c.u1, ["A", "B"], [tA, tB], L),
+        phaseLine(c.t, c, { who: "A", rate: ra, days: d }),
+        leftLine(c.t, L, [done], left),
+        finishLine(c.t, c, "B", left, rb),
+      ],
+    };
+  },
+
+  findReplacementWorkerRate: (p, c) => {
+    const tA = parse(p.timeA), d = parse(p.durationA), dB = parse(p.durationB);
+    const L = tA, done = d, left = sub(L, done), perDay = div(left, dB), frac = div(perDay, L);
+    return {
+      answer: F(frac),
+      lines: [
+        c.t(`Let the total work = ${F(L)} units, so A does 1 unit per ${c.u1}. In ${c.dur(d)} A does ${F(done)} units, leaving ${F(L)} − ${F(done)} = ${F(left)}.`,
+          `कुल काम = ${F(L)} इकाई मानें, तो A प्रति ${c.u1} 1 इकाई करता है। ${c.durO(d)} में A ${F(done)} इकाई करता है, बचा ${F(L)} − ${F(done)} = ${F(left)}।`,
+          `ਕੁੱਲ ਕੰਮ = ${F(L)} ਇਕਾਈਆਂ ਮੰਨੋ, ਤਾਂ A ਪ੍ਰਤੀ ${c.u1} 1 ਇਕਾਈ ਕਰਦਾ ਹੈ। ${c.durO(d)} ਵਿੱਚ A ${F(done)} ਇਕਾਈਆਂ ਕਰਦਾ ਹੈ, ਬਾਕੀ ${F(L)} − ${F(done)} = ${F(left)}।`),
+        c.t(`The replacement must do ${F(left)} ÷ ${F(dB)} = ${F(perDay)} units per ${c.u1} = ${F(perDay)}/${F(L)} = ${F(frac)} of the work per ${c.u1}.`,
+          `नए व्यक्ति को प्रति ${c.u1} ${F(left)} ÷ ${F(dB)} = ${F(perDay)} इकाई करनी होंगी = ${F(perDay)}/${F(L)} = काम का ${F(frac)} भाग प्रति ${c.u1}।`,
+          `ਨਵੇਂ ਵਿਅਕਤੀ ਨੂੰ ਪ੍ਰਤੀ ${c.u1} ${F(left)} ÷ ${F(dB)} = ${F(perDay)} ਇਕਾਈਆਂ ਕਰਨੀਆਂ ਪੈਣਗੀਆਂ = ${F(perDay)}/${F(L)} = ਕੰਮ ਦਾ ${F(frac)} ਹਿੱਸਾ ਪ੍ਰਤੀ ${c.u1}।`),
+      ],
+    };
+  },
+
+  findReplacementWorkerTime: (p, c) => {
+    const tA = parse(p.timeA), d = parse(p.durationA), dB = parse(p.durationB);
+    const L = tA, left = sub(L, d), perDay = div(left, dB), T = div(L, perDay);
+    return {
+      answer: c.dur(T),
+      lines: [
+        c.t(`Let the total work = ${F(L)} units, so A does 1 unit per ${c.u1}. In ${c.dur(d)} A does ${F(d)} units, leaving ${F(L)} − ${F(d)} = ${F(left)}.`,
+          `कुल काम = ${F(L)} इकाई मानें, तो A प्रति ${c.u1} 1 इकाई करता है। ${c.durO(d)} में A ${F(d)} इकाई करता है, बचा ${F(L)} − ${F(d)} = ${F(left)}।`,
+          `ਕੁੱਲ ਕੰਮ = ${F(L)} ਇਕਾਈਆਂ ਮੰਨੋ, ਤਾਂ A ਪ੍ਰਤੀ ${c.u1} 1 ਇਕਾਈ ਕਰਦਾ ਹੈ। ${c.durO(d)} ਵਿੱਚ A ${F(d)} ਇਕਾਈਆਂ ਕਰਦਾ ਹੈ, ਬਾਕੀ ${F(L)} − ${F(d)} = ${F(left)}।`),
+        c.t(`The replacement does ${F(left)} ÷ ${F(dB)} = ${F(perDay)} units per ${c.u1}, so the whole work alone takes ${F(L)} ÷ ${F(perDay)} = ${c.dur(T)}.`,
+          `नया व्यक्ति प्रति ${c.u1} ${F(left)} ÷ ${F(dB)} = ${F(perDay)} इकाई करता है, इसलिए अकेले पूरा काम = ${F(L)} ÷ ${F(perDay)} = ${c.dur(T)}।`,
+          `ਨਵਾਂ ਵਿਅਕਤੀ ਪ੍ਰਤੀ ${c.u1} ${F(left)} ÷ ${F(dB)} = ${F(perDay)} ਇਕਾਈਆਂ ਕਰਦਾ ਹੈ, ਇਸ ਲਈ ਇਕੱਲਿਆਂ ਪੂਰਾ ਕੰਮ = ${F(L)} ÷ ${F(perDay)} = ${c.dur(T)}।`),
+      ],
+    };
+  },
+
+  findCompletionWithIdleInterval: (p, c) => {
+    const idle = parse(p.idleDuration);
+    const res = staged(p, c, (r) => [{ who: "A", rate: r.A!, days: parse(p.durationA) }], (r) => ({ who: "B", rate: r.B! }), idle);
+    if (!res) return null;
+    res.lines.splice(res.lines.length - 1, 0, c.t(`Add the ${c.dur(idle)} when nobody worked.`, `जिन ${c.durO(idle)} में किसी ने काम नहीं किया, उन्हें भी जोड़ें।`, `ਜਿਨ੍ਹਾਂ ${c.durO(idle)} ਵਿੱਚ ਕਿਸੇ ਨੇ ਕੰਮ ਨਹੀਂ ਕੀਤਾ, ਉਨ੍ਹਾਂ ਨੂੰ ਵੀ ਜੋੜੋ।`));
+    return res;
+  },
+
+  findCompletionWithChangedDailyHours: (p, c) => {
+    const tA = parse(p.timeA), d = parse(p.durationA), h0 = parse(p.originalDailyHours), h1 = parse(p.changedDailyHours);
+    const L = mul(tA, h0), done = mul(d, h0), left = sub(L, done), more = div(left, h1), total = add(d, more);
+    return {
+      answer: c.dur(total),
+      lines: [
+        c.t(`Measure the work in working hours: ${F(tA)} × ${F(h0)} = ${F(L)} hours in all.`, `काम को कार्य-घंटों में मापें: कुल ${F(tA)} × ${F(h0)} = ${F(L)} घंटे।`, `ਕੰਮ ਨੂੰ ਕੰਮ-ਘੰਟਿਆਂ ਵਿੱਚ ਮਾਪੋ: ਕੁੱਲ ${F(tA)} × ${F(h0)} = ${F(L)} ਘੰਟੇ।`),
+        c.t(`First ${F(d)} days at ${F(h0)} hours: ${F(d)} × ${F(h0)} = ${F(done)} hours; left = ${F(L)} − ${F(done)} = ${F(left)} hours.`,
+          `पहले ${F(d)} दिन ${F(h0)} घंटे रोज़: ${F(d)} × ${F(h0)} = ${F(done)} घंटे; बचे = ${F(L)} − ${F(done)} = ${F(left)} घंटे।`,
+          `ਪਹਿਲੇ ${F(d)} ਦਿਨ ${F(h0)} ਘੰਟੇ ਰੋਜ਼: ${F(d)} × ${F(h0)} = ${F(done)} ਘੰਟੇ; ਬਾਕੀ = ${F(L)} − ${F(done)} = ${F(left)} ਘੰਟੇ।`),
+        c.t(`At ${F(h1)} hours a day: ${F(left)} ÷ ${F(h1)} = ${F(more)} days. Total = ${F(d)} + ${F(more)} = ${c.dur(total)}.`,
+          `${F(h1)} घंटे रोज़ से: ${F(left)} ÷ ${F(h1)} = ${F(more)} दिन। कुल = ${F(d)} + ${F(more)} = ${c.dur(total)}।`,
+          `${F(h1)} ਘੰਟੇ ਰੋਜ਼ ਨਾਲ: ${F(left)} ÷ ${F(h1)} = ${F(more)} ਦਿਨ। ਕੁੱਲ = ${F(d)} + ${F(more)} = ${c.dur(total)}।`),
+      ],
+    };
+  },
+
+  findCompletionWithMidProjectEfficiencyChange: (p, c) => {
+    const tA = parse(p.timeA), d = parse(p.durationA), m = parse(p.efficiencyMultiplier);
+    const L = mul(tA, fr(m.d)), ra = fr(m.d), nr = mul(ra, m), done = mul(ra, d), left = sub(L, done);
+    if (left.n <= 0) return null;
+    const more = div(left, nr), total = add(d, more);
+    return {
+      answer: c.dur(total),
+      lines: [
+        c.t(`Let the total work = ${F(L)} units, so A first does ${F(ra)} units per ${c.u1}.`, `कुल काम = ${F(L)} इकाई मानें, तो A शुरू में प्रति ${c.u1} ${F(ra)} इकाई करता है।`, `ਕੁੱਲ ਕੰਮ = ${F(L)} ਇਕਾਈਆਂ ਮੰਨੋ, ਤਾਂ A ਸ਼ੁਰੂ ਵਿੱਚ ਪ੍ਰਤੀ ${c.u1} ${F(ra)} ਇਕਾਈਆਂ ਕਰਦਾ ਹੈ।`),
+        phaseLine(c.t, c, { who: "A", rate: ra, days: d }),
+        c.t(`Work left = ${F(L)} − ${F(done)} = ${F(left)} units. New rate = ${F(ra)} × ${Fi(m)} = ${F(nr)} units per ${c.u1}.`,
+          `बचा काम = ${F(L)} − ${F(done)} = ${F(left)} इकाई। नई दर = ${F(ra)} × ${Fi(m)} = ${F(nr)} इकाई प्रति ${c.u1}।`,
+          `ਬਾਕੀ ਕੰਮ = ${F(L)} − ${F(done)} = ${F(left)} ਇਕਾਈਆਂ। ਨਵੀਂ ਦਰ = ${F(ra)} × ${Fi(m)} = ${F(nr)} ਇਕਾਈਆਂ ਪ੍ਰਤੀ ${c.u1}।`),
+        c.t(`Remaining time = ${F(left)} ÷ ${F(nr)} = ${F(more)}. Total = ${F(d)} + ${F(more)} = ${c.dur(total)}.`,
+          `बाकी समय = ${F(left)} ÷ ${F(nr)} = ${F(more)}। कुल = ${F(d)} + ${F(more)} = ${c.dur(total)}।`,
+          `ਬਾਕੀ ਸਮਾਂ = ${F(left)} ÷ ${F(nr)} = ${F(more)}। ਕੁੱਲ = ${F(d)} + ${F(more)} = ${c.dur(total)}।`),
+      ],
+    };
+  },
+
+  findCompletionWithNegativeWorkerActivatedLater: (p, c) => {
+    const tA = parse(p.timeA), tB = parse(p.timeB), tC = parse(p.timeC), d = parse(p.durationA);
+    const L = lcmFr([tA, tB, tC]), ra = div(L, tA), rb = div(L, tB), rc = div(L, tC);
+    const done = mul(add(ra, rb), d), left = sub(L, done), net = sub(add(ra, rb), rc);
+    if (left.n <= 0 || net.n <= 0) return null;
+    const more = div(left, net);
+    return {
+      answer: c.dur(add(d, more)),
+      lines: [
+        totalLine(c.t, [tA, tB, tC], L),
+        c.t(`Per ${c.u1}: A = ${F(ra)}, B = ${F(rb)} units; the rework undoes ${F(rc)} units.`, `प्रति ${c.u1}: A = ${F(ra)}, B = ${F(rb)} इकाई; दोबारा काम ${F(rc)} इकाई घटाता है।`, `ਪ੍ਰਤੀ ${c.u1}: A = ${F(ra)}, B = ${F(rb)} ਇਕਾਈਆਂ; ਦੁਬਾਰਾ ਕੰਮ ${F(rc)} ਇਕਾਈਆਂ ਘਟਾਉਂਦਾ ਹੈ।`),
+        phaseLine(c.t, c, { who: "A + B", rate: add(ra, rb), days: d }),
+        c.t(`Work left = ${F(L)} − ${F(done)} = ${F(left)} units; net rate now = ${F(ra)} + ${F(rb)} − ${F(rc)} = ${F(net)} units per ${c.u1}.`,
+          `बचा काम = ${F(L)} − ${F(done)} = ${F(left)} इकाई; अब शुद्ध दर = ${F(ra)} + ${F(rb)} − ${F(rc)} = ${F(net)} इकाई प्रति ${c.u1}।`,
+          `ਬਾਕੀ ਕੰਮ = ${F(L)} − ${F(done)} = ${F(left)} ਇਕਾਈਆਂ; ਹੁਣ ਸ਼ੁੱਧ ਦਰ = ${F(ra)} + ${F(rb)} − ${F(rc)} = ${F(net)} ਇਕਾਈਆਂ ਪ੍ਰਤੀ ${c.u1}।`),
+        c.t(`Remaining time = ${F(left)} ÷ ${F(net)} = ${F(more)}. Total = ${F(d)} + ${F(more)} = ${c.dur(add(d, more))}.`,
+          `बाकी समय = ${F(left)} ÷ ${F(net)} = ${F(more)}। कुल = ${F(d)} + ${F(more)} = ${c.dur(add(d, more))}।`,
+          `ਬਾਕੀ ਸਮਾਂ = ${F(left)} ÷ ${F(net)} = ${F(more)}। ਕੁੱਲ = ${F(d)} + ${F(more)} = ${c.dur(add(d, more))}।`),
+      ],
+    };
+  },
+
+  findEventTimeAtSpecifiedCompletionFraction: (p, c) => {
+    const tA = parse(p.timeA), f = parse(p.targetFraction), T = mul(f, tA);
+    return {
+      answer: c.dur(T),
+      lines: [
+        c.t(`A finishes the whole work in ${c.dur(tA)}, so ${F(f)} of it takes ${F(f)} of that time.`, `A पूरा काम ${c.durO(tA)} में करता है, इसलिए उसका ${F(f)} भाग उस समय का ${F(f)} भाग लेगा।`, `A ਪੂਰਾ ਕੰਮ ${c.durO(tA)} ਵਿੱਚ ਕਰਦਾ ਹੈ, ਇਸ ਲਈ ਉਸਦਾ ${F(f)} ਹਿੱਸਾ ਉਸ ਸਮੇਂ ਦਾ ${F(f)} ਹਿੱਸਾ ਲਵੇਗਾ।`),
+        c.t(`Time = ${F(f)} × ${F(tA)} = ${c.dur(T)}.`, `समय = ${F(f)} × ${F(tA)} = ${c.dur(T)}।`, `ਸਮਾਂ = ${F(f)} × ${F(tA)} = ${c.dur(T)}।`),
+      ],
+    };
+  },
+
+  findRequiredRemainingRateForDeadline: (p, c) => {
+    const tA = parse(p.timeA), d = parse(p.durationA), D = parse(p.deadline);
+    const L = tA, left = sub(L, d), avail = sub(D, d);
+    if (avail.n <= 0) return null;
+    const perDay = div(left, avail), frac = div(perDay, L);
+    return {
+      answer: F(frac),
+      lines: [
+        c.t(`Let the total work = ${F(L)} units, so A does 1 unit per ${c.u1}. After ${c.dur(d)}, ${F(L)} − ${F(d)} = ${F(left)} units are left.`,
+          `कुल काम = ${F(L)} इकाई मानें, तो A प्रति ${c.u1} 1 इकाई करता है। ${c.dur(d)} बाद ${F(L)} − ${F(d)} = ${F(left)} इकाई बचती हैं।`,
+          `ਕੁੱਲ ਕੰਮ = ${F(L)} ਇਕਾਈਆਂ ਮੰਨੋ, ਤਾਂ A ਪ੍ਰਤੀ ${c.u1} 1 ਇਕਾਈ ਕਰਦਾ ਹੈ। ${c.dur(d)} ਬਾਅਦ ${F(L)} − ${F(d)} = ${F(left)} ਇਕਾਈਆਂ ਬਚਦੀਆਂ ਹਨ।`),
+        c.t(`Time available = ${F(D)} − ${F(d)} = ${c.dur(avail)}, so ${F(left)} ÷ ${F(avail)} = ${F(perDay)} units per ${c.u1} = ${F(perDay)}/${F(L)} = ${F(frac)} of the work per ${c.u1}.`,
+          `उपलब्ध समय = ${F(D)} − ${F(d)} = ${c.dur(avail)}, इसलिए ${F(left)} ÷ ${F(avail)} = ${F(perDay)} इकाई प्रति ${c.u1} = ${F(perDay)}/${F(L)} = काम का ${F(frac)} भाग प्रति ${c.u1}।`,
+          `ਉਪਲਬਧ ਸਮਾਂ = ${F(D)} − ${F(d)} = ${c.dur(avail)}, ਇਸ ਲਈ ${F(left)} ÷ ${F(avail)} = ${F(perDay)} ਇਕਾਈਆਂ ਪ੍ਰਤੀ ${c.u1} = ${F(perDay)}/${F(L)} = ਕੰਮ ਦਾ ${F(frac)} ਹਿੱਸਾ ਪ੍ਰਤੀ ${c.u1}।`),
+      ],
+    };
+  },
+
+  findWorkerCountAddedAfterPartialProgress: (p, c) => workerChange(p, c, "added"),
+  findWorkerCountRemovedAfterPartialProgress: (p, c) => workerChange(p, c, "removed"),
+
+  findDelayAfterWorkerLeaves: (p, c) => {
+    const tA = parse(p.timeA), tB = parse(p.timeB), d = parse(p.durationA);
+    const L = lcmFr([tA, tB]), ra = div(L, tA), rb = div(L, tB), both = div(L, add(ra, rb));
+    const left = sub(L, mul(add(ra, rb), d));
+    if (left.n <= 0) return null;
+    const staged2 = add(d, div(left, ra)), gap = sub(staged2, both);
+    return {
+      answer: c.dur(gap),
+      lines: [
+        totalLine(c.t, [tA, tB], L),
+        perLine(c.t, c.u1, ["A", "B"], [tA, tB], L),
+        c.t(`Together throughout: ${F(L)} ÷ ${F(add(ra, rb))} = ${c.dur(both)}.`, `पूरे समय साथ: ${F(L)} ÷ ${F(add(ra, rb))} = ${c.dur(both)}।`, `ਪੂਰਾ ਸਮਾਂ ਇਕੱਠੇ: ${F(L)} ÷ ${F(add(ra, rb))} = ${c.dur(both)}।`),
+        c.t(`Actual: ${F(d)} together does ${F(add(ra, rb))} × ${F(d)} = ${F(mul(add(ra, rb), d))} units; A does the remaining ${F(left)} in ${F(left)} ÷ ${F(ra)} = ${F(div(left, ra))}; total ${c.dur(staged2)}.`,
+          `वास्तव में: ${F(d)} साथ में ${F(add(ra, rb))} × ${F(d)} = ${F(mul(add(ra, rb), d))} इकाई; बाकी ${F(left)} इकाई A ${F(left)} ÷ ${F(ra)} = ${F(div(left, ra))} में करता है; कुल ${c.dur(staged2)}।`,
+          `ਅਸਲ ਵਿੱਚ: ${F(d)} ਇਕੱਠੇ ${F(add(ra, rb))} × ${F(d)} = ${F(mul(add(ra, rb), d))} ਇਕਾਈਆਂ; ਬਾਕੀ ${F(left)} ਇਕਾਈਆਂ A ${F(left)} ÷ ${F(ra)} = ${F(div(left, ra))} ਵਿੱਚ ਕਰਦਾ ਹੈ; ਕੁੱਲ ${c.dur(staged2)}।`),
+        c.t(`Delay = ${F(staged2)} − ${F(both)} = ${c.dur(gap)}.`, `देरी = ${F(staged2)} − ${F(both)} = ${c.dur(gap)}।`, `ਦੇਰੀ = ${F(staged2)} − ${F(both)} = ${c.dur(gap)}।`),
+      ],
+    };
+  },
+
+  findEarlyCompletionAfterWorkerJoins: (p, c) => {
+    const tA = parse(p.timeA), tB = parse(p.timeB), d = parse(p.durationA);
+    const L = lcmFr([tA, tB]), ra = div(L, tA), rb = div(L, tB), left = sub(L, mul(ra, d));
+    if (left.n <= 0) return null;
+    const actual = add(d, div(left, add(ra, rb))), saved = sub(tA, actual);
+    return {
+      answer: c.dur(saved),
+      lines: [
+        totalLine(c.t, [tA, tB], L),
+        perLine(c.t, c.u1, ["A", "B"], [tA, tB], L),
+        c.t(`A alone throughout would take ${c.dur(tA)}.`, `A अकेले पूरे समय में ${c.dur(tA)} लेता।`, `A ਇਕੱਲਾ ਪੂਰੇ ਸਮੇਂ ਵਿੱਚ ${c.dur(tA)} ਲੈਂਦਾ।`),
+        c.t(`Actual: A does ${F(ra)} × ${F(d)} = ${F(mul(ra, d))} units, then A + B do the remaining ${F(left)} in ${F(left)} ÷ ${F(add(ra, rb))} = ${F(div(left, add(ra, rb)))}; total ${c.dur(actual)}.`,
+          `वास्तव में: A ${F(ra)} × ${F(d)} = ${F(mul(ra, d))} इकाई करता है, फिर A + B बाकी ${F(left)} इकाई ${F(left)} ÷ ${F(add(ra, rb))} = ${F(div(left, add(ra, rb)))} में करते हैं; कुल ${c.dur(actual)}।`,
+          `ਅਸਲ ਵਿੱਚ: A ${F(ra)} × ${F(d)} = ${F(mul(ra, d))} ਇਕਾਈਆਂ ਕਰਦਾ ਹੈ, ਫਿਰ A + B ਬਾਕੀ ${F(left)} ਇਕਾਈਆਂ ${F(left)} ÷ ${F(add(ra, rb))} = ${F(div(left, add(ra, rb)))} ਵਿੱਚ ਕਰਦੇ ਹਨ; ਕੁੱਲ ${c.dur(actual)}।`),
+        c.t(`Time saved = ${F(tA)} − ${F(actual)} = ${c.dur(saved)}.`, `बचा समय = ${F(tA)} − ${F(actual)} = ${c.dur(saved)}।`, `ਬਚਿਆ ਸਮਾਂ = ${F(tA)} − ${F(actual)} = ${c.dur(saved)}।`),
+      ],
+    };
+  },
+};
+
+/** n identical workers, each finishing alone in P days: workers added / removed to meet a deadline */
+function workerChange(p: Record<string, unknown>, c: Ctx, kind: "added" | "removed"): TmwStepResult | null {
+  const P = parse(p.perWorkerTime), n0 = parse(p.initialWorkerCount), d = parse(p.durationA), D = parse(p.deadline);
+  const done = mul(n0, d), left = sub(P, done), avail = sub(D, d);
+  if (left.n <= 0 || avail.n <= 0) return null;
+  const need = div(left, avail), change = kind === "added" ? sub(need, n0) : sub(n0, need);
+  if (change.n <= 0) return null;
+  return {
+    answer: F(change),
+    lines: [
+      c.t(`Let one worker's work per ${c.u1} = 1 unit. The whole work = ${F(P)} units.`, `एक व्यक्ति का प्रति ${c.u1} काम = 1 इकाई मानें। पूरा काम = ${F(P)} इकाई।`, `ਇੱਕ ਵਿਅਕਤੀ ਦਾ ਪ੍ਰਤੀ ${c.u1} ਕੰਮ = 1 ਇਕਾਈ ਮੰਨੋ। ਪੂਰਾ ਕੰਮ = ${F(P)} ਇਕਾਈਆਂ।`),
+      c.t(`${F(n0)} workers in ${c.dur(d)}: ${F(n0)} × ${F(d)} = ${F(done)} units; left = ${F(P)} − ${F(done)} = ${F(left)} units.`,
+        `${F(n0)} व्यक्ति ${c.durO(d)} में: ${F(n0)} × ${F(d)} = ${F(done)} इकाई; बचा = ${F(P)} − ${F(done)} = ${F(left)} इकाई।`,
+        `${F(n0)} ਵਿਅਕਤੀ ${c.durO(d)} ਵਿੱਚ: ${F(n0)} × ${F(d)} = ${F(done)} ਇਕਾਈਆਂ; ਬਾਕੀ = ${F(P)} − ${F(done)} = ${F(left)} ਇਕਾਈਆਂ।`),
+      c.t(`Time left = ${F(D)} − ${F(d)} = ${F(avail)}, so workers needed = ${F(left)} ÷ ${F(avail)} = ${F(need)}.`,
+        `बचा समय = ${F(D)} − ${F(d)} = ${F(avail)}, इसलिए आवश्यक व्यक्ति = ${F(left)} ÷ ${F(avail)} = ${F(need)}।`,
+        `ਬਾਕੀ ਸਮਾਂ = ${F(D)} − ${F(d)} = ${F(avail)}, ਇਸ ਲਈ ਲੋੜੀਂਦੇ ਵਿਅਕਤੀ = ${F(left)} ÷ ${F(avail)} = ${F(need)}।`),
+      kind === "added"
+        ? c.t(`Workers to add = ${F(need)} − ${F(n0)} = ${F(change)}.`, `जोड़ने होंगे = ${F(need)} − ${F(n0)} = ${F(change)}।`, `ਜੋੜਨੇ ਪੈਣਗੇ = ${F(need)} − ${F(n0)} = ${F(change)}।`)
+        : c.t(`Workers who left = ${F(n0)} − ${F(need)} = ${F(change)}.`, `गए व्यक्ति = ${F(n0)} − ${F(need)} = ${F(change)}।`, `ਗਏ ਵਿਅਕਤੀ = ${F(n0)} − ${F(need)} = ${F(change)}।`),
+    ],
+  };
+}
+
+const ALL_BUILDERS: Record<string, Builder> = { ...BUILDERS, ...CP002_BUILDERS, ...CP003_BUILDERS, ...CP004_BUILDERS };
 
 export const TMW_STEP_EXPLANATION_SOLVE_MODES: readonly string[] = Object.freeze(Object.keys(ALL_BUILDERS));
 
