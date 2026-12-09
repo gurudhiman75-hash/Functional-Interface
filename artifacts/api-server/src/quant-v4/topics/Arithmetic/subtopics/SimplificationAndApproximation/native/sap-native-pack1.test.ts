@@ -15,7 +15,7 @@ import assert from "node:assert/strict";
 import { SAP_QUESTION_STUDIO_QLS, runSapQuestionStudioPipeline } from "../question-studio-adapter";
 import { localizeSapQuestionPackage } from "../localization/runtime";
 import { buildSapNativeExplanationV1, buildSapNativeStemV1 } from "./sap-native-layer-v1";
-import { eq, parseExpression, valueOf } from "./sap-exact-stepper-v1";
+import { eq, parseExpression, parseRationalText, valueOf } from "./sap-exact-stepper-v1";
 
 const CP009_NATIVE = [147, 148, 149, 152, 153, 154, 155, 156, 159, 161, 162, 163, 164];
 const CP011_NATIVE = [186, 187, 188, 189, 190, 191, 193, 196, 197, 207, 208, 210, 211];
@@ -66,6 +66,23 @@ for (const descriptor of SAP_QUESTION_STUDIO_QLS) {
         const last = enLines[enLines.length - 1] ?? "";
         if (!last.includes(String(en.answer))) failures.push(`${tag}: final line lacks the answer`);
       }
+    }
+
+    // pack 4: CP-005 distractors come from misconceptions, not answer ± 1 / negatives
+    if (n >= 72 && n <= 89 && n !== 85) {
+      const ans = parseRationalText(String(en.answer));
+      const vals = en.options.map((o: string) => parseRationalText(String(o)));
+      if (new Set(en.options).size !== en.options.length) failures.push(`${tag}: duplicate options`);
+      let pattern = 0;
+      vals.forEach((v: any, i: number) => {
+        if (i === en.correctIndex || !v || !ans) return;
+        if (eq(v, ans)) failures.push(`${tag}: a wrong option equals the answer`);
+        if (v.numerator <= 0n) pattern += 1;
+        const d = v.numerator * ans.denominator - ans.numerator * v.denominator;
+        const dd = v.denominator * ans.denominator;
+        if (d === dd || d === -dd) pattern += 1;
+      });
+      if (pattern > 1) failures.push(`${tag}: ${pattern} pattern-only distractors (answer ± 1 or negative)`);
     }
 
     if (n === 15) {

@@ -36,6 +36,7 @@ import {
   repairSapRepeatedWorking,
   sanitizeSapFloatPackage,
 } from "./native/sap-native-layer-v1";
+import { applySapDistractorsV1 } from "./native/sap-distractors-v1";
 
 export const SAP_QUESTION_STUDIO_PACKAGE_ID = "SAP" as const;
 export const SAP_QUESTION_STUDIO_LANGUAGES = ["en"] as const;
@@ -296,7 +297,8 @@ function normalizePackage(
   const rawAnswer = text(pkg.canonicalAnswer, text(pkg.answer, rawOptionValues[correctIndex] ?? ""));
   // Exam-readiness pack 1: strip floating-point noise and repair repeated worked-solution lines.
   const cleaned = sanitizeSapFloatPackage(text(pkg.stem), rawOptionValues, rawAnswer);
-  const options = cleaned.options;
+  // Exam-readiness pack 4: misconception distractors for CP-005 (answer keeps its position).
+  const options = applySapDistractorsV1(descriptor.qlId, cleaned.stem, cleaned.options, correctIndex, cleaned.answer);
   const answer = cleaned.answer;
   const stem = repairSapRepeatedWorking(descriptor.qlId, cleaned.stem, answer);
 
