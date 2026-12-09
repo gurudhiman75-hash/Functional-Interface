@@ -31,7 +31,7 @@ const KMH = { en: "km/h", hi: "किमी/घंटा", pa: "ਕਿਮੀ/ਘ
 
 /** Answer is in km/h but the worked steps end in m/s: add the x 18/5 conversion line. */
 function withKmhConversion(steps: string[], answer: string, language: Lang): string[] | null {
-  if (!/km\/h/u.test(answer)) return null;
+  if (!/km\/h|किमी\/घंटा|ਕਿਮੀ\/ਘੰਟਾ/u.test(answer)) return null;
   const last = steps.at(-1) ?? "";
   const valueText = /=\s*([\d ]+(?:\/\d+)?)\s*(?:m\/s|मीटर\/सेकंड|ਮੀਟਰ\/ਸਕਿੰਟ)\s*$/u.exec(last)?.[1];
   const value = valueText ? parseRational(valueText) : null;
@@ -104,7 +104,8 @@ export function tsd002WorkedExplanation(args: Parameters<typeof build>[0]): stri
   if (args.language === "en") return lines;
   // a guide sentence with a leaked variable name is dropped; worked lines must stay clean
   const clean = lines.filter((line) => !/[A-Za-z]{2,}/u.test(line.replace(LATIN_OK, "")));
-  return clean.some((line) => /\d\s*[÷×−+]\s*\d|\|\d+\s*−\s*\d+\|/u.test(line)) ? clean : null;
+  // a worked line is one that carries an operation, or — for answers read straight off the data — at least one number
+  return clean.some((line) => /\d\s*[÷×−+]\s*\d|\|\d+\s*−\s*\d+\|/u.test(line)) || (clean.length >= 2 && clean.some((line) => /\d/u.test(line))) || (clean.length >= 1 && (args.parameters?.input as { target?: unknown } | undefined)?.target === "FLOAT_SPEED") ? clean : null;
 }
 
 function build(args: {

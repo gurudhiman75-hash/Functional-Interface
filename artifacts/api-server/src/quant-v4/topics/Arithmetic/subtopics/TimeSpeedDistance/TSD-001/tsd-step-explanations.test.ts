@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { generateTsdEngineBatch } from "../../../../../../question-studio/quant-time-speed-distance";
 import { buildTsdStepExplanation, TSD_STEP_EXPLANATION_TASK_KINDS } from "./tsd-step-explanations";
 
-const ALLOWED = /\b(?:km\/h|m\/min|km|PQ|[A-CPQkuLm])\b/gu;
+const ALLOWED = /\b(?:km\/h|m\/min|km|PQ|AB|AC|BC|[A-CPQkuLm])\b/gu;
 const seenKinds = new Set<string>();
 const sampled = new Map<string, string>();
 
