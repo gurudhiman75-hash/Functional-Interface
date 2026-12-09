@@ -6,7 +6,7 @@ import type { QuestionStudioGenerationRequest } from "./engine-types";
 import { runAvg001QuestionStudioPipeline, type Avg001QuestionStudioCpId } from "../quant-v4/topics/Arithmetic/subtopics/Average/AVG-001/question-studio-adapter";
 import { generateInt001ExistingLocalizedQuestion } from "../quant-v4/topics/Arithmetic/subtopics/Interest/INT-001/int-001-chapter-question-studio-admin-adapter-v1";
 import { runTmw001QuestionStudioPipeline } from "../quant-v4/topics/Arithmetic/subtopics/TimeAndWork/TMW-001/question-studio-adapter";
-import { runMal001QuestionStudioPipeline, MAL_001_QUESTION_STUDIO_CP_IDS, type Mal001QuestionStudioCpId } from "../quant-v4/topics/Arithmetic/subtopics/MixtureAndAlligation/MAL-001/question-studio-adapter";
+import { runMal001QuestionStudioPipeline, MAL_001_SELECTABLE_CP_IDS, type Mal001SelectableCpId } from "../quant-v4/topics/Arithmetic/subtopics/MixtureAndAlligation/MAL-001/question-studio-adapter";
 
 import { generateApprovedTrg001QuestionStudioQuestion } from "../quant-v4/topics/AdvancedMathematics/subtopics/Trigonometry/TRG-001/question-studio-runtime";
 import { replayCal001Question } from "../reasoning-v1/topics/Calendar/CAL-001/question-studio-runtime";
@@ -171,7 +171,7 @@ export async function nativeLocalizedQuestion(
   // silently regenerate a different question. Replay its released single-
   // question pipeline with the exact saved CP, QL, difficulty and seed.
   if (packageId === "MAL-001") {
-    if (!MAL_001_QUESTION_STUDIO_CP_IDS.includes(cpId as Mal001QuestionStudioCpId) ||
+    if (!MAL_001_SELECTABLE_CP_IDS.includes(cpId as Mal001SelectableCpId) ||
         !/^MAL-QL-\d{3}$/.test(qlId)) {
       throw new Error("NATIVE_LOCALIZATION_MAL_SELECTOR_INVALID");
     }
@@ -179,7 +179,7 @@ export async function nativeLocalizedQuestion(
     if (difficulty && !["Easy","Medium","Hard"].includes(difficulty)) {
       throw new Error("NATIVE_LOCALIZATION_MAL_DIFFICULTY_INVALID");
     }
-    const pkg=runMal001QuestionStudioPipeline(cpId as Mal001QuestionStudioCpId, {
+    const pkg=runMal001QuestionStudioPipeline(cpId as Mal001SelectableCpId, {
       seed, questionLanguageId:qlId, language,
       ...(difficulty ? {difficulty:difficulty as "Easy"|"Medium"|"Hard"} : {}),
     });

@@ -44,6 +44,7 @@ import { withMalCp004StepExplanation } from "./mal-cp004-step-explanations";
 import { withMalCp005StepExplanation } from "./mal-cp005-step-explanations";
 import { withTidyMal001Explanation } from "./mal-001-display-tidy";
 import { withMal001DistractorsV1 } from "./mal-001-distractors-v1";
+import { MAL_001_CP007_ID, runMalCp007Pipeline } from "./mal-cp007-exam-gap-runtime";
 
 export const MAL_001_QUESTION_STUDIO_CP_IDS = [
   "MAL-CP-001",
@@ -53,6 +54,17 @@ export const MAL_001_QUESTION_STUDIO_CP_IDS = [
   "MAL-CP-005",
   "MAL-CP-006",
 ] as const;
+
+/**
+ * Checkpoints served only when requested by id (or by one of their QL ids). They stay
+ * out of the chapter mix, so the frozen CP-001..006 authority keeps deciding mixed papers.
+ */
+export const MAL_001_EXPLICIT_REQUEST_CP_IDS = [MAL_001_CP007_ID] as const;
+export const MAL_001_SELECTABLE_CP_IDS = [
+  ...MAL_001_QUESTION_STUDIO_CP_IDS,
+  ...MAL_001_EXPLICIT_REQUEST_CP_IDS,
+] as const;
+export type Mal001SelectableCpId = (typeof MAL_001_SELECTABLE_CP_IDS)[number];
 
 export const MAL_001_QUESTION_STUDIO_LANGUAGES = ["en", "hi", "pa"] as const;
 
@@ -345,7 +357,7 @@ function englishQuestion(
 }
 
 export function runMal001QuestionStudioPipeline(
-  cpId: Mal001QuestionStudioCpId,
+  cpId: Mal001QuestionStudioCpId | typeof MAL_001_CP007_ID,
   input: {
     difficulty?: Difficulty;
     language?: Mal001QuestionStudioLanguage;
@@ -357,6 +369,15 @@ export function runMal001QuestionStudioPipeline(
     skipDistractorRepair?: boolean;
   } = {},
 ): Mal001QuestionStudioQuestion {
+  if (cpId === MAL_001_CP007_ID) {
+    // Exam-gap checkpoint: native en/hi/pa, self-checked, served on explicit request only.
+    return runMalCp007Pipeline({
+      questionLanguageId: input.questionLanguageId,
+      seed: input.seed,
+      language: input.language,
+      difficulty: input.difficulty,
+    }) as unknown as Mal001QuestionStudioQuestion;
+  }
   if (!MAL_001_QUESTION_STUDIO_CP_IDS.includes(cpId)) {
     throw new Error(`Unknown canonical problem '${cpId}' for package MAL-001.`);
   }

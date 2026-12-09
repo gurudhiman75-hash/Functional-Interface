@@ -1,9 +1,10 @@
 import {
   MAL_001_QUESTION_STUDIO_CP_IDS,
   MAL_001_QUESTION_STUDIO_LANGUAGES,
+  MAL_001_SELECTABLE_CP_IDS,
+  type Mal001SelectableCpId,
   listMal001QuestionStudioCpIdsForDifficulty,
   runMal001QuestionStudioPipeline,
-  type Mal001QuestionStudioCpId,
   type Mal001QuestionStudioLanguage,
 } from "./question-studio-adapter";
 
@@ -81,7 +82,7 @@ function seededHash(value: string): number {
   return hash >>> 0;
 }
 
-function inferCpFromQl(value: unknown): Mal001QuestionStudioCpId | undefined {
+function inferCpFromQl(value: unknown): Mal001SelectableCpId | undefined {
   const match = /^MAL-QL-(\d{3})$/u.exec(String(value ?? ""));
   if (!match) return undefined;
   const number = Number(match[1]);
@@ -91,6 +92,7 @@ function inferCpFromQl(value: unknown): Mal001QuestionStudioCpId | undefined {
   if (number >= 38 && number <= 47) return "MAL-CP-004";
   if (number >= 48 && number <= 60) return "MAL-CP-005";
   if (number >= 61 && number <= 67) return "MAL-CP-006";
+  if (number >= 68 && number <= 85) return "MAL-CP-007";
   return undefined;
 }
 
@@ -130,10 +132,11 @@ export function listMal001StandardQuestionStudioPackages() {
       name: `${MAL_PACKAGE_DEFINITION.packageId} ${MAL_PACKAGE_DEFINITION.label}`,
       label: MAL_PACKAGE_DEFINITION.label,
       generationDomain: "quant-v4",
-      cpIds: [...MAL_PACKAGE_DEFINITION.cpIds],
-      canonicalProblems: MAL_PACKAGE_DEFINITION.cpIds.map((cpId) => ({
+      // MAL-CP-007 (exam-gap types) is selectable but never part of the chapter mix.
+      cpIds: [...MAL_001_SELECTABLE_CP_IDS],
+      canonicalProblems: MAL_001_SELECTABLE_CP_IDS.map((cpId) => ({
         id: cpId,
-        label: cpId,
+        label: cpId === "MAL-CP-007" ? "MAL-CP-007 · exam-gap types (on request)" : cpId,
       })),
       supportedDifficulties: ["easy", "medium", "hard"],
       supportedLanguages: [...MAL_PACKAGE_DEFINITION.supportedLanguages],
@@ -335,9 +338,7 @@ export async function generateMal001StandardQuestionStudioBatch(
   const explicitCp = explicitCpRaw || undefined;
   if (
     explicitCp &&
-    !MAL_001_QUESTION_STUDIO_CP_IDS.includes(
-      explicitCp as Mal001QuestionStudioCpId,
-    )
+    !MAL_001_SELECTABLE_CP_IDS.includes(explicitCp as Mal001SelectableCpId)
   ) {
     throw new Error(
       `Unknown canonical problem '${explicitCp}' for package MAL-001.`,
@@ -351,9 +352,9 @@ export async function generateMal001StandardQuestionStudioBatch(
     );
   }
   const fixedCp = (explicitCp ?? inferredCp) as
-    | Mal001QuestionStudioCpId
+    | Mal001SelectableCpId
     | undefined;
-  const eligibleCpIds = fixedCp
+  const eligibleCpIds: Mal001SelectableCpId[] = fixedCp
     ? [fixedCp]
     : [...listMal001QuestionStudioCpIdsForDifficulty(difficulty)];
   if (eligibleCpIds.length === 0) {

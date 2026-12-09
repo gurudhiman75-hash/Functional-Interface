@@ -80,7 +80,7 @@ jobs:
 
       - name: Bundle step explanation and display tidy tests
         run: |
-          for t in mal-cp001-step-explanations mal-cp004-step-explanations mal-cp005-step-explanations mal-001-display-tidy mal-001-distractors-v1; do
+          for t in mal-cp001-step-explanations mal-cp004-step-explanations mal-cp005-step-explanations mal-001-display-tidy mal-001-distractors-v1 mal-cp007-exam-gap; do
             pnpm --dir artifacts/api-server exec esbuild \
               "src/quant-v4/topics/Arithmetic/subtopics/MixtureAndAlligation/MAL-001/$t.test.ts" \
               --bundle --platform=node --format=esm --packages=external \
@@ -91,7 +91,7 @@ jobs:
         working-directory: artifacts/api-server
         run: |
           set -o pipefail
-          for t in mal-cp001-step-explanations mal-cp004-step-explanations mal-cp005-step-explanations mal-001-display-tidy mal-001-distractors-v1; do
+          for t in mal-cp001-step-explanations mal-cp004-step-explanations mal-cp005-step-explanations mal-001-display-tidy mal-001-distractors-v1 mal-cp007-exam-gap; do
             node "dist/audits/$t.test.mjs" 2>&1 | tee -a ../../mal-step-explanations.log
           done
 
