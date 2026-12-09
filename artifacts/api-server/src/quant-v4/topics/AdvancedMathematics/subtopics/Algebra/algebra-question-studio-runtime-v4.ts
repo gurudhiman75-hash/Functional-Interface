@@ -607,8 +607,27 @@ function misconceptionIdFor(answer: any, correct: string, wrong: string, languag
   return "ALGEBRAIC_OPERATOR_OR_SIGN_ERROR";
 }
 
+// Two products of the same bracket factors in a different order are the same
+// option ("(3x + 14)(3x - 14)" = "(3x - 14)(3x + 14)"), so compare a key with
+// the factors sorted.
+export function algebraOptionEquivalenceKey(text: string): string {
+  const trimmed = String(text).trim();
+  const factors = trimmed.match(/\([^()]+\)/g);
+  if (factors && factors.join("") === trimmed && factors.length > 1) return [...factors].sort().join("");
+  return trimmed;
+}
+
 function uniqueWrongOptions(values: readonly string[], correct: string): string[] {
-  return [...new Set(values.map((value) => String(value).trim()).filter((value) => value && value !== correct))];
+  const seen = new Set<string>([algebraOptionEquivalenceKey(correct)]);
+  const out: string[] = [];
+  for (const raw of values) {
+    const value = String(raw).trim();
+    const key = algebraOptionEquivalenceKey(value);
+    if (!value || seen.has(key)) continue;
+    seen.add(key);
+    out.push(value);
+  }
+  return out;
 }
 
 function selectSeededWindow(values: readonly string[], seed: string, count: number): string[] {

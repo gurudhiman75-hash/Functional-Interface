@@ -10,6 +10,8 @@
 // Every rebuilt explanation re-derives the answer and falls back to the
 // source text when it does not reproduce the frozen answer.
 
+import { buildNativeAlgebraExplanation } from "./algebra-native-explanations-v1";
+
 export type AlgebraDeliveryLanguage = "en" | "hi" | "pa";
 
 export const ALGEBRA_DELIVERY_CORRECTIONS_V1_AUTHORITY =
@@ -199,6 +201,19 @@ export function correctAlgebraDelivery(input: {
   const { prototypeId, language } = input;
   let steps = [...input.steps];
   let rebuilt = false;
+  let stemText = input.stem;
+  const native = buildNativeAlgebraExplanation({
+    prototypeId,
+    language,
+    stem: input.stem,
+    canonicalAnswer: input.canonicalAnswer,
+    renderedAnswer: String((input.canonicalAnswer as any)?.text ?? ""),
+  });
+  if (native) {
+    steps = native.steps;
+    if (native.stem) stemText = native.stem;
+    rebuilt = true;
+  }
   if (prototypeId === "ALG-CP010-CAND-012") {
     const native = cubicVietaSteps(input.stem, steps, input.canonicalAnswer, language);
     if (native) {
@@ -210,6 +225,6 @@ export function correctAlgebraDelivery(input: {
   steps = steps.map(dedupeConclusion);
   if (language === "en") steps = steps.map(tidyEnglish);
   else steps = steps.map((step) => indicSentenceStops(step, language));
-  const stem = indicSentenceStops(input.stem, language);
+  const stem = indicSentenceStops(stemText, language);
   return { stem, steps, rebuilt };
 }
