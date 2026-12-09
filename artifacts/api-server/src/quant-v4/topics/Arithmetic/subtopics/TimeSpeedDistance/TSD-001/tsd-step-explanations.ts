@@ -615,6 +615,131 @@ BUILDERS.findThreeRunnerFirstCommonMeeting = (x, l, t) => {
   };
 };
 
+/* ---- CP-005 shuttle: meeting points, route length from meeting gaps, rest time, pass-then-catch ---- */
+const nthMeetingPoint = (fixedN: number | null): Builder => (x, l, t) => {
+  const c = shuttleTimes(x);
+  const n = fixedN ?? Number(x.nthMeeting ?? 2);
+  const tn = mul(fr(2 * n - 1), c.first);
+  const dA = mul(c.a, tn), cycle = mul(fr(2), c.D);
+  const k = floorFr(div(dA, cycle)), r = sub(dA, mul(fr(k), cycle));
+  const fromP = val(r) <= val(c.D) ? r : sub(cycle, r);
+  const folded = val(r) <= val(c.D);
+  return {
+    answer: `${dec(fromP)} km`,
+    lines: [
+      t(`Together they cover the route once before the first meeting and then twice more before each later head-on meeting, so meeting number ${n} happens at (2 × ${n} − 1) × ${hours(c.first, "en")} = ${hours(tn, "en")}.`,
+        `पहली मुलाकात से पहले दोनों मिलकर रास्ता एक बार और उसके बाद हर अगली आमने-सामने की मुलाकात से पहले दो बार तय करते हैं, इसलिए ${n}वीं मुलाकात (2 × ${n} − 1) × ${hours(c.first, "hi")} = ${hours(tn, "hi")} पर होती है।`,
+        `ਪਹਿਲੀ ਮੁਲਾਕਾਤ ਤੋਂ ਪਹਿਲਾਂ ਦੋਵੇਂ ਮਿਲ ਕੇ ਰਸਤਾ ਇੱਕ ਵਾਰ ਅਤੇ ਉਸ ਤੋਂ ਬਾਅਦ ਹਰ ਅਗਲੀ ਆਮ੍ਹੋ-ਸਾਹਮਣੇ ਦੀ ਮੁਲਾਕਾਤ ਤੋਂ ਪਹਿਲਾਂ ਦੋ ਵਾਰ ਤੈਅ ਕਰਦੇ ਹਨ, ਇਸ ਲਈ ${n}ਵੀਂ ਮੁਲਾਕਾਤ (2 × ${n} − 1) × ${hours(c.first, "pa")} = ${hours(tn, "pa")} ਉੱਤੇ ਹੁੰਦੀ ਹੈ।`),
+      t(`In that time A covers ${mixed(c.a)} × ${dec(div(tn, fr(1)))} h = ${dec(dA)} km along the line. One trip from P to Q and back is 2 × ${mixed(c.D)} = ${mixed(cycle)} km, so after ${k} full trips ${dec(r)} km remain.`,
+        `इतने समय में A रेखा पर ${mixed(c.a)} × ${dec(tn)} घंटे = ${dec(dA)} km चलता है। P से Q और वापसी की एक पूरी यात्रा 2 × ${mixed(c.D)} = ${mixed(cycle)} km की है, इसलिए ${k} पूरी यात्राओं के बाद ${dec(r)} km बचते हैं।`,
+        `ਇੰਨੇ ਸਮੇਂ ਵਿੱਚ A ਰੇਖਾ ਉੱਤੇ ${mixed(c.a)} × ${dec(tn)} ਘੰਟੇ = ${dec(dA)} km ਚੱਲਦਾ ਹੈ। P ਤੋਂ Q ਅਤੇ ਵਾਪਸੀ ਦੀ ਇੱਕ ਪੂਰੀ ਯਾਤਰਾ 2 × ${mixed(c.D)} = ${mixed(cycle)} km ਦੀ ਹੈ, ਇਸ ਲਈ ${k} ਪੂਰੀਆਂ ਯਾਤਰਾਵਾਂ ਤੋਂ ਬਾਅਦ ${dec(r)} km ਬਚਦੇ ਹਨ।`),
+      folded
+        ? t(`${dec(r)} km is not more than ${mixed(c.D)} km, so A is still on the way from P to Q: the meeting point is ${dec(fromP)} km from P.`,
+            `${dec(r)} km, ${mixed(c.D)} km से अधिक नहीं है, इसलिए A अभी P से Q की ओर जा रहा है: मिलन-बिंदु P से ${dec(fromP)} km दूर है।`,
+            `${dec(r)} km, ${mixed(c.D)} km ਤੋਂ ਵੱਧ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ A ਅਜੇ P ਤੋਂ Q ਵੱਲ ਜਾ ਰਿਹਾ ਹੈ: ਮਿਲਣ-ਬਿੰਦੂ P ਤੋਂ ${dec(fromP)} km ਦੂਰ ਹੈ।`)
+        : t(`${dec(r)} km is more than ${mixed(c.D)} km, so A has already turned at Q and is coming back: the meeting point is ${mixed(cycle)} − ${dec(r)} = ${dec(fromP)} km from P.`,
+            `${dec(r)} km, ${mixed(c.D)} km से अधिक है, इसलिए A Q से लौट चुका है: मिलन-बिंदु P से ${mixed(cycle)} − ${dec(r)} = ${dec(fromP)} km दूर है।`,
+            `${dec(r)} km, ${mixed(c.D)} km ਤੋਂ ਵੱਧ ਹੈ, ਇਸ ਲਈ A Q ਤੋਂ ਮੁੜ ਚੁੱਕਾ ਹੈ: ਮਿਲਣ-ਬਿੰਦੂ P ਤੋਂ ${mixed(cycle)} − ${dec(r)} = ${dec(fromP)} km ਦੂਰ ਹੈ।`),
+    ],
+  };
+};
+BUILDERS.findSecondMeetingPointAfterEndpointTurnaround = nthMeetingPoint(2);
+BUILDERS.findNthMeetingPointOnLine = nthMeetingPoint(null);
+
+BUILDERS.findTimeBetweenFirstAndSecondMeetings = (x, l, t) => {
+  const c = shuttleTimes(x);
+  return {
+    answer: hours(c.gap, l),
+    lines: [...shuttleIntro(c, l, t),
+      t(`Time between the first and second meeting = ${hours(c.gap, "en")}.`, `पहली और दूसरी मुलाकात के बीच का समय = ${hours(c.gap, "hi")}।`, `ਪਹਿਲੀ ਅਤੇ ਦੂਜੀ ਮੁਲਾਕਾਤ ਵਿਚਕਾਰ ਸਮਾਂ = ${hours(c.gap, "pa")}।`)],
+  };
+};
+
+BUILDERS.findDistanceBetweenEndpointsFromRepeatedMeetings = (x, l, t) => {
+  const a = parse(x.speedA), b = parse(x.speedB), t1 = parse(x.observedFirstMeetingTime), t2 = parse(x.observedSecondMeetingTime);
+  const s = add(a, b), gap = sub(t2, t1), D = mul(s, t1);
+  if (!eq(gap, mul(fr(2), t1))) return null;
+  return {
+    answer: `${dec(D)} km`,
+    lines: [
+      t(`Starting from opposite ends, they meet the first time after covering the route once together, and the second time after covering it three times together. So the gap between the first two meetings is 2 × (the time to the first meeting) = ${hours(gap, "en")}.`,
+        `विपरीत सिरों से चलने पर वे पहली बार मिलकर रास्ता एक बार और दूसरी बार तीन बार तय करने पर मिलते हैं। इसलिए पहली दो मुलाकातों के बीच का समय = 2 × (पहली मुलाकात तक का समय) = ${hours(gap, "hi")} है।`,
+        `ਉਲਟ ਸਿਰਿਆਂ ਤੋਂ ਚੱਲਣ ਉੱਤੇ ਉਹ ਪਹਿਲੀ ਵਾਰ ਮਿਲ ਕੇ ਰਸਤਾ ਇੱਕ ਵਾਰ ਅਤੇ ਦੂਜੀ ਵਾਰ ਤਿੰਨ ਵਾਰ ਤੈਅ ਕਰਨ ਉੱਤੇ ਮਿਲਦੇ ਹਨ। ਇਸ ਲਈ ਪਹਿਲੀਆਂ ਦੋ ਮੁਲਾਕਾਤਾਂ ਵਿਚਕਾਰ ਸਮਾਂ = 2 × (ਪਹਿਲੀ ਮੁਲਾਕਾਤ ਤੱਕ ਦਾ ਸਮਾਂ) = ${hours(gap, "pa")} ਹੈ।`),
+      t(`Time to the first meeting = ${hours(gap, "en")} ÷ 2 = ${hours(t1, "en")}.`, `पहली मुलाकात तक का समय = ${hours(gap, "hi")} ÷ 2 = ${hours(t1, "hi")}।`, `ਪਹਿਲੀ ਮੁਲਾਕਾਤ ਤੱਕ ਦਾ ਸਮਾਂ = ${hours(gap, "pa")} ÷ 2 = ${hours(t1, "pa")}।`),
+      t(`In that time the two together cover the whole route: PQ = (${mixed(a)} + ${mixed(b)}) × ${dec(t1)} = ${mixed(s)} × ${dec(t1)} = ${dec(D)} km.`,
+        `इतने समय में दोनों मिलकर पूरा रास्ता तय करते हैं: PQ = (${mixed(a)} + ${mixed(b)}) × ${dec(t1)} = ${mixed(s)} × ${dec(t1)} = ${dec(D)} km।`,
+        `ਇੰਨੇ ਸਮੇਂ ਵਿੱਚ ਦੋਵੇਂ ਮਿਲ ਕੇ ਪੂਰਾ ਰਸਤਾ ਤੈਅ ਕਰਦੇ ਹਨ: PQ = (${mixed(a)} + ${mixed(b)}) × ${dec(t1)} = ${mixed(s)} × ${dec(t1)} = ${dec(D)} km।`),
+    ],
+  };
+};
+
+const restFromSecondMeeting: Builder = (x, l, t) => {
+  const D = parse(x.routeDistance), a = parse(x.speedA), b = parse(x.speedB), obs = parse(x.observedSecondMeetingTime), given = parse(x.endpointRestA);
+  const s = add(a, b), plain = div(mul(fr(3), D), s);
+  const missed = sub(mul(s, obs), mul(fr(3), D)), rest = div(missed, a);
+  if (!eq(rest, given)) return null;
+  const restMin = mul(rest, fr(60));
+  return {
+    answer: mins(restMin, l),
+    lines: [
+      t(`Without any halt the two would meet for the second time when together they have covered the route three times: 3 × ${mixed(D)} ÷ (${mixed(a)} + ${mixed(b)}) = ${hours(plain, "en")}.`,
+        `बिना किसी ठहराव के दूसरी मुलाकात तब होती जब दोनों मिलकर रास्ता तीन बार तय कर लेते: 3 × ${mixed(D)} ÷ (${mixed(a)} + ${mixed(b)}) = ${hours(plain, "hi")}।`,
+        `ਬਿਨਾਂ ਕਿਸੇ ਠਹਿਰਾਅ ਦੇ ਦੂਜੀ ਮੁਲਾਕਾਤ ਉਦੋਂ ਹੁੰਦੀ ਜਦੋਂ ਦੋਵੇਂ ਮਿਲ ਕੇ ਰਸਤਾ ਤਿੰਨ ਵਾਰ ਤੈਅ ਕਰ ਲੈਂਦੇ: 3 × ${mixed(D)} ÷ (${mixed(a)} + ${mixed(b)}) = ${hours(plain, "pa")}।`),
+      t(`But the meeting happens at ${hours(obs, "en")}. While A stands still for r hours, only B and A's moving time count: A covers ${mixed(a)} × (${dec(obs)} − r) and B covers ${mixed(b)} × ${dec(obs)}, and together they must cover 3 × ${mixed(D)} = ${mixed(mul(fr(3), D))} km.`,
+        `पर मुलाकात ${hours(obs, "hi")} पर होती है। A जितने r घंटे रुकता है, उतने समय वह नहीं चलता: A ${mixed(a)} × (${dec(obs)} − r) और B ${mixed(b)} × ${dec(obs)} दूरी तय करता है, और दोनों मिलकर 3 × ${mixed(D)} = ${mixed(mul(fr(3), D))} km तय करते हैं।`,
+        `ਪਰ ਮੁਲਾਕਾਤ ${hours(obs, "pa")} ਉੱਤੇ ਹੁੰਦੀ ਹੈ। A ਜਿੰਨੇ r ਘੰਟੇ ਰੁਕਦਾ ਹੈ, ਉੱਨੇ ਸਮੇਂ ਉਹ ਨਹੀਂ ਚੱਲਦਾ: A ${mixed(a)} × (${dec(obs)} − r) ਅਤੇ B ${mixed(b)} × ${dec(obs)} ਦੂਰੀ ਤੈਅ ਕਰਦਾ ਹੈ, ਅਤੇ ਦੋਵੇਂ ਮਿਲ ਕੇ 3 × ${mixed(D)} = ${mixed(mul(fr(3), D))} km ਤੈਅ ਕਰਦੇ ਹਨ।`),
+      t(`So ${mixed(s)} × ${dec(obs)} − ${mixed(a)}r = ${mixed(mul(fr(3), D))}, giving ${mixed(a)}r = ${dec(mul(s, obs))} − ${mixed(mul(fr(3), D))} = ${dec(missed)} km.`,
+        `इसलिए ${mixed(s)} × ${dec(obs)} − ${mixed(a)}r = ${mixed(mul(fr(3), D))}, यानी ${mixed(a)}r = ${dec(mul(s, obs))} − ${mixed(mul(fr(3), D))} = ${dec(missed)} km।`,
+        `ਇਸ ਲਈ ${mixed(s)} × ${dec(obs)} − ${mixed(a)}r = ${mixed(mul(fr(3), D))}, ਯਾਨੀ ${mixed(a)}r = ${dec(mul(s, obs))} − ${mixed(mul(fr(3), D))} = ${dec(missed)} km।`),
+      t(`r = ${dec(missed)} ÷ ${mixed(a)} = ${dec(rest)} hour = ${mins(restMin, "en")}.`, `r = ${dec(missed)} ÷ ${mixed(a)} = ${dec(rest)} घंटा = ${mins(restMin, "hi")}।`, `r = ${dec(missed)} ÷ ${mixed(a)} = ${dec(rest)} ਘੰਟਾ = ${mins(restMin, "pa")}।`),
+    ],
+  };
+};
+BUILDERS.findEndpointRestTimeFromNextMeeting = restFromSecondMeeting;
+BUILDERS.findRouteReversalScheduleParameter = restFromSecondMeeting;
+
+BUILDERS.findPassThenCatchAfterTurnaround = (x, l, t) => {
+  const D = parse(x.routeDistance), a = parse(x.speedA), b = parse(x.speedB);
+  if (val(a) <= val(b)) return null;
+  const tQ = div(D, a), bAt = mul(b, tQ), gapNow = sub(D, bAt), close = add(a, b), back = div(gapNow, close), total = add(tQ, back);
+  return {
+    answer: hours(total, l),
+    lines: [
+      t(`A reaches Q after ${mixed(D)} ÷ ${mixed(a)} = ${hours(tQ, "en")}. In that time B has covered ${mixed(b)} × ${dec(tQ)} = ${dec(bAt)} km, so B is ${mixed(D)} − ${dec(bAt)} = ${dec(gapNow)} km short of Q.`,
+        `A, ${mixed(D)} ÷ ${mixed(a)} = ${hours(tQ, "hi")} में Q पहुँचता है। इतने समय में B ${mixed(b)} × ${dec(tQ)} = ${dec(bAt)} km चल चुका होता है, इसलिए B, Q से ${mixed(D)} − ${dec(bAt)} = ${dec(gapNow)} km पीछे है।`,
+        `A, ${mixed(D)} ÷ ${mixed(a)} = ${hours(tQ, "pa")} ਵਿੱਚ Q ਪਹੁੰਚਦਾ ਹੈ। ਇੰਨੇ ਸਮੇਂ ਵਿੱਚ B ${mixed(b)} × ${dec(tQ)} = ${dec(bAt)} km ਚੱਲ ਚੁੱਕਾ ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ B, Q ਤੋਂ ${mixed(D)} − ${dec(bAt)} = ${dec(gapNow)} km ਪਿੱਛੇ ਹੈ।`),
+      t(`A turns back at once, so now A and B approach each other with closing speed ${mixed(a)} + ${mixed(b)} = ${mixed(close)} km/h and meet after ${dec(gapNow)} ÷ ${mixed(close)} = ${hours(back, "en")}.`,
+        `A तुरंत लौटता है, इसलिए अब A और B एक-दूसरे की ओर ${mixed(a)} + ${mixed(b)} = ${mixed(close)} km/h की मिली-जुली गति से आते हैं और ${dec(gapNow)} ÷ ${mixed(close)} = ${hours(back, "hi")} बाद मिलते हैं।`,
+        `A ਤੁਰੰਤ ਮੁੜਦਾ ਹੈ, ਇਸ ਲਈ ਹੁਣ A ਅਤੇ B ਇੱਕ-ਦੂਜੇ ਵੱਲ ${mixed(a)} + ${mixed(b)} = ${mixed(close)} km/h ਦੀ ਮਿਲੀ-ਜੁਲੀ ਰਫ਼ਤਾਰ ਨਾਲ ਆਉਂਦੇ ਹਨ ਅਤੇ ${dec(gapNow)} ÷ ${mixed(close)} = ${hours(back, "pa")} ਬਾਅਦ ਮਿਲਦੇ ਹਨ।`),
+      t(`Total time = ${hours(tQ, "en")} + ${hours(back, "en")} = ${hours(total, "en")}.`, `कुल समय = ${hours(tQ, "hi")} + ${hours(back, "hi")} = ${hours(total, "hi")}।`, `ਕੁੱਲ ਸਮਾਂ = ${hours(tQ, "pa")} + ${hours(back, "pa")} = ${hours(total, "pa")}।`),
+    ],
+  };
+};
+
+BUILDERS.findPairwiseMeetingScheduleForThreeRunners = (x, l, t) => {
+  const L = parse(x.trackLength), sp = { A: parse(x.speedA), B: parse(x.speedB), C: parse(x.speedC) };
+  const dr = { A: dirOf(x, "directionA"), B: dirOf(x, "directionB"), C: dirOf(x, "directionC") };
+  const pairs: Array<["A" | "B" | "C", "A" | "B" | "C"]> = [["A", "B"], ["A", "C"], ["B", "C"]];
+  const rows = pairs.map(([p, q2]) => {
+    const opp = dr[p] !== dr[q2];
+    const rel = opp ? add(sp[p], sp[q2]) : fr(Math.abs(val(sub(sp[p], sp[q2]))));
+    return { p, q2, opp, rel, per: rel.n === 0 ? null : div(L, rel) };
+  });
+  if (rows.some((r) => r.per === null)) return null;
+  const answer = rows.map((r) => `${r.p}${r.q2} = ${mins(r.per!, l)}`).join(", ");
+  return {
+    answer,
+    lines: rows.map((r) =>
+      r.opp
+        ? t(`${r.p} and ${r.q2} move in opposite directions, so they close the gap at ${mixed(sp[r.p])} + ${mixed(sp[r.q2])} = ${mixed(r.rel)} m/min and meet every ${mixed(L)} ÷ ${mixed(r.rel)} = ${mins(r.per!, "en")}.`,
+            `${r.p} और ${r.q2} विपरीत दिशाओं में चलते हैं, इसलिए वे ${mixed(sp[r.p])} + ${mixed(sp[r.q2])} = ${mixed(r.rel)} m/min की दर से पास आते हैं और हर ${mixed(L)} ÷ ${mixed(r.rel)} = ${mins(r.per!, "hi")} में मिलते हैं।`,
+            `${r.p} ਅਤੇ ${r.q2} ਉਲਟ ਦਿਸ਼ਾਵਾਂ ਵਿੱਚ ਚੱਲਦੇ ਹਨ, ਇਸ ਲਈ ਉਹ ${mixed(sp[r.p])} + ${mixed(sp[r.q2])} = ${mixed(r.rel)} m/min ਦੀ ਦਰ ਨਾਲ ਨੇੜੇ ਆਉਂਦੇ ਹਨ ਅਤੇ ਹਰ ${mixed(L)} ÷ ${mixed(r.rel)} = ${mins(r.per!, "pa")} ਵਿੱਚ ਮਿਲਦੇ ਹਨ।`)
+        : t(`${r.p} and ${r.q2} move in the same direction, so the faster one gains on the other at the difference ${mixed(r.rel)} m/min and they meet every ${mixed(L)} ÷ ${mixed(r.rel)} = ${mins(r.per!, "en")}.`,
+            `${r.p} और ${r.q2} एक ही दिशा में चलते हैं, इसलिए तेज़ वाला दूसरे से ${mixed(r.rel)} m/min (गतियों के अंतर) की दर से आगे निकलता है और वे हर ${mixed(L)} ÷ ${mixed(r.rel)} = ${mins(r.per!, "hi")} में मिलते हैं।`,
+            `${r.p} ਅਤੇ ${r.q2} ਇੱਕੋ ਦਿਸ਼ਾ ਵਿੱਚ ਚੱਲਦੇ ਹਨ, ਇਸ ਲਈ ਤੇਜ਼ ਵਾਲਾ ਦੂਜੇ ਤੋਂ ${mixed(r.rel)} m/min (ਰਫ਼ਤਾਰਾਂ ਦੇ ਅੰਤਰ) ਦੀ ਦਰ ਨਾਲ ਅੱਗੇ ਨਿਕਲਦਾ ਹੈ ਅਤੇ ਉਹ ਹਰ ${mixed(L)} ÷ ${mixed(r.rel)} = ${mins(r.per!, "pa")} ਵਿੱਚ ਮਿਲਦੇ ਹਨ।`)),
+  };
+};
+
 export function buildTsdStepExplanation(
   taskKind: string,
   input: unknown,
@@ -628,7 +753,8 @@ export function buildTsdStepExplanation(
     const result = builder(input as Record<string, unknown>, language, t);
     if (!result) return null;
     if (tokens(result.answer) !== tokens(answerText)) return null;
-    const close = t(`Answer: ${answerText}.`, `उत्तर: ${answerText}।`, `ਉੱਤਰ: ${answerText}।`);
+    const pairLabels = (text: string) => text; // runner-pair labels (AB, AC, BC) stay as given
+    const close = t(`Answer: ${answerText}.`, `उत्तर: ${pairLabels(answerText)}।`, `ਉੱਤਰ: ${pairLabels(answerText)}।`);
     return [...result.lines, close];
   } catch {
     return null;

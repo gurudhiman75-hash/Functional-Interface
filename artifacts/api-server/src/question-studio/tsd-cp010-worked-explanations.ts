@@ -58,6 +58,7 @@ const L = {
   withStart: ["Position including the head start", "बढ़त सहित स्थिति", "ਅਗੇਤ ਸਮੇਤ ਸਥਿਤੀ"],
   second: ["Second runner's distance", "दूसरे धावक की दूरी", "ਦੂਜੇ ਦੌੜਾਕ ਦੀ ਦੂਰੀ"],
   speedRatio: ["Speed ratio", "गति का अनुपात", "ਗਤੀ ਦਾ ਅਨੁਪਾਤ"],
+  pctRace: ["Lead as a percent of the race", "बढ़त दौड़ का कितना प्रतिशत है", "ਬੜ੍ਹਤ ਦੌੜ ਦਾ ਕਿੰਨਾ ਪ੍ਰਤੀਸ਼ਤ ਹੈ"],
   loserTime: ["Loser's time", "हारने वाले का समय", "ਹਾਰਨ ਵਾਲੇ ਦਾ ਸਮਾਂ"],
 } as const;
 type Key = keyof typeof L;
@@ -86,11 +87,13 @@ export function tsdCp010WorkedLines(args: { language: Lang; input: unknown; answ
         result = line("gap", `${f(tl)} − ${f(tw)}`, sub(tl, tw), u.s); break;
       }
       case "finishDistanceLeadState": {
-        if (i.target !== "DISTANCE_LEAD") return null;
+        if (i.target !== "DISTANCE_LEAD" && i.target !== "PERCENT_OF_RACE") return null;
         const D = g("raceDistance"), w = g("winnerSpeed"), l = g("loserSpeed"); if (!D || !w || !l) return null;
         const tw = line("winT", `${f(D)} ÷ ${f(w)}`, div(D, w), u.s);
         const dl = line("loseD", `${f(l)} × ${f(tw)}`, mul(l, tw), u.m);
-        result = line("lead", `${f(D)} − ${f(dl)}`, sub(D, dl), u.m); break;
+        const lead = line("lead", `${f(D)} − ${f(dl)}`, sub(D, dl), u.m);
+        result = i.target === "PERCENT_OF_RACE" ? line("pctRace", `${f(lead)} ÷ ${f(D)} × 100`, mul(div(lead, D), q(100n)), "%") : lead;
+        break;
       }
       case "deadHeatHandicapState": {
         const D = g("raceDistance"), fs = g("fasterSpeed"), ss = g("slowerSpeed"); if (!D || !fs || !ss) return null;

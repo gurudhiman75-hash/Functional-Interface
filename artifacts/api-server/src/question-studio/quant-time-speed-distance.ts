@@ -306,6 +306,7 @@ function withReviewLifecycle(
 
   return {
     ...(transportSafe(source) as Readonly<Record<string, unknown>>),
+    explanationSource: workedLines ? "WORKED_STEPS" : "FROZEN_TEXT",
     questionStudioRegistrationStatus: "REGISTERED_REVIEW_ONLY",
     routeMounted: true,
     productionSelectorVisible: true,
