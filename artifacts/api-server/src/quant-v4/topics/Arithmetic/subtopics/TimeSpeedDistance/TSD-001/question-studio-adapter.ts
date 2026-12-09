@@ -139,7 +139,8 @@ if (CP006_QL_IDS.length !== 13 || CP006_QL_IDS[0] !== "TSD-QL-071" || CP006_QL_I
 
 const CP003_QL_IDS = QL_IDS_BY_CP.get("TSD-CP-003")!;
 const CP004_QL_IDS = QL_IDS_BY_CP.get("TSD-CP-004")!;
-if (CP003_QL_IDS.length !== 18 || CP004_QL_IDS.length !== 10) {
+// 18 frozen CP-003 QLs plus the TSD-QL-143 source extension (usual time from a fractional speed).
+if (CP003_QL_IDS.length !== 19 || !CP003_QL_IDS.includes("TSD-QL-143") || CP004_QL_IDS.length !== 10) {
   throw new Error("TSD-001 Question Studio adapter lost frozen CP003/CP004 QL coverage.");
 }
 
