@@ -2980,7 +2980,41 @@ const CP011_BUILDERS: Record<string, Builder> = {
   },
 };
 
-const ALL_BUILDERS: Record<string, Builder> = { ...BUILDERS, ...CP002_BUILDERS, ...CP003_BUILDERS, ...CP004_BUILDERS, ...CP005_BUILDERS, ...CP006_BUILDERS, ...CP007_BUILDERS, ...CP009_BUILDERS, ...CP010_BUILDERS, ...CP008_BUILDERS, ...CP011_BUILDERS };
+/* ------------------------------------------------------------------------ */
+/* TMW-CP-012: subgroup vs everyone, and one member's efficiency changing   */
+
+function memberChange(p: Record<string, unknown>, c: Ctx) {
+  const a = parse(p.efficiencyA), b = parse(p.efficiencyB), T = parse(p.originalCombinedTime), pct = parse(p.changePercent);
+  const up = String(p.changeDirection) !== "DECREASE", f = up ? add(ONE, div(pct, HUNDRED)) : sub(ONE, div(pct, HUNDRED));
+  const W = mul(add(a, b), T), a2 = mul(a, f), r2 = add(a2, b), T2 = div(W, r2);
+  return { T, T2, lines: [
+    c.t(`Work = (${F(a)} + ${F(b)}) × ${F(T)} = ${F(W)} units.`, `काम = (${F(a)} + ${F(b)}) × ${F(T)} = ${F(W)} इकाई।`, `ਕੰਮ = (${F(a)} + ${F(b)}) × ${F(T)} = ${F(W)} ਇਕਾਈਆਂ।`),
+    c.t(`A's new efficiency = ${F(a)} × (1 ${up ? "+" : "−"} ${F(pct)}/100) = ${F(a2)}; together ${F(a2)} + ${F(b)} = ${F(r2)} per ${c.u1}.`, `A की नई दक्षता = ${F(a)} × (1 ${up ? "+" : "−"} ${F(pct)}/100) = ${F(a2)}; साथ में ${F(a2)} + ${F(b)} = ${F(r2)} प्रति ${c.u1}।`, `A ਦੀ ਨਵੀਂ ਕੁਸ਼ਲਤਾ = ${F(a)} × (1 ${up ? "+" : "−"} ${F(pct)}/100) = ${F(a2)}; ਇਕੱਠੇ ${F(a2)} + ${F(b)} = ${F(r2)} ਪ੍ਰਤੀ ${c.u1}।`),
+    c.t(`New time = ${F(W)} ÷ ${F(r2)} = ${c.dur(T2)}.`, `नया समय = ${F(W)} ÷ ${F(r2)} = ${c.dur(T2)}।`, `ਨਵਾਂ ਸਮਾਂ = ${F(W)} ÷ ${F(r2)} = ${c.dur(T2)}।`)] };
+}
+const CP012_BUILDERS: Record<string, Builder> = {
+  findExcludedIndividualTimeFromAllTogetherAndSubgroup: (p, c) => {
+    const s = parse(p.subgroupTime), all = parse(p.allTogetherTime), L = lcmFr([s, all]), ra = div(L, all), rs0 = div(L, s), x = sub(ra, rs0);
+    if (x.n <= 0) return null;
+    const T = div(L, x);
+    return { answer: c.dur(T), lines: [totalLine(c.t, [s, all], L),
+      c.t(`Everyone together: ${F(L)} ÷ ${F(all)} = ${F(ra)} per ${c.u1}; the group without the last member: ${F(L)} ÷ ${F(s)} = ${F(rs0)} per ${c.u1}.`, `सभी मिलकर: ${F(L)} ÷ ${F(all)} = ${F(ra)} प्रति ${c.u1}; आखिरी सदस्य के बिना समूह: ${F(L)} ÷ ${F(s)} = ${F(rs0)} प्रति ${c.u1}।`, `ਸਾਰੇ ਮਿਲ ਕੇ: ${F(L)} ÷ ${F(all)} = ${F(ra)} ਪ੍ਰਤੀ ${c.u1}; ਆਖ਼ਰੀ ਮੈਂਬਰ ਤੋਂ ਬਿਨਾਂ ਸਮੂਹ: ${F(L)} ÷ ${F(s)} = ${F(rs0)} ਪ੍ਰਤੀ ${c.u1}।`),
+      c.t(`The missing member does ${F(ra)} − ${F(rs0)} = ${F(x)} per ${c.u1}, so alone ${F(L)} ÷ ${F(x)} = ${c.dur(T)}.`, `बाकी सदस्य प्रति ${c.u1} ${F(ra)} − ${F(rs0)} = ${F(x)} करता है, इसलिए अकेले ${F(L)} ÷ ${F(x)} = ${c.dur(T)}।`, `ਬਾਕੀ ਮੈਂਬਰ ਪ੍ਰਤੀ ${c.u1} ${F(ra)} − ${F(rs0)} = ${F(x)} ਕਰਦਾ ਹੈ, ਇਸ ਲਈ ਇਕੱਲਾ ${F(L)} ÷ ${F(x)} = ${c.dur(T)}।`)] };
+  },
+  findNewCombinedTimeAfterMemberEfficiencyIncrease: (p, c) => { const m = memberChange(p, c); return { answer: c.dur(m.T2), lines: m.lines }; },
+  findTimeSavedAfterMemberEfficiencyIncrease: (p, c) => {
+    const m = memberChange(p, c), d = sub(m.T, m.T2);
+    if (d.n <= 0) return null;
+    return { answer: c.dur(d), lines: [...m.lines, c.t(`Time saved = ${F(m.T)} − ${F(m.T2)} = ${c.dur(d)}.`, `बचा समय = ${F(m.T)} − ${F(m.T2)} = ${c.dur(d)}।`, `ਬਚਿਆ ਸਮਾਂ = ${F(m.T)} − ${F(m.T2)} = ${c.dur(d)}।`)] };
+  },
+  findDelayAfterMemberEfficiencyDecrease: (p, c) => {
+    const m = memberChange(p, c), d = sub(m.T2, m.T);
+    if (d.n <= 0) return null;
+    return { answer: c.dur(d), lines: [...m.lines, c.t(`Delay = ${F(m.T2)} − ${F(m.T)} = ${c.dur(d)}.`, `देरी = ${F(m.T2)} − ${F(m.T)} = ${c.dur(d)}।`, `ਦੇਰੀ = ${F(m.T2)} − ${F(m.T)} = ${c.dur(d)}।`)] };
+  },
+};
+
+const ALL_BUILDERS: Record<string, Builder> = { ...BUILDERS, ...CP002_BUILDERS, ...CP003_BUILDERS, ...CP004_BUILDERS, ...CP005_BUILDERS, ...CP006_BUILDERS, ...CP007_BUILDERS, ...CP009_BUILDERS, ...CP010_BUILDERS, ...CP008_BUILDERS, ...CP011_BUILDERS, ...CP012_BUILDERS };
 
 export const TMW_STEP_EXPLANATION_SOLVE_MODES: readonly string[] = Object.freeze(Object.keys(ALL_BUILDERS));
 
