@@ -66,6 +66,24 @@ export function fmt(value: Rational, wrapNegative = false): string {
   return wrapNegative ? `(−${body})` : `−${body}`;
 }
 
+/** Terminating decimal text for a rational ("1.375"), or undefined if it recurs. */
+export function toDecimal(value: Rational, maxPlaces = 8): string | undefined {
+  let d = value.denominator;
+  let twos = 0;
+  let fives = 0;
+  while (d % 2n === 0n) { d /= 2n; twos += 1; }
+  while (d % 5n === 0n) { d /= 5n; fives += 1; }
+  if (d !== 1n) return undefined;
+  const places = Math.max(twos, fives);
+  if (places > maxPlaces) return undefined;
+  const scale = 10n ** BigInt(places);
+  const scaled = (abs(value.numerator) * scale) / value.denominator;
+  const whole = scaled / scale;
+  const frac = places ? (scaled % scale).toString().padStart(places, "0") : "";
+  const body = places ? `${whole}.${frac}` : `${whole}`;
+  return value.numerator < 0n ? `−${body}` : body;
+}
+
 /** Parse an answer/option string such as "-2/15", "−3", "1 2/5", "0.6". */
 export function parseRationalText(raw: string): Rational | undefined {
   const text = raw.trim().replace(/[−–]/gu, "-");
@@ -77,6 +95,11 @@ export function parseRationalText(raw: string): Rational | undefined {
   }
   m = /^(-?\d+)\/(\d+)$/u.exec(text);
   if (m) return R(BigInt(m[1]!), BigInt(m[2]!));
+  m = /^(-?\d+(?:\.\d+)?)%$/u.exec(text);
+  if (m) {
+    const inner = parseRationalText(m[1]!);
+    return inner ? R(inner.numerator, inner.denominator * 100n) : undefined;
+  }
   m = /^(-?)(\d+)(?:\.(\d+))?$/u.exec(text);
   if (m) {
     const decimals = m[3] ?? "";
@@ -141,7 +164,7 @@ function tokenize(source: string): Token[] | undefined {
       i += m[0].length;
       continue;
     }
-    m = /^\d+(?:\.\d+)?/u.exec(rest);
+    m = /^\d+(?:\.\d+)?%?/u.exec(rest);
     if (m) {
       const parsed = parseRationalText(m[0]);
       if (!parsed) return undefined;
@@ -158,6 +181,7 @@ function tokenize(source: string): Token[] | undefined {
       continue;
     }
     if (ch === "×" || ch === "*") { tokens.push({ t: "op", v: "×" }); i += 1; continue; }
+    if (ch === "/" && prevIsValue()) { tokens.push({ t: "op", v: "÷" }); i += 1; continue; }
     if (ch === "÷") { tokens.push({ t: "op", v: "÷" }); i += 1; continue; }
     if (ch === "(" || ch === "[" || ch === "{") {
       if (prevIsValue()) tokens.push({ t: "op", v: "×" }); // implicit multiplication 2(3 + 4)
@@ -377,7 +401,10 @@ export function productChain(a: Rational, b: Rational, aText?: string, bText?: s
   const parts = [left];
   const rawN = an * bn;
   const rawD = ad * bd;
-  if (rawD !== 1n) parts.push(`${sign}(${an} × ${bn})/(${ad} × ${bd})`);
+  if (rawD !== 1n) {
+    const den = ad === 1n ? `${bd}` : bd === 1n ? `${ad}` : `(${ad} × ${bd})`;
+    parts.push(`${sign}(${an} × ${bn})/${den}`);
+  }
   const raw = rawD === 1n ? `${sign}${rawN}` : `${sign}${rawN}/${rawD}`;
   parts.push(raw);
   if (fmt(result) !== raw) parts.push(fmt(result));

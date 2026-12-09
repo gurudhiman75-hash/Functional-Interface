@@ -16,6 +16,7 @@
  */
 import { buildSapCp001NativeLines, localizeSapQl014Options } from "./sap-native-cp001-v1";
 import { buildSapCp002NativeLines } from "./sap-native-cp002-v1";
+import { buildSapCp003NativeLines } from "./sap-native-cp003-v1";
 import { buildSapCp005NativeLines } from "./sap-native-cp005-v1";
 import {
   evaluateWithSteps,
@@ -47,6 +48,7 @@ export function buildSapNativeExplanationV1(
   const n = Number(qlId.slice(-3));
   if (n >= 1 && n <= 16) return buildSapCp001NativeLines(qlId, stem, answer, options);
   if (n >= 17 && n <= 33) return buildSapCp002NativeLines(qlId, stem, answer, options);
+  if (n >= 34 && n <= 52) return buildSapCp003NativeLines(qlId, stem, answer);
   if ((n >= 72 && n <= 91) || n === 184) return buildSapCp005NativeLines(qlId, stem, answer);
   return undefined;
 }
