@@ -16,6 +16,17 @@ const num = (value: unknown): Q | null => {
   return read(value);
 };
 const one = q(1n);
+/** Compare the frozen answer text (decimal, fraction or mixed number) with the derived value exactly. */
+function sameValue(answerText: string, value: Q): boolean {
+  if (digits(answerText) === digits(fmt(value))) return true;
+  const m = /^\s*(-?\d+(?:\.\d+)?)(?:\s+(\d+)\/(\d+)|\/(\d+))?/u.exec(answerText);
+  if (!m) return false;
+  let parsed = num(Number(m[1]));
+  if (!parsed) return false;
+  if (m[2]) parsed = add(parsed, q(BigInt(m[2]), BigInt(m[3]!)));
+  else if (m[4]) parsed = div(parsed, q(BigInt(m[4])));
+  return parsed.n * value.d === value.n * parsed.d;
+}
 const f = fmt;
 
 /** Plain-text clean-up that never changes a number: LaTeX-lite, capital letters, repeated lines. */
@@ -42,16 +53,22 @@ export function cp12WorkedLines(solveMode: string, input: unknown, answerText: s
     switch (solveMode) {
       case "referenceTripDistanceAtChangedConditions": {
         const D = g("knownDistance"), T = g("knownTime"), t = g("targetTime"); if (!D || !T || !t) return null;
-        const v = div(D, T); result = mul(v, t);
-        steps.push(`Speed on the first trip = ${f(D)} ÷ ${f(T)} = ${f(v)} km/h.`,
-          `At the same speed, distance in ${f(t)} hours = ${f(v)} × ${f(t)} = ${f(result)} km.`);
+        const v = div(D, T), vt = g("targetSpeed") ?? v;
+        result = mul(vt, t);
+        steps.push(`Speed on the first trip = ${f(D)} ÷ ${f(T)} = ${f(v)} km/h.`);
+        steps.push(vt.n * v.d === v.n * vt.d
+          ? `At the same speed, distance in ${f(t)} hours = ${f(v)} × ${f(t)} = ${f(result)} km.`
+          : `The second journey is at ${f(vt)} km/h, not the first speed, so distance = ${f(vt)} × ${f(t)} = ${f(result)} km.`);
         break;
       }
       case "referenceTripTimeAtChangedConditions": {
-        const D = g("knownDistance"), T = g("knownTime"), D2 = g("targetDistance"); if (!D || !T || !D2) return null;
-        const v = div(D, T); result = div(D2, v);
-        steps.push(`Speed on the first trip = ${f(D)} ÷ ${f(T)} = ${f(v)} km/h.`,
-          `At the same speed, time for ${f(D2)} km = ${f(D2)} ÷ ${f(v)} = ${f(result)} hours.`);
+        const D = g("knownDistance"), T = g("knownTime"); if (!D || !T) return null;
+        const D2 = g("targetDistance") ?? D, v = div(D, T), vt = g("targetSpeed") ?? v;
+        result = div(D2, vt);
+        steps.push(`Speed on the first trip = ${f(D)} ÷ ${f(T)} = ${f(v)} km/h.`);
+        steps.push(vt.n * v.d === v.n * vt.d
+          ? `At the same speed, time for ${f(D2)} km = ${f(D2)} ÷ ${f(v)} = ${f(result)} hours.`
+          : `The new journey is at ${f(vt)} km/h, so time for ${f(D2)} km = ${f(D2)} ÷ ${f(vt)} = ${f(result)} hours.`);
         break;
       }
       case "speedByProportion": {
@@ -120,6 +137,6 @@ export function cp12WorkedLines(solveMode: string, input: unknown, answerText: s
         return null;
     }
   } catch { return null; }
-  if (!result || digits(answerText) !== digits(f(result))) return null;
+  if (!result || !sameValue(answerText, result)) return null;
   return steps;
 }

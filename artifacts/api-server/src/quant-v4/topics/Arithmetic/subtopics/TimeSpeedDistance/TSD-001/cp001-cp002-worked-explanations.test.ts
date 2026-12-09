@@ -9,7 +9,7 @@ for (const r of rows) {
   assert.doesNotMatch(r.stem, /\ba (?=[aeio])/iu, `a/an: ${r.stem}`);
   assert.doesNotMatch(r.explanationLines.join(" "), /\\\(|\\frac|\\times/u, "no LaTeX");
   assert.equal(new Set(r.explanationLines).size, r.explanationLines.length, "no repeated lines");
-  if (WORKED.has(r.solveMode)) { worked++; assert.ok(r.explanationLines.length >= 3 && /=/u.test(r.explanationLines[1]!), `worked: ${r.qlId}`); }
+  if (WORKED.has(r.solveMode)) { worked++; assert.ok(r.explanationLines.length >= 3 && r.explanationLines.slice(1).some((x) => /=/u.test(x)), `worked: ${r.qlId}`); }
 }
 assert.ok(worked > 0);
 console.log(`cp001-cp002 worked ok (${worked} worked rows of ${rows.length})`);
