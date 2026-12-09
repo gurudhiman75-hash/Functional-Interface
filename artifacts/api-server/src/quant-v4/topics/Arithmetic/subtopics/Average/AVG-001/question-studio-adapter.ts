@@ -6,6 +6,7 @@ import {
 import { runAvg001EditorialV2Pipeline } from "./foundation/editorial-v2-release";
 import { runAvg001LocalizedRelease } from "./foundation/localized-release";
 import { applyAvg001CompleteLearnerExplanation } from "./foundation/complete-learner-explanation";
+import { applyAvg001Delivery } from "./foundation/delivery-finalizer";
 
 export const AVG_001_QUESTION_STUDIO_CP_IDS = [
   "AVG-CP-001",
@@ -68,18 +69,19 @@ export function runAvg001QuestionStudioPipeline(
     questionLanguageId = entries[hash(seed) % entries.length]!.qlId;
   }
 
-  if (language === "en") {
-    return applyAvg001CompleteLearnerExplanation(runAvg001EditorialV2Pipeline({
-      questionLanguageId,
-      seed: input.seed,
-      language,
-    }));
-  }
+  // English is the answer-key authority: hi/pa reuse its option values and order.
+  const english = applyAvg001CompleteLearnerExplanation(runAvg001EditorialV2Pipeline({
+    questionLanguageId,
+    seed: input.seed,
+    language: "en",
+  }));
+  if (language === "en") return applyAvg001Delivery(english);
 
-  return applyAvg001CompleteLearnerExplanation(runAvg001LocalizedRelease({
+  const localized = applyAvg001CompleteLearnerExplanation(runAvg001LocalizedRelease({
     questionLanguageId,
     seed: input.seed,
     language,
   }));
+  return applyAvg001Delivery(localized, english);
 }
 

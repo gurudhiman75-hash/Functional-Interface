@@ -1,5 +1,6 @@
 import { add, subtract, multiply, divide, rational, equals, latex, toNumber } from "./math";
 import type { Avg001QuestionPackage, Rational } from "./types";
+import { detectAvg001UnitKind, formatAvg001Value } from "./delivery-format";
 
 export const AVG_001_COMPLETE_EXPLANATION = "AVG-001 complete learner explanations 2026-11-01";
 
@@ -311,19 +312,10 @@ export function applyAvg001CompleteLearnerExplanation(pkg: Avg001QuestionPackage
   if (!result || !equals(result, pkg.solver.exactAnswer) || !equals(result, pkg.independentVerification.exactAnswer)) {
     throw new Error(`${pkg.questionLanguageId}: explanation arithmetic disagrees with the verified answer`);
   }
-  // Units come from the question, never from a substring such as "age" in "average".
-  const stem = pkg.stem;
-  const unit = pkg.parameters.answerType === "COUNT" || pkg.parameters.answerType === "RATIO" ? ""
-    : /km\/h|किमी\/घंटा|ਕਿਮੀ\/ਘੰਟਾ/.test(stem) ? t(" km/h", " किमी/घंटा", " ਕਿਮੀ/ਘੰਟਾ")
-    : /\bkg\b|किग्रा|किलोग्राम|ਕਿਲੋਗ੍ਰਾਮ/.test(stem) ? t(" kg", " किग्रा", " ਕਿਲੋਗ੍ਰਾਮ")
-    : /\bruns?\b|रन|ਦੌੜਾਂ/.test(stem) ? t(" runs", " रन", " ਦੌੜਾਂ")
-    : /\bmarks?\b|अंक|ਅੰਕ/.test(stem) ? t(" marks", " अंक", " ਅੰਕ")
-    : /\byears?\b|वर्ष|साल|ਸਾਲ/.test(stem) ? t(" years", " वर्ष", " ਸਾਲ")
-    : /\bkm\b|किमी|ਕਿਮੀ/.test(stem) ? t(" km", " किमी", " ਕਿਮੀ")
-    : /\bunits?\b|इकाइ|ਇਕਾਈ/.test(stem) ? t(" units", " इकाइयाँ", " ਇਕਾਈਆਂ") : "";
-  const numeric = pkg.parameters.answerType === "RATIO" ? `${result.numerator}:${result.denominator}` : f(result);
-  const currency = pkg.parameters.answerType !== "COUNT" && pkg.parameters.answerType !== "RATIO" && stem.includes("₹");
-  const answer = `${currency ? "₹" : ""}${numeric}${currency ? "" : unit}`;
+  // Units come from the question's own words in the learner's language (whole words only).
+  const answer = pkg.parameters.answerType === "RATIO"
+    ? `${result.numerator}:${result.denominator}`
+    : formatAvg001Value(result, detectAvg001UnitKind(pkg.stem, pkg.language, pkg.parameters.answerType), pkg.language);
   const conclusion = t(`Therefore, the required answer is ${answer}.`, `इसलिए उत्तर ${answer} है।`, `ਇਸ ਲਈ ਉੱਤਰ ${answer} ਹੈ।`);
   const lines = [idea, prep.join("\n\n"), finalStep, conclusion];
   // Historical schema/shortcut checks describe text replaced above. Retire those
