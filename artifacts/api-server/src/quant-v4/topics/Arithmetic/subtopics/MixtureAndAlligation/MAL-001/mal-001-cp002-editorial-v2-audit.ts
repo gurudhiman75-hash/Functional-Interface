@@ -1,6 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { generateQuestion as generateQuestionStudioQuestion } from "../../../../../question-studio-generation-engine";
+import { withMal001DistractorsV1 } from "./mal-001-distractors-v1";
 import {
   MAL_CP002_PERMANENT_ALLOCATION,
   runMalCp002EnglishReleasePipeline,
@@ -185,13 +186,16 @@ for (const allocation of MAL_CP002_PERMANENT_ALLOCATION) {
   assert(studio.questionPackages.length === 2 && studio.questions.length === 2, `${allocation.qlId}: Question Studio batch mismatch.`);
   for (const question of studio.questionPackages as MalCp002ReleasedQuestion[]) {
     assert(question.explanationId.endsWith("CONSERVED-PART-MATHJAX-V2"), `${allocation.qlId}: Question Studio did not use editorial V2.`);
+    // Question Studio also applies the chapter wrong-option repair (mal-001-distractors-v1.ts).
     verifyEditorialQuestion(
       question,
-      runMalCp002EnglishReleasePipeline({
-        questionLanguageId: allocation.qlId,
-        seed: question.seed,
-        language: "en",
-      }),
+      withMal001DistractorsV1(
+        runMalCp002EnglishReleasePipeline({
+          questionLanguageId: allocation.qlId,
+          seed: question.seed,
+          language: "en",
+        }),
+      ),
     );
     questionStudioPreviewCount += 1;
   }
