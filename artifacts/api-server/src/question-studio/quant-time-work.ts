@@ -13,6 +13,11 @@ import {
   type Tmw001QuestionStudioLanguage,
 } from "../quant-v4/topics/Arithmetic/subtopics/TimeAndWork/TMW-001/question-studio-adapter";
 import { TMW_001_FINAL_FREEZE_AUTHORITY } from "../quant-v4/topics/Arithmetic/subtopics/TimeAndWork/TMW-001/foundation/final-freeze-authority";
+import {
+  TMW_CP015_CHECKPOINT_ID,
+  isTmwCp015QlId,
+  runTmwCp015Pipeline,
+} from "../quant-v4/topics/Arithmetic/subtopics/TimeAndWork/TMW-001/tmw-cp015-exam-gaps";
 import type {
   QuestionStudioGenerationRequest,
   QuestionStudioGenerationResult,
@@ -183,6 +188,15 @@ async function generateRawTmwBatch(
   const difficulty = normalizeDifficulty(request.difficulty);
   const explicitCp = String(request.canonicalProblemId ?? "") || undefined;
 
+  // TMW-CP-015 (exam-gap types, QL-229..235) is generated outside the frozen 228-QL runtime
+  // and is only served when asked for explicitly; mixed-chapter requests are unchanged.
+  if (explicitCp === TMW_CP015_CHECKPOINT_ID || isTmwCp015QlId(request.questionLanguageId)) {
+    if (explicitCp && explicitCp !== TMW_CP015_CHECKPOINT_ID) {
+      throw new Error(`${String(request.questionLanguageId)} is owned by ${TMW_CP015_CHECKPOINT_ID}, not ${explicitCp}.`);
+    }
+    return generateCp015Batch(request, language, count, difficulty);
+  }
+
   if (
     explicitCp
     && !TMW_001_QUESTION_STUDIO_CP_IDS.includes(explicitCp as Tmw001QuestionStudioCpId)
@@ -255,6 +269,47 @@ async function generateRawTmwBatch(
   };
 }
 
+function generateCp015Batch(
+  request: QuestionStudioGenerationRequest,
+  language: Tmw001QuestionStudioLanguage,
+  count: number,
+  difficulty: Tmw001QuestionStudioDifficulty | undefined,
+): QuestionStudioGenerationResult {
+  const explicitQl = isTmwCp015QlId(request.questionLanguageId) ? request.questionLanguageId : undefined;
+  const batchSeed = request.seed ?? `quant-v4:TMW-001:${TMW_CP015_CHECKPOINT_ID}:${language}:${Date.now()}`;
+  const questionPackages: any[] = [];
+  const questions: any[] = [];
+  for (let index = 0; index < count; index += 1) {
+    const seed = `${batchSeed}:${TMW_CP015_CHECKPOINT_ID}:${index}`;
+    const pkg = runTmwCp015Pipeline({ questionLanguageId: explicitQl, difficulty, language, seed });
+    questionPackages.push(pkg);
+    questions.push(tmwPreview(pkg, { questionIndex: index + 1, questionCount: count, seed }));
+  }
+  return {
+    generationContext: {
+      generationDomain: "quant-v4",
+      engineId: "quant-v4",
+      seed: batchSeed,
+      timestamp: Date.now(),
+      runtimeMode: "QUESTION_STUDIO_ACTIVE",
+      reviewStatus: "EXAM_GAP_REVIEW_ONLY",
+      questionBankStatus: "NOT_STORED",
+      questionBankWritable: false,
+      testEligibility: "INELIGIBLE",
+      testEligible: false,
+      mockTestEligible: false,
+      publiclyPublishable: false,
+      publicReleaseAuthorized: false,
+      automaticStudentPublication: false,
+      releaseId: "TMW-001-CP015-EXAM-GAP-V1",
+      language,
+      canonicalProblemId: TMW_CP015_CHECKPOINT_ID,
+    },
+    questionPackages,
+    questions,
+  } as QuestionStudioGenerationResult;
+}
+
 export function tmw001EnginePackage(): QuestionStudioPackageDefinition {
   return {
     engineId: "quant-v4",
@@ -264,7 +319,7 @@ export function tmw001EnginePackage(): QuestionStudioPackageDefinition {
     subtopic: "Time & Work",
     label: "Time & Work",
     enabled: true,
-    cpIds: [...TMW_001_QUESTION_STUDIO_CP_IDS],
+    cpIds: [...TMW_001_QUESTION_STUDIO_CP_IDS, TMW_CP015_CHECKPOINT_ID],
     supportedLanguages: [...TMW_001_QUESTION_STUDIO_LANGUAGES],
     supportedDifficulties: ["Easy", "Medium", "Hard"],
     runtimeMode: "QUESTION_STUDIO_ACTIVE",

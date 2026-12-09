@@ -16,6 +16,7 @@ import { TMW_CP009_REGISTRY } from "./foundation/cp009-registry";
 import { TMW_CP010_REGISTRY } from "./foundation/cp010-registry";
 import { TMW_CP_011_REGISTRY } from "./foundation/cp011-registry";
 import { TMW_001_FINAL_FREEZE_AUTHORITY } from "./foundation/final-freeze-authority";
+import { buildTmwStepExplanation } from "./tmw-step-explanations";
 
 export const TMW_001_QUESTION_STUDIO_PACKAGE_ID = "TMW-001" as const;
 export const TMW_001_QUESTION_STUDIO_LANGUAGES = ["en", "hi", "pa"] as const;
@@ -174,7 +175,8 @@ function visibleExplanation(question: any): string[] {
       question.learnerExplanation.method,
       ...(Array.isArray(question.learnerExplanation.solution) ? question.learnerExplanation.solution : []),
       question.learnerExplanation.answer,
-    ].filter((line): line is string => typeof line === "string" && line.trim().length > 0);
+    ].filter((line): line is string => typeof line === "string" && line.trim().length > 0)
+      .filter((line, index, lines) => index === 0 || line.trim() !== lines[index - 1].trim());
   }
   const explanation = question?.explanation ?? {};
   return [
@@ -185,7 +187,8 @@ function visibleExplanation(question: any): string[] {
     ...(Array.isArray(explanation.shortcut?.steps) ? explanation.shortcut.steps : []),
     explanation.commonTrap?.explanation,
     explanation.conclusion,
-  ].filter((line): line is string => typeof line === "string" && line.trim().length > 0);
+  ].filter((line): line is string => typeof line === "string" && line.trim().length > 0)
+      .filter((line, index, lines) => index === 0 || line.trim() !== lines[index - 1].trim());
 }
 
 function solvedAnswer(question: any): string {
@@ -205,7 +208,21 @@ function normalizePackage(
   difficultyBand: Tmw001QuestionStudioDifficulty,
 ) {
   const answer = solvedAnswer(question);
-  const explanationLines = visibleExplanation(question);
+  const stepLines = buildTmwStepExplanation(
+    String(question.solveMode ?? ""),
+    question.parameters,
+    language,
+    answer,
+  );
+  const explanationLines = stepLines ?? visibleExplanation(question);
+  const learnerExplanation = stepLines
+    ? Object.freeze({
+      ...(question.learnerExplanation ?? {}),
+      method: stepLines[0],
+      solution: Object.freeze(stepLines.slice(1, -1)),
+      answer: stepLines.at(-1),
+    })
+    : question.learnerExplanation;
   const originalValidation = question?.validation ?? {};
   const validationErrors = Array.isArray(originalValidation.errors)
     ? originalValidation.errors.map(String)
@@ -244,7 +261,7 @@ function normalizePackage(
     testEligibility: "INELIGIBLE" as const,
     publiclyPublishable: false as const,
     explanation: Object.freeze({ lines: Object.freeze(explanationLines) }),
-    learnerExplanation: question.learnerExplanation,
+    learnerExplanation,
     learnerExplanationVersion: question.learnerExplanationVersion,
     representation: question.representation,
     presentationBlocks: question.presentationBlocks,

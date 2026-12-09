@@ -12,9 +12,10 @@ test("TMW-001 shared capabilities preserve the frozen internal-only lifecycle", 
   const pkg = listQuestionStudioPackages().find((entry) => entry.packageId === "TMW-001");
   assert.ok(pkg);
   assert.equal(pkg!.engineId, "quant-v4");
-  assert.equal(pkg!.cpIds.length, 14);
+  assert.equal(pkg!.cpIds.length, 15);
   assert.equal(pkg!.cpIds[0], "TMW-CP-001");
   assert.equal(pkg!.cpIds[13], "TMW-CP-014");
+  assert.equal(pkg!.cpIds[14], "TMW-CP-015");
   assert.deepEqual(pkg!.supportedLanguages, ["en", "hi", "pa"]);
   assert.deepEqual(pkg!.supportedDifficulties, ["Easy", "Medium", "Hard"]);
   assert.equal(pkg!.questionBankStatus, "NOT_STORED");
@@ -116,4 +117,29 @@ test("profiled unified TMW keeps Banking five-option delivery without native-cal
     assert.equal(question.questionBankStatus, "NOT_STORED");
     assert.equal(question.publiclyPublishable, false);
   }
+});
+
+test("TMW-001 CP015 exam-gap types are served only when asked for, in en/hi/pa", async () => {
+  for (const language of ["en", "hi", "pa"] as const) {
+    const result = await generateQuestionStudioQuestions({
+      engineId: "quant-v4",
+      packageId: "TMW-001",
+      canonicalProblemId: "TMW-CP-015",
+      language,
+      count: 14,
+      seed: `tmw-cp015:${language}`,
+    } as never);
+    assert.equal(result.questions.length, 14);
+    for (const question of result.questions as any[]) {
+      assert.equal(question.canonicalProblemId, "TMW-CP-015");
+      assert.match(question.questionLanguageId, /^TMW-QL-23[0-5]$|^TMW-QL-229$/);
+      assert.equal(question.options[question.correctIndex], question.answer);
+      assert.equal(question.publiclyPublishable, false);
+      assert.equal(question.questionBankWritable, false);
+    }
+  }
+  const mixed = await generateQuestionStudioQuestions({
+    engineId: "quant-v4", packageId: "TMW-001", language: "en", count: 60, seed: "tmw-mixed-unchanged",
+  } as never);
+  assert.ok((mixed.questions as any[]).every((question) => question.canonicalProblemId !== "TMW-CP-015"));
 });

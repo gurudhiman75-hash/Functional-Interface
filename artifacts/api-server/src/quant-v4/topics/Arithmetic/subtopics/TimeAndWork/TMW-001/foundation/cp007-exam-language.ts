@@ -26,7 +26,7 @@ function profile(jobPhrase:string):ScenarioProfile{
 const r=(n:number):Rational=>rational(n);
 function number(value:Rational):string{return formatRational(value);}
 function plural(value:Rational,singular:string,pluralForm:string):string{return equals(value,r(1))?singular:pluralForm;}
-function displayCategory(raw:string):string{
+export function displayCategory(raw:string):string{
   const replacements:Record<string,string>={
     "automatic line":"automated bottling line",
     "automatic lines":"automated bottling lines",
