@@ -8,7 +8,6 @@ on:
     paths:
       - artifacts/api-server/src/quant-v4/shared/algebra/**
       - artifacts/api-server/src/quant-v4/topics/AdvancedMathematics/subtopics/Algebra/**
-      - .github/workflows/alg-question-studio-delivery.yml
   workflow_dispatch:
 
 permissions:
