@@ -4,11 +4,12 @@ import { getTmw001QuestionStudioQlIds, runTmw001QuestionStudioPipeline } from ".
 import { buildTmwStepExplanation, TMW_STEP_EXPLANATION_SOLVE_MODES } from "./tmw-step-explanations";
 
 const SEEDS = 60;
+const COVERED = ["TMW-CP-001", "TMW-CP-002"] as const;
 const seenModes = new Set<string>();
 let checked = 0;
 
 for (const language of ["en", "hi", "pa"] as const) {
-  for (const qlId of getTmw001QuestionStudioQlIds("TMW-CP-001")) {
+  for (const qlId of COVERED.flatMap((cp) => getTmw001QuestionStudioQlIds(cp))) {
     for (let i = 0; i < SEEDS; i += 1) {
       const q: any = runTmw001ChapterPipeline({ questionLanguageId: qlId, language, seed: `step:${i}` } as never);
       const answer = String(q.solution?.answerText ?? q.options[q.correctIndex]);
@@ -33,7 +34,7 @@ for (const language of ["en", "hi", "pa"] as const) {
 
 // The Question Studio package must carry the step lines, not the old generic text.
 for (const language of ["en", "hi", "pa"] as const) {
-  for (const qlId of getTmw001QuestionStudioQlIds("TMW-CP-001")) {
+  for (const qlId of COVERED.flatMap((cp) => getTmw001QuestionStudioQlIds(cp))) {
     const pkg: any = runTmw001QuestionStudioPipeline({ questionLanguageId: qlId, language, seed: "wired" });
     const lines: string[] = [...pkg.explanation.lines];
     assert.ok(/^(Answer|उत्तर|ਉੱਤਰ):/u.test(lines.at(-1)!), `${language}/${qlId}: package explanation is not the step explanation`);
@@ -42,8 +43,8 @@ for (const language of ["en", "hi", "pa"] as const) {
 }
 
 // Other checkpoints keep their existing explanations.
-const other: any = runTmw001QuestionStudioPipeline({ canonicalProblemId: "TMW-CP-002", language: "en", seed: "other" });
-assert.ok(!/^Answer:/u.test(other.explanation.lines.at(-1)), "CP-002 should be unchanged");
+const other: any = runTmw001QuestionStudioPipeline({ canonicalProblemId: "TMW-CP-003", language: "en", seed: "other" });
+assert.ok(!/^Answer:/u.test(other.explanation.lines.at(-1)), "CP-003 should be unchanged");
 
 assert.deepEqual([...seenModes].sort(), [...TMW_STEP_EXPLANATION_SOLVE_MODES].sort(), "every builder was exercised");
 console.log("tmw-step-explanations ok", seenModes.size, "solve modes,", checked, "questions across en/hi/pa");

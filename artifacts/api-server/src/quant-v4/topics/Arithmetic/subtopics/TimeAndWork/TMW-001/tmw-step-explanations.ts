@@ -1,6 +1,7 @@
 /**
- * Step-by-step explanations for TMW-CP-001 (basic rate × time = work) in
- * English, Hindi and Punjabi, built from each question's own numbers.
+ * Step-by-step explanations for TMW-CP-001 (basic rate × time = work) and
+ * TMW-CP-002 (combined work, LCM total-units method) in English, Hindi and
+ * Punjabi, built from each question's own numbers.
  *
  * Same policy as the TSD step explanations: every builder re-derives the
  * answer from the frozen parameters and returns null if it disagrees with the
@@ -378,7 +379,338 @@ const BUILDERS: Record<string, Builder> = {
   findTimeSavedFromIncreasedUniformRate: (p, c) => rateChange(p, c, 1),
 };
 
-export const TMW_STEP_EXPLANATION_SOLVE_MODES: readonly string[] = Object.freeze(Object.keys(BUILDERS));
+/* ------------------------------------------------------------------------ */
+/* TMW-CP-002: combined work, solved with the LCM (total units) method       */
+/* ------------------------------------------------------------------------ */
+
+const lcmInt = (a: number, b: number) => (a / gcd(a, b)) * b;
+/** smallest total work that every given time divides into a whole number of units */
+function lcmFr(list: Fr[]): Fr {
+  let n = list[0]!.n, d = list[0]!.d;
+  for (const x of list.slice(1)) { n = lcmInt(n, x.n); d = gcd(d, x.d); }
+  return fr(n, d);
+}
+const LETTERS = ["A", "B", "C", "D", "E"];
+const list = (xs: string[]) => xs.join(", ");
+const plus = (xs: Fr[]) => xs.map(F).join(" + ");
+const sum = (xs: Fr[]) => xs.reduce((a, b) => add(a, b), fr(0));
+const frList = (v: unknown): Fr[] => (Array.isArray(v) ? v.map(parse) : []);
+
+/** "Let the total work = LCM(15, 20) = 60 units." in three languages */
+function totalLine(t: Pick, times: Fr[], L: Fr): string {
+  const ts = list(times.map(F));
+  return t(`Let the total work = LCM of ${ts} = ${F(L)} units.`,
+    `कुल काम = ${ts} का ल.स.प. = ${F(L)} इकाई मान लें।`,
+    `ਕੁੱਲ ਕੰਮ = ${ts} ਦਾ ਲ.ਸ.ਵ. = ${F(L)} ਇਕਾਈਆਂ ਮੰਨ ਲਓ।`);
+}
+/** "One day's work: A = 60 ÷ 15 = 4, B = 60 ÷ 20 = 3 units." */
+function perLine(t: Pick, u1: string, names: string[], times: Fr[], L: Fr): string {
+  const parts = names.map((name, i) => `${name} = ${F(L)} ÷ ${F(times[i]!)} = ${F(div(L, times[i]!))}`);
+  return t(`One ${u1}'s work: ${list(parts)} units.`,
+    `एक ${u1} का काम: ${list(parts)} इकाई।`,
+    `ਇੱਕ ${u1} ਦਾ ਕੰਮ: ${list(parts)} ਇਕਾਈਆਂ।`);
+}
+
+const CP002_BUILDERS: Record<string, Builder> = {
+  findCombinedTimeFromIndividualTimes: (p, { t, dur, u1 }) => {
+    const times = frList(p.individualTimes);
+    if (times.length < 2) return null;
+    const L = lcmFr(times), per = times.map((x) => div(L, x)), all = sum(per), T = div(L, all);
+    const names = LETTERS.slice(0, times.length);
+    return {
+      answer: dur(T),
+      lines: [
+        totalLine(t, times, L),
+        perLine(t, u1, names, times, L),
+        t(`Working together they do ${plus(per)} = ${F(all)} units per ${u1}.`,
+          `सब मिलकर प्रति ${u1} ${plus(per)} = ${F(all)} इकाई काम करते हैं।`,
+          `ਸਾਰੇ ਮਿਲ ਕੇ ਪ੍ਰਤੀ ${u1} ${plus(per)} = ${F(all)} ਇਕਾਈਆਂ ਕੰਮ ਕਰਦੇ ਹਨ।`),
+        t(`Time = ${F(L)} ÷ ${F(all)} = ${dur(T)}.`,
+          `समय = ${F(L)} ÷ ${F(all)} = ${dur(T)}।`,
+          `ਸਮਾਂ = ${F(L)} ÷ ${F(all)} = ${dur(T)}।`),
+      ],
+    };
+  },
+
+  findCombinedWorkInGivenTime: (p, { t, dur, durO, u1 }) => {
+    const times = frList(p.individualTimes), days = parse(p.duration);
+    if (times.length < 2) return null;
+    const L = lcmFr(times), per = times.map((x) => div(L, x)), all = sum(per);
+    const done = mul(all, days), frac = div(done, L);
+    const names = LETTERS.slice(0, times.length);
+    return {
+      answer: F(frac),
+      lines: [
+        totalLine(t, times, L),
+        perLine(t, u1, names, times, L),
+        t(`Together: ${plus(per)} = ${F(all)} units per ${u1}, so in ${dur(days)} they do ${F(all)} × ${F(days)} = ${F(done)} units.`,
+          `मिलकर: ${plus(per)} = ${F(all)} इकाई प्रति ${u1}, इसलिए ${durO(days)} में ${F(all)} × ${F(days)} = ${F(done)} इकाई काम होगा।`,
+          `ਮਿਲ ਕੇ: ${plus(per)} = ${F(all)} ਇਕਾਈਆਂ ਪ੍ਰਤੀ ${u1}, ਇਸ ਲਈ ${durO(days)} ਵਿੱਚ ${F(all)} × ${F(days)} = ${F(done)} ਇਕਾਈਆਂ ਕੰਮ ਹੋਵੇਗਾ।`),
+        t(`Fraction completed = ${F(done)} ÷ ${F(L)} = ${F(frac)} of the work.`,
+          `पूरा हुआ भाग = ${F(done)} ÷ ${F(L)} = काम का ${F(frac)} भाग।`,
+          `ਪੂਰਾ ਹੋਇਆ ਹਿੱਸਾ = ${F(done)} ÷ ${F(L)} = ਕੰਮ ਦਾ ${F(frac)} ਹਿੱਸਾ।`),
+      ],
+    };
+  },
+
+  findMissingIndividualTimeFromCombinedAndKnownTimes: (p, { t, dur, durO, u1 }) => {
+    const times = frList(p.individualTimes), target = Number(p.targetAgentIndex), T = parse(p.combinedTime);
+    if (!(target >= 0 && target < times.length)) return null;
+    const names = LETTERS.slice(0, times.length);
+    const knownIdx = times.map((_, i) => i).filter((i) => i !== target);
+    const known = knownIdx.map((i) => times[i]!), kNames = knownIdx.map((i) => names[i]!);
+    const L = lcmFr([...known, T]), all = div(L, T), kPer = known.map((x) => div(L, x));
+    const miss = sub(all, sum(kPer));
+    if (miss.n <= 0) return null;
+    const res = div(L, miss), who = names[target]!;
+    return {
+      answer: dur(res),
+      lines: [
+        totalLine(t, [...known, T], L),
+        t(`All together do ${F(L)} ÷ ${F(T)} = ${F(all)} units per ${u1}. ${perLine(t, u1, kNames, known, L)}`,
+          `सब मिलकर प्रति ${u1} ${F(L)} ÷ ${F(T)} = ${F(all)} इकाई करते हैं। ${perLine(t, u1, kNames, known, L)}`,
+          `ਸਾਰੇ ਮਿਲ ਕੇ ਪ੍ਰਤੀ ${u1} ${F(L)} ÷ ${F(T)} = ${F(all)} ਇਕਾਈਆਂ ਕਰਦੇ ਹਨ। ${perLine(t, u1, kNames, known, L)}`),
+        t(`${who}'s work per ${u1} = ${F(all)} − (${plus(kPer)}) = ${F(miss)} units.`,
+          `${who} का प्रति ${u1} काम = ${F(all)} − (${plus(kPer)}) = ${F(miss)} इकाई।`,
+          `${who} ਦਾ ਪ੍ਰਤੀ ${u1} ਕੰਮ = ${F(all)} − (${plus(kPer)}) = ${F(miss)} ਇਕਾਈਆਂ।`),
+        t(`${who} alone takes ${F(L)} ÷ ${F(miss)} = ${dur(res)}.`,
+          `${who} अकेले ${F(L)} ÷ ${F(miss)} = ${durO(res)} में काम पूरा करेगा।`,
+          `${who} ਇਕੱਲਾ ${F(L)} ÷ ${F(miss)} = ${durO(res)} ਵਿੱਚ ਕੰਮ ਪੂਰਾ ਕਰੇਗਾ।`),
+      ],
+    };
+  },
+
+  findAllTogetherTimeFromPairwiseTimes: (p, c) => pairwise(p, c, null),
+  findIndividualTimeFromPairwiseTimes: (p, c) => pairwise(p, c, Number(p.targetAgentIndex)),
+
+  findPairTimeFromAllTogetherAndThirdTime: (p, { t, dur, u1 }) => {
+    const T = parse(p.combinedTime), third = parse(p.thirdTime);
+    const L = lcmFr([T, third]), all = div(L, T), cPer = div(L, third), ab = sub(all, cPer);
+    if (ab.n <= 0) return null;
+    const res = div(L, ab);
+    return {
+      answer: dur(res),
+      lines: [
+        totalLine(t, [T, third], L),
+        t(`A, B and C together do ${F(L)} ÷ ${F(T)} = ${F(all)} units per ${u1}; C alone does ${F(L)} ÷ ${F(third)} = ${F(cPer)}.`,
+          `A, B और C मिलकर प्रति ${u1} ${F(L)} ÷ ${F(T)} = ${F(all)} इकाई करते हैं; C अकेले ${F(L)} ÷ ${F(third)} = ${F(cPer)} इकाई करता है।`,
+          `A, B ਅਤੇ C ਮਿਲ ਕੇ ਪ੍ਰਤੀ ${u1} ${F(L)} ÷ ${F(T)} = ${F(all)} ਇਕਾਈਆਂ ਕਰਦੇ ਹਨ; C ਇਕੱਲਾ ${F(L)} ÷ ${F(third)} = ${F(cPer)} ਇਕਾਈਆਂ ਕਰਦਾ ਹੈ।`),
+        t(`A and B together do ${F(all)} − ${F(cPer)} = ${F(ab)} units per ${u1}, so they take ${F(L)} ÷ ${F(ab)} = ${dur(res)}.`,
+          `A और B मिलकर प्रति ${u1} ${F(all)} − ${F(cPer)} = ${F(ab)} इकाई करते हैं, इसलिए समय = ${F(L)} ÷ ${F(ab)} = ${dur(res)}।`,
+          `A ਅਤੇ B ਮਿਲ ਕੇ ਪ੍ਰਤੀ ${u1} ${F(all)} − ${F(cPer)} = ${F(ab)} ਇਕਾਈਆਂ ਕਰਦੇ ਹਨ, ਇਸ ਲਈ ਸਮਾਂ = ${F(L)} ÷ ${F(ab)} = ${dur(res)}।`),
+      ],
+    };
+  },
+
+  findNetTimeWithDestructiveAgent: (p, { t, dur, u1 }) => {
+    const times = frList(p.individualTimes), D = parse(p.destructiveTime);
+    const L = lcmFr([...times, D]), per = times.map((x) => div(L, x)), undo = div(L, D);
+    const net = sub(sum(per), undo);
+    if (net.n <= 0) return null;
+    const res = div(L, net), names = LETTERS.slice(0, times.length);
+    return {
+      answer: dur(res),
+      lines: [
+        totalLine(t, [...times, D], L),
+        t(`${perLine(t, u1, names, times, L)} The rework undoes ${F(L)} ÷ ${F(D)} = ${F(undo)} units per ${u1}.`,
+          `${perLine(t, u1, names, times, L)} दोबारा करने वाला काम प्रति ${u1} ${F(L)} ÷ ${F(D)} = ${F(undo)} इकाई घटाता है।`,
+          `${perLine(t, u1, names, times, L)} ਦੁਬਾਰਾ ਕਰਨ ਵਾਲਾ ਕੰਮ ਪ੍ਰਤੀ ${u1} ${F(L)} ÷ ${F(D)} = ${F(undo)} ਇਕਾਈਆਂ ਘਟਾਉਂਦਾ ਹੈ।`),
+        t(`Net work per ${u1} = ${plus(per)} − ${F(undo)} = ${F(net)} units, so time = ${F(L)} ÷ ${F(net)} = ${dur(res)}.`,
+          `प्रति ${u1} शुद्ध काम = ${plus(per)} − ${F(undo)} = ${F(net)} इकाई, इसलिए समय = ${F(L)} ÷ ${F(net)} = ${dur(res)}।`,
+          `ਪ੍ਰਤੀ ${u1} ਸ਼ੁੱਧ ਕੰਮ = ${plus(per)} − ${F(undo)} = ${F(net)} ਇਕਾਈਆਂ, ਇਸ ਲਈ ਸਮਾਂ = ${F(L)} ÷ ${F(net)} = ${dur(res)}।`),
+      ],
+    };
+  },
+
+  findDestructiveTimeFromPositiveAndNetTimes: (p, { t, dur, u1 }) => {
+    const times = frList(p.individualTimes), N = parse(p.netTime);
+    const L = lcmFr([...times, N]), per = times.map((x) => div(L, x)), net = div(L, N);
+    const undo = sub(sum(per), net);
+    if (undo.n <= 0) return null;
+    const res = div(L, undo), names = LETTERS.slice(0, times.length);
+    return {
+      answer: dur(res),
+      lines: [
+        totalLine(t, [...times, N], L),
+        t(`${perLine(t, u1, names, times, L)} With the rework, the net work is ${F(L)} ÷ ${F(N)} = ${F(net)} units per ${u1}.`,
+          `${perLine(t, u1, names, times, L)} दोबारा काम के साथ शुद्ध काम प्रति ${u1} ${F(L)} ÷ ${F(N)} = ${F(net)} इकाई है।`,
+          `${perLine(t, u1, names, times, L)} ਦੁਬਾਰਾ ਕੰਮ ਸਮੇਤ ਸ਼ੁੱਧ ਕੰਮ ਪ੍ਰਤੀ ${u1} ${F(L)} ÷ ${F(N)} = ${F(net)} ਇਕਾਈਆਂ ਹੈ।`),
+        t(`The rework undoes (${plus(per)}) − ${F(net)} = ${F(undo)} units per ${u1}, so it would undo the whole work in ${F(L)} ÷ ${F(undo)} = ${dur(res)}.`,
+          `दोबारा काम प्रति ${u1} (${plus(per)}) − ${F(net)} = ${F(undo)} इकाई घटाता है, इसलिए पूरा काम मिटाने का समय = ${F(L)} ÷ ${F(undo)} = ${dur(res)}।`,
+          `ਦੁਬਾਰਾ ਕੰਮ ਪ੍ਰਤੀ ${u1} (${plus(per)}) − ${F(net)} = ${F(undo)} ਇਕਾਈਆਂ ਘਟਾਉਂਦਾ ਹੈ, ਇਸ ਲਈ ਪੂਰਾ ਕੰਮ ਮਿਟਾਉਣ ਦਾ ਸਮਾਂ = ${F(L)} ÷ ${F(undo)} = ${dur(res)}।`),
+      ],
+    };
+  },
+
+  findConstructiveTimeFromNetKnownPositiveAndDestructiveTimes: (p, { t, dur, u1 }) => {
+    const known = frList(p.knownPositiveTimes), D = parse(p.destructiveTime), N = parse(p.netTime);
+    const all = frList(p.individualTimes), target = Number(p.targetAgentIndex);
+    if (!(target >= 0 && target < all.length) || known.length !== all.length - 1) return null;
+    const names = LETTERS.slice(0, all.length), who = names[target]!;
+    const kNames = names.filter((_, i) => i !== target);
+    const L = lcmFr([...known, D, N]), kPer = known.map((x) => div(L, x)), undo = div(L, D), net = div(L, N);
+    const miss = add(sub(net, sum(kPer)), undo);
+    if (miss.n <= 0) return null;
+    const res = div(L, miss);
+    return {
+      answer: dur(res),
+      lines: [
+        totalLine(t, [...known, D, N], L),
+        t(`${perLine(t, u1, kNames, known, L)} Rework undoes ${F(L)} ÷ ${F(D)} = ${F(undo)}; net work = ${F(L)} ÷ ${F(N)} = ${F(net)} units per ${u1}.`,
+          `${perLine(t, u1, kNames, known, L)} दोबारा काम ${F(L)} ÷ ${F(D)} = ${F(undo)} इकाई घटाता है; शुद्ध काम = ${F(L)} ÷ ${F(N)} = ${F(net)} इकाई प्रति ${u1}।`,
+          `${perLine(t, u1, kNames, known, L)} ਦੁਬਾਰਾ ਕੰਮ ${F(L)} ÷ ${F(D)} = ${F(undo)} ਇਕਾਈਆਂ ਘਟਾਉਂਦਾ ਹੈ; ਸ਼ੁੱਧ ਕੰਮ = ${F(L)} ÷ ${F(N)} = ${F(net)} ਇਕਾਈਆਂ ਪ੍ਰਤੀ ${u1}।`),
+        t(`${who}'s work per ${u1} = ${F(net)} − ${plus(kPer)} + ${F(undo)} = ${F(miss)} units (it must also cover the rework).`,
+          `${who} का प्रति ${u1} काम = ${F(net)} − ${plus(kPer)} + ${F(undo)} = ${F(miss)} इकाई (दोबारा काम की भरपाई भी इसी से होती है)।`,
+          `${who} ਦਾ ਪ੍ਰਤੀ ${u1} ਕੰਮ = ${F(net)} − ${plus(kPer)} + ${F(undo)} = ${F(miss)} ਇਕਾਈਆਂ (ਦੁਬਾਰਾ ਕੰਮ ਦੀ ਭਰਪਾਈ ਵੀ ਇਸੇ ਨਾਲ ਹੁੰਦੀ ਹੈ)।`),
+        t(`${who} alone takes ${F(L)} ÷ ${F(miss)} = ${dur(res)}.`,
+          `${who} को अकेले ${F(L)} ÷ ${F(miss)} = ${dur(res)} लगेंगे।`,
+          `${who} ਨੂੰ ਇਕੱਲੇ ${F(L)} ÷ ${F(miss)} = ${dur(res)} ਲੱਗਣਗੇ।`),
+      ],
+    };
+  },
+
+  findIdenticalAgentCountFromSingleAndCombinedTime: (p, { t, dur }) => {
+    const one = frList(p.individualTimes)[0], T = parse(p.combinedTime);
+    if (!one) return null;
+    const n = div(one, T);
+    return {
+      answer: F(n),
+      lines: [
+        t(`One of them needs ${dur(one)}. With n identical ones the time becomes ${F(one)} ÷ n.`,
+          `एक को ${dur(one)} लगते हैं। n एक जैसों को ${F(one)} ÷ n समय लगेगा।`,
+          `ਇੱਕ ਨੂੰ ${dur(one)} ਲੱਗਦੇ ਹਨ। n ਇੱਕੋ ਜਿਹਿਆਂ ਨੂੰ ${F(one)} ÷ n ਸਮਾਂ ਲੱਗੇਗਾ।`),
+        t(`${F(one)} ÷ n = ${F(T)}, so n = ${F(one)} ÷ ${F(T)} = ${F(n)}.`,
+          `${F(one)} ÷ n = ${F(T)}, इसलिए n = ${F(one)} ÷ ${F(T)} = ${F(n)}।`,
+          `${F(one)} ÷ n = ${F(T)}, ਇਸ ਲਈ n = ${F(one)} ÷ ${F(T)} = ${F(n)}।`),
+      ],
+    };
+  },
+
+  findCombinedTimeFromIdenticalAgentCount: (p, { t, dur, u1 }) => {
+    const one = frList(p.individualTimes)[0], n = parse(p.identicalAgentCount);
+    if (!one) return null;
+    const T = div(one, n);
+    return {
+      answer: dur(T),
+      lines: [
+        t(`One of them needs ${dur(one)}; ${F(n)} identical ones do ${F(n)} times as much work each ${u1}.`,
+          `एक को ${dur(one)} लगते हैं; ${F(n)} एक जैसे हर ${u1} ${F(n)} गुना काम करते हैं।`,
+          `ਇੱਕ ਨੂੰ ${dur(one)} ਲੱਗਦੇ ਹਨ; ${F(n)} ਇੱਕੋ ਜਿਹੇ ਹਰ ${u1} ${F(n)} ਗੁਣਾ ਕੰਮ ਕਰਦੇ ਹਨ।`),
+        t(`Time = ${F(one)} ÷ ${F(n)} = ${dur(T)}.`,
+          `समय = ${F(one)} ÷ ${F(n)} = ${dur(T)}।`,
+          `ਸਮਾਂ = ${F(one)} ÷ ${F(n)} = ${dur(T)}।`),
+      ],
+    };
+  },
+
+  findCombinedOutputFromExplicitRates: (p, { t, dur, durO, u1 }) => {
+    const rates = frList(p.explicitRates), h = parse(p.duration);
+    if (rates.length < 2) return null;
+    const all = sum(rates), out = mul(all, h);
+    return {
+      answer: F(out),
+      lines: [
+        t(`Working together, the output per ${u1} = ${plus(rates)} = ${F(all)}.`,
+          `मिलकर प्रति ${u1} उत्पादन = ${plus(rates)} = ${F(all)}।`,
+          `ਮਿਲ ਕੇ ਪ੍ਰਤੀ ${u1} ਉਤਪਾਦਨ = ${plus(rates)} = ${F(all)}।`),
+        t(`In ${dur(h)}: ${F(all)} × ${F(h)} = ${F(out)}.`,
+          `${durO(h)} में: ${F(all)} × ${F(h)} = ${F(out)}।`,
+          `${durO(h)} ਵਿੱਚ: ${F(all)} × ${F(h)} = ${F(out)}।`),
+      ],
+    };
+  },
+
+  findMissingRateFromSignedNetRate: (p, { t, u1 }) => {
+    const signed = Array.isArray(p.signedKnownRates) ? p.signedKnownRates as { sign: number; rate: unknown }[] : [];
+    if (!signed.length) return null;
+    const terms = signed.map((s) => ({ sign: Number(s.sign) < 0 ? -1 : 1, r: parse(s.rate) }));
+    const known = terms.reduce((a, x) => (x.sign > 0 ? add(a, x.r) : sub(a, x.r)), fr(0));
+    const net = parse(p.netRate), negative = Number(p.missingRateSign) < 0;
+    const miss = negative ? sub(known, net) : sub(net, known);
+    if (miss.n <= 0) return null;
+    const expr = terms.map((x, i) => (i === 0 ? (x.sign > 0 ? F(x.r) : `−${F(x.r)}`) : `${x.sign > 0 ? "+" : "−"} ${F(x.r)}`)).join(" ");
+    return {
+      answer: F(miss),
+      lines: [
+        t(`Known units together give ${expr} = ${F(known)} per ${u1}.`,
+          `ज्ञात इकाइयाँ मिलकर प्रति ${u1} ${expr} = ${F(known)} देती हैं।`,
+          `ਜਾਣੀਆਂ ਇਕਾਈਆਂ ਮਿਲ ਕੇ ਪ੍ਰਤੀ ${u1} ${expr} = ${F(known)} ਦਿੰਦੀਆਂ ਹਨ।`),
+        negative
+          ? t(`The extra unit pulls this down to ${F(net)}, so its rate = ${F(known)} − ${F(net)} = ${F(miss)} per ${u1}.`,
+            `अतिरिक्त इकाई इसे घटाकर ${F(net)} कर देती है, इसलिए उसकी दर = ${F(known)} − ${F(net)} = ${F(miss)} प्रति ${u1}।`,
+            `ਵਾਧੂ ਇਕਾਈ ਇਸ ਨੂੰ ਘਟਾ ਕੇ ${F(net)} ਕਰ ਦਿੰਦੀ ਹੈ, ਇਸ ਲਈ ਉਸਦੀ ਦਰ = ${F(known)} − ${F(net)} = ${F(miss)} ਪ੍ਰਤੀ ${u1}।`)
+          : t(`The extra unit raises this to ${F(net)}, so its rate = ${F(net)} − ${F(known)} = ${F(miss)} per ${u1}.`,
+            `अतिरिक्त इकाई इसे बढ़ाकर ${F(net)} कर देती है, इसलिए उसकी दर = ${F(net)} − ${F(known)} = ${F(miss)} प्रति ${u1}।`,
+            `ਵਾਧੂ ਇਕਾਈ ਇਸ ਨੂੰ ਵਧਾ ਕੇ ${F(net)} ਕਰ ਦਿੰਦੀ ਹੈ, ਇਸ ਲਈ ਉਸਦੀ ਦਰ = ${F(net)} − ${F(known)} = ${F(miss)} ਪ੍ਰਤੀ ${u1}।`),
+      ],
+    };
+  },
+
+  findCompletionTimeDifferenceBetweenTeams: (p, { t, dur, u1 }) => {
+    const a = frList(p.teamATimes), b = frList(p.teamBTimes);
+    if (a.length !== 2 || b.length !== 2) return null;
+    const team = (xs: Fr[]) => {
+      const L = lcmFr(xs), per = xs.map((x) => div(L, x)), all = sum(per);
+      return { L, per, all, T: div(L, all) };
+    };
+    const A = team(a), B = team(b);
+    const gap = A.T.n * B.T.d >= B.T.n * A.T.d ? sub(A.T, B.T) : sub(B.T, A.T);
+    const [big, small] = A.T.n * B.T.d >= B.T.n * A.T.d ? [A.T, B.T] : [B.T, A.T];
+    const line = (x: ReturnType<typeof team>, xs: Fr[], en: string, hi: string, pa: string) =>
+      t(`${en}: total work = LCM of ${list(xs.map(F))} = ${F(x.L)} units; per ${u1} ${plus(x.per)} = ${F(x.all)}; time = ${F(x.L)} ÷ ${F(x.all)} = ${dur(x.T)}.`,
+        `${hi}: कुल काम = ${list(xs.map(F))} का ल.स.प. = ${F(x.L)} इकाई; प्रति ${u1} ${plus(x.per)} = ${F(x.all)}; समय = ${F(x.L)} ÷ ${F(x.all)} = ${dur(x.T)}।`,
+        `${pa}: ਕੁੱਲ ਕੰਮ = ${list(xs.map(F))} ਦਾ ਲ.ਸ.ਵ. = ${F(x.L)} ਇਕਾਈਆਂ; ਪ੍ਰਤੀ ${u1} ${plus(x.per)} = ${F(x.all)}; ਸਮਾਂ = ${F(x.L)} ÷ ${F(x.all)} = ${dur(x.T)}।`);
+    return {
+      answer: dur(gap),
+      lines: [
+        line(A, a, "First team", "पहली टीम", "ਪਹਿਲੀ ਟੀਮ"),
+        line(B, b, "Second team", "दूसरी टीम", "ਦੂਜੀ ਟੀਮ"),
+        t(`Difference = ${F(big)} − ${F(small)} = ${dur(gap)}.`,
+          `अंतर = ${F(big)} − ${F(small)} = ${dur(gap)}।`,
+          `ਅੰਤਰ = ${F(big)} − ${F(small)} = ${dur(gap)}।`),
+      ],
+    };
+  },
+};
+
+/** pairwise times (A+B, B+C, C+A) → all three together, or one person alone */
+function pairwise(p: Record<string, unknown>, { t, dur, u1 }: Ctx, target: number | null): TmwStepResult | null {
+  const pw = p.pairwiseTimes as { ab?: unknown; bc?: unknown; ca?: unknown } | undefined;
+  if (!pw) return null;
+  const ab = parse(pw.ab), bc = parse(pw.bc), ca = parse(pw.ca);
+  const L = lcmFr([ab, bc, ca]);
+  const rAB = div(L, ab), rBC = div(L, bc), rCA = div(L, ca);
+  const twice = add(add(rAB, rBC), rCA), all = div(twice, fr(2));
+  const lines = [
+    totalLine(t, [ab, bc, ca], L),
+    t(`Per ${u1}: A + B = ${F(L)} ÷ ${F(ab)} = ${F(rAB)}, B + C = ${F(L)} ÷ ${F(bc)} = ${F(rBC)}, C + A = ${F(L)} ÷ ${F(ca)} = ${F(rCA)} units.`,
+      `प्रति ${u1}: A + B = ${F(L)} ÷ ${F(ab)} = ${F(rAB)}, B + C = ${F(L)} ÷ ${F(bc)} = ${F(rBC)}, C + A = ${F(L)} ÷ ${F(ca)} = ${F(rCA)} इकाई।`,
+      `ਪ੍ਰਤੀ ${u1}: A + B = ${F(L)} ÷ ${F(ab)} = ${F(rAB)}, B + C = ${F(L)} ÷ ${F(bc)} = ${F(rBC)}, C + A = ${F(L)} ÷ ${F(ca)} = ${F(rCA)} ਇਕਾਈਆਂ।`),
+    t(`Adding the three pairs counts everyone twice: 2(A + B + C) = ${F(rAB)} + ${F(rBC)} + ${F(rCA)} = ${F(twice)}, so A + B + C = ${F(all)} units per ${u1}.`,
+      `तीनों जोड़ों को जोड़ने पर हर व्यक्ति दो बार गिना जाता है: 2(A + B + C) = ${F(rAB)} + ${F(rBC)} + ${F(rCA)} = ${F(twice)}, इसलिए A + B + C = ${F(all)} इकाई प्रति ${u1}।`,
+      `ਤਿੰਨਾਂ ਜੋੜਿਆਂ ਨੂੰ ਜੋੜਨ ਨਾਲ ਹਰ ਵਿਅਕਤੀ ਦੋ ਵਾਰ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ: 2(A + B + C) = ${F(rAB)} + ${F(rBC)} + ${F(rCA)} = ${F(twice)}, ਇਸ ਲਈ A + B + C = ${F(all)} ਇਕਾਈਆਂ ਪ੍ਰਤੀ ${u1}।`),
+  ];
+  if (target === null) {
+    const T = div(L, all);
+    lines.push(t(`All three together take ${F(L)} ÷ ${F(all)} = ${dur(T)}.`,
+      `तीनों मिलकर ${F(L)} ÷ ${F(all)} = ${dur(T)} लेंगे।`,
+      `ਤਿੰਨੇ ਮਿਲ ਕੇ ${F(L)} ÷ ${F(all)} = ${dur(T)} ਲੈਣਗੇ।`));
+    return { answer: dur(T), lines };
+  }
+  const other = [rBC, rCA, rAB][target], pair = ["B + C", "C + A", "A + B"][target], who = LETTERS[target];
+  if (!other || !pair || !who) return null;
+  const one = sub(all, other);
+  if (one.n <= 0) return null;
+  const T = div(L, one);
+  lines.push(t(`${who} = (A + B + C) − (${pair}) = ${F(all)} − ${F(other)} = ${F(one)} units per ${u1}, so ${who} alone takes ${F(L)} ÷ ${F(one)} = ${dur(T)}.`,
+    `${who} = (A + B + C) − (${pair}) = ${F(all)} − ${F(other)} = ${F(one)} इकाई प्रति ${u1}, इसलिए ${who} को अकेले ${F(L)} ÷ ${F(one)} = ${dur(T)} लगेंगे।`,
+    `${who} = (A + B + C) − (${pair}) = ${F(all)} − ${F(other)} = ${F(one)} ਇਕਾਈਆਂ ਪ੍ਰਤੀ ${u1}, ਇਸ ਲਈ ${who} ਨੂੰ ਇਕੱਲੇ ${F(L)} ÷ ${F(one)} = ${dur(T)} ਲੱਗਣਗੇ।`));
+  return { answer: dur(T), lines };
+}
+
+const ALL_BUILDERS: Record<string, Builder> = { ...BUILDERS, ...CP002_BUILDERS };
+
+export const TMW_STEP_EXPLANATION_SOLVE_MODES: readonly string[] = Object.freeze(Object.keys(ALL_BUILDERS));
 
 /**
  * Returns the step lines (ending with the answer line), or null when there is
@@ -391,7 +723,7 @@ export function buildTmwStepExplanation(
   language: TmwLang,
   answerText: string,
 ): string[] | null {
-  const builder = BUILDERS[solveMode];
+  const builder = ALL_BUILDERS[solveMode];
   if (!builder || !parameters || typeof parameters !== "object") return null;
   const params = parameters as Record<string, unknown>;
   const unitKey = String(params.timeUnit ?? "") as UnitKey;
@@ -406,7 +738,11 @@ export function buildTmwStepExplanation(
     if (!result) return null;
     if (tokens(result.answer) !== tokens(answerText)) return null;
     const close = t(`Answer: ${answerText}.`, `उत्तर: ${answerText}।`, `ਉੱਤਰ: ${answerText}।`);
-    return [...result.lines, close];
+    // "1 units" → "1 unit", "1 ਇਕਾਈਆਂ" → "1 ਇਕਾਈ" (only a bare whole 1, never 11 or 1/2)
+    const lines = result.lines.map((line) => line
+      .replace(/(?<![\d}])1 units\b/gu, "1 unit")
+      .replace(/(?<![\d}])1 ਇਕਾਈਆਂ/gu, "1 ਇਕਾਈ"));
+    return [...lines, close];
   } catch {
     return null;
   }

@@ -65,7 +65,7 @@ function output(p: TmwCp002Parameters, language: TmwLocalizedLanguage): string {
 }
 
 function agentLabel(p: TmwCp002Parameters, index: number, language: TmwLocalizedLanguage): string {
-  return `${agent(p, language)} ${"ABC"[index] ?? index + 1}`;
+  return `${agent(p, language)} ${"ABCDE"[index] ?? index + 1}`;
 }
 
 function joinFacts(values: readonly string[], language: TmwLocalizedLanguage): string {
