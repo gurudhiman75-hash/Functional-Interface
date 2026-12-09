@@ -2487,7 +2487,223 @@ const CP009_BUILDERS: Record<string, Builder> = {
   },
 };
 
-const ALL_BUILDERS: Record<string, Builder> = { ...BUILDERS, ...CP002_BUILDERS, ...CP003_BUILDERS, ...CP004_BUILDERS, ...CP005_BUILDERS, ...CP006_BUILDERS, ...CP007_BUILDERS, ...CP009_BUILDERS };
+/* ------------------------------------------------------------------------ */
+/* TMW-CP-010: pipes switched on/off in stages, cycles and level control    */
+
+interface PStage { pipes: Pipe[]; dur: Fr | null; idle: boolean }
+const stagesOf = (v: unknown): PStage[] => (Array.isArray(v) ? v.map((s: any) => ({ pipes: pipesOf(s?.pipes), dur: s?.duration === undefined || s?.duration === null ? null : parse(s.duration), idle: !!s?.idle })) : []);
+const allTimes = (st: PStage[]) => uniqFr(st.flatMap((s) => s.pipes.map((p) => p.time)));
+/** "A + C − B: 3 + 2 − 1 = 4" (signed units per hour) */
+function stageRate(st: PStage, L: Fr): { who: string; expr: string; net: Fr } {
+  const net = netOf(st.pipes, L);
+  const who = st.pipes.map((p, i) => `${i ? (p.sign < 0 ? " − " : " + ") : ""}${p.who}`).join("");
+  const parts = st.pipes.map((p, i) => `${p.sign < 0 ? (i ? " − " : "−") : i ? " + " : ""}${F(div(L, p.time))}`).join("");
+  return { who, expr: st.pipes.length > 1 ? `${parts} = ${Fs(net)}` : Fs(net), net };
+}
+function tankLine(c: Ctx, ts: Fr[], L: Fr): string {
+  const tl = list(ts.map(F));
+  return ts.length > 1
+    ? c.t(`Let the tank = LCM of ${tl} = ${F(L)} units.`, `टंकी = ${tl} का ल.स.प. = ${F(L)} इकाई मानें।`, `ਟੈਂਕੀ = ${tl} ਦਾ ਲ.ਸ.ਵ. = ${F(L)} ਇਕਾਈਆਂ ਮੰਨੋ।`)
+    : c.t(`Let the tank = ${F(L)} units.`, `टंकी = ${F(L)} इकाई मानें।`, `ਟੈਂਕੀ = ${F(L)} ਇਕਾਈਆਂ ਮੰਨੋ।`);
+}
+function startLine(c: Ctx, l0: Fr, L: Fr): string | null {
+  if (l0.n === 0) return null;
+  const u = mul(l0, L);
+  return c.t(`It starts ${F(l0)} full: ${F(l0)} × ${F(L)} = ${F(u)} units.`, `शुरुआत में ${F(l0)} भरी: ${F(l0)} × ${F(L)} = ${F(u)} इकाई।`, `ਸ਼ੁਰੂ ਵਿੱਚ ${F(l0)} ਭਰੀ: ${F(l0)} × ${F(L)} = ${F(u)} ਇਕਾਈਆਂ।`);
+}
+/** one fixed-length stage; returns the new level */
+function stageLine(c: Ctx, st: PStage, L: Fr, level: Fr, dur: Fr): { line: string; level: Fr } {
+  if (st.idle || st.pipes.length === 0) {
+    return { level, line: c.t(`Next ${c.dur(dur)}: no flow, level stays ${F(level)} units.`, `अगले ${c.dur(dur)}: कोई प्रवाह नहीं, स्तर ${F(level)} इकाई ही रहता है।`, `ਅਗਲੇ ${c.dur(dur)}: ਕੋਈ ਵਹਾਅ ਨਹੀਂ, ਪੱਧਰ ${F(level)} ਇਕਾਈਆਂ ਹੀ ਰਹਿੰਦਾ ਹੈ।`) };
+  }
+  const r = stageRate(st, L), ch = mul(r.net, dur), next = add(level, ch);
+  return { level: next, line: c.t(`${c.dur(dur)} with ${r.who} (${r.expr} per ${c.u1}): ${F(level)} ${ch.n < 0 ? "−" : "+"} ${F(absFr(r.net))} × ${F(dur)} = ${F(next)} units.`,
+    `${c.durO(dur)} तक ${r.who} (${r.expr} प्रति ${c.u1}): ${F(level)} ${ch.n < 0 ? "−" : "+"} ${F(absFr(r.net))} × ${F(dur)} = ${F(next)} इकाई।`,
+    `${c.dur(dur)} ਤੱਕ ${r.who} (${r.expr} ਪ੍ਰਤੀ ${c.u1}): ${F(level)} ${ch.n < 0 ? "−" : "+"} ${F(absFr(r.net))} × ${F(dur)} = ${F(next)} ਇਕਾਈਆਂ।`) };
+}
+function finishStageLine(c: Ctx, st: PStage, L: Fr, left: Fr): { line: string; t: Fr } | null {
+  const r = stageRate(st, L);
+  if (r.net.n === 0) return null;
+  const t = div(absFr(left), absFr(r.net));
+  return { t, line: c.t(`Then with ${r.who} (${r.expr} per ${c.u1}), the last ${F(absFr(left))} units take ${F(absFr(left))} ÷ ${F(absFr(r.net))} = ${c.dur(t)}.`,
+    `फिर ${r.who} (${r.expr} प्रति ${c.u1}) बाकी ${F(absFr(left))} इकाई: ${F(absFr(left))} ÷ ${F(absFr(r.net))} = ${c.dur(t)}।`,
+    `ਫਿਰ ${r.who} (${r.expr} ਪ੍ਰਤੀ ${c.u1}) ਬਾਕੀ ${F(absFr(left))} ਇਕਾਈਆਂ: ${F(absFr(left))} ÷ ${F(absFr(r.net))} = ${c.dur(t)}।`) };
+}
+/** fixed stages, then the last stage runs until full/empty */
+function stagedTank(p: Record<string, unknown>, c: Ctx): { lines: string[]; T: Fr; level: Fr; L: Fr } | null {
+  const st = stagesOf(p.stages), ts = allTimes(st), L = lcmFr(ts), l0 = lvl(p.initialLevel);
+  const target = String(p.targetBoundary) === "EMPTY" ? fr(0) : L;
+  const lines = [tankLine(c, ts, L)];
+  const sl = startLine(c, l0, L); if (sl) lines.push(sl);
+  let level = mul(l0, L), T = fr(0);
+  for (let i = 0; i < st.length; i++) {
+    const s = st[i]!, last = i === st.length - 1;
+    if (!last || (s.dur && p.targetBoundary === undefined)) {
+      if (!s.dur) return null;
+      const r = s.pipes.length ? netOf(s.pipes, L) : fr(0), end = add(level, mul(r, s.dur));
+      const crosses = p.targetBoundary !== undefined && (target.n === 0 ? end.n <= 0 : sub(end, L).n >= 0);
+      if (crosses && !last) return null;
+      const o = stageLine(c, s, L, level, s.dur); lines.push(o.line); level = o.level; T = add(T, s.dur);
+      continue;
+    }
+    const left = sub(target, level), f = finishStageLine(c, s, L, left);
+    if (!f || Math.sign(left.n) !== Math.sign(netOf(s.pipes, L).n)) return null;
+    lines.push(f.line); T = add(T, f.t); level = target;
+  }
+  return { lines, T, level, L };
+}
+function stagedTime(p: Record<string, unknown>, c: Ctx): TmwStepResult | null {
+  const r = stagedTank(p, c);
+  if (!r) return null;
+  const st = stagesOf(p.stages);
+  const parts = [...st.slice(0, -1).map((s) => s.dur!), sub(r.T, sum(st.slice(0, -1).map((s) => s.dur!)))];
+  return { answer: c.dur(r.T), lines: [...r.lines, totalTimeLine(c.t, c, parts)] };
+}
+
+/** repeating pipe cycle until full/empty (like alternate-day work, but with a level) */
+function tankCycle(p: Record<string, unknown>, c: Ctx) {
+  const raw = stagesOf(p.cycle), k0 = Number(p.startingCycleIndex ?? 0);
+  if (!raw.length) return null;
+  const cyc = [...raw.slice(k0), ...raw.slice(0, k0)];
+  const ts = allTimes(cyc), L = lcmFr(ts), l0 = lvl(p.initialLevel), empty = String(p.targetBoundary) === "EMPTY", target = empty ? fr(0) : L;
+  const nets = cyc.map((s) => netOf(s.pipes, L)), Wc = sum(cyc.map((s, i) => mul(nets[i]!, s.dur!))), Tc = sum(cyc.map((s) => s.dur!));
+  const start = mul(l0, L);
+  for (let k = 0; k < 500; k++) {
+    let level = add(start, mul(fr(k), Wc));
+    for (let i = 0; i < cyc.length; i++) {
+      const s = cyc[i]!, n = nets[i]!, end = add(level, mul(n, s.dur!));
+      const hit = empty ? n.n < 0 && end.n <= 0 : n.n > 0 && sub(end, L).n >= 0;
+      if (hit) {
+        const t = div(absFr(sub(target, level)), absFr(n));
+        const T = add(add(mul(fr(k), Tc), sum(cyc.slice(0, i).map((x) => x.dur!))), t);
+        return { cyc, L, ts, l0, start, nets, Wc, Tc, n: k, i, t, T, empty, target };
+      }
+      level = end;
+    }
+  }
+  return null;
+}
+function tankCycleLines(c: Ctx, r: NonNullable<ReturnType<typeof tankCycle>>): string[] {
+  const lines = [tankLine(c, r.ts, r.L)];
+  const sl = startLine(c, r.l0, r.L); if (sl) lines.push(sl);
+  const desc = r.cyc.map((s, i) => `${stageRate(s, r.L).who} ${c.dur(s.dur!)}: ${Fs(r.nets[i]!)} × ${F(s.dur!)}`).join(", ");
+  lines.push(c.t(`One cycle (${desc}) = ${Fs(r.Wc)} units in ${c.dur(r.Tc)}.`, `एक चक्र (${desc}) = ${Fs(r.Wc)} इकाई, ${c.durO(r.Tc)} में।`, `ਇੱਕ ਚੱਕਰ (${desc}) = ${Fs(r.Wc)} ਇਕਾਈਆਂ, ${c.durO(r.Tc)} ਵਿੱਚ।`));
+  lines.push(c.t(`Careful: the tank can ${r.empty ? "empty" : "fill"} in the middle of a cycle, so check after each ${r.empty ? "draining" : "filling"} turn, not only at cycle ends.`,
+    `ध्यान दें: टंकी चक्र के बीच में ही ${r.empty ? "खाली" : "भर"} सकती है, इसलिए केवल चक्र के अंत में नहीं, हर ${r.empty ? "खाली करने" : "भरने"} वाली बारी के बाद जाँचें।`,
+    `ਧਿਆਨ ਦਿਓ: ਟੈਂਕੀ ਚੱਕਰ ਦੇ ਵਿਚਕਾਰ ਹੀ ${r.empty ? "ਖ਼ਾਲੀ" : "ਭਰ"} ਸਕਦੀ ਹੈ, ਇਸ ਲਈ ਸਿਰਫ਼ ਚੱਕਰ ਦੇ ਅੰਤ ਤੇ ਨਹੀਂ, ਹਰ ${r.empty ? "ਖ਼ਾਲੀ ਕਰਨ" : "ਭਰਨ"} ਵਾਲੀ ਵਾਰੀ ਤੋਂ ਬਾਅਦ ਜਾਂਚੋ।`));
+  let level = add(r.start, mul(fr(r.n), r.Wc));
+  if (r.n > 0) lines.push(c.t(`${r.n} full ${r.n === 1 ? "cycle" : "cycles"} (${c.dur(mul(fr(r.n), r.Tc))}): ${F(r.start)} ${r.Wc.n < 0 ? "−" : "+"} ${r.n} × ${F(absFr(r.Wc))} = ${F(level)} units.`,
+    `${r.n} पूरे चक्र (${c.dur(mul(fr(r.n), r.Tc))}): ${F(r.start)} ${r.Wc.n < 0 ? "−" : "+"} ${r.n} × ${F(absFr(r.Wc))} = ${F(level)} इकाई।`,
+    `${r.n} ਪੂਰੇ ਚੱਕਰ (${c.dur(mul(fr(r.n), r.Tc))}): ${F(r.start)} ${r.Wc.n < 0 ? "−" : "+"} ${r.n} × ${F(absFr(r.Wc))} = ${F(level)} ਇਕਾਈਆਂ।`));
+  for (let i = 0; i < r.i; i++) { const o = stageLine(c, r.cyc[i]!, r.L, level, r.cyc[i]!.dur!); lines.push(o.line); level = o.level; }
+  const f = finishStageLine(c, r.cyc[r.i]!, r.L, sub(r.target, level));
+  if (f) lines.push(f.line);
+  return lines;
+}
+function cycleTotal(c: Ctx, r: NonNullable<ReturnType<typeof tankCycle>>): string {
+  const parts = [...(r.n ? [mul(fr(r.n), r.Tc)] : []), ...r.cyc.slice(0, r.i).map((s) => s.dur!), r.t];
+  return parts.length > 1 ? totalTimeLine(c.t, c, parts) : c.t(`Total time = ${c.dur(r.T)}.`, `कुल समय = ${c.dur(r.T)}।`, `ਕੁੱਲ ਸਮਾਂ = ${c.dur(r.T)}।`);
+}
+const cycleTank: Builder = (p, c) => { const r = tankCycle(p, c); return r && { answer: c.dur(r.T), lines: [...tankCycleLines(c, r), cycleTotal(c, r)] }; };
+
+/** solve the length s of stage 0 so that stage0·s + stage1·(T − s) = boundary */
+function splitTime(p: Record<string, unknown>, c: Ctx, T: Fr) {
+  const st = stagesOf(p.stages);
+  if (st.length !== 2) return null;
+  const ts = allTimes(st), L = lcmFr(ts), l0 = mul(lvl(p.initialLevel), L), r0 = netOf(st[0]!.pipes, L), r1 = netOf(st[1]!.pipes, L);
+  const need = sub(L, l0), dr = sub(r0, r1);
+  if (dr.n === 0) return null;
+  const s = div(sub(need, mul(r1, T)), dr);
+  const lines = [tankLine(c, ts, L),
+    c.t(`Rates: before the change ${stageRate(st[0]!, L).expr}, after it ${stageRate(st[1]!, L).expr} units per ${c.u1}.`, `दरें: बदलाव से पहले ${stageRate(st[0]!, L).expr}, बाद में ${stageRate(st[1]!, L).expr} इकाई प्रति ${c.u1}।`, `ਦਰਾਂ: ਬਦਲਾਅ ਤੋਂ ਪਹਿਲਾਂ ${stageRate(st[0]!, L).expr}, ਬਾਅਦ ਵਿੱਚ ${stageRate(st[1]!, L).expr} ਇਕਾਈਆਂ ਪ੍ਰਤੀ ${c.u1}।`),
+    c.t(`If the change comes after \\(s\\) ${c.u1}s: \\(${isOne(r0) ? "" : Fs(r0)}s + ${isOne(r1) ? "" : Fs(r1)}(${F(T)} - s) = ${F(need)}\\), so \\(s = ${F(s)}\\).`.replace(/\+ −/gu, "− "),
+      `यदि बदलाव \\(s\\) बाद हो: \\(${isOne(r0) ? "" : Fs(r0)}s + ${isOne(r1) ? "" : Fs(r1)}(${F(T)} - s) = ${F(need)}\\), इसलिए \\(s = ${F(s)}\\)।`.replace(/\+ −/gu, "− "),
+      `ਜੇ ਬਦਲਾਅ \\(s\\) ਬਾਅਦ ਹੋਵੇ: \\(${isOne(r0) ? "" : Fs(r0)}s + ${isOne(r1) ? "" : Fs(r1)}(${F(T)} - s) = ${F(need)}\\), ਇਸ ਲਈ \\(s = ${F(s)}\\)।`.replace(/\+ −/gu, "− "))];
+  return { s, lines };
+}
+
+const CP010_BUILDERS: Record<string, Builder> = {
+  findCompletionAfterDelayedActivation: stagedTime,
+  findCompletionAfterDelayedDeactivation: stagedTime,
+  findCompletionWithMultipleStaggeredEvents: stagedTime,
+  findCompletionWithInterruptedFlow: stagedTime,
+  findCompletionFromPartialLevelAndStages: stagedTime,
+  findCompletionAfterThresholdSwitch: stagedTime,
+  findFinalLevelAfterStagedSchedule: (p, c) => {
+    const r = stagedTank({ ...p, targetBoundary: undefined }, c);
+    if (!r) return null;
+    const f = div(r.level, r.L);
+    if (f.n < 0 || f.n > f.d) return null;
+    return { answer: F(f), lines: [...r.lines, c.t(`Level = ${F(r.level)}/${F(r.L)} = ${F(f)} of the tank.`, `स्तर = ${F(r.level)}/${F(r.L)} = टंकी का ${F(f)}।`, `ਪੱਧਰ = ${F(r.level)}/${F(r.L)} = ਟੈਂਕੀ ਦਾ ${F(f)}।`)] };
+  },
+  findEventTimeFromKnownCompletion: (p, c) => {
+    const r = splitTime(p, c, parse(p.knownCompletionTime));
+    return r && r.s.n > 0 ? { answer: F(r.s), lines: r.lines } : null;
+  },
+  findScheduleAdjustmentForDeadline: (p, c) => {
+    const r = splitTime(p, c, parse(p.requiredDeadline ?? p.knownCompletionTime)), base = parse(p.adjustmentBaseDuration);
+    if (!r) return null;
+    const diff = absFr(sub(base, r.s)), earlier = sub(base, r.s).n > 0;
+    return { answer: F(diff), lines: [...r.lines,
+      c.t(`Planned change at ${c.dur(base)}, so move it ${F(base)} − ${F(r.s)} = ${c.dur(diff)} ${earlier ? "earlier" : "later"}.`.replace(`${F(base)} − ${F(r.s)}`, earlier ? `${F(base)} − ${F(r.s)}` : `${F(r.s)} − ${F(base)}`),
+        `योजना में बदलाव ${c.dur(base)} पर था, इसलिए इसे ${earlier ? `${F(base)} − ${F(r.s)}` : `${F(r.s)} − ${F(base)}`} = ${c.dur(diff)} ${earlier ? "पहले" : "बाद में"} करें।`,
+        `ਯੋਜਨਾ ਵਿੱਚ ਬਦਲਾਅ ${c.dur(base)} ਤੇ ਸੀ, ਇਸ ਲਈ ਇਸਨੂੰ ${earlier ? `${F(base)} − ${F(r.s)}` : `${F(r.s)} − ${F(base)}`} = ${c.dur(diff)} ${earlier ? "ਪਹਿਲਾਂ" : "ਬਾਅਦ ਵਿੱਚ"} ਕਰੋ।`)] };
+  },
+  findRequiredFinalStageRate: (p, c) => {
+    const st = stagesOf(p.stages), T = parse(p.knownCompletionTime);
+    if (st.length !== 2 || !st[0]!.dur) return null;
+    const d0 = st[0]!.dur, done = sum(st[0]!.pipes.map((x) => mul(fr(x.sign), div(d0, x.time)))), l0 = lvl(p.initialLevel);
+    const left = sub(sub(ONE, l0), done), d1 = sub(T, d0), rate = div(left, d1);
+    if (left.n <= 0 || d1.n <= 0) return null;
+    return { answer: F(rate), lines: [
+      c.t(`First ${c.dur(d0)}: ${st[0]!.pipes.map((x) => `${F(d0)} ÷ ${F(x.time)}`).join(" + ")} = ${F(done)} of the tank.`, `पहले ${c.dur(d0)}: ${st[0]!.pipes.map((x) => `${F(d0)} ÷ ${F(x.time)}`).join(" + ")} = टंकी का ${F(done)}।`, `ਪਹਿਲੇ ${c.dur(d0)}: ${st[0]!.pipes.map((x) => `${F(d0)} ÷ ${F(x.time)}`).join(" + ")} = ਟੈਂਕੀ ਦਾ ${F(done)}।`),
+      c.t(`Left = 1${l0.n ? ` − ${F(l0)}` : ""} − ${F(done)} = ${F(left)}, in ${F(T)} − ${F(d0)} = ${c.dur(d1)}.`, `बाकी = 1${l0.n ? ` − ${F(l0)}` : ""} − ${F(done)} = ${F(left)}, ${F(T)} − ${F(d0)} = ${c.durO(d1)} में।`, `ਬਾਕੀ = 1${l0.n ? ` − ${F(l0)}` : ""} − ${F(done)} = ${F(left)}, ${F(T)} − ${F(d0)} = ${c.durO(d1)} ਵਿੱਚ।`),
+      c.t(`Required rate = ${F(left)} ÷ ${F(d1)} = ${F(rate)} of the tank per ${c.u1}.`, `आवश्यक दर = ${F(left)} ÷ ${F(d1)} = प्रति ${c.u1} टंकी का ${F(rate)}।`, `ਲੋੜੀਂਦੀ ਦਰ = ${F(left)} ÷ ${F(d1)} = ਪ੍ਰਤੀ ${c.u1} ਟੈਂਕੀ ਦਾ ${F(rate)}।`)] };
+  },
+  findCapacityFromStagedPhysicalFlows: (p, c) => {
+    const st = Array.isArray(p.physicalStages) ? p.physicalStages as any[] : [];
+    if (!st.length) return null;
+    const parts = st.map((s) => ({ f: parse(s.netFlowLitresPerHour), d: parse(s.duration) })), tot = sum(parts.map((x) => mul(x.f, x.d)));
+    const frac = parse(p.capacityFraction ?? 1), cap = div(tot, frac);
+    const expr = parts.map((x) => `${F(x.f)} × ${F(x.d)}`).join(" + ");
+    return { answer: grp(cap), lines: [
+      c.t(`Water in each stage = flow × time.`, `हर चरण में पानी = प्रवाह × समय।`, `ਹਰ ਪੜਾਅ ਵਿੱਚ ਪਾਣੀ = ਵਹਾਅ × ਸਮਾਂ।`),
+      c.t(`Total = ${expr} = ${grp(tot)} ${LITRES(c)}${isOne(frac) ? "" : `, which is ${F(frac)} of the tank`}.`, `कुल = ${expr} = ${grp(tot)} ${LITRES(c)}${isOne(frac) ? "" : `, जो टंकी का ${F(frac)} है`}।`, `ਕੁੱਲ = ${expr} = ${grp(tot)} ${LITRES(c)}${isOne(frac) ? "" : `, ਜੋ ਟੈਂਕੀ ਦਾ ${F(frac)} ਹੈ`}।`),
+      ...(isOne(frac) ? [] : [c.t(`Capacity = ${grp(tot)} ÷ ${F(frac)} = ${grp(cap)}.`, `क्षमता = ${grp(tot)} ÷ ${F(frac)} = ${grp(cap)}।`, `ਸਮਰੱਥਾ = ${grp(tot)} ÷ ${F(frac)} = ${grp(cap)}।`)])] };
+  },
+  findCompletionWithAlternatingPipes: cycleTank,
+  findCompletionWithPeriodicSchedule: cycleTank,
+  findCompletionFromArbitraryCyclePhase: cycleTank,
+  findBoundaryEventTimeUnderSchedule: cycleTank,
+  findFullCycleCountToBoundary: (p, c) => {
+    const r = tankCycle(p, c);
+    return r && { answer: String(r.n), lines: [...tankCycleLines(c, r),
+      c.t(`So ${r.n} complete cycles pass before the tank ${r.empty ? "empties" : "fills"} in the next one.`, `इसलिए ${r.n} पूरे चक्रों के बाद अगले चक्र में टंकी ${r.empty ? "खाली" : "भर"} जाती है।`, `ਇਸ ਲਈ ${r.n} ਪੂਰੇ ਚੱਕਰਾਂ ਤੋਂ ਬਾਅਦ ਅਗਲੇ ਚੱਕਰ ਵਿੱਚ ਟੈਂਕੀ ${r.empty ? "ਖ਼ਾਲੀ" : "ਭਰ"} ਜਾਂਦੀ ਹੈ।`)] };
+  },
+  findTerminalActiveSegment: (p, c) => {
+    const r = tankCycle(p, c);
+    if (!r) return null;
+    const who = stageRate(r.cyc[r.i]!, r.L).who;
+    return { answer: "", lines: [...tankCycleLines(c, r),
+      c.t(`${c.dur(r.t)} fits inside ${who}'s turn, so the tank ${r.empty ? "empties" : "fills"} during ${who}'s interval.`, `${c.dur(r.t)}, ${who} की बारी के अंदर है, इसलिए टंकी ${who} वाले समय में ${r.empty ? "खाली होती" : "भरती"} है।`, `${c.dur(r.t)}, ${who} ਦੀ ਵਾਰੀ ਦੇ ਅੰਦਰ ਹੈ, ਇਸ ਲਈ ਟੈਂਕੀ ${who} ਵਾਲੇ ਸਮੇਂ ਵਿੱਚ ${r.empty ? "ਖ਼ਾਲੀ ਹੁੰਦੀ" : "ਭਰਦੀ"} ਹੈ।`)] };
+  },
+  findAutomaticLevelControlCompletion: (p, c) => {
+    const lc = (p.levelControl ?? {}) as Record<string, unknown>;
+    const off = pipesOf(lc.offPipes), on = pipesOf(lc.onPipes), lo = lvl(lc.lower), hi = lvl(lc.upper), hits = Number(lc.targetUpperHits ?? 1), l0 = lvl(p.initialLevel);
+    if (!isOne(div(l0, hi))) return null;
+    const ts = uniqFr([...off, ...on].map((x) => x.time)), L = lcmFr(ts), dn = netOf(off, L), up = netOf(on, L);
+    if (dn.n >= 0 || up.n <= 0) return null;
+    const band = mul(sub(hi, lo), L), tDown = div(band, absFr(dn)), tUp = div(band, up), cyc = add(tDown, tUp), T = mul(fr(hits), cyc);
+    return { answer: c.dur(T), lines: [tankLine(c, ts, L),
+      c.t(`Between ${F(hi)} and ${F(lo)} full lies ${F(sub(hi, lo))} × ${F(L)} = ${F(band)} units.`, `${F(hi)} और ${F(lo)} भराव के बीच ${F(sub(hi, lo))} × ${F(L)} = ${F(band)} इकाई है।`, `${F(hi)} ਅਤੇ ${F(lo)} ਭਰਾਅ ਵਿਚਕਾਰ ${F(sub(hi, lo))} × ${F(L)} = ${F(band)} ਇਕਾਈਆਂ ਹਨ।`),
+      c.t(`Draining (${stageRate({ pipes: off, dur: null, idle: false }, L).expr} per ${c.u1}): ${F(band)} ÷ ${F(absFr(dn))} = ${c.dur(tDown)}. Refilling (${stageRate({ pipes: on, dur: null, idle: false }, L).expr} per ${c.u1}): ${F(band)} ÷ ${F(up)} = ${c.dur(tUp)}.`,
+        `खाली होना (${stageRate({ pipes: off, dur: null, idle: false }, L).expr} प्रति ${c.u1}): ${F(band)} ÷ ${F(absFr(dn))} = ${c.dur(tDown)}। फिर भरना (${stageRate({ pipes: on, dur: null, idle: false }, L).expr} प्रति ${c.u1}): ${F(band)} ÷ ${F(up)} = ${c.dur(tUp)}।`,
+        `ਖ਼ਾਲੀ ਹੋਣਾ (${stageRate({ pipes: off, dur: null, idle: false }, L).expr} ਪ੍ਰਤੀ ${c.u1}): ${F(band)} ÷ ${F(absFr(dn))} = ${c.dur(tDown)}। ਫਿਰ ਭਰਨਾ (${stageRate({ pipes: on, dur: null, idle: false }, L).expr} ਪ੍ਰਤੀ ${c.u1}): ${F(band)} ÷ ${F(up)} = ${c.dur(tUp)}।`),
+      c.t(`One round = ${F(tDown)} + ${F(tUp)} = ${c.dur(cyc)}; ${hits} rounds = ${hits} × ${F(cyc)} = ${c.dur(T)}.`, `एक चक्कर = ${F(tDown)} + ${F(tUp)} = ${c.dur(cyc)}; ${hits} चक्कर = ${hits} × ${F(cyc)} = ${c.dur(T)}।`, `ਇੱਕ ਗੇੜ = ${F(tDown)} + ${F(tUp)} = ${c.dur(cyc)}; ${hits} ਗੇੜ = ${hits} × ${F(cyc)} = ${c.dur(T)}।`)] };
+  },
+};
+
+const ALL_BUILDERS: Record<string, Builder> = { ...BUILDERS, ...CP002_BUILDERS, ...CP003_BUILDERS, ...CP004_BUILDERS, ...CP005_BUILDERS, ...CP006_BUILDERS, ...CP007_BUILDERS, ...CP009_BUILDERS, ...CP010_BUILDERS };
 
 export const TMW_STEP_EXPLANATION_SOLVE_MODES: readonly string[] = Object.freeze(Object.keys(ALL_BUILDERS));
 

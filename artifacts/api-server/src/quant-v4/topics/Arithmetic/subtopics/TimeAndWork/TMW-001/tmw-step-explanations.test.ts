@@ -4,7 +4,7 @@ import { getTmw001QuestionStudioQlIds, runTmw001QuestionStudioPipeline } from ".
 import { buildTmwStepExplanation, TMW_STEP_EXPLANATION_SOLVE_MODES } from "./tmw-step-explanations";
 
 const SEEDS = 60;
-const COVERED = ["TMW-CP-001", "TMW-CP-002", "TMW-CP-003", "TMW-CP-004", "TMW-CP-005", "TMW-CP-006", "TMW-CP-007", "TMW-CP-009"] as const;
+const COVERED = ["TMW-CP-001", "TMW-CP-002", "TMW-CP-003", "TMW-CP-004", "TMW-CP-005", "TMW-CP-006", "TMW-CP-007", "TMW-CP-009", "TMW-CP-010"] as const;
 const seenModes = new Set<string>();
 let checked = 0;
 
