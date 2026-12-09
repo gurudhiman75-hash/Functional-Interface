@@ -17,10 +17,10 @@ import { localizeSapQuestionPackage } from "../localization/runtime";
 import { buildSapNativeExplanationV1, buildSapNativeStemV1 } from "./sap-native-layer-v1";
 import { eq, parseExpression, valueOf } from "./sap-exact-stepper-v1";
 
-const isNative = (n: number) => (n >= 1 && n <= 91) || n === 183 || n === 184;
+const isNative = (n: number) => (n >= 1 && n <= 112) || n === 183 || n === 184;
 const SEEDS = Number(process.env.SAP_PACK1_SEEDS ?? 40);
 const LATIN_WORD = /\b[A-Za-z]{2,}\b/gu;
-const ALLOWED = new Set(["x", "y", "A", "B"]);
+const ALLOWED = new Set(["x", "y", "A", "B", "C", "D", "E", "I", "II"]);
 const HI_BAD = /(?:का सटीक मान क्या है|ज्ञात कीजिए मान का|ज्ञात कीजिए अंतिम मान)/u;
 const PA_BAD = /(?:ਦਾ ਸਟੀਕ ਮੁੱਲ ਕੀ ਹੈ|ਕੱਢੋ ਮੁੱਲ ਦਾ|ਕੱਢੋ: ਕੱਢੋ)/u;
 const FLOAT_NOISE = /\d\.\d*?(?:0{6,}|9{6,})\d/u;

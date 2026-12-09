@@ -19,6 +19,7 @@ import { buildSapCp002NativeLines } from "./sap-native-cp002-v1";
 import { buildSapCp003NativeLines } from "./sap-native-cp003-v1";
 import { buildSapCp004NativeLines } from "./sap-native-cp004-v1";
 import { buildSapCp005NativeLines } from "./sap-native-cp005-v1";
+import { buildSapCp006NativeLines } from "./sap-native-cp006-v1";
 import {
   evaluateWithSteps,
   emptyLines,
@@ -52,6 +53,7 @@ export function buildSapNativeExplanationV1(
   if (n >= 34 && n <= 52) return buildSapCp003NativeLines(qlId, stem, answer);
   if ((n >= 53 && n <= 71) || n === 183) return buildSapCp004NativeLines(qlId, stem, answer);
   if ((n >= 72 && n <= 91) || n === 184) return buildSapCp005NativeLines(qlId, stem, answer);
+  if (n >= 92 && n <= 112) return buildSapCp006NativeLines(qlId, stem, answer);
   return undefined;
 }
 
