@@ -9,7 +9,7 @@ import {
   itemExplanation,
 } from "../../../admin-app/src/features/question-studio/quality";
 const rows = getTsdIntegratedReviewRowsForAudit();
-assert.equal(rows.length, 4680);
+assert.equal(rows.length, 4728);
 assert.equal(new Set(rows.map((r) => r.questionId)).size, rows.length);
 for (const r of rows) {
   assert.ok(itemStem(r));
@@ -91,5 +91,5 @@ const mutated = getTsdIntegratedReviewRowsForAudit();
 mutated[0].options![0] = "changed";
 assert.notEqual(getTsdIntegratedReviewRowsForAudit()[0].options![0], "changed");
 console.log(
-  "PASS: 4680 transport-safe TSD review rows; every CP003-CP012 and source-extension selector in all three languages; deterministic unique batches, difficulties, and release locks.",
+  "PASS: 4728 transport-safe TSD review rows; every CP003-CP012 and source-extension selector in all three languages; deterministic unique batches, difficulties, and release locks.",
 );

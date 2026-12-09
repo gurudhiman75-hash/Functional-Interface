@@ -6,6 +6,7 @@ import { cp12WorkedLines, tidyCp12ExplanationLines } from "./cp001-cp002-worked-
 import { TSD_CP001_FROZEN_AUTHORITIES } from "./cp001/freeze-registry";
 import { TSD_CP002_FROZEN_AUTHORITIES } from "./cp002/freeze-registry";
 import { cp3WorkedLines } from "./cp003-worked-explanations";
+import { TSD_CP003_USUAL_TIME_FRACTIONAL_SPEED_ROWS } from "./cp003/usual-time-fractional-speed";
 import { generateCp003EnglishFrozenRecords } from "./cp003/english-frozen";
 import { generateCp003AllApprovedNativeFrozenRows } from "./cp003/localization/native-approved-freeze";
 import { TSD_CP004_APPROVED_ENGLISH_FROZEN_60Q } from "./cp004/english-approved-freeze";
@@ -91,6 +92,15 @@ for (const r of generateCp003AllApprovedNativeFrozenRows() as readonly any[]) {
     seed: String(p.seed), difficulty: difficultyLabel(p.difficulty ?? s.difficulty), stem: String(p.stem),
     options: p.options.map(String), correctIndex: Number(p.correctIndex), answerText: String(p.answerText),
     explanationLines: cp3Explanation(String(p.solveMode), s.input, p.language as Lang, String(p.answerText), p.explanation), fingerprint: String(p.mathematicalFingerprint ?? p.seed), input: s.input,
+  });
+}
+// TSD-QL-143 source extension: usual time from a fractional speed (worked lines built from each question's numbers).
+for (const r of TSD_CP003_USUAL_TIME_FRACTIONAL_SPEED_ROWS) {
+  rows.push({
+    cpId: "TSD-CP-003", qlId: r.permanentQlId, language: r.locale, solveMode: r.solveMode,
+    seed: r.seed, difficulty: r.difficulty, stem: r.stem,
+    options: [...r.options], correctIndex: r.correctIndex, answerText: r.answerText,
+    explanationLines: [...r.explanation.steps], fingerprint: r.canonicalItemId, input: r.input,
   });
 }
 for (const r of TSD_CP004_APPROVED_ENGLISH_FROZEN_60Q as readonly any[]) {
