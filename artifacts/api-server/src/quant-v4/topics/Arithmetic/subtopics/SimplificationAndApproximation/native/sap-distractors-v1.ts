@@ -13,6 +13,8 @@
  * distinct, positive and different from the answer. If any check fails, the
  * original options are kept unchanged.
  */
+import { sapCp008SlipValues } from "./sap-native-cp008-v1";
+import { sapCp009SlipValues } from "./sap-native-cp009-v1";
 import { addRational, divideRational, multiplyRational, subtractRational, type Rational } from "../shared/exact-rational";
 import { R, eq, fmt, parseRationalText } from "./sap-exact-stepper-v1";
 
@@ -306,6 +308,27 @@ function cp001Options(n: number, stem: string, options: readonly string[], corre
   return out;
 }
 
+/** put slip values into the wrong slots (in order), keeping unused originals as fill */
+function withSlips(options: readonly string[], correctIndex: number, answer: string, slips: readonly string[]): string[] | undefined {
+  const ans = parseRationalText(answer);
+  if (!ans) return undefined;
+  const picked: string[] = [];
+  for (const t of slips) {
+    const v = parseRationalText(t);
+    if (!v || eq(v, ans) || v.numerator <= 0n) continue;
+    if (picked.some((p) => eq(parseRationalText(p)!, v))) continue;
+    picked.push(t);
+  }
+  if (!picked.length) return undefined;
+  const out = [...options];
+  const wrongSlots = out.map((_, i) => i).filter((i) => i !== correctIndex);
+  const keep = options.filter((o, i) => i !== correctIndex && !picked.includes(o));
+  const fill = [...picked, ...keep];
+  wrongSlots.forEach((slot, j) => { out[slot] = fill[j]!; });
+  if (new Set(out).size !== out.length || out[correctIndex] !== options[correctIndex]) return undefined;
+  return out;
+}
+
 const positive = (v: Rational) => v.numerator > 0n;
 
 /** Returns the options with misconception distractors, or the original options. */
@@ -316,6 +339,14 @@ export function applySapDistractorsV1(qlId: string, stem: string, options: reado
     if (correctIndex < 0 || correctIndex >= options.length || options[correctIndex]!.trim() !== answer.trim()) return original;
     try {
       return cp001Options(n, stem, options, correctIndex, answer) ?? original;
+    } catch {
+      return original;
+    }
+  }
+  if ([129, 130, 131, 132, 133, 134, 136, 138, 147, 148].includes(n)) {
+    if (correctIndex < 0 || options[correctIndex]!.trim() !== answer.trim()) return original;
+    try {
+      return withSlips(options, correctIndex, answer, n >= 147 ? sapCp009SlipValues(qlId, stem) : sapCp008SlipValues(qlId, stem)) ?? original;
     } catch {
       return original;
     }

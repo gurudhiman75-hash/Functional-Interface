@@ -506,3 +506,31 @@ export function buildSapCp009NativeLines(
     default: return undefined;
   }
 }
+
+/**
+ * Distractor support for QL-147/148: what a student gets by cutting digits
+ * off instead of rounding, rounding to the next coarser place, or rounding
+ * only one factor. Whole-number texts only; callers drop the answer.
+ */
+export function sapCp009SlipValues(qlId: string, stem: string): string[] {
+  const n = Number(qlId.slice(-3));
+  if (n !== 147 && n !== 148) return [];
+  const m = /(\d+(?:\.\d+)?) × (\d+(?:\.\d+)?)\.$/u.exec(stem.trim());
+  const dp = nearestOf(stem);
+  if (!m || dp === undefined) return [];
+  const [x, y] = [m[1]!, m[2]!];
+  const trunc = (t: string) => {
+    const whole = t.split(".")[0]!;
+    if (dp === 0) return whole;
+    return whole.length > -dp ? whole.slice(0, whole.length + dp) + "0".repeat(-dp) : undefined;
+  };
+  const out: string[] = [];
+  const mul = (a?: string, b?: string) => {
+    if (a && b && /^\d+$/u.test(a) && /^\d+$/u.test(b)) out.push((BigInt(a) * BigInt(b)).toString());
+  };
+  mul(trunc(x), trunc(y));
+  mul(roundText(x, dp - 1), roundText(y, dp - 1));
+  mul(roundText(x, dp), y);
+  mul(x, roundText(y, dp));
+  return out;
+}

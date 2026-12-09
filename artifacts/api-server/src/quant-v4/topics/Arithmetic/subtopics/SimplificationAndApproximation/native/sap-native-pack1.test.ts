@@ -10,6 +10,8 @@
  *   the first step whose value changes.
  * - No two adjacent identical explanation lines.
  */
+import { sapCp008SlipValues } from "./sap-native-cp008-v1";
+import { sapCp009SlipValues } from "./sap-native-cp009-v1";
 import assert from "node:assert/strict";
 
 import { SAP_QUESTION_STUDIO_QLS, runSapQuestionStudioPipeline } from "../question-studio-adapter";
@@ -100,6 +102,14 @@ for (const descriptor of SAP_QUESTION_STUDIO_QLS) {
         if (d === dd || d === -dd) pattern += 1;
       });
       if (pattern > 1) failures.push(`${tag}: ${pattern} pattern-only distractors (−answer or answer ± 1)`);
+    }
+
+    // pack 4c: CP-008/009 estimate distractors include the common slip values
+    if ([129, 130, 131, 132, 133, 134, 136, 138, 147, 148].includes(n)) {
+      if (new Set(en.options).size !== en.options.length) failures.push(`${tag}: duplicate options`);
+      const slips = (n >= 147 ? sapCp009SlipValues : sapCp008SlipValues)(descriptor.qlId, String(en.stem)).filter((v) => v !== String(en.answer));
+      const shown = en.options.filter((o: string, i: number) => i !== en.correctIndex && slips.includes(String(o))).length;
+      if (slips.length && shown === 0) failures.push(`${tag}: no slip-based distractor`);
     }
 
     if (n === 15) {

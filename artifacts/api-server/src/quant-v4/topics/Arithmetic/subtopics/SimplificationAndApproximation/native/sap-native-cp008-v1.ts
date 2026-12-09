@@ -380,3 +380,55 @@ export function buildSapCp008NativeLines(qlId: string, stem: string, answer: str
 
 void show;
 void placeName;
+
+/* ------------------------------------------------------------------ */
+/* Distractor support: what common slips give for QL-129..134, 136, 138 */
+/* ------------------------------------------------------------------ */
+
+function truncTerm(text: string, dp: number): string | undefined {
+  if (dp === 0) return /^\d+(?:\.\d+)?$/u.test(text) ? text.split(".")[0]! : undefined;
+  if (dp < 0 && /^\d+$/u.test(text) && text.length > -dp) return text.slice(0, text.length + dp) + "0".repeat(-dp);
+  return undefined;
+}
+
+/**
+ * Values a student gets from typical slips on a "round every term first"
+ * estimate: cutting the digits off instead of rounding, rounding to the
+ * next coarser place, not rounding at all, and rounding only at the end.
+ * Returns plain number texts (possibly equal to the answer; callers filter).
+ */
+export function sapCp008SlipValues(qlId: string, stem: string): string[] {
+  const n = Number(qlId.slice(-3));
+  if (![129, 130, 131, 132, 133, 134, 136, 138].includes(n)) return [];
+  const dp = rule(stem);
+  const m = /Estimate (.+?)\.$/u.exec(stem.trim());
+  if (dp === undefined || !m) return [];
+  const expr = m[1]!;
+  const mapTerms = (f: (tok: string) => string | undefined): string | undefined => {
+    let bad = false;
+    const out = expr.replace(NUM, (tok, offset: number) => {
+      const before = expr.slice(Math.max(0, offset - 2), offset);
+      const after = expr.slice(offset + tok.length, offset + tok.length + 2);
+      if (tok.length <= 2 && (after === " ×" || before === "× ")) return tok;
+      const r = f(tok);
+      if (r === undefined) bad = true;
+      return r ?? tok;
+    });
+    return bad ? undefined : out;
+  };
+  const values: string[] = [];
+  const push = (source: string | undefined) => {
+    const v = source ? evaluateMixed(source) : undefined;
+    if (v) values.push(v.value.text);
+  };
+  push(mapTerms((t) => truncTerm(t, dp)));
+  push(mapTerms((t) => roundTerm(t, dp - 1)));
+  const exact = evaluateMixed(expr);
+  if (exact) {
+    const x = dec(exact.value.text);
+    const r = x && !x.neg ? roundAbs(x, dp) : undefined;
+    if (r) values.push(r.result);
+    values.push(exact.value.text);
+  }
+  return values;
+}
