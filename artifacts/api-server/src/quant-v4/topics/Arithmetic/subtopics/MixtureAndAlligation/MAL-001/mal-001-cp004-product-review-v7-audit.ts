@@ -1,5 +1,6 @@
 import { withTidyMal001Explanation } from "./mal-001-display-tidy";
 import { withMalCp004StepExplanation } from "./mal-cp004-step-explanations";
+import { withMal001DistractorsV1 } from "./mal-001-distractors-v1";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { MAL_CP004_PRODUCT_REVIEW_RUNTIME_V4 } from "./foundation/cp004-product-review-runtime-v4";
@@ -185,14 +186,15 @@ for (const allocation of MAL_CP004_PERMANENT_ALLOCATION) {
       `${allocation.qlId}/${seed}: Question Studio requested-seed trace drifted.`,
     );
     // The adapter applies the step explanation (mal-cp004-step-explanations.ts)
-    // and a display-only tidy pass on top of the overlay.
-    const overlaid = applyMal001DualMethodExplanationV2(
+    // and a display-only tidy pass on top of the overlay, after the wrong-option
+    // repair (mal-001-distractors-v1.ts).
+    const overlaid = withMal001DistractorsV1(applyMal001DualMethodExplanationV2(
       runMalCp004EnglishChapterClosureV9Pipeline({
         questionLanguageId: allocation.qlId,
         seed,
         language: "en",
       }),
-    );
+    ));
     const expectedStudio = withTidyMal001Explanation(
       withMalCp004StepExplanation(overlaid, overlaid, "en"),
       "en",

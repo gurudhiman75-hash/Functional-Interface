@@ -43,6 +43,7 @@ import { buildMalCp001StepExplanation } from "./mal-cp001-step-explanations";
 import { withMalCp004StepExplanation } from "./mal-cp004-step-explanations";
 import { withMalCp005StepExplanation } from "./mal-cp005-step-explanations";
 import { withTidyMal001Explanation } from "./mal-001-display-tidy";
+import { withMal001DistractorsV1 } from "./mal-001-distractors-v1";
 
 export const MAL_001_QUESTION_STUDIO_CP_IDS = [
   "MAL-CP-001",
@@ -352,6 +353,8 @@ export function runMal001QuestionStudioPipeline(
     seed?: string;
     /** Audits only: skip the display tidy pass to see the release text as authored. */
     skipDisplayTidy?: boolean;
+    /** Audits only: keep the wrong options exactly as the source runtime made them. */
+    skipDistractorRepair?: boolean;
   } = {},
 ): Mal001QuestionStudioQuestion {
   if (!MAL_001_QUESTION_STUDIO_CP_IDS.includes(cpId)) {
@@ -364,7 +367,9 @@ export function runMal001QuestionStudioPipeline(
   }
 
   const selectedCpId = resolveCpId(cpId, input);
-  const base = englishQuestion(selectedCpId, input);
+  // Wrong options are repaired on the English question so hi/pa localise the same values.
+  const source = englishQuestion(selectedCpId, input);
+  const base = input.skipDistractorRepair ? source : withMal001DistractorsV1(source);
   const localized =
     language === "en"
       ? base
