@@ -288,7 +288,7 @@ export interface StepContext {
   count: number;
 }
 
-const BRACKET_PREFIX = tri("Bracket first: ", "पहले कोष्ठक: ", "ਪਹਿਲਾਂ ਬਰੈਕਟ: ");
+const BRACKET_PREFIX = tri("In the bracket, ", "कोष्ठक में ", "ਬਰੈਕਟ ਵਿੱਚ ");
 
 function prefixed(prefix: Tri | undefined, body: Tri): Tri {
   if (!prefix) return body;
@@ -306,7 +306,13 @@ function literalText(node: ExprNode): string | undefined {
   return node.k === "num" && !node.mixed ? node.text : undefined;
 }
 
-function factorial(n: bigint) {
+const SUPERSCRIPT_DIGITS = ["⁰", "¹", "²", "³", "⁴", "⁵", "⁶", "⁷", "⁸", "⁹"];
+
+export function superscript(n: bigint) {
+  return String(n).split("").map((d) => SUPERSCRIPT_DIGITS[Number(d)] ?? d).join("");
+}
+
+export function factorial(n: bigint) {
   let out = 1n;
   for (let k = 2n; k <= n; k += 1n) out *= k;
   return out;
@@ -453,7 +459,7 @@ export function evaluateWithSteps(node: ExprNode, ctx: StepContext, inBracket = 
     case "pow": {
       const base = evaluateWithSteps(node.b, ctx, inBracket);
       const value = powRational(base, node.e);
-      const chain = `${fmt(base, true)}^${node.e} = ${fmt(value)}`;
+      const chain = `${fmt(base, true)}${superscript(node.e)} = ${fmt(value)}`;
       pushTri(ctx.lines, tri(`Power first: ${chain}.`, `पहले घात: ${chain}।`, `ਪਹਿਲਾਂ ਘਾਤ: ${chain}।`));
       ctx.count += 1;
       return value;
@@ -478,6 +484,13 @@ export function evaluateWithSteps(node: ExprNode, ctx: StepContext, inBracket = 
           `1 over a value is its reciprocal (flip it): ${chain}.`,
           `1 बटा किसी मान = उसका व्युत्क्रम (उलट दीजिए): ${chain}।`,
           `1 ਬਟਾ ਕਿਸੇ ਮੁੱਲ = ਉਸ ਦਾ ਉਲਟ (ਉਲਟਾ ਦਿਓ): ${chain}।`,
+        ));
+      } else if (isInt(top) && isInt(bottom) && isInt(value)) {
+        const chain = `${fmt(top, true)} ÷ ${fmt(bottom, true)} = ${fmt(value)}`;
+        pushTri(ctx.lines, tri(
+          `Now divide the top by the bottom: ${chain}.`,
+          `अब ऊपर वाले मान को नीचे वाले मान से भाग दीजिए: ${chain}।`,
+          `ਹੁਣ ਉੱਪਰਲੇ ਮੁੱਲ ਨੂੰ ਹੇਠਲੇ ਮੁੱਲ ਨਾਲ ਭਾਗ ਕਰੋ: ${chain}।`,
         ));
       } else {
         const { chain: productPart } = productChain(top, rational(bottom.denominator, bottom.numerator));
@@ -539,4 +552,69 @@ export function renderNode(node: ExprNode): string {
 export function answerLine(answer: string): Tri {
   const shown = answer.trim();
   return tri(`Answer: ${shown}.`, `अतः उत्तर ${shown} है।`, `ਇਸ ਲਈ ਉੱਤਰ ${shown} ਹੈ।`);
+}
+
+/** One BODMAS reduction of the expression (innermost, highest priority, leftmost). */
+export function reduceOnce(node: ExprNode): ExprNode | undefined {
+  const priority = (x: ExprNode): number => {
+    if (x.k === "fact" || x.k === "pow") return 4;
+    if (x.k === "bin") return x.op === "of" ? 3 : x.op === "×" || x.op === "÷" ? 2 : 1;
+    return 0;
+  };
+  const isLeaf = (x: ExprNode) => x.k === "num";
+  const literal = (value: Rational): ExprNode => ({
+    k: "num",
+    v: value,
+    text: value.denominator === 1n
+      ? (value.numerator < 0n ? `−${-value.numerator}` : String(value.numerator))
+      : `${value.numerator}/${value.denominator}`,
+  });
+  // find candidate operations whose operands are literals; pick the highest priority, leftmost.
+  let best: { path: ExprNode; prio: number } | undefined;
+  const visit = (x: ExprNode) => {
+    if (x.k === "grp") return visit(x.e);
+    if (x.k === "bin") {
+      visit(x.l);
+      visit(x.r);
+      if (isLeaf(unwrap(x.l)) && isLeaf(unwrap(x.r))) {
+        const prio = priority(x) + (inGroup.has(x) ? 10 : 0);
+        if (!best || prio > best.prio) best = { path: x, prio };
+      }
+      return;
+    }
+    if (x.k === "fact" || x.k === "pow") {
+      if (isLeaf(unwrap(x.k === "fact" ? x.e : x.b))) {
+        const prio = 20;
+        if (!best || prio > best.prio) best = { path: x, prio };
+      } else visit(x.k === "fact" ? x.e : x.b);
+    }
+    if (x.k === "neg") visit(x.e);
+  };
+  const unwrap = (x: ExprNode): ExprNode => (x.k === "grp" ? unwrap(x.e) : x);
+  const inGroup = new Set<ExprNode>();
+  const mark = (x: ExprNode, inside: boolean) => {
+    if (x.k === "grp") { mark(x.e, true); return; }
+    if (inside) inGroup.add(x);
+    if (x.k === "bin") { mark(x.l, inside); mark(x.r, inside); }
+    if (x.k === "neg") mark(x.e, inside);
+    if (x.k === "fact") mark(x.e, inside);
+    if (x.k === "pow") mark(x.b, inside);
+  };
+  mark(node, false);
+  visit(node);
+  if (!best) return undefined;
+  const target = best.path;
+  const replace = (x: ExprNode): ExprNode => {
+    if (x === target) return literal(valueOf(x));
+    if (x.k === "grp") {
+      const inner = replace(x.e);
+      return inner.k === "num" ? inner : { k: "grp", e: inner };
+    }
+    if (x.k === "bin") return { ...x, l: replace(x.l), r: replace(x.r) };
+    if (x.k === "neg") return { ...x, e: replace(x.e) };
+    if (x.k === "fact") return { ...x, e: replace(x.e) };
+    if (x.k === "pow") return { ...x, b: replace(x.b) };
+    return x;
+  };
+  return replace(node);
 }

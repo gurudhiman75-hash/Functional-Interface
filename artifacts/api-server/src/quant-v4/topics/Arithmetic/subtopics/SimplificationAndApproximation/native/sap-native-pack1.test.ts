@@ -1,9 +1,10 @@
 /**
  * SAP exam-readiness pack 1 proof.
  *
- * - CP-002 (QL-017..033) explanations are built from the shown fractions in
- *   en/hi/pa and agree with the frozen answer (no silent fallbacks).
- * - hi/pa stems and CP-002 explanations contain no English prose.
+ * - CP-001 (QL-001..016) and CP-002 (QL-017..033) explanations are built
+ *   from the shown numbers in en/hi/pa and agree with the frozen answer (no
+ *   silent fallbacks).
+ * - hi/pa stems and native explanations contain no English prose.
  * - No floating-point noise anywhere in the chapter.
  * - QL-015 worked solutions never repeat a line, and the keyed step is still
  *   the first step whose value changes.
@@ -16,6 +17,7 @@ import { localizeSapQuestionPackage } from "../localization/runtime";
 import { buildSapNativeExplanationV1, buildSapNativeStemV1 } from "./sap-native-layer-v1";
 import { eq, parseExpression, valueOf } from "./sap-exact-stepper-v1";
 
+const isNative = (n: number) => n >= 1 && n <= 33;
 const SEEDS = Number(process.env.SAP_PACK1_SEEDS ?? 40);
 const LATIN_WORD = /\b[A-Za-z]{2,}\b/gu;
 const ALLOWED = new Set(["x", "y", "A", "B"]);
@@ -29,8 +31,8 @@ function latin(text: string) {
 }
 
 const failures: string[] = [];
-let cp002Questions = 0;
-let cp002Native = 0;
+let nativeQuestions = 0;
+let nativeBuilt = 0;
 let nativeStems = 0;
 
 for (const descriptor of SAP_QUESTION_STUDIO_QLS) {
@@ -50,13 +52,13 @@ for (const descriptor of SAP_QUESTION_STUDIO_QLS) {
       if (enLines[i] === enLines[i - 1]) failures.push(`${tag}: repeated explanation line`);
     }
 
-    if (n >= 17 && n <= 33) {
-      cp002Questions += 1;
+    if (isNative(n)) {
+      nativeQuestions += 1;
       const native = buildSapNativeExplanationV1(descriptor.qlId, en.stem, String(en.answer), en.options);
       if (!native) {
-        failures.push(`${tag}: CP-002 native explanation fell back (${en.stem.split("\n")[0]})`);
+        failures.push(`${tag}: native explanation fell back (${en.stem.split("\n")[0]})`);
       } else {
-        cp002Native += 1;
+        nativeBuilt += 1;
         assert.deepEqual(enLines, native.en, `${tag}: English explanation is not the native one`);
         const last = enLines[enLines.length - 1] ?? "";
         if (!last.includes(String(en.answer))) failures.push(`${tag}: final line lacks the answer`);
@@ -91,11 +93,17 @@ for (const descriptor of SAP_QUESTION_STUDIO_QLS) {
         const leaks = latin(loc.stem);
         if (leaks.length) failures.push(`${tag}/${language}: English in stem: ${leaks.join(",")}`);
       }
+      if (n === 14) {
+        const leaks = latin(loc.options.join("\n"));
+        if (leaks.length) failures.push(`${tag}/${language}: English in QL-014 options: ${leaks.join(",")}`);
+        if (loc.answer !== undefined && loc.options[loc.correctIndex] !== loc.answer) failures.push(`${tag}/${language}: QL-014 answer binding`);
+      }
       if ((language === "hi" ? HI_BAD : PA_BAD).test(loc.stem)) failures.push(`${tag}/${language}: broken word order in stem`);
-      if (n >= 17 && n <= 33) {
+      if (isNative(n)) {
         const leaks = latin(lines.join("\n"));
         if (leaks.length) failures.push(`${tag}/${language}: English in explanation: ${leaks.join(",")}`);
-        if (!lines[lines.length - 1]?.includes(String(en.answer).replace(/^Step /u, ""))) {
+        const key = String(en.answer).replace(/^Step /u, "");
+        if (/^[−-]?[\d\s/.]+$/u.test(key) && !lines[lines.length - 1]?.includes(key)) {
           failures.push(`${tag}/${language}: final line lacks the answer`);
         }
       }
@@ -110,8 +118,8 @@ console.log(JSON.stringify({
   version: "SAP-NATIVE-PACK1",
   seedsPerQl: SEEDS,
   qlCount: SAP_QUESTION_STUDIO_QLS.length,
-  cp002Questions,
-  cp002Native,
+  nativeQuestions,
+  nativeBuilt,
   nativeStemsChecked: nativeStems,
   failureCount: failures.length,
   failures: failures.slice(0, 40),

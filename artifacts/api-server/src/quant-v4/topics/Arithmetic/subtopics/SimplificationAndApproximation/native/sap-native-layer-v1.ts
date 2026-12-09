@@ -14,12 +14,14 @@
  * Every rewrite is self-checked against the frozen answer; on any mismatch the
  * existing text is kept.
  */
+import { buildSapCp001NativeLines, localizeSapQl014Options } from "./sap-native-cp001-v1";
 import { buildSapCp002NativeLines } from "./sap-native-cp002-v1";
 import {
   evaluateWithSteps,
   emptyLines,
   eq,
   parseExpression,
+  reduceOnce,
   renderNode,
   valueOf,
   type ExprNode,
@@ -42,6 +44,7 @@ export function buildSapNativeExplanationV1(
   options: Lines,
 ): Record<SapLang, string[]> | undefined {
   const n = Number(qlId.slice(-3));
+  if (n >= 1 && n <= 16) return buildSapCp001NativeLines(qlId, stem, answer, options);
   if (n >= 17 && n <= 33) return buildSapCp002NativeLines(qlId, stem, answer, options);
   return undefined;
 }
@@ -70,70 +73,6 @@ export function sanitizeSapFloatPackage(stem: string, options: Lines, answer: st
   return next;
 }
 
-/** One BODMAS reduction of the expression (innermost, highest priority, leftmost). */
-function reduceOnce(node: ExprNode): ExprNode | undefined {
-  const priority = (x: ExprNode): number => {
-    if (x.k === "fact" || x.k === "pow") return 4;
-    if (x.k === "bin") return x.op === "of" ? 3 : x.op === "×" || x.op === "÷" ? 2 : 1;
-    return 0;
-  };
-  const isLeaf = (x: ExprNode) => x.k === "num";
-  const literal = (value: Rational): ExprNode => ({
-    k: "num",
-    v: value,
-    text: value.denominator === 1n
-      ? (value.numerator < 0n ? `−${-value.numerator}` : String(value.numerator))
-      : `${value.numerator}/${value.denominator}`,
-  });
-  // find candidate operations whose operands are literals; pick the highest priority, leftmost.
-  let best: { path: ExprNode; prio: number } | undefined;
-  const visit = (x: ExprNode) => {
-    if (x.k === "grp") return visit(x.e);
-    if (x.k === "bin") {
-      visit(x.l);
-      visit(x.r);
-      if (isLeaf(unwrap(x.l)) && isLeaf(unwrap(x.r))) {
-        const prio = priority(x) + (inGroup.has(x) ? 10 : 0);
-        if (!best || prio > best.prio) best = { path: x, prio };
-      }
-      return;
-    }
-    if (x.k === "fact" || x.k === "pow") {
-      if (isLeaf(unwrap(x.k === "fact" ? x.e : x.b))) {
-        const prio = 20;
-        if (!best || prio > best.prio) best = { path: x, prio };
-      } else visit(x.k === "fact" ? x.e : x.b);
-    }
-    if (x.k === "neg") visit(x.e);
-  };
-  const unwrap = (x: ExprNode): ExprNode => (x.k === "grp" ? unwrap(x.e) : x);
-  const inGroup = new Set<ExprNode>();
-  const mark = (x: ExprNode, inside: boolean) => {
-    if (x.k === "grp") { mark(x.e, true); return; }
-    if (inside) inGroup.add(x);
-    if (x.k === "bin") { mark(x.l, inside); mark(x.r, inside); }
-    if (x.k === "neg") mark(x.e, inside);
-    if (x.k === "fact") mark(x.e, inside);
-    if (x.k === "pow") mark(x.b, inside);
-  };
-  mark(node, false);
-  visit(node);
-  if (!best) return undefined;
-  const target = best.path;
-  const replace = (x: ExprNode): ExprNode => {
-    if (x === target) return literal(valueOf(x));
-    if (x.k === "grp") {
-      const inner = replace(x.e);
-      return inner.k === "num" ? inner : { k: "grp", e: inner };
-    }
-    if (x.k === "bin") return { ...x, l: replace(x.l), r: replace(x.r) };
-    if (x.k === "neg") return { ...x, e: replace(x.e) };
-    if (x.k === "fact") return { ...x, e: replace(x.e) };
-    if (x.k === "pow") return { ...x, b: replace(x.b) };
-    return x;
-  };
-  return replace(node);
-}
 
 /**
  * QL-015: when a worked solution repeats the same final value on several
@@ -415,7 +354,7 @@ const QL016_FRAMES: readonly Frame[] = [
   [/^In (.+), use (.+) = (.+?)\. Find the final value\.?$/u, (l, e, x, v) => sub016(l, e, x, v)],
   [/^Complete the simplification of (.+), using (.+) = (.+?)\.?$/u, (l, e, x, v) => sub016(l, e, x, v)],
   [/^After replacing (.+) by (.+) in (.+), what value is obtained\?$/u, (l, x, v, e) => sub016(l, e, x, v)],
-  [/^Evaluate (.+) given that (.+) = (.+?)\.?$/u, (l, e, x, v) => sub016(l, e, x, v)],
+  [/^Evaluate (.+?),? given that (.+) = (.+?)\.?$/u, (l, e, x, v) => sub016(l, e, x, v)],
 ];
 
 function sub016(lang: Lang, e: string, x: string, v: string) {
@@ -517,8 +456,20 @@ export function applySapNativeLocalizedV1<T extends { stem?: unknown; explanatio
   let stem = nativeStem ?? String(localized.stem ?? "");
   if (language === "pa") stem = fixPunjabiStemDuplicates(stem);
   stem = stem.split("\n").map(nativeFullStop).join("\n");
+  const extra: Record<string, unknown> = {};
+  if (qlId === "SAP-QL-014") {
+    const nativeOptions = localizeSapQl014Options(options, language);
+    const current = (localized as { options?: unknown }).options;
+    if (nativeOptions && Array.isArray(current) && current.length === nativeOptions.length) {
+      extra.options = Object.freeze([...nativeOptions]);
+      const oldAnswer = (localized as { answer?: unknown }).answer;
+      const at = current.map(String).indexOf(String(oldAnswer));
+      if (at >= 0) extra.answer = nativeOptions[at];
+    }
+  }
   return Object.freeze({
     ...localized,
+    ...extra,
     stem,
     explanation: Object.freeze({ ...(localized.explanation as object ?? {}), lines: Object.freeze(lines) }),
   });
