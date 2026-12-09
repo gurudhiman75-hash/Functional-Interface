@@ -7,7 +7,7 @@ const seenKinds = new Set<string>();
 const sampled = new Map<string, string>();
 
 for (const language of ["en", "hi", "pa"] as const) {
-  for (const cp of ["TSD-CP-005", "TSD-CP-006"]) {
+  for (const cp of ["TSD-CP-004", "TSD-CP-005", "TSD-CP-006"]) {
     for (let i = 0; i < 40; i += 1) {
       const result: any = await generateTsdEngineBatch({
         packageId: "TSD-001", canonicalProblemId: cp, language, seed: `step:${i}`, count: 6,
