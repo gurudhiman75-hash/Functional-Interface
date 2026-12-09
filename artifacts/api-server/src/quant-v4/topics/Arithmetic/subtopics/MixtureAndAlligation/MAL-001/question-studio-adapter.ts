@@ -41,6 +41,7 @@ import {
 } from "./foundation/cp006-permanent-review-runtime-v1";
 import { buildMalCp001StepExplanation } from "./mal-cp001-step-explanations";
 import { withMalCp004StepExplanation } from "./mal-cp004-step-explanations";
+import { withMalCp005StepExplanation } from "./mal-cp005-step-explanations";
 import { withTidyMal001Explanation } from "./mal-001-display-tidy";
 
 export const MAL_001_QUESTION_STUDIO_CP_IDS = [
@@ -376,7 +377,9 @@ export function runMal001QuestionStudioPipeline(
       ? withCp001StepExplanation(base, localized, language)
       : selectedCpId === "MAL-CP-004"
         ? (withMalCp004StepExplanation(base, localized, language) as Mal001QuestionStudioQuestion)
-        : localized;
+        : selectedCpId === "MAL-CP-005"
+          ? (withMalCp005StepExplanation(base, localized, language) as Mal001QuestionStudioQuestion)
+          : localized;
   return input.skipDisplayTidy ? explained : withTidyMal001Explanation(explained, language);
 }
 
