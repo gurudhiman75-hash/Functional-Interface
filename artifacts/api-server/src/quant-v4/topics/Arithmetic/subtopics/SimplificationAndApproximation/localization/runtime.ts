@@ -39,6 +39,7 @@ import {
   applySapAuthoredPresentationV3,
 } from "./authored-presentation-v3";
 import type { SapTranslationLanguage } from "./types";
+import { applySapNativeLocalizedV1 } from "../native/sap-native-layer-v1";
 
 export { translateSapLearnerText, polishSapLocalizedTextV2 };
 
@@ -89,7 +90,9 @@ export function localizeSapQuestionPackage(base: any, language: SapTranslationLa
   const humanReviewedV8 = applySapHumanReviewPolishV8(base, authoredLastV7, language);
   const humanReviewedV9 = applySapHumanReviewFinalV9(base, humanReviewedV8, language);
   const ql062FinalV10 = applySapQl062FinalV10(base, humanReviewedV9, language);
-  const authoredFinal = applySapAuthoredPresentationV3(base, ql062FinalV10, language);
+  const authoredV3 = applySapAuthoredPresentationV3(base, ql062FinalV10, language);
+  // Exam-readiness pack 1: native CP-002 steps, native stems for leaked frames, "।" full stops.
+  const authoredFinal = applySapNativeLocalizedV1(base, authoredV3, language);
 
   const explanation = localizeMissingDecimalExplanation(base, language);
   return Object.freeze({

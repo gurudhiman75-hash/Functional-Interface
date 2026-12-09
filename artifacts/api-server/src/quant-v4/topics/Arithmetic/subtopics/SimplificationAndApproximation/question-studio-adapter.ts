@@ -31,6 +31,11 @@ import { SAP_PERMANENT_QL_REGISTRY } from "./SAP-PERMANENT-QL-REGISTRY";
 import { SAP_CP004_008_FROZEN_REGISTRY_ENTRIES } from "./SAP-CP004-008-PERMANENT-FREEZE";
 import { SAP_CP009_FROZEN_REGISTRY_ENTRIES } from "./SAP-CP009-PERMANENT-FREEZE";
 import { SAP_QL166_211_FINAL_FROZEN_ENTRIES } from "./SAP-QL166-211-PERMANENT-FREEZE";
+import {
+  applySapNativeEnglishExplanationV1,
+  repairSapRepeatedWorking,
+  sanitizeSapFloatPackage,
+} from "./native/sap-native-layer-v1";
 
 export const SAP_QUESTION_STUDIO_PACKAGE_ID = "SAP" as const;
 export const SAP_QUESTION_STUDIO_LANGUAGES = ["en"] as const;
@@ -283,12 +288,17 @@ function normalizePackage(
       analysis: text(option.analysis),
     };
   });
-  const options = optionRows.map((entry) => entry.value);
+  const rawOptionValues = optionRows.map((entry) => entry.value);
   const fallbackCorrectIndex = optionRows.findIndex((entry) => entry.isCorrect);
-  const correctIndex = Number.isInteger(sourceCorrectIndex) && sourceCorrectIndex >= 0 && sourceCorrectIndex < options.length
+  const correctIndex = Number.isInteger(sourceCorrectIndex) && sourceCorrectIndex >= 0 && sourceCorrectIndex < rawOptionValues.length
     ? sourceCorrectIndex
     : fallbackCorrectIndex;
-  const answer = text(pkg.canonicalAnswer, text(pkg.answer, options[correctIndex] ?? ""));
+  const rawAnswer = text(pkg.canonicalAnswer, text(pkg.answer, rawOptionValues[correctIndex] ?? ""));
+  // Exam-readiness pack 1: strip floating-point noise and repair repeated worked-solution lines.
+  const cleaned = sanitizeSapFloatPackage(text(pkg.stem), rawOptionValues, rawAnswer);
+  const options = cleaned.options;
+  const answer = cleaned.answer;
+  const stem = repairSapRepeatedWorking(descriptor.qlId, cleaned.stem, answer);
 
   const explanation = record(pkg.explanation);
   const technicalDetails = record(pkg.technicalDetails);
@@ -300,15 +310,22 @@ function normalizePackage(
     : typeof discoveryValidation.ok === "boolean"
       ? discoveryValidation.ok
       : true;
-  const explanationLines = [
+  const sourceExplanationLines = [
     text(explanation.coreConcept, text(explanation.givenDataAndStrategy)),
     ...firstStrings(explanation.steps, explanation.stepByStep, explanation.lines),
     text(explanation.finalAnswer),
     ...firstStrings(explanation.verification).map((line) => `Check: ${line}`),
-  ].filter(Boolean);
+  ].filter(Boolean).map((line) => sanitizeSapFloatPackage(line, [], "").stem);
+  const explanationLines = applySapNativeEnglishExplanationV1(
+    descriptor.qlId,
+    stem,
+    answer,
+    options,
+    sourceExplanationLines,
+  );
 
   const identity = createHash("sha256")
-    .update(JSON.stringify({ qlId: descriptor.qlId, seed, sourceSeed: actualSourceSeed, stem: pkg.stem, options, answer }))
+    .update(JSON.stringify({ qlId: descriptor.qlId, seed, sourceSeed: actualSourceSeed, stem, options, answer }))
     .digest("hex")
     .slice(0, 20);
   const questionId = `SAP-${descriptor.qlId.slice(-3)}-${identity}`;
@@ -320,7 +337,7 @@ function normalizePackage(
     questionLanguageId: descriptor.qlId,
     explanationId: `${descriptor.qlId}-EXP-EN`,
     questionId,
-    stem: text(pkg.stem),
+    stem,
     options: Object.freeze(options),
     correctIndex,
     answer,
