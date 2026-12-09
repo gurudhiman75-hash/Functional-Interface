@@ -2842,7 +2842,145 @@ const CP008_BUILDERS: Record<string, Builder> = {
   }),
 };
 
-const ALL_BUILDERS: Record<string, Builder> = { ...BUILDERS, ...CP002_BUILDERS, ...CP003_BUILDERS, ...CP004_BUILDERS, ...CP005_BUILDERS, ...CP006_BUILDERS, ...CP007_BUILDERS, ...CP009_BUILDERS, ...CP010_BUILDERS, ...CP008_BUILDERS };
+/* ------------------------------------------------------------------------ */
+/* TMW-CP-011: daily output that changes day by day (AP, GP, switches)      */
+
+const apList = (a: Fr, d: Fr, n: number) => Array.from({ length: n }, (_, i) => add(a, mul(d, fr(i))));
+const gpList = (a: Fr, r: Fr, n: number) => Array.from({ length: n }, (_, i) => mul(a, fr(r.n ** i, r.d ** i)));
+const showList = (xs: Fr[]) => (xs.length <= 10 ? xs.map(F).join(", ") : `${xs.slice(0, 3).map(F).join(", ")}, …, ${F(xs.at(-1)!)}`);
+function dailyLine(c: Ctx, xs: Fr[], note: [string, string, string]): string {
+  return c.t(`Daily output (${note[0]}): ${showList(xs)}.`, `हर दिन का उत्पादन (${note[1]}): ${showList(xs)}।`, `ਹਰ ਦਿਨ ਦਾ ਉਤਪਾਦਨ (${note[2]}): ${showList(xs)}।`);
+}
+function apSumLine(c: Ctx, a: Fr, d: Fr, n: number): string {
+  const last = add(a, mul(d, fr(n - 1))), S = mul(fr(n, 2), add(a, last));
+  return c.t(`Sum = days ÷ 2 × (first + last) = ${n}/2 × (${F(a)} + ${F(last)}) = ${F(S)}.`, `योग = दिन ÷ 2 × (पहला + अंतिम) = ${n}/2 × (${F(a)} + ${F(last)}) = ${F(S)}।`, `ਜੋੜ = ਦਿਨ ÷ 2 × (ਪਹਿਲਾ + ਆਖ਼ਰੀ) = ${n}/2 × (${F(a)} + ${F(last)}) = ${F(S)}।`);
+}
+const plusSum = (xs: Fr[]) => `${xs.map(F).join(" + ")} = ${F(sum(xs))}`;
+const NOTE_AP = (d: Fr): [string, string, string] => d.n >= 0 ? [`+${F(d)} each day`, `हर दिन +${F(d)}`, `ਹਰ ਦਿਨ +${F(d)}`] : [`−${F(absFr(d))} each day`, `हर दिन −${F(absFr(d))}`, `ਹਰ ਦਿਨ −${F(absFr(d))}`];
+const NOTE_GP = (r: Fr): [string, string, string] => [`× ${Fi(r)} each day`, `हर दिन × ${Fi(r)}`, `ਹਰ ਦਿਨ × ${Fi(r)}`];
+/** running total until the target; last day is partial */
+function finishFromList(c: Ctx, xs: Fr[], target: Fr): { T: Fr; lines: string[] } | null {
+  let cum = fr(0);
+  for (let i = 0; i < xs.length; i++) {
+    const next = add(cum, xs[i]!);
+    if (sub(next, target).n >= 0) {
+      const part = div(sub(target, cum), xs[i]!), T = add(fr(i), part);
+      const run = xs.slice(0, i);
+      return { T, lines: [
+        ...(i ? [c.t(`After ${i} full ${i === 1 ? "day" : "days"}: ${plusSum(run)}; left = ${F(target)} − ${F(cum)} = ${F(sub(target, cum))}.`, `${i} पूरे दिनों बाद: ${plusSum(run)}; बाकी = ${F(target)} − ${F(cum)} = ${F(sub(target, cum))}।`, `${i} ਪੂਰੇ ਦਿਨਾਂ ਬਾਅਦ: ${plusSum(run)}; ਬਾਕੀ = ${F(target)} − ${F(cum)} = ${F(sub(target, cum))}।`)] : []),
+        c.t(`Day ${i + 1} gives ${F(xs[i]!)}, so it needs ${F(sub(target, cum))} ÷ ${F(xs[i]!)} = ${F(part)} of that day.`, `दिन ${i + 1} में ${F(xs[i]!)} होता है, इसलिए उस दिन का ${F(sub(target, cum))} ÷ ${F(xs[i]!)} = ${F(part)} भाग चाहिए।`, `ਦਿਨ ${i + 1} ਵਿੱਚ ${F(xs[i]!)} ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ ਉਸ ਦਿਨ ਦਾ ${F(sub(target, cum))} ÷ ${F(xs[i]!)} = ${F(part)} ਹਿੱਸਾ ਚਾਹੀਦਾ ਹੈ।`),
+        c.t(`Time = ${i} + ${F(part)} = ${c.dur(T)}.`, `समय = ${i} + ${F(part)} = ${c.dur(T)}।`, `ਸਮਾਂ = ${i} + ${F(part)} = ${c.dur(T)}।`)] };
+    }
+    cum = next;
+  }
+  return null;
+}
+const thrList = (a: Fr, b: Fr, k: number, n: number) => Array.from({ length: n }, (_, i) => (i < k ? a : b));
+const numP = (p: Record<string, unknown>, k: string) => parse(typeof p[k] === "string" ? lvl(p[k]) : p[k]);
+function seqFinish(xs: Fr[], note: [string, string, string]): Builder {
+  return (p, c) => { const f = finishFromList(c, xs, parse(p.targetOutput)); return f && { answer: c.dur(f.T), lines: [dailyLine(c, xs, note), ...f.lines] }; };
+}
+
+const CP011_BUILDERS: Record<string, Builder> = {
+  findOutputFromArithmeticDailyRates: (p, c) => {
+    const a = parse(p.initialRate), d = parse(p.dailyChange), n = Number(p.days), xs = apList(a, d, n);
+    return { answer: F(sum(xs)), lines: [dailyLine(c, xs, NOTE_AP(d)), apSumLine(c, a, d, n)] };
+  },
+  findCompletionTimeFromArithmeticDailyRates: (p, c) => { const a = parse(p.initialRate), d = parse(p.dailyChange); return seqFinish(apList(a, d, Number(p.days) + 2), NOTE_AP(d))(p, c); },
+  findInitialRateFromArithmeticTotal: (p, c) => {
+    const S = parse(p.totalOutput), d = parse(p.dailyChange), n = Number(p.days), avg = div(S, fr(n)), a = div(sub(mul(avg, fr(2)), mul(d, fr(n - 1))), fr(2));
+    return { answer: F(a), lines: [
+      c.t(`Average per day = ${F(S)} ÷ ${n} = ${F(avg)}, and in a steady rise the average = (first + last) ÷ 2.`, `प्रति दिन औसत = ${F(S)} ÷ ${n} = ${F(avg)}, और समान बढ़त में औसत = (पहला + अंतिम) ÷ 2।`, `ਪ੍ਰਤੀ ਦਿਨ ਔਸਤ = ${F(S)} ÷ ${n} = ${F(avg)}, ਅਤੇ ਬਰਾਬਰ ਵਾਧੇ ਵਿੱਚ ਔਸਤ = (ਪਹਿਲਾ + ਆਖ਼ਰੀ) ÷ 2।`),
+      c.t(`First + last = 2 × ${F(avg)} = ${F(mul(avg, fr(2)))}, and last = first + ${n - 1} × ${F(d)}.`, `पहला + अंतिम = 2 × ${F(avg)} = ${F(mul(avg, fr(2)))}, और अंतिम = पहला + ${n - 1} × ${F(d)}।`, `ਪਹਿਲਾ + ਆਖ਼ਰੀ = 2 × ${F(avg)} = ${F(mul(avg, fr(2)))}, ਅਤੇ ਆਖ਼ਰੀ = ਪਹਿਲਾ + ${n - 1} × ${F(d)}।`),
+      c.t(`First day = (${F(mul(avg, fr(2)))} − ${F(mul(d, fr(n - 1)))}) ÷ 2 = ${F(a)}.`, `पहला दिन = (${F(mul(avg, fr(2)))} − ${F(mul(d, fr(n - 1)))}) ÷ 2 = ${F(a)}।`, `ਪਹਿਲਾ ਦਿਨ = (${F(mul(avg, fr(2)))} − ${F(mul(d, fr(n - 1)))}) ÷ 2 = ${F(a)}।`)] };
+  },
+  findDailyChangeFromArithmeticTotal: (p, c) => {
+    const S = parse(p.totalOutput), a = parse(p.initialRate), n = Number(p.days), avg = div(S, fr(n)), last = sub(mul(avg, fr(2)), a), d = div(sub(last, a), fr(n - 1));
+    return { answer: F(absFr(d)), lines: [
+      c.t(`Average per day = ${F(S)} ÷ ${n} = ${F(avg)} = (first + last) ÷ 2.`, `प्रति दिन औसत = ${F(S)} ÷ ${n} = ${F(avg)} = (पहला + अंतिम) ÷ 2।`, `ਪ੍ਰਤੀ ਦਿਨ ਔਸਤ = ${F(S)} ÷ ${n} = ${F(avg)} = (ਪਹਿਲਾ + ਆਖ਼ਰੀ) ÷ 2।`),
+      c.t(`Last day = 2 × ${F(avg)} − ${F(a)} = ${F(last)}.`, `अंतिम दिन = 2 × ${F(avg)} − ${F(a)} = ${F(last)}।`, `ਆਖ਼ਰੀ ਦਿਨ = 2 × ${F(avg)} − ${F(a)} = ${F(last)}।`),
+      c.t(`Daily change = (${F(last)} − ${F(a)}) ÷ ${n - 1} = ${Fs(d)}.`, `दैनिक बदलाव = (${F(last)} − ${F(a)}) ÷ ${n - 1} = ${Fs(d)}।`, `ਰੋਜ਼ਾਨਾ ਬਦਲਾਅ = (${F(last)} − ${F(a)}) ÷ ${n - 1} = ${Fs(d)}।`)] };
+  },
+  findOutputFromGeometricDailyRates: (p, c) => {
+    const a = parse(p.initialRate), r = numP(p, "multiplier"), xs = gpList(a, r, Number(p.days));
+    const ws = gpList(ONE, r, Number(p.days)), W = sum(ws);
+    return { answer: F(sum(xs)), lines: [dailyLine(c, xs, NOTE_GP(r)),
+      c.t(`Total = ${F(a)} × (${ws.map(F).join(" + ")}) = ${F(a)} × ${F(W)} = ${F(sum(xs))}.`, `कुल = ${F(a)} × (${ws.map(F).join(" + ")}) = ${F(a)} × ${F(W)} = ${F(sum(xs))}।`, `ਕੁੱਲ = ${F(a)} × (${ws.map(F).join(" + ")}) = ${F(a)} × ${F(W)} = ${F(sum(xs))}।`)] };
+  },
+  findCompletionTimeFromGeometricDailyRates: (p, c) => { const a = parse(p.initialRate), r = numP(p, "multiplier"); return seqFinish(gpList(a, r, Number(p.days) + 2), NOTE_GP(r))(p, c); },
+  findInitialRateFromGeometricTotal: (p, c) => {
+    const S = parse(p.totalOutput), r = numP(p, "multiplier"), n = Number(p.days), ws = gpList(ONE, r, n), W = sum(ws), a = div(S, W);
+    return { answer: F(a), lines: [
+      c.t(`If day 1 = 1 part, the days are ${ws.map(F).join(", ")} parts; total = ${F(W)} parts.`, `यदि दिन 1 = 1 भाग, तो दिन ${ws.map(F).join(", ")} भाग हैं; कुल = ${F(W)} भाग।`, `ਜੇ ਦਿਨ 1 = 1 ਹਿੱਸਾ, ਤਾਂ ਦਿਨ ${ws.map(F).join(", ")} ਹਿੱਸੇ ਹਨ; ਕੁੱਲ = ${F(W)} ਹਿੱਸੇ।`),
+      c.t(`Day 1 = ${F(S)} ÷ ${F(W)} = ${F(a)}.`, `दिन 1 = ${F(S)} ÷ ${F(W)} = ${F(a)}।`, `ਦਿਨ 1 = ${F(S)} ÷ ${F(W)} = ${F(a)}।`)] };
+  },
+  findMultiplierFromGeometricTotal: (p, c) => {
+    const S = parse(p.totalOutput), a = parse(p.initialRate), r = numP(p, "multiplier"), n = Number(p.days), xs = gpList(a, r, n);
+    if (sub(sum(xs), S).n !== 0) return null;
+    return { answer: Fi(r), lines: [
+      c.t(`Try a multiplier and check the ${n}-day total equals ${F(S)}.`, `एक गुणक मानकर जाँचें कि ${n} दिनों का कुल ${F(S)} आता है।`, `ਇੱਕ ਗੁਣਕ ਮੰਨ ਕੇ ਜਾਂਚੋ ਕਿ ${n} ਦਿਨਾਂ ਦਾ ਕੁੱਲ ${F(S)} ਆਉਂਦਾ ਹੈ।`),
+      c.t(`With × ${Fi(r)}: ${plusSum(xs)} ✓.`, `× ${Fi(r)} से: ${plusSum(xs)} ✓।`, `× ${Fi(r)} ਨਾਲ: ${plusSum(xs)} ✓।`)] };
+  },
+  findOutputAfterThresholdRateSwitch: (p, c) => {
+    const a = parse(p.initialRate), b = parse(p.postThresholdRate), k = Number(p.thresholdDay), n = Number(p.days), v = add(mul(a, fr(k)), mul(b, fr(n - k)));
+    return { answer: F(v), lines: [
+      c.t(`First ${k} days at ${F(a)}: ${F(a)} × ${k} = ${F(mul(a, fr(k)))}.`, `पहले ${k} दिन ${F(a)} पर: ${F(a)} × ${k} = ${F(mul(a, fr(k)))}।`, `ਪਹਿਲੇ ${k} ਦਿਨ ${F(a)} ਤੇ: ${F(a)} × ${k} = ${F(mul(a, fr(k)))}।`),
+      c.t(`Remaining ${n - k} days at ${F(b)}: ${F(b)} × ${n - k} = ${F(mul(b, fr(n - k)))}; total = ${F(v)}.`, `बाकी ${n - k} दिन ${F(b)} पर: ${F(b)} × ${n - k} = ${F(mul(b, fr(n - k)))}; कुल = ${F(v)}।`, `ਬਾਕੀ ${n - k} ਦਿਨ ${F(b)} ਤੇ: ${F(b)} × ${n - k} = ${F(mul(b, fr(n - k)))}; ਕੁੱਲ = ${F(v)}।`)] };
+  },
+  findCompletionTimeAfterThresholdRateSwitch: (p, c) => {
+    const a = parse(p.initialRate), b = parse(p.postThresholdRate), k = Number(p.thresholdDay), xs = thrList(a, b, k, Number(p.days) + 2);
+    return seqFinish(xs, [`${F(a)} for ${k} days, then ${F(b)}`, `${k} दिन ${F(a)}, फिर ${F(b)}`, `${k} ਦਿਨ ${F(a)}, ਫਿਰ ${F(b)}`])(p, c);
+  },
+  findUnknownThresholdDay: (p, c) => {
+    const a = parse(p.initialRate), b = parse(p.postThresholdRate), n = Number(p.days), S = parse(p.totalOutput), base = mul(b, fr(n)), k = div(sub(S, base), sub(a, b));
+    return { answer: F(k), lines: [
+      c.t(`If all ${n} days were at ${F(b)}: ${F(b)} × ${n} = ${F(base)}; the difference ${F(S)} − ${F(base)} = ${Fs(sub(S, base))}.`, `यदि सभी ${n} दिन ${F(b)} पर होते: ${F(b)} × ${n} = ${F(base)}; अंतर ${F(S)} − ${F(base)} = ${Fs(sub(S, base))}।`, `ਜੇ ਸਾਰੇ ${n} ਦਿਨ ${F(b)} ਤੇ ਹੁੰਦੇ: ${F(b)} × ${n} = ${F(base)}; ਫ਼ਰਕ ${F(S)} − ${F(base)} = ${Fs(sub(S, base))}।`),
+      c.t(`Each early day adds ${F(a)} − ${F(b)} = ${Fs(sub(a, b))}, so early days = ${Fs(sub(S, base))} ÷ ${Fs(sub(a, b))} = ${F(k)}.`, `हर शुरुआती दिन ${F(a)} − ${F(b)} = ${Fs(sub(a, b))} जोड़ता है, इसलिए शुरुआती दिन = ${Fs(sub(S, base))} ÷ ${Fs(sub(a, b))} = ${F(k)}।`, `ਹਰ ਸ਼ੁਰੂਆਤੀ ਦਿਨ ${F(a)} − ${F(b)} = ${Fs(sub(a, b))} ਜੋੜਦਾ ਹੈ, ਇਸ ਲਈ ਸ਼ੁਰੂਆਤੀ ਦਿਨ = ${Fs(sub(S, base))} ÷ ${Fs(sub(a, b))} = ${F(k)}।`)] };
+  },
+  findUnknownPostThresholdRate: (p, c) => {
+    const a = parse(p.initialRate), k = Number(p.thresholdDay), n = Number(p.days), S = parse(p.totalOutput), first = mul(a, fr(k)), b = div(sub(S, first), fr(n - k));
+    return { answer: F(b), lines: [
+      c.t(`First ${k} days: ${F(a)} × ${k} = ${F(first)}.`, `पहले ${k} दिन: ${F(a)} × ${k} = ${F(first)}।`, `ਪਹਿਲੇ ${k} ਦਿਨ: ${F(a)} × ${k} = ${F(first)}।`),
+      c.t(`New rate = (${F(S)} − ${F(first)}) ÷ ${n - k} = ${F(b)}.`, `नई दर = (${F(S)} − ${F(first)}) ÷ ${n - k} = ${F(b)}।`, `ਨਵੀਂ ਦਰ = (${F(S)} − ${F(first)}) ÷ ${n - k} = ${F(b)}।`)] };
+  },
+  findPostThresholdRateChange: (p, c) => {
+    const a = parse(p.initialRate), k = Number(p.thresholdDay), n = Number(p.days), S = parse(p.totalOutput), first = mul(a, fr(k)), b = div(sub(S, first), fr(n - k)), ch = sub(b, a);
+    return { answer: F(absFr(ch)), lines: [
+      c.t(`First ${k} days: ${F(a)} × ${k} = ${F(first)}.`, `पहले ${k} दिन: ${F(a)} × ${k} = ${F(first)}।`, `ਪਹਿਲੇ ${k} ਦਿਨ: ${F(a)} × ${k} = ${F(first)}।`),
+      c.t(`New rate = (${F(S)} − ${F(first)}) ÷ ${n - k} = ${F(b)}.`, `नई दर = (${F(S)} − ${F(first)}) ÷ ${n - k} = ${F(b)}।`, `ਨਵੀਂ ਦਰ = (${F(S)} − ${F(first)}) ÷ ${n - k} = ${F(b)}।`),
+      c.t(`Change = ${F(b)} − ${F(a)} = ${Fs(ch)} (${ch.n < 0 ? "a decrease" : "an increase"}).`, `बदलाव = ${F(b)} − ${F(a)} = ${Fs(ch)} (${ch.n < 0 ? "कमी" : "वृद्धि"})।`, `ਬਦਲਾਅ = ${F(b)} − ${F(a)} = ${Fs(ch)} (${ch.n < 0 ? "ਘਾਟਾ" : "ਵਾਧਾ"})।`)] };
+  },
+  findOutputWithVaryingCrewByDay: (p, c) => {
+    const cr = frList(p.crewCounts), r = parse(p.perWorkerRate), xs = cr.map((x) => mul(x, r));
+    return { answer: F(sum(xs)), lines: [
+      c.t(`Workers present: ${cr.map(F).join(" + ")} = ${F(sum(cr))} worker-days.`, `उपस्थित कर्मचारी: ${cr.map(F).join(" + ")} = ${F(sum(cr))} कर्मचारी-दिन।`, `ਹਾਜ਼ਰ ਕਰਮਚਾਰੀ: ${cr.map(F).join(" + ")} = ${F(sum(cr))} ਕਰਮਚਾਰੀ-ਦਿਨ।`),
+      c.t(`Output = ${F(sum(cr))} × ${F(r)} = ${F(sum(xs))}.`, `उत्पादन = ${F(sum(cr))} × ${F(r)} = ${F(sum(xs))}।`, `ਉਤਪਾਦਨ = ${F(sum(cr))} × ${F(r)} = ${F(sum(xs))}।`)] };
+  },
+  findCompletionTimeWithVaryingCrewByDay: (p, c) => {
+    const cr = frList(p.crewCounts), r = parse(p.perWorkerRate), xs = cr.map((x) => mul(x, r));
+    return seqFinish(xs, [`workers × ${F(r)}`, `कर्मचारी × ${F(r)}`, `ਕਰਮਚਾਰੀ × ${F(r)}`])(p, c);
+  },
+  findCompletionTimeFromExplicitRateTable: (p, c) => seqFinish(frList(p.explicitRates), ["from the table", "तालिका से", "ਸਾਰਣੀ ਤੋਂ"])(p, c),
+  findCombinedVariableAgentOutput: (p, c) => {
+    const n = Number(p.days), a = parse(p.initialRate), d = parse(p.dailyChange), b = parse(p.peerInitialRate), e = parse(p.peerDailyChange);
+    const s1 = sum(apList(a, d, n)), s2 = sum(apList(b, e, n));
+    return { answer: F(add(s1, s2)), lines: [apSumLine(c, a, d, n), apSumLine(c, b, e, n),
+      c.t(`Together = ${F(s1)} + ${F(s2)} = ${F(add(s1, s2))}.`, `दोनों मिलकर = ${F(s1)} + ${F(s2)} = ${F(add(s1, s2))}।`, `ਦੋਵੇਂ ਮਿਲ ਕੇ = ${F(s1)} + ${F(s2)} = ${F(add(s1, s2))}।`)] };
+  },
+  findSignedNetVariableOutput: (p, c) => {
+    const n = Number(p.days), a = sub(parse(p.initialRate), parse(p.negativeInitialRate)), d = sub(parse(p.dailyChange), parse(p.negativeDailyChange));
+    return { answer: F(sum(apList(a, d, n))), lines: [
+      c.t(`Net day 1 = ${F(parse(p.initialRate))} − ${F(parse(p.negativeInitialRate))} = ${F(a)}; net daily change = ${F(parse(p.dailyChange))} − ${F(parse(p.negativeDailyChange))} = ${Fs(d)}.`, `पहले दिन शुद्ध = ${F(parse(p.initialRate))} − ${F(parse(p.negativeInitialRate))} = ${F(a)}; शुद्ध दैनिक बदलाव = ${F(parse(p.dailyChange))} − ${F(parse(p.negativeDailyChange))} = ${Fs(d)}।`, `ਪਹਿਲੇ ਦਿਨ ਸ਼ੁੱਧ = ${F(parse(p.initialRate))} − ${F(parse(p.negativeInitialRate))} = ${F(a)}; ਸ਼ੁੱਧ ਰੋਜ਼ਾਨਾ ਬਦਲਾਅ = ${F(parse(p.dailyChange))} − ${F(parse(p.negativeDailyChange))} = ${Fs(d)}।`),
+      apSumLine(c, a, d, n)] };
+  },
+  findRequiredDailyAdjustmentForDeadline: (p, c) => {
+    const a = parse(p.initialRate), d = parse(p.dailyChange), n = Number(p.requiredDeadlineDays ?? p.days), T = parse(p.targetOutput), plan = sum(apList(a, d, n)), gap = sub(T, plan), x = div(gap, fr(n));
+    return { answer: F(x), lines: [apSumLine(c, a, d, n),
+      c.t(`Shortfall = ${F(T)} − ${F(plan)} = ${F(gap)}; spread over ${n} days: ${F(gap)} ÷ ${n} = ${F(x)} extra per day.`, `कमी = ${F(T)} − ${F(plan)} = ${F(gap)}; ${n} दिनों में बाँटें: ${F(gap)} ÷ ${n} = प्रति दिन ${F(x)} अतिरिक्त।`, `ਘਾਟ = ${F(T)} − ${F(plan)} = ${F(gap)}; ${n} ਦਿਨਾਂ ਵਿੱਚ ਵੰਡੋ: ${F(gap)} ÷ ${n} = ਪ੍ਰਤੀ ਦਿਨ ${F(x)} ਵਾਧੂ।`)] };
+  },
+};
+
+const ALL_BUILDERS: Record<string, Builder> = { ...BUILDERS, ...CP002_BUILDERS, ...CP003_BUILDERS, ...CP004_BUILDERS, ...CP005_BUILDERS, ...CP006_BUILDERS, ...CP007_BUILDERS, ...CP009_BUILDERS, ...CP010_BUILDERS, ...CP008_BUILDERS, ...CP011_BUILDERS };
 
 export const TMW_STEP_EXPLANATION_SOLVE_MODES: readonly string[] = Object.freeze(Object.keys(ALL_BUILDERS));
 

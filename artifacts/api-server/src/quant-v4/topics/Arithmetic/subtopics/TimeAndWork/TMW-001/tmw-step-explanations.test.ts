@@ -4,7 +4,7 @@ import { getTmw001QuestionStudioQlIds, runTmw001QuestionStudioPipeline } from ".
 import { buildTmwStepExplanation, TMW_STEP_EXPLANATION_SOLVE_MODES } from "./tmw-step-explanations";
 
 const SEEDS = 60;
-const COVERED = ["TMW-CP-001", "TMW-CP-002", "TMW-CP-003", "TMW-CP-004", "TMW-CP-005", "TMW-CP-006", "TMW-CP-007", "TMW-CP-008", "TMW-CP-009", "TMW-CP-010"] as const;
+const COVERED = ["TMW-CP-001", "TMW-CP-002", "TMW-CP-003", "TMW-CP-004", "TMW-CP-005", "TMW-CP-006", "TMW-CP-007", "TMW-CP-008", "TMW-CP-009", "TMW-CP-010", "TMW-CP-011"] as const;
 const seenModes = new Set<string>();
 let checked = 0;
 
@@ -43,8 +43,8 @@ for (const language of ["en", "hi", "pa"] as const) {
 }
 
 // Other checkpoints keep their existing explanations.
-const other: any = runTmw001QuestionStudioPipeline({ canonicalProblemId: "TMW-CP-011", language: "en", seed: "other" });
-assert.ok(!/^Answer:/u.test(other.explanation.lines.at(-1)), "CP-011 should be unchanged");
+const other: any = runTmw001QuestionStudioPipeline({ canonicalProblemId: "TMW-CP-012", language: "en", seed: "other" });
+assert.ok(!/^Answer:/u.test(other.explanation.lines.at(-1)), "CP-012 should be unchanged");
 
 assert.deepEqual([...seenModes].sort(), [...TMW_STEP_EXPLANATION_SOLVE_MODES].sort(), "every builder was exercised");
 console.log("tmw-step-explanations ok", seenModes.size, "solve modes,", checked, "questions across en/hi/pa");
