@@ -17,7 +17,7 @@ import { localizeSapQuestionPackage } from "../localization/runtime";
 import { buildSapNativeExplanationV1, buildSapNativeStemV1 } from "./sap-native-layer-v1";
 import { eq, parseExpression, valueOf } from "./sap-exact-stepper-v1";
 
-const isNative = (n: number) => (n >= 1 && n <= 112) || n === 183 || n === 184;
+const isNative = (n: number) => (n >= 1 && n <= 128) || (n >= 183 && n <= 185);
 const SEEDS = Number(process.env.SAP_PACK1_SEEDS ?? 40);
 const LATIN_WORD = /\b[A-Za-z]{2,}\b/gu;
 const ALLOWED = new Set(["x", "y", "A", "B", "C", "D", "E", "I", "II"]);

@@ -20,7 +20,9 @@ import { buildSapCp003NativeLines } from "./sap-native-cp003-v1";
 import { buildSapCp004NativeLines } from "./sap-native-cp004-v1";
 import { buildSapCp005NativeLines } from "./sap-native-cp005-v1";
 import { buildSapCp006NativeLines } from "./sap-native-cp006-v1";
+import { buildSapCp007NativeLines } from "./sap-native-cp007-v1";
 import {
+  answerLine,
   evaluateWithSteps,
   emptyLines,
   eq,
@@ -54,6 +56,7 @@ export function buildSapNativeExplanationV1(
   if ((n >= 53 && n <= 71) || n === 183) return buildSapCp004NativeLines(qlId, stem, answer);
   if ((n >= 72 && n <= 91) || n === 184) return buildSapCp005NativeLines(qlId, stem, answer);
   if (n >= 92 && n <= 112) return buildSapCp006NativeLines(qlId, stem, answer);
+  if ((n >= 113 && n <= 128) || n === 185) return buildSapCp007NativeLines(qlId, stem, answer, options);
   return undefined;
 }
 
@@ -459,7 +462,13 @@ export function applySapNativeLocalizedV1<T extends { stem?: unknown; explanatio
   const currentLines = Array.isArray((localized.explanation as { lines?: unknown })?.lines)
     ? ((localized.explanation as { lines: unknown[] }).lines).map(String)
     : [];
-  const lines = (native ? native[language] : currentLines).map(nativeFullStop);
+  const nativeLines = native ? [...native[language]] : currentLines;
+  const localizedAnswer = String((localized as { answer?: unknown }).answer ?? "");
+  if (native && localizedAnswer && localizedAnswer !== answer && nativeLines[nativeLines.length - 1] === answerLine(answer)[language]) {
+    // text answers (e.g. "units digit (0)") end with the localized option wording
+    nativeLines[nativeLines.length - 1] = language === "hi" ? `अतः सही विकल्प: ${localizedAnswer}।` : `ਇਸ ਲਈ ਸਹੀ ਵਿਕਲਪ: ${localizedAnswer}।`;
+  }
+  const lines = nativeLines.map(nativeFullStop);
   const nativeStem = buildSapNativeStemV1(qlId, enStem, language);
   let stem = nativeStem ?? String(localized.stem ?? "");
   if (language === "pa") stem = fixPunjabiStemDuplicates(stem);
