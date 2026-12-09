@@ -116,7 +116,7 @@ export async function nativeLocalizedQuestion(
   }
 
   if (packageId === "AVG-001") {
-    if (!/^AVG-CP-00[1-6]$/.test(cpId) || !/^AVG-QL-\d{3}$/.test(qlId)) {
+    if (!/^AVG-CP-00[1-7]$/.test(cpId) || !/^AVG-QL-\d{3}$/.test(qlId)) {
       throw new Error("NATIVE_LOCALIZATION_AVERAGE_SELECTOR_INVALID");
     }
     const pkg = runAvg001QuestionStudioPipeline(cpId as Avg001QuestionStudioCpId, {
