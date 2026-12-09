@@ -303,7 +303,8 @@ export function unwrapGroup(node: ExprNode): ExprNode {
 }
 
 function literalText(node: ExprNode): string | undefined {
-  return node.k === "num" && !node.mixed ? node.text : undefined;
+  const inner = unwrapGroup(node);
+  return inner.k === "num" && !inner.mixed ? inner.text : undefined;
 }
 
 const SUPERSCRIPT_DIGITS = ["⁰", "¹", "²", "³", "⁴", "⁵", "⁶", "⁷", "⁸", "⁹"];
@@ -415,6 +416,10 @@ function stepLine(op: BinOp, a: Rational, b: Rational, prefix: Tri | undefined, 
   const reciprocal = rational(b.denominator, b.numerator);
   const result = divideRational(a, b);
   if (isInt(a) && isInt(b) && isInt(result)) {
+    const chain = `${fmt(a, true)} ÷ ${fmt(b, true)} = ${fmt(result)}`;
+    return { value: result, line: prefixed(prefix, tri(`Divide: ${chain}.`, `भाग दीजिए: ${chain}।`, `ਭਾਗ ਕਰੋ: ${chain}।`)) };
+  }
+  if (isInt(a) && isInt(b)) {
     const chain = `${fmt(a, true)} ÷ ${fmt(b, true)} = ${fmt(result)}`;
     return { value: result, line: prefixed(prefix, tri(`Divide: ${chain}.`, `भाग दीजिए: ${chain}।`, `ਭਾਗ ਕਰੋ: ${chain}।`)) };
   }
