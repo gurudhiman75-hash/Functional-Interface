@@ -85,6 +85,23 @@ for (const descriptor of SAP_QUESTION_STUDIO_QLS) {
       if (pattern > 1) failures.push(`${tag}: ${pattern} pattern-only distractors (answer ± 1 or negative)`);
     }
 
+    // pack 4b: CP-001 distractors come from wrong-order / operator-slip values, not −answer / answer ± 1
+    if ((n >= 1 && n <= 8) || n === 16) {
+      const ans = parseRationalText(String(en.answer));
+      const vals = en.options.map((o: string) => parseRationalText(String(o)));
+      if (new Set(en.options).size !== en.options.length) failures.push(`${tag}: duplicate options`);
+      let pattern = 0;
+      vals.forEach((v: any, i: number) => {
+        if (i === en.correctIndex || !v || !ans) return;
+        if (eq(v, ans)) failures.push(`${tag}: a wrong option equals the answer`);
+        if (ans.numerator !== 0n && v.numerator === -ans.numerator && v.denominator === ans.denominator) pattern += 1;
+        const d = v.numerator * ans.denominator - ans.numerator * v.denominator;
+        const dd = v.denominator * ans.denominator;
+        if (d === dd || d === -dd) pattern += 1;
+      });
+      if (pattern > 1) failures.push(`${tag}: ${pattern} pattern-only distractors (−answer or answer ± 1)`);
+    }
+
     if (n === 15) {
       const steps = [...String(en.stem).matchAll(/^Step (\d+): (.+)$/gmu)].map((m) => m[2]!.trim());
       if (new Set(steps).size !== steps.length) failures.push(`${tag}: QL-015 repeats a working line`);

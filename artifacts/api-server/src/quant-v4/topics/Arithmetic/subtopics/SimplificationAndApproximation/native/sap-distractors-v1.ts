@@ -195,12 +195,131 @@ function plan(n: number, stem: string): Plan | undefined {
   }
 }
 
+
+/* ------------------------------------------------------------------ */
+/* CP-001 (QL-001..008, 016): wrong-order values instead of −answer     */
+/* ------------------------------------------------------------------ */
+
+type Tok = { nums: Rational[]; ops: string[] };
+
+function flatTokens(expr: string): Tok | undefined {
+  const flat = expr.replace(/(\d)\s*([([{⟦])/gu, "$1 × $2").replace(/[()[\]{}⟦⟧]/gu, " ").replace(/\bof\b/gu, "×").replace(/−/gu, "-").replace(/\s+/gu, " ").trim();
+  const parts = flat.split(" ");
+  const nums: Rational[] = [];
+  const ops: string[] = [];
+  let i = 0;
+  // leading unary minus: "-16 + ..."
+  for (const part of parts) {
+    if (i % 2 === 0) {
+      const v = parseRationalText(part);
+      if (!v) return undefined;
+      nums.push(v);
+    } else {
+      if (!["+", "-", "×", "÷"].includes(part)) return undefined;
+      ops.push(part);
+    }
+    i += 1;
+  }
+  if (nums.length < 2 || nums.length > 5 || ops.length !== nums.length - 1) return undefined;
+  return { nums, ops };
+}
+
+function applyOp(a: Rational, op: string, b: Rational): Rational | undefined {
+  if (op === "+") return addRational(a, b);
+  if (op === "-") return subtractRational(a, b);
+  if (op === "×") return multiplyRational(a, b);
+  if (b.numerator === 0n) return undefined;
+  return divideRational(a, b);
+}
+
+/** values of every bracketing, plus strict left-to-right */
+function wrongOrderValues(t: Tok): Rational[] {
+  const memo = new Map<string, Rational[]>();
+  const go = (i: number, j: number): Rational[] => {
+    const key = `${i},${j}`;
+    if (memo.has(key)) return memo.get(key)!;
+    if (i === j) return [t.nums[i]!];
+    const out: Rational[] = [];
+    for (let k = i; k < j; k += 1) {
+      for (const a of go(i, k)) for (const b of go(k + 1, j)) {
+        const v = applyOp(a, t.ops[k]!, b);
+        if (v) out.push(v);
+      }
+    }
+    memo.set(key, out);
+    return out;
+  };
+  let ltr: Rational | undefined = t.nums[0]!;
+  for (let k = 0; k < t.ops.length && ltr; k += 1) ltr = applyOp(ltr, t.ops[k]!, t.nums[k + 1]!);
+  return [...(ltr ? [ltr] : []), ...go(0, t.nums.length - 1)];
+}
+
+function cp001Expression(n: number, stem: string): string | undefined {
+  const first = stem.split("\n")[0]!.trim();
+  if (n === 16) {
+    const e = /(?:Evaluate|simplification of|[Ii]n) (.+?), (?:given|using|use|what)/u.exec(first)?.[1];
+    if (!e) return undefined;
+    const fact = (k: number): number => (k <= 1 ? 1 : k * fact(k - 1));
+    return e.replace(/(\d+)\^2/gu, (_, a) => String(Number(a) ** 2)).replace(/(\d+)!/gu, (_, a) => (Number(a) <= 8 ? String(fact(Number(a))) : `${a}!`));
+  }
+  return /^(?:Simplify|Evaluate):\s*(.+)$/u.exec(first)?.[1]
+    ?? /^(?:What is the exact value of|Find the value of) (.+?)[.?]$/u.exec(first)?.[1];
+}
+
+const showValue = (v: Rational) => (v.denominator === 1n ? v.numerator.toString() : `${v.numerator}/${v.denominator}`);
+
+function cp001Options(n: number, stem: string, options: readonly string[], correctIndex: number, answer: string): string[] | undefined {
+  const expr = cp001Expression(n, stem);
+  const ans = parseRationalText(answer);
+  if (!expr || !ans || /[!^√]/u.test(expr)) return undefined;
+  const toks = flatTokens(expr);
+  if (!toks) return undefined;
+  const vals = options.map((o) => parseRationalText(o));
+  if (vals.some((v) => !v)) return undefined;
+  const isPattern = (v: Rational) => {
+    if (ans.numerator !== 0n && eq(v, R(-ans.numerator, ans.denominator))) return true;
+    const d = subtractRational(v, ans);
+    return d.denominator === 1n && (d.numerator === 1n || d.numerator === -1n);
+  };
+  // tier 1: wrong order of operations; tier 2: one operator slipped (× read as +, ÷ as ×, …)
+  const slip: Record<string, string[]> = { "×": ["+", "÷"], "+": ["-", "×"], "-": ["+"], "÷": ["×", "-"] };
+  const slipped = toks.ops.flatMap((op, k) => slip[op]!.flatMap((to) => {
+    const ops = [...toks.ops];
+    ops[k] = to;
+    return wrongOrderValues({ nums: toks.nums, ops }).slice(0, 2);
+  }));
+  // keep wrong values in a believable size range, nearest first within each tier
+  const absNum = (v: Rational) => Math.abs(Number(v.numerator) / Number(v.denominator));
+  const limit = 4 * (absNum(ans) + 10);
+  const sameKind = (v: Rational) => (v.denominator === 1n) === (ans.denominator === 1n);
+  const near = (list: Rational[]) => list.filter((v) => absNum(v) <= limit)
+    .sort((a, b) => Number(sameKind(b)) - Number(sameKind(a)) || absNum(subtractRational(a, ans)) - absNum(subtractRational(b, ans)));
+  const candidates = [...near(wrongOrderValues(toks)), ...near(slipped)].filter((v, i, all) => !eq(v, ans) && all.findIndex((x) => eq(x, v)) === i);
+  const out = [...options];
+  for (let i = 0; i < out.length; i += 1) {
+    if (i === correctIndex || !isPattern(vals[i]!)) continue;
+    const pick = candidates.find((c) => !out.some((o) => { const v = parseRationalText(o); return v && eq(v, c); }) && !isPattern(c));
+    if (!pick) continue;
+    out[i] = showValue(pick);
+  }
+  if (new Set(out).size !== out.length || out[correctIndex] !== options[correctIndex]) return undefined;
+  return out;
+}
+
 const positive = (v: Rational) => v.numerator > 0n;
 
 /** Returns the options with misconception distractors, or the original options. */
 export function applySapDistractorsV1(qlId: string, stem: string, options: readonly string[], correctIndex: number, answer: string): string[] {
   const original = [...options];
   const n = Number(qlId.slice(-3));
+  if ((n >= 1 && n <= 8) || n === 16) {
+    if (correctIndex < 0 || correctIndex >= options.length || options[correctIndex]!.trim() !== answer.trim()) return original;
+    try {
+      return cp001Options(n, stem, options, correctIndex, answer) ?? original;
+    } catch {
+      return original;
+    }
+  }
   if (n < 72 || n > 89) return original;
   let p: Plan | undefined;
   try {
