@@ -1,3 +1,4 @@
+import { ALGEBRA_NATIVE_EXPLANATION_V2_PROTOTYPES } from "./algebra-native-explanations-v2";
 import { ALGEBRA_QUESTION_STUDIO_PATTERNS } from "./algebra-question-studio-runtime-v1";
 import { generateAlgebraStudioQuestionV4 } from "./algebra-question-studio-runtime-v4";
 import {
@@ -25,6 +26,7 @@ function englishWords(text: string): string[] {
 let nativeCases = 0;
 let checkedLocalized = 0;
 const nativeSet = new Set<string>(ALGEBRA_NATIVE_EXPLANATION_PROTOTYPES);
+const shownArithmetic = new Set<string>(ALGEBRA_NATIVE_EXPLANATION_V2_PROTOTYPES);
 
 for (const pattern of ALGEBRA_QUESTION_STUDIO_PATTERNS) {
   for (const language of LANGUAGES) {
@@ -48,6 +50,11 @@ for (const pattern of ALGEBRA_QUESTION_STUDIO_PATTERNS) {
         assert(built, `${tag}: native explanation did not reproduce the frozen answer (fell back to source text)`);
         assert(built.steps.length === question.explanation.steps.length, `${tag}: delivered steps are not the native steps`);
         assert(question.explanation.steps.every((step) => step.length <= 320), `${tag}: a step is a paragraph wall`);
+        if (shownArithmetic.has(pattern.prototypeId)) {
+          const text = question.explanation.steps.join("\n");
+          assert(!/Exact evaluation|Solving gives|Eliminate x by combining|Evaluate the two products|सटीक गणना|हल करने पर|गुणनफल निकालकर|ਸਹੀ ਗਣਨਾ|ਹੱਲ ਕਰਨ ਤੇ|ਗੁਣਨਫਲ ਕੱਢ ਕੇ/.test(text), `${tag}: hidden-arithmetic phrase left in shown-arithmetic type`);
+          assert(/(?:Answer|उत्तर|ਉੱਤਰ):/.test(text), `${tag}: no answer line`);
+        }
         nativeCases += 1;
       }
 

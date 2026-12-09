@@ -6,6 +6,8 @@
 // Hindi/Punjabi stem itself was word-swapped, a native stem is rebuilt from
 // the same mathematical text.
 
+import { buildNativeAlgebraExplanationV2, ALGEBRA_NATIVE_EXPLANATION_V2_PROTOTYPES } from "./algebra-native-explanations-v2";
+
 export type NativeLanguage = "en" | "hi" | "pa";
 
 export const ALGEBRA_NATIVE_EXPLANATIONS_V1_AUTHORITY =
@@ -669,7 +671,7 @@ export function buildNativeAlgebraExplanation(input: {
       case "ALG-CP014-CAND-006":
       case "ALG-CP014-CAND-007":
       case "ALG-CP014-CAND-008": return dataSufficiency(stem, answer, language);
-      default: return null;
+      default: return buildNativeAlgebraExplanationV2({ prototypeId, language, stem, canonicalAnswer: answer });
     }
   } catch {
     return null;
@@ -685,4 +687,6 @@ export const ALGEBRA_NATIVE_EXPLANATION_PROTOTYPES = Object.freeze([
   "ALG-CP012-CAND-011", "ALG-CP012-CAND-012", "ALG-CP013-CAND-004", "ALG-CP013-CAND-007",
   "ALG-CP014-CAND-002", "ALG-CP014-CAND-003", "ALG-CP014-CAND-004", "ALG-CP014-CAND-005",
   "ALG-CP014-CAND-006", "ALG-CP014-CAND-007", "ALG-CP014-CAND-008",
+  // Pack 3: shown arithmetic (algebra-native-explanations-v2.ts)
+  ...ALGEBRA_NATIVE_EXPLANATION_V2_PROTOTYPES,
 ] as const);
