@@ -175,7 +175,8 @@ function visibleExplanation(question: any): string[] {
       question.learnerExplanation.method,
       ...(Array.isArray(question.learnerExplanation.solution) ? question.learnerExplanation.solution : []),
       question.learnerExplanation.answer,
-    ].filter((line): line is string => typeof line === "string" && line.trim().length > 0);
+    ].filter((line): line is string => typeof line === "string" && line.trim().length > 0)
+      .filter((line, index, lines) => index === 0 || line.trim() !== lines[index - 1].trim());
   }
   const explanation = question?.explanation ?? {};
   return [
@@ -186,7 +187,8 @@ function visibleExplanation(question: any): string[] {
     ...(Array.isArray(explanation.shortcut?.steps) ? explanation.shortcut.steps : []),
     explanation.commonTrap?.explanation,
     explanation.conclusion,
-  ].filter((line): line is string => typeof line === "string" && line.trim().length > 0);
+  ].filter((line): line is string => typeof line === "string" && line.trim().length > 0)
+      .filter((line, index, lines) => index === 0 || line.trim() !== lines[index - 1].trim());
 }
 
 function solvedAnswer(question: any): string {
