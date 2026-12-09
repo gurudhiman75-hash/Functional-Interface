@@ -1,6 +1,7 @@
-import { add, subtract, multiply, divide, rational, equals, latex, toNumber } from "./math";
+import { add, subtract, multiply, divide, rational, equals, gcd, latex, toNumber } from "./math";
 import type { Avg001QuestionPackage, Rational } from "./types";
 import { detectAvg001UnitKind, formatAvg001Value } from "./delivery-format";
+import { avg001GroupCountLabel, avg001GroupTotalLabel, avg001TotalLabel } from "./learner-guidance";
 
 export const AVG_001_COMPLETE_EXPLANATION = "AVG-001 complete learner explanations 2026-11-01";
 
@@ -33,11 +34,18 @@ export function applyAvg001CompleteLearnerExplanation(pkg: Avg001QuestionPackage
   let idea = "", finalStep = "", result: Rational | undefined;
   const step = (label: string, expression: string, value: Rational) => `${label}: $$${expression} = ${f(value)}$$`;
   const finish = (label: string, expression: string, value: Rational) => { result = value; finalStep = step(label, expression, value); };
-  const totalLabel = t("Total", "कुल", "ਕੁੱਲ");
+  const totalLabel = avg001TotalLabel(pkg);
   const averageLabel = t("Average", "औसत", "ਔਸਤ");
   const countLabel = t("Number of observations", "मानों की संख्या", "ਮੁੱਲਾਂ ਦੀ ਗਿਣਤੀ");
-  const oldTotalLabel = t("Total before the change", "बदलाव से पहले का कुल", "ਬਦਲਾਅ ਤੋਂ ਪਹਿਲਾਂ ਦਾ ਕੁੱਲ");
-  const newTotalLabel = t("Total after the change", "बदलाव के बाद का कुल", "ਬਦਲਾਅ ਤੋਂ ਬਾਅਦ ਦਾ ਕੁੱਲ");
+  const oldTotalLabel = avg001TotalLabel(pkg, "before");
+  const newTotalLabel = avg001TotalLabel(pkg, "after");
+  // Exam guidance: a quick method (kept only when it reproduces the verified answer)
+  // and the slip that the most tempting wrong option comes from.
+  const guidance: string[] = [];
+  const quick = (en: string, hi: string, pa: string, value: Rational) => {
+    if (result && equals(value, result)) guidance.push(`${t("Quick method", "तेज़ तरीका", "ਤੇਜ਼ ਤਰੀਕਾ")}: ${t(en, hi, pa)}`);
+  };
+  const watch = (en: string, hi: string, pa: string) => guidance.push(`${t("Watch out", "ध्यान दें", "ਧਿਆਨ ਦਿਓ")}: ${t(en, hi, pa)}`);
   const mode = pkg.solveMode;
 
   switch (mode) {
@@ -170,7 +178,7 @@ export function applyAvg001CompleteLearnerExplanation(pkg: Avg001QuestionPackage
       const averages = (v.groupAverages ?? v.subgroupAverages)!;
       const totals = counts.map((count, i) => multiply(count, averages[i]!));
       idea = t("Find each group's total first. Add the totals and the counts separately.", "पहले हर समूह का कुल निकालें। फिर सभी समूहों के कुल और सदस्यों की संख्याएँ अलग-अलग जोड़ें।", "ਪਹਿਲਾਂ ਹਰ ਸਮੂਹ ਦਾ ਕੁੱਲ ਕੱਢੋ। ਫਿਰ ਸਾਰੇ ਸਮੂਹਾਂ ਦੇ ਕੁੱਲ ਅਤੇ ਮੈਂਬਰਾਂ ਦੀਆਂ ਗਿਣਤੀਆਂ ਵੱਖ-ਵੱਖ ਜੋੜੋ।");
-      totals.forEach((value, i) => prep.push(step(t(`Group ${i + 1} total`, `समूह ${i + 1} का कुल`, `ਸਮੂਹ ${i + 1} ਦਾ ਕੁੱਲ`), `${f(counts[i]!)} \\times ${f(averages[i]!)}`, value)));
+      totals.forEach((value, i) => prep.push(step(avg001GroupTotalLabel(pkg, i), `${f(counts[i]!)} \\times ${f(averages[i]!)}`, value)));
       const total = sum(totals), count = sum(counts);
       if (mode === "findOverallTotalFromHierarchy") finish(totalLabel, totals.map(f).join(" + "), total);
       else {
@@ -192,11 +200,12 @@ export function applyAvg001CompleteLearnerExplanation(pkg: Avg001QuestionPackage
       const combined = hierarchy ? get("overallAverage") : get("combinedAverage");
       const unknownAverage = hierarchy ? averages[2]! : v.unknownGroupAverage!;
       idea = t("Let n be the missing group size. The sum of the group totals must equal the combined average multiplied by the combined count.", "जिस समूह की संख्या पूछी गई है, उसे n मानें। सभी समूहों का कुल, संयुक्त औसत और कुल संख्या के गुणनफल के बराबर होगा।", "ਜਿਸ ਸਮੂਹ ਦੀ ਗਿਣਤੀ ਪੁੱਛੀ ਹੈ, ਉਸ ਨੂੰ n ਮੰਨੋ। ਸਾਰੇ ਸਮੂਹਾਂ ਦਾ ਕੁੱਲ, ਸਾਂਝੀ ਔਸਤ ਅਤੇ ਕੁੱਲ ਗਿਣਤੀ ਦੇ ਗੁਣਨਫਲ ਦੇ ਬਰਾਬਰ ਹੋਵੇਗਾ।");
-      prep.push(step(t("Known total", "ज्ञात समूहों का कुल", "ਪਤਾ ਸਮੂਹਾਂ ਦਾ ਕੁੱਲ"), knownCounts.map((c, i) => `${f(c)} \\times ${f(averages[i]!)}`).join(" + "), knownTotal));
+      knownCounts.forEach((c, i) => prep.push(step(avg001GroupTotalLabel(pkg, i), `${f(c)} \\times ${f(averages[i]!)}`, multiply(c, averages[i]!))));
+      if (knownCounts.length > 1) prep.push(step(t("Known groups together", "ज्ञात समूहों का कुल मिलाकर", "ਪਤਾ ਸਮੂਹਾਂ ਦਾ ਕੁੱਲ ਮਿਲਾ ਕੇ"), knownCounts.map((c, i) => f(multiply(c, averages[i]!))).join(" + "), knownTotal));
       prep.push(`$$${f(knownTotal)} + ${f(unknownAverage)}n = ${f(combined)}(${f(knownCount)} + n)$$`);
       const numerator = subtract(multiply(combined, knownCount), knownTotal), denominator = subtract(unknownAverage, combined);
       prep.push(`$$(${f(unknownAverage)} - ${f(combined)})n = ${f(combined)} \\times ${f(knownCount)} - ${f(knownTotal)} = ${f(numerator)}$$`);
-      finish(t("Missing group size", "समूह की संख्या", "ਸਮੂਹ ਦੀ ਗਿਣਤੀ"), `${f(numerator)} \\div (${f(denominator)})`, divide(numerator, denominator)); break;
+      finish(avg001GroupCountLabel(pkg, knownCounts.length), `${f(numerator)} \\div (${f(denominator)})`, divide(numerator, denominator)); break;
     }
     case "findMissingGroupAverage":
     case "findMissingSectionAverage":
@@ -211,9 +220,10 @@ export function applyAvg001CompleteLearnerExplanation(pkg: Avg001QuestionPackage
       const known = sum(knownIndices.map(i => multiply(counts[i]!, averages[i]!)));
       idea = t("Subtract the known group totals from the combined total. Divide what remains by the missing group's count.", "पूरे कुल में से ज्ञात समूहों का कुल घटाएँ। बची राशि को बाकी समूह की संख्या से भाग दें।", "ਪੂਰੇ ਕੁੱਲ ਵਿੱਚੋਂ ਪਤਾ ਸਮੂਹਾਂ ਦਾ ਕੁੱਲ ਘਟਾਓ। ਬਾਕੀ ਰਕਮ ਨੂੰ ਬਾਕੀ ਸਮੂਹ ਦੀ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।");
       prep.push(step(totalLabel, `${f(count)} \\times ${f(combined)}`, total));
-      prep.push(step(t("Known total", "ज्ञात समूहों का कुल", "ਪਤਾ ਸਮੂਹਾਂ ਦਾ ਕੁੱਲ"), knownIndices.map(i => `${f(counts[i]!)} \\times ${f(averages[i]!)}`).join(" + "), known));
+      knownIndices.forEach(i => prep.push(step(avg001GroupTotalLabel(pkg, i), `${f(counts[i]!)} \\times ${f(averages[i]!)}`, multiply(counts[i]!, averages[i]!))));
+      if (knownIndices.length > 1) prep.push(step(t("Known groups together", "ज्ञात समूहों का कुल मिलाकर", "ਪਤਾ ਸਮੂਹਾਂ ਦਾ ਕੁੱਲ ਮਿਲਾ ਕੇ"), knownIndices.map(i => f(multiply(counts[i]!, averages[i]!))).join(" + "), known));
       const missing = subtract(total, known);
-      prep.push(step(t("Remaining group's total", "बाकी समूह का कुल", "ਬਾਕੀ ਸਮੂਹ ਦਾ ਕੁੱਲ"), `${f(total)} - ${f(known)}`, missing));
+      prep.push(step(avg001GroupTotalLabel(pkg, index), `${f(total)} - ${f(known)}`, missing));
       finish(averageLabel, `${f(missing)} \\div ${f(counts[index]!)}`, divide(missing, counts[index]!)); break;
     }
     case "findSubgroupTotalFromAverageAndCount": {
@@ -240,8 +250,15 @@ export function applyAvg001CompleteLearnerExplanation(pkg: Avg001QuestionPackage
       idea = t("Average speed is the total distance divided by the total travelling time.", "औसत चाल, कुल दूरी को कुल समय से भाग देने पर मिलती है।", "ਔਸਤ ਚਾਲ, ਕੁੱਲ ਦੂਰੀ ਨੂੰ ਕੁੱਲ ਸਮੇਂ ਨਾਲ ਭਾਗ ਦੇਣ ਉੱਤੇ ਮਿਲਦੀ ਹੈ।");
       let distance: Rational, time: Rational;
       if (distancesGiven) {
-        const d1 = equalDistance ? one : n(rv.distance1), d2 = equalDistance ? one : n(rv.distance2);
-        if (equalDistance) prep.push(t("Take each equal stretch as 1 km; the choice of distance does not affect the average speed.", "दोनों बराबर दूरियाँ 1-1 किमी मान लें। बराबर दूरी का कोई भी मान लेने से औसत चाल वही रहेगी।", "ਦੋਵੇਂ ਬਰਾਬਰ ਦੂਰੀਆਂ 1-1 ਕਿਮੀ ਮੰਨ ਲਓ। ਬਰਾਬਰ ਦੂਰੀ ਦਾ ਕੋਈ ਵੀ ਮੁੱਲ ਲੈਣ ਨਾਲ ਔਸਤ ਚਾਲ ਉਹੀ ਰਹੇਗੀ।"));
+        // Equal stretches: take each as the LCM of the two speeds so every time is a whole number.
+        const lcmOf = (a: Rational, b: Rational) => (a.denominator === 1 && b.denominator === 1 ? rational((a.numerator / gcd(a.numerator, b.numerator)) * b.numerator) : one);
+        const stretch = equalDistance ? lcmOf(s1, s2) : one;
+        const d1 = equalDistance ? stretch : n(rv.distance1), d2 = equalDistance ? stretch : n(rv.distance2);
+        if (equalDistance) prep.push(t(
+          `Take each equal stretch as ${f(stretch)} km, the LCM of ${f(s1)} and ${f(s2)}. Any equal distance gives the same average speed; the LCM keeps the times whole.`,
+          `दोनों बराबर दूरियाँ ${f(stretch)}-${f(stretch)} किमी मान लें, जो ${f(s1)} और ${f(s2)} का ल.स.प. है। बराबर दूरी का कोई भी मान लेने से औसत चाल वही रहती है; ल.स.प. लेने से समय पूर्ण संख्या में आता है।`,
+          `ਦੋਵੇਂ ਬਰਾਬਰ ਦੂਰੀਆਂ ${f(stretch)}-${f(stretch)} ਕਿਮੀ ਮੰਨ ਲਓ, ਜੋ ${f(s1)} ਅਤੇ ${f(s2)} ਦਾ ਲ.ਸ.ਵ. ਹੈ। ਬਰਾਬਰ ਦੂਰੀ ਦਾ ਕੋਈ ਵੀ ਮੁੱਲ ਲੈਣ ਨਾਲ ਔਸਤ ਚਾਲ ਉਹੀ ਰਹਿੰਦੀ ਹੈ; ਲ.ਸ.ਵ. ਲੈਣ ਨਾਲ ਸਮਾਂ ਪੂਰਨ ਸੰਖਿਆ ਵਿੱਚ ਆਉਂਦਾ ਹੈ।`,
+        ));
         const times = [divide(d1, s1), divide(d2, s2)];
         prep.push(step(t("First part's time (hours)", "पहले भाग का समय (घंटे)", "ਪਹਿਲੇ ਹਿੱਸੇ ਦਾ ਸਮਾਂ (ਘੰਟੇ)"), `${f(d1)} \\div ${f(s1)}`, times[0]!));
         prep.push(step(t("Second part's time (hours)", "दूसरे भाग का समय (घंटे)", "ਦੂਜੇ ਹਿੱਸੇ ਦਾ ਸਮਾਂ (ਘੰਟੇ)"), `${f(d2)} \\div ${f(s2)}`, times[1]!));
@@ -312,12 +329,252 @@ export function applyAvg001CompleteLearnerExplanation(pkg: Avg001QuestionPackage
   if (!result || !equals(result, pkg.solver.exactAnswer) || !equals(result, pkg.independentVerification.exactAnswer)) {
     throw new Error(`${pkg.questionLanguageId}: explanation arithmetic disagrees with the verified answer`);
   }
+  {
+    const p = (value: Rational) => (value.numerator < 0 ? `(${f(value)})` : f(value));
+    const fs = (value: Rational) => (f(value).includes("\\") ? `$$${f(value)}$$` : f(value));
+    const yearsGone = n(v.yearsElapsed ?? v.elapsedYears ?? 0).numerator !== 0;
+    switch (mode) {
+      case "findMissingValueFromAverage": {
+        const count = get("count"), average = get("average"), known = get("knownTotal");
+        const knownCount = rv.knownCount !== undefined ? n(rv.knownCount) : subtract(count, one);
+        if (equals(subtract(count, knownCount), one)) {
+          const level = multiply(knownCount, average), gap = subtract(level, known);
+          const short = gap.numerator >= 0, size = abs(gap), answer = add(average, gap);
+          quick(
+            `if the other ${f(knownCount)} values were all ${f(average)}, they would total ${f(level)}. They actually total ${f(known)}, which is ${f(size)} ${short ? "less" : "more"}. So the last value is ${f(size)} ${short ? "above" : "below"} the average: $$${f(average)} ${short ? "+" : "-"} ${f(size)} = ${f(answer)}$$`,
+            `यदि बाकी ${f(knownCount)} मान सभी ${f(average)} होते, तो उनका कुल ${f(level)} होता। उनका वास्तविक कुल ${f(known)} है, जो ${f(size)} ${short ? "कम" : "अधिक"} है। इसलिए आखिरी मान औसत से ${f(size)} ${short ? "अधिक" : "कम"} है: $$${f(average)} ${short ? "+" : "-"} ${f(size)} = ${f(answer)}$$`,
+            `ਜੇ ਬਾਕੀ ${f(knownCount)} ਮੁੱਲ ਸਾਰੇ ${f(average)} ਹੁੰਦੇ, ਤਾਂ ਉਨ੍ਹਾਂ ਦਾ ਕੁੱਲ ${f(level)} ਹੁੰਦਾ। ਉਨ੍ਹਾਂ ਦਾ ਅਸਲ ਕੁੱਲ ${f(known)} ਹੈ, ਜੋ ${f(size)} ${short ? "ਘੱਟ" : "ਵੱਧ"} ਹੈ। ਇਸ ਲਈ ਆਖਰੀ ਮੁੱਲ ਔਸਤ ਤੋਂ ${f(size)} ${short ? "ਵੱਧ" : "ਘੱਟ"} ਹੈ: $$${f(average)} ${short ? "+" : "-"} ${f(size)} = ${f(answer)}$$`,
+            answer,
+          );
+        }
+        break;
+      }
+      case "findAverageAfterUniformTransformation": {
+        const old = get("oldAverage"), factor = n(rv.factor), change = n(rv.change);
+        if (!equals(factor, one) && change.numerator !== 0) watch(
+          `multiply first and then add, in the same order as the question. Adding first gives $$(${f(old)} + ${p(change)}) \\times ${f(factor)} = ${f(multiply(add(old, change), factor))}$$, which is wrong.`,
+          `पहले गुणा करें, फिर जोड़ें, जैसा प्रश्न में क्रम है। पहले जोड़ने पर $$(${f(old)} + ${p(change)}) \\times ${f(factor)} = ${f(multiply(add(old, change), factor))}$$ मिलता है, जो गलत है।`,
+          `ਪਹਿਲਾਂ ਗੁਣਾ ਕਰੋ, ਫਿਰ ਜੋੜੋ, ਜਿਵੇਂ ਪ੍ਰਸ਼ਨ ਵਿੱਚ ਕ੍ਰਮ ਹੈ। ਪਹਿਲਾਂ ਜੋੜਨ ਨਾਲ $$(${f(old)} + ${p(change)}) \\times ${f(factor)} = ${f(multiply(add(old, change), factor))}$$ ਮਿਲਦਾ ਹੈ, ਜੋ ਗਲਤ ਹੈ।`,
+        );
+        break;
+      }
+      case "findNewAverageAfterAddition":
+      case "findNewAverageAfterRemoval":
+      case "findNewAverageAfterReplacement":
+      case "findInningsValueOrNewCricketAverage":
+      case "findAddedMemberValueFromShift":
+      case "findRemovedMemberValueFromShift":
+      case "findReplacementValueFromShift": {
+        if (yearsGone) break;
+        const count = get("oldCount"), old = get("oldAverage");
+        const cricket = mode === "findInningsValueOrNewCricketAverage";
+        const forward = mode.startsWith("findNewAverage") || (cricket && pkg.parameters.answerType === "AVERAGE");
+        if (forward && mode !== "findNewAverageAfterReplacement") {
+          const removal = mode === "findNewAverageAfterRemoval";
+          const member = removal ? get("removedValue") : n(v.addedValue ?? v.nextScore);
+          const gap = subtract(member, old), shared = removal ? subtract(count, one) : add(count, one);
+          const value = removal ? subtract(old, divide(gap, shared)) : add(old, divide(gap, shared));
+          quick(
+            `the ${removal ? "removed" : "new"} value differs from the old average by $$${f(member)} - ${f(old)} = ${f(gap)}$$ That difference is spread over the ${f(shared)} values that remain: $$${f(old)} ${removal ? "-" : "+"} ${p(gap)} \\div ${f(shared)} = ${f(value)}$$`,
+            `${removal ? "हटाया गया" : "नया"} मान पुराने औसत से $$${f(member)} - ${f(old)} = ${f(gap)}$$ अलग है। यह अंतर बचे हुए ${f(shared)} मानों में बँटता है: $$${f(old)} ${removal ? "-" : "+"} ${p(gap)} \\div ${f(shared)} = ${f(value)}$$`,
+            `${removal ? "ਹਟਾਇਆ" : "ਨਵਾਂ"} ਮੁੱਲ ਪੁਰਾਣੀ ਔਸਤ ਤੋਂ $$${f(member)} - ${f(old)} = ${f(gap)}$$ ਵੱਖਰਾ ਹੈ। ਇਹ ਫਰਕ ਬਾਕੀ ${f(shared)} ਮੁੱਲਾਂ ਵਿੱਚ ਵੰਡਿਆ ਜਾਂਦਾ ਹੈ: $$${f(old)} ${removal ? "-" : "+"} ${p(gap)} \\div ${f(shared)} = ${f(value)}$$`,
+            value,
+          );
+          watch(
+            `the number of values also changes, from ${f(count)} to ${f(shared)}. Dividing the new total by ${f(count)} is the most common slip.`,
+            `मानों की संख्या भी ${f(count)} से बदलकर ${f(shared)} हो जाती है। नए कुल को ${f(count)} से भाग देना सबसे आम गलती है।`,
+            `ਮੁੱਲਾਂ ਦੀ ਗਿਣਤੀ ਵੀ ${f(count)} ਤੋਂ ਬਦਲ ਕੇ ${f(shared)} ਹੋ ਜਾਂਦੀ ਹੈ। ਨਵੇਂ ਕੁੱਲ ਨੂੰ ${f(count)} ਨਾਲ ਭਾਗ ਦੇਣਾ ਸਭ ਤੋਂ ਆਮ ਗਲਤੀ ਹੈ।`,
+          );
+        } else if (mode === "findNewAverageAfterReplacement") {
+          const change = subtract(get("newValue"), get("oldValue")), value = add(old, divide(change, count));
+          quick(
+            `the count stays ${f(count)}, so the average moves by the change in the value divided by ${f(count)}: $$${f(old)} + (${f(get("newValue"))} - ${f(get("oldValue"))}) \\div ${f(count)} = ${f(value)}$$`,
+            `संख्या ${f(count)} ही रहती है, इसलिए औसत उतना बदलता है जितना मान का बदलाव ÷ ${f(count)}: $$${f(old)} + (${f(get("newValue"))} - ${f(get("oldValue"))}) \\div ${f(count)} = ${f(value)}$$`,
+            `ਗਿਣਤੀ ${f(count)} ਹੀ ਰਹਿੰਦੀ ਹੈ, ਇਸ ਲਈ ਔਸਤ ਉਨਾ ਬਦਲਦੀ ਹੈ ਜਿੰਨਾ ਮੁੱਲ ਦਾ ਬਦਲਾਅ ÷ ${f(count)}: $$${f(old)} + (${f(get("newValue"))} - ${f(get("oldValue"))}) \\div ${f(count)} = ${f(value)}$$`,
+            value,
+          );
+        } else if (mode === "findReplacementValueFromShift") {
+          const shift = subtract(get("newAverage"), old), totalShift = multiply(count, shift);
+          const findOld = v.replacementTarget === "old";
+          const known = get(findOld ? "newValue" : "oldValue");
+          const value = findOld ? subtract(known, totalShift) : add(known, totalShift);
+          quick(
+            `an average change of ${p(shift)} across ${f(count)} values is a total change of ${f(count)} × ${p(shift)} = ${f(totalShift)}. The two values differ by exactly that: $$${f(known)} ${findOld ? "-" : "+"} ${p(totalShift)} = ${f(value)}$$`,
+            `${f(count)} मानों में औसत का ${p(shift)} बदलाव, कुल में ${f(count)} × ${p(shift)} = ${f(totalShift)} का बदलाव है। दोनों मानों का अंतर ठीक इतना ही है: $$${f(known)} ${findOld ? "-" : "+"} ${p(totalShift)} = ${f(value)}$$`,
+            `${f(count)} ਮੁੱਲਾਂ ਵਿੱਚ ਔਸਤ ਦਾ ${p(shift)} ਬਦਲਾਅ, ਕੁੱਲ ਵਿੱਚ ${f(count)} × ${p(shift)} = ${f(totalShift)} ਦਾ ਬਦਲਾਅ ਹੈ। ਦੋਵਾਂ ਮੁੱਲਾਂ ਦਾ ਫਰਕ ਠੀਕ ਇੰਨਾ ਹੀ ਹੈ: $$${f(known)} ${findOld ? "-" : "+"} ${p(totalShift)} = ${f(value)}$$`,
+            value,
+          );
+        } else if (mode === "findRemovedMemberValueFromShift") {
+          const next = get("newAverage"), excess = multiply(count, subtract(old, next)), value = add(next, excess);
+          quick(
+            `picture all ${f(count)} values at the new average ${f(next)}. The real total is ${f(count)} × (${f(old)} - ${f(next)}) = ${f(excess)} more than that, and all of it left with the removed value: $$${f(next)} + ${p(excess)} = ${f(value)}$$`,
+            `मान लें सभी ${f(count)} मान नए औसत ${f(next)} पर हैं। वास्तविक कुल इससे ${f(count)} × (${f(old)} - ${f(next)}) = ${f(excess)} अधिक है, और यह पूरा अंतर हटाए गए मान के साथ गया: $$${f(next)} + ${p(excess)} = ${f(value)}$$`,
+            `ਮੰਨ ਲਓ ਸਾਰੇ ${f(count)} ਮੁੱਲ ਨਵੀਂ ਔਸਤ ${f(next)} ਉੱਤੇ ਹਨ। ਅਸਲ ਕੁੱਲ ਇਸ ਤੋਂ ${f(count)} × (${f(old)} - ${f(next)}) = ${f(excess)} ਵੱਧ ਹੈ, ਅਤੇ ਇਹ ਸਾਰਾ ਫਰਕ ਹਟਾਏ ਮੁੱਲ ਨਾਲ ਗਿਆ: $$${f(next)} + ${p(excess)} = ${f(value)}$$`,
+            value,
+          );
+        } else {
+          // A new member (or the next innings) must lift every old value and also carry the new average itself.
+          const next = get("newAverage"), lift = multiply(count, subtract(next, old)), value = add(next, lift);
+          quick(
+            `each of the ${f(count)} earlier values must rise by ${f(next)} - ${f(old)} = ${f(subtract(next, old))}, which needs ${f(lift)} extra. The new value must also supply the new average ${f(next)} for itself: $$${f(next)} + ${p(lift)} = ${f(value)}$$`,
+            `पहले के ${f(count)} मानों में से हर एक को ${f(next)} - ${f(old)} = ${f(subtract(next, old))} बढ़ना है, जिसके लिए ${f(lift)} अतिरिक्त चाहिए। नए मान को अपने लिए नया औसत ${f(next)} भी देना होगा: $$${f(next)} + ${p(lift)} = ${f(value)}$$`,
+            `ਪਹਿਲਾਂ ਦੇ ${f(count)} ਮੁੱਲਾਂ ਵਿੱਚੋਂ ਹਰ ਇੱਕ ਨੂੰ ${f(next)} - ${f(old)} = ${f(subtract(next, old))} ਵਧਣਾ ਹੈ, ਜਿਸ ਲਈ ${f(lift)} ਵਾਧੂ ਚਾਹੀਦਾ ਹੈ। ਨਵੇਂ ਮੁੱਲ ਨੂੰ ਆਪਣੇ ਲਈ ਨਵੀਂ ਔਸਤ ${f(next)} ਵੀ ਦੇਣੀ ਪਵੇਗੀ: $$${f(next)} + ${p(lift)} = ${f(value)}$$`,
+            value,
+          );
+          if (lift.numerator > 0) watch(
+            `${f(lift)} is only the extra needed by the earlier values, and ${f(next)} is only the new average. The answer needs both.`,
+            `${f(lift)} केवल पहले के मानों को बढ़ाने के लिए चाहिए, और ${f(next)} केवल नया औसत है। उत्तर के लिए दोनों जोड़ें।`,
+            `${f(lift)} ਸਿਰਫ਼ ਪਹਿਲਾਂ ਦੇ ਮੁੱਲਾਂ ਲਈ ਲੋੜੀਂਦਾ ਵਾਧਾ ਹੈ, ਅਤੇ ${f(next)} ਸਿਰਫ਼ ਨਵੀਂ ਔਸਤ ਹੈ। ਉੱਤਰ ਵਿੱਚ ਦੋਵੇਂ ਜੋੜਨੇ ਪੈਣਗੇ।`,
+          );
+        }
+        break;
+      }
+      case "findOriginalCountFromJoiningMemberShift":
+      case "findOriginalCountFromLeavingMemberShift": {
+        const joining = mode === "findOriginalCountFromJoiningMemberShift";
+        const old = get("oldAverage"), next = get("newAverage"), member = get(joining ? "addedValue" : "removedValue");
+        const gap = joining ? subtract(member, next) : subtract(next, member), shift = subtract(next, old);
+        quick(
+          joining
+            ? `the newcomer is ${f(member)} - ${f(next)} = ${f(gap)} above the new average, and that surplus raised each original member by ${f(shift)}: $$n = ${p(gap)} \\div ${p(shift)} = ${f(divide(gap, shift))}$$`
+            : `the leaver was ${f(next)} - ${f(member)} = ${f(gap)} away from the new average, and that gap moved each remaining member by ${f(shift)}: $$n = ${p(gap)} \\div ${p(shift)} = ${f(divide(gap, shift))}$$`,
+          joining
+            ? `नया सदस्य नए औसत से ${f(member)} - ${f(next)} = ${f(gap)} अधिक है, और इसी बढ़त ने हर पुराने सदस्य को ${f(shift)} बढ़ाया: $$n = ${p(gap)} \\div ${p(shift)} = ${f(divide(gap, shift))}$$`
+            : `जाने वाला सदस्य नए औसत से ${f(next)} - ${f(member)} = ${f(gap)} दूर था, और इसी अंतर ने हर बचे सदस्य का औसत ${f(shift)} बदला: $$n = ${p(gap)} \\div ${p(shift)} = ${f(divide(gap, shift))}$$`,
+          joining
+            ? `ਨਵਾਂ ਮੈਂਬਰ ਨਵੀਂ ਔਸਤ ਤੋਂ ${f(member)} - ${f(next)} = ${f(gap)} ਵੱਧ ਹੈ, ਅਤੇ ਇਸੇ ਵਾਧੇ ਨੇ ਹਰ ਪੁਰਾਣੇ ਮੈਂਬਰ ਨੂੰ ${f(shift)} ਵਧਾਇਆ: $$n = ${p(gap)} \\div ${p(shift)} = ${f(divide(gap, shift))}$$`
+            : `ਜਾਣ ਵਾਲਾ ਮੈਂਬਰ ਨਵੀਂ ਔਸਤ ਤੋਂ ${f(next)} - ${f(member)} = ${f(gap)} ਦੂਰ ਸੀ, ਅਤੇ ਇਸੇ ਫਰਕ ਨੇ ਹਰ ਬਾਕੀ ਮੈਂਬਰ ਦੀ ਔਸਤ ${f(shift)} ਬਦਲੀ: $$n = ${p(gap)} \\div ${p(shift)} = ${f(divide(gap, shift))}$$`,
+          divide(gap, shift),
+        );
+        break;
+      }
+      case "findCombinedAverageOfTwoGroups":
+      case "findCombinedAverageOfThreeOrFourGroups":
+      case "findClassAverageFromSectionAverages":
+      case "findSuperGroupAverageFromSubgroups": {
+        const counts = (v.groupCounts ?? v.subgroupCounts)!.map(n);
+        const averages = (v.groupAverages ?? v.subgroupAverages)!;
+        const base = averages.reduce((low, value) => (subtract(value, low).numerator < 0 ? value : low));
+        const excess = counts.map((count, i) => multiply(count, subtract(averages[i]!, base)));
+        const extra = sum(excess), count = sum(counts), value = add(base, divide(extra, count));
+        const terms = counts.map((c, i) => `${f(c)} \\times ${f(subtract(averages[i]!, base))}`).filter((_, i) => excess[i]!.numerator !== 0).join(" + ");
+        if (terms) quick(
+          `take the lowest average ${f(base)} as a base. The extra above it is $$${terms} = ${f(extra)}$$ Share it over all ${f(count)} members: $$${f(base)} + ${f(extra)} \\div ${f(count)} = ${f(value)}$$`,
+          `सबसे कम औसत ${f(base)} को आधार मानें। इसके ऊपर का अतिरिक्त $$${terms} = ${f(extra)}$$ है। इसे सभी ${f(count)} सदस्यों में बाँटें: $$${f(base)} + ${f(extra)} \\div ${f(count)} = ${f(value)}$$`,
+          `ਸਭ ਤੋਂ ਘੱਟ ਔਸਤ ${f(base)} ਨੂੰ ਆਧਾਰ ਮੰਨੋ। ਇਸ ਤੋਂ ਉੱਪਰ ਦਾ ਵਾਧੂ $$${terms} = ${f(extra)}$$ ਹੈ। ਇਸ ਨੂੰ ਸਾਰੇ ${f(count)} ਮੈਂਬਰਾਂ ਵਿੱਚ ਵੰਡੋ: $$${f(base)} + ${f(extra)} \\div ${f(count)} = ${f(value)}$$`,
+          value,
+        );
+        const plain = divide(sum(averages), rational(averages.length));
+        if (!equals(plain, result!)) watch(
+          `the plain mean of the averages is ${fs(plain)}. It is wrong here because the groups are not the same size.`,
+          `औसतों का सीधा औसत ${fs(plain)} है। यह यहाँ गलत है, क्योंकि समूहों का आकार बराबर नहीं है।`,
+          `ਔਸਤਾਂ ਦੀ ਸਿੱਧੀ ਔਸਤ ${fs(plain)} ਹੈ। ਇਹ ਇੱਥੇ ਗਲਤ ਹੈ, ਕਿਉਂਕਿ ਸਮੂਹਾਂ ਦਾ ਆਕਾਰ ਬਰਾਬਰ ਨਹੀਂ ਹੈ।`,
+        );
+        break;
+      }
+      case "findGroupCountFromCombinedAverage":
+      case "findSectionCountFromOverallAverage":
+      case "findMissingSubgroupCount":
+      case "findMissingGroupAverage":
+      case "findMissingSectionAverage":
+      case "findMissingLowerLevelAverage": {
+        const hierarchy = pkg.canonicalProblemId === "AVG-CP-006";
+        const combined = hierarchy ? get("overallAverage") : get("combinedAverage");
+        const findCount = mode === "findGroupCountFromCombinedAverage" || mode === "findSectionCountFromOverallAverage" || mode === "findMissingSubgroupCount";
+        let knownCounts: Rational[], knownAverages: Rational[], other: Rational;
+        if (findCount) {
+          const counts = hierarchy ? v.subgroupCounts! : [v.knownGroupCount!];
+          const averages = hierarchy ? v.subgroupAverages! : [v.knownGroupAverage!, v.unknownGroupAverage!];
+          const known = mode === "findMissingSubgroupCount" ? 2 : 1;
+          knownCounts = counts.slice(0, known).map(n); knownAverages = averages.slice(0, known);
+          other = hierarchy ? averages[2]! : v.unknownGroupAverage!;
+        } else {
+          const counts = (hierarchy ? v.subgroupCounts! : v.groupCounts!).map(n);
+          const averages = hierarchy ? v.subgroupAverages! : v.groupAverages!;
+          const index = hierarchy ? (v.missingSubgroupIndex ?? 2) : 1;
+          knownCounts = counts.filter((_, i) => i !== index); knownAverages = averages.filter((_, i) => i !== index);
+          other = counts[index]!;
+        }
+        const shortfall = sum(knownCounts.map((c, i) => multiply(c, subtract(combined, knownAverages[i]!))));
+        const terms = knownCounts.map((c, i) => `${f(c)} \\times (${f(combined)} - ${f(knownAverages[i]!)})`).join(" + ");
+        if (findCount) {
+          const each = subtract(other, combined), value = divide(shortfall, each);
+          quick(
+            `balance the gaps around ${f(combined)}. The known members are short by $$${terms} = ${f(shortfall)}$$ in total, and each member of the missing group is ${f(other)} - ${f(combined)} = ${f(each)} on the other side: $$${p(shortfall)} \\div ${p(each)} = ${f(value)}$$`,
+            `${f(combined)} के दोनों ओर के अंतर बराबर करें। ज्ञात सदस्यों की कुल कमी $$${terms} = ${f(shortfall)}$$ है, और बाकी समूह का हर सदस्य दूसरी ओर ${f(other)} - ${f(combined)} = ${f(each)} पर है: $$${p(shortfall)} \\div ${p(each)} = ${f(value)}$$`,
+            `${f(combined)} ਦੇ ਦੋਵੇਂ ਪਾਸੇ ਦੇ ਫਰਕ ਬਰਾਬਰ ਕਰੋ। ਪਤਾ ਮੈਂਬਰਾਂ ਦੀ ਕੁੱਲ ਘਾਟ $$${terms} = ${f(shortfall)}$$ ਹੈ, ਅਤੇ ਬਾਕੀ ਸਮੂਹ ਦਾ ਹਰ ਮੈਂਬਰ ਦੂਜੇ ਪਾਸੇ ${f(other)} - ${f(combined)} = ${f(each)} ਉੱਤੇ ਹੈ: $$${p(shortfall)} \\div ${p(each)} = ${f(value)}$$`,
+            value,
+          );
+        } else {
+          const value = add(combined, divide(shortfall, other));
+          quick(
+            `the known groups fall short of ${f(combined)} by $$${terms} = ${f(shortfall)}$$ in total. The ${f(other)} members of the remaining group must make that up: $$${f(combined)} + ${p(shortfall)} \\div ${f(other)} = ${f(value)}$$`,
+            `ज्ञात समूह ${f(combined)} से कुल मिलाकर $$${terms} = ${f(shortfall)}$$ कम हैं। बाकी समूह के ${f(other)} सदस्यों को यह कमी पूरी करनी होगी: $$${f(combined)} + ${p(shortfall)} \\div ${f(other)} = ${f(value)}$$`,
+            `ਪਤਾ ਸਮੂਹ ${f(combined)} ਤੋਂ ਕੁੱਲ ਮਿਲਾ ਕੇ $$${terms} = ${f(shortfall)}$$ ਘੱਟ ਹਨ। ਬਾਕੀ ਸਮੂਹ ਦੇ ${f(other)} ਮੈਂਬਰਾਂ ਨੂੰ ਇਹ ਘਾਟ ਪੂਰੀ ਕਰਨੀ ਪਵੇਗੀ: $$${f(combined)} + ${p(shortfall)} \\div ${f(other)} = ${f(value)}$$`,
+            value,
+          );
+        }
+        break;
+      }
+      case "findAverageSpeedEqualDistance": {
+        const s1 = get("speed1"), s2 = get("speed2");
+        const value = divide(multiply(two, multiply(s1, s2)), add(s1, s2)), plain = divide(add(s1, s2), two);
+        quick(
+          `for two equal distances, the average speed is $$\\frac{2 \\times ${f(s1)} \\times ${f(s2)}}{${f(s1)} + ${f(s2)}} = ${f(value)}$$`,
+          `दो बराबर दूरियों के लिए औसत चाल $$\\frac{2 \\times ${f(s1)} \\times ${f(s2)}}{${f(s1)} + ${f(s2)}} = ${f(value)}$$`,
+          `ਦੋ ਬਰਾਬਰ ਦੂਰੀਆਂ ਲਈ ਔਸਤ ਚਾਲ $$\\frac{2 \\times ${f(s1)} \\times ${f(s2)}}{${f(s1)} + ${f(s2)}} = ${f(value)}$$`,
+          value,
+        );
+        watch(
+          `${f(plain)} is the simple mean of the two speeds. It is too high, because more time is spent at the slower speed.`,
+          `${f(plain)} दोनों चालों का सीधा औसत है। यह अधिक है, क्योंकि धीमी चाल पर ज़्यादा समय लगता है।`,
+          `${f(plain)} ਦੋਵਾਂ ਚਾਲਾਂ ਦੀ ਸਿੱਧੀ ਔਸਤ ਹੈ। ਇਹ ਵੱਧ ਹੈ, ਕਿਉਂਕਿ ਹੌਲੀ ਚਾਲ ਉੱਤੇ ਵੱਧ ਸਮਾਂ ਲੱਗਦਾ ਹੈ।`,
+        );
+        break;
+      }
+      case "findAverageSpeedEqualTime": {
+        const s1 = get("speed1"), s2 = get("speed2"), value = divide(add(s1, s2), two);
+        quick(
+          `with equal times, the average speed is simply the mean of the speeds: $$(${f(s1)} + ${f(s2)}) \\div 2 = ${f(value)}$$ This works only because the times are equal.`,
+          `समय बराबर हों, तो औसत चाल दोनों चालों का सीधा औसत होती है: $$(${f(s1)} + ${f(s2)}) \\div 2 = ${f(value)}$$ यह केवल बराबर समय पर ही सही है।`,
+          `ਸਮਾਂ ਬਰਾਬਰ ਹੋਵੇ, ਤਾਂ ਔਸਤ ਚਾਲ ਦੋਵਾਂ ਚਾਲਾਂ ਦੀ ਸਿੱਧੀ ਔਸਤ ਹੁੰਦੀ ਹੈ: $$(${f(s1)} + ${f(s2)}) \\div 2 = ${f(value)}$$ ਇਹ ਸਿਰਫ਼ ਬਰਾਬਰ ਸਮੇਂ ਉੱਤੇ ਹੀ ਠੀਕ ਹੈ।`,
+          value,
+        );
+        break;
+      }
+      case "findGroupCountRatioFromCombinedAverage":
+        watch(
+          "the ratio is the gaps crossed over. The group farther from the combined average is the smaller group.",
+          "अनुपात में अंतर उलटे क्रम में आते हैं। संयुक्त औसत से अधिक दूर वाला समूह छोटा होता है।",
+          "ਅਨੁਪਾਤ ਵਿੱਚ ਫਰਕ ਉਲਟੇ ਕ੍ਰਮ ਵਿੱਚ ਆਉਂਦੇ ਹਨ। ਸਾਂਝੀ ਔਸਤ ਤੋਂ ਵੱਧ ਦੂਰ ਵਾਲਾ ਸਮੂਹ ਛੋਟਾ ਹੁੰਦਾ ਹੈ।",
+        );
+        break;
+      case "findCorrectedAverageFromMistake":
+      case "findCorrectedAverageFromMultipleMistakes":
+      case "findReportedAverageBeforeCorrection":
+        watch(
+          `the number of values stays ${f(get("count"))}. Only the total changes, so divide the correction by ${f(get("count"))}.`,
+          `मानों की संख्या ${f(get("count"))} ही रहती है। केवल कुल बदलता है, इसलिए सुधार को ${f(get("count"))} से भाग दें।`,
+          `ਮੁੱਲਾਂ ਦੀ ਗਿਣਤੀ ${f(get("count"))} ਹੀ ਰਹਿੰਦੀ ਹੈ। ਸਿਰਫ਼ ਕੁੱਲ ਬਦਲਦਾ ਹੈ, ਇਸ ਲਈ ਸੋਧ ਨੂੰ ${f(get("count"))} ਨਾਲ ਭਾਗ ਦਿਓ।`,
+        );
+        break;
+      case "findAverageChangeFromEntryCorrection":
+        watch(
+          `${f(abs(subtract(get("correctValue"), get("incorrectValue"))))} is the change in the total. The average changes by that amount divided by ${f(get("count"))}.`,
+          `${f(abs(subtract(get("correctValue"), get("incorrectValue"))))} कुल में बदलाव है। औसत में बदलाव इसे ${f(get("count"))} से भाग देने पर मिलता है।`,
+          `${f(abs(subtract(get("correctValue"), get("incorrectValue"))))} ਕੁੱਲ ਵਿੱਚ ਬਦਲਾਅ ਹੈ। ਔਸਤ ਵਿੱਚ ਬਦਲਾਅ ਇਸ ਨੂੰ ${f(get("count"))} ਨਾਲ ਭਾਗ ਦੇਣ ਉੱਤੇ ਮਿਲਦਾ ਹੈ।`,
+        );
+        break;
+      default:
+        break;
+    }
+  }
   // Units come from the question's own words in the learner's language (whole words only).
   const answer = pkg.parameters.answerType === "RATIO"
     ? `${result.numerator}:${result.denominator}`
     : formatAvg001Value(result, detectAvg001UnitKind(pkg.stem, pkg.language, pkg.parameters.answerType), pkg.language);
   const conclusion = t(`Therefore, the required answer is ${answer}.`, `इसलिए उत्तर ${answer} है।`, `ਇਸ ਲਈ ਉੱਤਰ ${answer} ਹੈ।`);
-  const lines = [idea, prep.join("\n\n"), finalStep, conclusion];
+  const lines = [idea, prep.join("\n\n"), finalStep, [conclusion, ...guidance].join("\n\n")];
   // Historical schema/shortcut checks describe text replaced above. Retire those
   // claims while preserving all mathematical, option and release validations.
   const checks = pkg.validation.checks.filter(check => !/explanation|localized-exam-strategy/.test(check.name));

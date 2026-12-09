@@ -12,10 +12,14 @@ const seeds = ["avg-explanation-review-20261101", "avg-explanation-boundary-a", 
 const modes = new Set<string>();
 let checked = 0;
 
+// Learner delivery (2026-12-09) re-renders option strings (units in the learner's
+// language, one en/hi/pa answer key, duplicates replaced). Everything else, and the
+// answer's value, must match the frozen source.
 function mathematicalSurface(pkg: Avg001QuestionPackage) {
-  const { explanation: _explanation, validation: _validation, traceability: _traceability, ...surface } = pkg;
+  const { explanation: _explanation, validation: _validation, traceability: _traceability, options: _options, answer: _answer, correctIndex: _correctIndex, ...surface } = pkg;
   return surface;
 }
+const optionValue = (option: string) => option.includes(":") ? option.replace(/\s/g, "") : Number((/-?₹?-?[\d,]+(?:\.\d+)?/.exec(option)?.[0] ?? "NaN").replace(/[₹,]/g, ""));
 
 for (const entry of entries) for (const language of languages) for (const seed of seeds) {
   const source = language === "en"
@@ -24,6 +28,10 @@ for (const entry of entries) for (const language of languages) for (const seed o
   const revised = runAvg001QuestionStudioPipeline(entry.cpId, { questionLanguageId: entry.qlId, language, seed });
   assert.deepEqual(mathematicalSurface(revised), mathematicalSurface(source), `${entry.qlId}:${language}: changed mathematical or question authority`);
   assert(revised.validation.valid, `${entry.qlId}:${language}: invalid package`);
+  assert.deepEqual(optionValue(revised.answer), optionValue(source.answer), `${entry.qlId}:${language}: answer value changed`);
+  assert.equal(revised.options[revised.correctIndex], revised.answer);
+  assert.equal(new Set(revised.options).size, 4, `${entry.qlId}:${language}: duplicate options`);
+  if (language !== "en") assert(revised.options.every(option => !/[A-Za-z]/.test(option)), `${entry.qlId}:${language}: English in options`);
   assert.equal(revised.explanation.lines.length, 4);
   assert(revised.explanation.lines.every(line => line.trim().length > 0));
   const text = revised.explanation.lines.join("\n\n");
@@ -36,7 +44,7 @@ for (const entry of entries) for (const language of languages) for (const seed o
     assert(!/[A-Za-z]/.test(prose), `${entry.qlId}:${language}: English leaked into prose`);
   }
   if (seed === seeds[0]) {
-    assert.deepEqual(applyAvg001CompleteLearnerExplanation(revised), revised, `${entry.qlId}: not idempotent`);
+    assert.deepEqual(applyAvg001CompleteLearnerExplanation(revised).explanation, revised.explanation, `${entry.qlId}: not idempotent`);
   }
   modes.add(entry.solveMode);
   checked++;
