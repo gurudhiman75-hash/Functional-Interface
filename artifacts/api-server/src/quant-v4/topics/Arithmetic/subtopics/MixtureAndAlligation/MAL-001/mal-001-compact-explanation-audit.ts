@@ -161,7 +161,10 @@ for (const allocation of allocations) {
       }
       if (isCp004Dual) {
         assert(
-          alligationLines.some((line) => /[╲╱]/u.test(line)),
+          // Text cross (╲ ╱) or the rendered cross diagram (mal-cp004-step-explanations.ts).
+          alligationLines.some(
+            (line) => /[╲╱]/u.test(line) || line.startsWith("[[EXAMTREE_ALLIGATION_SVG_V1:"),
+          ),
           `${allocation.qlId}/${seed}: CP004 alligation cross is missing.`,
         );
         assert(

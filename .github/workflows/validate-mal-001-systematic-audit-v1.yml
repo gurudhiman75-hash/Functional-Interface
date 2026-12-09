@@ -78,6 +78,23 @@ jobs:
           node artifacts/examtree/.mal-native-diagrams-v9.mjs \
             2>&1 | tee -a mal-native-explanations-v9.log
 
+      - name: Bundle step explanation and display tidy tests
+        run: |
+          for t in mal-cp001-step-explanations mal-cp004-step-explanations mal-001-display-tidy; do
+            pnpm --dir artifacts/api-server exec esbuild \
+              "src/quant-v4/topics/Arithmetic/subtopics/MixtureAndAlligation/MAL-001/$t.test.ts" \
+              --bundle --platform=node --format=esm --packages=external \
+              --outfile="dist/audits/$t.test.mjs"
+          done
+
+      - name: Verify step explanations (self-checked en/hi/pa) and display tidy
+        working-directory: artifacts/api-server
+        run: |
+          set -o pipefail
+          for t in mal-cp001-step-explanations mal-cp004-step-explanations mal-001-display-tidy; do
+            node "dist/audits/$t.test.mjs" 2>&1 | tee -a ../../mal-step-explanations.log
+          done
+
       - name: Upload MAL-001 audit evidence
         if: always()
         uses: actions/upload-artifact@v4
@@ -87,3 +104,4 @@ jobs:
             mal-001-systematic-audit-v1.log
             mal-native-quality-v8.log
             mal-native-explanations-v9.log
+            mal-step-explanations.log
