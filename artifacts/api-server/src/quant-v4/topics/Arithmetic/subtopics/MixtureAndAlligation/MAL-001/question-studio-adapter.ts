@@ -39,6 +39,7 @@ import {
   generateMalCp006PermanentReviewQuestion,
   type MalCp006PermanentReviewQuestion,
 } from "./foundation/cp006-permanent-review-runtime-v1";
+import { buildMalCp001StepExplanation } from "./mal-cp001-step-explanations";
 
 export const MAL_001_QUESTION_STUDIO_CP_IDS = [
   "MAL-CP-001",
@@ -359,9 +360,46 @@ export function runMal001QuestionStudioPipeline(
 
   const selectedCpId = resolveCpId(cpId, input);
   const base = englishQuestion(selectedCpId, input);
-  if (language === "en") return base;
-  return applyMal001NativeExplanationsV9(
-    base as unknown as Record<string, any>,
-    language as Mal001LocalizedLanguage,
-  ) as unknown as Mal001QuestionStudioQuestion;
+  const localized =
+    language === "en"
+      ? base
+      : (applyMal001NativeExplanationsV9(
+          base as unknown as Record<string, any>,
+          language as Mal001LocalizedLanguage,
+        ) as unknown as Mal001QuestionStudioQuestion);
+  if (selectedCpId !== "MAL-CP-001") return localized;
+  return withCp001StepExplanation(base, localized, language);
+}
+
+/**
+ * CP-001: replace the template explanation with step lines built from the
+ * question's own numbers (self-checked against the frozen English answer).
+ * The existing explanation is kept whenever the builder returns null.
+ */
+function withCp001StepExplanation(
+  base: Mal001QuestionStudioQuestion,
+  localized: Mal001QuestionStudioQuestion,
+  language: Mal001QuestionStudioLanguage,
+): Mal001QuestionStudioQuestion {
+  const english = base as unknown as Record<string, any>;
+  const target = localized as unknown as Record<string, any>;
+  const oldLines: unknown[] = Array.isArray(target.explanation?.lines)
+    ? target.explanation.lines
+    : [];
+  const svgLine = oldLines.find(
+    (line): line is string =>
+      typeof line === "string" && line.startsWith("[[EXAMTREE_ALLIGATION_SVG_V1:"),
+  );
+  const frozenAnswer = String(english.options?.[english.correctIndex] ?? "");
+  const lines = buildMalCp001StepExplanation(
+    english.parameters,
+    language,
+    frozenAnswer,
+    svgLine,
+  );
+  if (!lines) return localized;
+  return {
+    ...target,
+    explanation: { ...(target.explanation ?? {}), lines },
+  } as unknown as Mal001QuestionStudioQuestion;
 }
