@@ -1,7 +1,8 @@
 /**
  * Step-by-step explanations for TMW-CP-001 (basic rate × time = work) and
  * TMW-CP-002 (combined work, LCM total-units method), TMW-CP-003
- * (efficiency) and TMW-CP-004 (staged join/leave work) in English, Hindi and Punjabi, built from each question's own numbers.
+ * (efficiency), TMW-CP-004 (staged join/leave work) and TMW-CP-005
+ * (alternate days and repeating cycles) in English, Hindi and Punjabi, built from each question's own numbers.
  *
  * Same policy as the TSD step explanations: every builder re-derives the
  * answer from the frozen parameters and returns null if it disagrees with the
@@ -1467,7 +1468,345 @@ function workerChange(p: Record<string, unknown>, c: Ctx, kind: "added" | "remov
   };
 }
 
-const ALL_BUILDERS: Record<string, Builder> = { ...BUILDERS, ...CP002_BUILDERS, ...CP003_BUILDERS, ...CP004_BUILDERS };
+/* ------------------------------------------------------------------------ */
+/* TMW-CP-005: alternate days, repeating cycles, rest days, negative work   */
+
+interface Seg { who: string; rate: Fr; dur: Fr }
+/** "Machine A + Machine B" → "A + B"; rest/holiday segments → "" */
+const whoOf = (label: unknown) => (String(label ?? "").match(/\b[A-E]\b/gu) ?? []).join(" + ");
+
+function rawSegs(v: unknown, offset = 0): Seg[] | null {
+  if (!Array.isArray(v) || v.length === 0) return null;
+  const segs = v.map((s: any) => ({ who: whoOf(s?.label), rate: parse(s?.rate), dur: parse(s?.duration) }));
+  const k = ((offset % segs.length) + segs.length) % segs.length;
+  return [...segs.slice(k), ...segs.slice(0, k)];
+}
+/** joins neighbouring blocks done by the same worker at the same rate (A, A, A → A for 3 days) */
+function mergeSegs(segs: Seg[]): Seg[] {
+  const out: Seg[] = [];
+  for (const s of segs) {
+    const last = out.at(-1);
+    const rest = s.rate.n === 0;
+    if (last && (rest ? last.rate.n === 0 : last.who === s.who && last.rate.n * s.rate.d === s.rate.n * last.rate.d)) {
+      out[out.length - 1] = { ...last, dur: add(last.dur, s.dur) };
+    } else out.push(rest ? { ...s, who: "" } : s);
+  }
+  return out;
+}
+
+interface CycleRun {
+  L: Fr; times: Fr[]; names: string[]; segs: Seg[]; units: Fr[]; Wc: Fr; Tc: Fr;
+  n: number; before: Seg[]; final: Seg; tFinal: Fr; T: Fr; negative: boolean;
+}
+
+/** Walks the schedule block by block until the work (1) is complete. */
+function runCycle(p: Record<string, unknown>, segsIn: Seg[]): CycleRun | null {
+  const segs = mergeSegs(segsIn);
+  const keys = ["timeA", "timeB", "timeC"].filter((k) => p[k] !== undefined);
+  const times = keys.map((k) => parse(p[k]));
+  const names = LETTERS.slice(0, times.length);
+  const dens = segs.filter((s) => s.rate.n !== 0).map((s) => fr(s.rate.d));
+  let L = times.length ? lcmFr(times) : lcmFr(dens);
+  if (segs.some((s) => mul(s.rate, L).d !== 1)) L = lcmFr([L, ...dens]);
+  const units = segs.map((s) => mul(s.rate, L));
+  const Wc = sum(segs.map((s, i) => mul(units[i]!, s.dur)));
+  const Tc = sum(segs.map((s) => s.dur));
+  if (Wc.n <= 0) return null;
+  for (let k = 0; k < 500; k++) {
+    let cum = mul(fr(k), Wc);
+    for (let i = 0; i < segs.length; i++) {
+      const s = segs[i]!, u = units[i]!, w = mul(u, s.dur);
+      if (u.n > 0 && sub(add(cum, w), L).n >= 0) {
+        const tFinal = div(sub(L, cum), u);
+        const before = segs.slice(0, i);
+        const T = add(add(mul(fr(k), Tc), sum(before.map((b) => b.dur))), tFinal);
+        return { L, times, names, segs, units, Wc, Tc, n: k, before, final: s, tFinal, T, negative: units.some((x) => x.n < 0) };
+      }
+      cum = add(cum, w);
+    }
+  }
+  return null;
+}
+
+/** "A 3 days" / "rest 1 day" for the cycle description */
+function segName(c: Ctx, s: Seg): string {
+  return s.who ? `${s.who} ${c.dur(s.dur)}` : c.t(`rest ${c.dur(s.dur)}`, `आराम ${c.dur(s.dur)}`, `ਆਰਾਮ ${c.dur(s.dur)}`);
+}
+function cycleLines(c: Ctx, r: CycleRun): string[] {
+  const { t } = c;
+  const lines = [r.times.length > 1 ? totalLine(t, r.times, r.L)
+    : t(`Let the total work = ${F(r.L)} units.`, `कुल काम = ${F(r.L)} इकाई मान लें।`, `ਕੁੱਲ ਕੰਮ = ${F(r.L)} ਇਕਾਈਆਂ ਮੰਨ ਲਓ।`)];
+  if (r.times.length) lines.push(perLine(t, c.u1, r.names, r.times, r.L));
+  const combos = r.segs.filter((s, i) => s.who.includes("+") && r.units[i]!.n > 0);
+  for (const s of combos) {
+    const u = r.units[r.segs.indexOf(s)]!;
+    const parts = s.who.split(" + ").map((w) => F(div(r.L, r.times[LETTERS.indexOf(w)]!)));
+    lines.push(t(`${s.who} together: ${parts.join(" + ")} = ${F(u)} units per ${c.u1}.`,
+      `${s.who} साथ में: ${parts.join(" + ")} = ${F(u)} इकाई प्रति ${c.u1}।`,
+      `${s.who} ਇਕੱਠੇ: ${parts.join(" + ")} = ${F(u)} ਇਕਾਈਆਂ ਪ੍ਰਤੀ ${c.u1}।`));
+  }
+  const terms = r.segs.map((s, i) => ({ u: r.units[i]!, d: s.dur })).filter((x) => x.u.n !== 0);
+  const expr = terms.map((x, i) => `${x.u.n < 0 ? (i ? "− " : "−") : i ? "+ " : ""}${F(fr(Math.abs(x.u.n), x.u.d))} × ${F(x.d)}`).join(" ");
+  const desc = list(r.segs.map((s) => segName(c, s)));
+  lines.push(t(`One cycle (${desc}) = ${expr} = ${F(r.Wc)} units in ${c.dur(r.Tc)}.`,
+    `एक चक्र (${desc}) = ${expr} = ${F(r.Wc)} इकाई, ${c.durO(r.Tc)} में।`,
+    `ਇੱਕ ਚੱਕਰ (${desc}) = ${expr} = ${F(r.Wc)} ਇਕਾਈਆਂ, ${c.durO(r.Tc)} ਵਿੱਚ।`));
+  return lines;
+}
+/** full cycles, then each block of the last cycle, then the finishing block */
+function finishLines(c: Ctx, r: CycleRun): string[] {
+  const { t } = c;
+  const lines: string[] = [];
+  const doneFull = mul(fr(r.n), r.Wc);
+  let left = sub(r.L, doneFull);
+  if (r.negative) {
+    lines.push(t(`Careful: the work can finish during the productive ${c.u1}s, before the undoing turn, so check after each productive block, not only at cycle ends.`,
+      `ध्यान दें: काम उल्टा करने वाली बारी से पहले, काम वाले ${UNITS_PL(c)} में ही पूरा हो सकता है, इसलिए केवल चक्र के अंत में नहीं, हर काम वाले हिस्से के बाद जाँचें।`,
+      `ਧਿਆਨ ਦਿਓ: ਕੰਮ ਉਲਟਾਉਣ ਵਾਲੀ ਵਾਰੀ ਤੋਂ ਪਹਿਲਾਂ, ਕੰਮ ਵਾਲੇ ${UNITS_PL(c)} ਵਿੱਚ ਹੀ ਪੂਰਾ ਹੋ ਸਕਦਾ ਹੈ, ਇਸ ਲਈ ਸਿਰਫ਼ ਚੱਕਰ ਦੇ ਅੰਤ ਤੇ ਨਹੀਂ, ਹਰ ਕੰਮ ਵਾਲੇ ਹਿੱਸੇ ਤੋਂ ਬਾਅਦ ਜਾਂਚੋ।`));
+  }
+  if (r.n > 0) {
+    lines.push(t(`${r.n} full ${r.n === 1 ? "cycle takes" : "cycles take"} ${r.n} × ${F(r.Tc)} = ${c.dur(mul(fr(r.n), r.Tc))} and ${r.n === 1 ? "does" : "do"} ${r.n} × ${F(r.Wc)} = ${F(doneFull)} units; left = ${F(r.L)} − ${F(doneFull)} = ${F(left)} units.`,
+      `${r.n} पूरे चक्र: समय ${r.n} × ${F(r.Tc)} = ${c.dur(mul(fr(r.n), r.Tc))}, काम ${r.n} × ${F(r.Wc)} = ${F(doneFull)} इकाई; बचा = ${F(r.L)} − ${F(doneFull)} = ${F(left)} इकाई।`,
+      `${r.n} ਪੂਰੇ ਚੱਕਰ: ਸਮਾਂ ${r.n} × ${F(r.Tc)} = ${c.dur(mul(fr(r.n), r.Tc))}, ਕੰਮ ${r.n} × ${F(r.Wc)} = ${F(doneFull)} ਇਕਾਈਆਂ; ਬਾਕੀ = ${F(r.L)} − ${F(doneFull)} = ${F(left)} ਇਕਾਈਆਂ।`));
+  }
+  for (const s of r.before) {
+    const u = r.units[r.segs.indexOf(s)]!, w = mul(u, s.dur), next = sub(left, w);
+    if (!s.who) {
+      lines.push(t(`Then ${c.dur(s.dur)} of rest: no work, ${F(left)} units still left.`,
+        `फिर ${c.dur(s.dur)} आराम: कोई काम नहीं, अब भी ${F(left)} इकाई बाकी।`,
+        `ਫਿਰ ${c.dur(s.dur)} ਆਰਾਮ: ਕੋਈ ਕੰਮ ਨਹੀਂ, ਹਾਲੇ ਵੀ ${F(left)} ਇਕਾਈਆਂ ਬਾਕੀ।`));
+    } else if (u.n < 0) {
+      lines.push(t(`Then ${s.who} undoes ${F(fr(-u.n, u.d))} × ${F(s.dur)} = ${F(fr(-w.n, w.d))} units; left = ${F(next)} units.`,
+        `फिर ${s.who} ${F(fr(-u.n, u.d))} × ${F(s.dur)} = ${F(fr(-w.n, w.d))} इकाई काम उल्टा करते हैं; बचा = ${F(next)} इकाई।`,
+        `ਫਿਰ ${s.who} ${F(fr(-u.n, u.d))} × ${F(s.dur)} = ${F(fr(-w.n, w.d))} ਇਕਾਈਆਂ ਕੰਮ ਉਲਟਾਉਂਦੇ ਹਨ; ਬਾਕੀ = ${F(next)} ਇਕਾਈਆਂ।`));
+    } else {
+      lines.push(t(`Next, ${s.who} works ${c.dur(s.dur)}: ${F(u)} × ${F(s.dur)} = ${F(w)} units; left = ${F(left)} − ${F(w)} = ${F(next)} units.`,
+        `फिर ${s.who} ${c.dur(s.dur)} काम करते हैं: ${F(u)} × ${F(s.dur)} = ${F(w)} इकाई; बचा = ${F(left)} − ${F(w)} = ${F(next)} इकाई।`,
+        `ਫਿਰ ${s.who} ${c.dur(s.dur)} ਕੰਮ ਕਰਦੇ ਹਨ: ${F(u)} × ${F(s.dur)} = ${F(w)} ਇਕਾਈਆਂ; ਬਾਕੀ = ${F(left)} − ${F(w)} = ${F(next)} ਇਕਾਈਆਂ।`));
+    }
+    left = next;
+  }
+  const u = r.units[r.segs.indexOf(r.final)]!;
+  lines.push(t(`${r.final.who} ${r.final.who.includes("+") ? "finish" : "finishes"} the last ${F(left)} units at ${F(u)} per ${c.u1}: ${F(left)} ÷ ${F(u)} = ${c.dur(r.tFinal)}.`,
+    `${r.final.who} बाकी ${F(left)} इकाई ${F(u)} प्रति ${c.u1} से पूरी करते हैं: ${F(left)} ÷ ${F(u)} = ${c.dur(r.tFinal)}।`,
+    `${r.final.who} ਬਾਕੀ ${F(left)} ਇਕਾਈਆਂ ${F(u)} ਪ੍ਰਤੀ ${c.u1} ਨਾਲ ਪੂਰੀਆਂ ਕਰਦੇ ਹਨ: ${F(left)} ÷ ${F(u)} = ${c.dur(r.tFinal)}।`));
+  return lines;
+}
+const UNITS_PL = (c: Ctx) => c.t("", c.u1 === "दिन" ? "दिनों" : "घंटों", c.u1 === "ਦਿਨ" ? "ਦਿਨਾਂ" : "ਘੰਟਿਆਂ");
+function totalOf(c: Ctx, r: CycleRun): string {
+  const parts = [...(r.n ? [mul(fr(r.n), r.Tc)] : []), ...r.before.map((b) => b.dur), r.tFinal];
+  return parts.length > 1 ? totalTimeLine(c.t, c, parts)
+    : c.t(`Total time = ${c.dur(r.T)}.`, `कुल समय = ${c.dur(r.T)}।`, `ਕੁੱਲ ਸਮਾਂ = ${c.dur(r.T)}।`);
+}
+
+const cycleTime: Builder = (p, c) => {
+  const segs = rawSegs(p.cycle, Number(p.startOffset ?? 0));
+  const r = segs && runCycle(p, segs);
+  if (!r) return null;
+  return { answer: c.dur(r.T), lines: [...cycleLines(c, r), ...finishLines(c, r), totalOf(c, r)] };
+};
+
+/** work by an unknown second worker, from the known finishing time */
+function unknownFromCompletion(p: Record<string, unknown>, c: Ctx, T: Fr) {
+  const segs = rawSegs(p.cycle);
+  const idx = Number(p.unknownSegmentIndex ?? 1);
+  if (!segs || !segs[idx]) return null;
+  const spent = segs.map(() => fr(0));
+  let clock = fr(0);
+  for (let guard = 0; sub(T, clock).n > 0 && guard < 2000; guard++) {
+    const i = guard % segs.length, s = segs[i]!;
+    const take = sub(sub(T, clock), s.dur).n >= 0 ? s.dur : sub(T, clock);
+    spent[i] = add(spent[i]!, take);
+    clock = add(clock, take);
+  }
+  const knownW = sum(segs.map((s, i) => (i === idx ? fr(0) : mul(s.rate, spent[i]!))));
+  const tx = spent[idx]!, left = sub(ONE, knownW);
+  if (tx.n <= 0 || left.n <= 0) return null;
+  const rx = div(left, tx);
+  const known = segs.map((s, i) => ({ s, t: spent[i]! })).filter((x, i) => i !== idx && x.t.n > 0);
+  const unknownWho = segs[idx]!.who;
+  const { t } = c;
+  const knownExpr = known.map((x) => `${F(x.s.rate)} × ${F(x.t)}`).join(" + ");
+  const knownWho = known.map((x) => `${x.s.who} ${c.dur(x.t)}`).join(", ");
+  return {
+    rx, unknownWho,
+    lines: [
+      t(`In ${c.dur(T)}, turns go one by one: ${knownWho}, and ${unknownWho} ${c.dur(tx)}.`,
+        `${c.durO(T)} में बारी-बारी से: ${knownWho}, और ${unknownWho} ${c.dur(tx)}।`,
+        `${c.durO(T)} ਵਿੱਚ ਵਾਰੀ-ਵਾਰੀ: ${knownWho}, ਅਤੇ ${unknownWho} ${c.dur(tx)}।`),
+      t(`Known work = ${knownExpr} = ${F(knownW)} of the work.`,
+        `ज्ञात काम = ${knownExpr} = काम का ${F(knownW)} भाग।`,
+        `ਜਾਣਿਆ ਕੰਮ = ${knownExpr} = ਕੰਮ ਦਾ ${F(knownW)} ਹਿੱਸਾ।`),
+      t(`${unknownWho} does the rest: 1 − ${F(knownW)} = ${F(left)} in ${c.dur(tx)}, so ${unknownWho}'s rate = ${F(left)} ÷ ${F(tx)} = ${F(rx)} of the work per ${c.u1}.`,
+        `बाकी काम ${unknownWho} करते हैं: 1 − ${F(knownW)} = ${F(left)}, ${c.durO(tx)} में; इसलिए ${unknownWho} की दर = ${F(left)} ÷ ${F(tx)} = ${F(rx)} प्रति ${c.u1}।`,
+        `ਬਾਕੀ ਕੰਮ ${unknownWho} ਕਰਦੇ ਹਨ: 1 − ${F(knownW)} = ${F(left)}, ${c.durO(tx)} ਵਿੱਚ; ਇਸ ਲਈ ${unknownWho} ਦੀ ਦਰ = ${F(left)} ÷ ${F(tx)} = ${F(rx)} ਪ੍ਰਤੀ ${c.u1}।`),
+    ],
+  };
+}
+
+const CP005_BUILDERS: Record<string, Builder> = {
+  findCompletionTimeForTwoAgentAlternationStartingA: cycleTime,
+  findCompletionTimeForTwoAgentAlternationStartingB: cycleTime,
+  findCompletionTimeForMultiDayCycle: cycleTime,
+  findCompletionTimeForThreeAgentCycle: cycleTime,
+  findCompletionDayAndTerminalFraction: cycleTime,
+  findCompletionWhenHelperWorksEveryNthDay: cycleTime,
+  findCompletionWhenAgentRestsEveryNthDay: cycleTime,
+  findCompletionWithWeekendOrHolidayPattern: cycleTime,
+  findCompletionWithUnequalShiftDurations: cycleTime,
+  findCompletionWithTwoDaysOnOneDayOffPattern: cycleTime,
+  findCompletionWithPeriodicNegativeWork: cycleTime,
+  findCompletionWithRepeatedJoinLeaveCycle: cycleTime,
+  findTimeFromArbitraryCyclePhase: cycleTime,
+
+  findCompletionWithinCycleSegment: (p, c) => {
+    const segs = rawSegs(p.cycle);
+    const r = segs && runCycle(p, segs);
+    if (!r) return null;
+    const share = div(r.tFinal, r.final.dur);
+    return {
+      answer: c.dur(r.T),
+      lines: [...cycleLines(c, r), ...finishLines(c, r),
+        c.t(`That is ${F(r.tFinal)} ÷ ${F(r.final.dur)} = ${F(share)} of ${r.final.who}'s ${F(r.final.dur)}-${c.u1} block.`,
+          `यह ${r.final.who} के ${c.dur(r.final.dur)} वाले हिस्से का ${F(r.tFinal)} ÷ ${F(r.final.dur)} = ${F(share)} भाग है।`,
+          `ਇਹ ${r.final.who} ਦੇ ${c.dur(r.final.dur)} ਵਾਲੇ ਹਿੱਸੇ ਦਾ ${F(r.tFinal)} ÷ ${F(r.final.dur)} = ${F(share)} ਹਿੱਸਾ ਹੈ।`),
+        totalOf(c, r)],
+    };
+  },
+
+  findExactBoundaryCompletion: (p, c) => {
+    const segs = rawSegs(p.cycle);
+    const r = segs && runCycle(p, segs);
+    if (!r) return null;
+    const cycles = div(r.L, r.Wc);
+    if (cycles.d !== 1) return null;
+    const T = mul(cycles, r.Tc);
+    return {
+      answer: c.dur(T),
+      lines: [...cycleLines(c, r),
+        c.t(`${F(r.L)} ÷ ${F(r.Wc)} = ${F(cycles)} exactly, so the work ends at the end of cycle ${F(cycles)}.`,
+          `${F(r.L)} ÷ ${F(r.Wc)} = ठीक ${F(cycles)}, इसलिए काम ${F(cycles)}वें चक्र के अंत में पूरा होता है।`,
+          `${F(r.L)} ÷ ${F(r.Wc)} = ਠੀਕ ${F(cycles)}, ਇਸ ਲਈ ਕੰਮ ${F(cycles)}ਵੇਂ ਚੱਕਰ ਦੇ ਅੰਤ ਤੇ ਪੂਰਾ ਹੁੰਦਾ ਹੈ।`),
+        c.t(`Total time = ${F(cycles)} × ${F(r.Tc)} = ${c.dur(T)}.`, `कुल समय = ${F(cycles)} × ${F(r.Tc)} = ${c.dur(T)}।`, `ਕੁੱਲ ਸਮਾਂ = ${F(cycles)} × ${F(r.Tc)} = ${c.dur(T)}।`)],
+    };
+  },
+
+  findTerminalAgent: (p, c) => {
+    const segs = rawSegs(p.cycle);
+    const r = segs && runCycle(p, segs);
+    if (!r) return null;
+    return {
+      answer: "",
+      lines: [...cycleLines(c, r), ...finishLines(c, r),
+        c.t(`${c.dur(r.tFinal)} fits inside ${r.final.who}'s turn (${c.dur(r.final.dur)}), so ${r.final.who} is working when the work is completed.`,
+          `${c.dur(r.tFinal)}, ${r.final.who} की बारी (${c.dur(r.final.dur)}) के अंदर आता है, इसलिए काम पूरा होते समय ${r.final.who} काम कर रहे होते हैं।`,
+          `${c.dur(r.tFinal)}, ${r.final.who} ਦੀ ਵਾਰੀ (${c.dur(r.final.dur)}) ਦੇ ਅੰਦਰ ਆਉਂਦਾ ਹੈ, ਇਸ ਲਈ ਕੰਮ ਪੂਰਾ ਹੋਣ ਵੇਲੇ ${r.final.who} ਕੰਮ ਕਰ ਰਹੇ ਹੁੰਦੇ ਹਨ।`)],
+    };
+  },
+
+  findStartingAgentFromCompletionCondition: (p, c) => {
+    const a = rawSegs(p.cycle), b = rawSegs(p.alternateCycle);
+    const ra = a && runCycle(p, a), rb = b && runCycle(p, b);
+    if (!ra || !rb) return null;
+    const T = parse(p.knownCompletionTime), last = whoOf(p.knownTerminalLabel);
+    const match = [ra, rb].filter((r) => r.final.who === last && sub(r.T, T).n === 0);
+    if (match.length !== 1) return null;
+    const starter = match[0]!.segs[0]!.who;
+    const tryLine = (r: CycleRun) => c.t(
+      `If ${r.segs[0]!.who} starts: ${r.n} full cycles leave ${F(sub(r.L, mul(fr(r.n), r.Wc)))} units, and the work ends at ${c.dur(r.T)} during ${r.final.who}'s turn.`,
+      `यदि ${r.segs[0]!.who} शुरू करें: ${r.n} पूरे चक्रों के बाद ${F(sub(r.L, mul(fr(r.n), r.Wc)))} इकाई बचती हैं, और काम ${r.final.who} की बारी में ${c.dur(r.T)} पर पूरा होता है।`,
+      `ਜੇ ${r.segs[0]!.who} ਸ਼ੁਰੂ ਕਰੇ: ${r.n} ਪੂਰੇ ਚੱਕਰਾਂ ਤੋਂ ਬਾਅਦ ${F(sub(r.L, mul(fr(r.n), r.Wc)))} ਇਕਾਈਆਂ ਬਚਦੀਆਂ ਹਨ, ਅਤੇ ਕੰਮ ${r.final.who} ਦੀ ਵਾਰੀ ਵਿੱਚ ${c.dur(r.T)} ਤੇ ਪੂਰਾ ਹੁੰਦਾ ਹੈ।`);
+    return {
+      answer: "",
+      lines: [...cycleLines(c, ra), tryLine(ra), tryLine(rb),
+        c.t(`The work ends with ${last} working, so ${starter} started.`,
+          `काम ${last} की बारी में खत्म होता है, इसलिए शुरुआत ${starter} ने की।`,
+          `ਕੰਮ ${last} ਦੀ ਵਾਰੀ ਵਿੱਚ ਖ਼ਤਮ ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ ਸ਼ੁਰੂਆਤ ${starter} ਨੇ ਕੀਤੀ।`)],
+    };
+  },
+
+  findWorkAfterGivenNumberOfCycles: (p, c) => {
+    const segs = rawSegs(p.cycle), n = parse(p.givenCycles);
+    const r = segs && runCycle(p, segs);
+    if (!r) return null;
+    const done = mul(n, r.Wc), frac = div(done, r.L);
+    if (frac.n > frac.d) return null;
+    return {
+      answer: F(frac),
+      lines: [...cycleLines(c, r),
+        c.t(`${F(n)} cycles: ${F(n)} × ${F(r.Wc)} = ${F(done)} units = ${F(done)}/${F(r.L)} = ${F(frac)} of the work.`,
+          `${F(n)} चक्र: ${F(n)} × ${F(r.Wc)} = ${F(done)} इकाई = ${F(done)}/${F(r.L)} = काम का ${F(frac)} भाग।`,
+          `${F(n)} ਚੱਕਰ: ${F(n)} × ${F(r.Wc)} = ${F(done)} ਇਕਾਈਆਂ = ${F(done)}/${F(r.L)} = ਕੰਮ ਦਾ ${F(frac)} ਹਿੱਸਾ।`)],
+    };
+  },
+
+  findRemainingWorkAfterFullCycles: (p, c) => {
+    const segs = rawSegs(p.cycle), n = parse(p.givenCycles);
+    const r = segs && runCycle(p, segs);
+    if (!r) return null;
+    const done = mul(n, r.Wc), left = sub(r.L, done), frac = div(left, r.L);
+    if (left.n < 0) return null;
+    return {
+      answer: F(frac),
+      lines: [...cycleLines(c, r),
+        c.t(`${F(n)} cycles do ${F(n)} × ${F(r.Wc)} = ${F(done)} units.`, `${F(n)} चक्रों में ${F(n)} × ${F(r.Wc)} = ${F(done)} इकाई काम होता है।`, `${F(n)} ਚੱਕਰਾਂ ਵਿੱਚ ${F(n)} × ${F(r.Wc)} = ${F(done)} ਇਕਾਈਆਂ ਕੰਮ ਹੁੰਦਾ ਹੈ।`),
+        c.t(`Left = ${F(r.L)} − ${F(done)} = ${F(left)} units = ${F(left)}/${F(r.L)} = ${F(frac)} of the work.`,
+          `बचा = ${F(r.L)} − ${F(done)} = ${F(left)} इकाई = ${F(left)}/${F(r.L)} = काम का ${F(frac)} भाग।`,
+          `ਬਾਕੀ = ${F(r.L)} − ${F(done)} = ${F(left)} ਇਕਾਈਆਂ = ${F(left)}/${F(r.L)} = ਕੰਮ ਦਾ ${F(frac)} ਹਿੱਸਾ।`)],
+    };
+  },
+
+  findCycleCountToReachSpecifiedFraction: (p, c) => {
+    const segs = rawSegs(p.cycle), target = parse(p.targetWork);
+    const r = segs && runCycle(p, segs);
+    if (!r) return null;
+    const need = mul(target, r.L), n = div(need, r.Wc);
+    if (n.d !== 1) return null;
+    return {
+      answer: F(n),
+      lines: [...cycleLines(c, r),
+        c.t(`${F(target)} of the work = ${F(target)} × ${F(r.L)} = ${F(need)} units.`, `काम का ${F(target)} = ${F(target)} × ${F(r.L)} = ${F(need)} इकाई।`, `ਕੰਮ ਦਾ ${F(target)} = ${F(target)} × ${F(r.L)} = ${F(need)} ਇਕਾਈਆਂ।`),
+        c.t(`Cycles needed = ${F(need)} ÷ ${F(r.Wc)} = ${F(n)}.`, `आवश्यक चक्र = ${F(need)} ÷ ${F(r.Wc)} = ${F(n)}।`, `ਲੋੜੀਂਦੇ ਚੱਕਰ = ${F(need)} ÷ ${F(r.Wc)} = ${F(n)}।`)],
+    };
+  },
+
+  findOutputUnderPeriodicMachineSchedule: (p, c) => {
+    const segs = rawSegs(p.cycle), n = parse(p.givenCycles);
+    if (!segs) return null;
+    const outs = segs.map((s) => mul(s.rate, s.dur)), per = sum(outs), total = mul(n, per);
+    return {
+      answer: F(total),
+      lines: [
+        ...segs.map((s, i) => c.t(`${s.who}: ${F(s.rate)} per ${c.u1} × ${F(s.dur)} = ${F(outs[i]!)}.`,
+          `${s.who}: ${F(s.rate)} प्रति ${c.u1} × ${F(s.dur)} = ${F(outs[i]!)}।`,
+          `${s.who}: ${F(s.rate)} ਪ੍ਰਤੀ ${c.u1} × ${F(s.dur)} = ${F(outs[i]!)}।`)),
+        c.t(`One cycle = ${plus(outs)} = ${F(per)}.`, `एक चक्र = ${plus(outs)} = ${F(per)}।`, `ਇੱਕ ਚੱਕਰ = ${plus(outs)} = ${F(per)}।`),
+        c.t(`${F(n)} cycles = ${F(n)} × ${F(per)} = ${F(total)}.`, `${F(n)} चक्र = ${F(n)} × ${F(per)} = ${F(total)}।`, `${F(n)} ਚੱਕਰ = ${F(n)} × ${F(per)} = ${F(total)}।`),
+      ],
+    };
+  },
+
+  findUnknownRateFromAlternatingCompletion: (p, c) => {
+    const u = unknownFromCompletion(p, c, parse(p.knownCompletionTime));
+    return u && { answer: F(u.rx), lines: u.lines };
+  },
+  findRequiredCycleRateForDeadline: (p, c) => {
+    const u = unknownFromCompletion(p, c, parse(p.deadline));
+    return u && { answer: F(u.rx), lines: u.lines };
+  },
+  findUnknownTimeFromAlternatingCompletion: (p, c) => {
+    const u = unknownFromCompletion(p, c, parse(p.knownCompletionTime));
+    if (!u) return null;
+    const Tx = div(ONE, u.rx);
+    return {
+      answer: c.dur(Tx),
+      lines: [...u.lines,
+        c.t(`${u.unknownWho} alone takes 1 ÷ ${F(u.rx)} = ${c.dur(Tx)}.`, `${u.unknownWho} अकेले 1 ÷ ${F(u.rx)} = ${c.dur(Tx)} लेते हैं।`, `${u.unknownWho} ਇਕੱਲੇ 1 ÷ ${F(u.rx)} = ${c.dur(Tx)} ਲੈਂਦੇ ਹਨ।`)],
+    };
+  },
+};
+
+const ALL_BUILDERS: Record<string, Builder> = { ...BUILDERS, ...CP002_BUILDERS, ...CP003_BUILDERS, ...CP004_BUILDERS, ...CP005_BUILDERS };
 
 export const TMW_STEP_EXPLANATION_SOLVE_MODES: readonly string[] = Object.freeze(Object.keys(ALL_BUILDERS));
 
