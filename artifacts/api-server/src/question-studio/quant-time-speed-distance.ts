@@ -22,6 +22,7 @@ import {
 import { tsd002WorkedExplanation } from "./tsd-002-worked-explanations";
 import { tsd002LateWorkedExplanation } from "./tsd-002-late-worked-explanations";
 import { tsdCp010WorkedLines } from "./tsd-cp010-worked-explanations";
+import { tsdCp012WorkedLines } from "./tsd-cp012-worked-explanations";
 import { buildTsdStepExplanation } from "../quant-v4/topics/Arithmetic/subtopics/TimeSpeedDistance/TSD-001/tsd-step-explanations";
 import { polishTsdExplanationLines } from "./tsd-explanation-polish";
 import { TSD_CANONICAL_LIFECYCLE } from "../quant-v4/topics/Arithmetic/subtopics/TimeSpeedDistance/canonical-lifecycle";
@@ -269,6 +270,11 @@ function withReviewLifecycle(
     parameters: source.parameters as Record<string, unknown> | undefined,
     familyId: typeof source.familyId === "string" ? source.familyId : undefined,
   }) ?? (checkpointId === "TSD-CP-010" ? tsdCp010WorkedLines({
+    language,
+    input: source.input,
+    answer: String(answer ?? ""),
+    flatExplanation: flattenExplanation(source.explanation),
+  }) : null) ?? (checkpointId === "TSD-CP-012" ? tsdCp012WorkedLines({
     language,
     input: source.input,
     answer: String(answer ?? ""),

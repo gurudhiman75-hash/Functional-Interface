@@ -34,7 +34,7 @@ export function tsd002LateWorkedExplanation(args: {
 }): string[] | null {
   const row = rows().get(key(LOCALE[args.language], args.input));
   if (!row || !row.explanation.steps.length) return null;
-  const clean = (text: string) => text.replace(/\((\d+(?:\.\d+)?(?:\/\d+)?)\)/gu, "$1");
+  const clean = (text: string) => text.replace(/\((\d+(?: \d+\/\d+|\.\d+|\/\d+)?)\)/gu, "$1");
   const steps = row.explanation.steps.map(clean);
   if (args.language !== "en" && steps.some((s) => /[A-Za-z]{2,}/u.test(s.replace(LATIN_OK, "")))) return null;
   const guide = args.flatExplanation.split(/\n\n/u).filter((p) => p.trim()).slice(0, -1)
