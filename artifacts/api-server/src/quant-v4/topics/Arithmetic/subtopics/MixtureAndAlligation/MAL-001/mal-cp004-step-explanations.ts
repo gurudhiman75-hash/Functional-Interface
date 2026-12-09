@@ -394,9 +394,9 @@ const initialBeforeEvaporation: Builder = (s, c) => {
     lines: [
       title(c, 0),
       c.t(
-        `Only water evaporates, so the ${c.X} is the same before and after. Call it S ${c.unit}.`,
-        `केवल पानी भाप बनता है, इसलिए ${c.X} पहले और बाद में बराबर रहता है। इसे S ${c.unit} मानें।`,
-        `ਸਿਰਫ਼ ਪਾਣੀ ਭਾਫ਼ ਬਣਦਾ ਹੈ, ਇਸ ਲਈ ${c.X} ਪਹਿਲਾਂ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਬਰਾਬਰ ਰਹਿੰਦਾ ਹੈ। ਇਸ ਨੂੰ S ${c.unit} ਮੰਨੋ।`,
+        `Only water evaporates, so the ${c.X} is the same before and after. Call it ${M("S")} ${c.unit}.`,
+        `केवल पानी भाप बनता है, इसलिए ${c.X} पहले और बाद में बराबर रहता है। इसे ${M("S")} ${c.unit} मानें।`,
+        `ਸਿਰਫ਼ ਪਾਣੀ ਭਾਫ਼ ਬਣਦਾ ਹੈ, ਇਸ ਲਈ ${c.X} ਪਹਿਲਾਂ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਬਰਾਬਰ ਰਹਿੰਦਾ ਹੈ। ਇਸ ਨੂੰ ${M("S")} ${c.unit} ਮੰਨੋ।`,
       ),
       c.t(
         `Volume before = ${M(`S\\div${m(r0, true)}=${kS(k0)}`)}; volume after = ${M(`S\\div${m(rt, true)}=${kS(k1)}`)}.`,
