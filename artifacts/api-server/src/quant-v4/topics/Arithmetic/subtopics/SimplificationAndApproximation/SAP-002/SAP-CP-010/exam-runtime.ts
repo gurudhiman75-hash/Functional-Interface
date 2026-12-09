@@ -259,7 +259,9 @@ function nearestOption(seed: number): SapCp010Package {
   const base = generateBase(SAP_CP010_PROTOTYPE_IDS[mode]!, seed);
   const rounded = 3 + (((seed / 2) - 1) % 10);
   const block = Math.floor(((seed / 2) - 1) / 10);
-  const delta = 12 + 6 * block;
+  // keep the fractional part below .50 so the base really rounds down to `rounded`
+  // (blocks 7-9 used to give .54/.60/.66, which round up and broke the key)
+  const delta = 12 + 6 * (block % 7);
   const raw100 = rounded * 100 + delta;
   const raw = raw100 / 100;
   const target = rounded ** 2;

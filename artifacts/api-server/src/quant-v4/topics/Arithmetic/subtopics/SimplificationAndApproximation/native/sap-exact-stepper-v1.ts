@@ -582,7 +582,7 @@ export function renderNode(node: ExprNode): string {
 }
 
 export function answerLine(answer: string): Tri {
-  const shown = answer.trim();
+  const shown = answer.trim().replace(/(?<!\.)\.$/u, "");
   return tri(`Answer: ${shown}.`, `अतः उत्तर ${shown} है।`, `ਇਸ ਲਈ ਉੱਤਰ ${shown} ਹੈ।`);
 }
 
