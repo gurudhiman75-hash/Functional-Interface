@@ -1,4 +1,6 @@
 import { generateTsdEnglishFrozenRecords } from "./english-frozen";
+import { tidyCp001Cp002Stem } from "./cp001-cp002-stem-tidy";
+import { cp12WorkedLines, tidyCp12ExplanationLines } from "./cp001-cp002-worked-explanations";
 import { TSD_CP001_FROZEN_AUTHORITIES } from "./cp001/freeze-registry";
 import { TSD_CP002_FROZEN_AUTHORITIES } from "./cp002/freeze-registry";
 import { generateCp003EnglishFrozenRecords } from "./cp003/english-frozen";
@@ -110,6 +112,15 @@ function cp12Lines(e: any): string[] {
   return lines(e?.concept, body, e?.shortcut, e?.conclusion);
 }
 
+function cp12Explanation(r: any): string[] {
+  const base = cp12Lines(r.explanation);
+  const worked = cp12WorkedLines(String(r.solveMode), r.input, String(r.answerText));
+  if (!worked) return tidyCp12ExplanationLines(base);
+  const concept = String(r.explanation?.concept ?? "").trim();
+  const conclusion = String(r.explanation?.conclusion ?? `Answer = ${String(r.answerText)}.`).trim();
+  return tidyCp12ExplanationLines([concept, ...worked, conclusion].filter(Boolean));
+}
+
 const qlByAuthority = new Map<string, { qlId: string; cpId: "TSD-CP-001" | "TSD-CP-002" }>();
 for (const a of TSD_CP001_FROZEN_AUTHORITIES as readonly any[]) qlByAuthority.set(String(a.provisionalAuthorityId), { qlId: String(a.permanentQlId), cpId: "TSD-CP-001" });
 for (const a of TSD_CP002_FROZEN_AUTHORITIES as readonly any[]) qlByAuthority.set(String(a.provisionalAuthorityId), { qlId: String(a.permanentQlId), cpId: "TSD-CP-002" });
@@ -119,9 +130,9 @@ for (const r of generateTsdEnglishFrozenRecords() as readonly any[]) {
   if (!owner || (TSD_001_CARRIED_INTO_CP003_QL_IDS as readonly string[]).includes(owner.qlId)) continue;
   rows.push({
     cpId: owner.cpId, qlId: owner.qlId, language: "en", solveMode: String(r.solveMode),
-    seed: String(r.seed), difficulty: difficultyLabel(r.difficulty), stem: String(r.stem),
+    seed: String(r.seed), difficulty: difficultyLabel(r.difficulty), stem: tidyCp001Cp002Stem(String(r.stem)),
     options: r.options.map(String), correctIndex: Number(r.correctIndex), answerText: String(r.answerText),
-    explanationLines: cp12Lines(r.explanation), fingerprint: String(r.mathematicalFingerprint ?? r.seed), input: r.input,
+    explanationLines: cp12Explanation(r), fingerprint: String(r.mathematicalFingerprint ?? r.seed), input: r.input,
   });
 }
 
