@@ -1,5 +1,7 @@
 import { generateTsdEnglishFrozenRecords } from "./english-frozen";
 import { tidyCp001Cp002Stem } from "./cp001-cp002-stem-tidy";
+import { localiseCp12Option, localiseCp12Stem } from "./cp001-cp002-native-stems";
+import { nativeCp12Explanation } from "./cp001-cp002-native-explanations";
 import { cp12WorkedLines, tidyCp12ExplanationLines } from "./cp001-cp002-worked-explanations";
 import { TSD_CP001_FROZEN_AUTHORITIES } from "./cp001/freeze-registry";
 import { TSD_CP002_FROZEN_AUTHORITIES } from "./cp002/freeze-registry";
@@ -16,8 +18,6 @@ import { TSD_CP004_NATIVE_REVIEW_V2 } from "./cp004/localization/native-review-v
  * same review-only package shape that CP-005..CP-012 use.
  */
 export const TSD_001_BASIC_STUDIO_CP_IDS = ["TSD-CP-001", "TSD-CP-002", "TSD-CP-003", "TSD-CP-004"] as const;
-/** CP-001/CP-002 Hindi and Punjabi text is not authored yet: these checkpoints are English-only in Studio. */
-export const TSD_001_ENGLISH_ONLY_STUDIO_CP_IDS = ["TSD-CP-001", "TSD-CP-002"] as const;
 /** QLs first frozen in CP-001/002 but presented (with Hindi/Punjabi) under CP-003; they stay there. */
 export const TSD_001_CARRIED_INTO_CP003_QL_IDS = ["TSD-QL-008", "TSD-QL-023", "TSD-QL-024", "TSD-QL-026", "TSD-QL-027", "TSD-QL-029", "TSD-QL-034", "TSD-QL-036"] as const;
 export type Tsd001BasicStudioCpId = (typeof TSD_001_BASIC_STUDIO_CP_IDS)[number];
@@ -134,6 +134,20 @@ for (const r of generateTsdEnglishFrozenRecords() as readonly any[]) {
     options: r.options.map(String), correctIndex: Number(r.correctIndex), answerText: String(r.answerText),
     explanationLines: cp12Explanation(r), fingerprint: String(r.mathematicalFingerprint ?? r.seed), input: r.input,
   });
+}
+
+// Hindi / Punjabi for CP-001/002: same seed, numbers, options order and correct index as the English row.
+// Text is built from structured templates and exact arithmetic (see cp001-cp002-native-*.ts); it has not
+// had a native-speaker proofread yet, which the Studio freeze trace says explicitly.
+for (const english of rows.filter((row) => (row.cpId === "TSD-CP-001" || row.cpId === "TSD-CP-002") && row.language === "en").slice()) {
+  for (const language of ["hi", "pa"] as const) {
+    rows.push({
+      ...english, language,
+      stem: localiseCp12Stem(english.stem, english.qlId, language),
+      options: english.options.map((option) => localiseCp12Option(option, language)),
+      explanationLines: nativeCp12Explanation({ lang: language, qlId: english.qlId, stem: english.stem, answer: english.answerText, input: english.input }),
+    });
+  }
 }
 
 export const TSD_001_BASIC_STUDIO_ROWS: readonly Tsd001BasicRow[] = Object.freeze(rows);

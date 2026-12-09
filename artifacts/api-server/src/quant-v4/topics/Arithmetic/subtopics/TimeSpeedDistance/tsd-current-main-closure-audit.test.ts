@@ -196,33 +196,25 @@ for (const [cpId, qlIds] of Object.entries(CP_QL_IDS).filter(([cp]) => {
 }
 assert.equal(registeredStudioCases, 315, "Expected 105 registered TSD QLs across three languages");
 
-// CP-001/CP-002 are English-only until Hindi and Punjabi text is authored.
-let englishOnlyCases = 0;
+// CP-001/CP-002: 29 QLs generate in all three languages (Hindi/Punjabi are drafts pending native proofreading).
+let cp12Cases = 0;
 for (const cpId of ["TSD-CP-001", "TSD-CP-002"] as const) {
   const qlIds = tsd001BasicQlIds(cpId);
-  assert.equal(qlIds.length, cpId === "TSD-CP-001" ? 21 : 8, `${cpId}: English-only QL count`);
+  assert.equal(qlIds.length, cpId === "TSD-CP-001" ? 21 : 8, `${cpId}: QL count`);
   for (const qlId of qlIds) {
-    const result = await quantV4QuestionStudioAdapter.generate({
-      engineId: "quant-v4", packageId: "TSD-001", canonicalProblemId: cpId, questionLanguageId: qlId,
-      language: "en", seed: `tsd-current-main-closure:${cpId}:${qlId}:en`, count: 1,
-    });
-    assert.ok(result, `${cpId}/${qlId}: generator declined`);
-    JSON.stringify(result);
-    assertReviewQuestion(result.questions[0] as Record<string, unknown>, "TSD-001", cpId, qlId, "en");
-    for (const language of ["hi", "pa"] as const) {
-      await assert.rejects(
-        () => quantV4QuestionStudioAdapter.generate({
-          engineId: "quant-v4", packageId: "TSD-001", canonicalProblemId: cpId, questionLanguageId: qlId,
-          language, seed: "x", count: 1,
-        }),
-        /English-only/u,
-        `${cpId}/${qlId}/${language}: must refuse until Hindi/Punjabi is authored`,
-      );
+    for (const language of ["en", "hi", "pa"] as const) {
+      const result = await quantV4QuestionStudioAdapter.generate({
+        engineId: "quant-v4", packageId: "TSD-001", canonicalProblemId: cpId, questionLanguageId: qlId,
+        language, seed: `tsd-current-main-closure:${cpId}:${qlId}:${language}`, count: 1,
+      });
+      assert.ok(result, `${cpId}/${qlId}/${language}: generator declined`);
+      JSON.stringify(result);
+      assertReviewQuestion(result.questions[0] as Record<string, unknown>, "TSD-001", cpId, qlId, language);
+      cp12Cases += 1;
     }
-    englishOnlyCases += 1;
   }
 }
-assert.equal(englishOnlyCases, 29, "Expected 29 English-only CP-001/CP-002 QLs");
+assert.equal(cp12Cases, 87, "Expected 29 CP-001/CP-002 QLs across three languages");
 
 for (const pkg of [
   TSD_CP010_STUDIO_CANDIDATE_PACKAGE,

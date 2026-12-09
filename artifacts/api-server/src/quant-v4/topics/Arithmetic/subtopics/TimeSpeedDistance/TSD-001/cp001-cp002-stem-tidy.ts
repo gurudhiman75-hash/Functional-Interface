@@ -13,13 +13,15 @@ const ACTORS = [
 const ACTOR_RE = ACTORS.map((a) => a.replace(/ /gu, "\\s+")).join("|");
 
 function fixArticles(text: string): string {
-  return text.replace(/\b([Aa]) (?=([A-Za-z]+))/gu, (match, article: string, word: string) => {
+  // Capital "A" is usually a traveller label ("Cars A and B"), so it is only an article at the start of a sentence.
+  return text.replace(/(^|[.?!]\s+|\b)([Aa]) (?=([A-Za-z]+))/gu, (match, lead: string, article: string, word: string) => {
     const w = word.toLowerCase();
+    if (article === "A" && !(lead === "" && match === text.slice(0, match.length)) && !/[.?!]\s+$/u.test(lead)) return match;
+    if (/^(?:and|are|at|to|is|on|in|or|then|moves|covers|goes|travels)$/u.test(w) && article === "A") return match;
     const vowel = /^[aeio]/u.test(w) || (/^u/u.test(w) && !/^(?:uni|uti|use|usu|uro|ubi)/u.test(w));
     const silentH = /^(?:hour|honest|heir)/u.test(w);
     const needsAn = (vowel && !/^(?:one|once|eu|ewe)/u.test(w)) || silentH;
-    if (needsAn && /^a$/iu.test(article)) return `${article}n `;
-    return match;
+    return needsAn ? `${lead}${article}n ` : match;
   });
 }
 
