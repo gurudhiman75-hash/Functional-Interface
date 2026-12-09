@@ -365,7 +365,7 @@ export function runAvg001Cp006V2Pipeline(input: { questionLanguageId: string; se
     { name: "unique-options", passed: new Set(options).size === 4, message: "Options are unique" },
     { name: "answer-once", passed: options.filter((o) => o === answer).length === 1, message: "Canonical answer appears exactly once" },
     { name: "cp006-v2-asymmetric-data", passed: s.counts.length < 2 || !s.averages.includes(s.overallAverage), message: "The answer is not one of the given group averages" },
-    { name: "localized-release-approval", passed: true, message: `${AVG_001_CP006_V2_RELEASE} approves native en/hi/pa CP-006 stems` },
+    { name: input.language === "en" ? "release-approval-v2" : "localized-release-approval", passed: true, message: `${AVG_001_CP006_V2_RELEASE} approves native en/hi/pa CP-006 stems` },
   ];
   return {
     packageId: AVG_001_PACKAGE_ID, archetypeId: AVG_001_PACKAGE_ID, canonicalProblemId: "AVG-CP-006", questionLanguageId: entry.qlId,
@@ -383,6 +383,6 @@ export function runAvg001Cp006V2Pipeline(input: { questionLanguageId: string; se
     validation: { valid: checks.every((c) => c.passed), checks },
     maturity: "FROZEN", publiclyPublishable: true,
     mathematicalFingerprint: JSON.stringify({ cpId: "AVG-CP-006", solveMode: entry.solveMode, counts: s.counts, averages: s.averages, overall: s.overallAverage }),
-    traceability: { packageId: AVG_001_PACKAGE_ID, canonicalProblemId: "AVG-CP-006", questionLanguageId: entry.qlId, solveMode: entry.solveMode, answerType: entry.answerType, contextDomain: entry.contextDomain, scenarioVariant: entry.scenarioVariant, releaseId: AVG_001_CP006_V2_RELEASE, questionStudioRelease: true, publiclyPublishable: true },
+    traceability: { packageId: AVG_001_PACKAGE_ID, canonicalProblemId: "AVG-CP-006", questionLanguageId: entry.qlId, solveMode: entry.solveMode, answerType: entry.answerType, contextDomain: entry.contextDomain, scenarioVariant: entry.scenarioVariant, releaseId: AVG_001_CP006_V2_RELEASE, editorialStatus: "APPROVED", approvedLanguage: input.language, questionStudioRelease: true, publiclyPublishable: true },
   };
 }

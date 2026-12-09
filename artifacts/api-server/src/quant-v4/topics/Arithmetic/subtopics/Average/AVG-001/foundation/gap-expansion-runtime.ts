@@ -69,6 +69,15 @@ function stateFor(mode: string, seed: string, localIndex: number): GapState {
       if (mode === "findAverageSpeedForUnequalTimes") return { speed1, time1, speed2, time2, answer };
       const distance1 = speed1 * time1, distance2 = speed2 * time2;
       if (distance1 === distance2) continue;
+      // Keep at least two whole-number misconception distractors distinct from
+      // the answer: the simple mean, 2xy/(x+y) and the distance-weighted speed.
+      const whole = (n: number, d: number) => (n % d === 0 ? n / d : undefined);
+      const traps = [
+        whole(speed1 + speed2, 2),
+        whole(2 * speed1 * speed2, speed1 + speed2),
+        whole(distance1 * speed1 + distance2 * speed2, distance1 + distance2),
+      ].filter((value): value is number => value !== undefined && value > 0 && value !== answer.numerator);
+      if (new Set(traps).size < 2) continue;
       return { distance1, speed1, distance2, speed2, answer };
     }
     return mode === "findAverageSpeedForUnequalTimes"

@@ -1,0 +1,393 @@
+"packageId","cpId","qlId","taskKind","solveMode","difficulty","answerType","questionId","seed","parameterFingerprint","stem","options","correctIndex","correctAnswer","explanation","stemRealism","mathematicalValidity","solverCorrect","optionQuality","explanationQuality","difficultyAccuracy","examRelevance","editorialStatus","defectCategory","reviewNotes","reviewer","reviewedAt"
+"AVG-001","AVG-CP-005","AVG-QL-274","errorDetectionDeltaCorrectionApplication","findCorrectedAverageFromMistake","Easy","AVERAGE","AVG-001:AVG-QL-274:avg-cp005-review:AVG-QL-274:0","avg-cp005-review:AVG-QL-274:0","cp005|findCorrectedAverageFromMistake|20|62/1|-40/1","The average for 20 students was reported as 62 marks. One entry was 78 marks instead of 38 marks. Find the correct average.","A. 64 marks
+B. 60 marks
+C. 22 marks
+D. 62 marks","1","60 marks","Apply this for the average: the recorded total must be corrected before the average is recalculated.
+$$Change in total = 38 - 78$$
+$$Correct average = 62 + [(38 - 78) ÷ 20] = 60$$
+So, the computed value confirms that the correct average is 60 marks. Exam shortcut: spread the single-entry difference over the count and add it to the stated average. Trap: the correction is correct value minus wrong value, never the reverse.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-275","errorDetectionDeltaCorrectionApplication","findCorrectedAverageFromMistake","Easy","AVERAGE","AVG-001:AVG-QL-275:avg-cp005-review:AVG-QL-275:0","avg-cp005-review:AVG-QL-275:0","cp005|findCorrectedAverageFromMistake|8|57000/1|24000/1","While finding the average monthly salary for 8 employees, ₹75000 was used instead of ₹99000. The reported average was ₹57000. Find the correct average.","A. ₹54,000
+B. ₹81,000
+C. ₹57,000
+D. ₹60000","3","₹60000","The recorded total must be corrected before the average is recalculated; work out the average.
+$$Difference = 99000 - 75000$$
+$$Correct average = 57000 + [(99000 - 75000) ÷ 8] = 60000$$
+So, the computed value confirms that the correct average is ₹60000. Exam shortcut: spread the single-entry difference over the count and add it to the stated average. Trap: the correction is correct value minus wrong value, never the reverse.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-276","errorDetectionDeltaCorrectionApplication","findCorrectedAverageFromMistake","Easy","AVERAGE","AVG-001:AVG-QL-276:avg-cp005-review:AVG-QL-276:0","avg-cp005-review:AVG-QL-276:0","cp005|findCorrectedAverageFromMistake|10|33/1|-10/1","For 10 people, the reported average age was 33 years. After correcting 50 years to 40 years, find the new average.","A. 34 years
+B. 32 years
+C. 23 years
+D. 33 years","1","32 years","Start here for the average: the recorded total must be corrected before the average is recalculated.
+$$Correct total = (33 × 10) - 50 + 40$$
+$$Correct average = [(33 × 10) - 50 + 40] ÷ 10 = 32$$
+So, the computed value confirms that the correct average is 32 years. Exam shortcut: spread the single-entry difference over the count and add it to the stated average. Trap: the correction is correct value minus wrong value, never the reverse.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-277","errorDetectionDeltaCorrectionApplication","findCorrectedAverageFromMistake","Easy","AVERAGE","AVG-001:AVG-QL-277:avg-cp005-review:AVG-QL-277:0","avg-cp005-review:AVG-QL-277:0","cp005|findCorrectedAverageFromMistake|12|46/1|48/1","The average output of 12 machines was calculated as 46 units. One value should be 110 units, not 62 units. Find the revised average.","A. 42 units
+B. 94 units
+C. 46 units
+D. 50 units","3","50 units","The recorded total must be corrected before the average is recalculated.
+$$Change in total = 110 - 62$$
+$$Correct average = 46 + [(110 - 62) ÷ 12] = 50$$
+Therefore, the final calculation shows that the correct average is 50 units. Exam shortcut: spread the single-entry difference over the count and add it to the stated average. Trap: the correction is correct value minus wrong value, never the reverse.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-278","errorDetectionDeltaCorrectionApplication","findCorrectedAverageFromMistake","Easy","AVERAGE","AVG-001:AVG-QL-278:avg-cp005-review:AVG-QL-278:0","avg-cp005-review:AVG-QL-278:0","cp005|findCorrectedAverageFromMistake|8|67000/1|24000/1","A register shows an average daily sales figure of ₹67000 for 8 shops. One entry of ₹80000 should be ₹104000. Find the correct average.","A. ₹64,000
+B. ₹70000
+C. ₹91,000
+D. ₹67,000","1","₹70000","The average: the recorded total must be corrected before the average is recalculated.
+$$Difference = 104000 - 80000$$
+$$Correct average = 67000 + [(104000 - 80000) ÷ 8] = 70000$$
+Therefore, the final calculation shows that the correct average is ₹70000. Exam shortcut: spread the single-entry difference over the count and add it to the stated average. Trap: the correction is correct value minus wrong value, never the reverse.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-279","errorDetectionDeltaCorrectionApplication","findCorrectedAverageFromMistake","Easy","AVERAGE","AVG-001:AVG-QL-279:avg-cp005-review:AVG-QL-279:0","avg-cp005-review:AVG-QL-279:0","cp005|findCorrectedAverageFromMistake|8|57/1|-16/1","For 8 innings, the calculated average was 57 runs. After replacing 65 runs with 49 runs, find the new average.","A. 59 runs
+B. 41 runs
+C. 57 runs
+D. 55 runs","3","55 runs","For the average, the recorded total must be corrected before the average is recalculated.
+$$Correct total = (57 × 8) - 65 + 49$$
+$$Correct average = [(57 × 8) - 65 + 49] ÷ 8 = 55$$
+Therefore, the final calculation shows that the correct average is 55 runs. Exam shortcut: spread the single-entry difference over the count and add it to the stated average. Trap: the correction is correct value minus wrong value, never the reverse.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-280","errorDetectionDeltaCorrectionApplication","findCorrectedAverageFromMistake","Easy","AVERAGE","AVG-001:AVG-QL-280:avg-cp005-review:AVG-QL-280:0","avg-cp005-review:AVG-QL-280:0","cp005|findCorrectedAverageFromMistake|8|43/1|16/1","The average weight for 8 parcels was reported as 43 kg. One value was recorded as 63 kg instead of 79 kg. Find the correct average.","A. 41 kg
+B. 59 kg
+C. 43 kg
+D. 45 kg","3","45 kg","The recorded total must be corrected before the average is recalculated; find the average.
+$$Change in total = 79 - 63$$
+$$Correct average = 43 + [(79 - 63) ÷ 8] = 45$$
+Therefore, the final calculation shows that the correct average is 45 kg. Exam shortcut: spread the single-entry difference over the count and add it to the stated average. Trap: the correction is correct value minus wrong value, never the reverse.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-281","errorDetectionDeltaCorrectionApplication","findCorrectedAverageFromMistake","Easy","AVERAGE","AVG-001:AVG-QL-281:avg-cp005-review:AVG-QL-281:0","avg-cp005-review:AVG-QL-281:0","cp005|findCorrectedAverageFromMistake|8|22/1|-16/1","An entry of 30 was used for 8 records; it should have been 14. The reported average was 22. Find the correct average.","A. 24
+B. 20
+C. 6
+D. 22","1","20","Find the average: the recorded total must be corrected before the average is recalculated.
+$$Difference = 14 - 30$$
+$$Correct average = 22 + [(14 - 30) ÷ 8] = 20$$
+Therefore, the final calculation shows that the correct average is 20. Exam shortcut: spread the single-entry difference over the count and add it to the stated average. Trap: the correction is correct value minus wrong value, never the reverse.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-282","errorDetectionDeltaCorrectionApplication","findCorrectedAverageFromMistake","Easy","AVERAGE","AVG-001:AVG-QL-282:avg-cp005-review:AVG-QL-282:0","avg-cp005-review:AVG-QL-282:0","cp005|findCorrectedAverageFromMistake|20|32/1|-40/1","The reported average for 20 records is 32 units. One value changes from 41 units to 1 unit. Find the revised average.","A. 34 units
+B. 32 units
+C. 29 units
+D. 30 units","3","30 units","The recorded total must be corrected before the average is recalculated; calculate the average.
+$$Correct total = (32 × 20) - 41 + 1$$
+$$Correct average = [(32 × 20) - 41 + 1] ÷ 20 = 30$$
+Therefore, the final calculation shows that the correct average is 30 units. Exam shortcut: spread the single-entry difference over the count and add it to the stated average. Trap: the correction is correct value minus wrong value, never the reverse.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-283","errorDetectionDeltaCorrectionApplication","findCorrectedAverageFromMistake","Easy","AVERAGE","AVG-001:AVG-QL-283:avg-cp005-review:AVG-QL-283:0","avg-cp005-review:AVG-QL-283:0","cp005|findCorrectedAverageFromMistake|30|30/1|15/1","A list of 30 records has a reported average of 30.0 kg. Correct 38.5 kg to 53.5 kg and find the actual average.","A. 29.5 kg
+B. 30.5 kg
+C. 45.0 kg
+D. 30.0 kg","1","30.5 kg","To get the average, the recorded total must be corrected before the average is recalculated.
+$$Change in total = 53.5 - 38.5$$
+$$Correct average = 30.0 + [(53.5 - 38.5) ÷ 30] = 30.5$$
+Therefore, the final calculation shows that the correct average is 30.5 kg. Exam shortcut: spread the single-entry difference over the count and add it to the stated average. Trap: the correction is correct value minus wrong value, never the reverse.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-284","errorDetectionDeltaCorrectionApplication","findReportedAverageBeforeCorrection","Medium","AVERAGE","AVG-001:AVG-QL-284:avg-cp005-review:AVG-QL-284:0","avg-cp005-review:AVG-QL-284:0","cp005|findReportedAverageBeforeCorrection|20|35/1|20/1","After 44 years was corrected to 64 years, the average for 20 records became 36 years. What average had been reported earlier?","A. 37 years
+B. 16 years
+C. 36 years
+D. 35 years","3","35 years","The recorded total must be corrected before the average is recalculated; get the average.
+$$Change in total = 64 - 44$$
+$$Old average = 36 - [(64 - 44) ÷ 20] = 35$$
+Therefore, the final calculation shows that the old average was 35 years. Exam shortcut: undo the correction per item from the final correct average to get the old stated average. Trap: the correction direction reverses when moving back to the old stated average.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-285","errorDetectionDeltaCorrectionApplication","findReportedAverageBeforeCorrection","Medium","AVERAGE","AVG-001:AVG-QL-285:avg-cp005-review:AVG-QL-285:0","avg-cp005-review:AVG-QL-285:0","cp005|findReportedAverageBeforeCorrection|20|66000/1|80000/1","The correct average for 20 records is ₹70000. The earlier calculation used ₹90000 instead of ₹170000. Find the reported average.","A. ₹74,000
+B. ₹66000
+C. ₹70,000
+D. ₹65,999","1","₹66000","The average comes from this: the recorded total must be corrected before the average is recalculated.
+$$Change in average = (170000 - 90000) ÷ 20$$
+$$Old average = 70000 - [(170000 - 90000) ÷ 20] = 66000$$
+Therefore, the final calculation shows that the old average was ₹66000. Exam shortcut: undo the correction per item from the final correct average to get the old stated average. Trap: the correction direction reverses when moving back to the old stated average.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-286","errorDetectionDeltaCorrectionApplication","findReportedAverageBeforeCorrection","Medium","AVERAGE","AVG-001:AVG-QL-286:avg-cp005-review:AVG-QL-286:0","avg-cp005-review:AVG-QL-286:0","cp005|findReportedAverageBeforeCorrection|25|49/1|25/1","A wrong entry of 68 marks was corrected to 93 marks, giving an average of 50 marks for 25 students. Find the average before correction.","A. 51 marks
+B. 25 marks
+C. 50 marks
+D. 49 marks","3","49 marks","For the average: the recorded total must be corrected before the average is recalculated.
+$$Old total = (50 × 25) - 93 + 68$$
+$$Old average = [(50 × 25) - 93 + 68] ÷ 25 = 49$$
+Therefore, the final calculation shows that the old average was 49 marks. Exam shortcut: undo the correction per item from the final correct average to get the old stated average. Trap: the correction direction reverses when moving back to the old stated average.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-287","errorDetectionDeltaCorrectionApplication","findReportedAverageBeforeCorrection","Medium","AVERAGE","AVG-001:AVG-QL-287:avg-cp005-review:AVG-QL-287:0","avg-cp005-review:AVG-QL-287:0","cp005|findReportedAverageBeforeCorrection|30|74000/1|-120000/1","For 30 employees, replacing ₹130000 with ₹10000 gives the correct average ₹70000. What average was reported earlier?","A. ₹66,000
+B. ₹74000
+C. ₹1,90,000
+D. ₹70,000","1","₹74000","Compute the average: the recorded total must be corrected before the average is recalculated.
+$$Change in total = 10000 - 130000$$
+$$Old average = 70000 - [(10000 - 130000) ÷ 30] = 74000$$
+Therefore, the final calculation shows that the old average was ₹74000. Exam shortcut: undo the correction per item from the final correct average to get the old stated average. Trap: the correction direction reverses when moving back to the old stated average.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-288","errorDetectionDeltaCorrectionApplication","findReportedAverageBeforeCorrection","Medium","AVERAGE","AVG-001:AVG-QL-288:avg-cp005-review:AVG-QL-288:0","avg-cp005-review:AVG-QL-288:0","cp005|findReportedAverageBeforeCorrection|30|293/10|-15/1","The correct average age for 30 people is 28.8 years. Before 38.8 years was changed to 23.8 years, what was the reported average?","A. 28.3 years
+B. 43.8 years
+C. 28.8 years
+D. 29.3 years","3","29.3 years","The recorded total must be corrected before the average is recalculated; solve for the average.
+$$Change in average = (23.8 - 38.8) ÷ 30$$
+$$Old average = 28.8 - [(23.8 - 38.8) ÷ 30] = 29.3$$
+Therefore, the final calculation shows that the old average was 29.3 years. Exam shortcut: undo the correction per item from the final correct average to get the old stated average. Trap: the correction direction reverses when moving back to the old stated average.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-289","errorDetectionDeltaCorrectionApplication","findReportedAverageBeforeCorrection","Medium","AVERAGE","AVG-001:AVG-QL-289:avg-cp005-review:AVG-QL-289:0","avg-cp005-review:AVG-QL-289:0","cp005|findReportedAverageBeforeCorrection|20|43/1|-60/1","Changing 61 units to 1 unit makes the average of 20 machines equal to 40 units. Find the original reported average.","A. 37 units
+B. 43 units
+C. 100 units
+D. 40 units","1","43 units","Use this for the average: the recorded total must be corrected before the average is recalculated.
+$$Old total = (40 × 20) - 1 + 61$$
+$$Old average = [(40 × 20) - 1 + 61] ÷ 20 = 43$$
+Therefore, the final calculation shows that the old average was 43 units. Exam shortcut: undo the correction per item from the final correct average to get the old stated average. Trap: the correction direction reverses when moving back to the old stated average.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-290","errorDetectionDeltaCorrectionApplication","findCorrectValueFromAverageShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-290:avg-cp005-review:AVG-QL-290:0","avg-cp005-review:AVG-QL-290:0","cp005|findCorrectValueFromAverageShift|16|21000/1|-16000/1","The average daily sales of 16 shops was ₹21000 because one value was entered as ₹35000. After correction, it became ₹20000. Find the correct value.","A. ₹34,000
+B. ₹19000
+C. ₹51,000
+D. ₹35,000","1","₹19000","The missing value calculation: the recorded total must be corrected before the average is recalculated.
+$$Change in total = (20000 - 21000) × 16$$
+$$Correct value = 35000 + [(20000 - 21000) × 16] = 19000$$
+Therefore, the final calculation shows that the correct value is ₹19000. Exam shortcut: multiply the change in average by the count, then adjust the wrong value. Trap: an average rise adds the full correction, while a fall subtracts it.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-291","errorDetectionDeltaCorrectionApplication","findCorrectValueFromAverageShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-291:avg-cp005-review:AVG-QL-291:0","avg-cp005-review:AVG-QL-291:0","cp005|findCorrectValueFromAverageShift|25|54/1|25/1","For 25 innings, an entry of 67 runs gave an average of 54 runs. The correct average is 55 runs. What should the entry be?","A. 68 runs
+B. 42 runs
+C. 67 runs
+D. 92 runs","3","92 runs","The recorded total must be corrected before the average is recalculated; obtain the missing value.
+$$Change in total = (55 - 54) × 25$$
+$$Correct value = 67 + [(55 - 54) × 25] = 92$$
+Therefore, the final calculation shows that the correct value is 92 runs. Exam shortcut: multiply the change in average by the count, then adjust the wrong value. Trap: an average rise adds the full correction, while a fall subtracts it.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-292","errorDetectionDeltaCorrectionApplication","findCorrectValueFromAverageShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-292:avg-cp005-review:AVG-QL-292:0","avg-cp005-review:AVG-QL-292:0","cp005|findCorrectValueFromAverageShift|25|29/1|25/1","One value was recorded as 45 kg. Correcting it changed the average of 25 parcels from 29 kg to 30 kg. Find the correct value.","A. 46 kg
+B. 70 kg
+C. 20 kg
+D. 45 kg","1","70 kg","Obtain the missing value: the recorded total must be corrected before the average is recalculated.
+$$Difference in totals = (30 × 25) - (29 × 25)$$
+$$Correct value = 45 + [(30 × 25) - (29 × 25)] = 70$$
+Therefore, the final calculation shows that the correct value is 70 kg. Exam shortcut: multiply the change in average by the count, then adjust the wrong value. Trap: an average rise adds the full correction, while a fall subtracts it.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-293","errorDetectionDeltaCorrectionApplication","findCorrectValueFromAverageShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-293:avg-cp005-review:AVG-QL-293:0","avg-cp005-review:AVG-QL-293:0","cp005|findCorrectValueFromAverageShift|25|68/1|50/1","The average output of 25 machines changes from 68 units to 70 units when an entry of 85 units is corrected. Find the actual value.","A. 87
+B. 35
+C. 85
+D. 135","3","135","Find the missing value from this: the recorded total must be corrected before the average is recalculated.
+$$Change in total = (70 - 68) × 25$$
+$$Correct value = 85 + [(70 - 68) × 25] = 135$$
+Therefore, the final calculation shows that the correct value is 135 units. Exam shortcut: multiply the change in average by the count, then adjust the wrong value. Trap: an average rise adds the full correction, while a fall subtracts it.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-294","errorDetectionDeltaCorrectionApplication","findCorrectValueFromAverageShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-294:avg-cp005-review:AVG-QL-294:0","avg-cp005-review:AVG-QL-294:0","cp005|findCorrectValueFromAverageShift|20|213/10|-16/1","A list of 20 records has a reported average of 21.3 units, with one value entered as 35.5 units. The correct average is 20.5 units. Find the correct entry.","A. 34.7 units
+B. 19.5 units
+C. 51.5 units
+D. 35.5 units","1","19.5 units","The recorded total must be corrected before the average is recalculated; evaluate the missing value.
+$$Change in total = (20.5 - 21.3) × 20$$
+$$Correct value = 35.5 + [(20.5 - 21.3) × 20] = 19.5$$
+Therefore, the final calculation shows that the correct value is 19.5 units. Exam shortcut: multiply the change in average by the count, then adjust the wrong value. Trap: an average rise adds the full correction, while a fall subtracts it.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-295","errorDetectionDeltaCorrectionApplication","findCorrectValueFromAverageShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-295:avg-cp005-review:AVG-QL-295:0","avg-cp005-review:AVG-QL-295:0","cp005|findCorrectValueFromAverageShift|30|28/1|60/1","Using 45 kg for one entry gives an average of 28 kg for 30 records. The correct average is 30 kg. Find the correct entry.","A. 47 kg
+B. 45 kg
+C. 30 kg
+D. 105 kg","3","105 kg","For the missing value, start here: the recorded total must be corrected before the average is recalculated.
+$$Difference in totals = (30 × 30) - (28 × 30)$$
+$$Correct value = 45 + [(30 × 30) - (28 × 30)] = 105$$
+Therefore, the final calculation shows that the correct value is 105 kg. Exam shortcut: multiply the change in average by the count, then adjust the wrong value. Trap: an average rise adds the full correction, while a fall subtracts it.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-296","errorDetectionDeltaCorrectionApplication","findCorrectValueFromAverageShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-296:avg-cp005-review:AVG-QL-296:0","avg-cp005-review:AVG-QL-296:0","cp005|findCorrectValueFromAverageShift|30|41/1|-30/1","One wrong value of 58 years made the average of 30 records equal to 41 years instead of 40 years. What is the correct value?","A. 57 years
+B. 28 years
+C. 88 years
+D. 58 years","1","28 years","The missing value starts here: the recorded total must be corrected before the average is recalculated.
+$$Change in total = (40 - 41) × 30$$
+$$Correct value = 58 + [(40 - 41) × 30] = 28$$
+Therefore, the final calculation shows that the correct value is 28 years. Exam shortcut: multiply the change in average by the count, then adjust the wrong value. Trap: an average rise adds the full correction, while a fall subtracts it.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-297","errorDetectionDeltaCorrectionApplication","findCorrectValueFromAverageShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-297:avg-cp005-review:AVG-QL-297:0","avg-cp005-review:AVG-QL-297:0","cp005|findCorrectValueFromAverageShift|16|46000/1|64000/1","For 16 records, the reported and correct averages are ₹46000 and ₹50000. If ₹60000 was entered, find the correct value.","A. ₹64,000
+B. ₹60,000
+C. ₹50,000
+D. ₹124000","3","₹124000","Apply this for the missing value: the recorded total must be corrected before the average is recalculated.
+$$Change in total = (50000 - 46000) × 16$$
+$$Correct value = 60000 + [(50000 - 46000) × 16] = 124000$$
+Therefore, the final calculation shows that the correct value is ₹124000. Exam shortcut: multiply the change in average by the count, then adjust the wrong value. Trap: an average rise adds the full correction, while a fall subtracts it.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-298","errorDetectionDeltaCorrectionApplication","findCorrectValueFromAverageShift","Medium","MEMBER_VALUE","AVG-001:AVG-QL-298:avg-cp005-review:AVG-QL-298:0","avg-cp005-review:AVG-QL-298:0","cp005|findCorrectValueFromAverageShift|20|56/1|-20/1","Correcting one entry of 70 marks changes the average of 20 students from 56 marks to 55 marks. Find the corrected entry.","A. 69 marks
+B. 50 marks
+C. 90 marks
+D. 70 marks","1","50 marks","The recorded total must be corrected before the average is recalculated; work out the missing value.
+$$Difference in totals = (55 × 20) - (56 × 20)$$
+$$Correct value = 70 + [(55 × 20) - (56 × 20)] = 50$$
+Therefore, the final calculation shows that the correct value is 50 marks. Exam shortcut: multiply the change in average by the count, then adjust the wrong value. Trap: an average rise adds the full correction, while a fall subtracts it.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-299","errorDetectionDeltaCorrectionApplication","findIncorrectValueFromCorrection","Medium","MEMBER_VALUE","AVG-001:AVG-QL-299:avg-cp005-review:AVG-QL-299:0","avg-cp005-review:AVG-QL-299:0","cp005|findIncorrectValueFromCorrection|16|42000/1|-32000/1","The average monthly salary of 16 employees changed from ₹42000 to ₹40000 after one entry was corrected to ₹23000. What value had been entered wrongly?","A. ₹25,000
+B. ₹23,000
+C. ₹42,000
+D. ₹55000","3","₹55000","Start here for the missing value: the recorded total must be corrected before the average is recalculated.
+$$Change in total = (40000 - 42000) × 16$$
+$$Wrong value = 23000 - [(40000 - 42000) × 16] = 55000$$
+Therefore, the final calculation shows that the wrong value was ₹55000. Exam shortcut: multiply the change in average by the count, then work backward from the correct value. Trap: work backward from the correct value by removing the full correction.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-300","errorDetectionDeltaCorrectionApplication","findIncorrectValueFromCorrection","Medium","MEMBER_VALUE","AVG-001:AVG-QL-300:avg-cp005-review:AVG-QL-300:0","avg-cp005-review:AVG-QL-300:0","cp005|findIncorrectValueFromCorrection|24|33/1|-24/1","For 24 people, one entry was corrected to 26 years, changing the average from 33 years to 32 years. Find the wrong entry.","A. 27 years
+B. 50 years
+C. 2 years
+D. 26 years","1","50 years","The recorded total must be corrected before the average is recalculated.
+$$Change in total = (32 - 33) × 24$$
+$$Wrong value = 26 - [(32 - 33) × 24] = 50$$
+Hence, the arithmetic establishes that the wrong value was 50 years. Exam shortcut: multiply the change in average by the count, then work backward from the correct value. Trap: work backward from the correct value by removing the full correction.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-301","errorDetectionDeltaCorrectionApplication","findIncorrectValueFromCorrection","Medium","MEMBER_VALUE","AVG-001:AVG-QL-301:avg-cp005-review:AVG-QL-301:0","avg-cp005-review:AVG-QL-301:0","cp005|findIncorrectValueFromCorrection|20|54/1|-80/1","One value should have been 1 unit. Correcting it changed the average of 20 machines from 54 units to 50 units. Find the value used earlier.","A. 5 units
+B. 1 units
+C. 54 units
+D. 81 units","3","81 units","The missing value: the recorded total must be corrected before the average is recalculated.
+$$Difference in totals = (50 × 20) - (54 × 20)$$
+$$Wrong value = 1 - [(50 × 20) - (54 × 20)] = 81$$
+Hence, the arithmetic establishes that the wrong value was 81 units. Exam shortcut: multiply the change in average by the count, then work backward from the correct value. Trap: work backward from the correct value by removing the full correction.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-302","errorDetectionDeltaCorrectionApplication","findIncorrectValueFromCorrection","Medium","MEMBER_VALUE","AVG-001:AVG-QL-302:avg-cp005-review:AVG-QL-302:0","avg-cp005-review:AVG-QL-302:0","cp005|findIncorrectValueFromCorrection|25|53000/1|-75000/1","The average for 25 shops was ₹53000 and became ₹50000 after one entry was corrected to ₹10000. What was the wrong entry?","A. ₹13,000
+B. ₹85000
+C. ₹10,000
+D. ₹53,000","1","₹85000","For the missing value, the recorded total must be corrected before the average is recalculated.
+$$Change in total = (50000 - 53000) × 25$$
+$$Wrong value = 10000 - [(50000 - 53000) × 25] = 85000$$
+Hence, the arithmetic establishes that the wrong value was ₹85000. Exam shortcut: multiply the change in average by the count, then work backward from the correct value. Trap: work backward from the correct value by removing the full correction.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-303","errorDetectionDeltaCorrectionApplication","findIncorrectValueFromCorrection","Medium","MEMBER_VALUE","AVG-001:AVG-QL-303:avg-cp005-review:AVG-QL-303:0","avg-cp005-review:AVG-QL-303:0","cp005|findIncorrectValueFromCorrection|40|226/5|24/1","Correcting one entry to 79.8 runs changed the average of 40 innings from 45.2 runs to 45.8 runs. Find the incorrect value.","A. 79.2 runs
+B. 103.8 runs
+C. 79.8 runs
+D. 55.8 runs","3","55.8 runs","The recorded total must be corrected before the average is recalculated; find the missing value.
+$$Change in total = (45.8 - 45.2) × 40$$
+$$Wrong value = 79.8 - [(45.8 - 45.2) × 40] = 55.8$$
+Hence, the arithmetic establishes that the wrong value was 55.8 runs. Exam shortcut: multiply the change in average by the count, then work backward from the correct value. Trap: work backward from the correct value by removing the full correction.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-304","errorDetectionDeltaCorrectionApplication","findIncorrectValueFromCorrection","Medium","MEMBER_VALUE","AVG-001:AVG-QL-304:avg-cp005-review:AVG-QL-304:0","avg-cp005-review:AVG-QL-304:0","cp005|findIncorrectValueFromCorrection|24|39/1|24/1","For 24 parcels, the correct average is 40 kg rather than 39 kg. One entry should be 82 kg. Find the value recorded wrongly.","A. 81 kg
+B. 58 kg
+C. 106 kg
+D. 82 kg","1","58 kg","Find the missing value: the recorded total must be corrected before the average is recalculated.
+$$Difference in totals = (40 × 24) - (39 × 24)$$
+$$Wrong value = 82 - [(40 × 24) - (39 × 24)] = 58$$
+Hence, the arithmetic establishes that the wrong value was 58 kg. Exam shortcut: multiply the change in average by the count, then work backward from the correct value. Trap: work backward from the correct value by removing the full correction.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-305","errorDetectionDeltaCorrectionApplication","findIncorrectValueFromCorrection","Medium","MEMBER_VALUE","AVG-001:AVG-QL-305:avg-cp005-review:AVG-QL-305:0","avg-cp005-review:AVG-QL-305:0","cp005|findIncorrectValueFromCorrection|24|26/1|96/1","Correcting one value to 136 changes the average of 24 records from 26 to 30. What value was replaced?","A. 132
+B. 232
+C. 136
+D. 40","3","40","The recorded total must be corrected before the average is recalculated; calculate the missing value.
+$$Change in total = (30 - 26) × 24$$
+$$Wrong value = 136 - [(30 - 26) × 24] = 40$$
+Hence, the arithmetic establishes that the wrong value was 40. Exam shortcut: multiply the change in average by the count, then work backward from the correct value. Trap: work backward from the correct value by removing the full correction.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-306","errorDetectionDeltaCorrectionApplication","findIncorrectValueFromCorrection","Medium","MEMBER_VALUE","AVG-001:AVG-QL-306:avg-cp005-review:AVG-QL-306:0","avg-cp005-review:AVG-QL-306:0","cp005|findIncorrectValueFromCorrection|25|23/1|-75/1","Among 25 records, one entry should be 1 unit. Correcting it changes the average from 23 units to 20 units. Find the old entry.","A. 4 units
+B. 76 units
+C. 1 units
+D. 23 units","1","76 units","To get the missing value, the recorded total must be corrected before the average is recalculated.
+$$Change in total = (20 - 23) × 25$$
+$$Wrong value = 1 - [(20 - 23) × 25] = 76$$
+Hence, the arithmetic establishes that the wrong value was 76 units. Exam shortcut: multiply the change in average by the count, then work backward from the correct value. Trap: work backward from the correct value by removing the full correction.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-307","errorDetectionDeltaCorrectionApplication","findIncorrectValueFromCorrection","Medium","MEMBER_VALUE","AVG-001:AVG-QL-307:avg-cp005-review:AVG-QL-307:0","avg-cp005-review:AVG-QL-307:0","cp005|findIncorrectValueFromCorrection|24|33/1|48/1","The average of 24 records changes from 33 kg to 35 kg when one entry is corrected to 95 kg. Find the value used before correction.","A. 93 kg
+B. 143 kg
+C. 95 kg
+D. 47 kg","3","47 kg","The recorded total must be corrected before the average is recalculated; get the missing value.
+$$Difference in totals = (35 × 24) - (33 × 24)$$
+$$Wrong value = 95 - [(35 × 24) - (33 × 24)] = 47$$
+Hence, the arithmetic establishes that the wrong value was 47 kg. Exam shortcut: multiply the change in average by the count, then work backward from the correct value. Trap: work backward from the correct value by removing the full correction.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-308","errorDetectionDeltaCorrectionApplication","findEntryDifferenceFromAverageCorrection","Easy","DIFFERENCE","AVG-001:AVG-QL-308:avg-cp005-review:AVG-QL-308:0","avg-cp005-review:AVG-QL-308:0","cp005|findEntryDifferenceFromAverageCorrection|8|31/1|8/1","Correcting one entry changed the average of 8 records from 31 years to 32 years. By how much do the wrong and correct entries differ?","A. 1 years
+B. 8 years
+C. 7 years
+D. 9 years","1","8 years","The difference comes from this: the recorded total must be corrected before the average is recalculated.
+$$Change in average = |32 - 31| = 1$$
+$$Difference between values = 1 × 8 = 8$$
+Hence, the arithmetic establishes that the two values differ by 8 years. Exam shortcut: multiply the change in average by the count to get the entry difference. Trap: use the size of the average change, not its sign.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-309","errorDetectionDeltaCorrectionApplication","findEntryDifferenceFromAverageCorrection","Easy","DIFFERENCE","AVG-001:AVG-QL-309:avg-cp005-review:AVG-QL-309:0","avg-cp005-review:AVG-QL-309:0","cp005|findEntryDifferenceFromAverageCorrection|20|43000/1|-60000/1","The average of 20 records changed by ₹3000 after one value was corrected. Find the difference between the wrong and correct entries.","A. ₹3,000
+B. ₹57,000
+C. ₹63,000
+D. ₹60000","3","₹60000","For the difference: the recorded total must be corrected before the average is recalculated.
+$$Change in average = |40000 - 43000| = 3000$$
+$$Difference between values = 3000 × 20 = 60000$$
+Hence, the arithmetic establishes that the two values differ by ₹60000. Exam shortcut: multiply the change in average by the count to get the entry difference. Trap: use the size of the average change, not its sign.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-310","errorDetectionDeltaCorrectionApplication","findEntryDifferenceFromAverageCorrection","Easy","DIFFERENCE","AVG-001:AVG-QL-310:avg-cp005-review:AVG-QL-310:0","avg-cp005-review:AVG-QL-310:0","cp005|findEntryDifferenceFromAverageCorrection|12|41/1|-12/1","A single correction changed the average from 41 marks to 40 marks for 12 students. Find the difference between the two entries.","A. 1 marks
+B. 11 marks
+C. 13 marks
+D. 12 marks","3","12 marks","Compute the difference: the recorded total must be corrected before the average is recalculated.
+$$Change in average = |40 - 41| = 1$$
+$$Difference between values = 1 × 12 = 12$$
+Hence, the arithmetic establishes that the two values differ by 12 marks. Exam shortcut: multiply the change in average by the count to get the entry difference. Trap: use the size of the average change, not its sign.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-311","errorDetectionDeltaCorrectionApplication","findEntryDifferenceFromAverageCorrection","Easy","DIFFERENCE","AVG-001:AVG-QL-311:avg-cp005-review:AVG-QL-311:0","avg-cp005-review:AVG-QL-311:0","cp005|findEntryDifferenceFromAverageCorrection|8|47/1|24/1","For 8 innings, one correction changed the average from 47 runs to 50 runs. By how much did the corrected value differ from the wrong value?","A. 3 runs
+B. 24 runs
+C. 21 runs
+D. 27 runs","1","24 runs","The recorded total must be corrected before the average is recalculated; solve for the difference.
+$$Change in average = |50 - 47| = 3$$
+$$Difference between values = 3 × 8 = 24$$
+Hence, the arithmetic establishes that the two values differ by 24 runs. Exam shortcut: multiply the change in average by the count to get the entry difference. Trap: use the size of the average change, not its sign.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-312","errorDetectionDeltaCorrectionApplication","findEntryDifferenceFromAverageCorrection","Easy","DIFFERENCE","AVG-001:AVG-QL-312:avg-cp005-review:AVG-QL-312:0","avg-cp005-review:AVG-QL-312:0","cp005|findEntryDifferenceFromAverageCorrection|10|138/5|8/1","One wrong entry changed the average of 10 people by 0.8 years. Find the difference between the wrong and correct values.","A. 0.8 years
+B. 7.2 years
+C. 8.8 years
+D. 8.0 years","3","8.0 years","Use this for the difference: the recorded total must be corrected before the average is recalculated.
+$$Change in average = |28.4 - 27.6| = 0.8$$
+$$Difference between values = 0.8 × 10 = 8.0$$
+Hence, the arithmetic establishes that the two values differ by 8.0 years. Exam shortcut: multiply the change in average by the count to get the entry difference. Trap: use the size of the average change, not its sign.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-313","errorDetectionDeltaCorrectionApplication","findEntryDifferenceFromAverageCorrection","Easy","DIFFERENCE","AVG-001:AVG-QL-313:avg-cp005-review:AVG-QL-313:0","avg-cp005-review:AVG-QL-313:0","cp005|findEntryDifferenceFromAverageCorrection|8|53/1|-24/1","The reported and corrected averages for 8 machines are 53 units and 50 units. Find the error in the single entry.","A. 3 units
+B. 24 units
+C. 21 units
+D. 27 units","1","24 units","The difference calculation: the recorded total must be corrected before the average is recalculated.
+$$Change in average = |50 - 53| = 3$$
+$$Difference between values = 3 × 8 = 24$$
+Hence, the arithmetic establishes that the two values differ by 24 units. Exam shortcut: multiply the change in average by the count to get the entry difference. Trap: use the size of the average change, not its sign.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-314","errorDetectionDeltaCorrectionApplication","findAverageChangeFromEntryCorrection","Easy","DIFFERENCE","AVG-001:AVG-QL-314:avg-cp005-review:AVG-QL-314:0","avg-cp005-review:AVG-QL-314:0","cp005|findAverageChangeFromEntryCorrection|12|46000/1|48000/1","Among 12 shops, one value was ₹65000 instead of ₹113000. By how much does the average change after correction?","A. ₹48,000
+B. ₹50,000
+C. ₹3,999
+D. ₹4000","3","₹4000","The recorded total must be corrected before the average is recalculated; obtain the difference.
+$$Difference between values = |113000 - 65000| = 48000$$
+$$Change in average = 48000 ÷ 12 = 4000$$
+Hence, the arithmetic establishes that the average changes by ₹4000. Exam shortcut: divide the entry difference by the full count to get the change in average. Trap: use the full count; do not use count plus or minus one.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-315","errorDetectionDeltaCorrectionApplication","findAverageChangeFromEntryCorrection","Easy","DIFFERENCE","AVG-001:AVG-QL-315:avg-cp005-review:AVG-QL-315:0","avg-cp005-review:AVG-QL-315:0","cp005|findAverageChangeFromEntryCorrection|12|61/1|-12/1","A value of 75 runs is replaced by 63 runs in a set of 12 innings. Find the change in the average.","A. 12 run
+B. 1 run
+C. 60 run
+D. 0 run","1","1 run","Obtain the difference: the recorded total must be corrected before the average is recalculated.
+$$Difference between values = |63 - 75| = 12$$
+$$Change in average = 12 ÷ 12 = 1$$
+Hence, the arithmetic establishes that the average changes by 1 run runs run. Exam shortcut: divide the entry difference by the full count to get the change in average. Trap: use the full count; do not use count plus or minus one.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-316","errorDetectionDeltaCorrectionApplication","findAverageChangeFromEntryCorrection","Easy","DIFFERENCE","AVG-001:AVG-QL-316:avg-cp005-review:AVG-QL-316:0","avg-cp005-review:AVG-QL-316:0","cp005|findAverageChangeFromEntryCorrection|50|461/10|-30/1","Correcting one entry changes the total by 30.0 kg for 50 parcels. How much does the average change?","A. 30.0 kg
+B. 45.5 kg
+C. 0.5 kg
+D. 0.6 kg","3","0.6 kg","Find the difference from this: the recorded total must be corrected before the average is recalculated.
+$$Difference between values = |23.5 - 53.5| = 30.0$$
+$$Change in average = 30.0 ÷ 50 = 0.6$$
+Hence, the arithmetic establishes that the average changes by 0.6 kg. Exam shortcut: divide the entry difference by the full count to get the change in average. Trap: use the full count; do not use count plus or minus one.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-317","errorDetectionDeltaCorrectionApplication","findAverageChangeFromEntryCorrection","Easy","DIFFERENCE","AVG-001:AVG-QL-317:avg-cp005-review:AVG-QL-317:0","avg-cp005-review:AVG-QL-317:0","cp005|findAverageChangeFromEntryCorrection|15|59/1|15/1","For 15 machines, one entry is corrected from 72 units to 87 units. Find the change in the average.","A. 15
+B. 1
+C. 60
+D. 0","1","1","The recorded total must be corrected before the average is recalculated; evaluate the difference.
+$$Difference between values = |87 - 72| = 15$$
+$$Change in average = 15 ÷ 15 = 1$$
+Hence, the arithmetic establishes that the average changes by 1 units. Exam shortcut: divide the entry difference by the full count to get the change in average. Trap: use the full count; do not use count plus or minus one.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-318","errorDetectionDeltaCorrectionApplication","findAverageChangeFromEntryCorrection","Easy","DIFFERENCE","AVG-001:AVG-QL-318:avg-cp005-review:AVG-QL-318:0","avg-cp005-review:AVG-QL-318:0","cp005|findAverageChangeFromEntryCorrection|50|297/10|40/1","One entry among 50 records changes from 40.5 units to 80.5 units. Find the change in the average.","A. 40.0 units
+B. 30.5 units
+C. 0.7 units
+D. 0.8 units","3","0.8 units","For the difference, start here: the recorded total must be corrected before the average is recalculated.
+$$Difference between values = |80.5 - 40.5| = 40.0$$
+$$Change in average = 40.0 ÷ 50 = 0.8$$
+Hence, the arithmetic establishes that the average changes by 0.8 units. Exam shortcut: divide the entry difference by the full count to get the change in average. Trap: use the full count; do not use count plus or minus one.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-319","errorDetectionDeltaCorrectionApplication","findNumberOfItemsFromTotalCorrection","Medium","COUNT","AVG-001:AVG-QL-319:avg-cp005-review:AVG-QL-319:0","avg-cp005-review:AVG-QL-319:0","cp005|findNumberOfItemsFromTotalCorrection|20|24/1|20/1","One entry was 35 kg instead of 55 kg, changing the average by 1 kg. How many records were included?","A. 19
+B. 20
+C. 21
+D. 40","1","20","The count starts here: the recorded total must be corrected before the average is recalculated.
+$$Difference between values = |55 - 35| = 20$$
+$$Number of records = 20 ÷ 1 = 20$$
+Hence, the arithmetic establishes that 20 records were included. Exam shortcut: divide the total entry error by the change in average to get the count. Trap: divide the total error by the change in average; do not multiply.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-320","errorDetectionDeltaCorrectionApplication","findNumberOfItemsFromTotalCorrection","Medium","COUNT","AVG-001:AVG-QL-320:avg-cp005-review:AVG-QL-320:0","avg-cp005-review:AVG-QL-320:0","cp005|findNumberOfItemsFromTotalCorrection|24|37/1|-24/1","Correcting 54 years to 30 years changed the average by 1 year. Find the number of records.","A. 23
+B. 24
+C. 25
+D. 48","1","24","Apply this for the count: the recorded total must be corrected before the average is recalculated.
+$$Total change = |30 - 54| = 24$$
+$$Number of records = total change ÷ change per record = 24 ÷ 1 = 24$$
+Hence, the arithmetic establishes that 24 records were included. Exam shortcut: divide the total entry error by the change in average to get the count. Trap: divide the total error by the change in average; do not multiply.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-321","errorDetectionDeltaCorrectionApplication","findNumberOfItemsFromTotalCorrection","Medium","COUNT","AVG-001:AVG-QL-321:avg-cp005-review:AVG-QL-321:0","avg-cp005-review:AVG-QL-321:0","cp005|findNumberOfItemsFromTotalCorrection|16|48000/1|32000/1","The correction changes the total by ₹32000 and the average by ₹2000. How many records are in the group?","A. 64000000
+B. 15
+C. 17
+D. 16","3","16","The recorded total must be corrected before the average is recalculated; work out the count.
+$$Difference between values = |107000 - 75000| = 32000$$
+$$Number of records = 32000 ÷ 2000 = 16$$
+Hence, the arithmetic establishes that 16 records were included. Exam shortcut: divide the total entry error by the change in average to get the count. Trap: divide the total error by the change in average; do not multiply.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-322","errorDetectionDeltaCorrectionApplication","findNumberOfItemsFromTotalCorrection","Medium","COUNT","AVG-001:AVG-QL-322:avg-cp005-review:AVG-QL-322:0","avg-cp005-review:AVG-QL-322:0","cp005|findNumberOfItemsFromTotalCorrection|25|57/1|-50/1","A value changes from 63 marks to 13 marks, shifting the average by 2 marks. Find the number of students.","A. 100
+B. 25
+C. 24
+D. 26","1","25","Start here for the count: the recorded total must be corrected before the average is recalculated.
+$$Difference between values = |13 - 63| = 50$$
+$$Number of students = 50 ÷ 2 = 25$$
+Hence, the arithmetic establishes that 25 students were included. Exam shortcut: divide the total entry error by the change in average to get the count. Trap: divide the total error by the change in average; do not multiply.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-323","errorDetectionDeltaCorrectionApplication","findNumberOfItemsFromTotalCorrection","Medium","COUNT","AVG-001:AVG-QL-323:avg-cp005-review:AVG-QL-323:0","avg-cp005-review:AVG-QL-323:0","cp005|findNumberOfItemsFromTotalCorrection|16|46000/1|64000/1","The wrong and correct entries differ by ₹64000. If the average changes by ₹4000, find the number of employees.","A. 256000000
+B. 15
+C. 17
+D. 16","3","16","The recorded total must be corrected before the average is recalculated.
+$$Total change = |139000 - 75000| = 64000$$
+$$Number of employees = total change ÷ change per employee = 64000 ÷ 4000 = 16$$
+Thus, the evaluated value means that 16 employees were included. Exam shortcut: divide the total entry error by the change in average to get the count. Trap: divide the total error by the change in average; do not multiply.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-324","errorDetectionDeltaCorrectionApplication","findNumberOfItemsFromTotalCorrection","Medium","COUNT","AVG-001:AVG-QL-324:avg-cp005-review:AVG-QL-324:0","avg-cp005-review:AVG-QL-324:0","cp005|findNumberOfItemsFromTotalCorrection|25|29/1|-25/1","Replacing 38 years with 13 years changes the average by 1 year. How many people were included?","A. 24
+B. 25
+C. 26
+D. 50","1","25","The count: the recorded total must be corrected before the average is recalculated.
+$$Difference between values = |13 - 38| = 25$$
+$$Number of people = 25 ÷ 1 = 25$$
+Thus, the evaluated value means that 25 people were included. Exam shortcut: divide the total entry error by the change in average to get the count. Trap: divide the total error by the change in average; do not multiply.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-325","errorDetectionDeltaCorrectionApplication","findCorrectedAverageFromMultipleMistakes","Hard","AVERAGE","AVG-001:AVG-QL-325:avg-cp005-review:AVG-QL-325:0","avg-cp005-review:AVG-QL-325:0","cp005|findCorrectedAverageFromMultipleMistakes|40|67/1|120/1","For 40 machines, the reported average output is 67 units. Values 80 and 90 should be 140 and 150. Find the correct average.","A. 64 units
+B. 187 units
+C. 67 units
+D. 70 units","3","70 units","For the average, the recorded total must be corrected before the average is recalculated.
+$$Total change = (140 - 80) + (150 - 90)$$
+$$Correct average = 67 + [(140 - 80) + (150 - 90)] ÷ 40 = 70$$
+Thus, the evaluated value means that the correct average is 70 units. Exam shortcut: add every signed entry correction, divide by the count, then adjust the stated average. Trap: preserve the positive or negative sign of every correction.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-326","errorDetectionDeltaCorrectionApplication","findCorrectedAverageFromMultipleMistakes","Hard","AVERAGE","AVG-001:AVG-QL-326:avg-cp005-review:AVG-QL-326:0","avg-cp005-review:AVG-QL-326:0","cp005|findCorrectedAverageFromMultipleMistakes|36|67000/1|108000/1","Among 36 shops, ₹90000 and ₹110000 were used instead of ₹144000 and ₹164000. The reported average is ₹67000. Find the correct average.","A. ₹68,500
+B. ₹70000
+C. ₹64,000
+D. ₹1,75,000","1","₹70000","The recorded total must be corrected before the average is recalculated; find the average.
+$$Total change = (144000 - 90000) + (164000 - 110000)$$
+$$Correct average = 67000 + [(144000 - 90000) + (164000 - 110000)] ÷ 36 = 70000$$
+Thus, the evaluated value means that the correct average is ₹70000. Exam shortcut: add every signed entry correction, divide by the count, then adjust the stated average. Trap: preserve the positive or negative sign of every correction.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-327","errorDetectionDeltaCorrectionApplication","findCorrectedAverageFromMultipleMistakes","Hard","AVERAGE","AVG-001:AVG-QL-327:avg-cp005-review:AVG-QL-327:0","avg-cp005-review:AVG-QL-327:0","cp005|findCorrectedAverageFromMultipleMistakes|30|66/1|-30/1","The average of 30 innings was reported as 66 runs. Correct 80 runs to 65 runs and 95 runs to 80 runs. Find the revised average.","A. 67 runs
+B. 36 runs
+C. 66 runs
+D. 65 runs","3","65 runs","Find the average: the recorded total must be corrected before the average is recalculated.
+$$Correct total = (66 × 30) - 80 - 95 + 65 + 80$$
+$$Correct average = [(66 × 30) - 80 - 95 + 65 + 80] ÷ 30 = 65$$
+Thus, the evaluated value means that the correct average is 65 runs. Exam shortcut: add every signed entry correction, divide by the count, then adjust the stated average. Trap: preserve the positive or negative sign of every correction.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-328","errorDetectionDeltaCorrectionApplication","findCorrectedAverageFromMultipleMistakes","Hard","AVERAGE","AVG-001:AVG-QL-328:avg-cp005-review:AVG-QL-328:0","avg-cp005-review:AVG-QL-328:0","cp005|findCorrectedAverageFromMultipleMistakes|36|27/1|-72/1","A list of 36 parcels averages 27 kg. Correct 40 kg to 4 kg and 55 kg to 19 kg. Find the correct average.","A. 26 kg
+B. 25 kg
+C. 29 kg
+D. 27 kg","1","25 kg","The recorded total must be corrected before the average is recalculated; calculate the average.
+$$Total change = (4 - 40) + (19 - 55)$$
+$$Correct average = 27 + [(4 - 40) + (19 - 55)] ÷ 36 = 25$$
+Thus, the evaluated value means that the correct average is 25 kg. Exam shortcut: add every signed entry correction, divide by the count, then adjust the stated average. Trap: preserve the positive or negative sign of every correction.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-005","AVG-QL-329","errorDetectionDeltaCorrectionApplication","findCorrectedAverageFromMultipleMistakes","Hard","AVERAGE","AVG-001:AVG-QL-329:avg-cp005-review:AVG-QL-329:0","avg-cp005-review:AVG-QL-329:0","cp005|findCorrectedAverageFromMultipleMistakes|10|207/5|-8/1","For 10 records, the reported average is 41.4. After correcting 50.6 to 46.6 and 60.6 to 56.6, find the new average.","A. 41.0
+B. 42.2
+C. 33.4
+D. 40.6","3","40.6","To get the average, the recorded total must be corrected before the average is recalculated.
+$$Total change = (46.6 - 50.6) + (56.6 - 60.6)$$
+$$Correct average = 41.4 + [(46.6 - 50.6) + (56.6 - 60.6)] ÷ 10 = 40.6$$
+Thus, the evaluated value means that the correct average is 40.6. Exam shortcut: add every signed entry correction, divide by the count, then adjust the stated average. Trap: preserve the positive or negative sign of every correction.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"

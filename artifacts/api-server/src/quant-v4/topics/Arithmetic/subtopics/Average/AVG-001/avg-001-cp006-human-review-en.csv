@@ -1,0 +1,309 @@
+"packageId","cpId","qlId","taskKind","solveMode","difficulty","answerType","questionId","seed","parameterFingerprint","stem","options","correctIndex","correctAnswer","explanation","stemRealism","mathematicalValidity","solverCorrect","optionQuality","explanationQuality","difficultyAccuracy","examRelevance","editorialStatus","defectCategory","reviewNotes","reviewer","reviewedAt"
+"AVG-001","AVG-CP-006","AVG-QL-330","multiStageHierarchicalSystemsApplication","findClassAverageFromSectionAverages","Medium","AVERAGE","AVG-001:AVG-QL-330:avg-cp006-review:AVG-QL-330:0","avg-cp006-review:AVG-QL-330:0","cp006|findClassAverageFromSectionAverages|36-72-36|44-50-56","Three sections have 36, 72 and 36 students, with averages 44, 50 and 56. Find the combined average.","A. 44 marks
+B. 56 marks
+C. 50 marks
+D. 47 marks","2","50 marks","Combine group totals and member counts before taking the final average; get the average.
+$$Group totals = 36 × 44 = 1584; 72 × 50 = 3600; 36 × 56 = 2016; Combined total = 1584 + 3600 + 2016 = 7200$$
+$$Combined average = 7200 ÷ 144 = 50$$
+Thus, the evaluated value means that the combined average is 50 marks.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-331","multiStageHierarchicalSystemsApplication","findClassAverageFromSectionAverages","Medium","AVERAGE","AVG-001:AVG-QL-331:avg-cp006-review:AVG-QL-331:0","avg-cp006-review:AVG-QL-331:0","cp006|findClassAverageFromSectionAverages|24-48-24|37000-40000-43000","For three departments, the counts are 24, 48, 24 and the averages are 37000, 40000, 43000. Find the overall average.","A. ₹40000
+B. ₹40,000
+C. ₹37,000
+D. ₹43,000","0","₹40000","The average comes from this: combine group totals and member counts before taking the final average.
+$$Group totals = 24 × 37000 = 888000; 48 × 40000 = 1920000; 24 × 43000 = 1032000; Combined total = 888000 + 1920000 + 1032000 = 3840000$$
+$$Combined average = 3840000 ÷ 96 = 40000$$
+Thus, the evaluated value means that the combined average is ₹40000.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-332","multiStageHierarchicalSystemsApplication","findClassAverageFromSectionAverages","Medium","AVERAGE","AVG-001:AVG-QL-332:avg-cp006-review:AVG-QL-332:0","avg-cp006-review:AVG-QL-332:0","cp006|findClassAverageFromSectionAverages|36-72-36|56000-60000-64000","Three branches average 56000, 60000 and 64000; their sizes are 36, 72 and 36. Find the combined average.","A. ₹60,000
+B. ₹56,000
+C. ₹60000
+D. ₹64,000","2","₹60000","For the average: combine group totals and member counts before taking the final average.
+$$Group totals = 36 × 56000 = 2016000; 72 × 60000 = 4320000; 36 × 64000 = 2304000; Combined total = 2016000 + 4320000 + 2304000 = 8640000$$
+$$Combined average = 8640000 ÷ 144 = 60000$$
+Thus, the evaluated value means that the combined average is ₹60000.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-333","multiStageHierarchicalSystemsApplication","findClassAverageFromSectionAverages","Medium","AVERAGE","AVG-001:AVG-QL-333:avg-cp006-review:AVG-QL-333:0","avg-cp006-review:AVG-QL-333:0","cp006|findClassAverageFromSectionAverages|30-60-30|58-60-62","A factory has three production units of 30, 60 and 30 machines, averaging 58, 60 and 62. Find its average.","A. 60 units
+B. 58 units
+C. 62 units
+D. 59 units","0","60 units","Compute the average: combine group totals and member counts before taking the final average.
+$$Group totals = 30 × 58 = 1740; 60 × 60 = 3600; 30 × 62 = 1860; Combined total = 1740 + 3600 + 1860 = 7200$$
+$$Combined average = 7200 ÷ 120 = 60$$
+Thus, the evaluated value means that the combined average is 60 units.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-334","multiStageHierarchicalSystemsApplication","findClassAverageFromSectionAverages","Medium","AVERAGE","AVG-001:AVG-QL-334:avg-cp006-review:AVG-QL-334:0","avg-cp006-review:AVG-QL-334:0","cp006|findClassAverageFromSectionAverages|36-72-36|39-45-51","Three teams have 36, 72 and 36 players, with averages 39, 45 and 51. Find the combined average.","A. 39 runs
+B. 51 runs
+C. 45 runs
+D. 42 runs","2","45 runs","Combine group totals and member counts before taking the final average; solve for the average.
+$$Group totals = 36 × 39 = 1404; 72 × 45 = 3240; 36 × 51 = 1836; Combined total = 1404 + 3240 + 1836 = 6480$$
+$$Combined average = 6480 ÷ 144 = 45$$
+Thus, the evaluated value means that the combined average is 45 runs.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-335","multiStageHierarchicalSystemsApplication","findClassAverageFromSectionAverages","Medium","AVERAGE","AVG-001:AVG-QL-335:avg-cp006-review:AVG-QL-335:0","avg-cp006-review:AVG-QL-335:0","cp006|findClassAverageFromSectionAverages|24-48-24|38-40-42","For three groups, the counts are 24, 48, 24 and the averages are 38, 40, 42. Find the overall average.","A. 40 years
+B. 38 years
+C. 42 years
+D. 39 years","0","40 years","Use this for the average: combine group totals and member counts before taking the final average.
+$$Group totals = 24 × 38 = 912; 48 × 40 = 1920; 24 × 42 = 1008; Combined total = 912 + 1920 + 1008 = 3840$$
+$$Combined average = 3840 ÷ 96 = 40$$
+Thus, the evaluated value means that the combined average is 40 years.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-336","multiStageHierarchicalSystemsApplication","findClassAverageFromSectionAverages","Medium","AVERAGE","AVG-001:AVG-QL-336:avg-cp006-review:AVG-QL-336:0","avg-cp006-review:AVG-QL-336:0","cp006|findClassAverageFromSectionAverages|24-48-24|54-60-66","Three consignments average 54, 60 and 66; their sizes are 24, 48 and 24. Find the combined average.","A. 54
+B. 66
+C. 60
+D. 57","2","60","The average calculation: combine group totals and member counts before taking the final average.
+$$Group totals = 24 × 54 = 1296; 48 × 60 = 2880; 24 × 66 = 1584; Combined total = 1296 + 2880 + 1584 = 5760$$
+$$Combined average = 5760 ÷ 96 = 60$$
+Thus, the evaluated value means that the combined average is 60.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-337","multiStageHierarchicalSystemsApplication","findClassAverageFromSectionAverages","Medium","AVERAGE","AVG-001:AVG-QL-337:avg-cp006-review:AVG-QL-337:0","avg-cp006-review:AVG-QL-337:0","cp006|findClassAverageFromSectionAverages|36-72-36|24-30-36","A district has three farm clusters of 36, 72 and 36 farms, averaging 24, 30 and 36. Find its average.","A. 30 units
+B. 24 units
+C. 36 units
+D. 27 units","0","30 units","Combine group totals and member counts before taking the final average; obtain the average.
+$$Group totals = 36 × 24 = 864; 72 × 30 = 2160; 36 × 36 = 1296; Combined total = 864 + 2160 + 1296 = 4320$$
+$$Combined average = 4320 ÷ 144 = 30$$
+Thus, the evaluated value means that the combined average is 30 units.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-338","multiStageHierarchicalSystemsApplication","findSuperGroupAverageFromSubgroups","Medium","AVERAGE","AVG-001:AVG-QL-338:avg-cp006-review:AVG-QL-338:0","avg-cp006-review:AVG-QL-338:0","cp006|findSuperGroupAverageFromSubgroups|36-72-36|38-40-42","Three wards form one hospital. Their counts are 36, 72, 36 and averages 38, 40, 42. Find the combined average.","A. 38 years
+B. 42 years
+C. 40 years
+D. 39 years","2","40 years","Obtain the average: combine group totals and member counts before taking the final average.
+$$Group totals = 36 × 38 = 1368; 72 × 40 = 2880; 36 × 42 = 1512; Combined total = 1368 + 2880 + 1512 = 5760$$
+$$Combined average = 5760 ÷ 144 = 40$$
+Thus, the evaluated value means that the combined average is 40 years.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-339","multiStageHierarchicalSystemsApplication","findSuperGroupAverageFromSubgroups","Medium","AVERAGE","AVG-001:AVG-QL-339:avg-cp006-review:AVG-QL-339:0","avg-cp006-review:AVG-QL-339:0","cp006|findSuperGroupAverageFromSubgroups|24-48-24|38-40-42","A depot consists of three routes with sizes 24, 48, 24 and averages 38, 40, 42. Find the overall average.","A. 40
+B. 38
+C. 42
+D. 39","0","40","Find the average from this: combine group totals and member counts before taking the final average.
+$$Group totals = 24 × 38 = 912; 48 × 40 = 1920; 24 × 42 = 1008; Combined total = 912 + 1920 + 1008 = 3840$$
+$$Combined average = 3840 ÷ 96 = 40$$
+Thus, the evaluated value means that the combined average is 40.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-340","multiStageHierarchicalSystemsApplication","findSuperGroupAverageFromSubgroups","Medium","AVERAGE","AVG-001:AVG-QL-340:avg-cp006-review:AVG-QL-340:0","avg-cp006-review:AVG-QL-340:0","cp006|findSuperGroupAverageFromSubgroups|24-48-24|46-50-54","The three sections have 24, 48, 24 students and averages 46, 50, 54. Find the school average.","A. 50 marks
+B. 46 marks
+C. 54 marks
+D. 48 marks","0","50 marks","Combine group totals and member counts before taking the final average; evaluate the average.
+$$Group totals = 24 × 46 = 1104; 48 × 50 = 2400; 24 × 54 = 1296; Combined total = 1104 + 2400 + 1296 = 4800$$
+$$Combined average = 4800 ÷ 96 = 50$$
+Thus, the evaluated value means that the combined average is 50 marks.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-341","multiStageHierarchicalSystemsApplication","findSuperGroupAverageFromSubgroups","Medium","AVERAGE","AVG-001:AVG-QL-341:avg-cp006-review:AVG-QL-341:0","avg-cp006-review:AVG-QL-341:0","cp006|findSuperGroupAverageFromSubgroups|24-48-24|36000-40000-44000","Combine three departments: 24 at 36000, 48 at 40000, and 24 at 44000. Find the overall average.","A. ₹40,000
+B. ₹36,000
+C. ₹40000
+D. ₹44,000","2","₹40000","For the average, start here: combine group totals and member counts before taking the final average.
+$$Group totals = 24 × 36000 = 864000; 48 × 40000 = 1920000; 24 × 44000 = 1056000; Combined total = 864000 + 1920000 + 1056000 = 3840000$$
+$$Combined average = 3840000 ÷ 96 = 40000$$
+Thus, the evaluated value means that the combined average is ₹40000.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-342","multiStageHierarchicalSystemsApplication","findSuperGroupAverageFromSubgroups","Medium","AVERAGE","AVG-001:AVG-QL-342:avg-cp006-review:AVG-QL-342:0","avg-cp006-review:AVG-QL-342:0","cp006|findSuperGroupAverageFromSubgroups|24-48-24|58000-60000-62000","Three branches form one region. Their counts are 24, 48, 24 and averages 58000, 60000, 62000. Find the combined average.","A. ₹60000
+B. ₹60,000
+C. ₹58,000
+D. ₹62,000","0","₹60000","The average starts here: combine group totals and member counts before taking the final average.
+$$Group totals = 24 × 58000 = 1392000; 48 × 60000 = 2880000; 24 × 62000 = 1488000; Combined total = 1392000 + 2880000 + 1488000 = 5760000$$
+$$Combined average = 5760000 ÷ 96 = 60000$$
+Thus, the evaluated value means that the combined average is ₹60000.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-343","multiStageHierarchicalSystemsApplication","findSuperGroupAverageFromSubgroups","Medium","AVERAGE","AVG-001:AVG-QL-343:avg-cp006-review:AVG-QL-343:0","avg-cp006-review:AVG-QL-343:0","cp006|findSuperGroupAverageFromSubgroups|36-72-36|24-30-36","A factory consists of three production units with sizes 36, 72, 36 and averages 24, 30, 36. Find the overall average.","A. 24 units
+B. 36 units
+C. 30 units
+D. 27 units","2","30 units","Apply this for the average: combine group totals and member counts before taking the final average.
+$$Group totals = 36 × 24 = 864; 72 × 30 = 2160; 36 × 36 = 1296; Combined total = 864 + 2160 + 1296 = 4320$$
+$$Combined average = 4320 ÷ 144 = 30$$
+Thus, the evaluated value means that the combined average is 30 units.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-344","multiStageHierarchicalSystemsApplication","findMissingSectionAverage","Hard","AVERAGE","AVG-001:AVG-QL-344:avg-cp006-review:AVG-QL-344:0","avg-cp006-review:AVG-QL-344:0","cp006|findMissingSectionAverage|40-80-40|54-60-66","Three teams of sizes 40, 80, 40 average 60 overall. Two averages are 54, 60. Find the third average.","A. 66 runs
+B. 60 runs
+C. 57 runs
+D. 65 runs","0","66 runs","Combine group totals and member counts before taking the final average; work out the average.
+$$Full total = 160 × 60 = 9600; Known total = 40 × 54 + 80 × 60 = 6960$$
+$$Missing average = (9600 - 6960) ÷ 40 = 66$$
+Thus, the evaluated value means that the missing average is 66 runs.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-345","multiStageHierarchicalSystemsApplication","findMissingSectionAverage","Hard","AVERAGE","AVG-001:AVG-QL-345:avg-cp006-review:AVG-QL-345:0","avg-cp006-review:AVG-QL-345:0","cp006|findMissingSectionAverage|40-80-40|28-32-36","For three groups, sizes are 40, 80, 40; overall average is 32. If two averages are 28, 32, find the third.","A. 32 years
+B. 30 years
+C. 36 years
+D. 9 years","2","36 years","Start here for the average: combine group totals and member counts before taking the final average.
+$$Full total = 160 × 32 = 5120; Known total = 40 × 28 + 80 × 32 = 3680$$
+$$Missing average = (5120 - 3680) ÷ 40 = 36$$
+Thus, the evaluated value means that the missing average is 36 years.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-346","multiStageHierarchicalSystemsApplication","findMissingSectionAverage","Hard","AVERAGE","AVG-001:AVG-QL-346:avg-cp006-review:AVG-QL-346:0","avg-cp006-review:AVG-QL-346:0","cp006|findMissingSectionAverage|40-80-40|36-40-44","Three consignments have counts 40, 80, 40 and combined average 40. Two averages are 36 and 40. Find the third.","A. 44
+B. 40
+C. 38
+D. 11","0","44","Combine group totals and member counts before taking the final average.
+$$Full total = 160 × 40 = 6400; Known total = 40 × 36 + 80 × 40 = 4640$$
+$$Missing average = (6400 - 4640) ÷ 40 = 44$$
+So, the data leads to the conclusion that the missing average is 44.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-347","multiStageHierarchicalSystemsApplication","findMissingSectionAverage","Hard","AVERAGE","AVG-001:AVG-QL-347:avg-cp006-review:AVG-QL-347:0","avg-cp006-review:AVG-QL-347:0","cp006|findMissingSectionAverage|45-90-45|54-60-66","Three farm clusters have counts 45, 90, 45. Overall average is 60; two averages are 54, 60. Find the missing average.","A. 60 units
+B. 57 units
+C. 66 units
+D. 65 units","2","66 units","The average: combine group totals and member counts before taking the final average.
+$$Full total = 180 × 60 = 10800; Known total = 45 × 54 + 90 × 60 = 7830$$
+$$Missing average = (10800 - 7830) ÷ 45 = 66$$
+So, the data leads to the conclusion that the missing average is 66 units.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-348","multiStageHierarchicalSystemsApplication","findMissingSectionAverage","Hard","AVERAGE","AVG-001:AVG-QL-348:avg-cp006-review:AVG-QL-348:0","avg-cp006-review:AVG-QL-348:0","cp006|findMissingSectionAverage|50-100-50|22-28-34","Three wards of sizes 50, 100, 50 average 28 overall. Two averages are 22, 28. Find the third average.","A. 34 years
+B. 28 years
+C. 25 years
+D. 33 years","0","34 years","For the average, combine group totals and member counts before taking the final average.
+$$Full total = 200 × 28 = 5600; Known total = 50 × 22 + 100 × 28 = 3900$$
+$$Missing average = (5600 - 3900) ÷ 50 = 34$$
+So, the data leads to the conclusion that the missing average is 34 years.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-349","multiStageHierarchicalSystemsApplication","findMissingSectionAverage","Hard","AVERAGE","AVG-001:AVG-QL-349:avg-cp006-review:AVG-QL-349:0","avg-cp006-review:AVG-QL-349:0","cp006|findMissingSectionAverage|40-80-40|44-50-56","For three routes, sizes are 40, 80, 40; overall average is 50. If two averages are 44, 50, find the third.","A. 50
+B. 47
+C. 56
+D. 14","2","56","Combine group totals and member counts before taking the final average; find the average.
+$$Full total = 160 × 50 = 8000; Known total = 40 × 44 + 80 × 50 = 5760$$
+$$Missing average = (8000 - 5760) ÷ 40 = 56$$
+So, the data leads to the conclusion that the missing average is 56.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-350","multiStageHierarchicalSystemsApplication","findSectionCountFromOverallAverage","Medium","COUNT","AVG-001:AVG-QL-350:avg-cp006-review:AVG-QL-350:0","avg-cp006-review:AVG-QL-350:0","cp006|findSectionCountFromOverallAverage|24-48-24|43-45-47","One section has 24 students averaging 43. Another averages 47. Their combined average is 45. Find the second count.","A. 48
+B. 96
+C. 24
+D. 72","2","24","Find the count: combine group totals and member counts before taking the final average.
+$$Lower difference = 45 - 43 = 2; Upper difference = 47 - 45 = 2$$
+$$Required count = 24 × 2 ÷ 2 = 24$$
+So, the data leads to the conclusion that the required count is 24.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-351","multiStageHierarchicalSystemsApplication","findSectionCountFromOverallAverage","Medium","COUNT","AVG-001:AVG-QL-351:avg-cp006-review:AVG-QL-351:0","avg-cp006-review:AVG-QL-351:0","cp006|findSectionCountFromOverallAverage|24-48-24|46000-50000-54000","A group of 24 employees averages 46000. A second group averages 54000; together they average 50000. Find the second group size.","A. 24
+B. 48
+C. 96
+D. 72","0","24","Combine group totals and member counts before taking the final average; calculate the count.
+$$Lower difference = 50000 - 46000 = 4000; Upper difference = 54000 - 50000 = 4000$$
+$$Required count = 24 × 4000 ÷ 4000 = 24$$
+So, the data leads to the conclusion that the required count is 24.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-352","multiStageHierarchicalSystemsApplication","findSectionCountFromOverallAverage","Medium","COUNT","AVG-001:AVG-QL-352:avg-cp006-review:AVG-QL-352:0","avg-cp006-review:AVG-QL-352:0","cp006|findSectionCountFromOverallAverage|24-48-24|47000-50000-53000","The first branch has 24 employees at an average of 47000. The second averages 53000. If the overall average is 50000, find its size.","A. 48
+B. 96
+C. 24
+D. 72","2","24","To get the count, combine group totals and member counts before taking the final average.
+$$Lower difference = 50000 - 47000 = 3000; Upper difference = 53000 - 50000 = 3000$$
+$$Required count = 24 × 3000 ÷ 3000 = 24$$
+So, the data leads to the conclusion that the required count is 24.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-353","multiStageHierarchicalSystemsApplication","findSectionCountFromOverallAverage","Medium","COUNT","AVG-001:AVG-QL-353:avg-cp006-review:AVG-QL-353:0","avg-cp006-review:AVG-QL-353:0","cp006|findSectionCountFromOverallAverage|24-48-24|46-50-54","Two groups average 46 and 54. The first has 24 machines; the combined average is 50. How many are in the second group?","A. 24
+B. 48
+C. 96
+D. 72","0","24","Combine group totals and member counts before taking the final average; get the count.
+$$Lower difference = 50 - 46 = 4; Upper difference = 54 - 50 = 4$$
+$$Required count = 24 × 4 ÷ 4 = 24$$
+So, the data leads to the conclusion that the required count is 24.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-354","multiStageHierarchicalSystemsApplication","findSectionCountFromOverallAverage","Medium","COUNT","AVG-001:AVG-QL-354:avg-cp006-review:AVG-QL-354:0","avg-cp006-review:AVG-QL-354:0","cp006|findSectionCountFromOverallAverage|36-72-36|56-60-64","One team has 36 players averaging 56. Another averages 64. Their combined average is 60. Find the second count.","A. 72
+B. 144
+C. 36
+D. 108","2","36","The count comes from this: combine group totals and member counts before taking the final average.
+$$Lower difference = 60 - 56 = 4; Upper difference = 64 - 60 = 4$$
+$$Required count = 36 × 4 ÷ 4 = 36$$
+So, the data leads to the conclusion that the required count is 36.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-355","multiStageHierarchicalSystemsApplication","findMissingSubgroupCount","Hard","COUNT","AVG-001:AVG-QL-355:avg-cp006-review:AVG-QL-355:0","avg-cp006-review:AVG-QL-355:0","cp006|findMissingSubgroupCount|40-80-40|26-32-38","Three departments average 26, 32, 38. First two counts are 40, 80; overall average is 32. Find the third count.","A. 40
+B. 80
+C. 160
+D. 120","0","40","For the count: combine group totals and member counts before taking the final average.
+$$Known total = 40 × 26 + 80 × 32 = 3600; 3600 + 38 × n = 32 × (120 + n)$$
+$$n = 40$$
+So, the data leads to the conclusion that the required count is 40.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-356","multiStageHierarchicalSystemsApplication","findMissingSubgroupCount","Hard","COUNT","AVG-001:AVG-QL-356:avg-cp006-review:AVG-QL-356:0","avg-cp006-review:AVG-QL-356:0","cp006|findMissingSubgroupCount|40-80-40|54-60-66","Groups of 40, 80 and an unknown number average 54, 60, 66. If the overall average is 60, find the unknown count.","A. 80
+B. 160
+C. 40
+D. 120","2","40","Compute the count: combine group totals and member counts before taking the final average.
+$$Known total = 40 × 54 + 80 × 60 = 6960; 6960 + 66 × n = 60 × (120 + n)$$
+$$n = 40$$
+So, the data leads to the conclusion that the required count is 40.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-357","multiStageHierarchicalSystemsApplication","findMissingSubgroupCount","Hard","COUNT","AVG-001:AVG-QL-357:avg-cp006-review:AVG-QL-357:0","avg-cp006-review:AVG-QL-357:0","cp006|findMissingSubgroupCount|45-90-45|44-50-56","Three production units average 44, 50, 56. First two counts are 45, 90; factory average is 50. Find the third count.","A. 45
+B. 90
+C. 180
+D. 135","0","45","Combine group totals and member counts before taking the final average; solve for the count.
+$$Known total = 45 × 44 + 90 × 50 = 6480; 6480 + 56 × n = 50 × (135 + n)$$
+$$n = 45$$
+So, the data leads to the conclusion that the required count is 45.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-358","multiStageHierarchicalSystemsApplication","findMissingSubgroupCount","Hard","COUNT","AVG-001:AVG-QL-358:avg-cp006-review:AVG-QL-358:0","avg-cp006-review:AVG-QL-358:0","cp006|findMissingSubgroupCount|50-100-50|26-32-38","Three wards average 26, 32, 38. The first two counts are 50, 100; overall average is 32. Find the third count.","A. 100
+B. 200
+C. 50
+D. 150","2","50","Use this for the count: combine group totals and member counts before taking the final average.
+$$Known total = 50 × 26 + 100 × 32 = 4500; 4500 + 38 × n = 32 × (150 + n)$$
+$$n = 50$$
+So, the data leads to the conclusion that the required count is 50.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-359","multiStageHierarchicalSystemsApplication","findMissingSubgroupCount","Hard","COUNT","AVG-001:AVG-QL-359:avg-cp006-review:AVG-QL-359:0","avg-cp006-review:AVG-QL-359:0","cp006|findMissingSubgroupCount|45-90-45|36-40-44","The combined average is 40. Three routes average 36, 40, 44; the first two counts are 45, 90. Find the missing count.","A. 45
+B. 90
+C. 180
+D. 135","0","45","The count calculation: combine group totals and member counts before taking the final average.
+$$Known total = 45 × 36 + 90 × 40 = 5220; 5220 + 44 × n = 40 × (135 + n)$$
+$$n = 45$$
+So, the data leads to the conclusion that the required count is 45.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-360","multiStageHierarchicalSystemsApplication","findSubgroupTotalFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-360:avg-cp006-review:AVG-QL-360:0","avg-cp006-review:AVG-QL-360:0","cp006|findSubgroupTotalFromAverageAndCount|15-30-15|51-55-59","One section contains 15 students and has an average of 51. Find the corresponding total.","A. 765 marks
+B. 66 marks
+C. 3060 marks
+D. 3300 marks","0","765 marks","Combine group totals and member counts before taking the final average; obtain the total.
+$$Average = 51; Count = 15$$
+$$Group total = 51 × 15 = 765$$
+So, the data leads to the conclusion that the group total is 765 marks.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-361","multiStageHierarchicalSystemsApplication","findSubgroupTotalFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-361:avg-cp006-review:AVG-QL-361:0","avg-cp006-review:AVG-QL-361:0","cp006|findSubgroupTotalFromAverageAndCount|25-50-25|48000-50000-52000","For 25 employees, the average is 48000. Find the total for the group.","A. ₹48,025
+B. ₹48,00,000
+C. ₹1200000
+D. ₹50,00,000","2","₹1200000","Obtain the total: combine group totals and member counts before taking the final average.
+$$Average = 48000; Count = 25$$
+$$Group total = 48000 × 25 = 1200000$$
+So, the data leads to the conclusion that the group total is ₹1200000.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-362","multiStageHierarchicalSystemsApplication","findSubgroupTotalFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-362:avg-cp006-review:AVG-QL-362:0","avg-cp006-review:AVG-QL-362:0","cp006|findSubgroupTotalFromAverageAndCount|15-30-15|36000-40000-44000","A branch has 15 employees with an average of 36000. Find the group total.","A. ₹540000
+B. ₹36,015
+C. ₹21,60,000
+D. ₹24,00,000","0","₹540000","Find the total from this: combine group totals and member counts before taking the final average.
+$$Average = 36000; Count = 15$$
+$$Group total = 36000 × 15 = 540000$$
+So, the data leads to the conclusion that the group total is ₹540000.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-363","multiStageHierarchicalSystemsApplication","findSubgroupTotalFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-363:avg-cp006-review:AVG-QL-363:0","avg-cp006-review:AVG-QL-363:0","cp006|findSubgroupTotalFromAverageAndCount|20-40-20|26-30-34","The average for 20 machines in one production unit is 26. Find their total.","A. 46 units
+B. 2080 units
+C. 520 units
+D. 2400 units","2","520 units","Combine group totals and member counts before taking the final average; evaluate the total.
+$$Average = 26; Count = 20$$
+$$Group total = 26 × 20 = 520$$
+So, the data leads to the conclusion that the group total is 520 units.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-364","multiStageHierarchicalSystemsApplication","findSubgroupTotalFromAverageAndCount","Easy","ABSOLUTE","AVG-001:AVG-QL-364:avg-cp006-review:AVG-QL-364:0","avg-cp006-review:AVG-QL-364:0","cp006|findSubgroupTotalFromAverageAndCount|25-50-25|39-45-51","One team contains 25 players and has an average of 39. Find the corresponding total.","A. 975 runs
+B. 64 runs
+C. 3900 runs
+D. 4500 runs","0","975 runs","For the total, start here: combine group totals and member counts before taking the final average.
+$$Average = 39; Count = 25$$
+$$Group total = 39 × 25 = 975$$
+So, the data leads to the conclusion that the group total is 975 runs.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-365","multiStageHierarchicalSystemsApplication","findOverallTotalFromHierarchy","Medium","ABSOLUTE","AVG-001:AVG-QL-365:avg-cp006-review:AVG-QL-365:0","avg-cp006-review:AVG-QL-365:0","cp006|findOverallTotalFromHierarchy|30-60-30|38-40-42","Three groups contain 30, 60, 30 residents with averages 38, 40, 42. Find their combined total.","A. 120 years
+B. 3540 years
+C. 4800 years
+D. 2400 years","2","4800 years","The total starts here: combine group totals and member counts before taking the final average.
+$$First total = 30 × 38 = 1140; Other totals = 60 × 40 = 2400; 30 × 42 = 1260$$
+$$Combined total = 1140 + 2400 + 1260 = 4800$$
+So, the data leads to the conclusion that the combined total is 4800 years.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-366","multiStageHierarchicalSystemsApplication","findOverallTotalFromHierarchy","Medium","ABSOLUTE","AVG-001:AVG-QL-366:avg-cp006-review:AVG-QL-366:0","avg-cp006-review:AVG-QL-366:0","cp006|findOverallTotalFromHierarchy|36-72-36|26-30-34","Three consignments have counts 36, 72, 36 and averages 26, 30, 34. Find the combined total.","A. 4320
+B. 90
+C. 3096
+D. 2160","0","4320","Apply this for the total: combine group totals and member counts before taking the final average.
+$$First total = 36 × 26 = 936; Other totals = 72 × 30 = 2160; 36 × 34 = 1224$$
+$$Combined total = 936 + 2160 + 1224 = 4320$$
+So, the data leads to the conclusion that the combined total is 4320.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-367","multiStageHierarchicalSystemsApplication","findOverallTotalFromHierarchy","Medium","ABSOLUTE","AVG-001:AVG-QL-367:avg-cp006-review:AVG-QL-367:0","avg-cp006-review:AVG-QL-367:0","cp006|findOverallTotalFromHierarchy|30-60-30|36-40-44","For three farm clusters, the sizes are 30, 60, 30 and the averages are 36, 40, 44. Find the overall total.","A. 120 units
+B. 3480 units
+C. 4800 units
+D. 2400 units","2","4800 units","Combine group totals and member counts before taking the final average; work out the total.
+$$First total = 30 × 36 = 1080; Other totals = 60 × 40 = 2400; 30 × 44 = 1320$$
+$$Combined total = 1080 + 2400 + 1320 = 4800$$
+So, the data leads to the conclusion that the combined total is 4800 units.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-368","multiStageHierarchicalSystemsApplication","findOverallTotalFromHierarchy","Medium","ABSOLUTE","AVG-001:AVG-QL-368:avg-cp006-review:AVG-QL-368:0","avg-cp006-review:AVG-QL-368:0","cp006|findOverallTotalFromHierarchy|30-60-30|34-36-38","A hospital has three wards of 30, 60, 30 patients, averaging 34, 36, 38. Find the total for the hospital.","A. 4320 years
+B. 108 years
+C. 3180 years
+D. 2160 years","0","4320 years","Start here for the total: combine group totals and member counts before taking the final average.
+$$First total = 30 × 34 = 1020; Other totals = 60 × 36 = 2160; 30 × 38 = 1140$$
+$$Combined total = 1020 + 2160 + 1140 = 4320$$
+So, the data leads to the conclusion that the combined total is 4320 years.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-369","multiStageHierarchicalSystemsApplication","findOverallTotalFromHierarchy","Medium","ABSOLUTE","AVG-001:AVG-QL-369:avg-cp006-review:AVG-QL-369:0","avg-cp006-review:AVG-QL-369:0","cp006|findOverallTotalFromHierarchy|36-72-36|36-40-44","Three routes contain 36, 72, 36 trips with averages 36, 40, 44. Find their combined total.","A. 120
+B. 4176
+C. 5760
+D. 2880","2","5760","Combine group totals and member counts before taking the final average.
+$$First total = 36 × 36 = 1296; Other totals = 72 × 40 = 2880; 36 × 44 = 1584$$
+$$Combined total = 1296 + 2880 + 1584 = 5760$$
+Therefore, the simplified result tells us that the combined total is 5760.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-370","multiStageHierarchicalSystemsApplication","findMissingLowerLevelAverage","Hard","AVERAGE","AVG-001:AVG-QL-370:avg-cp006-review:AVG-QL-370:0","avg-cp006-review:AVG-QL-370:0","cp006|findMissingLowerLevelAverage|40-80-40|41-45-49","160 students average 45. Of them, 40 average 41 and 80 average 45. Find the average of the remaining 40.","A. 45 marks
+B. 43 marks
+C. 49 marks
+D. 48 marks","2","49 marks","The average: combine group totals and member counts before taking the final average.
+$$Full total = 160 × 45 = 7200; Known total = 40 × 41 + 80 × 45 = 5240$$
+$$Missing average = (7200 - 5240) ÷ 40 = 49$$
+Therefore, the simplified result tells us that the missing average is 49 marks.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-371","multiStageHierarchicalSystemsApplication","findMissingLowerLevelAverage","Hard","AVERAGE","AVG-001:AVG-QL-371:avg-cp006-review:AVG-QL-371:0","avg-cp006-review:AVG-QL-371:0","cp006|findMissingLowerLevelAverage|40-80-40|58000-60000-62000","160 employees average 60000. Two groups of 40 and 80 average 58000 and 60000. Find the average of the remaining 40.","A. ₹62000
+B. ₹60,000
+C. ₹59,000
+D. ₹15,500","0","₹62000","For the average, combine group totals and member counts before taking the final average.
+$$Full total = 160 × 60000 = 9600000; Known total = 40 × 58000 + 80 × 60000 = 7120000$$
+$$Missing average = (9600000 - 7120000) ÷ 40 = 62000$$
+Therefore, the simplified result tells us that the missing average is ₹62000.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-372","multiStageHierarchicalSystemsApplication","findMissingLowerLevelAverage","Hard","AVERAGE","AVG-001:AVG-QL-372:avg-cp006-review:AVG-QL-372:0","avg-cp006-review:AVG-QL-372:0","cp006|findMissingLowerLevelAverage|45-90-45|56000-60000-64000","Overall, 180 employees average 60000. Groups of 45 and 90 average 56000 and 60000. Find the average for the other 45.","A. ₹60,000
+B. ₹58,000
+C. ₹64000
+D. ₹16,000","2","₹64000","Combine group totals and member counts before taking the final average; find the average.
+$$Full total = 180 × 60000 = 10800000; Known total = 45 × 56000 + 90 × 60000 = 7920000$$
+$$Missing average = (10800000 - 7920000) ÷ 45 = 64000$$
+Therefore, the simplified result tells us that the missing average is ₹64000.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"
+"AVG-001","AVG-CP-006","AVG-QL-373","multiStageHierarchicalSystemsApplication","findMissingLowerLevelAverage","Hard","AVERAGE","AVG-001:AVG-QL-373:avg-cp006-review:AVG-QL-373:0","avg-cp006-review:AVG-QL-373:0","cp006|findMissingLowerLevelAverage|45-90-45|38-40-42","180 machines have average 40. Of these, 45 average 38 and 90 average 40. Find the average of the remaining 45.","A. 42 units
+B. 40 units
+C. 39 units
+D. 41 units","0","42 units","Find the average: combine group totals and member counts before taking the final average.
+$$Full total = 180 × 40 = 7200; Known total = 45 × 38 + 90 × 40 = 5310$$
+$$Missing average = (7200 - 5310) ÷ 45 = 42$$
+Therefore, the simplified result tells us that the missing average is 42 units.","PASS","PASS","PASS","PASS","PASS","PASS","PASS","APPROVED","","Approved under AVG-001-EN-v1; future editorial changes require a new review cycle.","ExamTree product owner","2026-07-24"

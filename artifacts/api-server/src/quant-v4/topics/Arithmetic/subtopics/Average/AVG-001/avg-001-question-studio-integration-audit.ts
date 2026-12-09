@@ -2,6 +2,7 @@ import { strict as assert } from "node:assert";
 import { AVG_001_ENGLISH_RELEASE_V2 } from "./foundation/editorial-v2-release";
 import { getAvg001QuestionEntries } from "./foundation/library";
 import { AVG_001_LOCALIZED_RELEASE } from "./foundation/localized-release";
+import { AVG_001_CP006_V2_RELEASE } from "./foundation/cp006-v2-runtime";
 import type { Avg001Difficulty } from "./foundation/types";
 import {
   AVG_001_QUESTION_STUDIO_CP_IDS,
@@ -14,7 +15,9 @@ const difficultyOrder: Avg001Difficulty[] = ["Easy", "Medium", "Hard"];
 let cases = 0;
 let unavailableChecks = 0;
 
-function expectedReleaseId(language: "en" | "hi" | "pa") {
+function expectedReleaseId(language: "en" | "hi" | "pa", cpId?: string) {
+  // CP-006 is served by its own native en/hi/pa v2 release.
+  if (cpId === "AVG-CP-006") return AVG_001_CP006_V2_RELEASE;
   if (language === "en") return AVG_001_ENGLISH_RELEASE_V2.releaseId;
   return AVG_001_LOCALIZED_RELEASE.releases[language].releaseId;
 }
@@ -38,7 +41,7 @@ for (const language of AVG_001_QUESTION_STUDIO_LANGUAGES) {
       assert.equal(first.language, language);
       assert.equal(first.maturity, "FROZEN");
       assert.equal(first.publiclyPublishable, true);
-      assert.equal(first.traceability.releaseId, expectedReleaseId(language));
+      assert.equal(first.traceability.releaseId, expectedReleaseId(language, cpId));
       assert.equal(first.traceability.editorialStatus, "APPROVED");
       assert.equal(first.traceability.approvedLanguage, language);
       assert.equal(first.traceability.questionStudioRelease, true);
@@ -61,7 +64,7 @@ for (const language of AVG_001_QUESTION_STUDIO_LANGUAGES) {
         assert.match(first.stem, /[\u0900-\u097F]/);
       } else if (language === "pa") {
         assert.match(first.stem, /[\u0A00-\u0A7F]/);
-      } else {
+      } else if (cpId !== "AVG-CP-006") {
         assert.equal(first.traceability.avg001EditorialV2Complete !== undefined, true);
       }
     }
@@ -90,7 +93,7 @@ for (const language of AVG_001_QUESTION_STUDIO_LANGUAGES) {
   assert.equal(explicit.language, language);
   assert.equal(explicit.maturity, "FROZEN");
   assert.equal(explicit.publiclyPublishable, true);
-  assert.equal(explicit.traceability.releaseId, expectedReleaseId(language));
+  assert.equal(explicit.traceability.releaseId, expectedReleaseId(language, "AVG-CP-006"));
 }
 
 assert.throws(
