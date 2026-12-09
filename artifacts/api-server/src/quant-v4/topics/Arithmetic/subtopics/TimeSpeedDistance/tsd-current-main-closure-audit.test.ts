@@ -38,6 +38,7 @@ import {
   previewTsdCp012StudioCandidate,
 } from "./TSD-002/cp012/question-studio-candidate";
 import { TSD_CANONICAL_LIFECYCLE } from "./canonical-lifecycle";
+import { tsd001BasicQlIds } from "./TSD-001/question-studio-adapter-cp003-cp004";
 
 const LANGUAGES = ["en", "hi", "pa"] as const;
 
@@ -141,7 +142,7 @@ for (const entry of TSD_CANONICAL_LIFECYCLE) {
 
 const package1 = tsd001EnginePackage();
 const package2 = tsd002EnginePackage();
-assert.deepEqual(package1.cpIds, ["TSD-CP-003", "TSD-CP-004", "TSD-CP-005", "TSD-CP-006"]);
+assert.deepEqual(package1.cpIds, ["TSD-CP-001", "TSD-CP-002", "TSD-CP-003", "TSD-CP-004", "TSD-CP-005", "TSD-CP-006"]);
 assert.deepEqual(package2.cpIds, ["TSD-CP-007", "TSD-CP-008", "TSD-CP-009", "TSD-CP-010", "TSD-CP-011", "TSD-CP-012"]);
 for (const pkg of [package1, package2]) {
   assert.equal(pkg.lifecycleStage, "REVIEW_ONLY");
@@ -194,6 +195,34 @@ for (const [cpId, qlIds] of Object.entries(CP_QL_IDS).filter(([cp]) => {
   }
 }
 assert.equal(registeredStudioCases, 315, "Expected 105 registered TSD QLs across three languages");
+
+// CP-001/CP-002 are English-only until Hindi and Punjabi text is authored.
+let englishOnlyCases = 0;
+for (const cpId of ["TSD-CP-001", "TSD-CP-002"] as const) {
+  const qlIds = tsd001BasicQlIds(cpId);
+  assert.equal(qlIds.length, cpId === "TSD-CP-001" ? 21 : 8, `${cpId}: English-only QL count`);
+  for (const qlId of qlIds) {
+    const result = await quantV4QuestionStudioAdapter.generate({
+      engineId: "quant-v4", packageId: "TSD-001", canonicalProblemId: cpId, questionLanguageId: qlId,
+      language: "en", seed: `tsd-current-main-closure:${cpId}:${qlId}:en`, count: 1,
+    });
+    assert.ok(result, `${cpId}/${qlId}: generator declined`);
+    JSON.stringify(result);
+    assertReviewQuestion(result.questions[0] as Record<string, unknown>, "TSD-001", cpId, qlId, "en");
+    for (const language of ["hi", "pa"] as const) {
+      await assert.rejects(
+        () => quantV4QuestionStudioAdapter.generate({
+          engineId: "quant-v4", packageId: "TSD-001", canonicalProblemId: cpId, questionLanguageId: qlId,
+          language, seed: "x", count: 1,
+        }),
+        /English-only/u,
+        `${cpId}/${qlId}/${language}: must refuse until Hindi/Punjabi is authored`,
+      );
+    }
+    englishOnlyCases += 1;
+  }
+}
+assert.equal(englishOnlyCases, 29, "Expected 29 English-only CP-001/CP-002 QLs");
 
 for (const pkg of [
   TSD_CP010_STUDIO_CANDIDATE_PACKAGE,
