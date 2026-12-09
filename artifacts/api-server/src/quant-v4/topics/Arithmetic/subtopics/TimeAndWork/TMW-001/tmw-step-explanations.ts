@@ -1,7 +1,7 @@
 /**
  * Step-by-step explanations for TMW-CP-001 (basic rate × time = work) and
- * TMW-CP-002 (combined work, LCM total-units method) in English, Hindi and
- * Punjabi, built from each question's own numbers.
+ * TMW-CP-002 (combined work, LCM total-units method) and TMW-CP-003
+ * (efficiency) in English, Hindi and Punjabi, built from each question's own numbers.
  *
  * Same policy as the TSD step explanations: every builder re-derives the
  * answer from the frozen parameters and returns null if it disagrees with the
@@ -708,7 +708,389 @@ function pairwise(p: Record<string, unknown>, { t, dur, u1 }: Ctx, target: numbe
   return { answer: dur(T), lines };
 }
 
-const ALL_BUILDERS: Record<string, Builder> = { ...BUILDERS, ...CP002_BUILDERS };
+/* ------------------------------------------------------------------------ */
+/* TMW-CP-003: efficiency. Same work → time is inversely proportional to     */
+/* efficiency; same time → work is proportional to efficiency.               */
+/* ------------------------------------------------------------------------ */
+
+/** a/b as a reduced whole-number ratio "p:q" */
+function R(a: Fr, b: Fr): string {
+  const r = div(a, b);
+  return `${r.n}:${r.d}`;
+}
+const pctOf = (x: Fr) => P(x); // x is a fraction of 1, shown as a percent
+const INV = {
+  en: "For the same work, time is inversely proportional to efficiency",
+  hi: "समान काम के लिए समय, कार्यक्षमता के उल्टे अनुपात में होता है",
+  pa: "ਇੱਕੋ ਕੰਮ ਲਈ ਸਮਾਂ, ਕਾਰਜਕੁਸ਼ਲਤਾ ਦੇ ਉਲਟ ਅਨੁਪਾਤ ਵਿੱਚ ਹੁੰਦਾ ਹੈ",
+};
+
+const CP003_BUILDERS: Record<string, Builder> = {
+  findEfficiencyRatioFromEqualWorkTimes: (p, { t }) => {
+    const tA = parse(p.timeA), tB = parse(p.timeB);
+    return {
+      answer: R(tB, tA),
+      lines: [
+        t(`${INV.en}, so A's efficiency : B's efficiency = B's time : A's time.`,
+          `${INV.hi}, इसलिए A की कार्यक्षमता : B की कार्यक्षमता = B का समय : A का समय।`,
+          `${INV.pa}, ਇਸ ਲਈ A ਦੀ ਕਾਰਜਕੁਸ਼ਲਤਾ : B ਦੀ ਕਾਰਜਕੁਸ਼ਲਤਾ = B ਦਾ ਸਮਾਂ : A ਦਾ ਸਮਾਂ।`),
+        t(`Efficiency ratio = ${F(tB)} : ${F(tA)} = ${R(tB, tA)}.`,
+          `कार्यक्षमता अनुपात = ${F(tB)} : ${F(tA)} = ${R(tB, tA)}।`,
+          `ਕਾਰਜਕੁਸ਼ਲਤਾ ਅਨੁਪਾਤ = ${F(tB)} : ${F(tA)} = ${R(tB, tA)}।`),
+      ],
+    };
+  },
+
+  findTimeRatioFromEfficiencyRatio: (p, { t }) => {
+    const eA = parse(p.efficiencyA), eB = parse(p.efficiencyB);
+    return {
+      answer: R(eB, eA),
+      lines: [
+        t(`${INV.en}: the more efficient worker needs less time.`,
+          `${INV.hi}: अधिक कुशल व्यक्ति को कम समय लगता है।`,
+          `${INV.pa}: ਵੱਧ ਕੁਸ਼ਲ ਵਿਅਕਤੀ ਨੂੰ ਘੱਟ ਸਮਾਂ ਲੱਗਦਾ ਹੈ।`),
+        t(`Efficiency ratio ${R(eA, eB)} → time ratio = ${R(eB, eA)} (turn the ratio around).`,
+          `कार्यक्षमता अनुपात ${R(eA, eB)} → समय अनुपात = ${R(eB, eA)} (अनुपात उलट दें)।`,
+          `ਕਾਰਜਕੁਸ਼ਲਤਾ ਅਨੁਪਾਤ ${R(eA, eB)} → ਸਮਾਂ ਅਨੁਪਾਤ = ${R(eB, eA)} (ਅਨੁਪਾਤ ਉਲਟਾ ਦਿਓ)।`),
+      ],
+    };
+  },
+
+  findEfficiencyPercentMoreFromCompletionTimes: (p, { t }) => {
+    const tA = parse(p.timeA), tB = parse(p.timeB), r = div(tB, tA), more = sub(r, ONE);
+    if (more.n <= 0) return null;
+    return {
+      answer: pctOf(more),
+      lines: [
+        t(`${INV.en}: A : B = ${F(tB)} : ${F(tA)} = ${R(tB, tA)}.`,
+          `${INV.hi}: A : B = ${F(tB)} : ${F(tA)} = ${R(tB, tA)}।`,
+          `${INV.pa}: A : B = ${F(tB)} : ${F(tA)} = ${R(tB, tA)}।`),
+        t(`A does ${r.n - r.d} more for every ${r.d} that B does, so A is ${r.n - r.d}/${r.d} × 100 = ${pctOf(more)} more efficient.`,
+          `B के हर ${r.d} पर A ${r.n - r.d} अधिक करता है, इसलिए A ${r.n - r.d}/${r.d} × 100 = ${pctOf(more)} अधिक कुशल है।`,
+          `B ਦੇ ਹਰ ${r.d} ਉੱਤੇ A ${r.n - r.d} ਵੱਧ ਕਰਦਾ ਹੈ, ਇਸ ਲਈ A ${r.n - r.d}/${r.d} × 100 = ${pctOf(more)} ਵੱਧ ਕੁਸ਼ਲ ਹੈ।`),
+      ],
+    };
+  },
+
+  findEfficiencyPercentLessFromCompletionTimes: (p, { t }) => {
+    const tA = parse(p.timeA), tB = parse(p.timeB), r = div(tB, tA), less = sub(ONE, r);
+    if (less.n <= 0) return null;
+    return {
+      answer: pctOf(less),
+      lines: [
+        t(`${INV.en}: A : B = ${F(tB)} : ${F(tA)} = ${R(tB, tA)}.`,
+          `${INV.hi}: A : B = ${F(tB)} : ${F(tA)} = ${R(tB, tA)}।`,
+          `${INV.pa}: A : B = ${F(tB)} : ${F(tA)} = ${R(tB, tA)}।`),
+        t(`A does ${r.d - r.n} less for every ${r.d} that B does, so A is ${r.d - r.n}/${r.d} × 100 = ${pctOf(less)} less efficient (compare with B, the base).`,
+          `B के हर ${r.d} पर A ${r.d - r.n} कम करता है, इसलिए A ${r.d - r.n}/${r.d} × 100 = ${pctOf(less)} कम कुशल है (तुलना B से, जो आधार है)।`,
+          `B ਦੇ ਹਰ ${r.d} ਉੱਤੇ A ${r.d - r.n} ਘੱਟ ਕਰਦਾ ਹੈ, ਇਸ ਲਈ A ${r.d - r.n}/${r.d} × 100 = ${pctOf(less)} ਘੱਟ ਕੁਸ਼ਲ ਹੈ (ਤੁਲਨਾ B ਨਾਲ, ਜੋ ਆਧਾਰ ਹੈ)।`),
+      ],
+    };
+  },
+
+  findFasterTimeFromSlowerTimeAndPercentMoreEfficient: (p, { t, dur }) => {
+    const pc = parse(p.percentAOverB), tB = parse(p.timeB), k = add(ONE, div(pc, HUNDRED)), tA = div(tB, k);
+    return {
+      answer: dur(tA),
+      lines: [
+        t(`A is ${F(pc)}% more efficient, so A : B = (100 + ${F(pc)}) : 100 = ${R(k, ONE)}.`,
+          `A ${F(pc)}% अधिक कुशल है, इसलिए A : B = (100 + ${F(pc)}) : 100 = ${R(k, ONE)}।`,
+          `A ${F(pc)}% ਵੱਧ ਕੁਸ਼ਲ ਹੈ, ਇਸ ਲਈ A : B = (100 + ${F(pc)}) : 100 = ${R(k, ONE)}।`),
+        t(`${INV.en}: A's time : B's time = ${R(ONE, k)}, so A's time = ${F(tB)} × ${Fi(div(ONE, k))} = ${dur(tA)}.`,
+          `${INV.hi}: A का समय : B का समय = ${R(ONE, k)}, इसलिए A का समय = ${F(tB)} × ${Fi(div(ONE, k))} = ${dur(tA)}।`,
+          `${INV.pa}: A ਦਾ ਸਮਾਂ : B ਦਾ ਸਮਾਂ = ${R(ONE, k)}, ਇਸ ਲਈ A ਦਾ ਸਮਾਂ = ${F(tB)} × ${Fi(div(ONE, k))} = ${dur(tA)}।`),
+      ],
+    };
+  },
+
+  findSlowerTimeFromFasterTimeAndPercentMoreEfficient: (p, { t, dur }) => {
+    const pc = parse(p.percentAOverB), tA = parse(p.timeA), k = add(ONE, div(pc, HUNDRED)), tB = mul(tA, k);
+    return {
+      answer: dur(tB),
+      lines: [
+        t(`A is ${F(pc)}% more efficient, so A : B = (100 + ${F(pc)}) : 100 = ${R(k, ONE)}.`,
+          `A ${F(pc)}% अधिक कुशल है, इसलिए A : B = (100 + ${F(pc)}) : 100 = ${R(k, ONE)}।`,
+          `A ${F(pc)}% ਵੱਧ ਕੁਸ਼ਲ ਹੈ, ਇਸ ਲਈ A : B = (100 + ${F(pc)}) : 100 = ${R(k, ONE)}।`),
+        t(`${INV.en}: B's time : A's time = ${R(k, ONE)}, so B's time = ${F(tA)} × ${Fi(k)} = ${dur(tB)}.`,
+          `${INV.hi}: B का समय : A का समय = ${R(k, ONE)}, इसलिए B का समय = ${F(tA)} × ${Fi(k)} = ${dur(tB)}।`,
+          `${INV.pa}: B ਦਾ ਸਮਾਂ : A ਦਾ ਸਮਾਂ = ${R(k, ONE)}, ਇਸ ਲਈ B ਦਾ ਸਮਾਂ = ${F(tA)} × ${Fi(k)} = ${dur(tB)}।`),
+      ],
+    };
+  },
+
+  findTimePercentLessFromEfficiencyPercentMore: (p, { t }) => {
+    const pc = parse(p.percentAOverB), base = add(HUNDRED, pc), less = div(pc, base);
+    return {
+      answer: pctOf(less),
+      lines: [
+        t(`Efficiency A : B = ${F(base)} : 100, so time A : B = 100 : ${F(base)}.`,
+          `कार्यक्षमता A : B = ${F(base)} : 100, इसलिए समय A : B = 100 : ${F(base)}।`,
+          `ਕਾਰਜਕੁਸ਼ਲਤਾ A : B = ${F(base)} : 100, ਇਸ ਲਈ ਸਮਾਂ A : B = 100 : ${F(base)}।`),
+        t(`A saves ${F(pc)} out of B's ${F(base)}: ${F(pc)} ÷ ${F(base)} × 100 = ${pctOf(less)} less time.`,
+          `B के ${F(base)} में से A ${F(pc)} बचाता है: ${F(pc)} ÷ ${F(base)} × 100 = ${pctOf(less)} कम समय।`,
+          `B ਦੇ ${F(base)} ਵਿੱਚੋਂ A ${F(pc)} ਬਚਾਉਂਦਾ ਹੈ: ${F(pc)} ÷ ${F(base)} × 100 = ${pctOf(less)} ਘੱਟ ਸਮਾਂ।`),
+      ],
+    };
+  },
+
+  findTimePercentMoreFromEfficiencyPercentLess: (p, { t }) => {
+    const pc = parse(p.percentAOverB), base = sub(HUNDRED, pc);
+    if (base.n <= 0) return null;
+    const more = div(pc, base);
+    return {
+      answer: pctOf(more),
+      lines: [
+        t(`Efficiency A : B = ${F(base)} : 100, so time A : B = 100 : ${F(base)}.`,
+          `कार्यक्षमता A : B = ${F(base)} : 100, इसलिए समय A : B = 100 : ${F(base)}।`,
+          `ਕਾਰਜਕੁਸ਼ਲਤਾ A : B = ${F(base)} : 100, ਇਸ ਲਈ ਸਮਾਂ A : B = 100 : ${F(base)}।`),
+        t(`A takes ${F(pc)} more on B's base of ${F(base)}: ${F(pc)} ÷ ${F(base)} × 100 = ${pctOf(more)} more time.`,
+          `B के आधार ${F(base)} पर A को ${F(pc)} अधिक लगता है: ${F(pc)} ÷ ${F(base)} × 100 = ${pctOf(more)} अधिक समय।`,
+          `B ਦੇ ਆਧਾਰ ${F(base)} ਉੱਤੇ A ਨੂੰ ${F(pc)} ਵੱਧ ਲੱਗਦਾ ਹੈ: ${F(pc)} ÷ ${F(base)} × 100 = ${pctOf(more)} ਵੱਧ ਸਮਾਂ।`),
+      ],
+    };
+  },
+
+  findWorkRatioAtEqualTimeFromEfficiencyRatio: (p, { t }) => {
+    const eA = parse(p.efficiencyA), eB = parse(p.efficiencyB);
+    return {
+      answer: R(eA, eB),
+      lines: [
+        t(`In the same time, work done is proportional to efficiency.`,
+          `समान समय में किया गया काम कार्यक्षमता के अनुपात में होता है।`,
+          `ਇੱਕੋ ਸਮੇਂ ਵਿੱਚ ਕੀਤਾ ਕੰਮ ਕਾਰਜਕੁਸ਼ਲਤਾ ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਹੁੰਦਾ ਹੈ।`),
+        t(`Work ratio = efficiency ratio = ${F(eA)} : ${F(eB)} = ${R(eA, eB)}.`,
+          `काम का अनुपात = कार्यक्षमता अनुपात = ${F(eA)} : ${F(eB)} = ${R(eA, eB)}।`,
+          `ਕੰਮ ਦਾ ਅਨੁਪਾਤ = ਕਾਰਜਕੁਸ਼ਲਤਾ ਅਨੁਪਾਤ = ${F(eA)} : ${F(eB)} = ${R(eA, eB)}।`),
+      ],
+    };
+  },
+
+  findWorkRatioFromEfficiencyRatioAndUnequalTimes: (p, { t }) => {
+    const eA = parse(p.efficiencyA), eB = parse(p.efficiencyB), dA = parse(p.durationA), dB = parse(p.durationB);
+    const wA = mul(eA, dA), wB = mul(eB, dB);
+    return {
+      answer: R(wA, wB),
+      lines: [
+        t(`Work = efficiency × time.`, `काम = कार्यक्षमता × समय।`, `ਕੰਮ = ਕਾਰਜਕੁਸ਼ਲਤਾ × ਸਮਾਂ।`),
+        t(`A : B = (${F(eA)} × ${F(dA)}) : (${F(eB)} × ${F(dB)}) = ${F(wA)} : ${F(wB)} = ${R(wA, wB)}.`,
+          `A : B = (${F(eA)} × ${F(dA)}) : (${F(eB)} × ${F(dB)}) = ${F(wA)} : ${F(wB)} = ${R(wA, wB)}।`,
+          `A : B = (${F(eA)} × ${F(dA)}) : (${F(eB)} × ${F(dB)}) = ${F(wA)} : ${F(wB)} = ${R(wA, wB)}।`),
+      ],
+    };
+  },
+
+  findTimeRatioForUnequalWorkAndEfficiencyRatio: (p, { t }) => {
+    const eA = parse(p.efficiencyA), eB = parse(p.efficiencyB), wA = parse(p.workA), wB = parse(p.workB);
+    const tA = div(wA, eA), tB = div(wB, eB);
+    return {
+      answer: R(tA, tB),
+      lines: [
+        t(`Time = work ÷ efficiency.`, `समय = काम ÷ कार्यक्षमता।`, `ਸਮਾਂ = ਕੰਮ ÷ ਕਾਰਜਕੁਸ਼ਲਤਾ।`),
+        t(`A : B = (${F(wA)} ÷ ${F(eA)}) : (${F(wB)} ÷ ${F(eB)}) = (${F(wA)} × ${F(eB)}) : (${F(wB)} × ${F(eA)}) = ${R(tA, tB)}.`,
+          `A : B = (${F(wA)} ÷ ${F(eA)}) : (${F(wB)} ÷ ${F(eB)}) = (${F(wA)} × ${F(eB)}) : (${F(wB)} × ${F(eA)}) = ${R(tA, tB)}।`,
+          `A : B = (${F(wA)} ÷ ${F(eA)}) : (${F(wB)} ÷ ${F(eB)}) = (${F(wA)} × ${F(eB)}) : (${F(wB)} × ${F(eA)}) = ${R(tA, tB)}।`),
+      ],
+    };
+  },
+
+  findEfficiencyRatioFromUnequalWorkAndTimes: (p, { t }) => {
+    const wA = parse(p.workA), wB = parse(p.workB), tA = parse(p.timeA), tB = parse(p.timeB);
+    const eA = div(wA, tA), eB = div(wB, tB);
+    return {
+      answer: R(eA, eB),
+      lines: [
+        t(`Efficiency = work ÷ time.`, `कार्यक्षमता = काम ÷ समय।`, `ਕਾਰਜਕੁਸ਼ਲਤਾ = ਕੰਮ ÷ ਸਮਾਂ।`),
+        t(`A : B = (${F(wA)} ÷ ${F(tA)}) : (${F(wB)} ÷ ${F(tB)}) = (${F(wA)} × ${F(tB)}) : (${F(wB)} × ${F(tA)}) = ${R(eA, eB)}.`,
+          `A : B = (${F(wA)} ÷ ${F(tA)}) : (${F(wB)} ÷ ${F(tB)}) = (${F(wA)} × ${F(tB)}) : (${F(wB)} × ${F(tA)}) = ${R(eA, eB)}।`,
+          `A : B = (${F(wA)} ÷ ${F(tA)}) : (${F(wB)} ÷ ${F(tB)}) = (${F(wA)} × ${F(tB)}) : (${F(wB)} × ${F(tA)}) = ${R(eA, eB)}।`),
+      ],
+    };
+  },
+
+  findOutputFromEfficiencyRatioAndReferenceOutput: (p, { t }) => {
+    const eA = parse(p.efficiencyA), eB = parse(p.efficiencyB), qB = parse(p.outputB), qA = div(mul(qB, eA), eB);
+    return {
+      answer: F(qA),
+      lines: [
+        t(`In equal time, output is proportional to efficiency: A : B = ${R(eA, eB)}.`,
+          `समान समय में उत्पादन कार्यक्षमता के अनुपात में होता है: A : B = ${R(eA, eB)}।`,
+          `ਇੱਕੋ ਸਮੇਂ ਵਿੱਚ ਉਤਪਾਦਨ ਕਾਰਜਕੁਸ਼ਲਤਾ ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਹੁੰਦਾ ਹੈ: A : B = ${R(eA, eB)}।`),
+        t(`A's output = ${F(qB)} × ${Fi(div(eA, eB))} = ${F(qA)}.`,
+          `A का उत्पादन = ${F(qB)} × ${Fi(div(eA, eB))} = ${F(qA)}।`,
+          `A ਦਾ ਉਤਪਾਦਨ = ${F(qB)} × ${Fi(div(eA, eB))} = ${F(qA)}।`),
+      ],
+    };
+  },
+
+  findReferenceOutputFromEfficiencyRatioAndOtherOutput: (p, { t }) => {
+    const eA = parse(p.efficiencyA), eB = parse(p.efficiencyB), qA = parse(p.outputA), qB = div(mul(qA, eB), eA);
+    return {
+      answer: F(qB),
+      lines: [
+        t(`In equal time, output is proportional to efficiency: A : B = ${R(eA, eB)}.`,
+          `समान समय में उत्पादन कार्यक्षमता के अनुपात में होता है: A : B = ${R(eA, eB)}।`,
+          `ਇੱਕੋ ਸਮੇਂ ਵਿੱਚ ਉਤਪਾਦਨ ਕਾਰਜਕੁਸ਼ਲਤਾ ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਹੁੰਦਾ ਹੈ: A : B = ${R(eA, eB)}।`),
+        t(`B's output = ${F(qA)} × ${Fi(div(eB, eA))} = ${F(qB)}.`,
+          `B का उत्पादन = ${F(qA)} × ${Fi(div(eB, eA))} = ${F(qB)}।`,
+          `B ਦਾ ਉਤਪਾਦਨ = ${F(qA)} × ${Fi(div(eB, eA))} = ${F(qB)}।`),
+      ],
+    };
+  },
+
+  findIndividualTimeFromEfficiencyRatioAndCombinedTime: (p, { t, dur, u1 }) => {
+    const eA = parse(p.efficiencyA), eB = parse(p.efficiencyB), T = parse(p.combinedTime);
+    const target = Number(p.targetAgentIndex);
+    const r = div(eA, eB), a = fr(r.n), b = fr(r.d);
+    const total = mul(add(a, b), T), mine = target === 0 ? a : b, res = div(total, mine), who = target === 0 ? "A" : "B";
+    return {
+      answer: dur(res),
+      lines: [
+        t(`Take A's work as ${F(a)} units and B's as ${F(b)} units per ${u1} (the efficiency ratio).`,
+          `कार्यक्षमता अनुपात से A का प्रति ${u1} काम ${F(a)} इकाई और B का ${F(b)} इकाई मानें।`,
+          `ਕਾਰਜਕੁਸ਼ਲਤਾ ਅਨੁਪਾਤ ਤੋਂ A ਦਾ ਪ੍ਰਤੀ ${u1} ਕੰਮ ${F(a)} ਇਕਾਈਆਂ ਅਤੇ B ਦਾ ${F(b)} ਇਕਾਈਆਂ ਮੰਨੋ।`),
+        t(`Together they do ${F(a)} + ${F(b)} = ${F(add(a, b))} units per ${u1} for ${dur(T)}, so total work = ${F(add(a, b))} × ${F(T)} = ${F(total)} units.`,
+          `मिलकर वे प्रति ${u1} ${F(a)} + ${F(b)} = ${F(add(a, b))} इकाई करते हैं, इसलिए कुल काम = ${F(add(a, b))} × ${F(T)} = ${F(total)} इकाई।`,
+          `ਮਿਲ ਕੇ ਉਹ ਪ੍ਰਤੀ ${u1} ${F(a)} + ${F(b)} = ${F(add(a, b))} ਇਕਾਈਆਂ ਕਰਦੇ ਹਨ, ਇਸ ਲਈ ਕੁੱਲ ਕੰਮ = ${F(add(a, b))} × ${F(T)} = ${F(total)} ਇਕਾਈਆਂ।`),
+        t(`${who} alone takes ${F(total)} ÷ ${F(mine)} = ${dur(res)}.`,
+          `${who} को अकेले ${F(total)} ÷ ${F(mine)} = ${dur(res)} लगेंगे।`,
+          `${who} ਨੂੰ ਇਕੱਲੇ ${F(total)} ÷ ${F(mine)} = ${dur(res)} ਲੱਗਣਗੇ।`),
+      ],
+    };
+  },
+
+  findIndividualTimeFromEfficiencyRatioAndTimeDifference: (p, c) => timesFromRatio(p, c, "difference"),
+  findIndividualTimeFromEfficiencyRatioAndTimeSum: (p, c) => timesFromRatio(p, c, "sum"),
+
+  findEfficiencyRatioFromOutputAndTimeComparison: (p, { t }) => {
+    const qA = parse(p.outputA), qB = parse(p.outputB), dA = parse(p.durationA), dB = parse(p.durationB);
+    const eA = div(qA, dA), eB = div(qB, dB);
+    return {
+      answer: R(eA, eB),
+      lines: [
+        t(`Efficiency = output ÷ time: A = ${F(qA)} ÷ ${F(dA)} = ${F(eA)}, B = ${F(qB)} ÷ ${F(dB)} = ${F(eB)}.`,
+          `कार्यक्षमता = उत्पादन ÷ समय: A = ${F(qA)} ÷ ${F(dA)} = ${F(eA)}, B = ${F(qB)} ÷ ${F(dB)} = ${F(eB)}।`,
+          `ਕਾਰਜਕੁਸ਼ਲਤਾ = ਉਤਪਾਦਨ ÷ ਸਮਾਂ: A = ${F(qA)} ÷ ${F(dA)} = ${F(eA)}, B = ${F(qB)} ÷ ${F(dB)} = ${F(eB)}।`),
+        t(`Efficiency ratio = ${F(eA)} : ${F(eB)} = ${R(eA, eB)}.`,
+          `कार्यक्षमता अनुपात = ${F(eA)} : ${F(eB)} = ${R(eA, eB)}।`,
+          `ਕਾਰਜਕੁਸ਼ਲਤਾ ਅਨੁਪਾਤ = ${F(eA)} : ${F(eB)} = ${R(eA, eB)}।`),
+      ],
+    };
+  },
+
+  findComparativeOutputFromDifferentEfficienciesAndDurations: (p, { t, durO, u1 }) => {
+    const eA = parse(p.efficiencyA), eB = parse(p.efficiencyB), dA = parse(p.durationA), dB = parse(p.durationB), qB = parse(p.outputB);
+    const perB = div(qB, dB), perA = div(mul(perB, eA), eB), qA = mul(perA, dA);
+    return {
+      answer: F(qA),
+      lines: [
+        t(`B's output per ${u1} = ${F(qB)} ÷ ${F(dB)} = ${F(perB)}.`,
+          `B का प्रति ${u1} उत्पादन = ${F(qB)} ÷ ${F(dB)} = ${F(perB)}।`,
+          `B ਦਾ ਪ੍ਰਤੀ ${u1} ਉਤਪਾਦਨ = ${F(qB)} ÷ ${F(dB)} = ${F(perB)}।`),
+        t(`A : B = ${R(eA, eB)}, so A's output per ${u1} = ${F(perB)} × ${Fi(div(eA, eB))} = ${F(perA)}.`,
+          `A : B = ${R(eA, eB)}, इसलिए A का प्रति ${u1} उत्पादन = ${F(perB)} × ${Fi(div(eA, eB))} = ${F(perA)}।`,
+          `A : B = ${R(eA, eB)}, ਇਸ ਲਈ A ਦਾ ਪ੍ਰਤੀ ${u1} ਉਤਪਾਦਨ = ${F(perB)} × ${Fi(div(eA, eB))} = ${F(perA)}।`),
+        t(`In ${durO(dA)} A produces ${F(perA)} × ${F(dA)} = ${F(qA)}.`,
+          `${durO(dA)} में A का उत्पादन = ${F(perA)} × ${F(dA)} = ${F(qA)}।`,
+          `${durO(dA)} ਵਿੱਚ A ਦਾ ਉਤਪਾਦਨ = ${F(perA)} × ${F(dA)} = ${F(qA)}।`),
+      ],
+    };
+  },
+
+  findComparativeDurationFromDifferentWorkAndEfficiencies: (p, { t, dur }) => {
+    const eA = parse(p.efficiencyA), eB = parse(p.efficiencyB), wA = parse(p.workA), wB = parse(p.workB), tB = parse(p.timeB);
+    const k = mul(div(wA, wB), div(eB, eA)), tA = mul(tB, k);
+    return {
+      answer: dur(tA),
+      lines: [
+        t(`Time is proportional to work and inversely proportional to efficiency.`,
+          `समय काम के अनुपात में और कार्यक्षमता के उल्टे अनुपात में होता है।`,
+          `ਸਮਾਂ ਕੰਮ ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਅਤੇ ਕਾਰਜਕੁਸ਼ਲਤਾ ਦੇ ਉਲਟ ਅਨੁਪਾਤ ਵਿੱਚ ਹੁੰਦਾ ਹੈ।`),
+        t(`A's time = ${F(tB)} × (${F(wA)}/${F(wB)}) × (${F(eB)}/${F(eA)}) = ${F(tB)} × ${Fi(k)} = ${dur(tA)}.`,
+          `A का समय = ${F(tB)} × (${F(wA)}/${F(wB)}) × (${F(eB)}/${F(eA)}) = ${F(tB)} × ${Fi(k)} = ${dur(tA)}।`,
+          `A ਦਾ ਸਮਾਂ = ${F(tB)} × (${F(wA)}/${F(wB)}) × (${F(eB)}/${F(eA)}) = ${F(tB)} × ${Fi(k)} = ${dur(tA)}।`),
+      ],
+    };
+  },
+
+  findSuccessiveEfficiencyRatioAcrossThreeAgents: (p, { t }) => {
+    const eA = parse(p.efficiencyA), eB = parse(p.efficiencyB), eC = parse(p.efficiencyC);
+    const ab = div(eA, eB), bc = div(eB, eC);
+    const L = lcmInt(ab.d, bc.n), a = ab.n * (L / ab.d), c = bc.d * (L / bc.n);
+    return {
+      answer: R(eA, eC),
+      lines: [
+        t(`A : B = ${ab.n}:${ab.d} and B : C = ${bc.n}:${bc.d}. Make B's share equal: LCM of ${ab.d} and ${bc.n} = ${L}.`,
+          `A : B = ${ab.n}:${ab.d} और B : C = ${bc.n}:${bc.d}। B का भाग बराबर करें: ${ab.d} और ${bc.n} का ल.स.प. = ${L}।`,
+          `A : B = ${ab.n}:${ab.d} ਅਤੇ B : C = ${bc.n}:${bc.d}। B ਦਾ ਹਿੱਸਾ ਬਰਾਬਰ ਕਰੋ: ${ab.d} ਅਤੇ ${bc.n} ਦਾ ਲ.ਸ.ਵ. = ${L}।`),
+        t(`A : B : C = ${a} : ${L} : ${c}, so A : C = ${a}:${c} = ${R(eA, eC)}.`,
+          `A : B : C = ${a} : ${L} : ${c}, इसलिए A : C = ${a}:${c} = ${R(eA, eC)}।`,
+          `A : B : C = ${a} : ${L} : ${c}, ਇਸ ਲਈ A : C = ${a}:${c} = ${R(eA, eC)}।`),
+      ],
+    };
+  },
+
+  findSuccessiveEfficiencyPercentComparison: (p, { t }) => {
+    const p1 = parse(p.percentAOverB), p2 = parse(p.percentBOverC);
+    const k1 = add(ONE, div(p1, HUNDRED)), k2 = add(ONE, div(p2, HUNDRED)), k = mul(k1, k2), more = sub(k, ONE);
+    return {
+      answer: pctOf(more),
+      lines: [
+        t(`Take C = 100. B is ${F(p2)}% more: B = ${F(mul(HUNDRED, k2))}. A is ${F(p1)}% more than B: A = ${F(mul(HUNDRED, k2))} × ${Fi(k1)} = ${F(mul(HUNDRED, k))}.`,
+          `C = 100 मानें। B, ${F(p2)}% अधिक: B = ${F(mul(HUNDRED, k2))}। A, B से ${F(p1)}% अधिक: A = ${F(mul(HUNDRED, k2))} × ${Fi(k1)} = ${F(mul(HUNDRED, k))}।`,
+          `C = 100 ਮੰਨੋ। B, ${F(p2)}% ਵੱਧ: B = ${F(mul(HUNDRED, k2))}। A, B ਤੋਂ ${F(p1)}% ਵੱਧ: A = ${F(mul(HUNDRED, k2))} × ${Fi(k1)} = ${F(mul(HUNDRED, k))}।`),
+        t(`A is ${F(mul(HUNDRED, k))} − 100 = ${pctOf(more)} more efficient than C (not ${F(add(p1, p2))}%: the percentages multiply, they don't add).`,
+          `A, C से ${F(mul(HUNDRED, k))} − 100 = ${pctOf(more)} अधिक कुशल है (${F(add(p1, p2))}% नहीं: प्रतिशत गुणा होते हैं, जुड़ते नहीं)।`,
+          `A, C ਤੋਂ ${F(mul(HUNDRED, k))} − 100 = ${pctOf(more)} ਵੱਧ ਕੁਸ਼ਲ ਹੈ (${F(add(p1, p2))}% ਨਹੀਂ: ਪ੍ਰਤੀਸ਼ਤ ਗੁਣਾ ਹੁੰਦੇ ਹਨ, ਜੁੜਦੇ ਨਹੀਂ)।`),
+      ],
+    };
+  },
+
+  findEfficiencyChangePercentFromCompletionTimeChange: (p, { t }) => {
+    const t0 = parse(p.originalTime), t1 = parse(p.changedTime), r = div(t0, t1), more = sub(r, ONE);
+    if (more.n <= 0) return null;
+    return {
+      answer: pctOf(more),
+      lines: [
+        t(`${INV.en}: new efficiency : old efficiency = ${F(t0)} : ${F(t1)} = ${R(t0, t1)}.`,
+          `${INV.hi}: नई कार्यक्षमता : पुरानी कार्यक्षमता = ${F(t0)} : ${F(t1)} = ${R(t0, t1)}।`,
+          `${INV.pa}: ਨਵੀਂ ਕਾਰਜਕੁਸ਼ਲਤਾ : ਪੁਰਾਣੀ ਕਾਰਜਕੁਸ਼ਲਤਾ = ${F(t0)} : ${F(t1)} = ${R(t0, t1)}।`),
+        t(`Increase = ${r.n - r.d}/${r.d} × 100 = ${pctOf(more)}.`,
+          `वृद्धि = ${r.n - r.d}/${r.d} × 100 = ${pctOf(more)}।`,
+          `ਵਾਧਾ = ${r.n - r.d}/${r.d} × 100 = ${pctOf(more)}।`),
+      ],
+    };
+  },
+};
+
+/** efficiency ratio + time difference (or sum) → one worker's time */
+function timesFromRatio(p: Record<string, unknown>, { t, dur }: Ctx, kind: "difference" | "sum"): TmwStepResult | null {
+  const eA = parse(p.efficiencyA), eB = parse(p.efficiencyB), target = Number(p.targetAgentIndex);
+  const r = div(eA, eB), tr = { a: r.d, b: r.n }; // times are the ratio turned round
+  const given = parse(kind === "sum" ? p.timeSum : p.timeDifference);
+  const parts = kind === "sum" ? tr.a + tr.b : Math.abs(tr.a - tr.b);
+  if (parts === 0) return null;
+  const k = div(given, fr(parts)), mine = target === 0 ? tr.a : tr.b, res = mul(k, fr(mine)), who = target === 0 ? "A" : "B";
+  return {
+    answer: dur(res),
+    lines: [
+      t(`${INV.en}: efficiency ${r.n}:${r.d} → time A : B = ${tr.a}:${tr.b}. Let the times be ${tr.a}k and ${tr.b}k.`,
+        `${INV.hi}: कार्यक्षमता ${r.n}:${r.d} → समय A : B = ${tr.a}:${tr.b}। समय ${tr.a}k और ${tr.b}k मानें।`,
+        `${INV.pa}: ਕਾਰਜਕੁਸ਼ਲਤਾ ${r.n}:${r.d} → ਸਮਾਂ A : B = ${tr.a}:${tr.b}। ਸਮੇਂ ${tr.a}k ਅਤੇ ${tr.b}k ਮੰਨੋ।`),
+      kind === "sum"
+        ? t(`${tr.a}k + ${tr.b}k = ${F(given)}, so ${parts}k = ${F(given)} and k = ${F(k)}.`,
+          `${tr.a}k + ${tr.b}k = ${F(given)}, इसलिए ${parts}k = ${F(given)} और k = ${F(k)}।`,
+          `${tr.a}k + ${tr.b}k = ${F(given)}, ਇਸ ਲਈ ${parts}k = ${F(given)} ਅਤੇ k = ${F(k)}।`)
+        : t(`The times differ by ${parts}k = ${F(given)}, so k = ${F(given)} ÷ ${parts} = ${F(k)}.`,
+          `समयों का अंतर ${parts}k = ${F(given)}, इसलिए k = ${F(given)} ÷ ${parts} = ${F(k)}।`,
+          `ਸਮਿਆਂ ਦਾ ਅੰਤਰ ${parts}k = ${F(given)}, ਇਸ ਲਈ k = ${F(given)} ÷ ${parts} = ${F(k)}।`),
+      t(`${who}'s time = ${mine} × ${F(k)} = ${dur(res)}.`,
+        `${who} का समय = ${mine} × ${F(k)} = ${dur(res)}।`,
+        `${who} ਦਾ ਸਮਾਂ = ${mine} × ${F(k)} = ${dur(res)}।`),
+    ],
+  };
+}
+
+const ALL_BUILDERS: Record<string, Builder> = { ...BUILDERS, ...CP002_BUILDERS, ...CP003_BUILDERS };
 
 export const TMW_STEP_EXPLANATION_SOLVE_MODES: readonly string[] = Object.freeze(Object.keys(ALL_BUILDERS));
 

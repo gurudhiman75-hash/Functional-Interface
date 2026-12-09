@@ -4,7 +4,7 @@ import { getTmw001QuestionStudioQlIds, runTmw001QuestionStudioPipeline } from ".
 import { buildTmwStepExplanation, TMW_STEP_EXPLANATION_SOLVE_MODES } from "./tmw-step-explanations";
 
 const SEEDS = 60;
-const COVERED = ["TMW-CP-001", "TMW-CP-002"] as const;
+const COVERED = ["TMW-CP-001", "TMW-CP-002", "TMW-CP-003"] as const;
 const seenModes = new Set<string>();
 let checked = 0;
 
@@ -20,7 +20,7 @@ for (const language of ["en", "hi", "pa"] as const) {
       assert.ok(lines.length >= 3, `${qlId}: expected at least three lines`);
       assert.equal(new Set(lines).size, lines.length, `${qlId}: repeated line`);
       assert.ok(lines.at(-1)!.includes(answer), `${qlId}: last line lacks the answer`);
-      assert.ok(lines.some((line) => /[÷×−]/u.test(line) && /=/u.test(line)), `${qlId}: no arithmetic shown`);
+      assert.ok(lines.some((line) => /[÷×−:]/u.test(line) && /=/u.test(line)), `${qlId}: no arithmetic shown`);
       for (const line of lines) {
         assert.doesNotMatch(line, /NaN|undefined|Infinity|\[object/u, `${qlId}: broken value in "${line}"`);
       }
@@ -43,8 +43,8 @@ for (const language of ["en", "hi", "pa"] as const) {
 }
 
 // Other checkpoints keep their existing explanations.
-const other: any = runTmw001QuestionStudioPipeline({ canonicalProblemId: "TMW-CP-003", language: "en", seed: "other" });
-assert.ok(!/^Answer:/u.test(other.explanation.lines.at(-1)), "CP-003 should be unchanged");
+const other: any = runTmw001QuestionStudioPipeline({ canonicalProblemId: "TMW-CP-004", language: "en", seed: "other" });
+assert.ok(!/^Answer:/u.test(other.explanation.lines.at(-1)), "CP-004 should be unchanged");
 
 assert.deepEqual([...seenModes].sort(), [...TMW_STEP_EXPLANATION_SOLVE_MODES].sort(), "every builder was exercised");
 console.log("tmw-step-explanations ok", seenModes.size, "solve modes,", checked, "questions across en/hi/pa");
