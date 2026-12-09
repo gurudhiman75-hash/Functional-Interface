@@ -64,6 +64,8 @@ function stripNonProse(value: string): string {
 function unexpectedLatinTokens(value: string): string[] {
   const allowed = new Set([
     "A", "B", "C", "F", "Q", "T", "V", "V-r", "V-", "n", "q", "r", "s", "x", "y",
+    // CP-004 QL-045 step explanation: S = the unchanged amount of the dissolved item (2S − 5/3 S).
+    "S", "S-",
   ]);
   const tokens = stripNonProse(value).match(/[A-Za-z][A-Za-z'-]*/gu) ?? [];
   return [...new Set(tokens.filter((token) => !allowed.has(token)))].sort();

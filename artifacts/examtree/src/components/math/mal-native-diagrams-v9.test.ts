@@ -153,10 +153,13 @@ for (let i = 1; i <= 67; i++)
         native.explanation.steps ??
         [];
       assert.equal(localized.length, original.length);
-      // CP-001 explanations are written natively per language from the
-      // question's numbers (mal-cp001-step-explanations.ts), not translated
-      // line by line, so only the no-English check applies to them.
-      if (cp === 1 && /^(उत्तर|ਉੱਤਰ):/u.test(String(localized.at(-1)))) {
+      // CP-001, CP-004 and CP-005 explanations are written natively per
+      // language from the question's numbers (mal-cp00N-step-explanations.ts),
+      // not translated line by line, so only the no-English check applies.
+      if (
+        ((cp === 1 || cp === 4) && /^(उत्तर|ਉੱਤਰ):/u.test(String(localized.at(-1)))) ||
+        cp === 5
+      ) {
         for (const line of localized) {
           const prose = String(line)
             .replace(/\[\[EXAMTREE_(?:ALLIGATION|RATIO_ADJUSTMENT)_SVG_V1:[^\]]+\]\]/g, "")
