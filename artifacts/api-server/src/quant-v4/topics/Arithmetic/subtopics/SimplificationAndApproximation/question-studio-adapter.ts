@@ -37,6 +37,14 @@ import {
   sanitizeSapFloatPackage,
 } from "./native/sap-native-layer-v1";
 import { applySapDistractorsV1 } from "./native/sap-distractors-v1";
+import {
+  SAP_CP013_ID,
+  SAP_CP013_QLS,
+  buildSapCp013Content,
+  isSapCp013Ql,
+  replaySapCp013Content,
+  sapCp013Package,
+} from "./exam-gap/sap-cp013-exam-gap-v1";
 
 export const SAP_QUESTION_STUDIO_PACKAGE_ID = "SAP" as const;
 export const SAP_QUESTION_STUDIO_LANGUAGES = ["en"] as const;
@@ -56,6 +64,14 @@ export const SAP_QUESTION_STUDIO_CP_IDS = [
 ] as const;
 
 export type SapQuestionStudioCpId = typeof SAP_QUESTION_STUDIO_CP_IDS[number];
+/**
+ * SAP-CP-013 (exam-gap types, QL-212..223) is served only when it, or one of
+ * its QLs, is requested explicitly. The chapter mix and the frozen 211-QL
+ * authority above stay exactly as they were.
+ */
+export const SAP_EXPLICIT_REQUEST_CP_IDS = [SAP_CP013_ID] as const;
+export const SAP_SELECTABLE_CP_IDS = [...SAP_QUESTION_STUDIO_CP_IDS, ...SAP_EXPLICIT_REQUEST_CP_IDS] as const;
+export type SapSelectableCpId = typeof SAP_SELECTABLE_CP_IDS[number];
 export type SapQuestionStudioDifficulty = "Easy" | "Medium" | "Hard";
 export type SapQuestionStudioQlId = `SAP-QL-${string}`;
 
@@ -250,12 +266,14 @@ function weightedPick(list: readonly SapQuestionStudioQlDescriptor[], seed: stri
   return pool[hash(`${seed}:pick:${attempt}`) % pool.length]!;
 }
 
-export function inferSapQuestionStudioCpFromQl(value: unknown): SapQuestionStudioCpId | undefined {
+export function inferSapQuestionStudioCpFromQl(value: unknown): SapSelectableCpId | undefined {
   const qlId = String(value ?? "") as SapQuestionStudioQlId;
+  if (isSapCp013Ql(qlId)) return SAP_CP013_ID;
   return SAP_QUESTION_STUDIO_QLS.find((entry) => entry.qlId === qlId)?.checkpointId;
 }
 
-export function getSapQuestionStudioQlIds(checkpointId?: SapQuestionStudioCpId) {
+export function getSapQuestionStudioQlIds(checkpointId?: SapSelectableCpId) {
+  if (checkpointId === SAP_CP013_ID) return SAP_CP013_QLS.map((entry) => entry.qlId);
   return SAP_QUESTION_STUDIO_QLS
     .filter((entry) => !checkpointId || entry.checkpointId === checkpointId)
     .map((entry) => entry.qlId);
@@ -387,10 +405,31 @@ function attemptFromPool(
   return undefined;
 }
 
+function runSapCp013(checkpointId: string, options: SapQuestionStudioPipelineOptions) {
+  const explicitQl = options.questionLanguageId ? String(options.questionLanguageId) : undefined;
+  if (explicitQl && checkpointId !== SAP_CP013_ID) {
+    throw new Error(`${explicitQl} is owned by ${SAP_CP013_ID}, not ${checkpointId}.`);
+  }
+  if (explicitQl && !isSapCp013Ql(explicitQl)) {
+    throw new Error(`${explicitQl} is owned by ${inferSapQuestionStudioCpFromQl(explicitQl) ?? "no SAP checkpoint"}, not ${SAP_CP013_ID}.`);
+  }
+  const seed = options.seed?.trim() || `quant-v4:SAP:${SAP_CP013_ID}`;
+  const all = explicitQl ? SAP_CP013_QLS.filter((entry) => entry.qlId === explicitQl) : SAP_CP013_QLS;
+  const pool = options.difficulty && !explicitQl ? all.filter((entry) => entry.difficulty === options.difficulty) : all;
+  if (!pool.length) throw new Error(`Unable to generate ${options.difficulty} SAP content from ${SAP_CP013_ID}.`);
+  const entry = pool[hash(`${seed}:pick:0`) % pool.length]!;
+  const content = buildSapCp013Content(entry.qlId, numericSeed(seed, entry.qlId, 0));
+  return sapCp013Package(content, "en", seed);
+}
+
 export function runSapQuestionStudioPipeline(
-  checkpointId: SapQuestionStudioCpId,
+  checkpointId: SapSelectableCpId,
   options: SapQuestionStudioPipelineOptions = {},
 ) {
+  if (checkpointId === SAP_CP013_ID || isSapCp013Ql(options.questionLanguageId)) {
+    if ((options.language ?? "en") !== "en") throw new Error("SAP supports English generation only in Question Studio.");
+    return runSapCp013(checkpointId, options);
+  }
   if (!SAP_QUESTION_STUDIO_CP_IDS.includes(checkpointId)) {
     throw new Error(`Unknown canonical problem '${checkpointId}' for package SAP`);
   }
@@ -442,6 +481,9 @@ export function runSapQuestionStudioPipeline(
 
 /** Replay the exact authored SAP source selected by a previous batch. */
 export function replaySapQuestionStudioSource(checkpointId: string, qlId: string, seed: string, sourceSeed: number) {
+  if (checkpointId === SAP_CP013_ID && isSapCp013Ql(qlId) && Number.isSafeInteger(sourceSeed)) {
+    return sapCp013Package(replaySapCp013Content(qlId, sourceSeed), "en", seed);
+  }
   const descriptor = SAP_QUESTION_STUDIO_QLS.find(entry =>
     entry.checkpointId === checkpointId && entry.qlId === qlId);
   if (!descriptor || !Number.isSafeInteger(sourceSeed)) throw new Error("Invalid saved SAP source identity");

@@ -40,6 +40,7 @@ import {
 } from "./authored-presentation-v3";
 import type { SapTranslationLanguage } from "./types";
 import { applySapNativeLocalizedV1 } from "../native/sap-native-layer-v1";
+import { SAP_CP013_ID, localizeSapCp013Package } from "../exam-gap/sap-cp013-exam-gap-v1";
 
 export { translateSapLearnerText, polishSapLocalizedTextV2 };
 
@@ -77,6 +78,8 @@ function localizeMissingDecimalExplanation(base: any, language: SapTranslationLa
 }
 
 export function localizeSapQuestionPackage(base: any, language: SapTranslationLanguage) {
+  // SAP-CP-013 (exam-gap types) is written natively in en/hi/pa; no translation layers.
+  if (base?.canonicalProblemId === SAP_CP013_ID) return localizeSapCp013Package(base, language);
   const genericIntermediate = applySapLocalizationPolishV6(
     localizeSapQuestionPackageV1(base, language),
     language,

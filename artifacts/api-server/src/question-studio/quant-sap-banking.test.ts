@@ -12,7 +12,9 @@ test("shared SAP capability remains the general multilingual package", () => {
   const pkg = listQuestionStudioPackages().find((entry) => entry.packageId === "SAP");
   assert.ok(pkg);
   assert.equal(pkg!.engineId, "quant-v4");
-  assert.equal(pkg!.cpIds.length, 12);
+  // 12 chapter-mix checkpoints + SAP-CP-013 (exam-gap types, explicit request only)
+  assert.equal(pkg!.cpIds.length, 13);
+  assert.equal(pkg!.cpIds[12], "SAP-CP-013");
   assert.deepEqual(pkg!.supportedLanguages, ["en", "hi", "pa"]);
   assert.deepEqual(pkg!.supportedDifficulties, ["Easy", "Medium", "Hard"]);
 

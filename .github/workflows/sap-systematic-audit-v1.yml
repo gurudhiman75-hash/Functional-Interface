@@ -95,6 +95,19 @@ jobs:
           node artifacts/api-server/dist/quant-v4/sap-native-pack1.mjs \
             2>&1 | tee artifacts/api-server/dist/quant-v4/sap-native-pack1.log
           grep -q "PASS_SAP_NATIVE_PACK1" artifacts/api-server/dist/quant-v4/sap-native-pack1.log
+      - name: Bundle SAP-CP-013 exam-gap proof
+        run: >-
+          pnpm --dir artifacts/api-server exec esbuild
+          src/quant-v4/topics/Arithmetic/subtopics/SimplificationAndApproximation/exam-gap/sap-cp013-exam-gap.test.ts
+          --bundle --platform=node --format=esm
+          --outfile=dist/quant-v4/sap-cp013-exam-gap.mjs
+      - name: Run SAP-CP-013 exam-gap proof (12 exam types, self-checked keys, native hi/pa, explicit request only)
+        shell: bash
+        run: |
+          set -o pipefail
+          node artifacts/api-server/dist/quant-v4/sap-cp013-exam-gap.mjs \
+            2>&1 | tee artifacts/api-server/dist/quant-v4/sap-cp013-exam-gap.log
+          grep -q "PASS_SAP_CP013_EXAM_GAP" artifacts/api-server/dist/quant-v4/sap-cp013-exam-gap.log
       - name: Upload SAP systematic audit evidence
         if: always()
         uses: actions/upload-artifact@v4
@@ -106,3 +119,4 @@ jobs:
             artifacts/api-server/dist/quant-v4/sap-cp002-semantic-remediation-audit-v1.log
             artifacts/api-server/dist/quant-v4/sap-cp003-semantic-remediation-audit-v1.log
             artifacts/api-server/dist/quant-v4/sap-native-pack1.log
+            artifacts/api-server/dist/quant-v4/sap-cp013-exam-gap.log

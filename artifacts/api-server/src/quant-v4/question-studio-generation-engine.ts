@@ -34,9 +34,10 @@ import {
 } from "./topics/Arithmetic/subtopics/NumberSystem/NUM-001/question-studio-adapter";
 import {
   SAP_QUESTION_STUDIO_CP_IDS,
+  SAP_SELECTABLE_CP_IDS,
+  type SapSelectableCpId,
   inferSapQuestionStudioCpFromQl,
   runSapQuestionStudioPipeline,
-  type SapQuestionStudioCpId,
 } from "./topics/Arithmetic/subtopics/SimplificationAndApproximation/question-studio-adapter";
 import {
   localizeSapQuestionPackage,
@@ -925,7 +926,7 @@ async function generateSimplificationQuestion(
   const explicitCp = request.canonicalProblemId ?? request.cpId;
   if (
     explicitCp &&
-    !SAP_QUESTION_STUDIO_CP_IDS.includes(explicitCp as SapQuestionStudioCpId)
+    !SAP_SELECTABLE_CP_IDS.includes(explicitCp as SapSelectableCpId)
   ) {
     throw new Error(`Unknown canonical problem '${explicitCp}' for package SAP`);
   }
@@ -934,7 +935,7 @@ async function generateSimplificationQuestion(
   if (explicitCp && inferredCp && explicitCp !== inferredCp) {
     throw new Error(`${String(request.questionLanguageId)} is owned by ${inferredCp}, not ${explicitCp}.`);
   }
-  const fixedCp = (explicitCp ?? inferredCp) as SapQuestionStudioCpId | undefined;
+  const fixedCp = (explicitCp ?? inferredCp) as SapSelectableCpId | undefined;
   const batchSeed =
     request.seed ??
     `quant-v4:SAP:${language}:${fixedCp ?? "mixed"}:${Date.now()}:${Math.random()
@@ -952,7 +953,7 @@ async function generateSimplificationQuestion(
     const cpId = (fixedCp ??
       SAP_QUESTION_STUDIO_CP_IDS[
         (cpOffset + index) % SAP_QUESTION_STUDIO_CP_IDS.length
-      ]) as SapQuestionStudioCpId;
+      ]) as SapSelectableCpId;
     const seed = `${batchSeed}:${cpId}:${index}`;
     const englishPackage = runSapQuestionStudioPipeline(cpId, {
       difficulty,
