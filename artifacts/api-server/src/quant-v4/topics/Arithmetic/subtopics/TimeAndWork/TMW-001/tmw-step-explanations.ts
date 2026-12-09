@@ -2,12 +2,16 @@
  * Step-by-step explanations for TMW-CP-001 (basic rate × time = work) and
  * TMW-CP-002 (combined work, LCM total-units method), TMW-CP-003
  * (efficiency), TMW-CP-004 (staged join/leave work) and TMW-CP-005
- * (alternate days and repeating cycles) and TMW-CP-006 (workforce and chain rule) in English, Hindi and Punjabi, built from each question's own numbers.
+ * (alternate days and repeating cycles), TMW-CP-006 (workforce and chain rule) and TMW-CP-007 (mixed
+ * categories such as men, women and machines) in English, Hindi and Punjabi, built from each question's own numbers.
  *
  * Same policy as the TSD step explanations: every builder re-derives the
  * answer from the frozen parameters and returns null if it disagrees with the
  * frozen answer text, so the existing explanation is then kept unchanged.
  */
+import { displayCategory } from "./foundation/cp007-exam-language";
+import { cp007Copy } from "./foundation/localization-cp007-language";
+
 export type TmwLang = "en" | "hi" | "pa";
 
 interface Fr { readonly n: number; readonly d: number }
@@ -2065,7 +2069,236 @@ const CP006_BUILDERS: Record<string, Builder> = {
   }),
 };
 
-const ALL_BUILDERS: Record<string, Builder> = { ...BUILDERS, ...CP002_BUILDERS, ...CP003_BUILDERS, ...CP004_BUILDERS, ...CP005_BUILDERS, ...CP006_BUILDERS };
+/* ------------------------------------------------------------------------ */
+/* TMW-CP-007: mixed crews of different categories (men, women, machines…)  */
+
+interface Cat { singular: string; plural: string; efficiency: Fr }
+function cats(p: Record<string, unknown>): Cat[] | null {
+  const raw = (p.context as { categories?: unknown } | undefined)?.categories;
+  if (!Array.isArray(raw) || raw.length < 2) return null;
+  return raw.map((x: any) => ({ singular: String(x?.singular ?? ""), plural: String(x?.plural ?? ""), efficiency: parse(x?.efficiency) }));
+}
+/** "3 heavy-duty machines" in the question's own wording, localized */
+function catName(c: Ctx, cs: Cat[], i: number, count: Fr | null): string {
+  const raw = count && isOne(count) ? cs[i]!.singular : count ? cs[i]!.plural : cs[i]!.singular;
+  const name = c.t(displayCategory(raw), cp007Copy(raw, "hi"), cp007Copy(raw, "pa"));
+  return count ? `${F(count)} ${name}` : name;
+}
+function crewName(c: Ctx, cs: Cat[], crew: Fr[]): string {
+  const parts = crew.map((n, i) => (n.n === 0 ? null : catName(c, cs, i, n))).filter((x): x is string => !!x);
+  const and = c.t(" and ", " और ", " ਅਤੇ ");
+  return parts.length <= 1 ? (parts[0] ?? "") : `${parts.slice(0, -1).join(", ")}${and}${parts.at(-1)}`;
+}
+const crewRate = (cs: Cat[], crew: Fr[]) => sum(crew.map((n, i) => mul(n, cs[i]!.efficiency)));
+const crewExpr = (cs: Cat[], crew: Fr[]) => crew.map((n, i) => ({ n, e: cs[i]!.efficiency })).filter((x) => x.n.n !== 0).map((x) => `${F(x.n)} × ${F(x.e)}`).join(" + ");
+function rateLine(c: Ctx, cs: Cat[], crew: Fr[], label?: [string, string, string]): string {
+  const r = crewRate(cs, crew), who = crewName(c, cs, crew);
+  return c.t(`${label ? `${label[0]}: ` : ""}${who} together do ${crewExpr(cs, crew)} = ${F(r)} per ${c.u1}.`,
+    `${label ? `${label[1]}: ` : ""}${who} मिलकर प्रति ${c.u1} ${crewExpr(cs, crew)} = ${F(r)} करते हैं।`,
+    `${label ? `${label[2]}: ` : ""}${who} ਮਿਲ ਕੇ ਪ੍ਰਤੀ ${c.u1} ${crewExpr(cs, crew)} = ${F(r)} ਕਰਦੇ ਹਨ।`);
+}
+const ratioOf = (xs: Fr[]) => {
+  const L = xs.reduce((a, x) => lcmInt(a, x.d), 1), ints = xs.map((x) => (x.n * L) / x.d), g = ints.reduce((a, b) => gcd(a, b), 0) || 1;
+  return ints.map((v) => v / g).join(":");
+};
+const crewOf = (v: unknown) => frList(v);
+const withCats = (fn: (cs: Cat[], p: Record<string, unknown>, c: Ctx) => TmwStepResult | null): Builder => (p, c) => {
+  const cs = cats(p);
+  return cs ? fn(cs, p, c) : null;
+};
+const tIdx = (p: Record<string, unknown>) => Number(p.targetCategoryIndex ?? p.replacementCategoryIndex ?? 0);
+
+const CP007_BUILDERS: Record<string, Builder> = {
+  findTwoCategoryEfficiencyRatio: withCats((cs, p, c) => {
+    const s = Number(p.sourceCategoryIndex ?? 0), r = Number(p.replacementCategoryIndex ?? 1);
+    const a = crewOf(p.crewA)[s]!, b = crewOf(p.crewB)[r]!;
+    if (a.n === 0 || b.n === 0) return null;
+    const ratio = ratioOf([b, a]);
+    return { answer: ratio, lines: [
+      c.t(`${catName(c, cs, s, a)} do the same work in the same time as ${catName(c, cs, r, b)}, so ${F(a)} × (one ${catName(c, cs, s, null)}) = ${F(b)} × (one ${catName(c, cs, r, null)}).`,
+        `${catName(c, cs, s, a)} उतने ही समय में उतना काम करते हैं जितना ${catName(c, cs, r, b)}, इसलिए ${F(a)} × (एक ${catName(c, cs, s, null)}) = ${F(b)} × (एक ${catName(c, cs, r, null)})।`,
+        `${catName(c, cs, s, a)} ਉਨੇ ਹੀ ਸਮੇਂ ਵਿੱਚ ਓਨਾ ਕੰਮ ਕਰਦੇ ਹਨ ਜਿੰਨਾ ${catName(c, cs, r, b)}, ਇਸ ਲਈ ${F(a)} × (ਇੱਕ ${catName(c, cs, s, null)}) = ${F(b)} × (ਇੱਕ ${catName(c, cs, r, null)})।`),
+      c.t(`Fewer members doing the same work means each is stronger: efficiency ratio = ${F(b)} : ${F(a)} = ${ratio}.`,
+        `कम सदस्य उतना ही काम करें तो हर एक अधिक कुशल है: दक्षता अनुपात = ${F(b)} : ${F(a)} = ${ratio}।`,
+        `ਘੱਟ ਮੈਂਬਰ ਓਨਾ ਹੀ ਕੰਮ ਕਰਨ ਤਾਂ ਹਰ ਇੱਕ ਵੱਧ ਕੁਸ਼ਲ ਹੈ: ਕੁਸ਼ਲਤਾ ਅਨੁਪਾਤ = ${F(b)} : ${F(a)} = ${ratio}।`)] };
+  }),
+  findThreeCategoryEfficiencyRatio: withCats((cs, _p, c) => {
+    if (cs.length < 3) return null;
+    const [e0, e1, e2] = cs.map((x) => x.efficiency) as [Fr, Fr, Fr];
+    // stem: e1 of cat0 ≡ e0 of cat1; e2 of cat1 ≡ e1 of cat2
+    const r1 = ratioOf([e0, e1]).split(":").map(Number), r2 = ratioOf([e1, e2]).split(":").map(Number);
+    const mid = lcmInt(r1[1]!, r2[0]!), x = (r1[0]! * mid) / r1[1]!, z = (r2[1]! * mid) / r2[0]!;
+    const g = gcd(gcd(x, mid), z), ans = [x / g, mid / g, z / g].join(":");
+    const n = (i: number) => catName(c, cs, i, null);
+    return { answer: ans, lines: [
+      c.t(`First fact: ${catName(c, cs, 0, e1)} = ${catName(c, cs, 1, e0)}, so ${n(0)} : ${n(1)} = ${F(e0)} : ${F(e1)} = ${r1.join(":")}.`,
+        `पहली बात: ${catName(c, cs, 0, e1)} = ${catName(c, cs, 1, e0)}, इसलिए ${n(0)} : ${n(1)} = ${F(e0)} : ${F(e1)} = ${r1.join(":")}।`,
+        `ਪਹਿਲੀ ਗੱਲ: ${catName(c, cs, 0, e1)} = ${catName(c, cs, 1, e0)}, ਇਸ ਲਈ ${n(0)} : ${n(1)} = ${F(e0)} : ${F(e1)} = ${r1.join(":")}।`),
+      c.t(`Second fact: ${catName(c, cs, 1, e2)} = ${catName(c, cs, 2, e1)}, so ${n(1)} : ${n(2)} = ${F(e1)} : ${F(e2)} = ${r2.join(":")}.`,
+        `दूसरी बात: ${catName(c, cs, 1, e2)} = ${catName(c, cs, 2, e1)}, इसलिए ${n(1)} : ${n(2)} = ${F(e1)} : ${F(e2)} = ${r2.join(":")}।`,
+        `ਦੂਜੀ ਗੱਲ: ${catName(c, cs, 1, e2)} = ${catName(c, cs, 2, e1)}, ਇਸ ਲਈ ${n(1)} : ${n(2)} = ${F(e1)} : ${F(e2)} = ${r2.join(":")}।`),
+      c.t(`Make the middle term equal (${mid}): ${x} : ${mid} : ${z}, which simplifies to ${ans}.`,
+        `बीच वाला पद बराबर करें (${mid}): ${x} : ${mid} : ${z}, सरल रूप ${ans}।`,
+        `ਵਿਚਕਾਰਲਾ ਪਦ ਬਰਾਬਰ ਕਰੋ (${mid}): ${x} : ${mid} : ${z}, ਸਰਲ ਰੂਪ ${ans}।`)] };
+  }),
+  findMixedCrewCompletionTime: withCats((cs, p, c) => {
+    const crew = crewOf(p.crewA), W = parse(p.workA), r = crewRate(cs, crew), T = div(W, r);
+    return { answer: c.dur(T), lines: [rateLine(c, cs, crew),
+      c.t(`Time = ${F(W)} ÷ ${F(r)} = ${c.dur(T)}.`, `समय = ${F(W)} ÷ ${F(r)} = ${c.dur(T)}।`, `ਸਮਾਂ = ${F(W)} ÷ ${F(r)} = ${c.dur(T)}।`)] };
+  }),
+  findMixedCrewOutput: withCats((cs, p, c) => {
+    const crew = crewOf(p.crewA), D = parse(p.daysA), r = crewRate(cs, crew), W = mul(r, D);
+    return { answer: F(W), lines: [rateLine(c, cs, crew),
+      c.t(`In ${c.dur(D)}: ${F(r)} × ${F(D)} = ${F(W)}.`, `${c.durO(D)} में: ${F(r)} × ${F(D)} = ${F(W)}।`, `${c.durO(D)} ਵਿੱਚ: ${F(r)} × ${F(D)} = ${F(W)}।`)] };
+  }),
+  findHeterogeneousGroupRate: withCats((cs, p, c) => {
+    const crew = crewOf(p.crewA);
+    return { answer: F(crewRate(cs, crew)), lines: [
+      c.t(`Add each type's output: number × output of one.`, `हर प्रकार का उत्पादन जोड़ें: संख्या × एक का उत्पादन।`, `ਹਰ ਕਿਸਮ ਦਾ ਉਤਪਾਦਨ ਜੋੜੋ: ਗਿਣਤੀ × ਇੱਕ ਦਾ ਉਤਪਾਦਨ।`),
+      rateLine(c, cs, crew)] };
+  }),
+  findEquivalentCategoryCount: withCats((cs, p, c) => {
+    const s = Number(p.sourceCategoryIndex ?? 0), t = Number(p.targetCategoryIndex ?? p.replacementCategoryIndex ?? 1);
+    const a = crewOf(p.crewA)[s]!, es = cs[s]!.efficiency, et = cs[t]!.efficiency, out = mul(a, es), n = div(out, et);
+    return { answer: F(n), lines: [
+      c.t(`Efficiencies: one ${catName(c, cs, s, null)} = ${F(es)}, one ${catName(c, cs, t, null)} = ${F(et)}.`,
+        `दक्षता: एक ${catName(c, cs, s, null)} = ${F(es)}, एक ${catName(c, cs, t, null)} = ${F(et)}।`,
+        `ਕੁਸ਼ਲਤਾ: ਇੱਕ ${catName(c, cs, s, null)} = ${F(es)}, ਇੱਕ ${catName(c, cs, t, null)} = ${F(et)}।`),
+      c.t(`${catName(c, cs, s, a)} give ${F(a)} × ${F(es)} = ${F(out)}.`, `${catName(c, cs, s, a)} का काम = ${F(a)} × ${F(es)} = ${F(out)}।`, `${catName(c, cs, s, a)} ਦਾ ਕੰਮ = ${F(a)} × ${F(es)} = ${F(out)}।`),
+      c.t(`Number needed = ${F(out)} ÷ ${F(et)} = ${F(n)}.`, `आवश्यक संख्या = ${F(out)} ÷ ${F(et)} = ${F(n)}।`, `ਲੋੜੀਂਦੀ ਗਿਣਤੀ = ${F(out)} ÷ ${F(et)} = ${F(n)}।`)] };
+  }),
+  findUnknownCategoryCountForTargetTime: withCats((cs, p, c) => {
+    const t = tIdx(p), crew = crewOf(p.crewA), W = parse(p.workA), D = parse(p.daysA);
+    const need = div(W, D), have = crewRate(cs, crew), gap = sub(need, have), n = div(gap, cs[t]!.efficiency);
+    if (gap.n <= 0) return null;
+    return { answer: F(n), lines: [
+      c.t(`Needed rate = ${F(W)} ÷ ${F(D)} = ${F(need)} per ${c.u1}.`, `आवश्यक दर = ${F(W)} ÷ ${F(D)} = ${F(need)} प्रति ${c.u1}।`, `ਲੋੜੀਂਦੀ ਦਰ = ${F(W)} ÷ ${F(D)} = ${F(need)} ਪ੍ਰਤੀ ${c.u1}।`),
+      rateLine(c, cs, crew),
+      c.t(`Shortfall = ${F(need)} − ${F(have)} = ${F(gap)}; one ${catName(c, cs, t, null)} gives ${F(cs[t]!.efficiency)}, so add ${F(gap)} ÷ ${F(cs[t]!.efficiency)} = ${F(n)}.`,
+        `कमी = ${F(need)} − ${F(have)} = ${F(gap)}; एक ${catName(c, cs, t, null)} ${F(cs[t]!.efficiency)} देता है, इसलिए ${F(gap)} ÷ ${F(cs[t]!.efficiency)} = ${F(n)} जोड़ें।`,
+        `ਘਾਟ = ${F(need)} − ${F(have)} = ${F(gap)}; ਇੱਕ ${catName(c, cs, t, null)} ${F(cs[t]!.efficiency)} ਦਿੰਦਾ ਹੈ, ਇਸ ਲਈ ${F(gap)} ÷ ${F(cs[t]!.efficiency)} = ${F(n)} ਜੋੜੋ।`)] };
+  }),
+  findCrewCompositionFromTwoOutputFacts: withCats((cs, p, c) => {
+    const WA = parse(p.workA), DA = parse(p.daysA), WB = parse(p.workB), DB = parse(p.daysB);
+    const r1 = div(WA, DA), r2 = div(WB, DB), extra = sub(r2, r1), m = div(extra, cs[0]!.efficiency);
+    const w = div(sub(r1, mul(m, cs[0]!.efficiency)), cs[1]!.efficiency);
+    if (m.n <= 0 || w.n < 0) return null;
+    const n0 = catName(c, cs, 0, null), n1 = catName(c, cs, 1, null);
+    return { answer: `${F(m)} ${F(w)}`, lines: [
+      c.t(`First team per ${c.u1}: ${F(WA)} ÷ ${F(DA)} = ${F(r1)}. Second team per ${c.u1}: ${F(WB)} ÷ ${F(DB)} = ${F(r2)}.`,
+        `पहली टीम प्रति ${c.u1}: ${F(WA)} ÷ ${F(DA)} = ${F(r1)}। दूसरी टीम प्रति ${c.u1}: ${F(WB)} ÷ ${F(DB)} = ${F(r2)}।`,
+        `ਪਹਿਲੀ ਟੀਮ ਪ੍ਰਤੀ ${c.u1}: ${F(WA)} ÷ ${F(DA)} = ${F(r1)}। ਦੂਜੀ ਟੀਮ ਪ੍ਰਤੀ ${c.u1}: ${F(WB)} ÷ ${F(DB)} = ${F(r2)}।`),
+      c.t(`The only change is the extra ${n0}s (as many again), so they add ${F(r2)} − ${F(r1)} = ${F(extra)}; number of ${n0}s = ${F(extra)} ÷ ${F(cs[0]!.efficiency)} = ${F(m)}.`,
+        `फर्क केवल उतने ही अतिरिक्त ${n0} का है, जो ${F(r2)} − ${F(r1)} = ${F(extra)} जोड़ते हैं; ${n0} की संख्या = ${F(extra)} ÷ ${F(cs[0]!.efficiency)} = ${F(m)}।`,
+        `ਫ਼ਰਕ ਸਿਰਫ਼ ਓਨੇ ਹੀ ਵਾਧੂ ${n0} ਦਾ ਹੈ, ਜੋ ${F(r2)} − ${F(r1)} = ${F(extra)} ਜੋੜਦੇ ਹਨ; ${n0} ਦੀ ਗਿਣਤੀ = ${F(extra)} ÷ ${F(cs[0]!.efficiency)} = ${F(m)}।`),
+      c.t(`${n1.charAt(0).toUpperCase()}${n1.slice(1)}s: (${F(r1)} − ${F(m)} × ${F(cs[0]!.efficiency)}) ÷ ${F(cs[1]!.efficiency)} = ${F(w)}.`,
+        `${n1}: (${F(r1)} − ${F(m)} × ${F(cs[0]!.efficiency)}) ÷ ${F(cs[1]!.efficiency)} = ${F(w)}।`,
+        `${n1}: (${F(r1)} − ${F(m)} × ${F(cs[0]!.efficiency)}) ÷ ${F(cs[1]!.efficiency)} = ${F(w)}।`)] };
+  }),
+  findCategoryRateFromWeightedCrewFacts: withCats((cs, p, c) => {
+    const crews = (Array.isArray(p.pairwiseCrews) ? p.pairwiseCrews : []).map((x) => frList(x));
+    const rates = frList(p.pairwiseRates), t = tIdx(p);
+    if (crews.length !== 3 || rates.length !== 3 || cs.length < 3) return null;
+    // Cramer's rule
+    const det = (m: Fr[][]) => sub(add(add(mul(m[0]![0]!, sub(mul(m[1]![1]!, m[2]![2]!), mul(m[1]![2]!, m[2]![1]!))),
+      mul(m[0]![2]!, sub(mul(m[1]![0]!, m[2]![1]!), mul(m[1]![1]!, m[2]![0]!)))), fr(0)),
+      mul(m[0]![1]!, sub(mul(m[1]![0]!, m[2]![2]!), mul(m[1]![2]!, m[2]![0]!))));
+    const D = det(crews);
+    if (D.n === 0) return null;
+    const vals = [0, 1, 2].map((j) => div(det(crews.map((row, i) => row.map((v, k) => (k === j ? rates[i]! : v)))), D));
+    const sym = ["x", "y", "z"];
+    const eq = (row: Fr[], r: Fr, show?: Fr[]) => `\\(${row.map((v, k) => (v.n === 0 ? null : `${v.n === v.d ? "" : F(v)}${show ? `(${F(show[k]!)})` : sym[k]}`)).filter(Boolean).join(" + ")} = ${F(r)}\\)`;
+    return { answer: F(vals[t]!), lines: [
+      c.t(`Let one ${catName(c, cs, 0, null)}, ${catName(c, cs, 1, null)}, ${catName(c, cs, 2, null)} do \\(x, y, z\\) per ${c.u1}: ${crews.map((r, i) => eq(r, rates[i]!)).join(", ")}.`,
+        `मान लें एक ${catName(c, cs, 0, null)}, ${catName(c, cs, 1, null)}, ${catName(c, cs, 2, null)} प्रति ${c.u1} \\(x, y, z\\) करते हैं: ${crews.map((r, i) => eq(r, rates[i]!)).join(", ")}।`,
+        `ਮੰਨ ਲਓ ਇੱਕ ${catName(c, cs, 0, null)}, ${catName(c, cs, 1, null)}, ${catName(c, cs, 2, null)} ਪ੍ਰਤੀ ${c.u1} \\(x, y, z\\) ਕਰਦੇ ਹਨ: ${crews.map((r, i) => eq(r, rates[i]!)).join(", ")}।`),
+      c.t(`Solving the three equations together gives \\(x = ${F(vals[0]!)}, y = ${F(vals[1]!)}, z = ${F(vals[2]!)}\\).`,
+        `तीनों समीकरण हल करने पर \\(x = ${F(vals[0]!)}, y = ${F(vals[1]!)}, z = ${F(vals[2]!)}\\)।`,
+        `ਤਿੰਨੇ ਸਮੀਕਰਨ ਹੱਲ ਕਰਨ ਤੇ \\(x = ${F(vals[0]!)}, y = ${F(vals[1]!)}, z = ${F(vals[2]!)}\\)।`),
+      c.t(`Check: ${crews.map((r, i) => eq(r, rates[i]!, vals)).join(", ")}. One ${catName(c, cs, t, null)} = ${F(vals[t]!)} per ${c.u1}.`,
+        `जाँच: ${crews.map((r, i) => eq(r, rates[i]!, vals)).join(", ")}। एक ${catName(c, cs, t, null)} = प्रति ${c.u1} ${F(vals[t]!)}।`,
+        `ਜਾਂਚ: ${crews.map((r, i) => eq(r, rates[i]!, vals)).join(", ")}। ਇੱਕ ${catName(c, cs, t, null)} = ਪ੍ਰਤੀ ${c.u1} ${F(vals[t]!)}।`)] };
+  }),
+  findCompletionAfterCategoryReplacement: withCats((cs, p, c) => {
+    const a = crewOf(p.crewA), b = crewOf(p.crewB), D = parse(p.daysA), ra = crewRate(cs, a), rb = crewRate(cs, b), W = mul(ra, D), T = div(W, rb);
+    return { answer: c.dur(T), lines: [
+      c.t(`Take one ${catName(c, cs, cs.length - 1, null)}'s work as the unit, so efficiencies are ${cs.map((x) => F(x.efficiency)).join(" : ")}.`,
+        `दक्षताएँ ${cs.map((x) => F(x.efficiency)).join(" : ")} लें (सबसे कम वाले का काम = 1 इकाई)।`,
+        `ਕੁਸ਼ਲਤਾਵਾਂ ${cs.map((x) => F(x.efficiency)).join(" : ")} ਲਓ (ਸਭ ਤੋਂ ਘੱਟ ਵਾਲੇ ਦਾ ਕੰਮ = 1 ਇਕਾਈ)।`),
+      rateLine(c, cs, a, ["Original group", "मूल समूह", "ਮੂਲ ਸਮੂਹ"]),
+      c.t(`Total work = ${F(ra)} × ${F(D)} = ${F(W)} units.`, `कुल काम = ${F(ra)} × ${F(D)} = ${F(W)} इकाई।`, `ਕੁੱਲ ਕੰਮ = ${F(ra)} × ${F(D)} = ${F(W)} ਇਕਾਈਆਂ।`),
+      rateLine(c, cs, b, ["New group", "नया समूह", "ਨਵਾਂ ਸਮੂਹ"]),
+      c.t(`Time = ${F(W)} ÷ ${F(rb)} = ${c.dur(T)}.`, `समय = ${F(W)} ÷ ${F(rb)} = ${c.dur(T)}।`, `ਸਮਾਂ = ${F(W)} ÷ ${F(rb)} = ${c.dur(T)}।`)] };
+  }),
+  findEquivalentStandardResourceTime: withCats((cs, p, c) => {
+    const t = tIdx(p), crew = crewOf(p.crewA), D = parse(p.daysA), r = crewRate(cs, crew), eq = div(r, cs[t]!.efficiency), tot = mul(eq, D);
+    return { answer: F(tot), lines: [rateLine(c, cs, crew),
+      c.t(`One ${catName(c, cs, t, null)} does ${F(cs[t]!.efficiency)}, so the group equals ${F(r)} ÷ ${F(cs[t]!.efficiency)} = ${F(eq)} ${catName(c, cs, t, null)}s.`,
+        `एक ${catName(c, cs, t, null)} ${F(cs[t]!.efficiency)} करता है, इसलिए समूह = ${F(r)} ÷ ${F(cs[t]!.efficiency)} = ${F(eq)} ${catName(c, cs, t, null)} के बराबर।`,
+        `ਇੱਕ ${catName(c, cs, t, null)} ${F(cs[t]!.efficiency)} ਕਰਦਾ ਹੈ, ਇਸ ਲਈ ਸਮੂਹ = ${F(r)} ÷ ${F(cs[t]!.efficiency)} = ${F(eq)} ${catName(c, cs, t, null)} ਦੇ ਬਰਾਬਰ।`),
+      c.t(`Over ${c.dur(D)}: ${F(eq)} × ${F(D)} = ${F(tot)}.`, `${c.durO(D)} में: ${F(eq)} × ${F(D)} = ${F(tot)}।`, `${c.durO(D)} ਵਿੱਚ: ${F(eq)} × ${F(D)} = ${F(tot)}।`)] };
+  }),
+  findMinimumIntegerCrewComposition: withCats((cs, p, c) => {
+    const i = tIdx(p), j = Number(p.replacementCategoryIndex ?? 1), R = parse(p.targetCrewRate), ei = cs[i]!.efficiency, ej = cs[j]!.efficiency;
+    if (i === j || R.d !== 1 || ei.d !== 1 || ej.d !== 1) return null;
+    const opts: [number, number][] = [];
+    for (let a = 1; a * ei.n < R.n; a++) { const rem = R.n - a * ei.n; if (rem % ej.n === 0 && rem / ej.n >= 1) opts.push([a, rem / ej.n]); }
+    if (!opts.length) return null;
+    const best = opts.reduce((m, o) => (o[0] + o[1] < m[0] + m[1] ? o : m));
+    const list2 = opts.map(([a, b]) => `(${a}, ${b}) → ${a + b}`).join(", ");
+    return { answer: `${best[0]} ${best[1]}`, lines: [
+      c.t(`Need ${F(ei)} × (${catName(c, cs, i, null)}s) + ${F(ej)} × (${catName(c, cs, j, null)}s) = ${F(R)}, with at least one of each.`,
+        `चाहिए: ${F(ei)} × (${catName(c, cs, i, null)}) + ${F(ej)} × (${catName(c, cs, j, null)}) = ${F(R)}, हर प्रकार कम से कम एक।`,
+        `ਚਾਹੀਦਾ: ${F(ei)} × (${catName(c, cs, i, null)}) + ${F(ej)} × (${catName(c, cs, j, null)}) = ${F(R)}, ਹਰ ਕਿਸਮ ਘੱਟੋ-ਘੱਟ ਇੱਕ।`),
+      c.t(`Whole-number options (first, second) → total: ${list2}.`, `पूर्ण संख्या वाले विकल्प (पहला, दूसरा) → कुल: ${list2}।`, `ਪੂਰਨ ਸੰਖਿਆ ਵਾਲੇ ਵਿਕਲਪ (ਪਹਿਲਾ, ਦੂਜਾ) → ਕੁੱਲ: ${list2}।`),
+      c.t(`Smallest total: ${best[0]} × ${F(ei)} + ${best[1]} × ${F(ej)} = ${F(R)}.`, `सबसे छोटा कुल: ${best[0]} × ${F(ei)} + ${best[1]} × ${F(ej)} = ${F(R)}।`, `ਸਭ ਤੋਂ ਛੋਟਾ ਕੁੱਲ: ${best[0]} × ${F(ei)} + ${best[1]} × ${F(ej)} = ${F(R)}।`)] };
+  }),
+  findUnknownCategorySoloTime: withCats((cs, p, c) => {
+    const t = tIdx(p), crew = crewOf(p.crewA), D = parse(p.daysA);
+    const known = crew.map((n, i) => ({ n, i })).filter((x) => x.i !== t && x.n.n !== 0);
+    const knownTimes = known.map((x) => div(ONE, cs[x.i]!.efficiency));
+    const L = lcmFr([D, ...knownTimes]), all = div(L, D);
+    const kPer = known.map((x, k) => mul(x.n, div(L, knownTimes[k]!))), rest = sub(all, sum(kPer)), one = div(rest, crew[t]!), T = div(L, one);
+    if (rest.n <= 0) return null;
+    return { answer: c.dur(T), lines: [
+      totalLine(c.t, [D, ...knownTimes], L),
+      c.t(`Whole group per ${c.u1}: ${F(L)} ÷ ${F(D)} = ${F(all)} units. ${known.map((x, k) => `${catName(c, cs, x.i, x.n)}: ${F(x.n)} × (${F(L)} ÷ ${F(knownTimes[k]!)}) = ${F(kPer[k]!)}`).join("; ")}.`,
+        `पूरा समूह प्रति ${c.u1}: ${F(L)} ÷ ${F(D)} = ${F(all)} इकाई। ${known.map((x, k) => `${catName(c, cs, x.i, x.n)}: ${F(x.n)} × (${F(L)} ÷ ${F(knownTimes[k]!)}) = ${F(kPer[k]!)}`).join("; ")}।`,
+        `ਪੂਰਾ ਸਮੂਹ ਪ੍ਰਤੀ ${c.u1}: ${F(L)} ÷ ${F(D)} = ${F(all)} ਇਕਾਈਆਂ। ${known.map((x, k) => `${catName(c, cs, x.i, x.n)}: ${F(x.n)} × (${F(L)} ÷ ${F(knownTimes[k]!)}) = ${F(kPer[k]!)}`).join("; ")}।`),
+      c.t(`${catName(c, cs, t, crew[t]!)} do ${F(all)} − ${F(sum(kPer))} = ${F(rest)}, so one does ${F(rest)} ÷ ${F(crew[t]!)} = ${F(one)} units per ${c.u1}.`,
+        `${catName(c, cs, t, crew[t]!)} ${F(all)} − ${F(sum(kPer))} = ${F(rest)} करते हैं, इसलिए एक = ${F(rest)} ÷ ${F(crew[t]!)} = ${F(one)} इकाई प्रति ${c.u1}।`,
+        `${catName(c, cs, t, crew[t]!)} ${F(all)} − ${F(sum(kPer))} = ${F(rest)} ਕਰਦੇ ਹਨ, ਇਸ ਲਈ ਇੱਕ = ${F(rest)} ÷ ${F(crew[t]!)} = ${F(one)} ਇਕਾਈਆਂ ਪ੍ਰਤੀ ${c.u1}।`),
+      c.t(`Alone: ${F(L)} ÷ ${F(one)} = ${c.dur(T)}.`, `अकेले: ${F(L)} ÷ ${F(one)} = ${c.dur(T)}।`, `ਇਕੱਲੇ: ${F(L)} ÷ ${F(one)} = ${c.dur(T)}।`)] };
+  }),
+  findCategoryContributionFraction: withCats((cs, p, c) => {
+    const t = tIdx(p), crew = crewOf(p.crewA), r = crewRate(cs, crew), part = mul(crew[t]!, cs[t]!.efficiency), f = div(part, r);
+    return { answer: F(f), lines: [rateLine(c, cs, crew),
+      c.t(`${catName(c, cs, t, crew[t]!)} give ${F(crew[t]!)} × ${F(cs[t]!.efficiency)} = ${F(part)} of it, so their share = ${F(part)}/${F(r)} = ${F(f)}.`,
+        `${catName(c, cs, t, crew[t]!)} का हिस्सा ${F(crew[t]!)} × ${F(cs[t]!.efficiency)} = ${F(part)}, इसलिए भाग = ${F(part)}/${F(r)} = ${F(f)}।`,
+        `${catName(c, cs, t, crew[t]!)} ਦਾ ਹਿੱਸਾ ${F(crew[t]!)} × ${F(cs[t]!.efficiency)} = ${F(part)}, ਇਸ ਲਈ ਭਾਗ = ${F(part)}/${F(r)} = ${F(f)}।`)] };
+  }),
+  compareTwoHeterogeneousCrews: withCats((cs, p, c) => {
+    const a = crewOf(p.crewA), b = crewOf(p.crewB), ra = crewRate(cs, a), rb = crewRate(cs, b), ratio = ratioOf([ra, rb]);
+    return { answer: ratio, lines: [rateLine(c, cs, a, ["Group A", "समूह A", "ਸਮੂਹ A"]), rateLine(c, cs, b, ["Group B", "समूह B", "ਸਮੂਹ B"]),
+      c.t(`A : B = ${F(ra)} : ${F(rb)} = ${ratio}.`, `A : B = ${F(ra)} : ${F(rb)} = ${ratio}।`, `A : B = ${F(ra)} : ${F(rb)} = ${ratio}।`)] };
+  }),
+  findIntegerCrewCompositionUnderConstraints: withCats((cs, p, c) => {
+    const N = parse(p.totalCrewCount), R = parse(p.targetCrewRate), e0 = cs[0]!.efficiency, e1 = cs[1]!.efficiency;
+    const base = mul(N, e1), gap = sub(R, base), step = sub(e0, e1), m = div(gap, step), w = sub(N, m);
+    if (step.n <= 0 || m.n < 0 || m.d !== 1 || w.n < 0) return null;
+    const n0 = catName(c, cs, 0, null), n1 = catName(c, cs, 1, null);
+    return { answer: `${F(m)} ${F(w)}`, lines: [
+      c.t(`If all ${F(N)} were ${n1}s: ${F(N)} × ${F(e1)} = ${F(base)}, short by ${F(R)} − ${F(base)} = ${F(gap)}.`,
+        `यदि सभी ${F(N)} ${n1} होते: ${F(N)} × ${F(e1)} = ${F(base)}, कमी ${F(R)} − ${F(base)} = ${F(gap)}।`,
+        `ਜੇ ਸਾਰੇ ${F(N)} ${n1} ਹੁੰਦੇ: ${F(N)} × ${F(e1)} = ${F(base)}, ਘਾਟ ${F(R)} − ${F(base)} = ${F(gap)}।`),
+      c.t(`Each ${n1} swapped for a ${n0} adds ${F(e0)} − ${F(e1)} = ${F(step)}, so ${n0}s = ${F(gap)} ÷ ${F(step)} = ${F(m)}.`,
+        `हर ${n1} की जगह एक ${n0} रखने से ${F(e0)} − ${F(e1)} = ${F(step)} बढ़ता है, इसलिए ${n0} = ${F(gap)} ÷ ${F(step)} = ${F(m)}।`,
+        `ਹਰ ${n1} ਦੀ ਥਾਂ ਇੱਕ ${n0} ਰੱਖਣ ਨਾਲ ${F(e0)} − ${F(e1)} = ${F(step)} ਵਧਦਾ ਹੈ, ਇਸ ਲਈ ${n0} = ${F(gap)} ÷ ${F(step)} = ${F(m)}।`),
+      c.t(`${n1.charAt(0).toUpperCase()}${n1.slice(1)}s = ${F(N)} − ${F(m)} = ${F(w)}.`, `${n1} = ${F(N)} − ${F(m)} = ${F(w)}।`, `${n1} = ${F(N)} − ${F(m)} = ${F(w)}।`)] };
+  }),
+};
+
+const ALL_BUILDERS: Record<string, Builder> = { ...BUILDERS, ...CP002_BUILDERS, ...CP003_BUILDERS, ...CP004_BUILDERS, ...CP005_BUILDERS, ...CP006_BUILDERS, ...CP007_BUILDERS };
 
 export const TMW_STEP_EXPLANATION_SOLVE_MODES: readonly string[] = Object.freeze(Object.keys(ALL_BUILDERS));
 
@@ -2083,7 +2316,9 @@ export function buildTmwStepExplanation(
   const builder = ALL_BUILDERS[solveMode];
   if (!builder || !parameters || typeof parameters !== "object") return null;
   const params = parameters as Record<string, unknown>;
-  const unitKey = String(params.timeUnit ?? "day") as UnitKey;
+  const hourly = Array.isArray((params.context as { categories?: unknown } | undefined)?.categories)
+    && ((params.context as { categories: { resourceTimeUnit?: string }[] }).categories).every((x) => String(x?.resourceTimeUnit ?? "").endsWith("hours"));
+  const unitKey = String(params.timeUnit ?? (hourly ? "hour" : "day")) as UnitKey;
   const unit = UNITS[unitKey];
   if (!unit) return null;
   const t: Pick = (en, hi, pa) => (language === "en" ? en : language === "hi" ? hi : pa);
