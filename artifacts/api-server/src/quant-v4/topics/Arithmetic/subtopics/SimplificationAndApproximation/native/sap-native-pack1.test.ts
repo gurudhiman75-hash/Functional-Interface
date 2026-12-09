@@ -18,8 +18,9 @@ import { buildSapNativeExplanationV1, buildSapNativeStemV1 } from "./sap-native-
 import { eq, parseExpression, valueOf } from "./sap-exact-stepper-v1";
 
 const CP009_NATIVE = [147, 148, 149, 152, 153, 154, 155, 156, 159, 161, 162, 163, 164];
+const CP011_NATIVE = [186, 187, 188, 189, 190, 191, 193, 196, 197, 207, 208, 210, 211];
 const CP010_NATIVE = [165, 166, 167, 168, 169, 170, 171, 172, 174, 175, 176, 177, 178, 179, 180, 182];
-const isNative = (n: number) => (n >= 1 && n <= 146) || (n >= 183 && n <= 185) || CP009_NATIVE.includes(n) || CP010_NATIVE.includes(n);
+const isNative = (n: number) => (n >= 1 && n <= 146) || (n >= 183 && n <= 185) || CP009_NATIVE.includes(n) || CP010_NATIVE.includes(n) || CP011_NATIVE.includes(n);
 const SEEDS = Number(process.env.SAP_PACK1_SEEDS ?? 40);
 const LATIN_WORD = /\b[A-Za-z]{2,}\b/gu;
 const ALLOWED = new Set(["x", "y", "A", "B", "C", "D", "E", "I", "II"]);

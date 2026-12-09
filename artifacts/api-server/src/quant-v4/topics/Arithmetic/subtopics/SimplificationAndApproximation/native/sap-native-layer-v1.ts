@@ -24,6 +24,7 @@ import { buildSapCp007NativeLines } from "./sap-native-cp007-v1";
 import { buildSapCp008NativeLines } from "./sap-native-cp008-v1";
 import { SAP_CP009_NATIVE_QLS, buildSapCp009NativeLines } from "./sap-native-cp009-v1";
 import { SAP_CP010_NATIVE_QLS, buildSapCp010NativeLines } from "./sap-native-cp010-v1";
+import { SAP_CP011_012_NATIVE_QLS, buildSapCp011NativeLines } from "./sap-native-cp011-v1";
 import {
   answerLine,
   evaluateWithSteps,
@@ -63,6 +64,7 @@ export function buildSapNativeExplanationV1(
   if (n >= 129 && n <= 146) return buildSapCp008NativeLines(qlId, stem, answer);
   if ((SAP_CP009_NATIVE_QLS as readonly number[]).includes(n)) return buildSapCp009NativeLines(qlId, stem, answer, options);
   if ((SAP_CP010_NATIVE_QLS as readonly number[]).includes(n)) return buildSapCp010NativeLines(qlId, stem, answer, options);
+  if ((SAP_CP011_012_NATIVE_QLS as readonly number[]).includes(n)) return buildSapCp011NativeLines(qlId, stem, answer, options);
   return undefined;
 }
 
