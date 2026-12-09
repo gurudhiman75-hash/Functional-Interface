@@ -5,6 +5,7 @@ import { nativeCp12Explanation } from "./cp001-cp002-native-explanations";
 import { cp12WorkedLines, tidyCp12ExplanationLines } from "./cp001-cp002-worked-explanations";
 import { TSD_CP001_FROZEN_AUTHORITIES } from "./cp001/freeze-registry";
 import { TSD_CP002_FROZEN_AUTHORITIES } from "./cp002/freeze-registry";
+import { cp3WorkedLines } from "./cp003-worked-explanations";
 import { generateCp003EnglishFrozenRecords } from "./cp003/english-frozen";
 import { generateCp003AllApprovedNativeFrozenRows } from "./cp003/localization/native-approved-freeze";
 import { TSD_CP004_APPROVED_ENGLISH_FROZEN_60Q } from "./cp004/english-approved-freeze";
@@ -68,6 +69,11 @@ function cp3EnglishLines(e: any): string[] {
   return lines(e?.method, e?.steps, e?.shortcut ?? e?.examSpeedShortcut, e?.finalAnswer ?? e?.answer);
 }
 
+/** Worked, question-specific lines for the CP-003 types whose frozen text skipped the derivation; frozen text otherwise. */
+function cp3Explanation(solveMode: string, input: unknown, language: Lang, answerText: string, frozen: any): string[] {
+  return cp3WorkedLines(solveMode, input, language, answerText) ?? cp3EnglishLines(frozen);
+}
+
 const rows: Tsd001BasicRow[] = [];
 
 for (const r of generateCp003EnglishFrozenRecords() as readonly any[]) {
@@ -75,7 +81,7 @@ for (const r of generateCp003EnglishFrozenRecords() as readonly any[]) {
     cpId: "TSD-CP-003", qlId: String(r.permanentQlId), language: "en", solveMode: String(r.solveMode),
     seed: String(r.seed), difficulty: difficultyLabel(r.difficulty), stem: String(r.stem),
     options: r.options.map(String), correctIndex: Number(r.correctIndex), answerText: String(r.answerText),
-    explanationLines: cp3EnglishLines(r.explanation), fingerprint: String(r.mathematicalFingerprint ?? r.seed), input: r.input,
+    explanationLines: cp3Explanation(String(r.solveMode), r.input, "en", String(r.answerText), r.explanation), fingerprint: String(r.mathematicalFingerprint ?? r.seed), input: r.input,
   });
 }
 for (const r of generateCp003AllApprovedNativeFrozenRows() as readonly any[]) {
@@ -84,7 +90,7 @@ for (const r of generateCp003AllApprovedNativeFrozenRows() as readonly any[]) {
     cpId: "TSD-CP-003", qlId: String(p.permanentQlId), language: p.language as Lang, solveMode: String(p.solveMode),
     seed: String(p.seed), difficulty: difficultyLabel(p.difficulty ?? s.difficulty), stem: String(p.stem),
     options: p.options.map(String), correctIndex: Number(p.correctIndex), answerText: String(p.answerText),
-    explanationLines: cp3EnglishLines(p.explanation), fingerprint: String(p.mathematicalFingerprint ?? p.seed), input: s.input,
+    explanationLines: cp3Explanation(String(p.solveMode), s.input, p.language as Lang, String(p.answerText), p.explanation), fingerprint: String(p.mathematicalFingerprint ?? p.seed), input: s.input,
   });
 }
 for (const r of TSD_CP004_APPROVED_ENGLISH_FROZEN_60Q as readonly any[]) {
