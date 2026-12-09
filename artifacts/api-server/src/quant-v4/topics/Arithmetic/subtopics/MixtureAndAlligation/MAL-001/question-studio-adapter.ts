@@ -348,6 +348,8 @@ export function runMal001QuestionStudioPipeline(
     language?: Mal001QuestionStudioLanguage;
     questionLanguageId?: Mal001QuestionStudioQlId | string;
     seed?: string;
+    /** Audits only: skip the display tidy pass to see the release text as authored. */
+    skipDisplayTidy?: boolean;
   } = {},
 ): Mal001QuestionStudioQuestion {
   if (!MAL_001_QUESTION_STUDIO_CP_IDS.includes(cpId)) {
@@ -372,7 +374,7 @@ export function runMal001QuestionStudioPipeline(
     selectedCpId === "MAL-CP-001"
       ? withCp001StepExplanation(base, localized, language)
       : localized;
-  return withTidyMal001Explanation(explained, language);
+  return input.skipDisplayTidy ? explained : withTidyMal001Explanation(explained, language);
 }
 
 /**
