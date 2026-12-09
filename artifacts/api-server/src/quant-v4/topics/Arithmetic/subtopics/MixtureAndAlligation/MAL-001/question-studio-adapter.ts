@@ -40,6 +40,7 @@ import {
   type MalCp006PermanentReviewQuestion,
 } from "./foundation/cp006-permanent-review-runtime-v1";
 import { buildMalCp001StepExplanation } from "./mal-cp001-step-explanations";
+import { withTidyMal001Explanation } from "./mal-001-display-tidy";
 
 export const MAL_001_QUESTION_STUDIO_CP_IDS = [
   "MAL-CP-001",
@@ -367,8 +368,11 @@ export function runMal001QuestionStudioPipeline(
           base as unknown as Record<string, any>,
           language as Mal001LocalizedLanguage,
         ) as unknown as Mal001QuestionStudioQuestion);
-  if (selectedCpId !== "MAL-CP-001") return localized;
-  return withCp001StepExplanation(base, localized, language);
+  const explained =
+    selectedCpId === "MAL-CP-001"
+      ? withCp001StepExplanation(base, localized, language)
+      : localized;
+  return withTidyMal001Explanation(explained, language);
 }
 
 /**
