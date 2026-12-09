@@ -11,11 +11,11 @@ import type { Rational } from "../shared/exact-rational";
 /* Exact decimals                                                      */
 /* ------------------------------------------------------------------ */
 
-type Dec = { neg: boolean; int: bigint; k: number };
+export type Dec = { neg: boolean; int: bigint; k: number };
 
-const TEN = (n: number) => 10n ** BigInt(n);
+export const TEN = (n: number) => 10n ** BigInt(n);
 
-function dec(text: string): Dec | undefined {
+export function dec(text: string): Dec | undefined {
   const m = /^(-?)(\d+)(?:\.(\d+))?$/u.exec(text.trim().replace(/[−–]/gu, "-"));
   if (!m) return undefined;
   const frac = m[3] ?? "";
@@ -23,7 +23,7 @@ function dec(text: string): Dec | undefined {
 }
 
 /** scaled integer q (value q × 10^-dp) as a decimal string with exactly max(dp,0) places */
-function show(q: bigint, dp: number, neg = false): string {
+export function show(q: bigint, dp: number, neg = false): string {
   const sign = neg && q !== 0n ? "-" : "";
   if (dp <= 0) return sign + (q * TEN(-dp)).toString();
   const s = q.toString().padStart(dp + 1, "0");
@@ -31,7 +31,7 @@ function show(q: bigint, dp: number, neg = false): string {
 }
 
 /** shortest decimal string for value int × 10^-k */
-function showShort(int: bigint, k: number, neg = false): string {
+export function showShort(int: bigint, k: number, neg = false): string {
   let q = int;
   let p = k;
   while (p > 0 && q % 10n === 0n) {
@@ -45,14 +45,14 @@ function rat(int: bigint, k: number, neg = false): Rational {
   return R(neg ? -int : int, TEN(k));
 }
 
-function align(a: Dec, k: number): bigint {
+export function align(a: Dec, k: number): bigint {
   return a.int * TEN(k - a.k);
 }
 
-type Rounded = { next: number; up: boolean; half: boolean; lower: string; upper: string; result: string; value: Rational; q: bigint };
+export type Rounded = { next: number; up: boolean; half: boolean; lower: string; upper: string; result: string; value: Rational; q: bigint };
 
 /** Round |x| to dp places (dp < 0 for tens, hundreds, ...). */
-function roundAbs(x: Dec, dp: number): Rounded | undefined {
+export function roundAbs(x: Dec, dp: number): Rounded | undefined {
   if (dp >= x.k) return undefined;
   const factor = TEN(x.k - dp);
   const q = x.int / factor;
@@ -83,7 +83,7 @@ const ORD_PA = ["ਪਹਿਲਾ", "ਦੂਜਾ", "ਤੀਜਾ", "ਚੌਥਾ
 const ORD_HI_OBL = ["पहले", "दूसरे", "तीसरे", "चौथे", "पाँचवें", "छठे"];
 const ORD_PA_OBL = ["ਪਹਿਲੇ", "ਦੂਜੇ", "ਤੀਜੇ", "ਚੌਥੇ", "ਪੰਜਵੇਂ", "ਛੇਵੇਂ"];
 
-function placeDp(phrase: string): number | undefined {
+export function placeDp(phrase: string): number | undefined {
   const p = phrase.trim().replace(/^the /u, "");
   const named: Record<string, number> = { "nearest integer": 0, "nearest ten": -1, "nearest hundred": -2, "nearest thousand": -3 };
   if (p in named) return named[p];
@@ -94,7 +94,7 @@ function placeDp(phrase: string): number | undefined {
   return undefined;
 }
 
-function placeName(dp: number): Tri | undefined {
+export function placeName(dp: number): Tri | undefined {
   if (dp === 0) return tri("the nearest integer", "निकटतम पूर्णांक", "ਸਭ ਤੋਂ ਨੇੜਲੇ ਪੂਰਨ ਅੰਕ");
   if (dp === -1) return tri("the nearest ten", "निकटतम दस", "ਸਭ ਤੋਂ ਨੇੜਲੇ ਦਸ");
   if (dp === -2) return tri("the nearest hundred", "निकटतम सौ", "ਸਭ ਤੋਂ ਨੇੜਲੇ ਸੌ");
@@ -105,7 +105,7 @@ function placeName(dp: number): Tri | undefined {
   return undefined;
 }
 
-function decidingDigit(dp: number): Tri | undefined {
+export function decidingDigit(dp: number): Tri | undefined {
   if (dp === -3) return tri("hundreds digit", "सैकड़े का अंक", "ਸੈਂਕੜੇ ਦਾ ਅੰਕ");
   if (dp === -2) return tri("tens digit", "दहाई का अंक", "ਦਹਾਈ ਦਾ ਅੰਕ");
   if (dp === -1) return tri("units digit", "इकाई का अंक", "ਇਕਾਈ ਦਾ ਅੰਕ");
@@ -115,7 +115,7 @@ function decidingDigit(dp: number): Tri | undefined {
   return undefined;
 }
 
-function unitText(dp: number) {
+export function unitText(dp: number) {
   return dp > 0 ? show(1n, dp) : TEN(-dp).toString();
 }
 
