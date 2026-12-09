@@ -2,7 +2,7 @@
  * Step-by-step explanations for TMW-CP-001 (basic rate × time = work) and
  * TMW-CP-002 (combined work, LCM total-units method), TMW-CP-003
  * (efficiency), TMW-CP-004 (staged join/leave work) and TMW-CP-005
- * (alternate days and repeating cycles) in English, Hindi and Punjabi, built from each question's own numbers.
+ * (alternate days and repeating cycles) and TMW-CP-006 (workforce and chain rule) in English, Hindi and Punjabi, built from each question's own numbers.
  *
  * Same policy as the TSD step explanations: every builder re-derives the
  * answer from the frozen parameters and returns null if it disagrees with the
@@ -1806,7 +1806,266 @@ const CP005_BUILDERS: Record<string, Builder> = {
   },
 };
 
-const ALL_BUILDERS: Record<string, Builder> = { ...BUILDERS, ...CP002_BUILDERS, ...CP003_BUILDERS, ...CP004_BUILDERS, ...CP005_BUILDERS };
+/* ------------------------------------------------------------------------ */
+/* TMW-CP-006: workforce, man-days and chain rule (M1D1H1E1/W1 = M2D2H2E2/W2) */
+
+type K = "N" | "D" | "H" | "E";
+interface St { N: Fr; D: Fr; H: Fr; E: Fr; W: Fr }
+function st(v: unknown): St | null {
+  if (!v || typeof v !== "object") return null;
+  const o = v as Record<string, unknown>;
+  return { N: parse(o.resources), D: parse(o.days), H: parse(o.hoursPerDay), E: parse(o.efficiency), W: parse(o.work) };
+}
+const isOne = (a: Fr) => a.n === a.d;
+const same = (a: Fr, b: Fr) => a.n === b.n && a.d === b.d;
+/** factors that matter: N and D always; hours when they differ; efficiency when not 1 */
+function keysFor(a: St, b: St, unknown?: K): K[] {
+  const ks: K[] = ["N", "D"];
+  if (!same(a.H, b.H) || unknown === "H") ks.push("H");
+  if (!isOne(a.E) || !isOne(b.E) || unknown === "E") ks.push("E");
+  return ks;
+}
+const prodOf = (s: St, ks: K[]) => ks.reduce((acc, k) => mul(acc, s[k]), ONE);
+const exprOf = (s: St, ks: K[]) => ks.map((k) => (k === "E" ? Fi(s[k]) : F(s[k]))).join(" × ");
+function ruleLine(c: Ctx, ks: K[]): string {
+  const en = { N: "number", D: "days", H: "hours a day", E: "efficiency" };
+  const hi = { N: "संख्या", D: "दिन", H: "प्रतिदिन घंटे", E: "दक्षता" };
+  const pa = { N: "ਗਿਣਤੀ", D: "ਦਿਨ", H: "ਰੋਜ਼ਾਨਾ ਘੰਟੇ", E: "ਕੁਸ਼ਲਤਾ" };
+  return c.t(`Total effort = ${ks.map((k) => en[k]).join(" × ")}. The same job needs the same total effort.`,
+    `कुल श्रम = ${ks.map((k) => hi[k]).join(" × ")}। एक ही काम के लिए कुल श्रम बराबर रहता है।`,
+    `ਕੁੱਲ ਮਿਹਨਤ = ${ks.map((k) => pa[k]).join(" × ")}। ਇੱਕੋ ਕੰਮ ਲਈ ਕੁੱਲ ਮਿਹਨਤ ਬਰਾਬਰ ਰਹਿੰਦੀ ਹੈ।`);
+}
+function effortLine(c: Ctx, label: [string, string, string], s: St, ks: K[]): string {
+  const v = prodOf(s, ks);
+  return c.t(`${label[0]}: ${exprOf(s, ks)} = ${F(v)} units of effort.`,
+    `${label[1]}: ${exprOf(s, ks)} = ${F(v)} श्रम-इकाई।`,
+    `${label[2]}: ${exprOf(s, ks)} = ${F(v)} ਮਿਹਨਤ-ਇਕਾਈਆਂ।`);
+}
+const OLD: [string, string, string] = ["Given plan", "दी गई योजना", "ਦਿੱਤੀ ਯੋਜਨਾ"];
+const NEW: [string, string, string] = ["New plan", "नई योजना", "ਨਵੀਂ ਯੋਜਨਾ"];
+const UNK = {
+  N: ["number needed", "आवश्यक संख्या", "ਲੋੜੀਂਦੀ ਗਿਣਤੀ"],
+  D: ["days needed", "आवश्यक दिन", "ਲੋੜੀਂਦੇ ਦਿਨ"],
+  H: ["hours a day needed", "प्रतिदिन आवश्यक घंटे", "ਰੋਜ਼ਾਨਾ ਲੋੜੀਂਦੇ ਘੰਟੇ"],
+  E: ["efficiency needed", "आवश्यक दक्षता", "ਲੋੜੀਂਦੀ ਕੁਸ਼ਲਤਾ"],
+} as const;
+
+/** solve the new plan's unknown factor from equal (or scaled) total effort */
+function solveFor(c: Ctx, a: St, b: St, k: K, scale: Fr | null, noun = ""): { value: Fr; lines: string[] } {
+  if (!scale) { const w = div(b.W, a.W); if (!isOne(w)) scale = w; }
+  const ks = keysFor(a, b, k);
+  const e1 = prodOf(a, ks);
+  const need = scale ? mul(e1, scale) : e1;
+  const rest = ks.filter((x) => x !== k);
+  const known = prodOf(b, rest);
+  const value = div(need, known);
+  const lines = [ruleLine(c, ks), effortLine(c, OLD, a, ks)];
+  if (scale) lines.push(c.t(`The new job is ${Fi(scale)} times the work, so it needs ${F(e1)} × ${Fi(scale)} = ${F(need)} units of effort.`,
+    `नया काम ${Fi(scale)} गुना है, इसलिए श्रम = ${F(e1)} × ${Fi(scale)} = ${F(need)} इकाई चाहिए।`,
+    `ਨਵਾਂ ਕੰਮ ${Fi(scale)} ਗੁਣਾ ਹੈ, ਇਸ ਲਈ ਮਿਹਨਤ = ${F(e1)} × ${Fi(scale)} = ${F(need)} ਇਕਾਈਆਂ ਚਾਹੀਦੀ ਹੈ।`));
+  if (rest.length > 1) lines.push(c.t(`Known part of the new plan: ${exprOf(b, rest)} = ${F(known)}.`,
+    `नई योजना का ज्ञात भाग: ${exprOf(b, rest)} = ${F(known)}।`,
+    `ਨਵੀਂ ਯੋਜਨਾ ਦਾ ਜਾਣਿਆ ਹਿੱਸਾ: ${exprOf(b, rest)} = ${F(known)}।`));
+  const u = UNK[k];
+  const enName = k === "N" && noun ? `${noun} needed` : u[0];
+  const dv = rest.length === 1 && rest[0] === "D" ? c.dur(known) : F(known);
+  lines.push(c.t(`So the ${enName} = ${F(need)} ÷ ${dv} = ${F(value)}.`, `इसलिए ${u[1]} = ${F(need)} ÷ ${dv} = ${F(value)}।`, `ਇਸ ਲਈ ${u[2]} = ${F(need)} ÷ ${dv} = ${F(value)}।`));
+  return { value, lines };
+}
+const nounOf = (p: Record<string, unknown>) => String((p.context as { resourcePlural?: unknown } | undefined)?.resourcePlural ?? "").replace(/[^a-z -]/giu, "");
+const ratioText = (r: Fr) => `${r.n}:${r.d}`;
+function dimsWork(p: Record<string, unknown>) {
+  const a = frList(p.dimensionsA), b = frList(p.dimensionsB);
+  if (!a.length || a.length !== b.length) return null;
+  const wa = a.reduce((x, y) => mul(x, y), ONE), wb = b.reduce((x, y) => mul(x, y), ONE);
+  return { a, b, wa, wb, ratio: div(wb, wa) };
+}
+function dimsLine(c: Ctx, d: NonNullable<ReturnType<typeof dimsWork>>): string {
+  const ea = d.a.map(F).join(" × "), eb = d.b.map(F).join(" × ");
+  return c.t(`Work is proportional to size: first job ${ea} = ${F(d.wa)}, second job ${eb} = ${F(d.wb)}; ratio = ${F(d.wb)} ÷ ${F(d.wa)} = ${Fi(d.ratio)}.`,
+    `काम आकार के अनुपात में है: पहला काम ${ea} = ${F(d.wa)}, दूसरा काम ${eb} = ${F(d.wb)}; अनुपात = ${F(d.wb)} ÷ ${F(d.wa)} = ${Fi(d.ratio)}।`,
+    `ਕੰਮ ਆਕਾਰ ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਹੈ: ਪਹਿਲਾ ਕੰਮ ${ea} = ${F(d.wa)}, ਦੂਜਾ ਕੰਮ ${eb} = ${F(d.wb)}; ਅਨੁਪਾਤ = ${F(d.wb)} ÷ ${F(d.wa)} = ${Fi(d.ratio)}।`);
+}
+const withStates = (fn: (a: St, b: St, p: Record<string, unknown>, c: Ctx) => TmwStepResult | null): Builder => (p, c) => {
+  const a = st(p.stateA), b = st(p.stateB);
+  return a && b ? fn(a, b, p, c) : null;
+};
+
+const CP006_BUILDERS: Record<string, Builder> = {
+  findRequiredResourceCount: withStates((a, b, _p, c) => { const r = solveFor(c, a, b, "N", null, nounOf(_p)); return { answer: F(r.value), lines: r.lines }; }),
+  findRequiredDays: withStates((a, b, _p, c) => { const r = solveFor(c, a, b, "D", null); return { answer: F(r.value), lines: r.lines }; }),
+  findRequiredDailyHours: withStates((a, b, _p, c) => { const r = solveFor(c, a, b, "H", null); return { answer: F(r.value), lines: r.lines }; }),
+  findRelativeEfficiency: withStates((a, b, _p, c) => { const r = solveFor(c, a, b, "E", null); return { answer: F(r.value), lines: r.lines }; }),
+  findOriginalWorkforceFromChangedSchedule: withStates((a, b, _p, c) => {
+    const ks = keysFor(a, b), rest = ks.filter((k) => k !== "N");
+    const e2 = prodOf(b, ks), known = prodOf(a, rest), n1 = div(e2, known);
+    return {
+      answer: F(n1),
+      lines: [ruleLine(c, ks),
+        c.t(`Actual: ${exprOf(b, ks)} = ${F(e2)} units of effort.`, `वास्तविक: ${exprOf(b, ks)} = ${F(e2)} श्रम-इकाई।`, `ਅਸਲ: ${exprOf(b, ks)} = ${F(e2)} ਮਿਹਨਤ-ਇਕਾਈਆਂ।`),
+        c.t(`Planned: original number × ${exprOf(a, rest)} = ${F(e2)}, so original number = ${F(e2)} ÷ ${F(known)} = ${F(n1)}.`,
+          `योजना: मूल संख्या × ${exprOf(a, rest)} = ${F(e2)}, इसलिए मूल संख्या = ${F(e2)} ÷ ${F(known)} = ${F(n1)}।`,
+          `ਯੋਜਨਾ: ਮੂਲ ਗਿਣਤੀ × ${exprOf(a, rest)} = ${F(e2)}, ਇਸ ਲਈ ਮੂਲ ਗਿਣਤੀ = ${F(e2)} ÷ ${F(known)} = ${F(n1)}।`)],
+    };
+  }),
+  findAdditionalWorkersForDeadline: withStates((a, b, _p, c) => {
+    const r = solveFor(c, a, b, "N", null, nounOf(_p)), extra = sub(r.value, a.N);
+    if (extra.n <= 0) return null;
+    return { answer: F(extra), lines: [...r.lines, c.t(`Extra to hire = ${F(r.value)} − ${F(a.N)} = ${F(extra)}.`, `अतिरिक्त = ${F(r.value)} − ${F(a.N)} = ${F(extra)}।`, `ਵਾਧੂ = ${F(r.value)} − ${F(a.N)} = ${F(extra)}।`)] };
+  }),
+  findWorkersRemovedForDelay: withStates((a, b, _p, c) => {
+    const r = solveFor(c, a, b, "N", null, nounOf(_p)), gone = sub(a.N, r.value);
+    if (gone.n <= 0) return null;
+    return { answer: F(gone), lines: [...r.lines, c.t(`Can be withdrawn = ${F(a.N)} − ${F(r.value)} = ${F(gone)}.`, `हटाए जा सकते हैं = ${F(a.N)} − ${F(r.value)} = ${F(gone)}।`, `ਹਟਾਏ ਜਾ ਸਕਦੇ ਹਨ = ${F(a.N)} − ${F(r.value)} = ${F(gone)}।`)] };
+  }),
+  findOvertimeHoursForDeadline: withStates((a, b, _p, c) => {
+    const r = solveFor(c, a, b, "H", null), ot = sub(r.value, a.H);
+    if (ot.n <= 0) return null;
+    return { answer: F(ot), lines: [...r.lines, c.t(`Overtime = ${F(r.value)} − ${F(a.H)} = ${F(ot)} hours a day.`, `अतिरिक्त समय = ${F(r.value)} − ${F(a.H)} = प्रतिदिन ${F(ot)} घंटे।`, `ਵਾਧੂ ਸਮਾਂ = ${F(r.value)} − ${F(a.H)} = ਰੋਜ਼ਾਨਾ ${F(ot)} ਘੰਟੇ।`)] };
+  }),
+  findPercentScheduleDelay: withStates((a, b, _p, c) => {
+    const r = solveFor(c, a, b, "D", null), inc = div(sub(r.value, a.D), a.D);
+    if (inc.n <= 0) return null;
+    return { answer: P(inc), lines: [...r.lines, c.t(`Increase = (${F(r.value)} − ${F(a.D)}) ÷ ${F(a.D)} × 100 = ${P(inc)}.`, `वृद्धि = (${F(r.value)} − ${F(a.D)}) ÷ ${F(a.D)} × 100 = ${P(inc)}।`, `ਵਾਧਾ = (${F(r.value)} − ${F(a.D)}) ÷ ${F(a.D)} × 100 = ${P(inc)}।`)] };
+  }),
+  findCompletionTimeAfterAbsenteeism: withStates((a, b, p, c) => {
+    const pct = parse(p.absentPercent), active = mul(a.N, sub(ONE, div(pct, HUNDRED)));
+    const ks = keysFor(a, b).filter((k) => k !== "N" && k !== "D"), e1 = mul(a.N, a.D), d = div(e1, active);
+    if (ks.length) return null;
+    return {
+      answer: F(d),
+      lines: [
+        c.t(`Present = ${F(a.N)} × (1 − ${F(pct)}/100) = ${F(active)}.`, `उपस्थित = ${F(a.N)} × (1 − ${F(pct)}/100) = ${F(active)}।`, `ਹਾਜ਼ਰ = ${F(a.N)} × (1 − ${F(pct)}/100) = ${F(active)}।`),
+        c.t(`Total effort = ${F(a.N)} × ${F(a.D)} = ${F(e1)} units, the same for any team size.`, `कुल श्रम = ${F(a.N)} × ${F(a.D)} = ${F(e1)} इकाई, टीम छोटी हो या बड़ी।`, `ਕੁੱਲ ਮਿਹਨਤ = ${F(a.N)} × ${F(a.D)} = ${F(e1)} ਇਕਾਈਆਂ, ਟੀਮ ਛੋਟੀ ਹੋਵੇ ਜਾਂ ਵੱਡੀ।`),
+        c.t(`Days = ${F(e1)} ÷ ${F(active)} = ${c.dur(d)}.`, `दिन = ${F(e1)} ÷ ${F(active)} = ${c.dur(d)}।`, `ਦਿਨ = ${F(e1)} ÷ ${F(active)} = ${c.dur(d)}।`),
+      ],
+    };
+  }),
+  findWorkQuantity: withStates((a, b, _p, c) => {
+    const ks = keysFor(a, b).filter((k) => k !== "E");
+    const e1 = prodOf(a, ks), per = div(a.W, e1), e2 = prodOf(b, ks), w2 = mul(per, e2);
+    return {
+      answer: F(w2),
+      lines: [
+        c.t(`Output per unit of effort = ${F(a.W)} ÷ (${exprOf(a, ks)}) = ${F(a.W)} ÷ ${F(e1)} = ${F(per)}.`, `प्रति श्रम-इकाई उत्पादन = ${F(a.W)} ÷ (${exprOf(a, ks)}) = ${F(a.W)} ÷ ${F(e1)} = ${F(per)}।`, `ਪ੍ਰਤੀ ਮਿਹਨਤ-ਇਕਾਈ ਉਤਪਾਦਨ = ${F(a.W)} ÷ (${exprOf(a, ks)}) = ${F(a.W)} ÷ ${F(e1)} = ${F(per)}।`),
+        c.t(`New effort = ${exprOf(b, ks)} = ${F(e2)}.`, `नया श्रम = ${exprOf(b, ks)} = ${F(e2)}।`, `ਨਵੀਂ ਮਿਹਨਤ = ${exprOf(b, ks)} = ${F(e2)}।`),
+        c.t(`Output = ${F(e2)} × ${F(per)} = ${F(w2)}.`, `उत्पादन = ${F(e2)} × ${F(per)} = ${F(w2)}।`, `ਉਤਪਾਦਨ = ${F(e2)} × ${F(per)} = ${F(w2)}।`),
+      ],
+    };
+  }),
+  findWorkQuantityRatio: withStates((a, b, _p, c) => {
+    const ks = keysFor(a, b), e1 = prodOf(a, ks), e2 = prodOf(b, ks), r = div(e2, e1);
+    return {
+      answer: ratioText(r),
+      lines: [ruleLine(c, ks), effortLine(c, ["Plan I", "पहली योजना", "ਪਹਿਲੀ ਯੋਜਨਾ"], a, ks), effortLine(c, ["Plan II", "दूसरी योजना", "ਦੂਜੀ ਯੋਜਨਾ"], b, ks),
+        c.t(`Plan II : Plan I = ${F(e2)} : ${F(e1)} = ${ratioText(r)}.`, `दूसरी योजना : पहली योजना = ${F(e2)} : ${F(e1)} = ${ratioText(r)}।`, `ਦੂਜੀ ਯੋਜਨਾ : ਪਹਿਲੀ ਯੋਜਨਾ = ${F(e2)} : ${F(e1)} = ${ratioText(r)}।`)],
+    };
+  }),
+  findPercentWorkCompletedFromResourceHours: withStates((a, b, _p, c) => {
+    const ks = keysFor(a, b), e1 = prodOf(a, ks), e2 = prodOf(b, ks), f = div(e2, e1);
+    if (f.n > f.d) return null;
+    return {
+      answer: P(f),
+      lines: [ruleLine(c, ks), c.t(`Whole job: ${exprOf(a, ks)} = ${F(e1)} units.`, `पूरा काम: ${exprOf(a, ks)} = ${F(e1)} इकाई।`, `ਪੂਰਾ ਕੰਮ: ${exprOf(a, ks)} = ${F(e1)} ਇਕਾਈਆਂ।`),
+        c.t(`Done: ${exprOf(b, ks)} = ${F(e2)} units.`, `किया गया: ${exprOf(b, ks)} = ${F(e2)} इकाई।`, `ਕੀਤਾ: ${exprOf(b, ks)} = ${F(e2)} ਇਕਾਈਆਂ।`),
+        c.t(`Share done = ${F(e2)} ÷ ${F(e1)} × 100 = ${P(f)}.`, `पूरा हुआ भाग = ${F(e2)} ÷ ${F(e1)} × 100 = ${P(f)}।`, `ਪੂਰਾ ਹੋਇਆ ਹਿੱਸਾ = ${F(e2)} ÷ ${F(e1)} × 100 = ${P(f)}।`)],
+    };
+  }),
+  findRemainingDaysFromActualProgress: (p, c) => {
+    const d = parse(p.elapsedDays), f = parse(p.completedFraction), per = div(f, d), left = sub(ONE, f), days = div(left, per);
+    if (left.n <= 0) return null;
+    return {
+      answer: F(days),
+      lines: [
+        c.t(`Work per day = ${F(f)} ÷ ${F(d)} = ${F(per)}.`, `प्रति दिन काम = ${F(f)} ÷ ${F(d)} = ${F(per)}।`, `ਪ੍ਰਤੀ ਦਿਨ ਕੰਮ = ${F(f)} ÷ ${F(d)} = ${F(per)}।`),
+        c.t(`Work left = 1 − ${F(f)} = ${F(left)}.`, `बचा काम = 1 − ${F(f)} = ${F(left)}।`, `ਬਾਕੀ ਕੰਮ = 1 − ${F(f)} = ${F(left)}।`),
+        c.t(`More days = ${F(left)} ÷ ${F(per)} = ${c.dur(days)}.`, `और दिन = ${F(left)} ÷ ${F(per)} = ${c.dur(days)}।`, `ਹੋਰ ਦਿਨ = ${F(left)} ÷ ${F(per)} = ${c.dur(days)}।`),
+      ],
+    };
+  },
+  findExtraWorkersFromPlannedVsActualProgress: withStates((a, _b, p, c) => {
+    const d = parse(p.elapsedDays), f = parse(p.completedFraction), md = mul(a.N, d);
+    const left = sub(ONE, f), dLeft = sub(a.D, d), mdLeft = div(mul(left, md), f), need = div(mdLeft, dLeft), extra = sub(need, a.N);
+    if (dLeft.n <= 0 || extra.n <= 0) return null;
+    return {
+      answer: F(extra),
+      lines: [
+        c.t(`In ${c.dur(d)}, ${F(a.N)} × ${F(d)} = ${F(md)} units of effort did ${F(f)} of the work.`, `${c.durO(d)} में ${F(a.N)} × ${F(d)} = ${F(md)} श्रम-इकाई से काम का ${F(f)} भाग हुआ।`, `${c.durO(d)} ਵਿੱਚ ${F(a.N)} × ${F(d)} = ${F(md)} ਮਿਹਨਤ-ਇਕਾਈਆਂ ਨਾਲ ਕੰਮ ਦਾ ${F(f)} ਹਿੱਸਾ ਹੋਇਆ।`),
+        c.t(`Work left = 1 − ${F(f)} = ${F(left)}, which needs ${F(md)} × ${F(left)} ÷ ${F(f)} = ${F(mdLeft)} units.`, `बचा काम = 1 − ${F(f)} = ${F(left)}, इसके लिए ${F(md)} × ${F(left)} ÷ ${F(f)} = ${F(mdLeft)} इकाई चाहिए।`, `ਬਾਕੀ ਕੰਮ = 1 − ${F(f)} = ${F(left)}, ਇਸ ਲਈ ${F(md)} × ${F(left)} ÷ ${F(f)} = ${F(mdLeft)} ਇਕਾਈਆਂ ਚਾਹੀਦੀਆਂ ਹਨ।`),
+        c.t(`Days left = ${F(a.D)} − ${F(d)} = ${F(dLeft)}, so number needed = ${F(mdLeft)} ÷ ${F(dLeft)} = ${F(need)}.`, `बचे दिन = ${F(a.D)} − ${F(d)} = ${F(dLeft)}, इसलिए आवश्यक संख्या = ${F(mdLeft)} ÷ ${F(dLeft)} = ${F(need)}।`, `ਬਾਕੀ ਦਿਨ = ${F(a.D)} − ${F(d)} = ${F(dLeft)}, ਇਸ ਲਈ ਲੋੜੀਂਦੀ ਗਿਣਤੀ = ${F(mdLeft)} ÷ ${F(dLeft)} = ${F(need)}।`),
+        c.t(`Extra to hire = ${F(need)} − ${F(a.N)} = ${F(extra)}.`, `अतिरिक्त = ${F(need)} − ${F(a.N)} = ${F(extra)}।`, `ਵਾਧੂ = ${F(need)} − ${F(a.N)} = ${F(extra)}।`),
+      ],
+    };
+  }),
+  findShiftCountForProductionTarget: withStates((a, b, _p, c) => {
+    const per = mul(b.N, a.E), s = div(b.W, per);
+    return {
+      answer: F(s),
+      lines: [
+        c.t(`Output per shift = ${F(b.N)} × ${F(a.E)} = ${F(per)}.`, `प्रति पाली उत्पादन = ${F(b.N)} × ${F(a.E)} = ${F(per)}।`, `ਪ੍ਰਤੀ ਸ਼ਿਫ਼ਟ ਉਤਪਾਦਨ = ${F(b.N)} × ${F(a.E)} = ${F(per)}।`),
+        c.t(`Shifts = ${F(b.W)} ÷ ${F(per)} = ${F(s)}.`, `पालियाँ = ${F(b.W)} ÷ ${F(per)} = ${F(s)}।`, `ਸ਼ਿਫ਼ਟਾਂ = ${F(b.W)} ÷ ${F(per)} = ${F(s)}।`),
+      ],
+    };
+  }),
+  findDimensionalWorkRatio: (p, c) => {
+    const d = dimsWork(p);
+    return d && { answer: ratioText(d.ratio), lines: [dimsLine(c, d), c.t(`Second : first = ${ratioText(d.ratio)}.`, `दूसरा : पहला = ${ratioText(d.ratio)}।`, `ਦੂਜਾ : ਪਹਿਲਾ = ${ratioText(d.ratio)}।`)] };
+  },
+  findWorkersForChangedDimensions: withStates((a, b, p, c) => {
+    const d = dimsWork(p);
+    if (!d) return null;
+    const r = solveFor(c, a, b, "N", d.ratio, nounOf(p));
+    return { answer: F(r.value), lines: [dimsLine(c, d), ...r.lines] };
+  }),
+  findDaysForChangedDimensions: withStates((a, b, p, c) => {
+    const d = dimsWork(p);
+    if (!d) return null;
+    const r = solveFor(c, a, b, "D", d.ratio);
+    return { answer: F(r.value), lines: [dimsLine(c, d), ...r.lines] };
+  }),
+  findResourceDurationAfterPopulationChange: (p, c) => {
+    const n1 = parse(p.initialPopulation), n2 = parse(p.changedPopulation), e = parse(p.elapsedBeforePopulationChange);
+    const a = st(p.stateA);
+    if (!a) return null;
+    const leftDays = sub(a.D, e), stock = mul(n1, leftDays), d = div(stock, n2);
+    if (leftDays.n <= 0) return null;
+    return {
+      answer: F(d),
+      lines: [
+        c.t(`After ${c.dur(e)}, the food left would feed ${F(n1)} people for ${F(a.D)} − ${F(e)} = ${c.dur(leftDays)}.`, `${c.dur(e)} बाद बचा भोजन ${F(n1)} लोगों के लिए ${F(a.D)} − ${F(e)} = ${c.dur(leftDays)} चलता।`, `${c.dur(e)} ਬਾਅਦ ਬਚਿਆ ਭੋਜਨ ${F(n1)} ਲੋਕਾਂ ਲਈ ${F(a.D)} − ${F(e)} = ${c.dur(leftDays)} ਚੱਲਦਾ।`),
+        c.t(`Food left = ${F(n1)} × ${F(leftDays)} = ${F(stock)} person-days.`, `बचा भोजन = ${F(n1)} × ${F(leftDays)} = ${F(stock)} व्यक्ति-दिन।`, `ਬਚਿਆ ਭੋਜਨ = ${F(n1)} × ${F(leftDays)} = ${F(stock)} ਵਿਅਕਤੀ-ਦਿਨ।`),
+        c.t(`For ${F(n2)} people it lasts ${F(stock)} ÷ ${F(n2)} = ${c.dur(d)}.`, `${F(n2)} लोगों के लिए यह ${F(stock)} ÷ ${F(n2)} = ${c.dur(d)} चलेगा।`, `${F(n2)} ਲੋਕਾਂ ਲਈ ਇਹ ${F(stock)} ÷ ${F(n2)} = ${c.dur(d)} ਚੱਲੇਗਾ।`),
+      ],
+    };
+  },
+  findCompletionWithBatchWorkerAdditions: withStates((a, _b, p, c) => {
+    const total = mul(a.N, a.D), n0 = parse(p.initialBatchResources), step = parse(p.batchAddition);
+    let done = fr(0), day = 0, crew = n0;
+    const crews: Fr[] = [];
+    while (sub(total, done).n > 0 && day < 60) { crews.push(crew); done = add(done, crew); crew = add(crew, step); day++; }
+    if (day >= 60) return null;
+    const over = sub(done, total), last = crews.at(-1)!;
+    const T = over.n === 0 ? fr(day) : add(fr(day - 1), div(sub(last, over), last));
+    return {
+      answer: F(T),
+      lines: [
+        c.t(`Total work = ${F(a.N)} × ${F(a.D)} = ${F(total)} units (one unit = one person for one day).`, `कुल काम = ${F(a.N)} × ${F(a.D)} = ${F(total)} इकाई (एक इकाई = एक व्यक्ति का एक दिन)।`, `ਕੁੱਲ ਕੰਮ = ${F(a.N)} × ${F(a.D)} = ${F(total)} ਇਕਾਈਆਂ (ਇੱਕ ਇਕਾਈ = ਇੱਕ ਵਿਅਕਤੀ ਦਾ ਇੱਕ ਦਿਨ)।`),
+        c.t(`Day by day the team is ${crews.map(F).join(", ")}; running total ${plus(crews)} = ${F(done)}.`, `हर दिन टीम: ${crews.map(F).join(", ")}; कुल ${plus(crews)} = ${F(done)}।`, `ਹਰ ਦਿਨ ਟੀਮ: ${crews.map(F).join(", ")}; ਕੁੱਲ ${plus(crews)} = ${F(done)}।`),
+        over.n === 0
+          ? c.t(`This reaches ${F(total)} exactly at the end of day ${day}, so it takes ${c.dur(T)}.`, `यह ठीक ${day}वें दिन के अंत में ${F(total)} होता है, इसलिए ${c.dur(T)} लगते हैं।`, `ਇਹ ਠੀਕ ${day}ਵੇਂ ਦਿਨ ਦੇ ਅੰਤ ਤੇ ${F(total)} ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ ${c.dur(T)} ਲੱਗਦੇ ਹਨ।`)
+          : c.t(`On the last day only ${F(sub(last, over))} of ${F(last)} units are needed, so time = ${day - 1} + ${F(sub(last, over))}/${F(last)} = ${c.dur(T)}.`, `आखिरी दिन ${F(last)} में से केवल ${F(sub(last, over))} इकाई चाहिए, इसलिए समय = ${day - 1} + ${F(sub(last, over))}/${F(last)} = ${c.dur(T)}।`, `ਆਖ਼ਰੀ ਦਿਨ ${F(last)} ਵਿੱਚੋਂ ਸਿਰਫ਼ ${F(sub(last, over))} ਇਕਾਈਆਂ ਚਾਹੀਦੀਆਂ ਹਨ, ਇਸ ਲਈ ਸਮਾਂ = ${day - 1} + ${F(sub(last, over))}/${F(last)} = ${c.dur(T)}।`),
+      ],
+    };
+  }),
+  findEquivalentResourceTime: withStates((a, _b, _p, c) => {
+    const v = mul(a.N, a.D);
+    return { answer: F(v), lines: [
+      c.t(`Equivalent effort = number × time.`, `समतुल्य श्रम = संख्या × समय।`, `ਬਰਾਬਰ ਮਿਹਨਤ = ਗਿਣਤੀ × ਸਮਾਂ।`),
+      c.t(`= ${F(a.N)} × ${F(a.D)} = ${F(v)}.`, `= ${F(a.N)} × ${F(a.D)} = ${F(v)}।`, `= ${F(a.N)} × ${F(a.D)} = ${F(v)}।`)] };
+  }),
+};
+
+const ALL_BUILDERS: Record<string, Builder> = { ...BUILDERS, ...CP002_BUILDERS, ...CP003_BUILDERS, ...CP004_BUILDERS, ...CP005_BUILDERS, ...CP006_BUILDERS };
 
 export const TMW_STEP_EXPLANATION_SOLVE_MODES: readonly string[] = Object.freeze(Object.keys(ALL_BUILDERS));
 
@@ -1824,7 +2083,7 @@ export function buildTmwStepExplanation(
   const builder = ALL_BUILDERS[solveMode];
   if (!builder || !parameters || typeof parameters !== "object") return null;
   const params = parameters as Record<string, unknown>;
-  const unitKey = String(params.timeUnit ?? "") as UnitKey;
+  const unitKey = String(params.timeUnit ?? "day") as UnitKey;
   const unit = UNITS[unitKey];
   if (!unit) return null;
   const t: Pick = (en, hi, pa) => (language === "en" ? en : language === "hi" ? hi : pa);
