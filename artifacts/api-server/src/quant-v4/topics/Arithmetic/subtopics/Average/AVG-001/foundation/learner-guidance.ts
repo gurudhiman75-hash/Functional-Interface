@@ -26,7 +26,28 @@ const QUANTITIES = {
   amount: { en: "amount", hi: "राशि", hiOf: "की", pa: "ਰਕਮ", paOf: "ਦੀ" },
 } satisfies Record<string, Quantity>;
 
+/** CP-006 v2 stories: scenario key → [what is averaged, what the groups are]. */
+const CP006: Record<string, [keyof typeof QUANTITIES, string]> = {
+  schoolSections: ["marks", "section"], companyDepartments: ["salary", "department"], regionalBranches: ["sales", "region"],
+  factoryUnits: ["output", "unit"], tournamentTeams: ["runs", "team"], villageGroups: ["age", "colony"],
+  warehouseBatches: ["weight", "consignment"], districtFarmClusters: ["yield", "block"], hospitalWards: ["age", "ward"],
+  depotRoutes: ["passengers", "route"],
+};
+/** CP-006 members (plural oblique), for "the remaining 57 students"-style questions. */
+const CP006_MEMBERS: Record<string, Lang3> = {
+  schoolSections: { en: "students", hi: "विद्यार्थियों", pa: "ਵਿਦਿਆਰਥੀਆਂ" }, companyDepartments: { en: "employees", hi: "कर्मचारियों", pa: "ਕਰਮਚਾਰੀਆਂ" },
+  regionalBranches: { en: "shops", hi: "दुकानों", pa: "ਦੁਕਾਨਾਂ" }, factoryUnits: { en: "machines", hi: "मशीनों", pa: "ਮਸ਼ੀਨਾਂ" },
+  tournamentTeams: { en: "players", hi: "खिलाड़ियों", pa: "ਖਿਡਾਰੀਆਂ" }, villageGroups: { en: "residents", hi: "निवासियों", pa: "ਵਸਨੀਕਾਂ" },
+  warehouseBatches: { en: "parcels", hi: "पार्सलों", pa: "ਪਾਰਸਲਾਂ" }, districtFarmClusters: { en: "farms", hi: "खेतों", pa: "ਖੇਤਾਂ" },
+  hospitalWards: { en: "patients", hi: "मरीज़ों", pa: "ਮਰੀਜ਼ਾਂ" }, depotRoutes: { en: "trips", hi: "फेरों", pa: "ਗੇੜਿਆਂ" },
+};
+function cp006(pkg: Avg001QuestionPackage) {
+  return pkg.canonicalProblemId === "AVG-CP-006" ? CP006[pkg.parameters.scenarioVariant.split("_")[0]!] : undefined;
+}
+
 export function avg001Quantity(pkg: Avg001QuestionPackage): Quantity | undefined {
+  const story = cp006(pkg);
+  if (story) return QUANTITIES[story[0]];
   const scenario = pkg.parameters.scenarioVariant;
   const domain = pkg.parameters.contextDomain;
   const unit = detectAvg001UnitKind(pkg.stem, pkg.language, "AVERAGE");
@@ -68,6 +89,10 @@ const NOUNS: Record<string, GroupNoun> = {
   unit: { en: "unit", hi: "इकाई", hiFem: true, pa: "ਇਕਾਈ", paFem: true },
   ward: { en: "ward", hi: "वार्ड", hiFem: false, pa: "ਵਾਰਡ", paFem: false },
   route: { en: "route", hi: "मार्ग", hiFem: false, pa: "ਰੂਟ", paFem: false },
+  region: { en: "region", hi: "क्षेत्र", hiFem: false, pa: "ਖੇਤਰ", paFem: false },
+  colony: { en: "colony", hi: "बस्ती", hiFem: true, pa: "ਬਸਤੀ", paFem: true },
+  consignment: { en: "consignment", hi: "खेप", hiFem: true, pa: "ਖੇਪ", paFem: true },
+  block: { en: "block", hi: "ब्लॉक", hiFem: false, pa: "ਬਲਾਕ", paFem: false },
   group: { en: "group", hi: "समूह", hiFem: false, pa: "ਸਮੂਹ", paFem: false },
 };
 const PAIRS: Array<[RegExp, [Lang3, Lang3]]> = [
@@ -103,7 +128,17 @@ function groupNoun(scenario: string): GroupNoun {
 export function avg001GroupName(pkg: Avg001QuestionPackage, index: number): Lang3 {
   const scenario = pkg.parameters.scenarioVariant;
   for (const [pattern, pair] of PAIRS) if (pattern.test(scenario) && index < 2) return pair[index]!;
-  const noun = groupNoun(scenario);
+  const story = cp006(pkg);
+  const members = CP006_MEMBERS[scenario.split("_")[0]!];
+  if (story && members && pkg.solveMode === "findMissingLowerLevelAverage") {
+    const counts = pkg.parameters.values.subgroupCounts ?? [];
+    const count = Number(counts[index]);
+    const last = index === counts.length - 1;
+    return last
+      ? { en: `the remaining ${count} ${members.en}`, hi: `शेष ${count} ${members.hi}`, pa: `ਬਾਕੀ ${count} ${members.pa}` }
+      : { en: `the ${count} ${members.en}`, hi: `${count} ${members.hi}`, pa: `${count} ${members.pa}` };
+  }
+  const noun = story ? NOUNS[story[1]]! : groupNoun(scenario);
   return {
     en: `the ${ORDINALS_EN[index] ?? `${index + 1}th`} ${noun.en}`,
     hi: `${ORDINALS_HI[index]?.[noun.hiFem ? 1 : 0] ?? ""} ${noun.hi}`.trim(),

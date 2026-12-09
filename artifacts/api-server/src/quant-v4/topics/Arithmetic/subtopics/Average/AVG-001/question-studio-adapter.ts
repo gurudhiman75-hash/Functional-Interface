@@ -7,6 +7,7 @@ import { runAvg001EditorialV2Pipeline } from "./foundation/editorial-v2-release"
 import { runAvg001LocalizedRelease } from "./foundation/localized-release";
 import { applyAvg001CompleteLearnerExplanation } from "./foundation/complete-learner-explanation";
 import { applyAvg001Delivery } from "./foundation/delivery-finalizer";
+import { runAvg001Cp006V2Pipeline } from "./foundation/cp006-v2-runtime";
 
 export const AVG_001_QUESTION_STUDIO_CP_IDS = [
   "AVG-CP-001",
@@ -70,18 +71,17 @@ export function runAvg001QuestionStudioPipeline(
   }
 
   // English is the answer-key authority: hi/pa reuse its option values and order.
-  const english = applyAvg001CompleteLearnerExplanation(runAvg001EditorialV2Pipeline({
-    questionLanguageId,
-    seed: input.seed,
-    language: "en",
-  }));
+  // CP-006 uses the native v2 runtime in every language (asymmetric data, native hi/pa stems).
+  const seed = input.seed ?? `avg-001-question-studio:${questionLanguageId}`;
+  const cp006 = cpId === "AVG-CP-006";
+  const english = applyAvg001CompleteLearnerExplanation(cp006
+    ? runAvg001Cp006V2Pipeline({ questionLanguageId, seed, language: "en" })
+    : runAvg001EditorialV2Pipeline({ questionLanguageId, seed: input.seed, language: "en" }));
   if (language === "en") return applyAvg001Delivery(english);
 
-  const localized = applyAvg001CompleteLearnerExplanation(runAvg001LocalizedRelease({
-    questionLanguageId,
-    seed: input.seed,
-    language,
-  }));
+  const localized = applyAvg001CompleteLearnerExplanation(cp006
+    ? runAvg001Cp006V2Pipeline({ questionLanguageId, seed, language })
+    : runAvg001LocalizedRelease({ questionLanguageId, seed: input.seed, language }));
   return applyAvg001Delivery(localized, english);
 }
 

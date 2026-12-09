@@ -194,18 +194,23 @@ export function applyAvg001CompleteLearnerExplanation(pkg: Avg001QuestionPackage
       const three = mode === "findMissingSubgroupCount";
       const counts = hierarchy ? v.subgroupCounts! : [v.knownGroupCount!];
       const averages = hierarchy ? v.subgroupAverages! : [v.knownGroupAverage!, v.unknownGroupAverage!];
-      const knownCounts = (three ? counts.slice(0, 2) : counts.slice(0, 1)).map(n);
+      // CP-006: every group except the last is known; the last group's size is asked.
+      const knownCounts = (hierarchy ? counts.slice(0, -1) : three ? counts.slice(0, 2) : counts.slice(0, 1)).map(n);
       const knownTotal = sum(knownCounts.map((count, i) => multiply(count, averages[i]!)));
       const knownCount = sum(knownCounts);
       const combined = hierarchy ? get("overallAverage") : get("combinedAverage");
-      const unknownAverage = hierarchy ? averages[2]! : v.unknownGroupAverage!;
+      const unknownAverage = hierarchy ? averages[averages.length - 1]! : v.unknownGroupAverage!;
       idea = t("Let n be the missing group size. The sum of the group totals must equal the combined average multiplied by the combined count.", "जिस समूह की संख्या पूछी गई है, उसे n मानें। सभी समूहों का कुल, संयुक्त औसत और कुल संख्या के गुणनफल के बराबर होगा।", "ਜਿਸ ਸਮੂਹ ਦੀ ਗਿਣਤੀ ਪੁੱਛੀ ਹੈ, ਉਸ ਨੂੰ n ਮੰਨੋ। ਸਾਰੇ ਸਮੂਹਾਂ ਦਾ ਕੁੱਲ, ਸਾਂਝੀ ਔਸਤ ਅਤੇ ਕੁੱਲ ਗਿਣਤੀ ਦੇ ਗੁਣਨਫਲ ਦੇ ਬਰਾਬਰ ਹੋਵੇਗਾ।");
       knownCounts.forEach((c, i) => prep.push(step(avg001GroupTotalLabel(pkg, i), `${f(c)} \\times ${f(averages[i]!)}`, multiply(c, averages[i]!))));
       if (knownCounts.length > 1) prep.push(step(t("Known groups together", "ज्ञात समूहों का कुल मिलाकर", "ਪਤਾ ਸਮੂਹਾਂ ਦਾ ਕੁੱਲ ਮਿਲਾ ਕੇ"), knownCounts.map((c, i) => f(multiply(c, averages[i]!))).join(" + "), knownTotal));
       prep.push(`$$${f(knownTotal)} + ${f(unknownAverage)}n = ${f(combined)}(${f(knownCount)} + n)$$`);
-      const numerator = subtract(multiply(combined, knownCount), knownTotal), denominator = subtract(unknownAverage, combined);
-      prep.push(`$$(${f(unknownAverage)} - ${f(combined)})n = ${f(combined)} \\times ${f(knownCount)} - ${f(knownTotal)} = ${f(numerator)}$$`);
-      finish(avg001GroupCountLabel(pkg, knownCounts.length), `${f(numerator)} \\div (${f(denominator)})`, divide(numerator, denominator)); break;
+      let numerator = subtract(multiply(combined, knownCount), knownTotal), denominator = subtract(unknownAverage, combined);
+      if (denominator.numerator < 0) {
+        // Keep both sides positive when the missing group sits below the combined average.
+        numerator = subtract(knownTotal, multiply(combined, knownCount)); denominator = subtract(combined, unknownAverage);
+        prep.push(`$$(${f(combined)} - ${f(unknownAverage)})n = ${f(knownTotal)} - ${f(combined)} \\times ${f(knownCount)} = ${f(numerator)}$$`);
+      } else prep.push(`$$(${f(unknownAverage)} - ${f(combined)})n = ${f(combined)} \\times ${f(knownCount)} - ${f(knownTotal)} = ${f(numerator)}$$`);
+      finish(avg001GroupCountLabel(pkg, knownCounts.length), `${f(numerator)} \\div ${f(denominator)}`, divide(numerator, denominator)); break;
     }
     case "findMissingGroupAverage":
     case "findMissingSectionAverage":
@@ -485,9 +490,9 @@ export function applyAvg001CompleteLearnerExplanation(pkg: Avg001QuestionPackage
         if (findCount) {
           const counts = hierarchy ? v.subgroupCounts! : [v.knownGroupCount!];
           const averages = hierarchy ? v.subgroupAverages! : [v.knownGroupAverage!, v.unknownGroupAverage!];
-          const known = mode === "findMissingSubgroupCount" ? 2 : 1;
+          const known = hierarchy ? counts.length - 1 : mode === "findMissingSubgroupCount" ? 2 : 1;
           knownCounts = counts.slice(0, known).map(n); knownAverages = averages.slice(0, known);
-          other = hierarchy ? averages[2]! : v.unknownGroupAverage!;
+          other = hierarchy ? averages[averages.length - 1]! : v.unknownGroupAverage!;
         } else {
           const counts = (hierarchy ? v.subgroupCounts! : v.groupCounts!).map(n);
           const averages = hierarchy ? v.subgroupAverages! : v.groupAverages!;
@@ -496,21 +501,48 @@ export function applyAvg001CompleteLearnerExplanation(pkg: Avg001QuestionPackage
           other = counts[index]!;
         }
         const shortfall = sum(knownCounts.map((c, i) => multiply(c, subtract(combined, knownAverages[i]!))));
-        const terms = knownCounts.map((c, i) => `${f(c)} \\times (${f(combined)} - ${f(knownAverages[i]!)})`).join(" + ");
+        // Sign-aware: describe the known groups as "below" or "above" the combined average.
+        const below = shortfall.numerator >= 0;
+        const gap = abs(shortfall);
+        const terms = knownCounts.map((c, i) => below
+          ? `${f(c)} \\times (${f(combined)} - ${f(knownAverages[i]!)})`
+          : `${f(c)} \\times (${f(knownAverages[i]!)} - ${f(combined)})`).join(" + ");
         if (findCount) {
-          const each = subtract(other, combined), value = divide(shortfall, each);
+          const each = abs(subtract(other, combined)), value = divide(gap, each);
+          const eachExpr = below ? `${f(other)} - ${f(combined)}` : `${f(combined)} - ${f(other)}`;
+          if (below) quick(
+            `balance the gaps around ${f(combined)}. The known groups are below it by $$${terms} = ${f(gap)}$$ in total, and each member of the missing group is above it by ${eachExpr} = ${f(each)}: $$${f(gap)} \\div ${f(each)} = ${f(value)}$$`,
+            `${f(combined)} के दोनों ओर के अंतर बराबर करें। ज्ञात समूह इससे कुल मिलाकर $$${terms} = ${f(gap)}$$ नीचे हैं, और बाकी समूह का हर सदस्य इससे ${eachExpr} = ${f(each)} ऊपर है: $$${f(gap)} \\div ${f(each)} = ${f(value)}$$`,
+            `${f(combined)} ਦੇ ਦੋਵੇਂ ਪਾਸੇ ਦੇ ਫਰਕ ਬਰਾਬਰ ਕਰੋ। ਪਤਾ ਸਮੂਹ ਇਸ ਤੋਂ ਕੁੱਲ ਮਿਲਾ ਕੇ $$${terms} = ${f(gap)}$$ ਹੇਠਾਂ ਹਨ, ਅਤੇ ਬਾਕੀ ਸਮੂਹ ਦਾ ਹਰ ਮੈਂਬਰ ਇਸ ਤੋਂ ${eachExpr} = ${f(each)} ਉੱਪਰ ਹੈ: $$${f(gap)} \\div ${f(each)} = ${f(value)}$$`,
+            value,
+          );
+          else quick(
+            `balance the gaps around ${f(combined)}. The known groups are above it by $$${terms} = ${f(gap)}$$ in total, and each member of the missing group is below it by ${eachExpr} = ${f(each)}: $$${f(gap)} \\div ${f(each)} = ${f(value)}$$`,
+            `${f(combined)} के दोनों ओर के अंतर बराबर करें। ज्ञात समूह इससे कुल मिलाकर $$${terms} = ${f(gap)}$$ ऊपर हैं, और बाकी समूह का हर सदस्य इससे ${eachExpr} = ${f(each)} नीचे है: $$${f(gap)} \\div ${f(each)} = ${f(value)}$$`,
+            `${f(combined)} ਦੇ ਦੋਵੇਂ ਪਾਸੇ ਦੇ ਫਰਕ ਬਰਾਬਰ ਕਰੋ। ਪਤਾ ਸਮੂਹ ਇਸ ਤੋਂ ਕੁੱਲ ਮਿਲਾ ਕੇ $$${terms} = ${f(gap)}$$ ਉੱਪਰ ਹਨ, ਅਤੇ ਬਾਕੀ ਸਮੂਹ ਦਾ ਹਰ ਮੈਂਬਰ ਇਸ ਤੋਂ ${eachExpr} = ${f(each)} ਹੇਠਾਂ ਹੈ: $$${f(gap)} \\div ${f(each)} = ${f(value)}$$`,
+            value,
+          );
+        } else if (shortfall.numerator === 0) {
           quick(
-            `balance the gaps around ${f(combined)}. The known members are short by $$${terms} = ${f(shortfall)}$$ in total, and each member of the missing group is ${f(other)} - ${f(combined)} = ${f(each)} on the other side: $$${p(shortfall)} \\div ${p(each)} = ${f(value)}$$`,
-            `${f(combined)} के दोनों ओर के अंतर बराबर करें। ज्ञात सदस्यों की कुल कमी $$${terms} = ${f(shortfall)}$$ है, और बाकी समूह का हर सदस्य दूसरी ओर ${f(other)} - ${f(combined)} = ${f(each)} पर है: $$${p(shortfall)} \\div ${p(each)} = ${f(value)}$$`,
-            `${f(combined)} ਦੇ ਦੋਵੇਂ ਪਾਸੇ ਦੇ ਫਰਕ ਬਰਾਬਰ ਕਰੋ। ਪਤਾ ਮੈਂਬਰਾਂ ਦੀ ਕੁੱਲ ਘਾਟ $$${terms} = ${f(shortfall)}$$ ਹੈ, ਅਤੇ ਬਾਕੀ ਸਮੂਹ ਦਾ ਹਰ ਮੈਂਬਰ ਦੂਜੇ ਪਾਸੇ ${f(other)} - ${f(combined)} = ${f(each)} ਉੱਤੇ ਹੈ: $$${p(shortfall)} \\div ${p(each)} = ${f(value)}$$`,
+            `the known groups balance exactly around ${f(combined)}, so the remaining group must also average ${f(combined)}.`,
+            `ज्ञात समूह ${f(combined)} के चारों ओर ठीक संतुलित हैं, इसलिए बाकी समूह का औसत भी ${f(combined)} होगा।`,
+            `ਪਤਾ ਸਮੂਹ ${f(combined)} ਦੇ ਦੁਆਲੇ ਪੂਰੀ ਤਰ੍ਹਾਂ ਸੰਤੁਲਿਤ ਹਨ, ਇਸ ਲਈ ਬਾਕੀ ਸਮੂਹ ਦੀ ਔਸਤ ਵੀ ${f(combined)} ਹੋਵੇਗੀ।`,
+            combined,
+          );
+        } else if (below) {
+          const value = add(combined, divide(gap, other));
+          quick(
+            `the known groups fall short of ${f(combined)} by $$${terms} = ${f(gap)}$$ in total. The ${f(other)} members of the remaining group must make that up: $$${f(combined)} + ${f(gap)} \\div ${f(other)} = ${f(value)}$$`,
+            `ज्ञात समूह ${f(combined)} से कुल मिलाकर $$${terms} = ${f(gap)}$$ कम हैं। बाकी समूह के ${f(other)} सदस्यों को यह कमी पूरी करनी होगी: $$${f(combined)} + ${f(gap)} \\div ${f(other)} = ${f(value)}$$`,
+            `ਪਤਾ ਸਮੂਹ ${f(combined)} ਤੋਂ ਕੁੱਲ ਮਿਲਾ ਕੇ $$${terms} = ${f(gap)}$$ ਘੱਟ ਹਨ। ਬਾਕੀ ਸਮੂਹ ਦੇ ${f(other)} ਮੈਂਬਰਾਂ ਨੂੰ ਇਹ ਘਾਟ ਪੂਰੀ ਕਰਨੀ ਪਵੇਗੀ: $$${f(combined)} + ${f(gap)} \\div ${f(other)} = ${f(value)}$$`,
             value,
           );
         } else {
-          const value = add(combined, divide(shortfall, other));
+          const value = subtract(combined, divide(gap, other));
           quick(
-            `the known groups fall short of ${f(combined)} by $$${terms} = ${f(shortfall)}$$ in total. The ${f(other)} members of the remaining group must make that up: $$${f(combined)} + ${p(shortfall)} \\div ${f(other)} = ${f(value)}$$`,
-            `ज्ञात समूह ${f(combined)} से कुल मिलाकर $$${terms} = ${f(shortfall)}$$ कम हैं। बाकी समूह के ${f(other)} सदस्यों को यह कमी पूरी करनी होगी: $$${f(combined)} + ${p(shortfall)} \\div ${f(other)} = ${f(value)}$$`,
-            `ਪਤਾ ਸਮੂਹ ${f(combined)} ਤੋਂ ਕੁੱਲ ਮਿਲਾ ਕੇ $$${terms} = ${f(shortfall)}$$ ਘੱਟ ਹਨ। ਬਾਕੀ ਸਮੂਹ ਦੇ ${f(other)} ਮੈਂਬਰਾਂ ਨੂੰ ਇਹ ਘਾਟ ਪੂਰੀ ਕਰਨੀ ਪਵੇਗੀ: $$${f(combined)} + ${p(shortfall)} \\div ${f(other)} = ${f(value)}$$`,
+            `the known groups are above ${f(combined)} by $$${terms} = ${f(gap)}$$ in total. So the ${f(other)} members of the remaining group must be that much below: $$${f(combined)} - ${f(gap)} \\div ${f(other)} = ${f(value)}$$`,
+            `ज्ञात समूह ${f(combined)} से कुल मिलाकर $$${terms} = ${f(gap)}$$ अधिक हैं। इसलिए बाकी समूह के ${f(other)} सदस्य कुल मिलाकर उतने ही कम होंगे: $$${f(combined)} - ${f(gap)} \\div ${f(other)} = ${f(value)}$$`,
+            `ਪਤਾ ਸਮੂਹ ${f(combined)} ਤੋਂ ਕੁੱਲ ਮਿਲਾ ਕੇ $$${terms} = ${f(gap)}$$ ਵੱਧ ਹਨ। ਇਸ ਲਈ ਬਾਕੀ ਸਮੂਹ ਦੇ ${f(other)} ਮੈਂਬਰ ਕੁੱਲ ਮਿਲਾ ਕੇ ਓਨੇ ਹੀ ਘੱਟ ਹੋਣਗੇ: $$${f(combined)} - ${f(gap)} \\div ${f(other)} = ${f(value)}$$`,
             value,
           );
         }
