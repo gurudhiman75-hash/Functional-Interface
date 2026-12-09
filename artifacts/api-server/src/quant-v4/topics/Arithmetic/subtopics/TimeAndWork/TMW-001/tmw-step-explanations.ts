@@ -2298,7 +2298,196 @@ const CP007_BUILDERS: Record<string, Builder> = {
   }),
 };
 
-const ALL_BUILDERS: Record<string, Builder> = { ...BUILDERS, ...CP002_BUILDERS, ...CP003_BUILDERS, ...CP004_BUILDERS, ...CP005_BUILDERS, ...CP006_BUILDERS, ...CP007_BUILDERS };
+/* ------------------------------------------------------------------------ */
+/* TMW-CP-009: pipes and cisterns (inlets fill, outlets/leaks empty)        */
+
+interface Pipe { who: string; sign: 1 | -1; time: Fr; kind: string }
+function pipesOf(v: unknown): Pipe[] {
+  if (!Array.isArray(v)) return [];
+  return v.map((x: any) => ({ who: whoOf(x?.label), sign: String(x?.kind) === "INLET" ? 1 : -1, time: parse(x?.soloTime), kind: String(x?.kind) }));
+}
+const grp = (a: Fr) => (a.d === 1 && Math.abs(a.n) >= 1000 ? a.n.toLocaleString("en-IN") : F(a));
+/** per-hour units for each pipe, with fill/empty words */
+function pipeRateLine(c: Ctx, pipes: Pipe[], L: Fr): string {
+  const part = (p: Pipe, w: [string, string, string]) => `${p.who} ${w[0]} ${F(L)} ÷ ${F(p.time)} = ${F(div(L, p.time))}`;
+  const en = pipes.map((p) => `${p.who} ${p.sign > 0 ? "fills" : "empties"} ${F(L)} ÷ ${F(p.time)} = ${F(div(L, p.time))}`).join(", ");
+  const hi = pipes.map((p) => `${p.who} ${p.sign > 0 ? "भरता" : "खाली करता"} ${F(L)} ÷ ${F(p.time)} = ${F(div(L, p.time))}`).join(", ");
+  const pa = pipes.map((p) => `${p.who} ${p.sign > 0 ? "ਭਰਦਾ" : "ਖ਼ਾਲੀ ਕਰਦਾ"} ${F(L)} ÷ ${F(p.time)} = ${F(div(L, p.time))}`).join(", ");
+  void part;
+  return c.t(`In 1 ${c.u1}: ${en} units.`, `1 ${c.durO(ONE).replace(/^1 /u, "")} में: ${hi} इकाई।`, `1 ${c.durO(ONE).replace(/^1 /u, "")} ਵਿੱਚ: ${pa} ਇਕਾਈਆਂ।`);
+}
+const netOf = (pipes: Pipe[], L: Fr) => sum(pipes.map((p) => mul(fr(p.sign), div(L, p.time))));
+function netLine(c: Ctx, pipes: Pipe[], L: Fr): string {
+  const net = netOf(pipes, L);
+  const expr = pipes.map((p, i) => `${p.sign < 0 ? (i ? "− " : "−") : i ? "+ " : ""}${F(div(L, p.time))}`).join(" ");
+  const abs = fr(Math.abs(net.n), net.d);
+  return net.n === 0
+    ? c.t(`Net change = ${expr} = 0 units per ${c.u1}.`, `कुल बदलाव = ${expr} = 0 इकाई प्रति ${c.u1}।`, `ਕੁੱਲ ਬਦਲਾਅ = ${expr} = 0 ਇਕਾਈਆਂ ਪ੍ਰਤੀ ${c.u1}।`)
+    : c.t(`Net = ${expr} = ${net.n < 0 ? "−" : "+"}${F(abs)} units per ${c.u1} (the tank ${net.n > 0 ? "fills" : "empties"}).`,
+      `कुल = ${expr} = ${net.n < 0 ? "−" : "+"}${F(abs)} इकाई प्रति ${c.u1} (टंकी ${net.n > 0 ? "भरती" : "खाली होती"} है)।`,
+      `ਕੁੱਲ = ${expr} = ${net.n < 0 ? "−" : "+"}${F(abs)} ਇਕਾਈਆਂ ਪ੍ਰਤੀ ${c.u1} (ਟੈਂਕੀ ${net.n > 0 ? "ਭਰਦੀ" : "ਖ਼ਾਲੀ ਹੁੰਦੀ"} ਹੈ)।`);
+}
+function tankSetup(c: Ctx, pipes: Pipe[], extra: Fr[] = []) {
+  const ts = uniqFr([...pipes.map((p) => p.time), ...extra]), L = lcmFr(ts), tl = list(ts.map(F));
+  const lines = [ts.length > 1
+    ? c.t(`Let the tank = LCM of ${tl} = ${F(L)} units.`, `टंकी = ${tl} का ल.स.प. = ${F(L)} इकाई मानें।`, `ਟੈਂਕੀ = ${tl} ਦਾ ਲ.ਸ.ਵ. = ${F(L)} ਇਕਾਈਆਂ ਮੰਨੋ।`)
+    : c.t(`Let the tank = ${F(L)} units.`, `टंकी = ${F(L)} इकाई मानें।`, `ਟੈਂਕੀ = ${F(L)} ਇਕਾਈਆਂ ਮੰਨੋ।`)];
+  if (pipes.length) lines.push(pipeRateLine(c, pipes, L), netLine(c, pipes, L));
+  return { L, net: netOf(pipes, L), lines };
+}
+const absFr = (a: Fr) => fr(Math.abs(a.n), a.d);
+const Fs = (a: Fr) => (a.n < 0 ? `−${F(absFr(a))}` : F(a));
+const uniqFr = (xs: Fr[]) => xs.filter((x, i) => xs.findIndex((y) => y.n === x.n && y.d === x.d) === i);
+const FLOW = {
+  LITRES_PER_HOUR: ["litres per hour", "लीटर प्रति घंटा", "ਲੀਟਰ ਪ੍ਰਤੀ ਘੰਟਾ"],
+  LITRES_PER_MINUTE: ["litres per minute", "लीटर प्रति मिनट", "ਲੀਟਰ ਪ੍ਰਤੀ ਮਿੰਟ"],
+} as const;
+const flowWord = (c: Ctx, u: unknown) => { const w = FLOW[String(u) as keyof typeof FLOW] ?? FLOW.LITRES_PER_HOUR; return c.t(w[0], w[1], w[2]); };
+const perHour = (flow: Fr, u: unknown) => (String(u) === "LITRES_PER_MINUTE" ? mul(flow, fr(60)) : flow);
+const LITRES = (c: Ctx) => c.t("litres", "लीटर", "ਲੀਟਰ");
+
+function fillOrEmpty(p: Record<string, unknown>, c: Ctx, want: 1 | -1): TmwStepResult | null {
+  const pipes = pipesOf(p.pipes), s = tankSetup(c, pipes);
+  if (Math.sign(s.net.n) !== want) return null;
+  const T = div(s.L, absFr(s.net));
+  return { answer: c.dur(T), lines: [...s.lines,
+    c.t(`Time to ${want > 0 ? "fill" : "empty"} = ${F(s.L)} ÷ ${F(absFr(s.net))} = ${c.dur(T)}.`,
+      `${want > 0 ? "भरने" : "खाली होने"} का समय = ${F(s.L)} ÷ ${F(absFr(s.net))} = ${c.dur(T)}।`,
+      `${want > 0 ? "ਭਰਨ" : "ਖ਼ਾਲੀ ਹੋਣ"} ਦਾ ਸਮਾਂ = ${F(s.L)} ÷ ${F(absFr(s.net))} = ${c.dur(T)}।`)] };
+}
+function missingPipe(p: Record<string, unknown>, c: Ctx): TmwStepResult | null {
+  const all = pipesOf(p.pipes), k = Number(p.unknownPipeIndex), T = parse(p.targetCompletionTime), dir = String(p.targetBoundary) === "EMPTY" ? -1 : 1;
+  const un = all[k];
+  if (!un) return null;
+  const known = all.filter((_, i) => i !== k);
+  const ts = uniqFr([...known.map((x) => x.time), T]), L = lcmFr(ts), tl = list(ts.map(F));
+  const net = mul(fr(dir), div(L, T)), kn = netOf(known, L), rate = sub(net, kn);
+  if (Math.sign(rate.n) !== un.sign) return null;
+  const solo = div(L, absFr(rate));
+  return { answer: c.dur(solo), lines: [
+    ts.length > 1 ? c.t(`Let the tank = LCM of ${tl} = ${F(L)} units.`, `टंकी = ${tl} का ल.स.प. = ${F(L)} इकाई मानें।`, `ਟੈਂਕੀ = ${tl} ਦਾ ਲ.ਸ.ਵ. = ${F(L)} ਇਕਾਈਆਂ ਮੰਨੋ।`)
+      : c.t(`Let the tank = ${F(L)} units.`, `टंकी = ${F(L)} इकाई मानें।`, `ਟੈਂਕੀ = ${F(L)} ਇਕਾਈਆਂ ਮੰਨੋ।`),
+    c.t(`All pipes together ${dir > 0 ? "fill" : "empty"} it in ${c.dur(T)}: net = ${dir > 0 ? "+" : "−"}${F(L)} ÷ ${F(T)} = ${dir > 0 ? "+" : "−"}${F(div(L, T))} per ${c.u1}.`,
+      `सभी पाइप मिलकर इसे ${c.durO(T)} में ${dir > 0 ? "भरते" : "खाली करते"} हैं: कुल = ${dir > 0 ? "+" : "−"}${F(L)} ÷ ${F(T)} = ${dir > 0 ? "+" : "−"}${F(div(L, T))} प्रति ${c.u1}।`,
+      `ਸਾਰੇ ਪਾਈਪ ਮਿਲ ਕੇ ਇਸਨੂੰ ${c.durO(T)} ਵਿੱਚ ${dir > 0 ? "ਭਰਦੇ" : "ਖ਼ਾਲੀ ਕਰਦੇ"} ਹਨ: ਕੁੱਲ = ${dir > 0 ? "+" : "−"}${F(L)} ÷ ${F(T)} = ${dir > 0 ? "+" : "−"}${F(div(L, T))} ਪ੍ਰਤੀ ${c.u1}।`),
+    pipeRateLine(c, known, L),
+    c.t(`${un.who} = ${Fs(net)} − (${Fs(kn)}) = ${Fs(rate)} per ${c.u1}, so alone it takes ${F(L)} ÷ ${F(absFr(rate))} = ${c.dur(solo)}.`,
+      `${un.who} = ${Fs(net)} − (${Fs(kn)}) = ${Fs(rate)} प्रति ${c.u1}, इसलिए अकेले ${F(L)} ÷ ${F(absFr(rate))} = ${c.dur(solo)}।`,
+      `${un.who} = ${Fs(net)} − (${Fs(kn)}) = ${Fs(rate)} ਪ੍ਰਤੀ ${c.u1}, ਇਸ ਲਈ ਇਕੱਲਾ ${F(L)} ÷ ${F(absFr(rate))} = ${c.dur(solo)}।`)] };
+}
+const lvl = (v: unknown) => (v === undefined || v === null ? fr(0) : typeof v === "string" ? (() => { const [a, b] = v.split("/").map(Number); return fr(a!, b ?? 1); })() : parse(v));
+
+const CP009_BUILDERS: Record<string, Builder> = {
+  findFillTimeFromPositiveInlets: (p, c) => fillOrEmpty(p, c, 1),
+  findFillTimeFromMixedPipes: (p, c) => fillOrEmpty(p, c, 1),
+  findEmptyTimeFromMixedPipes: (p, c) => fillOrEmpty(p, c, -1),
+  findNetFractionChangedInGivenTime: (p, c) => {
+    const s = tankSetup(c, pipesOf(p.pipes)), d = parse(p.duration), ch = mul(s.net, d), f = div(absFr(ch), s.L);
+    return { answer: F(f), lines: [...s.lines,
+      c.t(`In ${c.dur(d)}: ${F(absFr(s.net))} × ${F(d)} = ${F(absFr(ch))} units = ${F(absFr(ch))}/${F(s.L)} = ${F(f)} of the tank ${s.net.n > 0 ? "filled" : "emptied"}.`,
+        `${c.durO(d)} में: ${F(absFr(s.net))} × ${F(d)} = ${F(absFr(ch))} इकाई = ${F(absFr(ch))}/${F(s.L)} = टंकी का ${F(f)} भाग ${s.net.n > 0 ? "भरा" : "खाली हुआ"}।`,
+        `${c.durO(d)} ਵਿੱਚ: ${F(absFr(s.net))} × ${F(d)} = ${F(absFr(ch))} ਇਕਾਈਆਂ = ${F(absFr(ch))}/${F(s.L)} = ਟੈਂਕੀ ਦਾ ${F(f)} ਹਿੱਸਾ ${s.net.n > 0 ? "ਭਰਿਆ" : "ਖ਼ਾਲੀ ਹੋਇਆ"}।`)] };
+  },
+  findMissingInletTime: missingPipe,
+  findMissingOutletOrLeakTime: missingPipe,
+  findIdenticalPipeCountForTargetTime: (p, c) => {
+    const t = parse(p.identicalPipeSoloTime), T = parse(p.targetCompletionTime), n = div(t, T);
+    return { answer: F(n), lines: [
+      c.t(`One pipe fills \\(\\frac{1}{${F(t)}}\\) of the tank per ${c.u1}; the target needs \\(\\frac{1}{${F(T)}}\\) per ${c.u1}.`,
+        `एक पाइप प्रति ${c.u1} टंकी का \\(\\frac{1}{${F(t)}}\\) भरता है; लक्ष्य के लिए प्रति ${c.u1} \\(\\frac{1}{${F(T)}}\\) चाहिए।`,
+        `ਇੱਕ ਪਾਈਪ ਪ੍ਰਤੀ ${c.u1} ਟੈਂਕੀ ਦਾ \\(\\frac{1}{${F(t)}}\\) ਭਰਦਾ ਹੈ; ਟੀਚੇ ਲਈ ਪ੍ਰਤੀ ${c.u1} \\(\\frac{1}{${F(T)}}\\) ਚਾਹੀਦਾ ਹੈ।`),
+      c.t(`Pipes needed = ${F(t)} ÷ ${F(T)} = ${F(n)}.`, `आवश्यक पाइप = ${F(t)} ÷ ${F(T)} = ${F(n)}।`, `ਲੋੜੀਂਦੇ ਪਾਈਪ = ${F(t)} ÷ ${F(T)} = ${F(n)}।`)] };
+  },
+  findTankCapacityFromFlowAndTime: (p, c) => {
+    const f = parse(p.physicalFlow), T = parse(p.physicalTime), cap = mul(perHour(f, p.sourceFlowUnit), T);
+    return { answer: grp(cap), lines: [
+      c.t(`Capacity = flow × time.`, `क्षमता = प्रवाह × समय।`, `ਸਮਰੱਥਾ = ਵਹਾਅ × ਸਮਾਂ।`),
+      c.t(`= ${F(f)} ${flowWord(c, p.sourceFlowUnit)} × ${c.dur(T)} = ${grp(cap)} ${LITRES(c)}.`, `= ${F(f)} ${flowWord(c, p.sourceFlowUnit)} × ${c.dur(T)} = ${grp(cap)} ${LITRES(c)}।`, `= ${F(f)} ${flowWord(c, p.sourceFlowUnit)} × ${c.dur(T)} = ${grp(cap)} ${LITRES(c)}।`)] };
+  },
+  findFlowRateFromCapacityAndTime: (p, c) => {
+    const cap = parse(p.capacity), T = parse(p.physicalTime), f = div(cap, T);
+    const out = String(p.targetFlowUnit) === "LITRES_PER_MINUTE" ? div(f, fr(60)) : f;
+    return { answer: grp(out), lines: [
+      c.t(`Flow = capacity ÷ time.`, `प्रवाह = क्षमता ÷ समय।`, `ਵਹਾਅ = ਸਮਰੱਥਾ ÷ ਸਮਾਂ।`),
+      c.t(`Flow = ${grp(cap)} ÷ ${F(T)} = ${grp(f)} ${flowWord(c, "LITRES_PER_HOUR")}.`, `प्रवाह = ${grp(cap)} ÷ ${F(T)} = ${grp(f)} ${flowWord(c, "LITRES_PER_HOUR")}।`, `ਵਹਾਅ = ${grp(cap)} ÷ ${F(T)} = ${grp(f)} ${flowWord(c, "LITRES_PER_HOUR")}।`),
+      ...(out === f ? [] : [c.t(`Per minute: ${grp(f)} ÷ 60 = ${grp(out)}.`, `प्रति मिनट: ${grp(f)} ÷ 60 = ${grp(out)}।`, `ਪ੍ਰਤੀ ਮਿੰਟ: ${grp(f)} ÷ 60 = ${grp(out)}।`)])] };
+  },
+  findTimeFromCapacityAndNetFlow: (p, c) => {
+    const cap = parse(p.capacity), f = perHour(parse(p.physicalFlow), p.sourceFlowUnit), T = div(cap, f);
+    return { answer: c.dur(T), lines: [
+      c.t(`Time = capacity ÷ flow.`, `समय = क्षमता ÷ प्रवाह।`, `ਸਮਾਂ = ਸਮਰੱਥਾ ÷ ਵਹਾਅ।`),
+      c.t(`= ${grp(cap)} ÷ ${grp(f)} = ${c.dur(T)}.`, `= ${grp(cap)} ÷ ${grp(f)} = ${c.dur(T)}।`, `= ${grp(cap)} ÷ ${grp(f)} = ${c.dur(T)}।`)] };
+  },
+  convertFlowUnits: (p, c) => {
+    const f = parse(p.physicalFlow), from = String(p.sourceFlowUnit), to = String(p.targetFlowUnit);
+    const toHour = from === "LITRES_PER_MINUTE" && to === "LITRES_PER_HOUR";
+    const out = toHour ? mul(f, fr(60)) : div(f, fr(60));
+    return { answer: grp(out), lines: [
+      c.t(`1 hour = 60 minutes, so ${toHour ? "multiply" : "divide"} by 60.`, `1 घंटा = 60 मिनट, इसलिए 60 से ${toHour ? "गुणा" : "भाग"} करें।`, `1 ਘੰਟਾ = 60 ਮਿੰਟ, ਇਸ ਲਈ 60 ਨਾਲ ${toHour ? "ਗੁਣਾ" : "ਭਾਗ"} ਕਰੋ।`),
+      c.t(`${grp(f)} ${toHour ? "×" : "÷"} 60 = ${grp(out)} ${flowWord(c, to)}.`, `${grp(f)} ${toHour ? "×" : "÷"} 60 = ${grp(out)} ${flowWord(c, to)}।`, `${grp(f)} ${toHour ? "×" : "÷"} 60 = ${grp(out)} ${flowWord(c, to)}।`)] };
+  },
+  findTimeFromInitialLevelToBoundary: (p, c) => {
+    const s = tankSetup(c, pipesOf(p.pipes)), l0 = lvl(p.initialLevel), full = String(p.targetBoundary) !== "EMPTY";
+    const now = mul(l0, s.L), need = full ? sub(s.L, now) : now, T = div(need, absFr(s.net));
+    if (Math.sign(s.net.n) !== (full ? 1 : -1)) return null;
+    return { answer: c.dur(T), lines: [...s.lines,
+      c.t(`It starts at ${F(l0)} × ${F(s.L)} = ${F(now)} units, so ${F(need)} units must ${full ? "come in" : "go out"}.`,
+        `शुरुआत ${F(l0)} × ${F(s.L)} = ${F(now)} इकाई पर है, इसलिए ${F(need)} इकाई ${full ? "भरनी" : "निकलनी"} है।`,
+        `ਸ਼ੁਰੂਆਤ ${F(l0)} × ${F(s.L)} = ${F(now)} ਇਕਾਈਆਂ ਤੇ ਹੈ, ਇਸ ਲਈ ${F(need)} ਇਕਾਈਆਂ ${full ? "ਭਰਨੀਆਂ" : "ਕੱਢਣੀਆਂ"} ਹਨ।`),
+      c.t(`Time = ${F(need)} ÷ ${F(absFr(s.net))} = ${c.dur(T)}.`, `समय = ${F(need)} ÷ ${F(absFr(s.net))} = ${c.dur(T)}।`, `ਸਮਾਂ = ${F(need)} ÷ ${F(absFr(s.net))} = ${c.dur(T)}।`)] };
+  },
+  findFinalLevelAfterGivenTime: (p, c) => {
+    const s = tankSetup(c, pipesOf(p.pipes)), l0 = lvl(p.initialLevel), d = parse(p.duration);
+    const now = mul(l0, s.L), end = add(now, mul(s.net, d)), f = div(end, s.L);
+    if (end.n < 0 || sub(end, s.L).n > 0) return null;
+    return { answer: F(f), lines: [...s.lines,
+      c.t(`Start: ${F(l0)} × ${F(s.L)} = ${F(now)} units. After ${c.dur(d)}: ${F(now)} ${s.net.n < 0 ? "−" : "+"} ${F(absFr(s.net))} × ${F(d)} = ${F(end)} units.`,
+        `शुरुआत: ${F(l0)} × ${F(s.L)} = ${F(now)} इकाई। ${c.dur(d)} बाद: ${F(now)} ${s.net.n < 0 ? "−" : "+"} ${F(absFr(s.net))} × ${F(d)} = ${F(end)} इकाई।`,
+        `ਸ਼ੁਰੂਆਤ: ${F(l0)} × ${F(s.L)} = ${F(now)} ਇਕਾਈਆਂ। ${c.dur(d)} ਬਾਅਦ: ${F(now)} ${s.net.n < 0 ? "−" : "+"} ${F(absFr(s.net))} × ${F(d)} = ${F(end)} ਇਕਾਈਆਂ।`),
+      c.t(`Level = ${F(end)}/${F(s.L)} = ${F(f)} of the tank.`, `स्तर = ${F(end)}/${F(s.L)} = टंकी का ${F(f)}।`, `ਪੱਧਰ = ${F(end)}/${F(s.L)} = ਟੈਂਕੀ ਦਾ ${F(f)}।`)] };
+  },
+  compareTankCapacities: (p, c) => {
+    const k = (p.comparison ?? {}) as Record<string, unknown>;
+    const a = mul(parse(k.flowA), parse(k.timeA)), b = mul(parse(k.flowB), parse(k.timeB)), r = ratioOf([a, b]);
+    return { answer: r, lines: [
+      c.t(`Tank 1 = ${F(parse(k.flowA))} × ${F(parse(k.timeA))} = ${grp(a)} ${LITRES(c)}; tank 2 = ${F(parse(k.flowB))} × ${F(parse(k.timeB))} = ${grp(b)} ${LITRES(c)}.`,
+        `पहली टंकी = ${F(parse(k.flowA))} × ${F(parse(k.timeA))} = ${grp(a)} ${LITRES(c)}; दूसरी टंकी = ${F(parse(k.flowB))} × ${F(parse(k.timeB))} = ${grp(b)} ${LITRES(c)}।`,
+        `ਪਹਿਲੀ ਟੈਂਕੀ = ${F(parse(k.flowA))} × ${F(parse(k.timeA))} = ${grp(a)} ${LITRES(c)}; ਦੂਜੀ ਟੈਂਕੀ = ${F(parse(k.flowB))} × ${F(parse(k.timeB))} = ${grp(b)} ${LITRES(c)}।`),
+      c.t(`Ratio = ${grp(a)} : ${grp(b)} = ${r}.`, `अनुपात = ${grp(a)} : ${grp(b)} = ${r}।`, `ਅਨੁਪਾਤ = ${grp(a)} : ${grp(b)} = ${r}।`)] };
+  },
+  findReducedPipeEfficiencyFromChangedTime: (p, c) => {
+    const t0 = parse(p.originalTime), t1 = parse(p.changedTime), r = ratioOf([t0, t1]);
+    return { answer: r, lines: [
+      c.t(`For the same tank, rate is inversely proportional to time.`, `एक ही टंकी के लिए दर समय के उल्टे अनुपात में होती है।`, `ਇੱਕੋ ਟੈਂਕੀ ਲਈ ਦਰ ਸਮੇਂ ਦੇ ਉਲਟ ਅਨੁਪਾਤ ਵਿੱਚ ਹੁੰਦੀ ਹੈ।`),
+      c.t(`New rate : old rate = ${F(t0)} : ${F(t1)} = ${r}.`, `नई दर : पुरानी दर = ${F(t0)} : ${F(t1)} = ${r}।`, `ਨਵੀਂ ਦਰ : ਪੁਰਾਣੀ ਦਰ = ${F(t0)} : ${F(t1)} = ${r}।`)] };
+  },
+  findBlockagePercentFromChangedTime: (p, c) => {
+    const t0 = parse(p.originalTime), t1 = parse(p.changedTime), left = div(t0, t1), lost = sub(ONE, left);
+    return { answer: P(lost), lines: [
+      c.t(`Rate now = ${F(t0)}/${F(t1)} = ${F(left)} of the old rate (time and rate are inverse).`, `अब दर = ${F(t0)}/${F(t1)} = पुरानी दर का ${F(left)} (समय और दर उल्टे अनुपात में)।`, `ਹੁਣ ਦਰ = ${F(t0)}/${F(t1)} = ਪੁਰਾਣੀ ਦਰ ਦਾ ${F(left)} (ਸਮਾਂ ਅਤੇ ਦਰ ਉਲਟ ਅਨੁਪਾਤ ਵਿੱਚ)।`),
+      c.t(`Blocked = 1 − ${F(left)} = ${F(lost)} = ${P(lost)}.`, `रुकावट = 1 − ${F(left)} = ${F(lost)} = ${P(lost)}।`, `ਰੁਕਾਵਟ = 1 − ${F(left)} = ${F(lost)} = ${P(lost)}।`)] };
+  },
+  findNetRateDirection: (p, c) => {
+    const s = tankSetup(c, pipesOf(p.pipes));
+    return { answer: "", lines: [...s.lines,
+      s.net.n === 0
+        ? c.t(`Inflow equals outflow, so the level does not change.`, `भरना और खाली होना बराबर है, इसलिए स्तर नहीं बदलता।`, `ਭਰਨਾ ਅਤੇ ਖ਼ਾਲੀ ਹੋਣਾ ਬਰਾਬਰ ਹੈ, ਇਸ ਲਈ ਪੱਧਰ ਨਹੀਂ ਬਦਲਦਾ।`)
+        : c.t(`The net is ${s.net.n > 0 ? "positive, so the tank fills" : "negative, so the tank empties"}.`, `कुल ${s.net.n > 0 ? "धनात्मक है, इसलिए टंकी भरती है" : "ऋणात्मक है, इसलिए टंकी खाली होती है"}।`, `ਕੁੱਲ ${s.net.n > 0 ? "ਧਨਾਤਮਕ ਹੈ, ਇਸ ਲਈ ਟੈਂਕੀ ਭਰਦੀ ਹੈ" : "ਰਿਣਾਤਮਕ ਹੈ, ਇਸ ਲਈ ਟੈਂਕੀ ਖ਼ਾਲੀ ਹੁੰਦੀ ਹੈ"}।`)] };
+  },
+  findBoundaryEventFeasibility: (p, c) => {
+    const s = tankSetup(c, pipesOf(p.pipes)), l0 = lvl(p.initialLevel), full = String(p.targetBoundary) !== "EMPTY", W = parse(p.decisionWindow);
+    const now = mul(l0, s.L), need = full ? sub(s.L, now) : now;
+    const right = Math.sign(s.net.n) === (full ? 1 : -1);
+    const T = right ? div(need, absFr(s.net)) : null;
+    const ok = !!T && sub(W, T).n >= 0;
+    return { answer: ok ? F(T!) : F(W), lines: [...s.lines,
+      c.t(`It starts at ${F(l0)} × ${F(s.L)} = ${F(now)} units; ${F(need)} units must ${full ? "come in" : "go out"}.`, `शुरुआत ${F(l0)} × ${F(s.L)} = ${F(now)} इकाई; ${F(need)} इकाई ${full ? "भरनी" : "निकलनी"} है।`, `ਸ਼ੁਰੂਆਤ ${F(l0)} × ${F(s.L)} = ${F(now)} ਇਕਾਈਆਂ; ${F(need)} ਇਕਾਈਆਂ ${full ? "ਭਰਨੀਆਂ" : "ਕੱਢਣੀਆਂ"} ਹਨ।`),
+      T ? c.t(`Time needed = ${F(need)} ÷ ${F(absFr(s.net))} = ${c.dur(T)}, which is ${ok ? "within" : "more than"} ${c.dur(W)}.`, `आवश्यक समय = ${F(need)} ÷ ${F(absFr(s.net))} = ${c.dur(T)}, जो ${c.dur(W)} ${ok ? "के भीतर है" : "से अधिक है"}।`, `ਲੋੜੀਂਦਾ ਸਮਾਂ = ${F(need)} ÷ ${F(absFr(s.net))} = ${c.dur(T)}, ਜੋ ${c.dur(W)} ${ok ? "ਦੇ ਅੰਦਰ ਹੈ" : "ਤੋਂ ਵੱਧ ਹੈ"}।`)
+        : c.t(`The net flow goes the other way, so it never ${full ? "fills" : "empties"} within ${c.dur(W)}.`, `कुल प्रवाह उल्टी दिशा में है, इसलिए ${c.durO(W)} में ऐसा नहीं होगा।`, `ਕੁੱਲ ਵਹਾਅ ਉਲਟ ਦਿਸ਼ਾ ਵਿੱਚ ਹੈ, ਇਸ ਲਈ ${c.durO(W)} ਵਿੱਚ ਅਜਿਹਾ ਨਹੀਂ ਹੋਵੇਗਾ।`)] };
+  },
+};
+
+const ALL_BUILDERS: Record<string, Builder> = { ...BUILDERS, ...CP002_BUILDERS, ...CP003_BUILDERS, ...CP004_BUILDERS, ...CP005_BUILDERS, ...CP006_BUILDERS, ...CP007_BUILDERS, ...CP009_BUILDERS };
 
 export const TMW_STEP_EXPLANATION_SOLVE_MODES: readonly string[] = Object.freeze(Object.keys(ALL_BUILDERS));
 
@@ -2318,7 +2507,7 @@ export function buildTmwStepExplanation(
   const params = parameters as Record<string, unknown>;
   const hourly = Array.isArray((params.context as { categories?: unknown } | undefined)?.categories)
     && ((params.context as { categories: { resourceTimeUnit?: string }[] }).categories).every((x) => String(x?.resourceTimeUnit ?? "").endsWith("hours"));
-  const unitKey = String(params.timeUnit ?? (hourly ? "hour" : "day")) as UnitKey;
+  const unitKey = String(params.timeUnit ?? (params.context as { timeUnit?: unknown } | undefined)?.timeUnit ?? (hourly ? "hour" : "day")) as UnitKey;
   const unit = UNITS[unitKey];
   if (!unit) return null;
   const t: Pick = (en, hi, pa) => (language === "en" ? en : language === "hi" ? hi : pa);
