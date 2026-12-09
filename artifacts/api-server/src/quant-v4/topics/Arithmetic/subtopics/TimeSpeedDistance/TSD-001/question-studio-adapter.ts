@@ -11,7 +11,7 @@ import {
   TSD_CP006_HI_PA_APPROVED_SOURCE_HEAD,
 } from "./cp006/localization/native-approved-freeze-v7";
 
-import { TSD_001_ENGLISH_ONLY_STUDIO_CP_IDS, tsd001BasicQlIds, tsd001BasicRowsFor, type Tsd001BasicRow } from "./question-studio-adapter-cp003-cp004";
+import { tsd001BasicQlIds, tsd001BasicRowsFor, type Tsd001BasicRow } from "./question-studio-adapter-cp003-cp004";
 
 export const TSD_001_QUESTION_STUDIO_PACKAGE_ID = "TSD-001" as const;
 export const TSD_001_QUESTION_STUDIO_CP_IDS = ["TSD-CP-001", "TSD-CP-002", "TSD-CP-003", "TSD-CP-004", "TSD-CP-005", "TSD-CP-006"] as const;
@@ -244,8 +244,8 @@ function freezeTrace(cpId: Tsd001QuestionStudioCheckpointId) {
     return Object.freeze({
       releaseId: `${cpId.replace("-CP-", "-CP")}-ENGLISH-FROZEN-STUDIO-REVIEW-V1`,
       englishFreezeId: "TSD-001-ENGLISH-FROZEN",
-      nativeFreezeId: "NOT_AUTHORED",
-      nativeApprovedSourceHead: "NOT_AUTHORED",
+      nativeFreezeId: "TSD-CP-001-002-HI-PA-DRAFT-PENDING-NATIVE-PROOFREAD",
+      nativeApprovedSourceHead: "TSD-CP-001-002-structured-native-templates",
     });
   }
   if (cpId === "TSD-CP-003") {
@@ -450,9 +450,6 @@ export function generateTsd001QuestionStudioBatch(request: Tsd001QuestionStudioR
     }
   }
   if (!candidates.length) {
-    if (language !== "en" && eligibleCpIds.every((id) => (TSD_001_ENGLISH_ONLY_STUDIO_CP_IDS as readonly string[]).includes(id))) {
-      throw new Error(`TSD-001 ${eligibleCpIds.join("/")} is English-only in Question Studio: Hindi and Punjabi text is not authored yet.`);
-    }
     throw new Error("No frozen TSD-001 Question Studio rows match the requested filters.");
   }
 

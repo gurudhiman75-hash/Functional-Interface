@@ -8,3 +8,7 @@ assert.equal(t("a shuttle bus covers 3 km in 200 seconds. Find its speed in m/s.
 assert.equal(t("Convert 2400 m into km."), "Convert 2400 m into km.");
 assert.equal(t("a staff bus completes a journey in 4 hours; the bus then rests."), "A staff bus completes a journey in 4 hours; the bus then rests.");
 console.log("cp001-cp002-stem-tidy ok");
+assert.equal(t("Cars A and B travel for the same duration at 3 m/s and 12 m/s."), "Cars A and B travel for the same duration at 3 m/s and 12 m/s.");
+assert.equal(t("The speed ratio of A to B is 7:9. Vehicles A and B move."), "The speed ratio of A to B is 7:9. Vehicles A and B move.");
+assert.equal(t("a athlete runs. A airport shuttle waits."), "An athlete runs. An airport shuttle waits.");
+console.log("tidy A-label ok");
