@@ -11,6 +11,7 @@
  */
 import { displayCategory } from "./foundation/cp007-exam-language";
 import { cp007Copy } from "./foundation/localization-cp007-language";
+import { cp008Copy, cp008Name } from "./foundation/localization-cp008-language";
 
 export type TmwLang = "en" | "hi" | "pa";
 
@@ -2703,7 +2704,145 @@ const CP010_BUILDERS: Record<string, Builder> = {
   },
 };
 
-const ALL_BUILDERS: Record<string, Builder> = { ...BUILDERS, ...CP002_BUILDERS, ...CP003_BUILDERS, ...CP004_BUILDERS, ...CP005_BUILDERS, ...CP006_BUILDERS, ...CP007_BUILDERS, ...CP009_BUILDERS, ...CP010_BUILDERS };
+/* ------------------------------------------------------------------------ */
+/* TMW-CP-008: sharing wages by contribution                                */
+
+interface Role { name: string; plural: string; count: Fr; eff: Fr; days: Fr; hours: Fr; output: Fr; base: Fr; bad: Fr }
+function rolesOf(p: Record<string, unknown>): Role[] | null {
+  const raw = (p.context as { roles?: unknown } | undefined)?.roles;
+  if (!Array.isArray(raw) || !raw.length) return null;
+  return raw.map((r: any) => ({ name: String(r?.name ?? ""), plural: String(r?.pluralRole ?? ""), count: parse(r?.count ?? 1), eff: parse(r?.efficiency ?? 1), days: parse(r?.days ?? 1), hours: parse(r?.hoursPerDay ?? 1), output: parse(r?.output ?? 0), base: parse(r?.baselineOutput ?? 0), bad: parse(r?.defectiveOutput ?? 0) }));
+}
+const nm8 = (c: Ctx, r: Role) => c.t(r.name, cp008Name(r.name, "hi"), cp008Name(r.name, "pa"));
+const rs = (a: Fr) => `₹${grp(a)}`;
+/** contribution = number × rate × days × hours (factors equal to 1 are left out) */
+function contrib(r: Role): { v: Fr; expr: string } {
+  const fs = [...(isOne(r.count) ? [] : [r.count]), r.eff, r.days, ...(isOne(r.hours) ? [] : [r.hours])];
+  const v = mul(mul(r.count, r.eff), mul(r.days, r.hours));
+  return { v, expr: fs.length ? (fs.length > 1 ? `${fs.map(F).join(" × ")} = ${F(v)}` : F(v)) : "1" };
+}
+function contribLine(c: Ctx, rs0: Role[], label: (r: Role) => string = (r) => nm8(c, r)): string {
+  const parts = rs0.map((r) => `${label(r)} ${contrib(r).expr}`).join("; ");
+  return c.t(`Contribution = rate × days × hours: ${parts}.`, `योगदान = दर × दिन × घंटे: ${parts}।`, `ਯੋਗਦਾਨ = ਦਰ × ਦਿਨ × ਘੰਟੇ: ${parts}।`);
+}
+function shareLine(c: Ctx, who: string, total: Fr, part: Fr, whole: Fr): string {
+  const v = div(mul(total, part), whole);
+  return c.t(`${who}'s share = ${rs(total)} × ${F(part)}/${F(whole)} = ${rs(v)}.`, `${who} का हिस्सा = ${rs(total)} × ${F(part)}/${F(whole)} = ${rs(v)}।`, `${who} ਦਾ ਹਿੱਸਾ = ${rs(total)} × ${F(part)}/${F(whole)} = ${rs(v)}।`);
+}
+const active = (rs0: Role[]) => rs0.filter((r) => r.count.n > 0);
+const withRoles = (fn: (r: Role[], p: Record<string, unknown>, c: Ctx) => TmwStepResult | null): Builder => (p, c) => { const r = rolesOf(p); return r ? fn(r, p, c) : null; };
+function paidPairK(c: Ctx, roles: Role[], p: Record<string, unknown>) {
+  const pays = frList(p.reportedPayments), t = Number(p.targetIndex ?? 0);
+  const o = roles.findIndex((r, i) => i !== t && r.count.n > 0 && (pays[i]?.n ?? 0) > 0);
+  if (o < 0) return null;
+  const R = roles[o]!, k = div(pays[o]!, mul(R.eff, R.days));
+  const line = c.t(`Pay ∝ rate × days. For ${nm8(c, R)}: ${rs(pays[o]!)} ÷ (${F(R.eff)} × ${F(R.days)}) = ₹${F(k)} per unit of work.`,
+    `भुगतान ∝ दर × दिन। ${nm8(c, R)} के लिए: ${rs(pays[o]!)} ÷ (${F(R.eff)} × ${F(R.days)}) = ₹${F(k)} प्रति इकाई काम।`,
+    `ਭੁਗਤਾਨ ∝ ਦਰ × ਦਿਨ। ${nm8(c, R)} ਲਈ: ${rs(pays[o]!)} ÷ (${F(R.eff)} × ${F(R.days)}) = ₹${F(k)} ਪ੍ਰਤੀ ਇਕਾਈ ਕੰਮ।`);
+  return { k, line, T: roles[t]!, pay: pays[t]! };
+}
+
+const CP008_BUILDERS: Record<string, Builder> = {
+  findPaymentRatioFromContributionFactors: withRoles((roles, p, c) => {
+    const sel = (Array.isArray(p.selectedIndices) ? p.selectedIndices : [0, 1]).map(Number).map((i) => roles[i]!).filter(Boolean);
+    const vs = sel.map((r) => contrib(r).v), ratio = ratioOf(vs);
+    return { answer: ratio, lines: [contribLine(c, sel),
+      c.t(`Pay is split in the same ratio: ${vs.map(F).join(" : ")} = ${ratio}.`, `भुगतान इसी अनुपात में बँटेगा: ${vs.map(F).join(" : ")} = ${ratio}।`, `ਭੁਗਤਾਨ ਇਸੇ ਅਨੁਪਾਤ ਵਿੱਚ ਵੰਡਿਆ ਜਾਵੇਗਾ: ${vs.map(F).join(" : ")} = ${ratio}।`)] };
+  }),
+  findSelectedPartyPayment: withRoles((roles, p, c) => {
+    const act = active(roles), total = parse(p.totalPayment), whole = sum(act.map((r) => contrib(r).v));
+    const sel = (Array.isArray(p.selectedIndices) ? p.selectedIndices : [p.targetIndex ?? 0]).map(Number).map((i) => roles[i]!).filter(Boolean);
+    const mine = sum(sel.map((r) => contrib(r).v));
+    const who = sel.map((r) => nm8(c, r)).join(c.t(" and ", " और ", " ਅਤੇ "));
+    const selLine = sel.length > 1 ? [c.t(`${who} together: ${sel.map((r) => F(contrib(r).v)).join(" + ")} = ${F(mine)}.`, `${who} मिलकर: ${sel.map((r) => F(contrib(r).v)).join(" + ")} = ${F(mine)}।`, `${who} ਮਿਲ ਕੇ: ${sel.map((r) => F(contrib(r).v)).join(" + ")} = ${F(mine)}।`)] : [];
+    return { answer: rs(div(mul(total, mine), whole)), lines: [contribLine(c, act),
+      c.t(`Total = ${act.map((r) => F(contrib(r).v)).join(" + ")} = ${F(whole)}.`, `कुल = ${act.map((r) => F(contrib(r).v)).join(" + ")} = ${F(whole)}।`, `ਕੁੱਲ = ${act.map((r) => F(contrib(r).v)).join(" + ")} = ${F(whole)}।`),
+      ...selLine, shareLine(c, who, total, mine, whole)] };
+  }),
+  findPaymentAfterStagedParticipation: withRoles((roles, p, c) => {
+    const act = active(roles), t = roles[Number(p.targetIndex ?? 0)]!, total = parse(p.totalPayment), whole = sum(act.map((r) => contrib(r).v));
+    return { answer: rs(div(mul(total, contrib(t).v), whole)), lines: [contribLine(c, act),
+      c.t(`Whoever leaves early simply has fewer days in the product. Total = ${act.map((r) => F(contrib(r).v)).join(" + ")} = ${F(whole)}.`, `जो जल्दी जाता है उसके दिन कम गिने जाते हैं। कुल = ${act.map((r) => F(contrib(r).v)).join(" + ")} = ${F(whole)}।`, `ਜੋ ਜਲਦੀ ਜਾਂਦਾ ਹੈ ਉਸਦੇ ਦਿਨ ਘੱਟ ਗਿਣੇ ਜਾਂਦੇ ਹਨ। ਕੁੱਲ = ${act.map((r) => F(contrib(r).v)).join(" + ")} = ${F(whole)}।`),
+      shareLine(c, nm8(c, t), total, contrib(t).v, whole)] };
+  }),
+  findTotalPaymentPoolFromKnownShare: withRoles((roles, p, c) => {
+    const act = active(roles), t = roles[Number(p.targetIndex ?? 0)]!, pay = frList(p.reportedPayments)[Number(p.targetIndex ?? 0)]!;
+    const ratio = ratioOf(act.map((r) => contrib(r).v)).split(":").map(Number), parts = ratio.reduce((a, b) => a + b, 0), mine = ratio[act.indexOf(t)]!;
+    const per = div(pay, fr(mine)), total = mul(per, fr(parts));
+    return { answer: rs(total), lines: [
+      c.t(`Ratio ${ratio.join(":")} has ${ratio.join(" + ")} = ${parts} parts; ${nm8(c, t)} has ${mine} ${mine === 1 ? "part" : "parts"}.`, `अनुपात ${ratio.join(":")} में ${ratio.join(" + ")} = ${parts} भाग हैं; ${nm8(c, t)} के ${mine} भाग।`, `ਅਨੁਪਾਤ ${ratio.join(":")} ਵਿੱਚ ${ratio.join(" + ")} = ${parts} ਹਿੱਸੇ ਹਨ; ${nm8(c, t)} ਦੇ ${mine} ਹਿੱਸੇ।`),
+      c.t(`One part = ${rs(pay)} ÷ ${mine} = ${rs(per)}.`, `एक भाग = ${rs(pay)} ÷ ${mine} = ${rs(per)}।`, `ਇੱਕ ਹਿੱਸਾ = ${rs(pay)} ÷ ${mine} = ${rs(per)}।`),
+      c.t(`Total = ${rs(per)} × ${parts} = ${rs(total)}.`, `कुल = ${rs(per)} × ${parts} = ${rs(total)}।`, `ਕੁੱਲ = ${rs(per)} × ${parts} = ${rs(total)}।`)] };
+  }),
+  findResidualPayment: withRoles((roles, p, c) => {
+    const pays = frList(p.reportedPayments), known = (Array.isArray(p.knownPaymentIndices) ? p.knownPaymentIndices : []).map(Number), total = parse(p.totalPayment), t = roles[Number(p.targetIndex ?? 0)]!;
+    const got = sum(known.map((i) => pays[i]!)), left = sub(total, got);
+    return { answer: rs(left), lines: [
+      c.t(`Already paid = ${known.map((i) => rs(pays[i]!)).join(" + ")} = ${rs(got)}.`, `पहले से दिया गया = ${known.map((i) => rs(pays[i]!)).join(" + ")} = ${rs(got)}।`, `ਪਹਿਲਾਂ ਦਿੱਤਾ = ${known.map((i) => rs(pays[i]!)).join(" + ")} = ${rs(got)}।`),
+      c.t(`${nm8(c, t)} gets ${rs(total)} − ${rs(got)} = ${rs(left)}.`, `${nm8(c, t)} को ${rs(total)} − ${rs(got)} = ${rs(left)}।`, `${nm8(c, t)} ਨੂੰ ${rs(total)} − ${rs(got)} = ${rs(left)}।`)] };
+  }),
+  findPaymentFromCompletedFractions: withRoles((roles, p, c) => {
+    const w = (Array.isArray(p.contributionWeights) ? p.contributionWeights : []).map(lvl), ti = Number(p.targetIndex ?? 0), total = parse(p.totalPayment), v = mul(total, w[ti]!);
+    return { answer: rs(v), lines: [
+      c.t(`Check the shares add to 1: ${w.map(F).join(" + ")} = ${F(sum(w))}.`, `जाँचें कि हिस्से जोड़कर 1 हैं: ${w.map(F).join(" + ")} = ${F(sum(w))}।`, `ਜਾਂਚੋ ਕਿ ਹਿੱਸੇ ਜੋੜ ਕੇ 1 ਹਨ: ${w.map(F).join(" + ")} = ${F(sum(w))}।`),
+      c.t(`${nm8(c, roles[ti]!)} gets ${rs(total)} × ${F(w[ti]!)} = ${rs(v)}.`, `${nm8(c, roles[ti]!)} को ${rs(total)} × ${F(w[ti]!)} = ${rs(v)}।`, `${nm8(c, roles[ti]!)} ਨੂੰ ${rs(total)} × ${F(w[ti]!)} = ${rs(v)}।`)] };
+  }),
+  findContributionFactorRatioFromPayments: withRoles((roles, p, c) => {
+    const pays = frList(p.reportedPayments), act = active(roles).slice(0, 2), idx = act.map((r) => roles.indexOf(r));
+    const time = String(p.factorTarget) === "TIME_RATIO";
+    const by = (i: number) => (time ? roles[i]!.eff : roles[i]!.days);
+    const per = idx.map((i) => div(pays[i]!, by(i))), ratio = ratioOf(per);
+    return { answer: ratio, lines: [
+      time ? c.t(`Pay ∝ rate × days, so days ∝ pay ÷ rate.`, `भुगतान ∝ दर × दिन, इसलिए दिन ∝ भुगतान ÷ दर।`, `ਭੁਗਤਾਨ ∝ ਦਰ × ਦਿਨ, ਇਸ ਲਈ ਦਿਨ ∝ ਭੁਗਤਾਨ ÷ ਦਰ।`)
+        : c.t(`Pay ∝ rate × days, so rate ∝ pay ÷ days.`, `भुगतान ∝ दर × दिन, इसलिए दर ∝ भुगतान ÷ दिन।`, `ਭੁਗਤਾਨ ∝ ਦਰ × ਦਿਨ, ਇਸ ਲਈ ਦਰ ∝ ਭੁਗਤਾਨ ÷ ਦਿਨ।`),
+      c.t(`${idx.map((i, k) => `${nm8(c, roles[i]!)}: ${F(pays[i]!)} ÷ ${F(by(i))} = ${F(per[k]!)}`).join("; ")}.`, `${idx.map((i, k) => `${nm8(c, roles[i]!)}: ${F(pays[i]!)} ÷ ${F(by(i))} = ${F(per[k]!)}`).join("; ")}।`, `${idx.map((i, k) => `${nm8(c, roles[i]!)}: ${F(pays[i]!)} ÷ ${F(by(i))} = ${F(per[k]!)}`).join("; ")}।`),
+      c.t(`Ratio = ${per.map(F).join(" : ")} = ${ratio}.`, `अनुपात = ${per.map(F).join(" : ")} = ${ratio}।`, `ਅਨੁਪਾਤ = ${per.map(F).join(" : ")} = ${ratio}।`)] };
+  }),
+  findMissingTimeFromPayment: withRoles((roles, p, c) => {
+    const k = paidPairK(c, roles, p);
+    if (!k) return null;
+    const d = div(k.pay, mul(k.k, k.T.eff));
+    return { answer: F(d), lines: [k.line,
+      c.t(`${nm8(c, k.T)}: ${rs(k.pay)} = ₹${F(k.k)} × ${F(k.T.eff)} × days, so days = ${F(k.pay)} ÷ ${F(mul(k.k, k.T.eff))} = ${c.dur(d)}.`, `${nm8(c, k.T)}: ${rs(k.pay)} = ₹${F(k.k)} × ${F(k.T.eff)} × दिन, इसलिए दिन = ${F(k.pay)} ÷ ${F(mul(k.k, k.T.eff))} = ${c.dur(d)}।`, `${nm8(c, k.T)}: ${rs(k.pay)} = ₹${F(k.k)} × ${F(k.T.eff)} × ਦਿਨ, ਇਸ ਲਈ ਦਿਨ = ${F(k.pay)} ÷ ${F(mul(k.k, k.T.eff))} = ${c.dur(d)}।`)] };
+  }),
+  findMissingEfficiencyFromPayment: withRoles((roles, p, c) => {
+    const k = paidPairK(c, roles, p);
+    if (!k) return null;
+    const e = div(k.pay, mul(k.k, k.T.days));
+    return { answer: F(e), lines: [k.line,
+      c.t(`${nm8(c, k.T)}: ${rs(k.pay)} = ₹${F(k.k)} × rate × ${F(k.T.days)}, so rate = ${F(k.pay)} ÷ ${F(mul(k.k, k.T.days))} = ${F(e)}.`, `${nm8(c, k.T)}: ${rs(k.pay)} = ₹${F(k.k)} × दर × ${F(k.T.days)}, इसलिए दर = ${F(k.pay)} ÷ ${F(mul(k.k, k.T.days))} = ${F(e)}।`, `${nm8(c, k.T)}: ${rs(k.pay)} = ₹${F(k.k)} × ਦਰ × ${F(k.T.days)}, ਇਸ ਲਈ ਦਰ = ${F(k.pay)} ÷ ${F(mul(k.k, k.T.days))} = ${F(e)}।`)] };
+  }),
+  findMixedCategoryPaymentDistribution: withRoles((roles, p, c) => {
+    const act = active(roles), total = parse(p.totalPayment), vs = act.map((r) => mul(r.count, r.eff)), whole = sum(vs), pays = vs.map((v) => div(mul(total, v), whole));
+    const lab = (r: Role) => c.t(r.plural, cp008Copy(r.plural, "hi"), cp008Copy(r.plural, "pa"));
+    return { answer: pays.map(rs).join(", "), lines: [
+      c.t(`Same schedule, so contribution = number × rate: ${act.map((r, i) => `${lab(r)} ${F(r.count)} × ${F(r.eff)} = ${F(vs[i]!)}`).join("; ")}.`, `समय बराबर है, इसलिए योगदान = संख्या × दर: ${act.map((r, i) => `${lab(r)} ${F(r.count)} × ${F(r.eff)} = ${F(vs[i]!)}`).join("; ")}।`, `ਸਮਾਂ ਬਰਾਬਰ ਹੈ, ਇਸ ਲਈ ਯੋਗਦਾਨ = ਗਿਣਤੀ × ਦਰ: ${act.map((r, i) => `${lab(r)} ${F(r.count)} × ${F(r.eff)} = ${F(vs[i]!)}`).join("; ")}।`),
+      c.t(`Total = ${vs.map(F).join(" + ")} = ${F(whole)}; one unit = ${rs(total)} ÷ ${F(whole)} = ${rs(div(total, whole))}.`, `कुल = ${vs.map(F).join(" + ")} = ${F(whole)}; एक इकाई = ${rs(total)} ÷ ${F(whole)} = ${rs(div(total, whole))}।`, `ਕੁੱਲ = ${vs.map(F).join(" + ")} = ${F(whole)}; ਇੱਕ ਇਕਾਈ = ${rs(total)} ÷ ${F(whole)} = ${rs(div(total, whole))}।`),
+      c.t(`Shares: ${vs.map((v, i) => `${F(v)} × ${rs(div(total, whole))} = ${rs(pays[i]!)}`).join(", ")}.`, `हिस्से: ${vs.map((v, i) => `${F(v)} × ${rs(div(total, whole))} = ${rs(pays[i]!)}`).join(", ")}।`, `ਹਿੱਸੇ: ${vs.map((v, i) => `${F(v)} × ${rs(div(total, whole))} = ${rs(pays[i]!)}`).join(", ")}।`)] };
+  }),
+  findPieceRatePaymentFromOutput: withRoles((roles, p, c) => {
+    const t = roles[Number(p.targetIndex ?? 0)]!, rate = parse(p.pieceRate), v = mul(t.output, rate);
+    return { answer: rs(v), lines: [
+      c.t(`Piece-rate pay = accepted output × rate per piece.`, `प्रति नग भुगतान = स्वीकृत उत्पादन × प्रति नग दर।`, `ਪ੍ਰਤੀ ਨਗ ਭੁਗਤਾਨ = ਮਨਜ਼ੂਰ ਉਤਪਾਦਨ × ਪ੍ਰਤੀ ਨਗ ਦਰ।`),
+      c.t(`${nm8(c, t)}: ${F(t.output)} × ₹${F(rate)} = ${rs(v)}.`, `${nm8(c, t)}: ${F(t.output)} × ₹${F(rate)} = ${rs(v)}।`, `${nm8(c, t)}: ${F(t.output)} × ₹${F(rate)} = ${rs(v)}।`)] };
+  }),
+  findBonusShareFromExtraContribution: withRoles((roles, p, c) => {
+    const ti = Number(p.targetIndex ?? 0), pool = parse(p.bonusPool ?? p.totalPayment), ex = roles.map((r) => sub(r.output, r.base)), whole = sum(ex);
+    return { answer: rs(div(mul(pool, ex[ti]!), whole)), lines: [
+      c.t(`Only output above target counts: ${roles.map((r, i) => `${nm8(c, r)} ${F(r.output)} − ${F(r.base)} = ${F(ex[i]!)}`).join("; ")}.`, `केवल लक्ष्य से ऊपर का उत्पादन गिना जाता है: ${roles.map((r, i) => `${nm8(c, r)} ${F(r.output)} − ${F(r.base)} = ${F(ex[i]!)}`).join("; ")}।`, `ਸਿਰਫ਼ ਟੀਚੇ ਤੋਂ ਉੱਪਰ ਦਾ ਉਤਪਾਦਨ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ: ${roles.map((r, i) => `${nm8(c, r)} ${F(r.output)} − ${F(r.base)} = ${F(ex[i]!)}`).join("; ")}।`),
+      c.t(`Total extra = ${ex.map(F).join(" + ")} = ${F(whole)}.`, `कुल अतिरिक्त = ${ex.map(F).join(" + ")} = ${F(whole)}।`, `ਕੁੱਲ ਵਾਧੂ = ${ex.map(F).join(" + ")} = ${F(whole)}।`),
+      shareLine(c, nm8(c, roles[ti]!), pool, ex[ti]!, whole)] };
+  }),
+  findPaymentAfterSignedContribution: withRoles((roles, p, c) => {
+    const ti = Number(p.targetIndex ?? 0), total = parse(p.totalPayment), net = roles.map((r) => sub(r.output, r.bad)), whole = sum(net);
+    return { answer: rs(div(mul(total, net[ti]!), whole)), lines: [
+      c.t(`Count only accepted output: ${roles.map((r, i) => `${nm8(c, r)} ${F(r.output)} − ${F(r.bad)} = ${F(net[i]!)}`).join("; ")}.`, `केवल स्वीकृत उत्पादन गिनें: ${roles.map((r, i) => `${nm8(c, r)} ${F(r.output)} − ${F(r.bad)} = ${F(net[i]!)}`).join("; ")}।`, `ਸਿਰਫ਼ ਮਨਜ਼ੂਰ ਉਤਪਾਦਨ ਗਿਣੋ: ${roles.map((r, i) => `${nm8(c, r)} ${F(r.output)} − ${F(r.bad)} = ${F(net[i]!)}`).join("; ")}।`),
+      c.t(`Total accepted = ${net.map(F).join(" + ")} = ${F(whole)}.`, `कुल स्वीकृत = ${net.map(F).join(" + ")} = ${F(whole)}।`, `ਕੁੱਲ ਮਨਜ਼ੂਰ = ${net.map(F).join(" + ")} = ${F(whole)}।`),
+      shareLine(c, nm8(c, roles[ti]!), total, net[ti]!, whole)] };
+  }),
+};
+
+const ALL_BUILDERS: Record<string, Builder> = { ...BUILDERS, ...CP002_BUILDERS, ...CP003_BUILDERS, ...CP004_BUILDERS, ...CP005_BUILDERS, ...CP006_BUILDERS, ...CP007_BUILDERS, ...CP009_BUILDERS, ...CP010_BUILDERS, ...CP008_BUILDERS };
 
 export const TMW_STEP_EXPLANATION_SOLVE_MODES: readonly string[] = Object.freeze(Object.keys(ALL_BUILDERS));
 
