@@ -13,6 +13,7 @@ import {
 import { diagramQuantity, diagramLabels } from "./diagram-labels";
 import { runMal001QuestionStudioPipeline as run } from "../../../../api-server/src/quant-v4/topics/Arithmetic/subtopics/MixtureAndAlligation/MAL-001/question-studio-adapter";
 import { localizeMalExplanationTextV9 as text } from "../../../../api-server/src/quant-v4/topics/Arithmetic/subtopics/MixtureAndAlligation/MAL-001/foundation/chapter-native-explanations-v9";
+import { tidyMal001ExplanationLines as tidy } from "../../../../api-server/src/quant-v4/topics/Arithmetic/subtopics/MixtureAndAlligation/MAL-001/mal-001-display-tidy";
 const milkAddition = {
   version: 1 as const, kind: "TWO_COMPONENT" as const, title: "Conserved-part ratio method",
   quantityUnit: "litres", operation: "Add 11 litres milk",
@@ -129,7 +130,8 @@ for (let i = 1; i <= 67; i++)
     };
     const en = run(
       `MAL-CP-00${cp}` as any,
-      { ...input, language: "en" } as any,
+      // The release English as authored; the adapter tidies it for display afterwards.
+      { ...input, language: "en", skipDisplayTidy: true } as any,
     );
     const original =
       en.explanation.visibleLines ??
@@ -151,13 +153,26 @@ for (let i = 1; i <= 67; i++)
         native.explanation.steps ??
         [];
       assert.equal(localized.length, original.length);
+      // CP-001 explanations are written natively per language from the
+      // question's numbers (mal-cp001-step-explanations.ts), not translated
+      // line by line, so only the no-English check applies to them.
+      if (cp === 1 && /^(उत्तर|ਉੱਤਰ):/u.test(String(localized.at(-1)))) {
+        for (const line of localized) {
+          const prose = String(line)
+            .replace(/\[\[EXAMTREE_(?:ALLIGATION|RATIO_ADJUSTMENT)_SVG_V1:[^\]]+\]\]/g, "")
+            .replace(/\\\([\s\S]*?\\\)|\\\[[\s\S]*?\\\]/g, "");
+          if (/[A-Za-z]{2,}/.test(prose)) residualProse.add(prose);
+          lines++;
+        }
+      } else
       for (let index = 0; index < original.length; index++) {
         const result = text(original[index], lang);
         assert(
           result.authored,
           `${input.questionLanguageId}: unhandled visible explanation: ${original[index]}`,
         );
-        assert.equal(localized[index], result.text);
+        // The adapter applies a display-only tidy pass (mal-001-display-tidy.ts) after V9.
+        assert.equal(localized[index], tidy([result.text], lang)[0]);
         const prose = result.text
           .replace(
             /\[\[EXAMTREE_(?:ALLIGATION|RATIO_ADJUSTMENT)_SVG_V1:[^\]]+\]\]/g,
