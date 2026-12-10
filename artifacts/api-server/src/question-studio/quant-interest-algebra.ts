@@ -5,6 +5,7 @@ import { INT_001_CHAPTER_ADMIN_QUESTION_STUDIO_PACKAGE as interest, generateInt0
 import { ALGEBRA_QUESTION_STUDIO_BANK_ONLY_PACKAGE_V1 as algebra, buildAlgebraBankOnlyReviewPayload } from "../quant-v4/topics/AdvancedMathematics/subtopics/Algebra/algebra-question-bank-activation-v1";
 import { generateAlgebraStudioBatchV5, ALGEBRA_QUESTION_STUDIO_EXAM_PROFILES_V5, type AlgebraStudioExamProfileV5 } from "../quant-v4/topics/AdvancedMathematics/subtopics/Algebra/algebra-question-studio-runtime-v5";
 import { ALGEBRA_QUESTION_STUDIO_PATTERNS } from "../quant-v4/topics/AdvancedMathematics/subtopics/Algebra/algebra-question-studio-runtime-v1";
+import { ALGEBRA_CP016_ENTRIES, ALGEBRA_CP016_ID, ALGEBRA_CP016_RELEASE, generateAlgebraCp016Batch, isAlgebraCp016Selector } from "../quant-v4/topics/AdvancedMathematics/subtopics/Algebra/algebra-cp016-exam-gap-runtime";
 const locks = { lifecycleStage: "REVIEW_ONLY", reviewSurfaceRequired: true, manualApprovalRequired: true,
   questionBankStatus: "NOT_STORED", questionBankWritable: false, testEligibility: "INELIGIBLE", testEligible: false,
   mockTestEligible: false, publiclyPublishable: false, automaticStudentPublication: false, productionReleaseAuthorized: false } as const;
@@ -17,7 +18,8 @@ export function interestAlgebraEnginePackages() {
       supportedRuntimeModes: [algebra.runtimeMode], metadata: {permanentQlCount: algebra.qlCount,
         permanentQlIds: [...new Set(ALGEBRA_QUESTION_STUDIO_PATTERNS.map(entry => entry.qlId))],
         supportedExamProfiles: algebra.supportedExamProfiles, optionCountByExamProfile: algebra.optionCountByExamProfile,
-        sourceFreezeAuthority: algebra.sourceFreezeAuthority, activationAuthority: algebra.activationAuthority, sourceFacade: "algebra-question-studio-runtime-v5"}}];
+        sourceFreezeAuthority: algebra.sourceFreezeAuthority, activationAuthority: algebra.activationAuthority, sourceFacade: "algebra-question-studio-runtime-v5",
+        examGapCheckpoint: {cpId: ALGEBRA_CP016_ID, qlIds: ALGEBRA_CP016_ENTRIES.map(entry => entry.qlId), servedOn: "explicit request only", lifecycleStage: "REVIEW_ONLY"}}}];
 }
 function algebraProfile(request: QuestionStudioGenerationRequest): AlgebraStudioExamProfileV5 {
   const selected = request.examProfile ?? request.exam;
@@ -60,6 +62,23 @@ export async function generateInterestAlgebraEngineBatch(request: QuestionStudio
         generationContext: {engineId: "quant-v4", packageId, language, seed, count, difficultyFilterApplied: false, ...locks} };
     }
     if (request.difficulty && !["Mixed", "Easy", "Medium", "Hard"].includes(request.difficulty)) throw new Error("Unsupported Algebra difficulty");
+    // ALG-CP-016 exam-gap types: served only when asked for by id, review-only.
+    const cp016Selector = [request.canonicalProblemId, request.questionLanguageId, request.patternId].find(isAlgebraCp016Selector);
+    if (cp016Selector) {
+      if ([request.canonicalProblemId, request.questionLanguageId, request.patternId].some((value) => value && !isAlgebraCp016Selector(value))) throw new Error("ALG-CP-016 cannot be mixed with other Algebra selectors");
+      const examProfile = algebraProfile(request);
+      const qlId = /^ALG-QL-/i.test(cp016Selector) ? cp016Selector : undefined;
+      const questions = generateAlgebraCp016Batch({qlId, language: language as "en" | "hi" | "pa", seed, count,
+        optionCount: examProfile === "BANKING_PRELIMS" || examProfile === "BANKING_MAINS" ? 5 : 4,
+        difficulty: request.difficulty && request.difficulty !== "Mixed" ? request.difficulty as "Easy" | "Medium" | "Hard" : undefined});
+      return {questions: questions.map(question => ({...question, ...locks, text: question.stem, options: [...question.options],
+        correct: question.correctIndex, canonicalAnswer: question.answer, explanation: question.steps.join("\n"),
+        richExplanation: {steps: [...question.steps], conclusion: question.answer}, difficulty: question.difficultyBand,
+        difficultyLabel: question.difficultyBand, topic: "Advanced Mathematics", subtopic: "Algebra", subject: "Quantitative Aptitude",
+        questionLanguageId: question.qlId, examGapCheckpoint: true})),
+        generationContext: {engineId: "quant-v4", packageId, language, seed, count, examProfile, checkpoint: ALGEBRA_CP016_ID,
+          release: ALGEBRA_CP016_RELEASE, ...locks}};
+    }
     const result = generateAlgebraStudioBatchV5({language, seed, count, cpId: request.canonicalProblemId,
       qlId: request.questionLanguageId as any, patternId: request.patternId,
       difficulty: request.difficulty === "Mixed" ? undefined : request.difficulty as any, examProfile: algebraProfile(request)});
