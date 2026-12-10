@@ -828,10 +828,10 @@ export const EXAM_ACQUISITION_CONFIGS: Record<string, ExamAcquisitionConfig> = {
       dates: {
         eyebrow: "Current cycle",
         title: "SSC CHSL 2026 schedule",
-        description: "SSC lists CHSL 2026 in its 2026-27 examination calendar.",
+        description: "Tier-I dates and admission certificate guidance from SSC’s 23 November 2026 notice.",
         cards: [
-          { title: "2026 notification cycle", text: "The official SSC calendar places the CHSL 2026 advertisement in April 2026 with application closing in May 2026.", badge: "2026 cycle" },
-          { title: "Tier-I window", text: "The official calendar scheduled Tier-I for the July-September 2026 period. Candidates should use SSC notices and admission certificates for exact dates.", badge: "Tier-I" },
+          { title: "Exam city and admission certificate", text: "Sign in on SSC’s website to check your exam city and download your admission certificate. SSC expects certificates to be available 2–3 days before each candidate’s exam date.", badge: "SSC login", ctaLabel: "Open SSC", href: "https://ssc.gov.in/" },
+          { title: "Tier-I window", text: "SSC scheduled CHSL 2026 Tier-I for 3–31 December 2026. Check your admission certificate and any later SSC notices for your exact exam details.", badge: "SSC notice · 23 Nov 2026", ctaLabel: "Read SSC notice", href: "https://ssc.gov.in/api/attachment/uploads%5CmasterData%5CNoticeBoards%5Cnotice_23112026.pdf" },
           { title: "Later stages", text: "Tier-II and skill / typing schedules are announced separately by SSC after Tier-I processing.", badge: "Follow SSC", ctaLabel: "SSC notice board", href: "https://ssc.gov.in" },
         ],
       },
@@ -860,7 +860,7 @@ export const EXAM_ACQUISITION_CONFIGS: Record<string, ExamAcquisitionConfig> = {
         title: "SSC CHSL 2026 official status",
         description: "Follow SSC for result, answer-key and Tier-II schedule notices.",
         cards: [
-          { title: "CHSL 2026 cycle", text: "The 2026 cycle is listed in the SSC 2026-27 calendar, with Tier-I scheduled in the July-September 2026 period.", badge: "Official calendar", ctaLabel: "Open SSC", href: "https://ssc.gov.in" },
+          { title: "CHSL 2026 Tier-I dates", text: "SSC scheduled Tier-I for 3–31 December 2026. Check your exam city and admission certificate through the official SSC login.", badge: "SSC notice · 23 Nov 2026", ctaLabel: "Read SSC notice", href: "https://ssc.gov.in/api/attachment/uploads%5CmasterData%5CNoticeBoards%5Cnotice_23112026.pdf" },
         ],
       },
     },
