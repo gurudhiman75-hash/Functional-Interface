@@ -14,7 +14,8 @@ export function interestAlgebraEnginePackages() {
     cpIds: interest.checkpoints.map(entry => entry.checkpointId), supportedDifficulties: ["Easy", "Medium", "Hard"], difficultyFilterSupported: false,
     supportedRuntimeModes: [interest.runtimeMode], metadata: {permanentQlCount: interest.permanentQlCount, permanentQlIds: [...interest.permanentQlIds], checkpoints: interest.checkpoints, sourceFacade: "int-001-chapter-question-studio-admin-adapter-v1"}},
     {...algebra, packageId: "ALGEBRA", enabled: true, topic: "Advanced Mathematics", subtopic: "Algebra",
-      cpIds: [...new Set(ALGEBRA_QUESTION_STUDIO_PATTERNS.map(entry => entry.cpId))], difficultyFilterSupported: true,
+      cpIds: [...new Set(ALGEBRA_QUESTION_STUDIO_PATTERNS.map(entry => entry.cpId)), ALGEBRA_CP016_ID], difficultyFilterSupported: true,
+      // ALG-CP-016 is selectable in the admin list but never part of the chapter mix.
       supportedRuntimeModes: [algebra.runtimeMode], metadata: {permanentQlCount: algebra.qlCount,
         permanentQlIds: [...new Set(ALGEBRA_QUESTION_STUDIO_PATTERNS.map(entry => entry.qlId))],
         supportedExamProfiles: algebra.supportedExamProfiles, optionCountByExamProfile: algebra.optionCountByExamProfile,
