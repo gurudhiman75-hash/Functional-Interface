@@ -7,7 +7,6 @@ on:
     paths:
       - "artifacts/api-server/src/quant-v4/generation-engine.ts"
       - "artifacts/api-server/src/quant-v4/generation-engine-core.ts"
-      - "artifacts/api-server/src/question-studio/engines/quant-v4-adapter.ts"
       - "artifacts/api-server/src/quant-v4/topics/Arithmetic/subtopics/Partnership/PRT-001/**"
 
 concurrency:
