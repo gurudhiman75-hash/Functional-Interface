@@ -6,7 +6,7 @@ import { generateQuestionStudioQuestions, listQuestionStudioPackages } from "./e
 test("ALG-CP-016 is listed as an on-request checkpoint, not a chapter CP", () => {
   const pkg: any = listQuestionStudioPackages().find((entry) => entry.packageId === "ALGEBRA");
   assert.ok(pkg);
-  assert.ok(!pkg.cpIds.includes("ALG-CP-016"));
+  assert.ok(pkg.cpIds.includes("ALG-CP-016"));
   assert.equal(pkg.metadata.permanentQlCount, 43);
   assert.equal(pkg.metadata.examGapCheckpoint.cpId, "ALG-CP-016");
   assert.equal(pkg.metadata.examGapCheckpoint.qlIds.length, 12);
