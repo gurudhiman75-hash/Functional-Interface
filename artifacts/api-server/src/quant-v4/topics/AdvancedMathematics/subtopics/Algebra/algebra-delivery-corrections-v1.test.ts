@@ -1,6 +1,7 @@
 import { ALGEBRA_QUESTION_STUDIO_PATTERNS } from "./algebra-question-studio-runtime-v1";
 import { generateAlgebraStudioQuestionV5, type AlgebraStudioExamProfileV5 } from "./algebra-question-studio-runtime-v5";
 import { indicSentenceStops, parseCubicCoefficients } from "./algebra-delivery-corrections-v1";
+import { algebraOptionEquivalenceKey } from "./algebra-question-studio-runtime-v4";
 
 function assert(condition: unknown, message: string): asserts condition {
   if (!condition) throw new Error(message);
@@ -17,7 +18,7 @@ assert(indicSentenceStops("x = 2.5 ਹੈ.", "pa") === "x = 2.5 ਹੈ।", "dec
 
 function value(text: string): string {
   const match = text.match(/^(-?\d+)\/(-?\d+)$/);
-  return match ? String(Number(match[1]) / Number(match[2])) : text;
+  return match ? String(Number(match[1]) / Number(match[2])) : algebraOptionEquivalenceKey(text);
 }
 
 const PROFILES: readonly AlgebraStudioExamProfileV5[] = ["SSC_CORE", "BANKING_PRELIMS"];
@@ -26,6 +27,7 @@ const RELATION_KEYS: Record<string, string> = {
   "Quantity II > Quantity I": "Quantity I < Quantity II",
   "Quantity I < Quantity II": "Quantity I < Quantity II",
   "Quantity I = Quantity II": "Quantity I = Quantity II",
+  "The relationship cannot be determined": "The relationship cannot be determined",
 };
 
 let cases = 0;
@@ -62,7 +64,9 @@ for (const pattern of ALGEBRA_QUESTION_STUDIO_PATTERNS) {
         // Quantity Comparison: the key must agree with the explanation.
         if (/^ALG-CP014-CAND-00[12]$/.test(pattern.prototypeId) && language === "en") {
           const text = question.explanation.steps.join(" ");
-          const stated = text.match(/Therefore (Quantity (?:II|I) [<>=] Quantity (?:II|I))/)?.[1];
+          const stated = /cannot be determined/i.test(text)
+            ? "The relationship cannot be determined"
+            : text.match(/(?:Therefore|Answer:) (Quantity (?:II|I) [<>=] Quantity (?:II|I))/)?.[1];
           assert(stated, `${tag}: explanation states no relation`);
           assert(RELATION_KEYS[stated] === question.answer, `${tag}: key '${question.answer}' but explanation says '${stated}'`);
           qcChecked += 1;
