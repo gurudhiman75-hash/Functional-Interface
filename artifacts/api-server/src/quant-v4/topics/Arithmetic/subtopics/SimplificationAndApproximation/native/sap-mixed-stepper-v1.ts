@@ -233,4 +233,3 @@ export function convertToAnswerForm(value: MixedValue, answer: string): Tri | un
   }
   return undefined;
 }
-
