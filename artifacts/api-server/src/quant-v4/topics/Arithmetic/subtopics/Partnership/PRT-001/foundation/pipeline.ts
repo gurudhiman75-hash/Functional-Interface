@@ -20,6 +20,8 @@ import { renderPrt001E8Explanation } from "./e8-explanation-renderer";
 import { renderPrt001E13Explanation } from "./e13-explanation-renderer";
 import { polishPrt001LocalizedExplanation } from "./e11-localized-editorial";
 import { renderPrt001Explanation } from "./explanation-renderer";
+import { renderPrt001NativeExplanation } from "./native-step-explanations-v1";
+import { localizePrt001Names, localizePrt001Stem } from "./localized-names-v1";
 import { verifyPrt001Independently } from "./independent-verifier";
 import {
   getPrt001QuestionLanguageIds,
@@ -144,7 +146,10 @@ export function runPrt001PilotPipeline(input: { questionLanguageId?: string; see
                 : isE1
                   ? renderPrt001E1Explanation({ parameters, solution, answer: taskAnswer })
                   : renderPrt001Explanation({ parameters, solution, answer: taskAnswer });
-  const explanationLines = polishPrt001LocalizedExplanation({ parameters, solution, answer: taskAnswer, lines: rawExplanationLines });
+  const explanationLines = (
+    renderPrt001NativeExplanation({ parameters, solution, answer: taskAnswer, stem }) ??
+    polishPrt001LocalizedExplanation({ parameters, solution, answer: taskAnswer, lines: rawExplanationLines })
+  ).map((line) => localizePrt001Names(line, language));
   const reasoningGraph = buildPrt001ReasoningGraph({ parameters, solution, answer: taskAnswer });
   const { options, correctIndex } = generatePrt001Options({ parameters, solution, answer: taskAnswer, random: createPrt001Random(`${seed}:options`) });
   const expansionWave = isE13 ? "E13" : isE8 ? "E8" : isE5 ? "E5" : isE4 ? "E4" : isE3 ? "E3" : isE2 ? "E2" : isE1 ? "E1" : "BASELINE";
@@ -161,7 +166,7 @@ export function runPrt001PilotPipeline(input: { questionLanguageId?: string; see
     taskKind: entry.taskKind,
     solveMode: entry.solveMode,
     answerType: entry.answerType,
-    stem,
+    stem: localizePrt001Stem(stem, language),
     options,
     correctIndex,
     answer: taskAnswer.display,

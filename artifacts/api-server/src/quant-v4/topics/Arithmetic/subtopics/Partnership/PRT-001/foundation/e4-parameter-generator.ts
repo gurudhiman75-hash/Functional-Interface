@@ -335,7 +335,12 @@ export function generatePrt001E4Parameters(input: { questionLanguageId: string; 
   const shareB = solution.distributedShares[partnerB]!;
   renderVariables.shareA = absTextMoney(shareA);
   renderVariables.shareB = absTextMoney(shareB);
-  renderVariables.knownShare = absTextMoney(solution.distributedShares[targetPartnerId ?? partnerA]!);
+  // QL-071 states partner A's share and asks for partner B's, so the stated share must be A's.
+  renderVariables.knownShare = absTextMoney(
+    input.entry.solveMode === "findOtherPartnerShareFromKnownShareAndCapitals"
+      ? shareA
+      : solution.distributedShares[targetPartnerId ?? partnerA]!,
+  );
   renderVariables.totalCapital = renderVariables.totalCapital ?? formatPrt001Money(rational(a0.capital.numerator + b0.capital.numerator));
   if (!renderVariables.totalLoss && state.grossProfitOrLoss.numerator < 0n) renderVariables.totalLoss = absTextMoney(state.grossProfitOrLoss);
 
