@@ -8,6 +8,8 @@ on:
     paths:
       - artifacts/api-server/src/quant-v4/shared/algebra/**
       - artifacts/api-server/src/quant-v4/topics/AdvancedMathematics/subtopics/Algebra/**
+      - artifacts/api-server/src/question-studio/quant-interest-algebra.ts
+      - artifacts/api-server/src/question-studio/quant-algebra-cp016.test.ts
   workflow_dispatch:
 
 permissions:
@@ -40,6 +42,7 @@ jobs:
             algebra-delivery-corrections-v1.test \
             algebra-native-explanations-v1.test \
             algebra-exam-calibration-v1.test \
+            algebra-cp016-exam-gap.test \
             algebra-question-studio-runtime-v4.test \
             algebra-question-studio-runtime-v5.test \
             tests/targeted-distractor-diversity-p4.test
@@ -50,3 +53,10 @@ jobs:
               --outfile="dist/quant-v4/algebra-delivery/${name}.mjs"
             node "dist/quant-v4/algebra-delivery/${name}.mjs"
           done
+      - name: Run ALG-CP-016 Question Studio adapter test
+        run: |
+          cd artifacts/api-server
+          pnpm exec esbuild src/question-studio/quant-algebra-cp016.test.ts \
+            --bundle --platform=node --format=esm --packages=external \
+            --outfile=dist/quant-v4/algebra-delivery/quant-algebra-cp016.test.mjs
+          node --test dist/quant-v4/algebra-delivery/quant-algebra-cp016.test.mjs
