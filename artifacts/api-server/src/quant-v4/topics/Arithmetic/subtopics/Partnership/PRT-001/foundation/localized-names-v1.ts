@@ -19,7 +19,7 @@ const NAMES: Record<string, { hi: string; pa: string; female: boolean }> = {
   Bharat: { hi: "भरत", pa: "ਭਰਤ", female: false },
   Deepak: { hi: "दीपक", pa: "ਦੀਪਕ", female: false },
   Kabir: { hi: "कबीर", pa: "ਕਬੀਰ", female: false },
-  Kiran: { hi: "किरण", pa: "ਕਿਰਨ", female: false },
+  Kiran: { hi: "किरण", pa: "ਕਿਰਨ", female: true },
   Meera: { hi: "मीरा", pa: "ਮੀਰਾ", female: true },
   Mohit: { hi: "मोहित", pa: "ਮੋਹਿਤ", female: false },
   Neha: { hi: "नेहा", pa: "ਨੇਹਾ", female: true },
