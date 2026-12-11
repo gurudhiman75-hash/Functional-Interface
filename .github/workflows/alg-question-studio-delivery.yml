@@ -43,6 +43,7 @@ jobs:
             algebra-native-explanations-v1.test \
             algebra-exam-calibration-v1.test \
             algebra-cp016-exam-gap.test \
+            algebra-cp016-latex.test \
             algebra-question-studio-runtime-v4.test \
             algebra-question-studio-runtime-v5.test \
             tests/targeted-distractor-diversity-p4.test

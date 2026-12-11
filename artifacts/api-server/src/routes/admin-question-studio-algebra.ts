@@ -34,6 +34,7 @@ import {
   ALGEBRA_CP016_RELEASE,
   generateAlgebraCp016Batch,
 } from "../quant-v4/topics/AdvancedMathematics/subtopics/Algebra/algebra-cp016-exam-gap-runtime";
+import { algebraCp016LatexQuestion } from "../quant-v4/topics/AdvancedMathematics/subtopics/Algebra/algebra-cp016-latex";
 
 const router = Router();
 const lifecycle = QUESTION_STUDIO_STANDARD_BANK_ONLY_LIFECYCLE_V1;
@@ -111,7 +112,9 @@ function cp016ReviewItems(filters: ReturnType<typeof requestFilters>, seed: stri
     optionCount: filters.examProfile === "BANKING_PRELIMS" || filters.examProfile === "BANKING_MAINS" ? 5 : 4,
     difficulty: filters.difficulty,
   });
-  return questions.map((question) => ({
+  return questions.map((plain) => {
+    const question = { ...plain, ...algebraCp016LatexQuestion(plain) };
+    return {
     questionId: question.questionId,
     payload: {
       text: question.stem, stem: question.stem, options: [...question.options], correct: question.correctIndex,
@@ -135,7 +138,8 @@ function cp016ReviewItems(filters: ReturnType<typeof requestFilters>, seed: stri
       generationContext: { generationDomain: "quant-v4", chapter: "Algebra", chapterId: "ALGEBRA", packageId: "ALGEBRA",
         canonicalProblemId: ALGEBRA_CP016_ID, qlId: question.qlId, language: question.language, examProfile: filters.examProfile, seed, release: ALGEBRA_CP016_RELEASE },
     },
-  }));
+   };
+  });
 }
 
 function v5ReviewItems(questions: readonly AlgebraQuestionStudioQuestionV5[]): ReviewItem[] {

@@ -312,7 +312,7 @@ function ratioSubstitution(rnd: () => number): Built {
     steps: [
       L(`Take x = ${p}k and y = ${q}k; k cancels from the top and bottom, so put x = ${p}, y = ${q}.`, `x = ${p}k और y = ${q}k लें; k अंश और हर से कट जाता है, इसलिए x = ${p}, y = ${q} रखें।`, `x = ${p}k ਅਤੇ y = ${q}k ਲਓ; k ਅੰਸ਼ ਅਤੇ ਹਰ ਤੋਂ ਕੱਟ ਜਾਂਦਾ ਹੈ, ਇਸ ਲਈ x = ${p}, y = ${q} ਰੱਖੋ।`),
       L(`Top: ${al} × ${p} + ${be} × ${q} = ${num}. Bottom: ${ga} × ${p} - ${de} × ${q} = ${den}.`, `अंश: ${al} × ${p} + ${be} × ${q} = ${num}। हर: ${ga} × ${p} - ${de} × ${q} = ${den}।`, `ਅੰਸ਼: ${al} × ${p} + ${be} × ${q} = ${num}। ਹਰ: ${ga} × ${p} - ${de} × ${q} = ${den}।`),
-      L(`Value = ${num}/${den} = ${answer}. Answer: ${answer}.`, `मान = ${num}/${den} = ${answer}। उत्तर: ${answer}।`, `ਮਾਨ = ${num}/${den} = ${answer}। ਉੱਤਰ: ${answer}।`),
+      (() => { const same = `${num}/${den}` === answer; return L(`Value = ${same ? answer : `${num}/${den} = ${answer}`}. Answer: ${answer}.`, `मान = ${same ? answer : `${num}/${den} = ${answer}`}। उत्तर: ${answer}।`, `ਮਾਨ = ${same ? answer : `${num}/${den} = ${answer}`}। ਉੱਤਰ: ${answer}।`); })(),
     ],
     quick: L("Quick: in a ratio question, put the ratio numbers in directly; the common factor always cancels.", "शॉर्टकट: अनुपात वाले प्रश्न में अनुपात की संख्याएँ सीधे रखें; उभयनिष्ठ गुणनखंड हमेशा कट जाता है।", "ਸ਼ਾਰਟਕੱਟ: ਅਨੁਪਾਤ ਵਾਲੇ ਪ੍ਰਸ਼ਨ ਵਿੱਚ ਅਨੁਪਾਤ ਦੀਆਂ ਸੰਖਿਆਵਾਂ ਸਿੱਧੀਆਂ ਰੱਖੋ; ਸਾਂਝਾ ਗੁਣਨਖੰਡ ਹਮੇਸ਼ਾ ਕੱਟ ਜਾਂਦਾ ਹੈ।"),
     watch: L(`Watch out: swapping x and y (x = ${q}, y = ${p}) gives a different value.`, `ध्यान दें: x और y की अदला-बदली (x = ${q}, y = ${p}) से अलग मान मिलता है।`, `ਧਿਆਨ ਦਿਓ: x ਅਤੇ y ਦੀ ਅਦਲਾ-ਬਦਲੀ (x = ${q}, y = ${p}) ਨਾਲ ਵੱਖਰਾ ਮਾਨ ਮਿਲਦਾ ਹੈ।`),
