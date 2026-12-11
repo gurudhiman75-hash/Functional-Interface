@@ -176,3 +176,13 @@ export function localizePrt001Names(text: string, language: Prt001Language): str
   if (language !== "hi" && language !== "pa") return text;
   return text.replace(NAME_PATTERN, (name) => NAMES[name]![language]);
 }
+
+/** the partner names this chapter uses, in Latin letters */
+export const PRT_001_PERSON_NAMES: readonly string[] = Object.keys(NAMES);
+
+/** one partner name in the learner's script */
+export function prt001PersonName(name: string, language: Prt001Language): string {
+  const entry = NAMES[name];
+  if (!entry) throw new Error(`unknown PRT-001 partner name ${name}`);
+  return language === "en" ? name : entry[language];
+}

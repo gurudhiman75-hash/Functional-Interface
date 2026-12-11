@@ -42,3 +42,4 @@ export * from "./foundation/question-package-validator";
 export * from "./foundation/reasoning-graph";
 export * from "./foundation/coverage-auditor";
 export * from "./foundation/pipeline";
+export * from "./exam-gap/prt-cp008-exam-gap-v1";

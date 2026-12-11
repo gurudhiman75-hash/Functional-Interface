@@ -56,6 +56,7 @@ import {
 } from "./topics/Arithmetic/subtopics/RatioAndProportion/RAP-003";
 import {
   getPrt001ActiveCanonicalProblemIds,
+  PRT_001_EXPLICIT_REQUEST_CP_IDS,
   runPrt001Pipeline,
   type Prt001PilotCanonicalProblemId,
 } from "./topics/Arithmetic/subtopics/Partnership/PRT-001";
@@ -106,6 +107,8 @@ export interface QuantV4PackageDefinition {
   subtopic: string;
   label: string;
   cpIds: readonly string[];
+  /** CPs served only when asked for by id; never part of the chapter mix */
+  explicitRequestCpIds?: readonly string[];
   supportedLanguages?: readonly QuantV4Language[];
   run: (
     cpId: string,
@@ -306,6 +309,8 @@ const RUNTIME_PACKAGES: readonly QuantV4PackageDefinition[] = [
     subtopic: "Partnership",
     label: "Partnership",
     cpIds: getPrt001ActiveCanonicalProblemIds(),
+    // PRT-CP-008 (exam-gap types) is selectable but never part of the chapter mix
+    explicitRequestCpIds: PRT_001_EXPLICIT_REQUEST_CP_IDS,
     supportedLanguages: MULTILINGUAL_PREVIEW_LANGUAGES,
     run: (cpId, input) =>
       runPrt001Pipeline(cpId as Prt001PilotCanonicalProblemId, {
@@ -432,7 +437,7 @@ function resolveCpId(
 ) {
   const explicit = request.canonicalProblemId ?? request.cpId;
   if (explicit) {
-    if (pkg.cpIds.includes(explicit)) return explicit;
+    if (pkg.cpIds.includes(explicit) || pkg.explicitRequestCpIds?.includes(explicit)) return explicit;
     throw new QuantV4RequestError(
       `Unknown canonical problem '${explicit}' for package ${pkg.packageId}`,
     );

@@ -7,6 +7,7 @@ on:
     paths:
       - "artifacts/api-server/src/quant-v4/generation-engine.ts"
       - "artifacts/api-server/src/quant-v4/generation-engine-core.ts"
+      - "artifacts/api-server/src/question-studio/engines/quant-v4-adapter.ts"
       - "artifacts/api-server/src/quant-v4/topics/Arithmetic/subtopics/Partnership/PRT-001/**"
 
 concurrency:
@@ -47,6 +48,17 @@ jobs:
             2>&1 | tee prt-001-systematic-post-remediation.log
           grep -q "PASS_PRT_001_SYSTEMATIC_AUDIT_V1_CORE_INTEGRITY" prt-001-systematic-post-remediation.log
 
+      - name: Run exam-readiness proof (step explanations, hi/pa text, options, PRT-CP-008)
+        run: |
+          set -o pipefail
+          pnpm --dir artifacts/api-server exec esbuild \
+            src/quant-v4/topics/Arithmetic/subtopics/Partnership/PRT-001/prt-001-exam-readiness-v1.test.ts \
+            --bundle --platform=node --format=esm --packages=external \
+            --outfile=src/quant-v4/topics/Arithmetic/subtopics/Partnership/PRT-001/.prt-001-exam-readiness-v1.test.mjs
+          node artifacts/api-server/src/quant-v4/topics/Arithmetic/subtopics/Partnership/PRT-001/.prt-001-exam-readiness-v1.test.mjs \
+            2>&1 | tee prt-001-exam-readiness-v1.log
+          grep -q "PASS_PRT_001_EXAM_READINESS_V1" prt-001-exam-readiness-v1.log
+
       - name: Upload freeze evidence
         if: always()
         uses: actions/upload-artifact@v4
@@ -55,3 +67,4 @@ jobs:
           path: |
             prt-001-post-remediation-freeze.log
             prt-001-systematic-post-remediation.log
+            prt-001-exam-readiness-v1.log

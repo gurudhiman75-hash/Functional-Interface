@@ -19,6 +19,7 @@ import {
   AVG_001_QUESTION_STUDIO_LANGUAGES,
 } from "../../quant-v4/topics/Arithmetic/subtopics/Average/AVG-001/question-studio-adapter";
 import { SAP_SELECTABLE_CP_IDS } from "../../quant-v4/topics/Arithmetic/subtopics/SimplificationAndApproximation/question-studio-adapter";
+import { PRT_CP008_ID } from "../../quant-v4/topics/Arithmetic/subtopics/Partnership/PRT-001/exam-gap/prt-cp008-exam-gap-v1";
 import {
   di001QuestionStudioPackageCard,
   generateDi001QuestionStudioBatch,
@@ -617,6 +618,22 @@ export const quantV4QuestionStudioAdapter: QuestionStudioEngineAdapter = {
         automaticStudentPublication: false,
         productionReleaseAuthorized: false,
         supportedDifficulties: ["Easy", "Medium", "Hard"],
+      });
+    }
+
+    // PRT-CP-008 (exam-gap types) is selectable on the Partnership card but never
+    // part of the chapter mix, which still rotates through PRT-CP-001..007.
+    const prtPackage = packages.find((pkg) => pkg.packageId === "PRT-001");
+    if (prtPackage?.enabled && !prtPackage.cpIds.includes(PRT_CP008_ID)) {
+      Object.assign(prtPackage, {
+        cpIds: [...prtPackage.cpIds, PRT_CP008_ID],
+        metadata: {
+          ...(prtPackage.metadata ?? {}),
+          cpTitles: {
+            ...((prtPackage.metadata as { cpTitles?: Record<string, string> } | undefined)?.cpTitles ?? {}),
+            [PRT_CP008_ID]: `${PRT_CP008_ID} · exam-gap types (on request)`,
+          },
+        },
       });
     }
 

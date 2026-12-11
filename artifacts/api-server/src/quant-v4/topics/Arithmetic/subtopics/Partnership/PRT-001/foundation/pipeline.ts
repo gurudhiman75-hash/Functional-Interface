@@ -22,6 +22,7 @@ import { polishPrt001LocalizedExplanation } from "./e11-localized-editorial";
 import { renderPrt001Explanation } from "./explanation-renderer";
 import { renderPrt001NativeExplanation } from "./native-step-explanations-v1";
 import { localizePrt001Names, localizePrt001Stem } from "./localized-names-v1";
+import { PRT_CP008_ID, isPrtCp008QuestionLanguageId, runPrtCp008Pipeline, type PrtCp008Package } from "../exam-gap/prt-cp008-exam-gap-v1";
 import { verifyPrt001Independently } from "./independent-verifier";
 import {
   getPrt001QuestionLanguageIds,
@@ -146,8 +147,9 @@ export function runPrt001PilotPipeline(input: { questionLanguageId?: string; see
                 : isE1
                   ? renderPrt001E1Explanation({ parameters, solution, answer: taskAnswer })
                   : renderPrt001Explanation({ parameters, solution, answer: taskAnswer });
+  const nativeLines = renderPrt001NativeExplanation({ parameters, solution, answer: taskAnswer, stem });
   const explanationLines = (
-    renderPrt001NativeExplanation({ parameters, solution, answer: taskAnswer, stem }) ??
+    nativeLines ??
     polishPrt001LocalizedExplanation({ parameters, solution, answer: taskAnswer, lines: rawExplanationLines })
   ).map((line) => localizePrt001Names(line, language));
   const reasoningGraph = buildPrt001ReasoningGraph({ parameters, solution, answer: taskAnswer });
@@ -194,6 +196,7 @@ export function runPrt001PilotPipeline(input: { questionLanguageId?: string; see
       grossProfitOrLoss: formatRational(parameters.state.grossProfitOrLoss),
       verifierMethod: verification.method,
       expansionWave,
+      explanationSource: nativeLines ? "NATIVE_STEPS_V1" : "LEGACY",
     },
   };
   const validation = validatePrt001QuestionPackage({ package: base, parameters, solution, verification, taskAnswer, independentTaskAnswer });
@@ -203,7 +206,13 @@ export function runPrt001PilotPipeline(input: { questionLanguageId?: string; see
 
 export function getPrt001ActiveCanonicalProblemIds(): readonly Prt001PilotCanonicalProblemId[] { return PRT_001_CP_IDS; }
 
-export function runPrt001Pipeline(cpId: Prt001PilotCanonicalProblemId, input: { difficultyBand?: Prt001Difficulty; language?: Prt001Language; questionLanguageId?: string; seed?: string } = {}): Prt001QuestionPackage {
+/** PRT-CP-008 exam-gap types: served only when that CP or one of its QLs is asked for by name. */
+export const PRT_001_EXPLICIT_REQUEST_CP_IDS = [PRT_CP008_ID] as const;
+
+export function runPrt001Pipeline(cpId: Prt001PilotCanonicalProblemId | typeof PRT_CP008_ID, input: { difficultyBand?: Prt001Difficulty; language?: Prt001Language; questionLanguageId?: string; seed?: string } = {}): Prt001QuestionPackage | PrtCp008Package {
+  if (cpId === PRT_CP008_ID || isPrtCp008QuestionLanguageId(input.questionLanguageId)) {
+    return runPrtCp008Pipeline({ questionLanguageId: input.questionLanguageId, seed: input.seed, language: input.language, difficultyBand: input.difficultyBand });
+  }
   const candidates = getPrt001TaskEntries().filter(({ entry }) => entry.cpId === cpId && (!input.difficultyBand || entry.difficulty === input.difficultyBand));
   if (candidates.length === 0) throw new Error(`No active PRT-001 QLs match ${cpId}${input.difficultyBand ? ` / ${input.difficultyBand}` : ""}`);
   let questionLanguageId = input.questionLanguageId;
