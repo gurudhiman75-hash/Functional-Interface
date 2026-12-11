@@ -708,18 +708,21 @@ export const quantV4QuestionStudioAdapter: QuestionStudioEngineAdapter = {
       });
     }
 
-    const sapPackage = listQuantV4QuestionStudioPackages()
+    const sapChapterPackage = listQuantV4QuestionStudioPackages()
       .find((pkg: any) => pkg.packageId === "SAP");
-    if (sapPackage) {
-      replaceOrPush("SAP", {
-        ...(sapPackage as unknown as Record<string, unknown>),
-        // SAP-CP-013 (exam-gap types) is selectable but never part of the chapter mix.
+    // SAP-CP-013 (exam-gap types) is selectable but never part of the chapter mix.
+    const sapPackage = sapChapterPackage
+      ? {
+        ...sapChapterPackage,
         cpIds: [...SAP_SELECTABLE_CP_IDS],
         canonicalProblems: SAP_SELECTABLE_CP_IDS.map((cpId) => ({
           id: cpId,
           label: cpId === "SAP-CP-013" ? "SAP-CP-013 · exam-gap types (on request)" : cpId,
         })),
-      });
+      }
+      : undefined;
+    if (sapPackage) {
+      replaceOrPush("SAP", sapPackage as unknown as Record<string, unknown>);
     }
 
     // Shadow review registration: preserve SAP's existing writable canonical card.
