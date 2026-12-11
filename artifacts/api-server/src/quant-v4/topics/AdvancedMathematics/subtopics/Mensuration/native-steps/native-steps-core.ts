@@ -81,6 +81,13 @@ export const WORDS: Record<string, L3> = {
   rate: { en: "rate", hi: "दर", pa: "ਦਰ" },
   perm2: { en: "per m", hi: "प्रति m", pa: "ਪ੍ਰਤੀ m" },
   equal: { en: "equal side", hi: "बराबर भुजा", pa: "ਬਰਾਬਰ ਭੁਜਾ" },
+  tile: { en: "tile", hi: "टाइल", pa: "ਟਾਈਲ" },
+  mat: { en: "mat", hi: "चटाई", pa: "ਮੈਟ" },
+  door: { en: "door", hi: "दरवाज़ा", pa: "ਦਰਵਾਜ਼ਾ" },
+  wire: { en: "wire", hi: "तार", pa: "ਤਾਰ" },
+  length: { en: "fencing", hi: "बाड़", pa: "ਵਾੜ" },
+  road: { en: "roads", hi: "सड़कें", pa: "ਸੜਕਾਂ" },
+  left: { en: "left", hi: "बचा", pa: "ਬਚਿਆ" },
   dist: { en: "distance", hi: "दूरी", pa: "ਦੂਰੀ" },
   hyp: { en: "hypotenuse", hi: "कर्ण", pa: "ਕਰਨ" },
 };
