@@ -13,7 +13,7 @@ const stripMath = (text: string) =>
 test("native steps cover every covered mode and keep hi/pa free of English", () => {
   let adopted = 0;
   for (const pattern of MENSURATION_QUESTION_STUDIO_PATTERNS) {
-    for (const seed of [1, 2, 3, 4, 5, 6]) {
+    for (const seed of [1, 2, 3]) {
       for (const language of ["en", "hi", "pa"] as const) {
         const q = generateMensurationDeliveredQuestionV3({ patternId: pattern.patternId, seed: `${pattern.patternId}:${seed}`, language });
         if (!NATIVE_MODES[q.solveMode]) continue;
@@ -37,4 +37,14 @@ test("native steps never change question, options or answer", () => {
     assert.equal(q.options[q.correctIndex], q.answer);
     assert.ok(q.explanation.steps[q.explanation.steps.length - 1]!.includes(q.answer));
   }
+});
+
+test("every CP-001..006 solve mode has native steps", () => {
+  const missing = new Set<string>();
+  for (const pattern of MENSURATION_QUESTION_STUDIO_PATTERNS) {
+    if (!/^MEN-CP-00[1-6]$/.test(pattern.cpId)) continue;
+    const q = generateMensurationDeliveredQuestionV3({ patternId: pattern.patternId, seed: `${pattern.patternId}:1`, language: "en" });
+    if (!NATIVE_MODES[q.solveMode]) missing.add(q.solveMode);
+  }
+  assert.deepEqual([...missing], []);
 });

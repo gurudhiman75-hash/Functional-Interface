@@ -95,6 +95,9 @@ export const WORDS: Record<string, L3> = {
   cut: { en: "cut-out", hi: "कटा भाग", pa: "ਕੱਟਿਆ ਹਿੱਸਾ" },
   overlap: { en: "overlap", hi: "साझा भाग", pa: "ਸਾਂਝਾ ਹਿੱਸਾ" },
   shared: { en: "shared edge", hi: "साझा किनारा", pa: "ਸਾਂਝਾ ਕਿਨਾਰਾ" },
+  rise: { en: "increase", hi: "वृद्धि", pa: "ਵਾਧਾ" },
+  fall: { en: "decrease", hi: "कमी", pa: "ਕਮੀ" },
+  sqarea: { en: "square", hi: "वर्ग", pa: "ਵਰਗ" },
   dist: { en: "distance", hi: "दूरी", pa: "ਦੂਰੀ" },
   hyp: { en: "hypotenuse", hi: "कर्ण", pa: "ਕਰਨ" },
 };
