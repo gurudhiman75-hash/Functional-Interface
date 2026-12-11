@@ -88,6 +88,13 @@ export const WORDS: Record<string, L3> = {
   length: { en: "fencing", hi: "बाड़", pa: "ਵਾੜ" },
   road: { en: "roads", hi: "सड़कें", pa: "ਸੜਕਾਂ" },
   left: { en: "left", hi: "बचा", pa: "ਬਚਿਆ" },
+  rect: { en: "rectangle", hi: "आयत", pa: "ਆਇਤ" },
+  semi: { en: "semicircle", hi: "अर्धवृत्त", pa: "ਅਰਧ-ਚੱਕਰ" },
+  circle: { en: "circle", hi: "वृत्त", pa: "ਚੱਕਰ" },
+  tri: { en: "triangle", hi: "त्रिभुज", pa: "ਤਿਕੋਣ" },
+  cut: { en: "cut-out", hi: "कटा भाग", pa: "ਕੱਟਿਆ ਹਿੱਸਾ" },
+  overlap: { en: "overlap", hi: "साझा भाग", pa: "ਸਾਂਝਾ ਹਿੱਸਾ" },
+  shared: { en: "shared edge", hi: "साझा किनारा", pa: "ਸਾਂਝਾ ਕਿਨਾਰਾ" },
   dist: { en: "distance", hi: "दूरी", pa: "ਦੂਰੀ" },
   hyp: { en: "hypotenuse", hi: "कर्ण", pa: "ਕਰਨ" },
 };
