@@ -27,9 +27,19 @@ import {
 } from "../quant-v4/topics/AdvancedMathematics/subtopics/Algebra/algebra-question-bank-activation-v1";
 import type { AlgPermanentQlId } from "../quant-v4/topics/AdvancedMathematics/subtopics/Algebra/permanent";
 
+import { QUESTION_STUDIO_STANDARD_BANK_ONLY_LIFECYCLE_V1 } from "../question-studio/standard-lifecycle";
+import {
+  ALGEBRA_CP016_ENTRIES,
+  ALGEBRA_CP016_ID,
+  ALGEBRA_CP016_RELEASE,
+  generateAlgebraCp016Batch,
+} from "../quant-v4/topics/AdvancedMathematics/subtopics/Algebra/algebra-cp016-exam-gap-runtime";
+
 const router = Router();
-const CP_IDS = new Set<string>(ALGEBRA_QUESTION_STUDIO_CANONICAL_PROBLEMS.map((row) => row.cpId));
-const QL_IDS = new Set<string>(ALGEBRA_QUESTION_STUDIO_PATTERNS.map((row) => row.qlId));
+const lifecycle = QUESTION_STUDIO_STANDARD_BANK_ONLY_LIFECYCLE_V1;
+const CP016_QL_IDS = new Set<string>(ALGEBRA_CP016_ENTRIES.map((entry) => entry.qlId));
+const CP_IDS = new Set<string>([...ALGEBRA_QUESTION_STUDIO_CANONICAL_PROBLEMS.map((row) => row.cpId), ALGEBRA_CP016_ID]);
+const QL_IDS = new Set<string>([...ALGEBRA_QUESTION_STUDIO_PATTERNS.map((row) => row.qlId), ...CP016_QL_IDS]);
 const PATTERN_IDS = new Set<string>(ALGEBRA_QUESTION_STUDIO_PATTERNS.map((row) => row.prototypeId));
 const DIFFICULTIES = new Set<string>(ALGEBRA_QUESTION_STUDIO_DIFFICULTIES);
 const EXAM_PROFILES = new Set<string>(ALGEBRA_QUESTION_STUDIO_EXAM_PROFILES_V5);
@@ -70,6 +80,10 @@ function requestFilters(source: Record<string, unknown>) {
   if (qlId && !QL_IDS.has(qlId)) throw new Error(`Unsupported Algebra QL '${qlId}'.`);
   if (patternId && !PATTERN_IDS.has(patternId)) throw new Error(`Unsupported Algebra pattern '${patternId}'.`);
   if (difficulty && !DIFFICULTIES.has(difficulty)) throw new Error(`Unsupported difficulty '${difficulty}'.`);
+  // ALG-CP-016 (exam-gap types) is served only on explicit request and never mixed with other selectors.
+  if ((cpId === ALGEBRA_CP016_ID || CP016_QL_IDS.has(qlId)) && (patternId || (cpId && cpId !== ALGEBRA_CP016_ID) || (qlId && !CP016_QL_IDS.has(qlId)))) {
+    throw new Error("ALG-CP-016 cannot be mixed with other Algebra selectors.");
+  }
   const pattern = patternId
     ? ALGEBRA_QUESTION_STUDIO_PATTERNS.find((row) => row.prototypeId === patternId)
     : undefined;
@@ -85,8 +99,51 @@ function requestFilters(source: Record<string, unknown>) {
   };
 }
 
+type ReviewItem = { questionId: string; payload: Record<string, unknown> };
+
+function isCp016Request(filters: { cpId?: string; qlId?: string }) {
+  return filters.cpId === ALGEBRA_CP016_ID || (!!filters.qlId && CP016_QL_IDS.has(filters.qlId));
+}
+
+function cp016ReviewItems(filters: ReturnType<typeof requestFilters>, seed: string, count: number): ReviewItem[] {
+  const questions = generateAlgebraCp016Batch({
+    qlId: filters.qlId, language: filters.language, seed, count,
+    optionCount: filters.examProfile === "BANKING_PRELIMS" || filters.examProfile === "BANKING_MAINS" ? 5 : 4,
+    difficulty: filters.difficulty,
+  });
+  return questions.map((question) => ({
+    questionId: question.questionId,
+    payload: {
+      text: question.stem, stem: question.stem, options: [...question.options], correct: question.correctIndex,
+      correctIndex: question.correctIndex, answer: question.answer, canonicalAnswer: question.answer,
+      explanation: question.steps.join("\n"), richExplanation: { steps: [...question.steps], conclusion: question.answer },
+      difficulty: question.difficultyBand, difficultyLabel: question.difficultyBand,
+      qlId: question.qlId, permanentQlId: question.qlId, questionLanguageId: question.qlId,
+      packageId: "ALGEBRA", chapterId: "ALGEBRA", canonicalProblemId: ALGEBRA_CP016_ID, questionId: question.questionId,
+      topic: "Advanced Mathematics", subtopic: "Algebra", subject: "Quantitative Aptitude",
+      language: question.language, examProfile: filters.examProfile, optionCount: question.options.length,
+      examGapCheckpoint: true, release: ALGEBRA_CP016_RELEASE,
+      questionStudioRegistrationStatus: "REGISTERED_BANK_ONLY_INTERNAL", questionStudioStagingStatus: "REVIEW_QUEUE_ENABLED",
+      lifecycleId: lifecycle.lifecycleId, lifecycleStage: lifecycle.stage, reviewSurfaceRequired: lifecycle.reviewSurfaceRequired,
+      reviewRunPersistenceAllowed: lifecycle.reviewRunPersistenceAllowed,
+      canonicalQuestionPersistenceAllowed: lifecycle.canonicalQuestionPersistenceAllowed,
+      questionBankStatus: lifecycle.questionBankStatus, questionBankWritable: lifecycle.questionBankWritable,
+      questionBankAcceptanceMode: lifecycle.questionBankAcceptanceMode, questionBankAcceptanceAuthority: lifecycle.questionBankAcceptanceAuthority,
+      testEligibility: lifecycle.testEligibility, testEligible: lifecycle.testEligible, mockTestEligible: lifecycle.mockTestEligible,
+      publiclyPublishable: lifecycle.publiclyPublishable, manualApprovalRequired: lifecycle.manualApprovalRequired,
+      automaticStudentPublication: lifecycle.automaticStudentPublication, productionReleaseAuthorized: lifecycle.productionReleaseAuthorized,
+      generationContext: { generationDomain: "quant-v4", chapter: "Algebra", chapterId: "ALGEBRA", packageId: "ALGEBRA",
+        canonicalProblemId: ALGEBRA_CP016_ID, qlId: question.qlId, language: question.language, examProfile: filters.examProfile, seed, release: ALGEBRA_CP016_RELEASE },
+    },
+  }));
+}
+
+function v5ReviewItems(questions: readonly AlgebraQuestionStudioQuestionV5[]): ReviewItem[] {
+  return questions.map((question) => ({ questionId: question.questionId, payload: buildAlgebraBankOnlyReviewPayload(question) as unknown as Record<string, unknown> }));
+}
+
 async function persistRun(
-  questions: readonly AlgebraQuestionStudioQuestionV5[],
+  questions: readonly ReviewItem[],
   requestSnapshot: Record<string, unknown>,
   actorUserId: string,
 ) {
@@ -113,7 +170,7 @@ async function persistRun(
       const question = questions[index]!;
       const itemId = randomUUID();
       const versionId = randomUUID();
-      const payload = buildAlgebraBankOnlyReviewPayload(question);
+      const payload = question.payload;
       await tx`
         INSERT INTO content.generation_run_items (
           id, generation_run_id, item_number, status, current_version_number, created_at, updated_at
@@ -191,7 +248,19 @@ router.get("/quant/algebra/package", requireAdminPermission("content.generation.
   res.json({
     generationSystem: "quant-v4",
     activationMode: "BANK_ONLY_INTERNAL",
-    package: ALGEBRA_QUESTION_STUDIO_BANK_ONLY_PACKAGE_V1,
+    package: {
+      ...ALGEBRA_QUESTION_STUDIO_BANK_ONLY_PACKAGE_V1,
+      // ALG-CP-016 is listed so it can be picked, but is served only on explicit request, never in the chapter mix.
+      canonicalProblems: [
+        ...ALGEBRA_QUESTION_STUDIO_BANK_ONLY_PACKAGE_V1.canonicalProblems,
+        { cpId: ALGEBRA_CP016_ID, title: "Algebra CP 016 · exam-gap types (on request)", qlCount: ALGEBRA_CP016_ENTRIES.length, patternCount: ALGEBRA_CP016_ENTRIES.length },
+      ],
+      patterns: [
+        ...ALGEBRA_QUESTION_STUDIO_BANK_ONLY_PACKAGE_V1.patterns,
+        ...ALGEBRA_CP016_ENTRIES.map((entry) => ({ qlId: entry.qlId, packageId: "ALG-002", cpId: ALGEBRA_CP016_ID, title: entry.mode,
+          prototypeId: `${entry.qlId}-${entry.mode}`, variantIndex: 0, solveModeId: entry.mode, evidenceLevel: "EXAM_GAP_REVIEW_ONLY" })),
+      ],
+    },
     activeSourceAuthorityByLanguage: ALGEBRA_QUESTION_STUDIO_BANK_ONLY_PACKAGE_V1.activeSourceAuthorityByLanguage,
     maxBatchSize: 50,
     databaseWriteEnabled: true,
@@ -209,11 +278,11 @@ router.get("/quant/algebra/package", requireAdminPermission("content.generation.
 router.get("/quant/algebra/preview", requireAdminPermission("content.generation.read"), (req, res) => {
   try {
     const filters = requestFilters(req.query as Record<string, unknown>);
-    const result = generateAlgebraStudioBatchV5({
-      ...filters,
-      seed: asString(req.query.seed) || "algebra-question-studio-preview-v5",
-      count: asCount(req.query.count, 1, 20),
-    });
+    const previewSeed = asString(req.query.seed) || "algebra-question-studio-preview-v5";
+    const previewCount = asCount(req.query.count, 1, 20);
+    const result = isCp016Request(filters)
+      ? { questions: cp016ReviewItems(filters, previewSeed, previewCount).map((item) => item.payload) }
+      : generateAlgebraStudioBatchV5({ ...filters, seed: previewSeed, count: previewCount });
     res.json({
       ...result,
       productionEligible: false,
@@ -242,8 +311,10 @@ router.post("/quant/algebra/runs", requireAdminPermission("content.generation.ru
     const filters = requestFilters((req.body ?? {}) as Record<string, unknown>);
     const count = asCount(req.body?.count, 5, 50);
     const seed = asString(req.body?.seed) || `algebra-run-v5:${Date.now()}`;
-    const result = generateAlgebraStudioBatchV5({ ...filters, seed, count });
-    const persisted = await persistRun(result.questions, {
+    const items = isCp016Request(filters)
+      ? cp016ReviewItems(filters, seed, count)
+      : v5ReviewItems(generateAlgebraStudioBatchV5({ ...filters, seed, count }).questions);
+    const persisted = await persistRun(items, {
       chapter: "Algebra",
       cpId: filters.cpId ?? null,
       qlId: filters.qlId ?? null,
