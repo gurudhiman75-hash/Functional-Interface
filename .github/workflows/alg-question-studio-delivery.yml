@@ -1,0 +1,50 @@
+name: Validate Algebra Question Studio delivery
+
+on:
+  pull_request:
+    branches:
+      - New-main
+    types: [opened, reopened, synchronize, ready_for_review]
+    paths:
+      - artifacts/api-server/src/quant-v4/shared/algebra/**
+      - artifacts/api-server/src/quant-v4/topics/AdvancedMathematics/subtopics/Algebra/**
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: alg-question-studio-delivery-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-algebra-delivery:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Enable pnpm
+        run: corepack enable
+      - name: Install locked workspace dependencies
+        run: pnpm install --frozen-lockfile
+      - name: Run Algebra delivery tests
+        run: |
+          cd artifacts/api-server
+          mkdir -p dist/quant-v4/algebra-delivery
+          for test in \
+            algebra-delivery-corrections-v1.test \
+            algebra-question-studio-runtime-v4.test \
+            algebra-question-studio-runtime-v5.test \
+            tests/targeted-distractor-diversity-p4.test
+          do
+            name=$(basename "$test")
+            pnpm exec esbuild "src/quant-v4/topics/AdvancedMathematics/subtopics/Algebra/${test}.ts" \
+              --bundle --platform=node --format=esm --packages=external \
+              --outfile="dist/quant-v4/algebra-delivery/${name}.mjs"
+            node "dist/quant-v4/algebra-delivery/${name}.mjs"
+          done

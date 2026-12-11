@@ -15,6 +15,7 @@ import {
   type AlgebraStudioLanguage,
 } from "./algebra-question-studio-runtime-v1";
 import { ALGEBRA_QUESTION_STUDIO_PACKAGE_V2 } from "./algebra-question-studio-runtime-v2";
+import { correctAlgebraDelivery } from "./algebra-delivery-corrections-v1";
 
 export const ALGEBRA_QUESTION_STUDIO_DELIVERY_V4_AUTHORITY =
   "ALGEBRA-FROZEN-QUESTION-STUDIO-DELIVERY-V4-SEED-DIVERSE" as const;
@@ -128,7 +129,9 @@ function signedTerm(value: any, variable: string): string {
   const [n, d] = parts;
   if (n === 0n) return "";
   const abs = n < 0n ? -n : n;
-  const coefficient = d === 1n && abs === 1n ? "" : d === 1n ? String(abs) : `${abs}/${d}`;
+  // A unit coefficient is dropped only in front of a variable: the constant
+  // term -1 must still read "- 1" ("x² - 1 = 0", not "x² -  = 0").
+  const coefficient = d === 1n && abs === 1n && variable ? "" : d === 1n ? String(abs) : `${abs}/${d}`;
   return `${n < 0n ? " - " : " + "}${coefficient}${variable}`;
 }
 
@@ -168,7 +171,16 @@ function quantityText(value: string, language: AlgebraStudioLanguage): string {
     QUANTITIES_EQUAL: ["Quantity I = Quantity II", "राशि I = राशि II", "ਰਾਸ਼ੀ I = ਰਾਸ਼ੀ II"],
     RELATION_CANNOT_BE_DETERMINED: ["The relationship cannot be determined", "संबंध निर्धारित नहीं किया जा सकता", "ਸੰਬੰਧ ਨਿਰਧਾਰਤ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ"],
   };
-  const tuple = map[value] ?? map.RELATION_CANNOT_BE_DETERMINED!;
+  // The CP-014 source emits QUANTITY_II_GREATER / EQUAL / CANNOT_BE_DETERMINED
+  // (shared/algebra/evidence.ts). Map them explicitly so a "Quantity II is
+  // bigger" answer is never keyed as "cannot be determined".
+  const alias: Record<string, string> = {
+    QUANTITY_II_GREATER: "QUANTITY_I_LESS",
+    EQUAL: "QUANTITIES_EQUAL",
+    CANNOT_BE_DETERMINED: "RELATION_CANNOT_BE_DETERMINED",
+  };
+  const tuple = map[value] ?? map[alias[value] ?? ""];
+  if (!tuple) throw new Error(`Algebra Question Studio: unknown quantity relation '${value}'`);
   return tuple[language === "en" ? 0 : language === "hi" ? 1 : 2];
 }
 
@@ -269,18 +281,48 @@ function renderAnswer(answer: any, language: AlgebraStudioLanguage): string {
   }
 }
 
+function gcdBig(a: bigint, b: bigint): bigint {
+  let x = a < 0n ? -a : a;
+  let y = b < 0n ? -b : b;
+  while (y) [x, y] = [y, x % y];
+  return x || 1n;
+}
+
+// Reciprocal written the way a learner writes it: sign on the numerator, in
+// lowest terms, and an integer when the denominator is 1 ("-1/7", never
+// "1/-7"; "2", never "2/1"). Null when it would equal the value or its
+// negation (value ±1), so it can never duplicate a correct option.
+function reciprocalText(value: any): string | null {
+  const parts = rationalParts(value);
+  if (!parts) return null;
+  const [n, d] = parts;
+  if (n === 0n) return null;
+  if (n === d || n === -d) return null;
+  let num = n < 0n ? -d : d;
+  let den = n < 0n ? -n : n;
+  const g = gcdBig(num, den);
+  num /= g; den /= g;
+  return den === 1n ? String(num) : `${num}/${den}`;
+}
+
 function numericCandidates(value: any): string[] {
   const parts = rationalParts(value);
   if (!parts) return [];
   const [n, d] = parts;
-  const reciprocal = n === 0n ? "1" : `${d}/${n}`;
   return [
-    rationalNegate(value),
+    n === 0n ? null : rationalNegate(value),
     rationalShift(value, 1n),
     rationalShift(value, -1n),
-    reciprocal,
+    reciprocalText(value),
     d === 1n ? String(n + 2n) : `${n + 2n * d}/${d}`,
-  ];
+  ].filter((entry): entry is string => Boolean(entry));
+}
+
+function numericStringValue(answer: unknown): { numerator: string; denominator: string } | null {
+  if (typeof answer !== "string") return null;
+  const match = answer.trim().match(/^(-?\d+)(?:\/(\d+))?$/);
+  if (!match) return null;
+  return { numerator: match[1]!, denominator: match[2] ?? "1" };
 }
 
 function solutionStateOptions(language: AlgebraStudioLanguage): string[] {
@@ -293,19 +335,47 @@ function solutionStateOptions(language: AlgebraStudioLanguage): string[] {
   ];
 }
 
+// A mutation a learner could plausibly write: no "+ 0"/"0x"/"1x" debris, no
+// "= ±1" on an equation, no closed bracket at infinity, no stray "/1" or
+// "1/" junk. Bracket swaps are kept only for interval answers, where open vs
+// closed ends is the real slip.
+function plausibleMutation(text: string, correct: string): boolean {
+  if (!text || text === correct) return false;
+  if (/[+-] 0(?![\d./])|(?<![\d./])0x|(?<![\d./])1x|(?<![\d./])-1x|\(1x/.test(text) && !/[+-] 0(?![\d./])|(?<![\d./])0x|(?<![\d./])1x/.test(correct)) return false;
+  if (/= -?[1-9]\d*$/.test(text) && /= 0$/.test(correct)) return false;
+  if (/∞\]|\[-∞/.test(text)) return false;
+  if (/(?<![\d])\/1(?!\d)|\/-|\/0(?!\d)/.test(text)) return false;
+  return true;
+}
+
 function textMathMutations(correct: string): string[] {
   const out = new Set<string>();
-  const signFlip = correct.includes(" + ") ? correct.replace(" + ", " - ") : correct.includes(" - ") ? correct.replace(" - ", " + ") : correct;
-  out.add(signFlip);
-  out.add(correct.replace(/(-?\d+)(?!.*\d)/, (match) => String(Number(match) + 1)));
-  out.add(correct.replace(/(-?\d+)(?!.*\d)/, (match) => String(Number(match) - 1)));
+  const isInterval = /∞|∪/.test(correct) || /^[\[(]-?[\d/]+, -?[\d/]+[\])]$/.test(correct) && /\[|\]/.test(correct);
+  const isEquation = / = 0$/.test(correct);
+  const body = isEquation ? correct.slice(0, -4) : correct;
+  const tail = isEquation ? " = 0" : "";
+  const signFlip = body.includes(" + ") ? body.replace(" + ", " - ") : body.includes(" - ") ? body.replace(" - ", " + ") : body;
+  out.add(signFlip + tail);
+  // Shift whole numbers or fractions by ±1 as values ("-15/2" -> "-13/2"),
+  // never a denominator on its own ("3/2" must not become "3/1").
+  const tokens = [...body.matchAll(/(?<![\d/])-?\d+(?:\/\d+)?(?![\d/])/g)];
+  const shiftToken = (token: RegExpMatchArray, delta: bigint) => {
+    const [num, den = "1"] = token[0].split("/");
+    const shifted = rationalShift({ numerator: num, denominator: den }, delta);
+    return body.slice(0, token.index!) + shifted + body.slice(token.index! + token[0].length) + tail;
+  };
+  for (const token of [tokens.at(-1), tokens[0]]) {
+    if (!token || token.index === undefined) continue;
+    out.add(shiftToken(token, 1n));
+    out.add(shiftToken(token, -1n));
+  }
   out.add(correct.replace("≥", "≤").replace(">", "<"));
   out.add(correct.replace("≤", "≥").replace("<", ">"));
-  out.add(correct.replace("[", "(").replace("]", ")"));
-  out.add(correct.replace("(", "[").replace(")", "]"));
-  out.delete(correct);
-  out.delete("");
-  return [...out];
+  if (isInterval) {
+    out.add(correct.replace("[", "(").replace("]", ")"));
+    out.add(correct.replace("(", "[").replace(")", "]"));
+  }
+  return [...out].filter((text) => plausibleMutation(text, correct));
 }
 
 function polynomialCandidates(correct: string): string[] {
@@ -317,9 +387,10 @@ function polynomialCandidates(correct: string): string[] {
     out.add(`${value} - 1`);
     out.add(`${value}²`);
   } else if (value) {
-    out.add(`-(${value})`);
-    out.add(`(${value}) + 1`);
-    out.add(`(${value}) - 1`);
+    // Flip the sign of every binary + / - (a learner who distributes a minus
+    // sign wrongly), alongside the single-operator flip above.
+    const allFlipped = value.replace(/ ([+-]) /g, (_m, op) => (op === "+" ? " - " : " + "));
+    if (allFlipped !== value) out.add(allFlipped);
   }
   out.delete(value);
   return [...out];
@@ -330,9 +401,9 @@ function rootSetCandidates(answer: any, language: AlgebraStudioLanguage): string
   const rendered = values.map(rationalText);
   const negated = values.map(rationalNegate).join(", ");
   return [
-    rendered.length > 1 ? rendered.slice(0, -1).join(", ") : rationalNegate(values[0]),
+    rendered.length > 1 ? rendered.slice(0, -1).join(", ") : rationalShift(values[0], -1n),
     negated,
-    rendered.length ? `${rendered.join(", ")}, 0` : "0",
+    rendered.length > 1 ? [rendered[0], rationalNegate(values[values.length - 1])].join(", ") : rationalShift(values[0], 1n),
     phrase(language, "No solution", "कोई हल नहीं", "ਕੋਈ ਹੱਲ ਨਹੀਂ"),
   ];
 }
@@ -402,10 +473,15 @@ function quadraticCandidates(answer: any): string[] {
   const bNeg = b ? { numerator: String(-b[0]), denominator: String(b[1]) } : value.b;
   const cNeg = c ? { numerator: String(-c[0]), denominator: String(c[1]) } : value.c;
   const cPlus = c ? { numerator: String(c[0] + c[1]), denominator: String(c[1]) } : value.c;
+  const bPlus = b ? { numerator: String(b[0] + b[1]), denominator: String(b[1]) } : value.b;
+  const bMinus = b ? { numerator: String(b[0] - b[1]), denominator: String(b[1]) } : value.b;
   return [
     quadraticText(value.a, bNeg, value.c),
     quadraticText(value.a, value.b, cNeg),
     quadraticText(value.a, value.b, cPlus),
+    quadraticText(value.a, bNeg, cNeg),
+    quadraticText(value.a, bPlus, value.c),
+    quadraticText(value.a, bMinus, value.c),
   ];
 }
 
@@ -447,10 +523,17 @@ function extremaCandidates(answer: any, correct: string, language: AlgebraStudio
 }
 
 function distractorCandidates(answer: any, correct: string, language: AlgebraStudioLanguage): string[] {
+  const numericString = numericStringValue(answer);
+  if (numericString) return numericCandidates(numericString);
   if (typeof answer === "string") return relationOptions(language);
+  if (answer && typeof answer === "object" && answer.kind === undefined && rationalParts(answer)) return numericCandidates(answer);
   const kind = String(answer?.kind ?? "");
   if (["RATIONAL", "UNIQUE_VALUE", "PARAMETER_VALUE", "EXCLUDED_VALUE"].includes(kind)) return numericCandidates(answer.value);
   if (kind === "POLYNOMIAL" || kind === "FACTORIZATION") return polynomialCandidates(correct);
+  if (kind === "INTEGER_COUNT") {
+    const count = Number(correct);
+    if (Number.isInteger(count)) return [count + 1, count - 1, count + 2, count - 2, count + 3].filter((value) => value >= 0).map(String);
+  }
   if (["INTERVAL_SET", "INTEGER_COUNT", "PARAMETER_RANGE"].includes(kind)) {
     const extra = kind === "INTERVAL_SET" ? [
       phrase(language, "All real numbers", "सभी वास्तविक संख्याएँ", "ਸਾਰੀਆਂ ਵਾਸਤਵਿਕ ਸੰਖਿਆਵਾਂ"),
@@ -480,16 +563,17 @@ function misconceptionIdFor(answer: any, correct: string, wrong: string, languag
   const kind = typeof answer === "object" && answer ? String(answer.kind ?? "") : "";
   if (typeof answer === "string" && /^ALG-CP004-/.test(prototypeId)) return "ALGEBRAIC_FACTORIZATION_SIGN_OR_TERM_ERROR";
 
-  if (["RATIONAL", "UNIQUE_VALUE", "PARAMETER_VALUE", "EXCLUDED_VALUE"].includes(kind)) {
-    const value = answer.value;
+  const numericString = numericStringValue(answer);
+  const bareRational = answer && typeof answer === "object" && answer.kind === undefined && rationalParts(answer) ? answer : null;
+  if (["RATIONAL", "UNIQUE_VALUE", "PARAMETER_VALUE", "EXCLUDED_VALUE"].includes(kind) || numericString || bareRational) {
+    const value = numericString ?? bareRational ?? answer.value;
     if (wrong === rationalNegate(value)) return "SIGN_FLIP";
     if (wrong === rationalShift(value, 1n)) return "OFF_BY_ONE_HIGH";
     if (wrong === rationalShift(value, -1n)) return "OFF_BY_ONE_LOW";
     const parts = rationalParts(value);
     if (parts) {
       const [n, d] = parts;
-      const reciprocal = n === 0n ? "1" : `${d}/${n}`;
-      if (wrong === reciprocal) return "RECIPROCAL_USED";
+      if (wrong === reciprocalText(value)) return "RECIPROCAL_USED";
       const plusTwo = d === 1n ? String(n + 2n) : `${n + 2n * d}/${d}`;
       if (wrong === plusTwo) return "OFF_BY_TWO_HIGH";
     }
@@ -547,7 +631,7 @@ function buildOptions(answer: any, language: AlgebraStudioLanguage, seed: string
     phrase(language, "None of these", "इनमें से कोई नहीं", "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੋਈ ਨਹੀਂ"),
   ], correct);
   const kind = typeof answer === "object" && answer ? String(answer.kind ?? "") : "";
-  const fixedChoiceFamily = (typeof answer === "string" && !algebraicTextAnswer) || [
+  const fixedChoiceFamily = (typeof answer === "string" && !algebraicTextAnswer && !numericStringValue(answer)) || [
     "BOOLEAN",
     "NO_SOLUTION",
     "INFINITE_SOLUTIONS",
@@ -555,9 +639,13 @@ function buildOptions(answer: any, language: AlgebraStudioLanguage, seed: string
     "QUANTITY_RELATION",
     "DATA_SUFFICIENCY",
   ].includes(kind);
-  const selectionPool = fixedChoiceFamily
-    ? (primary.length >= 3 ? primary : fallback)
-    : fallback;
+  // Prefer the answer-specific misconception pool; generic "Cannot be
+  // determined" / "None of these" only fill in when fewer than three
+  // plausible wrong answers exist.
+  const plausiblePrimary = fixedChoiceFamily ? primary : primary.filter((text) => plausibleMutation(text, correct));
+  const selectionPool = plausiblePrimary.length >= 3
+    ? plausiblePrimary
+    : fallback.filter((text) => !primary.includes(text) || plausiblePrimary.includes(text));
   const wrongs = fixedChoiceFamily
     ? selectionPool.slice(0, 3)
     : selectSeededWindow(selectionPool, seed, 3);
@@ -620,7 +708,14 @@ export function generateAlgebraStudioQuestionV4(input: {
     `${input.seed}:${input.pattern.prototypeId}:en`,
     input.pattern.prototypeId,
   );
-  const steps = String(source.explanation ?? "").split(/\n+/).map((step) => step.trim()).filter(Boolean);
+  const corrected = correctAlgebraDelivery({
+    prototypeId: input.pattern.prototypeId,
+    language,
+    stem: String(source.question),
+    steps: String(source.explanation ?? "").split(/\n+/).map((step) => step.trim()).filter(Boolean),
+    canonicalAnswer: source.canonicalAnswer,
+  });
+  const steps = corrected.steps;
   const canonicalItemId = `${input.pattern.qlId}:${input.pattern.prototypeId}:${sourceSeed}`;
   const questionLanguageId = `${canonicalItemId}:${locale}`;
   const questionId = `ALG-QS4-${hashText(questionLanguageId).toString(16).padStart(8, "0")}`;
@@ -650,7 +745,7 @@ export function generateAlgebraStudioQuestionV4(input: {
     locale,
     examProfile,
     difficultyBand: difficultyFor(input.pattern),
-    stem: String(source.question),
+    stem: corrected.stem,
     options: delivery.options,
     optionDetails: delivery.optionDetails,
     correctIndex: delivery.correctIndex,
