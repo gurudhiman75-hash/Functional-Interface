@@ -39,6 +39,8 @@ import {
   applySapAuthoredPresentationV3,
 } from "./authored-presentation-v3";
 import type { SapTranslationLanguage } from "./types";
+import { applySapNativeLocalizedV1 } from "../native/sap-native-layer-v1";
+import { SAP_CP013_ID, localizeSapCp013Package } from "../exam-gap/sap-cp013-exam-gap-v1";
 
 export { translateSapLearnerText, polishSapLocalizedTextV2 };
 
@@ -76,6 +78,8 @@ function localizeMissingDecimalExplanation(base: any, language: SapTranslationLa
 }
 
 export function localizeSapQuestionPackage(base: any, language: SapTranslationLanguage) {
+  // SAP-CP-013 (exam-gap types) is written natively in en/hi/pa; no translation layers.
+  if (base?.canonicalProblemId === SAP_CP013_ID) return localizeSapCp013Package(base, language);
   const genericIntermediate = applySapLocalizationPolishV6(
     localizeSapQuestionPackageV1(base, language),
     language,
@@ -89,7 +93,9 @@ export function localizeSapQuestionPackage(base: any, language: SapTranslationLa
   const humanReviewedV8 = applySapHumanReviewPolishV8(base, authoredLastV7, language);
   const humanReviewedV9 = applySapHumanReviewFinalV9(base, humanReviewedV8, language);
   const ql062FinalV10 = applySapQl062FinalV10(base, humanReviewedV9, language);
-  const authoredFinal = applySapAuthoredPresentationV3(base, ql062FinalV10, language);
+  const authoredV3 = applySapAuthoredPresentationV3(base, ql062FinalV10, language);
+  // Exam-readiness pack 1: native CP-002 steps, native stems for leaked frames, "।" full stops.
+  const authoredFinal = applySapNativeLocalizedV1(base, authoredV3, language);
 
   const explanation = localizeMissingDecimalExplanation(base, language);
   return Object.freeze({

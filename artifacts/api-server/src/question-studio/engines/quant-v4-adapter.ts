@@ -18,6 +18,7 @@ import {
   AVG_001_SELECTABLE_CP_IDS,
   AVG_001_QUESTION_STUDIO_LANGUAGES,
 } from "../../quant-v4/topics/Arithmetic/subtopics/Average/AVG-001/question-studio-adapter";
+import { SAP_SELECTABLE_CP_IDS } from "../../quant-v4/topics/Arithmetic/subtopics/SimplificationAndApproximation/question-studio-adapter";
 import {
   di001QuestionStudioPackageCard,
   generateDi001QuestionStudioBatch,
@@ -707,8 +708,19 @@ export const quantV4QuestionStudioAdapter: QuestionStudioEngineAdapter = {
       });
     }
 
-    const sapPackage = listQuantV4QuestionStudioPackages()
+    const sapChapterPackage = listQuantV4QuestionStudioPackages()
       .find((pkg: any) => pkg.packageId === "SAP");
+    // SAP-CP-013 (exam-gap types) is selectable but never part of the chapter mix.
+    const sapPackage = sapChapterPackage
+      ? {
+        ...sapChapterPackage,
+        cpIds: [...SAP_SELECTABLE_CP_IDS],
+        canonicalProblems: SAP_SELECTABLE_CP_IDS.map((cpId) => ({
+          id: cpId,
+          label: cpId === "SAP-CP-013" ? "SAP-CP-013 · exam-gap types (on request)" : cpId,
+        })),
+      }
+      : undefined;
     if (sapPackage) {
       replaceOrPush("SAP", sapPackage as unknown as Record<string, unknown>);
     }
