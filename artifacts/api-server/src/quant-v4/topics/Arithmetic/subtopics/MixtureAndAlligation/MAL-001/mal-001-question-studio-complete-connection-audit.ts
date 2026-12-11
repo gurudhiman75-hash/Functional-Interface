@@ -49,8 +49,9 @@ assert(packageCard, "MAL-001 is missing from standard Question Studio capabiliti
 assert(packageCard.enabled === true, "MAL-001 Question Studio package is not enabled.");
 assert(packageCard.runtimeMode === "QUESTION_STUDIO_ACTIVE", "MAL-001 runtime mode is not Question Studio active.");
 assert(
-  JSON.stringify(packageCard.cpIds) === JSON.stringify([...MAL_001_QUESTION_STUDIO_CP_IDS]),
-  `MAL-001 capabilities do not expose all six CPs: ${JSON.stringify(packageCard.cpIds)}.`,
+  // The six chapter CPs, plus MAL-CP-007 (exam-gap types, served on explicit request only).
+  JSON.stringify(packageCard.cpIds) === JSON.stringify([...MAL_001_QUESTION_STUDIO_CP_IDS, "MAL-CP-007"]),
+  `MAL-001 capabilities do not expose the six chapter CPs plus the on-request MAL-CP-007: ${JSON.stringify(packageCard.cpIds)}.`,
 );
 assert(
   JSON.stringify(packageCard.supportedLanguages) === JSON.stringify([...MAL_001_QUESTION_STUDIO_LANGUAGES]),
