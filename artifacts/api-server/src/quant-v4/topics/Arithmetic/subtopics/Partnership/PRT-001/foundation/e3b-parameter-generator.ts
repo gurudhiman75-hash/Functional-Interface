@@ -118,7 +118,8 @@ export function generatePrt001E3BParameters(input: { questionLanguageId: string;
         { a: 40_000, b: 120_000, join: 8, gross: 160_000 },
         { a: 30_000, b: 120_000, join: 9, gross: 140_000 },
         { a: 60_000, b: 90_000, join: 4, gross: 210_000 },
-        { a: 45_000, b: 72_000, join: 5, gross: 190_000 },
+        // 45,000 × 12 : 72,000 × 7 = 15 : 14, so the profit must split into 29 whole parts
+        { a: 45_000, b: 72_000, join: 5, gross: 174_000 },
       ]);
       state = makeState([partner(partnerA, [segment(0, 12, money(s.a))]), partner(partnerB, [segment(s.join, 12, money(s.b))])], money(s.gross));
       break;

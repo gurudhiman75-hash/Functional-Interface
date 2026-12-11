@@ -137,8 +137,16 @@ function rationalOptions(
   const otherDuration = targetIndex === 0 ? durationB : durationA;
   const gross = parameters.state.grossProfitOrLoss;
 
+  const isWhole = (value: Rational) => value.denominator === 1n || value.numerator % value.denominator === 0n;
+  const wholeAnswer = isWhole(answer.exact);
+  const totalDuration = parameters.state.totalDuration;
   const add = (value: Rational) => {
-    if (positive(value)) candidates.add(formatCandidate(parameters, value));
+    if (!positive(value)) return;
+    // an option like "₹88000/3" or "120/7 months" is spotted as wrong at a glance
+    if (wholeAnswer && !isWhole(value)) return;
+    // a join/exit/change time cannot be longer than the business ran
+    if (parameters.entry.answerType === "DURATION" && compareRational(value, totalDuration) > 0) return;
+    candidates.add(formatCandidate(parameters, value));
   };
 
   if (
@@ -232,6 +240,19 @@ function rationalOptions(
     rational(3),
   ]) {
     add(multiplyRational(answer.exact, factor));
+  }
+  // still short of four (whole-number and time-limit checks above): nearby whole values
+  if (candidates.size < 4 && wholeAnswer) {
+    const value = answer.exact.numerator / answer.exact.denominator;
+    const type = parameters.entry.answerType;
+    const step =
+      type === "DURATION" ? 1n
+        : type === "PERCENT" ? 5n
+          : ([10000n, 5000n, 1000n, 500n, 100n, 10n, 1n].find((unit) => unit * 8n <= value && value % unit === 0n) ?? 1n);
+    for (let k = 1n; k <= 12n && candidates.size < 4; k += 1n) {
+      add(rational(value + k * step));
+      if (candidates.size < 4) add(rational(value - k * step));
+    }
   }
   return [...candidates].slice(0, 4);
 }
