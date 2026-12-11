@@ -1,0 +1,39 @@
+name: PNC exam-ready delivery
+on:
+  pull_request:
+    branches: [New-main]
+    paths:
+      - 'artifacts/api-server/src/question-studio/permutation-learner-polish*'
+      - 'artifacts/api-server/src/quant-v4/topics/Arithmetic/subtopics/PermutationAndCombination/exam-gap/**'
+      - 'artifacts/api-server/src/quant-v4/topics/Arithmetic/subtopics/PermutationAndCombination/PNC-001/foundation/native-steps-v1.ts'
+      - 'artifacts/api-server/src/quant-v4/topics/Arithmetic/subtopics/PermutationAndCombination/PNC-001/foundation/stem-latex-v1.ts'
+      - 'artifacts/api-server/src/quant-v4/topics/Arithmetic/subtopics/PermutationAndCombination/PNC-001/pnc-001-native-steps.test.ts'
+      - 'artifacts/api-server/src/quant-v4/topics/Arithmetic/subtopics/PermutationAndCombination/PNC-002/foundation/explanation-polish-v1.ts'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pnc-exam-ready-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  pnc-exam-ready:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: corepack enable
+      - run: pnpm install --frozen-lockfile
+      - name: PNC-001 native steps, PNC-002 cleanup, exam-gap checkpoint
+        working-directory: artifacts/api-server
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=src/quant-v4/topics/Arithmetic/subtopics/PermutationAndCombination
+          files=("$base/PNC-001/pnc-001-native-steps.test.ts" "$base/exam-gap/pnc-cp013-exam-gap.test.ts" src/question-studio/permutation-learner-polish.test.ts)
+          for file in "${files[@]}"; do
+            pnpm exec esbuild "$file" --bundle --platform=node --format=esm --packages=external --outfile=dist/pnc-exam-ready-check.js
+            node dist/pnc-exam-ready-check.js
+          done

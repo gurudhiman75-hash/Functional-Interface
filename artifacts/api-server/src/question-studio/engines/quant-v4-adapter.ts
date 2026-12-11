@@ -2,6 +2,7 @@ import { numberSystemEnginePackages, generateNumberSystemEngineBatch } from "../
 import { interestAlgebraEnginePackages, generateInterestAlgebraEngineBatch } from "../quant-interest-algebra";
 import {pncSourceReviewPackage, generatePncSourceReviewBatch} from "../quant-pnc-source-review";
 import {pncReviewPackages, generatePncReviewBatch} from "../quant-pnc-review";
+import { permutationExamGapPackages, generatePermutationEngineBatch } from "../permutation-learner-polish";
 import { sriEnginePackages, generateSriEngineBatch } from "../quant-surds-indices";
 import { tsdAuditReviewEnginePackage, generateTsdAuditReviewBatch } from "../quant-tsd-audit-review";
 import {
@@ -807,6 +808,7 @@ export const quantV4QuestionStudioAdapter: QuestionStudioEngineAdapter = {
       tsdAuditReviewEnginePackage(),
       ...pncReviewPackages(),
       pncSourceReviewPackage(),
+      ...permutationExamGapPackages(),
       toSharedPackage(num001EnginePackageCard()),
     ]) {
       const index = packages.findIndex((pkg) => pkg.packageId === specializedPackage.packageId);
@@ -845,6 +847,8 @@ export const quantV4QuestionStudioAdapter: QuestionStudioEngineAdapter = {
     const timeAndWork = await generateTmw001EngineBatch(request);
     if (timeAndWork) return timeAndWork;
 
+    const permutation = generatePermutationEngineBatch(request);
+    if (permutation) return permutation;
     const pncSource = generatePncSourceReviewBatch(request);
     if (pncSource) return pncSource;
     const pnc = generatePncReviewBatch(request);
