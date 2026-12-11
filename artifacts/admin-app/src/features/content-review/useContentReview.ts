@@ -30,6 +30,13 @@ export function useContentReview() {
       return next;
     });
   }, []);
+  const removeItems = useCallback((predicate: (item: ContentReviewWorkspace['items'][number]) => boolean) => {
+    setWorkspaceState((current) => {
+      const next = { ...current, items: current.items.filter((item) => !predicate(item)) } as ContentReviewWorkspace;
+      cachedWorkspace = next;
+      return next;
+    });
+  }, []);
   const [mutating, setMutating] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -114,6 +121,7 @@ export function useContentReview() {
     error,
     refresh,
     patchItem,
+    removeItems,
     assign,
     comment,
     resolveComment,

@@ -55,6 +55,8 @@ export function ContentReviewWorkspace() {
               actionReason={review.actionReason}
               onActionReasonChange={review.setActionReason}
               onDecision={review.performDecision}
+              onDeleteQuestion={review.deleteSelectedQuestion}
+              onDeleteBatch={review.deleteSelectedBatch}
               onAssign={(reviewerUserId, reason) => review.assign({ items: [{ entityType: selected.entityType, entityId: selected.entityId }], reviewerUserId, reason }).then(() => undefined)}
               onComment={(message, parentCommentId) => review.comment({ entityType: selected.entityType, entityId: selected.entityId, message, parentCommentId }).then(() => undefined)}
               onResolveComment={(commentId, resolved) => review.resolveComment({ commentId, resolved }).then(() => undefined)}

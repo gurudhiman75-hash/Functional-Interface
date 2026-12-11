@@ -123,6 +123,7 @@ router.get(
       const generatedItems = await sqlClient`
         SELECT
           i.id::text AS "entityId",
+          i.generation_run_id::text AS "generationRunId",
           r.public_code AS "publicCode",
           i.status,
           i.current_version_number AS "versionNumber",
