@@ -102,3 +102,7 @@ export function renderSteps(spec: Spec, lang: Lang, answerText: string): string[
   steps.push(`${L.answer}: ${answerText}`);
   return steps;
 }
+
+export const T = (en: string, hi: string, pa: string): L3 => ({ en, hi, pa });
+export const ar = (u: string) => `\\text{${u}}^{2}`;
+export const ln = (u: string) => `\\text{${u}}`;
