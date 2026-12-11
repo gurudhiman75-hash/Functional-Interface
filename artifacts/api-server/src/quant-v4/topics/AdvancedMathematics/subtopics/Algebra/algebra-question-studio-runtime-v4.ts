@@ -15,6 +15,12 @@ import {
   type AlgebraStudioLanguage,
 } from "./algebra-question-studio-runtime-v1";
 import { ALGEBRA_QUESTION_STUDIO_PACKAGE_V2 } from "./algebra-question-studio-runtime-v2";
+import {
+  ALGEBRA_EXAM_SIZED_MAX_ATTEMPTS,
+  ALGEBRA_EXAM_SIZED_PROTOTYPES,
+  algebraDifficultyOverrideV1,
+  isExamSizedAlgebraSource,
+} from "./algebra-exam-calibration-v1";
 import { correctAlgebraDelivery } from "./algebra-delivery-corrections-v1";
 
 export const ALGEBRA_QUESTION_STUDIO_DELIVERY_V4_AUTHORITY =
@@ -59,6 +65,19 @@ function hashText(text: string): number {
 
 function sourceStateSeed(pattern: AlgebraQuestionStudioPattern, requestSeed: string): number {
   return hashText(`${requestSeed}|${pattern.qlId}|${pattern.prototypeId}|v${pattern.variantIndex}|source-state-v4`);
+}
+
+// Pack 4: for the types listed in algebra-exam-calibration-v1, take the first
+// of the generator's own seeded states that is exam-sized. The first attempt
+// is the original seed, so other types are unchanged.
+function examSizedSourceSeed(pattern: AlgebraQuestionStudioPattern, requestSeed: string): number {
+  const original = sourceStateSeed(pattern, requestSeed);
+  if (!ALGEBRA_EXAM_SIZED_PROTOTYPES.includes(pattern.prototypeId)) return original;
+  for (let attempt = 0; attempt < ALGEBRA_EXAM_SIZED_MAX_ATTEMPTS; attempt += 1) {
+    const seed = attempt === 0 ? original : sourceStateSeed(pattern, `${requestSeed}|exam-sized-${attempt}`);
+    if (isExamSizedAlgebraSource(pattern.prototypeId, frozenSource(pattern, seed, "en"))) return seed;
+  }
+  return original;
 }
 
 function localeFor(language: AlgebraStudioLanguage): "en-IN" | "hi-IN" | "pa-IN" {
@@ -684,6 +703,8 @@ function buildOptions(answer: any, language: AlgebraStudioLanguage, seed: string
 }
 
 function difficultyFor(pattern: AlgebraQuestionStudioPattern): AlgebraStudioDifficulty {
+  const calibrated = algebraDifficultyOverrideV1(pattern.prototypeId);
+  if (calibrated) return calibrated;
   if (/ALG-CP-(001|004|006)/.test(pattern.cpId)) return "Easy";
   if (/ALG-CP-(011|014)/.test(pattern.cpId)) return "Hard";
   if (["ALG-QL-009", "ALG-QL-031", "ALG-QL-036", "ALG-QL-041", "ALG-QL-042", "ALG-QL-043"].includes(pattern.qlId)) return "Hard";
@@ -719,7 +740,7 @@ export function generateAlgebraStudioQuestionV4(input: {
   const language = input.language ?? "en";
   const examProfile = input.examProfile ?? "SSC_CORE";
   const locale = localeFor(language);
-  const sourceSeed = sourceStateSeed(input.pattern, input.seed);
+  const sourceSeed = examSizedSourceSeed(input.pattern, input.seed);
   const source = frozenSource(input.pattern, sourceSeed, language);
   const delivery = buildOptions(
     source.canonicalAnswer,
