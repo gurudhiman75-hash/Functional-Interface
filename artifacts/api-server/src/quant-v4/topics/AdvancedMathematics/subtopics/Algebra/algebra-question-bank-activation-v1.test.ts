@@ -1,3 +1,4 @@
+import { algebraToLatex } from "./algebra-cp016-latex";
 import {
   ALG_ENGLISH_V4_CHAPTER_REVIEW_AUTHORITY,
   ALG_MULTILINGUAL_V3_CHAPTER_REVIEW_AUTHORITY,
@@ -90,7 +91,7 @@ for (const pattern of firstPatternByQl) {
         generationRunCode: "ALG-P2-BANK-ONLY-AUDIT",
       });
       assert.equal(normalized.options.length, question.optionCount);
-      assert.equal(normalized.options[normalized.correctIndex], question.answer);
+      assert.equal(normalized.options[normalized.correctIndex], algebraToLatex(question.answer));
       const generation = normalized.answerModel.generation as Record<string, unknown>;
       assert.equal(generation.questionBankStatus, "READY_FOR_STORAGE");
       assert.equal(generation.questionBankWritable, true);

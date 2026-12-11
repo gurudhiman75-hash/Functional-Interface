@@ -42,6 +42,7 @@ function runToLatex(run: string): string {
   return `\\(${converted.replace(/\u0001/gu, "\\frac{").replace(/\u0002/gu, "}{").replace(/\u0003/gu, "}")}\\)`;
 }
 
+export function algebraToLatex(text: string): string { return algebraCp016ToLatex(text); }
 export function algebraCp016ToLatex(text: string): string {
   const source = String(text ?? "");
   if (source.includes("\\(")) return source;

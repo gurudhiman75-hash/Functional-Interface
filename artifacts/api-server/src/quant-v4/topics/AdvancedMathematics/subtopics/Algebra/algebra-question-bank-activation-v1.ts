@@ -1,4 +1,5 @@
 import { QUESTION_STUDIO_STANDARD_BANK_ONLY_LIFECYCLE_V1 } from "../../../../../question-studio/standard-lifecycle";
+import { algebraToLatex as toLatex } from "./algebra-cp016-latex";
 import {
   ALGEBRA_QUESTION_STUDIO_DELIVERY_V5_AUTHORITY,
   ALGEBRA_QUESTION_STUDIO_PACKAGE_V5,
@@ -35,16 +36,16 @@ export const ALGEBRA_QUESTION_STUDIO_BANK_ONLY_PACKAGE_V1 = Object.freeze({
 
 export function buildAlgebraBankOnlyReviewPayload(question: AlgebraQuestionStudioQuestionV5) {
   return Object.freeze({
-    text: question.stem,
-    stem: question.stem,
-    options: [...question.options],
-    optionDetails: question.optionDetails,
+    text: toLatex(question.stem),
+    stem: toLatex(question.stem),
+    options: question.options.map(toLatex),
+    optionDetails: question.optionDetails.map((option) => ({ ...option, text: toLatex(option.text) })),
     correct: question.correctIndex,
     correctIndex: question.correctIndex,
-    answer: question.answer,
-    canonicalAnswer: question.canonicalAnswer,
-    explanation: question.explanation.steps.join("\n"),
-    richExplanation: question.explanation,
+    answer: toLatex(question.answer),
+    canonicalAnswer: toLatex(question.canonicalAnswer),
+    explanation: question.explanation.steps.map(toLatex).join("\n"),
+    richExplanation: { ...question.explanation, steps: question.explanation.steps.map(toLatex) },
     renderer: question.renderer,
     difficulty: question.difficultyBand,
     difficultyLabel: question.difficultyBand,
