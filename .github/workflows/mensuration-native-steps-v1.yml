@@ -1,0 +1,38 @@
+name: Validate Mensuration native steps V1
+
+on:
+  pull_request:
+    branches: [New-main]
+    paths:
+      - 'artifacts/api-server/src/quant-v4/topics/AdvancedMathematics/subtopics/Mensuration/native-steps/**'
+      - 'artifacts/api-server/src/quant-v4/topics/AdvancedMathematics/subtopics/Mensuration/mensuration-learner-polish-v1.ts'
+  workflow_dispatch:
+
+concurrency:
+  group: mensuration-native-steps-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  validate-mensuration-native-steps:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Enable pnpm
+        run: corepack enable
+      - name: Install locked workspace dependencies
+        run: pnpm install --frozen-lockfile
+      - name: Run native steps test
+        shell: bash
+        run: |
+          set -euo pipefail
+          pnpm --dir artifacts/api-server exec esbuild src/quant-v4/topics/AdvancedMathematics/subtopics/Mensuration/native-steps/native-steps-v1.test.ts --bundle --packages=external --platform=node --format=cjs --outfile=dist/quant-v4/mensuration-native-steps-v1.test.cjs
+          node --test artifacts/api-server/dist/quant-v4/mensuration-native-steps-v1.test.cjs
