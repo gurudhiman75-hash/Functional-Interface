@@ -5,6 +5,7 @@ import { INT_001_CHAPTER_ADMIN_QUESTION_STUDIO_PACKAGE as interest, generateInt0
 import { ALGEBRA_QUESTION_STUDIO_BANK_ONLY_PACKAGE_V1 as algebra, buildAlgebraBankOnlyReviewPayload } from "../quant-v4/topics/AdvancedMathematics/subtopics/Algebra/algebra-question-bank-activation-v1";
 import { generateAlgebraStudioBatchV5, ALGEBRA_QUESTION_STUDIO_EXAM_PROFILES_V5, type AlgebraStudioExamProfileV5 } from "../quant-v4/topics/AdvancedMathematics/subtopics/Algebra/algebra-question-studio-runtime-v5";
 import { ALGEBRA_QUESTION_STUDIO_PATTERNS } from "../quant-v4/topics/AdvancedMathematics/subtopics/Algebra/algebra-question-studio-runtime-v1";
+import { algebraCp016LatexQuestion } from "../quant-v4/topics/AdvancedMathematics/subtopics/Algebra/algebra-cp016-latex";
 import { ALGEBRA_CP016_ENTRIES, ALGEBRA_CP016_ID, ALGEBRA_CP016_RELEASE, generateAlgebraCp016Batch, isAlgebraCp016Selector } from "../quant-v4/topics/AdvancedMathematics/subtopics/Algebra/algebra-cp016-exam-gap-runtime";
 const locks = { lifecycleStage: "REVIEW_ONLY", reviewSurfaceRequired: true, manualApprovalRequired: true,
   questionBankStatus: "NOT_STORED", questionBankWritable: false, testEligibility: "INELIGIBLE", testEligible: false,
@@ -72,11 +73,11 @@ export async function generateInterestAlgebraEngineBatch(request: QuestionStudio
       const questions = generateAlgebraCp016Batch({qlId, language: language as "en" | "hi" | "pa", seed, count,
         optionCount: examProfile === "BANKING_PRELIMS" || examProfile === "BANKING_MAINS" ? 5 : 4,
         difficulty: request.difficulty && request.difficulty !== "Mixed" ? request.difficulty as "Easy" | "Medium" | "Hard" : undefined});
-      return {questions: questions.map(question => ({...question, ...locks, text: question.stem, options: [...question.options],
+      return {questions: questions.map(plain => { const question = {...plain, ...algebraCp016LatexQuestion(plain)}; return ({...question, ...locks, text: question.stem, options: [...question.options],
         correct: question.correctIndex, canonicalAnswer: question.answer, explanation: question.steps.join("\n"),
         richExplanation: {steps: [...question.steps], conclusion: question.answer}, difficulty: question.difficultyBand,
         difficultyLabel: question.difficultyBand, topic: "Advanced Mathematics", subtopic: "Algebra", subject: "Quantitative Aptitude",
-        questionLanguageId: question.qlId, examGapCheckpoint: true})),
+        questionLanguageId: question.qlId, examGapCheckpoint: true}); }),
         generationContext: {engineId: "quant-v4", packageId, language, seed, count, examProfile, checkpoint: ALGEBRA_CP016_ID,
           release: ALGEBRA_CP016_RELEASE, ...locks}};
     }
