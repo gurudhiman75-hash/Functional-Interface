@@ -14,7 +14,7 @@ export interface NativeInput {
 export function buildNativeSteps(input: NativeInput): string[] | null {
   const mode = NATIVE_MODES[input.solveMode];
   if (!mode) return null;
-  const spec = mode(numbersIn(input.stemEn), unitsFromStem(input.stemEn, input.answerEn), input.stemEn);
+  const spec = mode(numbersIn(input.stemEn.replace(/(?:Use|Take)\s+π\s*=\s*22\/7\.?/gi, "")), unitsFromStem(input.stemEn, input.answerEn), input.stemEn);
   if (!spec) return null;
   const expected = answerValue(input.answerEn);
   if (expected === null || !Number.isFinite(spec.value)) return null;

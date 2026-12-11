@@ -81,6 +81,7 @@ export const WORDS: Record<string, L3> = {
   rate: { en: "rate", hi: "दर", pa: "ਦਰ" },
   perm2: { en: "per m", hi: "प्रति m", pa: "ਪ੍ਰਤੀ m" },
   equal: { en: "equal side", hi: "बराबर भुजा", pa: "ਬਰਾਬਰ ਭੁਜਾ" },
+  dist: { en: "distance", hi: "दूरी", pa: "ਦੂਰੀ" },
   hyp: { en: "hypotenuse", hi: "कर्ण", pa: "ਕਰਨ" },
 };
 

@@ -7,7 +7,7 @@ const LATIN = /[A-Za-z]{3,}/;
 const stripMath = (text: string) =>
   text
     .replace(/\\text\{(?:cm|m|km|mm)\}/g, "")
-    .replace(/\\(?:sqrt|frac|times|Rightarrow|quad|text|left|right)/g, "")
+    .replace(/\\[A-Za-z]+/g, "")
     .replace(/\\[,;]/g, "");
 
 test("native steps cover every covered mode and keep hi/pa free of English", () => {
