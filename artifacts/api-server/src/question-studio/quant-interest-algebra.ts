@@ -7,6 +7,7 @@ import { generateAlgebraStudioBatchV5, ALGEBRA_QUESTION_STUDIO_EXAM_PROFILES_V5,
 import { ALGEBRA_QUESTION_STUDIO_PATTERNS } from "../quant-v4/topics/AdvancedMathematics/subtopics/Algebra/algebra-question-studio-runtime-v1";
 import { algebraCp016LatexQuestion } from "../quant-v4/topics/AdvancedMathematics/subtopics/Algebra/algebra-cp016-latex";
 import { ALGEBRA_CP016_ENTRIES, ALGEBRA_CP016_ID, ALGEBRA_CP016_RELEASE, generateAlgebraCp016Batch, isAlgebraCp016Selector } from "../quant-v4/topics/AdvancedMathematics/subtopics/Algebra/algebra-cp016-exam-gap-runtime";
+import { ALGEBRA_CP015_ENTRIES, ALGEBRA_CP015_ID, ALGEBRA_CP015_RELEASE, generateAlgebraCp015Batch, isAlgebraCp015Selector } from "../quant-v4/topics/AdvancedMathematics/subtopics/Algebra/algebra-cp015-exam-gap-runtime";
 const locks = { lifecycleStage: "REVIEW_ONLY", reviewSurfaceRequired: true, manualApprovalRequired: true,
   questionBankStatus: "NOT_STORED", questionBankWritable: false, testEligibility: "INELIGIBLE", testEligible: false,
   mockTestEligible: false, publiclyPublishable: false, automaticStudentPublication: false, productionReleaseAuthorized: false } as const;
@@ -15,13 +16,14 @@ export function interestAlgebraEnginePackages() {
     cpIds: interest.checkpoints.map(entry => entry.checkpointId), supportedDifficulties: ["Easy", "Medium", "Hard"], difficultyFilterSupported: false,
     supportedRuntimeModes: [interest.runtimeMode], metadata: {permanentQlCount: interest.permanentQlCount, permanentQlIds: [...interest.permanentQlIds], checkpoints: interest.checkpoints, sourceFacade: "int-001-chapter-question-studio-admin-adapter-v1"}},
     {...algebra, packageId: "ALGEBRA", enabled: true, topic: "Advanced Mathematics", subtopic: "Algebra",
-      cpIds: [...new Set(ALGEBRA_QUESTION_STUDIO_PATTERNS.map(entry => entry.cpId)), ALGEBRA_CP016_ID], difficultyFilterSupported: true,
-      // ALG-CP-016 is selectable in the admin list but never part of the chapter mix.
+      cpIds: [...new Set(ALGEBRA_QUESTION_STUDIO_PATTERNS.map(entry => entry.cpId)), ALGEBRA_CP015_ID, ALGEBRA_CP016_ID], difficultyFilterSupported: true,
+      // ALG-CP-015 and ALG-CP-016 are selectable in the admin list but never part of the chapter mix.
       supportedRuntimeModes: [algebra.runtimeMode], metadata: {permanentQlCount: algebra.qlCount,
         permanentQlIds: [...new Set(ALGEBRA_QUESTION_STUDIO_PATTERNS.map(entry => entry.qlId))],
         supportedExamProfiles: algebra.supportedExamProfiles, optionCountByExamProfile: algebra.optionCountByExamProfile,
         sourceFreezeAuthority: algebra.sourceFreezeAuthority, activationAuthority: algebra.activationAuthority, sourceFacade: "algebra-question-studio-runtime-v5",
-        examGapCheckpoint: {cpId: ALGEBRA_CP016_ID, qlIds: ALGEBRA_CP016_ENTRIES.map(entry => entry.qlId), servedOn: "explicit request only", lifecycleStage: "REVIEW_ONLY"}}}];
+        examGapCheckpoint: {cpId: ALGEBRA_CP016_ID, qlIds: ALGEBRA_CP016_ENTRIES.map(entry => entry.qlId), servedOn: "explicit request only", lifecycleStage: "REVIEW_ONLY"},
+        examGapCheckpoints: [ALGEBRA_CP015_ID, ALGEBRA_CP016_ID].map(cpId => ({cpId, qlIds: (cpId === ALGEBRA_CP015_ID ? ALGEBRA_CP015_ENTRIES : ALGEBRA_CP016_ENTRIES).map(entry => entry.qlId), servedOn: "explicit request only", lifecycleStage: "REVIEW_ONLY"}))}}];
 }
 function algebraProfile(request: QuestionStudioGenerationRequest): AlgebraStudioExamProfileV5 {
   const selected = request.examProfile ?? request.exam;
@@ -80,6 +82,23 @@ export async function generateInterestAlgebraEngineBatch(request: QuestionStudio
         questionLanguageId: question.qlId, examGapCheckpoint: true}); }),
         generationContext: {engineId: "quant-v4", packageId, language, seed, count, examProfile, checkpoint: ALGEBRA_CP016_ID,
           release: ALGEBRA_CP016_RELEASE, ...locks}};
+    }
+    // ALG-CP-015 exam-gap types: served only when asked for by id, review-only.
+    const cp015Selector = [request.canonicalProblemId, request.questionLanguageId, request.patternId].find(isAlgebraCp015Selector);
+    if (cp015Selector) {
+      if ([request.canonicalProblemId, request.questionLanguageId, request.patternId].some((value) => value && !isAlgebraCp015Selector(value))) throw new Error("ALG-CP-015 cannot be mixed with other Algebra selectors");
+      const examProfile = algebraProfile(request);
+      const qlId = /^ALG-QL-/i.test(cp015Selector) ? cp015Selector : undefined;
+      const questions = generateAlgebraCp015Batch({qlId, language: language as "en" | "hi" | "pa", seed, count,
+        optionCount: examProfile === "BANKING_PRELIMS" || examProfile === "BANKING_MAINS" ? 5 : 4,
+        difficulty: request.difficulty && request.difficulty !== "Mixed" ? request.difficulty as "Easy" | "Medium" | "Hard" : undefined});
+      return {questions: questions.map(question => ({...question, ...locks, text: question.stem, options: [...question.options],
+        correct: question.correctIndex, canonicalAnswer: question.answer, explanation: question.steps.join("\n"),
+        richExplanation: {steps: [...question.steps], conclusion: question.answer}, difficulty: question.difficultyBand,
+        difficultyLabel: question.difficultyBand, topic: "Advanced Mathematics", subtopic: "Algebra", subject: "Quantitative Aptitude",
+        questionLanguageId: question.qlId, examGapCheckpoint: true})),
+        generationContext: {engineId: "quant-v4", packageId, language, seed, count, examProfile, checkpoint: ALGEBRA_CP015_ID,
+          release: ALGEBRA_CP015_RELEASE, ...locks}};
     }
     const result = generateAlgebraStudioBatchV5({language, seed, count, cpId: request.canonicalProblemId,
       qlId: request.questionLanguageId as any, patternId: request.patternId,

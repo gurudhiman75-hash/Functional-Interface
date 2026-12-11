@@ -39,10 +39,10 @@ test("ALG-CP-016 single types, banking options and difficulty filter", async () 
   assert.ok(easy.questions.every((question: any) => question.difficulty === "Easy"));
 });
 
-test("ALG-CP-016 never enters the Algebra chapter mix and CP-015 stays rejected", async () => {
+test("ALG-CP-016 never enters the Algebra chapter mix and cannot be mixed with CP-015", async () => {
   const batch: any = await generateQuestionStudioQuestions({ engineId: "quant-v4", packageId: "ALGEBRA", language: "en", count: 50, seed: "alg-cp016:mix" } as any);
   assert.equal(batch.questions.length, 50);
   assert.ok(batch.questions.every((question: any) => question.canonicalProblemId !== "ALG-CP-016" && question.cpId !== "ALG-CP-016"));
-  await assert.rejects(generateQuestionStudioQuestions({ engineId: "quant-v4", packageId: "ALGEBRA", canonicalProblemId: "ALG-CP-015" } as any));
+  await assert.rejects(generateQuestionStudioQuestions({ engineId: "quant-v4", packageId: "ALGEBRA", canonicalProblemId: "ALG-CP-016", questionLanguageId: "ALG-QL-056" } as any));
   await assert.rejects(generateQuestionStudioQuestions({ engineId: "quant-v4", packageId: "ALGEBRA", canonicalProblemId: "ALG-CP-016", questionLanguageId: "ALG-QL-001" } as any));
 });
