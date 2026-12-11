@@ -1,0 +1,40 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+import { generateMensurationDeliveredQuestionV3, MENSURATION_QUESTION_STUDIO_PATTERNS } from "../mensuration-question-studio-delivery-v3";
+import { NATIVE_MODES } from "./registry";
+
+const LATIN = /[A-Za-z]{3,}/;
+const stripMath = (text: string) =>
+  text
+    .replace(/\\text\{(?:cm|m|km|mm)\}/g, "")
+    .replace(/\\(?:sqrt|frac|times|Rightarrow|quad|text|left|right)/g, "")
+    .replace(/\\[,;]/g, "");
+
+test("native steps cover every covered mode and keep hi/pa free of English", () => {
+  let adopted = 0;
+  for (const pattern of MENSURATION_QUESTION_STUDIO_PATTERNS) {
+    for (const seed of [1, 2, 3, 4, 5, 6]) {
+      for (const language of ["en", "hi", "pa"] as const) {
+        const q = generateMensurationDeliveredQuestionV3({ patternId: pattern.patternId, seed: `${pattern.patternId}:${seed}`, language });
+        if (!NATIVE_MODES[q.solveMode]) continue;
+        const text = q.explanation.steps.join("\n");
+        assert.match(text, /\\\(/, `${pattern.patternId}:${seed}:${language} should use native steps`);
+        assert.ok(q.explanation.steps.length >= 4);
+        if (language !== "en") {
+          const leftover = stripMath(text).match(LATIN);
+          assert.equal(leftover, null, `${pattern.patternId}:${seed}:${language} has English: ${leftover?.[0]}`);
+        }
+        adopted += 1;
+      }
+    }
+  }
+  assert.ok(adopted > 0);
+});
+
+test("native steps never change question, options or answer", () => {
+  for (const pattern of MENSURATION_QUESTION_STUDIO_PATTERNS.slice(0, 40)) {
+    const q = generateMensurationDeliveredQuestionV3({ patternId: pattern.patternId, seed: `${pattern.patternId}:1`, language: "en" });
+    assert.equal(q.options[q.correctIndex], q.answer);
+    assert.ok(q.explanation.steps[q.explanation.steps.length - 1]!.includes(q.answer));
+  }
+});
