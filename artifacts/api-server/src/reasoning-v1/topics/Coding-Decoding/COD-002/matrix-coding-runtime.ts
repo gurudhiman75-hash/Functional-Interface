@@ -14,7 +14,7 @@ export type MatrixLang = "en" | "hi" | "pa";
 export const COD_002_PACKAGE_ID = "COD-002" as const;
 export const COD_002_CHECKPOINT_ID = "COD-CP-011" as const;
 export const COD_002_QL_IDS = ["COD-QL-204", "COD-QL-205", "COD-QL-206", "COD-QL-207"] as const;
-export type Cod002QlId = (typeof COD_002_QL_IDS)[number];
+export type Cod002QlId = (typeof COD_002_QL_IDS)[number] | "COD-QL-208" | "COD-QL-209" | "COD-QL-210";
 
 const LETTERS = "ABCDEFGHIJKLMNOPRSTUVWXY".split(""); // 24 letters, no Q or Z
 const WORDS = [
@@ -93,7 +93,7 @@ const RULE: L3 = {
 
 export interface MatrixQuestion {
   qlId: Cod002QlId;
-  checkpointId: typeof COD_002_CHECKPOINT_ID;
+  checkpointId: typeof COD_002_CHECKPOINT_ID | "COD-CP-012";
   locale: MatrixLang;
   stem: string;
   options: string[];

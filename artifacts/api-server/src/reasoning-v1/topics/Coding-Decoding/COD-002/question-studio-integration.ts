@@ -4,6 +4,7 @@ import type {
   QuestionStudioPackageDefinition,
 } from "../../../../question-studio/engine-types";
 import { QUESTION_STUDIO_STANDARD_REVIEW_ONLY_LIFECYCLE_V1 } from "../../../../question-studio/standard-lifecycle";
+import { COD_002_RENAMING_CHECKPOINT_ID, COD_002_RENAMING_QL_IDS, generateRenamingQuestion } from "./renaming-runtime";
 import {
   COD_002_CHECKPOINT_ID,
   COD_002_PACKAGE_ID,
@@ -16,7 +17,10 @@ export const COD_002_STANDARD_RUNTIME_MODE = "review-only" as const;
 export const COD_002_AUTHORITY = "COD-002-MATRIX-CODING-EXAM-GAP-2026-12-12" as const;
 
 const lifecycle = QUESTION_STUDIO_STANDARD_REVIEW_ONLY_LIFECYCLE_V1;
-const qlSet = new Set<string>(COD_002_QL_IDS);
+const ALL_QL_IDS = [...COD_002_QL_IDS, ...COD_002_RENAMING_QL_IDS] as const;
+const CP_IDS = [COD_002_CHECKPOINT_ID, COD_002_RENAMING_CHECKPOINT_ID] as const;
+const qlSet = new Set<string>(ALL_QL_IDS);
+const cpOf = (ql: string) => (ql >= "COD-QL-208" ? COD_002_RENAMING_CHECKPOINT_ID : COD_002_CHECKPOINT_ID);
 
 const text = (v: unknown) => (typeof v === "string" ? v.trim() : "");
 
@@ -37,7 +41,7 @@ export const COD_002_QUESTION_STUDIO_PACKAGE: QuestionStudioPackageDefinition = 
   subtopic: "Coding-Decoding",
   label: "Reasoning · Coding-Decoding · COD-002 (matrix coding, on request)",
   enabled: true,
-  cpIds: [COD_002_CHECKPOINT_ID],
+  cpIds: [...CP_IDS],
   supportedLanguages: ["en", "hi", "pa"],
   supportedDifficulties: ["Easy", "Medium", "Hard"],
   difficultyFilterSupported: true,
@@ -57,8 +61,8 @@ export const COD_002_QUESTION_STUDIO_PACKAGE: QuestionStudioPackageDefinition = 
   productionReleaseAuthorized: lifecycle.productionReleaseAuthorized,
   metadata: {
     authority: COD_002_AUTHORITY,
-    checkpointCount: 1,
-    permanentQlRange: "COD-QL-204..207",
+    checkpointCount: 2,
+    permanentQlRange: "COD-QL-204..210",
     onRequestOnly: true,
     deterministicGeneration: true,
     multilingualRuntime: true,
@@ -72,7 +76,7 @@ export function isCod002QuestionStudioRequest(request: QuestionStudioGenerationR
   if (packageId) return packageId === COD_002_PACKAGE_ID;
   return [request.canonicalProblemId, request.questionLanguageId, request.patternId]
     .map((v) => text(v).toUpperCase())
-    .some((v) => qlSet.has(v) || v === COD_002_CHECKPOINT_ID);
+    .some((v) => qlSet.has(v) || (CP_IDS as readonly string[]).includes(v));
 }
 
 export async function generateCod002QuestionStudioBatch(
@@ -92,10 +96,12 @@ export async function generateCod002QuestionStudioBatch(
 
   const selectors = [request.canonicalProblemId, request.questionLanguageId, request.patternId]
     .map((v) => text(v).toUpperCase()).filter(Boolean);
-  const unknown = selectors.find((v) => (v.startsWith("COD-QL-") || v.startsWith("COD-CP-")) && !qlSet.has(v) && v !== COD_002_CHECKPOINT_ID);
+  const unknown = selectors.find((v) => (v.startsWith("COD-QL-") || v.startsWith("COD-CP-")) && !qlSet.has(v) && !(CP_IDS as readonly string[]).includes(v));
   if (unknown) throw new Error("Unknown COD-002 selector " + unknown);
   const ql = selectors.find((v) => qlSet.has(v));
-  const pool: Cod002QlId[] = ql ? [ql as Cod002QlId] : [...COD_002_QL_IDS];
+  const cp = selectors.find((v) => (CP_IDS as readonly string[]).includes(v));
+  if (ql && cp && cpOf(ql) !== cp) throw new Error(ql + " is not owned by " + cp);
+  const pool: Cod002QlId[] = ql ? [ql as Cod002QlId] : ([...ALL_QL_IDS].filter((x) => !cp || cpOf(x) === cp) as Cod002QlId[]);
 
   const baseSeed = text(request.seed) || "cod002-matrix-coding-v1";
   const questions: Record<string, unknown>[] = [];
@@ -104,7 +110,7 @@ export async function generateCod002QuestionStudioBatch(
     const qlId = pool[i % pool.length]!;
     const itemSeed = baseSeed + ":" + qlId + ":" + i;
     const numericSeed = hash(itemSeed) & 0x7fffffff;
-    const g = generateMatrixQuestion(qlId, language, numericSeed);
+    const g = qlId >= "COD-QL-208" ? generateRenamingQuestion(qlId as (typeof COD_002_RENAMING_QL_IDS)[number], language, numericSeed) : generateMatrixQuestion(qlId, language, numericSeed);
     if (wanted && g.difficulty !== wanted) continue;
     const questionId = "COD-002:" + qlId + ":" + language + ":" + numericSeed;
     const difficulty = g.difficulty === "EASY" ? "Easy" : g.difficulty === "HARD" ? "Hard" : "Medium";
@@ -116,8 +122,8 @@ export async function generateCod002QuestionStudioBatch(
       patternId: qlId,
       qlId,
       permanentQlId: qlId,
-      cpId: COD_002_CHECKPOINT_ID,
-      checkpointId: COD_002_CHECKPOINT_ID,
+      cpId: g.checkpointId,
+      checkpointId: g.checkpointId,
       subject: "Reasoning",
       topic: "Coding-Decoding",
       subtopic: "Coding-Decoding",
@@ -146,7 +152,7 @@ export async function generateCod002QuestionStudioBatch(
       runtimeRegistered: true,
       registrationStatus: "REGISTERED_REVIEW_ONLY",
       registrationAuthorityId: COD_002_AUTHORITY,
-      traceability: { chapterId: "COD-002", qlId, checkpointId: COD_002_CHECKPOINT_ID },
+      traceability: { chapterId: "COD-002", qlId, checkpointId: g.checkpointId },
       validation: {
         optionCount: g.options.length,
         uniqueOptions: new Set(g.options).size === g.options.length,
@@ -164,8 +170,8 @@ export async function generateCod002QuestionStudioBatch(
       packageId: COD_002_PACKAGE_ID,
       runtimeMode: COD_002_STANDARD_RUNTIME_MODE,
       standardAdapterAuthority: COD_002_AUTHORITY,
-      permanentQlIds: [...COD_002_QL_IDS],
-      checkpointCount: 1,
+      permanentQlIds: [...ALL_QL_IDS],
+      checkpointCount: 2,
       language,
       seed: baseSeed,
       count,
