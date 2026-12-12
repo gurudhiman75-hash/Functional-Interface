@@ -137,7 +137,7 @@ export const CP009_MODES: Record<string, ModeFn> = {
       given: [g("r", r, "m"), `₹${sh(rate)}\\ /\\ \\text{m}^{2}`, ...(p === null ? [] : [`\\pi = ${ptex(p)}`])],
       asked: T("painting cost", "रंगाई का खर्च", "ਰੰਗਾਈ ਦਾ ਖਰਚ"),
       why: T("Paint the whole sphere: area 4πr², then multiply by the rate.", "पूरा गोला रंगना है: क्षेत्रफल 4πr², फिर दर से गुणा कीजिए।", "ਪੂਰਾ ਗੋਲਾ ਰੰਗਣਾ ਹੈ: ਖੇਤਰਫਲ 4πr², ਫਿਰ ਦਰ ਨਾਲ ਗੁਣਾ ਕਰੋ।"),
-      lines: [`S = 4\\pi r^{2} = 4 \\times ${ptex(p)} \\times ${sh(r)}^{2} = ${withPi(4 * r * r, p)}\\,\\text{m}^{2}`, `\\text{§cost§} = ${withPi(4 * r * r, p)} \\times ${sh(rate)} = ₹${withPi(4 * r * r * rate, p)}`],
+      lines: [`S = 4\\pi r^{2} = 4 \\times ${ptex(p)} \\times ${sh(r)}^{2} = ${withPi(4 * r * r, p)}\\,\\text{m}^{2}`, `\\text{§cost§} = ${withPi(4 * r * r, p)} \\times ${sh(rate)} = ₹${rsAmt(4 * r * r * rate, p)}`],
       value: val(4 * r * r * rate, p),
     });
   },
@@ -149,7 +149,7 @@ export const CP009_MODES: Record<string, ModeFn> = {
       given: [g("r", r, "m"), `₹${sh(rate)}\\ /\\ \\text{m}^{2}`, ...(p === null ? [] : [`\\pi = ${ptex(p)}`])],
       asked: T("polishing cost", "पॉलिश का खर्च", "ਪਾਲਿਸ਼ ਦਾ ਖਰਚ"),
       why: T("Only the inside curved surface of the bowl: 2πr², then multiply by the rate.", "सिर्फ़ कटोरे की भीतरी वक्र सतह: 2πr², फिर दर से गुणा कीजिए।", "ਸਿਰਫ਼ ਕਟੋਰੇ ਦੀ ਅੰਦਰਲੀ ਵਕਰ ਸਤ੍ਹਾ: 2πr², ਫਿਰ ਦਰ ਨਾਲ ਗੁਣਾ ਕਰੋ।"),
-      lines: [`S = 2\\pi r^{2} = 2 \\times ${ptex(p)} \\times ${sh(r)}^{2} = ${withPi(2 * r * r, p)}\\,\\text{m}^{2}`, `\\text{§cost§} = ${withPi(2 * r * r, p)} \\times ${sh(rate)} = ₹${withPi(2 * r * r * rate, p)}`],
+      lines: [`S = 2\\pi r^{2} = 2 \\times ${ptex(p)} \\times ${sh(r)}^{2} = ${withPi(2 * r * r, p)}\\,\\text{m}^{2}`, `\\text{§cost§} = ${withPi(2 * r * r, p)} \\times ${sh(rate)} = ₹${rsAmt(2 * r * r * rate, p)}`],
       value: val(2 * r * r * rate, p),
     });
   },
@@ -300,3 +300,11 @@ Object.assign(CP009_MODES, {
     });
   },
 });
+
+// Rupee amount in Indian grouping when π = 3.14 gives a plain decimal.
+function rsAmt(k: number, p: number | null) {
+  const t = withPi(k, p);
+  if (p === null || !/^-?\d+(\.\d+)?$/.test(t)) return t;
+  const n = Number(t);
+  return n.toLocaleString("en-IN", { minimumFractionDigits: Number.isInteger(n) ? 0 : 2, maximumFractionDigits: 2 });
+}
