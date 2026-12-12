@@ -2,6 +2,8 @@ import { useEffect, useMemo, useState } from 'react';
 
 import { showToast } from '@/components/shared/toast';
 import {
+  deleteGenerationItems,
+  deleteGenerationRun,
   updateGenerationItems,
   type GenerationItemStatus,
 } from '@/features/question-studio/api';
@@ -116,6 +118,36 @@ export function useContentReviewController() {
     }
   };
 
+  const deleteSelectedQuestion = async () => {
+    if (!selectedItem || selectedItem.entityType !== 'generation_item') return;
+    try {
+      await deleteGenerationItems([selectedItem.entityId]);
+      showToast.success('Question deleted', `${selectedItem.publicCode} was removed from the Studio queue.`);
+      const nextKey = queue[selectedIndex + 1]?.key ?? queue[selectedIndex - 1]?.key ?? null;
+      collaboration.removeItems((item) => item.entityId === selectedItem.entityId);
+      setSelectedKey(nextKey);
+      setActionReason('');
+      void collaboration.refresh();
+    } catch (caught) {
+      showToast.error('Delete failed', caught instanceof Error ? caught.message : 'Unable to delete the question.');
+    }
+  };
+
+  const deleteSelectedBatch = async () => {
+    if (!selectedItem || selectedItem.entityType !== 'generation_item' || !selectedItem.generationRunId) return;
+    const runId = selectedItem.generationRunId;
+    try {
+      const result = await deleteGenerationRun(runId);
+      showToast.success('Batch deleted', `${result.publicCode} and its ${result.deletedItemCount} question(s) were removed from the Studio queue.`);
+      collaboration.removeItems((item) => item.entityType === 'generation_item' && item.generationRunId === runId);
+      setSelectedKey(null);
+      setActionReason('');
+      void collaboration.refresh();
+    } catch (caught) {
+      showToast.error('Delete failed', caught instanceof Error ? caught.message : 'Unable to delete the batch run.');
+    }
+  };
+
   useEffect(() => {
     const handler = (event: KeyboardEvent) => {
       const target = event.target as HTMLElement | null;
@@ -181,6 +213,8 @@ export function useContentReviewController() {
     actionReason,
     setActionReason,
     performDecision,
+    deleteSelectedQuestion,
+    deleteSelectedBatch,
     selectRelative,
     setSelectedKey,
     saveView,

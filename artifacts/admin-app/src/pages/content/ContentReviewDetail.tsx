@@ -11,10 +11,15 @@ import {
   Send,
   UserCheck,
   XCircle,
+  Trash2,
 } from 'lucide-react';
 
 import { StatusBadge } from '@/components/shared/StatusBadge';
 import { showToast } from '@/components/shared/toast';
+import {
+  AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent,
+  AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle,
+} from '@/components/ui/alert-dialog';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -56,6 +61,8 @@ interface Props {
   actionReason: string;
   onActionReasonChange: (value: string) => void;
   onDecision: (decision: ReviewDecision) => Promise<void>;
+  onDeleteQuestion: () => Promise<void>;
+  onDeleteBatch: () => Promise<void>;
   onAssign: (reviewerUserId: string | null, reason: string) => Promise<void>;
   onComment: (message: string, parentCommentId: string | null) => Promise<void>;
   onResolveComment: (commentId: string, resolved: boolean) => Promise<void>;
@@ -194,6 +201,9 @@ export function ContentReviewDetail(props: Props) {
                 <Textarea value={props.actionReason} onChange={(event) => props.onActionReasonChange(event.target.value)} placeholder="Required for needs-fix or rejection. Describe the exact editorial issue." className="min-h-24" />
               </Field>
               <DecisionButtons item={item} disabled={mutating || !canReview} reason={props.actionReason} onDecision={props.onDecision} />
+              {item.entityType === 'generation_item' && (
+                <DeleteControls item={item} disabled={mutating || !canReview} onDeleteQuestion={props.onDeleteQuestion} onDeleteBatch={props.onDeleteBatch} />
+              )}
             </div>
           </CardContent>
         </Card>
@@ -281,4 +291,55 @@ function Field({ label, children }: { label: string; children: ReactNode }) {
 
 function Section({ label, children }: { label: string; children: ReactNode }) {
   return <div><p className="mb-2 text-xs font-semibold uppercase tracking-wide text-muted-foreground">{label}</p>{children}</div>;
+}
+
+function DeleteControls({ item, disabled, onDeleteQuestion, onDeleteBatch }: {
+  item: ContentReviewItem;
+  disabled: boolean;
+  onDeleteQuestion: () => Promise<void>;
+  onDeleteBatch: () => Promise<void>;
+}) {
+  const [target, setTarget] = useState<'question' | 'batch' | null>(null);
+  const [busy, setBusy] = useState(false);
+  const confirm = async () => {
+    setBusy(true);
+    try {
+      if (target === 'question') await onDeleteQuestion();
+      else if (target === 'batch') await onDeleteBatch();
+    } finally {
+      setBusy(false);
+      setTarget(null);
+    }
+  };
+  return (
+    <div className="mt-4 flex flex-wrap items-center gap-2 border-t pt-3">
+      <Button variant="outline" size="sm" className="text-destructive" disabled={disabled} onClick={() => setTarget('question')}>
+        <Trash2 className="mr-1.5 h-4 w-4" /> Delete question
+      </Button>
+      {item.entityType === 'generation_item' && item.generationRunId && (
+        <Button variant="outline" size="sm" className="text-destructive" disabled={disabled} onClick={() => setTarget('batch')}>
+          <Trash2 className="mr-1.5 h-4 w-4" /> Delete whole batch
+        </Button>
+      )}
+      <AlertDialog open={target !== null} onOpenChange={(open) => { if (!open && !busy) setTarget(null); }}>
+        <AlertDialogContent>
+          <AlertDialogHeader>
+            <AlertDialogTitle>{target === 'batch' ? `Delete batch ${item.publicCode}?` : `Delete question from ${item.publicCode}?`}</AlertDialogTitle>
+            <AlertDialogDescription>
+              {target === 'batch'
+                ? 'This permanently deletes the batch run and every question in it from the Studio queue. It cannot be undone. Batches with questions already in the Question Bank cannot be deleted.'
+                : 'This permanently deletes this question from the Studio queue. It cannot be undone. Questions already in the Question Bank cannot be deleted.'}
+              {' '}The published Question Bank is not affected.
+            </AlertDialogDescription>
+          </AlertDialogHeader>
+          <AlertDialogFooter>
+            <AlertDialogCancel disabled={busy}>Cancel</AlertDialogCancel>
+            <AlertDialogAction disabled={busy} onClick={(event) => { event.preventDefault(); void confirm(); }}>
+              {busy ? 'Deleting…' : 'Delete permanently'}
+            </AlertDialogAction>
+          </AlertDialogFooter>
+        </AlertDialogContent>
+      </AlertDialog>
+    </div>
+  );
 }

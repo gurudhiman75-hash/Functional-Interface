@@ -53,6 +53,7 @@ export interface GeneratedReviewItem {
   key: string;
   entityType: 'generation_item';
   entityId: string;
+  generationRunId?: string;
   source: 'Question Studio';
   publicCode: string;
   status: 'unreviewed' | 'needs_fix' | 'approved' | 'rejected';

@@ -694,3 +694,19 @@ export function regenerateGenerationItems(input: RegenerateGenerationItemsInput)
     { fallbackMessage: 'Unable to regenerate selected questions.' },
   );
 }
+
+export function deleteGenerationItems(itemIds: string[]) {
+  return adminRequest<{ deletedCount: number; deletedItemIds: string[] }>(
+    '/admin/question-studio/items',
+    { method: 'DELETE', body: JSON.stringify({ itemIds }) },
+    { fallbackMessage: 'Unable to delete the question from the queue.' },
+  );
+}
+
+export function deleteGenerationRun(runId: string) {
+  return adminRequest<{ deleted: boolean; runId: string; publicCode: string; deletedItemCount: number }>(
+    `/admin/question-studio/runs/${encodeURIComponent(runId)}`,
+    { method: 'DELETE' },
+    { fallbackMessage: 'Unable to delete the batch run from the queue.' },
+  );
+}
