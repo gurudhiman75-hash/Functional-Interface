@@ -14,7 +14,10 @@ for (const language of ["en", "hi", "pa"] as const) {
       assert.ok(/\n\n1\. /.test(q.stem), `${q.canonicalItemId} ${language}: setup and clues missing`);
       assert.ok(q.stem.endsWith(q.questionOnlyStem), "question must stay last");
       assert.ok(!/shown at the top of the diagram/.test(q.stem), "diagram reference must not remain");
+      assert.ok(/^(Solved arrangement:|हल की गई व्यवस्था:|ਹੱਲ ਕੀਤੀ ਵਿਵਸਥਾ:)/.test(q.explanation), `${q.canonicalItemId} ${language}: solved arrangement missing`);
       if (language !== "en") {
+        const solvedPart = q.explanation.split("\n\n")[0].replace(/\([^)]*\)/g, "");
+        assert.ok(!LATIN_WORD.test(solvedPart), `${q.canonicalItemId} ${language} English in solved arrangement: ${solvedPart}`);
         const head = q.stem.slice(0, q.stem.length - q.questionOnlyStem.length);
         assert.ok(!LATIN_WORD.test(head), `${q.canonicalItemId} ${language} English in setup/clues: ${head}`);
       }

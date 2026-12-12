@@ -15,14 +15,18 @@ import { SEA_CP004_BLUEPRINTS, generateOutwardCaselet } from "./cp004/generator.
 import { SEA_CP005_BLUEPRINTS, generateMixedCircleCaselet } from "./cp005/generator.ts";
 
 type Lang = "en" | "hi" | "pa";
-type CaseletText = { setupText: string; clueTexts: readonly string[] };
+type CaseletText = { setupText: string; clueTexts: readonly string[]; solved: string };
 
 let CACHE: Map<string, CaseletText> | null = null;
 
 function caseletMap(): Map<string, CaseletText> {
   if (CACHE) return CACHE;
   const map = new Map<string, CaseletText>();
-  const add = (c: any) => map.set(String(c.caseletId), { setupText: c.setupText, clueTexts: c.clueTexts });
+  const add = (c: any) => map.set(String(c.caseletId), {
+    setupText: c.setupText,
+    clueTexts: c.clueTexts,
+    solved: String(typeof c.diagramText === "string" ? c.diagramText : c.diagram?.text ?? ""),
+  });
   for (const b of SEA_001_BLUEPRINTS) for (let s = 0; s < 4; s++) add(generateSeaCp001Caselet({ blueprintId: b, seed: `SEA-ENG-REVIEW-CP1-${b}-${s}` }));
   for (const b of SEA_CP002_BLUEPRINTS) for (let s = 0; s < 4; s++) add(generateMixedFacingCaselet(`SEA-ENG-REVIEW-CP2-${b}-${s}`, b));
   for (const b of SEA_CP003_BLUEPRINTS) for (let s = 0; s < 4; s++) add(generateCircularCaselet(`SEA-ENG-REVIEW-CP3-${b}-${s}`, b));
@@ -161,6 +165,35 @@ export function sea001SetupAndClues(canonicalItemId: string, lang: Lang): string
   return lang === "en" ? text : localizeSea001NativeNames(text, lang === "hi" ? "hi-IN" : "pa-IN");
 }
 
+const HEAD_HI = "हल की गई व्यवस्था:";
+const HEAD_PA = "ਹੱਲ ਕੀਤੀ ਵਿਵਸਥਾ:";
+
+function translateSolved(raw: string, lang: "hi" | "pa"): string {
+  let text = raw;
+  const arrows = /[↑↓]/.test(text);
+  const diag = /[↗↘]/.test(text);
+  text = text
+    .replace(/^Seat:/m, t(lang, "स्थान:", "ਸਥਾਨ:"))
+    .replace(/^Person:/m, t(lang, "व्यक्ति:", "ਵਿਅਕਤੀ:"))
+    .replace(/^Facing:/m, t(lang, "मुख:", "ਮੂੰਹ:"))
+    .replace(/^Clockwise from the seat nearest the (entrance|stage|door):/, (_m, lm) =>
+      t(lang, `${LM_HI[lm]} के सबसे पास वाली सीट से घड़ी की दिशा में:`, `${LM_PA[lm]} ਦੇ ਸਭ ਤੋਂ ਨੇੜੇ ਵਾਲੀ ਸੀਟ ਤੋਂ ਘੜੀ ਦੀ ਦਿਸ਼ਾ ਵਿੱਚ:`))
+    .replace(/^Clockwise from (\w+) \(chosen only as a rotation reference\):/, (_m, n) =>
+      t(lang, `${n} से घड़ी की दिशा में (घुमाव के लिए केवल संदर्भ के रूप में चुना गया):`, `${n} ਤੋਂ ਘੜੀ ਦੀ ਦਿਸ਼ਾ ਵਿੱਚ (ਘੁਮਾਅ ਲਈ ਸਿਰਫ਼ ਹਵਾਲੇ ਵਜੋਂ ਚੁਣਿਆ ਗਿਆ):`))
+    .replace(/ outward/g, t(lang, " बाहर", " ਬਾਹਰ"))
+    .replace(/ centre/g, t(lang, " केंद्र", " ਕੇਂਦਰ"));
+  if (arrows) text += "\n" + t(lang, "(↑ = उत्तर की ओर मुख, ↓ = दक्षिण की ओर मुख)", "(↑ = ਉੱਤਰ ਵੱਲ ਮੂੰਹ, ↓ = ਦੱਖਣ ਵੱਲ ਮੂੰਹ)");
+  if (diag) text += "\n" + t(lang, "(↗ = बाहर की ओर मुख, ↘ = केंद्र की ओर मुख)", "(↗ = ਬਾਹਰ ਵੱਲ ਮੂੰਹ, ↘ = ਕੇਂਦਰ ਵੱਲ ਮੂੰਹ)");
+  return localizeSea001NativeNames(text, lang === "hi" ? "hi-IN" : "pa-IN");
+}
+
+export function sea001SolvedArrangement(canonicalItemId: string, lang: Lang): string | null {
+  const caselet = caseletMap().get(sea001CaseletIdOfItem(canonicalItemId));
+  if (!caselet || !caselet.solved) return null;
+  if (lang === "en") return `Solved arrangement:\n${caselet.solved}`;
+  return `${lang === "hi" ? HEAD_HI : HEAD_PA}\n${translateSolved(caselet.solved, lang)}`;
+}
+
 export function withSea001SetupAndClues<T extends { questions?: any[] }>(batch: T): T {
   if (!batch || !Array.isArray(batch.questions)) return batch;
   return {
@@ -168,10 +201,12 @@ export function withSea001SetupAndClues<T extends { questions?: any[] }>(batch: 
     questions: batch.questions.map((q) => {
       if (!q || typeof q.stem !== "string" || q.stem.includes("\n\n1. ")) return q;
       const lang = (q.language ?? "en") as Lang;
+      const solved = sea001SolvedArrangement(String(q.canonicalItemId ?? ""), lang);
+      const explanation = solved && typeof q.explanation === "string" ? `${solved}\n\n${q.explanation}` : q.explanation;
       const head = sea001SetupAndClues(String(q.canonicalItemId ?? ""), lang);
       if (!head) return q;
       const stem = `${head}\n\n${q.stem}`;
-      return { ...q, stem, displayStem: stem, questionOnlyStem: q.stem };
+      return { ...q, stem, displayStem: stem, questionOnlyStem: q.stem, explanation };
     }),
   };
 }
