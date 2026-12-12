@@ -129,6 +129,7 @@ import {
   generateCae001QuestionStudioBatch,
   isCae001QuestionStudioRequest,
 } from "../../reasoning-v1/topics/Cause-and-Effect/CAE-001/question-studio-integration";
+import { localizeSea002Batch } from "../../reasoning-v1/topics/SeatingArrangement/SEA-002/learner-names-v1";
 import { polishBlrBatch, polishBlrQuestion } from "../../reasoning-v1/topics/Blood-Relations/BLR-001/learner-explanation-polish-v1";
 import {
   BLR001_STANDARD_QUESTION_STUDIO_PACKAGE_V1,
@@ -660,7 +661,7 @@ export const reasoningV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
       return generateFlr001QuestionStudioBatch(request);
     }
     if (isSea002QuestionStudioRequest(request)) {
-      return generateSea002QuestionStudioBatch(request);
+      return localizeSea002Batch(await generateSea002QuestionStudioBatch(request));
     }
     if (isSea003QuestionStudioRequest(request)) {
       return generateSea003QuestionStudioBatch(request);
