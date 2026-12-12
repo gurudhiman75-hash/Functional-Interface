@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { generateMensurationDeliveredQuestionV3, MENSURATION_QUESTION_STUDIO_PATTERNS } from "../mensuration-question-studio-delivery-v3";
-import { NATIVE_MODES } from "./registry";
+import { NATIVE_MODES, NATIVE_STEMS } from "./registry";
 
 const LATIN = /[A-Za-z]{3,}/;
 const stripMath = (text: string) =>
@@ -47,4 +47,23 @@ test("every CP-001..006 solve mode has native steps", () => {
     if (!NATIVE_MODES[q.solveMode]) missing.add(q.solveMode);
   }
   assert.deepEqual([...missing], []);
+});
+
+test("every CP-001..006 solve mode has a native hi/pa stem with the same numbers and no English", () => {
+  const nums = (s: string) => (s.replace(/π\s*=\s*22\/7/g, "").replace(/\\sqrt\{\d+\}|√\d+|\^\{\d+\}|[²³]/g, "").match(/\d+(?:\.\d+)?/g) ?? []).filter((v, i, a) => a.indexOf(v) === i).sort().join(",");
+  const noStemFn = new Set<string>();
+  for (const pattern of MENSURATION_QUESTION_STUDIO_PATTERNS) {
+    if (!/^MEN-CP-00[1-6]$/.test(pattern.cpId)) continue;
+    for (const seed of [1, 2]) {
+      const en = generateMensurationDeliveredQuestionV3({ patternId: pattern.patternId, seed: `${pattern.patternId}:${seed}`, language: "en" });
+      if (!NATIVE_STEMS[en.solveMode]) noStemFn.add(en.solveMode);
+      for (const language of ["hi", "pa"] as const) {
+        const q = generateMensurationDeliveredQuestionV3({ patternId: pattern.patternId, seed: `${pattern.patternId}:${seed}`, language });
+        const text = stripMath(q.stem).replace(/\b(?:cm|m|km|mm)\b/g, "");
+        assert.equal(text.match(LATIN), null, `${pattern.patternId}:${seed}:${language} stem has English: ${q.stem}`);
+        assert.equal(nums(q.stem), nums(en.stem), `${pattern.patternId}:${seed}:${language} stem numbers differ from English`);
+      }
+    }
+  }
+  assert.deepEqual([...noStemFn], []);
 });
