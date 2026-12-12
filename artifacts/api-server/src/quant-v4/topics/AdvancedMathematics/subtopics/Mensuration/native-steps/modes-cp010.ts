@@ -299,7 +299,7 @@ export const CP010_MODES: Record<string, ModeFn> = {
     if (R === null || r === null || h === null || p === null) return null;
     const c = R * R + R * r + r * r;
     const V = (p * h * c) / 3;
-    return sp({ given: [g("R", R, "cm"), g("r", r, "cm"), g("h", h, "cm"), `\\pi = ${ptex(p)}`], asked: T("capacity in litres", "लीटर में धारिता", "ਲਿਟਰ ਵਿੱਚ ਸਮਰੱਥਾ"), why: T("Find the frustum volume in cm³, then 1000 cm³ = 1 litre.", "छिन्नक का आयतन cm³ में निकालिए, फिर 1000 cm³ = 1 लीटर।", "ਛਿੰਨਕ ਦਾ ਆਇਤਨ cm³ ਵਿੱਚ ਕੱਢੋ, ਫਿਰ 1000 cm³ = 1 ਲਿਟਰ।"), lines: [`V = \\frac{\\pi h}{3}(R^{2} + Rr + r^{2}) = \\frac{${ptex(p)} \\times ${sh(h)}}{3} \\times ${sh(c)} = ${sh(V)}\\,\\text{cm}^{3}`, `\\frac{${sh(V)}}{1000} = ${sh(V / 1000)}\\,\\text{§litre§}`], value: V / 1000 });
+    return sp({ given: [g("R", R, "cm"), g("r", r, "cm"), g("h", h, "cm"), `\\pi = ${ptex(p)}`], asked: T("capacity in litres", "लीटर में धारिता", "ਲਿਟਰ ਵਿੱਚ ਸਮਰੱਥਾ"), why: T("Find the frustum volume in cm³, then 1000 cm³ = 1 litre.", "छिन्नक का आयतन cm³ में निकालिए, फिर 1000 cm³ = 1 लीटर।", "ਛਿੰਨਕ ਦਾ ਆਇਤਨ cm³ ਵਿੱਚ ਕੱਢੋ, ਫਿਰ 1000 cm³ = 1 ਲਿਟਰ।"), lines: [`R^{2} + Rr + r^{2} = ${sh(R * R)} + ${sh(R * r)} + ${sh(r * r)} = ${sh(c)}`, `V = \\frac{\\pi h}{3}(R^{2} + Rr + r^{2}) = \\frac{${ptex(p)} \\times ${sh(h)}}{3} \\times ${sh(c)} = ${sh(V)}\\,\\text{cm}^{3}`, `\\frac{${sh(V)}}{1000} = ${sh(V / 1000)}\\,\\text{§litre§}`], value: V / 1000 });
   },
   // 144: covering cost of the four triangular faces
   "MEN-CP010-SM-021": (_n, u, s) => {

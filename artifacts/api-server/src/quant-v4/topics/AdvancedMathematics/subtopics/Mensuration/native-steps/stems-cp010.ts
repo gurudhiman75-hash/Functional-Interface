@@ -24,8 +24,8 @@ const frac = (s: string, kw: string, unit: string, pow: 2 | 3): string | null =>
   return `$${num}${m[3] ? "\\pi" : ""}\\text{ ${unit}}^{${pow}}$`;
 };
 const SQP = { hi: "वर्गाकार आधार वाला सम पिरामिड", pa: "ਵਰਗ ਅਧਾਰ ਵਾਲਾ ਸਮ ਪਿਰਾਮਿਡ" };
-const CF = { hi: "शंकु का छिन्नक", pa: "ਸ਼ੰਕੂ ਦਾ ਛਿੰਨਕ" };
-const PF = { hi: "वर्गाकार पिरामिड का छिन्नक", pa: "ਵਰਗ ਪਿਰਾਮਿਡ ਦਾ ਛਿੰਨਕ" };
+const CF = { hi: "शंकु के छिन्नक", pa: "ਸ਼ੰਕੂ ਦਾ ਛਿੰਨਕ" };
+const PF = { hi: "वर्गाकार पिरामिड के छिन्नक", pa: "ਵਰਗ ਪਿਰਾਮਿਡ ਦਾ ਛਿੰਨਕ" };
 
 export const CP010_STEMS: Record<string, StemFn> = {
   "MEN-CP010-SM-001": (_n, u, _o, s) => {

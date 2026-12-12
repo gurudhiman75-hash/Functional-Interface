@@ -20,7 +20,7 @@ const radiusStem = (hiObj: string, paObj: string, hiAsk: string, paAsk: string):
   if (!rd) return null;
   const x = rd.viaD ? { hi: "व्यास", pa: "ਵਿਆਸ", v: rd.d } : { hi: "त्रिज्या", pa: "ਅਰਧ-ਵਿਆਸ", v: rd.r };
   return {
-    hi: `${hiObj} की ${x.hi} ${Q(x.v, u.len)} है। ${hiAsk}`,
+    hi: `${hiObj} ${x.hi === "व्यास" ? "का" : "की"} ${x.hi} ${Q(x.v, u.len)} है। ${hiAsk}`,
     pa: `${paObj} ਦਾ ${x.pa} ${Q(x.v, u.len)} ਹੈ। ${paAsk}`,
   };
 };

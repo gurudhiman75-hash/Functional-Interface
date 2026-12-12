@@ -68,7 +68,11 @@ export const paTri = (o: Obj, oblique = false) => (o.g === "f" ? "ਤਿਕੋ�
 export const paOf = (o: Obj) => (o.g === "f" ? "ਦੀ" : "ਦਾ");
 
 // Oblique forms: a masculine noun ending in -ा changes to -े before का/की/ਦਾ/ਦੀ.
-export const hiObl = (o: Obj) => (o.g === "m" && /ा$/.test(o.hi) ? o.hi.replace(/ा$/, "े") : o.hi.replace(/(ा) (?=.)/, "$1 "));
+export const hiObl = (o: Obj) => {
+  if (o.g !== "m") return o.hi;
+  const t = o.hi.replace(/ का /g, " के ");
+  return /ा$/.test(t) ? t.replace(/ा$/, "े") : t;
+};
 export const paObl = (o: Obj) => (o.g === "m" && /ਾ$/.test(o.pa) ? o.pa.replace(/ਾ$/, "ੇ") : o.pa);
 export const hiOf = (o: Obj) => (o.g === "f" ? "की" : "का");
 export const paWale = (o: Obj) => (o.g === "f" ? "ਵਾਲੀ" : "ਵਾਲੇ");
