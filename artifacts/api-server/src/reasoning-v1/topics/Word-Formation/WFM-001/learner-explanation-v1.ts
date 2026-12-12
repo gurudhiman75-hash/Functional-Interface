@@ -183,17 +183,66 @@ function positions(q: Q, lang: Lang): string | null {
   return lines.join("\n");
 }
 
+const PICK = {
+  en: (pairs: string) => `Pick the letters by position: ${pairs}.`,
+  hi: (pairs: string) => `स्थिति के अनुसार अक्षर चुनिए: ${pairs}।`,
+  pa: (pairs: string) => `ਥਾਂ ਮੁਤਾਬਕ ਅੱਖਰ ਚੁਣੋ: ${pairs}।`,
+} as const;
+
+/** Prepend the "which letters were selected" step (QL-003 / QL-006), self-checked. */
+function withPick(q: Q, lang: Lang): string | null {
+  const sp = q.structuredPrompt;
+  const src: string = sp?.sourceWord;
+  const pos: number[] = sp?.positions;
+  const sel: string = sp?.selectedLetters;
+  if (!src || !Array.isArray(pos) || !sel) return null;
+  const letters = pos.map((p) => src[p - 1]);
+  if (letters.some((c) => !c) || [...letters].sort().join("") !== [...sel].sort().join("")) return null;
+  if (typeof q.explanation !== "string" || !q.explanation) return null;
+  const pairs = pos.map((p, k) => `${p}→${letters[k]}`).join(", ");
+  return `${PICK[lang](`${src}: ${pairs}`)}\n${q.explanation}`;
+}
+
+const HI_FIX: Record<string, string> = {
+  पहला: "पहले", दूसरा: "दूसरे", तीसरा: "तीसरे", चौथा: "चौथे", पाँचवाँ: "पाँचवें", छठा: "छठे",
+  सातवाँ: "सातवें", आठवाँ: "आठवें", नौवाँ: "नौवें", दसवाँ: "दसवें",
+};
+const PA_FIX: Record<string, string> = {
+  ਪਹਿਲਾ: "ਪਹਿਲੇ", ਦੂਜਾ: "ਦੂਜੇ", ਤੀਜਾ: "ਤੀਜੇ", ਚੌਥਾ: "ਚੌਥੇ", ਪੰਜਵਾਂ: "ਪੰਜਵੇਂ", ਛੇਵਾਂ: "ਛੇਵੇਂ",
+  ਸੱਤਵਾਂ: "ਸੱਤਵੇਂ", ਅੱਠਵਾਂ: "ਅੱਠਵੇਂ", ਨੌਵਾਂ: "ਨੌਵੇਂ", ਦਸਵਾਂ: "ਦਸਵੇਂ",
+};
+
+/** Make the selected-position list agree with the plural "अक्षरों / ਅੱਖਰਾਂ". */
+function fixOrdinals(stem: string, lang: Lang): string {
+  if (lang === "hi") {
+    return stem.replace(/(के )(.+?)( अक्षरों)/u, (_m, a, mid, c) =>
+      a + mid.replace(/[\u0900-\u097F]+/gu, (w: string) => HI_FIX[w] ?? w).replace(/(\d+)वाँ/gu, "$1वें") + c);
+  }
+  if (lang === "pa") {
+    return stem.replace(/(ਦੇ )(.+?)( ਅੱਖਰਾਂ)/u, (_m, a, mid, c) =>
+      a + mid.replace(/[\u0A00-\u0A7F]+/gu, (w: string) => PA_FIX[w] ?? w) + c);
+  }
+  return stem;
+}
+
 export function polishWfmExplanation(q: Q): Q {
   const lang = (q.language ?? "en") as Lang;
   if (!(lang in T)) return q;
   let ex: string | null = null;
+  let out: Q = q;
   try {
     if (q.qlId === "WFM-QL-004") ex = jumbled(q, lang);
     else if (q.qlId === "WFM-QL-005") ex = positions(q, lang);
+    else if (q.qlId === "WFM-QL-003") ex = withPick(q, lang);
+    else if (q.qlId === "WFM-QL-006") {
+      ex = withPick(q, lang);
+      const stem = fixOrdinals(q.stem, lang);
+      if (stem !== q.stem) out = { ...q, stem, text: stem };
+    }
   } catch {
     ex = null;
   }
-  return ex ? { ...q, explanation: ex } : q;
+  return ex ? { ...out, explanation: ex } : out;
 }
 
 export function polishWfmBatch<R extends { questions: Q[] }>(r: R): R {
