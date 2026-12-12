@@ -7,6 +7,7 @@ export type L3 = Readonly<{ en: string; hi: string; pa: string }>;
 export interface Units {
   len: string; // "m" | "cm" | ...
   rupee: boolean;
+  ansLen?: string; // length unit of the displayed answer (cm, m)
 }
 
 export interface Spec {
@@ -16,6 +17,7 @@ export interface Spec {
   tip?: L3;
   lines: string[]; // tex, language-neutral
   value: number; // numeric value that must equal the frozen answer
+  alt?: number; // also accepted (e.g. a ratio shown as 9:4 or as 2.25 times)
 }
 
 export type ModeFn = (n: number[], u: Units, stem: string) => Spec | null;
@@ -46,7 +48,8 @@ export function numbersIn(stem: string): number[] {
 export function unitsFromStem(stem: string, answer: string): Units {
   const rupee = /₹/.test(answer) || /₹/.test(stem);
   const m = /\d\s*(km|cm|mm|m)\b/.exec(stem) ?? /(km|cm|mm|m)²?\b/.exec(answer);
-  return { len: m?.[1] ?? "m", rupee };
+  const a = /(km|cm|mm|m)\s*(?:\}|\\text\{)?\s*[²³]|(km|cm|mm|m)\^\{?[23]/.exec(answer.replace(/\\text\{\s*|\}/g, ""));
+  return { len: m?.[1] ?? "m", rupee, ansLen: a?.[1] ?? a?.[2] ?? /\d\s*(cm|m)\b/.exec(answer.replace(/\\text\{\s*|\}/g, " "))?.[1] };
 }
 
 // value of a displayed answer: handles plain numbers, ₹, %, and k√n forms.
@@ -54,13 +57,23 @@ export function answerValue(answer: string): number | null {
   const t = answer
     .replace(/\\,|\\text\{[^}]*\}|\^\{?\d\}?|\$|\\mathrm\{[^}]*\}/g, " ")
     .replace(/[₹,]/g, "");
-  const root = /(\d+(?:\.\d+)?)?\s*(?:\\sqrt\{(\d+)\}|√\s*(\d+))/.exec(t);
+  // (2450π/3): the π sits in the numerator
+  const piNum = /(\d+(?:\.\d+)?)\s*(?:\\pi|π)\s*\/\s*(\d+)/.exec(t);
+  if (piNum) return (Number(piNum[1]) / Number(piNum[2])) * Math.PI;
+  const frac = /\\frac\{\s*(\d+)\s*\}\{\s*(\d+)\s*\}\s*(\\pi|π)?/.exec(t);
+  if (frac) return (Number(frac[1]) / Number(frac[2])) * (frac[3] ? Math.PI : 1);
+  // plain "3168/7", "686/3π": the π belongs to the whole fraction
+  const plain = /(\d+(?:\.\d+)?)\/(\d+)\s*(π)?/.exec(t);
+  if (plain) return (Number(plain[1]) / Number(plain[2])) * (plain[3] ? Math.PI : 1);
+  const withPi = /\\pi|π/.test(t);
+  const pi = withPi ? Math.PI : 1;
+  const root = /(\d+(?:\.\d+)?)?\s*(?:\\pi|π)?\s*(?:\\sqrt\{(\d+)\}|√\s*(\d+))/.exec(t);
   if (root) {
     const c = root[1] === undefined ? 1 : Number(root[1]);
-    return c * Math.sqrt(Number(root[2] ?? root[3]));
+    return c * pi * Math.sqrt(Number(root[2] ?? root[3]));
   }
   const num = /-?\d+(?:\.\d+)?/.exec(t);
-  return num ? Number(num[0]) : null;
+  return num ? Number(num[0]) * pi : null;
 }
 
 export function g(sym: string, val: number | string, unit = ""): string {
@@ -77,6 +90,15 @@ export const WORDS: Record<string, L3> = {
   sides: { en: "sides", hi: "भुजाएँ", pa: "ਭੁਜਾਵਾਂ" },
   largest: { en: "largest side", hi: "सबसे बड़ी भुजा", pa: "ਸਭ ਤੋਂ ਵੱਡੀ ਭੁਜਾ" },
   smallest: { en: "smallest side", hi: "सबसे छोटी भुजा", pa: "ਸਭ ਤੋਂ ਛੋਟੀ ਭੁਜਾ" },
+  litres: { en: "litres", hi: "लीटर", pa: "ਲੀਟਰ" },
+  rise: { en: "rise", hi: "वृद्धि", pa: "ਵਾਧਾ" },
+  room: { en: "room left", hi: "बची जगह", pa: "ਬਚੀ ਥਾਂ" },
+  over: { en: "overflow", hi: "बहा पानी", pa: "ਡੁੱਲ੍ਹਿਆ ਪਾਣੀ" },
+  loss: { en: "loss", hi: "नुकसान", pa: "ਨੁਕਸਾਨ" },
+  before: { en: "before", hi: "पहले", pa: "ਪਹਿਲਾਂ" },
+  after: { en: "after", hi: "बाद में", pa: "ਬਾਅਦ ਵਿੱਚ" },
+  scale: { en: "scale", hi: "पैमाना", pa: "ਪੈਮਾਨਾ" },
+  arr: { en: "cubes", hi: "घन", pa: "ਘਣ" },
   cost: { en: "Cost", hi: "खर्च", pa: "ਖਰਚ" },
   rate: { en: "rate", hi: "दर", pa: "ਦਰ" },
   perm2: { en: "per m", hi: "प्रति m", pa: "ਪ੍ਰਤੀ m" },
@@ -100,6 +122,30 @@ export const WORDS: Record<string, L3> = {
   sqarea: { en: "square", hi: "वर्ग", pa: "ਵਰਗ" },
   dist: { en: "distance", hi: "दूरी", pa: "ਦੂਰੀ" },
   hyp: { en: "hypotenuse", hi: "कर्ण", pa: "ਕਰਨ" },
+  cone: { en: "cone", hi: "शंकु", pa: "ਸ਼ੰਕੂ" },
+  cyl: { en: "cylinder", hi: "बेलन", pa: "ਬੇਲਨ" },
+  change: { en: "change", hi: "बदलाव", pa: "ਬਦਲਾਅ" },
+  floor: { en: "floor", hi: "फर्श", pa: "ਫਰਸ਼" },
+  air: { en: "air", hi: "हवा", pa: "ਹਵਾ" },
+  base: { en: "base area", hi: "आधार का क्षेत्रफल", pa: "ਅਧਾਰ ਦਾ ਖੇਤਰਫਲ" },
+  litre: { en: "litres", hi: "लीटर", pa: "ਲੀਟਰ" },
+  edge: { en: "edge", hi: "कोर", pa: "ਕੋਰ" },
+  brick: { en: "brick", hi: "ईंट", pa: "ਇੱਟ" },
+  wall: { en: "wall", hi: "दीवार", pa: "ਕੰਧ" },
+  cubes: { en: "cubes", hi: "घन", pa: "ਘਣ" },
+  perlayer: { en: "per layer", hi: "प्रति परत", pa: "ਪ੍ਰਤੀ ਪਰਤ" },
+  layers: { en: "layers", hi: "परतें", pa: "ਪਰਤਾਂ" },
+  radius_up: { en: "radius increase", hi: "त्रिज्या में वृद्धि", pa: "ਅਰਧ-ਵਿਆਸ ਵਿੱਚ ਵਾਧਾ" },
+  same_r: { en: "same radius r", hi: "समान त्रिज्या r", pa: "ਇੱਕੋ ਅਰਧ-ਵਿਆਸ r" },
+  sph: { en: "sphere", hi: "गोला", pa: "ਗੋਲਾ" },
+  hemi: { en: "hemisphere", hi: "अर्धगोला", pa: "ਅਰਧ-ਗੋਲਾ" },
+  pyr: { en: "pyramid", hi: "पिरामिड", pa: "ਪਿਰਾਮਿਡ" },
+  prism: { en: "prism", hi: "प्रिज़्म", pa: "ਪ੍ਰਿਜ਼ਮ" },
+  ends: { en: "ends", hi: "सिरे", pa: "ਸਿਰੇ" },
+  curved: { en: "curved part", hi: "वक्र भाग", pa: "ਵਕਰ ਹਿੱਸਾ" },
+  dec: { en: "decrease", hi: "कमी", pa: "ਘਾਟਾ" },
+  inc: { en: "increase", hi: "वृद्धि", pa: "ਵਾਧਾ" },
+  waste: { en: "wasted", hi: "बेकार", pa: "ਬੇਕਾਰ" },
 };
 
 function words(text: string, lang: Lang): string {
