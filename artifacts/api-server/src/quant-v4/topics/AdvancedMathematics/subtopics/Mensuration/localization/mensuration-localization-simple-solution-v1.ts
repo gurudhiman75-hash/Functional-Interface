@@ -42,6 +42,16 @@ export function splitMensurationPromptV1(stem: string): MensurationPromptSummary
         asked: trimSentence(finalSentence),
       };
     }
+    // The question sentence is not always last ("What is its surface area? Use π = 3.14."): split at the last sentence
+    // that carries the query cue, so the whole question sentence and any instruction after it form "Asked".
+    for (let index = sentenceParts.length - 2; index >= 1; index -= 1) {
+      if (QUERY_CUE.test(sentenceParts[index]!)) {
+        return {
+          given: trimSentence(sentenceParts.slice(0, index).join(" ")),
+          asked: trimSentence(sentenceParts.slice(index).join(" ")),
+        };
+      }
+    }
   }
 
   const matches = [...text.matchAll(QUERY_START)];

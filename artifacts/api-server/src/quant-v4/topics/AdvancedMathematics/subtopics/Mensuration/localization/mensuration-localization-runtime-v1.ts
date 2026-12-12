@@ -38,7 +38,9 @@ import {
   protectMensurationFormulaIdentifiers,
   repairMensurationLearnerMathSurface,
 } from "./mensuration-localization-editorial-v1";
-import { buildMensurationSimpleExplanationV1 } from "./mensuration-localization-simple-solution-v1";
+import { localizeMensurationExplanationLineV1 } from "./mensuration-explanation-rules-v1";
+import { buildMensurationSimpleExplanationV1, splitMensurationPromptV1 } from "./mensuration-localization-simple-solution-v1";
+import { renderMensurationNativeStemV1 } from "./native/mensuration-native-stem-v1";
 
 export type MensurationLocalizedQuestionV1 = Omit<
   MensurationQuestionStudioQuestionV2,
@@ -118,28 +120,38 @@ function translateStem(text: string, language: MensurationLocalizedLanguage) {
   return translate(source, language);
 }
 
+const PARITY_TOKENS = /\d+(?:\.\d+)?(?:\/\d+)?|\\frac\{[^}]+\}\{[^}]+\}|π|\\pi|√\d*|\\sqrt\{[^}]+\}|²|³|%|₹|°|[=+×÷−]/g;
+const paritySignature = (text: string) => (text.match(PARITY_TOKENS) ?? []).join("|");
+
 function localizedExplanationSteps(
   source: MensurationLocalizedQuestionV1,
   localizedAnswer: string,
   language: MensurationLocalizedLanguage,
+  nativeStem: string | null = null,
 ) {
   const labels = SOLUTION_LABELS[language];
+  // When the stem has an exact native template, Given/Asked reuse that wording instead of the word-swap path.
+  const nativePrompt = nativeStem ? splitMensurationPromptV1(nativeStem) : null;
+  // Use a native piece only when it carries exactly the English piece's numbers and symbols; the English and
+  // native clause boundaries can differ, and then the old path keeps the math in the right line.
+  const pick = (nativePiece: string | undefined, englishBody: string, fallback: () => string) =>
+    nativePiece && paritySignature(nativePiece) === paritySignature(englishBody) ? nativePiece : fallback();
 
   return source.explanation.steps.map((step) => {
     if (step.startsWith("Given:")) {
       const body = step.slice("Given:".length).trim();
-      return `${labels.given}: ${translateStem(body, language)}`;
+      return `${labels.given}: ${pick(nativePrompt?.given, body, () => translateStem(body, language))}`;
     }
     if (step.startsWith("Asked:")) {
       const body = step.slice("Asked:".length).trim();
-      return `${labels.asked}: ${translateStem(body, language)}`;
+      return `${labels.asked}: ${pick(nativePrompt?.asked, body, () => translateStem(body, language))}`;
     }
     if (step.startsWith("Method:")) {
       const body = step.slice("Method:".length).trim();
-      return `${labels.method}: ${translate(body, language)}`;
+      return `${labels.method}: ${localizeMensurationExplanationLineV1(body, language, (sentence) => translate(sentence, language))}`;
     }
     if (step.startsWith("Answer:")) return `${labels.answer}: ${localizedAnswer}`;
-    return translate(step, language);
+    return localizeMensurationExplanationLineV1(step, language, (sentence) => translate(sentence, language));
   });
 }
 
@@ -182,10 +194,11 @@ function localizeQuestion(
     ...option,
     text: options[index]!,
   }));
-  const stem = translateStem(source.stem, language);
+  const nativeStem = renderMensurationNativeStemV1(canonical.patternId, source.stem, language);
+  const stem = nativeStem ?? translateStem(source.stem, language);
   const answer = options[source.correctIndex]!;
   const explanation = {
-    steps: localizedExplanationSteps(source, answer, language),
+    steps: localizedExplanationSteps(source, answer, language, nativeStem),
     shortcut: "",
     traps: [],
   };
