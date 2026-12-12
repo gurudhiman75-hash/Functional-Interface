@@ -92,7 +92,7 @@ export function buildCompleteCandidateSetOptions(
       errorLabel: "CANDIDATE_REPLACED",
     },
   ];
-  const correctIndex = (seed - 1) % 4;
+  const correctIndex = (((seed - 1) % 4) + 4) % 4;
   const distractors = raw.slice(1);
   const options = [...distractors];
   options.splice(correctIndex, 0, raw[0]!);

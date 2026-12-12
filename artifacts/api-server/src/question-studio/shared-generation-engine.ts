@@ -72,6 +72,7 @@ import {
   type Sea001QuestionStudioDifficulty,
   type Sea001QuestionStudioLanguage,
 } from "../reasoning-v1/topics/SeatingArrangement/SEA-001/question-studio-review-v1.ts";
+import { withSea001SetupAndClues } from "../reasoning-v1/topics/SeatingArrangement/SEA-001/setup-and-clues-v1.ts";
 import {
   generateLogicPuzzleQuestionStudioBatch,
   isLogicPuzzleQuestionStudioRequest,
@@ -489,7 +490,7 @@ function generateWorProductionBatch(
 async function generateSea001QuestionStudioQuestions(request: SharedQuestionStudioGenerationRequest) {
   const language = normalizeSeaLanguage(request.language);
   const difficulty = normalizeSeaDifficulty(request.difficulty);
-  return previewSea001QuestionStudioReview({
+  return withSea001SetupAndClues(previewSea001QuestionStudioReview({
     language,
     difficulty,
     seed: request.seed,
@@ -497,7 +498,7 @@ async function generateSea001QuestionStudioQuestions(request: SharedQuestionStud
     canonicalProblemId: request.canonicalProblemId,
     cpId: request.cpId,
     questionLanguageId: request.questionLanguageId,
-  });
+  }));
 }
 
 async function generateWor001QuestionStudioQuestions(request: SharedQuestionStudioGenerationRequest) {

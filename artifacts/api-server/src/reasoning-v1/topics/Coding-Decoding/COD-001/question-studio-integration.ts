@@ -1,3 +1,4 @@
+import { buildCodLearnerExplanation, localizeCodOptionText } from "./learner-explanation-v1";
 import type {
   QuestionStudioGenerationRequest,
   QuestionStudioGenerationResult,
@@ -256,7 +257,7 @@ export async function generateCod001QuestionStudioBatch(
     if (requestedDifficulty && generatedDifficulty !== requestedDifficulty) continue;
 
     const rawOptions = Array.isArray(generated.options) ? generated.options : [];
-    const options = optionValues(rawOptions);
+    const options = optionValues(rawOptions).map((option) => localizeCodOptionText(language, option));
     const correctIndex = Number(generated.correctIndex);
     if (!Number.isInteger(correctIndex) || correctIndex < 0 || correctIndex >= options.length) {
       throw new Error(qlId + " produced an invalid correct option index");
@@ -291,7 +292,7 @@ export async function generateCod001QuestionStudioBatch(
       correctIndex,
       answer: options[correctIndex],
       canonicalAnswer: options[correctIndex],
-      explanation: explanationText(generated.explanation),
+      explanation: buildCodLearnerExplanation(generated) ?? explanationText(generated.explanation),
       packageExplanation: generated.explanation,
       difficulty,
       difficultyLabel: difficulty,
