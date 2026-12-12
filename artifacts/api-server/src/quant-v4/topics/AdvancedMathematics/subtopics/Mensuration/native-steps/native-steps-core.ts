@@ -7,6 +7,7 @@ export type L3 = Readonly<{ en: string; hi: string; pa: string }>;
 export interface Units {
   len: string; // "m" | "cm" | ...
   rupee: boolean;
+  ansLen?: string; // length unit of the displayed answer (cm, m)
 }
 
 export interface Spec {
@@ -47,7 +48,8 @@ export function numbersIn(stem: string): number[] {
 export function unitsFromStem(stem: string, answer: string): Units {
   const rupee = /₹/.test(answer) || /₹/.test(stem);
   const m = /\d\s*(km|cm|mm|m)\b/.exec(stem) ?? /(km|cm|mm|m)²?\b/.exec(answer);
-  return { len: m?.[1] ?? "m", rupee };
+  const a = /(km|cm|mm|m)\s*(?:\}|\\text\{)?\s*[²³]|(km|cm|mm|m)\^\{?[23]/.exec(answer.replace(/\\text\{\s*|\}/g, ""));
+  return { len: m?.[1] ?? "m", rupee, ansLen: a?.[1] ?? a?.[2] ?? /\d\s*(cm|m)\b/.exec(answer.replace(/\\text\{\s*|\}/g, " "))?.[1] };
 }
 
 // value of a displayed answer: handles plain numbers, ₹, %, and k√n forms.
@@ -55,8 +57,8 @@ export function answerValue(answer: string): number | null {
   const t = answer
     .replace(/\\,|\\text\{[^}]*\}|\^\{?\d\}?|\$|\\mathrm\{[^}]*\}/g, " ")
     .replace(/[₹,]/g, "");
-  const frac = /\\frac\{\s*(\d+)\s*\}\{\s*(\d+)\s*\}/.exec(t);
-  if (frac) return Number(frac[1]) / Number(frac[2]);
+  const frac = /\\frac\{\s*(\d+)\s*\}\{\s*(\d+)\s*\}\s*(\\pi|π)?/.exec(t);
+  if (frac) return (Number(frac[1]) / Number(frac[2])) * (frac[3] ? Math.PI : 1);
   // plain "3168/7", "686/3π": the π belongs to the whole fraction
   const plain = /(\d+(?:\.\d+)?)\/(\d+)\s*(π)?/.exec(t);
   if (plain) return (Number(plain[1]) / Number(plain[2])) * (plain[3] ? Math.PI : 1);
@@ -85,6 +87,8 @@ export const WORDS: Record<string, L3> = {
   sides: { en: "sides", hi: "भुजाएँ", pa: "ਭੁਜਾਵਾਂ" },
   largest: { en: "largest side", hi: "सबसे बड़ी भुजा", pa: "ਸਭ ਤੋਂ ਵੱਡੀ ਭੁਜਾ" },
   smallest: { en: "smallest side", hi: "सबसे छोटी भुजा", pa: "ਸਭ ਤੋਂ ਛੋਟੀ ਭੁਜਾ" },
+  scale: { en: "scale", hi: "पैमाना", pa: "ਪੈਮਾਨਾ" },
+  arr: { en: "cubes", hi: "घन", pa: "ਘਣ" },
   cost: { en: "Cost", hi: "खर्च", pa: "ਖਰਚ" },
   rate: { en: "rate", hi: "दर", pa: "ਦਰ" },
   perm2: { en: "per m", hi: "प्रति m", pa: "ਪ੍ਰਤੀ m" },
