@@ -5,6 +5,7 @@ import {
   type MensurationQuestionStudioExamProfile,
 } from "./localization/mensuration-localization-runtime-v1";
 import { buildNativeSteps } from "./native-steps/apply";
+import { repairCp009DecimalCost } from "./native-steps/cp009-cost-decimal-fix-v1";
 import { texifyStem } from "./native-steps/stem-tex";
 import { localizeUnitWords } from "./native-steps/unit-words";
 
@@ -13,13 +14,15 @@ export const MENSURATION_LEARNER_POLISH_AUTHORITY = "MENSURATION-NATIVE-STEPS-V1
 // Wrap, never edit: the localization runtime and the per-CP freezes stay untouched.
 // Steps are replaced only when the native working reproduces the frozen answer.
 export function polishMensurationQuestionV1(
-  question: MensurationLocalizedQuestionV1,
+  rawQuestion: MensurationLocalizedQuestionV1,
   examProfile?: MensurationQuestionStudioExamProfile,
 ): MensurationLocalizedQuestionV1 {
-  const english =
-    question.language === "en"
-      ? question
-      : baseQuestion({ patternId: question.patternId, seed: question.seed, examProfile, language: "en" });
+  const englishRaw =
+    rawQuestion.language === "en"
+      ? rawQuestion
+      : baseQuestion({ patternId: rawQuestion.patternId, seed: rawQuestion.seed, examProfile, language: "en" });
+  const english = repairCp009DecimalCost(englishRaw as any) as MensurationLocalizedQuestionV1;
+  const question = repairCp009DecimalCost(rawQuestion as any, englishRaw.stem) as MensurationLocalizedQuestionV1;
   const built = buildNativeSteps({
     solveMode: question.solveMode,
     patternId: question.patternId,
