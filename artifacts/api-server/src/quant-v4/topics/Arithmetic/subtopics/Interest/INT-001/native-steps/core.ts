@@ -75,9 +75,9 @@ export function plain(a: Fr, group = true): string | null {
 }
 export const inr = (a: Fr): string => { const p = plain(a); if (p === null) throw new Error("non-terminating rupee amount"); return `₹${p}`; };
 /** Number inside LaTeX: big integers grouped with {,}; decimals when exact (<= 4 places), else \frac. */
-export function tex(a: Fr): string {
-  if (a.n < 0n) return `-${tex(neg(a))}`;
-  const t = dec(a, 4);
+export function tex(a: Fr, maxPlaces = 4): string {
+  if (a.n < 0n) return `-${tex(neg(a), maxPlaces)}`;
+  const t = dec(a, maxPlaces);
   if (t !== null) {
     const [i, f] = t.split(".");
     const g = i!.length >= 4 ? groupIndian(i!).replace(/,/g, "{,}") : i!;
@@ -115,4 +115,31 @@ export function durationWords(years: Fr, lang: Lang, as: Unit = "y"): string {
   }
   if (dec(months, 3) !== null) return unitWord(lang, "m", months);
   return `${plain(years, false) ?? tex(years)} ${L(lang, "years", "वर्ष", "ਸਾਲ")}`;
+}
+
+/* ------------------------------------------------------------------ exact roots */
+function iroot(n: bigint, k: number): bigint | null {
+  if (n < 0n) return null;
+  if (n < 2n) return n;
+  let lo = 0n, hi = 1n;
+  while (hi ** BigInt(k) <= n) hi *= 2n;
+  while (lo < hi) {
+    const mid = (lo + hi + 1n) / 2n;
+    if (mid ** BigInt(k) <= n) lo = mid; else hi = mid - 1n;
+  }
+  return lo ** BigInt(k) === n ? lo : null;
+}
+/** The exact k-th root of a non-negative fraction, or null when it is not rational. */
+export function rootFr(a: Fr, k: number): Fr | null {
+  const n = iroot(a.n, k), d = iroot(a.d, k);
+  return n === null || d === null ? null : fr(n, d);
+}
+/** Round to a number of decimal places (half up). */
+export function roundTo(a: Fr, places: number): Fr {
+  const scale = 10n ** BigInt(places);
+  const scaled = a.n * scale;
+  let q = scaled / a.d;
+  const rem = scaled - q * a.d;
+  if (rem * 2n >= a.d) q += 1n;
+  return fr(q, scale);
 }

@@ -10,6 +10,9 @@ const LANGS = ["en", "hi", "pa"] as const;
 /** Known source defects that make a native explanation impossible for some seeds; the old steps stay. */
 const KNOWN_FALLBACKS: Readonly<Record<string, string>> = {
   "INT-QL-034": "hi/pa stems print ₹2,533 for an interest of ₹2,533 1/3, so the question cannot be solved exactly",
+  "INT-QL-079": "some hi/pa stems say 'at the same rate' but never state the rate",
+  "INT-QL-080": "some hi/pa stems never state the rate",
+  "INT-QL-083": "some hi/pa stems never state the rate",
 };
 
 /** Prose with the maths removed, to look for stray English in Hindi and Punjabi. */
@@ -61,7 +64,7 @@ test("a stem the mode cannot read keeps the old steps", () => {
 
 test("native steps are adopted for almost every sampled question and read clean in en, hi and pa", async () => {
   const ids = Object.keys(NATIVE_MODES).sort();
-  assert.ok(ids.length >= 52, `expected at least 52 native modes, got ${ids.length}`);
+  assert.ok(ids.length >= 82, `expected at least 82 native modes, got ${ids.length}`);
   let total = 0;
   const missed: string[] = [];
   for (const qlId of ids) {
