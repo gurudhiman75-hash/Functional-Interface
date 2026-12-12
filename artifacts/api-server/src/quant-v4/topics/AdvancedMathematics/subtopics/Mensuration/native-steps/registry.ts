@@ -7,3 +7,8 @@ import { CP005_MODES } from "./modes-cp005";
 import { CP006_MODES } from "./modes-cp006";
 
 export const NATIVE_MODES: Readonly<Record<string, ModeFn>> = Object.freeze({ ...CP001_MODES, ...CP002_MODES, ...CP003_MODES, ...CP004_MODES, ...CP005_MODES, ...CP006_MODES });
+
+import type { StemFn } from "./stem-core";
+import { CP001_STEMS } from "./stems-cp001";
+
+export const NATIVE_STEMS: Readonly<Record<string, StemFn>> = Object.freeze({ ...CP001_STEMS });

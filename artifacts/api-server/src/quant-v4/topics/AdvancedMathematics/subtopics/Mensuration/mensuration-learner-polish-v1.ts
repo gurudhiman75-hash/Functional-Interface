@@ -18,15 +18,19 @@ export function polishMensurationQuestionV1(
     question.language === "en"
       ? question
       : baseQuestion({ patternId: question.patternId, seed: question.seed, examProfile, language: "en" });
-  const steps = buildNativeSteps({
+  const built = buildNativeSteps({
     solveMode: question.solveMode,
     language: question.language,
     stemEn: english.stem,
     answerEn: english.answer,
     answerShown: question.answer,
   });
-  if (!steps) return question;
-  return { ...question, explanation: { ...question.explanation, steps } };
+  if (!built) return question;
+  return {
+    ...question,
+    stem: built.stem ?? question.stem,
+    explanation: { ...question.explanation, steps: built.steps },
+  };
 }
 
 export function generateMensurationLocalizedQuestionV1(
