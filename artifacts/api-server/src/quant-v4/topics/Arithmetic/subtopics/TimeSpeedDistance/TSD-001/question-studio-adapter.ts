@@ -462,6 +462,7 @@ export function generateTsd001QuestionStudioBatch(request: Tsd001QuestionStudioR
     const allVariants = rowsFor(candidate.cpId, language, candidate.qlId);
     const expectedVariants = candidate.cpId === "TSD-CP-001" || candidate.cpId === "TSD-CP-002"
       ? rowsFor(candidate.cpId, "en", candidate.qlId).length
+      : candidate.qlId === "TSD-QL-143" ? 16
       : candidate.cpId === "TSD-CP-003" ? (allVariants.length === 6 ? 6 : 3) : 6;
     if (allVariants.length !== expectedVariants) {
       throw new Error(`${candidate.qlId}/${language}: expected ${expectedVariants} frozen review variants, found ${allVariants.length}.`);

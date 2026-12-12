@@ -27,7 +27,7 @@ async function run() {
   console.info(JSON.stringify(snapshot("startup")));
   // Import the specific chapter authority only after the worker starts.
   // Keep the large registry / other subject authorities out of this process.
-  const [{ generateProfiledQuantBatch }, { generateTrg002V4QuestionStudioBatch }] = await Promise.all([
+  const [{ generateProfiledQuantBatch }, { generateTrg002V4QuestionStudioBatch, TRG_002_V4_QUESTION_STUDIO_CP_IDS }] = await Promise.all([
     import("./quant-exam-profile"),
     import("../quant-v4/topics/AdvancedMathematics/subtopics/Trigonometry/TRG-002/question-studio-v4-runtime"),
   ]);
@@ -36,6 +36,7 @@ async function run() {
     request: input.request,
     count: input.count,
     selectedCpIds: input.selectedCpIds,
+    availableCpIds: TRG_002_V4_QUESTION_STUDIO_CP_IDS,
     examProfileId: input.examProfileId,
     difficultyPreset: input.difficultyPreset,
     difficultyDistribution: input.difficultyDistribution,

@@ -281,6 +281,9 @@ function shouldDeferQuantCompatibilityRun(body: Record<string, unknown>): boolea
   const subtopic = normalizeCompatibilitySelector(body.subtopic);
   const cpId = asString(body.canonicalProblemId) || asString(body.cpId);
   const bankingSap = isBankingSapCompatibilityRequest(body);
+  // Use the complete registered CP inventory for automatic mixes only.
+  if (["num 002", "sap", "sap review"].includes(packageId) && !cpId && !patternId
+      && !body.questionLanguageId && !(Array.isArray(body.cpIds) && body.cpIds.length)) return false;
 
   if (LEGACY_GENERIC_QUANT_PACKAGES.has(packageId) && !(packageId === "sap" && bankingSap)) return true;
   if (LEGACY_NUMBER_SYSTEM_CPS.has(cpId)) return true;
@@ -613,6 +616,9 @@ router.post(
           request: generationRequest,
           count,
           selectedCpIds,
+          availableCpIds: runtimeMode === "DYNAMIC_CANDIDATE"
+            ? selectedPackage?.dynamicCandidateCpIds ?? selectedPackage?.cpIds
+            : selectedPackage?.cpIds,
           examProfileId: req.body?.examProfileId,
           difficultyPreset: req.body?.difficultyPreset,
           difficultyDistribution: req.body?.difficultyDistribution,
@@ -745,6 +751,7 @@ router.post(
               difficultyCounts: quantPlan.difficultyCounts,
               legacyExamProfile: quantPlan.legacyExamProfile,
               cpCounts: quantPlan.cpCounts,
+              chapterMixOmissions: quantPlan.chapterMixOmissions,
               ...quantPlan.trace,
             }
           : {}),
@@ -849,6 +856,7 @@ router.post(
               difficultyDistribution: quantPlan.difficultyDistribution,
               difficultyCounts: quantPlan.difficultyCounts,
               cpCounts: quantPlan.cpCounts,
+              chapterMixOmissions: quantPlan.chapterMixOmissions,
               examProfile: quantPlan.trace,
             }
           : {}),

@@ -44,6 +44,11 @@ import {
   isCod001QuestionStudioRequest,
 } from "../../reasoning-v1/topics/Coding-Decoding/COD-001/question-studio-integration";
 import {
+  COD_002_QUESTION_STUDIO_PACKAGE,
+  generateCod002QuestionStudioBatch,
+  isCod002QuestionStudioRequest,
+} from "../../reasoning-v1/topics/Coding-Decoding/COD-002/question-studio-integration";
+import {
   INE_001_QUESTION_STUDIO_PACKAGE,
   generateIne001QuestionStudioBatch,
   isIne001QuestionStudioRequest,
@@ -124,6 +129,10 @@ import {
   generateCae001QuestionStudioBatch,
   isCae001QuestionStudioRequest,
 } from "../../reasoning-v1/topics/Cause-and-Effect/CAE-001/question-studio-integration";
+import { WFM_002_QUESTION_STUDIO_PACKAGE, generateWfm002QuestionStudioBatch, isWfm002QuestionStudioRequest } from "../../reasoning-v1/topics/Word-Formation/WFM-002/question-studio-integration";
+import { SEA_004_QUESTION_STUDIO_PACKAGE, generateSea004QuestionStudioBatch, isSea004QuestionStudioRequest } from "../../reasoning-v1/topics/SeatingArrangement/SEA-004/question-studio-integration";
+import { localizeSea002Batch } from "../../reasoning-v1/topics/SeatingArrangement/SEA-002/learner-names-v1";
+import { polishBlrBatch, polishBlrQuestion } from "../../reasoning-v1/topics/Blood-Relations/BLR-001/learner-explanation-polish-v1";
 import {
   BLR001_STANDARD_QUESTION_STUDIO_PACKAGE_V1,
   generateBlr001ChapterQuestionStudioBatch,
@@ -144,6 +153,7 @@ import {
   isCal001QuestionStudioRequest,
 } from "../../reasoning-v1/topics/Calendar/CAL-001/question-studio-integration";
 
+import { polishWfmBatch } from "../../reasoning-v1/topics/Word-Formation/WFM-001/learner-explanation-v1.ts";
 import {
   WFM001_STANDARD_REVIEW_ONLY_PACKAGE_V1,
   generateWfm001QuestionStudioBatch,
@@ -558,15 +568,18 @@ export const reasoningV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
       DIR001_STANDARD_REVIEW_ONLY_PACKAGE_V1,
       CLK_001_QUESTION_STUDIO_PACKAGE,
       COD_001_STANDARD_QUESTION_STUDIO_PACKAGE,
+      COD_002_QUESTION_STUDIO_PACKAGE,
       INE_001_QUESTION_STUDIO_PACKAGE,
       ASM_001_QUESTION_STUDIO_PACKAGE,
       FLR_001_QUESTION_STUDIO_PACKAGE,
       SEA_002_QUESTION_STUDIO_PACKAGE,
       SEA_003_QUESTION_STUDIO_PACKAGE,
+      SEA_004_QUESTION_STUDIO_PACKAGE,
       DM001_STANDARD_REVIEW_ONLY_PACKAGE_V1,
       RNK001_STANDARD_REVIEW_ONLY_PACKAGE_V1,
       MIS_001_QUESTION_STUDIO_PACKAGE,
       WFM001_STANDARD_REVIEW_ONLY_PACKAGE_V1,
+      WFM_002_QUESTION_STUDIO_PACKAGE,
       COA_CP012_APPROVED_QUESTION_STUDIO_PACKAGE,
       ARG_001_STANDARD_QUESTION_STUDIO_PACKAGE,
       SIF_001_QUESTION_STUDIO_PACKAGE,
@@ -589,7 +602,7 @@ export const reasoningV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
     if (request.packageId && nativeBlrSourceIds.has(request.packageId)) {
       const source = generateBlr001StandardQuestionStudioBatch(request);
       return {
-        questions: source.questions.map((question) => ({ ...question })),
+        questions: source.questions.map((question) => polishBlrQuestion({ ...question })),
         generationContext: { ...source.generationContext, engineId: "reasoning-v1" },
       };
     }
@@ -619,7 +632,7 @@ export const reasoningV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
     }
     if (isBlr001ChapterQuestionStudioRequest(request)) {
       const source = await generateBlr001ChapterQuestionStudioBatch(request);
-      return applyReasoningControlledNovelMixV1(request, source);
+      return polishBlrBatch(await applyReasoningControlledNovelMixV1(request, source));
     }
     if (isCae001QuestionStudioRequest(request)) {
       const source = await generateCae001QuestionStudioBatch(request);
@@ -637,6 +650,12 @@ export const reasoningV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
       const source = await generateClk001QuestionStudioBatch(request);
       return applyReasoningControlledNovelMixV1(request, source);
     }
+    if (isSea004QuestionStudioRequest(request)) {
+      return generateSea004QuestionStudioBatch(request);
+    }
+    if (isCod002QuestionStudioRequest(request)) {
+      return generateCod002QuestionStudioBatch(request);
+    }
     if (isCod001QuestionStudioRequest(request)) {
       return generateCod001QuestionStudioBatch(request);
     }
@@ -650,7 +669,7 @@ export const reasoningV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
       return generateFlr001QuestionStudioBatch(request);
     }
     if (isSea002QuestionStudioRequest(request)) {
-      return generateSea002QuestionStudioBatch(request);
+      return localizeSea002Batch(await generateSea002QuestionStudioBatch(request));
     }
     if (isSea003QuestionStudioRequest(request)) {
       return generateSea003QuestionStudioBatch(request);
@@ -662,8 +681,11 @@ export const reasoningV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
       const source = await generateRnk001QuestionStudioBatch(request);
       return applyReasoningControlledNovelMixV1(request, source);
     }
+    if (isWfm002QuestionStudioRequest(request)) {
+      return generateWfm002QuestionStudioBatch(request);
+    }
     if (isWfm001QuestionStudioRequest(request)) {
-      return generateWfm001QuestionStudioBatch(request);
+      return polishWfmBatch(generateWfm001QuestionStudioBatch(request) as any) as any;
     }
     if (isMis001QuestionStudioRequest(request)) {
       return generateMis001QuestionStudioBatch(request);

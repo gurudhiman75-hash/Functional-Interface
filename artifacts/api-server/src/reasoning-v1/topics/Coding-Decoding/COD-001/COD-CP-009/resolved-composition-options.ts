@@ -82,7 +82,7 @@ export function buildResolvedCompositionOptions(
       ? "DISPLAYED_ROW_COPIED" as const
       : "ONE_COMPONENT_REPLACED" as const,
   }));
-  const correctIndex = (seed - 1) % 4;
+  const correctIndex = (((seed - 1) % 4) + 4) % 4;
   const options = [...distractors];
   options.splice(correctIndex, 0, correct);
   if (new Set(options.map((option) => option.canonicalValue)).size !== 4) {

@@ -103,6 +103,9 @@ assert.doesNotMatch(engineRoute, /router\.use\(authenticate\)/);
 assert.match(quantProfile, /buildQuantExamProfilePlan/);
 assert.match(quantProfile, /generateProfiledQuantBatch/);
 assert.match(quantProfile, /cpCounts/);
+assert.match(quantProfile, /prepareQuantChapterMix/);
+assert.match(engineRoute, /chapterMixOmissions: quantPlan\.chapterMixOmissions/);
+assert.match(engineRoute, /result\.engineId !== selectedEngineId/);
 const legacyQuantPackagesStart = engineRoute.indexOf("const LEGACY_GENERIC_QUANT_PACKAGES");
 const legacyQuantPackagesEnd = engineRoute.indexOf("]);", legacyQuantPackagesStart);
 assert.ok(legacyQuantPackagesStart >= 0 && legacyQuantPackagesEnd > legacyQuantPackagesStart);
@@ -132,8 +135,8 @@ assert.doesNotMatch(engineRoute, /"trg 002"/);
 
 // New-engine runs persist engine provenance in all important records.
 assert.match(engineRoute, /engineId:\s*result\.engineId/);
-assert.match(engineRoute, /generationSystem:\s*result\.engineId/);
-assert.match(engineRoute, /\$\{result\.engineId\}/);
+assert.match(engineRoute, /generationSystem:\s*selectedEngineId/);
+assert.match(engineRoute, /\$\{selectedEngineId\}/);
 assert.match(engineRoute, /generationContext/);
 assert.match(engineRoute, /const packageLifecycle = selectedPackage/);
 assert.match(engineRoute, /\.\.\.packageLifecycle/);
@@ -154,7 +157,7 @@ assert.doesNotMatch(examProfileRoute, /generateQuantV4Questions/);
 // directly mount either the mixed router or the engine facade.
 assert.match(
   questionStudioRegistry,
-  /adminQuestionStudioMixedDifficultyRouter from "\.\/admin-question-studio-mixed-difficulty"/,
+  /adminQuestionStudioMixedDifficultyRouter = lazyRouter\(\(\) => import\("\.\/admin-question-studio-mixed-difficulty"/,
 );
 const mixedRegistryUse = questionStudioRegistry.indexOf(
   "router.use(adminQuestionStudioMixedDifficultyRouter)",
@@ -168,7 +171,7 @@ assert.equal(mixedRegistryUse < catchAllRegistryUse, true);
 
 assert.match(
   routeIndex,
-  /adminQuestionStudioRegistryRouter from "\.\/admin-question-studio-registry"/,
+  /adminQuestionStudioRegistryRouter = lazyRouter\(\(\) => import\("\.\/admin-question-studio-registry"/,
 );
 assert.match(
   routeIndex,

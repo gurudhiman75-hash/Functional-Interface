@@ -189,8 +189,11 @@ function requestedQlIds(request: Trg001QuestionStudioRequest) {
 
 export function listTrg001CpSupportedDifficulties(cpId: string) {
   const qlIds = TRG_001_AUTHORITY_ALIGNED_IDS.filter(qlId => cpForQlId(qlId) === cpId);
-  const bands = new Set(qlIds.map(qlId =>
-    generatePostFreezeRemediatedTrg001Question(qlId, "difficulty-eligibility").difficulty));
+  const bands = new Set(qlIds.map(qlId => {
+    const probe = generatePostFreezeRemediatedTrg001Question(qlId, "difficulty-eligibility");
+    if (!("difficulty" in probe)) throw new Error("Missing TRG-001 source difficulty for " + qlId);
+    return probe.difficulty;
+  }));
   return (["Easy", "Medium", "Hard"] as const).filter(difficulty => bands.has(difficulty));
 }
 

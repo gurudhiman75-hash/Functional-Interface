@@ -78,6 +78,10 @@ router.get("/capabilities", requireAdminPermission("content.generation.read"), a
 });
 
 router.post("/runs", requireAdminPermission("content.generation.run"), async (req, res, next) => {
+  // Registered Chapter Mix requests use the shared Quant coverage planner.
+  if (/^SRI-00[12]$/.test(req.body?.packageId) && !req.body?.canonicalProblemId
+      && !req.body?.cpId && !req.body?.questionLanguageId && !req.body?.patternId
+      && !req.body?.cpIds?.length) return next();
   if (!isSriQuestionStudioRequestV1(req.body ?? {})) {
     next();
     return;

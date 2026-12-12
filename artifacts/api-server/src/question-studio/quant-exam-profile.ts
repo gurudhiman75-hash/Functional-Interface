@@ -1,3 +1,4 @@
+import { prepareQuantChapterMix } from "./quant-chapter-mix";
 import { randomUUID } from "node:crypto";
 
 import type { QuestionStudioGenerationRequest } from "./engine-types";
@@ -51,6 +52,7 @@ export type QuantGenerationAssignment = {
 export type QuantExamProfilePlan = {
   profile: QuantExamProfile;
   trace: QuantExamProfileTrace;
+  chapterMixOmissions?: { cpId: string; reason: string }[];
   mixed: boolean;
   requestedDifficulty: QuantProfileDifficulty | "Mixed";
   difficultyPreset: string;
@@ -367,6 +369,7 @@ export function buildQuantExamProfilePlan(input: {
   count: number;
   seed?: string;
   selectedCpIds?: readonly string[];
+  chapterMixCpIds?: readonly string[];
   supportedDifficultiesByCp?: Readonly<Record<string, readonly QuantProfileDifficulty[]>>;
 }): QuantExamProfilePlan {
   const profile = resolveQuantExamProfile(input.examProfileId ?? input.exam);
@@ -387,7 +390,13 @@ export function buildQuantExamProfilePlan(input: {
       };
   const seed = text(input.seed)
     || `${profile.id}:${Date.now()}:${randomUUID()}`;
-  const selectedCpIds = [...new Set((input.selectedCpIds ?? []).map((value) => text(value)).filter(Boolean))];
+  const explicitCpIds = [...new Set((input.selectedCpIds ?? []).map(text).filter(Boolean))];
+  const mixCpIds = [...new Set((input.chapterMixCpIds ?? []).map(text).filter(Boolean))];
+  // Pin automatic slots before ranking. For small batches choose a seeded subset,
+  // instead of overflowing the request or always favoring the earliest CP IDs.
+  const selectedCpIds = explicitCpIds.length > 0
+    ? explicitCpIds
+    : shuffleQuantProfileItems(mixCpIds, `${seed}:chapter-mix`).slice(0, input.count);
 
   if (selectedCpIds.length > input.count) {
     throw Object.assign(
@@ -473,6 +482,7 @@ export async function generateProfiledQuantBatch(input: {
   request: QuestionStudioGenerationRequest;
   count: number;
   selectedCpIds: readonly string[];
+  availableCpIds?: readonly string[];
   examProfileId?: unknown;
   difficultyPreset?: unknown;
   difficultyDistribution?: unknown;
@@ -498,6 +508,11 @@ export async function generateProfiledQuantBatch(input: {
     );
     sourceBands = Object.fromEntries(input.selectedCpIds.map(cpId => [cpId, listTrg001CpSupportedDifficulties(cpId)]));
   }
+  const packageId = input.request.packageId;
+  const mixIds = [...new Set(input.availableCpIds ?? [])];
+  const automaticMix = mixIds.length > 1 && !input.selectedCpIds.length
+    && !input.request.canonicalProblemId && !input.request.questionLanguageId
+    && (!input.request.patternId || input.request.patternId === packageId);
   const plan = buildQuantExamProfilePlan({
     exam: input.request.exam,
     examProfileId: input.examProfileId,
@@ -517,9 +532,8 @@ export async function generateProfiledQuantBatch(input: {
     context: Record<string, unknown>;
   }> = [];
 
-  for (const assignment of plan.assignments) {
-    const candidateCount = Math.min(100, assignment.count * 2);
-    const result = await input.generateCandidateBatch({
+  const generate = (assignment: QuantGenerationAssignment, candidateCount: number) =>
+    input.generateCandidateBatch({
       ...input.request,
       engineId: "quant-v4",
       examProfile: input.forwardLegacyExamProfile ? plan.legacyExamProfile : undefined,
@@ -529,8 +543,15 @@ export async function generateProfiledQuantBatch(input: {
           : assignment.difficulty,
       seed: assignment.seed,
       count: candidateCount,
-      canonicalProblemId: assignment.cpId,
+      canonicalProblemId: assignment.cpId ?? input.request.canonicalProblemId,
     });
+
+  const prepared = automaticMix ? await prepareQuantChapterMix(
+    plan, shuffleQuantProfileItems(mixIds, plan.seed + ":chapter-mix"), generate, sourceBands,
+  ) : undefined;
+  for (const assignment of plan.assignments) {
+    const result = prepared ? prepared.get(assignment)
+      : await generate(assignment, Math.min(50, assignment.count * 2));
 
     const resultRecord = asRecord(result);
     const resultContext = asRecord(resultRecord.generationContext);
