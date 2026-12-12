@@ -22,7 +22,7 @@ import {
   type MensurationQuestionStudioDifficulty,
   type MensurationQuestionStudioExamProfile,
   type MensurationStudioLanguage,
-} from "./localization/mensuration-localization-runtime-v1";
+} from "./mensuration-learner-polish-v1";
 
 export const MENSURATION_QUESTION_STUDIO_DELIVERY_V3_AUTHORITY =
   "MENSURATION-QUESTION-STUDIO-DELIVERY-V3-CENTRAL-PROFILE-MIXED-LIFECYCLE" as const;

@@ -1,0 +1,19 @@
+import type { ModeFn } from "./native-steps-core";
+import { CP001_MODES } from "./modes-cp001";
+import { CP002_MODES } from "./modes-cp002";
+import { CP003_MODES } from "./modes-cp003";
+import { CP004_MODES } from "./modes-cp004";
+import { CP005_MODES } from "./modes-cp005";
+import { CP006_MODES } from "./modes-cp006";
+
+export const NATIVE_MODES: Readonly<Record<string, ModeFn>> = Object.freeze({ ...CP001_MODES, ...CP002_MODES, ...CP003_MODES, ...CP004_MODES, ...CP005_MODES, ...CP006_MODES });
+
+import type { StemFn } from "./stem-core";
+import { CP001_STEMS } from "./stems-cp001";
+import { CP002_STEMS } from "./stems-cp002";
+import { CP003_STEMS } from "./stems-cp003";
+import { CP004_STEMS } from "./stems-cp004";
+import { CP005_STEMS } from "./stems-cp005";
+import { CP006_STEMS } from "./stems-cp006";
+
+export const NATIVE_STEMS: Readonly<Record<string, StemFn>> = Object.freeze({ ...CP001_STEMS, ...CP002_STEMS, ...CP003_STEMS, ...CP004_STEMS, ...CP005_STEMS, ...CP006_STEMS });

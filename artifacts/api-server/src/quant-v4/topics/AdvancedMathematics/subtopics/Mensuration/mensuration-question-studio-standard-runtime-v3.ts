@@ -6,7 +6,7 @@ import {
   type MensurationQuestionStudioDifficulty,
   type MensurationQuestionStudioExamProfile,
   type MensurationStudioLanguage,
-} from "./localization/mensuration-localization-runtime-v1";
+} from "./mensuration-learner-polish-v1";
 
 export const MENSURATION_STANDARD_QUESTION_STUDIO_PACKAGE_ID = "MENSURATION" as const;
 

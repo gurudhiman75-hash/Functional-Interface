@@ -1,0 +1,126 @@
+// Native, self-checked step explanations for Mensuration (en/hi/pa).
+// Each solve mode computes its working from the numbers in the English stem and
+// is accepted only when the computed value equals the frozen answer.
+export type Lang = "en" | "hi" | "pa";
+export type L3 = Readonly<{ en: string; hi: string; pa: string }>;
+
+export interface Units {
+  len: string; // "m" | "cm" | ...
+  rupee: boolean;
+}
+
+export interface Spec {
+  given: string[]; // tex pieces, language-neutral
+  asked: L3;
+  why: L3;
+  tip?: L3;
+  lines: string[]; // tex, language-neutral
+  value: number; // numeric value that must equal the frozen answer
+}
+
+export type ModeFn = (n: number[], u: Units, stem: string) => Spec | null;
+
+export const LABELS = {
+  en: { given: "Given", asked: "To find", method: "Method", tip: "Exam tip", answer: "Answer" },
+  hi: { given: "दिया है", asked: "ज्ञात करना है", method: "तरीका", tip: "परीक्षा टिप", answer: "उत्तर" },
+  pa: { given: "ਦਿੱਤਾ ਹੈ", asked: "ਪਤਾ ਕਰਨਾ ਹੈ", method: "ਤਰੀਕਾ", tip: "ਪ੍ਰੀਖਿਆ ਟਿਪ", answer: "ਉੱਤਰ" },
+} as const;
+
+export function f(x: number): string {
+  const r = Math.round(x * 100) / 100;
+  return Number.isInteger(r) ? String(r) : String(r);
+}
+
+export function sq(x: number): number {
+  return x * x;
+}
+
+export function isInt(x: number): boolean {
+  return Math.abs(x - Math.round(x)) < 1e-9;
+}
+
+export function numbersIn(stem: string): number[] {
+  return [...stem.matchAll(/\d+(?:\.\d+)?/g)].map((m) => Number(m[0]));
+}
+
+export function unitsFromStem(stem: string, answer: string): Units {
+  const rupee = /₹/.test(answer) || /₹/.test(stem);
+  const m = /\d\s*(km|cm|mm|m)\b/.exec(stem) ?? /(km|cm|mm|m)²?\b/.exec(answer);
+  return { len: m?.[1] ?? "m", rupee };
+}
+
+// value of a displayed answer: handles plain numbers, ₹, %, and k√n forms.
+export function answerValue(answer: string): number | null {
+  const t = answer
+    .replace(/\\,|\\text\{[^}]*\}|\^\{?\d\}?|\$|\\mathrm\{[^}]*\}/g, " ")
+    .replace(/[₹,]/g, "");
+  const root = /(\d+(?:\.\d+)?)?\s*(?:\\sqrt\{(\d+)\}|√\s*(\d+))/.exec(t);
+  if (root) {
+    const c = root[1] === undefined ? 1 : Number(root[1]);
+    return c * Math.sqrt(Number(root[2] ?? root[3]));
+  }
+  const num = /-?\d+(?:\.\d+)?/.exec(t);
+  return num ? Number(num[0]) : null;
+}
+
+export function g(sym: string, val: number | string, unit = ""): string {
+  return unit ? `${sym} = ${typeof val === "number" ? f(val) : val}\\,\\text{${unit}}` : `${sym} = ${typeof val === "number" ? f(val) : val}`;
+}
+
+export function unitTex(u: string): string {
+  return u.includes("²") ? u.replace("²", "^{2}") : u;
+}
+
+// Words that appear inside formulas; written as §key§ in specs.
+export const WORDS: Record<string, L3> = {
+  part: { en: "1 part", hi: "1 भाग", pa: "1 ਹਿੱਸਾ" },
+  sides: { en: "sides", hi: "भुजाएँ", pa: "ਭੁਜਾਵਾਂ" },
+  largest: { en: "largest side", hi: "सबसे बड़ी भुजा", pa: "ਸਭ ਤੋਂ ਵੱਡੀ ਭੁਜਾ" },
+  smallest: { en: "smallest side", hi: "सबसे छोटी भुजा", pa: "ਸਭ ਤੋਂ ਛੋਟੀ ਭੁਜਾ" },
+  cost: { en: "Cost", hi: "खर्च", pa: "ਖਰਚ" },
+  rate: { en: "rate", hi: "दर", pa: "ਦਰ" },
+  perm2: { en: "per m", hi: "प्रति m", pa: "ਪ੍ਰਤੀ m" },
+  equal: { en: "equal side", hi: "बराबर भुजा", pa: "ਬਰਾਬਰ ਭੁਜਾ" },
+  tile: { en: "tile", hi: "टाइल", pa: "ਟਾਈਲ" },
+  mat: { en: "mat", hi: "चटाई", pa: "ਮੈਟ" },
+  door: { en: "door", hi: "दरवाज़ा", pa: "ਦਰਵਾਜ਼ਾ" },
+  wire: { en: "wire", hi: "तार", pa: "ਤਾਰ" },
+  length: { en: "fencing", hi: "बाड़", pa: "ਵਾੜ" },
+  road: { en: "roads", hi: "सड़कें", pa: "ਸੜਕਾਂ" },
+  left: { en: "left", hi: "बचा", pa: "ਬਚਿਆ" },
+  rect: { en: "rectangle", hi: "आयत", pa: "ਆਇਤ" },
+  semi: { en: "semicircle", hi: "अर्धवृत्त", pa: "ਅਰਧ-ਚੱਕਰ" },
+  circle: { en: "circle", hi: "वृत्त", pa: "ਚੱਕਰ" },
+  tri: { en: "triangle", hi: "त्रिभुज", pa: "ਤਿਕੋਣ" },
+  cut: { en: "cut-out", hi: "कटा भाग", pa: "ਕੱਟਿਆ ਹਿੱਸਾ" },
+  overlap: { en: "overlap", hi: "साझा भाग", pa: "ਸਾਂਝਾ ਹਿੱਸਾ" },
+  shared: { en: "shared edge", hi: "साझा किनारा", pa: "ਸਾਂਝਾ ਕਿਨਾਰਾ" },
+  rise: { en: "increase", hi: "वृद्धि", pa: "ਵਾਧਾ" },
+  fall: { en: "decrease", hi: "कमी", pa: "ਕਮੀ" },
+  sqarea: { en: "square", hi: "वर्ग", pa: "ਵਰਗ" },
+  dist: { en: "distance", hi: "दूरी", pa: "ਦੂਰੀ" },
+  hyp: { en: "hypotenuse", hi: "कर्ण", pa: "ਕਰਨ" },
+};
+
+function words(text: string, lang: Lang): string {
+  return text.replace(/§(\w+)§/g, (_m, k: string) => WORDS[k]?.[lang] ?? k);
+}
+
+export function renderSteps(spec: Spec, lang: Lang, answerText: string): string[] {
+  const L = LABELS[lang];
+  spec = { ...spec, given: spec.given.map((x) => words(x, lang)), lines: spec.lines.map((x) => words(x, lang)) };
+  const wrap = (tex: string) => (lang === "en" ? `$$${tex}$$` : `$${tex}$`);
+  const steps = [
+    `${L.given}: ${spec.given.map((x) => `\\(${x}\\)`).join(", ")}`,
+    `${L.asked}: ${spec.asked[lang]}`,
+    `${L.method}: ${spec.why[lang]}`,
+    ...spec.lines.map(wrap),
+  ];
+  if (spec.tip) steps.push(`${L.tip}: ${spec.tip[lang]}`);
+  steps.push(`${L.answer}: ${answerText}`);
+  return steps;
+}
+
+export const T = (en: string, hi: string, pa: string): L3 => ({ en, hi, pa });
+export const ar = (u: string) => `\\text{${u}}^{2}`;
+export const ln = (u: string) => `\\text{${u}}`;
