@@ -129,6 +129,7 @@ import {
   generateCae001QuestionStudioBatch,
   isCae001QuestionStudioRequest,
 } from "../../reasoning-v1/topics/Cause-and-Effect/CAE-001/question-studio-integration";
+import { SEA_004_QUESTION_STUDIO_PACKAGE, generateSea004QuestionStudioBatch, isSea004QuestionStudioRequest } from "../../reasoning-v1/topics/SeatingArrangement/SEA-004/question-studio-integration";
 import { localizeSea002Batch } from "../../reasoning-v1/topics/SeatingArrangement/SEA-002/learner-names-v1";
 import { polishBlrBatch, polishBlrQuestion } from "../../reasoning-v1/topics/Blood-Relations/BLR-001/learner-explanation-polish-v1";
 import {
@@ -571,6 +572,7 @@ export const reasoningV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
       FLR_001_QUESTION_STUDIO_PACKAGE,
       SEA_002_QUESTION_STUDIO_PACKAGE,
       SEA_003_QUESTION_STUDIO_PACKAGE,
+      SEA_004_QUESTION_STUDIO_PACKAGE,
       DM001_STANDARD_REVIEW_ONLY_PACKAGE_V1,
       RNK001_STANDARD_REVIEW_ONLY_PACKAGE_V1,
       MIS_001_QUESTION_STUDIO_PACKAGE,
@@ -644,6 +646,9 @@ export const reasoningV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
     if (isClk001QuestionStudioRequest(request)) {
       const source = await generateClk001QuestionStudioBatch(request);
       return applyReasoningControlledNovelMixV1(request, source);
+    }
+    if (isSea004QuestionStudioRequest(request)) {
+      return generateSea004QuestionStudioBatch(request);
     }
     if (isCod002QuestionStudioRequest(request)) {
       return generateCod002QuestionStudioBatch(request);
