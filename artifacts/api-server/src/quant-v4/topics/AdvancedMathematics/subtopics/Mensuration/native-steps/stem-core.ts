@@ -72,3 +72,4 @@ export const hiObl = (o: Obj) => (o.g === "m" && /ा$/.test(o.hi) ? o.hi.replac
 export const paObl = (o: Obj) => (o.g === "m" && /ਾ$/.test(o.pa) ? o.pa.replace(/ਾ$/, "ੇ") : o.pa);
 export const hiOf = (o: Obj) => (o.g === "f" ? "की" : "का");
 export const paWale = (o: Obj) => (o.g === "f" ? "ਵਾਲੀ" : "ਵਾਲੇ");
+export const hiKe = (o: Obj) => (o.g === "f" ? "की" : "के");

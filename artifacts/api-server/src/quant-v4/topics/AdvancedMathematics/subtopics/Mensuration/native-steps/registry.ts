@@ -10,5 +10,7 @@ export const NATIVE_MODES: Readonly<Record<string, ModeFn>> = Object.freeze({ ..
 
 import type { StemFn } from "./stem-core";
 import { CP001_STEMS } from "./stems-cp001";
+import { CP002_STEMS } from "./stems-cp002";
+import { CP003_STEMS } from "./stems-cp003";
 
-export const NATIVE_STEMS: Readonly<Record<string, StemFn>> = Object.freeze({ ...CP001_STEMS });
+export const NATIVE_STEMS: Readonly<Record<string, StemFn>> = Object.freeze({ ...CP001_STEMS, ...CP002_STEMS, ...CP003_STEMS });
