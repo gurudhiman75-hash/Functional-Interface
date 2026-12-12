@@ -7,6 +7,8 @@ export function normalizeStem(stem: string): string {
     .replace(/\\text\{\s*([^}]*)\}\^\{(\d)\}/g, (_m, u: string, p: string) => ` ${u}${SUP[p] ?? `^${p}`}`)
     .replace(/\\text\{\s*([^}]*)\}/g, " $1")
     .replace(/\^\{(\d)\}|\^(\d)/g, (_m, a: string | undefined, b: string | undefined) => SUP[a ?? b ?? ""] ?? "")
+    .replace(/\\pi/g, "π")
+    .replace(/_\{?[A-Za-z0-9]+\}?/g, "")
     .replace(/\\sqrt\{(\d+)\}/g, "√$1")
     .replace(/\\frac\{(\d+)\}\{(\d+)\}/g, "$1/$2")
     .replace(/\\times/g, "×")

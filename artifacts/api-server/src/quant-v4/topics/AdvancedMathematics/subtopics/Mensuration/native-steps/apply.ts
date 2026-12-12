@@ -17,7 +17,7 @@ export function buildNativeSteps(raw: NativeInput): { steps: string[]; stem: str
   const input = { ...raw, stemEn: normalizeStem(raw.stemEn) };
   const mode = NATIVE_MODES[input.solveMode];
   if (!mode) return null;
-  const nums = numbersIn(input.stemEn.replace(/\b1 cm (?=represents|for)/g, "").replace(/(?:Use|Take)\s+π\s*=\s*22\/7\.?/gi, ""));
+  const nums = numbersIn(input.stemEn.replace(/\b1 cm (?=represents|for)/g, "").replace(/(?:\b(?:use|using|take|taking|with|when|if|and)\s+)?π\s*=\s*(?:22\/7|3\.14)\.?/gi, ""));
   const units = unitsFromStem(input.stemEn, input.answerEn);
   const spec = mode(nums, units, input.stemEn);
   if (!spec) return null;
@@ -37,11 +37,12 @@ export function buildNativeSteps(raw: NativeInput): { steps: string[]; stem: str
 export { LABELS };
 
 const PI_NOTE = {
-  hi: " π = 22/7 लीजिए।",
-  pa: " π = 22/7 ਲਓ।",
+  hi: (v: string) => ` π = ${v} लीजिए।`,
+  pa: (v: string) => ` π = ${v} ਲਓ।`,
 } as const;
 
 // The English stem tells us whether the question fixes π = 22/7.
 function withPi(text: string, stemEn: string, language: "hi" | "pa"): string {
-  return /π\s*=\s*22\/7/.test(stemEn) ? `${text}${PI_NOTE[language]}` : text;
+  const m = /π\s*=\s*(22\/7|3\.14)/.exec(stemEn);
+  return m ? `${text}${PI_NOTE[language](m[1]!)}` : text;
 }

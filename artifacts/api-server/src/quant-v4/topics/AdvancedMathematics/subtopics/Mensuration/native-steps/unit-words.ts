@@ -6,6 +6,7 @@ const WORDS: Record<string, { hi: string; pa: string }> = {
   cubes: { hi: "घन", pa: "ਘਣ" },
   times: { hi: "गुना", pa: "ਗੁਣਾ" },
   litres: { hi: "लीटर", pa: "ਲੀਟਰ" },
+  revolutions: { hi: "चक्कर", pa: "ਚੱਕਰ" },
   litre: { hi: "लीटर", pa: "ਲੀਟਰ" },
 };
 const RE = new RegExp(`\\\\text\\{(\\s*)(${Object.keys(WORDS).join("|")})\\}`, "g");

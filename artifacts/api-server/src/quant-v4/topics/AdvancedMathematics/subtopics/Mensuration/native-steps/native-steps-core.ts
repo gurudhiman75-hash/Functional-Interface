@@ -56,13 +56,15 @@ export function answerValue(answer: string): number | null {
     .replace(/[₹,]/g, "");
   const frac = /\\frac\{\s*(\d+)\s*\}\{\s*(\d+)\s*\}/.exec(t);
   if (frac) return Number(frac[1]) / Number(frac[2]);
-  const root = /(\d+(?:\.\d+)?)?\s*(?:\\sqrt\{(\d+)\}|√\s*(\d+))/.exec(t);
+  const withPi = /\\pi/.test(t);
+  const pi = withPi ? Math.PI : 1;
+  const root = /(\d+(?:\.\d+)?)?\s*(?:\\pi)?\s*(?:\\sqrt\{(\d+)\}|√\s*(\d+))/.exec(t);
   if (root) {
     const c = root[1] === undefined ? 1 : Number(root[1]);
-    return c * Math.sqrt(Number(root[2] ?? root[3]));
+    return c * pi * Math.sqrt(Number(root[2] ?? root[3]));
   }
   const num = /-?\d+(?:\.\d+)?/.exec(t);
-  return num ? Number(num[0]) : null;
+  return num ? Number(num[0]) * pi : null;
 }
 
 export function g(sym: string, val: number | string, unit = ""): string {
@@ -102,6 +104,12 @@ export const WORDS: Record<string, L3> = {
   sqarea: { en: "square", hi: "वर्ग", pa: "ਵਰਗ" },
   dist: { en: "distance", hi: "दूरी", pa: "ਦੂਰੀ" },
   hyp: { en: "hypotenuse", hi: "कर्ण", pa: "ਕਰਨ" },
+  cone: { en: "cone", hi: "शंकु", pa: "ਸ਼ੰਕੂ" },
+  cyl: { en: "cylinder", hi: "बेलन", pa: "ਬੇਲਨ" },
+  change: { en: "change", hi: "बदलाव", pa: "ਬਦਲਾਅ" },
+  floor: { en: "floor", hi: "फर्श", pa: "ਫਰਸ਼" },
+  air: { en: "air", hi: "हवा", pa: "ਹਵਾ" },
+  base: { en: "base area", hi: "आधार का क्षेत्रफल", pa: "ਅਧਾਰ ਦਾ ਖੇਤਰਫਲ" },
   litre: { en: "litres", hi: "लीटर", pa: "ਲੀਟਰ" },
   edge: { en: "edge", hi: "कोर", pa: "ਕੋਰ" },
   brick: { en: "brick", hi: "ईंट", pa: "ਇੱਟ" },
