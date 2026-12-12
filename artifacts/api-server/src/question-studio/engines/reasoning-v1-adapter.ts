@@ -129,6 +129,7 @@ import {
   generateCae001QuestionStudioBatch,
   isCae001QuestionStudioRequest,
 } from "../../reasoning-v1/topics/Cause-and-Effect/CAE-001/question-studio-integration";
+import { polishBlrBatch, polishBlrQuestion } from "../../reasoning-v1/topics/Blood-Relations/BLR-001/learner-explanation-polish-v1";
 import {
   BLR001_STANDARD_QUESTION_STUDIO_PACKAGE_V1,
   generateBlr001ChapterQuestionStudioBatch,
@@ -595,7 +596,7 @@ export const reasoningV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
     if (request.packageId && nativeBlrSourceIds.has(request.packageId)) {
       const source = generateBlr001StandardQuestionStudioBatch(request);
       return {
-        questions: source.questions.map((question) => ({ ...question })),
+        questions: source.questions.map((question) => polishBlrQuestion({ ...question })),
         generationContext: { ...source.generationContext, engineId: "reasoning-v1" },
       };
     }
@@ -625,7 +626,7 @@ export const reasoningV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
     }
     if (isBlr001ChapterQuestionStudioRequest(request)) {
       const source = await generateBlr001ChapterQuestionStudioBatch(request);
-      return applyReasoningControlledNovelMixV1(request, source);
+      return polishBlrBatch(await applyReasoningControlledNovelMixV1(request, source));
     }
     if (isCae001QuestionStudioRequest(request)) {
       const source = await generateCae001QuestionStudioBatch(request);
