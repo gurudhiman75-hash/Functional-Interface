@@ -1,3 +1,5 @@
+import { buildCp009Explanation } from "./cp009-explanation-v1";
+
 /**
  * COD-001 learner explanation v1.
  *
@@ -889,13 +891,32 @@ const OPT_FIX: Record<string, L3> = {
 };
 export function localizeCodOptionText(language: CodExplainLang, option: string): string {
   const m = OPT_FIX[option];
-  return m ? m[language] : option;
+  if (m) return m[language];
+  if (language === "en") return option;
+  const or = language === "hi" ? "या" : "ਜਾਂ";
+  const only = language === "hi" ? "केवल" : "ਸਿਰਫ਼";
+  const onlyM = /^(.+) only$/.exec(option);
+  if (onlyM) return `${only} ${onlyM[1]}`;
+  return option.replace(/ or /g, ` ${or} `);
 }
 
 /**
  * Returns the learner explanation, or null when the family is not covered or
  * the worked solution does not reproduce the frozen answer.
  */
+function fromPresentation(generated: Q, l: CodExplainLang): string | null {
+  const p = generated.explanation?.pedagogicalPresentation;
+  if (!p || !Array.isArray(p.stepByStep) || p.stepByStep.length === 0 || !p.coreRule) return null;
+  const opt = (generated.options ?? [])[generated.correctIndex];
+  const correct = String(typeof opt === "string" ? opt : opt?.value ?? "");
+  const last = t(l, {
+    en: `So the answer is ‘${correct}’.`,
+    hi: `इसलिए उत्तर ‘${correct}’ है।`,
+    pa: `ਇਸ ਲਈ ਉੱਤਰ ‘${correct}’ ਹੈ।`,
+  });
+  return [`${t(l, LBL.rule)}: ${p.coreRule}`, ...p.stepByStep, ...(Array.isArray(p.visualAlignment) ? p.visualAlignment : []), last].join("\n");
+}
+
 export function buildCodLearnerExplanation(generated: Q): string | null {
   try {
     const l = langOf(generated.locale);
@@ -907,6 +928,8 @@ export function buildCodLearnerExplanation(generated: Q): string | null {
     if (cp === "COD-CP-001") out = explainMapping(generated, l, correct);
     else if (cp === "COD-CP-002") out = explainRank(generated, l, correct);
     else if (cp === "COD-CP-007") out = explainDigits(generated, l, correct);
+    else if (cp === "COD-CP-009") out = buildCp009Explanation(generated, l);
+    else if (cp === "COD-CP-008" || cp === "COD-CP-010") out = fromPresentation(generated, l);
     else if (cp === "COD-CP-006" && id === "TRANSFORM_THEN_RANK_SEQUENCE") out = explainTransformRank(generated, l, correct);
     else if (cp === "COD-CP-003" || cp === "COD-CP-004" || cp === "COD-CP-005" || cp === "COD-CP-006")
       out = explainLetterFamily(generated, l, correct);
