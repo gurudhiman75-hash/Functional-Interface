@@ -125,6 +125,11 @@ export const WORDS: Record<string, L3> = {
   same_r: { en: "same radius r", hi: "समान त्रिज्या r", pa: "ਇੱਕੋ ਅਰਧ-ਵਿਆਸ r" },
   sph: { en: "sphere", hi: "गोला", pa: "ਗੋਲਾ" },
   hemi: { en: "hemisphere", hi: "अर्धगोला", pa: "ਅਰਧ-ਗੋਲਾ" },
+  pyr: { en: "pyramid", hi: "पिरामिड", pa: "ਪਿਰਾਮਿਡ" },
+  prism: { en: "prism", hi: "प्रिज़्म", pa: "ਪ੍ਰਿਜ਼ਮ" },
+  ends: { en: "ends", hi: "सिरे", pa: "ਸਿਰੇ" },
+  curved: { en: "curved part", hi: "वक्र भाग", pa: "ਵਕਰ ਹਿੱਸਾ" },
+  dec: { en: "decrease", hi: "कमी", pa: "ਘਾਟਾ" },
   inc: { en: "increase", hi: "वृद्धि", pa: "ਵਾਧਾ" },
   waste: { en: "wasted", hi: "बेकार", pa: "ਬੇਕਾਰ" },
 };

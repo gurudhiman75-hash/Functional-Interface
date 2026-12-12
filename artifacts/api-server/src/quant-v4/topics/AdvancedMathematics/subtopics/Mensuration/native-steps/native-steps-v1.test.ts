@@ -45,21 +45,21 @@ test("native steps never change question, options or answer", () => {
   }
 });
 
-test("every CP-001..009 solve mode has native steps", () => {
+test("every CP-001..010 solve mode has native steps", () => {
   const missing = new Set<string>();
   for (const pattern of MENSURATION_QUESTION_STUDIO_PATTERNS) {
-    if (!/^MEN-CP-00[1-9]$/.test(pattern.cpId)) continue;
+    if (!/^MEN-CP-0(?:0[1-9]|10)$/.test(pattern.cpId)) continue;
     const q = generateMensurationDeliveredQuestionV3({ patternId: pattern.patternId, seed: `${pattern.patternId}:1`, language: "en" });
     if (!NATIVE_MODES[keyOf(q.solveMode, pattern.patternId)]) missing.add(keyOf(q.solveMode, pattern.patternId));
   }
   assert.deepEqual([...missing], []);
 });
 
-test("every CP-001..009 solve mode has a native hi/pa stem with the same numbers and no English", () => {
+test("every CP-001..010 solve mode has a native hi/pa stem with the same numbers and no English", () => {
   const nums = (s: string) => (s.replace(/(\d),(?=\d{3})/g, "$1").replace(/π\s*=\s*22\/7/g, "").replace(/_\{?\w+\}?/g, "").replace(/\\sqrt\{\d+\}|√\d+|\^\{\d+\}|[²³]/g, "").match(/\d+(?:\.\d+)?/g) ?? []).filter((v, i, a) => a.indexOf(v) === i).sort().join(",");
   const noStemFn = new Set<string>();
   for (const pattern of MENSURATION_QUESTION_STUDIO_PATTERNS) {
-    if (!/^MEN-CP-00[1-9]$/.test(pattern.cpId)) continue;
+    if (!/^MEN-CP-0(?:0[1-9]|10)$/.test(pattern.cpId)) continue;
     for (const seed of [1, 2]) {
       const en = generateMensurationDeliveredQuestionV3({ patternId: pattern.patternId, seed: `${pattern.patternId}:${seed}`, language: "en" });
       if (!NATIVE_STEMS[keyOf(en.solveMode, pattern.patternId)]) noStemFn.add(keyOf(en.solveMode, pattern.patternId));

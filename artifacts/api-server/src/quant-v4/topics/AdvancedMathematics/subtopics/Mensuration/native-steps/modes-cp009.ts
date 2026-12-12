@@ -8,10 +8,10 @@ export const pick = (s: string, re: RegExp): number | null => {
   const m = re.exec(s);
   return m ? Number(m[1]) : null;
 };
-const piOf = (s: string): number | null => (/π\s*=\s*3\.14/.test(s) ? 3.14 : /π\s*=\s*22\/7/.test(s) ? 22 / 7 : null);
-const ptex = (p: number | null) => (p === null ? "\\pi" : p === 3.14 ? "3.14" : "\\frac{22}{7}");
-const au = (u: string) => `\\text{${u}}^{2}`;
-const vu = (u: string) => `\\text{${u}}^{3}`;
+export const piOf = (s: string): number | null => (/π\s*=\s*3\.14/.test(s) ? 3.14 : /π\s*=\s*22\/7/.test(s) ? 22 / 7 : null);
+export const ptex = (p: number | null) => (p === null ? "\\pi" : p === 3.14 ? "3.14" : "\\frac{22}{7}");
+export const au = (u: string) => `\\text{${u}}^{2}`;
+export const vu = (u: string) => `\\text{${u}}^{3}`;
 
 // Shows a number as an integer, a short decimal, or a reduced fraction.
 export function sh(x: number): string {
@@ -26,8 +26,8 @@ export function sh(x: number): string {
   }
   return String(Math.round(x * 1e4) / 1e4);
 }
-const withPi = (k: number, p: number | null) => (p === null ? `${sh(k)}\\pi` : sh(k * p));
-const val = (k: number, p: number | null) => k * (p ?? Math.PI);
+export const withPi = (k: number, p: number | null) => (p === null ? `${sh(k)}\\pi` : sh(k * p));
+export const val = (k: number, p: number | null) => k * (p ?? Math.PI);
 
 // radius or diameter named in the stem
 export function radDia(s: string): { r: number; d: number; viaD: boolean } | null {
@@ -46,11 +46,11 @@ export const ratioOf = (s: string) => {
   const m = /(\d+):(\d+)/.exec(s);
   return m ? ([Number(m[1]), Number(m[2])] as const) : null;
 };
-const simp = (a: number, b: number): [number, number] => {
+export const simp = (a: number, b: number): [number, number] => {
   const d = gcd(Math.round(a), Math.round(b)) || 1;
   return [a / d, b / d];
 };
-const rt = (x: number) => Math.round(Math.sqrt(x) * 1e6) / 1e6;
+export const rt = (x: number) => Math.round(Math.sqrt(x) * 1e6) / 1e6;
 const cbrt = (x: number) => Math.round(Math.cbrt(x) * 1e6) / 1e6;
 
 const askS = T("surface area", "पृष्ठीय क्षेत्रफल", "ਸਤ੍ਹਾ ਦਾ ਖੇਤਰਫਲ");
