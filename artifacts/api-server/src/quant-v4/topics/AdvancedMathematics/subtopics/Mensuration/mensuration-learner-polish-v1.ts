@@ -5,6 +5,7 @@ import {
   type MensurationQuestionStudioExamProfile,
 } from "./localization/mensuration-localization-runtime-v1";
 import { buildNativeSteps } from "./native-steps/apply";
+import { texifyStem } from "./native-steps/stem-tex";
 
 export const MENSURATION_LEARNER_POLISH_AUTHORITY = "MENSURATION-NATIVE-STEPS-V1-SELF-CHECKED" as const;
 
@@ -28,7 +29,7 @@ export function polishMensurationQuestionV1(
   if (!built) return question;
   return {
     ...question,
-    stem: built.stem ?? question.stem,
+    stem: texifyStem(built.stem ?? question.stem),
     explanation: { ...question.explanation, steps: built.steps },
   };
 }
