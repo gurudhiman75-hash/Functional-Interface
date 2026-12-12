@@ -77,5 +77,5 @@ test("every Interest question explains itself without jargon and keeps its answe
 test("English CP-006 uses the approved full explanation (QL-099 derives the rate)", async () => {
   const q: any = await generateInt001ExistingLocalizedQuestion("INT-QL-099", "a", "en");
   assert.ok(q.explanationLines.length >= 4);
-  assert.ok(q.explanationLines.some((l: string) => /√/u.test(l)), q.explanationLines.join("\n"));
+  assert.ok(q.explanationLines.some((l: string) => /√|\\sqrt/u.test(l)), q.explanationLines.join("\n"));
 });

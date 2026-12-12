@@ -9,7 +9,7 @@ import type { Mode } from "./types";
    (or dividing for each period it moves back). */
 
 const ORD: Readonly<Record<string, number>> = { first: 1, second: 2, third: 3, fourth: 4, fifth: 5, sixth: 6, seventh: 7, eighth: 8, ninth: 9, tenth: 10 };
-const TIME = /today|now|आज|अभी|ਅੱਜ|ਹੁਣ|\b(first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth)\b|(?<![\d₹.,])(\d+)(?!\d|[.,]\d|\s*%|\s*p\.a)/giu;
+const TIME = /\b(?:today|now)\b|आज|अभी|ਅੱਜ|ਹੁਣ|\b(first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth)\b|(?<![\d₹.,])(\d+)(?!\d|[.,]\d|\s*%|\s*p\.a)/giu;
 
 type Flow = Readonly<{ amount: Fr; time: number; times: number[] }>;
 type Parsed = Readonly<{ flows: Flow[]; last: number | null; prefix: number[] }>;
@@ -56,7 +56,11 @@ const gatherAt = (mode: "future" | "equivalent"): Mode => (c) => {
       ? L(lang, `Move every deposit to the same date, ${dateWord(lang, half, T0)}. A deposit grows by ${m(gTex(g))} for each ${P} it stays in the account.`, `हर जमा को एक ही तिथि, ${dateWord(lang, half, T0)} पर ले जाएँ। खाते में रहने वाले हर ${P} के लिए जमा ${m(gTex(g))} गुना होती है।`, `ਹਰ ਜਮ੍ਹਾਂ ਨੂੰ ਇੱਕੋ ਤਾਰੀਖ਼, ${dateWord(lang, half, T0)} ਉੱਤੇ ਲੈ ਜਾਓ। ਖਾਤੇ ਵਿੱਚ ਰਹਿਣ ਵਾਲੇ ਹਰ ${P} ਲਈ ਜਮ੍ਹਾਂ ${m(gTex(g))} ਗੁਣਾ ਹੁੰਦੀ ਹੈ।`)
       : L(lang, `Compare all payments on one date, ${dateWord(lang, half, T0)}. A payment made earlier is multiplied by ${m(gTex(g))} for each ${P}; a later one is divided by ${m(gTex(g))} for each ${P}.`, `सभी भुगतानों की तुलना एक ही तिथि, ${dateWord(lang, half, T0)} पर करें। पहले का भुगतान हर ${P} के लिए ${m(gTex(g))} से गुणा होता है; बाद का भुगतान हर ${P} के लिए ${m(gTex(g))} से भाग होता है।`, `ਸਾਰੇ ਭੁਗਤਾਨਾਂ ਦੀ ਤੁਲਨਾ ਇੱਕੋ ਤਾਰੀਖ਼, ${dateWord(lang, half, T0)} ਉੱਤੇ ਕਰੋ। ਪਹਿਲਾਂ ਦਾ ਭੁਗਤਾਨ ਹਰ ${P} ਲਈ ${m(gTex(g))} ਨਾਲ ਗੁਣਾ ਹੁੰਦਾ ਹੈ; ਬਾਅਦ ਦਾ ਭੁਗਤਾਨ ਹਰ ${P} ਲਈ ${m(gTex(g))} ਨਾਲ ਭਾਗ ਹੁੰਦਾ ਹੈ।`),
   ];
-  moved.forEach((f) => lines.push(L(lang, `${rup(f.amount)} at ${dateWord(lang, half, f.time)}: ${m(`${f.tex}=${T(f.v)}`)}.`, `${dateWord(lang, half, f.time)} पर ${rup(f.amount)}: ${m(`${f.tex}=${T(f.v)}`)}।`, `${dateWord(lang, half, f.time)} ਉੱਤੇ ${rup(f.amount)}: ${m(`${f.tex}=${T(f.v)}`)}।`)));
+  const at = (lang2: Lang, t: number) => (t === 0 ? L(lang2, "today", "आज", "ਅੱਜ") : L(lang2, `at ${dateWord(lang2, half, t)}`, `${dateWord(lang2, half, t)} पर`, `${dateWord(lang2, half, t)} ਉੱਤੇ`));
+  moved.forEach((f) => {
+    const body = f.time === T0 ? m(T(f.v)) : m(`${f.tex}=${T(f.v)}`);
+    lines.push(L(lang, `${rup(f.amount)} ${at(lang, f.time)}${f.time === T0 ? " (already on that date)" : ""}: ${body}.`, `${rup(f.amount)} ${at(lang, f.time)}${f.time === T0 ? " (पहले से उसी तिथि पर)" : ""}: ${body}।`, `${rup(f.amount)} ${at(lang, f.time)}${f.time === T0 ? " (ਪਹਿਲਾਂ ਤੋਂ ਉਸੇ ਤਾਰੀਖ਼ ਉੱਤੇ)" : ""}: ${body}ਂ`.replace(/ਂ$/, "।")));
+  });
   lines.push(L(lang, `Add them: ${m(`${moved.map((f) => T(f.v)).join("+")}=${T(total)}`)}.`, `जोड़ने पर: ${m(`${moved.map((f) => T(f.v)).join("+")}=${T(total)}`)}।`, `ਜੋੜਨ ਤੇ: ${m(`${moved.map((f) => T(f.v)).join("+")}=${T(total)}`)}।`));
   lines.push(mode === "future" ? L(lang, `The account holds ${rup(total)} at ${dateWord(lang, half, T0)}.`, `${dateWord(lang, half, T0)} पर खाते में ${rup(total)} होंगे।`, `${dateWord(lang, half, T0)} ਉੱਤੇ ਖਾਤੇ ਵਿੱਚ ${rup(total)} ਹੋਣਗੇ।`) : L(lang, `One payment of ${rup(total)} at ${dateWord(lang, half, T0)} is equivalent.`, `${dateWord(lang, half, T0)} पर ${rup(total)} का एक भुगतान समतुल्य है।`, `${dateWord(lang, half, T0)} ਉੱਤੇ ${rup(total)} ਦਾ ਇੱਕ ਭੁਗਤਾਨ ਸਮਤੁੱਲ ਹੈ।`));
   return { answer: { kind: "money", v: total }, lines };
@@ -111,6 +115,7 @@ const missingPayment: Mode = (c) => {
   const allT = [...rest.map((f) => f.time), u];
   candidates.push({ target: debt.amount, targetTime: 0, items: rest, kind: "debt" });
   if (tl.prefix.length) candidates.push({ target: debt.amount, targetTime: tl.prefix[tl.prefix.length - 1]!, items: rest, kind: "balance" });
+  if (tl.flows[0]!.times.length) candidates.push({ target: debt.amount, targetTime: tl.flows[0]!.times[0]!, items: rest, kind: "balance" });
   void allT;
   for (const cand of candidates) {
     const N = cand.kind === "debt" ? Math.max(...allT) : cand.targetTime;
@@ -182,7 +187,7 @@ const instalmentVaryingRates: Mode = (c) => {
   gs.forEach((g) => { const after = sub(mul(b, g), X); steps.push({ before: b, g, after }); b = after; });
   const growths = gs.map((g) => gTex(g)).join(",\\ ");
   const lines: string[] = [
-    L(lang, `The rates are ${rates.map((r) => pct(r)).join(", ")} in years 1 to ${n}, so the yearly growth factors are ${m(growths)}. A payment made at the end of year ${n} is divided by all of them to find its value today.`, `वर्ष 1 से ${n} की दरें ${rates.map((r) => pct(r)).join(", ")} हैं, इसलिए वार्षिक वृद्धि गुणक ${m(growths)} हैं। वर्ष ${n} के अंत में दिए भुगतान का आज का मूल्य निकालने के लिए इन सबसे भाग दिया जाता है।`, `ਸਾਲ 1 ਤੋਂ ${n} ਦੀਆਂ ਦਰਾਂ ${rates.map((r) => pct(r)).join(", ")} ਹਨ, ਇਸ ਲਈ ਸਾਲਾਨਾ ਵਾਧਾ ਗੁਣਕ ${m(growths)} ਹਨ। ਸਾਲ ${n} ਦੇ ਅੰਤ ਵਿੱਚ ਦਿੱਤੇ ਭੁਗਤਾਨ ਦਾ ਅੱਜ ਦਾ ਮੁੱਲ ਕੱਢਣ ਲਈ ਇਨ੍ਹਾਂ ਸਭ ਨਾਲ ਭਾਗ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ।`),
+    L(lang, `The rates are ${rates.map((r) => pct(r)).join(", ")} in years 1 to ${n}, so the yearly growths are ${m(growths)}. A payment made at the end of year ${n} is divided by all of them to find its value today.`, `वर्ष 1 से ${n} की दरें ${rates.map((r) => pct(r)).join(", ")} हैं, इसलिए वार्षिक वृद्धि (गुना) ${m(growths)} हैं। वर्ष ${n} के अंत में दिए भुगतान का आज का मूल्य निकालने के लिए इन सबसे भाग दिया जाता है।`, `ਸਾਲ 1 ਤੋਂ ${n} ਦੀਆਂ ਦਰਾਂ ${rates.map((r) => pct(r)).join(", ")} ਹਨ, ਇਸ ਲਈ ਸਾਲਾਨਾ ਵਾਧਾ (ਗੁਣਾ) ${m(growths)} ਹਨ। ਸਾਲ ${n} ਦੇ ਅੰਤ ਵਿੱਚ ਦਿੱਤੇ ਭੁਗਤਾਨ ਦਾ ਅੱਜ ਦਾ ਮੁੱਲ ਕੱਢਣ ਲਈ ਇਨ੍ਹਾਂ ਸਭ ਨਾਲ ਭਾਗ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ।`),
     L(lang, `Value today of ₹1 paid at the end of each year: ${m(`${parts.map((p) => `\\frac{${p.n}}{${p.d}}`).join("+")}=\\frac{${sum.n}}{${sum.d}}`)}.`, `हर वर्ष के अंत में दिए ₹1 का आज का मूल्य: ${m(`${parts.map((p) => `\\frac{${p.n}}{${p.d}}`).join("+")}=\\frac{${sum.n}}{${sum.d}}`)}।`, `ਹਰ ਸਾਲ ਦੇ ਅੰਤ ਵਿੱਚ ਦਿੱਤੇ ₹1 ਦਾ ਅੱਜ ਦਾ ਮੁੱਲ: ${m(`${parts.map((p) => `\\frac{${p.n}}{${p.d}}`).join("+")}=\\frac{${sum.n}}{${sum.d}}`)}।`),
     L(lang, `The debt equals the value today of the ${n} instalments: ${m(`\\text{instalment}=${T(debt)}\\div \\frac{${sum.n}}{${sum.d}}=${T(X)}`)}.`, `ऋण = ${n} किस्तों का आज का मूल्य: ${m(`\\text{किस्त}=${T(debt)}\\div \\frac{${sum.n}}{${sum.d}}=${T(X)}`)}।`, `ਕਰਜ਼ਾ = ${n} ਕਿਸ਼ਤਾਂ ਦਾ ਅੱਜ ਦਾ ਮੁੱਲ: ${m(`\\text{ਕਿਸ਼ਤ}=${T(debt)}\\div \\frac{${sum.n}}{${sum.d}}=${T(X)}`)}।`),
   ];
@@ -202,7 +207,7 @@ const debtFromRepayments: Mode = (c) => {
   for (let i = n - 1; i >= 0; i -= 1) { const before = b, after = div(add(b, pays[i]!), gs[i]!); back.push({ year: i + 1, before, pay: pays[i]!, g: gs[i]!, after }); b = after; }
   if (!moneyMatches(b, frozen)) return null;
   const lines: string[] = [
-    L(lang, `Work backwards from the end: after the last repayment nothing is due. Going back one year, the balance before a year's interest and repayment is (balance after + repayment) ÷ that year's growth factor.`, `अंत से पीछे की ओर चलें: अंतिम चुकौती के बाद कुछ बकाया नहीं। एक वर्ष पीछे जाने पर, उस वर्ष से पहले का शेष = (बाद का शेष + चुकौती) ÷ उस वर्ष का वृद्धि गुणक।`, `ਅੰਤ ਤੋਂ ਪਿੱਛੇ ਵੱਲ ਚੱਲੋ: ਆਖਰੀ ਅਦਾਇਗੀ ਤੋਂ ਬਾਅਦ ਕੁਝ ਬਕਾਇਆ ਨਹੀਂ। ਇੱਕ ਸਾਲ ਪਿੱਛੇ ਜਾਣ ਤੇ, ਉਸ ਸਾਲ ਤੋਂ ਪਹਿਲਾਂ ਦਾ ਬਕਾਇਆ = (ਬਾਅਦ ਦਾ ਬਕਾਇਆ + ਅਦਾਇਗੀ) ÷ ਉਸ ਸਾਲ ਦਾ ਵਾਧਾ ਗੁਣਕ।`),
+    L(lang, `Work backwards from the end: after the last repayment nothing is due. Going back one year, the balance before a year's interest and repayment is (balance after + repayment) ÷ that year's growth (1 + rate).`, `अंत से पीछे की ओर चलें: अंतिम चुकौती के बाद कुछ बकाया नहीं। एक वर्ष पीछे जाने पर, उस वर्ष से पहले का शेष = (बाद का शेष + चुकौती) ÷ उस वर्ष का वृद्धि (गुना)।`, `ਅੰਤ ਤੋਂ ਪਿੱਛੇ ਵੱਲ ਚੱਲੋ: ਆਖਰੀ ਅਦਾਇਗੀ ਤੋਂ ਬਾਅਦ ਕੁਝ ਬਕਾਇਆ ਨਹੀਂ। ਇੱਕ ਸਾਲ ਪਿੱਛੇ ਜਾਣ ਤੇ, ਉਸ ਸਾਲ ਤੋਂ ਪਹਿਲਾਂ ਦਾ ਬਕਾਇਆ = (ਬਾਅਦ ਦਾ ਬਕਾਇਆ + ਅਦਾਇਗੀ) ÷ ਉਸ ਸਾਲ ਦਾ ਵਾਧਾ (ਗੁਣਾ)।`),
   ];
   back.forEach((s) => lines.push(L(lang, `Year ${s.year} (${pct(rates[s.year - 1]!)}): ${m(`\\frac{${T(s.before)}+${T(s.pay)}}{${gTex(s.g)}}=${T(s.after)}`)}.`, `वर्ष ${s.year} (${pct(rates[s.year - 1]!)}): ${m(`\\frac{${T(s.before)}+${T(s.pay)}}{${gTex(s.g)}}=${T(s.after)}`)}।`, `ਸਾਲ ${s.year} (${pct(rates[s.year - 1]!)}): ${m(`\\frac{${T(s.before)}+${T(s.pay)}}{${gTex(s.g)}}=${T(s.after)}`)}।`)));
   lines.push(L(lang, `The opening debt was ${rup(b)}.`, `शुरुआती ऋण ${rup(b)} था।`, `ਸ਼ੁਰੂਆਤੀ ਕਰਜ਼ਾ ${rup(b)} ਸੀ।`));

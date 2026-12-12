@@ -64,7 +64,7 @@ test("a stem the mode cannot read keeps the old steps", () => {
 
 test("native steps are adopted for almost every sampled question and read clean in en, hi and pa", async () => {
   const ids = Object.keys(NATIVE_MODES).sort();
-  assert.ok(ids.length >= 82, `expected at least 82 native modes, got ${ids.length}`);
+  assert.ok(ids.length >= 99, `expected at least 99 native modes, got ${ids.length}`);
   let total = 0;
   const missed: string[] = [];
   for (const qlId of ids) {
