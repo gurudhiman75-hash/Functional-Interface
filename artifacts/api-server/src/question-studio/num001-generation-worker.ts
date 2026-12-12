@@ -26,21 +26,22 @@ type Input = {
 // outside Render's HTTP event loop and have no access to production DB.
 async function run() {
   const input = workerData as Input;
-  const [{ generateProfiledQuantBatch }, { generateNum001EngineBatch }] = await Promise.all([
+  const [{ generateProfiledQuantBatch }, { generateNumberSystemEngineBatch, numberSystemEnginePackages }] = await Promise.all([
     import("./quant-exam-profile"),
-    import("./quant-number-system-num001"),
+    import("./quant-number-system"),
   ]);
   const batch = await generateProfiledQuantBatch({
     request: input.request,
     count: input.count,
     selectedCpIds: input.selectedCpIds,
+    availableCpIds: numberSystemEnginePackages().find(pkg => pkg.packageId === "NUM-001")!.cpIds,
     examProfileId: input.examProfileId,
     difficultyPreset: input.difficultyPreset,
     difficultyDistribution: input.difficultyDistribution,
     forwardLegacyExamProfile: true,
     difficultyFilterSupported: false,
     generateCandidateBatch: async (request) => {
-      const result = await generateNum001EngineBatch(request);
+      const result = await generateNumberSystemEngineBatch({ ...request, packageId: "NUM-001" });
       if (!result) {
         throw Object.assign(new Error("NUM-001 adapter rejected its own package"), {
           statusCode: 422, code: "NUM001_ADAPTER_REJECTED",

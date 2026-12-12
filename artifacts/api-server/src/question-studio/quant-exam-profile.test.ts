@@ -187,16 +187,73 @@ test("small Profit & Loss mixes cover distinct CPs and replay deterministically"
   assert.deepEqual(first.questions, second.questions);
 });
 
-test("explicit checkpoint, exact type, and unrelated chapter requests keep their scope", async () => {
+test("explicit checkpoint and exact type requests keep their scope", async () => {
   const selected = await testProfitLossBatch(6, { selectedCpIds: [pnlCoreCpIds[4]] });
   assert.deepEqual(selected.plan.cpCounts, { "PNL-CP-005": 6 });
   for (const options of [
     { questionLanguageId: "PNL-QL-150" },
     { patternId: "PNL-CP-006" },
-    { packageId: "AVG-001", availableCpIds: ["AVG-CP-001", "AVG-CP-007"] },
   ]) {
     const result = await testProfitLossBatch(6, options);
     assert.deepEqual(result.plan.cpCounts, { __chapter_mix__: 6 });
     assert.deepEqual(result.candidateRequests, [undefined]);
   }
+});
+
+test("automatic mixes include selectable exam-gap CPs even when ranking favors another CP", async () => {
+  for (const [packageId, prefix, count] of [["AVG-001", "AVG", 7], ["PCT-003", "PCT", 10], ["SAP", "SAP", 13]] as const) {
+    const availableCpIds = Array.from({ length: count }, (_, i) => prefix + "-CP-" + String(i + 1).padStart(3, "0"));
+    const result = await testProfitLossBatch(25, { packageId, availableCpIds });
+    assert.deepEqual([...new Set(result.questions.map(q => q.canonicalProblemId))].sort(), availableCpIds);
+    assert.equal(result.questions.length, 25);
+    assert.deepEqual(result.plan.chapterMixOmissions, []);
+  }
+});
+
+const mix = (options: Partial<Parameters<typeof generateProfiledQuantBatch>[0]> = {}) =>
+  generateProfiledQuantBatch({
+    request: { packageId: "PRT-001", difficulty: "Medium", seed: "mix", count: 7, language: "en" },
+    count: 7,
+    availableCpIds: ["A", "B", "C"],
+    selectedCpIds: [],
+    generateCandidateBatch: async r => ({
+      questions: Array.from({ length: r.count! }, () => ({ canonicalProblemId: r.canonicalProblemId })),
+    }),
+    ...options,
+  });
+
+test("a source without the requested band yields its places to eligible CPs and reports the gap", async () => {
+  const result = await mix({ generateCandidateBatch: async r => {
+    if (r.canonicalProblemId === "B") throw Error("No active PRT-001 QLs match B / Medium");
+    return { questions: Array.from({ length: r.count! }, () => ({ canonicalProblemId: r.canonicalProblemId })) };
+  } });
+  assert.deepEqual(Object.values(result.plan.cpCounts).sort(), [3, 4]);
+  assert.equal(result.plan.chapterMixOmissions?.[0]?.cpId, "B");
+  assert.equal(result.questions.length, 7);
+});
+
+test("capacity limits redistribute extra slots without losing finite CPs", async () => {
+  const result = await mix({ generateCandidateBatch: async r => {
+    if (r.canonicalProblemId === "B" && r.count! > 1) throw Error("Only 1 PNC source candidates match these filters");
+    return { questions: Array.from({ length: r.count! }, () => ({ canonicalProblemId: r.canonicalProblemId })) };
+  } });
+  assert.deepEqual(result.plan.cpCounts, { A: 3, B: 1, C: 3 });
+  assert.equal(result.questions.length, 7);
+});
+
+test("mixed bands preserve distinct CPs and the requested difficulty counts", async () => {
+  const result = await mix({
+    request: { packageId: "TRG-001", difficulty: "Mixed", count: 3, seed: "mixed", language: "en" },
+    supportedDifficultiesByCp: { A: ["Easy","Medium","Hard"], B: ["Easy"], C: ["Hard"] },
+    difficultyDistribution: { Easy: 33, Medium: 34, Hard: 33 }, count: 3,
+  });
+  assert.deepEqual(result.plan.cpCounts, { A: 1, B: 1, C: 1 });
+  assert.deepEqual(result.plan.difficultyCounts, { Easy: 1, Medium: 1, Hard: 1 });
+  assert.equal(result.questions.find(q => q.canonicalProblemId === "A")?.difficulty, "Medium");
+});
+
+test("short or invalid pools cannot fabricate coverage or hide source errors", async () => {
+  await assert.rejects(mix({ generateCandidateBatch: async () => ({ questions: [] }) }), /Insufficient eligible/);
+  await assert.rejects(mix({ generateCandidateBatch: async () => ({ questions: [{ canonicalProblemId: "OTHER" }] }) }), /different checkpoint/);
+  await assert.rejects(mix({ generateCandidateBatch: async () => { throw Error("answer binding drift"); } }), /answer binding drift/);
 });

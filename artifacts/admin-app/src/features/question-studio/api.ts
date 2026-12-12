@@ -442,6 +442,7 @@ export function createGenerationRun(input: CreateGenerationRunInput) {
     publicCode: string;
     status: GenerationRunStatus;
     itemCount: number;
+    chapterMixOmissions?: { cpId: string; reason: string }[];
     generationSystem: string;
     engineId?: string;
   }>(
