@@ -16,6 +16,7 @@ export interface Spec {
   tip?: L3;
   lines: string[]; // tex, language-neutral
   value: number; // numeric value that must equal the frozen answer
+  alt?: number; // also accepted (e.g. a ratio shown as 9:4 or as 2.25 times)
 }
 
 export type ModeFn = (n: number[], u: Units, stem: string) => Spec | null;
@@ -56,9 +57,12 @@ export function answerValue(answer: string): number | null {
     .replace(/[₹,]/g, "");
   const frac = /\\frac\{\s*(\d+)\s*\}\{\s*(\d+)\s*\}/.exec(t);
   if (frac) return Number(frac[1]) / Number(frac[2]);
-  const withPi = /\\pi/.test(t);
+  // plain "3168/7", "686/3π": the π belongs to the whole fraction
+  const plain = /(\d+(?:\.\d+)?)\/(\d+)\s*(π)?/.exec(t);
+  if (plain) return (Number(plain[1]) / Number(plain[2])) * (plain[3] ? Math.PI : 1);
+  const withPi = /\\pi|π/.test(t);
   const pi = withPi ? Math.PI : 1;
-  const root = /(\d+(?:\.\d+)?)?\s*(?:\\pi)?\s*(?:\\sqrt\{(\d+)\}|√\s*(\d+))/.exec(t);
+  const root = /(\d+(?:\.\d+)?)?\s*(?:\\pi|π)?\s*(?:\\sqrt\{(\d+)\}|√\s*(\d+))/.exec(t);
   if (root) {
     const c = root[1] === undefined ? 1 : Number(root[1]);
     return c * pi * Math.sqrt(Number(root[2] ?? root[3]));
@@ -117,6 +121,11 @@ export const WORDS: Record<string, L3> = {
   cubes: { en: "cubes", hi: "घन", pa: "ਘਣ" },
   perlayer: { en: "per layer", hi: "प्रति परत", pa: "ਪ੍ਰਤੀ ਪਰਤ" },
   layers: { en: "layers", hi: "परतें", pa: "ਪਰਤਾਂ" },
+  radius_up: { en: "radius increase", hi: "त्रिज्या में वृद्धि", pa: "ਅਰਧ-ਵਿਆਸ ਵਿੱਚ ਵਾਧਾ" },
+  same_r: { en: "same radius r", hi: "समान त्रिज्या r", pa: "ਇੱਕੋ ਅਰਧ-ਵਿਆਸ r" },
+  sph: { en: "sphere", hi: "गोला", pa: "ਗੋਲਾ" },
+  hemi: { en: "hemisphere", hi: "अर्धगोला", pa: "ਅਰਧ-ਗੋਲਾ" },
+  inc: { en: "increase", hi: "वृद्धि", pa: "ਵਾਧਾ" },
   waste: { en: "wasted", hi: "बेकार", pa: "ਬੇਕਾਰ" },
 };
 

@@ -22,6 +22,7 @@ export function polishMensurationQuestionV1(
       : baseQuestion({ patternId: question.patternId, seed: question.seed, examProfile, language: "en" });
   const built = buildNativeSteps({
     solveMode: question.solveMode,
+    patternId: question.patternId,
     language: question.language,
     stemEn: english.stem,
     answerEn: english.answer,
@@ -34,7 +35,7 @@ export function polishMensurationQuestionV1(
     stem: texifyStem(built.stem ?? question.stem),
     answer: lu(question.answer),
     options: question.options.map(lu),
-    explanation: { ...question.explanation, steps: built.steps.map(lu) },
+    explanation: built.steps ? { ...question.explanation, steps: built.steps.map(lu) } : question.explanation,
   };
 }
 
