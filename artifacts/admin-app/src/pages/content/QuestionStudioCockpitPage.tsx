@@ -997,6 +997,7 @@ export function QuestionStudioCockpitPage() {
       let completed = 0;
       let offset = 0;
       const savedRuns: string[] = [];
+      const omissions = new Set<string>();
       const savedRunIds: string[] = [];
       setBatchRunIds([]);
       setBatchTopic(generationChapter(activePackage));
@@ -1037,6 +1038,9 @@ export function QuestionStudioCockpitPage() {
               cpIds: chunkCps.length ? chunkCps : undefined,
               seed: chunkSeed,
             });
+            for (const { cpId, reason } of result.chapterMixOmissions ?? []) {
+              if (reason !== 'Batch size or difficulty distribution') omissions.add(`${cpId} — ${reason}`);
+            }
             savedRuns.push(result.publicCode);
             savedRunIds.push(result.id);
             setBatchRunIds([...savedRunIds]);
@@ -1075,6 +1079,7 @@ export function QuestionStudioCockpitPage() {
       setServerSearch('');
       setReviewPageNumber(1);
       setWorkspaceView('review');
+      if (omissions.size) showToast.info('CPs unavailable in one or more runs', [...omissions].join(' · '));
       showToast.success(
         'Generation completed',
         `${completed} questions saved in ${savedRuns.length} review run(s). All remain subject to manual review and approval.`,
@@ -1482,8 +1487,8 @@ export function QuestionStudioCockpitPage() {
                   <p className="mt-0.5 text-[11px] text-muted-foreground">
                     {selectedCpIds.size > 0
                       ? `${selectedCpIds.size} of ${availableCpIds.length} CPs selected`
-                      : ['PNL-001', 'PNL-001-REVIEW', 'PNL-002'].includes(activePackage.packageId)
-                        ? `Chapter mix covers all ${availableCpIds.length} CPs when you request at least ${availableCpIds.length} questions per language`
+                      : activePackage.engineId === 'quant-v4' && availableCpIds.length > 1
+                        ? `Chapter mix prioritises distinct eligible CPs. Request at least ${availableCpIds.length} questions per language for full coverage. Exam and difficulty filters apply.`
                         : 'No explicit CP filter · not every CP is guaranteed in a batch'}
                     {cpSearch.trim() ? ` · ${visibleCpIds.length} shown` : ''}
                   </p>

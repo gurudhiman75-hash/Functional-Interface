@@ -1,3 +1,4 @@
+import { prepareQuantChapterMix } from "./quant-chapter-mix";
 import { randomUUID } from "node:crypto";
 
 import type { QuestionStudioGenerationRequest } from "./engine-types";
@@ -51,6 +52,7 @@ export type QuantGenerationAssignment = {
 export type QuantExamProfilePlan = {
   profile: QuantExamProfile;
   trace: QuantExamProfileTrace;
+  chapterMixOmissions?: { cpId: string; reason: string }[];
   mixed: boolean;
   requestedDifficulty: QuantProfileDifficulty | "Mixed";
   difficultyPreset: string;
@@ -507,14 +509,10 @@ export async function generateProfiledQuantBatch(input: {
     sourceBands = Object.fromEntries(input.selectedCpIds.map(cpId => [cpId, listTrg001CpSupportedDifficulties(cpId)]));
   }
   const packageId = input.request.packageId;
-  // Only these registered packages opt in. Other chapters (including
-  // checkpoints marked "on request") keep their existing Chapter Mix rules.
-  const balancedProfitLossMix =
-    (packageId === "PNL-001" || packageId === "PNL-001-REVIEW" || packageId === "PNL-002")
-    && input.selectedCpIds.length === 0
-    && !input.request.canonicalProblemId
-    && !input.request.questionLanguageId
-    && !/^PNL2?-(?:CP|QL)-/i.test(input.request.patternId ?? "");
+  const mixIds = [...new Set(input.availableCpIds ?? [])];
+  const automaticMix = mixIds.length > 1 && !input.selectedCpIds.length
+    && !input.request.canonicalProblemId && !input.request.questionLanguageId
+    && (!input.request.patternId || input.request.patternId === packageId);
   const plan = buildQuantExamProfilePlan({
     exam: input.request.exam,
     examProfileId: input.examProfileId,
@@ -524,7 +522,6 @@ export async function generateProfiledQuantBatch(input: {
     count: input.count,
     seed: input.request.seed,
     selectedCpIds: input.selectedCpIds,
-    chapterMixCpIds: balancedProfitLossMix ? input.availableCpIds : undefined,
     supportedDifficultiesByCp: sourceBands,
   });
 
@@ -535,9 +532,8 @@ export async function generateProfiledQuantBatch(input: {
     context: Record<string, unknown>;
   }> = [];
 
-  for (const assignment of plan.assignments) {
-    const candidateCount = Math.min(100, assignment.count * 2);
-    const result = await input.generateCandidateBatch({
+  const generate = (assignment: QuantGenerationAssignment, candidateCount: number) =>
+    input.generateCandidateBatch({
       ...input.request,
       engineId: "quant-v4",
       examProfile: input.forwardLegacyExamProfile ? plan.legacyExamProfile : undefined,
@@ -547,8 +543,15 @@ export async function generateProfiledQuantBatch(input: {
           : assignment.difficulty,
       seed: assignment.seed,
       count: candidateCount,
-      canonicalProblemId: assignment.cpId,
+      canonicalProblemId: assignment.cpId ?? input.request.canonicalProblemId,
     });
+
+  const prepared = automaticMix ? await prepareQuantChapterMix(
+    plan, shuffleQuantProfileItems(mixIds, plan.seed + ":chapter-mix"), generate, sourceBands,
+  ) : undefined;
+  for (const assignment of plan.assignments) {
+    const result = prepared ? prepared.get(assignment)
+      : await generate(assignment, Math.min(50, assignment.count * 2));
 
     const resultRecord = asRecord(result);
     const resultContext = asRecord(resultRecord.generationContext);

@@ -621,8 +621,7 @@ export const quantV4QuestionStudioAdapter: QuestionStudioEngineAdapter = {
       });
     }
 
-    // PRT-CP-008 (exam-gap types) is selectable on the Partnership card but never
-    // part of the chapter mix, which still rotates through PRT-CP-001..007.
+    // The shared planner requests exam-gap CPs explicitly, like other selectable CPs.
     const prtPackage = packages.find((pkg) => pkg.packageId === "PRT-001");
     if (prtPackage?.enabled && !prtPackage.cpIds.includes(PRT_CP008_ID)) {
       Object.assign(prtPackage, {
@@ -631,7 +630,7 @@ export const quantV4QuestionStudioAdapter: QuestionStudioEngineAdapter = {
           ...(prtPackage.metadata ?? {}),
           cpTitles: {
             ...((prtPackage.metadata as { cpTitles?: Record<string, string> } | undefined)?.cpTitles ?? {}),
-            [PRT_CP008_ID]: `${PRT_CP008_ID} · exam-gap types (on request)`,
+            [PRT_CP008_ID]: `${PRT_CP008_ID} · exam-gap types`,
           },
         },
       });
@@ -699,11 +698,10 @@ export const quantV4QuestionStudioAdapter: QuestionStudioEngineAdapter = {
     if (avgPackage) {
       replaceOrPush("AVG-001", {
         ...(avgPackage as Record<string, unknown>),
-        // AVG-CP-007 (exam-gap types) is selectable but never part of the chapter mix.
         cpIds: [...AVG_001_SELECTABLE_CP_IDS],
         canonicalProblems: AVG_001_SELECTABLE_CP_IDS.map((cpId) => ({
           id: cpId,
-          label: cpId === "AVG-CP-007" ? "AVG-CP-007 · exam-gap types (on request)" : cpId,
+          label: cpId === "AVG-CP-007" ? "AVG-CP-007 · exam-gap types" : cpId,
         })),
         supportedLanguages: [...AVG_001_QUESTION_STUDIO_LANGUAGES],
         supportedDifficulties: ["Easy", "Medium", "Hard"],
@@ -727,14 +725,13 @@ export const quantV4QuestionStudioAdapter: QuestionStudioEngineAdapter = {
 
     const sapChapterPackage = listQuantV4QuestionStudioPackages()
       .find((pkg: any) => pkg.packageId === "SAP");
-    // SAP-CP-013 (exam-gap types) is selectable but never part of the chapter mix.
     const sapPackage = sapChapterPackage
       ? {
         ...sapChapterPackage,
         cpIds: [...SAP_SELECTABLE_CP_IDS],
         canonicalProblems: SAP_SELECTABLE_CP_IDS.map((cpId) => ({
           id: cpId,
-          label: cpId === "SAP-CP-013" ? "SAP-CP-013 · exam-gap types (on request)" : cpId,
+          label: cpId === "SAP-CP-013" ? "SAP-CP-013 · exam-gap types" : cpId,
         })),
       }
       : undefined;
@@ -982,6 +979,9 @@ export const quantV4QuestionStudioAdapter: QuestionStudioEngineAdapter = {
       return generateStat001QuestionStudioBatch(statRequest) as unknown as QuestionStudioGenerationResult;
     }
 
+    if (request.packageId === "SAP") {
+      return generateQuantV4QuestionStudioQuestion(request as any) as unknown as QuestionStudioGenerationResult;
+    }
     if (request.packageId === "SAP-REVIEW") {
       const result = await generateQuantV4QuestionStudioQuestion({
         ...request,
