@@ -152,6 +152,7 @@ import {
   isCal001QuestionStudioRequest,
 } from "../../reasoning-v1/topics/Calendar/CAL-001/question-studio-integration";
 
+import { polishWfmBatch } from "../../reasoning-v1/topics/Word-Formation/WFM-001/learner-explanation-v1.ts";
 import {
   WFM001_STANDARD_REVIEW_ONLY_PACKAGE_V1,
   generateWfm001QuestionStudioBatch,
@@ -679,7 +680,7 @@ export const reasoningV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
       return applyReasoningControlledNovelMixV1(request, source);
     }
     if (isWfm001QuestionStudioRequest(request)) {
-      return generateWfm001QuestionStudioBatch(request);
+      return polishWfmBatch(generateWfm001QuestionStudioBatch(request) as any) as any;
     }
     if (isMis001QuestionStudioRequest(request)) {
       return generateMis001QuestionStudioBatch(request);
