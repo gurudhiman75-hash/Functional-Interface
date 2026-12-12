@@ -7,6 +7,7 @@ import {
   type MensurationQuestionStudioExamProfile,
   type MensurationStudioLanguage,
 } from "./mensuration-learner-polish-v1";
+import { generateMenCp014Batch, isMenCp014Selector } from "./men-cp014-exam-gap-runtime";
 
 export const MENSURATION_STANDARD_QUESTION_STUDIO_PACKAGE_ID = "MENSURATION" as const;
 
@@ -119,6 +120,61 @@ export function generateMensurationStandardQuestionStudioBatch(
 ) {
   const language = request.language ?? "en";
   const cpId = String(request.canonicalProblemId ?? request.cpId ?? "").trim() || undefined;
+  // MEN-CP-014 is an on-request exam-gap checkpoint: only an explicit selector reaches it.
+  if (isMenCp014Selector(cpId) || isMenCp014Selector(request.patternId)) {
+    const gap = generateMenCp014Batch({
+      qlId: isMenCp014Selector(request.patternId) && String(request.patternId).includes("-QL-") ? String(request.patternId).toUpperCase() : undefined,
+      difficulty: request.difficulty,
+      seed: request.seed,
+      language,
+      count: request.count,
+    });
+    const gapQuestions = gap.questions.map((q) => ({
+      ...q,
+      text: q.stem,
+      canonicalProblemId: q.cpId,
+      difficulty: q.difficultyBand,
+      difficultyLabel: q.difficultyBand,
+      explanation: q.explanation.steps.join("\n"),
+      richExplanation: q.explanation,
+      packageId: MENSURATION_STANDARD_QUESTION_STUDIO_PACKAGE_ID,
+      topic: "Advanced Mathematics",
+      subtopic: "Mensuration",
+      subject: "Quantitative Aptitude",
+      questionBankStatus: "NOT_STORED" as const,
+      questionBankWritable: false as const,
+      questionBankEligible: false as const,
+      testEligibility: "INELIGIBLE" as const,
+      testEligible: false as const,
+      mockTestEligible: false as const,
+      publiclyPublishable: false as const,
+      automaticStudentPublication: false as const,
+      reviewOnly: true as const,
+      manualApprovalRequired: true as const,
+      releaseFreezeStatus: "QUESTION_STUDIO_REVIEW_ONLY" as const,
+    }));
+    return Object.freeze({
+      generationContext: Object.freeze({
+        generationDomain: "quant-v4" as const,
+        packageId: MENSURATION_STANDARD_QUESTION_STUDIO_PACKAGE_ID,
+        seed: gap.seed,
+        timestamp: Date.now(),
+        language,
+        examProfile: normalizeExamProfile(request.examProfile),
+        runtimeMode: "FULL_CHAPTER_REALISM_V2" as const,
+        reviewStatus: "QUESTION_STUDIO_CONNECTED_REALISM_REMEDIATED" as const,
+        questionBankStatus: "NOT_STORED" as const,
+        questionBankWritable: false as const,
+        testEligibility: "INELIGIBLE" as const,
+        testEligible: false as const,
+        publiclyPublishable: false as const,
+        reviewOnly: true as const,
+        automaticStudentPublication: false as const,
+      }),
+      questionPackages: gapQuestions,
+      questions: gapQuestions,
+    });
+  }
   const result = generateMensurationLocalizedBatchV1({
     cpId: cpId as any,
     patternId: request.patternId,
