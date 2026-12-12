@@ -40,6 +40,8 @@ import {
   type Pnl001StandaloneDynamicLanguage,
 } from "./pnl-standalone-multilingual-dynamic-types";
 
+import { beautifyPnlPackageFractions } from "./pnl-display-fractions";
+
 export const PNL_001_STANDALONE_DYNAMIC_CP_IDS = [
   "PNL-CP-001",
   "PNL-CP-002",
@@ -367,6 +369,12 @@ export function getPnl001StandaloneDynamicCpIds(): readonly Pnl001StandaloneDyna
 }
 
 export function runPnl001StandaloneDynamicPipeline(
+  input: Pnl001StandaloneDynamicInput = {},
+): any {
+  return beautifyPnlPackageFractions(runPnl001StandaloneDynamicPipelineRaw(input));
+}
+
+function runPnl001StandaloneDynamicPipelineRaw(
   input: Pnl001StandaloneDynamicInput = {},
 ): any {
   const language = input.language ?? "en";
