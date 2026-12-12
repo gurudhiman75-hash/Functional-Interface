@@ -54,6 +54,8 @@ export function answerValue(answer: string): number | null {
   const t = answer
     .replace(/\\,|\\text\{[^}]*\}|\^\{?\d\}?|\$|\\mathrm\{[^}]*\}/g, " ")
     .replace(/[₹,]/g, "");
+  const frac = /\\frac\{\s*(\d+)\s*\}\{\s*(\d+)\s*\}/.exec(t);
+  if (frac) return Number(frac[1]) / Number(frac[2]);
   const root = /(\d+(?:\.\d+)?)?\s*(?:\\sqrt\{(\d+)\}|√\s*(\d+))/.exec(t);
   if (root) {
     const c = root[1] === undefined ? 1 : Number(root[1]);
@@ -100,6 +102,14 @@ export const WORDS: Record<string, L3> = {
   sqarea: { en: "square", hi: "वर्ग", pa: "ਵਰਗ" },
   dist: { en: "distance", hi: "दूरी", pa: "ਦੂਰੀ" },
   hyp: { en: "hypotenuse", hi: "कर्ण", pa: "ਕਰਨ" },
+  litre: { en: "litres", hi: "लीटर", pa: "ਲੀਟਰ" },
+  edge: { en: "edge", hi: "कोर", pa: "ਕੋਰ" },
+  brick: { en: "brick", hi: "ईंट", pa: "ਇੱਟ" },
+  wall: { en: "wall", hi: "दीवार", pa: "ਕੰਧ" },
+  cubes: { en: "cubes", hi: "घन", pa: "ਘਣ" },
+  perlayer: { en: "per layer", hi: "प्रति परत", pa: "ਪ੍ਰਤੀ ਪਰਤ" },
+  layers: { en: "layers", hi: "परतें", pa: "ਪਰਤਾਂ" },
+  waste: { en: "wasted", hi: "बेकार", pa: "ਬੇਕਾਰ" },
 };
 
 function words(text: string, lang: Lang): string {

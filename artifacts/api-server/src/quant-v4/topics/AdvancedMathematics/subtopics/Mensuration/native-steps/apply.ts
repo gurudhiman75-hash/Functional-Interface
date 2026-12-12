@@ -1,6 +1,7 @@
 import { LABELS, answerValue, numbersIn, renderSteps, unitsFromStem, type Lang } from "./native-steps-core";
 import { NATIVE_MODES, NATIVE_STEMS } from "./registry";
 import { objectIn } from "./stem-core";
+import { normalizeStem } from "./stem-norm";
 
 export interface NativeInput {
   solveMode: string;
@@ -12,7 +13,8 @@ export interface NativeInput {
 
 // Returns native steps, or null when the mode is not covered or the self-check
 // against the frozen answer fails (caller then keeps the old text).
-export function buildNativeSteps(input: NativeInput): { steps: string[]; stem: string | null } | null {
+export function buildNativeSteps(raw: NativeInput): { steps: string[]; stem: string | null } | null {
+  const input = { ...raw, stemEn: normalizeStem(raw.stemEn) };
   const mode = NATIVE_MODES[input.solveMode];
   if (!mode) return null;
   const nums = numbersIn(input.stemEn.replace(/\b1 cm (?=represents|for)/g, "").replace(/(?:Use|Take)\s+π\s*=\s*22\/7\.?/gi, ""));

@@ -6,6 +6,7 @@ import {
 } from "./localization/mensuration-localization-runtime-v1";
 import { buildNativeSteps } from "./native-steps/apply";
 import { texifyStem } from "./native-steps/stem-tex";
+import { localizeUnitWords } from "./native-steps/unit-words";
 
 export const MENSURATION_LEARNER_POLISH_AUTHORITY = "MENSURATION-NATIVE-STEPS-V1-SELF-CHECKED" as const;
 
@@ -27,10 +28,13 @@ export function polishMensurationQuestionV1(
     answerShown: question.answer,
   });
   if (!built) return question;
+  const lu = (t: string) => (question.language === "en" ? t : localizeUnitWords(t, question.language));
   return {
     ...question,
     stem: texifyStem(built.stem ?? question.stem),
-    explanation: { ...question.explanation, steps: built.steps },
+    answer: lu(question.answer),
+    options: question.options.map(lu),
+    explanation: { ...question.explanation, steps: built.steps.map(lu) },
   };
 }
 
