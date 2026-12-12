@@ -6,6 +6,8 @@ on:
     paths:
       - 'artifacts/api-server/src/quant-v4/topics/AdvancedMathematics/subtopics/Mensuration/native-steps/**'
       - 'artifacts/api-server/src/quant-v4/topics/AdvancedMathematics/subtopics/Mensuration/mensuration-learner-polish-v1.ts'
+      - 'artifacts/api-server/src/quant-v4/topics/AdvancedMathematics/subtopics/Mensuration/men-cp014-*'
+      - 'artifacts/api-server/src/quant-v4/topics/AdvancedMathematics/subtopics/Mensuration/mensuration-question-studio-standard-runtime-v3.ts'
   workflow_dispatch:
 
 concurrency:
@@ -36,3 +38,5 @@ jobs:
           set -euo pipefail
           pnpm --dir artifacts/api-server exec esbuild src/quant-v4/topics/AdvancedMathematics/subtopics/Mensuration/native-steps/native-steps-v1.test.ts --bundle --packages=external --platform=node --format=cjs --outfile=dist/quant-v4/mensuration-native-steps-v1.test.cjs
           node --test artifacts/api-server/dist/quant-v4/mensuration-native-steps-v1.test.cjs
+          pnpm --dir artifacts/api-server exec esbuild src/quant-v4/topics/AdvancedMathematics/subtopics/Mensuration/men-cp014-exam-gap-runtime.test.ts --bundle --packages=external --platform=node --format=cjs --outfile=dist/quant-v4/men-cp014.test.cjs
+          node --test artifacts/api-server/dist/quant-v4/men-cp014.test.cjs
