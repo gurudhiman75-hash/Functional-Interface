@@ -15,7 +15,7 @@ export function groupIndian(digits: string): string {
 
 /** ₹12000 -> ₹12,000. Already grouped amounts and decimals are kept as they are. */
 export function groupRupeeAmounts(text: string): string {
-  return text.replace(/₹(\d{4,})(?![\d,])(\.\d+)?/gu, (_m, digits: string, decimals?: string) =>
+  return text.replace(/₹(\d{4,})(?!\d|,\d)(\.\d+)?/gu, (_m, digits: string, decimals?: string) =>
     `₹${groupIndian(digits)}${decimals ?? ""}`);
 }
 
@@ -172,8 +172,22 @@ export function polishInterestStem(stem: string, language: InterestPolishLanguag
   return addDayCountNote(groupRupeeAmounts(unwrapPlainMathTokens(clear)), language);
 }
 
+const THIRDS: Readonly<Record<string, string>> = { "33": "\\frac{1}{3}", "67": "\\frac{2}{3}", "17": "\\frac{1}{6}", "83": "\\frac{5}{6}" };
+
+/**
+ * A percentage the frozen generator rounded to two places (33.33%, 16.67%, 2.67%) is really a
+ * third or a sixth. Show it the way exam papers do: 33 1/3 %, as a mixed fraction in LaTeX.
+ */
+export function roundedPercentAsMixedFraction(option: string): string {
+  const mt = /^(\\\()?(\d+)\.(33|67|17|83)\s*\\?%(\\\))?$/u.exec(option.trim());
+  if (!mt) return option;
+  const whole = mt[2] === "0" ? "" : mt[2];
+  const body = `${whole}${THIRDS[mt[3]!]}\\%`;
+  return mt[1] ? `\\(${body}\\)` : `$${body}$`;
+}
+
 export function polishInterestOption(option: string): string {
-  return groupRupeeAmounts(unwrapPlainMathTokens(option));
+  return roundedPercentAsMixedFraction(groupRupeeAmounts(unwrapPlainMathTokens(option)));
 }
 
 export function polishInterestExplanationLine(line: string): string {
