@@ -15,7 +15,7 @@ export function groupIndian(digits: string): string {
 
 /** ₹12000 -> ₹12,000. Already grouped amounts and decimals are kept as they are. */
 export function groupRupeeAmounts(text: string): string {
-  return text.replace(/₹(\d{4,})(?![\d,])(\.\d+)?/gu, (_m, digits: string, decimals?: string) =>
+  return text.replace(/₹(\d{4,})(?!\d|,\d)(\.\d+)?/gu, (_m, digits: string, decimals?: string) =>
     `₹${groupIndian(digits)}${decimals ?? ""}`);
 }
 
