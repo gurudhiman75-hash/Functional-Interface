@@ -10,9 +10,10 @@ import { CP009_MODES } from "./modes-cp009";
 import { CP010_MODES } from "./modes-cp010";
 import { CP011_MODES } from "./modes-cp011";
 import { CP011B_MODES } from "./modes-cp011b";
+import { CP012_MODES } from "./modes-cp012";
 import { CP008_MODES } from "./modes-cp008";
 
-export const NATIVE_MODES: Readonly<Record<string, ModeFn>> = Object.freeze({ ...CP001_MODES, ...CP002_MODES, ...CP003_MODES, ...CP004_MODES, ...CP005_MODES, ...CP006_MODES, ...CP007_MODES, ...CP008_MODES, ...CP009_MODES, ...CP010_MODES, ...CP011_MODES, ...CP011B_MODES });
+export const NATIVE_MODES: Readonly<Record<string, ModeFn>> = Object.freeze({ ...CP001_MODES, ...CP002_MODES, ...CP003_MODES, ...CP004_MODES, ...CP005_MODES, ...CP006_MODES, ...CP007_MODES, ...CP008_MODES, ...CP009_MODES, ...CP010_MODES, ...CP011_MODES, ...CP011B_MODES, ...CP012_MODES });
 
 import type { StemFn } from "./stem-core";
 import { CP001_STEMS } from "./stems-cp001";
@@ -26,5 +27,6 @@ import { CP008_STEMS } from "./stems-cp008";
 import { CP009_STEM_BY_PATTERN } from "./stems-cp009";
 import { CP010_STEMS } from "./stems-cp010";
 import { CP011_STEMS } from "./stems-cp011";
+import { CP012_STEMS } from "./stems-cp012";
 
-export const NATIVE_STEMS: Readonly<Record<string, StemFn>> = Object.freeze({ ...CP001_STEMS, ...CP002_STEMS, ...CP003_STEMS, ...CP004_STEMS, ...CP005_STEMS, ...CP006_STEMS, ...CP007_STEMS, ...CP008_STEMS, ...CP009_STEM_BY_PATTERN, ...CP010_STEMS, ...CP011_STEMS });
+export const NATIVE_STEMS: Readonly<Record<string, StemFn>> = Object.freeze({ ...CP001_STEMS, ...CP002_STEMS, ...CP003_STEMS, ...CP004_STEMS, ...CP005_STEMS, ...CP006_STEMS, ...CP007_STEMS, ...CP008_STEMS, ...CP009_STEM_BY_PATTERN, ...CP010_STEMS, ...CP011_STEMS, ...CP012_STEMS });
