@@ -239,7 +239,7 @@ Object.assign(CP009_MODES, {
     return sp({
       given: [`\\text{§radius_up§} = ${sh(x)}\\%`],
       asked: T("percentage increase in surface area", "पृष्ठीय क्षेत्रफल में प्रतिशत वृद्धि", "ਸਤ੍ਹਾ ਦੇ ਖੇਤਰਫਲ ਵਿੱਚ ਪ੍ਰਤੀਸ਼ਤ ਵਾਧਾ"),
-      why: T("Area goes as r². Take the new radius as a multiple of the old one, then square it.", "क्षेत्रफल r² के अनुपात में बदलता है। नई त्रिज्या को पुरानी का गुणज लेकर उसका वर्ग कीजिए।", "ਖੇਤਰਫਲ r² ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਬਦਲਦਾ ਹੈ। ਨਵੇਂ ਅਰਧ-ਵਿਆਸ ਨੂੰ ਪੁਰਾਣੇ ਦਾ ਗੁਣਜ ਲੈ ਕੇ ਉਸ ਦਾ ਵਰਗ ਕਰੋ।"),
+      why: T("Area goes as r². Take the new radius as a multiple of the old one, then square it.", "क्षेत्रफल r² के अनुपात में बदलता है। नई त्रिज्या को पुरानी त्रिज्या का गुणज लेकर उसका वर्ग कीजिए।", "ਖੇਤਰਫਲ r² ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਬਦਲਦਾ ਹੈ। ਨਵੇਂ ਅਰਧ-ਵਿਆਸ ਨੂੰ ਪੁਰਾਣੇ ਦਾ ਗੁਣਜ ਲੈ ਕੇ ਉਸ ਦਾ ਵਰਗ ਕਰੋ।"),
       lines: [`r' = ${sh(m)}\\,r`, `S' = (${sh(m)})^{2} S = ${sh(m * m)}\\,S`, `\\text{§inc§} = (${sh(m * m)} - 1) \\times 100 = ${sh(out)}\\%`],
       value: out,
     });
@@ -252,7 +252,7 @@ Object.assign(CP009_MODES, {
     return sp({
       given: [`\\text{§radius_up§} = ${sh(x)}\\%`],
       asked: T("percentage increase in volume", "आयतन में प्रतिशत वृद्धि", "ਆਇਤਨ ਵਿੱਚ ਪ੍ਰਤੀਸ਼ਤ ਵਾਧਾ"),
-      why: T("Volume goes as r³. Take the new radius as a multiple of the old one, then cube it.", "आयतन r³ के अनुपात में बदलता है। नई त्रिज्या को पुरानी का गुणज लेकर उसका घन कीजिए।", "ਆਇਤਨ r³ ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਬਦਲਦਾ ਹੈ। ਨਵੇਂ ਅਰਧ-ਵਿਆਸ ਨੂੰ ਪੁਰਾਣੇ ਦਾ ਗੁਣਜ ਲੈ ਕੇ ਉਸ ਦਾ ਘਣ ਕਰੋ।"),
+      why: T("Volume goes as r³. Take the new radius as a multiple of the old one, then cube it.", "आयतन r³ के अनुपात में बदलता है। नई त्रिज्या को पुरानी त्रिज्या का गुणज लेकर उसका घन कीजिए।", "ਆਇਤਨ r³ ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਬਦਲਦਾ ਹੈ। ਨਵੇਂ ਅਰਧ-ਵਿਆਸ ਨੂੰ ਪੁਰਾਣੇ ਦਾ ਗੁਣਜ ਲੈ ਕੇ ਉਸ ਦਾ ਘਣ ਕਰੋ।"),
       lines: [`r' = ${sh(m)}\\,r`, `V' = (${sh(m)})^{3} V = ${sh(Math.round(m ** 3 * 1e6) / 1e6)}\\,V`, `\\text{§inc§} = (${sh(Math.round(m ** 3 * 1e6) / 1e6)} - 1) \\times 100 = ${sh(Math.round(out * 1e4) / 1e4)}\\%`],
       value: out,
     });

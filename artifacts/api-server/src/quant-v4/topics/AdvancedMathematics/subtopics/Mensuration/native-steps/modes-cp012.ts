@@ -210,7 +210,8 @@ export function recastSpec(stem: string, ansLen: string | undefined, pOverride?:
   const tot = (S: Side, k: number, side: "src" | "tgt") => {
     const m = unM(side);
     const body = bothPi ? totalTex(k, S.pi) : sh(k);
-    return m ? `${body}${S.pi && bothPi ? " " : ""}${m > 1 ? `${symU}^{${m}}` : symU}` : body;
+    const sym2 = m > 1 ? `${symU}^{${m}}` : symU;
+    return m ? (body === "1" ? sym2 : `${body}${S.pi && bothPi ? " " : ""}${sym2}`) : body;
   };
   lines.push(`${A.line} = ${tot(A, ka, "src")}`);
   lines.push(`${B.line} = ${tot(B, kb, "tgt")}`);
@@ -245,13 +246,13 @@ export function recastSpec(stem: string, ansLen: string | undefined, pOverride?:
   const xPow = mUnk > 1 ? `${sym}^{${mUnk}}` : sym;
   const piStay = bothPi && A.pi;
   const rhsTex = `${sh(target)}`;
-  lines.push(`${sh(coef)}${xPow} = ${sh(target)}${piStay ? "" : ""}`.replace(/^/, piStay ? "" : ""));
+  lines.push(`${coef === 1 ? "" : sh(coef)}${xPow} = ${sh(target)}`);
   const raw = (target / coef);
   const val = mUnk === 1 ? raw : raw ** (1 / mUnk);
   void rhsTex;
   // show the π cancelling when both sides have it
-  if (piStay) lines.splice(lines.length - 1, 1, `${sh(coef)}\\pi ${xPow} = ${sh(target)}\\pi \\Rightarrow ${sh(coef)}${xPow} = ${sh(target)}`);
-  lines.push(`${xPow} = \\frac{${sh(target)}}{${sh(coef)}} = ${sh(raw)}`);
+  if (piStay) lines.splice(lines.length - 1, 1, coef === 1 ? `${xPow}\\pi = ${sh(target)}\\pi \\Rightarrow ${xPow} = ${sh(target)}` : `${sh(coef)}\\pi ${xPow} = ${sh(target)}\\pi \\Rightarrow ${sh(coef)}${xPow} = ${sh(target)}`);
+  if (coef !== 1) lines.push(`${xPow} = \\frac{${sh(target)}}{${sh(coef)}} = ${sh(raw)}`);
   let res = val;
   if (mUnk > 1) lines.push(`${sym} = ${mUnk === 2 ? "\\sqrt{" : "\\sqrt[3]{"}${sh(raw)}} = ${sh(val)}${dp === undefined ? "" : ` \\approx ${rnd(val).toFixed(dp)}`}`);
   else if (dp !== undefined) lines.push(`${sym} \\approx ${rnd(val).toFixed(dp)}`);
