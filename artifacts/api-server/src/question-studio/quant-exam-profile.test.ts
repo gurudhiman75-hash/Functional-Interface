@@ -4,6 +4,7 @@ import test from "node:test";
 import {
   allocateQuantDifficultyCounts,
   buildQuantExamProfilePlan,
+  generateProfiledQuantBatch,
   resolveQuantExamProfile,
   scoreQuantQuestionForProfile,
 } from "./quant-exam-profile";
@@ -121,4 +122,81 @@ test("source-constrained input cannot invent missing CP availability", () => {
     requestedDifficulty: "Mixed", count: 1, seed: "source-missing-cp",
     selectedCpIds: ["UNKNOWN"], supportedDifficultiesByCp: {},
   }), (error: any) => error.code === "SOURCE_DIFFICULTY_UNAVAILABLE");
+});
+
+const pnlCoreCpIds = Array.from({ length: 6 }, (_, i) => `PNL-CP-00${i + 1}`);
+
+async function testProfitLossBatch(count: number, options: {
+  packageId?: string;
+  availableCpIds?: string[];
+  selectedCpIds?: string[];
+  questionLanguageId?: string;
+  patternId?: string;
+} = {}) {
+  const candidateRequests: Array<string | undefined> = [];
+  const result = await generateProfiledQuantBatch({
+    request: {
+      engineId: "quant-v4",
+      packageId: options.packageId ?? "PNL-001-REVIEW",
+      difficulty: "Medium",
+      language: "en",
+      count,
+      seed: "pnl-coverage-regression",
+      questionLanguageId: options.questionLanguageId,
+      patternId: options.patternId,
+    },
+    selectedCpIds: options.selectedCpIds ?? [],
+    availableCpIds: options.availableCpIds ?? pnlCoreCpIds,
+    examProfileId: "SSC_CGL_T1",
+    count,
+    generateCandidateBatch: async (request) => {
+      candidateRequests.push(request.canonicalProblemId);
+      return { questions: Array.from({ length: request.count ?? 0 }, (_, index) => ({
+        questionId: `${request.seed}:${index}`,
+        canonicalProblemId: request.canonicalProblemId,
+        text: (request.canonicalProblemId ?? pnlCoreCpIds[0]) === pnlCoreCpIds[0]
+          ? "salary income marks"
+          : "selling price",
+      })) };
+    },
+  });
+  return { ...result, candidateRequests };
+}
+
+for (const packageId of ["PNL-001", "PNL-001-REVIEW", "PNL-002"]) {
+  test(`${packageId} Chapter Mix reserves places for every registered checkpoint`, async () => {
+    const cpIds = packageId === "PNL-002" ? ["PNL2-CP-001", "PNL2-CP-002", "PNL2-CP-003"] : pnlCoreCpIds;
+    for (const count of [cpIds.length, 10, 25]) {
+      const result = await testProfitLossBatch(count, { packageId, availableCpIds: cpIds });
+      assert.equal(result.questions.length, count);
+      assert.deepEqual([...new Set(result.candidateRequests)].sort(), cpIds);
+      for (const cpId of cpIds) {
+        const actual = result.questions.filter((question) => question.canonicalProblemId === cpId).length;
+        assert.equal(actual, result.plan.cpCounts[cpId]);
+        assert.ok(actual >= Math.floor(count / cpIds.length));
+        assert.ok(actual <= Math.ceil(count / cpIds.length));
+      }
+    }
+  });
+}
+
+test("small Profit & Loss mixes cover distinct CPs and replay deterministically", async () => {
+  const first = await testProfitLossBatch(4);
+  const second = await testProfitLossBatch(4);
+  assert.equal(new Set(first.questions.map((question) => question.canonicalProblemId)).size, 4);
+  assert.deepEqual(first.questions, second.questions);
+});
+
+test("explicit checkpoint, exact type, and unrelated chapter requests keep their scope", async () => {
+  const selected = await testProfitLossBatch(6, { selectedCpIds: [pnlCoreCpIds[4]] });
+  assert.deepEqual(selected.plan.cpCounts, { "PNL-CP-005": 6 });
+  for (const options of [
+    { questionLanguageId: "PNL-QL-150" },
+    { patternId: "PNL-CP-006" },
+    { packageId: "AVG-001", availableCpIds: ["AVG-CP-001", "AVG-CP-007"] },
+  ]) {
+    const result = await testProfitLossBatch(6, options);
+    assert.deepEqual(result.plan.cpCounts, { __chapter_mix__: 6 });
+    assert.deepEqual(result.candidateRequests, [undefined]);
+  }
 });

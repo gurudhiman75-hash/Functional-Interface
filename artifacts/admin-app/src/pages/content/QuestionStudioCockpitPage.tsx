@@ -1482,7 +1482,9 @@ export function QuestionStudioCockpitPage() {
                   <p className="mt-0.5 text-[11px] text-muted-foreground">
                     {selectedCpIds.size > 0
                       ? `${selectedCpIds.size} of ${availableCpIds.length} CPs selected`
-                      : `No explicit CP filter · chapter mix uses all ${availableCpIds.length} CPs`}
+                      : ['PNL-001', 'PNL-001-REVIEW', 'PNL-002'].includes(activePackage.packageId)
+                        ? `Chapter mix covers all ${availableCpIds.length} CPs when you request at least ${availableCpIds.length} questions per language`
+                        : 'No explicit CP filter · not every CP is guaranteed in a batch'}
                     {cpSearch.trim() ? ` · ${visibleCpIds.length} shown` : ''}
                   </p>
                 </div>

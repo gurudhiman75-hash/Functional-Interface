@@ -367,6 +367,7 @@ export function buildQuantExamProfilePlan(input: {
   count: number;
   seed?: string;
   selectedCpIds?: readonly string[];
+  chapterMixCpIds?: readonly string[];
   supportedDifficultiesByCp?: Readonly<Record<string, readonly QuantProfileDifficulty[]>>;
 }): QuantExamProfilePlan {
   const profile = resolveQuantExamProfile(input.examProfileId ?? input.exam);
@@ -387,7 +388,13 @@ export function buildQuantExamProfilePlan(input: {
       };
   const seed = text(input.seed)
     || `${profile.id}:${Date.now()}:${randomUUID()}`;
-  const selectedCpIds = [...new Set((input.selectedCpIds ?? []).map((value) => text(value)).filter(Boolean))];
+  const explicitCpIds = [...new Set((input.selectedCpIds ?? []).map(text).filter(Boolean))];
+  const mixCpIds = [...new Set((input.chapterMixCpIds ?? []).map(text).filter(Boolean))];
+  // Pin automatic slots before ranking. For small batches choose a seeded subset,
+  // instead of overflowing the request or always favoring the earliest CP IDs.
+  const selectedCpIds = explicitCpIds.length > 0
+    ? explicitCpIds
+    : shuffleQuantProfileItems(mixCpIds, `${seed}:chapter-mix`).slice(0, input.count);
 
   if (selectedCpIds.length > input.count) {
     throw Object.assign(
@@ -473,6 +480,7 @@ export async function generateProfiledQuantBatch(input: {
   request: QuestionStudioGenerationRequest;
   count: number;
   selectedCpIds: readonly string[];
+  availableCpIds?: readonly string[];
   examProfileId?: unknown;
   difficultyPreset?: unknown;
   difficultyDistribution?: unknown;
@@ -498,6 +506,15 @@ export async function generateProfiledQuantBatch(input: {
     );
     sourceBands = Object.fromEntries(input.selectedCpIds.map(cpId => [cpId, listTrg001CpSupportedDifficulties(cpId)]));
   }
+  const packageId = input.request.packageId;
+  // Only these registered packages opt in. Other chapters (including
+  // checkpoints marked "on request") keep their existing Chapter Mix rules.
+  const balancedProfitLossMix =
+    (packageId === "PNL-001" || packageId === "PNL-001-REVIEW" || packageId === "PNL-002")
+    && input.selectedCpIds.length === 0
+    && !input.request.canonicalProblemId
+    && !input.request.questionLanguageId
+    && !/^PNL2?-(?:CP|QL)-/i.test(input.request.patternId ?? "");
   const plan = buildQuantExamProfilePlan({
     exam: input.request.exam,
     examProfileId: input.examProfileId,
@@ -507,6 +524,7 @@ export async function generateProfiledQuantBatch(input: {
     count: input.count,
     seed: input.request.seed,
     selectedCpIds: input.selectedCpIds,
+    chapterMixCpIds: balancedProfitLossMix ? input.availableCpIds : undefined,
     supportedDifficultiesByCp: sourceBands,
   });
 
