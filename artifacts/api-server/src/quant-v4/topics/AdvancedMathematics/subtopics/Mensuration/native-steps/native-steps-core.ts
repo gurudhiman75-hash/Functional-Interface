@@ -57,6 +57,9 @@ export function answerValue(answer: string): number | null {
   const t = answer
     .replace(/\\,|\\text\{[^}]*\}|\^\{?\d\}?|\$|\\mathrm\{[^}]*\}/g, " ")
     .replace(/[₹,]/g, "");
+  // (2450π/3): the π sits in the numerator
+  const piNum = /(\d+(?:\.\d+)?)\s*(?:\\pi|π)\s*\/\s*(\d+)/.exec(t);
+  if (piNum) return (Number(piNum[1]) / Number(piNum[2])) * Math.PI;
   const frac = /\\frac\{\s*(\d+)\s*\}\{\s*(\d+)\s*\}\s*(\\pi|π)?/.exec(t);
   if (frac) return (Number(frac[1]) / Number(frac[2])) * (frac[3] ? Math.PI : 1);
   // plain "3168/7", "686/3π": the π belongs to the whole fraction
@@ -87,6 +90,10 @@ export const WORDS: Record<string, L3> = {
   sides: { en: "sides", hi: "भुजाएँ", pa: "ਭੁਜਾਵਾਂ" },
   largest: { en: "largest side", hi: "सबसे बड़ी भुजा", pa: "ਸਭ ਤੋਂ ਵੱਡੀ ਭੁਜਾ" },
   smallest: { en: "smallest side", hi: "सबसे छोटी भुजा", pa: "ਸਭ ਤੋਂ ਛੋਟੀ ਭੁਜਾ" },
+  litres: { en: "litres", hi: "लीटर", pa: "ਲੀਟਰ" },
+  rise: { en: "rise", hi: "वृद्धि", pa: "ਵਾਧਾ" },
+  room: { en: "room left", hi: "बची जगह", pa: "ਬਚੀ ਥਾਂ" },
+  over: { en: "overflow", hi: "बहा पानी", pa: "ਡੁੱਲ੍ਹਿਆ ਪਾਣੀ" },
   loss: { en: "loss", hi: "नुकसान", pa: "ਨੁਕਸਾਨ" },
   before: { en: "before", hi: "पहले", pa: "ਪਹਿਲਾਂ" },
   after: { en: "after", hi: "बाद में", pa: "ਬਾਅਦ ਵਿੱਚ" },
