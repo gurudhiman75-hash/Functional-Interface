@@ -613,6 +613,9 @@ router.post(
           request: generationRequest,
           count,
           selectedCpIds,
+          availableCpIds: runtimeMode === "DYNAMIC_CANDIDATE"
+            ? selectedPackage?.dynamicCandidateCpIds ?? selectedPackage?.cpIds
+            : selectedPackage?.cpIds,
           examProfileId: req.body?.examProfileId,
           difficultyPreset: req.body?.difficultyPreset,
           difficultyDistribution: req.body?.difficultyDistribution,

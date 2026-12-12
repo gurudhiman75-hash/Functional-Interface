@@ -139,6 +139,9 @@ export async function executeUniversalStudioCompute(
       request,
       count: input.count,
       selectedCpIds: input.selectedCpIds,
+      availableCpIds: request.runtimeMode === "DYNAMIC_CANDIDATE"
+        ? pkg.dynamicCandidateCpIds ?? pkg.cpIds
+        : pkg.cpIds,
       examProfileId: input.examProfileId,
       difficultyPreset: input.difficultyPreset,
       difficultyDistribution: input.difficultyDistribution,
