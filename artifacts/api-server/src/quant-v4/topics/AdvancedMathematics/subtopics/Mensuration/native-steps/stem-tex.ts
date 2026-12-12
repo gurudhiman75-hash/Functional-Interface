@@ -11,6 +11,6 @@ function texifyPlain(text: string): string {
 export function texifyStem(stem: string): string {
   return stem
     .split(/(\$[^$]*\$)/g)
-    .map((part, i) => (i % 2 === 1 ? part : texifyPlain(part)))
+    .map((part, i) => (i % 2 === 1 ? part : texifyPlain(part).replace(/\b([A-Za-z]{3,}) \1\b/g, "$1")))
     .join("");
 }
