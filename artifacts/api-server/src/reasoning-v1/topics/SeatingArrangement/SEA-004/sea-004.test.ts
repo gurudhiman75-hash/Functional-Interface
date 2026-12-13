@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { reasoningV1QuestionStudioAdapter } from "../../../../question-studio/engines/reasoning-v1-adapter";
+import { generateSea004QuestionStudioBatch } from "./question-studio-integration";
 import { SEA_004_QL_IDS } from "./runtime";
 
 /* Independent re-implementation of the clue semantics (seat 0 = left end). */
@@ -62,7 +63,9 @@ let checked = 0;
 for (const language of ["en", "hi", "pa"] as const) {
   for (const qlId of SEA_004_QL_IDS) {
     for (let seed = 1; seed <= (qlId === "SEA-QL-059" || qlId === "SEA-QL-060" ? 6 : 30); seed++) {
-      const r: any = await (reasoningV1QuestionStudioAdapter as any).generate({ packageId: "SEA-004", patternId: qlId, count: 1, language, seed: `t${seed}` });
+      // the earlier SEA-004 pool, called directly: Question Studio now serves SEA-004 from the
+      // seating-v2 builder, which seating-v2-exam-standard.test.ts proves
+      const r: any = await (generateSea004QuestionStudioBatch as any)({ packageId: "SEA-004", patternId: qlId, count: 1, language, seed: `t${seed}` });
       const q = r.questions[0];
       const sp = q.structuredPrompt;
       const n = sp.n;

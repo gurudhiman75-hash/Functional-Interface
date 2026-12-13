@@ -1,0 +1,42 @@
+name: Validate seating arrangement passages
+
+on:
+  pull_request:
+    branches: [New-main]
+    paths:
+      - "artifacts/api-server/src/reasoning-v1/shared/seating-v2/**"
+      - "artifacts/api-server/src/reasoning-v1/topics/SeatingArrangement/question-studio-v2.ts"
+      - "artifacts/api-server/src/question-studio/shared-generation-engine.ts"
+      - "artifacts/api-server/src/question-studio/engines/reasoning-v1-adapter.ts"
+      - ".github/workflows/seating-arrangement-exam-standard.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: seating-exam-standard-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  seating-proofs:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: corepack enable
+      - run: pnpm install --frozen-lockfile
+      - name: Bundle seating re-solve proof
+        run: >-
+          pnpm --dir artifacts/api-server exec esbuild
+          src/reasoning-v1/shared/seating-v2/seating-v2-exam-standard.test.ts
+          --bundle --platform=node --format=esm
+          --outfile=dist/reasoning-v1/seating-v2-exam-standard.test.mjs
+      - name: Re-solve every seating passage from its printed text
+        env:
+          SEATING_SEEDS: "12"
+        run: node artifacts/api-server/dist/reasoning-v1/seating-v2-exam-standard.test.mjs
+      - name: Check patch whitespace
+        run: git diff --check
