@@ -87,7 +87,7 @@ function linearPairDiagram(given: number): GeoDiagramModel {
 }
 
 function generateVertical(seed: string): Phase1PrototypeQuestion {
-  const values = [35, 45, 52, 68, 75] as const;
+  const values = [35, 45, 52, 68, 75, 40, 60, 70, 100, 110, 120, 130] as const;
   const given = values[variantIndex(seed, values.length)]!;
   const clueIds = ["LINES_AC_BD_INTERSECT_AT_O", "ANGLE_AOB_GIVEN"] as const;
   const expected = `${given}°`;
@@ -117,8 +117,8 @@ function generateVertical(seed: string): Phase1PrototypeQuestion {
     stem: `Lines AC and BD intersect at O. If ∠AOB = ${given}°, find ∠COD.`,
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      "∠AOB and ∠COD are opposite angles formed by the same two intersecting lines.",
-      `Vertically opposite angles are equal, so ∠COD = ${given}°.`,
+      "∠AOB and ∠COD are vertically opposite angles.",
+      `Vertically opposite angles are equal. So ∠COD = ${given}°.`,
     ]),
     theoremTrace, proofEvents, displayedClueIds: clueIds,
     minimalityProof: proveClueMinimality(clueIds, solve, expected),
@@ -130,7 +130,7 @@ function generateVertical(seed: string): Phase1PrototypeQuestion {
 }
 
 function generateLinearPair(seed: string): Phase1PrototypeQuestion {
-  const values = [32, 45, 58, 72, 110] as const;
+  const values = [32, 45, 58, 72, 110, 30, 50, 65, 75, 100, 125, 140] as const;
   const given = values[variantIndex(seed, values.length)]!;
   const missing = 180 - given;
   const clueIds = ["A_O_C_ARE_COLLINEAR", "ANGLE_AOB_GIVEN"] as const;
@@ -157,7 +157,7 @@ function generateLinearPair(seed: string): Phase1PrototypeQuestion {
     stem: `A, O and C lie on one straight line. If ∠AOB = ${given}°, find ∠BOC.`,
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      "AOC is a straight line, so ∠AOB and ∠BOC form a linear pair and add to 180°.",
+      "Angles on a straight line add up to 180°.",
       `Therefore ∠BOC = 180° − ${given}° = ${missing}°.`,
     ]),
     theoremTrace, proofEvents, displayedClueIds: clueIds,
