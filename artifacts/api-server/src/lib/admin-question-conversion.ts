@@ -320,6 +320,13 @@ export function normalizeGeneratedQuestionPayload(
   const difficulty =
     asText(payload.difficultyLabel) || asText(payload.difficulty) || "Medium";
   const visualContent = spatialVisualContent(payload);
+  // Only carry a bound solution diagram in the answer model, never in the stem.
+  const trig = payload.packageId === "TRG-001" || payload.packageId === "TRG-002";
+  const diagram = asRecord(payload.solutionDiagram ?? asRecord(payload.answerModel).solutionDiagram);
+  const storeDiagram = payload.packageId === "TRG-002" &&
+    diagram.kind === "TRG002_HEIGHTS_DISTANCES" && diagram.version === 2 &&
+    diagram.disclosure === "AFTER_ATTEMPT" && typeof payload.questionLanguageId === "string" &&
+    diagram.qlId === payload.questionLanguageId;
   const options = visualContent?.optionImages
     ? visualContent.optionImages
     : Array.isArray(payload.options)
@@ -356,6 +363,7 @@ export function normalizeGeneratedQuestionPayload(
       kind: "single_choice",
       correctIndex,
       correctOptionKey: optionKey(correctIndex),
+      ...(storeDiagram ? { solutionDiagram: diagram } : {}),
       canonicalAnswer:
         payload.canonicalAnswer ?? payload.answer ?? options[correctIndex],
       generation: {
@@ -365,6 +373,10 @@ export function normalizeGeneratedQuestionPayload(
         packageId: payload.packageId ?? null,
         patternId: payload.patternId ?? null,
         qlId: payload.qlId ?? generationContext.qlId ?? null,
+        ...(trig ? {
+          questionLanguageId: payload.questionLanguageId ?? payload.qlId ?? null,
+          canonicalProblemId: payload.canonicalProblemId ?? payload.cpId ?? null,
+        } : {}),
         sourceChapterId: payload.sourceChapterId ?? generationContext.sourceChapterId ?? null,
         solveMode: payload.solveMode ?? generationContext.solveMode ?? null,
         semanticClass: payload.canonicalAnswer ?? generationContext.semanticClass ?? null,

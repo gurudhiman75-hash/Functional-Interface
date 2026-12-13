@@ -1,3 +1,6 @@
+import {paperForm,formChoices} from "../exam-forms";
+import {translator,editTrig, diagramHint} from "../trig-paper";
+import {trigMath} from "../trig-math";
 import { Buffer } from "node:buffer";
 
 import { generateTrg002V4CandidateQuestion } from "./exam-readiness-v4-candidate";
@@ -172,42 +175,6 @@ function suppressAnswerEquivalentDerivedHelpers(diagram: AnyRecord, answer: stri
   return diagram;
 }
 
-function splitSentences(value: unknown) {
-  return String(value ?? "").replace(/\s+/gu, " ").trim().split(/(?<=[.!?])\s*/u).map((part) => part.trim()).filter(Boolean);
-}
-
-function isWorkedEquation(sentence: string) {
-  const trigToken = /\b(?:tan|sin|cos|cot)(?=\s*(?:\d|°|θ|\())/iu;
-  return trigToken.test(sentence) || /⇒/u.test(sentence) || (/=/u.test(sentence) && !/^\s*let\b/iu.test(sentence));
-}
-
-function geometryCue(diagram: AnyRecord, stem: string) {
-  const segments = diagram.segments ?? [];
-  const points = diagram.points ?? [];
-  const support = segments.some((segment: AnyRecord) => ["LADDER", "WIRE"].includes(String(segment.semanticKind ?? segment.kind ?? "")));
-  const shadowEndpoints = points.filter((point: AnyRecord) => /shadow/i.test(String(point.id ?? ""))).length;
-  const eyeLevel = segments.some((segment: AnyRecord) => String(segment.kind) === "EYE_LEVEL")
-    && points.some((point: AnyRecord) => /^H\d*$/u.test(String(point.label ?? "")));
-  if (/shadow/iu.test(stem)) return shadowEndpoints >= 2
-    ? "The two shadow endpoints are separate right-triangle states; match each sun angle to its own shadow."
-    : "The vertical object and its shadow are the perpendicular legs of the working right triangle.";
-  if (support) return "The wall/object is perpendicular to the ground and the ladder/wire is the hypotenuse of the working right triangle.";
-  if (eyeLevel) return "Use the visible eye-level helper and the rise/drop from that level in the tangent triangle.";
-  const sights = segments.filter((segment: AnyRecord) => String(segment.kind) === "SIGHT_LINE").length;
-  if (sights >= 2) return "Treat each sight line as its own observation triangle and link the triangles through the shared height or ground relation.";
-  return "Use the bold vertical and horizontal segments as the perpendicular legs; the blue segment is the line of sight.";
-}
-
-function teachingCues(english: AnyRecord, diagram: AnyRecord) {
-  const steps = (english.explanation?.steps ?? []).flatMap((step: AnyRecord) => splitSentences(step?.body));
-  const worked = steps.find(isWorkedEquation) ?? steps.find((sentence: string) => /\blet\s/iu.test(sentence)) ?? steps[0] ?? "Use the marked right triangle.";
-  return [
-    { kind: "GEOMETRY", text: geometryCue(diagram, english.stem) },
-    { kind: "RULE", text: String(english.explanation?.keyRule ?? "Use the applicable trigonometric ratio.").trim() },
-    { kind: "CALCULATION", text: worked },
-  ];
-}
-
 function addQl037WallAngleOverlay(diagram: AnyRecord) {
   const contact = (diagram.points ?? []).find((point: AnyRecord) => point.id === "wall-contact");
   const wallBase = (diagram.points ?? []).find((point: AnyRecord) => point.id === "wall-base");
@@ -232,7 +199,7 @@ function addQl037WallAngleOverlay(diagram: AnyRecord) {
   }];
 }
 
-function approvedTeachingDiagram(qlId: string, english: AnyRecord) {
+function approvedTeachingDiagram(qlId: string, english: AnyRecord, language: Trg002V4StudioLanguage, paper: ReturnType<typeof editTrig>) {
   const dimensioned = applyTrg002V4ReviewDimensions({
     qlId,
     diagram: { ...english.solutionDiagram, measurementArrows: [] },
@@ -251,7 +218,11 @@ function approvedTeachingDiagram(qlId: string, english: AnyRecord) {
     topology: english.v4ExamReadiness?.spatialTopology,
   });
   if (qlId === "TRG-002-QL-037") addQl037WallAngleOverlay(pedagogic.diagram);
-  const cues = teachingCues(english, pedagogic.diagram);
+  const cues = [
+    { kind: "GEOMETRY", text: diagramHint(qlId, language, english.stem) },
+    { kind: "RULE", text: paper.cueRule },
+    { kind: "CALCULATION", text: paper.cueStep },
+  ];
   pedagogic.diagram.pedagogicTeachingCues = cues;
   pedagogic.diagram.pedagogicDiagramAudit = {
     ...(pedagogic.diagram.pedagogicDiagramAudit ?? {}),
@@ -266,7 +237,7 @@ function sourceQuestion(qlId: string, seed: string, language: Trg002V4StudioLang
   const english: AnyRecord = generateTrg002V4EnglishAuthorityQuestion(qlId, seed);
   const localized: AnyRecord = language === "en"
     ? english
-    : generateTrg002V4CandidateQuestion(qlId, seed, language === "hi" ? "hi-IN" : "pa-IN");
+    : generateTrg002V4CandidateQuestion(qlId, seed, language === "hi" ? "hi-IN" : "pa-IN", english.stem);
   const cpId = trg002ProductionCpForId(qlId);
   const approved: AnyRecord = applyTrg002V4ApprovedLifecycle({ ...localized, cpId, qlId }) as AnyRecord;
   return { english, question: approved };
@@ -317,7 +288,7 @@ function encodeBase64Url(value: string) {
     .replace(/=+$/gu, "");
 }
 
-function buildV4ExamTreeExplanation(question: AnyRecord, solutionDiagram: AnyRecord) {
+function buildV4ExamTreeExplanation(question: AnyRecord, solutionDiagram: AnyRecord, worked: string) {
   const directivePayload = {
     version: 2,
     qlId: question.qlId,
@@ -330,12 +301,7 @@ function buildV4ExamTreeExplanation(question: AnyRecord, solutionDiagram: AnyRec
   if (encoded.length > TRG_002_EXAMTREE_MAX_ENCODED_LENGTH) {
     throw new Error(`${question.qlId}: V4 ExamTree solution directive exceeds ${TRG_002_EXAMTREE_MAX_ENCODED_LENGTH} encoded characters.`);
   }
-  const structured = question.explanation ?? {};
-  return [
-    `Core rule: ${String(structured.keyRule ?? "")}`,
-    ...(structured.steps ?? []).map((step: AnyRecord) => `${String(step.title ?? "Step")}: ${String(step.body ?? "")}`),
-    structured.shortcut ? `Shortcut: ${String(structured.shortcut)}` : "",
-    (structured.traps ?? []).length ? `Common trap: ${(structured.traps ?? []).join(" ")}` : "",
+  return [worked,
     `${TRG_002_EXAMTREE_DIRECTIVE_PREFIX}${encoded}]]`,
   ].filter(Boolean).join("\n\n");
 }
@@ -346,10 +312,13 @@ function optionDisplay(option: any) {
 
 function questionStudioPreview(qlId: string, seed: string, language: Trg002V4StudioLanguage, index: number, count: number) {
   const { english, question } = sourceQuestion(qlId, seed, language);
-  const diagram = approvedTeachingDiagram(qlId, english);
+  const form = paperForm(qlId,seed,english.stem,translator(language));
+  const answer = form?.choices[0] ?? question.answer;
+  const paper = editTrig(qlId,question,language,answer,english.stem,form);
+  const diagram = approvedTeachingDiagram(qlId, english, language, paper);
   const solutionDiagram = storagePayload(question, diagram);
-  const options = (question.options ?? []).map(optionDisplay);
-  const explanation = buildV4ExamTreeExplanation(question, solutionDiagram);
+  const options = (form ? formChoices(form,question.correctIndex) : question.options.map(optionDisplay)).map(trigMath);
+  const explanation = buildV4ExamTreeExplanation(question, solutionDiagram, paper.worked);
   const cpId = trg002ProductionCpForId(qlId);
   const answerModel = {
     kind: "single_choice",
@@ -360,16 +329,16 @@ function questionStudioPreview(qlId: string, seed: string, language: Trg002V4Stu
   const preview = {
     id: `${qlId}:${language}:${seed}`,
     questionId: `${qlId}:${language}:${seed}`,
-    text: question.stem,
-    stem: question.stem,
+    text: paper.stem,
+    stem: paper.stem,
     options,
     correct: question.correctIndex,
     correctIndex: question.correctIndex,
-    answer: question.answer,
-    canonicalAnswer: { kind: "symbolic", value: question.answer, display: question.answer, rendered: question.answer, rounding: "exact" },
+    answer: options[question.correctIndex],
+    canonicalAnswer: { kind: "symbolic", value: answer, display: options[question.correctIndex], rendered: options[question.correctIndex], rounding: "exact" },
     answerModel,
     explanation,
-    packageExplanation: question.explanation,
+    packageExplanation: paper.explanation,
     section: "Quant",
     topic: "Advanced Mathematics",
     subtopic: "Trigonometry — Heights & Distances",
@@ -380,22 +349,22 @@ function questionStudioPreview(qlId: string, seed: string, language: Trg002V4Stu
     seed,
     patternId: "TRG-002",
     runtimeMode: "RELEASED",
-    reviewStatus: "HUMAN_APPROVED_V4",
-    humanReviewStatus: "APPROVED",
-    multilingualFreezeGranted: true,
+    reviewStatus: form ? "PENDING_REVIEW" : "HUMAN_APPROVED_V4",
+    humanReviewStatus: form ? "PENDING" : "APPROVED",
+    multilingualFreezeGranted: !form,
     activationAuthorized: true,
     questionStudioDiscoverable: true,
-    questionBankStatus: "WRITABLE",
-    testEligibility: "ELIGIBLE",
+    questionBankStatus: form ? "LOCKED" : "WRITABLE",
+    testEligibility: form ? "INELIGIBLE" : "ELIGIBLE",
     publiclyPublishable: false,
     publicReleaseAuthorized: false,
-    freezeStatus: "FROZEN",
+    freezeStatus: form ? "CANDIDATE" : "FROZEN",
     solutionDiagram,
     canonicalProblemId: cpId,
     cpId,
     questionLanguageId: qlId,
     explanationId: `${qlId}-EXP-${language.toUpperCase()}`,
-    taskKind: question.solveMode,
+    taskKind: form?.key ?? question.solveMode,
     scenarioId: String(question.canonicalSpatialState?.scenario ?? question.v4ExamReadiness?.recommendedScenarioShell ?? ""),
     proceduralLogic: {
       generationSystem: "quant-v4",
@@ -403,13 +372,13 @@ function questionStudioPreview(qlId: string, seed: string, language: Trg002V4Stu
       cpId,
       qlId,
       lockedFamily: String(question.lockedFamily ?? ""),
-      solveMode: String(question.solveMode ?? ""),
-      target: String(question.target ?? ""),
+      solveMode: form?.key ?? String(question.solveMode ?? ""),
+      target: form?.key ?? String(question.target ?? ""),
       seed,
       approvedBaselineHead: TRG_002_V4_APPROVED_SOURCE_HEAD,
       approvedArtifactId: TRG_002_V4_APPROVED_ARTIFACT.id,
-      humanReviewStatus: "APPROVED",
-      multilingualFreezeGranted: true,
+      humanReviewStatus: form ? "PENDING" : "APPROVED",
+      multilingualFreezeGranted: !form,
       activationAuthorized: true,
       solutionDiagramPolicy: "REQUIRED_AFTER_ATTEMPT",
     },
@@ -419,16 +388,17 @@ function questionStudioPreview(qlId: string, seed: string, language: Trg002V4Stu
       packageId: "TRG-002",
       cpId,
       qlId,
+      examForm: form?.key,
       questionIndex: index + 1,
       questionCount: count,
       seed,
       language,
-      reviewStatus: "HUMAN_APPROVED_V4",
-      humanReviewStatus: "APPROVED",
-      multilingualFreezeGranted: true,
+      reviewStatus: form ? "PENDING_REVIEW" : "HUMAN_APPROVED_V4",
+      humanReviewStatus: form ? "PENDING" : "APPROVED",
+      multilingualFreezeGranted: !form,
       activationAuthorized: true,
-      questionBankStatus: "WRITABLE",
-      testEligibility: "ELIGIBLE",
+      questionBankStatus: form ? "LOCKED" : "WRITABLE",
+      testEligibility: form ? "INELIGIBLE" : "ELIGIBLE",
       publiclyPublishable: false,
       publicReleaseAuthorized: false,
       approvedBaselineHead: TRG_002_V4_APPROVED_SOURCE_HEAD,
@@ -485,15 +455,16 @@ export function generateTrg002V4QuestionStudioBatch(request: Trg002V4QuestionStu
       runtimeMode: preview.runtimeMode,
       reviewStatus: preview.reviewStatus,
       humanReviewStatus: preview.humanReviewStatus,
-      multilingualFreezeGranted: true,
+      multilingualFreezeGranted: preview.multilingualFreezeGranted,
       activationAuthorized: true,
-      questionBankStatus: "WRITABLE",
-      testEligibility: "ELIGIBLE",
+      questionBankStatus: preview.questionBankStatus,
+      testEligibility: preview.testEligibility,
       publiclyPublishable: false,
       publicReleaseAuthorized: false,
       questionStudioDiscoverable: true,
     });
   }
+  const pending = questions.some(q => q.humanReviewStatus === "PENDING");
   return {
     generationContext: {
       generationDomain: "quant-v4",
@@ -501,18 +472,18 @@ export function generateTrg002V4QuestionStudioBatch(request: Trg002V4QuestionStu
       seed: batchSeed,
       timestamp: Date.now(),
       runtimeMode: "RELEASED",
-      reviewStatus: "HUMAN_APPROVED_V4",
-      humanReviewStatus: "APPROVED_96_OF_96_TRILINGUAL",
+      reviewStatus: pending ? "PENDING_REVIEW" : "HUMAN_APPROVED_V4",
+      humanReviewStatus: pending ? "PENDING" : "APPROVED_96_OF_96_TRILINGUAL",
       humanReviewed: 96,
       supportedLanguages: [...TRG_002_V4_QUESTION_STUDIO_LANGUAGES],
-      multilingualFreezeGranted: true,
+      multilingualFreezeGranted: pending ? false : true,
       activationAuthorized: true,
       questionStudioDiscoverable: true,
-      questionBankStatus: "WRITABLE",
-      testEligibility: "ELIGIBLE",
+      questionBankStatus: pending ? "LOCKED" : "WRITABLE",
+      testEligibility: pending ? "INELIGIBLE" : "ELIGIBLE",
       publiclyPublishable: false,
       publicReleaseAuthorized: false,
-      freezeStatus: "FROZEN",
+      freezeStatus: pending ? "CANDIDATE" : "FROZEN",
       approvedBaselineHead: TRG_002_V4_APPROVED_SOURCE_HEAD,
       approvedArtifactId: TRG_002_V4_APPROVED_ARTIFACT.id,
       approvedArtifactDigest: TRG_002_V4_APPROVED_ARTIFACT.digest,

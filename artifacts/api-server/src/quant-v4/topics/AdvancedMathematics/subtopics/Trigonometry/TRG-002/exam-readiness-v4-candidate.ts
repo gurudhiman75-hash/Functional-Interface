@@ -1,3 +1,4 @@
+import { generateTrg002V4EnglishAuthorityQuestion } from "./exam-readiness-v4-english-authority";
 import { createHash } from "node:crypto";
 import { generateExamRealLocalizedTrg002Question, type Trg002ExamRealnessLocale } from "./localization-exam-realness-v2";
 import { TRG_002_V4_SCENARIO_SHELLS, selectTrg002V4ScenarioShell, type Trg002SpatialTopology } from "./exam-readiness-v4-scenario-engine";
@@ -100,7 +101,7 @@ function includesId(ids: readonly string[], qlId: string) {
   return ids.includes(qlId);
 }
 
-export function generateTrg002V4CandidateQuestion(qlId: string, seed: string, locale: Trg002ExamRealnessLocale) {
+export function generateTrg002V4CandidateQuestion(qlId: string, seed: string, locale: Trg002ExamRealnessLocale, englishStem?: string) {
   const naturalMeasurementOverride = isTrg002V4NaturalMeasurementOverride(qlId);
   const scenarioWave3Override = isTrg002V4ScenarioWave3(qlId);
   const scenarioWave4Override = isTrg002V4ScenarioWave4(qlId);
@@ -140,7 +141,8 @@ export function generateTrg002V4CandidateQuestion(qlId: string, seed: string, lo
   const variety = structuralScenarioOverride
     ? { stem: wave1.stem, applied: false }
     : applyTrg002V4StemVariety(qlId, locale, wave1.stem);
-  const semanticParity = applyTrg002V4StrictSemanticParity(qlId, locale, variety.stem, hardSolution.explanation as any);
+  const semanticParity = applyTrg002V4StrictSemanticParity(qlId, locale, variety.stem, hardSolution.explanation as any,
+    () => englishStem ?? generateTrg002V4EnglishAuthorityQuestion(qlId, seed).stem);
   const stem = semanticParity.stem;
   const explanation = semanticParity.explanation;
   const topology = scenarioWave4Override
