@@ -199,7 +199,7 @@ export const REASONING_V1_NOVELTY_INVENTORY_V1: readonly ReasoningNoveltyInvento
     chapterId: 'IOP-001',
     status: 'DEDICATED_NOVELTY_AUDIT_COMPLETE_NO_ADMISSIBLE_PROVIDER',
     evidence: [
-      'IOP-001 already owns 8 permanent machine QLs across 19 source modes and 8 solve/query modes.',
+      'IOP-001 already owns 8 permanent machine QLs across 19 source modes and 14 exam question forms.',
       'Step/final/position/reverse/missing-state overlays and token/order/placement variations are frozen non-QL variation.',
       'Future quarantined transformation modes remain source-backed expansion candidates rather than controlled novelty.',
       'reasoning-novelty-final-pending-closures-20261002.md records the batch closure.',

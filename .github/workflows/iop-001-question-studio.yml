@@ -89,6 +89,9 @@ jobs:
       - name: Audit exam readiness across all source modes and languages
         run: node --experimental-strip-types ./artifacts/api-server/src/reasoning-v1/topics/InputOutput/IOP-001/exam-readiness-audit.test.ts
 
+      - name: Re-solve every learner question from the printed text
+        run: node --experimental-strip-types ./artifacts/api-server/src/reasoning-v1/topics/InputOutput/IOP-001/learner-v2.test.ts
+
       - name: Prove global Question Studio routing through production-style bundle
         working-directory: artifacts/api-server
         run: |

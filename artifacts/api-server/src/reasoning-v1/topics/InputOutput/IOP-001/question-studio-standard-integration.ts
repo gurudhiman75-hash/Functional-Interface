@@ -1,18 +1,22 @@
 import { IOP_001_ENGLISH_FREEZE_AUTHORITY } from "./english-freeze-authority.ts";
 import { generateIopEnglishReviewCaselet } from "./english-review-generator.ts";
 import { getIopEnglishSourceModes, IOP_ENGLISH_SOURCE_MODES } from "./english-production.ts";
-import {
-  generateIopFrozenLocalizedReviewCaselet,
-  IOP_001_LOCALIZATION_FREEZE_AUTHORITY,
-  type IopFrozenLocalizedCaselet,
-} from "./localization-freeze-authority.ts";
+import { IOP_001_LOCALIZATION_FREEZE_AUTHORITY } from "./localization-freeze-authority.ts";
 import type { IopEnglishProductionCaselet } from "./english-production-types.ts";
 import {
   getIopPermanentAuthority,
   IOP_001_PERMANENT_QL_AUTHORITIES,
   type IopPermanentQlId,
-  type IopPermanentSolveMode,
 } from "./permanent-authorities.ts";
+import {
+  buildIopLearnerSet,
+  IOP_LEARNER_KINDS,
+  IOP_LEARNER_QUESTIONS_PER_SET,
+  iopLearnerKindsFor,
+  type IopLearnerKind,
+  type IopLearnerQuestion,
+  type IopLearnerSet,
+} from "./learner-v2/build.ts";
 
 export const IOP_001_QUESTION_STUDIO_PACKAGE_ID = "IOP-001" as const;
 export const IOP_001_QUESTION_STUDIO_LANGUAGES = ["en", "hi", "pa"] as const;
@@ -31,7 +35,7 @@ export type Iop001QuestionStudioRequest = Readonly<{
   cpId?: string;
   qlId?: string;
   sourceModeId?: string;
-  solveMode?: IopPermanentSolveMode | string;
+  solveMode?: IopLearnerKind | string;
   difficulty?: Iop001QuestionStudioDifficulty | string | number;
   language?: Iop001QuestionStudioLanguage;
   questionLanguageId?: string;
@@ -39,19 +43,13 @@ export type Iop001QuestionStudioRequest = Readonly<{
   count?: number;
 }>;
 
-type SourceCaselet = IopEnglishProductionCaselet | IopFrozenLocalizedCaselet;
+type SourceCaselet = IopEnglishProductionCaselet;
 
 const QL_IDS = IOP_001_PERMANENT_QL_AUTHORITIES.map((authority) => authority.qlId) as readonly IopPermanentQlId[];
-const SOLVE_MODES: readonly IopPermanentSolveMode[] = [
-  "STEP_OUTPUT",
-  "FINAL_OUTPUT",
-  "ELEMENT_AT_POSITION",
-  "POSITION_OF_ELEMENT",
-  "STEP_NUMBER",
-  "PREVIOUS_STEP",
-  "MISSING_STEP",
-  "REMAINING_STEP_COUNT",
-] as const;
+/** Exam question forms the learner layer can write. */
+export const IOP_001_QUESTION_STUDIO_SOLVE_MODES: readonly IopLearnerKind[] = IOP_LEARNER_KINDS;
+const SOLVE_MODES: readonly IopLearnerKind[] = IOP_LEARNER_KINDS;
+export const IOP_001_LEARNER_LAYER = "IOP_001_LEARNER_V2" as const;
 
 const QL001_MEDIUM_SOURCE_MODES = new Set([
   "QL001_WORD_LENGTH_ASC_LEFT",
@@ -110,7 +108,7 @@ export const IOP_001_QUESTION_STUDIO_PACKAGE = Object.freeze({
     qlId: mode.qlId,
     label: mode.title,
     difficulty: getIop001SourceModeDifficulty(mode.sourceModeId),
-    solveModes: [...mode.supportedSolveModes],
+    solveModes: [...iopLearnerKindsFor(mode.sourceModeId)],
   })),
   supportedDifficulties: ["Easy", "Medium", "Hard"],
   supportedLanguages: [...IOP_001_QUESTION_STUDIO_LANGUAGES],
@@ -159,7 +157,7 @@ function normalizeDifficulty(value: unknown): Iop001QuestionStudioDifficulty | u
   return undefined;
 }
 
-function normalizeSolveMode(value: unknown): IopPermanentSolveMode | undefined {
+function normalizeSolveMode(value: unknown): IopLearnerKind | undefined {
   const normalized = String(value ?? "").trim().toUpperCase().replace(/[\s-]+/g, "_");
   return SOLVE_MODES.find((mode) => mode === normalized);
 }
@@ -198,10 +196,10 @@ function requestedQl(request: Iop001QuestionStudioRequest): IopPermanentQlId | u
 function modeMatches(
   mode: (typeof IOP_ENGLISH_SOURCE_MODES)[number],
   difficulty?: Iop001QuestionStudioDifficulty,
-  solveMode?: IopPermanentSolveMode,
+  solveMode?: IopLearnerKind,
 ): boolean {
   if (difficulty && getIop001SourceModeDifficulty(mode.sourceModeId) !== difficulty) return false;
-  if (solveMode && !mode.supportedSolveModes.includes(solveMode)) return false;
+  if (solveMode && !iopLearnerKindsFor(mode.sourceModeId).includes(solveMode)) return false;
   return true;
 }
 
@@ -227,7 +225,7 @@ function modeFor(
   qlId: IopPermanentQlId,
   seed: string,
   requested?: string,
-  solveMode?: IopPermanentSolveMode,
+  solveMode?: IopLearnerKind,
   difficulty?: Iop001QuestionStudioDifficulty,
 ) {
   const modes = getIopEnglishSourceModes(qlId).filter((mode) => modeMatches(mode, difficulty, solveMode));
@@ -249,75 +247,38 @@ function localeFor(language: Iop001QuestionStudioLanguage): "hi-IN" | "pa-IN" | 
   return "en-IN";
 }
 
-function sourceCaselet(
-  seed: string,
-  qlId: IopPermanentQlId,
-  sourceModeId: string,
-  language: Iop001QuestionStudioLanguage,
-): SourceCaselet {
-  if (language === "en") return generateIopEnglishReviewCaselet(seed, qlId, sourceModeId);
-  return generateIopFrozenLocalizedReviewCaselet(seed, qlId, sourceModeId, localeFor(language) as "hi-IN" | "pa-IN");
-}
-
 function caseletUsesBlockedExamVocabulary(caselet: SourceCaselet): boolean {
   const visibleInput = [...caselet.demonstration.input, ...caselet.target.input];
   return visibleInput.some((token) => BLOCKED_EXAM_VOCABULARY.has(String(token).trim().toLowerCase()));
 }
 
-function row(values: readonly string[]): string {
-  return values.join("  ");
-}
-
-function contextLabels(language: Iop001QuestionStudioLanguage) {
-  if (language === "hi") {
-    return { illustration: "उदाहरण", input: "इनपुट", step: "चरण", newInput: "नया इनपुट" } as const;
-  }
-  if (language === "pa") {
-    return { illustration: "ਉਦਾਹਰਨ", input: "ਇਨਪੁੱਟ", step: "ਪੜਾਅ", newInput: "ਨਵਾਂ ਇਨਪੁੱਟ" } as const;
-  }
-  return { illustration: "Illustration", input: "Input", step: "Step", newInput: "New Input" } as const;
-}
-
-function sharedPrompt(caselet: SourceCaselet, language: Iop001QuestionStudioLanguage): string {
-  const labels = contextLabels(language);
-  const illustration = [
-    `${labels.illustration}:`,
-    `${labels.input}: ${row(caselet.demonstration.input)}`,
-    ...caselet.demonstration.steps.map((values, index) => `${labels.step} ${index + 1}: ${row(values)}`),
-  ].join("\n");
-  return `${caselet.directions}\n\n${illustration}\n\n${labels.newInput}: ${row(caselet.target.input)}`;
-}
-
-function canonicalCaseletId(caselet: SourceCaselet): string {
-  if (caselet.locale === "en-IN") return caselet.caseletId;
-  return caselet.caseletId.replace(/-(?:hi|pa)-IN$/, "");
-}
-
 function standardQuestion(
   caselet: SourceCaselet,
-  child: SourceCaselet["children"][number],
+  set: IopLearnerSet,
+  question: IopLearnerQuestion,
   language: Iop001QuestionStudioLanguage,
   sequence: number,
 ) {
   const authority = getIopPermanentAuthority(caselet.qlId);
-  const prompt = sharedPrompt(caselet, language);
-  const canonicalCaselet = canonicalCaseletId(caselet);
-  const questionId = `${canonicalCaselet}-Q${child.questionOrder}`;
+  const prompt = set.sharedPrompt;
+  const canonicalCaselet = caselet.caseletId;
+  const questionId = `${canonicalCaselet}-Q${question.order}`;
+  const correctOptions = question.options.filter((option) => option === question.answer).length;
   return {
-    text: `${prompt}\n\n${child.text}`,
-    stem: child.text,
-    originalStem: child.text,
+    text: `${prompt}\n\n${question.stem}`,
+    stem: question.stem,
+    originalStem: question.stem,
     sharedPrompt: prompt,
-    options: child.options.map((option) => option.display),
-    correct: child.answerIndex,
-    correctIndex: child.answerIndex,
-    answer: child.answerDisplay,
-    canonicalAnswer: child.answerDisplay,
-    explanation: child.explanation,
+    options: [...question.options],
+    correct: question.answerIndex,
+    correctIndex: question.answerIndex,
+    answer: question.answer,
+    canonicalAnswer: question.answer,
+    explanation: question.explanation,
     richExplanation: {
-      rule: caselet.ruleExplanation,
-      working: child.explanation,
-      conclusion: child.answerDisplay,
+      rule: question.rule,
+      working: question.working,
+      conclusion: question.answer,
     },
     difficulty: caselet.difficulty,
     difficultyLabel: caselet.difficulty,
@@ -331,16 +292,18 @@ function standardQuestion(
     checkpointId: authority.checkpoints[0],
     qlId: caselet.qlId,
     canonicalProblemId: caselet.qlId,
-    solveMode: child.kind,
+    solveMode: question.kind,
+    questionFormat: set.format,
+    learnerLayer: IOP_001_LEARNER_LAYER,
     language,
     locale: localeFor(language),
     generationBackend: "reasoning-v1",
     debugSource: "reasoning-v1-iop-001-standard-question-studio",
     questionId,
     localizedQuestionId: `${questionId}:${language}`,
-    canonicalItemId: `${canonicalCaselet}:Q${child.questionOrder}`,
-    questionLanguageId: `${canonicalCaselet}:Q${child.questionOrder}:${language}`,
-    explanationId: `${canonicalCaselet}:Q${child.questionOrder}:EXPL:${language}`,
+    canonicalItemId: `${canonicalCaselet}:Q${question.order}`,
+    questionLanguageId: `${canonicalCaselet}:Q${question.order}:${language}`,
+    explanationId: `${canonicalCaselet}:Q${question.order}:EXPL:${language}`,
     seed: caselet.seed,
     sourceModeId: caselet.sourceModeId,
     sourceEvidenceIds: [...caselet.sourceEvidenceIds],
@@ -348,6 +311,9 @@ function standardQuestion(
       demonstration: caselet.demonstration,
       target: caselet.target,
     },
+    printedTrace: set.rows,
+    shownSteps: set.shownSteps,
+    questionParams: question.params,
     runtimeMode: "STANDARD_QUESTION_STUDIO",
     reviewStatus: "REVIEW_REQUIRED",
     questionBankStatus: "NOT_STORED",
@@ -370,7 +336,9 @@ function standardQuestion(
       sourceModeId: caselet.sourceModeId,
       caseletId: caselet.caseletId,
       canonicalCaseletId: canonicalCaselet,
-      solveMode: child.kind,
+      solveMode: question.kind,
+      questionFormat: set.format,
+      learnerLayer: IOP_001_LEARNER_LAYER,
       sourceEvidenceIds: [...caselet.sourceEvidenceIds],
       englishFreezeSha256: IOP_001_ENGLISH_FREEZE_AUTHORITY.approvedLearnerContentSha256,
       localizationFreezeSha256: IOP_001_LOCALIZATION_FREEZE_AUTHORITY.canonicalLocalizedLearnerContentSha256,
@@ -380,12 +348,14 @@ function standardQuestion(
       ruleIdentifiable: caselet.safeguards.ruleIdentifiable,
       oracleParity: caselet.safeguards.oracleParity,
       queryOracleParity: caselet.safeguards.queryOracleParity,
+      independentSolverParity: true,
       englishFrozen: true,
       localizationFrozen: true,
       examVocabularySafe: !caseletUsesBlockedExamVocabulary(caselet),
       examProfileApproved: true,
-      optionCount: child.options.length,
-      exactlyOneCorrectOption: child.options.filter((option) => option.isCorrect).length === 1,
+      optionCount: question.options.length,
+      distinctOptions: new Set(question.options).size === question.options.length,
+      exactlyOneCorrectOption: correctOptions === 1 && question.options[question.answerIndex] === question.answer,
     },
   } as const;
 }
@@ -432,12 +402,25 @@ export function generateIop001StandardQuestionStudioBatch(
     // of the same frozen machine state, not a separately seeded question.
     const caseletSeed = `${baseSeed}|${qlId}|${attempt}`;
     const mode = modeFor(qlId, caseletSeed, requestedMode, solveMode, difficulty);
-    const caselet = sourceCaselet(caseletSeed, qlId, mode.sourceModeId, language);
+    const caselet = generateIopEnglishReviewCaselet(caseletSeed, qlId, mode.sourceModeId);
     if (caseletUsesBlockedExamVocabulary(caselet)) continue;
+    const alternateCaselet = generateIopEnglishReviewCaselet(`${caseletSeed}|ALT`, qlId, mode.sourceModeId);
+    const set = buildIopLearnerSet(
+      {
+        qlId,
+        sourceModeId: mode.sourceModeId,
+        seed: caseletSeed,
+        demonstration: caselet.demonstration,
+        target: caselet.target,
+        alternate: caseletUsesBlockedExamVocabulary(alternateCaselet) ? undefined : alternateCaselet.target,
+      },
+      language,
+      { onlyKind: solveMode, questionCount: Math.min(IOP_LEARNER_QUESTIONS_PER_SET, count - questions.length) },
+    );
+    if (!set) continue;
     usedCaselets.push({ qlId, sourceModeId: mode.sourceModeId, seed: caseletSeed });
-    for (const child of caselet.children) {
-      if (solveMode && child.kind !== solveMode) continue;
-      questions.push(standardQuestion(caselet, child, language, questions.length + 1));
+    for (const question of set.questions) {
+      questions.push(standardQuestion(caselet, set, question, language, questions.length + 1));
       if (questions.length >= count) break;
     }
   }
@@ -479,6 +462,7 @@ export function generateIop001StandardQuestionStudioBatch(
       blockedExamVocabulary: [...IOP_001_QUESTION_STUDIO_BLOCKED_VOCABULARY],
       englishFreezeSha256: IOP_001_ENGLISH_FREEZE_AUTHORITY.approvedLearnerContentSha256,
       localizationFreezeSha256: IOP_001_LOCALIZATION_FREEZE_AUTHORITY.canonicalLocalizedLearnerContentSha256,
+      learnerLayer: IOP_001_LEARNER_LAYER,
       caselets: usedCaselets,
     },
     questionPackages: [],

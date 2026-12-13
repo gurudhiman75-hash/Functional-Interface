@@ -9,7 +9,7 @@ import { IOP_ENGLISH_SOURCE_MODES } from "./english-production.ts";
 import { IOP_001_CHAPTER_LIFECYCLE } from "./lifecycle.ts";
 import { IOP_001_PERMANENT_ALLOCATION, IOP_001_PERMANENT_QL_AUTHORITIES } from "./permanent-authorities.ts";
 
-const APPROVED_LEARNER_CONTENT_SHA256 = "58a91a0dd0b5faeb0e601e8d5b587a0f7768a65c246530f5bb316b73b9232413";
+const APPROVED_LEARNER_CONTENT_SHA256 = "fc916374276a2d843dd7c026cc40bce417557d3cb24559ab47b56fb6a2dc4c6a";
 const allowedAdvancedMaturities = new Set(["ENGLISH_FROZEN", "MULTILINGUAL_FROZEN", "QUESTION_STUDIO_REVIEW_ONLY"]);
 
 assertIop001EnglishFreezeAuthority();
