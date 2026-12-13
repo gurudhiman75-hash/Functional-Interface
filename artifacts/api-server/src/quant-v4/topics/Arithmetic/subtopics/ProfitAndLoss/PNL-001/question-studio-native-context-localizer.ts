@@ -1,3 +1,4 @@
+import { localizePnl001StandaloneContext } from "./pnl-standalone-native-localizer";
 import type { Pnl001NativeReviewLanguage } from "./question-studio-native-choice-localizer";
 
 type NativePair = Readonly<{ hi: string; pa: string }>;
@@ -263,6 +264,13 @@ export function localizePnl001CanonicalContextText(
   for (const rule of RULES) {
     const match = rule.pattern.exec(value);
     if (match) return rule.render(match)[language];
+  }
+  // Rewritten chapters reuse the dynamic runtime's sentence patterns.
+  try {
+    const dynamic = localizePnl001StandaloneContext(value, language);
+    if (typeof dynamic === "string") return dynamic;
+  } catch {
+    /* fall through to the canonical error below */
   }
   throw new Error(`Unsupported PNL-001 canonical context text: ${value}`);
 }

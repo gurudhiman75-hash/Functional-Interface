@@ -1,7 +1,7 @@
 import type { StructuredEditorialEntry } from "./editorial-content";
 import type { EditorialLibraryFile } from "./editorial-library";
 import { buildAllNormalizedMultilingualEditorialLibraries as buildWave02Libraries } from "./editorial-v2-multilingual-naturalness-wave02";
-import { CP001_AUTHORED_NATIVE_STEMS } from "./editorial-v2-cp001-authored-stems";
+import { AUTHORED_NATIVE_STEMS } from "./editorial-v2-authored-native-stems";
 import type { NativeEditorialLanguage } from "./editorial-v2-native-stems";
 
 type TextReplacement = readonly [from: string, to: string];
@@ -237,7 +237,7 @@ function reconstructEntry(
   };
 
   const authoredStem = (
-    CP001_AUTHORED_NATIVE_STEMS[language] as Record<
+    AUTHORED_NATIVE_STEMS[language] as Record<
       string,
       StructuredEditorialEntry["stem"] | undefined
     >

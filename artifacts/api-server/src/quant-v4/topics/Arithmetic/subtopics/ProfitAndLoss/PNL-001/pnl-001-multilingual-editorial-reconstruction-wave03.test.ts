@@ -5,7 +5,7 @@ import {
   type StructuredEditorialEntry,
 } from "./foundation/editorial-content";
 import { buildAllNormalizedMultilingualEditorialLibraries as buildWave02Libraries } from "./foundation/editorial-v2-multilingual-naturalness-wave02";
-import { CP001_AUTHORED_NATIVE_STEMS } from "./foundation/editorial-v2-cp001-authored-stems";
+import { AUTHORED_NATIVE_STEMS } from "./foundation/editorial-v2-authored-native-stems";
 import { buildAllWave03MultilingualEditorialLibraries } from "./foundation/editorial-v2-multilingual-reconstruction-wave03";
 
 const STEP_PREFIXES = [
@@ -105,10 +105,10 @@ for (
     assert.ok(candidateEntry, `${qlId}: Wave 03 entry is missing.`);
     entriesChecked += 1;
 
-    // CP-001 stems are hand-authored in Wave 03 on purpose; the Wave 02
+    // CP-001 and CP-002 stems are hand-authored in Wave 03 on purpose; the Wave 02
     // topology, MathJax and prompt invariants apply to every other stem.
     const authoredStem = Boolean(
-      (CP001_AUTHORED_NATIVE_STEMS as Record<string, Record<string, unknown>>)[
+      (AUTHORED_NATIVE_STEMS as Record<string, Record<string, unknown>>)[
         candidateLibrary.language
       ]?.[qlId],
     );

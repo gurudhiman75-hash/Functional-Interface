@@ -7,14 +7,14 @@
   "entries": {
     "PNL-QL-037": {
       "stem": {
-        "contextFamily": "fashion-clearance sale",
+        "contextFamily": "apparel offer – blazer",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "The marked price of the jacket is ₹{markedPrice}. It is sold at a discount of {discountPercent}%."
+            "content": "A blazer has a marked price of ₹{markedPrice}. A shopkeeper sells it after allowing a discount of {discountPercent}%."
           }
         ],
-        "prompt": "Find the selling price."
+        "prompt": "What is the selling price?"
       },
       "explanation": {
         "opening": "Let us begin with the price printed on the tag and remove the allowed discount.",
@@ -38,14 +38,14 @@
     },
     "PNL-QL-038": {
       "stem": {
-        "contextFamily": "electronics markdown",
+        "contextFamily": "accessory offer – backpack",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "The tablet marked at ₹{markedPrice} is sold for ₹{sellingPrice}."
+            "content": "A backpack marked at ₹{markedPrice} is sold for ₹{sellingPrice}."
           }
         ],
-        "prompt": "Find the discount percentage."
+        "prompt": "What is the rate of discount?"
       },
       "explanation": {
         "opening": "The marked price and actual selling price show exactly how much price was reduced.",
@@ -70,14 +70,14 @@
     },
     "PNL-QL-039": {
       "stem": {
-        "contextFamily": "furniture-price recovery",
+        "contextFamily": "furniture offer – study table",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "After allowing a discount of {discountPercent}%, a retailer sells the bookshelf for ₹{sellingPrice}."
+            "content": "A study table is sold for ₹{sellingPrice} after a discount of {discountPercent}% on its marked price."
           }
         ],
-        "prompt": "Find its marked price."
+        "prompt": "Find the marked price."
       },
       "explanation": {
         "opening": "Because the discounted selling price is known, we can reverse the retained-price factor.",
@@ -101,11 +101,11 @@
     },
     "PNL-QL-040": {
       "stem": {
-        "contextFamily": "festival successive-discount sale",
+        "contextFamily": "appliance offer – mixer grinder",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "The home-appliance set marked at ₹{markedPrice} is offered at successive discounts of {firstDiscountPercent}% and {secondDiscountPercent}%."
+            "content": "A mixer grinder marked at ₹{markedPrice} is offered at successive discounts of {firstDiscountPercent}% and {secondDiscountPercent}%."
           }
         ],
         "prompt": "Find the final selling price."
@@ -136,14 +136,14 @@
     },
     "PNL-QL-041": {
       "stem": {
-        "contextFamily": "supermarket equivalent-discount offer",
+        "contextFamily": "generic offer – article",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "The supermarket offers successive discounts of {firstDiscountPercent}% and {secondDiscountPercent}%."
+            "content": "A shop announces two successive discounts of {firstDiscountPercent}% and {secondDiscountPercent}%."
           }
         ],
-        "prompt": "Find the single equivalent discount."
+        "prompt": "What single discount is equivalent to both?"
       },
       "explanation": {
         "opening": "We can replace two successive discounts with one discount that leaves the same final price.",
@@ -167,14 +167,14 @@
     },
     "PNL-QL-042": {
       "stem": {
-        "contextFamily": "bookstore discount amount",
+        "contextFamily": "books offer – set of reference books",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "The competitive-exam book set is marked at ₹{markedPrice} and sold at a discount of {discountPercent}%."
+            "content": "A set of reference books is marked at ₹{markedPrice} and sold at a discount of {discountPercent}%."
           }
         ],
-        "prompt": "Find the discount allowed in rupees."
+        "prompt": "How many rupees of discount does the customer get?"
       },
       "explanation": {
         "opening": "The requested discount amount is the stated percentage of the marked price.",
@@ -198,14 +198,14 @@
     },
     "PNL-QL-043": {
       "stem": {
-        "contextFamily": "pharmacy discount-rate calculation",
+        "contextFamily": "appliance offer – mixer grinder (2)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A discount of ₹{discountAmount} is allowed on the health-monitoring kit marked at ₹{markedPrice}."
+            "content": "A discount of ₹{discountAmount} is allowed on a mixer grinder marked at ₹{markedPrice}."
           }
         ],
-        "prompt": "Find the discount percentage."
+        "prompt": "What is the rate of discount?"
       },
       "explanation": {
         "opening": "A rupee reduction becomes a discount rate only after comparison with the marked price.",
@@ -229,14 +229,14 @@
     },
     "PNL-QL-044": {
       "stem": {
-        "contextFamily": "appliance flat-reduction sale",
+        "contextFamily": "accessory offer – backpack (2)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "The marked price of the microwave oven is ₹{markedPrice}. A discount of ₹{discountAmount} is allowed."
+            "content": "A backpack has a marked price of ₹{markedPrice}. The shopkeeper allows a discount of ₹{discountAmount}."
           }
         ],
-        "prompt": "Find the selling price."
+        "prompt": "What is the selling price?"
       },
       "explanation": {
         "opening": "Subtract the stated rupee discount from marked price to obtain the amount paid.",
@@ -260,11 +260,11 @@
     },
     "PNL-QL-045": {
       "stem": {
-        "contextFamily": "apparel two-stage discount",
+        "contextFamily": "generic offer – article (2)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "Two successive discounts are offered. The first discount is {knownDiscountPercent}% and the equivalent discount is {equivalentDiscountPercent}%."
+            "content": "Two successive discounts together are equal to a single discount of {equivalentDiscountPercent}%. The first discount is {knownDiscountPercent}%."
           }
         ],
         "prompt": "Find the second discount."
@@ -294,11 +294,11 @@
     },
     "PNL-QL-046": {
       "stem": {
-        "contextFamily": "online-offer comparison",
+        "contextFamily": "electronics offer – smartphone",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "On the wireless speaker marked at ₹{markedPrice}, one shop offers {singleDiscountPercent}% discount and another offers successive discounts of {firstDiscountPercent}% and {secondDiscountPercent}%."
+            "content": "A smartphone is marked at ₹{markedPrice}. One shop offers {singleDiscountPercent}% discount, and another offers successive discounts of {firstDiscountPercent}% and {secondDiscountPercent}%."
           }
         ],
         "prompt": "Which offer is better, and by how much?"
@@ -328,14 +328,14 @@
     },
     "PNL-QL-047": {
       "stem": {
-        "contextFamily": "department-store markup and discount",
+        "contextFamily": "travel offer – travel suitcase",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A department store buys a travel suitcase for ₹{costPrice}, marks it {markupPercent}% above cost, and allows a discount of {discountPercent}%."
+            "content": "A shopkeeper buys a travel suitcase for ₹{costPrice}, marks it {markupPercent}% above cost price and then allows a discount of {discountPercent}%."
           }
         ],
-        "prompt": "Calculate the resulting profit or loss percentage."
+        "prompt": "Find his profit or loss percentage."
       },
       "explanation": {
         "opening": "Build the tagged price from cost, apply the discount, then measure the final percentage on cost.",
@@ -364,14 +364,14 @@
     },
     "PNL-QL-048": {
       "stem": {
-        "contextFamily": "footwear profit-amount sale",
+        "contextFamily": "accessory offer – backpack (3)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "The sports-shoe pair costing ₹{costPrice} is marked {markupPercent}% above cost and sold after {discountPercent}% discount."
+            "content": "A shopkeeper buys a backpack for ₹{costPrice}, marks it {markupPercent}% above cost and sells it after a {discountPercent}% discount."
           }
         ],
-        "prompt": "Find the profit or loss incurred."
+        "prompt": "Find his profit or loss in rupees."
       },
       "explanation": {
         "opening": "Follow markup and discount to the final sale, then compare the rupee difference with cost.",
@@ -400,14 +400,14 @@
     },
     "PNL-QL-049": {
       "stem": {
-        "contextFamily": "dealer target-margin pricing",
+        "contextFamily": "cooler offer – air cooler",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "The water purifier costs ₹{costPrice} and is marked at ₹{markedPrice}."
+            "content": "An air cooler costs a dealer ₹{costPrice} and is marked at ₹{markedPrice}."
           }
         ],
-        "prompt": "Find the discount required to earn {targetRatePercent}% {targetDirection}."
+        "prompt": "What discount should he allow to earn {targetRatePercent}% {targetDirection}?"
       },
       "explanation": {
         "opening": "The target profit or loss first determines the required selling price, after which the discount can be found from marked price.",
@@ -434,14 +434,14 @@
     },
     "PNL-QL-050": {
       "stem": {
-        "contextFamily": "wholesale target-markup planning",
+        "contextFamily": "generic offer – article (3)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A garment wholesaler buys a carton for ₹{costPrice}. After allowing a discount of {discountPercent}%, the wholesaler wants an overall {targetRatePercent}% {targetDirection}."
+            "content": "A wholesaler buys a carton of shirts for ₹{costPrice}. After allowing a discount of {discountPercent}%, he wants an overall {targetRatePercent}% {targetDirection}."
           }
         ],
-        "prompt": "Find the required markup percentage."
+        "prompt": "By what percentage above cost should he mark the carton?"
       },
       "explanation": {
         "opening": "The target result fixes the required selling price, while the known discount lets us work backward to marked price.",
@@ -468,14 +468,14 @@
     },
     "PNL-QL-051": {
       "stem": {
-        "contextFamily": "supermarket bundle promotion",
+        "contextFamily": "apparel offer – blazer (2)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A store offers Buy {paidUnits}, get {freeUnits} free on identical articles."
+            "content": "A shop offers “Buy {paidUnits}, get {freeUnits} free” on identical shirts."
           }
         ],
-        "prompt": "Find the equivalent discount percentage."
+        "prompt": "What is the equivalent discount percentage?"
       },
       "explanation": {
         "opening": "A buy-and-get offer is best understood by spreading the payment over all units received.",
@@ -503,14 +503,14 @@
     },
     "PNL-QL-052": {
       "stem": {
-        "contextFamily": "beverage multipack promotion",
+        "contextFamily": "apparel offer – blazer (3)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "Each juice bottle is marked at ₹{unitMarkedPrice}."
+            "content": "Each shirt is marked at ₹{unitMarkedPrice}. A store offers “Buy {paidUnits}, get {freeUnits} free”."
           }
         ],
-        "prompt": "Under Buy {paidUnits}, get {freeUnits} free, find the effective price per juice bottle."
+        "prompt": "What is the effective price per shirt?"
       },
       "explanation": {
         "opening": "A buy-and-get offer is best understood by spreading the payment over all units received.",
@@ -538,14 +538,14 @@
     },
     "PNL-QL-053": {
       "stem": {
-        "contextFamily": "digital-wallet cashback",
+        "contextFamily": "appliance offer – mixer grinder (3)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A customer pays ₹{billedPrice} and later receives ₹{cashbackAmount} cashback."
+            "content": "A customer pays ₹{billedPrice} for a mixer grinder and later receives ₹{cashbackAmount} cashback."
           }
         ],
-        "prompt": "Find the effective cost."
+        "prompt": "What is the effective cost of the purchase?"
       },
       "explanation": {
         "opening": "Cashback does not reduce the billed amount at checkout, but it lowers the customer's eventual effective cost.",
@@ -569,14 +569,14 @@
     },
     "PNL-QL-054": {
       "stem": {
-        "contextFamily": "card-payment cashback",
+        "contextFamily": "electronics offer – smartphone (2)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A payment of ₹{billedPrice} earns {cashbackPercent}% cashback."
+            "content": "A customer pays ₹{billedPrice} for a smartphone and gets {cashbackPercent}% of the bill amount back as cashback."
           }
         ],
-        "prompt": "Find the effective cost."
+        "prompt": "What is the effective cost?"
       },
       "explanation": {
         "opening": "Cashback does not reduce the billed amount at checkout, but it lowers the customer's eventual effective cost.",
@@ -600,14 +600,14 @@
     },
     "PNL-QL-055": {
       "stem": {
-        "contextFamily": "furniture coupon sale",
+        "contextFamily": "furniture offer – study table (2)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "The office desk marked at ₹{markedPrice} gets {discountPercent}% discount and an additional coupon of ₹{couponAmount}."
+            "content": "A study table marked at ₹{markedPrice} is sold at {discountPercent}% discount, and the customer also uses a coupon of ₹{couponAmount} on the discounted price."
           }
         ],
-        "prompt": "Find the effective price."
+        "prompt": "What is the effective price?"
       },
       "explanation": {
         "opening": "The store applies the discount first, so the coupon must be evaluated on the already discounted price.",
@@ -634,11 +634,11 @@
     },
     "PNL-QL-056": {
       "stem": {
-        "contextFamily": "travel-bag offer comparison",
+        "contextFamily": "travel offer – travel suitcase (2)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "For the travel bag marked at ₹{markedPrice}, one seller offers {discountPercent}% discount and another offers ₹{cashbackAmount} cashback."
+            "content": "A travel suitcase is marked at ₹{markedPrice}. Shop A offers {discountPercent}% discount, while Shop B offers ₹{cashbackAmount} cashback on the marked price."
           }
         ],
         "prompt": "Which offer gives the lower effective cost, and by how much?"
@@ -668,14 +668,14 @@
     },
     "PNL-QL-057": {
       "stem": {
-        "contextFamily": "seasonal triple-discount clearance",
+        "contextFamily": "apparel offer – blazer (4)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "The winterwear bundle marked at ₹{markedPrice} gets successive discounts of {firstDiscountPercent}%, {secondDiscountPercent}% and {thirdDiscountPercent}%."
+            "content": "A blazer marked at ₹{markedPrice} is sold with three successive discounts of {firstDiscountPercent}%, {secondDiscountPercent}% and {thirdDiscountPercent}%."
           }
         ],
-        "prompt": "Find the final selling price."
+        "prompt": "What is the final selling price?"
       },
       "explanation": {
         "opening": "Three successive discounts create three changing price bases, so keep the reductions in order.",
@@ -703,14 +703,14 @@
     },
     "PNL-QL-058": {
       "stem": {
-        "contextFamily": "minimum-spend grocery coupon",
+        "contextFamily": "electronics offer – smartphone (3)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A coupon of ₹{couponAmount} applies when the bill is at least ₹{minimumSpend}."
+            "content": "A store gives a ₹{couponAmount} coupon on bills of at least ₹{minimumSpend}."
           }
         ],
-        "prompt": "For a bill of ₹{billedPrice}, state whether the coupon applies and find the effective price."
+        "prompt": "For a bill of ₹{billedPrice}, does the coupon apply, and what is the amount finally paid?"
       },
       "explanation": {
         "opening": "Before subtracting the coupon, we must check whether the bill reaches the minimum-spend requirement.",
@@ -737,14 +737,14 @@
     },
     "PNL-QL-059": {
       "stem": {
-        "contextFamily": "sportswear percentage coupon",
+        "contextFamily": "accessory offer – backpack (4)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "The sportswear set marked at ₹{markedPrice} gets {discountPercent}% discount followed by a {couponPercent}% coupon on the discounted price."
+            "content": "A backpack marked at ₹{markedPrice} gets a {discountPercent}% discount, and then a {couponPercent}% coupon is applied on the discounted price."
           }
         ],
-        "prompt": "Find the effective price."
+        "prompt": "What is the effective price?"
       },
       "explanation": {
         "opening": "The store applies the discount first, so the coupon must be evaluated on the already discounted price.",
@@ -771,14 +771,14 @@
     },
     "PNL-QL-060": {
       "stem": {
-        "contextFamily": "bank-cashback cap",
+        "contextFamily": "electronics offer – smartphone (4)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A bill of ₹{billedPrice} earns {cashbackPercent}% cashback subject to a cap of ₹{cashbackCap}."
+            "content": "A payment of ₹{billedPrice} for a smartphone earns {cashbackPercent}% cashback, subject to a maximum of ₹{cashbackCap}."
           }
         ],
-        "prompt": "Find the cashback and effective cost."
+        "prompt": "How much cashback is received, and what is the effective cost?"
       },
       "explanation": {
         "opening": "This offer has both a percentage calculation and a maximum cashback cap, so both limits must be checked.",
@@ -805,14 +805,14 @@
     },
     "PNL-QL-061": {
       "stem": {
-        "contextFamily": "marketplace original-price cashback",
+        "contextFamily": "electronics offer – smartphone (5)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "The smartphone marked at ₹{markedPrice} gets {discountPercent}% discount and then {cashbackPercent}% cashback on the original marked price, capped at ₹{cashbackCap}."
+            "content": "A smartphone marked at ₹{markedPrice} is sold at {discountPercent}% discount. The buyer then gets {cashbackPercent}% cashback on the marked price, up to a maximum of ₹{cashbackCap}."
           }
         ],
-        "prompt": "Find the billed price, cashback and effective cost."
+        "prompt": "Find the billed price, the cashback and the effective cost."
       },
       "explanation": {
         "opening": "This offer has both a percentage calculation and a maximum cashback cap, so both limits must be checked.",
@@ -839,14 +839,14 @@
     },
     "PNL-QL-062": {
       "stem": {
-        "contextFamily": "fractional markdown",
+        "contextFamily": "generic offer – article (4)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "The discount is {fractionNumerator}/{fractionDenominator} of the marked price."
+            "content": "A shop reduces the marked price of an article by {fractionNumerator}/{fractionDenominator} of that price."
           }
         ],
-        "prompt": "Find the discount percentage."
+        "prompt": "What is the discount percentage?"
       },
       "explanation": {
         "opening": "The fraction or ratio describes how much of the marked price is reduced or retained.",
@@ -873,14 +873,14 @@
     },
     "PNL-QL-063": {
       "stem": {
-        "contextFamily": "catalog-price ratio",
+        "contextFamily": "generic offer – article (5)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "The ratio of price paid to marked price is {paidPart}:{markedPart}."
+            "content": "The ratio of the price paid to the marked price of an article is {paidPart}:{markedPart}."
           }
         ],
-        "prompt": "Find the discount percentage."
+        "prompt": "What percentage discount was allowed?"
       },
       "explanation": {
         "opening": "The fraction or ratio describes how much of the marked price is reduced or retained.",
@@ -907,14 +907,14 @@
     },
     "PNL-QL-064": {
       "stem": {
-        "contextFamily": "mixed-offer eligibility",
+        "contextFamily": "appliance offer – mixer grinder (4)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "For a bill of ₹{billedPrice}, Shop A offers {discountPercent}% discount. Shop B offers a coupon of ₹{couponAmount} valid from ₹{minimumSpend}."
+            "content": "For a bill of ₹{billedPrice} on a mixer grinder, Shop A gives {discountPercent}% discount and Shop B gives a ₹{couponAmount} coupon valid on bills of ₹{minimumSpend} or more."
           }
         ],
-        "prompt": "Identify the eligible better offer and find the effective-cost difference."
+        "prompt": "Which eligible offer is better, and by how much?"
       },
       "explanation": {
         "opening": "Check coupon eligibility before comparing its effective price with the direct discount.",
@@ -941,24 +941,24 @@
     },
     "PNL-QL-065": {
       "stem": {
-        "contextFamily": "offer-matrix selection",
+        "contextFamily": "appliance offer – mixer grinder (5)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A consumer appliance has a marked price of ₹{markedPrice}. The available offers are listed below."
+            "content": "A mixer grinder has a marked price of ₹{markedPrice}. Three shops offer it on the successive discounts given below."
           },
           {
             "type": "table",
-            "caption": "Offer matrix",
+            "caption": "Offers",
             "columns": [
               "Offer",
-              "First reduction",
-              "Second reduction"
+              "First discount",
+              "Second discount"
             ],
             "rowSource": "offerTable"
           }
         ],
-        "prompt": "Find the selling price under offer {selectedOffer}."
+        "prompt": "What is the selling price under offer {selectedOffer}?"
       },
       "explanation": {
         "opening": "Read each table row as an ordered discount chain and carry the reduced price from one column to the next.",
@@ -986,19 +986,14 @@
     },
     "PNL-QL-066": {
       "stem": {
-        "contextFamily": "retail-pricing caselet",
+        "contextFamily": "travel offer – travel suitcase (3)",
         "blocks": [
           {
-            "type": "caselet",
-            "title": "Retail pricing caselet",
-            "paragraphSource": "caseletData"
-          },
-          {
             "type": "paragraph",
-            "content": "The retailer's cost is ₹{costPrice}, the markup is {markupPercent}%, and the allowed discount is {discountPercent}%."
+            "content": "A retailer buys a travel suitcase for ₹{costPrice}. He fixes the marked price {markupPercent}% above cost, and the advertised discount of {discountPercent}% is taken on the marked price."
           }
         ],
-        "prompt": "Calculate the resulting profit or loss percentage."
+        "prompt": "Find his profit or loss percentage."
       },
       "explanation": {
         "opening": "Treat the caselet as a three-stage price ledger: cost, marked price and discounted sale.",
@@ -1027,22 +1022,22 @@
     },
     "PNL-QL-067": {
       "stem": {
-        "contextFamily": "equivalent-discount statement",
+        "contextFamily": "generic offer – article (6)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A store announces successive discounts of {firstDiscountPercent}% and {secondDiscountPercent}%."
+            "content": "A store announces successive discounts of {firstDiscountPercent}% and {secondDiscountPercent}% on its goods."
           },
           {
             "type": "statements",
-            "lead": "Consider the following claims:",
+            "lead": "Read these two statements:",
             "statements": [
-              "The equivalent discount is found by adding the two discount rates.",
-              "The second discount applies to the price remaining after the first discount."
+              "The equivalent single discount is the sum of the two discount rates.",
+              "The second discount is calculated on the price left after the first discount."
             ]
           }
         ],
-        "prompt": "Select the correct statement about the equivalent discount."
+        "prompt": "Which statement about the equivalent discount is correct?"
       },
       "explanation": {
         "opening": "We can replace two successive discounts with one discount that leaves the same final price.",
@@ -1066,11 +1061,11 @@
     },
     "PNL-QL-068": {
       "stem": {
-        "contextFamily": "algebraic price-tag analysis",
+        "contextFamily": "generic offer – article (7)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "In an algebraic price-tag analysis model, marked price and selling price are represented algebraically."
+            "content": "The marked price and the selling price of an article are in the ratio shown below, where x is a positive number of rupees."
           },
           {
             "type": "equation",
@@ -1102,11 +1097,11 @@
     },
     "PNL-QL-069": {
       "stem": {
-        "contextFamily": "coupon-order optimisation",
+        "contextFamily": "furniture offer – study table (3)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "On the online-cart item marked at ₹{markedPrice}, a {discountPercent}% discount and a flat coupon of ₹{couponAmount} are available."
+            "content": "A study table is marked at ₹{markedPrice}. A discount of {discountPercent}% and a flat coupon of ₹{couponAmount} are available."
           }
         ],
         "prompt": "Compare discount-then-coupon with coupon-then-discount, and find the better order and the price difference."
@@ -1136,15 +1131,15 @@
     },
     "PNL-QL-070": {
       "stem": {
-        "contextFamily": "target-discount data sufficiency",
+        "contextFamily": "cooler offer – air cooler (2)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "The discount needed to achieve a stated target result is to be determined."
+            "content": "A dealer wants to know the discount at which he can sell an air cooler to reach his target profit or loss."
           },
           {
             "type": "data_sufficiency",
-            "question": "Can the required discount be determined uniquely?",
+            "question": "Can the required discount be found uniquely?",
             "statements": [
               "{statementOne}",
               "{statementTwo}"
@@ -1152,7 +1147,7 @@
             "answerScheme": "STANDARD_TWO_STATEMENT"
           }
         ],
-        "prompt": "Decide whether either statement alone or both together are sufficient."
+        "prompt": "Choose whether either statement alone or both together are sufficient."
       },
       "explanation": {
         "opening": "Test each statement independently before combining the information.",

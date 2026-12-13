@@ -12,8 +12,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "एक विक्रेता माइक्रोवेव ओवन ₹{costPrice} में खरीदता है और बाद में ₹{sellingPrice} में बेच देता है। इस बिक्री में उसे कितना लाभ हुआ?"
     ],
     "pa": [
-      "ਇੱਕ ਵਪਾਰੀ ਸੀਲਿੰਗ ਫੈਨ ਲਈ ₹{costPrice} ਦਿੰਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ। ਉਸ ਦਾ ਲਾਭ ਕਿੰਨੇ ਰੁਪਏ ਹੈ?",
-      "ਇੱਕ ਵਿਕਰੇਤਾ ਮਾਈਕ੍ਰੋਵੇਵ ਓਵਨ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ। ਇਸ ਵਿਕਰੀ ਵਿੱਚ ਉਸ ਨੂੰ ਕਿੰਨਾ ਲਾਭ ਹੋਇਆ?"
+      "ਇੱਕ ਵਪਾਰੀ ਸੀਲਿੰਗ ਫੈਨ ਲਈ ₹{costPrice} ਦਿੰਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ। ਉਸ ਦਾ ਮੁਨਾਫ਼ਾ ਕਿੰਨੇ ਰੁਪਏ ਹੈ?",
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਮਾਈਕ੍ਰੋਵੇਵ ਓਵਨ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ। ਇਸ ਵਿਕਰੀ ਵਿੱਚ ਉਸ ਨੂੰ ਕਿੰਨਾ ਮੁਨਾਫ਼ਾ ਹੋਇਆ?"
     ]
   },
   "PNL-QL-005": {
@@ -26,36 +26,78 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "एक विक्रेता माइक्रोवेव ओवन ₹{costPrice} में खरीदता है। वह इसे {profitPercent}% लाभ पर बेचता है। विक्रय मूल्य क्या है?"
     ],
     "pa": [
-      "ਇੱਕ ਵਪਾਰੀ ਦੀ ਸੀਲਿੰਗ ਫੈਨ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ। ਜੇ ਉਹ ਇਸ ਨੂੰ {profitPercent}% ਲਾਭ 'ਤੇ ਵੇਚੇ, ਤਾਂ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
-      "ਇੱਕ ਵਿਕਰੇਤਾ ਮਾਈਕ੍ਰੋਵੇਵ ਓਵਨ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ। ਉਹ ਇਸ ਨੂੰ {profitPercent}% ਲਾਭ 'ਤੇ ਵੇਚਦਾ ਹੈ। ਵਿਕਰੀ ਮੁੱਲ ਕੀ ਹੈ?"
+      "ਇੱਕ ਵਪਾਰੀ ਦੀ ਸੀਲਿੰਗ ਫੈਨ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ। ਜੇ ਉਹ ਇਸ ਨੂੰ {profitPercent}% ਮੁਨਾਫ਼ੇ 'ਤੇ ਵੇਚੇ, ਤਾਂ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਮਾਈਕ੍ਰੋਵੇਵ ਓਵਨ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ। ਉਹ ਇਸ ਨੂੰ {profitPercent}% ਮੁਨਾਫ਼ੇ 'ਤੇ ਵੇਚਦਾ ਹੈ। ਵਿਕਰੀ ਮੁੱਲ ਕੀ ਹੈ?"
+    ]
+  },
+  "PNL-QL-049": {
+    "en": [
+      "The cost price of a water purifier is ₹{costPrice} and its marked price is ₹{markedPrice}. Find the discount percentage at which the seller makes {targetRatePercent}% {targetDirection}.",
+      "A shopkeeper buys a geyser at ₹{costPrice} and marks it ₹{markedPrice}. By allowing what discount will he get exactly {targetRatePercent}% {targetDirection}?"
+    ],
+    "hi": [
+      "एक वॉटर प्यूरीफ़ायर का क्रय मूल्य ₹{costPrice} और अंकित मूल्य ₹{markedPrice} है। वह छूट प्रतिशत ज्ञात कीजिए जिस पर विक्रेता को {targetRatePercent}% {targetDirection} हो।",
+      "एक दुकानदार एक गीज़र ₹{costPrice} में खरीदकर उस पर ₹{markedPrice} अंकित करता है। कितनी छूट देने पर उसे ठीक {targetRatePercent}% {targetDirection} होगा?"
+    ],
+    "pa": [
+      "ਇੱਕ ਵਾਟਰ ਪਿਊਰੀਫ਼ਾਇਰ ਦਾ ਲਾਗਤ ਮੁੱਲ ₹{costPrice} ਅਤੇ ਅੰਕਿਤ ਮੁੱਲ ₹{markedPrice} ਹੈ। ਉਹ ਛੂਟ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ ਜਿਸ 'ਤੇ ਵਿਕਰੇਤਾ ਨੂੰ {targetRatePercent}% {targetDirection} ਹੋਵੇ।",
+      "ਇੱਕ ਦੁਕਾਨਦਾਰ ਇੱਕ ਗੀਜ਼ਰ ₹{costPrice} ਵਿੱਚ ਖਰੀਦ ਕੇ ਉਸ ਉੱਤੇ ₹{markedPrice} ਲਿਖਦਾ ਹੈ। ਕਿੰਨੀ ਛੂਟ ਦੇਣ 'ਤੇ ਉਸ ਨੂੰ ਠੀਕ {targetRatePercent}% {targetDirection} ਹੋਵੇਗਾ?"
+    ]
+  },
+  "PNL-QL-050": {
+    "en": [
+      "A trader pays ₹{costPrice} for an article. He plans to give {discountPercent}% discount and still make {targetRatePercent}% {targetDirection}. What markup percentage must he put on the cost price?",
+      "The cost price of an item is ₹{costPrice}. The seller will allow {discountPercent}% off the marked price and wants {targetRatePercent}% {targetDirection} on cost. Find the required markup percentage."
+    ],
+    "hi": [
+      "एक व्यापारी एक वस्तु के लिए ₹{costPrice} देता है। वह {discountPercent}% छूट देकर भी {targetRatePercent}% {targetDirection} कमाना चाहता है। उसे लागत पर कितने प्रतिशत अधिक मूल्य अंकित करना होगा?",
+      "एक चीज़ का क्रय मूल्य ₹{costPrice} है। विक्रेता अंकित मूल्य पर {discountPercent}% छूट देगा और लागत पर {targetRatePercent}% {targetDirection} चाहता है। आवश्यक अंकन प्रतिशत ज्ञात कीजिए।"
+    ],
+    "pa": [
+      "ਇੱਕ ਵਪਾਰੀ ਇੱਕ ਵਸਤੂ ਲਈ ₹{costPrice} ਦਿੰਦਾ ਹੈ। ਉਹ {discountPercent}% ਛੂਟ ਦੇ ਕੇ ਵੀ {targetRatePercent}% {targetDirection} ਕਮਾਉਣਾ ਚਾਹੁੰਦਾ ਹੈ। ਉਸ ਨੂੰ ਲਾਗਤ ਉੱਤੇ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਵੱਧ ਮੁੱਲ ਲਿਖਣਾ ਪਵੇਗਾ?",
+      "ਇੱਕ ਚੀਜ਼ ਦਾ ਲਾਗਤ ਮੁੱਲ ₹{costPrice} ਹੈ। ਵਿਕਰੇਤਾ ਅੰਕਿਤ ਮੁੱਲ 'ਤੇ {discountPercent}% ਛੂਟ ਦੇਵੇਗਾ ਅਤੇ ਲਾਗਤ 'ਤੇ {targetRatePercent}% {targetDirection} ਚਾਹੁੰਦਾ ਹੈ। ਲੋੜੀਂਦਾ ਅੰਕਨ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    ]
+  },
+  "PNL-QL-066": {
+    "en": [
+      "A shop pays ₹{costPrice} for a trolley bag. The price tag is {markupPercent}% more than the cost, and a {discountPercent}% discount is given on the tag price. What is the profit or loss percentage on the sale?",
+      "A travel bag bought for ₹{costPrice} is marked {markupPercent}% above cost and then sold at {discountPercent}% off the marked price. Find the resulting profit or loss percentage."
+    ],
+    "hi": [
+      "एक दुकान एक ट्रॉली बैग के लिए ₹{costPrice} देती है। टैग मूल्य लागत से {markupPercent}% अधिक है और टैग मूल्य पर {discountPercent}% छूट दी जाती है। बिक्री पर लाभ या हानि प्रतिशत कितना है?",
+      "₹{costPrice} में खरीदा गया एक ट्रैवल बैग लागत से {markupPercent}% अधिक अंकित किया जाता है और फिर अंकित मूल्य पर {discountPercent}% छूट देकर बेचा जाता है। परिणामी लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+    ],
+    "pa": [
+      "ਇੱਕ ਦੁਕਾਨ ਇੱਕ ਟਰਾਲੀ ਬੈਗ ਲਈ ₹{costPrice} ਦਿੰਦੀ ਹੈ। ਟੈਗ ਮੁੱਲ ਲਾਗਤ ਤੋਂ {markupPercent}% ਵੱਧ ਹੈ ਅਤੇ ਟੈਗ ਮੁੱਲ 'ਤੇ {discountPercent}% ਛੂਟ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ। ਵਿਕਰੀ 'ਤੇ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੈ?",
+      "₹{costPrice} ਵਿੱਚ ਖਰੀਦਿਆ ਇੱਕ ਟ੍ਰੈਵਲ ਬੈਗ ਲਾਗਤ ਤੋਂ {markupPercent}% ਵੱਧ ਲਿਖਿਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਫਿਰ ਅੰਕਿਤ ਮੁੱਲ 'ਤੇ {discountPercent}% ਛੂਟ ਦੇ ਕੇ ਵੇਚਿਆ ਜਾਂਦਾ ਹੈ। ਨਤੀਜੇ ਵਜੋਂ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-037": {
     "en": [
-      "A jacket marked at ₹{markedPrice} is sold after a {discountPercent}% discount. Find the selling price.",
-      "The listed price of a jacket is ₹{markedPrice}. After allowing {discountPercent}% off, what price does the customer pay?"
+      "The tag on a woollen coat shows ₹{markedPrice}, and a customer is given {discountPercent}% off. How much does the customer pay?",
+      "A shop sells a sweater marked at ₹{markedPrice} at {discountPercent}% discount. Find the selling price."
     ],
     "hi": [
-      "एक जैकेट का अंकित मूल्य ₹{markedPrice} है और उस पर {discountPercent}% छूट दी जाती है। विक्रय मूल्य ज्ञात कीजिए।",
-      "एक जैकेट का सूची मूल्य ₹{markedPrice} है। {discountPercent}% छूट के बाद ग्राहक कितना भुगतान करेगा?"
+      "एक ऊनी कोट के टैग पर ₹{markedPrice} लिखा है और ग्राहक को {discountPercent}% की छूट मिलती है। ग्राहक कितना भुगतान करता है?",
+      "एक दुकान ₹{markedPrice} अंकित मूल्य वाला एक स्वेटर {discountPercent}% छूट पर बेचती है। विक्रय मूल्य ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਇੱਕ ਜੈਕਟ ਦਾ ਅੰਕਿਤ ਮੁੱਲ ₹{markedPrice} ਹੈ ਅਤੇ ਇਸ 'ਤੇ {discountPercent}% ਛੂਟ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ। ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
-      "ਇੱਕ ਜੈਕਟ ਦੀ ਸੂਚੀ ਕੀਮਤ ₹{markedPrice} ਹੈ। {discountPercent}% ਛੂਟ ਤੋਂ ਬਾਅਦ ਗਾਹਕ ਕਿੰਨਾ ਭੁਗਤਾਨ ਕਰੇਗਾ?"
+      "ਇੱਕ ਊਨੀ ਕੋਟ ਦੇ ਟੈਗ ਉੱਤੇ ₹{markedPrice} ਲਿਖਿਆ ਹੈ ਅਤੇ ਗਾਹਕ ਨੂੰ {discountPercent}% ਦੀ ਛੂਟ ਮਿਲਦੀ ਹੈ। ਗਾਹਕ ਕਿੰਨਾ ਭੁਗਤਾਨ ਕਰਦਾ ਹੈ?",
+      "ਇੱਕ ਦੁਕਾਨ ₹{markedPrice} ਅੰਕਿਤ ਮੁੱਲ ਵਾਲਾ ਇੱਕ ਸਵੈਟਰ {discountPercent}% ਛੂਟ 'ਤੇ ਵੇਚਦੀ ਹੈ। ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-038": {
     "en": [
-      "A tablet marked at ₹{markedPrice} is sold for ₹{sellingPrice}. What discount percentage was allowed?",
-      "The marked price of a tablet is ₹{markedPrice}, but the customer pays ₹{sellingPrice}. Find the rate of discount."
+      "The listed price of a laptop bag is ₹{markedPrice}, but the customer actually pays ₹{sellingPrice}. Find the discount percentage.",
+      "A shopkeeper reduces the price of a fitness band from ₹{markedPrice} to ₹{sellingPrice}. What percentage discount does he allow?"
     ],
     "hi": [
-      "एक टैबलेट का अंकित मूल्य ₹{markedPrice} है और वह ₹{sellingPrice} में बेचा गया। छूट प्रतिशत ज्ञात कीजिए।",
-      "एक टैबलेट का अंकित मूल्य ₹{markedPrice} है, पर ग्राहक ₹{sellingPrice} देता है। छूट की दर ज्ञात कीजिए।"
+      "एक लैपटॉप बैग का सूची मूल्य ₹{markedPrice} है, पर ग्राहक वास्तव में ₹{sellingPrice} देता है। छूट प्रतिशत ज्ञात कीजिए।",
+      "एक दुकानदार एक फ़िटनेस बैंड का मूल्य ₹{markedPrice} से घटाकर ₹{sellingPrice} कर देता है। वह कितने प्रतिशत छूट देता है?"
     ],
     "pa": [
-      "ਇੱਕ ਟੈਬਲੈਟ ਦਾ ਅੰਕਿਤ ਮੁੱਲ ₹{markedPrice} ਹੈ ਅਤੇ ਇਹ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਿਆ ਗਿਆ। ਛੂਟ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
-      "ਇੱਕ ਟੈਬਲੈਟ ਦਾ ਅੰਕਿਤ ਮੁੱਲ ₹{markedPrice} ਹੈ, ਪਰ ਗਾਹਕ ₹{sellingPrice} ਭਰਦਾ ਹੈ। ਛੂਟ ਦੀ ਦਰ ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਲੈਪਟਾਪ ਬੈਗ ਦਾ ਸੂਚੀ ਮੁੱਲ ₹{markedPrice} ਹੈ, ਪਰ ਗਾਹਕ ਅਸਲ ਵਿੱਚ ₹{sellingPrice} ਦਿੰਦਾ ਹੈ। ਛੂਟ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+      "ਇੱਕ ਦੁਕਾਨਦਾਰ ਇੱਕ ਫ਼ਿਟਨੈੱਸ ਬੈਂਡ ਦਾ ਮੁੱਲ ₹{markedPrice} ਤੋਂ ਘਟਾ ਕੇ ₹{sellingPrice} ਕਰ ਦਿੰਦਾ ਹੈ। ਉਹ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਛੂਟ ਦਿੰਦਾ ਹੈ?"
     ]
   },
   "PNL-QL-002": {
@@ -68,8 +110,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "एक विक्रेता डाइनिंग टेबल ₹{costPrice} में खरीदता है और बाद में ₹{sellingPrice} में बेच देता है। इस बिक्री में उसे कितनी हानि हुई?"
     ],
     "pa": [
-      "ਇੱਕ ਵਪਾਰੀ ਸਟੀਲ ਦੀ ਅਲਮਾਰੀ ਲਈ ₹{costPrice} ਦਿੰਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ। ਉਸ ਦੀ ਹਾਨੀ ਕਿੰਨੇ ਰੁਪਏ ਹੈ?",
-      "ਇੱਕ ਵਿਕਰੇਤਾ ਡਾਈਨਿੰਗ ਟੇਬਲ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ। ਇਸ ਵਿਕਰੀ ਵਿੱਚ ਉਸ ਨੂੰ ਕਿੰਨੀ ਹਾਨੀ ਹੋਈ?"
+      "ਇੱਕ ਵਪਾਰੀ ਸਟੀਲ ਦੀ ਅਲਮਾਰੀ ਲਈ ₹{costPrice} ਦਿੰਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ। ਉਸ ਦਾ ਘਾਟਾ ਕਿੰਨੇ ਰੁਪਏ ਹੈ?",
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਡਾਈਨਿੰਗ ਟੇਬਲ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ। ਇਸ ਵਿਕਰੀ ਵਿੱਚ ਉਸ ਨੂੰ ਕਿੰਨਾ ਘਾਟਾ ਹੋਈ?"
     ]
   },
   "PNL-QL-006": {
@@ -82,36 +124,36 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "एक विक्रेता जनरेटर ₹{costPrice} में खरीदता है। वह इसे {lossPercent}% हानि पर बेचता है। विक्रय मूल्य क्या है?"
     ],
     "pa": [
-      "ਇੱਕ ਵਪਾਰੀ ਦੀ ਆਟਾ ਚੱਕੀ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ। ਜੇ ਉਹ ਇਸ ਨੂੰ {lossPercent}% ਹਾਨੀ 'ਤੇ ਵੇਚੇ, ਤਾਂ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
-      "ਇੱਕ ਵਿਕਰੇਤਾ ਜਨਰੇਟਰ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ। ਉਹ ਇਸ ਨੂੰ {lossPercent}% ਹਾਨੀ 'ਤੇ ਵੇਚਦਾ ਹੈ। ਵਿਕਰੀ ਮੁੱਲ ਕੀ ਹੈ?"
+      "ਇੱਕ ਵਪਾਰੀ ਦੀ ਆਟਾ ਚੱਕੀ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ। ਜੇ ਉਹ ਇਸ ਨੂੰ {lossPercent}% ਘਾਟੇ 'ਤੇ ਵੇਚੇ, ਤਾਂ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਜਨਰੇਟਰ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ। ਉਹ ਇਸ ਨੂੰ {lossPercent}% ਘਾਟੇ 'ਤੇ ਵੇਚਦਾ ਹੈ। ਵਿਕਰੀ ਮੁੱਲ ਕੀ ਹੈ?"
     ]
   },
   "PNL-QL-039": {
     "en": [
-      "A bookshelf is sold for ₹{sellingPrice} after a discount of {discountPercent}%. Find its marked price.",
-      "After {discountPercent}% is reduced from the marked price, a bookshelf sells for ₹{sellingPrice}. What was its marked price?"
+      "A customer pays ₹{sellingPrice} for a dining table after getting {discountPercent}% off the listed price. What was the listed price?",
+      "After a {discountPercent}% discount, a shopkeeper sells a computer table for ₹{sellingPrice}. What price was marked on it?"
     ],
     "hi": [
-      "एक बुकशेल्फ़ {discountPercent}% छूट के बाद ₹{sellingPrice} में बेची जाती है। उसका अंकित मूल्य ज्ञात कीजिए।",
-      "अंकित मूल्य पर {discountPercent}% छूट देने के बाद बुकशेल्फ़ ₹{sellingPrice} में बिकती है। मूल अंकित मूल्य क्या था?"
+      "एक ग्राहक सूची मूल्य पर {discountPercent}% की छूट पाकर एक डाइनिंग टेबल के लिए ₹{sellingPrice} देता है। सूची मूल्य कितना था?",
+      "{discountPercent}% छूट देने के बाद एक दुकानदार एक कंप्यूटर टेबल ₹{sellingPrice} में बेचता है। उस पर कितना मूल्य अंकित था?"
     ],
     "pa": [
-      "ਇੱਕ ਬੁੱਕਸ਼ੈਲਫ਼ {discountPercent}% ਛੂਟ ਤੋਂ ਬਾਅਦ ₹{sellingPrice} ਵਿੱਚ ਵੇਚੀ ਜਾਂਦੀ ਹੈ। ਇਸਦਾ ਅੰਕਿਤ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
-      "ਅੰਕਿਤ ਮੁੱਲ 'ਤੇ {discountPercent}% ਛੂਟ ਦੇਣ ਤੋਂ ਬਾਅਦ ਬੁੱਕਸ਼ੈਲਫ਼ ₹{sellingPrice} ਵਿੱਚ ਵਿਕਦੀ ਹੈ। ਮੂਲ ਅੰਕਿਤ ਮੁੱਲ ਕੀ ਸੀ?"
+      "ਇੱਕ ਗਾਹਕ ਸੂਚੀ ਮੁੱਲ 'ਤੇ {discountPercent}% ਦੀ ਛੂਟ ਲੈ ਕੇ ਇੱਕ ਡਾਈਨਿੰਗ ਟੇਬਲ ਲਈ ₹{sellingPrice} ਦਿੰਦਾ ਹੈ। ਸੂਚੀ ਮੁੱਲ ਕਿੰਨਾ ਸੀ?",
+      "{discountPercent}% ਛੂਟ ਦੇਣ ਤੋਂ ਬਾਅਦ ਇੱਕ ਦੁਕਾਨਦਾਰ ਇੱਕ ਕੰਪਿਊਟਰ ਟੇਬਲ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਦਾ ਹੈ। ਉਸ ਉੱਤੇ ਕਿੰਨਾ ਮੁੱਲ ਲਿਖਿਆ ਸੀ?"
     ]
   },
   "PNL-QL-040": {
     "en": [
-      "An appliance set marked at ₹{markedPrice} gets successive discounts of {firstDiscountPercent}% and {secondDiscountPercent}%. Find the final selling price.",
-      "Two discounts, {firstDiscountPercent}% followed by {secondDiscountPercent}%, are offered on an item marked ₹{markedPrice}. What is the final price?"
+      "A shop first allows {firstDiscountPercent}% off and then another {secondDiscountPercent}% off on an induction cooktop marked at ₹{markedPrice}. What is the price after both discounts?",
+      "Two successive discounts of {firstDiscountPercent}% and {secondDiscountPercent}% are given on a ceiling fan marked at ₹{markedPrice}. What is the final price paid?"
     ],
     "hi": [
-      "₹{markedPrice} अंकित मूल्य वाले उपकरण सेट पर क्रमशः {firstDiscountPercent}% और {secondDiscountPercent}% छूट मिलती है। अंतिम विक्रय मूल्य ज्ञात कीजिए।",
-      "₹{markedPrice} अंकित मूल्य वाली वस्तु पर पहले {firstDiscountPercent}% और फिर {secondDiscountPercent}% छूट दी जाती है। अंतिम मूल्य क्या होगा?"
+      "एक दुकान ₹{markedPrice} अंकित मूल्य वाले एक इंडक्शन कुकटॉप पर पहले {firstDiscountPercent}% और फिर {secondDiscountPercent}% की छूट देती है। दोनों छूटों के बाद मूल्य कितना होगा?",
+      "₹{markedPrice} अंकित मूल्य वाले एक सीलिंग फैन पर {firstDiscountPercent}% और {secondDiscountPercent}% की दो क्रमिक छूटें दी जाती हैं। ग्राहक अंत में कितना देता है?"
     ],
     "pa": [
-      "₹{markedPrice} ਅੰਕਿਤ ਮੁੱਲ ਵਾਲੇ ਉਪਕਰਣ ਸੈੱਟ 'ਤੇ ਲਗਾਤਾਰ {firstDiscountPercent}% ਅਤੇ {secondDiscountPercent}% ਛੂਟ ਮਿਲਦੀ ਹੈ। ਅੰਤਿਮ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
-      "₹{markedPrice} ਅੰਕਿਤ ਮੁੱਲ ਵਾਲੀ ਵਸਤੂ 'ਤੇ ਪਹਿਲਾਂ {firstDiscountPercent}% ਅਤੇ ਫਿਰ {secondDiscountPercent}% ਛੂਟ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ। ਅੰਤਿਮ ਕੀਮਤ ਕੀ ਹੋਵੇਗੀ?"
+      "ਇੱਕ ਦੁਕਾਨ ₹{markedPrice} ਅੰਕਿਤ ਮੁੱਲ ਵਾਲੇ ਇੱਕ ਇੰਡਕਸ਼ਨ ਕੁੱਕਟੌਪ ਉੱਤੇ ਪਹਿਲਾਂ {firstDiscountPercent}% ਅਤੇ ਫਿਰ {secondDiscountPercent}% ਦੀ ਛੂਟ ਦਿੰਦੀ ਹੈ। ਦੋਵੇਂ ਛੂਟਾਂ ਤੋਂ ਬਾਅਦ ਮੁੱਲ ਕਿੰਨਾ ਹੋਵੇਗਾ?",
+      "₹{markedPrice} ਅੰਕਿਤ ਮੁੱਲ ਵਾਲੇ ਇੱਕ ਸੀਲਿੰਗ ਫੈਨ ਉੱਤੇ {firstDiscountPercent}% ਅਤੇ {secondDiscountPercent}% ਦੀਆਂ ਦੋ ਲਗਾਤਾਰ ਛੂਟਾਂ ਦਿੱਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਗਾਹਕ ਅੰਤ ਵਿੱਚ ਕਿੰਨਾ ਦਿੰਦਾ ਹੈ?"
     ]
   },
   "PNL-QL-075": {
@@ -1328,8 +1370,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "एक विक्रेता सिलाई मशीन ₹{costPrice} में खरीदता है और बाद में ₹{sellingPrice} में बेच देता है। इस बिक्री पर उसका लाभ प्रतिशत ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਇੱਕ ਵਪਾਰੀ ਐਕਸਰਸਾਈਜ਼ ਸਾਈਕਲ ਲਈ ₹{costPrice} ਦਿੰਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ। ਉਸ ਦਾ ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੈ?",
-      "ਇੱਕ ਵਿਕਰੇਤਾ ਸਿਲਾਈ ਮਸ਼ੀਨ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ। ਇਸ ਵਿਕਰੀ 'ਤੇ ਉਸ ਦਾ ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਵਪਾਰੀ ਐਕਸਰਸਾਈਜ਼ ਸਾਈਕਲ ਲਈ ₹{costPrice} ਦਿੰਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ। ਉਸ ਦਾ ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੈ?",
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਸਿਲਾਈ ਮਸ਼ੀਨ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ। ਇਸ ਵਿਕਰੀ 'ਤੇ ਉਸ ਦਾ ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-004": {
@@ -1342,8 +1384,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "एक विक्रेता जनरेटर ₹{costPrice} में खरीदता है और बाद में ₹{sellingPrice} में बेच देता है। इस बिक्री पर उसका हानि प्रतिशत ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਇੱਕ ਵਪਾਰੀ ਆਟਾ ਚੱਕੀ ਲਈ ₹{costPrice} ਦਿੰਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ। ਉਸ ਦਾ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੈ?",
-      "ਇੱਕ ਵਿਕਰੇਤਾ ਜਨਰੇਟਰ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ। ਇਸ ਵਿਕਰੀ 'ਤੇ ਉਸ ਦਾ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਵਪਾਰੀ ਆਟਾ ਚੱਕੀ ਲਈ ₹{costPrice} ਦਿੰਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ। ਉਸ ਦਾ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੈ?",
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਜਨਰੇਟਰ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ। ਇਸ ਵਿਕਰੀ 'ਤੇ ਉਸ ਦਾ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-007": {
@@ -1356,8 +1398,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "एलईडी टीवी ₹{sellingPrice} में बेचने पर एक विक्रेता को {profitPercent}% लाभ होता है। उसने इसे कितने में खरीदा था?"
     ],
     "pa": [
-      "ਇੱਕ ਵਪਾਰੀ ਲੈਪਟਾਪ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ {profitPercent}% ਲਾਭ ਹੁੰਦਾ ਹੈ। ਉਸ ਨੇ ਇਸ ਨੂੰ ਕਿੰਨੇ ਵਿੱਚ ਖਰੀਦਿਆ ਸੀ?",
-      "ਐੱਲਈਡੀ ਟੀਵੀ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਿਕਰੇਤਾ ਨੂੰ {profitPercent}% ਲਾਭ ਹੁੰਦਾ ਹੈ। ਉਸ ਨੇ ਇਸ ਨੂੰ ਕਿੰਨੇ ਵਿੱਚ ਖਰੀਦਿਆ ਸੀ?"
+      "ਇੱਕ ਵਪਾਰੀ ਲੈਪਟਾਪ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ {profitPercent}% ਮੁਨਾਫ਼ਾ ਹੁੰਦਾ ਹੈ। ਉਸ ਨੇ ਇਸ ਨੂੰ ਕਿੰਨੇ ਵਿੱਚ ਖਰੀਦਿਆ ਸੀ?",
+      "ਐੱਲਈਡੀ ਟੀਵੀ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਿਕਰੇਤਾ ਨੂੰ {profitPercent}% ਮੁਨਾਫ਼ਾ ਹੁੰਦਾ ਹੈ। ਉਸ ਨੇ ਇਸ ਨੂੰ ਕਿੰਨੇ ਵਿੱਚ ਖਰੀਦਿਆ ਸੀ?"
     ]
   },
   "PNL-QL-008": {
@@ -1370,8 +1412,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "डाइनिंग टेबल ₹{sellingPrice} में बेचने पर एक विक्रेता को {lossPercent}% हानि होती है। उसने इसे कितने में खरीदा था?"
     ],
     "pa": [
-      "ਇੱਕ ਵਪਾਰੀ ਸਟੀਲ ਦੀ ਅਲਮਾਰੀ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ {lossPercent}% ਹਾਨੀ ਹੁੰਦੀ ਹੈ। ਉਸ ਨੇ ਇਸ ਨੂੰ ਕਿੰਨੇ ਵਿੱਚ ਖਰੀਦਿਆ ਸੀ?",
-      "ਡਾਈਨਿੰਗ ਟੇਬਲ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਿਕਰੇਤਾ ਨੂੰ {lossPercent}% ਹਾਨੀ ਹੁੰਦੀ ਹੈ। ਉਸ ਨੇ ਇਸ ਨੂੰ ਕਿੰਨੇ ਵਿੱਚ ਖਰੀਦਿਆ ਸੀ?"
+      "ਇੱਕ ਵਪਾਰੀ ਸਟੀਲ ਦੀ ਅਲਮਾਰੀ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ {lossPercent}% ਘਾਟਾ ਹੁੰਦਾ ਹੈ। ਉਸ ਨੇ ਇਸ ਨੂੰ ਕਿੰਨੇ ਵਿੱਚ ਖਰੀਦਿਆ ਸੀ?",
+      "ਡਾਈਨਿੰਗ ਟੇਬਲ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਿਕਰੇਤਾ ਨੂੰ {lossPercent}% ਘਾਟਾ ਹੁੰਦਾ ਹੈ। ਉਸ ਨੇ ਇਸ ਨੂੰ ਕਿੰਨੇ ਵਿੱਚ ਖਰੀਦਿਆ ਸੀ?"
     ]
   },
   "PNL-QL-009": {
@@ -1384,8 +1426,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "एक विक्रेता एक उत्पाद बेचकर ₹{profitAmount} का लाभ पाता है। यह लागत का {profitPercent}% है। क्रय मूल्य कितना है?"
     ],
     "pa": [
-      "ਇੱਕ ਚੀਜ਼ 'ਤੇ ਵਪਾਰੀ ਦਾ ਲਾਭ ₹{profitAmount} ਹੈ, ਜੋ ਉਸ ਵੱਲੋਂ ਦਿੱਤੀ ਰਕਮ ਦਾ {profitPercent}% ਹੈ। ਵਪਾਰੀ ਨੇ ਕਿੰਨੇ ਰੁਪਏ ਦਿੱਤੇ ਸਨ?",
-      "ਇੱਕ ਵਿਕਰੇਤਾ ਇੱਕ ਉਤਪਾਦ ਵੇਚ ਕੇ ₹{profitAmount} ਦਾ ਲਾਭ ਪਾਉਂਦਾ ਹੈ। ਇਹ ਲਾਗਤ ਦਾ {profitPercent}% ਹੈ। ਲਾਗਤ ਮੁੱਲ ਕਿੰਨਾ ਹੈ?"
+      "ਇੱਕ ਚੀਜ਼ 'ਤੇ ਵਪਾਰੀ ਦਾ ਮੁਨਾਫ਼ਾ ₹{profitAmount} ਹੈ, ਜੋ ਉਸ ਵੱਲੋਂ ਦਿੱਤੀ ਰਕਮ ਦਾ {profitPercent}% ਹੈ। ਵਪਾਰੀ ਨੇ ਕਿੰਨੇ ਰੁਪਏ ਦਿੱਤੇ ਸਨ?",
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਇੱਕ ਉਤਪਾਦ ਵੇਚ ਕੇ ₹{profitAmount} ਦਾ ਮੁਨਾਫ਼ਾ ਪਾਉਂਦਾ ਹੈ। ਇਹ ਲਾਗਤ ਦਾ {profitPercent}% ਹੈ। ਲਾਗਤ ਮੁੱਲ ਕਿੰਨਾ ਹੈ?"
     ]
   },
   "PNL-QL-010": {
@@ -1398,8 +1440,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "एक विक्रेता जनरेटर बेचकर ₹{lossAmount} की हानि पाता है। यह लागत का {lossPercent}% है। क्रय मूल्य कितना है?"
     ],
     "pa": [
-      "ਆਟਾ ਚੱਕੀ 'ਤੇ ਵਪਾਰੀ ਦੀ ਹਾਨੀ ₹{lossAmount} ਹੈ, ਜੋ ਉਸ ਵੱਲੋਂ ਦਿੱਤੀ ਰਕਮ ਦਾ {lossPercent}% ਹੈ। ਵਪਾਰੀ ਨੇ ਕਿੰਨੇ ਰੁਪਏ ਦਿੱਤੇ ਸਨ?",
-      "ਇੱਕ ਵਿਕਰੇਤਾ ਜਨਰੇਟਰ ਵੇਚ ਕੇ ₹{lossAmount} ਦੀ ਹਾਨੀ ਪਾਉਂਦਾ ਹੈ। ਇਹ ਲਾਗਤ ਦਾ {lossPercent}% ਹੈ। ਲਾਗਤ ਮੁੱਲ ਕਿੰਨਾ ਹੈ?"
+      "ਆਟਾ ਚੱਕੀ 'ਤੇ ਵਪਾਰੀ ਦਾ ਘਾਟਾ ₹{lossAmount} ਹੈ, ਜੋ ਉਸ ਵੱਲੋਂ ਦਿੱਤੀ ਰਕਮ ਦਾ {lossPercent}% ਹੈ। ਵਪਾਰੀ ਨੇ ਕਿੰਨੇ ਰੁਪਏ ਦਿੱਤੇ ਸਨ?",
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਜਨਰੇਟਰ ਵੇਚ ਕੇ ₹{lossAmount} ਦਾ ਘਾਟਾ ਪਾਉਂਦਾ ਹੈ। ਇਹ ਲਾਗਤ ਦਾ {lossPercent}% ਹੈ। ਲਾਗਤ ਮੁੱਲ ਕਿੰਨਾ ਹੈ?"
     ]
   },
   "PNL-QL-011": {
@@ -1412,8 +1454,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "एक व्यापारी की फुटबॉल किट की लागत ₹{costPrice} है। इसे बेचने पर उसे ₹{profitAmount} का लाभ होता है। क्रय मूल्य पर लाभ प्रतिशत ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਇੱਕ ਦੁਕਾਨਦਾਰ ਬੈਡਮਿੰਟਨ ਰੈਕੇਟ ਸੈੱਟ ₹{costPrice} ਵਿੱਚ ਖਰੀਦ ਕੇ ਵੇਚਣ 'ਤੇ ₹{profitAmount} ਕਮਾਉਂਦਾ ਹੈ। ਉਸ ਦਾ ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੈ?",
-      "ਇੱਕ ਵਪਾਰੀ ਦੀ ਫੁੱਟਬਾਲ ਕਿੱਟ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ। ਇਸ ਨੂੰ ਵੇਚਣ 'ਤੇ ਉਸ ਨੂੰ ₹{profitAmount} ਦਾ ਲਾਭ ਹੁੰਦਾ ਹੈ। ਲਾਗਤ ਮੁੱਲ 'ਤੇ ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਦੁਕਾਨਦਾਰ ਬੈਡਮਿੰਟਨ ਰੈਕੇਟ ਸੈੱਟ ₹{costPrice} ਵਿੱਚ ਖਰੀਦ ਕੇ ਵੇਚਣ 'ਤੇ ₹{profitAmount} ਕਮਾਉਂਦਾ ਹੈ। ਉਸ ਦਾ ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੈ?",
+      "ਇੱਕ ਵਪਾਰੀ ਦੀ ਫੁੱਟਬਾਲ ਕਿੱਟ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ। ਇਸ ਨੂੰ ਵੇਚਣ 'ਤੇ ਉਸ ਨੂੰ ₹{profitAmount} ਦਾ ਮੁਨਾਫ਼ਾ ਹੁੰਦਾ ਹੈ। ਲਾਗਤ ਮੁੱਲ 'ਤੇ ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-012": {
@@ -1426,8 +1468,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "एक व्यापारी की माइक्रोवेव ओवन की लागत ₹{costPrice} है। इसे बेचने पर उसे ₹{lossAmount} की हानि होती है। क्रय मूल्य पर हानि प्रतिशत ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਇੱਕ ਦੁਕਾਨਦਾਰ ਸੀਲਿੰਗ ਫੈਨ ₹{costPrice} ਵਿੱਚ ਖਰੀਦ ਕੇ ਵੇਚਣ 'ਤੇ ₹{lossAmount} ਗੁਆਉਂਦਾ ਹੈ। ਉਸ ਦਾ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੈ?",
-      "ਇੱਕ ਵਪਾਰੀ ਦੀ ਮਾਈਕ੍ਰੋਵੇਵ ਓਵਨ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ। ਇਸ ਨੂੰ ਵੇਚਣ 'ਤੇ ਉਸ ਨੂੰ ₹{lossAmount} ਦੀ ਹਾਨੀ ਹੁੰਦੀ ਹੈ। ਲਾਗਤ ਮੁੱਲ 'ਤੇ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਦੁਕਾਨਦਾਰ ਸੀਲਿੰਗ ਫੈਨ ₹{costPrice} ਵਿੱਚ ਖਰੀਦ ਕੇ ਵੇਚਣ 'ਤੇ ₹{lossAmount} ਗੁਆਉਂਦਾ ਹੈ। ਉਸ ਦਾ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੈ?",
+      "ਇੱਕ ਵਪਾਰੀ ਦੀ ਮਾਈਕ੍ਰੋਵੇਵ ਓਵਨ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ। ਇਸ ਨੂੰ ਵੇਚਣ 'ਤੇ ਉਸ ਨੂੰ ₹{lossAmount} ਦਾ ਘਾਟਾ ਹੁੰਦਾ ਹੈ। ਲਾਗਤ ਮੁੱਲ 'ਤੇ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-013": {
@@ -1440,8 +1482,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "एलईडी टीवी के लिए क्रय मूल्य : विक्रय मूल्य = {costPart} : {sellingPart} है। लाभ या हानि प्रतिशत ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਇੱਕ ਵਿਕਰੇਤਾ ਦੇਖਦਾ ਹੈ ਕਿ ਲੈਪਟਾਪ ਦਾ ਲਾਗਤ ਮੁੱਲ : ਵਿਕਰੀ ਮੁੱਲ = {costPart} : {sellingPart} ਹੈ। ਉਸ ਦਾ ਲਾਭ ਜਾਂ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੈ?",
-      "ਐੱਲਈਡੀ ਟੀਵੀ ਲਈ ਲਾਗਤ ਮੁੱਲ : ਵਿਕਰੀ ਮੁੱਲ = {costPart} : {sellingPart} ਹੈ। ਲਾਭ ਜਾਂ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਦੇਖਦਾ ਹੈ ਕਿ ਲੈਪਟਾਪ ਦਾ ਲਾਗਤ ਮੁੱਲ : ਵਿਕਰੀ ਮੁੱਲ = {costPart} : {sellingPart} ਹੈ। ਉਸ ਦਾ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੈ?",
+      "ਐੱਲਈਡੀ ਟੀਵੀ ਲਈ ਲਾਗਤ ਮੁੱਲ : ਵਿਕਰੀ ਮੁੱਲ = {costPart} : {sellingPart} ਹੈ। ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-014": {
@@ -1454,8 +1496,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "एक विक्रेता एक उत्पाद {profitPercent}% लाभ पर बेचता है। क्रय मूल्य : विक्रय मूल्य को सरलतम रूप में लिखिए।"
     ],
     "pa": [
-      "ਇੱਕ ਵਪਾਰੀ ਇੱਕ ਚੀਜ਼ {profitPercent}% ਲਾਭ 'ਤੇ ਵੇਚਦਾ ਹੈ। ਲਾਗਤ ਮੁੱਲ : ਵਿਕਰੀ ਮੁੱਲ ਕੀ ਹੈ?",
-      "ਇੱਕ ਵਿਕਰੇਤਾ ਇੱਕ ਉਤਪਾਦ {profitPercent}% ਲਾਭ 'ਤੇ ਵੇਚਦਾ ਹੈ। ਲਾਗਤ ਮੁੱਲ : ਵਿਕਰੀ ਮੁੱਲ ਨੂੰ ਸਭ ਤੋਂ ਸਰਲ ਰੂਪ ਵਿੱਚ ਲਿਖੋ।"
+      "ਇੱਕ ਵਪਾਰੀ ਇੱਕ ਚੀਜ਼ {profitPercent}% ਮੁਨਾਫ਼ੇ 'ਤੇ ਵੇਚਦਾ ਹੈ। ਲਾਗਤ ਮੁੱਲ : ਵਿਕਰੀ ਮੁੱਲ ਕੀ ਹੈ?",
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਇੱਕ ਉਤਪਾਦ {profitPercent}% ਮੁਨਾਫ਼ੇ 'ਤੇ ਵੇਚਦਾ ਹੈ। ਲਾਗਤ ਮੁੱਲ : ਵਿਕਰੀ ਮੁੱਲ ਨੂੰ ਸਭ ਤੋਂ ਸਰਲ ਰੂਪ ਵਿੱਚ ਲਿਖੋ।"
     ]
   },
   "PNL-QL-015": {
@@ -1468,8 +1510,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "एक विक्रेता लेदर बैग {lossPercent}% हानि पर बेचता है। क्रय मूल्य : विक्रय मूल्य को सरलतम रूप में लिखिए।"
     ],
     "pa": [
-      "ਇੱਕ ਵਪਾਰੀ ਬਲੇਜ਼ਰ {lossPercent}% ਹਾਨੀ 'ਤੇ ਵੇਚਦਾ ਹੈ। ਲਾਗਤ ਮੁੱਲ : ਵਿਕਰੀ ਮੁੱਲ ਕੀ ਹੈ?",
-      "ਇੱਕ ਵਿਕਰੇਤਾ ਲੈਦਰ ਬੈਗ {lossPercent}% ਹਾਨੀ 'ਤੇ ਵੇਚਦਾ ਹੈ। ਲਾਗਤ ਮੁੱਲ : ਵਿਕਰੀ ਮੁੱਲ ਨੂੰ ਸਭ ਤੋਂ ਸਰਲ ਰੂਪ ਵਿੱਚ ਲਿਖੋ।"
+      "ਇੱਕ ਵਪਾਰੀ ਬਲੇਜ਼ਰ {lossPercent}% ਘਾਟੇ 'ਤੇ ਵੇਚਦਾ ਹੈ। ਲਾਗਤ ਮੁੱਲ : ਵਿਕਰੀ ਮੁੱਲ ਕੀ ਹੈ?",
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਲੈਦਰ ਬੈਗ {lossPercent}% ਘਾਟੇ 'ਤੇ ਵੇਚਦਾ ਹੈ। ਲਾਗਤ ਮੁੱਲ : ਵਿਕਰੀ ਮੁੱਲ ਨੂੰ ਸਭ ਤੋਂ ਸਰਲ ਰੂਪ ਵਿੱਚ ਲਿਖੋ।"
     ]
   },
   "PNL-QL-016": {
@@ -1482,8 +1524,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "एक उत्पाद पर हुआ लाभ उसके विक्रय मूल्य का {marginPercent}% है। इस लाभ को क्रय मूल्य के प्रतिशत के रूप में ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਇੱਕ ਦੁਕਾਨਦਾਰ ਦਾ ਇੱਕ ਚੀਜ਼ 'ਤੇ ਲਾਭ ਉਸ ਦੇ ਵਿਕਰੀ ਮੁੱਲ ਦੇ {marginPercent}% ਦੇ ਬਰਾਬਰ ਹੈ। ਲਾਗਤ ਮੁੱਲ 'ਤੇ ਉਸ ਦਾ ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੈ?",
-      "ਇੱਕ ਉਤਪਾਦ 'ਤੇ ਹੋਇਆ ਲਾਭ ਉਸ ਦੇ ਵਿਕਰੀ ਮੁੱਲ ਦਾ {marginPercent}% ਹੈ। ਇਸ ਲਾਭ ਨੂੰ ਲਾਗਤ ਮੁੱਲ ਦੇ ਪ੍ਰਤੀਸ਼ਤ ਵਜੋਂ ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਦੁਕਾਨਦਾਰ ਦਾ ਇੱਕ ਚੀਜ਼ 'ਤੇ ਮੁਨਾਫ਼ਾ ਉਸ ਦੇ ਵਿਕਰੀ ਮੁੱਲ ਦੇ {marginPercent}% ਦੇ ਬਰਾਬਰ ਹੈ। ਲਾਗਤ ਮੁੱਲ 'ਤੇ ਉਸ ਦਾ ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੈ?",
+      "ਇੱਕ ਉਤਪਾਦ 'ਤੇ ਹੋਇਆ ਮੁਨਾਫ਼ਾ ਉਸ ਦੇ ਵਿਕਰੀ ਮੁੱਲ ਦਾ {marginPercent}% ਹੈ। ਇਸ ਮੁਨਾਫ਼ੇ ਨੂੰ ਲਾਗਤ ਮੁੱਲ ਦੇ ਪ੍ਰਤੀਸ਼ਤ ਵਜੋਂ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-017": {
@@ -1496,8 +1538,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "एक उत्पाद पर लाभ उसके क्रय मूल्य का {profitPercent}% है। विक्रय मूल्य के प्रतिशत के रूप में लाभ कितना है?"
     ],
     "pa": [
-      "ਇੱਕ ਵਪਾਰੀ ਇੱਕ ਚੀਜ਼ ਲਾਗਤ ਮੁੱਲ 'ਤੇ {profitPercent}% ਲਾਭ ਲੈ ਕੇ ਵੇਚਦਾ ਹੈ। ਇਸ ਲਾਭ ਨੂੰ ਵਿਕਰੀ ਮੁੱਲ ਦੇ ਪ੍ਰਤੀਸ਼ਤ ਵਜੋਂ ਪਤਾ ਕਰੋ।",
-      "ਇੱਕ ਉਤਪਾਦ 'ਤੇ ਲਾਭ ਉਸ ਦੇ ਲਾਗਤ ਮੁੱਲ ਦਾ {profitPercent}% ਹੈ। ਵਿਕਰੀ ਮੁੱਲ ਦੇ ਪ੍ਰਤੀਸ਼ਤ ਵਜੋਂ ਲਾਭ ਕਿੰਨਾ ਹੈ?"
+      "ਇੱਕ ਵਪਾਰੀ ਇੱਕ ਚੀਜ਼ ਲਾਗਤ ਮੁੱਲ 'ਤੇ {profitPercent}% ਮੁਨਾਫ਼ਾ ਲੈ ਕੇ ਵੇਚਦਾ ਹੈ। ਇਸ ਮੁਨਾਫ਼ੇ ਨੂੰ ਵਿਕਰੀ ਮੁੱਲ ਦੇ ਪ੍ਰਤੀਸ਼ਤ ਵਜੋਂ ਪਤਾ ਕਰੋ।",
+      "ਇੱਕ ਉਤਪਾਦ 'ਤੇ ਮੁਨਾਫ਼ਾ ਉਸ ਦੇ ਲਾਗਤ ਮੁੱਲ ਦਾ {profitPercent}% ਹੈ। ਵਿਕਰੀ ਮੁੱਲ ਦੇ ਪ੍ਰਤੀਸ਼ਤ ਵਜੋਂ ਮੁਨਾਫ਼ਾ ਕਿੰਨਾ ਹੈ?"
     ]
   },
   "PNL-QL-018": {
@@ -1510,8 +1552,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "एलईडी टीवी का क्रय मूल्य ₹{costPrice} है। {profitPercent}% लाभ पर बेचने पर लाभ की राशि कितनी होगी?"
     ],
     "pa": [
-      "ਇੱਕ ਵਪਾਰੀ ਲੈਪਟਾਪ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ। ਜੇ ਉਹ ਇਸ ਨੂੰ {profitPercent}% ਲਾਭ 'ਤੇ ਵੇਚੇ, ਤਾਂ ਉਸ ਦਾ ਲਾਭ ਕਿੰਨੇ ਰੁਪਏ ਹੋਵੇਗਾ?",
-      "ਐੱਲਈਡੀ ਟੀਵੀ ਦਾ ਲਾਗਤ ਮੁੱਲ ₹{costPrice} ਹੈ। {profitPercent}% ਲਾਭ 'ਤੇ ਵੇਚਣ 'ਤੇ ਲਾਭ ਦੀ ਰਕਮ ਕਿੰਨੀ ਹੋਵੇਗੀ?"
+      "ਇੱਕ ਵਪਾਰੀ ਲੈਪਟਾਪ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ। ਜੇ ਉਹ ਇਸ ਨੂੰ {profitPercent}% ਮੁਨਾਫ਼ੇ 'ਤੇ ਵੇਚੇ, ਤਾਂ ਉਸ ਦਾ ਮੁਨਾਫ਼ਾ ਕਿੰਨੇ ਰੁਪਏ ਹੋਵੇਗਾ?",
+      "ਐੱਲਈਡੀ ਟੀਵੀ ਦਾ ਲਾਗਤ ਮੁੱਲ ₹{costPrice} ਹੈ। {profitPercent}% ਮੁਨਾਫ਼ੇ 'ਤੇ ਵੇਚਣ 'ਤੇ ਮੁਨਾਫ਼ੇ ਦੀ ਰਕਮ ਕਿੰਨੀ ਹੋਵੇਗੀ?"
     ]
   },
   "PNL-QL-019": {
@@ -1524,8 +1566,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "माइक्रोवेव ओवन का क्रय मूल्य ₹{costPrice} है। {lossPercent}% हानि पर बेचने पर हानि की राशि कितनी होगी?"
     ],
     "pa": [
-      "ਇੱਕ ਵਪਾਰੀ ਸੀਲਿੰਗ ਫੈਨ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ। ਜੇ ਉਹ ਇਸ ਨੂੰ {lossPercent}% ਹਾਨੀ 'ਤੇ ਵੇਚੇ, ਤਾਂ ਉਸ ਦੀ ਹਾਨੀ ਕਿੰਨੇ ਰੁਪਏ ਹੋਵੇਗਾ?",
-      "ਮਾਈਕ੍ਰੋਵੇਵ ਓਵਨ ਦਾ ਲਾਗਤ ਮੁੱਲ ₹{costPrice} ਹੈ। {lossPercent}% ਹਾਨੀ 'ਤੇ ਵੇਚਣ 'ਤੇ ਹਾਨੀ ਦੀ ਰਕਮ ਕਿੰਨੀ ਹੋਵੇਗੀ?"
+      "ਇੱਕ ਵਪਾਰੀ ਸੀਲਿੰਗ ਫੈਨ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ। ਜੇ ਉਹ ਇਸ ਨੂੰ {lossPercent}% ਘਾਟੇ 'ਤੇ ਵੇਚੇ, ਤਾਂ ਉਸ ਦਾ ਘਾਟਾ ਕਿੰਨੇ ਰੁਪਏ ਹੋਵੇਗਾ?",
+      "ਮਾਈਕ੍ਰੋਵੇਵ ਓਵਨ ਦਾ ਲਾਗਤ ਮੁੱਲ ₹{costPrice} ਹੈ। {lossPercent}% ਘਾਟੇ 'ਤੇ ਵੇਚਣ 'ਤੇ ਘਾਟੇ ਦੀ ਰਕਮ ਕਿੰਨੀ ਹੋਵੇਗੀ?"
     ]
   },
   "PNL-QL-020": {
@@ -1538,8 +1580,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "डाइनिंग टेबल की लागत ₹{costPrice} है। यदि विक्रेता ₹{profitAmount} का लाभ चाहता है, तो विक्रय मूल्य क्या होगा?"
     ],
     "pa": [
-      "ਇੱਕ ਦੁਕਾਨਦਾਰ ਸਟੀਲ ਦੀ ਅਲਮਾਰੀ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ। ਇਸ ਨੂੰ ਵੇਚਣ 'ਤੇ ਉਸ ਨੂੰ ₹{profitAmount} ਦਾ ਲਾਭ ਹੁੰਦਾ ਹੈ। ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
-      "ਡਾਈਨਿੰਗ ਟੇਬਲ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ। ਜੇ ਵਿਕਰੇਤਾ ₹{profitAmount} ਦਾ ਲਾਭ ਚਾਹੁੰਦਾ ਹੈ, ਤਾਂ ਵਿਕਰੀ ਮੁੱਲ ਕੀ ਹੋਵੇਗਾ?"
+      "ਇੱਕ ਦੁਕਾਨਦਾਰ ਸਟੀਲ ਦੀ ਅਲਮਾਰੀ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ। ਇਸ ਨੂੰ ਵੇਚਣ 'ਤੇ ਉਸ ਨੂੰ ₹{profitAmount} ਦਾ ਮੁਨਾਫ਼ਾ ਹੁੰਦਾ ਹੈ। ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
+      "ਡਾਈਨਿੰਗ ਟੇਬਲ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ। ਜੇ ਵਿਕਰੇਤਾ ₹{profitAmount} ਦਾ ਮੁਨਾਫ਼ਾ ਚਾਹੁੰਦਾ ਹੈ, ਤਾਂ ਵਿਕਰੀ ਮੁੱਲ ਕੀ ਹੋਵੇਗਾ?"
     ]
   },
   "PNL-QL-021": {
@@ -1552,8 +1594,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "जनरेटर की लागत ₹{costPrice} है। यदि विक्रेता ₹{lossAmount} की हानि स्वीकार करता है, तो विक्रय मूल्य क्या होगा?"
     ],
     "pa": [
-      "ਇੱਕ ਦੁਕਾਨਦਾਰ ਆਟਾ ਚੱਕੀ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ। ਇਸ ਨੂੰ ਵੇਚਣ 'ਤੇ ਉਸ ਨੂੰ ₹{lossAmount} ਦੀ ਹਾਨੀ ਹੁੰਦੀ ਹੈ। ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
-      "ਜਨਰੇਟਰ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ। ਜੇ ਵਿਕਰੇਤਾ ₹{lossAmount} ਦੀ ਹਾਨੀ ਮੰਨਦਾ ਹੈ, ਤਾਂ ਵਿਕਰੀ ਮੁੱਲ ਕੀ ਹੋਵੇਗਾ?"
+      "ਇੱਕ ਦੁਕਾਨਦਾਰ ਆਟਾ ਚੱਕੀ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ। ਇਸ ਨੂੰ ਵੇਚਣ 'ਤੇ ਉਸ ਨੂੰ ₹{lossAmount} ਦਾ ਘਾਟਾ ਹੁੰਦਾ ਹੈ। ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
+      "ਜਨਰੇਟਰ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ। ਜੇ ਵਿਕਰੇਤਾ ₹{lossAmount} ਦਾ ਘਾਟਾ ਮੰਨਦਾ ਹੈ, ਤਾਂ ਵਿਕਰੀ ਮੁੱਲ ਕੀ ਹੋਵੇਗਾ?"
     ]
   },
   "PNL-QL-022": {
@@ -1566,8 +1608,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "फ़िटनेस बैंड ₹{sellingPrice} में बेचने पर एक विक्रेता को ₹{profitAmount} का लाभ होता है। उसने इसे कितने में खरीदा था?"
     ],
     "pa": [
-      "ਇੱਕ ਵਪਾਰੀ ਬੂਟਾਂ ਦੀ ਜੋੜੀ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ₹{profitAmount} ਦਾ ਲਾਭ ਹੁੰਦਾ ਹੈ। ਇਸ ਦਾ ਲਾਗਤ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
-      "ਫ਼ਿਟਨੈੱਸ ਬੈਂਡ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਿਕਰੇਤਾ ਨੂੰ ₹{profitAmount} ਦਾ ਲਾਭ ਹੁੰਦਾ ਹੈ। ਉਸ ਨੇ ਇਸ ਨੂੰ ਕਿੰਨੇ ਵਿੱਚ ਖਰੀਦਿਆ ਸੀ?"
+      "ਇੱਕ ਵਪਾਰੀ ਬੂਟਾਂ ਦੀ ਜੋੜੀ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ₹{profitAmount} ਦਾ ਮੁਨਾਫ਼ਾ ਹੁੰਦਾ ਹੈ। ਇਸ ਦਾ ਲਾਗਤ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
+      "ਫ਼ਿਟਨੈੱਸ ਬੈਂਡ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਿਕਰੇਤਾ ਨੂੰ ₹{profitAmount} ਦਾ ਮੁਨਾਫ਼ਾ ਹੁੰਦਾ ਹੈ। ਉਸ ਨੇ ਇਸ ਨੂੰ ਕਿੰਨੇ ਵਿੱਚ ਖਰੀਦਿਆ ਸੀ?"
     ]
   },
   "PNL-QL-023": {
@@ -1580,8 +1622,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "डाइनिंग टेबल ₹{sellingPrice} में बेचने पर एक विक्रेता को ₹{lossAmount} की हानि होती है। उसने इसे कितने में खरीदा था?"
     ],
     "pa": [
-      "ਇੱਕ ਵਪਾਰੀ ਸਟੀਲ ਦੀ ਅਲਮਾਰੀ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ₹{lossAmount} ਦੀ ਹਾਨੀ ਹੁੰਦੀ ਹੈ। ਇਸ ਦਾ ਲਾਗਤ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
-      "ਡਾਈਨਿੰਗ ਟੇਬਲ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਿਕਰੇਤਾ ਨੂੰ ₹{lossAmount} ਦੀ ਹਾਨੀ ਹੁੰਦੀ ਹੈ। ਉਸ ਨੇ ਇਸ ਨੂੰ ਕਿੰਨੇ ਵਿੱਚ ਖਰੀਦਿਆ ਸੀ?"
+      "ਇੱਕ ਵਪਾਰੀ ਸਟੀਲ ਦੀ ਅਲਮਾਰੀ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ₹{lossAmount} ਦਾ ਘਾਟਾ ਹੁੰਦਾ ਹੈ। ਇਸ ਦਾ ਲਾਗਤ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
+      "ਡਾਈਨਿੰਗ ਟੇਬਲ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਿਕਰੇਤਾ ਨੂੰ ₹{lossAmount} ਦਾ ਘਾਟਾ ਹੁੰਦਾ ਹੈ। ਉਸ ਨੇ ਇਸ ਨੂੰ ਕਿੰਨੇ ਵਿੱਚ ਖਰੀਦਿਆ ਸੀ?"
     ]
   },
   "PNL-QL-024": {
@@ -1594,8 +1636,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "एक उत्पाद पर लाभ, विक्रेता द्वारा चुकाई गई राशि का {fractionNumerator}/{fractionDenominator} है। लाभ को प्रतिशत में व्यक्त कीजिए।"
     ],
     "pa": [
-      "ਇੱਕ ਚੀਜ਼ ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਪਾਰੀ ਦਾ ਲਾਭ ਲਾਗਤ ਮੁੱਲ ਦੇ {fractionNumerator}/{fractionDenominator} ਦੇ ਬਰਾਬਰ ਹੈ। ਲਾਭ ਦੀ ਦਰ ਕੀ ਹੈ?",
-      "ਇੱਕ ਉਤਪਾਦ 'ਤੇ ਲਾਭ, ਵਿਕਰੇਤਾ ਵੱਲੋਂ ਦਿੱਤੀ ਰਕਮ ਦਾ {fractionNumerator}/{fractionDenominator} ਹੈ। ਲਾਭ ਨੂੰ ਪ੍ਰਤੀਸ਼ਤ ਵਿੱਚ ਦੱਸੋ।"
+      "ਇੱਕ ਚੀਜ਼ ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਪਾਰੀ ਦਾ ਮੁਨਾਫ਼ਾ ਲਾਗਤ ਮੁੱਲ ਦੇ {fractionNumerator}/{fractionDenominator} ਦੇ ਬਰਾਬਰ ਹੈ। ਮੁਨਾਫ਼ੇ ਦੀ ਦਰ ਕੀ ਹੈ?",
+      "ਇੱਕ ਉਤਪਾਦ 'ਤੇ ਮੁਨਾਫ਼ਾ, ਵਿਕਰੇਤਾ ਵੱਲੋਂ ਦਿੱਤੀ ਰਕਮ ਦਾ {fractionNumerator}/{fractionDenominator} ਹੈ। ਮੁਨਾਫ਼ੇ ਨੂੰ ਪ੍ਰਤੀਸ਼ਤ ਵਿੱਚ ਦੱਸੋ।"
     ]
   },
   "PNL-QL-025": {
@@ -1608,8 +1650,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "एक उत्पाद पर हानि, विक्रेता द्वारा चुकाई गई राशि का {fractionNumerator}/{fractionDenominator} है। हानि को प्रतिशत में व्यक्त कीजिए।"
     ],
     "pa": [
-      "ਇੱਕ ਚੀਜ਼ ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਪਾਰੀ ਦੀ ਹਾਨੀ ਲਾਗਤ ਮੁੱਲ ਦੇ {fractionNumerator}/{fractionDenominator} ਦੇ ਬਰਾਬਰ ਹੈ। ਹਾਨੀ ਦੀ ਦਰ ਕੀ ਹੈ?",
-      "ਇੱਕ ਉਤਪਾਦ 'ਤੇ ਹਾਨੀ, ਵਿਕਰੇਤਾ ਵੱਲੋਂ ਦਿੱਤੀ ਰਕਮ ਦਾ {fractionNumerator}/{fractionDenominator} ਹੈ। ਹਾਨੀ ਨੂੰ ਪ੍ਰਤੀਸ਼ਤ ਵਿੱਚ ਦੱਸੋ।"
+      "ਇੱਕ ਚੀਜ਼ ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਪਾਰੀ ਦਾ ਘਾਟਾ ਲਾਗਤ ਮੁੱਲ ਦੇ {fractionNumerator}/{fractionDenominator} ਦੇ ਬਰਾਬਰ ਹੈ। ਘਾਟੇ ਦੀ ਦਰ ਕੀ ਹੈ?",
+      "ਇੱਕ ਉਤਪਾਦ 'ਤੇ ਘਾਟਾ, ਵਿਕਰੇਤਾ ਵੱਲੋਂ ਦਿੱਤੀ ਰਕਮ ਦਾ {fractionNumerator}/{fractionDenominator} ਹੈ। ਘਾਟੇ ਨੂੰ ਪ੍ਰਤੀਸ਼ਤ ਵਿੱਚ ਦੱਸੋ।"
     ]
   },
   "PNL-QL-026": {
@@ -1622,8 +1664,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "एक उत्पाद पर हुआ लाभ उसके विक्रय मूल्य का {fractionNumerator}/{fractionDenominator} है। क्रय मूल्य के प्रतिशत के रूप में लाभ ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਇੱਕ ਚੀਜ਼ ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਪਾਰੀ ਦਾ ਲਾਭ ਵਿਕਰੀ ਮੁੱਲ ਦੇ {fractionNumerator}/{fractionDenominator} ਦੇ ਬਰਾਬਰ ਹੈ। ਲਾਗਤ ਮੁੱਲ 'ਤੇ ਉਸ ਦਾ ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੈ?",
-      "ਇੱਕ ਉਤਪਾਦ 'ਤੇ ਹੋਇਆ ਲਾਭ ਉਸ ਦੇ ਵਿਕਰੀ ਮੁੱਲ ਦਾ {fractionNumerator}/{fractionDenominator} ਹੈ। ਲਾਗਤ ਮੁੱਲ ਦੇ ਪ੍ਰਤੀਸ਼ਤ ਵਜੋਂ ਲਾਭ ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਚੀਜ਼ ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਪਾਰੀ ਦਾ ਮੁਨਾਫ਼ਾ ਵਿਕਰੀ ਮੁੱਲ ਦੇ {fractionNumerator}/{fractionDenominator} ਦੇ ਬਰਾਬਰ ਹੈ। ਲਾਗਤ ਮੁੱਲ 'ਤੇ ਉਸ ਦਾ ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੈ?",
+      "ਇੱਕ ਉਤਪਾਦ 'ਤੇ ਹੋਇਆ ਮੁਨਾਫ਼ਾ ਉਸ ਦੇ ਵਿਕਰੀ ਮੁੱਲ ਦਾ {fractionNumerator}/{fractionDenominator} ਹੈ। ਲਾਗਤ ਮੁੱਲ ਦੇ ਪ੍ਰਤੀਸ਼ਤ ਵਜੋਂ ਮੁਨਾਫ਼ਾ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-027": {
@@ -1636,8 +1678,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "एक उत्पाद पर हुआ हानि उसके विक्रय मूल्य का {fractionNumerator}/{fractionDenominator} है। क्रय मूल्य के प्रतिशत के रूप में हानि ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਇੱਕ ਚੀਜ਼ ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਪਾਰੀ ਦੀ ਹਾਨੀ ਵਿਕਰੀ ਮੁੱਲ ਦੇ {fractionNumerator}/{fractionDenominator} ਦੇ ਬਰਾਬਰ ਹੈ। ਲਾਗਤ ਮੁੱਲ 'ਤੇ ਉਸ ਦਾ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੈ?",
-      "ਇੱਕ ਉਤਪਾਦ 'ਤੇ ਹੋਇਆ ਹਾਨੀ ਉਸ ਦੇ ਵਿਕਰੀ ਮੁੱਲ ਦਾ {fractionNumerator}/{fractionDenominator} ਹੈ। ਲਾਗਤ ਮੁੱਲ ਦੇ ਪ੍ਰਤੀਸ਼ਤ ਵਜੋਂ ਹਾਨੀ ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਚੀਜ਼ ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਪਾਰੀ ਦਾ ਘਾਟਾ ਵਿਕਰੀ ਮੁੱਲ ਦੇ {fractionNumerator}/{fractionDenominator} ਦੇ ਬਰਾਬਰ ਹੈ। ਲਾਗਤ ਮੁੱਲ 'ਤੇ ਉਸ ਦਾ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੈ?",
+      "ਇੱਕ ਉਤਪਾਦ 'ਤੇ ਹੋਇਆ ਘਾਟਾ ਉਸ ਦੇ ਵਿਕਰੀ ਮੁੱਲ ਦਾ {fractionNumerator}/{fractionDenominator} ਹੈ। ਲਾਗਤ ਮੁੱਲ ਦੇ ਪ੍ਰਤੀਸ਼ਤ ਵਜੋਂ ਘਾਟਾ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-028": {
@@ -1650,8 +1692,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "एक विक्रेता एक उत्पाद लागत पर {profitPercent}% लाभ पर बेचता है। लाभ विक्रय मूल्य का कितना भिन्न है, ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਇੱਕ ਵਪਾਰੀ ਇੱਕ ਚੀਜ਼ ਲਾਗਤ 'ਤੇ {profitPercent}% ਲਾਭ ਲੈ ਕੇ ਵੇਚਦਾ ਹੈ। ਲਾਭ ਨੂੰ ਵਿਕਰੀ ਮੁੱਲ ਦੇ ਭਿੰਨ ਵਜੋਂ ਲਿਖੋ।",
-      "ਇੱਕ ਵਿਕਰੇਤਾ ਇੱਕ ਉਤਪਾਦ ਲਾਗਤ 'ਤੇ {profitPercent}% ਲਾਭ 'ਤੇ ਵੇਚਦਾ ਹੈ। ਲਾਭ ਵਿਕਰੀ ਮੁੱਲ ਦਾ ਕਿੰਨਾ ਭਿੰਨ ਹੈ, ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਵਪਾਰੀ ਇੱਕ ਚੀਜ਼ ਲਾਗਤ 'ਤੇ {profitPercent}% ਮੁਨਾਫ਼ਾ ਲੈ ਕੇ ਵੇਚਦਾ ਹੈ। ਮੁਨਾਫ਼ੇ ਨੂੰ ਵਿਕਰੀ ਮੁੱਲ ਦੇ ਭਿੰਨ ਵਜੋਂ ਲਿਖੋ।",
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਇੱਕ ਉਤਪਾਦ ਲਾਗਤ 'ਤੇ {profitPercent}% ਮੁਨਾਫ਼ੇ 'ਤੇ ਵੇਚਦਾ ਹੈ। ਮੁਨਾਫ਼ਾ ਵਿਕਰੀ ਮੁੱਲ ਦਾ ਕਿੰਨਾ ਭਿੰਨ ਹੈ, ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-029": {
@@ -1664,8 +1706,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "एक विक्रेता एक उत्पाद लागत पर {lossPercent}% हानि पर बेचता है। हानि विक्रय मूल्य का कितना भिन्न है, ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਇੱਕ ਵਪਾਰੀ ਇੱਕ ਚੀਜ਼ ਲਾਗਤ 'ਤੇ {lossPercent}% ਹਾਨੀ ਲੈ ਕੇ ਵੇਚਦਾ ਹੈ। ਹਾਨੀ ਨੂੰ ਵਿਕਰੀ ਮੁੱਲ ਦੇ ਭਿੰਨ ਵਜੋਂ ਲਿਖੋ।",
-      "ਇੱਕ ਵਿਕਰੇਤਾ ਇੱਕ ਉਤਪਾਦ ਲਾਗਤ 'ਤੇ {lossPercent}% ਹਾਨੀ 'ਤੇ ਵੇਚਦਾ ਹੈ। ਹਾਨੀ ਵਿਕਰੀ ਮੁੱਲ ਦਾ ਕਿੰਨਾ ਭਿੰਨ ਹੈ, ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਵਪਾਰੀ ਇੱਕ ਚੀਜ਼ ਲਾਗਤ 'ਤੇ {lossPercent}% ਘਾਟਾ ਲੈ ਕੇ ਵੇਚਦਾ ਹੈ। ਘਾਟੇ ਨੂੰ ਵਿਕਰੀ ਮੁੱਲ ਦੇ ਭਿੰਨ ਵਜੋਂ ਲਿਖੋ।",
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਇੱਕ ਉਤਪਾਦ ਲਾਗਤ 'ਤੇ {lossPercent}% ਘਾਟੇ 'ਤੇ ਵੇਚਦਾ ਹੈ। ਘਾਟਾ ਵਿਕਰੀ ਮੁੱਲ ਦਾ ਕਿੰਨਾ ਭਿੰਨ ਹੈ, ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-030": {
@@ -1678,7 +1720,7 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "माइक्रोवेव ओवन का क्रय मूल्य ₹{costPrice} है। यदि विक्रय मूल्य लागत से {firstRatePercent}% या {secondRatePercent}% अधिक रखा जाए, तो दोनों मूल्यों का अंतर कितना होगा?"
     ],
     "pa": [
-      "ਇੱਕ ਵਿਕਰੇਤਾ ਸੀਲਿੰਗ ਫੈਨ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ। ਉਹ ਇਸ ਨੂੰ {firstRatePercent}% ਜਾਂ {secondRatePercent}% ਲਾਭ 'ਤੇ ਵੇਚ ਸਕਦਾ ਹੈ। ਦੋਵਾਂ ਵਿਕਰੀ ਮੁੱਲਾਂ ਵਿੱਚ ਕਿੰਨਾ ਅੰਤਰ ਹੈ?",
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਸੀਲਿੰਗ ਫੈਨ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ। ਉਹ ਇਸ ਨੂੰ {firstRatePercent}% ਜਾਂ {secondRatePercent}% ਮੁਨਾਫ਼ੇ 'ਤੇ ਵੇਚ ਸਕਦਾ ਹੈ। ਦੋਵਾਂ ਵਿਕਰੀ ਮੁੱਲਾਂ ਵਿੱਚ ਕਿੰਨਾ ਅੰਤਰ ਹੈ?",
       "ਮਾਈਕ੍ਰੋਵੇਵ ਓਵਨ ਦਾ ਲਾਗਤ ਮੁੱਲ ₹{costPrice} ਹੈ। ਜੇ ਵਿਕਰੀ ਮੁੱਲ ਲਾਗਤ ਤੋਂ {firstRatePercent}% ਜਾਂ {secondRatePercent}% ਵੱਧ ਰੱਖਿਆ ਜਾਵੇ, ਤਾਂ ਦੋਵਾਂ ਮੁੱਲਾਂ ਦਾ ਅੰਤਰ ਕਿੰਨਾ ਹੋਵੇਗਾ?"
     ]
   },
@@ -1692,8 +1734,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "जनरेटर की लागत ₹{costPrice} है। {profitPercent}% लाभ पर विक्रय मूल्य और {lossPercent}% हानि पर विक्रय मूल्य के बीच का अंतर ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਇੱਕ ਵਿਕਰੇਤਾ ਆਟਾ ਚੱਕੀ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ। ਇੱਕ ਮੁੱਲ 'ਤੇ ਵੇਚਣ ਨਾਲ {profitPercent}% ਲਾਭ ਹੁੰਦਾ ਹੈ ਅਤੇ ਦੂਜੇ ਮੁੱਲ 'ਤੇ {lossPercent}% ਹਾਨੀ। ਦੋਵਾਂ ਵਿਕਰੀ ਮੁੱਲਾਂ ਵਿੱਚ ਕਿੰਨਾ ਅੰਤਰ ਹੈ?",
-      "ਜਨਰੇਟਰ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ। {profitPercent}% ਲਾਭ 'ਤੇ ਵਿਕਰੀ ਮੁੱਲ ਅਤੇ {lossPercent}% ਹਾਨੀ 'ਤੇ ਵਿਕਰੀ ਮੁੱਲ ਵਿਚਕਾਰ ਅੰਤਰ ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਆਟਾ ਚੱਕੀ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ। ਇੱਕ ਮੁੱਲ 'ਤੇ ਵੇਚਣ ਨਾਲ {profitPercent}% ਮੁਨਾਫ਼ਾ ਹੁੰਦਾ ਹੈ ਅਤੇ ਦੂਜੇ ਮੁੱਲ 'ਤੇ {lossPercent}% ਘਾਟਾ। ਦੋਵਾਂ ਵਿਕਰੀ ਮੁੱਲਾਂ ਵਿੱਚ ਕਿੰਨਾ ਅੰਤਰ ਹੈ?",
+      "ਜਨਰੇਟਰ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ। {profitPercent}% ਮੁਨਾਫ਼ੇ 'ਤੇ ਵਿਕਰੀ ਮੁੱਲ ਅਤੇ {lossPercent}% ਘਾਟੇ 'ਤੇ ਵਿਕਰੀ ਮੁੱਲ ਵਿਚਕਾਰ ਅੰਤਰ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-032": {
@@ -1706,8 +1748,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "एक उत्पाद को {firstRatePercent}% लाभ के बजाय {secondRatePercent}% लाभ पर बेचने से मूल्य ₹{sellingPriceDifference} बदल जाता है। इसका क्रय मूल्य ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਇੱਕ ਵਿਕਰੇਤਾ ਇੱਕ ਚੀਜ਼ ਨੂੰ {firstRatePercent}% ਜਾਂ {secondRatePercent}% ਲਾਭ 'ਤੇ ਵੇਚ ਸਕਦਾ ਹੈ। ਦੋਵਾਂ ਵਿਕਰੀ ਮੁੱਲਾਂ ਵਿੱਚ ₹{sellingPriceDifference} ਦਾ ਅੰਤਰ ਹੈ। ਵਿਕਰੇਤਾ ਨੇ ਇਸ ਨੂੰ ਕਿੰਨੇ ਵਿੱਚ ਖਰੀਦਿਆ ਸੀ?",
-      "ਇੱਕ ਉਤਪਾਦ ਨੂੰ {firstRatePercent}% ਲਾਭ ਦੀ ਥਾਂ {secondRatePercent}% ਲਾਭ 'ਤੇ ਵੇਚਣ ਨਾਲ ਮੁੱਲ ₹{sellingPriceDifference} ਬਦਲ ਜਾਂਦਾ ਹੈ। ਇਸ ਦਾ ਲਾਗਤ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਇੱਕ ਚੀਜ਼ ਨੂੰ {firstRatePercent}% ਜਾਂ {secondRatePercent}% ਮੁਨਾਫ਼ੇ 'ਤੇ ਵੇਚ ਸਕਦਾ ਹੈ। ਦੋਵਾਂ ਵਿਕਰੀ ਮੁੱਲਾਂ ਵਿੱਚ ₹{sellingPriceDifference} ਦਾ ਅੰਤਰ ਹੈ। ਵਿਕਰੇਤਾ ਨੇ ਇਸ ਨੂੰ ਕਿੰਨੇ ਵਿੱਚ ਖਰੀਦਿਆ ਸੀ?",
+      "ਇੱਕ ਉਤਪਾਦ ਨੂੰ {firstRatePercent}% ਮੁਨਾਫ਼ੇ ਦੀ ਥਾਂ {secondRatePercent}% ਮੁਨਾਫ਼ੇ 'ਤੇ ਵੇਚਣ ਨਾਲ ਮੁੱਲ ₹{sellingPriceDifference} ਬਦਲ ਜਾਂਦਾ ਹੈ। ਇਸ ਦਾ ਲਾਗਤ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-033": {
@@ -1720,8 +1762,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "सिलाई मशीन ₹{firstSellingPrice} में बेचने पर एक विक्रेता को {firstRatePercent}% लाभ होता है। यदि विक्रय मूल्य ₹{secondSellingPrice} हो, तो लाभ या हानि प्रतिशत क्या होगा?"
     ],
     "pa": [
-      "ਇੱਕ ਵਪਾਰੀ ਐਕਸਰਸਾਈਜ਼ ਸਾਈਕਲ ₹{firstSellingPrice} ਵਿੱਚ ਵੇਚਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ {firstRatePercent}% ਲਾਭ ਹੁੰਦਾ ਹੈ। ਜੇ ਉਹ ਇਸ ਨੂੰ ₹{secondSellingPrice} ਵਿੱਚ ਵੇਚਦਾ, ਤਾਂ ਉਸ ਦਾ ਲਾਭ ਜਾਂ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕੀ ਹੁੰਦਾ?",
-      "ਸਿਲਾਈ ਮਸ਼ੀਨ ₹{firstSellingPrice} ਵਿੱਚ ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਿਕਰੇਤਾ ਨੂੰ {firstRatePercent}% ਲਾਭ ਹੁੰਦਾ ਹੈ। ਜੇ ਵਿਕਰੀ ਮੁੱਲ ₹{secondSellingPrice} ਹੋਵੇ, ਤਾਂ ਲਾਭ ਜਾਂ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕੀ ਹੋਵੇਗਾ?"
+      "ਇੱਕ ਵਪਾਰੀ ਐਕਸਰਸਾਈਜ਼ ਸਾਈਕਲ ₹{firstSellingPrice} ਵਿੱਚ ਵੇਚਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ {firstRatePercent}% ਮੁਨਾਫ਼ਾ ਹੁੰਦਾ ਹੈ। ਜੇ ਉਹ ਇਸ ਨੂੰ ₹{secondSellingPrice} ਵਿੱਚ ਵੇਚਦਾ, ਤਾਂ ਉਸ ਦਾ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਕੀ ਹੁੰਦਾ?",
+      "ਸਿਲਾਈ ਮਸ਼ੀਨ ₹{firstSellingPrice} ਵਿੱਚ ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਿਕਰੇਤਾ ਨੂੰ {firstRatePercent}% ਮੁਨਾਫ਼ਾ ਹੁੰਦਾ ਹੈ। ਜੇ ਵਿਕਰੀ ਮੁੱਲ ₹{secondSellingPrice} ਹੋਵੇ, ਤਾਂ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਕੀ ਹੋਵੇਗਾ?"
     ]
   },
   "PNL-QL-034": {
@@ -1734,8 +1776,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "डाइनिंग टेबल ₹{firstSellingPrice} में बेचने पर एक विक्रेता को {firstRatePercent}% हानि होती है। यदि विक्रय मूल्य ₹{secondSellingPrice} हो, तो लाभ या हानि प्रतिशत क्या होगा?"
     ],
     "pa": [
-      "ਇੱਕ ਵਪਾਰੀ ਸਟੀਲ ਦੀ ਅਲਮਾਰੀ ₹{firstSellingPrice} ਵਿੱਚ ਵੇਚਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ {firstRatePercent}% ਹਾਨੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਉਹ ਇਸ ਨੂੰ ₹{secondSellingPrice} ਵਿੱਚ ਵੇਚਦਾ, ਤਾਂ ਉਸ ਦਾ ਲਾਭ ਜਾਂ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕੀ ਹੁੰਦਾ?",
-      "ਡਾਈਨਿੰਗ ਟੇਬਲ ₹{firstSellingPrice} ਵਿੱਚ ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਿਕਰੇਤਾ ਨੂੰ {firstRatePercent}% ਹਾਨੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਵਿਕਰੀ ਮੁੱਲ ₹{secondSellingPrice} ਹੋਵੇ, ਤਾਂ ਲਾਭ ਜਾਂ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕੀ ਹੋਵੇਗਾ?"
+      "ਇੱਕ ਵਪਾਰੀ ਸਟੀਲ ਦੀ ਅਲਮਾਰੀ ₹{firstSellingPrice} ਵਿੱਚ ਵੇਚਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ {firstRatePercent}% ਘਾਟਾ ਹੁੰਦਾ ਹੈ। ਜੇ ਉਹ ਇਸ ਨੂੰ ₹{secondSellingPrice} ਵਿੱਚ ਵੇਚਦਾ, ਤਾਂ ਉਸ ਦਾ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਕੀ ਹੁੰਦਾ?",
+      "ਡਾਈਨਿੰਗ ਟੇਬਲ ₹{firstSellingPrice} ਵਿੱਚ ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਿਕਰੇਤਾ ਨੂੰ {firstRatePercent}% ਘਾਟਾ ਹੁੰਦਾ ਹੈ। ਜੇ ਵਿਕਰੀ ਮੁੱਲ ₹{secondSellingPrice} ਹੋਵੇ, ਤਾਂ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਕੀ ਹੋਵੇਗਾ?"
     ]
   },
   "PNL-QL-036": {
@@ -1748,8 +1790,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "वाटर पंप को {firstRatePercent}% लाभ पर बेचने से {secondRatePercent}% हानि पर बेचने की तुलना में ₹{sellingPriceDifference} अधिक मिलते हैं। उसका क्रय मूल्य कितना है?"
     ],
     "pa": [
-      "ਇੱਕ ਵਾਟਰ ਪੰਪ ਨੂੰ ਇੱਕ ਵਾਰ {firstRatePercent}% ਲਾਭ 'ਤੇ ਅਤੇ ਦੂਜੀ ਵਾਰ {secondRatePercent}% ਹਾਨੀ 'ਤੇ ਵੇਚਿਆ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਦੋਵਾਂ ਵਿਕਰੀ ਮੁੱਲਾਂ ਵਿੱਚ ₹{sellingPriceDifference} ਦਾ ਅੰਤਰ ਹੈ। ਲਾਗਤ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
-      "ਵਾਟਰ ਪੰਪ ਨੂੰ {firstRatePercent}% ਲਾਭ 'ਤੇ ਵੇਚਣ ਨਾਲ {secondRatePercent}% ਹਾਨੀ 'ਤੇ ਵੇਚਣ ਨਾਲੋਂ ₹{sellingPriceDifference} ਵੱਧ ਮਿਲਦੇ ਹਨ। ਉਸ ਦਾ ਲਾਗਤ ਮੁੱਲ ਕਿੰਨਾ ਹੈ?"
+      "ਇੱਕ ਵਾਟਰ ਪੰਪ ਨੂੰ ਇੱਕ ਵਾਰ {firstRatePercent}% ਮੁਨਾਫ਼ੇ 'ਤੇ ਅਤੇ ਦੂਜੀ ਵਾਰ {secondRatePercent}% ਘਾਟੇ 'ਤੇ ਵੇਚਿਆ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਦੋਵਾਂ ਵਿਕਰੀ ਮੁੱਲਾਂ ਵਿੱਚ ₹{sellingPriceDifference} ਦਾ ਅੰਤਰ ਹੈ। ਲਾਗਤ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
+      "ਵਾਟਰ ਪੰਪ ਨੂੰ {firstRatePercent}% ਮੁਨਾਫ਼ੇ 'ਤੇ ਵੇਚਣ ਨਾਲ {secondRatePercent}% ਘਾਟੇ 'ਤੇ ਵੇਚਣ ਨਾਲੋਂ ₹{sellingPriceDifference} ਵੱਧ ਮਿਲਦੇ ਹਨ। ਉਸ ਦਾ ਲਾਗਤ ਮੁੱਲ ਕਿੰਨਾ ਹੈ?"
     ]
   },
   "PNL-QL-035": {
@@ -1762,332 +1804,332 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "एक विक्रेता एक उत्पाद ₹{costPrice} में खरीदता है और बाद में ₹{sellingPrice} में बेच देता है। इस बिक्री पर उसका लाभ या हानि प्रतिशत ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਇੱਕ ਵਪਾਰੀ ਇੱਕ ਚੀਜ਼ ਲਈ ₹{costPrice} ਦਿੰਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ। ਲਾਭ ਜਾਂ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੈ?",
-      "ਇੱਕ ਵਿਕਰੇਤਾ ਇੱਕ ਉਤਪਾਦ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ। ਇਸ ਵਿਕਰੀ 'ਤੇ ਉਸ ਦਾ ਲਾਭ ਜਾਂ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਵਪਾਰੀ ਇੱਕ ਚੀਜ਼ ਲਈ ₹{costPrice} ਦਿੰਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ। ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੈ?",
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਇੱਕ ਉਤਪਾਦ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ। ਇਸ ਵਿਕਰੀ 'ਤੇ ਉਸ ਦਾ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-041": {
     "en": [
-      "Successive discounts of {firstDiscountPercent}% and {secondDiscountPercent}% are allowed. Find the single equivalent discount.",
-      "A shop gives two discounts, {firstDiscountPercent}% followed by {secondDiscountPercent}%. What single discount gives the same reduction?"
+      "A store gives a discount of {firstDiscountPercent}% and then a further {secondDiscountPercent}% on the reduced price. Find the single equivalent discount.",
+      "Successive discounts of {firstDiscountPercent}% and {secondDiscountPercent}% are allowed on an article. Find the equivalent single discount percentage."
     ],
     "hi": [
-      "क्रमशः {firstDiscountPercent}% और {secondDiscountPercent}% की छूट दी जाती है। एकल समतुल्य छूट ज्ञात कीजिए।",
-      "एक दुकान पहले {firstDiscountPercent}% और फिर {secondDiscountPercent}% छूट देती है। समान कमी देने वाली एकल छूट कितनी है?"
+      "एक स्टोर पहले {firstDiscountPercent}% छूट देता है और फिर घटे हुए मूल्य पर {secondDiscountPercent}% और छूट देता है। समतुल्य एकल छूट ज्ञात कीजिए।",
+      "एक वस्तु पर {firstDiscountPercent}% और {secondDiscountPercent}% की क्रमिक छूटें दी जाती हैं। समतुल्य एकल छूट प्रतिशत ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਲਗਾਤਾਰ {firstDiscountPercent}% ਅਤੇ {secondDiscountPercent}% ਦੀ ਛੂਟ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ। ਇਕੱਲੀ ਸਮਤੁੱਲ ਛੂਟ ਪਤਾ ਕਰੋ।",
-      "ਇੱਕ ਦੁਕਾਨ ਪਹਿਲਾਂ {firstDiscountPercent}% ਅਤੇ ਫਿਰ {secondDiscountPercent}% ਛੂਟ ਦਿੰਦੀ ਹੈ। ਇੱਕੋ ਜਿਹੀ ਕਮੀ ਦੇਣ ਵਾਲੀ ਇਕੱਲੀ ਛੂਟ ਕਿੰਨੀ ਹੈ?"
+      "ਇੱਕ ਸਟੋਰ ਪਹਿਲਾਂ {firstDiscountPercent}% ਛੂਟ ਦਿੰਦਾ ਹੈ ਅਤੇ ਫਿਰ ਘਟੇ ਹੋਏ ਮੁੱਲ 'ਤੇ {secondDiscountPercent}% ਹੋਰ ਛੂਟ ਦਿੰਦਾ ਹੈ। ਬਰਾਬਰ ਦੀ ਇੱਕਲੀ ਛੂਟ ਪਤਾ ਕਰੋ।",
+      "ਇੱਕ ਵਸਤੂ ਉੱਤੇ {firstDiscountPercent}% ਅਤੇ {secondDiscountPercent}% ਦੀਆਂ ਲਗਾਤਾਰ ਛੂਟਾਂ ਦਿੱਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਬਰਾਬਰ ਦੀ ਇੱਕਲੀ ਛੂਟ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-042": {
     "en": [
-      "An item marked at ₹{markedPrice} is sold at {discountPercent}% discount. Find the discount amount.",
-      "The marked price is ₹{markedPrice}. How many rupees are reduced when a {discountPercent}% discount is allowed?"
+      "A bookseller allows {discountPercent}% discount on a set of exam guides whose marked price is ₹{markedPrice}. Find the discount in rupees.",
+      "On a scientific calculator marked at ₹{markedPrice}, the shop gives {discountPercent}% off. What is the amount of the discount?"
     ],
     "hi": [
-      "किसी वस्तु का अंकित मूल्य ₹{markedPrice} है और उस पर {discountPercent}% छूट दी जाती है। छूट की राशि ज्ञात कीजिए।",
-      "अंकित मूल्य ₹{markedPrice} है। {discountPercent}% छूट देने पर कितने रुपये कम किए जाते हैं?"
+      "एक दुकानदार ₹{markedPrice} अंकित मूल्य वाले एक परीक्षा-गाइड सेट पर {discountPercent}% छूट देता है। रुपयों में छूट ज्ञात कीजिए।",
+      "₹{markedPrice} अंकित मूल्य वाले एक वैज्ञानिक कैलकुलेटर पर दुकान {discountPercent}% की छूट देती है। छूट की राशि कितनी है?"
     ],
     "pa": [
-      "ਕਿਸੇ ਵਸਤ ਦਾ ਅੰਕਿਤ ਮੁੱਲ ₹{markedPrice} ਹੈ ਅਤੇ ਇਸ 'ਤੇ {discountPercent}% ਛੂਟ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ। ਛੂਟ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
-      "ਅੰਕਿਤ ਮੁੱਲ ₹{markedPrice} ਹੈ। {discountPercent}% ਛੂਟ ਦੇਣ 'ਤੇ ਕਿੰਨੇ ਰੁਪਏ ਘਟਾਏ ਜਾਂਦੇ ਹਨ?"
+      "ਇੱਕ ਦੁਕਾਨਦਾਰ ₹{markedPrice} ਅੰਕਿਤ ਮੁੱਲ ਵਾਲੇ ਇੱਕ ਪ੍ਰੀਖਿਆ-ਗਾਈਡ ਸੈੱਟ ਉੱਤੇ {discountPercent}% ਛੂਟ ਦਿੰਦਾ ਹੈ। ਰੁਪਿਆਂ ਵਿੱਚ ਛੂਟ ਪਤਾ ਕਰੋ।",
+      "₹{markedPrice} ਅੰਕਿਤ ਮੁੱਲ ਵਾਲੇ ਇੱਕ ਸਾਇੰਟਿਫ਼ਿਕ ਕੈਲਕੂਲੇਟਰ ਉੱਤੇ ਦੁਕਾਨ {discountPercent}% ਦੀ ਛੂਟ ਦਿੰਦੀ ਹੈ। ਛੂਟ ਦੀ ਰਕਮ ਕਿੰਨੀ ਹੈ?"
     ]
   },
   "PNL-QL-043": {
     "en": [
-      "An item marked at ₹{markedPrice} gets a discount of ₹{discountAmount}. Find the discount percentage.",
-      "A reduction of ₹{discountAmount} is allowed on a marked price of ₹{markedPrice}. What is the discount rate?"
+      "The marked price of an induction cooktop is ₹{markedPrice}, and the customer saves ₹{discountAmount}. Find the discount percentage.",
+      "A shopkeeper takes ₹{discountAmount} off the marked price of ₹{markedPrice} for a ceiling fan. What percentage discount is this?"
     ],
     "hi": [
-      "किसी वस्तु का अंकित मूल्य ₹{markedPrice} है और ₹{discountAmount} की छूट दी जाती है। छूट प्रतिशत ज्ञात कीजिए।",
-      "₹{markedPrice} के अंकित मूल्य पर ₹{discountAmount} की कमी दी जाती है। छूट की दर क्या है?"
+      "एक इंडक्शन कुकटॉप का अंकित मूल्य ₹{markedPrice} है और ग्राहक को ₹{discountAmount} की बचत होती है। छूट प्रतिशत ज्ञात कीजिए।",
+      "एक दुकानदार एक सीलिंग फैन के ₹{markedPrice} के अंकित मूल्य में से ₹{discountAmount} घटा देता है। यह कितने प्रतिशत छूट है?"
     ],
     "pa": [
-      "ਕਿਸੇ ਵਸਤ ਦਾ ਅੰਕਿਤ ਮੁੱਲ ₹{markedPrice} ਹੈ ਅਤੇ ₹{discountAmount} ਦੀ ਛੂਟ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ। ਛੂਟ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
-      "₹{markedPrice} ਦੇ ਅੰਕਿਤ ਮੁੱਲ 'ਤੇ ₹{discountAmount} ਦੀ ਕਮੀ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ। ਛੂਟ ਦੀ ਦਰ ਕੀ ਹੈ?"
+      "ਇੱਕ ਇੰਡਕਸ਼ਨ ਕੁੱਕਟੌਪ ਦਾ ਅੰਕਿਤ ਮੁੱਲ ₹{markedPrice} ਹੈ ਅਤੇ ਗਾਹਕ ਨੂੰ ₹{discountAmount} ਦੀ ਬੱਚਤ ਹੁੰਦੀ ਹੈ। ਛੂਟ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+      "ਇੱਕ ਦੁਕਾਨਦਾਰ ਇੱਕ ਸੀਲਿੰਗ ਫੈਨ ਦੇ ₹{markedPrice} ਦੇ ਅੰਕਿਤ ਮੁੱਲ ਵਿੱਚੋਂ ₹{discountAmount} ਘਟਾ ਦਿੰਦਾ ਹੈ। ਇਹ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਛੂਟ ਹੈ?"
     ]
   },
   "PNL-QL-044": {
     "en": [
-      "The marked price is ₹{markedPrice} and a flat discount of ₹{discountAmount} is allowed. Find the selling price.",
-      "An item marked at ₹{markedPrice} is reduced by ₹{discountAmount}. What price does the customer pay?"
+      "A customer gets ₹{discountAmount} off on a laptop bag marked at ₹{markedPrice}. How much does the customer pay?",
+      "The price tag on a fitness band reads ₹{markedPrice}; the shop reduces the bill by ₹{discountAmount}. Find the final price."
     ],
     "hi": [
-      "अंकित मूल्य ₹{markedPrice} है और ₹{discountAmount} की सीधी छूट दी जाती है। विक्रय मूल्य ज्ञात कीजिए।",
-      "₹{markedPrice} अंकित मूल्य वाली वस्तु पर ₹{discountAmount} की कमी की जाती है। ग्राहक कितना भुगतान करेगा?"
+      "एक ग्राहक को ₹{markedPrice} अंकित मूल्य वाले एक लैपटॉप बैग पर ₹{discountAmount} की छूट मिलती है। ग्राहक कितना भुगतान करता है?",
+      "एक फ़िटनेस बैंड के टैग पर ₹{markedPrice} लिखा है; दुकान बिल में ₹{discountAmount} कम कर देती है। अंतिम मूल्य ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਅੰਕਿਤ ਮੁੱਲ ₹{markedPrice} ਹੈ ਅਤੇ ₹{discountAmount} ਦੀ ਸਿੱਧੀ ਛੂਟ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ। ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
-      "₹{markedPrice} ਅੰਕਿਤ ਮੁੱਲ ਵਾਲੀ ਵਸਤ 'ਤੇ ₹{discountAmount} ਦੀ ਕਮੀ ਕੀਤੀ ਜਾਂਦੀ ਹੈ। ਗਾਹਕ ਕਿੰਨਾ ਭੁਗਤਾਨ ਕਰੇਗਾ?"
+      "ਇੱਕ ਗਾਹਕ ਨੂੰ ₹{markedPrice} ਅੰਕਿਤ ਮੁੱਲ ਵਾਲੇ ਇੱਕ ਲੈਪਟਾਪ ਬੈਗ ਉੱਤੇ ₹{discountAmount} ਦੀ ਛੂਟ ਮਿਲਦੀ ਹੈ। ਗਾਹਕ ਕਿੰਨਾ ਭੁਗਤਾਨ ਕਰਦਾ ਹੈ?",
+      "ਇੱਕ ਫ਼ਿਟਨੈੱਸ ਬੈਂਡ ਦੇ ਟੈਗ ਉੱਤੇ ₹{markedPrice} ਲਿਖਿਆ ਹੈ; ਦੁਕਾਨ ਬਿੱਲ ਵਿੱਚੋਂ ₹{discountAmount} ਘਟਾ ਦਿੰਦੀ ਹੈ। ਅੰਤਿਮ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-045": {
     "en": [
-      "The first of two successive discounts is {knownDiscountPercent}%, and their equivalent discount is {equivalentDiscountPercent}%. Find the second discount.",
-      "Two successive discounts together equal {equivalentDiscountPercent}%. If one discount is {knownDiscountPercent}%, what is the other?"
+      "A shop allows {knownDiscountPercent}% discount and then a second discount. Together they equal a single discount of {equivalentDiscountPercent}%. What is the second discount?",
+      "The first of two successive discounts is {knownDiscountPercent}%, and the net effect equals a single discount of {equivalentDiscountPercent}%. Find the rate of the second discount."
     ],
     "hi": [
-      "दो क्रमिक छूटों में पहली छूट {knownDiscountPercent}% है और समतुल्य छूट {equivalentDiscountPercent}% है। दूसरी छूट ज्ञात कीजिए।",
-      "दो क्रमिक छूटों की संयुक्त समतुल्य छूट {equivalentDiscountPercent}% है। यदि एक छूट {knownDiscountPercent}% है, तो दूसरी कितनी है?"
+      "एक दुकान पहले {knownDiscountPercent}% छूट देती है और फिर दूसरी छूट देती है। दोनों मिलकर {equivalentDiscountPercent}% की एकल छूट के बराबर हैं। दूसरी छूट कितनी है?",
+      "दो क्रमिक छूटों में पहली {knownDiscountPercent}% है और कुल प्रभाव {equivalentDiscountPercent}% की एकल छूट के बराबर है। दूसरी छूट की दर ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਦੋ ਲਗਾਤਾਰ ਛੂਟਾਂ ਵਿੱਚ ਪਹਿਲੀ ਛੂਟ {knownDiscountPercent}% ਹੈ ਅਤੇ ਸਮਤੁੱਲ ਛੂਟ {equivalentDiscountPercent}% ਹੈ। ਦੂਜੀ ਛੂਟ ਪਤਾ ਕਰੋ।",
-      "ਦੋ ਲਗਾਤਾਰ ਛੂਟਾਂ ਦੀ ਮਿਲੀ-ਜੁਲੀ ਸਮਤੁੱਲ ਛੂਟ {equivalentDiscountPercent}% ਹੈ। ਜੇ ਇੱਕ ਛੂਟ {knownDiscountPercent}% ਹੈ, ਤਾਂ ਦੂਜੀ ਕਿੰਨੀ ਹੈ?"
+      "ਇੱਕ ਦੁਕਾਨ ਪਹਿਲਾਂ {knownDiscountPercent}% ਛੂਟ ਦਿੰਦੀ ਹੈ ਅਤੇ ਫਿਰ ਦੂਜੀ ਛੂਟ ਦਿੰਦੀ ਹੈ। ਦੋਵੇਂ ਮਿਲ ਕੇ {equivalentDiscountPercent}% ਦੀ ਇੱਕਲੀ ਛੂਟ ਦੇ ਬਰਾਬਰ ਹਨ। ਦੂਜੀ ਛੂਟ ਕਿੰਨੀ ਹੈ?",
+      "ਦੋ ਲਗਾਤਾਰ ਛੂਟਾਂ ਵਿੱਚੋਂ ਪਹਿਲੀ {knownDiscountPercent}% ਹੈ ਅਤੇ ਕੁੱਲ ਅਸਰ {equivalentDiscountPercent}% ਦੀ ਇੱਕਲੀ ਛੂਟ ਦੇ ਬਰਾਬਰ ਹੈ। ਦੂਜੀ ਛੂਟ ਦੀ ਦਰ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-046": {
     "en": [
-      "An item marked at ₹{markedPrice} has two offers: {singleDiscountPercent}% off, or successive discounts of {firstDiscountPercent}% and {secondDiscountPercent}%. Which offer saves more, and by how much?",
-      "Compare a single {singleDiscountPercent}% discount with successive discounts of {firstDiscountPercent}% and {secondDiscountPercent}% on marked price ₹{markedPrice}. Find the better offer and the saving difference."
+      "Two shops sell a tablet marked at ₹{markedPrice}. Shop A gives a flat {singleDiscountPercent}% off; Shop B gives {firstDiscountPercent}% off followed by {secondDiscountPercent}% off. Which shop is cheaper, and by how many rupees?",
+      "For an LED television marked at ₹{markedPrice}, compare a single discount of {singleDiscountPercent}% with successive discounts of {firstDiscountPercent}% and {secondDiscountPercent}%. Which is better for the buyer, and by what amount?"
     ],
     "hi": [
-      "₹{markedPrice} अंकित मूल्य वाली वस्तु पर दो ऑफर हैं: {singleDiscountPercent}% की एकल छूट, या क्रमशः {firstDiscountPercent}% और {secondDiscountPercent}% की छूट। कौन-सा ऑफर बेहतर है और कितने रुपये से?",
-      "₹{markedPrice} अंकित मूल्य पर {singleDiscountPercent}% की एकल छूट की तुलना {firstDiscountPercent}% और {secondDiscountPercent}% की क्रमिक छूटों से कीजिए। बेहतर ऑफर और बचत का अंतर ज्ञात कीजिए।"
+      "दो दुकानों पर ₹{markedPrice} अंकित मूल्य वाला एक टैबलेट बिकता है। दुकान A सीधे {singleDiscountPercent}% छूट देती है; दुकान B पहले {firstDiscountPercent}% और फिर {secondDiscountPercent}% छूट देती है। कौन-सी दुकान सस्ती है और कितने रुपये से?",
+      "₹{markedPrice} अंकित मूल्य वाले एक एलईडी टीवी के लिए {singleDiscountPercent}% की एकल छूट की तुलना {firstDiscountPercent}% और {secondDiscountPercent}% की क्रमिक छूट से कीजिए। खरीदार के लिए कौन-सी बेहतर है और कितनी राशि से?"
     ],
     "pa": [
-      "₹{markedPrice} ਅੰਕਿਤ ਮੁੱਲ ਵਾਲੀ ਵਸਤ 'ਤੇ ਦੋ ਆਫਰ ਹਨ: {singleDiscountPercent}% ਦੀ ਇਕੱਲੀ ਛੂਟ, ਜਾਂ ਲਗਾਤਾਰ {firstDiscountPercent}% ਅਤੇ {secondDiscountPercent}% ਦੀਆਂ ਛੂਟਾਂ। ਕਿਹੜਾ ਆਫਰ ਵਧੀਆ ਹੈ ਅਤੇ ਕਿੰਨੇ ਰੁਪਏ ਨਾਲ?",
-      "₹{markedPrice} ਅੰਕਿਤ ਮੁੱਲ 'ਤੇ {singleDiscountPercent}% ਦੀ ਇਕੱਲੀ ਛੂਟ ਦੀ ਤੁਲਨਾ {firstDiscountPercent}% ਅਤੇ {secondDiscountPercent}% ਦੀਆਂ ਲਗਾਤਾਰ ਛੂਟਾਂ ਨਾਲ ਕਰੋ। ਵਧੀਆ ਆਫਰ ਅਤੇ ਬਚਤ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।"
+      "ਦੋ ਦੁਕਾਨਾਂ ਉੱਤੇ ₹{markedPrice} ਅੰਕਿਤ ਮੁੱਲ ਵਾਲਾ ਇੱਕ ਟੈਬਲੇਟ ਵਿਕਦਾ ਹੈ। ਦੁਕਾਨ A ਸਿੱਧੀ {singleDiscountPercent}% ਛੂਟ ਦਿੰਦੀ ਹੈ; ਦੁਕਾਨ B ਪਹਿਲਾਂ {firstDiscountPercent}% ਅਤੇ ਫਿਰ {secondDiscountPercent}% ਛੂਟ ਦਿੰਦੀ ਹੈ। ਕਿਹੜੀ ਦੁਕਾਨ ਸਸਤੀ ਹੈ ਅਤੇ ਕਿੰਨੇ ਰੁਪਏ ਨਾਲ?",
+      "₹{markedPrice} ਅੰਕਿਤ ਮੁੱਲ ਵਾਲੇ ਇੱਕ ਐੱਲਈਡੀ ਟੀਵੀ ਲਈ {singleDiscountPercent}% ਦੀ ਇੱਕਲੀ ਛੂਟ ਦੀ ਤੁਲਨਾ {firstDiscountPercent}% ਅਤੇ {secondDiscountPercent}% ਦੀ ਲਗਾਤਾਰ ਛੂਟ ਨਾਲ ਕਰੋ। ਖਰੀਦਦਾਰ ਲਈ ਕਿਹੜੀ ਬਿਹਤਰ ਹੈ ਅਤੇ ਕਿੰਨੀ ਰਕਮ ਨਾਲ?"
     ]
   },
   "PNL-QL-047": {
     "en": [
-      "An item costs ₹{costPrice}, is marked {markupPercent}% above cost, and sold after {discountPercent}% discount. Find the profit or loss percentage.",
-      "A shopkeeper marks an item costing ₹{costPrice} up by {markupPercent}% and then allows {discountPercent}% discount. What is the final percentage gain or loss?"
+      "The cost of a trolley bag to a dealer is ₹{costPrice}. He marks it {markupPercent}% higher and sells it after a {discountPercent}% discount. What is his gain or loss percent?",
+      "A travel bag costing ₹{costPrice} is marked up by {markupPercent}%. A discount of {discountPercent}% is then given on the marked price. Find the profit or loss percentage on the sale."
     ],
     "hi": [
-      "किसी वस्तु का क्रय मूल्य ₹{costPrice} है, उसे लागत से {markupPercent}% ऊपर अंकित किया जाता है और {discountPercent}% छूट पर बेचा जाता है। लाभ या हानि प्रतिशत ज्ञात कीजिए।",
-      "दुकानदार ₹{costPrice} लागत वाली वस्तु का मूल्य {markupPercent}% बढ़ाकर अंकित करता है और फिर {discountPercent}% छूट देता है। अंतिम प्रतिशत लाभ या हानि क्या है?"
+      "एक विक्रेता के लिए एक ट्रॉली बैग की लागत ₹{costPrice} है। वह इसका मूल्य {markupPercent}% बढ़ाकर अंकित करता है और {discountPercent}% छूट देकर बेचता है। उसका लाभ या हानि प्रतिशत कितना है?",
+      "₹{costPrice} लागत वाले एक ट्रैवल बैग पर {markupPercent}% बढ़ाकर मूल्य अंकित किया जाता है। फिर अंकित मूल्य पर {discountPercent}% छूट दी जाती है। इस बिक्री पर लाभ या हानि प्रतिशत ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਕਿਸੇ ਵਸਤ ਦਾ ਖਰੀਦ ਮੁੱਲ ₹{costPrice} ਹੈ, ਇਸਨੂੰ ਲਾਗਤ ਤੋਂ {markupPercent}% ਉੱਪਰ ਅੰਕਿਤ ਕੀਤਾ ਜਾਂਦਾ ਹੈ ਅਤੇ {discountPercent}% ਛੂਟ 'ਤੇ ਵੇਚਿਆ ਜਾਂਦਾ ਹੈ। ਲਾਭ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
-      "ਦੁਕਾਨਦਾਰ ₹{costPrice} ਲਾਗਤ ਵਾਲੀ ਵਸਤ ਦੀ ਕੀਮਤ {markupPercent}% ਵਧਾ ਕੇ ਲਗਾਉਂਦਾ ਹੈ ਅਤੇ ਫਿਰ {discountPercent}% ਛੂਟ ਦਿੰਦਾ ਹੈ। ਅੰਤਿਮ ਪ੍ਰਤੀਸ਼ਤ ਲਾਭ ਜਾਂ ਘਾਟਾ ਕੀ ਹੈ?"
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਲਈ ਇੱਕ ਟਰਾਲੀ ਬੈਗ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ। ਉਹ ਇਸ ਦਾ ਮੁੱਲ {markupPercent}% ਵਧਾ ਕੇ ਲਿਖਦਾ ਹੈ ਅਤੇ {discountPercent}% ਛੂਟ ਦੇ ਕੇ ਵੇਚਦਾ ਹੈ। ਉਸ ਦਾ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੈ?",
+      "₹{costPrice} ਲਾਗਤ ਵਾਲੇ ਇੱਕ ਟ੍ਰੈਵਲ ਬੈਗ ਉੱਤੇ {markupPercent}% ਵਧਾ ਕੇ ਮੁੱਲ ਲਿਖਿਆ ਜਾਂਦਾ ਹੈ। ਫਿਰ ਅੰਕਿਤ ਮੁੱਲ 'ਤੇ {discountPercent}% ਛੂਟ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ। ਇਸ ਵਿਕਰੀ 'ਤੇ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-048": {
     "en": [
-      "An item costing ₹{costPrice} is marked {markupPercent}% above cost and sold after {discountPercent}% discount. Find the profit or loss amount.",
-      "A seller marks a ₹{costPrice} item up by {markupPercent}% and allows {discountPercent}% discount. How many rupees of profit or loss result?"
+      "The cost price of a laptop bag is ₹{costPrice}. It is marked {markupPercent}% higher and then sold at {discountPercent}% discount. How many rupees does the seller gain or lose?",
+      "A fitness band bought at ₹{costPrice} is priced {markupPercent}% above cost, and a {discountPercent}% discount is allowed on that price. Find the profit or loss amount."
     ],
     "hi": [
-      "₹{costPrice} लागत वाली वस्तु को लागत से {markupPercent}% ऊपर अंकित किया जाता है और {discountPercent}% छूट पर बेचा जाता है। लाभ या हानि की राशि ज्ञात कीजिए।",
-      "विक्रेता ₹{costPrice} लागत वाली वस्तु का मूल्य {markupPercent}% बढ़ाकर अंकित करता है और {discountPercent}% छूट देता है। रुपये में लाभ या हानि कितनी है?"
+      "एक लैपटॉप बैग का क्रय मूल्य ₹{costPrice} है। उस पर {markupPercent}% अधिक मूल्य अंकित कर {discountPercent}% छूट पर बेचा जाता है। विक्रेता को कितने रुपये का लाभ या हानि होती है?",
+      "₹{costPrice} में खरीदे गए एक फ़िटनेस बैंड का मूल्य लागत से {markupPercent}% अधिक रखा जाता है और उस पर {discountPercent}% छूट दी जाती है। लाभ या हानि की राशि ज्ञात कीजिए।"
     ],
     "pa": [
-      "₹{costPrice} ਲਾਗਤ ਵਾਲੀ ਵਸਤ ਨੂੰ ਲਾਗਤ ਤੋਂ {markupPercent}% ਉੱਪਰ ਅੰਕਿਤ ਕੀਤਾ ਜਾਂਦਾ ਹੈ ਅਤੇ {discountPercent}% ਛੂਟ 'ਤੇ ਵੇਚਿਆ ਜਾਂਦਾ ਹੈ। ਲਾਭ ਜਾਂ ਘਾਟੇ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
-      "ਵਿਕਰੇਤਾ ₹{costPrice} ਲਾਗਤ ਵਾਲੀ ਵਸਤ ਦੀ ਕੀਮਤ {markupPercent}% ਵਧਾ ਕੇ ਲਗਾਉਂਦਾ ਹੈ ਅਤੇ {discountPercent}% ਛੂਟ ਦਿੰਦਾ ਹੈ। ਰੁਪਏ ਵਿੱਚ ਲਾਭ ਜਾਂ ਘਾਟਾ ਕਿੰਨਾ ਹੈ?"
+      "ਇੱਕ ਲੈਪਟਾਪ ਬੈਗ ਦਾ ਲਾਗਤ ਮੁੱਲ ₹{costPrice} ਹੈ। ਉਸ ਉੱਤੇ {markupPercent}% ਵੱਧ ਮੁੱਲ ਲਿਖ ਕੇ {discountPercent}% ਛੂਟ 'ਤੇ ਵੇਚਿਆ ਜਾਂਦਾ ਹੈ। ਵਿਕਰੇਤਾ ਨੂੰ ਕਿੰਨੇ ਰੁਪਏ ਦਾ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਹੁੰਦਾ ਹੈ?",
+      "₹{costPrice} ਵਿੱਚ ਖਰੀਦੇ ਇੱਕ ਫ਼ਿਟਨੈੱਸ ਬੈਂਡ ਦਾ ਮੁੱਲ ਲਾਗਤ ਤੋਂ {markupPercent}% ਵੱਧ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਉਸ ਉੱਤੇ {discountPercent}% ਛੂਟ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ। ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟੇ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-051": {
     "en": [
-      "A store offers Buy {paidUnits}, get {freeUnits} free on identical items. Find the equivalent discount percentage.",
-      "Under a Buy {paidUnits}, Get {freeUnits} Free offer, what single percentage discount gives the same effective reduction?"
+      "For every {paidUnits} shirts a customer buys, the shop gives {freeUnits} more free. What discount percentage does this offer amount to?",
+      "A store runs a “{paidUnits} + {freeUnits} free” sale on identical articles. Express the offer as a single discount percentage."
     ],
     "hi": [
-      "एक दुकान समान वस्तुओं पर {paidUnits} खरीदें, {freeUnits} मुफ्त पाएँ का ऑफर देती है। समतुल्य छूट प्रतिशत ज्ञात कीजिए।",
-      "{paidUnits} खरीदें, {freeUnits} मुफ्त पाएँ ऑफर के बराबर एकल प्रतिशत छूट कितनी है?"
+      "ग्राहक हर {paidUnits} शर्ट खरीदता है तो दुकान साथ में {freeUnits} शर्ट मुफ़्त देती है। यह प्रस्ताव कितने प्रतिशत छूट के बराबर है?",
+      "एक स्टोर एक जैसी वस्तुओं पर “{paidUnits} के साथ {freeUnits} मुफ़्त” की सेल चलाता है। इस प्रस्ताव को एकल छूट प्रतिशत के रूप में लिखिए।"
     ],
     "pa": [
-      "ਇੱਕ ਦੁਕਾਨ ਇੱਕੋ ਜਿਹੀਆਂ ਵਸਤਾਂ 'ਤੇ {paidUnits} ਖਰੀਦੋ, {freeUnits} ਮੁਫ਼ਤ ਲਵੋ ਦਾ ਆਫਰ ਦਿੰਦੀ ਹੈ। ਸਮਤੁੱਲ ਛੂਟ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
-      "{paidUnits} ਖਰੀਦੋ, {freeUnits} ਮੁਫ਼ਤ ਲਵੋ ਆਫਰ ਦੇ ਬਰਾਬਰ ਇਕੱਲੀ ਪ੍ਰਤੀਸ਼ਤ ਛੂਟ ਕਿੰਨੀ ਹੈ?"
+      "ਗਾਹਕ ਹਰ {paidUnits} ਕਮੀਜ਼ ਖਰੀਦਦਾ ਹੈ ਤਾਂ ਦੁਕਾਨ ਨਾਲ {freeUnits} ਕਮੀਜ਼ ਮੁਫ਼ਤ ਦਿੰਦੀ ਹੈ। ਇਹ ਪੇਸ਼ਕਸ਼ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਛੂਟ ਦੇ ਬਰਾਬਰ ਹੈ?",
+      "ਇੱਕ ਸਟੋਰ ਇੱਕੋ ਜਿਹੀਆਂ ਵਸਤੂਆਂ ਉੱਤੇ “{paidUnits} ਦੇ ਨਾਲ {freeUnits} ਮੁਫ਼ਤ” ਦੀ ਸੇਲ ਲਾਉਂਦਾ ਹੈ। ਇਸ ਪੇਸ਼ਕਸ਼ ਨੂੰ ਇੱਕਲੀ ਛੂਟ ਦੇ ਪ੍ਰਤੀਸ਼ਤ ਵਜੋਂ ਲਿਖੋ।"
     ]
   },
   "PNL-QL-052": {
     "en": [
-      "Each bottle is marked at ₹{unitMarkedPrice}. Under Buy {paidUnits}, get {freeUnits} free, find the effective price per bottle.",
-      "A bottle has marked price ₹{unitMarkedPrice}. If {paidUnits} bottles are paid for and {freeUnits} are free, what is the average effective price per bottle?"
+      "A shirt is marked at ₹{unitMarkedPrice}. If a customer buys {paidUnits} shirts, he gets {freeUnits} more free. How much does each shirt effectively cost him?",
+      "Shirts with a marked price of ₹{unitMarkedPrice} each are sold under the offer “Buy {paidUnits}, get {freeUnits} free”. Find the effective price of one shirt."
     ],
     "hi": [
-      "प्रत्येक बोतल का अंकित मूल्य ₹{unitMarkedPrice} है। {paidUnits} खरीदें, {freeUnits} मुफ्त पाएँ ऑफर में प्रति बोतल प्रभावी मूल्य ज्ञात कीजिए।",
-      "एक बोतल का अंकित मूल्य ₹{unitMarkedPrice} है। यदि {paidUnits} बोतलों का भुगतान किया जाए और {freeUnits} मुफ्त मिलें, तो प्रति बोतल औसत प्रभावी मूल्य क्या है?"
+      "एक शर्ट का अंकित मूल्य ₹{unitMarkedPrice} है। ग्राहक {paidUnits} शर्ट खरीदता है और साथ में {freeUnits} शर्ट मुफ़्त पाता है। प्रत्येक शर्ट उसे प्रभावी रूप से कितने में पड़ती है?",
+      "₹{unitMarkedPrice} प्रति शर्ट अंकित मूल्य वाली शर्टें “{paidUnits} खरीदें, {freeUnits} मुफ़्त पाएँ” के प्रस्ताव पर बिकती हैं। एक शर्ट का प्रभावी मूल्य ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਹਰ ਬੋਤਲ ਦਾ ਅੰਕਿਤ ਮੁੱਲ ₹{unitMarkedPrice} ਹੈ। {paidUnits} ਖਰੀਦੋ, {freeUnits} ਮੁਫ਼ਤ ਲਵੋ ਆਫਰ ਵਿੱਚ ਪ੍ਰਤੀ ਬੋਤਲ ਪ੍ਰਭਾਵੀ ਕੀਮਤ ਪਤਾ ਕਰੋ।",
-      "ਇੱਕ ਬੋਤਲ ਦਾ ਅੰਕਿਤ ਮੁੱਲ ₹{unitMarkedPrice} ਹੈ। ਜੇ {paidUnits} ਬੋਤਲਾਂ ਦਾ ਭੁਗਤਾਨ ਕੀਤਾ ਜਾਵੇ ਅਤੇ {freeUnits} ਮੁਫ਼ਤ ਮਿਲਣ, ਤਾਂ ਪ੍ਰਤੀ ਬੋਤਲ ਔਸਤ ਪ੍ਰਭਾਵੀ ਕੀਮਤ ਕੀ ਹੈ?"
+      "ਇੱਕ ਕਮੀਜ਼ ਦਾ ਅੰਕਿਤ ਮੁੱਲ ₹{unitMarkedPrice} ਹੈ। ਗਾਹਕ {paidUnits} ਕਮੀਜ਼ ਖਰੀਦਦਾ ਹੈ ਅਤੇ ਨਾਲ {freeUnits} ਕਮੀਜ਼ ਮੁਫ਼ਤ ਪਾਉਂਦਾ ਹੈ। ਉਸ ਨੂੰ ਹਰ ਕਮੀਜ਼ ਪ੍ਰਭਾਵੀ ਤੌਰ 'ਤੇ ਕਿੰਨੇ ਦੀ ਪੈਂਦੀ ਹੈ?",
+      "₹{unitMarkedPrice} ਪ੍ਰਤੀ ਕਮੀਜ਼ ਅੰਕਿਤ ਮੁੱਲ ਵਾਲੀਆਂ ਕਮੀਜ਼ਾਂ “{paidUnits} ਖਰੀਦੋ, {freeUnits} ਮੁਫ਼ਤ ਲਵੋ” ਦੀ ਪੇਸ਼ਕਸ਼ 'ਤੇ ਵਿਕਦੀਆਂ ਹਨ। ਇੱਕ ਕਮੀਜ਼ ਦਾ ਪ੍ਰਭਾਵੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-053": {
     "en": [
-      "A customer pays ₹{billedPrice} and receives ₹{cashbackAmount} cashback. Find the effective cost.",
-      "The billed amount is ₹{billedPrice}, followed by cashback of ₹{cashbackAmount}. How much does the purchase effectively cost?"
+      "The bill for an induction cooktop is ₹{billedPrice}. The shop credits ₹{cashbackAmount} back to the buyer's wallet. How much does the buyer effectively spend?",
+      "A buyer is billed ₹{billedPrice} for a ceiling fan and gets ₹{cashbackAmount} cashback afterwards. Find the net amount he has paid."
     ],
     "hi": [
-      "ग्राहक ₹{billedPrice} का भुगतान करता है और ₹{cashbackAmount} कैशबैक प्राप्त करता है। प्रभावी लागत ज्ञात कीजिए।",
-      "बिल राशि ₹{billedPrice} है और बाद में ₹{cashbackAmount} कैशबैक मिलता है। खरीद की प्रभावी लागत कितनी है?"
+      "एक इंडक्शन कुकटॉप का बिल ₹{billedPrice} है। दुकान खरीदार के वॉलेट में ₹{cashbackAmount} वापस जमा करती है। खरीदार वास्तव में कितना खर्च करता है?",
+      "एक खरीदार को एक सीलिंग फैन के लिए ₹{billedPrice} का बिल मिलता है और बाद में ₹{cashbackAmount} का कैशबैक मिलता है। उसने कुल कितनी राशि चुकाई?"
     ],
     "pa": [
-      "ਗਾਹਕ ₹{billedPrice} ਦਾ ਭੁਗਤਾਨ ਕਰਦਾ ਹੈ ਅਤੇ ₹{cashbackAmount} ਕੈਸ਼ਬੈਕ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ। ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਪਤਾ ਕਰੋ।",
-      "ਬਿੱਲ ਦੀ ਰਕਮ ₹{billedPrice} ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ₹{cashbackAmount} ਕੈਸ਼ਬੈਕ ਮਿਲਦਾ ਹੈ। ਖਰੀਦ ਦੀ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਕਿੰਨੀ ਹੈ?"
+      "ਇੱਕ ਇੰਡਕਸ਼ਨ ਕੁੱਕਟੌਪ ਦਾ ਬਿੱਲ ₹{billedPrice} ਹੈ। ਦੁਕਾਨ ਖਰੀਦਦਾਰ ਦੇ ਵਾਲਿਟ ਵਿੱਚ ₹{cashbackAmount} ਵਾਪਸ ਜਮ੍ਹਾਂ ਕਰਦੀ ਹੈ। ਖਰੀਦਦਾਰ ਅਸਲ ਵਿੱਚ ਕਿੰਨਾ ਖਰਚ ਕਰਦਾ ਹੈ?",
+      "ਇੱਕ ਖਰੀਦਦਾਰ ਨੂੰ ਇੱਕ ਸੀਲਿੰਗ ਫੈਨ ਲਈ ₹{billedPrice} ਦਾ ਬਿੱਲ ਮਿਲਦਾ ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ₹{cashbackAmount} ਦਾ ਕੈਸ਼ਬੈਕ ਮਿਲਦਾ ਹੈ। ਉਸ ਨੇ ਕੁੱਲ ਕਿੰਨੀ ਰਕਮ ਅਦਾ ਕੀਤੀ?"
     ]
   },
   "PNL-QL-054": {
     "en": [
-      "A payment of ₹{billedPrice} earns {cashbackPercent}% cashback. Find the effective cost.",
-      "The customer pays ₹{billedPrice} and gets {cashbackPercent}% of that amount back. What is the net effective cost?"
+      "The bill for a tablet is ₹{billedPrice}, and the bank returns {cashbackPercent}% of it as cashback. How much does the purchase finally cost?",
+      "A card payment of ₹{billedPrice} for an LED television earns {cashbackPercent}% cashback. Find the net cost to the customer."
     ],
     "hi": [
-      "₹{billedPrice} के भुगतान पर {cashbackPercent}% कैशबैक मिलता है। प्रभावी लागत ज्ञात कीजिए।",
-      "ग्राहक ₹{billedPrice} देता है और उस राशि का {cashbackPercent}% वापस मिलता है। शुद्ध प्रभावी लागत क्या है?"
+      "एक टैबलेट का बिल ₹{billedPrice} है और बैंक उसका {cashbackPercent}% कैशबैक के रूप में लौटाता है। खरीद की अंतिम लागत कितनी है?",
+      "एक एलईडी टीवी के लिए ₹{billedPrice} के कार्ड भुगतान पर {cashbackPercent}% कैशबैक मिलता है। ग्राहक की शुद्ध लागत ज्ञात कीजिए।"
     ],
     "pa": [
-      "₹{billedPrice} ਦੇ ਭੁਗਤਾਨ 'ਤੇ {cashbackPercent}% ਕੈਸ਼ਬੈਕ ਮਿਲਦਾ ਹੈ। ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਪਤਾ ਕਰੋ।",
-      "ਗਾਹਕ ₹{billedPrice} ਦਿੰਦਾ ਹੈ ਅਤੇ ਉਸ ਰਕਮ ਦਾ {cashbackPercent}% ਵਾਪਸ ਮਿਲਦਾ ਹੈ। ਸ਼ੁੱਧ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਕੀ ਹੈ?"
+      "ਇੱਕ ਟੈਬਲੇਟ ਦਾ ਬਿੱਲ ₹{billedPrice} ਹੈ ਅਤੇ ਬੈਂਕ ਉਸ ਦਾ {cashbackPercent}% ਕੈਸ਼ਬੈਕ ਵਜੋਂ ਮੋੜਦਾ ਹੈ। ਖਰੀਦ ਦੀ ਅੰਤਿਮ ਲਾਗਤ ਕਿੰਨੀ ਹੈ?",
+      "ਇੱਕ ਐੱਲਈਡੀ ਟੀਵੀ ਲਈ ₹{billedPrice} ਦੇ ਕਾਰਡ ਭੁਗਤਾਨ 'ਤੇ {cashbackPercent}% ਕੈਸ਼ਬੈਕ ਮਿਲਦਾ ਹੈ। ਗਾਹਕ ਦੀ ਸ਼ੁੱਧ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-055": {
     "en": [
-      "An item marked at ₹{markedPrice} gets {discountPercent}% discount plus a coupon worth ₹{couponAmount}. Find the effective price.",
-      "The marked price is ₹{markedPrice}. After a {discountPercent}% discount and an additional ₹{couponAmount} coupon, what is the final effective cost?"
+      "A shop gives {discountPercent}% off on a dining table marked at ₹{markedPrice}. A flat coupon of ₹{couponAmount} is then deducted from the bill. How much does the customer finally pay?",
+      "On a computer table with a price tag of ₹{markedPrice}, a customer gets a {discountPercent}% discount and an extra ₹{couponAmount} coupon. Find the effective price he pays."
     ],
     "hi": [
-      "किसी वस्तु का अंकित मूल्य ₹{markedPrice} है। उस पर {discountPercent}% छूट और ₹{couponAmount} का अतिरिक्त कूपन मिलता है। प्रभावी मूल्य ज्ञात कीजिए।",
-      "अंकित मूल्य ₹{markedPrice} है। {discountPercent}% छूट और अतिरिक्त ₹{couponAmount} कूपन के बाद अंतिम प्रभावी लागत क्या है?"
+      "एक दुकान ₹{markedPrice} अंकित मूल्य वाले एक डाइनिंग टेबल पर {discountPercent}% छूट देती है। फिर बिल में से ₹{couponAmount} का सीधा कूपन घटाया जाता है। ग्राहक अंत में कितना देता है?",
+      "₹{markedPrice} के टैग वाले एक कंप्यूटर टेबल पर ग्राहक को {discountPercent}% छूट और ₹{couponAmount} का अतिरिक्त कूपन मिलता है। उसे प्रभावी रूप से कितना देना पड़ता है?"
     ],
     "pa": [
-      "ਕਿਸੇ ਵਸਤ ਦਾ ਅੰਕਿਤ ਮੁੱਲ ₹{markedPrice} ਹੈ। ਇਸ 'ਤੇ {discountPercent}% ਛੂਟ ਅਤੇ ₹{couponAmount} ਦਾ ਵਾਧੂ ਕੂਪਨ ਮਿਲਦਾ ਹੈ। ਪ੍ਰਭਾਵੀ ਕੀਮਤ ਪਤਾ ਕਰੋ।",
-      "ਅੰਕਿਤ ਮੁੱਲ ₹{markedPrice} ਹੈ। {discountPercent}% ਛੂਟ ਅਤੇ ਵਾਧੂ ₹{couponAmount} ਕੂਪਨ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਕੀ ਹੈ?"
+      "ਇੱਕ ਦੁਕਾਨ ₹{markedPrice} ਅੰਕਿਤ ਮੁੱਲ ਵਾਲੇ ਇੱਕ ਡਾਈਨਿੰਗ ਟੇਬਲ ਉੱਤੇ {discountPercent}% ਛੂਟ ਦਿੰਦੀ ਹੈ। ਫਿਰ ਬਿੱਲ ਵਿੱਚੋਂ ₹{couponAmount} ਦਾ ਸਿੱਧਾ ਕੂਪਨ ਘਟਾਇਆ ਜਾਂਦਾ ਹੈ। ਗਾਹਕ ਅੰਤ ਵਿੱਚ ਕਿੰਨਾ ਦਿੰਦਾ ਹੈ?",
+      "₹{markedPrice} ਦੇ ਟੈਗ ਵਾਲੇ ਇੱਕ ਕੰਪਿਊਟਰ ਟੇਬਲ ਉੱਤੇ ਗਾਹਕ ਨੂੰ {discountPercent}% ਛੂਟ ਅਤੇ ₹{couponAmount} ਦਾ ਵਾਧੂ ਕੂਪਨ ਮਿਲਦਾ ਹੈ। ਉਸ ਨੂੰ ਪ੍ਰਭਾਵੀ ਤੌਰ 'ਤੇ ਕਿੰਨਾ ਦੇਣਾ ਪੈਂਦਾ ਹੈ?"
     ]
   },
   "PNL-QL-056": {
     "en": [
-      "For an item marked ₹{markedPrice}, one offer gives {discountPercent}% discount and another gives ₹{cashbackAmount} cashback. Which gives the lower effective cost, and by how much?",
-      "Compare {discountPercent}% off with ₹{cashbackAmount} cashback on a marked price of ₹{markedPrice}. Find the cheaper offer and the difference in effective cost."
+      "For a trolley bag priced at ₹{markedPrice}, one seller gives {discountPercent}% off and another gives ₹{cashbackAmount} cashback. Which is cheaper for the buyer, and by how many rupees?",
+      "Compare {discountPercent}% off with ₹{cashbackAmount} cashback on a travel bag whose marked price is ₹{markedPrice}. Find the cheaper offer and the difference in effective cost."
     ],
     "hi": [
-      "₹{markedPrice} अंकित मूल्य वाली वस्तु पर एक ऑफर {discountPercent}% छूट देता है और दूसरा ₹{cashbackAmount} कैशबैक। कौन-सा प्रभावी मूल्य कम करता है और कितने से?",
-      "₹{markedPrice} के अंकित मूल्य पर {discountPercent}% छूट की तुलना ₹{cashbackAmount} कैशबैक से कीजिए। सस्ता ऑफर और प्रभावी लागत का अंतर ज्ञात कीजिए।"
+      "₹{markedPrice} मूल्य वाले एक ट्रॉली बैग के लिए एक विक्रेता {discountPercent}% छूट देता है और दूसरा ₹{cashbackAmount} कैशबैक देता है। खरीदार के लिए कौन-सा सस्ता है और कितने रुपये से?",
+      "₹{markedPrice} अंकित मूल्य वाले एक ट्रैवल बैग पर {discountPercent}% छूट की तुलना ₹{cashbackAmount} कैशबैक से कीजिए। सस्ता प्रस्ताव और प्रभावी लागत का अंतर ज्ञात कीजिए।"
     ],
     "pa": [
-      "₹{markedPrice} ਅੰਕਿਤ ਮੁੱਲ ਵਾਲੀ ਵਸਤ 'ਤੇ ਇੱਕ ਆਫਰ {discountPercent}% ਛੂਟ ਦਿੰਦਾ ਹੈ ਅਤੇ ਦੂਜਾ ₹{cashbackAmount} ਕੈਸ਼ਬੈਕ। ਕਿਹੜਾ ਪ੍ਰਭਾਵੀ ਕੀਮਤ ਘੱਟ ਕਰਦਾ ਹੈ ਅਤੇ ਕਿੰਨੇ ਨਾਲ?",
-      "₹{markedPrice} ਦੇ ਅੰਕਿਤ ਮੁੱਲ 'ਤੇ {discountPercent}% ਛੂਟ ਦੀ ਤੁਲਨਾ ₹{cashbackAmount} ਕੈਸ਼ਬੈਕ ਨਾਲ ਕਰੋ। ਸਸਤਾ ਆਫਰ ਅਤੇ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।"
+      "₹{markedPrice} ਮੁੱਲ ਵਾਲੇ ਇੱਕ ਟਰਾਲੀ ਬੈਗ ਲਈ ਇੱਕ ਵਿਕਰੇਤਾ {discountPercent}% ਛੂਟ ਦਿੰਦਾ ਹੈ ਅਤੇ ਦੂਜਾ ₹{cashbackAmount} ਕੈਸ਼ਬੈਕ ਦਿੰਦਾ ਹੈ। ਖਰੀਦਦਾਰ ਲਈ ਕਿਹੜਾ ਸਸਤਾ ਹੈ ਅਤੇ ਕਿੰਨੇ ਰੁਪਏ ਨਾਲ?",
+      "₹{markedPrice} ਅੰਕਿਤ ਮੁੱਲ ਵਾਲੇ ਇੱਕ ਟ੍ਰੈਵਲ ਬੈਗ ਉੱਤੇ {discountPercent}% ਛੂਟ ਦੀ ਤੁਲਨਾ ₹{cashbackAmount} ਕੈਸ਼ਬੈਕ ਨਾਲ ਕਰੋ। ਸਸਤੀ ਪੇਸ਼ਕਸ਼ ਅਤੇ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-057": {
     "en": [
-      "An item marked at ₹{markedPrice} gets successive discounts of {firstDiscountPercent}%, {secondDiscountPercent}% and {thirdDiscountPercent}%. Find the final selling price.",
-      "Three discounts—{firstDiscountPercent}%, {secondDiscountPercent}% and {thirdDiscountPercent}%—are applied successively to ₹{markedPrice}. What is the final price?"
+      "During a festival sale, a shop gives {firstDiscountPercent}%, then {secondDiscountPercent}%, then {thirdDiscountPercent}% off one after another on a woollen coat marked at ₹{markedPrice}. Find the price the customer pays.",
+      "Successive discounts of {firstDiscountPercent}%, {secondDiscountPercent}% and {thirdDiscountPercent}% are allowed on a sweater whose tag price is ₹{markedPrice}. What is the selling price after all three discounts?"
     ],
     "hi": [
-      "₹{markedPrice} अंकित मूल्य वाली वस्तु पर क्रमशः {firstDiscountPercent}%, {secondDiscountPercent}% और {thirdDiscountPercent}% छूट मिलती है। अंतिम विक्रय मूल्य ज्ञात कीजिए।",
-      "₹{markedPrice} पर {firstDiscountPercent}%, {secondDiscountPercent}% और {thirdDiscountPercent}% की तीन छूट क्रमशः लगती हैं। अंतिम मूल्य क्या होगा?"
+      "त्योहार की सेल में एक दुकान ₹{markedPrice} अंकित मूल्य वाले एक ऊनी कोट पर एक के बाद एक {firstDiscountPercent}%, {secondDiscountPercent}% और {thirdDiscountPercent}% की छूट देती है। ग्राहक द्वारा दिया गया मूल्य ज्ञात कीजिए।",
+      "₹{markedPrice} टैग मूल्य वाले एक स्वेटर पर {firstDiscountPercent}%, {secondDiscountPercent}% और {thirdDiscountPercent}% की क्रमिक छूटें दी जाती हैं। तीनों छूटों के बाद विक्रय मूल्य कितना है?"
     ],
     "pa": [
-      "₹{markedPrice} ਅੰਕਿਤ ਮੁੱਲ ਵਾਲੀ ਵਸਤ 'ਤੇ ਲਗਾਤਾਰ {firstDiscountPercent}%, {secondDiscountPercent}% ਅਤੇ {thirdDiscountPercent}% ਛੂਟ ਮਿਲਦੀ ਹੈ। ਅੰਤਿਮ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
-      "₹{markedPrice} 'ਤੇ {firstDiscountPercent}%, {secondDiscountPercent}% ਅਤੇ {thirdDiscountPercent}% ਦੀਆਂ ਤਿੰਨ ਛੂਟਾਂ ਲਗਾਤਾਰ ਲੱਗਦੀਆਂ ਹਨ। ਅੰਤਿਮ ਕੀਮਤ ਕੀ ਹੋਵੇਗੀ?"
+      "ਤਿਉਹਾਰ ਦੀ ਸੇਲ ਵਿੱਚ ਇੱਕ ਦੁਕਾਨ ₹{markedPrice} ਅੰਕਿਤ ਮੁੱਲ ਵਾਲੇ ਇੱਕ ਊਨੀ ਕੋਟ ਉੱਤੇ ਇੱਕ ਤੋਂ ਬਾਅਦ ਇੱਕ {firstDiscountPercent}%, {secondDiscountPercent}% ਅਤੇ {thirdDiscountPercent}% ਛੂਟ ਦਿੰਦੀ ਹੈ। ਗਾਹਕ ਵੱਲੋਂ ਦਿੱਤਾ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
+      "₹{markedPrice} ਟੈਗ ਮੁੱਲ ਵਾਲੇ ਇੱਕ ਸਵੈਟਰ ਉੱਤੇ {firstDiscountPercent}%, {secondDiscountPercent}% ਅਤੇ {thirdDiscountPercent}% ਦੀਆਂ ਲਗਾਤਾਰ ਛੂਟਾਂ ਦਿੱਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਤਿੰਨੋਂ ਛੂਟਾਂ ਤੋਂ ਬਾਅਦ ਵਿਕਰੀ ਮੁੱਲ ਕਿੰਨਾ ਹੈ?"
     ]
   },
   "PNL-QL-058": {
     "en": [
-      "A coupon of ₹{couponAmount} applies only when the bill is at least ₹{minimumSpend}. For a bill of ₹{billedPrice}, determine whether the coupon applies and find the effective price.",
-      "The minimum spend for a ₹{couponAmount} coupon is ₹{minimumSpend}. If the bill is ₹{billedPrice}, is the coupon valid, and what amount is finally paid?"
+      "A ₹{couponAmount} coupon is valid only if the bill is ₹{minimumSpend} or more. A customer's bill is ₹{billedPrice}. Is the coupon valid, and what does he effectively pay?",
+      "A customer's bill is ₹{billedPrice}. The shop's ₹{couponAmount} coupon needs a minimum spend of ₹{minimumSpend}. Decide whether the coupon works and find the amount payable."
     ],
     "hi": [
-      "₹{couponAmount} का कूपन तभी लागू होता है जब बिल कम से कम ₹{minimumSpend} हो। ₹{billedPrice} के बिल पर बताइए कि कूपन लागू होगा या नहीं और प्रभावी मूल्य ज्ञात कीजिए।",
-      "₹{couponAmount} कूपन के लिए न्यूनतम खर्च ₹{minimumSpend} है। यदि बिल ₹{billedPrice} है, तो क्या कूपन मान्य है और अंतिम भुगतान कितना होगा?"
+      "₹{couponAmount} का कूपन तभी मान्य है जब बिल ₹{minimumSpend} या उससे अधिक हो। एक ग्राहक का बिल ₹{billedPrice} है। क्या कूपन मान्य है, और वह प्रभावी रूप से कितना देता है?",
+      "एक ग्राहक का बिल ₹{billedPrice} है। दुकान के ₹{couponAmount} के कूपन के लिए कम से कम ₹{minimumSpend} की खरीद ज़रूरी है। तय कीजिए कि कूपन चलेगा या नहीं और देय राशि ज्ञात कीजिए।"
     ],
     "pa": [
-      "₹{couponAmount} ਦਾ ਕੂਪਨ ਤਦ ਹੀ ਲਾਗੂ ਹੁੰਦਾ ਹੈ ਜਦੋਂ ਬਿੱਲ ਘੱਟੋ-ਘੱਟ ₹{minimumSpend} ਹੋਵੇ। ₹{billedPrice} ਦੇ ਬਿੱਲ 'ਤੇ ਦੱਸੋ ਕਿ ਕੂਪਨ ਲਾਗੂ ਹੋਵੇਗਾ ਜਾਂ ਨਹੀਂ ਅਤੇ ਪ੍ਰਭਾਵੀ ਕੀਮਤ ਪਤਾ ਕਰੋ।",
-      "₹{couponAmount} ਕੂਪਨ ਲਈ ਘੱਟੋ-ਘੱਟ ਖਰਚ ₹{minimumSpend} ਹੈ। ਜੇ ਬਿੱਲ ₹{billedPrice} ਹੈ, ਤਾਂ ਕੀ ਕੂਪਨ ਮੰਨਿਆ ਜਾਵੇਗਾ ਅਤੇ ਅੰਤਿਮ ਭੁਗਤਾਨ ਕਿੰਨਾ ਹੋਵੇਗਾ?"
+      "₹{couponAmount} ਦਾ ਕੂਪਨ ਤਾਂ ਹੀ ਮਨਜ਼ੂਰ ਹੈ ਜੇ ਬਿੱਲ ₹{minimumSpend} ਜਾਂ ਵੱਧ ਹੋਵੇ। ਇੱਕ ਗਾਹਕ ਦਾ ਬਿੱਲ ₹{billedPrice} ਹੈ। ਕੀ ਕੂਪਨ ਮਨਜ਼ੂਰ ਹੈ, ਅਤੇ ਉਹ ਪ੍ਰਭਾਵੀ ਤੌਰ 'ਤੇ ਕਿੰਨਾ ਦਿੰਦਾ ਹੈ?",
+      "ਇੱਕ ਗਾਹਕ ਦਾ ਬਿੱਲ ₹{billedPrice} ਹੈ। ਦੁਕਾਨ ਦੇ ₹{couponAmount} ਦੇ ਕੂਪਨ ਲਈ ਘੱਟੋ-ਘੱਟ ₹{minimumSpend} ਦੀ ਖਰੀਦ ਜ਼ਰੂਰੀ ਹੈ। ਤੈਅ ਕਰੋ ਕਿ ਕੂਪਨ ਚੱਲੇਗਾ ਜਾਂ ਨਹੀਂ ਅਤੇ ਦੇਣਯੋਗ ਰਕਮ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-059": {
     "en": [
-      "An item marked at ₹{markedPrice} gets {discountPercent}% discount, followed by a {couponPercent}% coupon on the reduced price. Find the effective price.",
-      "A marked price of ₹{markedPrice} is reduced by {discountPercent}%, then a {couponPercent}% coupon is applied to the discounted amount. What is the final price?"
+      "A customer first gets {discountPercent}% off on a laptop bag marked at ₹{markedPrice}, and then {couponPercent}% off the reduced price using a coupon. How much does he finally pay?",
+      "The tag on a fitness band reads ₹{markedPrice}. After {discountPercent}% off, a further {couponPercent}% coupon is used on the new price. Find the effective price."
     ],
     "hi": [
-      "₹{markedPrice} अंकित मूल्य वाली वस्तु पर {discountPercent}% छूट मिलती है और फिर घटे हुए मूल्य पर {couponPercent}% कूपन लगता है। प्रभावी मूल्य ज्ञात कीजिए।",
-      "₹{markedPrice} के अंकित मूल्य पर पहले {discountPercent}% छूट दी जाती है, फिर रियायती राशि पर {couponPercent}% कूपन लगाया जाता है। अंतिम मूल्य क्या है?"
+      "एक ग्राहक को ₹{markedPrice} अंकित मूल्य वाले एक लैपटॉप बैग पर पहले {discountPercent}% की छूट मिलती है, फिर कूपन से घटे हुए मूल्य पर {couponPercent}% और छूट मिलती है। वह अंत में कितना देता है?",
+      "एक फ़िटनेस बैंड के टैग पर ₹{markedPrice} लिखा है। {discountPercent}% छूट के बाद नए मूल्य पर {couponPercent}% का और कूपन लगाया जाता है। प्रभावी मूल्य ज्ञात कीजिए।"
     ],
     "pa": [
-      "₹{markedPrice} ਅੰਕਿਤ ਮੁੱਲ ਵਾਲੀ ਵਸਤ 'ਤੇ {discountPercent}% ਛੂਟ ਮਿਲਦੀ ਹੈ ਅਤੇ ਫਿਰ ਘੱਟੀ ਕੀਮਤ 'ਤੇ {couponPercent}% ਕੂਪਨ ਲੱਗਦਾ ਹੈ। ਪ੍ਰਭਾਵੀ ਕੀਮਤ ਪਤਾ ਕਰੋ।",
-      "₹{markedPrice} ਦੇ ਅੰਕਿਤ ਮੁੱਲ 'ਤੇ ਪਹਿਲਾਂ {discountPercent}% ਛੂਟ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ, ਫਿਰ ਘੱਟੀ ਰਕਮ 'ਤੇ {couponPercent}% ਕੂਪਨ ਲਾਇਆ ਜਾਂਦਾ ਹੈ। ਅੰਤਿਮ ਕੀਮਤ ਕੀ ਹੈ?"
+      "ਇੱਕ ਗਾਹਕ ਨੂੰ ₹{markedPrice} ਅੰਕਿਤ ਮੁੱਲ ਵਾਲੇ ਇੱਕ ਲੈਪਟਾਪ ਬੈਗ ਉੱਤੇ ਪਹਿਲਾਂ {discountPercent}% ਛੂਟ ਮਿਲਦੀ ਹੈ, ਫਿਰ ਕੂਪਨ ਨਾਲ ਘਟੇ ਮੁੱਲ 'ਤੇ {couponPercent}% ਹੋਰ ਛੂਟ ਮਿਲਦੀ ਹੈ। ਉਹ ਅੰਤ ਵਿੱਚ ਕਿੰਨਾ ਦਿੰਦਾ ਹੈ?",
+      "ਇੱਕ ਫ਼ਿਟਨੈੱਸ ਬੈਂਡ ਦੇ ਟੈਗ ਉੱਤੇ ₹{markedPrice} ਲਿਖਿਆ ਹੈ। {discountPercent}% ਛੂਟ ਤੋਂ ਬਾਅਦ ਨਵੇਂ ਮੁੱਲ 'ਤੇ {couponPercent}% ਦਾ ਹੋਰ ਕੂਪਨ ਲਾਇਆ ਜਾਂਦਾ ਹੈ। ਪ੍ਰਭਾਵੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-060": {
     "en": [
-      "A bill of ₹{billedPrice} earns {cashbackPercent}% cashback, capped at ₹{cashbackCap}. Find the actual cashback and effective cost.",
-      "On a payment of ₹{billedPrice}, cashback is {cashbackPercent}% but cannot exceed ₹{cashbackCap}. How much cashback is received, and what is the net cost?"
+      "A bank gives {cashbackPercent}% cashback on a bill of ₹{billedPrice} for a tablet, but never more than ₹{cashbackCap}. Find the cashback and the net cost.",
+      "Paying ₹{billedPrice} for an LED television gives {cashbackPercent}% cashback, with the cashback capped at ₹{cashbackCap}. What is the cashback, and what does the buyer effectively pay?"
     ],
     "hi": [
-      "₹{billedPrice} के बिल पर {cashbackPercent}% कैशबैक मिलता है, जिसकी अधिकतम सीमा ₹{cashbackCap} है। वास्तविक कैशबैक और प्रभावी लागत ज्ञात कीजिए।",
-      "₹{billedPrice} के भुगतान पर {cashbackPercent}% कैशबैक है, लेकिन यह ₹{cashbackCap} से अधिक नहीं हो सकता। कैशबैक और शुद्ध लागत ज्ञात कीजिए।"
+      "एक बैंक एक टैबलेट के ₹{billedPrice} के बिल पर {cashbackPercent}% कैशबैक देता है, पर ₹{cashbackCap} से अधिक नहीं। कैशबैक और शुद्ध लागत ज्ञात कीजिए।",
+      "एक एलईडी टीवी के लिए ₹{billedPrice} चुकाने पर {cashbackPercent}% कैशबैक मिलता है, जिसकी सीमा ₹{cashbackCap} है। कैशबैक कितना है और खरीदार प्रभावी रूप से कितना देता है?"
     ],
     "pa": [
-      "₹{billedPrice} ਦੇ ਬਿੱਲ 'ਤੇ {cashbackPercent}% ਕੈਸ਼ਬੈਕ ਮਿਲਦਾ ਹੈ, ਜਿਸਦੀ ਵੱਧ ਤੋਂ ਵੱਧ ਹੱਦ ₹{cashbackCap} ਹੈ। ਅਸਲ ਕੈਸ਼ਬੈਕ ਅਤੇ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਪਤਾ ਕਰੋ।",
-      "₹{billedPrice} ਦੇ ਭੁਗਤਾਨ 'ਤੇ {cashbackPercent}% ਕੈਸ਼ਬੈਕ ਹੈ, ਪਰ ਇਹ ₹{cashbackCap} ਤੋਂ ਵੱਧ ਨਹੀਂ ਹੋ ਸਕਦਾ। ਕੈਸ਼ਬੈਕ ਅਤੇ ਸ਼ੁੱਧ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਬੈਂਕ ਇੱਕ ਟੈਬਲੇਟ ਦੇ ₹{billedPrice} ਦੇ ਬਿੱਲ 'ਤੇ {cashbackPercent}% ਕੈਸ਼ਬੈਕ ਦਿੰਦਾ ਹੈ, ਪਰ ₹{cashbackCap} ਤੋਂ ਵੱਧ ਨਹੀਂ। ਕੈਸ਼ਬੈਕ ਅਤੇ ਸ਼ੁੱਧ ਲਾਗਤ ਪਤਾ ਕਰੋ।",
+      "ਇੱਕ ਐੱਲਈਡੀ ਟੀਵੀ ਲਈ ₹{billedPrice} ਅਦਾ ਕਰਨ 'ਤੇ {cashbackPercent}% ਕੈਸ਼ਬੈਕ ਮਿਲਦਾ ਹੈ, ਜਿਸ ਦੀ ਸੀਮਾ ₹{cashbackCap} ਹੈ। ਕੈਸ਼ਬੈਕ ਕਿੰਨਾ ਹੈ ਅਤੇ ਖਰੀਦਦਾਰ ਪ੍ਰਭਾਵੀ ਤੌਰ 'ਤੇ ਕਿੰਨਾ ਦਿੰਦਾ ਹੈ?"
     ]
   },
   "PNL-QL-061": {
     "en": [
-      "An item marked ₹{markedPrice} gets {discountPercent}% discount, then {cashbackPercent}% cashback calculated on the original marked price, capped at ₹{cashbackCap}. Find the billed price, cashback and effective cost.",
-      "A smartphone marked at ₹{markedPrice} is discounted by {discountPercent}%. Cashback is {cashbackPercent}% of the original marked price, subject to a ₹{cashbackCap} cap. Determine the bill, cashback and net cost."
+      "A shop allows {discountPercent}% off on a tablet marked at ₹{markedPrice}. A wallet app returns {cashbackPercent}% of the marked price as cashback, capped at ₹{cashbackCap}. What is the bill amount, the cashback and the net cost?",
+      "For an LED television with a tag price of ₹{markedPrice}, the bill is made after {discountPercent}% off. Cashback of {cashbackPercent}% is given on the tag price, with a ceiling of ₹{cashbackCap}. Find the billed price, cashback and effective cost."
     ],
     "hi": [
-      "₹{markedPrice} अंकित मूल्य वाली वस्तु पर {discountPercent}% छूट मिलती है। इसके बाद मूल अंकित मूल्य पर {cashbackPercent}% कैशबैक मिलता है, जिसकी सीमा ₹{cashbackCap} है। बिल, कैशबैक और प्रभावी लागत ज्ञात कीजिए।",
-      "₹{markedPrice} अंकित मूल्य वाले स्मार्टफोन पर {discountPercent}% छूट है। कैशबैक मूल अंकित मूल्य का {cashbackPercent}% है और अधिकतम ₹{cashbackCap} है। बिल राशि, कैशबैक और शुद्ध लागत ज्ञात कीजिए।"
+      "एक दुकान ₹{markedPrice} अंकित मूल्य वाले एक टैबलेट पर {discountPercent}% छूट देती है। एक वॉलेट ऐप अंकित मूल्य का {cashbackPercent}% कैशबैक लौटाता है, जो ₹{cashbackCap} तक सीमित है। बिल राशि, कैशबैक और शुद्ध लागत क्या है?",
+      "₹{markedPrice} टैग मूल्य वाले एक एलईडी टीवी का बिल {discountPercent}% छूट के बाद बनता है। टैग मूल्य पर {cashbackPercent}% कैशबैक मिलता है, जिसकी ऊपरी सीमा ₹{cashbackCap} है। बिल की राशि, कैशबैक और प्रभावी लागत ज्ञात कीजिए।"
     ],
     "pa": [
-      "₹{markedPrice} ਅੰਕਿਤ ਮੁੱਲ ਵਾਲੀ ਵਸਤ 'ਤੇ {discountPercent}% ਛੂਟ ਮਿਲਦੀ ਹੈ। ਇਸ ਤੋਂ ਬਾਅਦ ਮੂਲ ਅੰਕਿਤ ਮੁੱਲ 'ਤੇ {cashbackPercent}% ਕੈਸ਼ਬੈਕ ਮਿਲਦਾ ਹੈ, ਜਿਸਦੀ ਹੱਦ ₹{cashbackCap} ਹੈ। ਬਿੱਲ, ਕੈਸ਼ਬੈਕ ਅਤੇ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਪਤਾ ਕਰੋ।",
-      "₹{markedPrice} ਅੰਕਿਤ ਮੁੱਲ ਵਾਲੇ ਸਮਾਰਟਫੋਨ 'ਤੇ {discountPercent}% ਛੂਟ ਹੈ। ਕੈਸ਼ਬੈਕ ਮੂਲ ਅੰਕਿਤ ਮੁੱਲ ਦਾ {cashbackPercent}% ਹੈ ਅਤੇ ਵੱਧ ਤੋਂ ਵੱਧ ₹{cashbackCap} ਹੈ। ਬਿੱਲ ਦੀ ਰਕਮ, ਕੈਸ਼ਬੈਕ ਅਤੇ ਸ਼ੁੱਧ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਦੁਕਾਨ ₹{markedPrice} ਅੰਕਿਤ ਮੁੱਲ ਵਾਲੇ ਇੱਕ ਟੈਬਲੇਟ ਉੱਤੇ {discountPercent}% ਛੂਟ ਦਿੰਦੀ ਹੈ। ਇੱਕ ਵਾਲਿਟ ਐਪ ਅੰਕਿਤ ਮੁੱਲ ਦਾ {cashbackPercent}% ਕੈਸ਼ਬੈਕ ਮੋੜਦੀ ਹੈ, ਜੋ ₹{cashbackCap} ਤੱਕ ਸੀਮਤ ਹੈ। ਬਿੱਲ ਦੀ ਰਕਮ, ਕੈਸ਼ਬੈਕ ਅਤੇ ਸ਼ੁੱਧ ਲਾਗਤ ਕੀ ਹੈ?",
+      "₹{markedPrice} ਟੈਗ ਮੁੱਲ ਵਾਲੇ ਇੱਕ ਐੱਲਈਡੀ ਟੀਵੀ ਦਾ ਬਿੱਲ {discountPercent}% ਛੂਟ ਤੋਂ ਬਾਅਦ ਬਣਦਾ ਹੈ। ਟੈਗ ਮੁੱਲ 'ਤੇ {cashbackPercent}% ਕੈਸ਼ਬੈਕ ਮਿਲਦਾ ਹੈ, ਜਿਸ ਦੀ ਉਪਰਲੀ ਸੀਮਾ ₹{cashbackCap} ਹੈ। ਬਿੱਲ ਦੀ ਰਕਮ, ਕੈਸ਼ਬੈਕ ਅਤੇ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-062": {
     "en": [
-      "The discount is {fractionNumerator}/{fractionDenominator} of the marked price. Find the discount percentage.",
-      "A price reduction equals {fractionNumerator}/{fractionDenominator} of MP. Express the discount as a percentage."
+      "The discount on an article is {fractionNumerator}/{fractionDenominator} of its marked price. Express the discount as a percentage.",
+      "A customer saves {fractionNumerator}/{fractionDenominator} of the marked price on a purchase. What percentage discount is this?"
     ],
     "hi": [
-      "छूट अंकित मूल्य का {fractionNumerator}/{fractionDenominator} है। छूट प्रतिशत ज्ञात कीजिए।",
-      "मूल्य में कमी अंकित मूल्य के {fractionNumerator}/{fractionDenominator} के बराबर है। इसे प्रतिशत छूट में व्यक्त कीजिए।"
+      "एक वस्तु पर दी गई छूट उसके अंकित मूल्य की {fractionNumerator}/{fractionDenominator} है। छूट को प्रतिशत में व्यक्त कीजिए।",
+      "एक ग्राहक किसी खरीद पर अंकित मूल्य का {fractionNumerator}/{fractionDenominator} भाग बचाता है। यह कितने प्रतिशत छूट है?"
     ],
     "pa": [
-      "ਛੂਟ ਅੰਕਿਤ ਮੁੱਲ ਦਾ {fractionNumerator}/{fractionDenominator} ਹੈ। ਛੂਟ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
-      "ਕੀਮਤ ਵਿੱਚ ਕਮੀ ਅੰਕਿਤ ਮੁੱਲ ਦੇ {fractionNumerator}/{fractionDenominator} ਦੇ ਬਰਾਬਰ ਹੈ। ਇਸਨੂੰ ਪ੍ਰਤੀਸ਼ਤ ਛੂਟ ਵਜੋਂ ਦਰਸਾਓ।"
+      "ਇੱਕ ਵਸਤੂ ਉੱਤੇ ਦਿੱਤੀ ਛੂਟ ਉਸ ਦੇ ਅੰਕਿਤ ਮੁੱਲ ਦੀ {fractionNumerator}/{fractionDenominator} ਹੈ। ਛੂਟ ਨੂੰ ਪ੍ਰਤੀਸ਼ਤ ਵਿੱਚ ਲਿਖੋ।",
+      "ਇੱਕ ਗਾਹਕ ਕਿਸੇ ਖਰੀਦ ਉੱਤੇ ਅੰਕਿਤ ਮੁੱਲ ਦਾ {fractionNumerator}/{fractionDenominator} ਹਿੱਸਾ ਬਚਾਉਂਦਾ ਹੈ। ਇਹ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਛੂਟ ਹੈ?"
     ]
   },
   "PNL-QL-063": {
     "en": [
-      "The ratio of price paid to marked price is {paidPart}:{markedPart}. Find the discount percentage.",
-      "If paid price : marked price = {paidPart}:{markedPart}, what percentage discount was allowed?"
+      "A customer pays {paidPart} parts of money for every {markedPart} parts of the marked price. Find the discount percentage.",
+      "Paid price : marked price = {paidPart} : {markedPart} for an article. By what percentage was the marked price reduced?"
     ],
     "hi": [
-      "भुगतान किए गए मूल्य और अंकित मूल्य का अनुपात {paidPart}:{markedPart} है। छूट प्रतिशत ज्ञात कीजिए।",
-      "यदि भुगतान मूल्य : अंकित मूल्य = {paidPart}:{markedPart} है, तो कितने प्रतिशत छूट दी गई?"
+      "एक ग्राहक अंकित मूल्य के हर {markedPart} भाग के बदले {paidPart} भाग राशि चुकाता है। छूट प्रतिशत ज्ञात कीजिए।",
+      "एक वस्तु के लिए चुकाया गया मूल्य : अंकित मूल्य = {paidPart} : {markedPart} है। अंकित मूल्य में कितने प्रतिशत की कमी की गई?"
     ],
     "pa": [
-      "ਭੁਗਤਾਨ ਕੀਤੀ ਕੀਮਤ ਅਤੇ ਅੰਕਿਤ ਮੁੱਲ ਦਾ ਅਨੁਪਾਤ {paidPart}:{markedPart} ਹੈ। ਛੂਟ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
-      "ਜੇ ਭੁਗਤਾਨ ਕੀਮਤ : ਅੰਕਿਤ ਮੁੱਲ = {paidPart}:{markedPart} ਹੈ, ਤਾਂ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਛੂਟ ਦਿੱਤੀ ਗਈ?"
+      "ਇੱਕ ਗਾਹਕ ਅੰਕਿਤ ਮੁੱਲ ਦੇ ਹਰ {markedPart} ਹਿੱਸੇ ਬਦਲੇ {paidPart} ਹਿੱਸਾ ਰਕਮ ਅਦਾ ਕਰਦਾ ਹੈ। ਛੂਟ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+      "ਇੱਕ ਵਸਤੂ ਲਈ ਅਦਾ ਕੀਤਾ ਮੁੱਲ : ਅੰਕਿਤ ਮੁੱਲ = {paidPart} : {markedPart} ਹੈ। ਅੰਕਿਤ ਮੁੱਲ ਵਿੱਚ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਦੀ ਕਮੀ ਕੀਤੀ ਗਈ?"
     ]
   },
   "PNL-QL-064": {
     "en": [
-      "For a ₹{billedPrice} bill, Shop A offers {discountPercent}% discount while Shop B gives a ₹{couponAmount} coupon valid from ₹{minimumSpend}. Find the eligible better offer and effective-cost difference.",
-      "A purchase totals ₹{billedPrice}. Compare {discountPercent}% off with a ₹{couponAmount} coupon requiring minimum spend ₹{minimumSpend}. Which valid offer is cheaper, and by how much?"
+      "A customer's bill for an induction cooktop is ₹{billedPrice}. One shop offers {discountPercent}% off; another offers a ₹{couponAmount} coupon only on bills of at least ₹{minimumSpend}. Which offer gives the lower cost, and what is the difference?",
+      "Shop A allows {discountPercent}% off a ₹{billedPrice} bill. Shop B gives ₹{couponAmount} off, but only if the bill is ₹{minimumSpend} or above. Find the better eligible offer and the difference in effective cost."
     ],
     "hi": [
-      "₹{billedPrice} के बिल पर दुकान A {discountPercent}% छूट देती है, जबकि दुकान B ₹{couponAmount} का कूपन देती है जो ₹{minimumSpend} से लागू है। पात्र बेहतर ऑफर और प्रभावी लागत का अंतर ज्ञात कीजिए।",
-      "खरीद राशि ₹{billedPrice} है। {discountPercent}% छूट की तुलना ₹{couponAmount} कूपन से कीजिए, जिसके लिए न्यूनतम खर्च ₹{minimumSpend} है। कौन-सा मान्य ऑफर सस्ता है और कितने से?"
+      "एक ग्राहक का एक इंडक्शन कुकटॉप का बिल ₹{billedPrice} है। एक दुकान {discountPercent}% छूट देती है; दूसरी दुकान केवल कम से कम ₹{minimumSpend} के बिल पर ₹{couponAmount} का कूपन देती है। किस प्रस्ताव में लागत कम है और अंतर कितना है?",
+      "दुकान A ₹{billedPrice} के बिल पर {discountPercent}% छूट देती है। दुकान B ₹{couponAmount} की छूट देती है, पर केवल तब जब बिल ₹{minimumSpend} या उससे अधिक हो। बेहतर पात्र प्रस्ताव और प्रभावी लागत का अंतर ज्ञात कीजिए।"
     ],
     "pa": [
-      "₹{billedPrice} ਦੇ ਬਿੱਲ 'ਤੇ ਦੁਕਾਨ A {discountPercent}% ਛੂਟ ਦਿੰਦੀ ਹੈ, ਜਦਕਿ ਦੁਕਾਨ B ₹{couponAmount} ਦਾ ਕੂਪਨ ਦਿੰਦੀ ਹੈ ਜੋ ₹{minimumSpend} ਤੋਂ ਲਾਗੂ ਹੈ। ਯੋਗ ਵਧੀਆ ਆਫਰ ਅਤੇ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
-      "ਖਰੀਦ ਦੀ ਰਕਮ ₹{billedPrice} ਹੈ। {discountPercent}% ਛੂਟ ਦੀ ਤੁਲਨਾ ₹{couponAmount} ਕੂਪਨ ਨਾਲ ਕਰੋ, ਜਿਸ ਲਈ ਘੱਟੋ-ਘੱਟ ਖਰਚ ₹{minimumSpend} ਹੈ। ਕਿਹੜਾ ਮੰਨਿਆ ਆਫਰ ਸਸਤਾ ਹੈ ਅਤੇ ਕਿੰਨੇ ਨਾਲ?"
+      "ਇੱਕ ਗਾਹਕ ਦਾ ਇੱਕ ਇੰਡਕਸ਼ਨ ਕੁੱਕਟੌਪ ਦਾ ਬਿੱਲ ₹{billedPrice} ਹੈ। ਇੱਕ ਦੁਕਾਨ {discountPercent}% ਛੂਟ ਦਿੰਦੀ ਹੈ; ਦੂਜੀ ਦੁਕਾਨ ਸਿਰਫ਼ ਘੱਟੋ-ਘੱਟ ₹{minimumSpend} ਦੇ ਬਿੱਲ ਉੱਤੇ ₹{couponAmount} ਦਾ ਕੂਪਨ ਦਿੰਦੀ ਹੈ। ਕਿਹੜੀ ਪੇਸ਼ਕਸ਼ ਵਿੱਚ ਲਾਗਤ ਘੱਟ ਹੈ ਅਤੇ ਅੰਤਰ ਕਿੰਨਾ ਹੈ?",
+      "ਦੁਕਾਨ A ₹{billedPrice} ਦੇ ਬਿੱਲ 'ਤੇ {discountPercent}% ਛੂਟ ਦਿੰਦੀ ਹੈ। ਦੁਕਾਨ B ₹{couponAmount} ਦੀ ਛੂਟ ਦਿੰਦੀ ਹੈ, ਪਰ ਸਿਰਫ਼ ਉਦੋਂ ਜਦੋਂ ਬਿੱਲ ₹{minimumSpend} ਜਾਂ ਉਸ ਤੋਂ ਵੱਧ ਹੋਵੇ। ਬਿਹਤਰ ਯੋਗ ਪੇਸ਼ਕਸ਼ ਅਤੇ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-069": {
     "en": [
-      "On an item marked ₹{markedPrice}, a {discountPercent}% discount and a flat ₹{couponAmount} coupon are available. Compare discount-then-coupon with coupon-then-discount and find the better order and price difference.",
-      "An item has marked price ₹{markedPrice}. Both {discountPercent}% off and a ₹{couponAmount} coupon may be applied. Which order gives the lower price, and by how much?"
+      "On a dining table marked at ₹{markedPrice}, a customer can use a {discountPercent}% discount and a ₹{couponAmount} coupon in either order. Which order is cheaper, and by how much?",
+      "A cart item is marked at ₹{markedPrice}. The buyer has a {discountPercent}% discount and a ₹{couponAmount} coupon, and can apply them in either order. Find the better order and the difference in the final price."
     ],
     "hi": [
-      "₹{markedPrice} अंकित मूल्य वाली वस्तु पर {discountPercent}% छूट और ₹{couponAmount} का फ्लैट कूपन उपलब्ध है। छूट-फिर-कूपन और कूपन-फिर-छूट की तुलना कर बेहतर क्रम और मूल्य अंतर ज्ञात कीजिए।",
-      "किसी वस्तु का अंकित मूल्य ₹{markedPrice} है। {discountPercent}% छूट और ₹{couponAmount} कूपन दोनों लागू किए जा सकते हैं। कौन-सा क्रम कम मूल्य देता है और कितने से?"
+      "₹{markedPrice} अंकित मूल्य वाले एक डाइनिंग टेबल पर ग्राहक {discountPercent}% छूट और ₹{couponAmount} का कूपन किसी भी क्रम में लगा सकता है। कौन-सा क्रम सस्ता है और कितने से?",
+      "कार्ट की एक वस्तु पर ₹{markedPrice} अंकित है। खरीदार के पास {discountPercent}% छूट और ₹{couponAmount} का कूपन है, जिन्हें वह किसी भी क्रम में लगा सकता है। बेहतर क्रम और अंतिम मूल्य का अंतर ज्ञात कीजिए।"
     ],
     "pa": [
-      "₹{markedPrice} ਅੰਕਿਤ ਮੁੱਲ ਵਾਲੀ ਵਸਤ 'ਤੇ {discountPercent}% ਛੂਟ ਅਤੇ ₹{couponAmount} ਦਾ ਫਲੈਟ ਕੂਪਨ ਉਪਲਬਧ ਹੈ। ਛੂਟ-ਫਿਰ-ਕੂਪਨ ਅਤੇ ਕੂਪਨ-ਫਿਰ-ਛੂਟ ਦੀ ਤੁਲਨਾ ਕਰਕੇ ਵਧੀਆ ਕ੍ਰਮ ਅਤੇ ਕੀਮਤ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
-      "ਕਿਸੇ ਵਸਤ ਦਾ ਅੰਕਿਤ ਮੁੱਲ ₹{markedPrice} ਹੈ। {discountPercent}% ਛੂਟ ਅਤੇ ₹{couponAmount} ਕੂਪਨ ਦੋਵੇਂ ਲਾਗੂ ਕੀਤੇ ਜਾ ਸਕਦੇ ਹਨ। ਕਿਹੜਾ ਕ੍ਰਮ ਘੱਟ ਕੀਮਤ ਦਿੰਦਾ ਹੈ ਅਤੇ ਕਿੰਨੇ ਨਾਲ?"
+      "₹{markedPrice} ਅੰਕਿਤ ਮੁੱਲ ਵਾਲੇ ਇੱਕ ਡਾਈਨਿੰਗ ਟੇਬਲ ਉੱਤੇ ਗਾਹਕ {discountPercent}% ਛੂਟ ਅਤੇ ₹{couponAmount} ਦਾ ਕੂਪਨ ਕਿਸੇ ਵੀ ਕ੍ਰਮ ਵਿੱਚ ਲਾ ਸਕਦਾ ਹੈ। ਕਿਹੜਾ ਕ੍ਰਮ ਸਸਤਾ ਹੈ ਅਤੇ ਕਿੰਨੇ ਨਾਲ?",
+      "ਕਾਰਟ ਦੀ ਇੱਕ ਵਸਤੂ ਉੱਤੇ ₹{markedPrice} ਲਿਖਿਆ ਹੈ। ਖਰੀਦਦਾਰ ਕੋਲ {discountPercent}% ਛੂਟ ਅਤੇ ₹{couponAmount} ਦਾ ਕੂਪਨ ਹੈ, ਜੋ ਉਹ ਕਿਸੇ ਵੀ ਕ੍ਰਮ ਵਿੱਚ ਲਾ ਸਕਦਾ ਹੈ। ਬਿਹਤਰ ਕ੍ਰਮ ਅਤੇ ਅੰਤਿਮ ਮੁੱਲ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।"
     ]
-  }
+  },
 };
 
 export function listPnlAuthoredStemVariantQlIds(): readonly string[] {

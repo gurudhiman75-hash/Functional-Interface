@@ -367,8 +367,13 @@ const couponMinimumSpend: Composer = (i) => {
     ok
       ? T(l, `The bill ${rs(b)} is at least ${rs(mn)}, so the coupon applies.`, `बिल ${rs(b)} कम से कम ${rs(mn)} है, इसलिए कूपन लागू होता है।`, `ਬਿੱਲ ${rs(b)} ਘੱਟੋ-ਘੱਟ ${rs(mn)} ਹੈ, ਇਸ ਲਈ ਕੂਪਨ ਲਾਗੂ ਹੁੰਦਾ ਹੈ।`)
       : T(l, `The bill ${rs(b)} is below ${rs(mn)}, so the coupon does not apply.`, `बिल ${rs(b)}, ${rs(mn)} से कम है, इसलिए कूपन लागू नहीं होता।`, `ਬਿੱਲ ${rs(b)}, ${rs(mn)} ਤੋਂ ਘੱਟ ਹੈ, ਇਸ ਲਈ ਕੂਪਨ ਲਾਗੂ ਨਹੀਂ ਹੁੰਦਾ।`),
-    math(ok ? `${m(b)}-${m(c)}=${m(e)}` : `${m(b)}=${m(e)}`),
-    T(l, `So the effective price is ${rs(e)}.`, `अतः प्रभावी मूल्य ${rs(e)} है।`, `ਇਸ ਲਈ ਪ੍ਰਭਾਵੀ ਮੁੱਲ ${rs(e)} ਹੈ।`),
+    ...(ok
+      ? [math(`${m(b)}-${m(c)}=${m(e)}`)]
+      : [
+          T(l, `Nothing is deducted, because the ${rs(c)} coupon cannot be used on this bill.`, `इस बिल पर ${rs(c)} का कूपन नहीं चल सकता, इसलिए कुछ नहीं घटाया जाता।`, `ਇਸ ਬਿੱਲ 'ਤੇ ${rs(c)} ਦਾ ਕੂਪਨ ਨਹੀਂ ਚੱਲ ਸਕਦਾ, ਇਸ ਲਈ ਕੁਝ ਨਹੀਂ ਘਟਾਇਆ ਜਾਂਦਾ।`),
+          math(`${m(b)}-0=${m(e)}`),
+        ]),
+    T(l, ok ? `So the effective price is ${rs(e)}.` : `So the customer pays the full bill of ${rs(e)}.`, `अतः प्रभावी मूल्य ${rs(e)} है।`, `ਇਸ ਲਈ ਪ੍ਰਭਾਵੀ ਮੁੱਲ ${rs(e)} ਹੈ।`),
   ], i);
 };
 
