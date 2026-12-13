@@ -12,6 +12,13 @@ import {
   type Syl001QuestionStudioLanguage,
 } from "./question-studio-adapter";
 import type { SylQlId } from "./runtime/types";
+import {
+  generateSylExamV2Batch,
+  SYL_EXAM_CANONICAL_QLS,
+  SYL_EXAM_CP_IDS,
+  SYL_EXAM_QL_IDS,
+  SYL_EXAM_V2_AUTHORITY,
+} from "./exam-v2";
 
 const CP_TO_QLS: Readonly<Record<string, readonly SylQlId[]>> = Object.freeze({
   "SYL-CP-001": ["SYL-QL-001", "SYL-QL-002"],
@@ -127,7 +134,7 @@ export const SYL_001_STANDARD_QUESTION_STUDIO_PACKAGE: QuestionStudioPackageDefi
   subtopic: "Syllogism",
   label: "Reasoning · Syllogism · SYL-001",
   enabled: true,
-  cpIds: Object.keys(CP_TO_QLS),
+  cpIds: [...SYL_EXAM_CP_IDS],
   supportedLanguages: ["en", "hi", "pa"],
   supportedDifficulties: ["Easy", "Medium", "Hard"],
   difficultyFilterSupported: true,
@@ -146,14 +153,16 @@ export const SYL_001_STANDARD_QUESTION_STUDIO_PACKAGE: QuestionStudioPackageDefi
   automaticStudentPublication: lifecycle.automaticStudentPublication,
   productionReleaseAuthorized: lifecycle.productionReleaseAuthorized,
   metadata: {
-    runtimeAuthority: "SYL_001_EXAM_READINESS_REMEDIATION_V5",
-    generatorVersion: "generator-v5",
-    permanentQlRange: "SYL-QL-001..SYL-QL-018",
-    compatibilityQlCount: 18,
-    canonicalLegacyMockQlIds: [...CANONICAL_MOCK_QLS],
-    canonicalLegacyMockArchetypeCount: 4,
-    diagramArchitecture: "SYL_V5_EXACT_VENN_WITH_VEN_001_SHARED_GEOMETRY",
-    diagramPolicy: "VERIFIED_SIMPLE_VENN_OR_OMIT",
+    runtimeAuthority: SYL_EXAM_V2_AUTHORITY,
+    generatorVersion: "exam-v2",
+    permanentQlRange: `SYL-QL-001..${SYL_EXAM_QL_IDS[SYL_EXAM_QL_IDS.length - 1]}`,
+    compatibilityQlCount: SYL_EXAM_QL_IDS.length,
+    legacyQlCount: SYL_001_QUESTION_STUDIO_QL_IDS.length,
+    canonicalLegacyMockQlIds: [...SYL_EXAM_CANONICAL_QLS],
+    canonicalLegacyMockArchetypeCount: SYL_EXAM_CANONICAL_QLS.length,
+    examProfiles: ["SSC", "BANKING"],
+    diagramPolicy: "OMITTED_EXPLANATIONS_ARE_TEXT",
+    legacyRuntimeAuthority: "SYL_001_EXAM_READINESS_REMEDIATION_V5",
     sourceWeightingStatus: "NOT_FROZEN",
     productionDifficultyCalibrationStatus: "NOT_FROZEN",
     reviewOnly: true,
@@ -170,12 +179,22 @@ export function isSyl001QuestionStudioRequest(
     request.canonicalProblemId,
     request.questionLanguageId,
   ].map((value) => text(value).toUpperCase());
-  if (selectors.some((value) => isQl(value) || isCp(value))) return true;
+  if (selectors.some((value) => isQl(value) || isCp(value)
+    || (SYL_EXAM_QL_IDS as readonly string[]).includes(value)
+    || SYL_EXAM_CP_IDS.includes(value))) return true;
   return text(request.topic).toLowerCase() === "syllogism"
     || text(request.subtopic).toLowerCase() === "syllogism";
 }
 
+/** Question Studio route for SYL-001: the exam-standard generator (exam-v2). */
 export async function generateSyl001QuestionStudioBatch(
+  request: QuestionStudioGenerationRequest,
+): Promise<QuestionStudioGenerationResult> {
+  return generateSylExamV2Batch(request);
+}
+
+/** The earlier generator-v5 route, kept for audits that compare against it. */
+export async function generateSyl001LegacyQuestionStudioBatch(
   request: QuestionStudioGenerationRequest,
 ): Promise<QuestionStudioGenerationResult> {
   if (request.runtimeMode && request.runtimeMode !== "review-only") {
