@@ -68,7 +68,7 @@ const inventoryStem = renderStructuredStemMarkdown(inventoryTable.stem, {
     ["B", "60 units at ₹40", "10% loss"],
   ],
 });
-assert.ok(inventoryStem.includes("| Group | Quantity and unit cost | Selling condition |"));
+assert.ok(inventoryStem.includes("| Group | Quantity and cost price | Sale details |"));
 assert.ok(inventoryStem.includes("| A | 40 units at ₹50 | 20% profit |"));
 
 const sufficiency = cp003.entries["PNL-QL-092"];

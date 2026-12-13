@@ -14,8 +14,8 @@ const math = (e: string) => `$$${e}$$`;
 const T = (l: Lang, en: string, hi: string, pa: string) => (l === "hi" ? hi : l === "pa" ? pa : en);
 const FINAL: Record<Lang, string> = { en: "Final answer", hi: "अंतिम उत्तर", pa: "ਅੰਤਿਮ ਉੱਤਰ" };
 const fin = (lines: string[], i: PnlExplainInput) => `${lines.join("\n\n")}\n\n**${FINAL[i.language]}:** ${i.answer}`;
-const PROFIT = (l: Lang) => T(l, "profit", "लाभ", "ਲਾਭ");
-const LOSS = (l: Lang) => T(l, "loss", "हानि", "ਹਾਨੀ");
+const PROFIT = (l: Lang) => T(l, "profit", "लाभ", "ਮੁਨਾਫ਼ਾ");
+const LOSS = (l: Lang) => T(l, "loss", "हानि", "ਘਾਟਾ");
 const has = (v: Vars, k: string) => v[k] !== undefined && v[k] !== "";
 const sgn = (dir: unknown, rate: unknown) => (String(dir) === "loss" ? -num(rate) : num(rate));
 
@@ -44,7 +44,7 @@ function resultLines(l: Lang, S: number, cost: number): string[] {
     return [
       T(l, `He collects ${rs(S)}, exactly what the delivered goods cost him.`, `उसे ${rs(S)} मिलते हैं, जो दिए गए माल की लागत के ठीक बराबर है।`, `ਉਸਨੂੰ ${rs(S)} ਮਿਲਦੇ ਹਨ, ਜੋ ਦਿੱਤੇ ਮਾਲ ਦੀ ਲਾਗਤ ਦੇ ਬਿਲਕੁਲ ਬਰਾਬਰ ਹੈ।`),
       math(`${m(S)}-${m(cost)}=0`),
-      T(l, `So there is no profit and no loss.`, `अतः न लाभ है, न हानि।`, `ਇਸ ਲਈ ਨਾ ਲਾਭ ਹੈ, ਨਾ ਹਾਨੀ।`),
+      T(l, `So there is no profit and no loss.`, `अतः न लाभ है, न हानि।`, `ਇਸ ਲਈ ਨਾ ਮੁਨਾਫ਼ਾ ਹੈ, ਨਾ ਘਾਟਾ।`),
     ];
   }
   return [
@@ -78,7 +78,7 @@ const declaredFalse: Composer = (i) => {
   const S = (C * (100 + d)) / 100, cost = (C * D) / Q, rate = ((S - cost) / cost) * 100;
   if (Math.abs(rate) > 1e-6 && !hasNum(i.answer, Math.abs(rate))) return null;
   return fin([
-    T(l, `The declared ${pc(Math.abs(d))} ${d >= 0 ? "profit" : "loss"} is on the cost of the full ${m(Q)}, so the price charged is:`, `घोषित ${pc(Math.abs(d))} ${d >= 0 ? "लाभ" : "हानि"} पूरे ${m(Q)} की लागत पर है, इसलिए लिया गया मूल्य:`, `ਐਲਾਨਿਆ ${pc(Math.abs(d))} ${d >= 0 ? "ਲਾਭ" : "ਹਾਨੀ"} ਪੂਰੇ ${m(Q)} ਦੀ ਲਾਗਤ 'ਤੇ ਹੈ, ਇਸ ਲਈ ਲਿਆ ਮੁੱਲ:`),
+    T(l, `The declared ${pc(Math.abs(d))} ${d >= 0 ? "profit" : "loss"} is on the cost of the full ${m(Q)}, so the price charged is:`, `घोषित ${pc(Math.abs(d))} ${d >= 0 ? "लाभ" : "हानि"} पूरे ${m(Q)} की लागत पर है, इसलिए लिया गया मूल्य:`, `ਐਲਾਨਿਆ ${pc(Math.abs(d))} ${d >= 0 ? "ਮੁਨਾਫ਼ਾ" : "ਘਾਟਾ"} ਪੂਰੇ ${m(Q)} ਦੀ ਲਾਗਤ 'ਤੇ ਹੈ, ਇਸ ਲਈ ਲਿਆ ਮੁੱਲ:`),
     math(`${m(C)}\\times\\frac{${m(100 + d)}}{100}=${m(S)}`),
     ...costOfDelivered(l, C, Q, D), ...resultLines(l, S, cost)], i);
 };
@@ -90,7 +90,7 @@ const targetToDelivered: Composer = (i) => {
   const need = (S * 100) / (100 + t), D0 = (need * Q) / C, [D, ap] = snap(i.answer, D0);
   if (!hasNum(i.answer, D)) return null;
   return fin([
-    T(l, `The price charged is ${rs(S)}. For a ${pc(Math.abs(t))} ${t >= 0 ? "profit" : "loss"}, the goods delivered must cost:`, `लिया गया मूल्य ${rs(S)} है। ${pc(Math.abs(t))} ${t >= 0 ? "लाभ" : "हानि"} के लिए दिए गए माल की लागत होनी चाहिए:`, `ਲਿਆ ਮੁੱਲ ${rs(S)} ਹੈ। ${pc(Math.abs(t))} ${t >= 0 ? "ਲਾਭ" : "ਹਾਨੀ"} ਲਈ ਦਿੱਤੇ ਮਾਲ ਦੀ ਲਾਗਤ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ:`),
+    T(l, `The price charged is ${rs(S)}. For a ${pc(Math.abs(t))} ${t >= 0 ? "profit" : "loss"}, the goods delivered must cost:`, `लिया गया मूल्य ${rs(S)} है। ${pc(Math.abs(t))} ${t >= 0 ? "लाभ" : "हानि"} के लिए दिए गए माल की लागत होनी चाहिए:`, `ਲਿਆ ਮੁੱਲ ${rs(S)} ਹੈ। ${pc(Math.abs(t))} ${t >= 0 ? "ਮੁਨਾਫ਼ਾ" : "ਘਾਟਾ"} ਲਈ ਦਿੱਤੇ ਮਾਲ ਦੀ ਲਾਗਤ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ:`),
     math(`\\frac{${m(S)}\\times100}{${m(100 + t)}}=${m(need)}`),
     T(l, `Goods worth ${rs(C)} make ${m(Q)}, so this much cost corresponds to:`, `${rs(C)} का माल ${m(Q)} होता है, इसलिए इतनी लागत का माल:`, `${rs(C)} ਦਾ ਮਾਲ ${m(Q)} ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ ਇੰਨੀ ਲਾਗਤ ਦਾ ਮਾਲ:`),
     math(`\\frac{${m(need)}}{${m(C)}}\\times${m(Q)}${eqs(ap)}${m(D)}`),
@@ -104,7 +104,7 @@ const targetToQuoted: Composer = (i) => {
   const cost = (C * D) / Q, S = (cost * (100 + t)) / 100;
   if (!hasNum(i.answer, S)) return null;
   return fin([...costOfDelivered(l, C, Q, D),
-    T(l, `Add the ${pc(Math.abs(t))} ${t >= 0 ? "profit" : "loss"} on this real cost to get the price to charge.`, `इस वास्तविक लागत पर ${pc(Math.abs(t))} ${t >= 0 ? "लाभ" : "हानि"} जोड़कर लेने योग्य मूल्य मिलता है।`, `ਇਸ ਅਸਲ ਲਾਗਤ 'ਤੇ ${pc(Math.abs(t))} ${t >= 0 ? "ਲਾਭ" : "ਹਾਨੀ"} ਜੋੜ ਕੇ ਲੈਣ ਯੋਗ ਮੁੱਲ ਮਿਲਦਾ ਹੈ।`),
+    T(l, `Add the ${pc(Math.abs(t))} ${t >= 0 ? "profit" : "loss"} on this real cost to get the price to charge.`, `इस वास्तविक लागत पर ${pc(Math.abs(t))} ${t >= 0 ? "लाभ" : "हानि"} जोड़कर लेने योग्य मूल्य मिलता है।`, `ਇਸ ਅਸਲ ਲਾਗਤ 'ਤੇ ${pc(Math.abs(t))} ${t >= 0 ? "ਮੁਨਾਫ਼ਾ" : "ਘਾਟਾ"} ਜੋੜ ਕੇ ਲੈਣ ਯੋਗ ਮੁੱਲ ਮਿਲਦਾ ਹੈ।`),
     math(`${m(cost)}\\times\\frac{${m(100 + t)}}{100}=${m(S)}`)], i);
 };
 
@@ -146,7 +146,7 @@ const targetToMarkup: Composer = (i) => {
   const cost = (C * D) / Q, sp = (cost * (100 + t)) / 100, mp = (sp * 100) / (100 - d), mk0 = ((mp - C) / C) * 100, [mk, ap] = snap(i.answer, mk0);
   if (!hasNum(i.answer, mk)) return null;
   return fin([...costOfDelivered(l, C, Q, D),
-    T(l, `For a ${pc(t)} actual profit, the selling price must be:`, `${pc(t)} वास्तविक लाभ के लिए विक्रय मूल्य होना चाहिए:`, `${pc(t)} ਅਸਲ ਲਾਭ ਲਈ ਵਿਕਰੀ ਮੁੱਲ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ:`),
+    T(l, `For a ${pc(t)} actual profit, the selling price must be:`, `${pc(t)} वास्तविक लाभ के लिए विक्रय मूल्य होना चाहिए:`, `${pc(t)} ਅਸਲ ਮੁਨਾਫ਼ੇ ਲਈ ਵਿਕਰੀ ਮੁੱਲ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ:`),
     math(`${m(cost)}\\times\\frac{${m(100 + t)}}{100}=${m(sp)}`),
     T(l, `This is ${pc(100 - d)} of the marked price, because a ${pc(d)} discount is allowed.`, `यह अंकित मूल्य का ${pc(100 - d)} है, क्योंकि ${pc(d)} छूट दी जाती है।`, `ਇਹ ਅੰਕਿਤ ਮੁੱਲ ਦਾ ${pc(100 - d)} ਹੈ, ਕਿਉਂਕਿ ${pc(d)} ਛੂਟ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ।`),
     math(`\\frac{${m(sp)}\\times100}{${m(100 - d)}}=${m(mp)}`),
@@ -161,7 +161,7 @@ const targetToDiscount: Composer = (i) => {
   const cost = (C * D) / Q, sp = (cost * (100 + t)) / 100, mp = (C * (100 + mk)) / 100, d0 = ((mp - sp) / mp) * 100, [d, ap] = snap(i.answer, d0);
   if (!hasNum(i.answer, d)) return null;
   return fin([...costOfDelivered(l, C, Q, D),
-    T(l, `For a ${pc(t)} actual profit, the selling price must be:`, `${pc(t)} वास्तविक लाभ के लिए विक्रय मूल्य होना चाहिए:`, `${pc(t)} ਅਸਲ ਲਾਭ ਲਈ ਵਿਕਰੀ ਮੁੱਲ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ:`),
+    T(l, `For a ${pc(t)} actual profit, the selling price must be:`, `${pc(t)} वास्तविक लाभ के लिए विक्रय मूल्य होना चाहिए:`, `${pc(t)} ਅਸਲ ਮੁਨਾਫ਼ੇ ਲਈ ਵਿਕਰੀ ਮੁੱਲ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ:`),
     math(`${m(cost)}\\times\\frac{${m(100 + t)}}{100}${ap ? "\\approx" : "="}${m(sp)}`),
     T(l, `The marked price is ${pc(100 + mk)} of ${rs(C)}.`, `अंकित मूल्य ${rs(C)} का ${pc(100 + mk)} है।`, `ਅੰਕਿਤ ਮੁੱਲ ${rs(C)} ਦਾ ${pc(100 + mk)} ਹੈ।`),
     math(`${m(C)}\\times\\frac{${m(100 + mk)}}{100}=${m(mp)}`),
@@ -205,9 +205,9 @@ const falseQuantityFromRates: Composer = (i) => {
   const x = (100 * (100 + d)) / (100 + a), [D, ap] = snap(i.answer, (x * Q) / 100);
   if (!hasNum(i.answer, D)) return null;
   return fin([
-    T(l, `Take the cost of the full ${m(Q)} as 100. The price charged is the declared ${pc(Math.abs(d))} ${d >= 0 ? "profit" : "loss"} on it.`, `पूरे ${m(Q)} की लागत 100 मानें। लिया गया मूल्य उस पर घोषित ${pc(Math.abs(d))} ${d >= 0 ? "लाभ" : "हानि"} है।`, `ਪੂਰੇ ${m(Q)} ਦੀ ਲਾਗਤ 100 ਮੰਨੋ। ਲਿਆ ਮੁੱਲ ਉਸ 'ਤੇ ਐਲਾਨਿਆ ${pc(Math.abs(d))} ${d >= 0 ? "ਲਾਭ" : "ਹਾਨੀ"} ਹੈ।`),
+    T(l, `Take the cost of the full ${m(Q)} as 100. The price charged is the declared ${pc(Math.abs(d))} ${d >= 0 ? "profit" : "loss"} on it.`, `पूरे ${m(Q)} की लागत 100 मानें। लिया गया मूल्य उस पर घोषित ${pc(Math.abs(d))} ${d >= 0 ? "लाभ" : "हानि"} है।`, `ਪੂਰੇ ${m(Q)} ਦੀ ਲਾਗਤ 100 ਮੰਨੋ। ਲਿਆ ਮੁੱਲ ਉਸ 'ਤੇ ਐਲਾਨਿਆ ${pc(Math.abs(d))} ${d >= 0 ? "ਮੁਨਾਫ਼ਾ" : "ਘਾਟਾ"} ਹੈ।`),
     math(`100\\times\\frac{${m(100 + d)}}{100}=${m(100 + d)}`),
-    T(l, `For the actual ${pc(Math.abs(a))} ${a >= 0 ? "profit" : "loss"}, the goods really delivered must cost:`, `वास्तविक ${pc(Math.abs(a))} ${a >= 0 ? "लाभ" : "हानि"} के लिए दिए गए माल की लागत होनी चाहिए:`, `ਅਸਲ ${pc(Math.abs(a))} ${a >= 0 ? "ਲਾਭ" : "ਹਾਨੀ"} ਲਈ ਦਿੱਤੇ ਮਾਲ ਦੀ ਲਾਗਤ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ:`),
+    T(l, `For the actual ${pc(Math.abs(a))} ${a >= 0 ? "profit" : "loss"}, the goods really delivered must cost:`, `वास्तविक ${pc(Math.abs(a))} ${a >= 0 ? "लाभ" : "हानि"} के लिए दिए गए माल की लागत होनी चाहिए:`, `ਅਸਲ ${pc(Math.abs(a))} ${a >= 0 ? "ਮੁਨਾਫ਼ਾ" : "ਘਾਟਾ"} ਲਈ ਦਿੱਤੇ ਮਾਲ ਦੀ ਲਾਗਤ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ:`),
     math(`\\frac{${m(100 + d)}\\times100}{${m(100 + a)}}${eqs(ap)}${m(x)}`),
     T(l, `So the share of the full quantity that must be delivered is ${m(x)}%.`, `अतः पूरी मात्रा का ${m(x)}% देना होगा।`, `ਇਸ ਲਈ ਪੂਰੀ ਮਾਤਰਾ ਦਾ ${m(x)}% ਦੇਣਾ ਹੋਵੇਗਾ।`),
     math(`${m(Q)}\\times\\frac{${m(x)}}{100}=${m(D)}`),
@@ -224,7 +224,7 @@ const declaredFromActual: Composer = (i) => {
   return fin([
     T(l, `Take the cost of the full ${m(Q)} as 100. Only ${m(D)} is delivered, so the goods given cost:`, `पूरे ${m(Q)} की लागत 100 मानें। केवल ${m(D)} दिया गया, इसलिए दिए गए माल की लागत:`, `ਪੂਰੇ ${m(Q)} ਦੀ ਲਾਗਤ 100 ਮੰਨੋ। ਸਿਰਫ਼ ${m(D)} ਦਿੱਤਾ ਗਿਆ, ਇਸ ਲਈ ਦਿੱਤੇ ਮਾਲ ਦੀ ਲਾਗਤ:`),
     math(`100\\times\\frac{${m(D)}}{${m(Q)}}=${m(delivCost)}`),
-    T(l, `The actual ${pc(Math.abs(a))} ${a >= 0 ? "profit" : "loss"} on this cost gives the price charged:`, `इस लागत पर वास्तविक ${pc(Math.abs(a))} ${a >= 0 ? "लाभ" : "हानि"} से लिया गया मूल्य:`, `ਇਸ ਲਾਗਤ 'ਤੇ ਅਸਲ ${pc(Math.abs(a))} ${a >= 0 ? "ਲਾਭ" : "ਹਾਨੀ"} ਤੋਂ ਲਿਆ ਮੁੱਲ:`),
+    T(l, `The actual ${pc(Math.abs(a))} ${a >= 0 ? "profit" : "loss"} on this cost gives the price charged:`, `इस लागत पर वास्तविक ${pc(Math.abs(a))} ${a >= 0 ? "लाभ" : "हानि"} से लिया गया मूल्य:`, `ਇਸ ਲਾਗਤ 'ਤੇ ਅਸਲ ${pc(Math.abs(a))} ${a >= 0 ? "ਮੁਨਾਫ਼ਾ" : "ਘਾਟਾ"} ਤੋਂ ਲਿਆ ਮੁੱਲ:`),
     math(`${m(delivCost)}\\times\\frac{${m(100 + a)}}{100}${eqs(ap || Math.abs(S - 100 - d) > 1e-9)}${m(100 + d)}`),
     T(l, `Compared with the cost 100 of the full quantity, the declared figure is:`, `पूरी मात्रा की लागत 100 की तुलना में घोषित आँकड़ा:`, `ਪੂਰੀ ਮਾਤਰਾ ਦੀ ਲਾਗਤ 100 ਦੀ ਤੁਲਨਾ ਵਿੱਚ ਐਲਾਨਿਆ ਅੰਕੜਾ:`),
     math(`${m(100 + d)}-100=${m(d)}`),
@@ -244,7 +244,7 @@ const trueCostFromResult: Composer = (i) => {
     const amt = num(v.actualAmount);
     delivCost = dir === "loss" ? S + amt : S - amt;
     line = [
-      T(l, `The ${dir === "loss" ? "loss" : "profit"} of ${rs(amt)} is the difference between the price collected and the real cost of what was delivered.`, `${rs(amt)} का ${dir === "loss" ? "हानि" : "लाभ"} वसूली गई राशि और दिए गए माल की वास्तविक लागत का अंतर है।`, `${rs(amt)} ਦਾ ${dir === "loss" ? "ਹਾਨੀ" : "ਲਾਭ"} ਵਸੂਲੀ ਰਕਮ ਅਤੇ ਦਿੱਤੇ ਮਾਲ ਦੀ ਅਸਲ ਲਾਗਤ ਦਾ ਅੰਤਰ ਹੈ।`),
+      T(l, `The ${dir === "loss" ? "loss" : "profit"} of ${rs(amt)} is the difference between the price collected and the real cost of what was delivered.`, `${rs(amt)} का ${dir === "loss" ? "हानि" : "लाभ"} वसूली गई राशि और दिए गए माल की वास्तविक लागत का अंतर है।`, `${rs(amt)} ਦਾ ${dir === "loss" ? "ਘਾਟਾ" : "ਮੁਨਾਫ਼ਾ"} ਵਸੂਲੀ ਰਕਮ ਅਤੇ ਦਿੱਤੇ ਮਾਲ ਦੀ ਅਸਲ ਲਾਗਤ ਦਾ ਅੰਤਰ ਹੈ।`),
       math(`${m(S)}${dir === "loss" ? "+" : "-"}${m(amt)}=${m(delivCost)}`),
     ];
   } else {
@@ -271,7 +271,7 @@ const heavyLightTargetDelivered: Composer = (i) => {
   return fin([
     T(l, `Each unit costs him ${rs(P)} ÷ ${m(R)}:`, `हर इकाई उसे ${rs(P)} ÷ ${m(R)} पड़ती है:`, `ਹਰ ਇਕਾਈ ਉਸਨੂੰ ${rs(P)} ÷ ${m(R)} ਪੈਂਦੀ ਹੈ:`),
     math(`\\frac{${m(P)}}{${m(R)}}=${m(cpu)}`),
-    T(l, `For a ${pc(Math.abs(t))} ${t >= 0 ? "profit" : "loss"}, each unit must be sold for:`, `${pc(Math.abs(t))} ${t >= 0 ? "लाभ" : "हानि"} के लिए हर इकाई बेचनी होगी:`, `${pc(Math.abs(t))} ${t >= 0 ? "ਲਾਭ" : "ਹਾਨੀ"} ਲਈ ਹਰ ਇਕਾਈ ਵੇਚਣੀ ਹੋਵੇਗੀ:`),
+    T(l, `For a ${pc(Math.abs(t))} ${t >= 0 ? "profit" : "loss"}, each unit must be sold for:`, `${pc(Math.abs(t))} ${t >= 0 ? "लाभ" : "हानि"} के लिए हर इकाई बेचनी होगी:`, `${pc(Math.abs(t))} ${t >= 0 ? "ਮੁਨਾਫ਼ਾ" : "ਘਾਟਾ"} ਲਈ ਹਰ ਇਕਾਈ ਵੇਚਣੀ ਹੋਵੇਗੀ:`),
     math(`${m(cpu)}\\times\\frac{${m(100 + t)}}{100}=${m(spuNeeded)}`),
     T(l, `He charges ${rs(S)}, so the quantity he can deliver for that is:`, `वह ${rs(S)} लेता है, इसलिए उतने में वह यह मात्रा दे सकता है:`, `ਉਹ ${rs(S)} ਲੈਂਦਾ ਹੈ, ਇਸ ਲਈ ਉੱਨੇ ਵਿੱਚ ਉਹ ਇਹ ਮਾਤਰਾ ਦੇ ਸਕਦਾ ਹੈ:`),
     math(`\\frac{${m(S)}}{${m(spuNeeded)}}${eqs(ap)}${m(D)}`),
@@ -287,7 +287,7 @@ const heavyLightTargetReceived: Composer = (i) => {
   return fin([
     T(l, `Each unit sold brings him ${rs(S)} ÷ ${m(D)}:`, `हर बेची इकाई से उसे ${rs(S)} ÷ ${m(D)} मिलता है:`, `ਹਰ ਵੇਚੀ ਇਕਾਈ ਤੋਂ ਉਸਨੂੰ ${rs(S)} ÷ ${m(D)} ਮਿਲਦਾ ਹੈ:`),
     math(`\\frac{${m(S)}}{${m(D)}}=${m(spu)}`),
-    T(l, `For a ${pc(Math.abs(t))} ${t >= 0 ? "profit" : "loss"}, each unit may cost at most:`, `${pc(Math.abs(t))} ${t >= 0 ? "लाभ" : "हानि"} के लिए हर इकाई की अधिकतम लागत:`, `${pc(Math.abs(t))} ${t >= 0 ? "ਲਾਭ" : "ਹਾਨੀ"} ਲਈ ਹਰ ਇਕਾਈ ਦੀ ਵੱਧ ਤੋਂ ਵੱਧ ਲਾਗਤ:`),
+    T(l, `For a ${pc(Math.abs(t))} ${t >= 0 ? "profit" : "loss"}, each unit may cost at most:`, `${pc(Math.abs(t))} ${t >= 0 ? "लाभ" : "हानि"} के लिए हर इकाई की अधिकतम लागत:`, `${pc(Math.abs(t))} ${t >= 0 ? "ਮੁਨਾਫ਼ਾ" : "ਘਾਟਾ"} ਲਈ ਹਰ ਇਕਾਈ ਦੀ ਵੱਧ ਤੋਂ ਵੱਧ ਲਾਗਤ:`),
     math(`\\frac{${m(spu)}\\times100}{${m(100 + t)}}=${m(cpuNeeded)}`),
     T(l, `He pays ${rs(P)} for the lot, so the quantity he must receive is:`, `वह पूरे लॉट के ${rs(P)} देता है, इसलिए उसे यह मात्रा मिलनी चाहिए:`, `ਉਹ ਪੂਰੇ ਲਾਟ ਦੇ ${rs(P)} ਦਿੰਦਾ ਹੈ, ਇਸ ਲਈ ਉਸਨੂੰ ਇਹ ਮਾਤਰਾ ਮਿਲਣੀ ਚਾਹੀਦੀ ਹੈ:`),
     math(`\\frac{${m(P)}}{${m(cpuNeeded)}}${eqs(ap)}${m(R)}`),
@@ -322,7 +322,7 @@ const compareSchemes: Composer = (i) => {
     math(`\\frac{${m(x.S)}-${m((x.C * x.D) / x.Q)}}{${m((x.C * x.D) / x.Q)}}\\times100=${m(r)}\\%`),
   ];
   return fin([...one("A", a, ra), ...one("B", b, rb),
-    T(l, `The scheme with the higher profit percentage wins; the gap is ${m(Math.max(ra, rb))} − ${m(Math.min(ra, rb))} = ${pc(diff)} points.`, `जिस योजना में लाभ प्रतिशत अधिक है वही आगे है; अंतर ${m(Math.max(ra, rb))} − ${m(Math.min(ra, rb))} = ${pc(diff)} अंक है।`, `ਜਿਸ ਯੋਜਨਾ ਵਿੱਚ ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਵੱਧ ਹੈ ਉਹੀ ਅੱਗੇ ਹੈ; ਅੰਤਰ ${m(Math.max(ra, rb))} − ${m(Math.min(ra, rb))} = ${pc(diff)} ਅੰਕ ਹੈ।`)], i);
+    T(l, `The scheme with the higher profit percentage wins; the gap is ${m(Math.max(ra, rb))} − ${m(Math.min(ra, rb))} = ${pc(diff)} points.`, `जिस योजना में लाभ प्रतिशत अधिक है वही आगे है; अंतर ${m(Math.max(ra, rb))} − ${m(Math.min(ra, rb))} = ${pc(diff)} अंक है।`, `ਜਿਸ ਯੋਜਨਾ ਵਿੱਚ ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਵੱਧ ਹੈ ਉਹੀ ਅੱਗੇ ਹੈ; ਅੰਤਰ ${m(Math.max(ra, rb))} − ${m(Math.min(ra, rb))} = ${pc(diff)} ਅੰਕ ਹੈ।`)], i);
 };
 
 /** QL-148: data sufficiency for the required delivered quantity. */
@@ -336,7 +336,7 @@ const targetDelivered: Composer = (i) => {
   const need = (S * 100) / (100 + t), D = (need * Q) / C;
   return fin([
     T(l, `Statement 1 gives only the cost and statement 2 gives only the selling amount. The delivered quantity needs both, so neither alone is enough.`, `कथन 1 केवल लागत देता है और कथन 2 केवल विक्रय राशि। दी जाने वाली मात्रा के लिए दोनों चाहिए, इसलिए अकेला कोई पर्याप्त नहीं।`, `ਕਥਨ 1 ਸਿਰਫ਼ ਲਾਗਤ ਦਿੰਦਾ ਹੈ ਅਤੇ ਕਥਨ 2 ਸਿਰਫ਼ ਵਿਕਰੀ ਰਕਮ। ਦਿੱਤੀ ਜਾਣ ਵਾਲੀ ਮਾਤਰਾ ਲਈ ਦੋਵੇਂ ਚਾਹੀਦੇ ਹਨ, ਇਸ ਲਈ ਇਕੱਲਾ ਕੋਈ ਕਾਫ਼ੀ ਨਹੀਂ।`),
-    T(l, `Together: for a ${pc(Math.abs(t))} ${t >= 0 ? "profit" : "loss"}, the goods delivered must cost:`, `साथ में: ${pc(Math.abs(t))} ${t >= 0 ? "लाभ" : "हानि"} के लिए दिए गए माल की लागत होनी चाहिए:`, `ਇਕੱਠੇ: ${pc(Math.abs(t))} ${t >= 0 ? "ਲਾਭ" : "ਹਾਨੀ"} ਲਈ ਦਿੱਤੇ ਮਾਲ ਦੀ ਲਾਗਤ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ:`),
+    T(l, `Together: for a ${pc(Math.abs(t))} ${t >= 0 ? "profit" : "loss"}, the goods delivered must cost:`, `साथ में: ${pc(Math.abs(t))} ${t >= 0 ? "लाभ" : "हानि"} के लिए दिए गए माल की लागत होनी चाहिए:`, `ਇਕੱਠੇ: ${pc(Math.abs(t))} ${t >= 0 ? "ਮੁਨਾਫ਼ਾ" : "ਘਾਟਾ"} ਲਈ ਦਿੱਤੇ ਮਾਲ ਦੀ ਲਾਗਤ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ:`),
     math(`\\frac{${m(S)}\\times100}{${m(100 + t)}}=${m(need)}`),
     math(`\\frac{${m(need)}}{${m(C)}}\\times${m(Q)}=${m(D)}`),
   ], i);

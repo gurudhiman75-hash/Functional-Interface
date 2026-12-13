@@ -1,3 +1,4 @@
+import { localizePnl001StandaloneContext } from "./pnl-standalone-native-localizer";
 import type { Pnl001NativeReviewLanguage } from "./question-studio-native-choice-localizer";
 
 type NativePair = Readonly<{ hi: string; pa: string }>;
@@ -8,7 +9,7 @@ type Rule = Readonly<{
 
 const pair = (hi: string, pa: string): NativePair => ({ hi, pa });
 
-const SYMBOLIC = /^(?:[ABC](?: → [BCD])?|\{known\}|\{missing\}|x|\d+(?:\.\d+)?x|S\}\{0\.8xC\})$/u;
+const SYMBOLIC = /^(?:[ABC](?: → [BCD])?|\{known\}|\{missing\}|x|\d+(?:\.\d+)?x|S\}\{0\.8xC\}|S\}\{C_d\}|\{r_a\}|\d*(?:\.\d+)?q)$/u;
 
 const EXACT: Readonly<Record<string, NativePair>> = {
   "A dealer buys 100 articles at ₹150 each.": pair(
@@ -263,6 +264,13 @@ export function localizePnl001CanonicalContextText(
   for (const rule of RULES) {
     const match = rule.pattern.exec(value);
     if (match) return rule.render(match)[language];
+  }
+  // Rewritten chapters reuse the dynamic runtime's sentence patterns.
+  try {
+    const dynamic = localizePnl001StandaloneContext(value, language);
+    if (typeof dynamic === "string") return dynamic;
+  } catch {
+    /* fall through to the canonical error below */
   }
   throw new Error(`Unsupported PNL-001 canonical context text: ${value}`);
 }

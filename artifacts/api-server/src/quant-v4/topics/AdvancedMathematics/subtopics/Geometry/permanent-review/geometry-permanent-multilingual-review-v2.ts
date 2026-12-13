@@ -21,7 +21,7 @@ if (!GEO_PERMANENT_ENGLISH_FREEZE_PROOF_V1.lifecycle.localizationAllowed) {
 
 const NUMBER_TOKEN = /-?\d+(?:\.\d+)?/g;
 const PLACEHOLDER = /\{\{(\d+)\}\}/g;
-const ALLOWED_ASCII_WORDS = new Set(["cm", "x", "n"]);
+const ALLOWED_ASCII_WORDS = new Set(["cm", "x", "n", "r"]);
 
 function maskDynamicNumbers(value: string): Readonly<{ masked: string; values: readonly string[] }> {
   const values: string[] = [];

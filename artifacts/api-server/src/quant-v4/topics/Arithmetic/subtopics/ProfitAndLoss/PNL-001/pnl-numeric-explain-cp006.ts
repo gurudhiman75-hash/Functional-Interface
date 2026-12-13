@@ -15,8 +15,8 @@ const math = (e: string) => `$$${e}$$`;
 const T = (l: Lang, en: string, hi: string, pa: string) => (l === "hi" ? hi : l === "pa" ? pa : en);
 const FINAL: Record<Lang, string> = { en: "Final answer", hi: "अंतिम उत्तर", pa: "ਅੰਤਿਮ ਉੱਤਰ" };
 const fin = (lines: string[], i: PnlExplainInput) => `${lines.join("\n\n")}\n\n**${FINAL[i.language]}:** ${i.answer}`;
-const PROFIT = (l: Lang) => T(l, "profit", "लाभ", "ਲਾਭ");
-const LOSS = (l: Lang) => T(l, "loss", "हानि", "ਹਾਨੀ");
+const PROFIT = (l: Lang) => T(l, "profit", "लाभ", "ਮੁਨਾਫ਼ਾ");
+const LOSS = (l: Lang) => T(l, "loss", "हानि", "ਘਾਟਾ");
 const has = (v: Vars, k: string) => v[k] !== undefined && v[k] !== "";
 const sgn = (dir: unknown, rate: unknown) => (String(dir) === "loss" ? -num(rate) : num(rate));
 const rupees = (text: unknown): number[] => [...String(text).replace(/,/g, "").matchAll(/₹\s*(\d+(?:\.\d+)?)/g)].map((x) => Number(x[1]));
@@ -92,7 +92,7 @@ const maxExpense: Composer = (i) => {
   const eff = (sp * 100) / (100 + t), e = eff - P;
   if (!hasNum(i.answer, e)) return null;
   return fin([
-    T(l, `The ${pc(Math.abs(t))} ${t >= 0 ? "profit" : "loss"} is on effective cost, so ${rs(sp)} is ${pc(100 + t)} of it.`, `${pc(Math.abs(t))} ${t >= 0 ? "लाभ" : "हानि"} प्रभावी लागत पर है, इसलिए ${rs(sp)} उसका ${pc(100 + t)} है।`, `${pc(Math.abs(t))} ${t >= 0 ? "ਲਾਭ" : "ਹਾਨੀ"} ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ ਹੈ, ਇਸ ਲਈ ${rs(sp)} ਉਸਦਾ ${pc(100 + t)} ਹੈ।`),
+    T(l, `The ${pc(Math.abs(t))} ${t >= 0 ? "profit" : "loss"} is on effective cost, so ${rs(sp)} is ${pc(100 + t)} of it.`, `${pc(Math.abs(t))} ${t >= 0 ? "लाभ" : "हानि"} प्रभावी लागत पर है, इसलिए ${rs(sp)} उसका ${pc(100 + t)} है।`, `${pc(Math.abs(t))} ${t >= 0 ? "ਮੁਨਾਫ਼ਾ" : "ਘਾਟਾ"} ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ ਹੈ, ਇਸ ਲਈ ${rs(sp)} ਉਸਦਾ ${pc(100 + t)} ਹੈ।`),
     math(`\\frac{${m(sp)}\\times100}{${m(100 + t)}}=${m(eff)}`),
     T(l, `Whatever is above the purchase price can be spent as extra expense.`, `क्रय मूल्य से ऊपर जो राशि है वही अतिरिक्त खर्च हो सकती है।`, `ਖਰੀਦ ਮੁੱਲ ਤੋਂ ਉੱਪਰ ਜੋ ਰਕਮ ਹੈ ਉਹੀ ਵਾਧੂ ਖ਼ਰਚ ਹੋ ਸਕਦੀ ਹੈ।`),
     math(`${m(eff)}-${m(P)}=${m(e)}`),
@@ -123,7 +123,7 @@ const wastageUnitSp: Composer = (i) => {
   return fin([
     T(l, `Only ${m(usable)} of the ${m(q)} units are usable, so the cost per usable unit is:`, `${m(q)} में से केवल ${m(usable)} इकाइयाँ उपयोगी हैं, इसलिए प्रति उपयोगी इकाई लागत:`, `${m(q)} ਵਿੱਚੋਂ ਸਿਰਫ਼ ${m(usable)} ਇਕਾਈਆਂ ਵਰਤੋਂਯੋਗ ਹਨ, ਇਸ ਲਈ ਪ੍ਰਤੀ ਵਰਤੋਂਯੋਗ ਇਕਾਈ ਲਾਗਤ:`),
     math(`\\frac{${m(c)}}{${m(usable)}}=${m(unit)}`),
-    T(l, `A ${pc(Math.abs(t))} ${t >= 0 ? "profit" : "loss"} on this cost gives the selling price per unit.`, `इस लागत पर ${pc(Math.abs(t))} ${t >= 0 ? "लाभ" : "हानि"} से प्रति इकाई विक्रय मूल्य मिलता है।`, `ਇਸ ਲਾਗਤ 'ਤੇ ${pc(Math.abs(t))} ${t >= 0 ? "ਲਾਭ" : "ਹਾਨੀ"} ਤੋਂ ਪ੍ਰਤੀ ਇਕਾਈ ਵਿਕਰੀ ਮੁੱਲ ਮਿਲਦਾ ਹੈ।`),
+    T(l, `A ${pc(Math.abs(t))} ${t >= 0 ? "profit" : "loss"} on this cost gives the selling price per unit.`, `इस लागत पर ${pc(Math.abs(t))} ${t >= 0 ? "लाभ" : "हानि"} से प्रति इकाई विक्रय मूल्य मिलता है।`, `ਇਸ ਲਾਗਤ 'ਤੇ ${pc(Math.abs(t))} ${t >= 0 ? "ਮੁਨਾਫ਼ਾ" : "ਘਾਟਾ"} ਤੋਂ ਪ੍ਰਤੀ ਇਕਾਈ ਵਿਕਰੀ ਮੁੱਲ ਮਿਲਦਾ ਹੈ।`),
     math(`${m(unit)}\\times\\frac{${m(100 + t)}}{100}=${m(sp)}`),
   ], i);
 };
@@ -171,7 +171,7 @@ const targetProfitQuantity: Composer = (i) => {
   return fin([
     T(l, `The contribution of each unit is its selling price minus its variable cost.`, `हर इकाई का योगदान उसके विक्रय मूल्य में से परिवर्ती लागत घटाने पर मिलता है।`, `ਹਰ ਇਕਾਈ ਦਾ ਯੋਗਦਾਨ ਉਸਦੇ ਵਿਕਰੀ ਮੁੱਲ ਵਿੱਚੋਂ ਪਰਿਵਰਤੀ ਲਾਗਤ ਘਟਾਉਣ 'ਤੇ ਮਿਲਦਾ ਹੈ।`),
     math(`${m(sp)}-${m(vc)}=${m(cm)}`),
-    T(l, `The contributions must cover the fixed cost and also leave the target profit.`, `योगदानों से स्थिर लागत भी पूरी होनी चाहिए और लक्ष्य लाभ भी बचना चाहिए।`, `ਯੋਗਦਾਨਾਂ ਨਾਲ ਸਥਿਰ ਲਾਗਤ ਵੀ ਪੂਰੀ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ ਅਤੇ ਟੀਚਾ ਲਾਭ ਵੀ ਬਚਣਾ ਚਾਹੀਦਾ ਹੈ।`),
+    T(l, `The contributions must cover the fixed cost and also leave the target profit.`, `योगदानों से स्थिर लागत भी पूरी होनी चाहिए और लक्ष्य लाभ भी बचना चाहिए।`, `ਯੋਗਦਾਨਾਂ ਨਾਲ ਸਥਿਰ ਲਾਗਤ ਵੀ ਪੂਰੀ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ ਅਤੇ ਟੀਚਾ ਮੁਨਾਫ਼ਾ ਵੀ ਬਚਣਾ ਚਾਹੀਦਾ ਹੈ।`),
     math(`\\frac{${m(F)}+${m(tp)}}{${m(cm)}}=${m(q)}`),
     ...ceilNote(l, q),
     T(l, `So at least ${m(qc)} units must be sold.`, `अतः कम से कम ${m(qc)} इकाइयाँ बेचनी होंगी।`, `ਇਸ ਲਈ ਘੱਟੋ-ਘੱਟ ${m(qc)} ਇਕਾਈਆਂ ਵੇਚਣੀਆਂ ਹੋਣਗੀਆਂ।`),
@@ -195,7 +195,7 @@ const sellingForTargetProfit: Composer = (i) => {
   const F = num(v.fixedCost), vc = num(v.variableCostPerUnit), q = num(v.quantity), tp = num(v.targetProfit), per = (F + tp) / q, sp = per + vc;
   if (!hasNum(i.answer, sp)) return null;
   return fin([
-    T(l, `The units must cover the fixed cost and the target profit.`, `इकाइयों से स्थिर लागत और लक्ष्य लाभ दोनों पूरे होने चाहिए।`, `ਇਕਾਈਆਂ ਤੋਂ ਸਥਿਰ ਲਾਗਤ ਅਤੇ ਟੀਚਾ ਲਾਭ ਦੋਵੇਂ ਪੂਰੇ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ।`),
+    T(l, `The units must cover the fixed cost and the target profit.`, `इकाइयों से स्थिर लागत और लक्ष्य लाभ दोनों पूरे होने चाहिए।`, `ਇਕਾਈਆਂ ਤੋਂ ਸਥਿਰ ਲਾਗਤ ਅਤੇ ਟੀਚਾ ਮੁਨਾਫ਼ਾ ਦੋਵੇਂ ਪੂਰੇ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ।`),
     math(`\\frac{${m(F)}+${m(tp)}}{${m(q)}}=${m(per)}`),
     T(l, `Add the variable cost per unit to get the selling price.`, `विक्रय मूल्य पाने के लिए प्रति इकाई परिवर्ती लागत जोड़ें।`, `ਵਿਕਰੀ ਮੁੱਲ ਪਾਉਣ ਲਈ ਪ੍ਰਤੀ ਇਕਾਈ ਪਰਿਵਰਤੀ ਲਾਗਤ ਜੋੜੋ।`),
     math(`${m(per)}+${m(vc)}=${m(sp)}`),
@@ -297,7 +297,7 @@ const earlierLoss: Composer = (i) => {
     math(`${m(c1)}+${m(c2)}=${m(totalCost)}`),
     t === 0
       ? T(l, `To break even, the total received must equal the total cost.`, `ब्रेक-ईवन के लिए कुल प्राप्ति कुल क्रय मूल्य के बराबर होनी चाहिए।`, `ਬ੍ਰੇਕ-ਈਵਨ ਲਈ ਕੁੱਲ ਪ੍ਰਾਪਤੀ ਕੁੱਲ ਲਾਗਤ ਦੇ ਬਰਾਬਰ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ।`)
-      : T(l, `For an overall ${pc(Math.abs(t))} ${t >= 0 ? "profit" : "loss"}, the total received must be:`, `कुल ${pc(Math.abs(t))} ${t >= 0 ? "लाभ" : "हानि"} के लिए कुल प्राप्ति होनी चाहिए:`, `ਕੁੱਲ ${pc(Math.abs(t))} ${t >= 0 ? "ਲਾਭ" : "ਹਾਨੀ"} ਲਈ ਕੁੱਲ ਪ੍ਰਾਪਤੀ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ:`),
+      : T(l, `For an overall ${pc(Math.abs(t))} ${t >= 0 ? "profit" : "loss"}, the total received must be:`, `कुल ${pc(Math.abs(t))} ${t >= 0 ? "लाभ" : "हानि"} के लिए कुल प्राप्ति होनी चाहिए:`, `ਕੁੱਲ ${pc(Math.abs(t))} ${t >= 0 ? "ਮੁਨਾਫ਼ਾ" : "ਘਾਟਾ"} ਲਈ ਕੁੱਲ ਪ੍ਰਾਪਤੀ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ:`),
     math(`${m(totalCost)}\\times\\frac{${m(100 + t)}}{100}=${m(need)}`),
     T(l, `The first sale already brought in ${rs(s1)}, so the second sale must bring the rest.`, `पहली बिक्री से ${rs(s1)} मिल चुके हैं, इसलिए बाकी दूसरी बिक्री से आना चाहिए।`, `ਪਹਿਲੀ ਵਿਕਰੀ ਤੋਂ ${rs(s1)} ਮਿਲ ਚੁੱਕੇ ਹਨ, ਇਸ ਲਈ ਬਾਕੀ ਦੂਜੀ ਵਿਕਰੀ ਤੋਂ ਆਉਣਾ ਚਾਹੀਦਾ ਹੈ।`),
     math(`${m(need)}-${m(s1)}=${m(s2)}`),
@@ -309,7 +309,7 @@ const recoveryToCost: Composer = (i) => {
   const R = num(v.totalRecovery), t = sgn(v.direction, v.ratePercent), c = (R * 100) / (100 + t);
   if (!hasNum(i.answer, c)) return null;
   return fin([
-    T(l, `A ${pc(Math.abs(t))} ${t >= 0 ? "profit" : "loss"} means the recovery is ${pc(100 + t)} of the effective cost.`, `${pc(Math.abs(t))} ${t >= 0 ? "लाभ" : "हानि"} का अर्थ है कि वसूली प्रभावी लागत का ${pc(100 + t)} है।`, `${pc(Math.abs(t))} ${t >= 0 ? "ਲਾਭ" : "ਹਾਨੀ"} ਦਾ ਮਤਲਬ ਹੈ ਕਿ ਵਸੂਲੀ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਦਾ ${pc(100 + t)} ਹੈ।`),
+    T(l, `A ${pc(Math.abs(t))} ${t >= 0 ? "profit" : "loss"} means the recovery is ${pc(100 + t)} of the effective cost.`, `${pc(Math.abs(t))} ${t >= 0 ? "लाभ" : "हानि"} का अर्थ है कि वसूली प्रभावी लागत का ${pc(100 + t)} है।`, `${pc(Math.abs(t))} ${t >= 0 ? "ਮੁਨਾਫ਼ਾ" : "ਘਾਟਾ"} ਦਾ ਮਤਲਬ ਹੈ ਕਿ ਵਸੂਲੀ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਦਾ ${pc(100 + t)} ਹੈ।`),
     math(`${m(100 + t)}\\%\\ \\times\\ C=${m(R)}`),
     math(`C=\\frac{${m(R)}\\times100}{${m(100 + t)}}=${m(c)}`),
     T(l, `So the effective cost is ${rs(c)}.`, `अतः प्रभावी लागत ${rs(c)} है।`, `ਇਸ ਲਈ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ${rs(c)} ਹੈ।`),
@@ -386,7 +386,7 @@ const requiredFinalRecovery: Composer = (i) => {
   const need = (total * (100 + t)) / 100, ps = prior.reduce((a, b) => a + b, 0), last = need - ps;
   if (!hasNum(i.answer, last)) return null;
   return fin([
-    T(l, `For an overall ${pc(Math.abs(t))} ${t >= 0 ? "profit" : "loss"} on ${rs(total)}, the total recovery must be:`, `${rs(total)} पर कुल ${pc(Math.abs(t))} ${t >= 0 ? "लाभ" : "हानि"} के लिए कुल वसूली होनी चाहिए:`, `${rs(total)} 'ਤੇ ਕੁੱਲ ${pc(Math.abs(t))} ${t >= 0 ? "ਲਾਭ" : "ਹਾਨੀ"} ਲਈ ਕੁੱਲ ਵਸੂਲੀ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ:`),
+    T(l, `For an overall ${pc(Math.abs(t))} ${t >= 0 ? "profit" : "loss"} on ${rs(total)}, the total recovery must be:`, `${rs(total)} पर कुल ${pc(Math.abs(t))} ${t >= 0 ? "लाभ" : "हानि"} के लिए कुल वसूली होनी चाहिए:`, `${rs(total)} 'ਤੇ ਕੁੱਲ ${pc(Math.abs(t))} ${t >= 0 ? "ਮੁਨਾਫ਼ਾ" : "ਘਾਟਾ"} ਲਈ ਕੁੱਲ ਵਸੂਲੀ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ:`),
     math(`${m(total)}\\times\\frac{${m(100 + t)}}{100}=${m(need)}`),
     T(l, `The earlier recoveries already add up to:`, `पहले की वसूलियाँ मिलकर पहले ही हैं:`, `ਪਹਿਲਾਂ ਦੀਆਂ ਵਸੂਲੀਆਂ ਮਿਲ ਕੇ ਪਹਿਲਾਂ ਹੀ ਹਨ:`),
     math(`${prior.map(m).join("+")}=${m(ps)}`),
@@ -401,7 +401,7 @@ const recoveryRate: Composer = (i) => {
   const stmt = /Statement|कथन|ਕਥਨ/.test(answer);
   if (stmt ? !(/2/.test(answer) && !/[13]/.test(answer)) : !hasNum(answer, r)) return null;
   return fin([
-    T(l, `Take the original capital as 100. After a ${pc(x)} loss, what remains is:`, `मूल पूँजी 100 मानें। ${pc(x)} हानि के बाद बचता है:`, `ਅਸਲ ਪੂੰਜੀ 100 ਮੰਨੋ। ${pc(x)} ਹਾਨੀ ਤੋਂ ਬਾਅਦ ਬਚਦਾ ਹੈ:`),
+    T(l, `Take the original capital as 100. After a ${pc(x)} loss, what remains is:`, `मूल पूँजी 100 मानें। ${pc(x)} हानि के बाद बचता है:`, `ਅਸਲ ਪੂੰਜੀ 100 ਮੰਨੋ। ${pc(x)} ਘਾਟਾ ਤੋਂ ਬਾਅਦ ਬਚਦਾ ਹੈ:`),
     math(`100-${m(x)}=${m(rem)}`),
     T(l, `To get back to 100, the remaining ${m(rem)} must grow by ${m(x)}, and this gain is measured on the smaller remaining capital.`, `100 तक लौटने के लिए बचे ${m(rem)} को ${m(x)} बढ़ना होगा, और यह वृद्धि छोटी बची पूँजी पर नापी जाती है।`, `100 ਤੱਕ ਵਾਪਸ ਪਹੁੰਚਣ ਲਈ ਬਚੇ ${m(rem)} ਨੂੰ ${m(x)} ਵਧਣਾ ਹੋਵੇਗਾ, ਅਤੇ ਇਹ ਵਾਧਾ ਛੋਟੀ ਬਚੀ ਪੂੰਜੀ 'ਤੇ ਮਾਪਿਆ ਜਾਂਦਾ ਹੈ।`),
     math(`\\frac{${m(x)}}{${m(rem)}}\\times100=${m(r)}\\%`),
@@ -425,7 +425,7 @@ const targetGross: Composer = (i) => {
   const E = num(v.effectiveCost), t = sgn(v.targetDirection, v.targetRatePercent), c = num(v.commissionPercent), net = (E * (100 + t)) / 100, gp = (net * 100) / (100 - c);
   if (!hasNum(i.answer, gp)) return null;
   return fin([
-    T(l, `For a ${pc(Math.abs(t))} ${t >= 0 ? "profit" : "loss"} on ${rs(E)}, the seller must actually receive:`, `${rs(E)} पर ${pc(Math.abs(t))} ${t >= 0 ? "लाभ" : "हानि"} के लिए विक्रेता को वास्तव में मिलना चाहिए:`, `${rs(E)} 'ਤੇ ${pc(Math.abs(t))} ${t >= 0 ? "ਲਾਭ" : "ਹਾਨੀ"} ਲਈ ਵਿਕਰੇਤਾ ਨੂੰ ਅਸਲ ਵਿੱਚ ਮਿਲਣਾ ਚਾਹੀਦਾ ਹੈ:`),
+    T(l, `For a ${pc(Math.abs(t))} ${t >= 0 ? "profit" : "loss"} on ${rs(E)}, the seller must actually receive:`, `${rs(E)} पर ${pc(Math.abs(t))} ${t >= 0 ? "लाभ" : "हानि"} के लिए विक्रेता को वास्तव में मिलना चाहिए:`, `${rs(E)} 'ਤੇ ${pc(Math.abs(t))} ${t >= 0 ? "ਮੁਨਾਫ਼ਾ" : "ਘਾਟਾ"} ਲਈ ਵਿਕਰੇਤਾ ਨੂੰ ਅਸਲ ਵਿੱਚ ਮਿਲਣਾ ਚਾਹੀਦਾ ਹੈ:`),
     math(`${m(E)}\\times\\frac{${m(100 + t)}}{100}=${m(net)}`),
     T(l, `After the ${pc(c)} commission only ${pc(100 - c)} of the gross price reaches the seller.`, `${pc(c)} कमीशन के बाद सकल मूल्य का केवल ${pc(100 - c)} विक्रेता तक पहुँचता है।`, `${pc(c)} ਕਮੀਸ਼ਨ ਤੋਂ ਬਾਅਦ ਕੁੱਲ ਮੁੱਲ ਦਾ ਸਿਰਫ਼ ${pc(100 - c)} ਵਿਕਰੇਤਾ ਤੱਕ ਪਹੁੰਚਦਾ ਹੈ।`),
     math(`\\frac{${m(net)}\\times100}{${m(100 - c)}}=${m(gp)}`),

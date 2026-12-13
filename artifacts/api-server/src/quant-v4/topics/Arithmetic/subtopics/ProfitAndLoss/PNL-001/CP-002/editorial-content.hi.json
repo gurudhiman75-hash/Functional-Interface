@@ -7,14 +7,14 @@
   "entries": {
     "PNL-QL-037": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:37:ऑनलाइन खरीद",
+        "contextFamily": "apparel offer – blazer",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ऑनलाइन ऑर्डर का अंकित मूल्य ₹{markedPrice} है। इसे {discountPercent}% छूट पर बेचा जाता है।"
+            "content": "एक ब्लेज़र पर ₹{markedPrice} का अंकित मूल्य लिखा है। दुकानदार उस पर {discountPercent}% छूट देकर बेचता है।"
           }
         ],
-        "prompt": "विक्रय मूल्य ज्ञात कीजिए।"
+        "prompt": "विक्रय मूल्य कितना है?"
       },
       "explanation": {
         "opening": "इस प्रश्न में सही आधार चुनना सबसे महत्वपूर्ण है।",
@@ -38,14 +38,14 @@
     },
     "PNL-QL-038": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:38:स्टोर मूल्य-निर्धारण",
+        "contextFamily": "accessory offer – backpack",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{markedPrice} अंकित मूल्य वाली परिधान ₹{sellingPrice} में बेची गई।"
+            "content": "एक बैकपैक पर ₹{markedPrice} का अंकित मूल्य लिखा है और उसे ₹{sellingPrice} में बेचा जाता है।"
           }
         ],
-        "prompt": "छूट प्रतिशत ज्ञात कीजिए।"
+        "prompt": "छूट की दर कितनी है?"
       },
       "explanation": {
         "opening": "गणना शुरू करने से पहले व्यापारिक स्थिति को व्यवस्थित कर लेते हैं।",
@@ -70,14 +70,14 @@
     },
     "PNL-QL-039": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:39:प्रमोशनल बिक्री",
+        "contextFamily": "furniture offer – study table",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "{discountPercent}% छूट देने के बाद इलेक्ट्रॉनिक सामान ₹{sellingPrice} में बेची गई।"
+            "content": "एक स्टडी टेबल अंकित मूल्य पर {discountPercent}% छूट देने के बाद ₹{sellingPrice} में बेचा जाता है।"
           }
         ],
-        "prompt": "उसका अंकित मूल्य ज्ञात कीजिए।"
+        "prompt": "अंकित मूल्य ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "इसे सीधे सूत्र लगाने के बजाय अर्थ समझकर हल करना अधिक सुरक्षित है।",
@@ -101,11 +101,11 @@
     },
     "PNL-QL-040": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:40:रिटेल ऑफर",
+        "contextFamily": "appliance offer – mixer grinder",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{markedPrice} अंकित मूल्य वाली घरेलू उपकरण पर क्रमशः {firstDiscountPercent}% और {secondDiscountPercent}% छूट दी जाती है।"
+            "content": "एक मिक्सर ग्राइंडर पर ₹{markedPrice} का अंकित मूल्य लिखा है। उस पर {firstDiscountPercent}% और {secondDiscountPercent}% की क्रमिक छूट दी जाती है।"
           }
         ],
         "prompt": "अंतिम विक्रय मूल्य ज्ञात कीजिए।"
@@ -137,14 +137,14 @@
     },
     "PNL-QL-041": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:41:छूट अभियान",
+        "contextFamily": "generic offer – article",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "क्रमशः {firstDiscountPercent}% और {secondDiscountPercent}% की छूट दी जाती है।"
+            "content": "एक दुकान {firstDiscountPercent}% और {secondDiscountPercent}% की दो क्रमिक छूटों की घोषणा करती है।"
           }
         ],
-        "prompt": "समतुल्य एकल छूट ज्ञात कीजिए।"
+        "prompt": "इनके बराबर एकल छूट कितनी है?"
       },
       "explanation": {
         "opening": "पहले यह समझते हैं कि दिए गए आंकड़ों के बीच संबंध क्या है।",
@@ -168,14 +168,14 @@
     },
     "PNL-QL-042": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:42:ऑनलाइन खरीद",
+        "contextFamily": "books offer – set of reference books",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{markedPrice} अंकित मूल्य वाली रिटेल उत्पाद पर {discountPercent}% छूट दी जाती है।"
+            "content": "एक संदर्भ-पुस्तक सेट पर ₹{markedPrice} का अंकित मूल्य लिखा है और उसे {discountPercent}% छूट पर बेचा जाता है।"
           }
         ],
-        "prompt": "रुपये में छूट ज्ञात कीजिए।"
+        "prompt": "ग्राहक को कितने रुपये की छूट मिलती है?"
       },
       "explanation": {
         "opening": "इस प्रश्न में सही आधार चुनना सबसे महत्वपूर्ण है।",
@@ -199,14 +199,14 @@
     },
     "PNL-QL-043": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:43:स्टोर मूल्य-निर्धारण",
+        "contextFamily": "appliance offer – mixer grinder (2)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{markedPrice} अंकित मूल्य वाली ऑनलाइन ऑर्डर पर ₹{discountAmount} की छूट दी जाती है।"
+            "content": "₹{markedPrice} अंकित मूल्य वाले एक मिक्सर ग्राइंडर पर ₹{discountAmount} की छूट दी जाती है।"
           }
         ],
-        "prompt": "छूट प्रतिशत ज्ञात कीजिए।"
+        "prompt": "छूट की दर कितनी है?"
       },
       "explanation": {
         "opening": "गणना शुरू करने से पहले व्यापारिक स्थिति को व्यवस्थित कर लेते हैं।",
@@ -230,14 +230,14 @@
     },
     "PNL-QL-044": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:44:प्रमोशनल बिक्री",
+        "contextFamily": "accessory offer – backpack (2)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "परिधान का अंकित मूल्य ₹{markedPrice} है और ₹{discountAmount} की छूट दी जाती है।"
+            "content": "एक बैकपैक पर ₹{markedPrice} का अंकित मूल्य लिखा है। दुकानदार ₹{discountAmount} की छूट देता है।"
           }
         ],
-        "prompt": "विक्रय मूल्य ज्ञात कीजिए।"
+        "prompt": "विक्रय मूल्य कितना है?"
       },
       "explanation": {
         "opening": "इसे सीधे सूत्र लगाने के बजाय अर्थ समझकर हल करना अधिक सुरक्षित है।",
@@ -261,11 +261,11 @@
     },
     "PNL-QL-045": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:45:रिटेल ऑफर",
+        "contextFamily": "generic offer – article (2)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "दो क्रमिक छूटों में पहली छूट {knownDiscountPercent}% है और समतुल्य छूट {equivalentDiscountPercent}% है।"
+            "content": "दो क्रमिक छूटें मिलकर {equivalentDiscountPercent}% की एकल छूट के बराबर हैं। पहली छूट {knownDiscountPercent}% है।"
           }
         ],
         "prompt": "दूसरी छूट ज्ञात कीजिए।"
@@ -295,14 +295,14 @@
     },
     "PNL-QL-046": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:46:छूट अभियान",
+        "contextFamily": "electronics offer – smartphone",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{markedPrice} अंकित मूल्य वाली घरेलू उपकरण पर एक दुकान {singleDiscountPercent}% की एकल छूट देती है, जबकि दूसरी दुकान {firstDiscountPercent}% और {secondDiscountPercent}% की क्रमिक छूट देती है।"
+            "content": "एक स्मार्टफोन पर ₹{markedPrice} का अंकित मूल्य लिखा है। एक दुकान {singleDiscountPercent}% छूट देती है और दूसरी दुकान {firstDiscountPercent}% तथा {secondDiscountPercent}% की क्रमिक छूट देती है।"
           }
         ],
-        "prompt": "बेहतर प्रस्ताव और अंतर ज्ञात कीजिए।"
+        "prompt": "कौन-सा प्रस्ताव बेहतर है और कितना?"
       },
       "explanation": {
         "opening": "पहले यह समझते हैं कि दिए गए आंकड़ों के बीच संबंध क्या है।",
@@ -329,18 +329,14 @@
     },
     "PNL-QL-047": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:47:ऑनलाइन खरीद",
+        "contextFamily": "travel offer – travel suitcase",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "एक दुकानदार पैक किया हुआ उत्पाद को क्रय मूल्य से {markupPercent}% अधिक अंकित करता है और {discountPercent}% छूट देता है।"
-          },
-          {
-            "type": "paragraph",
-            "content": "वस्तु का वास्तविक क्रय मूल्य ₹{costPrice} है।"
+            "content": "एक दुकानदार एक ट्रैवल सूटकेस ₹{costPrice} में खरीदकर लागत से {markupPercent}% अधिक मूल्य अंकित करता है और फिर {discountPercent}% छूट देता है।"
           }
         ],
-        "prompt": "लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+        "prompt": "उसका लाभ या हानि प्रतिशत ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "इस प्रश्न में सही आधार चुनना सबसे महत्वपूर्ण है।",
@@ -369,14 +365,14 @@
     },
     "PNL-QL-048": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:48:स्टोर मूल्य-निर्धारण",
+        "contextFamily": "accessory offer – backpack (3)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{costPrice} क्रय मूल्य वाली रिटेल उत्पाद को {markupPercent}% अधिक अंकित कर {discountPercent}% छूट पर बेचा जाता है।"
+            "content": "एक दुकानदार एक बैकपैक ₹{costPrice} में खरीदकर लागत से {markupPercent}% अधिक मूल्य अंकित करता है और {discountPercent}% छूट देकर बेचता है।"
           }
         ],
-        "prompt": "लाभ या हानि ज्ञात कीजिए।"
+        "prompt": "उसका लाभ या हानि रुपयों में ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "गणना शुरू करने से पहले व्यापारिक स्थिति को व्यवस्थित कर लेते हैं।",
@@ -405,14 +401,14 @@
     },
     "PNL-QL-049": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:49:प्रमोशनल बिक्री",
+        "contextFamily": "cooler offer – air cooler",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ऑनलाइन ऑर्डर का क्रय मूल्य ₹{costPrice} और अंकित मूल्य ₹{markedPrice} है।"
+            "content": "एक विक्रेता को एक एयर कूलर ₹{costPrice} में पड़ता है और उस पर ₹{markedPrice} अंकित है।"
           }
         ],
-        "prompt": "{targetRatePercent}% {targetDirection} के लिए आवश्यक छूट ज्ञात कीजिए।"
+        "prompt": "{targetRatePercent}% {targetDirection} के लिए उसे कितनी छूट देनी चाहिए?"
       },
       "explanation": {
         "opening": "इसे सीधे सूत्र लगाने के बजाय अर्थ समझकर हल करना अधिक सुरक्षित है।",
@@ -439,14 +435,14 @@
     },
     "PNL-QL-050": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:50:रिटेल ऑफर",
+        "contextFamily": "generic offer – article (3)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "वस्तु का क्रय मूल्य ₹{costPrice} है।"
+            "content": "एक थोक व्यापारी शर्टों का एक कार्टन ₹{costPrice} में खरीदता है। {discountPercent}% छूट देने के बाद वह कुल {targetRatePercent}% {targetDirection} चाहता है।"
           }
         ],
-        "prompt": "{discountPercent}% छूट देने के बाद {targetRatePercent}% {targetDirection} के लिए आवश्यक अंकन प्रतिशत ज्ञात कीजिए।"
+        "prompt": "उसे कार्टन का मूल्य लागत से कितने प्रतिशत अधिक अंकित करना चाहिए?"
       },
       "explanation": {
         "opening": "आइए प्रश्न को छोटे और स्पष्ट चरणों में हल करें।",
@@ -473,11 +469,11 @@
     },
     "PNL-QL-051": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:51:छूट अभियान",
+        "contextFamily": "apparel offer – blazer (2)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "एक दुकान समान इलेक्ट्रॉनिक सामानओं पर {paidUnits} खरीदें, {freeUnits} मुफ्त पाएं प्रस्ताव देती है।"
+            "content": "एक दुकान एक जैसी शर्टों पर “{paidUnits} खरीदें, {freeUnits} मुफ़्त पाएँ” का प्रस्ताव देती है।"
           }
         ],
         "prompt": "समतुल्य छूट प्रतिशत ज्ञात कीजिए।"
@@ -508,14 +504,14 @@
     },
     "PNL-QL-052": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:52:ऑनलाइन खरीद",
+        "contextFamily": "apparel offer – blazer (3)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "प्रत्येक घरेलू उपकरण का अंकित मूल्य ₹{unitMarkedPrice} है।"
+            "content": "हर शर्ट पर ₹{unitMarkedPrice} का अंकित मूल्य है। एक स्टोर “{paidUnits} खरीदें, {freeUnits} मुफ़्त पाएँ” का प्रस्ताव देता है।"
           }
         ],
-        "prompt": "{paidUnits} खरीदें, {freeUnits} मुफ्त पाएं प्रस्ताव में प्रति घरेलू उपकरण प्रभावी मूल्य ज्ञात कीजिए।"
+        "prompt": "प्रति शर्ट प्रभावी मूल्य कितना है?"
       },
       "explanation": {
         "opening": "इस प्रश्न में सही आधार चुनना सबसे महत्वपूर्ण है।",
@@ -543,14 +539,14 @@
     },
     "PNL-QL-053": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:53:स्टोर मूल्य-निर्धारण",
+        "contextFamily": "appliance offer – mixer grinder (3)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ग्राहक ₹{billedPrice} का भुगतान करता है और बाद में ₹{cashbackAmount} कैशबैक प्राप्त करता है।"
+            "content": "एक ग्राहक एक मिक्सर ग्राइंडर के लिए ₹{billedPrice} देता है और बाद में उसे ₹{cashbackAmount} का कैशबैक मिलता है।"
           }
         ],
-        "prompt": "प्रभावी लागत ज्ञात कीजिए।"
+        "prompt": "खरीद की प्रभावी लागत कितनी है?"
       },
       "explanation": {
         "opening": "गणना शुरू करने से पहले व्यापारिक स्थिति को व्यवस्थित कर लेते हैं।",
@@ -574,14 +570,14 @@
     },
     "PNL-QL-054": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:54:प्रमोशनल बिक्री",
+        "contextFamily": "electronics offer – smartphone (2)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{billedPrice} के भुगतान पर {cashbackPercent}% कैशबैक मिलता है।"
+            "content": "एक ग्राहक एक स्मार्टफोन के लिए ₹{billedPrice} देता है और बिल की {cashbackPercent}% राशि कैशबैक के रूप में वापस पाता है।"
           }
         ],
-        "prompt": "प्रभावी लागत ज्ञात कीजिए।"
+        "prompt": "प्रभावी लागत कितनी है?"
       },
       "explanation": {
         "opening": "इसे सीधे सूत्र लगाने के बजाय अर्थ समझकर हल करना अधिक सुरक्षित है।",
@@ -605,14 +601,14 @@
     },
     "PNL-QL-055": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:55:रिटेल ऑफर",
+        "contextFamily": "furniture offer – study table (2)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{markedPrice} अंकित मूल्य वाली ऑनलाइन ऑर्डर पर {discountPercent}% छूट और ₹{couponAmount} का कूपन लागू होता है।"
+            "content": "₹{markedPrice} अंकित मूल्य वाला एक स्टडी टेबल {discountPercent}% छूट पर बिकता है और ग्राहक छूट के बाद के मूल्य पर ₹{couponAmount} का कूपन भी लगाता है।"
           }
         ],
-        "prompt": "प्रभावी मूल्य ज्ञात कीजिए।"
+        "prompt": "प्रभावी मूल्य कितना है?"
       },
       "explanation": {
         "opening": "आइए प्रश्न को छोटे और स्पष्ट चरणों में हल करें।",
@@ -639,14 +635,14 @@
     },
     "PNL-QL-056": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:56:छूट अभियान",
+        "contextFamily": "travel offer – travel suitcase (2)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{markedPrice} की परिधान पर एक विक्रेता {discountPercent}% छूट और दूसरा ₹{cashbackAmount} कैशबैक देता है।"
+            "content": "एक ट्रैवल सूटकेस पर ₹{markedPrice} का अंकित मूल्य लिखा है। दुकान A {discountPercent}% छूट देती है, जबकि दुकान B अंकित मूल्य पर ₹{cashbackAmount} का कैशबैक देती है।"
           }
         ],
-        "prompt": "बेहतर प्रस्ताव और अंतर ज्ञात कीजिए।"
+        "prompt": "किस प्रस्ताव में प्रभावी लागत कम है और कितनी?"
       },
       "explanation": {
         "opening": "पहले यह समझते हैं कि दिए गए आंकड़ों के बीच संबंध क्या है।",
@@ -673,14 +669,14 @@
     },
     "PNL-QL-057": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:57:ऑनलाइन खरीद",
+        "contextFamily": "apparel offer – blazer (4)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{markedPrice} अंकित मूल्य वाली इलेक्ट्रॉनिक सामान पर {firstDiscountPercent}%, {secondDiscountPercent}% और {thirdDiscountPercent}% क्रमिक छूट दी जाती है।"
+            "content": "₹{markedPrice} अंकित मूल्य वाले एक ब्लेज़र पर {firstDiscountPercent}%, {secondDiscountPercent}% और {thirdDiscountPercent}% की तीन क्रमिक छूटें दी जाती हैं।"
           }
         ],
-        "prompt": "अंतिम विक्रय मूल्य ज्ञात कीजिए।"
+        "prompt": "अंतिम विक्रय मूल्य कितना है?"
       },
       "explanation": {
         "opening": "इस प्रश्न में सही आधार चुनना सबसे महत्वपूर्ण है।",
@@ -708,14 +704,14 @@
     },
     "PNL-QL-058": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:58:स्टोर मूल्य-निर्धारण",
+        "contextFamily": "electronics offer – smartphone (3)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{couponAmount} का कूपन कम से कम ₹{minimumSpend} के बिल पर लागू है।"
+            "content": "एक स्टोर कम से कम ₹{minimumSpend} के बिल पर ₹{couponAmount} का कूपन देता है।"
           }
         ],
-        "prompt": "₹{billedPrice} के बिल पर पात्रता और प्रभावी मूल्य ज्ञात कीजिए।"
+        "prompt": "₹{billedPrice} के बिल पर क्या कूपन लागू होगा, और अंत में कितनी राशि देनी होगी?"
       },
       "explanation": {
         "opening": "गणना शुरू करने से पहले व्यापारिक स्थिति को व्यवस्थित कर लेते हैं।",
@@ -742,14 +738,14 @@
     },
     "PNL-QL-059": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:59:प्रमोशनल बिक्री",
+        "contextFamily": "accessory offer – backpack (4)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{markedPrice} की पैक किया हुआ उत्पाद पर पहले {discountPercent}% छूट और फिर घटे मूल्य पर {couponPercent}% कूपन लगाया गया।"
+            "content": "₹{markedPrice} अंकित मूल्य वाले एक बैकपैक पर {discountPercent}% छूट मिलती है और फिर छूट के बाद के मूल्य पर {couponPercent}% का कूपन लगता है।"
           }
         ],
-        "prompt": "प्रभावी मूल्य ज्ञात कीजिए।"
+        "prompt": "प्रभावी मूल्य कितना है?"
       },
       "explanation": {
         "opening": "इसे सीधे सूत्र लगाने के बजाय अर्थ समझकर हल करना अधिक सुरक्षित है।",
@@ -776,14 +772,14 @@
     },
     "PNL-QL-060": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:60:रिटेल ऑफर",
+        "contextFamily": "electronics offer – smartphone (4)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{billedPrice} के बिल पर {cashbackPercent}% कैशबैक मिलता है, अधिकतम ₹{cashbackCap} तक।"
+            "content": "एक स्मार्टफोन के लिए ₹{billedPrice} के भुगतान पर {cashbackPercent}% कैशबैक मिलता है, जो अधिकतम ₹{cashbackCap} तक सीमित है।"
           }
         ],
-        "prompt": "कैशबैक और प्रभावी लागत ज्ञात कीजिए।"
+        "prompt": "कितना कैशबैक मिलेगा और प्रभावी लागत कितनी होगी?"
       },
       "explanation": {
         "opening": "आइए प्रश्न को छोटे और स्पष्ट चरणों में हल करें।",
@@ -810,14 +806,14 @@
     },
     "PNL-QL-061": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:61:छूट अभियान",
+        "contextFamily": "electronics offer – smartphone (5)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{markedPrice} की ऑनलाइन ऑर्डर पर {discountPercent}% छूट और मूल अंकित मूल्य पर {cashbackPercent}% कैशबैक, अधिकतम ₹{cashbackCap}, मिलता है।"
+            "content": "₹{markedPrice} अंकित मूल्य वाला एक स्मार्टफोन {discountPercent}% छूट पर बिकता है। फिर खरीदार को अंकित मूल्य पर {cashbackPercent}% कैशबैक मिलता है, अधिकतम ₹{cashbackCap} तक।"
           }
         ],
-        "prompt": "बिल मूल्य, कैशबैक और प्रभावी लागत ज्ञात कीजिए।"
+        "prompt": "बिल की राशि, कैशबैक और प्रभावी लागत ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "पहले यह समझते हैं कि दिए गए आंकड़ों के बीच संबंध क्या है।",
@@ -844,14 +840,14 @@
     },
     "PNL-QL-062": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:62:ऑनलाइन खरीद",
+        "contextFamily": "generic offer – article (4)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "छूट अंकित मूल्य का {fractionNumerator}/{fractionDenominator} है।"
+            "content": "एक दुकान किसी वस्तु के अंकित मूल्य का {fractionNumerator}/{fractionDenominator} भाग घटा देती है।"
           }
         ],
-        "prompt": "छूट प्रतिशत ज्ञात कीजिए।"
+        "prompt": "छूट प्रतिशत कितना है?"
       },
       "explanation": {
         "opening": "इस प्रश्न में सही आधार चुनना सबसे महत्वपूर्ण है।",
@@ -878,14 +874,14 @@
     },
     "PNL-QL-063": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:63:स्टोर मूल्य-निर्धारण",
+        "contextFamily": "generic offer – article (5)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "भुगतान किए गए मूल्य और अंकित मूल्य का अनुपात {paidPart}:{markedPart} है।"
+            "content": "एक वस्तु के चुकाए गए मूल्य और अंकित मूल्य का अनुपात {paidPart}:{markedPart} है।"
           }
         ],
-        "prompt": "छूट प्रतिशत ज्ञात कीजिए।"
+        "prompt": "कितने प्रतिशत छूट दी गई?"
       },
       "explanation": {
         "opening": "गणना शुरू करने से पहले व्यापारिक स्थिति को व्यवस्थित कर लेते हैं।",
@@ -912,14 +908,14 @@
     },
     "PNL-QL-064": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:64:प्रमोशनल बिक्री",
+        "contextFamily": "appliance offer – mixer grinder (4)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{billedPrice} के बिल पर दुकान A {discountPercent}% छूट देती है। दुकान B ₹{couponAmount} का कूपन देती है जो ₹{minimumSpend} से लागू है।"
+            "content": "एक मिक्सर ग्राइंडर के ₹{billedPrice} के बिल पर दुकान A {discountPercent}% छूट देती है और दुकान B ₹{minimumSpend} या अधिक के बिल पर मान्य ₹{couponAmount} का कूपन देती है।"
           }
         ],
-        "prompt": "पात्र बेहतर प्रस्ताव और अंतर ज्ञात कीजिए।"
+        "prompt": "पात्र प्रस्तावों में कौन-सा बेहतर है और कितना?"
       },
       "explanation": {
         "opening": "इसे सीधे सूत्र लगाने के बजाय अर्थ समझकर हल करना अधिक सुरक्षित है।",
@@ -946,24 +942,24 @@
     },
     "PNL-QL-065": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:65:रिटेल ऑफर",
+        "contextFamily": "appliance offer – mixer grinder (5)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "तालिका में ₹{markedPrice} अंकित मूल्य वाली पैक किया हुआ उत्पाद के प्रस्ताव दिए हैं।"
+            "content": "एक मिक्सर ग्राइंडर का अंकित मूल्य ₹{markedPrice} है। तीन दुकानें इसे नीचे दी गई क्रमिक छूटों पर देती हैं।"
           },
           {
             "type": "table",
-            "caption": "दिए गए व्यावसायिक आंकड़े",
+            "caption": "प्रस्ताव",
             "columns": [
-              "ऑफर",
+              "प्रस्ताव",
               "पहली छूट",
               "दूसरी छूट"
             ],
             "rowSource": "offerTable"
           }
         ],
-        "prompt": "प्रस्ताव {selectedOffer} का विक्रय मूल्य ज्ञात कीजिए।"
+        "prompt": "प्रस्ताव {selectedOffer} के अनुसार विक्रय मूल्य कितना है?"
       },
       "explanation": {
         "opening": "आइए प्रश्न को छोटे और स्पष्ट चरणों में हल करें।",
@@ -991,19 +987,14 @@
     },
     "PNL-QL-066": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:66:छूट अभियान",
+        "contextFamily": "travel offer – travel suitcase (3)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "एक विक्रेता रिटेल उत्पाद ₹{costPrice} में खरीदता है, {markupPercent}% अधिक अंकित करता है और {discountPercent}% छूट देता है।"
-          },
-          {
-            "type": "caselet",
-            "title": "व्यावसायिक केसलेट",
-            "paragraphSource": "caseletData"
+            "content": "एक खुदरा विक्रेता एक ट्रैवल सूटकेस ₹{costPrice} में खरीदता है। वह अंकित मूल्य लागत से {markupPercent}% अधिक रखता है और विज्ञापित {discountPercent}% छूट अंकित मूल्य पर देता है।"
           }
         ],
-        "prompt": "लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+        "prompt": "उसका लाभ या हानि प्रतिशत ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "पहले यह समझते हैं कि दिए गए आंकड़ों के बीच संबंध क्या है।",
@@ -1032,22 +1023,22 @@
     },
     "PNL-QL-067": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:67:ऑनलाइन खरीद",
+        "contextFamily": "generic offer – article (6)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "{firstDiscountPercent}% और {secondDiscountPercent}% क्रमिक छूट दी गई।"
+            "content": "एक स्टोर अपने सामान पर {firstDiscountPercent}% और {secondDiscountPercent}% की क्रमिक छूटों की घोषणा करता है।"
           },
           {
             "type": "statements",
-            "lead": "निम्न कथनों पर विचार कीजिए:",
+            "lead": "इन दो कथनों को पढ़िए:",
             "statements": [
-              "क्रमिक प्रतिशतों को सीधे जोड़ना पर्याप्त है।",
-              "हर प्रतिशत पिछले चरण से बने नए मूल्य पर लागू होता है।"
+              "समतुल्य एकल छूट दोनों छूट-दरों का योग होती है।",
+              "दूसरी छूट पहली छूट के बाद बचे मूल्य पर निकाली जाती है।"
             ]
           }
         ],
-        "prompt": "समतुल्य छूट के बारे में सही कथन चुनिए।"
+        "prompt": "समतुल्य छूट के बारे में कौन-सा कथन सही है?"
       },
       "explanation": {
         "opening": "इस प्रश्न में सही आधार चुनना सबसे महत्वपूर्ण है।",
@@ -1071,11 +1062,11 @@
     },
     "PNL-QL-068": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:68:स्टोर मूल्य-निर्धारण",
+        "contextFamily": "generic offer – article (7)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "अंकित मूल्य {markedPriceExpression} और विक्रय मूल्य {sellingPriceExpression} है।"
+            "content": "एक वस्तु का अंकित मूल्य और विक्रय मूल्य नीचे दिए गए रूप में हैं, जहाँ x रुपयों में एक धनात्मक संख्या है।"
           },
           {
             "type": "equation",
@@ -1107,14 +1098,14 @@
     },
     "PNL-QL-069": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:69:प्रमोशनल बिक्री",
+        "contextFamily": "furniture offer – study table (3)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{markedPrice} अंकित मूल्य वाली इलेक्ट्रॉनिक सामान पर {discountPercent}% छूट और ₹{couponAmount} का कूपन उपलब्ध है।"
+            "content": "एक स्टडी टेबल पर ₹{markedPrice} का अंकित मूल्य लिखा है। {discountPercent}% की छूट और ₹{couponAmount} का सीधा कूपन उपलब्ध हैं।"
           }
         ],
-        "prompt": "छूट-फिर-कूपन और कूपन-फिर-छूट की तुलना कर बेहतर क्रम और मूल्य अंतर ज्ञात कीजिए।"
+        "prompt": "छूट-फिर-कूपन और कूपन-फिर-छूट की तुलना कीजिए और बेहतर क्रम तथा मूल्य का अंतर ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "इसे सीधे सूत्र लगाने के बजाय अर्थ समझकर हल करना अधिक सुरक्षित है।",
@@ -1141,15 +1132,15 @@
     },
     "PNL-QL-070": {
       "stem": {
-        "contextFamily": "hi:PNL-CP-002:70:कथनों की पर्याप्त जानकारी",
+        "contextFamily": "cooler offer – air cooler (2)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "मांगे गए लाभ या हानि के लिए आवश्यक छूट ज्ञात करनी है।"
+            "content": "एक विक्रेता जानना चाहता है कि लक्ष्य लाभ या हानि पाने के लिए उसे एक एयर कूलर पर कितनी छूट देनी होगी।"
           },
           {
             "type": "data_sufficiency",
-            "question": "क्या दिए गए कथनों से आवश्यक छूट निश्चित रूप से ज्ञात की जा सकती है?",
+            "question": "क्या आवश्यक छूट निश्चित रूप से ज्ञात की जा सकती है?",
             "statements": [
               "{statementOne}",
               "{statementTwo}"
@@ -1157,7 +1148,7 @@
             "answerScheme": "STANDARD_TWO_STATEMENT"
           }
         ],
-        "prompt": "तय कीजिए कि कोई एक कथन पर्याप्त है या दोनों कथनों को साथ लेना आवश्यक है।"
+        "prompt": "चुनिए कि कोई एक कथन पर्याप्त है या दोनों कथन साथ लेने पड़ेंगे।"
       },
       "explanation": {
         "opening": "पहले दोनों कथनों को अलग-अलग जाँचें, फिर जरूरत होने पर उन्हें साथ लें।",

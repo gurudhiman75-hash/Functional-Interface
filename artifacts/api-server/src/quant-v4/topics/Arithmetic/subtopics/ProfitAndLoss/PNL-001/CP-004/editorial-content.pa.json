@@ -11,10 +11,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A ਨੇ ਸਪਲਾਈ ਬੈਚ ₹{initialCostPrice} ਵਿੱਚ ਖਰੀਦੀ ਅਤੇ B ਨੂੰ {firstRatePercent}% {firstDirection} 'ਤੇ ਵੇਚੀ। B ਨੇ ਇਸਨੂੰ C ਨੂੰ {secondRatePercent}% {secondDirection} 'ਤੇ ਵੇਚ ਦਿੱਤਾ।"
+            "content": "ਇੱਕ ਕੱਪੜਾ ਥੋਕ ਵਿਕਰੇਤਾ ਕੱਪੜੇ ਦੀ ਇੱਕ ਖੇਪ ₹{initialCostPrice} ਵਿੱਚ ਖਰੀਦ ਕੇ ਵਿਤਰਕ ਨੂੰ ਵੇਚਦਾ ਹੈ, ਇਸ ਵਿਕਰੀ 'ਤੇ {firstRatePercent}% {firstDirection} ਹੁੰਦਾ ਹੈ। ਵਿਤਰਕ ਇਹੀ ਖੇਪ ਪਰਚੂਨ ਵਿਕਰੇਤਾ ਨੂੰ ਵੇਚਦਾ ਹੈ ਅਤੇ ਉਸ 'ਤੇ {secondRatePercent}% {secondDirection} ਹੁੰਦਾ ਹੈ।"
           }
         ],
-        "prompt": "C ਵੱਲੋਂ ਅਦਾ ਕੀਤਾ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਪਰਚੂਨ ਵਿਕਰੇਤਾ ਕਿੰਨਾ ਮੁੱਲ ਅਦਾ ਕਰਦਾ ਹੈ?"
       },
       "explanation": {
         "opening": "ਆਓ ਪ੍ਰਸ਼ਨ ਨੂੰ ਛੋਟੇ ਅਤੇ ਸਪਸ਼ਟ ਪੜਾਅਵਾਂ ਵਿੱਚ ਹੱਲ ਕਰੀਏ।",
@@ -44,10 +44,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A ਨੇ ਵਪਾਰਕ ਖੇਪ ₹{initialCostPrice} ਵਿੱਚ ਖਰੀਦੀ। A ਨੇ B ਨੂੰ {firstRatePercent}% {firstDirection}, B ਨੇ C ਨੂੰ {secondRatePercent}% {secondDirection}, ਅਤੇ C ਨੇ D ਨੂੰ {thirdRatePercent}% {thirdDirection} 'ਤੇ ਵੇਚਿਆ।"
+            "content": "ਇੱਕ ਇਲੈਕਟ੍ਰਾਨਿਕਸ ਆਯਾਤਕ ₹{initialCostPrice} ਵਿੱਚ ਸਾਮਾਨ ਦੀ ਇੱਕ ਖੇਪ ਖਰੀਦਦਾ ਹੈ। ਉਹ ਇਸ ਨੂੰ ਰਾਸ਼ਟਰੀ ਵਿਤਰਕ ਨੂੰ ਵੇਚਦਾ ਹੈ ਅਤੇ ਉਸ 'ਤੇ {firstRatePercent}% {firstDirection} ਹੁੰਦਾ ਹੈ; ਵਿਤਰਕ ਇਸ ਨੂੰ ਸ਼ਹਿਰ ਦੇ ਥੋਕ ਵਿਕਰੇਤਾ ਨੂੰ ਵੇਚਦਾ ਹੈ ਅਤੇ ਉਸ 'ਤੇ {secondRatePercent}% {secondDirection} ਹੁੰਦਾ ਹੈ; ਥੋਕ ਵਿਕਰੇਤਾ ਇਸ ਨੂੰ ਪਰਚੂਨ ਵਿਕਰੇਤਾ ਨੂੰ ਵੇਚਦਾ ਹੈ ਅਤੇ ਉਸ 'ਤੇ {thirdRatePercent}% {thirdDirection} ਹੁੰਦਾ ਹੈ।"
           }
         ],
-        "prompt": "D ਵੱਲੋਂ ਅਦਾ ਕੀਤਾ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਪਰਚੂਨ ਵਿਕਰੇਤਾ ਕਿੰਨਾ ਮੁੱਲ ਅਦਾ ਕਰਦਾ ਹੈ?"
       },
       "explanation": {
         "opening": "ਪਹਿਲਾਂ ਸਮਝੀਏ ਕਿ ਦਿੱਤੇ ਅੰਕੜਿਆਂ ਵਿਚਕਾਰ ਸੰਬੰਧ ਕੀ ਹੈ।",
@@ -78,10 +78,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A ਨੇ ਵੰਡ ਲਾਟ B ਨੂੰ {firstRatePercent}% {firstDirection} 'ਤੇ ਵੇਚੀ ਅਤੇ B ਨੇ ਇਸਨੂੰ C ਨੂੰ {secondRatePercent}% {secondDirection} 'ਤੇ ਵੇਚ ਦਿੱਤਾ।"
+            "content": "ਇੱਕ ਪ੍ਰਕਾਸ਼ਕ ਕਿਤਾਬਾਂ ਦੀ ਇੱਕ ਖੇਪ ਵਿਤਰਕ ਨੂੰ ਵੇਚਦਾ ਹੈ ਅਤੇ ਉਸ 'ਤੇ {firstRatePercent}% {firstDirection} ਹੁੰਦਾ ਹੈ। ਵਿਤਰਕ ਇਹ ਖੇਪ ਕਿਤਾਬ-ਵਿਕਰੇਤਾ ਨੂੰ ਵੇਚਦਾ ਹੈ ਅਤੇ ਉਸ 'ਤੇ {secondRatePercent}% {secondDirection} ਹੁੰਦਾ ਹੈ। ਕਿਤਾਬ-ਵਿਕਰੇਤਾ ₹{finalSellingPrice} ਅਦਾ ਕਰਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਜੇ C ਨੇ ₹{finalSellingPrice} ਅਦਾ ਕੀਤੇ, ਤਾਂ A ਦਾ ਮੂਲ ਖਰੀਦ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਪ੍ਰਕਾਸ਼ਕ ਦੀ ਉਸ ਖੇਪ 'ਤੇ ਮੂਲ ਲਾਗਤ ਕਿੰਨੀ ਸੀ?"
       },
       "explanation": {
         "opening": "ਇਸ ਪ੍ਰਸ਼ਨ ਵਿੱਚ ਸਹੀ ਆਧਾਰ ਚੁਣਨਾ ਸਭ ਤੋਂ ਮਹੱਤਵਪੂਰਨ ਹੈ।",
@@ -111,10 +111,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਮਾਲ ਦੀ ਖੇਪ ਲਗਾਤਾਰ {firstRatePercent}% {firstDirection}, {secondRatePercent}% {secondDirection} ਅਤੇ {thirdRatePercent}% {thirdDirection} 'ਤੇ ਵੇਚੀ ਗਈ।"
+            "content": "ਇੱਕ ਪੁਰਾਣੀ ਗੱਡੀ ਤਿੰਨ ਲਗਾਤਾਰ ਵਿਕਰੀਆਂ ਵਿੱਚ ਹੱਥ ਬਦਲਦੀ ਹੈ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ {firstRatePercent}% {firstDirection}, {secondRatePercent}% {secondDirection} ਅਤੇ {thirdRatePercent}% {thirdDirection} ਹੁੰਦਾ ਹੈ। ਆਖ਼ਰੀ ਖਰੀਦਦਾਰ ₹{finalSellingPrice} ਅਦਾ ਕਰਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਜੇ ਅੰਤਿਮ ਖਰੀਦਦਾਰ ਨੇ ₹{finalSellingPrice} ਅਦਾ ਕੀਤੇ, ਤਾਂ ਪਹਿਲੇ ਵੇਚਣ ਵਾਲੇ ਦਾ ਖਰੀਦ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਪਹਿਲੇ ਮਾਲਕ ਦਾ ਮੂਲ ਖਰੀਦ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਗਣਨਾ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਵਪਾਰਕ ਸਥਿਤੀ ਨੂੰ ਢੰਗ ਨਾਲ ਲਗਾ ਲਵੋ।",
@@ -144,10 +144,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{initialCostPrice} ਵਿੱਚ ਖਰੀਦੀ ਉਪਕਰਣਾਂ ਦਾ ਲਾਟ ਇਨ੍ਹਾਂ ਲੈਣ-ਦੇਣਾਂ ਵਿਚੋਂ ਲੰਘਦੀ ਹੈ: {stages}।"
+            "content": "ਇੱਕ ਖੇਤੀ ਉਪਕਰਣ ₹{initialCostPrice} ਵਿੱਚ ਖਰੀਦਿਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਫਿਰ ਇਨ੍ਹਾਂ ਮੁੜ-ਵਿਕਰੀ ਪੜਾਵਾਂ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ: {stages}।"
           }
         ],
-        "prompt": "ਲੈਣ-ਦੇਣ {afterStage} ਤੋਂ ਤੁਰੰਤ ਬਾਅਦ ਇਸਦਾ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਲੈਣ-ਦੇਣ {afterStage} ਤੋਂ ਤੁਰੰਤ ਬਾਅਦ ਇਸ ਦਾ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਸਿਰਫ਼ ਫਾਰਮੂਲਾ ਲਗਾਉਣ ਦੀ ਬਜਾਇ ਅਰਥ ਸਮਝ ਕੇ ਹੱਲ ਕਰਨਾ ਜ਼ਿਆਦਾ ਸੁਰੱਖਿਅਤ ਹੈ।",
@@ -176,10 +176,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਥੋਕ ਪੈਕੇਜ ਇਨ੍ਹਾਂ ਪੜਾਅਵਾਂ ਵਿੱਚ ਲਗਾਤਾਰ ਵੇਚੀ ਜਾਂਦੀ ਹੈ: {stages}।"
+            "content": "ਇੱਕ ਫ਼ਰਨੀਚਰ ਸੈੱਟ ਕਈ ਵਾਰ ਵਿਕਦਾ ਹੈ ਅਤੇ ਉਸ ਦੇ ਪੜਾਅ ਇਹ ਹਨ: {stages}।"
           }
         ],
-        "prompt": "ਪਹਿਲੀ ਖਰੀਦ ਤੋਂ ਅੰਤਿਮ ਵਿਕਰੀ ਤੱਕ ਕੁੱਲ ਲਾਭ ਜਾਂ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਪਹਿਲੀ ਖਰੀਦ ਤੋਂ ਅੰਤਿਮ ਵਿਕਰੀ ਤੱਕ ਕੁੱਲ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਆਓ ਪ੍ਰਸ਼ਨ ਨੂੰ ਛੋਟੇ ਅਤੇ ਸਪਸ਼ਟ ਪੜਾਅਵਾਂ ਵਿੱਚ ਹੱਲ ਕਰੀਏ।",
@@ -210,10 +210,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A {firstRatePercent}% {firstDirection}, B {secondRatePercent}% {secondDirection} ਅਤੇ C {thirdRatePercent}% {thirdDirection} 'ਤੇ ਵੇਚਦੇ ਹਨ।"
+            "content": "ਦਵਾਈਆਂ ਦੀ ਇੱਕ ਖੇਪ ਨਿਰਮਾਤਾ, ਵਿਤਰਕ ਅਤੇ ਸਟਾਕਿਸਟ ਕ੍ਰਮਵਾਰ ਵੇਚਦੇ ਹਨ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ {firstRatePercent}% {firstDirection}, {secondRatePercent}% {secondDirection} ਅਤੇ {thirdRatePercent}% {thirdDirection} ਹੁੰਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਮੂਲ ਲਾਗਤ ਤੋਂ ਅੰਤਿਮ ਵਿਕਰੀ ਤੱਕ ਕੁੱਲ ਲਾਭ ਜਾਂ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਨਿਰਮਾਤਾ ਦੀ ਮੂਲ ਲਾਗਤ ਦੇ ਮੁਕਾਬਲੇ ਕੁੱਲ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਪਹਿਲਾਂ ਸਮਝੀਏ ਕਿ ਦਿੱਤੇ ਅੰਕੜਿਆਂ ਵਿਚਕਾਰ ਸੰਬੰਧ ਕੀ ਹੈ।",
@@ -243,10 +243,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਵਪਾਰਕ ਖੇਪ ₹{initialCostPrice} ਵਿੱਚ ਖਰੀਦੀ ਗਈ ਅਤੇ ਅੰਤ ਵਿੱਚ ₹{finalSellingPrice} ਵਿੱਚ ਵੇਚੀ ਗਈ। ਜਾਣੇ ਹੋਏ ਪੜਾਅ ਹਨ: {knownStages}, ਅਤੇ ਗੁੰਮ ਪੜਾਅ {missingDirection} ਹੈ।"
+            "content": "ਇੱਕ ਉਦਯੋਗਿਕ ਪੰਪ ₹{initialCostPrice} ਵਿੱਚ ਖਰੀਦਿਆ ਗਿਆ ਅਤੇ ਅੰਤ ਵਿੱਚ ਗਾਹਕ ਨੂੰ ₹{finalSellingPrice} ਵਿੱਚ ਮਿਲਿਆ। ਜਾਣੇ ਮੁੜ-ਵਿਕਰੀ ਪੜਾਅ: {knownStages}; ਛੁੱਟਿਆ ਹੋਇਆ ਪੜਾਅ ਇੱਕ {missingDirection} ਹੈ।"
           }
         ],
-        "prompt": "ਗੁੰਮ ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਛੁੱਟੇ ਪੜਾਅ ਦਾ ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਇਸ ਪ੍ਰਸ਼ਨ ਵਿੱਚ ਸਹੀ ਆਧਾਰ ਚੁਣਨਾ ਸਭ ਤੋਂ ਮਹੱਤਵਪੂਰਨ ਹੈ।",
@@ -281,10 +281,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਵੰਡ ਲਾਟ ₹{initialCostPrice} ਵਿੱਚ ਖਰੀਦੀ ਗਈ ਅਤੇ ਅੰਤ ਵਿੱਚ ₹{finalSellingPrice} ਵਿੱਚ ਵੇਚੀ ਗਈ। ਜਾਣੇ ਹੋਏ ਪੜਾਅ ਹਨ: {knownStages}, ਅਤੇ ਗੁੰਮ ਪੜਾਅ {missingDirection} ਹੈ।"
+            "content": "ਟਾਈਲਾਂ ਦੀ ਇੱਕ ਖੇਪ ₹{initialCostPrice} ਵਿੱਚ ਖਰੀਦੀ ਗਈ ਅਤੇ ਅੰਤ ਵਿੱਚ ₹{finalSellingPrice} ਵਿੱਚ ਵਿਕੀ। ਜਾਣੇ ਪੜਾਅ: {knownStages}; ਛੁੱਟਿਆ ਹੋਇਆ ਪੜਾਅ ਇੱਕ {missingDirection} ਹੈ।"
           }
         ],
-        "prompt": "ਗੁੰਮ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਛੁੱਟੇ ਪੜਾਅ ਦਾ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਗਣਨਾ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਵਪਾਰਕ ਸਥਿਤੀ ਨੂੰ ਢੰਗ ਨਾਲ ਲਗਾ ਲਵੋ।",
@@ -319,7 +319,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{initialCostPrice} ਲਾਗਤ ਵਾਲੀ ਮਾਲ ਦੀ ਖੇਪ {stageCount} ਲਗਾਤਾਰ ਲੈਣ-ਦੇਣਾਂ ਵਿੱਚ ਹਰ ਵਾਰ {ratePercent}% {direction} 'ਤੇ ਵੇਚੀ ਜਾਂਦੀ ਹੈ।"
+            "content": "₹{initialCostPrice} ਲਾਗਤ ਵਾਲਾ ਖੇਡ-ਸਾਮਾਨ ਦਾ ਇੱਕ ਬੈਚ {stageCount} ਲਗਾਤਾਰ ਡੀਲਰਾਂ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ, ਅਤੇ ਹਰ ਵਾਰ {ratePercent}% {direction} ਹੁੰਦਾ ਹੈ।"
           }
         ],
         "prompt": "ਅੰਤਿਮ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
@@ -352,10 +352,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{initialCostPrice} ਵਿੱਚ ਖਰੀਦੀ ਉਪਕਰਣਾਂ ਦਾ ਲਾਟ ਇਨ੍ਹਾਂ ਲੈਣ-ਦੇਣਾਂ ਵਿਚੋਂ ਲੰਘਦੀ ਹੈ: {stages}।"
+            "content": "₹{initialCostPrice} ਵਿੱਚ ਖਰੀਦੀ ਮੋਬਾਈਲ ਫ਼ੋਨਾਂ ਦੀ ਖੇਪ ਇਨ੍ਹਾਂ ਲੈਣ-ਦੇਣਾਂ ਵਿੱਚੋਂ ਲੰਘਦੀ ਹੈ: {stages}।"
           }
         ],
-        "prompt": "ਲੈਣ-ਦੇਣ {selectedStage} ਵਿੱਚ ਹੋਇਆ ਲਾਭ ਜਾਂ ਹਾਨੀ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਲੈਣ-ਦੇਣ {selectedStage} ਵਿੱਚ ਹੋਇਆ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ (ਰੁਪਇਆਂ ਵਿੱਚ) ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਆਓ ਪ੍ਰਸ਼ਨ ਨੂੰ ਛੋਟੇ ਅਤੇ ਸਪਸ਼ਟ ਪੜਾਅਵਾਂ ਵਿੱਚ ਹੱਲ ਕਰੀਏ।",
@@ -384,10 +384,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{initialCostPrice} ਵਿੱਚ ਖਰੀਦੀ ਥੋਕ ਪੈਕੇਜ ਇਨ੍ਹਾਂ ਲੈਣ-ਦੇਣਾਂ ਵਿਚੋਂ ਲੰਘਦੀ ਹੈ: {stages}।"
+            "content": "₹{initialCostPrice} ਵਿੱਚ ਖਰੀਦੇ ਅਨਾਜ ਦਾ ਇੱਕ ਲਾਟ ਇਨ੍ਹਾਂ ਵਪਾਰਕ ਪੜਾਵਾਂ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ: {stages}।"
           }
         ],
-        "prompt": "ਕਿਹੜੇ ਲੈਣ-ਦੇਣ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਨਿਰਪੇਖ ਲਾਭ ਜਾਂ ਹਾਨੀ ਹੋਈ, ਪਤਾ ਕਰੋ।"
+        "prompt": "ਕਿਸ ਲੈਣ-ਦੇਣ ਵਿੱਚ ਮੁਨਾਫ਼ੇ ਜਾਂ ਘਾਟੇ ਦੀ ਰਕਮ ਸਭ ਤੋਂ ਵੱਧ ਹੈ?"
       },
       "explanation": {
         "opening": "ਪਹਿਲਾਂ ਸਮਝੀਏ ਕਿ ਦਿੱਤੇ ਅੰਕੜਿਆਂ ਵਿਚਕਾਰ ਸੰਬੰਧ ਕੀ ਹੈ।",
@@ -420,10 +420,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਵਪਾਰੀ ਸਪਲਾਈ ਬੈਚ ₹{purchasePrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ ਅਤੇ ਮੁੜ ਵੇਚਣ ਤੋਂ ਪਹਿਲਾਂ ₹{buyerExpense} ਖਰਚ ਕਰਦਾ ਹੈ।"
+            "content": "ਇੱਕ ਵਰਕਸ਼ਾਪ ਪੁਰਾਣਾ ਜਨਰੇਟਰ ₹{purchasePrice} ਵਿੱਚ ਖਰੀਦਦੀ ਹੈ ਅਤੇ ਵੇਚਣ ਤੋਂ ਪਹਿਲਾਂ ਮੁਰੰਮਤ 'ਤੇ ₹{buyerExpense} ਖਰਚ ਕਰਦੀ ਹੈ।"
           }
         ],
-        "prompt": "ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ {ratePercent}% {direction} ਲਈ ਇਸਨੂੰ ਕਿਹੜੇ ਮੁੱਲ 'ਤੇ ਵੇਚਣਾ ਚਾਹੀਦਾ ਹੈ?"
+        "prompt": "ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ ਨਤੀਜਾ {ratePercent}% {direction} ਰੱਖਣ ਲਈ ਇਸ ਨੂੰ ਕਿਸ ਮੁੱਲ 'ਤੇ ਵੇਚਣਾ ਚਾਹੀਦਾ ਹੈ?"
       },
       "explanation": {
         "opening": "ਇਸ ਪ੍ਰਸ਼ਨ ਵਿੱਚ ਸਹੀ ਆਧਾਰ ਚੁਣਨਾ ਸਭ ਤੋਂ ਮਹੱਤਵਪੂਰਨ ਹੈ।",
@@ -453,10 +453,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਵਪਾਰੀ ਵਪਾਰਕ ਖੇਪ ₹{grossSellingPrice} ਵਿੱਚ ਵੇਚਦਾ ਹੈ ਅਤੇ ਵਿਕਰੀ ਮੁੱਲ 'ਤੇ {commissionPercent}% ਕਮਿਸ਼ਨ ਦਿੰਦਾ ਹੈ।"
+            "content": "ਇੱਕ ਕਲਾ-ਵਿਕਰੇਤਾ ਇੱਕ ਪੇਂਟਿੰਗ ₹{grossSellingPrice} ਵਿੱਚ ਵੇਚਦਾ ਹੈ। ਨਿਲਾਮੀ ਘਰ ਵਿਕਰੀ ਮੁੱਲ ਦਾ {commissionPercent}% ਕਮਿਸ਼ਨ ਕੱਟ ਲੈਂਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਮਿਲੀ ਸ਼ੁੱਧ ਰਕਮ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਵਿਕਰੇਤਾ ਨੂੰ ਕਿੰਨੀ ਸ਼ੁੱਧ ਰਕਮ ਮਿਲਦੀ ਹੈ?"
       },
       "explanation": {
         "opening": "ਗਣਨਾ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਵਪਾਰਕ ਸਥਿਤੀ ਨੂੰ ਢੰਗ ਨਾਲ ਲਗਾ ਲਵੋ।",
@@ -486,10 +486,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਵਿਕਰੀ ਮੁੱਲ 'ਤੇ {commissionPercent}% ਕਮਿਸ਼ਨ ਦੇਣ ਤੋਂ ਬਾਅਦ ਵਪਾਰੀ ਨੂੰ ₹{requiredNetReceipt} ਮਿਲਣੇ ਚਾਹੀਦੇ ਹਨ।"
+            "content": "ਇੱਕ ਮਕਾਨ-ਮਾਲਕ ਨੂੰ ਦਲਾਲ ਵੱਲੋਂ ਕੁੱਲ ਵਿਕਰੀ ਮੁੱਲ ਦਾ {commissionPercent}% ਕਮਿਸ਼ਨ ਕੱਟਣ ਤੋਂ ਬਾਅਦ ₹{requiredNetReceipt} ਮਿਲਣੇ ਚਾਹੀਦੇ ਹਨ।"
           }
         ],
-        "prompt": "ਲੋੜੀਂਦਾ ਕੁੱਲ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਉਸ ਨੂੰ ਕੁੱਲ ਵਿਕਰੀ ਮੁੱਲ ਕਿੰਨਾ ਦੱਸਣਾ ਚਾਹੀਦਾ ਹੈ?"
       },
       "explanation": {
         "opening": "ਸਿਰਫ਼ ਫਾਰਮੂਲਾ ਲਗਾਉਣ ਦੀ ਬਜਾਇ ਅਰਥ ਸਮਝ ਕੇ ਹੱਲ ਕਰਨਾ ਜ਼ਿਆਦਾ ਸੁਰੱਖਿਅਤ ਹੈ।",
@@ -518,10 +518,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਵਪਾਰੀ ਮਾਲ ਦੀ ਖੇਪ ₹{purchasePrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ, ₹{buyerExpense} ਵਾਧੂ ਖਰਚ ਕਰਦਾ ਹੈ ਅਤੇ ਇਸਨੂੰ ₹{grossSellingPrice} ਵਿੱਚ ਵੇਚਦਾ ਹੈ।"
+            "content": "ਇੱਕ ਮਸ਼ੀਨਰੀ ਵਪਾਰੀ ਇੱਕ ਮਸ਼ੀਨ ₹{purchasePrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ, ਉਸ ਨੂੰ ਵਿਕਰੀ ਲਈ ਤਿਆਰ ਕਰਨ 'ਤੇ ₹{buyerExpense} ਖਰਚ ਕਰਦਾ ਹੈ ਅਤੇ ₹{grossSellingPrice} ਵਿੱਚ ਵੇਚਦਾ ਹੈ। ਏਜੰਟ ਕੁੱਲ ਵਿਕਰੀ ਮੁੱਲ ਦਾ {commissionPercent}% ਰੱਖ ਲੈਂਦਾ ਹੈ।"
           }
         ],
-        "prompt": "{commissionPercent}% ਕਮਿਸ਼ਨ ਤੋਂ ਬਾਅਦ ਲਾਭ ਜਾਂ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਵਪਾਰੀ ਦਾ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਆਓ ਪ੍ਰਸ਼ਨ ਨੂੰ ਛੋਟੇ ਅਤੇ ਸਪਸ਼ਟ ਪੜਾਅਵਾਂ ਵਿੱਚ ਹੱਲ ਕਰੀਏ।",
@@ -556,10 +556,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{initialCostPrice} ਵਿੱਚ ਖਰੀਦੀ ਉਪਕਰਣਾਂ ਦਾ ਲਾਟ ਇਨ੍ਹਾਂ ਲੈਣ-ਦੇਣਾਂ ਵਿਚੋਂ ਲੰਘਦੀ ਹੈ: {stages}।"
+            "content": "₹{initialCostPrice} ਵਿੱਚ ਖਰੀਦਿਆ ਘਰੇਲੂ ਉਪਕਰਣਾਂ ਦਾ ਇੱਕ ਲਾਟ ਇਨ੍ਹਾਂ ਲਗਾਤਾਰ ਤਬਾਦਲਿਆਂ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ: {stages}।"
           }
         ],
-        "prompt": "ਹਰ ਵਪਾਰੀ ਦਾ ਲਾਭ ਜਾਂ ਹਾਨੀ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਹਰ ਵਪਾਰੀ ਨੂੰ ਹੋਇਆ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ (ਰੁਪਇਆਂ ਵਿੱਚ) ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਪਹਿਲਾਂ ਸਮਝੀਏ ਕਿ ਦਿੱਤੇ ਅੰਕੜਿਆਂ ਵਿਚਕਾਰ ਸੰਬੰਧ ਕੀ ਹੈ।",
@@ -592,10 +592,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਥੋਕ ਪੈਕੇਜ ਇਨ੍ਹਾਂ ਪੜਾਅਵਾਂ ਵਿਚੋਂ ਲੰਘਦੀ ਹੈ: {stages}।"
+            "content": "ਹੱਥ-ਕਲਾ ਦੀ ਇੱਕ ਖੇਪ ਇਨ੍ਹਾਂ ਪੜਾਵਾਂ ਵਿੱਚ ਹੱਥ ਬਦਲਦੀ ਹੈ: {stages}।"
           }
         ],
-        "prompt": "ਅੰਤਿਮ ਮੁੱਲ ਦੀ ਤੁਲਨਾ ਮੂਲ ਮਾਲਕ ਦੇ ਖਰੀਦ ਮੁੱਲ ਨਾਲ ਕਰਕੇ ਕੁੱਲ ਲਾਭ ਜਾਂ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਕਾਰੀਗਰ ਦੀ ਮੂਲ ਲਾਗਤ ਨਾਲ ਨਿਰਯਾਤ ਖਰੀਦਦਾਰ ਦੇ ਅੰਤਿਮ ਮੁੱਲ ਦੀ ਤੁਲਨਾ ਕਰ ਕੇ ਕੁੱਲ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਇਸ ਪ੍ਰਸ਼ਨ ਵਿੱਚ ਸਹੀ ਆਧਾਰ ਚੁਣਨਾ ਸਭ ਤੋਂ ਮਹੱਤਵਪੂਰਨ ਹੈ।",
@@ -626,10 +626,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਸਪਲਾਈ ਬੈਚ ਇਨ੍ਹਾਂ ਮਿਲੇ-ਜੁਲੇ ਲਾਭ-ਹਾਨੀ ਪੜਾਅਵਾਂ ਵਿਚੋਂ ਲੰਘਦੀ ਹੈ: {stages}।"
+            "content": "ਇੱਕ ਲੈਪਟਾਪ ਇਨ੍ਹਾਂ ਮੁਨਾਫ਼ੇ-ਘਾਟੇ ਵਾਲੇ ਪੜਾਵਾਂ ਵਿੱਚ ਮੁੜ ਵਿਕਦਾ ਹੈ: {stages}। ਆਖ਼ਰੀ ਗਾਹਕ ₹{finalSellingPrice} ਅਦਾ ਕਰਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਜੇ ਅੰਤਿਮ ਖਰੀਦਦਾਰ ₹{finalSellingPrice} ਅਦਾ ਕਰਦਾ ਹੈ, ਤਾਂ ਮੂਲ ਖਰੀਦ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਪਹਿਲੇ ਵਿਕਰੇਤਾ ਦਾ ਮੂਲ ਖਰੀਦ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਗਣਨਾ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਵਪਾਰਕ ਸਥਿਤੀ ਨੂੰ ਢੰਗ ਨਾਲ ਲਗਾ ਲਵੋ।",
@@ -659,7 +659,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{initialCostPrice} ਵਿੱਚ ਖਰੀਦੀ ਵਪਾਰਕ ਖੇਪ ਇਨ੍ਹਾਂ ਲੈਣ-ਦੇਣਾਂ ਵਿਚੋਂ ਲੰਘਦੀ ਹੈ: {stages}।"
+            "content": "₹{initialCostPrice} ਵਿੱਚ ਖਰੀਦੀ ਉਸਾਰੀ-ਸਮੱਗਰੀ ਦੀ ਇੱਕ ਖੇਪ ਇਨ੍ਹਾਂ ਲੈਣ-ਦੇਣਾਂ ਵਿੱਚੋਂ ਲੰਘਦੀ ਹੈ: {stages}।"
           }
         ],
         "prompt": "ਲੈਣ-ਦੇਣ {firstStageNumber} ਅਤੇ ਲੈਣ-ਦੇਣ {secondStageNumber} ਤੋਂ ਬਾਅਦ ਦੇ ਮੁੱਲਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।"
@@ -695,19 +695,19 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਸਾਰਣੀ ਵਿੱਚ ₹{initialCostPrice} ਵਿੱਚ ਖਰੀਦੀ ਵੰਡ ਲਾਟ ਦੇ ਹਰ ਹਸਤਾਂਤਰਨ 'ਤੇ ਲਾਭ ਜਾਂ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਦਿੱਤੇ ਹਨ।"
+            "content": "ਇੱਕ ਪਰਚੂਨ ਖੇਪ ₹{initialCostPrice} ਵਿੱਚ ਖਰੀਦੀ ਗਈ। ਇਸ ਦੇ ਲਗਾਤਾਰ ਤਬਾਦਲੇ ਹੇਠਾਂ ਸਾਰਣੀ ਵਿੱਚ ਦਿੱਤੇ ਹਨ।"
           },
           {
             "type": "table",
-            "caption": "ਦਿੱਤੇ ਗਏ ਵਪਾਰਕ ਅੰਕੜੇ",
+            "caption": "ਤਬਾਦਲਿਆਂ ਦੀ ਸੂਚੀ",
             "columns": [
-              "ਪੜਾਅ",
-              "ਲਾਭ/ਹਾਨੀ ਦੀ ਸ਼ਰਤ"
+              "ਤਬਾਦਲਾ",
+              "ਮੁਨਾਫ਼ਾ/ਘਾਟੇ ਦੀ ਦਰ"
             ],
             "rowSource": "transactionTable"
           }
         ],
-        "prompt": "ਅੰਤਿਮ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਸਾਰਣੀ ਦੇ ਆਧਾਰ 'ਤੇ ਅੰਤਿਮ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਆਓ ਪ੍ਰਸ਼ਨ ਨੂੰ ਛੋਟੇ ਅਤੇ ਸਪਸ਼ਟ ਪੜਾਅਵਾਂ ਵਿੱਚ ਹੱਲ ਕਰੀਏ।",
@@ -735,16 +735,16 @@
         "contextFamily": "pa:PNL-CP-004:116:ਵੰਡਕਾਰ ਲੈਣ-ਦੇਣ",
         "blocks": [
           {
-            "type": "paragraph",
-            "content": "ਕੇਸਲੈਟ। ਮਾਲ ਦੀ ਖੇਪ ਦਾ ਸ਼ੁਰੂਆਤੀ ਮੁੱਲ ₹{initialCostPrice} ਹੈ ਅਤੇ ਪੜਾਅ ਹਨ।{stages}।"
+            "type": "caselet",
+            "title": "ਵੰਡ ਦਾ ਕੇਸਲੈਟ",
+            "paragraphSource": "caseletData"
           },
           {
-            "type": "caselet",
-            "title": "ਵਪਾਰਕ ਕੇਸਲੈਟ",
-            "paragraphSource": "caseletData"
+            "type": "paragraph",
+            "content": "ਖੇਪ ਦੀ ਸ਼ੁਰੂਆਤ ₹{initialCostPrice} ਤੋਂ ਹੁੰਦੀ ਹੈ ਅਤੇ ਪੜਾਅ ਇਹ ਹਨ: {stages}।"
           }
         ],
-        "prompt": "ਲੈਣ-ਦੇਣ {selectedStage} ਵਿੱਚ ਹੋਇਆ ਲਾਭ ਜਾਂ ਹਾਨੀ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਲੈਣ-ਦੇਣ {selectedStage} ਵਿੱਚ ਹੋਇਆ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ (ਰੁਪਇਆਂ ਵਿੱਚ) ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਪਹਿਲਾਂ ਸਮਝੀਏ ਕਿ ਦਿੱਤੇ ਅੰਕੜਿਆਂ ਵਿਚਕਾਰ ਸੰਬੰਧ ਕੀ ਹੈ।",
@@ -774,18 +774,19 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਉਪਕਰਣਾਂ ਦਾ ਲਾਟ ਇਨ੍ਹਾਂ ਪੜਾਅਵਾਂ ਵਿੱਚ ਲਗਾਤਾਰ ਵੇਚੀ ਜਾਂਦੀ ਹੈ: {stages}।"
+            "content": "ਇੱਕ ਉਤਪਾਦ ਇਨ੍ਹਾਂ ਪੜਾਵਾਂ ਵਿੱਚ ਕ੍ਰਮਵਾਰ ਵੇਚਿਆ ਜਾਂਦਾ ਹੈ: {stages}।"
           },
           {
             "type": "statements",
-            "lead": "ਹੇਠਾਂ ਦਿੱਤੇ ਕਥਨਾਂ ਬਾਰੇ ਵਿਚਾਰ ਕਰੋ:",
+            "lead": "ਪੂਰੀ ਲੜੀ ਬਾਰੇ ਹੇਠਾਂ ਦਿੱਤੇ ਨਤੀਜਿਆਂ 'ਤੇ ਵਿਚਾਰ ਕਰੋ:",
             "statements": [
-              "ਲਗਾਤਾਰ ਪ੍ਰਤੀਸ਼ਤਾਂ ਨੂੰ ਸਿੱਧਾ ਜੋੜਨਾ ਕਾਫ਼ੀ ਹੈ।",
-              "ਹਰ ਪ੍ਰਤੀਸ਼ਤ ਪਿਛਲੇ ਪੜਾਅ ਤੋਂ ਬਣੇ ਨਵੇਂ ਮੁੱਲ 'ਤੇ ਲੱਗਦਾ ਹੈ।"
+              "ਕੁੱਲ ਨਤੀਜਾ ਕੱਢਣ ਲਈ ਚਿੰਨ੍ਹ ਸਮੇਤ ਪ੍ਰਤੀਸ਼ਤਾਂ ਨੂੰ ਜੋੜਿਆ ਜਾ ਸਕਦਾ ਹੈ।",
+              "ਸੰਯੁਕਤ ਗੁਣਕ ਦੀ ਤੁਲਨਾ 1 ਨਾਲ ਕਰਨੀ ਪੈਂਦੀ ਹੈ।",
+              "ਆਖ਼ਰੀ ਵਪਾਰੀ ਦੀ ਦਰ ਇਕੱਲੀ ਕੁੱਲ ਨਤੀਜਾ ਤੈਅ ਕਰਦੀ ਹੈ।"
             ]
           }
         ],
-        "prompt": "ਕੁੱਲ ਨਤੀਜੇ ਬਾਰੇ ਸਹੀ ਕਥਨ ਚੁਣੋ।"
+        "prompt": "ਸਹੀ ਕਥਨ ਚੁਣੋ।"
       },
       "explanation": {
         "opening": "ਇਸ ਪ੍ਰਸ਼ਨ ਵਿੱਚ ਸਹੀ ਆਧਾਰ ਚੁਣਨਾ ਸਭ ਤੋਂ ਮਹੱਤਵਪੂਰਨ ਹੈ।",
@@ -813,14 +814,14 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਸ਼ੁਰੂਆਤੀ ਮੁੱਲ {initialPriceExpression}, ਅੰਤਿਮ ਮੁੱਲ {finalPriceExpression} ਅਤੇ ਜਾਣਿਆ ਪੜਾਅ {knownStageExpression} ਹੈ।"
+            "content": "ਇੱਕ ਖੇਪ ਦੋ ਵਾਰ ਮੁੜ ਵਿਕਦੀ ਹੈ। ਸ਼ੁਰੂ ਵਿੱਚ ਉਸ ਦਾ ਮੁੱਲ {initialPriceExpression} ਅਤੇ ਅੰਤ ਵਿੱਚ {finalPriceExpression} ਹੈ (x ਰੁਪਇਆਂ ਦੀ ਕੋਈ ਧਨਾਤਮਕ ਸੰਖਿਆ ਹੈ)। ਪਹਿਲੀ ਵਿਕਰੀ 'ਤੇ {knownStageExpression} ਹੁੰਦਾ ਹੈ, ਅਤੇ ਦੂਜੀ ਵਿਕਰੀ 'ਤੇ ਅਣਜਾਣ ਦਰ ਨਾਲ {missingDirection} ਹੁੰਦਾ ਹੈ।"
           },
           {
             "type": "equation",
             "latex": "P_f=P_0\\,m_{known}\\,m_{missing}"
           }
         ],
-        "prompt": "ਜੇ ਗੁੰਮ ਪੜਾਅ {missingDirection} ਹੈ, ਤਾਂ ਇਸਦਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਛੁੱਟਿਆ ਹੋਇਆ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਗਣਨਾ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਵਪਾਰਕ ਸਥਿਤੀ ਨੂੰ ਢੰਗ ਨਾਲ ਲਗਾ ਲਵੋ।",
@@ -848,12 +849,8 @@
         "contextFamily": "pa:PNL-CP-004:119:ਕਮਿਸ਼ਨ ਵਿਕਰੀ",
         "blocks": [
           {
-            "type": "paragraph",
-            "content": "ਲਗਾਤਾਰ ਲੈਣ-ਦੇਣਾਂ ਵਿੱਚ ਮੂਲ ਖਰੀਦ ਮੁੱਲ ਪਤਾ ਕਰਨ ਲਈ ਕਥਨ I: {statementOne} ਅਤੇ ਕਥਨ II: {statementTwo} 'ਤੇ ਵਿਚਾਰ ਕਰੋ।"
-          },
-          {
             "type": "data_sufficiency",
-            "question": "ਕੀ ਮੰਗੀ ਗਈ ਰਕਮ ਜਾਂ ਦਰ ਨੂੰ ਪੱਕੇ ਤੌਰ 'ਤੇ ਕੱਢਿਆ ਜਾ ਸਕਦਾ ਹੈ?",
+            "question": "ਕੀ ਲਗਾਤਾਰ ਮੁੜ-ਵਿਕਰੀ ਵਿੱਚੋਂ ਲੰਘੀ ਵਸਤ ਦਾ ਮੂਲ ਖਰੀਦ ਮੁੱਲ ਪੱਕੇ ਤੌਰ 'ਤੇ ਪਤਾ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ?",
             "statements": [
               "{statementOne}",
               "{statementTwo}"
@@ -861,7 +858,7 @@
             "answerScheme": "STANDARD_TWO_STATEMENT"
           }
         ],
-        "prompt": "ਦੱਸੋ ਕਿ ਕੋਈ ਇੱਕ ਕਥਨ ਜਾਂ ਦੋਵੇਂ ਮਿਲ ਕੇ ਕਾਫ਼ੀ ਹਨ।"
+        "prompt": "ਦੱਸੋ ਕਿ ਕੋਈ ਇੱਕ ਕਥਨ ਇਕੱਲਾ ਜਾਂ ਦੋਵੇਂ ਕਥਨ ਮਿਲ ਕੇ ਕਾਫ਼ੀ ਹਨ।"
       },
       "explanation": {
         "opening": "ਸਿਰਫ਼ ਫਾਰਮੂਲਾ ਲਗਾਉਣ ਦੀ ਬਜਾਇ ਅਰਥ ਸਮਝ ਕੇ ਹੱਲ ਕਰਨਾ ਜ਼ਿਆਦਾ ਸੁਰੱਖਿਅਤ ਹੈ।",
@@ -892,19 +889,15 @@
         "contextFamily": "pa:PNL-CP-004:120:ਸਪਲਾਈ ਲੜੀ",
         "blocks": [
           {
-            "type": "paragraph",
-            "content": "ਇੱਕ ਵਿਚਕਾਰਲਾ ਵਪਾਰੀ ਵਪਾਰਕ ਖੇਪ ₹{purchasePrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ, ₹{buyerExpense} ਖਰਚ ਕਰਦਾ ਹੈ ਅਤੇ ਏਜੰਟ ਰਾਹੀਂ ₹{grossSellingPrice} ਵਿੱਚ ਵੇਚਦਾ ਹੈ। ਏਜੰਟ {commissionPercent}% ਕਮਿਸ਼ਨ ਲੈਂਦਾ ਹੈ।"
-          },
-          {
             "type": "caselet",
-            "title": "ਵਪਾਰਕ ਕੇਸਲੈਟ",
+            "title": "ਏਜੰਟ ਰਾਹੀਂ ਮੁੜ-ਵਿਕਰੀ",
             "paragraphs": [
-              "ਕਾਰੋਬਾਰ ਨੇ ਇੱਕੋ ਨੀਤੀ ਅਧੀਨ ਖਰੀਦ, ਖਰਚ ਅਤੇ ਵਿਕਰੀ ਨਾਲ ਜੁੜੇ ਅੰਕੜੇ ਦਰਜ ਕੀਤੇ।",
-              "ਹੇਠਾਂ ਦਿੱਤੇ ਮੁੱਲਾਂ ਅਤੇ ਦਰਾਂ ਨਾਲ ਮੰਗਿਆ ਨਤੀਜਾ ਕੱਢੋ।"
+              "ਇੱਕ ਵਪਾਰੀ ਇੱਕ ਖ਼ਾਸ ਮਸ਼ੀਨ ₹{purchasePrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ਵਿਕਰੀ ਲਈ ਤਿਆਰ ਕਰਨ 'ਤੇ ₹{buyerExpense} ਖਰਚ ਕਰਦਾ ਹੈ।",
+              "ਮਸ਼ੀਨ ₹{grossSellingPrice} ਵਿੱਚ ਇੱਕ ਏਜੰਟ ਰਾਹੀਂ ਵਿਕਦੀ ਹੈ, ਜੋ ਕੁੱਲ ਮੁੱਲ ਦਾ {commissionPercent}% ਫ਼ੀਸ ਲੈਂਦਾ ਹੈ।"
             ]
           }
         ],
-        "prompt": "ਵਪਾਰੀ ਦਾ ਲਾਭ ਜਾਂ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਪੂਰੇ ਲੈਣ-ਦੇਣ 'ਤੇ ਵਪਾਰੀ ਦਾ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਆਓ ਪ੍ਰਸ਼ਨ ਨੂੰ ਛੋਟੇ ਅਤੇ ਸਪਸ਼ਟ ਪੜਾਅਵਾਂ ਵਿੱਚ ਹੱਲ ਕਰੀਏ।",
