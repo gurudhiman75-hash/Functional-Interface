@@ -7,6 +7,7 @@ import { QUESTION_STUDIO_STANDARD_REVIEW_ONLY_LIFECYCLE_V1 } from "../../../../q
 import {
   FLR_001_CHECKPOINT_IDS,
   FLR_001_CONTENT_CLOSURE,
+  FLR_001_CP_TITLES,
   FLR_001_FREEZE_VERSION,
   FLR_001_PACKAGE_ID,
   FLR_001_PERMANENT_QL_IDS,
@@ -17,10 +18,15 @@ import {
   type FlrQlId,
 } from "./flr-001-authority";
 import {
-  generateFlr001Question,
+  flr001QuestionFromCaselet,
+  generateFlr001Caselet,
   type FlrDifficulty,
   type FlrLanguage,
 } from "./flr-001-runtime";
+
+/** Questions printed on one building, as in bank and SSC papers. */
+export const FLR_001_QUESTIONS_PER_CASELET = 4;
+const MIXED_ORDER: readonly FlrDifficulty[] = ["Easy", "Medium", "Hard"];
 
 const lifecycle = QUESTION_STUDIO_STANDARD_REVIEW_ONLY_LIFECYCLE_V1;
 
@@ -130,6 +136,8 @@ export const FLR_001_QUESTION_STUDIO_PACKAGE: QuestionStudioPackageDefinition = 
     closureAuthorityId: FLR_001_CONTENT_CLOSURE.authorityId,
     permanentQlCount: FLR_001_PERMANENT_QL_IDS.length,
     permanentQlRange: FLR_001_CONTENT_CLOSURE.permanentQlRange,
+    cpTitles: { ...FLR_001_CP_TITLES },
+    questionsPerCaselet: FLR_001_QUESTIONS_PER_CASELET,
     nextAvailablePermanentQl: FLR_001_CONTENT_CLOSURE.nextAvailablePermanentQl,
     sourcePosture: FLR_001_CONTENT_CLOSURE.sourcePosture,
     sourceSaturationClaim: FLR_001_CONTENT_CLOSURE.sourceSaturationClaim,
@@ -179,10 +187,17 @@ export async function generateFlr001QuestionStudioBatch(
   const questions: Record<string, unknown>[] = [];
 
   for (let index = 0; index < count; index += 1) {
-    const qlId = pool[(start + index) % pool.length]!;
+    const caseletIndex = Math.floor(index / FLR_001_QUESTIONS_PER_CASELET);
+    const questionIndex = index % FLR_001_QUESTIONS_PER_CASELET;
+    const qlId = pool[(start + caseletIndex) % pool.length]!;
     const authority = flr001AuthorityForQl(qlId);
-    const itemSeed = baseSeed + ":" + qlId + ":" + index;
-    const generated = generateFlr001Question(qlId, itemSeed, language, difficulty);
+    const itemDifficulty = difficulty ?? MIXED_ORDER[(start + caseletIndex) % MIXED_ORDER.length]!;
+    const caseletSize = Math.min(FLR_001_QUESTIONS_PER_CASELET, count - caseletIndex * FLR_001_QUESTIONS_PER_CASELET);
+    const caseletSeed = baseSeed + ":" + qlId + ":caselet:" + caseletIndex;
+    const caselet = generateFlr001Caselet(qlId, caseletSeed, itemDifficulty, FLR_001_QUESTIONS_PER_CASELET);
+    const itemSeed = caseletSeed + ":" + questionIndex;
+    const generated = flr001QuestionFromCaselet(qlId, caselet, questionIndex, language, itemSeed);
+    const caseletId = "FLR-001:" + qlId + ":caselet:" + hash(caseletSeed + ":" + itemDifficulty);
     const questionId = "FLR-001:" + qlId + ":" + language + ":" + hash(itemSeed);
     questions.push({
       ...lifecycle,
@@ -225,7 +240,14 @@ export async function generateFlr001QuestionStudioBatch(
         answerSemantic: authority.answerSemantic,
         sourceEvidenceRefs: [...authority.sourceEvidenceRefs],
         freezeVersion: FLR_001_FREEZE_VERSION,
+        caseletId,
+        caseletSize,
+        questionNumber: questionIndex + 1,
+        questionKind: generated.questionKind,
       },
+      caseletId,
+      questionNumberInCaselet: questionIndex + 1,
+      question: generated.question,
       validation: {
         solverVerified: generated.metadata.solverVerified,
         deterministic: generated.metadata.deterministic,
@@ -255,6 +277,7 @@ export async function generateFlr001QuestionStudioBatch(
       checkpointIds: [...FLR_001_CHECKPOINT_IDS],
       language,
       requestedDifficulty: difficulty ?? "Mixed",
+      questionsPerCaselet: FLR_001_QUESTIONS_PER_CASELET,
       seed: baseSeed,
       count,
     },
