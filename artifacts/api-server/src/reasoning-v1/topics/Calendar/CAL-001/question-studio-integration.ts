@@ -1,11 +1,8 @@
 import {
-  CALENDAR_PERMANENT_QL_IDS,
-} from "./permanent-contracts";
-import {
   CAL_001_PACKAGE_ID,
-  generateCal001QuestionStudioBatch,
   isCal001GenerationRequest,
 } from "./question-studio-runtime";
+import { CAL_001_EXAM_QL_IDS, CAL_001_EXAM_V2_VERSION, generateCal001ExamBatch } from "./exam-v2/index.ts";
 import type {
   QuestionStudioGenerationRequest,
   QuestionStudioPackageDefinition,
@@ -20,7 +17,8 @@ export const CAL001_STANDARD_QUESTION_STUDIO_PACKAGE_V1: QuestionStudioPackageDe
   subtopic: "Calendar",
   label: "Reasoning · Calendar · CAL-001",
   enabled: true,
-  cpIds: [...CALENDAR_PERMANENT_QL_IDS],
+  // exam-v2: the 36 original question types plus 5 exam types (CAL-QL-037..041).
+  cpIds: [...CAL_001_EXAM_QL_IDS],
   supportedLanguages: ["en", "hi", "pa"],
   supportedDifficulties: ["Easy", "Medium", "Hard"],
   difficultyFilterSupported: true,
@@ -45,9 +43,9 @@ export const CAL001_STANDARD_QUESTION_STUDIO_PACKAGE_V1: QuestionStudioPackageDe
     ...QUESTION_STUDIO_STANDARD_BANK_ONLY_LIFECYCLE_V1,
     reviewOnly: false,
     humanReviewApproved: true,
-    permanentQlRange: "CAL-QL-001..036",
-    permanentQlCount: CALENDAR_PERMANENT_QL_IDS.length,
-    sourceRuntime: "CAL_001_QUESTION_STUDIO_V1",
+    permanentQlRange: "CAL-QL-001..041",
+    permanentQlCount: CAL_001_EXAM_QL_IDS.length,
+    sourceRuntime: CAL_001_EXAM_V2_VERSION,
     deterministicGeneration: true,
   },
 };
@@ -61,7 +59,8 @@ export function isCal001QuestionStudioRequest(
 export async function generateCal001StandardQuestionStudioBatch(
   request: QuestionStudioGenerationRequest,
 ) {
-  const result = await generateCal001QuestionStudioBatch(request);
+  // exam-v2 builds every question fresh from its seed and re-solves it in tests.
+  const result = generateCal001ExamBatch(request);
   return {
     ...result,
     generationContext: {
@@ -87,6 +86,8 @@ export async function generateCal001StandardQuestionStudioBatch(
       ...QUESTION_STUDIO_STANDARD_BANK_ONLY_LIFECYCLE_V1,
       ...question,
       packageId: CAL_001_PACKAGE_ID,
+      lifecycleId: QUESTION_STUDIO_STANDARD_BANK_ONLY_LIFECYCLE_V1.lifecycleId,
+      lifecycleStage: QUESTION_STUDIO_STANDARD_BANK_ONLY_LIFECYCLE_V1.stage,
       reviewOnly: false,
       readOnly: false,
       productionReleased: false,

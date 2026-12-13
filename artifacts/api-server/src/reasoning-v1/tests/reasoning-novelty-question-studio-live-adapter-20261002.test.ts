@@ -4,7 +4,6 @@ import { reasoningV1QuestionStudioAdapter } from "../../question-studio/engines/
 
 const cases = [
   { packageId: "ALP-001", difficulty: "Medium" as const },
-  { packageId: "CAL-001", difficulty: "Medium" as const },
   { packageId: "OPS-001", difficulty: "Hard" as const },
   { packageId: "DIR-001", difficulty: "Medium" as const },
   { packageId: "RNK-001", difficulty: "Medium" as const },
@@ -59,6 +58,24 @@ const clk = await reasoningV1QuestionStudioAdapter.generate({
 assert.equal(clk.questions.length, 10);
 assert.equal(clk.questions.some((question) => question.provenance === "CONTROLLED_NOVEL"), false);
 assert.ok(clk.questions.every((question) => (question.options as unknown[]).length === 4), "CLK-001: SSC papers print four options");
+
+// CAL-001 left the novelty lane too: its candidates always printed four options,
+// also for banking papers, and used far-off years such as 2086. The exam-v2
+// bank covers counting a weekday over a range (CAL-QL-035) with checked answers.
+for (const [exam, optionCount] of [["SSC CGL", 4], ["IBPS PO", 5]] as const) {
+  const cal = await reasoningV1QuestionStudioAdapter.generate({
+    engineId: "reasoning-v1",
+    packageId: "CAL-001",
+    language: "en",
+    difficulty: "Medium",
+    count: 10,
+    exam,
+    seed: "live-adapter-proof-CAL-001",
+  });
+  assert.equal(cal.questions.length, 10);
+  assert.equal(cal.questions.some((question) => question.provenance === "CONTROLLED_NOVEL"), false);
+  assert.ok(cal.questions.every((question) => (question.options as unknown[]).length === optionCount), `CAL-001: ${exam} prints ${optionCount} options`);
+}
 
 for (const item of cases) {
   const result = await reasoningV1QuestionStudioAdapter.generate({

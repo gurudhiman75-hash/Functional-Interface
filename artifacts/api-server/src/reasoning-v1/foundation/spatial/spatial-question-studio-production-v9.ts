@@ -16,6 +16,11 @@ import {
 } from "./identical-figure-question-studio-v1";
 import { IDENTICAL_FIGURE_INTERNAL_ACTIVATION_V1 } from "./identical-figure-freeze-v1";
 import type { SpatialQuestionStudioLanguageV1 } from "./spatial-question-studio-localization-v1";
+import {
+  generateMirrorWaterExamItemV2,
+  isMirrorWaterExamQlId,
+} from "./mirror-water-exam-v2/generator";
+import { applyMirrorWaterExamItemV2 } from "./mirror-water-exam-v2/studio";
 
 const IDF_QL_IDS = new Set<string>(["SPA-QL-061", "SPA-QL-062", "SPA-QL-063"]);
 
@@ -76,8 +81,13 @@ export function generateSpatialProductionStudioQuestionV9(input: Readonly<{
     seed: input.seed,
     language,
   });
+  // Mirror and Water Images (SPA-QL-001..005) use the exam-standard runtime;
+  // the envelope from the earlier layers is kept, the learner content is replaced.
+  const content = isMirrorWaterExamQlId(input.qlId)
+    ? applyMirrorWaterExamItemV2(prior, generateMirrorWaterExamItemV2(input.qlId, input.seed))
+    : prior;
   return Object.freeze({
-    ...prior,
+    ...content,
     integrationAuthority: SPATIAL_QUESTION_STUDIO_PACKAGE_V9.integrationAuthority,
   }) as PriorProductionQuestionV9;
 }
