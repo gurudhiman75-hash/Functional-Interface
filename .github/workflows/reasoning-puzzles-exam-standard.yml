@@ -7,7 +7,6 @@ on:
       - "artifacts/api-server/src/reasoning-v1/shared/linear-puzzle-v2/**"
       - "artifacts/api-server/src/reasoning-v1/topics/Floor-and-Flat-Arrangement/**"
       - "artifacts/api-server/src/reasoning-v1/topics/Logic-Puzzles/**"
-      - ".github/workflows/reasoning-puzzles-exam-standard.yml"
   workflow_dispatch:
 
 permissions:
