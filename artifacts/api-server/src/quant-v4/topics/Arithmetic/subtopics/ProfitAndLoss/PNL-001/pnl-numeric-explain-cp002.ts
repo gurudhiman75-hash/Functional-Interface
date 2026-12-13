@@ -223,7 +223,7 @@ const cpMarkupDiscountToResult: Composer = (i) => {
   const mp = cp * (1 + mk / 100), sp = mp * (1 - d / 100), diff = sp - cp, rate = (Math.abs(diff) / cp) * 100;
   const wantsAmount = hasNum(i.answer, Math.abs(diff)) && !hasNum(i.answer, rate);
   if (!wantsAmount && !hasNum(i.answer, rate) && Math.abs(diff) > 1e-9) return null;
-  const word = diff > 0 ? T(l, "profit", "लाभ", "ਲਾਭ") : T(l, "loss", "हानि", "ਹਾਨੀ");
+  const word = diff > 0 ? T(l, "profit", "लाभ", "ਮੁਨਾਫ਼ਾ") : T(l, "loss", "हानि", "ਘਾਟਾ");
   const qn = Number(i.qlId.replace(/\D/g, "")); const variant = qn === 66 ? 1 : qn === 48 ? 0 : 2;
   const lines = [
     variant === 0
@@ -236,7 +236,7 @@ const cpMarkupDiscountToResult: Composer = (i) => {
     math(`${m(mp)}\\times\\frac{${m(100 - d)}}{100}=${m(sp)}`),
   ];
   if (Math.abs(diff) < 1e-9) {
-    return fin([...lines, T(l, `The selling price equals the cost price, so there is no profit and no loss.`, `विक्रय मूल्य क्रय मूल्य के बराबर है, इसलिए न लाभ है, न हानि।`, `ਵਿਕਰੀ ਮੁੱਲ ਲਾਗਤ ਮੁੱਲ ਦੇ ਬਰਾਬਰ ਹੈ, ਇਸ ਲਈ ਨਾ ਲਾਭ ਹੈ, ਨਾ ਹਾਨੀ।`)], i);
+    return fin([...lines, T(l, `The selling price equals the cost price, so there is no profit and no loss.`, `विक्रय मूल्य क्रय मूल्य के बराबर है, इसलिए न लाभ है, न हानि।`, `ਵਿਕਰੀ ਮੁੱਲ ਲਾਗਤ ਮੁੱਲ ਦੇ ਬਰਾਬਰ ਹੈ, ਇਸ ਲਈ ਨਾ ਮੁਨਾਫ਼ਾ ਹੈ, ਨਾ ਘਾਟਾ।`)], i);
   }
   lines.push(
     T(l, `Compare with the cost price ${rs(cp)}.`, `क्रय मूल्य ${rs(cp)} से तुलना करें।`, `ਲਾਗਤ ਮੁੱਲ ${rs(cp)} ਨਾਲ ਤੁਲਨਾ ਕਰੋ।`),
@@ -259,7 +259,7 @@ const mpCpTargetToDiscount: Composer = (i) => {
   if (!hasMp) return null;
   const mp = num(v.markedPrice), r = ((mp - target) / mp) * 100;
   if (has(v, "requiredDiscountPercent") ? Math.abs(r - num(v.requiredDiscountPercent)) > 0.01 : !hasNum(i.answer, r)) return null;
-  const w = isLoss ? T(l, "loss", "हानि", "ਹਾਨੀ") : T(l, "profit", "लाभ", "ਲਾਭ");
+  const w = isLoss ? T(l, "loss", "हानि", "ਘਾਟਾ") : T(l, "profit", "लाभ", "ਮੁਨਾਫ਼ਾ");
   const ds = has(v, "statementOne")
     ? [T(l, `Statement 1 gives the cost price and the target, but not the marked price. Statement 2 gives only the marked price. Neither is enough alone, so use both.`, `कथन 1 क्रय मूल्य और लक्ष्य देता है, पर अंकित मूल्य नहीं। कथन 2 केवल अंकित मूल्य देता है। अकेला कोई भी पर्याप्त नहीं, इसलिए दोनों चाहिए।`, `ਕਥਨ 1 ਲਾਗਤ ਮੁੱਲ ਅਤੇ ਟੀਚਾ ਦਿੰਦਾ ਹੈ, ਪਰ ਅੰਕਿਤ ਮੁੱਲ ਨਹੀਂ। ਕਥਨ 2 ਸਿਰਫ਼ ਅੰਕਿਤ ਮੁੱਲ ਦਿੰਦਾ ਹੈ। ਇਕੱਲਾ ਕੋਈ ਵੀ ਕਾਫ਼ੀ ਨਹੀਂ, ਇਸ ਲਈ ਦੋਵੇਂ ਚਾਹੀਦੇ ਹਨ।`)]
     : [];
@@ -278,7 +278,7 @@ const cpDiscountTargetToMarkup: Composer = (i) => {
   const target = cp * (1 + (isLoss ? -t : t) / 100), mp = (target * 100) / (100 - d), mk = ((mp - cp) / cp) * 100;
   if (!hasNum(i.answer, mk)) return null;
   return fin([
-    T(l, `First find the selling price that gives a ${pc(t)} ${isLoss ? "loss" : "profit"} on ${rs(cp)}.`, `पहले वह विक्रय मूल्य निकालें जिस पर ${rs(cp)} पर ${pc(t)} ${isLoss ? "हानि" : "लाभ"} हो।`, `ਪਹਿਲਾਂ ਉਹ ਵਿਕਰੀ ਮੁੱਲ ਕੱਢੋ ਜਿਸ 'ਤੇ ${rs(cp)} 'ਤੇ ${pc(t)} ${isLoss ? "ਹਾਨੀ" : "ਲਾਭ"} ਹੋਵੇ।`),
+    T(l, `First find the selling price that gives a ${pc(t)} ${isLoss ? "loss" : "profit"} on ${rs(cp)}.`, `पहले वह विक्रय मूल्य निकालें जिस पर ${rs(cp)} पर ${pc(t)} ${isLoss ? "हानि" : "लाभ"} हो।`, `ਪਹਿਲਾਂ ਉਹ ਵਿਕਰੀ ਮੁੱਲ ਕੱਢੋ ਜਿਸ 'ਤੇ ${rs(cp)} 'ਤੇ ${pc(t)} ${isLoss ? "ਘਾਟਾ" : "ਮੁਨਾਫ਼ਾ"} ਹੋਵੇ।`),
     math(`${m(cp)}\\times\\frac{${m(isLoss ? 100 - t : 100 + t)}}{100}=${m(target)}`),
     T(l, `This is ${pc(100 - d)} of the marked price, because a ${pc(d)} discount is allowed.`, `यह अंकित मूल्य का ${pc(100 - d)} है, क्योंकि ${pc(d)} छूट दी जाती है।`, `ਇਹ ਅੰਕਿਤ ਮੁੱਲ ਦਾ ${pc(100 - d)} ਹੈ, ਕਿਉਂਕਿ ${pc(d)} ਛੂਟ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ।`),
     math(`\\frac{${m(target)}}{${m(100 - d)}}\\times100=${m(mp)}`),

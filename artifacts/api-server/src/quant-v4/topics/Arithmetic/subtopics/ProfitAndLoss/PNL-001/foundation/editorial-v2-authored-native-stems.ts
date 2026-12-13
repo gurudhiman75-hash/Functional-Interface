@@ -1416,6 +1416,336 @@ export const AUTHORED_NATIVE_STEMS = {
         }
       ],
       "prompt": "पूरे लेन-देन पर व्यापारी का लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+    },
+    "PNL-QL-121": {
+      "contextFamily": "hi:PNL-CP-005:121:खुदरा माप बिक्री",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक अनाज व्यापारी कहता है कि वह गेहूँ लागत मूल्य पर बेचता है और {trueQuantity} किलो के ₹{costPricePerTrueQuantity} लेता है, पर उसके झूठे बाट से उस राशि में केवल {deliveredQuantity} किलो गेहूँ मिलता है।"
+        }
+      ],
+      "prompt": "उसका वास्तविक लाभ प्रतिशत ज्ञात कीजिए।"
+    },
+    "PNL-QL-122": {
+      "contextFamily": "hi:PNL-CP-005:122:कम तौल व्यापार",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक दुकानदार चावल ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो के भाव से खरीदता है। वह ग्राहक से {trueQuantity} किलो के नाम पर ₹{quotedSellingPricePerNominalQuantity} लेता है, पर वास्तव में केवल {deliveredQuantity} किलो देता है।"
+        }
+      ],
+      "prompt": "उसका वास्तविक लाभ या हानि रुपयों में और प्रतिशत में ज्ञात कीजिए।"
+    },
+    "PNL-QL-123": {
+      "contextFamily": "hi:PNL-CP-005:123:मात्रा-आधारित बिक्री",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक फल विक्रेता केले ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो के भाव से खरीदता है और उन पर {declaredRatePercent}% {declaredDirection} का दावा करता है, पर जितने {trueQuantity} किलो का दाम लेता है उसके बदले केवल {deliveredQuantity} किलो देता है।"
+        }
+      ],
+      "prompt": "उसका वास्तविक लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+    },
+    "PNL-QL-124": {
+      "contextFamily": "hi:PNL-CP-005:124:उपभोक्ता मूल्य प्रभाव",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक दूध विक्रेता दूध ₹{costPricePerTrueQuantity} प्रति {trueQuantity} लीटर के भाव से खरीदता है। वह {declaredRatePercent}% {declaredDirection} बताता है, पर जितने {trueQuantity} लीटर का बिल बनाता है उसके बदले केवल {deliveredQuantity} लीटर नापकर देता है।"
+        }
+      ],
+      "prompt": "उसका वास्तविक लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+    },
+    "PNL-QL-125": {
+      "contextFamily": "hi:PNL-CP-005:125:मंडी माप-तौल",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक विक्रेता खाद ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो के भाव से खरीदता है और हर बोरी का बिल ₹{quotedSellingPricePerNominalQuantity} बनाता है, जबकि बोरी में {trueQuantity} किलो होना चाहिए।"
+        }
+      ],
+      "prompt": "वास्तविक {targetRatePercent}% {targetDirection} पाने के लिए हर बोरी में वास्तव में कितने किलो खाद होनी चाहिए?"
+    },
+    "PNL-QL-126": {
+      "contextFamily": "hi:PNL-CP-005:126:खुदरा माप बिक्री",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक हार्डवेयर दुकान पेंच ₹{costPricePerTrueQuantity} प्रति {trueQuantity} नग के भाव से खरीदती है। हर पैकेट {trueQuantity} नग का बताकर बेचा जाता है, पर उसमें केवल {deliveredQuantity} नग होते हैं।"
+        }
+      ],
+      "prompt": "वास्तविक {targetRatePercent}% {targetDirection} पाने के लिए हर पैकेट किस मूल्य पर बेचना चाहिए?"
+    },
+    "PNL-QL-127": {
+      "contextFamily": "hi:PNL-CP-005:127:कम तौल व्यापार",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक चीनी व्यापारी {nominalQuantity} किलो के ₹{purchasePricePerNominalQuantity} देता है, पर उसे वास्तव में {receivedQuantity} किलो मिलती है। फिर वह इसे {nominalQuantity} किलो के लॉट बनाकर ₹{sellingPricePerNominalQuantity} प्रति लॉट बेचता है, पर हर लॉट में केवल {deliveredQuantity} किलो देता है।"
+        }
+      ],
+      "prompt": "उसका वास्तविक लाभ प्रतिशत ज्ञात कीजिए।"
+    },
+    "PNL-QL-128": {
+      "contextFamily": "hi:PNL-CP-005:128:मात्रा-आधारित बिक्री",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक विक्रेता {nominalQuantity} लीटर दूध के ₹{purchasePricePerNominalQuantity} देता है, पर उसे {receivedQuantity} लीटर मिलता है। वह इसे {nominalQuantity} लीटर के लॉट में ₹{sellingPricePerNominalQuantity} प्रति लॉट बेचता है, पर हर लॉट में केवल {deliveredQuantity} लीटर देता है।"
+        }
+      ],
+      "prompt": "उसका वास्तविक लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+    },
+    "PNL-QL-129": {
+      "contextFamily": "hi:PNL-CP-005:129:उपभोक्ता मूल्य प्रभाव",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक दुकानदार आटा ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो के भाव से खरीदता है। वह उस पर लागत से {markupPercent}% अधिक मूल्य अंकित करता है और {discountPercent}% छूट देता है, पर जितने {trueQuantity} किलो का बिल बनाता है उसके बदले केवल {deliveredQuantity} किलो देता है।"
+        }
+      ],
+      "prompt": "उसका वास्तविक लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+    },
+    "PNL-QL-130": {
+      "contextFamily": "hi:PNL-CP-005:130:मंडी माप-तौल",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक विक्रेता चीनी ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो के भाव से खरीदता है। वह जितने {trueQuantity} किलो का बिल बनाता है उसके बदले केवल {deliveredQuantity} किलो देता है और अंकित मूल्य पर {discountPercent}% छूट देता है।"
+        }
+      ],
+      "prompt": "वास्तविक {targetRatePercent}% {targetDirection} पाने के लिए उसे चीनी पर लागत से कितने प्रतिशत अधिक मूल्य अंकित करना चाहिए?"
+    },
+    "PNL-QL-131": {
+      "contextFamily": "hi:PNL-CP-005:131:खुदरा माप बिक्री",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक दुकानदार चावल ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो के भाव से खरीदकर लागत से {markupPercent}% अधिक मूल्य अंकित करता है। वह जितने {trueQuantity} किलो का बिल बनाता है उसके बदले केवल {deliveredQuantity} किलो देता है।"
+        }
+      ],
+      "prompt": "वास्तविक {targetRatePercent}% {targetDirection} पाने के लिए उसे अंकित मूल्य पर कितनी छूट देनी चाहिए?"
+    },
+    "PNL-QL-132": {
+      "contextFamily": "hi:PNL-CP-005:132:कम तौल व्यापार",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक सीमेंट विक्रेता सीमेंट ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो के भाव से खरीदता है। वह भाव में {priceChangePercent}% ({priceDirection}) का बदलाव करता है और साथ ही बिल की तुलना में {shortQuantityPercent}% कम सीमेंट देता है।"
+        }
+      ],
+      "prompt": "उसका वास्तविक लाभ प्रतिशत ज्ञात कीजिए।"
+    },
+    "PNL-QL-133": {
+      "contextFamily": "hi:PNL-CP-005:133:मात्रा-आधारित बिक्री",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक विक्रेता पशु-आहार ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो के भाव से खरीदता है। वह भाव में {priceChangePercent}% ({priceDirection}) का बदलाव करता है और बिल की तुलना में {shortQuantityPercent}% कम आहार देता है।"
+        }
+      ],
+      "prompt": "उसका वास्तविक लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+    },
+    "PNL-QL-134": {
+      "contextFamily": "hi:PNL-CP-005:134:उपभोक्ता मूल्य प्रभाव",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक ग्राहक {trueQuantity} किलो चीनी का मूल्य देता है, पर उसे केवल {deliveredQuantity} किलो मिलती है।"
+        }
+      ],
+      "prompt": "उसके द्वारा वास्तव में चुकाया गया प्रति किलो मूल्य उचित मूल्य से कितने प्रतिशत अधिक है?"
+    },
+    "PNL-QL-135": {
+      "contextFamily": "hi:PNL-CP-005:135:मंडी माप-तौल",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक विक्रेता चावल बेचकर {declaredRatePercent}% {declaredDirection} घोषित करता है। वह {trueQuantity} किलो का बिल बनाता है, पर चाहता है कि उसका वास्तविक परिणाम {actualRatePercent}% {actualDirection} रहे।"
+        }
+      ],
+      "prompt": "हर {trueQuantity} किलो के बिल पर उसे वास्तव में कितने किलो चावल देना चाहिए?"
+    },
+    "PNL-QL-136": {
+      "contextFamily": "hi:PNL-CP-005:136:खुदरा माप बिक्री",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक विक्रेता {trueQuantity} किलो गेहूँ का बिल बनाकर केवल {deliveredQuantity} किलो देता है और इस तरह वास्तविक {actualRatePercent}% {actualDirection} कमाता है।"
+        }
+      ],
+      "prompt": "उसने अपनी मूल्य-सूची पर कितना लाभ या हानि प्रतिशत घोषित किया था?"
+    },
+    "PNL-QL-137": {
+      "contextFamily": "hi:PNL-CP-005:137:कम तौल व्यापार",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक विक्रेता {trueQuantity} किलो चावल के ₹{quotedSellingPricePerNominalQuantity} लेता है, पर केवल {deliveredQuantity} किलो देता है। इस तरह उसे वास्तविक {actualRatePercent}% {actualDirection} होता है।"
+        }
+      ],
+      "prompt": "उसका प्रति {trueQuantity} किलो वास्तविक क्रय मूल्य ज्ञात कीजिए।"
+    },
+    "PNL-QL-138": {
+      "contextFamily": "hi:PNL-CP-005:138:मात्रा-आधारित बिक्री",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक विक्रेता {trueQuantity} किलो आटे के ₹{quotedSellingPricePerNominalQuantity} लेता है, पर केवल {deliveredQuantity} किलो देता है। इस बिक्री पर उसका वास्तविक {actualDirection} ₹{actualAmount} है।"
+        }
+      ],
+      "prompt": "उसका प्रति {trueQuantity} किलो वास्तविक क्रय मूल्य ज्ञात कीजिए।"
+    },
+    "PNL-QL-139": {
+      "contextFamily": "hi:PNL-CP-005:139:उपभोक्ता मूल्य प्रभाव",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक दाल व्यापारी एक लॉट के ₹{purchasePricePerNominalQuantity} देता है, पर उसे 1000 किलो की जगह {receivedQuantity} किलो मिलती है। वह 1000 किलो के हर लॉट को ₹{sellingPricePerNominalQuantity} में बेचता है।"
+        }
+      ],
+      "prompt": "वास्तविक {targetRatePercent}% {targetDirection} पाने के लिए उसे हर लॉट में कितने किलो देने चाहिए?"
+    },
+    "PNL-QL-140": {
+      "contextFamily": "hi:PNL-CP-005:140:मंडी माप-तौल",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक आटा व्यापारी एक खरीद-लॉट के ₹{purchasePricePerNominalQuantity} देता है, जो 1000 किलो का माना गया है। वह 1000 किलो के हर लॉट को ₹{sellingPricePerNominalQuantity} में बेचता है, पर हर लॉट में केवल {deliveredQuantity} किलो देता है।"
+        }
+      ],
+      "prompt": "वास्तविक {targetRatePercent}% {targetDirection} पाने के लिए खरीद-लॉट में वास्तव में कितने किलो आटा होना चाहिए?"
+    },
+    "PNL-QL-141": {
+      "contextFamily": "hi:PNL-CP-005:141:खुदरा माप बिक्री",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक ग्राहक से {trueQuantity} किलो चीनी के ₹{quotedSellingPricePerNominalQuantity} लिए जाते हैं, पर उसे केवल {deliveredQuantity} किलो मिलती है।"
+        }
+      ],
+      "prompt": "पूरे {trueQuantity} किलो के लिए उसे वास्तव में कितना मूल्य चुकाना पड़ता है?"
+    },
+    "PNL-QL-142": {
+      "contextFamily": "hi:PNL-CP-005:142:कम तौल व्यापार",
+      "blocks": [
+        {
+          "type": "caselet",
+          "title": "दो दुकानदारों की योजनाएँ",
+          "paragraphs": [
+            "योजना A: {firstScheme}",
+            "योजना B: {secondScheme}"
+          ]
+        }
+      ],
+      "prompt": "किस योजना में लाभ प्रतिशत अधिक है, और दोनों के लाभ प्रतिशत में कितने अंक का अंतर है?"
+    },
+    "PNL-QL-143": {
+      "contextFamily": "hi:PNL-CP-005:143:मात्रा-आधारित बिक्री",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक दुकान नमक के {trueQuantity} पैकेट ₹{costPricePerTrueQuantity} में खरीदती है। वह {trueQuantity} पैकेट के ₹{quotedSellingPricePerNominalQuantity} लेती है, पर केवल {deliveredQuantity} पैकेट देती है।"
+        }
+      ],
+      "prompt": "उसका वास्तविक लाभ प्रतिशत ज्ञात कीजिए।"
+    },
+    "PNL-QL-144": {
+      "contextFamily": "hi:PNL-CP-005:144:उपभोक्ता मूल्य प्रभाव",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक कपड़ा व्यापारी {trueQuantity} सेमी कपड़े का मूल्य लेता है, पर जिस छड़ को वह एक मीटर कहता है वह केवल {deliveredQuantity} सेमी लंबी है।"
+        }
+      ],
+      "prompt": "छोटी छड़ से ग्राहक से कितने प्रतिशत अधिक वसूली होती है?"
+    },
+    "PNL-QL-145": {
+      "contextFamily": "hi:PNL-CP-005:145:मंडी माप-तौल",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "दो दुकानदारों की बिक्री योजनाएँ तालिका में दी गई हैं।"
+        },
+        {
+          "type": "table",
+          "caption": "बिक्री योजनाएँ",
+          "columns": [
+            "योजना",
+            "मूल्य की शर्त",
+            "मात्रा की शर्त"
+          ],
+          "rowSource": "schemeTable"
+        }
+      ],
+      "prompt": "अधिक लाभदायक योजना पहचानिए और दोनों के वास्तविक लाभ प्रतिशत का अंतर ज्ञात कीजिए।"
+    },
+    "PNL-QL-146": {
+      "contextFamily": "hi:PNL-CP-005:146:खुदरा माप बिक्री",
+      "blocks": [
+        {
+          "type": "caselet",
+          "title": "खुदरा मूल्य-निर्धारण का केसलेट",
+          "paragraphs": [
+            "खुदरा विक्रेता पहले भाव बदलता है और फिर दी जाने वाली मात्रा घटा देता है।",
+            "छूट अंकित मूल्य पर दी जाती है, जबकि वास्तविक लाभ दी गई मात्रा की लागत पर निकाला जाता है।"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": "माल की लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो है, उस पर {markupPercent}% अधिक मूल्य अंकित है, {discountPercent}% छूट दी जाती है और जितने {trueQuantity} किलो का बिल बनता है उसके बदले केवल {deliveredQuantity} किलो दिया जाता है।"
+        }
+      ],
+      "prompt": "वास्तविक लाभ प्रतिशत ज्ञात कीजिए।"
+    },
+    "PNL-QL-147": {
+      "contextFamily": "hi:PNL-CP-005:147:कम तौल व्यापार",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक विक्रेता {trueQuantity} किलो का मूल्य लेता है, पर केवल {deliveredQuantity} किलो देता है।"
+        },
+        {
+          "type": "statements",
+          "lead": "निम्नलिखित कथनों पर विचार कीजिए:",
+          "statements": [
+            "प्रतिशत कमी हमेशा प्रतिशत अधिक वसूली के बराबर होती है।",
+            "प्रभावी मूल्य-गुणक वास्तविक मात्रा को दी गई मात्रा से भाग देने पर मिलता है।",
+            "अधिक वसूली उचित प्रति-इकाई मूल्य पर नहीं, बल्कि चुकाई गई राशि के आधार पर मापनी चाहिए।"
+          ]
+        }
+      ],
+      "prompt": "सही कथन चुनिए।"
+    },
+    "PNL-QL-148": {
+      "contextFamily": "hi:PNL-CP-005:148:मात्रा-आधारित बिक्री",
+      "blocks": [
+        {
+          "type": "data_sufficiency",
+          "question": "{trueQuantity} किलो के बिल वाली बिक्री पर वास्तविक {targetRatePercent}% लाभ के लिए वास्तव में कितने किलो माल देना होगा, यह ज्ञात करना है।",
+          "statements": [
+            "{statementOne}",
+            "{statementTwo}"
+          ],
+          "answerScheme": "STANDARD_TWO_STATEMENT"
+        }
+      ],
+      "prompt": "बताइए कि कोई एक कथन अकेला या दोनों कथन मिलकर पर्याप्त हैं।"
+    },
+    "PNL-QL-149": {
+      "contextFamily": "hi:PNL-CP-005:149:उपभोक्ता मूल्य प्रभाव",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक विक्रेता {trueQuantityExpression} किलो का मूल्य लेता है, {deliveredQuantityExpression} किलो देता है और वास्तविक {actualRatePercent}% लाभ कमाता है।"
+        },
+        {
+          "type": "equation",
+          "latex": "\\frac{S}{C_d}=1+\\frac{r_a}{100}"
+        }
+      ],
+      "prompt": "घोषित लाभ या हानि प्रतिशत बीजीय रूप से ज्ञात कीजिए।"
     }
   },
   "pa": {
@@ -2831,6 +3161,336 @@ export const AUTHORED_NATIVE_STEMS = {
         }
       ],
       "prompt": "ਪੂਰੇ ਲੈਣ-ਦੇਣ 'ਤੇ ਵਪਾਰੀ ਦਾ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-121": {
+      "contextFamily": "pa:PNL-CP-005:121:ਰਿਟੇਲ ਮਾਪ ਵਿਕਰੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਅਨਾਜ ਵਪਾਰੀ ਕਹਿੰਦਾ ਹੈ ਕਿ ਉਹ ਕਣਕ ਲਾਗਤ ਮੁੱਲ 'ਤੇ ਵੇਚਦਾ ਹੈ ਅਤੇ {trueQuantity} ਕਿਲੋ ਦੇ ₹{costPricePerTrueQuantity} ਲੈਂਦਾ ਹੈ, ਪਰ ਉਸ ਦੇ ਝੂਠੇ ਵੱਟੇ ਨਾਲ ਉਸ ਰਕਮ ਵਿੱਚ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋ ਕਣਕ ਮਿਲਦੀ ਹੈ।"
+        }
+      ],
+      "prompt": "ਉਸ ਦਾ ਅਸਲ ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-122": {
+      "contextFamily": "pa:PNL-CP-005:122:ਘੱਟ ਤੋਲ ਵਪਾਰ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਚੌਲ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋ ਦੇ ਭਾਅ ਖਰੀਦਦਾ ਹੈ। ਉਹ ਗਾਹਕ ਤੋਂ {trueQuantity} ਕਿਲੋ ਦੇ ਨਾਮ 'ਤੇ ₹{quotedSellingPricePerNominalQuantity} ਲੈਂਦਾ ਹੈ, ਪਰ ਅਸਲ ਵਿੱਚ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋ ਦਿੰਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਉਸ ਦਾ ਅਸਲ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਰੁਪਇਆਂ ਵਿੱਚ ਅਤੇ ਪ੍ਰਤੀਸ਼ਤ ਵਿੱਚ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-123": {
+      "contextFamily": "pa:PNL-CP-005:123:ਮਾਤਰਾ-ਆਧਾਰਿਤ ਵਿਕਰੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਫਲ ਵਿਕਰੇਤਾ ਕੇਲੇ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋ ਦੇ ਭਾਅ ਖਰੀਦਦਾ ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ 'ਤੇ {declaredRatePercent}% {declaredDirection} ਦਾ ਦਾਅਵਾ ਕਰਦਾ ਹੈ, ਪਰ ਜਿੰਨੇ {trueQuantity} ਕਿਲੋ ਦਾ ਮੁੱਲ ਲੈਂਦਾ ਹੈ ਉਸ ਦੇ ਬਦਲੇ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋ ਦਿੰਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਉਸ ਦਾ ਅਸਲ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-124": {
+      "contextFamily": "pa:PNL-CP-005:124:ਖਪਤਕਾਰ ਕੀਮਤ ਪ੍ਰਭਾਵ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਦੁੱਧ ਵਿਕਰੇਤਾ ਦੁੱਧ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਲੀਟਰ ਦੇ ਭਾਅ ਖਰੀਦਦਾ ਹੈ। ਉਹ {declaredRatePercent}% {declaredDirection} ਦੱਸਦਾ ਹੈ, ਪਰ ਜਿੰਨੇ {trueQuantity} ਲੀਟਰ ਦਾ ਬਿੱਲ ਬਣਾਉਂਦਾ ਹੈ ਉਸ ਦੇ ਬਦਲੇ ਸਿਰਫ਼ {deliveredQuantity} ਲੀਟਰ ਮਿਣ ਕੇ ਦਿੰਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਉਸ ਦਾ ਅਸਲ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-125": {
+      "contextFamily": "pa:PNL-CP-005:125:ਮੰਡੀ ਮਾਪ-ਤੋਲ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਵਿਕਰੇਤਾ ਖਾਦ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋ ਦੇ ਭਾਅ ਖਰੀਦਦਾ ਹੈ ਅਤੇ ਹਰ ਬੋਰੀ ਦਾ ਬਿੱਲ ₹{quotedSellingPricePerNominalQuantity} ਬਣਾਉਂਦਾ ਹੈ, ਜਦਕਿ ਬੋਰੀ ਵਿੱਚ {trueQuantity} ਕਿਲੋ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ।"
+        }
+      ],
+      "prompt": "ਅਸਲ {targetRatePercent}% {targetDirection} ਪਾਉਣ ਲਈ ਹਰ ਬੋਰੀ ਵਿੱਚ ਅਸਲ ਵਿੱਚ ਕਿੰਨੇ ਕਿਲੋ ਖਾਦ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ?"
+    },
+    "PNL-QL-126": {
+      "contextFamily": "pa:PNL-CP-005:126:ਰਿਟੇਲ ਮਾਪ ਵਿਕਰੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਹਾਰਡਵੇਅਰ ਦੁਕਾਨ ਪੇਚ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਨਗ ਦੇ ਭਾਅ ਖਰੀਦਦੀ ਹੈ। ਹਰ ਪੈਕਟ {trueQuantity} ਨਗ ਦਾ ਦੱਸ ਕੇ ਵੇਚਿਆ ਜਾਂਦਾ ਹੈ, ਪਰ ਉਸ ਵਿੱਚ ਸਿਰਫ਼ {deliveredQuantity} ਨਗ ਹੁੰਦੇ ਹਨ।"
+        }
+      ],
+      "prompt": "ਅਸਲ {targetRatePercent}% {targetDirection} ਪਾਉਣ ਲਈ ਹਰ ਪੈਕਟ ਕਿਸ ਮੁੱਲ 'ਤੇ ਵੇਚਣਾ ਚਾਹੀਦਾ ਹੈ?"
+    },
+    "PNL-QL-127": {
+      "contextFamily": "pa:PNL-CP-005:127:ਘੱਟ ਤੋਲ ਵਪਾਰ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਖੰਡ ਵਪਾਰੀ {nominalQuantity} ਕਿਲੋ ਦੇ ₹{purchasePricePerNominalQuantity} ਦਿੰਦਾ ਹੈ, ਪਰ ਉਸ ਨੂੰ ਅਸਲ ਵਿੱਚ {receivedQuantity} ਕਿਲੋ ਮਿਲਦੀ ਹੈ। ਫਿਰ ਉਹ ਇਸ ਨੂੰ {nominalQuantity} ਕਿਲੋ ਦੇ ਲਾਟ ਬਣਾ ਕੇ ₹{sellingPricePerNominalQuantity} ਪ੍ਰਤੀ ਲਾਟ ਵੇਚਦਾ ਹੈ, ਪਰ ਹਰ ਲਾਟ ਵਿੱਚ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋ ਦਿੰਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਉਸ ਦਾ ਅਸਲ ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-128": {
+      "contextFamily": "pa:PNL-CP-005:128:ਮਾਤਰਾ-ਆਧਾਰਿਤ ਵਿਕਰੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਵਿਕਰੇਤਾ {nominalQuantity} ਲੀਟਰ ਦੁੱਧ ਦੇ ₹{purchasePricePerNominalQuantity} ਦਿੰਦਾ ਹੈ, ਪਰ ਉਸ ਨੂੰ {receivedQuantity} ਲੀਟਰ ਮਿਲਦਾ ਹੈ। ਉਹ ਇਸ ਨੂੰ {nominalQuantity} ਲੀਟਰ ਦੇ ਲਾਟ ਵਿੱਚ ₹{sellingPricePerNominalQuantity} ਪ੍ਰਤੀ ਲਾਟ ਵੇਚਦਾ ਹੈ, ਪਰ ਹਰ ਲਾਟ ਵਿੱਚ ਸਿਰਫ਼ {deliveredQuantity} ਲੀਟਰ ਦਿੰਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਉਸ ਦਾ ਅਸਲ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-129": {
+      "contextFamily": "pa:PNL-CP-005:129:ਖਪਤਕਾਰ ਕੀਮਤ ਪ੍ਰਭਾਵ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਆਟਾ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋ ਦੇ ਭਾਅ ਖਰੀਦਦਾ ਹੈ। ਉਹ ਉਸ 'ਤੇ ਲਾਗਤ ਤੋਂ {markupPercent}% ਵੱਧ ਮੁੱਲ ਅੰਕਿਤ ਕਰਦਾ ਹੈ ਅਤੇ {discountPercent}% ਛੋਟ ਦਿੰਦਾ ਹੈ, ਪਰ ਜਿੰਨੇ {trueQuantity} ਕਿਲੋ ਦਾ ਬਿੱਲ ਬਣਾਉਂਦਾ ਹੈ ਉਸ ਦੇ ਬਦਲੇ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋ ਦਿੰਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਉਸ ਦਾ ਅਸਲ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-130": {
+      "contextFamily": "pa:PNL-CP-005:130:ਮੰਡੀ ਮਾਪ-ਤੋਲ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਵਿਕਰੇਤਾ ਖੰਡ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋ ਦੇ ਭਾਅ ਖਰੀਦਦਾ ਹੈ। ਉਹ ਜਿੰਨੇ {trueQuantity} ਕਿਲੋ ਦਾ ਬਿੱਲ ਬਣਾਉਂਦਾ ਹੈ ਉਸ ਦੇ ਬਦਲੇ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋ ਦਿੰਦਾ ਹੈ ਅਤੇ ਅੰਕਿਤ ਮੁੱਲ 'ਤੇ {discountPercent}% ਛੋਟ ਦਿੰਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਅਸਲ {targetRatePercent}% {targetDirection} ਪਾਉਣ ਲਈ ਉਸ ਨੂੰ ਖੰਡ 'ਤੇ ਲਾਗਤ ਤੋਂ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਵੱਧ ਮੁੱਲ ਅੰਕਿਤ ਕਰਨਾ ਚਾਹੀਦਾ ਹੈ?"
+    },
+    "PNL-QL-131": {
+      "contextFamily": "pa:PNL-CP-005:131:ਰਿਟੇਲ ਮਾਪ ਵਿਕਰੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਚੌਲ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋ ਦੇ ਭਾਅ ਖਰੀਦ ਕੇ ਲਾਗਤ ਤੋਂ {markupPercent}% ਵੱਧ ਮੁੱਲ ਅੰਕਿਤ ਕਰਦਾ ਹੈ। ਉਹ ਜਿੰਨੇ {trueQuantity} ਕਿਲੋ ਦਾ ਬਿੱਲ ਬਣਾਉਂਦਾ ਹੈ ਉਸ ਦੇ ਬਦਲੇ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋ ਦਿੰਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਅਸਲ {targetRatePercent}% {targetDirection} ਪਾਉਣ ਲਈ ਉਸ ਨੂੰ ਅੰਕਿਤ ਮੁੱਲ 'ਤੇ ਕਿੰਨੀ ਛੋਟ ਦੇਣੀ ਚਾਹੀਦੀ ਹੈ?"
+    },
+    "PNL-QL-132": {
+      "contextFamily": "pa:PNL-CP-005:132:ਘੱਟ ਤੋਲ ਵਪਾਰ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਸੀਮਿੰਟ ਵਿਕਰੇਤਾ ਸੀਮਿੰਟ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋ ਦੇ ਭਾਅ ਖਰੀਦਦਾ ਹੈ। ਉਹ ਭਾਅ ਵਿੱਚ {priceChangePercent}% ({priceDirection}) ਦਾ ਬਦਲਾਅ ਕਰਦਾ ਹੈ ਅਤੇ ਨਾਲ ਹੀ ਬਿੱਲ ਨਾਲੋਂ {shortQuantityPercent}% ਘੱਟ ਸੀਮਿੰਟ ਦਿੰਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਉਸ ਦਾ ਅਸਲ ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-133": {
+      "contextFamily": "pa:PNL-CP-005:133:ਮਾਤਰਾ-ਆਧਾਰਿਤ ਵਿਕਰੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਵਿਕਰੇਤਾ ਪਸ਼ੂ-ਚਾਰਾ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋ ਦੇ ਭਾਅ ਖਰੀਦਦਾ ਹੈ। ਉਹ ਭਾਅ ਵਿੱਚ {priceChangePercent}% ({priceDirection}) ਦਾ ਬਦਲਾਅ ਕਰਦਾ ਹੈ ਅਤੇ ਬਿੱਲ ਨਾਲੋਂ {shortQuantityPercent}% ਘੱਟ ਚਾਰਾ ਦਿੰਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਉਸ ਦਾ ਅਸਲ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-134": {
+      "contextFamily": "pa:PNL-CP-005:134:ਖਪਤਕਾਰ ਕੀਮਤ ਪ੍ਰਭਾਵ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਗਾਹਕ {trueQuantity} ਕਿਲੋ ਖੰਡ ਦਾ ਮੁੱਲ ਦਿੰਦਾ ਹੈ, ਪਰ ਉਸ ਨੂੰ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋ ਮਿਲਦੀ ਹੈ।"
+        }
+      ],
+      "prompt": "ਉਸ ਵੱਲੋਂ ਅਸਲ ਵਿੱਚ ਅਦਾ ਕੀਤਾ ਪ੍ਰਤੀ ਕਿਲੋ ਮੁੱਲ ਉਚਿਤ ਮੁੱਲ ਨਾਲੋਂ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਵੱਧ ਹੈ?"
+    },
+    "PNL-QL-135": {
+      "contextFamily": "pa:PNL-CP-005:135:ਮੰਡੀ ਮਾਪ-ਤੋਲ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਵਿਕਰੇਤਾ ਚੌਲ ਵੇਚ ਕੇ {declaredRatePercent}% {declaredDirection} ਦੱਸਦਾ ਹੈ। ਉਹ {trueQuantity} ਕਿਲੋ ਦਾ ਬਿੱਲ ਬਣਾਉਂਦਾ ਹੈ, ਪਰ ਚਾਹੁੰਦਾ ਹੈ ਕਿ ਉਸ ਦਾ ਅਸਲ ਨਤੀਜਾ {actualRatePercent}% {actualDirection} ਰਹੇ।"
+        }
+      ],
+      "prompt": "ਹਰ {trueQuantity} ਕਿਲੋ ਦੇ ਬਿੱਲ 'ਤੇ ਉਸ ਨੂੰ ਅਸਲ ਵਿੱਚ ਕਿੰਨੇ ਕਿਲੋ ਚੌਲ ਦੇਣੇ ਚਾਹੀਦੇ ਹਨ?"
+    },
+    "PNL-QL-136": {
+      "contextFamily": "pa:PNL-CP-005:136:ਰਿਟੇਲ ਮਾਪ ਵਿਕਰੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਵਿਕਰੇਤਾ {trueQuantity} ਕਿਲੋ ਕਣਕ ਦਾ ਬਿੱਲ ਬਣਾ ਕੇ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋ ਦਿੰਦਾ ਹੈ ਅਤੇ ਇਸ ਤਰ੍ਹਾਂ ਅਸਲ {actualRatePercent}% {actualDirection} ਕਮਾਉਂਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਉਸ ਨੇ ਆਪਣੀ ਮੁੱਲ-ਸੂਚੀ 'ਤੇ ਕਿੰਨਾ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਐਲਾਨਿਆ ਸੀ?"
+    },
+    "PNL-QL-137": {
+      "contextFamily": "pa:PNL-CP-005:137:ਘੱਟ ਤੋਲ ਵਪਾਰ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਵਿਕਰੇਤਾ {trueQuantity} ਕਿਲੋ ਚੌਲ ਦੇ ₹{quotedSellingPricePerNominalQuantity} ਲੈਂਦਾ ਹੈ, ਪਰ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋ ਦਿੰਦਾ ਹੈ। ਇਸ ਤਰ੍ਹਾਂ ਉਸ ਨੂੰ ਅਸਲ {actualRatePercent}% {actualDirection} ਹੁੰਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਉਸ ਦਾ ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋ ਅਸਲ ਖਰੀਦ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-138": {
+      "contextFamily": "pa:PNL-CP-005:138:ਮਾਤਰਾ-ਆਧਾਰਿਤ ਵਿਕਰੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਵਿਕਰੇਤਾ {trueQuantity} ਕਿਲੋ ਆਟੇ ਦੇ ₹{quotedSellingPricePerNominalQuantity} ਲੈਂਦਾ ਹੈ, ਪਰ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋ ਦਿੰਦਾ ਹੈ। ਇਸ ਵਿਕਰੀ 'ਤੇ ਉਸ ਦਾ ਅਸਲ {actualDirection} ₹{actualAmount} ਹੈ।"
+        }
+      ],
+      "prompt": "ਉਸ ਦਾ ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋ ਅਸਲ ਖਰੀਦ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-139": {
+      "contextFamily": "pa:PNL-CP-005:139:ਖਪਤਕਾਰ ਕੀਮਤ ਪ੍ਰਭਾਵ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਦਾਲ ਵਪਾਰੀ ਇੱਕ ਲਾਟ ਦੇ ₹{purchasePricePerNominalQuantity} ਦਿੰਦਾ ਹੈ, ਪਰ ਉਸ ਨੂੰ 1000 ਕਿਲੋ ਦੀ ਥਾਂ {receivedQuantity} ਕਿਲੋ ਮਿਲਦੀ ਹੈ। ਉਹ 1000 ਕਿਲੋ ਦੇ ਹਰ ਲਾਟ ਨੂੰ ₹{sellingPricePerNominalQuantity} ਵਿੱਚ ਵੇਚਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਅਸਲ {targetRatePercent}% {targetDirection} ਪਾਉਣ ਲਈ ਉਸ ਨੂੰ ਹਰ ਲਾਟ ਵਿੱਚ ਕਿੰਨੇ ਕਿਲੋ ਦੇਣੇ ਚਾਹੀਦੇ ਹਨ?"
+    },
+    "PNL-QL-140": {
+      "contextFamily": "pa:PNL-CP-005:140:ਮੰਡੀ ਮਾਪ-ਤੋਲ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਆਟਾ ਵਪਾਰੀ ਇੱਕ ਖਰੀਦ-ਲਾਟ ਦੇ ₹{purchasePricePerNominalQuantity} ਦਿੰਦਾ ਹੈ, ਜੋ 1000 ਕਿਲੋ ਦਾ ਮੰਨਿਆ ਗਿਆ ਹੈ। ਉਹ 1000 ਕਿਲੋ ਦੇ ਹਰ ਲਾਟ ਨੂੰ ₹{sellingPricePerNominalQuantity} ਵਿੱਚ ਵੇਚਦਾ ਹੈ, ਪਰ ਹਰ ਲਾਟ ਵਿੱਚ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋ ਦਿੰਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਅਸਲ {targetRatePercent}% {targetDirection} ਪਾਉਣ ਲਈ ਖਰੀਦ-ਲਾਟ ਵਿੱਚ ਅਸਲ ਵਿੱਚ ਕਿੰਨੇ ਕਿਲੋ ਆਟਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ?"
+    },
+    "PNL-QL-141": {
+      "contextFamily": "pa:PNL-CP-005:141:ਰਿਟੇਲ ਮਾਪ ਵਿਕਰੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਗਾਹਕ ਤੋਂ {trueQuantity} ਕਿਲੋ ਖੰਡ ਦੇ ₹{quotedSellingPricePerNominalQuantity} ਲਏ ਜਾਂਦੇ ਹਨ, ਪਰ ਉਸ ਨੂੰ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋ ਮਿਲਦੀ ਹੈ।"
+        }
+      ],
+      "prompt": "ਪੂਰੇ {trueQuantity} ਕਿਲੋ ਲਈ ਉਸ ਨੂੰ ਅਸਲ ਵਿੱਚ ਕਿੰਨਾ ਮੁੱਲ ਅਦਾ ਕਰਨਾ ਪੈਂਦਾ ਹੈ?"
+    },
+    "PNL-QL-142": {
+      "contextFamily": "pa:PNL-CP-005:142:ਘੱਟ ਤੋਲ ਵਪਾਰ",
+      "blocks": [
+        {
+          "type": "caselet",
+          "title": "ਦੋ ਦੁਕਾਨਦਾਰਾਂ ਦੀਆਂ ਯੋਜਨਾਵਾਂ",
+          "paragraphs": [
+            "ਯੋਜਨਾ A: {firstScheme}",
+            "ਯੋਜਨਾ B: {secondScheme}"
+          ]
+        }
+      ],
+      "prompt": "ਕਿਹੜੀ ਯੋਜਨਾ ਵਿੱਚ ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਵੱਧ ਹੈ, ਅਤੇ ਦੋਵਾਂ ਦੇ ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਵਿੱਚ ਕਿੰਨੇ ਅੰਕਾਂ ਦਾ ਅੰਤਰ ਹੈ?"
+    },
+    "PNL-QL-143": {
+      "contextFamily": "pa:PNL-CP-005:143:ਮਾਤਰਾ-ਆਧਾਰਿਤ ਵਿਕਰੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਦੁਕਾਨ ਲੂਣ ਦੇ {trueQuantity} ਪੈਕਟ ₹{costPricePerTrueQuantity} ਵਿੱਚ ਖਰੀਦਦੀ ਹੈ। ਉਹ {trueQuantity} ਪੈਕਟਾਂ ਦੇ ₹{quotedSellingPricePerNominalQuantity} ਲੈਂਦੀ ਹੈ, ਪਰ ਸਿਰਫ਼ {deliveredQuantity} ਪੈਕਟ ਦਿੰਦੀ ਹੈ।"
+        }
+      ],
+      "prompt": "ਉਸ ਦਾ ਅਸਲ ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-144": {
+      "contextFamily": "pa:PNL-CP-005:144:ਖਪਤਕਾਰ ਕੀਮਤ ਪ੍ਰਭਾਵ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਕੱਪੜਾ ਵਪਾਰੀ {trueQuantity} ਸੈਂਟੀਮੀਟਰ ਕੱਪੜੇ ਦਾ ਮੁੱਲ ਲੈਂਦਾ ਹੈ, ਪਰ ਜਿਸ ਛੜੀ ਨੂੰ ਉਹ ਇੱਕ ਮੀਟਰ ਕਹਿੰਦਾ ਹੈ ਉਹ ਸਿਰਫ਼ {deliveredQuantity} ਸੈਂਟੀਮੀਟਰ ਲੰਬੀ ਹੈ।"
+        }
+      ],
+      "prompt": "ਛੋਟੀ ਛੜੀ ਨਾਲ ਗਾਹਕ ਤੋਂ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਵੱਧ ਵਸੂਲੀ ਹੁੰਦੀ ਹੈ?"
+    },
+    "PNL-QL-145": {
+      "contextFamily": "pa:PNL-CP-005:145:ਮੰਡੀ ਮਾਪ-ਤੋਲ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਦੋ ਦੁਕਾਨਦਾਰਾਂ ਦੀਆਂ ਵਿਕਰੀ ਯੋਜਨਾਵਾਂ ਸਾਰਣੀ ਵਿੱਚ ਦਿੱਤੀਆਂ ਹਨ।"
+        },
+        {
+          "type": "table",
+          "caption": "ਵਿਕਰੀ ਯੋਜਨਾਵਾਂ",
+          "columns": [
+            "ਯੋਜਨਾ",
+            "ਮੁੱਲ ਦੀ ਸ਼ਰਤ",
+            "ਮਾਤਰਾ ਦੀ ਸ਼ਰਤ"
+          ],
+          "rowSource": "schemeTable"
+        }
+      ],
+      "prompt": "ਵੱਧ ਮੁਨਾਫ਼ੇ ਵਾਲੀ ਯੋਜਨਾ ਪਛਾਣੋ ਅਤੇ ਦੋਵਾਂ ਦੇ ਅਸਲ ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-146": {
+      "contextFamily": "pa:PNL-CP-005:146:ਰਿਟੇਲ ਮਾਪ ਵਿਕਰੀ",
+      "blocks": [
+        {
+          "type": "caselet",
+          "title": "ਪਰਚੂਨ ਮੁੱਲ-ਨਿਰਧਾਰਨ ਦਾ ਕੇਸਲੈਟ",
+          "paragraphs": [
+            "ਪਰਚੂਨ ਵਿਕਰੇਤਾ ਪਹਿਲਾਂ ਭਾਅ ਬਦਲਦਾ ਹੈ ਅਤੇ ਫਿਰ ਦਿੱਤੀ ਜਾਣ ਵਾਲੀ ਮਾਤਰਾ ਘਟਾ ਦਿੰਦਾ ਹੈ।",
+            "ਛੋਟ ਅੰਕਿਤ ਮੁੱਲ 'ਤੇ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ, ਜਦਕਿ ਅਸਲ ਮੁਨਾਫ਼ਾ ਦਿੱਤੀ ਮਾਤਰਾ ਦੀ ਲਾਗਤ 'ਤੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ।"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": "ਮਾਲ ਦੀ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋ ਹੈ, ਉਸ 'ਤੇ {markupPercent}% ਵੱਧ ਮੁੱਲ ਅੰਕਿਤ ਹੈ, {discountPercent}% ਛੋਟ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ ਅਤੇ ਜਿੰਨੇ {trueQuantity} ਕਿਲੋ ਦਾ ਬਿੱਲ ਬਣਦਾ ਹੈ ਉਸ ਦੇ ਬਦਲੇ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਅਸਲ ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-147": {
+      "contextFamily": "pa:PNL-CP-005:147:ਘੱਟ ਤੋਲ ਵਪਾਰ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਵਿਕਰੇਤਾ {trueQuantity} ਕਿਲੋ ਦਾ ਮੁੱਲ ਲੈਂਦਾ ਹੈ, ਪਰ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋ ਦਿੰਦਾ ਹੈ।"
+        },
+        {
+          "type": "statements",
+          "lead": "ਹੇਠਾਂ ਦਿੱਤੇ ਕਥਨਾਂ ਬਾਰੇ ਵਿਚਾਰ ਕਰੋ:",
+          "statements": [
+            "ਪ੍ਰਤੀਸ਼ਤ ਕਮੀ ਹਮੇਸ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਵੱਧ ਵਸੂਲੀ ਦੇ ਬਰਾਬਰ ਹੁੰਦੀ ਹੈ।",
+            "ਪ੍ਰਭਾਵੀ ਮੁੱਲ-ਗੁਣਕ ਅਸਲ ਮਾਤਰਾ ਨੂੰ ਦਿੱਤੀ ਮਾਤਰਾ ਨਾਲ ਭਾਗ ਕਰਨ 'ਤੇ ਮਿਲਦਾ ਹੈ।",
+            "ਵੱਧ ਵਸੂਲੀ ਉਚਿਤ ਪ੍ਰਤੀ-ਇਕਾਈ ਮੁੱਲ 'ਤੇ ਨਹੀਂ, ਸਗੋਂ ਅਦਾ ਕੀਤੀ ਰਕਮ ਦੇ ਆਧਾਰ 'ਤੇ ਮਾਪੀ ਜਾਣੀ ਚਾਹੀਦੀ ਹੈ।"
+          ]
+        }
+      ],
+      "prompt": "ਸਹੀ ਕਥਨ ਚੁਣੋ।"
+    },
+    "PNL-QL-148": {
+      "contextFamily": "pa:PNL-CP-005:148:ਮਾਤਰਾ-ਆਧਾਰਿਤ ਵਿਕਰੀ",
+      "blocks": [
+        {
+          "type": "data_sufficiency",
+          "question": "{trueQuantity} ਕਿਲੋ ਦੇ ਬਿੱਲ ਵਾਲੀ ਵਿਕਰੀ 'ਤੇ ਅਸਲ {targetRatePercent}% ਮੁਨਾਫ਼ੇ ਲਈ ਅਸਲ ਵਿੱਚ ਕਿੰਨੇ ਕਿਲੋ ਮਾਲ ਦੇਣਾ ਪਵੇਗਾ, ਇਹ ਪਤਾ ਕਰਨਾ ਹੈ।",
+          "statements": [
+            "{statementOne}",
+            "{statementTwo}"
+          ],
+          "answerScheme": "STANDARD_TWO_STATEMENT"
+        }
+      ],
+      "prompt": "ਦੱਸੋ ਕਿ ਕੋਈ ਇੱਕ ਕਥਨ ਇਕੱਲਾ ਜਾਂ ਦੋਵੇਂ ਕਥਨ ਮਿਲ ਕੇ ਕਾਫ਼ੀ ਹਨ।"
+    },
+    "PNL-QL-149": {
+      "contextFamily": "pa:PNL-CP-005:149:ਖਪਤਕਾਰ ਕੀਮਤ ਪ੍ਰਭਾਵ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਵਿਕਰੇਤਾ {trueQuantityExpression} ਕਿਲੋ ਦਾ ਮੁੱਲ ਲੈਂਦਾ ਹੈ, {deliveredQuantityExpression} ਕਿਲੋ ਦਿੰਦਾ ਹੈ ਅਤੇ ਅਸਲ {actualRatePercent}% ਮੁਨਾਫ਼ਾ ਕਮਾਉਂਦਾ ਹੈ।"
+        },
+        {
+          "type": "equation",
+          "latex": "\\frac{S}{C_d}=1+\\frac{r_a}{100}"
+        }
+      ],
+      "prompt": "ਐਲਾਨਿਆ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਬੀਜਗਣਿਤ ਰੂਪ ਵਿੱਚ ਪਤਾ ਕਰੋ।"
     }
   }
 } as const;

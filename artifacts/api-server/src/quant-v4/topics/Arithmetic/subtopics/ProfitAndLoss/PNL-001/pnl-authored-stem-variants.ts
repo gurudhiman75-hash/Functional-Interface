@@ -596,12 +596,12 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "A seller claims no profit by charging ₹{costPricePerTrueQuantity} for {trueQuantity} kg, yet delivers only {deliveredQuantity} kg. What profit percentage does he actually earn?"
     ],
     "hi": [
-      "एक अनाज व्यापारी {trueQuantity} किग्रा के लिए क्रय मूल्य ₹{costPricePerTrueQuantity} ही लेता है, पर देता केवल {deliveredQuantity} किग्रा है। वास्तविक लाभ प्रतिशत ज्ञात कीजिए।",
-      "एक विक्रेता ₹{costPricePerTrueQuantity} में {trueQuantity} किग्रा देने का दावा करता है, लेकिन देता केवल {deliveredQuantity} किग्रा है। वास्तविक लाभ प्रतिशत क्या है?"
+      "एक अनाज व्यापारी {trueQuantity} किलो के लिए क्रय मूल्य ₹{costPricePerTrueQuantity} ही लेता है, पर देता केवल {deliveredQuantity} किलो है। वास्तविक लाभ प्रतिशत ज्ञात कीजिए।",
+      "एक विक्रेता ₹{costPricePerTrueQuantity} में {trueQuantity} किलो देने का दावा करता है, लेकिन देता केवल {deliveredQuantity} किलो है। वास्तविक लाभ प्रतिशत क्या है?"
     ],
     "pa": [
-      "ਇੱਕ ਅਨਾਜ ਵਪਾਰੀ {trueQuantity} ਕਿਲੋਗ੍ਰਾਮ ਲਈ ਖਰੀਦ ਮੁੱਲ ₹{costPricePerTrueQuantity} ਹੀ ਲੈਂਦਾ ਹੈ, ਪਰ ਦਿੰਦਾ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋਗ੍ਰਾਮ ਹੈ। ਅਸਲ ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
-      "ਇੱਕ ਵਿਕਰੇਤਾ ₹{costPricePerTrueQuantity} ਵਿੱਚ {trueQuantity} ਕਿਲੋਗ੍ਰਾਮ ਦੇਣ ਦਾ ਦਾਅਵਾ ਕਰਦਾ ਹੈ, ਪਰ ਦਿੰਦਾ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋਗ੍ਰਾਮ ਹੈ। ਅਸਲ ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਕੀ ਹੈ?"
+      "ਇੱਕ ਅਨਾਜ ਵਪਾਰੀ {trueQuantity} ਕਿਲੋਗ੍ਰਾਮ ਲਈ ਖਰੀਦ ਮੁੱਲ ₹{costPricePerTrueQuantity} ਹੀ ਲੈਂਦਾ ਹੈ, ਪਰ ਦਿੰਦਾ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋਗ੍ਰਾਮ ਹੈ। ਅਸਲ ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+      "ਇੱਕ ਵਿਕਰੇਤਾ ₹{costPricePerTrueQuantity} ਵਿੱਚ {trueQuantity} ਕਿਲੋਗ੍ਰਾਮ ਦੇਣ ਦਾ ਦਾਅਵਾ ਕਰਦਾ ਹੈ, ਪਰ ਦਿੰਦਾ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋਗ੍ਰਾਮ ਹੈ। ਅਸਲ ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਕੀ ਹੈ?"
     ]
   },
   "PNL-QL-122": {
@@ -610,11 +610,11 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "For rice costing ₹{costPricePerTrueQuantity} per {trueQuantity} kg, a seller bills ₹{quotedSellingPricePerNominalQuantity} while delivering {deliveredQuantity} kg. Determine the actual amount and percentage result."
     ],
     "hi": [
-      "{trueQuantity} किग्रा चावल की वास्तविक लागत ₹{costPricePerTrueQuantity} है। दुकानदार ₹{quotedSellingPricePerNominalQuantity} लेता है लेकिन देता {deliveredQuantity} किग्रा है। वास्तविक लाभ या हानि की राशि और प्रतिशत ज्ञात कीजिए।",
-      "₹{costPricePerTrueQuantity} प्रति {trueQuantity} किग्रा लागत वाले चावल के लिए विक्रेता ₹{quotedSellingPricePerNominalQuantity} बिल करता है और {deliveredQuantity} किग्रा देता है। वास्तविक राशि और प्रतिशत परिणाम ज्ञात कीजिए।"
+      "{trueQuantity} किलो चावल की वास्तविक लागत ₹{costPricePerTrueQuantity} है। दुकानदार ₹{quotedSellingPricePerNominalQuantity} लेता है लेकिन देता {deliveredQuantity} किलो है। वास्तविक लाभ या हानि की राशि और प्रतिशत ज्ञात कीजिए।",
+      "₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो लागत वाले चावल के लिए विक्रेता ₹{quotedSellingPricePerNominalQuantity} बिल करता है और {deliveredQuantity} किलो देता है। वास्तविक राशि और प्रतिशत परिणाम ज्ञात कीजिए।"
     ],
     "pa": [
-      "{trueQuantity} ਕਿਲੋਗ੍ਰਾਮ ਚੌਲਾਂ ਦੀ ਅਸਲ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਹੈ। ਦੁਕਾਨਦਾਰ ₹{quotedSellingPricePerNominalQuantity} ਲੈਂਦਾ ਹੈ ਪਰ ਦਿੰਦਾ {deliveredQuantity} ਕਿਲੋਗ੍ਰਾਮ ਹੈ। ਅਸਲ ਲਾਭ ਜਾਂ ਘਾਟੇ ਦੀ ਰਕਮ ਅਤੇ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+      "{trueQuantity} ਕਿਲੋਗ੍ਰਾਮ ਚੌਲਾਂ ਦੀ ਅਸਲ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਹੈ। ਦੁਕਾਨਦਾਰ ₹{quotedSellingPricePerNominalQuantity} ਲੈਂਦਾ ਹੈ ਪਰ ਦਿੰਦਾ {deliveredQuantity} ਕਿਲੋਗ੍ਰਾਮ ਹੈ। ਅਸਲ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟੇ ਦੀ ਰਕਮ ਅਤੇ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
       "₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋਗ੍ਰਾਮ ਲਾਗਤ ਵਾਲੇ ਚੌਲਾਂ ਲਈ ਵਿਕਰੇਤਾ ₹{quotedSellingPricePerNominalQuantity} ਬਿੱਲ ਕਰਦਾ ਹੈ ਅਤੇ {deliveredQuantity} ਕਿਲੋਗ੍ਰਾਮ ਦਿੰਦਾ ਹੈ। ਅਸਲ ਰਕਮ ਅਤੇ ਪ੍ਰਤੀਸ਼ਤ ਨਤੀਜਾ ਪਤਾ ਕਰੋ।"
     ]
   },
@@ -624,26 +624,26 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "A fruit seller quotes a {declaredRatePercent}% {declaredDirection} on goods costing ₹{costPricePerTrueQuantity} per {trueQuantity} kg, while delivering just {deliveredQuantity} kg. What is the real profit or loss percentage?"
     ],
     "hi": [
-      "फल की लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किग्रा है। विक्रेता {declaredRatePercent}% {declaredDirection} बताता है, लेकिन प्रत्येक बिल किए गए लॉट में केवल {deliveredQuantity} किग्रा देता है। वास्तविक प्रतिशत परिणाम ज्ञात कीजिए।",
-      "₹{costPricePerTrueQuantity} प्रति {trueQuantity} किग्रा लागत वाले फल पर विक्रेता {declaredRatePercent}% {declaredDirection} बताता है, पर देता केवल {deliveredQuantity} किग्रा है। वास्तविक लाभ या हानि प्रतिशत क्या है?"
+      "फल की लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो है। विक्रेता {declaredRatePercent}% {declaredDirection} बताता है, लेकिन प्रत्येक बिल किए गए लॉट में केवल {deliveredQuantity} किलो देता है। वास्तविक प्रतिशत परिणाम ज्ञात कीजिए।",
+      "₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो लागत वाले फल पर विक्रेता {declaredRatePercent}% {declaredDirection} बताता है, पर देता केवल {deliveredQuantity} किलो है। वास्तविक लाभ या हानि प्रतिशत क्या है?"
     ],
     "pa": [
       "ਫਲਾਂ ਦੀ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋਗ੍ਰਾਮ ਹੈ। ਵਿਕਰੇਤਾ {declaredRatePercent}% {declaredDirection} ਦੱਸਦਾ ਹੈ, ਪਰ ਹਰ ਬਿੱਲ ਕੀਤੇ ਲਾਟ ਵਿੱਚ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋਗ੍ਰਾਮ ਦਿੰਦਾ ਹੈ। ਅਸਲ ਪ੍ਰਤੀਸ਼ਤ ਨਤੀਜਾ ਪਤਾ ਕਰੋ।",
-      "₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋਗ੍ਰਾਮ ਲਾਗਤ ਵਾਲੇ ਫਲਾਂ 'ਤੇ ਵਿਕਰੇਤਾ {declaredRatePercent}% {declaredDirection} ਦੱਸਦਾ ਹੈ, ਪਰ ਦਿੰਦਾ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋਗ੍ਰਾਮ ਹੈ। ਅਸਲ ਲਾਭ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਕੀ ਹੈ?"
+      "₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋਗ੍ਰਾਮ ਲਾਗਤ ਵਾਲੇ ਫਲਾਂ 'ਤੇ ਵਿਕਰੇਤਾ {declaredRatePercent}% {declaredDirection} ਦੱਸਦਾ ਹੈ, ਪਰ ਦਿੰਦਾ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋਗ੍ਰਾਮ ਹੈ। ਅਸਲ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਕੀ ਹੈ?"
     ]
   },
   "PNL-QL-124": {
     "en": [
-      "Cooking oil costs ₹{costPricePerTrueQuantity} for {trueQuantity} litres. A retailer claims {declaredRatePercent}% {declaredDirection} but gives only {deliveredQuantity} litres. Find the actual profit or loss percentage.",
-      "Oil costing ₹{costPricePerTrueQuantity} per {trueQuantity} litres is sold with a declared {declaredRatePercent}% {declaredDirection}; only {deliveredQuantity} litres are supplied. Determine the real percentage result."
+      "Milk costs ₹{costPricePerTrueQuantity} for {trueQuantity} litres. A retailer claims {declaredRatePercent}% {declaredDirection} but gives only {deliveredQuantity} litres. Find the actual profit or loss percentage.",
+      "Milk costing ₹{costPricePerTrueQuantity} per {trueQuantity} litres is sold with a declared {declaredRatePercent}% {declaredDirection}; only {deliveredQuantity} litres are supplied. Determine the real percentage result."
     ],
     "hi": [
-      "खाना पकाने के तेल की लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} लीटर है। खुदरा विक्रेता {declaredRatePercent}% {declaredDirection} बताता है लेकिन देता केवल {deliveredQuantity} लीटर है। वास्तविक लाभ या हानि प्रतिशत ज्ञात कीजिए।",
-      "₹{costPricePerTrueQuantity} प्रति {trueQuantity} लीटर लागत वाला तेल {declaredRatePercent}% {declaredDirection} बताकर बेचा जाता है, पर केवल {deliveredQuantity} लीटर दिया जाता है। वास्तविक प्रतिशत परिणाम ज्ञात कीजिए।"
+      "दूध की लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} लीटर है। खुदरा विक्रेता {declaredRatePercent}% {declaredDirection} बताता है लेकिन देता केवल {deliveredQuantity} लीटर है। वास्तविक लाभ या हानि प्रतिशत ज्ञात कीजिए।",
+      "₹{costPricePerTrueQuantity} प्रति {trueQuantity} लीटर लागत वाला दूध {declaredRatePercent}% {declaredDirection} बताकर बेचा जाता है, पर केवल {deliveredQuantity} लीटर दिया जाता है। वास्तविक प्रतिशत परिणाम ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਖਾਣੇ ਵਾਲੇ ਤੇਲ ਦੀ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਲੀਟਰ ਹੈ। ਰਿਟੇਲਰ {declaredRatePercent}% {declaredDirection} ਦੱਸਦਾ ਹੈ ਪਰ ਦਿੰਦਾ ਸਿਰਫ਼ {deliveredQuantity} ਲੀਟਰ ਹੈ। ਅਸਲ ਲਾਭ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
-      "₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਲੀਟਰ ਲਾਗਤ ਵਾਲਾ ਤੇਲ {declaredRatePercent}% {declaredDirection} ਦੱਸ ਕੇ ਵੇਚਿਆ ਜਾਂਦਾ ਹੈ, ਪਰ ਸਿਰਫ਼ {deliveredQuantity} ਲੀਟਰ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ। ਅਸਲ ਪ੍ਰਤੀਸ਼ਤ ਨਤੀਜਾ ਪਤਾ ਕਰੋ।"
+      "ਦੁੱਧ ਦੀ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਲੀਟਰ ਹੈ। ਦੁਕਾਨਦਾਰ {declaredRatePercent}% {declaredDirection} ਦੱਸਦਾ ਹੈ ਪਰ ਦਿੰਦਾ ਸਿਰਫ਼ {deliveredQuantity} ਲੀਟਰ ਹੈ। ਅਸਲ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+      "₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਲੀਟਰ ਲਾਗਤ ਵਾਲਾ ਦੁੱਧ {declaredRatePercent}% {declaredDirection} ਦੱਸ ਕੇ ਵੇਚਿਆ ਜਾਂਦਾ ਹੈ, ਪਰ ਸਿਰਫ਼ {deliveredQuantity} ਲੀਟਰ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ। ਅਸਲ ਪ੍ਰਤੀਸ਼ਤ ਨਤੀਜਾ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-125": {
@@ -652,8 +652,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "A fertilizer bag is priced at ₹{quotedSellingPricePerNominalQuantity}; the true cost is ₹{costPricePerTrueQuantity} per {trueQuantity} kg. Find the quantity per bag needed for an actual {targetRatePercent}% {targetDirection}."
     ],
     "hi": [
-      "उर्वरक की लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किग्रा है और प्रति बैग ₹{quotedSellingPricePerNominalQuantity} लिया जाता है। वास्तविक {targetRatePercent}% {targetDirection} के लिए बैग में कितनी मात्रा होनी चाहिए?",
-      "उर्वरक बैग की कीमत ₹{quotedSellingPricePerNominalQuantity} है और वास्तविक लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किग्रा है। {targetRatePercent}% {targetDirection} के लिए प्रति बैग आवश्यक मात्रा ज्ञात कीजिए।"
+      "उर्वरक की लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो है और प्रति बैग ₹{quotedSellingPricePerNominalQuantity} लिया जाता है। वास्तविक {targetRatePercent}% {targetDirection} के लिए बैग में कितनी मात्रा होनी चाहिए?",
+      "उर्वरक बैग की कीमत ₹{quotedSellingPricePerNominalQuantity} है और वास्तविक लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो है। {targetRatePercent}% {targetDirection} के लिए प्रति बैग आवश्यक मात्रा ज्ञात कीजिए।"
     ],
     "pa": [
       "ਖਾਦ ਦੀ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋਗ੍ਰਾਮ ਹੈ ਅਤੇ ਪ੍ਰਤੀ ਬੋਰੀ ₹{quotedSellingPricePerNominalQuantity} ਲਿਆ ਜਾਂਦਾ ਹੈ। ਅਸਲ {targetRatePercent}% {targetDirection} ਲਈ ਬੋਰੀ ਵਿੱਚ ਕਿੰਨੀ ਮਾਤਰਾ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ?",
@@ -680,68 +680,68 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "On purchase, a trader pays ₹{purchasePricePerNominalQuantity} for {nominalQuantity} kg but receives {receivedQuantity} kg; on sale, he charges ₹{sellingPricePerNominalQuantity} and gives {deliveredQuantity} kg. What is the true profit percentage?"
     ],
     "hi": [
-      "एक चीनी व्यापारी नाममात्र {nominalQuantity} किग्रा के लिए ₹{purchasePricePerNominalQuantity} देता है, पर वास्तव में {receivedQuantity} किग्रा प्राप्त करता है। बिक्री में ₹{sellingPricePerNominalQuantity} लेकर केवल {deliveredQuantity} किग्रा देता है। वास्तविक लाभ प्रतिशत ज्ञात कीजिए।",
-      "खरीद पर व्यापारी {nominalQuantity} किग्रा के लिए ₹{purchasePricePerNominalQuantity} देता है लेकिन {receivedQuantity} किग्रा पाता है; बिक्री पर ₹{sellingPricePerNominalQuantity} लेकर {deliveredQuantity} किग्रा देता है। वास्तविक लाभ प्रतिशत क्या है?"
+      "एक चीनी व्यापारी नाममात्र {nominalQuantity} किलो के लिए ₹{purchasePricePerNominalQuantity} देता है, पर वास्तव में {receivedQuantity} किलो प्राप्त करता है। बिक्री में ₹{sellingPricePerNominalQuantity} लेकर केवल {deliveredQuantity} किलो देता है। वास्तविक लाभ प्रतिशत ज्ञात कीजिए।",
+      "खरीद पर व्यापारी {nominalQuantity} किलो के लिए ₹{purchasePricePerNominalQuantity} देता है लेकिन {receivedQuantity} किलो पाता है; बिक्री पर ₹{sellingPricePerNominalQuantity} लेकर {deliveredQuantity} किलो देता है। वास्तविक लाभ प्रतिशत क्या है?"
     ],
     "pa": [
-      "ਇੱਕ ਚੀਨੀ ਵਪਾਰੀ ਨਾਮਾਤਰ {nominalQuantity} ਕਿਲੋਗ੍ਰਾਮ ਲਈ ₹{purchasePricePerNominalQuantity} ਦਿੰਦਾ ਹੈ, ਪਰ ਅਸਲ ਵਿੱਚ {receivedQuantity} ਕਿਲੋਗ੍ਰਾਮ ਲੈਂਦਾ ਹੈ। ਵਿਕਰੀ ਵੇਲੇ ₹{sellingPricePerNominalQuantity} ਲੈ ਕੇ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋਗ੍ਰਾਮ ਦਿੰਦਾ ਹੈ। ਅਸਲ ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
-      "ਖਰੀਦ ਵੇਲੇ ਵਪਾਰੀ {nominalQuantity} ਕਿਲੋਗ੍ਰਾਮ ਲਈ ₹{purchasePricePerNominalQuantity} ਦਿੰਦਾ ਹੈ ਪਰ {receivedQuantity} ਕਿਲੋਗ੍ਰਾਮ ਲੈਂਦਾ ਹੈ; ਵਿਕਰੀ ਵੇਲੇ ₹{sellingPricePerNominalQuantity} ਲੈ ਕੇ {deliveredQuantity} ਕਿਲੋਗ੍ਰਾਮ ਦਿੰਦਾ ਹੈ। ਅਸਲ ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਕੀ ਹੈ?"
+      "ਇੱਕ ਚੀਨੀ ਵਪਾਰੀ ਨਾਮਾਤਰ {nominalQuantity} ਕਿਲੋਗ੍ਰਾਮ ਲਈ ₹{purchasePricePerNominalQuantity} ਦਿੰਦਾ ਹੈ, ਪਰ ਅਸਲ ਵਿੱਚ {receivedQuantity} ਕਿਲੋਗ੍ਰਾਮ ਲੈਂਦਾ ਹੈ। ਵਿਕਰੀ ਵੇਲੇ ₹{sellingPricePerNominalQuantity} ਲੈ ਕੇ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋਗ੍ਰਾਮ ਦਿੰਦਾ ਹੈ। ਅਸਲ ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+      "ਖਰੀਦ ਵੇਲੇ ਵਪਾਰੀ {nominalQuantity} ਕਿਲੋਗ੍ਰਾਮ ਲਈ ₹{purchasePricePerNominalQuantity} ਦਿੰਦਾ ਹੈ ਪਰ {receivedQuantity} ਕਿਲੋਗ੍ਰਾਮ ਲੈਂਦਾ ਹੈ; ਵਿਕਰੀ ਵੇਲੇ ₹{sellingPricePerNominalQuantity} ਲੈ ਕੇ {deliveredQuantity} ਕਿਲੋਗ੍ਰਾਮ ਦਿੰਦਾ ਹੈ। ਅਸਲ ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਕੀ ਹੈ?"
     ]
   },
   "PNL-QL-128": {
     "en": [
-      "An oil dealer pays ₹{purchasePricePerNominalQuantity} for a nominal {nominalQuantity} litres but receives {receivedQuantity} litres. He charges ₹{sellingPricePerNominalQuantity} and supplies {deliveredQuantity} litres. Find the actual percentage gain or loss.",
-      "A dealer gains quantity while buying oil and short-delivers while selling: purchase ₹{purchasePricePerNominalQuantity} for nominal {nominalQuantity} litres, actual receipt {receivedQuantity} litres; sale ₹{sellingPricePerNominalQuantity} with delivery {deliveredQuantity} litres. Determine the true percentage result."
+      "A milk dealer pays ₹{purchasePricePerNominalQuantity} for a nominal {nominalQuantity} litres but receives {receivedQuantity} litres. He charges ₹{sellingPricePerNominalQuantity} and supplies {deliveredQuantity} litres. Find the actual percentage gain or loss.",
+      "A dealer gains quantity while buying milk and short-delivers while selling: purchase ₹{purchasePricePerNominalQuantity} for nominal {nominalQuantity} litres, actual receipt {receivedQuantity} litres; sale ₹{sellingPricePerNominalQuantity} with delivery {deliveredQuantity} litres. Determine the true percentage result."
     ],
     "hi": [
-      "एक तेल व्यापारी नाममात्र {nominalQuantity} लीटर के लिए ₹{purchasePricePerNominalQuantity} देता है, पर {receivedQuantity} लीटर प्राप्त करता है। वह ₹{sellingPricePerNominalQuantity} लेता है और {deliveredQuantity} लीटर देता है। वास्तविक लाभ या हानि प्रतिशत ज्ञात कीजिए।",
-      "तेल व्यापारी खरीद में अधिक मात्रा पाता और बिक्री में कम देता है: नाममात्र {nominalQuantity} लीटर के लिए ₹{purchasePricePerNominalQuantity}, वास्तविक प्राप्ति {receivedQuantity} लीटर; बिक्री ₹{sellingPricePerNominalQuantity} में {deliveredQuantity} लीटर। वास्तविक प्रतिशत परिणाम ज्ञात कीजिए।"
+      "एक दूध व्यापारी नाममात्र {nominalQuantity} लीटर के लिए ₹{purchasePricePerNominalQuantity} देता है, पर {receivedQuantity} लीटर प्राप्त करता है। वह ₹{sellingPricePerNominalQuantity} लेता है और {deliveredQuantity} लीटर देता है। वास्तविक लाभ या हानि प्रतिशत ज्ञात कीजिए।",
+      "दूध व्यापारी खरीद में अधिक मात्रा पाता और बिक्री में कम देता है: नाममात्र {nominalQuantity} लीटर के लिए ₹{purchasePricePerNominalQuantity}, वास्तविक प्राप्ति {receivedQuantity} लीटर; बिक्री ₹{sellingPricePerNominalQuantity} में {deliveredQuantity} लीटर। वास्तविक प्रतिशत परिणाम ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਇੱਕ ਤੇਲ ਵਪਾਰੀ ਨਾਮਾਤਰ {nominalQuantity} ਲੀਟਰ ਲਈ ₹{purchasePricePerNominalQuantity} ਦਿੰਦਾ ਹੈ, ਪਰ {receivedQuantity} ਲੀਟਰ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ। ਉਹ ₹{sellingPricePerNominalQuantity} ਲੈਂਦਾ ਹੈ ਅਤੇ {deliveredQuantity} ਲੀਟਰ ਦਿੰਦਾ ਹੈ। ਅਸਲ ਲਾਭ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
-      "ਤੇਲ ਵਪਾਰੀ ਖਰੀਦ ਵਿੱਚ ਵੱਧ ਮਾਤਰਾ ਲੈਂਦਾ ਅਤੇ ਵਿਕਰੀ ਵਿੱਚ ਘੱਟ ਦਿੰਦਾ ਹੈ: ਨਾਮਾਤਰ {nominalQuantity} ਲੀਟਰ ਲਈ ₹{purchasePricePerNominalQuantity}, ਅਸਲ ਪ੍ਰਾਪਤੀ {receivedQuantity} ਲੀਟਰ; ਵਿਕਰੀ ₹{sellingPricePerNominalQuantity} ਵਿੱਚ {deliveredQuantity} ਲੀਟਰ। ਅਸਲ ਪ੍ਰਤੀਸ਼ਤ ਨਤੀਜਾ ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਦੁੱਧ ਵਪਾਰੀ ਨਾਮਾਤਰ {nominalQuantity} ਲੀਟਰ ਲਈ ₹{purchasePricePerNominalQuantity} ਦਿੰਦਾ ਹੈ, ਪਰ {receivedQuantity} ਲੀਟਰ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ। ਉਹ ₹{sellingPricePerNominalQuantity} ਲੈਂਦਾ ਹੈ ਅਤੇ {deliveredQuantity} ਲੀਟਰ ਦਿੰਦਾ ਹੈ। ਅਸਲ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+      "ਦੁੱਧ ਵਪਾਰੀ ਖਰੀਦ ਵਿੱਚ ਵੱਧ ਮਾਤਰਾ ਲੈਂਦਾ ਅਤੇ ਵਿਕਰੀ ਵਿੱਚ ਘੱਟ ਦਿੰਦਾ ਹੈ: ਨਾਮਾਤਰ {nominalQuantity} ਲੀਟਰ ਲਈ ₹{purchasePricePerNominalQuantity}, ਅਸਲ ਪ੍ਰਾਪਤੀ {receivedQuantity} ਲੀਟਰ; ਵਿਕਰੀ ₹{sellingPricePerNominalQuantity} ਵਿੱਚ {deliveredQuantity} ਲੀਟਰ। ਅਸਲ ਪ੍ਰਤੀਸ਼ਤ ਨਤੀਜਾ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-129": {
     "en": [
-      "Spices cost ₹{costPricePerTrueQuantity} per {trueQuantity} g. They are marked {markupPercent}% above cost, discounted by {discountPercent}%, and only {deliveredQuantity} g are supplied per pack. Find the actual profit or loss percentage.",
-      "A spice retailer marks goods costing ₹{costPricePerTrueQuantity} per {trueQuantity} g at {markupPercent}% above cost, allows {discountPercent}% discount, and short-delivers to {deliveredQuantity} g. What is the true percentage result?"
+      "Flour costs ₹{costPricePerTrueQuantity} per {trueQuantity} kg. They are marked {markupPercent}% above cost, discounted by {discountPercent}%, and only {deliveredQuantity} kg are supplied per pack. Find the actual profit or loss percentage.",
+      "A flour retailer marks goods costing ₹{costPricePerTrueQuantity} per {trueQuantity} kg at {markupPercent}% above cost, allows {discountPercent}% discount, and short-delivers to {deliveredQuantity} kg. What is the true percentage result?"
     ],
     "hi": [
-      "मसालों की लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} ग्राम है। उन पर {markupPercent}% बढ़ाकर अंकित मूल्य रखा जाता है, {discountPercent}% छूट दी जाती है और केवल {deliveredQuantity} ग्राम दिया जाता है। वास्तविक लाभ या हानि प्रतिशत ज्ञात कीजिए।",
-      "एक मसाला विक्रेता ₹{costPricePerTrueQuantity} प्रति {trueQuantity} ग्राम लागत पर {markupPercent}% बढ़ाकर मूल्य अंकित करता है, {discountPercent}% छूट देता है और केवल {deliveredQuantity} ग्राम देता है। वास्तविक प्रतिशत परिणाम क्या है?"
+      "आटे की लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो है। उन पर {markupPercent}% बढ़ाकर अंकित मूल्य रखा जाता है, {discountPercent}% छूट दी जाती है और केवल {deliveredQuantity} किलो दिया जाता है। वास्तविक लाभ या हानि प्रतिशत ज्ञात कीजिए।",
+      "एक आटा विक्रेता ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो लागत पर {markupPercent}% बढ़ाकर मूल्य अंकित करता है, {discountPercent}% छूट देता है और केवल {deliveredQuantity} किलो देता है। वास्तविक प्रतिशत परिणाम क्या है?"
     ],
     "pa": [
-      "ਮਸਾਲਿਆਂ ਦੀ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਗ੍ਰਾਮ ਹੈ। ਉਨ੍ਹਾਂ 'ਤੇ {markupPercent}% ਵਧਾ ਕੇ ਅੰਕਿਤ ਮੁੱਲ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ, {discountPercent}% ਛੂਟ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ ਅਤੇ ਸਿਰਫ਼ {deliveredQuantity} ਗ੍ਰਾਮ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ। ਅਸਲ ਲਾਭ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
-      "ਇੱਕ ਮਸਾਲਾ ਵਿਕਰੇਤਾ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਗ੍ਰਾਮ ਲਾਗਤ 'ਤੇ {markupPercent}% ਵਧਾ ਕੇ ਕੀਮਤ ਲਗਾਉਂਦਾ ਹੈ, {discountPercent}% ਛੂਟ ਦਿੰਦਾ ਹੈ ਅਤੇ ਸਿਰਫ਼ {deliveredQuantity} ਗ੍ਰਾਮ ਦਿੰਦਾ ਹੈ। ਅਸਲ ਪ੍ਰਤੀਸ਼ਤ ਨਤੀਜਾ ਕੀ ਹੈ?"
+      "ਆਟੇ ਦੀ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋ ਹੈ। ਉਨ੍ਹਾਂ 'ਤੇ {markupPercent}% ਵਧਾ ਕੇ ਅੰਕਿਤ ਮੁੱਲ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ, {discountPercent}% ਛੂਟ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ ਅਤੇ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ। ਅਸਲ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+      "ਇੱਕ ਆਟਾ ਵਿਕਰੇਤਾ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋ ਲਾਗਤ 'ਤੇ {markupPercent}% ਵਧਾ ਕੇ ਕੀਮਤ ਲਗਾਉਂਦਾ ਹੈ, {discountPercent}% ਛੂਟ ਦਿੰਦਾ ਹੈ ਅਤੇ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋ ਦਿੰਦਾ ਹੈ। ਅਸਲ ਪ੍ਰਤੀਸ਼ਤ ਨਤੀਜਾ ਕੀ ਹੈ?"
     ]
   },
   "PNL-QL-130": {
     "en": [
-      "Paint costs ₹{costPricePerTrueQuantity} for {trueQuantity} litres. A can contains only {deliveredQuantity} litres and gets {discountPercent}% discount. What markup is required for an actual {targetRatePercent}% {targetDirection}?",
-      "A dealer short-fills a paint can to {deliveredQuantity} litres instead of {trueQuantity}; true cost is ₹{costPricePerTrueQuantity} and discount is {discountPercent}%. Find the markup percentage needed for {targetRatePercent}% actual {targetDirection}."
+      "Sugar costs ₹{costPricePerTrueQuantity} for {trueQuantity} kg. A bag contains only {deliveredQuantity} kg and gets {discountPercent}% discount. What markup is required for an actual {targetRatePercent}% {targetDirection}?",
+      "A dealer short-fills a sugar bag to {deliveredQuantity} kg instead of {trueQuantity} kg; true cost is ₹{costPricePerTrueQuantity} and discount is {discountPercent}%. Find the markup percentage needed for {targetRatePercent}% actual {targetDirection}."
     ],
     "hi": [
-      "पेंट की लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} लीटर है। डिब्बे में केवल {deliveredQuantity} लीटर भरा जाता है और {discountPercent}% छूट दी जाती है। वास्तविक {targetRatePercent}% {targetDirection} के लिए कितना मार्कअप चाहिए?",
-      "एक डीलर {trueQuantity} लीटर की जगह केवल {deliveredQuantity} लीटर पेंट भरता है; वास्तविक लागत ₹{costPricePerTrueQuantity} है और छूट {discountPercent}% है। {targetRatePercent}% वास्तविक {targetDirection} के लिए आवश्यक मार्कअप प्रतिशत ज्ञात कीजिए।"
+      "चीनी की लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो है। बोरे में केवल {deliveredQuantity} किलो चीनी भरी जाती है और {discountPercent}% छूट दी जाती है। वास्तविक {targetRatePercent}% {targetDirection} के लिए कितना मार्कअप चाहिए?",
+      "एक डीलर {trueQuantity} किलो की जगह केवल {deliveredQuantity} किलो चीनी भरता है; वास्तविक लागत ₹{costPricePerTrueQuantity} है और छूट {discountPercent}% है। {targetRatePercent}% वास्तविक {targetDirection} के लिए आवश्यक मार्कअप प्रतिशत ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਪੇਂਟ ਦੀ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਲੀਟਰ ਹੈ। ਡੱਬੇ ਵਿੱਚ ਸਿਰਫ਼ {deliveredQuantity} ਲੀਟਰ ਭਰਿਆ ਜਾਂਦਾ ਹੈ ਅਤੇ {discountPercent}% ਛੂਟ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ। ਅਸਲ {targetRatePercent}% {targetDirection} ਲਈ ਕਿੰਨਾ ਮਾਰਕਅੱਪ ਚਾਹੀਦਾ ਹੈ?",
-      "ਇੱਕ ਡੀਲਰ {trueQuantity} ਲੀਟਰ ਦੀ ਥਾਂ ਸਿਰਫ਼ {deliveredQuantity} ਲੀਟਰ ਪੇਂਟ ਭਰਦਾ ਹੈ; ਅਸਲ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਹੈ ਅਤੇ ਛੂਟ {discountPercent}% ਹੈ। {targetRatePercent}% ਅਸਲ {targetDirection} ਲਈ ਲੋੜੀਂਦਾ ਮਾਰਕਅੱਪ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+      "ਖੰਡ ਦੀ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋ ਹੈ। ਬੋਰੀ ਵਿੱਚ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋ ਖੰਡ ਭਰੀ ਜਾਂਦੀ ਹੈ ਅਤੇ {discountPercent}% ਛੂਟ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ। ਅਸਲ {targetRatePercent}% {targetDirection} ਲਈ ਕਿੰਨਾ ਮਾਰਕਅੱਪ ਚਾਹੀਦਾ ਹੈ?",
+      "ਇੱਕ ਡੀਲਰ {trueQuantity} ਕਿਲੋ ਦੀ ਥਾਂ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋ ਖੰਡ ਭਰਦਾ ਹੈ; ਅਸਲ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਹੈ ਅਤੇ ਛੂਟ {discountPercent}% ਹੈ। {targetRatePercent}% ਅਸਲ {targetDirection} ਲਈ ਲੋੜੀਂਦਾ ਮਾਰਕਅੱਪ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-131": {
     "en": [
-      "Cereal costing ₹{costPricePerTrueQuantity} per {trueQuantity} g is marked {markupPercent}% above cost, but each packet contains only {deliveredQuantity} g. What discount gives an actual {targetRatePercent}% {targetDirection}?",
-      "A cereal packet is short-filled to {deliveredQuantity} g instead of {trueQuantity}. The true cost is ₹{costPricePerTrueQuantity} and markup is {markupPercent}%. Find the discount needed for {targetRatePercent}% actual {targetDirection}."
+      "Rice costing ₹{costPricePerTrueQuantity} per {trueQuantity} kg is marked {markupPercent}% above cost, but each packet contains only {deliveredQuantity} kg. What discount gives an actual {targetRatePercent}% {targetDirection}?",
+      "A rice packet is short-filled to {deliveredQuantity} kg instead of {trueQuantity}. The true cost is ₹{costPricePerTrueQuantity} and markup is {markupPercent}%. Find the discount needed for {targetRatePercent}% actual {targetDirection}."
     ],
     "hi": [
-      "सीरियल की लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} ग्राम है और मूल्य {markupPercent}% बढ़ाकर अंकित किया गया है, लेकिन प्रत्येक पैकेट में केवल {deliveredQuantity} ग्राम है। वास्तविक {targetRatePercent}% {targetDirection} के लिए कितनी छूट चाहिए?",
-      "सीरियल पैकेट में {trueQuantity} ग्राम की जगह केवल {deliveredQuantity} ग्राम है। वास्तविक लागत ₹{costPricePerTrueQuantity} और मार्कअप {markupPercent}% है। {targetRatePercent}% वास्तविक {targetDirection} के लिए आवश्यक छूट ज्ञात कीजिए।"
+      "चावल की लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो है और मूल्य {markupPercent}% बढ़ाकर अंकित किया गया है, लेकिन प्रत्येक पैकेट में केवल {deliveredQuantity} किलो है। वास्तविक {targetRatePercent}% {targetDirection} के लिए कितनी छूट चाहिए?",
+      "चावल के पैकेट में {trueQuantity} किलो की जगह केवल {deliveredQuantity} किलो है। वास्तविक लागत ₹{costPricePerTrueQuantity} और मार्कअप {markupPercent}% है। {targetRatePercent}% वास्तविक {targetDirection} के लिए आवश्यक छूट ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਸੀਰੀਅਲ ਦੀ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਗ੍ਰਾਮ ਹੈ ਅਤੇ ਕੀਮਤ {markupPercent}% ਵਧਾ ਕੇ ਲਗਾਈ ਗਈ ਹੈ, ਪਰ ਹਰ ਪੈਕਟ ਵਿੱਚ ਸਿਰਫ਼ {deliveredQuantity} ਗ੍ਰਾਮ ਹੈ। ਅਸਲ {targetRatePercent}% {targetDirection} ਲਈ ਕਿੰਨੀ ਛੂਟ ਚਾਹੀਦੀ ਹੈ?",
-      "ਸੀਰੀਅਲ ਪੈਕਟ ਵਿੱਚ {trueQuantity} ਗ੍ਰਾਮ ਦੀ ਥਾਂ ਸਿਰਫ਼ {deliveredQuantity} ਗ੍ਰਾਮ ਹੈ। ਅਸਲ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਅਤੇ ਮਾਰਕਅੱਪ {markupPercent}% ਹੈ। {targetRatePercent}% ਅਸਲ {targetDirection} ਲਈ ਲੋੜੀਂਦੀ ਛੂਟ ਪਤਾ ਕਰੋ।"
+      "ਚੌਲਾਂ ਦੀ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋ ਹੈ ਅਤੇ ਕੀਮਤ {markupPercent}% ਵਧਾ ਕੇ ਲਗਾਈ ਗਈ ਹੈ, ਪਰ ਹਰ ਪੈਕਟ ਵਿੱਚ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋ ਹੈ। ਅਸਲ {targetRatePercent}% {targetDirection} ਲਈ ਕਿੰਨੀ ਛੂਟ ਚਾਹੀਦੀ ਹੈ?",
+      "ਚੌਲਾਂ ਦੇ ਪੈਕਟ ਵਿੱਚ {trueQuantity} ਕਿਲੋ ਦੀ ਥਾਂ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋ ਹੈ। ਅਸਲ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਅਤੇ ਮਾਰਕਅੱਪ {markupPercent}% ਹੈ। {targetRatePercent}% ਅਸਲ {targetDirection} ਲਈ ਲੋੜੀਂਦੀ ਛੂਟ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-132": {
@@ -750,12 +750,12 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "For cement costing ₹{costPricePerTrueQuantity} per {trueQuantity} kg, the seller changes price by {priceChangePercent}% in the {priceDirection} direction and gives {shortQuantityPercent}% less quantity. What is the true profit percentage?"
     ],
     "hi": [
-      "सीमेंट की लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किग्रा है। उद्धृत मूल्य में {priceChangePercent}% {priceDirection} परिवर्तन किया जाता है और मात्रा {shortQuantityPercent}% कम दी जाती है। वास्तविक लाभ प्रतिशत ज्ञात कीजिए।",
-      "₹{costPricePerTrueQuantity} प्रति {trueQuantity} किग्रा लागत वाले सीमेंट में विक्रेता मूल्य को {priceChangePercent}% {priceDirection} बदलता है और {shortQuantityPercent}% कम मात्रा देता है। वास्तविक लाभ प्रतिशत क्या है?"
+      "सीमेंट की लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो है। उद्धृत मूल्य में {priceChangePercent}% {priceDirection} परिवर्तन किया जाता है और मात्रा {shortQuantityPercent}% कम दी जाती है। वास्तविक लाभ प्रतिशत ज्ञात कीजिए।",
+      "₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो लागत वाले सीमेंट में विक्रेता मूल्य को {priceChangePercent}% {priceDirection} बदलता है और {shortQuantityPercent}% कम मात्रा देता है। वास्तविक लाभ प्रतिशत क्या है?"
     ],
     "pa": [
-      "ਸੀਮੈਂਟ ਦੀ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋਗ੍ਰਾਮ ਹੈ। ਦੱਸੀ ਕੀਮਤ ਵਿੱਚ {priceChangePercent}% {priceDirection} ਬਦਲਾਅ ਕੀਤਾ ਜਾਂਦਾ ਹੈ ਅਤੇ ਮਾਤਰਾ {shortQuantityPercent}% ਘੱਟ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ। ਅਸਲ ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
-      "₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋਗ੍ਰਾਮ ਲਾਗਤ ਵਾਲੇ ਸੀਮੈਂਟ ਵਿੱਚ ਵਿਕਰੇਤਾ ਕੀਮਤ ਨੂੰ {priceChangePercent}% {priceDirection} ਬਦਲਦਾ ਹੈ ਅਤੇ {shortQuantityPercent}% ਘੱਟ ਮਾਤਰਾ ਦਿੰਦਾ ਹੈ। ਅਸਲ ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਕੀ ਹੈ?"
+      "ਸੀਮੈਂਟ ਦੀ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋਗ੍ਰਾਮ ਹੈ। ਦੱਸੀ ਕੀਮਤ ਵਿੱਚ {priceChangePercent}% {priceDirection} ਬਦਲਾਅ ਕੀਤਾ ਜਾਂਦਾ ਹੈ ਅਤੇ ਮਾਤਰਾ {shortQuantityPercent}% ਘੱਟ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ। ਅਸਲ ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+      "₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋਗ੍ਰਾਮ ਲਾਗਤ ਵਾਲੇ ਸੀਮੈਂਟ ਵਿੱਚ ਵਿਕਰੇਤਾ ਕੀਮਤ ਨੂੰ {priceChangePercent}% {priceDirection} ਬਦਲਦਾ ਹੈ ਅਤੇ {shortQuantityPercent}% ਘੱਟ ਮਾਤਰਾ ਦਿੰਦਾ ਹੈ। ਅਸਲ ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਕੀ ਹੈ?"
     ]
   },
   "PNL-QL-133": {
@@ -764,11 +764,11 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "A seller changes the price of feed costing ₹{costPricePerTrueQuantity} per {trueQuantity} kg by {priceChangePercent}% in the {priceDirection} direction and supplies {shortQuantityPercent}% less. Determine the true percentage result."
     ],
     "hi": [
-      "पशु-आहार की लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किग्रा है। उद्धृत मूल्य में {priceChangePercent}% {priceDirection} परिवर्तन होता है और {shortQuantityPercent}% कम मात्रा दी जाती है। वास्तविक लाभ या हानि प्रतिशत ज्ञात कीजिए।",
-      "₹{costPricePerTrueQuantity} प्रति {trueQuantity} किग्रा लागत वाले पशु-आहार का मूल्य {priceChangePercent}% {priceDirection} बदला जाता है और {shortQuantityPercent}% कम दिया जाता है। वास्तविक प्रतिशत परिणाम ज्ञात कीजिए।"
+      "पशु-आहार की लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो है। उद्धृत मूल्य में {priceChangePercent}% {priceDirection} परिवर्तन होता है और {shortQuantityPercent}% कम मात्रा दी जाती है। वास्तविक लाभ या हानि प्रतिशत ज्ञात कीजिए।",
+      "₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो लागत वाले पशु-आहार का मूल्य {priceChangePercent}% {priceDirection} बदला जाता है और {shortQuantityPercent}% कम दिया जाता है। वास्तविक प्रतिशत परिणाम ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਪਸ਼ੂ-ਚਾਰੇ ਦੀ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋਗ੍ਰਾਮ ਹੈ। ਦੱਸੀ ਕੀਮਤ ਵਿੱਚ {priceChangePercent}% {priceDirection} ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ ਅਤੇ {shortQuantityPercent}% ਘੱਟ ਮਾਤਰਾ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ। ਅਸਲ ਲਾਭ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+      "ਪਸ਼ੂ-ਚਾਰੇ ਦੀ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋਗ੍ਰਾਮ ਹੈ। ਦੱਸੀ ਕੀਮਤ ਵਿੱਚ {priceChangePercent}% {priceDirection} ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ ਅਤੇ {shortQuantityPercent}% ਘੱਟ ਮਾਤਰਾ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ। ਅਸਲ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
       "₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋਗ੍ਰਾਮ ਲਾਗਤ ਵਾਲੇ ਪਸ਼ੂ-ਚਾਰੇ ਦੀ ਕੀਮਤ {priceChangePercent}% {priceDirection} ਬਦਲੀ ਜਾਂਦੀ ਹੈ ਅਤੇ {shortQuantityPercent}% ਘੱਟ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ। ਅਸਲ ਪ੍ਰਤੀਸ਼ਤ ਨਤੀਜਾ ਪਤਾ ਕਰੋ।"
     ]
   },
@@ -788,58 +788,58 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
   },
   "PNL-QL-135": {
     "en": [
-      "A dry-fruit seller quotes {declaredRatePercent}% {declaredDirection} on a {trueQuantity} g pack but wants the actual result to be {actualRatePercent}% {actualDirection}. What quantity should the pack really contain?",
-      "For a nominal {trueQuantity} g dry-fruit pack, the declared result is {declaredRatePercent}% {declaredDirection}. Find the actual pack weight needed to make the true result {actualRatePercent}% {actualDirection}."
+      "A rice seller quotes {declaredRatePercent}% {declaredDirection} on a {trueQuantity} kg pack but wants the actual result to be {actualRatePercent}% {actualDirection}. What quantity should the pack really contain?",
+      "For a nominal {trueQuantity} kg rice pack, the declared result is {declaredRatePercent}% {declaredDirection}. Find the actual pack weight needed to make the true result {actualRatePercent}% {actualDirection}."
     ],
     "hi": [
-      "एक सूखे-मेवे विक्रेता {trueQuantity} ग्राम पैक पर {declaredRatePercent}% {declaredDirection} बताता है, पर वास्तविक परिणाम {actualRatePercent}% {actualDirection} चाहता है। पैक में वास्तव में कितनी मात्रा होनी चाहिए?",
-      "नाममात्र {trueQuantity} ग्राम सूखे-मेवे के पैक पर घोषित परिणाम {declaredRatePercent}% {declaredDirection} है। वास्तविक {actualRatePercent}% {actualDirection} के लिए सही पैक वजन ज्ञात कीजिए।"
+      "एक चावल विक्रेता {trueQuantity} किलो पैक पर {declaredRatePercent}% {declaredDirection} बताता है, पर वास्तविक परिणाम {actualRatePercent}% {actualDirection} चाहता है। पैक में वास्तव में कितनी मात्रा होनी चाहिए?",
+      "नाममात्र {trueQuantity} किलो चावल के पैक पर घोषित परिणाम {declaredRatePercent}% {declaredDirection} है। वास्तविक {actualRatePercent}% {actualDirection} के लिए सही पैक वजन ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਇੱਕ ਸੁੱਕੇ ਮੇਵਿਆਂ ਦਾ ਵਿਕਰੇਤਾ {trueQuantity} ਗ੍ਰਾਮ ਪੈਕ 'ਤੇ {declaredRatePercent}% {declaredDirection} ਦੱਸਦਾ ਹੈ, ਪਰ ਅਸਲ ਨਤੀਜਾ {actualRatePercent}% {actualDirection} ਚਾਹੁੰਦਾ ਹੈ। ਪੈਕ ਵਿੱਚ ਅਸਲ ਵਿੱਚ ਕਿੰਨੀ ਮਾਤਰਾ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ?",
-      "ਨਾਮਾਤਰ {trueQuantity} ਗ੍ਰਾਮ ਸੁੱਕੇ ਮੇਵਿਆਂ ਦੇ ਪੈਕ 'ਤੇ ਦੱਸਿਆ ਨਤੀਜਾ {declaredRatePercent}% {declaredDirection} ਹੈ। ਅਸਲ {actualRatePercent}% {actualDirection} ਲਈ ਸਹੀ ਪੈਕ ਭਾਰ ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਚੌਲ ਵਿਕਰੇਤਾ {trueQuantity} ਕਿਲੋ ਪੈਕ 'ਤੇ {declaredRatePercent}% {declaredDirection} ਦੱਸਦਾ ਹੈ, ਪਰ ਅਸਲ ਨਤੀਜਾ {actualRatePercent}% {actualDirection} ਚਾਹੁੰਦਾ ਹੈ। ਪੈਕ ਵਿੱਚ ਅਸਲ ਵਿੱਚ ਕਿੰਨੀ ਮਾਤਰਾ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ?",
+      "ਨਾਮਾਤਰ {trueQuantity} ਕਿਲੋ ਚੌਲਾਂ ਦੇ ਪੈਕ 'ਤੇ ਦੱਸਿਆ ਨਤੀਜਾ {declaredRatePercent}% {declaredDirection} ਹੈ। ਅਸਲ {actualRatePercent}% {actualDirection} ਲਈ ਸਹੀ ਪੈਕ ਭਾਰ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-136": {
     "en": [
-      "A seller charges for {trueQuantity} g of coffee but supplies {deliveredQuantity} g and actually earns {actualRatePercent}% {actualDirection}. Find the declared profit or loss percentage on the list price.",
-      "A coffee pack is billed as {trueQuantity} g but contains {deliveredQuantity} g. If the true result is {actualRatePercent}% {actualDirection}, what declared percentage must appear on the price list?"
+      "A seller charges for {trueQuantity} kg of wheat but supplies {deliveredQuantity} kg and actually earns {actualRatePercent}% {actualDirection}. Find the declared profit or loss percentage on the list price.",
+      "A wheat pack is billed as {trueQuantity} kg but contains {deliveredQuantity} kg. If the true result is {actualRatePercent}% {actualDirection}, what declared percentage must appear on the price list?"
     ],
     "hi": [
-      "विक्रेता {trueQuantity} ग्राम कॉफी का मूल्य लेता है, पर देता {deliveredQuantity} ग्राम है और वास्तविक परिणाम {actualRatePercent}% {actualDirection} है। सूची मूल्य पर घोषित लाभ या हानि प्रतिशत ज्ञात कीजिए।",
-      "कॉफी पैक का बिल {trueQuantity} ग्राम का है, लेकिन उसमें {deliveredQuantity} ग्राम है। यदि वास्तविक परिणाम {actualRatePercent}% {actualDirection} है, तो मूल्य सूची पर घोषित प्रतिशत क्या होगा?"
+      "विक्रेता {trueQuantity} किलो गेहूँ का मूल्य लेता है, पर देता {deliveredQuantity} किलो है और वास्तविक परिणाम {actualRatePercent}% {actualDirection} है। सूची मूल्य पर घोषित लाभ या हानि प्रतिशत ज्ञात कीजिए।",
+      "गेहूँ के पैक का बिल {trueQuantity} किलो का है, लेकिन उसमें {deliveredQuantity} किलो है। यदि वास्तविक परिणाम {actualRatePercent}% {actualDirection} है, तो मूल्य सूची पर घोषित प्रतिशत क्या होगा?"
     ],
     "pa": [
-      "ਵਿਕਰੇਤਾ {trueQuantity} ਗ੍ਰਾਮ ਕੌਫੀ ਦੀ ਕੀਮਤ ਲੈਂਦਾ ਹੈ, ਪਰ ਦਿੰਦਾ {deliveredQuantity} ਗ੍ਰਾਮ ਹੈ ਅਤੇ ਅਸਲ ਨਤੀਜਾ {actualRatePercent}% {actualDirection} ਹੈ। ਕੀਮਤ ਸੂਚੀ 'ਤੇ ਦੱਸਿਆ ਲਾਭ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
-      "ਕੌਫੀ ਪੈਕ ਦਾ ਬਿੱਲ {trueQuantity} ਗ੍ਰਾਮ ਦਾ ਹੈ, ਪਰ ਇਸ ਵਿੱਚ {deliveredQuantity} ਗ੍ਰਾਮ ਹੈ। ਜੇ ਅਸਲ ਨਤੀਜਾ {actualRatePercent}% {actualDirection} ਹੈ, ਤਾਂ ਕੀਮਤ ਸੂਚੀ 'ਤੇ ਦੱਸਿਆ ਪ੍ਰਤੀਸ਼ਤ ਕੀ ਹੋਵੇਗਾ?"
+      "ਵਿਕਰੇਤਾ {trueQuantity} ਕਿਲੋ ਕਣਕ ਦੀ ਕੀਮਤ ਲੈਂਦਾ ਹੈ, ਪਰ ਦਿੰਦਾ {deliveredQuantity} ਕਿਲੋ ਹੈ ਅਤੇ ਅਸਲ ਨਤੀਜਾ {actualRatePercent}% {actualDirection} ਹੈ। ਕੀਮਤ ਸੂਚੀ 'ਤੇ ਦੱਸਿਆ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+      "ਕਣਕ ਦੇ ਪੈਕ ਦਾ ਬਿੱਲ {trueQuantity} ਕਿਲੋ ਦਾ ਹੈ, ਪਰ ਇਸ ਵਿੱਚ {deliveredQuantity} ਕਿਲੋ ਹੈ। ਜੇ ਅਸਲ ਨਤੀਜਾ {actualRatePercent}% {actualDirection} ਹੈ, ਤਾਂ ਕੀਮਤ ਸੂਚੀ 'ਤੇ ਦੱਸਿਆ ਪ੍ਰਤੀਸ਼ਤ ਕੀ ਹੋਵੇਗਾ?"
     ]
   },
   "PNL-QL-137": {
     "en": [
-      "A tea seller charges ₹{quotedSellingPricePerNominalQuantity} for {trueQuantity} g but supplies only {deliveredQuantity} g. If the actual result is {actualRatePercent}% {actualDirection}, find the true cost price per {trueQuantity} g.",
-      "A {trueQuantity} g tea pack is billed at ₹{quotedSellingPricePerNominalQuantity} but contains only {deliveredQuantity} g. Given an actual {actualRatePercent}% {actualDirection}, determine the true cost of {trueQuantity} g."
+      "A rice seller charges ₹{quotedSellingPricePerNominalQuantity} for {trueQuantity} kg but supplies only {deliveredQuantity} kg. If the actual result is {actualRatePercent}% {actualDirection}, find the true cost price per {trueQuantity} kg.",
+      "A {trueQuantity} kg rice pack is billed at ₹{quotedSellingPricePerNominalQuantity} but contains only {deliveredQuantity} kg. Given an actual {actualRatePercent}% {actualDirection}, determine the true cost of {trueQuantity} kg."
     ],
     "hi": [
-      "एक चाय विक्रेता {trueQuantity} ग्राम के लिए ₹{quotedSellingPricePerNominalQuantity} लेता है, लेकिन केवल {deliveredQuantity} ग्राम देता है। यदि वास्तविक परिणाम {actualRatePercent}% {actualDirection} है, तो {trueQuantity} ग्राम का वास्तविक क्रय मूल्य ज्ञात कीजिए।",
-      "{trueQuantity} ग्राम चाय के पैक का मूल्य ₹{quotedSellingPricePerNominalQuantity} लिया जाता है, लेकिन उसमें केवल {deliveredQuantity} ग्राम है। वास्तविक {actualRatePercent}% {actualDirection} होने पर {trueQuantity} ग्राम की वास्तविक लागत ज्ञात कीजिए।"
+      "एक चावल विक्रेता {trueQuantity} किलो के लिए ₹{quotedSellingPricePerNominalQuantity} लेता है, लेकिन केवल {deliveredQuantity} किलो देता है। यदि वास्तविक परिणाम {actualRatePercent}% {actualDirection} है, तो {trueQuantity} किलो का वास्तविक क्रय मूल्य ज्ञात कीजिए।",
+      "{trueQuantity} किलो चावल के पैक का मूल्य ₹{quotedSellingPricePerNominalQuantity} लिया जाता है, लेकिन उसमें केवल {deliveredQuantity} किलो है। वास्तविक {actualRatePercent}% {actualDirection} होने पर {trueQuantity} किलो की वास्तविक लागत ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਇੱਕ ਚਾਹ ਵਿਕਰੇਤਾ {trueQuantity} ਗ੍ਰਾਮ ਲਈ ₹{quotedSellingPricePerNominalQuantity} ਲੈਂਦਾ ਹੈ, ਪਰ ਸਿਰਫ਼ {deliveredQuantity} ਗ੍ਰਾਮ ਦਿੰਦਾ ਹੈ। ਜੇ ਅਸਲ ਨਤੀਜਾ {actualRatePercent}% {actualDirection} ਹੈ, ਤਾਂ {trueQuantity} ਗ੍ਰਾਮ ਦਾ ਅਸਲ ਖਰੀਦ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
-      "{trueQuantity} ਗ੍ਰਾਮ ਚਾਹ ਦੇ ਪੈਕ ਦੀ ਕੀਮਤ ₹{quotedSellingPricePerNominalQuantity} ਲਈ ਜਾਂਦੀ ਹੈ, ਪਰ ਇਸ ਵਿੱਚ ਸਿਰਫ਼ {deliveredQuantity} ਗ੍ਰਾਮ ਹੈ। ਅਸਲ {actualRatePercent}% {actualDirection} ਹੋਣ 'ਤੇ {trueQuantity} ਗ੍ਰਾਮ ਦੀ ਅਸਲ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਚੌਲ ਵਿਕਰੇਤਾ {trueQuantity} ਕਿਲੋ ਲਈ ₹{quotedSellingPricePerNominalQuantity} ਲੈਂਦਾ ਹੈ, ਪਰ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋ ਦਿੰਦਾ ਹੈ। ਜੇ ਅਸਲ ਨਤੀਜਾ {actualRatePercent}% {actualDirection} ਹੈ, ਤਾਂ {trueQuantity} ਕਿਲੋ ਦਾ ਅਸਲ ਖਰੀਦ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
+      "{trueQuantity} ਕਿਲੋ ਚੌਲਾਂ ਦੇ ਪੈਕ ਦੀ ਕੀਮਤ ₹{quotedSellingPricePerNominalQuantity} ਲਈ ਜਾਂਦੀ ਹੈ, ਪਰ ਇਸ ਵਿੱਚ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋ ਹੈ। ਅਸਲ {actualRatePercent}% {actualDirection} ਹੋਣ 'ਤੇ {trueQuantity} ਕਿਲੋ ਦੀ ਅਸਲ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-138": {
     "en": [
-      "A retailer charges ₹{quotedSellingPricePerNominalQuantity} for {trueQuantity} g of nuts but supplies only {deliveredQuantity} g. The actual {actualDirection} is ₹{actualAmount}. Find the true cost price per {trueQuantity} g.",
-      "A nominal {trueQuantity} g pack of nuts is sold for ₹{quotedSellingPricePerNominalQuantity}, though only {deliveredQuantity} g are delivered. If the actual {actualDirection} amount is ₹{actualAmount}, determine the true cost of {trueQuantity} g."
+      "A retailer charges ₹{quotedSellingPricePerNominalQuantity} for {trueQuantity} kg of flour but supplies only {deliveredQuantity} kg. The actual {actualDirection} is ₹{actualAmount}. Find the true cost price per {trueQuantity} kg.",
+      "A nominal {trueQuantity} kg pack of flour is sold for ₹{quotedSellingPricePerNominalQuantity}, though only {deliveredQuantity} kg are delivered. If the actual {actualDirection} amount is ₹{actualAmount}, determine the true cost of {trueQuantity} kg."
     ],
     "hi": [
-      "एक विक्रेता {trueQuantity} ग्राम मेवों के लिए ₹{quotedSellingPricePerNominalQuantity} लेता है, लेकिन केवल {deliveredQuantity} ग्राम देता है। वास्तविक {actualDirection} ₹{actualAmount} है। {trueQuantity} ग्राम का वास्तविक क्रय मूल्य ज्ञात कीजिए।",
-      "नाममात्र {trueQuantity} ग्राम मेवों का पैक ₹{quotedSellingPricePerNominalQuantity} में बेचा जाता है, पर केवल {deliveredQuantity} ग्राम दिए जाते हैं। वास्तविक {actualDirection} राशि ₹{actualAmount} होने पर {trueQuantity} ग्राम की वास्तविक लागत ज्ञात कीजिए।"
+      "एक विक्रेता {trueQuantity} किलो आटे के लिए ₹{quotedSellingPricePerNominalQuantity} लेता है, लेकिन केवल {deliveredQuantity} किलो देता है। वास्तविक {actualDirection} ₹{actualAmount} है। {trueQuantity} किलो का वास्तविक क्रय मूल्य ज्ञात कीजिए।",
+      "नाममात्र {trueQuantity} किलो आटे का पैक ₹{quotedSellingPricePerNominalQuantity} में बेचा जाता है, पर केवल {deliveredQuantity} किलो दिए जाते हैं। वास्तविक {actualDirection} राशि ₹{actualAmount} होने पर {trueQuantity} किलो की वास्तविक लागत ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਇੱਕ ਵਿਕਰੇਤਾ {trueQuantity} ਗ੍ਰਾਮ ਮੇਵਿਆਂ ਲਈ ₹{quotedSellingPricePerNominalQuantity} ਲੈਂਦਾ ਹੈ, ਪਰ ਸਿਰਫ਼ {deliveredQuantity} ਗ੍ਰਾਮ ਦਿੰਦਾ ਹੈ। ਅਸਲ {actualDirection} ₹{actualAmount} ਹੈ। {trueQuantity} ਗ੍ਰਾਮ ਦਾ ਅਸਲ ਖਰੀਦ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
-      "ਨਾਮਾਤਰ {trueQuantity} ਗ੍ਰਾਮ ਮੇਵਿਆਂ ਦਾ ਪੈਕ ₹{quotedSellingPricePerNominalQuantity} ਵਿੱਚ ਵੇਚਿਆ ਜਾਂਦਾ ਹੈ, ਪਰ ਸਿਰਫ਼ {deliveredQuantity} ਗ੍ਰਾਮ ਦਿੱਤੇ ਜਾਂਦੇ ਹਨ। ਅਸਲ {actualDirection} ਰਕਮ ₹{actualAmount} ਹੋਣ 'ਤੇ {trueQuantity} ਗ੍ਰਾਮ ਦੀ ਅਸਲ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਵਿਕਰੇਤਾ {trueQuantity} ਕਿਲੋ ਆਟੇ ਲਈ ₹{quotedSellingPricePerNominalQuantity} ਲੈਂਦਾ ਹੈ, ਪਰ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋ ਦਿੰਦਾ ਹੈ। ਅਸਲ {actualDirection} ₹{actualAmount} ਹੈ। {trueQuantity} ਕਿਲੋ ਦਾ ਅਸਲ ਖਰੀਦ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
+      "ਨਾਮਾਤਰ {trueQuantity} ਕਿਲੋ ਆਟੇ ਦਾ ਪੈਕ ₹{quotedSellingPricePerNominalQuantity} ਵਿੱਚ ਵੇਚਿਆ ਜਾਂਦਾ ਹੈ, ਪਰ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋ ਦਿੱਤੇ ਜਾਂਦੇ ਹਨ। ਅਸਲ {actualDirection} ਰਕਮ ₹{actualAmount} ਹੋਣ 'ਤੇ {trueQuantity} ਕਿਲੋ ਦੀ ਅਸਲ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-139": {
@@ -848,8 +848,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "A trader buys pulses for ₹{purchasePricePerNominalQuantity} and actually receives {receivedQuantity} kg. If each nominal sale is billed at ₹{sellingPricePerNominalQuantity}, find the delivery quantity required for {targetRatePercent}% {targetDirection}."
     ],
     "hi": [
-      "एक दाल व्यापारी ₹{purchasePricePerNominalQuantity} देकर {receivedQuantity} किग्रा प्राप्त करता है। वह प्रति नाममात्र बिक्री ₹{sellingPricePerNominalQuantity} लेता है। वास्तविक {targetRatePercent}% {targetDirection} के लिए कितनी मात्रा देनी चाहिए?",
-      "एक व्यापारी दाल ₹{purchasePricePerNominalQuantity} में खरीदता है और वास्तव में {receivedQuantity} किग्रा पाता है। प्रत्येक बिक्री ₹{sellingPricePerNominalQuantity} में करने पर {targetRatePercent}% {targetDirection} के लिए आवश्यक वितरण मात्रा ज्ञात कीजिए।"
+      "एक दाल व्यापारी ₹{purchasePricePerNominalQuantity} देकर {receivedQuantity} किलो प्राप्त करता है। वह प्रति नाममात्र बिक्री ₹{sellingPricePerNominalQuantity} लेता है। वास्तविक {targetRatePercent}% {targetDirection} के लिए कितनी मात्रा देनी चाहिए?",
+      "एक व्यापारी दाल ₹{purchasePricePerNominalQuantity} में खरीदता है और वास्तव में {receivedQuantity} किलो पाता है। प्रत्येक बिक्री ₹{sellingPricePerNominalQuantity} में करने पर {targetRatePercent}% {targetDirection} के लिए आवश्यक वितरण मात्रा ज्ञात कीजिए।"
     ],
     "pa": [
       "ਇੱਕ ਦਾਲ ਵਪਾਰੀ ₹{purchasePricePerNominalQuantity} ਦੇ ਕੇ {receivedQuantity} ਕਿਲੋਗ੍ਰਾਮ ਲੈਂਦਾ ਹੈ। ਉਹ ਹਰ ਨਾਮਾਤਰ ਵਿਕਰੀ ਲਈ ₹{sellingPricePerNominalQuantity} ਲੈਂਦਾ ਹੈ। ਅਸਲ {targetRatePercent}% {targetDirection} ਲਈ ਕਿੰਨੀ ਮਾਤਰਾ ਦੇਣੀ ਚਾਹੀਦੀ ਹੈ?",
@@ -862,8 +862,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "A trader buys a flour lot for ₹{purchasePricePerNominalQuantity}, charges ₹{sellingPricePerNominalQuantity} per sale, and delivers {deliveredQuantity} kg. Find the purchase quantity needed for an actual {targetRatePercent}% {targetDirection}."
     ],
     "hi": [
-      "एक आटा व्यापारी खरीद लॉट के लिए ₹{purchasePricePerNominalQuantity} देता है और बिक्री में ₹{sellingPricePerNominalQuantity} लेकर {deliveredQuantity} किग्रा देता है। वास्तविक {targetRatePercent}% {targetDirection} के लिए खरीद में कितनी मात्रा मिलनी चाहिए?",
-      "एक व्यापारी आटे का लॉट ₹{purchasePricePerNominalQuantity} में खरीदता है, बिक्री में ₹{sellingPricePerNominalQuantity} लेता है और {deliveredQuantity} किग्रा देता है। वास्तविक {targetRatePercent}% {targetDirection} के लिए आवश्यक खरीद मात्रा ज्ञात कीजिए।"
+      "एक आटा व्यापारी खरीद लॉट के लिए ₹{purchasePricePerNominalQuantity} देता है और बिक्री में ₹{sellingPricePerNominalQuantity} लेकर {deliveredQuantity} किलो देता है। वास्तविक {targetRatePercent}% {targetDirection} के लिए खरीद में कितनी मात्रा मिलनी चाहिए?",
+      "एक व्यापारी आटे का लॉट ₹{purchasePricePerNominalQuantity} में खरीदता है, बिक्री में ₹{sellingPricePerNominalQuantity} लेता है और {deliveredQuantity} किलो देता है। वास्तविक {targetRatePercent}% {targetDirection} के लिए आवश्यक खरीद मात्रा ज्ञात कीजिए।"
     ],
     "pa": [
       "ਇੱਕ ਆਟਾ ਵਪਾਰੀ ਖਰੀਦ ਲਾਟ ਲਈ ₹{purchasePricePerNominalQuantity} ਦਿੰਦਾ ਹੈ ਅਤੇ ਵਿਕਰੀ ਵਿੱਚ ₹{sellingPricePerNominalQuantity} ਲੈ ਕੇ {deliveredQuantity} ਕਿਲੋਗ੍ਰਾਮ ਦਿੰਦਾ ਹੈ। ਅਸਲ {targetRatePercent}% {targetDirection} ਲਈ ਖਰੀਦ ਵਿੱਚ ਕਿੰਨੀ ਮਾਤਰਾ ਮਿਲਣੀ ਚਾਹੀਦੀ ਹੈ?",
@@ -894,8 +894,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "कार्टन का बिल {trueQuantity} वस्तुओं के लिए ₹{quotedSellingPricePerNominalQuantity} बनाया जाता है, जबकि उसमें केवल {deliveredQuantity} वस्तुएँ हैं। यदि {trueQuantity} वस्तुओं की लागत ₹{costPricePerTrueQuantity} है, तो वास्तविक लाभ प्रतिशत ज्ञात कीजिए।"
     ],
     "pa": [
-      "{trueQuantity} ਪੈਕ ਕੀਤੀਆਂ ਵਸਤਾਂ ਦੀ ਅਸਲ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਹੈ। ਵਿਕਰੇਤਾ {trueQuantity} ਵਸਤਾਂ ਲਈ ₹{quotedSellingPricePerNominalQuantity} ਲੈਂਦਾ ਹੈ, ਪਰ ਡੱਬੇ ਵਿੱਚ ਸਿਰਫ਼ {deliveredQuantity} ਰੱਖਦਾ ਹੈ। ਅਸਲ ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
-      "ਕਾਰਟਨ ਦਾ ਬਿੱਲ {trueQuantity} ਵਸਤਾਂ ਲਈ ₹{quotedSellingPricePerNominalQuantity} ਬਣਾਇਆ ਜਾਂਦਾ ਹੈ, ਜਦਕਿ ਇਸ ਵਿੱਚ ਸਿਰਫ਼ {deliveredQuantity} ਵਸਤਾਂ ਹਨ। ਜੇ {trueQuantity} ਵਸਤਾਂ ਦੀ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਹੈ, ਤਾਂ ਅਸਲ ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+      "{trueQuantity} ਪੈਕ ਕੀਤੀਆਂ ਵਸਤਾਂ ਦੀ ਅਸਲ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਹੈ। ਵਿਕਰੇਤਾ {trueQuantity} ਵਸਤਾਂ ਲਈ ₹{quotedSellingPricePerNominalQuantity} ਲੈਂਦਾ ਹੈ, ਪਰ ਡੱਬੇ ਵਿੱਚ ਸਿਰਫ਼ {deliveredQuantity} ਰੱਖਦਾ ਹੈ। ਅਸਲ ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+      "ਕਾਰਟਨ ਦਾ ਬਿੱਲ {trueQuantity} ਵਸਤਾਂ ਲਈ ₹{quotedSellingPricePerNominalQuantity} ਬਣਾਇਆ ਜਾਂਦਾ ਹੈ, ਜਦਕਿ ਇਸ ਵਿੱਚ ਸਿਰਫ਼ {deliveredQuantity} ਵਸਤਾਂ ਹਨ। ਜੇ {trueQuantity} ਵਸਤਾਂ ਦੀ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਹੈ, ਤਾਂ ਅਸਲ ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-144": {

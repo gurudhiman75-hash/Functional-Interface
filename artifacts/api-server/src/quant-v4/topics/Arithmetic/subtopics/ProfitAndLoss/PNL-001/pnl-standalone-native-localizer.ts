@@ -383,13 +383,19 @@ function localizeDynamicSentence(
       ? `लागत ₹${match[2]} के बदले ₹${match[1]} वसूलें`
       : `ਲਾਗਤ ₹${match[2]} ਦੇ ਬਦਲੇ ₹${match[1]} ਵਸੂਲੋ`;
   }
-  match = /^Deliver (.+) of (.+) units$/u.exec(value);
-  if (match) return language === "hi" ? `${match[2]} में से ${match[1]} इकाइयाँ दें` : `${match[2]} ਵਿੱਚੋਂ ${match[1]} ਇਕਾਈਆਂ ਦਿਓ`;
-  match = /^cost ₹(.+) per (.+) units, charge ₹(.+), deliver (.+) units$/u.exec(value);
+  match = /^Deliver (.+) of (.+) (units|kg)$/u.exec(value);
   if (match) {
+    const kg = match[3] === "kg";
     return language === "hi"
-      ? `${match[2]} इकाइयों की लागत ₹${match[1]}, वसूली ₹${match[3]}, दी गई मात्रा ${match[4]} इकाइयाँ`
-      : `${match[2]} ਇਕਾਈਆਂ ਦੀ ਲਾਗਤ ₹${match[1]}, ਵਸੂਲੀ ₹${match[3]}, ਦਿੱਤੀ ਮਾਤਰਾ ${match[4]} ਇਕਾਈਆਂ`;
+      ? `${match[2]} ${kg ? "किलो" : "इकाइयों"} में से ${match[1]} ${kg ? "किलो" : "इकाइयाँ"} दें`
+      : `${match[2]} ${kg ? "ਕਿਲੋ" : "ਇਕਾਈਆਂ"} ਵਿੱਚੋਂ ${match[1]} ${kg ? "ਕਿਲੋ" : "ਇਕਾਈਆਂ"} ਦਿਓ`;
+  }
+  match = /^cost ₹(.+) per (.+) (units|kg), charge ₹(.+), deliver (.+) (?:units|kg)$/u.exec(value);
+  if (match) {
+    const kg = match[3] === "kg";
+    return language === "hi"
+      ? `${match[2]} ${kg ? "किलो" : "इकाइयों"} की लागत ₹${match[1]}, वसूली ₹${match[4]}, दी गई मात्रा ${match[5]} ${kg ? "किलो" : "इकाइयाँ"}`
+      : `${match[2]} ${kg ? "ਕਿਲੋ" : "ਇਕਾਈਆਂ"} ਦੀ ਲਾਗਤ ₹${match[1]}, ਵਸੂਲੀ ₹${match[4]}, ਦਿੱਤੀ ਮਾਤਰਾ ${match[5]} ${kg ? "ਕਿਲੋ" : "ਇਕਾਈਆਂ"}`;
   }
   match = /^The dealer bought (.+) units at ₹(.+) each\.$/u.exec(value);
   if (match) return language === "hi" ? `व्यापारी ने ${match[1]} इकाइयाँ ₹${match[2]} प्रति इकाई खरीदीं।` : `ਵਪਾਰੀ ਨੇ ${match[1]} ਇਕਾਈਆਂ ₹${match[2]} ਪ੍ਰਤੀ ਇਕਾਈ ਖਰੀਦੀਆਂ।`;

@@ -9,7 +9,7 @@ type Rule = Readonly<{
 
 const pair = (hi: string, pa: string): NativePair => ({ hi, pa });
 
-const SYMBOLIC = /^(?:[ABC](?: → [BCD])?|\{known\}|\{missing\}|x|\d+(?:\.\d+)?x|S\}\{0\.8xC\})$/u;
+const SYMBOLIC = /^(?:[ABC](?: → [BCD])?|\{known\}|\{missing\}|x|\d+(?:\.\d+)?x|S\}\{0\.8xC\}|S\}\{C_d\}|\{r_a\}|\d*(?:\.\d+)?q)$/u;
 
 const EXACT: Readonly<Record<string, NativePair>> = {
   "A dealer buys 100 articles at ₹150 each.": pair(

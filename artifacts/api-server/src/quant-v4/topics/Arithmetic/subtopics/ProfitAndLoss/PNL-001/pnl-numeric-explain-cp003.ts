@@ -15,8 +15,8 @@ const T = (l: Lang, en: string, hi: string, pa: string) => (l === "hi" ? hi : l 
 const FINAL: Record<Lang, string> = { en: "Final answer", hi: "अंतिम उत्तर", pa: "ਅੰਤਿਮ ਉੱਤਰ" };
 const fin = (lines: string[], i: PnlExplainInput) => `${lines.join("\n\n")}\n\n**${FINAL[i.language]}:** ${i.answer}`;
 const SECOND = new Set(["PNL-QL-093","PNL-QL-089","PNL-QL-088","PNL-QL-091","PNL-QL-094","PNL-QL-090"]);
-const PROFIT = (l: Lang) => T(l, "profit", "लाभ", "ਲਾਭ");
-const LOSS = (l: Lang) => T(l, "loss", "हानि", "ਹਾਨੀ");
+const PROFIT = (l: Lang) => T(l, "profit", "लाभ", "ਮੁਨਾਫ਼ਾ");
+const LOSS = (l: Lang) => T(l, "loss", "हानि", "ਘਾਟਾ");
 
 function hasNum(answer: string, value: number): boolean {
   const a = answer.replace(/,/g, "");
@@ -71,7 +71,7 @@ export function totalsToResult(l: Lang, totalCost: number, totalSell: number, an
     math(`\\text{CP}=${m(totalCost)},\\quad \\text{SP}=${m(totalSell)}`),
   ];
   if (none) {
-    out.push(T(l, `Both totals are equal, so there is no profit and no loss.`, `दोनों कुल बराबर हैं, इसलिए न लाभ है, न हानि।`, `ਦੋਵੇਂ ਕੁੱਲ ਬਰਾਬਰ ਹਨ, ਇਸ ਲਈ ਨਾ ਲਾਭ ਹੈ, ਨਾ ਹਾਨੀ।`));
+    out.push(T(l, `Both totals are equal, so there is no profit and no loss.`, `दोनों कुल बराबर हैं, इसलिए न लाभ है, न हानि।`, `ਦੋਵੇਂ ਕੁੱਲ ਬਰਾਬਰ ਹਨ, ਇਸ ਲਈ ਨਾ ਮੁਨਾਫ਼ਾ ਹੈ, ਨਾ ਘਾਟਾ।`));
     return out;
   }
   out.push(
@@ -215,8 +215,8 @@ const unknownGroupRate: Composer = (i) => {
   const eq = approx ? "\\approx" : "=";
   return fin([
     SECOND.has(i.qlId)
-      ? T(l, `Start with the known group: its cost and the profit it earns (a negative figure is a loss).`, `ज्ञात समूह से शुरू करें: उसका क्रय मूल्य और उसका लाभ (ऋणात्मक संख्या हानि है)।`, `ਜਾਣੇ ਸਮੂਹ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ: ਉਸਦੀ ਲਾਗਤ ਅਤੇ ਉਸਦਾ ਲਾਭ (ਰਿਣਾਤਮਕ ਅੰਕ ਹਾਨੀ ਹੈ)।`)
-      : T(l, `For the known group, the cost and its profit (negative means loss):`, `ज्ञात समूह का क्रय मूल्य और उसका लाभ (ऋणात्मक का अर्थ हानि):`, `ਜਾਣੇ ਸਮੂਹ ਦੀ ਲਾਗਤ ਅਤੇ ਉਸਦਾ ਲਾਭ (ਰਿਣਾਤਮਕ ਦਾ ਮਤਲਬ ਹਾਨੀ):`),
+      ? T(l, `Start with the known group: its cost and the profit it earns (a negative figure is a loss).`, `ज्ञात समूह से शुरू करें: उसका क्रय मूल्य और उसका लाभ (ऋणात्मक संख्या हानि है)।`, `ਜਾਣੇ ਸਮੂਹ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ: ਉਸਦੀ ਲਾਗਤ ਅਤੇ ਉਸਦਾ ਮੁਨਾਫ਼ਾ (ਰਿਣਾਤਮਕ ਅੰਕ ਘਾਟਾ ਹੈ)।`)
+      : T(l, `For the known group, the cost and its profit (negative means loss):`, `ज्ञात समूह का क्रय मूल्य और उसका लाभ (ऋणात्मक का अर्थ हानि):`, `ਜਾਣੇ ਸਮੂਹ ਦੀ ਲਾਗਤ ਅਤੇ ਉਸਦਾ ਮੁਨਾਫ਼ਾ (ਰਿਣਾਤਮਕ ਦਾ ਮਤਲਬ ਘਾਟਾ):`),
     ...k.lines,
     T(l, `The unknown group costs:`, `अज्ञात समूह का क्रय मूल्य:`, `ਅਣਜਾਣ ਸਮੂਹ ਦੀ ਲਾਗਤ:`),
     math(`${m(uq)}\\times${m(uc)}=${m(ucost)}`),
@@ -236,7 +236,7 @@ const unknownGroupQuantity: Composer = (i) => {
   const q = (((t / 100) * k.cost - k.profit) / (uc * ((su - t) / 100)));
   if (!(q > 0) || !hasNum(i.answer, q)) return null;
   return fin([
-    T(l, `The fixed group costs ${rs(k.cost)} and gives a profit of ${rs(k.profit)}.`, `निश्चित समूह का क्रय मूल्य ${rs(k.cost)} है और लाभ ${rs(k.profit)} है।`, `ਨਿਸ਼ਚਿਤ ਸਮੂਹ ਦੀ ਲਾਗਤ ${rs(k.cost)} ਹੈ ਅਤੇ ਲਾਭ ${rs(k.profit)} ਹੈ।`),
+    T(l, `The fixed group costs ${rs(k.cost)} and gives a profit of ${rs(k.profit)}.`, `निश्चित समूह का क्रय मूल्य ${rs(k.cost)} है और लाभ ${rs(k.profit)} है।`, `ਨਿਸ਼ਚਿਤ ਸਮੂਹ ਦੀ ਲਾਗਤ ${rs(k.cost)} ਹੈ ਅਤੇ ਮੁਨਾਫ਼ਾ ${rs(k.profit)} ਹੈ।`),
     ...k.lines,
     T(l, `For the target of ${m(t)}%, the whole stock should earn ${m(t)}% of its cost. The gap between that and what the fixed group earns:`, `${m(t)}% के लक्ष्य के लिए पूरे माल को अपने क्रय मूल्य का ${m(t)}% कमाना चाहिए। इसमें और निश्चित समूह की कमाई में अंतर:`, `${m(t)}% ਦੇ ਟੀਚੇ ਲਈ ਸਾਰੇ ਮਾਲ ਨੂੰ ਆਪਣੀ ਲਾਗਤ ਦਾ ${m(t)}% ਕਮਾਉਣਾ ਚਾਹੀਦਾ ਹੈ। ਇਸ ਅਤੇ ਨਿਸ਼ਚਿਤ ਸਮੂਹ ਦੀ ਕਮਾਈ ਵਿੱਚ ਅੰਤਰ:`),
     math(`${m(k.cost)}\\times\\frac{${m(t)}}{100}-${m(k.profit)}=${m((t / 100) * k.cost - k.profit)}`),
@@ -319,7 +319,7 @@ const damagedOrSpoiled: Composer = (i) => {
     const price = (need - d * dr) / good;
     if (!hasNum(i.answer, price)) return null;
     return fin([
-      T(l, `Total cost, and the total needed for a ${m(Math.abs(t))}% ${t >= 0 ? "profit" : "loss"}:`, `कुल क्रय मूल्य, और ${m(Math.abs(t))}% ${t >= 0 ? "लाभ" : "हानि"} के लिए आवश्यक कुल राशि:`, `ਕੁੱਲ ਲਾਗਤ, ਅਤੇ ${m(Math.abs(t))}% ${t >= 0 ? "ਲਾਭ" : "ਹਾਨੀ"} ਲਈ ਲੋੜੀਂਦੀ ਕੁੱਲ ਰਕਮ:`),
+      T(l, `Total cost, and the total needed for a ${m(Math.abs(t))}% ${t >= 0 ? "profit" : "loss"}:`, `कुल क्रय मूल्य, और ${m(Math.abs(t))}% ${t >= 0 ? "लाभ" : "हानि"} के लिए आवश्यक कुल राशि:`, `ਕੁੱਲ ਲਾਗਤ, ਅਤੇ ${m(Math.abs(t))}% ${t >= 0 ? "ਮੁਨਾਫ਼ਾ" : "ਘਾਟਾ"} ਲਈ ਲੋੜੀਂਦੀ ਕੁੱਲ ਰਕਮ:`),
       math(`${m(q)}\\times${m(c)}=${m(total)},\\quad ${m(total)}\\times\\frac{${m(100 + t)}}{100}=${m(need)}`),
       T(l, `The ${m(d)} damaged units bring in only:`, `${m(d)} खराब इकाइयाँ केवल इतना देती हैं:`, `${m(d)} ਖ਼ਰਾਬ ਇਕਾਈਆਂ ਸਿਰਫ਼ ਇੰਨਾ ਦਿੰਦੀਆਂ ਹਨ:`),
       math(`${m(d)}\\times${m(dr)}=${m(d * dr)}`),
@@ -351,12 +351,12 @@ const equalSpEqualRates: Composer = (i) => {
   const lines = [
     SECOND.has(i.qlId)
       ? T(l, `Give both articles the same selling price, ${m(sp)}, and find what each cost:`, `दोनों वस्तुओं का विक्रय मूल्य समान, ${m(sp)}, मानकर उनके क्रय मूल्य निकालें:`, `ਦੋਵੇਂ ਵਸਤਾਂ ਦਾ ਵਿਕਰੀ ਮੁੱਲ ਇੱਕੋ, ${m(sp)}, ਮੰਨ ਕੇ ਉਹਨਾਂ ਦੀ ਲਾਗਤ ਕੱਢੋ:`)
-      : T(l, `Let each article sell for ${m(sp)}. The cost of the one sold at ${pc(r)} profit and of the one sold at ${pc(r)} loss:`, `हर वस्तु का विक्रय मूल्य ${m(sp)} मानें। ${pc(r)} लाभ और ${pc(r)} हानि वाली वस्तुओं के क्रय मूल्य:`, `ਹਰ ਵਸਤ ਦਾ ਵਿਕਰੀ ਮੁੱਲ ${m(sp)} ਮੰਨੋ। ${pc(r)} ਲਾਭ ਅਤੇ ${pc(r)} ਹਾਨੀ ਵਾਲੀਆਂ ਵਸਤਾਂ ਦੀ ਲਾਗਤ:`),
+      : T(l, `Let each article sell for ${m(sp)}. The cost of the one sold at ${pc(r)} profit and of the one sold at ${pc(r)} loss:`, `हर वस्तु का विक्रय मूल्य ${m(sp)} मानें। ${pc(r)} लाभ और ${pc(r)} हानि वाली वस्तुओं के क्रय मूल्य:`, `ਹਰ ਵਸਤ ਦਾ ਵਿਕਰੀ ਮੁੱਲ ${m(sp)} ਮੰਨੋ। ${pc(r)} ਮੁਨਾਫ਼ਾ ਅਤੇ ${pc(r)} ਘਾਟਾ ਵਾਲੀਆਂ ਵਸਤਾਂ ਦੀ ਲਾਗਤ:`),
     math(`\\frac{${m(sp)}\\times100}{${m(100 + r)}}=${m(c1)},\\quad \\frac{${m(sp)}\\times100}{${m(100 - r)}}=${m(c2)}`),
     T(l, `Total cost against total selling price:`, `कुल क्रय मूल्य और कुल विक्रय मूल्य:`, `ਕੁੱਲ ਲਾਗਤ ਅਤੇ ਕੁੱਲ ਵਿਕਰੀ ਮੁੱਲ:`),
     math(`${m(c1)}+${m(c2)}=${m(c1 + c2)},\\quad 2\\times${m(sp)}=${m(2 * sp)}`),
     math(`\\frac{${m(c1 + c2 - 2 * sp)}}{${m(c1 + c2)}}\\times100=${m(loss)}\\%`),
-    T(l, `The cost bases differ, so the equal rates do not cancel; there is a ${pc(loss)} loss.`, `क्रय मूल्य आधार अलग हैं, इसलिए बराबर दरें कटती नहीं; ${pc(loss)} हानि होती है।`, `ਲਾਗਤ ਆਧਾਰ ਵੱਖ ਹਨ, ਇਸ ਲਈ ਬਰਾਬਰ ਦਰਾਂ ਕੱਟਦੀਆਂ ਨਹੀਂ; ${pc(loss)} ਹਾਨੀ ਹੁੰਦੀ ਹੈ।`),
+    T(l, `The cost bases differ, so the equal rates do not cancel; there is a ${pc(loss)} loss.`, `क्रय मूल्य आधार अलग हैं, इसलिए बराबर दरें कटती नहीं; ${pc(loss)} हानि होती है।`, `ਲਾਗਤ ਆਧਾਰ ਵੱਖ ਹਨ, ਇਸ ਲਈ ਬਰਾਬਰ ਦਰਾਂ ਕੱਟਦੀਆਂ ਨਹੀਂ; ${pc(loss)} ਘਾਟਾ ਹੁੰਦਾ ਹੈ।`),
   ];
   return fin(lines, i);
 };
@@ -374,7 +374,7 @@ const equalSpOneRate: Composer = (i) => {
   return fin([
     T(l, `Let each article sell for ${m(s)}. The first article's cost:`, `हर वस्तु का विक्रय मूल्य ${m(s)} मानें। पहली वस्तु का क्रय मूल्य:`, `ਹਰ ਵਸਤ ਦਾ ਵਿਕਰੀ ਮੁੱਲ ${m(s)} ਮੰਨੋ। ਪਹਿਲੀ ਵਸਤ ਦੀ ਲਾਗਤ:`),
     math(`\\frac{${m(s)}\\times100}{${m(100 + k)}}=${m(c1)}`),
-    T(l, `The overall result of ${m(Math.abs(t))}% ${t >= 0 ? "profit" : "loss"} on total selling price ${m(2 * s)} gives the total cost:`, `कुल विक्रय मूल्य ${m(2 * s)} पर ${m(Math.abs(t))}% ${t >= 0 ? "लाभ" : "हानि"} से कुल क्रय मूल्य:`, `ਕੁੱਲ ਵਿਕਰੀ ਮੁੱਲ ${m(2 * s)} 'ਤੇ ${m(Math.abs(t))}% ${t >= 0 ? "ਲਾਭ" : "ਹਾਨੀ"} ਤੋਂ ਕੁੱਲ ਲਾਗਤ:`),
+    T(l, `The overall result of ${m(Math.abs(t))}% ${t >= 0 ? "profit" : "loss"} on total selling price ${m(2 * s)} gives the total cost:`, `कुल विक्रय मूल्य ${m(2 * s)} पर ${m(Math.abs(t))}% ${t >= 0 ? "लाभ" : "हानि"} से कुल क्रय मूल्य:`, `ਕੁੱਲ ਵਿਕਰੀ ਮੁੱਲ ${m(2 * s)} 'ਤੇ ${m(Math.abs(t))}% ${t >= 0 ? "ਮੁਨਾਫ਼ਾ" : "ਘਾਟਾ"} ਤੋਂ ਕੁੱਲ ਲਾਗਤ:`),
     math(`\\frac{${m(2 * s)}\\times100}{${m(100 + t)}}=${m(total)}`),
     T(l, `So the second article's cost is the rest:`, `इसलिए दूसरी वस्तु का क्रय मूल्य बाकी है:`, `ਇਸ ਲਈ ਦੂਜੀ ਵਸਤ ਦੀ ਲਾਗਤ ਬਾਕੀ ਹੈ:`),
     math(`${m(total)}-${m(c1)}=${m(c2)}`),
@@ -388,10 +388,10 @@ const totalCpToSp: Composer = (i) => {
   const c = num(v.totalCostPrice), r = signed(v.direction, v.ratePercent), sp = (c * (100 + r)) / 100;
   if (!hasNum(i.answer, sp)) return null;
   return fin([
-    T(l, `A ${m(Math.abs(r))}% ${r >= 0 ? "profit" : "loss"} means the selling price is ${m(100 + r)}% of the cost.`, `${m(Math.abs(r))}% ${r >= 0 ? "लाभ" : "हानि"} का अर्थ है कि विक्रय मूल्य क्रय मूल्य का ${m(100 + r)}% है।`, `${m(Math.abs(r))}% ${r >= 0 ? "ਲਾਭ" : "ਹਾਨੀ"} ਦਾ ਮਤਲਬ ਹੈ ਕਿ ਵਿਕਰੀ ਮੁੱਲ ਲਾਗਤ ਦਾ ${m(100 + r)}% ਹੈ।`),
+    T(l, `A ${m(Math.abs(r))}% ${r >= 0 ? "profit" : "loss"} means the selling price is ${m(100 + r)}% of the cost.`, `${m(Math.abs(r))}% ${r >= 0 ? "लाभ" : "हानि"} का अर्थ है कि विक्रय मूल्य क्रय मूल्य का ${m(100 + r)}% है।`, `${m(Math.abs(r))}% ${r >= 0 ? "ਮੁਨਾਫ਼ਾ" : "ਘਾਟਾ"} ਦਾ ਮਤਲਬ ਹੈ ਕਿ ਵਿਕਰੀ ਮੁੱਲ ਲਾਗਤ ਦਾ ${m(100 + r)}% ਹੈ।`),
     math(`${m(c)}\\times\\frac{${m(100 + r)}}{100}=${m(sp)}`),
     T(l, `So the total selling price is ${rs(sp)}.`, `अतः कुल विक्रय मूल्य ${rs(sp)} है।`, `ਇਸ ਲਈ ਕੁੱਲ ਵਿਕਰੀ ਮੁੱਲ ${rs(sp)} ਹੈ।`),
-    T(l, `The ${rs(sp - c)} difference is the ${r >= 0 ? "profit" : "loss"} on ${rs(c)}.`, `${rs(Math.abs(sp - c))} का अंतर ${rs(c)} पर ${r >= 0 ? "लाभ" : "हानि"} है।`, `${rs(Math.abs(sp - c))} ਦਾ ਅੰਤਰ ${rs(c)} 'ਤੇ ${r >= 0 ? "ਲਾਭ" : "ਹਾਨੀ"} ਹੈ।`),
+    T(l, `The ${rs(sp - c)} difference is the ${r >= 0 ? "profit" : "loss"} on ${rs(c)}.`, `${rs(Math.abs(sp - c))} का अंतर ${rs(c)} पर ${r >= 0 ? "लाभ" : "हानि"} है।`, `${rs(Math.abs(sp - c))} ਦਾ ਅੰਤਰ ${rs(c)} 'ਤੇ ${r >= 0 ? "ਮੁਨਾਫ਼ਾ" : "ਘਾਟਾ"} ਹੈ।`),
   ], i);
 };
 
@@ -403,7 +403,7 @@ const totalSpToCp: Composer = (i) => {
     T(l, `The selling price is ${m(100 + r)}% of the cost, so divide by ${m(100 + r)} and multiply by 100.`, `विक्रय मूल्य क्रय मूल्य का ${m(100 + r)}% है, इसलिए ${m(100 + r)} से भाग देकर 100 से गुणा करें।`, `ਵਿਕਰੀ ਮੁੱਲ ਲਾਗਤ ਦਾ ${m(100 + r)}% ਹੈ, ਇਸ ਲਈ ${m(100 + r)} ਨਾਲ ਭਾਗ ਕਰਕੇ 100 ਨਾਲ ਗੁਣਾ ਕਰੋ।`),
     math(`\\frac{${m(s)}}{${m(100 + r)}}\\times100=${m(c)}`),
     T(l, `So the total cost price is ${rs(c)}.`, `अतः कुल क्रय मूल्य ${rs(c)} है।`, `ਇਸ ਲਈ ਕੁੱਲ ਲਾਗਤ ਮੁੱਲ ${rs(c)} ਹੈ।`),
-    T(l, `Check: ${rs(c)} plus the ${m(Math.abs(r))}% ${r >= 0 ? "profit" : "loss adjustment"} gives back ${rs(s)}.`, `जाँच: ${rs(c)} पर ${m(Math.abs(r))}% ${r >= 0 ? "लाभ" : "हानि"} लगाने पर ${rs(s)} वापस मिलता है।`, `ਜਾਂਚ: ${rs(c)} 'ਤੇ ${m(Math.abs(r))}% ${r >= 0 ? "ਲਾਭ" : "ਹਾਨੀ"} ਲਾਉਣ 'ਤੇ ${rs(s)} ਵਾਪਸ ਮਿਲਦਾ ਹੈ।`),
+    T(l, `Check: ${rs(c)} plus the ${m(Math.abs(r))}% ${r >= 0 ? "profit" : "loss adjustment"} gives back ${rs(s)}.`, `जाँच: ${rs(c)} पर ${m(Math.abs(r))}% ${r >= 0 ? "लाभ" : "हानि"} लगाने पर ${rs(s)} वापस मिलता है।`, `ਜਾਂਚ: ${rs(c)} 'ਤੇ ${m(Math.abs(r))}% ${r >= 0 ? "ਮੁਨਾਫ਼ਾ" : "ਘਾਟਾ"} ਲਾਉਣ 'ਤੇ ${rs(s)} ਵਾਪਸ ਮਿਲਦਾ ਹੈ।`),
   ], i);
 };
 
