@@ -626,8 +626,8 @@ export const reasoningV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
       return applyReasoningControlledNovelMixV1(request, source);
     }
     if (isCal001QuestionStudioRequest(request)) {
-      const source = await generateCal001StandardQuestionStudioBatch(request);
-      return applyReasoningControlledNovelMixV1(request, source);
+      // exam-v2 builds every question fresh from a seed, so no novelty mix is layered on top
+      return generateCal001StandardQuestionStudioBatch(request);
     }
     if (isClk001QuestionStudioRequest(request)) {
       const source = await generateClk001QuestionStudioBatch(request);

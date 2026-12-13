@@ -11,6 +11,7 @@ import { runMal001QuestionStudioPipeline, MAL_001_SELECTABLE_CP_IDS, type Mal001
 
 import { generateApprovedTrg001QuestionStudioQuestion } from "../quant-v4/topics/AdvancedMathematics/subtopics/Trigonometry/TRG-001/question-studio-runtime";
 import { replayCal001Question } from "../reasoning-v1/topics/Calendar/CAL-001/question-studio-runtime";
+import { isCal001ExamQuestionId, replayCal001ExamQuestion } from "../reasoning-v1/topics/Calendar/CAL-001/exam-v2/index.ts";
 import { replayDir001Question } from "../reasoning-v1/topics/Direction-Sense/DIR-001/dir-001-question-studio-integration";
 import { replayCae001Question } from "../reasoning-v1/topics/Cause-and-Effect/CAE-001/question-studio-integration";
 import { replayOps001Question } from "./engines/reasoning-v1-adapter";
@@ -93,7 +94,13 @@ export async function nativeLocalizedQuestion(
     return nativeSourceQuestion(replayCae001Question(cpId, qlId, numericSeed, language, optionCount));
   }
   if (packageId === "CAL-001" && cpId === qlId && string(payload.questionId)) {
-    return replayCal001Question(qlId, string(payload.questionId), language);
+    const questionId = string(payload.questionId);
+    // exam-v2 ids ("CALX2:<type>:<level>:<options>:<seed>") fix the whole question in every language.
+    if (isCal001ExamQuestionId(questionId)) {
+      if (questionId.split(":")[1] !== qlId) throw new Error("CAL-001 native replay identity mismatch");
+      return replayCal001ExamQuestion(questionId, language);
+    }
+    return replayCal001Question(qlId, questionId, language);
   }
   if (packageId === "TSD-AUDIT-REVIEW") {
     const { replayTsdAuditReviewQuestion } = await import("./quant-tsd-audit-review");

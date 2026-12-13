@@ -36,6 +36,7 @@ on:
       - artifacts/admin-app/src/features/question-studio/calendar-review-api.ts
       - artifacts/admin-app/src/pages/content/QuestionStudioCalendarReviewPanel.tsx
       - artifacts/admin-app/src/pages/content/QuestionStudioOperationsPage.tsx
+      - .github/workflows/cal-001-foundation.yml
   workflow_dispatch:
 
 permissions:
@@ -175,6 +176,13 @@ jobs:
           pnpm dlx tsx ./artifacts/api-server/src/reasoning-v1/topics/Calendar/CAL-001/cal-001-generated-profile.test.ts 2>&1 | tee /tmp/cal-001-generated-profile.log
           echo "${PIPESTATUS[0]}" > /tmp/cal-001-generated-profile-exit
           exit 0
+      - name: Run exam-v2 independent re-solve proof
+        shell: bash
+        run: |
+          set +e
+          pnpm dlx tsx ./artifacts/api-server/src/reasoning-v1/topics/Calendar/CAL-001/exam-v2/cal-001-exam-v2.test.ts 2>&1 | tee /tmp/cal-001-exam-v2.log
+          echo "${PIPESTATUS[0]}" > /tmp/cal-001-exam-v2-exit
+          exit 0
       - name: Publish proof diagnostics
         if: always()
         uses: actions/upload-artifact@v4
@@ -207,6 +215,8 @@ jobs:
             /tmp/cal-001-difficulty-reachability-exit
             /tmp/cal-001-generated-profile.log
             /tmp/cal-001-generated-profile-exit
+            /tmp/cal-001-exam-v2.log
+            /tmp/cal-001-exam-v2-exit
           if-no-files-found: error
           retention-days: 14
       - name: Enforce proof results
@@ -224,6 +234,7 @@ jobs:
           test "$(cat /tmp/cal-001-deep-audit-wave1-exit)" = "0"
           test "$(cat /tmp/cal-001-difficulty-reachability-exit)" = "0"
           test "$(cat /tmp/cal-001-generated-profile-exit)" = "0"
+          test "$(cat /tmp/cal-001-exam-v2-exit)" = "0"
 
   review-export:
     runs-on: ubuntu-latest
