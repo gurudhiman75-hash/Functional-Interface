@@ -6,12 +6,12 @@ export const GEO_LOCALIZATION_EDITORIAL_VARIANTS_V2_B = Object.freeze({
       {
         sourceMasked: "Triangles XYZ and PQR are similar, with X ↔ P, Y ↔ Q and Z ↔ R. Their perimeters are {{0}} cm and {{1}} cm. If PQ = {{2}} cm, find XY.",
         hi: "त्रिभुज XYZ और PQR समरूप हैं, जहाँ X ↔ P, Y ↔ Q और Z ↔ R। उनके परिमाप {{0}} cm और {{1}} cm हैं। यदि PQ = {{2}} cm है, तो XY ज्ञात कीजिए।",
-        pa: "ਤਿਕੋਣ XYZ ਅਤੇ PQR ਸਮਰੂਪ ਹਨ, ਜਿੱਥੇ X ↔ P, Y ↔ Q ਅਤੇ Z ↔ R। ਉਨ੍ਹਾਂ ਦੇ ਪਰਿਮਾਪ {{0}} cm ਅਤੇ {{1}} cm ਹਨ। ਜੇ PQ = {{2}} cm ਹੈ, ਤਾਂ XY ਪਤਾ ਕਰੋ।",
+        pa: "ਤਿਕੋਣ XYZ ਅਤੇ PQR ਸਮਰੂਪ ਹਨ, ਜਿੱਥੇ X ↔ P, Y ↔ Q ਅਤੇ Z ↔ R। ਉਨ੍ਹਾਂ ਦੇ ਘੇਰੇ {{0}} cm ਅਤੇ {{1}} cm ਹਨ। ਜੇ PQ = {{2}} cm ਹੈ, ਤਾਂ XY ਪਤਾ ਕਰੋ।",
       },
       {
         sourceMasked: "Triangles RST and ABC are similar in corresponding order. Their perimeters are {{0}} cm and {{1}} cm respectively. If AB = {{2}} cm, find RS.",
         hi: "त्रिभुज RST और ABC संगत क्रम में समरूप हैं। उनके परिमाप क्रमशः {{0}} cm और {{1}} cm हैं। यदि AB = {{2}} cm है, तो RS ज्ञात कीजिए।",
-        pa: "ਤਿਕੋਣ RST ਅਤੇ ABC ਸੰਗਤ ਕ੍ਰਮ ਵਿੱਚ ਸਮਰੂਪ ਹਨ। ਉਨ੍ਹਾਂ ਦੇ ਪਰਿਮਾਪ ਕ੍ਰਮਵਾਰ {{0}} cm ਅਤੇ {{1}} cm ਹਨ। ਜੇ AB = {{2}} cm ਹੈ, ਤਾਂ RS ਪਤਾ ਕਰੋ।",
+        pa: "ਤਿਕੋਣ RST ਅਤੇ ABC ਸੰਗਤ ਕ੍ਰਮ ਵਿੱਚ ਸਮਰੂਪ ਹਨ। ਉਨ੍ਹਾਂ ਦੇ ਘੇਰੇ ਕ੍ਰਮਵਾਰ {{0}} cm ਅਤੇ {{1}} cm ਹਨ। ਜੇ AB = {{2}} cm ਹੈ, ਤਾਂ RS ਪਤਾ ਕਰੋ।",
       },
     ],
     explanationsByLine: [
@@ -19,24 +19,24 @@ export const GEO_LOCALIZATION_EDITORIAL_VARIANTS_V2_B = Object.freeze({
         {
           sourceMasked: "The perimeter ratio XYZ : PQR is {{0}} : {{1}} = {{2}} : {{3}}.",
           hi: "परिमापों का अनुपात XYZ : PQR = {{0}} : {{1}} = {{2}} : {{3}} है।",
-          pa: "ਪਰਿਮਾਪਾਂ ਦਾ ਅਨੁਪਾਤ XYZ : PQR = {{0}} : {{1}} = {{2}} : {{3}} ਹੈ।",
+          pa: "ਘੇਰਿਆਂ ਦਾ ਅਨੁਪਾਤ XYZ : PQR = {{0}} : {{1}} = {{2}} : {{3}} ਹੈ।",
         },
         {
           sourceMasked: "RST and ABC are similar, so their corresponding sides change in the same ratio as their perimeters.",
           hi: "RST और ABC समरूप हैं, इसलिए उनकी संगत भुजाएँ उनके परिमापों के समान अनुपात में बदलती हैं।",
-          pa: "RST ਅਤੇ ABC ਸਮਰੂਪ ਹਨ, ਇਸ ਲਈ ਉਨ੍ਹਾਂ ਦੀਆਂ ਸੰਗਤ ਭੁਜਾਵਾਂ ਉਨ੍ਹਾਂ ਦੇ ਪਰਿਮਾਪਾਂ ਦੇ ਇੱਕੋ ਅਨੁਪਾਤ ਵਿੱਚ ਬਦਲਦੀਆਂ ਹਨ।",
+          pa: "RST ਅਤੇ ABC ਸਮਰੂਪ ਹਨ, ਇਸ ਲਈ ਉਨ੍ਹਾਂ ਦੀਆਂ ਸੰਗਤ ਭੁਜਾਵਾਂ ਉਨ੍ਹਾਂ ਦੇ ਘੇਰਿਆਂ ਦੇ ਇੱਕੋ ਅਨੁਪਾਤ ਵਿੱਚ ਬਦਲਦੀਆਂ ਹਨ।",
         },
       ],
       [
         {
-          sourceMasked: "Because XY corresponds to PQ, their lengths must follow that same {{0}} : {{1}} scale.",
-          hi: "XY का संगत PQ है, इसलिए उनकी लंबाइयाँ भी उसी {{0}} : {{1}} माप-अनुपात का पालन करेंगी।",
-          pa: "XY ਦੇ ਸੰਗਤ PQ ਹੈ, ਇਸ ਲਈ ਉਨ੍ਹਾਂ ਦੀਆਂ ਲੰਬਾਈਆਂ ਵੀ ਉਸੇ {{0}} : {{1}} ਮਾਪ-ਅਨੁਪਾਤ ਦਾ ਪਾਲਣ ਕਰਨਗੀਆਂ।",
+          sourceMasked: "XY and PQ are corresponding sides, so XY : PQ = {{0}} : {{1}}.",
+          hi: "XY और PQ संगत भुजाएँ हैं, इसलिए XY : PQ = {{0}} : {{1}}।",
+          pa: "XY ਅਤੇ PQ ਸੰਗਤ ਭੁਜਾਵਾਂ ਹਨ, ਇਸ ਲਈ XY : PQ = {{0}} : {{1}}।",
         },
         {
-          sourceMasked: "RST has {{0}}/{{1}} of the perimeter of ABC, so RS must be {{2}}/{{3}} of its corresponding side AB.",
-          hi: "RST का परिमाप ABC के परिमाप का {{0}}/{{1}} है, इसलिए RS भी अपनी संगत भुजा AB का {{2}}/{{3}} होगा।",
-          pa: "RST ਦਾ ਪਰਿਮਾਪ ABC ਦੇ ਪਰਿਮਾਪ ਦਾ {{0}}/{{1}} ਹੈ, ਇਸ ਲਈ RS ਵੀ ਆਪਣੀ ਸੰਗਤ ਭੁਜਾ AB ਦਾ {{2}}/{{3}} ਹੋਵੇਗਾ।",
+          sourceMasked: "RS corresponds to AB, so RS/AB = {{0}}/{{1}} = {{2}}/{{3}}.",
+          hi: "RS और AB संगत भुजाएँ हैं, इसलिए RS/AB = {{0}}/{{1}} = {{2}}/{{3}}।",
+          pa: "RS ਅਤੇ AB ਸੰਗਤ ਭੁਜਾਵਾਂ ਹਨ, ਇਸ ਲਈ RS/AB = {{0}}/{{1}} = {{2}}/{{3}}।",
         },
       ],
       [
@@ -46,9 +46,9 @@ export const GEO_LOCALIZATION_EDITORIAL_VARIANTS_V2_B = Object.freeze({
           pa: "ਇਸ ਲਈ XY = {{0}} × {{1}}/{{2}} = {{3}} cm।",
         },
         {
-          sourceMasked: "Thus RS = {{0}} × {{1}}/{{2}} = {{3}} cm.",
-          hi: "अतः RS = {{0}} × {{1}}/{{2}} = {{3}} cm।",
-          pa: "ਇਸ ਲਈ RS = {{0}} × {{1}}/{{2}} = {{3}} cm।",
+          sourceMasked: "RS = {{0}} × {{1}}/{{2}} = {{3}} cm.",
+          hi: "RS = {{0}} × {{1}}/{{2}} = {{3}} cm।",
+          pa: "RS = {{0}} × {{1}}/{{2}} = {{3}} cm।",
         },
       ],
     ],
@@ -58,12 +58,12 @@ export const GEO_LOCALIZATION_EDITORIAL_VARIANTS_V2_B = Object.freeze({
       {
         sourceMasked: "Two triangles ABC and PQR are similar, and AB : PQ = {{0}} : {{1}}. The sides of PQR are {{2}} cm, {{3}} cm and {{4}} cm. Find the perimeter of ABC.",
         hi: "त्रिभुज ABC और PQR समरूप हैं तथा AB : PQ = {{0}} : {{1}} है। PQR की भुजाएँ {{2}} cm, {{3}} cm और {{4}} cm हैं। ABC का परिमाप ज्ञात कीजिए।",
-        pa: "ਤਿਕੋਣ ABC ਅਤੇ PQR ਸਮਰੂਪ ਹਨ ਅਤੇ AB : PQ = {{0}} : {{1}} ਹੈ। PQR ਦੀਆਂ ਭੁਜਾਵਾਂ {{2}} cm, {{3}} cm ਅਤੇ {{4}} cm ਹਨ। ABC ਦਾ ਪਰਿਮਾਪ ਪਤਾ ਕਰੋ।",
+        pa: "ਤਿਕੋਣ ABC ਅਤੇ PQR ਸਮਰੂਪ ਹਨ ਅਤੇ AB : PQ = {{0}} : {{1}} ਹੈ। PQR ਦੀਆਂ ਭੁਜਾਵਾਂ {{2}} cm, {{3}} cm ਅਤੇ {{4}} cm ਹਨ। ABC ਦਾ ਘੇਰਾ ਪਤਾ ਕਰੋ।",
       },
       {
         sourceMasked: "Triangles ABC and PQR are similar in corresponding order. AB = {{0}} cm, PQ = {{1}} cm, QR = {{2}} cm and PR = {{3}} cm. Find the perimeter of triangle ABC.",
         hi: "त्रिभुज ABC और PQR संगत क्रम में समरूप हैं। AB = {{0}} cm, PQ = {{1}} cm, QR = {{2}} cm और PR = {{3}} cm हैं। त्रिभुज ABC का परिमाप ज्ञात कीजिए।",
-        pa: "ਤਿਕੋਣ ABC ਅਤੇ PQR ਸੰਗਤ ਕ੍ਰਮ ਵਿੱਚ ਸਮਰੂਪ ਹਨ। AB = {{0}} cm, PQ = {{1}} cm, QR = {{2}} cm ਅਤੇ PR = {{3}} cm ਹਨ। ਤਿਕੋਣ ABC ਦਾ ਪਰਿਮਾਪ ਪਤਾ ਕਰੋ।",
+        pa: "ਤਿਕੋਣ ABC ਅਤੇ PQR ਸੰਗਤ ਕ੍ਰਮ ਵਿੱਚ ਸਮਰੂਪ ਹਨ। AB = {{0}} cm, PQ = {{1}} cm, QR = {{2}} cm ਅਤੇ PR = {{3}} cm ਹਨ। ਤਿਕੋਣ ABC ਦਾ ਘੇਰਾ ਪਤਾ ਕਰੋ।",
       },
     ],
     explanationsByLine: [
@@ -76,31 +76,31 @@ export const GEO_LOCALIZATION_EDITORIAL_VARIANTS_V2_B = Object.freeze({
         {
           sourceMasked: "The perimeter of PQR is {{0}} + {{1}} + {{2}} = {{3}} cm.",
           hi: "PQR का परिमाप = {{0}} + {{1}} + {{2}} = {{3}} cm।",
-          pa: "PQR ਦਾ ਪਰਿਮਾਪ = {{0}} + {{1}} + {{2}} = {{3}} cm।",
+          pa: "PQR ਦਾ ਘੇਰਾ = {{0}} + {{1}} + {{2}} = {{3}} cm।",
         },
       ],
       [
         {
-          sourceMasked: "AB : PQ = {{0}} : {{1}} = {{2}} : {{3}}, so ABC is two-thirds the linear size of PQR.",
-          hi: "AB : PQ = {{0}} : {{1}} = {{2}} : {{3}}, इसलिए ABC की प्रत्येक रैखिक माप PQR की दो-तिहाई है।",
-          pa: "AB : PQ = {{0}} : {{1}} = {{2}} : {{3}}, ਇਸ ਲਈ ABC ਦੀ ਹਰ ਰੇਖੀ ਮਾਪ PQR ਦੀ ਦੋ-ਤਿਹਾਈ ਹੈ।",
+          sourceMasked: "AB : PQ = {{0}} : {{1}} = {{2}} : {{3}}. The perimeters have the same ratio.",
+          hi: "AB : PQ = {{0}} : {{1}} = {{2}} : {{3}}। परिमापों का अनुपात भी यही है।",
+          pa: "AB : PQ = {{0}} : {{1}} = {{2}} : {{3}}। ਘੇਰਿਆਂ ਦਾ ਅਨੁਪਾਤ ਵੀ ਇਹੀ ਹੈ।",
         },
         {
-          sourceMasked: "AB : PQ = {{0}} : {{1}} = {{2}} : {{3}}, so every length in ABC—including its whole perimeter—is {{4}}/{{5}} of the corresponding measure in PQR.",
-          hi: "AB : PQ = {{0}} : {{1}} = {{2}} : {{3}}, इसलिए ABC की हर लंबाई—उसके पूरे परिमाप सहित—PQR की संगत माप का {{4}}/{{5}} है।",
-          pa: "AB : PQ = {{0}} : {{1}} = {{2}} : {{3}}, ਇਸ ਲਈ ABC ਦੀ ਹਰ ਲੰਬਾਈ—ਉਸਦੇ ਪੂਰੇ ਪਰਿਮਾਪ ਸਮੇਤ—PQR ਦੀ ਸੰਗਤ ਮਾਪ ਦਾ {{4}}/{{5}} ਹੈ।",
+          sourceMasked: "AB/PQ = {{0}}/{{1}} = {{2}}/{{3}}. Multiply the perimeter of PQR by this fraction to get the perimeter of ABC.",
+          hi: "AB/PQ = {{0}}/{{1}} = {{2}}/{{3}}। ABC का परिमाप निकालने के लिए PQR के परिमाप को इस भिन्न से गुणा करें।",
+          pa: "AB/PQ = {{0}}/{{1}} = {{2}}/{{3}}। ABC ਦਾ ਘੇਰਾ ਕੱਢਣ ਲਈ PQR ਦੇ ਘੇਰੇ ਨੂੰ ਇਸ ਭਿੰਨ ਨਾਲ ਗੁਣਾ ਕਰੋ।",
         },
       ],
       [
         {
-          sourceMasked: "Its perimeter is therefore two-thirds of {{0}} cm, which is {{1}} cm.",
-          hi: "इसलिए उसका परिमाप {{0}} cm का दो-तिहाई, अर्थात {{1}} cm है।",
-          pa: "ਇਸ ਲਈ ਉਸਦਾ ਪਰਿਮਾਪ {{0}} cm ਦਾ ਦੋ-ਤਿਹਾਈ, ਅਰਥਾਤ {{1}} cm ਹੈ।",
+          sourceMasked: "Perimeter of ABC = {{0}} × {{1}}/{{2}} = {{3}} cm.",
+          hi: "ABC का परिमाप = {{0}} × {{1}}/{{2}} = {{3}} cm।",
+          pa: "ABC ਦਾ ਘੇਰਾ = {{0}} × {{1}}/{{2}} = {{3}} cm।",
         },
         {
           sourceMasked: "Therefore the perimeter of ABC is {{0}} × {{1}}/{{2}} = {{3}} cm.",
           hi: "अतः ABC का परिमाप = {{0}} × {{1}}/{{2}} = {{3}} cm।",
-          pa: "ਇਸ ਲਈ ABC ਦਾ ਪਰਿਮਾਪ = {{0}} × {{1}}/{{2}} = {{3}} cm।",
+          pa: "ਇਸ ਲਈ ABC ਦਾ ਘੇਰਾ = {{0}} × {{1}}/{{2}} = {{3}} cm।",
         },
       ],
     ],
@@ -121,9 +121,9 @@ export const GEO_LOCALIZATION_EDITORIAL_VARIANTS_V2_B = Object.freeze({
     explanationsByLine: [
       [
         {
-          sourceMasked: "A centroid divides every median in the ratio {{0}}:{{1}} from the vertex, so AG is two of three equal ratio parts of AD.",
-          hi: "केन्द्रक प्रत्येक माध्यिका को शीर्ष से {{0}}:{{1}} के अनुपात में बाँटता है, इसलिए AG, AD के तीन समान अनुपाती भागों में से दो भाग है।",
-          pa: "ਕੇਂਦਰਕ ਹਰ ਮੱਧਿਕਾ ਨੂੰ ਸਿਰੇ ਤੋਂ {{0}}:{{1}} ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਵੰਡਦਾ ਹੈ, ਇਸ ਲਈ AG, AD ਦੇ ਤਿੰਨ ਬਰਾਬਰ ਅਨੁਪਾਤੀ ਭਾਗਾਂ ਵਿੱਚੋਂ ਦੋ ਭਾਗ ਹੈ।",
+          sourceMasked: "AG : GD = {{0}} : {{1}}. Of the {{2}} equal parts of AD, AG covers {{3}}.",
+          hi: "AG : GD = {{0}} : {{1}}। AD के कुल {{2}} बराबर भागों में से AG का हिस्सा {{3}} है।",
+          pa: "AG : GD = {{0}} : {{1}}। AD ਦੇ ਕੁੱਲ {{2}} ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚੋਂ AG ਦਾ ਹਿੱਸਾ {{3}} ਹੈ।",
         },
       ],
       [
@@ -143,9 +143,9 @@ export const GEO_LOCALIZATION_EDITORIAL_VARIANTS_V2_B = Object.freeze({
         pa: "ਤਿਕੋਣ ABC ਦੇ ਤਿੰਨੇ ਅੰਦਰੂਨੀ ਕੋਣ-ਸਮਦੋਭਾਜਕ I ਉੱਤੇ ਮਿਲਦੇ ਹਨ। I ਤਿਕੋਣ ਦਾ ਕਿਹੜਾ ਕੇਂਦਰ ਹੈ?",
       },
       {
-        sourceMasked: "The internal bisectors of ∠A, ∠B and ∠C of triangle ABC are concurrent at I. Identify I.",
-        hi: "त्रिभुज ABC में ∠A, ∠B और ∠C के आंतरिक समद्विभाजक I पर समवर्ती हैं। I की पहचान कीजिए।",
-        pa: "ਤਿਕੋਣ ABC ਵਿੱਚ ∠A, ∠B ਅਤੇ ∠C ਦੇ ਅੰਦਰੂਨੀ ਸਮਦੋਭਾਜਕ I ਉੱਤੇ ਇਕੱਠੇ ਮਿਲਦੇ ਹਨ। I ਦੀ ਪਛਾਣ ਕਰੋ।",
+        sourceMasked: "The three internal angle bisectors of triangle ABC meet at I. What is I called?",
+        hi: "त्रिभुज ABC के तीनों आंतरिक कोणों के समद्विभाजक I पर मिलते हैं। I को क्या कहते हैं?",
+        pa: "ਤਿਕੋਣ ABC ਦੇ ਤਿੰਨਾਂ ਅੰਦਰੂਨੀ ਕੋਣਾਂ ਦੇ ਸਮਦੁਭਾਜਕ I ’ਤੇ ਮਿਲਦੇ ਹਨ। I ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
       },
     ],
   },
@@ -227,18 +227,18 @@ export const GEO_LOCALIZATION_EDITORIAL_VARIANTS_V2_B = Object.freeze({
         pa: "ਹਰ ਸਮਾਂਤਰ ਚਤੁਰਭੁਜ ਵਿੱਚ ਕਿਹੜਾ ਗੁਣ ਲਾਜ਼ਮੀ ਹੁੰਦਾ ਹੈ?",
       },
       {
-        sourceMasked: "Select the core opposite-side property that identifies a parallelogram.",
-        hi: "समांतर चतुर्भुज की पहचान करने वाला सम्मुख भुजाओं का मूल गुण चुनिए।",
-        pa: "ਸਮਾਂਤਰ ਚਤੁਰਭੁਜ ਦੀ ਪਛਾਣ ਕਰਨ ਵਾਲਾ ਵਿਰੁੱਧ ਭੁਜਾਵਾਂ ਦਾ ਮੁੱਖ ਗੁਣ ਚੁਣੋ।",
+        sourceMasked: "Which statement about opposite sides holds for every parallelogram?",
+        hi: "हर समांतर चतुर्भुज की सम्मुख भुजाओं के बारे में कौन सा कथन सही है?",
+        pa: "ਹਰ ਸਮਾਂਤਰ ਚਤੁਰਭੁਜ ਦੀਆਂ ਸਾਹਮਣੇ ਵਾਲੀਆਂ ਭੁਜਾਵਾਂ ਬਾਰੇ ਕਿਹੜਾ ਕਥਨ ਸਹੀ ਹੈ?",
       },
     ],
   },
   "GEO-TMP-GAP-W11-CP008-SQUARE-STRONGER-SUBTYPE-V1": {
     questions: [
       {
-        sourceMasked: "Identify the combined diagonal property inherited by a square from rectangle and rhombus structure.",
-        hi: "वर्ग को आयत और समचतुर्भुज दोनों से मिलने वाले विकर्णों के संयुक्त गुण की पहचान कीजिए।",
-        pa: "ਵਰਗ ਨੂੰ ਆਯਤ ਅਤੇ ਸਮਚਤੁਰਭੁਜ ਦੋਵੇਂ ਤੋਂ ਮਿਲਣ ਵਾਲੇ ਵਿਕਰਣਾਂ ਦੇ ਸੰਯੁਕਤ ਗੁਣ ਦੀ ਪਛਾਣ ਕਰੋ।",
+        sourceMasked: "Which properties do the diagonals of a square always have?",
+        hi: "वर्ग के विकर्णों में कौन से गुण हमेशा होते हैं?",
+        pa: "ਵਰਗ ਦੇ ਵਿਕਰਣਾਂ ਵਿੱਚ ਕਿਹੜੇ ਗੁਣ ਹਮੇਸ਼ਾ ਹੁੰਦੇ ਹਨ?",
       },
       {
         sourceMasked: "Which statement about the diagonals of every square is correct?",

@@ -23,9 +23,9 @@ export const GEO_LOCALIZATION_EDITORIAL_VARIANTS_V2_D = Object.freeze({
         pa: "ਦੋ ਵਰਤੁਲ ਬਾਹਰੀ ਤੌਰ ਤੇ ਛੂਹਦੇ ਹਨ। P ਤੋਂ ਖਿੱਚੀ ਸਾਂਝੀ ਸਪਰਸ਼ ਰੇਖਾ ਛੋਟੇ ਵਰਤੁਲ ਨੂੰ D ਅਤੇ ਵੱਡੇ ਵਰਤੁਲ ਨੂੰ C ਉੱਤੇ ਛੂਹਦੀ ਹੈ। ਉਨ੍ਹਾਂ ਦੇ ਕੇਂਦਰ N ਅਤੇ M, PM ਉੱਤੇ ਹਨ ਅਤੇ N, P ਅਤੇ M ਦੇ ਵਿਚਕਾਰ ਹੈ। ਜੇ ਵੱਡੇ ਵਰਤੁਲ ਦੀ ਤ੍ਰਿਜਿਆ {{0}} cm ਅਤੇ PC = {{1}} cm ਹੈ, ਤਾਂ ਛੋਟੇ ਵਰਤੁਲ ਦੀ ਤ੍ਰਿਜਿਆ ਪਤਾ ਕਰੋ।",
       },
       {
-        sourceMasked: "Two externally touching circles have centres N and M on the same line from an external point P. The same tangent from P touches the smaller circle at D and the larger at C. The larger radius is {{0}} cm and PC = {{1}} cm. Find the smaller radius.",
-        hi: "दो बाह्य रूप से स्पर्श करते वृत्तों के केंद्र N और M, बाह्य बिंदु P से एक ही सीधी रेखा पर हैं। P से वही स्पर्शरेखा छोटे वृत्त को D और बड़े वृत्त को C पर छूती है। बड़े वृत्त की त्रिज्या {{0}} cm और PC = {{1}} cm है। छोटे वृत्त की त्रिज्या ज्ञात कीजिए।",
-        pa: "ਦੋ ਬਾਹਰੀ ਤੌਰ ਤੇ ਛੂਹਦੇ ਵਰਤੁਲਾਂ ਦੇ ਕੇਂਦਰ N ਅਤੇ M, ਬਾਹਰੀ ਬਿੰਦੂ P ਤੋਂ ਇੱਕੋ ਸਿੱਧੀ ਰੇਖਾ ਉੱਤੇ ਹਨ। P ਤੋਂ ਉਹੀ ਸਪਰਸ਼ ਰੇਖਾ ਛੋਟੇ ਵਰਤੁਲ ਨੂੰ D ਅਤੇ ਵੱਡੇ ਵਰਤੁਲ ਨੂੰ C ਉੱਤੇ ਛੂਹਦੀ ਹੈ। ਵੱਡੇ ਵਰਤੁਲ ਦੀ ਤ੍ਰਿਜਿਆ {{0}} cm ਅਤੇ PC = {{1}} cm ਹੈ। ਛੋਟੇ ਵਰਤੁਲ ਦੀ ਤ੍ਰਿਜਿਆ ਪਤਾ ਕਰੋ।",
+        sourceMasked: "Two circles touch externally. Their centres N and M lie on a line with P, with N between P and M. A common tangent from P touches them at D and C respectively. If MC = {{0}} cm and PC = {{1}} cm, find ND.",
+        hi: "दो वृत्त बाहर से स्पर्श करते हैं। उनके केंद्र N और M बिंदु P के साथ एक ही रेखा पर हैं। N, P और M के बीच है। P से खींची गई उभयनिष्ठ स्पर्श रेखा उन्हें क्रमशः D और C पर छूती है। यदि MC = {{0}} cm और PC = {{1}} cm है, तो ND ज्ञात कीजिए।",
+        pa: "ਦੋ ਚੱਕਰ ਬਾਹਰੋਂ ਛੂੰਹਦੇ ਹਨ। ਉਨ੍ਹਾਂ ਦੇ ਕੇਂਦਰ N ਤੇ M ਬਿੰਦੂ P ਨਾਲ ਇੱਕੋ ਰੇਖਾ ਉੱਤੇ ਹਨ। N, P ਤੇ M ਦੇ ਵਿਚਕਾਰ ਹੈ। P ਤੋਂ ਖਿੱਚੀ ਸਾਂਝੀ ਸਪਰਸ਼ ਰੇਖਾ ਉਨ੍ਹਾਂ ਨੂੰ ਕ੍ਰਮਵਾਰ D ਤੇ C ਉੱਤੇ ਛੂੰਹਦੀ ਹੈ। ਜੇ MC = {{0}} cm ਤੇ PC = {{1}} cm ਹੈ, ਤਾਂ ND ਪਤਾ ਕਰੋ।",
       },
     ],
   },

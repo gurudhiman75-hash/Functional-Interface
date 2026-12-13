@@ -37,12 +37,19 @@ function variantIndex(seed: string, length: number): number {
   return (hash >>> 0) % length;
 }
 
+// Draw the displayed rays at the actual given angle, including obtuse cases.
+function givenRayOffset(given: number) {
+  const radians = given * Math.PI / 180;
+  return { x: 70 * Math.cos(radians), y: 70 * Math.sin(radians) };
+}
+
 function verticalDiagram(given: number): GeoDiagramModel {
+  const offset = givenRayOffset(given);
   return {
     points: [
       { id: "A", label: "A", x: 20, y: 70 }, { id: "O", label: "O", x: 90, y: 70 },
-      { id: "C", label: "C", x: 160, y: 70 }, { id: "B", label: "B", x: 20, y: 140 },
-      { id: "D", label: "D", x: 160, y: 0 },
+      { id: "C", label: "C", x: 160, y: 70 }, { id: "B", label: "B", x: 90 - offset.x, y: 70 + offset.y },
+      { id: "D", label: "D", x: 90 + offset.x, y: 70 - offset.y },
     ],
     segments: [
       { id: "AC", fromPointId: "A", toPointId: "C" },
@@ -59,10 +66,11 @@ function verticalDiagram(given: number): GeoDiagramModel {
 }
 
 function linearPairDiagram(given: number): GeoDiagramModel {
+  const offset = givenRayOffset(given);
   return {
     points: [
       { id: "A", label: "A", x: 20, y: 70 }, { id: "O", label: "O", x: 90, y: 70 },
-      { id: "C", label: "C", x: 160, y: 70 }, { id: "B", label: "B", x: 20, y: 140 },
+      { id: "C", label: "C", x: 160, y: 70 }, { id: "B", label: "B", x: 90 - offset.x, y: 70 + offset.y },
     ],
     segments: [
       { id: "AC", fromPointId: "A", toPointId: "C" },
@@ -79,7 +87,7 @@ function linearPairDiagram(given: number): GeoDiagramModel {
 }
 
 function generateVertical(seed: string): Phase1PrototypeQuestion {
-  const values = [35, 45, 52, 68, 75] as const;
+  const values = [35, 45, 52, 68, 75, 40, 60, 70, 100, 110, 115, 130] as const;
   const given = values[variantIndex(seed, values.length)]!;
   const clueIds = ["LINES_AC_BD_INTERSECT_AT_O", "ANGLE_AOB_GIVEN"] as const;
   const expected = `${given}°`;
@@ -109,8 +117,8 @@ function generateVertical(seed: string): Phase1PrototypeQuestion {
     stem: `Lines AC and BD intersect at O. If ∠AOB = ${given}°, find ∠COD.`,
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      "∠AOB and ∠COD are opposite angles formed by the same two intersecting lines.",
-      `Vertically opposite angles are equal, so ∠COD = ${given}°.`,
+      "∠AOB and ∠COD are vertically opposite angles.",
+      `Vertically opposite angles are equal. So ∠COD = ${given}°.`,
     ]),
     theoremTrace, proofEvents, displayedClueIds: clueIds,
     minimalityProof: proveClueMinimality(clueIds, solve, expected),
@@ -122,7 +130,7 @@ function generateVertical(seed: string): Phase1PrototypeQuestion {
 }
 
 function generateLinearPair(seed: string): Phase1PrototypeQuestion {
-  const values = [32, 45, 58, 72, 110] as const;
+  const values = [32, 45, 58, 72, 110, 30, 50, 65, 75, 100, 125, 140] as const;
   const given = values[variantIndex(seed, values.length)]!;
   const missing = 180 - given;
   const clueIds = ["A_O_C_ARE_COLLINEAR", "ANGLE_AOB_GIVEN"] as const;
@@ -149,7 +157,7 @@ function generateLinearPair(seed: string): Phase1PrototypeQuestion {
     stem: `A, O and C lie on one straight line. If ∠AOB = ${given}°, find ∠BOC.`,
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      "AOC is a straight line, so ∠AOB and ∠BOC form a linear pair and add to 180°.",
+      "Since AOC is a straight line, ∠AOB + ∠BOC = 180°.",
       `Therefore ∠BOC = 180° − ${given}° = ${missing}°.`,
     ]),
     theoremTrace, proofEvents, displayedClueIds: clueIds,

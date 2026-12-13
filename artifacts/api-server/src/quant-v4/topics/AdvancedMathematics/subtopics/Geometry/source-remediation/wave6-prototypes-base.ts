@@ -37,13 +37,17 @@ function point(model: GeoDiagramModel, id: string) {
 }
 
 function directPerpStemDiagram(rAngle: number, splitAngle: number): GeoDiagramModel {
+  const rad = Math.PI / 180;
+  const qAngle = (180 - rAngle - splitAngle) / 2;
+  const pAngle = qAngle + splitAngle;
+  const pr = 160 * Math.sin(qAngle * rad) / Math.sin(rAngle * rad);
   return {
     points: [
       { id: "P", label: "P", x: 25, y: 155, labelPosition: "SW" },
       { id: "Q", label: "Q", x: 185, y: 155, labelPosition: "SE" },
-      { id: "R", label: "R", x: 55, y: 35, labelPosition: "NW" },
+      { id: "R", label: "R", x: 25 + pr * Math.cos(pAngle * rad), y: 155 - pr * Math.sin(pAngle * rad), labelPosition: "NW" },
       { id: "S", label: "S", x: 105, y: 155, labelPosition: "S" },
-      { id: "T", label: "T", x: 105, y: 81.153846, labelPosition: "E" },
+      { id: "T", label: "T", x: 105, y: 155 - 80 * Math.tan(qAngle * rad), labelPosition: "E" },
     ],
     segments: [
       { id: "PS", fromPointId: "P", toPointId: "S" },
@@ -228,7 +232,7 @@ function generatePerpBisectorDirect(seed: string): GapWave6Question {
     sourceEvidenceIds: ["SRC-TESTBOOK-CGL-2025-T2-PERP-BISECTOR-ANGLE-2026"],
     solveMode: "perpendicularBisectorToIsoscelesAngleRecovery", seed, stem: v.stem, ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      "T lies on the perpendicular bisector of PQ, so TP = TQ. Therefore triangle TPQ is isosceles and ∠TPQ = ∠TQP = ∠PQR.",
+      "T is equally far from P and Q, so TP = TQ. The base angles of triangle TPQ are equal. Since T lies on QR, ∠TPQ = ∠PQR.",
       `Let ∠PQR = x. Then the full angle at P is x + ${v.split}°.`,
       `Using the angle sum of triangle PQR: (x + ${v.split}) + x + ${v.r} = 180. Hence 2x = ${180 - v.r - v.split}, so x = ${v.answer}°.`,
     ]),
@@ -268,7 +272,7 @@ function generatePerpBisectorConverseRhombus(seed: string): GapWave6Question {
     solveMode: "equalDistancesToPerpendicularBisectorToDiagonalLength", seed, stem: v.stem, ...optionSet,
     explanation: buildExplanation(theoremTrace, [
       "In a rhombus, diagonal SQ is the perpendicular bisector of diagonal PR.",
-      "Because OP = OR, O is equidistant from P and R. By the converse perpendicular-bisector theorem, O must lie on the perpendicular bisector of PR, so S, O and Q are collinear.",
+      "OP = OR places O on the perpendicular bisector of PR. That line is SQ, so O lies between S and Q.",
       `Therefore SQ = SO + OQ = ${v.so} + ${v.oq} = ${v.answer} cm.`,
     ]),
     theoremTrace, displayedClueIds: clueIds, minimalityProof: proveClueMinimality(clueIds, solve, expected),
@@ -312,10 +316,10 @@ function generateCentroidInverse(seed: string): GapWave6Question {
     sourceEvidenceIds: v.known === "VERTEX_TO_CENTROID" ? ["SRC-TESTBOOK-CHSL-CENTROID-INVERSE-MEDIAN-2023"] : ["SRC-TESTBOOK-CGL-CENTROID-INVERSE-BASE-SEGMENT-2023"],
     solveMode: "centroidKnownSectionToWholeMedian", seed, stem: v.stem, ...optionSet,
     explanation: buildExplanation(theoremTrace, v.known === "VERTEX_TO_CENTROID" ? [
-      "A centroid divides every median in the ratio 2:1 from the vertex, so AG is two of three equal ratio parts of AD.",
+      "AG : GD = 2 : 1. Of the 3 equal parts of AD, AG covers 2.",
       `Therefore AD = AG × 3/2 = ${v.length} × 3/2 = ${v.whole} cm.`,
     ] : [
-      "A centroid divides a median in the ratio 2:1 from the vertex, so GD is one of the three equal ratio parts of AD.",
+      "AG : GD = 2 : 1. Of the 3 equal parts of AD, GD covers 1.",
       `Therefore AD = 3 × GD = 3 × ${v.length} = ${v.whole} cm.`,
     ]),
     theoremTrace, displayedClueIds: clueIds, minimalityProof: proveClueMinimality(clueIds, solve, expected),
@@ -354,7 +358,7 @@ function generateMidpointConverse(seed: string): GapWave6Question {
     sourceEvidenceIds: ["SRC-TESTBOOK-CGL-MIDPOINT-CONVERSE-INTERMEDIATE-2018"],
     solveMode: "sideMidpointPlusParallelToSecondMidpointLength", seed, stem: v.stem, ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      "D is the midpoint of AB and DE is parallel to BC. By the converse midpoint theorem, E is the midpoint of AC.",
+      "A line through the midpoint of AB parallel to BC also halves AC. So E is the midpoint of AC.",
       `Hence AE = EC = AC/2 = ${v.whole}/2 = ${v.half} cm.`,
     ]),
     theoremTrace, displayedClueIds: clueIds, minimalityProof: proveClueMinimality(clueIds, solve, expected),

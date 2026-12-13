@@ -33,16 +33,20 @@ function triangleDiagram(
   values: readonly number[],
 ): GeoDiagramModel {
   const exterior = kind === "EXTERIOR";
-  const points = exterior ? [
-    { id: "A", label: "A", x: 90, y: 10 },
-    { id: "B", label: "B", x: 20, y: 130 },
-    { id: "C", label: "C", x: 160, y: 130 },
-    { id: "D", label: "D", x: -15, y: 190 },
-  ] : [
-    { id: "A", label: "A", x: 90, y: 10 },
-    { id: "B", label: "B", x: 20, y: 130 },
-    { id: "C", label: "C", x: 160, y: 130 },
+  // Fix BC horizontally and intersect the rays at B and C using the sine rule.
+  const apex = values[0]!;
+  const atB = exterior ? 180 - apex - values[1]! :
+    kind === "ISOSCELES" ? (180 - apex) / 2 : values[1]!;
+  const rad = Math.PI / 180;
+  const ab = 150 * Math.sin((180 - apex - atB) * rad) / Math.sin(apex * rad);
+  const dx = Math.cos(atB * rad), dy = Math.sin(atB * rad);
+  const y = 20 + ab * dy;
+  const points = [
+    { id: "A", label: "A", x: 60 + ab * dx, y: 20 },
+    { id: "B", label: "B", x: 60, y },
+    { id: "C", label: "C", x: 210, y },
   ];
+  if (exterior) points.push({ id: "D", label: "D", x: 60 - 65 * dx, y: y + 65 * dy });
   const segments = exterior ? [
     { id: "AD", fromPointId: "A", toPointId: "D" },
     { id: "AC", fromPointId: "A", toPointId: "C" },
@@ -93,7 +97,7 @@ function generateThirdAngle(seed: string): Phase1PrototypeQuestion {
   const optionSet = buildOptions(expected, [
     { text: `${a + b}°`, misconceptionId: "ADD_TWO_GIVEN_ANGLES", rationale: "Returns the sum of the two given angles instead of subtracting from 180°." },
     { text: `${180 - a}°`, misconceptionId: "SUBTRACT_ONLY_ONE_GIVEN", rationale: "Uses only one of the two stated angles." },
-    { text: `${360 - a - b}°`, misconceptionId: "USE_360_FOR_TRIANGLE", rationale: "Uses 360° as the triangle angle sum." },
+    { text: `${Math.abs(a - b)}°`, misconceptionId: "DIFFERENCE_OF_GIVEN_ANGLES", rationale: "Subtracts the smaller given angle from the larger one." },
   ], seed);
   return finalizeQuestion({
     cpId: CP_ID, temporaryPrototypeId: "GEO-TMP-CP003-THIRD-ANGLE-V1", solveMode: "findTriangleThirdAngle",
@@ -102,7 +106,7 @@ function generateThirdAngle(seed: string): Phase1PrototypeQuestion {
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
       "The three interior angles of a triangle add to 180°.",
-      `So ∠C = 180° − ${a}° − ${b}° = ${target}°.`,
+      `Subtract the two known angles to get ∠C = 180° − (${a}° + ${b}°) = ${target}°.`,
     ]),
     theoremTrace, proofEvents, displayedClueIds: clueIds,
     minimalityProof: proveClueMinimality(clueIds, solve, expected),
@@ -144,8 +148,8 @@ function generateExteriorAngle(seed: string): Phase1PrototypeQuestion {
     stem: `In triangle ABC, side AB is extended through B to D. If ∠A = ${a}° and ∠C = ${cAngle}°, find the exterior angle ∠CBD.`,
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      "∠CBD is the exterior angle at B because AB is extended through B to D.",
-      `An exterior angle equals the sum of the two remote interior angles, so ∠CBD = ${a}° + ${cAngle}° = ${exterior}°.`,
+      "AB continues past B, so ∠CBD is the exterior angle. The other two vertices are A and C.",
+      `The exterior angle equals the sum of the angles at A and C. So ∠CBD = ${a}° + ${cAngle}° = ${exterior}°.`,
     ]),
     theoremTrace, proofEvents, displayedClueIds: clueIds,
     minimalityProof: proveClueMinimality(clueIds, solve, expected),
@@ -184,8 +188,8 @@ function generateIsoscelesBase(seed: string): Phase1PrototypeQuestion {
     stem: `In triangle ABC, AB = AC and ∠A = ${apex}°. Find ∠B.`,
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      "Because AB = AC, the base angles at B and C are equal.",
-      `The two base angles together are 180° − ${apex}° = ${180 - apex}°, so each is ${base}°. Therefore ∠B = ${base}°.`,
+      "AB = AC, so the angles opposite these sides are equal. Hence ∠B = ∠C.",
+      `∠B + ∠C = 180° − ${apex}° = ${180 - apex}°. Divide equally to get ∠B = ${180 - apex}° ÷ 2 = ${base}°.`,
     ]),
     theoremTrace, proofEvents, displayedClueIds: clueIds,
     minimalityProof: proveClueMinimality(clueIds, solve, expected),
@@ -219,11 +223,11 @@ function generateTriangleInequalityRange(seed: string): Phase1PrototypeQuestion 
   return finalizeQuestion({
     cpId: CP_ID, temporaryPrototypeId: "GEO-TMP-CP003-TRIANGLE-INEQUALITY-RANGE-V1", solveMode: "findPermissibleThirdSideRange",
     difficulty: "Medium", seed,
-    stem: `Two sides of a triangle are ${sideA} cm and ${sideB} cm. If the third side is x cm, which range can x satisfy?`,
+    stem: `Two sides of a triangle are ${sideA} cm and ${sideB} cm. If the third side is x cm, which option gives the exact range of x?`,
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      "For three positive lengths to form a triangle, the third side must be greater than the difference and less than the sum of the other two sides.",
-      `Here |${sideB} − ${sideA}| < x < ${sideB} + ${sideA}, so ${lower} < x < ${upper}.`,
+      "First find the difference and the sum of the two given lengths. The third side must lie between them.",
+      `${sideB} − ${sideA} = ${lower} and ${sideB} + ${sideA} = ${upper}. At either limit the sides lie on a straight line, so ${lower} < x < ${upper}.`,
     ]),
     theoremTrace, proofEvents: [], displayedClueIds: clueIds,
     minimalityProof: proveClueMinimality(clueIds, solve, expected),

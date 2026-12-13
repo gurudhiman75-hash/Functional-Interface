@@ -1,9 +1,8 @@
 import assert from "node:assert/strict";
 
-import {
-  generateQuestion,
-  listQuantV4Packages,
-} from "../../../../../generation-engine";
+import {quantV4QuestionStudioAdapter} from "../../../../../../question-studio/engines/quant-v4-adapter";
+import {generateTrigonometryEngineBatch} from "../../../../../../question-studio/quant-trigonometry";
+import {TRG_002_V4_QUESTION_STUDIO_PACKAGE} from "./question-studio-v4-runtime";
 import { normalizeGeneratedQuestionPayload } from "../../../../../../lib/admin-question-conversion";
 import { TRG_002_EXAMTREE_DIRECTIVE_PREFIX } from "./examtree-solution-directive";
 import {
@@ -12,9 +11,10 @@ import {
   TRG_002_V4_HUMAN_APPROVAL,
 } from "./exam-readiness-v4-approved-governance";
 
-async function generate(qlId: string, language: string) {
-  const result: any = await generateQuestion({
-    packageId: "TRG-002" as any,
+async function generate(qlId: string, language: "en" | "hi" | "pa") {
+  const result: any = await generateTrigonometryEngineBatch({
+    engineId: "quant-v4",
+    packageId: "TRG-002",
     questionLanguageId: qlId,
     language,
     count: 1,
@@ -60,8 +60,12 @@ async function main() {
   assert.equal(TRG_002_V4_HUMAN_APPROVAL.status, "APPROVED");
   assert.equal(TRG_002_V4_HUMAN_APPROVAL.approvedQlCount, 96);
 
-  const pkg = listQuantV4Packages().find((entry: any) => entry.packageId === "TRG-002") as any;
-  assert.ok(pkg, "TRG-002 must be discoverable in Question Studio");
+  // The shared adapter registers Trigonometry separately from the legacy engine.
+  const pkg = TRG_002_V4_QUESTION_STUDIO_PACKAGE;
+  const card = quantV4QuestionStudioAdapter.listPackages().find(entry => entry.packageId === pkg.packageId);
+  assert.ok(card, "TRG-002 must be discoverable in Question Studio");
+  assert.equal(card.enabled, true);
+  assert.deepEqual(card.cpIds, pkg.cpIds);
   assert.equal(pkg.enabled, true);
   assert.equal(pkg.qlCount, 96);
   assert.deepEqual(pkg.supportedLanguages, ["en", "hi", "pa"]);
@@ -93,12 +97,20 @@ async function main() {
   assert.equal(overlay.vertexPointId, "wall-contact");
   assert.ok(Math.abs(Number(overlay.actualDegrees) - 30) < 0.75);
 
-  const normalized = normalizeGeneratedQuestionPayload(english, {
+  const context = {
     itemId: "00000000-0000-0000-0000-000000000015",
     generationRunCode: "GEN-TRG002-V4-STORAGE-TEST",
-  });
+  };
+  assert.throws(() => normalizeGeneratedQuestionPayload(english, context), /publiclyPublishable is false/);
+  const normalized = normalizeGeneratedQuestionPayload(english, context, {manualBankOnly:true});
   const answerModel: any = normalized.answerModel;
   assert.deepEqual(answerModel.solutionDiagram, english.solutionDiagram);
+  assert.equal(answerModel.generation.questionBankAcceptanceMode, "BANK_ONLY");
+  assert.ok(!normalized.stem.includes(TRG_002_EXAMTREE_DIRECTIVE_PREFIX));
+  for (const invalid of [{ disclosure: "BEFORE_ATTEMPT" }, { qlId: "TRG-002-QL-016" }]) {
+    const changed = { ...english, solutionDiagram: { ...english.solutionDiagram, ...invalid } };
+    assert.equal(normalizeGeneratedQuestionPayload(changed, context, { manualBankOnly: true }).answerModel.solutionDiagram, undefined);
+  }
   assert.equal(answerModel.generation.questionLanguageId, "TRG-002-QL-015");
   assert.equal(answerModel.generation.canonicalProblemId, "TRG-CP-007");
   assert.equal(answerModel.generation.packageId, "TRG-002");

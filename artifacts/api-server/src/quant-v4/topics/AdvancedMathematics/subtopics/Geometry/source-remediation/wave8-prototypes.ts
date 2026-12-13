@@ -56,7 +56,7 @@ function generateInteriorSumToSides(seed: string): GapWave8Question {
         { value: 6, misconceptionId: "MOVED_MINUS_TWO_WRONG_DIRECTION", rationale: "From n − 2 = 8, subtracts 2 from 8 instead of adding 2 to both sides, producing n = 6." },
       ] as const,
       explanation: [
-        "Use the polygon interior-sum relation (n − 2) × 180°.",
+        "An n-sided polygon splits into n − 2 triangles, each with angle sum 180°.",
         "1440° ÷ 180° = 8, so n − 2 = 8.",
         "Hence the polygon has n = 10 sides.",
       ] as const,
@@ -173,7 +173,7 @@ function generateExteriorSumInvariant(seed: string): GapWave8Question {
     explanation: buildExplanation(theoremTrace, [
       `At each vertex of the ${variant.polygonName}, the interior angle and the chosen exterior angle form a 180° linear pair.`,
       `Across ${variant.sides} vertices those linear pairs total ${variant.sides * 180}°, while the interior angles total (${variant.sides} − 2) × 180° = ${interiorSum}°.`,
-      `The exterior-angle total is therefore ${variant.sides * 180}° − ${interiorSum}° = 360°.`,
+      `Subtract the interior angles to leave only the exterior angles. ${variant.sides * 180}° − ${interiorSum}° = 360°.`,
     ]),
     theoremTrace,
     displayedClueIds: clueIds,
@@ -256,7 +256,7 @@ function generateInteriorSumToAngleDifference(seed: string): GapWave8Question {
     stem: variant.stem,
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      `From (${variant.sides} − 2) × 180° = ${variant.sum}°, the polygon has ${variant.sides} sides.`,
+      `The interior angles add up to (n − 2) × 180°. n = ${variant.sum} ÷ 180 + 2 = ${variant.sides}.`,
       `Each exterior angle is 360° ÷ ${variant.sides} = ${angles?.exterior}°, so the corresponding interior angle is 180° − ${angles?.exterior}° = ${angles?.interior}°.`,
       `The requested difference is ${angles?.interior}° − ${angles?.exterior}° = ${variant.target}°.`,
     ]),

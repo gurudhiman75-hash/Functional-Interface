@@ -44,7 +44,7 @@ function generateExteriorFromSides(seed: string): Phase3PrototypeQuestion {
   return finalizePhase3Question({
     cpId: CP_ID, temporaryPrototypeId: "GEO-TMP-CP009-EXTERIOR-FROM-N-V1", solveMode: "findRegularPolygonExteriorAngle", difficulty: "Easy", seed,
     stem: `What is each exterior angle of a regular ${n}-sided polygon?`, ...optionSet,
-    explanation: buildExplanation(theoremTrace, ["One exterior angle at each vertex adds to 360°. In a regular polygon those exterior angles are equal.", `So each exterior angle is 360°/${n} = ${exterior}°.`]),
+    explanation: buildExplanation(theoremTrace, ["One trip around the polygon makes a full turn of 360°. In a regular polygon each turn is equal.", `So each exterior angle is 360°/${n} = ${exterior}°.`]),
     theoremTrace, proofEvents: [exteriorSumEvent(n)], displayedClueIds: clues,
     minimalityProof: proveClueMinimality(clues, solve, expected),
     independentVerifierResult: Object.freeze({ passed: verifierPassed, oracle: "INDEPENDENT_ARITHMETIC", checks: Object.freeze([`${n} × ${exterior}° = 360°`, "shared exterior-angle-sum authority returns 360°"]) }),
@@ -68,14 +68,14 @@ function generateSidesFromExterior(seed: string): Phase3PrototypeQuestion {
   const verifierPassed = state.n * state.exterior === 360 && equals(regularPolygonExteriorAngle(state.n), rational(state.exterior));
   const theoremTrace: TheoremId[] = ["POLYGON_EXTERIOR_SUM", "REGULAR_POLYGON_ANGLE"];
   const optionSet = buildOptions(expected, [
-    { text: String(180 / state.exterior), misconceptionId: "USED_180_INSTEAD_OF_360", rationale: "Uses 180° divided by the exterior angle instead of the full exterior-angle sum." },
+    { text: String(2 * state.n), misconceptionId: "COUNTED_BOTH_TURNS", rationale: "Counts both possible exterior angles at each vertex." },
     { text: String(state.exterior), misconceptionId: "COPIED_ANGLE_AS_SIDE_COUNT", rationale: "Copies the angle measure as the side count." },
-    { text: String(Math.max(3, state.n - 3)), misconceptionId: "ARBITRARY_SIDE_COUNT_OFFSET", rationale: "Subtracts from the correct side count without using the exterior-angle relation." },
+    { text: String(state.n - 3), misconceptionId: "DIAGONALS_FROM_ONE_VERTEX", rationale: "Reports the number of diagonals from one vertex instead of the number of sides." },
   ], seed);
   return finalizePhase3Question({
     cpId: CP_ID, temporaryPrototypeId: "GEO-TMP-CP009-N-FROM-EXTERIOR-V1", solveMode: "findRegularPolygonSideCountFromExterior", difficulty: "Easy", seed,
     stem: `Each exterior angle of a regular polygon is ${state.exterior}°. How many sides does the polygon have?`, ...optionSet,
-    explanation: buildExplanation(theoremTrace, ["The equal exterior angles of a regular polygon add to 360°.", `Hence the number of sides is 360°/${state.exterior}° = ${state.n}.`]),
+    explanation: buildExplanation(theoremTrace, ["Each side gives one equal exterior angle. Together they make a full turn of 360°.", `Hence the number of sides is 360°/${state.exterior}° = ${state.n}.`]),
     theoremTrace, proofEvents: [exteriorSumEvent(state.n)], displayedClueIds: clues,
     minimalityProof: proveClueMinimality(clues, solve, expected),
     independentVerifierResult: Object.freeze({ passed: verifierPassed, oracle: "INDEPENDENT_ARITHMETIC", checks: Object.freeze([`${state.n} × ${state.exterior}° = 360°`, `a regular ${state.n}-gon independently returns exterior angle ${state.exterior}°`]) }),
@@ -100,13 +100,13 @@ function generateSidesFromInterior(seed: string): Phase3PrototypeQuestion {
   const theoremTrace: TheoremId[] = ["REGULAR_POLYGON_ANGLE", "POLYGON_EXTERIOR_SUM"];
   const optionSet = buildOptions(expected, [
     { text: String(state.exterior), misconceptionId: "USED_INTERIOR_AS_EXTERIOR", rationale: "Confuses the converted exterior angle with the side count." },
-    { text: String(Math.max(3, state.n - 3)), misconceptionId: "ARBITRARY_SIDE_COUNT_OFFSET", rationale: "Chooses a nearby side count without solving from the interior angle." },
-    { text: String(360 / Math.max(1, state.interior)), misconceptionId: "USED_INTERIOR_DIRECTLY", rationale: "Divides 360° by the interior angle instead of first finding the exterior angle." },
+    { text: String(state.n - 3), misconceptionId: "DIAGONALS_FROM_ONE_VERTEX", rationale: "Reports the number of diagonals from one vertex instead of the number of sides." },
+    { text: String(state.n - 2), misconceptionId: "COUNTED_TRIANGLES", rationale: "Reports the number of triangles in a triangulation instead of the number of sides." },
   ], seed);
   return finalizePhase3Question({
     cpId: CP_ID, temporaryPrototypeId: "GEO-TMP-CP009-N-FROM-INTERIOR-V1", solveMode: "findRegularPolygonSideCountFromInterior", difficulty: "Medium", seed,
     stem: `Each interior angle of a regular polygon is ${state.interior}°. How many sides does the polygon have?`, ...optionSet,
-    explanation: buildExplanation(theoremTrace, [`The corresponding exterior angle is 180° − ${state.interior}° = ${state.exterior}°.`, `The equal exterior angles total 360°, so n = 360°/${state.exterior}° = ${state.n}.`]),
+    explanation: buildExplanation(theoremTrace, [`The interior angle and the adjacent exterior angle form a straight line. The exterior angle is 180° − ${state.interior}° = ${state.exterior}°.`, `The equal exterior angles total 360°, so n = 360°/${state.exterior}° = ${state.n}.`]),
     theoremTrace, proofEvents: [exteriorSumEvent(state.n)], displayedClueIds: clues,
     minimalityProof: proveClueMinimality(clues, solve, expected),
     independentVerifierResult: Object.freeze({ passed: verifierPassed, oracle: "INDEPENDENT_ARITHMETIC", checks: Object.freeze([`a regular ${state.n}-gon independently has interior angle ${state.interior}°`, `${state.n} × ${state.exterior}° = 360°`]) }),

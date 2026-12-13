@@ -157,7 +157,7 @@ function generateCircumcentreIdentification(seed: string): GapWave1Question {
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
       "The perpendicular bisectors of the sides of a triangle meet at the circumcentre.",
-      "Therefore O is the circumcentre of triangle ABC.",
+      "O is equally far from A, B and C, so it is the centre of the circle through all three vertices.",
     ]),
     theoremTrace, proofEvents: [], displayedClueIds: clueIds,
     minimalityProof: proveClueMinimality(clueIds, solve, expected),
@@ -196,7 +196,7 @@ function generateAngleInSemicircle(seed: string): GapWave1Question {
     stem: "AB is a diameter of a circle and P is another point on the circle. Find ∠APB.",
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      "An angle subtended by a diameter at any point on the remaining circumference is a right angle.",
+      "AB is a diameter, so the arc opposite P is a semicircle. The angle at P is half of 180°.",
       "So ∠APB = 90°.",
     ]),
     theoremTrace, proofEvents: [], displayedClueIds: clueIds,
@@ -234,7 +234,7 @@ function generateAngleBetweenTangents(seed: string): GapWave1Question {
   const optionSet = buildOptions(expected, [
     { text: "124°", misconceptionId: "TANGENT_ANGLE_COPIED_CENTRAL", rationale: "Copies the central angle instead of using the two radius–tangent right angles." },
     { text: "62°", misconceptionId: "TANGENT_ANGLE_HALF_CENTRAL", rationale: "Halves the central angle without completing the quadrilateral angle sum." },
-    { text: "236°", misconceptionId: "TANGENT_ANGLE_SUBTRACTED_FROM_360", rationale: "Subtracts only the central angle from a full turn." },
+    { text: "28°", misconceptionId: "HALVED_TANGENT_ANGLE", rationale: "Finds half the angle at P instead of the entire angle." },
   ], seed);
   return finalizeGapWave1Question({
     cpId: "GEO-CP-012", temporaryPrototypeId: "GEO-TMP-GAP-CP012-ANGLE-BETWEEN-TANGENTS-V1",
@@ -245,7 +245,7 @@ function generateAngleBetweenTangents(seed: string): GapWave1Question {
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
       "OA is perpendicular to PA and OB is perpendicular to PB, so the angles at A and B are 90° each.",
-      "In quadrilateral OAPB, the four angles add to 360°. Hence ∠APB = 360° − 90° − 90° − 124° = 56°.",
+      "The two right angles already account for 180°. The other two angles share the remaining 180°. ∠APB = 180° − 124° = 56°.",
     ]),
     theoremTrace, proofEvents: [], displayedClueIds: clueIds,
     minimalityProof: proveClueMinimality(clueIds, solve, expected),
@@ -285,7 +285,7 @@ function generateTangentChordAngle(seed: string): GapWave1Question {
     sourceGapId: "GEO-CP-012/TANGENT_CHORD_ALTERNATE_SEGMENT",
     sourceEvidenceIds: ["SRC-TESTBOOK-SSC-CGL-GEOMETRY-PYQ-2026"],
     solveMode: "findTangentChordAngleFromAlternateSegment", difficulty: "Medium", seed,
-    stem: "PT is tangent to a circle at T. Points T, A and B lie on the circle, and ∠TBA = 38° subtends chord TA. Find the angle between tangent PT and chord TA.",
+    stem: "PT is tangent to a circle at T. A and B lie on the circle. If ∠TBA = 38°, find the acute angle between PT and chord TA.",
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
       "The angle between a tangent and a chord equals the angle made by that chord in the alternate segment of the circle.",
