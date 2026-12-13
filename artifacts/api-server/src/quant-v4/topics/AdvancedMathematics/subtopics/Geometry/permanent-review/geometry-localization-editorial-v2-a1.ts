@@ -29,9 +29,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_A1 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "Angles on a straight line add up to {{0}}°.",
-          "hi": "सीधी रेखा पर बने आसन्न कोणों का योग {{0}}° होता है।",
-          "pa": "ਸਿੱਧੀ ਰੇਖਾ ਉੱਤੇ ਬਣੇ ਨਾਲ ਲੱਗਦੇ ਕੋਣਾਂ ਦਾ ਜੋੜ {{0}}° ਹੁੰਦਾ ਹੈ।"
+          "sourceMasked": "Since AOC is a straight line, ∠AOB + ∠BOC = {{0}}°.",
+          "hi": "AOC एक सीधी रेखा है, इसलिए ∠AOB + ∠BOC = {{0}}°।",
+          "pa": "AOC ਇੱਕ ਸਿੱਧੀ ਰੇਖਾ ਹੈ, ਇਸ ਲਈ ∠AOB + ∠BOC = {{0}}°।"
         },
         {
           "sourceMasked": "Therefore ∠BOC = {{0}}° − {{1}}° = {{2}}°.",
@@ -48,9 +48,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_A1 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "Angles around a point make one complete turn, so their total is {{0}}°.",
-          "hi": "किसी बिंदु के चारों ओर के कोण एक पूरा चक्कर बनाते हैं, इसलिए उनका कुल योग {{0}}° होता है।",
-          "pa": "ਕਿਸੇ ਬਿੰਦੂ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਦੇ ਕੋਣ ਇੱਕ ਪੂਰਾ ਚੱਕਰ ਬਣਾਉਂਦੇ ਹਨ, ਇਸ ਲਈ ਉਨ੍ਹਾਂ ਦਾ ਕੁੱਲ ਜੋੜ {{0}}° ਹੁੰਦਾ ਹੈ।"
+          "sourceMasked": "The sum of angles around a point is {{0}}°.",
+          "hi": "किसी बिंदु के चारों ओर बने कोणों का योग {{0}}° होता है।",
+          "pa": "ਕਿਸੇ ਬਿੰਦੂ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਬਣੇ ਕੋਣਾਂ ਦਾ ਜੋੜ {{0}}° ਹੁੰਦਾ ਹੈ।"
         },
         {
           "sourceMasked": "The three angles are equal, so each is {{0}}° ÷ {{1}} = {{2}}°.",
@@ -72,9 +72,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_A1 = Object.freeze(
           "pa": "ਜੇ ਕੋਣ x° ਹੈ, ਤਾਂ ਉਸਦਾ ਪੂਰਕ {{0}}°−x ਅਤੇ ਸੰਪੂਰਕ {{1}}°−x ਹੋਵੇਗਾ।"
         },
         {
-          "sourceMasked": "So {{0}}−x = {{1}}({{2}}−x). Solving gives x = {{3}}°.",
-          "hi": "अतः {{0}}−x = {{1}}({{2}}−x)। हल करने पर x = {{3}}° मिलता है।",
-          "pa": "ਇਸ ਲਈ {{0}}−x = {{1}}({{2}}−x)। ਹੱਲ ਕਰਨ ਤੇ x = {{3}}° ਮਿਲਦਾ ਹੈ।"
+          "sourceMasked": "{{0}} − x = ({{1}}) × ({{2}} − x). Hence x = {{3}}°.",
+          "hi": "{{0}} − x = ({{1}}) × ({{2}} − x)। हल करने पर x = {{3}}°।",
+          "pa": "{{0}} − x = ({{1}}) × ({{2}} − x)। ਹੱਲ ਕਰਨ ਤੇ x = {{3}}°।"
         }
       ]
     },
