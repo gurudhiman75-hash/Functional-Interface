@@ -10,8 +10,8 @@ import {
   textOptions,
   type DivisionState,
   type Rng,
-} from "./core.ts";
-import type { NumCp007Wave01Package } from "./types.ts";
+} from "./core";
+import type { NumCp007Wave01Package } from "./types";
 
 const hidden = <T extends object>(task: string, values: T): Readonly<Record<string, unknown>> => ({ task, ...values });
 
@@ -287,7 +287,12 @@ export function productRemainder(seed: number, rng: Rng): NumCp007Wave01Package 
 }
 
 export function exactDivisibilityAdjustment(seed: number, rng: Rng): NumCp007Wave01Package {
-  const state = makeDivisionState(seed, rng);
+  const original = makeDivisionState(seed, rng);
+  // Include seven-digit adjustment questions where the alternating digit sum saves time.
+  const dividend = 1000000 + (seed * 7919) % 9000000;
+  const state = seed % 5 === 0
+    ? { ...original, dividend, divisor: 11, quotient: Math.floor(dividend / 11), remainder: dividend % 11 }
+    : original;
   const operation = seed % 2 === 0 ? "ADD" : "SUBTRACT";
   const answer = operation === "ADD"
     ? (state.remainder === 0 ? 0 : state.divisor - state.remainder)

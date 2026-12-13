@@ -1,5 +1,6 @@
-import { generateNumCp008Permanent, type NumCp008PermanentPackage, type NumCp008PermanentQlId } from "../permanent-runtime.ts";
-import type { NumCp008LocalizedLanguage, NumCp008LocalizedPackage, NumCp008LocalizedLocale } from "./types.ts";
+import { remainderStem } from "../remainder-stems";
+import { generateNumCp008Permanent, type NumCp008PermanentPackage, type NumCp008PermanentQlId } from "../permanent-runtime";
+import type { NumCp008LocalizedLanguage, NumCp008LocalizedPackage, NumCp008LocalizedLocale } from "./types";
 
 type State = Readonly<Record<string, unknown>>;
 type Constraint = Readonly<{ residue: number; modulus: number }>;
@@ -816,7 +817,7 @@ export function generateNumCp008Localized(
     ...source,
     locale: localeFor(language),
     language,
-    stem: localizedStem(source, language),
+    stem: remainderStem(qlId, seed, source.hiddenState, language) ?? localizedStem(source, language),
     options,
     canonicalAnswer,
     verifierAnswer,

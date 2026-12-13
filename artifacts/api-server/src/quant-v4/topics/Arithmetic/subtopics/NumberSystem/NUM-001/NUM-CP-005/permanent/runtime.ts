@@ -1,3 +1,4 @@
+import { variant } from "../../../more-stems";
 import { generateNumCp005Wave01Package } from "../wave01/runtime";
 import { generateNumCp005Wave02ProvenPackage } from "../wave02/runtime-proven";
 import { generateNumCp005Wave03ProvenPackage } from "../wave03/runtime-proven";
@@ -207,6 +208,7 @@ export function runNumCp005PermanentPipeline(
   return {
     ...temporary,
     ...editorial,
+    stem: variant(Number(allocation.qlId.slice(-3)), temporary.hiddenState, "en", editorial.stem) ?? editorial.stem,
     permanentQlId: allocation.qlId,
     questionLanguageId: allocation.qlId,
     questionId: `NUM-001:${allocation.qlId}:${seed}`,

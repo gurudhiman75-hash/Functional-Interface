@@ -317,9 +317,10 @@ export function generateQl079(seed: number): NumCp006GeneratedContent {
   const rng = createRng(seed * 761 + 79);
   const h = BigInt(rng.int(1, 15));
   const distinctPrimes = rng.pick([
-    [2n, 3n], [2n, 5n], [3n, 5n], [2n, 3n, 5n], [2n, 3n, 7n], [2n, 5n, 7n], [2n, 3n, 5n, 7n],
+    [2n, 3n], [2n, 5n], [3n, 5n], [2n, 3n, 5n], [2n, 3n, 7n], [2n, 5n, 7n],
+    [2n, 3n, 5n, 7n], [2n, 3n, 5n, 11n], [2n, 3n, 5n, 7n, 11n],
   ] as const);
-  const exponents = distinctPrimes.map(() => BigInt(rng.int(1, 3)));
+  const exponents = distinctPrimes.map(() => distinctPrimes.length >= 4 ? 1n : BigInt(rng.int(1, 2)));
   const quotient = distinctPrimes.reduce((product, prime, index) => product * prime ** exponents[index]!, 1n);
   const L = h * quotient;
   const answer = countCoprimeFactorPairs(quotient);
@@ -379,8 +380,10 @@ export function generateQl080(seed: number): NumCp006GeneratedContent {
 
 export function generateQl081(seed: number): NumCp006GeneratedContent {
   const rng = createRng(seed * 773 + 81);
-  const [a, b, c] = scaledTriple(rng);
-  const intervals = rng.bool(0.6) ? [a, b, c] : [a, b];
+  // Familiar bell intervals keep the next simultaneous ring within a school day.
+  const [a, b, c] = rng.pick([[6n, 8n, 12n], [12n, 15n, 20n], [8n, 12n, 18n], [15n, 20n, 24n],
+    [9n, 12n, 15n], [10n, 15n, 25n], [12n, 16n, 24n], [18n, 24n, 30n], [20n, 25n, 30n], [6n, 10n, 15n]] as const);
+  const intervals: bigint[] = rng.bool(0.6) ? [a, b, c] : [a, b];
   const answer = lcmMany(intervals);
   const unit = rng.pick(["seconds", "minutes"] as const);
   const subject = rng.pick(["bells", "signal lights", "machines"] as const);

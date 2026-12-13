@@ -188,13 +188,15 @@ function p016(seed: number): Draft {
   };
 }
 
-const boundedCases = [
-  { numerator: 3, maxD: 20 }, { numerator: 6, maxD: 24 }, { numerator: 7, maxD: 25 }, { numerator: 10, maxD: 30 },
+export const boundedCases = [
+  { numerator: 9, maxD: 18 }, { numerator: 9, maxD: 24 }, { numerator: 12, maxD: 25 }, { numerator: 21, maxD: 28 }, { numerator: 11, maxD: 22 }, { numerator: 14, maxD: 28 }, { numerator: 18, maxD: 32 }, { numerator: 14, maxD: 20 }, { numerator: 15, maxD: 28 }, { numerator: 9, maxD: 30 }, { numerator: 6, maxD: 18 }, { numerator: 7, maxD: 24 }, { numerator: 15, maxD: 25 }, { numerator: 12, maxD: 26 }, { numerator: 7, maxD: 20 }, { numerator: 3, maxD: 24 },
+
+  { numerator: 3, maxD: 20 }, { numerator: 6, maxD: 24 }, { numerator: 7, maxD: 25 }, { numerator: 7, maxD: 30 },
   { numerator: 12, maxD: 30 }, { numerator: 15, maxD: 35 }, { numerator: 21, maxD: 36 },
 ] as const;
 
 function p017(seed: number): Draft {
-  const c = choose(seed, boundedCases, 17);
+  const c = boundedCases[(seed + 17) % boundedCases.length]!;
   const set = boundedDenominators(c.numerator, c.maxD);
   const count = set.length;
   return {
@@ -213,7 +215,7 @@ function p017(seed: number): Draft {
 }
 
 function p018(seed: number): Draft {
-  const c = choose(seed, boundedCases.slice(0, 5), 18);
+  const c = boundedCases[(seed + 18) % boundedCases.length]!;
   const set = boundedDenominators(c.numerator, c.maxD);
   const correct = setLatex(set);
   const dropLast = setLatex(set.slice(0, -1));
@@ -257,9 +259,11 @@ function p019(seed: number): Draft {
   };
 }
 
-const cycleFractions = [rational(1, 7), rational(2, 7), rational(1, 13), rational(5, 27), rational(7, 33), rational(4, 37)] as const;
+const cycleFractions = [
+  rational(3, 7), rational(4, 7), rational(5, 7), rational(6, 7), rational(2, 11), rational(3, 11), rational(7, 11), rational(4, 13), rational(5, 13), rational(7, 13), rational(2, 27), rational(7, 27), rational(8, 27), rational(10, 33), rational(8, 37), rational(5, 37), rational(2, 21), rational(11, 21),
+rational(1, 7), rational(2, 7), rational(1, 13), rational(5, 27), rational(7, 33), rational(4, 37)] as const;
 function p020(seed: number): Draft {
-  const f = choose(seed, cycleFractions, 20);
+  const f = cycleFractions[(seed + 20) % cycleFractions.length]!;
   const cycle = decimalCycle(f, 50);
   if (!cycle.repeating || cycle.repeating.length < 2) throw new Error("missing-digit family needs nontrivial repeat");
   const position = idx(seed, cycle.repeating.length, 21);
@@ -277,9 +281,11 @@ function p020(seed: number): Draft {
   };
 }
 
-const periodFractions = [rational(1, 6), rational(1, 7), rational(2, 11), rational(1, 12), rational(1, 13), rational(5, 21), rational(1, 27), rational(3, 28), rational(7, 33)] as const;
+const periodFractions = [
+  rational(1, 9), rational(7, 12), rational(3, 11), rational(5, 22), rational(2, 27), rational(5, 37), rational(7, 41), rational(1, 41), rational(2, 13), rational(5, 14), rational(1, 17), rational(1, 19), rational(1, 33), rational(7, 15), rational(8, 21),
+rational(1, 6), rational(1, 7), rational(2, 11), rational(1, 12), rational(1, 13), rational(5, 21), rational(1, 27), rational(3, 28), rational(7, 33)] as const;
 function p021(seed: number): Draft {
-  const f = choose(seed, periodFractions, 21);
+  const f = periodFractions[(seed + 21) % periodFractions.length]!;
   const cycle = decimalCycle(f, 60);
   const length = cycle.repeating.length;
   if (length < 1) throw new Error("period family must recur");

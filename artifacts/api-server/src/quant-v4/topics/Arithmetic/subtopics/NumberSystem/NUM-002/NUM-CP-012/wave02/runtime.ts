@@ -506,8 +506,9 @@ function classifySolutionCount(count: number) {
 
 function p014(seed: number): NumCp012Wave02Package {
   const rng = new Rng(seed * 157 + 14);
-  const k = rng.pick([2, 3, 4] as const);
   const desiredClass = seed % 3;
+  // Two consecutive exponents always include an even number.
+  const k = desiredClass === 0 ? rng.pick([3, 4] as const) : rng.pick([2, 3, 4] as const);
   const block = rng.int(2, 5);
   const target = block * k;
   let low: number;

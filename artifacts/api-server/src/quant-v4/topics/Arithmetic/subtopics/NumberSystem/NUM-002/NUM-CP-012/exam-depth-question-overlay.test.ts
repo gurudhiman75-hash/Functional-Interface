@@ -3,11 +3,11 @@ import assert from "node:assert/strict";
 import {
   applyNumCp012ExamDepthOverlayV2,
   NUM_CP012_EXAM_DEPTH_PROFILE,
-} from "./exam-depth-question-overlay-v2.ts";
-import { generateNumCp012Wave01 } from "./wave01/runtime.ts";
-import type { NumCp012Wave01PrototypeId } from "./wave01/types.ts";
-import { generateNumCp012Wave02 } from "./wave02/runtime.ts";
-import type { NumCp012Wave02PrototypeId } from "./wave02/types.ts";
+} from "./exam-depth-question-overlay-v2";
+import { generateNumCp012Wave01 } from "./wave01/runtime";
+import type { NumCp012Wave01PrototypeId } from "./wave01/types";
+import { generateNumCp012Wave02 } from "./wave02/runtime";
+import type { NumCp012Wave02PrototypeId } from "./wave02/types";
 
 const wave01: readonly NumCp012Wave01PrototypeId[] = [
   "NUM-CP012-PROT-001",
@@ -83,13 +83,16 @@ for (const seed of [1, 2, 11]) {
   assert.ok(BigInt(String(q.hiddenState.value)) > BigInt(String(source.hiddenState.value)), `P002/${seed}: target was not deepened`);
 }
 
-// Adding whole multiples of k must preserve multiplier/divisor residue semantics while enlarging N.
+// Keep the same residue problem with numbers suitable for hand calculation.
 for (const prototypeId of ["NUM-CP012-PROT-003", "NUM-CP012-PROT-004"] as const) {
   for (const seed of [1, 2, 11]) {
     const source = generateNumCp012Wave01(prototypeId, seed);
     const q = applyNumCp012ExamDepthOverlayV2(source, "en");
     assert.equal(q.canonicalAnswer, source.canonicalAnswer, `${prototypeId}/${seed}: residue-semantic answer changed`);
-    assert.ok(BigInt(String(q.hiddenState.value)) > BigInt(String(source.hiddenState.value)), `${prototypeId}/${seed}: N was not enlarged`);
+    const value = BigInt(String(q.hiddenState.value));
+    const factors = q.hiddenState.factors as readonly (readonly [unknown, unknown])[];
+    assert.equal(product(factors), value);
+    assert.ok(value >= 30n && value <= 810000n, "Expected a hand-calculable value with three prime factors.");
   }
 }
 

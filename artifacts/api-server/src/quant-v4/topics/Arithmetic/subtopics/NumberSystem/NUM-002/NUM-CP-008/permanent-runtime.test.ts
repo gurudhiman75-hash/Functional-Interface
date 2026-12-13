@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
-import { NUM_CP008_PERMANENT_ALLOCATION } from "./permanent-allocation.ts";
-import { generateNumCp008Permanent, type NumCp008PermanentQlId } from "./permanent-runtime.ts";
+import { NUM_CP008_PERMANENT_ALLOCATION } from "./permanent-allocation";
+import { generateNumCp008Permanent, type NumCp008PermanentQlId } from "./permanent-runtime";
 
 let packages = 0;
 let replayChecks = 0;
@@ -13,6 +13,7 @@ const fingerprintReach = new Map<string, Set<string>>();
 
 for (const allocation of NUM_CP008_PERMANENT_ALLOCATION) {
   const qlId = allocation.qlId as NumCp008PermanentQlId;
+  const forms = new Set<string>();
   const prototypes = new Set<string>();
   const difficulties = new Set<string>();
   const fingerprints = new Set<string>();
@@ -40,6 +41,8 @@ for (const allocation of NUM_CP008_PERMANENT_ALLOCATION) {
     assert.ok(first.explanation.coreConcept.trim().length > 0, `${label}: empty concept`);
     assert.ok(first.explanation.strategy.trim().length > 0, `${label}: empty strategy`);
     assert.ok(first.explanation.steps.length >= 2, `${label}: explanation too thin`);
+    assert.doesNotMatch(first.stem, /undefined|NaN|\[object Object\]/, label);
+    forms.add(first.stem.replace(/\d+/g, "#"));
     const learnerText = [first.stem, first.explanation.coreConcept, first.explanation.strategy, ...first.explanation.steps].join(" ");
     assert.doesNotMatch(learnerText, /prototype|generator|fingerprint|hidden state|authority package/i, `${label}: implementation vocabulary leak`);
     explanationChecks += 1;
@@ -61,6 +64,7 @@ for (const allocation of NUM_CP008_PERMANENT_ALLOCATION) {
     packages += 1;
   }
 
+  assert.ok(forms.size >= 3, qlId + ": fewer than three stem structures");
   assert.deepEqual([...prototypes].sort(), [...allocation.prototypes].sort(), `${qlId}: approved source-prototype coverage drift`);
   assert.ok(difficulties.size >= 2, `${qlId}: expected at least two difficulty bands`);
   assert.ok(fingerprints.size >= 60, `${qlId}: insufficient mathematical diversity (${fingerprints.size})`);

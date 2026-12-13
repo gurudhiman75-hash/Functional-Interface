@@ -1,3 +1,4 @@
+import { examStem } from "../../../exam-stems";
 import { runNumCp002PermanentPipeline } from "../permanent/runtime";
 import type { NumCp002PermanentQlId } from "../permanent/allocation";
 import type { NumCp002PermanentQuestion } from "../permanent/runtime";
@@ -219,7 +220,7 @@ export function runNumCp002LocalizedPipeline(input: NumCp002LocalizedRuntimeInpu
     ...canonical,
     locale: input.locale,
     language,
-    stem: applyStemRules(canonical.stem, input.locale),
+    stem: examStem(canonical.permanentQlId, canonical.seed, canonical.hiddenState, input.locale) ?? applyStemRules(canonical.stem, input.locale),
     options: Object.freeze(options),
     canonicalAnswer,
     verifierAnswer: canonicalAnswer,

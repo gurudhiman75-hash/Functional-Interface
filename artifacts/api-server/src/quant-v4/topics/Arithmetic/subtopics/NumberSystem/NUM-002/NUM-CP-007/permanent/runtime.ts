@@ -1,14 +1,15 @@
-import { generateNumCp007Wave01Package } from "../wave01/runtime.ts";
-import { generateNumCp007Wave02Package } from "../wave02/runtime.ts";
-import { generateNumCp007Wave03Package } from "../wave03/runtime.ts";
-import { generateNumCp007Wave04Package } from "../wave04/runtime.ts";
-import type { NumCp007Difficulty, NumCp007Explanation, NumCp007Option } from "../wave01/types.ts";
+import { examStem } from "../../../exam-stems";
+import { generateNumCp007Wave01Package } from "../wave01/runtime";
+import { generateNumCp007Wave02Package } from "../wave02/runtime";
+import { generateNumCp007Wave03Package } from "../wave03/runtime";
+import { generateNumCp007Wave04Package } from "../wave04/runtime";
+import type { NumCp007Difficulty, NumCp007Explanation, NumCp007Option } from "../wave01/types";
 import {
   NUM_CP007_PERMANENT_QL_IDS,
   getNumCp007PermanentAllocation,
   type NumCp007PermanentAllocationEntry,
   type NumCp007PermanentQlId,
-} from "./allocation.ts";
+} from "./allocation";
 
 export interface NumCp007PermanentRuntimeInput {
   readonly questionLanguageId?: NumCp007PermanentQlId;
@@ -181,6 +182,7 @@ export function runNumCp007PermanentPipeline(
 
   return {
     ...temporary,
+    stem: examStem(allocation.qlId, seed, temporary.hiddenState) ?? temporary.stem,
     permanentQlId: allocation.qlId,
     questionLanguageId: allocation.qlId,
     questionId: `NUM-002:${allocation.qlId}:${seed}`,
