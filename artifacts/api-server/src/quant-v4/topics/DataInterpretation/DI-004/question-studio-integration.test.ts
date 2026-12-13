@@ -140,7 +140,8 @@ for (const cp of ["DI-CP-004-SINGLE","DI-CP-004-MULTI"] as const) {
     assert(localized.generationContext.language===language,`${cp} lost the selected locale.`);
     assert((localized.generationContext as any).localizationStatus==="HI_PA_REVIEW_CANDIDATE",`${cp} must remain a controlled-review candidate.`);
     assert(localized.questions.length===50&&localized.questionPackages.length===50,`${cp} did not return complete localized batches.`);
-    assert(JSON.stringify(localized.questions.map((q:any)=>q.answer))===JSON.stringify(en.questions.map((q:any)=>q.answer)),`${cp} localized values or ratios drifted.`);
+    assert(JSON.stringify(localized.questions.map((q:any)=>q.correctIndex))===JSON.stringify(en.questions.map((q:any)=>q.correctIndex)),`${cp} localized answer positions drifted.`);
+    assert(localized.questions.every((q:any,index:number)=>!/^[\d:%]+$/u.test(en.questions[index].answer)||q.answer===en.questions[index].answer),`${cp} localized values or ratios drifted.`);
     for(const question of localized.questions as Record<string,any>[]){
       seenLocalizedTasks.add(question.taskKind);
       assert(question.language===language&&question.reviewStatus==="HI_PA_REVIEW_CANDIDATE",`${cp} question lost candidate language status.`);

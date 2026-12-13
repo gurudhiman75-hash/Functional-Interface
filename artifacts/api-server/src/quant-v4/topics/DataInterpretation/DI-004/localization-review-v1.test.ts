@@ -84,15 +84,26 @@ const surfaces = new Map<string, Set<string>>();
 
 for (const locale of locales) {
   for (let sample = 0; sample < 80; sample += 1) {
-    const single=localizeDi004SingleSet(generateDi004SingleLineSet({seed:`DI004-GROUP-RATIO-SINGLE-${sample}`}),locale);
-    const multi=localizeDi004MultiSet(generateDi004MultiLineSet({seed:`DI004-GROUP-RATIO-MULTI-${sample}`}),locale);
-    for(const q of single.questions) if(q.kind==="TWO_PAIR_RATIO"){
-      const stemPattern=locale==="hi-IN"?/\(.*\) में .* के कुल और \(.*\) में .* के कुल का अनुपात क्या है\?$/u:/\(.*\) ਵਿੱਚ .* ਦੇ ਕੁੱਲ ਅਤੇ \(.*\) ਵਿੱਚ .* ਦੇ ਕੁੱਲ ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ\?$/u;
-      assert(stemPattern.test(q.stem), `Unexpected DI-004 single-series group ratio: ${q.stem}`);
-    }
-    for(const q of multi.questions) if(q.kind==="TWO_SERIES_GROUP_RATIO"){
-      const stemPattern=locale==="hi-IN"?/\(.*\) में .* की कुल .* और \(.*\) में .* की कुल .* का अनुपात क्या है\?$/u:/\(.*\) ਵਿੱਚ .* ਦੀਆਂ ਕੁੱਲ .* ਅਤੇ \(.*\) ਵਿੱਚ .* ਦੀਆਂ ਕੁੱਲ .* ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ\?$/u;
-      assert(stemPattern.test(q.stem), `Unexpected DI-004 three-series group ratio: ${q.stem}`);
+    const singleSource=generateDi004SingleLineSet({seed:`DI004-GROUP-RATIO-SINGLE-${sample}`});
+    const multiSource=generateDi004MultiLineSet({seed:`DI004-GROUP-RATIO-MULTI-${sample}`});
+    const single=localizeDi004SingleSet(singleSource,locale);
+    const multi=localizeDi004MultiSet(multiSource,locale);
+    const ratioWord=locale==="hi-IN"?/अनुपात/u:/ਅਨੁਪਾਤ/u;
+    for(const [native,english] of [[single,singleSource],[multi,multiSource]] as const){
+      const values=(set:typeof native)=>JSON.stringify(set.stimulus.points.map(p=>Object.entries(p).filter(([k])=>k!=="period")));
+      assert(values(native)===values(english),"line values drifted between languages");
+      assert(!/[A-Za-z]/u.test(`${native.stimulus.title} ${native.stimulus.instruction} ${native.stimulus.unit}`),`English leaked into native stimulus: ${native.stimulus.title}`);
+      native.questions.forEach((q,index)=>{
+        const source=english.questions[index]!;
+        const numeric=/^[\d:%]+$/u.test(source.answer);
+        assert(q.kind===source.kind&&q.correctIndex===source.correctIndex,`line question order drifted: ${q.kind}`);
+        if(numeric)assert(q.answer===source.answer&&JSON.stringify(q.options)===JSON.stringify(source.options),`line numbers drifted: ${q.kind}`);
+        assert(!/[A-Za-z]/u.test(q.stem),`English leaked into native line stem: ${q.stem}`);
+        assert(!/[A-Za-z]/u.test(`${q.explanation.keyIdea} ${q.explanation.steps.join(" ")}`),`English leaked into native line explanation: ${q.explanation.keyIdea}`);
+        assert(q.stem.endsWith("?"),`Native line stem is not a question: ${q.stem}`);
+        assert(q.explanation.steps.at(-1)!.includes(q.answer),`Last step does not reach the answer: ${q.explanation.steps.at(-1)}`);
+        if(q.kind==="TWO_PAIR_RATIO"||q.kind==="TWO_SERIES_GROUP_RATIO"||q.kind==="TWO_PERIOD_RATIO"||q.kind==="WITHIN_SERIES_RATIO")assert(ratioWord.test(q.stem),`Ratio stem without the ratio word: ${q.stem}`);
+      });
     }
   }
   for (const descriptor of DI004_PERMANENT_QLS) {
