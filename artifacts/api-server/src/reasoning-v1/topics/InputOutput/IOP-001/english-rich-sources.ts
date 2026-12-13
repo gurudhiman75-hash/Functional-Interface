@@ -29,19 +29,19 @@ export interface IopRichEnglishSourceRequest {
 }
 
 const LENGTH_WORD_BUCKETS = Object.freeze({
-  3: ["ant", "axe", "bee", "box", "cat", "cup", "dog", "fan", "gem", "hut", "ink", "jar", "key", "log", "map", "net", "owl", "pen", "rug", "sun", "van", "web", "yak", "zip"],
-  4: ["arch", "bark", "beam", "bird", "blue", "book", "cave", "clay", "coin", "dawn", "drum", "farm", "fish", "gate", "gold", "hill", "lamp", "leaf", "moon", "nest", "pine", "road", "star", "wave"],
-  5: ["apple", "brick", "cloud", "dream", "eagle", "flame", "grape", "horse", "ivory", "lemon", "mango", "night", "ocean", "pearl", "queen", "river", "stone", "tiger", "urban", "wheat", "youth", "zebra", "plant", "chair"],
-  6: ["anchor", "basket", "candle", "desert", "forest", "garden", "harbor", "island", "jacket", "kernel", "magnet", "nectar", "orange", "planet", "silver", "temple", "valley", "winter", "yellow", "bridge", "castle", "dragon", "fabric", "hunter"],
-  7: ["airport", "blanket", "crystal", "dolphin", "emerald", "freedom", "gallery", "highway", "journey", "kingdom", "lantern", "machine", "orchard", "picture", "rainbow", "station", "thunder", "village", "weather", "bicycle", "captain", "diamond", "evening", "harvest"],
-  8: ["elephant", "mountain", "notebook", "building", "hospital", "sunshine", "computer", "football", "daughter", "festival", "language", "medicine", "painting", "sandwich", "shoulder", "umbrella", "vacation", "wildlife", "airplane", "calendar", "dinosaur", "envelope", "fountain", "headache"],
-  9: ["adventure", "chocolate", "education", "fireplace", "happiness", "newspaper", "orchestra", "telephone", "vegetable", "waterfall", "apartment", "breakfast", "chemistry", "direction", "evergreen", "furniture", "geography", "household", "important", "jellyfish", "knowledge", "landscape", "moonlight", "passenger"],
-  10: ["strawberry", "basketball", "blackboard", "friendship", "playground", "restaurant", "toothbrush", "understand", "volleyball", "watermelon", "earthquake", "everywhere", "flashlight", "helicopter", "lighthouse", "motorcycle", "population", "spacecraft", "television", "university"],
+  3: ["ant", "axe", "bee", "box", "cat", "cup", "dog", "fan", "gem", "hut", "ink", "jar", "key", "log", "map", "net", "owl", "pen", "rug", "sun", "van", "web", "toy", "bus"],
+  4: ["boat", "rose", "milk", "bird", "blue", "book", "cave", "clay", "coin", "dawn", "drum", "farm", "fish", "gate", "gold", "hill", "lamp", "leaf", "moon", "nest", "pine", "road", "star", "wave"],
+  5: ["apple", "brick", "cloud", "dream", "eagle", "flame", "grape", "horse", "paper", "lemon", "mango", "night", "ocean", "pearl", "queen", "river", "stone", "tiger", "tower", "wheat", "bread", "zebra", "plant", "chair"],
+  6: ["anchor", "basket", "candle", "desert", "forest", "garden", "butter", "island", "jacket", "pencil", "magnet", "rocket", "orange", "planet", "silver", "temple", "valley", "winter", "yellow", "bridge", "castle", "dragon", "carpet", "mirror"],
+  7: ["airport", "blanket", "crystal", "dolphin", "teacher", "freedom", "gallery", "highway", "journey", "kingdom", "lantern", "machine", "orchard", "picture", "rainbow", "station", "thunder", "village", "weather", "bicycle", "captain", "diamond", "evening", "harvest"],
+  8: ["elephant", "mountain", "notebook", "building", "hospital", "sunshine", "computer", "football", "daughter", "festival", "language", "medicine", "painting", "sandwich", "magazine", "umbrella", "vacation", "wildlife", "airplane", "calendar", "dinosaur", "envelope", "fountain", "sunlight"],
+  9: ["adventure", "chocolate", "education", "fireplace", "happiness", "newspaper", "orchestra", "telephone", "vegetable", "waterfall", "apartment", "breakfast", "chemistry", "direction", "cardboard", "furniture", "geography", "carpenter", "pineapple", "sunflower", "knowledge", "landscape", "moonlight", "passenger"],
+  10: ["strawberry", "basketball", "blackboard", "friendship", "playground", "restaurant", "toothbrush", "sunglasses", "volleyball", "watermelon", "earthquake", "skyscraper", "flashlight", "helicopter", "lighthouse", "motorcycle", "population", "spacecraft", "television", "university"],
 } satisfies Readonly<Record<number, readonly string[]>>);
 
 const ZERO_VOWEL_WORDS = Object.freeze([
-  "rhythm", "crypt", "crypts", "myths", "myth", "glyph", "glyphs", "lynx", "sync", "cyst", "nymph", "nymphs",
-  "tryst", "trysts", "gypsy", "flyby", "myrrh", "psych", "sphynx", "syzygy", "dryly", "slyly", "shyly", "spryly",
+  "rhythm", "rhythms", "myth", "myths", "lynx", "sync", "gym", "gyms", "hymn", "hymns", "fly", "fry",
+  "sky", "dry", "shy", "cry", "try", "spy", "pry", "lymph", "crypt", "glyph", "flyby", "shyly",
 ]);
 
 export const IOP_RICH_GENERAL_WORD_POOL = Object.freeze([...new Set(Object.values(LENGTH_WORD_BUCKETS).flat())]);

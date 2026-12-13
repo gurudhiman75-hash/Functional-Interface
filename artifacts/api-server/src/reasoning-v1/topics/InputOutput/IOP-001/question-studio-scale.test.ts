@@ -4,11 +4,11 @@ import {
   generateIop001StandardQuestionStudioBatch,
   type Iop001QuestionStudioLanguage,
 } from "./question-studio-standard-integration.ts";
-import type { IopPermanentSolveMode } from "./permanent-authorities.ts";
+import { IOP_LEARNER_KINDS, type IopLearnerKind } from "./learner-v2/build.ts";
 
 const languages: readonly Iop001QuestionStudioLanguage[] = ["en", "hi", "pa"] as const;
 const questionIds = new Set<string>();
-const solveModes = new Set<IopPermanentSolveMode>();
+const solveModes = new Set<IopLearnerKind>();
 const sourceModes = new Set<string>();
 let questionCount = 0;
 let minimumExplanationLength = Number.POSITIVE_INFINITY;
@@ -57,13 +57,13 @@ for (const language of languages) {
         if (language === "hi") {
           assert.match(question.stem, /[\u0900-\u097F]/);
           assert.match(question.explanation, /[\u0900-\u097F]/);
-          assert.match(question.sharedPrompt, /नया इनपुट:/);
+          if (question.questionFormat === "NEW_INPUT") assert.match(question.sharedPrompt, /नया इनपुट:/);
         } else if (language === "pa") {
           assert.match(question.stem, /[\u0A00-\u0A7F]/);
           assert.match(question.explanation, /[\u0A00-\u0A7F]/);
-          assert.match(question.sharedPrompt, /ਨਵਾਂ ਇਨਪੁੱਟ:/);
+          if (question.questionFormat === "NEW_INPUT") assert.match(question.sharedPrompt, /ਨਵਾਂ ਇਨਪੁੱਟ:/);
         } else {
-          assert.match(question.sharedPrompt, /New Input:/);
+          assert.match(question.sharedPrompt, question.questionFormat === "NEW_INPUT" ? /New input:/ : /following is an input/);
         }
       }
     }
@@ -71,7 +71,7 @@ for (const language of languages) {
 }
 
 assert.equal(sourceModes.size, 19, "Question Studio scale proof did not cover all source modes");
-assert.equal(solveModes.size, 8, "Question Studio scale proof did not cover all solve modes");
+assert.equal(solveModes.size, IOP_LEARNER_KINDS.length, "Question Studio scale proof did not cover all solve modes");
 assert.equal(questionCount, 19 * 3 * 2 * 4);
 assert.equal(questionIds.size, questionCount);
 

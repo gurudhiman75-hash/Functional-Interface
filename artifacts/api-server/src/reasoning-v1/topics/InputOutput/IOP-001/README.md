@@ -1,6 +1,6 @@
 # IOP-001 — Machine Input–Output & Sequential Rearrangement
 
-Status: **MULTILINGUAL_FROZEN — 8 permanent QLs, 19 source-whitelisted modes, EN/HI/PA frozen, standard Question Studio review-only integration active**.
+Status: **MULTILINGUAL_FROZEN — 8 permanent QLs, 19 source-whitelisted modes, 14 exam question forms, EN/HI/PA exam learner layer, standard Question Studio review-only integration active**.
 
 `IOP-001` is the Reasoning V1 implementation package for student-facing **Input–Output** (`REAS-INP`). It uses explicit sequence-of-states engines, independent oracles and rule-identifiability gates rather than static rearrangement templates.
 
@@ -112,6 +112,32 @@ MISSING_STEP             19
 REMAINING_STEP_COUNT     19
 ```
 
+## Exam learner layer (learner-v2, Dec 2026)
+
+Question Studio no longer prints the frozen review children directly. Each request
+generates the English machine trace and then writes a five-question exam set through
+`learner-v2/build.ts`, in English, Hindi or Punjabi:
+
+- Exam directions ("Directions: Study the following information carefully…") and two
+  formats: an illustration plus a new input (all machine families), or a given input
+  with its first steps shown (select-and-place families, only when those steps fix the rule).
+- 14 question forms: STEP_OUTPUT, FINAL_OUTPUT, STEPS_TO_COMPLETE, ELEMENT_AT_POSITION,
+  RELATIVE_ELEMENT, POSITION_OF_ELEMENT, ELEMENTS_BETWEEN, NUMBER_SUM, STEP_NUMBER,
+  PREVIOUS_STEP (second last step), MISSING_STEP, REMAINING_STEP_COUNT,
+  PARTIAL_STEP_FORWARD (Step II of another input, find its last step) and STEP_VALUE_SUM
+  (box machine). Positions are counted from either end.
+- Explanations state the rule in plain words, work the new input step by step and end on
+  the answer. Box values print as (8,1) rather than engine labels.
+- Hindi and Punjabi are written on their own; only the machine's tokens stay as printed,
+  as in bilingual bank papers.
+- `learner-v2/student-solver.ts` is an independent solver. A set is rejected when two fair
+  readings of the rule (for example, alternating rules where one pick is already in place)
+  give different steps.
+
+`learner-v2.test.ts` reads only the printed directions and stem, re-solves every question
+with the student solver, checks the marked option is the only correct one, checks HI/PA
+parity and the absence of stray English, and pins the learner text hash.
+
 ## Human approval and content-addressed freeze
 
 Human/product-owner approval was granted on **2026-08-18** after review of the revised rich-pool/full-explanation learner artifact.
@@ -121,7 +147,7 @@ The approved artifact and its inner HTML/JSON hashes are pinned in `ENGLISH-FREE
 `english-freeze-authority.test.ts` regenerates the exact 38 approved caselets and checks the canonical learner-content SHA-256:
 
 ```text
-58a91a0dd0b5faeb0e601e8d5b587a0f7768a65c246530f5bb316b73b9232413
+fc916374276a2d843dd7c026cc40bce417557d3cb24559ab47b56fb6a2dc4c6a
 ```
 
 If learner content changes, this proof fails and a new review/approval is required.

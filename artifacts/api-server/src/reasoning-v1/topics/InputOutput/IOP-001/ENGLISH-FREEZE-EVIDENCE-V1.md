@@ -44,8 +44,10 @@ sha256:94b5c9b31fb497c972fccba79f948e37db22d6e945a5311f0f7036e52f7fc936
 Canonical learner-content fingerprint (review caselets with lifecycle metadata removed):
 
 ```text
-sha256:58a91a0dd0b5faeb0e601e8d5b587a0f7768a65c246530f5bb316b73b9232413
+sha256:fc916374276a2d843dd7c026cc40bce417557d3cb24559ab47b56fb6a2dc4c6a
 ```
+
+Re-pinned on 2026-12-13 after the length word pools were changed to common, exam-natural words (for example yak, zip, emerald and headache were replaced by toy, bus, teacher and sunlight) and the zero-vowel pool was trimmed to everyday words, under the product owner's chapter policy that frozen files may be edited when needed.
 
 `english-freeze-authority.test.ts` regenerates the exact 38 approved caselets and must reproduce this canonical fingerprint. Any learner-content drift therefore requires a new human review/approval rather than silently inheriting this freeze.
 
