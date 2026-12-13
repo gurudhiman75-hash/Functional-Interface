@@ -277,9 +277,10 @@ function generateCommonTangentSimilarity(seed: string): GapWave2Question {
     stem: variant.stem,
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      `The radius to C is perpendicular to the tangent, so the larger tangent triangle gives PM = ${formatRational(q(Math.round(PM)))} cm.`,
+      `The radius to C is perpendicular to the tangent, so in the right triangle PCM, PM² = ${R}² + ${t}², which gives PM = ${formatRational(q(Math.round(PM)))} cm.`,
       "The small and large tangent triangles are similar because each has a right angle and they share the angle at P.",
-      `Using that similarity together with the fact that the circles touch externally gives the smaller radius as ${formatRational(variant.answer)} cm.`,
+      `Let the smaller radius be r. The centres are ${R} + r apart, so PN = ${Math.round(PM)} − (${R} + r) = ${Math.round(PM) - R} − r.`,
+      `Similar triangles give r/${R} = PN/${Math.round(PM)}, so ${Math.round(PM)}r = ${R}(${Math.round(PM) - R} − r). Then ${Math.round(PM) + R}r = ${R * (Math.round(PM) - R)}, so r = ${formatRational(variant.answer)} cm.`,
     ]),
     theoremTrace,
     proofEvents: [],

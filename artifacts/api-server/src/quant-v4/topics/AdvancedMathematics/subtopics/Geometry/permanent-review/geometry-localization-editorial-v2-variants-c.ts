@@ -121,9 +121,9 @@ export const GEO_LOCALIZATION_EDITORIAL_VARIANTS_V2_C = Object.freeze({
   "GEO-TMP-GAP-W7-CP010-CENTRE-BISECTOR-PERPENDICULAR-V1": {
     questions: [
       {
-        sourceMasked: "In a circle centred at O, PR = RQ on chord PQ. If OR is drawn, determine ∠ORP.",
-        hi: "केंद्र O वाले वृत्त में जीवा PQ पर PR = RQ है। यदि OR खींचा जाए, तो ∠ORP ज्ञात कीजिए।",
-        pa: "ਕੇਂਦਰ O ਵਾਲੇ ਵਰਤੁਲ ਵਿੱਚ ਜੀਵਾ PQ ਉੱਤੇ PR = RQ ਹੈ। ਜੇ OR ਖਿੱਚਿਆ ਜਾਵੇ, ਤਾਂ ∠ORP ਪਤਾ ਕਰੋ।",
+        sourceMasked: "In a circle centred at O, R is a point on chord PQ with PR = RQ. If OR is drawn, determine ∠ORP.",
+        hi: "केंद्र O वाले वृत्त में जीवा PQ पर एक बिंदु R इस प्रकार है कि PR = RQ। यदि OR खींचा जाए, तो ∠ORP ज्ञात कीजिए।",
+        pa: "ਕੇਂਦਰ O ਵਾਲੇ ਵਰਤੁਲ ਵਿੱਚ ਜੀਵਾ PQ ਉੱਤੇ ਇੱਕ ਬਿੰਦੂ R ਇਸ ਤਰ੍ਹਾਂ ਹੈ ਕਿ PR = RQ। ਜੇ OR ਖਿੱਚਿਆ ਜਾਵੇ, ਤਾਂ ∠ORP ਪਤਾ ਕਰੋ।",
       },
       {
         sourceMasked: "PQ is a chord of a circle with centre O. R is the midpoint of PQ and OR is joined. Find ∠ORP.",
@@ -149,14 +149,14 @@ export const GEO_LOCALIZATION_EDITORIAL_VARIANTS_V2_C = Object.freeze({
   "GEO-TMP-GAP-W7-CP011-CYCLIC-EXTERIOR-CENTRAL-V1": {
     questions: [
       {
-        sourceMasked: "AB is extended through B to an exterior point P. For concyclic A, B, C with centre O, ∠AOC = {{0}}°. What is ∠CBP?",
-        hi: "AB को B से आगे बाह्य बिंदु P तक बढ़ाया गया है। केंद्र O वाले वृत्त पर A, B और C स्थित हैं तथा ∠AOC = {{0}}° है। ∠CBP कितना है?",
-        pa: "AB ਨੂੰ B ਤੋਂ ਅੱਗੇ ਬਾਹਰੀ ਬਿੰਦੂ P ਤੱਕ ਵਧਾਇਆ ਗਿਆ ਹੈ। ਕੇਂਦਰ O ਵਾਲੇ ਵਰਤੁਲ ਉੱਤੇ A, B ਅਤੇ C ਸਥਿਤ ਹਨ ਅਤੇ ∠AOC = {{0}}° ਹੈ। ∠CBP ਕਿੰਨਾ ਹੈ?",
+        sourceMasked: "AB is extended through B to an exterior point P. A, B and C lie on a circle with centre O, B is on the minor arc AC, and ∠AOC = {{0}}°. What is ∠CBP?",
+        hi: "AB को B से आगे बाह्य बिंदु P तक बढ़ाया गया है। केंद्र O वाले वृत्त पर A, B और C स्थित हैं, B लघु चाप AC पर है और ∠AOC = {{0}}° है। ∠CBP कितना है?",
+        pa: "AB ਨੂੰ B ਤੋਂ ਅੱਗੇ ਬਾਹਰੀ ਬਿੰਦੂ P ਤੱਕ ਵਧਾਇਆ ਗਿਆ ਹੈ। ਕੇਂਦਰ O ਵਾਲੇ ਵਰਤੁਲ ਉੱਤੇ A, B ਅਤੇ C ਸਥਿਤ ਹਨ, B ਛੋਟੇ ਚਾਪ AC ਉੱਤੇ ਹੈ ਅਤੇ ∠AOC = {{0}}° ਹੈ। ∠CBP ਕਿੰਨਾ ਹੈ?",
       },
       {
-        sourceMasked: "A, B and C lie on a circle with centre O. AB is produced beyond B to P. If ∠AOC = {{0}}°, find exterior angle ∠CBP.",
-        hi: "A, B और C, केंद्र O वाले वृत्त पर स्थित हैं। AB को B से आगे P तक बढ़ाया गया है। यदि ∠AOC = {{0}}° है, तो बाह्य कोण ∠CBP ज्ञात कीजिए।",
-        pa: "A, B ਅਤੇ C, ਕੇਂਦਰ O ਵਾਲੇ ਵਰਤੁਲ ਉੱਤੇ ਸਥਿਤ ਹਨ। AB ਨੂੰ B ਤੋਂ ਅੱਗੇ P ਤੱਕ ਵਧਾਇਆ ਗਿਆ ਹੈ। ਜੇ ∠AOC = {{0}}° ਹੈ, ਤਾਂ ਬਾਹਰੀ ਕੋਣ ∠CBP ਪਤਾ ਕਰੋ।",
+        sourceMasked: "A, B and C lie on a circle with centre O, and B lies on the minor arc AC. AB is produced beyond B to P. If ∠AOC = {{0}}°, find exterior angle ∠CBP.",
+        hi: "A, B और C, केंद्र O वाले वृत्त पर स्थित हैं और B लघु चाप AC पर है। AB को B से आगे P तक बढ़ाया गया है। यदि ∠AOC = {{0}}° है, तो बाह्य कोण ∠CBP ज्ञात कीजिए।",
+        pa: "A, B ਅਤੇ C, ਕੇਂਦਰ O ਵਾਲੇ ਵਰਤੁਲ ਉੱਤੇ ਸਥਿਤ ਹਨ ਅਤੇ B ਛੋਟੇ ਚਾਪ AC ਉੱਤੇ ਹੈ। AB ਨੂੰ B ਤੋਂ ਅੱਗੇ P ਤੱਕ ਵਧਾਇਆ ਗਿਆ ਹੈ। ਜੇ ∠AOC = {{0}}° ਹੈ, ਤਾਂ ਬਾਹਰੀ ਕੋਣ ∠CBP ਪਤਾ ਕਰੋ।",
       },
     ],
   },

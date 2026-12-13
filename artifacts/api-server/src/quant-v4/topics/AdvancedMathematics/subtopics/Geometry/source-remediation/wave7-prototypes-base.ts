@@ -183,7 +183,7 @@ function generateChordMidpointPerpendicular(seed: string): GapWave7Question {
   const stems = [
     "PQ is a chord of a circle with centre O. R is the midpoint of PQ and OR is joined. Find ∠ORP.",
     "A chord PQ is bisected at R. The centre O is joined to R. What angle does OR make with RP?",
-    "In a circle centred at O, PR = RQ on chord PQ. If OR is drawn, determine ∠ORP.",
+    "In a circle centred at O, R is a point on chord PQ with PR = RQ. If OR is drawn, determine ∠ORP.",
   ];
   return finalizeGapWave7Question({
     cpId: "GEO-CP-010", temporaryPrototypeId: "GEO-TMP-GAP-W7-CP010-CENTRE-BISECTOR-PERPENDICULAR-V1",
@@ -281,17 +281,17 @@ function generateCyclicExterior(seed: string): GapWave7Question {
     { text: angleText(90 - target), misconceptionId: "USED_COMPLEMENT_OF_TARGET", rationale: "Uses an unrelated complement." },
   ], seed);
   const stems = [
-    `A, B and C lie on a circle with centre O. AB is produced beyond B to P. If ∠AOC = ${central}°, find exterior angle ∠CBP.`,
-    `In a circle centred at O, A, B and C are concyclic and side AB is extended to P. Given ∠AOC = ${central}°, determine ∠CBP.`,
-    `AB is extended through B to an exterior point P. For concyclic A, B, C with centre O, ∠AOC = ${central}°. What is ∠CBP?`,
+    `A, B and C lie on a circle with centre O, and B lies on the minor arc AC. AB is produced beyond B to P. If ∠AOC = ${central}°, find exterior angle ∠CBP.`,
+    `In a circle centred at O, A, B and C are concyclic with B on the minor arc AC, and side AB is extended to P. Given ∠AOC = ${central}°, determine ∠CBP.`,
+    `AB is extended through B to an exterior point P. A, B and C lie on a circle with centre O, B is on the minor arc AC, and ∠AOC = ${central}°. What is ∠CBP?`,
   ];
   return finalizeGapWave7Question({
     cpId: "GEO-CP-011", temporaryPrototypeId: "GEO-TMP-GAP-W7-CP011-CYCLIC-EXTERIOR-CENTRAL-V1",
     sourceGapId: "GEO-CP-011/CYCLIC_EXTERIOR_ANGLE", sourceEvidenceIds: ["SRC-TESTBOOK-CGL-CYCLIC-EXTERIOR-FROM-CENTRAL-2025"],
     solveMode: "recoverCyclicExteriorFromCentralAngle", seed, stem: stems[variantIndex(seed, stems.length)], ...options,
     explanation: buildExplanation(theoremTrace, [
-      `The central angle standing on arc AC is ${central}°, so an inscribed angle standing on the same arc is half of it: ${target}°.` ,
-      `The exterior angle formed by extending AB equals the opposite cyclic interior angle, so ∠CBP = ${target}°.`
+      `The central angle standing on arc AC is ${central}°, so an angle at the circumference on the major arc AC is half of it: ${target}°. B lies on the minor arc, so ∠ABC = 180° − ${target}° = ${180 - target}°.`,
+      `AP is a straight line through B, so ∠CBP = 180° − ∠ABC = 180° − ${180 - target}° = ${target}°.`
     ]), theoremTrace, displayedClueIds: clues, minimalityProof: minimality(clues, expected),
     independentVerifierResult: wave7Verifier("INDEPENDENT_ANGLE_CHAIN", target * 2 === central, ["independent half-central-angle calculation matches the target exterior angle", "B lies on the minor AC arc so the drawn exterior is the required half-minor-arc angle"]),
     diagramModel: cyclicExteriorDiagram(central, false), solutionDiagramModel: cyclicExteriorDiagram(central, true),

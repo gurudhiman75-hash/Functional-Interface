@@ -10,9 +10,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_D2 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "The radius to C is perpendicular to the tangent, so the larger tangent triangle gives PM = {{0}} cm.",
-          "hi": "C तक की त्रिज्या स्पर्शरेखा पर लंब है, इसलिए बड़े स्पर्श-त्रिभुज से PM = {{0}} cm मिलता है।",
-          "pa": "C ਤੱਕ ਦੀ ਤ੍ਰਿਜਿਆ ਸਪਰਸ਼ ਰੇਖਾ ਉੱਤੇ ਲੰਬ ਹੈ, ਇਸ ਲਈ ਵੱਡੇ ਸਪਰਸ਼-ਤਿਕੋਣ ਤੋਂ PM = {{0}} cm ਮਿਲਦਾ ਹੈ।"
+          "sourceMasked": "The radius to C is perpendicular to the tangent, so in the right triangle PCM, PM² = {{0}}² + {{1}}², which gives PM = {{2}} cm.",
+          "hi": "C तक की त्रिज्या स्पर्शरेखा पर लंब है, इसलिए समकोण त्रिभुज PCM में PM² = {{0}}² + {{1}}², जिससे PM = {{2}} cm मिलता है।",
+          "pa": "C ਤੱਕ ਦੀ ਤ੍ਰਿਜਿਆ ਸਪਰਸ਼ ਰੇਖਾ ਉੱਤੇ ਲੰਬ ਹੈ, ਇਸ ਲਈ ਸਮਕੋਣ ਤਿਕੋਣ PCM ਵਿੱਚ PM² = {{0}}² + {{1}}², ਜਿਸ ਤੋਂ PM = {{2}} cm ਮਿਲਦਾ ਹੈ।"
         },
         {
           "sourceMasked": "The small and large tangent triangles are similar because each has a right angle and they share the angle at P.",
@@ -20,9 +20,14 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_D2 = Object.freeze(
           "pa": "ਛੋਟਾ ਅਤੇ ਵੱਡਾ ਸਪਰਸ਼-ਤਿਕੋਣ ਸਮਰੂਪ ਹਨ, ਕਿਉਂਕਿ ਦੋਵੇਂ ਵਿੱਚ ਇੱਕ ਸਮਕੋਣ ਹੈ ਅਤੇ P ਉੱਤੇ ਬਣਿਆ ਕੋਣ ਇੱਕੋ ਹੈ।"
         },
         {
-          "sourceMasked": "Using that similarity together with the fact that the circles touch externally gives the smaller radius as {{0}} cm.",
-          "hi": "इस समरूपता तथा वृत्तों के बाह्य स्पर्श का उपयोग करने पर छोटे वृत्त की त्रिज्या {{0}} cm मिलती है।",
-          "pa": "ਇਸ ਸਮਰੂਪਤਾ ਅਤੇ ਵਰਤੁਲਾਂ ਦੇ ਬਾਹਰੀ ਸਪਰਸ਼ ਦੀ ਵਰਤੋਂ ਕਰਨ ਤੇ ਛੋਟੇ ਵਰਤੁਲ ਦੀ ਤ੍ਰਿਜਿਆ {{0}} cm ਮਿਲਦੀ ਹੈ।"
+          "sourceMasked": "Let the smaller radius be r. The centres are {{0}} + r apart, so PN = {{1}} − ({{2}} + r) = {{3}} − r.",
+          "hi": "मान लीजिए छोटे वृत्त की त्रिज्या r है। केंद्रों के बीच की दूरी {{0}} + r है, इसलिए PN = {{1}} − ({{2}} + r) = {{3}} − r।",
+          "pa": "ਮੰਨ ਲਓ ਛੋਟੇ ਵਰਤੁਲ ਦੀ ਤ੍ਰਿਜਿਆ r ਹੈ। ਕੇਂਦਰਾਂ ਵਿਚਕਾਰ ਦੂਰੀ {{0}} + r ਹੈ, ਇਸ ਲਈ PN = {{1}} − ({{2}} + r) = {{3}} − r।"
+        },
+        {
+          "sourceMasked": "Similar triangles give r/{{0}} = PN/{{1}}, so {{2}}r = {{3}}({{4}} − r). Then {{5}}r = {{6}}, so r = {{7}} cm.",
+          "hi": "समरूप त्रिभुजों से r/{{0}} = PN/{{1}}, इसलिए {{2}}r = {{3}}({{4}} − r)। तब {{5}}r = {{6}}, अतः r = {{7}} cm।",
+          "pa": "ਸਮਰੂਪ ਤਿਕੋਣਾਂ ਤੋਂ r/{{0}} = PN/{{1}}, ਇਸ ਲਈ {{2}}r = {{3}}({{4}} − r)। ਤਦ {{5}}r = {{6}}, ਇਸ ਲਈ r = {{7}} cm।"
         }
       ]
     },

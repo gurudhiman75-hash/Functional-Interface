@@ -118,20 +118,20 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_C2 = Object.freeze(
     },
   "GEO-TMP-GAP-W7-CP011-CYCLIC-EXTERIOR-CENTRAL-V1": {
       "question": {
-        "sourceMasked": "In a circle centred at O, A, B and C are concyclic and side AB is extended to P. Given ∠AOC = {{0}}°, determine ∠CBP.",
-        "hi": "केंद्र O वाले वृत्त में A, B और C एक ही वृत्त पर हैं तथा भुजा AB को P तक बढ़ाया गया है। यदि ∠AOC = {{0}}° है, तो ∠CBP ज्ञात कीजिए।",
-        "pa": "ਕੇਂਦਰ O ਵਾਲੇ ਵਰਤੁਲ ਵਿੱਚ A, B ਅਤੇ C ਇੱਕੋ ਵਰਤੁਲ ਉੱਤੇ ਹਨ ਅਤੇ ਭੁਜਾ AB ਨੂੰ P ਤੱਕ ਵਧਾਇਆ ਗਿਆ ਹੈ। ਜੇ ∠AOC = {{0}}° ਹੈ, ਤਾਂ ∠CBP ਪਤਾ ਕਰੋ।"
+        "sourceMasked": "In a circle centred at O, A, B and C are concyclic with B on the minor arc AC, and side AB is extended to P. Given ∠AOC = {{0}}°, determine ∠CBP.",
+        "hi": "केंद्र O वाले वृत्त में A, B और C एक ही वृत्त पर हैं, B लघु चाप AC पर है तथा भुजा AB को P तक बढ़ाया गया है। यदि ∠AOC = {{0}}° है, तो ∠CBP ज्ञात कीजिए।",
+        "pa": "ਕੇਂਦਰ O ਵਾਲੇ ਵਰਤੁਲ ਵਿੱਚ A, B ਅਤੇ C ਇੱਕੋ ਵਰਤੁਲ ਉੱਤੇ ਹਨ, B ਛੋਟੇ ਚਾਪ AC ਉੱਤੇ ਹੈ ਅਤੇ ਭੁਜਾ AB ਨੂੰ P ਤੱਕ ਵਧਾਇਆ ਗਿਆ ਹੈ। ਜੇ ∠AOC = {{0}}° ਹੈ, ਤਾਂ ∠CBP ਪਤਾ ਕਰੋ।"
       },
       "explanations": [
         {
-          "sourceMasked": "The central angle standing on arc AC is {{0}}°, so an inscribed angle standing on the same arc is half of it: {{1}}°.",
-          "hi": "चाप AC पर केंद्र पर बना कोण {{0}}° है, इसलिए उसी चाप पर बना परिधीय कोण उसका आधा, अर्थात {{1}}° होगा।",
-          "pa": "ਚਾਪ AC ਉੱਤੇ ਕੇਂਦਰ ਉੱਤੇ ਬਣਿਆ ਕੋਣ {{0}}° ਹੈ, ਇਸ ਲਈ ਉਸੇ ਚਾਪ ਉੱਤੇ ਬਣਿਆ ਪਰਿਧੀ ਕੋਣ ਉਸਦਾ ਅੱਧਾ, ਅਰਥਾਤ {{1}}° ਹੋਵੇਗਾ।"
+          "sourceMasked": "The central angle standing on arc AC is {{0}}°, so an angle at the circumference on the major arc AC is half of it: {{1}}°. B lies on the minor arc, so ∠ABC = {{2}}° − {{3}}° = {{4}}°.",
+          "hi": "चाप AC पर केंद्र पर बना कोण {{0}}° है, इसलिए दीर्घ चाप AC पर परिधि का कोण उसका आधा, अर्थात {{1}}° होगा। B लघु चाप पर है, इसलिए ∠ABC = {{2}}° − {{3}}° = {{4}}°।",
+          "pa": "ਚਾਪ AC ਉੱਤੇ ਕੇਂਦਰ ਉੱਤੇ ਬਣਿਆ ਕੋਣ {{0}}° ਹੈ, ਇਸ ਲਈ ਵੱਡੇ ਚਾਪ AC ਉੱਤੇ ਪਰਿਧੀ ਦਾ ਕੋਣ ਉਸ ਦਾ ਅੱਧਾ, ਅਰਥਾਤ {{1}}° ਹੋਵੇਗਾ। B ਛੋਟੇ ਚਾਪ ਉੱਤੇ ਹੈ, ਇਸ ਲਈ ∠ABC = {{2}}° − {{3}}° = {{4}}°।"
         },
         {
-          "sourceMasked": "The exterior angle formed by extending AB equals the opposite cyclic interior angle, so ∠CBP = {{0}}°.",
-          "hi": "AB को बढ़ाने से बना बाह्य कोण चक्रीय चतुर्भुज के सम्मुख अंतः कोण के बराबर होता है, इसलिए ∠CBP = {{0}}°।",
-          "pa": "AB ਨੂੰ ਵਧਾਉਣ ਨਾਲ ਬਣਿਆ ਬਾਹਰੀ ਕੋਣ ਚੱਕਰੀ ਚਤੁਰਭੁਜ ਦੇ ਵਿਰੁੱਧ ਅੰਦਰੂਨੀ ਕੋਣ ਦੇ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ ∠CBP = {{0}}°।"
+          "sourceMasked": "AP is a straight line through B, so ∠CBP = {{0}}° − ∠ABC = {{1}}° − {{2}}° = {{3}}°.",
+          "hi": "AP, B से होकर जाने वाली सरल रेखा है, इसलिए ∠CBP = {{0}}° − ∠ABC = {{1}}° − {{2}}° = {{3}}°।",
+          "pa": "AP, B ਵਿੱਚੋਂ ਲੰਘਦੀ ਸਿੱਧੀ ਰੇਖਾ ਹੈ, ਇਸ ਲਈ ∠CBP = {{0}}° − ∠ABC = {{1}}° − {{2}}° = {{3}}°।"
         }
       ]
     },

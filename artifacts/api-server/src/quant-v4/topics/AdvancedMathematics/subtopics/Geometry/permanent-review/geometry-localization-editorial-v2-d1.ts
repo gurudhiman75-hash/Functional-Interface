@@ -48,14 +48,14 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_D1 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "The second whole secant is {{0}}+{{1}}={{2}} cm, so its power product is {{3}}×{{4}}={{5}}.",
-          "hi": "दूसरी पूरी छेदक = {{0}}+{{1}}={{2}} cm, इसलिए उसका शक्ति-गुणनफल {{3}}×{{4}}={{5}} है।",
-          "pa": "ਦੂਜੀ ਪੂਰੀ ਛੇਦਕ = {{0}}+{{1}}={{2}} cm, ਇਸ ਲਈ ਉਸਦਾ ਸ਼ਕਤੀ-ਗੁਣਨਫਲ {{3}}×{{4}}={{5}} ਹੈ।"
+          "sourceMasked": "The second whole secant is {{0}} + {{1}} = {{2}} cm, so its power product is {{3}} × {{4}} = {{5}}.",
+          "hi": "दूसरी पूरी छेदक = {{0}} + {{1}} = {{2}} cm, इसलिए उसका शक्ति-गुणनफल {{3}} × {{4}} = {{5}} है।",
+          "pa": "ਦੂਜੀ ਪੂਰੀ ਛੇਦਕ = {{0}} + {{1}} = {{2}} cm, ਇਸ ਲਈ ਉਸ ਦਾ ਸ਼ਕਤੀ-ਗੁਣਨਫਲ {{3}} × {{4}} = {{5}} ਹੈ।"
         },
         {
-          "sourceMasked": "For the first secant, external × whole gives x(x+{{0}})={{1}}. The positive length root is x={{2}} cm.",
-          "hi": "पहली छेदक के लिए बाह्य भाग × पूरी छेदक से x(x+{{0}})={{1}}। धनात्मक लंबाई वाला मूल x={{2}} cm है।",
-          "pa": "ਪਹਿਲੀ ਛੇਦਕ ਲਈ ਬਾਹਰੀ ਭਾਗ × ਪੂਰੀ ਛੇਦਕ ਤੋਂ x(x+{{0}})={{1}}। ਧਨਾਤਮਕ ਲੰਬਾਈ ਵਾਲਾ ਮੂਲ x={{2}} cm ਹੈ।"
+          "sourceMasked": "For the first secant, external × whole gives x(x + {{0}}) = {{1}}. The positive length root is x = {{2}} cm.",
+          "hi": "पहली छेदक के लिए बाह्य भाग × पूरी छेदक से x(x + {{0}}) = {{1}}। धनात्मक लंबाई वाला मूल x = {{2}} cm है।",
+          "pa": "ਪਹਿਲੀ ਛੇਦਕ ਲਈ ਬਾਹਰੀ ਭਾਗ × ਪੂਰੀ ਛੇਦਕ ਤੋਂ x(x + {{0}}) = {{1}}। ਧਨਾਤਮਕ ਲੰਬਾਈ ਵਾਲਾ ਮੂਲ x = {{2}} cm ਹੈ।"
         }
       ]
     },
