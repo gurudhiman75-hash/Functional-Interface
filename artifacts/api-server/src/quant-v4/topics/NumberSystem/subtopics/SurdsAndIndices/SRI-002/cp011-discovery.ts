@@ -157,7 +157,7 @@ export function generateSriCp011Candidate(candidateId: string, seed: string): Sr
       const pair = sriPick(`${seed}:indices`, [[2, 3], [2, 5], [3, 4], [3, 5]] as const);
       const i = pair[0];
       const j = pair[1];
-      const r = BigInt(sriPick(`${seed}:r`, [2, 3, 5, 7, 11]));
+      const r = BigInt(sriPick(`${seed}:r`, j === 5 ? [2, 3, 5] : [2, 3, 5, 7, 11]));
       const s = BigInt(sriPick(`${seed}:s`, [2, 3, 5, 7, 11].filter((value) => BigInt(value) !== r)));
       const common = lcm(i, j);
       const leftPower = r ** BigInt(common / i);

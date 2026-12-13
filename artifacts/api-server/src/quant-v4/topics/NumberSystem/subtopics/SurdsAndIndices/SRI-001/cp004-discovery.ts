@@ -64,12 +64,14 @@ function finish(
 
 export function generateSriCp004Candidate(candidateId: string, seed: string): SriDiscoveryQuestion {
   const base = sriPick(`${seed}:base`, [2, 3, 5]);
-  const x = sriInt(`${seed}:x`, 2, 5);
+  // Keep transformed powers manageable without making the base predictable.
+  const limit = base === 5 ? 6 : base === 3 ? 8 : 12;
+  const x = sriInt(`${seed}:x`, 2, Math.min(5, Math.floor(limit / (candidateId === "C004-C" ? 3 : 1)), limit - 2));
   const known = rational(powBigInt(base, x));
 
   switch (candidateId) {
     case "C004-A": {
-      const k = sriInt(`${seed}:k`, 1, 4);
+      const k = sriInt(`${seed}:k`, 1, Math.min(4, limit - x));
       const solver = multiplyRational(known, rational(powBigInt(base, k)));
       const verifier = rational(powBigInt(base, x + k));
       const stem = sriPick(`${seed}:surface`, [
@@ -144,7 +146,7 @@ export function generateSriCp004Candidate(candidateId: string, seed: string): Sr
         [`X^n = (${base}^${p})^n = ${base}^(${p}n)`, `${p}n = ${q}, so n = ${multiplier}`]);
     }
     case "C004-F": {
-      const k = sriInt(`${seed}:k`, 1, 4);
+      const k = sriInt(`${seed}:k`, 1, Math.min(4, limit - x));
       const transformed = powBigInt(base, x + k);
       const ratio = rational(transformed, powBigInt(base, x));
       const answer = rational(k);
@@ -163,7 +165,7 @@ export function generateSriCp004Candidate(candidateId: string, seed: string): Sr
         [`${transformed}/${powBigInt(base, x)} = ${ratio.numerator}/${ratio.denominator}`, `So ${base}^k = ${verifierPower}, giving k=${k}.`]);
     }
     case "C004-G": {
-      const k = sriInt(`${seed}:k`, 1, 3);
+      const k = sriInt(`${seed}:k`, 1, Math.min(3, Math.floor((limit - x) / 2)));
       const transformed = powBigInt(base, x + k);
       const solver = rational(powBigInt(base, x + 2 * k));
       const recoveredKFactor = rational(transformed, powBigInt(base, x));
