@@ -170,3 +170,81 @@ export interface CaeV2CommonCause {
   readonly wrongCauses: readonly VxText[];
   readonly why: VxText;
 }
+
+/* ------------------------------------------------------------------ */
+/* Statement & Conclusion                                             */
+/* ------------------------------------------------------------------ */
+
+export type StcV2QlId =
+  | "STC-QL-001" | "STC-QL-002" | "STC-QL-003" | "STC-QL-004" | "STC-QL-005"
+  | "STC-QL-006" | "STC-QL-007" | "STC-QL-008" | "STC-QL-009";
+
+export interface StcV2Conclusion {
+  /** The conclusion as printed (one sentence). */
+  readonly text: VxText;
+  /** True only if the conclusion definitely follows from the statement, taken as true. */
+  readonly follows: boolean;
+  /** One or two plain sentences: why it follows / does not follow, pointing at the words of the statement. */
+  readonly why: VxText;
+}
+
+export interface StcV2Item {
+  readonly id: string;
+  readonly ql: StcV2QlId;
+  readonly difficulty: VxDifficulty;
+  readonly statement: VxText;
+  /** Exactly four conclusions; at least one follows and at least one does not. */
+  readonly conclusions: readonly StcV2Conclusion[];
+  /**
+   * Optional (STC-QL-008 only): indices of two conclusions that are
+   * complementary — the statement guarantees exactly one of them is true but
+   * not which one. Both carry follows: false on their own.
+   */
+  readonly eitherPair?: readonly [number, number];
+}
+
+/** Banking passage: "Which of the following can be concluded from the passage?" */
+export interface StcV2Passage {
+  readonly id: string;
+  readonly ql: StcV2QlId;
+  readonly difficulty: VxDifficulty;
+  readonly passage: VxText;
+  /** Exactly five choices; exactly one follows. */
+  readonly choices: readonly StcV2Conclusion[];
+}
+
+/* ------------------------------------------------------------------ */
+/* Statement & Assumption                                             */
+/* ------------------------------------------------------------------ */
+
+export type StaV2QlId =
+  | "STA-QL-001" | "STA-QL-002" | "STA-QL-003" | "STA-QL-004"
+  | "STA-QL-005" | "STA-QL-006" | "STA-QL-007" | "STA-QL-008" | "STA-QL-009";
+
+export interface StaV2Assumption {
+  /** The assumption as printed (one sentence). */
+  readonly text: VxText;
+  /** True only if the person or body making the statement must take it for granted. */
+  readonly implicit: boolean;
+  /** One or two plain sentences: why it is / is not implicit, pointing at the words of the statement. */
+  readonly why: VxText;
+}
+
+export interface StaV2Item {
+  readonly id: string;
+  readonly ql: StaV2QlId;
+  readonly difficulty: VxDifficulty;
+  readonly statement: VxText;
+  /** Exactly four assumptions; at least one implicit and at least two not. */
+  readonly assumptions: readonly StaV2Assumption[];
+}
+
+/** Banking passage: "Which of the following is assumed in the passage?" */
+export interface StaV2Passage {
+  readonly id: string;
+  readonly ql: StaV2QlId;
+  readonly difficulty: VxDifficulty;
+  readonly passage: VxText;
+  /** Exactly five choices; exactly one is implicit. */
+  readonly choices: readonly StaV2Assumption[];
+}

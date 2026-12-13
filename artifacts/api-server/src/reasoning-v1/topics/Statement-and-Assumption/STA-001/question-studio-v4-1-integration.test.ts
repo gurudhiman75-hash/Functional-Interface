@@ -98,14 +98,15 @@ for (const profile of STA_001_QUESTION_STUDIO_REVIEW_PACKAGE.presentationProfile
   assert.equal(preview.questions[0]!.presentationProfile, profile.profileId);
 }
 
+// Question Studio now serves the exam-v2 package; the frozen v4.1 package above
+// stays checked through its own preview.
+const EXAM_V2_QLS = [...ALL_QLS, "STA-QL-007", "STA-QL-008", "STA-QL-009"];
 const capabilities = shared.listQuestionStudioPackages();
 const sta = capabilities.find((entry: any) => entry.packageId === "STA-001");
 assert.ok(sta, "STA-001 missing from shared Question Studio capabilities");
-assert.equal(sta.permanentQlCount, 6);
-assert.deepEqual(sta.permanentQlIds, ALL_QLS);
-assert.equal(sta.candidateQlCount, 6);
-assert.deepEqual(sta.candidateQlIds, ALL_QLS);
-assert.equal(sta.multilingualChapterFrozen, true);
+assert.equal(sta.examV2Authority, "STA_001_EXAM_V2");
+assert.equal(sta.permanentQlCount, 9);
+assert.deepEqual(sta.permanentQlIds, EXAM_V2_QLS);
 assert.equal(sta.questionBankWritable, false);
 assert.equal(sta.testEligible, false);
 assert.equal(sta.mockTestEligible, false);
@@ -121,22 +122,14 @@ for (const language of ["en", "hi", "pa"] as const) {
     seed: "sta-v41-shared-engine",
   }) as any;
   assert.equal(generated.questions.length, 3);
-  assert.equal(generated.questionPackages.length, 3);
-  assert.equal(generated.generationContext.permanentQlCount, 6);
-  assert.deepEqual(generated.generationContext.permanentQlIds, ALL_QLS);
-  assert.equal(generated.generationContext.candidateQlCount, 6);
-  assert.deepEqual(generated.generationContext.candidateQlIds, ALL_QLS);
-  assert.equal(generated.generationContext.multilingualChapterFrozen, true);
-  assert.equal(generated.generationContext.questionBankWritable, false);
-  assert.equal(generated.generationContext.testEligible, false);
-  assert.equal(generated.generationContext.mockTestEligible, false);
-  assert.equal(generated.generationContext.publiclyPublishable, false);
   for (const payload of generated.questions as Record<string, any>[]) {
     assert.equal(payload.qlId, "STA-QL-006");
-    assert.equal(payload.candidateQlId, "STA-QL-006");
-    assert.equal(payload.permanentQlId, "STA-QL-006");
     assert.equal(payload.language, language);
-    assertLockedPayload(payload);
+    assert.equal(payload.options.length, 5);
+    assert.equal(payload.questionBankWritable, false);
+    assert.equal(payload.testEligible, false);
+    assert.equal(payload.mockTestEligible, false);
+    assert.equal(payload.publiclyPublishable, false);
   }
 }
 

@@ -31,10 +31,11 @@ export interface VxStudioChapter {
   cpTitles: Readonly<Record<string, string>>;
   /**
    * Maps an upper-case request selector to a checkpoint id of the chapter,
-   * "ALL" for a selector that names the whole chapter, or undefined when the
-   * selector is not this chapter's.
+   * a group of checkpoint ids (an older checkpoint that spans several
+   * question types), "ALL" for a selector that names the whole chapter, or
+   * undefined when the selector is not this chapter's.
    */
-  resolveSelector(selector: string): string | "ALL" | undefined;
+  resolveSelector(selector: string): string | readonly string[] | "ALL" | undefined;
   /** Maps an upper-case selector to a form (and profile), if it names one. */
   resolveForm?(selector: string): { formId: string; profile?: VxProfile } | undefined;
   /** Extra fields for each item, such as the legacy QL id. */
@@ -193,6 +194,7 @@ export function vxStudioBatch(spec: VxStudioChapter, request: QuestionStudioGene
   const count = countOf(spec, request.count);
   const difficulty = difficultyOf(spec, request.difficulty);
   let cpId: string | undefined;
+  let cpIds: readonly string[] | undefined;
   let formId: string | undefined;
   let profile = vxProfileOf(request.examProfile, request.exam);
   // An older exam-profile name (such as BANKING_COMBO_3X5) sent as the exam
@@ -215,17 +217,25 @@ export function vxStudioBatch(spec: VxStudioChapter, request: QuestionStudioGene
       continue;
     }
     if (resolved === "ALL") continue;
+    if (typeof resolved !== "string") {
+      if (cpIds && cpIds.join() !== resolved.join()) throw new Error(`Conflicting ${chapterId} selectors ${cpIds.join(", ")} and ${resolved.join(", ")}`);
+      cpIds = resolved;
+      continue;
+    }
     if (cpId && cpId !== resolved) throw new Error(`Conflicting ${chapterId} selectors ${cpId} and ${resolved}`);
     cpId = resolved;
   }
   profile ??= vxProfileOf(request.patternId);
   const seed = text(request.seed) || `${chapterId}-exam-v2`;
-  const batch = vxGenerateBatch(spec.chapter, { cpId, formId, difficulty, profile, seed, count });
+  // A single checkpoint inside a selected group narrows the group to it.
+  if (cpId && cpIds && !cpIds.includes(cpId)) throw new Error(`Conflicting ${chapterId} selectors ${cpId} and ${cpIds.join(", ")}`);
+  if (cpId) cpIds = undefined;
+  const batch = vxGenerateBatch(spec.chapter, { cpId, cpIds, formId, difficulty, profile, seed, count });
   return {
     questions: batch.map((generated) => vxStudioItem(spec, generated, language)),
     generationContext: {
       ...context(spec, language),
-      selectedCpId: cpId ?? "ALL",
+      selectedCpId: cpId ?? (cpIds ? cpIds.join(",") : "ALL"),
       selectedFormId: formId ?? "ALL",
       examProfile: profile ?? "MIXED",
       requestedDifficulty: difficulty ? LABEL[difficulty] : "Mixed",
