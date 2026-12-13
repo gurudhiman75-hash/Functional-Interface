@@ -24,7 +24,7 @@ export const MULTI_DIRECTION_PHRASES: Readonly<Record<Direction, string>> = {
 };
 
 function stepPhrase(step: MoverStep): string {
-  return `${step.distance} metres ${MULTI_DIRECTION_PHRASES[step.direction]}`;
+  return `${step.distance} ${step.distance === 1 ? "metre" : "metres"} ${MULTI_DIRECTION_PHRASES[step.direction]}`;
 }
 
 export function renderMoverPath(path: MoverPath): string {
