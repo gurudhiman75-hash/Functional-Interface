@@ -213,7 +213,7 @@ for (let seed = 0; seed < 1000; seed++) {
         answer = `${Math.abs(rate(a!) - rate(b!))} percentage points`;
         break;
       case "HIGHEST_APPROVAL_RATE":
-        answer = `${Math.max(...categories.map(rate))}%`;
+        answer = categories.reduce((best, c) => (rate(c) > rate(best) ? c : best));
         break;
     }
     assert.equal(
