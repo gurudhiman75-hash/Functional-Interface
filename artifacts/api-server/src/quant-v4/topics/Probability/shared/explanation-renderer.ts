@@ -1,3 +1,4 @@
+import { reverseSolution } from "./classical-reverse";
 import type { GeneratedParameters, ProbabilityQuestionLanguageEntry, ProbabilityTaskRegistryEntry, ProbabilityVisual, SolvedProbability, VerificationResult } from "./types";
 import { rational, rationalText } from "./rational";
 
@@ -171,6 +172,10 @@ function renderCertainPossibleExplanation(parameters: GeneratedParameters, solve
   const total = n(parameters, "n");
   const state = s(parameters, "state");
   const favourable = n(parameters, "favourable");
+  if (parameters.divisor) {
+    const d = n(parameters, "divisor");
+    return [`The multiples of ${d} run from ${d} to ${d * favourable} in steps of ${d}, giving ${favourable} outcomes.`, probabilityCalculation(favourable, total, solved.exactDisplay)];
+  }
   if (state === "CERTAIN") {
     return [`Every integer from 1 to ${total} satisfies the condition.`, probabilityCalculation(total, total, solved.exactDisplay)];
   }
@@ -193,7 +198,8 @@ export function renderProbabilityExplanation(
   const favourable = solved.evidence.favourableOutcomeCount;
 
   if (mode === "findDirectProbability") return renderDirectExplanation(parameters, solved);
-  if (["findFavourableOutcomeCount", "findMissingEventCountFromProbability"].includes(mode)) return renderReverseFavourable(parameters, solved);
+  if (mode === "findMissingEventCountFromProbability") return reverseSolution(parameters);
+  if (mode === "findFavourableOutcomeCount") return renderReverseFavourable(parameters, solved);
   if (mode === "findTotalOutcomeCount") return renderReverseTotal(parameters, solved);
   if (mode === "identifyImpossibleCertainOrPossibleEvent") return renderCertainPossibleExplanation(parameters, solved);
 

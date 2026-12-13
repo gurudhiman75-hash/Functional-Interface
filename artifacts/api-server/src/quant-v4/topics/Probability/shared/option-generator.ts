@@ -1,3 +1,4 @@
+import { reverseCounts } from "./classical-reverse";
 import type { GeneratedOptions, GeneratedParameters, ProbabilityAnswer, ProbabilityTaskRegistryEntry, SolvedProbability } from "./types";
 import { combinationCount, permutationCount } from "./combinatorial-counter";
 import { answerText, complementRational, isProbability, rational, rationalText } from "./rational";
@@ -24,7 +25,19 @@ export function generateProbabilityOptions(entry: ProbabilityTaskRegistryEntry, 
       const total = BigInt(parameters.total as number);
       const favourable = BigInt(parameters.favourable as number);
       const fraction = rational(favourable, total);
-      if (entry.solveMode === "findTotalOutcomeCount") {
+      if (entry.solveMode === "findMissingEventCountFromProbability") {
+        const { added, unit, a, b, losers, gap } = reverseCounts(parameters);
+        if (!losers) {
+          addCount(value + BigInt(added), "FORGOT_ADDED_WINNERS");
+          if (gap) addCount(BigInt(unit * (b - 2 * a)), "USED_FINAL_GAP");
+          addCount(value + 2n * BigInt(added), "ADDED_INSTEAD_OF_SUBTRACTING");
+        }
+        addCount(BigInt(unit), "COUNTED_ONE_PART");
+        addCount(BigInt(unit * (a - 1)), "COUNTED_ONE_PART_TOO_FEW");
+        addCount(BigInt(unit * (a + 1)), "COUNTED_ONE_PART_TOO_MANY");
+        addCount(total - favourable, "USED_COMPLEMENT_COUNT");
+        addCount(total, "USED_TOTAL_INSTEAD_OF_REQUIRED_COUNT");
+      } else if (entry.solveMode === "findTotalOutcomeCount") {
         addCount(total - favourable, "USED_REMAINING_COUNT");
         addCount(favourable + total, "ADDED_FAVOURABLE_TWICE");
         addCount(favourable * fraction.denominator, "IGNORED_NUMERATOR");
@@ -55,6 +68,15 @@ export function generateProbabilityOptions(entry: ProbabilityTaskRegistryEntry, 
       }
     }
     add({ kind: "PROBABILITY", exact: complementRational(exact), preferredDisplay: "FRACTION" }, "USED_COMPLEMENT");
+    if (entry.cpId === "PRB-CP-001" && (parameters.state === "POSSIBLE" || entry.solveMode === "findDirectProbability")) {
+      // Count errors happen before reducing the fraction, e.g. 14/30, not 0/2.
+      const all = Number(parameters.n ?? parameters.total);
+      const hits = Number(parameters.favourable);
+      addProbability(hits + 1, all, "COUNTED_EXTRA_OUTCOME");
+      addProbability(hits - 1, all, "MISSED_ONE_OUTCOME");
+      addProbability(hits, all + 1, "INCLUDED_EXTRA_ITEM");
+      addProbability(hits, all - 1, "EXCLUDED_ONE_ITEM");
+    }
     addProbability(exact.numerator + 1n, exact.denominator, "ONE_EXTRA_FAVOURABLE");
     if (exact.numerator > 0n) addProbability(exact.numerator - 1n, exact.denominator, "ONE_FEWER_FAVOURABLE");
     addProbability(exact.numerator, exact.denominator + 1n, "ONE_EXTRA_TOTAL");

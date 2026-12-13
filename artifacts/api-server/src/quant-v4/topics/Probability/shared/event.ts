@@ -7,7 +7,7 @@ export function buildProbabilityEvent(entry: ProbabilityTaskRegistryEntry, p: Ge
   if (["findDirectProbability", "findFavourableOutcomeCount", "findTotalOutcomeCount", "findMissingEventCountFromProbability", "findProbabilityFromSimpleFrequencyTable"].includes(mode)) {
     return atomic(entry, String(p.context ?? p.target ?? "the stated event"), mode === "findProbabilityFromSimpleFrequencyTable" ? "FIELD_EQUALS" : "ABSTRACT_COUNT", { field: "category", value: String(p.target ?? "event"), favourable: Number(p.favourable ?? 0) });
   }
-  if (mode === "identifyImpossibleCertainOrPossibleEvent") return atomic(entry, String(p.eventLabel), p.state === "CERTAIN" ? "ALWAYS" : p.state === "IMPOSSIBLE" ? "NEVER" : "NUMBER_PROPERTY", { property: "EVEN" });
+  if (mode === "identifyImpossibleCertainOrPossibleEvent") return atomic(entry, String(p.eventLabel), p.state === "CERTAIN" ? "ALWAYS" : p.state === "IMPOSSIBLE" ? "NEVER" : "NUMBER_PROPERTY", p.divisor ? { property: "DIVISIBLE", divisor: Number(p.divisor) } : { property: "EVEN" });
   if (mode === "findComplementProbability") return { type: "COMPLEMENT", eventId: `${entry.qlId}-COMPLEMENT`, label: `not (${String(p.eventLabel)})`, universeLabel: "all possible outcomes", event: atomic(entry, String(p.eventLabel), "ABSTRACT_COUNT") };
   const head = atomic(entry, "a head occurs", "FIELD_EQUALS", { value: "H" });
   if (mode === "findAtLeastOneUsingComplement") return { type: "AT_LEAST_K", eventId: `${entry.qlId}-AT-LEAST`, label: "at least one head", count: 1, atomicEvent: head };

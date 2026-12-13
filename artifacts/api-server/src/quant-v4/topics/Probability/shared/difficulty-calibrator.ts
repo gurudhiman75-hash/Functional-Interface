@@ -9,7 +9,6 @@ export interface ProbabilityDifficultyAssessment {
 const EASY_MODES = new Set([
   "findDirectProbability",
   "findFavourableOutcomeCount",
-  "findMissingEventCountFromProbability",
   "findTotalOutcomeCount",
   "identifyImpossibleCertainOrPossibleEvent",
   "findProbabilityFromSimpleFrequencyTable",
@@ -57,6 +56,9 @@ export function calibrateEntryDifficulty(entry: ProbabilityTaskRegistryEntry): P
     ].includes(entry.solveMode)
   ) {
     return "Hard";
+  }
+  if (entry.solveMode === "findMissingEventCountFromProbability") {
+    return entry.qlId === "PRB-QL-006" ? "Hard" : "Medium";
   }
   if (EASY_MODES.has(entry.solveMode)) return "Easy";
   if (HARD_MODES.has(entry.solveMode)) return "Hard";

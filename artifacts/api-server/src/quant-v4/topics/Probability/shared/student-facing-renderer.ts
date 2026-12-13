@@ -1,3 +1,4 @@
+import { reverseStem } from "./classical-reverse";
 import type { EventExpression, GeneratedParameters, ProbabilityTaskRegistryEntry, SolvedProbability } from "./types";
 import { rational, rationalText } from "./rational";
 
@@ -153,8 +154,8 @@ export function renderStudentFacingStem(entry: ProbabilityTaskRegistryEntry, p: 
   switch (mode) {
     case "findDirectProbability":
       return tidy(directProbabilityStem(p));
+    case "findMissingEventCountFromProbability": return reverseStem(p, "en");
     case "findFavourableOutcomeCount":
-    case "findMissingEventCountFromProbability":
       return tidy(reverseFavourableStem(p));
     case "findTotalOutcomeCount":
       return tidy(reverseTotalStem(p));

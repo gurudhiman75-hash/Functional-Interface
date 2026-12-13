@@ -1,3 +1,4 @@
+import { reverseParameters } from "./classical-reverse";
 import type { GeneratedParameters, ProbabilityTaskRegistryEntry } from "./types";
 import { hashSeed, pickRandom, randomInt, seededRandom } from "./random";
 
@@ -279,7 +280,8 @@ function generateProbabilityParametersCore(entry: ProbabilityTaskRegistryEntry, 
     const object = scenario === "LOTTERY_TICKETS" ? "tickets" : scenario === "DEFECTIVE_BULBS" ? "bulbs" : scenario === "RED_BALLS" ? "balls" : "books";
     return { total, favourable, scenario, object };
   }
-  if (mode === "findFavourableOutcomeCount" || mode === "findMissingEventCountFromProbability") {
+  if (mode === "findMissingEventCountFromProbability") return reverseParameters(entry.qlId, random);
+  if (mode === "findFavourableOutcomeCount") {
     const fraction = reducedFraction(random); const scale = randomInt(random, 2, 6);
     return { probabilityNumerator: fraction.numerator, probabilityDenominator: fraction.denominator, total: fraction.denominator * scale, favourable: fraction.numerator * scale, context: pickRandom(random, ["winning tickets", "defective bulbs", "qualified candidates", "female employees"] as const) };
   }
@@ -288,7 +290,14 @@ function generateProbabilityParametersCore(entry: ProbabilityTaskRegistryEntry, 
     return { probabilityNumerator: fraction.numerator, probabilityDenominator: fraction.denominator, total: fraction.denominator * scale, favourable: fraction.numerator * scale, context: pickRandom(random, ["winning tickets", "red balls", "approved loan applications", "successful candidates"] as const) };
   }
   if (mode === "identifyImpossibleCertainOrPossibleEvent") {
-    const n = randomInt(random, 8, 30); const state = pickRandom(random, ["CERTAIN", "IMPOSSIBLE", "POSSIBLE"] as const);
+    if (entry.qlId === "PRB-QL-016") {
+      const divisor = randomInt(random, 3, 9);
+      const n = randomInt(random, 24, 75);
+      return { n, divisor, state: "POSSIBLE", favourable: Math.floor(n / divisor), eventLabel: `an integer divisible by ${divisor}` };
+    }
+    const n = randomInt(random, 8, 30);
+    const state = entry.qlId === "PRB-QL-022" ? "POSSIBLE" : pickRandom(random, ["CERTAIN", "IMPOSSIBLE"] as const);
+    // Only the two learning-only diagnostics may generate boundary probabilities.
     const favourable = state === "CERTAIN" ? n : state === "IMPOSSIBLE" ? 0 : Math.floor(n / 2);
     return { n, state, favourable, eventLabel: state === "CERTAIN" ? `an integer not exceeding ${n}` : state === "IMPOSSIBLE" ? `an integer greater than ${n}` : "an even integer" };
   }

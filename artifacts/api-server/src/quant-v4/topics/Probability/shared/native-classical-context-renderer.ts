@@ -1,3 +1,4 @@
+import { reverseStem } from "./classical-reverse";
 import type { ProbabilityNativeLanguage } from "../multilingual-foundation";
 import type { ProbabilityQuestion } from "./types";
 import { rational, rationalText } from "./rational";
@@ -110,9 +111,10 @@ export function renderNativeClassicalContextStem(
   language: ProbabilityNativeLanguage,
   current: string,
 ): string {
+  if (source.solveMode === "findMissingEventCountFromProbability") return reverseStem(source.parameters, language);
   let rendered: string | null = null;
   if (source.solveMode === "findDirectProbability") rendered = renderDirectProbabilityStem(source, language);
-  else if (["findFavourableOutcomeCount", "findMissingEventCountFromProbability"].includes(source.solveMode)) rendered = renderReverseFavourableStem(source, language);
+  else if (source.solveMode === "findFavourableOutcomeCount") rendered = renderReverseFavourableStem(source, language);
   else if (source.solveMode === "findTotalOutcomeCount") rendered = renderReverseTotalStem(source, language);
   return rendered ?? current;
 }

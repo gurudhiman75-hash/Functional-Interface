@@ -1,3 +1,4 @@
+import { reverseLabels } from "./classical-reverse";
 import type { ProbabilityNativeLanguage } from "../multilingual-foundation";
 
 function pick(language: ProbabilityNativeLanguage, hi: string, pa: string): string {
@@ -55,6 +56,16 @@ export function naturalizeProbabilityExplanationBody(
   language: ProbabilityNativeLanguage,
 ): string | null {
   let m: RegExpMatchArray | null;
+  const [label, calculation] = value.split(" = ", 2);
+  if (label && Object.hasOwn(reverseLabels, label)) {
+    const translated = reverseLabels[label as keyof typeof reverseLabels][language === "hi" ? 0 : 1];
+    return calculation ? translated + value.slice(label.length).replace(/\.$/u, "।") : translated;
+  }
+  m = value.match(/^The multiples of (\d+) run from (\d+) to (\d+) in steps of (\d+), giving (\d+) outcomes\.$/u);
+  if (m) return pick(language,
+    `${m[1]} के गुणज ${m[2]} से ${m[3]} तक हैं। ${m[4]} के अंतर से गिनने पर ${m[5]} गुणज मिलते हैं।`,
+    `${m[1]} ਦੇ ਗੁਣਜ ${m[2]} ਤੋਂ ${m[3]} ਤੱਕ ਹਨ। ${m[4]} ਦੇ ਫ਼ਰਕ ਨਾਲ ਗਿਣਨ ਤੇ ${m[5]} ਗੁਣਜ ਮਿਲਦੇ ਹਨ।`,
+  );
 
   if (value === "Divide the known count by its probability to find the total.") {
     return pick(language, "कुल संख्या निकालने के लिए दी गई संख्या को उसकी प्रायिकता से भाग दें।", "ਕੁੱਲ ਗਿਣਤੀ ਕੱਢਣ ਲਈ ਦਿੱਤੀ ਗਿਣਤੀ ਨੂੰ ਉਸ ਦੀ ਸੰਭਾਵਨਾ ਨਾਲ ਭਾਗ ਦਿਓ।");

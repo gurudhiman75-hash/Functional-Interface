@@ -3,6 +3,17 @@ import { enumerateEvent } from "./enumerator";
 import { answerText, rational, rationalText } from "./rational";
 
 export function verifyProbabilityIndependently(entry: ProbabilityTaskRegistryEntry, experiment: ProbabilityExperiment, event: EventExpression, parameters: GeneratedParameters, solved: SolvedProbability): VerificationResult {
+  if (entry.solveMode === "findMissingEventCountFromProbability" && solved.answer.kind === "COUNT") {
+    const w = Number(solved.answer.exact);
+    const given = Number(parameters.given), added = Number(parameters.added);
+    const original = parameters.variant === "gap" ? 2 * w + given : parameters.variant === "losers" ? w + given : given;
+    const ratio = rational(w + added, original + added);
+    const expected = rational(Number(parameters.probabilityNumerator), Number(parameters.probabilityDenominator));
+    const matched = original === parameters.total && w === parameters.favourable && w > 0 && w < original
+      && ratio.numerator === expected.numerator && ratio.denominator === expected.denominator;
+    return { supported: true, matched, method: "REVERSE_RATIO_SUBSTITUTION", formulaValue: String(w),
+      independentValue: String(Number(parameters.favourable)), trace: [`After adding ${added}, (${w} + ${added}) / (${original} + ${added}) = ${rationalText(ratio)}. Expected ${rationalText(expected)}.`] };
+  }
   const enumerated = enumerateEvent(experiment, event);
   if (enumerated && solved.answer.kind === "PROBABILITY") {
     const independent = rational(enumerated.favourable, enumerated.total), formula = solved.answer.exact;

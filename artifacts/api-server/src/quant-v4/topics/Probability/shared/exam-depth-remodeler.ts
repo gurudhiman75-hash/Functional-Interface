@@ -608,13 +608,13 @@ function workedSolutionMethod(entry: ProbabilityTaskRegistryEntry, parameters: G
   const mode = entry.solveMode;
   if (entry.cpId === "PRB-CP-001") {
     if (mode === "findTotalOutcomeCount") return "Divide the known count by its probability to find the total.";
-    if (mode === "findMissingEventCountFromProbability" || mode === "findFavourableOutcomeCount") return "Multiply the total by the probability of the event to count the favourable outcomes.";
+    if (mode === "findFavourableOutcomeCount") return "Multiply the total by the probability of the event to count the favourable outcomes.";
     if (mode === "findProbabilityFromSimpleFrequencyTable") return "Add the three counts, then divide the count for the requested colour by this total.";
     if (mode === "identifyImpossibleCertainOrPossibleEvent") return "Count the integers that meet the condition and divide by the number of integers in the range.";
     if (mode === "findDirectProbability") return "Each item is equally likely to be selected. Divide the number of matching items by the total.";
   }
   const reverseModes = new Set([
-    "findFavourableOutcomeCount", "findMissingEventCountFromProbability", "findTotalOutcomeCount",
+    "findFavourableOutcomeCount", "findTotalOutcomeCount",
     "findMissingObjectCountFromProbability", "findMissingDeckCountOrEventCount",
     "findReverseDiceOrSpinnerEventCount", "findReverseConditionalCount", "findReverseCountFromProbability",
   ]);
@@ -846,6 +846,7 @@ export function remodelProbabilityExplanation(
   baseExplanation: string[],
 ): string[] {
   const mode = entry.solveMode;
+  if (mode === "findMissingEventCountFromProbability") return baseExplanation;
   let explanation = baseExplanation;
 
   if (mode === "findProbabilityFromSimpleFrequencyTable") {

@@ -1,3 +1,4 @@
+import { calibrateEntryDifficulty } from "./difficulty-calibrator";
 import type {
   GeneratedParameters,
   ProbabilityDifficulty,
@@ -232,9 +233,9 @@ export function remodelExamReadinessExplanation(
 
 export function buildProbabilityMockPolicy(entry: ProbabilityTaskRegistryEntry): ProbabilityMockPolicy {
   const eligible = !LEARNING_ONLY_QLS.has(entry.qlId);
-  const effectiveDifficulty: ProbabilityDifficulty = ROUTINE_HARD_QLS.has(entry.qlId)
-    ? "Medium"
-    : entry.difficulty;
+  const effectiveDifficulty: ProbabilityDifficulty = entry.cpId === "PRB-CP-001"
+    ? calibrateEntryDifficulty(entry)
+    : ROUTINE_HARD_QLS.has(entry.qlId) ? "Medium" : entry.difficulty;
   return {
     eligible,
     familyId: `${entry.cpId}:${entry.solveMode}`,
