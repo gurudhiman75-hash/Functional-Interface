@@ -65,12 +65,10 @@ import {
 } from "../../reasoning-v1/topics/Floor-and-Flat-Arrangement/FLR-001/question-studio-integration";
 import {
   SEA_002_QUESTION_STUDIO_PACKAGE,
-  generateSea002QuestionStudioBatch,
   isSea002QuestionStudioRequest,
 } from "../../reasoning-v1/topics/SeatingArrangement/SEA-002/question-studio-integration";
 import {
   SEA_003_QUESTION_STUDIO_PACKAGE,
-  generateSea003QuestionStudioBatch,
   isSea003QuestionStudioRequest,
 } from "../../reasoning-v1/topics/SeatingArrangement/SEA-003/question-studio-integration";
 import {
@@ -121,8 +119,8 @@ import {
 } from "../../reasoning-v1/topics/Cause-and-Effect/CAE-001/question-studio-integration";
 import { WFM_002_QUESTION_STUDIO_PACKAGE, generateWfm002QuestionStudioBatch, isWfm002QuestionStudioRequest } from "../../reasoning-v1/topics/Word-Formation/WFM-002/question-studio-integration";
 import { DIR_002_QUESTION_STUDIO_PACKAGE, generateDir002QuestionStudioBatch, isDir002QuestionStudioRequest } from "../../reasoning-v1/topics/Direction-Sense/DIR-002/question-studio-integration";
-import { SEA_004_QUESTION_STUDIO_PACKAGE, generateSea004QuestionStudioBatch, isSea004QuestionStudioRequest } from "../../reasoning-v1/topics/SeatingArrangement/SEA-004/question-studio-integration";
-import { localizeSea002Batch } from "../../reasoning-v1/topics/SeatingArrangement/SEA-002/learner-names-v1";
+import { SEA_004_QUESTION_STUDIO_PACKAGE, isSea004QuestionStudioRequest } from "../../reasoning-v1/topics/SeatingArrangement/SEA-004/question-studio-integration";
+import { generateSeatingQuestionStudioBatchV2 } from "../../reasoning-v1/topics/SeatingArrangement/question-studio-v2";
 import { polishBlrBatch, polishBlrQuestion } from "../../reasoning-v1/topics/Blood-Relations/BLR-001/learner-explanation-polish-v1";
 import {
   BLR001_STANDARD_QUESTION_STUDIO_PACKAGE_V1,
@@ -636,7 +634,7 @@ export const reasoningV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
       return applyReasoningControlledNovelMixV1(request, source);
     }
     if (isSea004QuestionStudioRequest(request)) {
-      return generateSea004QuestionStudioBatch(request);
+      return generateSeatingQuestionStudioBatchV2({ ...request, packageId: "SEA-004" }) as any;
     }
     if (isCod002QuestionStudioRequest(request)) {
       return generateCod002QuestionStudioBatch(request);
@@ -654,10 +652,10 @@ export const reasoningV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
       return generateFlr001QuestionStudioBatch(request);
     }
     if (isSea002QuestionStudioRequest(request)) {
-      return localizeSea002Batch(await generateSea002QuestionStudioBatch(request));
+      return generateSeatingQuestionStudioBatchV2({ ...request, packageId: "SEA-002" }) as any;
     }
     if (isSea003QuestionStudioRequest(request)) {
-      return generateSea003QuestionStudioBatch(request);
+      return generateSeatingQuestionStudioBatchV2({ ...request, packageId: "SEA-003" }) as any;
     }
     if (isDm001QuestionStudioRequest(request)) {
       return generateDm001QuestionStudioBatch(request);

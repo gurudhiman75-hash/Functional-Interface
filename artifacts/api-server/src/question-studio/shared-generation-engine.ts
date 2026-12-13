@@ -77,6 +77,10 @@ import {
 } from "../reasoning-v1/topics/SeatingArrangement/SEA-001/question-studio-review-v1.ts";
 import { withSea001SetupAndClues } from "../reasoning-v1/topics/SeatingArrangement/SEA-001/setup-and-clues-v1.ts";
 import {
+  generateSeatingQuestionStudioBatchV2,
+  isSeatingQuestionStudioRequestV2,
+} from "../reasoning-v1/topics/SeatingArrangement/question-studio-v2.ts";
+import {
   generateLogicPuzzleQuestionStudioBatch,
   isLogicPuzzleQuestionStudioRequest,
   listLogicPuzzleQuestionStudioPackages,
@@ -552,7 +556,8 @@ function generateWorProductionBatch(
   });
 }
 
-async function generateSea001QuestionStudioQuestions(request: SharedQuestionStudioGenerationRequest) {
+/** The earlier frozen SEA-001 pool, kept for its own tests; Question Studio now serves seating from V2. */
+export async function generateSea001LegacyQuestionStudioQuestions(request: SharedQuestionStudioGenerationRequest) {
   const language = normalizeSeaLanguage(request.language);
   const difficulty = normalizeSeaDifficulty(request.difficulty);
   return withSea001SetupAndClues(previewSea001QuestionStudioReview({
@@ -662,8 +667,11 @@ export async function generateQuestion(request: SharedQuestionStudioGenerationRe
   if (isWor001QuestionStudioRequest(request)) {
     return generateWor001QuestionStudioQuestions(request);
   }
-  if (isSea001QuestionStudioRequest(request as Readonly<Record<string, unknown>>)) {
-    return generateSea001QuestionStudioQuestions(request);
+  if (
+    isSea001QuestionStudioRequest(request as Readonly<Record<string, unknown>>)
+    && isSeatingQuestionStudioRequestV2(request as Readonly<Record<string, unknown>>)
+  ) {
+    return generateSeatingQuestionStudioBatchV2(request as Readonly<Record<string, unknown>>);
   }
   if (isLogicPuzzleQuestionStudioRequest(request)) {
     return generateLogicPuzzleQuestionStudioBatch(request);
