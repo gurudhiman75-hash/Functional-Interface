@@ -101,7 +101,7 @@ function generateSidesFromInterior(seed: string): Phase3PrototypeQuestion {
   const optionSet = buildOptions(expected, [
     { text: String(state.exterior), misconceptionId: "USED_INTERIOR_AS_EXTERIOR", rationale: "Confuses the converted exterior angle with the side count." },
     { text: String(Math.max(3, state.n - 3)), misconceptionId: "ARBITRARY_SIDE_COUNT_OFFSET", rationale: "Chooses a nearby side count without solving from the interior angle." },
-    { text: String(360 / Math.max(1, state.interior)), misconceptionId: "USED_INTERIOR_DIRECTLY", rationale: "Divides 360° by the interior angle instead of first finding the exterior angle." },
+    { text: String(state.n * 2), misconceptionId: "DOUBLED_SIDE_COUNT", rationale: "Mixes the 360° total with the 180° straight angle, which doubles the side count." },
   ], seed);
   return finalizePhase3Question({
     cpId: CP_ID, temporaryPrototypeId: "GEO-TMP-CP009-N-FROM-INTERIOR-V1", solveMode: "findRegularPolygonSideCountFromInterior", difficulty: "Medium", seed,
