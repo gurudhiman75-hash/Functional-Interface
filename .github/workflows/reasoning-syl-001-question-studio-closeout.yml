@@ -34,6 +34,7 @@ jobs:
           --module ESNext --moduleResolution Bundler
           src/reasoning-v1/topics/Syllogism/SYL-001/runtime/generator-v5.ts
           src/reasoning-v1/topics/Syllogism/SYL-001/question-studio-integration.ts
+          src/reasoning-v1/topics/Syllogism/SYL-001/exam-v2/index.ts
           src/reasoning-v1/topics/Venn-Diagrams/VEN-001/logical-venn-renderer.ts
       - name: Run Logical Venn reusable renderer audit
         working-directory: artifacts/api-server
@@ -50,6 +51,9 @@ jobs:
       - name: Run SYL-001 containment-direction audit
         working-directory: artifacts/api-server
         run: pnpm dlx tsx src/reasoning-v1/topics/Syllogism/SYL-001/runtime/learner-v5-directional-containment-audit.test.ts
+      - name: Re-solve every SYL-001 exam-standard question from its printed text
+        working-directory: artifacts/api-server
+        run: pnpm dlx tsx src/reasoning-v1/topics/Syllogism/SYL-001/exam-v2/syl-exam-v2.test.ts
       - name: Run SYL-001 post-closure audit
         working-directory: artifacts/api-server
         run: pnpm dlx tsx src/reasoning-v1/topics/Syllogism/SYL-001/syl-001-post-closure-audit-20261003.test.ts
