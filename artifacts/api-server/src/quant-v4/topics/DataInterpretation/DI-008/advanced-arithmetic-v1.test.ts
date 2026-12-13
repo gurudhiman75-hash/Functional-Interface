@@ -34,7 +34,10 @@ for(let i=0;i<360;i++){
     assert(!/\bCase [A-E]\b/u.test(q.stem+" "+set.stimulus.title),`${seed}: generic case label leaked`);
     assert(!/Using the rule shown|learner-visible data/iu.test(q.explanation.steps.join(" ")),`${seed}: explanation is generic rather than calculative`);
     if(q.kind==="ROW_DERIVED_VALUE" || q.kind==="MAXIMUM_DERIVED_VALUE") assert(/[×÷=]/u.test(q.explanation.steps.join(" ")),`${seed}: derived-value explanation does not show arithmetic`);
-  if(set.stimulus.domain==="MIXTURE_ALLIGATION"){assert(/amount of pure component/iu.test(q.stem),`${seed}: mixture stem does not use natural quantity wording`);assert(!/pure component amount/iu.test(q.stem),`${seed}: formula-like mixture wording leaked`);}
+  if(set.stimulus.domain==="MIXTURE_ALLIGATION"){assert(/pure milk/iu.test(q.stem),`${seed}: mixture stem does not name the pure milk`);assert(!/pure component/iu.test(q.stem),`${seed}: formula-like mixture wording leaked`);}
+    assert(q.stem.trim().endsWith("?"),`${seed}: stem is not a question`);
+    assert(q.explanation.steps[q.explanation.steps.length-1]!.includes(q.answer),`${seed}: last step does not state the answer`);
+    assert(!/\b(Team|Route|Partner|Container|Loan|Group) [A-E]\b/u.test(q.stem),`${seed}: letter label leaked`);
     assert(q.explanation.steps.length>0);
   }
 }

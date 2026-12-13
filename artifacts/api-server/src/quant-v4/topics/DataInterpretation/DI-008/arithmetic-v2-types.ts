@@ -40,6 +40,8 @@ export type Di008V2Stimulus = Readonly<{
   rowLabel: string;
   rows: readonly Di008V2Row[];
   currency: "INR";
+  years?: Readonly<{ previous: number; current: number }>;
+  columnLabels?: Readonly<{ unitsPrevious: string; unitsCurrent: string; costPerUnit: string; sellingPricePerUnit: string }>;
 }>;
 
 export type Di008V2Option = Readonly<{
@@ -83,7 +85,7 @@ export type Di008V2QuestionSet = Readonly<{
   packageId: "DI-008";
   setId: string;
   seed: string;
-  language: "en";
+  language: "en" | "hi" | "pa";
   examProfile: Di008V2ExamProfile;
   optionCount: 5;
   setDifficulty: "MIXED_ARITHMETIC_DI_V2";

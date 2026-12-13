@@ -127,9 +127,9 @@ for (let seedIndex = 1; seedIndex <= 160; seedIndex += 1) {
 }
 
 assert(contexts.size === allContexts.length, "DI-008 V2 covered only " + contexts.size + "/" + allContexts.length + " contexts.");
-assert(allLearnerLabels.size === 144, "DI-008 V2 exercised only " + allLearnerLabels.size + "/144 configured learner-facing object labels.");
+assert(allLearnerLabels.size === 96, "DI-008 V2 exercised only " + allLearnerLabels.size + "/96 configured learner-facing object labels.");
 for (const context of allContexts) {
-  assert(labelsByContext.get(context)!.size === 24, context + " exercised only " + labelsByContext.get(context)!.size + "/24 configured object labels.");
+  assert(labelsByContext.get(context)!.size === 16, context + " exercised only " + labelsByContext.get(context)!.size + "/16 configured object labels.");
 }
 assert(stateFingerprints.size >= 150, "DI-008 V2 produced only " + stateFingerprints.size + " distinct mathematical states.");
 assert(orderFingerprints.size >= 60, "DI-008 V2 produced only " + orderFingerprints.size + " question-order signatures.");

@@ -28,6 +28,7 @@ const NATIVE_DI005 = new Set<unknown>([
   generateDi005DonutSet,
   generateDi005ComparativePieSet,
   generateDi006AdvancedCaseletSet,
+  generateDi008AdvancedArithmeticSet,
 ]);
 const generators: Array<(input: { seed: string; language?: "en" | "hi" | "pa" }) => any> = [
   generateDi005FullyVisibleSet,

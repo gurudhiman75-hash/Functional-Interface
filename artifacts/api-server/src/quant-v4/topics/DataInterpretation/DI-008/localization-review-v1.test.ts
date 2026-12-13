@@ -50,8 +50,8 @@ for (let seedIndex = 1; seedIndex <= 160; seedIndex += 1) {
   }
 }
 
-assert(sourceLabels.size === 144, `Source sweep exposed ${sourceLabels.size}/144 DI-008 labels.`);
-assert(Object.keys(DI008_LOCALIZATION_LABELS).length === 144, "Localization dictionary must contain exactly 144 object labels.");
+assert(sourceLabels.size === 96, `Source sweep exposed ${sourceLabels.size}/96 DI-008 labels.`);
+assert(Object.keys(DI008_LOCALIZATION_LABELS).length === 96, "Localization dictionary must contain exactly 96 object labels.");
 
 for (const sourceLabel of sourceLabels) {
   const pair = DI008_LOCALIZATION_LABELS[sourceLabel];
