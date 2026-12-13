@@ -102,11 +102,17 @@ function scaledRoot(seed: number, k: number) {
   return BigInt(12 + (seed % 25));
 }
 
-function withBoostedExponents(factors: readonly FactorPair[], k: number, seed: number) {
-  return factors.map(([prime, exponent], index) => {
-    const boost = 1 + ((seed + index) % 2);
-    return [prime, exponent + boost * k] as const;
-  });
+function examFactors(factors: readonly FactorPair[], k: number, seed: number) {
+  // Removing whole groups of k factors preserves the required multiplier
+  // and divisor. Keep a complete group so the largest power is not just 1.
+  const compact = factors.map(([prime, e]) => [prime, e % k || k] as const);
+  if (compact.some(([, e]) => e === k)) return compact;
+  for (let i = 0; i < factors.length; i++) {
+    const choice = (seed + i) % factors.length;
+    const candidate = compact.map(([prime, e], index) => [prime, index === choice ? e + k : e] as const);
+    if (product(candidate) <= 810000n) return candidate;
+  }
+  return compact;
 }
 
 function nearbyNonPower(perfect: bigint, offset: number) {
@@ -218,7 +224,7 @@ export function applyNumCp012ExamDepthOverlay<T extends OverlayInput>(input: T, 
 
   if (prototype === "NUM-CP012-PROT-003" || prototype === "NUM-CP012-PROT-004") {
     const k = num(s, "k");
-    const factors = withBoostedExponents(pairs(s), k, input.seed);
+    const factors = examFactors(pairs(s), k, input.seed);
     const n = product(factors);
     if (prototype.endsWith("003")) {
       const multiplierFactors = factors
@@ -258,7 +264,7 @@ export function applyNumCp012ExamDepthOverlay<T extends OverlayInput>(input: T, 
 
   if (prototype === "NUM-CP012-PROT-006") {
     const k = num(s, "k");
-    const factors = withBoostedExponents(pairs(s), k, input.seed + 5);
+    const factors = examFactors(pairs(s), k, input.seed + 5);
     const n = product(factors);
     const kept = factors
       .map(([prime, exponent]) => [prime, Math.floor(exponent / k) * k] as const)
@@ -285,8 +291,8 @@ export function applyNumCp012ExamDepthOverlay<T extends OverlayInput>(input: T, 
 
   if (prototype === "NUM-CP012-PROT-007") {
     const k = num(s, "k");
-    const first = scaledRoot(input.seed + 3, k);
-    const span = BigInt(18 + (input.seed % 17));
+    const first = BigInt(k === 2 ? 98 + (input.seed % 34) : 19 + (input.seed % 7));
+    const span = BigInt(3 + (input.seed % (k === 2 ? 14 : 8)));
     const last = first + span;
     const previous = pow(first - 1n, k);
     const firstPower = pow(first, k);
@@ -429,7 +435,7 @@ export function applyNumCp012ExamDepthOverlay<T extends OverlayInput>(input: T, 
 
   if (prototype === "NUM-CP012-PROT-012") {
     const k = num(s, "k");
-    const factors = withBoostedExponents(pairs(s), k, input.seed + 7);
+    const factors = examFactors(pairs(s), k, input.seed + 7);
     const n = product(factors);
     const missing = factors
       .map(([prime, exponent]) => [prime, (k - exponent % k) % k] as const)

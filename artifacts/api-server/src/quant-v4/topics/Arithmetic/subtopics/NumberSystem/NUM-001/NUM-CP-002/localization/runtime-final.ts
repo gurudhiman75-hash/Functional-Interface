@@ -391,6 +391,11 @@ function polishQl165(q: NumCp002LocalizedQuestion, locale: NumCp002TranslatedLoc
 
 function editorialSurface(q: NumCp002LocalizedQuestion, locale: NumCp002TranslatedLocale): EditorialSurface {
   switch (q.permanentQlId) {
+    case "NUM-QL-146": return {
+      concept: tx(locale,
+        "मिश्र भिन्न बनाने के लिए अंश को हर से भाग दें। भागफल पूरा भाग है और शेष नया अंश है। उलटे सवाल में पूरे भाग को हर से गुणा करके अंश जोड़ें। हर वही रहेगा।",
+        "ਮਿਸ਼ਰਤ ਭਿੰਨ ਬਣਾਉਣ ਲਈ ਅੰਸ਼ ਨੂੰ ਹਰ ਨਾਲ ਵੰਡੋ। ਭਾਗਫਲ ਪੂਰਾ ਹਿੱਸਾ ਹੈ ਤੇ ਬਾਕੀ ਨਵਾਂ ਅੰਸ਼ ਹੈ। ਉਲਟੇ ਸਵਾਲ ਵਿੱਚ ਪੂਰੇ ਹਿੱਸੇ ਨੂੰ ਹਰ ਨਾਲ ਗੁਣਾ ਕਰਕੇ ਅੰਸ਼ ਜੋੜੋ। ਹਰ ਉਹੀ ਰਹੇਗਾ।"),
+    };
     case "NUM-QL-148": return polishQl148(q, locale);
     case "NUM-QL-149": return polishQl149(q, locale);
     case "NUM-QL-150": return polishQl150(q, locale);

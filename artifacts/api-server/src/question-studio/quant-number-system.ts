@@ -1,3 +1,5 @@
+import { translateOption as translateDigitOption } from "../quant-v4/topics/Arithmetic/subtopics/NumberSystem/NUM-001/NUM-CP-003/localization/runtime";
+import { editNumberSystemQuestion } from "./quant-number-system-paper";
 import { createHash } from "node:crypto";
 import type { QuestionStudioGenerationRequest, QuestionStudioGenerationResult } from "./engine-types";
 import { composeNumberSystemExplanation } from "./quant-number-system-explain";
@@ -127,42 +129,88 @@ export async function generateNumberSystemEngineBatch(request: QuestionStudioGen
     if (!["NUM-001", "NUM-002"].includes(packageId)) throw new Error(`Unknown Number System package ${packageId}`);
     const selected = allocations.filter(entry => entry.packageId === packageId && (!explicitCp || entry.cpId === explicitCp));
     if (owner && owner.packageId !== packageId || !selected.length) throw new Error("Number System package/CP/QL ownership mismatch");
-    const pool = explicitQl ? [explicitQl] : selected.flatMap(qls);
     const batchSeed = request.seed ?? "number-system-unified-review-v1";
+    // Direct package requests also visit every CP before repeating one. Rotate
+    // the starting QL so profiled single-CP requests do not always get QL #1.
+    const offset = (id: string, size: number) =>
+      createHash("sha256").update(batchSeed + ":" + id).digest().readUInt32BE(0) % size;
+    const start = offset(packageId, selected.length);
     const questions: Record<string, any>[] = [];
-    for (let index = 0; index < count; index++) {
-      const qlId = pool[index % pool.length]!;
-      const cp = allocations.find(entry => qls(entry).includes(qlId as any))!.cpId;
-      const cpNumber = Number(cp.slice(-3));
-      const seed = `${batchSeed}:${index}`;
-      const numericSeed = createHash("sha256").update(seed).digest().readUInt32BE(0) % 240 + 1;
-      const input = {questionLanguageId: qlId, seed: numericSeed, locale: language === "hi" ? "hi-IN" : "pa-IN"} as any;
-      if (cpNumber === 1 || language === "en" && [3,4].includes(cpNumber)) {
-        const result = await generateNum001EngineBatch({...request, packageId: "NUM-001", canonicalProblemId: cp, questionLanguageId: qlId, seed, count: 1, difficulty: undefined});
-        questions.push(finalizeDelivered({...result!.questions[0], sourceMathematicalState: (result!.questionPackages as any[])[0].hiddenState, qlId, permanentQlId: qlId, questionLanguageId: qlId, canonicalProblemId: cp, checkpointId: cp, stem: result!.questions[0].stem ?? result!.questions[0].text}, language));
-      } else if (cpNumber >= 8) {
-        const provider = checkpointProviders[cpNumber]!;
-        const result = await provider({...request, packageId: "NUM-002", canonicalProblemId: cp, questionLanguageId: qlId, seed, count: 1, difficulty: undefined});
-        questions.push(finalizeDelivered({...result.questions[0], sourceMathematicalState: result.questions[0].proceduralLogic ?? result.questionPackages[0].hiddenState, qlId, permanentQlId: qlId, questionLanguageId: qlId, canonicalProblemId: cp, checkpointId: cp, stem: result.questions[0].stem ?? result.questions[0].text}, language));
-      } else {
-        let source: any;
-        if (cpNumber === 2) source = language === "en" ? runNumCp002PermanentPipeline(input) : runNumCp002LocalizedFinalPipeline(input);
-        if (cpNumber === 3 || cpNumber === 4) {
-          // Native review must use the exact source state selected by approved English delivery.
-          const english = await generateNum001EngineBatch({...request, packageId: "NUM-001", canonicalProblemId: cp,
-            questionLanguageId: qlId, language: "en", seed, count: 1, difficulty: undefined});
-          const authority = (english!.questionPackages as any[])[0];
-          source = cpNumber === 3
-            ? runNumCp003LocalizedFinalV2ForQl(qlId as any, authority.seed, language as any)
-            : runNumCp004LocalizedReviewFinalForQl(qlId as any, authority.seed, language as any);
-        }
-        if (cpNumber === 5) source = language === "en" ? runNumCp005PermanentPipeline(input) : generateNumCp005LocalizedQuestion(input);
-        if (cpNumber === 6) source = language === "en" ? runNumCp006PermanentPipeline(input) : generateNumCp006LocalizedQuestion(input);
-        if (cpNumber === 7) source = language === "en" ? runNumCp007PermanentPipeline(input) : generateNumCp007LocalizedQuestion(input);
-        questions.push(normalizeQuestion(source, packageId, cp, language, seed));
+    // Spread neighbouring skills out while visiting every QL once per cycle.
+    const decks = new Map(selected.map(entry => {
+      const cp = entry.cpId;
+      const deck = Array.from({length: entry.permanentQlCount}, (_, i) => formatNumberSystemQlId(entry.firstQlNumber + i));
+      for (let i = deck.length - 1; i > 0; i--) {
+        const j = offset(cp + ":" + i, i + 1);
+        [deck[i], deck[j]] = [deck[j]!, deck[i]!];
       }
+      return [cp, deck] as const;
+    }));
+    const visits = new Map<string, number>();
+    for (let index = 0; index < count; index++) {
+      const entry = owner ?? selected[(start + index) % selected.length]!;
+      const cp = entry.cpId;
+      const deck = decks.get(cp)!;
+      const qlId = explicitQl ?? deck[Math.floor(index / selected.length) % deck.length]!;
+      const cpNumber = Number(cp.slice(-3));
+      const draw = async (seed: string): Promise<Record<string, any>> => {
+        const numericSeed = createHash("sha256").update(seed).digest().readUInt32BE(0) % 240 + 1;
+        const input = {questionLanguageId: qlId, seed: numericSeed, locale: language === "hi" ? "hi-IN" : "pa-IN"} as any;
+        if (cpNumber === 1 || language === "en" && [3,4].includes(cpNumber)) {
+          const result = await generateNum001EngineBatch({...request, packageId: "NUM-001", canonicalProblemId: cp, questionLanguageId: qlId, seed, count: 1, difficulty: undefined});
+          return finalizeDelivered({...result!.questions[0], sourceMathematicalState: (result!.questionPackages as any[])[0].hiddenState, qlId, permanentQlId: qlId, questionLanguageId: qlId, canonicalProblemId: cp, checkpointId: cp, stem: result!.questions[0].stem ?? result!.questions[0].text}, language);
+        } else if (cpNumber >= 8) {
+          const provider = checkpointProviders[cpNumber]!;
+          const result = await provider({...request, packageId: "NUM-002", canonicalProblemId: cp, questionLanguageId: qlId, seed, count: 1, difficulty: undefined});
+          return finalizeDelivered({...result.questions[0], sourceMathematicalState: result.questions[0].proceduralLogic ?? result.questionPackages[0].hiddenState, qlId, permanentQlId: qlId, questionLanguageId: qlId, canonicalProblemId: cp, checkpointId: cp, stem: result.questions[0].stem ?? result.questions[0].text}, language);
+        } else {
+          let source: any;
+          if (cpNumber === 2) source = language === "en" ? runNumCp002PermanentPipeline(input) : runNumCp002LocalizedFinalPipeline(input);
+          if (cpNumber === 3 || cpNumber === 4) {
+            // Native review must use the exact source state selected by approved English delivery.
+            const english = await generateNum001EngineBatch({...request, packageId: "NUM-001", canonicalProblemId: cp,
+              questionLanguageId: qlId, language: "en", seed, count: 1, difficulty: undefined});
+            const authority = (english!.questionPackages as any[])[0];
+            source = cpNumber === 3
+              ? runNumCp003LocalizedFinalV2ForQl(qlId as any, authority.seed, language as any)
+              : runNumCp004LocalizedReviewFinalForQl(qlId as any, authority.seed, language as any);
+            if (qlId === "NUM-QL-016") {
+              // The source has five sufficiency labels. A four-option exam drops one
+              // distractor. Use the same labels and positions in every language.
+              const base = english!.questions[0]!;
+              const options = (base.options as string[]).map(value => translateDigitOption(value, language as "hi" | "pa"));
+              if (options[Number(base.correctIndex)] !== source.canonicalAnswer) throw new Error("NUM-QL-016 answer drift");
+              source = { ...source, options, correctIndex: base.correctIndex };
+            }
+          }
+          if (cpNumber === 5) source = language === "en" ? runNumCp005PermanentPipeline(input) : generateNumCp005LocalizedQuestion(input);
+          if (cpNumber === 6) source = language === "en" ? runNumCp006PermanentPipeline(input) : generateNumCp006LocalizedQuestion(input);
+          if (cpNumber === 7) source = language === "en" ? runNumCp007PermanentPipeline(input) : generateNumCp007LocalizedQuestion(input);
+          return normalizeQuestion(source, packageId, cp, language, seed);
+        }
+      };
+      // Use the mathematical state, since different wording or shuffled choices
+      // can conceal a repeat. Bound retries for small or fixed problem pools.
+      let chosen: Record<string, any> | undefined;
+      let key = "";
+      let leastSeen = Infinity;
+      for (let attempt = 0; attempt < 10; attempt++) {
+        const seed = batchSeed + ":" + index + (attempt ? ":retry:" + attempt : "");
+        const candidate = await draw(seed);
+        const stateKey = qlId + ":" + JSON.stringify(candidate.sourceMathematicalState,
+          (_, value) => typeof value === "bigint" ? String(value) : value);
+        const seen = visits.get(stateKey) ?? 0;
+        if (seen < leastSeen) {
+          chosen = candidate;
+          key = stateKey;
+          leastSeen = seen;
+          if (!seen) break;
+        }
+      }
+      visits.set(key, leastSeen + 1);
+      questions.push(chosen!);
     }
-    return {questions, generationContext: {engineId: "quant-v4", packageId, count, language, seed: batchSeed, difficultyFilterApplied: false, ...locks}};
+    return {questions: questions.map(q => editNumberSystemQuestion(q, language as "en" | "hi" | "pa")), generationContext: {engineId: "quant-v4", packageId, count, language, seed: batchSeed, difficultyFilterApplied: false, ...locks}};
   } catch (error) { throw Object.assign(error instanceof Error ? error : new Error(String(error)), {statusCode: 400, code: "NUMBER_SYSTEM_REQUEST_INVALID"}); }
 }
 

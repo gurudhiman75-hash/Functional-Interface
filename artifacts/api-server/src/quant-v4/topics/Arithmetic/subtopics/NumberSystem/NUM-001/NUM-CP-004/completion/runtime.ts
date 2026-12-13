@@ -328,7 +328,7 @@ function generateClassification(seed: number): NumCp004RetainedQuestion {
   let value: number;
   if (classIndex === 0) value = 1;
   else if (classIndex === 1) value = seed % 2 === 0 ? 0 : -randomInt(rng, 2, 80);
-  else if (classIndex === 2) value = nextPrime(10 + seed * 3);
+  else if (classIndex === 2) value = nextPrime(10 + ((seed * 3) % 157));
   else value = pick(rng, [4, 6, 8, 9, 10, 12, 15, 21, 25, 27]) + 2 * Math.floor(seed / 10);
   const canonicalAnswer = value === 1
     ? "UNIT"
@@ -364,7 +364,7 @@ function generateClassification(seed: number): NumCp004RetainedQuestion {
 function intervalState(seed: number): { lower: number; upper: number } {
   const edge = (seed - 1) % 5;
   if (edge === 0) {
-    let prime = nextPrime(20 + seed * 3);
+    let prime = nextPrime(20 + ((seed * 3) % 157));
     let following = nextPrime(prime);
     while (following - prime < 4) {
       prime = following;
@@ -373,8 +373,8 @@ function intervalState(seed: number): { lower: number; upper: number } {
     return { lower: prime + 1, upper: following - 1 };
   }
   if (edge === 1) {
-    const prime = nextPrime(20 + seed * 5);
-    return { lower: prime, upper: prime };
+    const prime = nextPrime(20 + ((seed * 5) % 157));
+    return { lower: prime - 1, upper: nextPrime(prime) - 1 };
   }
   const lower = 5 + ((seed * 11) % 120);
   return { lower, upper: lower + 8 + (seed % 10) };
@@ -446,17 +446,17 @@ function generateAdjacentPrime(seed: number): NumCp004RetainedQuestion {
   let answer: number;
   let hiddenState: Record<string, unknown>;
   if (direction === 0) {
-    const value = 20 + seed * 4;
+    const value = 20 + ((seed * 4) % 157);
     answer = nextPrime(value);
     stem = `What is the smallest prime strictly greater than ${value}?`;
     hiddenState = { mode: "ADJACENT_PRIME", direction: "NEXT", value };
   } else if (direction === 1) {
-    const value = 30 + seed * 4;
+    const value = 30 + ((seed * 4) % 157);
     answer = previousPrime(value);
     stem = `What is the greatest prime strictly less than ${value}?`;
     hiddenState = { mode: "ADJACENT_PRIME", direction: "PREVIOUS", value };
   } else {
-    const lower = 10 + seed * 3;
+    const lower = 10 + ((seed * 3) % 157);
     const upper = lower + 20;
     const primes = primesInInterval(lower, upper);
     const useLeast = direction === 2;
@@ -489,7 +489,7 @@ function generateAdjacentPrime(seed: number): NumCp004RetainedQuestion {
 }
 
 function uniqueDigitRangeState(seed: number): { prime: number; lower: number; upper: number; sum: number } {
-  let prime = nextPrime(20 + seed * 9);
+  let prime = nextPrime(20 + ((seed * 9) % 157));
   for (let attempt = 0; attempt < 100; attempt += 1) {
     const lower = Math.max(2, prime - 4 - (seed % 3));
     const upper = prime + 4 + ((seed + 1) % 3);
@@ -528,7 +528,7 @@ function generateDigitRangePrime(seed: number): NumCp004RetainedQuestion {
 }
 
 function generatePrimeClaim(seed: number): NumCp004RetainedQuestion {
-  const prime = nextPrime(20 + seed * 5);
+  const prime = nextPrime(10 + ((seed * 5) % 113));
   const composite = prime * 2;
   const claims = [
     { text: `${prime} is prime.`, kind: "IS_PRIME", value: prime },
@@ -561,13 +561,25 @@ function generatePrimeClaim(seed: number): NumCp004RetainedQuestion {
 
 function factorState(seed: number): PrimePower[] {
   const rng = createRng(seed, "FACTOR_STATE");
-  const support = 2 + ((seed - 1) % 3);
-  const primes = [...SMALL_PRIMES.slice(0, 8)];
+  // Choose distinct bases and powers independently. Keep products small
+  // enough to factor by hand, including the five-prime cases.
+  const support = randomInt(rng, 2, 5);
+  const primes = [...SMALL_PRIMES.slice(0, support >= 4 ? 6 : 8)];
   const factors: PrimePower[] = [];
   for (let index = 0; index < support; index += 1) {
     const prime = primes.splice(randomInt(rng, 0, primes.length - 1), 1)[0]!;
-    const exponent = 1 + ((seed + index) % 3);
-    factors.push({ prime, exponent });
+    factors.push({ prime, exponent: 1 });
+  }
+  let product = multiplyPrimePowers(factors);
+  for (let i = 0; i < factors.length; i++) {
+    const prime = factors[i]!.prime;
+    const target = randomInt(rng, 1, prime <= 5 ? 5 : 3);
+    let exponent = 1;
+    while (exponent < target && product * prime <= 100_000) {
+      product *= prime;
+      exponent++;
+    }
+    factors[i] = { prime, exponent };
   }
   return factors.sort((a, b) => a.prime - b.prime);
 }
@@ -852,7 +864,7 @@ function generateMissingExponent(seed: number): NumCp004RetainedQuestion {
 }
 
 function generateCoprimePair(seed: number): NumCp004RetainedQuestion {
-  const a = 6 + seed;
+  const a = 6 + (seed % 47);
   const coprime = nextPrime(a + 2);
   const pairs: [number, number][] = [
     [a, coprime],
@@ -888,7 +900,7 @@ function coprimeCandidateState(seed: number): { fixed: number; candidates: numbe
   const p = SMALL_PRIMES[1 + (seed % 4)]!;
   const q = SMALL_PRIMES[5 + (seed % 4)]!;
   const fixed = p * q;
-  const start = 2 + seed;
+  const start = 2 + (seed % 47);
   const candidates = Array.from({ length: 8 }, (_, index) => start + index);
   const valid = candidates.filter((candidate) => gcdCanonical(fixed, candidate) === 1);
   return { fixed, candidates, valid };
@@ -951,7 +963,7 @@ function generateCoprimeUnknown(seed: number): NumCp004RetainedQuestion {
   const p = SMALL_PRIMES[1 + (seed % 4)]!;
   const q = SMALL_PRIMES[6 + (seed % 4)]!;
   const fixed = p * q;
-  const good = nextPrime(fixed + seed);
+  const good = nextPrime(fixed + (seed % 47));
   const candidates = [good, p * (2 + seed % 5), q * (3 + seed % 5), fixed + p];
   const answer = String(good);
   return buildQuestion({
@@ -982,15 +994,15 @@ function coprimeTriple(seed: number): {
 } {
   const topology = (seed - 1) % 3;
   if (topology === 0) {
-    const m = 5 + seed;
+    const m = 5 + (seed % 47);
     return { values: [m, m + 1, 2 * m + 1], className: "Pairwise and collectively co-prime" };
   }
   if (topology === 1) {
-    const m = 3 + seed;
+    const m = 3 + (seed % 47);
     return { values: [2 * m, 2 * (m + 1), 2 * m + 1], className: "Collectively but not pairwise co-prime" };
   }
   const factor = [2, 3, 5][seed % 3]!;
-  const m = 3 + seed;
+  const m = 3 + (seed % 47);
   return { values: [factor * m, factor * (m + 1), factor * (m + 2)], className: "Not collectively co-prime" };
 }
 
@@ -1021,7 +1033,7 @@ function generateCoprimeClassification(seed: number): NumCp004RetainedQuestion {
 }
 
 function generateCoprimeClaim(seed: number): NumCp004RetainedQuestion {
-  const a = 10 + seed;
+  const a = 10 + (seed % 47);
   const b = a + 1;
   const c = 6 * (seed + 2);
   const d = 9 * (seed + 2);
@@ -1055,7 +1067,7 @@ function generateCoprimeClaim(seed: number): NumCp004RetainedQuestion {
 }
 
 function generatePrimePair(seed: number): NumCp004RetainedQuestion {
-  const first = nextPrime(10 + seed * 5);
+  const first = nextPrime(10 + ((seed * 5) % 157));
   const second = nextPrime(first);
   const relation = ["SUM", "DIFFERENCE", "PRODUCT"][(seed - 1) % 3] as "SUM" | "DIFFERENCE" | "PRODUCT";
   const target = relation === "SUM"
@@ -1089,7 +1101,7 @@ function generatePrimePair(seed: number): NumCp004RetainedQuestion {
 }
 
 function generatePrimeTriple(seed: number): NumCp004RetainedQuestion {
-  const first = nextPrime(10 + seed * 7);
+  const first = nextPrime(10 + ((seed * 7) % 157));
   const second = nextPrime(first);
   const third = nextPrime(second);
   const sum = first + second + third;
@@ -1120,7 +1132,7 @@ function generatePrimeTriple(seed: number): NumCp004RetainedQuestion {
 
 function generateLeastPrimeDivisor(seed: number): NumCp004RetainedQuestion {
   const p = SMALL_PRIMES[seed % 6]!;
-  const q = nextPrime(p + 4 + seed);
+  const q = nextPrime(p + 4 + (seed % 47));
   const value = p * q * (seed % 4 === 0 ? p : 1);
   const factors = factoriseCanonical(value);
   const answer = factors[0]!.prime;
@@ -1152,11 +1164,11 @@ function generateExpressionPrimeDivisor(seed: number): NumCp004RetainedQuestion 
   const listed = [2, 3, 5, 7].map((prime, index) => SMALL_PRIMES[(seed + index) % 8]!) as [number, number, number, number];
   const chosenIndex = (seed - 1) % 4;
   const chosen = listed[chosenIndex]!;
-  let multiplier = nextPrime(50 + seed * 5);
+  let multiplier = nextPrime(50 + ((seed * 5) % 157));
   while (listed.includes(multiplier as never)) multiplier = nextPrime(multiplier);
   const expressionValue = chosen * multiplier;
-  const a = expressionValue - seed;
-  const b = seed;
+  const b = 1 + (seed % 37);
+  const a = expressionValue - b;
   const correct = String(chosen);
   const wrongs = listed.filter((value) => value !== chosen).map((value) => ({
     value: String(value),
@@ -1182,7 +1194,7 @@ function generateExpressionPrimeDivisor(seed: number): NumCp004RetainedQuestion 
 }
 
 function generateFeasibility(seed: number): NumCp004RetainedQuestion {
-  const prime = nextPrime(10 + seed * 3);
+  const prime = nextPrime(10 + ((seed * 3) % 157));
   const possible = `A positive integer can have exactly one distinct prime factor, for example ${prime}^2.`;
   const claims = [
     possible,
@@ -1215,7 +1227,7 @@ function generateFeasibility(seed: number): NumCp004RetainedQuestion {
 function generateFactorTree(seed: number): NumCp004RetainedQuestion {
   const p = SMALL_PRIMES[seed % 6]!;
   const q = SMALL_PRIMES[6 + (seed % 5)]!;
-  const r = nextPrime(q + seed);
+  const r = nextPrime(q + (seed % 47));
   const missing = p * q;
   const root = missing * r;
   return buildQuestion({
@@ -1243,7 +1255,7 @@ function generateFactorTree(seed: number): NumCp004RetainedQuestion {
 }
 
 function generateDataSufficiency(seed: number): NumCp004RetainedQuestion {
-  const first = nextPrime(10 + seed * 5);
+  const first = nextPrime(10 + ((seed * 5) % 157));
   const candidates = [first, nextPrime(first), nextPrime(nextPrime(first)), nextPrime(nextPrime(nextPrime(first)))];
   const classIndex = (seed - 1) % 4;
   let statementI: number[];
@@ -1309,7 +1321,7 @@ function generatePrimeAdjustment(seed: number): NumCp004RetainedQuestion {
   let value: number;
   if (seed % 4 === 0) value = tieCenters[(seed / 4 - 1) % tieCenters.length]!;
   else {
-    value = 20 + seed * 3;
+    value = 20 + ((seed * 3) % 157);
     while (isPrimeCanonical(value)) value += 1;
   }
   const adjustments = nearestPrimeAdjustments(value, isPrimeCanonical);

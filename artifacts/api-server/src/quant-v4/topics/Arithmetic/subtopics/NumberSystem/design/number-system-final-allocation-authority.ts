@@ -17,8 +17,8 @@ export interface NumberSystemFinalCheckpointAllocation {
  *
  * The order is permanent identity order, not CP-number order. CP-003/004 were
  * implemented first, followed by CP-005/006/007, then CP-001/002, and finally
- * CP-008..014. This ordering is intentional because it allows a direct proof
- * that NUM-QL-001..NUM-QL-253 contain no gap or overlap.
+ * CP-008..015. This ordering is intentional because it allows a direct proof
+ * that NUM-QL-001..NUM-QL-259 contain no gap or overlap.
  */
 export const NUMBER_SYSTEM_FINAL_CHECKPOINT_ALLOCATIONS = Object.freeze([
   Object.freeze({ cpId: "NUM-CP-003", packageId: "NUM-001", title: "Divisibility Rules and Missing-Digit Constraints", firstQlNumber: 1, lastQlNumber: 17, permanentQlCount: 17, frozenSolveModeCount: 7, authorityRoute: "NUM-001/NUM-CP-003/permanent/allocation.ts" }),

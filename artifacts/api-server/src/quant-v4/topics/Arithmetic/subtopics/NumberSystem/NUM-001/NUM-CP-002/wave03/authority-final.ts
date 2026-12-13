@@ -25,6 +25,23 @@ function terminating(n: number, d: number): boolean {
 }
 
 const betweenCases = [
+  { a: rational(1, 3), b: rational(2, 5), c: rational(3, 8) },
+  { a: rational(3, 7), b: rational(4, 9), c: rational(7, 16) },
+  { a: rational(4, 5), b: rational(5, 6), c: rational(9, 11) },
+  { a: rational(3, 8), b: rational(2, 5), c: rational(5, 13) },
+  { a: rational(5, 7), b: rational(3, 4), c: rational(8, 11) },
+  { a: rational(5, 9), b: rational(4, 7), c: rational(9, 16) },
+  { a: rational(7, 9), b: rational(4, 5), c: rational(11, 14) },
+  { a: rational(2, 7), b: rational(1, 3), c: rational(3, 10) },
+  { a: rational(1, 4), b: rational(2, 7), c: rational(3, 11) },
+  { a: rational(4, 9), b: rational(1, 2), c: rational(5, 11) },
+  { a: rational(3, 5), b: rational(5, 8), c: rational(8, 13) },
+  { a: rational(7, 8), b: rational(8, 9), c: rational(15, 17) },
+  { a: rational(1, 5), b: rational(1, 4), c: rational(2, 9) },
+  { a: rational(4, 7), b: rational(3, 5), c: rational(7, 12) },
+  { a: rational(7, 10), b: rational(5, 7), c: rational(12, 17) },
+  { a: rational(3, 4), b: rational(7, 9), c: rational(10, 13) },
+
   { a: rational(2, 5), b: rational(1, 2), c: rational(9, 20) },
   { a: rational(5, 8), b: rational(2, 3), c: rational(13, 20) },
   { a: rational(7, 12), b: rational(3, 5), c: rational(59, 100) },
@@ -123,6 +140,22 @@ const dsCases = [
   { d: 28, s1: "n is even", s2: "n is divisible by 7", k1: 2, k2: 7 },
   { d: 84, s1: "n is divisible by 3", s2: "n is divisible by 7", k1: 3, k2: 7 },
   { d: 84, s1: "n is divisible by 3", s2: "n is even", k1: 3, k2: 2 },
+  { d: 15, s1: "n is divisible by 3", s2: "n is even", k1: 3, k2: 2 },
+  { d: 35, s1: "n is even", s2: "n is divisible by 7", k1: 2, k2: 7 },
+  { d: 42, s1: "n is divisible by 3", s2: "n is divisible by 7", k1: 3, k2: 7 },
+  { d: 42, s1: "n is divisible by 3", s2: "n is even", k1: 3, k2: 2 },
+  { d: 24, s1: "n is divisible by 3", s2: "n is even", k1: 3, k2: 2 },
+  { d: 56, s1: "n is even", s2: "n is divisible by 7", k1: 2, k2: 7 },
+  { d: 105, s1: "n is divisible by 3", s2: "n is divisible by 7", k1: 3, k2: 7 },
+  { d: 105, s1: "n is divisible by 3", s2: "n is even", k1: 3, k2: 2 },
+  { d: 30, s1: "n is divisible by 3", s2: "n is even", k1: 3, k2: 2 },
+  { d: 70, s1: "n is even", s2: "n is divisible by 7", k1: 2, k2: 7 },
+  { d: 168, s1: "n is divisible by 3", s2: "n is divisible by 7", k1: 3, k2: 7 },
+  { d: 168, s1: "n is divisible by 3", s2: "n is even", k1: 3, k2: 2 },
+  { d: 60, s1: "n is divisible by 3", s2: "n is even", k1: 3, k2: 2 },
+  { d: 140, s1: "n is even", s2: "n is divisible by 7", k1: 2, k2: 7 },
+  { d: 210, s1: "n is divisible by 3", s2: "n is divisible by 7", k1: 3, k2: 7 },
+  { d: 210, s1: "n is divisible by 3", s2: "n is even", k1: 3, k2: 2 },
 ] as const;
 function sufficient(d: number, ks: readonly number[]): boolean {
   const outcomes = new Set<boolean>();

@@ -16,7 +16,7 @@ export const IOP_001_LOCALIZATION_FREEZE_AUTHORITY = Object.freeze({
   reviewedArchiveSha256: "9cf51849e20112f41abd8b04a3727b4bd7d28a6d5cb2cedd835512435a13b6c0" as const,
   reviewedHtmlSha256: "e90a73e7ae018290cf682952c586c8bf6649d040064391ff6e3ca9c352a60593" as const,
   reviewedJsonSha256: "eb250bfc5958b7fc9baf3a35e2ebac3e02122f37ab4cf7522c81405d4efaf3ab" as const,
-  canonicalLocalizedLearnerContentSha256: "5636b216409fa487a3cbdd41f79bdc3606c411298b266b717d51aeba3fbf2213" as const,
+  canonicalLocalizedLearnerContentSha256: "fbea78fada078f87dd9a6cbad846e284e358a0ef1e51b3401ba95546dc4eee6b" as const,
   locales: ["hi-IN", "pa-IN"] as const,
   permanentQlCount: 8 as const,
   sourceModeCount: 19 as const,

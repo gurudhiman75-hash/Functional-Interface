@@ -1,3 +1,4 @@
+import { variant } from "../../../more-stems";
 import {
   generateNumCp003RetainedQuestion,
   verifyRetainedAnswer,
@@ -100,6 +101,7 @@ export function runNumCp003PermanentPipeline(
 
   return {
     ...retained,
+    stem: variant(Number(allocation.qlId.slice(-3)), retained.hiddenState, "en", retained.stem) ?? retained.stem,
     permanentQlId: allocation.qlId,
     questionLanguageId: allocation.qlId,
     questionId: `NUM-001:${allocation.qlId}:${seed}`,

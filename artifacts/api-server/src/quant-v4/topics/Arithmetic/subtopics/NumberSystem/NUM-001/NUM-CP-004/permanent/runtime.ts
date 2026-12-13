@@ -1,3 +1,4 @@
+import { examStem } from "../../../exam-stems";
 import {
   generateNumCp004RetainedQuestion,
   verifyNumCp004RetainedAnswer,
@@ -104,7 +105,7 @@ export function runNumCp004PermanentPipeline(
 
   return {
     ...retained,
-    stem: polishNumberSystemEnglishStem(
+    stem: examStem(allocation.qlId, seed, retained.hiddenState) ?? polishNumberSystemEnglishStem(
       allocation.qlId,
       retained.stem,
       retained.hiddenState,

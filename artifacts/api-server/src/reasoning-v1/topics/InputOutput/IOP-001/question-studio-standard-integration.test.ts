@@ -43,8 +43,8 @@ for (const question of english.questions) {
   assert.equal(question.language, "en");
   assert.equal(question.examProfile, "BANKING");
   assert.equal(question.validation.examProfileApproved, true);
-  assert.match(question.sharedPrompt, /Illustration:/);
-  assert.match(question.sharedPrompt, /New Input:/);
+  assert.match(question.sharedPrompt, /^Directions: Study the following information carefully/);
+  assert.match(question.sharedPrompt, question.questionFormat === "NEW_INPUT" ? /\nNew input: / : /following is an input and the first steps/);
   assert.equal(question.options.length, 4);
   assert.equal(question.validation.exactlyOneCorrectOption, true);
   assert.equal(question.questionBankWritable, false);
@@ -70,8 +70,9 @@ for (const question of hindi.questions) {
   assert.match(question.stem, /[\u0900-\u097F]/);
   assert.match(question.explanation, /[\u0900-\u097F]/);
   assert.match(question.sharedPrompt, /नया इनपुट:/);
+  assert.equal(question.questionFormat, "NEW_INPUT");
   assert.doesNotMatch(question.stem, /Which of the following/i);
-  assert.equal(question.traceability.localizationFreezeSha256, "5636b216409fa487a3cbdd41f79bdc3606c411298b266b717d51aeba3fbf2213");
+  assert.equal(question.traceability.localizationFreezeSha256, "fbea78fada078f87dd9a6cbad846e284e358a0ef1e51b3401ba95546dc4eee6b");
 }
 
 const punjabi = generateIop001StandardQuestionStudioBatch({

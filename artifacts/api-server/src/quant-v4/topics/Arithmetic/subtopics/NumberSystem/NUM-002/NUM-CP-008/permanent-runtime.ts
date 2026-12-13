@@ -1,16 +1,17 @@
-import { NUM_CP008_PERMANENT_ALLOCATION } from "./permanent-allocation.ts";
-import { applyNumCp008EnglishExamHumanV2 } from "./english-exam-human-v2.ts";
-import { polishNumCp008EnglishExamHumanV2 } from "./english-exam-human-v2-polish.ts";
-import { applyNumCp008EnglishExplanationHumanV3 } from "./english-explanation-human-v3.ts";
-import { polishNumCp008EnglishExplanationHumanV3 } from "./english-explanation-human-v3-polish.ts";
-import { generateNumCp008Wave01ReviewFinal } from "./wave01/runtime-review-final.ts";
-import type { NumCp008Wave01PrototypeId } from "./wave01/types.ts";
-import { generateNumCp008Wave02ReviewFinal } from "./wave02/runtime-review-final.ts";
-import type { NumCp008Wave02PrototypeId } from "./wave02/types.ts";
-import { generateNumCp008Wave03Reviewed } from "./wave03/runtime-review-final.ts";
-import type { NumCp008Wave03PrototypeId } from "./wave03/types.ts";
-import { generateNumCp008Wave04Reviewed } from "./wave04/runtime-review-final.ts";
-import type { NumCp008Wave04PrototypeId } from "./wave04/types.ts";
+import { remainderStem } from "./remainder-stems";
+import { NUM_CP008_PERMANENT_ALLOCATION } from "./permanent-allocation";
+import { applyNumCp008EnglishExamHumanV2 } from "./english-exam-human-v2";
+import { polishNumCp008EnglishExamHumanV2 } from "./english-exam-human-v2-polish";
+import { applyNumCp008EnglishExplanationHumanV3 } from "./english-explanation-human-v3";
+import { polishNumCp008EnglishExplanationHumanV3 } from "./english-explanation-human-v3-polish";
+import { generateNumCp008Wave01ReviewFinal } from "./wave01/runtime-review-final";
+import type { NumCp008Wave01PrototypeId } from "./wave01/types";
+import { generateNumCp008Wave02ReviewFinal } from "./wave02/runtime-review-final";
+import type { NumCp008Wave02PrototypeId } from "./wave02/types";
+import { generateNumCp008Wave03Reviewed } from "./wave03/runtime-review-final";
+import type { NumCp008Wave03PrototypeId } from "./wave03/types";
+import { generateNumCp008Wave04Reviewed } from "./wave04/runtime-review-final";
+import type { NumCp008Wave04PrototypeId } from "./wave04/types";
 
 export type NumCp008PermanentQlId = `NUM-QL-${string}`;
 
@@ -94,5 +95,7 @@ export function generateNumCp008Permanent(qlId: NumCp008PermanentQlId, seed: num
 
   const examSurface = polishNumCp008EnglishExamHumanV2(applyNumCp008EnglishExamHumanV2(permanent));
   const explained = applyNumCp008EnglishExplanationHumanV3(examSurface);
-  return polishNumCp008EnglishExplanationHumanV3(explained);
+  const result = polishNumCp008EnglishExplanationHumanV3(explained);
+  const stem = remainderStem(qlId, seed, result.hiddenState);
+  return stem ? Object.freeze({ ...result, stem }) : result;
 }

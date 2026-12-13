@@ -403,7 +403,7 @@ function translateClaim(value: string, language: NumCp003TranslatedLanguage): st
   return `${math(number)} ${math(divisor)} ਨਾਲ ${notWord ? "ਭਾਗਯੋਗ ਨਹੀਂ ਹੈ" : "ਭਾਗਯੋਗ ਹੈ"}।`;
 }
 
-function translateOption(value: string, language: NumCp003TranslatedLanguage): string {
+export function translateOption(value: string, language: NumCp003TranslatedLanguage): string {
   const ds = (language === "hi" ? DS_OPTIONS_HI : DS_OPTIONS_PA)[value];
   if (ds) return ds;
   const pairClass: Readonly<Record<string, readonly [string, string]>> = {
