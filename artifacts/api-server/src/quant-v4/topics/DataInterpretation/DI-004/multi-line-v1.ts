@@ -201,7 +201,7 @@ function question(task: Di004MultiTask, difficulty: "Easy" | "Medium" | "Hard", 
       );
       options = numOptions(v, [S[x][i]! + S[y][i]!, Math.abs(S[x][(i + 1) % 5]! - S[y][(i + 1) % 5]!)], seed);
       keyIdea = T(`Take the two points above ${p(i)} and subtract the smaller from the larger.`, `${p(i)} के ऊपर दोनों रेखाओं के बिंदु पढ़िए और बड़े में से छोटा घटाइए।`, `${p(i)} ਦੇ ਉੱਪਰ ਦੋਵਾਂ ਰੇਖਾਵਾਂ ਦੇ ਬਿੰਦੂ ਪੜ੍ਹੋ ਅਤੇ ਵੱਡੇ ਵਿੱਚੋਂ ਛੋਟਾ ਘਟਾਓ।`);
-      steps = [`${nm(x)}: ${S[x][i]}, ${nm(y)}: ${S[y][i]}${end}`, `${S[x][i]} - ${S[y][i]} = ${v}${end}`];
+      steps = [`${nm(x)}: ${S[x][i]}, ${nm(y)}: ${S[y][i]}${end}`, `${S[x][i]} − ${S[y][i]} = ${v}${end}`];
       break;
     }
     case "WITHIN_SERIES_DIFFERENCE": {
@@ -215,7 +215,7 @@ function question(task: Di004MultiTask, difficulty: "Easy" | "Medium" | "Hard", 
       );
       options = numOptions(v, [S[seg][i]! + S[seg][j]!, Math.abs(S[(seg + 1) % 3][i]! - S[(seg + 1) % 3][j]!)], seed);
       keyIdea = T(`Stay on the ${nm(seg)} line, read the two points and subtract.`, `केवल ${nm(seg)} की रेखा पर दोनों बिंदु पढ़िए और घटाइए।`, `ਸਿਰਫ਼ ${nm(seg)} ਦੀ ਰੇਖਾ ਉੱਤੇ ਦੋਵੇਂ ਬਿੰਦੂ ਪੜ੍ਹੋ ਅਤੇ ਘਟਾਓ।`);
-      steps = [`${p(i)}: ${S[seg][i]}, ${p(j)}: ${S[seg][j]}${end}`, `${S[seg][big]} - ${S[seg][small]} = ${v}${end}`];
+      steps = [`${p(i)}: ${S[seg][i]}, ${p(j)}: ${S[seg][j]}${end}`, `${S[seg][big]} − ${S[seg][small]} = ${v}${end}`];
       break;
     }
     case "WITHIN_SERIES_RATIO": {
@@ -350,7 +350,7 @@ function question(task: Di004MultiTask, difficulty: "Easy" | "Medium" | "Hard", 
       keyIdea = T(`Percent increase = increase ÷ earlier figure × 100.`, `प्रतिशत वृद्धि = वृद्धि ÷ पहले का आँकड़ा × 100।`, `ਪ੍ਰਤੀਸ਼ਤ ਵਾਧਾ = ਵਾਧਾ ÷ ਪਹਿਲਾਂ ਵਾਲਾ ਅੰਕੜਾ × 100।`);
       steps = [
         `${nm(s)}, ${p(a)}: ${S[s][a]}, ${p(b)}: ${S[s][b]}${end}`,
-        T(`Increase = ${S[s][b]} - ${S[s][a]} = ${d}.`, `वृद्धि = ${S[s][b]} - ${S[s][a]} = ${d}।`, `ਵਾਧਾ = ${S[s][b]} - ${S[s][a]} = ${d}।`),
+        T(`Increase = ${S[s][b]} − ${S[s][a]} = ${d}.`, `वृद्धि = ${S[s][b]} − ${S[s][a]} = ${d}।`, `ਵਾਧਾ = ${S[s][b]} − ${S[s][a]} = ${d}।`),
         exact ? `${d} ÷ ${S[s][a]} × 100 = ${answer}${end}` : `${d} ÷ ${S[s][a]} × 100 = ${Math.round((d * 10000) / S[s][a]!) / 100} ≈ ${answer}${end}`,
       ];
       break;

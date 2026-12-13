@@ -51,7 +51,7 @@ export function valueKey(value: Value): string {
 }
 export function formatValue(value: Value, labels: readonly string[]): string {
   if (value.kind === "num") return `${fmt(value.v)}${value.suffix ?? ""}`;
-  if (value.kind === "ratio") return `${value.a} : ${value.b}`;
+  if (value.kind === "ratio") return `${value.a}:${value.b}`;
   return labels[value.i]!;
 }
 

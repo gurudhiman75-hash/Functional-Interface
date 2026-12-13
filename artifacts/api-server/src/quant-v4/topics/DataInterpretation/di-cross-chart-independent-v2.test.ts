@@ -34,7 +34,7 @@ const show = (v: number) =>
   new Intl.NumberFormat("en-IN", { maximumFractionDigits: 2 }).format(v);
 const showRatio = (a: number, b: number) => {
   const g = gcd(a, b);
-  return `${a / g} : ${b / g}`;
+  return `${a / g}:${b / g}`;
 };
 const sum = (xs: number[]) => xs.reduce((x, y) => x + y, 0);
 const argmax = (xs: number[]) => {

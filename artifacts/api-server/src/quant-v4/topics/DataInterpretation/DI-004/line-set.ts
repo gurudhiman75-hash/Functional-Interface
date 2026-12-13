@@ -254,7 +254,7 @@ function buildDrafts(seed: string, stimulus: Di004Stimulus): Draft[] {
       explanation: {
         keyIdea: "For a consecutive-period percentage increase, the earlier Region A value is the comparison base.",
         steps: [
-          `Increase = ${increaseTo} - ${increaseFrom} = ${increaseDifference}.`,
+          `Increase = ${increaseTo} − ${increaseFrom} = ${increaseDifference}.`,
           `Percentage increase = ${increaseDifference}/${increaseFrom} × 100 ≈ ${increaseAnswer}.`,
         ],
         shortcut: "On a time line, identify old and new values first; 'from X to Y' makes X the denominator.",

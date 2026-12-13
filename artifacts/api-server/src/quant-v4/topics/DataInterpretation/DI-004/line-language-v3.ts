@@ -666,7 +666,7 @@ export function lineExplanation(
       const small = Math.min(f.A[i]!, f.B[i]!);
       return {
         keyIdea: L3(`Take both figures for ${p} and subtract the smaller from the larger.`, `${p} के दोनों आँकड़े लीजिए और बड़े में से छोटा घटाइए।`, `${p} ਦੇ ਦੋਵੇਂ ਅੰਕੜੇ ਲਓ ਅਤੇ ਵੱਡੇ ਵਿੱਚੋਂ ਛੋਟਾ ਘਟਾਓ।`),
-        steps: [`${la}: ${f.A[i]}, ${lb}: ${f.B[i]}${end}`, `${big} - ${small} = ${answer}${end}`],
+        steps: [`${la}: ${f.A[i]}, ${lb}: ${f.B[i]}${end}`, `${big} − ${small} = ${answer}${end}`],
       };
     }
     case "COMBINED_PERIOD_TOTAL": {
@@ -738,7 +738,7 @@ export function lineExplanation(
         ),
         steps: [
           `${period(from)}: ${oldV}, ${period(to)}: ${newV}${end}`,
-          L3(`Increase = ${newV} - ${oldV} = ${newV - oldV}.`, `वृद्धि = ${newV} - ${oldV} = ${newV - oldV}।`, `ਵਾਧਾ = ${newV} - ${oldV} = ${newV - oldV}।`),
+          L3(`Increase = ${newV} − ${oldV} = ${newV - oldV}.`, `वृद्धि = ${newV} − ${oldV} = ${newV - oldV}।`, `ਵਾਧਾ = ${newV} − ${oldV} = ${newV - oldV}।`),
           percentStep(newV - oldV, oldV),
         ],
       };
@@ -787,7 +787,7 @@ export function lineExplanation(
         steps: [
           `${period(L)}: ${f.A[L]} + ${f.B[L]} = ${cL}${end}`,
           `${period(S)}: ${f.A[S]} + ${f.B[S]} = ${cS}${end}`,
-          L3(`Difference = ${cL} - ${cS} = ${cL - cS}.`, `अंतर = ${cL} - ${cS} = ${cL - cS}।`, `ਅੰਤਰ = ${cL} - ${cS} = ${cL - cS}।`),
+          L3(`Difference = ${cL} − ${cS} = ${cL - cS}.`, `अंतर = ${cL} − ${cS} = ${cL - cS}।`, `ਅੰਤਰ = ${cL} − ${cS} = ${cL - cS}।`),
           percentStep(cL - cS, cS),
         ],
       };
@@ -804,7 +804,7 @@ export function lineExplanation(
         steps: [
           `${la}: ${f.A.join(" + ")} = ${f.totalA}${end}`,
           `${lb}: ${f.B.join(" + ")} = ${f.totalB}${end}`,
-          L3(`Difference = ${big} - ${small} = ${big - small}.`, `अंतर = ${big} - ${small} = ${big - small}।`, `ਅੰਤਰ = ${big} - ${small} = ${big - small}।`),
+          L3(`Difference = ${big} − ${small} = ${big - small}.`, `अंतर = ${big} − ${small} = ${big - small}।`, `ਅੰਤਰ = ${big} − ${small} = ${big - small}।`),
           percentStep(big - small, small),
         ],
       };

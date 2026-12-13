@@ -59,6 +59,13 @@ function rowsFrom(random: () => number, make: () => Omit<Di008AdvancedRow, "labe
   return rows.length === 5 ? rows : null;
 }
 
+/** Oblique form of a masculine noun phrase before a postposition or in "X और Y का". */
+function obl(lang: string, s: string): string {
+  if (lang === "hi") return s.replace("किया गया", "किए गए").replace("दिया गया", "दिए गए").replace(/का (कुल )?हिस्सा/u, "के $1हिस्से");
+  if (lang === "pa") return s.replace("ਕੀਤਾ ਗਿਆ", "ਕੀਤੇ ਗਏ").replace("ਦਿੱਤਾ", "ਦਿੱਤੇ").replace(/ਦਾ (ਕੁੱਲ )?ਹਿੱਸਾ/u, "ਦੇ $1ਹਿੱਸੇ");
+  return s;
+}
+
 const DOMAINS: readonly DomainSpec[] = [
   {
     id: "TIME_WORK",
@@ -364,7 +371,7 @@ function makeQuestion(task: Di008AdvancedTask, difficulty: Di008AdvancedDifficul
     case "DERIVED_DIFFERENCE": {
       const v = derived[p0]! - derived[p1]!;
       const big = spec.one(lang, name(p0), true);
-      const small = spec.one(lang, name(p1), false);
+      const small = obl(lang, spec.one(lang, name(p1), false));
       stem = L(lang, `By how much is ${big} more than ${small}?`, `${big}, ${small} से ${q} अधिक है?`, `${big}, ${small} ਨਾਲੋਂ ${q} ਵੱਧ ਹੈ?`);
       answer = n(v);
       options = numberOptions(v, [derived[p0]! + derived[p1]!, derived[p1]!], seed);
@@ -376,7 +383,7 @@ function makeQuestion(task: Di008AdvancedTask, difficulty: Di008AdvancedDifficul
       const a = derived[i]!;
       const b = derived[j]!;
       answer = ratio(a, b);
-      stem = L(lang, `What is the ratio of ${spec.one(lang, name(i), false)} to ${spec.one(lang, name(j), false)}?`, `${spec.one(lang, name(i), false)} और ${spec.one(lang, name(j), false)} का अनुपात क्या है?`, `${spec.one(lang, name(i), false)} ਅਤੇ ${spec.one(lang, name(j), false)} ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ?`);
+      stem = L(lang, `What is the ratio of ${spec.one(lang, name(i), false)} to ${spec.one(lang, name(j), false)}?`, `${obl(lang, spec.one(lang, name(i), false))} और ${obl(lang, spec.one(lang, name(j), false))} का अनुपात क्या है?`, `${obl(lang, spec.one(lang, name(i), false))} ਅਤੇ ${obl(lang, spec.one(lang, name(j), false))} ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ?`);
       options = ratioOptions(a, b, [[rows[i]!.a, rows[j]!.a], [rows[i]!.b, rows[j]!.b]], seed);
       steps = [...preface, line(i), line(j), ratioStep(lang, a, b)];
       break;
@@ -395,7 +402,7 @@ function makeQuestion(task: Di008AdvancedTask, difficulty: Di008AdvancedDifficul
       const a = sum(left);
       const b = sum(right);
       answer = ratio(a, b);
-      stem = L(lang, `What is the ratio of ${spec.many(lang, group(left), false)} to ${spec.many(lang, group(right), false)}?`, `${spec.many(lang, group(left), false)} और ${spec.many(lang, group(right), false)} का अनुपात क्या है?`, `${spec.many(lang, group(left), false)} ਅਤੇ ${spec.many(lang, group(right), false)} ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ?`);
+      stem = L(lang, `What is the ratio of ${spec.many(lang, group(left), false)} to ${spec.many(lang, group(right), false)}?`, `${obl(lang, spec.many(lang, group(left), false))} और ${obl(lang, spec.many(lang, group(right), false))} का अनुपात क्या है?`, `${obl(lang, spec.many(lang, group(left), false))} ਅਤੇ ${obl(lang, spec.many(lang, group(right), false))} ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ?`);
       options = ratioOptions(a, b, [[derived[left[0]!]!, derived[right[0]!]!], [a, b + derived[ids[4]!]!]], seed);
       steps = [
         ...preface,

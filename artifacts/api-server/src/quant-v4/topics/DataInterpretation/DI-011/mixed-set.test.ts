@@ -72,14 +72,14 @@ for (let i = 0; i < 600; i++) {
     const wholeAnswer = /^−?[\d,]+%?$/u.test(q.answer);
     if (wholeAnswer) for (const o of q.options) if (/^−?[\d,.]+%?$/u.test(o)) assert(!o.includes("."), `${seed}/${q.kind}: decimal distractor beside whole answer: ${o}`);
     // Every option has the same shape as the answer (a % beside a %, a ratio beside a ratio).
-    const shape = (v: string) => (v.includes(" : ") ? "ratio" : v.endsWith("%") ? "pct" : /^−?[\d,.]+$/u.test(v) ? "num" : "label");
+    const shape = (v: string) => (/^\d+:\d+$/u.test(v) ? "ratio" : v.endsWith("%") ? "pct" : /^−?[\d,.]+$/u.test(v) ? "num" : "label");
     assert.equal(new Set(q.options.map(shape)).size, 1, `${seed}/${q.kind}: mixed option shapes: ${q.options.join(" | ")}`);
     if (shape(q.answer) === "label") assert(q.options.every((o) => s.rows.some((r) => r.category === o)), `${seed}: label option is not a category`);
 
     // The answer appears in the last working line, in every language.
     const enLast = q.explanation.steps.at(-1)!;
     const bare = (v: string) => v.replace(/%$/u, "");
-    if (shape(q.answer) !== "label") assert(enLast.includes(bare(q.answer)), `${seed}/${q.kind}: answer missing from last step: ${enLast}`);
+    if (shape(q.answer) !== "label") assert(enLast.replace(/\s/gu, "").includes(bare(q.answer).replace(/\s/gu, "")), `${seed}/${q.kind}: answer missing from last step: ${enLast}`);
     else assert(enLast.includes(q.answer), `${seed}/${q.kind}: answer missing from last step: ${enLast}`);
 
     for (const lang of ["hi", "pa"] as const) {
@@ -96,7 +96,7 @@ for (let i = 0; i < 600; i++) {
       if (shape(q.answer) !== "label") {
         assert.equal(L.answer, q.answer, `${seed}/${lang}: numeric answer differs from English`);
         assert.deepEqual(L.options, q.options, `${seed}/${lang}: numeric options differ from English`);
-        assert(L.explanation.steps.at(-1)!.includes(bare(q.answer)), `${seed}/${lang}/${q.kind}: answer missing from last step`);
+        assert(L.explanation.steps.at(-1)!.replace(/\s/gu, "").includes(bare(q.answer).replace(/\s/gu, "")), `${seed}/${lang}/${q.kind}: answer missing from last step`);
       } else {
         assert(a.stimuli[lang].rows.some((r) => r.category === L.answer), `${seed}/${lang}: label answer not a category`);
         assert(L.explanation.steps.at(-1)!.includes(L.answer), `${seed}/${lang}/${q.kind}: answer missing from last step`);

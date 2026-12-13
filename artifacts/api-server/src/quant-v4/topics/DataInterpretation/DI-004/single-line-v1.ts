@@ -335,7 +335,7 @@ function question(task: Di004SingleTask, difficulty: Di004SingleDifficulty, data
         );
       options = numberOptions(d, [v[i]! + v[j]!, Math.abs(v[(i + 1) % 6]! - v[j]!)], count, seed);
       keyIdea = T(`The difference is the larger of the two figures minus the smaller one.`, `दोनों ${pws} के आँकड़े लीजिए और बड़े में से छोटा घटाइए।`, `ਦੋਵਾਂ ${pws} ਦੇ ਅੰਕੜੇ ਲਓ ਅਤੇ ਵੱਡੇ ਵਿੱਚੋਂ ਛੋਟਾ ਘਟਾਓ।`);
-      steps = [`${p(i)}: ${v[i]}, ${p(j)}: ${v[j]}${end}`, `${v[big]} - ${v[small]} = ${d}${end}`];
+      steps = [`${p(i)}: ${v[i]}, ${p(j)}: ${v[j]}${end}`, `${v[big]} − ${v[small]} = ${d}${end}`];
       break;
     }
     case "TWO_PERIOD_RATIO": {
@@ -444,7 +444,7 @@ function question(task: Di004SingleTask, difficulty: Di004SingleDifficulty, data
       keyIdea = T(`Percent increase = increase ÷ earlier figure × 100.`, `प्रतिशत वृद्धि = वृद्धि ÷ पहले का आँकड़ा × 100।`, `ਪ੍ਰਤੀਸ਼ਤ ਵਾਧਾ = ਵਾਧਾ ÷ ਪਹਿਲਾਂ ਵਾਲਾ ਅੰਕੜਾ × 100।`);
       steps = [
         `${p(i)}: ${v[i]}, ${p(j)}: ${v[j]}${end}`,
-        T(`Increase = ${v[j]} - ${v[i]} = ${d}.`, `वृद्धि = ${v[j]} - ${v[i]} = ${d}।`, `ਵਾਧਾ = ${v[j]} - ${v[i]} = ${d}।`),
+        T(`Increase = ${v[j]} − ${v[i]} = ${d}.`, `वृद्धि = ${v[j]} − ${v[i]} = ${d}।`, `ਵਾਧਾ = ${v[j]} − ${v[i]} = ${d}।`),
         exact ? `${d} ÷ ${v[i]} × 100 = ${answer}${end}` : `${d} ÷ ${v[i]} × 100 = ${Math.round((d * 10000) / v[i]!) / 100} ≈ ${answer}${end}`,
       ];
       break;

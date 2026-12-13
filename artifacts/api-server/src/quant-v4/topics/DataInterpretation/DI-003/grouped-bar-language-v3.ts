@@ -494,7 +494,7 @@ export function groupedExplanation(kind: Di003V2TaskKind, language: GroupedLangu
           `${p.categories[c]} के दोनों आँकड़े लीजिए और बड़े में से छोटा घटाइए।`,
           `${p.categories[c]} ਦੇ ਦੋਵੇਂ ਅੰਕੜੇ ਲਓ ਅਤੇ ਵੱਡੇ ਵਿੱਚੋਂ ਛੋਟਾ ਘਟਾਓ।`,
         ),
-        steps: [`${p.names[0]}: ${a}, ${p.names[1]}: ${b}${end}`, `${big} - ${small} = ${big - small}${end}`],
+        steps: [`${p.names[0]}: ${a}, ${p.names[1]}: ${b}${end}`, `${big} − ${small} = ${big - small}${end}`],
       };
     }
     case "COMBINED_CATEGORY_TOTAL": {
@@ -522,7 +522,7 @@ export function groupedExplanation(kind: Di003V2TaskKind, language: GroupedLangu
           `केवल ${p.names[s]} के ${p.categories[c1]} और ${p.categories[c2]} वाले आँकड़े लीजिए और घटाइए।`,
           `ਸਿਰਫ਼ ${p.names[s]} ਦੇ ${p.categories[c1]} ਅਤੇ ${p.categories[c2]} ਵਾਲੇ ਅੰਕੜੇ ਲਓ ਅਤੇ ਘਟਾਓ।`,
         ),
-        steps: [`${p.categories[c1]}: ${v1}, ${p.categories[c2]}: ${v2}${end}`, `${Math.max(v1, v2)} - ${Math.min(v1, v2)} = ${Math.abs(v1 - v2)}${end}`],
+        steps: [`${p.categories[c1]}: ${v1}, ${p.categories[c2]}: ${v2}${end}`, `${Math.max(v1, v2)} − ${Math.min(v1, v2)} = ${Math.abs(v1 - v2)}${end}`],
       };
     }
     case "CATEGORY_RATIO_WITHIN_SERIES": {
@@ -601,7 +601,7 @@ export function groupedExplanation(kind: Di003V2TaskKind, language: GroupedLangu
         ),
         steps: [
           `${p.categories[hi]}: ${higher}, ${p.categories[lo]}: ${lower}${end}`,
-          L3(`Increase = ${higher} - ${lower} = ${diff}.`, `अंतर = ${higher} - ${lower} = ${diff}।`, `ਅੰਤਰ = ${higher} - ${lower} = ${diff}।`),
+          L3(`Increase = ${higher} − ${lower} = ${diff}.`, `अंतर = ${higher} − ${lower} = ${diff}।`, `ਅੰਤਰ = ${higher} − ${lower} = ${diff}।`),
           `${diff} ÷ ${lower} × 100 ${eq} ${answer}${end}`,
         ],
         workingTable: {
@@ -644,7 +644,7 @@ export function groupedExplanation(kind: Di003V2TaskKind, language: GroupedLangu
         ),
         steps: [
           L3(`${p.names[0]} total = ${a}; ${p.names[1]} total = ${b}.`, `${p.names[0]} का योग = ${a}, ${p.names[1]} का योग = ${b}।`, `${p.names[0]} ਦਾ ਜੋੜ = ${a}, ${p.names[1]} ਦਾ ਜੋੜ = ${b}।`),
-          L3(`Difference = ${a} - ${b} = ${diff}.`, `अंतर = ${a} - ${b} = ${diff}।`, `ਅੰਤਰ = ${a} - ${b} = ${diff}।`),
+          L3(`Difference = ${a} − ${b} = ${diff}.`, `अंतर = ${a} − ${b} = ${diff}।`, `ਅੰਤਰ = ${a} − ${b} = ${diff}।`),
           `${diff} ÷ ${b} × 100 ${eq} ${answer}${end}`,
         ],
         workingTable: {

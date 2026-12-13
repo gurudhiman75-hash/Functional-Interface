@@ -194,7 +194,7 @@ function buildDrafts(seed: string, profile: Di008ExamProfile, stimulus: Di008Sti
       ],
       explanation: {
         keyIdea: "Percentage increase always compares the increase with the original, previous-period quantity; for a Mains combination, aggregate the selected products first.",
-        steps: [`Previous-period units = ${oldUnits}; current-period units = ${newUnits}.`, `Increase = ${newUnits} - ${oldUnits} = ${unitDiff}; percentage increase = ${unitDiff}/${oldUnits} × 100 ≈ ${changeAnswer}.`],
+        steps: [`Previous-period units = ${oldUnits}; current-period units = ${newUnits}.`, `Increase = ${newUnits} − ${oldUnits} = ${unitDiff}; percentage increase = ${unitDiff}/${oldUnits} × 100 ≈ ${changeAnswer}.`],
         shortcut: "For combined products, add the old values and new values separately before taking the percentage change; do not average individual growth rates.",
         trap: "Using the current value as denominator gives percentage decrease relative to the new base, not the requested percentage increase.",
       },
