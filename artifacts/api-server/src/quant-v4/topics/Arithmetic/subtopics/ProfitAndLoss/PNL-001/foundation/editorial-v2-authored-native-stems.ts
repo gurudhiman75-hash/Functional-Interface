@@ -1746,6 +1746,416 @@ export const AUTHORED_NATIVE_STEMS = {
         }
       ],
       "prompt": "घोषित लाभ या हानि प्रतिशत बीजीय रूप से ज्ञात कीजिए।"
+    },
+    "PNL-QL-150": {
+      "contextFamily": "hi:PNL-CP-006:150:व्यवसाय लागत योजना",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक कार्यशाला ₹{purchasePrice} में मशीन खरीदती है। वह मरम्मत पर ₹{repairExpense}, परिवहन पर ₹{transportExpense} और स्थापना पर ₹{installationExpense} खर्च करती है।"
+        }
+      ],
+      "prompt": "मशीन की प्रभावी लागत ज्ञात कीजिए।"
+    },
+    "PNL-QL-151": {
+      "contextFamily": "hi:PNL-CP-006:151:उत्पादन लागत",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक दुकानदार ₹{purchasePrice} में डिस्प्ले का सामान खरीदता है। लगवाने के आकस्मिक खर्च क्रय मूल्य के {overheadPercent}% हैं।"
+        }
+      ],
+      "prompt": "प्रभावी लागत ज्ञात कीजिए।"
+    },
+    "PNL-QL-152": {
+      "contextFamily": "hi:PNL-CP-006:152:लाभ-लक्ष्य योजना",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक डीलर ₹{purchasePrice} में पुराना उपकरण खरीदता है और उसे बिक्री के लायक बनाने पर ₹{expenses} खर्च करता है।"
+        }
+      ],
+      "prompt": "प्रभावी लागत पर {profitPercent}% लाभ पाने के लिए उसे किस मूल्य पर बेचा जाए?"
+    },
+    "PNL-QL-153": {
+      "contextFamily": "hi:PNL-CP-006:153:ब्रेक-ईवन विश्लेषण",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक व्यापारी ₹{purchasePrice} में खराब उपकरण खरीदता है और उसे ठीक कराने पर ₹{expenses} खर्च करता है।"
+        }
+      ],
+      "prompt": "यदि प्रभावी लागत पर {lossPercent}% हानि स्वीकार है, तो उसे किस मूल्य पर बेचा जाए?"
+    },
+    "PNL-QL-154": {
+      "contextFamily": "hi:PNL-CP-006:154:लागत वसूली",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक पुरानी मेज ₹{purchasePrice} में खरीदी जाती है, उसकी मरम्मत पर ₹{expenses} और खर्च होते हैं और वह ₹{sellingPrice} में बिकती है।"
+        }
+      ],
+      "prompt": "प्रभावी लागत पर लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+    },
+    "PNL-QL-155": {
+      "contextFamily": "hi:PNL-CP-006:155:निर्माण प्रबंधन",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक डीलर ₹{purchasePrice} में पुराना जनरेटर खरीदता है और उसे ₹{sellingPrice} में बेचने की आशा रखता है।"
+        }
+      ],
+      "prompt": "यदि प्रभावी लागत पर परिणाम फिर भी {targetRatePercent}% {targetDirection} रहना चाहिए, तो वह अधिकतम कितना अतिरिक्त खर्च कर सकता है?"
+    },
+    "PNL-QL-156": {
+      "contextFamily": "hi:PNL-CP-006:156:व्यवसाय लागत योजना",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक बेकरी {inputQuantity} इकाई उत्पादन के लिए सामग्री पर ₹{totalInputCost} खर्च करती है। तैयारी के दौरान {wastedQuantity} इकाइयाँ नष्ट हो जाती हैं।"
+        }
+      ],
+      "prompt": "प्रति उपयोगी इकाई प्रभावी लागत ज्ञात कीजिए।"
+    },
+    "PNL-QL-157": {
+      "contextFamily": "hi:PNL-CP-006:157:उत्पादन लागत",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "खाद्य-प्रसंस्करण के एक बैच की लागत ₹{totalInputCost} है और उसमें {inputQuantity} इकाइयाँ बनती हैं। {wastedQuantity} इकाइयाँ नष्ट होने के बाद बची उपयोगी इकाइयों को बेचकर कुल {targetRatePercent}% {targetDirection} होना चाहिए।"
+        }
+      ],
+      "prompt": "प्रति उपयोगी इकाई विक्रय मूल्य ज्ञात कीजिए।"
+    },
+    "PNL-QL-158": {
+      "contextFamily": "hi:PNL-CP-006:158:लाभ-लक्ष्य योजना",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक छोटे कारखाने की स्थिर लागत ₹{fixedCost} है। प्रति इकाई परिवर्ती लागत ₹{variableCostPerUnit} और प्रति इकाई विक्रय मूल्य ₹{sellingPricePerUnit} है।"
+        }
+      ],
+      "prompt": "ब्रेक-ईवन के लिए न्यूनतम कितनी इकाइयाँ बेचनी होंगी?"
+    },
+    "PNL-QL-159": {
+      "contextFamily": "hi:PNL-CP-006:159:ब्रेक-ईवन विश्लेषण",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक प्रिंटिंग प्रेस की स्थिर लागत ₹{fixedCost} है। हर पुस्तिका छापने की लागत ₹{variableCostPerUnit} है और वह ₹{sellingPricePerUnit} में बिकती है।"
+        }
+      ],
+      "prompt": "कम-से-कम ₹{targetProfit} का लाभ कमाने के लिए कितनी पुस्तिकाएँ बेचनी होंगी?"
+    },
+    "PNL-QL-160": {
+      "contextFamily": "hi:PNL-CP-006:160:लागत वसूली",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक कार्यशाला की स्थिर लागत ₹{fixedCost} और प्रति इकाई परिवर्ती लागत ₹{variableCostPerUnit} है। वह {quantity} इकाइयाँ बनाकर बेचने की योजना बनाती है।"
+        }
+      ],
+      "prompt": "प्रति इकाई ब्रेक-ईवन विक्रय मूल्य ज्ञात कीजिए।"
+    },
+    "PNL-QL-161": {
+      "contextFamily": "hi:PNL-CP-006:161:निर्माण प्रबंधन",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक व्यापारी ₹{firstCostPrice} की एक संपत्ति ₹{firstSellingPrice} में बेचकर हानि उठाता है। फिर वह दूसरी संपत्ति ₹{secondCostPrice} में खरीदता है।"
+        }
+      ],
+      "prompt": "दूसरी संपत्ति किस मूल्य पर बेची जाए ताकि दोनों लेन-देन मिलाकर ब्रेक-ईवन हो जाए?"
+    },
+    "PNL-QL-162": {
+      "contextFamily": "hi:PNL-CP-006:162:व्यवसाय लागत योजना",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक व्यापारी एक वस्तु ₹{firstCostPrice} में खरीदकर ₹{firstSellingPrice} में बेचता है। फिर वह दूसरी वस्तु ₹{secondCostPrice} में खरीदता है।"
+        }
+      ],
+      "prompt": "दोनों लेन-देन मिलाकर कुल {targetRatePercent}% {targetDirection} के लिए दूसरी वस्तु का विक्रय मूल्य ज्ञात कीजिए।"
+    },
+    "PNL-QL-163": {
+      "contextFamily": "hi:PNL-CP-006:163:उत्पादन लागत",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक व्यावसायिक लेन-देन से कुल ₹{totalRecovery} प्राप्त होते हैं, जो प्रभावी लागत पर {ratePercent}% {direction} है।"
+        }
+      ],
+      "prompt": "प्रभावी लागत ज्ञात कीजिए।"
+    },
+    "PNL-QL-164": {
+      "contextFamily": "hi:PNL-CP-006:164:लाभ-लक्ष्य योजना",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक सोलर इंस्टॉलर ₹{purchasePrice} में उपकरण खरीदता है। उसमें {flatExpenses} के निश्चित खर्च जुड़ते हैं और फिर {overheadBase} पर {overheadPercent}% ओवरहेड लगाया जाता है।"
+        }
+      ],
+      "prompt": "प्रभावी लागत ज्ञात कीजिए।"
+    },
+    "PNL-QL-165": {
+      "contextFamily": "hi:PNL-CP-006:165:ब्रेक-ईवन विश्लेषण",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "₹{purchasePrice} में खरीदी गई एक संपत्ति की अंतिम प्रभावी लागत ₹{effectiveCost} है।"
+        }
+      ],
+      "prompt": "लागत में शामिल कुल अतिरिक्त खर्च ज्ञात कीजिए।"
+    },
+    "PNL-QL-166": {
+      "contextFamily": "hi:PNL-CP-006:166:लागत वसूली",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक गोदाम-इकाई ₹{purchasePrice} में खरीदी जाती है और उसमें {flatExpenses} के निश्चित खर्च जुड़ते हैं। {overheadBase} पर ओवरहेड लगाने के बाद प्रभावी लागत ₹{effectiveCost} हो जाती है।"
+        }
+      ],
+      "prompt": "ओवरहेड प्रतिशत ज्ञात कीजिए।"
+    },
+    "PNL-QL-167": {
+      "contextFamily": "hi:PNL-CP-006:167:निर्माण प्रबंधन",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक कारखाना कच्चे माल पर ₹{rawMaterialCost} और श्रम पर ₹{labourCost} खर्च करता है। कारखाना ओवरहेड प्राइम कॉस्ट का {factoryOverheadPercent}% है, पैकेजिंग पर ₹{packagingCost} लगते हैं, कबाड़ ₹{scrapRecovery} में बिकता है और कुल उत्पादन {outputQuantity} इकाइयाँ है।"
+        }
+      ],
+      "prompt": "शुद्ध उत्पादन लागत ज्ञात कीजिए।"
+    },
+    "PNL-QL-168": {
+      "contextFamily": "hi:PNL-CP-006:168:व्यवसाय लागत योजना",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक उत्पादन-चक्र में ₹{rawMaterialCost} की सामग्री और ₹{labourCost} का श्रम लगता है। कारखाना ओवरहेड प्राइम कॉस्ट का {factoryOverheadPercent}% है, पैकेजिंग पर ₹{packagingCost} लगते हैं, कबाड़ से ₹{scrapRecovery} मिलते हैं और {outputQuantity} उपयोगी इकाइयाँ बनती हैं।"
+        }
+      ],
+      "prompt": "प्रति इकाई प्रभावी लागत ज्ञात कीजिए।"
+    },
+    "PNL-QL-169": {
+      "contextFamily": "hi:PNL-CP-006:169:उत्पादन लागत",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "₹{totalInputCost} की धातु में {inputQuantity} इकाइयाँ हैं। कटाई में {wastedQuantity} इकाइयाँ बेकार हो जाती हैं और यह कतरन ₹{scrapRecovery} में बिकती है।"
+        }
+      ],
+      "prompt": "प्रति उपयोगी इकाई प्रभावी लागत ज्ञात कीजिए।"
+    },
+    "PNL-QL-170": {
+      "contextFamily": "hi:PNL-CP-006:170:लाभ-लक्ष्य योजना",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक बेकरी {breakEvenQuantity} बैच बेचने पर ब्रेक-ईवन पर पहुँचती है। प्रति बैच परिवर्ती लागत ₹{variableCostPerUnit} और प्रति बैच विक्रय मूल्य ₹{sellingPricePerUnit} है।"
+        }
+      ],
+      "prompt": "बेकरी की स्थिर लागत ज्ञात कीजिए।"
+    },
+    "PNL-QL-171": {
+      "contextFamily": "hi:PNL-CP-006:171:ब्रेक-ईवन विश्लेषण",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक सेवा-व्यवसाय की स्थिर लागत ₹{fixedCost} है और वह ₹{sellingPricePerUnit} प्रति सदस्यता के भाव से {breakEvenQuantity} सदस्यताएँ बेचने पर ब्रेक-ईवन पर पहुँचता है।"
+        }
+      ],
+      "prompt": "प्रति सदस्यता परिवर्ती लागत ज्ञात कीजिए।"
+    },
+    "PNL-QL-172": {
+      "contextFamily": "hi:PNL-CP-006:172:लागत वसूली",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक फ़र्नीचर निर्माता की स्थिर लागत ₹{fixedCost} और प्रति इकाई परिवर्ती लागत ₹{variableCostPerUnit} है। वह {quantity} इकाइयाँ बेचकर ₹{targetProfit} का लाभ कमाना चाहता है।"
+        }
+      ],
+      "prompt": "प्रति इकाई विक्रय मूल्य कितना होना चाहिए?"
+    },
+    "PNL-QL-173": {
+      "contextFamily": "hi:PNL-CP-006:173:निर्माण प्रबंधन",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक खुदरा व्यवसाय की स्थिर लागत ₹{fixedCost} और योगदान-मार्जिन अनुपात {contributionMarginPercent}% है।"
+        }
+      ],
+      "prompt": "उसका ब्रेक-ईवन राजस्व ज्ञात कीजिए।"
+    },
+    "PNL-QL-174": {
+      "contextFamily": "hi:PNL-CP-006:174:व्यवसाय लागत योजना",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक व्यवसाय की स्थिर लागत ₹{fixedCost} और ब्रेक-ईवन राजस्व ₹{breakEvenRevenue} है।"
+        }
+      ],
+      "prompt": "योगदान-मार्जिन अनुपात ज्ञात कीजिए।"
+    },
+    "PNL-QL-175": {
+      "contextFamily": "hi:PNL-CP-006:175:उत्पादन लागत",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक कैफ़े अपने उत्पाद निश्चित बंडलों में बेचता है: {productMix}। उसकी कुल स्थिर लागत ₹{fixedCost} है।"
+        }
+      ],
+      "prompt": "ब्रेक-ईवन के लिए कम-से-कम कितने पूरे बंडल बेचने होंगे?"
+    },
+    "PNL-QL-176": {
+      "contextFamily": "hi:PNL-CP-006:176:लाभ-लक्ष्य योजना",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक व्यवसाय का वास्तविक राजस्व ₹{actualRevenue} और ब्रेक-ईवन राजस्व ₹{breakEvenRevenue} है।"
+        }
+      ],
+      "prompt": "रुपयों में सुरक्षा-मार्जिन ज्ञात कीजिए।"
+    },
+    "PNL-QL-177": {
+      "contextFamily": "hi:PNL-CP-006:177:ब्रेक-ईवन विश्लेषण",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक व्यवसाय का वास्तविक राजस्व ₹{actualRevenue} और ब्रेक-ईवन राजस्व ₹{breakEvenRevenue} है।"
+        }
+      ],
+      "prompt": "वास्तविक राजस्व के प्रतिशत के रूप में सुरक्षा-मार्जिन ज्ञात कीजिए।"
+    },
+    "PNL-QL-178": {
+      "contextFamily": "hi:PNL-CP-006:178:लागत वसूली",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक व्यापारी कई वस्तुएँ बेचता है, जिनकी कुल प्रभावी लागत ₹{totalCost} है। अब तक की बिक्री से {priorRecoveries} वसूल हो चुके हैं।"
+        }
+      ],
+      "prompt": "कुल परिणाम {targetRatePercent}% {targetDirection} रखने के लिए अंतिम वसूली कितनी होनी चाहिए?"
+    },
+    "PNL-QL-179": {
+      "contextFamily": "hi:PNL-CP-006:179:निर्माण प्रबंधन",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक व्यापारी की पूँजी का {lossPercent}% डूब जाता है।"
+        }
+      ],
+      "prompt": "मूल पूँजी वापस पाने के लिए बची हुई पूँजी पर कितने प्रतिशत लाभ चाहिए?"
+    },
+    "PNL-QL-180": {
+      "contextFamily": "hi:PNL-CP-006:180:व्यवसाय लागत योजना",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक उत्पाद की प्रभावी लागत ₹{effectiveCost} है और वह ऑनलाइन ₹{grossSellingPrice} में बिकता है। मार्केटप्लेस सकल विक्रय मूल्य का {commissionPercent}% काट लेता है।"
+        }
+      ],
+      "prompt": "लाभ या हानि की राशि और प्रतिशत ज्ञात कीजिए।"
+    },
+    "PNL-QL-181": {
+      "contextFamily": "hi:PNL-CP-006:181:उत्पादन लागत",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक वस्तु की प्रभावी लागत ₹{effectiveCost} है। नीलामी प्लेटफ़ॉर्म सकल विक्रय मूल्य का {commissionPercent}% काट लेगा।"
+        }
+      ],
+      "prompt": "प्रभावी लागत पर {targetRatePercent}% {targetDirection} के लिए सकल विक्रय मूल्य ज्ञात कीजिए।"
+    },
+    "PNL-QL-182": {
+      "contextFamily": "hi:PNL-CP-006:182:लाभ-लक्ष्य योजना",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक उत्पादन प्रबंधक बैच की लागत नीचे तालिका में दर्ज करता है।"
+        },
+        {
+          "type": "table",
+          "caption": "उत्पादन लागत-पत्र",
+          "columns": [
+            "लागत मद",
+            "राशि या दर",
+            "गणना का आधार"
+          ],
+          "rowSource": "manufacturingTable"
+        },
+        {
+          "type": "paragraph",
+          "content": "बैच से {outputQuantity} इकाइयाँ बनती हैं और कबाड़ ₹{scrapRecovery} में बिकता है।"
+        }
+      ],
+      "prompt": "प्रति इकाई प्रभावी लागत ज्ञात कीजिए।"
+    },
+    "PNL-QL-183": {
+      "contextFamily": "hi:PNL-CP-006:183:ब्रेक-ईवन विश्लेषण",
+      "blocks": [
+        {
+          "type": "caselet",
+          "title": "उत्पाद-मिश्रण की योजना",
+          "paragraphs": [
+            "व्यवसाय अपने उत्पाद केवल निश्चित बंडलों में बेचता है।",
+            "हर इकाई अपने विक्रय मूल्य में से परिवर्ती लागत घटाकर बची राशि साझा स्थिर लागत में योगदान देती है।"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": "स्थिर लागत ₹{fixedCost} है और उत्पाद इस निश्चित मिश्रण में बिकते हैं: {productMix}।"
+        }
+      ],
+      "prompt": "ब्रेक-ईवन के लिए कम-से-कम कितने पूरे बंडल चाहिए?"
+    },
+    "PNL-QL-184": {
+      "contextFamily": "hi:PNL-CP-006:184:लागत वसूली",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक व्यापारी की पूँजी में {lossPercent}% की हानि होती है।"
+        },
+        {
+          "type": "statements",
+          "lead": "पूँजी की वसूली के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+          "statements": [
+            "वही प्रतिशत लाभ हमेशा मूल पूँजी वापस ला देता है।",
+            "आवश्यक लाभ घटी हुई बची पूँजी पर मापा जाता है।",
+            "आवश्यक वसूली प्रतिशत, हानि प्रतिशत को 100 से भाग देने पर मिलता है।"
+          ]
+        }
+      ],
+      "prompt": "सही कथन चुनिए।"
+    },
+    "PNL-QL-185": {
+      "contextFamily": "hi:PNL-CP-006:185:निर्माण प्रबंधन",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "क्रय मूल्य {purchasePriceExpression}, निश्चित खर्च {flatExpenseExpression} तथा प्रभावी लागत {effectiveCostExpression} है (x रुपयों की कोई धनात्मक संख्या है)। ओवरहेड {overheadBase} पर लगाया जाता है।"
+        },
+        {
+          "type": "equation",
+          "latex": "E=C+F+rB"
+        }
+      ],
+      "prompt": "ओवरहेड प्रतिशत बीजीय रूप से ज्ञात कीजिए।"
+    },
+    "PNL-QL-186": {
+      "contextFamily": "hi:PNL-CP-006:186:व्यवसाय लागत योजना",
+      "blocks": [
+        {
+          "type": "data_sufficiency",
+          "question": "एक व्यवसाय की ब्रेक-ईवन मात्रा ज्ञात करनी है।",
+          "statements": [
+            "{statementOne}",
+            "{statementTwo}"
+          ],
+          "answerScheme": "STANDARD_TWO_STATEMENT"
+        }
+      ],
+      "prompt": "बताइए कि कोई एक कथन अकेला या दोनों कथन मिलकर पर्याप्त हैं।"
     }
   },
   "pa": {
@@ -3491,6 +3901,416 @@ export const AUTHORED_NATIVE_STEMS = {
         }
       ],
       "prompt": "ਐਲਾਨਿਆ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਬੀਜਗਣਿਤ ਰੂਪ ਵਿੱਚ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-150": {
+      "contextFamily": "pa:PNL-CP-006:150:ਕਾਰੋਬਾਰੀ ਲਾਗਤ ਯੋਜਨਾ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਵਰਕਸ਼ਾਪ ₹{purchasePrice} ਵਿੱਚ ਮਸ਼ੀਨ ਖਰੀਦਦੀ ਹੈ। ਉਹ ਮੁਰੰਮਤ 'ਤੇ ₹{repairExpense}, ਢੋਆ-ਢੁਆਈ 'ਤੇ ₹{transportExpense} ਅਤੇ ਲਗਵਾਈ 'ਤੇ ₹{installationExpense} ਖਰਚ ਕਰਦੀ ਹੈ।"
+        }
+      ],
+      "prompt": "ਮਸ਼ੀਨ ਦੀ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-151": {
+      "contextFamily": "pa:PNL-CP-006:151:ਉਤਪਾਦਨ ਲਾਗਤ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ₹{purchasePrice} ਵਿੱਚ ਡਿਸਪਲੇਅ ਦਾ ਸਾਮਾਨ ਖਰੀਦਦਾ ਹੈ। ਲਗਵਾਉਣ ਦੇ ਸਹਾਇਕ ਖਰਚ ਖਰੀਦ ਮੁੱਲ ਦੇ {overheadPercent}% ਹਨ।"
+        }
+      ],
+      "prompt": "ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-152": {
+      "contextFamily": "pa:PNL-CP-006:152:ਲਾਭ-ਟੀਚਾ ਯੋਜਨਾ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਡੀਲਰ ₹{purchasePrice} ਵਿੱਚ ਪੁਰਾਣਾ ਉਪਕਰਣ ਖਰੀਦਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ਵੇਚਣ ਯੋਗ ਬਣਾਉਣ 'ਤੇ ₹{expenses} ਖਰਚ ਕਰਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ {profitPercent}% ਮੁਨਾਫ਼ਾ ਪਾਉਣ ਲਈ ਉਸ ਨੂੰ ਕਿਸ ਮੁੱਲ 'ਤੇ ਵੇਚਿਆ ਜਾਵੇ?"
+    },
+    "PNL-QL-153": {
+      "contextFamily": "pa:PNL-CP-006:153:ਬ੍ਰੇਕ-ਈਵਨ ਵਿਸ਼ਲੇਸ਼ਣ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਵਪਾਰੀ ₹{purchasePrice} ਵਿੱਚ ਖਰਾਬ ਉਪਕਰਣ ਖਰੀਦਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ਠੀਕ ਕਰਵਾਉਣ 'ਤੇ ₹{expenses} ਖਰਚ ਕਰਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਜੇ ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ {lossPercent}% ਘਾਟਾ ਮਨਜ਼ੂਰ ਹੈ, ਤਾਂ ਉਸ ਨੂੰ ਕਿਸ ਮੁੱਲ 'ਤੇ ਵੇਚਿਆ ਜਾਵੇ?"
+    },
+    "PNL-QL-154": {
+      "contextFamily": "pa:PNL-CP-006:154:ਲਾਗਤ ਵਸੂਲੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਪੁਰਾਣੀ ਮੇਜ਼ ₹{purchasePrice} ਵਿੱਚ ਖਰੀਦੀ ਜਾਂਦੀ ਹੈ, ਉਸ ਦੀ ਮੁਰੰਮਤ 'ਤੇ ₹{expenses} ਹੋਰ ਖਰਚ ਹੁੰਦੇ ਹਨ ਅਤੇ ਉਹ ₹{sellingPrice} ਵਿੱਚ ਵਿਕਦੀ ਹੈ।"
+        }
+      ],
+      "prompt": "ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-155": {
+      "contextFamily": "pa:PNL-CP-006:155:ਨਿਰਮਾਣ ਪ੍ਰਬੰਧਨ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਡੀਲਰ ₹{purchasePrice} ਵਿੱਚ ਪੁਰਾਣਾ ਜਨਰੇਟਰ ਖਰੀਦਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਣ ਦੀ ਆਸ ਰੱਖਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਜੇ ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ ਨਤੀਜਾ ਫਿਰ ਵੀ {targetRatePercent}% {targetDirection} ਰਹਿਣਾ ਚਾਹੀਦਾ ਹੈ, ਤਾਂ ਉਹ ਵੱਧ ਤੋਂ ਵੱਧ ਕਿੰਨਾ ਵਾਧੂ ਖਰਚ ਕਰ ਸਕਦਾ ਹੈ?"
+    },
+    "PNL-QL-156": {
+      "contextFamily": "pa:PNL-CP-006:156:ਕਾਰੋਬਾਰੀ ਲਾਗਤ ਯੋਜਨਾ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਬੇਕਰੀ {inputQuantity} ਇਕਾਈਆਂ ਦੇ ਉਤਪਾਦਨ ਲਈ ਸਮੱਗਰੀ 'ਤੇ ₹{totalInputCost} ਖਰਚ ਕਰਦੀ ਹੈ। ਤਿਆਰੀ ਦੌਰਾਨ {wastedQuantity} ਇਕਾਈਆਂ ਖ਼ਰਾਬ ਹੋ ਜਾਂਦੀਆਂ ਹਨ।"
+        }
+      ],
+      "prompt": "ਪ੍ਰਤੀ ਵਰਤਣਯੋਗ ਇਕਾਈ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-157": {
+      "contextFamily": "pa:PNL-CP-006:157:ਉਤਪਾਦਨ ਲਾਗਤ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਖਾਧ-ਪ੍ਰੋਸੈਸਿੰਗ ਦੇ ਇੱਕ ਬੈਚ ਦੀ ਲਾਗਤ ₹{totalInputCost} ਹੈ ਅਤੇ ਉਸ ਵਿੱਚ {inputQuantity} ਇਕਾਈਆਂ ਬਣਦੀਆਂ ਹਨ। {wastedQuantity} ਇਕਾਈਆਂ ਖ਼ਰਾਬ ਹੋਣ ਤੋਂ ਬਾਅਦ ਬਚੀਆਂ ਵਰਤਣਯੋਗ ਇਕਾਈਆਂ ਨੂੰ ਵੇਚ ਕੇ ਕੁੱਲ {targetRatePercent}% {targetDirection} ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਪ੍ਰਤੀ ਵਰਤਣਯੋਗ ਇਕਾਈ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-158": {
+      "contextFamily": "pa:PNL-CP-006:158:ਲਾਭ-ਟੀਚਾ ਯੋਜਨਾ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਛੋਟੀ ਫੈਕਟਰੀ ਦੀ ਸਥਿਰ ਲਾਗਤ ₹{fixedCost} ਹੈ। ਪ੍ਰਤੀ ਇਕਾਈ ਬਦਲਦੀ ਲਾਗਤ ₹{variableCostPerUnit} ਅਤੇ ਪ੍ਰਤੀ ਇਕਾਈ ਵਿਕਰੀ ਮੁੱਲ ₹{sellingPricePerUnit} ਹੈ।"
+        }
+      ],
+      "prompt": "ਬ੍ਰੇਕ-ਈਵਨ ਲਈ ਘੱਟੋ-ਘੱਟ ਕਿੰਨੀਆਂ ਇਕਾਈਆਂ ਵੇਚਣੀਆਂ ਪੈਣਗੀਆਂ?"
+    },
+    "PNL-QL-159": {
+      "contextFamily": "pa:PNL-CP-006:159:ਬ੍ਰੇਕ-ਈਵਨ ਵਿਸ਼ਲੇਸ਼ਣ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਪ੍ਰਿੰਟਿੰਗ ਪ੍ਰੈੱਸ ਦੀ ਸਥਿਰ ਲਾਗਤ ₹{fixedCost} ਹੈ। ਹਰ ਕਿਤਾਬਚਾ ਛਾਪਣ ਦੀ ਲਾਗਤ ₹{variableCostPerUnit} ਹੈ ਅਤੇ ਉਹ ₹{sellingPricePerUnit} ਵਿੱਚ ਵਿਕਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਘੱਟੋ-ਘੱਟ ₹{targetProfit} ਦਾ ਮੁਨਾਫ਼ਾ ਕਮਾਉਣ ਲਈ ਕਿੰਨੇ ਕਿਤਾਬਚੇ ਵੇਚਣੇ ਪੈਣਗੇ?"
+    },
+    "PNL-QL-160": {
+      "contextFamily": "pa:PNL-CP-006:160:ਲਾਗਤ ਵਸੂਲੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਵਰਕਸ਼ਾਪ ਦੀ ਸਥਿਰ ਲਾਗਤ ₹{fixedCost} ਅਤੇ ਪ੍ਰਤੀ ਇਕਾਈ ਬਦਲਦੀ ਲਾਗਤ ₹{variableCostPerUnit} ਹੈ। ਉਹ {quantity} ਇਕਾਈਆਂ ਬਣਾ ਕੇ ਵੇਚਣ ਦੀ ਯੋਜਨਾ ਬਣਾਉਂਦੀ ਹੈ।"
+        }
+      ],
+      "prompt": "ਪ੍ਰਤੀ ਇਕਾਈ ਬ੍ਰੇਕ-ਈਵਨ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-161": {
+      "contextFamily": "pa:PNL-CP-006:161:ਨਿਰਮਾਣ ਪ੍ਰਬੰਧਨ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਵਪਾਰੀ ₹{firstCostPrice} ਦੀ ਇੱਕ ਸੰਪਤੀ ₹{firstSellingPrice} ਵਿੱਚ ਵੇਚ ਕੇ ਘਾਟਾ ਝੱਲਦਾ ਹੈ। ਫਿਰ ਉਹ ਦੂਜੀ ਸੰਪਤੀ ₹{secondCostPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਦੂਜੀ ਸੰਪਤੀ ਕਿਸ ਮੁੱਲ 'ਤੇ ਵੇਚੀ ਜਾਵੇ ਤਾਂ ਜੋ ਦੋਵੇਂ ਲੈਣ-ਦੇਣ ਮਿਲਾ ਕੇ ਬ੍ਰੇਕ-ਈਵਨ ਹੋ ਜਾਵੇ?"
+    },
+    "PNL-QL-162": {
+      "contextFamily": "pa:PNL-CP-006:162:ਕਾਰੋਬਾਰੀ ਲਾਗਤ ਯੋਜਨਾ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਵਪਾਰੀ ਇੱਕ ਵਸਤੂ ₹{firstCostPrice} ਵਿੱਚ ਖਰੀਦ ਕੇ ₹{firstSellingPrice} ਵਿੱਚ ਵੇਚਦਾ ਹੈ। ਫਿਰ ਉਹ ਦੂਜੀ ਵਸਤੂ ₹{secondCostPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਦੋਵੇਂ ਲੈਣ-ਦੇਣ ਮਿਲਾ ਕੇ ਕੁੱਲ {targetRatePercent}% {targetDirection} ਲਈ ਦੂਜੀ ਵਸਤੂ ਦਾ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-163": {
+      "contextFamily": "pa:PNL-CP-006:163:ਉਤਪਾਦਨ ਲਾਗਤ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਵਪਾਰਕ ਲੈਣ-ਦੇਣ ਤੋਂ ਕੁੱਲ ₹{totalRecovery} ਪ੍ਰਾਪਤ ਹੁੰਦੇ ਹਨ, ਜੋ ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ {ratePercent}% {direction} ਹੈ।"
+        }
+      ],
+      "prompt": "ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-164": {
+      "contextFamily": "pa:PNL-CP-006:164:ਲਾਭ-ਟੀਚਾ ਯੋਜਨਾ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਸੋਲਰ ਇੰਸਟਾਲਰ ₹{purchasePrice} ਵਿੱਚ ਉਪਕਰਣ ਖਰੀਦਦਾ ਹੈ। ਉਸ ਵਿੱਚ {flatExpenses} ਦੇ ਨਿਸ਼ਚਿਤ ਖਰਚ ਜੁੜਦੇ ਹਨ ਅਤੇ ਫਿਰ {overheadBase} 'ਤੇ {overheadPercent}% ਓਵਰਹੈੱਡ ਲਾਇਆ ਜਾਂਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-165": {
+      "contextFamily": "pa:PNL-CP-006:165:ਬ੍ਰੇਕ-ਈਵਨ ਵਿਸ਼ਲੇਸ਼ਣ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "₹{purchasePrice} ਵਿੱਚ ਖਰੀਦੀ ਗਈ ਇੱਕ ਸੰਪਤੀ ਦੀ ਅੰਤਿਮ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ₹{effectiveCost} ਹੈ।"
+        }
+      ],
+      "prompt": "ਲਾਗਤ ਵਿੱਚ ਸ਼ਾਮਲ ਕੁੱਲ ਵਾਧੂ ਖਰਚ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-166": {
+      "contextFamily": "pa:PNL-CP-006:166:ਲਾਗਤ ਵਸੂਲੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਗੋਦਾਮ-ਇਕਾਈ ₹{purchasePrice} ਵਿੱਚ ਖਰੀਦੀ ਜਾਂਦੀ ਹੈ ਅਤੇ ਉਸ ਵਿੱਚ {flatExpenses} ਦੇ ਨਿਸ਼ਚਿਤ ਖਰਚ ਜੁੜਦੇ ਹਨ। {overheadBase} 'ਤੇ ਓਵਰਹੈੱਡ ਲਾਉਣ ਤੋਂ ਬਾਅਦ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ₹{effectiveCost} ਹੋ ਜਾਂਦੀ ਹੈ।"
+        }
+      ],
+      "prompt": "ਓਵਰਹੈੱਡ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-167": {
+      "contextFamily": "pa:PNL-CP-006:167:ਨਿਰਮਾਣ ਪ੍ਰਬੰਧਨ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਫੈਕਟਰੀ ਕੱਚੇ ਮਾਲ 'ਤੇ ₹{rawMaterialCost} ਅਤੇ ਮਜ਼ਦੂਰੀ 'ਤੇ ₹{labourCost} ਖਰਚ ਕਰਦੀ ਹੈ। ਫੈਕਟਰੀ ਓਵਰਹੈੱਡ ਪ੍ਰਾਈਮ ਕਾਸਟ ਦਾ {factoryOverheadPercent}% ਹੈ, ਪੈਕਿੰਗ 'ਤੇ ₹{packagingCost} ਲੱਗਦੇ ਹਨ, ਸਕ੍ਰੈਪ ₹{scrapRecovery} ਵਿੱਚ ਵਿਕਦਾ ਹੈ ਅਤੇ ਕੁੱਲ ਉਤਪਾਦਨ {outputQuantity} ਇਕਾਈਆਂ ਹੈ।"
+        }
+      ],
+      "prompt": "ਸ਼ੁੱਧ ਉਤਪਾਦਨ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-168": {
+      "contextFamily": "pa:PNL-CP-006:168:ਕਾਰੋਬਾਰੀ ਲਾਗਤ ਯੋਜਨਾ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਉਤਪਾਦਨ-ਚੱਕਰ ਵਿੱਚ ₹{rawMaterialCost} ਦੀ ਸਮੱਗਰੀ ਅਤੇ ₹{labourCost} ਦੀ ਮਜ਼ਦੂਰੀ ਲੱਗਦੀ ਹੈ। ਫੈਕਟਰੀ ਓਵਰਹੈੱਡ ਪ੍ਰਾਈਮ ਕਾਸਟ ਦਾ {factoryOverheadPercent}% ਹੈ, ਪੈਕਿੰਗ 'ਤੇ ₹{packagingCost} ਲੱਗਦੇ ਹਨ, ਸਕ੍ਰੈਪ ਤੋਂ ₹{scrapRecovery} ਮਿਲਦੇ ਹਨ ਅਤੇ {outputQuantity} ਵਰਤਣਯੋਗ ਇਕਾਈਆਂ ਬਣਦੀਆਂ ਹਨ।"
+        }
+      ],
+      "prompt": "ਪ੍ਰਤੀ ਇਕਾਈ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-169": {
+      "contextFamily": "pa:PNL-CP-006:169:ਉਤਪਾਦਨ ਲਾਗਤ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "₹{totalInputCost} ਦੀ ਧਾਤ ਵਿੱਚ {inputQuantity} ਇਕਾਈਆਂ ਹਨ। ਕਟਾਈ ਵਿੱਚ {wastedQuantity} ਇਕਾਈਆਂ ਬੇਕਾਰ ਹੋ ਜਾਂਦੀਆਂ ਹਨ ਅਤੇ ਇਹ ਕਤਰਨ ₹{scrapRecovery} ਵਿੱਚ ਵਿਕਦੀ ਹੈ।"
+        }
+      ],
+      "prompt": "ਪ੍ਰਤੀ ਵਰਤਣਯੋਗ ਇਕਾਈ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-170": {
+      "contextFamily": "pa:PNL-CP-006:170:ਲਾਭ-ਟੀਚਾ ਯੋਜਨਾ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਬੇਕਰੀ {breakEvenQuantity} ਬੈਚ ਵੇਚਣ 'ਤੇ ਬ੍ਰੇਕ-ਈਵਨ 'ਤੇ ਪਹੁੰਚਦੀ ਹੈ। ਪ੍ਰਤੀ ਬੈਚ ਬਦਲਦੀ ਲਾਗਤ ₹{variableCostPerUnit} ਅਤੇ ਪ੍ਰਤੀ ਬੈਚ ਵਿਕਰੀ ਮੁੱਲ ₹{sellingPricePerUnit} ਹੈ।"
+        }
+      ],
+      "prompt": "ਬੇਕਰੀ ਦੀ ਸਥਿਰ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-171": {
+      "contextFamily": "pa:PNL-CP-006:171:ਬ੍ਰੇਕ-ਈਵਨ ਵਿਸ਼ਲੇਸ਼ਣ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਸੇਵਾ-ਕਾਰੋਬਾਰ ਦੀ ਸਥਿਰ ਲਾਗਤ ₹{fixedCost} ਹੈ ਅਤੇ ਉਹ ₹{sellingPricePerUnit} ਪ੍ਰਤੀ ਮੈਂਬਰਸ਼ਿਪ ਦੇ ਭਾਅ ਨਾਲ {breakEvenQuantity} ਮੈਂਬਰਸ਼ਿਪਾਂ ਵੇਚਣ 'ਤੇ ਬ੍ਰੇਕ-ਈਵਨ 'ਤੇ ਪਹੁੰਚਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਪ੍ਰਤੀ ਮੈਂਬਰਸ਼ਿਪ ਬਦਲਦੀ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-172": {
+      "contextFamily": "pa:PNL-CP-006:172:ਲਾਗਤ ਵਸੂਲੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਫਰਨੀਚਰ ਨਿਰਮਾਤਾ ਦੀ ਸਥਿਰ ਲਾਗਤ ₹{fixedCost} ਅਤੇ ਪ੍ਰਤੀ ਇਕਾਈ ਬਦਲਦੀ ਲਾਗਤ ₹{variableCostPerUnit} ਹੈ। ਉਹ {quantity} ਇਕਾਈਆਂ ਵੇਚ ਕੇ ₹{targetProfit} ਦਾ ਮੁਨਾਫ਼ਾ ਕਮਾਉਣਾ ਚਾਹੁੰਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਪ੍ਰਤੀ ਇਕਾਈ ਵਿਕਰੀ ਮੁੱਲ ਕਿੰਨਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ?"
+    },
+    "PNL-QL-173": {
+      "contextFamily": "pa:PNL-CP-006:173:ਨਿਰਮਾਣ ਪ੍ਰਬੰਧਨ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਪਰਚੂਨ ਕਾਰੋਬਾਰ ਦੀ ਸਥਿਰ ਲਾਗਤ ₹{fixedCost} ਅਤੇ ਯੋਗਦਾਨ-ਮਾਰਜਿਨ ਅਨੁਪਾਤ {contributionMarginPercent}% ਹੈ।"
+        }
+      ],
+      "prompt": "ਉਸ ਦੀ ਬ੍ਰੇਕ-ਈਵਨ ਆਮਦਨ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-174": {
+      "contextFamily": "pa:PNL-CP-006:174:ਕਾਰੋਬਾਰੀ ਲਾਗਤ ਯੋਜਨਾ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਕਾਰੋਬਾਰ ਦੀ ਸਥਿਰ ਲਾਗਤ ₹{fixedCost} ਅਤੇ ਬ੍ਰੇਕ-ਈਵਨ ਆਮਦਨ ₹{breakEvenRevenue} ਹੈ।"
+        }
+      ],
+      "prompt": "ਯੋਗਦਾਨ-ਮਾਰਜਿਨ ਅਨੁਪਾਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-175": {
+      "contextFamily": "pa:PNL-CP-006:175:ਉਤਪਾਦਨ ਲਾਗਤ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਕੈਫ਼ੇ ਆਪਣੇ ਉਤਪਾਦ ਨਿਸ਼ਚਿਤ ਬੰਡਲਾਂ ਵਿੱਚ ਵੇਚਦਾ ਹੈ: {productMix}। ਉਸ ਦੀ ਕੁੱਲ ਸਥਿਰ ਲਾਗਤ ₹{fixedCost} ਹੈ।"
+        }
+      ],
+      "prompt": "ਬ੍ਰੇਕ-ਈਵਨ ਲਈ ਘੱਟੋ-ਘੱਟ ਕਿੰਨੇ ਪੂਰੇ ਬੰਡਲ ਵੇਚਣੇ ਪੈਣਗੇ?"
+    },
+    "PNL-QL-176": {
+      "contextFamily": "pa:PNL-CP-006:176:ਲਾਭ-ਟੀਚਾ ਯੋਜਨਾ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਕਾਰੋਬਾਰ ਦੀ ਅਸਲ ਆਮਦਨ ₹{actualRevenue} ਅਤੇ ਬ੍ਰੇਕ-ਈਵਨ ਆਮਦਨ ₹{breakEvenRevenue} ਹੈ।"
+        }
+      ],
+      "prompt": "ਰੁਪਇਆਂ ਵਿੱਚ ਸੁਰੱਖਿਆ-ਮਾਰਜਿਨ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-177": {
+      "contextFamily": "pa:PNL-CP-006:177:ਬ੍ਰੇਕ-ਈਵਨ ਵਿਸ਼ਲੇਸ਼ਣ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਕਾਰੋਬਾਰ ਦੀ ਅਸਲ ਆਮਦਨ ₹{actualRevenue} ਅਤੇ ਬ੍ਰੇਕ-ਈਵਨ ਆਮਦਨ ₹{breakEvenRevenue} ਹੈ।"
+        }
+      ],
+      "prompt": "ਅਸਲ ਆਮਦਨ ਦੇ ਪ੍ਰਤੀਸ਼ਤ ਵਜੋਂ ਸੁਰੱਖਿਆ-ਮਾਰਜਿਨ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-178": {
+      "contextFamily": "pa:PNL-CP-006:178:ਲਾਗਤ ਵਸੂਲੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਵਪਾਰੀ ਕਈ ਵਸਤਾਂ ਵੇਚਦਾ ਹੈ, ਜਿਨ੍ਹਾਂ ਦੀ ਕੁੱਲ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ₹{totalCost} ਹੈ। ਹੁਣ ਤੱਕ ਦੀ ਵਿਕਰੀ ਤੋਂ {priorRecoveries} ਵਸੂਲ ਹੋ ਚੁੱਕੇ ਹਨ।"
+        }
+      ],
+      "prompt": "ਕੁੱਲ ਨਤੀਜਾ {targetRatePercent}% {targetDirection} ਰੱਖਣ ਲਈ ਅੰਤਿਮ ਵਸੂਲੀ ਕਿੰਨੀ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ?"
+    },
+    "PNL-QL-179": {
+      "contextFamily": "pa:PNL-CP-006:179:ਨਿਰਮਾਣ ਪ੍ਰਬੰਧਨ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਵਪਾਰੀ ਦੀ ਪੂੰਜੀ ਦਾ {lossPercent}% ਡੁੱਬ ਜਾਂਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਮੂਲ ਪੂੰਜੀ ਵਾਪਸ ਪਾਉਣ ਲਈ ਬਚੀ ਹੋਈ ਪੂੰਜੀ 'ਤੇ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਮੁਨਾਫ਼ੇ ਦੀ ਲੋੜ ਹੈ?"
+    },
+    "PNL-QL-180": {
+      "contextFamily": "pa:PNL-CP-006:180:ਕਾਰੋਬਾਰੀ ਲਾਗਤ ਯੋਜਨਾ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਉਤਪਾਦ ਦੀ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ₹{effectiveCost} ਹੈ ਅਤੇ ਉਹ ਆਨਲਾਈਨ ₹{grossSellingPrice} ਵਿੱਚ ਵਿਕਦਾ ਹੈ। ਮਾਰਕੀਟਪਲੇਸ ਕੁੱਲ ਵਿਕਰੀ ਮੁੱਲ ਦਾ {commissionPercent}% ਕੱਟ ਲੈਂਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਮੁਨਾਫ਼ੇ ਜਾਂ ਘਾਟੇ ਦੀ ਰਕਮ ਅਤੇ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-181": {
+      "contextFamily": "pa:PNL-CP-006:181:ਉਤਪਾਦਨ ਲਾਗਤ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਵਸਤੂ ਦੀ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ₹{effectiveCost} ਹੈ। ਨਿਲਾਮੀ ਪਲੇਟਫ਼ਾਰਮ ਕੁੱਲ ਵਿਕਰੀ ਮੁੱਲ ਦਾ {commissionPercent}% ਕੱਟ ਲਵੇਗਾ।"
+        }
+      ],
+      "prompt": "ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ {targetRatePercent}% {targetDirection} ਲਈ ਕੁੱਲ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-182": {
+      "contextFamily": "pa:PNL-CP-006:182:ਲਾਭ-ਟੀਚਾ ਯੋਜਨਾ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਉਤਪਾਦਨ ਪ੍ਰਬੰਧਕ ਬੈਚ ਦੀ ਲਾਗਤ ਹੇਠਾਂ ਸਾਰਣੀ ਵਿੱਚ ਦਰਜ ਕਰਦਾ ਹੈ।"
+        },
+        {
+          "type": "table",
+          "caption": "ਉਤਪਾਦਨ ਲਾਗਤ-ਪੱਤਰ",
+          "columns": [
+            "ਲਾਗਤ ਮੱਦ",
+            "ਰਕਮ ਜਾਂ ਦਰ",
+            "ਗਣਨਾ ਦਾ ਆਧਾਰ"
+          ],
+          "rowSource": "manufacturingTable"
+        },
+        {
+          "type": "paragraph",
+          "content": "ਬੈਚ ਤੋਂ {outputQuantity} ਇਕਾਈਆਂ ਬਣਦੀਆਂ ਹਨ ਅਤੇ ਸਕ੍ਰੈਪ ₹{scrapRecovery} ਵਿੱਚ ਵਿਕਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਪ੍ਰਤੀ ਇਕਾਈ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-183": {
+      "contextFamily": "pa:PNL-CP-006:183:ਬ੍ਰੇਕ-ਈਵਨ ਵਿਸ਼ਲੇਸ਼ਣ",
+      "blocks": [
+        {
+          "type": "caselet",
+          "title": "ਉਤਪਾਦ-ਮਿਸ਼ਰਣ ਦੀ ਯੋਜਨਾ",
+          "paragraphs": [
+            "ਕਾਰੋਬਾਰ ਆਪਣੇ ਉਤਪਾਦ ਸਿਰਫ਼ ਨਿਸ਼ਚਿਤ ਬੰਡਲਾਂ ਵਿੱਚ ਵੇਚਦਾ ਹੈ।",
+            "ਹਰ ਇਕਾਈ ਆਪਣੇ ਵਿਕਰੀ ਮੁੱਲ ਵਿੱਚੋਂ ਬਦਲਦੀ ਲਾਗਤ ਘਟਾ ਕੇ ਬਚੀ ਰਕਮ ਸਾਂਝੀ ਸਥਿਰ ਲਾਗਤ ਵਿੱਚ ਯੋਗਦਾਨ ਵਜੋਂ ਪਾਉਂਦੀ ਹੈ।"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": "ਸਥਿਰ ਲਾਗਤ ₹{fixedCost} ਹੈ ਅਤੇ ਉਤਪਾਦ ਇਸ ਨਿਸ਼ਚਿਤ ਮਿਸ਼ਰਣ ਵਿੱਚ ਵਿਕਦੇ ਹਨ: {productMix}।"
+        }
+      ],
+      "prompt": "ਬ੍ਰੇਕ-ਈਵਨ ਲਈ ਘੱਟੋ-ਘੱਟ ਕਿੰਨੇ ਪੂਰੇ ਬੰਡਲ ਚਾਹੀਦੇ ਹਨ?"
+    },
+    "PNL-QL-184": {
+      "contextFamily": "pa:PNL-CP-006:184:ਲਾਗਤ ਵਸੂਲੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਵਪਾਰੀ ਦੀ ਪੂੰਜੀ ਵਿੱਚ {lossPercent}% ਘਾਟਾ ਪੈਂਦਾ ਹੈ।"
+        },
+        {
+          "type": "statements",
+          "lead": "ਪੂੰਜੀ ਦੀ ਵਸੂਲੀ ਬਾਰੇ ਹੇਠਾਂ ਦਿੱਤੇ ਕਥਨਾਂ 'ਤੇ ਵਿਚਾਰ ਕਰੋ:",
+          "statements": [
+            "ਉਹੀ ਪ੍ਰਤੀਸ਼ਤ ਮੁਨਾਫ਼ਾ ਹਮੇਸ਼ਾ ਮੂਲ ਪੂੰਜੀ ਵਾਪਸ ਲੈ ਆਉਂਦਾ ਹੈ।",
+            "ਲੋੜੀਂਦਾ ਮੁਨਾਫ਼ਾ ਘਟੀ ਹੋਈ ਬਚੀ ਪੂੰਜੀ 'ਤੇ ਮਾਪਿਆ ਜਾਂਦਾ ਹੈ।",
+            "ਲੋੜੀਂਦਾ ਵਸੂਲੀ ਪ੍ਰਤੀਸ਼ਤ, ਘਾਟੇ ਦੇ ਪ੍ਰਤੀਸ਼ਤ ਨੂੰ 100 ਨਾਲ ਭਾਗ ਕਰਨ 'ਤੇ ਮਿਲਦਾ ਹੈ।"
+          ]
+        }
+      ],
+      "prompt": "ਸਹੀ ਕਥਨ ਚੁਣੋ।"
+    },
+    "PNL-QL-185": {
+      "contextFamily": "pa:PNL-CP-006:185:ਨਿਰਮਾਣ ਪ੍ਰਬੰਧਨ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਖਰੀਦ ਮੁੱਲ {purchasePriceExpression}, ਨਿਸ਼ਚਿਤ ਖਰਚ {flatExpenseExpression}, ਜਦਕਿ ਪ੍ਰਭਾਵੀ ਲਾਗਤ {effectiveCostExpression} ਹੈ (x ਰੁਪਇਆਂ ਦੀ ਕੋਈ ਧਨਾਤਮਕ ਸੰਖਿਆ ਹੈ)। ਓਵਰਹੈੱਡ {overheadBase} 'ਤੇ ਲਾਇਆ ਜਾਂਦਾ ਹੈ।"
+        },
+        {
+          "type": "equation",
+          "latex": "E=C+F+rB"
+        }
+      ],
+      "prompt": "ਓਵਰਹੈੱਡ ਪ੍ਰਤੀਸ਼ਤ ਬੀਜਗਣਿਤ ਰੂਪ ਵਿੱਚ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-186": {
+      "contextFamily": "pa:PNL-CP-006:186:ਕਾਰੋਬਾਰੀ ਲਾਗਤ ਯੋਜਨਾ",
+      "blocks": [
+        {
+          "type": "data_sufficiency",
+          "question": "ਇੱਕ ਕਾਰੋਬਾਰ ਦੀ ਬ੍ਰੇਕ-ਈਵਨ ਮਾਤਰਾ ਪਤਾ ਕਰਨੀ ਹੈ।",
+          "statements": [
+            "{statementOne}",
+            "{statementTwo}"
+          ],
+          "answerScheme": "STANDARD_TWO_STATEMENT"
+        }
+      ],
+      "prompt": "ਦੱਸੋ ਕਿ ਕੋਈ ਇੱਕ ਕਥਨ ਇਕੱਲਾ ਜਾਂ ਦੋਵੇਂ ਕਥਨ ਮਿਲ ਕੇ ਕਾਫ਼ੀ ਹਨ।"
     }
   }
 } as const;

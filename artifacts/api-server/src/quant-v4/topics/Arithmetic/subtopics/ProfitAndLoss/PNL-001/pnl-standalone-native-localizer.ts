@@ -450,7 +450,9 @@ function localizeDynamicSentence(
   }
   match = /^The selected result belongs to transaction (\d+); every percentage uses that trader's purchase price\.$/u.exec(value);
   if (match) return language === "hi" ? `चुना गया परिणाम लेन-देन ${match[1]} का है; हर प्रतिशत उस व्यापारी के खरीद मूल्य पर आधारित है।` : `ਚੁਣਿਆ ਨਤੀਜਾ ਲੈਣ-ਦੇਣ ${match[1]} ਦਾ ਹੈ; ਹਰ ਪ੍ਰਤੀਸ਼ਤ ਉਸ ਵਪਾਰੀ ਦੇ ਖਰੀਦ ਮੁੱਲ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ।`;
-  match = /^Product A: (.+) unit\(s\), selling price ₹(.+), variable cost ₹(.+); Product B: (.+) unit\(s\), selling price ₹(.+), variable cost ₹(.+)$/u.exec(value);
+  match = /^(₹?[\d,.]+x?(?:, ₹?[\d,.]+x?)*) and (₹?[\d,.]+x?)$/u.exec(value);
+  if (match) return `${match[1]} ${language === "hi" ? "और" : "ਅਤੇ"} ${match[2]}`;
+  match = /^Product A: (.+) units?, selling price ₹(.+), variable cost ₹(.+); Product B: (.+) units?, selling price ₹(.+), variable cost ₹(.+)$/u.exec(value);
   if (match) {
     return language === "hi"
       ? `उत्पाद A: ${match[1]} इकाई, विक्रय मूल्य ₹${match[2]}, परिवर्ती लागत ₹${match[3]}; उत्पाद B: ${match[4]} इकाई, विक्रय मूल्य ₹${match[5]}, परिवर्ती लागत ₹${match[6]}`

@@ -950,8 +950,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "डीलर की प्रभावी लागत में ₹{purchasePrice} का क्रय मूल्य और ₹{expenses} की तैयारी लागत शामिल है। {profitPercent}% लाभ के लिए आवश्यक विक्रय मूल्य ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਪੁਰਾਣਾ ਉਪਕਰਣ ₹{purchasePrice} ਵਿੱਚ ਖਰੀਦਿਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਇਸਨੂੰ ਵਿਕਰੀ ਲਈ ਤਿਆਰ ਕਰਨ 'ਤੇ ₹{expenses} ਖਰਚ ਹੁੰਦਾ ਹੈ। ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ {profitPercent}% ਲਾਭ ਲਈ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
-      "ਡੀਲਰ ਦੀ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਵਿੱਚ ₹{purchasePrice} ਦਾ ਖਰੀਦ ਮੁੱਲ ਅਤੇ ₹{expenses} ਦੀ ਤਿਆਰੀ ਲਾਗਤ ਸ਼ਾਮਲ ਹੈ। {profitPercent}% ਲਾਭ ਲਈ ਲੋੜੀਂਦਾ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+      "ਪੁਰਾਣਾ ਉਪਕਰਣ ₹{purchasePrice} ਵਿੱਚ ਖਰੀਦਿਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਇਸਨੂੰ ਵਿਕਰੀ ਲਈ ਤਿਆਰ ਕਰਨ 'ਤੇ ₹{expenses} ਖਰਚ ਹੁੰਦਾ ਹੈ। ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ {profitPercent}% ਮੁਨਾਫ਼ੇ ਲਈ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
+      "ਡੀਲਰ ਦੀ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਵਿੱਚ ₹{purchasePrice} ਦਾ ਖਰੀਦ ਮੁੱਲ ਅਤੇ ₹{expenses} ਦੀ ਤਿਆਰੀ ਲਾਗਤ ਸ਼ਾਮਲ ਹੈ। {profitPercent}% ਮੁਨਾਫ਼ੇ ਲਈ ਲੋੜੀਂਦਾ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-153": {
@@ -978,22 +978,22 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "मेज की प्रारंभिक लागत ₹{purchasePrice} है और बहाली खर्च ₹{expenses} है। इसे ₹{sellingPrice} में बेचने पर कुल प्रभावी लागत पर लाभ या हानि प्रतिशत ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਇੱਕ ਪੁਰਾਣੀ ਮੇਜ਼ ₹{purchasePrice} ਵਿੱਚ ਖਰੀਦੀ ਜਾਂਦੀ ਹੈ, ਇਸਦੀ ਮੁਰੰਮਤ 'ਤੇ ₹{expenses} ਖਰਚ ਹੁੰਦਾ ਹੈ ਅਤੇ ਇਸਨੂੰ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਿਆ ਜਾਂਦਾ ਹੈ। ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ ਲਾਭ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
-      "ਮੇਜ਼ ਦੀ ਸ਼ੁਰੂਆਤੀ ਲਾਗਤ ₹{purchasePrice} ਹੈ ਅਤੇ ਮੁਰੰਮਤ ਖਰਚ ₹{expenses} ਹੈ। ਇਸਨੂੰ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਣ 'ਤੇ ਕੁੱਲ ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ ਲਾਭ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਪੁਰਾਣੀ ਮੇਜ਼ ₹{purchasePrice} ਵਿੱਚ ਖਰੀਦੀ ਜਾਂਦੀ ਹੈ, ਇਸਦੀ ਮੁਰੰਮਤ 'ਤੇ ₹{expenses} ਖਰਚ ਹੁੰਦਾ ਹੈ ਅਤੇ ਇਸਨੂੰ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਿਆ ਜਾਂਦਾ ਹੈ। ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+      "ਮੇਜ਼ ਦੀ ਸ਼ੁਰੂਆਤੀ ਲਾਗਤ ₹{purchasePrice} ਹੈ ਅਤੇ ਮੁਰੰਮਤ ਖਰਚ ₹{expenses} ਹੈ। ਇਸਨੂੰ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਣ 'ਤੇ ਕੁੱਲ ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-155": {
     "en": [
-      "A vehicle is bought for ₹{purchasePrice} and is expected to sell for ₹{sellingPrice}. What is the maximum additional expense allowed if the final result must be {targetRatePercent}% {targetDirection} on effective cost?",
-      "A dealer pays ₹{purchasePrice} for a vehicle and plans to sell it for ₹{sellingPrice}. Find the greatest extra expense that still allows {targetRatePercent}% {targetDirection} on total effective cost."
+      "A second-hand generator is bought for ₹{purchasePrice} and is expected to sell for ₹{sellingPrice}. What is the maximum additional expense allowed if the final result must be {targetRatePercent}% {targetDirection} on effective cost?",
+      "A dealer pays ₹{purchasePrice} for a second-hand generator and plans to sell it for ₹{sellingPrice}. Find the greatest extra expense that still allows {targetRatePercent}% {targetDirection} on total effective cost."
     ],
     "hi": [
-      "एक वाहन ₹{purchasePrice} में खरीदा जाता है और ₹{sellingPrice} में बेचा जाना है। यदि प्रभावी लागत पर अंतिम परिणाम {targetRatePercent}% {targetDirection} होना चाहिए, तो अधिकतम अतिरिक्त खर्च कितना हो सकता है?",
-      "डीलर वाहन के लिए ₹{purchasePrice} देता है और उसे ₹{sellingPrice} में बेचने की योजना है। कुल प्रभावी लागत पर {targetRatePercent}% {targetDirection} बनाए रखने के लिए अधिकतम अतिरिक्त खर्च ज्ञात कीजिए।"
+      "एक पुराना जनरेटर ₹{purchasePrice} में खरीदा जाता है और ₹{sellingPrice} में बेचा जाना है। यदि प्रभावी लागत पर अंतिम परिणाम {targetRatePercent}% {targetDirection} होना चाहिए, तो अधिकतम अतिरिक्त खर्च कितना हो सकता है?",
+      "डीलर पुराने जनरेटर के लिए ₹{purchasePrice} देता है और उसे ₹{sellingPrice} में बेचने की योजना है। कुल प्रभावी लागत पर {targetRatePercent}% {targetDirection} बनाए रखने के लिए अधिकतम अतिरिक्त खर्च ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਇੱਕ ਵਾਹਨ ₹{purchasePrice} ਵਿੱਚ ਖਰੀਦਿਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਿਆ ਜਾਣਾ ਹੈ। ਜੇ ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ ਅੰਤਿਮ ਨਤੀਜਾ {targetRatePercent}% {targetDirection} ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ, ਤਾਂ ਵੱਧ ਤੋਂ ਵੱਧ ਵਾਧੂ ਖਰਚ ਕਿੰਨਾ ਹੋ ਸਕਦਾ ਹੈ?",
-      "ਡੀਲਰ ਵਾਹਨ ਲਈ ₹{purchasePrice} ਦਿੰਦਾ ਹੈ ਅਤੇ ਇਸਨੂੰ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਣ ਦੀ ਯੋਜਨਾ ਹੈ। ਕੁੱਲ ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ {targetRatePercent}% {targetDirection} ਬਣਾਈ ਰੱਖਣ ਲਈ ਵੱਧ ਤੋਂ ਵੱਧ ਵਾਧੂ ਖਰਚ ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਪੁਰਾਣਾ ਜਨਰੇਟਰ ₹{purchasePrice} ਵਿੱਚ ਖਰੀਦਿਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਿਆ ਜਾਣਾ ਹੈ। ਜੇ ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ ਅੰਤਿਮ ਨਤੀਜਾ {targetRatePercent}% {targetDirection} ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ, ਤਾਂ ਵੱਧ ਤੋਂ ਵੱਧ ਵਾਧੂ ਖਰਚ ਕਿੰਨਾ ਹੋ ਸਕਦਾ ਹੈ?",
+      "ਡੀਲਰ ਪੁਰਾਣੇ ਜਨਰੇਟਰ ਲਈ ₹{purchasePrice} ਦਿੰਦਾ ਹੈ ਅਤੇ ਇਸਨੂੰ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਣ ਦੀ ਯੋਜਨਾ ਹੈ। ਕੁੱਲ ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ {targetRatePercent}% {targetDirection} ਬਣਾਈ ਰੱਖਣ ਲਈ ਵੱਧ ਤੋਂ ਵੱਧ ਵਾਧੂ ਖਰਚ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-156": {
@@ -1048,8 +1048,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "प्रत्येक पुस्तिका ₹{sellingPricePerUnit} में बिकती है और छपाई लागत ₹{variableCostPerUnit} है, जबकि स्थिर लागत ₹{fixedCost} है। ₹{targetProfit} लाभ के लिए न्यूनतम बिक्री मात्रा ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਇੱਕ ਪ੍ਰਿੰਟਿੰਗ ਪ੍ਰੈੱਸ ਦੀ ਸਥਿਰ ਲਾਗਤ ₹{fixedCost} ਹੈ। ਹਰ ਪੁਸਤਿਕਾ ਦੀ ਬਦਲਦੀ ਲਾਗਤ ₹{variableCostPerUnit} ਅਤੇ ਵਿਕਰੀ ਮੁੱਲ ₹{sellingPricePerUnit} ਹੈ। ਘੱਟੋ-ਘੱਟ ₹{targetProfit} ਲਾਭ ਲਈ ਕਿੰਨੀਆਂ ਪੁਸਤਿਕਾਵਾਂ ਵੇਚਣੀਆਂ ਪੈਣਗੀਆਂ?",
-      "ਹਰ ਪੁਸਤਿਕਾ ₹{sellingPricePerUnit} ਵਿੱਚ ਵਿਕਦੀ ਹੈ ਅਤੇ ਛਪਾਈ ਲਾਗਤ ₹{variableCostPerUnit} ਹੈ, ਜਦਕਿ ਸਥਿਰ ਲਾਗਤ ₹{fixedCost} ਹੈ। ₹{targetProfit} ਲਾਭ ਲਈ ਘੱਟੋ-ਘੱਟ ਵਿਕਰੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਪ੍ਰਿੰਟਿੰਗ ਪ੍ਰੈੱਸ ਦੀ ਸਥਿਰ ਲਾਗਤ ₹{fixedCost} ਹੈ। ਹਰ ਪੁਸਤਿਕਾ ਦੀ ਬਦਲਦੀ ਲਾਗਤ ₹{variableCostPerUnit} ਅਤੇ ਵਿਕਰੀ ਮੁੱਲ ₹{sellingPricePerUnit} ਹੈ। ਘੱਟੋ-ਘੱਟ ₹{targetProfit} ਮੁਨਾਫ਼ੇ ਲਈ ਕਿੰਨੀਆਂ ਪੁਸਤਿਕਾਵਾਂ ਵੇਚਣੀਆਂ ਪੈਣਗੀਆਂ?",
+      "ਹਰ ਪੁਸਤਿਕਾ ₹{sellingPricePerUnit} ਵਿੱਚ ਵਿਕਦੀ ਹੈ ਅਤੇ ਛਪਾਈ ਲਾਗਤ ₹{variableCostPerUnit} ਹੈ, ਜਦਕਿ ਸਥਿਰ ਲਾਗਤ ₹{fixedCost} ਹੈ। ₹{targetProfit} ਮੁਨਾਫ਼ੇ ਲਈ ਘੱਟੋ-ਘੱਟ ਵਿਕਰੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-160": {
@@ -1114,12 +1114,12 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "A solar installation starts with purchase price ₹{purchasePrice}, adds flat expenses {flatExpenses}, then applies {overheadPercent}% overhead on {overheadBase}. What is the final effective cost?"
     ],
     "hi": [
-      "सौर उपकरण ₹{purchasePrice} में खरीदा जाता है। फ्लैट खर्च {flatExpenses} हैं और इसके बाद {overheadBase} पर {overheadPercent}% ओवरहेड लगता है। प्रभावी लागत ज्ञात कीजिए।",
-      "सौर स्थापना की खरीद कीमत ₹{purchasePrice} है, फ्लैट खर्च {flatExpenses} जोड़े जाते हैं और फिर {overheadBase} पर {overheadPercent}% ओवरहेड लगाया जाता है। अंतिम प्रभावी लागत क्या है?"
+      "सौर उपकरण ₹{purchasePrice} में खरीदा जाता है। निश्चित खर्च {flatExpenses} हैं और इसके बाद {overheadBase} पर {overheadPercent}% ओवरहेड लगता है। प्रभावी लागत ज्ञात कीजिए।",
+      "सौर स्थापना की खरीद कीमत ₹{purchasePrice} है, निश्चित खर्च {flatExpenses} जोड़े जाते हैं और फिर {overheadBase} पर {overheadPercent}% ओवरहेड लगाया जाता है। अंतिम प्रभावी लागत क्या है?"
     ],
     "pa": [
-      "ਸੋਲਰ ਉਪਕਰਣ ₹{purchasePrice} ਵਿੱਚ ਖਰੀਦਿਆ ਜਾਂਦਾ ਹੈ। ਫਲੈਟ ਖਰਚ {flatExpenses} ਹਨ ਅਤੇ ਇਸ ਤੋਂ ਬਾਅਦ {overheadBase} 'ਤੇ {overheadPercent}% ਓਵਰਹੈੱਡ ਲੱਗਦਾ ਹੈ। ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਪਤਾ ਕਰੋ।",
-      "ਸੋਲਰ ਇੰਸਟਾਲੇਸ਼ਨ ਦੀ ਖਰੀਦ ਕੀਮਤ ₹{purchasePrice} ਹੈ, ਫਲੈਟ ਖਰਚ {flatExpenses} ਜੋੜੇ ਜਾਂਦੇ ਹਨ ਅਤੇ ਫਿਰ {overheadBase} 'ਤੇ {overheadPercent}% ਓਵਰਹੈੱਡ ਲਾਇਆ ਜਾਂਦਾ ਹੈ। ਅੰਤਿਮ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਕੀ ਹੈ?"
+      "ਸੋਲਰ ਉਪਕਰਣ ₹{purchasePrice} ਵਿੱਚ ਖਰੀਦਿਆ ਜਾਂਦਾ ਹੈ। ਨਿਸ਼ਚਿਤ ਖਰਚ {flatExpenses} ਹਨ ਅਤੇ ਇਸ ਤੋਂ ਬਾਅਦ {overheadBase} 'ਤੇ {overheadPercent}% ਓਵਰਹੈੱਡ ਲੱਗਦਾ ਹੈ। ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਪਤਾ ਕਰੋ।",
+      "ਸੋਲਰ ਇੰਸਟਾਲੇਸ਼ਨ ਦੀ ਖਰੀਦ ਕੀਮਤ ₹{purchasePrice} ਹੈ, ਨਿਸ਼ਚਿਤ ਖਰਚ {flatExpenses} ਜੋੜੇ ਜਾਂਦੇ ਹਨ ਅਤੇ ਫਿਰ {overheadBase} 'ਤੇ {overheadPercent}% ਓਵਰਹੈੱਡ ਲਾਇਆ ਜਾਂਦਾ ਹੈ। ਅੰਤਿਮ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਕੀ ਹੈ?"
     ]
   },
   "PNL-QL-165": {
@@ -1142,12 +1142,12 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "A warehouse purchase of ₹{purchasePrice} plus flat expenses {flatExpenses} becomes ₹{effectiveCost} after overhead. The overhead base is {overheadBase}. Determine the overhead rate."
     ],
     "hi": [
-      "गोदाम इकाई का क्रय मूल्य ₹{purchasePrice}, फ्लैट खर्च {flatExpenses} और अंतिम प्रभावी लागत ₹{effectiveCost} है। शेष ओवरहेड {overheadBase} पर लगाया जाता है। ओवरहेड प्रतिशत ज्ञात कीजिए।",
-      "गोदाम की खरीद ₹{purchasePrice} और फ्लैट खर्च {flatExpenses} मिलकर ओवरहेड के बाद ₹{effectiveCost} हो जाते हैं। ओवरहेड आधार {overheadBase} है। ओवरहेड दर ज्ञात कीजिए।"
+      "गोदाम इकाई का क्रय मूल्य ₹{purchasePrice}, निश्चित खर्च {flatExpenses} और अंतिम प्रभावी लागत ₹{effectiveCost} है। शेष ओवरहेड {overheadBase} पर लगाया जाता है। ओवरहेड प्रतिशत ज्ञात कीजिए।",
+      "गोदाम की खरीद ₹{purchasePrice} और निश्चित खर्च {flatExpenses} मिलकर ओवरहेड के बाद ₹{effectiveCost} हो जाते हैं। ओवरहेड आधार {overheadBase} है। ओवरहेड दर ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਗੋਦਾਮ ਇਕਾਈ ਦਾ ਖਰੀਦ ਮੁੱਲ ₹{purchasePrice}, ਫਲੈਟ ਖਰਚ {flatExpenses} ਅਤੇ ਅੰਤਿਮ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ₹{effectiveCost} ਹੈ। ਬਾਕੀ ਓਵਰਹੈੱਡ {overheadBase} 'ਤੇ ਲਾਇਆ ਜਾਂਦਾ ਹੈ। ਓਵਰਹੈੱਡ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
-      "ਗੋਦਾਮ ਦੀ ਖਰੀਦ ₹{purchasePrice} ਅਤੇ ਫਲੈਟ ਖਰਚ {flatExpenses} ਮਿਲ ਕੇ ਓਵਰਹੈੱਡ ਤੋਂ ਬਾਅਦ ₹{effectiveCost} ਹੋ ਜਾਂਦੇ ਹਨ। ਓਵਰਹੈੱਡ ਆਧਾਰ {overheadBase} ਹੈ। ਓਵਰਹੈੱਡ ਦਰ ਪਤਾ ਕਰੋ।"
+      "ਗੋਦਾਮ ਇਕਾਈ ਦਾ ਖਰੀਦ ਮੁੱਲ ₹{purchasePrice}, ਨਿਸ਼ਚਿਤ ਖਰਚ {flatExpenses} ਅਤੇ ਅੰਤਿਮ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ₹{effectiveCost} ਹੈ। ਬਾਕੀ ਓਵਰਹੈੱਡ {overheadBase} 'ਤੇ ਲਾਇਆ ਜਾਂਦਾ ਹੈ। ਓਵਰਹੈੱਡ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+      "ਗੋਦਾਮ ਦੀ ਖਰੀਦ ₹{purchasePrice} ਅਤੇ ਨਿਸ਼ਚਿਤ ਖਰਚ {flatExpenses} ਮਿਲ ਕੇ ਓਵਰਹੈੱਡ ਤੋਂ ਬਾਅਦ ₹{effectiveCost} ਹੋ ਜਾਂਦੇ ਹਨ। ਓਵਰਹੈੱਡ ਆਧਾਰ {overheadBase} ਹੈ। ਓਵਰਹੈੱਡ ਦਰ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-167": {
@@ -1230,8 +1230,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "{quantity} इकाइयों के लिए स्थिर लागत ₹{fixedCost}, प्रति इकाई परिवर्ती लागत ₹{variableCostPerUnit} और लक्ष्य लाभ ₹{targetProfit} है। आवश्यक प्रति इकाई विक्रय मूल्य ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਇੱਕ ਫਰਨੀਚਰ ਨਿਰਮਾਤਾ ਦੀ ਸਥਿਰ ਲਾਗਤ ₹{fixedCost} ਅਤੇ ਪ੍ਰਤੀ ਇਕਾਈ ਬਦਲਦੀ ਲਾਗਤ ₹{variableCostPerUnit} ਹੈ। {quantity} ਇਕਾਈਆਂ ਵੇਚ ਕੇ ₹{targetProfit} ਲਾਭ ਕਮਾਉਣ ਲਈ ਪ੍ਰਤੀ ਇਕਾਈ ਵਿਕਰੀ ਮੁੱਲ ਕਿੰਨਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ?",
-      "{quantity} ਇਕਾਈਆਂ ਲਈ ਸਥਿਰ ਲਾਗਤ ₹{fixedCost}, ਪ੍ਰਤੀ ਇਕਾਈ ਬਦਲਦੀ ਲਾਗਤ ₹{variableCostPerUnit} ਅਤੇ ਟਾਰਗੇਟ ਲਾਭ ₹{targetProfit} ਹੈ। ਲੋੜੀਂਦਾ ਪ੍ਰਤੀ ਇਕਾਈ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਫਰਨੀਚਰ ਨਿਰਮਾਤਾ ਦੀ ਸਥਿਰ ਲਾਗਤ ₹{fixedCost} ਅਤੇ ਪ੍ਰਤੀ ਇਕਾਈ ਬਦਲਦੀ ਲਾਗਤ ₹{variableCostPerUnit} ਹੈ। {quantity} ਇਕਾਈਆਂ ਵੇਚ ਕੇ ₹{targetProfit} ਮੁਨਾਫ਼ਾ ਕਮਾਉਣ ਲਈ ਪ੍ਰਤੀ ਇਕਾਈ ਵਿਕਰੀ ਮੁੱਲ ਕਿੰਨਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ?",
+      "{quantity} ਇਕਾਈਆਂ ਲਈ ਸਥਿਰ ਲਾਗਤ ₹{fixedCost}, ਪ੍ਰਤੀ ਇਕਾਈ ਬਦਲਦੀ ਲਾਗਤ ₹{variableCostPerUnit} ਅਤੇ ਟਾਰਗੇਟ ਮੁਨਾਫ਼ਾ ₹{targetProfit} ਹੈ। ਲੋੜੀਂਦਾ ਪ੍ਰਤੀ ਇਕਾਈ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-173": {
@@ -1328,8 +1328,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "{lossPercent}% हानि के बाद केवल घटी हुई पूंजी बचती है। मूल पूंजी तक वापस पहुँचने के लिए शेष राशि पर आवश्यक लाभ प्रतिशत ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਇੱਕ ਵਪਾਰੀ ਆਪਣੀ ਪੂੰਜੀ ਦਾ {lossPercent}% ਗੁਆ ਲੈਂਦਾ ਹੈ। ਮੂਲ ਪੂੰਜੀ ਵਾਪਸ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਬਾਕੀ ਪੂੰਜੀ 'ਤੇ ਕਿੰਨਾ ਪ੍ਰਤੀਸ਼ਤ ਲਾਭ ਚਾਹੀਦਾ ਹੈ?",
-      "{lossPercent}% ਘਾਟੇ ਤੋਂ ਬਾਅਦ ਘੱਟੀ ਹੋਈ ਪੂੰਜੀ ਬਚਦੀ ਹੈ। ਮੂਲ ਪੂੰਜੀ ਤੱਕ ਵਾਪਸ ਪਹੁੰਚਣ ਲਈ ਬਾਕੀ ਰਕਮ 'ਤੇ ਲੋੜੀਂਦਾ ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਵਪਾਰੀ ਆਪਣੀ ਪੂੰਜੀ ਦਾ {lossPercent}% ਗੁਆ ਲੈਂਦਾ ਹੈ। ਮੂਲ ਪੂੰਜੀ ਵਾਪਸ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਬਾਕੀ ਪੂੰਜੀ 'ਤੇ ਕਿੰਨਾ ਪ੍ਰਤੀਸ਼ਤ ਮੁਨਾਫ਼ਾ ਚਾਹੀਦਾ ਹੈ?",
+      "{lossPercent}% ਘਾਟੇ ਤੋਂ ਬਾਅਦ ਘੱਟੀ ਹੋਈ ਪੂੰਜੀ ਬਚਦੀ ਹੈ। ਮੂਲ ਪੂੰਜੀ ਤੱਕ ਵਾਪਸ ਪਹੁੰਚਣ ਲਈ ਬਾਕੀ ਰਕਮ 'ਤੇ ਲੋੜੀਂਦਾ ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-180": {
@@ -1342,8 +1342,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "ऑनलाइन बिक्री से ₹{grossSellingPrice} मिलते हैं, लेकिन प्लेटफॉर्म {commissionPercent}% कमीशन रखता है। प्रभावी लागत ₹{effectiveCost} होने पर वास्तविक लाभ या हानि की राशि और दर ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਕਿਸੇ ਉਤਪਾਦ ਦੀ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ₹{effectiveCost} ਹੈ ਅਤੇ ਇਹ ਆਨਲਾਈਨ ₹{grossSellingPrice} ਵਿੱਚ ਵਿਕਦਾ ਹੈ। ਮਾਰਕੀਟਪਲੇਸ ਕੁੱਲ ਕੀਮਤ ਦਾ {commissionPercent}% ਕੱਟਦਾ ਹੈ। ਲਾਭ ਜਾਂ ਘਾਟੇ ਦੀ ਰਕਮ ਅਤੇ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
-      "ਆਨਲਾਈਨ ਵਿਕਰੀ ਤੋਂ ₹{grossSellingPrice} ਮਿਲਦੇ ਹਨ, ਪਰ ਪਲੇਟਫਾਰਮ {commissionPercent}% ਕਮਿਸ਼ਨ ਰੱਖਦਾ ਹੈ। ਪ੍ਰਭਾਵੀ ਲਾਗਤ ₹{effectiveCost} ਹੋਣ 'ਤੇ ਅਸਲ ਲਾਭ ਜਾਂ ਘਾਟੇ ਦੀ ਰਕਮ ਅਤੇ ਦਰ ਪਤਾ ਕਰੋ।"
+      "ਕਿਸੇ ਉਤਪਾਦ ਦੀ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ₹{effectiveCost} ਹੈ ਅਤੇ ਇਹ ਆਨਲਾਈਨ ₹{grossSellingPrice} ਵਿੱਚ ਵਿਕਦਾ ਹੈ। ਮਾਰਕੀਟਪਲੇਸ ਕੁੱਲ ਕੀਮਤ ਦਾ {commissionPercent}% ਕੱਟਦਾ ਹੈ। ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟੇ ਦੀ ਰਕਮ ਅਤੇ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+      "ਆਨਲਾਈਨ ਵਿਕਰੀ ਤੋਂ ₹{grossSellingPrice} ਮਿਲਦੇ ਹਨ, ਪਰ ਪਲੇਟਫਾਰਮ {commissionPercent}% ਕਮਿਸ਼ਨ ਰੱਖਦਾ ਹੈ। ਪ੍ਰਭਾਵੀ ਲਾਗਤ ₹{effectiveCost} ਹੋਣ 'ਤੇ ਅਸਲ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟੇ ਦੀ ਰਕਮ ਅਤੇ ਦਰ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-181": {
