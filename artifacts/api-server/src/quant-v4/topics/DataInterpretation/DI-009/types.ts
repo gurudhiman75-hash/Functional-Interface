@@ -13,7 +13,11 @@ export type Di009TaskKind =
   | "MEDIAN_CLASS_IDENTIFICATION"
   | "KTH_OBSERVATION_CLASS"
   | "APPROX_GROUPED_MEAN_FROM_HISTOGRAM"
-  | "APPROX_GROUPED_MODE_FROM_HISTOGRAM";
+  | "APPROX_GROUPED_MODE_FROM_HISTOGRAM"
+  | "MEDIAN_VALUE_FROM_HISTOGRAM"
+  | "PERCENT_BELOW_BOUNDARY";
+
+export type Di009Language = "en" | "hi" | "pa";
 
 export type Di009Difficulty = "Easy" | "Medium" | "Hard";
 
@@ -37,7 +41,10 @@ export type Di009HistogramBin = Readonly<{
  */
 export type Di009Stimulus = Readonly<{
   kind: "HISTOGRAM";
+  contextId: string;
+  language: Di009Language;
   title: string;
+  description: string;
   instruction: string;
   bins: readonly Di009HistogramBin[];
   classWidth: number;
@@ -88,7 +95,7 @@ export type Di009QuestionSet = Readonly<{
   packageId: "DI-009";
   setId: string;
   seed: string;
-  language: "en";
+  language: Di009Language;
   examProfile: Di009ExamProfile;
   optionCount: 4;
   setDifficulty: "HISTOGRAM_MIXED";
@@ -107,7 +114,7 @@ export type Di009QuestionSet = Readonly<{
     presentationAuthority: "DATA_INTERPRETATION_SHARED_VISUALS";
     questionLogicVersion: "DI-009-QUESTION-LOGIC-V3";
     setContractVersion: "DI-009-SET-CONTRACT-V3";
-    arithmeticAuthority: "EXACT_SOURCE_WITH_EXPLICIT_WHOLE_ROUNDING";
+    arithmeticAuthority: "EXACT_WHOLE_NUMBER_ANSWERS";
     reviewStatus: "UNREVIEWED";
     questionStudioDiscoverable: false;
     questionBankStatus: "NOT_STORED";

@@ -1,9 +1,11 @@
 import { hashSeed, seededRandom, shuffle } from "../DI-001/exact";
 import { buildDi009Stimulus } from "./histogram-shapes";
 import { buildDi009Drafts, type Di009Candidate, type Di009Draft } from "./task-builders";
+import { ordinal } from "../grouped-data-v1";
 import type {
   Di009Difficulty,
   Di009ExamProfile,
+  Di009Language,
   Di009Option,
   Di009Question,
   Di009QuestionSet,
@@ -28,6 +30,8 @@ const ALL_TASK_KINDS: readonly Di009TaskKind[] = [
   "KTH_OBSERVATION_CLASS",
   "APPROX_GROUPED_MEAN_FROM_HISTOGRAM",
   "APPROX_GROUPED_MODE_FROM_HISTOGRAM",
+  "MEDIAN_VALUE_FROM_HISTOGRAM",
+  "PERCENT_BELOW_BOUNDARY",
 ];
 
 const TASK_DIFFICULTY: Readonly<Record<Di009TaskKind, Di009Difficulty>> = {
@@ -44,33 +48,47 @@ const TASK_DIFFICULTY: Readonly<Record<Di009TaskKind, Di009Difficulty>> = {
   KTH_OBSERVATION_CLASS: "Hard",
   APPROX_GROUPED_MEAN_FROM_HISTOGRAM: "Hard",
   APPROX_GROUPED_MODE_FROM_HISTOGRAM: "Hard",
+  MEDIAN_VALUE_FROM_HISTOGRAM: "Hard",
+  PERCENT_BELOW_BOUNDARY: "Medium",
 };
 
 function applyDifficultyPolicy(draft: Di009Draft): Di009Draft {
   return { ...draft, difficulty: TASK_DIFFICULTY[draft.kind] };
 }
 
-function formatOrdinal(value: number): string {
-  const mod100 = value % 100;
-  if (mod100 >= 11 && mod100 <= 13) return `${value}th`;
-  if (value % 10 === 1) return `${value}st`;
-  if (value % 10 === 2) return `${value}nd`;
-  if (value % 10 === 3) return `${value}rd`;
-  return `${value}th`;
-}
-
-function applyEditorialPolicy(draft: Di009Draft): Di009Draft {
-  if (draft.kind !== "KTH_OBSERVATION_CLASS") return draft;
-  const rank = Number(draft.evidence.rank);
-  if (!Number.isSafeInteger(rank) || rank < 1) return draft;
-  return { ...draft, stem: draft.stem.replaceAll(`${rank}th`, formatOrdinal(rank)) };
-}
-
-function hasCorrectKthLanguage(question: Di009Question): boolean {
+function hasCorrectKthLanguage(question: Di009Question, language: Di009Language): boolean {
   if (question.kind !== "KTH_OBSERVATION_CLASS") return true;
   const rank = Number(question.evidence.rank);
   if (!Number.isSafeInteger(rank) || rank < 1) return false;
-  return question.stem.includes(formatOrdinal(rank)) || question.stem.includes(`observation number ${rank}`);
+  return question.stem.includes(ordinal(language, rank));
+}
+
+const LATIN = /[A-Za-z]/u;
+
+function learnerText(question: Di009Question) {
+  const table = question.explanation.workingTable;
+  return [
+    question.stem,
+    ...question.options,
+    question.explanation.keyIdea,
+    ...question.explanation.steps,
+    ...(table?.headers ?? []),
+    ...(table?.rows.flat() ?? []),
+  ];
+}
+
+function isNativeScript(question: Di009Question, language: Di009Language) {
+  if (language === "en") return true;
+  return learnerText(question).every((text) => !LATIN.test(text));
+}
+
+function answerInLastStep(question: Di009Question) {
+  const last = question.explanation.steps.at(-1) ?? "";
+  return last.includes(question.answer);
+}
+
+function isQuestionStem(question: Di009Question) {
+  return question.stem.trim().endsWith("?");
 }
 
 function numericRescueCandidates(answer: string): Di009Candidate[] {
@@ -167,7 +185,7 @@ function validateSet(set: Omit<Di009QuestionSet, "validation">) {
   add("NO_REPEATED_TASK", new Set(set.questions.map((question) => question.kind)).size === set.questions.length, "A set must not repeat the same task family.");
   add("KNOWN_TASKS", set.questions.every((question) => ALL_TASK_KINDS.includes(question.kind)), "Every question must belong to the DI-009 V2 contract library.");
   add("DIFFICULTY_POLICY", set.questions.every((question) => question.difficulty === TASK_DIFFICULTY[question.kind]), "Every task family must use the calibrated DI-009 V2 difficulty policy.");
-  add("ORDINAL_LANGUAGE", set.questions.every(hasCorrectKthLanguage), "Kth-observation stems must use a grammatically correct ordinal or the neutral observation-number surface.");
+  add("ORDINAL_LANGUAGE", set.questions.every((question) => hasCorrectKthLanguage(question, set.language)), "Kth-observation stems must use a grammatically correct ordinal or the neutral observation-number surface.");
   add("DIFFICULTY_MIX", set.questions.filter((question) => question.difficulty === "Easy").length === 1 && set.questions.filter((question) => question.difficulty === "Medium").length === 2 && set.questions.filter((question) => question.difficulty === "Hard").length === 2, "Each set must contain 1 Easy, 2 Medium and 2 Hard questions.");
   add("FOUR_UNIQUE_OPTIONS", set.questions.every((question) => question.options.length === 4 && new Set(question.options).size === 4), "Every question must expose four unique options.");
   add("ANSWER_INDEX_VALID", set.questions.every((question) => question.options[question.correctIndex] === question.answer), "Correct-index metadata must point to the exact answer.");
@@ -175,6 +193,9 @@ function validateSet(set: Omit<Di009QuestionSet, "validation">) {
   add("MISCONCEPTION_OWNED_DISTRACTORS", set.questions.every((question) => question.optionMetadata.filter((option) => option.misconceptionId !== "CORRECT").every((option) => option.misconceptionId.length > 3 && option.derivation.length > 12)), "Every distractor must carry a misconception id and derivation.");
   add("EXPLANATION_PRESENT", set.questions.every((question) => question.explanation.keyIdea.length > 10 && question.explanation.steps.length >= 1), "Every question needs a concise question-specific explanation.");
   add("WORKING_TABLE_SHAPE", set.questions.every((question) => !question.explanation.workingTable || question.explanation.workingTable.rows.every((row) => row.length === question.explanation.workingTable!.headers.length)), "Explanation working tables must be rectangular.");
+  add("NATIVE_SCRIPT", set.questions.every((question) => isNativeScript(question, set.language)), "Hindi and Punjabi questions must contain no Latin letters.");
+  add("ANSWER_IN_LAST_STEP", set.questions.every(answerInLastStep), "The last explanation step must state the answer.");
+  add("QUESTION_STEMS", set.questions.every(isQuestionStem), "Every stem must be a question ending in a question mark.");
   add("REVIEW_ONLY", !set.traceability.questionStudioDiscoverable && set.traceability.questionBankStatus === "NOT_STORED" && set.traceability.testEligibility === "INELIGIBLE" && !set.traceability.mockTestEligible && !set.traceability.publiclyPublishable && !set.traceability.automaticStudentPublication, "DI-009 must remain fully review-only before explicit approval.");
 
   return { valid: checks.every((check) => check.passed), checks } as const;
@@ -183,11 +204,14 @@ function validateSet(set: Omit<Di009QuestionSet, "validation">) {
 export function generateDi009HistogramSet(input: {
   seed: string;
   examProfile: Di009ExamProfile;
+  language?: Di009Language;
 }): Di009QuestionSet {
   const seed = input.seed.trim();
   if (!seed) throw new Error("DI-009 requires a non-empty deterministic seed.");
-  const stimulus = buildDi009Stimulus(seed, input.examProfile);
-  const drafts = buildDi009Drafts(seed, stimulus).map(applyDifficultyPolicy).map(applyEditorialPolicy);
+  const language = input.language ?? "en";
+  const tier = input.examProfile === "SSC_CGL_TIER_II" ? "TIER_II" : "TIER_I";
+  const stimulus = buildDi009Stimulus(seed, input.examProfile, language);
+  const drafts = buildDi009Drafts(seed, stimulus, tier).map(applyDifficultyPolicy);
   const selected = chooseQuestionMix(seed, drafts);
   const setId = `DI-009-${input.examProfile}-${hashSeed(`${seed}:${input.examProfile}`).toString(16).padStart(8, "0")}`;
 
@@ -213,7 +237,7 @@ export function generateDi009HistogramSet(input: {
     packageId: "DI-009" as const,
     setId,
     seed,
-    language: "en" as const,
+    language,
     examProfile: input.examProfile,
     optionCount: OPTION_COUNT,
     setDifficulty: "HISTOGRAM_MIXED" as const,
@@ -228,7 +252,7 @@ export function generateDi009HistogramSet(input: {
       presentationAuthority: "DATA_INTERPRETATION_SHARED_VISUALS" as const,
       questionLogicVersion: "DI-009-QUESTION-LOGIC-V3" as const,
       setContractVersion: "DI-009-SET-CONTRACT-V3" as const,
-      arithmeticAuthority: "EXACT_SOURCE_WITH_EXPLICIT_WHOLE_ROUNDING" as const,
+      arithmeticAuthority: "EXACT_WHOLE_NUMBER_ANSWERS" as const,
       reviewStatus: "UNREVIEWED" as const,
       questionStudioDiscoverable: false as const,
       questionBankStatus: "NOT_STORED" as const,

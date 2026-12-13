@@ -1,7 +1,7 @@
 import { hashSeed, seededRandom, shuffle } from "../DI-001/exact";
 import { buildDi009Stimulus } from "./histogram-shapes";
 import { buildDi009Drafts, type Di009Candidate, type Di009Draft } from "./task-builders";
-import type { Di009ExamProfile, Di009Option, Di009Question, Di009TaskKind } from "./types";
+import type { Di009ExamProfile, Di009Language, Di009Option, Di009Question, Di009TaskKind } from "./types";
 
 const OPTION_COUNT = 4 as const;
 
@@ -19,24 +19,12 @@ const DIFFICULTY_BY_TASK = {
   KTH_OBSERVATION_CLASS: "Hard",
   APPROX_GROUPED_MEAN_FROM_HISTOGRAM: "Hard",
   APPROX_GROUPED_MODE_FROM_HISTOGRAM: "Hard",
+  MEDIAN_VALUE_FROM_HISTOGRAM: "Hard",
+  PERCENT_BELOW_BOUNDARY: "Medium",
 } as const satisfies Readonly<Record<Di009TaskKind, Di009Question["difficulty"]>>;
 
-function formatOrdinal(value: number): string {
-  const mod100 = value % 100;
-  if (mod100 >= 11 && mod100 <= 13) return `${value}th`;
-  if (value % 10 === 1) return `${value}st`;
-  if (value % 10 === 2) return `${value}nd`;
-  if (value % 10 === 3) return `${value}rd`;
-  return `${value}th`;
-}
-
 function normalizeDraft(draft: Di009Draft): Di009Draft {
-  let next = { ...draft, difficulty: DIFFICULTY_BY_TASK[draft.kind] };
-  if (next.kind === "KTH_OBSERVATION_CLASS") {
-    const rank = Number(next.evidence.rank);
-    if (Number.isSafeInteger(rank) && rank > 0) next = { ...next, stem: next.stem.replaceAll(`${rank}th`, formatOrdinal(rank)) };
-  }
-  return next;
+  return { ...draft, difficulty: DIFFICULTY_BY_TASK[draft.kind] };
 }
 
 function numericRescueCandidates(answer: string): Di009Candidate[] {
@@ -84,7 +72,7 @@ function buildOptions(seed: string, answer: string, candidates: readonly Di009Ca
 
 const MAX_PERMANENT_TASK_ATTEMPTS = 128;
 
-export function generateDi009PermanentQuestion(input: { seed: string; examProfile: Di009ExamProfile; taskKind: Di009TaskKind }) {
+export function generateDi009PermanentQuestion(input: { seed: string; examProfile: Di009ExamProfile; taskKind: Di009TaskKind; language?: Di009Language }) {
   const requestedSeed = input.seed.trim();
   if (!requestedSeed) throw new Error("DI-009 permanent generation requires a non-empty seed.");
 
@@ -92,8 +80,9 @@ export function generateDi009PermanentQuestion(input: { seed: string; examProfil
     const sourceSeed = attempt === 0
       ? requestedSeed
       : `${requestedSeed}:PERM:${input.taskKind}:${attempt}`;
-    const stimulus = buildDi009Stimulus(sourceSeed, input.examProfile);
-    const draft = buildDi009Drafts(sourceSeed, stimulus).map(normalizeDraft).find((item) => item.kind === input.taskKind);
+    const stimulus = buildDi009Stimulus(sourceSeed, input.examProfile, input.language ?? "en");
+    const tier = input.examProfile === "SSC_CGL_TIER_II" ? "TIER_II" : "TIER_I";
+    const draft = buildDi009Drafts(sourceSeed, stimulus, tier).map(normalizeDraft).find((item) => item.kind === input.taskKind);
     if (!draft) continue;
 
     const built = buildOptions(`${sourceSeed}:${input.examProfile}:${draft.kind}`, draft.answer, draft.candidates);
@@ -117,6 +106,7 @@ export function generateDi009PermanentQuestion(input: { seed: string; examProfil
       sourceSeed,
       generationAttempt: attempt,
       examProfile: input.examProfile,
+      language: input.language ?? "en",
       stimulus,
       question,
       traceability: {

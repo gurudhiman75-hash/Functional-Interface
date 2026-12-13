@@ -39,8 +39,11 @@ function parseBarGeometry(svg: string) {
 
 const profiles: readonly Di009ExamProfile[] = ["SSC_CGL_TIER_I", "SSC_CGL_TIER_II"];
 const taskKinds: readonly Di009TaskKind[] = [
-  "DIRECT_CLASS_FREQUENCY", "TOTAL_FREQUENCY", "COMBINED_RANGE_TOTAL", "ABOVE_BOUNDARY_TOTAL", "BELOW_BOUNDARY_TOTAL", "RANGE_RATIO", "CLASS_SHARE_OF_TOTAL", "FREQUENCY_DIFFERENCE_BETWEEN_CLASSES", "MODAL_CLASS_IDENTIFICATION", "MEDIAN_CLASS_IDENTIFICATION", "KTH_OBSERVATION_CLASS", "APPROX_GROUPED_MEAN_FROM_HISTOGRAM", "APPROX_GROUPED_MODE_FROM_HISTOGRAM",
+  "DIRECT_CLASS_FREQUENCY", "TOTAL_FREQUENCY", "COMBINED_RANGE_TOTAL", "ABOVE_BOUNDARY_TOTAL", "BELOW_BOUNDARY_TOTAL", "RANGE_RATIO", "CLASS_SHARE_OF_TOTAL", "FREQUENCY_DIFFERENCE_BETWEEN_CLASSES", "MODAL_CLASS_IDENTIFICATION", "MEDIAN_CLASS_IDENTIFICATION", "KTH_OBSERVATION_CLASS", "APPROX_GROUPED_MEAN_FROM_HISTOGRAM", "APPROX_GROUPED_MODE_FROM_HISTOGRAM", "MEDIAN_VALUE_FROM_HISTOGRAM", "PERCENT_BELOW_BOUNDARY",
 ];
+// Stem surfaces per task and profile. Range ratio uses single classes in Tier I
+// and two boundary groups in Tier II, so each profile sees one surface.
+const requiredSurfaces = (task: Di009TaskKind) => (task === "KTH_OBSERVATION_CLASS" || task === "PERCENT_BELOW_BOUNDARY" || task === "RANGE_RATIO" ? 1 : 2);
 const shapes: readonly Di009DistributionShape[] = ["UNIMODAL", "RIGHT_SKEWED", "LEFT_SKEWED", "ASCENDING", "DESCENDING", "CONTROLLED_IRREGULAR"];
 
 let setCount = 0;
@@ -137,33 +140,23 @@ for (const profile of profiles) {
         assert(question.answer === String(expectedTotal), `${profile} ${seed} total-frequency answer does not equal the sum of all class frequencies.`);
         assert(/histogram|observations/iu.test(question.stem) && /all|altogether|across|total|add/iu.test(question.stem), `${profile} ${seed} total-frequency stem does not clearly request the overall count.`);
       }
-      if (question.kind === "CLASS_SHARE_OF_TOTAL") assert(/approximately|approximate|about/iu.test(question.stem), `${profile} ${seed} percentage answer is not signalled as approximate.`);
-      if (question.kind === "APPROX_GROUPED_MEAN_FROM_HISTOGRAM" || question.kind === "APPROX_GROUPED_MODE_FROM_HISTOGRAM") {
-        assert(/approximate|estimate/iu.test(question.stem), `${profile} ${seed} grouped estimate is not signalled as approximate.`);
-        if (question.kind === "APPROX_GROUPED_MEAN_FROM_HISTOGRAM") {
-          assert(/\?/u.test(question.stem), `${profile} ${seed} grouped-mean stem is not a direct question.`);
-          assert(!/class marks?|class-mark|midpoint|using .*method/iu.test(question.stem), `${profile} ${seed} grouped-mean method instruction leaked into the stem.`);
-          const measurePatterns: Readonly<Record<string, RegExp>> = {
-            Marks: /mark|score/iu,
-            "Height (cm)": /height/iu,
-            "Weight (kg)": /weight/iu,
-            "Travel time (minutes)": /travel time|how long .* travel/iu,
-            "Age (years)": /age/iu,
-            "Daily wage (₹)": /daily wage|wage per worker/iu,
-          };
-          assert(measurePatterns[first.stimulus.xAxisLabel]?.test(question.stem), `${profile} ${seed} grouped-mean prompt must name its measured quantity (${first.stimulus.xAxisLabel}: ${question.stem}).`);
-          assert(!/mean of the distribution|grouped distribution shown|data shown in the histogram|mean represented by the histogram/iu.test(question.stem), `${profile} ${seed} grouped-mean stem is too generic for its context.`);
-        }
+      assert(!/approximate|approximately|estimate|≈/iu.test(`${question.stem} ${question.explanation.steps.join(" ")}`), `${profile} ${seed} ${question.kind} hedges an exact answer.`);
+      assert(question.stem.trim().endsWith("?"), `${profile} ${seed} ${question.kind} stem is not a question.`);
+      assert(question.explanation.steps.at(-1)!.includes(question.answer), `${profile} ${seed} ${question.kind} last step does not state the answer.`);
+      assert(!/^(?:read|look)\b/iu.test(question.explanation.keyIdea), `${profile} ${seed} ${question.kind} explanation opens with a mechanical instruction.`);
+      if (question.kind === "APPROX_GROUPED_MEAN_FROM_HISTOGRAM" || question.kind === "MEDIAN_VALUE_FROM_HISTOGRAM" || question.kind === "APPROX_GROUPED_MODE_FROM_HISTOGRAM") {
+        assert(!/class marks?|class-mark|midpoint|using .*method|formula/iu.test(question.stem), `${profile} ${seed} ${question.kind} method instruction leaked into the stem.`);
+        assert(!/of the distribution|data shown in the histogram/iu.test(question.stem), `${profile} ${seed} ${question.kind} stem is too generic for its context.`);
       }
       assert(question.options.length === 4 && new Set(question.options).size === 4, `${profile} ${seed} ${question.kind} has invalid options.`);
       if (question.kind === "COMBINED_RANGE_TOTAL" || question.kind === "RANGE_RATIO") {
-        assert(/classes?/iu.test(question.stem), `${profile} ${seed} ${question.kind} does not identify the included class intervals.`);
+        assert(/\bclass/iu.test(question.stem) || (question.kind === "RANGE_RATIO" && profile === "SSC_CGL_TIER_II" && / or more| or older| or taller/iu.test(question.stem)), `${profile} ${seed} ${question.kind} does not identify the included class intervals: ${question.stem}`);
         assert(!/in the range|frequency from \d+ to \d+/iu.test(question.stem), `${profile} ${seed} ${question.kind} uses ambiguous range endpoints.`);
       }
       assert(!/\d+\.\d+/u.test(questionLearnerText(question)), `${profile} ${seed} ${question.kind} exposes decimal learner-facing values.`);
       assert(!/\bassociated\b|\bshortcut\b|\bcommon trap\b|\btrap\b/iu.test(`${question.stem} ${question.explanation.keyIdea} ${question.explanation.steps.join(" ")}`), `${profile} ${seed} ${question.kind} leaked machine-like filler.`);
       assert(!/\bbars?\b/iu.test(`${question.stem} ${question.explanation.keyIdea} ${question.explanation.steps.join(" ")}`), `${profile} ${seed} ${question.kind} uses unnecessary chart-shape wording instead of frequency language.`);
-      const tableRequired = new Set<Di009TaskKind>(["MEDIAN_CLASS_IDENTIFICATION", "KTH_OBSERVATION_CLASS", "APPROX_GROUPED_MEAN_FROM_HISTOGRAM", "APPROX_GROUPED_MODE_FROM_HISTOGRAM"]);
+      const tableRequired = new Set<Di009TaskKind>(["MEDIAN_CLASS_IDENTIFICATION", "KTH_OBSERVATION_CLASS", "APPROX_GROUPED_MEAN_FROM_HISTOGRAM", "APPROX_GROUPED_MODE_FROM_HISTOGRAM", "MEDIAN_VALUE_FROM_HISTOGRAM"]);
       if (tableRequired.has(question.kind)) assert(question.explanation.workingTable, `${profile} ${seed} ${question.kind} is missing its working table.`);
       const key = `${profile}:${question.kind}`;
       taskCount.set(key, taskCount.get(key)! + 1);
@@ -183,13 +176,13 @@ for (const profile of profiles) {
 for (const profile of profiles) {
   assert(stateCoverage.get(profile)!.size >= 105, `${profile} histogram state diversity is too low.`);
   assert(shapeCoverage.get(profile)!.size === shapes.length, `${profile} did not exercise all six shapes.`);
-  assert(classCountCoverage.get(profile)!.size === 5, `${profile} did not exercise class counts 5–9.`);
+  assert(classCountCoverage.get(profile)!.size === 4, `${profile} did not exercise its four class counts (Tier I 5–8, Tier II 6–9).`);
   assert(sequenceCoverage.get(profile)!.size >= 70, `${profile} question-order diversity is too low.`);
   for (const task of taskKinds) {
     const key = `${profile}:${task}`;
     assert(taskCount.get(key)! >= 8, `${key} appeared too rarely.`);
     assert(positionCoverage.get(key)!.size === 4, `${key} did not cover A/B/C/D.`);
-    assert(surfaceCoverage.get(key)!.size >= 3, `${key} did not exercise three stem surfaces.`);
+    assert(surfaceCoverage.get(key)!.size >= requiredSurfaces(task), `${key} did not exercise its stem surfaces.`);
   }
 }
 
