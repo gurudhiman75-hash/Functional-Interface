@@ -1,3 +1,5 @@
+import { complementSteps } from "./complement-steps";
+import { renderProbabilityMathText } from "./math-text";
 import type { ProbabilityNativeLanguage } from "../multilingual-foundation";
 import { assertProbabilityNativeTextValid } from "../native-language-primitives";
 import type { ProbabilityQuestion } from "./types";
@@ -737,15 +739,17 @@ function mathSegments(value: string): string[] {
   return [...value.matchAll(MATH)].map((match) => match[0]!);
 }
 
-function translateSourceLine(sourceLine: string, language: ProbabilityNativeLanguage): string {
+function translateSourceLine(sourceLine: string, language: ProbabilityNativeLanguage, authoredBody?: string): string {
   const protectedLine = protectMath(sourceLine, language);
   const match = protectedLine.text.match(ROLE);
   if (!match) throw new Error(`Probability English explanation line has unsupported structure: ${sourceLine}`);
   const role = match[1]!;
   const step = match[2];
   const body = match[3]!;
-  const translatedBody = translateBody(body, language);
-  const nativeLine = restoreMath(`${localizeRole(role, step, language)} — ${translatedBody}`, protectedLine.math);
+  const translatedBody = authoredBody === undefined
+    ? restoreMath(translateBody(body, language), protectedLine.math)
+    : renderProbabilityMathText(authoredBody);
+  const nativeLine = `${localizeRole(role, step, language)} — ${translatedBody}`;
 
   const canonicalNativeMath = mathSegments(nativeLine).map((segment) =>
     canonicalizeProbabilityExplanationMathSegment(segment, language));
@@ -821,12 +825,15 @@ export function renderNativeSourceExplanationLines(
   language: ProbabilityNativeLanguage,
 ): string[] {
   const english = [...source.explanation.lines];
+  const authored = source.canonicalProblemId === "PRB-CP-002"
+    ? complementSteps(source.solveMode, source.parameters, language) : undefined;
+  if (authored && authored.length !== english.length - 1) throw new Error("Complement solution length mismatch");
   const native = naturalizeFinalPunjabiSelectionPhrases(
     language,
     preserveNamedHumanContext(
       source,
       language,
-      english.map((line) => translateSourceLine(line, language)),
+      english.map((line, i) => translateSourceLine(line, language, authored?.[i])),
     ),
   );
   if (native.length !== english.length) {

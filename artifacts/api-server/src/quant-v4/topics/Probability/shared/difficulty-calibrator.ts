@@ -60,6 +60,10 @@ export function calibrateEntryDifficulty(entry: ProbabilityTaskRegistryEntry): P
   if (entry.solveMode === "findMissingEventCountFromProbability") {
     return entry.qlId === "PRB-QL-006" ? "Hard" : "Medium";
   }
+  if (entry.cpId === "PRB-CP-002") {
+    if (entry.qlId === "PRB-QL-120" || entry.qlId === "PRB-QL-122") return "Hard";
+    if (entry.solveMode === "findExactlyKSuccessSmallCase") return "Medium";
+  }
   if (EASY_MODES.has(entry.solveMode)) return "Easy";
   if (HARD_MODES.has(entry.solveMode)) return "Hard";
   return "Medium";
@@ -78,7 +82,7 @@ export function assessProbabilityDifficulty(entry: ProbabilityTaskRegistryEntry,
     difficulty = "Hard";
     estimatedSteps = 3;
     reason = "A three-object selection needs more than one favourable composition or a complement.";
-  } else if (trials >= 5 && ["findAtMostKSuccessSmallCase", "findExactlyKSuccessSmallCase"].includes(entry.solveMode)) {
+  } else if (entry.cpId !== "PRB-CP-002" && trials >= 5 && ["findAtMostKSuccessSmallCase", "findExactlyKSuccessSmallCase"].includes(entry.solveMode)) {
     difficulty = "Hard";
     estimatedSteps = 3;
     reason = "Several binomial cases must be added.";

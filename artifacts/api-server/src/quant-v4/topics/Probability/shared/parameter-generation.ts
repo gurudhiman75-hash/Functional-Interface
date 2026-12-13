@@ -264,8 +264,8 @@ const CP002_COIN_STATE_LANES: Readonly<Record<string, Readonly<{ trials: number;
   "PRB-QL-102": { trials: 2 }, "PRB-QL-109": { trials: 3 }, "PRB-QL-116": { trials: 4 }, "PRB-QL-123": { trials: 5 },
   "PRB-QL-103": { trials: 2 }, "PRB-QL-110": { trials: 3 }, "PRB-QL-117": { trials: 4 }, "PRB-QL-124": { trials: 5 },
   "PRB-QL-104": { trials: 2 }, "PRB-QL-111": { trials: 3 }, "PRB-QL-118": { trials: 4 },
-  "PRB-QL-105": { trials: 3, k: 1 }, "PRB-QL-112": { trials: 4, k: 2 }, "PRB-QL-119": { trials: 4, k: 1 },
-  "PRB-QL-106": { trials: 3, k: 1 }, "PRB-QL-113": { trials: 4, k: 2 }, "PRB-QL-120": { trials: 4, k: 3 },
+  "PRB-QL-105": { trials: 5, k: 3 }, "PRB-QL-112": { trials: 4, k: 2 }, "PRB-QL-119": { trials: 5, k: 4 },
+  "PRB-QL-106": { trials: 3, k: 1 }, "PRB-QL-113": { trials: 4, k: 2 }, "PRB-QL-120": { trials: 5, k: 3 },
   "PRB-QL-107": { trials: 2 }, "PRB-QL-114": { trials: 3 }, "PRB-QL-121": { trials: 4 },
 });
 
@@ -306,7 +306,20 @@ function generateProbabilityParametersCore(entry: ProbabilityTaskRegistryEntry, 
     const target = pickRandom(random, ["red", "blue", "green"] as const); return { red, blue, green, target };
   }
 
-  if (mode === "findComplementProbability") { const f = reducedFraction(random, 6, 14); return { givenNumerator: f.numerator, givenDenominator: f.denominator, eventLabel: pickRandom(random, ["a machine passes inspection", "a candidate qualifies", "a train arrives on time"] as const) }; }
+  if (mode === "findComplementProbability") {
+    if (entry.qlId === "PRB-QL-122") {
+      const firstDenominator = randomInt(random, 3, 6);
+      const secondDenominator = randomInt(random, 7, 12);
+      return { firstDenominator, secondDenominator, eventLabel: "neither alarm sounds",
+        givenNumerator: 1, givenDenominator: firstDenominator * secondDenominator };
+    }
+    const eventLabel = entry.qlId === "PRB-QL-101" ? "a machine passes inspection"
+      : entry.qlId === "PRB-QL-108" ? "a candidate qualifies" : "a train arrives on time";
+    const f = reducedFraction(random, 6, 14);
+    // Avoid giving away the answer when the event is its own numerical complement.
+    return { givenNumerator: f.numerator * 2 === f.denominator ? f.numerator + 1 : f.numerator,
+      givenDenominator: f.denominator, eventLabel };
+  }
   if (["findAtLeastOneUsingComplement", "findNoneProbability", "findExactlyOneSuccess", "findExactlyKSuccessSmallCase", "findAtMostKSuccessSmallCase", "findAllSuccessOrNotAll"].includes(mode)) {
     const lane = CP002_COIN_STATE_LANES[entry.qlId];
     if (lane) {

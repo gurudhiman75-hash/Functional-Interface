@@ -88,12 +88,7 @@ export interface ProbabilityMultilingualPreview {
 }
 
 type NativeEditorial = Prb001NativeEditorialEntry | Prb002NativeEditorialEntry;
-type NativeBindingLocalizer = (
-  value: unknown,
-  language: ProbabilityNativeLanguage,
-  context?: Record<string, unknown>,
-) => unknown;
-
+type NativeBindingLocalizer = typeof localizePrb001NativeBindingValue;
 function sourceExplanationId(source: ProbabilityQuestion): string {
   return source.explanation.explanationId;
 }
@@ -102,7 +97,7 @@ function buildNativeRenderContext(source: ProbabilityQuestion): Record<string, u
   const context: Record<string, unknown> = {
     ...source.parameters,
     answerInstruction: source.answer,
-    answerDimension: source.answerDimension,
+    answerDimension: source.parameters.answerDimension,
   };
 
   for (const [key, value] of Object.entries(source.parameters)) {
@@ -376,7 +371,11 @@ export function renderProbabilityNativePreview(
     sourceQuestionId: source.questionId,
     sourceExplanationId: englishExplanationId,
     qlId: source.questionLanguageId,
-    eventWording: editorial.eventWording,
+    eventWording: source.questionLanguageId === "PRB-QL-122"
+      ? (language === "hi" ? "कम से कम एक अलार्म बजना" : "ਘੱਟੋ-ਘੱਟ ਇੱਕ ਅਲਾਰਮ ਵੱਜਣਾ")
+      : source.canonicalProblemId === "PRB-CP-002" && source.parameters.k
+        ? editorial.eventWording.replace(/\bk\b/g, String(source.parameters.k))
+        : editorial.eventWording,
     stem,
     options,
     correctIndex,

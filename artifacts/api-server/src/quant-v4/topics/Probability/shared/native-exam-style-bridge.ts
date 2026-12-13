@@ -1,3 +1,4 @@
+import { alarmStem } from "./complement-steps";
 import type { ProbabilityNativeLanguage } from "../multilingual-foundation";
 import type { ProbabilityQuestion } from "./types";
 import { renderNativeFinalStem } from "./native-final-stem-renderer";
@@ -50,8 +51,9 @@ export function renderNativeStudentFacingStem(
   source: ProbabilityQuestion,
   language: ProbabilityNativeLanguage,
 ): string {
-  const polishedStem = renderNativeFinalStem(source, language);
-  const stem = renderNativeClassicalContextStem(source, language, polishedStem);
+  const stem = source.parameters.firstDenominator
+    ? alarmStem(source.parameters, language)
+    : renderNativeClassicalContextStem(source, language, renderNativeFinalStem(source, language));
   const sourceNumbers = numericTokens(source.stem);
   const nativeNumbers = numericTokens(stem);
   const implicitNumbers = allowedImplicitNumbers(source.stem);

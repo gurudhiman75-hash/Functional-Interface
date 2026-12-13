@@ -233,7 +233,7 @@ export function remodelExamReadinessExplanation(
 
 export function buildProbabilityMockPolicy(entry: ProbabilityTaskRegistryEntry): ProbabilityMockPolicy {
   const eligible = !LEARNING_ONLY_QLS.has(entry.qlId);
-  const effectiveDifficulty: ProbabilityDifficulty = entry.cpId === "PRB-CP-001"
+  const effectiveDifficulty: ProbabilityDifficulty = entry.cpId === "PRB-CP-001" || entry.cpId === "PRB-CP-002"
     ? calibrateEntryDifficulty(entry)
     : ROUTINE_HARD_QLS.has(entry.qlId) ? "Medium" : entry.difficulty;
   return {

@@ -1,3 +1,4 @@
+import { alarmStem } from "./complement-steps";
 import { reverseStem } from "./classical-reverse";
 import type { EventExpression, GeneratedParameters, ProbabilityTaskRegistryEntry, SolvedProbability } from "./types";
 import { rational, rationalText } from "./rational";
@@ -164,6 +165,7 @@ export function renderStudentFacingStem(entry: ProbabilityTaskRegistryEntry, p: 
     case "findProbabilityFromSimpleFrequencyTable":
       return tidy(`A bag contains ${red} red, ${blue} blue and ${num(p, "green")} green balls. One ball is drawn at random. What is the probability of drawing a ${text(p, "target", "red")} ball?`);
     case "findComplementProbability": {
+      if (p.firstDenominator) return alarmStem(p, "en");
       const label = text(p, "eventLabel", "the event occurs");
       return tidy(`The probability that ${label} is ${frac(num(p, "givenNumerator"), num(p, "givenDenominator", 1))}. What is the probability that ${oppositeEvent(label)}?`);
     }

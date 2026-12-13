@@ -1,3 +1,4 @@
+import { complementSteps } from "./complement-steps";
 import type { GeneratedParameters, ProbabilityTaskRegistryEntry, SolvedProbability } from "./types";
 import { rational, rationalText } from "./rational";
 
@@ -847,6 +848,11 @@ export function remodelProbabilityExplanation(
 ): string[] {
   const mode = entry.solveMode;
   if (mode === "findMissingEventCountFromProbability") return baseExplanation;
+  if (entry.cpId === "PRB-CP-002") {
+    const [method, ...steps] = complementSteps(mode, parameters, "en");
+    return [`Method — ${method}`, ...steps.map((step, i) => `Step ${i + 1} — ${step}`),
+      `Answer — The required probability is ${solved.exactDisplay}.`];
+  }
   let explanation = baseExplanation;
 
   if (mode === "findProbabilityFromSimpleFrequencyTable") {

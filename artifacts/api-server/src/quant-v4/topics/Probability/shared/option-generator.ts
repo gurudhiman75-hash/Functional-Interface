@@ -56,6 +56,36 @@ export function generateProbabilityOptions(entry: ProbabilityTaskRegistryEntry, 
     if (typeof parameters.probabilityNumerator === "number") addCount(BigInt(parameters.probabilityNumerator), "USED_NUMERATOR_AS_COUNT");
   } else if (solved.answer.kind === "PROBABILITY") {
     const exact = solved.answer.exact;
+    if (entry.cpId === "PRB-CP-002") {
+      if (parameters.firstDenominator) {
+        const x = Number(parameters.firstDenominator), y = Number(parameters.secondDenominator);
+        addProbability(1, x * y, "FORGET_COMPLEMENT");
+        addProbability((x - 1) * (y - 1), x * y, "BOTH_INSTEAD_OF_EITHER");
+        addProbability(x + y - 2, x * y, "EXACTLY_ONE_ALARM");
+        addProbability(x + y, x * y, "ADDED_FAILURE_RATES");
+      } else if (parameters.trials) {
+        const n = Number(parameters.trials), k = Number(parameters.k);
+        const total = 2 ** n, hits = Number(solved.evidence.favourableOutcomeCount);
+        addProbability(total - hits, total, "USED_COMPLEMENT");
+        if (entry.solveMode === "findAtMostKSuccessSmallCase") {
+          const exactly = Number(combinationCount(n, k));
+          addProbability(exactly, total, "EXACTLY_INSTEAD_OF_AT_MOST");
+          addProbability(hits - exactly, total, "STRICTLY_LESS_THAN");
+        }
+        addProbability(n, total, "COUNT_ONLY_ONE_HEAD");
+        addProbability(1, total, "COUNT_ONE_ORDER_ONLY");
+        addProbability(2, total, "ALL_FACES_IDENTICAL");
+        addProbability(1, n + 1, "HEAD_COUNTS_EQUALLY_LIKELY");
+        addProbability(hits, 2 * total, "COUNT_EXTRA_TOSS");
+        addProbability(total - 1, total, "AT_LEAST_ONE_HEAD");
+      } else {
+        const a = Number(parameters.givenNumerator), b = Number(parameters.givenDenominator);
+        addProbability(a, b, "FORGET_COMPLEMENT");
+        addProbability(b - a, b + 1, "ONE_EXTRA_TOTAL");
+        addProbability(b - a + 1, b, "ONE_EXTRA_FAVOURABLE");
+        addProbability(b - a - 1, b, "ONE_FEWER_FAVOURABLE");
+      }
+    }
     if (entry.solveMode === "findProbabilityFromSimpleFrequencyTable") {
       const colours = ["red", "blue", "green"];
       const total = colours.reduce((sum, key) => sum + Number(parameters[key]), 0);

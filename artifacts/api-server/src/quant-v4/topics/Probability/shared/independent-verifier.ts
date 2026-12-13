@@ -14,6 +14,16 @@ export function verifyProbabilityIndependently(entry: ProbabilityTaskRegistryEnt
     return { supported: true, matched, method: "REVERSE_RATIO_SUBSTITUTION", formulaValue: String(w),
       independentValue: String(Number(parameters.favourable)), trace: [`After adding ${added}, (${w} + ${added}) / (${original} + ${added}) = ${rationalText(ratio)}. Expected ${rationalText(expected)}.`] };
   }
+  if (entry.solveMode === "findComplementProbability" && solved.answer.kind === "PROBABILITY") {
+    const x = Number(parameters.firstDenominator), y = Number(parameters.secondDenominator);
+    // Disjoint cases: first only, second only, both. No complement subtraction.
+    const independent = x && y
+      ? rational((x - 1) + (y - 1) + (x - 1) * (y - 1), x * y)
+      : rational(Number(parameters.givenDenominator) - Number(parameters.givenNumerator), Number(parameters.givenDenominator));
+    const expected = rationalText(independent), actual = answerText(solved.answer);
+    return { supported: true, matched: actual === expected, method: "INDEPENDENT_EVENT_IDENTITY_CHECK",
+      formulaValue: actual, independentValue: expected, trace: [`Verified event probability ${expected}.`] };
+  }
   const enumerated = enumerateEvent(experiment, event);
   if (enumerated && solved.answer.kind === "PROBABILITY") {
     const independent = rational(enumerated.favourable, enumerated.total), formula = solved.answer.exact;
