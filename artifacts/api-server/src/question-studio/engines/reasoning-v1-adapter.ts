@@ -130,6 +130,7 @@ import {
   isCae001QuestionStudioRequest,
 } from "../../reasoning-v1/topics/Cause-and-Effect/CAE-001/question-studio-integration";
 import { WFM_002_QUESTION_STUDIO_PACKAGE, generateWfm002QuestionStudioBatch, isWfm002QuestionStudioRequest } from "../../reasoning-v1/topics/Word-Formation/WFM-002/question-studio-integration";
+import { DIR_002_QUESTION_STUDIO_PACKAGE, generateDir002QuestionStudioBatch, isDir002QuestionStudioRequest } from "../../reasoning-v1/topics/Direction-Sense/DIR-002/question-studio-integration";
 import { SEA_004_QUESTION_STUDIO_PACKAGE, generateSea004QuestionStudioBatch, isSea004QuestionStudioRequest } from "../../reasoning-v1/topics/SeatingArrangement/SEA-004/question-studio-integration";
 import { localizeSea002Batch } from "../../reasoning-v1/topics/SeatingArrangement/SEA-002/learner-names-v1";
 import { polishBlrBatch, polishBlrQuestion } from "../../reasoning-v1/topics/Blood-Relations/BLR-001/learner-explanation-polish-v1";
@@ -566,6 +567,7 @@ export const reasoningV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
       CAE001_STANDARD_QUESTION_STUDIO_PACKAGE_V1,
       CAL001_STANDARD_QUESTION_STUDIO_PACKAGE_V1,
       DIR001_STANDARD_REVIEW_ONLY_PACKAGE_V1,
+      DIR_002_QUESTION_STUDIO_PACKAGE,
       CLK_001_QUESTION_STUDIO_PACKAGE,
       COD_001_STANDARD_QUESTION_STUDIO_PACKAGE,
       COD_002_QUESTION_STUDIO_PACKAGE,
@@ -689,6 +691,10 @@ export const reasoningV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
     }
     if (isMis001QuestionStudioRequest(request)) {
       return generateMis001QuestionStudioBatch(request);
+    }
+    // DIR-002 must be checked before DIR-001, which claims every DIR-QL / DIR-CP selector and the topic.
+    if (isDir002QuestionStudioRequest(request)) {
+      return generateDir002QuestionStudioBatch(request);
     }
     if (isDir001QuestionStudioRequest(request)) {
       const source = await generateDir001QuestionStudioBatch(request);
