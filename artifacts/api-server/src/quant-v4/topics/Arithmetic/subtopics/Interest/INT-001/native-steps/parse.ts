@@ -107,12 +107,21 @@ export function kinds(text: string): Kinds {
 /* ------------------------------------------------------------------ the frozen answer */
 export type Answer =
   | Readonly<{ kind: "money" | "pct" | "years" | "mult"; v: Fr }>
-  | Readonly<{ kind: "ratio"; a: Fr; b: Fr }>;
+  | Readonly<{ kind: "ratio"; a: Fr; b: Fr }>
+  | Readonly<{ kind: "plan"; plan: "A" | "B" | "same" }>;
+
+/** "Scheme B", "योजना A", "Both give the same amount": the answer to which-plan-is-better questions. */
+function planAnswer(option: string): Answer | null {
+  const named = /(?:Scheme|Plan|योजना|ਯੋਜਨਾ)\s*([AB])(?![\p{L}])/u.exec(option);
+  if (named) return { kind: "plan", plan: named[1] as "A" | "B" };
+  if (/same|equal|बराबर|समान|ਬਰਾਬਰ|ਇੱਕੋ/iu.test(option)) return { kind: "plan", plan: "same" };
+  return null;
+}
 
 /** The value of the correct option, in the same unit a mode returns it in. */
 export function parseAnswer(option: string): Answer | null {
   const toks = scan(option);
-  if (!toks.length) return null;
+  if (!toks.length) return planAnswer(option);
   const first = toks[0]!;
   if (first.kind === "money") return { kind: "money", v: first.v };
   if (first.kind === "pct") return { kind: "pct", v: first.v };
@@ -125,6 +134,7 @@ export function parseAnswer(option: string): Answer | null {
 
 /** Does a mode's value agree with the frozen answer? Ratios are compared in lowest terms. */
 export function sameAnswer(a: Answer, b: Answer): boolean {
+  if (a.kind === "plan" || b.kind === "plan") return a.kind === "plan" && b.kind === "plan" && a.plan === b.plan;
   if (a.kind === "ratio" || b.kind === "ratio") {
     if (a.kind !== "ratio" || b.kind !== "ratio") return false;
     return eq(div(a.a, a.b), div(b.a, b.b));

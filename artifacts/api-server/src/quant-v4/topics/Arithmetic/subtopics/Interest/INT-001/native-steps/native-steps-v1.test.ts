@@ -10,9 +10,6 @@ const LANGS = ["en", "hi", "pa"] as const;
 /** Known source defects that make a native explanation impossible for some seeds; the old steps stay. */
 const KNOWN_FALLBACKS: Readonly<Record<string, string>> = {
   "INT-QL-034": "hi/pa stems print ₹2,533 for an interest of ₹2,533 1/3, so the question cannot be solved exactly",
-  "INT-QL-079": "some hi/pa stems say 'at the same rate' but never state the rate",
-  "INT-QL-080": "some hi/pa stems never state the rate",
-  "INT-QL-083": "some hi/pa stems never state the rate",
 };
 
 /** Prose with the maths removed, to look for stray English in Hindi and Punjabi. */

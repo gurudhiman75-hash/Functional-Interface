@@ -164,13 +164,13 @@ function renderHindi(source: IntCp004EnglishFrozenQuestion): string {
     ]);
     case "INT-QL-079": return choose(source, [
       `${principal} पर ${annualRate} वार्षिक दर है। पहले ${years("hi-IN", s.fullYears)} का ब्याज चक्रवृद्धि रूप से और अगले ${months("hi-IN", s.tailMonths)} का साधारण ब्याज लगाया जाता है। अंतिम राशि ज्ञात कीजिए।`,
-      `एक राशि ${principal} को ${years("hi-IN", s.fullYears)} तक वार्षिक चक्रवृद्धि ब्याज पर रखा गया। इसके बाद ${months("hi-IN", s.tailMonths)} के लिए उसी दर से साधारण ब्याज लगा। कुल राशि कितनी होगी?`,
+      `एक राशि ${principal} को ${annualRate} वार्षिक दर से ${years("hi-IN", s.fullYears)} तक वार्षिक चक्रवृद्धि ब्याज पर रखा गया। इसके बाद ${months("hi-IN", s.tailMonths)} के लिए उसी दर से साधारण ब्याज लगा। कुल राशि कितनी होगी?`,
       `${principal} पर ${annualRate} प्रति वर्ष की दर से पूरे ${years("hi-IN", s.fullYears)} तक चक्रवृद्धि ब्याज और शेष ${months("hi-IN", s.tailMonths)} के लिए साधारण ब्याज मिलता है। परिपक्वता राशि ज्ञात कीजिए।`,
-      `निवेश ${principal} है। ${years("hi-IN", s.fullYears)} बाद बनी राशि पर अगले ${months("hi-IN", s.tailMonths)} का साधारण ब्याज ${annualRate} वार्षिक दर से लगाया जाता है। अंत में कितनी राशि मिलेगी?`,
+      `${principal} पर ${years("hi-IN", s.fullYears)} तक ${annualRate} वार्षिक दर से वार्षिक चक्रवृद्धि ब्याज जुड़ता है। फिर बनी राशि पर अगले ${months("hi-IN", s.tailMonths)} का साधारण ब्याज उसी दर से लगता है। अंत में कितनी राशि मिलेगी?`,
     ]);
     case "INT-QL-080": return choose(source, [
       `${principal} पर ${annualRate} वार्षिक दर से ${years("hi-IN", s.fullYears)} तक चक्रवृद्धि ब्याज और अगले ${months("hi-IN", s.tailMonths)} के लिए साधारण ब्याज लगता है। कुल अर्जित ब्याज ज्ञात कीजिए।`,
-      `एक निवेश ${principal} है। पहले ${years("hi-IN", s.fullYears)} तक वार्षिक चक्रवृद्धि ब्याज जोड़ा गया और फिर ${months("hi-IN", s.tailMonths)} का साधारण ब्याज लगाया गया। कुल ब्याज कितना है?`,
+      `एक निवेश ${principal} है। पहले ${years("hi-IN", s.fullYears)} तक ${annualRate} वार्षिक दर से वार्षिक चक्रवृद्धि ब्याज जोड़ा गया और फिर ${months("hi-IN", s.tailMonths)} का साधारण ब्याज उसी दर से लगाया गया। कुल ब्याज कितना है?`,
       `${principal} पर पूरे वर्षों में चक्रवृद्धि और शेष ${months("hi-IN", s.tailMonths)} में साधारण ब्याज मिलता है। दर ${annualRate} प्रति वर्ष तथा पूरे वर्षों की संख्या ${s.fullYears} है। अर्जित ब्याज ज्ञात कीजिए।`,
       `${annualRate} वार्षिक दर पर ${principal} को ${years("hi-IN", s.fullYears)} और अतिरिक्त ${months("hi-IN", s.tailMonths)} के लिए लगाया गया। अतिरिक्त महीनों में साधारण ब्याज लगता है। मूलधन से अधिक प्राप्त राशि कितनी है?`,
     ]);
@@ -189,7 +189,7 @@ function renderHindi(source: IntCp004EnglishFrozenQuestion): string {
     case "INT-QL-083": return choose(source, [
       `${principal} पर ${annualRate} वार्षिक दर से कुछ पूरे वर्षों तक चक्रवृद्धि ब्याज और फिर ${months("hi-IN", s.tailMonths)} का साधारण ब्याज लगाया गया। अंतिम राशि ${brokenAmount} है। पूरे वर्षों की संख्या ज्ञात कीजिए।`,
       `एक निवेश ${principal} से बढ़कर ${brokenAmount} हुआ। दर ${annualRate} प्रति वर्ष है और अंतिम ${months("hi-IN", s.tailMonths)} में साधारण ब्याज लगा। इससे पहले कितने पूरे वर्षों तक चक्रवृद्धि ब्याज मिला था?`,
-      `${principal} पर पहले पूरे वर्षों का वार्षिक चक्रवृद्धि ब्याज और अंत में ${months("hi-IN", s.tailMonths)} का साधारण ब्याज मिला। राशि ${brokenAmount} बनी। पूरे वर्षों की संख्या कितनी है?`,
+      `${principal} पर ${annualRate} वार्षिक दर से पहले कुछ पूरे वर्षों का वार्षिक चक्रवृद्धि ब्याज और अंत में ${months("hi-IN", s.tailMonths)} का साधारण ब्याज मिला। राशि ${brokenAmount} बनी। पूरे वर्षों की संख्या कितनी है?`,
       `अंतिम राशि ${brokenAmount}, मूलधन ${principal} और दर ${annualRate} है। अंतिम ${months("hi-IN", s.tailMonths)} साधारण ब्याज के हैं। उससे पहले के पूरे चक्रवृद्धि वर्षों की संख्या ज्ञात कीजिए।`,
     ]);
     case "INT-QL-084": return choose(source, [
@@ -294,13 +294,13 @@ function renderPunjabi(source: IntCp004EnglishFrozenQuestion): string {
     ]);
     case "INT-QL-079": return choose(source, [
       `${principal} ਉੱਤੇ ਸਾਲਾਨਾ ${annualRate} ਦੀ ਦਰ ਹੈ। ਪਹਿਲੇ ${years("pa-IN", s.fullYears)} ਲਈ ਮਿਸ਼ਰਤ ਵਿਆਜ ਅਤੇ ਅਗਲੇ ${months("pa-IN", s.tailMonths)} ਲਈ ਸਧਾਰਣ ਵਿਆਜ ਲੱਗਦਾ ਹੈ। ਅੰਤਿਮ ਰਕਮ ਪਤਾ ਲਗਾਓ।`,
-      `ਇੱਕ ਰਕਮ ${principal} ਨੂੰ ${years("pa-IN", s.fullYears)} ਤੱਕ ਸਾਲਾਨਾ ਮਿਸ਼ਰਤ ਵਿਆਜ ਉੱਤੇ ਰੱਖਿਆ ਗਿਆ। ਇਸ ਤੋਂ ਬਾਅਦ ${months("pa-IN", s.tailMonths)} ਲਈ ਉਸੇ ਦਰ ਨਾਲ ਸਧਾਰਣ ਵਿਆਜ ਲੱਗਾ। ਕੁੱਲ ਰਕਮ ਕਿੰਨੀ ਹੋਵੇਗੀ?`,
+      `ਇੱਕ ਰਕਮ ${principal} ਨੂੰ ਸਾਲਾਨਾ ${annualRate} ਦੀ ਦਰ ਨਾਲ ${years("pa-IN", s.fullYears)} ਤੱਕ ਸਾਲਾਨਾ ਮਿਸ਼ਰਤ ਵਿਆਜ ਉੱਤੇ ਰੱਖਿਆ ਗਿਆ। ਇਸ ਤੋਂ ਬਾਅਦ ${months("pa-IN", s.tailMonths)} ਲਈ ਉਸੇ ਦਰ ਨਾਲ ਸਧਾਰਣ ਵਿਆਜ ਲੱਗਾ। ਕੁੱਲ ਰਕਮ ਕਿੰਨੀ ਹੋਵੇਗੀ?`,
       `${principal} ਉੱਤੇ ਸਾਲਾਨਾ ${annualRate} ਦੀ ਦਰ ਨਾਲ ਪੂਰੇ ${years("pa-IN", s.fullYears)} ਲਈ ਮਿਸ਼ਰਤ ਵਿਆਜ ਅਤੇ ਬਾਕੀ ${months("pa-IN", s.tailMonths)} ਲਈ ਸਧਾਰਣ ਵਿਆਜ ਮਿਲਦਾ ਹੈ। ਮਿਆਦ ਪੂਰੀ ਹੋਣ ਉੱਤੇ ਰਕਮ ਪਤਾ ਲਗਾਓ।`,
-      `ਨਿਵੇਸ਼ ${principal} ਹੈ। ${years("pa-IN", s.fullYears)} ਬਾਅਦ ਬਣੀ ਰਕਮ ਉੱਤੇ ਅਗਲੇ ${months("pa-IN", s.tailMonths)} ਦਾ ਸਧਾਰਣ ਵਿਆਜ ਸਾਲਾਨਾ ${annualRate} ਦੀ ਦਰ ਨਾਲ ਲੱਗਦਾ ਹੈ। ਅੰਤ ਵਿੱਚ ਕਿੰਨੀ ਰਕਮ ਮਿਲੇਗੀ?`,
+      `${principal} ਉੱਤੇ ${years("pa-IN", s.fullYears)} ਤੱਕ ਸਾਲਾਨਾ ${annualRate} ਦੀ ਦਰ ਨਾਲ ਸਾਲਾਨਾ ਮਿਸ਼ਰਤ ਵਿਆਜ ਜੁੜਦਾ ਹੈ। ਫਿਰ ਬਣੀ ਰਕਮ ਉੱਤੇ ਅਗਲੇ ${months("pa-IN", s.tailMonths)} ਦਾ ਸਧਾਰਣ ਵਿਆਜ ਉਸੇ ਦਰ ਨਾਲ ਲੱਗਦਾ ਹੈ। ਅੰਤ ਵਿੱਚ ਕਿੰਨੀ ਰਕਮ ਮਿਲੇਗੀ?`,
     ]);
     case "INT-QL-080": return choose(source, [
       `${principal} ਉੱਤੇ ਸਾਲਾਨਾ ${annualRate} ਦੀ ਦਰ ਨਾਲ ${years("pa-IN", s.fullYears)} ਲਈ ਮਿਸ਼ਰਤ ਵਿਆਜ ਅਤੇ ਅਗਲੇ ${months("pa-IN", s.tailMonths)} ਲਈ ਸਧਾਰਣ ਵਿਆਜ ਲੱਗਦਾ ਹੈ। ਕੁੱਲ ਕਮਾਇਆ ਵਿਆਜ ਪਤਾ ਲਗਾਓ।`,
-      `ਇੱਕ ਨਿਵੇਸ਼ ${principal} ਹੈ। ਪਹਿਲਾਂ ${years("pa-IN", s.fullYears)} ਲਈ ਮਿਸ਼ਰਤ ਵਿਆਜ ਜੋੜਿਆ ਗਿਆ ਅਤੇ ਫਿਰ ${months("pa-IN", s.tailMonths)} ਦਾ ਸਧਾਰਣ ਵਿਆਜ ਲਾਇਆ ਗਿਆ। ਕੁੱਲ ਵਿਆਜ ਕਿੰਨਾ ਹੈ?`,
+      `ਇੱਕ ਨਿਵੇਸ਼ ${principal} ਹੈ। ਪਹਿਲਾਂ ${years("pa-IN", s.fullYears)} ਲਈ ਸਾਲਾਨਾ ${annualRate} ਦੀ ਦਰ ਨਾਲ ਸਾਲਾਨਾ ਮਿਸ਼ਰਤ ਵਿਆਜ ਜੋੜਿਆ ਗਿਆ ਅਤੇ ਫਿਰ ${months("pa-IN", s.tailMonths)} ਦਾ ਸਧਾਰਣ ਵਿਆਜ ਉਸੇ ਦਰ ਨਾਲ ਲਾਇਆ ਗਿਆ। ਕੁੱਲ ਵਿਆਜ ਕਿੰਨਾ ਹੈ?`,
       `${principal} ਉੱਤੇ ਪੂਰੇ ਸਾਲਾਂ ਵਿੱਚ ਮਿਸ਼ਰਤ ਵਿਆਜ ਅਤੇ ਬਾਕੀ ${months("pa-IN", s.tailMonths)} ਵਿੱਚ ਸਧਾਰਣ ਵਿਆਜ ਮਿਲਦਾ ਹੈ। ਦਰ ਸਾਲਾਨਾ ${annualRate} ਅਤੇ ਪੂਰੇ ਸਾਲਾਂ ਦੀ ਗਿਣਤੀ ${s.fullYears} ਹੈ। ਕਮਾਇਆ ਵਿਆਜ ਪਤਾ ਲਗਾਓ।`,
       `ਸਾਲਾਨਾ ${annualRate} ਦੀ ਦਰ ਉੱਤੇ ${principal} ਨੂੰ ${years("pa-IN", s.fullYears)} ਅਤੇ ਵਾਧੂ ${months("pa-IN", s.tailMonths)} ਲਈ ਲਾਇਆ ਗਿਆ। ਵਾਧੂ ਮਹੀਨਿਆਂ ਵਿੱਚ ਸਧਾਰਣ ਵਿਆਜ ਲੱਗਦਾ ਹੈ। ਮੂਲਧਨ ਤੋਂ ਵੱਧ ਮਿਲੀ ਰਕਮ ਕਿੰਨੀ ਹੈ?`,
     ]);
@@ -319,7 +319,7 @@ function renderPunjabi(source: IntCp004EnglishFrozenQuestion): string {
     case "INT-QL-083": return choose(source, [
       `${principal} ਉੱਤੇ ਸਾਲਾਨਾ ${annualRate} ਦੀ ਦਰ ਨਾਲ ਕੁਝ ਪੂਰੇ ਸਾਲਾਂ ਲਈ ਮਿਸ਼ਰਤ ਵਿਆਜ ਅਤੇ ਫਿਰ ${months("pa-IN", s.tailMonths)} ਦਾ ਸਧਾਰਣ ਵਿਆਜ ਲਾਇਆ ਗਿਆ। ਅੰਤਿਮ ਰਕਮ ${brokenAmount} ਹੈ। ਪੂਰੇ ਸਾਲਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਲਗਾਓ।`,
       `ਇੱਕ ਨਿਵੇਸ਼ ${principal} ਤੋਂ ਵਧ ਕੇ ${brokenAmount} ਹੋਇਆ। ਦਰ ਸਾਲਾਨਾ ${annualRate} ਹੈ ਅਤੇ ਅੰਤਿਮ ${months("pa-IN", s.tailMonths)} ਵਿੱਚ ਸਧਾਰਣ ਵਿਆਜ ਲੱਗਾ। ਇਸ ਤੋਂ ਪਹਿਲਾਂ ਕਿੰਨੇ ਪੂਰੇ ਸਾਲ ਮਿਸ਼ਰਤ ਵਿਆਜ ਮਿਲਿਆ ਸੀ?`,
-      `${principal} ਉੱਤੇ ਪਹਿਲਾਂ ਪੂਰੇ ਸਾਲਾਂ ਦਾ ਮਿਸ਼ਰਤ ਵਿਆਜ ਅਤੇ ਅੰਤ ਵਿੱਚ ${months("pa-IN", s.tailMonths)} ਦਾ ਸਧਾਰਣ ਵਿਆਜ ਮਿਲਿਆ। ਰਕਮ ${brokenAmount} ਬਣੀ। ਪੂਰੇ ਸਾਲਾਂ ਦੀ ਗਿਣਤੀ ਕਿੰਨੀ ਹੈ?`,
+      `${principal} ਉੱਤੇ ਸਾਲਾਨਾ ${annualRate} ਦੀ ਦਰ ਨਾਲ ਪਹਿਲਾਂ ਕੁਝ ਪੂਰੇ ਸਾਲਾਂ ਦਾ ਸਾਲਾਨਾ ਮਿਸ਼ਰਤ ਵਿਆਜ ਅਤੇ ਅੰਤ ਵਿੱਚ ${months("pa-IN", s.tailMonths)} ਦਾ ਸਧਾਰਣ ਵਿਆਜ ਮਿਲਿਆ। ਰਕਮ ${brokenAmount} ਬਣੀ। ਪੂਰੇ ਸਾਲਾਂ ਦੀ ਗਿਣਤੀ ਕਿੰਨੀ ਹੈ?`,
       `ਅੰਤਿਮ ਰਕਮ ${brokenAmount}, ਮੂਲਧਨ ${principal} ਅਤੇ ਦਰ ${annualRate} ਹੈ। ਅੰਤਿਮ ${months("pa-IN", s.tailMonths)} ਸਧਾਰਣ ਵਿਆਜ ਦੇ ਹਨ। ਇਸ ਤੋਂ ਪਹਿਲਾਂ ਦੇ ਪੂਰੇ ਮਿਸ਼ਰਤ ਵਿਆਜ ਵਾਲੇ ਸਾਲਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਲਗਾਓ।`,
     ]);
     case "INT-QL-084": return choose(source, [

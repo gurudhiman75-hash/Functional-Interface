@@ -3,6 +3,8 @@
  * admin-adapter step. It never changes a number, an option order or an answer,
  * so saved seeds still replay to the same question.
  */
+import { rewriteExamStem } from "./int-001-exam-stem-rewrites";
+
 export type InterestPolishLanguage = "en" | "hi" | "pa";
 
 /** 12000 -> 12,000; 120000 -> 1,20,000 (Indian grouping). */
@@ -169,7 +171,7 @@ export function polishInterestStem(stem: string, language: InterestPolishLanguag
   const clear = qlId && NEEDS_COMPOUND_STATEMENT.has(qlId) && !COMPOUND_MARK[language].test(rewritten)
     ? `${COMPOUND_SENTENCE[language]} ${rewritten}`
     : rewritten;
-  return addDayCountNote(groupRupeeAmounts(unwrapPlainMathTokens(clear)), language);
+  return rewriteExamStem(addDayCountNote(groupRupeeAmounts(unwrapPlainMathTokens(clear)), language), language, qlId);
 }
 
 const THIRDS: Readonly<Record<string, string>> = { "33": "\\frac{1}{3}", "67": "\\frac{2}{3}", "17": "\\frac{1}{6}", "83": "\\frac{5}{6}" };
