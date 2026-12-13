@@ -2,7 +2,11 @@ import assert from "node:assert/strict";
 import { LP_001_008_HI_PA_LOCALIZATION_APPROVAL_V4 } from "./lp-001-008-localization-approval-v4.ts";
 import { LP_001_008_HI_PA_LOCALIZATION_FREEZE_V4, LP_001_008_PACKAGE_QL_IDS } from "./lp-001-008-localization-freeze-v4.ts";
 import { LP_001_008_MULTILINGUAL_QUESTION_STUDIO_V1 } from "./lp-001-008-question-studio-multilingual-v1.ts";
-import { generateLogicPuzzleQuestionStudioBatch, listLogicPuzzleQuestionStudioPackages } from "./question-studio.ts";
+// The earlier frozen generators stay reachable through V8; the live route (V9) is proved in question-studio-v9.test.ts.
+import {
+  generateLogicPuzzleQuestionStudioBatchV8 as generateLogicPuzzleQuestionStudioBatch,
+  listLogicPuzzleQuestionStudioPackagesV8 as listLogicPuzzleQuestionStudioPackages,
+} from "./question-studio-v8.ts";
 
 assert.equal(LP_001_008_HI_PA_LOCALIZATION_APPROVAL_V4.approvalStatus, "PRODUCT_OWNER_APPROVED");
 assert.equal(LP_001_008_HI_PA_LOCALIZATION_FREEZE_V4.localizationFreezeStatus, "FROZEN_V4");
