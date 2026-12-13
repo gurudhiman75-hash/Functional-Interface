@@ -17,54 +17,17 @@ import type {
   Di002V2TaskKind,
   Di002V2ValidationCheck,
 } from "./advanced-table-v2-types";
+import { DI002_CONTEXTS, di002Refer } from "./names";
 
 const OPTION_COUNT_BY_PROFILE: Record<Di002V2ExamProfile, 4 | 5> = {
   SSC_CGL_TIER_I: 4,
   BANKING_PRELIMS: 5,
 };
 
-const BASE_POOL = [84, 168, 252, 336, 420, 504] as const;
-const SELECTED_FACTORS = [4, 5, 6, 7, 8] as const;
-const SELECTION_PERCENT_POOL = [40, 50, 60, 70, 80] as const;
-
-const CONTEXTS = [
-  {
-    id: "RECRUITMENT_CENTRES",
-    title: "Applications and selections at recruitment centres",
-    rowHeader: "Centre",
-    labels: ["Centre A", "Centre B", "Centre C", "Centre D", "Centre E", "Centre F", "Centre G", "Centre H", "Centre I", "Centre J", "Centre K", "Centre L", "Centre M", "Centre N", "Centre O", "Centre P", "Centre Q", "Centre R", "Centre S", "Centre T", "Centre U", "Centre V", "Centre W", "Centre X"],
-  },
-  {
-    id: "TRAINING_BATCHES",
-    title: "Candidates registered and selected from training batches",
-    rowHeader: "Batch",
-    labels: ["Batch A", "Batch B", "Batch C", "Batch D", "Batch E", "Batch F", "Batch G", "Batch H", "Batch I", "Batch J", "Batch K", "Batch L", "Batch M", "Batch N", "Batch O", "Batch P", "Batch Q", "Batch R", "Batch S", "Batch T", "Batch U", "Batch V", "Batch W", "Batch X"],
-  },
-  {
-    id: "DEPARTMENTS",
-    title: "Applicants and final selections across departments",
-    rowHeader: "Department",
-    labels: ["Accounts", "Administration", "Audit", "Compliance", "Customer Care", "Finance", "Human Resources", "Information Technology", "Legal", "Logistics", "Marketing", "Operations", "Planning", "Procurement", "Production", "Quality", "Research", "Sales", "Service", "Stores", "Support", "Training", "Transport", "Verification"],
-  },
-  {
-    id: "SERVICE_UNITS",
-    title: "Applications processed and candidates selected by service units",
-    rowHeader: "Unit",
-    labels: ["Unit A", "Unit B", "Unit C", "Unit D", "Unit E", "Unit F", "Unit G", "Unit H", "Unit I", "Unit J", "Unit K", "Unit L", "Unit M", "Unit N", "Unit O", "Unit P", "Unit Q", "Unit R", "Unit S", "Unit T", "Unit U", "Unit V", "Unit W", "Unit X"],
-  },
-  {
-    id: "SCHOLARSHIP_ZONES",
-    title: "Scholarship applications and final selections by zone",
-    rowHeader: "Zone",
-    labels: ["Zone A", "Zone B", "Zone C", "Zone D", "Zone E", "Zone F", "Zone G", "Zone H", "Zone I", "Zone J", "Zone K", "Zone L", "Zone M", "Zone N", "Zone O", "Zone P", "Zone Q", "Zone R", "Zone S", "Zone T", "Zone U", "Zone V", "Zone W", "Zone X"],
-  },
-  {
-    id: "BRANCH_RECRUITMENT",
-    title: "Recruitment applications and selections at branches",
-    rowHeader: "Branch",
-    labels: ["Branch A", "Branch B", "Branch C", "Branch D", "Branch E", "Branch F", "Branch G", "Branch H", "Branch I", "Branch J", "Branch K", "Branch L", "Branch M", "Branch N", "Branch O", "Branch P", "Branch Q", "Branch R", "Branch S", "Branch T", "Branch U", "Branch V", "Branch W", "Branch X"],
-  },
-] as const;
+// Exam-like selection rates. Applicant counts are multiples of 20 or 100 so every
+// table value is a whole number and the table reads like a real recruitment report.
+const SELECTION_PERCENT_POOL = [15, 20, 24, 25, 30, 32, 35, 36, 40, 45, 48, 60] as const;
+const CONTEXTS = DI002_CONTEXTS.map((context) => ({ id: context.id, title: context.title.en, rowHeader: context.rowHeader.en, labels: context.names.map((name) => name.en) }));
 
 const EASY_KINDS: readonly Di002V2TaskKind[] = [
   "SELECTED_DIFFERENCE",
@@ -119,43 +82,59 @@ function actualApplicants(stimulus: Di002V2Stimulus): number[] {
   return stimulus.rows.map((row) => deriveApplicants(row));
 }
 
+const RATIO_TUPLES = [[0, 1, 2, 3], [0, 2, 1, 4], [0, 4, 1, 3], [1, 2, 3, 4], [1, 4, 0, 2], [2, 4, 0, 3]] as const;
+const REJECT_PAIRS = [[0, 1], [0, 3], [1, 2], [1, 4], [2, 4]] as const;
+const RELATIVE_PAIRS = [[0, 1], [0, 3], [1, 2], [1, 4], [2, 3], [3, 4]] as const;
+const ALL_PAIRS = [[0, 1], [0, 2], [0, 3], [0, 4], [1, 2], [1, 3], [1, 4], [2, 3], [2, 4], [3, 4]] as const;
+const gcdOf = (x: number, y: number): number => (y ? gcdOf(y, x % y) : x);
+/** Exam ratio questions simplify to small terms; reject ratios such as 1449:1936. */
+const smallRatio = (left: number, right: number) => left !== right && Math.max(left, right) / gcdOf(left, right) <= 60;
+/** 'Percent more' questions in exams compare clearly different numbers. */
+const fairExcess = (larger: number, smaller: number) => larger > smaller && (larger - smaller) * 100 >= 12 * smaller && larger <= 2.5 * smaller;
+
+function examTargets(selected: readonly number[], applicants: readonly number[], hiddenIndex: number) {
+  const rejected = applicants.map((value, index) => value - selected[index]!);
+  const visible = ALL_PAIRS.filter(([a, b]) => a !== hiddenIndex && b !== hiddenIndex);
+  return {
+    applicantPairs: visible.filter(([a, b]) => smallRatio(applicants[a]!, applicants[b]!)),
+    ratioTuples: RATIO_TUPLES.filter(([a, b, c, d]) => smallRatio(selected[a]! + selected[b]!, selected[c]! + selected[d]!)),
+    rejectPairs: REJECT_PAIRS.filter(([a, b]) => smallRatio(rejected[a]! + rejected[b]!, selected[a]! + selected[b]!)),
+    relativePairs: RELATIVE_PAIRS.filter(([a, b]) => fairExcess(Math.max(selected[a]!, selected[b]!), Math.min(selected[a]!, selected[b]!))),
+  };
+}
+
 function buildStimulus(seed: string): Di002V2Stimulus {
   const context = pick(seededRandom(`${seed}:context`), CONTEXTS);
   const labels = shuffle(seededRandom(`${seed}:labels`), context.labels).slice(0, 5);
-  const base = pick(seededRandom(`${seed}:base`), BASE_POOL);
   const hiddenApplicantIndex = pick(seededRandom(`${seed}:hidden`), [0, 1, 2, 3, 4] as const);
-  let factors: number[] = [];
-  let percents: number[] = [];
+  const gcd = (x: number, y: number): number => (y ? gcd(y, x % y) : x);
+  const lcm = (x: number, y: number) => (x * y) / gcd(x, y);
+  let rows: Di002V2Row[] = [];
 
-  for (let attempt = 0; attempt < 32; attempt += 1) {
-    const candidateFactors = shuffle(seededRandom(`${seed}:factors:${attempt}`), SELECTED_FACTORS);
-    const candidatePercents = shuffle(seededRandom(`${seed}:rates:${attempt}`), SELECTION_PERCENT_POOL);
-    const candidateApplicants = candidateFactors.map((factor, index) => (base * factor * 100) / candidatePercents[index]!);
-    const candidateRejected = candidateApplicants.map((value, index) => value - base * candidateFactors[index]!);
-    if (candidateApplicants.every(Number.isSafeInteger)
-      && new Set(candidateApplicants).size >= 4
-      && new Set(candidateRejected).size >= 4) {
-      factors = candidateFactors;
-      percents = candidatePercents;
-      break;
-    }
-  }
-
-  if (factors.length !== 5 || percents.length !== 5) {
-    throw new Error("DI-002 V2 could not construct a sufficiently varied integer-safe table.");
-  }
-
-  const rows = labels.map((label, index): Di002V2Row => {
-    const selected = base * factors[index]!;
-    const selectionPercent = percents[index]!;
-    const applicants = deriveApplicants({ selected, selectionPercent });
-    return {
+  for (let attempt = 0; attempt < 400; attempt += 1) {
+    const random = seededRandom(`${seed}:table:${attempt}`);
+    const percents = shuffle(random, SELECTION_PERCENT_POOL).slice(0, 5);
+    const applicants = percents.map((percent) => {
+      const step = lcm(100 / gcd(percent, 100), 20);
+      const low = Math.ceil(800 / step), high = Math.floor(5600 / step);
+      return step * (low + Math.floor(random() * (high - low + 1)));
+    });
+    const selected = applicants.map((value, index) => (value * percents[index]!) / 100);
+    const rejected = applicants.map((value, index) => value - selected[index]!);
+    const triples = [[0, 1, 2], [0, 1, 3], [0, 1, 4], [0, 2, 3], [0, 2, 4], [0, 3, 4], [1, 2, 3], [1, 2, 4], [1, 3, 4], [2, 3, 4]];
+    if (new Set(applicants).size < 5 || new Set(selected).size < 5 || new Set(rejected).size < 5) continue;
+    if (!triples.some((t) => t.reduce((sum, i) => sum + selected[i]!, 0) % 3 === 0)) continue;
+    const targets = examTargets(selected, applicants, hiddenApplicantIndex);
+    if (!targets.applicantPairs.length || !targets.ratioTuples.length || !targets.rejectPairs.length || !targets.relativePairs.length) continue;
+    rows = labels.map((label, index): Di002V2Row => ({
       label,
-      applicants: index === hiddenApplicantIndex ? "?" : applicants,
-      selected,
-      selectionPercent,
-    };
-  });
+      applicants: index === hiddenApplicantIndex ? "?" : applicants[index]!,
+      selected: selected[index]!,
+      selectionPercent: percents[index]!,
+    }));
+    break;
+  }
+  if (rows.length !== 5) throw new Error("DI-002 V2 could not construct a varied whole-number table.");
 
   return {
     kind: "TABLE",
@@ -181,9 +160,14 @@ function surface(seed: string, variants: readonly [string, string, string]) {
 function buildOptions(seed: string, optionCount: 4 | 5, answer: string, candidates: readonly Candidate[], kind: Di002V2TaskKind) {
   const seen = new Set<string>();
   const retained: Di002V2Option[] = [];
+  const answerPercent = answer.match(/^(\d+)%$/u);
   const add = (candidate: Candidate) => {
     const key = candidate.text.trim().toLowerCase();
     if (!candidate.text.trim() || seen.has(key)) return;
+    if (candidate.misconceptionId !== "CORRECT" && /^\d+$/u.test(answer) && /\d\.\d/u.test(candidate.text)) return;
+    const percent = candidate.text.match(/^(\d+)%$/u);
+    if (candidate.misconceptionId !== "CORRECT" && answerPercent && percent && Math.abs(Number(percent[1]) - Number(answerPercent[1])) < 3) return;
+    if (percent && (kind === "SELECTED_SHARE_OF_TOTAL" || kind === "COMBINED_SELECTION_RATE") && Number(percent[1]) > 100) return;
     seen.add(key);
     retained.push(candidate);
   };
@@ -285,35 +269,19 @@ function buildAllDrafts(seed: string, stimulus: Di002V2Stimulus): Draft[] {
   const allPairs = [[0, 1], [0, 2], [0, 3], [0, 4], [1, 2], [1, 3], [1, 4], [2, 3], [2, 4], [3, 4]] as const;
   const visiblePairs = allPairs.filter(([first, second]) => first !== hiddenIndex && second !== hiddenIndex);
   const combinedRejectedPair = pick(seededRandom(`${seed}:combined-rejected-pair`), visiblePairs);
-  const applicantRatioCandidates = visiblePairs.filter(([first, second]) => applicants[first]! !== applicants[second]!);
+  const targets = examTargets(selected, applicants, hiddenIndex);
+  const applicantRatioCandidates = targets.applicantPairs;
   const applicantsRatioPair = pick(seededRandom(`${seed}:applicants-ratio-pair`), applicantRatioCandidates);
   const averageTuple = shuffle(
     seededRandom(`${seed}:average-selected-three`),
     [[0, 1, 2], [0, 1, 3], [0, 1, 4], [0, 2, 3], [0, 2, 4], [0, 3, 4], [1, 2, 3], [1, 2, 4], [1, 3, 4], [2, 3, 4]] as const,
   ).find(([first, second, third]) => (selected[first]! + selected[second]! + selected[third]!) % 3 === 0);
   if (!averageTuple) throw new Error("DI-002 V2 could not find an integer-valued three-row Selected average.");
-  const ratioTuple = shuffle(
-    seededRandom(`${seed}:ratio-groups`),
-    [
-      [0, 1, 2, 3],
-      [0, 2, 1, 4],
-      [0, 4, 1, 3],
-      [1, 2, 3, 4],
-      [1, 4, 0, 2],
-      [2, 4, 0, 3],
-    ] as const,
-  ).find(([leftA, leftB, rightA, rightB]) =>
-    selected[leftA]! + selected[leftB]! !== selected[rightA]! + selected[rightB]!,
-  );
+  const ratioTuple = shuffle(seededRandom(`${seed}:ratio-groups`), targets.ratioTuples)[0];
   if (!ratioTuple) throw new Error("DI-002 V2 could not find a non-trivial combined Selected ratio.");
-  const relativePair = pair(`${seed}:relative-pair`, [[0, 1], [0, 3], [1, 2], [1, 4], [2, 3], [3, 4]] as const);
+  const relativePair = pair(`${seed}:relative-pair`, targets.relativePairs);
   const ratePair = pair(`${seed}:combined-rate-pair`, [[0, 2], [0, 4], [1, 3], [1, 4], [2, 4]] as const);
-  const rejectPair = shuffle(
-    seededRandom(`${seed}:reject-ratio-pair`),
-    [[0, 1], [0, 3], [1, 2], [1, 4], [2, 4]] as const,
-  ).find(([first, second]) =>
-    rejected[first]! + rejected[second]! !== selected[first]! + selected[second]!,
-  );
+  const rejectPair = shuffle(seededRandom(`${seed}:reject-ratio-pair`), targets.rejectPairs)[0];
   if (!rejectPair) throw new Error("DI-002 V2 could not find a non-trivial Rejected-to-Selected ratio.");
 
   const [diffA, diffB] = differencePair;
@@ -353,76 +321,86 @@ function buildAllDrafts(seed: string, stimulus: Di002V2Stimulus): Draft[] {
   const rejectedRatio = ratioDisplay(combinedRejected, combinedSelectedForRejectPair);
 
   const hiddenRow = rows[hiddenIndex]!;
+  const N = (index: number) => di002Refer(stimulus.contextId, rows[index]!.label, "en");
+  const P = ["TRAINING_BATCHES", "DEPARTMENTS", "SCHOLARSHIP_ZONES"].includes(stimulus.contextId) ? "in" : "at";
+  const cap = (text: string) => text.charAt(0).toUpperCase() + text.slice(1);
+  const approx = (exact: boolean) => (exact ? "" : "approximately ");
+  const rel = (exact: boolean) => (exact ? "=" : "≈");
+  const shareExact = (selected[shareIndex]! * 100) % totalSelected === 0;
+  const relativeExact = (relativeDifference * 100) % selected[smallerIndex]! === 0;
+  const rateExact = (rateSelected * 100) % rateApplicants === 0;
+  const [diffHigh, diffLow] = selected[diffA]! >= selected[diffB]! ? [diffA, diffB] : [diffB, diffA];
+
   const missingSurface = surface(`${seed}:MISSING_APPLICANTS_FROM_RATE:surface`, [
-    `How many applicants are recorded for ${hiddenRow.label}?`,
-    `For ${hiddenRow.label}, ${hiddenRow.selected} candidates were selected at a selection rate of ${hiddenRow.selectionPercent}%. Find the number of applicants.`,
-    `What is the number of applicants recorded for ${hiddenRow.label}?`,
+    `How many candidates applied ${P} ${N(hiddenIndex)}?`,
+    `For ${N(hiddenIndex)}, ${hiddenRow.selected} candidates were selected, which is ${hiddenRow.selectionPercent}% of the applicants. How many candidates applied there?`,
+    `What is the missing number of applicants for ${N(hiddenIndex)}?`,
   ]);
 
   const rejectedSurface = surface(`${seed}:REJECTED_COUNT:surface`, [
-    `How many applicants from ${rows[rejectedIndex]!.label} were not selected?`,
-    `Find the number of candidates not selected from ${rows[rejectedIndex]!.label}.`,
-    `Out of the applicants from ${rows[rejectedIndex]!.label}, how many were not selected?`,
+    `How many applicants ${P} ${N(rejectedIndex)} were not selected?`,
+    `How many candidates who applied ${P} ${N(rejectedIndex)} were not selected?`,
+    `Out of the applicants ${P} ${N(rejectedIndex)}, how many were not selected?`,
   ]);
 
   const differenceSurface = surface(`${seed}:SELECTED_DIFFERENCE:surface`, [
-    `What is the difference between the numbers selected from ${rows[diffA]!.label} and ${rows[diffB]!.label}?`,
-    `How many more candidates were selected in the higher of ${rows[diffA]!.label} and ${rows[diffB]!.label} than in the other?`,
-    `Find the absolute difference in Selected values for ${rows[diffA]!.label} and ${rows[diffB]!.label}.`,
+    `How many more candidates were selected ${P} ${N(diffHigh)} than ${P} ${N(diffLow)}?`,
+    `By how many does the number selected ${P} ${N(diffHigh)} exceed the number selected ${P} ${N(diffLow)}?`,
+    `What is the difference between the numbers of candidates selected ${P} ${N(diffA)} and ${N(diffB)}?`,
   ]);
 
   const combinedSurface = surface(`${seed}:COMBINED_SELECTED:surface`, [
-    `How many candidates were selected altogether from ${rows[combA]!.label} and ${rows[combB]!.label}?`,
-    `Find the combined Selected total for ${rows[combA]!.label} and ${rows[combB]!.label}.`,
-    `The sum of selected candidates from ${rows[combA]!.label} and ${rows[combB]!.label} is:`,
+    `How many candidates were selected altogether ${P} ${N(combA)} and ${N(combB)}?`,
+    `What is the total number of candidates selected ${P} ${N(combA)} and ${N(combB)}?`,
+    `Taking ${N(combA)} and ${N(combB)} together, how many candidates were selected?`,
   ]);
 
   const shareSurface = surface(`${seed}:SELECTED_SHARE_OF_TOTAL:surface`, [
-    `The selected candidates from ${rows[shareIndex]!.label} form approximately what percentage of all selected candidates?`,
-    `Approximately what percentage of all selected candidates came from ${rows[shareIndex]!.label}?`,
-    `Approximately what percent of the total selected candidates were selected from ${rows[shareIndex]!.label}?`,
+    `The candidates selected ${P} ${N(shareIndex)} are ${approx(shareExact)}what percentage of all the selected candidates?`,
+    `${cap(approx(shareExact))}what percentage of all the selected candidates came from ${N(shareIndex)}?`,
+    `Out of all the candidates selected, ${approx(shareExact)}what percentage were selected ${P} ${N(shareIndex)}?`,
   ]);
 
   const combinedRejectedSurface = surface(`${seed}:COMBINED_REJECTED:surface`, [
-    `How many applicants from ${rows[combinedRejectedA]!.label} and ${rows[combinedRejectedB]!.label} together were not selected?`,
-    `Find the combined number of candidates not selected from ${rows[combinedRejectedA]!.label} and ${rows[combinedRejectedB]!.label}.`,
-    `How many candidates were not selected in total at ${rows[combinedRejectedA]!.label} and ${rows[combinedRejectedB]!.label}?`,
+    `How many applicants ${P} ${N(combinedRejectedA)} and ${N(combinedRejectedB)} together were not selected?`,
+    `What is the total number of candidates not selected ${P} ${N(combinedRejectedA)} and ${N(combinedRejectedB)}?`,
+    `Taking ${N(combinedRejectedA)} and ${N(combinedRejectedB)} together, how many applicants were not selected?`,
   ]);
 
   const applicantsRatioSurface = surface(`${seed}:APPLICANTS_RATIO:surface`, [
-    `What is the ratio of applicants from ${rows[appRatioA]!.label} to applicants from ${rows[appRatioB]!.label}?`,
-    `Find the ratio of the numbers of applicants in ${rows[appRatioA]!.label} and ${rows[appRatioB]!.label}, in that order.`,
-    `The applicant counts for ${rows[appRatioA]!.label} and ${rows[appRatioB]!.label} are in what ratio?`,
+    `What is the ratio of the applicants ${P} ${N(appRatioA)} to the applicants ${P} ${N(appRatioB)}?`,
+    `The numbers of applicants ${P} ${N(appRatioA)} and ${N(appRatioB)}, in that order, are in what ratio?`,
+    `What is the ratio of the number of applicants ${P} ${N(appRatioA)} to that ${P} ${N(appRatioB)}?`,
   ]);
 
   const averageSelectedSurface = surface(`${seed}:AVERAGE_SELECTED_THREE_ROWS:surface`, [
-    `What is the average number of candidates selected from ${rows[avgA]!.label}, ${rows[avgB]!.label} and ${rows[avgC]!.label}?`,
-    `Find the average Selected value for ${rows[avgA]!.label}, ${rows[avgB]!.label} and ${rows[avgC]!.label}.`,
-    `The average number selected across ${rows[avgA]!.label}, ${rows[avgB]!.label} and ${rows[avgC]!.label} is:`,
+    `What is the average number of candidates selected ${P} ${N(avgA)}, ${N(avgB)} and ${N(avgC)}?`,
+    `On average, how many candidates were selected ${P} ${N(avgA)}, ${N(avgB)} and ${N(avgC)}?`,
+    `Taking ${N(avgA)}, ${N(avgB)} and ${N(avgC)}, what is the average number of candidates selected?`,
   ]);
 
   const ratioSurface = surface(`${seed}:COMBINED_SELECTED_RATIO:surface`, [
-    `What is the ratio of the combined number selected from ${rows[leftA]!.label} and ${rows[leftB]!.label} to that from ${rows[rightA]!.label} and ${rows[rightB]!.label}?`,
-    `Find the ratio of the total selected from ${rows[leftA]!.label} and ${rows[leftB]!.label} to the total selected from ${rows[rightA]!.label} and ${rows[rightB]!.label}.`,
-    `Candidates selected from ${rows[leftA]!.label} and ${rows[leftB]!.label} together are in what ratio to those selected from ${rows[rightA]!.label} and ${rows[rightB]!.label} together?`,
+    `What is the ratio of the candidates selected ${P} ${N(leftA)} and ${N(leftB)} together to those selected ${P} ${N(rightA)} and ${N(rightB)} together?`,
+    `The total selected ${P} ${N(leftA)} and ${N(leftB)} is in what ratio to the total selected ${P} ${N(rightA)} and ${N(rightB)}?`,
+    `Candidates selected ${P} ${N(leftA)} and ${N(leftB)} together are in what ratio to those selected ${P} ${N(rightA)} and ${N(rightB)} together?`,
   ]);
 
   const relativeSurface = surface(`${seed}:RELATIVE_SELECTED_PERCENT_EXCESS:surface`, [
-    `The number selected from ${rows[largerIndex]!.label} is approximately what percent more than that from ${rows[smallerIndex]!.label}?`,
-    `Approximately by what percentage is the number selected from ${rows[largerIndex]!.label} greater than the number selected from ${rows[smallerIndex]!.label}?`,
-    `Taking the number selected from ${rows[smallerIndex]!.label} as the base, approximately by what percentage is the number selected from ${rows[largerIndex]!.label} higher?`,
+    `The number of candidates selected ${P} ${N(largerIndex)} is ${approx(relativeExact)}what percent more than the number selected ${P} ${N(smallerIndex)}?`,
+    `By ${approx(relativeExact)}what percentage is the number selected ${P} ${N(largerIndex)} greater than the number selected ${P} ${N(smallerIndex)}?`,
+    `Compared with ${N(smallerIndex)}, ${approx(relativeExact)}what percent more candidates were selected ${P} ${N(largerIndex)}?`,
   ]);
 
   const combinedRateSurface = surface(`${seed}:COMBINED_SELECTION_RATE:surface`, [
-    `If ${rows[rateA]!.label} and ${rows[rateB]!.label} are considered together, approximately what is their overall selection rate?`,
-    `Approximately what is the overall selection percentage for ${rows[rateA]!.label} and ${rows[rateB]!.label} together?`,
-    `Of all applicants from ${rows[rateA]!.label} and ${rows[rateB]!.label} together, approximately what percentage were selected?`,
+    `Taking ${N(rateA)} and ${N(rateB)} together, ${approx(rateExact)}what is the selection rate?`,
+    `${cap(approx(rateExact))}what percentage of all the applicants ${P} ${N(rateA)} and ${N(rateB)} were selected?`,
+    `What is the combined selection percentage of ${N(rateA)} and ${N(rateB)}${rateExact ? "" : ", approximately"}?`,
   ]);
 
   const rejectedRatioSurface = surface(`${seed}:REJECTED_TO_SELECTED_RATIO:surface`, [
-    `For ${rows[rejectA]!.label} and ${rows[rejectB]!.label} together, what is the ratio of candidates not selected to candidates selected?`,
-    `For ${rows[rejectA]!.label} and ${rows[rejectB]!.label} together, find the ratio of candidates not selected to candidates selected.`,
-    `For ${rows[rejectA]!.label} and ${rows[rejectB]!.label} together, what is the ratio of candidates not selected to candidates selected?`,
+    `Taking ${N(rejectA)} and ${N(rejectB)} together, what is the ratio of candidates not selected to candidates selected?`,
+    `For ${N(rejectA)} and ${N(rejectB)} combined, the candidates not selected and those selected are in what ratio?`,
+    `What is the ratio of the applicants not selected to those selected ${P} ${N(rejectA)} and ${N(rejectB)} together?`,
   ]);
 
   return [
@@ -441,10 +419,10 @@ function buildAllDrafts(seed: string, stimulus: Di002V2Stimulus): Draft[] {
         { text: String(applicants[hiddenIndex]! - hiddenRow.selected), misconceptionId: "USE_REJECTED_ONLY", derivation: "Finds the rejected count and mistakes it for total applicants." },
       ],
       explanation: {
-        keyIdea: "The Selected figure is the stated percentage of Applicants, so reverse the percentage.",
+        keyIdea: "The selection % tells you what part of the applicants were selected, so work backwards from the selected number.",
         steps: [
-          `${hiddenRow.selectionPercent}% of Applicants = ${hiddenRow.selected}.`,
-          `Applicants = ${hiddenRow.selected} × 100 / ${hiddenRow.selectionPercent} = ${applicants[hiddenIndex]}.`,
+          `${hiddenRow.selectionPercent}% of the applicants = ${hiddenRow.selected}.`,
+          `Applicants = ${hiddenRow.selected} × 100 ÷ ${hiddenRow.selectionPercent} = ${applicants[hiddenIndex]}.`,
         ],
         workingTable: {
           headers: ["Selected", "Selection %", "Applicants"],
@@ -468,10 +446,10 @@ function buildAllDrafts(seed: string, stimulus: Di002V2Stimulus): Draft[] {
         })),
       ],
       explanation: {
-        keyIdea: "Candidates not selected = Applicants − Selected.",
+        keyIdea: "Everyone who applied but was not selected: applicants − selected.",
         steps: [
-          `Applicants at ${rows[rejectedIndex]!.label} = ${applicants[rejectedIndex]}.`,
-          `Not selected = ${applicants[rejectedIndex]} - ${selected[rejectedIndex]} = ${rejected[rejectedIndex]}.`,
+          `${cap(N(rejectedIndex))}: applicants ${applicants[rejectedIndex]}, selected ${selected[rejectedIndex]}.`,
+          `Not selected = ${applicants[rejectedIndex]} − ${selected[rejectedIndex]} = ${rejected[rejectedIndex]}.`,
         ],
       },
       evidence: { targetIndex: rejectedIndex },
@@ -489,10 +467,10 @@ function buildAllDrafts(seed: string, stimulus: Di002V2Stimulus): Draft[] {
         { text: String(Math.abs(rejected[diffA]! - rejected[diffB]!)), misconceptionId: "USE_REJECTED_DIFFERENCE", derivation: "Finds the difference in rejected counts instead of Selected." },
       ],
       explanation: {
-        keyIdea: "Use the two values from the Selected column and subtract the smaller from the larger.",
+        keyIdea: "Both numbers come from the Selected column; take the smaller from the larger.",
         steps: [
-          `Selected values = ${selected[diffA]} and ${selected[diffB]}.`,
-          `Difference = |${selected[diffA]} - ${selected[diffB]}| = ${diffAnswer}.`,
+          `Selected: ${N(diffHigh)} ${selected[diffHigh]}, ${N(diffLow)} ${selected[diffLow]}.`,
+          `Difference = ${selected[diffHigh]} − ${selected[diffLow]} = ${diffAnswer}.`,
         ],
       },
       evidence: { firstIndex: diffA, secondIndex: diffB },
@@ -510,10 +488,10 @@ function buildAllDrafts(seed: string, stimulus: Di002V2Stimulus): Draft[] {
         { text: String(totalSelected), misconceptionId: "USE_ALL_ROW_TOTAL", derivation: "Uses the Selected total for all five rows." },
       ],
       explanation: {
-        keyIdea: "Add the Selected values for the two named rows.",
+        keyIdea: "Both numbers come from the Selected column; add them.",
         steps: [
-          `${rows[combA]!.label}: ${selected[combA]}; ${rows[combB]!.label}: ${selected[combB]}.`,
-          `Combined Selected = ${selected[combA]} + ${selected[combB]} = ${combinedAnswer}.`,
+          `Selected: ${N(combA)} ${selected[combA]}, ${N(combB)} ${selected[combB]}.`,
+          `Total = ${selected[combA]} + ${selected[combB]} = ${combinedAnswer}.`,
         ],
       },
       evidence: { firstIndex: combA, secondIndex: combB },
@@ -531,10 +509,10 @@ function buildAllDrafts(seed: string, stimulus: Di002V2Stimulus): Draft[] {
         { text: `${nearestWholePercent(selected[shareIndex]!, totalSelected - selected[(shareIndex + 1) % 5]!)}%`, misconceptionId: "OMIT_ADJACENT_ROW_FROM_TOTAL", derivation: "Builds the total after accidentally omitting one row." },
       ],
       explanation: {
-        keyIdea: "Use the requested Selected value as the part and the total of the Selected column as the whole.",
+        keyIdea: "The whole here is everyone selected in the table, not the applicants. Add the Selected column first.",
         steps: [
-          `All-row Selected total = ${selected.join(" + ")} = ${totalSelected}.`,
-          `Required share = ${selected[shareIndex]}/${totalSelected} × 100 ≈ ${sharePercent}%.`,
+          `All selected = ${selected.join(" + ")} = ${totalSelected}.`,
+          `Share = ${selected[shareIndex]} ÷ ${totalSelected} × 100 ${rel(shareExact)} ${sharePercent}%.`,
         ],
       },
       evidence: { targetIndex: shareIndex },
@@ -552,11 +530,11 @@ function buildAllDrafts(seed: string, stimulus: Di002V2Stimulus): Draft[] {
         { text: String(rejected[combinedRejectedB]!), misconceptionId: "SECOND_REJECTED_ONLY", derivation: "Uses only the rejected count from the second named row." },
       ],
       explanation: {
-        keyIdea: "Find the rejected candidates in each row, then add those two results.",
+        keyIdea: "Find the number not selected at each place (applicants − selected), then add the two.",
         steps: [
-          `${rows[combinedRejectedA]!.label}: ${applicants[combinedRejectedA]} - ${selected[combinedRejectedA]} = ${rejected[combinedRejectedA]} not selected.`,
-          `${rows[combinedRejectedB]!.label}: ${applicants[combinedRejectedB]} - ${selected[combinedRejectedB]} = ${rejected[combinedRejectedB]} not selected.`,
-          `Combined not selected = ${rejected[combinedRejectedA]} + ${rejected[combinedRejectedB]} = ${combinedRejectedAnswer}.`,
+          `${cap(N(combinedRejectedA))}: ${applicants[combinedRejectedA]} − ${selected[combinedRejectedA]} = ${rejected[combinedRejectedA]}.`,
+          `${cap(N(combinedRejectedB))}: ${applicants[combinedRejectedB]} − ${selected[combinedRejectedB]} = ${rejected[combinedRejectedB]}.`,
+          `Not selected in all = ${rejected[combinedRejectedA]} + ${rejected[combinedRejectedB]} = ${combinedRejectedAnswer}.`,
         ],
       },
       evidence: { firstIndex: combinedRejectedA, secondIndex: combinedRejectedB },
@@ -574,10 +552,10 @@ function buildAllDrafts(seed: string, stimulus: Di002V2Stimulus): Draft[] {
         { text: ratioDisplay(selected[appRatioA]!, applicants[appRatioB]!), misconceptionId: "MIX_COLUMNS_REVERSE", derivation: "Uses Selected for the first row and Applicants for the second." },
       ],
       explanation: {
-        keyIdea: "Use the Applicants values for the two named rows, keep the stated order, and simplify the ratio.",
+        keyIdea: "Take the two applicant numbers in the order asked and cancel their common factor.",
         steps: [
-          `Applicants = ${applicants[appRatioA]} and ${applicants[appRatioB]}.`,
-          `${applicants[appRatioA]}:${applicants[appRatioB]} = ${applicantsRatioAnswer}.`,
+          `Applicants: ${N(appRatioA)} ${applicants[appRatioA]}, ${N(appRatioB)} ${applicants[appRatioB]}.`,
+          `${applicants[appRatioA]} : ${applicants[appRatioB]} = ${applicantsRatioAnswer}.`,
         ],
       },
       evidence: { firstIndex: appRatioA, secondIndex: appRatioB },
@@ -595,10 +573,10 @@ function buildAllDrafts(seed: string, stimulus: Di002V2Stimulus): Draft[] {
         { text: String(selected[avgC]!), misconceptionId: "USE_LAST_SELECTED", derivation: "Uses only the last named Selected value." },
       ],
       explanation: {
-        keyIdea: "Add the Selected values for all three named rows and divide by 3.",
+        keyIdea: "Average = total of the three ÷ 3.",
         steps: [
-          `Total Selected = ${selected[avgA]} + ${selected[avgB]} + ${selected[avgC]} = ${selected[avgA]! + selected[avgB]! + selected[avgC]!}.`,
-          `Average = ${selected[avgA]! + selected[avgB]! + selected[avgC]!} / 3 = ${averageSelectedAnswer}.`,
+          `Total selected = ${selected[avgA]} + ${selected[avgB]} + ${selected[avgC]} = ${selected[avgA]! + selected[avgB]! + selected[avgC]!}.`,
+          `Average = ${selected[avgA]! + selected[avgB]! + selected[avgC]!} ÷ 3 = ${averageSelectedAnswer}.`,
         ],
       },
       evidence: { firstIndex: avgA, secondIndex: avgB, thirdIndex: avgC },
@@ -616,15 +594,15 @@ function buildAllDrafts(seed: string, stimulus: Di002V2Stimulus): Draft[] {
         { text: ratioDisplay(selected[leftA]! + selected[rightA]!, selected[leftB]! + selected[rightB]!), misconceptionId: "REGROUP_CROSSWISE", derivation: "Regroups the four rows crosswise." },
       ],
       explanation: {
-        keyIdea: "Find each named Selected subtotal first, then reduce their ratio.",
+        keyIdea: "Add each pair first, then compare the two totals.",
         steps: [
-          `First subtotal = ${selected[leftA]} + ${selected[leftB]} = ${leftSelected}.`,
-          `Second subtotal = ${selected[rightA]} + ${selected[rightB]} = ${rightSelected}.`,
-          `${leftSelected}:${rightSelected} = ${ratioAnswer}.`,
+          `${cap(N(leftA))} + ${N(leftB)} = ${selected[leftA]} + ${selected[leftB]} = ${leftSelected}.`,
+          `${cap(N(rightA))} + ${N(rightB)} = ${selected[rightA]} + ${selected[rightB]} = ${rightSelected}.`,
+          `${leftSelected} : ${rightSelected} = ${ratioAnswer}.`,
         ],
         workingTable: {
-          headers: ["Group", "Selected subtotal"],
-          rows: [["First group", String(leftSelected)], ["Second group", String(rightSelected)]],
+          headers: ["Pair", "Selected"],
+          rows: [[`${rows[leftA]!.label} + ${rows[leftB]!.label}`, String(leftSelected)], [`${rows[rightA]!.label} + ${rows[rightB]!.label}`, String(rightSelected)]],
         },
       },
       evidence: { leftA, leftB, rightA, rightB },
@@ -642,11 +620,11 @@ function buildAllDrafts(seed: string, stimulus: Di002V2Stimulus): Draft[] {
         { text: `${Math.abs(rows[largerIndex]!.selectionPercent - rows[smallerIndex]!.selectionPercent)}%`, misconceptionId: "COMPARE_SELECTION_RATES", derivation: "Compares the two row selection rates instead of the Selected counts." },
       ],
       explanation: {
-        keyIdea: "For 'percent more', divide the difference by the smaller/original value.",
+        keyIdea: "'Percent more than' is measured against the number being compared with, so the smaller number is the base.",
         steps: [
-          `Difference in Selected = ${selected[largerIndex]} - ${selected[smallerIndex]} = ${relativeDifference}.`,
-          `Base = ${selected[smallerIndex]}.`,
-          `Percentage excess = ${relativeDifference}/${selected[smallerIndex]} × 100 ≈ ${relativePercent}%.`,
+          `Excess = ${selected[largerIndex]} − ${selected[smallerIndex]} = ${relativeDifference}.`,
+          `Base = ${N(smallerIndex)}'s ${selected[smallerIndex]}.`,
+          `Percent more = ${relativeDifference} ÷ ${selected[smallerIndex]} × 100 ${rel(relativeExact)} ${relativePercent}%.`,
         ],
       },
       evidence: { largerIndex, smallerIndex },
@@ -664,14 +642,14 @@ function buildAllDrafts(seed: string, stimulus: Di002V2Stimulus): Draft[] {
         { text: `${nearestWholePercent(selected[rateB]!, rateApplicants)}%`, misconceptionId: "USE_SECOND_SELECTED_OVER_COMBINED_APPLICANTS", derivation: "Uses only the second row's Selected count over the combined Applicants total." },
       ],
       explanation: {
-        keyIdea: "A combined selection rate must use combined Selected divided by combined Applicants; do not average the two rates directly.",
+        keyIdea: "Add the selected numbers and the applicant numbers, then divide. Averaging the two rates is wrong because the applicant numbers differ.",
         steps: [
-          `Combined Selected = ${selected[rateA]} + ${selected[rateB]} = ${rateSelected}.`,
-          `Combined Applicants = ${applicants[rateA]} + ${applicants[rateB]} = ${rateApplicants}.`,
-          `Overall selection rate = ${rateSelected}/${rateApplicants} × 100 ≈ ${combinedRate}%.`,
+          `Selected = ${selected[rateA]} + ${selected[rateB]} = ${rateSelected}.`,
+          `Applicants = ${applicants[rateA]} + ${applicants[rateB]} = ${rateApplicants}.`,
+          `Selection rate = ${rateSelected} ÷ ${rateApplicants} × 100 ${rel(rateExact)} ${combinedRate}%.`,
         ],
         workingTable: {
-          headers: ["Rows combined", "Applicants", "Selected"],
+          headers: ["Together", "Applicants", "Selected"],
           rows: [[`${rows[rateA]!.label} + ${rows[rateB]!.label}`, String(rateApplicants), String(rateSelected)]],
         },
       },
@@ -690,14 +668,14 @@ function buildAllDrafts(seed: string, stimulus: Di002V2Stimulus): Draft[] {
         { text: ratioDisplay(Math.abs(rejected[rejectA]! - rejected[rejectB]!), combinedSelectedForRejectPair), misconceptionId: "REJECTED_DIFFERENCE", derivation: "Uses the difference between rejected counts instead of their sum." },
       ],
       explanation: {
-        keyIdea: "First find rejected candidates for each row, add them, then compare the combined rejected total with the combined selected total.",
+        keyIdea: "Not selected = applicants − selected at each place. Add both places on each side before comparing.",
         steps: [
-          `Rejected: ${rows[rejectA]!.label} = ${applicants[rejectA]} - ${selected[rejectA]} = ${rejected[rejectA]}; ${rows[rejectB]!.label} = ${applicants[rejectB]} - ${selected[rejectB]} = ${rejected[rejectB]}.`,
-          `Combined Rejected = ${rejected[rejectA]} + ${rejected[rejectB]} = ${combinedRejected}; Combined Selected = ${selected[rejectA]} + ${selected[rejectB]} = ${combinedSelectedForRejectPair}.`,
-          `${combinedRejected}:${combinedSelectedForRejectPair} = ${rejectedRatio}.`,
+          `Not selected: ${N(rejectA)} ${applicants[rejectA]} − ${selected[rejectA]} = ${rejected[rejectA]}; ${N(rejectB)} ${applicants[rejectB]} − ${selected[rejectB]} = ${rejected[rejectB]}.`,
+          `Not selected in all = ${rejected[rejectA]} + ${rejected[rejectB]} = ${combinedRejected}; selected in all = ${selected[rejectA]} + ${selected[rejectB]} = ${combinedSelectedForRejectPair}.`,
+          `${combinedRejected} : ${combinedSelectedForRejectPair} = ${rejectedRatio}.`,
         ],
         workingTable: {
-          headers: ["Row", "Applicants", "Selected", "Rejected"],
+          headers: [stimulus.rowHeader, "Applicants", "Selected", "Not selected"],
           rows: [
             [rows[rejectA]!.label, String(applicants[rejectA]), String(selected[rejectA]), String(rejected[rejectA])],
             [rows[rejectB]!.label, String(applicants[rejectB]), String(selected[rejectB]), String(rejected[rejectB])],
