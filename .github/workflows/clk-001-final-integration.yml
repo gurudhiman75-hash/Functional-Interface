@@ -51,7 +51,8 @@ jobs:
             src/reasoning-v1/topics/Clocks/CLK-001/clk-001-deep-audit-wave4.test.ts \
             src/reasoning-v1/topics/Clocks/CLK-001/clk-001-deep-audit-wave5.test.ts \
             src/reasoning-v1/topics/Clocks/CLK-001/clk-001-deep-audit-wave6.test.ts \
-            src/reasoning-v1/topics/Clocks/CLK-001/clk-001-post-closure-audit-20261004.test.ts
+            src/reasoning-v1/topics/Clocks/CLK-001/clk-001-post-closure-audit-20261004.test.ts \
+            src/reasoning-v1/topics/Clocks/CLK-001/exam-v2/clk-001-exam-standard.test.ts
           do
             name="$(basename "$file" .ts)"
             pnpm --dir artifacts/api-server exec esbuild "$file" \
@@ -73,3 +74,4 @@ jobs:
           node dist/reasoning-v1/clock-final/clk-001-deep-audit-wave5.test.mjs
           node dist/reasoning-v1/clock-final/clk-001-deep-audit-wave6.test.mjs
           node dist/reasoning-v1/clock-final/clk-001-post-closure-audit-20261004.test.mjs
+          node dist/reasoning-v1/clock-final/clk-001-exam-standard.test.mjs

@@ -7,7 +7,6 @@ const cases = [
   { packageId: "CAL-001", difficulty: "Medium" as const },
   { packageId: "OPS-001", difficulty: "Hard" as const },
   { packageId: "DIR-001", difficulty: "Medium" as const },
-  { packageId: "CLK-001", difficulty: "Hard" as const },
   { packageId: "RNK-001", difficulty: "Medium" as const },
 ] as const;
 
@@ -43,6 +42,23 @@ const cae = await reasoningV1QuestionStudioAdapter.generate({
 assert.equal(cae.questions.length, 10);
 assert.equal(cae.questions.some((question) => question.provenance === "CONTROLLED_NOVEL"), false);
 assert.ok(cae.questions.every((question) => (question.options as unknown[]).length === 4), "CAE-001: SSC papers print four options");
+
+// CLK-001 left the novelty lane when its chapter moved to the exam-v2 runtime:
+// the old faulty-clock candidates spoke of a clock running "at 73/72 of the
+// correct rate" and printed decimal degrees in their working, which is not how
+// exam papers set the question. The exam-v2 forms cover faulty clocks directly.
+const clk = await reasoningV1QuestionStudioAdapter.generate({
+  engineId: "reasoning-v1",
+  packageId: "CLK-001",
+  language: "en",
+  difficulty: "Hard",
+  count: 10,
+  exam: "SSC CGL",
+  seed: "live-adapter-proof-CLK-001",
+});
+assert.equal(clk.questions.length, 10);
+assert.equal(clk.questions.some((question) => question.provenance === "CONTROLLED_NOVEL"), false);
+assert.ok(clk.questions.every((question) => (question.options as unknown[]).length === 4), "CLK-001: SSC papers print four options");
 
 for (const item of cases) {
   const result = await reasoningV1QuestionStudioAdapter.generate({
