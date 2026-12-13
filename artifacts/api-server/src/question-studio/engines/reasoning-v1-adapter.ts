@@ -1,7 +1,7 @@
 import {
-  generateVen001NumericalBatch,
-  isVen001NumericalRequest,
-} from "../../reasoning-v1/topics/Venn-Diagrams/VEN-001/ven-001-numerical.ts";
+  generateVen001ExamBatch,
+  isVen001ExamRequest,
+} from "../../reasoning-v1/topics/Venn-Diagrams/VEN-001/exam-v2/index.ts";
 import {
   OPS_QL_ENTRIES,
   OPS_QL_FREEZE_VERSION,
@@ -105,17 +105,7 @@ import {
 } from "../../reasoning-v1/topics/Syllogism/SYL-001/question-studio-integration";
 import {
   VEN_001_QUESTION_STUDIO_PACKAGE,
-  generateVen001QuestionStudioBatch,
-  isVen001QuestionStudioRequest,
 } from "../../reasoning-v1/topics/Venn-Diagrams/VEN-001/question-studio-integration.ts";
-import {
-  generateVen001NextCheckpointBatch,
-  isVen001NextCheckpointRequest,
-} from "../../reasoning-v1/topics/Venn-Diagrams/VEN-001/ven-001-next-checkpoints.ts";
-import {
-  generateVen001ShapeRegionBatch,
-  isVen001ShapeRegionRequest,
-} from "../../reasoning-v1/topics/Venn-Diagrams/VEN-001/ven-001-shape-regions.ts";
 
 import { applyReasoningControlledNovelMixV1 } from "../../reasoning-v1/shared/reasoning-novelty-live-mix-v1";
 
@@ -165,6 +155,7 @@ import {
   generateRnk001QuestionStudioBatch,
   isRnk001QuestionStudioRequest,
 } from "../../reasoning-v1/topics/Ranking-and-Order/RNK-001/question-studio-integration";
+import { RNK_002_QUESTION_STUDIO_PACKAGE, generateRnk002QuestionStudioBatch, isRnk002QuestionStudioRequest } from "../../reasoning-v1/topics/Ranking-and-Order/RNK-002/question-studio-integration";
 
 export const OPS001_QUESTION_STUDIO_PACKAGE_ID_V1 = "OPS-001" as const;
 export const OPS001_QUESTION_STUDIO_RUNTIME_MODE_V1 = "review-only" as const;
@@ -579,6 +570,7 @@ export const reasoningV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
       SEA_004_QUESTION_STUDIO_PACKAGE,
       DM001_STANDARD_REVIEW_ONLY_PACKAGE_V1,
       RNK001_STANDARD_REVIEW_ONLY_PACKAGE_V1,
+      RNK_002_QUESTION_STUDIO_PACKAGE,
       MIS_001_QUESTION_STUDIO_PACKAGE,
       WFM001_STANDARD_REVIEW_ONLY_PACKAGE_V1,
       WFM_002_QUESTION_STUDIO_PACKAGE,
@@ -608,17 +600,8 @@ export const reasoningV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
         generationContext: { ...source.generationContext, engineId: "reasoning-v1" },
       };
     }
-    if (isVen001ShapeRegionRequest(request)) {
-      return generateVen001ShapeRegionBatch(request);
-    }
-    if (isVen001NumericalRequest(request)) {
-      return generateVen001NumericalBatch(request);
-    }
-    if (isVen001NextCheckpointRequest(request)) {
-      return generateVen001NextCheckpointBatch(request);
-    }
-    if (isVen001QuestionStudioRequest(request)) {
-      return generateVen001QuestionStudioBatch(request);
+    if (isVen001ExamRequest(request)) {
+      return generateVen001ExamBatch(request);
     }
     if (isSyl001QuestionStudioRequest(request)) {
       return generateSyl001QuestionStudioBatch(request);
@@ -678,6 +661,10 @@ export const reasoningV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
     }
     if (isDm001QuestionStudioRequest(request)) {
       return generateDm001QuestionStudioBatch(request);
+    }
+    // RNK-002 must be checked before RNK-001, which claims every RNK-QL / RNK-CP selector and the topic.
+    if (isRnk002QuestionStudioRequest(request)) {
+      return generateRnk002QuestionStudioBatch(request);
     }
     if (isRnk001QuestionStudioRequest(request)) {
       const source = await generateRnk001QuestionStudioBatch(request);

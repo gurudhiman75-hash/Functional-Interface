@@ -895,7 +895,7 @@ function hash(s: string): number {
 function text(v: unknown): string {
   return typeof v === "string" ? v.trim() : "";
 }
-type ShapeKind =
+export type ShapeKind =
   | "circle"
   | "ellipse"
   | "rectangle"
@@ -1063,7 +1063,7 @@ export function pointClearance(
 ): number {
   return Math.min(...layout.shapes.map((shape) => clearance(shape, x, y)));
 }
-function shapeMarkup(shape: ShapeKind, color: string): string {
+export function shapeMarkup(shape: ShapeKind, color: string): string {
   const style = `fill="${color}" fill-opacity=".28" stroke="${color}" stroke-width="3"`;
   if (shape === "circle") return `<circle cx="397" cy="237" r="175" ${style}/>`;
   if (shape === "ellipse")
