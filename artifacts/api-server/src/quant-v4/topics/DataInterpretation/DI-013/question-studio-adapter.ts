@@ -1,6 +1,5 @@
 import { generateDi013RadarSet, DI013_TASKS } from "./radar-set";
 import { renderDi013RadarSvg } from "./radar-svg";
-import { localizeDi013Set, type Di013Locale } from "./localization-review-v1";
 import type { Di013Difficulty, Di013ExamProfile } from "./types";
 
 export const DI013_QUESTION_STUDIO_CANONICAL_PROBLEM_ID = "DI-CP-013" as const;
@@ -22,17 +21,17 @@ function difficulty(v:unknown):Di013Difficulty|undefined{const n=norm(v);if(n===
 export async function generateDi013QuestionStudioBatch(request:Di013QuestionStudioRequest={}){
   const cp=String(request.canonicalProblemId??request.cpId??"").trim().toUpperCase();if(cp&&cp!==DI013_QUESTION_STUDIO_CANONICAL_PROBLEM_ID)throw new Error(`Unknown canonical problem '${cp}' for DI-013.`);
   const lang=String(request.language??"en").trim().toLowerCase();
-  const locale:Di013Locale|undefined=lang==="hi"||lang==="hi-in"?"hi-IN":lang==="pa"||lang==="pa-in"?"pa-IN":lang==="en"?undefined:(()=>{throw new Error(`DI-013 does not support language '${lang}'.`);})();
+  const locale:"hi-IN"|"pa-IN"|undefined=lang==="hi"||lang==="hi-in"?"hi-IN":lang==="pa"||lang==="pa-in"?"pa-IN":lang==="en"?undefined:(()=>{throw new Error(`DI-013 does not support language '${lang}'.`);})();
   const examProfile=profile(request.examProfile),wanted=difficulty(request.difficulty),count=Math.min(1000,Math.max(1,Math.floor(Number(request.count??1)||1)));
   const batchSeed=String(request.seed??"").trim()||`quant-v4:DI-013:${examProfile}:${wanted??"mixed"}:${Date.now()}`;
   const questionPackages:ReturnType<typeof generateDi013RadarSet>[]=[];const questions:any[]=[];
   for(let i=0;i<count;i++){
-    const seed=`${batchSeed}:${i}`,source=generateDi013RadarSet({seed,examProfile}),set=locale?localizeDi013Set(source,locale):source;questionPackages.push(set);
+    const seed=`${batchSeed}:${i}`,set=generateDi013RadarSet({seed,examProfile,language:locale==="hi-IN"?"hi":locale==="pa-IN"?"pa":"en"});questionPackages.push(set);
     const pool=wanted?set.questions.filter(q=>q.difficulty===wanted):set.questions,q=pool[i%pool.length]!;
     questions.push({text:q.stem,stem:q.stem,stimulus:set.stimulus,stimulusSvgs:[renderDi013RadarSvg(set.stimulus)],options:[...q.options],correct:q.correctIndex,correctIndex:q.correctIndex,answer:q.answer,
       canonicalAnswer:{kind:"symbolic" as const,value:q.answer,display:q.answer,rendered:q.answer,rounding:"exact" as const},explanation:[q.explanation.keyIdea,...q.explanation.steps].join("\n\n"),richExplanation:q.explanation,
       difficulty:q.difficulty,difficultyLabel:q.difficulty,patternId:"DI-013",section:"Quant",topic:"Data Interpretation",subtopic:"Radar / Web Chart",generationBackend:"quant-v4",
-      debugSource:"quant-v4-di013-radar-review-v1",questionId:q.questionId,sourceQuestionId:q.questionId,seed,examProfile:set.examProfile,packageId:"DI-013" as const,
+      debugSource:"quant-v4-di013-native-v2",questionId:q.questionId,sourceQuestionId:q.questionId,seed,examProfile:set.examProfile,packageId:"DI-013" as const,
       canonicalProblemId:DI013_QUESTION_STUDIO_CANONICAL_PROBLEM_ID,taskKind:q.kind,runtimeMode:DI013_QUESTION_STUDIO_RUNTIME_MODE,reviewStatus:locale?"HI_PA_REVIEW_CANDIDATE" as const:"ENGLISH_REVIEW_CANDIDATE" as const,
       questionBankStatus:"NOT_STORED" as const,questionBankWritable:false as const,questionBankEligible:false as const,testEligibility:"INELIGIBLE" as const,testEligible:false as const,
       mockTestEligible:false as const,publiclyPublishable:false as const,automaticStudentPublication:false as const,productionReleaseAuthorized:false as const,reviewOnly:true as const,
