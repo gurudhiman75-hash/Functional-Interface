@@ -14,7 +14,7 @@ for (const prototype of GEO_CP_001_PHASE1_PROTOTYPES) {
 // Check every reachable numerical fixture and its actual drawn angle.
 for (const prototype of GEO_CP_001_PHASE1_PROTOTYPES) {
   const seen = new Set<number>();
-  for (let index = 0; index < 100; index += 1) {
+  for (let index = 0; index < 1000; index += 1) {
     const question = prototype.generate(`cp001-numeric-diagram:${index}`);
     const model = question.diagramModel!;
     const point = (id: string) => model.points.find(p => p.id === id)!;
@@ -30,6 +30,6 @@ for (const prototype of GEO_CP_001_PHASE1_PROTOTYPES) {
     assertPhase1(question.answer === `${expected}°`, "CP001 numeric answer drift");
     assertPhase1(question.options[question.correctIndex] === question.answer, "CP001 answer index drift");
   }
-  assertPhase1(seen.size === 5, "CP001 numerical pool coverage incomplete");
+  assertPhase1(seen.size === 12, "CP001 numerical pool coverage incomplete");
 }
 passPhase1("cp001-temporary-prototypes");
