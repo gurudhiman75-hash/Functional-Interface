@@ -1,3 +1,4 @@
+import { CP001_EXTENSION_QLS, generateCp001Extension } from "../GEO-001/GEO-CP-001/exam-pattern-review";
 import assert from "node:assert/strict";
 import { generateQuestion, listQuantV4Packages } from "../../../../../generation-engine";
 import {
@@ -12,7 +13,7 @@ import { GEO_PERMANENT_MULTILINGUAL_FREEZE_PROOF_V1 } from "../permanent-review/
 
 assert.equal(GEO_PERMANENT_MULTILINGUAL_FREEZE_PROOF_V1.lifecycle.multilingualFreezeProven, true);
 assert.equal(GEO_PERMANENT_MULTILINGUAL_FREEZE_PROOF_V1.lifecycle.questionStudioIntegrationAllowed, true);
-assert.equal(GEO_001_QUESTION_STUDIO_QL_IDS.length, 75);
+assert.equal(GEO_001_QUESTION_STUDIO_QL_IDS.length, 80);
 assert.equal(GEO_001_QUESTION_STUDIO_CP_IDS.length, 14);
 assert.equal(GEO_001_QUESTION_STUDIO_STANDARD_INTEGRATION_V1.lifecycle.questionStudioDiscoverable, true);
 assert.equal(GEO_001_QUESTION_STUDIO_STANDARD_INTEGRATION_V1.lifecycle.questionBankWritable, false);
@@ -41,7 +42,8 @@ function assertFrozenParity(question: any, language: "en" | "hi" | "pa") {
   assert.equal(question.subtopic, "Geometry");
   assert.equal(question.language, language);
   assert.equal(question.runtimeMode, "QUESTION_STUDIO_ACTIVE");
-  assert.equal(question.reviewStatus, "FROZEN_MULTILINGUAL_CONTENT_AUTHORITY");
+  const extension = CP001_EXTENSION_QLS.find(q => q.qlId === question.qlId);
+  assert.equal(question.reviewStatus, extension ? "EDITORIAL_EXTENSION_REVIEW_REQUIRED" : "FROZEN_MULTILINGUAL_CONTENT_AUTHORITY");
   assert.equal(question.questionStudioDiscoverable, true);
   assert.equal(question.questionBankStatus, "NOT_STORED");
   assert.equal(question.questionBankWritable, false);
@@ -53,6 +55,16 @@ function assertFrozenParity(question: any, language: "en" | "hi" | "pa") {
   assert.equal(question.answer, question.options[question.correctIndex]);
   assert.equal(question.canonicalProblemId, inferGeo001QuestionStudioCpFromQl(question.qlId));
 
+  if (extension) {
+    const expected = generateCp001Extension(question.qlId, question.seed, language);
+    assert.equal(question.text, expected.stem);
+    assert.deepEqual(question.options, expected.options);
+    assert.equal(question.correctIndex, expected.correctIndex);
+    assert.equal(question.explanation, expected.explanation);
+    assert.equal(question.metadata.multilingualFreezeProofAuthorityId, null);
+    assert.equal(question.renderer, "text");
+    return;
+  }
   const variantIndex = Number(question.metadata.variantIndex);
   const frozen = language === "en"
     ? generateGeometryPermanentEnglishFrozenV1(question.qlId, question.seed, variantIndex)
@@ -107,7 +119,7 @@ for (const qlId of GEO_001_QUESTION_STUDIO_QL_IDS) {
 if (sourcePatternDrifts.length) {
   throw new Error(`Geometry localization source/template mismatches (${sourcePatternDrifts.length}):\n${sourcePatternDrifts.join("\n---\n")}`);
 }
-assert.equal(qlLanguageCoverageCount, 225);
+assert.equal(qlLanguageCoverageCount, 240);
 assert.ok(diagramBearingPreviewCount > 0);
 
 for (const cpId of GEO_001_QUESTION_STUDIO_CP_IDS) {
@@ -125,8 +137,8 @@ for (const cpId of GEO_001_QUESTION_STUDIO_CP_IDS) {
 const mixed = await generateQuestion({
   packageId: "GEO-001" as never,
   language: "en",
-  count: 75,
-  seed: "geo-qs-proof-all-75",
+  count: 80,
+  seed: "geo-qs-proof-all-80",
 });
 assert.deepEqual(
   [...new Set(mixed.questions.map((question: any) => question.qlId))].sort(),
@@ -153,6 +165,11 @@ const mixedDifficultyProbe = await generateQuestion({
 });
 for (const question of mixedDifficultyProbe.questions as any[]) {
   const variantIndex = Number(question.metadata.variantIndex);
+  if (CP001_EXTENSION_QLS.some(q => q.qlId === question.qlId)) {
+    assert.equal(question.difficulty, "Medium");
+    assert.equal(question.proceduralLogic.difficultyRoutingMode, "EDITORIAL_EXTENSION_MIXED");
+    continue;
+  }
   const frozen = generateGeometryPermanentEnglishFrozenV1(question.qlId, question.seed, variantIndex);
   assert.equal(question.difficulty, frozen.difficulty);
   assert.equal(question.difficultyLabel, frozen.difficulty);
@@ -173,7 +190,7 @@ for (const difficulty of ["Easy", "Medium", "Hard"] as const) {
     assert.equal(question.difficulty, difficulty);
     assert.equal(question.difficultyLabel, difficulty);
     assert.equal(question.proceduralLogic.sourceDifficulty, difficulty);
-    assert.equal(question.proceduralLogic.difficultyRoutingMode, "FROZEN_SOURCE_DIFFICULTY_MATCH");
+    assert.equal(question.proceduralLogic.difficultyRoutingMode, CP001_EXTENSION_QLS.some(q => q.qlId === question.qlId) ? "EDITORIAL_EXTENSION_DIFFICULTY_MATCH" : "FROZEN_SOURCE_DIFFICULTY_MATCH");
   }
 }
 
@@ -210,6 +227,8 @@ console.log(JSON.stringify({
   status: "PASS_GEOMETRY_NORMAL_QUESTION_STUDIO_INTEGRATION_V1",
   packageId: "GEO-001",
   permanentQlCount: 75,
+  editorialExtensionQlCount: 5,
+  questionStudioQlCount: 80,
   cpCount: 14,
   languages: ["en", "hi", "pa"],
   qlLanguageCoverageCount,
@@ -223,3 +242,22 @@ console.log(JSON.stringify({
   sourceMultilingualFreezeArtifactId: GEO_PERMANENT_MULTILINGUAL_FREEZE_PROOF_V1.proof.artifactId,
   postProofNextGate: GEO_001_QUESTION_STUDIO_STANDARD_INTEGRATION_V1.postProofNextGate,
 }, null, 2));
+
+for (const def of CP001_EXTENSION_QLS) {
+  const seen = new Set<string>();
+  for (let i = 0; i < 60; i++) {
+    const seed = "cp001-extension-" + i;
+    const en = generateCp001Extension(def.qlId, seed, "en");
+    seen.add(en.reviewId);
+    for (const locale of ["hi", "pa"] as const) {
+      const localized = generateCp001Extension(def.qlId, seed, locale);
+      assert.equal(localized.reviewId, en.reviewId);
+      assert.equal(localized.correctIndex, en.correctIndex);
+      assert.deepEqual(localized.options, en.options);
+    }
+  }
+  assert.equal(seen.size, 6);
+  await assert.rejects(() => generateQuestion({packageId:"GEO-001" as never, questionLanguageId:def.qlId, difficulty:"Easy", count:1}), /has no Easy/);
+}
+const cp001 = await generateQuestion({packageId:"GEO-001" as never, canonicalProblemId:"GEO-CP-001", count:9, language:"en", seed:"cp001-all-nine"});
+assert.equal(new Set(cp001.questions.map((q:any)=>q.qlId)).size,9);
