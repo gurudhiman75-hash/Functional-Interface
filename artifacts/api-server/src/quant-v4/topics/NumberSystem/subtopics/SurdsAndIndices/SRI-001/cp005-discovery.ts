@@ -98,7 +98,9 @@ function bruteExponent(target: bigint, evaluator: (x: number) => bigint, min = -
 
 export function generateSriCp005Candidate(candidateId: string, seed: string): SriDiscoveryQuestion {
   const base = sriPick(`${seed}:base`, [2, 3, 5]);
-  const x = sriInt(`${seed}:x`, 1, 5);
+  // Limit the size of the quadratic constant and of the transformed answer.
+  const quadraticLimit = base === 2 ? 5 : base === 3 ? 4 : 2;
+  const x = sriInt(`${seed}:x`, 1, candidateId === "C005-F" ? quadraticLimit : 5);
 
   switch (candidateId) {
     case "C005-A": {
@@ -225,7 +227,7 @@ export function generateSriCp005Candidate(candidateId: string, seed: string): Sr
       const coefficient = sriInt(`${seed}:coefficient`, 2, 3);
       const shift = sriInt(`${seed}:shift`, 1, 4);
       const targetExponent = coefficient * x + shift;
-      const derivedShift = sriInt(`${seed}:derived-shift`, 1, 3);
+      const derivedShift = sriInt(`${seed}:derived-shift`, 1, base === 5 ? Math.min(3, 6 - x) : 3);
       const solverValue = Number(powBigInt(base, x + derivedShift));
       const solvedX = (targetExponent - shift) / coefficient;
       const verifierValue = Number(powBigInt(base, solvedX + derivedShift));

@@ -78,9 +78,9 @@ export function generateSriCp012Candidate(candidateId: string, seed: string): Sr
     case "C012-A": {
       const index = sriPick(`${seed}:index`, [2, 3, 4]);
       const outsideBase = sriInt(`${seed}:outside-base`, 2, 5);
-      const outsidePower = sriInt(`${seed}:outside-power`, 1, 3);
+      const outsidePower = 1;
       const residualBase = sriPick(`${seed}:residual-base`, [2, 3, 5, 7]);
-      const residualPower = sriInt(`${seed}:residual-power`, 1, index - 1);
+      const residualPower = 1;
       const outside = pow(outsideBase, outsidePower);
       const radicand = (outside ** BigInt(index)) * pow(residualBase, residualPower);
       const decomposition = extractPerfectPower(radicand, index);
