@@ -1,7 +1,5 @@
 import assert from "node:assert/strict";
 import { localizeDiExtensionSet as localize } from "./native-extension-v1";
-import { generateDi003SingleBarSet } from "./DI-003/single-bar-v1";
-import { generateDi003StackedBarSet } from "./DI-003/stacked-bar-v1";
 import { generateDi005FullyVisibleSet } from "./DI-005/fully-visible-pie-v1";
 import { generateDi005ComparativePieSet } from "./DI-005/comparative-pie-v1";
 import { generateDi006AdvancedCaseletSet } from "./DI-006/advanced-caselet-v1";
@@ -23,8 +21,6 @@ const tasks = new Set<string>(),
 let checked = 0,
   ratioCases = 0;
 const generators: Array<(input: { seed: string }) => any> = [
-  generateDi003SingleBarSet,
-  generateDi003StackedBarSet,
   generateDi005FullyVisibleSet,
   generateDi005DonutSet,
   generateDi005ComparativePieSet,
@@ -94,7 +90,8 @@ for (const generate of generators)
 assert.equal(topologies.size, 5);
 assert.equal(domains.size, 6);
 assert(ratioCases > 20);
-assert(tasks.size > 50);
+// DI-003 single and stacked bars are now authored natively (DI-003/single-stacked-native-v1.test.ts).
+assert(tasks.size > 30);
 console.log(
   "DI_NATIVE_EXTENSION_V1",
   JSON.stringify({
