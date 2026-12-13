@@ -33,11 +33,11 @@ import {
   generateDir001QuestionStudioBatch,
   isDir001QuestionStudioRequest,
 } from "../../reasoning-v1/topics/Direction-Sense/DIR-001/dir-001-question-studio-integration";
+import { CLK_001_QUESTION_STUDIO_PACKAGE } from "../../reasoning-v1/topics/Clocks/CLK-001/question-studio-integration";
 import {
-  CLK_001_QUESTION_STUDIO_PACKAGE,
-  generateClk001QuestionStudioBatch,
-  isClk001QuestionStudioRequest,
-} from "../../reasoning-v1/topics/Clocks/CLK-001/question-studio-integration";
+  generateClk001ExamBatch,
+  isClk001ExamRequest,
+} from "../../reasoning-v1/topics/Clocks/CLK-001/exam-v2/index.ts";
 import {
   COD_001_STANDARD_QUESTION_STUDIO_PACKAGE,
   generateCod001QuestionStudioBatch,
@@ -629,9 +629,9 @@ export const reasoningV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
       // exam-v2 builds every question fresh from a seed, so no novelty mix is layered on top
       return generateCal001StandardQuestionStudioBatch(request);
     }
-    if (isClk001QuestionStudioRequest(request)) {
-      const source = await generateClk001QuestionStudioBatch(request);
-      return applyReasoningControlledNovelMixV1(request, source);
+    if (isClk001ExamRequest(request)) {
+      // exam-v2 builds every question fresh from a seed, so no novelty mix is layered on top
+      return generateClk001ExamBatch(request);
     }
     if (isSea004QuestionStudioRequest(request)) {
       return generateSeatingQuestionStudioBatchV2({ ...request, packageId: "SEA-004" }) as any;
