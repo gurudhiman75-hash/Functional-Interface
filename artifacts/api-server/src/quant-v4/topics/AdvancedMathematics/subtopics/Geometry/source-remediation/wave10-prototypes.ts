@@ -120,9 +120,9 @@ function sasDiagram(): GeoDiagramModel {
 
 function generateSasCriterion(seed: string): GapWave10Question {
   const stems = [
-    "In quadrilateral ABCD, AB ∥ CD, AB = CD, and AC is a diagonal. Which criterion proves △ABC congruent to △CDA?",
-    "ABCD has AB parallel and equal to CD, with diagonal AC drawn. What congruence rule establishes △ABC ≅ △CDA?",
-    "For quadrilateral ABCD, suppose AB ∥ CD and AB = CD. Using the common diagonal AC, identify the congruence criterion for triangles ABC and CDA.",
+    "Diagonal AC divides quadrilateral ABCD into △ABC and △CDA. If AB ∥ CD and AB = CD, which rule proves congruence directly?",
+    "In quadrilateral ABCD, AB ∥ CD and AB = CD. With AC drawn, which rule directly proves △ABC ≅ △CDA?",
+    "In ABCD, AB ∥ CD and AB = CD. Using diagonal AC and the given facts, which congruence rule applies directly to △ABC and △CDA?",
   ] as const;
   const clueIds = ["AB_PARALLEL_CD", "AB_EQUALS_CD", "AC_COMMON_DIAGONAL", "TARGET_CONGRUENCE_CRITERION"] as const;
   const expected = "SAS";
@@ -134,14 +134,14 @@ function generateSasCriterion(seed: string): GapWave10Question {
     { text: "Similarity only", misconceptionId: "MISSED_INCLUDED_SIDE_ANGLE_SIDE", rationale: "Misses that AB = CD, AC is common, and the included alternate angles are equal, which is enough for congruence." },
   ], seed);
   return finalize({ cpId: "GEO-CP-004", temporaryPrototypeId: "GEO-TMP-GAP-W10-CP004-SAS-CRITERION-V1", sourceGapId: "GEO-CP-004/SSS_SAS_ASA_AAS_VARIANTS", sourceEvidenceIds: ["SRC-TESTBOOK-CGL-SAS-CONGRUENCE-PYQ-2025"], solveMode: "selectSasCongruenceFromParallelDiagonalEvidence", difficulty: "Medium", seed, stem: stems[variantIndex(seed, 3)], ...optionSet,
-    explanation: buildExplanation(theoremTrace, ["Because AB ∥ CD, diagonal AC gives the alternate interior angle equality ∠BAC = ∠DCA.", "AB = CD is given and AC = CA is the common side. These are two sides and their included angle, so the triangles are congruent by SAS."]), theoremTrace, displayedClueIds: clueIds, minimalityProof: proveClueMinimality(clueIds, solve, expected), verifier: Object.freeze({ oracle: "INDEPENDENT_DEFINITION_CHECK", passed: true, checks: Object.freeze(["AB/CD parallelism supplies the included alternate-angle equality", "AB=CD and AC=CA supply the two required side pairs"]) }), diagramDisposition: "REQUIRED_STEM_DIAGRAM", diagramModel: sasDiagram() });
+    explanation: buildExplanation(theoremTrace, ["AC cuts the parallel sides AB and CD. The alternate interior angles are equal, so ∠BAC = ∠DCA.", "AB = CD and both triangles share AC. The equal angles lie between these sides, so SAS applies."]), theoremTrace, displayedClueIds: clueIds, minimalityProof: proveClueMinimality(clueIds, solve, expected), verifier: Object.freeze({ oracle: "INDEPENDENT_DEFINITION_CHECK", passed: true, checks: Object.freeze(["AB/CD parallelism supplies the included alternate-angle equality", "AB=CD and AC=CA supply the two required side pairs"]) }), diagramDisposition: "REQUIRED_STEM_DIAGRAM", diagramModel: sasDiagram() });
 }
 
 function generateInvalidCriterion(seed: string): GapWave10Question {
   const variants = [
-    { answer: "AAA", source: "SRC-TESTBOOK-CGL-AAA-NOT-CONGRUENCE-PYQ-2024" as const, stem: "Which condition can establish similarity but cannot by itself prove that two triangles are congruent?", wrong: ["SSS", "SAS", "ASA"] },
-    { answer: "SSA", source: "SRC-TESTBOOK-SELECTION-SSA-NOT-CONGRUENCE-PYQ-2025" as const, stem: "Which of these does not generally guarantee triangle congruence because the stated angle is not included between the two known sides?", wrong: ["SSS", "SAS", "ASA"] },
-    { answer: "AAA", source: "SRC-TESTBOOK-CGL-AAA-NOT-CONGRUENCE-PYQ-2024" as const, stem: "Two triangles have all three corresponding angles equal. Which label describes why this evidence is insufficient for congruence?", wrong: ["SSS", "SAS", "ASA"] },
+    { answer: "AAA", source: "SRC-TESTBOOK-CGL-AAA-NOT-CONGRUENCE-PYQ-2024" as const, stem: "Which condition proves that two triangles are similar but does not guarantee congruence?", wrong: ["SSS", "SAS", "ASA"] },
+    { answer: "SSA", source: "SRC-TESTBOOK-SELECTION-SSA-NOT-CONGRUENCE-PYQ-2025" as const, stem: "Which of the following is not a general rule for triangle congruence?", wrong: ["SSS", "SAS", "ASA"] },
+    { answer: "AAA", source: "SRC-TESTBOOK-CGL-AAA-NOT-CONGRUENCE-PYQ-2024" as const, stem: "Which condition allows two triangles to have the same shape but different sizes?", wrong: ["SSS", "SAS", "ASA"] },
   ] as const;
   const variant = variants[variantIndex(seed, 3)];
   const clueIds = ["TARGET_INVALID_GENERAL_CONGRUENCE_CRITERION", variant.answer === "AAA" ? "ONLY_ANGLE_SIZE_EVIDENCE" : "NON_INCLUDED_ANGLE_WITH_TWO_SIDES"] as const;
@@ -149,7 +149,7 @@ function generateInvalidCriterion(seed: string): GapWave10Question {
   const theoremTrace: TheoremId[] = variant.answer === "AAA" ? ["AA_SIMILARITY"] : [];
   const optionSet = buildOptions(variant.answer, variant.wrong.map((text) => ({ text, misconceptionId: `MISTOOK_VALID_${text}_AS_INVALID`, rationale: `${text} is a standard valid congruence route when its corresponding evidence is correctly supplied.` })), seed);
   return finalize({ cpId: "GEO-CP-004", temporaryPrototypeId: "GEO-TMP-GAP-W10-CP004-INVALID-CONGRUENCE-CRITERION-V1", sourceGapId: "GEO-CP-004/SSA_AAA_INSUFFICIENCY", sourceEvidenceIds: [variant.source], solveMode: "identifyInvalidCongruenceCriterion", difficulty: "Easy", seed, stem: variant.stem, ...optionSet,
-    explanation: buildExplanation(theoremTrace, variant.answer === "AAA" ? ["Equal corresponding angles fix shape, so AAA proves similarity.", "They do not fix scale, so differently sized triangles can satisfy AAA; congruence is not guaranteed."] : ["SSA uses a non-included angle with two sides.", "In the general ambiguous case, that data can produce more than one triangle, so SSA is not a general congruence criterion."]), theoremTrace, displayedClueIds: clueIds, minimalityProof: proveClueMinimality(clueIds, solve, variant.answer), verifier: Object.freeze({ oracle: "INDEPENDENT_DEFINITION_CHECK", passed: true, checks: Object.freeze([variant.answer === "AAA" ? "AAA permits a common scale factor different from 1" : "general SSA permits an ambiguous two-triangle construction"]) }), diagramDisposition: "NO_DIAGRAM" });
+    explanation: buildExplanation(theoremTrace, variant.answer === "AAA" ? ["Imagine doubling every side of a triangle. All three angles stay the same.", "The new triangle is larger. So AAA proves similarity, but the triangles need not be congruent."] : ["In SSA, two sides and an angle are given. The angle is opposite one of those sides.", "Sometimes two different triangles fit those measurements. So SSA alone does not always prove congruence."]), theoremTrace, displayedClueIds: clueIds, minimalityProof: proveClueMinimality(clueIds, solve, variant.answer), verifier: Object.freeze({ oracle: "INDEPENDENT_DEFINITION_CHECK", passed: true, checks: Object.freeze([variant.answer === "AAA" ? "AAA permits a common scale factor different from 1" : "general SSA permits an ambiguous two-triangle construction"]) }), diagramDisposition: "NO_DIAGRAM" });
 }
 
 function generateCongruenceSufficiency(seed: string): GapWave10Question {
@@ -158,23 +158,23 @@ function generateCongruenceSufficiency(seed: string): GapWave10Question {
   ] as const;
   const variant = variants[variantIndex(seed, 3)];
   const third = variant.perimeter - variant.sides[0] - variant.sides[1];
-  const stem = `Triangles ABC and PQR have AB = PQ = ${variant.sides[0]} cm and BC = QR = ${variant.sides[1]} cm. Both triangles have perimeter ${variant.perimeter} cm. Is this information sufficient to prove the triangles congruent?`;
+  const stem = `In triangles ABC and PQR, AB = PQ = ${variant.sides[0]} cm and BC = QR = ${variant.sides[1]} cm. Each triangle has perimeter ${variant.perimeter} cm. Can these facts prove congruence?`;
   const clueIds = ["TWO_CORRESPONDING_SIDE_PAIRS_EQUAL", "TRIANGLE_PERIMETERS_EQUAL", "TARGET_CONGRUENCE_SUFFICIENCY"] as const;
   const expected = "Yes, by SSS";
   const solve = (active: ReadonlySet<string>) => clueIds.every((id) => active.has(id)) ? expected : null;
   const theoremTrace: TheoremId[] = ["SSS_CONGRUENCE"];
   const optionSet = buildOptions(expected, [
-    { text: "No, two equal sides can never be sufficient", misconceptionId: "IGNORED_EQUAL_PERIMETER_THIRD_SIDE", rationale: "Ignores that equal total perimeter and the two equal side pairs force the remaining side pair to be equal too." },
+    { text: "No, the third side is unknown", misconceptionId: "IGNORED_EQUAL_PERIMETER_THIRD_SIDE", rationale: "Ignores that equal total perimeter and the two equal side pairs force the remaining side pair to be equal too." },
     { text: "Yes, by ASA", misconceptionId: "INVENTED_ANGLE_EVIDENCE", rationale: "No angle equality is supplied or derived, so ASA is not the route established by the data." },
     { text: "Only similarity can be proved", misconceptionId: "MISSED_FORCED_THIRD_SIDE_EQUALITY", rationale: "Once the third sides are forced equal, all three corresponding side pairs match exactly, giving congruence rather than mere similarity." },
   ], seed);
   return finalize({ cpId: "GEO-CP-004", temporaryPrototypeId: "GEO-TMP-GAP-W10-CP004-CONGRUENCE-EVIDENCE-SUFFICIENCY-V1", sourceGapId: "GEO-CP-004/CONGRUENCE_EVIDENCE_SUFFICIENCY", sourceEvidenceIds: ["SRC-TESTBOOK-CGL-CONGRUENCE-SUFFICIENCY-PYQ-2024"], solveMode: "judgeCongruenceEvidenceSufficiency", difficulty: "Medium", seed, stem, ...optionSet,
-    explanation: buildExplanation(theoremTrace, [`Each remaining side is ${variant.perimeter} − ${variant.sides[0]} − ${variant.sides[1]} = ${third} cm.`, "So the third corresponding sides are also equal. All three side pairs match, hence SSS proves congruence."]), theoremTrace, displayedClueIds: clueIds, minimalityProof: proveClueMinimality(clueIds, solve, expected), verifier: Object.freeze({ oracle: "EXACT_RATIONAL", passed: third > 0, checks: Object.freeze([`the remaining side in each triangle is exactly ${third}`, "three corresponding side pairs are equal"]) }), diagramDisposition: "NO_DIAGRAM" });
+    explanation: buildExplanation(theoremTrace, [`Subtract the two known lengths from each perimeter. AC = PR = ${variant.perimeter} − ${variant.sides[0]} − ${variant.sides[1]} = ${third} cm.`, "Now AB = PQ, BC = QR and AC = PR. All three pairs match, so the triangles are congruent by SSS."]), theoremTrace, displayedClueIds: clueIds, minimalityProof: proveClueMinimality(clueIds, solve, expected), verifier: Object.freeze({ oracle: "EXACT_RATIONAL", passed: third > Math.abs(variant.sides[0] - variant.sides[1]) && third < variant.sides[0] + variant.sides[1], checks: Object.freeze([`the remaining side in each triangle is exactly ${third}`, "three corresponding side pairs are equal"]) }), diagramDisposition: "NO_DIAGRAM" });
 }
 
 function generateSssSimilarity(seed: string): GapWave10Question {
   const variants = [
-    { left: [3, 6, 9] as const, right: [5, 10, 15] as const }, { left: [4, 6, 8] as const, right: [6, 9, 12] as const }, { left: [5, 7, 9] as const, right: [10, 14, 18] as const },
+    { left: [6, 9, 12] as const, right: [10, 15, 20] as const }, { left: [4, 6, 8] as const, right: [6, 9, 12] as const }, { left: [5, 7, 9] as const, right: [10, 14, 18] as const },
   ] as const;
   const variant = variants[variantIndex(seed, 3)];
   const stem = `Triangle ABC has sides ${variant.left.join(", ")} cm. Triangle PQR has corresponding sides ${variant.right.join(", ")} cm. Which similarity criterion is established directly by these data?`;
@@ -187,9 +187,13 @@ function generateSssSimilarity(seed: string): GapWave10Question {
     { text: "AA similarity", misconceptionId: "CLAIMED_ANGLE_EVIDENCE_FROM_SIDE_DATA", rationale: "AA uses two corresponding angle equalities, whereas this stem supplies only side-length ratios." },
     { text: "SSS congruence", misconceptionId: "CONFUSED_PROPORTIONAL_WITH_EQUAL_SIDES", rationale: "The side triples are proportional but not equal in length, so they establish similarity rather than congruence." },
   ], seed);
+  for (const triple of [variant.left, variant.right]) {
+    if (Math.min(...triple) <= 0 || 2 * Math.max(...triple) >= triple.reduce<number>((sum,n) => sum+n, 0))
+      throw new Error("SSS similarity requires two valid triangles");
+  }
   const cross = variant.left[0] * variant.right[1] === variant.left[1] * variant.right[0] && variant.left[1] * variant.right[2] === variant.left[2] * variant.right[1];
   return finalize({ cpId: "GEO-CP-005", temporaryPrototypeId: "GEO-TMP-GAP-W10-CP005-SSS-SIMILARITY-V1", sourceGapId: "GEO-CP-005/SAS_SSS_SIMILARITY", sourceEvidenceIds: ["SRC-TESTBOOK-CGL-SSS-SIMILARITY-PYQ-2020"], solveMode: "selectSssSimilarityCriterion", difficulty: "Easy", seed, stem, ...optionSet,
-    explanation: buildExplanation(theoremTrace, ["Each corresponding side pair has the same scale factor.", "Three proportional corresponding side pairs establish triangle similarity by SSS similarity."]), theoremTrace, displayedClueIds: clueIds, minimalityProof: proveClueMinimality(clueIds, solve, expected), verifier: Object.freeze({ oracle: "EXACT_RATIONAL", passed: cross, checks: Object.freeze(["cross-products confirm one common exact scale across all three corresponding side pairs"]) }), diagramDisposition: "NO_DIAGRAM" });
+    explanation: buildExplanation(theoremTrace, [`Compare the sides in order. ${variant.left[0]}/${variant.right[0]} = ${variant.left[1]}/${variant.right[1]} = ${variant.left[2]}/${variant.right[2]}.`, "All three ratios are equal, so the triangles are similar by SSS."]), theoremTrace, displayedClueIds: clueIds, minimalityProof: proveClueMinimality(clueIds, solve, expected), verifier: Object.freeze({ oracle: "EXACT_RATIONAL", passed: cross, checks: Object.freeze(["cross-products confirm one common exact scale across all three corresponding side pairs"]) }), diagramDisposition: "NO_DIAGRAM" });
 }
 
 function generateAreaRatioScale(seed: string): GapWave10Question {
@@ -210,8 +214,8 @@ function generateAreaRatioScale(seed: string): GapWave10Question {
   const forward = areaRatioFromCorrespondingSideRatio(ratio, rational(1));
   const expectedArea = rational(variant.a1, variant.a2);
   const verifierPassed = forward.numerator === expectedArea.numerator && forward.denominator === expectedArea.denominator;
-  return finalize({ cpId: "GEO-CP-005", temporaryPrototypeId: "GEO-TMP-GAP-W10-CP005-AREA-RATIO-TO-SIDE-RATIO-V1", sourceGapId: "GEO-CP-005/AREA_RATIO_SIMILARITY_SCALE_OWNERSHIP_REVIEW", sourceEvidenceIds: ["SRC-TESTBOOK-CGL-AREA-SIMILARITY-SCALE-PYQ-2024"], solveMode: "findCorrespondingSideRatioFromAreaRatio", difficulty: "Medium", seed, stem: `The areas of two similar triangles are in the ratio ${variant.a1}:${variant.a2}. Find the ratio of a corresponding side of the first triangle to the matching side of the second.`, ...optionSet,
-    explanation: buildExplanation(theoremTrace, ["For similar triangles, the area ratio equals the square of the corresponding-side ratio.", `So the side ratio is √${variant.a1}:√${variant.a2} = ${variant.expected}.`]), theoremTrace, displayedClueIds: clueIds, minimalityProof: proveClueMinimality(clueIds, solve, variant.expected), verifier: Object.freeze({ oracle: "EXACT_RATIONAL", passed: verifierPassed, checks: Object.freeze([`squaring ${variant.expected} reproduces the reduced area ratio ${expectedArea.numerator}:${expectedArea.denominator}`]) }), diagramDisposition: "NO_DIAGRAM" });
+  return finalize({ cpId: "GEO-CP-005", temporaryPrototypeId: "GEO-TMP-GAP-W10-CP005-AREA-RATIO-TO-SIDE-RATIO-V1", sourceGapId: "GEO-CP-005/AREA_RATIO_SIMILARITY_SCALE_OWNERSHIP_REVIEW", sourceEvidenceIds: ["SRC-TESTBOOK-CGL-AREA-SIMILARITY-SCALE-PYQ-2024"], solveMode: "findCorrespondingSideRatioFromAreaRatio", difficulty: "Medium", seed, stem: `The areas of two similar triangles are in the ratio ${variant.a1}:${variant.a2}. Find the ratio of their corresponding sides in the same order.`, ...optionSet,
+    explanation: buildExplanation(theoremTrace, ["The area ratio is the square of the side ratio. To get back to lengths, take the square root of each term.", `So the side ratio is √${variant.a1}:√${variant.a2} = ${variant.expected}.`]), theoremTrace, displayedClueIds: clueIds, minimalityProof: proveClueMinimality(clueIds, solve, variant.expected), verifier: Object.freeze({ oracle: "EXACT_RATIONAL", passed: verifierPassed, checks: Object.freeze([`squaring ${variant.expected} reproduces the reduced area ratio ${expectedArea.numerator}:${expectedArea.denominator}`]) }), diagramDisposition: "NO_DIAGRAM" });
 }
 
 export const GEO_GAP_REMEDIATION_WAVE10_PROTOTYPES: readonly GapWave10PrototypeDefinition[] = Object.freeze([

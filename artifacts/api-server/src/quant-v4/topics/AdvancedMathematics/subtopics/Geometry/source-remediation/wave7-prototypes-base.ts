@@ -90,7 +90,7 @@ function generateEqualChordCentral(seed: string): GapWave7Question {
     sourceEvidenceIds: ["SRC-TESTBOOK-SELECTION-POST-EQUAL-CHORD-CENTRAL-ANGLE-2025"], solveMode: "transferCentralAngleAcrossEqualChords",
     seed, stem: stems[variantIndex(seed, stems.length)], ...options,
     explanation: buildExplanation(theoremTrace, [
-      "AB and CD are equal chords of the same circle.",
+      "AB and CD are equal chords. Compare the angles they make at O.",
       `Equal chords subtend equal angles at the centre, so ∠COD = ∠AOB = ${value}°.`
     ]), theoremTrace, displayedClueIds: clues, minimalityProof: minimality(clues, expected),
     independentVerifierResult: wave7Verifier("EXACT_THEOREM_CROSSCHECK", expected === angleText(value), ["exact circle inference returns the same central angle for equal chords", "the two drawn chords subtend equal central angles"]),
@@ -146,7 +146,7 @@ function generateEqualChordDistance(seed: string): GapWave7Question {
     seed, stem: stems[variantIndex(seed, stems.length)], ...options,
     explanation: buildExplanation(theoremTrace, [
       "Equal chords of the same circle are equally distant from the centre.",
-      `Since AB = CD and OM and ON are the perpendicular distances, ON = OM = ${value} cm.`
+      `OM and ON measure these distances. So ON = OM = ${value} cm.`
     ]), theoremTrace, displayedClueIds: clues, minimalityProof: minimality(clues, expected),
     independentVerifierResult: wave7Verifier("EXACT_THEOREM_CROSSCHECK", expected === lengthText(value), ["exact inference preserves the perpendicular centre distance for equal chords"]),
     diagramModel: equalChordDistanceDiagram(value, false), solutionDiagramModel: equalChordDistanceDiagram(value, true),
@@ -181,9 +181,9 @@ function generateChordMidpointPerpendicular(seed: string): GapWave7Question {
     { text: "180°", misconceptionId: "USED_STRAIGHT_ANGLE", rationale: "Confuses perpendicularity with a straight line." },
   ], seed);
   const stems = [
-    "PQ is a chord of a circle with centre O. R is the midpoint of PQ and OR is joined. Find ∠ORP.",
-    "A chord PQ is bisected at R. The centre O is joined to R. What angle does OR make with RP?",
-    "In a circle centred at O, PR = RQ on chord PQ. If OR is drawn, determine ∠ORP.",
+    "PQ is a chord of a circle with centre O. PQ is not a diameter. If R is its midpoint, what is ∠ORP?",
+    "R is the midpoint of chord PQ in a circle with centre O. If R and O are distinct, find ∠ORP.",
+    "In a circle with centre O, chord PQ does not pass through O. If R lies on PQ and PR = RQ, find ∠ORP.",
   ];
   return finalizeGapWave7Question({
     cpId: "GEO-CP-010", temporaryPrototypeId: "GEO-TMP-GAP-W7-CP010-CENTRE-BISECTOR-PERPENDICULAR-V1",
@@ -240,7 +240,7 @@ function generateSameSegment(seed: string): GapWave7Question {
     sourceGapId: "GEO-CP-011/SAME_SEGMENT_ANGLE", sourceEvidenceIds: ["SRC-TESTBOOK-CGL-SAME-SEGMENT-ANGLE-2025"],
     solveMode: "transferInscribedAngleAcrossSameSegment", seed, stem: stems[variantIndex(seed, stems.length)], ...options,
     explanation: buildExplanation(theoremTrace, [
-      "Both ∠RPQ and ∠RSQ stand on the same chord RQ, and P and S are in the same segment.",
+      "Trace each angle to its endpoints. Both end at R and Q, and P and S lie on the same side of RQ.",
       `Angles in the same segment are equal, so ∠RSQ = ${value}°.`
     ]), theoremTrace, displayedClueIds: clues, minimalityProof: minimality(clues, expected),
     independentVerifierResult: wave7Verifier("EXACT_THEOREM_CROSSCHECK", expected === angleText(value), ["exact same-segment inference preserves the known inscribed angle"]),
@@ -281,17 +281,17 @@ function generateCyclicExterior(seed: string): GapWave7Question {
     { text: angleText(90 - target), misconceptionId: "USED_COMPLEMENT_OF_TARGET", rationale: "Uses an unrelated complement." },
   ], seed);
   const stems = [
-    `A, B and C lie on a circle with centre O. AB is produced beyond B to P. If ∠AOC = ${central}°, find exterior angle ∠CBP.`,
-    `In a circle centred at O, A, B and C are concyclic and side AB is extended to P. Given ∠AOC = ${central}°, determine ∠CBP.`,
-    `AB is extended through B to an exterior point P. For concyclic A, B, C with centre O, ∠AOC = ${central}°. What is ∠CBP?`,
+    `A, B and C lie on a circle with centre O, with B on the minor arc AC. AB is extended through B to P. If ∠AOC = ${central}°, find ∠CBP.`,
+    `In a circle centred at O, B lies on the minor arc AC. AB is extended through B to P. If ∠AOC = ${central}°, find ∠CBP.`,
+    `B lies on the shorter arc AC of a circle with centre O. AB is extended through B to P. If ∠AOC = ${central}°, find ∠CBP.`,
   ];
   return finalizeGapWave7Question({
     cpId: "GEO-CP-011", temporaryPrototypeId: "GEO-TMP-GAP-W7-CP011-CYCLIC-EXTERIOR-CENTRAL-V1",
     sourceGapId: "GEO-CP-011/CYCLIC_EXTERIOR_ANGLE", sourceEvidenceIds: ["SRC-TESTBOOK-CGL-CYCLIC-EXTERIOR-FROM-CENTRAL-2025"],
     solveMode: "recoverCyclicExteriorFromCentralAngle", seed, stem: stems[variantIndex(seed, stems.length)], ...options,
     explanation: buildExplanation(theoremTrace, [
-      `The central angle standing on arc AC is ${central}°, so an inscribed angle standing on the same arc is half of it: ${target}°.` ,
-      `The exterior angle formed by extending AB equals the opposite cyclic interior angle, so ∠CBP = ${target}°.`
+      `B lies on the minor arc, so ∠ABC stands on the major arc. ∠ABC = (360° − ${central}°) ÷ 2 = ${180-target}°.` ,
+      `BA and BP are opposite rays. ∠CBP = 180° − ${180-target}° = ${target}°.`
     ]), theoremTrace, displayedClueIds: clues, minimalityProof: minimality(clues, expected),
     independentVerifierResult: wave7Verifier("INDEPENDENT_ANGLE_CHAIN", target * 2 === central, ["independent half-central-angle calculation matches the target exterior angle", "B lies on the minor AC arc so the drawn exterior is the required half-minor-arc angle"]),
     diagramModel: cyclicExteriorDiagram(central, false), solutionDiagramModel: cyclicExteriorDiagram(central, true),
@@ -369,7 +369,7 @@ function generateSemicircleChain(seed: string): GapWave7Question {
     explanation: buildExplanation(theoremTrace, [
       `In triangle ADP, ∠ADP = 180° − ${a}° − ${p}° = ${180 - a - p}°.` ,
       `C, D and P are collinear, so ∠ADC = 180° − ${180 - a - p}° = ${a + p}°.` ,
-      `Angles ∠ADC and ∠ABC stand on chord AC in the same segment, so ∠ABC = ${a + p}°.` ,
+      `B and D lie on the same side of chord AC. The angles they make on AC are equal. ∠ABC = ∠ADC = ${a + p}°.` ,
       `AD is a diameter, so ∠ABD = ${semicircle}°. Therefore ∠CBD = 90° − ${a + p}° = ${target}°.`
     ]), theoremTrace, displayedClueIds: clues, minimalityProof: minimality(clues, expected),
     independentVerifierResult: wave7Verifier("INDEPENDENT_ANGLE_CHAIN", semicircle === 90 && target === 90 - (a + p) && target > 0, ["independent triangle/linear-pair arithmetic gives the same chord angle", "diameter check gives a 90° angle at B", "final subtraction reproduces the target"]),

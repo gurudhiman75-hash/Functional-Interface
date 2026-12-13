@@ -107,7 +107,7 @@ function generatePythagoreanConverse(seed: string): Phase3PrototypeQuestion {
     stem: `Triangle ABC has AB = ${ab} cm, AC = ${ac} cm and BC = ${bc} cm. How is the triangle classified?`,
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      `The longest side is BC = ${bc} cm.`,
+      `BC is the longest side. Compare its square with the sum of the squares of AB and AC.`,
       `Since ${ab}² + ${ac}² = ${ab * ab} + ${ac * ac} = ${bc * bc} = ${bc}², the converse of Pythagoras tells us that the angle opposite BC is 90°. Therefore the triangle is right-angled at A.`,
     ]),
     theoremTrace,
@@ -162,7 +162,7 @@ function generateHypotenuseMedian(seed: string): Phase3PrototypeQuestion {
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
       "In a right triangle, the midpoint of the hypotenuse is equally distant from all three vertices.",
-      `So the median from the right angle to the hypotenuse is half the hypotenuse: AM = ${bc}/2 = ${median} cm.`,
+      `M halves BC, so AM = BM = CM. AM = ${bc} ÷ 2 = ${median} cm.`,
     ]),
     theoremTrace,
     proofEvents,

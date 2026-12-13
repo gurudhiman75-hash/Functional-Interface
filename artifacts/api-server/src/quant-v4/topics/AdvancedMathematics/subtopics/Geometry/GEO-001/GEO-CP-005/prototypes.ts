@@ -37,16 +37,16 @@ function formatCm(value: ReturnType<typeof rational>): string {
     : `${value.numerator}/${value.denominator} cm`;
 }
 
-function twoTriangleDiagram(): GeoDiagramModel {
+function twoTriangleDiagram({ab, ac, pq, pr} = {ab: 6, ac: 7, pq: 9, pr: 10.5}): GeoDiagramModel {
+  // Both triangles use the same included angle and drawing scale.
+  const scale = 120 / Math.max(pq, pr);
+  const triangle = (ids: string, x: number, base: number, side: number) => [
+    { id: ids[0]!, label: ids[0]!, x, y: 140 },
+    { id: ids[1]!, label: ids[1]!, x: x + base * scale, y: 140 },
+    { id: ids[2]!, label: ids[2]!, x: x + side * scale * 0.28, y: 140 - side * scale * 0.96 },
+  ];
   return {
-    points: [
-      { id: "A", label: "A", x: 20, y: 100 },
-      { id: "B", label: "B", x: 85, y: 100 },
-      { id: "C", label: "C", x: 20, y: 25 },
-      { id: "P", label: "P", x: 130, y: 100 },
-      { id: "Q", label: "Q", x: 220, y: 100 },
-      { id: "R", label: "R", x: 130, y: 15 },
-    ],
+    points: [...triangle("ABC", 15, ab, ac), ...triangle("PQR", 130, pq, pr)],
     segments: [
       { id: "AB", fromPointId: "A", toPointId: "B" },
       { id: "AC", fromPointId: "A", toPointId: "C" },
@@ -66,15 +66,12 @@ function twoTriangleDiagram(): GeoDiagramModel {
   };
 }
 
-function bptDiagram(): GeoDiagramModel {
+function bptDiagram({ad, db, ae, ec}: {ad:number; db:number; ae:number; ec:number}): GeoDiagramModel {
+  const scale = 180 / Math.max(ad + db, ae + ec);
+  const left = (id: string, distance: number) => ({id, label:id, x: 90 - 0.6 * distance * scale, y: 20 + 0.8 * distance * scale});
+  const right = (id: string, distance: number) => ({id, label:id, x: 90 + 0.6 * distance * scale, y: 20 + 0.8 * distance * scale});
   return {
-    points: [
-      { id: "A", label: "A", x: 25, y: 20 },
-      { id: "B", label: "B", x: 25, y: 150 },
-      { id: "C", label: "C", x: 185, y: 150 },
-      { id: "D", label: "D", x: 25, y: 72 },
-      { id: "E", label: "E", x: 89, y: 72 },
-    ],
+    points: [left("A", 0), left("B", ad+db), right("C", ae+ec), left("D", ad), right("E", ae)],
     segments: [
       { id: "AD", fromPointId: "A", toPointId: "D" },
       { id: "DB", fromPointId: "D", toPointId: "B" },
@@ -129,11 +126,11 @@ function generateAaCorrespondence(seed: string): Phase2PrototypeQuestion {
     solveMode: "recoverSimilarityCorrespondence",
     difficulty: "Easy",
     seed,
-    stem: "In triangles ABC and PQR, ∠A = ∠P and ∠B = ∠Q. Under the AA similarity correspondence, which vertex corresponds to C?",
+    stem: "In triangles ABC and PQR, ∠A = ∠P and ∠B = ∠Q. Which vertex of PQR corresponds to C?",
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      "Two angle pairs match: A↔P and B↔Q, so the triangles are similar by AA.",
-      "The only remaining vertices must correspond, so C↔R.",
+      "Two pairs of angles are equal, so the triangles are similar by AA.",
+      "A matches P and B matches Q. That leaves R for C.",
     ]),
     theoremTrace,
     proofEvents,
@@ -207,8 +204,8 @@ function generateMissingSide(seed: string): Phase2PrototypeQuestion {
     stem: `In triangles ABC and PQR, ∠A = ∠P and ∠B = ∠Q. If AB = ${state.ab} cm, PQ = ${state.pq} cm and AC = ${state.ac} cm, find PR.`,
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      "The two matching angle pairs make the triangles similar by AA, with A↔P, B↔Q and C↔R.",
-      `The scale factor from ABC to PQR is PQ/AB = ${state.pq}/${state.ab} = ${reducedScale.numerator}/${reducedScale.denominator}. Therefore PR = AC × ${reducedScale.numerator}/${reducedScale.denominator} = ${state.ac} × ${reducedScale.numerator}/${reducedScale.denominator} = ${state.pr} cm.`,
+      "The triangles are similar by AA. AB corresponds to PQ, and AC corresponds to PR.",
+      `Use the same ratio for both pairs. PR/AC = PQ/AB = ${state.pq}/${state.ab} = ${reducedScale.numerator}/${reducedScale.denominator}. So PR = ${state.ac} × ${reducedScale.numerator}/${reducedScale.denominator} = ${state.pr} cm.`,
     ]),
     theoremTrace,
     proofEvents,
@@ -222,7 +219,7 @@ function generateMissingSide(seed: string): Phase2PrototypeQuestion {
         `PR has exact squared length ${state.pr * state.pr}, hence length ${state.pr}`,
       ]),
     }),
-    diagramModel: twoTriangleDiagram(),
+    diagramModel: twoTriangleDiagram(state),
   });
 }
 
@@ -282,8 +279,8 @@ function generateBptDirect(seed: string): Phase2PrototypeQuestion {
     stem: `In triangle ABC, D lies on AB and E lies on AC, with DE parallel to BC. If AD = ${state.ad} cm, DB = ${state.db} cm and AE = ${state.ae} cm, find EC.`,
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      "Because DE is parallel to BC, the Basic Proportionality Theorem gives AD/DB = AE/EC.",
-      `So ${state.ad}/${state.db} = ${state.ae}/EC. Cross-multiplying gives ${state.ad}EC = ${state.db * state.ae}, hence EC = ${state.ec} cm.`,
+      "DE ∥ BC, so DE divides AB and AC in the same ratio. Hence AD/DB = AE/EC.",
+      `${state.ad}/${state.db} = ${state.ae}/EC. Multiply across to get ${state.ad} × EC = ${state.db * state.ae}. So EC = ${state.db * state.ae} ÷ ${state.ad} = ${state.ec} cm.`,
     ]),
     theoremTrace,
     proofEvents,
@@ -294,7 +291,7 @@ function generateBptDirect(seed: string): Phase2PrototypeQuestion {
       oracle: "COORDINATE_ORACLE",
       checks: Object.freeze(["A-D-B and A-E-C are exactly collinear", "DE is exactly parallel to BC", "squared segment ratios independently satisfy the same proportional division"]),
     }),
-    diagramModel: bptDiagram(),
+    diagramModel: bptDiagram(state),
   });
 }
 

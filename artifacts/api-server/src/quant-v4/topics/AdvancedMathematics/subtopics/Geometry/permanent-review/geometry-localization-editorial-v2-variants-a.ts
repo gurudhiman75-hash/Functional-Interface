@@ -27,9 +27,9 @@ export const GEO_LOCALIZATION_EDITORIAL_VARIANTS_V2_A = Object.freeze({
       [],
       [
         {
-          sourceMasked: "So {{0}}−x = {{1}}/{{2}}({{3}}−x). Solving gives x = {{4}}°.",
-          hi: "अतः {{0}}−x = {{1}}/{{2}}({{3}}−x)। हल करने पर x = {{4}}° मिलता है।",
-          pa: "ਇਸ ਲਈ {{0}}−x = {{1}}/{{2}}({{3}}−x)। ਹੱਲ ਕਰਨ ਤੇ x = {{4}}° ਮਿਲਦਾ ਹੈ।",
+          sourceMasked: "{{0}} − x = ({{1}}/{{2}}) × ({{3}} − x). Hence x = {{4}}°.",
+          hi: "{{0}} − x = ({{1}}/{{2}}) × ({{3}} − x)। हल करने पर x = {{4}}°।",
+          pa: "{{0}} − x = ({{1}}/{{2}}) × ({{3}} − x)। ਹੱਲ ਕਰਨ ਤੇ x = {{4}}°।",
         },
       ],
     ],
@@ -37,14 +37,14 @@ export const GEO_LOCALIZATION_EDITORIAL_VARIANTS_V2_A = Object.freeze({
   "GEO-TMP-GAP-W9-CP002-ALTERNATE-INTERIOR-V1": {
     questions: [
       {
-        sourceMasked: "A transversal crosses two parallel lines. One of a pair of alternate interior angles measures {{0}}°. Find the other angle in that pair.",
-        hi: "एक तिर्यक रेखा दो समांतर रेखाओं को काटती है। एकांतर अंतः कोणों के एक युग्म में एक कोण {{0}}° है। उसी युग्म का दूसरा कोण ज्ञात कीजिए।",
-        pa: "ਇੱਕ ਤਿਰਛੀ ਰੇਖਾ ਦੋ ਸਮਾਂਤਰ ਰੇਖਾਵਾਂ ਨੂੰ ਕੱਟਦੀ ਹੈ। ਇੱਕਾਂਤਰ ਅੰਦਰੂਨੀ ਕੋਣਾਂ ਦੇ ਇੱਕ ਜੋੜੇ ਵਿੱਚ ਇੱਕ ਕੋਣ {{0}}° ਹੈ। ਉਸੇ ਜੋੜੇ ਦਾ ਦੂਜਾ ਕੋਣ ਪਤਾ ਕਰੋ।",
+        sourceMasked: "In the figure, AB ∥ CD and ∠BPQ = {{0}}°. What is the value of ∠PQC?",
+        hi: "चित्र में AB ∥ CD और ∠BPQ = {{0}}° है। ∠PQC का मान कितना है?",
+        pa: "ਚਿੱਤਰ ਵਿੱਚ AB ∥ CD ਅਤੇ ∠BPQ = {{0}}° ਹੈ। ∠PQC ਦਾ ਮਾਪ ਕਿੰਨਾ ਹੈ?",
       },
       {
-        sourceMasked: "Two parallel lines AB and CD are cut by transversal EF at P and Q. If one alternate interior angle is {{0}}°, find the alternate interior angle on the opposite side of the transversal.",
-        hi: "समांतर रेखाएँ AB और CD को तिर्यक रेखा EF क्रमशः P और Q पर काटती है। यदि एक एकांतर अंतः कोण {{0}}° है, तो तिर्यक रेखा के दूसरी ओर उसका एकांतर अंतः कोण ज्ञात कीजिए।",
-        pa: "ਸਮਾਂਤਰ ਰੇਖਾਵਾਂ AB ਅਤੇ CD ਨੂੰ ਤਿਰਛੀ ਰੇਖਾ EF ਕ੍ਰਮਵਾਰ P ਅਤੇ Q ਉੱਤੇ ਕੱਟਦੀ ਹੈ। ਜੇ ਇੱਕ ਇੱਕਾਂਤਰ ਅੰਦਰੂਨੀ ਕੋਣ {{0}}° ਹੈ, ਤਾਂ ਤਿਰਛੀ ਰੇਖਾ ਦੇ ਦੂਜੇ ਪਾਸੇ ਉਸਦਾ ਇੱਕਾਂਤਰ ਅੰਦਰੂਨੀ ਕੋਣ ਪਤਾ ਕਰੋ।",
+        sourceMasked: "EF intersects parallel lines AB and CD at P and Q respectively. Given ∠BPQ = {{0}}°, find ∠PQC.",
+        hi: "रेखा EF समांतर रेखाओं AB और CD को क्रमशः P और Q पर काटती है। यदि ∠BPQ = {{0}}° है, तो ∠PQC ज्ञात कीजिए।",
+        pa: "ਰੇਖਾ EF ਸਮਾਂਤਰ ਰੇਖਾਵਾਂ AB ਅਤੇ CD ਨੂੰ ਕ੍ਰਮਵਾਰ P ਅਤੇ Q ’ਤੇ ਕੱਟਦੀ ਹੈ। ਜੇ ∠BPQ = {{0}}° ਹੈ, ਤਾਂ ∠PQC ਪਤਾ ਕਰੋ।",
       },
     ],
   },
@@ -65,14 +65,14 @@ export const GEO_LOCALIZATION_EDITORIAL_VARIANTS_V2_A = Object.freeze({
   "GEO-TMP-GAP-W9-CP003-TRIANGLE-INEQUALITY-CLAIM-V1": {
     questions: [
       {
-        sourceMasked: "For any ordinary triangle with positive side lengths, which claim must hold?",
-        hi: "धनात्मक भुजा-लंबाइयों वाले किसी भी सामान्य त्रिभुज के लिए कौन-सा कथन अवश्य सत्य होगा?",
-        pa: "ਧਨਾਤਮਕ ਭੁਜਾ-ਲੰਬਾਈਆਂ ਵਾਲੇ ਕਿਸੇ ਵੀ ਆਮ ਤਿਕੋਣ ਲਈ ਕਿਹੜਾ ਕਥਨ ਲਾਜ਼ਮੀ ਤੌਰ ਤੇ ਸਹੀ ਹੋਵੇਗਾ?",
+        sourceMasked: "Which condition must the three sides of every triangle satisfy?",
+        hi: "हर त्रिभुज की तीनों भुजाओं के लिए कौन सी शर्त ज़रूरी है?",
+        pa: "ਹਰ ਤਿਕੋਣ ਦੀਆਂ ਤਿੰਨਾਂ ਭੁਜਾਵਾਂ ਲਈ ਕਿਹੜੀ ਸ਼ਰਤ ਜ਼ਰੂਰੀ ਹੈ?",
       },
       {
-        sourceMasked: "Which statement is always true for the side lengths of a non-degenerate triangle?",
-        hi: "अविकृत त्रिभुज की भुजा-लंबाइयों के बारे में कौन-सा कथन हमेशा सत्य होता है?",
-        pa: "ਗੈਰ-ਅਵਕ੍ਰਿਤ ਤਿਕੋਣ ਦੀਆਂ ਭੁਜਾ-ਲੰਬਾਈਆਂ ਬਾਰੇ ਕਿਹੜਾ ਕਥਨ ਹਮੇਸ਼ਾ ਸਹੀ ਹੁੰਦਾ ਹੈ?",
+        sourceMasked: "Which of the following holds for every triangle?",
+        hi: "इनमें से कौन सा कथन हर त्रिभुज के लिए सही है?",
+        pa: "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਕਥਨ ਹਰ ਤਿਕੋਣ ਲਈ ਸਹੀ ਹੈ?",
       },
     ],
   },
@@ -93,14 +93,14 @@ export const GEO_LOCALIZATION_EDITORIAL_VARIANTS_V2_A = Object.freeze({
       [],
       [
         {
-          sourceMasked: "∠B is greater than ∠C, so the side opposite ∠B must be longer than the side opposite ∠C. Therefore AC > AB.",
-          hi: "∠B, ∠C से बड़ा है, इसलिए ∠B के सामने वाली भुजा, ∠C के सामने वाली भुजा से लंबी होगी। अतः AC > AB।",
-          pa: "∠B, ∠C ਤੋਂ ਵੱਡਾ ਹੈ, ਇਸ ਲਈ ∠B ਦੇ ਸਾਹਮਣੇ ਵਾਲੀ ਭੁਜਾ, ∠C ਦੇ ਸਾਹਮਣੇ ਵਾਲੀ ਭੁਜਾ ਤੋਂ ਲੰਬੀ ਹੋਵੇਗੀ। ਇਸ ਲਈ AC > AB।",
+          sourceMasked: "AC is opposite ∠B and AB is opposite ∠C. Since ∠B > ∠C, AC > AB.",
+          hi: "∠B के सामने AC और ∠C के सामने AB है। चूँकि ∠B > ∠C, इसलिए AC > AB।",
+          pa: "∠B ਦੇ ਸਾਹਮਣੇ AC ਅਤੇ ∠C ਦੇ ਸਾਹਮਣੇ AB ਹੈ। ਕਿਉਂਕਿ ∠B > ∠C, ਇਸ ਲਈ AC > AB।",
         },
         {
-          sourceMasked: "∠A is greater than ∠B, so the side opposite ∠A must be longer than the side opposite ∠B. Therefore BC > AC.",
-          hi: "∠A, ∠B से बड़ा है, इसलिए ∠A के सामने वाली भुजा, ∠B के सामने वाली भुजा से लंबी होगी। अतः BC > AC।",
-          pa: "∠A, ∠B ਤੋਂ ਵੱਡਾ ਹੈ, ਇਸ ਲਈ ∠A ਦੇ ਸਾਹਮਣੇ ਵਾਲੀ ਭੁਜਾ, ∠B ਦੇ ਸਾਹਮਣੇ ਵਾਲੀ ਭੁਜਾ ਤੋਂ ਲੰਬੀ ਹੋਵੇਗੀ। ਇਸ ਲਈ BC > AC।",
+          sourceMasked: "BC is opposite ∠A and AC is opposite ∠B. Since ∠A > ∠B, BC > AC.",
+          hi: "∠A के सामने BC और ∠B के सामने AC है। चूँकि ∠A > ∠B, इसलिए BC > AC।",
+          pa: "∠A ਦੇ ਸਾਹਮਣੇ BC ਅਤੇ ∠B ਦੇ ਸਾਹਮਣੇ AC ਹੈ। ਕਿਉਂਕਿ ∠A > ∠B, ਇਸ ਲਈ BC > AC।",
         },
       ],
     ],
@@ -108,43 +108,43 @@ export const GEO_LOCALIZATION_EDITORIAL_VARIANTS_V2_A = Object.freeze({
   "GEO-TMP-GAP-W10-CP004-SAS-CRITERION-V1": {
     questions: [
       {
-        sourceMasked: "For quadrilateral ABCD, suppose AB ∥ CD and AB = CD. Using the common diagonal AC, identify the congruence criterion for triangles ABC and CDA.",
-        hi: "चतुर्भुज ABCD में AB ∥ CD और AB = CD है। सामान्य विकर्ण AC का उपयोग करके त्रिभुज ABC और CDA के लिए सर्वांगसमता की कसौटी पहचानिए।",
-        pa: "ਚਤੁਰਭੁਜ ABCD ਵਿੱਚ AB ∥ CD ਅਤੇ AB = CD ਹੈ। ਸਾਂਝੇ ਵਿਕਰਣ AC ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਤਿਕੋਣ ABC ਅਤੇ CDA ਲਈ ਸਰਵਾਂਗਸਮਤਾ ਦੀ ਕਸੌਟੀ ਪਛਾਣੋ।",
+        sourceMasked: "In ABCD, AB ∥ CD and AB = CD. Using diagonal AC and the given facts, which congruence rule applies directly to △ABC and △CDA?",
+        hi: "ABCD में AB ∥ CD और AB = CD है। विकर्ण AC और दी गई जानकारी से △ABC और △CDA पर सर्वांगसमता का कौन सा नियम सीधे लागू होता है?",
+        pa: "ABCD ਵਿੱਚ AB ∥ CD ਅਤੇ AB = CD ਹੈ। ਵਿਕਰਣ AC ਤੇ ਦਿੱਤੀ ਜਾਣਕਾਰੀ ਨਾਲ △ABC ਅਤੇ △CDA ਉੱਤੇ ਸਰਵਾਂਗਸਮਤਾ ਦਾ ਕਿਹੜਾ ਨਿਯਮ ਸਿੱਧਾ ਲਾਗੂ ਹੁੰਦਾ ਹੈ?",
       },
       {
-        sourceMasked: "In quadrilateral ABCD, AB ∥ CD, AB = CD, and AC is a diagonal. Which criterion proves △ABC congruent to △CDA?",
-        hi: "चतुर्भुज ABCD में AB ∥ CD, AB = CD और AC एक विकर्ण है। कौन-सी कसौटी △ABC को △CDA के सर्वांगसम सिद्ध करती है?",
-        pa: "ਚਤੁਰਭੁਜ ABCD ਵਿੱਚ AB ∥ CD, AB = CD ਅਤੇ AC ਇੱਕ ਵਿਕਰਣ ਹੈ। ਕਿਹੜੀ ਕਸੌਟੀ △ABC ਨੂੰ △CDA ਦੇ ਸਰਵਾਂਗਸਮ ਸਾਬਤ ਕਰਦੀ ਹੈ?",
+        sourceMasked: "Diagonal AC divides quadrilateral ABCD into △ABC and △CDA. If AB ∥ CD and AB = CD, which rule proves congruence directly?",
+        hi: "विकर्ण AC चतुर्भुज ABCD को △ABC और △CDA में बाँटता है। यदि AB ∥ CD और AB = CD है, तो किस नियम से सीधे सर्वांगसमता सिद्ध होगी?",
+        pa: "ਵਿਕਰਣ AC ਚਤੁਰਭੁਜ ABCD ਨੂੰ △ABC ਅਤੇ △CDA ਵਿੱਚ ਵੰਡਦਾ ਹੈ। ਜੇ AB ∥ CD ਅਤੇ AB = CD ਹੈ, ਤਾਂ ਕਿਹੜੇ ਨਿਯਮ ਨਾਲ ਸਿੱਧੇ ਤੌਰ ’ਤੇ ਸਰਵਾਂਗਸਮਤਾ ਸਾਬਤ ਹੋਵੇਗੀ?",
       },
     ],
   },
   "GEO-TMP-GAP-W10-CP004-INVALID-CONGRUENCE-CRITERION-V1": {
     questions: [
       {
-        sourceMasked: "Two triangles have all three corresponding angles equal. Which label describes why this evidence is insufficient for congruence?",
-        hi: "दो त्रिभुजों के तीनों संगत कोण बराबर हैं। कौन-सा नाम बताता है कि यह जानकारी सर्वांगसमता सिद्ध करने के लिए पर्याप्त क्यों नहीं है?",
-        pa: "ਦੋ ਤਿਕੋਣਾਂ ਦੇ ਤਿੰਨੇ ਸੰਗਤ ਕੋਣ ਬਰਾਬਰ ਹਨ। ਕਿਹੜਾ ਨਾਮ ਦੱਸਦਾ ਹੈ ਕਿ ਇਹ ਜਾਣਕਾਰੀ ਸਰਵਾਂਗਸਮਤਾ ਸਾਬਤ ਕਰਨ ਲਈ ਕਿਉਂ ਕਾਫ਼ੀ ਨਹੀਂ ਹੈ?",
+        sourceMasked: "Which condition allows two triangles to have the same shape but different sizes?",
+        hi: "किस शर्त में दो त्रिभुजों की आकृति एक जैसी होने पर भी उनके माप अलग हो सकते हैं?",
+        pa: "ਕਿਹੜੀ ਸ਼ਰਤ ਅਨੁਸਾਰ ਦੋ ਤਿਕੋਣਾਂ ਦੀ ਸ਼ਕਲ ਇੱਕੋ ਜਿਹੀ ਪਰ ਮਾਪ ਵੱਖਰੇ ਹੋ ਸਕਦੇ ਹਨ?",
       },
       {
-        sourceMasked: "Which condition can establish similarity but cannot by itself prove that two triangles are congruent?",
-        hi: "कौन-सी शर्त समरूपता स्थापित कर सकती है, लेकिन अकेले दो त्रिभुजों की सर्वांगसमता सिद्ध नहीं कर सकती?",
-        pa: "ਕਿਹੜੀ ਸ਼ਰਤ ਸਮਰੂਪਤਾ ਸਥਾਪਿਤ ਕਰ ਸਕਦੀ ਹੈ, ਪਰ ਇਕੱਲੀ ਦੋ ਤਿਕੋਣਾਂ ਦੀ ਸਰਵਾਂਗਸਮਤਾ ਸਾਬਤ ਨਹੀਂ ਕਰ ਸਕਦੀ?",
+        sourceMasked: "Which condition proves that two triangles are similar but does not guarantee congruence?",
+        hi: "किस शर्त से दो त्रिभुजों की समरूपता सिद्ध होती है, पर सर्वांगसमता ज़रूरी नहीं है?",
+        pa: "ਕਿਹੜੀ ਸ਼ਰਤ ਨਾਲ ਦੋ ਤਿਕੋਣਾਂ ਦੀ ਸਮਰੂਪਤਾ ਸਾਬਤ ਹੁੰਦੀ ਹੈ ਪਰ ਉਨ੍ਹਾਂ ਦਾ ਸਰਵਾਂਗਸਮ ਹੋਣਾ ਜ਼ਰੂਰੀ ਨਹੀਂ?",
       },
     ],
     explanationsByLine: [
       [
         {
-          sourceMasked: "Equal corresponding angles fix shape, so AAA proves similarity.",
-          hi: "बराबर संगत कोण आकृति का रूप निर्धारित करते हैं, इसलिए AAA समरूपता सिद्ध करता है।",
-          pa: "ਬਰਾਬਰ ਸੰਗਤ ਕੋਣ ਆਕਾਰ ਦਾ ਰੂਪ ਨਿਰਧਾਰਤ ਕਰਦੇ ਹਨ, ਇਸ ਲਈ AAA ਸਮਰੂਪਤਾ ਸਾਬਤ ਕਰਦਾ ਹੈ।",
+          sourceMasked: "Imagine doubling every side of a triangle. All three angles stay the same.",
+          hi: "किसी त्रिभुज की हर भुजा की लंबाई दुगुनी कर दें। तीनों कोण पहले जितने ही रहेंगे।",
+          pa: "ਕਿਸੇ ਤਿਕੋਣ ਦੀ ਹਰ ਭੁਜਾ ਦੀ ਲੰਬਾਈ ਦੁੱਗਣੀ ਕਰ ਦਿਓ। ਤਿੰਨੇ ਕੋਣ ਪਹਿਲਾਂ ਜਿੰਨੇ ਹੀ ਰਹਿਣਗੇ।",
         },
       ],
       [
         {
-          sourceMasked: "They do not fix scale, so differently sized triangles can satisfy AAA; congruence is not guaranteed.",
-          hi: "वे आकार का माप निश्चित नहीं करते, इसलिए अलग-अलग आकार के त्रिभुज भी AAA पूरा कर सकते हैं; सर्वांगसमता की गारंटी नहीं मिलती।",
-          pa: "ਉਹ ਆਕਾਰ ਦਾ ਮਾਪ ਨਿਰਧਾਰਤ ਨਹੀਂ ਕਰਦੇ, ਇਸ ਲਈ ਵੱਖ-ਵੱਖ ਮਾਪ ਦੇ ਤਿਕੋਣ ਵੀ AAA ਪੂਰਾ ਕਰ ਸਕਦੇ ਹਨ; ਸਰਵਾਂਗਸਮਤਾ ਦੀ ਗਾਰੰਟੀ ਨਹੀਂ ਮਿਲਦੀ।",
+          sourceMasked: "The new triangle is larger. So AAA proves similarity, but the triangles need not be congruent.",
+          hi: "नया त्रिभुज बड़ा है। इसलिए AAA से समरूपता सिद्ध होती है, पर दोनों त्रिभुजों का सर्वांगसम होना ज़रूरी नहीं है।",
+          pa: "ਨਵਾਂ ਤਿਕੋਣ ਵੱਡਾ ਹੈ। ਇਸ ਲਈ AAA ਨਾਲ ਸਮਰੂਪਤਾ ਸਾਬਤ ਹੁੰਦੀ ਹੈ ਪਰ ਦੋਵਾਂ ਤਿਕੋਣਾਂ ਦਾ ਸਰਵਾਂਗਸਮ ਹੋਣਾ ਜ਼ਰੂਰੀ ਨਹੀਂ।",
         },
       ],
     ],

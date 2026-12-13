@@ -4,9 +4,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_C3 = Object.freeze(
 {
   "GEO-TMP-GAP-CP012-TANGENT-CHORD-V1": {
       "question": {
-        "sourceMasked": "PT is tangent to a circle at T. Points T, A and B lie on the circle, and ∠TBA = {{0}}° subtends chord TA. Find the angle between tangent PT and chord TA.",
-        "hi": "PT, T पर वृत्त की स्पर्शरेखा है। T, A और B वृत्त पर हैं तथा ∠TBA = {{0}}° जीवा TA पर बना है। स्पर्शरेखा PT और जीवा TA के बीच का कोण ज्ञात कीजिए।",
-        "pa": "PT, T ਉੱਤੇ ਵਰਤੁਲ ਦੀ ਸਪਰਸ਼ ਰੇਖਾ ਹੈ। T, A ਅਤੇ B ਵਰਤੁਲ ਉੱਤੇ ਹਨ ਅਤੇ ∠TBA = {{0}}° ਜੀਵਾ TA ਉੱਤੇ ਬਣਿਆ ਹੈ। ਸਪਰਸ਼ ਰੇਖਾ PT ਅਤੇ ਜੀਵਾ TA ਵਿਚਕਾਰਲਾ ਕੋਣ ਪਤਾ ਕਰੋ।"
+        "sourceMasked": "PT is tangent to a circle at T. A and B lie on the circle. If ∠TBA = {{0}}°, find the acute angle between PT and chord TA.",
+        "hi": "PT वृत्त को T पर स्पर्श करती है। A और B वृत्त पर हैं। यदि ∠TBA = {{0}}° है, तो PT और जीवा TA के बीच का न्यून कोण ज्ञात कीजिए।",
+        "pa": "PT ਚੱਕਰ ਨੂੰ T ਉੱਤੇ ਛੂੰਹਦੀ ਹੈ। A ਤੇ B ਚੱਕਰ ਉੱਤੇ ਹਨ। ਜੇ ∠TBA = {{0}}° ਹੈ, ਤਾਂ PT ਤੇ ਜੀਵਾ TA ਵਿਚਕਾਰਲਾ ਨਿਊਨ ਕੋਣ ਪਤਾ ਕਰੋ।"
       },
       "explanations": [
         {
@@ -29,19 +29,19 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_C3 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "Because the circles touch externally, the distance between their centres is {{0}} cm.",
-          "hi": "वृत्त बाह्य रूप से स्पर्श करते हैं, इसलिए उनके केंद्रों के बीच की दूरी {{0}} cm है।",
-          "pa": "ਵਰਤੁਲ ਬਾਹਰੀ ਤੌਰ ਤੇ ਛੂਹਦੇ ਹਨ, ਇਸ ਲਈ ਉਨ੍ਹਾਂ ਦੇ ਕੇਂਦਰਾਂ ਵਿਚਕਾਰ ਦੂਰੀ {{0}} cm ਹੈ।"
+          "sourceMasked": "The circles touch externally. Add the radii to get the distance between their centres. {{0}} + {{1}} = {{2}} cm.",
+          "hi": "वृत्त बाहर से स्पर्श करते हैं। केंद्रों की दूरी के लिए दोनों त्रिज्याएँ जोड़ें। {{0}} + {{1}} = {{2}} cm.",
+          "pa": "ਚੱਕਰ ਬਾਹਰੋਂ ਛੂੰਹਦੇ ਹਨ। ਕੇਂਦਰਾਂ ਦੀ ਦੂਰੀ ਲਈ ਦੋਵੇਂ ਅਰਧ ਵਿਆਸ ਜੋੜੋ। {{0}} + {{1}} = {{2}} cm."
         },
         {
-          "sourceMasked": "For a direct common tangent, the perpendicular offset between the two radii is {{0}} cm.",
-          "hi": "प्रत्यक्ष उभयनिष्ठ स्पर्शरेखा के लिए दोनों त्रिज्याओं के सिरों के बीच लंबवत अंतर {{0}} cm है।",
-          "pa": "ਸਿੱਧੀ ਸਾਂਝੀ ਸਪਰਸ਼ ਰੇਖਾ ਲਈ ਦੋਵੇਂ ਤ੍ਰਿਜਿਆਵਾਂ ਦੇ ਸਿਰਿਆਂ ਵਿਚਕਾਰ ਲੰਬ ਅੰਤਰ {{0}} cm ਹੈ।"
+          "sourceMasked": "The centres are at different heights above the tangent. The height difference is {{0}} − {{1}} = {{2}} cm.",
+          "hi": "स्पर्श रेखा से दोनों केंद्रों की दूरियों का अंतर है {{0}} − {{1}} = {{2}} cm.",
+          "pa": "ਸਪਰਸ਼ ਰੇਖਾ ਤੋਂ ਦੋਵਾਂ ਕੇਂਦਰਾਂ ਦੀਆਂ ਦੂਰੀਆਂ ਦਾ ਫ਼ਰਕ ਹੈ {{0}} − {{1}} = {{2}} cm."
         },
         {
-          "sourceMasked": "Using the right triangle formed by the line of centres, that offset and AB gives AB = {{0}} cm.",
-          "hi": "केंद्रों की रेखा, इस लंबवत अंतर और AB से बने समकोण त्रिभुज का उपयोग करने पर AB = {{0}} cm मिलता है।",
-          "pa": "ਕੇਂਦਰਾਂ ਦੀ ਰੇਖਾ, ਇਸ ਲੰਬ ਅੰਤਰ ਅਤੇ AB ਨਾਲ ਬਣੇ ਸਮਕੋਣ ਤਿਕੋਣ ਦੀ ਵਰਤੋਂ ਕਰਨ ਤੇ AB = {{0}} cm ਮਿਲਦਾ ਹੈ।"
+          "sourceMasked": "By Pythagoras, AB = √({{0}}² − {{1}}²) = {{2}} cm.",
+          "hi": "पाइथागोरस के नियम से AB = √({{0}}² − {{1}}²) = {{2}} cm.",
+          "pa": "ਪਾਇਥਾਗੋਰਸ ਦੇ ਨਿਯਮ ਅਨੁਸਾਰ AB = √({{0}}² − {{1}}²) = {{2}} cm."
         }
       ]
     }

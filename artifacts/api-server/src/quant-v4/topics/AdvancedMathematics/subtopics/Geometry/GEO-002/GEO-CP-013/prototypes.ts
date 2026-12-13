@@ -29,12 +29,12 @@ function intersectingChordsDiagram(): GeoDiagramModel {
   return {
     points: [
       { id: "O", label: "O", x: 100, y: 100 },
-      { id: "P", label: "P", x: 90, y: 80 },
-      { id: "A", label: "A", x: 43.431, y: 80 }, { id: "B", label: "B", x: 156.569, y: 80 },
-      { id: "C", label: "C", x: 90, y: 40.839 }, { id: "D", label: "D", x: 90, y: 159.161 },
+      { id: "P", label: "P", x: 60, y: 90 },
+      { id: "A", label: "A", x: 20, y: 90 }, { id: "B", label: "B", x: 180, y: 90 },
+      { id: "C", label: "C", x: 60, y: 30 }, { id: "D", label: "D", x: 60, y: 170 },
     ],
     segments: [{ id: "AB", fromPointId: "A", toPointId: "B" }, { id: "CD", fromPointId: "C", toPointId: "D" }],
-    circles: [{ id: "circle-o", centerPointId: "O", radius: 60 }],
+    circles: [{ id: "circle-o", centerPointId: "O", radius: Math.hypot(80,10) }],
     angleMarks: [], rightAngleMarks: [], equalLengthMarks: [], parallelMarks: [], arcs: [], labels: [], disclosure: "STEM", notToScale: true,
   };
 }
@@ -42,12 +42,12 @@ function intersectingChordsDiagram(): GeoDiagramModel {
 function secantSecantDiagram(): GeoDiagramModel {
   return {
     points: [
-      { id: "O", label: "O", x: 110, y: 100 }, { id: "P", label: "P", x: 15, y: 100 },
-      { id: "A", label: "A", x: 45, y: 100 }, { id: "B", label: "B", x: 175, y: 100 },
-      { id: "C", label: "C", x: 47, y: 116 }, { id: "D", label: "D", x: 135, y: 160 },
+      { id: "O", label: "O", x: 125, y: 100 }, { id: "P", label: "P", x: 15, y: 100 },
+      { id: "A", label: "A", x: 75, y: 100 }, { id: "B", label: "B", x: 175, y: 100 },
+      { id: "C", label: "C", x: 15 + 800/11, y: 100 + 80*Math.sqrt(21)/11 }, { id: "D", label: "D", x: 15 + 1200/11, y: 100 + 120*Math.sqrt(21)/11 },
     ],
     segments: [{ id: "PB", fromPointId: "P", toPointId: "B" }, { id: "PD", fromPointId: "P", toPointId: "D" }],
-    circles: [{ id: "circle-o", centerPointId: "O", radius: 65 }],
+    circles: [{ id: "circle-o", centerPointId: "O", radius: 50 }],
     angleMarks: [], rightAngleMarks: [], equalLengthMarks: [], parallelMarks: [], arcs: [], labels: [], disclosure: "STEM", notToScale: true,
   };
 }
@@ -55,12 +55,12 @@ function secantSecantDiagram(): GeoDiagramModel {
 function tangentSecantDiagram(): GeoDiagramModel {
   return {
     points: [
-      { id: "O", label: "O", x: 110, y: 100 }, { id: "P", label: "P", x: 15, y: 100 },
-      { id: "A", label: "A", x: 45, y: 100 }, { id: "B", label: "B", x: 175, y: 100 },
-      { id: "T", label: "T", x: 65.5, y: 52.5 },
+      { id: "O", label: "O", x: 115, y: 100 }, { id: "P", label: "P", x: 15, y: 100 },
+      { id: "A", label: "A", x: 35, y: 100 }, { id: "B", label: "B", x: 195, y: 100 },
+      { id: "T", label: "T", x: 51, y: 52 },
     ],
     segments: [{ id: "PB", fromPointId: "P", toPointId: "B" }, { id: "PT", fromPointId: "P", toPointId: "T" }],
-    circles: [{ id: "circle-o", centerPointId: "O", radius: 65 }],
+    circles: [{ id: "circle-o", centerPointId: "O", radius: 80 }],
     angleMarks: [], rightAngleMarks: [], equalLengthMarks: [], parallelMarks: [], arcs: [], labels: [], disclosure: "STEM", notToScale: true,
   };
 }
@@ -88,14 +88,14 @@ function generateIntersectingChords(seed: string): Phase4PrototypeQuestion {
   const options = buildOptions(expected, [
     { text: `${Math.max(1, Math.abs(state.pb - state.pc))} cm`, misconceptionId: "INTERSECTING_CHORD_WRONG_PAIRING", rationale: "Pairs the segments incorrectly in the product relation." },
     { text: `${state.pa + state.pb + state.pc} cm`, misconceptionId: "USED_SUM_INSTEAD_OF_PRODUCT", rationale: "Uses additive reasoning instead of the chord product theorem." },
-    { text: `${state.pa * state.pb} cm`, misconceptionId: "FAILED_TO_DIVIDE_PRODUCT", rationale: "Stops at PA × PB without dividing by PC." },
+    { text: `${state.pa + state.pb - state.pc} cm`, misconceptionId: "ASSUMED_EQUAL_CHORDS", rationale: "Assumes the two chords have equal total lengths." },
   ], seed);
   return finalizePhase4Question({
     cpId: CP_ID, temporaryPrototypeId: "GEO-TMP-CP013-INTERSECTING-CHORDS-V1", solveMode: "findMissingIntersectingChordSegment", difficulty: "Medium", seed,
     stem: `Chords AB and CD intersect at P inside a circle. If PA = ${state.pa} cm, PB = ${state.pb} cm and PC = ${state.pc} cm, find PD.`,
     ...options,
     explanation: buildExplanation(theoremTrace, [
-      "For two chords intersecting inside a circle, the products of the two chord parts are equal: PA × PB = PC × PD.",
+      "Pair the two parts of each chord. Multiply the lengths on AB and do the same on CD. The products are equal. PA × PB = PC × PD.",
       `So ${state.pa} × ${state.pb} = ${state.pc} × PD, giving PD = ${state.pa * state.pb}/${state.pc} = ${state.pd} cm.`
     ]),
     theoremTrace, proofEvents, displayedClueIds: clueIds,
@@ -126,17 +126,17 @@ function generateSecantSecant(seed: string): Phase4PrototypeQuestion {
   const theoremTrace: TheoremId[] = ["SECANT_SECANT_POWER"];
   const proofEvents: GeoProofEvent[] = [{ kind: "SEGMENT_PRODUCT", left: { firstSegmentId: "PA", secondSegmentId: "PB" }, right: { firstSegmentId: "PC", secondSegmentId: "PD" }, reason: "SECANT_SECANT_POWER" }];
   const options = buildOptions(expected, [
-    { text: `${state.pa} cm`, misconceptionId: "SECANT_EXTERNAL_USED_AS_WHOLE", rationale: "Uses an external part where the theorem requires a whole secant." },
+    { text: `${state.pb - state.pa} cm`, misconceptionId: "USED_INTERNAL_CHORD", rationale: "Uses the inside part of the first secant as the second whole length." },
     { text: `${state.pb} cm`, misconceptionId: "COPIED_FIRST_WHOLE_SECANT", rationale: "Assumes the two whole secants are equal." },
-    { text: `${state.pa * state.pb} cm`, misconceptionId: "SECANT_SECANT_USED_LINEAR_PRODUCT", rationale: "Uses the product without dividing by the second external part." },
+    { text: `${state.pb + state.pc - state.pa} cm`, misconceptionId: "ASSUMED_EQUAL_INSIDE_PARTS", rationale: "Assumes both secants have equal lengths inside the circle." },
   ], seed);
   return finalizePhase4Question({
     cpId: CP_ID, temporaryPrototypeId: "GEO-TMP-CP013-SECANT-SECANT-V1", solveMode: "findMissingWholeSecant", difficulty: "Medium", seed,
     stem: `From an external point P, two secants PAB and PCD meet the same circle, with A and C the nearer points. If PA = ${state.pa} cm, PB = ${state.pb} cm, and PC = ${state.pc} cm, find the whole secant PD.`,
     ...options,
     explanation: buildExplanation(theoremTrace, [
-      "For two secants from the same external point, external part × whole secant is equal for both secants.",
-      `Thus PA × PB = PC × PD, so ${state.pa} × ${state.pb} = ${state.pc} × PD and PD = ${state.pd} cm.`
+      "PA and PC are the outside parts. PB and PD are the full lengths. Multiply each outside part by its full length.",
+      `The products are equal. PA × PB = PC × PD. PD = (${state.pa} × ${state.pb}) ÷ ${state.pc} = ${state.pd} cm.`
     ]),
     theoremTrace, proofEvents, displayedClueIds: clueIds,
     minimalityProof: proveClueMinimality(clueIds, solve, expected),
@@ -165,9 +165,9 @@ function generateTangentSecant(seed: string): Phase4PrototypeQuestion {
   const theoremTrace: TheoremId[] = ["TANGENT_SECANT_POWER"];
   const proofEvents: GeoProofEvent[] = [{ kind: "SEGMENT_PRODUCT", left: { firstSegmentId: "PT", secondSegmentId: "PT" }, right: { firstSegmentId: "PA", secondSegmentId: "PB" }, reason: "TANGENT_SECANT_POWER" }];
   const options = buildOptions(expected, [
-    { text: `${state.pt * state.pt} cm`, misconceptionId: "TANGENT_SECANT_FORGOT_SQUARE_ROOT", rationale: "Stops at PT² and reports the squared value as a length." },
+    { text: `${(state.pa + state.pb) / 2} cm`, misconceptionId: "ARITHMETIC_MEAN", rationale: "Uses the arithmetic mean instead of the geometric mean." },
     { text: `${state.pb - state.pa} cm`, misconceptionId: "SECANT_EXTERNAL_USED_AS_WHOLE", rationale: "Uses the internal segment instead of external × whole secant." },
-    { text: `${state.pa + state.pb} cm`, misconceptionId: "ADDED_SECANT_PARTS", rationale: "Uses additive secant reasoning instead of the tangent–secant power relation." },
+    { text: `${2 * state.pa} cm`, misconceptionId: "DOUBLED_EXTERNAL", rationale: "Doubles the external segment as if it were half the tangent." },
   ], seed);
   return finalizePhase4Question({
     cpId: CP_ID, temporaryPrototypeId: "GEO-TMP-CP013-TANGENT-SECANT-V1", solveMode: "findTangentFromSecantPower", difficulty: "Medium", seed,
@@ -175,7 +175,7 @@ function generateTangentSecant(seed: string): Phase4PrototypeQuestion {
     ...options,
     explanation: buildExplanation(theoremTrace, [
       "For a tangent and a secant from the same external point, PT² = PA × PB, where PB is the whole secant.",
-      `So PT² = ${state.pa} × ${state.pb} = ${state.pt * state.pt}. Since PT is a positive length, PT = ${state.pt} cm.`
+      `Take the positive square root because PT is a length. PT = √(${state.pa} × ${state.pb}) = √${state.pt * state.pt} = ${state.pt} cm.`
     ]),
     theoremTrace, proofEvents, displayedClueIds: clueIds,
     minimalityProof: proveClueMinimality(clueIds, solve, expected),

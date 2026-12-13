@@ -10,9 +10,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_C1 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "One exterior angle at each vertex adds to {{0}}°. In a regular polygon those exterior angles are equal.",
-          "hi": "प्रत्येक शीर्ष पर लिया गया एक बाह्य कोण मिलकर {{0}}° बनाता है। नियमित बहुभुज में ये सभी बाह्य कोण बराबर होते हैं।",
-          "pa": "ਹਰ ਸਿਰੇ ਉੱਤੇ ਲਿਆ ਇੱਕ ਬਾਹਰੀ ਕੋਣ ਮਿਲ ਕੇ {{0}}° ਬਣਾਉਂਦਾ ਹੈ। ਨਿਯਮਿਤ ਬਹੁਭੁਜ ਵਿੱਚ ਇਹ ਸਾਰੇ ਬਾਹਰੀ ਕੋਣ ਬਰਾਬਰ ਹੁੰਦੇ ਹਨ।"
+          "sourceMasked": "One trip around the polygon makes a full turn of {{0}}°. In a regular polygon each turn is equal.",
+          "hi": "बहुभुज का एक चक्कर पूरा करने पर कुल {{0}}° का घुमाव होता है। समबहुभुज में हर मोड़ पर घुमाव बराबर होता है।",
+          "pa": "ਬਹੁਭੁਜ ਦਾ ਇੱਕ ਚੱਕਰ ਲਾਉਣ ’ਤੇ ਕੁੱਲ {{0}}° ਦਾ ਮੋੜ ਬਣਦਾ ਹੈ। ਨਿਯਮਿਤ ਬਹੁਭੁਜ ਵਿੱਚ ਹਰ ਮੋੜ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ।"
         },
         {
           "sourceMasked": "So each exterior angle is {{0}}°/{{1}} = {{2}}°.",
@@ -29,9 +29,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_C1 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "The equal exterior angles of a regular polygon add to {{0}}°.",
-          "hi": "नियमित बहुभुज के बराबर बाह्य कोणों का कुल योग {{0}}° होता है।",
-          "pa": "ਨਿਯਮਿਤ ਬਹੁਭੁਜ ਦੇ ਬਰਾਬਰ ਬਾਹਰੀ ਕੋਣਾਂ ਦਾ ਕੁੱਲ ਜੋੜ {{0}}° ਹੁੰਦਾ ਹੈ।"
+          "sourceMasked": "Each side gives one equal exterior angle. Together they make a full turn of {{0}}°.",
+          "hi": "हर शीर्ष पर एक बाहरी कोण लें। ये सभी बराबर हैं और इनका योग {{0}}° है।",
+          "pa": "ਹਰ ਸਿਖਰ ਉੱਤੇ ਇੱਕ ਬਾਹਰੀ ਕੋਣ ਲਓ। ਇਹ ਸਾਰੇ ਬਰਾਬਰ ਹਨ ਤੇ ਇਨ੍ਹਾਂ ਦਾ ਜੋੜ {{0}}° ਹੈ।"
         },
         {
           "sourceMasked": "Hence the number of sides is {{0}}°/{{1}}° = {{2}}.",
@@ -48,9 +48,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_C1 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "The corresponding exterior angle is {{0}}° − {{1}}° = {{2}}°.",
-          "hi": "संगत बाह्य कोण = {{0}}° − {{1}}° = {{2}}°।",
-          "pa": "ਸੰਗਤ ਬਾਹਰੀ ਕੋਣ = {{0}}° − {{1}}° = {{2}}°।"
+          "sourceMasked": "The interior angle and the adjacent exterior angle form a straight line. The exterior angle is {{0}}° − {{1}}° = {{2}}°.",
+          "hi": "अंदर का कोण और उससे लगा बाहरी कोण मिलकर सरल कोण बनाते हैं। बाहरी कोण = {{0}}° − {{1}}° = {{2}}°।",
+          "pa": "ਅੰਦਰਲਾ ਕੋਣ ਤੇ ਨਾਲ ਲੱਗਦਾ ਬਾਹਰੀ ਕੋਣ ਮਿਲ ਕੇ ਸਿੱਧਾ ਕੋਣ ਬਣਾਉਂਦੇ ਹਨ। ਬਾਹਰੀ ਕੋਣ = {{0}}° − {{1}}° = {{2}}°।"
         },
         {
           "sourceMasked": "The equal exterior angles total {{0}}°, so n = {{1}}°/{{2}}° = {{3}}.",
@@ -67,9 +67,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_C1 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "From each vertex, diagonals join the n−{{0}} non-adjacent vertices; dividing by {{1}} avoids double counting.",
-          "hi": "हर शीर्ष से n−{{0}} गैर-सन्निकट शीर्षों तक विकर्ण जाते हैं; {{1}} से भाग देने पर दोहरी गिनती हटती है।",
-          "pa": "ਹਰ ਸਿਰੇ ਤੋਂ n−{{0}} ਗੈਰ-ਲੱਗਦੇ ਸਿਰਿਆਂ ਤੱਕ ਵਿਕਰਣ ਜਾਂਦੇ ਹਨ; {{1}} ਨਾਲ ਭਾਗ ਦੇਣ ਨਾਲ ਦੋਹਰੀ ਗਿਣਤੀ ਹਟਦੀ ਹੈ।"
+          "sourceMasked": "From each vertex, skip the vertex itself and its two neighbours. That leaves n − {{0}} diagonals. Divide the total by {{1}} because each diagonal has two ends.",
+          "hi": "हर शीर्ष पर उस शीर्ष और उसके दोनों पड़ोसियों को छोड़ दें। वहाँ से n − {{0}} विकर्ण खींच सकते हैं। हर विकर्ण दोनों सिरों से गिना जाता है, इसलिए कुल को {{1}} से भाग दें।",
+          "pa": "ਹਰ ਸਿਖਰ ਤੋਂ ਉਸ ਨੂੰ ਤੇ ਉਸ ਦੇ ਦੋਵੇਂ ਗੁਆਂਢੀ ਸਿਖਰਾਂ ਨੂੰ ਛੱਡ ਕੇ n − {{0}} ਵਿਕਰਣ ਖਿੱਚ ਸਕਦੇ ਹਾਂ। ਹਰ ਵਿਕਰਣ ਦੋਵੇਂ ਸਿਰਿਆਂ ਤੋਂ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ, ਇਸ ਲਈ ਕੁੱਲ ਨੂੰ {{1}} ਨਾਲ ਭਾਗ ਦਿਓ।"
         },
         {
           "sourceMasked": "For n = {{0}}, the count is {{1}}({{2}}−{{3}})/{{4}} = {{5}}.",
@@ -86,9 +86,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_C1 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "Use the polygon interior-sum relation (n − {{0}}) × {{1}}°.",
-          "hi": "बहुभुज के अंतः कोण-योग का सूत्र (n − {{0}}) × {{1}}° है।",
-          "pa": "ਬਹੁਭੁਜ ਦੇ ਅੰਦਰੂਨੀ ਕੋਣ-ਜੋੜ ਦਾ ਸੂਤਰ (n − {{0}}) × {{1}}° ਹੈ।"
+          "sourceMasked": "An n-sided polygon splits into n − {{0}} triangles, each with angle sum {{1}}°.",
+          "hi": "n भुजाओं वाले बहुभुज को n − {{0}} त्रिभुजों में बाँट सकते हैं। हर त्रिभुज के कोणों का योग {{1}}° है।",
+          "pa": "n ਭੁਜਾਵਾਂ ਵਾਲੇ ਬਹੁਭੁਜ ਨੂੰ n − {{0}} ਤਿਕੋਣਾਂ ਵਿੱਚ ਵੰਡ ਸਕਦੇ ਹਾਂ। ਹਰ ਤਿਕੋਣ ਦੇ ਕੋਣਾਂ ਦਾ ਜੋੜ {{1}}° ਹੈ।"
         },
         {
           "sourceMasked": "{{0}}° ÷ {{1}}° = {{2}}, so n − {{3}} = {{4}}.",
@@ -120,9 +120,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_C1 = Object.freeze(
           "pa": "{{0}} ਸਿਰਿਆਂ ਉੱਤੇ ਇਨ੍ਹਾਂ ਰੇਖੀ ਜੋੜਿਆਂ ਦਾ ਕੁੱਲ ਜੋੜ {{1}}° ਹੈ, ਜਦਕਿ ਅੰਦਰੂਨੀ ਕੋਣਾਂ ਦਾ ਜੋੜ ({{2}} − {{3}}) × {{4}}° = {{5}}° ਹੈ।"
         },
         {
-          "sourceMasked": "The exterior-angle total is therefore {{0}}° − {{1}}° = {{2}}°.",
-          "hi": "इसलिए बाह्य कोणों का कुल योग = {{0}}° − {{1}}° = {{2}}°।",
-          "pa": "ਇਸ ਲਈ ਬਾਹਰੀ ਕੋਣਾਂ ਦਾ ਕੁੱਲ ਜੋੜ = {{0}}° − {{1}}° = {{2}}°।"
+          "sourceMasked": "Subtract the interior angles to leave only the exterior angles. {{0}}° − {{1}}° = {{2}}°.",
+          "hi": "केवल बाहरी कोणों का योग पाने के लिए अंदर के कोणों का योग घटाएँ। {{0}}° − {{1}}° = {{2}}°.",
+          "pa": "ਸਿਰਫ਼ ਬਾਹਰੀ ਕੋਣਾਂ ਦਾ ਜੋੜ ਕੱਢਣ ਲਈ ਅੰਦਰਲੇ ਕੋਣਾਂ ਦਾ ਜੋੜ ਘਟਾਓ। {{0}}° − {{1}}° = {{2}}°."
         }
       ]
     },
@@ -134,9 +134,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_C1 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "From ({{0}} − {{1}}) × {{2}}° = {{3}}°, the polygon has {{4}} sides.",
-          "hi": "({{0}} − {{1}}) × {{2}}° = {{3}}° से बहुभुज की {{4}} भुजाएँ मिलती हैं।",
-          "pa": "({{0}} − {{1}}) × {{2}}° = {{3}}° ਤੋਂ ਬਹੁਭੁਜ ਦੀਆਂ {{4}} ਭੁਜਾਵਾਂ ਮਿਲਦੀਆਂ ਹਨ।"
+          "sourceMasked": "The interior angles add up to (n − {{0}}) × {{1}}°. n = {{2}} ÷ {{3}} + {{4}} = {{5}}.",
+          "hi": "अंदर के कोणों का योग (n − {{0}}) × {{1}}° है। n = {{2}} ÷ {{3}} + {{4}} = {{5}}.",
+          "pa": "ਅੰਦਰਲੇ ਕੋਣਾਂ ਦਾ ਜੋੜ (n − {{0}}) × {{1}}° ਹੈ। n = {{2}} ÷ {{3}} + {{4}} = {{5}}."
         },
         {
           "sourceMasked": "Each exterior angle is {{0}}° ÷ {{1}} = {{2}}°, so the corresponding interior angle is {{3}}° − {{4}}° = {{5}}°.",
@@ -158,9 +158,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_C1 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "A perpendicular drawn from the centre of a circle to a chord bisects that chord.",
-          "hi": "वृत्त के केंद्र से जीवा पर खींचा गया लंब उस जीवा को समद्विभाजित करता है।",
-          "pa": "ਵਰਤੁਲ ਦੇ ਕੇਂਦਰ ਤੋਂ ਜੀਵਾ ਉੱਤੇ ਖਿੱਚਿਆ ਲੰਬ ਉਸ ਜੀਵਾ ਨੂੰ ਅੱਧਾ ਕਰਦਾ ਹੈ।"
+          "sourceMasked": "OM comes from the centre and meets AB at a right angle. It cuts AB into two equal parts.",
+          "hi": "केंद्र O से खींचा गया OM जीवा AB पर लंब है। इसलिए यह AB को दो बराबर भागों में बाँटता है।",
+          "pa": "ਕੇਂਦਰ O ਤੋਂ ਖਿੱਚਿਆ OM ਜੀਵਾ AB ਉੱਤੇ ਲੰਬ ਹੈ। ਇਸ ਲਈ ਇਹ AB ਨੂੰ ਦੋ ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡਦਾ ਹੈ।"
         },
         {
           "sourceMasked": "So M is the midpoint of AB, and AM = {{0}}/{{1}} = {{2}} cm.",
@@ -182,9 +182,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_C1 = Object.freeze(
           "pa": "ਇੱਕੋ ਵਰਤੁਲ ਵਿੱਚ ਕੇਂਦਰ ਤੋਂ ਬਰਾਬਰ ਦੂਰੀ ਉੱਤੇ ਸਥਿਤ ਜੀਵਾਵਾਂ ਦੀਆਂ ਲੰਬਾਈਆਂ ਬਰਾਬਰ ਹੁੰਦੀਆਂ ਹਨ।"
         },
         {
-          "sourceMasked": "Since AB and CD are at equal perpendicular distances from O, CD = AB = {{0}} cm.",
-          "hi": "AB और CD, O से समान लंबवत दूरी पर हैं, इसलिए CD = AB = {{0}} cm।",
-          "pa": "AB ਅਤੇ CD, O ਤੋਂ ਬਰਾਬਰ ਲੰਬ ਦੂਰੀ ਉੱਤੇ ਹਨ, ਇਸ ਲਈ CD = AB = {{0}} cm।"
+          "sourceMasked": "Here the distances are equal, so CD = AB = {{0}} cm.",
+          "hi": "यहाँ दोनों दूरियाँ बराबर हैं, इसलिए CD = AB = {{0}} cm.",
+          "pa": "ਇੱਥੇ ਦੋਵੇਂ ਦੂਰੀਆਂ ਬਰਾਬਰ ਹਨ, ਇਸ ਲਈ CD = AB = {{0}} cm."
         }
       ]
     },
@@ -196,9 +196,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_C1 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "AB and CD are equal chords of the same circle.",
-          "hi": "AB और CD एक ही वृत्त की बराबर जीवाएँ हैं।",
-          "pa": "AB ਅਤੇ CD ਇੱਕੋ ਵਰਤੁਲ ਦੀਆਂ ਬਰਾਬਰ ਜੀਵਾਵਾਂ ਹਨ।"
+          "sourceMasked": "AB and CD are equal chords. Compare the angles they make at O.",
+          "hi": "AB और CD बराबर जीवाएँ हैं। देखें कि ये केंद्र O पर कौन से कोण बनाती हैं।",
+          "pa": "AB ਤੇ CD ਬਰਾਬਰ ਜੀਵਾਵਾਂ ਹਨ। ਵੇਖੋ ਕਿ ਇਹ ਕੇਂਦਰ O ਉੱਤੇ ਕਿਹੜੇ ਕੋਣ ਬਣਾਉਂਦੀਆਂ ਹਨ।"
         },
         {
           "sourceMasked": "Equal chords subtend equal angles at the centre, so ∠COD = ∠AOB = {{0}}°.",

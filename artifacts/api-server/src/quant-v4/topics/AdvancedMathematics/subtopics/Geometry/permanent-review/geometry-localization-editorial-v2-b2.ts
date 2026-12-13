@@ -10,9 +10,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_B2 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "The segment joining the midpoints of two sides of a triangle is parallel to the third side and half its length.",
-          "hi": "त्रिभुज की दो भुजाओं के मध्यबिंदुओं को मिलाने वाला रेखाखंड तीसरी भुजा के समांतर और उसकी आधी लंबाई का होता है।",
-          "pa": "ਤਿਕੋਣ ਦੀਆਂ ਦੋ ਭੁਜਾਵਾਂ ਦੇ ਮੱਧਬਿੰਦੂਆਂ ਨੂੰ ਮਿਲਾਉਣ ਵਾਲਾ ਰੇਖਾਖੰਡ ਤੀਜੀ ਭੁਜਾ ਦੇ ਸਮਾਂਤਰ ਅਤੇ ਉਸਦੀ ਅੱਧੀ ਲੰਬਾਈ ਦਾ ਹੁੰਦਾ ਹੈ।"
+          "sourceMasked": "D and E are midpoints. The segment joining them is half as long as BC.",
+          "hi": "D और E दोनों मध्यबिंदु हैं। इन्हें जोड़ने वाली रेखा DE की लंबाई BC की आधी होगी।",
+          "pa": "D ਤੇ E ਦੋਵੇਂ ਮੱਧ ਬਿੰਦੂ ਹਨ। ਇਨ੍ਹਾਂ ਨੂੰ ਮਿਲਾਉਣ ਵਾਲੇ ਰੇਖਾਖੰਡ DE ਦੀ ਲੰਬਾਈ BC ਤੋਂ ਅੱਧੀ ਹੋਵੇਗੀ।"
         },
         {
           "sourceMasked": "Therefore DE = BC/{{0}} = {{1}}/{{2}} = {{3}} cm.",
@@ -34,9 +34,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_B2 = Object.freeze(
           "pa": "ਤਿਕੋਣ ਦੀਆਂ ਭੁਜਾਵਾਂ ਦੇ ਲੰਬ ਸਮਦੋਭਾਜਕ ਪਰਿਕੇਂਦਰ ਉੱਤੇ ਮਿਲਦੇ ਹਨ।"
         },
         {
-          "sourceMasked": "Therefore O is the circumcentre of triangle ABC.",
-          "hi": "अतः O, त्रिभुज ABC का परिकेंद्र है।",
-          "pa": "ਇਸ ਲਈ O, ਤਿਕੋਣ ABC ਦਾ ਪਰਿਕੇਂਦਰ ਹੈ।"
+          "sourceMasked": "O is equally far from A, B and C, so it is the centre of the circle through all three vertices.",
+          "hi": "O से A, B और C की दूरी बराबर है। इसलिए O इन तीनों से गुज़रने वाले वृत्त का केंद्र है।",
+          "pa": "O ਤੋਂ A, B ਤੇ C ਬਰਾਬਰ ਦੂਰੀ ’ਤੇ ਹਨ। ਇਸ ਕਰਕੇ O ਇਨ੍ਹਾਂ ਤਿੰਨਾਂ ਵਿੱਚੋਂ ਲੰਘਣ ਵਾਲੇ ਚੱਕਰ ਦਾ ਕੇਂਦਰ ਹੈ।"
         }
       ]
     },
@@ -67,9 +67,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_B2 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "In a right triangle, the two perpendicular sides themselves act as two altitudes.",
-          "hi": "समकोण त्रिभुज में दोनों परस्पर लंब भुजाएँ स्वयं दो ऊँचाइयों का कार्य करती हैं।",
-          "pa": "ਸਮਕੋਣ ਤਿਕੋਣ ਵਿੱਚ ਦੋਵੇਂ ਪਰਸਪਰ ਲੰਬ ਭੁਜਾਵਾਂ ਆਪ ਹੀ ਦੋ ਲੰਬਾਂ ਦਾ ਕੰਮ ਕਰਦੀਆਂ ਹਨ।"
+          "sourceMasked": "AB and AC are perpendicular. Each is an altitude to the other side.",
+          "hi": "AB और AC एक-दूसरे पर लंब हैं। इसलिए ये दोनों भुजाएँ ही दो शीर्षलंब हैं।",
+          "pa": "AB ਤੇ AC ਇੱਕ ਦੂਜੇ ਉੱਤੇ ਲੰਬ ਹਨ। ਇਸ ਲਈ ਇਹ ਦੋਵੇਂ ਭੁਜਾਵਾਂ ਹੀ ਦੋ ਸਿਖਰ ਲੰਬ ਹਨ।"
         },
         {
           "sourceMasked": "Those altitudes already meet at the right-angled vertex, so the orthocentre is at A.",
@@ -91,9 +91,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_B2 = Object.freeze(
           "pa": "I ਅੰਤਰਕੇਂਦਰ ਹੈ, ਇਸ ਲਈ BI ਅਤੇ CI ਕ੍ਰਮਵਾਰ ∠B ਅਤੇ ∠C ਨੂੰ ਅੱਧਾ ਕਰਦੇ ਹਨ।"
         },
         {
-          "sourceMasked": "The angle between those two bisectors on the side opposite A is {{0}}° plus half of ∠A. Half of {{1}}° is {{2}}°.",
-          "hi": "A के सामने इन दोनों समद्विभाजकों के बीच का कोण {{0}}° + ∠A का आधा होता है। {{1}}° का आधा {{2}}° है।",
-          "pa": "A ਦੇ ਸਾਹਮਣੇ ਇਨ੍ਹਾਂ ਦੋ ਸਮਦੋਭਾਜਕਾਂ ਵਿਚਕਾਰਲਾ ਕੋਣ {{0}}° + ∠A ਦਾ ਅੱਧਾ ਹੁੰਦਾ ਹੈ। {{1}}° ਦਾ ਅੱਧਾ {{2}}° ਹੈ।"
+          "sourceMasked": "In triangle BIC, the angles at B and C add up to half of ∠B + ∠C. So ∠BIC = {{0}}° + ∠A/{{1}}. ∠A/{{2}} = {{3}}° ÷ {{4}} = {{5}}°.",
+          "hi": "त्रिभुज BIC में B और C के कोणों का योग मूल कोणों के योग का आधा है। इसलिए ∠BIC = {{0}}° + ∠A/{{1}}। ∠A/{{2}} = {{3}}° ÷ {{4}} = {{5}}°.",
+          "pa": "ਤਿਕੋਣ BIC ਵਿੱਚ B ਤੇ C ਦੇ ਕੋਣਾਂ ਦਾ ਜੋੜ ਮੂਲ ਕੋਣਾਂ ਦੇ ਜੋੜ ਤੋਂ ਅੱਧਾ ਹੈ। ਇਸ ਲਈ ∠BIC = {{0}}° + ∠A/{{1}}। ∠A/{{2}} = {{3}}° ÷ {{4}} = {{5}}°."
         },
         {
           "sourceMasked": "Therefore ∠BIC = {{0}}° + {{1}}° = {{2}}°.",
@@ -115,9 +115,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_B2 = Object.freeze(
           "pa": "ਅੰਤਰਕੇਂਦਰ ਲਈ ∠BIC = {{0}}° + ਸਾਹਮਣੇ ਵਾਲੇ ਸਿਰੇ ਦੇ ਕੋਣ A ਦਾ ਅੱਧਾ।"
         },
         {
-          "sourceMasked": "So half of ∠A is {{0}}° − {{1}}° = {{2}}°.",
-          "hi": "इसलिए ∠A का आधा = {{0}}° − {{1}}° = {{2}}°।",
-          "pa": "ਇਸ ਲਈ ∠A ਦਾ ਅੱਧਾ = {{0}}° − {{1}}° = {{2}}°।"
+          "sourceMasked": "Subtract {{0}}° first. ∠A/{{1}} = {{2}}° − {{3}}° = {{4}}°.",
+          "hi": "पहले {{0}}° घटाएँ। ∠A/{{1}} = {{2}}° − {{3}}° = {{4}}°.",
+          "pa": "ਪਹਿਲਾਂ {{0}}° ਘਟਾਓ। ∠A/{{1}} = {{2}}° − {{3}}° = {{4}}°."
         },
         {
           "sourceMasked": "Doubling that gives ∠A = {{0}}°.",
@@ -134,9 +134,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_B2 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "T lies on the perpendicular bisector of PQ, so TP = TQ. Therefore triangle TPQ is isosceles and ∠TPQ = ∠TQP = ∠PQR.",
-          "hi": "T, PQ के लंब समद्विभाजक पर है, इसलिए TP = TQ। अतः त्रिभुज TPQ समद्विबाहु है और ∠TPQ = ∠TQP = ∠PQR।",
-          "pa": "T, PQ ਦੇ ਲੰਬ ਸਮਦੋਭਾਜਕ ਉੱਤੇ ਹੈ, ਇਸ ਲਈ TP = TQ। ਇਸ ਕਰਕੇ ਤਿਕੋਣ TPQ ਸਮਦਵਿਭੁਜ ਹੈ ਅਤੇ ∠TPQ = ∠TQP = ∠PQR।"
+          "sourceMasked": "T is equally far from P and Q, so TP = TQ. The base angles of triangle TPQ are equal. Since T lies on QR, ∠TPQ = ∠PQR.",
+          "hi": "T की P और Q से दूरी बराबर है, इसलिए TP = TQ। त्रिभुज TPQ के आधार कोण बराबर हैं। T भुजा QR पर है, इसलिए ∠TPQ = ∠PQR।",
+          "pa": "T ਤੋਂ P ਤੇ Q ਦੀ ਦੂਰੀ ਬਰਾਬਰ ਹੈ, ਇਸ ਲਈ TP = TQ। ਤਿਕੋਣ TPQ ਦੇ ਆਧਾਰ ਕੋਣ ਬਰਾਬਰ ਹਨ। T ਭੁਜਾ QR ਉੱਤੇ ਹੈ, ਇਸ ਲਈ ∠TPQ = ∠PQR।"
         },
         {
           "sourceMasked": "Let ∠PQR = x. Then the full angle at P is x + {{0}}°.",
@@ -163,9 +163,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_B2 = Object.freeze(
           "pa": "ਸਮਚਤੁਰਭੁਜ ਵਿੱਚ ਵਿਕਰਣ SQ, ਵਿਕਰਣ PR ਦਾ ਲੰਬ ਸਮਦੋਭਾਜਕ ਹੁੰਦਾ ਹੈ।"
         },
         {
-          "sourceMasked": "Because OP = OR, O is equidistant from P and R. By the converse perpendicular-bisector theorem, O must lie on the perpendicular bisector of PR, so S, O and Q are collinear.",
-          "hi": "OP = OR होने से O, P और R से समान दूरी पर है। लंब समद्विभाजक प्रमेय के विलोम से O, PR के लंब समद्विभाजक पर होगा; इसलिए S, O और Q एक सीधी रेखा पर हैं।",
-          "pa": "OP = OR ਹੋਣ ਕਰਕੇ O, P ਅਤੇ R ਤੋਂ ਬਰਾਬਰ ਦੂਰੀ ਉੱਤੇ ਹੈ। ਲੰਬ ਸਮਦੋਭਾਜਕ ਪ੍ਰਮੇਯ ਦੇ ਵਿਰੁੱਧ ਤੋਂ O, PR ਦੇ ਲੰਬ ਸਮਦੋਭਾਜਕ ਉੱਤੇ ਹੋਵੇਗਾ; ਇਸ ਲਈ S, O ਅਤੇ Q ਇੱਕ ਸਿੱਧੀ ਰੇਖਾ ਉੱਤੇ ਹਨ।"
+          "sourceMasked": "OP = OR places O on the perpendicular bisector of PR. That line is SQ, so O lies between S and Q.",
+          "hi": "OP = OR है, इसलिए O विकर्ण PR के लंब समद्विभाजक पर है। यह रेखा SQ है, इसलिए O बिंदु S और Q के बीच है।",
+          "pa": "OP = OR ਹੈ, ਇਸ ਲਈ O ਵਿਕਰਣ PR ਦੇ ਲੰਬ ਸਮਦੁਭਾਜਕ ਉੱਤੇ ਹੈ। ਇਹ ਰੇਖਾ SQ ਹੈ, ਇਸ ਲਈ O ਬਿੰਦੂ S ਤੇ Q ਦੇ ਵਿਚਕਾਰ ਹੈ।"
         },
         {
           "sourceMasked": "Therefore SQ = SO + OQ = {{0}} + {{1}} = {{2}} cm.",
@@ -182,9 +182,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_B2 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "D is the midpoint of AB and DE is parallel to BC. By the converse midpoint theorem, E is the midpoint of AC.",
-          "hi": "D, AB का मध्यबिंदु है और DE ∥ BC है। मध्यबिंदु प्रमेय के विलोम से E, AC का मध्यबिंदु होगा।",
-          "pa": "D, AB ਦਾ ਮੱਧਬਿੰਦੂ ਹੈ ਅਤੇ DE ∥ BC ਹੈ। ਮੱਧਬਿੰਦੂ ਪ੍ਰਮੇਯ ਦੇ ਵਿਰੁੱਧ ਤੋਂ E, AC ਦਾ ਮੱਧਬਿੰਦੂ ਹੋਵੇਗਾ।"
+          "sourceMasked": "A line through the midpoint of AB parallel to BC also halves AC. So E is the midpoint of AC.",
+          "hi": "AB के मध्यबिंदु से BC के समांतर खींची गई रेखा AC को भी दो बराबर भागों में बाँटती है। इसलिए E, AC का मध्यबिंदु है।",
+          "pa": "AB ਦੇ ਮੱਧ ਬਿੰਦੂ ਤੋਂ BC ਦੇ ਸਮਾਂਤਰ ਖਿੱਚੀ ਰੇਖਾ AC ਨੂੰ ਵੀ ਦੋ ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡਦੀ ਹੈ। ਇਸ ਲਈ E, AC ਦਾ ਮੱਧ ਬਿੰਦੂ ਹੈ।"
         },
         {
           "sourceMasked": "Hence AE = EC = AC/{{0}} = {{1}}/{{2}} = {{3}} cm.",
@@ -201,9 +201,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_B2 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "The longest side is BC = {{0}} cm.",
-          "hi": "सबसे लंबी भुजा BC = {{0}} cm है।",
-          "pa": "ਸਭ ਤੋਂ ਲੰਬੀ ਭੁਜਾ BC = {{0}} cm ਹੈ।"
+          "sourceMasked": "BC is the longest side. Compare its square with the sum of the squares of AB and AC.",
+          "hi": "BC सबसे लंबी भुजा है। इसके वर्ग की तुलना AB और AC के वर्गों के योग से करें।",
+          "pa": "BC ਸਭ ਤੋਂ ਲੰਬੀ ਭੁਜਾ ਹੈ। ਇਸ ਦੇ ਵਰਗ ਦੀ ਤੁਲਨਾ AB ਤੇ AC ਦੇ ਵਰਗਾਂ ਦੇ ਜੋੜ ਨਾਲ ਕਰੋ।"
         },
         {
           "sourceMasked": "Since {{0}}² + {{1}}² = {{2}} + {{3}} = {{4}} = {{5}}², the converse of Pythagoras tells us that the angle opposite BC is {{6}}°. Therefore the triangle is right-angled at A.",

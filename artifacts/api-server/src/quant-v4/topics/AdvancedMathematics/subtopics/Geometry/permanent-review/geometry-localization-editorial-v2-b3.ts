@@ -15,9 +15,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_B3 = Object.freeze(
           "pa": "ਸਮਕੋਣ ਤਿਕੋਣ ਵਿੱਚ ਕਰਣ ਦਾ ਮੱਧਬਿੰਦੂ ਤਿੰਨਾਂ ਸਿਰਿਆਂ ਤੋਂ ਬਰਾਬਰ ਦੂਰੀ ਉੱਤੇ ਹੁੰਦਾ ਹੈ।"
         },
         {
-          "sourceMasked": "So the median from the right angle to the hypotenuse is half the hypotenuse: AM = {{0}}/{{1}} = {{2}} cm.",
-          "hi": "इसलिए समकोण वाले शीर्ष से कर्ण तक की माध्यिका, कर्ण की आधी होती है: AM = {{0}}/{{1}} = {{2}} cm।",
-          "pa": "ਇਸ ਲਈ ਸਮਕੋਣ ਵਾਲੇ ਸਿਰੇ ਤੋਂ ਕਰਣ ਤੱਕ ਦੀ ਮੱਧਿਕਾ, ਕਰਣ ਦੀ ਅੱਧੀ ਹੁੰਦੀ ਹੈ: AM = {{0}}/{{1}} = {{2}} cm।"
+          "sourceMasked": "M halves BC, so AM = BM = CM. AM = {{0}} ÷ {{1}} = {{2}} cm.",
+          "hi": "M भुजा BC का मध्यबिंदु है, इसलिए AM = BM = CM। AM = {{0}} ÷ {{1}} = {{2}} cm.",
+          "pa": "M ਭੁਜਾ BC ਦਾ ਮੱਧ ਬਿੰਦੂ ਹੈ, ਇਸ ਲਈ AM = BM = CM। AM = {{0}} ÷ {{1}} = {{2}} cm."
         }
       ]
     },
@@ -34,9 +34,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_B3 = Object.freeze(
           "pa": "ਸਮਕੋਣ ਤਿਕੋਣ ਵਿੱਚ ਕਰਣ ਦਾ ਮੱਧਬਿੰਦੂ ਤਿੰਨਾਂ ਸਿਰਿਆਂ ਤੋਂ ਬਰਾਬਰ ਦੂਰੀ ਉੱਤੇ ਹੁੰਦਾ ਹੈ।"
         },
         {
-          "sourceMasked": "A point equidistant from all three vertices is the circumcentre, so the hypotenuse midpoint is the circumcentre.",
-          "hi": "तीनों शीर्षों से समान दूरी वाला बिंदु परिकेंद्र होता है, इसलिए कर्ण का मध्यबिंदु परिकेंद्र है।",
-          "pa": "ਤਿੰਨਾਂ ਸਿਰਿਆਂ ਤੋਂ ਬਰਾਬਰ ਦੂਰੀ ਵਾਲਾ ਬਿੰਦੂ ਪਰਿਕੇਂਦਰ ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ ਕਰਣ ਦਾ ਮੱਧਬਿੰਦੂ ਪਰਿਕੇਂਦਰ ਹੈ।"
+          "sourceMasked": "A circle centred at that midpoint passes through all three vertices. This makes the midpoint the circumcentre.",
+          "hi": "इस मध्यबिंदु को केंद्र मानकर खींचा गया वृत्त तीनों शीर्षों से गुज़रता है। इसलिए यही परिकेंद्र है।",
+          "pa": "ਇਸ ਮੱਧ ਬਿੰਦੂ ਨੂੰ ਕੇਂਦਰ ਮੰਨ ਕੇ ਖਿੱਚਿਆ ਚੱਕਰ ਤਿੰਨਾਂ ਸਿਖਰਾਂ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ। ਇਸ ਲਈ ਇਹੀ ਪਰਿਕੇਂਦਰ ਹੈ।"
         }
       ]
     },
@@ -48,9 +48,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_B3 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "A quadrilateral has four interior angles whose total is {{0}}°.",
-          "hi": "चतुर्भुज के चारों अंतः कोणों का कुल योग {{0}}° होता है।",
-          "pa": "ਚਤੁਰਭੁਜ ਦੇ ਚਾਰਾਂ ਅੰਦਰੂਨੀ ਕੋਣਾਂ ਦਾ ਕੁੱਲ ਜੋੜ {{0}}° ਹੁੰਦਾ ਹੈ।"
+          "sourceMasked": "A diagonal splits the quadrilateral into two triangles. Their angles add up to {{0}} × {{1}}° = {{2}}°.",
+          "hi": "एक विकर्ण चतुर्भुज को दो त्रिभुजों में बाँटता है। इसलिए कोणों का योग {{0}} × {{1}}° = {{2}}° है।",
+          "pa": "ਇੱਕ ਵਿਕਰਣ ਚਤੁਰਭੁਜ ਨੂੰ ਦੋ ਤਿਕੋਣਾਂ ਵਿੱਚ ਵੰਡਦਾ ਹੈ। ਇਸ ਲਈ ਕੋਣਾਂ ਦਾ ਜੋੜ {{0}} × {{1}}° = {{2}}° ਹੈ।"
         },
         {
           "sourceMasked": "Therefore ∠D = {{0}}° − ({{1}}° + {{2}}° + {{3}}°) = {{4}}° − {{5}}° = {{6}}°.",
@@ -67,9 +67,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_B3 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "The diagonals of a parallelogram bisect each other, so O is the midpoint of AC.",
-          "hi": "समांतर चतुर्भुज के विकर्ण एक-दूसरे को समद्विभाजित करते हैं, इसलिए O, AC का मध्यबिंदु है।",
-          "pa": "ਸਮਾਂਤਰ ਚਤੁਰਭੁਜ ਦੇ ਵਿਕਰਣ ਇੱਕ-ਦੂਜੇ ਨੂੰ ਅੱਧਾ ਕਰਦੇ ਹਨ, ਇਸ ਲਈ O, AC ਦਾ ਮੱਧਬਿੰਦੂ ਹੈ।"
+          "sourceMasked": "Each diagonal of a parallelogram cuts the other in half. So AO = OC.",
+          "hi": "समांतर चतुर्भुज का हर विकर्ण दूसरे को दो बराबर भागों में बाँटता है। इसलिए AO = OC।",
+          "pa": "ਸਮਾਂਤਰ ਚਤੁਰਭੁਜ ਦਾ ਹਰ ਵਿਕਰਣ ਦੂਜੇ ਨੂੰ ਦੋ ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡਦਾ ਹੈ। ਇਸ ਲਈ AO = OC।"
         },
         {
           "sourceMasked": "Hence AO = AC/{{0}} = {{1}}/{{2}} = {{3}} cm.",
@@ -91,9 +91,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_B3 = Object.freeze(
           "pa": "ਸਮਚਤੁਰਭੁਜ ਦੇ ਵਿਕਰਣ ਇੱਕ-ਦੂਜੇ ਉੱਤੇ ਲੰਬ ਹੁੰਦੇ ਹਨ।"
         },
         {
-          "sourceMasked": "Therefore the angle formed where AC and BD meet is a right angle, so ∠AOB = {{0}}°.",
-          "hi": "इसलिए AC और BD के मिलने पर बना कोण समकोण है; अतः ∠AOB = {{0}}°।",
-          "pa": "ਇਸ ਲਈ AC ਅਤੇ BD ਦੇ ਮਿਲਣ ਉੱਤੇ ਬਣਿਆ ਕੋਣ ਸਮਕੋਣ ਹੈ; ਇਸ ਕਰਕੇ ∠AOB = {{0}}°।"
+          "sourceMasked": "OA and OB lie along the two diagonals, so ∠AOB = {{0}}°.",
+          "hi": "OA और OB दोनों विकर्णों के हिस्से हैं। इसलिए ∠AOB = {{0}}°।",
+          "pa": "OA ਤੇ OB ਦੋਵਾਂ ਵਿਕਰਣਾਂ ਦੇ ਹਿੱਸੇ ਹਨ। ਇਸ ਲਈ ∠AOB = {{0}}°।"
         }
       ]
     },
@@ -110,9 +110,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_B3 = Object.freeze(
           "pa": "ਸਮਾਂਤਰ ਚਤੁਰਭੁਜ ਵਿੱਚ ਦੋਵੇਂ ਜੋੜੀਆਂ ਵਿਰੁੱਧ ਭੁਜਾਵਾਂ ਸਮਾਂਤਰ ਹੁੰਦੀਆਂ ਹਨ।"
         },
         {
-          "sourceMasked": "Those opposite sides are also equal in length; perpendicular diagonals or four right angles belong to stronger subtypes.",
-          "hi": "वे सम्मुख भुजाएँ लंबाई में भी बराबर होती हैं; लंब विकर्ण या चार समकोण केवल अधिक विशिष्ट प्रकारों की विशेषताएँ हैं।",
-          "pa": "ਉਹ ਵਿਰੁੱਧ ਭੁਜਾਵਾਂ ਲੰਬਾਈ ਵਿੱਚ ਵੀ ਬਰਾਬਰ ਹੁੰਦੀਆਂ ਹਨ; ਲੰਬ ਵਿਕਰਣ ਜਾਂ ਚਾਰ ਸਮਕੋਣ ਹੋਰ ਖ਼ਾਸ ਕਿਸਮਾਂ ਦੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਹਨ।"
+          "sourceMasked": "Opposite sides are also equal. A parallelogram need not have right angles or perpendicular diagonals.",
+          "hi": "सम्मुख भुजाएँ बराबर भी होती हैं। सभी कोण समकोण हों या विकर्ण परस्पर लंब हों, यह ज़रूरी नहीं है।",
+          "pa": "ਸਾਹਮਣੇ ਵਾਲੀਆਂ ਭੁਜਾਵਾਂ ਬਰਾਬਰ ਵੀ ਹੁੰਦੀਆਂ ਹਨ। ਸਾਰੇ ਕੋਣ ਸਮਕੋਣ ਹੋਣ ਜਾਂ ਵਿਕਰਣ ਇੱਕ ਦੂਜੇ ਉੱਤੇ ਲੰਬ ਹੋਣ, ਇਹ ਜ਼ਰੂਰੀ ਨਹੀਂ।"
         }
       ]
     },
@@ -124,9 +124,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_B3 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "A square is both a rectangle and a rhombus.",
-          "hi": "वर्ग एक आयत भी है और समचतुर्भुज भी।",
-          "pa": "ਵਰਗ ਇੱਕ ਆਯਤ ਵੀ ਹੈ ਅਤੇ ਸਮਚਤੁਰਭੁਜ ਵੀ।"
+          "sourceMasked": "As in a rectangle, the diagonals of a square are equal and bisect each other. As in a rhombus, they meet at right angles.",
+          "hi": "आयत की तरह वर्ग के विकर्ण बराबर हैं और एक-दूसरे को दो बराबर भागों में बाँटते हैं। समचतुर्भुज की तरह ये समकोण पर मिलते हैं।",
+          "pa": "ਆਇਤ ਵਾਂਗ ਵਰਗ ਦੇ ਵਿਕਰਣ ਬਰਾਬਰ ਹਨ ਤੇ ਇੱਕ ਦੂਜੇ ਨੂੰ ਦੋ ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡਦੇ ਹਨ। ਸਮਚਤੁਰਭੁਜ ਵਾਂਗ ਇਹ ਸਮਕੋਣ ਉੱਤੇ ਮਿਲਦੇ ਹਨ।"
         },
         {
           "sourceMasked": "Therefore its diagonals are equal, they bisect each other, and they meet at {{0}}°.",

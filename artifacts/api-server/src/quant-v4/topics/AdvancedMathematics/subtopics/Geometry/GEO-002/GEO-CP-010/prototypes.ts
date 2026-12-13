@@ -105,7 +105,7 @@ function generateCentrePerpendicular(seed: string): Phase4PrototypeQuestion {
     stem: `In a circle with centre O, AB is a chord. OM is perpendicular to AB at M. If AB = ${chord} cm, find AM.`,
     ...options,
     explanation: buildExplanation(theoremTrace, [
-      "A perpendicular drawn from the centre of a circle to a chord bisects that chord.",
+      "OM comes from the centre and meets AB at a right angle. It cuts AB into two equal parts.",
       `So M is the midpoint of AB, and AM = ${chord}/2 = ${half} cm.`
     ]),
     theoremTrace, proofEvents, displayedClueIds: clueIds,
@@ -147,7 +147,7 @@ function generateEqualCentreDistanceChord(seed: string): Phase4PrototypeQuestion
     ...options,
     explanation: buildExplanation(theoremTrace, [
       "Chords of the same circle that are equally distant from the centre are equal in length.",
-      `Since AB and CD are at equal perpendicular distances from O, CD = AB = ${chord} cm.`
+      `Here the distances are equal, so CD = AB = ${chord} cm.`
     ]),
     theoremTrace, proofEvents, displayedClueIds: clueIds,
     minimalityProof: proveClueMinimality(clueIds, solve, expected),
