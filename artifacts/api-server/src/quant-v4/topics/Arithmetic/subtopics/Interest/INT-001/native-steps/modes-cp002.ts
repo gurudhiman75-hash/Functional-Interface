@@ -214,9 +214,13 @@ const splitRatio: Mode = (c) => {
     L(lang, `This lies between ${pc(R1)} and ${pc(R2)}. Distance from ${pc(R2)}: ${m(`${tex(R2)}-${tex(avg)}=${tex(p)}`)}; from ${pc(R1)}: ${m(`${tex(avg)}-${tex(R1)}=${tex(q)}`)}.`,
       `यह ${pc(R1)} और ${pc(R2)} के बीच है। ${pc(R2)} से दूरी: ${m(`${tex(R2)}-${tex(avg)}=${tex(p)}`)}; ${pc(R1)} से दूरी: ${m(`${tex(avg)}-${tex(R1)}=${tex(q)}`)}।`,
       `ਇਹ ${pc(R1)} ਅਤੇ ${pc(R2)} ਦੇ ਵਿਚਕਾਰ ਹੈ। ${pc(R2)} ਤੋਂ ਦੂਰੀ: ${m(`${tex(R2)}-${tex(avg)}=${tex(p)}`)}; ${pc(R1)} ਤੋਂ ਦੂਰੀ: ${m(`${tex(avg)}-${tex(R1)}=${tex(q)}`)}।`),
-    L(lang, `The parts are in the ratio of these distances: first : second = ${m(`${tex(p)}:${tex(q)}`)}, which is ${m(`${tex(div(p, g))}:${tex(div(q, g))}`)}.`,
-      `भाग इन दूरियों के अनुपात में हैं: पहला : दूसरा = ${m(`${tex(p)}:${tex(q)}`)}, यानी ${m(`${tex(div(p, g))}:${tex(div(q, g))}`)}।`,
-      `ਹਿੱਸੇ ਇਨ੍ਹਾਂ ਦੂਰੀਆਂ ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਹਨ: ਪਹਿਲਾ : ਦੂਜਾ = ${m(`${tex(p)}:${tex(q)}`)}, ਯਾਨੀ ${m(`${tex(div(p, g))}:${tex(div(q, g))}`)}।`),
+    eq(g, ONE)
+      ? L(lang, `The parts are in the ratio of these distances: first : second = ${m(`${tex(p)}:${tex(q)}`)}.`,
+        `भाग इन दूरियों के अनुपात में हैं: पहला : दूसरा = ${m(`${tex(p)}:${tex(q)}`)}।`,
+        `ਹਿੱਸੇ ਇਨ੍ਹਾਂ ਦੂਰੀਆਂ ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਹਨ: ਪਹਿਲਾ : ਦੂਜਾ = ${m(`${tex(p)}:${tex(q)}`)}।`)
+      : L(lang, `The parts are in the ratio of these distances: first : second = ${m(`${tex(p)}:${tex(q)}`)}, which is ${m(`${tex(div(p, g))}:${tex(div(q, g))}`)}.`,
+        `भाग इन दूरियों के अनुपात में हैं: पहला : दूसरा = ${m(`${tex(p)}:${tex(q)}`)}, यानी ${m(`${tex(div(p, g))}:${tex(div(q, g))}`)}।`,
+        `ਹਿੱਸੇ ਇਨ੍ਹਾਂ ਦੂਰੀਆਂ ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਹਨ: ਪਹਿਲਾ : ਦੂਜਾ = ${m(`${tex(p)}:${tex(q)}`)}, ਯਾਨੀ ${m(`${tex(div(p, g))}:${tex(div(q, g))}`)}।`),
   ] };
 };
 /** gcd of two decimals expressed as a fraction (both scaled to integers). */

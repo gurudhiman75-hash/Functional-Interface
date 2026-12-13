@@ -396,8 +396,10 @@ function buildLedgerComparison(seed: string): BuiltQuestion {
 
 function buildSplitPrincipalRatio(seed: string): BuiltQuestion {
   const { actor, institution } = context(seed);
-  const totalPrincipal = rational(pick([10000, 15000, 20000, 25000], seed, "total"));
   const fraction = pick([rational(2, 5), rational(3, 5), rational(1, 3)], seed, "fraction");
+  // A one-third split needs a total divisible by 3, so every part and its interest stay in whole rupees.
+  const totalChoices = fraction.denominator === 3n ? [15000, 30000] : [10000, 15000, 20000, 25000];
+  const totalPrincipal = rational(pick(totalChoices, seed, "total"));
   const firstPart = multiplyRational(totalPrincipal, fraction);
   const secondPart = subtractRational(totalPrincipal, firstPart);
   const firstRate = rational(pick([5, 6, 8], seed, "first-rate"));
