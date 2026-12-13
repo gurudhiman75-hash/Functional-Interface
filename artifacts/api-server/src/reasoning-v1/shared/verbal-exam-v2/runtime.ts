@@ -46,6 +46,8 @@ export interface VxChapter {
 
 export interface VxBatchRequest {
   readonly cpId?: string;
+  /** A group of checkpoints (such as an older checkpoint that spans several question types); any of them may be picked. */
+  readonly cpIds?: readonly string[];
   readonly formId?: string;
   readonly difficulty?: VxDifficulty;
   readonly profile?: VxProfile;
@@ -103,12 +105,16 @@ export function vxCandidates(chapter: VxChapter, request: Omit<VxBatchRequest, "
   if (request.cpId && !chapter.cpIds.includes(request.cpId)) {
     throw new Error(`${request.cpId} is not a checkpoint of ${chapter.chapterId}.`);
   }
+  for (const cpId of request.cpIds ?? []) {
+    if (!chapter.cpIds.includes(cpId)) throw new Error(`${cpId} is not a checkpoint of ${chapter.chapterId}.`);
+  }
   if (request.formId && !chapter.forms.some((form) => form.id === request.formId)) {
     throw new Error(`${request.formId} is not a question form of ${chapter.chapterId}.`);
   }
   const pairs: { unit: VxUnit; formId: string }[] = [];
   for (const unit of chapter.units) {
     if (request.cpId && unit.cp !== request.cpId) continue;
+    if (request.cpIds?.length && !request.cpIds.includes(unit.cp)) continue;
     if (request.difficulty && unit.difficulty !== request.difficulty) continue;
     for (const formId of unit.forms) {
       if (request.formId && formId !== request.formId) continue;

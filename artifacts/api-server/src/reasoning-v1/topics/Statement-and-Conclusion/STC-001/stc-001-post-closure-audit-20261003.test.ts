@@ -178,7 +178,11 @@ assert.equal(stcPackages[0]!.testEligible, false);
 assert.equal(stcPackages[0]!.mockTestEligible, false);
 assert.equal(stcPackages[0]!.publiclyPublishable, false);
 assert.equal(stcPackages[0]!.automaticStudentPublication, false);
-assert.deepEqual(stcPackages[0]!.cpIds, ["STC-CP-001", "STC-CP-002", "STC-CP-003"]);
+// The adapter now serves the exam-v2 bank: one selector per question type,
+// with the older checkpoints kept as groups.
+assert.deepEqual(stcPackages[0]!.cpIds, [
+  "STC-QL-001", "STC-QL-002", "STC-QL-003", "STC-QL-004", "STC-QL-005", "STC-QL-006", "STC-QL-007", "STC-QL-008", "STC-QL-009",
+]);
 
 const standardBatch = await reasoningV1QuestionStudioAdapter.generate({
   engineId: "reasoning-v1",
@@ -192,10 +196,11 @@ assert.equal(standardBatch.questions.length, 12);
 assert.ok(standardBatch.questions.every((question) => question.packageId === STC_001_V22_QUESTION_STUDIO_PACKAGE_ID));
 assert.ok(standardBatch.questions.every((question) => question.reviewOnly === true));
 assert.ok(standardBatch.questions.every((question) => question.questionBankWritable === false));
+assert.ok(standardBatch.questions.every((question) => question.integrationAuthority === "STC_001_EXAM_V2"));
 assert.ok(standardBatch.questions.every((question) =>
-  (question.validation as { independentProofVerified?: boolean } | undefined)?.independentProofVerified === true,
+  Number.isInteger(question.correctIndex) && Number(question.correctIndex) >= 0 && Number(question.correctIndex) < (question.options as unknown[]).length,
 ));
-assert.ok(standardBatch.questions.every((question) => String(question.stem).includes("ਕਥਨ:")));
+assert.ok(standardBatch.questions.every((question) => /ਕਥਨ:|ਗੱਦਾਂਸ਼:/u.test(String(question.stem))));
 assert.ok(standardBatch.questions.every((question) => !String(question.stem).includes("Statement:")));
 
 const cpBatch = await reasoningV1QuestionStudioAdapter.generate({

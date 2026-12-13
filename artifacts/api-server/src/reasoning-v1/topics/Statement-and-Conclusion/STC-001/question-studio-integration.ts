@@ -17,6 +17,9 @@ import {
   STC_001_V22_QUESTION_STUDIO_REVIEW_STATUS,
 } from "./question-studio-review-v2-2.ts";
 import { STC_QL_IDS, type StcDifficulty, type StcLocale, type StcQlId } from "./types.ts";
+import { generateStcExamV2Batch, STC_001_EXAM_V2_AUTHORITY, stcExamV2Studio } from "./exam-v2/stc-v2-question-studio.ts";
+import { STC_V2_CHECKPOINTS, STC_V2_QL_IDS } from "./exam-v2/stc-v2-render.ts";
+import { vxStudioPackageFields, vxStudioPackageMetadata } from "../../../shared/verbal-exam-v2/question-studio.ts";
 
 const lifecycle = QUESTION_STUDIO_STANDARD_REVIEW_ONLY_LIFECYCLE_V1;
 
@@ -218,7 +221,8 @@ function toStudioItem(
   };
 }
 
-export const STC_001_QUESTION_STUDIO_PACKAGE: QuestionStudioPackageDefinition = {
+/** The frozen v2.2 package definition, kept for its proofs; Question Studio now serves the exam-v2 package below. */
+export const STC_001_LEGACY_QUESTION_STUDIO_PACKAGE: QuestionStudioPackageDefinition = {
   engineId: "reasoning-v1",
   packageId: STC_001_V22_QUESTION_STUDIO_PACKAGE_ID,
   subject: "Reasoning Ability",
@@ -260,13 +264,38 @@ export const STC_001_QUESTION_STUDIO_PACKAGE: QuestionStudioPackageDefinition = 
   },
 };
 
+export const STC_001_QUESTION_STUDIO_PACKAGE: QuestionStudioPackageDefinition = {
+  engineId: "reasoning-v1",
+  packageId: STC_001_V22_QUESTION_STUDIO_PACKAGE_ID,
+  subject: "Reasoning Ability",
+  topic: "Reasoning",
+  subtopic: "Statement & Conclusion",
+  label: "Reasoning · Statement & Conclusion — STC-001",
+  enabled: true,
+  cpIds: [...STC_V2_QL_IDS],
+  ...vxStudioPackageFields(),
+  metadata: {
+    ...vxStudioPackageMetadata(stcExamV2Studio(STC_001_V22_QUESTION_STUDIO_PACKAGE_ID)),
+    registrationAuthorityId: STC_001_V22_QUESTION_STUDIO_REVIEW_AUTHORITY,
+    examV2Authority: STC_001_EXAM_V2_AUTHORITY,
+    permanentQlIds: [...STC_V2_QL_IDS],
+    permanentQlCount: STC_V2_QL_IDS.length,
+    checkpointGroups: Object.fromEntries(Object.entries(STC_V2_CHECKPOINTS).map(([cp, qls]) => [cp, [...qls]])),
+    legacyProfileSelectors: ["SSC_2X4", "PUNJAB_2X4", "SSC_3X4", "BANK_2X5", "BANK_3X5"],
+    previousChapterFreezeId: STC_001_CHAPTER_FREEZE_V2_2.freezeId,
+    bankingFiveWayEitherStatus: "RESTORED_FOR_COMPLEMENTARY_PAIRS",
+    publicReleaseAuthorized: false,
+    studentDeliveryAuthorized: false,
+  },
+};
+
 export function isStc001QuestionStudioRequest(request: QuestionStudioGenerationRequest): boolean {
   const packageId = text(request.packageId);
-  if (packageId) return packageId === STC_001_V22_QUESTION_STUDIO_PACKAGE_ID;
+  if (packageId) return packageId === STC_001_V22_QUESTION_STUDIO_PACKAGE_ID || packageId.toUpperCase() === "STC-001";
 
   const selectors = [request.patternId, request.canonicalProblemId, request.questionLanguageId]
     .map((value) => text(value).toUpperCase());
-  if (selectors.some((selector) => selector === "STC-001" || selector.startsWith("STC-CP-") || selector.startsWith("STC-QL-"))) {
+  if (selectors.some((selector) => selector === "STC-001" || selector.startsWith("STC-CP-") || selector.startsWith("STC-QL-") || selector.startsWith("STC-001~"))) {
     return true;
   }
 
@@ -278,7 +307,15 @@ export function isStc001QuestionStudioRequest(request: QuestionStudioGenerationR
     || subtopic.includes("statement and conclusion");
 }
 
+/** Question Studio serves STC-001 from the exam-v2 runtime (authored trilingual bank). */
 export function generateStc001QuestionStudioBatch(
+  request: QuestionStudioGenerationRequest,
+): QuestionStudioGenerationResult {
+  return generateStcExamV2Batch(STC_001_V22_QUESTION_STUDIO_PACKAGE_ID, request);
+}
+
+/** The frozen v2.2 source, kept for its proofs; Question Studio no longer serves it. */
+export function generateStc001LegacyQuestionStudioBatch(
   request: QuestionStudioGenerationRequest,
 ): QuestionStudioGenerationResult {
   if (request.runtimeMode && request.runtimeMode !== "review-only") {

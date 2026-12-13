@@ -34,9 +34,10 @@ export function nativeSourceHash(source:NativeReviewQuestion):string {
 const EXACT_NATIVE_REPLAY_PACKAGES = new Set([
   "TRG-001", "DIR-001", "CAE-001", "CAL-001", "OPS-001", "TSD-AUDIT-REVIEW", "TSD-002",
   "ARG-001", "reasoning-v1:sif-001:review-v1",
+  "STC-001-V2-2-SATURATED-REVIEW", "STA-001",
 ]);
-/** Statement & Inference, Statement & Arguments and Cause & Effect exam-v2 question ids. */
-const VERBAL_EXAM_V2_ITEM_ID = /^(SIF|ARG|CAE)-001~[A-Z0-9-]+~[A-Z0-9_]+~[0-9a-f]{8}$/;
+/** Statement & Inference, Statement & Arguments, Cause & Effect, Statement & Conclusion and Statement & Assumption exam-v2 question ids. */
+const VERBAL_EXAM_V2_ITEM_ID = /^(SIF|ARG|CAE|STC|STA)-001~[A-Z0-9-]+~[A-Z0-9_]+~[0-9a-f]{8}$/;
 
 export function supportsExactNativeReplay(packageId: unknown): boolean {
   return EXACT_NATIVE_REPLAY_PACKAGES.has(text(packageId));

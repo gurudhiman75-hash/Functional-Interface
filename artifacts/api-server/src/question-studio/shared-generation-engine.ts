@@ -42,6 +42,9 @@ import {
   type StaQuestionStudioProfileId,
   type StaQuestionStudioQlId,
 } from "../reasoning-v1/topics/Statement-and-Assumption/STA-001/question-studio-review";
+import { generateStaExamV2Batch, STA_001_EXAM_V2_AUTHORITY, staExamV2Studio } from "../reasoning-v1/topics/Statement-and-Assumption/STA-001/exam-v2/sta-v2-question-studio";
+import { STA_V2_CHECKPOINTS, STA_V2_FORMS, STA_V2_QL_IDS, STA_V2_QL_TITLES } from "../reasoning-v1/topics/Statement-and-Assumption/STA-001/exam-v2/sta-v2-render";
+import { vxStudioPackageFields, vxStudioPackageMetadata } from "../reasoning-v1/shared/verbal-exam-v2/question-studio";
 import type { WorCheckpointId } from "../reasoning-v1/topics/Word-Dictionary-Order/WOR-001/foundation/types";
 import {
   buildWor001QuestionStudioPayload,
@@ -124,8 +127,11 @@ export function isSta001QuestionStudioRequest(request: SharedQuestionStudioGener
   const checkpointId = normalizeSelector(request.cpId);
   const topic = normalizeSelector(request.topic);
   const subtopic = normalizeSelector(request.subtopic);
+  const itemSelectors = [request.patternId, request.canonicalProblemId, request.questionLanguageId]
+    .map((value) => String(value ?? "").trim().toUpperCase());
   return (
     packageId === "sta 001"
+    || itemSelectors.some((value) => value.startsWith("STA-001~"))
     || canonicalProblemId.startsWith("sta ql")
     || checkpointId.startsWith("sta cp")
     || subtopic === "statement assumption"
@@ -243,7 +249,52 @@ function orderedWorPrototypeIds(
     .map((prototype) => prototype.prototypeId);
 }
 
+/** Question Studio lists STA-001 from the exam-v2 runtime (authored trilingual bank). */
 function staPackageCapability() {
+  const studio = staExamV2Studio("STA-001");
+  return {
+    id: "STA-001",
+    packageId: "STA-001",
+    type: "reasoning-v1",
+    section: "Reasoning",
+    domain: "reasoning",
+    subject: "Reasoning Ability",
+    topic: "Reasoning",
+    subtopic: "Statement & Assumption",
+    name: "STA-001 Reasoning · Statement & Assumption",
+    label: "Reasoning · Statement & Assumption — STA-001",
+    generationDomain: "reasoning-v1",
+    enabled: true,
+    cpIds: Object.keys(STA_V2_CHECKPOINTS),
+    canonicalProblems: STA_V2_QL_IDS.map((qlId) => ({
+      id: qlId,
+      label: `${qlId} — ${STA_V2_QL_TITLES[qlId]}`,
+      checkpointId: Object.entries(STA_V2_CHECKPOINTS).find(([, qls]) => qls.includes(qlId))?.[0],
+    })),
+    presentationProfiles: STA_V2_FORMS.map((form) => ({
+      profileId: form.id,
+      label: form.title,
+      examFamily: form.profiles[0],
+      optionCount: form.optionCount,
+    })),
+    patternIds: STA_V2_FORMS.map((form) => form.id),
+    permanentQlCount: STA_V2_QL_IDS.length,
+    permanentQlIds: [...STA_V2_QL_IDS],
+    ...vxStudioPackageFields(),
+    reviewStatus: "EXAM_V2_REVIEW_REQUIRED",
+    reviewOnly: true,
+    examV2Authority: STA_001_EXAM_V2_AUTHORITY,
+    metadata: {
+      ...vxStudioPackageMetadata(studio),
+      checkpointGroups: Object.fromEntries(Object.entries(STA_V2_CHECKPOINTS).map(([cp, qls]) => [cp, [...qls]])),
+      legacyProfileSelectors: STA_001_QUESTION_STUDIO_REVIEW_PACKAGE.presentationProfiles.map((entry) => entry.profileId),
+      previousReleaseFreezeStatus: STA_001_QUESTION_STUDIO_REVIEW_PACKAGE.releaseFreezeStatus,
+    },
+  };
+}
+
+/** The frozen v4.1 package capability, kept for its proofs; Question Studio now lists the exam-v2 package above. */
+export function staLegacyPackageCapability() {
   const pkg = STA_001_QUESTION_STUDIO_REVIEW_PACKAGE;
   return {
     id: pkg.packageId,
@@ -401,7 +452,21 @@ export function listQuestionStudioPackages() {
   );
 }
 
+/** Question Studio serves STA-001 from the exam-v2 runtime; a checkpoint sent as cpId selects its question types. */
 async function generateSta001QuestionStudioQuestions(request: SharedQuestionStudioGenerationRequest) {
+  const cpId = String(request.cpId ?? "").trim();
+  const routed = { ...request } as SharedQuestionStudioGenerationRequest & Record<string, unknown>;
+  if (cpId) {
+    if (!routed.canonicalProblemId) routed.canonicalProblemId = cpId;
+    else if (!routed.questionLanguageId) routed.questionLanguageId = cpId;
+  }
+  // Without a seed each run gets a fresh batch, as before.
+  if (!String(routed.seed ?? "").trim()) routed.seed = `question-studio:STA-001:${Date.now()}:${Math.random().toString(36).slice(2)}`;
+  return generateStaExamV2Batch("STA-001", routed as any);
+}
+
+/** The frozen v4.1 source, kept for its proofs; Question Studio no longer serves it. */
+export async function generateSta001LegacyQuestionStudioQuestions(request: SharedQuestionStudioGenerationRequest) {
   const language = normalizeStaLanguage(request.language);
   const difficulty = normalizeStaDifficulty(request.difficulty);
   const profileId = normalizeStaProfile(request.patternId);

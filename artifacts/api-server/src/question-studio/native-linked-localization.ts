@@ -72,7 +72,8 @@ export async function nativeLocalizedQuestion(
     throw new Error("NATIVE_LOCALIZATION_SOURCE_IDENTITY_MISSING");
   }
 
-  // Statement & Inference, Statement & Arguments and Cause & Effect (exam-v2):
+  // Statement & Inference, Statement & Arguments, Cause & Effect, Statement &
+  // Conclusion and Statement & Assumption (exam-v2):
   // the question id fixes the whole question in every language.
   const itemId = string(payload.canonicalItemId);
   if (isVerbalExamV2ItemId(itemId)) return replayVerbalExamV2Question(itemId, cpId, language);
