@@ -47,6 +47,8 @@ jobs:
         run: pnpm install --frozen-lockfile
       - name: Prove BLR standard Question Studio integration
         run: pnpm dlx tsx@4.20.6 artifacts/api-server/src/reasoning-v1/topics/Blood-Relations/BLR-001/question-studio-standard-integration.test.ts
+      - name: Blood Relations exam-standard re-solve proof
+        run: pnpm dlx tsx@4.20.6 artifacts/api-server/src/reasoning-v1/topics/Blood-Relations/BLR-001/exam-v2/blr2-exam-standard.test.ts
       - name: Regress chapter source adapter
         run: pnpm dlx tsx@4.20.6 artifacts/api-server/src/reasoning-v1/topics/Blood-Relations/BLR-001/question-studio-chapter-adapter.test.ts
       - name: Regress CP-001 runtime
