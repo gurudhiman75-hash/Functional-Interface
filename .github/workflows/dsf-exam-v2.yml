@@ -11,7 +11,6 @@ on:
       - artifacts/api-server/src/question-studio/shared-generation-engine-sri.ts
       - artifacts/api-server/src/reasoning-v1/question-studio-review-registry.ts
       - artifacts/api-server/src/routes/admin-question-studio-data-sufficiency-current.ts
-      - .github/workflows/dsf-exam-v2.yml
   workflow_dispatch:
 
 permissions:
