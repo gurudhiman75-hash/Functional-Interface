@@ -1,0 +1,51 @@
+name: Validate DSF-001 Exam-Standard Runtime (exam-v2)
+
+on:
+  pull_request:
+    branches:
+      - New-main
+    types: [opened, reopened, synchronize, ready_for_review]
+    paths:
+      - artifacts/api-server/src/reasoning-v1/topics/Data-Sufficiency/DSF-001/exam-v2/**
+      - artifacts/api-server/src/reasoning-v1/topics/Data-Sufficiency/DSF-001/DSF-CP-017/**
+      - artifacts/api-server/src/question-studio/shared-generation-engine-sri.ts
+      - artifacts/api-server/src/reasoning-v1/question-studio-review-registry.ts
+      - artifacts/api-server/src/routes/admin-question-studio-data-sufficiency-current.ts
+      - .github/workflows/dsf-exam-v2.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dsf-exam-v2-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-dsf-exam-v2:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Enable pnpm
+        run: corepack enable
+
+      - name: Install locked workspace dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Bundle exam-v2 re-solve audit
+        run: >-
+          pnpm --dir artifacts/api-server exec esbuild
+          src/reasoning-v1/topics/Data-Sufficiency/DSF-001/exam-v2/exam-v2.test.ts
+          --bundle --platform=node --format=esm
+          --outfile=dist/reasoning-v1/dsf-exam-v2.test.mjs
+
+      - name: Run exam-v2 re-solve audit
+        run: node artifacts/api-server/dist/reasoning-v1/dsf-exam-v2.test.mjs
