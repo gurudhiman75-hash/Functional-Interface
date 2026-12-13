@@ -192,3 +192,33 @@ test("When repetitions count, compare exponent sums even if distinct counts disa
     assert.equal(composeNumberSystemExplanation({...input, answer: "B"}), null);
   }
 });
+
+test("HCF, LCM and division alternatives reach the paper in all three languages", async () => {
+  const templates = [
+    75, 76, 77, 78, 79, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 95, 97,
+    103, 104, 105, 107, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 121, 123,
+  ];
+  for (const n of templates) {
+    const questionLanguageId = "NUM-QL-" + String(n).padStart(3, "0");
+    const forms = { en: new Set<string>(), hi: new Set<string>(), pa: new Set<string>() };
+    for (const seed of ["a", "b", "c", "d", "e", "f"]) {
+      let reference: unknown;
+      for (const language of languages) {
+        const result = await generate({questionLanguageId, language, count: 1, seed, examProfile: "SSC_CGL_TIER_I"});
+        const q = result!.questions[0] as Record<string, any>;
+        const key = [q.sourceMathematicalState, q.correctIndex];
+        if (language === "en") reference = key;
+        else assert.deepEqual(key, reference, questionLanguageId);
+        assert.equal(q.options[q.correctIndex], q.answer);
+        assert.doesNotMatch(q.stem + q.explanation, /undefined|NaN|\[object Object\]/);
+        assert.ok(q.richExplanation.stepByStep.length);
+        const plain = q.explanation.replace(/\\\([\s\S]*?\\\)|\$[^$\n]+\$/g, "");
+        assert.doesNotMatch(plain, /\\[a-zA-Z]+/, questionLanguageId);
+        forms[language].add(q.stem.replace(/\d+/g, "#"));
+      }
+    }
+    for (const language of languages) {
+      assert.ok(forms[language].size >= 3, questionLanguageId + " " + language);
+    }
+  }
+});

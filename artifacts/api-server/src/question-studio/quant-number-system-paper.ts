@@ -105,58 +105,6 @@ function paperStem(n: number, s: Record<string, any>, original: string, l: NumLa
         ...rows,
       ].join("\n");
     }
-    case 79:
-      return t(
-        `Two positive integers have HCF ${s.hcf} and LCM ${s.lcm}. How many pairs are possible if the order of the numbers does not matter?`,
-        `दो धनात्मक पूर्णांकों का महत्तम समापवर्तक ${s.hcf} और लघुत्तम समापवर्त्य ${s.lcm} है। क्रम बदलने पर जोड़ा वही माना जाए, तो कितने जोड़े संभव हैं?`,
-        `ਦੋ ਧਨਾਤਮਕ ਪੂਰਨ ਅੰਕਾਂ ਦਾ ਮਹਾਨਤਮ ਸਾਂਝਾ ਭਾਜਕ ${s.hcf} ਤੇ ਲਘੁਤਮ ਸਾਂਝਾ ਗੁਣਜ ${s.lcm} ਹੈ। ਜੇ ਕ੍ਰਮ ਬਦਲਣ ’ਤੇ ਜੋੜਾ ਉਹੀ ਮੰਨਿਆ ਜਾਵੇ ਤਾਂ ਕਿੰਨੇ ਜੋੜੇ ਬਣ ਸਕਦੇ ਹਨ?`,
-      );
-    case 85: {
-      const values = list(s.numbers),
-        remainders = list(s.remainders);
-      return t(
-        `When ${values} are divided by the same number, the remainders are ${remainders}, respectively. What is the greatest possible divisor?`,
-        `${values} को एक ही संख्या से भाग देने पर क्रमशः ${remainders} शेष बचते हैं। सबसे बड़ा संभव भाजक क्या है?`,
-        `${values} ਨੂੰ ਇੱਕੋ ਸੰਖਿਆ ਨਾਲ ਭਾਗ ਦੇਣ ’ਤੇ ਕ੍ਰਮਵਾਰ ${remainders} ਬਾਕੀ ਬਚਦੇ ਹਨ। ਸਭ ਤੋਂ ਵੱਡਾ ਸੰਭਵ ਭਾਜਕ ਕਿਹੜਾ ਹੈ?`,
-      );
-    }
-    case 86: {
-      const max = Math.max(...s.divisors),
-        by = list(s.divisors),
-        rem = s.commonRemainder;
-      return t(
-        `What is the smallest integer greater than ${max} that leaves a remainder of ${rem} when divided by each of ${by}?`,
-        `${max} से बड़ी वह सबसे छोटी संख्या कौन-सी है जिसे ${by} में से हर एक से भाग देने पर ${rem} शेष बचे?`,
-        `${max} ਤੋਂ ਵੱਡੀ ਸਭ ਤੋਂ ਛੋਟੀ ਸੰਖਿਆ ਕਿਹੜੀ ਹੈ ਜਿਸ ਨੂੰ ${by} ਵਿੱਚੋਂ ਹਰੇਕ ਨਾਲ ਭਾਗ ਦੇਣ ’ਤੇ ${rem} ਬਾਕੀ ਬਚੇ?`,
-      );
-    }
-    case 97: {
-      if (s.caseletMode !== "EVENT") break;
-      const times = list(s.intervals);
-      return t(
-        `Three lights flash at intervals of ${times} seconds, respectively. They flash together now. How many more times will they flash together in the next ${s.duration} seconds?`,
-        `तीन बत्तियाँ क्रमशः ${times} सेकंड के अंतराल पर चमकती हैं। अभी तीनों एक साथ चमकी हैं। अगले ${s.duration} सेकंड में ये कितनी बार फिर एक साथ चमकेंगी?`,
-        `ਤਿੰਨ ਬੱਤੀਆਂ ਕ੍ਰਮਵਾਰ ${times} ਸਕਿੰਟਾਂ ਦੇ ਵਕਫ਼ੇ ਨਾਲ ਚਮਕਦੀਆਂ ਹਨ। ਹੁਣੇ ਤਿੰਨੋਂ ਇਕੱਠੀਆਂ ਚਮਕੀਆਂ ਹਨ। ਅਗਲੇ ${s.duration} ਸਕਿੰਟਾਂ ਵਿੱਚ ਇਹ ਹੋਰ ਕਿੰਨੀ ਵਾਰ ਇਕੱਠੀਆਂ ਚਮਕਣਗੀਆਂ?`,
-      );
-    }
-    case 112:
-      return t(
-        `Which integer from ${s.lower} to ${s.upper}, inclusive, leaves a remainder of ${s.remainder} when divided by ${s.divisor}?`,
-        `${s.lower} से ${s.upper} तक किस पूर्णांक को ${s.divisor} से भाग देने पर ${s.remainder} शेष बचता है?`,
-        `${s.lower} ਤੋਂ ${s.upper} ਤੱਕ ਕਿਹੜੇ ਪੂਰਨ ਅੰਕ ਨੂੰ ${s.divisor} ਨਾਲ ਭਾਗ ਦੇਣ ’ਤੇ ${s.remainder} ਬਾਕੀ ਬਚਦਾ ਹੈ?`,
-      );
-    case 114:
-      return t(
-        `A student divides ${s.dividend} by ${s.divisor} and gets a quotient of ${s.quotient} and a remainder of ${s.remainder}. Which statement about this result is correct?`,
-        `एक विद्यार्थी ने ${s.dividend} को ${s.divisor} से भाग देकर भागफल ${s.quotient} और शेष ${s.remainder} लिखा। इस उत्तर के बारे में कौन-सा कथन सही है?`,
-        `ਇੱਕ ਵਿਦਿਆਰਥੀ ਨੇ ${s.dividend} ਨੂੰ ${s.divisor} ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਭਾਗਫਲ ${s.quotient} ਤੇ ਬਾਕੀ ${s.remainder} ਲਿਖਿਆ। ਇਸ ਜਵਾਬ ਬਾਰੇ ਕਿਹੜਾ ਕਥਨ ਸਹੀ ਹੈ?`,
-      );
-    case 116:
-      return t(
-        `What are the quotient and remainder when ${s.dividend} is divided by ${s.divisor}?`,
-        `${s.dividend} को ${s.divisor} से भाग देने पर भागफल और शेष क्या होंगे?`,
-        `${s.dividend} ਨੂੰ ${s.divisor} ਨਾਲ ਭਾਗ ਦੇਣ ’ਤੇ ਭਾਗਫਲ ਤੇ ਬਾਕੀ ਕਿੰਨੇ ਹੋਣਗੇ?`,
-      );
     case 122: {
       const remainders = s.remainders.join(", ");
       return t(

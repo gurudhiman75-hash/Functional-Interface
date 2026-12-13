@@ -1,3 +1,5 @@
+import { divisionStem } from "./division-stems";
+
 // A single choice of problem setting for English and both native renderings.
 // Return undefined for the original direct question or an unrelated template.
 export function examStem(
@@ -9,6 +11,9 @@ export function examStem(
   const s = state as Record<string, any>;
   const n = Number(ql.slice(-3));
   const form = (Math.imul(seed ^ 0x61c88647, 0x9e3779b1) >>> 0) % 3;
+  if ((n >= 75 && n <= 97) || (n >= 103 && n <= 123)) {
+    return divisionStem(n, s, form, locale);
+  }
   if (form === 0) return;
   const t = (en: string, hi: string, pa: string) =>
     locale === "hi-IN" ? hi : locale === "pa-IN" ? pa : en;
