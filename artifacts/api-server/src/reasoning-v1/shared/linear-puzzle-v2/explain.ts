@@ -1,6 +1,6 @@
-import { groupCount, itemClass, isVertical, type ItemId, type Lang } from "./model.ts";
-import type { Puzzle, Step } from "./puzzle.ts";
-import type { Case } from "./solver.ts";
+import { groupCount, itemClass, isVertical, type ItemId, type Lang } from "./model";
+import type { Puzzle, Step } from "./puzzle";
+import type { Case } from "./solver";
 import {
   L3of as L,
   atSentence,
@@ -15,7 +15,7 @@ import {
   soPrefix,
   vacantSentence,
   vacantWord,
-} from "./text.ts";
+} from "./text";
 
 // Explanations follow the order a student would use: a fixed clue first,
 // cases drawn when a clue allows more than one place, cases ruled out by

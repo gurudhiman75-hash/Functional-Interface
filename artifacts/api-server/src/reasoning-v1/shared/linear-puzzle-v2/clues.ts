@@ -8,7 +8,7 @@ import {
   type Difficulty,
   type Frame,
   type ItemId,
-} from "./model.ts";
+} from "./model";
 
 // Positions are indices 0..size-1. Linear frames: 0 is the bottom / the
 // earliest. FLAT frames: group = floor (0 = floor 1), sub = flat (0 = west).

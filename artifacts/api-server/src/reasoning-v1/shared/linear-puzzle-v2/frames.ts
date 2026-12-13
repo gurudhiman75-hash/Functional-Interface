@@ -1,4 +1,4 @@
-import { FLAT_LETTERS, MONTHS, Rng, SESSIONS, WEEKDAYS, type Frame, type L3 } from "./model.ts";
+import { FLAT_LETTERS, MONTHS, Rng, SESSIONS, WEEKDAYS, type Frame, type L3 } from "./model";
 
 // Frame builders for the puzzle families exams use.
 

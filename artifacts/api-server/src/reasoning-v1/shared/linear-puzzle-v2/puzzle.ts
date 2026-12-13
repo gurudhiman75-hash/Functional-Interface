@@ -1,6 +1,6 @@
-import { candidateClues, clueItems, clueKey, clueTrue, defaultProfile, type Clue, type ClueProfile, type ClueType, type Weighted } from "./clues.ts";
-import { Rng, itemClass, type AttributeDef, type Difficulty, type Frame, type ItemId, type L3 } from "./model.ts";
-import { expand, type Case, Universe } from "./solver.ts";
+import { candidateClues, clueItems, clueKey, clueTrue, defaultProfile, type Clue, type ClueProfile, type ClueType, type Weighted } from "./clues";
+import { Rng, itemClass, type AttributeDef, type Difficulty, type Frame, type ItemId, type L3 } from "./model";
+import { expand, type Case, Universe } from "./solver";
 
 // A puzzle is built so that a student can solve it the way exam books
 // teach: start from a fixed clue, keep at most three cases open, rule cases

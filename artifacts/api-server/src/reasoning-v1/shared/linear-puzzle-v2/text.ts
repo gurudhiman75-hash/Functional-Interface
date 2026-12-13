@@ -1,4 +1,4 @@
-import type { Clue } from "./clues.ts";
+import type { Clue } from "./clues";
 import {
   groupCount,
   groupOf,
@@ -15,8 +15,8 @@ import {
   type ItemId,
   type L3,
   type Lang,
-} from "./model.ts";
-import type { Puzzle } from "./puzzle.ts";
+} from "./model";
+import type { Puzzle } from "./puzzle";
 
 // Every sentence is written separately for English, Hindi and Punjabi.
 // Hindi and Punjabi use honorific plural verbs for persons (रहते हैं,

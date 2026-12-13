@@ -1,9 +1,9 @@
-import { explanationLines } from "./explain.ts";
-import { BOX_LETTERS, CITIES, COLOURS, LANGS, PERSON_NAMES, Rng, SPORTS, SUBJECTS, type AttributeDef, type Difficulty, type Frame, type L3, type Lang } from "./model.ts";
-import { boxFrame, dayFrame, daySlotFrame, flatFrame, floorFrame, monthDateFrame, monthFrame, yearFrame } from "./frames.ts";
-import { generatePuzzle, type Puzzle } from "./puzzle.ts";
-import { buildQuerySet, type Query, type QueryKind } from "./queries.ts";
-import { L3of, clueSentence, cluesHeading, setupText } from "./text.ts";
+import { explanationLines } from "./explain";
+import { BOX_LETTERS, CITIES, COLOURS, LANGS, PERSON_NAMES, Rng, SPORTS, SUBJECTS, type AttributeDef, type Difficulty, type Frame, type L3, type Lang } from "./model";
+import { boxFrame, dayFrame, daySlotFrame, flatFrame, floorFrame, monthDateFrame, monthFrame, yearFrame } from "./frames";
+import { generatePuzzle, type Puzzle } from "./puzzle";
+import { buildQuerySet, type Query, type QueryKind } from "./queries";
+import { L3of, clueSentence, cluesHeading, setupText } from "./text";
 
 // One arrangement (a caselet) with four questions on it, written in
 // English, Hindi and Punjabi. Used by the floor puzzle chapter (FLR) and the

@@ -1,0 +1,49 @@
+name: Validate floor and arrangement puzzles
+
+on:
+  pull_request:
+    branches: [New-main]
+    paths:
+      - "artifacts/api-server/src/reasoning-v1/shared/linear-puzzle-v2/**"
+      - "artifacts/api-server/src/reasoning-v1/topics/Floor-and-Flat-Arrangement/**"
+      - "artifacts/api-server/src/reasoning-v1/topics/Logic-Puzzles/**"
+      - ".github/workflows/reasoning-puzzles-exam-standard.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: puzzles-exam-standard-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  puzzle-proofs:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: corepack enable
+      - run: pnpm install --frozen-lockfile
+      - name: Bundle puzzle re-solve proof
+        run: >-
+          pnpm --dir artifacts/api-server exec esbuild
+          src/reasoning-v1/shared/linear-puzzle-v2/linear-puzzle-v2-exam-standard.test.ts
+          --bundle --platform=node --format=esm
+          --outfile=dist/reasoning-v1/linear-puzzle-v2-exam-standard.test.mjs
+      - name: Re-solve every puzzle from its printed text
+        env:
+          LINEAR_PUZZLE_SEEDS: "25"
+        run: node artifacts/api-server/dist/reasoning-v1/linear-puzzle-v2-exam-standard.test.mjs
+      - name: Bundle FLR-001 chapter proof
+        run: >-
+          pnpm --dir artifacts/api-server exec esbuild
+          src/reasoning-v1/topics/Floor-and-Flat-Arrangement/FLR-001/flr-001-standalone-closure.test.ts
+          --bundle --platform=node --format=esm
+          --outfile=dist/reasoning-v1/flr-001-standalone-closure.test.mjs
+      - name: Run FLR-001 chapter proof
+        run: node artifacts/api-server/dist/reasoning-v1/flr-001-standalone-closure.test.mjs
+      - name: Check patch whitespace
+        run: git diff --check

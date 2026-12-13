@@ -15,8 +15,8 @@
 //     placeholders.
 
 import assert from "node:assert/strict";
-import { generateCaselet, LAYOUTS, type Caselet, type LayoutKey } from "./index.ts";
-import { groupOf, subOf, type Difficulty } from "./model.ts";
+import { generateCaselet, LAYOUTS, type Caselet, type LayoutKey } from "./index";
+import { groupOf, subOf, type Difficulty } from "./model";
 
 // ---------------------------------------------------------------------------
 // Words and numbers as printed

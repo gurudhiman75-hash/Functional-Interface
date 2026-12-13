@@ -1,5 +1,5 @@
-import { clueItems, clueTrue, type Clue } from "./clues.ts";
-import { itemClass, type Frame, type ItemId } from "./model.ts";
+import { clueItems, clueTrue, type Clue } from "./clues";
+import { itemClass, type Frame, type ItemId } from "./model";
 
 /** A (partial) placement: position per item index, -1 when not placed. */
 export type Case = Int16Array;

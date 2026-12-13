@@ -1,7 +1,7 @@
-import { ageAt } from "./clues.ts";
-import { LANGS, Rng, countOption, groupOf, itemClass, numWord, ordMascObl, subOf, type ItemId, type L3, type Lang } from "./model.ts";
-import type { Puzzle } from "./puzzle.ts";
-import { L3of as L, atSentence, cap, catOf, clueSentence, familyText, label, linkSentence, posName, ref, vacantSentence } from "./text.ts";
+import { ageAt } from "./clues";
+import { LANGS, Rng, countOption, groupOf, itemClass, numWord, ordMascObl, subOf, type ItemId, type L3, type Lang } from "./model";
+import type { Puzzle } from "./puzzle";
+import { L3of as L, atSentence, cap, catOf, clueSentence, familyText, label, linkSentence, posName, ref, vacantSentence } from "./text";
 
 // Questions asked on a solved arrangement. Every question has four options
 // and exactly one of them is right in the hidden arrangement; the answer
