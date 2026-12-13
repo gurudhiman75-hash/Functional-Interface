@@ -37,6 +37,8 @@ import { generateNumCp013Permanent } from "./NUM-002/NUM-CP-013/permanent-runtim
 import { NUM_CP014_PERMANENT_QL_IDS } from "./NUM-002/NUM-CP-014/permanent-allocation";
 import { generateNumCp014Permanent } from "./NUM-002/NUM-CP-014/permanent-runtime";
 
+import { buildNumCp015Package, NUM_CP015_QL_IDS } from "./NUM-002/NUM-CP-015/question-studio-integration";
+
 const SEEDS_PER_QL = 32;
 const MACHINE_STEM_PATTERNS = [
   /\bcalculate the answer\b/iu,
@@ -193,15 +195,20 @@ const SPECS: readonly GeneratorSpec[] = [
   { cpId: "NUM-CP-012", packageId: "NUM-002", qlIds: NUM_CP012_PERMANENT_QL_IDS, generate: (qlId, seed) => generateNumCp012Permanent(qlId, seed) },
   { cpId: "NUM-CP-013", packageId: "NUM-002", qlIds: NUM_CP013_PERMANENT_QL_IDS, generate: (qlId, seed) => generateNumCp013Permanent(qlId, seed) },
   { cpId: "NUM-CP-014", packageId: "NUM-002", qlIds: NUM_CP014_PERMANENT_QL_IDS, generate: (qlId, seed) => generateNumCp014Permanent(qlId, seed) },
+  { cpId: "NUM-CP-015", packageId: "NUM-002", qlIds: NUM_CP015_QL_IDS, generate: (qlId, seed) => {
+    const item = buildNumCp015Package(qlId as typeof NUM_CP015_QL_IDS[number], "en", String(seed));
+    return { packageId: "NUM-002", permanentQlId: qlId, stem: item.b.stem, hiddenState: item.b.state,
+      options: item.opts, correctIndex: item.correctIndex, canonicalAnswer: item.ans, explanation: item.lines.join("\n") };
+  }},
 ];
 
-assert.equal(SPECS.length, 14, "Number System checkpoint generator count drifted.");
-assert.equal(NUMBER_SYSTEM_FINAL_CHECKPOINT_ALLOCATIONS.length, 14, "Final checkpoint authority must contain 14 checkpoints.");
-assert.equal(NUMBER_SYSTEM_FINAL_PERMANENT_QL_RANGE.count, 253, "Final permanent QL count must remain 253.");
+assert.equal(SPECS.length, 15, "Number System checkpoint generator count drifted.");
+assert.equal(NUMBER_SYSTEM_FINAL_CHECKPOINT_ALLOCATIONS.length, 15, "Final checkpoint authority must contain 15 checkpoints.");
+assert.equal(NUMBER_SYSTEM_FINAL_PERMANENT_QL_RANGE.count, 259, "Final permanent QL count must remain 259.");
 
 const runtimeQlIds = SPECS.flatMap((spec) => spec.qlIds.map(String));
-assert.equal(runtimeQlIds.length, 253, "Runtime allocation does not cover 253 permanent QLs.");
-assert.equal(new Set(runtimeQlIds).size, 253, "Runtime allocation contains duplicate QL identities.");
+assert.equal(runtimeQlIds.length, 259, "Runtime allocation does not cover 259 permanent QLs.");
+assert.equal(new Set(runtimeQlIds).size, 259, "Runtime allocation contains duplicate QL identities.");
 assert.deepEqual(
   [...runtimeQlIds].sort(),
   [...NUMBER_SYSTEM_FINAL_PERMANENT_QL_IDS].map(String).sort(),

@@ -10,6 +10,8 @@ import {
   listSifBankingThreeInferenceAuthorities,
   SIF_BANKING_THREE_INFERENCE_PROFILE_ID,
 } from "./banking-three-inference.ts";
+import { generateSifExamV2Batch, SIF_001_EXAM_V2_AUTHORITY, sifExamV2Studio } from "./exam-v2/sif-v2-question-studio.ts";
+import { vxStudioPackageFields, vxStudioPackageMetadata } from "../../../shared/verbal-exam-v2/question-studio.ts";
 
 const lifecycle = QUESTION_STUDIO_STANDARD_REVIEW_ONLY_LIFECYCLE_V1;
 const cpIds = [...SIF_CP_IDS];
@@ -208,34 +210,15 @@ export const SIF_001_QUESTION_STUDIO_PACKAGE: QuestionStudioPackageDefinition = 
   label: "Reasoning · Statement & Inference — SIF-001",
   enabled: true,
   cpIds,
-  supportedLanguages: ["en", "hi", "pa"],
-  supportedDifficulties: ["Easy", "Medium", "Hard"],
-  difficultyFilterSupported: true,
-  runtimeMode: "review-only",
-  supportedRuntimeModes: ["review-only"],
-  lifecycleId: lifecycle.lifecycleId,
-  lifecycleStage: lifecycle.stage,
-  reviewSurfaceRequired: lifecycle.reviewSurfaceRequired,
-  manualApprovalRequired: lifecycle.manualApprovalRequired,
-  questionBankStatus: lifecycle.questionBankStatus,
-  questionBankWritable: lifecycle.questionBankWritable,
-  questionBankAcceptanceMode: lifecycle.questionBankAcceptanceMode ?? undefined,
-  questionBankAcceptanceAuthority: lifecycle.questionBankAcceptanceAuthority,
-  testEligibility: lifecycle.testEligibility,
-  testEligible: lifecycle.testEligible,
-  mockTestEligible: lifecycle.mockTestEligible,
-  publiclyPublishable: lifecycle.publiclyPublishable,
-  automaticStudentPublication: lifecycle.automaticStudentPublication,
-  productionReleaseAuthorized: lifecycle.productionReleaseAuthorized,
+  ...vxStudioPackageFields(),
   metadata: {
-    chapterId: "SIF-001",
-    chapterFreezeId: SIF_001_CHAPTER_FREEZE_V1.freezeId,
+    ...vxStudioPackageMetadata(sifExamV2Studio(SIF_001_QUESTION_STUDIO_PACKAGE_ID)),
     registrationAuthorityId: SIF_001_QUESTION_STUDIO_REVIEW_AUTHORITY,
-    reviewStatus: SIF_001_QUESTION_STUDIO_REVIEW_STATUS,
-    reviewOnly: true,
     reviewRunPersistenceAllowed: lifecycle.reviewRunPersistenceAllowed,
     canonicalQuestionPersistenceAllowed: lifecycle.canonicalQuestionPersistenceAllowed,
-    multilingualFrozen: true,
+    bankingThreeInferenceSelector: SIF_BANKING_THREE_INFERENCE_PROFILE_ID,
+    previousSourceFreezeId: SIF_001_CHAPTER_FREEZE_V1.freezeId,
+    examV2Authority: SIF_001_EXAM_V2_AUTHORITY,
   },
 };
 
@@ -245,7 +228,7 @@ export function isSif001QuestionStudioRequest(request: QuestionStudioGenerationR
 
   const selectors = [request.patternId, request.canonicalProblemId, request.questionLanguageId]
     .map((value) => text(value).toUpperCase());
-  if (selectors.some((selector) => selector.startsWith("SIF-CP"))) return true;
+  if (selectors.some((selector) => selector.startsWith("SIF-CP") || selector.startsWith("SIF-001~") || selector === SIF_BANKING_THREE_INFERENCE_PROFILE_ID)) return true;
 
   const topic = text(request.topic).toLowerCase();
   const subtopic = text(request.subtopic).toLowerCase();
@@ -255,7 +238,15 @@ export function isSif001QuestionStudioRequest(request: QuestionStudioGenerationR
     || subtopic.includes("statement and inference");
 }
 
+/** Question Studio serves SIF-001 from the exam-v2 runtime (authored trilingual bank). */
 export function generateSif001QuestionStudioBatch(
+  request: QuestionStudioGenerationRequest,
+): QuestionStudioGenerationResult {
+  return generateSifExamV2Batch(SIF_001_QUESTION_STUDIO_PACKAGE_ID, request);
+}
+
+/** The frozen pre-exam-v2 source, kept for its freeze proofs; Question Studio no longer serves it. */
+export function generateSif001LegacyQuestionStudioBatch(
   request: QuestionStudioGenerationRequest,
 ): QuestionStudioGenerationResult {
   if (request.runtimeMode && request.runtimeMode !== "review-only") {

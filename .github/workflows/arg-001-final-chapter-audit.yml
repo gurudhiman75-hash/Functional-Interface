@@ -7,6 +7,7 @@ on:
     types: [opened, reopened, synchronize]
     paths:
       - artifacts/api-server/src/reasoning-v1/topics/Statement-and-Arguments/ARG-001/**
+      - artifacts/api-server/src/reasoning-v1/shared/verbal-exam-v2/**
       - artifacts/api-server/src/routes/admin-question-studio-arguments-cp015.ts
       - artifacts/api-server/src/routes/admin-question-studio-registry.ts
   workflow_dispatch:
@@ -46,10 +47,10 @@ jobs:
             node dist/${file%.ts}.mjs
           done
 
-      - name: Post-closure answer and standard-adapter proofs
+      - name: Post-closure answer, standard-adapter and exam-standard proofs
         working-directory: artifacts/api-server
         run: |
-          for file in arg-001-post-closure-audit-20261004.test.ts arg-001-post-closure-question-studio-integration.test.ts; do
+          for file in arg-001-post-closure-audit-20261004.test.ts arg-001-post-closure-question-studio-integration.test.ts exam-v2/arg-v2-exam-standard.test.ts; do
             pnpm exec esbuild src/reasoning-v1/topics/Statement-and-Arguments/ARG-001/$file --bundle --platform=node --format=esm --outfile=dist/${file%.ts}.mjs
             node dist/${file%.ts}.mjs
           done

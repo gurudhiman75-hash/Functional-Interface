@@ -1,3 +1,4 @@
+import { examStem } from "../../../exam-stems";
 import type { NumCp004PermanentQlId } from "../permanent/allocation";
 import { runNumCp004EditorialV2ReviewFinal } from "../permanent/editorial-v2-review-final";
 import type { NumCp004EditorialV2Question } from "../permanent/editorial-v2";
@@ -376,7 +377,7 @@ function localizeQuestion(
     ...source,
     locale,
     language,
-    stem: localizeStem(qlId, source.stem, language),
+    stem: examStem(qlId, source.seed, source.hiddenState, locale) ?? localizeStem(qlId, source.stem, language),
     options: Object.freeze(options),
     answer,
     canonicalAnswer: answer,

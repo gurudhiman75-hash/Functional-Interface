@@ -1,69 +1,65 @@
 import assert from "node:assert/strict";
 
 import { reasoningV1QuestionStudioAdapter } from "../../../../question-studio/engines/reasoning-v1-adapter.ts";
-import {
-  ARG_CP015_POST_CLOSURE_ANSWER_PROOF_AUTHORITY,
-  assertArgCp015FinalAnswerIntegrity,
-} from "./cp015-post-closure-answer-proof.ts";
+import { ARG_001_EXAM_V2_AUTHORITY } from "./exam-v2/arg-v2-question-studio.ts";
+import { ARG_V2_QL_IDS } from "./exam-v2/arg-v2-render.ts";
 import {
   ARG_001_STANDARD_ADAPTER_AUTHORITY,
   ARG_001_STANDARD_PACKAGE_ID,
   ARG_001_STANDARD_QUESTION_STUDIO_PACKAGE,
 } from "./question-studio-integration.ts";
 
+// Question Studio serves ARG-001 from the exam-v2 bank (exam-v2/arg-v2-render.ts).
+// Every question stays review-only until it has been reviewed.
 const packages = reasoningV1QuestionStudioAdapter.listPackages();
 const argPackages = packages.filter((pkg) => pkg.packageId === ARG_001_STANDARD_PACKAGE_ID);
 assert.equal(argPackages.length, 1, "ARG-001 must be exposed exactly once by the standard reasoning adapter");
-assert.equal(ARG_001_STANDARD_QUESTION_STUDIO_PACKAGE.engineId, "reasoning-v1");
-assert.equal(ARG_001_STANDARD_QUESTION_STUDIO_PACKAGE.questionBankWritable, true);
-assert.equal(ARG_001_STANDARD_QUESTION_STUDIO_PACKAGE.questionBankAcceptanceMode, "BANK_ONLY");
-assert.equal(ARG_001_STANDARD_QUESTION_STUDIO_PACKAGE.testEligible, true);
-assert.equal(ARG_001_STANDARD_QUESTION_STUDIO_PACKAGE.mockTestEligible, true);
+const listed = argPackages[0]!;
+assert.equal(listed.engineId, "reasoning-v1");
+assert.deepEqual(listed.cpIds, [...ARG_V2_QL_IDS]);
+assert.deepEqual(listed.supportedLanguages, ["en", "hi", "pa"]);
+assert.equal(listed.lifecycleStage, "REVIEW_ONLY");
+assert.equal(ARG_001_STANDARD_QUESTION_STUDIO_PACKAGE.questionBankWritable, false);
+assert.equal(ARG_001_STANDARD_QUESTION_STUDIO_PACKAGE.testEligible, false);
+assert.equal(ARG_001_STANDARD_QUESTION_STUDIO_PACKAGE.mockTestEligible, false);
 assert.equal(ARG_001_STANDARD_QUESTION_STUDIO_PACKAGE.publiclyPublishable, false);
-assert.equal(ARG_001_STANDARD_QUESTION_STUDIO_PACKAGE.automaticStudentPublication, false);
-assert.equal(ARG_001_STANDARD_QUESTION_STUDIO_PACKAGE.productionReleaseAuthorized, false);
+assert.equal(ARG_001_STANDARD_QUESTION_STUDIO_PACKAGE.metadata?.examV2Authority, ARG_001_EXAM_V2_AUTHORITY);
+assert.equal(ARG_001_STANDARD_QUESTION_STUDIO_PACKAGE.metadata?.registrationAuthorityId, ARG_001_STANDARD_ADAPTER_AUTHORITY);
 
 async function proveBatch(request: Parameters<typeof reasoningV1QuestionStudioAdapter.generate>[0], expected: {
-  qlId: string;
+  count: number;
+  qlId?: string;
   language: string;
-  profile?: string;
-  argumentCount?: number;
-  optionCount?: number;
+  formId?: string;
+  optionCount?: 4 | 5;
 }) {
   const result = await reasoningV1QuestionStudioAdapter.generate(request);
-  assert.ok(result.questions.length > 0);
+  assert.equal(result.questions.length, expected.count);
   assert.equal(result.generationContext?.engineId, "reasoning-v1");
   assert.equal(result.generationContext?.packageId, "ARG-001");
-  assert.equal(result.generationContext?.standardAdapterAuthority, ARG_001_STANDARD_ADAPTER_AUTHORITY);
-  assert.equal(result.generationContext?.questionBankWritable, true);
-  assert.equal(result.generationContext?.testEligible, true);
-  assert.equal(result.generationContext?.mockTestEligible, true);
+  assert.equal(result.generationContext?.questionBankWritable, false);
+  assert.equal(result.generationContext?.testEligible, false);
   assert.equal(result.generationContext?.publiclyPublishable, false);
-  assert.equal(result.generationContext?.publicReleaseAuthorized, false);
-  assert.equal(result.generationContext?.studentDeliveryAuthorized, false);
-  assert.equal(result.generationContext?.automaticStudentPublication, false);
-  assert.equal(
-    result.generationContext?.postClosureAnswerProofAuthority,
-    ARG_CP015_POST_CLOSURE_ANSWER_PROOF_AUTHORITY,
-  );
-  assert.equal(result.generationContext?.postClosureAnswerProofVerified, true);
+  assert.equal(new Set(result.questions.map((question) => question.sourceAuthorityId)).size, expected.count);
 
   for (const raw of result.questions) {
     const question = raw as Readonly<Record<string, any>>;
-    assert.equal(question.qlId, expected.qlId);
+    if (expected.qlId) assert.equal(question.qlId, expected.qlId);
+    assert.ok((ARG_V2_QL_IDS as readonly string[]).includes(question.qlId));
+    assert.equal(question.cpId, question.qlId);
     assert.equal(question.language, expected.language);
-    assert.equal(question.checkpointId, "ARG-CP-015");
-    assert.equal(question.questionBankWritable, true);
-    assert.equal(question.testEligible, true);
-    assert.equal(question.mockTestEligible, true);
+    assert.equal(question.lifecycleStage, "REVIEW_ONLY");
+    assert.equal(question.reviewOnly, true);
+    assert.equal(question.questionBankWritable, false);
+    assert.equal(question.testEligible, false);
+    assert.equal(question.mockTestEligible, false);
     assert.equal(question.publiclyPublishable, false);
-    assert.equal(question.publicReleaseAuthorized, false);
-    assert.equal(question.studentDeliveryAuthorized, false);
-    assert.equal(question.automaticStudentPublication, false);
-    if (expected.profile) assert.equal(question.examProfile, expected.profile);
-    if (expected.argumentCount !== undefined) assert.equal(question.arguments.length, expected.argumentCount);
-    if (expected.optionCount !== undefined) assert.equal(question.options.length, expected.optionCount);
-    assertArgCp015FinalAnswerIntegrity(question);
+    if (expected.formId) assert.equal(question.format, expected.formId);
+    const optionCount = question.options.length;
+    if (expected.optionCount) assert.equal(optionCount, expected.optionCount);
+    else assert.ok(optionCount === 4 || optionCount === 5);
+    assert.ok(Number.isInteger(question.correctIndex) && question.correctIndex >= 0 && question.correctIndex < optionCount);
+    assert.ok(String(question.explanation).trim().length > 0);
   }
   return result;
 }
@@ -72,45 +68,35 @@ await proveBatch({
   packageId: "ARG-001",
   canonicalProblemId: "ARG-QL-001",
   language: "en",
-  difficulty: "Easy",
   count: 3,
   seed: "arg-standard-core",
-}, {
-  qlId: "ARG-QL-001",
-  language: "en",
-});
+}, { count: 3, qlId: "ARG-QL-001", language: "en" });
 
 await proveBatch({
   packageId: "ARG-001",
   canonicalProblemId: "ARG-QL-006",
   examProfile: "BANKING_COMBO_3X5",
   language: "pa",
-  difficulty: "Hard",
   count: 3,
   seed: "arg-standard-banking-combo",
-}, {
-  qlId: "ARG-QL-006",
-  language: "pa",
-  profile: "BANKING_COMBO_3X5",
-  argumentCount: 3,
-  optionCount: 5,
-});
+}, { count: 3, qlId: "ARG-QL-006", language: "pa", formId: "ARG_THREE_BANK", optionCount: 5 });
+
+// SSC and state papers print four options; banking papers print five.
+await proveBatch({
+  packageId: "ARG-001",
+  exam: "Punjab PSSSB",
+  language: "hi",
+  count: 6,
+  seed: "arg-standard-punjab",
+}, { count: 6, language: "hi", optionCount: 4 });
 
 await proveBatch({
   packageId: "ARG-001",
-  canonicalProblemId: "ARG-QL-003",
-  exam: "Punjab PSSSB",
-  language: "hi",
-  difficulty: "Medium",
-  count: 2,
-  seed: "arg-standard-punjab",
-}, {
-  qlId: "ARG-QL-003",
-  language: "hi",
-  profile: "SSC_RECENT_2X4",
-  argumentCount: 2,
-  optionCount: 4,
-});
+  exam: "IBPS PO",
+  language: "en",
+  count: 6,
+  seed: "arg-standard-ibps",
+}, { count: 6, language: "en", optionCount: 5 });
 
 await assert.rejects(
   () => reasoningV1QuestionStudioAdapter.generate({
@@ -119,21 +105,14 @@ await assert.rejects(
     language: "en",
     count: 1,
   }),
-  /Unknown ARG-001 QL selector/i,
+  /Unknown ARG-001 selector/i,
 );
 
 console.log(JSON.stringify({
-  status: "PASS_ARG_001_STANDARD_QUESTION_STUDIO_POST_CLOSURE",
+  status: "PASS_ARG_001_STANDARD_QUESTION_STUDIO_EXAM_V2",
   packageId: ARG_001_STANDARD_PACKAGE_ID,
-  adapterAuthority: ARG_001_STANDARD_ADAPTER_AUTHORITY,
-  answerProofAuthority: ARG_CP015_POST_CLOSURE_ANSWER_PROOF_AUTHORITY,
+  examV2Authority: ARG_001_EXAM_V2_AUTHORITY,
   packageCountInReasoningAdapter: argPackages.length,
-  lifecycle: {
-    questionBankWritable: true,
-    questionBankAcceptanceMode: "BANK_ONLY",
-    testEligible: true,
-    mockTestEligible: true,
-    publiclyPublishable: false,
-    productionReleaseAuthorized: false,
-  },
+  qlIds: ARG_V2_QL_IDS,
+  lifecycle: "REVIEW_ONLY",
 }, null, 2));

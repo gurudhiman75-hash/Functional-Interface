@@ -1,3 +1,4 @@
+import { variant } from "../../more-stems";
 import {
   NUM_CP011_PERMANENT_ALLOCATION,
   type NumCp011PermanentAuthorityId,
@@ -92,6 +93,7 @@ export function generateNumCp011Permanent(
 
   return Object.freeze({
     ...source,
+    stem: variant(Number(qlId.slice(-3)), source.hiddenState, "en", String(source.stem)) ?? String(source.stem),
     authorityId: allocation.authorityId,
     authorityLabel: allocation.label,
     permanentQlId: qlId,

@@ -5,6 +5,7 @@ on:
     branches: [New-main]
     paths:
       - "artifacts/api-server/src/reasoning-v1/topics/Ranking-and-Order/RNK-001/**"
+      - "artifacts/api-server/src/reasoning-v1/topics/Ranking-and-Order/RNK-002/**"
   workflow_dispatch:
 
 permissions:
@@ -52,3 +53,9 @@ jobs:
 
       - name: Prove current-main deep audit closure
         run: pnpm dlx tsx artifacts/api-server/src/reasoning-v1/topics/Ranking-and-Order/RNK-001/rnk-001-current-main-deep-audit-v1.test.ts
+
+      - name: Re-solve every Ranking question in English, Hindi and Punjabi (exam layer)
+        run: pnpm dlx tsx artifacts/api-server/src/reasoning-v1/topics/Ranking-and-Order/RNK-001/rnk-001-exam-v1.test.ts
+
+      - name: Re-solve the new Ranking question types (RNK-002)
+        run: pnpm dlx tsx artifacts/api-server/src/reasoning-v1/topics/Ranking-and-Order/RNK-002/rnk-002.test.ts

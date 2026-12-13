@@ -6,7 +6,7 @@ import { ALGEBRA_QUESTION_STUDIO_PATTERNS } from "../quant-v4/topics/AdvancedMat
 import { generateAlgebraStudioBatchV5 } from "../quant-v4/topics/AdvancedMathematics/subtopics/Algebra/algebra-question-studio-runtime-v5";
 import { runNumCp004PermanentPipeline } from "../quant-v4/topics/Arithmetic/subtopics/NumberSystem/NUM-001/NUM-CP-004/permanent/runtime";
 const cards = adapter.listPackages();
-for (const [id, count, cps] of [["NUM-001",139,6],["NUM-002",114,8],["INT-001",133,10],["ALGEBRA",43,14]] as const) {
+for (const [id, count, cps] of [["NUM-001",139,6],["NUM-002",120,9],["INT-001",133,10],["ALGEBRA",43,14]] as const) {
   const matches = cards.filter(card => card.packageId === id);
   assert.equal(matches.length, 1, id);
   assert.equal(matches[0].metadata?.permanentQlCount, count, id);
@@ -81,8 +81,8 @@ for (const packageId of ["NUM-001", "NUM-002", "INT-001", "ALGEBRA"]) {
 for (const request of [
   {packageId: "NUM-001", questionLanguageId: "NUM-QL-253"},
   {packageId: "NUM-002", canonicalProblemId: "NUM-CP-001"},
-  {questionLanguageId: "NUM-QL-254"},
-  {canonicalProblemId: "NUM-CP-015"},
+  {questionLanguageId: "NUM-QL-260"},
+  {canonicalProblemId: "NUM-CP-016"},
   {packageId: "INT-001", questionLanguageId: "INT-QL-999"},
   {packageId: "ALGEBRA", questionLanguageId: "ALG-QL-999"},
   {packageId: "ALGEBRA", examProfile: "UNKNOWN"},

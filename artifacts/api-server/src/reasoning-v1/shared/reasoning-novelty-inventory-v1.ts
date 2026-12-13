@@ -199,7 +199,7 @@ export const REASONING_V1_NOVELTY_INVENTORY_V1: readonly ReasoningNoveltyInvento
     chapterId: 'IOP-001',
     status: 'DEDICATED_NOVELTY_AUDIT_COMPLETE_NO_ADMISSIBLE_PROVIDER',
     evidence: [
-      'IOP-001 already owns 8 permanent machine QLs across 19 source modes and 8 solve/query modes.',
+      'IOP-001 already owns 8 permanent machine QLs across 19 source modes and 14 exam question forms.',
       'Step/final/position/reverse/missing-state overlays and token/order/placement variations are frozen non-QL variation.',
       'Future quarantined transformation modes remain source-backed expansion candidates rather than controlled novelty.',
       'reasoning-novelty-final-pending-closures-20261002.md records the batch closure.',
@@ -212,13 +212,13 @@ export const REASONING_V1_NOVELTY_INVENTORY_V1: readonly ReasoningNoveltyInvento
     chapterId: 'INE-001',
     status: 'DEDICATED_NOVELTY_AUDIT_COMPLETE_NO_ADMISSIBLE_PROVIDER',
     evidence: [
-      'INE-001 owns four permanent source-backed contracts: direct relation, conclusion-set classification, either/or and coded inequality.',
+      'INE-001 owns ten permanent source-backed contracts: direct relation, definitely true/false expression, two and three conclusions on single or combined statements, either/or, coded inequality, and the expression, blank-filling and question-mark forms (13 Dec 2026 rewrite).',
       'Chain length, relation direction, strict/weak symbols, equality links, coded-symbol remapping and option order remain governed instance or presentation variation.',
-      'No current candidate proves a materially different non-source-backed learner contract beyond INE-QL-001..004.',
+      'No current candidate proves a materially different non-source-backed learner contract beyond INE-QL-001..010.',
       'INE-001-CONTROLLED-NOVELTY-AUDIT-CLOSURE-20261003.md records the dedicated novelty decision.',
     ],
     countsTowardControlledNovelTargetNow: false,
-    nextGate: 'Re-open only on a solver-backed Inequality reasoning contract outside INE-QL-001..004 with a clear boundary from Algebra, Ranking, Mathematical Operations and Data Sufficiency.',
+    nextGate: 'Re-open only on a solver-backed Inequality reasoning contract outside INE-QL-001..010 with a clear boundary from Algebra, Ranking, Mathematical Operations and Data Sufficiency.',
   },
   {
     topicDirectory: 'Assertion-and-Reason',

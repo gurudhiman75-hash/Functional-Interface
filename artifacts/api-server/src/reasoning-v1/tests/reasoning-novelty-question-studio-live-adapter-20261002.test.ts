@@ -4,14 +4,45 @@ import { reasoningV1QuestionStudioAdapter } from "../../question-studio/engines/
 
 const cases = [
   { packageId: "ALP-001", difficulty: "Medium" as const },
-  { packageId: "BLR-001", difficulty: "Medium" as const },
-  { packageId: "CAE-001", difficulty: "Medium" as const },
   { packageId: "CAL-001", difficulty: "Medium" as const },
   { packageId: "OPS-001", difficulty: "Hard" as const },
   { packageId: "DIR-001", difficulty: "Medium" as const },
   { packageId: "CLK-001", difficulty: "Hard" as const },
   { packageId: "RNK-001", difficulty: "Medium" as const },
 ] as const;
+
+// BLR-001 left the novelty lane when its chapter moved to the exam-v2 runtime:
+// the old coded-count candidates gave names a gender that contradicts the
+// statements ("Mohan is the daughter of Gita"), so the chapter serves only
+// its own checked questions.
+const blr = await reasoningV1QuestionStudioAdapter.generate({
+  engineId: "reasoning-v1",
+  packageId: "BLR-001",
+  language: "en",
+  difficulty: "Medium",
+  count: 10,
+  exam: "SSC CGL",
+  seed: "live-adapter-proof-BLR-001",
+});
+assert.equal(blr.questions.length, 10);
+assert.equal(blr.questions.some((question) => question.provenance === "CONTROLLED_NOVEL"), false);
+
+// CAE-001 left the novelty lane for the same reason: its candidates listed the
+// asked-about event among its own possible causes and printed whole sentences
+// joined by arrows as options. The exam-v2 bank covers chains with
+// immediate-cause, order and missing-link questions.
+const cae = await reasoningV1QuestionStudioAdapter.generate({
+  engineId: "reasoning-v1",
+  packageId: "CAE-001",
+  language: "en",
+  difficulty: "Medium",
+  count: 10,
+  exam: "SSC CGL",
+  seed: "live-adapter-proof-CAE-001",
+});
+assert.equal(cae.questions.length, 10);
+assert.equal(cae.questions.some((question) => question.provenance === "CONTROLLED_NOVEL"), false);
+assert.ok(cae.questions.every((question) => (question.options as unknown[]).length === 4), "CAE-001: SSC papers print four options");
 
 for (const item of cases) {
   const result = await reasoningV1QuestionStudioAdapter.generate({

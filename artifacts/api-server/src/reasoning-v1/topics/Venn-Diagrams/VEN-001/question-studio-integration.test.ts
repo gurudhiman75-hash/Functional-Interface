@@ -1,230 +1,130 @@
 import assert from "node:assert/strict";
 import { reasoningV1QuestionStudioAdapter } from "../../../../question-studio/engines/reasoning-v1-adapter.ts";
-import { VEN_001_SCENARIO_AUTHORITIES } from "./ven-001-scenario-authorities.ts";
 import { VEN_001_QUESTION_STUDIO_PACKAGE_ID } from "./question-studio-integration.ts";
+import { VEN_001_EXAM_CP_IDS, VEN_001_EXAM_DIFFICULTIES } from "./exam-v2/index.ts";
+
+// Question Studio integration for the exam-standard VEN-001 generator (exam-v2).
 
 const packageDefinition = reasoningV1QuestionStudioAdapter
   .listPackages()
   .find((item) => item.packageId === VEN_001_QUESTION_STUDIO_PACKAGE_ID);
-assert.ok(
-  packageDefinition,
-  "VEN-001 should be discoverable through the standard Question Studio package registry",
-);
+assert.ok(packageDefinition, "VEN-001 should be discoverable through the Question Studio package registry");
 assert.equal(packageDefinition.engineId, "reasoning-v1");
 assert.equal(packageDefinition.enabled, true);
 assert.deepEqual(packageDefinition.supportedLanguages, ["en", "hi", "pa"]);
 assert.equal(packageDefinition.questionBankWritable, false);
 assert.equal(packageDefinition.difficultyFilterSupported, true);
 assert.equal(packageDefinition.testEligible, false);
-assert.equal(
-  packageDefinition.metadata.reviewStatus,
-  "USER_SIGNED_OFF_TRILINGUAL_REVIEW",
-);
 assert.equal(packageDefinition.mockTestEligible, false);
 assert.equal(packageDefinition.publiclyPublishable, false);
-
-let canonicalOperationSignature: unknown;
-for (const language of ["en", "hi", "pa"] as const) {
-  const result = await reasoningV1QuestionStudioAdapter.generate({
-    packageId: VEN_001_QUESTION_STUDIO_PACKAGE_ID,
-    language,
-    count: 4,
-    seed: "ven001-integration-proof",
-  });
-  assert.equal(result.questions.length, 4);
-  const first = result.questions[0]!;
-  const repeated = await reasoningV1QuestionStudioAdapter.generate({
-    packageId: VEN_001_QUESTION_STUDIO_PACKAGE_ID,
-    language,
-    count: 4,
-    seed: "ven001-integration-proof",
-  });
-  assert.deepEqual(
-    result.questions.map((item) => item.questionId),
-    repeated.questions.map((item) => item.questionId),
-  );
-  const operationSignature = result.questions.map((item) => ({
-    authorityId: item.sourceAuthorityId,
-    questionOperation: item.questionOperation,
-    topology: (item.semanticMetadata as any).targetTopologyId,
-    correctIndex: item.correctIndex,
-    optionSemantics: (item.optionDetails as any[]).map(
-      (option) => option.semanticKey,
-    ),
-  }));
-  if (language === "en") canonicalOperationSignature = operationSignature;
-  else
-    assert.deepEqual(
-      operationSignature,
-      canonicalOperationSignature,
-      `${language} must preserve operation, topology, options and answer position`,
-    );
-  for (const item of result.questions) {
-    assert.equal(item.options?.length, 4);
-    assert.equal((item.validation as any).distinctOptions, true);
-    if (item.questionOperation === "CATEGORIES_TO_DIAGRAM") {
-      assert.equal((item.optionSvgs as string[]).length, 4);
-      assert.equal(item.stimulusSvgs, undefined);
-    } else {
-      assert.equal((item.stimulusSvgs as string[]).length, 1);
-      assert.equal(item.optionSvgs, undefined);
-    }
-    assert.equal(
-      item.canonicalAnswer,
-      item.options?.[item.correctIndex as number],
-    );
-    assert.equal((item.validation as any).exactlyOneCorrect, true);
-    assert.equal(item.reviewOnly, true);
-    assert.equal(item.reviewStatus, "USER_SIGNED_OFF_TRILINGUAL_REVIEW");
-    assert.equal(item.validation.localeParityPendingHumanReview, false);
-    assert.equal(item.questionBankWritable, false);
-    assert.equal(item.testEligible, false);
-    assert.equal(item.mockTestEligible, false);
-    assert.equal(item.publiclyPublishable, false);
-    assert.equal(item.productionReleaseAuthorized, false);
-    assert.ok(String(item.stem).length > 20);
-    assert.ok(String(item.explanation).length > 20);
-    const stemText = String(item.stem);
-    const explanationText = String(item.explanation);
-    assert.doesNotMatch(stemText, /^Let A =|^मानें,|^ਮੰਨੋ,/);
-    assert.doesNotMatch(explanationText, /Every [A-Za-z]+s is a [A-Za-z]+s/);
-    if (language === "en") {
-      assert.match(stemText, /Which Venn diagram|Which option names/);
-    } else if (language === "hi") {
-      assert.match(stemText, /वेन आरेख/);
-    } else {
-      assert.match(stemText, /ਵੇਨ ਚਿੱਤਰ/);
-    }
-
-  }
-  assert.notEqual(first.questionId, "");
-}
-const subsetExplanationByLanguage = {
-  en: "Every member of A belongs to B.",
-  hi: "A का हर सदस्य B का सदस्य है।",
-  pa: "A ਦਾ ਹਰ ਮੈਂਬਰ B ਦਾ ਮੈਂਬਰ ਵੀ ਹੈ।",
-} as const;
-for (const language of ["en", "hi", "pa"] as const) {
-  const localized = await reasoningV1QuestionStudioAdapter.generate({
-    packageId: VEN_001_QUESTION_STUDIO_PACKAGE_ID,
-    patternId: "VEN-CP003-DIRECT",
-    canonicalProblemId: "VEN-AUTH-001-SPARROW-BIRD-ANIMAL",
-    language,
-    count: 1,
-    seed: "ven001-subset-explanation-language-proof",
-  });
-  assert.ok(
-    String(localized.questions[0]?.explanation).includes(
-      subsetExplanationByLanguage[language],
-    ),
-    language + " subset explanation must preserve the exact membership relation",
-  );
-  if (language !== "en")
-    assert.doesNotMatch(
-      String(localized.questions[0]?.explanation),
-      /Every member of|belongs to|have no members in common|share some members/,
-      language + " explanation must not fall back to English relation text",
-    );
+assert.equal(packageDefinition.metadata.reviewStatus, "USER_SIGNED_OFF_TRILINGUAL_REVIEW");
+assert.equal(packageDefinition.metadata.examStandard, "VEN_001_EXAM_V2");
+for (const cp of VEN_001_EXAM_CP_IDS) {
+  assert.ok(packageDefinition.cpIds!.includes(cp), `${cp} must be listed on the package`);
+  assert.ok((packageDefinition.metadata.cpTitles as Record<string, string>)[cp], `${cp} needs a title`);
 }
 
-assert.equal(VEN_001_SCENARIO_AUTHORITIES.length, 34);
-const fullReviewPool = await reasoningV1QuestionStudioAdapter.generate({
-  packageId: VEN_001_QUESTION_STUDIO_PACKAGE_ID,
-  count: 34,
-  seed: "ven001-full-review-pool-proof",
-});
-assert.equal(fullReviewPool.questions.length, 34);
-assert.equal(
-  new Set(fullReviewPool.questions.map((item) => item.sourceAuthorityId)).size,
-  34,
-);
-assert.ok(
-  fullReviewPool.questions.every(
-    (item) => (item.validation as any).exactlyOneCorrect === true,
-  ),
-);
-const reverseBatch = await reasoningV1QuestionStudioAdapter.generate({
-  packageId: VEN_001_QUESTION_STUDIO_PACKAGE_ID,
-  patternId: "VEN-CP003-REVERSE",
-  count: 4,
-  language: "en",
-  seed: "ven001-reverse-operation-proof",
-});
-assert.ok(
-  reverseBatch.questions.every(
-    (item) => item.questionOperation === "DIAGRAM_TO_CATEGORIES",
-  ),
-);
-for (const item of reverseBatch.questions) {
-  assert.equal((item.stimulusSvgs as string[]).length, 1);
-  const reverseSvgLabels = [
-    ...String((item.stimulusSvgs as string[])[0]).matchAll(/<text\b[^>]*>(.*?)<\/text>/g),
-  ].map((match) => match[1]);
-  assert.deepEqual(
-    reverseSvgLabels,
-    (item.semanticMetadata as any).correctCircleLabelOrder,
-    "The reverse-operation diagram must visibly label the sets using the target relation order",
-  );
-  assert.equal(item.optionSvgs, undefined);
+function checkCommon(item: any, language: "en" | "hi" | "pa") {
+  assert.equal(item.language, language);
   assert.equal(item.options?.length, 4);
-  assert.equal((item.validation as any).exactlyOneCorrect, true);
-  assert.equal(
-    new Set((item.optionDetails as any[]).map((option) => option.semanticKey))
-      .size,
-    4,
-  );
-  assert.equal(
-    item.canonicalAnswer,
-    item.options?.[item.correctIndex as number],
-  );
+  assert.equal(new Set(item.options).size, 4, "options must be distinct");
+  assert.equal(item.validation.exactlyOneCorrect, true);
+  assert.equal(item.validation.distinctOptions, true);
+  assert.equal(item.canonicalAnswer, item.options[item.correctIndex]);
+  assert.equal(item.reviewOnly, true);
+  assert.equal(item.reviewStatus, "USER_SIGNED_OFF_TRILINGUAL_REVIEW");
+  assert.equal(item.questionBankWritable, false);
+  assert.equal(item.testEligible, false);
+  assert.equal(item.mockTestEligible, false);
+  assert.equal(item.publiclyPublishable, false);
+  assert.equal(item.productionReleaseAuthorized, false);
+  assert.equal(item.semanticMetadata.examStandard, "VEN_001_EXAM_V2");
+  assert.ok(/^VEN-QL-\d{3}$/.test(item.qlId));
+  assert.ok(String(item.stem).length > 20);
+  const lines = String(item.explanation).trim().split("\n");
+  assert.ok(lines.length >= 2, "explanation must show working, not just the answer");
+  assert.ok(lines.at(-1)!.includes(String(item.canonicalAnswer).split("\n")[0]!) || lines.at(-1)!.includes(String.fromCharCode(65 + item.correctIndex)),
+    "the last explanation line must name the answer");
+  if (language !== "en") {
+    const latin = `${item.stem}\n${item.explanation}\n${item.options.join("\n")}`.replace(/\b[PQRABCD]\b/g, "");
+    assert.doesNotMatch(latin, /[A-Za-z]{2,}/, `${language} text must not contain English words`);
+  }
 }
-const directBatch = await reasoningV1QuestionStudioAdapter.generate({
-  packageId: VEN_001_QUESTION_STUDIO_PACKAGE_ID,
-  patternId: "VEN-CP003-DIRECT",
-  count: 3,
-  seed: "ven001-direct-operation-proof",
+
+// Default request (no checkpoint): mixed CP003, deterministic, same structure in every language.
+let signature: unknown;
+for (const language of ["en", "hi", "pa"] as const) {
+  const request = { packageId: VEN_001_QUESTION_STUDIO_PACKAGE_ID, language, count: 6, seed: "ven001-integration-proof" };
+  const result = await reasoningV1QuestionStudioAdapter.generate(request);
+  const repeated = await reasoningV1QuestionStudioAdapter.generate(request);
+  assert.equal(result.questions.length, 6);
+  assert.deepEqual(result.questions.map((q) => q.questionId), repeated.questions.map((q) => q.questionId));
+  const sig = result.questions.map((q: any) => [q.cpId, q.questionOperation, q.semanticMetadata.topologyId, q.correctIndex]);
+  if (language === "en") signature = sig;
+  else assert.deepEqual(sig, signature, `${language} must keep the same questions and answer positions`);
+  for (const q of result.questions as any[]) {
+    assert.equal(q.cpId, "VEN-CP003");
+    checkCommon(q, language);
+  }
+}
+
+// Every checkpoint at every difficulty it supports, in all three languages.
+for (const cp of VEN_001_EXAM_CP_IDS) {
+  for (const difficulty of ["Easy", "Medium", "Hard"] as const) {
+    for (const language of ["en", "hi", "pa"] as const) {
+      const request = {
+        packageId: VEN_001_QUESTION_STUDIO_PACKAGE_ID, patternId: cp, difficulty, language, count: 5,
+        seed: `ven001-integration:${cp}:${difficulty}`,
+      };
+      if (!VEN_001_EXAM_DIFFICULTIES[cp].includes(difficulty)) {
+        await assert.rejects(() => reasoningV1QuestionStudioAdapter.generate(request), /no (supported )?(Easy|Medium|Hard)/);
+        continue;
+      }
+      const batch = await reasoningV1QuestionStudioAdapter.generate(request);
+      assert.equal(batch.questions.length, 5);
+      assert.equal(new Set(batch.questions.map((q: any) => q.stem + q.options.join("|"))).size, 5, `${cp} ${difficulty} repeats a question`);
+      for (const q of batch.questions as any[]) {
+        assert.equal(q.cpId, cp);
+        assert.equal(q.difficulty, difficulty);
+        checkCommon(q, language);
+      }
+    }
+  }
+}
+
+// CP003 direct: unlabelled diagram options. CP003 reverse: one diagram, options are class sets.
+const direct = await reasoningV1QuestionStudioAdapter.generate({
+  packageId: VEN_001_QUESTION_STUDIO_PACKAGE_ID, patternId: "VEN-CP003-DIRECT", count: 4, language: "en", seed: "ven001-direct",
 });
-assert.ok(
-  directBatch.questions.every(
-    (item) => item.questionOperation === "CATEGORIES_TO_DIAGRAM",
-  ),
-);
-const easyBatch = await reasoningV1QuestionStudioAdapter.generate({
-  packageId: VEN_001_QUESTION_STUDIO_PACKAGE_ID,
-  difficulty: "Easy",
-  count: 3,
-  seed: "ven001-easy-filter-proof",
+for (const q of direct.questions as any[]) {
+  assert.equal(q.questionOperation, "CATEGORIES_TO_DIAGRAM");
+  assert.equal(q.optionSvgs.length, 4);
+  assert.equal(q.stimulusSvgs, undefined);
+  assert.match(q.stem, /^Select the Venn diagram that best represents the relationship between the following classes\./);
+}
+const reverse = await reasoningV1QuestionStudioAdapter.generate({
+  packageId: VEN_001_QUESTION_STUDIO_PACKAGE_ID, patternId: "VEN-CP003-REVERSE", count: 4, language: "en", seed: "ven001-reverse",
 });
-assert.ok(easyBatch.questions.every((item) => item.difficulty === "Easy"));
-const mediumBatch = await reasoningV1QuestionStudioAdapter.generate({
-  packageId: VEN_001_QUESTION_STUDIO_PACKAGE_ID,
-  difficulty: "Medium",
-  count: 3,
-  seed: "ven001-medium-filter-proof",
+for (const q of reverse.questions as any[]) {
+  assert.equal(q.questionOperation, "DIAGRAM_TO_CATEGORIES");
+  assert.equal(q.stimulusSvgs.length, 1);
+  assert.equal(q.optionSvgs, undefined);
+  assert.ok(q.explanation.trim().split("\n").at(-1).includes(q.canonicalAnswer));
+}
+
+// Old canonical-problem ids are accepted and simply ignored.
+const legacyId = await reasoningV1QuestionStudioAdapter.generate({
+  packageId: VEN_001_QUESTION_STUDIO_PACKAGE_ID, patternId: "VEN-CP003-DIRECT",
+  canonicalProblemId: "VEN-AUTH-001-SPARROW-BIRD-ANIMAL", count: 1, language: "hi", seed: "ven001-legacy-id",
 });
-assert.ok(mediumBatch.questions.every((item) => item.difficulty === "Medium"));
+assert.equal(legacyId.questions.length, 1);
+
 await assert.rejects(
-  () =>
-    reasoningV1QuestionStudioAdapter.generate({
-      packageId: VEN_001_QUESTION_STUDIO_PACKAGE_ID,
-      runtimeMode: "production",
-    }),
+  () => reasoningV1QuestionStudioAdapter.generate({ packageId: VEN_001_QUESTION_STUDIO_PACKAGE_ID, runtimeMode: "production" }),
   /review-only/,
 );
 await assert.rejects(
-  () =>
-    reasoningV1QuestionStudioAdapter.generate({
-      packageId: VEN_001_QUESTION_STUDIO_PACKAGE_ID,
-      difficulty: "Hard",
-    }),
-  /Easy and Medium/,
+  () => reasoningV1QuestionStudioAdapter.generate({ packageId: VEN_001_QUESTION_STUDIO_PACKAGE_ID, count: 51 }),
+  /between 1 and 50/,
 );
-await assert.rejects(
-  () =>
-    reasoningV1QuestionStudioAdapter.generate({
-      packageId: VEN_001_QUESTION_STUDIO_PACKAGE_ID,
-      count: 35,
-    }),
-  /currently has 34 distinct review authorities/,
-);
-console.log("PASS_VEN_001_QUESTION_STUDIO_REVIEW_INTEGRATION");
+console.log("PASS_VEN_001_QUESTION_STUDIO_EXAM_INTEGRATION");

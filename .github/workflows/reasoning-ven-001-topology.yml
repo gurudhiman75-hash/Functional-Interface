@@ -138,5 +138,14 @@ jobs:
       - name: Run final VEN-001 deep-audit closure proof
         run: node artifacts/api-server/dist/reasoning-v1/ven-001-final-deep-audit-closure.test.mjs
 
+      - name: Bundle VEN-001 exam-standard audit
+        run: >-
+          pnpm --dir artifacts/api-server exec esbuild
+          src/reasoning-v1/topics/Venn-Diagrams/VEN-001/exam-v2/ven-001-exam-standard-audit.test.ts
+          --bundle --platform=node --format=esm
+          --outfile=dist/reasoning-v1/ven-001-exam-standard-audit.test.mjs
+      - name: Run VEN-001 exam-standard audit
+        run: node artifacts/api-server/dist/reasoning-v1/ven-001-exam-standard-audit.test.mjs
+
       - name: Check patch whitespace
         run: git diff --check

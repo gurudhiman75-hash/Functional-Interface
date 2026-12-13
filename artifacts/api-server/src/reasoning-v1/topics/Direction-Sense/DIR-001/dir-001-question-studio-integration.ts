@@ -7,6 +7,7 @@ import type {
 import { QUESTION_STUDIO_STANDARD_REVIEW_ONLY_LIFECYCLE_V1 } from "../../../../question-studio/standard-lifecycle";
 import { DIR_001_QLS, generateDirectionQuestion } from "./chapter-registry";
 import { generateDirectionQuestionHindi, generateDirectionQuestionPunjabi } from "./localization";
+import { applyDir001LearnerV2 } from "./learner-v2";
 import {
   assertDirQuestionStudioMappingIntegrity,
   DIR_001_POST_CLOSURE_MAPPING_PROOF_AUTHORITY,
@@ -97,10 +98,21 @@ function resolveQlPool(request: QuestionStudioGenerationRequest): string[] {
   return [...qlIds];
 }
 
-function generateLocalized(qlId: string, seed: number, language: QuestionStudioLanguage): Record<string, any> {
+function generateFrozen(qlId: string, seed: number, language: QuestionStudioLanguage): Record<string, any> {
   if (language === "hi") return generateDirectionQuestionHindi(qlId, seed) as Record<string, any>;
   if (language === "pa") return generateDirectionQuestionPunjabi(qlId, seed) as Record<string, any>;
   return generateDirectionQuestion(qlId, seed) as Record<string, any>;
+}
+
+/**
+ * The frozen generators decide the instance, options and answer; the learner layer then gives every
+ * language an exam-style stem and a step-by-step explanation, recomputed and checked against the
+ * answer. If that check fails, the frozen question is served unchanged.
+ */
+function generateLocalized(qlId: string, seed: number, language: QuestionStudioLanguage): Record<string, any> {
+  const english = generateDirectionQuestion(qlId, seed) as Record<string, any>;
+  const frozen = language === "en" ? english : generateFrozen(qlId, seed, language);
+  return applyDir001LearnerV2(english, frozen, language === "hi" || language === "pa" ? language : "en").question;
 }
 
 function explanationText(question: Record<string, any>): string {

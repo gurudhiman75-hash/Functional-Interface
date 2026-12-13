@@ -1,3 +1,4 @@
+import { examStem } from "../../../exam-stems";
 import {
   denominatorPrimeProfile,
   fractionLatex,
@@ -546,7 +547,7 @@ export function runNumCp002PermanentPipeline(
   }
 
   const difficulty = permanentDifficulty(allocation.qlId, runtimePrototypeId, temporary);
-  const stem = remodelStem(temporary);
+  const stem = examStem(allocation.qlId, seed, temporary.hiddenState) ?? remodelStem(temporary);
   const explanation = strengthenPermanentExplanation(allocation.qlId, remodelExplanation(temporary));
   const lifecycle: NumCp002PermanentLifecycle = {
     permanentQlId: allocation.qlId,

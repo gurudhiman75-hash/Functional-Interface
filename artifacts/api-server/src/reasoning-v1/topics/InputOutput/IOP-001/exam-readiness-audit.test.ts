@@ -4,10 +4,10 @@ import {
   generateIop001StandardQuestionStudioBatch,
   type Iop001QuestionStudioLanguage,
 } from "./question-studio-standard-integration.ts";
-import type { IopPermanentSolveMode } from "./permanent-authorities.ts";
+import { IOP_LEARNER_KINDS, type IopLearnerKind } from "./learner-v2/build.ts";
 
 const languages: readonly Iop001QuestionStudioLanguage[] = ["en", "hi", "pa"] as const;
-const solveModes = new Set<IopPermanentSolveMode>();
+const solveModes = new Set<IopLearnerKind>();
 const sourceModes = new Set<string>();
 const stems = new Set<string>();
 const answerPositions = [0, 0, 0, 0];
@@ -79,21 +79,21 @@ for (const language of languages) {
 
         if (language === "en") {
           assert.match(question.stem, /[A-Za-z]/);
-          assert.match(question.sharedPrompt, /Illustration:/);
-          assert.match(question.sharedPrompt, /New Input:/);
+          assert.match(question.sharedPrompt, /^Directions: /);
+          assert.match(question.sharedPrompt, question.questionFormat === "NEW_INPUT" ? /\nNew input: / : /following is an input and the first steps/);
           if (sample === 0 && question.sequence === 1) {
             sampleLines.push(`${mode.sourceModeId} :: ${question.stem} :: ${question.answer}`);
           }
         } else if (language === "hi") {
           assert.match(question.stem, /[\u0900-\u097F]/);
           assert.match(question.explanation, /[\u0900-\u097F]/);
-          assert.match(question.sharedPrompt, /उदाहरण:/);
-          assert.match(question.sharedPrompt, /नया इनपुट:/);
+          assert.match(question.sharedPrompt, /^निर्देश: /);
+          if (question.questionFormat === "NEW_INPUT") assert.match(question.sharedPrompt, /\nनया इनपुट: /);
         } else {
           assert.match(question.stem, /[\u0A00-\u0A7F]/);
           assert.match(question.explanation, /[\u0A00-\u0A7F]/);
-          assert.match(question.sharedPrompt, /ਉਦਾਹਰਨ:/);
-          assert.match(question.sharedPrompt, /ਨਵਾਂ ਇਨਪੁੱਟ:/);
+          assert.match(question.sharedPrompt, /^ਨਿਰਦੇਸ਼: /);
+          if (question.questionFormat === "NEW_INPUT") assert.match(question.sharedPrompt, /\nਨਵਾਂ ਇਨਪੁੱਟ: /);
         }
 
         const stemKey = `${language}|${normalize(question.stem)}|${normalize(question.sharedPrompt)}`;
@@ -105,7 +105,7 @@ for (const language of languages) {
 }
 
 assert.equal(sourceModes.size, 19);
-assert.equal(solveModes.size, 8);
+assert.equal(solveModes.size, IOP_LEARNER_KINDS.length);
 assert.equal(questions, 19 * 3 * 3 * 4);
 assert.equal(stems.size, questions);
 for (const [index, count] of answerPositions.entries()) {
