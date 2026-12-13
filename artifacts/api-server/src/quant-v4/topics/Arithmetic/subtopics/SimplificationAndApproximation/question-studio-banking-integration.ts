@@ -1,13 +1,15 @@
+import { presentSapPackage } from "./exam-presentation";
 import {
   generateSapBankingSpeedQuestion,
   listSapBankingSpeedEligibleQls,
   SAP_BANKING_SPEED_PROFILES,
   type SapBankingSpeedExamProfile,
+  type SapBankingDescriptor as SapQuestionStudioQlDescriptor,
 } from "./banking-speed-profile";
-import type {
-  SapQuestionStudioCpId,
-  SapQuestionStudioDifficulty,
-  SapQuestionStudioQlDescriptor,
+import {
+  sapSupportsBand,
+  type SapSelectableCpId as SapQuestionStudioCpId,
+  type SapQuestionStudioDifficulty,
 } from "./question-studio-adapter";
 
 export type SapBankingQuestionStudioRequest = Readonly<{
@@ -188,7 +190,7 @@ function toBankingQuestionStudioPreview(
   const approximation = profile.approximationContract === "CERTIFIED_APPROXIMATION_ONLY";
   const canonicalAnswer = {
     kind: "symbolic",
-    value: pkg.answer,
+    value: pkg.rawAnswer ?? pkg.answer,
     display: pkg.answer,
     rendered: pkg.answer,
     rounding: approximation ? "certified-approximation" : "exact",
@@ -287,10 +289,20 @@ export async function generateSapBankingQuestionStudioBatch(
   const questionPackages: any[] = [];
   const questions: any[] = [];
 
+  // Reserve one slot per eligible checkpoint, then resume the weighted speed mix.
+  const coverage = checkpointId || request.questionLanguageId ? [] :
+    SAP_BANKING_SPEED_PROFILES[profile].eligibleCpIds
+      .filter(cp => sapSupportsBand(cp,difficulty))
+      // Hard CP-011 templates are all specialist-only.
+      .filter(cp => !(profile === "BANKING_PRELIMS" && difficulty === "Hard" && cp === "SAP-CP-011"))
+      .sort((a,b) => hashText(batchSeed + a) - hashText(batchSeed + b));
+
   for (let index = 0; index < count; index += 1) {
     if (index > 0 && index % 100 === 0) await new Promise((resolve) => setImmediate(resolve));
     const seed = `${batchSeed}:${checkpointId ?? "mixed"}:${index}`;
-    const pkg = generateConstrainedQuestion(request, profile, difficulty, seed);
+    const cp = coverage[index];
+    const scoped = cp ? {...request,canonicalProblemId:cp} : request;
+    const pkg = presentSapPackage(generateConstrainedQuestion(scoped, profile, difficulty, seed));
     questionPackages.push(pkg);
     questions.push(toBankingQuestionStudioPreview(pkg, {
       questionIndex: index + 1,

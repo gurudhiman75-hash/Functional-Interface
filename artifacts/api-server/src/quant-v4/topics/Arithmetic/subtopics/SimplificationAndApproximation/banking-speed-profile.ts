@@ -1,14 +1,32 @@
+import { SAP_CP013_ID, SAP_CP013_QLS } from "./exam-gap/sap-cp013-exam-gap-v1";
 import { getQuantV4OptionCount } from "../../../../common/exam-profile";
 import {
   SAP_QUESTION_STUDIO_QLS,
   runSapQuestionStudioPipeline,
-  type SapQuestionStudioCpId,
+  type SapSelectableCpId as SapQuestionStudioCpId,
   type SapQuestionStudioDifficulty,
-  type SapQuestionStudioQlDescriptor,
+  type SapQuestionStudioQlDescriptor as FrozenDescriptor,
   type SapQuestionStudioQlId,
 } from "./question-studio-adapter";
 
 export type SapBankingSpeedExamProfile = "BANKING_PRELIMS" | "BANKING_MAINS";
+
+export type SapBankingDescriptor = Omit<FrozenDescriptor, "checkpointId"> & {
+  checkpointId: SapQuestionStudioCpId;
+};
+const speedDescriptors: readonly SapBankingDescriptor[] = [
+  ...SAP_QUESTION_STUDIO_QLS,
+  ...SAP_CP013_QLS.filter(
+    (entry) => entry.mode.startsWith("BANK_APPROX_") || entry.mode === "RECIPROCAL_PERCENT",
+  ).map((entry) => ({
+    qlId: entry.qlId,
+    title: entry.title,
+    checkpointId: SAP_CP013_ID,
+    sourceIdentity: entry.mode,
+    defaultWeight: 1,
+    specialist: false,
+  })),
+];
 
 type DifficultyMix = Readonly<Record<SapQuestionStudioDifficulty, number>>;
 
@@ -22,6 +40,12 @@ export interface SapBankingSpeedProfileConfig {
   readonly targetApproximationShare: number;
   readonly difficultyMix: DifficultyMix;
   readonly targetSolveSeconds: Readonly<Record<SapQuestionStudioDifficulty, number>>;
+}
+
+function bankingOptionCount(profile: SapBankingSpeedExamProfile): 5 {
+  const count = getQuantV4OptionCount(profile);
+  if (count !== 5) throw new Error("Banking Speed Maths requires five choices.");
+  return count;
 }
 
 const EXACT_CP_IDS = [
@@ -40,6 +64,7 @@ const APPROXIMATION_CP_IDS = [
   "SAP-CP-010",
   "SAP-CP-011",
   "SAP-CP-012",
+  SAP_CP013_ID,
 ] as const satisfies readonly SapQuestionStudioCpId[];
 
 const PRELIMS_CP_IDS = [
@@ -53,13 +78,14 @@ const PRELIMS_CP_IDS = [
   "SAP-CP-009",
   "SAP-CP-010",
   "SAP-CP-011",
+  SAP_CP013_ID,
 ] as const satisfies readonly SapQuestionStudioCpId[];
 
 export const SAP_BANKING_SPEED_PROFILES: Readonly<Record<SapBankingSpeedExamProfile, SapBankingSpeedProfileConfig>> = Object.freeze({
   BANKING_PRELIMS: Object.freeze({
     id: "BANKING_PRELIMS",
     label: "Banking Prelims — Speed Maths",
-    optionCount: getQuantV4OptionCount("BANKING_PRELIMS"),
+    optionCount: bankingOptionCount("BANKING_PRELIMS"),
     eligibleCpIds: PRELIMS_CP_IDS,
     approximationCpIds: APPROXIMATION_CP_IDS.filter((cpId) => PRELIMS_CP_IDS.includes(cpId as (typeof PRELIMS_CP_IDS)[number])),
     specialistAllowed: false,
@@ -70,7 +96,7 @@ export const SAP_BANKING_SPEED_PROFILES: Readonly<Record<SapBankingSpeedExamProf
   BANKING_MAINS: Object.freeze({
     id: "BANKING_MAINS",
     label: "Banking Mains — Speed Maths",
-    optionCount: getQuantV4OptionCount("BANKING_MAINS"),
+    optionCount: bankingOptionCount("BANKING_MAINS"),
     eligibleCpIds: Object.freeze([...EXACT_CP_IDS, ...APPROXIMATION_CP_IDS]),
     approximationCpIds: APPROXIMATION_CP_IDS,
     specialistAllowed: true,
@@ -107,7 +133,7 @@ function chooseDifficulty(seed: string, mix: DifficultyMix): SapQuestionStudioDi
   return "Hard";
 }
 
-function effectiveWeight(descriptor: SapQuestionStudioQlDescriptor): number {
+function effectiveWeight(descriptor: SapBankingDescriptor): number {
   if (!Number.isFinite(descriptor.defaultWeight) || descriptor.defaultWeight <= 0) return 0;
   return descriptor.defaultWeight;
 }
@@ -115,8 +141,8 @@ function effectiveWeight(descriptor: SapQuestionStudioQlDescriptor): number {
 function weightedPick(
   seed: string,
   salt: string,
-  descriptors: readonly SapQuestionStudioQlDescriptor[],
-): SapQuestionStudioQlDescriptor {
+  descriptors: readonly SapBankingDescriptor[],
+): SapBankingDescriptor {
   const weighted = descriptors
     .map((descriptor) => ({ descriptor, weight: effectiveWeight(descriptor) }))
     .filter((entry) => entry.weight > 0);
@@ -136,10 +162,10 @@ function isApproximationCp(cpId: SapQuestionStudioCpId): boolean {
 
 export function listSapBankingSpeedEligibleQls(
   profileId: SapBankingSpeedExamProfile,
-): readonly SapQuestionStudioQlDescriptor[] {
+): readonly SapBankingDescriptor[] {
   const profile = SAP_BANKING_SPEED_PROFILES[profileId];
   return Object.freeze(
-    SAP_QUESTION_STUDIO_QLS.filter((descriptor) => {
+    speedDescriptors.filter((descriptor) => {
       if (!profile.eligibleCpIds.includes(descriptor.checkpointId)) return false;
       if (!profile.specialistAllowed && descriptor.specialist) return false;
       return effectiveWeight(descriptor) > 0;
@@ -150,7 +176,7 @@ export function listSapBankingSpeedEligibleQls(
 function explicitDescriptor(
   profile: SapBankingSpeedProfileConfig,
   explicitQl: SapQuestionStudioQlId,
-): SapQuestionStudioQlDescriptor {
+): SapBankingDescriptor {
   const descriptor = listSapBankingSpeedEligibleQls(profile.id).find((entry) => entry.qlId === explicitQl);
   if (!descriptor) {
     throw new Error(`${explicitQl} is not eligible for ${profile.id} Banking Speed Maths.`);
@@ -161,7 +187,7 @@ function explicitDescriptor(
 function candidatePoolForSeed(
   seed: string,
   profile: SapBankingSpeedProfileConfig,
-): Readonly<{ approximationRequested: boolean; descriptors: readonly SapQuestionStudioQlDescriptor[] }> {
+): Readonly<{ approximationRequested: boolean; descriptors: readonly SapBankingDescriptor[] }> {
   const eligible = listSapBankingSpeedEligibleQls(profile.id);
   const approximationRequested = unitInterval(seed, "exact-vs-approximation") < profile.targetApproximationShare;
   const preferred = eligible.filter((descriptor) => isApproximationCp(descriptor.checkpointId) === approximationRequested);
@@ -220,7 +246,7 @@ export function generateSapBankingSpeedQuestion(input: SapBankingSpeedGeneration
   const requestedDifficulty = input.difficulty ?? (input.questionLanguageId ? undefined : chooseDifficulty(seed, profile.difficultyMix));
 
   let source: any;
-  let descriptor: SapQuestionStudioQlDescriptor | undefined;
+  let descriptor: SapBankingDescriptor | undefined;
   let lastError: unknown;
 
   if (input.questionLanguageId) {

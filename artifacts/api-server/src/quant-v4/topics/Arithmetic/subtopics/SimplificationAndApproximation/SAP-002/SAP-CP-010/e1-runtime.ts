@@ -1,7 +1,7 @@
+import type { SapCp010Option } from "./runtime";
 import {
   SAP_CP010_PROTOTYPE_IDS,
   generateSapCp010 as generateV6,
-  type SapCp010Option,
   type SapCp010Package,
   type SapCp010PrototypeId,
 } from "./root-depth-final-runtime";

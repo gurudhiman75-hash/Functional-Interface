@@ -1,3 +1,4 @@
+import { presentSapPackage } from "../quant-v4/topics/Arithmetic/subtopics/SimplificationAndApproximation/exam-presentation";
 import { replaySapQuestionStudioSource } from "../quant-v4/topics/Arithmetic/subtopics/SimplificationAndApproximation/question-studio-adapter";
 import { localizeSapQuestionPackage } from "../quant-v4/topics/Arithmetic/subtopics/SimplificationAndApproximation/localization/runtime";
 import { toQuestionStudioPreview } from "../quant-v4/generation-engine";
@@ -106,7 +107,7 @@ export async function nativeLocalizedQuestion(
     const sourceSeed = record(payload.traceability).sourceSeed ?? record(payload.semanticMetadata).sourceSeed;
     if (typeof sourceSeed !== "number") throw new Error("NATIVE_LOCALIZATION_SAP_SOURCE_SEED_MISSING");
     const english = replaySapQuestionStudioSource(cpId, qlId, seed, sourceSeed);
-    const localized = language === "en" ? english : localizeSapQuestionPackage(english, language);
+    const localized = presentSapPackage(language === "en" ? english : localizeSapQuestionPackage(english, language), english);
     return {
       stem: localized.stem.trim(),
       explanation: localized.explanation.lines.join("\n\n").trim(),

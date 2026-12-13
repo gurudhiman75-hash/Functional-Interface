@@ -1,9 +1,9 @@
+import type { SapCp010Option } from "./runtime";
 import {
   SAP_CP010_CATALOGUE,
   SAP_CP010_POLICY,
   SAP_CP010_PROTOTYPE_IDS,
   generateSapCp010 as generateCertified,
-  type SapCp010Option,
   type SapCp010Package,
   type SapCp010PrototypeId,
 } from "./certified-runtime";

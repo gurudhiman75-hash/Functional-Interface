@@ -1,7 +1,6 @@
 import {
   e2Math,
   fmt,
-  nearbyNumericOptions,
   optionSet,
   packageE2,
   squareRoot,

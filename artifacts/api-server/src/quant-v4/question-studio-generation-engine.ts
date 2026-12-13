@@ -1,3 +1,4 @@
+import { presentSapPackage } from "./topics/Arithmetic/subtopics/SimplificationAndApproximation/exam-presentation";
 import {
   applyQuantV4ExamProfileDelivery,
   generateQuestion as generateBaseQuestion,
@@ -33,11 +34,11 @@ import {
   type Num001QuestionStudioCpId,
 } from "./topics/Arithmetic/subtopics/NumberSystem/NUM-001/question-studio-adapter";
 import {
-  SAP_QUESTION_STUDIO_CP_IDS,
+  sapSupportsBand,
   SAP_SELECTABLE_CP_IDS,
   type SapSelectableCpId,
   inferSapQuestionStudioCpFromQl,
-  runSapQuestionStudioPipeline,
+  nextSapQuestion,
 } from "./topics/Arithmetic/subtopics/SimplificationAndApproximation/question-studio-adapter";
 import {
   localizeSapQuestionPackage,
@@ -94,7 +95,7 @@ const SAP_PACKAGE_DEFINITION = {
   topic: "Arithmetic",
   subtopic: "Simplification & Approximation",
   label: "Simplification & Approximation",
-  cpIds: SAP_QUESTION_STUDIO_CP_IDS,
+  cpIds: SAP_SELECTABLE_CP_IDS,
   supportedLanguages: SAP_LOCALIZED_LANGUAGES,
 };
 
@@ -539,10 +540,10 @@ function toSapQuestionStudioPreview(
   const taskKind = traceability.sourceIdentity ?? traceability.permanentQlId;
   const canonicalAnswer = {
     kind: "symbolic",
-    value: pkg.answer,
+    value: pkg.rawAnswer ?? pkg.answer,
     display: pkg.answer,
     rendered: pkg.answer,
-    rounding: "exact",
+    rounding: /^SAP-QL-22[1-4]$/.test(pkg.questionLanguageId) ? "certified-approximation" : "exact",
   };
 
   return {
@@ -941,8 +942,9 @@ async function generateSimplificationQuestion(
     `quant-v4:SAP:${language}:${fixedCp ?? "mixed"}:${Date.now()}:${Math.random()
       .toString(36)
       .slice(2)}`;
-  const cpOffset =
-    seededHash(`${batchSeed}:cp-offset`) % SAP_QUESTION_STUDIO_CP_IDS.length;
+  const seen = new Set<string>();
+  const eligible = fixedCp ? [fixedCp] : SAP_SELECTABLE_CP_IDS.filter(cp => sapSupportsBand(cp, difficulty));
+  const cpOffset = seededHash(`${batchSeed}:cp-offset`) % eligible.length;
   const questionPackages = [];
   const questions = [];
 
@@ -950,20 +952,16 @@ async function generateSimplificationQuestion(
     if (index > 0 && index % 100 === 0) {
       await new Promise((resolve) => setImmediate(resolve));
     }
-    const cpId = (fixedCp ??
-      SAP_QUESTION_STUDIO_CP_IDS[
-        (cpOffset + index) % SAP_QUESTION_STUDIO_CP_IDS.length
-      ]) as SapSelectableCpId;
-    const seed = `${batchSeed}:${cpId}:${index}`;
-    const englishPackage = runSapQuestionStudioPipeline(cpId, {
+    const cpId = eligible[(cpOffset + index) % eligible.length]!;
+    const {englishPackage,seed} = nextSapQuestion(cpId, {
       difficulty,
       language: "en",
       questionLanguageId: request.questionLanguageId,
-      seed,
-    });
-    const pkg = language === "en"
+      seed: batchSeed + ":" + cpId + ":" + index,
+    },seen);
+    const pkg = presentSapPackage(language === "en"
       ? englishPackage
-      : localizeSapQuestionPackage(englishPackage, language as SapTranslationLanguage);
+      : localizeSapQuestionPackage(englishPackage, language as SapTranslationLanguage), englishPackage);
     questionPackages.push(pkg);
     questions.push(
       toSapQuestionStudioPreview(pkg, {
@@ -990,6 +988,9 @@ async function generateSimplificationQuestion(
       language,
       localizationVersion: first?.traceability?.localizationVersion,
       canonicalProblemId: fixedCp ?? "MIXED",
+      eligibleCpIds: eligible,
+      coveredCpIds: [...new Set(questions.map(q => q.canonicalProblemId))],
+      missingCpIds: eligible.filter(cp => !questions.some(q => q.canonicalProblemId === cp)),
     },
     questionPackages,
     questions,

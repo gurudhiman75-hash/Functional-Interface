@@ -64,16 +64,18 @@ export const SAP_QUESTION_STUDIO_CP_IDS = [
 ] as const;
 
 export type SapQuestionStudioCpId = typeof SAP_QUESTION_STUDIO_CP_IDS[number];
-/**
- * SAP-CP-013 (exam-gap types, QL-212..223) is served only when it, or one of
- * its QLs, is requested explicitly. The chapter mix and the frozen 211-QL
- * authority above stay exactly as they were.
- */
-export const SAP_EXPLICIT_REQUEST_CP_IDS = [SAP_CP013_ID] as const;
-export const SAP_SELECTABLE_CP_IDS = [...SAP_QUESTION_STUDIO_CP_IDS, ...SAP_EXPLICIT_REQUEST_CP_IDS] as const;
+// The original source registry stays separate so historical QL IDs replay unchanged.
+export const SAP_SELECTABLE_CP_IDS = [...SAP_QUESTION_STUDIO_CP_IDS, SAP_CP013_ID] as const;
 export type SapSelectableCpId = typeof SAP_SELECTABLE_CP_IDS[number];
 export type SapQuestionStudioDifficulty = "Easy" | "Medium" | "Hard";
 export type SapQuestionStudioQlId = `SAP-QL-${string}`;
+
+// Difficulty comes from the actual generators. Never silently change CP to satisfy a filter.
+export function sapSupportsBand(cp: SapSelectableCpId, band?: SapQuestionStudioDifficulty) {
+  if (band === "Easy") return !["SAP-CP-006", "SAP-CP-011", "SAP-CP-012"].includes(cp);
+  if (band === "Hard") return cp !== "SAP-CP-010";
+  return true;
+}
 
 export interface SapQuestionStudioQlDescriptor {
   qlId: SapQuestionStudioQlId;
@@ -82,6 +84,12 @@ export interface SapQuestionStudioQlDescriptor {
   sourceIdentity: string;
   defaultWeight: number;
   specialist: boolean;
+}
+
+// Statement-selection prompts are distinguished by their choices.
+export function sapPromptKey(pkg: { stem: string; options: readonly string[]; questionLanguageId: string }) {
+  const stem = pkg.stem.trim().replace(/\s+/gu, " ");
+  return pkg.questionLanguageId === "SAP-QL-101" ? JSON.stringify([stem, [...pkg.options].sort()]) : stem;
 }
 
 export interface SapQuestionStudioPipelineOptions {
@@ -252,9 +260,14 @@ function hash(value: string) {
 }
 
 function numericSeed(seed: string, qlId: string, attempt: number) {
-  // Keep deterministic positive integer source seeds while avoiding the severe
-  // birthday-collision rate caused by the previous 1..100 compression.
-  return (hash(`${seed}:${qlId}:${attempt}`) % 1_000_000) + 1;
+  // These generators use the seed as an operand. Bound only those pools, and
+  // save the selected source seed as before so old material remains replayable.
+  const id = Number(qlId.slice(-3));
+  const limit = id === 147 ? 40
+    : [119, 121, 122, 127, 142, 143, 154, 157, 158, 160, 164].includes(id) ? 64
+    : id >= 116 && id <= 165 ? 180
+    : 1_000_000;
+  return hash(`${seed}:${qlId}:${attempt}`) % limit + 1;
 }
 
 function weightedPick(list: readonly SapQuestionStudioQlDescriptor[], seed: string, attempt: number) {
@@ -400,6 +413,10 @@ function attemptFromPool(
     const registered = REGISTRATION_BY_QL.get(descriptor.qlId);
     if (!registered) throw new Error(`Missing SAP generator registration for ${descriptor.qlId}.`);
     const normalized = normalizePackage(descriptor, registered.generate(sourceSeed), seed, sourceSeed);
+    // Avoid longhand extraction of enormous roots and trivial decimal rounding.
+    if (["SAP-QL-061", "SAP-QL-069"].includes(descriptor.qlId) &&
+        /\\sqrt(?:\[3\])?\{\d{6,}/.test(normalized.stem)) continue;
+    if (descriptor.qlId === "SAP-QL-134" && /\.0 [−-] \d+\.0/.test(normalized.stem)) continue;
     if (!difficulty || normalized.difficultyBand === difficulty) return normalized;
   }
   return undefined;
@@ -415,7 +432,7 @@ function runSapCp013(checkpointId: string, options: SapQuestionStudioPipelineOpt
   }
   const seed = options.seed?.trim() || `quant-v4:SAP:${SAP_CP013_ID}`;
   const all = explicitQl ? SAP_CP013_QLS.filter((entry) => entry.qlId === explicitQl) : SAP_CP013_QLS;
-  const pool = options.difficulty && !explicitQl ? all.filter((entry) => entry.difficulty === options.difficulty) : all;
+  const pool = options.difficulty ? all.filter((entry) => entry.difficulty === options.difficulty) : all;
   if (!pool.length) throw new Error(`Unable to generate ${options.difficulty} SAP content from ${SAP_CP013_ID}.`);
   const entry = pool[hash(`${seed}:pick:0`) % pool.length]!;
   const content = buildSapCp013Content(entry.qlId, numericSeed(seed, entry.qlId, 0));
@@ -446,6 +463,9 @@ export function runSapQuestionStudioPipeline(
     throw new Error(`${explicitQl} is owned by ${explicitDescriptor.checkpointId}, not ${checkpointId}.`);
   }
 
+  if (!explicitDescriptor && !sapSupportsBand(checkpointId, options.difficulty)) {
+    throw new Error(`No active SAP QLs match ${checkpointId} / ${options.difficulty}`);
+  }
   const scoped = explicitDescriptor
     ? [explicitDescriptor]
     : SAP_QUESTION_STUDIO_QLS.filter((entry) => entry.checkpointId === checkpointId && entry.defaultWeight > 0);
@@ -460,21 +480,10 @@ export function runSapQuestionStudioPipeline(
   );
   if (scopedResult) return scopedResult;
 
-  if (!explicitDescriptor && options.difficulty) {
-    const chapterPool = SAP_QUESTION_STUDIO_QLS.filter((entry) => entry.defaultWeight > 0);
-    const chapterResult = attemptFromPool(
-      chapterPool,
-      `${seed}:chapter-difficulty-fallback`,
-      options.difficulty,
-      Math.max(800, chapterPool.length * 12),
-    );
-    if (chapterResult) return chapterResult;
-  }
-
   const scope = explicitQl ?? checkpointId;
   throw new Error(
     options.difficulty
-      ? `Unable to generate ${options.difficulty} SAP content from ${scope} or the registered chapter mix.`
+      ? `Unable to generate ${options.difficulty} SAP content from ${scope}.`
       : `Unable to generate SAP content from ${scope}.`,
   );
 }
@@ -490,4 +499,22 @@ export function replaySapQuestionStudioSource(checkpointId: string, qlId: string
   const registered = REGISTRATION_BY_QL.get(descriptor.qlId);
   if (!registered) throw new Error(`Missing SAP generator registration for ${descriptor.qlId}.`);
   return normalizePackage(descriptor, registered.generate(sourceSeed), seed, sourceSeed);
+}
+
+// Keep replay deterministic even when a small operand pool repeats within a batch.
+export function nextSapQuestion(
+  cp: SapSelectableCpId,
+  options: SapQuestionStudioPipelineOptions & { seed: string },
+  seen: Set<string>,
+) {
+  for (let attempt = 0; ; attempt++) {
+    const seed = attempt ? options.seed + ":retry:" + attempt : options.seed;
+    const englishPackage = runSapQuestionStudioPipeline(cp, { ...options, seed });
+    const key = sapPromptKey(englishPackage);
+    // A fixed template can exhaust its finite pool. Preserve the requested count.
+    if (!seen.has(key) || attempt === 12) {
+      seen.add(key);
+      return { englishPackage, seed };
+    }
+  }
 }

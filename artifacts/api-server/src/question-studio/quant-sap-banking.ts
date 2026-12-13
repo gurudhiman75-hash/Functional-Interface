@@ -5,7 +5,7 @@ import {
   type SapBankingQuestionStudioRequest,
 } from "../quant-v4/topics/Arithmetic/subtopics/SimplificationAndApproximation/question-studio-banking-integration";
 import {
-  SAP_QUESTION_STUDIO_CP_IDS,
+  SAP_SELECTABLE_CP_IDS,
 } from "../quant-v4/topics/Arithmetic/subtopics/SimplificationAndApproximation/question-studio-adapter";
 import type {
   QuestionStudioGenerationRequest,
@@ -43,7 +43,7 @@ export async function generateSapBankingEngineBatch(
 
 export const SAP_BANKING_ENGINE_METADATA = Object.freeze({
   packageId: "SAP",
-  cpIds: [...SAP_QUESTION_STUDIO_CP_IDS],
+  cpIds: [...SAP_SELECTABLE_CP_IDS],
   supportedExamProfiles: [
     ...SAP_BANKING_QUESTION_STUDIO_CAPABILITY.supportedExamProfiles,
   ],

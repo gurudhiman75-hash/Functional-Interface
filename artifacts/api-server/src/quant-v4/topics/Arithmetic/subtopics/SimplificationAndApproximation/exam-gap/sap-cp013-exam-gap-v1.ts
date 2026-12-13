@@ -2,9 +2,6 @@
  * SAP-CP-013: simplification and approximation types that SSC and banking
  * papers ask often but the frozen QL-001..211 authority does not cover.
  *
- * Served only when SAP-CP-013 or one of its QLs is requested explicitly; the
- * chapter mix keeps rotating through SAP-CP-001..012 only.
- *
  * Every question is built from exact arithmetic. The worked steps in en/hi/pa
  * are written from the question's own numbers and re-checked against the
  * answer before the question is returned; a failed check means the seed is
@@ -46,6 +43,10 @@ export const SAP_CP013_QLS: readonly SapCp013Entry[] = Object.freeze([
   { qlId: "SAP-QL-221", mode: "BANK_APPROX_DIVIDE_SQUARE", title: "Bank-style approximation: ÷ and a square", difficulty: "Easy" },
   { qlId: "SAP-QL-222", mode: "BANK_APPROX_PERCENT_PRODUCT", title: "Bank-style approximation: percent and product", difficulty: "Medium" },
   { qlId: "SAP-QL-223", mode: "BANK_APPROX_ROOT_FRACTION", title: "Bank-style approximation: root and fraction of a number", difficulty: "Hard" },
+  { qlId: "SAP-QL-224", mode: "RECIPROCAL_PERCENT", title: "Approximation using familiar percentages", difficulty: "Hard" },
+  { qlId: "SAP-QL-225", mode: "NESTED_SIGNS", title: "Nested subtraction with negative numbers", difficulty: "Medium" },
+  { qlId: "SAP-QL-226", mode: "GROUPED_OF", title: "Division by a grouped product", difficulty: "Easy" },
+  { qlId: "SAP-QL-227", mode: "FRACTION_RATIO", title: "Division of sums and differences of fractions", difficulty: "Medium" },
 ]);
 
 export interface SapCp013Content {
@@ -752,6 +753,122 @@ function bankRootFraction(r: Rand): Built {
 /* entry point                                                         */
 /* ------------------------------------------------------------------ */
 
+function reciprocalPercent(r: Rand): Built {
+  const a = int(r, 12, 48),
+    b = int(r, 11, 36),
+    c = int(r, 5, 19);
+  const ans = a + b - c;
+  const o = bankOptions(r, ans, 0.0909 * 11 * a + 0.1667 * 6 * b - 0.1111 * 9 * c, 4);
+  if (!o) return;
+  const expr = `9.09% of ${11 * a} + 16.67% of ${6 * b} − 11.11% of ${9 * c}`;
+  const native = expr.replaceAll(" of ", " × ");
+  const rule = "9.09% ≈ 1/11, 16.67% ≈ 1/6, 11.11% ≈ 1/9";
+  const sum = `${a} + ${b} − ${c} = ${ans}`;
+  return {
+    stem: BANK_STEM(tri(expr, native, native)),
+    ...o,
+    answer: String(ans),
+    lines: build(
+      [
+        tri(
+          `Use fractions close to the given percentages: ${rule}.`,
+          `दिए गए प्रतिशतों के लगभग बराबर भिन्न लें: ${rule}।`,
+          `ਦਿੱਤੀਆਂ ਪ੍ਰਤੀਸ਼ਤਾਂ ਦੇ ਨੇੜੇ ਦੀਆਂ ਭਿੰਨਾਂ ਲਓ: ${rule}।`,
+        ),
+        tri(`The estimated value is ${sum}.`, `अनुमानित मान है ${sum}।`, `ਅੰਦਾਜ਼ਨ ਮੁੱਲ ਹੈ ${sum}।`),
+      ],
+      String(ans),
+    ),
+  };
+}
+
+function worked(r: Rand, expr: string, ans: number, errors: number[], steps: Tri[]): Built {
+  const o = shuffled(r, String(ans), errors.map(String));
+  if (!o) return;
+  const native = expr.replaceAll(" of ", " × ");
+  return {
+    stem: tri(`Simplify: ${expr}`, `सरल कीजिए: ${native}`, `ਸਰਲ ਕਰੋ: ${native}`),
+    ...o,
+    answer: String(ans),
+    lines: build(steps, String(ans)),
+  };
+}
+
+function nestedSigns(r: Rand): Built {
+  const a = int(r, 48, 95),
+    u = int(r, 2, 6),
+    v = int(r, 3, 8),
+    q = int(r, 6, 14),
+    p = int(r, 2, 8);
+  const d = int(r, 8, 15),
+    e = int(r, 3, 7),
+    f = int(r, 2, 7),
+    t = d - e + f,
+    ans = a - q - p + t;
+  const first = `${q * u * v} ÷ (${u} × ${v}) = ${q},  ${d} − ${e} + ${f} = ${t}`;
+  const last = `${a} − [${q} + ${p} − ${t}] = ${a} − (${q + p - t}) = ${ans}`;
+  return worked(
+    r,
+    `${a} − [${q * u * v} ÷ (${u} × ${v}) − (−${p}) − (${d} − ${e} + ${f})]`,
+    ans,
+    [ans + 2 * p, ans - 2 * t, ans - 2 * f],
+    [
+      tri(first + ".", first + "।", first + "।"),
+      tri(`Subtracting −${p} adds ${p}.`, `−${p} घटाने पर ${p} जुड़ता है।`, `−${p} ਘਟਾਉਣ ਨਾਲ ${p} ਜੁੜਦਾ ਹੈ।`),
+      tri(last + ".", last + "।", last + "।"),
+    ],
+  );
+}
+
+function groupedOf(r: Rand): Built {
+  const b = int(r, 2, 6),
+    c = int(r, 3, 9),
+    q = int(r, 6, 16),
+    d = int(r, 3, 8),
+    e = int(r, 2, 9),
+    ans = q * d + e;
+  const first = `${b} × ${c} = ${b * c}`,
+    last = `${b * c * q} ÷ ${b * c} × ${d} + ${e} = ${q} × ${d} + ${e} = ${ans}`;
+  return worked(
+    r,
+    `${b * c * q} ÷ (${b} of ${c}) × ${d} + ${e}`,
+    ans,
+    [ans - 2 * e, ans + d, q * (d + e)],
+    [
+      tri(
+        `Start inside the brackets: ${first}.`,
+        `पहले कोष्ठक हल करें: ${first}।`,
+        `ਪਹਿਲਾਂ ਬਰੈਕਟ ਹੱਲ ਕਰੋ: ${first}।`,
+      ),
+      tri(last + ".", last + "।", last + "।"),
+    ],
+  );
+}
+
+function fractionRatio(r: Rand): Built {
+  const a = int(r, 2, 12),
+    b = a + 1,
+    d = int(r, 2, 8),
+    den = a * b,
+    ans = (a + b) * d;
+  const first = `1/${a} + 1/${b} = ${a + b}/${den},  1/${a} − 1/${b} = 1/${den}`;
+  const last = `(${a + b}/${den}) ÷ (1/${den}) × ${d} = ${a + b} × ${d} = ${ans}`;
+  return worked(
+    r,
+    `(1/${a} + 1/${b}) ÷ (1/${a} − 1/${b}) × ${d}`,
+    ans,
+    [ans - d, ans + d, a + b],
+    [
+      tri(
+        `Use ${den} as the common denominator: ${first}.`,
+        `दोनों का हर ${den} लें: ${first}।`,
+        `ਦੋਵਾਂ ਦਾ ਹਰ ${den} ਲਓ: ${first}।`,
+      ),
+      tri(last + ".", last + "।", last + "।"),
+    ],
+  );
+}
+
 const BUILDERS: Record<string, (r: Rand) => Built> = {
   DECIMAL_SQUARE_ROOT: decimalRoot,
   DIFFERENCE_OF_SQUARES: differenceOfSquares,
@@ -765,6 +882,10 @@ const BUILDERS: Record<string, (r: Rand) => Built> = {
   BANK_APPROX_DIVIDE_SQUARE: bankDivideSquare,
   BANK_APPROX_PERCENT_PRODUCT: bankPercentProduct,
   BANK_APPROX_ROOT_FRACTION: bankRootFraction,
+  FRACTION_RATIO: fractionRatio,
+  GROUPED_OF: groupedOf,
+  NESTED_SIGNS: nestedSigns,
+  RECIPROCAL_PERCENT: reciprocalPercent,
 };
 
 export function isSapCp013Ql(qlId: unknown): boolean {
@@ -848,7 +969,7 @@ export function sapCp013Package(content: SapCp013Content, language: "en" | "hi" 
       qlTitle: entry.title,
       sourceSeed: content.sourceSeed,
       specialist: false,
-      explicitRequestOnly: true,
+      explicitRequestOnly: false,
       questionBankWritable: true,
       testEligible: true,
       publiclyPublishable: true,
