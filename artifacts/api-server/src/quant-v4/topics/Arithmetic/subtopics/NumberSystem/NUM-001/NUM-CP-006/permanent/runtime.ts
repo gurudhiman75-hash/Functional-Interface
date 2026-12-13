@@ -1,3 +1,4 @@
+import { examStem } from "../../../exam-stems";
 import {
   NUM_CP006_PERMANENT_QL_IDS,
   getNumCp006PermanentAllocation,
@@ -92,7 +93,7 @@ export function runNumCp006PermanentPipeline(
     difficulty: generated.difficulty,
     answerSemantic: generated.answerSemantic,
     representation: generated.representation,
-    stem: generated.stem,
+    stem: examStem(allocation.qlId, seed, generated.hiddenState) ?? generated.stem,
     options: generated.options,
     correctIndex: generated.correctIndex,
     canonicalAnswer: generated.canonicalAnswer,

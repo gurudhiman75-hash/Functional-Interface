@@ -1,12 +1,13 @@
-import { runNumCp007PermanentPipeline } from "../permanent/runtime.ts";
-import type { NumCp007PermanentQlId } from "../permanent/allocation.ts";
-import type { NumCp007PermanentQuestion } from "../permanent/runtime.ts";
+import { examStem } from "../../../exam-stems";
+import { runNumCp007PermanentPipeline } from "../permanent/runtime";
+import type { NumCp007PermanentQlId } from "../permanent/allocation";
+import type { NumCp007PermanentQuestion } from "../permanent/runtime";
 import type {
   NumCp007LocalizedExplanation,
   NumCp007LocalizedOption,
   NumCp007LocalizedQuestion,
   NumCp007TranslatedLocale,
-} from "./types.ts";
+} from "./types";
 
 export interface NumCp007LocalizedRuntimeInput {
   readonly questionLanguageId?: NumCp007PermanentQlId;
@@ -524,7 +525,7 @@ export function generateNumCp007LocalizedQuestion(input: NumCp007LocalizedRuntim
     ...english,
     locale: input.locale,
     language,
-    stem: localizedStem(english, input.locale),
+    stem: examStem(english.permanentQlId, english.seed, english.hiddenState, input.locale) ?? localizedStem(english, input.locale),
     options,
     canonicalAnswer,
     verifierAnswer,

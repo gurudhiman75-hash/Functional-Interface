@@ -374,7 +374,7 @@ function intervalState(seed: number): { lower: number; upper: number } {
   }
   if (edge === 1) {
     const prime = nextPrime(20 + seed * 5);
-    return { lower: prime, upper: prime };
+    return { lower: prime - 1, upper: nextPrime(prime) - 1 };
   }
   const lower = 5 + ((seed * 11) % 120);
   return { lower, upper: lower + 8 + (seed % 10) };
@@ -561,13 +561,25 @@ function generatePrimeClaim(seed: number): NumCp004RetainedQuestion {
 
 function factorState(seed: number): PrimePower[] {
   const rng = createRng(seed, "FACTOR_STATE");
-  const support = 2 + ((seed - 1) % 3);
-  const primes = [...SMALL_PRIMES.slice(0, 8)];
+  // Choose distinct bases and powers independently. Keep products small
+  // enough to factor by hand, including the five-prime cases.
+  const support = randomInt(rng, 2, 5);
+  const primes = [...SMALL_PRIMES.slice(0, support >= 4 ? 6 : 8)];
   const factors: PrimePower[] = [];
   for (let index = 0; index < support; index += 1) {
     const prime = primes.splice(randomInt(rng, 0, primes.length - 1), 1)[0]!;
-    const exponent = 1 + ((seed + index) % 3);
-    factors.push({ prime, exponent });
+    factors.push({ prime, exponent: 1 });
+  }
+  let product = multiplyPrimePowers(factors);
+  for (let i = 0; i < factors.length; i++) {
+    const prime = factors[i]!.prime;
+    const target = randomInt(rng, 1, prime <= 5 ? 5 : 3);
+    let exponent = 1;
+    while (exponent < target && product * prime <= 100_000) {
+      product *= prime;
+      exponent++;
+    }
+    factors[i] = { prime, exponent };
   }
   return factors.sort((a, b) => a.prime - b.prime);
 }

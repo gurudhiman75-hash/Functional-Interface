@@ -33,14 +33,32 @@ export function numCp015Generate(ql: Ql, seed: number, language: Lang): Built {
     const mode = rng.pick(["OR", "OR", "NEITHER", "ONE", "A_NOT_B"] as const);
     const ans = mode === "OR" ? orC : mode === "NEITHER" ? total - orC : mode === "ONE" ? orC - cL : cA - cL;
     const dist = mode === "OR" ? [cA + cB, orC + 1, orC - 1, cA + cB - cL * 2] : mode === "NEITHER" ? [total - cA - cB, total - orC + 1, total - orC - 1, orC] : mode === "ONE" ? [orC, cA + cB, orC - cL * 2, orC - cL + 1] : [cA, cA - cL + 1, cA - cL - 1, cA - cB];
-    const q = { OR: T(`${a} or ${b}`, `${a} या ${b}`, `${a} ਜਾਂ ${b}`), NEITHER: T(`neither ${a} nor ${b}`, `न तो ${a} से और न ही ${b}`, `ਨਾ ${a} ਨਾਲ ਅਤੇ ਨਾ ${b}`), ONE: T(`exactly one of ${a} and ${b}`, `${a} और ${b} में से ठीक एक`, `${a} ਅਤੇ ${b} ਵਿੱਚੋਂ ਠੀਕ ਇੱਕ`), A_NOT_B: T(`${a} but not by ${b}`, `${a} से लेकिन ${b} से नहीं`, `${a} ਨਾਲ ਪਰ ${b} ਨਾਲ ਨਹੀਂ`) }[mode];
-    const stem = T(`How many integers from ${lo} to ${hi}, both inclusive, are divisible by ${mode === "NEITHER" ? "" : ""}${q}?`, `${lo} से ${hi} तक (दोनों सहित) कितने पूर्णांक ${q} से विभाज्य हैं?`, `${lo} ਤੋਂ ${hi} ਤੱਕ (ਦੋਵੇਂ ਸਮੇਤ) ਕਿੰਨੇ ਪੂਰਨ ਅੰਕ ${q} ਨਾਲ ਵੰਡਣਯੋਗ ਹਨ?`).replace("divisible by neither", "divisible by neither").replace(/divisible by (neither .*)\?/, "divisible by $1?").replace("से विभाज्य हैं?", mode === "NEITHER" || mode === "ONE" || mode === "A_NOT_B" || mode === "OR" ? "से विभाज्य हैं?" : "से विभाज्य हैं?");
-    const fixedStem = mode === "NEITHER" ? T(`How many integers from ${lo} to ${hi}, both inclusive, are divisible by neither ${a} nor ${b}?`, `${lo} से ${hi} तक (दोनों सहित) कितने पूर्णांक न तो ${a} से और न ही ${b} से विभाज्य हैं?`, `${lo} ਤੋਂ ${hi} ਤੱਕ (ਦੋਵੇਂ ਸਮੇਤ) ਕਿੰਨੇ ਪੂਰਨ ਅੰਕ ਨਾ ${a} ਨਾਲ ਅਤੇ ਨਾ ${b} ਨਾਲ ਵੰਡਣਯੋਗ ਹਨ?`) : stem;
-    const P = (e: string, h: string, p: string) => T(e, h, p);
-    return { stem: fixedStem, answer: ans, distractors: dist, state: { mode, a, b, lo, hi, lcm: L, cA, cB, cL, total }, concept: P(`Count the multiples of each number in the range, then remove the double count of common multiples (multiples of the LCM): n(A ∪ B) = n(A) + n(B) − n(A ∩ B).`, `सीमा में हर संख्या के गुणजों की गिनती करें, फिर उभयनिष्ठ गुणजों (${"लघुत्तम समापवर्त्य"} के गुणज) की दोहरी गिनती हटाएँ: n(A ∪ B) = n(A) + n(B) − n(A ∩ B)।`, `ਸੀਮਾ ਵਿੱਚ ਹਰ ਸੰਖਿਆ ਦੇ ਗੁਣਜਾਂ ਦੀ ਗਿਣਤੀ ਕਰੋ, ਫਿਰ ਸਾਂਝੇ ਗੁਣਜਾਂ (ਲਘੂਤਮ ਸਮਾਪਵਰਤ ਦੇ ਗੁਣਜ) ਦੀ ਦੋਹਰੀ ਗਿਣਤੀ ਹਟਾਓ: n(A ∪ B) = n(A) + n(B) − n(A ∩ B)।`),
-      steps: [P(`Multiples of ${a}: ⌊${hi}/${a}⌋ − ⌊${lo - 1}/${a}⌋ = ${cA}`, `${a} के गुणज: ⌊${hi}/${a}⌋ − ⌊${lo - 1}/${a}⌋ = ${cA}`, `${a} ਦੇ ਗੁਣਜ: ⌊${hi}/${a}⌋ − ⌊${lo - 1}/${a}⌋ = ${cA}`), P(`Multiples of ${b}: ⌊${hi}/${b}⌋ − ⌊${lo - 1}/${b}⌋ = ${cB}`, `${b} के गुणज: ⌊${hi}/${b}⌋ − ⌊${lo - 1}/${b}⌋ = ${cB}`, `${b} ਦੇ ਗੁਣਜ: ⌊${hi}/${b}⌋ − ⌊${lo - 1}/${b}⌋ = ${cB}`), P(`Common multiples are multiples of LCM(${a}, ${b}) = ${L}: ${cL}`, `उभयनिष्ठ गुणज ${L} (= ${a} और ${b} का लघुत्तम समापवर्त्य) के गुणज हैं: ${cL}`, `ਸਾਂਝੇ ਗੁਣਜ ${L} (= ${a} ਅਤੇ ${b} ਦਾ ਲਘੂਤਮ ਸਮਾਪਵਰਤ) ਦੇ ਗੁਣਜ ਹਨ: ${cL}`), mode === "OR" ? `${cA} + ${cB} − ${cL} = ${ans}` : mode === "NEITHER" ? `${total} − (${cA} + ${cB} − ${cL}) = ${total} − ${orC} = ${ans}` : mode === "ONE" ? `(${cA} − ${cL}) + (${cB} − ${cL}) = ${ans}` : `${cA} − ${cL} = ${ans}`],
-      shortcut: P(`Use count = ⌊upper ÷ k⌋ − ⌊(lower − 1) ÷ k⌋ for each divisor.`, `हर भाजक के लिए गिनती = ⌊ऊपरी ÷ k⌋ − ⌊(निचली − 1) ÷ k⌋ का प्रयोग करें।`, `ਹਰ ਭਾਜਕ ਲਈ ਗਿਣਤੀ = ⌊ਉੱਪਰਲੀ ÷ k⌋ − ⌊(ਹੇਠਲੀ − 1) ÷ k⌋ ਵਰਤੋ।`),
-      trap: P(`Adding ${cA} + ${cB} counts the common multiples twice.`, `${cA} + ${cB} जोड़ने पर उभयनिष्ठ गुणज दो बार गिने जाते हैं।`, `${cA} + ${cB} ਜੋੜਨ 'ਤੇ ਸਾਂਝੇ ਗੁਣਜ ਦੋ ਵਾਰ ਗਿਣੇ ਜਾਂਦੇ ਹਨ।`) };
+    const range = T(`How many integers from ${lo} to ${hi}, inclusive,`, `${lo} से ${hi} तक कितनी संख्याएँ`, `${lo} ਤੋਂ ${hi} ਤੱਕ ਕਿੰਨੀਆਂ ਸੰਖਿਆਵਾਂ`);
+    const condition = {
+      OR: T(`are divisible by ${a} or ${b} or both?`, `${a} या ${b} या दोनों से पूरी तरह विभाजित होती हैं?`, `${a} ਜਾਂ ${b} ਜਾਂ ਦੋਵਾਂ ਨਾਲ ਪੂਰੀਆਂ ਵੰਡੀਆਂ ਜਾਂਦੀਆਂ ਹਨ?`),
+      NEITHER: T(`are divisible by neither ${a} nor ${b}?`, `न तो ${a} से और न ही ${b} से विभाज्य हैं?`, `ਨਾ ਤਾਂ ${a} ਨਾਲ ਤੇ ਨਾ ਹੀ ${b} ਨਾਲ ਪੂਰੀਆਂ ਵੰਡੀਆਂ ਜਾਂਦੀਆਂ ਹਨ?`),
+      ONE: T(`are divisible by exactly one of ${a} and ${b}?`, `${a} और ${b} में से केवल एक से विभाज्य हैं?`, `${a} ਤੇ ${b} ਵਿੱਚੋਂ ਸਿਰਫ਼ ਇੱਕ ਨਾਲ ਪੂਰੀਆਂ ਵੰਡੀਆਂ ਜਾਂਦੀਆਂ ਹਨ?`),
+      A_NOT_B: T(`are divisible by ${a} but not by ${b}?`, `${a} से विभाज्य हैं लेकिन ${b} से नहीं?`, `${a} ਨਾਲ ਪੂਰੀਆਂ ਵੰਡੀਆਂ ਜਾਂਦੀਆਂ ਹਨ ਪਰ ${b} ਨਾਲ ਨਹੀਂ?`),
+    }[mode];
+    const multiples = (k:number, count:number) => {
+      const first = Math.ceil(lo/k)*k, last = Math.floor(hi/k)*k;
+      const calculation = `(${last} − ${first}) ÷ ${k} + 1 = ${count}`;
+      return T(`Multiples of ${k}: ${calculation}`, `${k} के गुणज: ${calculation}`, `${k} ਦੇ ਗੁਣਜ: ${calculation}`);
+    };
+    const steps = [multiples(a,cA)];
+    if (mode !== "A_NOT_B") steps.push(multiples(b,cB));
+    steps.push(T(`Numbers divisible by both are multiples of ${L}.`, `दोनों से विभाज्य संख्याएँ ${L} के गुणज हैं।`, `ਦੋਵਾਂ ਨਾਲ ਪੂਰੀਆਂ ਵੰਡੀਆਂ ਜਾਣ ਵਾਲੀਆਂ ਸੰਖਿਆਵਾਂ ${L} ਦੇ ਗੁਣਜ ਹਨ।`), multiples(L,cL));
+    const why = {
+      OR: T("We counted the common multiples twice. Subtract them once.", "साझा गुणज दो बार गिने गए हैं। उन्हें एक बार घटाएँ।", "ਸਾਂਝੇ ਗੁਣਜ ਦੋ ਵਾਰ ਗਿਣੇ ਗਏ ਹਨ। ਇਨ੍ਹਾਂ ਨੂੰ ਇੱਕ ਵਾਰ ਘਟਾਓ।"),
+      ONE: T("Remove the common multiples from each list.", "दोनों सूचियों से साझा गुणज हटा दें।", "ਦੋਵੇਂ ਸੂਚੀਆਂ ਵਿੱਚੋਂ ਸਾਂਝੇ ਗੁਣਜ ਹਟਾ ਦਿਓ।"),
+      NEITHER: T(`There are ${hi} − ${lo} + 1 = ${total} numbers. Remove those divisible by either number, counting each only once.`, `कुल ${hi} − ${lo} + 1 = ${total} संख्याएँ हैं। इनमें से किसी भी एक से विभाज्य संख्या को एक बार हटाएँ।`, `ਕੁੱਲ ${hi} − ${lo} + 1 = ${total} ਸੰਖਿਆਵਾਂ ਹਨ। ਕਿਸੇ ਵੀ ਇੱਕ ਨਾਲ ਪੂਰੀ ਵੰਡੀ ਜਾਣ ਵਾਲੀ ਸੰਖਿਆ ਨੂੰ ਇੱਕ ਵਾਰ ਹਟਾਓ।`),
+      A_NOT_B: T(`Remove the ${cL} multiples that are also divisible by ${b}.`, `इनमें से ${cL} गुणज ${b} से भी विभाज्य हैं। इन्हें घटाएँ।`, `ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ${cL} ਗੁਣਜ ${b} ਨਾਲ ਵੀ ਪੂਰੇ ਵੰਡੇ ਜਾਂਦੇ ਹਨ। ਇਨ੍ਹਾਂ ਨੂੰ ਘਟਾਓ।`)
+    }[mode];
+    steps.push(why, mode === "OR" ? `${cA} + ${cB} − ${cL} = ${ans}` : mode === "NEITHER" ? `${total} − (${cA} + ${cB} − ${cL}) = ${ans}` : mode === "ONE" ? `(${cA} − ${cL}) + (${cB} − ${cL}) = ${ans}` : `${cA} − ${cL} = ${ans}`);
+    return {stem: `${range} ${condition}`, answer: ans, distractors: dist, state: {mode,a,b,lo,hi,lcm:L,cA,cB,cL,total}, steps,
+      concept: T("Find the first and last multiples in the range.", "पहले इस सीमा में पहला और आखिरी गुणज खोजें।", "ਪਹਿਲਾਂ ਇਸ ਹੱਦ ਵਿੱਚ ਪਹਿਲਾ ਤੇ ਆਖ਼ਰੀ ਗੁਣਜ ਲੱਭੋ।"),
+      shortcut: T(`The LCM of ${a} and ${b} is ${L}.`, `${a} और ${b} का लघुत्तम समापवर्त्य ${L} है।`, `${a} ਤੇ ${b} ਦਾ ਲਘੁਤਮ ਸਾਂਝਾ ਗੁਣਜ ${L} ਹੈ।`),
+      trap: T("Add 1 to include the first multiple.", "पहले गुणज को भी गिनने के लिए 1 जोड़ें।", "ਪਹਿਲਾ ਗੁਣਜ ਵੀ ਗਿਣਨ ਲਈ 1 ਜੋੜੋ।")};
   }
   if (ql === "NUM-QL-255") {
     const P = (e: string, h: string, p: string) => T(e, h, p);
@@ -90,7 +108,9 @@ export function numCp015Generate(ql: Ql, seed: number, language: Lang): Built {
     const P = (e: string, h: string, p: string) => T(e, h, p);
     const lo = rng.pick([1, 1, 1, 30, 50, 101]); const hi = lo + rng.int(80, 900); const sq = Math.floor(Math.sqrt(hi)) - Math.ceil(Math.sqrt(lo)) + 1; const rootsHi = Math.floor(Math.sqrt(hi)), rootsLo = Math.ceil(Math.sqrt(lo));
     return { stem: T(`How many integers from ${lo} to ${hi}, both inclusive, have an odd number of positive divisors?`, `${lo} से ${hi} तक (दोनों सहित) कितने पूर्णांकों के धनात्मक भाजकों की संख्या विषम है?`, `${lo} ਤੋਂ ${hi} ਤੱਕ (ਦੋਵੇਂ ਸਮੇਤ) ਕਿੰਨੇ ਪੂਰਨ ਅੰਕਾਂ ਦੇ ਧਨਾਤਮਕ ਭਾਜਕਾਂ ਦੀ ਗਿਣਤੀ ਟਾਂਕ ਹੈ?`), answer: sq, distractors: [sq + 1, sq - 1, Math.floor((hi - lo + 1) / 2), Math.floor(hi / 10)], state: { lower: lo, upper: hi, firstRoot: rootsLo, lastRoot: rootsHi, count: sq },
-      concept: P(`Divisors come in pairs (d, n ÷ d); the count is odd only when a pair collapses, which happens exactly when n is a perfect square.`, `भाजक जोड़ियों (d, n ÷ d) में आते हैं; संख्या तभी विषम होती है जब कोई जोड़ी एक हो जाए, यह ठीक तब होता है जब n पूर्ण वर्ग हो।`, `ਭਾਜਕ ਜੋੜਿਆਂ (d, n ÷ d) ਵਿੱਚ ਆਉਂਦੇ ਹਨ; ਗਿਣਤੀ ਤਦ ਹੀ ਟਾਂਕ ਹੁੰਦੀ ਹੈ ਜਦੋਂ ਕੋਈ ਜੋੜੀ ਇੱਕ ਹੋ ਜਾਵੇ, ਇਹ ਠੀਕ ਤਦ ਹੁੰਦਾ ਹੈ ਜਦੋਂ n ਪੂਰਨ ਵਰਗ ਹੋਵੇ।`),
+      concept: P("Take 16. Its factors pair up as 1 × 16, 2 × 8 and 4 × 4. We count 4 only once. Only perfect squares have a pair like this, so only they have an odd number of factors.",
+        "16 को देखें। इसके गुणनखंडों के जोड़े हैं 1 × 16, 2 × 8 और 4 × 4। हम 4 को एक ही बार गिनते हैं। ऐसा सिर्फ़ पूर्ण वर्गों में होता है, इसलिए केवल उनके गुणनखंडों की संख्या विषम होती है।",
+        "16 ਨੂੰ ਵੇਖੋ। ਇਸ ਦੇ ਗੁਣਨਖੰਡਾਂ ਦੇ ਜੋੜੇ ਹਨ 1 × 16, 2 × 8 ਅਤੇ 4 × 4। ਅਸੀਂ 4 ਨੂੰ ਇੱਕੋ ਵਾਰ ਗਿਣਦੇ ਹਾਂ। ਅਜਿਹਾ ਸਿਰਫ਼ ਪੂਰਨ ਵਰਗਾਂ ਵਿੱਚ ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ ਸਿਰਫ਼ ਉਨ੍ਹਾਂ ਦੇ ਗੁਣਨਖੰਡਾਂ ਦੀ ਗਿਣਤੀ ਟਾਂਕ ਹੁੰਦੀ ਹੈ।"),
       steps: [P(`So count the perfect squares from ${lo} to ${hi}.`, `अतः ${lo} से ${hi} तक पूर्ण वर्ग गिनें।`, `ਇਸ ਲਈ ${lo} ਤੋਂ ${hi} ਤੱਕ ਪੂਰਨ ਵਰਗ ਗਿਣੋ।`), P(`Smallest root with square ≥ ${lo}: ${rootsLo};  largest root with square ≤ ${hi}: ${rootsHi}.`, `वर्ग ≥ ${lo} वाला सबसे छोटा मूल: ${rootsLo};  वर्ग ≤ ${hi} वाला सबसे बड़ा मूल: ${rootsHi}।`, `ਵਰਗ ≥ ${lo} ਵਾਲਾ ਸਭ ਤੋਂ ਛੋਟਾ ਮੂਲ: ${rootsLo};  ਵਰਗ ≤ ${hi} ਵਾਲਾ ਸਭ ਤੋਂ ਵੱਡਾ ਮੂਲ: ${rootsHi}।`), `${rootsHi} − ${rootsLo} + 1 = ${sq}`], shortcut: P(`Count = ⌊√upper⌋ − ⌈√lower⌉ + 1.`, `गिनती = ⌊√ऊपरी⌋ − ⌈√निचली⌉ + 1।`, `ਗਿਣਤੀ = ⌊√ਉੱਪਰਲੀ⌋ − ⌈√ਹੇਠਲੀ⌉ + 1।`), trap: P(`Only perfect squares have an odd number of divisors — not odd numbers.`, `केवल पूर्ण वर्गों के भाजकों की संख्या विषम होती है — विषम संख्याओं की नहीं।`, `ਸਿਰਫ਼ ਪੂਰਨ ਵਰਗਾਂ ਦੇ ਭਾਜਕਾਂ ਦੀ ਗਿਣਤੀ ਟਾਂਕ ਹੁੰਦੀ ਹੈ — ਟਾਂਕ ਸੰਖਿਆਵਾਂ ਦੀ ਨਹੀਂ।`) };
   }
   // NUM-QL-259 Euler totient
@@ -98,12 +118,32 @@ export function numCp015Generate(ql: Ql, seed: number, language: Lang): Built {
   let p1 = rng.pick([2, 3, 5, 7]); let p2 = rng.pick([2, 3, 5, 7, 11, 13]); while (p2 === p1) p2 = rng.pick([2, 3, 5, 7, 11, 13]);
   const e1 = rng.int(1, 3), e2 = rng.int(1, 2); const N = p1 ** e1 * p2 ** e2; const phi = N * (p1 - 1) * (p2 - 1) / (p1 * p2);
   const dist = [N - N / p1 - N / p2, N - N / p1, N - N / p2, N - N / p1 - N / p2 + 1, (p1 - 1) * (p2 - 1)];
-  return { stem: T(`How many positive integers not exceeding ${N} are co-prime to ${N}?`, `${N} से बड़े न होने वाले कितने धनात्मक पूर्णांक ${N} के साथ सह-अभाज्य हैं?`, `${N} ਤੋਂ ਵੱਡੇ ਨਾ ਹੋਣ ਵਾਲੇ ਕਿੰਨੇ ਧਨਾਤਮਕ ਪੂਰਨ ਅੰਕ ${N} ਨਾਲ ਸਹਿ-ਅਭਾਜ ਹਨ?`), answer: phi, distractors: dist, state: { n: N, primes: [p1, p2], exponents: [e1, e2], phi },
-    concept: P(`Euler's totient: for n = p^a × q^b, the count of numbers up to n co-prime to n is n × (1 − 1/p) × (1 − 1/q).`, `यूलर का फलन: n = p^a × q^b के लिए n तक के n से सह-अभाज्य पूर्णांकों की संख्या n × (1 − 1/p) × (1 − 1/q) होती है।`, `ਯੂਲਰ ਫੰਕਸ਼ਨ: n = p^a × q^b ਲਈ n ਤੱਕ ਦੇ n ਨਾਲ ਸਹਿ-ਅਭਾਜ ਪੂਰਨ ਅੰਕਾਂ ਦੀ ਗਿਣਤੀ n × (1 − 1/p) × (1 − 1/q) ਹੁੰਦੀ ਹੈ।`),
-    steps: [`${N} = ${p1}${sup(e1)} × ${p2}${sup(e2)}`, `${N} × (1 − 1/${p1}) × (1 − 1/${p2}) = ${N} × ${p1 - 1}/${p1} × ${p2 - 1}/${p2}`, `= ${phi}`, P(`Check by inclusion–exclusion: ${N} − ${N / p1} − ${N / p2} + ${N / (p1 * p2)} = ${phi}.`, `समावेश–निषेध से जाँच: ${N} − ${N / p1} − ${N / p2} + ${N / (p1 * p2)} = ${phi}।`, `ਸ਼ਾਮਲ–ਬਾਹਰ ਨਾਲ ਜਾਂਚ: ${N} − ${N / p1} − ${N / p2} + ${N / (p1 * p2)} = ${phi}।`)], shortcut: P(`Only the distinct primes matter, not their powers: n × (p − 1)/p × (q − 1)/q.`, `केवल भिन्न अभाज्य मायने रखते हैं, उनकी घात नहीं: n × (p − 1)/p × (q − 1)/q।`, `ਸਿਰਫ਼ ਵੱਖਰੇ ਅਭਾਜ ਮਾਇਨੇ ਰੱਖਦੇ ਹਨ, ਉਨ੍ਹਾਂ ਦੀ ਘਾਤ ਨਹੀਂ: n × (p − 1)/p × (q − 1)/q।`), trap: P(`Subtracting only the multiples of ${p1} and ${p2} removes the multiples of ${p1 * p2} twice.`, `केवल ${p1} और ${p2} के गुणज घटाने पर ${p1 * p2} के गुणज दो बार घट जाते हैं।`, `ਸਿਰਫ਼ ${p1} ਅਤੇ ${p2} ਦੇ ਗੁਣਜ ਘਟਾਉਣ 'ਤੇ ${p1 * p2} ਦੇ ਗੁਣਜ ਦੋ ਵਾਰ ਘਟ ਜਾਂਦੇ ਹਨ।`) };
+  const both = p1 * p2;
+  return {
+    stem: T(`How many integers from 1 to ${N}, inclusive, are co-prime to ${N}?`,
+      `1 से ${N} तक कितनी संख्याएँ ${N} के साथ सह-अभाज्य हैं?`,
+      `1 ਤੋਂ ${N} ਤੱਕ ਕਿੰਨੀਆਂ ਸੰਖਿਆਵਾਂ ${N} ਨਾਲ ਸਹਿ-ਅਭਾਜ ਹਨ?`),
+    answer: phi, distractors: dist, state: { n: N, primes: [p1, p2], exponents: [e1, e2], phi },
+    concept: P(`A number is co-prime to ${N} if it shares no prime factor with ${N}.`,
+      `हमें ऐसी संख्याएँ चाहिए जिनका ${N} के साथ कोई साझा अभाज्य गुणनखंड न हो।`,
+      `ਸਾਨੂੰ ਉਹ ਸੰਖਿਆਵਾਂ ਚਾਹੀਦੀਆਂ ਹਨ ਜਿਨ੍ਹਾਂ ਦਾ ${N} ਨਾਲ ਕੋਈ ਸਾਂਝਾ ਅਭਾਜ ਗੁਣਨਖੰਡ ਨਾ ਹੋਵੇ।`),
+    steps: [
+      `${N} = ${p1}${sup(e1)} × ${p2}${sup(e2)}`,
+      ...[p1,p2].map(p=>P(`Multiples of ${p}: ${N} ÷ ${p} = ${N/p}`,
+        `${p} के गुणज: ${N} ÷ ${p} = ${N/p}`, `${p} ਦੇ ਗੁਣਜ: ${N} ÷ ${p} = ${N/p}`)),
+      P(`Subtract both counts. The multiples of ${both} were in both lists, so add them back once.`,
+        `दोनों गिनतियाँ घटाएँ। ${both} के गुणज दोनों सूचियों में थे, इसलिए उन्हें एक बार वापस जोड़ें।`,
+        `ਦੋਵੇਂ ਗਿਣਤੀਆਂ ਘਟਾਓ। ${both} ਦੇ ਗੁਣਜ ਦੋਵਾਂ ਸੂਚੀਆਂ ਵਿੱਚ ਸਨ, ਇਸ ਲਈ ਉਨ੍ਹਾਂ ਨੂੰ ਇੱਕ ਵਾਰ ਵਾਪਸ ਜੋੜੋ।`),
+      `${N} ÷ ${both} = ${N/both}`,
+      `${N} − ${N/p1} − ${N/p2} + ${N/both} = ${phi}`],
+    shortcut: P(`Count in groups of ${both}. Each group has ${(p1-1)*(p2-1)} such numbers.`,
+      `${both} के हर समूह में ऐसी ${(p1-1)*(p2-1)} संख्याएँ हैं।`,
+      `${both} ਦੇ ਹਰ ਸਮੂਹ ਵਿੱਚ ਅਜਿਹੀਆਂ ${(p1-1)*(p2-1)} ਸੰਖਿਆਵਾਂ ਹਨ।`),
+    trap: P("Remember to count 1.", "1 को भी गिनें।", "1 ਨੂੰ ਵੀ ਗਿਣੋ।")
+  };
 }
 
-function buildPackage(ql: Ql, language: Lang, seedText: string) {
+export function buildNumCp015Package(ql: Ql, language: Lang, seedText: string) {
   const seed = seedOf(seedText);
   const b = numCp015Generate(ql, seed, language);
   const ans = String(b.answer);
@@ -129,7 +169,7 @@ export async function generateNumCp015QuestionStudioBatch(request: NumCp015Reque
   const questions: any[] = []; const questionPackages: any[] = [];
   for (let index = 0; index < count; index++) {
     const ql = (explicitQl as Ql) || NUM_CP015_QL_IDS[(seedOf(`${batchSeed}:off`) + index) % NUM_CP015_QL_IDS.length]!;
-    const itemSeed = `${batchSeed}:${ql}:${index}`; const p = buildPackage(ql, language, itemSeed);
+    const itemSeed = `${batchSeed}:${ql}:${index}`; const p = buildNumCp015Package(ql, language, itemSeed);
     const base = { packageId: "NUM-002", canonicalProblemId: "NUM-CP-015", questionLanguageId: ql, qlId: ql, permanentQlId: ql, language, locale: language === "en" ? "en-IN" : language === "hi" ? "hi-IN" : "pa-IN" };
     questionPackages.push({ ...base, hiddenState: p.b.state, stem: p.b.stem, options: p.opts, correctIndex: p.correctIndex });
     questions.push({ ...base, text: p.b.stem, stem: p.b.stem, options: p.opts, correct: p.correctIndex, correctIndex: p.correctIndex, answer: p.ans,

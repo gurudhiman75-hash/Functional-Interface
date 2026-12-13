@@ -2,16 +2,16 @@
 
 ## Current authority
 
-Number System is fully implemented at permanent-allocation level across all fourteen checkpoints.
+Number System is fully implemented at permanent-allocation level across all fifteen checkpoints.
 
 ```text
 Student-facing chapter: Number System
 Runtime packages:       NUM-001, NUM-002
-Checkpoint range:       NUM-CP-001..NUM-CP-014
-Completed checkpoints:  NUM-CP-001..NUM-CP-014
-Permanent QLs:          NUM-QL-001..NUM-QL-253
-Next QL identity:       NUM-QL-254
-Question Studio:        CP008..CP014 shared NUM-002 review surface; earlier CPs keep checkpoint-specific release state
+Checkpoint range:       NUM-CP-001..NUM-CP-015
+Completed checkpoints:  NUM-CP-001..NUM-CP-015
+Permanent QLs:          NUM-QL-001..NUM-QL-259
+Next QL identity:       NUM-QL-260
+Question Studio:        NUM-001 (CP001–006) and NUM-002 (CP007–015), English, Hindi and Punjabi
 Question Bank:          locked unless separately authorized
 Scored tests/mocks:     locked unless separately authorized
 Public delivery:        locked
@@ -42,8 +42,9 @@ Historical design/completion records remain evidence of how each checkpoint reac
 | NUM-CP-012 | NUM-002 | NUM-QL-226..236 | 11 |
 | NUM-CP-013 | NUM-002 | NUM-QL-237..247 | 11 |
 | NUM-CP-014 | NUM-002 | NUM-QL-248..253 | 6 |
+| NUM-CP-015 | NUM-002 | NUM-QL-254..259 | 6 |
 
-Total permanent authorities: **253**. The allocation is contiguous with no duplicate or skipped identities.
+Total permanent authorities: **259**. The allocation is contiguous with no duplicate or skipped identities.
 
 ## Read in this order
 
@@ -57,9 +58,9 @@ Total permanent authorities: **253**. The allocation is contiguous with no dupli
 
 ## Audit state
 
-The chapter-wide systematic audit covers all **14 checkpoints / 253 permanent QLs**. CP-specific remediation gates now distinguish genuine breadth defects from legitimate finite conceptual/classification answer spaces.
+The chapter-wide systematic audit covers all **15 checkpoints / 259 permanent QLs**. CP-specific remediation gates now distinguish genuine breadth defects from legitimate finite conceptual/classification answer spaces.
 
-The final CP014 surface additionally enforces:
+The CP014 surface additionally enforces:
 - HARD-only synthesis difficulty;
 - multi-engine component evidence;
 - ablation evidence;
@@ -80,4 +81,4 @@ Question Studio visibility is governed separately by checkpoint-specific integra
 
 ## Next identity
 
-`NUM-QL-254` is unallocated. It may be consumed only by an explicit post-design authority amendment. There is no designed `NUM-CP-015`.
+`NUM-CP-015` owns `NUM-QL-254..259`. The next unallocated identity is `NUM-QL-260`.

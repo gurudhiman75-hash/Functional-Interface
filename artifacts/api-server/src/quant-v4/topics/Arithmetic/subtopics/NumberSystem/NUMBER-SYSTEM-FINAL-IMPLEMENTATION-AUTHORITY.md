@@ -1,10 +1,10 @@
 # ExamTree Number System — Final Implementation Authority
 
-**Status:** `FINAL_IMPLEMENTATION_RECONCILIATION_CANDIDATE`  
-**Canonical checkpoint range:** `NUM-CP-001..NUM-CP-014`  
-**Permanent chapter range:** `NUM-QL-001..NUM-QL-253`  
-**Next free Number System identity:** `NUM-QL-254`  
-**Additional designed checkpoint:** none (`NUM-CP-015` does not exist)
+**Status:** `FINAL_IMPLEMENTATION_RECONCILIATION_CANDIDATE`
+**Canonical checkpoint range:** `NUM-CP-001..NUM-CP-015`
+**Permanent chapter range:** `NUM-QL-001..NUM-QL-259`
+**Next free Number System identity:** `NUM-QL-260`
+**Latest checkpoint** — NUM-CP-015, Counting, Series and Digit-Usage Applications
 
 This record supersedes historical status lines in earlier design-completion documents that describe only the implementation state available when those documents were written. The mathematical checkpoint definitions remain valid; current permanent-allocation truth is governed by `design/number-system-final-allocation-authority.ts`.
 
@@ -26,23 +26,24 @@ This record supersedes historical status lines in earlier design-completion docu
 | 12 | NUM-CP-012 | NUM-002 | NUM-QL-226..236 | 11 | 11 |
 | 13 | NUM-CP-013 | NUM-002 | NUM-QL-237..247 | 11 | 11 |
 | 14 | NUM-CP-014 | NUM-002 | NUM-QL-248..253 | 6 | 6 |
+| 15 | NUM-CP-015 | NUM-002 | NUM-QL-254..259 | 6 | 6 |
 
-The allocation is contiguous. There are no duplicated or skipped permanent identities from `NUM-QL-001` through `NUM-QL-253`.
+The allocation is contiguous. There are no duplicated or skipped permanent identities from `NUM-QL-001` through `NUM-QL-259`.
 
 ## Final checkpoint boundary
 
-The complete Number System design contains exactly fourteen checkpoints:
+The complete Number System design contains exactly fifteen checkpoints:
 
 - `NUM-CP-001..006` in `NUM-001`;
-- `NUM-CP-007..014` in `NUM-002`.
+- `NUM-CP-007..015` in `NUM-002`.
 
-`NUM-CP-014 — Mixed Inverse, Optimisation and Number-Theory Synthesis` is the final designed checkpoint. A future `NUM-QL-254` may be allocated only by an explicit post-design authority amendment; it must not be consumed merely by continuing implementation after CP014.
+`NUM-CP-015` owns `NUM-QL-254..259`. The next unallocated identity is `NUM-QL-260`.
 
 ## Question Studio state
 
 Permanent allocation and Question Studio exposure are separate lifecycle dimensions.
 
-The shared `NUM-002` review surface currently includes the frozen CP008..CP014 sequence `NUM-QL-166..NUM-QL-253`, with package-only fallback preserved. Earlier Number System checkpoints retain their own release histories and must not be inferred to be Studio-visible solely because they own permanent QLs.
+Question Studio offers CP001–006 through `NUM-001` and CP007–015 through `NUM-002`. Chapter Mix works within the selected package.
 
 CP014 also preserves the later Trigonometry Question Studio aggregate and the specialized route ordering certified during its landing.
 
@@ -63,11 +64,11 @@ Data Sufficiency remains owned by `DSF-001`; final Number System reconciliation 
 
 Chapter closure must fail if any of the following occurs:
 
-1. any of the fourteen checkpoint identities disappears or a fifteenth appears without an authority amendment;
-2. package ownership changes from CP001..006=`NUM-001`, CP007..014=`NUM-002`;
+1. any of the fifteen checkpoint identities disappears or a sixteenth appears without an authority amendment;
+2. package ownership changes from CP001..006=`NUM-001`, CP007..015=`NUM-002`;
 3. a permanent range overlaps another range;
-4. any identity in `NUM-QL-001..253` is skipped;
-5. `NUM-QL-254` is silently allocated;
+4. any identity in `NUM-QL-001..259` is skipped;
+5. `NUM-QL-260` is silently allocated;
 6. checkpoint titles/package identities drift between the mathematical design blueprint and the live allocation authority;
 7. allocation reconciliation opens Question Bank/test/public gates.
 

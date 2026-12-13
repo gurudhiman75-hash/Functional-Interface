@@ -147,6 +147,25 @@ function prototype003(seed: number): Draft {
 }
 
 const terminatingDecimalCases = [
+  { display: "0.625", whole: 0, digits: 625, places: 3 },
+  { display: "0.72", whole: 0, digits: 72, places: 2 },
+  { display: "0.56", whole: 0, digits: 56, places: 2 },
+  { display: "0.16", whole: 0, digits: 16, places: 2 },
+  { display: "0.84", whole: 0, digits: 84, places: 2 },
+  { display: "0.075", whole: 0, digits: 75, places: 3 },
+  { display: "0.225", whole: 0, digits: 225, places: 3 },
+  { display: "0.064", whole: 0, digits: 64, places: 3 },
+  { display: "1.125", whole: 1, digits: 125, places: 3 },
+  { display: "1.875", whole: 1, digits: 875, places: 3 },
+  { display: "2.45", whole: 2, digits: 45, places: 2 },
+  { display: "0.35", whole: 0, digits: 35, places: 2 },
+  { display: "0.48", whole: 0, digits: 48, places: 2 },
+  { display: "0.32", whole: 0, digits: 32, places: 2 },
+  { display: "3.125", whole: 3, digits: 125, places: 3 },
+  { display: "0.125", whole: 0, digits: 125, places: 3 },
+  { display: "0.015", whole: 0, digits: 15, places: 3 },
+  { display: "0.85", whole: 0, digits: 85, places: 2 },
+
   { display: "0.375", whole: 0, digits: 375, places: 3 },
   { display: "1.25", whole: 1, digits: 25, places: 2 },
   { display: "2.125", whole: 2, digits: 125, places: 3 },
@@ -156,7 +175,7 @@ const terminatingDecimalCases = [
 ] as const;
 
 function prototype004(seed: number): Draft {
-  const c = choose(seed, terminatingDecimalCases, 6);
+  const c = terminatingDecimalCases[(seed + 6) % terminatingDecimalCases.length]!;
   const value = decimalDigitsToRational(c.whole, c.digits, c.places);
   const correct = fractionLatex(value);
   const scale = 10 ** c.places;
@@ -234,11 +253,13 @@ function prototype006(seed: number): Draft {
 }
 
 const terminatingFractions = [
+  rational(7, 8), rational(9, 16), rational(13, 40), rational(7, 25), rational(11, 20), rational(17, 50), rational(11, 125), rational(19, 80), rational(13, 16), rational(29, 40), rational(5, 8), rational(7, 16), rational(13, 25), rational(9, 20), rational(3, 40), rational(37, 50), rational(7, 80),
+
   rational(3, 8), rational(7, 20), rational(17, 40), rational(9, 125), rational(11, 16), rational(23, 25), rational(31, 50),
 ] as const;
 
 function prototype007(seed: number): Draft {
-  const value = choose(seed, terminatingFractions, 9);
+  const value = terminatingFractions[(seed + 9) % terminatingFractions.length]!;
   const decimal = terminatingDecimal(value);
   const correct = decimalLatex(decimal);
   const numeric = Number(decimal);
@@ -258,11 +279,13 @@ function prototype007(seed: number): Draft {
 }
 
 const recurringFractions = [
+  rational(2, 3), rational(1, 6), rational(4, 11), rational(7, 11), rational(7, 12), rational(2, 7), rational(3, 7), rational(11, 15), rational(13, 15), rational(4, 27), rational(5, 27), rational(5, 9), rational(7, 9), rational(7, 18), rational(5, 22), rational(8, 33), rational(5, 13),
+
   rational(1, 3), rational(5, 6), rational(2, 11), rational(5, 12), rational(4, 7), rational(7, 15), rational(8, 27),
 ] as const;
 
 function prototype008(seed: number): Draft {
-  const value = choose(seed, recurringFractions, 10);
+  const value = recurringFractions[(seed + 10) % recurringFractions.length]!;
   const correct = recurringLatex(value);
   const wrongPool = [math("0.\\overline{3}"), math("0.8\\overline{3}"), math("0.\\overline{18}"), math("0.41\\overline{6}"), math("0.\\overline{571428}"), math("0.4\\overline{6}"), math("0.\\overline{296}")]
     .filter((x) => x !== correct);
@@ -278,7 +301,26 @@ function prototype008(seed: number): Draft {
 }
 
 const compareCases = [
-  [rational(5, 7), rational(7, 10)], [rational(7, 12), rational(5, 8)], [rational(9, 14), rational(18, 28)],
+  [rational(4, 9), rational(5, 11)],
+  [rational(7, 9), rational(10, 13)],
+  [rational(8, 13), rational(5, 8)],
+  [rational(5, 6), rational(9, 11)],
+  [rational(13, 18), rational(8, 11)],
+  [rational(11, 16), rational(9, 13)],
+  [rational(7, 15), rational(5, 11)],
+  [rational(9, 16), rational(4, 7)],
+  [rational(5, 12), rational(7, 17)],
+  [rational(13, 15), rational(6, 7)],
+  [rational(17, 20), rational(5, 6)],
+  [rational(3, 8), rational(5, 13)],
+  [rational(5, 9), rational(6, 11)],
+  [rational(7, 11), rational(9, 14)],
+  [rational(13, 16), rational(17, 21)],
+  [rational(19, 25), rational(10, 13)],
+  [rational(7, 8), rational(13, 15)],
+  [rational(11, 18), rational(8, 13)],
+
+  [rational(5, 7), rational(7, 10)], [rational(7, 12), rational(5, 8)], [rational(9, 14), rational(11, 17)],
   [rational(11, 15), rational(8, 11)], [rational(13, 20), rational(2, 3)], [rational(17, 24), rational(7, 10)],
 ] as const;
 
@@ -288,7 +330,7 @@ function relation(a: Rational, b: Rational): string {
 }
 
 function prototype009(seed: number): Draft {
-  const [a, b] = choose(seed, compareCases, 12);
+  const [a, b] = compareCases[(seed + 12) % compareCases.length]!;
   const correct = relation(a, b);
   const left = a.n * b.d, right = b.n * a.d;
   return {
@@ -364,11 +406,14 @@ function prototype010(seed: number): Draft {
 }
 
 const terminationCases = [
+  [9, 24], [12, 75], [14, 80], [15, 48], [18, 45], [21, 56], [33, 88], [27, 60],
+  [9, 42], [18, 66], [14, 36], [27, 84], [35, 90], [15, 42], [16, 60], [25, 55],
+
   [6, 15], [14, 35], [21, 30], [10, 24], [14, 42], [18, 48], [28, 70], [35, 84],
 ] as const;
 
 function prototype011(seed: number): Draft {
-  const [n, d] = choose(seed, terminationCases, 14);
+  const [n, d] = terminationCases[(seed + 14) % terminationCases.length]!;
   const reduced = rational(n, d);
   const isTerminating = terminates(reduced);
   const correct = isTerminating ? "Terminating" : "Non-terminating recurring";
@@ -384,10 +429,12 @@ function prototype011(seed: number): Draft {
   };
 }
 
-const placeCases = [rational(3, 8), rational(7, 40), rational(9, 125), rational(11, 32), rational(13, 20), rational(17, 250), rational(19, 16)] as const;
+const placeCases = [
+  rational(7, 16), rational(11, 80), rational(3, 25), rational(9, 40), rational(13, 32), rational(21, 64), rational(9, 250), rational(17, 200), rational(11, 500), rational(23, 50), rational(9, 20), rational(3, 4), rational(1, 2), rational(7, 10), rational(13, 125), rational(3, 160), rational(19, 400),
+rational(3, 8), rational(7, 40), rational(9, 125), rational(11, 32), rational(13, 20), rational(17, 250), rational(19, 16)] as const;
 
 function prototype012(seed: number): Draft {
-  const value = choose(seed, placeCases, 15);
+  const value = placeCases[(seed + 15) % placeCases.length]!;
   const places = terminatingPlaces(value)!;
   const p = denominatorPrimeProfile(value);
   const correct = math(String(places));

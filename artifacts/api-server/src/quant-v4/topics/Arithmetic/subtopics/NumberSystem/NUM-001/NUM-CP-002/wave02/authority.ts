@@ -1,6 +1,6 @@
 import { decimalCycle, denominatorPrimeProfile, fractionLatex, rational, terminates } from "../wave01/exact";
 import { NUM_CP002_WAVE02_SOURCE_ANCESTRY } from "./source-registry";
-import { generateNumCp002Wave02, independentlyVerifyNumCp002Wave02 } from "./runtime";
+import { boundedCases, generateNumCp002Wave02, independentlyVerifyNumCp002Wave02 } from "./runtime";
 import type { NumCp002Wave02Option, NumCp002Wave02Package, NumCp002Wave02PrototypeId } from "./types";
 
 const math = (body: string) => `\\(${body}\\)`;
@@ -56,7 +56,6 @@ function p014(seed: number) {
   const candidates = [...divisors, math(String(rest+1)), math(String(f.d+1)), math(String(Math.max(2,rest-1)))];
   return pack("NUM-CP002-PROT-014", seed, "MEDIUM", "INTEGER", `The denominator of ${fractionLatex(f)} is to be divided by an integer greater than ${math("1")}. What is the least such integer that makes the new fraction terminating?`, correct, candidates, {n:f.n,d:f.d}, "Remove every denominator prime factor other than 2 and 5.", [`The complete non-${math("2,5")} factor is ${math(String(rest))}.`, `Dividing by ${math(String(rest))} is the least valid removal.`]);
 }
-const boundedCases = [{numerator:3,maxD:20},{numerator:6,maxD:24},{numerator:7,maxD:25},{numerator:12,maxD:30},{numerator:15,maxD:35},{numerator:21,maxD:36}] as const;
 function p018(seed: number) {
   const c=choose(seed,boundedCases,18); const valid=boundedDenominators(c.numerator,c.maxD); const correct=setLatex(valid);
   const all=Array.from({length:c.maxD-1},(_,i)=>i+2); const bad=all.filter((d)=>!valid.includes(d));
