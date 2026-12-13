@@ -73,7 +73,7 @@ export const STA_001_CHAPTER_FREEZE_V4_1 = Object.freeze({
     "./question-studio-freeze-v4-1.ts": "bd20fe49fba90101407127b21d43f3550c78b66b",
     "./v4-1-certified-snapshots/question-studio-review.ts.snapshot": "7b83c208d54d925d8178b02103f7df527d7bef52",
     "./question-studio-payload.ts": "75f876c38c99236ccec04a45b82699bf095dab81",
-    "./question-studio-v4-1-integration.test.ts": "d88b3192839575980c9e54a245fd0e5a4974ac2d",
+    "./question-studio-v4-1-integration.test.ts": "a4d327a562df41df2e4728b13396a261714077f3",
   }),
 
   lifecycle: Object.freeze({
