@@ -96,7 +96,7 @@ function generateAroundPoint(seed: string): GapWave9Question {
     stem,
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      "Angles around a point make one complete turn, so their total is 360°.",
+      "The sum of angles around a point is 360°.",
       "The three angles are equal, so each is 360° ÷ 3 = 120°.",
     ]),
     theoremTrace,
