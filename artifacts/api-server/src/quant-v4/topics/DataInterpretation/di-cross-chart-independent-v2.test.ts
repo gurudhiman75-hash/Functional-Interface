@@ -29,85 +29,103 @@ let mixedQuestions = 0,
 const mixedTasks = new Set<string>(),
   hybridTasks = new Set<string>(),
   pairs = new Set<string>();
+// Display formatting the learner sees: Indian digit grouping, at most two decimals.
+const show = (v: number) =>
+  new Intl.NumberFormat("en-IN", { maximumFractionDigits: 2 }).format(v);
+const showRatio = (a: number, b: number) => {
+  const g = gcd(a, b);
+  return `${a / g}:${b / g}`;
+};
+const sum = (xs: number[]) => xs.reduce((x, y) => x + y, 0);
+const argmax = (xs: number[]) => {
+  const top = Math.max(...xs);
+  assert.equal(xs.filter((v) => v === top).length, 1, "Ambiguous maximum");
+  uniqueMaximumCases++;
+  return xs.indexOf(top);
+};
 for (let seed = 0; seed < 1000; seed++) {
   const set = generateDi011MixedSet({
     seed: `DI-EDGE-CROSS:${seed}`,
     examProfile: seed % 2 ? "BANKING_MAINS" : "BANKING_PRELIMS",
   });
   const s = set.stimulus,
-    rows = s.rows,
-    isPie = s.pairKind === "PIE_TABLE";
+    rows = s.rows;
   pairs.add(s.pairKind);
-  const metric = (r: (typeof rows)[number]) =>
-    isPie ? r.right : r.left + r.right;
-  const top = Math.max(...rows.map(metric));
-  assert.equal(
-    rows.filter((r) => metric(r) === top).length,
-    1,
-    "Ambiguous maximum category",
-  );
-  uniqueMaximumCases++;
+  // Everything below is rebuilt from what the learner can read: the two
+  // displays, the printed total and the printed rule. Nothing comes from the
+  // generator's working values.
+  const A = rows.map((r) => r.a),
+    B = rows.map((r) => r.b),
+    C = rows.map((r) => r.c ?? 0);
+  const T = s.total ?? 0;
+  const pieCount = A.map((share) => (T * share) / 100);
+  const firstPart = pieCount.map((n, i) => (n * B[i]!) / (B[i]! + C[i]!));
+  const secondPart = pieCount.map((n, i) => (n * C[i]!) / (B[i]! + C[i]!));
+  const derived = A.map((bar, i) => (bar * B[i]!) / 100);
+  const income = A.map((exp, i) => (exp * (100 + B[i]!)) / 100);
+  const profit = A.map((exp, i) => (exp * B[i]!) / 100);
+  const newValue = A.map((base, i) => (base * (100 + B[i]!)) / 100);
+  const groupTotal = A.map((n, i) => n * B[i]!);
   for (const q of set.questions) {
-    const refs = mentions(
-      q.stem,
-      rows.map((r) => r.category),
-    ).map((c) => rows.find((r) => r.category === c)!);
-    const [a, b, c, d] = refs;
-    let answer: number | string;
+    const r = q.refs;
+    for (const i of r.length < 5 && !q.kind.includes("HIGHEST") ? r : [])
+      assert(q.stem.toLowerCase().includes(rows[i]!.category.toLowerCase()), `${set.seed}/${q.kind}: stem does not name ${rows[i]!.category}`);
+    const [a, b, c] = r as [number, number, number];
+    let answer: string;
     switch (q.kind) {
-      case "SAME_CATEGORY_COMBINED_TOTAL": {
-        if (isPie) {
-          const highShare = Math.max(...rows.map((r) => r.left));
-          const winners = rows.filter((r) => r.left === highShare);
-          assert.equal(winners.length, 1);
-          answer = winners[0]!.right;
-        } else answer = a!.left + a!.right;
+      case "PT_CATEGORY_COUNT": answer = show(pieCount[a]!); break;
+      case "PT_TWO_CATEGORY_GAP": answer = show(Math.abs(pieCount[a]! - pieCount[b]!)); break;
+      case "PT_SPLIT_COUNT": answer = show(secondPart[a]!); break;
+      case "PT_SPLIT_GAP": answer = show(Math.abs(firstPart[a]! - secondPart[a]!)); break;
+      case "PT_CROSS_SPLIT_SUM": answer = show(firstPart[a]! + secondPart[b]!); break;
+      case "PT_HIGHEST_SECOND": answer = rows[argmax(secondPart)]!.category; break;
+      case "PT_CROSS_SPLIT_RATIO": answer = showRatio(firstPart[a]!, secondPart[b]!); break;
+      case "PT_ALL_SECOND_TOTAL": answer = show(sum(secondPart)); break;
+      case "PT_SPLIT_PERCENT_MORE": answer = `${show((Math.abs(secondPart[a]! - secondPart[b]!) / secondPart[b]!) * 100)}%`; break;
+      case "BL_TOTAL_GAP": answer = show(A[a]! - A[b]!); break;
+      case "BL_PERCENT_POINT_GAP": answer = show(B[a]! - B[b]!); break;
+      case "BL_DERIVED_COUNT": answer = show(derived[a]!); break;
+      case "BL_COMPLEMENT_COUNT": answer = show(A[a]! - derived[a]!); break;
+      case "BL_DERIVED_SUM": answer = show(derived[a]! + derived[b]!); break;
+      case "BL_HIGHEST_DERIVED": answer = rows[argmax(derived)]!.category; break;
+      case "BL_DERIVED_RATIO": answer = showRatio(derived[a]!, derived[b]!); break;
+      case "BL_DERIVED_PERCENT_CHANGE": assert(a < b, "percentage change must run forward in time"); answer = `${show((Math.abs(derived[b]! - derived[a]!) / derived[a]!) * 100)}%`; break;
+      case "BL_DERIVED_AVERAGE": answer = show((derived[a]! + derived[b]! + derived[c]!) / 3); break;
+      case "BT_EXPENDITURE_GAP": answer = show(A[a]! - A[b]!); break;
+      case "BT_PROFIT_AMOUNT": answer = show(profit[a]!); break;
+      case "BT_INCOME": answer = show(income[a]!); break;
+      case "BT_INCOME_SUM": answer = show(income[a]! + income[b]!); break;
+      case "BT_PROFIT_GAP": answer = show(profit[a]! - profit[b]!); break;
+      case "BT_HIGHEST_PROFIT": answer = rows[argmax(profit)]!.category; break;
+      case "BT_INCOME_RATIO": answer = showRatio(income[a]!, income[b]!); break;
+      case "BT_INCOME_PERCENT_MORE": answer = `${show(((income[a]! - income[b]!) / income[b]!) * 100)}%`; break;
+      case "BT_INCOME_AVERAGE": answer = show(sum(income) / 5); break;
+      case "LT_BASE_GAP": answer = show(A[a]! - A[b]!); break;
+      case "LT_CHANGE_AMOUNT": answer = show(Math.abs(newValue[a]! - A[a]!)); break;
+      case "LT_NEW_VALUE": answer = show(newValue[a]!); break;
+      case "LT_NEW_SUM": answer = show(newValue[a]! + newValue[b]!); break;
+      case "LT_NEW_GAP": answer = show(newValue[a]! - newValue[b]!); break;
+      case "LT_HIGHEST_NEW": answer = rows[argmax(newValue)]!.category; break;
+      case "LT_NEW_RATIO": answer = showRatio(newValue[a]!, newValue[b]!); break;
+      case "LT_PAIR_PERCENT_CHANGE": answer = `${show(((newValue[a]! - newValue[b]!) / newValue[b]!) * 100)}%`; break;
+      case "LT_NEW_AVERAGE": answer = show(sum(newValue) / 5); break;
+      case "TT_COUNT_GAP": answer = show(A[a]! - A[b]!); break;
+      case "TT_GROUP_TOTAL": answer = show(groupTotal[a]!); break;
+      case "TT_TOTAL_SUM": answer = show(groupTotal[a]! + groupTotal[b]!); break;
+      case "TT_TOTAL_GAP": answer = show(groupTotal[a]! - groupTotal[b]!); break;
+      case "TT_HIGHEST_TOTAL": answer = rows[argmax(groupTotal)]!.category; break;
+      case "TT_TOTAL_RATIO": answer = showRatio(groupTotal[a]!, groupTotal[b]!); break;
+      case "TT_COMBINED_AVERAGE": {
+        const v = (groupTotal[a]! + groupTotal[b]!) / (A[a]! + A[b]!);
+        assert.notEqual(v, (B[a]! + B[b]!) / 2, "combined average must differ from the plain average");
+        answer = show(v);
         break;
       }
-      case "SAME_CATEGORY_ABSOLUTE_DIFFERENCE":
-        answer = isPie
-          ? Math.abs(a!.left - b!.left)
-          : Math.abs(a!.left - a!.right);
-        break;
-      case "LEFT_TO_RIGHT_RATIO":
-        answer = isPie ? ratio(a!.left, b!.left) : ratio(a!.left, a!.right);
-        break;
-      case "TWO_CATEGORY_CROSS_SUM":
-        answer = isPie ? a!.right + b!.right : a!.left + b!.right;
-        break;
-      case "HIGHEST_COMBINED_CATEGORY":
-        answer = rows.find((r) => metric(r) === top)!.category;
-        break;
-      case "CROSS_COMPONENT_AVERAGE":
-        assert(!isPie);
-        answer = (a!.left + b!.right) / 2;
-        break;
-      case "TWO_GROUP_CROSS_RATIO":
-        answer = isPie
-          ? ratio(a!.right + b!.right, c!.right + d!.right)
-          : ratio(a!.left + b!.left, c!.right + d!.right);
-        break;
-      case "TWO_GROUP_COMBINED_DIFFERENCE":
-        answer = isPie
-          ? Math.abs(a!.right + b!.right - c!.right - d!.right)
-          : Math.abs(a!.left + b!.right - c!.left - d!.right);
-        break;
-      case "THREE_CATEGORY_CROSS_TOTAL":
-        answer = isPie
-          ? a!.right + b!.right + c!.right
-          : a!.left + b!.right + c!.left;
-        break;
-      case "FOUR_VALUE_CROSS_AVERAGE":
-        assert(!isPie);
-        answer = (a!.left + b!.right + c!.left + d!.right) / 4;
-        break;
+      case "TT_OVERALL_AVERAGE": answer = show((groupTotal[a]! + groupTotal[b]! + groupTotal[c]!) / (A[a]! + A[b]! + A[c]!)); break;
+      default: throw new Error(`Unverified DI-011 question type ${q.kind}`);
     }
-    assert.equal(
-      q.answer,
-      String(answer),
-      `${set.seed}/${q.kind}: visible-data answer`,
-    );
-    assert.equal(q.options[q.correctIndex], String(answer));
+    assert.equal(q.answer, answer, `${set.seed}/${q.kind}: visible-data answer`);
+    assert.equal(q.options[q.correctIndex], answer);
     assert(q.stem.endsWith("?"));
     assert(!/^(Find|Add|Calculate|Compare)\b/.test(q.stem));
     mixedTasks.add(q.kind);
@@ -121,11 +139,13 @@ for (let seed = 0; seed < 1000; seed++) {
         set.questions.map((q) => q.kind),
       );
       native.questions.forEach((q, i) => {
-        assert.equal(q.correctIndex, set.questions[i]!.correctIndex);
+        const source = set.questions[i]!;
+        assert.equal(q.correctIndex, source.correctIndex);
         assert.equal(q.options[q.correctIndex], q.answer);
         assert(q.stem.endsWith("?"));
-        if (set.questions[i]!.kind !== "HIGHEST_COMBINED_CATEGORY")
-          assert.equal(q.answer, set.questions[i]!.answer);
+        const at = set.stimulus.rows.findIndex((row) => row.category === source.answer);
+        if (at >= 0) assert.equal(q.answer, native.stimulus.rows[at]!.category);
+        else assert.equal(q.answer, source.answer);
         nativeParity++;
       });
     }
@@ -193,7 +213,7 @@ for (let seed = 0; seed < 1000; seed++) {
         answer = `${Math.abs(rate(a!) - rate(b!))} percentage points`;
         break;
       case "HIGHEST_APPROVAL_RATE":
-        answer = `${Math.max(...categories.map(rate))}%`;
+        answer = categories.reduce((best, c) => (rate(c) > rate(best) ? c : best));
         break;
     }
     assert.equal(

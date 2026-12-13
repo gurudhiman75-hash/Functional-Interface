@@ -9,6 +9,7 @@ on:
       - 'artifacts/api-server/src/routes/admin-question-studio-average.ts'
       - 'artifacts/api-server/src/reasoning-v1/question-studio-review-registry.ts'
       - 'artifacts/api-server/src/reasoning-v1/topics/Statement-and-Assumption/STA-001/**'
+      - 'artifacts/api-server/src/reasoning-v1/shared/verbal-exam-v2/**'
   workflow_dispatch:
 
 permissions:
@@ -29,6 +30,14 @@ jobs:
           node-version: 22
       - run: corepack enable
       - run: pnpm install --frozen-lockfile
+
+      - name: Prove exam-standard questions (one defensible answer, 4 options in SSC, 5 in banking)
+        working-directory: artifacts/api-server
+        run: |
+          pnpm exec esbuild src/reasoning-v1/topics/Statement-and-Assumption/STA-001/exam-v2/sta-v2-exam-standard.test.ts \
+            --bundle --platform=node --format=esm \
+            --outfile=dist/sta-v2-exam-standard.mjs
+          node dist/sta-v2-exam-standard.mjs
 
       - name: Re-prove STA V4.1 frozen chapter authority
         run: node --experimental-strip-types artifacts/api-server/src/reasoning-v1/topics/Statement-and-Assumption/STA-001/chapter-reopen-v4-1-proof.test.ts

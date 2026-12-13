@@ -236,7 +236,7 @@ function buildDrafts(seed: string, stimulus: Di002Stimulus): Draft[] {
       explanation: {
         keyIdea: "Percentage increase uses the original Selected count as the denominator.",
         steps: [
-          `Increase = ${toSelected} - ${fromSelected} = ${selectedDifference}.`,
+          `Increase = ${toSelected} − ${fromSelected} = ${selectedDifference}.`,
           `Percentage increase = ${selectedDifference}/${fromSelected} × 100 = ${selectedChange}.`,
         ],
         shortcut: "When comparing two table rows, identify the old value first; that row supplies the denominator.",

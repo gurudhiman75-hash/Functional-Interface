@@ -1,4 +1,3 @@
-import {localizeDiExtensionSet} from "../native-extension-v1";
 import { hashSeed } from "../DI-001/exact";
 import {
   DI003_PERMANENT_OWNERSHIP,
@@ -206,7 +205,7 @@ async function generateDi003StackedQuestionStudioBatch(request: Di003QuestionStu
   const questions:any[] = [];
   for(let index=0;index<count;index+=1){
     const seed=`${batchSeed}:${index}`;
-    const source=generateDi003StackedBarSet({seed});const set=languageValue==="en"?source:localizeDiExtensionSet(source,languageValue as "hi"|"pa");
+    const set=generateDi003StackedBarSet({seed,language:languageValue as "en"|"hi"|"pa"});
     questionPackages.push(set);
     const pool=difficulty?set.questions.filter(q=>q.difficulty===difficulty):set.questions;
     const question=pool[index%pool.length]!;
@@ -242,7 +241,7 @@ async function generateDi003SingleQuestionStudioBatch(request: Di003QuestionStud
   const questions:any[] = [];
   for(let index=0;index<count;index+=1){
     const seed=`${batchSeed}:${index}`;
-    const source=generateDi003SingleBarSet({seed,examProfile:profile});const set=languageValue==="en"?source:localizeDiExtensionSet(source,languageValue as "hi"|"pa");
+    const set=generateDi003SingleBarSet({seed,examProfile:profile,language:languageValue as "en"|"hi"|"pa"});
     questionPackages.push(set);
     const pool=difficulty?set.questions.filter(q=>q.difficulty===difficulty):set.questions;
     const question=pool[index%pool.length]!;

@@ -1,7 +1,9 @@
+import { ratios, type Worked } from "./exam-lessons";
+import { applications } from "./exam-applications";
 import { trigMath } from "./trig-math";
 
 type Language = "en" | "hi" | "pa";
-const translator =
+export const translator =
   (language: Language) => (en: string, hi: string, pa: string) =>
     language === "hi" ? hi : language === "pa" ? pa : en;
 
@@ -26,7 +28,7 @@ function lesson(
     const angle = source.match(/(\d+)°/)?.[1];
     if (!x || !angle) return;
     if (
-      [49, 52, 55, 56, 57, 58, 61, 65, 79, 80, 81, 82].includes(n) &&
+      [49, 50, 52, 55, 56, 57, 58, 61, 65, 79, 80, 81, 82].includes(n) &&
       !y &&
       source.includes("30°") &&
       source.includes("60°")
@@ -70,7 +72,7 @@ function lesson(
       else if (expected !== `${near} m`) lines.push(`3x = ${answer}`);
       return { rule, lines };
     }
-    if ([1, 3, 4].includes(n) && !y) {
+    if ([1, 2, 3, 4, 6].includes(n) && !y) {
       const tangent: Record<string, string> = {
         "30": "1/√3",
         "45": "1",
@@ -342,56 +344,14 @@ function lesson(
   }
 }
 
-function paperStem(id: string, text: string, lang: Language) {
+function paperStem(text: string, lang: Language) {
   if (lang !== "en") return text;
-  const t = text
+  return text
     .replace(/^Evaluate exactly: /, "Evaluate ")
-    .replace(/^Simplify exactly: /, "Simplify ")
-    .replace(/^Evaluate: /, "Evaluate ")
-    .replace(/^Simplify: /, "Simplify ")
     .replace(/^For acute θ, /, "For an acute angle θ, ")
-    .replace(
-      /^Among the following standard-angle expressions, identify the one having a real finite value\.$/,
-      "Which of the following is defined?",
-    )
     .replace(/(?: in exact form| exactly)\.$/, ".")
     .replace(/the exact (height|distance|length|width)/g, "the $1")
-    .replace("a 11.5 m", "an 11.5 m");
-  if (id.startsWith("TRG-002")) return t;
-  return t
-    .replace(
-      /^In right triangle (\w+), ∠(\w) = 90°. Relative to angle (\w), which side is opposite\?$/,
-      "In triangle $1, ∠$2 = 90°. Which side is opposite ∠$3?",
-    )
-    .replace(
-      /^(?:For an acute angle θ, )?(opposite|adjacent):(opposite|adjacent|hypotenuse)\s*=\s*(\d+:\d+)\. (?:Evaluate |What is )(\w+\s*θ)[.?]$/,
-      (_, a, b, ratio, fn) =>
-        `In a right triangle, the ratio of the side ${a} to θ to the ${b === "hypotenuse" ? b : "side " + b + " to θ"} is ${ratio}. Find ${fn}.`,
-    )
-    .replace(
-      /A similar right triangle has hypotenuse (\d+) units; find its adjacent leg\./,
-      "In a right triangle with hypotenuse $1 units, find the length of the side adjacent to θ.",
-    );
-}
-
-function tidy(line: string) {
-  return line
-    .trim()
-    .replace(/ratio-parts/g, "parts")
-    .replace(
-      "By the cofunction relation, the value is",
-      "Using complementary angles, we get",
-    )
-    .replace(
-      "Reconstruct sine and cosine from tangent before subtracting their squares.",
-      "Use the given ratio to draw a right triangle. Find its hypotenuse, then work out sin θ and cos θ.",
-    )
-    .replace(
-      "Use the conjugate product to recover the second equation.",
-      "Multiply the sum by the difference to get 1.",
-    )
-    .replace("The target angle lies in quadrant", "The angle is in quadrant")
-    .replace("The target angle is in quadrant", "The angle is in quadrant");
+    .replace(/\ba (8|11|18)(?=[ .])/gi, (a) => a[0] + "n" + a.slice(1));
 }
 
 export function editTrig(
@@ -399,37 +359,40 @@ export function editTrig(
   q: Record<string, any>,
   language: Language,
   answer: string,
+  englishStem: string,
+  variant?: Worked,
 ) {
-  const custom = lesson(id, q.stem, answer, language);
-  const original = q.explanation;
-  const rule = tidy(custom?.rule ?? original.keyRule ?? "");
-  const raw: string[] =
-    custom?.lines ??
-    original.steps.map((step: { body: string }) => tidy(step.body));
+  const t = translator(language);
+  const n = Number(id.slice(-3));
+  const custom =
+    variant ??
+    (id.startsWith("TRG-001")
+      ? ratios(n, englishStem, answer, t)
+      : applications(n, englishStem, q.stem, answer, t)) ??
+    lesson(id, englishStem, answer, language);
+  if (!custom) throw Error("Missing lesson " + id);
+  const { rule, lines: raw } = custom;
   const seen = new Set([rule]);
   const bodies = raw.filter((line) => {
     if (!line || seen.has(line)) return false;
     seen.add(line);
     return true;
   });
-  const tip = tidy(original.shortcut ?? "");
-  const t = translator(language);
+
   const keyRule = trigMath(rule);
   const steps = (bodies.length ? bodies : [answer]).map((line, i) => ({
     title: t(`Step ${i + 1}`, `चरण ${i + 1}`, `ਕਦਮ ${i + 1}`),
     body: trigMath(line),
   }));
   const explanation = {
-    ...original,
+    ...q.explanation,
     keyRule,
     steps,
-    shortcut: custom || seen.has(tip) ? "" : trigMath(tip),
-    traps: custom
-      ? []
-      : (original.traps ?? []).map((x: string) => trigMath(tidy(x))),
+    shortcut: "",
+    traps: [],
   };
   return {
-    stem: trigMath(custom?.stem ?? paperStem(id, q.stem, language)),
+    stem: trigMath(paperStem(custom.stem ?? q.stem, language)),
     explanation,
     worked: [keyRule, ...steps.map((x) => x.body)].filter(Boolean).join("\n\n"),
     // SVG labels use plain text, not KaTeX.

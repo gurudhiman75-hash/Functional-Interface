@@ -129,20 +129,41 @@ for (const profile of STA_001_QUESTION_STUDIO_REVIEW_PACKAGE.presentationProfile
   assert.equal(preview.questions[0]?.presentationProfile, profile.profileId);
 }
 
+// Question Studio now lists and serves the exam-v2 package; the frozen v4.1
+// review package above stays checked for its own proofs.
 const cockpit = listQuestionStudioPackages().find((entry: any) => entry.packageId === "STA-001") as any;
 assert.ok(cockpit);
-assert.equal(cockpit.permanentQlCount, 6);
-assert.deepEqual(cockpit.permanentQlIds, ["STA-QL-001", "STA-QL-002", "STA-QL-003", "STA-QL-004", "STA-QL-005", "STA-QL-006"]);
-assert.equal(cockpit.candidateQlCount, 6);
-assert.deepEqual(cockpit.candidateQlIds, ["STA-QL-001", "STA-QL-002", "STA-QL-003", "STA-QL-004", "STA-QL-005", "STA-QL-006"]);
-assert.equal(cockpit.presentationProfiles.length, 9);
+assert.equal(cockpit.examV2Authority, "STA_001_EXAM_V2");
+assert.equal(cockpit.reviewStatus, "EXAM_V2_REVIEW_REQUIRED");
+assert.equal(cockpit.permanentQlCount, 9);
+assert.deepEqual(cockpit.permanentQlIds, [
+  "STA-QL-001", "STA-QL-002", "STA-QL-003", "STA-QL-004", "STA-QL-005", "STA-QL-006", "STA-QL-007", "STA-QL-008", "STA-QL-009",
+]);
+assert.deepEqual(cockpit.cpIds, ["STA-CP-001", "STA-CP-002", "STA-CP-003", "STA-CP-004", "STA-CP-005", "STA-CP-006"]);
+assert.equal(cockpit.presentationProfiles.length, 10);
 assert.deepEqual(cockpit.supportedLanguages, ["en", "hi", "pa"]);
 assert.equal(cockpit.questionBankWritable, false);
 assert.equal(cockpit.testEligible, false);
 assert.equal(cockpit.mockTestEligible, false);
 assert.equal(cockpit.publiclyPublishable, false);
+for (const legacyProfile of STA_001_QUESTION_STUDIO_REVIEW_PACKAGE.presentationProfiles) {
+  assert.ok(cockpit.metadata.legacyProfileSelectors.includes(legacyProfile.profileId));
+}
 
-for (const qlId of ["STA-QL-001", "STA-QL-005", "STA-QL-006"] as const) {
+function assertExamV2ReviewOnly(raw: Record<string, any>) {
+  assert.equal(raw.packageId, "STA-001");
+  assert.equal(raw.integrationAuthority, "STA_001_EXAM_V2");
+  assert.equal(raw.questionBankStatus, "NOT_STORED");
+  assert.equal(raw.questionBankWritable, false);
+  assert.equal(raw.testEligible, false);
+  assert.equal(raw.mockTestEligible, false);
+  assert.equal(raw.publiclyPublishable, false);
+  assert.equal(raw.automaticStudentPublication, false);
+  assert.equal(raw.manualApprovalRequired, true);
+  assert.ok(raw.correctIndex >= 0 && raw.correctIndex < raw.options.length);
+}
+
+for (const qlId of ["STA-QL-001", "STA-QL-005", "STA-QL-006", "STA-QL-009"] as const) {
   const generated = await generateSharedQuestionStudioQuestion({
     packageId: "STA-001",
     canonicalProblemId: qlId,
@@ -152,15 +173,23 @@ for (const qlId of ["STA-QL-001", "STA-QL-005", "STA-QL-006"] as const) {
   }) as any;
   assert.equal(generated.questions.length, 3);
   for (const raw of generated.questions as Array<Record<string, any>>) {
-    assert.equal(raw.candidateQlId, qlId);
-    assert.equal(raw.permanentQlId, qlId);
-    assertReviewOnly(raw);
+    assert.equal(raw.qlId, qlId);
+    assertExamV2ReviewOnly(raw);
+  }
+}
+
+for (const legacyProfile of ["SSC_2X4", "BANK_3X5", "BANK_5X5"] as const) {
+  const generated = await generateSharedQuestionStudioQuestion({ packageId: "STA-001", patternId: legacyProfile, language: "pa", count: 2, seed: `sta-v4-1-legacy-profile:${legacyProfile}` }) as any;
+  for (const raw of generated.questions as Array<Record<string, any>>) {
+    assert.equal(raw.options.length, legacyProfile.startsWith("SSC") ? 4 : 5);
+    assert.match(raw.stem, /[\u0A00-\u0A7F]/u);
   }
 }
 
 for (const cpId of ["STA-CP-001", "STA-CP-002", "STA-CP-003", "STA-CP-004"] as const) {
   const generated = await generateSharedQuestionStudioQuestion({ packageId: "STA-001", cpId, language: "en", count: 3, seed: `sta-v4-1-${cpId}` }) as any;
-  assert.ok(generated.questionPackages.every((entry: any) => entry.checkpointId === cpId));
+  assert.equal(generated.questions.length, 3);
+  assert.ok(generated.questions.every((entry: any) => entry.legacyCheckpointId === cpId));
 }
 
 const routeSource = source(

@@ -1,7 +1,5 @@
 import assert from "node:assert/strict";
 import { localizeDiExtensionSet as localize } from "./native-extension-v1";
-import { generateDi003SingleBarSet } from "./DI-003/single-bar-v1";
-import { generateDi003StackedBarSet } from "./DI-003/stacked-bar-v1";
 import { generateDi005FullyVisibleSet } from "./DI-005/fully-visible-pie-v1";
 import { generateDi005ComparativePieSet } from "./DI-005/comparative-pie-v1";
 import { generateDi006AdvancedCaseletSet } from "./DI-006/advanced-caselet-v1";
@@ -22,9 +20,17 @@ const tasks = new Set<string>(),
   domains = new Set<string>();
 let checked = 0,
   ratioCases = 0;
-const generators: Array<(input: { seed: string }) => any> = [
-  generateDi003SingleBarSet,
-  generateDi003StackedBarSet,
+// DI-005 pies and DI-006 Mains caselets are written natively in each language, so
+// their Hindi and Punjabi versions come from the generator itself rather than
+// from the shared translator.
+const NATIVE_DI005 = new Set<unknown>([
+  generateDi005FullyVisibleSet,
+  generateDi005DonutSet,
+  generateDi005ComparativePieSet,
+  generateDi006AdvancedCaseletSet,
+  generateDi008AdvancedArithmeticSet,
+]);
+const generators: Array<(input: { seed: string; language?: "en" | "hi" | "pa" }) => any> = [
   generateDi005FullyVisibleSet,
   generateDi005DonutSet,
   generateDi005ComparativePieSet,
@@ -41,16 +47,17 @@ for (const generate of generators)
       const [a, b, c, d, e] = source.resolvedValues;
       // The learner facts now determine k = total/20 and every category uniquely.
       assert(
-        source.stimulus.learnerText.includes(
-          `${source.stimulus.categories[4]} had twice as many as ${source.stimulus.categories[0]}`,
-        ),
+        /is twice that/.test(source.stimulus.learnerText) &&
+          source.stimulus.categories.every((name: string) => source.stimulus.learnerText.includes(name)),
       );
       const k = source.stimulus.totalValue / 20;
       assert.deepEqual([a, b, c, d, e], [3 * k, 4 * k, 5 * k, 2 * k, 6 * k]);
       ratioCases++;
     }
     for (const language of ["hi", "pa"] as const) {
-      const native = localize(source, language);
+      const native = NATIVE_DI005.has(generate)
+        ? generate({ seed: `EXT:${index}`, language })
+        : localize(source, language);
       const script = language === "hi" ? /[\u0900-\u097f]/ : /[\u0a00-\u0a7f]/;
       assert.deepEqual(numbers(native), numbers(source));
       assert.equal(
@@ -78,7 +85,7 @@ for (const generate of generators)
       }
       const s = native.stimulus;
       if (s?.topology === "RATIO_NETWORK")
-        assert(s.learnerText.includes(language === "hi" ? "दोगुना" : "ਦੁੱਗਣਾ"));
+        assert(s.learnerText.includes(language === "hi" ? "दोगुनी" : "ਦੁੱਗਣੀ"));
       if (["FULLY_VISIBLE_PIE_V1", "RING_DONUT_V1"].includes(source.mode)) {
         const svg = renderDi005DonutSvg(s);
         assert(!/>Total</.test(svg));
@@ -94,7 +101,8 @@ for (const generate of generators)
 assert.equal(topologies.size, 5);
 assert.equal(domains.size, 6);
 assert(ratioCases > 20);
-assert(tasks.size > 50);
+// DI-003 single and stacked bars are now authored natively (DI-003/single-stacked-native-v1.test.ts).
+assert(tasks.size > 30);
 console.log(
   "DI_NATIVE_EXTENSION_V1",
   JSON.stringify({

@@ -60,7 +60,9 @@ function normalizeProfile(value: unknown): Di007V2ExamProfile {
   if (!normalized) return "BANKING_PRELIMS";
   if (normalized.includes("mains")) return "BANKING_MAINS";
   if (normalized.includes("bank") || normalized.includes("ibps") || normalized.includes("sbi") || normalized.includes("rrb")) return "BANKING_PRELIMS";
-  throw new Error(`DI-007 supports Banking Prelims and Banking Mains only in the permanent controlled-review checkpoint; received '${String(value ?? "")}'.`);
+  // SSC Tier I and Tier II missing-value tables sit at the Prelims level: whole numbers and a single recovery step.
+  if (normalized.includes("ssc") || normalized.includes("cgl") || normalized.includes("chsl") || normalized.includes("mts") || normalized.includes("cpo") || normalized.includes("punjab")) return "BANKING_PRELIMS";
+  throw new Error(`DI-007 does not support exam profile '${String(value ?? "")}'.`);
 }
 
 function stableOrder(items: readonly Di007PermanentQlDescriptor[], seed: string) {

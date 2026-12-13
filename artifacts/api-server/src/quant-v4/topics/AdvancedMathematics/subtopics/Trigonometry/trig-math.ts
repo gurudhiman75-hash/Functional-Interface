@@ -1,7 +1,7 @@
 // Keep formulae together. Ordinary quantities, units and diagram payloads stay plain.
 const trig = "cosec|sec|sin|cos|tan|cot";
 const token = new RegExp(
-  String.raw`(?:${trig})(?![a-wyz])|[A-Z]{1,2}(?![a-zA-Z])|[abcdhklnopqrtuvwxy](?![a-zA-Z])|\d+(?:\.\d+)?|[θαβπ°√²³⁴₀₁₂₃₄₅₆₇₈₉()+−×·÷/=≠<>≤≥⇒∠\[\]-]`,
+  String.raw`(?:${trig})(?![a-wyz])|[A-Z]{1,3}(?![a-zA-Z])|[abcdhklnopqrtuvwxy](?![a-zA-Z])|\d+(?:\.\d+)?|[θαβπ°√²³⁴₀₁₂₃₄₅₆₇₈₉()+−×·÷/=≠<>≤≥⇒∠\[\]-]`,
   "uy",
 );
 

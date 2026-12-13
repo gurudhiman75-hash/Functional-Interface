@@ -26,8 +26,8 @@ export async function generateDi011QuestionStudioBatch(request:Di011QuestionStud
   const batchSeed=String(request.seed??"").trim()||`quant-v4:DI-011:${examProfile}:${wanted??"mixed"}:${Date.now()}`;
   const questionPackages=[] as ReturnType<typeof generateDi011MixedSet>[]; const questions:any[]=[];
   for(let i=0;i<count;i++){
-    const seed=`${batchSeed}:${i}`; const source=generateDi011MixedSet({seed,examProfile}),set=locale?localizeDi011Set(source,locale):source; questionPackages.push(set);
-    const candidates=wanted?set.questions.filter(q=>q.difficulty===wanted):set.questions; const q=candidates[i%candidates.length]!;
+    const seed=`${batchSeed}:${i}`; const source=generateDi011MixedSet({seed,examProfile,...(wanted?{includeDifficulty:wanted}:{})}),set=locale?localizeDi011Set(source,locale):source; questionPackages.push(set);
+    const matching=wanted?set.questions.filter(q=>q.difficulty===wanted):[]; const candidates=matching.length?matching:set.questions; const q=candidates[i%candidates.length]!;
     questions.push({
       text:q.stem,stem:q.stem,stimulus:set.stimulus,stimulusSvgs:[renderDi011MixedSvg(set.stimulus)],options:[...q.options],correct:q.correctIndex,correctIndex:q.correctIndex,answer:q.answer,
       canonicalAnswer:{kind:"symbolic",value:q.answer,display:q.answer,rendered:q.answer,rounding:"exact"},explanation:[q.explanation.keyIdea,...q.explanation.steps].join("\n\n"),richExplanation:q.explanation,

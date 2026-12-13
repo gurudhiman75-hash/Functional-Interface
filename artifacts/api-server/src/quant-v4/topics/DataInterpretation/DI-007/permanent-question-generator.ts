@@ -1,4 +1,5 @@
 import { generateDi007V2ReviewSet } from "./missing-set-v2";
+import type { MissingLang } from "./missing-language-v2";
 import type { Di007V2ExamProfile, Di007V2TaskKind } from "./missing-v2-types";
 
 const MAX_TASK_SEARCH_ATTEMPTS = 256;
@@ -7,13 +8,14 @@ export function generateDi007PermanentQuestion(input: {
   seed: string;
   examProfile: Di007V2ExamProfile;
   taskKind: Di007V2TaskKind;
+  language?: MissingLang;
 }) {
   const seed = input.seed.trim();
   if (!seed) throw new Error("DI-007 permanent generation requires a non-empty seed.");
 
   for (let attempt = 0; attempt < MAX_TASK_SEARCH_ATTEMPTS; attempt += 1) {
     const sourceSeed = `${seed}:PERM:${input.taskKind}:${attempt}`;
-    const set = generateDi007V2ReviewSet({ seed: sourceSeed, examProfile: input.examProfile });
+    const set = generateDi007V2ReviewSet({ seed: sourceSeed, examProfile: input.examProfile, language: input.language });
     const question = set.questions.find((item) => item.kind === input.taskKind);
     if (!question) continue;
 

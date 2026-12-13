@@ -31,6 +31,10 @@ for (let i = 0; i < 320; i += 1) {
   for (const question of set.questions) {
     questions += 1;
     tasks.add(question.kind);
+    assert(question.stem.endsWith("?"), `${seed}: stem is not a question: ${question.stem}`);
+    assert(question.explanation.steps.at(-1)!.includes(question.answer), `${seed}: last step misses the answer`);
+    assert(!/^Read the (?:required|number of)\b/u.test(question.explanation.keyIdea), `${seed}: generic key idea`);
+    assert(!/\b(?:Product|Plant) [A-C]\b|\bP[1-5]\b/u.test(question.stem), `${seed}: letter label leaked: ${question.stem}`);
     assert.equal(question.options.length, 5);
     assert.equal(new Set(question.options).size, 5);
     assert.equal(question.options[question.correctIndex], question.answer);

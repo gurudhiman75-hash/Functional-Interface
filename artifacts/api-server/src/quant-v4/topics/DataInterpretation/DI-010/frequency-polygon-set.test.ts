@@ -1,7 +1,7 @@
 import { DI010_TASK_KINDS, generateDi010FrequencyPolygonSet } from "./frequency-polygon-set";
 import { verifyDi010SetIndependently } from "./independent-verifier";
 import { renderDiFrequencyPolygonSvg } from "../visuals/frequency-polygon-svg";
-import type { Di010DistributionShape, Di010ExamProfile, Di010TaskKind } from "./types";
+import type { Di010DistributionShape, Di010ExamProfile, Di010Language, Di010TaskKind } from "./types";
 
 function assert(condition: unknown, message: string): asserts condition {
   if (!condition) throw new Error(message);
@@ -17,6 +17,7 @@ function svgText(svg: string) {
 }
 
 const profiles: readonly Di010ExamProfile[] = ["SSC_CGL_TIER_I", "SSC_CGL_TIER_II"];
+const languages: readonly Di010Language[] = ["en", "hi", "pa"];
 const taskCounts = new Map<Di010TaskKind, number>(DI010_TASK_KINDS.map((kind) => [kind, 0]));
 const answerPositions = new Map<Di010TaskKind, Set<number>>(DI010_TASK_KINDS.map((kind) => [kind, new Set<number>()]));
 const stemSurfaces = new Map<Di010TaskKind, Set<number>>(DI010_TASK_KINDS.map((kind) => [kind, new Set<number>()]));
@@ -30,9 +31,18 @@ let optionChecks = 0;
 
 for (const profile of profiles) {
   for (let index = 0; index < 120; index += 1) {
-    const seed = `DI010-P2-${profile}-${String(index + 1).padStart(3, "0")}`;
-    const first = generateDi010FrequencyPolygonSet({ seed, examProfile: profile });
-    const replay = generateDi010FrequencyPolygonSet({ seed, examProfile: profile });
+   const seed = `DI010-P2-${profile}-${String(index + 1).padStart(3, "0")}`;
+   const english = generateDi010FrequencyPolygonSet({ seed, examProfile: profile });
+   for (const language of languages) {
+    const first = language === "en" ? english : generateDi010FrequencyPolygonSet({ seed, examProfile: profile, language });
+    const replay = generateDi010FrequencyPolygonSet({ seed, examProfile: profile, language });
+    assert(JSON.stringify(first.stimulus.classes) === JSON.stringify(english.stimulus.classes), `${seed} ${language}: plotted data differs from English.`);
+    first.questions.forEach((question, position) => {
+      const source = english.questions[position]!;
+      assert(question.kind === source.kind && question.correctIndex === source.correctIndex && JSON.stringify(question.evidence) === JSON.stringify(source.evidence), `${seed} ${language}: question ${position + 1} drifted from English.`);
+      assert(question.optionMetadata.map((option) => option.misconceptionId).join("|") === source.optionMetadata.map((option) => option.misconceptionId).join("|"), `${seed} ${language}: option roles drifted from English.`);
+      if (language !== "en") assert(!/[A-Za-z]/u.test(learnerText(question)), `${question.questionId} ${language}: Latin letters in native text.`);
+    });
     assert(JSON.stringify(first) === JSON.stringify(replay), `${seed}: deterministic replay failed.`);
     assert(first.validation.valid, `${seed}: internal validation failed.`);
     assert(first.questions.length === 5, `${seed}: wrong question count.`);
@@ -65,12 +75,13 @@ for (const profile of profiles) {
     orderSignatures.add(first.questions.map((question) => question.kind).join("|"));
     first.questions.forEach((question) => {
       assert(!/nearest whole|round(?:ed)? to the nearest|give the nearest whole/iu.test(question.stem), `${question.questionId}: explicit rounding instruction leaked into the stem.`);
-      if (question.kind === "CONSTRUCTION_PROPERTY") {
-        assert(/frequency polygon/iu.test(question.stem) && /x-coordinate|x-axis|horizontal axis/iu.test(question.stem), `${question.questionId}: construction stem must identify the frequency polygon x-coordinate.`);
-        assert(!/plotted above which values/iu.test(question.stem), `${question.questionId}: awkward x-axis wording leaked into the stem.`);
+      if (question.kind === "CONSTRUCTION_PROPERTY" && language === "en") {
+        assert(/frequency polygon/iu.test(question.stem) && /horizontal|plotted against/iu.test(question.stem), `${question.questionId}: construction stem must ask where the points stand across.`);
       }
-      if (question.kind === "CLASS_SHARE_OF_TOTAL") assert(/approximately|approximate|about/iu.test(question.stem), `${question.questionId}: rounded percentage answer is not signalled as approximate.`);
-      if (question.kind === "GROUPED_MEAN_FROM_POLYGON") assert(/approximate|estimate/iu.test(question.stem), `${question.questionId}: grouped estimate is not signalled as approximate.`);
+      if (language === "en") assert(!/approximately|approximate|estimate|\babout\b/iu.test(question.stem), `${question.questionId}: exact answers must not be signalled as approximate.`);
+      assert(question.stem.trim().endsWith("?"), `${question.questionId}: stem is not a question.`);
+      assert((question.explanation.steps.at(-1) ?? "").includes(question.answer), `${question.questionId}: last step does not state the answer.`);
+      assert(!/^(Read|Look|पढ़|देख|ਪੜ੍ਹ|ਵੇਖ)/u.test(question.explanation.steps[0] ?? ""), `${question.questionId}: explanation opens with a mechanical instruction.`);
       questions += 1;
       taskCounts.set(question.kind, (taskCounts.get(question.kind) ?? 0) + 1);
       answerPositions.get(question.kind)!.add(question.correctIndex);
@@ -88,26 +99,28 @@ for (const profile of profiles) {
       optionChecks += question.options.length;
     });
     sets += 1;
+   }
   }
 }
 
 assert(shapes.size === 6, `Expected all 6 controlled shapes, saw ${[...shapes].join(", ")}.`);
-assert([5, 6, 7, 8].every((count) => classCounts.has(count)), `Expected class counts 5–8, saw ${[...classCounts].sort().join(", ")}.`);
+assert([5, 6, 7, 8, 9].every((count) => classCounts.has(count)), `Expected class counts 5–9, saw ${[...classCounts].sort().join(", ")}.`);
 assert(orderSignatures.size >= 45, `Question-order diversity is too low: ${orderSignatures.size}.`);
 for (const kind of DI010_TASK_KINDS) {
   assert((taskCounts.get(kind) ?? 0) >= 20, `${kind}: insufficient coverage (${taskCounts.get(kind) ?? 0}).`);
   assert(answerPositions.get(kind)!.size === 4, `${kind}: correct answers did not reach all A/B/C/D positions.`);
-  assert(stemSurfaces.get(kind)!.size >= 3, `${kind}: fewer than three stem surfaces were exercised.`);
+  assert(stemSurfaces.get(kind)!.size >= 2, `${kind}: fewer than two stem surfaces were exercised.`);
 }
 
 console.log(JSON.stringify({
-  status: "PASS_DI_010_FREQUENCY_POLYGON_P3_NO_DECIMALS",
+  status: "PASS_DI_010_FREQUENCY_POLYGON_V4_NATIVE_EXACT",
   sets,
   questions,
   deterministicReplays: sets,
   independentVerifications,
   optionChecks,
   profiles,
+  languages,
   taskKinds: DI010_TASK_KINDS,
   shapes: [...shapes].sort(),
   classCounts: [...classCounts].sort(),

@@ -5,6 +5,7 @@ import type {
   Di002V2Stimulus,
   Di002V2TaskKind,
 } from "./advanced-table-v2-types";
+import { DI002_CONTEXTS, di002Cell, di002Refer } from "./names";
 
 export type Di002LocalizationLocale = "hi-IN" | "pa-IN";
 
@@ -12,89 +13,29 @@ export const DI002_LOCALIZATION_REVIEW_ID = "DI-002-HI-PA-REVIEW-V1" as const;
 export const DI002_LOCALIZATION_RELEASE_ID = "DI-002-HI-PA-FROZEN-V1" as const;
 
 type NativeContext = Readonly<{
-  hi: Readonly<{ title: string; rowHeader: string; prefix?: string }>;
-  pa: Readonly<{ title: string; rowHeader: string; prefix?: string }>;
+  hi: Readonly<{ title: string; rowHeader: string }>;
+  pa: Readonly<{ title: string; rowHeader: string }>;
 }>;
 
-export const DI002_LOCALIZATION_CONTEXTS: Readonly<Record<string, NativeContext>> = Object.freeze({
-  RECRUITMENT_CENTRES: {
-    hi: { title: "भर्ती केंद्रों में आवेदन और चयन", rowHeader: "केंद्र", prefix: "केंद्र" },
-    pa: { title: "ਭਰਤੀ ਕੇਂਦਰਾਂ ਵਿੱਚ ਅਰਜ਼ੀਆਂ ਅਤੇ ਚੋਣ", rowHeader: "ਕੇਂਦਰ", prefix: "ਕੇਂਦਰ" },
-  },
-  TRAINING_BATCHES: {
-    hi: { title: "प्रशिक्षण बैचों में पंजीकृत और चयनित उम्मीदवार", rowHeader: "बैच", prefix: "बैच" },
-    pa: { title: "ਸਿਖਲਾਈ ਬੈਚਾਂ ਵਿੱਚ ਰਜਿਸਟਰ ਅਤੇ ਚੁਣੇ ਉਮੀਦਵਾਰ", rowHeader: "ਬੈਚ", prefix: "ਬੈਚ" },
-  },
-  DEPARTMENTS: {
-    hi: { title: "विभागों में आवेदक और अंतिम चयन", rowHeader: "विभाग" },
-    pa: { title: "ਵਿਭਾਗਾਂ ਵਿੱਚ ਅਰਜ਼ੀਕਾਰ ਅਤੇ ਅੰਤਿਮ ਚੋਣ", rowHeader: "ਵਿਭਾਗ" },
-  },
-  SERVICE_UNITS: {
-    hi: { title: "सेवा इकाइयों द्वारा संसाधित आवेदन और चयनित उम्मीदवार", rowHeader: "इकाई", prefix: "इकाई" },
-    pa: { title: "ਸੇਵਾ ਇਕਾਈਆਂ ਵੱਲੋਂ ਸੰਭਾਲੀਆਂ ਅਰਜ਼ੀਆਂ ਅਤੇ ਚੁਣੇ ਉਮੀਦਵਾਰ", rowHeader: "ਇਕਾਈ", prefix: "ਇਕਾਈ" },
-  },
-  SCHOLARSHIP_ZONES: {
-    hi: { title: "क्षेत्रों के अनुसार छात्रवृत्ति आवेदन और अंतिम चयन", rowHeader: "क्षेत्र", prefix: "क्षेत्र" },
-    pa: { title: "ਖੇਤਰਾਂ ਅਨੁਸਾਰ ਸਕਾਲਰਸ਼ਿਪ ਅਰਜ਼ੀਆਂ ਅਤੇ ਅੰਤਿਮ ਚੋਣ", rowHeader: "ਖੇਤਰ", prefix: "ਖੇਤਰ" },
-  },
-  BRANCH_RECRUITMENT: {
-    hi: { title: "शाखाओं में भर्ती आवेदन और चयन", rowHeader: "शाखा", prefix: "शाखा" },
-    pa: { title: "ਸ਼ਾਖਾਵਾਂ ਵਿੱਚ ਭਰਤੀ ਅਰਜ਼ੀਆਂ ਅਤੇ ਚੋਣ", rowHeader: "ਸ਼ਾਖਾ", prefix: "ਸ਼ਾਖਾ" },
-  },
-});
-
-const DEPARTMENTS: Readonly<Record<string, Readonly<{hi:string;pa:string}>>> = Object.freeze({
-  "Accounts": { hi: "लेखा", pa: "ਲੇਖਾ" },
-  "Administration": { hi: "प्रशासन", pa: "ਪ੍ਰਸ਼ਾਸਨ" },
-  "Audit": { hi: "लेखा-परीक्षा", pa: "ਆਡਿਟ" },
-  "Compliance": { hi: "अनुपालन", pa: "ਅਨੁਪਾਲਨਾ" },
-  "Customer Care": { hi: "ग्राहक सेवा", pa: "ਗਾਹਕ ਸੇਵਾ" },
-  "Finance": { hi: "वित्त", pa: "ਵਿੱਤ" },
-  "Human Resources": { hi: "मानव संसाधन", pa: "ਮਨੁੱਖੀ ਸਰੋਤ" },
-  "Information Technology": { hi: "सूचना प्रौद्योगिकी", pa: "ਸੂਚਨਾ ਤਕਨਾਲੋਜੀ" },
-  "Legal": { hi: "विधि", pa: "ਕਾਨੂੰਨੀ" },
-  "Logistics": { hi: "लॉजिस्टिक्स", pa: "ਲਾਜਿਸਟਿਕਸ" },
-  "Marketing": { hi: "विपणन", pa: "ਮਾਰਕੀਟਿੰਗ" },
-  "Operations": { hi: "परिचालन", pa: "ਕਾਰਜ" },
-  "Planning": { hi: "योजना", pa: "ਯੋਜਨਾ" },
-  "Procurement": { hi: "खरीद", pa: "ਖਰੀਦ" },
-  "Production": { hi: "उत्पादन", pa: "ਉਤਪਾਦਨ" },
-  "Quality": { hi: "गुणवत्ता", pa: "ਗੁਣਵੱਤਾ" },
-  "Research": { hi: "अनुसंधान", pa: "ਖੋਜ" },
-  "Sales": { hi: "बिक्री", pa: "ਵਿਕਰੀ" },
-  "Service": { hi: "सेवा", pa: "ਸੇਵਾ" },
-  "Stores": { hi: "भंडार", pa: "ਭੰਡਾਰ" },
-  "Support": { hi: "सहायता", pa: "ਸਹਾਇਤਾ" },
-  "Training": { hi: "प्रशिक्षण", pa: "ਸਿਖਲਾਈ" },
-  "Transport": { hi: "परिवहन", pa: "ਆਵਾਜਾਈ" },
-  "Verification": { hi: "सत्यापन", pa: "ਪੜਤਾਲ" },
-});
+export const DI002_LOCALIZATION_CONTEXTS: Readonly<Record<string, NativeContext>> = Object.freeze(Object.fromEntries(
+  DI002_CONTEXTS.map((context) => [context.id, {
+    hi: { title: context.title.hi, rowHeader: context.rowHeader.hi },
+    pa: { title: context.title.pa, rowHeader: context.rowHeader.pa },
+  }]),
+));
 
 function isHindi(locale: Di002LocalizationLocale) {
   return locale === "hi-IN";
+}
+
+function lang(locale: Di002LocalizationLocale) {
+  return isHindi(locale) ? "hi" as const : "pa" as const;
 }
 
 function context(stimulus: Di002V2Stimulus, locale: Di002LocalizationLocale) {
   const item = DI002_LOCALIZATION_CONTEXTS[stimulus.contextId];
   if (!item) throw new Error(`DI-002 localization missing context '${stimulus.contextId}'.`);
   return isHindi(locale) ? item.hi : item.pa;
-}
-
-function alphaIndex(label: string) {
-  const m=label.match(/\b([A-X])$/u);
-  return m ? m[1]!.charCodeAt(0)-64 : undefined;
-}
-
-function localizeRowLabel(stimulus: Di002V2Stimulus, label: string, locale: Di002LocalizationLocale) {
-  if (stimulus.contextId === "DEPARTMENTS") {
-    const item=DEPARTMENTS[label];
-    if (!item) throw new Error(`DI-002 localization missing department '${label}'.`);
-    return isHindi(locale) ? item.hi : item.pa;
-  }
-  const i=alphaIndex(label);
-  if (!i) throw new Error(`DI-002 localization could not map row label '${label}'.`);
-  const p=context(stimulus,locale).prefix!;
-  return `${p} ${i}`;
 }
 
 function actualApplicants(stimulus: Di002V2Stimulus) {
@@ -116,107 +57,107 @@ export function localizeDi002Stimulus(stimulus: Di002V2Stimulus, locale: Di002Lo
     ...stimulus,
     title:c.title,
     instruction:isHindi(locale)
-      ? "तालिका का अध्ययन कीजिए और प्रश्नों के उत्तर दीजिए। आवेदकों वाले कॉलम में एक मान नहीं दिया गया है; इसे उसी पंक्ति के चयनित उम्मीदवारों और चयन प्रतिशत से ज्ञात किया जा सकता है।"
-      : "ਸਾਰਣੀ ਦਾ ਅਧਿਐਨ ਕਰੋ ਅਤੇ ਪ੍ਰਸ਼ਨਾਂ ਦੇ ਉੱਤਰ ਦਿਓ। ਅਰਜ਼ੀਕਾਰਾਂ ਵਾਲੇ ਕਾਲਮ ਵਿੱਚ ਇੱਕ ਮੁੱਲ ਨਹੀਂ ਦਿੱਤਾ ਗਿਆ; ਇਸ ਨੂੰ ਉਸੇ ਕਤਾਰ ਦੇ ਚੁਣੇ ਉਮੀਦਵਾਰਾਂ ਅਤੇ ਚੋਣ ਪ੍ਰਤੀਸ਼ਤ ਤੋਂ ਕੱਢਿਆ ਜਾ ਸਕਦਾ ਹੈ।",
+      ? "तालिका को ध्यान से पढ़िए और नीचे दिए गए प्रश्नों के उत्तर दीजिए। आवेदक कॉलम में एक संख्या नहीं दी गई है; उसे उसी पंक्ति की चयनित संख्या और चयन प्रतिशत से निकाला जा सकता है।"
+      : "ਸਾਰਣੀ ਨੂੰ ਧਿਆਨ ਨਾਲ ਪੜ੍ਹੋ ਅਤੇ ਹੇਠਾਂ ਦਿੱਤੇ ਪ੍ਰਸ਼ਨਾਂ ਦੇ ਉੱਤਰ ਦਿਓ। ਬਿਨੈਕਾਰ ਕਾਲਮ ਵਿੱਚ ਇੱਕ ਗਿਣਤੀ ਨਹੀਂ ਦਿੱਤੀ ਗਈ; ਉਸ ਨੂੰ ਉਸੇ ਕਤਾਰ ਦੀ ਚੁਣੀ ਗਿਣਤੀ ਅਤੇ ਚੋਣ ਪ੍ਰਤੀਸ਼ਤ ਤੋਂ ਕੱਢਿਆ ਜਾ ਸਕਦਾ ਹੈ।",
     rowHeader:c.rowHeader,
     columns:[
       c.rowHeader,
-      isHindi(locale) ? "आवेदक" : "ਅਰਜ਼ੀਕਾਰ",
-      isHindi(locale) ? "चयनित" : "ਚੁਣੇ",
+      isHindi(locale) ? "आवेदक" : "ਬਿਨੈਕਾਰ",
+      isHindi(locale) ? "चयनित" : "ਚੁਣੇ ਗਏ",
       isHindi(locale) ? "चयन %" : "ਚੋਣ %",
     ],
-    rows:stimulus.rows.map((row)=>({...row,label:localizeRowLabel(stimulus,row.label,locale)})),
-    unit:isHindi(locale) ? "उम्मीदवार" : "ਉਮੀਦਵਾਰ",
+    rows:stimulus.rows.map((row)=>({...row,label:di002Cell(stimulus.contextId,row.label,lang(locale))})),
+    unit:isHindi(locale) ? "अभ्यर्थी" : "ਉਮੀਦਵਾਰ",
   };
 }
 
 function rowName(stimulus: Di002V2Stimulus, locale: Di002LocalizationLocale, index:number) {
-  return localizeRowLabel(stimulus,stimulus.rows[index]!.label,locale);
+  return di002Refer(stimulus.contextId,stimulus.rows[index]!.label,lang(locale));
 }
 
-function selectedPhrase(locale:Di002LocalizationLocale) {
-  return isHindi(locale) ? "चयनित उम्मीदवारों की संख्या" : "ਚੁਣੇ ਉਮੀਦਵਾਰਾਂ ਦੀ ਗਿਣਤੀ";
-}
-function applicantsPhrase(locale:Di002LocalizationLocale) {
-  return isHindi(locale) ? "आवेदकों की संख्या" : "ਅਰਜ਼ੀਕਾਰਾਂ ਦੀ ਗਿਣਤੀ";
+function cellName(stimulus: Di002V2Stimulus, locale: Di002LocalizationLocale, index:number) {
+  return di002Cell(stimulus.contextId,stimulus.rows[index]!.label,lang(locale));
 }
 
 function stem(question:Di002V2Question, stimulus:Di002V2Stimulus, locale:Di002LocalizationLocale) {
   const h=isHindi(locale), s=surfaceIndex(question), e=question.evidence;
   const r=(i:number)=>rowName(stimulus,locale,i);
-  const sel=selectedPhrase(locale), app=applicantsPhrase(locale);
+  const apps=actualApplicants(stimulus), sel=stimulus.rows.map(row=>row.selected), total=sel.reduce((a,b)=>a+b,0);
+  const lh=(exact:boolean)=>exact?"":"लगभग ", lp=(exact:boolean)=>exact?"":"ਲਗਭਗ ";
+  const pick=(H:string[],P:string[])=>(h?H:P)[s]!;
   switch(question.kind) {
     case "SELECTED_DIFFERENCE": {
-      const a=r(Number(e.firstIndex)),b=r(Number(e.secondIndex));
-      const H=[`${a} और ${b} में चयनित उम्मीदवारों की संख्या में कितना अंतर है?`, `${a} और ${b} में जहाँ अधिक उम्मीदवार चुने गए, वहाँ दूसरे की तुलना में कितने अधिक चुने गए?`, `${a} और ${b} के चयनित उम्मीदवारों की संख्या का निरपेक्ष अंतर ज्ञात कीजिए।`];
-      const P=[`${a} ਅਤੇ ${b} ਵਿੱਚ ਚੁਣੇ ਉਮੀਦਵਾਰਾਂ ਦੀ ਗਿਣਤੀ ਵਿੱਚ ਕਿੰਨਾ ਅੰਤਰ ਹੈ?`, `${a} ਅਤੇ ${b} ਵਿੱਚ ਜਿੱਥੇ ਵੱਧ ਉਮੀਦਵਾਰ ਚੁਣੇ ਗਏ, ਉੱਥੇ ਦੂਜੇ ਨਾਲੋਂ ਕਿੰਨੇ ਵੱਧ ਚੁਣੇ ਗਏ?`, `${a} ਅਤੇ ${b} ਦੇ ਚੁਣੇ ਉਮੀਦਵਾਰਾਂ ਦੀ ਗਿਣਤੀ ਦਾ ਅੰਤਰ ਕੱਢੋ।`];
-      return (h?H:P)[s]!;
+      const x=Number(e.firstIndex),y=Number(e.secondIndex);
+      const [hi,lo]=sel[x]! >=sel[y]!?[x,y]:[y,x];
+      return pick(
+        [`${r(lo)} की तुलना में ${r(hi)} में कितने अधिक अभ्यर्थी चयनित हुए?`,`${r(hi)} में चयनित अभ्यर्थियों की संख्या, ${r(lo)} से कितनी अधिक है?`,`${r(x)} और ${r(y)} में चयनित अभ्यर्थियों की संख्या में कितना अंतर है?`],
+        [`${r(lo)} ਦੇ ਮੁਕਾਬਲੇ ${r(hi)} ਵਿੱਚ ਕਿੰਨੇ ਵੱਧ ਉਮੀਦਵਾਰ ਚੁਣੇ ਗਏ?`,`${r(hi)} ਵਿੱਚ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦੀ ਗਿਣਤੀ, ${r(lo)} ਨਾਲੋਂ ਕਿੰਨੀ ਵੱਧ ਹੈ?`,`${r(x)} ਅਤੇ ${r(y)} ਵਿੱਚ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦੀ ਗਿਣਤੀ ਵਿੱਚ ਕਿੰਨਾ ਅੰਤਰ ਹੈ?`]);
     }
     case "COMBINED_SELECTED": {
       const a=r(Number(e.firstIndex)),b=r(Number(e.secondIndex));
-      const H=[`${a} और ${b} से कुल कितने उम्मीदवार चुने गए?`, `${a} और ${b} के चयनित उम्मीदवारों की संयुक्त संख्या ज्ञात कीजिए।`, `${a} और ${b} में चयनित उम्मीदवारों की संख्या का योग कितना है?`];
-      const P=[`${a} ਅਤੇ ${b} ਤੋਂ ਕੁੱਲ ਕਿੰਨੇ ਉਮੀਦਵਾਰ ਚੁਣੇ ਗਏ?`, `${a} ਅਤੇ ${b} ਦੇ ਚੁਣੇ ਉਮੀਦਵਾਰਾਂ ਦੀ ਮਿਲੀ ਗਿਣਤੀ ਕੱਢੋ।`, `${a} ਅਤੇ ${b} ਵਿੱਚ ਚੁਣੇ ਉਮੀਦਵਾਰਾਂ ਦੀ ਗਿਣਤੀ ਦਾ ਜੋੜ ਕਿੰਨਾ ਹੈ?`];
-      return (h?H:P)[s]!;
+      return pick(
+        [`${a} और ${b} में कुल मिलाकर कितने अभ्यर्थी चयनित हुए?`,`${a} और ${b} में चयनित अभ्यर्थियों की कुल संख्या कितनी है?`,`${a} और ${b} को साथ लेने पर कितने अभ्यर्थी चयनित हुए?`],
+        [`${a} ਅਤੇ ${b} ਵਿੱਚ ਕੁੱਲ ਮਿਲਾ ਕੇ ਕਿੰਨੇ ਉਮੀਦਵਾਰ ਚੁਣੇ ਗਏ?`,`${a} ਅਤੇ ${b} ਵਿੱਚ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦੀ ਕੁੱਲ ਗਿਣਤੀ ਕਿੰਨੀ ਹੈ?`,`${a} ਅਤੇ ${b} ਨੂੰ ਇਕੱਠੇ ਲੈਣ 'ਤੇ ਕਿੰਨੇ ਉਮੀਦਵਾਰ ਚੁਣੇ ਗਏ?`]);
     }
     case "MISSING_APPLICANTS_FROM_RATE": {
-      const i=Number(e.targetIndex), n=r(i);
-      const H=[`${n} के लिए आवेदकों का लुप्त मान कितना है?`, `${n} में दिए गए चयनित उम्मीदवारों और चयन प्रतिशत का उपयोग करके आवेदकों की संख्या ज्ञात कीजिए।`, `${n} के लिए आवेदक कॉलम की लुप्त प्रविष्टि ज्ञात कीजिए।`];
-      const P=[`${n} ਲਈ ਅਰਜ਼ੀਕਾਰਾਂ ਦਾ ਗੁੰਮ ਮੁੱਲ ਕਿੰਨਾ ਹੈ?`, `${n} ਵਿੱਚ ਦਿੱਤੇ ਚੁਣੇ ਉਮੀਦਵਾਰਾਂ ਅਤੇ ਚੋਣ ਪ੍ਰਤੀਸ਼ਤ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਅਰਜ਼ੀਕਾਰਾਂ ਦੀ ਗਿਣਤੀ ਕੱਢੋ।`, `${n} ਲਈ ਅਰਜ਼ੀਕਾਰ ਕਾਲਮ ਦੀ ਗੁੰਮ ਦਰਜ ਕੱਢੋ।`];
-      return (h?H:P)[s]!;
+      const i=Number(e.targetIndex), n=r(i), row=stimulus.rows[i]!;
+      return pick(
+        [`${n} में कितने अभ्यर्थियों ने आवेदन किया?`,`${n} में ${row.selected} अभ्यर्थी चयनित हुए, जो आवेदकों का ${row.selectionPercent}% है। वहाँ कितने अभ्यर्थियों ने आवेदन किया?`,`${n} के आवेदकों की छूटी हुई संख्या कितनी है?`],
+        [`${n} ਵਿੱਚ ਕਿੰਨੇ ਉਮੀਦਵਾਰਾਂ ਨੇ ਅਰਜ਼ੀ ਦਿੱਤੀ?`,`${n} ਵਿੱਚ ${row.selected} ਉਮੀਦਵਾਰ ਚੁਣੇ ਗਏ, ਜੋ ਬਿਨੈਕਾਰਾਂ ਦਾ ${row.selectionPercent}% ਹੈ। ਉੱਥੇ ਕਿੰਨੇ ਉਮੀਦਵਾਰਾਂ ਨੇ ਅਰਜ਼ੀ ਦਿੱਤੀ?`,`${n} ਦੇ ਬਿਨੈਕਾਰਾਂ ਦੀ ਛੁੱਟੀ ਹੋਈ ਗਿਣਤੀ ਕਿੰਨੀ ਹੈ?`]);
     }
     case "REJECTED_COUNT": {
       const n=r(Number(e.targetIndex));
-      const H=[`${n} के कितने आवेदक चयनित नहीं हुए?`, `${n} में चयनित न होने वाले उम्मीदवारों की संख्या ज्ञात कीजिए।`, `${n} के कुल आवेदकों में से कितने उम्मीदवार चयनित नहीं हुए?`];
-      const P=[`${n} ਦੇ ਕਿੰਨੇ ਅਰਜ਼ੀਕਾਰ ਚੁਣੇ ਨਹੀਂ ਗਏ?`, `${n} ਵਿੱਚ ਨਾ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦੀ ਗਿਣਤੀ ਕੱਢੋ।`, `${n} ਦੇ ਕੁੱਲ ਅਰਜ਼ੀਕਾਰਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਉਮੀਦਵਾਰ ਚੁਣੇ ਨਹੀਂ ਗਏ?`];
-      return (h?H:P)[s]!;
+      return pick(
+        [`${n} के कितने आवेदक चयनित नहीं हुए?`,`${n} में आवेदन करने वाले कितने अभ्यर्थी चयनित नहीं हुए?`,`${n} के आवेदकों में से कितने चयनित नहीं हुए?`],
+        [`${n} ਦੇ ਕਿੰਨੇ ਬਿਨੈਕਾਰ ਚੁਣੇ ਨਹੀਂ ਗਏ?`,`${n} ਵਿੱਚ ਅਰਜ਼ੀ ਦੇਣ ਵਾਲੇ ਕਿੰਨੇ ਉਮੀਦਵਾਰ ਚੁਣੇ ਨਹੀਂ ਗਏ?`,`${n} ਦੇ ਬਿਨੈਕਾਰਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਚੁਣੇ ਨਹੀਂ ਗਏ?`]);
     }
     case "SELECTED_SHARE_OF_TOTAL": {
-      const n=r(Number(e.targetIndex));
-      const H=[`${n} से चयनित उम्मीदवार, सभी चयनित उम्मीदवारों का लगभग कितने प्रतिशत हैं?`, `सभी चयनित उम्मीदवारों में ${n} की हिस्सेदारी लगभग कितने प्रतिशत है?`, `${n} से चयनित उम्मीदवार कुल चयनित उम्मीदवारों का लगभग कितने प्रतिशत हैं?`];
-      const P=[`${n} ਤੋਂ ਚੁਣੇ ਉਮੀਦਵਾਰ, ਸਾਰੇ ਚੁਣੇ ਉਮੀਦਵਾਰਾਂ ਦਾ ਲਗਭਗ ਕਿੰਨਾ ਪ੍ਰਤੀਸ਼ਤ ਹਨ?`, `ਸਾਰੇ ਚੁਣੇ ਉਮੀਦਵਾਰਾਂ ਵਿੱਚ ${n} ਦਾ ਹਿੱਸਾ ਲਗਭਗ ਕਿੰਨਾ ਪ੍ਰਤੀਸ਼ਤ ਹੈ?`, `${n} ਤੋਂ ਚੁਣੇ ਉਮੀਦਵਾਰ ਕੁੱਲ ਚੁਣੇ ਉਮੀਦਵਾਰਾਂ ਦਾ ਲਗਭਗ ਕਿੰਨਾ ਪ੍ਰਤੀਸ਼ਤ ਹਨ?`];
-      return (h?H:P)[s]!;
+      const i=Number(e.targetIndex), n=r(i), ex=(sel[i]!*100)%total===0;
+      return pick(
+        [`${n} में चयनित अभ्यर्थी, सभी चयनित अभ्यर्थियों का ${lh(ex)}कितना प्रतिशत हैं?`,`सभी चयनित अभ्यर्थियों में से ${lh(ex)}कितने प्रतिशत ${n} से थे?`,`कुल चयनित अभ्यर्थियों में ${n} का हिस्सा ${lh(ex)}कितने प्रतिशत है?`],
+        [`${n} ਵਿੱਚ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰ, ਸਾਰੇ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦਾ ${lp(ex)}ਕਿੰਨਾ ਪ੍ਰਤੀਸ਼ਤ ਹਨ?`,`ਸਾਰੇ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ ${lp(ex)}ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ${n} ਤੋਂ ਸਨ?`,`ਕੁੱਲ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਵਿੱਚ ${n} ਦਾ ਹਿੱਸਾ ${lp(ex)}ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਹੈ?`]);
     }
     case "COMBINED_REJECTED": {
       const a=r(Number(e.firstIndex)),b=r(Number(e.secondIndex));
-      const H=[`${a} और ${b} से मिलाकर कितने आवेदक चयनित नहीं हुए?`, `${a} और ${b} में चयनित न होने वाले उम्मीदवारों की संयुक्त संख्या ज्ञात कीजिए।`, `${a} और ${b} के चयनित न होने वाले उम्मीदवारों की संख्या ज्ञात करके उनका कुल बताइए।`];
-      const P=[`${a} ਅਤੇ ${b} ਤੋਂ ਇਕੱਠੇ ਕਿੰਨੇ ਅਰਜ਼ੀਕਾਰ ਚੁਣੇ ਨਹੀਂ ਗਏ?`, `${a} ਅਤੇ ${b} ਵਿੱਚ ਨਾ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦੀ ਮਿਲੀ ਗਿਣਤੀ ਕੱਢੋ।`, `${a} ਅਤੇ ${b} ਦੇ ਨਾ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦੀ ਗਿਣਤੀ ਕੱਢ ਕੇ ਉਨ੍ਹਾਂ ਦਾ ਕੁੱਲ ਦਿਓ।`];
-      return (h?H:P)[s]!;
+      return pick(
+        [`${a} और ${b} को मिलाकर कितने आवेदक चयनित नहीं हुए?`,`${a} और ${b} में चयनित न होने वाले अभ्यर्थियों की कुल संख्या कितनी है?`,`${a} और ${b} को साथ लेने पर कितने आवेदक चयनित नहीं हुए?`],
+        [`${a} ਅਤੇ ${b} ਨੂੰ ਮਿਲਾ ਕੇ ਕਿੰਨੇ ਬਿਨੈਕਾਰ ਚੁਣੇ ਨਹੀਂ ਗਏ?`,`${a} ਅਤੇ ${b} ਵਿੱਚ ਨਾ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦੀ ਕੁੱਲ ਗਿਣਤੀ ਕਿੰਨੀ ਹੈ?`,`${a} ਅਤੇ ${b} ਨੂੰ ਇਕੱਠੇ ਲੈਣ 'ਤੇ ਕਿੰਨੇ ਬਿਨੈਕਾਰ ਚੁਣੇ ਨਹੀਂ ਗਏ?`]);
     }
     case "APPLICANTS_RATIO": {
       const a=r(Number(e.firstIndex)),b=r(Number(e.secondIndex));
-      const H=[`${a} और ${b} के आवेदकों की संख्या का अनुपात क्या है?`, `${a} और ${b} के आवेदकों की संख्या का अनुपात इसी क्रम में ज्ञात कीजिए।`, `${a} और ${b} के आवेदकों की संख्या किस अनुपात में है?`];
-      const P=[`${a} ਅਤੇ ${b} ਦੇ ਅਰਜ਼ੀਕਾਰਾਂ ਦੀ ਗਿਣਤੀ ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ?`, `${a} ਅਤੇ ${b} ਦੇ ਅਰਜ਼ੀਕਾਰਾਂ ਦੀ ਗਿਣਤੀ ਦਾ ਅਨੁਪਾਤ ਇਸੇ ਕ੍ਰਮ ਵਿੱਚ ਕੱਢੋ।`, `${a} ਅਤੇ ${b} ਦੇ ਅਰਜ਼ੀਕਾਰਾਂ ਦੀ ਗਿਣਤੀ ਕਿਹੜੇ ਅਨੁਪਾਤ ਵਿੱਚ ਹੈ?`];
-      return (h?H:P)[s]!;
+      return pick(
+        [`${a} के आवेदकों और ${b} के आवेदकों का अनुपात क्या है?`,`${a} और ${b} के आवेदकों की संख्या, इसी क्रम में, किस अनुपात में है?`,`${a} के आवेदकों की संख्या का ${b} के आवेदकों की संख्या से अनुपात क्या है?`],
+        [`${a} ਦੇ ਬਿਨੈਕਾਰਾਂ ਅਤੇ ${b} ਦੇ ਬਿਨੈਕਾਰਾਂ ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ?`,`${a} ਅਤੇ ${b} ਦੇ ਬਿਨੈਕਾਰਾਂ ਦੀ ਗਿਣਤੀ, ਇਸੇ ਕ੍ਰਮ ਵਿੱਚ, ਕਿਸ ਅਨੁਪਾਤ ਵਿੱਚ ਹੈ?`,`${a} ਦੇ ਬਿਨੈਕਾਰਾਂ ਦੀ ਗਿਣਤੀ ਦਾ ${b} ਦੇ ਬਿਨੈਕਾਰਾਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਅਨੁਪਾਤ ਕੀ ਹੈ?`]);
     }
     case "AVERAGE_SELECTED_THREE_ROWS": {
       const a=r(Number(e.firstIndex)),b=r(Number(e.secondIndex)),c=r(Number(e.thirdIndex));
-      const H=[`${a}, ${b} और ${c} से चयनित उम्मीदवारों की औसत संख्या कितनी है?`, `${a}, ${b} और ${c} के चयनित उम्मीदवारों की औसत संख्या ज्ञात कीजिए।`, `${a}, ${b} और ${c} में औसतन कितने उम्मीदवार चुने गए?`];
-      const P=[`${a}, ${b} ਅਤੇ ${c} ਤੋਂ ਚੁਣੇ ਉਮੀਦਵਾਰਾਂ ਦੀ ਔਸਤ ਗਿਣਤੀ ਕਿੰਨੀ ਹੈ?`, `${a}, ${b} ਅਤੇ ${c} ਦੇ ਚੁਣੇ ਉਮੀਦਵਾਰਾਂ ਦੀ ਔਸਤ ਗਿਣਤੀ ਕੱਢੋ।`, `${a}, ${b} ਅਤੇ ${c} ਵਿੱਚ ਔਸਤਨ ਕਿੰਨੇ ਉਮੀਦਵਾਰ ਚੁਣੇ ਗਏ?`];
-      return (h?H:P)[s]!;
+      return pick(
+        [`${a}, ${b} और ${c} में चयनित अभ्यर्थियों की औसत संख्या कितनी है?`,`${a}, ${b} और ${c} में औसतन कितने अभ्यर्थी चयनित हुए?`,`${a}, ${b} और ${c} को लेने पर चयनित अभ्यर्थियों का औसत कितना है?`],
+        [`${a}, ${b} ਅਤੇ ${c} ਵਿੱਚ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦੀ ਔਸਤ ਗਿਣਤੀ ਕਿੰਨੀ ਹੈ?`,`${a}, ${b} ਅਤੇ ${c} ਵਿੱਚ ਔਸਤਨ ਕਿੰਨੇ ਉਮੀਦਵਾਰ ਚੁਣੇ ਗਏ?`,`${a}, ${b} ਅਤੇ ${c} ਨੂੰ ਲੈਣ 'ਤੇ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦੀ ਔਸਤ ਕਿੰਨੀ ਹੈ?`]);
     }
     case "COMBINED_SELECTED_RATIO": {
       const a=r(Number(e.leftA)),b=r(Number(e.leftB)),c=r(Number(e.rightA)),d=r(Number(e.rightB));
-      const H=[`${a} और ${b} से कुल चयनित उम्मीदवारों का ${c} और ${d} से कुल चयनित उम्मीदवारों से अनुपात क्या है?`, `${a} व ${b} के चयनित कुल का ${c} व ${d} के चयनित कुल से अनुपात ज्ञात कीजिए।`, `${a} और ${b} से मिलाकर चयनित उम्मीदवार, ${c} और ${d} से मिलाकर चयनित उम्मीदवारों के किस अनुपात में हैं?`];
-      const P=[`${a} ਅਤੇ ${b} ਤੋਂ ਕੁੱਲ ਚੁਣੇ ਉਮੀਦਵਾਰਾਂ ਦਾ ${c} ਅਤੇ ${d} ਤੋਂ ਕੁੱਲ ਚੁਣੇ ਉਮੀਦਵਾਰਾਂ ਨਾਲ ਅਨੁਪਾਤ ਕੀ ਹੈ?`, `${a} ਅਤੇ ${b} ਦੇ ਚੁਣੇ ਕੁੱਲ ਦਾ ${c} ਅਤੇ ${d} ਦੇ ਚੁਣੇ ਕੁੱਲ ਨਾਲ ਅਨੁਪਾਤ ਕੱਢੋ।`, `${a} ਅਤੇ ${b} ਤੋਂ ਇਕੱਠੇ ਚੁਣੇ ਉਮੀਦਵਾਰ, ${c} ਅਤੇ ${d} ਤੋਂ ਇਕੱਠੇ ਚੁਣੇ ਉਮੀਦਵਾਰਾਂ ਦੇ ਕਿਹੜੇ ਅਨੁਪਾਤ ਵਿੱਚ ਹਨ?`];
-      return (h?H:P)[s]!;
+      return pick(
+        [`${a} और ${b} में मिलाकर चयनित अभ्यर्थियों का, ${c} और ${d} में मिलाकर चयनित अभ्यर्थियों से अनुपात क्या है?`,`${a} और ${b} के कुल चयनित, ${c} और ${d} के कुल चयनित से किस अनुपात में हैं?`,`${a} और ${b} से मिलाकर चयनित अभ्यर्थी, ${c} और ${d} से मिलाकर चयनित अभ्यर्थियों से किस अनुपात में हैं?`],
+        [`${a} ਅਤੇ ${b} ਵਿੱਚ ਮਿਲਾ ਕੇ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦਾ, ${c} ਅਤੇ ${d} ਵਿੱਚ ਮਿਲਾ ਕੇ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਨਾਲ ਅਨੁਪਾਤ ਕੀ ਹੈ?`,`${a} ਅਤੇ ${b} ਦੇ ਕੁੱਲ ਚੁਣੇ ਗਏ, ${c} ਅਤੇ ${d} ਦੇ ਕੁੱਲ ਚੁਣੇ ਗਏ ਨਾਲ ਕਿਸ ਅਨੁਪਾਤ ਵਿੱਚ ਹਨ?`,`${a} ਅਤੇ ${b} ਤੋਂ ਮਿਲਾ ਕੇ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰ, ${c} ਅਤੇ ${d} ਤੋਂ ਮਿਲਾ ਕੇ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਨਾਲ ਕਿਸ ਅਨੁਪਾਤ ਵਿੱਚ ਹਨ?`]);
     }
     case "RELATIVE_SELECTED_PERCENT_EXCESS": {
-      const a=r(Number(e.largerIndex)),b=r(Number(e.smallerIndex));
-      const H=[`${a} से चयनित उम्मीदवारों की संख्या, ${b} से चयनित संख्या से लगभग कितने प्रतिशत अधिक है?`, `${a} से चयनित उम्मीदवारों की संख्या ${b} से लगभग कितने प्रतिशत अधिक है?`, `${b} से चयनित संख्या को आधार मानकर, ${a} से चयनित संख्या लगभग कितने प्रतिशत अधिक है?`];
-      const P=[`${a} ਤੋਂ ਚੁਣੇ ਉਮੀਦਵਾਰਾਂ ਦੀ ਗਿਣਤੀ, ${b} ਤੋਂ ਚੁਣੀ ਗਿਣਤੀ ਨਾਲੋਂ ਲਗਭਗ ਕਿੰਨਾ ਪ੍ਰਤੀਸ਼ਤ ਵੱਧ ਹੈ?`, `${a} ਤੋਂ ਚੁਣੇ ਉਮੀਦਵਾਰਾਂ ਦੀ ਗਿਣਤੀ ${b} ਨਾਲੋਂ ਲਗਭਗ ਕਿੰਨਾ ਪ੍ਰਤੀਸ਼ਤ ਵੱਧ ਹੈ?`, `${b} ਤੋਂ ਚੁਣੀ ਗਿਣਤੀ ਨੂੰ ਆਧਾਰ ਮੰਨ ਕੇ, ${a} ਤੋਂ ਚੁਣੀ ਗਿਣਤੀ ਲਗਭਗ ਕਿੰਨਾ ਪ੍ਰਤੀਸ਼ਤ ਵੱਧ ਹੈ?`];
-      return (h?H:P)[s]!;
+      const L=Number(e.largerIndex),S=Number(e.smallerIndex),a=r(L),b=r(S),ex=((sel[L]!-sel[S]!)*100)%sel[S]! ===0;
+      return pick(
+        [`${a} में चयनित अभ्यर्थियों की संख्या, ${b} में चयनित संख्या से ${lh(ex)}कितने प्रतिशत अधिक है?`,`${a} में चयनित संख्या ${b} की चयनित संख्या से ${lh(ex)}कितने प्रतिशत अधिक है?`,`${b} की तुलना में ${a} में ${lh(ex)}कितने प्रतिशत अधिक अभ्यर्थी चयनित हुए?`],
+        [`${a} ਵਿੱਚ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦੀ ਗਿਣਤੀ, ${b} ਵਿੱਚ ਚੁਣੀ ਗਿਣਤੀ ਨਾਲੋਂ ${lp(ex)}ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਵੱਧ ਹੈ?`,`${a} ਵਿੱਚ ਚੁਣੀ ਗਿਣਤੀ ${b} ਦੀ ਚੁਣੀ ਗਿਣਤੀ ਨਾਲੋਂ ${lp(ex)}ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਵੱਧ ਹੈ?`,`${b} ਦੇ ਮੁਕਾਬਲੇ ${a} ਵਿੱਚ ${lp(ex)}ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਵੱਧ ਉਮੀਦਵਾਰ ਚੁਣੇ ਗਏ?`]);
     }
     case "COMBINED_SELECTION_RATE": {
-      const a=r(Number(e.firstIndex)),b=r(Number(e.secondIndex));
-      const H=[`यदि ${a} और ${b} को साथ माना जाए, तो उनकी कुल चयन दर लगभग कितनी है?`, `${a} और ${b} के लिए संयुक्त चयन प्रतिशत लगभग कितना है?`, `${a} और ${b} के सभी आवेदकों में लगभग कितने प्रतिशत उम्मीदवार चयनित हुए?`];
-      const P=[`ਜੇ ${a} ਅਤੇ ${b} ਨੂੰ ਇਕੱਠੇ ਮੰਨਿਆ ਜਾਵੇ, ਤਾਂ ਉਨ੍ਹਾਂ ਦੀ ਕੁੱਲ ਚੋਣ ਦਰ ਲਗਭਗ ਕਿੰਨੀ ਹੈ?`, `${a} ਅਤੇ ${b} ਲਈ ਕੁੱਲ ਚੋਣ ਪ੍ਰਤੀਸ਼ਤ ਲਗਭਗ ਕਿੰਨਾ ਹੈ?`, `${a} ਅਤੇ ${b} ਦੇ ਸਾਰੇ ਅਰਜ਼ੀਕਾਰਾਂ ਵਿੱਚ ਲਗਭਗ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਉਮੀਦਵਾਰ ਚੁਣੇ ਗਏ?`];
-      return (h?H:P)[s]!;
+      const x=Number(e.firstIndex),y=Number(e.secondIndex),a=r(x),b=r(y),ex=((sel[x]!+sel[y]!)*100)%(apps[x]!+apps[y]!)===0;
+      return pick(
+        [`${a} और ${b} को साथ लेने पर चयन दर ${lh(ex)}कितने प्रतिशत है?`,`${a} और ${b} के सभी आवेदकों में से ${lh(ex)}कितने प्रतिशत चयनित हुए?`,`${a} और ${b} का संयुक्त चयन प्रतिशत ${lh(ex)}कितना है?`],
+        [`${a} ਅਤੇ ${b} ਨੂੰ ਇਕੱਠੇ ਲੈਣ 'ਤੇ ਚੋਣ ਦਰ ${lp(ex)}ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਹੈ?`,`${a} ਅਤੇ ${b} ਦੇ ਸਾਰੇ ਬਿਨੈਕਾਰਾਂ ਵਿੱਚੋਂ ${lp(ex)}ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਚੁਣੇ ਗਏ?`,`${a} ਅਤੇ ${b} ਦਾ ਸਾਂਝਾ ਚੋਣ ਪ੍ਰਤੀਸ਼ਤ ${lp(ex)}ਕਿੰਨਾ ਹੈ?`]);
     }
     case "REJECTED_TO_SELECTED_RATIO": {
       const a=r(Number(e.firstIndex)),b=r(Number(e.secondIndex));
-      const H=[`${a} और ${b} को मिलाकर, चयनित न होने वाले उम्मीदवारों और चयनित उम्मीदवारों का अनुपात क्या है?`, `${a} और ${b} के लिए चयनित न होने वाले उम्मीदवारों का चयनित उम्मीदवारों से अनुपात ज्ञात कीजिए।`, `दोनों पंक्तियों को मिलाने पर चयनित न होने वाले और चयनित उम्मीदवारों की संख्या का अनुपात क्या है?`];
-      const P=[`${a} ਅਤੇ ${b} ਨੂੰ ਮਿਲਾ ਕੇ, ਨਾ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਅਤੇ ਚੁਣੇ ਉਮੀਦਵਾਰਾਂ ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ?`, `${a} ਅਤੇ ${b} ਲਈ ਨਾ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦਾ ਚੁਣੇ ਉਮੀਦਵਾਰਾਂ ਨਾਲ ਅਨੁਪਾਤ ਕੱਢੋ।`, `ਦੋਵੇਂ ਕਤਾਰਾਂ ਨੂੰ ਮਿਲਾਉਣ 'ਤੇ ਨਾ ਚੁਣੇ ਗਏ ਅਤੇ ਚੁਣੇ ਉਮੀਦਵਾਰਾਂ ਦੀ ਗਿਣਤੀ ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ?`];
-      return (h?H:P)[s]!;
+      return pick(
+        [`${a} और ${b} को मिलाकर, चयनित न होने वाले और चयनित अभ्यर्थियों का अनुपात क्या है?`,`${a} और ${b} को एक साथ लेने पर, चयनित न होने वाले और चयनित अभ्यर्थी किस अनुपात में हैं?`,`${a} और ${b} में कुल मिलाकर अचयनित और चयनित अभ्यर्थियों का अनुपात क्या है?`],
+        [`${a} ਅਤੇ ${b} ਨੂੰ ਮਿਲਾ ਕੇ, ਨਾ ਚੁਣੇ ਗਏ ਅਤੇ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ?`,`${a} ਅਤੇ ${b} ਨੂੰ ਇਕੱਠੇ ਲੈਣ 'ਤੇ, ਨਾ ਚੁਣੇ ਗਏ ਅਤੇ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰ ਕਿਸ ਅਨੁਪਾਤ ਵਿੱਚ ਹਨ?`,`${a} ਅਤੇ ${b} ਵਿੱਚ ਕੁੱਲ ਮਿਲਾ ਕੇ ਨਾ ਚੁਣੇ ਗਏ ਅਤੇ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ?`]);
     }
   }
 }
@@ -225,54 +166,56 @@ function explanation(question:Di002V2Question, stimulus:Di002V2Stimulus, locale:
   const h=isHindi(locale), apps=actualApplicants(stimulus), sel=stimulus.rows.map(r=>r.selected), rej=apps.map((v,i)=>v-sel[i]!);
   const r=(i:number)=>rowName(stimulus,locale,i), e=question.evidence;
   const pct=(n:number,d:number)=>Math.round(n*100/d);
+  const rel=(n:number,d:number)=>(n*100)%d===0?"=":"≈";
+  const t=(hi:string,pa:string)=>h?hi:pa;
   switch(question.kind) {
     case "SELECTED_DIFFERENCE": {
-      const a=Number(e.firstIndex),b=Number(e.secondIndex),d=Math.abs(sel[a]!-sel[b]!);
-      return {keyIdea:h?"दोनों चयनित मानों का अंतर निकालें।":"ਦੋਵੇਂ ਚੁਣੇ ਮੁੱਲਾਂ ਦਾ ਅੰਤਰ ਕੱਢੋ।",steps:[`${r(a)} = ${sel[a]}, ${r(b)} = ${sel[b]}।`,h?`अंतर = ${Math.max(sel[a]!,sel[b]!)} - ${Math.min(sel[a]!,sel[b]!)} = ${d}।`:`ਅੰਤਰ = ${Math.max(sel[a]!,sel[b]!)} - ${Math.min(sel[a]!,sel[b]!)} = ${d}।`]};
+      const x=Number(e.firstIndex),y=Number(e.secondIndex),[a,b]=sel[x]! >=sel[y]!?[x,y]:[y,x],d=sel[a]!-sel[b]!;
+      return {keyIdea:t("दोनों संख्याएँ चयनित कॉलम में हैं; बड़ी संख्या में से छोटी घटाइए।","ਦੋਵੇਂ ਗਿਣਤੀਆਂ ਚੁਣੇ ਗਏ ਕਾਲਮ ਵਿੱਚ ਹਨ; ਵੱਡੀ ਗਿਣਤੀ ਵਿੱਚੋਂ ਛੋਟੀ ਘਟਾਓ।"),steps:[t(`चयनित: ${r(a)} ${sel[a]}, ${r(b)} ${sel[b]}।`,`ਚੁਣੇ ਗਏ: ${r(a)} ${sel[a]}, ${r(b)} ${sel[b]}।`),t(`अंतर = ${sel[a]} − ${sel[b]} = ${d}।`,`ਅੰਤਰ = ${sel[a]} − ${sel[b]} = ${d}।`)]};
     }
     case "COMBINED_SELECTED": {
       const a=Number(e.firstIndex),b=Number(e.secondIndex),n=sel[a]!+sel[b]!;
-      return {keyIdea:h?"दोनों चयनित मान जोड़ें।":"ਦੋਵੇਂ ਚੁਣੇ ਮੁੱਲ ਜੋੜੋ।",steps:[`${r(a)} = ${sel[a]}, ${r(b)} = ${sel[b]}।`,h?`कुल चयनित = ${sel[a]} + ${sel[b]} = ${n}।`:`ਕੁੱਲ ਚੁਣੇ = ${sel[a]} + ${sel[b]} = ${n}।`]};
+      return {keyIdea:t("दोनों संख्याएँ चयनित कॉलम में हैं; इन्हें जोड़िए।","ਦੋਵੇਂ ਗਿਣਤੀਆਂ ਚੁਣੇ ਗਏ ਕਾਲਮ ਵਿੱਚ ਹਨ; ਇਨ੍ਹਾਂ ਨੂੰ ਜੋੜੋ।"),steps:[t(`चयनित: ${r(a)} ${sel[a]}, ${r(b)} ${sel[b]}।`,`ਚੁਣੇ ਗਏ: ${r(a)} ${sel[a]}, ${r(b)} ${sel[b]}।`),t(`कुल = ${sel[a]} + ${sel[b]} = ${n}।`,`ਕੁੱਲ = ${sel[a]} + ${sel[b]} = ${n}।`)]};
     }
     case "MISSING_APPLICANTS_FROM_RATE": {
       const i=Number(e.targetIndex), row=stimulus.rows[i]!;
-      return {keyIdea:h?"चयनित संख्या, आवेदकों का दिया गया प्रतिशत है; इसलिए प्रतिशत को उलटकर आवेदकों की संख्या ज्ञात करें।":"ਚੁਣੀ ਗਿਣਤੀ, ਅਰਜ਼ੀਕਾਰਾਂ ਦਾ ਦਿੱਤਾ ਪ੍ਰਤੀਸ਼ਤ ਹੈ; ਇਸ ਲਈ ਪ੍ਰਤੀਸ਼ਤ ਨੂੰ ਉਲਟ ਕੇ ਅਰਜ਼ੀਕਾਰਾਂ ਦੀ ਗਿਣਤੀ ਕੱਢੋ।",steps:[h?`${row.selectionPercent}% आवेदक = ${row.selected} चयनित।`:`${row.selectionPercent}% ਅਰਜ਼ੀਕਾਰ = ${row.selected} ਚੁਣੇ।`,h?`आवेदक = ${row.selected} × 100 / ${row.selectionPercent} = ${apps[i]}।`:`ਅਰਜ਼ੀਕਾਰ = ${row.selected} × 100 / ${row.selectionPercent} = ${apps[i]}।`],workingTable:{headers:h?["चयनित","चयन %","आवेदक"]:["ਚੁਣੇ","ਚੋਣ %","ਅਰਜ਼ੀਕਾਰ"],rows:[[String(row.selected),`${row.selectionPercent}%`,String(apps[i])]]}};
+      return {keyIdea:t("चयन प्रतिशत बताता है कि आवेदकों का कितना भाग चयनित हुआ, इसलिए चयनित संख्या से उल्टा चलकर आवेदक निकालिए।","ਚੋਣ ਪ੍ਰਤੀਸ਼ਤ ਦੱਸਦਾ ਹੈ ਕਿ ਬਿਨੈਕਾਰਾਂ ਦਾ ਕਿੰਨਾ ਹਿੱਸਾ ਚੁਣਿਆ ਗਿਆ, ਇਸ ਲਈ ਚੁਣੀ ਗਿਣਤੀ ਤੋਂ ਪਿੱਛੇ ਵੱਲ ਚੱਲ ਕੇ ਬਿਨੈਕਾਰ ਕੱਢੋ।"),steps:[t(`आवेदकों का ${row.selectionPercent}% = ${row.selected}।`,`ਬਿਨੈਕਾਰਾਂ ਦਾ ${row.selectionPercent}% = ${row.selected}।`),t(`आवेदक = ${row.selected} × 100 ÷ ${row.selectionPercent} = ${apps[i]}।`,`ਬਿਨੈਕਾਰ = ${row.selected} × 100 ÷ ${row.selectionPercent} = ${apps[i]}।`)],workingTable:{headers:t("चयनित|चयन %|आवेदक","ਚੁਣੇ ਗਏ|ਚੋਣ %|ਬਿਨੈਕਾਰ").split("|"),rows:[[String(row.selected),`${row.selectionPercent}%`,String(apps[i])]]}};
     }
     case "REJECTED_COUNT": {
       const i=Number(e.targetIndex);
-      return {keyIdea:h?"चयनित न होने वाले उम्मीदवार = आवेदक - चयनित।":"ਨਾ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰ = ਅਰਜ਼ੀਕਾਰ - ਚੁਣੇ।",steps:[h?`${r(i)}: आवेदक = ${apps[i]}, चयनित = ${sel[i]}।`:`${r(i)}: ਅਰਜ਼ੀਕਾਰ = ${apps[i]}, ਚੁਣੇ = ${sel[i]}।`,h?`चयनित नहीं = ${apps[i]} - ${sel[i]} = ${rej[i]}।`:`ਨਾ ਚੁਣੇ = ${apps[i]} - ${sel[i]} = ${rej[i]}।`]};
+      return {keyIdea:t("जिन्होंने आवेदन किया पर चयनित नहीं हुए: आवेदक − चयनित।","ਜਿਨ੍ਹਾਂ ਨੇ ਅਰਜ਼ੀ ਦਿੱਤੀ ਪਰ ਚੁਣੇ ਨਹੀਂ ਗਏ: ਬਿਨੈਕਾਰ − ਚੁਣੇ ਗਏ।"),steps:[t(`${r(i)}: आवेदक ${apps[i]}, चयनित ${sel[i]}।`,`${r(i)}: ਬਿਨੈਕਾਰ ${apps[i]}, ਚੁਣੇ ਗਏ ${sel[i]}।`),t(`चयनित नहीं = ${apps[i]} − ${sel[i]} = ${rej[i]}।`,`ਨਾ ਚੁਣੇ ਗਏ = ${apps[i]} − ${sel[i]} = ${rej[i]}।`)]};
     }
     case "SELECTED_SHARE_OF_TOTAL": {
       const i=Number(e.targetIndex),total=sel.reduce((a,b)=>a+b,0),p=pct(sel[i]!,total);
-      return {keyIdea:h?"पूरे चयनित कॉलम का कुल निकालकर संबंधित पंक्ति को उस कुल से भाग दें।":"ਪੂਰੇ ਚੁਣੇ ਕਾਲਮ ਦਾ ਕੁੱਲ ਕੱਢ ਕੇ ਸੰਬੰਧਿਤ ਕਤਾਰ ਨੂੰ ਉਸ ਕੁੱਲ ਨਾਲ ਭਾਗ ਦਿਓ।",steps:[h?`सभी चयनित = ${sel.join(" + ")} = ${total}।`:`ਸਾਰੇ ਚੁਣੇ = ${sel.join(" + ")} = ${total}।`,`${sel[i]}/${total} × 100 ≈ ${p}%।`]};
+      return {keyIdea:t("यहाँ पूरा भाग तालिका के सभी चयनित अभ्यर्थी हैं, आवेदक नहीं। पहले चयनित कॉलम जोड़िए।","ਇੱਥੇ ਪੂਰਾ ਹਿੱਸਾ ਸਾਰਣੀ ਦੇ ਸਾਰੇ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰ ਹਨ, ਬਿਨੈਕਾਰ ਨਹੀਂ। ਪਹਿਲਾਂ ਚੁਣੇ ਗਏ ਕਾਲਮ ਨੂੰ ਜੋੜੋ।"),steps:[t(`सभी चयनित = ${sel.join(" + ")} = ${total}।`,`ਸਾਰੇ ਚੁਣੇ ਗਏ = ${sel.join(" + ")} = ${total}।`),t(`हिस्सा = ${sel[i]} ÷ ${total} × 100 ${rel(sel[i]!,total)} ${p}%।`,`ਹਿੱਸਾ = ${sel[i]} ÷ ${total} × 100 ${rel(sel[i]!,total)} ${p}%।`)]};
     }
     case "COMBINED_REJECTED": {
       const a=Number(e.firstIndex),b=Number(e.secondIndex),n=rej[a]!+rej[b]!;
-      return {keyIdea:h?"दोनों पंक्तियों में चयनित न होने वाले उम्मीदवार अलग-अलग निकालें, फिर जोड़ें।":"ਦੋਵੇਂ ਕਤਾਰਾਂ ਵਿੱਚ ਨਾ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰ ਵੱਖ-ਵੱਖ ਕੱਢੋ, ਫਿਰ ਜੋੜੋ।",steps:[`${r(a)}: ${apps[a]} - ${sel[a]} = ${rej[a]}।`,`${r(b)}: ${apps[b]} - ${sel[b]} = ${rej[b]}।`,h?`संयुक्त कुल = ${rej[a]} + ${rej[b]} = ${n}।`:`ਕੁੱਲ = ${rej[a]} + ${rej[b]} = ${n}।`]};
+      return {keyIdea:t("हर जगह चयनित न होने वाले (आवेदक − चयनित) निकालिए, फिर दोनों को जोड़िए।","ਹਰ ਥਾਂ ਨਾ ਚੁਣੇ ਗਏ (ਬਿਨੈਕਾਰ − ਚੁਣੇ ਗਏ) ਕੱਢੋ, ਫਿਰ ਦੋਵੇਂ ਜੋੜੋ।"),steps:[`${r(a)}: ${apps[a]} − ${sel[a]} = ${rej[a]}।`,`${r(b)}: ${apps[b]} − ${sel[b]} = ${rej[b]}।`,t(`कुल चयनित नहीं = ${rej[a]} + ${rej[b]} = ${n}।`,`ਕੁੱਲ ਨਾ ਚੁਣੇ ਗਏ = ${rej[a]} + ${rej[b]} = ${n}।`)]};
     }
     case "APPLICANTS_RATIO": {
       const a=Number(e.firstIndex),b=Number(e.secondIndex);
-      return {keyIdea:h?"दोनों आवेदक मान उसी क्रम में लेकर अनुपात सरल करें।":"ਦੋਵੇਂ ਅਰਜ਼ੀਕਾਰ ਮੁੱਲ ਉਸੇ ਕ੍ਰਮ ਵਿੱਚ ਲੈ ਕੇ ਅਨੁਪਾਤ ਸਰਲ ਕਰੋ।",steps:[`${r(a)} = ${apps[a]}, ${r(b)} = ${apps[b]}।`,`${apps[a]}:${apps[b]} = ${question.answer}।`]};
+      return {keyIdea:t("दोनों आवेदक संख्याएँ पूछे गए क्रम में लीजिए और साझा गुणनखंड काटिए।","ਦੋਵੇਂ ਬਿਨੈਕਾਰ ਗਿਣਤੀਆਂ ਪੁੱਛੇ ਗਏ ਕ੍ਰਮ ਵਿੱਚ ਲਓ ਅਤੇ ਸਾਂਝਾ ਗੁਣਨਖੰਡ ਕੱਟੋ।"),steps:[t(`आवेदक: ${r(a)} ${apps[a]}, ${r(b)} ${apps[b]}।`,`ਬਿਨੈਕਾਰ: ${r(a)} ${apps[a]}, ${r(b)} ${apps[b]}।`),`${apps[a]} : ${apps[b]} = ${question.answer}।`]};
     }
     case "AVERAGE_SELECTED_THREE_ROWS": {
       const a=Number(e.firstIndex),b=Number(e.secondIndex),c=Number(e.thirdIndex),n=sel[a]!+sel[b]!+sel[c]!;
-      return {keyIdea:h?"तीनों चयनित मान जोड़कर 3 से भाग दें।":"ਤਿੰਨੇ ਚੁਣੇ ਮੁੱਲ ਜੋੜ ਕੇ 3 ਨਾਲ ਭਾਗ ਦਿਓ।",steps:[h?`कुल चयनित = ${sel[a]} + ${sel[b]} + ${sel[c]} = ${n}।`:`ਕੁੱਲ ਚੁਣੇ = ${sel[a]} + ${sel[b]} + ${sel[c]} = ${n}।`,h?`औसत = ${n}/3 = ${question.answer}।`:`ਔਸਤ = ${n}/3 = ${question.answer}।`]};
+      return {keyIdea:t("औसत = तीनों का योग ÷ 3।","ਔਸਤ = ਤਿੰਨਾਂ ਦਾ ਜੋੜ ÷ 3।"),steps:[t(`कुल चयनित = ${sel[a]} + ${sel[b]} + ${sel[c]} = ${n}।`,`ਕੁੱਲ ਚੁਣੇ ਗਏ = ${sel[a]} + ${sel[b]} + ${sel[c]} = ${n}।`),t(`औसत = ${n} ÷ 3 = ${question.answer}।`,`ਔਸਤ = ${n} ÷ 3 = ${question.answer}।`)]};
     }
     case "COMBINED_SELECTED_RATIO": {
       const a=Number(e.leftA),b=Number(e.leftB),c=Number(e.rightA),d=Number(e.rightB),x=sel[a]!+sel[b]!,y=sel[c]!+sel[d]!;
-      return {keyIdea:h?"पहले दोनों समूहों के चयनित उपकुल निकालें, फिर उनका अनुपात सरल करें।":"ਪਹਿਲਾਂ ਦੋਵੇਂ ਸਮੂਹਾਂ ਦੇ ਚੁਣੇ ਉਪ-ਕੁੱਲ ਕੱਢੋ, ਫਿਰ ਉਨ੍ਹਾਂ ਦਾ ਅਨੁਪਾਤ ਸਰਲ ਕਰੋ।",steps:[`${r(a)} + ${r(b)}: ${sel[a]} + ${sel[b]} = ${x}।`,`${r(c)} + ${r(d)}: ${sel[c]} + ${sel[d]} = ${y}।`,`${x}:${y} = ${question.answer}।`],workingTable:{headers:h?["समूह","चयनित उपकुल"]:["ਸਮੂਹ","ਚੁਣੇ ਉਪ-ਕੁੱਲ"],rows:[[h?"पहला समूह":"ਪਹਿਲਾ ਸਮੂਹ",String(x)],[h?"दूसरा समूह":"ਦੂਜਾ ਸਮੂਹ",String(y)]]}};
+      return {keyIdea:t("पहले हर जोड़ी का योग निकालिए, फिर दोनों योगों की तुलना कीजिए।","ਪਹਿਲਾਂ ਹਰ ਜੋੜੀ ਦਾ ਜੋੜ ਕੱਢੋ, ਫਿਰ ਦੋਵੇਂ ਜੋੜਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।"),steps:[`${r(a)} + ${r(b)} = ${sel[a]} + ${sel[b]} = ${x}।`,`${r(c)} + ${r(d)} = ${sel[c]} + ${sel[d]} = ${y}।`,`${x} : ${y} = ${question.answer}।`],workingTable:{headers:t("जोड़ी|चयनित","ਜੋੜੀ|ਚੁਣੇ ਗਏ").split("|"),rows:[[`${cellName(stimulus,locale,a)} + ${cellName(stimulus,locale,b)}`,String(x)],[`${cellName(stimulus,locale,c)} + ${cellName(stimulus,locale,d)}`,String(y)]]}};
     }
     case "RELATIVE_SELECTED_PERCENT_EXCESS": {
       const a=Number(e.largerIndex),b=Number(e.smallerIndex),d=sel[a]!-sel[b]!,p=pct(d,sel[b]!);
-      return {keyIdea:h?"'प्रतिशत अधिक' के लिए अंतर को छोटे/आधार मान से भाग दें।":"‘ਪ੍ਰਤੀਸ਼ਤ ਵੱਧ’ ਲਈ ਅੰਤਰ ਨੂੰ ਛੋਟੇ/ਆਧਾਰ ਮੁੱਲ ਨਾਲ ਭਾਗ ਦਿਓ।",steps:[h?`अंतर = ${sel[a]} - ${sel[b]} = ${d}।`:`ਅੰਤਰ = ${sel[a]} - ${sel[b]} = ${d}।`,h?`आधार = ${sel[b]}।`:`ਆਧਾਰ = ${sel[b]}।`,`${d}/${sel[b]} × 100 ≈ ${p}%।`]};
+      return {keyIdea:t("'से कितने प्रतिशत अधिक' में तुलना उसी संख्या से होती है जिससे तुलना की जा रही है, इसलिए छोटी संख्या आधार है।","'ਨਾਲੋਂ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਵੱਧ' ਵਿੱਚ ਤੁਲਨਾ ਉਸੇ ਗਿਣਤੀ ਨਾਲ ਹੁੰਦੀ ਹੈ ਜਿਸ ਨਾਲ ਤੁਲਨਾ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ, ਇਸ ਲਈ ਛੋਟੀ ਗਿਣਤੀ ਆਧਾਰ ਹੈ।"),steps:[t(`अधिकता = ${sel[a]} − ${sel[b]} = ${d}।`,`ਵਾਧਾ = ${sel[a]} − ${sel[b]} = ${d}।`),t(`आधार = ${r(b)} के ${sel[b]}।`,`ਆਧਾਰ = ${r(b)} ਦੇ ${sel[b]}।`),t(`प्रतिशत अधिक = ${d} ÷ ${sel[b]} × 100 ${rel(d,sel[b]!)} ${p}%।`,`ਪ੍ਰਤੀਸ਼ਤ ਵੱਧ = ${d} ÷ ${sel[b]} × 100 ${rel(d,sel[b]!)} ${p}%।`)]};
     }
     case "COMBINED_SELECTION_RATE": {
       const a=Number(e.firstIndex),b=Number(e.secondIndex),ss=sel[a]!+sel[b]!,aa=apps[a]!+apps[b]!,p=pct(ss,aa);
-      return {keyIdea:h?"संयुक्त चयन दर के लिए संयुक्त चयनित को संयुक्त आवेदकों से भाग दें।":"ਕੁੱਲ ਚੋਣ ਦਰ ਲਈ ਕੁੱਲ ਚੁਣੇ ਉਮੀਦਵਾਰਾਂ ਨੂੰ ਕੁੱਲ ਅਰਜ਼ੀਕਾਰਾਂ ਨਾਲ ਭਾਗ ਦਿਓ।",steps:[h?`संयुक्त चयनित = ${sel[a]} + ${sel[b]} = ${ss}।`:`ਕੁੱਲ ਚੁਣੇ = ${sel[a]} + ${sel[b]} = ${ss}।`,h?`संयुक्त आवेदक = ${apps[a]} + ${apps[b]} = ${aa}।`:`ਕੁੱਲ ਅਰਜ਼ੀਕਾਰ = ${apps[a]} + ${apps[b]} = ${aa}।`,`${ss}/${aa} × 100 ≈ ${p}%।`],workingTable:{headers:h?["पंक्तियाँ","आवेदक","चयनित"]:["ਕਤਾਰਾਂ","ਅਰਜ਼ੀਕਾਰ","ਚੁਣੇ"],rows:[[`${r(a)} + ${r(b)}`,String(aa),String(ss)]]}};
+      return {keyIdea:t("चयनित संख्याएँ और आवेदक संख्याएँ अलग-अलग जोड़कर भाग दीजिए। दोनों दरों का औसत लेना गलत है, क्योंकि आवेदकों की संख्या अलग है।","ਚੁਣੀਆਂ ਗਿਣਤੀਆਂ ਅਤੇ ਬਿਨੈਕਾਰ ਗਿਣਤੀਆਂ ਵੱਖ-ਵੱਖ ਜੋੜ ਕੇ ਭਾਗ ਦਿਓ। ਦੋਵੇਂ ਦਰਾਂ ਦੀ ਔਸਤ ਲੈਣਾ ਗ਼ਲਤ ਹੈ, ਕਿਉਂਕਿ ਬਿਨੈਕਾਰਾਂ ਦੀ ਗਿਣਤੀ ਵੱਖਰੀ ਹੈ।"),steps:[t(`चयनित = ${sel[a]} + ${sel[b]} = ${ss}।`,`ਚੁਣੇ ਗਏ = ${sel[a]} + ${sel[b]} = ${ss}।`),t(`आवेदक = ${apps[a]} + ${apps[b]} = ${aa}।`,`ਬਿਨੈਕਾਰ = ${apps[a]} + ${apps[b]} = ${aa}।`),t(`चयन दर = ${ss} ÷ ${aa} × 100 ${rel(ss,aa)} ${p}%।`,`ਚੋਣ ਦਰ = ${ss} ÷ ${aa} × 100 ${rel(ss,aa)} ${p}%।`)],workingTable:{headers:t("साथ में|आवेदक|चयनित","ਇਕੱਠੇ|ਬਿਨੈਕਾਰ|ਚੁਣੇ ਗਏ").split("|"),rows:[[`${cellName(stimulus,locale,a)} + ${cellName(stimulus,locale,b)}`,String(aa),String(ss)]]}};
     }
     case "REJECTED_TO_SELECTED_RATIO": {
       const a=Number(e.firstIndex),b=Number(e.secondIndex),rr=rej[a]!+rej[b]!,ss=sel[a]!+sel[b]!;
-      return {keyIdea:h?"दोनों पंक्तियों के चयनित न होने वाले और चयनित कुल अलग-अलग निकालें, फिर अनुपात सरल करें।":"ਦੋਵੇਂ ਕਤਾਰਾਂ ਦੇ ਨਾ ਚੁਣੇ ਅਤੇ ਚੁਣੇ ਕੁੱਲ ਵੱਖ-ਵੱਖ ਕੱਢੋ, ਫਿਰ ਅਨੁਪਾਤ ਸਰਲ ਕਰੋ।",steps:[`${r(a)}: ${apps[a]} - ${sel[a]} = ${rej[a]}; ${r(b)}: ${apps[b]} - ${sel[b]} = ${rej[b]}।`,h?`चयनित नहीं = ${rej[a]} + ${rej[b]} = ${rr}; चयनित = ${sel[a]} + ${sel[b]} = ${ss}।`:`ਨਾ ਚੁਣੇ = ${rej[a]} + ${rej[b]} = ${rr}; ਚੁਣੇ = ${sel[a]} + ${sel[b]} = ${ss}।`,`${rr}:${ss} = ${question.answer}।`],workingTable:{headers:h?["पंक्ति","आवेदक","चयनित","चयनित नहीं"]:["ਕਤਾਰ","ਅਰਜ਼ੀਕਾਰ","ਚੁਣੇ","ਨਾ ਚੁਣੇ"],rows:[[r(a),String(apps[a]),String(sel[a]),String(rej[a])],[r(b),String(apps[b]),String(sel[b]),String(rej[b])]]}};
+      return {keyIdea:t("हर जगह चयनित नहीं = आवेदक − चयनित। तुलना से पहले दोनों ओर दोनों जगहों को जोड़िए।","ਹਰ ਥਾਂ ਨਾ ਚੁਣੇ ਗਏ = ਬਿਨੈਕਾਰ − ਚੁਣੇ ਗਏ। ਤੁਲਨਾ ਤੋਂ ਪਹਿਲਾਂ ਦੋਵੇਂ ਪਾਸੇ ਦੋਵੇਂ ਥਾਵਾਂ ਨੂੰ ਜੋੜੋ।"),steps:[t(`चयनित नहीं: ${r(a)} ${apps[a]} − ${sel[a]} = ${rej[a]}; ${r(b)} ${apps[b]} − ${sel[b]} = ${rej[b]}।`,`ਨਾ ਚੁਣੇ ਗਏ: ${r(a)} ${apps[a]} − ${sel[a]} = ${rej[a]}; ${r(b)} ${apps[b]} − ${sel[b]} = ${rej[b]}।`),t(`कुल चयनित नहीं = ${rej[a]} + ${rej[b]} = ${rr}; कुल चयनित = ${sel[a]} + ${sel[b]} = ${ss}।`,`ਕੁੱਲ ਨਾ ਚੁਣੇ ਗਏ = ${rej[a]} + ${rej[b]} = ${rr}; ਕੁੱਲ ਚੁਣੇ ਗਏ = ${sel[a]} + ${sel[b]} = ${ss}।`),`${rr} : ${ss} = ${question.answer}।`],workingTable:{headers:[context(stimulus,locale).rowHeader,...t("आवेदक|चयनित|चयनित नहीं","ਬਿਨੈਕਾਰ|ਚੁਣੇ ਗਏ|ਨਾ ਚੁਣੇ ਗਏ").split("|")],rows:[[cellName(stimulus,locale,a),String(apps[a]),String(sel[a]),String(rej[a])],[cellName(stimulus,locale,b),String(apps[b]),String(sel[b]),String(rej[b])]]}};
     }
   }
 }

@@ -1,5 +1,6 @@
 import { generateDi006V2Set } from "./caselet-set-v2";
 import type { Di006V2ExamProfile, Di006V2TaskKind } from "./caselet-v2-types";
+import type { CaseletLang } from "./caselet-language-v2";
 
 const MAX_TASK_SEARCH_ATTEMPTS = 256;
 
@@ -7,13 +8,14 @@ export function generateDi006PermanentQuestion(input: {
   seed: string;
   examProfile: Di006V2ExamProfile;
   taskKind: Di006V2TaskKind;
+  language?: CaseletLang;
 }) {
   const seed = input.seed.trim();
   if (!seed) throw new Error("DI-006 permanent generation requires a non-empty seed.");
 
   for (let attempt = 0; attempt < MAX_TASK_SEARCH_ATTEMPTS; attempt += 1) {
     const sourceSeed = `${seed}:PERM:${input.taskKind}:${attempt}`;
-    const set = generateDi006V2Set({ seed: sourceSeed, examProfile: input.examProfile });
+    const set = generateDi006V2Set({ seed: sourceSeed, examProfile: input.examProfile, language: input.language ?? "en" });
     const question = set.questions.find((item) => item.kind === input.taskKind);
     if (!question) continue;
 

@@ -209,7 +209,7 @@ function buildDrafts(stimulus: Di006Stimulus): Draft[] {
         keyIdea: `Reconstruct the other four branches first; ${eName} receives whatever is left from the stated total.`,
         steps: [
           `Known four-branch subtotal = ${a} + ${b} + ${c} + ${d} = ${knownSubtotal}.`,
-          `${eName} = ${stimulus.totalCases} - ${knownSubtotal} = ${e} requests.`,
+          `${eName} = ${stimulus.totalCases} − ${knownSubtotal} = ${e} requests.`,
         ],
         shortcut: "Once the four non-remainder values are known, a single subtraction from the caselet total gives the fifth branch.",
         trap: "The sum of the first four branches is not the answer; it is the amount that must be removed from the total.",

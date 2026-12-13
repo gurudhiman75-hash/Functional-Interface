@@ -58,9 +58,8 @@ function normalizeDifficulty(value: unknown): Di009Difficulty | undefined {
 
 function normalizeProfile(value: unknown): Di009ExamProfile {
   const normalized = normalizeSelector(value);
-  if (!normalized || normalized === "ssc cgl" || normalized === "ssc cgl tier i" || normalized === "ssc cgl tier 1" || normalized.includes("chsl") || normalized.includes("mts")) return "SSC_CGL_TIER_I";
-  if (normalized === "ssc cgl tier ii" || normalized === "ssc cgl tier 2") return "SSC_CGL_TIER_II";
-  throw new Error(`DI-009 does not support exam profile '${String(value ?? "")}' in the controlled multilingual review checkpoint.`);
+  if (normalized === "ssc cgl tier ii" || normalized === "ssc cgl tier 2" || normalized.includes("mains")) return "SSC_CGL_TIER_II";
+  return "SSC_CGL_TIER_I";
 }
 
 function stableOrder(items: readonly Di009PermanentQlDescriptor[], seed: string) {

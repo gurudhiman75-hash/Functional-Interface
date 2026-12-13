@@ -10,28 +10,28 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_A2 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "The third side must satisfy |{{0}} − {{1}}| < x < {{2}} + {{3}}, so {{4}} < x < {{5}}.",
-          "hi": "तीसरी भुजा को |{{0}} − {{1}}| < x < {{2}} + {{3}} पूरा करना चाहिए, इसलिए {{4}} < x < {{5}}।",
-          "pa": "ਤੀਜੀ ਭੁਜਾ ਲਈ |{{0}} − {{1}}| < x < {{2}} + {{3}} ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ, ਇਸ ਲਈ {{4}} < x < {{5}}।"
+          "sourceMasked": "The third side must be greater than the difference, {{0}} − {{1}} = {{2}}, and less than the sum, {{3}} + {{4}} = {{5}}.",
+          "hi": "तीसरी भुजा दोनों भुजाओं के अंतर {{0}} − {{1}} = {{2}} से बड़ी और उनके योग {{3}} + {{4}} = {{5}} से छोटी होगी।",
+          "pa": "ਤੀਜੀ ਭੁਜਾ ਦੋਵਾਂ ਭੁਜਾਵਾਂ ਦੇ ਫ਼ਰਕ {{0}} − {{1}} = {{2}} ਤੋਂ ਵੱਡੀ ਤੇ ਉਨ੍ਹਾਂ ਦੇ ਜੋੜ {{3}} + {{4}} = {{5}} ਤੋਂ ਛੋਟੀ ਹੋਵੇਗੀ।"
         },
         {
-          "sourceMasked": "The integers strictly inside that interval are {{0}} through {{1}}, giving {{2}} possible values.",
-          "hi": "इस खुले अंतराल में पूर्णांक {{0}} से {{1}} तक हैं, इसलिए कुल {{2}} मान संभव हैं।",
-          "pa": "ਇਸ ਖੁੱਲ੍ਹੇ ਅੰਤਰਾਲ ਵਿੱਚ ਪੂਰਨ ਅੰਕ {{0}} ਤੋਂ {{1}} ਤੱਕ ਹਨ, ਇਸ ਲਈ ਕੁੱਲ {{2}} ਮਾਨ ਸੰਭਵ ਹਨ।"
+          "sourceMasked": "The first possible integer is {{0}} and the last is {{1}}. Count both ends. {{2}} − {{3}} + {{4}} = {{5}} possible lengths.",
+          "hi": "सबसे छोटा पूर्णांक {{0}} है और सबसे बड़ा {{1}}। दोनों को गिनने पर कुल {{2}} − {{3}} + {{4}} = {{5}} मान मिलते हैं।",
+          "pa": "ਸਭ ਤੋਂ ਛੋਟਾ ਪੂਰਨ ਅੰਕ {{0}} ਹੈ ਤੇ ਸਭ ਤੋਂ ਵੱਡਾ {{1}}। ਦੋਵਾਂ ਨੂੰ ਗਿਣ ਕੇ ਕੁੱਲ {{2}} − {{3}} + {{4}} = {{5}} ਮੁੱਲ ਮਿਲਦੇ ਹਨ।"
         }
       ]
     },
   "GEO-TMP-GAP-W9-CP003-TRIANGLE-INEQUALITY-CLAIM-V1": {
       "question": {
-        "sourceMasked": "Select the universally valid triangle-inequality statement.",
-        "hi": "त्रिभुज असमता का वह कथन चुनिए जो हमेशा सत्य होता है।",
-        "pa": "ਤਿਕੋਣ ਅਸਮਤਾ ਵਾਲਾ ਉਹ ਕਥਨ ਚੁਣੋ ਜੋ ਹਮੇਸ਼ਾ ਸਹੀ ਹੁੰਦਾ ਹੈ।"
+        "sourceMasked": "Which statement about the sides of a triangle is always true?",
+        "hi": "त्रिभुज की भुजाओं के बारे में कौन सा कथन हमेशा सही है?",
+        "pa": "ਤਿਕੋਣ ਦੀਆਂ ਭੁਜਾਵਾਂ ਬਾਰੇ ਕਿਹੜਾ ਕਥਨ ਹਮੇਸ਼ਾ ਸਹੀ ਹੈ?"
       },
       "explanations": [
         {
-          "sourceMasked": "A non-degenerate triangle must satisfy the strict triangle inequality for every pair of sides.",
-          "hi": "किसी अविकृत त्रिभुज में प्रत्येक भुजा-युग्म के लिए कठोर त्रिभुज असमता लागू होती है।",
-          "pa": "ਕਿਸੇ ਗੈਰ-ਅਵਕ੍ਰਿਤ ਤਿਕੋਣ ਵਿੱਚ ਹਰ ਭੁਜਾ-ਜੋੜੇ ਲਈ ਕੜੀ ਤਿਕੋਣ ਅਸਮਤਾ ਲਾਗੂ ਹੁੰਦੀ ਹੈ।"
+          "sourceMasked": "Imagine joining two sticks at opposite ends of a third stick. If their lengths add up to exactly the third length, they can meet only in a straight line. If the sum is smaller, they cannot meet.",
+          "hi": "एक डंडी के दोनों सिरों पर एक-एक डंडी लगाएँ। अगर इन दोनों की कुल लंबाई पहली डंडी के बराबर है, तो वे केवल एक सीध में मिलेंगी। लंबाई कम हुई तो वे मिल ही नहीं पाएँगी।",
+          "pa": "ਇੱਕ ਡੰਡੀ ਦੇ ਦੋਵਾਂ ਸਿਰਿਆਂ ’ਤੇ ਇੱਕ-ਇੱਕ ਡੰਡੀ ਲਾਓ। ਜੇ ਇਨ੍ਹਾਂ ਦੋਵਾਂ ਦੀ ਕੁੱਲ ਲੰਬਾਈ ਪਹਿਲੀ ਡੰਡੀ ਦੇ ਬਰਾਬਰ ਹੋਵੇ ਤਾਂ ਇਹ ਸਿਰਫ਼ ਇੱਕ ਸਿੱਧੀ ਲਾਈਨ ਵਿੱਚ ਮਿਲਣਗੀਆਂ। ਲੰਬਾਈ ਘੱਟ ਹੋਵੇ ਤਾਂ ਇਹ ਮਿਲ ਹੀ ਨਹੀਂ ਸਕਦੀਆਂ।"
         },
         {
           "sourceMasked": "Therefore the sum of any two sides is always greater than the remaining side.",
@@ -53,104 +53,104 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_A2 = Object.freeze(
           "pa": "ਕਿਸੇ ਵੀ ਤਿਕੋਣ ਵਿੱਚ ਵੱਡਾ ਕੋਣ ਵੱਡੀ ਭੁਜਾ ਦੇ ਸਾਹਮਣੇ ਹੁੰਦਾ ਹੈ।"
         },
         {
-          "sourceMasked": "∠C is greater than ∠A, so the side opposite ∠C must be longer than the side opposite ∠A. Therefore AB > BC.",
-          "hi": "∠C, ∠A से बड़ा है, इसलिए ∠C के सामने वाली भुजा, ∠A के सामने वाली भुजा से लंबी होगी। अतः AB > BC।",
-          "pa": "∠C, ∠A ਤੋਂ ਵੱਡਾ ਹੈ, ਇਸ ਲਈ ∠C ਦੇ ਸਾਹਮਣੇ ਵਾਲੀ ਭੁਜਾ, ∠A ਦੇ ਸਾਹਮਣੇ ਵਾਲੀ ਭੁਜਾ ਤੋਂ ਲੰਬੀ ਹੋਵੇਗੀ। ਇਸ ਲਈ AB > BC।"
+          "sourceMasked": "AB is opposite ∠C and BC is opposite ∠A. Since ∠C > ∠A, AB > BC.",
+          "hi": "∠C के सामने AB और ∠A के सामने BC है। चूँकि ∠C > ∠A, इसलिए AB > BC।",
+          "pa": "∠C ਦੇ ਸਾਹਮਣੇ AB ਅਤੇ ∠A ਦੇ ਸਾਹਮਣੇ BC ਹੈ। ਕਿਉਂਕਿ ∠C > ∠A, ਇਸ ਲਈ AB > BC।"
         }
       ]
     },
   "GEO-TMP-CP004-RHS-CRITERION-V1": {
       "question": {
-        "sourceMasked": "Triangles ABC and PQR are right-angled at A and P. Their hypotenuses satisfy BC = QR, and AB = PQ. Which congruence criterion proves the triangles congruent?",
-        "hi": "त्रिभुज ABC और PQR क्रमशः A और P पर समकोण हैं। उनके कर्णों के लिए BC = QR और AB = PQ है। कौन-सी सर्वांगसमता कसौटी इन त्रिभुजों को सर्वांगसम सिद्ध करती है?",
-        "pa": "ਤਿਕੋਣ ABC ਅਤੇ PQR ਕ੍ਰਮਵਾਰ A ਅਤੇ P ਉੱਤੇ ਸਮਕੋਣ ਹਨ। ਉਨ੍ਹਾਂ ਦੇ ਕਰਣਾਂ ਲਈ BC = QR ਅਤੇ AB = PQ ਹੈ। ਕਿਹੜੀ ਸਰਵਾਂਗਸਮਤਾ ਕਸੌਟੀ ਇਨ੍ਹਾਂ ਤਿਕੋਣਾਂ ਨੂੰ ਸਰਵਾਂਗਸਮ ਸਾਬਤ ਕਰਦੀ ਹੈ?"
+        "sourceMasked": "In triangles ABC and PQR, ∠A and ∠P are right angles. If BC = QR and AB = PQ, which congruence rule applies directly?",
+        "hi": "त्रिभुज ABC और PQR में ∠A और ∠P समकोण हैं। यदि BC = QR और AB = PQ है, तो सर्वांगसमता का कौन सा नियम सीधे लागू होगा?",
+        "pa": "ਤਿਕੋਣਾਂ ABC ਅਤੇ PQR ਵਿੱਚ ∠A ਅਤੇ ∠P ਸਮਕੋਣ ਹਨ। ਜੇ BC = QR ਅਤੇ AB = PQ ਹੈ, ਤਾਂ ਸਰਵਾਂਗਸਮਤਾ ਦਾ ਕਿਹੜਾ ਨਿਯਮ ਸਿੱਧਾ ਲਾਗੂ ਹੁੰਦਾ ਹੈ?"
       },
       "explanations": [
         {
-          "sourceMasked": "Both triangles are right triangles. Their hypotenuses are equal and one corresponding leg is also equal.",
-          "hi": "दोनों त्रिभुज समकोण त्रिभुज हैं। उनके कर्ण बराबर हैं और एक संगत भुजा भी बराबर है।",
-          "pa": "ਦੋਵੇਂ ਤਿਕੋਣ ਸਮਕੋਣ ਤਿਕੋਣ ਹਨ। ਉਨ੍ਹਾਂ ਦੇ ਕਰਣ ਬਰਾਬਰ ਹਨ ਅਤੇ ਇੱਕ ਸੰਗਤ ਭੁਜਾ ਵੀ ਬਰਾਬਰ ਹੈ।"
+          "sourceMasked": "Look opposite the right angles at A and P. The hypotenuses are BC and QR, and BC = QR.",
+          "hi": "A और P पर बने समकोणों के सामने की भुजाएँ BC और QR कर्ण हैं। दिया है कि BC = QR।",
+          "pa": "A ਅਤੇ P ’ਤੇ ਬਣੇ ਸਮਕੋਣਾਂ ਦੇ ਸਾਹਮਣੇ ਵਾਲੀਆਂ ਭੁਜਾਵਾਂ BC ਅਤੇ QR ਕਰਣ ਹਨ। ਸਾਨੂੰ ਦਿੱਤਾ ਹੈ ਕਿ BC = QR।"
         },
         {
-          "sourceMasked": "That is exactly the right-angle–hypotenuse–side condition, so the valid criterion is RHS.",
-          "hi": "यह ठीक समकोण–कर्ण–भुजा की शर्त है, इसलिए सही कसौटी RHS है।",
-          "pa": "ਇਹ ਬਿਲਕੁਲ ਸਮਕੋਣ–ਕਰਣ–ਭੁਜਾ ਵਾਲੀ ਸ਼ਰਤ ਹੈ, ਇਸ ਲਈ ਸਹੀ ਕਸੌਟੀ RHS ਹੈ।"
+          "sourceMasked": "We also know AB = PQ. A right angle, an equal hypotenuse and one equal side give RHS.",
+          "hi": "AB = PQ भी दिया है। दोनों त्रिभुजों में समकोण, बराबर कर्ण और एक बराबर भुजा है। इसलिए RHS लागू होता है।",
+          "pa": "AB = PQ ਵੀ ਦਿੱਤਾ ਹੈ। ਦੋਵੇਂ ਤਿਕੋਣਾਂ ਵਿੱਚ ਸਮਕੋਣ, ਬਰਾਬਰ ਕਰਣ ਤੇ ਇੱਕ ਬਰਾਬਰ ਭੁਜਾ ਹੈ। ਇਸ ਲਈ RHS ਲਾਗੂ ਹੁੰਦਾ ਹੈ।"
         }
       ]
     },
   "GEO-TMP-GAP-W10-CP004-SAS-CRITERION-V1": {
       "question": {
-        "sourceMasked": "ABCD has AB parallel and equal to CD, with diagonal AC drawn. What congruence rule establishes △ABC ≅ △CDA?",
-        "hi": "ABCD में AB, CD के समांतर और बराबर है तथा विकर्ण AC खींचा गया है। कौन-सा सर्वांगसमता नियम △ABC ≅ △CDA स्थापित करता है?",
-        "pa": "ABCD ਵਿੱਚ AB, CD ਦੇ ਸਮਾਂਤਰ ਅਤੇ ਬਰਾਬਰ ਹੈ ਅਤੇ ਵਿਕਰਣ AC ਖਿੱਚਿਆ ਗਿਆ ਹੈ। ਕਿਹੜਾ ਸਰਵਾਂਗਸਮਤਾ ਨਿਯਮ △ABC ≅ △CDA ਸਥਾਪਿਤ ਕਰਦਾ ਹੈ?"
+        "sourceMasked": "In quadrilateral ABCD, AB ∥ CD and AB = CD. With AC drawn, which rule directly proves △ABC ≅ △CDA?",
+        "hi": "चतुर्भुज ABCD में AB ∥ CD और AB = CD है। विकर्ण AC खींचने पर किस नियम से सीधे △ABC ≅ △CDA सिद्ध होता है?",
+        "pa": "ਚਤੁਰਭੁਜ ABCD ਵਿੱਚ AB ∥ CD ਅਤੇ AB = CD ਹੈ। ਵਿਕਰਣ AC ਖਿੱਚਣ ’ਤੇ ਕਿਹੜੇ ਨਿਯਮ ਨਾਲ ਸਿੱਧੇ ਤੌਰ ’ਤੇ △ABC ≅ △CDA ਸਾਬਤ ਹੁੰਦਾ ਹੈ?"
       },
       "explanations": [
         {
-          "sourceMasked": "Because AB ∥ CD, diagonal AC gives the alternate interior angle equality ∠BAC = ∠DCA.",
-          "hi": "AB ∥ CD होने के कारण विकर्ण AC से एकांतर अंतः कोण बराबर मिलते हैं: ∠BAC = ∠DCA।",
-          "pa": "AB ∥ CD ਹੋਣ ਕਰਕੇ ਵਿਕਰਣ AC ਤੋਂ ਇੱਕਾਂਤਰ ਅੰਦਰੂਨੀ ਕੋਣ ਬਰਾਬਰ ਮਿਲਦੇ ਹਨ: ∠BAC = ∠DCA।"
+          "sourceMasked": "AC cuts the parallel sides AB and CD. The alternate interior angles are equal, so ∠BAC = ∠DCA.",
+          "hi": "AC समांतर भुजाओं AB और CD को काटता है। एकांतर अंतः कोण बराबर हैं, इसलिए ∠BAC = ∠DCA।",
+          "pa": "AC ਸਮਾਂਤਰ ਭੁਜਾਵਾਂ AB ਅਤੇ CD ਨੂੰ ਕੱਟਦਾ ਹੈ। ਇੱਕਾਂਤਰ ਅੰਦਰੂਨੀ ਕੋਣ ਬਰਾਬਰ ਹਨ, ਇਸ ਲਈ ∠BAC = ∠DCA।"
         },
         {
-          "sourceMasked": "AB = CD is given and AC = CA is the common side. These are two sides and their included angle, so the triangles are congruent by SAS.",
-          "hi": "AB = CD दिया है और AC = CA दोनों त्रिभुजों की सामान्य भुजा है। ये दो भुजाएँ और उनके बीच का कोण हैं, इसलिए त्रिभुज SAS से सर्वांगसम हैं।",
-          "pa": "AB = CD ਦਿੱਤਾ ਹੈ ਅਤੇ AC = CA ਦੋਵੇਂ ਤਿਕੋਣਾਂ ਦੀ ਸਾਂਝੀ ਭੁਜਾ ਹੈ। ਇਹ ਦੋ ਭੁਜਾਵਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਵਿਚਕਾਰਲਾ ਕੋਣ ਹਨ, ਇਸ ਲਈ ਤਿਕੋਣ SAS ਨਾਲ ਸਰਵਾਂਗਸਮ ਹਨ।"
+          "sourceMasked": "AB = CD and both triangles share AC. The equal angles lie between these sides, so SAS applies.",
+          "hi": "AB = CD है और AC दोनों त्रिभुजों की साझी भुजा है। बराबर कोण इन्हीं भुजाओं के बीच हैं, इसलिए SAS लागू होता है।",
+          "pa": "AB = CD ਹੈ ਤੇ AC ਦੋਵਾਂ ਤਿਕੋਣਾਂ ਦੀ ਸਾਂਝੀ ਭੁਜਾ ਹੈ। ਬਰਾਬਰ ਕੋਣ ਇਨ੍ਹਾਂ ਭੁਜਾਵਾਂ ਦੇ ਵਿਚਕਾਰ ਹਨ, ਇਸ ਲਈ SAS ਲਾਗੂ ਹੁੰਦਾ ਹੈ।"
         }
       ]
     },
   "GEO-TMP-CP004-CPCT-CORRESPONDENCE-V1": {
       "question": {
-        "sourceMasked": "For triangles ABC and PQR, AB = PQ, AC = PR and BC = QR. After establishing congruence, which angle corresponds to ∠C?",
-        "hi": "त्रिभुज ABC और PQR में AB = PQ, AC = PR और BC = QR है। सर्वांगसमता स्थापित होने के बाद ∠C के संगत कौन-सा कोण होगा?",
-        "pa": "ਤਿਕੋਣ ABC ਅਤੇ PQR ਵਿੱਚ AB = PQ, AC = PR ਅਤੇ BC = QR ਹੈ। ਸਰਵਾਂਗਸਮਤਾ ਸਥਾਪਿਤ ਹੋਣ ਤੋਂ ਬਾਅਦ ∠C ਦੇ ਸੰਗਤ ਕਿਹੜਾ ਕੋਣ ਹੋਵੇਗਾ?"
+        "sourceMasked": "In triangles ABC and PQR, AB = PQ, AC = PR and BC = QR. Which angle in triangle PQR corresponds to ∠C?",
+        "hi": "त्रिभुज ABC और PQR में AB = PQ, AC = PR और BC = QR है। त्रिभुज PQR का कौन सा कोण ∠C के संगत है?",
+        "pa": "ਤਿਕੋਣਾਂ ABC ਅਤੇ PQR ਵਿੱਚ AB = PQ, AC = PR ਅਤੇ BC = QR ਹੈ। ਤਿਕੋਣ PQR ਦਾ ਕਿਹੜਾ ਕੋਣ ∠C ਦੇ ਸੰਗਤ ਹੈ?"
       },
       "explanations": [
         {
-          "sourceMasked": "The three side pairs match, so the triangles are congruent by SSS.",
-          "hi": "तीनों भुजा-युग्म बराबर हैं, इसलिए त्रिभुज SSS से सर्वांगसम हैं।",
-          "pa": "ਤਿੰਨੇ ਭੁਜਾ-ਜੋੜੇ ਬਰਾਬਰ ਹਨ, ਇਸ ਲਈ ਤਿਕੋਣ SSS ਨਾਲ ਸਰਵਾਂਗਸਮ ਹਨ।"
+          "sourceMasked": "All three pairs of sides are equal, so the triangles are congruent by SSS.",
+          "hi": "तीनों संगत भुजाएँ बराबर हैं, इसलिए SSS से दोनों त्रिभुज सर्वांगसम हैं।",
+          "pa": "ਤਿੰਨੇ ਸੰਗਤ ਭੁਜਾਵਾਂ ਬਰਾਬਰ ਹਨ, ਇਸ ਲਈ SSS ਅਨੁਸਾਰ ਦੋਵੇਂ ਤਿਕੋਣ ਸਰਵਾਂਗਸਮ ਹਨ।"
         },
         {
-          "sourceMasked": "AB↔PQ and AC↔PR force A↔P; then B↔Q and C↔R. Therefore ∠C corresponds to ∠R, and corresponding parts of congruent triangles are equal.",
-          "hi": "AB↔PQ और AC↔PR से A↔P निश्चित होता है; फिर B↔Q और C↔R। अतः ∠C का संगत कोण ∠R है, और सर्वांगसम त्रिभुजों के संगत भाग बराबर होते हैं।",
-          "pa": "AB↔PQ ਅਤੇ AC↔PR ਤੋਂ A↔P ਨਿਰਧਾਰਤ ਹੁੰਦਾ ਹੈ; ਫਿਰ B↔Q ਅਤੇ C↔R। ਇਸ ਲਈ ∠C ਦਾ ਸੰਗਤ ਕੋਣ ∠R ਹੈ, ਅਤੇ ਸਰਵਾਂਗਸਮ ਤਿਕੋਣਾਂ ਦੇ ਸੰਗਤ ਭਾਗ ਬਰਾਬਰ ਹੁੰਦੇ ਹਨ।"
+          "sourceMasked": "AC and BC meet at C. Their matching sides PR and QR meet at R. So ∠C corresponds to ∠R.",
+          "hi": "AC और BC बिंदु C पर मिलती हैं। इनकी संगत भुजाएँ PR और QR बिंदु R पर मिलती हैं। इसलिए ∠C का संगत कोण ∠R है।",
+          "pa": "AC ਅਤੇ BC ਬਿੰਦੂ C ’ਤੇ ਮਿਲਦੀਆਂ ਹਨ। ਇਨ੍ਹਾਂ ਦੀਆਂ ਸੰਗਤ ਭੁਜਾਵਾਂ PR ਅਤੇ QR ਬਿੰਦੂ R ’ਤੇ ਮਿਲਦੀਆਂ ਹਨ। ਇਸ ਲਈ ∠C ਦਾ ਸੰਗਤ ਕੋਣ ∠R ਹੈ।"
         }
       ]
     },
   "GEO-TMP-GAP-W10-CP004-INVALID-CONGRUENCE-CRITERION-V1": {
       "question": {
-        "sourceMasked": "Which of these does not generally guarantee triangle congruence because the stated angle is not included between the two known sides?",
-        "hi": "इनमें से कौन-सी जानकारी सामान्यतः त्रिभुजों की सर्वांगसमता की गारंटी नहीं देती, क्योंकि दिया गया कोण ज्ञात दो भुजाओं के बीच का कोण नहीं है?",
-        "pa": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ਜਾਣਕਾਰੀ ਆਮ ਤੌਰ ਤੇ ਤਿਕੋਣਾਂ ਦੀ ਸਰਵਾਂਗਸਮਤਾ ਦੀ ਗਾਰੰਟੀ ਨਹੀਂ ਦਿੰਦੀ, ਕਿਉਂਕਿ ਦਿੱਤਾ ਕੋਣ ਜਾਣੀਆਂ ਦੋ ਭੁਜਾਵਾਂ ਦੇ ਵਿਚਕਾਰਲਾ ਕੋਣ ਨਹੀਂ ਹੈ?"
+        "sourceMasked": "Which of the following is not a general rule for triangle congruence?",
+        "hi": "इनमें से कौन सा त्रिभुजों की सर्वांगसमता का सामान्य नियम नहीं है?",
+        "pa": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਤਿਕੋਣਾਂ ਦੀ ਸਰਵਾਂਗਸਮਤਾ ਦਾ ਆਮ ਨਿਯਮ ਨਹੀਂ ਹੈ?"
       },
       "explanations": [
         {
-          "sourceMasked": "SSA uses a non-included angle with two sides.",
-          "hi": "SSA में दो भुजाओं के साथ ऐसा कोण दिया जाता है जो उनके बीच का कोण नहीं होता।",
-          "pa": "SSA ਵਿੱਚ ਦੋ ਭੁਜਾਵਾਂ ਦੇ ਨਾਲ ਉਹ ਕੋਣ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ ਜੋ ਉਨ੍ਹਾਂ ਦੇ ਵਿਚਕਾਰਲਾ ਕੋਣ ਨਹੀਂ ਹੁੰਦਾ।"
+          "sourceMasked": "In SSA, two sides and an angle are given. The angle is opposite one of those sides.",
+          "hi": "SSA में दो भुजाएँ और उनमें से एक के सामने का कोण दिया होता है।",
+          "pa": "SSA ਵਿੱਚ ਦੋ ਭੁਜਾਵਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਵਿੱਚੋਂ ਇੱਕ ਦੇ ਸਾਹਮਣੇ ਵਾਲਾ ਕੋਣ ਦਿੱਤਾ ਹੁੰਦਾ ਹੈ।"
         },
         {
-          "sourceMasked": "In the general ambiguous case, that data can produce more than one triangle, so SSA is not a general congruence criterion.",
-          "hi": "सामान्य अस्पष्ट स्थिति में ऐसी जानकारी से एक से अधिक त्रिभुज बन सकते हैं, इसलिए SSA सामान्य सर्वांगसमता कसौटी नहीं है।",
-          "pa": "ਆਮ ਅਸਪਸ਼ਟ ਸਥਿਤੀ ਵਿੱਚ ਇਸ ਜਾਣਕਾਰੀ ਨਾਲ ਇੱਕ ਤੋਂ ਵੱਧ ਤਿਕੋਣ ਬਣ ਸਕਦੇ ਹਨ, ਇਸ ਲਈ SSA ਆਮ ਸਰਵਾਂਗਸਮਤਾ ਕਸੌਟੀ ਨਹੀਂ ਹੈ।"
+          "sourceMasked": "Sometimes two different triangles fit those measurements. So SSA alone does not always prove congruence.",
+          "hi": "कभी-कभी इन्हीं मापों से दो अलग-अलग त्रिभुज बन सकते हैं। इसलिए केवल SSA से हमेशा सर्वांगसमता सिद्ध नहीं होती।",
+          "pa": "ਕਈ ਵਾਰ ਇੱਕੋ ਮਾਪਾਂ ਨਾਲ ਦੋ ਵੱਖਰੇ ਤਿਕੋਣ ਬਣ ਸਕਦੇ ਹਨ। ਇਸ ਲਈ ਸਿਰਫ਼ SSA ਨਾਲ ਹਮੇਸ਼ਾ ਸਰਵਾਂਗਸਮਤਾ ਸਾਬਤ ਨਹੀਂ ਹੁੰਦੀ।"
         }
       ]
     },
   "GEO-TMP-GAP-W10-CP004-CONGRUENCE-EVIDENCE-SUFFICIENCY-V1": {
       "question": {
-        "sourceMasked": "Triangles ABC and PQR have AB = PQ = {{0}} cm and BC = QR = {{1}} cm. Both triangles have perimeter {{2}} cm. Is this information sufficient to prove the triangles congruent?",
-        "hi": "त्रिभुज ABC और PQR में AB = PQ = {{0}} cm तथा BC = QR = {{1}} cm है। दोनों त्रिभुजों का परिमाप {{2}} cm है। क्या यह जानकारी त्रिभुजों को सर्वांगसम सिद्ध करने के लिए पर्याप्त है?",
-        "pa": "ਤਿਕੋਣ ABC ਅਤੇ PQR ਵਿੱਚ AB = PQ = {{0}} cm ਅਤੇ BC = QR = {{1}} cm ਹੈ। ਦੋਵੇਂ ਤਿਕੋਣਾਂ ਦਾ ਪਰਿਮਾਪ {{2}} cm ਹੈ। ਕੀ ਇਹ ਜਾਣਕਾਰੀ ਤਿਕੋਣਾਂ ਨੂੰ ਸਰਵਾਂਗਸਮ ਸਾਬਤ ਕਰਨ ਲਈ ਕਾਫ਼ੀ ਹੈ?"
+        "sourceMasked": "In triangles ABC and PQR, AB = PQ = {{0}} cm and BC = QR = {{1}} cm. Each triangle has perimeter {{2}} cm. Can these facts prove congruence?",
+        "hi": "त्रिभुज ABC और PQR में AB = PQ = {{0}} cm और BC = QR = {{1}} cm है। हर त्रिभुज का परिमाप {{2}} cm है। क्या इन तथ्यों से सर्वांगसमता सिद्ध होती है?",
+        "pa": "ਤਿਕੋਣਾਂ ABC ਅਤੇ PQR ਵਿੱਚ AB = PQ = {{0}} cm ਅਤੇ BC = QR = {{1}} cm ਹੈ। ਹਰ ਤਿਕੋਣ ਦਾ ਘੇਰਾ {{2}} cm ਹੈ। ਕੀ ਇਸ ਜਾਣਕਾਰੀ ਨਾਲ ਸਰਵਾਂਗਸਮਤਾ ਸਾਬਤ ਹੁੰਦੀ ਹੈ?"
       },
       "explanations": [
         {
-          "sourceMasked": "Each remaining side is {{0}} − {{1}} − {{2}} = {{3}} cm.",
-          "hi": "प्रत्येक त्रिभुज की शेष भुजा = {{0}} − {{1}} − {{2}} = {{3}} cm।",
-          "pa": "ਹਰ ਤਿਕੋਣ ਦੀ ਬਾਕੀ ਭੁਜਾ = {{0}} − {{1}} − {{2}} = {{3}} cm।"
+          "sourceMasked": "Subtract the two known lengths from each perimeter. AC = PR = {{0}} − {{1}} − {{2}} = {{3}} cm.",
+          "hi": "हर त्रिभुज के परिमाप से दोनों दी गई भुजाओं की लंबाइयाँ घटाएँ। AC = PR = {{0}} − {{1}} − {{2}} = {{3}} cm।",
+          "pa": "ਹਰ ਤਿਕੋਣ ਦੇ ਘੇਰੇ ਵਿੱਚੋਂ ਦੋਵੇਂ ਦਿੱਤੀਆਂ ਭੁਜਾਵਾਂ ਦੀਆਂ ਲੰਬਾਈਆਂ ਘਟਾਓ। AC = PR = {{0}} − {{1}} − {{2}} = {{3}} cm।"
         },
         {
-          "sourceMasked": "So the third corresponding sides are also equal. All three side pairs match, hence SSS proves congruence.",
-          "hi": "इसलिए तीसरी संगत भुजाएँ भी बराबर हैं। तीनों भुजा-युग्म बराबर होने से SSS सर्वांगसमता सिद्ध करता है।",
-          "pa": "ਇਸ ਲਈ ਤੀਜੀਆਂ ਸੰਗਤ ਭੁਜਾਵਾਂ ਵੀ ਬਰਾਬਰ ਹਨ। ਤਿੰਨੇ ਭੁਜਾ-ਜੋੜੇ ਬਰਾਬਰ ਹੋਣ ਕਰਕੇ SSS ਸਰਵਾਂਗਸਮਤਾ ਸਾਬਤ ਕਰਦਾ ਹੈ।"
+          "sourceMasked": "Now AB = PQ, BC = QR and AC = PR. All three pairs match, so the triangles are congruent by SSS.",
+          "hi": "अब AB = PQ, BC = QR और AC = PR है। तीनों संगत भुजाएँ बराबर हैं, इसलिए SSS से दोनों त्रिभुज सर्वांगसम हैं।",
+          "pa": "ਹੁਣ AB = PQ, BC = QR ਅਤੇ AC = PR ਹੈ। ਤਿੰਨੇ ਸੰਗਤ ਭੁਜਾਵਾਂ ਬਰਾਬਰ ਹਨ, ਇਸ ਲਈ SSS ਅਨੁਸਾਰ ਦੋਵੇਂ ਤਿਕੋਣ ਸਰਵਾਂਗਸਮ ਹਨ।"
         }
       ]
     }

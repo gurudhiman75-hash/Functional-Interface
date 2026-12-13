@@ -1,6 +1,7 @@
 import type { Di005V2Stimulus } from "../DI-005/pie-v2-types";
 
 export type Di014Difficulty = "Easy" | "Medium" | "Hard";
+export type Di014Language = "en" | "hi" | "pa";
 export type Di014Task =
   | "DIRECT_APPLICATIONS"
   | "APPROVED_COUNT_FROM_PIE"
@@ -19,9 +20,13 @@ export type Di014Task =
 
 export type Di014RadarStimulus = Readonly<{
   kind:"RADAR_SINGLE";
+  contextId?:string;
+  language?:Di014Language;
   title:string;
   instruction:string;
   unit:string;
+  /** Caption printed under the radar chart, in the set's language. */
+  caption?:string;
   points:readonly Readonly<{category:string;applications:number}>[];
   radialTicks:readonly number[];
 }>;
@@ -29,6 +34,8 @@ export type Di014RadarStimulus = Readonly<{
 export type Di014Set = Readonly<{
   packageId:"DI-014";
   seed:string;
+  language?:Di014Language;
+  generationAttempt?:number;
   examProfile:"BANKING_MAINS";
   radar:Di014RadarStimulus;
   pie:Di005V2Stimulus;
@@ -42,5 +49,7 @@ export type Di014Set = Readonly<{
     correctIndex:number;
     answer:string;
     explanation:Readonly<{keyIdea:string;steps:readonly string[]}>;
+    /** Category indexes the question uses, in the order the stem names them. */
+    evidence?:Readonly<{categories:readonly number[]}>;
   }>[];
 }>;

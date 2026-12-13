@@ -198,7 +198,7 @@ function buildQuestionDrafts(stimulus: Di001Stimulus, selectionPercents: readonl
     },
     {
       kind: "DIFFERENCE", difficulty: "Easy", stem: `How many more or fewer candidates were selected at ${second.branch} than at ${fifth.branch}?`, answer: formatInteger(differenceSelected), candidates: differenceCandidates,
-      explanation: { keyIdea: "Use the Selected values from the two named rows and take their absolute difference.", steps: [`|${second.selected} - ${fifth.selected}| = ${differenceSelected}.`], shortcut: "Read only the two required Selected cells; the other rows are irrelevant.", trap: "The Applicants values are distractor data here; the question specifically asks about selected candidates." },
+      explanation: { keyIdea: "Use the Selected values from the two named rows and take their absolute difference.", steps: [`|${second.selected} − ${fifth.selected}| = ${differenceSelected}.`], shortcut: "Read only the two required Selected cells; the other rows are irrelevant.", trap: "The Applicants values are distractor data here; the question specifically asks about selected candidates." },
       evidence: { branchA: second.branch, selectedA: second.selected, branchB: fifth.branch, selectedB: fifth.selected, differenceSelected },
     },
     {

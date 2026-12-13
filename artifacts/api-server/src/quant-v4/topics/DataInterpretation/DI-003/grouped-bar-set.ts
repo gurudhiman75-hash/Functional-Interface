@@ -189,7 +189,7 @@ function buildDrafts(seed: string, stimulus: Di003Stimulus): Draft[] {
         keyIdea: "Read the two bars for the same category and subtract the smaller value from the larger value.",
         steps: [
           `Product A in ${differencePoint.category} = ${differencePoint.seriesA}; Product B = ${differencePoint.seriesB}.`,
-          `Difference = |${differencePoint.seriesA} - ${differencePoint.seriesB}| = ${crossDifference}.`,
+          `Difference = |${differencePoint.seriesA} − ${differencePoint.seriesB}| = ${crossDifference}.`,
         ],
         shortcut: "For a same-year bar difference, only the two bars in that category are relevant.",
         trap: "Do not add the bars, use a whole-series total or move to another year; the question asks for one category's difference.",
@@ -237,7 +237,7 @@ function buildDrafts(seed: string, stimulus: Di003Stimulus): Draft[] {
       explanation: {
         keyIdea: "For 'what percentage higher', use the lower Product A value as the comparison base.",
         steps: [
-          `Difference = ${changeTo} - ${changeFrom} = ${changeDifference}.`,
+          `Difference = ${changeTo} − ${changeFrom} = ${changeDifference}.`,
           `Percentage higher = ${changeDifference}/${changeFrom} × 100 ≈ ${percentChange}.`,
         ],
         shortcut: "Identify the lower of the two named Product A bars first; that lower value is the denominator.",
@@ -287,7 +287,7 @@ function buildDrafts(seed: string, stimulus: Di003Stimulus): Draft[] {
         steps: [
           `Product A total = ${points.map((point) => point.seriesA).join(" + ")} = ${totalA}.`,
           `Product B total = ${points.map((point) => point.seriesB).join(" + ")} = ${totalB}.`,
-          `Excess = ${totalA} - ${totalB} = ${totalDifference}; percentage excess = ${totalDifference}/${totalB} × 100 ≈ ${totalExcess}.`,
+          `Excess = ${totalA} − ${totalB} = ${totalDifference}; percentage excess = ${totalDifference}/${totalB} × 100 ≈ ${totalExcess}.`,
         ],
         shortcut: "Sum each series separately, then use (larger − smaller) / smaller for 'exceeds by what percent'.",
         trap: "Do not divide by Product A merely because it is larger; the wording 'A exceeds B' makes B the base.",

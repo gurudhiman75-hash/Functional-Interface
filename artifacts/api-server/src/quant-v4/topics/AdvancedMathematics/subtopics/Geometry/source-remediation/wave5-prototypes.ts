@@ -173,7 +173,7 @@ function generateParallelogramExtensionMidpoint(seed: string): GapWave5Question 
     solveMode: "parallelAnglesToAsaCongruenceToMidpointLength", seed, stem: variant.stem, ...optionSet,
     explanation: buildExplanation(theoremTrace, [
       "Since MNOP is a parallelogram, OP is parallel to MN and OP = MN. Given MN = NQ, we also have OP = NQ.",
-      "Because OP is parallel to NQ, the two transversals through R give two equal angle pairs. Thus triangles POR and QNR are congruent by ASA.",
+      "Since OP ∥ NQ, ∠POR = ∠QNR and ∠OPR = ∠NQR. The sides between these angles are equal, so △POR ≅ △QNR (ASA).",
       `By corresponding parts of congruent triangles, OR = RN. Hence R is the midpoint of ON, so OR = ${variant.on}/2 = ${variant.answer} cm.`,
     ]),
     theoremTrace, displayedClueIds: clueIds, minimalityProof: proveClueMinimality(clueIds, solve, expected),
@@ -213,7 +213,7 @@ function generateEqualParallelDiagonalCpct(seed: string): GapWave5Question {
     solveMode: "parallelAngleToSasCongruenceToCorrespondingSide", seed, stem: variant.stem, ...optionSet,
     explanation: buildExplanation(theoremTrace, [
       "Since AB is parallel to CD, diagonal AC makes equal alternate interior angles: ∠BAC = ∠DCA.",
-      "Now AB = CD, AC is common to both triangles, and the included angles are equal. Therefore triangles BAC and DCA are congruent by SAS.",
+      "AB = CD and AC is common. The equal angles lie between these sides, so △BAC ≅ △DCA (SAS).",
       `So their corresponding sides BC and DA are equal. Since AD = ${variant.ad} cm, BC = ${variant.ad} cm.`,
     ]),
     theoremTrace, displayedClueIds: clueIds, minimalityProof: proveClueMinimality(clueIds, solve, expected),

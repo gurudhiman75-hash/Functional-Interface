@@ -15,6 +15,11 @@ function formatQuotient(numerator: number, denominator: number): string {
   return prefix + String(whole) + "." + String(fraction).padStart(2, "0");
 }
 
+function rupees(text: string): string {
+  if (!/^\d+$/u.test(text) || text.length <= 3) return "\u20b9" + text;
+  return "\u20b9" + text.slice(0, -3).replace(/\B(?=(\d{2})+(?!\d))/gu, ",") + "," + text.slice(-3);
+}
+
 function percent(numerator: number, denominator: number): string {
   return formatQuotient(numerator * 100, denominator) + "%";
 }
@@ -61,7 +66,7 @@ export function independentlyVerifyDi008V2Set(set: Di008V2QuestionSet): boolean 
         answer = String(units(rows, primary, "unitsCurrent") - units(rows, primary, "unitsPrevious"));
         break;
       case "REVENUE_AMOUNT":
-        answer = "\u20b9" + formatQuotient(totalRevenue(rows, primary), 1);
+        answer = rupees(formatQuotient(totalRevenue(rows, primary), 1));
         break;
       case "PERCENT_CHANGE":
       case "COMBINED_PERCENT_CHANGE": {
@@ -71,7 +76,7 @@ export function independentlyVerifyDi008V2Set(set: Di008V2QuestionSet): boolean 
         break;
       }
       case "PROFIT_AMOUNT":
-        answer = "\u20b9" + formatQuotient(totalProfit(rows, primary), 1);
+        answer = rupees(formatQuotient(totalProfit(rows, primary), 1));
         break;
       case "PROFIT_PERCENT":
       case "COMBINED_PROFIT_PERCENT":
@@ -85,14 +90,14 @@ export function independentlyVerifyDi008V2Set(set: Di008V2QuestionSet): boolean 
         answer = ratioDisplay(totalProfit(rows, primary), totalProfit(rows, secondary));
         break;
       case "AVERAGE_PROFIT":
-        answer = "\u20b9" + formatQuotient(totalProfit(rows, primary), primary.length);
+        answer = rupees(formatQuotient(totalProfit(rows, primary), primary.length));
         break;
       case "GROUP_REVENUE_RATIO":
         if (!secondary.length) return false;
         answer = ratioDisplay(totalRevenue(rows, primary), totalRevenue(rows, secondary));
         break;
       case "WEIGHTED_AVERAGE_SELLING_PRICE":
-        answer = "\u20b9" + formatQuotient(totalRevenue(rows, primary), units(rows, primary, "unitsCurrent"));
+        answer = rupees(formatQuotient(totalRevenue(rows, primary), units(rows, primary, "unitsCurrent")));
         break;
     }
 

@@ -1,4 +1,5 @@
-import {editTrig, diagramHint} from "../trig-paper";
+import {paperForm,formChoices} from "../exam-forms";
+import {translator,editTrig, diagramHint} from "../trig-paper";
 import {trigMath} from "../trig-math";
 import { Buffer } from "node:buffer";
 
@@ -311,10 +312,12 @@ function optionDisplay(option: any) {
 
 function questionStudioPreview(qlId: string, seed: string, language: Trg002V4StudioLanguage, index: number, count: number) {
   const { english, question } = sourceQuestion(qlId, seed, language);
-  const paper = editTrig(qlId, question, language, question.answer);
+  const form = paperForm(qlId,seed,english.stem,translator(language));
+  const answer = form?.choices[0] ?? question.answer;
+  const paper = editTrig(qlId,question,language,answer,english.stem,form);
   const diagram = approvedTeachingDiagram(qlId, english, language, paper);
   const solutionDiagram = storagePayload(question, diagram);
-  const options = (question.options ?? []).map(optionDisplay).map(trigMath);
+  const options = (form ? formChoices(form,question.correctIndex) : question.options.map(optionDisplay)).map(trigMath);
   const explanation = buildV4ExamTreeExplanation(question, solutionDiagram, paper.worked);
   const cpId = trg002ProductionCpForId(qlId);
   const answerModel = {
@@ -332,7 +335,7 @@ function questionStudioPreview(qlId: string, seed: string, language: Trg002V4Stu
     correct: question.correctIndex,
     correctIndex: question.correctIndex,
     answer: options[question.correctIndex],
-    canonicalAnswer: { kind: "symbolic", value: question.answer, display: options[question.correctIndex], rendered: options[question.correctIndex], rounding: "exact" },
+    canonicalAnswer: { kind: "symbolic", value: answer, display: options[question.correctIndex], rendered: options[question.correctIndex], rounding: "exact" },
     answerModel,
     explanation,
     packageExplanation: paper.explanation,
@@ -346,22 +349,22 @@ function questionStudioPreview(qlId: string, seed: string, language: Trg002V4Stu
     seed,
     patternId: "TRG-002",
     runtimeMode: "RELEASED",
-    reviewStatus: "HUMAN_APPROVED_V4",
-    humanReviewStatus: "APPROVED",
-    multilingualFreezeGranted: true,
+    reviewStatus: form ? "PENDING_REVIEW" : "HUMAN_APPROVED_V4",
+    humanReviewStatus: form ? "PENDING" : "APPROVED",
+    multilingualFreezeGranted: !form,
     activationAuthorized: true,
     questionStudioDiscoverable: true,
-    questionBankStatus: "WRITABLE",
-    testEligibility: "ELIGIBLE",
+    questionBankStatus: form ? "LOCKED" : "WRITABLE",
+    testEligibility: form ? "INELIGIBLE" : "ELIGIBLE",
     publiclyPublishable: false,
     publicReleaseAuthorized: false,
-    freezeStatus: "FROZEN",
+    freezeStatus: form ? "CANDIDATE" : "FROZEN",
     solutionDiagram,
     canonicalProblemId: cpId,
     cpId,
     questionLanguageId: qlId,
     explanationId: `${qlId}-EXP-${language.toUpperCase()}`,
-    taskKind: question.solveMode,
+    taskKind: form?.key ?? question.solveMode,
     scenarioId: String(question.canonicalSpatialState?.scenario ?? question.v4ExamReadiness?.recommendedScenarioShell ?? ""),
     proceduralLogic: {
       generationSystem: "quant-v4",
@@ -369,13 +372,13 @@ function questionStudioPreview(qlId: string, seed: string, language: Trg002V4Stu
       cpId,
       qlId,
       lockedFamily: String(question.lockedFamily ?? ""),
-      solveMode: String(question.solveMode ?? ""),
-      target: String(question.target ?? ""),
+      solveMode: form?.key ?? String(question.solveMode ?? ""),
+      target: form?.key ?? String(question.target ?? ""),
       seed,
       approvedBaselineHead: TRG_002_V4_APPROVED_SOURCE_HEAD,
       approvedArtifactId: TRG_002_V4_APPROVED_ARTIFACT.id,
-      humanReviewStatus: "APPROVED",
-      multilingualFreezeGranted: true,
+      humanReviewStatus: form ? "PENDING" : "APPROVED",
+      multilingualFreezeGranted: !form,
       activationAuthorized: true,
       solutionDiagramPolicy: "REQUIRED_AFTER_ATTEMPT",
     },
@@ -385,16 +388,17 @@ function questionStudioPreview(qlId: string, seed: string, language: Trg002V4Stu
       packageId: "TRG-002",
       cpId,
       qlId,
+      examForm: form?.key,
       questionIndex: index + 1,
       questionCount: count,
       seed,
       language,
-      reviewStatus: "HUMAN_APPROVED_V4",
-      humanReviewStatus: "APPROVED",
-      multilingualFreezeGranted: true,
+      reviewStatus: form ? "PENDING_REVIEW" : "HUMAN_APPROVED_V4",
+      humanReviewStatus: form ? "PENDING" : "APPROVED",
+      multilingualFreezeGranted: !form,
       activationAuthorized: true,
-      questionBankStatus: "WRITABLE",
-      testEligibility: "ELIGIBLE",
+      questionBankStatus: form ? "LOCKED" : "WRITABLE",
+      testEligibility: form ? "INELIGIBLE" : "ELIGIBLE",
       publiclyPublishable: false,
       publicReleaseAuthorized: false,
       approvedBaselineHead: TRG_002_V4_APPROVED_SOURCE_HEAD,
@@ -451,15 +455,16 @@ export function generateTrg002V4QuestionStudioBatch(request: Trg002V4QuestionStu
       runtimeMode: preview.runtimeMode,
       reviewStatus: preview.reviewStatus,
       humanReviewStatus: preview.humanReviewStatus,
-      multilingualFreezeGranted: true,
+      multilingualFreezeGranted: preview.multilingualFreezeGranted,
       activationAuthorized: true,
-      questionBankStatus: "WRITABLE",
-      testEligibility: "ELIGIBLE",
+      questionBankStatus: preview.questionBankStatus,
+      testEligibility: preview.testEligibility,
       publiclyPublishable: false,
       publicReleaseAuthorized: false,
       questionStudioDiscoverable: true,
     });
   }
+  const pending = questions.some(q => q.humanReviewStatus === "PENDING");
   return {
     generationContext: {
       generationDomain: "quant-v4",
@@ -467,18 +472,18 @@ export function generateTrg002V4QuestionStudioBatch(request: Trg002V4QuestionStu
       seed: batchSeed,
       timestamp: Date.now(),
       runtimeMode: "RELEASED",
-      reviewStatus: "HUMAN_APPROVED_V4",
-      humanReviewStatus: "APPROVED_96_OF_96_TRILINGUAL",
+      reviewStatus: pending ? "PENDING_REVIEW" : "HUMAN_APPROVED_V4",
+      humanReviewStatus: pending ? "PENDING" : "APPROVED_96_OF_96_TRILINGUAL",
       humanReviewed: 96,
       supportedLanguages: [...TRG_002_V4_QUESTION_STUDIO_LANGUAGES],
-      multilingualFreezeGranted: true,
+      multilingualFreezeGranted: pending ? false : true,
       activationAuthorized: true,
       questionStudioDiscoverable: true,
-      questionBankStatus: "WRITABLE",
-      testEligibility: "ELIGIBLE",
+      questionBankStatus: pending ? "LOCKED" : "WRITABLE",
+      testEligibility: pending ? "INELIGIBLE" : "ELIGIBLE",
       publiclyPublishable: false,
       publicReleaseAuthorized: false,
-      freezeStatus: "FROZEN",
+      freezeStatus: pending ? "CANDIDATE" : "FROZEN",
       approvedBaselineHead: TRG_002_V4_APPROVED_SOURCE_HEAD,
       approvedArtifactId: TRG_002_V4_APPROVED_ARTIFACT.id,
       approvedArtifactDigest: TRG_002_V4_APPROVED_ARTIFACT.digest,

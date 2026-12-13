@@ -4,9 +4,9 @@ export const GEO_LOCALIZATION_OPTION_TRANSLATIONS_V2 = Object.freeze(
     "hi": "दो भुजाओं का योग तीसरी भुजा के बराबर हो सकता है।",
     "pa": "ਦੋ ਭੁਜਾਵਾਂ ਦਾ ਜੋੜ ਤੀਜੀ ਭੁਜਾ ਦੇ ਬਰਾਬਰ ਹੋ ਸਕਦਾ ਹੈ।"
   },
-  "The longest side is always equal to the sum of the other two sides.": {
-    "hi": "सबसे लंबी भुजा हमेशा अन्य दो भुजाओं के योग के बराबर होती है।",
-    "pa": "ਸਭ ਤੋਂ ਲੰਬੀ ਭੁਜਾ ਹਮੇਸ਼ਾ ਹੋਰ ਦੋ ਭੁਜਾਵਾਂ ਦੇ ਜੋੜ ਦੇ ਬਰਾਬਰ ਹੁੰਦੀ ਹੈ।"
+  "The longest side is always twice the shortest side.": {
+    "hi": "सबसे लंबी भुजा हमेशा सबसे छोटी भुजा की दुगुनी होती है।",
+    "pa": "ਸਭ ਤੋਂ ਲੰਬੀ ਭੁਜਾ ਹਮੇਸ਼ਾ ਸਭ ਤੋਂ ਛੋਟੀ ਭੁਜਾ ਤੋਂ ਦੁੱਗਣੀ ਹੁੰਦੀ ਹੈ।"
   },
   "The sum of any two sides is always less than the third side.": {
     "hi": "किसी भी दो भुजाओं का योग हमेशा तीसरी भुजा से छोटा होता है।",
@@ -32,9 +32,9 @@ export const GEO_LOCALIZATION_OPTION_TRANSLATIONS_V2 = Object.freeze(
     "hi": "हाँ, ASA से",
     "pa": "ਹਾਂ, ASA ਨਾਲ"
   },
-  "No, two equal sides can never be sufficient": {
-    "hi": "नहीं, केवल दो बराबर भुजाएँ पर्याप्त नहीं हो सकतीं",
-    "pa": "ਨਹੀਂ, ਕੇਵਲ ਦੋ ਬਰਾਬਰ ਭੁਜਾਵਾਂ ਕਾਫ਼ੀ ਨਹੀਂ ਹੋ ਸਕਦੀਆਂ"
+  "No, the third side is unknown": {
+    "hi": "नहीं, तीसरी भुजा ज्ञात नहीं है",
+    "pa": "ਨਹੀਂ, ਤੀਜੀ ਭੁਜਾ ਦਾ ਮਾਪ ਪਤਾ ਨਹੀਂ ਹੈ"
   },
   "Yes, by SSS": {
     "hi": "हाँ, SSS से",

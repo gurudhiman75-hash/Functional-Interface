@@ -203,9 +203,9 @@ function generateDirectCommonTangent(seed: string): GapWave2Question {
     stem: variant.stem,
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      `Because the circles touch externally, the distance between their centres is ${variant.r1 + variant.r2} cm.`,
-      `For a direct common tangent, the perpendicular offset between the two radii is ${Math.abs(variant.r1 - variant.r2)} cm.`,
-      `Using the right triangle formed by the line of centres, that offset and AB gives AB = ${variant.answer} cm.`,
+      `The circles touch externally. Add the radii to get the distance between their centres. ${variant.r1} + ${variant.r2} = ${variant.r1 + variant.r2} cm.`,
+      `The centres are at different heights above the tangent. The height difference is ${variant.r1} − ${variant.r2} = ${Math.abs(variant.r1 - variant.r2)} cm.`,
+      `By Pythagoras, AB = √(${variant.r1 + variant.r2}² − ${variant.r1 - variant.r2}²) = ${variant.answer} cm.`,
     ]),
     theoremTrace,
     proofEvents: [],
@@ -224,7 +224,7 @@ function generateDirectCommonTangent(seed: string): GapWave2Question {
 function generateCommonTangentSimilarity(seed: string): GapWave2Question {
   const variants = [
     { largeRadius: 15, tangent: 20, answer: q(15, 4), stem: "Two circles touch externally. A common tangent from P touches the smaller circle at D and the larger circle at C. Their centres N and M lie on PM, with N between P and M. If the larger radius is 15 cm and PC = 20 cm, find the smaller radius." },
-    { largeRadius: 12, tangent: 16, answer: q(3), stem: "Two externally touching circles have centres N and M on the same line from an external point P. The same tangent from P touches the smaller circle at D and the larger at C. The larger radius is 12 cm and PC = 16 cm. Find the smaller radius." },
+    { largeRadius: 12, tangent: 16, answer: q(3), stem: "Two circles touch externally. Their centres N and M lie on a line with P, with N between P and M. A common tangent from P touches them at D and C respectively. If MC = 12 cm and PC = 16 cm, find ND." },
     { largeRadius: 21, tangent: 28, answer: q(21, 4), stem: "A common tangent from P touches two externally touching circles at D and C. The centres N and M are collinear with P, N lying between P and M. The larger circle has radius 21 cm and PC = 28 cm. What is the radius of the smaller circle?" },
   ] as const;
   const variant = variants[variantIndex(seed, variants.length)];
@@ -277,9 +277,9 @@ function generateCommonTangentSimilarity(seed: string): GapWave2Question {
     stem: variant.stem,
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      `The radius to C is perpendicular to the tangent, so the larger tangent triangle gives PM = ${formatRational(q(Math.round(PM)))} cm.`,
-      "The small and large tangent triangles are similar because each has a right angle and they share the angle at P.",
-      `Using that similarity together with the fact that the circles touch externally gives the smaller radius as ${formatRational(variant.answer)} cm.`,
+      `MC is perpendicular to PC at the point of contact. PM = √(${t}² + ${R}²) = ${formatRational(q(Math.round(PM)))} cm.`,
+      `Both right triangles share the angle at P, so △PND ∼ △PMC. PN/ND = PM/MC = ${PM}/${R} = 5/3.`,
+      `The circles touch externally, so MN is the sum of their radii. PM = PN + MN = 5 × ND/3 + ${R} + ND. 8 × ND/3 = ${PM} − ${R} = ${PM-R}. ND = ${PM-R} × 3/8 = ${formatRational(variant.answer)} cm.`,
     ]),
     theoremTrace,
     proofEvents: [],
@@ -354,7 +354,7 @@ function generateTangentInscribedSynthesis(seed: string): GapWave2Question {
     explanation: buildExplanation(theoremTrace, [
       "The radii to A and B are perpendicular to the tangents, so the central angle ∠AOB and ∠APB are supplementary.",
       `Thus ∠AOB = 180° − ${variant.tangentAngle}° = ${180 - variant.tangentAngle}°.`,
-      `An angle at the circumference subtended by chord AB is half the central angle on the same chord, so ∠ACB = ${variant.answer}°.`,
+      `C lies on the major arc, so ∠ACB sees the minor arc AB. It is half the central angle. ∠ACB = ${180 - variant.tangentAngle}° ÷ 2 = ${variant.answer}°.`,
     ]),
     theoremTrace,
     proofEvents: [],

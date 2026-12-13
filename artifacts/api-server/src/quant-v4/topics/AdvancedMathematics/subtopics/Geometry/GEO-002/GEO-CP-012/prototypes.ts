@@ -40,8 +40,8 @@ function radiusTangentDiagram(): GeoDiagramModel {
 function equalTangentsDiagram(): GeoDiagramModel {
   return {
     points: [
-      { id: "O", label: "O", x: 100, y: 100 }, { id: "P", label: "P", x: 205, y: 94 },
-      { id: "A", label: "A", x: 149, y: 50 }, { id: "B", label: "B", x: 151, y: 148 },
+      { id: "O", label: "O", x: 100, y: 100 }, { id: "P", label: "P", x: 187.5, y: 100 },
+      { id: "A", label: "A", x: 156, y: 58 }, { id: "B", label: "B", x: 156, y: 142 },
     ],
     segments: [{ id: "PA", fromPointId: "P", toPointId: "A" }, { id: "PB", fromPointId: "P", toPointId: "B" }],
     circles: [{ id: "circle-o", centerPointId: "O", radius: 70 }],
@@ -71,7 +71,7 @@ function generateRadiusTangentAngle(seed: string): Phase4PrototypeQuestion {
     stem: "PT is tangent to a circle at T, and O is the centre. Find ∠OTP.",
     ...options,
     explanation: buildExplanation(theoremTrace, [
-      "A radius drawn to the point of contact is perpendicular to the tangent.",
+      "T is the point of contact. The radius OT meets the tangent PT at a right angle.",
       "Therefore OT is perpendicular to PT, so ∠OTP = 90°.",
     ]),
     theoremTrace, proofEvents, displayedClueIds: clueIds,
@@ -112,7 +112,7 @@ function generateEqualTangents(seed: string): Phase4PrototypeQuestion {
     stem: `From an external point P, PA and PB are tangents to the same circle at A and B. If PA = ${tangent} cm, find PB.`,
     ...options,
     explanation: buildExplanation(theoremTrace, [
-      "Tangents drawn from the same external point to a circle are equal in length.",
+      "PA and PB touch the same circle and start at the same point P. Such tangents have equal lengths.",
       `So PB = PA = ${tangent} cm.`
     ]),
     theoremTrace, proofEvents, displayedClueIds: clueIds,

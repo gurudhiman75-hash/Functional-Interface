@@ -1,71 +1,39 @@
-import { pick, seededRandom } from "../DI-001/exact";
-import type { Di010DistributionShape, Di010ExamProfile, Di010Stimulus } from "./types";
+import { buildGroupedTable, classMark, type GroupedLang } from "../grouped-data-v1";
+import type { Di010ExamProfile, Di010Language, Di010Stimulus } from "./types";
 
-const SHAPES: readonly Di010DistributionShape[] = [
-  "UNIMODAL",
-  "RIGHT_SKEWED",
-  "LEFT_SKEWED",
-  "ASCENDING",
-  "DESCENDING",
-  "CONTROLLED_IRREGULAR",
-];
+export const DI010_INSTRUCTION_BY_LANGUAGE: Readonly<Record<Di010Language, string>> = {
+  en: "Study the frequency polygon and answer the questions that follow.",
+  hi: "आवृत्ति बहुभुज का अध्ययन कीजिए और नीचे दिए गए प्रश्नों के उत्तर दीजिए।",
+  pa: "ਬਾਰੰਬਾਰਤਾ ਬਹੁਭੁਜ ਨੂੰ ਧਿਆਨ ਨਾਲ ਵੇਖੋ ਅਤੇ ਹੇਠਾਂ ਦਿੱਤੇ ਪ੍ਰਸ਼ਨਾਂ ਦੇ ਉੱਤਰ ਦਿਓ।",
+};
 
-const CONTEXTS = [
-  { title: "Marks of students", xAxisLabel: "Marks", yAxisLabel: "Number of students", unit: "students", startPool: [20, 30, 40], widthPool: [10] },
-  { title: "Travel time of employees", xAxisLabel: "Travel time (minutes)", yAxisLabel: "Number of employees", unit: "employees", startPool: [10, 20, 30], widthPool: [10] },
-  { title: "Weights in a fitness survey", xAxisLabel: "Weight (kg)", yAxisLabel: "Number of persons", unit: "persons", startPool: [40, 50, 60], widthPool: [10] },
-  { title: "Heights in a sports group", xAxisLabel: "Height (cm)", yAxisLabel: "Number of players", unit: "players", startPool: [130, 140, 150], widthPool: [10] },
-  { title: "Daily wages of workers", xAxisLabel: "Daily wage (₹)", yAxisLabel: "Number of workers", unit: "workers", startPool: [200, 300, 400], widthPool: [20] },
-  { title: "Ages of workers", xAxisLabel: "Age (years)", yAxisLabel: "Number of workers", unit: "workers", startPool: [20, 25, 30], widthPool: [10] },
-] as const;
-
-function frequenciesFor(shape: Di010DistributionShape, count: number, seed: string) {
-  const random = seededRandom(`${seed}:frequencies`);
-  const base = 5 + Math.floor(random() * 3) * 5;
-  const step = 5 + Math.floor(random() * 2) * 5;
-  if (shape === "ASCENDING") return Array.from({ length: count }, (_, index) => base + index * step);
-  if (shape === "DESCENDING") return Array.from({ length: count }, (_, index) => base + (count - 1 - index) * step);
-  if (shape === "UNIMODAL") {
-    const peak = Math.max(1, Math.min(count - 2, Math.floor(count / 2) + (random() < 0.5 ? -1 : 0)));
-    return Array.from({ length: count }, (_, index) => base + (count - Math.abs(index - peak)) * step);
-  }
-  if (shape === "RIGHT_SKEWED") {
-    const peak = Math.min(1, count - 1);
-    return Array.from({ length: count }, (_, index) => base + Math.max(1, count - Math.abs(index - peak)) * step);
-  }
-  if (shape === "LEFT_SKEWED") {
-    const peak = Math.max(0, count - 2);
-    return Array.from({ length: count }, (_, index) => base + Math.max(1, count - Math.abs(index - peak)) * step);
-  }
-  const values = Array.from({ length: count }, (_, index) => base + (2 + Math.floor(random() * 5) + (index % 2)) * 5);
-  const peak = Math.floor(random() * count);
-  const currentMax = Math.max(...values);
-  values[peak] = currentMax + 10;
-  return values;
+/** One line under the title, written natively from the context's own words. */
+export function di010Description(measure: string, language: GroupedLang) {
+  if (language === "en") return `Frequency polygon of the ${measure}. Each point is plotted above the class mark of its class.`;
+  if (language === "hi") return `${measure} का आवृत्ति बहुभुज। हर बिंदु अपने वर्ग के वर्ग-चिह्न के ऊपर अंकित है।`;
+  return `${measure} ਦਾ ਬਾਰੰਬਾਰਤਾ ਬਹੁਭੁਜ। ਹਰ ਬਿੰਦੂ ਆਪਣੇ ਵਰਗ ਦੇ ਵਰਗ-ਚਿੰਨ੍ਹ ਦੇ ਉੱਤੇ ਅੰਕਿਤ ਹੈ।`;
 }
 
-export function buildDi010Stimulus(seed: string, examProfile: Di010ExamProfile): Di010Stimulus {
-  const random = seededRandom(`${seed}:${examProfile}:state`);
-  const context = pick(random, CONTEXTS);
-  const classCount = 5 + Math.floor(random() * 4);
-  const classWidth = pick(random, context.widthPool);
-  const start = pick(random, context.startPool);
-  const shape = pick(random, SHAPES);
-  const frequencies = frequenciesFor(shape, classCount, `${seed}:${examProfile}:${shape}`);
-  const classes = frequencies.map((frequency, index) => {
-    const lower = start + index * classWidth;
-    const upper = lower + classWidth;
-    return { lower, upper, classMark: (lower + upper) / 2, frequency };
-  });
+/**
+ * The seed and profile fix the context, classes and frequencies. The language
+ * only chooses the words, so every language shows the same polygon. DI-010 uses
+ * its own salt, so it does not repeat the histogram tables of DI-009.
+ */
+export function buildDi010Stimulus(seed: string, examProfile: Di010ExamProfile, language: Di010Language = "en"): Di010Stimulus {
+  const table = buildGroupedTable(`${seed}:DI-010`, examProfile === "SSC_CGL_TIER_II" ? "TIER_II" : "TIER_I");
+  const words = table.context.words[language];
   return {
     kind: "FREQUENCY_POLYGON",
-    title: context.title,
-    instruction: "Study the frequency polygon and answer the questions that follow.",
-    classes,
-    classWidth,
-    shape,
-    xAxisLabel: context.xAxisLabel,
-    yAxisLabel: context.yAxisLabel,
-    unit: context.unit,
+    contextId: table.context.id,
+    language,
+    title: words.title,
+    description: di010Description(words.measure, language),
+    instruction: DI010_INSTRUCTION_BY_LANGUAGE[language],
+    classes: table.classes.map((item) => ({ ...item, classMark: classMark(item) })),
+    classWidth: table.classWidth,
+    shape: table.shape,
+    xAxisLabel: words.xAxisLabel,
+    yAxisLabel: words.yAxisLabel,
+    unit: words.unit,
   };
 }

@@ -55,18 +55,18 @@ for (const descriptor of DI010_PERMANENT_QLS) {
   assert(JSON.stringify(projection(question)) === JSON.stringify(projection(replayQuestion)), `${descriptor.qlId} is not deterministic for a fixed seed.`);
   seen.add(descriptor.qlId);
 }
-assert(seen.size === 13, "DI-010 permanent integration did not exercise all 13 QLs.");
+assert(seen.size === 15, "DI-010 permanent integration did not exercise all 15 QLs.");
 
 const shared = await quantV4QuestionStudioAdapter.generate({
   packageId: "DI-010",
   canonicalProblemId: DI010_QUESTION_STUDIO_CANONICAL_PROBLEM_ID,
   language: "en",
-  count: 13,
+  count: 15,
   seed: "DI010-SHARED-ADAPTER-MIXED",
   exam: "SSC CGL Tier II",
 });
-assert(shared.questions.length === 13, "Shared Quant V4 adapter did not route DI-010 generation.");
-assert(new Set(shared.questions.map((question) => question.questionLanguageId)).size === 13, "A 13-question mixed DI-010 batch must cover all permanent QLs once.");
+assert(shared.questions.length === 15, "Shared Quant V4 adapter did not route DI-010 generation.");
+assert(new Set(shared.questions.map((question) => question.questionLanguageId)).size === 15, "A 15-question mixed DI-010 batch must cover all permanent QLs once.");
 assert(shared.questions.every((question) => question.packageId === "DI-010" && question.questionBankWritable === false && question.testEligible === false), "Shared adapter widened DI-010 lifecycle authority.");
 
 for (const language of ["hi", "pa"] as const) {
@@ -74,12 +74,12 @@ for (const language of ["hi", "pa"] as const) {
     packageId: "DI-010",
     canonicalProblemId: DI010_QUESTION_STUDIO_CANONICAL_PROBLEM_ID,
     language,
-    count: 13,
+    count: 15,
     seed: `DI010-MULTILINGUAL-QS-${language}`,
     exam: "SSC CGL Tier II",
   });
-  assert(localized.questions.length === 13, `DI-010 ${language} controlled review did not generate all 13 permanent QLs.`);
-  assert(new Set(localized.questions.map((question) => question.questionLanguageId)).size === 13, `DI-010 ${language} batch did not cover all permanent QLs.`);
+  assert(localized.questions.length === 15, `DI-010 ${language} controlled review did not generate all 15 permanent QLs.`);
+  assert(new Set(localized.questions.map((question) => question.questionLanguageId)).size === 15, `DI-010 ${language} batch did not cover all permanent QLs.`);
   for (const raw of localized.questions) {
     const question = raw as Record<string, any>;
     assert(question.language === language, `DI-010 ${language} question lost requested language.`);

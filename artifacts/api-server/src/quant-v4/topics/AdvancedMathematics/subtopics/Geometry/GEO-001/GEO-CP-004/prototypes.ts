@@ -53,11 +53,11 @@ function sssCorrespondenceDiagram(): GeoDiagramModel {
   return {
     points: [
       { id: "A", label: "A", x: 20, y: 105 },
-      { id: "B", label: "B", x: 20, y: 30 },
-      { id: "C", label: "C", x: 100, y: 105 },
-      { id: "P", label: "P", x: 135, y: 105 },
-      { id: "Q", label: "Q", x: 135, y: 30 },
-      { id: "R", label: "R", x: 215, y: 105 },
+      { id: "B", label: "B", x: 50, y: 33 },
+      { id: "C", label: "C", x: 104, y: 105 },
+      { id: "P", label: "P", x: 219, y: 105 },
+      { id: "Q", label: "Q", x: 189, y: 33 },
+      { id: "R", label: "R", x: 135, y: 105 },
     ],
     segments: [
       { id: "AB", fromPointId: "A", toPointId: "B" },
@@ -119,11 +119,11 @@ function generateRhsCriterion(seed: string): Phase2PrototypeQuestion {
     solveMode: "selectValidCongruenceCriterion",
     difficulty: "Easy",
     seed,
-    stem: "Triangles ABC and PQR are right-angled at A and P. Their hypotenuses satisfy BC = QR, and AB = PQ. Which congruence criterion proves the triangles congruent?",
+    stem: "In triangles ABC and PQR, ∠A and ∠P are right angles. If BC = QR and AB = PQ, which congruence rule applies directly?",
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      "Both triangles are right triangles. Their hypotenuses are equal and one corresponding leg is also equal.",
-      "That is exactly the right-angle–hypotenuse–side condition, so the valid criterion is RHS.",
+      "Look opposite the right angles at A and P. The hypotenuses are BC and QR, and BC = QR.",
+      "We also know AB = PQ. A right angle, an equal hypotenuse and one equal side give RHS.",
     ]),
     theoremTrace,
     proofEvents,
@@ -144,15 +144,15 @@ function generateCpctCorrespondence(seed: string): Phase2PrototypeQuestion {
   const solve = (active: ReadonlySet<string>): string | null => {
     if (!clueIds.every((clue) => active.has(clue))) return null;
     const congruent = provesSssCongruence({
-      leftSides: [rational(3), rational(4), rational(5)],
-      rightSides: [rational(3), rational(4), rational(5)],
+      leftSides: [rational(13), rational(14), rational(15)],
+      rightSides: [rational(13), rational(14), rational(15)],
     });
     return congruent ? "∠R" : null;
   };
   if (solve(new Set(clueIds)) !== expected) throw new Error("SSS/CPCT correspondence discovery solver mismatch");
   const oracle = new CoordinateOracle({
-    A: { x: coordinate(0), y: coordinate(0) }, B: { x: coordinate(0), y: coordinate(3) }, C: { x: coordinate(4), y: coordinate(0) },
-    P: { x: coordinate(10), y: coordinate(0) }, Q: { x: coordinate(10), y: coordinate(3) }, R: { x: coordinate(14), y: coordinate(0) },
+    A: { x: coordinate(0), y: coordinate(0) }, B: { x: coordinate(5), y: coordinate(12) }, C: { x: coordinate(14), y: coordinate(0) },
+    P: { x: coordinate(34), y: coordinate(0) }, Q: { x: coordinate(29), y: coordinate(12) }, R: { x: coordinate(20), y: coordinate(0) },
   });
   const verifierPassed = oracle.equalLengths("A", "B", "P", "Q")
     && oracle.equalLengths("A", "C", "P", "R")
@@ -179,11 +179,11 @@ function generateCpctCorrespondence(seed: string): Phase2PrototypeQuestion {
     solveMode: "recoverVertexCorrespondenceByCongruence",
     difficulty: "Medium",
     seed,
-    stem: "For triangles ABC and PQR, AB = PQ, AC = PR and BC = QR. After establishing congruence, which angle corresponds to ∠C?",
+    stem: "In triangles ABC and PQR, AB = PQ, AC = PR and BC = QR. Which angle in triangle PQR corresponds to ∠C?",
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      "The three side pairs match, so the triangles are congruent by SSS.",
-      "AB↔PQ and AC↔PR force A↔P; then B↔Q and C↔R. Therefore ∠C corresponds to ∠R, and corresponding parts of congruent triangles are equal.",
+      "All three pairs of sides are equal, so the triangles are congruent by SSS.",
+      "AC and BC meet at C. Their matching sides PR and QR meet at R. So ∠C corresponds to ∠R.",
     ]),
     theoremTrace,
     proofEvents,

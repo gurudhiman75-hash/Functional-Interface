@@ -101,12 +101,10 @@ function generateFourthAngle(seed: string): Phase3PrototypeQuestion {
   }];
   const optionSet = buildOptions(expected, [
     { text: `${Math.abs(180 - (a + b + cAngle))}°`, misconceptionId: "USED_TRIANGLE_ANGLE_SUM", rationale: "Uses a triangle-based total instead of the quadrilateral total." },
-    { text: `${d + 10}°`, misconceptionId: "ARITHMETIC_SUBTRACTION_ERROR", rationale: "Makes a subtraction error after using the 360° quadrilateral sum." },
-    { text: "90°", misconceptionId: "ASSUMED_RIGHT_ANGLE", rationale: "Adds an unstated right-angle property to a general quadrilateral." },
-    // d can genuinely equal 90°, and 180°-based arithmetic can collide.
-    // Keep an ample pool of independently wrong arithmetic alternatives.
-    { text: `${d - 10}°`, misconceptionId: "SUBTRACTED_EXTRA_TEN", rationale: "Over-subtracts the combined known angles by ten degrees." },
-    { text: `${d + 20}°`, misconceptionId: "UNDER_SUBTRACTED_TWENTY", rationale: "Subtracts twenty degrees too little from the quadrilateral total." },
+    { text: `${b}°`, misconceptionId: "ASSUMED_OPPOSITE_EQUAL", rationale: "Assumes the quadrilateral is a parallelogram and copies the opposite angle." },
+    { text: `${180 - a}°`, misconceptionId: "ASSUMED_ADJACENT_SUPPLEMENTARY", rationale: "Assumes the adjacent angles are supplementary without parallel sides." },
+    { text: `${cAngle}°`, misconceptionId: "COPIED_ADJACENT_ANGLE", rationale: "Copies an adjacent angle without any symmetry condition." },
+    { text: `${a}°`, misconceptionId: "COPIED_FIRST_ANGLE", rationale: "Assumes the angles at A and D are equal without a symmetry condition." },
   ], seed);
   return finalizePhase3Question({
     cpId: CP_ID,
@@ -117,7 +115,7 @@ function generateFourthAngle(seed: string): Phase3PrototypeQuestion {
     stem: `In a convex quadrilateral ABCD, ∠A = ${a}°, ∠B = ${b}° and ∠C = ${cAngle}°. Find ∠D.`,
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      "A quadrilateral has four interior angles whose total is 360°.",
+      "A diagonal splits the quadrilateral into two triangles. Their angles add up to 2 × 180° = 360°.",
       `Therefore ∠D = 360° − (${a}° + ${b}° + ${cAngle}°) = 360° − ${a + b + cAngle}° = ${d}°.`,
     ]),
     theoremTrace,
@@ -172,7 +170,7 @@ function generateParallelogramDiagonal(seed: string): Phase3PrototypeQuestion {
     stem: `ABCD is a parallelogram whose diagonals AC and BD intersect at O. If AC = ${ac} cm, find AO.`,
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      "The diagonals of a parallelogram bisect each other, so O is the midpoint of AC.",
+      "Each diagonal of a parallelogram cuts the other in half. So AO = OC.",
       `Hence AO = AC/2 = ${ac}/2 = ${ao} cm.`,
     ]),
     theoremTrace,
@@ -224,7 +222,7 @@ function generateRhombusDiagonalAngle(seed: string): Phase3PrototypeQuestion {
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
       "The diagonals of a rhombus are perpendicular to each other.",
-      "Therefore the angle formed where AC and BD meet is a right angle, so ∠AOB = 90°.",
+      "OA and OB lie along the two diagonals, so ∠AOB = 90°.",
     ]),
     theoremTrace,
     proofEvents,
