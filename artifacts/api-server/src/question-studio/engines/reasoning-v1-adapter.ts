@@ -633,8 +633,8 @@ export const reasoningV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
       return generateStc001QuestionStudioBatch(request);
     }
     if (isBlr001ChapterQuestionStudioRequest(request)) {
-      const source = await generateBlr001ChapterQuestionStudioBatch(request);
-      return polishBlrBatch(await applyReasoningControlledNovelMixV1(request, source));
+      // exam-v2 builds every question fresh from a seed, so no novelty mix is layered on top
+      return polishBlrBatch(await generateBlr001ChapterQuestionStudioBatch(request));
     }
     if (isCae001QuestionStudioRequest(request)) {
       const source = await generateCae001QuestionStudioBatch(request);
