@@ -563,10 +563,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "The total cost price of a stock is ₹{totalCostPrice}. If the stock is sold at {ratePercent}% {direction},"
+            "content": "The total cost price of a stock is ₹{totalCostPrice}."
           }
         ],
-        "prompt": "Find the total selling price."
+        "prompt": "If the stock is sold at {ratePercent}% {direction}, find the total selling price."
       },
       "explanation": {
         "opening": "This inventory has already been condensed into one total cost or selling amount, so it behaves like a single commercial transaction.",

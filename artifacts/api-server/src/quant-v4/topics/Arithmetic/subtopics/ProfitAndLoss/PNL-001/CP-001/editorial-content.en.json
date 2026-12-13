@@ -168,10 +168,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A machine was purchased for ₹{costPrice}. If it is sold at a loss of {lossPercent}%,"
+            "content": "A machine was purchased for ₹{costPrice}."
           }
         ],
-        "prompt": "What is its selling price?"
+        "prompt": "If it is sold at a loss of {lossPercent}%, what is its selling price?"
       },
       "explanation": {
         "opening": "The stated rate tells us how much of the cost is added or removed before sale.",
@@ -604,10 +604,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A chair costs ₹{costPrice}. If the seller wants a profit of ₹{profitAmount},"
+            "content": "A chair costs ₹{costPrice}."
           }
         ],
-        "prompt": "At what price should it be sold?"
+        "prompt": "To earn a profit of ₹{profitAmount}, at what price must it be sold?"
       },
       "explanation": {
         "opening": "The sale price is obtained by adjusting the known cost by the stated amount.",
@@ -1005,10 +1005,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "The commercial oven was sold for ₹{firstSellingPrice} at a profit of {firstRatePercent}%. If it were sold for ₹{secondSellingPrice},"
+            "content": "The commercial oven was sold for ₹{firstSellingPrice} at a profit of {firstRatePercent}%."
           }
         ],
-        "prompt": "Find the profit or loss percentage under the new condition."
+        "prompt": "If it were sold for ₹{secondSellingPrice} instead, what is the profit or loss percentage?"
       },
       "explanation": {
         "opening": "We should first use the known selling condition to uncover the common cost price.",
@@ -1035,10 +1035,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "Selling the used scooter for ₹{firstSellingPrice} causes a loss of {firstRatePercent}%. If it is sold for ₹{secondSellingPrice},"
+            "content": "Selling the used scooter for ₹{firstSellingPrice} causes a loss of {firstRatePercent}%."
           }
         ],
-        "prompt": "Calculate the percentage gain or loss under the new condition."
+        "prompt": "If it is sold for ₹{secondSellingPrice} instead, find the percentage gain or loss."
       },
       "explanation": {
         "opening": "We should first use the known selling condition to uncover the common cost price.",

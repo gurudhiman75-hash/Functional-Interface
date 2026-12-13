@@ -507,10 +507,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "Each juice bottle is marked at ₹{unitMarkedPrice}. Under Buy {paidUnits}, get {freeUnits} free,"
+            "content": "Each juice bottle is marked at ₹{unitMarkedPrice}."
           }
         ],
-        "prompt": "Find the effective price per juice bottle."
+        "prompt": "Under Buy {paidUnits}, get {freeUnits} free, find the effective price per juice bottle."
       },
       "explanation": {
         "opening": "A buy-and-get offer is best understood by spreading the payment over all units received.",
@@ -707,10 +707,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A coupon of ₹{couponAmount} applies when the bill is at least ₹{minimumSpend}. For a bill of ₹{billedPrice}, state whether it applies and"
+            "content": "A coupon of ₹{couponAmount} applies when the bill is at least ₹{minimumSpend}."
           }
         ],
-        "prompt": "Find the effective price."
+        "prompt": "For a bill of ₹{billedPrice}, state whether the coupon applies and find the effective price."
       },
       "explanation": {
         "opening": "Before subtracting the coupon, we must check whether the bill reaches the minimum-spend requirement.",
@@ -1106,10 +1106,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "On the online-cart item marked at ₹{markedPrice}, a {discountPercent}% discount and a flat coupon of ₹{couponAmount} are available. Compare discount-then-coupon with coupon-then-discount and"
+            "content": "On the online-cart item marked at ₹{markedPrice}, a {discountPercent}% discount and a flat coupon of ₹{couponAmount} are available."
           }
         ],
-        "prompt": "Find the better order and price difference."
+        "prompt": "Compare discount-then-coupon with coupon-then-discount, and find the better order and the price difference."
       },
       "explanation": {
         "opening": "A flat coupon and a percentage discount can give different results when their order is reversed.",
