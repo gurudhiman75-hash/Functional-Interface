@@ -37,6 +37,10 @@ jobs:
         run: |
           pnpm --dir artifacts/api-server exec esbuild src/quant-v4/topics/AdvancedMathematics/subtopics/Geometry/tests/gap-remediation-wave13.test.ts --bundle --platform=node --format=esm --outfile=dist/quant-v4/w13.mjs
           node artifacts/api-server/dist/quant-v4/w13.mjs
+      - name: CP001 additional exam-pattern review
+        run: |
+          pnpm --dir artifacts/api-server exec esbuild src/quant-v4/topics/AdvancedMathematics/subtopics/Geometry/tests/cp001-exam-pattern-review.test.ts --bundle --platform=node --format=esm --outfile=dist/quant-v4/cp001-exam-review.mjs
+          node artifacts/api-server/dist/quant-v4/cp001-exam-review.mjs
       - name: Export review
         run: |
           pnpm --dir artifacts/api-server exec esbuild src/quant-v4/topics/AdvancedMathematics/subtopics/Geometry/source-remediation/wave13-review-export.ts --bundle --platform=node --format=esm --outfile=dist/quant-v4/w13-export.mjs
