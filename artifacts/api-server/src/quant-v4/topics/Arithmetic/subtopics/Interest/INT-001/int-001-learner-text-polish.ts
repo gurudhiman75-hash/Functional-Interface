@@ -4,6 +4,7 @@
  * so saved seeds still replay to the same question.
  */
 import { rewriteExamStem } from "./int-001-exam-stem-rewrites";
+import { cardStemToProse } from "./int-001-card-stem-prose";
 
 export type InterestPolishLanguage = "en" | "hi" | "pa";
 
@@ -171,7 +172,16 @@ export function polishInterestStem(stem: string, language: InterestPolishLanguag
   const clear = qlId && NEEDS_COMPOUND_STATEMENT.has(qlId) && !COMPOUND_MARK[language].test(rewritten)
     ? `${COMPOUND_SENTENCE[language]} ${rewritten}`
     : rewritten;
-  return rewriteExamStem(addDayCountNote(groupRupeeAmounts(unwrapPlainMathTokens(clear)), language), language, qlId);
+  const exam = rewriteExamStem(addDayCountNote(groupRupeeAmounts(unwrapPlainMathTokens(clear)), language), language, qlId);
+  const prose = cardStemToProse(exam, language, qlId);
+  return language === "en" ? fixEnglishArticles(prose) : prose;
+}
+
+/** "A investment", "An balance", "a outstanding balance": the frozen templates picked the article before the noun. */
+export function fixEnglishArticles(text: string): string {
+  return text
+    .replace(/\b([Aa]) (investment|outstanding|initial|original|amount|account|annual|equal|unknown)\b/gu, "$1n $2")
+    .replace(/\b([Aa])n (balance|sum|loan|deposit|principal|borrower|fund|financed)\b/gu, "$1 $2");
 }
 
 const THIRDS: Readonly<Record<string, string>> = { "33": "\\frac{1}{3}", "67": "\\frac{2}{3}", "17": "\\frac{1}{6}", "83": "\\frac{5}{6}" };
