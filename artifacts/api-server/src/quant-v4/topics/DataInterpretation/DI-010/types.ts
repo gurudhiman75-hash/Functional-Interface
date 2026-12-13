@@ -13,7 +13,11 @@ export type Di010TaskKind =
   | "ZERO_CLOSING_ENDPOINTS"
   | "RANGE_RATIO_FROM_POLYGON"
   | "GROUPED_MEAN_FROM_POLYGON"
-  | "MEDIAN_CLASS_FROM_POLYGON";
+  | "MEDIAN_CLASS_FROM_POLYGON"
+  | "BOUNDARY_TOTAL_FROM_POLYGON"
+  | "AVERAGE_FREQUENCY_PER_CLASS";
+
+export type Di010Language = "en" | "hi" | "pa";
 
 export type Di010Difficulty = "Easy" | "Medium" | "Hard";
 
@@ -34,7 +38,10 @@ export type Di010Class = Readonly<{
 
 export type Di010Stimulus = Readonly<{
   kind: "FREQUENCY_POLYGON";
+  contextId: string;
+  language: Di010Language;
   title: string;
+  description: string;
   instruction: string;
   classes: readonly Di010Class[];
   classWidth: number;
@@ -85,7 +92,7 @@ export type Di010QuestionSet = Readonly<{
   packageId: "DI-010";
   setId: string;
   seed: string;
-  language: "en";
+  language: Di010Language;
   examProfile: Di010ExamProfile;
   optionCount: 4;
   setDifficulty: "FREQUENCY_POLYGON_MIXED";
@@ -101,9 +108,9 @@ export type Di010QuestionSet = Readonly<{
     histogramSibling: "DI-009";
     statisticsSibling: "STAT-003";
     presentationAuthority: "DATA_INTERPRETATION_SHARED_VISUALS";
-    questionLogicVersion: "DI-010-QUESTION-LOGIC-P3";
+    questionLogicVersion: "DI-010-QUESTION-LOGIC-V4";
     setContractVersion: "DI-010-SET-CONTRACT-P2";
-    arithmeticAuthority: "EXACT_SOURCE_WITH_EXPLICIT_WHOLE_ROUNDING";
+    arithmeticAuthority: "EXACT_WHOLE_NUMBER_ANSWERS";
     reviewStatus: "UNREVIEWED";
     questionStudioDiscoverable: false;
     questionBankStatus: "NOT_STORED";
