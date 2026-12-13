@@ -1,7 +1,7 @@
 import {
-  generateVen001NumericalBatch,
-  isVen001NumericalRequest,
-} from "../../reasoning-v1/topics/Venn-Diagrams/VEN-001/ven-001-numerical.ts";
+  generateVen001ExamBatch,
+  isVen001ExamRequest,
+} from "../../reasoning-v1/topics/Venn-Diagrams/VEN-001/exam-v2/index.ts";
 import {
   OPS_QL_ENTRIES,
   OPS_QL_FREEZE_VERSION,
@@ -105,17 +105,7 @@ import {
 } from "../../reasoning-v1/topics/Syllogism/SYL-001/question-studio-integration";
 import {
   VEN_001_QUESTION_STUDIO_PACKAGE,
-  generateVen001QuestionStudioBatch,
-  isVen001QuestionStudioRequest,
 } from "../../reasoning-v1/topics/Venn-Diagrams/VEN-001/question-studio-integration.ts";
-import {
-  generateVen001NextCheckpointBatch,
-  isVen001NextCheckpointRequest,
-} from "../../reasoning-v1/topics/Venn-Diagrams/VEN-001/ven-001-next-checkpoints.ts";
-import {
-  generateVen001ShapeRegionBatch,
-  isVen001ShapeRegionRequest,
-} from "../../reasoning-v1/topics/Venn-Diagrams/VEN-001/ven-001-shape-regions.ts";
 
 import { applyReasoningControlledNovelMixV1 } from "../../reasoning-v1/shared/reasoning-novelty-live-mix-v1";
 
@@ -608,17 +598,8 @@ export const reasoningV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
         generationContext: { ...source.generationContext, engineId: "reasoning-v1" },
       };
     }
-    if (isVen001ShapeRegionRequest(request)) {
-      return generateVen001ShapeRegionBatch(request);
-    }
-    if (isVen001NumericalRequest(request)) {
-      return generateVen001NumericalBatch(request);
-    }
-    if (isVen001NextCheckpointRequest(request)) {
-      return generateVen001NextCheckpointBatch(request);
-    }
-    if (isVen001QuestionStudioRequest(request)) {
-      return generateVen001QuestionStudioBatch(request);
+    if (isVen001ExamRequest(request)) {
+      return generateVen001ExamBatch(request);
     }
     if (isSyl001QuestionStudioRequest(request)) {
       return generateSyl001QuestionStudioBatch(request);

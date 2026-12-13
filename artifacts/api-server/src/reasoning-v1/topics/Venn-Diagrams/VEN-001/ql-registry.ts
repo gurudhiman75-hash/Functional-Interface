@@ -59,6 +59,12 @@ export const VEN_001_PERMANENT_QLS = Object.freeze([
     operations: ["GEOMETRIC_REGION_COUNT"],
     checkpoints: ["VEN-CP011"],
   },
+  {
+    qlId: "VEN-QL-011",
+    learnerContract: "Use stated relations between Venn parts (k times, more than, less than) to find an unknown count.",
+    operations: ["CONDITIONAL_CASELET"],
+    checkpoints: ["VEN-CP012"],
+  },
 ] as const);
 
 export type Ven001PermanentQlId = (typeof VEN_001_PERMANENT_QLS)[number]["qlId"];
@@ -78,7 +84,7 @@ export const VEN_001_PERMANENT_QL_AUTHORITY = Object.freeze({
   authorityId: "VEN_001_PERMANENT_QL_REGISTRY_V1",
   chapterId: "VEN-001",
   permanentQlCount: VEN_001_PERMANENT_QLS.length,
-  nextPermanentQlId: "VEN-QL-011",
+  nextPermanentQlId: "VEN-QL-012",
   allocationRule: "LEARNER_CONTRACT_NOT_CHECKPOINT_COUNT",
   cp005Cp006MergedByContract: true,
   sourceState: "LIVE_GENERATOR_OPERATION_SURFACE",
