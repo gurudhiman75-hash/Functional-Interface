@@ -1,3 +1,5 @@
+import {editTrig} from "../trig-paper";
+import {trigMath} from "../trig-math";
 import {
   TRG_001_AUTHORITY_ALIGNED_IDS,
   authorityFamilyForTrg001Ql,
@@ -203,22 +205,6 @@ function sourceQuestion(qlId: string, seed: string, language: Trg001QuestionStud
   return generatePostFreezeRemediatedTrg001Question(qlId, seed);
 }
 
-function explanationText(question: any, language: Trg001QuestionStudioLanguage) {
-  const explanation = question.explanation ?? {};
-  const labels = language === "hi"
-    ? { rule: "मुख्य नियम", step: "चरण", shortcut: "शॉर्टकट", trap: "सामान्य गलती" }
-    : language === "pa"
-      ? { rule: "ਮੁੱਖ ਨਿਯਮ", step: "ਕਦਮ", shortcut: "ਸ਼ਾਰਟਕੱਟ", trap: "ਆਮ ਗਲਤੀ" }
-      : { rule: "Core rule", step: "Step", shortcut: "Shortcut", trap: "Common trap" };
-
-  return [
-    explanation.keyRule ? `${labels.rule}: ${explanation.keyRule}` : "",
-    ...(explanation.steps ?? []).map((step: any) => `${String(step.title ?? labels.step)}: ${String(step.body ?? "")}`),
-    explanation.shortcut ? `${labels.shortcut}: ${explanation.shortcut}` : "",
-    (explanation.traps ?? []).length ? `${labels.trap}: ${(explanation.traps ?? []).join(" ")}` : "",
-  ].filter(Boolean).join("\n\n");
-}
-
 function optionDisplay(option: any) {
   return String(option?.display ?? option?.text ?? option?.value ?? option?.label ?? option);
 }
@@ -232,20 +218,20 @@ function questionStudioPreview(
 ) {
   const source: any = sourceQuestion(qlId, seed, language);
   const cpId = cpForQlId(qlId);
-  const options = (source.options ?? []).map(optionDisplay);
+  const options = (source.options ?? []).map(optionDisplay).map(trigMath);
   const family = authorityFamilyForTrg001Ql(qlId);
-  const explanation = explanationText(source, language);
-  const localizedAnswer = source.localizedAnswerDisplay ?? options[source.correctIndex] ?? source.answer;
+  const paper = editTrig(qlId, source, language, optionDisplay(source.options[source.correctIndex]));
+  const explanation = paper.worked;
 
   return Object.freeze({
     id: `${qlId}:${language}:${seed}`,
     questionId: `${qlId}:${language}:${seed}`,
-    text: source.stem,
-    stem: source.stem,
+    text: paper.stem,
+    stem: paper.stem,
     options,
     correct: source.correctIndex,
     correctIndex: source.correctIndex,
-    answer: language === "en" ? source.answer : localizedAnswer,
+    answer: options[source.correctIndex],
     canonicalAnswer: source.exactAnswer ?? source.answer,
     answerModel: Object.freeze({
       kind: "single_choice",
@@ -253,7 +239,7 @@ function questionStudioPreview(
       correctOptionIndex: source.correctIndex,
     }),
     explanation,
-    packageExplanation: source.explanation,
+    packageExplanation: paper.explanation,
     section: "Quant",
     subject: "Quantitative Aptitude",
     topic: "Advanced Mathematics",

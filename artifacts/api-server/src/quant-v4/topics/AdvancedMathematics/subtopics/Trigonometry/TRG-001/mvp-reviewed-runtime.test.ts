@@ -79,7 +79,8 @@ for (const entry of TRG_001_MVP_REGISTRY) {
 for (const qlId of ["TRG-001-QL-103", "TRG-001-QL-104", "TRG-001-QL-107", "TRG-001-QL-108"]) {
   for (const seed of canonicalSeeds) {
     const question = generateReviewedTrg001MvpQuestion(qlId, seed);
-    assert(!/θ\s*=/.test(question.stem), `${qlId}: conjugate stem still leaks the standard angle.`);
+    // In “sec θ − tan θ = 2 − √3” the equality gives a ratio, not the angle.
+    assert(!/θ\s*=\s*[-+]?\d+(?:\.\d+)?\s*°|(?:^|[,;]|If)\s*θ\s*=/i.test(question.stem), `${qlId}: conjugate stem still leaks the standard angle.`);
   }
 }
 
