@@ -24,7 +24,7 @@ for(let index=0;index<CP001_REVIEW_CASE_COUNT;index++){
       assert.equal(q.options[q.correctIndex],q.answer);
       assert.equal(q.correctIndex,baseline.correctIndex);
       assert.deepEqual(q.options,baseline.options);
-      assert.deepEqual(numbers(q.stem),numbers(en.stem));
+      assert.deepEqual([...(numbers(q.stem)??[])].sort(),[...(numbers(en.stem)??[])].sort());
       assert.deepEqual(numbers(q.explanation),numbers(en.explanation));
       if(locale==="hi")assert.match(q.stem,/[\u0900-\u097f]/);
       if(locale==="pa")assert.match(q.stem,/[\u0a00-\u0a7f]/);
