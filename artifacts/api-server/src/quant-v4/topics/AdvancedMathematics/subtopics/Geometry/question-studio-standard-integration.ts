@@ -1,3 +1,4 @@
+import { generateGeoCp015StudioBatch, isGeoCp015Selector } from "./geo-cp015-exam-gap-runtime";
 import {
   GEO_PERMANENT_ENGLISH_RUNTIME_DEFINITIONS_V1,
   getGeometryPermanentEnglishRuntimeDefinitionV1,
@@ -434,6 +435,10 @@ export async function generateGeo001StandardQuestionStudioBatch(
     1000,
     Math.max(1, Math.floor(Number(request.count ?? 1) || 1)),
   );
+
+  if (isGeoCp015Selector(request.canonicalProblemId ?? request.cpId) || isGeoCp015Selector(request.questionLanguageId)) {
+    return generateGeoCp015StudioBatch(request);
+  }
 
   const explicitQlRaw = String(request.questionLanguageId ?? "").trim();
   const explicitQl = explicitQlRaw || undefined;
