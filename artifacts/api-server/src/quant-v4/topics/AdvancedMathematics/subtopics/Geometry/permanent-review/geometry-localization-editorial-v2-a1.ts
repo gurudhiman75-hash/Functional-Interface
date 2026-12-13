@@ -10,14 +10,14 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_A1 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "∠AOB and ∠COD are opposite angles formed by the same two intersecting lines.",
-          "hi": "∠AOB और ∠COD उन्हीं दो प्रतिच्छेदी रेखाओं से बने शीर्षाभिमुख कोण हैं।",
-          "pa": "∠AOB ਅਤੇ ∠COD ਉਹਨਾਂ ਹੀ ਦੋ ਕੱਟਦੀਆਂ ਰੇਖਾਵਾਂ ਨਾਲ ਬਣੇ ਵਿਰੁੱਧ ਕੋਣ ਹਨ।"
+          "sourceMasked": "∠AOB and ∠COD are vertically opposite angles.",
+          "hi": "∠AOB और ∠COD शीर्षाभिमुख कोण हैं।",
+          "pa": "∠AOB ਅਤੇ ∠COD ਸਿਖਰ ਸਨਮੁੱਖ ਕੋਣ ਹਨ।"
         },
         {
-          "sourceMasked": "Vertically opposite angles are equal, so ∠COD = {{0}}°.",
-          "hi": "शीर्षाभिमुख कोण बराबर होते हैं, इसलिए ∠COD = {{0}}°।",
-          "pa": "ਵਿਰੁੱਧ ਕੋਣ ਬਰਾਬਰ ਹੁੰਦੇ ਹਨ, ਇਸ ਲਈ ∠COD = {{0}}°।"
+          "sourceMasked": "Vertically opposite angles are equal. So ∠COD = {{0}}°.",
+          "hi": "शीर्षाभिमुख कोण बराबर होते हैं। इसलिए ∠COD = {{0}}°।",
+          "pa": "ਸਿਖਰ ਸਨਮੁੱਖ ਕੋਣ ਬਰਾਬਰ ਹੁੰਦੇ ਹਨ। ਇਸ ਲਈ ∠COD = {{0}}°।"
         }
       ]
     },
@@ -29,9 +29,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_A1 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "AOC is a straight line, so ∠AOB and ∠BOC form a linear pair and add to {{0}}°.",
-          "hi": "AOC एक सीधी रेखा है, इसलिए ∠AOB और ∠BOC एक रेखीय युग्म बनाते हैं और उनका योग {{0}}° होता है।",
-          "pa": "AOC ਇੱਕ ਸਿੱਧੀ ਰੇਖਾ ਹੈ, ਇਸ ਲਈ ∠AOB ਅਤੇ ∠BOC ਇੱਕ ਰੇਖੀ ਜੋੜਾ ਬਣਾਉਂਦੇ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਦਾ ਜੋੜ {{0}}° ਹੁੰਦਾ ਹੈ।"
+          "sourceMasked": "Angles on a straight line add up to {{0}}°.",
+          "hi": "सीधी रेखा पर बने आसन्न कोणों का योग {{0}}° होता है।",
+          "pa": "ਸਿੱਧੀ ਰੇਖਾ ਉੱਤੇ ਬਣੇ ਨਾਲ ਲੱਗਦੇ ਕੋਣਾਂ ਦਾ ਜੋੜ {{0}}° ਹੁੰਦਾ ਹੈ।"
         },
         {
           "sourceMasked": "Therefore ∠BOC = {{0}}° − {{1}}° = {{2}}°.",
