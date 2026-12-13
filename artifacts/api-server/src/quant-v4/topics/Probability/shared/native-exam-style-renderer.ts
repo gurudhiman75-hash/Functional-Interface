@@ -339,7 +339,7 @@ function renderCertaintyStem(source: ProbabilityQuestion, language: ProbabilityN
   if (language === "hi") {
     if (greater) condition = `${greater[1]} से बड़ा`;
     else if (less) condition = `${less[1]} से छोटा`;
-    else if (notExceeding) condition = `${notExceeding[1]} से अधिक न होने वाला`;
+    else if (notExceeding) condition = `${notExceeding[1]} या उससे छोटा`;
     else if (divisible) condition = `${divisible[1]} से विभाज्य`;
     else if (/^an? even integer$/u.test(label)) condition = "सम";
     else if (/^an? odd integer$/u.test(label)) condition = "विषम";
@@ -350,9 +350,9 @@ function renderCertaintyStem(source: ProbabilityQuestion, language: ProbabilityN
   }
   if (greater) condition = `${greater[1]} ਤੋਂ ਵੱਡਾ`;
   else if (less) condition = `${less[1]} ਤੋਂ ਛੋਟਾ`;
-  else if (notExceeding) condition = `${notExceeding[1]} ਤੋਂ ਵੱਧ ਨਾ ਹੋਣ ਵਾਲਾ`;
+  else if (notExceeding) condition = `${notExceeding[1]} ਜਾਂ ਉਸ ਤੋਂ ਛੋਟਾ`;
   else if (divisible) condition = `${divisible[1]} ਨਾਲ ਭਾਗਯੋਗ`;
-  else if (/^an? even integer$/u.test(label)) condition = "ਜੋੜੀ";
+  else if (/^an? even integer$/u.test(label)) condition = "ਜਿਸਤ";
   else if (/^an? odd integer$/u.test(label)) condition = "ਬੇਜੋੜ";
   else if (/^an? prime integer$/u.test(label)) condition = "ਅਭਾਜ";
   else if (/^an? composite integer$/u.test(label)) condition = "ਸੰਯੁਕਤ";

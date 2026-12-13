@@ -177,7 +177,7 @@ function renderCertainPossibleExplanation(parameters: GeneratedParameters, solve
   if (state === "IMPOSSIBLE") {
     return [`No integer from 1 to ${total} satisfies the condition.`, `So the probability is 0/${total} = ${solved.exactDisplay}.`];
   }
-  return [`The required integers are the ${favourable} even numbers in the range.`, probabilityCalculation(favourable, total, solved.exactDisplay)];
+  return [`The even integers run from 2 to ${2 * favourable} in steps of 2, giving ${favourable} outcomes.`, probabilityCalculation(favourable, total, solved.exactDisplay)];
 }
 
 export function renderProbabilityExplanation(

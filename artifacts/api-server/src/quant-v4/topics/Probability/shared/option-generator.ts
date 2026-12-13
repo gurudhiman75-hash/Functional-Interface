@@ -20,6 +20,20 @@ export function generateProbabilityOptions(entry: ProbabilityTaskRegistryEntry, 
 
   if (solved.answer.kind === "COUNT") {
     const value = solved.answer.exact;
+    if (entry.cpId === "PRB-CP-001") {
+      const total = BigInt(parameters.total as number);
+      const favourable = BigInt(parameters.favourable as number);
+      const fraction = rational(favourable, total);
+      if (entry.solveMode === "findTotalOutcomeCount") {
+        addCount(total - favourable, "USED_REMAINING_COUNT");
+        addCount(favourable + total, "ADDED_FAVOURABLE_TWICE");
+        addCount(favourable * fraction.denominator, "IGNORED_NUMERATOR");
+      } else {
+        addCount(total - favourable, "USED_COMPLEMENT_COUNT");
+        addCount(total / fraction.denominator, "COUNTED_ONE_PART");
+        addCount(fraction.numerator, "USED_NUMERATOR_AS_COUNT");
+      }
+    }
     addCount(value + 1n, "OFF_BY_ONE_HIGH");
     if (value > 0n) addCount(value - 1n, "OFF_BY_ONE_LOW");
     addCount(value + 2n, "OFF_BY_TWO_HIGH");
@@ -29,6 +43,17 @@ export function generateProbabilityOptions(entry: ProbabilityTaskRegistryEntry, 
     if (typeof parameters.probabilityNumerator === "number") addCount(BigInt(parameters.probabilityNumerator), "USED_NUMERATOR_AS_COUNT");
   } else if (solved.answer.kind === "PROBABILITY") {
     const exact = solved.answer.exact;
+    if (entry.solveMode === "findProbabilityFromSimpleFrequencyTable") {
+      const colours = ["red", "blue", "green"];
+      const total = colours.reduce((sum, key) => sum + Number(parameters[key]), 0);
+      const target = Number(parameters[String(parameters.target)]);
+      for (const key of colours) {
+        if (key === parameters.target) continue;
+        const other = Number(parameters[key]);
+        addProbability(other, total, "USE_WRONG_CATEGORY");
+        addProbability(target, total - other, "OMIT_CATEGORY_FROM_TOTAL");
+      }
+    }
     add({ kind: "PROBABILITY", exact: complementRational(exact), preferredDisplay: "FRACTION" }, "USED_COMPLEMENT");
     addProbability(exact.numerator + 1n, exact.denominator, "ONE_EXTRA_FAVOURABLE");
     if (exact.numerator > 0n) addProbability(exact.numerator - 1n, exact.denominator, "ONE_FEWER_FAVOURABLE");

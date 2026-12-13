@@ -159,7 +159,7 @@ export function renderStudentFacingStem(entry: ProbabilityTaskRegistryEntry, p: 
     case "findTotalOutcomeCount":
       return tidy(reverseTotalStem(p));
     case "identifyImpossibleCertainOrPossibleEvent":
-      return tidy(`An integer is selected at random from 1 to ${num(p, "n")}. What is the probability that it is ${text(p, "eventLabel", eventName(event))}?`);
+      return tidy(`An integer is selected at random from 1 to ${num(p, "n")}. What is the probability of selecting ${text(p, "eventLabel", eventName(event))}?`);
     case "findProbabilityFromSimpleFrequencyTable":
       return tidy(`A bag contains ${red} red, ${blue} blue and ${num(p, "green")} green balls. One ball is drawn at random. What is the probability of drawing a ${text(p, "target", "red")} ball?`);
     case "findComplementProbability": {

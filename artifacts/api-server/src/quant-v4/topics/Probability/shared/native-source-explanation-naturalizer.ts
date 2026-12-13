@@ -56,6 +56,37 @@ export function naturalizeProbabilityExplanationBody(
 ): string | null {
   let m: RegExpMatchArray | null;
 
+  if (value === "Divide the known count by its probability to find the total.") {
+    return pick(language, "कुल संख्या निकालने के लिए दी गई संख्या को उसकी प्रायिकता से भाग दें।", "ਕੁੱਲ ਗਿਣਤੀ ਕੱਢਣ ਲਈ ਦਿੱਤੀ ਗਿਣਤੀ ਨੂੰ ਉਸ ਦੀ ਸੰਭਾਵਨਾ ਨਾਲ ਭਾਗ ਦਿਓ।");
+  }
+  if (value === "Multiply the total by the probability of the event to count the favourable outcomes.") {
+    return pick(language, "अनुकूल परिणामों की संख्या निकालने के लिए कुल संख्या को घटना की प्रायिकता से गुणा करें।", "ਅਨੁਕੂਲ ਨਤੀਜਿਆਂ ਦੀ ਗਿਣਤੀ ਕੱਢਣ ਲਈ ਕੁੱਲ ਗਿਣਤੀ ਨੂੰ ਘਟਨਾ ਦੀ ਸੰਭਾਵਨਾ ਨਾਲ ਗੁਣਾ ਕਰੋ।");
+  }
+  if (value === "Add the three counts, then divide the count for the requested colour by this total.") {
+    return pick(language, "तीनों रंगों की संख्याएँ जोड़ें। फिर पूछे गए रंग की वस्तुओं की संख्या को इस योग से भाग दें।", "ਤਿੰਨਾਂ ਰੰਗਾਂ ਦੀਆਂ ਵਸਤੂਆਂ ਦੀ ਗਿਣਤੀ ਜੋੜੋ। ਫਿਰ ਪੁੱਛੇ ਗਏ ਰੰਗ ਦੀਆਂ ਵਸਤੂਆਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਇਸ ਜੋੜ ਨਾਲ ਭਾਗ ਦਿਓ।");
+  }
+  if (value === "Count the integers that meet the condition and divide by the number of integers in the range.") {
+    return pick(language, "शर्त पूरी करने वाले पूर्णांकों को गिनें और उनकी संख्या को कुल पूर्णांकों की संख्या से भाग दें।", "ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਵਾਲੇ ਪੂਰਨ ਅੰਕ ਗਿਣੋ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਪੂਰਨ ਅੰਕਾਂ ਦੀ ਕੁੱਲ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।");
+  }
+  if (value === "Each item is equally likely to be selected. Divide the number of matching items by the total.") {
+    return pick(language, "हर वस्तु के चुने जाने की संभावना समान है। शर्त पूरी करने वाली वस्तुओं की संख्या को कुल संख्या से भाग दें।", "ਹਰ ਵਸਤੂ ਦੇ ਚੁਣੇ ਜਾਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਵਾਲੀਆਂ ਵਸਤੂਆਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਕੁੱਲ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।");
+  }
+
+  m = value.match(/^(Every|No) integer from 1 to (\d+) satisfies the condition\.$/u);
+  if (m) {
+    const limit = m[2];
+    return m[1] === "Every"
+      ? pick(language, `1 से ${limit} तक सभी पूर्णांक दी गई शर्त पूरी करते हैं।`, `1 ਤੋਂ ${limit} ਤੱਕ ਸਾਰੇ ਪੂਰਨ ਅੰਕ ਦਿੱਤੀ ਸ਼ਰਤ ਪੂਰੀ ਕਰਦੇ ਹਨ।`)
+      : pick(language, `1 से ${limit} तक कोई भी पूर्णांक दी गई शर्त पूरी नहीं करता।`, `1 ਤੋਂ ${limit} ਤੱਕ ਕੋਈ ਵੀ ਪੂਰਨ ਅੰਕ ਦਿੱਤੀ ਸ਼ਰਤ ਪੂਰੀ ਨਹੀਂ ਕਰਦਾ।`);
+  }
+  m = value.match(/^The even integers run from 2 to (\d+) in steps of 2, giving (\d+) outcomes\.$/u);
+  if (m) {
+    return pick(language,
+      `2 से ${m[1]} तक 2 के अंतर से गिनने पर ${m[2]} सम संख्याएँ मिलती हैं।`,
+      `2 ਤੋਂ ${m[1]} ਤੱਕ 2 ਦੇ ਫ਼ਰਕ ਨਾਲ ਗਿਣਨ ਤੇ ${m[2]} ਜਿਸਤ ਸੰਖਿਆਵਾਂ ਮਿਲਦੀਆਂ ਹਨ।`,
+    );
+  }
+
   m = value.match(/^The (box|pouch) contains (\d+) (pens|coloured stones) altogether: (\d+) red, (\d+) blue and (\d+) green\.$/u);
   if (m) {
     const containerHi = m[1] === "box" ? "बॉक्स" : "पाउच";
@@ -405,8 +436,8 @@ export function naturalizeProbabilityExplanationBody(
     const hiTotal = { tickets: "टिकटों", bulbs: "बल्बों", candidates: "अभ्यर्थियों", employees: "कर्मचारियों", balls: "गेंदों", applications: "आवेदनों", "coloured stones": "रंगीन पत्थरों" }[m[4]];
     const paTotal = { tickets: "ਟਿਕਟਾਂ", bulbs: "ਬਲਬਾਂ", candidates: "ਉਮੀਦਵਾਰਾਂ", employees: "ਕਰਮਚਾਰੀਆਂ", balls: "ਗੇਂਦਾਂ", applications: "ਅਰਜ਼ੀਆਂ", "coloured stones": "ਰੰਗੀਨ ਪੱਥਰਾਂ" }[m[4]];
     return language === "hi"
-      ? `कुल ${m[3]} ${hiTotal} में ${hiSubject} का भाग ${m[2]} है।`
-      : `ਕੁੱਲ ${m[3]} ${paTotal} ਵਿੱਚ ${paSubject} ਦਾ ਹਿੱਸਾ ${m[2]} ਹੈ।`;
+      ? `कुल ${m[3]} ${hiTotal} में से ${m[2]} भाग ${hiSubject} हैं।`
+      : `ਕੁੱਲ ${m[3]} ${paTotal} ਵਿੱਚੋਂ ${m[2]} ਹਿੱਸਾ ${paSubject} ਹਨ।`;
   }
 
   m = value.match(/^(Female|Male) employees make up (.+) of all (\d+) employees\.$/u);
