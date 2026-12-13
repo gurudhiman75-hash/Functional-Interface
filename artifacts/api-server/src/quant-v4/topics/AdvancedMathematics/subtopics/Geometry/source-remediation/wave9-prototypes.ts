@@ -1,3 +1,4 @@
+import { parallelPoints } from "../GEO-001/GEO-CP-002/parallel-points";
 import {
   angle,
   rational,
@@ -45,13 +46,9 @@ function aroundPointDiagram(): GeoDiagramModel {
   };
 }
 
-function alternateInteriorDiagram(givenLabel: string): GeoDiagramModel {
+function alternateInteriorDiagram(given: number): GeoDiagramModel {
   return {
-    points: [
-      { id: "A", label: "A", x: 20, y: 45 }, { id: "P", label: "P", x: 88, y: 45 }, { id: "B", label: "B", x: 205, y: 45 },
-      { id: "C", label: "C", x: 20, y: 135 }, { id: "Q", label: "Q", x: 151, y: 135 }, { id: "D", label: "D", x: 215, y: 135 },
-      { id: "E", label: "E", x: 60, y: 5 }, { id: "F", label: "F", x: 185, y: 182 },
-    ],
+    points: parallelPoints(given),
     segments: [
       { id: "AB", fromPointId: "A", toPointId: "B" },
       { id: "CD", fromPointId: "C", toPointId: "D" },
@@ -59,7 +56,7 @@ function alternateInteriorDiagram(givenLabel: string): GeoDiagramModel {
     ],
     circles: [],
     angleMarks: [
-      { id: "given-alt", firstPointId: "B", vertexPointId: "P", secondPointId: "Q", label: givenLabel },
+      { id: "given-alt", firstPointId: "B", vertexPointId: "P", secondPointId: "Q", label: `${given}°` },
       { id: "target-alt", firstPointId: "P", vertexPointId: "Q", secondPointId: "C", label: "x" },
     ],
     rightAngleMarks: [], equalLengthMarks: [],
@@ -96,7 +93,7 @@ function generateAroundPoint(seed: string): GapWave9Question {
     stem,
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      "Angles around a point make one complete turn, so their total is 360°.",
+      "The sum of angles around a point is 360°.",
       "The three angles are equal, so each is 360° ÷ 3 = 120°.",
     ]),
     theoremTrace,
@@ -111,9 +108,9 @@ function generateAroundPoint(seed: string): GapWave9Question {
 
 function generateAlternateInterior(seed: string): GapWave9Question {
   const variants = [
-    { value: 115, stem: "Two parallel lines AB and CD are cut by transversal EF at P and Q. If one alternate interior angle is 115°, find the alternate interior angle on the opposite side of the transversal." },
-    { value: 72, stem: "AB ∥ CD and EF is a transversal meeting them at P and Q. An alternate interior angle at P is 72°. What is its alternate interior partner at Q?" },
-    { value: 38, stem: "A transversal crosses two parallel lines. One of a pair of alternate interior angles measures 38°. Find the other angle in that pair." },
+    { value: 115, stem: "EF intersects parallel lines AB and CD at P and Q respectively. Given ∠BPQ = 115°, find ∠PQC." },
+    { value: 72, stem: "AB ∥ CD. EF cuts AB at P and CD at Q. If ∠BPQ = 72°, find ∠PQC." },
+    { value: 38, stem: "In the figure, AB ∥ CD and ∠BPQ = 38°. What is the value of ∠PQC?" },
   ] as const;
   const variant = variants[variantIndex(seed, variants.length)];
   const clueIds = ["TWO_LINES_PARALLEL", "COMMON_TRANSVERSAL", "ONE_ALTERNATE_INTERIOR_ANGLE_GIVEN", "TARGET_OTHER_ALTERNATE_INTERIOR_ANGLE"] as const;
@@ -124,7 +121,7 @@ function generateAlternateInterior(seed: string): GapWave9Question {
   const supplement = 180 - variant.value;
   const optionSet = buildOptions(expected, [
     { text: `${supplement}°`, misconceptionId: "TREATED_ALTERNATE_AS_COINTERIOR", rationale: `Uses the supplementary co-interior relation and calculates 180° − ${variant.value}° = ${supplement}°.` },
-    { text: `${variant.value / 2}°`, misconceptionId: "HALVED_ALTERNATE_INTERIOR_ANGLE", rationale: "Halves the given angle even though alternate interior angles are equal, not in a 2:1 relation." },
+    { text: `${Math.abs(90 - variant.value)}°`, misconceptionId: "DISTANCE_FROM_RIGHT_ANGLE", rationale: "Finds the difference from a right angle." },
     { text: "90°", misconceptionId: "ASSUMED_TRANSVERSAL_PERPENDICULAR", rationale: "Assumes the transversal is perpendicular to the parallel lines although no right-angle condition is given." },
   ], seed);
   return finalizeGapWave9Question({
@@ -138,8 +135,8 @@ function generateAlternateInterior(seed: string): GapWave9Question {
     stem: variant.stem,
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      "The two lines are explicitly parallel and the third line is a transversal.",
-      `Alternate interior angles between parallel lines are equal, so the target angle is ${variant.value}°.` ,
+      "∠BPQ and ∠PQC are between the parallel lines. One is on each side of EF.",
+      `That makes them alternate interior angles. Since AB ∥ CD, ∠PQC = ∠BPQ = ${variant.value}°.` ,
     ]),
     theoremTrace,
     proofEvents,
@@ -147,7 +144,7 @@ function generateAlternateInterior(seed: string): GapWave9Question {
     minimalityProof: proveClueMinimality(clueIds, solve, expected),
     independentVerifierResult: wave9Verifier("INDEPENDENT_DEFINITION_CHECK", variant.value > 0 && variant.value < 180, ["the given angle is a valid interior angle", "alternate-interior equality preserves its exact measure"]),
     diagramDisposition: "REQUIRED_STEM_DIAGRAM",
-    diagramModel: alternateInteriorDiagram(`${variant.value}°`),
+    diagramModel: alternateInteriorDiagram(variant.value),
   });
 }
 
@@ -191,8 +188,8 @@ function generateTriangleIntegerCount(seed: string): GapWave9Question {
     stem: variant.stem,
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      `The third side must satisfy |${variant.b} − ${variant.a}| < x < ${variant.a} + ${variant.b}, so ${lower} < x < ${upper}.`,
-      `The integers strictly inside that interval are ${lower + 1} through ${upper - 1}, giving ${variant.target} possible values.` ,
+      `The third side must be greater than the difference, ${variant.b} − ${variant.a} = ${lower}, and less than the sum, ${variant.b} + ${variant.a} = ${upper}.`,
+      `The first possible integer is ${lower + 1} and the last is ${upper - 1}. Count both ends. ${upper - 1} − ${lower + 1} + 1 = ${variant.target} possible lengths.` ,
     ]),
     theoremTrace,
     displayedClueIds: clueIds,
@@ -204,9 +201,9 @@ function generateTriangleIntegerCount(seed: string): GapWave9Question {
 
 function generateTriangleInequalityClaim(seed: string): GapWave9Question {
   const stems = [
-    "Which statement is always true for the side lengths of a non-degenerate triangle?",
-    "Select the universally valid triangle-inequality statement.",
-    "For any ordinary triangle with positive side lengths, which claim must hold?",
+    "Which of the following holds for every triangle?",
+    "Which statement about the sides of a triangle is always true?",
+    "Which condition must the three sides of every triangle satisfy?",
   ] as const;
   const stem = stems[variantIndex(seed, stems.length)];
   const clueIds = ["NON_DEGENERATE_TRIANGLE", "POSITIVE_SIDE_LENGTHS", "TARGET_UNIVERSAL_SIDE_CLAIM"] as const;
@@ -216,7 +213,7 @@ function generateTriangleInequalityClaim(seed: string): GapWave9Question {
   const optionSet = buildOptions(expected, [
     { text: "The sum of two sides may equal the third side.", misconceptionId: "ALLOWED_DEGENERATE_TRIANGLE", rationale: "Equality collapses the triangle into a straight segment, so it does not describe a non-degenerate triangle." },
     { text: "The sum of any two sides is always less than the third side.", misconceptionId: "REVERSED_TRIANGLE_INEQUALITY", rationale: "Reverses the strict triangle inequality and would make ordinary triangle construction impossible." },
-    { text: "The longest side is always equal to the sum of the other two sides.", misconceptionId: "USED_STRAIGHT_LINE_BOUNDARY", rationale: "Uses the degenerate boundary case as though it were a property of every valid triangle." },
+    { text: "The longest side is always twice the shortest side.", misconceptionId: "ASSUMED_FIXED_SIDE_RATIO", rationale: "Assumes a fixed ratio between the longest and shortest sides." },
   ], seed);
   return finalizeGapWave9Question({
     cpId: "GEO-CP-003",
@@ -229,7 +226,7 @@ function generateTriangleInequalityClaim(seed: string): GapWave9Question {
     stem,
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      "A non-degenerate triangle must satisfy the strict triangle inequality for every pair of sides.",
+      "Imagine joining two sticks at opposite ends of a third stick. If their lengths add up to exactly the third length, they can meet only in a straight line. If the sum is smaller, they cannot meet.",
       "Therefore the sum of any two sides is always greater than the remaining side.",
     ]),
     theoremTrace,

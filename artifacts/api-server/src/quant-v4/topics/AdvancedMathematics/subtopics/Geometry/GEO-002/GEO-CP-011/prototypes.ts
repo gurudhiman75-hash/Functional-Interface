@@ -92,7 +92,7 @@ function generateCentralFromInscribed(seed: string): Phase4PrototypeQuestion {
   ], seed);
   return finalizePhase4Question({
     cpId: CP_ID, temporaryPrototypeId: "GEO-TMP-CP011-CENTRAL-FROM-INSCRIBED-V1", solveMode: "findCentralAngleFromInscribed", difficulty: "Easy", seed,
-    stem: "A, B and P lie on a circle with centre O. ∠APB = 45°, and both ∠APB and ∠AOB subtend arc AB. Find ∠AOB.",
+    stem: "A and B lie on a circle with centre O. P lies on the major arc AB. If ∠APB = 45°, find ∠AOB.",
     ...options,
     explanation: buildExplanation(theoremTrace, [
       "The angle subtended by an arc at the centre is twice the angle subtended by the same arc at the circumference.",
@@ -126,11 +126,11 @@ function generateCyclicOpposite(seed: string): Phase4PrototypeQuestion {
   const options = buildOptions(expected, [
     { text: "110°", misconceptionId: "CYCLIC_OPPOSITE_EQUAL", rationale: "Treats opposite cyclic angles as equal instead of supplementary." },
     { text: "55°", misconceptionId: "HALVED_CYCLIC_ANGLE", rationale: "Halves the known angle without a valid theorem." },
-    { text: "250°", misconceptionId: "SUBTRACTED_FROM_360", rationale: "Uses a full-turn subtraction instead of the cyclic supplementary relation." },
+    { text: "140°", misconceptionId: "DOUBLED_OPPOSITE", rationale: "Doubles the opposite angle as if it were a central angle." },
   ], seed);
   return finalizePhase4Question({
     cpId: CP_ID, temporaryPrototypeId: "GEO-TMP-CP011-CYCLIC-OPPOSITE-V1", solveMode: "findOppositeCyclicAngle", difficulty: "Easy", seed,
-    stem: "ABCD is a cyclic quadrilateral. If ∠DAB = 110°, find the opposite angle ∠BCD.",
+    stem: "In cyclic quadrilateral ABCD, ∠DAB = 110°. Find ∠BCD.",
     ...options,
     explanation: buildExplanation(theoremTrace, [
       "Opposite angles of a cyclic quadrilateral add to 180°.",

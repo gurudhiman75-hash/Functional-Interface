@@ -10,9 +10,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_D1 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "For two chords intersecting inside a circle, the products of the two chord parts are equal: PA × PB = PC × PD.",
-          "hi": "वृत्त के भीतर प्रतिच्छेद करती दो जीवाओं के खंडों के गुणनफल बराबर होते हैं: PA × PB = PC × PD।",
-          "pa": "ਵਰਤੁਲ ਦੇ ਅੰਦਰ ਇੱਕ-ਦੂਜੇ ਨੂੰ ਕੱਟਦੀਆਂ ਦੋ ਜੀਵਾਵਾਂ ਦੇ ਖੰਡਾਂ ਦੇ ਗੁਣਨਫਲ ਬਰਾਬਰ ਹੁੰਦੇ ਹਨ: PA × PB = PC × PD।"
+          "sourceMasked": "Pair the two parts of each chord. Multiply the lengths on AB and do the same on CD. The products are equal. PA × PB = PC × PD.",
+          "hi": "हर जीवा के दोनों हिस्सों की लंबाइयाँ आपस में गुणा करें। दोनों जीवाओं के लिए गुणनफल बराबर है। PA × PB = PC × PD.",
+          "pa": "ਹਰ ਜੀਵਾ ਦੇ ਦੋਵਾਂ ਹਿੱਸਿਆਂ ਦੀਆਂ ਲੰਬਾਈਆਂ ਆਪਸ ਵਿੱਚ ਗੁਣਾ ਕਰੋ। ਦੋਵਾਂ ਜੀਵਾਵਾਂ ਲਈ ਗੁਣਨਫਲ ਬਰਾਬਰ ਹੈ। PA × PB = PC × PD."
         },
         {
           "sourceMasked": "So {{0}} × {{1}} = {{2}} × PD, giving PD = {{3}}/{{4}} = {{5}} cm.",
@@ -29,33 +29,33 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_D1 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "For two secants from the same external point, external part × whole secant is equal for both secants.",
-          "hi": "एक ही बाह्य बिंदु से खींची दो छेदकों के लिए बाह्य भाग × पूरी छेदक दोनों छेदकों में बराबर होता है।",
-          "pa": "ਇੱਕੋ ਬਾਹਰੀ ਬਿੰਦੂ ਤੋਂ ਖਿੱਚੀਆਂ ਦੋ ਛੇਦਕਾਂ ਲਈ ਬਾਹਰੀ ਭਾਗ × ਪੂਰੀ ਛੇਦਕ ਦੋਵੇਂ ਛੇਦਕਾਂ ਵਿੱਚ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ।"
+          "sourceMasked": "PA and PC are the outside parts. PB and PD are the full lengths. Multiply each outside part by its full length.",
+          "hi": "PA और PC बाहरी हिस्से हैं। PB और PD पूरी लंबाइयाँ हैं। हर बाहरी हिस्से को उसी की पूरी लंबाई से गुणा करें।",
+          "pa": "PA ਤੇ PC ਬਾਹਰਲੇ ਹਿੱਸੇ ਹਨ। PB ਤੇ PD ਪੂਰੀਆਂ ਲੰਬਾਈਆਂ ਹਨ। ਹਰ ਬਾਹਰਲੇ ਹਿੱਸੇ ਨੂੰ ਉਸ ਦੀ ਪੂਰੀ ਲੰਬਾਈ ਨਾਲ ਗੁਣਾ ਕਰੋ।"
         },
         {
-          "sourceMasked": "Thus PA × PB = PC × PD, so {{0}} × {{1}} = {{2}} × PD and PD = {{3}} cm.",
-          "hi": "अतः PA × PB = PC × PD, इसलिए {{0}} × {{1}} = {{2}} × PD और PD = {{3}} cm।",
-          "pa": "ਇਸ ਲਈ PA × PB = PC × PD, ਇਸ ਕਰਕੇ {{0}} × {{1}} = {{2}} × PD ਅਤੇ PD = {{3}} cm।"
+          "sourceMasked": "The products are equal. PA × PB = PC × PD. PD = ({{0}} × {{1}}) ÷ {{2}} = {{3}} cm.",
+          "hi": "दोनों गुणनफल बराबर हैं। PA × PB = PC × PD. PD = ({{0}} × {{1}}) ÷ {{2}} = {{3}} cm.",
+          "pa": "ਦੋਵੇਂ ਗੁਣਨਫਲ ਬਰਾਬਰ ਹਨ। PA × PB = PC × PD. PD = ({{0}} × {{1}}) ÷ {{2}} = {{3}} cm."
         }
       ]
     },
   "GEO-TMP-GAP-W12-CP013-REVERSE-UNKNOWN-EXTERNAL-SECANT-V1": {
       "question": {
-        "sourceMasked": "Two secants from external point P meet the same circle. On the first secant, the internal chord portion is {{0}} cm and the external part x is unknown, so the whole first secant is x + {{1}}. On the second secant, the external part is {{2}} cm and the internal chord portion is {{3}} cm. Find x.",
-        "hi": "बाह्य बिंदु P से दो छेदक एक ही वृत्त को काटते हैं। पहली छेदक का आंतरिक जीवा-भाग {{0}} cm है और बाह्य भाग x अज्ञात है, इसलिए पूरी पहली छेदक x + {{1}} है। दूसरी छेदक का बाह्य भाग {{2}} cm और आंतरिक जीवा-भाग {{3}} cm है। x ज्ञात कीजिए।",
-        "pa": "ਬਾਹਰੀ ਬਿੰਦੂ P ਤੋਂ ਦੋ ਛੇਦਕ ਇੱਕੋ ਵਰਤੁਲ ਨੂੰ ਕੱਟਦੇ ਹਨ। ਪਹਿਲੀ ਛੇਦਕ ਦਾ ਅੰਦਰੂਨੀ ਜੀਵਾ-ਭਾਗ {{0}} cm ਹੈ ਅਤੇ ਬਾਹਰੀ ਭਾਗ x ਅਣਜਾਣ ਹੈ, ਇਸ ਲਈ ਪੂਰੀ ਪਹਿਲੀ ਛੇਦਕ x + {{1}} ਹੈ। ਦੂਜੀ ਛੇਦਕ ਦਾ ਬਾਹਰੀ ਭਾਗ {{2}} cm ਅਤੇ ਅੰਦਰੂਨੀ ਜੀਵਾ-ਭਾਗ {{3}} cm ਹੈ। x ਪਤਾ ਕਰੋ।"
+        "sourceMasked": "Two secants are drawn from P outside a circle. The first has x cm outside and {{0}} cm inside the circle. The second has {{1}} cm outside and {{2}} cm inside. Find x.",
+        "hi": "वृत्त के बाहर बिंदु P से दो छेदक खींचे गए हैं। पहले का बाहरी भाग x cm और अंदर का भाग {{0}} cm है। दूसरे का बाहरी भाग {{1}} cm और अंदर का भाग {{2}} cm है। x ज्ञात कीजिए।",
+        "pa": "ਚੱਕਰ ਤੋਂ ਬਾਹਰ ਬਿੰਦੂ P ਤੋਂ ਦੋ ਛੇਦਕ ਖਿੱਚੇ ਗਏ ਹਨ। ਪਹਿਲੇ ਦਾ ਬਾਹਰਲਾ ਹਿੱਸਾ x cm ਤੇ ਅੰਦਰਲਾ ਹਿੱਸਾ {{0}} cm ਹੈ। ਦੂਜੇ ਦਾ ਬਾਹਰਲਾ ਹਿੱਸਾ {{1}} cm ਤੇ ਅੰਦਰਲਾ ਹਿੱਸਾ {{2}} cm ਹੈ। x ਪਤਾ ਕਰੋ।"
       },
       "explanations": [
         {
-          "sourceMasked": "The second whole secant is {{0}}+{{1}}={{2}} cm, so its power product is {{3}}×{{4}}={{5}}.",
-          "hi": "दूसरी पूरी छेदक = {{0}}+{{1}}={{2}} cm, इसलिए उसका शक्ति-गुणनफल {{3}}×{{4}}={{5}} है।",
-          "pa": "ਦੂਜੀ ਪੂਰੀ ਛੇਦਕ = {{0}}+{{1}}={{2}} cm, ਇਸ ਲਈ ਉਸਦਾ ਸ਼ਕਤੀ-ਗੁਣਨਫਲ {{3}}×{{4}}={{5}} ਹੈ।"
+          "sourceMasked": "For the second secant, multiply the outside length by the full length. {{0}} × ({{1}} + {{2}}) = {{3}}.",
+          "hi": "दूसरे छेदक के बाहरी भाग को पूरी लंबाई से गुणा करें। {{0}} × ({{1}} + {{2}}) = {{3}}.",
+          "pa": "ਦੂਜੇ ਛੇਦਕ ਦੇ ਬਾਹਰਲੇ ਹਿੱਸੇ ਨੂੰ ਪੂਰੀ ਲੰਬਾਈ ਨਾਲ ਗੁਣਾ ਕਰੋ। {{0}} × ({{1}} + {{2}}) = {{3}}."
         },
         {
-          "sourceMasked": "For the first secant, external × whole gives x(x+{{0}})={{1}}. The positive length root is x={{2}} cm.",
-          "hi": "पहली छेदक के लिए बाह्य भाग × पूरी छेदक से x(x+{{0}})={{1}}। धनात्मक लंबाई वाला मूल x={{2}} cm है।",
-          "pa": "ਪਹਿਲੀ ਛੇਦਕ ਲਈ ਬਾਹਰੀ ਭਾਗ × ਪੂਰੀ ਛੇਦਕ ਤੋਂ x(x+{{0}})={{1}}। ਧਨਾਤਮਕ ਲੰਬਾਈ ਵਾਲਾ ਮੂਲ x={{2}} cm ਹੈ।"
+          "sourceMasked": "The first secant gives the same product. x(x + {{0}}) = {{1}} = {{2}} × {{3}}. x = {{4}} cm.",
+          "hi": "पहले छेदक के लिए भी यही गुणनफल मिलेगा। x(x + {{0}}) = {{1}} = {{2}} × {{3}}. x = {{4}} cm.",
+          "pa": "ਪਹਿਲੇ ਛੇਦਕ ਲਈ ਵੀ ਇਹੀ ਗੁਣਨਫਲ ਮਿਲੇਗਾ। x(x + {{0}}) = {{1}} = {{2}} × {{3}}. x = {{4}} cm."
         }
       ]
     },
@@ -72,9 +72,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_D1 = Object.freeze(
           "pa": "ਇੱਕੋ ਬਾਹਰੀ ਬਿੰਦੂ ਤੋਂ ਸਪਰਸ਼ ਰੇਖਾ ਅਤੇ ਛੇਦਕ ਲਈ PT² = PA × PB, ਜਿੱਥੇ PB ਪੂਰੀ ਛੇਦਕ ਹੈ।"
         },
         {
-          "sourceMasked": "So PT² = {{0}} × {{1}} = {{2}}. Since PT is a positive length, PT = {{3}} cm.",
-          "hi": "अतः PT² = {{0}} × {{1}} = {{2}}। PT धनात्मक लंबाई है, इसलिए PT = {{3}} cm।",
-          "pa": "ਇਸ ਲਈ PT² = {{0}} × {{1}} = {{2}}। PT ਧਨਾਤਮਕ ਲੰਬਾਈ ਹੈ, ਇਸ ਲਈ PT = {{3}} cm।"
+          "sourceMasked": "Take the positive square root because PT is a length. PT = √({{0}} × {{1}}) = √{{2}} = {{3}} cm.",
+          "hi": "PT एक लंबाई है, इसलिए धनात्मक वर्गमूल लें। PT = √({{0}} × {{1}}) = √{{2}} = {{3}} cm.",
+          "pa": "PT ਇੱਕ ਲੰਬਾਈ ਹੈ, ਇਸ ਲਈ ਧਨਾਤਮਕ ਵਰਗਮੂਲ ਲਓ। PT = √({{0}} × {{1}}) = √{{2}} = {{3}} cm."
         }
       ]
     },
@@ -91,9 +91,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_D1 = Object.freeze(
           "pa": "ਕੇਂਦਰ O ਤੋਂ ਜੀਵਾ AB ਉੱਤੇ OM ਲੰਬ ਹੈ, ਇਸ ਲਈ M ਜੀਵਾ ਨੂੰ ਅੱਧਾ ਕਰਦਾ ਹੈ। ਇਸ ਲਈ AM = MB।"
         },
         {
-          "sourceMasked": "Triangle OMA is right-angled at M. With OA = {{0}} cm and OM = {{1}} cm, Pythagoras gives AM² = {{2}}² − {{3}}² = {{4}}, so AM = {{5}} cm.",
-          "hi": "त्रिभुज OMA, M पर समकोण है। OA = {{0}} cm और OM = {{1}} cm होने से पाइथागोरस द्वारा AM² = {{2}}² − {{3}}² = {{4}}, इसलिए AM = {{5}} cm।",
-          "pa": "ਤਿਕੋਣ OMA, M ਉੱਤੇ ਸਮਕੋਣ ਹੈ। OA = {{0}} cm ਅਤੇ OM = {{1}} cm ਹੋਣ ਕਰਕੇ ਪਾਇਥਾਗੋਰਸ ਨਾਲ AM² = {{2}}² − {{3}}² = {{4}}, ਇਸ ਲਈ AM = {{5}} cm।"
+          "sourceMasked": "OA is the hypotenuse of right triangle OMA. Subtract the square of OM to find AM². AM² = {{0}}² − {{1}}² = {{2}}. AM = √{{3}} = {{4}} cm.",
+          "hi": "समकोण त्रिभुज OMA में OA कर्ण है। AM² निकालने के लिए OA² में से OM² घटाएँ। AM² = {{0}}² − {{1}}² = {{2}}. AM = √{{3}} = {{4}} cm.",
+          "pa": "ਸਮਕੋਣ ਤਿਕੋਣ OMA ਵਿੱਚ OA ਕਰਨ ਹੈ। AM² ਕੱਢਣ ਲਈ OA² ਵਿੱਚੋਂ OM² ਘਟਾਓ। AM² = {{0}}² − {{1}}² = {{2}}. AM = √{{3}} = {{4}} cm."
         },
         {
           "sourceMasked": "Therefore AB = AM + MB = {{0}} + {{1}} = {{2}} cm.",
@@ -120,17 +120,17 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_D1 = Object.freeze(
           "pa": "BC = CD ਹੋਣ ਕਰਕੇ ਤਿਕੋਣ BCD ਸਮਦਵਿਭੁਜ ਹੈ ਅਤੇ B ਅਤੇ D ਉੱਤੇ ਉਸਦੇ ਆਧਾਰ ਕੋਣ ਬਰਾਬਰ ਹਨ।"
         },
         {
-          "sourceMasked": "Those two equal angles share the remaining {{0}}° − {{1}}° = {{2}}°, so ∠CBD = {{3}}°/{{4}} = {{5}}°.",
-          "hi": "इन दोनों बराबर कोणों का कुल {{0}}° − {{1}}° = {{2}}° है, इसलिए ∠CBD = {{3}}°/{{4}} = {{5}}°।",
-          "pa": "ਇਨ੍ਹਾਂ ਦੋਵੇਂ ਬਰਾਬਰ ਕੋਣਾਂ ਦਾ ਕੁੱਲ {{0}}° − {{1}}° = {{2}}° ਹੈ, ਇਸ ਲਈ ∠CBD = {{3}}°/{{4}} = {{5}}°।"
+          "sourceMasked": "Subtract the angle at C and divide the rest equally. ∠CBD = ({{0}}° − {{1}}°) ÷ {{2}} = {{3}}°.",
+          "hi": "C का कोण घटाकर बचे हुए कोण को दो बराबर भागों में बाँटें। ∠CBD = ({{0}}° − {{1}}°) ÷ {{2}} = {{3}}°.",
+          "pa": "C ਦਾ ਕੋਣ ਘਟਾ ਕੇ ਬਾਕੀ ਨੂੰ ਦੋ ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡੋ। ∠CBD = ({{0}}° − {{1}}°) ÷ {{2}} = {{3}}°."
         }
       ]
     },
   "GEO-TMP-CP014-TANGENT-TRIANGLE-V1": {
       "question": {
-        "sourceMasked": "PT is tangent to a circle at T, O is the centre, and O, P and T form triangle OPT. If ∠TOP = {{0}}°, find ∠OPT.",
-        "hi": "PT, T पर वृत्त की स्पर्शरेखा है, O केंद्र है और O, P तथा T मिलकर त्रिभुज OPT बनाते हैं। यदि ∠TOP = {{0}}° है, तो ∠OPT ज्ञात कीजिए।",
-        "pa": "PT, T ਉੱਤੇ ਵਰਤੁਲ ਦੀ ਸਪਰਸ਼ ਰੇਖਾ ਹੈ, O ਕੇਂਦਰ ਹੈ ਅਤੇ O, P ਅਤੇ T ਮਿਲ ਕੇ ਤਿਕੋਣ OPT ਬਣਾਉਂਦੇ ਹਨ। ਜੇ ∠TOP = {{0}}° ਹੈ, ਤਾਂ ∠OPT ਪਤਾ ਕਰੋ।"
+        "sourceMasked": "PT touches a circle with centre O at T. If ∠TOP = {{0}}°, find ∠OPT.",
+        "hi": "PT केंद्र O वाले वृत्त को T पर स्पर्श करती है। यदि ∠TOP = {{0}}° है, तो ∠OPT ज्ञात कीजिए।",
+        "pa": "PT ਕੇਂਦਰ O ਵਾਲੇ ਚੱਕਰ ਨੂੰ T ਉੱਤੇ ਛੂੰਹਦੀ ਹੈ। ਜੇ ∠TOP = {{0}}° ਹੈ, ਤਾਂ ∠OPT ਪਤਾ ਕਰੋ।"
       },
       "explanations": [
         {
@@ -153,9 +153,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_D1 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "AB = AE + EB = {{0}} + {{1}} = {{2}} cm. Since EF is parallel to BC, proportional corresponding sides give AE/AB = AF/AC. Thus {{3}}/{{4}} = {{5}}/AC, so AC = {{6}} cm.",
-          "hi": "AB = AE + EB = {{0}} + {{1}} = {{2}} cm। EF ∥ BC होने से संगत भुजाएँ समानुपाती हैं: AE/AB = AF/AC। अतः {{3}}/{{4}} = {{5}}/AC, इसलिए AC = {{6}} cm।",
-          "pa": "AB = AE + EB = {{0}} + {{1}} = {{2}} cm। EF ∥ BC ਹੋਣ ਕਰਕੇ ਸੰਗਤ ਭੁਜਾਵਾਂ ਅਨੁਪਾਤੀ ਹਨ: AE/AB = AF/AC। ਇਸ ਲਈ {{3}}/{{4}} = {{5}}/AC, ਅਤੇ AC = {{6}} cm।"
+          "sourceMasked": "Since EF ∥ BC, triangles AEF and ABC are similar. Match AE with AB and AF with AC. AB = {{0}} + {{1}} = {{2}} cm. AE/AB = AF/AC. {{3}}/{{4}} = {{5}}/AC. AC = {{6}} cm.",
+          "hi": "EF ∥ BC है, इसलिए त्रिभुज AEF और ABC समरूप हैं। AE की तुलना AB से और AF की AC से करें। AB = {{0}} + {{1}} = {{2}} cm. AE/AB = AF/AC. {{3}}/{{4}} = {{5}}/AC. AC = {{6}} cm.",
+          "pa": "EF ∥ BC ਹੈ, ਇਸ ਲਈ ਤਿਕੋਣ AEF ਤੇ ABC ਸਮਰੂਪ ਹਨ। AE ਦੀ ਤੁਲਨਾ AB ਨਾਲ ਤੇ AF ਦੀ AC ਨਾਲ ਕਰੋ। AB = {{0}} + {{1}} = {{2}} cm. AE/AB = AF/AC. {{3}}/{{4}} = {{5}}/AC. AC = {{6}} cm."
         },
         {
           "sourceMasked": "Now use the angle-bisector theorem on AD: BD/DC = AB/AC = {{0}}/{{1}} = {{2}}/{{3}}.",
@@ -163,9 +163,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_D1 = Object.freeze(
           "pa": "ਹੁਣ AD ਉੱਤੇ ਕੋਣ-ਸਮਦੋਭਾਜਕ ਪ੍ਰਮੇਯ ਲਗਾਓ: BD/DC = AB/AC = {{0}}/{{1}} = {{2}}/{{3}}।"
         },
         {
-          "sourceMasked": "With BD = {{0}} cm, {{1}}/DC = {{2}}/{{3}}, so DC = {{4}} cm.",
-          "hi": "BD = {{0}} cm होने से {{1}}/DC = {{2}}/{{3}}, इसलिए DC = {{4}} cm।",
-          "pa": "BD = {{0}} cm ਹੋਣ ਕਰਕੇ {{1}}/DC = {{2}}/{{3}}, ਇਸ ਲਈ DC = {{4}} cm।"
+          "sourceMasked": "BD represents two parts, so each part is {{0}} ÷ {{1}} = {{2}} cm. DC = {{3}} × {{4}} = {{5}} cm.",
+          "hi": "BD के दो हिस्से हैं, इसलिए एक हिस्सा {{0}} ÷ {{1}} = {{2}} cm है। DC = {{3}} × {{4}} = {{5}} cm.",
+          "pa": "BD ਦੇ ਦੋ ਹਿੱਸੇ ਹਨ, ਇਸ ਲਈ ਇੱਕ ਹਿੱਸਾ {{0}} ÷ {{1}} = {{2}} cm ਹੈ। DC = {{3}} × {{4}} = {{5}} cm."
         }
       ]
     }

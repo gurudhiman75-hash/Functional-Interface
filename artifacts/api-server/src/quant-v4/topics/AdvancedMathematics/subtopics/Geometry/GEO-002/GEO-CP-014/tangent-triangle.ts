@@ -44,7 +44,7 @@ function generate(seed: string): Phase5PrototypeQuestion {
   ], seed);
   return finalizePhase5Question({
     cpId: CP_ID, temporaryPrototypeId: "GEO-TMP-CP014-TANGENT-TRIANGLE-V1", solveMode: "findTriangleAngleUsingRadiusTangent", difficulty: "Medium", seed,
-    stem: "PT is tangent to a circle at T, O is the centre, and O, P and T form triangle OPT. If ∠TOP = 35°, find ∠OPT.",
+    stem: "PT touches a circle with centre O at T. If ∠TOP = 35°, find ∠OPT.",
     ...options,
     explanation: buildExplanation(theoremTrace, [
       "The radius OT is perpendicular to tangent PT at the point of contact, so ∠OTP = 90°.",

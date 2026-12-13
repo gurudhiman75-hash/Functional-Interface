@@ -13,21 +13,12 @@ import {
 } from "./wave6-utils";
 import type { GapWave6PrototypeDefinition, GapWave6Question } from "./wave6-types";
 
-const EXACT_T_Y = 81.15384615384616;
+
 
 function point(model: GeoDiagramModel, id: string) {
   const result = model.points.find((candidate) => candidate.id === id);
   if (!result) throw new Error(`Wave 6 remediation point ${id} missing`);
   return result;
-}
-
-function exactT(model: GeoDiagramModel): GeoDiagramModel {
-  return {
-    ...model,
-    points: model.points.map((candidate) => candidate.id === "T"
-      ? { ...candidate, y: EXACT_T_Y }
-      : candidate),
-  };
 }
 
 function cleanDirectSolution(raw: GapWave6Question, model: GeoDiagramModel): GeoDiagramModel {
@@ -118,8 +109,8 @@ function remediateDirectQuestion(seed: string): GapWave6Question {
   const raw = BASE_WAVE6_PROTOTYPES[0].generate(seed);
   if (!raw.diagramModel) throw new Error("Wave 6 direct stem diagram missing before remediation");
 
-  const diagramModel = exactT(raw.diagramModel);
-  const solutionDiagramModel = cleanDirectSolution(raw, exactT(raw.solutionDiagramModel));
+  const diagramModel = raw.diagramModel;
+  const solutionDiagramModel = cleanDirectSolution(raw, raw.solutionDiagramModel);
   const P = point(diagramModel, "P");
   const Q = point(diagramModel, "Q");
   const R = point(diagramModel, "R");

@@ -35,19 +35,19 @@ function exactInteger(value: Rational): number {
 function generatePerimeterToSide(seed: string): GapWave4Question {
   const variants = [
     {
-      firstTriangle: "RST", secondTriangle: "ABC", firstPerimeter: 26, secondPerimeter: 39,
+      firstTriangle: "RST", secondTriangle: "ABC", firstPerimeter: 78, secondPerimeter: 117,
       targetIsFirst: true, knownSide: "AB", knownLength: 24, targetSide: "RS", target: 16,
       sourceEvidenceIds: ["SRC-TESTBOOK-CGL-PERIMETER-TO-SIDE-PYQ-2024"] as const,
       wrong: [
-        { value: 36, misconceptionId: "SIMILARITY_SCALE_INVERTED", rationale: "Uses 39/26 instead of 26/39, giving 24 × 39/26 = 36." },
+        { value: 36, misconceptionId: "SIMILARITY_SCALE_INVERTED", rationale: "Uses 117/78 instead of 78/117, giving 24 × 117/78 = 36." },
         { value: 24, misconceptionId: "SIMILARITY_SCALE_COPIED", rationale: "Copies AB directly and ignores that the two similar triangles have different perimeters." },
-        { value: 13, misconceptionId: "PERIMETER_DIFFERENCE_USED_AS_LENGTH", rationale: "Uses the perimeter difference 39 − 26 = 13 as though it were the missing side." },
+        { value: 8, misconceptionId: "REPORTS_CHANGE_IN_LENGTH", rationale: "Reports the decrease of 24 − 16 = 8 cm instead of the new side length." },
       ] as const,
-      stem: "Triangles RST and ABC are similar in corresponding order. Their perimeters are 26 cm and 39 cm respectively. If AB = 24 cm, find RS.",
+      stem: "Triangles RST and ABC are similar in corresponding order. Their perimeters are 78 cm and 117 cm respectively. If AB = 24 cm, find RS.",
       explanation: [
         "RST and ABC are similar, so their corresponding sides change in the same ratio as their perimeters.",
-        "RST has 26/39 of the perimeter of ABC, so RS must be 26/39 of its corresponding side AB.",
-        "Thus RS = 24 × 26/39 = 16 cm.",
+        "RS corresponds to AB, so RS/AB = 78/117 = 2/3.",
+        "RS = 24 × 2/3 = 16 cm.",
       ] as const,
     },
     {
@@ -55,15 +55,15 @@ function generatePerimeterToSide(seed: string): GapWave4Question {
       targetIsFirst: false, knownSide: "AB", knownLength: 18, targetSide: "PQ", target: 12,
       sourceEvidenceIds: ["SRC-TESTBOOK-CHSL-PERIMETER-TO-SIDE-PYQ-2022"] as const,
       wrong: [
-        { value: 27, misconceptionId: "SIMILARITY_SCALE_INVERTED", rationale: "Reverses the scale and calculates 18 × 72/48 = 27." },
+        { value: 6, misconceptionId: "REPORTS_CHANGE_IN_LENGTH", rationale: "Reports the decrease in length instead of the new length." },
         { value: 18, misconceptionId: "SIMILARITY_SCALE_COPIED", rationale: "Copies AB as PQ instead of applying the smaller-triangle scale." },
-        { value: 24, misconceptionId: "PERIMETER_DIFFERENCE_USED_AS_LENGTH", rationale: "Uses the perimeter difference 72 − 48 = 24 as the side length." },
+        { value: 8, misconceptionId: "SQUARED_LINEAR_SCALE", rationale: "Uses the area factor 4/9 instead of the length factor 2/3." },
       ] as const,
       stem: "The perimeters of similar triangles ABC and PQR are 72 cm and 48 cm. AB corresponds to PQ and AB = 18 cm. What is PQ?",
       explanation: [
-        "PQR is the smaller similar triangle: its perimeter scale relative to ABC is 48/72 = 2/3.",
-        "The corresponding side PQ therefore has the same 2/3 scale relative to AB.",
-        "So PQ = 18 × 48/72 = 12 cm.",
+        "The perimeter ratio of PQR to ABC is 48/72 = 2/3.",
+        "In similar triangles, corresponding sides have this same ratio. So PQ/AB = 2/3.",
+        "PQ = 18 × 2/3 = 12 cm.",
       ] as const,
     },
     {
@@ -78,7 +78,7 @@ function generatePerimeterToSide(seed: string): GapWave4Question {
       stem: "Triangles XYZ and PQR are similar, with X ↔ P, Y ↔ Q and Z ↔ R. Their perimeters are 80 cm and 60 cm. If PQ = 24 cm, find XY.",
       explanation: [
         "The perimeter ratio XYZ : PQR is 80 : 60 = 4 : 3.",
-        "Because XY corresponds to PQ, their lengths must follow that same 4 : 3 scale.",
+        "XY and PQ are corresponding sides, so XY : PQ = 4 : 3.",
         "Hence XY = 24 × 80/60 = 32 cm.",
       ] as const,
     },
@@ -97,6 +97,8 @@ function generatePerimeterToSide(seed: string): GapWave4Question {
 
   const targetPerimeter = variant.targetIsFirst ? variant.firstPerimeter : variant.secondPerimeter;
   const knownPerimeter = variant.targetIsFirst ? variant.secondPerimeter : variant.firstPerimeter;
+  if (2 * variant.knownLength >= knownPerimeter || 2 * variant.target >= targetPerimeter)
+    throw new Error("Each triangle side must be shorter than half its perimeter");
   const synthetic = variant.targetIsFirst
     ? correspondingLengthFromPerimeterScale(integer(variant.firstPerimeter), integer(variant.secondPerimeter), integer(variant.knownLength))
     : correspondingLengthFromPerimeterScale(integer(variant.secondPerimeter), integer(variant.firstPerimeter), integer(variant.knownLength));
@@ -140,7 +142,7 @@ function generateSideToPerimeter(seed: string): GapWave4Question {
       stem: "Triangles ABC and PQR are similar in corresponding order. AB = 8 cm, PQ = 12 cm, QR = 18 cm and PR = 24 cm. Find the perimeter of triangle ABC.",
       explanation: [
         "The perimeter of PQR is 12 + 18 + 24 = 54 cm.",
-        "AB : PQ = 8 : 12 = 2 : 3, so every length in ABC—including its whole perimeter—is 2/3 of the corresponding measure in PQR.",
+        "AB/PQ = 8/12 = 2/3. Multiply the perimeter of PQR by this fraction to get the perimeter of ABC.",
         "Therefore the perimeter of ABC is 54 × 8/12 = 36 cm.",
       ] as const,
     },
@@ -154,8 +156,8 @@ function generateSideToPerimeter(seed: string): GapWave4Question {
       stem: "ABC ∼ PQR with AB corresponding to PQ. If AB = 10 cm, while PQ = 15 cm, QR = 20 cm and PR = 25 cm, what is the perimeter of ABC?",
       explanation: [
         "PQR has perimeter 15 + 20 + 25 = 60 cm.",
-        "The corresponding-side scale from PQR to ABC is 10/15 = 2/3.",
-        "Apply that same scale to the full perimeter: 60 × 10/15 = 40 cm.",
+        "Use the sides in the same order as the perimeters. AB/PQ = 10/15 = 2/3.",
+        "The perimeters have the same ratio. The perimeter of ABC is 60 × 2/3 = 40 cm.",
       ] as const,
     },
     {
@@ -168,13 +170,15 @@ function generateSideToPerimeter(seed: string): GapWave4Question {
       stem: "Two triangles ABC and PQR are similar, and AB : PQ = 14 : 21. The sides of PQR are 21 cm, 28 cm and 35 cm. Find the perimeter of ABC.",
       explanation: [
         "The three sides of PQR add to 21 + 28 + 35 = 84 cm.",
-        "AB : PQ = 14 : 21 = 2 : 3, so ABC is two-thirds the linear size of PQR.",
-        "Its perimeter is therefore two-thirds of 84 cm, which is 56 cm.",
+        "AB : PQ = 14 : 21 = 2 : 3. The perimeters have the same ratio.",
+        "Perimeter of ABC = 84 × 2/3 = 56 cm.",
       ] as const,
     },
   ] as const;
   const variant = variants[variantIndex(seed, variants.length)];
   const secondPerimeter = variant.secondSides.reduce((sum, value) => sum + value, 0);
+  if (2 * Math.max(...variant.secondSides) >= secondPerimeter)
+    throw new Error("Invalid reference triangle");
   const clueIds = ["TRIANGLES_ARE_SIMILAR_IN_CORRESPONDENCE", "ONE_CORRESPONDING_SIDE_PAIR_GIVEN", "ALL_SIDES_OF_REFERENCE_TRIANGLE_GIVEN", "TARGET_OTHER_PERIMETER"] as const;
   const expected = `${variant.target} cm`;
   const solve = (active: ReadonlySet<string>): string | null => {

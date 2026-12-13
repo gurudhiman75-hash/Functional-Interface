@@ -4,20 +4,20 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_B1 = Object.freeze(
 {
   "GEO-TMP-CP005-AA-CORRESPONDENCE-V1": {
       "question": {
-        "sourceMasked": "In triangles ABC and PQR, ∠A = ∠P and ∠B = ∠Q. Under the AA similarity correspondence, which vertex corresponds to C?",
-        "hi": "त्रिभुज ABC और PQR में ∠A = ∠P और ∠B = ∠Q है। AA समरूपता के अनुसार C के संगत कौन-सा शीर्ष होगा?",
-        "pa": "ਤਿਕੋਣ ABC ਅਤੇ PQR ਵਿੱਚ ∠A = ∠P ਅਤੇ ∠B = ∠Q ਹੈ। AA ਸਮਰੂਪਤਾ ਅਨੁਸਾਰ C ਦੇ ਸੰਗਤ ਕਿਹੜਾ ਸਿਰਾ ਹੋਵੇਗਾ?"
+        "sourceMasked": "In triangles ABC and PQR, ∠A = ∠P and ∠B = ∠Q. Which vertex of PQR corresponds to C?",
+        "hi": "त्रिभुज ABC और PQR में ∠A = ∠P और ∠B = ∠Q है। त्रिभुज PQR का कौन सा शीर्ष C के संगत है?",
+        "pa": "ਤਿਕੋਣਾਂ ABC ਅਤੇ PQR ਵਿੱਚ ∠A = ∠P ਅਤੇ ∠B = ∠Q ਹੈ। ਤਿਕੋਣ PQR ਦਾ ਕਿਹੜਾ ਸਿਖਰ C ਦੇ ਸੰਗਤ ਹੈ?"
       },
       "explanations": [
         {
-          "sourceMasked": "Two angle pairs match: A↔P and B↔Q, so the triangles are similar by AA.",
-          "hi": "दो कोण-युग्म बराबर हैं: A↔P और B↔Q, इसलिए त्रिभुज AA से समरूप हैं।",
-          "pa": "ਦੋ ਕੋਣ-ਜੋੜੇ ਬਰਾਬਰ ਹਨ: A↔P ਅਤੇ B↔Q, ਇਸ ਲਈ ਤਿਕੋਣ AA ਨਾਲ ਸਮਰੂਪ ਹਨ।"
+          "sourceMasked": "Two pairs of angles are equal, so the triangles are similar by AA.",
+          "hi": "दोनों त्रिभुजों के दो-दो कोण बराबर हैं, इसलिए AA से ये समरूप हैं।",
+          "pa": "ਦੋਵਾਂ ਤਿਕੋਣਾਂ ਦੇ ਦੋ-ਦੋ ਕੋਣ ਬਰਾਬਰ ਹਨ, ਇਸ ਲਈ AA ਅਨੁਸਾਰ ਇਹ ਸਮਰੂਪ ਹਨ।"
         },
         {
-          "sourceMasked": "The only remaining vertices must correspond, so C↔R.",
-          "hi": "अब केवल शेष शीर्ष ही एक-दूसरे के संगत हो सकते हैं, इसलिए C↔R।",
-          "pa": "ਹੁਣ ਸਿਰਫ਼ ਬਾਕੀ ਸਿਰੇ ਹੀ ਇੱਕ-ਦੂਜੇ ਦੇ ਸੰਗਤ ਹੋ ਸਕਦੇ ਹਨ, ਇਸ ਲਈ C↔R।"
+          "sourceMasked": "A matches P and B matches Q. That leaves R for C.",
+          "hi": "A के संगत P और B के संगत Q है। अब C के लिए केवल R बचता है।",
+          "pa": "A ਦੇ ਸੰਗਤ P ਅਤੇ B ਦੇ ਸੰਗਤ Q ਹੈ। ਹੁਣ C ਲਈ ਸਿਰਫ਼ R ਬਚਦਾ ਹੈ।"
         }
       ]
     },
@@ -29,14 +29,14 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_B1 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "Each corresponding side pair has the same scale factor.",
-          "hi": "हर संगत भुजा-युग्म का माप गुणक समान है।",
-          "pa": "ਹਰ ਸੰਗਤ ਭੁਜਾ-ਜੋੜੇ ਦਾ ਮਾਪ ਗੁਣਕ ਇੱਕੋ ਹੈ।"
+          "sourceMasked": "Compare the sides in order. {{0}}/{{1}} = {{2}}/{{3}} = {{4}}/{{5}}.",
+          "hi": "भुजाओं को दिए गए क्रम में मिलाएँ। {{0}}/{{1}} = {{2}}/{{3}} = {{4}}/{{5}}।",
+          "pa": "ਭੁਜਾਵਾਂ ਨੂੰ ਦਿੱਤੇ ਕ੍ਰਮ ਵਿੱਚ ਮਿਲਾਓ। {{0}}/{{1}} = {{2}}/{{3}} = {{4}}/{{5}}।"
         },
         {
-          "sourceMasked": "Three proportional corresponding side pairs establish triangle similarity by SSS similarity.",
-          "hi": "तीन समानुपाती संगत भुजा-युग्म SSS समरूपता से त्रिभुजों की समरूपता स्थापित करते हैं।",
-          "pa": "ਤਿੰਨ ਅਨੁਪਾਤੀ ਸੰਗਤ ਭੁਜਾ-ਜੋੜੇ SSS ਸਮਰੂਪਤਾ ਨਾਲ ਤਿਕੋਣਾਂ ਦੀ ਸਮਰੂਪਤਾ ਸਥਾਪਿਤ ਕਰਦੇ ਹਨ।"
+          "sourceMasked": "All three ratios are equal, so the triangles are similar by SSS.",
+          "hi": "तीनों अनुपात बराबर हैं, इसलिए SSS से दोनों त्रिभुज समरूप हैं।",
+          "pa": "ਤਿੰਨੇ ਅਨੁਪਾਤ ਬਰਾਬਰ ਹਨ, ਇਸ ਲਈ SSS ਅਨੁਸਾਰ ਦੋਵੇਂ ਤਿਕੋਣ ਸਮਰੂਪ ਹਨ।"
         }
       ]
     },
@@ -48,14 +48,14 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_B1 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "The two matching angle pairs make the triangles similar by AA, with A↔P, B↔Q and C↔R.",
-          "hi": "दोनों कोण-युग्म बराबर होने से त्रिभुज AA द्वारा समरूप हैं, जहाँ A↔P, B↔Q और C↔R।",
-          "pa": "ਦੋਵੇਂ ਕੋਣ-ਜੋੜੇ ਬਰਾਬਰ ਹੋਣ ਕਰਕੇ ਤਿਕੋਣ AA ਨਾਲ ਸਮਰੂਪ ਹਨ, ਜਿੱਥੇ A↔P, B↔Q ਅਤੇ C↔R।"
+          "sourceMasked": "The triangles are similar by AA. AB corresponds to PQ, and AC corresponds to PR.",
+          "hi": "AA से दोनों त्रिभुज समरूप हैं। AB के संगत PQ और AC के संगत PR है।",
+          "pa": "AA ਅਨੁਸਾਰ ਦੋਵੇਂ ਤਿਕੋਣ ਸਮਰੂਪ ਹਨ। AB ਦੇ ਸੰਗਤ PQ ਅਤੇ AC ਦੇ ਸੰਗਤ PR ਹੈ।"
         },
         {
-          "sourceMasked": "The scale factor from ABC to PQR is PQ/AB = {{0}}/{{1}} = {{2}}/{{3}}. Therefore PR = AC × {{4}}/{{5}} = {{6}} × {{7}}/{{8}} = {{9}} cm.",
-          "hi": "ABC से PQR का माप गुणक PQ/AB = {{0}}/{{1}} = {{2}}/{{3}} है। अतः PR = AC × {{4}}/{{5}} = {{6}} × {{7}}/{{8}} = {{9}} cm।",
-          "pa": "ABC ਤੋਂ PQR ਦਾ ਮਾਪ ਗੁਣਕ PQ/AB = {{0}}/{{1}} = {{2}}/{{3}} ਹੈ। ਇਸ ਲਈ PR = AC × {{4}}/{{5}} = {{6}} × {{7}}/{{8}} = {{9}} cm।"
+          "sourceMasked": "Use the same ratio for both pairs. PR/AC = PQ/AB = {{0}}/{{1}} = {{2}}/{{3}}. So PR = {{4}} × {{5}}/{{6}} = {{7}} cm.",
+          "hi": "दोनों जोड़ों का अनुपात बराबर है। PR/AC = PQ/AB = {{0}}/{{1}} = {{2}}/{{3}}। इसलिए PR = {{4}} × {{5}}/{{6}} = {{7}} cm।",
+          "pa": "ਦੋਵਾਂ ਜੋੜਿਆਂ ਦਾ ਅਨੁਪਾਤ ਬਰਾਬਰ ਹੈ। PR/AC = PQ/AB = {{0}}/{{1}} = {{2}}/{{3}}। ਇਸ ਲਈ PR = {{4}} × {{5}}/{{6}} = {{7}} cm।"
         }
       ]
     },
@@ -63,23 +63,23 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_B1 = Object.freeze(
       "question": {
         "sourceMasked": "The perimeters of similar triangles ABC and PQR are {{0}} cm and {{1}} cm. AB corresponds to PQ and AB = {{2}} cm. What is PQ?",
         "hi": "समरूप त्रिभुज ABC और PQR के परिमाप क्रमशः {{0}} cm और {{1}} cm हैं। AB का संगत PQ है और AB = {{2}} cm है। PQ कितना है?",
-        "pa": "ਸਮਰੂਪ ਤਿਕੋਣ ABC ਅਤੇ PQR ਦੇ ਪਰਿਮਾਪ ਕ੍ਰਮਵਾਰ {{0}} cm ਅਤੇ {{1}} cm ਹਨ। AB ਦੇ ਸੰਗਤ PQ ਹੈ ਅਤੇ AB = {{2}} cm ਹੈ। PQ ਕਿੰਨਾ ਹੈ?"
+        "pa": "ਸਮਰੂਪ ਤਿਕੋਣ ABC ਅਤੇ PQR ਦੇ ਘੇਰੇ ਕ੍ਰਮਵਾਰ {{0}} cm ਅਤੇ {{1}} cm ਹਨ। AB ਦੇ ਸੰਗਤ PQ ਹੈ ਅਤੇ AB = {{2}} cm ਹੈ। PQ ਕਿੰਨਾ ਹੈ?"
       },
       "explanations": [
         {
-          "sourceMasked": "PQR is the smaller similar triangle: its perimeter scale relative to ABC is {{0}}/{{1}} = {{2}}/{{3}}.",
-          "hi": "PQR छोटा समरूप त्रिभुज है; ABC की तुलना में उसका परिमाप माप {{0}}/{{1}} = {{2}}/{{3}} है।",
-          "pa": "PQR ਛੋਟਾ ਸਮਰੂਪ ਤਿਕੋਣ ਹੈ; ABC ਨਾਲ ਤੁਲਨਾ ਵਿੱਚ ਉਸਦਾ ਪਰਿਮਾਪ ਮਾਪ {{0}}/{{1}} = {{2}}/{{3}} ਹੈ।"
+          "sourceMasked": "The perimeter ratio of PQR to ABC is {{0}}/{{1}} = {{2}}/{{3}}.",
+          "hi": "PQR और ABC के परिमापों का अनुपात {{0}}/{{1}} = {{2}}/{{3}} है।",
+          "pa": "PQR ਅਤੇ ABC ਦੇ ਘੇਰਿਆਂ ਦਾ ਅਨੁਪਾਤ {{0}}/{{1}} = {{2}}/{{3}} ਹੈ।"
         },
         {
-          "sourceMasked": "The corresponding side PQ therefore has the same {{0}}/{{1}} scale relative to AB.",
-          "hi": "इसलिए संगत भुजा PQ का AB के सापेक्ष वही {{0}}/{{1}} माप होगा।",
-          "pa": "ਇਸ ਲਈ ਸੰਗਤ ਭੁਜਾ PQ ਦਾ AB ਦੇ ਮੁਕਾਬਲੇ ਉਹੀ {{0}}/{{1}} ਮਾਪ ਹੋਵੇਗਾ।"
+          "sourceMasked": "In similar triangles, corresponding sides have this same ratio. So PQ/AB = {{0}}/{{1}}.",
+          "hi": "समरूप त्रिभुजों की संगत भुजाओं का अनुपात भी यही है। इसलिए PQ/AB = {{0}}/{{1}}।",
+          "pa": "ਸਮਰੂਪ ਤਿਕੋਣਾਂ ਦੀਆਂ ਸੰਗਤ ਭੁਜਾਵਾਂ ਦਾ ਅਨੁਪਾਤ ਵੀ ਇਹੀ ਹੈ। ਇਸ ਲਈ PQ/AB = {{0}}/{{1}}।"
         },
         {
-          "sourceMasked": "So PQ = {{0}} × {{1}}/{{2}} = {{3}} cm.",
-          "hi": "अतः PQ = {{0}} × {{1}}/{{2}} = {{3}} cm।",
-          "pa": "ਇਸ ਲਈ PQ = {{0}} × {{1}}/{{2}} = {{3}} cm।"
+          "sourceMasked": "PQ = {{0}} × {{1}}/{{2}} = {{3}} cm.",
+          "hi": "PQ = {{0}} × {{1}}/{{2}} = {{3}} cm।",
+          "pa": "PQ = {{0}} × {{1}}/{{2}} = {{3}} cm।"
         }
       ]
     },
@@ -87,37 +87,37 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_B1 = Object.freeze(
       "question": {
         "sourceMasked": "ABC ∼ PQR with AB corresponding to PQ. If AB = {{0}} cm, while PQ = {{1}} cm, QR = {{2}} cm and PR = {{3}} cm, what is the perimeter of ABC?",
         "hi": "ABC ∼ PQR है और AB का संगत PQ है। यदि AB = {{0}} cm, जबकि PQ = {{1}} cm, QR = {{2}} cm और PR = {{3}} cm है, तो ABC का परिमाप कितना है?",
-        "pa": "ABC ∼ PQR ਹੈ ਅਤੇ AB ਦੇ ਸੰਗਤ PQ ਹੈ। ਜੇ AB = {{0}} cm, ਜਦਕਿ PQ = {{1}} cm, QR = {{2}} cm ਅਤੇ PR = {{3}} cm ਹੈ, ਤਾਂ ABC ਦਾ ਪਰਿਮਾਪ ਕਿੰਨਾ ਹੈ?"
+        "pa": "ABC ∼ PQR ਹੈ ਅਤੇ AB ਦੇ ਸੰਗਤ PQ ਹੈ। ਜੇ AB = {{0}} cm, ਜਦਕਿ PQ = {{1}} cm, QR = {{2}} cm ਅਤੇ PR = {{3}} cm ਹੈ, ਤਾਂ ABC ਦਾ ਘੇਰਾ ਕਿੰਨਾ ਹੈ?"
       },
       "explanations": [
         {
           "sourceMasked": "PQR has perimeter {{0}} + {{1}} + {{2}} = {{3}} cm.",
           "hi": "PQR का परिमाप = {{0}} + {{1}} + {{2}} = {{3}} cm।",
-          "pa": "PQR ਦਾ ਪਰਿਮਾਪ = {{0}} + {{1}} + {{2}} = {{3}} cm।"
+          "pa": "PQR ਦਾ ਘੇਰਾ = {{0}} + {{1}} + {{2}} = {{3}} cm।"
         },
         {
-          "sourceMasked": "The corresponding-side scale from PQR to ABC is {{0}}/{{1}} = {{2}}/{{3}}.",
-          "hi": "PQR से ABC का संगत-भुजा माप {{0}}/{{1}} = {{2}}/{{3}} है।",
-          "pa": "PQR ਤੋਂ ABC ਦਾ ਸੰਗਤ-ਭੁਜਾ ਮਾਪ {{0}}/{{1}} = {{2}}/{{3}} ਹੈ।"
+          "sourceMasked": "Use the sides in the same order as the perimeters. AB/PQ = {{0}}/{{1}} = {{2}}/{{3}}.",
+          "hi": "जिस क्रम में परिमापों की तुलना करनी है, उसी क्रम में भुजाएँ लें। AB/PQ = {{0}}/{{1}} = {{2}}/{{3}}।",
+          "pa": "ਜਿਸ ਕ੍ਰਮ ਵਿੱਚ ਘੇਰਿਆਂ ਦੀ ਤੁਲਨਾ ਕਰਨੀ ਹੈ, ਉਸੇ ਕ੍ਰਮ ਵਿੱਚ ਭੁਜਾਵਾਂ ਲਓ। AB/PQ = {{0}}/{{1}} = {{2}}/{{3}}।"
         },
         {
-          "sourceMasked": "Apply that same scale to the full perimeter: {{0}} × {{1}}/{{2}} = {{3}} cm.",
-          "hi": "इसी माप को पूरे परिमाप पर लागू करें: {{0}} × {{1}}/{{2}} = {{3}} cm।",
-          "pa": "ਇਹੀ ਮਾਪ ਪੂਰੇ ਪਰਿਮਾਪ ਉੱਤੇ ਲਗਾਓ: {{0}} × {{1}}/{{2}} = {{3}} cm।"
+          "sourceMasked": "The perimeters have the same ratio. The perimeter of ABC is {{0}} × {{1}}/{{2}} = {{3}} cm.",
+          "hi": "परिमापों का अनुपात भी यही है। ABC का परिमाप = {{0}} × {{1}}/{{2}} = {{3}} cm।",
+          "pa": "ਘੇਰਿਆਂ ਦਾ ਅਨੁਪਾਤ ਵੀ ਇਹੀ ਹੈ। ABC ਦਾ ਘੇਰਾ = {{0}} × {{1}}/{{2}} = {{3}} cm।"
         }
       ]
     },
   "GEO-TMP-GAP-W10-CP005-AREA-RATIO-TO-SIDE-RATIO-V1": {
       "question": {
-        "sourceMasked": "The areas of two similar triangles are in the ratio {{0}}:{{1}}. Find the ratio of a corresponding side of the first triangle to the matching side of the second.",
-        "hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात {{0}}:{{1}} है। पहले त्रिभुज की किसी संगत भुजा का दूसरे त्रिभुज की संगत भुजा से अनुपात ज्ञात कीजिए।",
-        "pa": "ਦੋ ਸਮਰੂਪ ਤਿਕੋਣਾਂ ਦੇ ਖੇਤਰਫਲਾਂ ਦਾ ਅਨੁਪਾਤ {{0}}:{{1}} ਹੈ। ਪਹਿਲੇ ਤਿਕੋਣ ਦੀ ਕਿਸੇ ਸੰਗਤ ਭੁਜਾ ਦਾ ਦੂਜੇ ਤਿਕੋਣ ਦੀ ਸੰਗਤ ਭੁਜਾ ਨਾਲ ਅਨੁਪਾਤ ਪਤਾ ਕਰੋ।"
+        "sourceMasked": "The areas of two similar triangles are in the ratio {{0}}:{{1}}. Find the ratio of their corresponding sides in the same order.",
+        "hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात {{0}}:{{1}} है। उसी क्रम में उनकी संगत भुजाओं का अनुपात ज्ञात कीजिए।",
+        "pa": "ਦੋ ਸਮਰੂਪ ਤਿਕੋਣਾਂ ਦੇ ਖੇਤਰਫਲਾਂ ਦਾ ਅਨੁਪਾਤ {{0}}:{{1}} ਹੈ। ਉਸੇ ਕ੍ਰਮ ਵਿੱਚ ਉਨ੍ਹਾਂ ਦੀਆਂ ਸੰਗਤ ਭੁਜਾਵਾਂ ਦਾ ਅਨੁਪਾਤ ਪਤਾ ਕਰੋ।"
       },
       "explanations": [
         {
-          "sourceMasked": "For similar triangles, the area ratio equals the square of the corresponding-side ratio.",
-          "hi": "समरूप त्रिभुजों में क्षेत्रफल अनुपात, संगत भुजाओं के अनुपात के वर्ग के बराबर होता है।",
-          "pa": "ਸਮਰੂਪ ਤਿਕੋਣਾਂ ਵਿੱਚ ਖੇਤਰਫਲ ਅਨੁਪਾਤ, ਸੰਗਤ ਭੁਜਾਵਾਂ ਦੇ ਅਨੁਪਾਤ ਦੇ ਵਰਗ ਦੇ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ।"
+          "sourceMasked": "The area ratio is the square of the side ratio. To get back to lengths, take the square root of each term.",
+          "hi": "क्षेत्रफलों का अनुपात भुजाओं के अनुपात का वर्ग है। इसलिए भुजाओं का अनुपात निकालने के लिए दोनों संख्याओं का वर्गमूल लें।",
+          "pa": "ਖੇਤਰਫਲਾਂ ਦਾ ਅਨੁਪਾਤ ਭੁਜਾਵਾਂ ਦੇ ਅਨੁਪਾਤ ਦਾ ਵਰਗ ਹੈ। ਭੁਜਾਵਾਂ ਦਾ ਅਨੁਪਾਤ ਕੱਢਣ ਲਈ ਦੋਵਾਂ ਸੰਖਿਆਵਾਂ ਦਾ ਵਰਗਮੂਲ ਲਓ।"
         },
         {
           "sourceMasked": "So the side ratio is √{{0}}:√{{1}} = {{2}}:{{3}}.",
@@ -134,14 +134,14 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_B1 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "Because DE is parallel to BC, the Basic Proportionality Theorem gives AD/DB = AE/EC.",
-          "hi": "DE ∥ BC होने के कारण मूल समानुपात प्रमेय से AD/DB = AE/EC मिलता है।",
-          "pa": "DE ∥ BC ਹੋਣ ਕਰਕੇ ਮੂਲ ਅਨੁਪਾਤ ਪ੍ਰਮੇਯ ਤੋਂ AD/DB = AE/EC ਮਿਲਦਾ ਹੈ।"
+          "sourceMasked": "DE ∥ BC, so DE divides AB and AC in the same ratio. Hence AD/DB = AE/EC.",
+          "hi": "DE ∥ BC है, इसलिए DE दोनों भुजाओं AB और AC को एक ही अनुपात में बाँटती है। अतः AD/DB = AE/EC।",
+          "pa": "DE ∥ BC ਹੈ, ਇਸ ਲਈ DE ਦੋਵਾਂ ਭੁਜਾਵਾਂ AB ਅਤੇ AC ਨੂੰ ਇੱਕੋ ਅਨੁਪਾਤ ਵਿੱਚ ਵੰਡਦੀ ਹੈ। ਇਸ ਲਈ AD/DB = AE/EC।"
         },
         {
-          "sourceMasked": "So {{0}}/{{1}} = {{2}}/EC. Cross-multiplying gives {{3}}EC = {{4}}, hence EC = {{5}} cm.",
-          "hi": "अतः {{0}}/{{1}} = {{2}}/EC। क्रॉस-गुणन से {{3}}EC = {{4}}, इसलिए EC = {{5}} cm।",
-          "pa": "ਇਸ ਲਈ {{0}}/{{1}} = {{2}}/EC। ਕਰਾਸ-ਗੁਣਾ ਕਰਨ ਨਾਲ {{3}}EC = {{4}}, ਇਸ ਲਈ EC = {{5}} cm।"
+          "sourceMasked": "{{0}}/{{1}} = {{2}}/EC. Multiply across to get {{3}} × EC = {{4}}. So EC = {{5}} ÷ {{6}} = {{7}} cm.",
+          "hi": "{{0}}/{{1}} = {{2}}/EC। तिरछा गुणा करने पर {{3}} × EC = {{4}}। इसलिए EC = {{5}} ÷ {{6}} = {{7}} cm।",
+          "pa": "{{0}}/{{1}} = {{2}}/EC। ਤਿਰਛਾ ਗੁਣਾ ਕਰਨ ’ਤੇ {{3}} × EC = {{4}}। ਇਸ ਲਈ EC = {{5}} ÷ {{6}} = {{7}} cm।"
         }
       ]
     },
@@ -153,14 +153,14 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_B1 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "A centroid divides every median in the ratio {{0}}:{{1}}, with the longer part next to the vertex.",
-          "hi": "केन्द्रक प्रत्येक माध्यिका को {{0}}:{{1}} के अनुपात में बाँटता है, जिसमें बड़ा भाग शीर्ष की ओर होता है।",
-          "pa": "ਕੇਂਦਰਕ ਹਰ ਮੱਧਿਕਾ ਨੂੰ {{0}}:{{1}} ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਵੰਡਦਾ ਹੈ, ਜਿਸ ਵਿੱਚ ਵੱਡਾ ਭਾਗ ਸਿਰੇ ਵੱਲ ਹੁੰਦਾ ਹੈ।"
+          "sourceMasked": "G divides AM in the ratio AG : GM = {{0}} : {{1}}. The longer part starts at A.",
+          "hi": "G माध्यिका AM को AG : GM = {{0}} : {{1}} में बाँटता है। बड़ा हिस्सा A की ओर है।",
+          "pa": "G ਮੱਧਿਕਾ AM ਨੂੰ AG : GM = {{0}} : {{1}} ਵਿੱਚ ਵੰਡਦਾ ਹੈ। ਵੱਡਾ ਹਿੱਸਾ A ਵੱਲ ਹੈ।"
         },
         {
-          "sourceMasked": "So AM is split into {{0}} equal ratio parts. AG = ({{1}}/{{2}}) × {{3}} = {{4}} cm.",
-          "hi": "इसलिए AM को {{0}} समान अनुपाती भागों में बाँटा गया है। AG = ({{1}}/{{2}}) × {{3}} = {{4}} cm।",
-          "pa": "ਇਸ ਲਈ AM ਨੂੰ {{0}} ਬਰਾਬਰ ਅਨੁਪਾਤੀ ਭਾਗਾਂ ਵਿੱਚ ਵੰਡਿਆ ਗਿਆ ਹੈ। AG = ({{1}}/{{2}}) × {{3}} = {{4}} cm।"
+          "sourceMasked": "There are {{0}} + {{1}} = {{2}} equal parts. AG takes {{3}}. AG = {{4}} ÷ {{5}} × {{6}} = {{7}} cm.",
+          "hi": "कुल {{0}} + {{1}} = {{2}} भागों में से AG के {{3}} भाग हैं। AG = {{4}} ÷ {{5}} × {{6}} = {{7}} cm.",
+          "pa": "ਕੁੱਲ {{0}} + {{1}} = {{2}} ਹਿੱਸਿਆਂ ਵਿੱਚੋਂ AG ਦੇ {{3}} ਹਿੱਸੇ ਹਨ। AG = {{4}} ÷ {{5}} × {{6}} = {{7}} cm."
         }
       ]
     },
@@ -172,9 +172,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_B1 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "A centroid divides a median in the ratio {{0}}:{{1}} from the vertex, so GD is one of the three equal ratio parts of AD.",
-          "hi": "केन्द्रक माध्यिका को शीर्ष से {{0}}:{{1}} के अनुपात में बाँटता है, इसलिए GD, AD के तीन समान अनुपाती भागों में से एक है।",
-          "pa": "ਕੇਂਦਰਕ ਮੱਧਿਕਾ ਨੂੰ ਸਿਰੇ ਤੋਂ {{0}}:{{1}} ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਵੰਡਦਾ ਹੈ, ਇਸ ਲਈ GD, AD ਦੇ ਤਿੰਨ ਬਰਾਬਰ ਅਨੁਪਾਤੀ ਭਾਗਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।"
+          "sourceMasked": "AG : GD = {{0}} : {{1}}. Of the {{2}} equal parts of AD, GD covers {{3}}.",
+          "hi": "AG : GD = {{0}} : {{1}}। AD के कुल {{2}} बराबर भागों में से GD का हिस्सा {{3}} है।",
+          "pa": "AG : GD = {{0}} : {{1}}। AD ਦੇ ਕੁੱਲ {{2}} ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚੋਂ GD ਦਾ ਹਿੱਸਾ {{3}} ਹੈ।"
         },
         {
           "sourceMasked": "Therefore AD = {{0}} × GD = {{1}} × {{2}} = {{3}} cm.",
@@ -191,14 +191,14 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_B1 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "Because AD bisects ∠A, the angle-bisector theorem gives BD/DC = AB/AC.",
-          "hi": "AD, ∠A का समद्विभाजक है, इसलिए कोण-समद्विभाजक प्रमेय से BD/DC = AB/AC।",
-          "pa": "AD, ∠A ਦਾ ਸਮਦੋਭਾਜਕ ਹੈ, ਇਸ ਲਈ ਕੋਣ-ਸਮਦੋਭਾਜਕ ਪ੍ਰਮੇਯ ਤੋਂ BD/DC = AB/AC।"
+          "sourceMasked": "AD halves ∠A, so it divides BC in the ratio of the adjacent sides. BD/DC = AB/AC.",
+          "hi": "AD कोण A को दो बराबर भागों में बाँटती है। इसलिए BC दोनों पास वाली भुजाओं के अनुपात में बँटती है। BD/DC = AB/AC.",
+          "pa": "AD ਕੋਣ A ਨੂੰ ਦੋ ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡਦੀ ਹੈ। ਇਸ ਲਈ BC ਨਾਲ ਲੱਗਦੀਆਂ ਭੁਜਾਵਾਂ ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਵੰਡੀ ਜਾਂਦੀ ਹੈ। BD/DC = AB/AC."
         },
         {
-          "sourceMasked": "Thus {{0}}/DC = {{1}}/{{2}} = {{3}}/{{4}}. Therefore {{5}}DC = {{6}} and DC = {{7}} cm.",
-          "hi": "अतः {{0}}/DC = {{1}}/{{2}} = {{3}}/{{4}}। इसलिए {{5}}DC = {{6}} और DC = {{7}} cm।",
-          "pa": "ਇਸ ਲਈ {{0}}/DC = {{1}}/{{2}} = {{3}}/{{4}}। ਇਸ ਕਰਕੇ {{5}}DC = {{6}} ਅਤੇ DC = {{7}} cm।"
+          "sourceMasked": "Substitute the given lengths. {{0}}/DC = {{1}}/{{2}} = {{3}}/{{4}}. {{5}} × DC = {{6}} × {{7}} = {{8}}. DC = {{9}} ÷ {{10}} = {{11}} cm.",
+          "hi": "दिए गए माप रखें। {{0}}/DC = {{1}}/{{2}} = {{3}}/{{4}}. {{5}} × DC = {{6}} × {{7}} = {{8}}. DC = {{9}} ÷ {{10}} = {{11}} cm.",
+          "pa": "ਦਿੱਤੇ ਮਾਪ ਰੱਖੋ। {{0}}/DC = {{1}}/{{2}} = {{3}}/{{4}}. {{5}} × DC = {{6}} × {{7}} = {{8}}. DC = {{9}} ÷ {{10}} = {{11}} cm."
         }
       ]
     }

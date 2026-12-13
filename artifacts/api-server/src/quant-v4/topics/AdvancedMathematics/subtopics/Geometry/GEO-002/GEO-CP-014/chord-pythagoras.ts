@@ -60,7 +60,7 @@ function generate(seed: string): Phase5PrototypeQuestion {
     ...options,
     explanation: buildExplanation(theoremTrace, [
       "Because OM is perpendicular to chord AB from the centre, M bisects the chord. So AM = MB.",
-      "Triangle OMA is right-angled at M. With OA = 10 cm and OM = 8 cm, Pythagoras gives AM² = 10² − 8² = 36, so AM = 6 cm.",
+      "OA is the hypotenuse of right triangle OMA. Subtract the square of OM to find AM². AM² = 10² − 8² = 36. AM = √36 = 6 cm.",
       "Therefore AB = AM + MB = 6 + 6 = 12 cm.",
     ]),
     theoremTrace, proofEvents, displayedClueIds: clueIds,

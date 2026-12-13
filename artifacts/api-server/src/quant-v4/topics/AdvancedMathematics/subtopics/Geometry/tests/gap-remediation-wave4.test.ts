@@ -87,10 +87,10 @@ for (const prototype of GEO_GAP_REMEDIATION_WAVE4_PROTOTYPES) {
 
 const direct = GEO_GAP_REMEDIATION_WAVE4_PROTOTYPES[0].generate("wave4-a");
 assert.equal(direct.answer, "16 cm");
-assert.ok(direct.explanation.lines.some((line) => line.includes("26/39")));
+assert.ok(direct.explanation.lines.some((line) => line.includes("78/117")));
 assert.equal(direct.optionAnalysis.find((option) => option.misconceptionId === "SIMILARITY_SCALE_INVERTED")?.text, "36 cm");
 assert.equal(direct.optionAnalysis.find((option) => option.misconceptionId === "SIMILARITY_SCALE_COPIED")?.text, "24 cm");
-assert.equal(direct.optionAnalysis.find((option) => option.misconceptionId === "PERIMETER_DIFFERENCE_USED_AS_LENGTH")?.text, "13 cm");
+assert.equal(direct.optionAnalysis.find((option) => option.misconceptionId === "REPORTS_CHANGE_IN_LENGTH")?.text, "8 cm");
 
 const perimeterFromSide = GEO_GAP_REMEDIATION_WAVE4_PROTOTYPES[1].generate("wave4-a");
 assert.equal(perimeterFromSide.answer, "36 cm");

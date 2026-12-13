@@ -8,9 +8,13 @@ const lengthText = (value: ReturnType<typeof rational>) => value.denominator ===
 
 function diagram(): GeoDiagramModel {
   return {
+    // AB = 6, AC = 9, BC = 10, at 20 drawing units per cm.
     points: [
-      { id: "A", label: "A", x: 105, y: 20 }, { id: "B", label: "B", x: 25, y: 165 }, { id: "C", label: "C", x: 190, y: 155 },
-      { id: "E", label: "E", x: 62, y: 98 }, { id: "F", label: "F", x: 150, y: 92 }, { id: "D", label: "D", x: 92, y: 161 },
+      { id: "A", label: "A", x: 75, y: 150 - Math.sqrt(11375) },
+      { id: "B", label: "B", x: 20, y: 150 }, { id: "C", label: "C", x: 220, y: 150 },
+      { id: "E", label: "E", x: 115/3, y: 150 - Math.sqrt(11375)/3 },
+      { id: "F", label: "F", x: 515/3, y: 150 - Math.sqrt(11375)/3 },
+      { id: "D", label: "D", x: 100, y: 150 },
     ],
     segments: [
       { id: "AB", fromPointId: "A", toPointId: "B" }, { id: "AC", fromPointId: "A", toPointId: "C" }, { id: "BC", fromPointId: "B", toPointId: "C" },
@@ -63,9 +67,9 @@ function generate(seed: string): Phase5PrototypeQuestion {
     stem: "In triangle ABC, E lies on AB and F lies on AC with EF ∥ BC. AE = 4 cm, EB = 2 cm and AF = 6 cm. AD bisects ∠A and meets BC at D. If BD = 4 cm, find DC.",
     ...options,
     explanation: buildExplanation(theoremTrace, [
-      "AB = AE + EB = 4 + 2 = 6 cm. Since EF is parallel to BC, proportional corresponding sides give AE/AB = AF/AC. Thus 4/6 = 6/AC, so AC = 9 cm.",
+      "Since EF ∥ BC, triangles AEF and ABC are similar. Match AE with AB and AF with AC. AB = 4 + 2 = 6 cm. AE/AB = AF/AC. 4/6 = 6/AC. AC = 9 cm.",
       "Now use the angle-bisector theorem on AD: BD/DC = AB/AC = 6/9 = 2/3.",
-      "With BD = 4 cm, 4/DC = 2/3, so DC = 6 cm.",
+      "BD represents two parts, so each part is 4 ÷ 2 = 2 cm. DC = 3 × 2 = 6 cm.",
     ]),
     theoremTrace, proofEvents, displayedClueIds: clueIds,
     minimalityProof: proveClueMinimality(clueIds, solve, expected),

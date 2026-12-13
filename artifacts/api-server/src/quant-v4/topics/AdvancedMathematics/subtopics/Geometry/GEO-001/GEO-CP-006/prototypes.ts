@@ -37,7 +37,7 @@ function centroidDiagram(): GeoDiagramModel {
       { id: "B", label: "B", x: 25, y: 150 },
       { id: "C", label: "C", x: 185, y: 150 },
       { id: "M", label: "M", x: 105, y: 150 },
-      { id: "G", label: "G", x: 105, y: 60 },
+      { id: "G", label: "G", x: 105, y: 105 },
     ],
     segments: [
       { id: "AB", fromPointId: "A", toPointId: "B" },
@@ -55,10 +55,10 @@ function centroidDiagram(): GeoDiagramModel {
 function angleBisectorDiagram(): GeoDiagramModel {
   return {
     points: [
-      { id: "A", label: "A", x: 25, y: 135 },
-      { id: "B", label: "B", x: 180, y: 135 },
-      { id: "C", label: "C", x: 25, y: 15 },
-      { id: "D", label: "D", x: 92, y: 68 },
+      { id: "A", label: "A", x: 25, y: 160 },
+      { id: "B", label: "B", x: 130, y: 160 },
+      { id: "C", label: "C", x: 25, y: 20 },
+      { id: "D", label: "D", x: 85, y: 100 },
     ],
     segments: [
       { id: "AB", fromPointId: "A", toPointId: "B" },
@@ -148,8 +148,8 @@ function generateCentroidRatio(seed: string): Phase2PrototypeQuestion {
     stem: `In triangle ABC, AM is a median of length ${median} cm and G is the centroid on AM. Find AG.`,
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      "A centroid divides every median in the ratio 2:1, with the longer part next to the vertex.",
-      `So AM is split into 3 equal ratio parts. AG = (2/3) × ${median} = ${ag} cm.`,
+      "G divides AM in the ratio AG : GM = 2 : 1. The longer part starts at A.",
+      `There are 2 + 1 = 3 equal parts. AG takes 2. AG = ${median} ÷ 3 × 2 = ${ag} cm.`,
     ]),
     theoremTrace,
     proofEvents,
@@ -214,8 +214,8 @@ function generateAngleBisectorRatio(seed: string): Phase2PrototypeQuestion {
     stem: `In triangle ABC, D lies on BC and AD bisects ∠A. If AB = ${ab} cm, AC = ${ac} cm and BD = ${bd} cm, find DC.`,
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      "Because AD bisects ∠A, the angle-bisector theorem gives BD/DC = AB/AC.",
-      `Thus ${bd}/DC = ${ab}/${ac} = 3/4. Therefore 3DC = ${60 * scale} and DC = ${dcExpected} cm.`,
+      "AD halves ∠A, so it divides BC in the ratio of the adjacent sides. BD/DC = AB/AC.",
+      `Substitute the given lengths. ${bd}/DC = ${ab}/${ac} = 3/4. 3 × DC = 4 × ${bd} = ${60 * scale}. DC = ${60 * scale} ÷ 3 = ${dcExpected} cm.`,
     ]),
     theoremTrace,
     proofEvents,
@@ -278,7 +278,7 @@ function generateMidpointTheorem(seed: string): Phase2PrototypeQuestion {
     stem: `In triangle ABC, D is the midpoint of AB and E is the midpoint of AC. If BC = ${bc} cm, find DE.`,
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      "The segment joining the midpoints of two sides of a triangle is parallel to the third side and half its length.",
+      "D and E are midpoints. The segment joining them is half as long as BC.",
       `Therefore DE = BC/2 = ${bc}/2 = ${deExpected} cm.`,
     ]),
     theoremTrace,

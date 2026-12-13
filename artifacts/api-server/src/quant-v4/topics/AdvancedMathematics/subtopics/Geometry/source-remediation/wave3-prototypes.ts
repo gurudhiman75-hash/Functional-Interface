@@ -149,7 +149,7 @@ function incentreAngleDiagram(vertexAngle: number, mode: "DIRECT" | "INVERSE"): 
 function generateIncentreIdentification(seed: string): GapWave3Question {
   const stems = [
     "In triangle ABC, the three internal angle bisectors meet at I. Which centre of the triangle is I?",
-    "The internal bisectors of ∠A, ∠B and ∠C of triangle ABC are concurrent at I. Identify I.",
+    "The three internal angle bisectors of triangle ABC meet at I. What is I called?",
     "Point I is the common point of the three internal angle bisectors of a triangle. What is this point called?",
   ] as const;
   const clueIds = ["ABC_IS_TRIANGLE", "I_IS_CONCURRENCY_OF_INTERNAL_ANGLE_BISECTORS"] as const;
@@ -230,7 +230,7 @@ function generateRightTriangleOrthocentre(seed: string): GapWave3Question {
     solveMode: "locateOrthocentreOfRightTriangle",
     difficulty: "Easy", seed, stem: stems[variantIndex(seed, stems.length)], ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      "In a right triangle, the two perpendicular sides themselves act as two altitudes.",
+      "AB and AC are perpendicular. Each is an altitude to the other side.",
       "Those altitudes already meet at the right-angled vertex, so the orthocentre is at A.",
     ]),
     theoremTrace, proofEvents: [], displayedClueIds: clueIds,
@@ -298,7 +298,7 @@ function generateIncentreAngleDirect(seed: string): GapWave3Question {
     stem: `In triangle ABC, I is the incentre and ∠A = ${variant.a}°. Find ∠BIC.`, ...optionSet,
     explanation: buildExplanation(theoremTrace, [
       "Because I is the incentre, BI and CI bisect angles B and C.",
-      `The angle between those two bisectors on the side opposite A is 90° plus half of ∠A. Half of ${variant.a}° is ${variant.a / 2}°.`,
+      `In triangle BIC, the angles at B and C add up to half of ∠B + ∠C. So ∠BIC = 90° + ∠A/2. ∠A/2 = ${variant.a}° ÷ 2 = ${variant.a / 2}°.`,
       `Therefore ∠BIC = 90° + ${variant.a / 2}° = ${variant.target}°.` ,
     ]),
     theoremTrace, proofEvents: [], displayedClueIds: clueIds,
@@ -367,7 +367,7 @@ function generateIncentreAngleInverse(seed: string): GapWave3Question {
     stem: `In triangle ABC, I is the incentre and ∠BIC = ${variant.bic}°. Find ∠A.`, ...optionSet,
     explanation: buildExplanation(theoremTrace, [
       "For an incentre, ∠BIC is 90° plus half of the opposite vertex angle A.",
-      `So half of ∠A is ${variant.bic}° − 90° = ${variant.bic - 90}°.` ,
+      `Subtract 90° first. ∠A/2 = ${variant.bic}° − 90° = ${variant.bic - 90}°.` ,
       `Doubling that gives ∠A = ${variant.target}°.` ,
     ]),
     theoremTrace, proofEvents: [], displayedClueIds: clueIds,

@@ -60,7 +60,7 @@ function generate(seed: string): Phase5PrototypeQuestion {
     explanation: buildExplanation(theoremTrace, [
       "Opposite angles of a cyclic quadrilateral add to 180°, so ∠BCD = 180° − 110° = 70°.",
       "Because BC = CD, triangle BCD is isosceles and its base angles at B and D are equal.",
-      "Those two equal angles share the remaining 180° − 70° = 110°, so ∠CBD = 110°/2 = 55°.",
+      "Subtract the angle at C and divide the rest equally. ∠CBD = (180° − 70°) ÷ 2 = 55°.",
     ]),
     theoremTrace, proofEvents, displayedClueIds: clueIds,
     minimalityProof: proveClueMinimality(clueIds, solve, expected),
