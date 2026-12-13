@@ -33,13 +33,18 @@ function renderPlainProbabilityMath(text: string): string {
       (_match, prefix: string, numerator: string, denominator: string) =>
         `${prefix}${inlineMath(`\\frac{${numerator}}{${denominator}}`)}`,
     )
+    // Keep P(A), P(A|B) and joint events P(A,B) as probabilities.
     .replace(
       /\bC\(\s*([A-Za-z0-9]+)\s*,\s*([A-Za-z0-9]+)\s*\)/g,
-      (_match, n: string, r: string) => inlineMath(`\\binom{${n}}{${r}}`),
+      (_match, n: string, r: string) => inlineMath(`{}^{${n}}C_{${r}}`),
     )
     .replace(
-      /\b(\d+)C(\d+)\b/g,
-      (_match, n: string, r: string) => inlineMath(`\\binom{${n}}{${r}}`),
+      /\bP\(\s*(\d+|n)\s*,\s*(\d+|r|k)\s*\)/g,
+      (_match, n: string, r: string) => inlineMath(`{}^{${n}}P_{${r}}`),
+    )
+    .replace(
+      /\b(\d+|n)([CP])(\d+|r|k)\b/g,
+      (_match, n: string, operation: string, r: string) => inlineMath(`{}^{${n}}${operation}_{${r}}`),
     )
     .replace(
       /\bP\(([^()\n]+)\)/g,
@@ -71,7 +76,9 @@ export function renderProbabilityMathText(text: string): string {
 
   return text
     .split(DELIMITED_MATH)
-    .map((segment, index) => (index % 2 === 1 ? segment : renderPlainProbabilityMath(segment)))
+    .map((segment, index) => (index % 2 === 1
+      ? segment.replace(/\\binom\s*\{([^{}]+)\}\s*\{([^{}]+)\}/g, "{}^{$1}C_{$2}")
+      : renderPlainProbabilityMath(segment)))
     .join("");
 }
 

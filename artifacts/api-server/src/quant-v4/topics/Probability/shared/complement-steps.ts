@@ -46,6 +46,8 @@ export function complementSteps(mode: string, p: Inputs, language: Language) {
   }
 
   const n = Number(p.trials), k = Number(p.k), total = 2 ** n;
+  // Show where each combination count comes from before substituting it.
+  const factorialRatio = (r: number) => `\\(\\frac{${n}!}{${r}!\\times ${n-r}!}\\)`;
   const sequence = (heads: number) => Array.from({length: n}, (_, i) =>
     i < heads ? t("H", "चित", "ਚਿੱਤ") : t("T", "पट", "ਪੱਟ")).join(language === "en" ? "" : "-");
   const lines = [
@@ -72,13 +74,13 @@ export function complementSteps(mode: string, p: Inputs, language: Language) {
       ? t("Exclude these head counts", "इतनी बार चित आने वाले क्रम हटाएँ", "ਇੰਨੀ ਵਾਰ ਚਿੱਤ ਆਉਣ ਵਾਲੇ ਕ੍ਰਮ ਹਟਾਓ")
       : t("Include these head counts", "इतनी बार चित आने वाले क्रम गिनें", "ਇੰਨੀ ਵਾਰ ਚਿੱਤ ਆਉਣ ਵਾਲੇ ਕ੍ਰਮ ਗਿਣੋ"))
       + " — " + counts.join(", ") + t(". One example is ", "। उदाहरण के लिए ", "। ਉਦਾਹਰਨ ਲਈ ") + sequence(counts[0]!));
-    lines.push(t("Choose the positions of the heads", "चित के स्थान चुनें", "ਚਿੱਤ ਦੇ ਸਥਾਨ ਚੁਣੋ") + " — " + counts.map(i => `C(${n}, ${i})`).join(" + ") + " = " + ways.join(" + ") + " = " + sum);
+    lines.push(t("Choose the positions of the heads", "चित के स्थान चुनें", "ਚਿੱਤ ਦੇ ਸਥਾਨ ਚੁਣੋ") + " — " + counts.map(i => `C(${n}, ${i})`).join(" + ") + " = " + counts.map(factorialRatio).join(" + ") + " = " + ways.join(" + ") + " = " + sum);
     hits = exclude ? total - sum : sum;
     if (exclude) lines.push(t("Favourable sequences", "अनुकूल क्रम", "ਅਨੁਕੂਲ ਕ੍ਰਮ") + ` = ${total} - ${sum} = ${hits}`);
   } else if (mode === "findExactlyOneSuccess" || mode === "findExactlyKSuccessSmallCase") {
     hits = Number(combinationCount(n, k));
     lines.push(t("Choose the positions of the heads. All other tosses must be tails. One possible order is ", "चित के स्थान चुनें। बाकी सभी उछालों में पट आना चाहिए। एक संभव क्रम है ", "ਚਿੱਤ ਦੇ ਸਥਾਨ ਚੁਣੋ। ਬਾਕੀ ਸਾਰੇ ਉਛਾਲਾਂ ਵਿੱਚ ਪੱਟ ਆਉਣਾ ਚਾਹੀਦਾ ਹੈ। ਇੱਕ ਸੰਭਵ ਕ੍ਰਮ ਹੈ ") + sequence(k));
-    lines.push(t("Favourable sequences", "अनुकूल क्रम", "ਅਨੁਕੂਲ ਕ੍ਰਮ") + ` = C(${n}, ${k}) = ${hits}`);
+    lines.push(t("Favourable sequences", "अनुकूल क्रम", "ਅਨੁਕੂਲ ਕ੍ਰਮ") + ` = C(${n}, ${k}) = ${factorialRatio(k)} = ${hits}`);
   } else {
     throw new Error(`Unsupported coin event: ${mode}`);
   }

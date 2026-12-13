@@ -33,7 +33,7 @@ function permutationTex(n: string, r: string): string {
 }
 
 function combinationTex(n: string, r: string): string {
-  return `\\binom{${n}}{${r}}`;
+  return `{}^{${n}}C_{${r}}`;
 }
 
 function toLatexExpression(raw: string): string {

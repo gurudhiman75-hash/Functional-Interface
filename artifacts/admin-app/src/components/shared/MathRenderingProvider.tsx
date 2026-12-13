@@ -25,6 +25,8 @@ function configureMathJax() {
     tex: {
       inlineMath: [['$', '$'], ['\\(', '\\)']],
       displayMath: [['$$', '$$'], ['\\[', '\\]']],
+      // Render saved question-bank formulas in the same notation as new questions.
+      macros: { binom: ["{}^{#1}C_{#2}", 2] as [string, number] },
       processEscapes: true,
       packages: { '[+]': ['ams', 'boldsymbol'] },
     },

@@ -12,7 +12,7 @@ export function pncStemToLatex(text: string): string {
   const ar = String.raw`(?:\([^()]+\)|[A-Za-z0-9]+)`;
   const clean = (s: string) => s.replace(/−/gu, "-").replace(/^\((.*)\)$/u, "($1)");
   let t = text
-    .replace(/C\(([^,()]+),([^()]+)\)/gu, (_m, a: string, b: string) => keep(`\\binom{${clean(a)}}{${clean(b)}}`))
+    .replace(/C\(([^,()]+),([^()]+)\)/gu, (_m, a: string, b: string) => keep(`{}^{${clean(a)}}C_{${clean(b)}}`))
     .replace(/P\(([^,()]+),([^()]+)\)/gu, (_m, a: string, b: string) => keep(`{}^{${clean(a)}}P_{${clean(b)}}`))
     .replace(new RegExp(`(${ar})!\\/(${ar})!`, "gu"), (_m, a: string, b: string) => keep(`\\frac{${clean(a)}!}{${clean(b)}!}`))
     .replace(new RegExp(`(${ar})!`, "gu"), (_m, a: string) => keep(`${clean(a)}!`));
