@@ -5,8 +5,8 @@ import { generateVen001NextCheckpointBatch } from "./ven-001-next-checkpoints.ts
 import { generateVen001NumericalBatch, NUMERICAL_CP_IDS } from "./ven-001-numerical.ts";
 import { generateVen001ShapeRegionBatch, VEN_001_SHAPE_REGION_CP_ID } from "./ven-001-shape-regions.ts";
 
-assert.equal(VEN_001_PERMANENT_QLS.length, 10);
-assert.equal(new Set(VEN_001_PERMANENT_QLS.map((entry) => entry.qlId)).size, 10);
+assert.equal(VEN_001_PERMANENT_QLS.length, 11);
+assert.equal(new Set(VEN_001_PERMANENT_QLS.map((entry) => entry.qlId)).size, 11);
 assert.equal(ven001QlForOperation("RELATIONS_TO_DIAGRAM"), "VEN-QL-001");
 assert.equal(ven001QlForOperation("CATEGORIES_TO_DIAGRAM"), "VEN-QL-002");
 assert.equal(ven001QlForOperation("DIAGRAM_TO_CATEGORIES"), "VEN-QL-003");
@@ -17,6 +17,7 @@ assert.equal(ven001QlForOperation("SOLVE_UNKNOWN"), "VEN-QL-007");
 assert.equal(ven001QlForOperation("CASELET_COUNT"), "VEN-QL-008");
 assert.equal(ven001QlForOperation("OVERLAP_BOUNDS"), "VEN-QL-009");
 assert.equal(ven001QlForOperation("GEOMETRIC_REGION_COUNT"), "VEN-QL-010");
+assert.equal(ven001QlForOperation("CONDITIONAL_CASELET"), "VEN-QL-011");
 
 function oneQuestion(result: { questions: readonly any[] }) {
   assert.equal(result.questions.length, 1);
@@ -68,8 +69,8 @@ for (const cp of NUMERICAL_CP_IDS) {
 
 console.log(JSON.stringify({
   status: "PASS_VEN_001_PERMANENT_QL_INTEGRATION_V1",
-  permanentQlCount: 10,
-  checkpointCoverage: "VEN-CP001..VEN-CP011",
+  permanentQlCount: 11,
+  checkpointCoverage: "VEN-CP001..VEN-CP012",
   cp005Cp006CompressedIntoOneLearnerContract: true,
-  nextPermanentQlId: "VEN-QL-011",
+  nextPermanentQlId: "VEN-QL-012",
 }, null, 2));

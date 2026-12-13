@@ -4,26 +4,15 @@ import {
   BLR_CP003_QUESTION_STUDIO_PACKAGE_ID,
   BLR_CP004_QUESTION_STUDIO_PACKAGE_ID,
   BLR_CP005_QUESTION_STUDIO_PACKAGE_ID,
-  previewBlrChapterQuestionStudio,
-  releaseAuthorityForBlrChapterPackage,
-  type BlrChapterStudioDifficulty,
-  type BlrChapterStudioLanguage,
   type BlrChapterStudioPackageId,
 } from "./question-studio-chapter-adapter";
-import {
-  BLR_CP006_QUESTION_STUDIO_PACKAGE_ID,
-  BLR_CP006_QUESTION_STUDIO_QL_IDS,
-  previewBlrCp006QuestionStudioReview,
-} from "./BLR-CP-006/question-studio-review-adapter";
+import { BLR_CP006_QUESTION_STUDIO_PACKAGE_ID } from "./BLR-CP-006/question-studio-review-adapter";
 import {
   assertBlrStandardMappingIntegrity,
   BLR_001_POST_CLOSURE_MAPPING_PROOF_AUTHORITY,
 } from "./question-studio-post-closure-proof";
-import {
-  BLR_CP007_QUESTION_STUDIO_PACKAGE_ID,
-  BLR_CP007_QUESTION_STUDIO_QL_IDS,
-  previewBlrCp007QuestionStudioReview,
-} from "./BLR-CP-007/question-studio-review-adapter";
+import { BLR_CP007_QUESTION_STUDIO_PACKAGE_ID } from "./BLR-CP-007/question-studio-review-adapter";
+import { BLR2_RECORD_AUTHORITY, blr2QlIds, previewBlr2Checkpoint } from "./exam-v2/blr2-runtime";
 
 export const BLR_001_STANDARD_QUESTION_STUDIO_LANGUAGES = ["en", "hi", "pa"] as const;
 export type Blr001StandardLanguage = (typeof BLR_001_STANDARD_QUESTION_STUDIO_LANGUAGES)[number];
@@ -54,7 +43,7 @@ const PACKAGE_SPECS = [
     packageId: BLR_CP001_QUESTION_STUDIO_PACKAGE_ID,
     checkpointId: "BLR-CP-001",
     label: "Named Blood Relations",
-    qlIds: ["BLR-QL-001", "BLR-QL-002", "BLR-QL-003", "BLR-QL-004", "BLR-QL-005", "BLR-QL-006", "BLR-QL-007"],
+    qlIds: blr2QlIds("BLR-CP-001"),
     supportedLanguages: ["en", "hi", "pa"],
     releaseEligibleAfterApproval: false,
   },
@@ -62,7 +51,7 @@ const PACKAGE_SPECS = [
     packageId: BLR_CP002_QUESTION_STUDIO_PACKAGE_ID,
     checkpointId: "BLR-CP-002",
     label: "Pointing & Introduction Relations",
-    qlIds: ["BLR-QL-008"],
+    qlIds: blr2QlIds("BLR-CP-002"),
     supportedLanguages: ["en", "hi", "pa"],
     releaseEligibleAfterApproval: false,
   },
@@ -70,7 +59,7 @@ const PACKAGE_SPECS = [
     packageId: BLR_CP003_QUESTION_STUDIO_PACKAGE_ID,
     checkpointId: "BLR-CP-003",
     label: "Family Sets, Status & Lineage",
-    qlIds: ["BLR-QL-009", "BLR-QL-010", "BLR-QL-011", "BLR-QL-012"],
+    qlIds: blr2QlIds("BLR-CP-003"),
     supportedLanguages: ["en", "hi", "pa"],
     releaseEligibleAfterApproval: false,
   },
@@ -78,7 +67,7 @@ const PACKAGE_SPECS = [
     packageId: BLR_CP004_QUESTION_STUDIO_PACKAGE_ID,
     checkpointId: "BLR-CP-004",
     label: "Family Counting & Composition",
-    qlIds: ["BLR-QL-013", "BLR-QL-014", "BLR-QL-015", "BLR-QL-016", "BLR-QL-017"],
+    qlIds: blr2QlIds("BLR-CP-004"),
     supportedLanguages: ["en", "hi", "pa"],
     releaseEligibleAfterApproval: false,
   },
@@ -86,7 +75,7 @@ const PACKAGE_SPECS = [
     packageId: BLR_CP005_QUESTION_STUDIO_PACKAGE_ID,
     checkpointId: "BLR-CP-005",
     label: "Possibility & Uncertainty",
-    qlIds: ["BLR-QL-018", "BLR-QL-019", "BLR-QL-020", "BLR-QL-021", "BLR-QL-022", "BLR-QL-023", "BLR-QL-024", "BLR-QL-025"],
+    qlIds: blr2QlIds("BLR-CP-005"),
     supportedLanguages: ["en", "hi", "pa"],
     releaseEligibleAfterApproval: false,
   },
@@ -94,7 +83,7 @@ const PACKAGE_SPECS = [
     packageId: BLR_CP006_QUESTION_STUDIO_PACKAGE_ID,
     checkpointId: "BLR-CP-006",
     label: "Coded Relation Decoding",
-    qlIds: [...BLR_CP006_QUESTION_STUDIO_QL_IDS],
+    qlIds: blr2QlIds("BLR-CP-006"),
     supportedLanguages: ["en", "hi", "pa"],
     releaseEligibleAfterApproval: false,
   },
@@ -102,11 +91,18 @@ const PACKAGE_SPECS = [
     packageId: BLR_CP007_QUESTION_STUDIO_PACKAGE_ID,
     checkpointId: "BLR-CP-007",
     label: "Advanced Coded Blood Relations",
-    qlIds: [...BLR_CP007_QUESTION_STUDIO_QL_IDS],
+    qlIds: blr2QlIds("BLR-CP-007"),
     supportedLanguages: ["en", "hi", "pa"],
     releaseEligibleAfterApproval: true,
   },
-] as const;
+] as const satisfies readonly {
+  packageId: Blr001StandardPackageId;
+  checkpointId: string;
+  label: string;
+  qlIds: readonly string[];
+  supportedLanguages: readonly string[];
+  releaseEligibleAfterApproval: boolean;
+}[];
 
 type PackageSpec = (typeof PACKAGE_SPECS)[number];
 
@@ -170,49 +166,19 @@ function sourcePreview(
   if (!(spec.supportedLanguages as readonly string[]).includes(language)) {
     throw new Error(`${spec.checkpointId} does not support Question Studio language '${language}'.`);
   }
-  const common = {
+  return previewBlr2Checkpoint({
+    checkpointId: spec.checkpointId,
     language,
     qlId: requestedQlId(spec, request),
     difficulty: normalizeDifficulty(request.difficulty),
     questionLanguageId: request.questionLanguageId,
     seed: request.seed,
     count: request.count,
-  };
-
-  if (
-    spec.packageId === BLR_CP001_QUESTION_STUDIO_PACKAGE_ID
-    || spec.packageId === BLR_CP002_QUESTION_STUDIO_PACKAGE_ID
-    || spec.packageId === BLR_CP003_QUESTION_STUDIO_PACKAGE_ID
-    || spec.packageId === BLR_CP004_QUESTION_STUDIO_PACKAGE_ID
-    || spec.packageId === BLR_CP005_QUESTION_STUDIO_PACKAGE_ID
-  ) {
-    return previewBlrChapterQuestionStudio({
-      packageId: spec.packageId,
-      language: language as BlrChapterStudioLanguage,
-      qlId: common.qlId,
-      difficulty: common.difficulty as BlrChapterStudioDifficulty | undefined,
-      questionLanguageId: common.questionLanguageId,
-      seed: common.seed,
-      count: common.count,
-    }) as SourcePreview;
-  }
-  if (spec.packageId === BLR_CP006_QUESTION_STUDIO_PACKAGE_ID) {
-    return previewBlrCp006QuestionStudioReview(common as any) as SourcePreview;
-  }
-  return previewBlrCp007QuestionStudioReview(common as any) as SourcePreview;
+  }) as SourcePreview;
 }
 
-function sourceAuthority(spec: PackageSpec, language: Blr001StandardLanguage, source: Record<string, any>) {
-  if (
-    spec.packageId === BLR_CP001_QUESTION_STUDIO_PACKAGE_ID
-    || spec.packageId === BLR_CP002_QUESTION_STUDIO_PACKAGE_ID
-    || spec.packageId === BLR_CP003_QUESTION_STUDIO_PACKAGE_ID
-    || spec.packageId === BLR_CP004_QUESTION_STUDIO_PACKAGE_ID
-    || spec.packageId === BLR_CP005_QUESTION_STUDIO_PACKAGE_ID
-  ) {
-    return releaseAuthorityForBlrChapterPackage(spec.packageId, language as BlrChapterStudioLanguage);
-  }
-  return String(source.traceability?.recordAuthority ?? source.parameters?.recordAuthority ?? "BLR_001_FROZEN_AUTHORITY");
+function sourceAuthority(_spec: PackageSpec, _language: Blr001StandardLanguage, source: Record<string, any>) {
+  return String(source.traceability?.recordAuthority ?? BLR2_RECORD_AUTHORITY);
 }
 
 function compactLearnerExplanation(source: Record<string, any>) {

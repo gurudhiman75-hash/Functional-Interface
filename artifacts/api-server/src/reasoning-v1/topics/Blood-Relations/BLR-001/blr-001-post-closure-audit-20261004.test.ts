@@ -18,12 +18,13 @@ const packages = listBlr001StandardQuestionStudioPackages();
 assert.equal(packages.length, 7);
 
 const qlIds = [...new Set(packages.flatMap((entry) => entry.qlIds))].sort();
-assert.equal(qlIds.length, 35);
+// exam-v2 (Dec 2026) added QL-036..040: introduction, self-reference,
+// conversation, relation in a family passage and coded gender count
+assert.equal(qlIds.length, 40);
 assert.equal(qlIds[0], "BLR-QL-001");
-assert.equal(qlIds[34], "BLR-QL-035");
-assert.equal(qlIds.includes("BLR-QL-036"), false);
-assert.equal(BLR001_STANDARD_QUESTION_STUDIO_PACKAGE_V1.metadata?.qlCount, 35);
-assert.equal(BLR001_STANDARD_QUESTION_STUDIO_PACKAGE_V1.metadata?.multilingualFreeze, true);
+assert.equal(qlIds[39], "BLR-QL-040");
+assert.equal(BLR001_STANDARD_QUESTION_STUDIO_PACKAGE_V1.metadata?.qlCount, 40);
+assert.equal(BLR001_STANDARD_QUESTION_STUDIO_PACKAGE_V1.metadata?.sourceAuthority, "BLR_001_EXAM_V2_RUNTIME");
 
 const languages = ["en", "hi", "pa"] as const;
 let sourceMappedSurfaces = 0;
@@ -179,5 +180,5 @@ console.log(JSON.stringify({
   testEligible: false,
   mockTestEligible: false,
   publiclyPublishable: false,
-  ql036Allocated: false,
+  ql036To040Allocated: true,
 }, null, 2));

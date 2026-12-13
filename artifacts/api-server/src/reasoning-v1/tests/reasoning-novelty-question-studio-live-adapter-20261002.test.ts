@@ -4,7 +4,6 @@ import { reasoningV1QuestionStudioAdapter } from "../../question-studio/engines/
 
 const cases = [
   { packageId: "ALP-001", difficulty: "Medium" as const },
-  { packageId: "BLR-001", difficulty: "Medium" as const },
   { packageId: "CAE-001", difficulty: "Medium" as const },
   { packageId: "CAL-001", difficulty: "Medium" as const },
   { packageId: "OPS-001", difficulty: "Hard" as const },
@@ -12,6 +11,22 @@ const cases = [
   { packageId: "CLK-001", difficulty: "Hard" as const },
   { packageId: "RNK-001", difficulty: "Medium" as const },
 ] as const;
+
+// BLR-001 left the novelty lane when its chapter moved to the exam-v2 runtime:
+// the old coded-count candidates gave names a gender that contradicts the
+// statements ("Mohan is the daughter of Gita"), so the chapter serves only
+// its own checked questions.
+const blr = await reasoningV1QuestionStudioAdapter.generate({
+  engineId: "reasoning-v1",
+  packageId: "BLR-001",
+  language: "en",
+  difficulty: "Medium",
+  count: 10,
+  exam: "SSC CGL",
+  seed: "live-adapter-proof-BLR-001",
+});
+assert.equal(blr.questions.length, 10);
+assert.equal(blr.questions.some((question) => question.provenance === "CONTROLLED_NOVEL"), false);
 
 for (const item of cases) {
   const result = await reasoningV1QuestionStudioAdapter.generate({

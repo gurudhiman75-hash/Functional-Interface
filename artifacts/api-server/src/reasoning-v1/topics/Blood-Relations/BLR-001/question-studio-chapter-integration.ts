@@ -34,9 +34,10 @@ export const BLR001_STANDARD_QUESTION_STUDIO_PACKAGE_V1: QuestionStudioPackageDe
     sourcePackageCount: SOURCE_PACKAGES.length,
     qlCount: ALL_QL_IDS.length,
     qlIds: [...ALL_QL_IDS],
-    sourceAuthority: "BLR_001_FROZEN_CP_PACKAGE_AGGREGATION",
+    sourceAuthority: "BLR_001_EXAM_V2_RUNTIME",
     deterministicGeneration: true,
-    multilingualFreeze: true,
+    multilingualFreeze: false,
+    sameQuestionInEveryLanguage: true,
   },
 };
 
@@ -58,8 +59,16 @@ function explicitSelector(request: QuestionStudioGenerationRequest): string {
   ).trim().toUpperCase();
 }
 
+/** "BLR2-QL012-M-…" (a question id) names its question type. */
+function qlOfQuestionId(selector: string): string | undefined {
+  const match = /^BLR2-QL(\d{3})-/.exec(selector);
+  return match ? `BLR-QL-${match[1]}` : undefined;
+}
+
 function packageForSelector(selector: string): any | undefined {
   if (!selector || selector === BLR001_STANDARD_QUESTION_STUDIO_PACKAGE_ID) return undefined;
+  const fromId = qlOfQuestionId(selector);
+  if (fromId) selector = fromId;
   return SOURCE_PACKAGES.find((entry: any) =>
     String(entry.packageId).toUpperCase() === selector
     || String(entry.checkpointId).toUpperCase() === selector
@@ -73,7 +82,7 @@ export function isBlr001ChapterQuestionStudioRequest(
   const packageId = String(request.packageId ?? "").trim().toUpperCase();
   if (packageId) return packageId === BLR001_STANDARD_QUESTION_STUDIO_PACKAGE_ID;
   const selector = explicitSelector(request);
-  if (selector.startsWith("BLR-QL-") || selector.startsWith("BLR-CP-")) return true;
+  if (selector.startsWith("BLR-QL-") || selector.startsWith("BLR-CP-") || selector.startsWith("BLR2-QL")) return true;
   const topic = String(request.topic ?? "").trim().toLowerCase();
   const subtopic = String(request.subtopic ?? "").trim().toLowerCase();
   return topic === "blood relations"
@@ -145,12 +154,13 @@ export async function generateBlr001ChapterQuestionStudioBatch(
       ?? SOURCE_PACKAGES[
         hashSeed(seed + ":package:" + attempts) % SOURCE_PACKAGES.length
       ]!;
-    const qlSelector = selector.startsWith("BLR-QL-") ? selector : undefined;
+    const qlSelector = selector.startsWith("BLR-QL-") ? selector : qlOfQuestionId(selector);
 
     try {
       const source = generateBlr001StandardQuestionStudioBatch({
         packageId: sourcePackage.packageId,
         canonicalProblemId: qlSelector,
+        questionLanguageId: qlOfQuestionId(selector) ? request.questionLanguageId : undefined,
         language: request.language,
         difficulty: request.difficulty,
         seed: seed + ":" + attempts,
