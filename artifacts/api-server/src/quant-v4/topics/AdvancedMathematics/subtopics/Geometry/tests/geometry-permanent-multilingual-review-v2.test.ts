@@ -176,3 +176,24 @@ console.log(JSON.stringify({
   englishProseLeakCount: 0,
   postProofNextGate: GEO_PERMANENT_MULTILINGUAL_REVIEW_AUTHORITY_V2.postProofNextGate,
 }, null, 2));
+
+// CP001 editorial revision: exercise all permanent families in the active frozen runtime.
+for (const definition of GEO_PERMANENT_ENGLISH_RUNTIME_DEFINITIONS_V1.filter(d => d.cpId === "GEO-CP-001")) {
+  const answers = new Set<string>();
+  for (let index = 0; index < 240; index++) {
+    const seed = `cp001-editorial-${index}`;
+    const en = generateGeometryPermanentEnglishFrozenV1(definition.qlId, seed, 0);
+    answers.add(en.canonicalAnswer);
+    for (const locale of ["hi-IN", "pa-IN"] as const) {
+      const item = generateGeometryPermanentMultilingualReviewV2(definition.qlId, seed, locale, 0);
+      auditLocalized(item);
+      assert.equal(item.correctIndex, en.correctIndex);
+      assert.deepEqual(item.options, en.options);
+      assert.equal(item.canonicalAnswer, en.canonicalAnswer);
+      assert.deepEqual(item.question.match(/\\d+(?:\\.\\d+)?/g), en.question.match(/\\d+(?:\\.\\d+)?/g));
+      assert.deepEqual(item.explanation.match(/\\d+(?:\\.\\d+)?/g), en.explanation.match(/\\d+(?:\\.\\d+)?/g));
+    }
+  }
+  const expected = definition.proposalKey === "CP001_AROUND_POINT" ? 1 : definition.proposalKey === "CP001_COMPLEMENT_SUPPLEMENT" ? 6 : 12;
+  assert.equal(answers.size, expected, definition.proposalKey);
+}

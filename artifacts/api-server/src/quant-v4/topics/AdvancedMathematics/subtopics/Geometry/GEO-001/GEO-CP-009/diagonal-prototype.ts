@@ -26,12 +26,12 @@ function generateDiagonalCount(seed: string): Phase3PrototypeQuestion {
   const optionSet = buildOptions(expected, [
     { text: String((n * (n - 1)) / 2), misconceptionId: "COUNTED_SIDES_AS_DIAGONALS", rationale: "Counts all unordered vertex pairs but forgets to remove the polygon sides." },
     { text: String(n * (n - 3)), misconceptionId: "DOUBLE_COUNTED_DIAGONALS", rationale: "Counts each diagonal from both endpoints." },
-    { text: String((n * (n - 4)) / 2), misconceptionId: "USED_WRONG_DIAGONAL_OFFSET", rationale: "Uses the wrong offset in the diagonal formula." },
+    { text: String(n - 3), misconceptionId: "ONE_VERTEX_ONLY", rationale: "Counts only the diagonals that start at a single vertex." },
   ], seed);
   return finalizePhase3Question({
     cpId: CP_ID, temporaryPrototypeId: "GEO-TMP-CP009-DIAGONAL-COUNT-V1", solveMode: "countPolygonDiagonals", difficulty: "Medium", seed,
     stem: `How many diagonals does a ${n}-sided polygon have?`, ...optionSet,
-    explanation: buildExplanation(theoremTrace, ["From each vertex, diagonals join the n−3 non-adjacent vertices; dividing by 2 avoids double counting.", `For n = ${n}, the count is ${n}(${n}−3)/2 = ${diagonalCount}.`]),
+    explanation: buildExplanation(theoremTrace, ["From each vertex, skip the vertex itself and its two neighbours. That leaves n − 3 diagonals. Divide the total by 2 because each diagonal has two ends.", `For n = ${n}, the count is ${n}(${n}−3)/2 = ${diagonalCount}.`]),
     theoremTrace, proofEvents: [], displayedClueIds: clues,
     minimalityProof: proveClueMinimality(clues, solve, expected),
     independentVerifierResult: Object.freeze({ passed: verifierPassed, oracle: "EXACT_RANGE_ENUMERATION", checks: Object.freeze([`C(${n},2) gives ${(n * (n - 1)) / 2} unordered vertex pairs`, `removing the ${n} polygon sides leaves ${diagonalCount} diagonals`]) }),

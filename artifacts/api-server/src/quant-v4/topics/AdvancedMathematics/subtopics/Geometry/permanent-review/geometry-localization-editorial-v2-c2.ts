@@ -15,17 +15,17 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_C2 = Object.freeze(
           "pa": "ਇੱਕੋ ਵਰਤੁਲ ਦੀਆਂ ਬਰਾਬਰ ਜੀਵਾਵਾਂ ਕੇਂਦਰ ਤੋਂ ਬਰਾਬਰ ਦੂਰੀ ਉੱਤੇ ਹੁੰਦੀਆਂ ਹਨ।"
         },
         {
-          "sourceMasked": "Since AB = CD and OM and ON are the perpendicular distances, ON = OM = {{0}} cm.",
-          "hi": "AB = CD है और OM तथा ON उनकी लंबवत दूरियाँ हैं, इसलिए ON = OM = {{0}} cm।",
-          "pa": "AB = CD ਹੈ ਅਤੇ OM ਅਤੇ ON ਉਨ੍ਹਾਂ ਦੀਆਂ ਲੰਬ ਦੂਰੀਆਂ ਹਨ, ਇਸ ਲਈ ON = OM = {{0}} cm।"
+          "sourceMasked": "OM and ON measure these distances. So ON = OM = {{0}} cm.",
+          "hi": "ये दूरियाँ OM और ON हैं। इसलिए ON = OM = {{0}} cm.",
+          "pa": "ਇਹ ਦੂਰੀਆਂ OM ਤੇ ON ਹਨ। ਇਸ ਲਈ ON = OM = {{0}} cm."
         }
       ]
     },
   "GEO-TMP-GAP-W7-CP010-CENTRE-BISECTOR-PERPENDICULAR-V1": {
       "question": {
-        "sourceMasked": "A chord PQ is bisected at R. The centre O is joined to R. What angle does OR make with RP?",
-        "hi": "जीवा PQ को R पर समद्विभाजित किया गया है। केंद्र O को R से जोड़ा गया है। OR, RP के साथ कितना कोण बनाता है?",
-        "pa": "ਜੀਵਾ PQ ਨੂੰ R ਉੱਤੇ ਅੱਧਾ ਕੀਤਾ ਗਿਆ ਹੈ। ਕੇਂਦਰ O ਨੂੰ R ਨਾਲ ਜੋੜਿਆ ਗਿਆ ਹੈ। OR, RP ਨਾਲ ਕਿੰਨਾ ਕੋਣ ਬਣਾਉਂਦਾ ਹੈ?"
+        "sourceMasked": "R is the midpoint of chord PQ in a circle with centre O. If R and O are distinct, find ∠ORP.",
+        "hi": "केंद्र O वाले वृत्त में R जीवा PQ का मध्यबिंदु है। यदि R और O अलग-अलग बिंदु हैं, तो ∠ORP ज्ञात कीजिए।",
+        "pa": "ਕੇਂਦਰ O ਵਾਲੇ ਚੱਕਰ ਵਿੱਚ R ਜੀਵਾ PQ ਦਾ ਮੱਧ ਬਿੰਦੂ ਹੈ। ਜੇ R ਤੇ O ਵੱਖਰੇ ਬਿੰਦੂ ਹਨ, ਤਾਂ ∠ORP ਪਤਾ ਕਰੋ।"
       },
       "explanations": [
         {
@@ -42,9 +42,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_C2 = Object.freeze(
     },
   "GEO-TMP-CP011-CENTRAL-FROM-INSCRIBED-V1": {
       "question": {
-        "sourceMasked": "A, B and P lie on a circle with centre O. ∠APB = {{0}}°, and both ∠APB and ∠AOB subtend arc AB. Find ∠AOB.",
-        "hi": "A, B और P, केंद्र O वाले एक वृत्त पर स्थित हैं। ∠APB = {{0}}° है और ∠APB तथा ∠AOB दोनों चाप AB पर बने हैं। ∠AOB ज्ञात कीजिए।",
-        "pa": "A, B ਅਤੇ P, ਕੇਂਦਰ O ਵਾਲੇ ਇੱਕ ਵਰਤੁਲ ਉੱਤੇ ਸਥਿਤ ਹਨ। ∠APB = {{0}}° ਹੈ ਅਤੇ ∠APB ਅਤੇ ∠AOB ਦੋਵੇਂ ਚਾਪ AB ਉੱਤੇ ਬਣੇ ਹਨ। ∠AOB ਪਤਾ ਕਰੋ।"
+        "sourceMasked": "A and B lie on a circle with centre O. P lies on the major arc AB. If ∠APB = {{0}}°, find ∠AOB.",
+        "hi": "केंद्र O वाले वृत्त में P बड़े चाप AB पर है। यदि ∠APB = {{0}}° है, तो ∠AOB ज्ञात कीजिए।",
+        "pa": "ਕੇਂਦਰ O ਵਾਲੇ ਚੱਕਰ ਵਿੱਚ P ਵੱਡੇ ਚਾਪ AB ਉੱਤੇ ਹੈ। ਜੇ ∠APB = {{0}}° ਹੈ, ਤਾਂ ∠AOB ਪਤਾ ਕਰੋ।"
       },
       "explanations": [
         {
@@ -61,9 +61,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_C2 = Object.freeze(
     },
   "GEO-TMP-CP011-CYCLIC-OPPOSITE-V1": {
       "question": {
-        "sourceMasked": "ABCD is a cyclic quadrilateral. If ∠DAB = {{0}}°, find the opposite angle ∠BCD.",
-        "hi": "ABCD एक चक्रीय चतुर्भुज है। यदि ∠DAB = {{0}}° है, तो उसके सम्मुख कोण ∠BCD को ज्ञात कीजिए।",
-        "pa": "ABCD ਇੱਕ ਚੱਕਰੀ ਚਤੁਰਭੁਜ ਹੈ। ਜੇ ∠DAB = {{0}}° ਹੈ, ਤਾਂ ਉਸਦਾ ਵਿਰੁੱਧ ਕੋਣ ∠BCD ਪਤਾ ਕਰੋ।"
+        "sourceMasked": "In cyclic quadrilateral ABCD, ∠DAB = {{0}}°. Find ∠BCD.",
+        "hi": "चक्रीय चतुर्भुज ABCD में ∠DAB = {{0}}° है। ∠BCD ज्ञात कीजिए।",
+        "pa": "ਚੱਕਰੀ ਚਤੁਰਭੁਜ ABCD ਵਿੱਚ ∠DAB = {{0}}° ਹੈ। ∠BCD ਪਤਾ ਕਰੋ।"
       },
       "explanations": [
         {
@@ -86,9 +86,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_C2 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "An angle subtended by a diameter at any point on the remaining circumference is a right angle.",
-          "hi": "व्यास द्वारा शेष परिधि के किसी भी बिंदु पर बनाया गया कोण समकोण होता है।",
-          "pa": "ਵਿਆਸ ਵੱਲੋਂ ਬਾਕੀ ਪਰਿਧੀ ਦੇ ਕਿਸੇ ਵੀ ਬਿੰਦੂ ਉੱਤੇ ਬਣਾਇਆ ਕੋਣ ਸਮਕੋਣ ਹੁੰਦਾ ਹੈ।"
+          "sourceMasked": "AB is a diameter, so the arc opposite P is a semicircle. The angle at P is half of {{0}}°.",
+          "hi": "AB व्यास है, इसलिए P के सामने का चाप अर्धवृत्त है। P पर बना कोण {{0}}° का आधा होगा।",
+          "pa": "AB ਵਿਆਸ ਹੈ, ਇਸ ਲਈ P ਦੇ ਸਾਹਮਣੇ ਵਾਲਾ ਚਾਪ ਅੱਧਾ ਚੱਕਰ ਹੈ। P ਉੱਤੇ ਬਣਿਆ ਕੋਣ {{0}}° ਦਾ ਅੱਧ ਹੋਵੇਗਾ।"
         },
         {
           "sourceMasked": "So ∠APB = {{0}}°.",
@@ -105,9 +105,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_C2 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "Both ∠RPQ and ∠RSQ stand on the same chord RQ, and P and S are in the same segment.",
-          "hi": "∠RPQ और ∠RSQ दोनों एक ही जीवा RQ पर बने हैं तथा P और S एक ही खंड में हैं।",
-          "pa": "∠RPQ ਅਤੇ ∠RSQ ਦੋਵੇਂ ਇੱਕੋ ਜੀਵਾ RQ ਉੱਤੇ ਬਣੇ ਹਨ ਅਤੇ P ਅਤੇ S ਇੱਕੋ ਖੰਡ ਵਿੱਚ ਹਨ।"
+          "sourceMasked": "Trace each angle to its endpoints. Both end at R and Q, and P and S lie on the same side of RQ.",
+          "hi": "दोनों कोणों की भुजाएँ R और Q तक जाती हैं। P और S भी जीवा RQ की एक ही ओर हैं।",
+          "pa": "ਦੋਵਾਂ ਕੋਣਾਂ ਦੀਆਂ ਭੁਜਾਵਾਂ R ਤੇ Q ਤੱਕ ਜਾਂਦੀਆਂ ਹਨ। P ਤੇ S ਵੀ ਜੀਵਾ RQ ਦੇ ਇੱਕੋ ਪਾਸੇ ਹਨ।"
         },
         {
           "sourceMasked": "Angles in the same segment are equal, so ∠RSQ = {{0}}°.",
@@ -118,20 +118,20 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_C2 = Object.freeze(
     },
   "GEO-TMP-GAP-W7-CP011-CYCLIC-EXTERIOR-CENTRAL-V1": {
       "question": {
-        "sourceMasked": "In a circle centred at O, A, B and C are concyclic and side AB is extended to P. Given ∠AOC = {{0}}°, determine ∠CBP.",
-        "hi": "केंद्र O वाले वृत्त में A, B और C एक ही वृत्त पर हैं तथा भुजा AB को P तक बढ़ाया गया है। यदि ∠AOC = {{0}}° है, तो ∠CBP ज्ञात कीजिए।",
-        "pa": "ਕੇਂਦਰ O ਵਾਲੇ ਵਰਤੁਲ ਵਿੱਚ A, B ਅਤੇ C ਇੱਕੋ ਵਰਤੁਲ ਉੱਤੇ ਹਨ ਅਤੇ ਭੁਜਾ AB ਨੂੰ P ਤੱਕ ਵਧਾਇਆ ਗਿਆ ਹੈ। ਜੇ ∠AOC = {{0}}° ਹੈ, ਤਾਂ ∠CBP ਪਤਾ ਕਰੋ।"
+        "sourceMasked": "In a circle centred at O, B lies on the minor arc AC. AB is extended through B to P. If ∠AOC = {{0}}°, find ∠CBP.",
+        "hi": "केंद्र O वाले वृत्त में B छोटे चाप AC पर है। AB को B से आगे P तक बढ़ाया गया है। यदि ∠AOC = {{0}}° है, तो ∠CBP ज्ञात कीजिए।",
+        "pa": "ਕੇਂਦਰ O ਵਾਲੇ ਚੱਕਰ ਵਿੱਚ B ਛੋਟੇ ਚਾਪ AC ਉੱਤੇ ਹੈ। AB ਨੂੰ B ਤੋਂ ਅੱਗੇ P ਤੱਕ ਵਧਾਇਆ ਗਿਆ ਹੈ। ਜੇ ∠AOC = {{0}}° ਹੈ, ਤਾਂ ∠CBP ਪਤਾ ਕਰੋ।"
       },
       "explanations": [
         {
-          "sourceMasked": "The central angle standing on arc AC is {{0}}°, so an inscribed angle standing on the same arc is half of it: {{1}}°.",
-          "hi": "चाप AC पर केंद्र पर बना कोण {{0}}° है, इसलिए उसी चाप पर बना परिधीय कोण उसका आधा, अर्थात {{1}}° होगा।",
-          "pa": "ਚਾਪ AC ਉੱਤੇ ਕੇਂਦਰ ਉੱਤੇ ਬਣਿਆ ਕੋਣ {{0}}° ਹੈ, ਇਸ ਲਈ ਉਸੇ ਚਾਪ ਉੱਤੇ ਬਣਿਆ ਪਰਿਧੀ ਕੋਣ ਉਸਦਾ ਅੱਧਾ, ਅਰਥਾਤ {{1}}° ਹੋਵੇਗਾ।"
+          "sourceMasked": "B lies on the minor arc, so ∠ABC stands on the major arc. ∠ABC = ({{0}}° − {{1}}°) ÷ {{2}} = {{3}}°.",
+          "hi": "B छोटे चाप पर है, इसलिए ∠ABC बड़े चाप पर बना है। ∠ABC = ({{0}}° − {{1}}°) ÷ {{2}} = {{3}}°.",
+          "pa": "B ਛੋਟੇ ਚਾਪ ਉੱਤੇ ਹੈ, ਇਸ ਲਈ ∠ABC ਵੱਡੇ ਚਾਪ ਉੱਤੇ ਬਣਿਆ ਹੈ। ∠ABC = ({{0}}° − {{1}}°) ÷ {{2}} = {{3}}°."
         },
         {
-          "sourceMasked": "The exterior angle formed by extending AB equals the opposite cyclic interior angle, so ∠CBP = {{0}}°.",
-          "hi": "AB को बढ़ाने से बना बाह्य कोण चक्रीय चतुर्भुज के सम्मुख अंतः कोण के बराबर होता है, इसलिए ∠CBP = {{0}}°।",
-          "pa": "AB ਨੂੰ ਵਧਾਉਣ ਨਾਲ ਬਣਿਆ ਬਾਹਰੀ ਕੋਣ ਚੱਕਰੀ ਚਤੁਰਭੁਜ ਦੇ ਵਿਰੁੱਧ ਅੰਦਰੂਨੀ ਕੋਣ ਦੇ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ ∠CBP = {{0}}°।"
+          "sourceMasked": "BA and BP are opposite rays. ∠CBP = {{0}}° − {{1}}° = {{2}}°.",
+          "hi": "BA और BP विपरीत किरणें हैं। ∠CBP = {{0}}° − {{1}}° = {{2}}°.",
+          "pa": "BA ਤੇ BP ਉਲਟ ਦਿਸ਼ਾਵਾਂ ਵਾਲੀਆਂ ਕਿਰਨਾਂ ਹਨ। ∠CBP = {{0}}° − {{1}}° = {{2}}°."
         }
       ]
     },
@@ -153,9 +153,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_C2 = Object.freeze(
           "pa": "C, D ਅਤੇ P ਇੱਕ ਸਿੱਧੀ ਰੇਖਾ ਉੱਤੇ ਹਨ, ਇਸ ਲਈ ∠ADC = {{0}}° − {{1}}° = {{2}}°।"
         },
         {
-          "sourceMasked": "Angles ∠ADC and ∠ABC stand on chord AC in the same segment, so ∠ABC = {{0}}°.",
-          "hi": "∠ADC और ∠ABC एक ही जीवा AC पर एक ही खंड में बने हैं, इसलिए ∠ABC = {{0}}°।",
-          "pa": "∠ADC ਅਤੇ ∠ABC ਇੱਕੋ ਜੀਵਾ AC ਉੱਤੇ ਇੱਕੋ ਖੰਡ ਵਿੱਚ ਬਣੇ ਹਨ, ਇਸ ਲਈ ∠ABC = {{0}}°।"
+          "sourceMasked": "B and D lie on the same side of chord AC. The angles they make on AC are equal. ∠ABC = ∠ADC = {{0}}°.",
+          "hi": "B और D जीवा AC की एक ही ओर हैं। इसलिए AC पर बने दोनों कोण बराबर हैं। ∠ABC = ∠ADC = {{0}}°.",
+          "pa": "B ਤੇ D ਜੀਵਾ AC ਦੇ ਇੱਕੋ ਪਾਸੇ ਹਨ। ਇਸ ਲਈ AC ਉੱਤੇ ਬਣੇ ਦੋਵੇਂ ਕੋਣ ਬਰਾਬਰ ਹਨ। ∠ABC = ∠ADC = {{0}}°."
         },
         {
           "sourceMasked": "AD is a diameter, so ∠ABD = {{0}}°. Therefore ∠CBD = {{1}}° − {{2}}° = {{3}}°.",
@@ -172,9 +172,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_C2 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "A radius drawn to the point of contact is perpendicular to the tangent.",
-          "hi": "स्पर्श बिंदु तक खींची गई त्रिज्या स्पर्शरेखा पर लंब होती है।",
-          "pa": "ਸਪਰਸ਼ ਬਿੰਦੂ ਤੱਕ ਖਿੱਚੀ ਤ੍ਰਿਜਿਆ ਸਪਰਸ਼ ਰੇਖਾ ਉੱਤੇ ਲੰਬ ਹੁੰਦੀ ਹੈ।"
+          "sourceMasked": "T is the point of contact. The radius OT meets the tangent PT at a right angle.",
+          "hi": "स्पर्श बिंदु T पर त्रिज्या OT और स्पर्श रेखा PT समकोण बनाती हैं।",
+          "pa": "ਸਪਰਸ਼ ਬਿੰਦੂ T ਉੱਤੇ ਅਰਧ ਵਿਆਸ OT ਤੇ ਸਪਰਸ਼ ਰੇਖਾ PT ਸਮਕੋਣ ਬਣਾਉਂਦੇ ਹਨ।"
         },
         {
           "sourceMasked": "Therefore OT is perpendicular to PT, so ∠OTP = {{0}}°.",
@@ -191,9 +191,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_C2 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "Tangents drawn from the same external point to a circle are equal in length.",
-          "hi": "एक ही बाह्य बिंदु से वृत्त पर खींची गई स्पर्शरेखाओं की लंबाइयाँ बराबर होती हैं।",
-          "pa": "ਇੱਕੋ ਬਾਹਰੀ ਬਿੰਦੂ ਤੋਂ ਵਰਤੁਲ ਉੱਤੇ ਖਿੱਚੀਆਂ ਸਪਰਸ਼ ਰੇਖਾਵਾਂ ਦੀਆਂ ਲੰਬਾਈਆਂ ਬਰਾਬਰ ਹੁੰਦੀਆਂ ਹਨ।"
+          "sourceMasked": "PA and PB touch the same circle and start at the same point P. Such tangents have equal lengths.",
+          "hi": "PA और PB एक ही बिंदु P से एक ही वृत्त पर खींची गई स्पर्श रेखाएँ हैं। इनकी लंबाइयाँ बराबर होती हैं।",
+          "pa": "PA ਤੇ PB ਇੱਕੋ ਬਿੰਦੂ P ਤੋਂ ਇੱਕੋ ਚੱਕਰ ਨੂੰ ਖਿੱਚੀਆਂ ਸਪਰਸ਼ ਰੇਖਾਵਾਂ ਹਨ। ਇਨ੍ਹਾਂ ਦੀਆਂ ਲੰਬਾਈਆਂ ਬਰਾਬਰ ਹੁੰਦੀਆਂ ਹਨ।"
         },
         {
           "sourceMasked": "So PB = PA = {{0}} cm.",
@@ -215,9 +215,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_C2 = Object.freeze(
           "pa": "OA ⟂ PA ਅਤੇ OB ⟂ PB, ਇਸ ਲਈ A ਅਤੇ B ਉੱਤੇ ਬਣੇ ਦੋਵੇਂ ਕੋਣ {{0}}° ਹਨ।"
         },
         {
-          "sourceMasked": "In quadrilateral OAPB, the four angles add to {{0}}°. Hence ∠APB = {{1}}° − {{2}}° − {{3}}° − {{4}}° = {{5}}°.",
-          "hi": "चतुर्भुज OAPB के चारों कोणों का योग {{0}}° है। अतः ∠APB = {{1}}° − {{2}}° − {{3}}° − {{4}}° = {{5}}°।",
-          "pa": "ਚਤੁਰਭੁਜ OAPB ਦੇ ਚਾਰਾਂ ਕੋਣਾਂ ਦਾ ਜੋੜ {{0}}° ਹੈ। ਇਸ ਲਈ ∠APB = {{1}}° − {{2}}° − {{3}}° − {{4}}° = {{5}}°।"
+          "sourceMasked": "The two right angles already account for {{0}}°. The other two angles share the remaining {{1}}°. ∠APB = {{2}}° − {{3}}° = {{4}}°.",
+          "hi": "दो समकोणों का योग {{0}}° है। इसलिए बाकी दो कोणों का योग भी {{1}}° है। ∠APB = {{2}}° − {{3}}° = {{4}}°.",
+          "pa": "ਦੋ ਸਮਕੋਣਾਂ ਦਾ ਜੋੜ {{0}}° ਹੈ। ਇਸ ਲਈ ਬਾਕੀ ਦੋ ਕੋਣਾਂ ਦਾ ਜੋੜ ਵੀ {{1}}° ਹੈ। ∠APB = {{2}}° − {{3}}° = {{4}}°."
         }
       ]
     }

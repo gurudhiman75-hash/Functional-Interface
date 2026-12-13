@@ -10,19 +10,19 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_D2 = Object.freeze(
       },
       "explanations": [
         {
-          "sourceMasked": "The radius to C is perpendicular to the tangent, so the larger tangent triangle gives PM = {{0}} cm.",
-          "hi": "C तक की त्रिज्या स्पर्शरेखा पर लंब है, इसलिए बड़े स्पर्श-त्रिभुज से PM = {{0}} cm मिलता है।",
-          "pa": "C ਤੱਕ ਦੀ ਤ੍ਰਿਜਿਆ ਸਪਰਸ਼ ਰੇਖਾ ਉੱਤੇ ਲੰਬ ਹੈ, ਇਸ ਲਈ ਵੱਡੇ ਸਪਰਸ਼-ਤਿਕੋਣ ਤੋਂ PM = {{0}} cm ਮਿਲਦਾ ਹੈ।"
+          "sourceMasked": "MC is perpendicular to PC at the point of contact. PM = √({{0}}² + {{1}}²) = {{2}} cm.",
+          "hi": "स्पर्श बिंदु पर MC और PC परस्पर लंब हैं। PM = √({{0}}² + {{1}}²) = {{2}} cm.",
+          "pa": "ਛੋਹ ਬਿੰਦੂ ਉੱਤੇ MC ਤੇ PC ਇੱਕ ਦੂਜੇ ਉੱਤੇ ਲੰਬ ਹਨ। PM = √({{0}}² + {{1}}²) = {{2}} cm."
         },
         {
-          "sourceMasked": "The small and large tangent triangles are similar because each has a right angle and they share the angle at P.",
-          "hi": "छोटा और बड़ा स्पर्श-त्रिभुज समरूप हैं, क्योंकि दोनों में एक समकोण है और P पर बना कोण समान है।",
-          "pa": "ਛੋਟਾ ਅਤੇ ਵੱਡਾ ਸਪਰਸ਼-ਤਿਕੋਣ ਸਮਰੂਪ ਹਨ, ਕਿਉਂਕਿ ਦੋਵੇਂ ਵਿੱਚ ਇੱਕ ਸਮਕੋਣ ਹੈ ਅਤੇ P ਉੱਤੇ ਬਣਿਆ ਕੋਣ ਇੱਕੋ ਹੈ।"
+          "sourceMasked": "Both right triangles share the angle at P, so △PND ∼ △PMC. PN/ND = PM/MC = {{0}}/{{1}} = {{2}}/{{3}}.",
+          "hi": "दोनों समकोण त्रिभुजों में P का कोण एक ही है, इसलिए △PND ∼ △PMC। PN/ND = PM/MC = {{0}}/{{1}} = {{2}}/{{3}}.",
+          "pa": "ਦੋਵੇਂ ਸਮਕੋਣ ਤਿਕੋਣਾਂ ਵਿੱਚ P ਦਾ ਕੋਣ ਸਾਂਝਾ ਹੈ, ਇਸ ਲਈ △PND ∼ △PMC। PN/ND = PM/MC = {{0}}/{{1}} = {{2}}/{{3}}."
         },
         {
-          "sourceMasked": "Using that similarity together with the fact that the circles touch externally gives the smaller radius as {{0}} cm.",
-          "hi": "इस समरूपता तथा वृत्तों के बाह्य स्पर्श का उपयोग करने पर छोटे वृत्त की त्रिज्या {{0}} cm मिलती है।",
-          "pa": "ਇਸ ਸਮਰੂਪਤਾ ਅਤੇ ਵਰਤੁਲਾਂ ਦੇ ਬਾਹਰੀ ਸਪਰਸ਼ ਦੀ ਵਰਤੋਂ ਕਰਨ ਤੇ ਛੋਟੇ ਵਰਤੁਲ ਦੀ ਤ੍ਰਿਜਿਆ {{0}} cm ਮਿਲਦੀ ਹੈ।"
+          "sourceMasked": "The circles touch externally, so MN is the sum of their radii. PM = PN + MN = {{0}} × ND/{{1}} + {{2}} + ND. {{3}} × ND/{{4}} = {{5}} − {{6}} = {{7}}. ND = {{8}} × {{9}}/{{10}} = {{11}} cm.",
+          "hi": "वृत्त बाहर से स्पर्श करते हैं, इसलिए MN दोनों त्रिज्याओं का योग है। PM = PN + MN = {{0}} × ND/{{1}} + {{2}} + ND. {{3}} × ND/{{4}} = {{5}} − {{6}} = {{7}}. ND = {{8}} × {{9}}/{{10}} = {{11}} cm.",
+          "pa": "ਚੱਕਰ ਬਾਹਰੋਂ ਛੂੰਹਦੇ ਹਨ, ਇਸ ਲਈ MN ਦੋਵੇਂ ਅਰਧ ਵਿਆਸਾਂ ਦਾ ਜੋੜ ਹੈ। PM = PN + MN = {{0}} × ND/{{1}} + {{2}} + ND. {{3}} × ND/{{4}} = {{5}} − {{6}} = {{7}}. ND = {{8}} × {{9}}/{{10}} = {{11}} cm."
         }
       ]
     },
@@ -44,9 +44,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_D2 = Object.freeze(
           "pa": "ਇਸ ਲਈ ∠AOB = {{0}}° − {{1}}° = {{2}}°।"
         },
         {
-          "sourceMasked": "An angle at the circumference subtended by chord AB is half the central angle on the same chord, so ∠ACB = {{0}}°.",
-          "hi": "जीवा AB द्वारा परिधि पर बना कोण उसी जीवा के केंद्रीय कोण का आधा होता है, इसलिए ∠ACB = {{0}}°।",
-          "pa": "ਜੀਵਾ AB ਵੱਲੋਂ ਪਰਿਧੀ ਉੱਤੇ ਬਣਿਆ ਕੋਣ ਉਸੇ ਜੀਵਾ ਦੇ ਕੇਂਦਰੀ ਕੋਣ ਦਾ ਅੱਧਾ ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ ∠ACB = {{0}}°।"
+          "sourceMasked": "C lies on the major arc, so ∠ACB sees the minor arc AB. It is half the central angle. ∠ACB = {{0}}° ÷ {{1}} = {{2}}°.",
+          "hi": "C बड़े चाप पर है, इसलिए ∠ACB छोटे चाप AB पर बनता है। यह केंद्र पर बने कोण का आधा है। ∠ACB = {{0}}° ÷ {{1}} = {{2}}°.",
+          "pa": "C ਵੱਡੀ ਚਾਪ ਉੱਤੇ ਹੈ, ਇਸ ਲਈ ∠ACB ਛੋਟੀ ਚਾਪ AB ਉੱਤੇ ਬਣਦਾ ਹੈ। ਇਹ ਕੇਂਦਰ ਉੱਤੇ ਬਣੇ ਕੋਣ ਦਾ ਅੱਧ ਹੈ। ∠ACB = {{0}}° ÷ {{1}} = {{2}}°."
         }
       ]
     },
@@ -63,9 +63,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_D2 = Object.freeze(
           "pa": "MNOP ਸਮਾਂਤਰ ਚਤੁਰਭੁਜ ਹੈ, ਇਸ ਲਈ OP ∥ MN ਅਤੇ OP = MN। MN = NQ ਦਿੱਤਾ ਹੈ, ਇਸ ਲਈ OP = NQ ਵੀ ਹੈ।"
         },
         {
-          "sourceMasked": "Because OP is parallel to NQ, the two transversals through R give two equal angle pairs. Thus triangles POR and QNR are congruent by ASA.",
-          "hi": "OP ∥ NQ होने से R से गुजरने वाली दो तिर्यक रेखाएँ दो बराबर कोण-युग्म देती हैं। इसलिए त्रिभुज POR और QNR, ASA से सर्वांगसम हैं।",
-          "pa": "OP ∥ NQ ਹੋਣ ਕਰਕੇ R ਵਿੱਚੋਂ ਲੰਘਣ ਵਾਲੀਆਂ ਦੋ ਤਿਰਛੀਆਂ ਰੇਖਾਵਾਂ ਦੋ ਬਰਾਬਰ ਕੋਣ-ਜੋੜੇ ਦਿੰਦੀਆਂ ਹਨ। ਇਸ ਲਈ ਤਿਕੋਣ POR ਅਤੇ QNR, ASA ਨਾਲ ਸਰਵਾਂਗਸਮ ਹਨ।"
+          "sourceMasked": "Since OP ∥ NQ, ∠POR = ∠QNR and ∠OPR = ∠NQR. The sides between these angles are equal, so △POR ≅ △QNR (ASA).",
+          "hi": "OP ∥ NQ है, इसलिए ∠POR = ∠QNR और ∠OPR = ∠NQR। इन कोणों के बीच की भुजाएँ बराबर हैं, इसलिए △POR ≅ △QNR (ASA)।",
+          "pa": "OP ∥ NQ ਹੈ, ਇਸ ਲਈ ∠POR = ∠QNR ਤੇ ∠OPR = ∠NQR। ਇਨ੍ਹਾਂ ਕੋਣਾਂ ਵਿਚਲੀਆਂ ਭੁਜਾਵਾਂ ਬਰਾਬਰ ਹਨ, ਇਸ ਲਈ △POR ≅ △QNR (ASA)।"
         },
         {
           "sourceMasked": "By corresponding parts of congruent triangles, OR = RN. Hence R is the midpoint of ON, so OR = {{0}}/{{1}} = {{2}} cm.",
@@ -87,9 +87,9 @@ export const GEO_LOCALIZATION_EDITORIAL_TEMPLATES_V2_D2 = Object.freeze(
           "pa": "AB ∥ CD ਹੋਣ ਕਰਕੇ ਵਿਕਰਣ AC ਨਾਲ ਇੱਕਾਂਤਰ ਅੰਦਰੂਨੀ ਕੋਣ ਬਰਾਬਰ ਹਨ: ∠BAC = ∠DCA।"
         },
         {
-          "sourceMasked": "Now AB = CD, AC is common to both triangles, and the included angles are equal. Therefore triangles BAC and DCA are congruent by SAS.",
-          "hi": "अब AB = CD, AC दोनों त्रिभुजों की सामान्य भुजा है और बीच के कोण बराबर हैं। इसलिए त्रिभुज BAC और DCA, SAS से सर्वांगसम हैं।",
-          "pa": "ਹੁਣ AB = CD, AC ਦੋਵੇਂ ਤਿਕੋਣਾਂ ਦੀ ਸਾਂਝੀ ਭੁਜਾ ਹੈ ਅਤੇ ਵਿਚਕਾਰਲੇ ਕੋਣ ਬਰਾਬਰ ਹਨ। ਇਸ ਲਈ ਤਿਕੋਣ BAC ਅਤੇ DCA, SAS ਨਾਲ ਸਰਵਾਂਗਸਮ ਹਨ।"
+          "sourceMasked": "AB = CD and AC is common. The equal angles lie between these sides, so △BAC ≅ △DCA (SAS).",
+          "hi": "AB = CD है और AC दोनों त्रिभुजों की साझी भुजा है। बराबर कोण इन्हीं भुजाओं के बीच हैं, इसलिए △BAC ≅ △DCA (SAS)।",
+          "pa": "AB = CD ਹੈ ਤੇ AC ਦੋਵੇਂ ਤਿਕੋਣਾਂ ਦੀ ਸਾਂਝੀ ਭੁਜਾ ਹੈ। ਬਰਾਬਰ ਕੋਣ ਇਨ੍ਹਾਂ ਭੁਜਾਵਾਂ ਵਿਚਕਾਰ ਹਨ, ਇਸ ਲਈ △BAC ≅ △DCA (SAS)।"
         },
         {
           "sourceMasked": "So their corresponding sides BC and DA are equal. Since AD = {{0}} cm, BC = {{1}} cm.",

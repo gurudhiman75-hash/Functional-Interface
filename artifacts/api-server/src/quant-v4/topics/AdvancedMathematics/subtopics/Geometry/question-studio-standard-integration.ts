@@ -1,3 +1,4 @@
+import { GEOMETRY_EXTENSIONS } from "./GEO-001/editorial-extensions";
 import {
   GEO_PERMANENT_ENGLISH_RUNTIME_DEFINITIONS_V1,
   getGeometryPermanentEnglishRuntimeDefinitionV1,
@@ -45,9 +46,7 @@ export const GEO_001_QUESTION_STUDIO_LANGUAGES = Object.freeze([
 ] as const);
 
 export const GEO_001_QUESTION_STUDIO_QL_IDS: readonly Geo001QuestionStudioQlId[] = Object.freeze(
-  GEO_PERMANENT_ENGLISH_RUNTIME_DEFINITIONS_V1.map(
-    (definition) => definition.qlId as Geo001QuestionStudioQlId,
-  ),
+  [...GEO_PERMANENT_ENGLISH_RUNTIME_DEFINITIONS_V1.map(definition => definition.qlId as Geo001QuestionStudioQlId), ...GEOMETRY_EXTENSIONS.map(definition => definition.qlId)],
 );
 
 export const GEO_001_QUESTION_STUDIO_CP_IDS: readonly Geo001QuestionStudioCpId[] = Object.freeze(
@@ -56,8 +55,8 @@ export const GEO_001_QUESTION_STUDIO_CP_IDS: readonly Geo001QuestionStudioCpId[]
     .map((cpId) => cpId as Geo001QuestionStudioCpId),
 );
 
-if (GEO_001_QUESTION_STUDIO_QL_IDS.length !== 75) {
-  throw new Error("GEO-001 Question Studio QL registry must contain exactly 75 QLs.");
+if (GEO_001_QUESTION_STUDIO_QL_IDS.length !== 102 || new Set(GEO_001_QUESTION_STUDIO_QL_IDS).size !== 102) {
+  throw new Error("GEO-001 Question Studio QL registry must contain exactly 102 unique QLs.");
 }
 if (GEO_001_QUESTION_STUDIO_CP_IDS.length !== 14) {
   throw new Error("GEO-001 Question Studio CP registry must contain exactly 14 checkpoints.");
@@ -112,6 +111,8 @@ export function inferGeo001QuestionStudioCpFromQl(
 ): Geo001QuestionStudioCpId | undefined {
   const qlId = String(value ?? "").trim();
   if (!/^GEO-QL-\d{3}$/u.test(qlId)) return undefined;
+  const extension = GEOMETRY_EXTENSIONS.find(candidate => candidate.qlId === qlId);
+  if (extension) return extension.cpId;
   const definition = GEO_PERMANENT_ENGLISH_RUNTIME_DEFINITIONS_V1.find(
     (candidate) => candidate.qlId === qlId,
   );
@@ -188,6 +189,8 @@ function matchingVariantIndexesForDifficulty(
   seed: string,
   difficulty: Geo001QuestionStudioDifficulty,
 ): number[] {
+  const extension = GEOMETRY_EXTENSIONS.find(candidate => candidate.qlId === qlId);
+  if (extension) return difficulty === extension.difficulty ? [0] : [];
   const definition = getGeometryPermanentEnglishRuntimeDefinitionV1(qlId);
   const matches: number[] = [];
   for (let variantIndex = 0; variantIndex < definition.prototypeIds.length; variantIndex += 1) {
@@ -202,7 +205,7 @@ export function listGeo001CpSupportedDifficulties(cpId: string): Geo001QuestionS
   if (!GEO_001_QUESTION_STUDIO_CP_IDS.includes(cpId as Geo001QuestionStudioCpId)) {
     throw new Error(`Unknown GEO-001 checkpoint ${cpId}`);
   }
-  const definitions = GEO_PERMANENT_ENGLISH_RUNTIME_DEFINITIONS_V1.filter(item => item.cpId === cpId);
+  const definitions = GEO_001_QUESTION_STUDIO_QL_IDS.filter(qlId => inferGeo001QuestionStudioCpFromQl(qlId) === cpId).map(qlId => ({qlId}));
   return (["Easy", "Medium", "Hard"] as const).filter(difficulty =>
     definitions.some(definition =>
       matchingVariantIndexesForDifficulty(definition.qlId, `geo-difficulty-eligibility:${difficulty}`, difficulty).length > 0,
@@ -242,7 +245,20 @@ function buildQuestionStudioPackage(
   language: Geo001QuestionStudioLanguage,
   difficulty?: Geo001QuestionStudioDifficulty,
 ) {
-  const item = generateFrozenGeometryItem(qlId, seed, language, difficulty) as any;
+  const extension = GEOMETRY_EXTENSIONS.find(candidate => candidate.qlId === qlId);
+  const generated = extension ? extension.generate(qlId, seed, language) : null;
+  const item = generated ? {
+    qlId, cpId: generated.cpId, learnerDecision: generated.definition.label,
+    canonicalSolveModeFamilyId: `GEO-SM-${qlId.slice(-3)}`, proposalKey: generated.kind,
+    prototypeId: `${extension!.code}-EXT-${generated.kind}`, prototypeSolveMode: generated.kind,
+    variantIndex: generated.caseIndex, difficulty: generated.definition.difficulty,
+    question: generated.stem, options: generated.options, correctIndex: generated.correctIndex,
+    canonicalAnswer: generated.answer, explanation: generated.explanation,
+    explanationLines: generated.explanation.split("\n"), theoremNames: [],
+    stemSvg: null, diagramModel: null, diagramFingerprint: null,
+    canonicalGeometryFingerprint: `${qlId}:${generated.reviewId}:${generated.answer}`,
+    freezeAuthorityId: null, rawPrototypeQuestion: {validation: {ok:true,errors:[]}},
+  } : generateFrozenGeometryItem(qlId, seed, language, difficulty) as any;
   if (difficulty && item.difficulty !== difficulty) {
     throw new Error(`${qlId}: requested ${difficulty} but frozen source generated ${String(item.difficulty)}.`);
   }
@@ -259,11 +275,10 @@ function buildQuestionStudioPackage(
     variantIndex: item.variantIndex,
     englishFreezeAuthorityId: item.freezeAuthorityId,
     multilingualFreezeAuthorityId: item.multilingualFreezeAuthorityId ?? null,
-    multilingualFreezeProofAuthorityId: GEO_PERMANENT_MULTILINGUAL_FREEZE_PROOF_V1.authorityId,
-    approvedMultilingualReviewArtifactId:
-      GEO_PERMANENT_MULTILINGUAL_FREEZE_PROOF_V1.provenClaims.approvedReviewArtifactId,
-    approvedMultilingualReviewArtifactDigest:
-      GEO_PERMANENT_MULTILINGUAL_FREEZE_PROOF_V1.provenClaims.approvedReviewArtifactDigest,
+    multilingualFreezeProofAuthorityId: extension ? null : GEO_PERMANENT_MULTILINGUAL_FREEZE_PROOF_V1.authorityId,
+    approvedMultilingualReviewArtifactId: extension ? null : GEO_PERMANENT_MULTILINGUAL_FREEZE_PROOF_V1.provenClaims.approvedReviewArtifactId,
+    approvedMultilingualReviewArtifactDigest: extension ? null : GEO_PERMANENT_MULTILINGUAL_FREEZE_PROOF_V1.provenClaims.approvedReviewArtifactDigest,
+    editorialExtensionAuthorityId: extension ? `GEO-${extension.code}-EXAM-EXTENSION-V1` : null,
   });
 
   return Object.freeze({
@@ -292,7 +307,7 @@ function buildQuestionStudioPackage(
     diagramFingerprint: item.diagramFingerprint,
     validation: item.rawPrototypeQuestion.validation,
     runtimeMode: "QUESTION_STUDIO_ACTIVE" as const,
-    reviewStatus: "FROZEN_MULTILINGUAL_CONTENT_AUTHORITY" as const,
+    reviewStatus: extension ? "EDITORIAL_EXTENSION_REVIEW_REQUIRED" as const : "FROZEN_MULTILINGUAL_CONTENT_AUTHORITY" as const,
     questionStudioDiscoverable: true,
     questionBankStatus: "NOT_STORED" as const,
     questionBankWritable: false,
@@ -307,7 +322,7 @@ function buildQuestionStudioPackage(
       prototypeId: item.prototypeId,
       prototypeSolveMode: item.prototypeSolveMode,
       variantIndex: item.variantIndex,
-      difficultyRoutingMode: difficulty ? "FROZEN_SOURCE_DIFFICULTY_MATCH" : "FROZEN_SOURCE_MIXED",
+      difficultyRoutingMode: extension ? (difficulty ? "EDITORIAL_EXTENSION_DIFFICULTY_MATCH" : "EDITORIAL_EXTENSION_MIXED") : (difficulty ? "FROZEN_SOURCE_DIFFICULTY_MATCH" : "FROZEN_SOURCE_MIXED"),
       sourceDifficulty: item.difficulty,
     }),
   });
@@ -453,13 +468,7 @@ export async function generateGeo001StandardQuestionStudioBatch(
   }
   const fixedCp = (explicitCp ?? inferredCp) as Geo001QuestionStudioCpId | undefined;
 
-  const scopeDefinitions = explicitQl
-    ? [getGeometryPermanentEnglishRuntimeDefinitionV1(explicitQl)]
-    : fixedCp
-      ? GEO_PERMANENT_ENGLISH_RUNTIME_DEFINITIONS_V1.filter(
-          (definition) => definition.cpId === fixedCp,
-        )
-      : [...GEO_PERMANENT_ENGLISH_RUNTIME_DEFINITIONS_V1];
+  const scopeDefinitions = (explicitQl ? [explicitQl] : GEO_001_QUESTION_STUDIO_QL_IDS.filter(qlId => !fixedCp || inferGeo001QuestionStudioCpFromQl(qlId) === fixedCp)).map(qlId => ({qlId}));
 
   const eligibilityProbeSeed = `geo-difficulty-eligibility:${difficulty ?? "Mixed"}`;
   const eligibleDefinitions = difficulty
@@ -514,7 +523,7 @@ export async function generateGeo001StandardQuestionStudioBatch(
       seed: batchSeed,
       timestamp: Date.now(),
       runtimeMode: "QUESTION_STUDIO_ACTIVE",
-      reviewStatus: "FROZEN_MULTILINGUAL_CONTENT_AUTHORITY",
+      reviewStatus: questionPackages.some(pkg => pkg.reviewStatus === "EDITORIAL_EXTENSION_REVIEW_REQUIRED") ? "EDITORIAL_EXTENSION_REVIEW_REQUIRED" : "FROZEN_MULTILINGUAL_CONTENT_AUTHORITY",
       questionStudioDiscoverable: true,
       questionBankStatus: "NOT_STORED",
       questionBankWritable: false,
@@ -526,7 +535,7 @@ export async function generateGeo001StandardQuestionStudioBatch(
       canonicalProblemId: fixedCp ?? "MIXED",
       questionLanguageId: explicitQl ?? "MIXED",
       mathematicalAuthorityLanguage: "en",
-      lifecyclePolicy: "QUESTION_STUDIO_ONLY_FROZEN_MULTILINGUAL",
+      lifecyclePolicy: "QUESTION_STUDIO_REVIEW_ONLY",
       multilingualFreezeProofAuthorityId:
         GEO_PERMANENT_MULTILINGUAL_FREEZE_PROOF_V1.authorityId,
       multilingualFreezeArtifactId:
@@ -546,7 +555,9 @@ export const GEO_001_QUESTION_STUDIO_STANDARD_INTEGRATION_V1 = Object.freeze({
   sourceMultilingualFreezeProofAuthorityId:
     GEO_PERMANENT_MULTILINGUAL_FREEZE_PROOF_V1.authorityId,
   packageId: "GEO-001",
-  permanentQlCount: GEO_001_QUESTION_STUDIO_QL_IDS.length,
+  permanentQlCount: GEO_PERMANENT_ENGLISH_RUNTIME_DEFINITIONS_V1.length,
+  editorialExtensionQlCount: GEOMETRY_EXTENSIONS.length,
+  questionStudioQlCount: GEO_001_QUESTION_STUDIO_QL_IDS.length,
   cpCount: GEO_001_QUESTION_STUDIO_CP_IDS.length,
   supportedLanguages: GEO_001_QUESTION_STUDIO_LANGUAGES,
   lifecycle: Object.freeze({
