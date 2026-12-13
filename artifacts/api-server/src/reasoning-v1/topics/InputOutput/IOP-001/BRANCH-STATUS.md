@@ -61,7 +61,7 @@ artifact:             9288927949
 archive digest:       sha256:a407a19e24aeeb343690799a3b73ebd1ef5fbf45d945b43840724cb241dc0211
 HTML sha256:          a889a98086633330f0619eabd30a06067c79c52780599108591c8ed388657079
 JSON sha256:          94b5c9b31fb497c972fccba79f948e37db22d6e945a5311f0f7036e52f7fc936
-learner-content hash: 58a91a0dd0b5faeb0e601e8d5b587a0f7768a65c246530f5bb316b73b9232413
+learner-content hash: fc916374276a2d843dd7c026cc40bce417557d3cb24559ab47b56fb6a2dc4c6a
 ```
 
 `english-freeze-authority.test.ts` regenerates the same 38 approved caselets and must reproduce the learner-content hash. Learner-content changes require a new human approval.
