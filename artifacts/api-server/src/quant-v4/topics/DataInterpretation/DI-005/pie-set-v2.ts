@@ -547,7 +547,7 @@ function buildDrafts(seed: string, stimulus: Di005V2Stimulus): Readonly<Record<D
         keyIdea: "Convert the two sector shares to counts, then subtract the smaller count from the larger one.",
         steps: [
           `${differenceFirst.category} count = ${stimulus.totalValue} × ${differenceFirst.percent}/100 = ${differenceFirstCount}; ${differenceSecond.category} count = ${stimulus.totalValue} × ${differenceSecond.percent}/100 = ${differenceSecondCount}.`,
-          `Difference = |${differenceFirstCount} - ${differenceSecondCount}| = ${differenceCount}.`,
+          `Difference = |${differenceFirstCount} − ${differenceSecondCount}| = ${differenceCount}.`,
         ],
       },
       evidence: { firstIndex: differenceFirstIndex, secondIndex: differenceSecondIndex },

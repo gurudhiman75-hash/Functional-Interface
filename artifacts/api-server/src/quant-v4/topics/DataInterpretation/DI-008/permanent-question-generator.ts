@@ -1,5 +1,6 @@
 import { generateDi008V2ReviewSet } from "./arithmetic-set-v2";
 import type { Di008V2ExamProfile, Di008V2TaskKind } from "./arithmetic-v2-types";
+import type { SalesLang } from "./arithmetic-language-v2";
 
 const MAX_TASK_SEARCH_ATTEMPTS = 256;
 
@@ -7,13 +8,14 @@ export function generateDi008PermanentQuestion(input: {
   seed: string;
   examProfile: Di008V2ExamProfile;
   taskKind: Di008V2TaskKind;
+  language?: SalesLang;
 }) {
   const seed = input.seed.trim();
   if (!seed) throw new Error("DI-008 permanent generation requires a non-empty seed.");
 
   for (let attempt = 0; attempt < MAX_TASK_SEARCH_ATTEMPTS; attempt += 1) {
     const sourceSeed = `${seed}:PERM:${input.taskKind}:${attempt}`;
-    const set = generateDi008V2ReviewSet({ seed: sourceSeed, examProfile: input.examProfile });
+    const set = generateDi008V2ReviewSet({ seed: sourceSeed, examProfile: input.examProfile, language: input.language ?? "en" });
     const question = set.questions.find((item) => item.kind === input.taskKind);
     if (!question) continue;
 

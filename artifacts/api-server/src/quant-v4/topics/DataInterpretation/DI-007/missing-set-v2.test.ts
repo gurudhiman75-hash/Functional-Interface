@@ -103,7 +103,8 @@ for (let seedIndex = 1; seedIndex <= 120; seedIndex += 1) {
       assert(!/\b(?:two visible table values|two values shown|combined value)\b/iu.test(question.stem), `${question.questionId} leaked generic table-value wording.`);
       if (question.answer.endsWith("%")) {
         assert(!/\d+\.\d+%/u.test([question.answer, ...question.options].join(" ")), `${question.questionId} exposes a decimal percentage.`);
-        assert(/approximately/iu.test(question.stem), `${question.questionId} rounds a percentage without signaling approximation.`);
+        assert(!/approximately|about|nearly/iu.test(question.stem), `${question.questionId} percentage answers must be exact, not approximate.`);
+        assert(question.explanation.steps[question.explanation.steps.length - 1].includes(question.answer), `${question.questionId} last step does not state the answer.`);
       }
       assert(question.optionMetadata.filter((option) => option.misconceptionId === "CORRECT").length === 1, `${question.questionId} does not have one correct metadata entry.`);
       assert(question.explanation.keyIdea.length >= 35 && question.explanation.steps.length >= 2, `${question.questionId} explanation is too thin.`);

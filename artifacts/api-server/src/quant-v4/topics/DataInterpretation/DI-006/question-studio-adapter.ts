@@ -1,4 +1,3 @@
-import {localizeDiExtensionSet} from "../native-extension-v1";
 import { hashSeed } from "../DI-001/exact";
 import {
   DI006_PERMANENT_OWNERSHIP,
@@ -206,7 +205,7 @@ async function generateDi006AdvancedQuestionStudioBatch(request: Di006QuestionSt
 
   for (let index = 0; index < count; index += 1) {
     const seed = `${batchSeed}:${index}`;
-    const source=generateDi006AdvancedCaseletSet({ seed, examProfile });const set=languageValue==="en"?source:localizeDiExtensionSet(source,languageValue as "hi"|"pa");
+    const set = generateDi006AdvancedCaseletSet({ seed, examProfile, language: languageValue as "en" | "hi" | "pa" });
     questionPackages.push(set);
     const pool = difficulty ? set.questions.filter((question) => question.difficulty === difficulty) : set.questions;
     const question = pool[index % pool.length]!;

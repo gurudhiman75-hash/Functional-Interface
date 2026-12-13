@@ -99,19 +99,12 @@ for (let seedIndex = 1; seedIndex <= 120; seedIndex += 1) {
     for (const question of first.questions) {
       assert(!/nearest whole|round(?:ed)? to the nearest|give the nearest whole/iu.test(question.stem), `${question.questionId} contains an explicit rounding instruction.`);
       if (question.kind === "SERIES_AVERAGE") {
-        const measurePatterns: Readonly<Record<string, RegExp>> = {
-          ANNUAL_SALES: /units sold|units did .* sell|sales volume/iu,
-          MONTHLY_PRODUCTION: /production|produce/iu,
-          TEST_SELECTIONS: /candidates (?:were )?selected/iu,
-          LIBRARY_ISSUES: /books issued|books did .* issue/iu,
-          TICKET_SALES: /tickets sold|tickets did .* sell|ticket sales/iu,
-          PACKAGE_DISPATCH: /packages dispatched|packages did .* dispatch/iu,
-        };
-        assert(measurePatterns[first.stimulus.contextId]?.test(question.stem), `${question.questionId} (${first.stimulus.contextId}: ${question.stem}) does not name its scenario's measured activity.`);
+        assert(question.stem.includes(first.stimulus.unit), `${question.questionId} (${first.stimulus.contextId}: ${question.stem}) does not name what was counted.`);
         assert(!/average value|mean of the five .* values|per category/iu.test(question.stem), `${question.questionId} uses a context-free average prompt.`);
       }
       if (["PERCENT_CHANGE_WITHIN_SERIES", "CATEGORY_SHARE_OF_SERIES_TOTAL", "TOTAL_SERIES_PERCENT_EXCESS"].includes(question.kind)) {
-        assert(/approximately|approximate|about/iu.test(question.stem), `${question.questionId} has a rounded percentage answer but does not signal approximation.`);
+        const rounded = question.explanation.steps.some((step) => step.includes("≈"));
+        assert(rounded === /approximately/iu.test(question.stem), `${question.questionId} must say "approximately" exactly when the percentage is rounded.`);
       }
       assert(question.options.length === first.optionCount, `${question.questionId} has the wrong option count.`);
       assert(question.optionMetadata.length === first.optionCount, `${question.questionId} option metadata count drifted.`);

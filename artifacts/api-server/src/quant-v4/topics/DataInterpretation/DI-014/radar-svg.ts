@@ -9,6 +9,6 @@ export function renderDi014RadarSvg(s:Di014RadarStimulus){
   const pts=s.points.map((p,i)=>{const q=polar(cx,cy,maxR*p.applications/maxTick,i,n);return{...q,value:p.applications};});
   parts.push(`<polygon points="${pts.map(p=>`${p.x.toFixed(2)},${p.y.toFixed(2)}`).join(" ")}" fill="#6c8cf5" fill-opacity=".10" stroke="#4c67c8" stroke-width="2.5"/>`);
   pts.forEach((p,i)=>{const labelX=i===0?p.x-10:p.x,labelAnchor=i===0?"end":"middle";parts.push(`<circle data-application-point="${i}" data-value="${p.value}" cx="${p.x.toFixed(2)}" cy="${p.y.toFixed(2)}" r="4.5" fill="white" stroke="#4c67c8" stroke-width="2"/><text data-application-value="${i}" x="${labelX.toFixed(2)}" y="${(p.y-10).toFixed(2)}" text-anchor="${labelAnchor}" font-size="11" font-weight="700" fill="#4c67c8">${p.value}</text>`);});
-  parts.push(`<text x="${cx}" y="590" text-anchor="middle" font-size="12" fill="#667085">Applications received</text></svg>`);
+  parts.push(`<text x="${cx}" y="590" text-anchor="middle" font-size="12" fill="#667085">${esc(s.caption??"Applications received")}</text></svg>`);
   return parts.join("");
 }

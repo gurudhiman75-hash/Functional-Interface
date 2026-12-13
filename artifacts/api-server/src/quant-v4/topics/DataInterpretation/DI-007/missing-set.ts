@@ -205,7 +205,7 @@ function buildDrafts(stimulus: Di007Stimulus, examProfile: Di007ExamProfile): Dr
         keyIdea: "First turn the additional condition into the complete Series B total, then subtract the four visible Series B values.",
         steps: [
           `Series B total from the condition = ${totalB}; visible Series B subtotal = ${visibleBValues.join(" + ")} = ${visibleBTotal}.`,
-          `Missing ${hiddenPoint.period} value = ${totalB} - ${visibleBTotal} = ${hidden}.`,
+          `Missing ${hiddenPoint.period} value = ${totalB} − ${visibleBTotal} = ${hidden}.`,
         ],
         shortcut: "Treat the aggregate condition as a way to recover the column total; after that, Missing = total − visible subtotal.",
         trap: "Do not stop at the Series B total or the visible subtotal. The question asks for the single unprinted cell.",

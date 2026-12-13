@@ -1,4 +1,17 @@
 import { gcdBigInt, hashSeed, pick, ratioDisplay, seededRandom, shuffle } from "../DI-001/exact";
+import {
+  CASELET_CONTEXTS,
+  L,
+  caseletInstruction,
+  caseletWords,
+  end,
+  fractionRelation,
+  measure,
+  measurePair,
+  percentRelation,
+  ratioRelation,
+  type CaseletLang,
+} from "./caselet-language-v2";
 import type {
   Di006V2Difficulty,
   Di006V2ExamProfile,
@@ -11,6 +24,10 @@ import type {
   Di006V2TaskKind,
   Di006V2ValidationCheck,
 } from "./caselet-v2-types";
+
+// DI-006 caselets are written separately in English, Hindi and Punjabi.
+// The seed alone decides the data, the facts, the questions and the option
+// order, so the three languages always carry the same numbers and answers.
 
 export const DI006_V2_TASK_KINDS: readonly Di006V2TaskKind[] = [
   "DIRECT_STATED_VALUE",
@@ -42,6 +59,8 @@ export const DI006_V2_DIFFICULTY: Readonly<Record<Di006V2TaskKind, Di006V2Diffic
   RELATIVE_PERCENT_EXCESS: "Hard",
 };
 
+export const DI006_V2_CONTEXT_IDS = CASELET_CONTEXTS.map((context) => context.id);
+
 const EASY_KINDS = DI006_V2_TASK_KINDS.filter((kind) => DI006_V2_DIFFICULTY[kind] === "Easy");
 const MEDIUM_KINDS = DI006_V2_TASK_KINDS.filter((kind) => DI006_V2_DIFFICULTY[kind] === "Medium");
 const HARD_KINDS = DI006_V2_TASK_KINDS.filter((kind) => DI006_V2_DIFFICULTY[kind] === "Hard");
@@ -51,60 +70,19 @@ const OPTION_COUNT: Readonly<Record<Di006V2ExamProfile, 4 | 5>> = {
   BANKING_PRELIMS: 5,
 };
 
+// Every family adds up to 20, 25 or 50, so each share of the total is a whole
+// percentage. All unit sizes are even, so the average of any two is whole too.
 const VALUE_FAMILIES = [
   [6, 5, 4, 3, 7],
   [5, 4, 3, 6, 7],
-  [9, 6, 3, 4, 8],
-  [10, 8, 5, 6, 11],
-  [12, 10, 9, 5, 14],
+  [8, 6, 4, 5, 2],
+  [11, 9, 7, 8, 15],
+  [9, 12, 6, 8, 15],
+  [4, 5, 2, 3, 6],
+  [10, 8, 6, 9, 17],
 ] as const;
 
-const UNIT_POOL = [20, 25, 40, 50, 60, 80] as const;
-
-const CONTEXTS = [
-  {
-    id: "SERVICE_BRANCHES",
-    title: "Service requests handled by five branches",
-    categories: ["North Branch", "South Branch", "East Branch", "West Branch", "Central Branch"],
-    totalLabel: "Total service requests",
-    unit: "requests",
-  },
-  {
-    id: "DEPARTMENT_EMPLOYEES",
-    title: "Employees working in five departments",
-    categories: ["Sales", "Accounts", "Operations", "Support", "Administration"],
-    totalLabel: "Total employees",
-    unit: "employees",
-  },
-  {
-    id: "COURSE_ENROLMENT",
-    title: "Students enrolled in five courses",
-    categories: ["Course A", "Course B", "Course C", "Course D", "Course E"],
-    totalLabel: "Total students",
-    unit: "students",
-  },
-  {
-    id: "PRODUCT_OUTPUT",
-    title: "Production distributed among five products",
-    categories: ["Product P", "Product Q", "Product R", "Product S", "Product T"],
-    totalLabel: "Total production",
-    unit: "units",
-  },
-  {
-    id: "ORDER_CATEGORIES",
-    title: "Orders received in five categories",
-    categories: ["Category A", "Category B", "Category C", "Category D", "Category E"],
-    totalLabel: "Total orders",
-    unit: "orders",
-  },
-  {
-    id: "BOOK_CATEGORIES",
-    title: "Books issued in five categories",
-    categories: ["Fiction", "Science", "History", "Commerce", "General"],
-    totalLabel: "Total books issued",
-    unit: "books",
-  },
-] as const;
+const UNIT_POOL = [20, 30, 40, 50, 60, 80] as const;
 
 const TOPOLOGIES = [
   { id: "T1", directIndex: 1, edges: [[1, 0], [0, 2], [1, 3]] as const },
@@ -152,93 +130,13 @@ function surface(seed: string, variants: readonly string[]) {
   return { id: "S" + String(index + 1), text: variants[index]! };
 }
 
-function pair(seed: string, indexes: readonly number[]): [number, number] {
-  return shuffle(seededRandom(seed), [...indexes]).slice(0, 2) as [number, number];
-}
-
 function reducedFraction(numerator: number, denominator: number) {
   const divisor = Number(gcdBigInt(BigInt(numerator), BigInt(denominator)));
   return { numerator: numerator / divisor, denominator: denominator / divisor };
 }
 
-function totalSentence(contextId: string, total: number) {
-  switch (contextId) {
-    case "SERVICE_BRANCHES": return "The five branches handled a total of " + total + " service requests.";
-    case "DEPARTMENT_EMPLOYEES": return "A company has " + total + " employees across the five departments.";
-    case "COURSE_ENROLMENT": return "A total of " + total + " students are enrolled across the five courses.";
-    case "PRODUCT_OUTPUT": return "The combined production of the five products is " + total + " units.";
-    case "ORDER_CATEGORIES": return "A total of " + total + " orders were received across the five categories.";
-    case "BOOK_CATEGORIES": return "A library issued a total of " + total + " books across the five categories.";
-    default: throw new Error("DI-006 V2 unknown context: " + contextId);
-  }
-}
-
-function directSentence(contextId: string, name: string, value: number) {
-  switch (contextId) {
-    case "SERVICE_BRANCHES": return name + " handled " + value + " service requests.";
-    case "DEPARTMENT_EMPLOYEES": return name + " has " + value + " employees.";
-    case "COURSE_ENROLMENT": return value + " students are enrolled in " + name + ".";
-    case "PRODUCT_OUTPUT": return "Production of " + name + " is " + value + " units.";
-    case "ORDER_CATEGORIES": return name + " received " + value + " orders.";
-    case "BOOK_CATEGORIES": return "The number of books issued in " + name + " is " + value + ".";
-    default: throw new Error("DI-006 V2 unknown context: " + contextId);
-  }
-}
-
-function remainderSentence(contextId: string, name: string) {
-  switch (contextId) {
-    case "SERVICE_BRANCHES": return "The remaining service requests were handled by " + name + ".";
-    case "DEPARTMENT_EMPLOYEES": return "The remaining employees work in " + name + ".";
-    case "COURSE_ENROLMENT": return "The remaining students are enrolled in " + name + ".";
-    case "PRODUCT_OUTPUT": return name + " makes up the remaining production.";
-    case "ORDER_CATEGORIES": return "The remaining orders were received in " + name + ".";
-    case "BOOK_CATEGORIES": return "The remaining books issued were from " + name + ".";
-    default: throw new Error("DI-006 V2 unknown context: " + contextId);
-  }
-}
-
-function relationText(contextId: string, targetName: string, sourceName: string, target: number, source: number, unit: string) {
-  const differencePercent = ((target - source) * 100) / source;
-  const comparison = differencePercent > 0 ? "more" : "fewer";
-  const magnitude = Math.abs(differencePercent);
-
-  const percentageSentence = () => {
-    switch (contextId) {
-      case "SERVICE_BRANCHES": return targetName + " handled " + magnitude + "% " + comparison + " service requests than " + sourceName + ".";
-      case "DEPARTMENT_EMPLOYEES": return targetName + " has " + magnitude + "% " + comparison + " employees than " + sourceName + ".";
-      case "COURSE_ENROLMENT": return "Enrollment in " + targetName + " is " + magnitude + "% " + (differencePercent > 0 ? "higher" : "lower") + " than in " + sourceName + ".";
-      case "PRODUCT_OUTPUT": return "Production of " + targetName + " is " + magnitude + "% " + (differencePercent > 0 ? "higher" : "lower") + " than that of " + sourceName + ".";
-      case "ORDER_CATEGORIES": return targetName + " received " + magnitude + "% " + comparison + " orders than " + sourceName + ".";
-      case "BOOK_CATEGORIES": return "The number of books issued in " + targetName + " is " + magnitude + "% " + (differencePercent > 0 ? "higher" : "lower") + " than in " + sourceName + ".";
-      default: throw new Error("DI-006 V2 unknown context: " + contextId);
-    }
-  };
-
-  const fractionSentence = (numerator: number, denominator: number) => {
-    const fraction = numerator + "/" + denominator;
-    switch (contextId) {
-      case "SERVICE_BRANCHES": return targetName + " handled " + fraction + " as many service requests as " + sourceName + ".";
-      case "DEPARTMENT_EMPLOYEES": return "The number of employees in " + targetName + " is " + fraction + " of that in " + sourceName + ".";
-      case "COURSE_ENROLMENT": return "The number of students in " + targetName + " is " + fraction + " of that in " + sourceName + ".";
-      case "PRODUCT_OUTPUT": return "Production of " + targetName + " is " + fraction + " of that of " + sourceName + ".";
-      case "ORDER_CATEGORIES": return "Orders received in " + targetName + " are " + fraction + " of those in " + sourceName + ".";
-      case "BOOK_CATEGORIES": return "The number of books issued in " + targetName + " is " + fraction + " of that in " + sourceName + ".";
-      default: throw new Error("DI-006 V2 unknown context: " + contextId);
-    }
-  };
-
-  if (Number.isInteger(differencePercent) && differencePercent !== 0 && magnitude <= 100) {
-    return {
-      learnerText: percentageSentence(),
-      explanationStep: targetName + " = " + sourceName + " × " + (100 + differencePercent) + "/100 = " + target + " " + unit + ".",
-    };
-  }
-
-  const fraction = reducedFraction(target, source);
-  return {
-    learnerText: fractionSentence(fraction.numerator, fraction.denominator),
-    explanationStep: targetName + " = " + fraction.numerator + "/" + fraction.denominator + " of " + sourceName + " = " + target + " " + unit + ".",
-  };
+function capital(text: string) {
+  return text.charAt(0).toUpperCase() + text.slice(1);
 }
 
 export function resolveDi006V2Counts(stimulus: Di006V2Stimulus): number[] {
@@ -257,23 +155,71 @@ export function resolveDi006V2Counts(stimulus: Di006V2Stimulus): number[] {
   return counts;
 }
 
-function buildStimulus(seed: string): Di006V2Stimulus {
-  const context = pick(seededRandom(seed + ":context"), CONTEXTS);
+type RelationStyle = "PERCENT" | "FRACTION" | "RATIO";
+
+function relationWording(
+  lang: CaseletLang,
+  context: (typeof CASELET_CONTEXTS)[number],
+  names: readonly string[],
+  targetIndex: number,
+  sourceIndex: number,
+  target: number,
+  source: number,
+  style: RelationStyle,
+) {
+  const w = caseletWords(lang, context);
+  const t = names[targetIndex]!;
+  const s = names[sourceIndex]!;
+  const e = end(lang);
+  const { numerator: n, denominator: d } = reducedFraction(target, source);
+  if (style === "PERCENT") {
+    const percent = ((target - source) * 100) / source;
+    const factor = 100 + percent;
+    return {
+      learnerText: percentRelation(lang, w, t, s, percent),
+      explanationStep: `${t} = ${s} × ${factor}/100 = ${source} × ${factor}/100 = ${target}${e}`,
+    };
+  }
+  if (style === "FRACTION") {
+    return {
+      learnerText: fractionRelation(lang, w, t, s, n, d),
+      explanationStep: `${t} = ${n}/${d} × ${s} = ${n}/${d} × ${source} = ${target}${e}`,
+    };
+  }
+  const so = L(lang, "so", "इसलिए", "ਇਸ ਲਈ");
+  return {
+    learnerText: ratioRelation(lang, w, t, s, n, d),
+    explanationStep: `${t} : ${s} = ${n} : ${d}, ${so} ${t} = ${source} × ${n}/${d} = ${target}${e}`,
+  };
+}
+
+function chooseStyle(seed: string, target: number, source: number): RelationStyle {
+  const percent = ((target - source) * 100) / source;
+  const styles: RelationStyle[] = ["FRACTION", "RATIO"];
+  if (Number.isInteger(percent) && percent !== 0 && Math.abs(percent) <= 100) styles.push("PERCENT", "PERCENT");
+  return pick(seededRandom(seed), styles);
+}
+
+function buildStimulus(seed: string, lang: CaseletLang): Di006V2Stimulus {
+  const context = pick(seededRandom(seed + ":context"), CASELET_CONTEXTS);
+  const w = caseletWords(lang, context);
   const family = pick(seededRandom(seed + ":family"), VALUE_FAMILIES);
   const unitScale = pick(seededRandom(seed + ":unit"), UNIT_POOL);
   const topology = pick(seededRandom(seed + ":topology"), TOPOLOGIES);
-  const categories = shuffle(seededRandom(seed + ":labels"), context.categories);
+  const order = shuffle(seededRandom(seed + ":labels"), [0, 1, 2, 3, 4]);
+  const categories = order.map((index) => w.categories[index]!);
   const values = family.map((value) => value * unitScale);
   const totalValue = values.reduce((sum, value) => sum + value, 0);
   const directValue = values[topology.directIndex]!;
   const depths = new Map<number, number>([[topology.directIndex, 0]]);
   const relations: Di006V2Relation[] = [];
 
-  for (const [sourceIndex, targetIndex] of topology.edges) {
+  topology.edges.forEach(([sourceIndex, targetIndex], edgeIndex) => {
     const source = values[sourceIndex]!;
     const target = values[targetIndex]!;
     const fraction = reducedFraction(target, source);
-    const wording = relationText(context.id, categories[targetIndex]!, categories[sourceIndex]!, target, source, context.unit);
+    const style = chooseStyle(seed + ":style:" + edgeIndex, target, source);
+    const wording = relationWording(lang, context, categories, targetIndex, sourceIndex, target, source, style);
     const depth = (depths.get(sourceIndex) ?? 0) + 1;
     depths.set(targetIndex, depth);
     relations.push({
@@ -285,23 +231,25 @@ function buildStimulus(seed: string): Di006V2Stimulus {
       learnerText: wording.learnerText,
       explanationStep: wording.explanationStep,
     });
-  }
+  });
 
   const relationSentences = shuffle(seededRandom(seed + ":fact-order"), relations.map((relation) => relation.learnerText)).join(" ");
   return {
     kind: "CASELET",
     contextId: context.id,
     topologyId: topology.id,
-    title: context.title,
-    instruction: "Read the caselet carefully and answer the five questions that follow.",
-    learnerText:
-      totalSentence(context.id, totalValue) + " " +
-      directSentence(context.id, categories[topology.directIndex]!, directValue) + " " +
-      relationSentences + " " + remainderSentence(context.id, categories[4]!),
+    title: w.title,
+    instruction: caseletInstruction(lang),
+    learnerText: [
+      w.totalSentence(totalValue),
+      w.directSentence(categories[topology.directIndex]!, directValue),
+      relationSentences,
+      w.remainderSentence(categories[4]!),
+    ].join(" "),
     categories,
     totalValue,
-    totalLabel: context.totalLabel,
-    unit: context.unit,
+    totalLabel: w.totalLabel,
+    unit: w.unit,
     directIndex: topology.directIndex,
     directValue,
     relations,
@@ -324,37 +272,26 @@ function fallbackCandidates(answer: string, numericStep: number, counts: readonl
       { text: ratioDisplay(left + right, right), misconceptionId: "FALLBACK_PAIR_TO_SECOND", derivation: "Compares the combined pair with the second term." },
     ];
     for (let offset = 1; offset <= 8; offset += 1) {
-      candidates.push({
-        text: ratioDisplay(left + offset, right),
-        misconceptionId: "FALLBACK_RATIO_LEFT_" + offset,
-        derivation: "Uses a nearby first ratio term after a small reconstruction error.",
-      });
-      candidates.push({
-        text: ratioDisplay(left, right + offset),
-        misconceptionId: "FALLBACK_RATIO_RIGHT_" + offset,
-        derivation: "Uses a nearby second ratio term after a small reconstruction error.",
-      });
+      candidates.push({ text: ratioDisplay(left + offset, right), misconceptionId: "FALLBACK_RATIO_LEFT_" + offset, derivation: "Uses a nearby first ratio term after a small reconstruction error." });
+      candidates.push({ text: ratioDisplay(left, right + offset), misconceptionId: "FALLBACK_RATIO_RIGHT_" + offset, derivation: "Uses a nearby second ratio term after a small reconstruction error." });
     }
     return candidates;
   }
 
-  const percent = answer.match(/^(\d+(?:\.\d+)?)%$/u);
+  const percent = answer.match(/^(\d+)%$/u);
   if (percent) {
     const value = Number(percent[1]);
     const candidates: Candidate[] = [];
-    const deltas = [-25, -20, -15, -10, -5, 5, 10, 15, 20, 25, 30];
+    const deltas = [-8, -4, 4, 8, -12, 12, -16, 16, 20, 24];
     for (const [index, delta] of deltas.entries()) {
-      const candidate = Math.max(1, value + delta);
-      candidates.push({
-        text: String(candidate) + "%",
-        misconceptionId: "FALLBACK_PERCENT_" + index,
-        derivation: "Uses a nearby percentage after a reading or arithmetic error.",
-      });
+      const candidate = value + delta;
+      if (candidate <= 0) continue;
+      candidates.push({ text: String(candidate) + "%", misconceptionId: "FALLBACK_PERCENT_" + index, derivation: "Uses a nearby percentage after a reading or arithmetic error." });
     }
     return candidates;
   }
 
-  if (/^\d+(?:\.\d+)?$/u.test(answer)) {
+  if (/^\d+$/u.test(answer)) {
     const value = Number(answer);
     const step = Math.max(1, numericStep);
     const candidates: Candidate[] = counts.map((count, index) => ({
@@ -363,19 +300,9 @@ function fallbackCandidates(answer: string, numericStep: number, counts: readonl
       derivation: "Uses the value of another category from the same caselet.",
     }));
     for (let offset = 1; offset <= 10; offset += 1) {
-      candidates.push({
-        text: String(value + offset * step),
-        misconceptionId: "FALLBACK_VALUE_HIGH_" + offset,
-        derivation: "Uses a nearby value above the required result after a small calculation error.",
-      });
+      candidates.push({ text: String(value + offset * step), misconceptionId: "FALLBACK_VALUE_HIGH_" + offset, derivation: "Uses a nearby value above the required result after a small calculation error." });
       const lower = value - offset * step;
-      if (lower > 0) {
-        candidates.push({
-          text: String(lower),
-          misconceptionId: "FALLBACK_VALUE_LOW_" + offset,
-          derivation: "Uses a nearby value below the required result after a small calculation error.",
-        });
-      }
+      if (lower > 0) candidates.push({ text: String(lower), misconceptionId: "FALLBACK_VALUE_LOW_" + offset, derivation: "Uses a nearby value below the required result after a small calculation error." });
     }
     return candidates;
   }
@@ -392,9 +319,14 @@ function buildOptions(input: {
 }) {
   const seen = new Set<string>();
   const retained: Di006V2Option[] = [];
+  // Exam options for a whole-number answer are whole numbers, so a distractor
+  // never gives the answer away by being the only clean value.
+  const wholeAnswer = !input.answer.includes(".");
   const add = (candidate: Candidate) => {
     const key = normalize(candidate.text);
     if (!candidate.text.trim() || seen.has(key)) return;
+    if (wholeAnswer && candidate.text.includes(".")) return;
+    if (/^0(?::|%|$)|:0$/u.test(candidate.text) || candidate.text.startsWith("-")) return;
     seen.add(key);
     retained.push(candidate);
   };
@@ -412,16 +344,17 @@ function relationForTarget(stimulus: Di006V2Stimulus, targetIndex: number) {
   return stimulus.relations.find((relation) => relation.targetIndex === targetIndex);
 }
 
-function derivationSteps(stimulus: Di006V2Stimulus, categoryIndex: number): string[] {
-  if (categoryIndex === stimulus.directIndex) {
-    return [stimulus.categories[categoryIndex] + " = " + stimulus.directValue + " " + stimulus.unit + " (given)."];
-  }
-  if (categoryIndex === stimulus.remainderIndex) {
-    return [];
-  }
+function givenStep(lang: CaseletLang, stimulus: Di006V2Stimulus) {
+  const name = stimulus.categories[stimulus.directIndex]!;
+  return `${name} = ${stimulus.directValue} ${L(lang, "(given)", "(दिया है)", "(ਦਿੱਤਾ ਹੈ)")}${end(lang)}`;
+}
+
+function derivationSteps(lang: CaseletLang, stimulus: Di006V2Stimulus, categoryIndex: number): string[] {
+  if (categoryIndex === stimulus.directIndex) return [givenStep(lang, stimulus)];
+  if (categoryIndex === stimulus.remainderIndex) return [];
   const relation = relationForTarget(stimulus, categoryIndex);
   if (!relation) throw new Error("DI-006 V2 missing relation for derived category.");
-  return [...derivationSteps(stimulus, relation.sourceIndex), relation.explanationStep];
+  return [...derivationSteps(lang, stimulus, relation.sourceIndex), relation.explanationStep];
 }
 
 function uniqueSteps(...groups: readonly string[][]) {
@@ -437,71 +370,105 @@ function uniqueSteps(...groups: readonly string[][]) {
   return result;
 }
 
-function valueQuestionSurface(seed: string, stimulus: Di006V2Stimulus, name: string, relationHint = false) {
-  let variants: readonly string[];
-  switch (stimulus.contextId) {
-    case "SERVICE_BRANCHES":
-      variants = [
-        "How many service requests did " + name + " handle?",
-        "What is the number of service requests handled by " + name + "?",
-        (relationHint ? "Using the given relations, how many service requests did " : "According to the caselet, how many service requests did ") + name + " handle?",
-      ];
-      break;
-    case "DEPARTMENT_EMPLOYEES":
-      variants = [
-        "How many employees are in " + name + "?",
-        "What is the number of employees in " + name + "?",
-        (relationHint ? "Using the given relations, find the number of employees in " : "According to the caselet, find the number of employees in ") + name + ".",
-      ];
-      break;
-    case "COURSE_ENROLMENT":
-      variants = [
-        "How many students are enrolled in " + name + "?",
-        "What is the number of students enrolled in " + name + "?",
-        (relationHint ? "Using the given relations, find the enrolment in " : "According to the caselet, find the enrolment in ") + name + ".",
-      ];
-      break;
-    case "PRODUCT_OUTPUT":
-      variants = [
-        "What is the production of " + name + ", in units?",
-        "How many units of " + name + " are produced?",
-        (relationHint ? "Using the given relations, find the production of " : "According to the caselet, find the production of ") + name + ".",
-      ];
-      break;
-    case "ORDER_CATEGORIES":
-      variants = [
-        "How many orders were received in " + name + "?",
-        "What is the number of orders in " + name + "?",
-        (relationHint ? "Using the given relations, find the number of orders in " : "According to the caselet, find the number of orders in ") + name + ".",
-      ];
-      break;
-    case "BOOK_CATEGORIES":
-      variants = [
-        "How many books were issued in " + name + "?",
-        "What is the number of books issued in " + name + "?",
-        (relationHint ? "Using the given relations, find the number of books issued in " : "According to the caselet, find the number of books issued in ") + name + ".",
-      ];
-      break;
-    default:
-      throw new Error("DI-006 V2 unknown context: " + stimulus.contextId);
-  }
-  return surface(seed, variants);
+const KEY_IDEAS: Readonly<Record<Di006V2TaskKind, readonly [string, string, string]>> = {
+  DIRECT_STATED_VALUE: [
+    "This value is stated directly in the passage, so no working is needed.",
+    "यह मान अनुच्छेद में सीधे दिया गया है, इसलिए कोई गणना नहीं करनी है।",
+    "ਇਹ ਮੁੱਲ ਪੈਰੇ ਵਿੱਚ ਸਿੱਧਾ ਦਿੱਤਾ ਗਿਆ ਹੈ, ਇਸ ਲਈ ਕੋਈ ਗਿਣਤੀ ਨਹੀਂ ਕਰਨੀ।",
+  ],
+  SINGLE_RELATION_VALUE: [
+    "Start from the value that is given and apply the one fact that links it to the category asked.",
+    "दिए गए मान से शुरू करके वह एक तथ्य लगाइए जो उसे पूछे गए भाग से जोड़ता है।",
+    "ਦਿੱਤੇ ਮੁੱਲ ਤੋਂ ਸ਼ੁਰੂ ਕਰਕੇ ਉਹ ਇੱਕ ਤੱਥ ਲਗਾਓ ਜੋ ਉਸ ਨੂੰ ਪੁੱਛੇ ਗਏ ਭਾਗ ਨਾਲ ਜੋੜਦਾ ਹੈ।",
+  ],
+  DIFFERENCE_BETWEEN_VALUES: [
+    "Work out both values from the passage and subtract the smaller from the larger.",
+    "दोनों मान अनुच्छेद की मदद से प्राप्त कीजिए और बड़े में से छोटा घटाइए।",
+    "ਦੋਵੇਂ ਮੁੱਲ ਪੈਰੇ ਦੀ ਮਦਦ ਨਾਲ ਪਤਾ ਕਰੋ ਅਤੇ ਵੱਡੇ ਵਿੱਚੋਂ ਛੋਟਾ ਘਟਾਓ।",
+  ],
+  COMBINED_TWO_VALUES: [
+    "Work out both values from the passage and add them.",
+    "दोनों मान अनुच्छेद की मदद से प्राप्त कीजिए और उनका योग लीजिए।",
+    "ਦੋਵੇਂ ਮੁੱਲ ਪੈਰੇ ਦੀ ਮਦਦ ਨਾਲ ਪਤਾ ਕਰੋ ਅਤੇ ਉਨ੍ਹਾਂ ਦਾ ਜੋੜ ਲਓ।",
+  ],
+  RATIO_OF_TWO_VALUES: [
+    "Write the two values in the order asked and divide both by their HCF.",
+    "दोनों मान पूछे गए क्रम में लिखकर दोनों को उनके म.स.प. से भाग दीजिए।",
+    "ਦੋਵੇਂ ਮੁੱਲ ਪੁੱਛੇ ਗਏ ਕ੍ਰਮ ਵਿੱਚ ਲਿਖ ਕੇ ਦੋਹਾਂ ਨੂੰ ਉਨ੍ਹਾਂ ਦੇ ਮ.ਸ.ਵ. ਨਾਲ ਵੰਡੋ।",
+  ],
+  SHARE_OF_TOTAL: [
+    "Percentage share = part ÷ total × 100, where the total is the one stated in the passage.",
+    "प्रतिशत हिस्सा = भाग ÷ कुल × 100, जहाँ कुल वही है जो अनुच्छेद में दिया है।",
+    "ਪ੍ਰਤੀਸ਼ਤ ਹਿੱਸਾ = ਭਾਗ ÷ ਕੁੱਲ × 100, ਜਿੱਥੇ ਕੁੱਲ ਉਹੀ ਹੈ ਜੋ ਪੈਰੇ ਵਿੱਚ ਦਿੱਤਾ ਹੈ।",
+  ],
+  AVERAGE_OF_TWO_VALUES: [
+    "The average of two values is their sum divided by 2.",
+    "दो मानों का औसत उनके योग को 2 से भाग देने पर मिलता है।",
+    "ਦੋ ਮੁੱਲਾਂ ਦੀ ਔਸਤ ਉਨ੍ਹਾਂ ਦੇ ਜੋੜ ਨੂੰ 2 ਨਾਲ ਵੰਡਣ ਉੱਤੇ ਮਿਲਦੀ ਹੈ।",
+  ],
+  CHAINED_RELATION_VALUE: [
+    "This category is linked to the given value through another category, so apply the facts one after another.",
+    "यह भाग दिए गए मान से किसी दूसरे भाग के माध्यम से जुड़ा है, इसलिए तथ्यों को एक-एक करके लगाइए।",
+    "ਇਹ ਭਾਗ ਦਿੱਤੇ ਮੁੱਲ ਨਾਲ ਕਿਸੇ ਹੋਰ ਭਾਗ ਰਾਹੀਂ ਜੁੜਿਆ ਹੈ, ਇਸ ਲਈ ਤੱਥਾਂ ਨੂੰ ਇੱਕ-ਇੱਕ ਕਰਕੇ ਲਗਾਓ।",
+  ],
+  REMAINDER_FROM_TOTAL: [
+    "The last category is whatever is left: the total minus the other four.",
+    "अंतिम भाग वही है जो बचता है: कुल में से बाकी चारों का योग घटाइए।",
+    "ਆਖ਼ਰੀ ਭਾਗ ਉਹੀ ਹੈ ਜੋ ਬਚਦਾ ਹੈ: ਕੁੱਲ ਵਿੱਚੋਂ ਬਾਕੀ ਚਾਰਾਂ ਦਾ ਜੋੜ ਘਟਾਓ।",
+  ],
+  COMBINED_DERIVED_SHARE: [
+    "Add the two values and compare the sum with the full total, not with a part of it.",
+    "दोनों मानों का योग लेकर उसकी तुलना पूरे कुल से कीजिए, उसके किसी भाग से नहीं।",
+    "ਦੋਹਾਂ ਮੁੱਲਾਂ ਦਾ ਜੋੜ ਲੈ ਕੇ ਉਸ ਦੀ ਤੁਲਨਾ ਪੂਰੇ ਕੁੱਲ ਨਾਲ ਕਰੋ, ਉਸ ਦੇ ਕਿਸੇ ਹਿੱਸੇ ਨਾਲ ਨਹੀਂ।",
+  ],
+  REMAINDER_TO_DERIVED_RATIO: [
+    "Get the leftover category from the total, then write the ratio in the order asked.",
+    "बचे हुए भाग को कुल से प्राप्त कीजिए और अनुपात पूछे गए क्रम में लिखिए।",
+    "ਬਚੇ ਹੋਏ ਭਾਗ ਨੂੰ ਕੁੱਲ ਤੋਂ ਪਤਾ ਕਰੋ ਅਤੇ ਅਨੁਪਾਤ ਪੁੱਛੇ ਗਏ ਕ੍ਰਮ ਵਿੱਚ ਲਿਖੋ।",
+  ],
+  RELATIVE_PERCENT_EXCESS: [
+    "Percent more = difference ÷ the smaller value × 100, so the smaller value is the base.",
+    "प्रतिशत अधिक = अंतर ÷ छोटा मान × 100, यानी आधार छोटा मान है।",
+    "ਪ੍ਰਤੀਸ਼ਤ ਵੱਧ = ਫ਼ਰਕ ÷ ਛੋਟਾ ਮੁੱਲ × 100, ਭਾਵ ਆਧਾਰ ਛੋਟਾ ਮੁੱਲ ਹੈ।",
+  ],
+};
+
+function keyIdea(lang: CaseletLang, kind: Di006V2TaskKind) {
+  const [en, hi, pa] = KEY_IDEAS[kind];
+  return L(lang, en, hi, pa);
 }
 
-function buildDrafts(seed: string, stimulus: Di006V2Stimulus): Readonly<Record<Di006V2TaskKind, Draft>> {
+function ratioStep(lang: CaseletLang, a: string, b: string, x: number, y: number) {
+  const g = Number(gcdBigInt(BigInt(x), BigInt(y)));
+  const answer = ratioDisplay(x, y);
+  const note = g > 1 ? " " + L(lang, `(dividing both by ${g})`, `(दोनों को ${g} से भाग देकर)`, `(ਦੋਹਾਂ ਨੂੰ ${g} ਨਾਲ ਵੰਡ ਕੇ)`) : "";
+  return `${a} : ${b} = ${x} : ${y} = ${answer}${note}${end(lang)}`;
+}
+
+function buildDrafts(seed: string, stimulus: Di006V2Stimulus, lang: CaseletLang): Partial<Record<Di006V2TaskKind, Draft>> {
+  const context = CASELET_CONTEXTS.find((item) => item.id === stimulus.contextId)!;
+  const w = caseletWords(lang, context);
+  const e = end(lang);
   const counts = resolveDi006V2Counts(stimulus);
   const names = stimulus.categories;
+  const m = (index: number) => measure(lang, w, names[index]!);
+  const mp = (a: number, b: number) => measurePair(lang, w, names[a]!, names[b]!);
+  const place = (index: number) => w.place(names[index]!);
+  const places = (a: number, b: number) => w.places(names[a]!, names[b]!);
+  const thing = (index: number) => w.thing(names[index]!);
   const directIndex = stimulus.directIndex;
   const direct = counts[directIndex]!;
+  const total = stimulus.totalValue;
   const depthOneRelations = stimulus.relations.filter((relation) => relation.depth === 1);
   const chainRelations = stimulus.relations.filter((relation) => relation.depth >= 2);
   const singleRelation = pick(seededRandom(seed + ":single"), depthOneRelations);
   const singleIndex = singleRelation.targetIndex;
-  const shallowIndexes = [directIndex, ...depthOneRelations.map((relation) => relation.targetIndex)];
-  const mediumIndexes = [...new Set(shallowIndexes)];
-  const [firstIndex, secondIndex] = pair(seed + ":medium-pair", mediumIndexes);
+  const mediumIndexes = [...new Set([directIndex, ...depthOneRelations.map((relation) => relation.targetIndex)])];
+  const [firstIndex, secondIndex] = shuffle(seededRandom(seed + ":medium-pair"), mediumIndexes).slice(0, 2) as [number, number];
   const first = counts[firstIndex]!;
   const second = counts[secondIndex]!;
+  const largeIndex = first >= second ? firstIndex : secondIndex;
+  const smallIndex = largeIndex === firstIndex ? secondIndex : firstIndex;
   const chainRelation = pick(seededRandom(seed + ":chain"), chainRelations);
   const chainIndex = chainRelation.targetIndex;
   const chainValue = counts[chainIndex]!;
@@ -511,10 +478,18 @@ function buildDrafts(seed: string, stimulus: Di006V2Stimulus): Readonly<Record<D
   const remainderIndex = stimulus.remainderIndex;
   const remainder = counts[remainderIndex]!;
   const numericStep = counts.slice(1).reduce((gcd, value) => Number(gcdBigInt(BigInt(gcd), BigInt(value))), counts[0]!);
+  const pairSteps = (a: number, b: number) => uniqueSteps(derivationSteps(lang, stimulus, a), derivationSteps(lang, stimulus, b));
+  const allKnownSteps = uniqueSteps(...stimulus.relations.map((relation) => derivationSteps(lang, stimulus, relation.targetIndex)));
+  const knownIndexes = [0, 1, 2, 3, 4].filter((index) => index !== remainderIndex);
+  const knownSubtotal = knownIndexes.reduce((sum, index) => sum + counts[index]!, 0);
+  const subtotalStep = `${L(lang, "The other four together", "बाकी चारों का योग", "ਬਾਕੀ ਚਾਰਾਂ ਦਾ ਜੋੜ")} = ${knownIndexes.map((index) => counts[index]).join(" + ")} = ${knownSubtotal}${e}`;
+  const remainderStep = `${names[remainderIndex]} = ${total} − ${knownSubtotal} = ${remainder}${e}`;
 
-  const directSurface = valueQuestionSurface(seed + ":DIRECT_STATED_VALUE", stimulus, names[directIndex]!, false);
-
-  const singleSurface = valueQuestionSurface(seed + ":SINGLE_RELATION_VALUE", stimulus, names[singleIndex]!, true);
+  const valueSurface = (kind: string, index: number) => surface(seed + ":" + kind, w.howMany(names[index]!));
+  const directSurface = valueSurface("DIRECT_STATED_VALUE", directIndex);
+  const singleSurface = valueSurface("SINGLE_RELATION_VALUE", singleIndex);
+  const chainSurface = valueSurface("CHAINED_RELATION_VALUE", chainIndex);
+  const remainderSurface = valueSurface("REMAINDER_FROM_TOTAL", remainderIndex);
 
   const difference = Math.abs(first - second);
   const wrongPairDifferenceCandidates: Candidate[] = [];
@@ -524,80 +499,130 @@ function buildDrafts(seed: string, stimulus: Di006V2Stimulus): Readonly<Record<D
       wrongPairDifferenceCandidates.push({
         text: String(Math.abs(counts[leftIndex]! - counts[rightIndex]!)),
         misconceptionId: "USE_WRONG_PAIR_DIFFERENCE_" + leftIndex + "_" + rightIndex,
-        derivation: "Subtracts " + names[leftIndex] + " and " + names[rightIndex] + " instead of the two categories asked.",
+        derivation: "Subtracts two other categories instead of the two asked.",
       });
     }
   }
-  const differenceSurface = surface(seed + ":DIFFERENCE_BETWEEN_VALUES", [
-    "What is the difference between the values for " + names[firstIndex] + " and " + names[secondIndex] + "?",
-    "By how many " + stimulus.unit + " do " + names[firstIndex] + " and " + names[secondIndex] + " differ?",
-    "Find the absolute difference between " + names[firstIndex] + " and " + names[secondIndex] + ".",
-  ]);
+  const differenceSurface = surface(seed + ":DIFFERENCE_BETWEEN_VALUES", L3(lang,
+    [
+      `What is the difference between ${mp(firstIndex, secondIndex)}?`,
+      `By how much does ${m(largeIndex)} exceed that ${place(smallIndex)}?`,
+      `By how many ${w.unit} is ${m(smallIndex)} less than that ${place(largeIndex)}?`,
+    ],
+    [
+      `${mp(firstIndex, secondIndex)} में कितना अंतर है?`,
+      `${m(largeIndex)}, ${thing(smallIndex)} की तुलना में कितनी अधिक है?`,
+      `${m(smallIndex)}, ${thing(largeIndex)} की तुलना में कितनी कम है?`,
+    ],
+    [
+      `${mp(firstIndex, secondIndex)} ਵਿੱਚ ਕਿੰਨਾ ਫ਼ਰਕ ਹੈ?`,
+      `${m(largeIndex)}, ${thing(smallIndex)} ਨਾਲੋਂ ਕਿੰਨੀ ਵੱਧ ਹੈ?`,
+      `${m(smallIndex)}, ${thing(largeIndex)} ਨਾਲੋਂ ਕਿੰਨੀ ਘੱਟ ਹੈ?`,
+    ],
+  ));
 
   const combined = first + second;
-  const combinedSurface = surface(seed + ":COMBINED_TWO_VALUES", [
-    "What is the combined value of " + names[firstIndex] + " and " + names[secondIndex] + "?",
-    "Find the total for " + names[firstIndex] + " and " + names[secondIndex] + " together.",
-    "Together, how many " + stimulus.unit + " do " + names[firstIndex] + " and " + names[secondIndex] + " represent?",
-  ]);
+  const combinedSurface = surface(seed + ":COMBINED_TWO_VALUES", L3(lang,
+    [
+      `What is the combined ${w.noun} ${places(firstIndex, secondIndex)}?`,
+      `What is the total of ${mp(firstIndex, secondIndex)}?`,
+      `What do ${mp(firstIndex, secondIndex)} add up to?`,
+    ],
+    [
+      `${places(firstIndex, secondIndex)} कुल मिलाकर ${w.noun} कितनी है?`,
+      `${mp(firstIndex, secondIndex)} का योग क्या है?`,
+      `${places(firstIndex, secondIndex)} ${w.noun} को मिलाने पर कितनी होती है?`,
+    ],
+    [
+      `${places(firstIndex, secondIndex)} ਕੁੱਲ ਮਿਲਾ ਕੇ ${w.noun} ਕਿੰਨੀ ਹੈ?`,
+      `${mp(firstIndex, secondIndex)} ਦਾ ਜੋੜ ਕੀ ਹੈ?`,
+      `${places(firstIndex, secondIndex)} ${w.noun} ਨੂੰ ਮਿਲਾ ਕੇ ਕਿੰਨੀ ਬਣਦੀ ਹੈ?`,
+    ],
+  ));
 
+  const ratioStems = (a: number, b: number): [string, string, string] => L3(lang,
+    [
+      `What is the ratio of ${m(a)} to that ${place(b)}?`,
+      `${capital(mp(a, b))} are in what ratio?`,
+      `What is the ratio of ${mp(a, b)}, respectively?`,
+    ],
+    [
+      `${mp(a, b)} का अनुपात क्या है?`,
+      `${mp(a, b)} किस अनुपात में है?`,
+      `${mp(a, b)} का क्रमशः अनुपात क्या है?`,
+    ],
+    [
+      `${mp(a, b)} ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ?`,
+      `${mp(a, b)} ਕਿਸ ਅਨੁਪਾਤ ਵਿੱਚ ਹੈ?`,
+      `${mp(a, b)} ਦਾ ਕ੍ਰਮਵਾਰ ਅਨੁਪਾਤ ਕੀ ਹੈ?`,
+    ],
+  );
   const ratio = ratioDisplay(first, second);
-  const ratioSurface = surface(seed + ":RATIO_OF_TWO_VALUES", [
-    "What is the ratio of " + names[firstIndex] + " to " + names[secondIndex] + "?",
-    "The values for " + names[firstIndex] + " and " + names[secondIndex] + " are in what ratio?",
-    "Find the ratio of the number for " + names[firstIndex] + " to that for " + names[secondIndex] + ".",
-  ]);
+  const ratioSurface = surface(seed + ":RATIO_OF_TWO_VALUES", ratioStems(firstIndex, secondIndex));
 
   const shareIndex = singleIndex;
-  const share = formatPercent(counts[shareIndex]!, stimulus.totalValue);
-  const shareSurface = surface(seed + ":SHARE_OF_TOTAL", [
-    "What percentage of the total is represented by " + names[shareIndex] + "?",
-    "What percent of all " + stimulus.unit + " belongs to " + names[shareIndex] + "?",
-    "Find the percentage share of " + names[shareIndex] + " in the overall total.",
-  ]);
+  const share = formatPercent(counts[shareIndex]!, total);
+  const shareSurface = surface(seed + ":SHARE_OF_TOTAL", L3(lang,
+    [
+      `What percentage of ${w.whole} is ${m(shareIndex)}?`,
+      `${capital(m(shareIndex))} is what percent of ${w.whole}?`,
+      `What share of ${w.whole}, in percent, does ${thing(shareIndex)} account for?`,
+    ],
+    [
+      `${m(shareIndex)}, ${w.whole} का कितना प्रतिशत है?`,
+      `${w.whole} में ${thing(shareIndex)} का हिस्सा कितने प्रतिशत है?`,
+      `${w.whole} का कितना प्रतिशत ${place(shareIndex)} है?`,
+    ],
+    [
+      `${m(shareIndex)}, ${w.whole} ਦਾ ਕਿੰਨਾ ਪ੍ਰਤੀਸ਼ਤ ਹੈ?`,
+      `${w.whole} ਵਿੱਚ ${thing(shareIndex)} ਦਾ ਹਿੱਸਾ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਹੈ?`,
+      `${w.whole} ਦਾ ਕਿੰਨਾ ਪ੍ਰਤੀਸ਼ਤ ${place(shareIndex)} ਹੈ?`,
+    ],
+  ));
 
   const average = formatQuotient(first + second, 2);
-  const averageSurface = surface(seed + ":AVERAGE_OF_TWO_VALUES", [
-    "What is the average number of " + stimulus.unit + " for " + names[firstIndex] + " and " + names[secondIndex] + "?",
-    "Find the average of the values for " + names[firstIndex] + " and " + names[secondIndex] + ".",
-    "The mean of the values for " + names[firstIndex] + " and " + names[secondIndex] + " is:",
-  ]);
-
-  const chainSurface = valueQuestionSurface(seed + ":CHAINED_RELATION_VALUE", stimulus, names[chainIndex]!, true);
-
-  const remainderSurface = valueQuestionSurface(seed + ":REMAINDER_FROM_TOTAL", stimulus, names[remainderIndex]!, true);
+  const averageSurface = surface(seed + ":AVERAGE_OF_TWO_VALUES", L3(lang,
+    [
+      `What is the average ${w.noun} ${places(firstIndex, secondIndex)}?`,
+      `What is the mean of ${mp(firstIndex, secondIndex)}?`,
+      `Taking ${thing(firstIndex)} and ${thing(secondIndex)} together, what is the average ${w.noun} per ${w.per}?`,
+    ],
+    [
+      `${mp(firstIndex, secondIndex)} का औसत क्या है?`,
+      `${places(firstIndex, secondIndex)} औसत ${w.noun} कितनी है?`,
+      `${thing(firstIndex)} और ${thing(secondIndex)} को मिलाकर प्रति ${w.per} औसत ${w.noun} कितनी है?`,
+    ],
+    [
+      `${mp(firstIndex, secondIndex)} ਦੀ ਔਸਤ ਕੀ ਹੈ?`,
+      `${places(firstIndex, secondIndex)} ਔਸਤ ${w.noun} ਕਿੰਨੀ ਹੈ?`,
+      `${thing(firstIndex)} ਅਤੇ ${thing(secondIndex)} ਨੂੰ ਮਿਲਾ ਕੇ ਪ੍ਰਤੀ ${w.per} ਔਸਤ ${w.noun} ਕਿੰਨੀ ਹੈ?`,
+    ],
+  ));
 
   const hardCombined = chainValue + otherDerivedValue;
-  const hardCombinedShare = formatPercent(hardCombined, stimulus.totalValue);
-  const combinedDerivedSurface = surface(seed + ":COMBINED_DERIVED_SHARE", [
-    "Together, " + names[chainIndex] + " and " + names[otherDerivedIndex] + " account for what percentage of the total?",
-    "What percent of all " + stimulus.unit + " is represented by " + names[chainIndex] + " and " + names[otherDerivedIndex] + " together?",
-    "Find the combined percentage share of " + names[chainIndex] + " and " + names[otherDerivedIndex] + ".",
-  ]);
+  const hardCombinedShare = formatPercent(hardCombined, total);
+  const combinedDerivedSurface = surface(seed + ":COMBINED_DERIVED_SHARE", L3(lang,
+    [
+      `Together, ${thing(chainIndex)} and ${thing(otherDerivedIndex)} account for what percentage of ${w.whole}?`,
+      `${capital(mp(chainIndex, otherDerivedIndex))}, taken together, form what percent of ${w.whole}?`,
+      `What percentage of ${w.whole} do ${thing(chainIndex)} and ${thing(otherDerivedIndex)} account for together?`,
+    ],
+    [
+      `${places(chainIndex, otherDerivedIndex)} मिलाकर ${w.noun}, ${w.whole} का कितना प्रतिशत है?`,
+      `${w.whole} में ${thing(chainIndex)} और ${thing(otherDerivedIndex)} का संयुक्त हिस्सा कितने प्रतिशत है?`,
+      `${w.whole} का कितना प्रतिशत ${places(chainIndex, otherDerivedIndex)} है?`,
+    ],
+    [
+      `${places(chainIndex, otherDerivedIndex)} ਮਿਲਾ ਕੇ ${w.noun}, ${w.whole} ਦਾ ਕਿੰਨਾ ਪ੍ਰਤੀਸ਼ਤ ਹੈ?`,
+      `${w.whole} ਵਿੱਚ ${thing(chainIndex)} ਅਤੇ ${thing(otherDerivedIndex)} ਦਾ ਸਾਂਝਾ ਹਿੱਸਾ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਹੈ?`,
+      `${w.whole} ਦਾ ਕਿੰਨਾ ਪ੍ਰਤੀਸ਼ਤ ${places(chainIndex, otherDerivedIndex)} ਹੈ?`,
+    ],
+  ));
 
   const remainderRatio = ratioDisplay(remainder, chainValue);
-  const remainderRatioSurface = surface(seed + ":REMAINDER_TO_DERIVED_RATIO", [
-    "What is the ratio of " + names[remainderIndex] + " to " + names[chainIndex] + "?",
-    "Find the ratio of the remaining category " + names[remainderIndex] + " to " + names[chainIndex] + ".",
-    "The values for " + names[remainderIndex] + " and " + names[chainIndex] + " are in what ratio?",
-  ]);
+  const remainderRatioSurface = surface(seed + ":REMAINDER_TO_DERIVED_RATIO", ratioStems(remainderIndex, chainIndex));
 
-  const largerIndex = chainValue > otherDerivedValue ? chainIndex : otherDerivedIndex;
-  const smallerIndex = largerIndex === chainIndex ? otherDerivedIndex : chainIndex;
-  const larger = counts[largerIndex]!;
-  const smaller = counts[smallerIndex]!;
-  const excess = larger - smaller;
-  const excessAnswer = formatPercent(excess, smaller);
-  const excessSurface = surface(seed + ":RELATIVE_PERCENT_EXCESS", [
-    names[largerIndex] + " is what percent more than " + names[smallerIndex] + "?",
-    "By what percentage is the value for " + names[largerIndex] + " greater than that for " + names[smallerIndex] + "?",
-    "The value for " + names[largerIndex] + " exceeds " + names[smallerIndex] + " by what percentage of " + names[smallerIndex] + "?",
-  ]);
-
-  const allKnownSteps = stimulus.relations.flatMap((relation) => derivationSteps(stimulus, relation.targetIndex));
-  const knownSubtotal = counts.reduce((sum, value, index) => index === remainderIndex ? sum : sum + value, 0);
-
-  return {
+  const drafts: Partial<Record<Di006V2TaskKind, Draft>> = {
     DIRECT_STATED_VALUE: {
       kind: "DIRECT_STATED_VALUE",
       difficulty: "Easy",
@@ -609,10 +634,7 @@ function buildDrafts(seed: string, stimulus: Di006V2Stimulus): Readonly<Record<D
         misconceptionId: "READ_OTHER_CATEGORY_" + index,
         derivation: "Uses another category value instead of the directly stated category.",
       })),
-      explanation: {
-        keyIdea: "This value is stated directly in the caselet.",
-        steps: [names[directIndex] + " is given as " + direct + " " + stimulus.unit + "."],
-      },
+      explanation: { keyIdea: keyIdea(lang, "DIRECT_STATED_VALUE"), steps: [givenStep(lang, stimulus)] },
       evidence: { categoryIndex: directIndex },
       numericStep,
     },
@@ -624,15 +646,12 @@ function buildDrafts(seed: string, stimulus: Di006V2Stimulus): Readonly<Record<D
       answer: String(counts[singleIndex]),
       candidates: [
         { text: String(direct), misconceptionId: "COPY_DIRECT_VALUE", derivation: "Copies the directly stated value without applying the relation." },
-        { text: String(stimulus.totalValue - counts[singleIndex]!), misconceptionId: "USE_COMPLEMENT", derivation: "Uses the complement of the requested category." },
+        { text: String(total - counts[singleIndex]!), misconceptionId: "USE_COMPLEMENT", derivation: "Uses the complement of the requested category." },
         ...counts.filter((_, index) => index !== singleIndex && index !== directIndex).map((value, index) => ({
           text: String(value), misconceptionId: "USE_OTHER_DERIVED_" + index, derivation: "Uses another derived category value.",
         })),
       ],
-      explanation: {
-        keyIdea: "Start with the directly stated category and apply the one relation that leads to the requested category.",
-        steps: derivationSteps(stimulus, singleIndex),
-      },
+      explanation: { keyIdea: keyIdea(lang, "SINGLE_RELATION_VALUE"), steps: derivationSteps(lang, stimulus, singleIndex) },
       evidence: { categoryIndex: singleIndex },
       numericStep,
     },
@@ -650,8 +669,8 @@ function buildDrafts(seed: string, stimulus: Di006V2Stimulus): Readonly<Record<D
         ...wrongPairDifferenceCandidates,
       ],
       explanation: {
-        keyIdea: "Find the two requested values, then subtract the smaller from the larger.",
-        steps: [...uniqueSteps(derivationSteps(stimulus, firstIndex), derivationSteps(stimulus, secondIndex)), "Difference = |" + first + " - " + second + "| = " + difference + "."],
+        keyIdea: keyIdea(lang, "DIFFERENCE_BETWEEN_VALUES"),
+        steps: [...pairSteps(firstIndex, secondIndex), `${L(lang, "Difference", "अंतर", "ਫ਼ਰਕ")} = ${Math.max(first, second)} − ${Math.min(first, second)} = ${difference}${e}`],
       },
       evidence: { firstIndex, secondIndex },
       numericStep,
@@ -666,11 +685,11 @@ function buildDrafts(seed: string, stimulus: Di006V2Stimulus): Readonly<Record<D
         { text: String(Math.abs(first - second)), misconceptionId: "SUBTRACT_INSTEAD_OF_ADD", derivation: "Finds the difference instead of the combined value." },
         { text: String(first), misconceptionId: "USE_FIRST_ONLY", derivation: "Uses only the first named category." },
         { text: String(second), misconceptionId: "USE_SECOND_ONLY", derivation: "Uses only the second named category." },
-        { text: String(stimulus.totalValue - combined), misconceptionId: "USE_COMPLEMENT", derivation: "Reports the total of all other categories." },
+        { text: String(total - combined), misconceptionId: "USE_COMPLEMENT", derivation: "Reports the total of all other categories." },
       ],
       explanation: {
-        keyIdea: "Find the two requested values and add them.",
-        steps: [...uniqueSteps(derivationSteps(stimulus, firstIndex), derivationSteps(stimulus, secondIndex)), "Combined value = " + first + " + " + second + " = " + combined + "."],
+        keyIdea: keyIdea(lang, "COMBINED_TWO_VALUES"),
+        steps: [...pairSteps(firstIndex, secondIndex), `${L(lang, "Together", "दोनों का योग", "ਦੋਹਾਂ ਦਾ ਜੋੜ")} = ${first} + ${second} = ${combined}${e}`],
       },
       evidence: { firstIndex, secondIndex },
       numericStep,
@@ -688,8 +707,8 @@ function buildDrafts(seed: string, stimulus: Di006V2Stimulus): Readonly<Record<D
         { text: ratioDisplay(Math.max(first, second), Math.abs(first - second) || 1), misconceptionId: "LARGER_TO_DIFFERENCE", derivation: "Compares the larger value with the difference." },
       ],
       explanation: {
-        keyIdea: "Find the two values and form the ratio in the order asked.",
-        steps: [...uniqueSteps(derivationSteps(stimulus, firstIndex), derivationSteps(stimulus, secondIndex)), names[firstIndex] + ":" + names[secondIndex] + " = " + first + ":" + second + " = " + ratio + "."],
+        keyIdea: keyIdea(lang, "RATIO_OF_TWO_VALUES"),
+        steps: [...pairSteps(firstIndex, secondIndex), ratioStep(lang, names[firstIndex]!, names[secondIndex]!, first, second)],
       },
       evidence: { firstIndex, secondIndex },
       numericStep: 1,
@@ -705,15 +724,15 @@ function buildDrafts(seed: string, stimulus: Di006V2Stimulus): Readonly<Record<D
           .map((value, index) => ({ value, index }))
           .filter(({ index }) => index !== shareIndex)
           .map(({ value, index }) => ({
-            text: formatPercent(value, stimulus.totalValue),
+            text: formatPercent(value, total),
             misconceptionId: "USE_OTHER_CATEGORY_SHARE_" + index,
             derivation: "Uses the percentage share of another category from the same caselet.",
           })),
-        { text: formatPercent(stimulus.totalValue - counts[shareIndex]!, stimulus.totalValue), misconceptionId: "USE_COMPLEMENT_SHARE", derivation: "Finds the share of all other categories instead of the requested category." },
+        { text: formatPercent(total - counts[shareIndex]!, total), misconceptionId: "USE_COMPLEMENT_SHARE", derivation: "Finds the share of all other categories instead of the requested category." },
       ],
       explanation: {
-        keyIdea: "Find the requested category value, then divide it by the stated overall total and multiply by 100.",
-        steps: [...derivationSteps(stimulus, shareIndex), "Percentage share = " + counts[shareIndex] + "/" + stimulus.totalValue + " × 100 = " + share + "."],
+        keyIdea: keyIdea(lang, "SHARE_OF_TOTAL"),
+        steps: [...derivationSteps(lang, stimulus, shareIndex), `${L(lang, "Share", "प्रतिशत हिस्सा", "ਪ੍ਰਤੀਸ਼ਤ ਹਿੱਸਾ")} = ${counts[shareIndex]}/${total} × 100 = ${share}${e}`],
       },
       evidence: { categoryIndex: shareIndex },
       numericStep: 5,
@@ -731,8 +750,8 @@ function buildDrafts(seed: string, stimulus: Di006V2Stimulus): Readonly<Record<D
         { text: formatQuotient(Math.abs(first - second), 2), misconceptionId: "AVERAGE_THE_DIFFERENCE", derivation: "Halves the difference instead of averaging the two values." },
       ],
       explanation: {
-        keyIdea: "Find both values, add them, and divide the sum by two.",
-        steps: [...uniqueSteps(derivationSteps(stimulus, firstIndex), derivationSteps(stimulus, secondIndex)), "Average = (" + first + " + " + second + ")/2 = " + average + "."],
+        keyIdea: keyIdea(lang, "AVERAGE_OF_TWO_VALUES"),
+        steps: [...pairSteps(firstIndex, secondIndex), `${L(lang, "Average", "औसत", "ਔਸਤ")} = (${first} + ${second}) ÷ 2 = ${first + second} ÷ 2 = ${average}${e}`],
       },
       evidence: { firstIndex, secondIndex },
       numericStep,
@@ -747,12 +766,9 @@ function buildDrafts(seed: string, stimulus: Di006V2Stimulus): Readonly<Record<D
         { text: String(direct), misconceptionId: "STOP_AT_DIRECT_VALUE", derivation: "Uses the directly stated value without following the dependency chain." },
         { text: String(counts[chainRelation.sourceIndex]!), misconceptionId: "STOP_AT_INTERMEDIATE_VALUE", derivation: "Stops at the immediate source category instead of completing the final relation." },
         { text: String(remainder), misconceptionId: "USE_REMAINDER_CATEGORY", derivation: "Uses the remainder category instead of the chained category." },
-        { text: String(stimulus.totalValue - chainValue), misconceptionId: "USE_COMPLEMENT", derivation: "Reports all values outside the requested category." },
+        { text: String(total - chainValue), misconceptionId: "USE_COMPLEMENT", derivation: "Reports all values outside the requested category." },
       ],
-      explanation: {
-        keyIdea: "This category is not linked directly to the given value. Follow the dependency chain in order.",
-        steps: derivationSteps(stimulus, chainIndex),
-      },
+      explanation: { keyIdea: keyIdea(lang, "CHAINED_RELATION_VALUE"), steps: derivationSteps(lang, stimulus, chainIndex) },
       evidence: { categoryIndex: chainIndex },
       numericStep,
     },
@@ -766,11 +782,11 @@ function buildDrafts(seed: string, stimulus: Di006V2Stimulus): Readonly<Record<D
         { text: String(knownSubtotal), misconceptionId: "REPORT_KNOWN_SUBTOTAL", derivation: "Adds the known categories but does not subtract from the total." },
         { text: String(direct), misconceptionId: "COPY_DIRECT_VALUE", derivation: "Copies the directly stated category." },
         { text: String(chainValue), misconceptionId: "USE_CHAINED_VALUE", derivation: "Uses a chained category instead of the remainder." },
-        { text: String(stimulus.totalValue - direct), misconceptionId: "REMOVE_DIRECT_ONLY", derivation: "Subtracts only the directly stated category from the total." },
+        { text: String(total - direct), misconceptionId: "REMOVE_DIRECT_ONLY", derivation: "Subtracts only the directly stated category from the total." },
       ],
       explanation: {
-        keyIdea: "Reconstruct the four non-remainder categories, add them, and subtract that subtotal from the stated total.",
-        steps: [...uniqueSteps(allKnownSteps), "Known four-category subtotal = " + knownSubtotal + ".", names[remainderIndex] + " = " + stimulus.totalValue + " - " + knownSubtotal + " = " + remainder + " " + stimulus.unit + "."],
+        keyIdea: keyIdea(lang, "REMAINDER_FROM_TOTAL"),
+        steps: [givenStep(lang, stimulus), ...allKnownSteps.filter((step) => step !== givenStep(lang, stimulus)), subtotalStep, remainderStep],
       },
       evidence: { categoryIndex: remainderIndex },
       numericStep,
@@ -782,14 +798,19 @@ function buildDrafts(seed: string, stimulus: Di006V2Stimulus): Readonly<Record<D
       stem: combinedDerivedSurface.text,
       answer: hardCombinedShare,
       candidates: [
-        { text: formatPercent(chainValue, stimulus.totalValue), misconceptionId: "USE_CHAIN_ONLY", derivation: "Uses only the chained category." },
-        { text: formatPercent(otherDerivedValue, stimulus.totalValue), misconceptionId: "USE_OTHER_ONLY", derivation: "Uses only the second derived category." },
-        { text: formatPercent(Math.abs(chainValue - otherDerivedValue), stimulus.totalValue), misconceptionId: "USE_DIFFERENCE_SHARE", derivation: "Uses the difference instead of the combined value." },
+        { text: formatPercent(chainValue, total), misconceptionId: "USE_CHAIN_ONLY", derivation: "Uses only the chained category." },
+        { text: formatPercent(otherDerivedValue, total), misconceptionId: "USE_OTHER_ONLY", derivation: "Uses only the second derived category." },
+        { text: formatPercent(Math.abs(chainValue - otherDerivedValue), total), misconceptionId: "USE_DIFFERENCE_SHARE", derivation: "Uses the difference instead of the combined value." },
+        { text: formatPercent(total - hardCombined, total), misconceptionId: "USE_COMPLEMENT_SHARE", derivation: "Finds the share of the other three categories." },
         { text: formatPercent(hardCombined, knownSubtotal), misconceptionId: "USE_PARTIAL_TOTAL_AS_BASE", derivation: "Uses the non-remainder subtotal instead of the overall total." },
       ],
       explanation: {
-        keyIdea: "Reconstruct both derived categories, add them, then compare their combined value with the full total.",
-        steps: [...uniqueSteps(derivationSteps(stimulus, chainIndex), derivationSteps(stimulus, otherDerivedIndex)), "Combined value = " + chainValue + " + " + otherDerivedValue + " = " + hardCombined + ".", "Percentage share = " + hardCombined + "/" + stimulus.totalValue + " × 100 = " + hardCombinedShare + "."],
+        keyIdea: keyIdea(lang, "COMBINED_DERIVED_SHARE"),
+        steps: [
+          ...pairSteps(chainIndex, otherDerivedIndex),
+          `${L(lang, "Together", "दोनों का योग", "ਦੋਹਾਂ ਦਾ ਜੋੜ")} = ${chainValue} + ${otherDerivedValue} = ${hardCombined}${e}`,
+          `${L(lang, "Share", "प्रतिशत हिस्सा", "ਪ੍ਰਤੀਸ਼ਤ ਹਿੱਸਾ")} = ${hardCombined}/${total} × 100 = ${hardCombinedShare}${e}`,
+        ],
       },
       evidence: { firstIndex: chainIndex, secondIndex: otherDerivedIndex },
       numericStep: 5,
@@ -804,16 +825,60 @@ function buildDrafts(seed: string, stimulus: Di006V2Stimulus): Readonly<Record<D
         { text: ratioDisplay(chainValue, remainder), misconceptionId: "REVERSE_RATIO", derivation: "Reverses the requested ratio order." },
         { text: ratioDisplay(remainder, direct), misconceptionId: "USE_DIRECT_AS_SECOND_TERM", derivation: "Uses the directly stated category instead of the requested derived category." },
         { text: ratioDisplay(chainValue, direct), misconceptionId: "DROP_REMAINDER", derivation: "Forms a ratio between two non-remainder categories." },
-        { text: ratioDisplay(stimulus.totalValue, chainValue), misconceptionId: "USE_TOTAL_AS_FIRST_TERM", derivation: "Uses the whole total instead of the remainder category." },
+        { text: ratioDisplay(total, chainValue), misconceptionId: "USE_TOTAL_AS_FIRST_TERM", derivation: "Uses the whole total instead of the remainder category." },
       ],
       explanation: {
-        keyIdea: "Find the chained category and the remainder category first, then form the ratio in the required order.",
-        steps: [...uniqueSteps(derivationSteps(stimulus, chainIndex), allKnownSteps), "Known four-category subtotal = " + knownSubtotal + ", so " + names[remainderIndex] + " = " + remainder + ".", names[remainderIndex] + ":" + names[chainIndex] + " = " + remainder + ":" + chainValue + " = " + remainderRatio + "."],
+        keyIdea: keyIdea(lang, "REMAINDER_TO_DERIVED_RATIO"),
+        steps: [
+          givenStep(lang, stimulus),
+          ...allKnownSteps.filter((step) => step !== givenStep(lang, stimulus)),
+          subtotalStep,
+          remainderStep,
+          ratioStep(lang, names[remainderIndex]!, names[chainIndex]!, remainder, chainValue),
+        ],
       },
       evidence: { firstIndex: remainderIndex, secondIndex: chainIndex },
       numericStep: 1,
     },
-    RELATIVE_PERCENT_EXCESS: {
+  };
+
+  // Percent-more questions use only pairs whose answer is a whole percentage,
+  // as printed exam papers do.
+  const excessPairs: [number, number][] = [];
+  for (let i = 0; i < derivedIndexes.length; i += 1) {
+    for (let j = i + 1; j < derivedIndexes.length; j += 1) {
+      const a = derivedIndexes[i]!;
+      const b = derivedIndexes[j]!;
+      const larger = counts[a]! >= counts[b]! ? a : b;
+      const smaller = larger === a ? b : a;
+      const gap = counts[larger]! - counts[smaller]!;
+      if (gap > 0 && (gap * 100) % counts[smaller]! === 0) excessPairs.push([larger, smaller]);
+    }
+  }
+  if (excessPairs.length) {
+    const [largerIndex, smallerIndex] = pick(seededRandom(seed + ":excess"), excessPairs);
+    const larger = counts[largerIndex]!;
+    const smaller = counts[smallerIndex]!;
+    const excess = larger - smaller;
+    const excessAnswer = formatPercent(excess, smaller);
+    const excessSurface = surface(seed + ":RELATIVE_PERCENT_EXCESS", L3(lang,
+      [
+        `${capital(m(largerIndex))} is what percent more than that ${place(smallerIndex)}?`,
+        `By what percentage does ${m(largerIndex)} exceed that ${place(smallerIndex)}?`,
+        `By what percent is ${m(largerIndex)} higher than that ${place(smallerIndex)}?`,
+      ],
+      [
+        `${m(largerIndex)}, ${m(smallerIndex)} से कितने प्रतिशत अधिक है?`,
+        `${m(largerIndex)}, ${thing(smallerIndex)} की तुलना में कितने प्रतिशत अधिक है?`,
+        `${thing(smallerIndex)} की तुलना में ${m(largerIndex)} कितने प्रतिशत ज़्यादा है?`,
+      ],
+      [
+        `${m(largerIndex)}, ${m(smallerIndex)} ਨਾਲੋਂ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਵੱਧ ਹੈ?`,
+        `${m(largerIndex)}, ${thing(smallerIndex)} ਦੇ ਮੁਕਾਬਲੇ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਵੱਧ ਹੈ?`,
+        `${thing(smallerIndex)} ਦੇ ਮੁਕਾਬਲੇ ${m(largerIndex)} ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਜ਼ਿਆਦਾ ਹੈ?`,
+      ],
+    ));
+    drafts.RELATIVE_PERCENT_EXCESS = {
       kind: "RELATIVE_PERCENT_EXCESS",
       difficulty: "Hard",
       stemSurfaceId: excessSurface.id,
@@ -826,13 +891,22 @@ function buildDrafts(seed: string, stimulus: Di006V2Stimulus): Readonly<Record<D
         { text: formatPercent(smaller, larger), misconceptionId: "REVERSE_COMPARISON", derivation: "Reverses the relative comparison." },
       ],
       explanation: {
-        keyIdea: "Reconstruct both categories, find their difference, and divide that difference by the smaller category.",
-        steps: [...uniqueSteps(derivationSteps(stimulus, largerIndex), derivationSteps(stimulus, smallerIndex)), "Difference = " + larger + " - " + smaller + " = " + excess + ".", "Percentage more = " + excess + "/" + smaller + " × 100 = " + excessAnswer + "."],
+        keyIdea: keyIdea(lang, "RELATIVE_PERCENT_EXCESS"),
+        steps: [
+          ...pairSteps(largerIndex, smallerIndex),
+          `${L(lang, "Difference", "अंतर", "ਫ਼ਰਕ")} = ${larger} − ${smaller} = ${excess}${e}`,
+          `${L(lang, "Percent more", "प्रतिशत अधिक", "ਪ੍ਰਤੀਸ਼ਤ ਵੱਧ")} = ${excess}/${smaller} × 100 = ${excessAnswer}${e}`,
+        ],
       },
       evidence: { largerIndex, smallerIndex },
       numericStep: 5,
-    },
-  };
+    };
+  }
+  return drafts;
+}
+
+function L3<T>(lang: CaseletLang, en: T, hi: T, pa: T): T {
+  return lang === "en" ? en : lang === "hi" ? hi : pa;
 }
 
 function validateSet(set: Omit<Di006V2QuestionSet, "validation">) {
@@ -843,9 +917,19 @@ function validateSet(set: Omit<Di006V2QuestionSet, "validation">) {
     set.stimulus.learnerText,
     ...set.questions.flatMap((question) => [question.stem, question.explanation.keyIdea, ...question.explanation.steps]),
   ].join(" ").toLowerCase();
+  const native = set.language !== "en";
+  const nativeText = [
+    set.stimulus.title,
+    set.stimulus.instruction,
+    set.stimulus.learnerText,
+    set.stimulus.totalLabel,
+    set.stimulus.unit,
+    ...set.stimulus.categories,
+    ...set.questions.flatMap((question) => [question.stem, ...question.options, question.explanation.keyIdea, ...question.explanation.steps]),
+  ].join(" ");
 
   add("CASELET_KIND", set.stimulus.kind === "CASELET", "DI-006 V2 must expose prose caselet semantics.");
-  add("FIVE_CATEGORIES", set.stimulus.categories.length === 5, "DI-006 V2 requires five categories.");
+  add("FIVE_CATEGORIES", set.stimulus.categories.length === 5 && new Set(set.stimulus.categories).size === 5, "DI-006 V2 requires five distinct categories.");
   add("RELATION_COUNT", set.stimulus.relations.length === 3, "DI-006 V2 requires exactly three relational facts.");
   add("PROSE_STIMULUS", set.stimulus.learnerText.length > 180 && !/[|]/u.test(set.stimulus.learnerText), "DI-006 V2 stimulus must remain prose.");
   add("NO_TABLE_LANGUAGE", !/\btable\b|\brow\b|\bcolumn\b/iu.test(set.stimulus.learnerText), "DI-006 V2 must not leak table wording.");
@@ -857,21 +941,32 @@ function validateSet(set: Omit<Di006V2QuestionSet, "validation">) {
   add("OPTION_COUNT", set.questions.every((question) => question.options.length === set.optionCount), "Every question must use the exam-profile option count.");
   add("UNIQUE_OPTIONS", set.questions.every((question) => new Set(question.options).size === question.options.length), "Displayed options must be unique.");
   add("ONE_CORRECT", set.questions.every((question) => question.optionMetadata.filter((option) => option.misconceptionId === "CORRECT").length === 1 && question.options[question.correctIndex] === question.answer), "Every question must have exactly one bound correct option.");
+  add("WHOLE_ANSWERS", set.questions.every((question) => !question.answer.includes(".") && question.options.every((option) => !option.includes("."))), "Answers and options must be whole numbers, whole percentages or reduced ratios.");
+  add("QUESTION_STEMS", set.questions.every((question) => question.stem.trim().endsWith("?")), "Every stem must be a question.");
+  add("ANSWER_IN_LAST_STEP", set.questions.every((question) => question.explanation.steps[question.explanation.steps.length - 1]!.includes(question.answer)), "The last worked step must state the answer.");
   add("EXPLANATION_QUALITY", set.questions.every((question) => question.explanation.steps.length >= 1 && question.explanation.keyIdea.length >= 35), "Every question needs a clear worked explanation.");
+  add("HARD_MULTI_STEP", set.questions.every((question) => question.difficulty !== "Hard" || question.explanation.steps.length >= 2), "Hard questions need more than one worked step.");
   add("BLOCKED_LANGUAGE", BLOCKED_LANGUAGE.every((blocked) => !learnerText.includes(blocked)), "Learner-facing wording must not contain blocked boilerplate.");
+  add("NATIVE_SCRIPT", !native || !/[A-Za-z]/u.test(nativeText), "Hindi and Punjabi caselets must contain no Latin letters.");
   add("LIFECYCLE_LOCK", !set.traceability.questionStudioDiscoverable && !set.traceability.questionBankWritable && !set.traceability.testEligible && !set.traceability.mockTestEligible && !set.traceability.publiclyPublishable && !set.traceability.productionReleaseAuthorized, "DI-006 V2 must remain review-only.");
   return { valid: checks.every((check) => check.passed), checks };
 }
 
-export function generateDi006V2Set(input: { seed: string; examProfile: Di006V2ExamProfile }): Di006V2QuestionSet {
+export function generateDi006V2Set(input: {
+  seed: string;
+  examProfile: Di006V2ExamProfile;
+  language?: CaseletLang;
+}): Di006V2QuestionSet {
+  const lang = input.language ?? "en";
   const optionCount = OPTION_COUNT[input.examProfile];
-  const stimulus = buildStimulus(input.seed);
+  const stimulus = buildStimulus(input.seed, lang);
   const counts = resolveDi006V2Counts(stimulus);
-  const drafts = buildDrafts(input.seed, stimulus);
+  const drafts = buildDrafts(input.seed, stimulus, lang);
+  const available = (kinds: readonly Di006V2TaskKind[]) => kinds.filter((kind) => drafts[kind]);
   const selected = [
-    pick(seededRandom(input.seed + ":easy"), EASY_KINDS),
-    ...shuffle(seededRandom(input.seed + ":medium"), MEDIUM_KINDS).slice(0, 2),
-    ...shuffle(seededRandom(input.seed + ":hard"), HARD_KINDS).slice(0, 2),
+    pick(seededRandom(input.seed + ":easy"), available(EASY_KINDS)),
+    ...shuffle(seededRandom(input.seed + ":medium"), available(MEDIUM_KINDS)).slice(0, 2),
+    ...shuffle(seededRandom(input.seed + ":hard"), available(HARD_KINDS)).slice(0, 2),
   ];
   const selectedKinds = shuffle(seededRandom(input.seed + ":order"), selected);
   const setId = "DI-006-V2-" + hashSeed(input.seed + ":" + input.examProfile).toString(36);
@@ -907,7 +1002,7 @@ export function generateDi006V2Set(input: { seed: string; examProfile: Di006V2Ex
     reviewVersion: "V2" as const,
     setId,
     seed: input.seed,
-    language: "en" as const,
+    language: lang,
     examProfile: input.examProfile,
     optionCount,
     setDifficulty: "CASELET_MIXED_V2" as const,
@@ -936,7 +1031,7 @@ export function generateDi006V2Set(input: { seed: string; examProfile: Di006V2Ex
   const validation = validateSet(withoutValidation);
   if (!validation.valid) {
     const failed = validation.checks.filter((check) => !check.passed).map((check) => check.id).join(", ");
-    throw new Error("DI-006 V2 validation failed: " + failed);
+    throw new Error("DI-006 V2 validation failed (" + input.seed + ", " + lang + "): " + failed);
   }
   return { ...withoutValidation, validation };
 }

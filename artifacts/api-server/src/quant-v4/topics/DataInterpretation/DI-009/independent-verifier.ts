@@ -13,7 +13,8 @@ function ratio(left: number, right: number) {
 }
 
 function whole(numerator: number, denominator: number) {
-  return String(Math.round(numerator / denominator));
+  if (numerator % denominator !== 0) throw new Error("DI-009 answers must be exact whole numbers.");
+  return String(numerator / denominator);
 }
 
 function percent(part: number, total: number) {
@@ -98,6 +99,18 @@ function expected(question: Di009Question, bins: readonly Di009HistogramBin[], c
       const denominator = 2 * f1 - f0 - f2;
       return whole(modal.lower * denominator + (f1 - f0) * classWidth, denominator);
     }
+    case "MEDIAN_VALUE_FROM_HISTOGRAM": {
+      if (total % 2 !== 0) throw new Error("Median value needs an even total.");
+      const cf = cumulative(bins);
+      const half = total / 2;
+      const index = cf.findIndex((value) => value > half);
+      const before = index === 0 ? 0 : cf[index - 1]!;
+      if (before === half) throw new Error("Median falls on a class boundary.");
+      const bin = bins[index]!;
+      return whole(bin.lower * bin.frequency + (half - before) * classWidth, bin.frequency);
+    }
+    case "PERCENT_BELOW_BOUNDARY":
+      return percent(sumRange(bins, 0, Number(question.evidence.endExclusive) - 1), total);
   }
 }
 

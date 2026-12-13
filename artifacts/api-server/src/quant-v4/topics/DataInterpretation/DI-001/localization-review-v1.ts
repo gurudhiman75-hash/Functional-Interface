@@ -1,5 +1,6 @@
 import { generateDi001PermanentQuestion } from "./permanent-question-generator";
 import type { Di001ExamProfile } from "./types";
+import { di001CentreName } from "./centres";
 import type { Di001V2Question, Di001V2Stimulus, Di001V2TaskKind } from "./table-v2-types";
 
 export type Di001LocalizationLocale = "hi-IN" | "pa-IN";
@@ -11,8 +12,9 @@ function isHindi(locale: Di001LocalizationLocale) {
   return locale === "hi-IN";
 }
 
+let activeRowNames: readonly string[] = [];
 function localizedCentre(index: number, locale: Di001LocalizationLocale) {
-  return isHindi(locale) ? `केंद्र ${index + 1}` : `ਕੇਂਦਰ ${index + 1}`;
+  return di001CentreName(activeRowNames, index, isHindi(locale) ? "hi" : "pa");
 }
 
 function sourceCentreIndex(stimulus: Di001V2Stimulus, value: string) {
@@ -39,17 +41,18 @@ function localizeRateGapValue(value: string, locale: Di001LocalizationLocale) {
 }
 
 export function localizeDi001Stimulus(stimulus: Di001V2Stimulus, locale: Di001LocalizationLocale) {
+  activeRowNames = stimulus.rows.map((row) => row.centre);
   return {
     ...stimulus,
     title: isHindi(locale)
-      ? "पाँच केंद्रों पर आवेदक और चयनित अभ्यर्थी"
-      : "ਪੰਜ ਕੇਂਦਰਾਂ ਵਿੱਚ ਉਮੀਦਵਾਰ ਅਤੇ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰ",
+      ? "पाँच परीक्षा केंद्रों पर आवेदक और चयनित अभ्यर्थी"
+      : "ਪੰਜ ਪ੍ਰੀਖਿਆ ਕੇਂਦਰਾਂ ਵਿੱਚ ਬਿਨੈਕਾਰ ਅਤੇ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰ",
     instruction: isHindi(locale)
       ? "तालिका का अध्ययन कीजिए और दिए गए प्रश्नों के उत्तर दीजिए।"
       : "ਸਾਰਣੀ ਦਾ ਅਧਿਐਨ ਕਰੋ ਅਤੇ ਦਿੱਤੇ ਪ੍ਰਸ਼ਨਾਂ ਦੇ ਉੱਤਰ ਦਿਓ।",
     columns: isHindi(locale)
       ? ["केंद्र", "आवेदक", "चयनित"]
-      : ["ਕੇਂਦਰ", "ਉਮੀਦਵਾਰ", "ਚੁਣੇ ਗਏ"],
+      : ["ਕੇਂਦਰ", "ਬਿਨੈਕਾਰ", "ਚੁਣੇ ਗਏ"],
     unit: isHindi(locale) ? "अभ्यर्थी" : "ਉਮੀਦਵਾਰ",
     rows: stimulus.rows.map((row, index) => ({
       ...row,
@@ -74,153 +77,85 @@ function localizedSurface(seed: string, kind: string) {
   return value % 3;
 }
 
+const round = (n: number) => String(Math.round(n));
+const rel = (n: number) => (Number.isInteger(n) ? "=" : "≈");
+const rate = (row: { selected: number; applicants: number }) => (row.selected * 100) / row.applicants;
+
 function localizedStem(question: Di001V2Question, stimulus: Di001V2Stimulus, locale: Di001LocalizationLocale, seed: string) {
   const rows = stimulus.rows;
   const evidence = question.evidence;
   const hi = isHindi(locale);
   const surface = localizedSurface(seed, question.kind);
+  const pick = (h: string[], p: string[]) => (hi ? h : p)[surface % (hi ? h : p).length]!;
+  const C = (i: number) => localizedCentre(i, locale);
 
   switch (question.kind) {
     case "DIRECT_SELECTED": {
-      const row = rows[Number(evidence.rowIndex)]!;
-      const centre = localizedCentre(Number(evidence.rowIndex), locale);
-      const h = [
-        `${centre} में कितने अभ्यर्थी चयनित हुए?`,
-        `तालिका के अनुसार ${centre} में चयनित अभ्यर्थियों की संख्या कितनी है?`,
-        `${centre} के लिए चयनित अभ्यर्थियों की संख्या बताइए।`,
-      ];
-      const p = [
-        `${centre} ਵਿੱਚ ਕਿੰਨੇ ਉਮੀਦਵਾਰ ਚੁਣੇ ਗਏ?`,
-        `ਸਾਰਣੀ ਅਨੁਸਾਰ ${centre} ਵਿੱਚ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦੀ ਗਿਣਤੀ ਕਿੰਨੀ ਹੈ?`,
-        `${centre} ਲਈ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦੀ ਗਿਣਤੀ ਦੱਸੋ।`,
-      ];
-      void row;
-      return (hi ? h : p)[surface]!;
+      const c = C(Number(evidence.rowIndex));
+      return pick(
+        [`${c} केंद्र पर कितने अभ्यर्थी चयनित हुए?`, `${c} केंद्र पर चयनित अभ्यर्थियों की संख्या कितनी है?`, `${c} केंद्र से कितने अभ्यर्थियों का चयन हुआ?`],
+        [`${c} ਕੇਂਦਰ ਵਿੱਚ ਕਿੰਨੇ ਉਮੀਦਵਾਰ ਚੁਣੇ ਗਏ?`, `${c} ਕੇਂਦਰ ਵਿੱਚ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦੀ ਗਿਣਤੀ ਕਿੰਨੀ ਹੈ?`, `${c} ਕੇਂਦਰ ਤੋਂ ਕਿੰਨੇ ਉਮੀਦਵਾਰਾਂ ਦੀ ਚੋਣ ਹੋਈ?`],
+      );
     }
-    case "TOTAL_APPLICANTS": {
-      const h = [
-        "सभी पाँच केंद्रों पर आवेदकों की कुल संख्या कितनी है?",
-        "पाँचों केंद्रों को मिलाकर कुल कितने आवेदक हैं?",
-        "तालिका में दिए गए सभी केंद्रों के आवेदकों का कुल योग ज्ञात कीजिए।",
-      ];
-      const p = [
-        "ਸਾਰੇ ਪੰਜ ਕੇਂਦਰਾਂ ਵਿੱਚ ਉਮੀਦਵਾਰਾਂ ਦੀ ਕੁੱਲ ਗਿਣਤੀ ਕਿੰਨੀ ਹੈ?",
-        "ਪੰਜਾਂ ਕੇਂਦਰਾਂ ਨੂੰ ਮਿਲਾ ਕੇ ਕੁੱਲ ਕਿੰਨੇ ਉਮੀਦਵਾਰ ਹਨ?",
-        "ਸਾਰਣੀ ਵਿੱਚ ਦਿੱਤੇ ਸਾਰੇ ਕੇਂਦਰਾਂ ਦੇ ਉਮੀਦਵਾਰਾਂ ਦਾ ਕੁੱਲ ਜੋੜ ਕੱਢੋ।",
-      ];
-      return (hi ? h : p)[surface]!;
-    }
-    case "LARGEST_SELECTED": {
-      const h = [
-        "किस केंद्र पर चयनित अभ्यर्थियों की संख्या सबसे अधिक है?",
-        "तालिका में सबसे अधिक चयनित अभ्यर्थी किस केंद्र पर हैं?",
-        "चयनित अभ्यर्थियों की अधिकतम संख्या किस केंद्र पर दर्ज है?",
-      ];
-      const p = [
-        "ਕਿਹੜੇ ਕੇਂਦਰ ਵਿੱਚ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦੀ ਗਿਣਤੀ ਸਭ ਤੋਂ ਵੱਧ ਹੈ?",
-        "ਸਾਰਣੀ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰ ਕਿਹੜੇ ਕੇਂਦਰ ਵਿੱਚ ਹਨ?",
-        "ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦੀ ਸਭ ਤੋਂ ਵੱਧ ਗਿਣਤੀ ਕਿਹੜੇ ਕੇਂਦਰ ਵਿੱਚ ਦਰਜ ਹੈ?",
-      ];
-      return (hi ? h : p)[surface]!;
-    }
+    case "TOTAL_APPLICANTS":
+      return pick(
+        ["पाँचों केंद्रों पर आवेदकों की कुल संख्या कितनी है?", "पाँचों केंद्रों को मिलाकर कुल कितने आवेदक हैं?", "पाँचों केंद्रों पर कुल कितने अभ्यर्थियों ने आवेदन किया?"],
+        ["ਪੰਜਾਂ ਕੇਂਦਰਾਂ ਵਿੱਚ ਬਿਨੈਕਾਰਾਂ ਦੀ ਕੁੱਲ ਗਿਣਤੀ ਕਿੰਨੀ ਹੈ?", "ਪੰਜਾਂ ਕੇਂਦਰਾਂ ਨੂੰ ਮਿਲਾ ਕੇ ਕੁੱਲ ਕਿੰਨੇ ਬਿਨੈਕਾਰ ਹਨ?", "ਪੰਜਾਂ ਕੇਂਦਰਾਂ ਵਿੱਚ ਕੁੱਲ ਕਿੰਨੇ ਉਮੀਦਵਾਰਾਂ ਨੇ ਅਰਜ਼ੀ ਦਿੱਤੀ?"],
+      );
+    case "LARGEST_SELECTED":
+      return pick(
+        ["किस केंद्र पर चयनित अभ्यर्थियों की संख्या सबसे अधिक है?", "सबसे अधिक अभ्यर्थी किस केंद्र से चयनित हुए?", "किस केंद्र पर सबसे अधिक अभ्यर्थियों का चयन हुआ?"],
+        ["ਕਿਹੜੇ ਕੇਂਦਰ ਵਿੱਚ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦੀ ਗਿਣਤੀ ਸਭ ਤੋਂ ਵੱਧ ਹੈ?", "ਸਭ ਤੋਂ ਵੱਧ ਉਮੀਦਵਾਰ ਕਿਹੜੇ ਕੇਂਦਰ ਤੋਂ ਚੁਣੇ ਗਏ?", "ਕਿਹੜੇ ਕੇਂਦਰ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਉਮੀਦਵਾਰਾਂ ਦੀ ਚੋਣ ਹੋਈ?"],
+      );
     case "DIFFERENCE_SELECTED": {
       const a = Number(evidence.rowA), b = Number(evidence.rowB);
-      const ca = localizedCentre(a, locale), cb = localizedCentre(b, locale);
-      const h = [
-        `${ca} और ${cb} में चयनित अभ्यर्थियों की संख्या का अंतर कितना है?`,
-        `${ca} तथा ${cb} के चयनित अभ्यर्थियों में कितने का अंतर है?`,
-        `${ca} और ${cb} के चयनित अभ्यर्थियों की संख्या में अंतर ज्ञात कीजिए।`,
-      ];
-      const p = [
-        `${ca} ਅਤੇ ${cb} ਵਿੱਚ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦੀ ਗਿਣਤੀ ਦਾ ਅੰਤਰ ਕਿੰਨਾ ਹੈ?`,
-        `${ca} ਅਤੇ ${cb} ਦੇ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਵਿੱਚ ਕਿੰਨੇ ਦਾ ਅੰਤਰ ਹੈ?`,
-        `${ca} ਅਤੇ ${cb} ਦੇ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦੀ ਗਿਣਤੀ ਵਿੱਚ ਅੰਤਰ ਕੱਢੋ।`,
-      ];
-      return (hi ? h : p)[surface]!;
+      const [h, l] = rows[a]!.selected >= rows[b]!.selected ? [a, b] : [b, a];
+      if (rows[a]!.selected === rows[b]!.selected)
+        return hi ? `${C(a)} और ${C(b)} केंद्रों पर चयनित अभ्यर्थियों की संख्या में कितना अंतर है?` : `${C(a)} ਅਤੇ ${C(b)} ਕੇਂਦਰਾਂ ਵਿੱਚ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦੀ ਗਿਣਤੀ ਵਿੱਚ ਕਿੰਨਾ ਅੰਤਰ ਹੈ?`;
+      return pick(
+        [`${C(h)} केंद्र पर ${C(l)} केंद्र की तुलना में कितने अधिक अभ्यर्थी चयनित हुए?`, `${C(h)} केंद्र पर चयनित अभ्यर्थी, ${C(l)} केंद्र से कितने अधिक हैं?`, `${C(a)} और ${C(b)} केंद्रों पर चयनित अभ्यर्थियों की संख्या में कितना अंतर है?`],
+        [`${C(h)} ਕੇਂਦਰ ਵਿੱਚ ${C(l)} ਕੇਂਦਰ ਨਾਲੋਂ ਕਿੰਨੇ ਵੱਧ ਉਮੀਦਵਾਰ ਚੁਣੇ ਗਏ?`, `${C(h)} ਕੇਂਦਰ ਦੇ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰ, ${C(l)} ਕੇਂਦਰ ਨਾਲੋਂ ਕਿੰਨੇ ਵੱਧ ਹਨ?`, `${C(a)} ਅਤੇ ${C(b)} ਕੇਂਦਰਾਂ ਵਿੱਚ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦੀ ਗਿਣਤੀ ਵਿੱਚ ਕਿੰਨਾ ਅੰਤਰ ਹੈ?`],
+      );
     }
     case "PERCENTAGE_SELECTED": {
-      const index = Number(evidence.rowIndex);
-      const centre = localizedCentre(index, locale);
-      const h = [
-        `${centre} में आवेदकों में से लगभग कितने प्रतिशत चयनित हुए?`,
-        `${centre} में चयनित अभ्यर्थी, कुल आवेदकों का लगभग कितना प्रतिशत हैं?`,
-        `${centre} की चयन दर लगभग कितनी है?`,
-      ];
-      const p = [
-        `${centre} ਵਿੱਚ ਲਗਭਗ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਉਮੀਦਵਾਰ ਚੁਣੇ ਗਏ?`,
-        `${centre} ਵਿੱਚ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰ, ਕੁੱਲ ਉਮੀਦਵਾਰਾਂ ਦਾ ਲਗਭਗ ਕਿੰਨਾ ਪ੍ਰਤੀਸ਼ਤ ਹਨ?`,
-        `${centre} ਦੀ ਚੋਣ ਦਰ ਲਗਭਗ ਕਿੰਨੀ ਹੈ?`,
-      ];
-      return (hi ? h : p)[surface]!;
+      const c = C(Number(evidence.rowIndex));
+      return pick(
+        [`${c} केंद्र पर आवेदकों में से कितने प्रतिशत चयनित हुए?`, `${c} केंद्र पर चयनित अभ्यर्थी, वहाँ के आवेदकों का कितना प्रतिशत हैं?`, `${c} केंद्र की चयन दर कितने प्रतिशत है?`],
+        [`${c} ਕੇਂਦਰ ਵਿੱਚ ਬਿਨੈਕਾਰਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਚੁਣੇ ਗਏ?`, `${c} ਕੇਂਦਰ ਦੇ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰ, ਉੱਥੋਂ ਦੇ ਬਿਨੈਕਾਰਾਂ ਦਾ ਕਿੰਨਾ ਪ੍ਰਤੀਸ਼ਤ ਹਨ?`, `${c} ਕੇਂਦਰ ਦੀ ਚੋਣ ਦਰ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਹੈ?`],
+      );
     }
     case "RATIO_APPLICANTS": {
-      const a = Number(evidence.rowA), b = Number(evidence.rowB);
-      const ca = localizedCentre(a, locale), cb = localizedCentre(b, locale);
-      const h = [
-        `${ca} और ${cb} के आवेदकों का अनुपात क्या है?`,
-        `${ca} के आवेदकों का ${cb} के आवेदकों से अनुपात ज्ञात कीजिए।`,
-        `${ca} : ${cb} के क्रम में आवेदकों का सरल अनुपात क्या है?`,
-      ];
-      const p = [
-        `${ca} ਅਤੇ ${cb} ਦੇ ਉਮੀਦਵਾਰਾਂ ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ?`,
-        `${ca} ਦੇ ਉਮੀਦਵਾਰਾਂ ਦਾ ${cb} ਦੇ ਉਮੀਦਵਾਰਾਂ ਨਾਲ ਅਨੁਪਾਤ ਕੱਢੋ।`,
-        `${ca} : ${cb} ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਉਮੀਦਵਾਰਾਂ ਦਾ ਸਰਲ ਅਨੁਪਾਤ ਕੀ ਹੈ?`,
-      ];
-      return (hi ? h : p)[surface]!;
+      const ca = C(Number(evidence.rowA)), cb = C(Number(evidence.rowB));
+      return pick(
+        [`${ca} केंद्र के आवेदकों और ${cb} केंद्र के आवेदकों का अनुपात क्या है?`, `${ca} और ${cb} केंद्रों के आवेदकों की संख्या किस अनुपात में है?`, `${ca} केंद्र के आवेदकों का ${cb} केंद्र के आवेदकों से अनुपात क्या है?`],
+        [`${ca} ਕੇਂਦਰ ਦੇ ਬਿਨੈਕਾਰਾਂ ਅਤੇ ${cb} ਕੇਂਦਰ ਦੇ ਬਿਨੈਕਾਰਾਂ ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ?`, `${ca} ਅਤੇ ${cb} ਕੇਂਦਰਾਂ ਦੇ ਬਿਨੈਕਾਰਾਂ ਦੀ ਗਿਣਤੀ ਕਿਸ ਅਨੁਪਾਤ ਵਿੱਚ ਹੈ?`, `${ca} ਕੇਂਦਰ ਦੇ ਬਿਨੈਕਾਰਾਂ ਦਾ ${cb} ਕੇਂਦਰ ਦੇ ਬਿਨੈਕਾਰਾਂ ਨਾਲ ਅਨੁਪਾਤ ਕੀ ਹੈ?`],
+      );
     }
-    case "AVERAGE_SELECTED": {
-      const h = [
-        "प्रति केंद्र औसतन लगभग कितने अभ्यर्थी चयनित हुए?",
-        "पाँचों केंद्रों में चयनित अभ्यर्थियों की औसत संख्या लगभग कितनी है?",
-        "प्रति केंद्र चयनित अभ्यर्थियों की औसत संख्या लगभग कितनी है?",
-      ];
-      const p = [
-        "ਪ੍ਰਤੀ ਕੇਂਦਰ ਔਸਤਨ ਲਗਭਗ ਕਿੰਨੇ ਉਮੀਦਵਾਰ ਚੁਣੇ ਗਏ?",
-        "ਪੰਜਾਂ ਕੇਂਦਰਾਂ ਵਿੱਚ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦੀ ਔਸਤ ਗਿਣਤੀ ਲਗਭਗ ਕਿੰਨੀ ਹੈ?",
-        "ਪ੍ਰਤੀ ਕੇਂਦਰ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦੀ ਔਸਤ ਗਿਣਤੀ ਲਗਭਗ ਕਿੰਨੀ ਹੈ?",
-      ];
-      return (hi ? h : p)[surface]!;
-    }
+    case "AVERAGE_SELECTED":
+      return pick(
+        ["प्रति केंद्र औसतन कितने अभ्यर्थी चयनित हुए?", "पाँचों केंद्रों पर चयनित अभ्यर्थियों की औसत संख्या कितनी है?", "हर केंद्र पर औसतन कितने अभ्यर्थियों का चयन हुआ?"],
+        ["ਪ੍ਰਤੀ ਕੇਂਦਰ ਔਸਤਨ ਕਿੰਨੇ ਉਮੀਦਵਾਰ ਚੁਣੇ ਗਏ?", "ਪੰਜਾਂ ਕੇਂਦਰਾਂ ਵਿੱਚ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦੀ ਔਸਤ ਗਿਣਤੀ ਕਿੰਨੀ ਹੈ?", "ਹਰ ਕੇਂਦਰ ਵਿੱਚ ਔਸਤਨ ਕਿੰਨੇ ਉਮੀਦਵਾਰਾਂ ਦੀ ਚੋਣ ਹੋਈ?"],
+      );
     case "OVERALL_SELECTION_PERCENTAGE": {
-      const h = [
-        "सभी पाँच केंद्रों को मिलाकर कुल आवेदकों में से लगभग कितने प्रतिशत चयनित हुए?",
-        "सभी केंद्रों को मिलाकर चयनित अभ्यर्थी कुल आवेदकों का लगभग कितना प्रतिशत हैं?",
-        "पाँचों केंद्रों की संयुक्त चयन दर लगभग कितनी है?",
-      ];
-      const p = [
-        "ਸਾਰੇ ਪੰਜ ਕੇਂਦਰਾਂ ਨੂੰ ਮਿਲਾ ਕੇ ਕੁੱਲ ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ ਲਗਭਗ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਚੁਣੇ ਗਏ?",
-        "ਸਾਰੇ ਕੇਂਦਰਾਂ ਨੂੰ ਮਿਲਾ ਕੇ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰ, ਕੁੱਲ ਉਮੀਦਵਾਰਾਂ ਦਾ ਲਗਭਗ ਕਿੰਨਾ ਪ੍ਰਤੀਸ਼ਤ ਹਨ?",
-        "ਪੰਜਾਂ ਕੇਂਦਰਾਂ ਦੀ ਸਾਂਝੀ ਚੋਣ ਦਰ ਲਗਭਗ ਕਿੰਨੀ ਹੈ?",
-      ];
-      return (hi ? h : p)[surface]!;
+      const totalA = totalApplicants(stimulus), totalS = totalSelected(stimulus);
+      const approx = (totalS * 100) % totalA !== 0;
+      const h = approx ? "लगभग " : "", p = approx ? "ਲਗਭਗ " : "";
+      return pick(
+        [`पाँचों केंद्रों को मिलाकर कुल आवेदकों में से ${h}कितने प्रतिशत चयनित हुए?`, `सभी केंद्रों के चयनित अभ्यर्थी, कुल आवेदकों का ${h}कितना प्रतिशत हैं?`, `पाँचों केंद्रों की कुल चयन दर ${h}कितने प्रतिशत है?`],
+        [`ਪੰਜਾਂ ਕੇਂਦਰਾਂ ਨੂੰ ਮਿਲਾ ਕੇ ਕੁੱਲ ਬਿਨੈਕਾਰਾਂ ਵਿੱਚੋਂ ${p}ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਚੁਣੇ ਗਏ?`, `ਸਾਰੇ ਕੇਂਦਰਾਂ ਦੇ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰ, ਕੁੱਲ ਬਿਨੈਕਾਰਾਂ ਦਾ ${p}ਕਿੰਨਾ ਪ੍ਰਤੀਸ਼ਤ ਹਨ?`, `ਪੰਜਾਂ ਕੇਂਦਰਾਂ ਦੀ ਕੁੱਲ ਚੋਣ ਦਰ ${p}ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਹੈ?`],
+      );
     }
-    case "SELECTED_TO_NOT_SELECTED_RATIO": {
-      const h = [
-        "सभी पाँच केंद्रों में चयनित और चयनित न होने वाले अभ्यर्थियों का अनुपात क्या है?",
-        "पाँचों केंद्रों को मिलाकर चयनित : चयनित नहीं का सरल अनुपात ज्ञात कीजिए।",
-        "कुल चयनित अभ्यर्थियों का कुल चयनित न होने वाले अभ्यर्थियों से अनुपात क्या है?",
-      ];
-      const p = [
-        "ਸਾਰੇ ਪੰਜ ਕੇਂਦਰਾਂ ਵਿੱਚ ਚੁਣੇ ਗਏ ਅਤੇ ਨਾ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ?",
-        "ਪੰਜਾਂ ਕੇਂਦਰਾਂ ਨੂੰ ਮਿਲਾ ਕੇ ਚੁਣੇ ਗਏ : ਨਾ ਚੁਣੇ ਗਏ ਦਾ ਸਰਲ ਅਨੁਪਾਤ ਕੱਢੋ।",
-        "ਕੁੱਲ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦਾ ਕੁੱਲ ਨਾ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਨਾਲ ਅਨੁਪਾਤ ਕੀ ਹੈ?",
-      ];
-      return (hi ? h : p)[surface]!;
-    }
+    case "SELECTED_TO_NOT_SELECTED_RATIO":
+      return pick(
+        ["पाँचों केंद्रों को मिलाकर चयनित और चयनित न होने वाले अभ्यर्थियों का अनुपात क्या है?", "पाँचों केंद्रों पर कुल चयनित अभ्यर्थियों और कुल अचयनित अभ्यर्थियों का अनुपात क्या है?", "सभी केंद्रों को मिलाकर चयनित और अचयनित अभ्यर्थी किस अनुपात में हैं?"],
+        ["ਪੰਜਾਂ ਕੇਂਦਰਾਂ ਨੂੰ ਮਿਲਾ ਕੇ ਚੁਣੇ ਗਏ ਅਤੇ ਨਾ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ?", "ਪੰਜਾਂ ਕੇਂਦਰਾਂ ਵਿੱਚ ਕੁੱਲ ਚੁਣੇ ਗਏ ਅਤੇ ਕੁੱਲ ਨਾ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ?", "ਸਾਰੇ ਕੇਂਦਰਾਂ ਨੂੰ ਮਿਲਾ ਕੇ ਚੁਣੇ ਗਏ ਅਤੇ ਨਾ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰ ਕਿਸ ਅਨੁਪਾਤ ਵਿੱਚ ਹਨ?"],
+      );
     case "SELECTION_RATE_DIFFERENCE": {
-      const a = Number(evidence.rowA), b = Number(evidence.rowB);
-      const ca = localizedCentre(a, locale), cb = localizedCentre(b, locale);
-      const h = [
-        `${ca} और ${cb} की चयन दरों में लगभग कितने प्रतिशत-अंकों का अंतर है?`,
-        `${ca} और ${cb} की चयन दरों का अंतर लगभग कितना है, प्रतिशत-अंकों में?`,
-        `चयन दरों का प्रतिशत-अंक अंतर लगभग कितना है?`,
-      ];
-      const p = [
-        `${ca} ਅਤੇ ${cb} ਦੀਆਂ ਚੋਣ ਦਰਾਂ ਵਿੱਚ ਲਗਭਗ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ-ਅੰਕਾਂ ਦਾ ਫ਼ਰਕ ਹੈ?`,
-        `${ca} ਅਤੇ ${cb} ਦੀਆਂ ਚੋਣ ਦਰਾਂ ਦਾ ਫ਼ਰਕ ਲਗਭਗ ਕਿੰਨਾ ਹੈ, ਪ੍ਰਤੀਸ਼ਤ-ਅੰਕਾਂ ਵਿੱਚ?`,
-        `ਚੋਣ ਦਰਾਂ ਦਾ ਪ੍ਰਤੀਸ਼ਤ-ਅੰਕ ਅੰਤਰ ਲਗਭਗ ਕਿੰਨਾ ਹੈ?`,
-      ];
-      return (hi ? h : p)[surface]!;
+      const ca = C(Number(evidence.rowA)), cb = C(Number(evidence.rowB));
+      return pick(
+        [`${ca} और ${cb} केंद्रों की चयन दरों में कितने प्रतिशत अंकों का अंतर है?`, `${ca} केंद्र की चयन दर, ${cb} केंद्र की चयन दर से कितने प्रतिशत अंक अलग है?`, `प्रतिशत अंकों में, ${ca} और ${cb} केंद्रों की चयन दरों का अंतर कितना है?`],
+        [`${ca} ਅਤੇ ${cb} ਕੇਂਦਰਾਂ ਦੀਆਂ ਚੋਣ ਦਰਾਂ ਵਿੱਚ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਅੰਕਾਂ ਦਾ ਅੰਤਰ ਹੈ?`, `${ca} ਕੇਂਦਰ ਦੀ ਚੋਣ ਦਰ, ${cb} ਕੇਂਦਰ ਦੀ ਚੋਣ ਦਰ ਤੋਂ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਅੰਕ ਵੱਖਰੀ ਹੈ?`, `ਪ੍ਰਤੀਸ਼ਤ ਅੰਕਾਂ ਵਿੱਚ, ${ca} ਅਤੇ ${cb} ਕੇਂਦਰਾਂ ਦੀਆਂ ਚੋਣ ਦਰਾਂ ਦਾ ਅੰਤਰ ਕਿੰਨਾ ਹੈ?`],
+      );
     }
     default:
       throw new Error(`DI-001 localization has no stem builder for ${question.kind}.`);
@@ -234,6 +169,7 @@ function localizedExplanation(question: Di001V2Question, stimulus: Di001V2Stimul
   const totalA = totalApplicants(stimulus);
   const totalS = totalSelected(stimulus);
   const notSelected = totalA - totalS;
+  const C = (i: number) => localizedCentre(i, locale);
   const pack = (keyHi: string, keyPa: string, stepsHi: string[], stepsPa: string[], workingTable?: { headers: string[]; rows: string[][] }) => ({
     keyIdea: hi ? keyHi : keyPa,
     steps: hi ? stepsHi : stepsPa,
@@ -242,103 +178,105 @@ function localizedExplanation(question: Di001V2Question, stimulus: Di001V2Stimul
 
   switch (question.kind) {
     case "DIRECT_SELECTED": {
-      const index = Number(evidence.rowIndex);
-      const row = rows[index]!;
-      const centre = localizedCentre(index, locale);
+      const i = Number(evidence.rowIndex), row = rows[i]!;
       return pack(
-        "दिए गए केंद्र की पंक्ति में चयनित मान पढ़ें।",
-        "ਦਿੱਤੇ ਕੇਂਦਰ ਦੀ ਕਤਾਰ ਵਿੱਚ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦਾ ਮੁੱਲ ਪੜ੍ਹੋ।",
-        [`${centre} की पंक्ति में चयनित संख्या ${row.selected} है।`, `अतः उत्तर ${row.selected} है।`],
-        [`${centre} ਦੀ ਕਤਾਰ ਵਿੱਚ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦੀ ਗਿਣਤੀ ${row.selected} ਹੈ।`, `ਇਸ ਲਈ ਉੱਤਰ ${row.selected} ਹੈ।`],
+        "चयनित कॉलम हर केंद्र पर चुने गए अभ्यर्थियों की संख्या बताता है।",
+        "ਚੁਣੇ ਗਏ ਵਾਲਾ ਕਾਲਮ ਹਰ ਕੇਂਦਰ ਵਿੱਚ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦੀ ਗਿਣਤੀ ਦੱਸਦਾ ਹੈ।",
+        [`${C(i)} की पंक्ति में चयनित = ${row.selected}।`],
+        [`${C(i)} ਦੀ ਕਤਾਰ ਵਿੱਚ ਚੁਣੇ ਗਏ = ${row.selected}।`],
       );
     }
-    case "TOTAL_APPLICANTS":
+    case "TOTAL_APPLICANTS": {
+      const sum = rows.map((row) => row.applicants).join(" + ");
       return pack(
-        "सभी पाँच केंद्रों के आवेदक जोड़ें।",
-        "ਸਾਰੇ ਪੰਜ ਕੇਂਦਰਾਂ ਦੇ ਉਮੀਦਵਾਰ ਜੋੜੋ।",
-        [`${rows.map((row) => row.applicants).join(" + ")} = ${totalA}।`, `अतः कुल आवेदक ${totalA} हैं।`],
-        [`${rows.map((row) => row.applicants).join(" + ")} = ${totalA}।`, `ਇਸ ਲਈ ਕੁੱਲ ਉਮੀਦਵਾਰ ${totalA} ਹਨ।`],
+        "पाँचों केंद्रों का आवेदक कॉलम जोड़ें।",
+        "ਪੰਜਾਂ ਕੇਂਦਰਾਂ ਦਾ ਬਿਨੈਕਾਰ ਕਾਲਮ ਜੋੜੋ।",
+        [`कुल आवेदक = ${sum} = ${totalA}।`],
+        [`ਕੁੱਲ ਬਿਨੈਕਾਰ = ${sum} = ${totalA}।`],
       );
+    }
     case "LARGEST_SELECTED": {
-      const index = Number(evidence.rowIndex);
-      const row = rows[index]!;
-      const centre = localizedCentre(index, locale);
-      const values = rows.map((item, rowIndex) => `${localizedCentre(rowIndex, locale)}: ${item.selected}`).join(", ");
+      const i = Number(evidence.rowIndex), row = rows[i]!;
+      const values = rows.map((item, k) => `${C(k)} ${item.selected}`).join(", ");
       return pack(
-        "चयनित कॉलम के सभी मानों की तुलना करें।",
-        "ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਵਾਲੇ ਕਾਲਮ ਦੇ ਸਾਰੇ ਮੁੱਲਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।",
-        [`चयनित मान: ${values}।`, `सबसे बड़ा मान ${row.selected} है, जो ${centre} का है।`],
-        [`ਚੁਣੇ ਗਏ ਮੁੱਲ: ${values}।`, `ਸਭ ਤੋਂ ਵੱਡਾ ਮੁੱਲ ${row.selected} ਹੈ, ਜੋ ${centre} ਦਾ ਹੈ।`],
+        "केवल चयनित कॉलम की तुलना करें; आवेदक कॉलम यहाँ काम का नहीं है।",
+        "ਸਿਰਫ਼ ਚੁਣੇ ਗਏ ਵਾਲੇ ਕਾਲਮ ਦੀ ਤੁਲਨਾ ਕਰੋ; ਬਿਨੈਕਾਰ ਕਾਲਮ ਇੱਥੇ ਕੰਮ ਦਾ ਨਹੀਂ।",
+        [`चयनित: ${values}।`, `सबसे अधिक ${row.selected} है, ${C(i)} पर।`],
+        [`ਚੁਣੇ ਗਏ: ${values}।`, `ਸਭ ਤੋਂ ਵੱਧ ${row.selected} ਹੈ, ${C(i)} ਵਿੱਚ।`],
       );
     }
     case "DIFFERENCE_SELECTED": {
       const a = Number(evidence.rowA), b = Number(evidence.rowB);
-      const ra = rows[a]!, rb = rows[b]!;
+      const [h, l] = rows[a]!.selected >= rows[b]!.selected ? [a, b] : [b, a];
+      const d = rows[h]!.selected - rows[l]!.selected;
       return pack(
-        "दोनों केंद्रों के चयनित मान लें और बड़े में से छोटा घटाएँ।",
-        "ਦੋਵੇਂ ਕੇਂਦਰਾਂ ਦੇ ਚੁਣੇ ਗਏ ਮੁੱਲ ਲਓ ਅਤੇ ਵੱਡੇ ਵਿੱਚੋਂ ਛੋਟਾ ਘਟਾਓ।",
-        [`|${ra.selected} − ${rb.selected}| = ${Math.abs(ra.selected - rb.selected)}।`],
-        [`|${ra.selected} − ${rb.selected}| = ${Math.abs(ra.selected - rb.selected)}।`],
+        "दोनों केंद्रों के चयनित अभ्यर्थी लें और बड़ी संख्या में से छोटी घटाएँ।",
+        "ਦੋਵੇਂ ਕੇਂਦਰਾਂ ਦੇ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰ ਲਓ ਅਤੇ ਵੱਡੀ ਗਿਣਤੀ ਵਿੱਚੋਂ ਛੋਟੀ ਘਟਾਓ।",
+        [`चयनित: ${C(h)} ${rows[h]!.selected}, ${C(l)} ${rows[l]!.selected}।`, `अंतर = ${rows[h]!.selected} − ${rows[l]!.selected} = ${d}।`],
+        [`ਚੁਣੇ ਗਏ: ${C(h)} ${rows[h]!.selected}, ${C(l)} ${rows[l]!.selected}।`, `ਅੰਤਰ = ${rows[h]!.selected} − ${rows[l]!.selected} = ${d}।`],
       );
     }
     case "PERCENTAGE_SELECTED": {
-      const index = Number(evidence.rowIndex);
-      const row = rows[index]!;
+      const i = Number(evidence.rowIndex), row = rows[i]!, r = rate(row);
       return pack(
-        "चयन प्रतिशत = चयनित ÷ कुल आवेदक × 100।",
-        "ਚੋਣ ਪ੍ਰਤੀਸ਼ਤ = ਚੁਣੇ ਗਏ ÷ ਕੁੱਲ ਉਮੀਦਵਾਰ × 100।",
-        [`${row.selected} ÷ ${row.applicants} × 100 ≈ ${question.answer}।`],
-        [`${row.selected} ÷ ${row.applicants} × 100 ≈ ${question.answer}।`],
+        "चयन प्रतिशत = चयनित ÷ आवेदक × 100।",
+        "ਚੋਣ ਪ੍ਰਤੀਸ਼ਤ = ਚੁਣੇ ਗਏ ÷ ਬਿਨੈਕਾਰ × 100।",
+        [`${C(i)}: ${row.selected} ÷ ${row.applicants} × 100 ${rel(r)} ${round(r)}%।`],
+        [`${C(i)}: ${row.selected} ÷ ${row.applicants} × 100 ${rel(r)} ${round(r)}%।`],
       );
     }
     case "RATIO_APPLICANTS": {
       const a = Number(evidence.rowA), b = Number(evidence.rowB);
       const ra = rows[a]!, rb = rows[b]!;
       return pack(
-        "दोनों केंद्रों के आवेदक प्रश्न में दिए क्रम में लेकर अनुपात सरल करें।",
-        "ਦੋਵੇਂ ਕੇਂਦਰਾਂ ਦੇ ਉਮੀਦਵਾਰ ਪ੍ਰਸ਼ਨ ਵਿੱਚ ਦਿੱਤੇ ਕ੍ਰਮ ਅਨੁਸਾਰ ਲੈ ਕੇ ਅਨੁਪਾਤ ਸਰਲ ਕਰੋ।",
-        [`${ra.applicants}:${rb.applicants} = ${question.answer}।`],
-        [`${ra.applicants}:${rb.applicants} = ${question.answer}।`],
+        "दोनों केंद्रों के आवेदक पूछे गए क्रम में लें और साझा गुणनखंड काटें।",
+        "ਦੋਵੇਂ ਕੇਂਦਰਾਂ ਦੇ ਬਿਨੈਕਾਰ ਪੁੱਛੇ ਗਏ ਕ੍ਰਮ ਵਿੱਚ ਲਓ ਅਤੇ ਸਾਂਝੇ ਗੁਣਨਖੰਡ ਕੱਟੋ।",
+        [`आवेदक: ${C(a)} ${ra.applicants}, ${C(b)} ${rb.applicants}।`, `अनुपात = ${ra.applicants} : ${rb.applicants} = ${question.answer}।`],
+        [`ਬਿਨੈਕਾਰ: ${C(a)} ${ra.applicants}, ${C(b)} ${rb.applicants}।`, `ਅਨੁਪਾਤ = ${ra.applicants} : ${rb.applicants} = ${question.answer}।`],
       );
     }
-    case "AVERAGE_SELECTED":
+    case "AVERAGE_SELECTED": {
+      const sum = rows.map((row) => row.selected).join(" + ");
+      const avg = totalS / 5;
       return pack(
-        "सभी चयनित मान जोड़ें और पाँच से भाग दें।",
-        "ਚੁਣੇ ਗਏ ਸਾਰੇ ਮੁੱਲ ਜੋੜੋ ਅਤੇ ਪੰਜ ਨਾਲ ਭਾਗ ਦਿਓ।",
-        [`${rows.map((row) => row.selected).join(" + ")} = ${totalS}।`, `${totalS} ÷ 5 ≈ ${question.answer}।`],
-        [`${rows.map((row) => row.selected).join(" + ")} = ${totalS}।`, `${totalS} ÷ 5 ≈ ${question.answer}।`],
+        "औसत = कुल चयनित ÷ केंद्रों की संख्या।",
+        "ਔਸਤ = ਕੁੱਲ ਚੁਣੇ ਗਏ ÷ ਕੇਂਦਰਾਂ ਦੀ ਗਿਣਤੀ।",
+        [`कुल चयनित = ${sum} = ${totalS}।`, `औसत = ${totalS} ÷ 5 ${rel(avg)} ${round(avg)}।`],
+        [`ਕੁੱਲ ਚੁਣੇ ਗਏ = ${sum} = ${totalS}।`, `ਔਸਤ = ${totalS} ÷ 5 ${rel(avg)} ${round(avg)}।`],
       );
+    }
     case "OVERALL_SELECTION_PERCENTAGE": {
-      const headers = hi ? ["कुल चयनित", "कुल आवेदक", "समग्र चयन प्रतिशत"] : ["ਕੁੱਲ ਚੁਣੇ ਗਏ", "ਕੁੱਲ ਉਮੀਦਵਾਰ", "ਸਮੁੱਚਾ ਚੋਣ ਪ੍ਰਤੀਸ਼ਤ"];
+      const overall = (totalS * 100) / totalA;
+      const headers = hi ? ["कुल चयनित", "कुल आवेदक", "कुल चयन प्रतिशत"] : ["ਕੁੱਲ ਚੁਣੇ ਗਏ", "ਕੁੱਲ ਬਿਨੈਕਾਰ", "ਕੁੱਲ ਚੋਣ ਪ੍ਰਤੀਸ਼ਤ"];
       return pack(
-        "सभी केंद्रों के संयुक्त चयनित और संयुक्त आवेदक लें; केंद्रों के प्रतिशतों का औसत न लें।",
-        "ਸਾਰੇ ਕੇਂਦਰਾਂ ਦੇ ਕੁੱਲ ਚੁਣੇ ਗਏ ਅਤੇ ਕੁੱਲ ਉਮੀਦਵਾਰ ਲਓ; ਕੇਂਦਰਾਂ ਦੇ ਪ੍ਰਤੀਸ਼ਤਾਂ ਦੀ ਔਸਤ ਨਾ ਲਓ।",
-        [`कुल चयनित = ${totalS}; कुल आवेदक = ${totalA}।`, `${totalS} ÷ ${totalA} × 100 ≈ ${question.answer}।`],
-        [`ਕੁੱਲ ਚੁਣੇ ਗਏ = ${totalS}; ਕੁੱਲ ਉਮੀਦਵਾਰ = ${totalA}।`, `${totalS} ÷ ${totalA} × 100 ≈ ${question.answer}।`],
+        "कुल योग से हल करें। पाँच केंद्रों के प्रतिशतों का औसत लेना गलत होगा, क्योंकि हर केंद्र पर आवेदकों की संख्या अलग है।",
+        "ਕੁੱਲ ਜੋੜ ਨਾਲ ਹੱਲ ਕਰੋ। ਪੰਜ ਕੇਂਦਰਾਂ ਦੇ ਪ੍ਰਤੀਸ਼ਤਾਂ ਦੀ ਔਸਤ ਲੈਣਾ ਗ਼ਲਤ ਹੋਵੇਗਾ, ਕਿਉਂਕਿ ਹਰ ਕੇਂਦਰ ਵਿੱਚ ਬਿਨੈਕਾਰਾਂ ਦੀ ਗਿਣਤੀ ਵੱਖਰੀ ਹੈ।",
+        [`कुल चयनित = ${totalS}; कुल आवेदक = ${totalA}।`, `कुल चयन प्रतिशत = ${totalS} ÷ ${totalA} × 100 ${rel(overall)} ${round(overall)}%।`],
+        [`ਕੁੱਲ ਚੁਣੇ ਗਏ = ${totalS}; ਕੁੱਲ ਬਿਨੈਕਾਰ = ${totalA}।`, `ਕੁੱਲ ਚੋਣ ਪ੍ਰਤੀਸ਼ਤ = ${totalS} ÷ ${totalA} × 100 ${rel(overall)} ${round(overall)}%।`],
         { headers, rows: [[String(totalS), String(totalA), question.answer]] },
       );
     }
     case "SELECTED_TO_NOT_SELECTED_RATIO": {
-      const headers = hi ? ["चयनित", "चयनित नहीं"] : ["ਚੁਣੇ ਗਏ", "ਨਾ ਚੁਣੇ ਗਏ"];
+      const headers = hi ? ["चयनित", "अचयनित"] : ["ਚੁਣੇ ਗਏ", "ਨਾ ਚੁਣੇ ਗਏ"];
       return pack(
-        "पहले चयनित न होने वाले अभ्यर्थियों की कुल संख्या निकालें, फिर अनुपात सरल करें।",
-        "ਪਹਿਲਾਂ ਨਾ ਚੁਣੇ ਗਏ ਉਮੀਦਵਾਰਾਂ ਦੀ ਕੁੱਲ ਗਿਣਤੀ ਕੱਢੋ, ਫਿਰ ਅਨੁਪਾਤ ਸਰਲ ਕਰੋ।",
-        [`चयनित नहीं = ${totalA} − ${totalS} = ${notSelected}।`, `चयनित : चयनित नहीं = ${totalS}:${notSelected} = ${question.answer}।`],
-        [`ਨਾ ਚੁਣੇ ਗਏ = ${totalA} − ${totalS} = ${notSelected}।`, `ਚੁਣੇ ਗਏ : ਨਾ ਚੁਣੇ ਗਏ = ${totalS}:${notSelected} = ${question.answer}।`],
+        "अचयनित = आवेदक − चयनित। इसे पाँचों केंद्रों के लिए एक साथ निकालें, फिर अनुपात बनाएँ।",
+        "ਨਾ ਚੁਣੇ ਗਏ = ਬਿਨੈਕਾਰ − ਚੁਣੇ ਗਏ। ਇਹ ਪੰਜਾਂ ਕੇਂਦਰਾਂ ਲਈ ਇਕੱਠਾ ਕੱਢੋ, ਫਿਰ ਅਨੁਪਾਤ ਬਣਾਓ।",
+        [`कुल आवेदक = ${totalA}; कुल चयनित = ${totalS}।`, `अचयनित = ${totalA} − ${totalS} = ${notSelected}।`, `चयनित : अचयनित = ${totalS} : ${notSelected} = ${question.answer}।`],
+        [`ਕੁੱਲ ਬਿਨੈਕਾਰ = ${totalA}; ਕੁੱਲ ਚੁਣੇ ਗਏ = ${totalS}।`, `ਨਾ ਚੁਣੇ ਗਏ = ${totalA} − ${totalS} = ${notSelected}।`, `ਚੁਣੇ ਗਏ : ਨਾ ਚੁਣੇ ਗਏ = ${totalS} : ${notSelected} = ${question.answer}।`],
         { headers, rows: [[String(totalS), String(notSelected)]] },
       );
     }
     case "SELECTION_RATE_DIFFERENCE": {
       const a = Number(evidence.rowA), b = Number(evidence.rowB);
-      const ra = rows[a]!, rb = rows[b]!;
-      const ca = localizedCentre(a, locale), cb = localizedCentre(b, locale);
-      const headers = hi ? ["केंद्र", "आवेदक", "चयनित"] : ["ਕੇਂਦਰ", "ਉਮੀਦਵਾਰ", "ਚੁਣੇ ਗਏ"];
+      const ra = rows[a]!, rb = rows[b]!, xa = rate(ra), xb = rate(rb), gap = Math.abs(xa - xb);
+      const headers = hi ? ["केंद्र", "आवेदक", "चयनित", "चयन %"] : ["ਕੇਂਦਰ", "ਬਿਨੈਕਾਰ", "ਚੁਣੇ ਗਏ", "ਚੋਣ %"];
+      const gapText = localizeRateGapValue(question.answer, locale);
       return pack(
-        "दोनों केंद्रों की चयन दरों का अंतर प्रतिशत-अंकों में व्यक्त करें।",
-        "ਦੋਵੇਂ ਕੇਂਦਰਾਂ ਦੀਆਂ ਚੋਣ ਦਰਾਂ ਦਾ ਫ਼ਰਕ ਪ੍ਰਤੀਸ਼ਤ-ਅੰਕਾਂ ਵਿੱਚ ਦਰਸਾਓ।",
-        [`${ca}: ${ra.selected} ÷ ${ra.applicants} × 100।`, `${cb}: ${rb.selected} ÷ ${rb.applicants} × 100।`, `अंतर ≈ ${localizeRateGapValue(question.answer, locale)}।`],
-        [`${ca}: ${ra.selected} ÷ ${ra.applicants} × 100।`, `${cb}: ${rb.selected} ÷ ${rb.applicants} × 100।`, `ਅੰਤਰ ≈ ${localizeRateGapValue(question.answer, locale)}।`],
-        { headers, rows: [[ca, String(ra.applicants), String(ra.selected)], [cb, String(rb.applicants), String(rb.selected)]] },
+        "पहले हर केंद्र की चयन दर (चयनित ÷ आवेदक × 100) निकालें, फिर दोनों दरें घटाएँ।",
+        "ਪਹਿਲਾਂ ਹਰ ਕੇਂਦਰ ਦੀ ਚੋਣ ਦਰ (ਚੁਣੇ ਗਏ ÷ ਬਿਨੈਕਾਰ × 100) ਕੱਢੋ, ਫਿਰ ਦੋਵੇਂ ਦਰਾਂ ਘਟਾਓ।",
+        [`${C(a)}: ${ra.selected} ÷ ${ra.applicants} × 100 ${rel(xa)} ${round(xa)}%।`, `${C(b)}: ${rb.selected} ÷ ${rb.applicants} × 100 ${rel(xb)} ${round(xb)}%।`, `अंतर = ${round(Math.max(xa, xb))} − ${round(Math.min(xa, xb))} ${rel(gap)} ${gapText}।`],
+        [`${C(a)}: ${ra.selected} ÷ ${ra.applicants} × 100 ${rel(xa)} ${round(xa)}%।`, `${C(b)}: ${rb.selected} ÷ ${rb.applicants} × 100 ${rel(xb)} ${round(xb)}%।`, `ਅੰਤਰ = ${round(Math.max(xa, xb))} − ${round(Math.min(xa, xb))} ${rel(gap)} ${gapText}।`],
+        { headers, rows: [[C(a), String(ra.applicants), String(ra.selected), `${round(xa)}%`], [C(b), String(rb.applicants), String(rb.selected), `${round(xb)}%`]] },
       );
     }
     default:
@@ -347,6 +285,7 @@ function localizedExplanation(question: Di001V2Question, stimulus: Di001V2Stimul
 }
 
 export function localizeDi001Question(source: ReturnType<typeof generateDi001PermanentQuestion>, locale: Di001LocalizationLocale) {
+  activeRowNames = source.stimulus.rows.map((row) => row.centre);
   const localizedOptions = localizeOptions(source.question, source.stimulus, locale);
   const answer = localizedOptions[source.question.correctIndex]!;
   return {

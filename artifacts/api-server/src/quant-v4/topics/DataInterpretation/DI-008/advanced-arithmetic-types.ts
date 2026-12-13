@@ -32,6 +32,7 @@ export type Di008AdvancedStimulus = Readonly<{
   domain: Di008AdvancedDomain;
   title: string;
   instruction: string;
+  rowHeader?: string;
   columnA: string;
   columnB: string;
   columnC?: string;

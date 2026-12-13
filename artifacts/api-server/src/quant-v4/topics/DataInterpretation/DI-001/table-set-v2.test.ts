@@ -75,9 +75,14 @@ for (let seedIndex = 1; seedIndex <= 120; seedIndex += 1) {
     for (const question of first.questions) {
       assert(DI001_V2_TASK_KINDS.includes(question.kind), `${question.questionId} has an unknown task family.`);
       assert(!/nearest whole|round(?:ed)? to the nearest|give the nearest whole/iu.test(question.stem), `${question.questionId} contains an explicit rounding instruction.`);
-      if (["PERCENTAGE_SELECTED", "OVERALL_SELECTION_PERCENTAGE", "SELECTION_RATE_DIFFERENCE", "AVERAGE_SELECTED"].includes(question.kind)) {
-        assert(/approximately|approximate|about/iu.test(question.stem), `${question.questionId} has a rounded answer but does not signal approximation.`);
-      }
+      const totalA = first.stimulus.rows.reduce((sum, row) => sum + row.applicants, 0);
+      const totalS = first.stimulus.rows.reduce((sum, row) => sum + row.selected, 0);
+      const inexact = question.kind === "OVERALL_SELECTION_PERCENTAGE" && (totalS * 100) % totalA !== 0;
+      const signalsApprox = /approximately|approximate|about/iu.test(question.stem);
+      assert(signalsApprox === inexact, `${question.questionId} ${inexact ? "has a rounded answer but does not signal approximation" : "says approximately for an exact answer"}.`);
+      assert(!question.stem.startsWith("Find") && question.stem.trim().endsWith("?"), `${question.questionId} stem is not a natural exam question.`);
+      assert(!/≈/u.test(question.explanation.steps.join(" ")) || inexact || question.kind === "SELECTION_RATE_DIFFERENCE", `${question.questionId} shows ≈ for an exact value.`);
+      assert(question.explanation.steps.at(-1)!.includes(question.answer.replace(/ percentage points?$/u, "")), `${question.questionId} does not reach the answer in the last step.`);
       assert(question.options.length === first.optionCount && new Set(question.options).size === first.optionCount, `${question.questionId} has invalid options.`);
       assert(question.options[question.correctIndex] === question.answer, `${question.questionId} has incorrect answer-index binding.`);
       assert(!/\d+\.\d+/u.test(learnerText(question)), `${question.questionId} exposes decimal learner-facing values.`);
@@ -91,7 +96,7 @@ for (let seedIndex = 1; seedIndex <= 120; seedIndex += 1) {
       if (!positions.has(key)) positions.set(key, new Set<number>());
       positions.get(key)!.add(question.correctIndex);
       taskCounts.set(key, (taskCounts.get(key) ?? 0) + 1);
-      stemSurfaces.get(question.kind)!.add(question.stem.replace(/Centre [A-Z0-9]+/g, "Centre X").replace(/\d+(?:\.\d+)?/g, "N"));
+      stemSurfaces.get(question.kind)!.add(first.stimulus.rows.reduce((stem, row) => stem.split(row.centre).join("X"), question.stem).replace(/\d+(?:\.\d+)?/g, "N"));
       optionChecks += question.options.length;
       questionCount += 1;
     }

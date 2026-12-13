@@ -1,7 +1,7 @@
 import { hashSeed, seededRandom, shuffle } from "../DI-001/exact";
 import { buildDi010Stimulus } from "./frequency-polygon-state";
-import { buildDi010DraftsV3, type Di010Candidate, type Di010Draft } from "./task-builders-v3";
-import type { Di010Difficulty, Di010ExamProfile, Di010Option, Di010Question, Di010QuestionSet, Di010TaskKind, Di010ValidationCheck } from "./types";
+import { buildDi010DraftsV4, type Di010Candidate, type Di010Draft } from "./task-builders-v4";
+import type { Di010Difficulty, Di010ExamProfile, Di010Language, Di010Option, Di010Question, Di010QuestionSet, Di010TaskKind, Di010ValidationCheck } from "./types";
 
 const OPTION_COUNT = 4 as const;
 const QUESTIONS_PER_SET = 5 as const;
@@ -20,6 +20,8 @@ export const DI010_TASK_KINDS: readonly Di010TaskKind[] = [
   "RANGE_RATIO_FROM_POLYGON",
   "GROUPED_MEAN_FROM_POLYGON",
   "MEDIAN_CLASS_FROM_POLYGON",
+  "BOUNDARY_TOTAL_FROM_POLYGON",
+  "AVERAGE_FREQUENCY_PER_CLASS",
 ];
 
 export const DI010_DIFFICULTY_BY_TASK: Readonly<Record<Di010TaskKind, Di010Difficulty>> = {
@@ -36,6 +38,8 @@ export const DI010_DIFFICULTY_BY_TASK: Readonly<Record<Di010TaskKind, Di010Diffi
   RANGE_RATIO_FROM_POLYGON: "Hard",
   GROUPED_MEAN_FROM_POLYGON: "Hard",
   MEDIAN_CLASS_FROM_POLYGON: "Hard",
+  BOUNDARY_TOTAL_FROM_POLYGON: "Medium",
+  AVERAGE_FREQUENCY_PER_CLASS: "Medium",
 };
 
 function applyDifficultyPolicy(draft: Di010Draft): Di010Draft {
@@ -43,77 +47,49 @@ function applyDifficultyPolicy(draft: Di010Draft): Di010Draft {
 }
 
 function numericRescue(answer: string): Di010Candidate[] {
-  if (!/^-?\d+(?:\.\d+)?$/.test(answer)) return [];
+  if (/^\d+%$/.test(answer)) {
+    const value = Number(answer.slice(0, -1));
+    return [-10, -5, 5, 10]
+      .map((shift) => value + shift)
+      .filter((candidate) => candidate > 0 && candidate < 100)
+      .map((candidate, index) => ({ text: `${candidate}%`, misconceptionId: `NEARBY_PERCENT_${index}`, derivation: "A nearby percentage from a small reading slip." }));
+  }
+  if (!/^\d+$/.test(answer)) return [];
   const value = Number(answer);
-  const step = Number.isInteger(value) ? 5 : 1;
   return [-2, -1, 1, 2, 3]
-    .map((shift) => value + shift * step)
+    .map((shift) => value + shift * 5)
     .filter((candidate) => candidate > 0)
-    .map((candidate, index) => ({ text: String(Number(candidate.toFixed(2))), misconceptionId: `NEARBY_NUMERIC_${index}`, derivation: "Represents a nearby result from a small reading or arithmetic error." }));
+    .map((candidate, index) => ({ text: String(candidate), misconceptionId: `NEARBY_NUMERIC_${index}`, derivation: "A nearby result from a small reading or arithmetic slip." }));
 }
 
-function intervalRescue(answer: string): Di010Candidate[] {
-  const match = answer.match(/^(-?\d+(?:\.\d+)?)–(-?\d+(?:\.\d+)?)$/);
-  if (!match) return [];
-  const lower = Number(match[1]);
-  const upper = Number(match[2]);
-  const width = upper - lower;
-  if (!(width > 0)) return [];
-  return [-2, -1, 1, 2]
-    .map((shift) => ({ lower: lower + shift * width, upper: upper + shift * width }))
-    .map((item, index) => ({ text: `${Number(item.lower.toFixed(2))}–${Number(item.upper.toFixed(2))}`, misconceptionId: `NEARBY_CLASS_RESCUE_${index}`, derivation: "Chooses a nearby class interval instead of the required class." }));
+const LATIN = /[A-Za-z]/u;
+
+function learnerText(question: Di010Question) {
+  const table = question.explanation.workingTable;
+  return [question.stem, ...question.options, question.explanation.keyIdea, ...question.explanation.steps, ...(table?.headers ?? []), ...(table?.rows.flat() ?? [])];
 }
 
-function endpointRescue(answer: string): Di010Candidate[] {
-  const match = answer.match(/^\((-?\d+(?:\.\d+)?), 0\) and \((-?\d+(?:\.\d+)?), 0\)$/);
-  if (!match) return [];
-  const left = Number(match[1]);
-  const right = Number(match[2]);
-  return [5, 10].map((shift, index) => ({
-    text: `(${Number((left - shift).toFixed(2))}, 0) and (${Number((right + shift).toFixed(2))}, 0)`,
-    misconceptionId: `OVEREXTEND_CLOSURE_${index}`,
-    derivation: "Moves the zero-frequency endpoints too far beyond the required adjoining-class positions.",
-  }));
+function isNativeScript(question: Di010Question, language: Di010Language) {
+  return language === "en" || learnerText(question).every((text) => !LATIN.test(text));
 }
 
-function ratioRescue(answer: string): Di010Candidate[] {
-  const match = answer.match(/^(\d+):(\d+)$/);
-  if (!match) return [];
-  const left = Number(match[1]);
-  const right = Number(match[2]);
-  return [
-    { text: `${right}:${left}`, misconceptionId: "RATIO_RESCUE_REVERSED", derivation: "Reverses the requested order of the two range totals." },
-    { text: `${left + 1}:${right}`, misconceptionId: "RATIO_RESCUE_LEFT_NEARBY", derivation: "Uses a nearby first ratio term after a small reading error." },
-    { text: `${left}:${right + 1}`, misconceptionId: "RATIO_RESCUE_RIGHT_NEARBY", derivation: "Uses a nearby second ratio term after a small reading error." },
-  ];
+function answerInLastStep(question: Di010Question) {
+  return (question.explanation.steps.at(-1) ?? "").includes(question.answer);
 }
 
-function percentageRescue(answer: string): Di010Candidate[] {
-  const match = answer.match(/^(\d+(?:\.\d+)?)%$/);
-  if (!match) return [];
-  const value = Number(match[1]);
-  return [-10, -5, 5, 10]
-    .map((shift) => value + shift)
-    .filter((candidate) => candidate > 0 && candidate < 100)
-    .map((candidate, index) => ({ text: `${Number(candidate.toFixed(2))}%`, misconceptionId: `NEARBY_PERCENT_${index}`, derivation: "Represents a nearby percentage caused by using the wrong class frequency or denominator." }));
-}
-
-function buildOptions(seed: string, answer: string, candidates: readonly Di010Candidate[]) {
+export function buildDi010Options(seed: string, answer: string, candidates: readonly Di010Candidate[]) {
+  if (/\d+\.\d+/u.test(answer)) throw new Error(`DI-010 ${seed} produced a decimal answer '${answer}'.`);
   const retained: Di010Option[] = [];
   const seen = new Set<string>();
   const add = (candidate: Di010Candidate) => {
     const key = candidate.text.trim().toLowerCase();
-    if (!candidate.text.trim() || seen.has(key)) return;
+    if (!candidate.text.trim() || /\d+\.\d+/u.test(candidate.text) || seen.has(key)) return;
     seen.add(key);
     retained.push(candidate);
   };
-  add({ text: answer, misconceptionId: "CORRECT", derivation: "Exact recomputation from the DI-010 semantic frequency-polygon state." });
+  add({ text: answer, misconceptionId: "CORRECT", derivation: "Exact recomputation from the DI-010 frequency-polygon state." });
   candidates.forEach(add);
   numericRescue(answer).forEach(add);
-  intervalRescue(answer).forEach(add);
-  endpointRescue(answer).forEach(add);
-  ratioRescue(answer).forEach(add);
-  percentageRescue(answer).forEach(add);
   if (retained.length < OPTION_COUNT) throw new Error(`DI-010 ${seed} constructed only ${retained.length} unique options for '${answer}'.`);
   const shuffled = shuffle(seededRandom(`${seed}:options`), retained.slice(0, OPTION_COUNT));
   const correctIndex = shuffled.findIndex((option) => option.misconceptionId === "CORRECT");
@@ -150,7 +126,7 @@ function validateSet(set: Omit<Di010QuestionSet, "validation">) {
   const classes = set.stimulus.classes;
   add("FREQUENCY_POLYGON_KIND", set.stimulus.kind === "FREQUENCY_POLYGON", "DI-010 must expose frequency-polygon semantics.");
   add("SEMANTIC_STIMULUS_ONLY", !("svg" in set.stimulus), "DI-010 stimulus must not embed presentation markup.");
-  add("VARIABLE_CLASS_COUNT", classes.length >= 5 && classes.length <= 8, "DI-010 requires 5–8 continuous classes.");
+  add("VARIABLE_CLASS_COUNT", classes.length >= 5 && classes.length <= 9, "DI-010 requires 5–9 continuous classes.");
   add("CONTIGUOUS_CLASSES", classes.every((item, index) => index === 0 || classes[index - 1]!.upper === item.lower), "Frequency-polygon source classes must be contiguous.");
   add("EQUAL_CLASS_WIDTH", classes.every((item) => item.upper - item.lower === set.stimulus.classWidth), "DI-010 currently requires equal class widths.");
   add("CLASS_MARKS_CORRECT", classes.every((item) => item.classMark === (item.lower + item.upper) / 2), "Every plotted x-value must be the class midpoint.");
@@ -165,26 +141,31 @@ function validateSet(set: Omit<Di010QuestionSet, "validation">) {
   add("NO_DECIMAL_LEARNER_SURFACE", set.questions.every((question) => !hasDecimalLearnerSurface(question)), "DI-010 learner-facing questions, options and explanations must contain no decimal values.");
   add("MISCONCEPTION_OWNED_DISTRACTORS", set.questions.every((question) => question.optionMetadata.filter((option) => option.misconceptionId !== "CORRECT").every((option) => option.misconceptionId.length > 3 && option.derivation.length > 12)), "Every distractor must carry misconception ownership.");
   add("EXPLANATION_PRESENT", set.questions.every((question) => question.explanation.keyIdea.length > 15 && question.explanation.steps.length >= 1), "Every question needs a beginner-readable explanation.");
+  add("NATIVE_SCRIPT", set.questions.every((question) => isNativeScript(question, set.language)), "Hindi and Punjabi questions must contain no Latin letters.");
+  add("ANSWER_IN_LAST_STEP", set.questions.every(answerInLastStep), "The last explanation step must state the answer.");
+  add("QUESTION_STEMS", set.questions.every((question) => question.stem.trim().endsWith("?")), "Every stem must be a question ending in a question mark.");
   add("REVIEW_ONLY", !set.traceability.questionStudioDiscoverable && set.traceability.questionBankStatus === "NOT_STORED" && !set.traceability.questionBankWritable && set.traceability.testEligibility === "INELIGIBLE" && !set.traceability.testEligible && !set.traceability.mockTestEligible && !set.traceability.publiclyPublishable && !set.traceability.automaticStudentPublication && !set.traceability.productionReleaseAuthorized, "DI-010 P2 must remain fully review-only.");
   return { valid: checks.every((check) => check.passed), checks } as const;
 }
 
-export function generateDi010FrequencyPolygonSet(input: { seed: string; examProfile: Di010ExamProfile }): Di010QuestionSet {
+export function generateDi010FrequencyPolygonSet(input: { seed: string; examProfile: Di010ExamProfile; language?: Di010Language }): Di010QuestionSet {
   const seed = input.seed.trim();
   if (!seed) throw new Error("DI-010 requires a non-empty deterministic seed.");
-  const stimulus = buildDi010Stimulus(seed, input.examProfile);
-  const drafts = buildDi010DraftsV3(seed, stimulus).map(applyDifficultyPolicy);
+  const language = input.language ?? "en";
+  const tier = input.examProfile === "SSC_CGL_TIER_II" ? "TIER_II" : "TIER_I";
+  const stimulus = buildDi010Stimulus(seed, input.examProfile, language);
+  const drafts = buildDi010DraftsV4(seed, stimulus, tier).map(applyDifficultyPolicy);
   const selected = chooseQuestionMix(seed, drafts);
   const setId = `DI-010-${input.examProfile}-${hashSeed(`${seed}:${input.examProfile}`).toString(16).padStart(8, "0")}`;
   const questions: Di010Question[] = selected.map((draft, index) => {
-    const built = buildOptions(`${seed}:${input.examProfile}:${draft.kind}:${index}`, draft.answer, draft.candidates);
+    const built = buildDi010Options(`${seed}:${input.examProfile}:${draft.kind}:${index}`, draft.answer, draft.candidates);
     return { questionId: `${setId}-Q${index + 1}-${draft.kind}`, setId, kind: draft.kind, difficulty: draft.difficulty, stem: draft.stem, options: built.options, optionMetadata: built.optionMetadata, correctIndex: built.correctIndex, answer: draft.answer, explanation: draft.explanation, evidence: draft.evidence };
   });
   const base = {
     packageId: "DI-010" as const,
     setId,
     seed,
-    language: "en" as const,
+    language,
     examProfile: input.examProfile,
     optionCount: OPTION_COUNT,
     setDifficulty: "FREQUENCY_POLYGON_MIXED" as const,
@@ -196,9 +177,9 @@ export function generateDi010FrequencyPolygonSet(input: { seed: string; examProf
       histogramSibling: "DI-009" as const,
       statisticsSibling: "STAT-003" as const,
       presentationAuthority: "DATA_INTERPRETATION_SHARED_VISUALS" as const,
-      questionLogicVersion: "DI-010-QUESTION-LOGIC-P3" as const,
+      questionLogicVersion: "DI-010-QUESTION-LOGIC-V4" as const,
       setContractVersion: "DI-010-SET-CONTRACT-P2" as const,
-      arithmeticAuthority: "EXACT_SOURCE_WITH_EXPLICIT_WHOLE_ROUNDING" as const,
+      arithmeticAuthority: "EXACT_WHOLE_NUMBER_ANSWERS" as const,
       reviewStatus: "UNREVIEWED" as const,
       questionStudioDiscoverable: false as const,
       questionBankStatus: "NOT_STORED" as const,

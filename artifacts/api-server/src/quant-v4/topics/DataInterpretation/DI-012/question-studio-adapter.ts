@@ -1,6 +1,5 @@
 import { generateDi012Set, DI012_MODEL_KINDS } from "./advanced-missing-set";
 import { renderDi012TableHtml } from "./render-table";
-import { localizeDi012Set, type Di012Locale } from "./localization-review-v1";
 import type { Di012Difficulty, Di012ExamProfile } from "./types";
 
 export const DI012_QUESTION_STUDIO_CANONICAL_PROBLEM_ID = "DI-CP-012" as const;
@@ -22,18 +21,19 @@ function diff(v:unknown):Di012Difficulty|undefined{const n=norm(v);if(n==="easy"
 
 export async function generateDi012QuestionStudioBatch(request:Di012QuestionStudioRequest={}){
   const language=String(request.language??"en").trim().toLowerCase();
-  const locale:Di012Locale|undefined=language==="hi"||language==="hi-in"?"hi-IN":language==="pa"||language==="pa-in"?"pa-IN":language==="en"?undefined:(()=>{throw new Error(`DI-012 does not support language '${language}'.`);})();
+  const locale:"hi-IN"|"pa-IN"|undefined=language==="hi"||language==="hi-in"?"hi-IN":language==="pa"||language==="pa-in"?"pa-IN":language==="en"||language==="en-in"?undefined:(()=>{throw new Error(`DI-012 does not support language '${language}'.`);})();
+  const lang=locale==="hi-IN"?"hi":locale==="pa-IN"?"pa":"en";
   const examProfile=profile(request.examProfile),difficulty=diff(request.difficulty),count=Math.min(1000,Math.max(1,Math.floor(Number(request.count??1)||1)));
   const batchSeed=String(request.seed??"").trim()||`quant-v4:DI-012:${examProfile}:${difficulty??"mixed"}:${Date.now()}`;
   const questionPackages=[] as ReturnType<typeof generateDi012Set>[]; const questions:any[]=[];
   for(let i=0;i<count;i++){
-    const seed=`${batchSeed}:${i}`;const source=generateDi012Set({seed,examProfile}),set=locale?localizeDi012Set(source,locale):source;questionPackages.push(set);
+    const seed=`${batchSeed}:${i}`;const set=generateDi012Set({seed,examProfile,language:lang});questionPackages.push(set);
     const pool=difficulty?set.questions.filter(q=>q.difficulty===difficulty):set.questions;const q=pool[i%pool.length]!;
     questions.push({
       text:q.stem,stem:q.stem,stimulus:set.stimulus,stimulusHtml:renderDi012TableHtml(set.stimulus),options:[...q.options],correct:q.correctIndex,correctIndex:q.correctIndex,answer:q.answer,
       canonicalAnswer:{kind:"symbolic",value:q.answer,display:q.answer,rendered:q.answer,rounding:"exact"},explanation:[q.explanation.keyIdea,...q.explanation.steps].join("\n\n"),richExplanation:q.explanation,
       difficulty:q.difficulty,difficultyLabel:q.difficulty,patternId:"DI-012",section:"Quant",topic:"Data Interpretation",subtopic:"Advanced Variable / Multi-Missing DI",
-      generationBackend:"quant-v4",debugSource:"quant-v4-di012-review-v1",questionId:q.questionId,sourceQuestionId:q.questionId,seed,examProfile:set.examProfile,packageId:"DI-012",
+      generationBackend:"quant-v4",debugSource:"quant-v4-di012-native-v2",questionId:q.questionId,sourceQuestionId:q.questionId,seed,examProfile:set.examProfile,packageId:"DI-012",
       canonicalProblemId:DI012_QUESTION_STUDIO_CANONICAL_PROBLEM_ID,taskKind:q.kind,modelKind:set.stimulus.modelKind,runtimeMode:DI012_QUESTION_STUDIO_RUNTIME_MODE,reviewStatus:locale?"HI_PA_REVIEW_CANDIDATE":"ENGLISH_REVIEW_CANDIDATE",
       questionBankStatus:"NOT_STORED",questionBankWritable:false,questionBankEligible:false,testEligibility:"INELIGIBLE",testEligible:false,mockTestEligible:false,publiclyPublishable:false,
       automaticStudentPublication:false,productionReleaseAuthorized:false,reviewOnly:true,manualApprovalRequired:true,language:locale==="hi-IN"?"hi":locale==="pa-IN"?"pa":"en",

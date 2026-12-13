@@ -64,3 +64,12 @@ V1 stress proof:
 - manual approval required
 
 Hindi/Punjabi wording is a review candidate and requires native-language review before it can be frozen. Question Bank, test/mock, publication and production gates remain closed.
+
+
+## V2 native exact rewrite (Dec 2026)
+- English, Hindi and Punjabi are authored natively from the same seed (same table, unknowns, questions and option order).
+- Six real contexts with named rows: bank branches (cities), exam centres, a Ludhiana bicycle workshop (years), village saplings, courier parcels (weekdays), electricity complaints (city areas). No letter labels.
+- Unknowns print as x/y, क/ख and ੳ/ਅ.
+- Column B is always the part of column A that succeeded, so every row percentage and every column average is exact. No "approximately".
+- Question kinds: RECOVER_X, RECOVER_Y, UNKNOWN_SUM, UNKNOWN_DIFFERENCE, UNKNOWN_RATIO, ROW_GAP, CROSS_ROW_DIFFERENCE, COLUMN_TOTAL, ROW_PERCENT, CROSS_ROW_RATIO, COLUMN_AVERAGE. A question whose answer the condition already states is left out for that model.
+- Chained recovery now uses "x is d more/less than a named cell, y is e more/less than x".

@@ -1,4 +1,3 @@
-import {localizeDiExtensionSet} from "../native-extension-v1";
 import { hashSeed } from "../DI-001/exact";
 import {
   DI008_PERMANENT_OWNERSHIP,
@@ -66,7 +65,9 @@ function normalizeProfile(value: unknown): Di008V2ExamProfile {
   if (!normalized) return "BANKING_PRELIMS";
   if (normalized.includes("mains")) return "BANKING_MAINS";
   if (normalized.includes("bank") || normalized.includes("ibps") || normalized.includes("sbi") || normalized.includes("rrb")) return "BANKING_PRELIMS";
-  throw new Error(`DI-008 supports Banking Prelims and Banking Mains only in the controlled review checkpoint; received '${String(value ?? "")}'.`);
+  // SSC and state exams ask the single-step and two-step forms of Prelims.
+  if (["ssc", "cgl", "chsl", "mts", "cpo", "punjab", "pssb", "ppsc", "state"].some((word) => normalized.includes(word))) return "BANKING_PRELIMS";
+  throw new Error(`DI-008 supports Banking, SSC and state exam profiles; received '${String(value ?? "")}'.`);
 }
 
 function stableOrder(items: readonly Di008PermanentQlDescriptor[], seed: string) {
@@ -201,7 +202,7 @@ async function generateDi008AdvancedQuestionStudioBatch(request: Di008QuestionSt
   const questions:any[] = [];
   for(let index=0;index<count;index+=1){
     const seed=`${batchSeed}:${index}`;
-    const source=generateDi008AdvancedArithmeticSet({seed,examProfile:profile});const set=languageValue==="en"?source:localizeDiExtensionSet(source,languageValue as "hi"|"pa");
+    const set=generateDi008AdvancedArithmeticSet({seed,examProfile:profile,language:languageValue as "en"|"hi"|"pa"});
     questionPackages.push(set);
     const pool=difficulty?set.questions.filter(q=>q.difficulty===difficulty):set.questions;
     const question=pool[index%pool.length]!;

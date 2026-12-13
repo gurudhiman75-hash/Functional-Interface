@@ -99,7 +99,7 @@ export type Di007V2QuestionSet = Readonly<{
   packageId: "DI-007";
   setId: string;
   seed: string;
-  language: "en";
+  language: "en" | "hi" | "pa";
   examProfile: Di007V2ExamProfile;
   optionCount: 5;
   setDifficulty: "MISSING_DI_RECONSTRUCTION_V2";
