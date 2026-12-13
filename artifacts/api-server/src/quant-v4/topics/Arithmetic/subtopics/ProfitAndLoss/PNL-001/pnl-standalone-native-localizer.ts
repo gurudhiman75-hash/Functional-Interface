@@ -417,7 +417,7 @@ function localizeDynamicSentence(
   if (match) return language === "hi" ? `स्थिर लागत ₹${match[1]} है।` : `ਸਥਿਰ ਲਾਗਤ ₹${match[1]} ਹੈ।`;
   match = /^Variable cost is ₹(.+) and selling price is ₹(.+) per unit\.$/u.exec(value);
   if (match) return language === "hi" ? `परिवर्ती लागत ₹${match[1]} और विक्रय मूल्य ₹${match[2]} प्रति इकाई है।` : `ਬਦਲਦੀ ਲਾਗਤ ₹${match[1]} ਅਤੇ ਵੇਚ ਮੁੱਲ ₹${match[2]} ਪ੍ਰਤੀ ਇਕਾਈ ਹੈ।`;
-  match = /^The (marked price|final selling price|nominal cost|selling amount) is ₹(.+)\.$/u.exec(value);
+  match = /^The (marked price|final selling price|nominal cost|selling amount) is ₹([\d,.]+)\.$/u.exec(value);
   if (match) {
     const labels: Readonly<Record<string, NativePair>> = {
       "marked price": pair("अंकित मूल्य", "ਅੰਕਿਤ ਕੀਮਤ"),

@@ -1120,6 +1120,302 @@ export const AUTHORED_NATIVE_STEMS = {
         }
       ],
       "prompt": "हानि से बचने के लिए उसे हर खराब पैक से कम से कम कितनी राशि वसूलनी होगी?"
+    },
+    "PNL-QL-095": {
+      "contextFamily": "hi:PNL-CP-004:95:आपूर्ति श्रृंखला",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक कपड़ा थोक विक्रेता ₹{initialCostPrice} में कपड़े की एक खेप खरीदकर वितरक को {firstRatePercent}% {firstDirection} पर बेचता है। वितरक वही खेप खुदरा विक्रेता को {secondRatePercent}% {secondDirection} पर बेच देता है।"
+        }
+      ],
+      "prompt": "खुदरा विक्रेता कितना मूल्य चुकाता है?"
+    },
+    "PNL-QL-096": {
+      "contextFamily": "hi:PNL-CP-004:96:वितरक लेन-देन",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक इलेक्ट्रॉनिक्स आयातक ₹{initialCostPrice} में सामान की एक खेप खरीदता है। वह उसे राष्ट्रीय वितरक को {firstRatePercent}% {firstDirection} पर बेचता है, वितरक शहर के थोक विक्रेता को {secondRatePercent}% {secondDirection} पर और थोक विक्रेता खुदरा विक्रेता को {thirdRatePercent}% {thirdDirection} पर बेचता है।"
+        }
+      ],
+      "prompt": "खुदरा विक्रेता कितना मूल्य चुकाता है?"
+    },
+    "PNL-QL-097": {
+      "contextFamily": "hi:PNL-CP-004:97:बहु-स्तरीय पुनर्विक्रय",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक प्रकाशक पुस्तकों की एक खेप वितरक को {firstRatePercent}% {firstDirection} पर बेचता है। वितरक उसे पुस्तक-विक्रेता को {secondRatePercent}% {secondDirection} पर बेचता है। पुस्तक-विक्रेता ₹{finalSellingPrice} चुकाता है।"
+        }
+      ],
+      "prompt": "प्रकाशक की उस खेप पर मूल लागत कितनी थी?"
+    },
+    "PNL-QL-098": {
+      "contextFamily": "hi:PNL-CP-004:98:व्यापारी श्रृंखला",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक पुरानी गाड़ी तीन क्रमिक बिक्रियों में हाथ बदलती है, जिनमें {firstRatePercent}% {firstDirection}, {secondRatePercent}% {secondDirection} और {thirdRatePercent}% {thirdDirection} होता है। अंतिम खरीदार ₹{finalSellingPrice} चुकाता है।"
+        }
+      ],
+      "prompt": "पहले मालिक का मूल क्रय मूल्य ज्ञात कीजिए।"
+    },
+    "PNL-QL-099": {
+      "contextFamily": "hi:PNL-CP-004:99:कमीशन बिक्री",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक कृषि उपकरण ₹{initialCostPrice} में खरीदा जाता है और फिर इन पुनर्विक्रय चरणों से गुज़रता है: {stages}।"
+        }
+      ],
+      "prompt": "लेन-देन {afterStage} के तुरंत बाद उसका मूल्य ज्ञात कीजिए।"
+    },
+    "PNL-QL-100": {
+      "contextFamily": "hi:PNL-CP-004:100:आपूर्ति श्रृंखला",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक फ़र्नीचर सेट कई बार बिकता है और उसके चरण ये हैं: {stages}।"
+        }
+      ],
+      "prompt": "पहली खरीद से अंतिम बिक्री तक कुल लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+    },
+    "PNL-QL-101": {
+      "contextFamily": "hi:PNL-CP-004:101:वितरक लेन-देन",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "दवाइयों की एक खेप निर्माता, वितरक और स्टॉकिस्ट क्रमशः {firstRatePercent}% {firstDirection}, {secondRatePercent}% {secondDirection} और {thirdRatePercent}% {thirdDirection} पर बेचते हैं।"
+        }
+      ],
+      "prompt": "निर्माता की मूल लागत की तुलना में कुल लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+    },
+    "PNL-QL-102": {
+      "contextFamily": "hi:PNL-CP-004:102:बहु-स्तरीय पुनर्विक्रय",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक औद्योगिक पंप ₹{initialCostPrice} में खरीदा गया और अंत में ग्राहक को ₹{finalSellingPrice} में मिला। ज्ञात पुनर्विक्रय चरण: {knownStages}; छूटा हुआ चरण एक {missingDirection} है।"
+        }
+      ],
+      "prompt": "छूटे चरण का लाभ प्रतिशत ज्ञात कीजिए।"
+    },
+    "PNL-QL-103": {
+      "contextFamily": "hi:PNL-CP-004:103:व्यापारी श्रृंखला",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "टाइलों की एक खेप ₹{initialCostPrice} में खरीदी गई और अंत में ₹{finalSellingPrice} में बिकी। ज्ञात चरण: {knownStages}; छूटा हुआ चरण एक {missingDirection} है।"
+        }
+      ],
+      "prompt": "छूटे चरण का हानि प्रतिशत ज्ञात कीजिए।"
+    },
+    "PNL-QL-104": {
+      "contextFamily": "hi:PNL-CP-004:104:कमीशन बिक्री",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "₹{initialCostPrice} लागत का खेल-सामान का एक बैच {stageCount} क्रमिक डीलरों से होकर गुज़रता है, और हर बार {ratePercent}% {direction} होता है।"
+        }
+      ],
+      "prompt": "अंतिम विक्रय मूल्य ज्ञात कीजिए।"
+    },
+    "PNL-QL-105": {
+      "contextFamily": "hi:PNL-CP-004:105:आपूर्ति श्रृंखला",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "₹{initialCostPrice} में खरीदी गई मोबाइल फ़ोनों की खेप इन लेन-देनों से गुज़रती है: {stages}।"
+        }
+      ],
+      "prompt": "लेन-देन {selectedStage} में हुआ लाभ या हानि (रुपयों में) ज्ञात कीजिए।"
+    },
+    "PNL-QL-106": {
+      "contextFamily": "hi:PNL-CP-004:106:वितरक लेन-देन",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "₹{initialCostPrice} में खरीदा गया अनाज का एक लॉट इन व्यापारिक चरणों से गुज़रता है: {stages}।"
+        }
+      ],
+      "prompt": "किस लेन-देन में लाभ या हानि की राशि सबसे अधिक है?"
+    },
+    "PNL-QL-107": {
+      "contextFamily": "hi:PNL-CP-004:107:बहु-स्तरीय पुनर्विक्रय",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक कार्यशाला पुराना जनरेटर ₹{purchasePrice} में खरीदती है और बेचने से पहले मरम्मत पर ₹{buyerExpense} खर्च करती है।"
+        }
+      ],
+      "prompt": "प्रभावी लागत पर {ratePercent}% {direction} पाने के लिए उसे किस मूल्य पर बेचना चाहिए?"
+    },
+    "PNL-QL-108": {
+      "contextFamily": "hi:PNL-CP-004:108:व्यापारी श्रृंखला",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक कला-विक्रेता एक पेंटिंग ₹{grossSellingPrice} में बेचता है। नीलामी घर बिक्री मूल्य का {commissionPercent}% कमीशन काट लेता है।"
+        }
+      ],
+      "prompt": "विक्रेता को कितनी शुद्ध राशि मिलती है?"
+    },
+    "PNL-QL-109": {
+      "contextFamily": "hi:PNL-CP-004:109:कमीशन बिक्री",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक मकान-मालिक को दलाल द्वारा सकल विक्रय मूल्य का {commissionPercent}% कमीशन काटने के बाद ₹{requiredNetReceipt} मिलने चाहिए।"
+        }
+      ],
+      "prompt": "उसे सकल विक्रय मूल्य कितना बताना चाहिए?"
+    },
+    "PNL-QL-110": {
+      "contextFamily": "hi:PNL-CP-004:110:आपूर्ति श्रृंखला",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक मशीनरी व्यापारी एक मशीन ₹{purchasePrice} में खरीदता है, उसे बिक्री के लिए तैयार करने में ₹{buyerExpense} खर्च करता है और ₹{grossSellingPrice} में बेचता है। एजेंट सकल विक्रय मूल्य का {commissionPercent}% रख लेता है।"
+        }
+      ],
+      "prompt": "व्यापारी का लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+    },
+    "PNL-QL-111": {
+      "contextFamily": "hi:PNL-CP-004:111:वितरक लेन-देन",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "₹{initialCostPrice} में खरीदा गया घरेलू उपकरणों का एक लॉट इन क्रमिक हस्तांतरणों से गुज़रता है: {stages}।"
+        }
+      ],
+      "prompt": "हर व्यापारी को हुआ लाभ या हानि (रुपयों में) ज्ञात कीजिए।"
+    },
+    "PNL-QL-112": {
+      "contextFamily": "hi:PNL-CP-004:112:बहु-स्तरीय पुनर्विक्रय",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "हस्तशिल्प की एक खेप इन चरणों में हाथ बदलती है: {stages}।"
+        }
+      ],
+      "prompt": "कारीगर की मूल लागत से निर्यात खरीदार के अंतिम मूल्य की तुलना करके कुल लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+    },
+    "PNL-QL-113": {
+      "contextFamily": "hi:PNL-CP-004:113:व्यापारी श्रृंखला",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक लैपटॉप इन लाभ-हानि वाले चरणों में दोबारा बिकता है: {stages}। अंतिम ग्राहक ₹{finalSellingPrice} चुकाता है।"
+        }
+      ],
+      "prompt": "पहले विक्रेता का मूल क्रय मूल्य ज्ञात कीजिए।"
+    },
+    "PNL-QL-114": {
+      "contextFamily": "hi:PNL-CP-004:114:कमीशन बिक्री",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "₹{initialCostPrice} में खरीदी गई निर्माण-सामग्री की एक खेप इन लेन-देनों से गुज़रती है: {stages}।"
+        }
+      ],
+      "prompt": "लेन-देन {firstStageNumber} और लेन-देन {secondStageNumber} के बाद के मूल्यों का अंतर ज्ञात कीजिए।"
+    },
+    "PNL-QL-115": {
+      "contextFamily": "hi:PNL-CP-004:115:आपूर्ति श्रृंखला",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक खुदरा खेप ₹{initialCostPrice} में खरीदी गई। उसके क्रमिक हस्तांतरण नीचे तालिका में दिए हैं।"
+        },
+        {
+          "type": "table",
+          "caption": "हस्तांतरण-सूची",
+          "columns": [
+            "हस्तांतरण",
+            "लाभ/हानि की दर"
+          ],
+          "rowSource": "transactionTable"
+        }
+      ],
+      "prompt": "तालिका के आधार पर अंतिम विक्रय मूल्य ज्ञात कीजिए।"
+    },
+    "PNL-QL-116": {
+      "contextFamily": "hi:PNL-CP-004:116:वितरक लेन-देन",
+      "blocks": [
+        {
+          "type": "caselet",
+          "title": "वितरण का केसलेट",
+          "paragraphSource": "caseletData"
+        },
+        {
+          "type": "paragraph",
+          "content": "खेप की शुरुआत ₹{initialCostPrice} से होती है और चरण ये हैं: {stages}।"
+        }
+      ],
+      "prompt": "लेन-देन {selectedStage} में हुआ लाभ या हानि (रुपयों में) ज्ञात कीजिए।"
+    },
+    "PNL-QL-117": {
+      "contextFamily": "hi:PNL-CP-004:117:बहु-स्तरीय पुनर्विक्रय",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक उत्पाद इन चरणों में क्रमशः बेचा जाता है: {stages}।"
+        },
+        {
+          "type": "statements",
+          "lead": "पूरी श्रृंखला के बारे में निम्नलिखित निष्कर्षों पर विचार कीजिए:",
+          "statements": [
+            "कुल परिणाम निकालने के लिए चिह्न सहित प्रतिशतों को जोड़ा जा सकता है।",
+            "संयुक्त गुणक की तुलना 1 से करनी होती है।",
+            "अंतिम व्यापारी की दर अकेली कुल परिणाम तय करती है।"
+          ]
+        }
+      ],
+      "prompt": "सही कथन चुनिए।"
+    },
+    "PNL-QL-118": {
+      "contextFamily": "hi:PNL-CP-004:118:व्यापारी श्रृंखला",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक खेप दो बार दोबारा बिकती है। शुरू में उसका मूल्य {initialPriceExpression} और अंत में {finalPriceExpression} है (x रुपयों की कोई धनात्मक संख्या है)। पहली बिक्री पर {knownStageExpression} होता है, और दूसरी बिक्री पर अज्ञात दर से {missingDirection} होता है।"
+        },
+        {
+          "type": "equation",
+          "latex": "P_f=P_0\\,m_{known}\\,m_{missing}"
+        }
+      ],
+      "prompt": "छूटा हुआ प्रतिशत ज्ञात कीजिए।"
+    },
+    "PNL-QL-119": {
+      "contextFamily": "hi:PNL-CP-004:119:कमीशन बिक्री",
+      "blocks": [
+        {
+          "type": "data_sufficiency",
+          "question": "क्या क्रमिक पुनर्विक्रय से गुज़री वस्तु का मूल क्रय मूल्य निश्चित रूप से ज्ञात किया जा सकता है?",
+          "statements": [
+            "{statementOne}",
+            "{statementTwo}"
+          ],
+          "answerScheme": "STANDARD_TWO_STATEMENT"
+        }
+      ],
+      "prompt": "बताइए कि कोई एक कथन अकेला या दोनों कथन मिलकर पर्याप्त हैं।"
+    },
+    "PNL-QL-120": {
+      "contextFamily": "hi:PNL-CP-004:120:आपूर्ति श्रृंखला",
+      "blocks": [
+        {
+          "type": "caselet",
+          "title": "एजेंट के माध्यम से पुनर्विक्रय",
+          "paragraphs": [
+            "एक व्यापारी एक विशेष मशीन ₹{purchasePrice} में खरीदता है और उसे बिक्री के लिए तैयार करने में ₹{buyerExpense} खर्च करता है।",
+            "मशीन ₹{grossSellingPrice} में एक एजेंट के माध्यम से बिकती है, जो सकल मूल्य का {commissionPercent}% शुल्क लेता है।"
+          ]
+        }
+      ],
+      "prompt": "पूरे लेन-देन पर व्यापारी का लाभ या हानि प्रतिशत ज्ञात कीजिए।"
     }
   },
   "pa": {
@@ -2239,6 +2535,302 @@ export const AUTHORED_NATIVE_STEMS = {
         }
       ],
       "prompt": "ਘਾਟੇ ਤੋਂ ਬਚਣ ਲਈ ਉਸ ਨੂੰ ਹਰ ਖਰਾਬ ਪੈਕ ਤੋਂ ਘੱਟੋ-ਘੱਟ ਕਿੰਨੀ ਰਕਮ ਵਸੂਲਣੀ ਪਵੇਗੀ?"
+    },
+    "PNL-QL-095": {
+      "contextFamily": "pa:PNL-CP-004:95:ਸਪਲਾਈ ਲੜੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਕੱਪੜਾ ਥੋਕ ਵਿਕਰੇਤਾ ਕੱਪੜੇ ਦੀ ਇੱਕ ਖੇਪ ₹{initialCostPrice} ਵਿੱਚ ਖਰੀਦ ਕੇ ਵਿਤਰਕ ਨੂੰ ਵੇਚਦਾ ਹੈ, ਇਸ ਵਿਕਰੀ 'ਤੇ {firstRatePercent}% {firstDirection} ਹੁੰਦਾ ਹੈ। ਵਿਤਰਕ ਇਹੀ ਖੇਪ ਪਰਚੂਨ ਵਿਕਰੇਤਾ ਨੂੰ ਵੇਚਦਾ ਹੈ ਅਤੇ ਉਸ 'ਤੇ {secondRatePercent}% {secondDirection} ਹੁੰਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਪਰਚੂਨ ਵਿਕਰੇਤਾ ਕਿੰਨਾ ਮੁੱਲ ਅਦਾ ਕਰਦਾ ਹੈ?"
+    },
+    "PNL-QL-096": {
+      "contextFamily": "pa:PNL-CP-004:96:ਵੰਡਕਾਰ ਲੈਣ-ਦੇਣ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਇਲੈਕਟ੍ਰਾਨਿਕਸ ਆਯਾਤਕ ₹{initialCostPrice} ਵਿੱਚ ਸਾਮਾਨ ਦੀ ਇੱਕ ਖੇਪ ਖਰੀਦਦਾ ਹੈ। ਉਹ ਇਸ ਨੂੰ ਰਾਸ਼ਟਰੀ ਵਿਤਰਕ ਨੂੰ ਵੇਚਦਾ ਹੈ ਅਤੇ ਉਸ 'ਤੇ {firstRatePercent}% {firstDirection} ਹੁੰਦਾ ਹੈ; ਵਿਤਰਕ ਇਸ ਨੂੰ ਸ਼ਹਿਰ ਦੇ ਥੋਕ ਵਿਕਰੇਤਾ ਨੂੰ ਵੇਚਦਾ ਹੈ ਅਤੇ ਉਸ 'ਤੇ {secondRatePercent}% {secondDirection} ਹੁੰਦਾ ਹੈ; ਥੋਕ ਵਿਕਰੇਤਾ ਇਸ ਨੂੰ ਪਰਚੂਨ ਵਿਕਰੇਤਾ ਨੂੰ ਵੇਚਦਾ ਹੈ ਅਤੇ ਉਸ 'ਤੇ {thirdRatePercent}% {thirdDirection} ਹੁੰਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਪਰਚੂਨ ਵਿਕਰੇਤਾ ਕਿੰਨਾ ਮੁੱਲ ਅਦਾ ਕਰਦਾ ਹੈ?"
+    },
+    "PNL-QL-097": {
+      "contextFamily": "pa:PNL-CP-004:97:ਬਹੁ-ਪੜਾਅ ਮੁੜ-ਵਿਕਰੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਪ੍ਰਕਾਸ਼ਕ ਕਿਤਾਬਾਂ ਦੀ ਇੱਕ ਖੇਪ ਵਿਤਰਕ ਨੂੰ ਵੇਚਦਾ ਹੈ ਅਤੇ ਉਸ 'ਤੇ {firstRatePercent}% {firstDirection} ਹੁੰਦਾ ਹੈ। ਵਿਤਰਕ ਇਹ ਖੇਪ ਕਿਤਾਬ-ਵਿਕਰੇਤਾ ਨੂੰ ਵੇਚਦਾ ਹੈ ਅਤੇ ਉਸ 'ਤੇ {secondRatePercent}% {secondDirection} ਹੁੰਦਾ ਹੈ। ਕਿਤਾਬ-ਵਿਕਰੇਤਾ ₹{finalSellingPrice} ਅਦਾ ਕਰਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਪ੍ਰਕਾਸ਼ਕ ਦੀ ਉਸ ਖੇਪ 'ਤੇ ਮੂਲ ਲਾਗਤ ਕਿੰਨੀ ਸੀ?"
+    },
+    "PNL-QL-098": {
+      "contextFamily": "pa:PNL-CP-004:98:ਵਪਾਰੀ ਲੜੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਪੁਰਾਣੀ ਗੱਡੀ ਤਿੰਨ ਲਗਾਤਾਰ ਵਿਕਰੀਆਂ ਵਿੱਚ ਹੱਥ ਬਦਲਦੀ ਹੈ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ {firstRatePercent}% {firstDirection}, {secondRatePercent}% {secondDirection} ਅਤੇ {thirdRatePercent}% {thirdDirection} ਹੁੰਦਾ ਹੈ। ਆਖ਼ਰੀ ਖਰੀਦਦਾਰ ₹{finalSellingPrice} ਅਦਾ ਕਰਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਪਹਿਲੇ ਮਾਲਕ ਦਾ ਮੂਲ ਖਰੀਦ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-099": {
+      "contextFamily": "pa:PNL-CP-004:99:ਕਮਿਸ਼ਨ ਵਿਕਰੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਖੇਤੀ ਉਪਕਰਣ ₹{initialCostPrice} ਵਿੱਚ ਖਰੀਦਿਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਫਿਰ ਇਨ੍ਹਾਂ ਮੁੜ-ਵਿਕਰੀ ਪੜਾਵਾਂ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ: {stages}।"
+        }
+      ],
+      "prompt": "ਲੈਣ-ਦੇਣ {afterStage} ਤੋਂ ਤੁਰੰਤ ਬਾਅਦ ਇਸ ਦਾ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-100": {
+      "contextFamily": "pa:PNL-CP-004:100:ਸਪਲਾਈ ਲੜੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਫ਼ਰਨੀਚਰ ਸੈੱਟ ਕਈ ਵਾਰ ਵਿਕਦਾ ਹੈ ਅਤੇ ਉਸ ਦੇ ਪੜਾਅ ਇਹ ਹਨ: {stages}।"
+        }
+      ],
+      "prompt": "ਪਹਿਲੀ ਖਰੀਦ ਤੋਂ ਅੰਤਿਮ ਵਿਕਰੀ ਤੱਕ ਕੁੱਲ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-101": {
+      "contextFamily": "pa:PNL-CP-004:101:ਵੰਡਕਾਰ ਲੈਣ-ਦੇਣ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਦਵਾਈਆਂ ਦੀ ਇੱਕ ਖੇਪ ਨਿਰਮਾਤਾ, ਵਿਤਰਕ ਅਤੇ ਸਟਾਕਿਸਟ ਕ੍ਰਮਵਾਰ ਵੇਚਦੇ ਹਨ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ {firstRatePercent}% {firstDirection}, {secondRatePercent}% {secondDirection} ਅਤੇ {thirdRatePercent}% {thirdDirection} ਹੁੰਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਨਿਰਮਾਤਾ ਦੀ ਮੂਲ ਲਾਗਤ ਦੇ ਮੁਕਾਬਲੇ ਕੁੱਲ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-102": {
+      "contextFamily": "pa:PNL-CP-004:102:ਬਹੁ-ਪੜਾਅ ਮੁੜ-ਵਿਕਰੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਉਦਯੋਗਿਕ ਪੰਪ ₹{initialCostPrice} ਵਿੱਚ ਖਰੀਦਿਆ ਗਿਆ ਅਤੇ ਅੰਤ ਵਿੱਚ ਗਾਹਕ ਨੂੰ ₹{finalSellingPrice} ਵਿੱਚ ਮਿਲਿਆ। ਜਾਣੇ ਮੁੜ-ਵਿਕਰੀ ਪੜਾਅ: {knownStages}; ਛੁੱਟਿਆ ਹੋਇਆ ਪੜਾਅ ਇੱਕ {missingDirection} ਹੈ।"
+        }
+      ],
+      "prompt": "ਛੁੱਟੇ ਪੜਾਅ ਦਾ ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-103": {
+      "contextFamily": "pa:PNL-CP-004:103:ਵਪਾਰੀ ਲੜੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਟਾਈਲਾਂ ਦੀ ਇੱਕ ਖੇਪ ₹{initialCostPrice} ਵਿੱਚ ਖਰੀਦੀ ਗਈ ਅਤੇ ਅੰਤ ਵਿੱਚ ₹{finalSellingPrice} ਵਿੱਚ ਵਿਕੀ। ਜਾਣੇ ਪੜਾਅ: {knownStages}; ਛੁੱਟਿਆ ਹੋਇਆ ਪੜਾਅ ਇੱਕ {missingDirection} ਹੈ।"
+        }
+      ],
+      "prompt": "ਛੁੱਟੇ ਪੜਾਅ ਦਾ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-104": {
+      "contextFamily": "pa:PNL-CP-004:104:ਕਮਿਸ਼ਨ ਵਿਕਰੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "₹{initialCostPrice} ਲਾਗਤ ਵਾਲਾ ਖੇਡ-ਸਾਮਾਨ ਦਾ ਇੱਕ ਬੈਚ {stageCount} ਲਗਾਤਾਰ ਡੀਲਰਾਂ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ, ਅਤੇ ਹਰ ਵਾਰ {ratePercent}% {direction} ਹੁੰਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਅੰਤਿਮ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-105": {
+      "contextFamily": "pa:PNL-CP-004:105:ਸਪਲਾਈ ਲੜੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "₹{initialCostPrice} ਵਿੱਚ ਖਰੀਦੀ ਮੋਬਾਈਲ ਫ਼ੋਨਾਂ ਦੀ ਖੇਪ ਇਨ੍ਹਾਂ ਲੈਣ-ਦੇਣਾਂ ਵਿੱਚੋਂ ਲੰਘਦੀ ਹੈ: {stages}।"
+        }
+      ],
+      "prompt": "ਲੈਣ-ਦੇਣ {selectedStage} ਵਿੱਚ ਹੋਇਆ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ (ਰੁਪਇਆਂ ਵਿੱਚ) ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-106": {
+      "contextFamily": "pa:PNL-CP-004:106:ਵੰਡਕਾਰ ਲੈਣ-ਦੇਣ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "₹{initialCostPrice} ਵਿੱਚ ਖਰੀਦੇ ਅਨਾਜ ਦਾ ਇੱਕ ਲਾਟ ਇਨ੍ਹਾਂ ਵਪਾਰਕ ਪੜਾਵਾਂ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ: {stages}।"
+        }
+      ],
+      "prompt": "ਕਿਸ ਲੈਣ-ਦੇਣ ਵਿੱਚ ਮੁਨਾਫ਼ੇ ਜਾਂ ਘਾਟੇ ਦੀ ਰਕਮ ਸਭ ਤੋਂ ਵੱਧ ਹੈ?"
+    },
+    "PNL-QL-107": {
+      "contextFamily": "pa:PNL-CP-004:107:ਬਹੁ-ਪੜਾਅ ਮੁੜ-ਵਿਕਰੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਵਰਕਸ਼ਾਪ ਪੁਰਾਣਾ ਜਨਰੇਟਰ ₹{purchasePrice} ਵਿੱਚ ਖਰੀਦਦੀ ਹੈ ਅਤੇ ਵੇਚਣ ਤੋਂ ਪਹਿਲਾਂ ਮੁਰੰਮਤ 'ਤੇ ₹{buyerExpense} ਖਰਚ ਕਰਦੀ ਹੈ।"
+        }
+      ],
+      "prompt": "ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ ਨਤੀਜਾ {ratePercent}% {direction} ਰੱਖਣ ਲਈ ਇਸ ਨੂੰ ਕਿਸ ਮੁੱਲ 'ਤੇ ਵੇਚਣਾ ਚਾਹੀਦਾ ਹੈ?"
+    },
+    "PNL-QL-108": {
+      "contextFamily": "pa:PNL-CP-004:108:ਵਪਾਰੀ ਲੜੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਕਲਾ-ਵਿਕਰੇਤਾ ਇੱਕ ਪੇਂਟਿੰਗ ₹{grossSellingPrice} ਵਿੱਚ ਵੇਚਦਾ ਹੈ। ਨਿਲਾਮੀ ਘਰ ਵਿਕਰੀ ਮੁੱਲ ਦਾ {commissionPercent}% ਕਮਿਸ਼ਨ ਕੱਟ ਲੈਂਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਵਿਕਰੇਤਾ ਨੂੰ ਕਿੰਨੀ ਸ਼ੁੱਧ ਰਕਮ ਮਿਲਦੀ ਹੈ?"
+    },
+    "PNL-QL-109": {
+      "contextFamily": "pa:PNL-CP-004:109:ਕਮਿਸ਼ਨ ਵਿਕਰੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਮਕਾਨ-ਮਾਲਕ ਨੂੰ ਦਲਾਲ ਵੱਲੋਂ ਕੁੱਲ ਵਿਕਰੀ ਮੁੱਲ ਦਾ {commissionPercent}% ਕਮਿਸ਼ਨ ਕੱਟਣ ਤੋਂ ਬਾਅਦ ₹{requiredNetReceipt} ਮਿਲਣੇ ਚਾਹੀਦੇ ਹਨ।"
+        }
+      ],
+      "prompt": "ਉਸ ਨੂੰ ਕੁੱਲ ਵਿਕਰੀ ਮੁੱਲ ਕਿੰਨਾ ਦੱਸਣਾ ਚਾਹੀਦਾ ਹੈ?"
+    },
+    "PNL-QL-110": {
+      "contextFamily": "pa:PNL-CP-004:110:ਸਪਲਾਈ ਲੜੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਮਸ਼ੀਨਰੀ ਵਪਾਰੀ ਇੱਕ ਮਸ਼ੀਨ ₹{purchasePrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ, ਉਸ ਨੂੰ ਵਿਕਰੀ ਲਈ ਤਿਆਰ ਕਰਨ 'ਤੇ ₹{buyerExpense} ਖਰਚ ਕਰਦਾ ਹੈ ਅਤੇ ₹{grossSellingPrice} ਵਿੱਚ ਵੇਚਦਾ ਹੈ। ਏਜੰਟ ਕੁੱਲ ਵਿਕਰੀ ਮੁੱਲ ਦਾ {commissionPercent}% ਰੱਖ ਲੈਂਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਵਪਾਰੀ ਦਾ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-111": {
+      "contextFamily": "pa:PNL-CP-004:111:ਵੰਡਕਾਰ ਲੈਣ-ਦੇਣ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "₹{initialCostPrice} ਵਿੱਚ ਖਰੀਦਿਆ ਘਰੇਲੂ ਉਪਕਰਣਾਂ ਦਾ ਇੱਕ ਲਾਟ ਇਨ੍ਹਾਂ ਲਗਾਤਾਰ ਤਬਾਦਲਿਆਂ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ: {stages}।"
+        }
+      ],
+      "prompt": "ਹਰ ਵਪਾਰੀ ਨੂੰ ਹੋਇਆ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ (ਰੁਪਇਆਂ ਵਿੱਚ) ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-112": {
+      "contextFamily": "pa:PNL-CP-004:112:ਬਹੁ-ਪੜਾਅ ਮੁੜ-ਵਿਕਰੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਹੱਥ-ਕਲਾ ਦੀ ਇੱਕ ਖੇਪ ਇਨ੍ਹਾਂ ਪੜਾਵਾਂ ਵਿੱਚ ਹੱਥ ਬਦਲਦੀ ਹੈ: {stages}।"
+        }
+      ],
+      "prompt": "ਕਾਰੀਗਰ ਦੀ ਮੂਲ ਲਾਗਤ ਨਾਲ ਨਿਰਯਾਤ ਖਰੀਦਦਾਰ ਦੇ ਅੰਤਿਮ ਮੁੱਲ ਦੀ ਤੁਲਨਾ ਕਰ ਕੇ ਕੁੱਲ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-113": {
+      "contextFamily": "pa:PNL-CP-004:113:ਵਪਾਰੀ ਲੜੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਲੈਪਟਾਪ ਇਨ੍ਹਾਂ ਮੁਨਾਫ਼ੇ-ਘਾਟੇ ਵਾਲੇ ਪੜਾਵਾਂ ਵਿੱਚ ਮੁੜ ਵਿਕਦਾ ਹੈ: {stages}। ਆਖ਼ਰੀ ਗਾਹਕ ₹{finalSellingPrice} ਅਦਾ ਕਰਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਪਹਿਲੇ ਵਿਕਰੇਤਾ ਦਾ ਮੂਲ ਖਰੀਦ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-114": {
+      "contextFamily": "pa:PNL-CP-004:114:ਕਮਿਸ਼ਨ ਵਿਕਰੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "₹{initialCostPrice} ਵਿੱਚ ਖਰੀਦੀ ਉਸਾਰੀ-ਸਮੱਗਰੀ ਦੀ ਇੱਕ ਖੇਪ ਇਨ੍ਹਾਂ ਲੈਣ-ਦੇਣਾਂ ਵਿੱਚੋਂ ਲੰਘਦੀ ਹੈ: {stages}।"
+        }
+      ],
+      "prompt": "ਲੈਣ-ਦੇਣ {firstStageNumber} ਅਤੇ ਲੈਣ-ਦੇਣ {secondStageNumber} ਤੋਂ ਬਾਅਦ ਦੇ ਮੁੱਲਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-115": {
+      "contextFamily": "pa:PNL-CP-004:115:ਸਪਲਾਈ ਲੜੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਪਰਚੂਨ ਖੇਪ ₹{initialCostPrice} ਵਿੱਚ ਖਰੀਦੀ ਗਈ। ਇਸ ਦੇ ਲਗਾਤਾਰ ਤਬਾਦਲੇ ਹੇਠਾਂ ਸਾਰਣੀ ਵਿੱਚ ਦਿੱਤੇ ਹਨ।"
+        },
+        {
+          "type": "table",
+          "caption": "ਤਬਾਦਲਿਆਂ ਦੀ ਸੂਚੀ",
+          "columns": [
+            "ਤਬਾਦਲਾ",
+            "ਮੁਨਾਫ਼ਾ/ਘਾਟੇ ਦੀ ਦਰ"
+          ],
+          "rowSource": "transactionTable"
+        }
+      ],
+      "prompt": "ਸਾਰਣੀ ਦੇ ਆਧਾਰ 'ਤੇ ਅੰਤਿਮ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-116": {
+      "contextFamily": "pa:PNL-CP-004:116:ਵੰਡਕਾਰ ਲੈਣ-ਦੇਣ",
+      "blocks": [
+        {
+          "type": "caselet",
+          "title": "ਵੰਡ ਦਾ ਕੇਸਲੈਟ",
+          "paragraphSource": "caseletData"
+        },
+        {
+          "type": "paragraph",
+          "content": "ਖੇਪ ਦੀ ਸ਼ੁਰੂਆਤ ₹{initialCostPrice} ਤੋਂ ਹੁੰਦੀ ਹੈ ਅਤੇ ਪੜਾਅ ਇਹ ਹਨ: {stages}।"
+        }
+      ],
+      "prompt": "ਲੈਣ-ਦੇਣ {selectedStage} ਵਿੱਚ ਹੋਇਆ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ (ਰੁਪਇਆਂ ਵਿੱਚ) ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-117": {
+      "contextFamily": "pa:PNL-CP-004:117:ਬਹੁ-ਪੜਾਅ ਮੁੜ-ਵਿਕਰੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਉਤਪਾਦ ਇਨ੍ਹਾਂ ਪੜਾਵਾਂ ਵਿੱਚ ਕ੍ਰਮਵਾਰ ਵੇਚਿਆ ਜਾਂਦਾ ਹੈ: {stages}।"
+        },
+        {
+          "type": "statements",
+          "lead": "ਪੂਰੀ ਲੜੀ ਬਾਰੇ ਹੇਠਾਂ ਦਿੱਤੇ ਨਤੀਜਿਆਂ 'ਤੇ ਵਿਚਾਰ ਕਰੋ:",
+          "statements": [
+            "ਕੁੱਲ ਨਤੀਜਾ ਕੱਢਣ ਲਈ ਚਿੰਨ੍ਹ ਸਮੇਤ ਪ੍ਰਤੀਸ਼ਤਾਂ ਨੂੰ ਜੋੜਿਆ ਜਾ ਸਕਦਾ ਹੈ।",
+            "ਸੰਯੁਕਤ ਗੁਣਕ ਦੀ ਤੁਲਨਾ 1 ਨਾਲ ਕਰਨੀ ਪੈਂਦੀ ਹੈ।",
+            "ਆਖ਼ਰੀ ਵਪਾਰੀ ਦੀ ਦਰ ਇਕੱਲੀ ਕੁੱਲ ਨਤੀਜਾ ਤੈਅ ਕਰਦੀ ਹੈ।"
+          ]
+        }
+      ],
+      "prompt": "ਸਹੀ ਕਥਨ ਚੁਣੋ।"
+    },
+    "PNL-QL-118": {
+      "contextFamily": "pa:PNL-CP-004:118:ਵਪਾਰੀ ਲੜੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਖੇਪ ਦੋ ਵਾਰ ਮੁੜ ਵਿਕਦੀ ਹੈ। ਸ਼ੁਰੂ ਵਿੱਚ ਉਸ ਦਾ ਮੁੱਲ {initialPriceExpression} ਅਤੇ ਅੰਤ ਵਿੱਚ {finalPriceExpression} ਹੈ (x ਰੁਪਇਆਂ ਦੀ ਕੋਈ ਧਨਾਤਮਕ ਸੰਖਿਆ ਹੈ)। ਪਹਿਲੀ ਵਿਕਰੀ 'ਤੇ {knownStageExpression} ਹੁੰਦਾ ਹੈ, ਅਤੇ ਦੂਜੀ ਵਿਕਰੀ 'ਤੇ ਅਣਜਾਣ ਦਰ ਨਾਲ {missingDirection} ਹੁੰਦਾ ਹੈ।"
+        },
+        {
+          "type": "equation",
+          "latex": "P_f=P_0\\,m_{known}\\,m_{missing}"
+        }
+      ],
+      "prompt": "ਛੁੱਟਿਆ ਹੋਇਆ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-119": {
+      "contextFamily": "pa:PNL-CP-004:119:ਕਮਿਸ਼ਨ ਵਿਕਰੀ",
+      "blocks": [
+        {
+          "type": "data_sufficiency",
+          "question": "ਕੀ ਲਗਾਤਾਰ ਮੁੜ-ਵਿਕਰੀ ਵਿੱਚੋਂ ਲੰਘੀ ਵਸਤ ਦਾ ਮੂਲ ਖਰੀਦ ਮੁੱਲ ਪੱਕੇ ਤੌਰ 'ਤੇ ਪਤਾ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ?",
+          "statements": [
+            "{statementOne}",
+            "{statementTwo}"
+          ],
+          "answerScheme": "STANDARD_TWO_STATEMENT"
+        }
+      ],
+      "prompt": "ਦੱਸੋ ਕਿ ਕੋਈ ਇੱਕ ਕਥਨ ਇਕੱਲਾ ਜਾਂ ਦੋਵੇਂ ਕਥਨ ਮਿਲ ਕੇ ਕਾਫ਼ੀ ਹਨ।"
+    },
+    "PNL-QL-120": {
+      "contextFamily": "pa:PNL-CP-004:120:ਸਪਲਾਈ ਲੜੀ",
+      "blocks": [
+        {
+          "type": "caselet",
+          "title": "ਏਜੰਟ ਰਾਹੀਂ ਮੁੜ-ਵਿਕਰੀ",
+          "paragraphs": [
+            "ਇੱਕ ਵਪਾਰੀ ਇੱਕ ਖ਼ਾਸ ਮਸ਼ੀਨ ₹{purchasePrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ਵਿਕਰੀ ਲਈ ਤਿਆਰ ਕਰਨ 'ਤੇ ₹{buyerExpense} ਖਰਚ ਕਰਦਾ ਹੈ।",
+            "ਮਸ਼ੀਨ ₹{grossSellingPrice} ਵਿੱਚ ਇੱਕ ਏਜੰਟ ਰਾਹੀਂ ਵਿਕਦੀ ਹੈ, ਜੋ ਕੁੱਲ ਮੁੱਲ ਦਾ {commissionPercent}% ਫ਼ੀਸ ਲੈਂਦਾ ਹੈ।"
+          ]
+        }
+      ],
+      "prompt": "ਪੂਰੇ ਲੈਣ-ਦੇਣ 'ਤੇ ਵਪਾਰੀ ਦਾ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
     }
   }
 } as const;

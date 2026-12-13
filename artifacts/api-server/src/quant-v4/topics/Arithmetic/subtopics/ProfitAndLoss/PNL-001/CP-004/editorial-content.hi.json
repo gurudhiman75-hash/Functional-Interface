@@ -11,10 +11,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A ने आपूर्ति बैच ₹{initialCostPrice} में खरीदी और उसे B को {firstRatePercent}% {firstDirection} पर बेचा। B ने उसे C को {secondRatePercent}% {secondDirection} पर बेच दिया।"
+            "content": "एक कपड़ा थोक विक्रेता ₹{initialCostPrice} में कपड़े की एक खेप खरीदकर वितरक को {firstRatePercent}% {firstDirection} पर बेचता है। वितरक वही खेप खुदरा विक्रेता को {secondRatePercent}% {secondDirection} पर बेच देता है।"
           }
         ],
-        "prompt": "C द्वारा चुकाया गया मूल्य ज्ञात कीजिए।"
+        "prompt": "खुदरा विक्रेता कितना मूल्य चुकाता है?"
       },
       "explanation": {
         "opening": "आइए प्रश्न को छोटे और स्पष्ट चरणों में हल करें।",
@@ -44,10 +44,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A ने व्यावसायिक खेप ₹{initialCostPrice} में खरीदी। A ने B को {firstRatePercent}% {firstDirection}, B ने C को {secondRatePercent}% {secondDirection} और C ने D को {thirdRatePercent}% {thirdDirection} पर बेचा।"
+            "content": "एक इलेक्ट्रॉनिक्स आयातक ₹{initialCostPrice} में सामान की एक खेप खरीदता है। वह उसे राष्ट्रीय वितरक को {firstRatePercent}% {firstDirection} पर बेचता है, वितरक शहर के थोक विक्रेता को {secondRatePercent}% {secondDirection} पर और थोक विक्रेता खुदरा विक्रेता को {thirdRatePercent}% {thirdDirection} पर बेचता है।"
           }
         ],
-        "prompt": "D द्वारा चुकाया गया मूल्य ज्ञात कीजिए।"
+        "prompt": "खुदरा विक्रेता कितना मूल्य चुकाता है?"
       },
       "explanation": {
         "opening": "पहले यह समझते हैं कि दिए गए आंकड़ों के बीच संबंध क्या है।",
@@ -78,10 +78,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A ने वितरण लॉट B को {firstRatePercent}% {firstDirection} पर बेची और B ने उसे C को {secondRatePercent}% {secondDirection} पर बेच दिया।"
+            "content": "एक प्रकाशक पुस्तकों की एक खेप वितरक को {firstRatePercent}% {firstDirection} पर बेचता है। वितरक उसे पुस्तक-विक्रेता को {secondRatePercent}% {secondDirection} पर बेचता है। पुस्तक-विक्रेता ₹{finalSellingPrice} चुकाता है।"
           }
         ],
-        "prompt": "यदि C ने ₹{finalSellingPrice} चुकाए, तो A का मूल क्रय मूल्य ज्ञात कीजिए।"
+        "prompt": "प्रकाशक की उस खेप पर मूल लागत कितनी थी?"
       },
       "explanation": {
         "opening": "इस प्रश्न में सही आधार चुनना सबसे महत्वपूर्ण है।",
@@ -111,10 +111,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "माल की खेप क्रमशः {firstRatePercent}% {firstDirection}, {secondRatePercent}% {secondDirection} और {thirdRatePercent}% {thirdDirection} पर बेची गई।"
+            "content": "एक पुरानी गाड़ी तीन क्रमिक बिक्रियों में हाथ बदलती है, जिनमें {firstRatePercent}% {firstDirection}, {secondRatePercent}% {secondDirection} और {thirdRatePercent}% {thirdDirection} होता है। अंतिम खरीदार ₹{finalSellingPrice} चुकाता है।"
           }
         ],
-        "prompt": "यदि अंतिम खरीदार ने ₹{finalSellingPrice} चुकाए, तो प्रथम विक्रेता का क्रय मूल्य ज्ञात कीजिए।"
+        "prompt": "पहले मालिक का मूल क्रय मूल्य ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "गणना शुरू करने से पहले व्यापारिक स्थिति को व्यवस्थित कर लेते हैं।",
@@ -144,7 +144,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{initialCostPrice} में खरीदी गई उपकरणों का लॉट इन लेन-देन से गुजरती है: {stages}।"
+            "content": "एक कृषि उपकरण ₹{initialCostPrice} में खरीदा जाता है और फिर इन पुनर्विक्रय चरणों से गुज़रता है: {stages}।"
           }
         ],
         "prompt": "लेन-देन {afterStage} के तुरंत बाद उसका मूल्य ज्ञात कीजिए।"
@@ -176,10 +176,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "थोक पैकेज इन चरणों में क्रमशः बेची जाती है: {stages}।"
+            "content": "एक फ़र्नीचर सेट कई बार बिकता है और उसके चरण ये हैं: {stages}।"
           }
         ],
-        "prompt": "प्रथम क्रय से अंतिम विक्रय तक कुल लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+        "prompt": "पहली खरीद से अंतिम बिक्री तक कुल लाभ या हानि प्रतिशत ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "आइए प्रश्न को छोटे और स्पष्ट चरणों में हल करें।",
@@ -210,10 +210,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A {firstRatePercent}% {firstDirection}, B {secondRatePercent}% {secondDirection} और C {thirdRatePercent}% {thirdDirection} पर बेचते हैं।"
+            "content": "दवाइयों की एक खेप निर्माता, वितरक और स्टॉकिस्ट क्रमशः {firstRatePercent}% {firstDirection}, {secondRatePercent}% {secondDirection} और {thirdRatePercent}% {thirdDirection} पर बेचते हैं।"
           }
         ],
-        "prompt": "मूल लागत से अंतिम विक्रय तक कुल लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+        "prompt": "निर्माता की मूल लागत की तुलना में कुल लाभ या हानि प्रतिशत ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "पहले यह समझते हैं कि दिए गए आंकड़ों के बीच संबंध क्या है।",
@@ -243,10 +243,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "व्यावसायिक खेप ₹{initialCostPrice} में खरीदी गई और अंततः ₹{finalSellingPrice} में बेची गई। ज्ञात चरण हैं: {knownStages}, और अज्ञात चरण {missingDirection} है।"
+            "content": "एक औद्योगिक पंप ₹{initialCostPrice} में खरीदा गया और अंत में ग्राहक को ₹{finalSellingPrice} में मिला। ज्ञात पुनर्विक्रय चरण: {knownStages}; छूटा हुआ चरण एक {missingDirection} है।"
           }
         ],
-        "prompt": "अज्ञात लाभ प्रतिशत ज्ञात कीजिए।"
+        "prompt": "छूटे चरण का लाभ प्रतिशत ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "इस प्रश्न में सही आधार चुनना सबसे महत्वपूर्ण है।",
@@ -281,10 +281,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "वितरण लॉट ₹{initialCostPrice} में खरीदी गई और अंततः ₹{finalSellingPrice} में बेची गई। ज्ञात चरण हैं: {knownStages}, और अज्ञात चरण {missingDirection} है।"
+            "content": "टाइलों की एक खेप ₹{initialCostPrice} में खरीदी गई और अंत में ₹{finalSellingPrice} में बिकी। ज्ञात चरण: {knownStages}; छूटा हुआ चरण एक {missingDirection} है।"
           }
         ],
-        "prompt": "अज्ञात हानि प्रतिशत ज्ञात कीजिए।"
+        "prompt": "छूटे चरण का हानि प्रतिशत ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "गणना शुरू करने से पहले व्यापारिक स्थिति को व्यवस्थित कर लेते हैं।",
@@ -319,7 +319,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{initialCostPrice} लागत वाली माल की खेप {stageCount} क्रमिक लेन-देन में प्रत्येक बार {ratePercent}% {direction} पर बेची जाती है।"
+            "content": "₹{initialCostPrice} लागत का खेल-सामान का एक बैच {stageCount} क्रमिक डीलरों से होकर गुज़रता है, और हर बार {ratePercent}% {direction} होता है।"
           }
         ],
         "prompt": "अंतिम विक्रय मूल्य ज्ञात कीजिए।"
@@ -352,10 +352,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{initialCostPrice} में खरीदी गई उपकरणों का लॉट इन लेन-देन से गुजरती है: {stages}।"
+            "content": "₹{initialCostPrice} में खरीदी गई मोबाइल फ़ोनों की खेप इन लेन-देनों से गुज़रती है: {stages}।"
           }
         ],
-        "prompt": "लेन-देन {selectedStage} में हुआ लाभ या हानि ज्ञात कीजिए।"
+        "prompt": "लेन-देन {selectedStage} में हुआ लाभ या हानि (रुपयों में) ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "आइए प्रश्न को छोटे और स्पष्ट चरणों में हल करें।",
@@ -384,10 +384,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{initialCostPrice} में खरीदी गई थोक पैकेज इन लेन-देन से गुजरती है: {stages}।"
+            "content": "₹{initialCostPrice} में खरीदा गया अनाज का एक लॉट इन व्यापारिक चरणों से गुज़रता है: {stages}।"
           }
         ],
-        "prompt": "किस लेन-देन में सबसे अधिक निरपेक्ष लाभ या हानि हुआ, ज्ञात कीजिए।"
+        "prompt": "किस लेन-देन में लाभ या हानि की राशि सबसे अधिक है?"
       },
       "explanation": {
         "opening": "पहले यह समझते हैं कि दिए गए आंकड़ों के बीच संबंध क्या है।",
@@ -420,7 +420,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "एक व्यापारी आपूर्ति बैच ₹{purchasePrice} में खरीदता है और पुनर्विक्रय से पहले ₹{buyerExpense} खर्च करता है।"
+            "content": "एक कार्यशाला पुराना जनरेटर ₹{purchasePrice} में खरीदती है और बेचने से पहले मरम्मत पर ₹{buyerExpense} खर्च करती है।"
           }
         ],
         "prompt": "प्रभावी लागत पर {ratePercent}% {direction} पाने के लिए उसे किस मूल्य पर बेचना चाहिए?"
@@ -453,10 +453,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "एक व्यापारी व्यावसायिक खेप ₹{grossSellingPrice} में बेचता है और विक्रय मूल्य पर {commissionPercent}% कमीशन देता है।"
+            "content": "एक कला-विक्रेता एक पेंटिंग ₹{grossSellingPrice} में बेचता है। नीलामी घर बिक्री मूल्य का {commissionPercent}% कमीशन काट लेता है।"
           }
         ],
-        "prompt": "प्राप्त शुद्ध राशि ज्ञात कीजिए।"
+        "prompt": "विक्रेता को कितनी शुद्ध राशि मिलती है?"
       },
       "explanation": {
         "opening": "गणना शुरू करने से पहले व्यापारिक स्थिति को व्यवस्थित कर लेते हैं।",
@@ -486,10 +486,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "विक्रय मूल्य पर {commissionPercent}% कमीशन देने के बाद व्यापारी को ₹{requiredNetReceipt} प्राप्त होने चाहिए।"
+            "content": "एक मकान-मालिक को दलाल द्वारा सकल विक्रय मूल्य का {commissionPercent}% कमीशन काटने के बाद ₹{requiredNetReceipt} मिलने चाहिए।"
           }
         ],
-        "prompt": "आवश्यक सकल विक्रय मूल्य ज्ञात कीजिए।"
+        "prompt": "उसे सकल विक्रय मूल्य कितना बताना चाहिए?"
       },
       "explanation": {
         "opening": "इसे सीधे सूत्र लगाने के बजाय अर्थ समझकर हल करना अधिक सुरक्षित है।",
@@ -518,10 +518,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "एक व्यापारी माल की खेप ₹{purchasePrice} में खरीदता है, ₹{buyerExpense} अतिरिक्त खर्च करता है और उसे ₹{grossSellingPrice} में बेचता है।"
+            "content": "एक मशीनरी व्यापारी एक मशीन ₹{purchasePrice} में खरीदता है, उसे बिक्री के लिए तैयार करने में ₹{buyerExpense} खर्च करता है और ₹{grossSellingPrice} में बेचता है। एजेंट सकल विक्रय मूल्य का {commissionPercent}% रख लेता है।"
           }
         ],
-        "prompt": "{commissionPercent}% कमीशन देने के बाद लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+        "prompt": "व्यापारी का लाभ या हानि प्रतिशत ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "आइए प्रश्न को छोटे और स्पष्ट चरणों में हल करें।",
@@ -556,10 +556,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{initialCostPrice} में खरीदी गई उपकरणों का लॉट इन लेन-देन से गुजरती है: {stages}।"
+            "content": "₹{initialCostPrice} में खरीदा गया घरेलू उपकरणों का एक लॉट इन क्रमिक हस्तांतरणों से गुज़रता है: {stages}।"
           }
         ],
-        "prompt": "प्रत्येक व्यापारी का लाभ या हानि ज्ञात कीजिए।"
+        "prompt": "हर व्यापारी को हुआ लाभ या हानि (रुपयों में) ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "पहले यह समझते हैं कि दिए गए आंकड़ों के बीच संबंध क्या है।",
@@ -592,10 +592,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "थोक पैकेज इन चरणों से गुजरती है: {stages}।"
+            "content": "हस्तशिल्प की एक खेप इन चरणों में हाथ बदलती है: {stages}।"
           }
         ],
-        "prompt": "अंतिम मूल्य की तुलना मूल स्वामी के क्रय मूल्य से करके कुल लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+        "prompt": "कारीगर की मूल लागत से निर्यात खरीदार के अंतिम मूल्य की तुलना करके कुल लाभ या हानि प्रतिशत ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "इस प्रश्न में सही आधार चुनना सबसे महत्वपूर्ण है।",
@@ -626,10 +626,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "आपूर्ति बैच इन मिश्रित लाभ-हानि चरणों से गुजरती है: {stages}।"
+            "content": "एक लैपटॉप इन लाभ-हानि वाले चरणों में दोबारा बिकता है: {stages}। अंतिम ग्राहक ₹{finalSellingPrice} चुकाता है।"
           }
         ],
-        "prompt": "यदि अंतिम खरीदार ₹{finalSellingPrice} चुकाता है, तो मूल क्रय मूल्य ज्ञात कीजिए।"
+        "prompt": "पहले विक्रेता का मूल क्रय मूल्य ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "गणना शुरू करने से पहले व्यापारिक स्थिति को व्यवस्थित कर लेते हैं।",
@@ -659,7 +659,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{initialCostPrice} में खरीदी गई व्यावसायिक खेप इन लेन-देन से गुजरती है: {stages}।"
+            "content": "₹{initialCostPrice} में खरीदी गई निर्माण-सामग्री की एक खेप इन लेन-देनों से गुज़रती है: {stages}।"
           }
         ],
         "prompt": "लेन-देन {firstStageNumber} और लेन-देन {secondStageNumber} के बाद के मूल्यों का अंतर ज्ञात कीजिए।"
@@ -695,19 +695,19 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "तालिका में ₹{initialCostPrice} में खरीदी गई वितरण लॉट के प्रत्येक हस्तांतरण पर लाभ या हानि प्रतिशत दिए गए हैं।"
+            "content": "एक खुदरा खेप ₹{initialCostPrice} में खरीदी गई। उसके क्रमिक हस्तांतरण नीचे तालिका में दिए हैं।"
           },
           {
             "type": "table",
-            "caption": "दिए गए व्यावसायिक आंकड़े",
+            "caption": "हस्तांतरण-सूची",
             "columns": [
-              "चरण",
-              "लाभ/हानि की शर्त"
+              "हस्तांतरण",
+              "लाभ/हानि की दर"
             ],
             "rowSource": "transactionTable"
           }
         ],
-        "prompt": "अंतिम विक्रय मूल्य ज्ञात कीजिए।"
+        "prompt": "तालिका के आधार पर अंतिम विक्रय मूल्य ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "आइए प्रश्न को छोटे और स्पष्ट चरणों में हल करें।",
@@ -735,16 +735,16 @@
         "contextFamily": "hi:PNL-CP-004:116:वितरक लेन-देन",
         "blocks": [
           {
-            "type": "paragraph",
-            "content": "केसलेट। माल की खेप का प्रारंभिक मूल्य ₹{initialCostPrice} है और चरण हैं।{stages}।"
+            "type": "caselet",
+            "title": "वितरण का केसलेट",
+            "paragraphSource": "caseletData"
           },
           {
-            "type": "caselet",
-            "title": "व्यावसायिक केसलेट",
-            "paragraphSource": "caseletData"
+            "type": "paragraph",
+            "content": "खेप की शुरुआत ₹{initialCostPrice} से होती है और चरण ये हैं: {stages}।"
           }
         ],
-        "prompt": "लेन-देन {selectedStage} में हुआ लाभ या हानि ज्ञात कीजिए।"
+        "prompt": "लेन-देन {selectedStage} में हुआ लाभ या हानि (रुपयों में) ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "पहले यह समझते हैं कि दिए गए आंकड़ों के बीच संबंध क्या है।",
@@ -774,18 +774,19 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "उपकरणों का लॉट इन चरणों में क्रमशः बेची जाती है: {stages}।"
+            "content": "एक उत्पाद इन चरणों में क्रमशः बेचा जाता है: {stages}।"
           },
           {
             "type": "statements",
-            "lead": "निम्न कथनों पर विचार कीजिए:",
+            "lead": "पूरी श्रृंखला के बारे में निम्नलिखित निष्कर्षों पर विचार कीजिए:",
             "statements": [
-              "क्रमिक प्रतिशतों को सीधे जोड़ना पर्याप्त है।",
-              "हर प्रतिशत पिछले चरण से बने नए मूल्य पर लागू होता है।"
+              "कुल परिणाम निकालने के लिए चिह्न सहित प्रतिशतों को जोड़ा जा सकता है।",
+              "संयुक्त गुणक की तुलना 1 से करनी होती है।",
+              "अंतिम व्यापारी की दर अकेली कुल परिणाम तय करती है।"
             ]
           }
         ],
-        "prompt": "कुल परिणाम के बारे में सही कथन चुनिए।"
+        "prompt": "सही कथन चुनिए।"
       },
       "explanation": {
         "opening": "इस प्रश्न में सही आधार चुनना सबसे महत्वपूर्ण है।",
@@ -813,14 +814,14 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "प्रारंभिक मूल्य {initialPriceExpression}, अंतिम मूल्य {finalPriceExpression} और ज्ञात चरण {knownStageExpression} है।"
+            "content": "एक खेप दो बार दोबारा बिकती है। शुरू में उसका मूल्य {initialPriceExpression} और अंत में {finalPriceExpression} है (x रुपयों की कोई धनात्मक संख्या है)। पहली बिक्री पर {knownStageExpression} होता है, और दूसरी बिक्री पर अज्ञात दर से {missingDirection} होता है।"
           },
           {
             "type": "equation",
             "latex": "P_f=P_0\\,m_{known}\\,m_{missing}"
           }
         ],
-        "prompt": "यदि अज्ञात चरण {missingDirection} है, तो उसका प्रतिशत ज्ञात कीजिए।"
+        "prompt": "छूटा हुआ प्रतिशत ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "गणना शुरू करने से पहले व्यापारिक स्थिति को व्यवस्थित कर लेते हैं।",
@@ -848,12 +849,8 @@
         "contextFamily": "hi:PNL-CP-004:119:कमीशन बिक्री",
         "blocks": [
           {
-            "type": "paragraph",
-            "content": "क्रमिक लेन-देन में मूल क्रय मूल्य ज्ञात करने के लिए कथन I: {statementOne} और कथन II: {statementTwo} पर विचार कीजिए।"
-          },
-          {
             "type": "data_sufficiency",
-            "question": "क्या मांगी गई राशि या दर को निश्चित रूप से ज्ञात किया जा सकता है?",
+            "question": "क्या क्रमिक पुनर्विक्रय से गुज़री वस्तु का मूल क्रय मूल्य निश्चित रूप से ज्ञात किया जा सकता है?",
             "statements": [
               "{statementOne}",
               "{statementTwo}"
@@ -861,7 +858,7 @@
             "answerScheme": "STANDARD_TWO_STATEMENT"
           }
         ],
-        "prompt": "बताइए कि कोई एक कथन या दोनों मिलकर पर्याप्त हैं।"
+        "prompt": "बताइए कि कोई एक कथन अकेला या दोनों कथन मिलकर पर्याप्त हैं।"
       },
       "explanation": {
         "opening": "इसे सीधे सूत्र लगाने के बजाय अर्थ समझकर हल करना अधिक सुरक्षित है।",
@@ -892,19 +889,15 @@
         "contextFamily": "hi:PNL-CP-004:120:आपूर्ति श्रृंखला",
         "blocks": [
           {
-            "type": "paragraph",
-            "content": "एक मध्य व्यापारी व्यावसायिक खेप ₹{purchasePrice} में खरीदता है, ₹{buyerExpense} खर्च करता है और एजेंट के माध्यम से ₹{grossSellingPrice} में बेचता है। एजेंट {commissionPercent}% कमीशन लेता है।"
-          },
-          {
             "type": "caselet",
-            "title": "व्यावसायिक केसलेट",
+            "title": "एजेंट के माध्यम से पुनर्विक्रय",
             "paragraphs": [
-              "व्यवसाय ने एक ही नीति के अंतर्गत खरीद, खर्च और बिक्री से जुड़े आंकड़े दर्ज किए।",
-              "नीचे दिए गए मूल्यों और दरों का उपयोग करके मांगा गया परिणाम निकालिए।"
+              "एक व्यापारी एक विशेष मशीन ₹{purchasePrice} में खरीदता है और उसे बिक्री के लिए तैयार करने में ₹{buyerExpense} खर्च करता है।",
+              "मशीन ₹{grossSellingPrice} में एक एजेंट के माध्यम से बिकती है, जो सकल मूल्य का {commissionPercent}% शुल्क लेता है।"
             ]
           }
         ],
-        "prompt": "व्यापारी का लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+        "prompt": "पूरे लेन-देन पर व्यापारी का लाभ या हानि प्रतिशत ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "आइए प्रश्न को छोटे और स्पष्ट चरणों में हल करें।",
