@@ -16,7 +16,7 @@
 
 import assert from "node:assert/strict";
 import { VxSkip, type VxBuilt } from "./render-common.ts";
-import { vxGenerateBatch, vxItemId, vxRebuild, vxRenderChecked, type VxChapter, type VxProfile } from "./runtime.ts";
+import { VX_OPTION_COUNT, vxGenerateBatch, vxItemId, vxRebuild, vxRenderChecked, type VxChapter, type VxProfile } from "./runtime.ts";
 
 /** Returns the English text of the option that must be correct. */
 export type VxSolver = (built: VxBuilt) => string;
@@ -109,8 +109,19 @@ export function proveVxChapter(chapter: VxChapter, solve: VxSolver, seedsPerForm
     const allowed = new Set(chapter.forms.filter((form) => form.profiles.includes(profile)).map((form) => form.id));
     const batch = vxGenerateBatch(chapter, { profile, seed: `proof-${profile}`, count: 30 });
     assert.equal(batch.length, 30, `${profile}: batch size`);
-    for (const item of batch) assert.ok(allowed.has(item.built.form), `${profile}: form ${item.built.form} is not used in ${profile} papers`);
+    for (const item of batch) {
+      assert.ok(allowed.has(item.built.form), `${profile}: form ${item.built.form} is not used in ${profile} papers`);
+      assert.equal(item.built.options.length, VX_OPTION_COUNT[profile], `${profile}: ${item.itemId} has ${item.built.options.length} options`);
+    }
     assert.equal(new Set(batch.map((item) => item.itemId)).size, batch.length, `${profile}: batch repeats a question`);
+    // Every checkpoint can be printed in this exam family with the right number of options.
+    for (const cpId of chapter.cpIds) {
+      const scoped = vxGenerateBatch(chapter, { cpId, profile, seed: `proof-${profile}-${cpId}`, count: 4 });
+      for (const item of scoped) {
+        assert.equal(item.built.cp, cpId, `${profile} ${cpId}: batch returned ${item.built.cp}`);
+        assert.equal(item.built.options.length, VX_OPTION_COUNT[profile], `${profile} ${cpId}: ${item.itemId} has ${item.built.options.length} options`);
+      }
+    }
   }
   return stats;
 }

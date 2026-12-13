@@ -54,7 +54,7 @@ function solve(built: VxBuilt): string {
     if (sb) return "Only argument II is strong";
     return "Neither I nor II is strong";
   }
-  if (built.form === "ARG_THREE") {
+  if (built.form === "ARG_THREE_SSC" || built.form === "ARG_THREE_BANK") {
     const shown = romanLines(stem).map((line) => indexOf(issue, line));
     assert.equal(shown.length, 3);
     return comboAnswer(shown.map((index) => issue.args[index]!.strong));

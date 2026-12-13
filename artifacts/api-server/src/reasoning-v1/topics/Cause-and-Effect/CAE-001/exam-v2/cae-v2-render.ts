@@ -5,11 +5,14 @@
  * Forms:
  * - two statements, classic five options (cause/effect, independent causes,
  *   effects of independent causes, effects of a common cause)
- * - two statements, four options (SSC style, direct cause and effect only)
+ * - two statements, four options (SSC style)
  * - possible causes / effects of an event, as combinations or single choice
  * - best explanation of an observation and its facts
  * - immediate cause, order of events and missing link in a chain
  * - common cause of two events
+ *
+ * SSC and state papers print four options and banking papers five, so each
+ * form comes in an SSC and a banking version.
  */
 
 import {
@@ -155,6 +158,11 @@ const W = {
     "“{0}” इस शृंखला की पहले की कड़ी है, इसलिए यह केवल अप्रत्यक्ष कारण है।",
     "“{0}” ਇਸ ਲੜੀ ਦੀ ਪਹਿਲਾਂ ਵਾਲੀ ਕੜੀ ਹੈ, ਇਸ ਲਈ ਇਹ ਸਿਰਫ਼ ਅਸਿੱਧਾ ਕਾਰਨ ਹੈ।",
   ),
+  alreadyLine: t(
+    "“{0}” is already in the chain as event {1}, so it cannot fill the gap.",
+    "“{0}” शृंखला में पहले से घटना {1} के रूप में मौजूद है, इसलिए यह रिक्त स्थान नहीं भर सकती।",
+    "“{0}” ਲੜੀ ਵਿੱਚ ਪਹਿਲਾਂ ਹੀ ਘਟਨਾ {1} ਵਜੋਂ ਮੌਜੂਦ ਹੈ, ਇਸ ਲਈ ਇਹ ਖ਼ਾਲੀ ਥਾਂ ਨਹੀਂ ਭਰ ਸਕਦੀ।",
+  ),
   offLine: t("“{0}” is not part of this chain of events.", "“{0}” इस घटना-शृंखला का हिस्सा नहीं है।", "“{0}” ਇਸ ਘਟਨਾ-ਲੜੀ ਦਾ ਹਿੱਸਾ ਨਹੀਂ ਹੈ।"),
   orderInstruction: t(
     "The events below are linked as causes and effects, but they are given in jumbled order. Choose the order in which they took place.",
@@ -195,16 +203,25 @@ const W = {
 };
 
 export const CAE_V2_FORMS: readonly VxForm[] = [
-  { id: "CAE_PAIR_FIVE", title: "Two statements, classic five options", profiles: ["BANKING", "SSC"] },
-  { id: "CAE_PAIR_FOUR", title: "Two statements, four options (direct cause and effect)", profiles: ["SSC"] },
-  { id: "CAE_CANDIDATES_COMBO", title: "Possible causes or effects, combination answers", profiles: ["BANKING", "SSC"] },
-  { id: "CAE_CANDIDATES_WHICH", title: "Which can (or cannot) be a possible cause or effect", profiles: ["SSC", "BANKING"] },
-  { id: "CAE_BEST", title: "Best explanation of a situation", profiles: ["BANKING", "SSC"] },
-  { id: "CAE_IMMEDIATE", title: "Immediate cause of an event", profiles: ["BANKING", "SSC"] },
-  { id: "CAE_ORDER", title: "Order of events in a cause and effect chain", profiles: ["SSC", "BANKING"] },
-  { id: "CAE_MISSING", title: "Missing link in a chain of events", profiles: ["BANKING", "SSC"] },
-  { id: "CAE_COMMON", title: "Common cause of two events", profiles: ["BANKING", "SSC"] },
+  { id: "CAE_PAIR_FIVE", title: "Two statements, classic five options (banking papers)", profiles: ["BANKING"], optionCount: 5 },
+  { id: "CAE_PAIR_FOUR", title: "Two statements, four options (SSC and state papers)", profiles: ["SSC"], optionCount: 4 },
+  { id: "CAE_CANDIDATES_COMBO_SSC", title: "Possible causes or effects, four combination answers (SSC and state papers)", profiles: ["SSC"], optionCount: 4 },
+  { id: "CAE_CANDIDATES_COMBO_BANK", title: "Possible causes or effects, five combination answers (banking papers)", profiles: ["BANKING"], optionCount: 5 },
+  { id: "CAE_CANDIDATES_WHICH_SSC", title: "Which can (or cannot) be a possible cause or effect (SSC and state papers)", profiles: ["SSC"], optionCount: 4 },
+  { id: "CAE_CANDIDATES_WHICH_BANK", title: "Which can (or cannot) be a possible cause or effect (banking papers)", profiles: ["BANKING"], optionCount: 5 },
+  { id: "CAE_BEST_SSC", title: "Best explanation of a situation (SSC and state papers)", profiles: ["SSC"], optionCount: 4 },
+  { id: "CAE_BEST_BANK", title: "Best explanation of a situation (banking papers)", profiles: ["BANKING"], optionCount: 5 },
+  { id: "CAE_IMMEDIATE_SSC", title: "Immediate cause of an event (SSC and state papers)", profiles: ["SSC"], optionCount: 4 },
+  { id: "CAE_IMMEDIATE_BANK", title: "Immediate cause of an event (banking papers)", profiles: ["BANKING"], optionCount: 5 },
+  { id: "CAE_ORDER_SSC", title: "Order of events in a cause and effect chain (SSC and state papers)", profiles: ["SSC"], optionCount: 4 },
+  { id: "CAE_ORDER_BANK", title: "Order of events in a cause and effect chain (banking papers)", profiles: ["BANKING"], optionCount: 5 },
+  { id: "CAE_MISSING_SSC", title: "Missing link in a chain of events (SSC and state papers)", profiles: ["SSC"], optionCount: 4 },
+  { id: "CAE_MISSING_BANK", title: "Missing link in a chain of events (banking papers)", profiles: ["BANKING"], optionCount: 5 },
+  { id: "CAE_COMMON_SSC", title: "Common cause of two events (SSC and state papers)", profiles: ["SSC"], optionCount: 4 },
+  { id: "CAE_COMMON_BANK", title: "Common cause of two events (banking papers)", profiles: ["BANKING"], optionCount: 5 },
 ];
+
+const formOf = (base: string, banking: boolean) => `${base}_${banking ? "BANK" : "SSC"}`;
 
 const titleOf = (id: string) => CAE_V2_FORMS.find((form) => form.id === id)!.title;
 
@@ -221,14 +238,18 @@ function flipRelation(relation: CaeV2Relation): CaeV2Relation {
 }
 
 function renderPair(pair: CaeV2Pair, rng: VxRng, five: boolean): VxBuilt {
-  const direct = pair.relation === "I_CAUSE_II" || pair.relation === "II_CAUSE_I";
-  if (!five && !direct) throw new VxSkip("four-option form is for direct cause and effect only");
   const flip = rng.next() < 0.5;
   const [first, second] = flip ? [pair.second, pair.first] : [pair.first, pair.second];
   const relation = flip ? flipRelation(pair.relation) : pair.relation;
+  // The four-option set never pairs "independent" answers with "not linked",
+  // because two statements with independent causes are also not linked.
   const options = five
     ? [W.iCause, W.iiCause, W.indCauses, W.indEffects, W.common]
-    : [W.iCause, W.iiCause, W.common, W.unrelated];
+    : relation === "INDEPENDENT_CAUSES"
+      ? [W.iCause, W.iiCause, W.indCauses, W.common]
+      : relation === "INDEPENDENT_EFFECTS"
+        ? [W.iCause, W.iiCause, W.indEffects, W.common]
+        : [W.iCause, W.iiCause, W.common, W.unrelated];
   const answer = {
     I_CAUSE_II: W.iCause,
     II_CAUSE_I: W.iiCause,
@@ -274,8 +295,8 @@ function renderCandidatesCombo(entry: CaeV2EventCandidates, rng: VxRng, banking:
     sourceId: entry.id,
     cp: entry.cp,
     difficulty: entry.difficulty,
-    form: "CAE_CANDIDATES_COMBO",
-    formTitle: titleOf("CAE_CANDIDATES_COMBO"),
+    form: formOf("CAE_CANDIDATES_COMBO", banking),
+    formTitle: titleOf(formOf("CAE_CANDIDATES_COMBO", banking)),
     stem: stemOf([
       W.candidatesInstruction,
       [W.event, entry.event],
@@ -288,11 +309,16 @@ function renderCandidatesCombo(entry: CaeV2EventCandidates, rng: VxRng, banking:
   };
 }
 
-function renderCandidatesWhich(entry: CaeV2EventCandidates, rng: VxRng): VxBuilt {
+/** Banking papers print four statements and a fifth closing option, so the other kind needs three statements. */
+function whichReadings(entry: CaeV2EventCandidates, banking: boolean) {
   const fits = [0, 1, 2, 3].filter((index) => entry.candidates[index]!.fits);
   const misses = [0, 1, 2, 3].filter((index) => !entry.candidates[index]!.fits);
-  const canAsk = fits.length >= 1 && misses.length >= 2;
-  const notAsk = misses.length >= 1 && fits.length >= 2;
+  const others = banking ? 3 : 2;
+  return { fits, misses, canAsk: fits.length >= 1 && misses.length >= others, notAsk: misses.length >= 1 && fits.length >= others };
+}
+
+function renderCandidatesWhich(entry: CaeV2EventCandidates, rng: VxRng, banking: boolean): VxBuilt {
+  const { fits, misses, canAsk, notAsk } = whichReadings(entry, banking);
   if (!canAsk && !notAsk) throw new VxSkip("no single-answer reading");
   const askCan = canAsk && (!notAsk || rng.next() < 0.5);
   const cause = entry.mode === "CAUSE";
@@ -301,7 +327,7 @@ function renderCandidatesWhich(entry: CaeV2EventCandidates, rng: VxRng): VxBuilt
   const shown = [answer, ...rest];
   const shuffled = shuffleOptions(rng, shown.map((index) => stripEnd(entry.candidates[index]!.text)), 0);
   const filler = askCan ? W.none : cause ? W.allCauses : W.allEffects;
-  const options = shown.length < 4 ? [...shuffled.options, filler] : shuffled.options;
+  const options = shown.length < 4 || banking ? [...shuffled.options, filler] : shuffled.options;
   const question = cause ? (askCan ? W.qCauseCan : W.qCauseNot) : (askCan ? W.qEffectCan : W.qEffectNot);
   const lines = rng.shuffle(shown).map((index) => {
     const candidate = entry.candidates[index]!;
@@ -314,8 +340,8 @@ function renderCandidatesWhich(entry: CaeV2EventCandidates, rng: VxRng): VxBuilt
     sourceId: entry.id,
     cp: entry.cp,
     difficulty: entry.difficulty,
-    form: "CAE_CANDIDATES_WHICH",
-    formTitle: titleOf("CAE_CANDIDATES_WHICH"),
+    form: formOf("CAE_CANDIDATES_WHICH", banking),
+    formTitle: titleOf(formOf("CAE_CANDIDATES_WHICH", banking)),
     stem: stemOf([W.readInfo, [W.event, entry.event], question]),
     options,
     correct: shuffled.correct,
@@ -325,7 +351,7 @@ function renderCandidatesWhich(entry: CaeV2EventCandidates, rng: VxRng): VxBuilt
 
 /* ---------------------------------------------------------------- best */
 
-function renderBest(entry: CaeV2BestExplanation, rng: VxRng): VxBuilt {
+function renderBest(entry: CaeV2BestExplanation, rng: VxRng, banking: boolean): VxBuilt {
   const best = entry.options.findIndex((option) => option.best);
   if (best < 0 || entry.options.filter((option) => option.best).length !== 1) throw new Error(`${entry.id} must have exactly one best option`);
   const shuffled = shuffleOptions(rng, entry.options.map((option) => stripEnd(option.text)), best);
@@ -335,10 +361,10 @@ function renderBest(entry: CaeV2BestExplanation, rng: VxRng): VxBuilt {
     sourceId: entry.id,
     cp: entry.cp,
     difficulty: entry.difficulty,
-    form: "CAE_BEST",
-    formTitle: titleOf("CAE_BEST"),
+    form: formOf("CAE_BEST", banking),
+    formTitle: titleOf(formOf("CAE_BEST", banking)),
     stem: stemOf([W.readInfo, entry.observation, entry.facts, W.qBest]),
-    options: shuffled.options,
+    options: banking ? [...shuffled.options, W.none] : shuffled.options,
     correct: shuffled.correct,
     explanation: [...lines, answerLine(shuffled.options[shuffled.correct]!)],
   };
@@ -350,22 +376,22 @@ function chainLines(chain: CaeV2Chain): VxText[] {
   return [W.chainIs, ...numbered(chain.steps, chain.steps.map((_, index) => String(index + 1)))];
 }
 
-function renderImmediate(chain: CaeV2Chain, rng: VxRng): VxBuilt {
+function renderImmediate(chain: CaeV2Chain, rng: VxRng, banking: boolean): VxBuilt {
   const n = chain.steps.length;
   if (n < 4) throw new VxSkip("chain too short");
   const event = chain.steps[n - 1]!;
   const immediate = chain.steps[n - 2]!;
   const earlier = rng.shuffle(chain.steps.slice(0, n - 2)).slice(0, 2);
-  const off = rng.pick(chain.offPath);
-  const shown = [immediate, ...earlier, off].slice(0, 4);
-  if (shown.length < 4) throw new VxSkip("not enough options");
+  const offs = rng.shuffle(chain.offPath).slice(0, banking ? 2 : 1);
+  const shown = [immediate, ...earlier, ...offs];
+  if (shown.length !== (banking ? 5 : 4)) throw new VxSkip("not enough options");
   const shuffled = shuffleOptions(rng, shown.map(stripEnd), 0);
   return {
     sourceId: chain.id,
     cp: chain.cp,
     difficulty: chain.difficulty,
-    form: "CAE_IMMEDIATE",
-    formTitle: titleOf("CAE_IMMEDIATE"),
+    form: formOf("CAE_IMMEDIATE", banking),
+    formTitle: titleOf(formOf("CAE_IMMEDIATE", banking)),
     stem: stemOf([W.readInfo, [W.event, event], W.qImmediate]),
     options: shuffled.options,
     correct: shuffled.correct,
@@ -373,7 +399,7 @@ function renderImmediate(chain: CaeV2Chain, rng: VxRng): VxBuilt {
       ...chainLines(chain),
       fill(W.immediateLine, stripEnd(immediate)),
       ...earlier.map((step) => fill(W.indirectLine, stripEnd(step))),
-      fill(W.offLine, stripEnd(off)),
+      ...offs.map((step) => fill(W.offLine, stripEnd(step))),
       answerLine(shuffled.options[shuffled.correct]!),
     ],
   };
@@ -383,7 +409,7 @@ function sequenceLabel(sequence: readonly number[]): VxText {
   return label(sequence.join(", "));
 }
 
-function renderOrder(chain: CaeV2Chain, rng: VxRng): VxBuilt {
+function renderOrder(chain: CaeV2Chain, rng: VxRng, banking: boolean): VxBuilt {
   const n = chain.steps.length;
   // printed[k] is the chain index of the event printed as number k + 1.
   let printed = rng.shuffle(chain.steps.map((_, index) => index));
@@ -393,8 +419,9 @@ function renderOrder(chain: CaeV2Chain, rng: VxRng): VxBuilt {
   const key = (sequence: readonly number[]) => sequence.join(",");
   const seen = new Set([key(correctSequence)]);
   const distractors: number[][] = [];
+  const wanted = banking ? 4 : 3;
   const tryAdd = (sequence: number[]) => {
-    if (distractors.length < 3 && !seen.has(key(sequence))) {
+    if (distractors.length < wanted && !seen.has(key(sequence))) {
       seen.add(key(sequence));
       distractors.push(sequence);
     }
@@ -405,15 +432,15 @@ function renderOrder(chain: CaeV2Chain, rng: VxRng): VxBuilt {
     tryAdd(swapped);
   }
   tryAdd([...correctSequence].reverse());
-  while (distractors.length < 3) tryAdd(rng.shuffle(correctSequence));
+  while (distractors.length < wanted) tryAdd(rng.shuffle(correctSequence));
   const all = [correctSequence, ...distractors];
   const shuffled = shuffleOptions(rng, all.map(sequenceLabel), 0);
   return {
     sourceId: chain.id,
     cp: chain.cp,
     difficulty: chain.difficulty,
-    form: "CAE_ORDER",
-    formTitle: titleOf("CAE_ORDER"),
+    form: formOf("CAE_ORDER", banking),
+    formTitle: titleOf(formOf("CAE_ORDER", banking)),
     stem: stemOf([W.orderInstruction, [W.events, ...numbered(printed.map((index) => chain.steps[index]!), printed.map((_, k) => String(k + 1)))]]),
     options: shuffled.options,
     correct: shuffled.correct,
@@ -425,11 +452,13 @@ function renderOrder(chain: CaeV2Chain, rng: VxRng): VxBuilt {
   };
 }
 
-function renderMissing(chain: CaeV2Chain, rng: VxRng): VxBuilt {
+function renderMissing(chain: CaeV2Chain, rng: VxRng, banking: boolean): VxBuilt {
   const n = chain.steps.length;
   const gap = 1 + rng.int(n - 2);
   const missing = chain.steps[gap]!;
-  const shown = [missing, ...chain.offPath];
+  // Banking papers add a fifth option: an event already printed next to the gap.
+  const printedNeighbour = banking ? [rng.pick([gap - 1, gap + 1])] : [];
+  const shown = [missing, ...chain.offPath, ...printedNeighbour.map((index) => chain.steps[index]!)];
   const shuffled = shuffleOptions(rng, shown.map(stripEnd), 0);
   const options = [...shuffled.options, W.none];
   const printed = chain.steps.map((step, index) => (index === gap ? label("?") : step));
@@ -437,14 +466,15 @@ function renderMissing(chain: CaeV2Chain, rng: VxRng): VxBuilt {
     sourceId: chain.id,
     cp: chain.cp,
     difficulty: chain.difficulty,
-    form: "CAE_MISSING",
-    formTitle: titleOf("CAE_MISSING"),
+    form: formOf("CAE_MISSING", banking),
+    formTitle: titleOf(formOf("CAE_MISSING", banking)),
     stem: stemOf([W.missingInstruction, numbered(printed, printed.map((_, index) => String(index + 1))), W.qMissing]),
     options,
     correct: shuffled.correct,
     explanation: [
       fill(W.missingLine, stripEnd(missing), stripEnd(chain.steps[gap - 1]!), stripEnd(chain.steps[gap + 1]!)),
       ...chain.offPath.map((step) => fill(W.offLine, stripEnd(step))),
+      ...printedNeighbour.map((index) => fill(W.alreadyLine, stripEnd(chain.steps[index]!), label(String(index + 1)))),
       answerLine(options[shuffled.correct]!),
     ],
   };
@@ -452,17 +482,17 @@ function renderMissing(chain: CaeV2Chain, rng: VxRng): VxBuilt {
 
 /* -------------------------------------------------------------- common */
 
-function renderCommon(entry: CaeV2CommonCause, rng: VxRng): VxBuilt {
+function renderCommon(entry: CaeV2CommonCause, rng: VxRng, banking: boolean): VxBuilt {
   const shown = [entry.cause, ...entry.wrongCauses.slice(0, 3)];
   const shuffled = shuffleOptions(rng, shown.map(stripEnd), 0);
   return {
     sourceId: entry.id,
     cp: entry.cp,
     difficulty: entry.difficulty,
-    form: "CAE_COMMON",
-    formTitle: titleOf("CAE_COMMON"),
+    form: formOf("CAE_COMMON", banking),
+    formTitle: titleOf(formOf("CAE_COMMON", banking)),
     stem: stemOf([W.twoEvents, [W.events, ...numbered(entry.effects)], W.qCommon]),
-    options: shuffled.options,
+    options: banking ? [...shuffled.options, W.none] : shuffled.options,
     correct: shuffled.correct,
     explanation: [sentence(entry.why), W.commonOthers, answerLine(shuffled.options[shuffled.correct]!)],
   };
@@ -482,25 +512,28 @@ const units: VxUnit[] = [];
 
 for (const pair of CAE_V2_PAIRS) {
   entries.set(pair.id, { kind: "pair", value: pair });
-  const direct = pair.relation === "I_CAUSE_II" || pair.relation === "II_CAUSE_I";
-  units.push({ id: pair.id, cp: pair.cp, difficulty: pair.difficulty, forms: direct ? ["CAE_PAIR_FIVE", "CAE_PAIR_FOUR"] : ["CAE_PAIR_FIVE"] });
+  units.push({ id: pair.id, cp: pair.cp, difficulty: pair.difficulty, forms: ["CAE_PAIR_FIVE", "CAE_PAIR_FOUR"] });
 }
 for (const entry of CAE_V2_EVENT_CANDIDATES) {
   entries.set(entry.id, { kind: "candidates", value: entry });
-  units.push({ id: entry.id, cp: entry.cp, difficulty: entry.difficulty, forms: ["CAE_CANDIDATES_COMBO", "CAE_CANDIDATES_WHICH"] });
+  const which = [false, true]
+    .filter((banking) => { const reading = whichReadings(entry, banking); return reading.canAsk || reading.notAsk; })
+    .map((banking) => formOf("CAE_CANDIDATES_WHICH", banking));
+  units.push({ id: entry.id, cp: entry.cp, difficulty: entry.difficulty, forms: ["CAE_CANDIDATES_COMBO_SSC", "CAE_CANDIDATES_COMBO_BANK", ...which] });
 }
 for (const entry of CAE_V2_BEST_EXPLANATIONS) {
   entries.set(entry.id, { kind: "best", value: entry });
-  units.push({ id: entry.id, cp: entry.cp, difficulty: entry.difficulty, forms: ["CAE_BEST"] });
+  units.push({ id: entry.id, cp: entry.cp, difficulty: entry.difficulty, forms: ["CAE_BEST_SSC", "CAE_BEST_BANK"] });
 }
 for (const chain of CAE_V2_CHAINS) {
   entries.set(chain.id, { kind: "chain", value: chain });
-  const forms = chain.cp === "CAE-CP-009" ? ["CAE_MISSING"] : chain.cp === "CAE-CP-008" ? ["CAE_ORDER", "CAE_IMMEDIATE"] : ["CAE_IMMEDIATE", "CAE_ORDER"];
+  const bases = chain.cp === "CAE-CP-009" ? ["CAE_MISSING"] : chain.cp === "CAE-CP-008" ? ["CAE_ORDER", "CAE_IMMEDIATE"] : ["CAE_IMMEDIATE", "CAE_ORDER"];
+  const forms = bases.flatMap((base) => [formOf(base, false), formOf(base, true)]);
   units.push({ id: chain.id, cp: chain.cp, difficulty: chain.difficulty, forms });
 }
 for (const entry of CAE_V2_COMMON_CAUSES) {
   entries.set(entry.id, { kind: "common", value: entry });
-  units.push({ id: entry.id, cp: entry.cp, difficulty: entry.difficulty, forms: ["CAE_COMMON"] });
+  units.push({ id: entry.id, cp: entry.cp, difficulty: entry.difficulty, forms: ["CAE_COMMON_SSC", "CAE_COMMON_BANK"] });
 }
 
 export const CAE_V2_CHAPTER: VxChapter = {
@@ -511,16 +544,18 @@ export const CAE_V2_CHAPTER: VxChapter = {
   render(unitId, formId, rng) {
     const entry = entries.get(unitId);
     if (!entry) throw new Error(`Unknown CAE-001 bank entry ${unitId}`);
-    switch (formId) {
+    const banking = formId.endsWith("_BANK");
+    const base = formId.replace(/_(SSC|BANK)$/u, "");
+    switch (formId === "CAE_PAIR_FIVE" || formId === "CAE_PAIR_FOUR" ? formId : base) {
       case "CAE_PAIR_FIVE": if (entry.kind === "pair") return renderPair(entry.value, rng, true); break;
       case "CAE_PAIR_FOUR": if (entry.kind === "pair") return renderPair(entry.value, rng, false); break;
-      case "CAE_CANDIDATES_COMBO": if (entry.kind === "candidates") return renderCandidatesCombo(entry.value, rng, rng.next() < 0.5); break;
-      case "CAE_CANDIDATES_WHICH": if (entry.kind === "candidates") return renderCandidatesWhich(entry.value, rng); break;
-      case "CAE_BEST": if (entry.kind === "best") return renderBest(entry.value, rng); break;
-      case "CAE_IMMEDIATE": if (entry.kind === "chain") return renderImmediate(entry.value, rng); break;
-      case "CAE_ORDER": if (entry.kind === "chain") return renderOrder(entry.value, rng); break;
-      case "CAE_MISSING": if (entry.kind === "chain") return renderMissing(entry.value, rng); break;
-      case "CAE_COMMON": if (entry.kind === "common") return renderCommon(entry.value, rng); break;
+      case "CAE_CANDIDATES_COMBO": if (entry.kind === "candidates") return renderCandidatesCombo(entry.value, rng, banking); break;
+      case "CAE_CANDIDATES_WHICH": if (entry.kind === "candidates") return renderCandidatesWhich(entry.value, rng, banking); break;
+      case "CAE_BEST": if (entry.kind === "best") return renderBest(entry.value, rng, banking); break;
+      case "CAE_IMMEDIATE": if (entry.kind === "chain") return renderImmediate(entry.value, rng, banking); break;
+      case "CAE_ORDER": if (entry.kind === "chain") return renderOrder(entry.value, rng, banking); break;
+      case "CAE_MISSING": if (entry.kind === "chain") return renderMissing(entry.value, rng, banking); break;
+      case "CAE_COMMON": if (entry.kind === "common") return renderCommon(entry.value, rng, banking); break;
       default: break;
     }
     throw new VxSkip(`form ${formId} does not apply to ${unitId}`);

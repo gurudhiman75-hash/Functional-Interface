@@ -3,7 +3,9 @@ import { reasoningV1QuestionStudioAdapter } from "../../../../question-studio/en
 import { SIF_001_QUESTION_STUDIO_PACKAGE as SIF_NORMAL_PACKAGE } from "./question-studio-adapter.ts";
 import { listEnabledReasoningV1QuestionStudioPackages, listReasoningV1QuestionStudioReviewPackages, persistReasoningV1QuestionStudioReview, previewReasoningV1QuestionStudioReview } from "../../../question-studio-review-registry.ts";
 import { SIF_001_QUESTION_STUDIO_PACKAGE_ID, SIF_001_QUESTION_STUDIO_REVIEW_PACKAGE } from "./question-studio-review.ts";
-import { listSifBankingThreeInferenceAuthorities, SIF_BANKING_THREE_INFERENCE_PROFILE_ID } from "./banking-three-inference.ts";
+import { SIF_BANKING_THREE_INFERENCE_PROFILE_ID } from "./banking-three-inference.ts";
+import { SIF_001_EXAM_V2_AUTHORITY } from "./exam-v2/sif-v2-question-studio.ts";
+import { SIF_V2_CP_IDS } from "./exam-v2/sif-v2-render.ts";
 
 assert.equal(SIF_001_QUESTION_STUDIO_REVIEW_PACKAGE.cpCount, 17);
 assert.equal(SIF_001_QUESTION_STUDIO_REVIEW_PACKAGE.lifecycleStatus, "REVIEW_ONLY");
@@ -43,12 +45,16 @@ assert.equal(normalPackage.metadata?.reviewRunPersistenceAllowed, true);
 assert.equal(normalPackage.metadata?.canonicalQuestionPersistenceAllowed, false);
 assert.equal(reasoningV1QuestionStudioAdapter.engineId, "reasoning-v1");
 
+// The normal Question Studio package now serves the exam-v2 questions
+// (exam-v2/sif-v2-render.ts); the frozen review package above stays as it was.
+assert.equal(normalPackage.metadata?.examV2Authority, SIF_001_EXAM_V2_AUTHORITY);
+assert.deepEqual(normalPackage.cpIds, [...SIF_V2_CP_IDS]);
+
 const paRun = await reasoningV1QuestionStudioAdapter.generate({
   engineId: "reasoning-v1",
   packageId: SIF_001_QUESTION_STUDIO_PACKAGE_ID,
   canonicalProblemId: "SIF-CP015",
   language: "pa",
-  difficulty: "Hard",
   runtimeMode: "review-only",
   count: 3,
   seed: "sif-normal-workflow-parity",
@@ -57,7 +63,6 @@ const hiRun = await reasoningV1QuestionStudioAdapter.generate({
   packageId: SIF_001_QUESTION_STUDIO_PACKAGE_ID,
   canonicalProblemId: "SIF-CP015",
   language: "hi",
-  difficulty: "Hard",
   runtimeMode: "review-only",
   count: 3,
   seed: "sif-normal-workflow-parity",
@@ -70,11 +75,10 @@ assert.equal(paRun.generationContext?.testEligible, false);
 assert.equal(paRun.generationContext?.publiclyPublishable, false);
 assert.equal(new Set(paRun.questions.map((question) => question.sourceAuthorityId)).size, 3);
 for (const [index, paQuestion] of paRun.questions.entries()) {
-  const hiQuestion = hiRun.questions[index];
+  const hiQuestion = hiRun.questions[index]!;
   assert.equal(paQuestion.cpId, "SIF-CP015");
   assert.equal(paQuestion.language, "pa");
   assert.equal(paQuestion.locale, "pa-IN");
-  assert.equal(paQuestion.difficulty, "Hard");
   assert.equal(paQuestion.lifecycleStage, "REVIEW_ONLY");
   assert.equal(paQuestion.reviewRunPersistenceAllowed, true);
   assert.equal(paQuestion.canonicalQuestionPersistenceAllowed, false);
@@ -83,9 +87,45 @@ for (const [index, paQuestion] of paRun.questions.entries()) {
   assert.equal(paQuestion.testEligible, false);
   assert.equal(paQuestion.mockTestEligible, false);
   assert.equal(paQuestion.publiclyPublishable, false);
+  // The same seed gives the same question in every language.
+  assert.equal(paQuestion.canonicalItemId, hiQuestion.canonicalItemId);
   assert.equal(paQuestion.sourceAuthorityId, hiQuestion.sourceAuthorityId);
-  assert.equal(paQuestion.answerClass, hiQuestion.answerClass);
   assert.equal(paQuestion.correctIndex, hiQuestion.correctIndex);
+  // The question id rebuilds the same question in any language.
+  const rebuilt = await reasoningV1QuestionStudioAdapter.generate({
+    packageId: SIF_001_QUESTION_STUDIO_PACKAGE_ID,
+    questionLanguageId: String(paQuestion.questionLanguageId),
+    language: "en",
+    runtimeMode: "review-only",
+  });
+  assert.equal(rebuilt.questions.length, 1);
+  assert.equal(rebuilt.questions[0]!.canonicalItemId, paQuestion.canonicalItemId);
+  assert.equal(rebuilt.questions[0]!.correctIndex, paQuestion.correctIndex);
+}
+
+const hardRun = await reasoningV1QuestionStudioAdapter.generate({
+  packageId: SIF_001_QUESTION_STUDIO_PACKAGE_ID,
+  language: "hi",
+  difficulty: "Hard",
+  runtimeMode: "review-only",
+  count: 6,
+  seed: "sif-hard-filter",
+});
+assert.equal(hardRun.questions.length, 6);
+assert.ok(hardRun.questions.every((question) => question.difficulty === "Hard"));
+
+// SSC and state papers print four options; banking papers print five.
+for (const [exam, optionCount] of [["SSC CGL", 4], ["IBPS PO", 5]] as const) {
+  const run = await reasoningV1QuestionStudioAdapter.generate({
+    packageId: SIF_001_QUESTION_STUDIO_PACKAGE_ID,
+    language: "en",
+    exam,
+    runtimeMode: "review-only",
+    count: 20,
+    seed: `sif-profile-${exam}`,
+  });
+  assert.equal(run.questions.length, 20);
+  for (const question of run.questions) assert.equal((question.options as unknown[]).length, optionCount, `${exam}: ${question.canonicalItemId}`);
 }
 
 const bankingThreeInference = await reasoningV1QuestionStudioAdapter.generate({
@@ -98,57 +138,37 @@ const bankingThreeInference = await reasoningV1QuestionStudioAdapter.generate({
   seed: "sif-banking-three-inference-integration",
 });
 assert.equal(bankingThreeInference.questions.length, 5);
-assert.equal(bankingThreeInference.generationContext?.presentationProfileId, SIF_BANKING_THREE_INFERENCE_PROFILE_ID);
+assert.equal(bankingThreeInference.generationContext?.selectedFormId, "SIF_THREE_BANK");
+assert.equal(bankingThreeInference.generationContext?.examProfile, "BANKING");
 for (const question of bankingThreeInference.questions) {
-  assert.equal(question.patternId, SIF_BANKING_THREE_INFERENCE_PROFILE_ID);
-  assert.equal(question.canonicalProblemId, SIF_BANKING_THREE_INFERENCE_PROFILE_ID);
-  assert.equal(question.format, "THREE_INFERENCES");
+  assert.equal(question.format, "SIF_THREE_BANK");
   assert.equal(question.language, "pa");
   assert.equal(question.locale, "pa-IN");
-  assert.match(String(question.instruction), /ਤਿੰਨਾਂ ਅਨੁਮਾਨਾਂ/u);
-  assert.doesNotMatch(String(question.instruction), /Read the statement/i);
-  assert.equal(question.options.length, 5);
-  assert.equal(question.inferences.length, 3);
+  assert.match(String(question.stem), /III\./u);
+  assert.equal((question.options as unknown[]).length, 5);
   assert.equal(question.reviewOnly, true);
   assert.equal(question.questionBankWritable, false);
   assert.equal(question.testEligible, false);
   assert.equal(question.mockTestEligible, false);
   assert.equal(question.publiclyPublishable, false);
-  assert.ok(["Medium", "Hard"].includes(String(question.difficulty)));
 }
 assert.equal(
   new Set(bankingThreeInference.questions.map((question) => question.sourceAuthorityId)).size,
   5,
-  "Banking three-inference review batch must use five distinct curated authorities",
+  "Banking three-inference review batch must use five different bank entries",
 );
 
-const hardBankingAuthorityCount = listSifBankingThreeInferenceAuthorities("HARD").length;
-if (hardBankingAuthorityCount > 0) {
-  const hardBanking = await reasoningV1QuestionStudioAdapter.generate({
-    engineId: "reasoning-v1",
-    packageId: SIF_001_QUESTION_STUDIO_PACKAGE_ID,
-    patternId: SIF_BANKING_THREE_INFERENCE_PROFILE_ID,
-    language: "hi",
-    difficulty: "Hard",
-    runtimeMode: "review-only",
-    count: Math.min(2, hardBankingAuthorityCount),
-    seed: "sif-banking-hard-filter",
-  });
-  assert.ok(hardBanking.questions.every((question) => question.difficulty === "Hard"));
-  assert.ok(hardBanking.questions.every((question) => !/केवल [IVX]+, [IVX]+/u.test(String(question.options))));
-}
 await assert.rejects(
   () => reasoningV1QuestionStudioAdapter.generate({
     engineId: "reasoning-v1",
     packageId: SIF_001_QUESTION_STUDIO_PACKAGE_ID,
-    patternId: SIF_BANKING_THREE_INFERENCE_PROFILE_ID,
+    canonicalProblemId: "SIF-CP999",
     language: "en",
-    difficulty: "Easy",
     runtimeMode: "review-only",
     count: 1,
-    seed: "sif-banking-no-easy",
+    seed: "sif-unknown-checkpoint",
   }),
-  /no easy curated authorit/i,
+  /Unknown SIF-001 selector/,
 );
 
 console.log("PASS_SIF_001_NORMAL_QUESTION_STUDIO_INTEGRATION");

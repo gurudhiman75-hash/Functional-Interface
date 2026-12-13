@@ -7,6 +7,7 @@ on:
     types: [opened, reopened, synchronize]
     paths:
       - 'artifacts/api-server/src/reasoning-v1/topics/Statement-and-Inference/SIF-001/**'
+      - 'artifacts/api-server/src/reasoning-v1/shared/verbal-exam-v2/**'
   workflow_dispatch:
 
 permissions:
@@ -74,6 +75,14 @@ jobs:
 
       - name: Validate Banking three-inference source-gap remediation
         run: node --experimental-strip-types artifacts/api-server/src/reasoning-v1/topics/Statement-and-Inference/SIF-001/banking-three-inference.test.ts
+
+      - name: Prove exam-standard questions (one defensible answer, 4 options in SSC, 5 in banking)
+        working-directory: artifacts/api-server
+        run: |
+          pnpm exec esbuild src/reasoning-v1/topics/Statement-and-Inference/SIF-001/exam-v2/sif-v2-exam-standard.test.ts \
+            --bundle --platform=node --format=esm \
+            --outfile=dist/sif-v2-exam-standard.mjs
+          node dist/sif-v2-exam-standard.mjs
 
       - name: Validate Question Studio registration
         working-directory: artifacts/api-server

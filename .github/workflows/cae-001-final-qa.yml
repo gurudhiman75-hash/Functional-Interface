@@ -11,6 +11,7 @@ on:
       - New-main
     paths:
       - 'artifacts/api-server/src/reasoning-v1/topics/Cause-and-Effect/CAE-001/**'
+      - 'artifacts/api-server/src/reasoning-v1/shared/verbal-exam-v2/**'
   workflow_dispatch:
 
 concurrency:
@@ -54,6 +55,14 @@ jobs:
           --outfile=dist/reasoning-v1/cae-001/cae-001-post-closure-audit.mjs
       - name: Run post-closure mapping audit
         run: node artifacts/api-server/dist/reasoning-v1/cae-001/cae-001-post-closure-audit.mjs
+      - name: Bundle exam-standard proof
+        run: >-
+          pnpm --dir artifacts/api-server exec esbuild
+          src/reasoning-v1/topics/Cause-and-Effect/CAE-001/exam-v2/cae-v2-exam-standard.test.ts
+          --bundle --platform=node --format=esm
+          --outfile=dist/reasoning-v1/cae-001/cae-v2-exam-standard.mjs
+      - name: Run exam-standard proof (one defensible answer, 4 options in SSC, 5 in banking)
+        run: node artifacts/api-server/dist/reasoning-v1/cae-001/cae-v2-exam-standard.mjs
       - name: Bundle saturation wave 1 regression
         run: >-
           pnpm --dir artifacts/api-server exec esbuild

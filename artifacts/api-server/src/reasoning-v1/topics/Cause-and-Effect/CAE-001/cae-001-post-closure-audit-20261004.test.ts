@@ -11,7 +11,7 @@ import {
 } from "./question-studio-post-closure-proof.ts";
 import {
   CAE001_STANDARD_QUESTION_STUDIO_PACKAGE_V1,
-  generateCae001QuestionStudioBatch,
+  generateCae001LegacyQuestionStudioBatch,
 } from "./question-studio-integration.ts";
 import { CAE_001_QUESTION_STUDIO_REVIEW_PACKAGE } from "./question-studio-review.ts";
 import {
@@ -92,7 +92,7 @@ for (const qlId of CAE_PROVISIONAL_QL_IDS) {
       }
     }
 
-    const adapter = await generateCae001QuestionStudioBatch({
+    const adapter = await generateCae001LegacyQuestionStudioBatch({
       engineId: "reasoning-v1",
       packageId: "CAE-001",
       canonicalProblemId: qlId,
@@ -145,7 +145,7 @@ for (const locale of LOCALES) {
   }
 }
 
-const bankingQl003 = await generateCae001QuestionStudioBatch({
+const bankingQl003 = await generateCae001LegacyQuestionStudioBatch({
   engineId: "reasoning-v1",
   packageId: "CAE-001",
   canonicalProblemId: "CAE-QL-003",
@@ -159,7 +159,7 @@ const bankingQl003 = await generateCae001QuestionStudioBatch({
 assert.equal(bankingQl003.questions.length, 3);
 assert.ok(bankingQl003.questions.every((question) => question.options.length === 4));
 
-const bankingQl007 = await generateCae001QuestionStudioBatch({
+const bankingQl007 = await generateCae001LegacyQuestionStudioBatch({
   engineId: "reasoning-v1",
   packageId: "CAE-001",
   canonicalProblemId: "CAE-QL-007",

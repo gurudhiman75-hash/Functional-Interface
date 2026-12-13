@@ -16,6 +16,8 @@ import {
   CAE_001_POST_CLOSURE_MAPPING_PROOF_AUTHORITY,
 } from "./post-closure-current-state.ts";
 import { CAE_PROVISIONAL_QL_IDS, type CaeDifficulty, type CaeLocale } from "./types";
+import { CAE_001_EXAM_V2_AUTHORITY, CAE_EXAM_V2_STUDIO, generateCaeExamV2Batch } from "./exam-v2/cae-v2-question-studio.ts";
+import { vxStudioPackageFields, vxStudioPackageMetadata } from "../../../shared/verbal-exam-v2/question-studio.ts";
 
 export const CAE001_STANDARD_QUESTION_STUDIO_PACKAGE_ID = "CAE-001" as const;
 
@@ -30,25 +32,18 @@ export const CAE001_STANDARD_QUESTION_STUDIO_PACKAGE_V1: QuestionStudioPackageDe
   cpIds: CAE_001_MANIFEST.checkpoints
     .filter((entry) => entry.checkpointId !== "CAE-CP-010")
     .map((entry) => entry.checkpointId),
-  supportedLanguages: ["en", "hi", "pa"],
-  supportedDifficulties: ["Easy", "Medium", "Hard"],
-  difficultyFilterSupported: true,
-  mixedDifficultySupported: true,
-  runtimeMode: "review-only",
-  supportedRuntimeModes: ["review-only"],
-  ...QUESTION_STUDIO_STANDARD_REVIEW_ONLY_LIFECYCLE_V1,
-  lifecycleStage: QUESTION_STUDIO_STANDARD_REVIEW_ONLY_LIFECYCLE_V1.stage,
+  ...vxStudioPackageFields(),
   metadata: {
+    ...vxStudioPackageMetadata(CAE_EXAM_V2_STUDIO),
+    examV2Authority: CAE_001_EXAM_V2_AUTHORITY,
+    previousSourceAuthority: "CAE-001-SOURCE-SATURATED-CONTENT-FROZEN",
     permanentQlCount: CAE_PROVISIONAL_QL_IDS.length,
     qlIds: [...CAE_PROVISIONAL_QL_IDS],
     qlAllocationStatus: CAE_001_CURRENT_QL_ALLOCATION_STATUS,
     historicalSourceQlAllocationStatus: CAE_001_HISTORICAL_SOURCE_QL_ALLOCATION_STATUS,
-    sourceAuthority: "CAE-001-SOURCE-SATURATED-CONTENT-FROZEN",
     postClosureMappingProofAuthority: CAE_001_POST_CLOSURE_MAPPING_PROOF_AUTHORITY,
     deterministicGeneration: true,
-    graphFirstProjection: true,
-    bankingProfileSelection: "FIVE_WAY_ONLY_FOR_CURRENT_SOURCE_PROVEN_QL001_QL002__OTHERWISE_FOUR_WAY",
-    currentFiveWayQlIds: ["CAE-QL-001", "CAE-QL-002"],
+    // the classic five-option pair form is offered for every pair, in banking and SSC papers
     historicalProjectionFiveWayQlIds: CAE_001_PROJECTION_AUTHORITIES
       .filter((entry) => entry.examProfiles.includes("FIVE_WAY"))
       .map((entry) => entry.qlId),
@@ -107,7 +102,7 @@ export function isCae001QuestionStudioRequest(
     ?? request.patternId
     ?? "",
   ).trim().toUpperCase();
-  if (selector.startsWith("CAE-QL-")) return true;
+  if (selector.startsWith("CAE-QL-") || selector.startsWith("CAE-CP-") || selector.startsWith("CAE-001~")) return true;
   const topic = String(request.topic ?? "").trim().toLowerCase();
   const subtopic = String(request.subtopic ?? "").trim().toLowerCase();
   return topic === "cause and effect" || subtopic === "cause and effect";
@@ -175,7 +170,15 @@ function generateOne(input: {
   ), { statusCode: 422, code: "QUESTION_STUDIO_CHECKPOINT_DIFFICULTY_UNAVAILABLE" });
 }
 
+/** Question Studio serves CAE-001 from the exam-v2 runtime (authored trilingual bank). */
 export async function generateCae001QuestionStudioBatch(
+  request: QuestionStudioGenerationRequest,
+) {
+  return generateCaeExamV2Batch(request);
+}
+
+/** The frozen pre-exam-v2 source, kept for its post-closure proofs; Question Studio no longer serves it. */
+export async function generateCae001LegacyQuestionStudioBatch(
   request: QuestionStudioGenerationRequest,
 ) {
   const language = request.language ?? "en";

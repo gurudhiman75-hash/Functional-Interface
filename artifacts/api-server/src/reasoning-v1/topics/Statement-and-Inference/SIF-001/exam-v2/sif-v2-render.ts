@@ -149,13 +149,16 @@ const GRADE_RULE: Record<SifV2Grade, VxText> = {
 /* --------------------------------------------------------------- forms */
 
 export const SIF_V2_FORMS: readonly VxForm[] = [
-  { id: "SIF_TWO_SSC", title: "Two inferences, four options (SSC and state papers)", profiles: ["SSC"] },
-  { id: "SIF_TWO_BANK", title: "Two inferences, five options with Either (banking papers)", profiles: ["BANKING"] },
-  { id: "SIF_THREE", title: "Three inferences, combination answers", profiles: ["BANKING", "SSC"] },
-  { id: "SIF_WHICH_CAN", title: "Which of the following can be inferred", profiles: ["SSC", "BANKING"] },
-  { id: "SIF_WHICH_NOT", title: "Which of the following does NOT follow", profiles: ["SSC", "BANKING"] },
-  { id: "SIF_PASSAGE_GRADE", title: "Passage inference on the five-point scale (banking papers)", profiles: ["BANKING"] },
+  { id: "SIF_TWO_SSC", title: "Two inferences, four options (SSC and state papers)", profiles: ["SSC"], optionCount: 4 },
+  { id: "SIF_TWO_BANK", title: "Two inferences, five options with Either (banking papers)", profiles: ["BANKING"], optionCount: 5 },
+  { id: "SIF_THREE_SSC", title: "Three inferences, four combination answers (SSC and state papers)", profiles: ["SSC"], optionCount: 4 },
+  { id: "SIF_THREE_BANK", title: "Three inferences, five combination answers (banking papers)", profiles: ["BANKING"], optionCount: 5 },
+  { id: "SIF_WHICH_CAN", title: "Which of the following can be inferred (SSC and state papers)", profiles: ["SSC"], optionCount: 4 },
+  { id: "SIF_WHICH_NOT", title: "Which of the following does NOT follow (SSC and state papers)", profiles: ["SSC"], optionCount: 4 },
+  { id: "SIF_PASSAGE_GRADE", title: "Passage inference on the five-point scale (banking papers)", profiles: ["BANKING"], optionCount: 5 },
 ];
+
+const titleOf = (id: string) => SIF_V2_FORMS.find((form) => form.id === id)!.title;
 
 function stripEnd(value: VxText): VxText {
   return mapText(value, (text) => text.trim().replace(/[.।]$/u, ""));
@@ -251,8 +254,8 @@ function renderThree(item: SifV2Item, rng: VxRng, banking: boolean): VxBuilt {
     sourceId: item.id,
     cp: item.cp,
     difficulty: item.difficulty,
-    form: "SIF_THREE",
-    formTitle: SIF_V2_FORMS[2]!.title,
+    form: banking ? "SIF_THREE_BANK" : "SIF_THREE_SSC",
+    formTitle: titleOf(banking ? "SIF_THREE_BANK" : "SIF_THREE_SSC"),
     stem: statementStem(item, W.instructionThree, chosen, W.qThree),
     options,
     correct,
@@ -282,7 +285,7 @@ function renderWhich(item: SifV2Item, rng: VxRng, wantFollowing: boolean): VxBui
     cp: item.cp,
     difficulty: item.difficulty,
     form: wantFollowing ? "SIF_WHICH_CAN" : "SIF_WHICH_NOT",
-    formTitle: wantFollowing ? SIF_V2_FORMS[3]!.title : SIF_V2_FORMS[4]!.title,
+    formTitle: titleOf(wantFollowing ? "SIF_WHICH_CAN" : "SIF_WHICH_NOT"),
     stem: stemOf([W.whichFollow, [W.statement, item.statement], wantFollowing ? W.qCan : W.qNot]),
     options,
     correct: shuffled.correct,
@@ -299,7 +302,7 @@ function renderPassage(passage: SifV2Passage, rng: VxRng): VxBuilt {
     cp: passage.cp,
     difficulty: passage.difficulty,
     form: "SIF_PASSAGE_GRADE",
-    formTitle: SIF_V2_FORMS[5]!.title,
+    formTitle: titleOf("SIF_PASSAGE_GRADE"),
     stem: stemOf([W.passageInstruction, [W.passage, passage.passage], [W.inference, claim.text]]),
     options,
     correct,
@@ -310,7 +313,7 @@ function renderPassage(passage: SifV2Passage, rng: VxRng): VxBuilt {
 /* ------------------------------------------------------------- chapter */
 
 function itemForms(item: SifV2Item): string[] {
-  const forms = ["SIF_TWO_SSC", "SIF_TWO_BANK", "SIF_THREE", "SIF_WHICH_CAN"];
+  const forms = ["SIF_TWO_SSC", "SIF_TWO_BANK", "SIF_THREE_SSC", "SIF_THREE_BANK", "SIF_WHICH_CAN"];
   if (!item.eitherPair) forms.push("SIF_WHICH_NOT");
   return forms;
 }
@@ -339,7 +342,8 @@ export const SIF_V2_CHAPTER: VxChapter = {
     switch (formId) {
       case "SIF_TWO_SSC": return renderTwo(item, rng, false);
       case "SIF_TWO_BANK": return renderTwo(item, rng, true);
-      case "SIF_THREE": return renderThree(item, rng, rng.next() < 0.5);
+      case "SIF_THREE_SSC": return renderThree(item, rng, false);
+      case "SIF_THREE_BANK": return renderThree(item, rng, true);
       case "SIF_WHICH_CAN": return renderWhich(item, rng, true);
       case "SIF_WHICH_NOT": return renderWhich(item, rng, false);
       default: throw new VxSkip(`form ${formId} does not apply`);

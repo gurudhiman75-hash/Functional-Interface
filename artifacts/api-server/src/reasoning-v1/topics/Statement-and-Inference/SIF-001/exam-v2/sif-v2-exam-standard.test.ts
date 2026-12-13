@@ -86,7 +86,7 @@ function solve(built: VxBuilt): string {
     if (fb) return "Only inference II follows";
     return either ? "Either I or II follows" : "Neither I nor II follows";
   }
-  if (built.form === "SIF_THREE") {
+  if (built.form === "SIF_THREE_SSC" || built.form === "SIF_THREE_BANK") {
     const shown = romanLines(stem).map((line) => indexOf(item, line));
     assert.equal(shown.length, 3);
     if (item.eitherPair) assert.ok(!item.eitherPair.every((index) => shown.includes(index)), `${item.id}: three-inference form shows a whole either pair`);

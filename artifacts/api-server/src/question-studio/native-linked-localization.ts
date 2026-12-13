@@ -15,6 +15,7 @@ import { replayDir001Question } from "../reasoning-v1/topics/Direction-Sense/DIR
 import { replayCae001Question } from "../reasoning-v1/topics/Cause-and-Effect/CAE-001/question-studio-integration";
 import { replayOps001Question } from "./engines/reasoning-v1-adapter";
 import { nativeSourceQuestion } from "./persisted-native-review-format";
+import { isVerbalExamV2ItemId, replayVerbalExamV2Question } from "./verbal-exam-v2-native-replay";
 
 export type NativeLocale = "en" | "hi" | "pa";
 export type NativeLocalizedQuestion = {
@@ -70,6 +71,11 @@ export async function nativeLocalizedQuestion(
   if (!cpId || !qlId || payload.provenance === "CONTROLLED_NOVEL") {
     throw new Error("NATIVE_LOCALIZATION_SOURCE_IDENTITY_MISSING");
   }
+
+  // Statement & Inference, Statement & Arguments and Cause & Effect (exam-v2):
+  // the question id fixes the whole question in every language.
+  const itemId = string(payload.canonicalItemId);
+  if (isVerbalExamV2ItemId(itemId)) return replayVerbalExamV2Question(itemId, cpId, language);
 
   // Replay the item the English renderer actually selected. These adapters
   // persist either its exact seed or its numeric generator identity.

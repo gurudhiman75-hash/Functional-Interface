@@ -56,7 +56,9 @@ const same = (a: VxText, printed: string) => norm(a.en) === norm(printed);
 
 function solve(built: VxBuilt): string {
   const stem = built.stem.en;
-  switch (built.form) {
+  const banking = built.form.endsWith("_BANK") || built.form === "CAE_PAIR_FIVE";
+  const base = built.form === "CAE_PAIR_FIVE" || built.form === "CAE_PAIR_FOUR" ? built.form : built.form.replace(/_(SSC|BANK)$/u, "");
+  switch (base) {
     case "CAE_PAIR_FIVE":
     case "CAE_PAIR_FOUR": {
       const pair = pairs.get(built.sourceId)!;
@@ -65,7 +67,11 @@ function solve(built: VxBuilt): string {
       assert.ok(flipped || (same(pair.first, one!) && same(pair.second, two!)), `${pair.id}: printed statements not in the bank`);
       const relation = !flipped ? pair.relation
         : pair.relation === "I_CAUSE_II" ? "II_CAUSE_I" : pair.relation === "II_CAUSE_I" ? "I_CAUSE_II" : pair.relation;
-      if (built.form === "CAE_PAIR_FOUR") assert.ok(relation === "I_CAUSE_II" || relation === "II_CAUSE_I", `${pair.id}: four-option form needs a direct link`);
+      if (built.form === "CAE_PAIR_FOUR") {
+        // "Not linked" would also describe two independent causes or effects.
+        const printed = built.options.map((option) => option.en);
+        assert.ok(!(printed.some((o) => /independent/u.test(o)) && printed.some((o) => /not linked/u.test(o))), `${pair.id}: four-option set mixes "independent" and "not linked"`);
+      }
       return {
         I_CAUSE_II: "Statement I is the cause and statement II is its effect",
         II_CAUSE_I: "Statement II is the cause and statement I is its effect",
@@ -116,9 +122,9 @@ function solve(built: VxBuilt): string {
       const gap = [...printed].find(([, text]) => text === "?")?.[0];
       assert.ok(gap, `${chain.id}: no gap printed`);
       const shownSteps = chain.steps.filter((_, index) => index !== gap - 1);
-      for (const option of built.options) {
-        assert.ok(!shownSteps.some((step) => same(step, option.en)), `${chain.id}: an option repeats a printed step`);
-      }
+      const repeats = built.options.filter((option) => shownSteps.some((step) => same(step, option.en)));
+      // Banking papers add one event already printed beside the gap as a fifth option.
+      assert.equal(repeats.length, banking ? 1 : 0, `${chain.id}: options that repeat a printed step`);
       return chain.steps[gap - 1]!.en;
     }
     case "CAE_COMMON":

@@ -5,8 +5,8 @@
  * Forms:
  * - two arguments, SSC style (Only I / Only II / Both / Neither)
  * - two arguments, banking style (adds "Either I or II")
- * - three arguments with combination answers
- * - which of the following is a strong argument
+ * - three arguments with combination answers (four options in SSC, five in banking)
+ * - which of the following is a strong argument (SSC)
  */
 
 import {
@@ -64,11 +64,14 @@ const W = {
 };
 
 export const ARG_V2_FORMS: readonly VxForm[] = [
-  { id: "ARG_TWO_SSC", title: "Two arguments, four options (SSC and state papers)", profiles: ["SSC"] },
-  { id: "ARG_TWO_BANK", title: "Two arguments, five options with Either (banking papers)", profiles: ["BANKING"] },
-  { id: "ARG_THREE", title: "Three arguments, combination answers", profiles: ["BANKING", "SSC"] },
-  { id: "ARG_WHICH_STRONG", title: "Which of the following is a strong argument", profiles: ["SSC", "BANKING"] },
+  { id: "ARG_TWO_SSC", title: "Two arguments, four options (SSC and state papers)", profiles: ["SSC"], optionCount: 4 },
+  { id: "ARG_TWO_BANK", title: "Two arguments, five options with Either (banking papers)", profiles: ["BANKING"], optionCount: 5 },
+  { id: "ARG_THREE_SSC", title: "Three arguments, four combination answers (SSC and state papers)", profiles: ["SSC"], optionCount: 4 },
+  { id: "ARG_THREE_BANK", title: "Three arguments, five combination answers (banking papers)", profiles: ["BANKING"], optionCount: 5 },
+  { id: "ARG_WHICH_STRONG", title: "Which of the following is a strong argument (SSC and state papers)", profiles: ["SSC"], optionCount: 4 },
 ];
+
+const titleOf = (id: string) => ARG_V2_FORMS.find((form) => form.id === id)!.title;
 
 /** English words that keep their capital letter after "Yes," or "No,". */
 const KEEP_CAPITAL = /^(Indian|India|Punjab|Delhi|Government\b(?! school))/u;
@@ -153,8 +156,8 @@ function renderThree(issue: ArgV2Issue, rng: VxRng, banking: boolean): VxBuilt {
     sourceId: issue.id,
     cp: issue.ql,
     difficulty: issue.difficulty,
-    form: "ARG_THREE",
-    formTitle: ARG_V2_FORMS[2]!.title,
+    form: banking ? "ARG_THREE_BANK" : "ARG_THREE_SSC",
+    formTitle: titleOf(banking ? "ARG_THREE_BANK" : "ARG_THREE_SSC"),
     stem: stem(issue, chosen, W.qThree),
     options,
     correct,
@@ -178,7 +181,7 @@ function renderWhich(issue: ArgV2Issue, rng: VxRng): VxBuilt {
     cp: issue.ql,
     difficulty: issue.difficulty,
     form: "ARG_WHICH_STRONG",
-    formTitle: ARG_V2_FORMS[3]!.title,
+    formTitle: titleOf("ARG_WHICH_STRONG"),
     stem: stemOf([W.whichInstruction, [W.statement, issue.issue], W.qWhich]),
     options,
     correct: shuffled.correct,
@@ -192,8 +195,8 @@ const units: VxUnit[] = ARG_V2_BANK.map((issue) => ({
   difficulty: issue.difficulty,
   // "Which is strong" needs one strong argument and at least two weak ones beside it.
   forms: issue.args.filter((arg) => !arg.strong).length >= 2
-    ? ["ARG_TWO_SSC", "ARG_TWO_BANK", "ARG_THREE", "ARG_WHICH_STRONG"]
-    : ["ARG_TWO_SSC", "ARG_TWO_BANK", "ARG_THREE"],
+    ? ["ARG_TWO_SSC", "ARG_TWO_BANK", "ARG_THREE_SSC", "ARG_THREE_BANK", "ARG_WHICH_STRONG"]
+    : ["ARG_TWO_SSC", "ARG_TWO_BANK", "ARG_THREE_SSC", "ARG_THREE_BANK"],
 }));
 
 const byId = new Map(ARG_V2_BANK.map((issue) => [issue.id, issue]));
@@ -209,7 +212,8 @@ export const ARG_V2_CHAPTER: VxChapter = {
     switch (formId) {
       case "ARG_TWO_SSC": return renderTwo(issue, rng, false);
       case "ARG_TWO_BANK": return renderTwo(issue, rng, true);
-      case "ARG_THREE": return renderThree(issue, rng, rng.next() < 0.5);
+      case "ARG_THREE_SSC": return renderThree(issue, rng, false);
+      case "ARG_THREE_BANK": return renderThree(issue, rng, true);
       case "ARG_WHICH_STRONG": return renderWhich(issue, rng);
       default: throw new VxSkip(`form ${formId} does not apply`);
     }

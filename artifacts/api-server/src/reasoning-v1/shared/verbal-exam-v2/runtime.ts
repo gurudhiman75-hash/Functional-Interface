@@ -16,9 +16,17 @@ export type VxProfile = "SSC" | "BANKING";
 export interface VxForm {
   readonly id: string;
   readonly title: string;
-  /** Exam families this form is printed in. */
-  readonly profiles: readonly VxProfile[];
+  /**
+   * The exam family this form is printed in. SSC and state papers always
+   * give four options and banking papers five, so every form has one family
+   * and the matching option count.
+   */
+  readonly profiles: readonly [VxProfile];
+  readonly optionCount: 4 | 5;
 }
+
+/** Four options in SSC and state papers, five in banking papers. */
+export const VX_OPTION_COUNT: Readonly<Record<VxProfile, 4 | 5>> = { SSC: 4, BANKING: 5 };
 
 export interface VxUnit {
   readonly id: string;
@@ -60,7 +68,11 @@ function formAllowed(chapter: VxChapter, formId: string, profile: VxProfile | un
 
 export function vxRenderChecked(chapter: VxChapter, unitId: string, formId: string, token: string): VxBuilt {
   const built = chapter.render(unitId, formId, new VxRng(`${chapter.chapterId}:${unitId}:${formId}:${token}`));
+  const form = chapter.forms.find((entry) => entry.id === formId);
   const problems = vxProblems(built);
+  if (built.form !== formId) problems.push(`rendered as ${built.form}`);
+  if (!form || form.optionCount !== VX_OPTION_COUNT[form.profiles[0]]) problems.push("form option count does not match its exam family");
+  else if (built.options.length !== form.optionCount) problems.push(`needs ${form.optionCount} options, has ${built.options.length}`);
   if (problems.length) {
     throw new Error(`${unitId} (${formId}) is not fit to print: ${problems.join("; ")}`);
   }

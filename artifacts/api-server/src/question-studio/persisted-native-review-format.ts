@@ -31,7 +31,12 @@ export function nativeSourceHash(source:NativeReviewQuestion):string {
     source.stem,source.explanation,source.options,source.correctIndex,
   ])).digest("hex");
 }
-const EXACT_NATIVE_REPLAY_PACKAGES = new Set(["TRG-001", "DIR-001", "CAE-001", "CAL-001", "OPS-001", "TSD-AUDIT-REVIEW", "TSD-002"]);
+const EXACT_NATIVE_REPLAY_PACKAGES = new Set([
+  "TRG-001", "DIR-001", "CAE-001", "CAL-001", "OPS-001", "TSD-AUDIT-REVIEW", "TSD-002",
+  "ARG-001", "reasoning-v1:sif-001:review-v1",
+]);
+/** Statement & Inference, Statement & Arguments and Cause & Effect exam-v2 question ids. */
+const VERBAL_EXAM_V2_ITEM_ID = /^(SIF|ARG|CAE)-001~[A-Z0-9-]+~[A-Z0-9_]+~[0-9a-f]{8}$/;
 
 export function supportsExactNativeReplay(packageId: unknown): boolean {
   return EXACT_NATIVE_REPLAY_PACKAGES.has(text(packageId));
@@ -43,6 +48,7 @@ export function hasNativeReplaySeed(payload: Record<string, unknown>): boolean {
   const parameters = payload.parameters as Record<string, unknown> | undefined;
   const tsd002Identity = payload.packageId === "TSD-002" && text(payload.canonicalItemId) &&
     (text(context?.assignmentSeed) || (payload.canonicalProblemId === "TSD-CP-007" && text(parameters?.seed)));
+  if (VERBAL_EXAM_V2_ITEM_ID.test(text(payload.canonicalItemId))) return true;
   return Boolean(tsd002Identity) ||
     (payload.packageId === "TSD-AUDIT-REVIEW" && /^tsd-audit-\d+-en$/.test(text(payload.questionId))) ||
     Boolean(text(payload.seed)) || (

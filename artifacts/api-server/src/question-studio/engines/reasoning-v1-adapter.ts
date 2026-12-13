@@ -620,8 +620,8 @@ export const reasoningV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
       return polishBlrBatch(await generateBlr001ChapterQuestionStudioBatch(request));
     }
     if (isCae001QuestionStudioRequest(request)) {
-      const source = await generateCae001QuestionStudioBatch(request);
-      return applyReasoningControlledNovelMixV1(request, source);
+      // exam-v2 builds every question from the authored bank, so no novelty mix is layered on top
+      return generateCae001QuestionStudioBatch(request);
     }
     if (isAlp001QuestionStudioRequest(request)) {
       const source = await generateAlp001QuestionStudioBatch(request);
