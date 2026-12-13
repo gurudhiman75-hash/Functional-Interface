@@ -59,6 +59,15 @@ const BY_QL: Readonly<Record<string, PerLanguage>> = {
     hi: [[/पहली बार किस पूरे वर्ष में (मूल्य|जनसंख्या) /u, "कितने पूरे वर्षों बाद $1 पहली बार "]],
     pa: [[/ਪਹਿਲੀ ਵਾਰ ਕਿਹੜੇ ਪੂਰੇ ਸਾਲ ਵਿੱਚ (ਮੁੱਲ|ਆਬਾਦੀ) /u, "ਕਿੰਨੇ ਪੂਰੇ ਸਾਲਾਂ ਬਾਅਦ $1 ਪਹਿਲੀ ਵਾਰ "]],
   },
+  // Borrow at simple interest, lend at compound interest: plain exam wording in place of "interest-method spread".
+  "INT-QL-134": {
+    en: [
+      [/^A trader finances an investment by borrowing P at ([\d.]+%) simple interest\. The same P earns compound interest at ([\d.]+%), compounded (annually|half-yearly)\. Over (\d+ years?), the interest-method spread produces a gain of (₹[\d,.]+)\. Find P\.$/u,
+        "A trader borrows a sum at $1 p.a. simple interest and invests it at $2 p.a. compound interest, compounded $3. After $4, the trader gains $5. Find the sum."],
+      [/^The same principal is borrowed at ([\d.]+%) simple interest and invested at a nominal ([\d.]+%) compound rate compounded (annually|half-yearly)\. After (\d+ years?), the difference between the lending maturity amount and the borrowing amount is (₹[\d,.]+)\. Determine the principal\.$/u,
+        "A sum is borrowed at $1 p.a. simple interest and invested at $2 p.a. compound interest, compounded $3. After $4, the amount received is $5 more than the amount owed. Find the sum."],
+    ],
+  },
 };
 
 export function rewriteExamStem(stem: string, language: InterestPolishLanguage, qlId?: string): string {
