@@ -1,8 +1,9 @@
 import assert from "node:assert/strict";
 import { generateDi011QuestionStudioBatch } from "./question-studio-adapter";
+import { DI011_TASK_KINDS } from "./mixed-set";
 
 const seenPairs=new Set<string>(),seenTasks=new Set<string>();
-for(let i=0;i<80;i++){
+for(let i=0;i<240;i++){
   const seed=`DI-011-HI-PA-COVERAGE-${i}`;
   const en=await generateDi011QuestionStudioBatch({language:"en",count:5,seed});
   for(const locale of ["hi","pa"] as const){
@@ -22,17 +23,9 @@ for(let i=0;i<80;i++){
       assert.match(candidate.stem,locale==="hi"?/[\u0900-\u097F]/u:/[\u0A00-\u0A7F]/u);
       assert(candidate.stem.endsWith("?"),`DI-011 ${locale} stem is not a direct exam question: ${candidate.stem}`);
       assert.doesNotMatch(candidate.stem,/(पहले|फिर|ज्ञात कीजिए|निकालिए|जोड़िए|जोड़ो|ਪਹਿਲਾਂ|ਫਿਰ|ਕੱਢੋ|ਜੋੜੋ)/u);
-      if(candidate.taskKind==="TWO_GROUP_CROSS_RATIO"){
-        assert.match(candidate.stem,locale==="hi"?/समूह 1 .* में .* और समूह 2 .* में .* का अनुपात क्या है\?$/u:/ਸਮੂਹ 1 .* ਵਿੱਚ .* ਅਤੇ ਸਮੂਹ 2 .* ਵਿੱਚ .* ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ\?$/u);
-        assert.doesNotMatch(candidate.stem,/(के लिए .* कुल का अनुपात|ਲਈ .* ਕੁੱਲ ਦਾ ਅਨੁਪਾਤ)/u);
-      }
-      if(candidate.taskKind==="SAME_CATEGORY_COMBINED_TOTAL"&&candidate.metadata.pairKind==="PIE_TABLE"){
-        assert.match(candidate.stem,locale==="hi"?/पाई चार्ट/u:/ਪਾਈ ਚਾਰਟ/u);
-        assert.doesNotMatch(candidate.stem,/(तालिका के अनुसार|सारणी के अनुसार|ਸਾਰਣੀ ਮੁਤਾਬਕ)/u);
-        assert.doesNotMatch(candidate.stem,/(सबसे बड़ा हिस्सा रखने वाले|सबसे बड़ा हिस्सा रखने वाली|ਸਭ ਤੋਂ ਵੱਧ ਹਿੱਸੇ ਵਾਲੇ|ਸਭ ਤੋਂ ਵੱਧ ਹਿੱਸੇ ਵਾਲੀ)/u);
-        assert.match(candidate.stem,locale==="hi"?/जिस .* का पाई चार्ट में हिस्सा सबसे बड़ा है/u:/ਜਿਸ .* ਦਾ ਪਾਈ ਚਾਰਟ ਵਿੱਚ ਹਿੱਸਾ ਸਭ ਤੋਂ ਵੱਧ ਹੈ/u);
-      }
-      assert.doesNotMatch(candidate.stem,/[A-Za-z]{3,}/u);
+      assert.doesNotMatch(candidate.stem,/[A-Za-z]{2,}/u);
+      assert.doesNotMatch(candidate.explanation,/[A-Za-z]{2,}/u,`DI-011 ${locale} explanation contains English: ${candidate.explanation}`);
+      for(const option of candidate.options) assert.doesNotMatch(option,/[A-Za-z]{2,}/u);
       assert.doesNotMatch(candidate.explanation,/The |What |Find |Total =/u);
       assert.match(candidate.stimulus.instruction,locale==="hi"?/[\u0900-\u097F]/u:/[\u0A00-\u0A7F]/u);
       assert(candidate.stimulusSvgs[0].includes(candidate.stimulus.title));
@@ -44,5 +37,5 @@ for(let i=0;i<80;i++){
   }
 }
 assert.equal(seenPairs.size,5,"DI-011 localization sweep did not reach every mixed representation pair.");
-assert.equal(seenTasks.size,10,"DI-011 localization sweep did not reach every task family.");
-console.log("PASS_DI_011_HI_PA_REVIEW_CANDIDATE",JSON.stringify({seeds:80,pairs:seenPairs.size,tasks:seenTasks.size,lifecycleLocked:true}));
+assert.deepEqual([...seenTasks].sort(),[...DI011_TASK_KINDS].sort(),"DI-011 localization sweep did not reach every question type.");
+console.log("PASS_DI_011_HI_PA_REVIEW_CANDIDATE",JSON.stringify({seeds:240,pairs:seenPairs.size,tasks:seenTasks.size,lifecycleLocked:true}));

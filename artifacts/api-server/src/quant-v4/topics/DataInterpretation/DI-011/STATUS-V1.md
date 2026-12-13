@@ -1,68 +1,40 @@
-# DI-011 Mixed / Multi-Chart DI — V1 Review Candidate
+# DI-011 Mixed / Multi-Chart DI — V2 Review Candidate
 
-Status: ENGLISH_REVIEW_CANDIDATE · CONTROLLED_REVIEW
+Status: ENGLISH_REVIEW_CANDIDATE · HI_PA_REVIEW_CANDIDATE · CONTROLLED_REVIEW
 
-## Purpose
-DI-011 closes the highest-priority exhaustiveness gap found after auditing DI-001 through DI-010: genuine questions that require reading and combining two learner-facing representations in one linked set.
+## What changed in V2
+V1 put two unrelated number series side by side and asked generic "combined value" questions. Banking DI sets are not built that way: the second display either splits, scales or completes the first one. V2 rebuilds DI-011 as five truly linked layouts with real-world contexts, and every question needs both displays (or the rule printed under the chart).
 
-## Representation families
-1. BAR_TABLE
-2. LINE_TABLE
-3. PIE_TABLE
-4. BAR_LINE
-5. TWO_TABLE_JOIN
+## Linked layouts and contexts
+1. PIE_TABLE: pie gives each category's share of a printed total; the table splits that number in a ratio (company departments Male : Female, town schools Boys : Girls, bank branches Approved : Rejected).
+2. BAR_LINE: bars give a count per year; the line gives a percentage of it (students appeared / pass %, units produced / defective %, loan applications / approval %).
+3. BAR_TABLE: bars give expenditure; the table gives profit %; a printed rule links them (five shops, one company over five years).
+4. LINE_TABLE: the table gives the 2024 value; the line gives the % change in 2025 (state crop production, railway station passengers).
+5. TWO_TABLE_JOIN: one table gives group sizes, the other gives the average per member (class sections and marks, factory units and wages).
 
-The second component is not decorative. Question families deliberately require values from both displays.
+## Question types (44)
+Each layout has its own Easy / Medium / Hard pool, for example:
+- Easy: a direct read or a one-step link (a department's employees, a year's gap in bars).
+- Medium: two-step linked values, sums and "which is highest" across all five.
+- Hard: ratios of derived values, percentage more/less and change, averages over three or five derived values, combined average of unequal groups.
 
-## Question families
-Easy:
-- SAME_CATEGORY_COMBINED_TOTAL
-- SAME_CATEGORY_ABSOLUTE_DIFFERENCE
+Banking Prelims sets are Easy + 2 Medium + 2 Hard. Banking Mains sets are 2 Medium + 3 Hard. When Question Studio or the chapter mix asks for a band the plan leaves out (an Easy item in a Mains set), the first slot takes that band.
 
-Medium:
-- LEFT_TO_RIGHT_RATIO
-- TWO_CATEGORY_CROSS_SUM
-- HIGHEST_COMBINED_CATEGORY
-- CROSS_COMPONENT_AVERAGE
-
-Hard:
-- TWO_GROUP_CROSS_RATIO
-- TWO_GROUP_COMBINED_DIFFERENCE
-- THREE_CATEGORY_CROSS_TOTAL
-- FOUR_VALUE_CROSS_AVERAGE
-
-Each generated set contains exactly 1 Easy + 2 Medium + 2 Hard questions.
-
-## Exam profiles
-- Banking Prelims
-- Banking Mains
-
-V1 focuses on banking because mixed/multi-chart DI was identified as a material Banking Mains coverage gap. SSC's core representation families remain owned by DI-001 through DI-010.
-
-## Learner-visible answerability
-- semantic state remains presentation-independent
-- mixed stimulus is rendered as a single two-panel SVG
-- tables show all required values
-- bars show exact values
-- line points show exact values
-- pie sectors show visible percentage labels
-- no learner answer depends on hidden semantic-only data
+## Writing standard
+- Stems read like a printed exam question and end with "?"; no "Find / Calculate" openers.
+- Explanations are short, plain working lines; the answer is in the last line in every language.
+- Indian digit grouping (1,23,456); no "≈" on exact answers; no raw LaTeX.
+- Hindi and Punjabi are written per language (correct case endings, gender and number agreement), not word-for-word translations, and contain no English words.
+- Distractors come from the real mistakes for that question (wrong base, reading the wrong display, reversed ratio, plain average of averages) and keep the answer's shape: no decimal distractor beside a whole-number answer.
 
 ## Verification
-The V1 stress proof generates 300 deterministic sets / 1,500 linked questions and requires:
-- deterministic replay
-- all 5 representation-pair families
-- all 10 task families
-- exact 1 Easy + 2 Medium + 2 Hard balance
-- five unique options
-- correct-index parity
-- no decimal answers
-- learner-visible categories and values in the rendered stimulus
+- `mixed-set.test.ts`: 600 sets / 3,000 questions; deterministic replay, the Prelims and Mains plans, every layout, context and question type, five unique same-shape options, answer in the last step in en/hi/pa, numeric parity across languages, no English inside hi/pa text, and every chart value visible in the rendered SVG in all three languages.
+- `localization-review-v1.test.ts`: 240 Question Studio batches in hi and pa, all 44 types, lifecycle locks.
+- `../di-cross-chart-independent-v2.test.ts`: 5,000 questions whose answers are recomputed only from what the learner can see (the two displays, the printed total and rule).
 
 ## Lifecycle
 - Question Studio discoverable: true
 - Question Studio mode: CONTROLLED_REVIEW
-- English plus Hindi/Punjabi review candidates (hi-IN, pa-IN) in V1
 - Question Bank: NOT_STORED
 - writes disabled
 - tests/mocks: INELIGIBLE
@@ -70,4 +42,4 @@ The V1 stress proof generates 300 deterministic sets / 1,500 linked questions an
 - production release: not authorized
 - manual approval required
 
-Hindi/Punjabi wording is a review candidate and requires native-language review before it can be frozen. Question Bank, test/mock, publication and production gates remain closed.
+Hindi/Punjabi wording is a review candidate and needs native-language review before it can be frozen.
