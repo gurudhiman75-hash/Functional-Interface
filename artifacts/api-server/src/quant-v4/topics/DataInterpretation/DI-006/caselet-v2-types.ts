@@ -79,7 +79,7 @@ export type Di006V2QuestionSet = Readonly<{
   reviewVersion: "V2";
   setId: string;
   seed: string;
-  language: "en";
+  language: "en" | "hi" | "pa";
   examProfile: Di006V2ExamProfile;
   optionCount: 4 | 5;
   setDifficulty: "CASELET_MIXED_V2";
