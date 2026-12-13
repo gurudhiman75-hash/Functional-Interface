@@ -1,4 +1,3 @@
-import {localizeDiExtensionSet} from "../native-extension-v1";
 import { hashSeed } from "../DI-001/exact";
 import {
   DI005_PERMANENT_OWNERSHIP,
@@ -217,7 +216,7 @@ async function generateDi005DonutQuestionStudioBatch(request: Di005QuestionStudi
   const questions:any[] = [];
   for(let index=0;index<count;index+=1){
     const seed=`${batchSeed}:${index}`;
-    const source=generateDi005DonutSet({seed,examProfile:profile});const set=languageValue==="en"?source:localizeDiExtensionSet(source,languageValue as "hi"|"pa");
+    const set=generateDi005DonutSet({seed,examProfile:profile,language:languageValue as "en"|"hi"|"pa"});
     questionPackages.push(set);
     const pool=difficulty?set.questions.filter(q=>q.difficulty===difficulty):set.questions;
     const question=pool[index%pool.length]!;
@@ -259,7 +258,7 @@ async function generateDi005ComparativeQuestionStudioBatch(request: Di005Questio
   const questions:any[] = [];
   for(let index=0;index<count;index+=1){
     const seed=`${batchSeed}:${index}`;
-    const source=generateDi005ComparativePieSet({seed,examProfile:profile});const set=languageValue==="en"?source:localizeDiExtensionSet(source,languageValue as "hi"|"pa");
+    const set=generateDi005ComparativePieSet({seed,examProfile:profile,language:languageValue as "en"|"hi"|"pa"});
     questionPackages.push(set);
     const pool=difficulty?set.questions.filter(q=>q.difficulty===difficulty):set.questions;
     const question=pool[index%pool.length]!;
@@ -298,7 +297,7 @@ async function generateDi005FullyVisibleQuestionStudioBatch(request: Di005Questi
 
   for (let index = 0; index < count; index += 1) {
     const seed = `${batchSeed}:${index}`;
-    const source=generateDi005FullyVisibleSet({ seed, examProfile: profile });const set=languageValue==="en"?source:localizeDiExtensionSet(source,languageValue as "hi"|"pa");
+    const set=generateDi005FullyVisibleSet({ seed, examProfile: profile, language: languageValue as "en"|"hi"|"pa" });
     questionPackages.push(set);
     const pool = difficulty ? set.questions.filter((question) => question.difficulty === difficulty) : set.questions;
     const question = pool[index % pool.length]!;

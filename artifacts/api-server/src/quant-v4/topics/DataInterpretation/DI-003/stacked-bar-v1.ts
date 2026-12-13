@@ -237,7 +237,7 @@ function q(task: Di003StackedTask, difficulty: "Easy" | "Medium" | "Hard", data:
     answer = ratio(a, b);
     const o = [0, 1, 2].find((x) => x !== s && x !== u)!;
     options = ratioOptions(a, b, [[a, rows[r]![o]!], [rows[(r + 1) % 5]![s]!, rows[(r + 1) % 5]![u]!]], seed);
-    keyIdea = t("Read both parts of the same bar in the order asked, then simplify.", "एक ही दंड के दोनों भाग पूछे गए क्रम में लिखिए, फिर सरल कीजिए।", "ਇੱਕੋ ਬਾਰ ਦੇ ਦੋਵੇਂ ਹਿੱਸੇ ਪੁੱਛੇ ਕ੍ਰਮ ਵਿੱਚ ਲਿਖੋ, ਫਿਰ ਸਰਲ ਕਰੋ।");
+    keyIdea = t("A ratio keeps the order asked in the question and is written in its lowest terms.", "अनुपात प्रश्न के क्रम में लिखा जाता है और सबसे सरल रूप में रखा जाता है।", "ਅਨੁਪਾਤ ਪ੍ਰਸ਼ਨ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਲਿਖਿਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਸਭ ਤੋਂ ਸਰਲ ਰੂਪ ਵਿੱਚ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ।");
     steps = [`${segName(s)} : ${segName(u)} = ${a} : ${b}${end}`, `${t("Dividing both by", "दोनों को", "ਦੋਹਾਂ ਨੂੰ")} ${gcd(a, b)}${t(" gives", " से भाग देने पर", " ਨਾਲ ਭਾਗ ਕਰਨ ਉੱਤੇ")} ${answer}${end}`];
   } else if (task === "TWO_CATEGORY_COMBINED_TOTAL") {
     const pair = [i, j].sort((x, y) => x - y), sum = total(pair[0]!) + total(pair[1]!);

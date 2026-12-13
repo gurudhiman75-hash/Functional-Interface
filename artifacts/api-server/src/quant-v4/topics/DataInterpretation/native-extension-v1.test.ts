@@ -20,7 +20,10 @@ const tasks = new Set<string>(),
   domains = new Set<string>();
 let checked = 0,
   ratioCases = 0;
-const generators: Array<(input: { seed: string }) => any> = [
+// DI-005 pies are written natively in each language, so their Hindi and Punjabi
+// versions come from the generator itself rather than from the shared translator.
+const NATIVE_DI005 = new Set<unknown>([generateDi005FullyVisibleSet, generateDi005DonutSet, generateDi005ComparativePieSet]);
+const generators: Array<(input: { seed: string; language?: "en" | "hi" | "pa" }) => any> = [
   generateDi005FullyVisibleSet,
   generateDi005DonutSet,
   generateDi005ComparativePieSet,
@@ -46,7 +49,9 @@ for (const generate of generators)
       ratioCases++;
     }
     for (const language of ["hi", "pa"] as const) {
-      const native = localize(source, language);
+      const native = NATIVE_DI005.has(generate)
+        ? generate({ seed: `EXT:${index}`, language })
+        : localize(source, language);
       const script = language === "hi" ? /[\u0900-\u097f]/ : /[\u0a00-\u0a7f]/;
       assert.deepEqual(numbers(native), numbers(source));
       assert.equal(

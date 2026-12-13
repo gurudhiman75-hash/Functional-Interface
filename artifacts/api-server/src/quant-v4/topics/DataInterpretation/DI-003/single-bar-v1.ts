@@ -199,7 +199,7 @@ function question(task: Di003SingleTask, difficulty: Di003SingleDifficulty, data
     const listing = order.map((i) => `${P.label(i)} (${v[i]})`).join(", ");
     steps = [
       t(`From ${high ? "highest" : "lowest"}: ${listing}.`, `${high ? "सबसे अधिक" : "सबसे कम"} से क्रम: ${listing}।`, `${high ? "ਸਭ ਤੋਂ ਵੱਧ" : "ਸਭ ਤੋਂ ਘੱਟ"} ਤੋਂ ਕ੍ਰਮ: ${listing}।`),
-      t(`So the answer is ${answer}, with ${v[best]}.`, `इसलिए उत्तर ${answer} है, जहाँ संख्या ${v[best]} है।`, `ਇਸ ਲਈ ਉੱਤਰ ${answer} ਹੈ, ਜਿੱਥੇ ਗਿਣਤੀ ${v[best]} ਹੈ।`),
+      t(`${high ? "Highest" : "Lowest"}: ${answer}, with ${v[best]}.`, `सबसे ${high ? "अधिक" : "कम"}: ${answer}, संख्या ${v[best]}।`, `ਸਭ ਤੋਂ ${high ? "ਵੱਧ" : "ਘੱਟ"}: ${answer}, ਗਿਣਤੀ ${v[best]}।`),
     ];
   } else if (task === "CATEGORY_DIFFERENCE") {
     const [a, b] = [ids[0]!, ids[1]!], hi = v[a]! > v[b]! ? a : b, lo = hi === a ? b : a, d = v[hi]! - v[lo]!;
@@ -210,7 +210,7 @@ function question(task: Di003SingleTask, difficulty: Di003SingleDifficulty, data
     );
     answer = String(d);
     options = numericOptions(d, [v[hi]! + v[lo]!, Math.abs(v[ids[2]!]! - v[lo]!), Math.abs(v[hi]! - v[ids[2]!]!)], count, step, seed);
-    keyIdea = t("Read both bars and take the smaller number from the larger one.", "दोनों दंड पढ़िए और बड़ी संख्या में से छोटी घटाइए।", "ਦੋਵੇਂ ਬਾਰ ਪੜ੍ਹੋ ਅਤੇ ਵੱਡੀ ਗਿਣਤੀ ਵਿੱਚੋਂ ਛੋਟੀ ਘਟਾਓ।");
+    keyIdea = t("The difference between two bars is the larger value minus the smaller value.", "दो दंडों का अंतर = बड़ा मान − छोटा मान।", "ਦੋ ਬਾਰਾਂ ਦਾ ਫ਼ਰਕ = ਵੱਡਾ ਮੁੱਲ − ਛੋਟਾ ਮੁੱਲ।");
     steps = [
       `${P.label(hi)} = ${v[hi]}, ${P.label(lo)} = ${v[lo]}${t(".", "।", "।")}`,
       `${t("Difference", "अंतर", "ਫ਼ਰਕ")} = ${v[hi]} − ${v[lo]} = ${d}${t(".", "।", "।")}`,
@@ -257,7 +257,7 @@ function question(task: Di003SingleTask, difficulty: Di003SingleDifficulty, data
     );
     answer = String(sum);
     options = numericOptions(sum, [sum - v[chosen[0]!]!, sum + v[left]!, sum - v[chosen[chosen.length - 1]!]! + v[left]!], count, step, seed);
-    keyIdea = t("Read only the bars named in the question and add them.", "केवल प्रश्न में बताए गए दंड पढ़िए और उन्हें जोड़िए।", "ਸਿਰਫ਼ ਪ੍ਰਸ਼ਨ ਵਿੱਚ ਦੱਸੇ ਬਾਰ ਪੜ੍ਹੋ ਅਤੇ ਜੋੜੋ।");
+    keyIdea = t("A total uses only the bars named in the question.", "कुल में केवल प्रश्न में बताए गए दंडों के मान जुड़ते हैं।", "ਕੁੱਲ ਵਿੱਚ ਸਿਰਫ਼ ਪ੍ਰਸ਼ਨ ਵਿੱਚ ਦੱਸੇ ਬਾਰਾਂ ਦੇ ਮੁੱਲ ਜੁੜਦੇ ਹਨ।");
     steps = [`${t("Total", "कुल", "ਕੁੱਲ")} = ${chosen.map((i) => v[i]).join(" + ")} = ${sum}${t(".", "।", "।")}`];
   } else if (task === "THREE_CATEGORY_AVERAGE") {
     const triple = shuffle(triples().filter((tr) => tr.reduce((s, i) => s + v[i]!, 0) % 3 === 0), `${seed}:avg`)[0]!;

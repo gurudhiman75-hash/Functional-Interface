@@ -16,7 +16,7 @@ for(let i=0;i<320;i++){
   assert(leftSvg.includes(String(set.left.totalValue))&&rightSvg.includes(String(set.right.totalValue)));
   for(const slice of set.left.slices)assert(leftSvg.includes(`>${slice.percent}%</text>`));
   for(const slice of set.right.slices)assert(rightSvg.includes(`>${slice.percent}%</text>`));
-  contexts.add(set.left.title.split(" — ")[0]!);
+  contexts.add(set.left.contextId);
   for(const q of set.questions){
     questions++;tasks.add(q.kind);
     assert.equal(q.options.length,5);
