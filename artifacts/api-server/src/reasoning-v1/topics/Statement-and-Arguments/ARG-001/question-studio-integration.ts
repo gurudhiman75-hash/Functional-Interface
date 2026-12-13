@@ -19,6 +19,9 @@ import {
   normalizeArgCp015Profile,
 } from "./cp015-perceived-diversity-expansion.ts";
 import { ARG_QL_IDS, type ArgQlId } from "./types.ts";
+import { ARG_001_EXAM_V2_AUTHORITY, ARG_EXAM_V2_STUDIO, generateArgExamV2Batch } from "./exam-v2/arg-v2-question-studio.ts";
+import { ARG_V2_QL_IDS } from "./exam-v2/arg-v2-render.ts";
+import { vxStudioPackageFields, vxStudioPackageMetadata } from "../../../shared/verbal-exam-v2/question-studio.ts";
 
 export const ARG_001_STANDARD_PACKAGE_ID = "ARG-001" as const;
 export const ARG_001_STANDARD_ADAPTER_AUTHORITY =
@@ -91,7 +94,7 @@ export function isArg001StandardQuestionStudioRequest(
 
   const selectors = [request.patternId, request.canonicalProblemId, request.questionLanguageId]
     .map((value) => text(value).toUpperCase());
-  if (selectors.some((value) => value.startsWith("ARG-QL-") || value.startsWith("ARG-CP-"))) {
+  if (selectors.some((value) => value.startsWith("ARG-QL-") || value.startsWith("ARG-CP-") || value.startsWith("ARG-001~"))) {
     return true;
   }
 
@@ -105,7 +108,8 @@ export function isArg001StandardQuestionStudioRequest(
   );
 }
 
-export const ARG_001_STANDARD_QUESTION_STUDIO_PACKAGE: QuestionStudioPackageDefinition = {
+/** The frozen CP015 package definition, kept for its proofs; Question Studio now serves the exam-v2 package below. */
+export const ARG_001_LEGACY_QUESTION_STUDIO_PACKAGE: QuestionStudioPackageDefinition = {
   engineId: "reasoning-v1",
   packageId: ARG_001_STANDARD_PACKAGE_ID,
   subject: "Reasoning",
@@ -145,7 +149,38 @@ export const ARG_001_STANDARD_QUESTION_STUDIO_PACKAGE: QuestionStudioPackageDefi
   },
 };
 
+export const ARG_001_STANDARD_QUESTION_STUDIO_PACKAGE: QuestionStudioPackageDefinition = {
+  engineId: "reasoning-v1",
+  packageId: ARG_001_STANDARD_PACKAGE_ID,
+  subject: "Reasoning",
+  topic: "Statement & Arguments",
+  subtopic: "Statement & Arguments",
+  label: "Reasoning · Statement & Arguments · ARG-001",
+  enabled: true,
+  cpIds: [...ARG_V2_QL_IDS],
+  ...vxStudioPackageFields(),
+  metadata: {
+    ...vxStudioPackageMetadata(ARG_EXAM_V2_STUDIO),
+    registrationAuthorityId: ARG_001_STANDARD_ADAPTER_AUTHORITY,
+    examV2Authority: ARG_001_EXAM_V2_AUTHORITY,
+    permanentQlIds: [...ARG_V2_QL_IDS],
+    permanentQlCount: ARG_V2_QL_IDS.length,
+    legacyProfileSelectors: ["SSC_RECENT_2X4", "BANKING_CLASSIC_2X5", "BANKING_COMBO_3X5", "BANKING_COMBO_4X5"],
+    previousQuestionStudioAuthority: ARG_CP015_QUESTION_STUDIO_AUTHORITY,
+    publicReleaseAuthorized: false,
+    studentDeliveryAuthorized: false,
+  },
+};
+
+/** Question Studio serves ARG-001 from the exam-v2 runtime (authored trilingual bank). */
 export function generateArg001StandardQuestionStudioBatch(
+  request: QuestionStudioGenerationRequest,
+): QuestionStudioGenerationResult {
+  return generateArgExamV2Batch(request);
+}
+
+/** The frozen CP015 source, kept for its proofs; Question Studio no longer serves it. */
+export function generateArg001LegacyQuestionStudioBatch(
   request: QuestionStudioGenerationRequest,
 ): QuestionStudioGenerationResult {
   if (
