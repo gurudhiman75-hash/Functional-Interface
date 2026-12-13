@@ -8,9 +8,11 @@ import {
 } from "../../../../question-studio-generation-engine";
 import {
   SAP_QUESTION_STUDIO_CP_IDS,
+  SAP_SELECTABLE_CP_IDS,
   SAP_QUESTION_STUDIO_QLS,
   inferSapQuestionStudioCpFromQl,
-  runSapQuestionStudioPipeline,
+  nextSapQuestion,
+  sapPromptKey,
 } from "./question-studio-adapter";
 
 const REVIEW_SEEDS_PER_QL = 3;
@@ -37,13 +39,13 @@ assert.deepEqual(
 const packageCard = listQuantV4Packages().find((entry: any) => entry.packageId === "SAP") as any;
 assert.ok(packageCard, "SAP was not discovered by the central Question Studio package registry.");
 assert.equal(packageCard.subtopic, "Simplification & Approximation");
-assert.deepEqual(packageCard.supportedLanguages, ["en"]);
-assert.deepEqual(packageCard.cpIds, [...SAP_QUESTION_STUDIO_CP_IDS]);
+assert.deepEqual(packageCard.supportedLanguages, ["en", "hi", "pa"]);
+assert.deepEqual(packageCard.cpIds, [...SAP_SELECTABLE_CP_IDS]);
 assert.equal(packageCard.enabled, true);
 assert.equal(packageCard.runtimeMode, "QUESTION_STUDIO_ACTIVE");
-assert.equal(packageCard.questionBankStatus, "NOT_STORED");
-assert.equal(packageCard.testEligibility, "INELIGIBLE");
-assert.equal(packageCard.publiclyPublishable, false);
+assert.equal(packageCard.questionBankStatus, "WRITABLE");
+assert.equal(packageCard.testEligibility, "ELIGIBLE");
+assert.equal(packageCard.publiclyPublishable, true);
 
 const reviewQuestions: any[] = [];
 const cpCounts: Record<string, number> = {};
@@ -63,9 +65,9 @@ function auditQuestion(question: any, label: string) {
   assert.equal(question.options[question.correctIndex], question.answer, `${label}: answer binding mismatch.`);
   assert.ok(question.explanation.lines.length >= 1, `${label}: missing explanation.`);
   assert.equal(question.validation.ok, true, `${label}: source validation failed: ${question.validation.errors.join(" | ")}`);
-  assert.equal(question.questionBankStatus, "NOT_STORED", `${label}: Question Bank gate drifted.`);
-  assert.equal(question.testEligibility, "INELIGIBLE", `${label}: test eligibility gate drifted.`);
-  assert.equal(question.publiclyPublishable, false, `${label}: public publication gate drifted.`);
+  assert.equal(question.questionBankStatus, "WRITABLE", `${label}: Question Bank gate drifted.`);
+  assert.equal(question.testEligibility, "ELIGIBLE", `${label}: test eligibility gate drifted.`);
+  assert.equal(question.publiclyPublishable, true, `${label}: public publication gate drifted.`);
   assert.ok(!questionIds.has(question.questionId), `${label}: duplicate questionId ${question.questionId}.`);
   questionIds.add(question.questionId);
 
@@ -79,7 +81,7 @@ function auditQuestion(question: any, label: string) {
     `${label}: learner option contains a generic placeholder label.`,
   );
 
-  const stem = String(question.stem).trim().replace(/\s+/gu, " ");
+  const stem = sapPromptKey(question);
   stemCounts.set(stem, (stemCounts.get(stem) ?? 0) + 1);
   cpCounts[question.canonicalProblemId] = (cpCounts[question.canonicalProblemId] ?? 0) + 1;
   difficultyCounts[question.difficultyBand] = (difficultyCounts[question.difficultyBand] ?? 0) + 1;
@@ -90,6 +92,7 @@ function auditQuestion(question: any, label: string) {
   }
 }
 
+const seen = new Set<string>();
 for (const descriptor of SAP_QUESTION_STUDIO_QLS) {
   assert.equal(
     inferSapQuestionStudioCpFromQl(descriptor.qlId),
@@ -98,11 +101,11 @@ for (const descriptor of SAP_QUESTION_STUDIO_QLS) {
   );
 
   for (let state = 1; state <= REVIEW_SEEDS_PER_QL; state += 1) {
-    const question = runSapQuestionStudioPipeline(descriptor.checkpointId, {
+    const {englishPackage:question} = nextSapQuestion(descriptor.checkpointId, {
       language: "en",
       questionLanguageId: descriptor.qlId,
       seed: `sap-chapter-review:${descriptor.qlId}:state-${state}`,
-    });
+    },seen);
     const label = `${descriptor.qlId}/state-${state}`;
     assert.equal(question.canonicalProblemId, descriptor.checkpointId, `${label}: CP ownership drifted.`);
     assert.equal(question.questionLanguageId, descriptor.qlId, `${label}: QL identity drifted.`);
@@ -146,12 +149,12 @@ const sharedResult = await generateQuestion({
 });
 assert.equal(sharedResult.questions.length, 50);
 assert.ok(sharedResult.questions.every((question: any) => question.packageId === "SAP"));
-assert.ok(sharedResult.questions.every((question: any) => question.questionBankStatus === "NOT_STORED"));
-assert.ok(sharedResult.questions.every((question: any) => question.testEligibility === "INELIGIBLE"));
-assert.ok(sharedResult.questions.every((question: any) => question.publiclyPublishable === false));
-assert.equal(sharedResult.generationContext.questionBankStatus, "NOT_STORED");
-assert.equal(sharedResult.generationContext.testEligibility, "INELIGIBLE");
-assert.equal(sharedResult.generationContext.publiclyPublishable, false);
+assert.ok(sharedResult.questions.every((question: any) => question.questionBankStatus === "WRITABLE"));
+assert.ok(sharedResult.questions.every((question: any) => question.testEligibility === "ELIGIBLE"));
+assert.ok(sharedResult.questions.every((question: any) => question.publiclyPublishable === true));
+assert.equal(sharedResult.generationContext.questionBankStatus, "WRITABLE");
+assert.equal(sharedResult.generationContext.testEligibility, "ELIGIBLE");
+assert.equal(sharedResult.generationContext.publiclyPublishable, true);
 
 const difficultyRuns: Record<string, number> = {};
 const cockpitQuestions: any[] = [];
@@ -171,9 +174,9 @@ for (const difficulty of ["Easy", "Medium", "Hard"] as const) {
     result.questions.every((question: any) => question.difficultyLabel === difficulty),
     `${difficulty}: chapter mix did not honor the existing Cockpit difficulty control.`,
   );
-  assert.ok(result.questions.every((question: any) => question.questionBankStatus === "NOT_STORED"));
-  assert.ok(result.questions.every((question: any) => question.testEligibility === "INELIGIBLE"));
-  assert.ok(result.questions.every((question: any) => question.publiclyPublishable === false));
+  assert.ok(result.questions.every((question: any) => question.questionBankStatus === "WRITABLE"));
+  assert.ok(result.questions.every((question: any) => question.testEligibility === "ELIGIBLE"));
+  assert.ok(result.questions.every((question: any) => question.publiclyPublishable === true));
   difficultyRuns[difficulty] = result.questions.length;
   cockpitQuestions.push(...result.questions.map((question: any, index: number) => ({
     reviewKind: "COCKPIT_BATCH",

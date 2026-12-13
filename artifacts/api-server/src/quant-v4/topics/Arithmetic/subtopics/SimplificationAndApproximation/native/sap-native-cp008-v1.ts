@@ -62,12 +62,12 @@ function termsFirst(n: number, stem: string, answer: string): TriLines | undefin
   if (dp === undefined || !m) return undefined;
   const expr = m[1]!;
   const pairs: Array<[string, string]> = [];
+  // Only the leading 2 is fixed. The factor after × can be a two-digit operand.
   const kept: string[] = [];
   let bad = false;
   const rounded = expr.replace(NUM, (tok, offset: number) => {
-    const before = expr.slice(Math.max(0, offset - 2), offset);
     const after = expr.slice(offset + tok.length, offset + tok.length + 2);
-    if (tok.length <= 2 && (after === " ×" || before === "× ")) {
+    if ((n === 136 || n === 138) && tok === "2" && after === " ×") {
       kept.push(tok);
       return tok;
     }
@@ -407,9 +407,8 @@ export function sapCp008SlipValues(qlId: string, stem: string): string[] {
   const mapTerms = (f: (tok: string) => string | undefined): string | undefined => {
     let bad = false;
     const out = expr.replace(NUM, (tok, offset: number) => {
-      const before = expr.slice(Math.max(0, offset - 2), offset);
       const after = expr.slice(offset + tok.length, offset + tok.length + 2);
-      if (tok.length <= 2 && (after === " ×" || before === "× ")) return tok;
+      if ((n === 136 || n === 138) && tok === "2" && after === " ×") return tok;
       const r = f(tok);
       if (r === undefined) bad = true;
       return r ?? tok;

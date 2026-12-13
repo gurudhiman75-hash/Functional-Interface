@@ -4,7 +4,7 @@
  * - every QL builds for many seeds, with 4 distinct options and the key in place
  * - the answer is re-derived independently from the English stem
  * - hi/pa stems and steps carry no English (only the audit's allowed tokens)
- * - explicit-request only: chapter mix, frozen 211 QLs and the 12 CP list are unchanged
+ * - the 211 original QLs retain their checkpoint ownership
  * - English → hi/pa localisation replays the same numbers
  */
 import assert from "node:assert/strict";
@@ -75,11 +75,11 @@ function independentCheck(qlId: string, stem: string, options: string[], correct
     const target = largest ? Math.max(...values) : Math.min(...values);
     return values[correctIndex] === target ? undefined : "key is not the extreme fraction";
   }
-  const expr = n >= 221
+  const expr = n >= 221 && n <= 224
     ? /\n(.+) = \?$/u.exec(stem)![1]!
     : (/^(?:Find the value of |Simplify: )(.+?)\.?$/u.exec(stem)?.[1] ?? "");
   const value = evalExpr(expr);
-  if (n >= 221) {
+  if (n >= 221 && n <= 224) {
     const dist = options.map((o) => Math.abs(num(o) - value));
     const best = dist.indexOf(Math.min(...dist));
     return best === correctIndex ? undefined : `nearest option to ${value} is ${options[best]}`;
@@ -129,7 +129,7 @@ for (const entry of SAP_CP013_QLS) {
 }
 assert.deepEqual([...difficulties].sort(), ["Easy", "Hard", "Medium"]);
 
-// explicit-request only: the frozen chapter is untouched
+// the frozen chapter is untouched
 assert.equal(SAP_QUESTION_STUDIO_QLS.length, 211);
 assert.equal(SAP_QUESTION_STUDIO_CP_IDS.length, 12);
 assert.ok(!(SAP_QUESTION_STUDIO_CP_IDS as readonly string[]).includes(SAP_CP013_ID));
@@ -148,7 +148,7 @@ for (let i = 0; i < 120; i += 1) {
   seen.add(en.questionLanguageId);
   assert.equal(en.canonicalProblemId, SAP_CP013_ID);
   if (difficulty) assert.equal(en.difficultyBand, difficulty);
-  assert.equal(en.traceability.explicitRequestOnly, true);
+  assert.equal(en.traceability.explicitRequestOnly, false);
   const replay: any = replaySapQuestionStudioSource(SAP_CP013_ID, en.questionLanguageId, `cp013:${i}`, en.traceability.sourceSeed);
   assert.equal(replay.stem, en.stem);
   assert.deepEqual([...replay.options], [...en.options]);
@@ -167,7 +167,7 @@ for (const entry of SAP_CP013_QLS) {
   assert.equal(pkg.questionLanguageId, entry.qlId);
 }
 
-// the chapter mix never serves CP-013
+// explicit requests for other checkpoints keep their own identity
 for (const cp of SAP_QUESTION_STUDIO_CP_IDS) {
   for (let i = 0; i < 5; i += 1) {
     const pkg: any = runSapQuestionStudioPipeline(cp, { seed: `mix:${cp}:${i}` });

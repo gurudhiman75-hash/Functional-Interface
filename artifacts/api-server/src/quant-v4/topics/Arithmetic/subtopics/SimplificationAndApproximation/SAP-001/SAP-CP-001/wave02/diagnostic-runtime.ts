@@ -240,9 +240,9 @@ export function buildIncorrectChainState(
   let propagatedWrong: ExpressionNode | null = null;
   for (let index = 0; index < 4; index += 1) {
     if (index < wrongIndex) {
-      chain.push(correctExpressions[index]);
+      chain.push(correctExpressions[index]!);
     } else if (index === wrongIndex) {
-      propagatedWrong = wrongExpressions[index];
+      propagatedWrong = wrongExpressions[index]!;
       chain.push(propagatedWrong);
     } else {
       const wrongValue = evaluateExact(propagatedWrong!).value;

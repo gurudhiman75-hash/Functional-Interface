@@ -8,6 +8,7 @@ import {
 } from "../../../../question-studio-generation-engine";
 import {
   SAP_QUESTION_STUDIO_CP_IDS,
+  SAP_SELECTABLE_CP_IDS,
   SAP_QUESTION_STUDIO_QLS,
   inferSapQuestionStudioCpFromQl,
   runSapQuestionStudioPipeline,
@@ -23,7 +24,7 @@ assert.ok(packageCard, "SAP is missing from the shared Question Studio registry.
 assert.equal(packageCard.enabled, true);
 assert.equal(packageCard.subtopic, "Simplification & Approximation");
 assert.deepEqual(packageCard.supportedLanguages, ["en", "hi", "pa"]);
-assert.deepEqual(packageCard.cpIds, [...SAP_QUESTION_STUDIO_CP_IDS]);
+assert.deepEqual(packageCard.cpIds, [...SAP_SELECTABLE_CP_IDS]);
 assert.equal(packageCard.questionBankStatus, "WRITABLE");
 assert.equal(packageCard.questionBankWritable, true);
 assert.equal(packageCard.testEligibility, "ELIGIBLE");

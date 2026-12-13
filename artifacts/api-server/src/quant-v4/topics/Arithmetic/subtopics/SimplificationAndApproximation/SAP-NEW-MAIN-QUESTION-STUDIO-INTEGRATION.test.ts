@@ -13,7 +13,7 @@ import {
   listQuantV4Packages,
 } from "../../../../question-studio-review-engine";
 import {
-  SAP_QUESTION_STUDIO_CP_IDS,
+  SAP_SELECTABLE_CP_IDS,
 } from "./question-studio-adapter";
 
 const packages = listQuantV4Packages();
@@ -21,8 +21,8 @@ const sap = packages.find((entry: any) => entry.packageId === "SAP") as any;
 assert.ok(sap, "SAP must be discoverable through the current Question Studio review engine.");
 assert.equal(sap.subtopic, "Simplification & Approximation");
 assert.deepEqual(sap.supportedLanguages, ["en", "hi", "pa"]);
-assert.deepEqual(sap.cpIds, [...SAP_QUESTION_STUDIO_CP_IDS]);
-assert.equal(sap.cpIds.length, 12);
+assert.deepEqual(sap.cpIds, [...SAP_SELECTABLE_CP_IDS]);
+assert.equal(sap.cpIds.length, 13);
 assert.equal(sap.enabled, true);
 assert.equal(sap.runtimeMode, "QUESTION_STUDIO_ACTIVE");
 assert.equal(sap.reviewStatus, "LOCALIZATION_CONTENT_APPROVED_REVIEW_READY");
@@ -38,7 +38,7 @@ function assertStandardLifecycleQuestion(question: any, language: "en" | "hi" | 
   assert.equal(question.packageId, "SAP");
   assert.equal(question.language, language);
   assert.equal(question.questionLanguageId, qlId);
-  assert.ok(SAP_QUESTION_STUDIO_CP_IDS.includes(question.canonicalProblemId));
+  assert.ok(SAP_SELECTABLE_CP_IDS.includes(question.canonicalProblemId));
   assert.equal(question.options.length, 4);
   assert.equal(new Set(question.options).size, 4);
   assert.ok(Number.isInteger(question.correctIndex));
