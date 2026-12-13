@@ -1,6 +1,7 @@
 import { generateDi001LocalizedReviewQuestion, type Di001LocalizationLocale } from "./localization-review-v1";
 import { DI001_PERMANENT_QLS } from "./permanent-ql-registry";
 import { generateDi001PermanentQuestion } from "./permanent-question-generator";
+import { di001CentreName } from "./centres";
 
 function assert(condition: unknown, message: string): asserts condition {
   if (!condition) throw new Error(message);
@@ -29,10 +30,9 @@ function learnerText(pkg: ReturnType<typeof generateDi001LocalizedReviewQuestion
 }
 
 function normalizeLocalizedOption(value: string, locale: Di001LocalizationLocale, source: ReturnType<typeof generateDi001PermanentQuestion>) {
-  if (/^(?:केंद्र|ਕੇਂਦਰ) \d+$/u.test(value)) {
-    const index = Number(value.match(/\d+/u)?.[0] ?? "0") - 1;
-    return source.stimulus.rows[index]?.centre ?? value;
-  }
+  const names = source.stimulus.rows.map((row) => row.centre);
+  const localizedIndex = names.findIndex((_, index) => di001CentreName(names, index, locale === "hi-IN" ? "hi" : "pa") === value);
+  if (localizedIndex >= 0) return names[localizedIndex]!;
   if (locale === "hi-IN") return value.replace(" प्रतिशत अंक", " percentage points");
   return value.replace(" ਪ੍ਰਤੀਸ਼ਤ ਅੰਕ", " percentage points");
 }
