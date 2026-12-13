@@ -87,7 +87,7 @@ function linearPairDiagram(given: number): GeoDiagramModel {
 }
 
 function generateVertical(seed: string): Phase1PrototypeQuestion {
-  const values = [35, 45, 52, 68, 75, 40, 60, 70, 100, 110, 120, 130] as const;
+  const values = [35, 45, 52, 68, 75, 40, 60, 70, 100, 110, 115, 130] as const;
   const given = values[variantIndex(seed, values.length)]!;
   const clueIds = ["LINES_AC_BD_INTERSECT_AT_O", "ANGLE_AOB_GIVEN"] as const;
   const expected = `${given}°`;
@@ -157,7 +157,7 @@ function generateLinearPair(seed: string): Phase1PrototypeQuestion {
     stem: `A, O and C lie on one straight line. If ∠AOB = ${given}°, find ∠BOC.`,
     ...optionSet,
     explanation: buildExplanation(theoremTrace, [
-      "Angles on a straight line add up to 180°.",
+      "Since AOC is a straight line, ∠AOB + ∠BOC = 180°.",
       `Therefore ∠BOC = 180° − ${given}° = ${missing}°.`,
     ]),
     theoremTrace, proofEvents, displayedClueIds: clueIds,
