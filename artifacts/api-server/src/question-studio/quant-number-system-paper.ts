@@ -1,3 +1,4 @@
+import { variant } from "../quant-v4/topics/Arithmetic/subtopics/NumberSystem/more-stems";
 import type { NumLang } from "./quant-number-system-explain";
 
 const math = (body: string) => `\\(${body}\\)`;
@@ -393,13 +394,48 @@ function paperStem(n: number, s: Record<string, any>, original: string, l: NumLa
     .replace(" Choose the option that describes the solutions.", "");
 }
 
+
+// Equivalent paper forms. Keep the two-stage verifier and show explicitly
+// how the last two divisions combine into its second step.
+function paperProblem(n: number, s: Record<string, any>, language: NumLang, answer: string) {
+  const t = (en: string, hi: string, pa: string) => language === "hi" ? hi : language === "pa" ? pa : en;
+  if (n === 46 && Number(s.integerValue) <= 9999 && Number(answer) === s.divisorCount) {
+    const x = s.integerValue;
+    return {
+      stem: t(`How many positive factors does ${x} have?`, `${x} के कितने धनात्मक गुणनखंड हैं?`, `${x} ਦੇ ਕਿੰਨੇ ਧਨਾਤਮਕ ਗੁਣਨਖੰਡ ਹਨ?`),
+      steps: [`${x} = ${s.factorisation}`],
+    };
+  }
+  if (n !== 120 || s.task !== "SUCCESSIVE_DIVISION_CHAIN") return;
+  const {d1, d2, r1, r2, finalQ, target} = s;
+  const b = [2, 3, 5, 7].find(f => f * f <= d2 && d2 % f === 0);
+  if (!b) return;
+  const c = d2 / b, u = r2 % b, v = Math.floor(r2 / b);
+  const intro = t(
+    `A number is divided successively by ${d1}, ${b} and ${c}. The respective remainders are ${r1}, ${u} and ${v}.`,
+    `एक संख्या को क्रमशः ${d1}, ${b} और ${c} से भाग देने पर शेषफल क्रमशः ${r1}, ${u} और ${v} हैं।`,
+    `ਇੱਕ ਸੰਖਿਆ ਨੂੰ ਵਾਰੀ-ਵਾਰੀ ${d1}, ${b} ਅਤੇ ${c} ਨਾਲ ਭਾਗ ਦੇਣ ’ਤੇ ਬਾਕੀ ਕ੍ਰਮਵਾਰ ${r1}, ${u} ਅਤੇ ${v} ਹਨ।`);
+  const original = target === "ORIGINAL_NUMBER";
+  const ask = original
+    ? t(`If the final quotient is ${finalQ}, find the number.`, `यदि अंतिम भागफल ${finalQ} है तो संख्या ज्ञात कीजिए।`, `ਜੇ ਅਖੀਰਲਾ ਭਾਗਫਲ ${finalQ} ਹੈ ਤਾਂ ਸੰਖਿਆ ਪਤਾ ਕਰੋ।`)
+    : t(`What remainder will the original number leave when divided by ${d1*d2}?`, `मूल संख्या को ${d1*d2} से भाग देने पर शेषफल क्या होगा?`, `ਅਸਲ ਸੰਖਿਆ ਨੂੰ ${d1*d2} ਨਾਲ ਭਾਗ ਦੇਣ ’ਤੇ ਬਾਕੀ ਕਿੰਨਾ ਹੋਵੇਗਾ?`);
+  const q = original ? finalQ : "q";
+  return {
+    stem: intro + " " + ask,
+    steps: [t("Combine the last two divisions to find the first quotient.", "पहला भागफल निकालने के लिए आखिरी दो भागों को साथ लिखें।", "ਪਹਿਲਾ ਭਾਗਫਲ ਕੱਢਣ ਲਈ ਅਖੀਰਲੇ ਦੋ ਭਾਗ ਇਕੱਠੇ ਲਿਖੋ।"),
+      `${b} × (${c} × ${q} + ${v}) + ${u} = ${d2} × ${q} + ${r2}`],
+  };
+}
+
 export function editNumberSystemQuestion(q: Record<string, any>, language: NumLang) {
   const n = Number(q.qlId.slice(-3));
-  const stem = numberSystemMath(paperStem(n, q.sourceMathematicalState, q.stem ?? q.text, language));
+  const direct = paperStem(n, q.sourceMathematicalState, q.stem ?? q.text, language);
+  const problem = paperProblem(n, q.sourceMathematicalState, language, q.answer);
+  const stem = numberSystemMath(problem?.stem ?? variant(n, q.sourceMathematicalState, language, direct) ?? direct);
   const rich = q.richExplanation;
   // Keep tips in their dedicated rich fields. Reading the worked solution
   // should not require reading a second method or a list of common errors.
-  const steps = rich?.stepByStep?.map(numberSystemMath);
+  const steps = rich?.stepByStep && [...(problem?.steps ?? []), ...rich.stepByStep].map(numberSystemMath);
   const concept = rich?.coreConcept && numberSystemMath(rich.coreConcept);
   const last = rich?.finalAnswer && numberSystemMath(rich.finalAnswer);
   const explanation =

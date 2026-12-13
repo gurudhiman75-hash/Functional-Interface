@@ -1,3 +1,4 @@
+import { variant } from "../../../more-stems";
 import type { NumCp014PermanentQlId } from "../permanent-allocation.ts";
 import { generateNumCp014Permanent, type NumCp014PermanentPackage } from "../permanent-runtime.ts";
 
@@ -253,11 +254,11 @@ export function generateNumCp014Localized(
     ...source,
     language,
     locale: language === "hi" ? "hi-IN" as const : "pa-IN" as const,
-    stem: localizedStem(source, language),
+    stem: variant(Number(qlId.slice(-3)), source.hiddenState, language, "") ?? localizedStem(source, language),
     options,
     canonicalAnswer,
     verifierAnswer: canonicalAnswer,
-    ...(localizedRepresentation(source, language) ? { representationPayload: localizedRepresentation(source, language)! } : {}),
+    representationPayload: localizedRepresentation(source, language),
     explanation: localizedExplanation(source, language, canonicalAnswer),
     lifecycle: Object.freeze({
       ...source.lifecycle,

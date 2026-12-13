@@ -222,3 +222,45 @@ test("HCF, LCM and division alternatives reach the paper in all three languages"
     }
   }
 });
+
+test("Exam forms keep factor counts and both three-stage division targets aligned", async () => {
+  for (const language of languages) {
+    for (const [id, seed, answer, working] of [
+      ["046", "i", "12", "72 ="],
+      ["120", "d", "4832", "3 × (5 × 23 + 0) + 0"],
+      ["120", "g", "5", "2 × (4 × q + 0) + 1"],
+    ] as const) {
+      const batch = await generate({questionLanguageId: "NUM-QL-" + id, language,
+        count: 1, seed, examProfile: "SSC_CGL_TIER_I"});
+      const q = batch!.questions[0] as Record<string, any>;
+      assert.equal(q.answer, answer);
+      assert.equal(q.options[q.correctIndex], answer);
+      assert.ok(q.explanation.includes(working), q.explanation);
+      if (id === "046") assert.match(q.stem, /72/);
+      else assert.match(q.stem, seed === "d" ? /14, 3 .+ 5/ : /3, 2 .+ 4/);
+    }
+  }
+});
+
+test("Prime checks and perfect-power intervals stay manageable in every language", async () => {
+  for (const language of languages) {
+    for (const seed of ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j"]) {
+      for (const id of ["022", "039", "138", "141", "232"]) {
+        const batch = await generate({questionLanguageId: "NUM-QL-" + id, language,
+          count: 1, seed, examProfile: "SSC_CGL_TIER_I"});
+        const q = batch!.questions[0] as Record<string, any>;
+        const s = q.sourceMathematicalState;
+        assert.doesNotMatch(q.stem + q.explanation, /NaN|undefined|\[object Object\]/);
+        assert.ok(q.richExplanation.stepByStep.length);
+        if (id === "022") assert.ok(s.upper < 250);
+        if (id === "039") assert.ok(s.third < 250);
+        if (id === "232") {
+          assert.ok(Number(s.high) > 10000 && Number(s.high) < 50000);
+          let count = 0;
+          for (let i = 1; i ** s.k <= Number(s.high); i++) if (i ** s.k >= Number(s.low)) count++;
+          assert.equal(Number(q.answer), count);
+        }
+      }
+    }
+  }
+});

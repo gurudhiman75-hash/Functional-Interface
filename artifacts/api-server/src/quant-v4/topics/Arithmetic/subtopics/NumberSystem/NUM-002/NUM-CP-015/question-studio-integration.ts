@@ -1,3 +1,4 @@
+import { variant } from "../../more-stems";
 import { createHash } from "node:crypto";
 
 /**
@@ -145,7 +146,8 @@ export function numCp015Generate(ql: Ql, seed: number, language: Lang): Built {
 
 export function buildNumCp015Package(ql: Ql, language: Lang, seedText: string) {
   const seed = seedOf(seedText);
-  const b = numCp015Generate(ql, seed, language);
+  const raw = numCp015Generate(ql, seed, language);
+  const b = { ...raw, stem: variant(Number(ql.slice(-3)), raw.state, language, raw.stem) ?? raw.stem };
   const ans = String(b.answer);
   const pool: string[] = [ans]; for (const d of b.distractors) { const s = String(d); if (!pool.includes(s) && /^-?\d+$/.test(s) && Number(s) >= 0) pool.push(s); }
   for (let bump = 1; pool.length < 4; bump++) { const s = String(Number(b.answer) + bump * 3); if (!pool.includes(s)) pool.push(s); }

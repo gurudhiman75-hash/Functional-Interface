@@ -1,3 +1,4 @@
+import { variant } from "../../more-stems";
 import {
   NUM_CP014_PERMANENT_ALLOCATION,
   type NumCp014PermanentAuthorityId,
@@ -126,7 +127,7 @@ function normalizeComponentEngines(source: any): readonly string[] {
     .filter((value) => typeof value === "string" && value.length > 0)
     .map(String);
   const engines = direct.length > 0 ? direct : fromWave02.length > 0 ? fromWave02 : fromWave01;
-  const unique = [...new Set(engines)];
+  const unique = [...new Set<string>(engines)];
   if (unique.length < 2) {
     throw new Error(`${source.temporaryPrototypeId}: synthesis component-engine evidence is incomplete.`);
   }
@@ -176,7 +177,7 @@ export function generateNumCp014Permanent(
     sourceAnswerSemantic: projection.answerSemantic,
     representation,
     ...(source.representationPayload ? { representationPayload: source.representationPayload } : {}),
-    stem: String(source.stem),
+    stem: variant(Number(qlId.slice(-3)), source.hiddenState, "en", String(source.stem)) ?? String(source.stem),
     options: normalizedOptions.options,
     correctIndex: normalizedOptions.correctIndex,
     canonicalAnswer: String(source.canonicalAnswer),

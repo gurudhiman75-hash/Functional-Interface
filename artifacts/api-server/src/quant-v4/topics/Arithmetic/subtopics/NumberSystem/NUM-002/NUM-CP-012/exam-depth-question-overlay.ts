@@ -291,8 +291,8 @@ export function applyNumCp012ExamDepthOverlay<T extends OverlayInput>(input: T, 
 
   if (prototype === "NUM-CP012-PROT-007") {
     const k = num(s, "k");
-    const first = scaledRoot(input.seed + 3, k);
-    const span = BigInt(18 + (input.seed % 17));
+    const first = BigInt(k === 2 ? 98 + (input.seed % 34) : 19 + (input.seed % 7));
+    const span = BigInt(3 + (input.seed % (k === 2 ? 14 : 8)));
     const last = first + span;
     const previous = pow(first - 1n, k);
     const firstPower = pow(first, k);
