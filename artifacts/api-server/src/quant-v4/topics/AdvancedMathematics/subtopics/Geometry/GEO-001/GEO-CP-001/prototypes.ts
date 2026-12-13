@@ -37,12 +37,19 @@ function variantIndex(seed: string, length: number): number {
   return (hash >>> 0) % length;
 }
 
+// Draw the displayed rays at the actual given angle, including obtuse cases.
+function givenRayOffset(given: number) {
+  const radians = given * Math.PI / 180;
+  return { x: 70 * Math.cos(radians), y: 70 * Math.sin(radians) };
+}
+
 function verticalDiagram(given: number): GeoDiagramModel {
+  const offset = givenRayOffset(given);
   return {
     points: [
       { id: "A", label: "A", x: 20, y: 70 }, { id: "O", label: "O", x: 90, y: 70 },
-      { id: "C", label: "C", x: 160, y: 70 }, { id: "B", label: "B", x: 20, y: 140 },
-      { id: "D", label: "D", x: 160, y: 0 },
+      { id: "C", label: "C", x: 160, y: 70 }, { id: "B", label: "B", x: 90 - offset.x, y: 70 + offset.y },
+      { id: "D", label: "D", x: 90 + offset.x, y: 70 - offset.y },
     ],
     segments: [
       { id: "AC", fromPointId: "A", toPointId: "C" },
@@ -59,10 +66,11 @@ function verticalDiagram(given: number): GeoDiagramModel {
 }
 
 function linearPairDiagram(given: number): GeoDiagramModel {
+  const offset = givenRayOffset(given);
   return {
     points: [
       { id: "A", label: "A", x: 20, y: 70 }, { id: "O", label: "O", x: 90, y: 70 },
-      { id: "C", label: "C", x: 160, y: 70 }, { id: "B", label: "B", x: 20, y: 140 },
+      { id: "C", label: "C", x: 160, y: 70 }, { id: "B", label: "B", x: 90 - offset.x, y: 70 + offset.y },
     ],
     segments: [
       { id: "AC", fromPointId: "A", toPointId: "C" },
