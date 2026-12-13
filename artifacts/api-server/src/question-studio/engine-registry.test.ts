@@ -522,7 +522,7 @@ for (const row of languageRows) {
   console.log("QS_MULTILINGUAL_PACKAGE", JSON.stringify(row));
 }
 
-assert.deepEqual(packages.find((pkg) => pkg.packageId === "RNK-001")?.supportedLanguages, ["en"], "RNK-001 localization candidates are not approved runtime languages");
+assert.deepEqual(packages.find((pkg) => pkg.packageId === "RNK-001")?.supportedLanguages, ["en", "hi", "pa"], "RNK-001 serves English, Hindi and Punjabi through its exam layer");
 // Offline, bounded multilingual generation probes across the four engines.
 // Declaration coverage is reported separately; these probes do not certify
 // every checkpoint or editorial quality.

@@ -155,6 +155,7 @@ import {
   generateRnk001QuestionStudioBatch,
   isRnk001QuestionStudioRequest,
 } from "../../reasoning-v1/topics/Ranking-and-Order/RNK-001/question-studio-integration";
+import { RNK_002_QUESTION_STUDIO_PACKAGE, generateRnk002QuestionStudioBatch, isRnk002QuestionStudioRequest } from "../../reasoning-v1/topics/Ranking-and-Order/RNK-002/question-studio-integration";
 
 export const OPS001_QUESTION_STUDIO_PACKAGE_ID_V1 = "OPS-001" as const;
 export const OPS001_QUESTION_STUDIO_RUNTIME_MODE_V1 = "review-only" as const;
@@ -569,6 +570,7 @@ export const reasoningV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
       SEA_004_QUESTION_STUDIO_PACKAGE,
       DM001_STANDARD_REVIEW_ONLY_PACKAGE_V1,
       RNK001_STANDARD_REVIEW_ONLY_PACKAGE_V1,
+      RNK_002_QUESTION_STUDIO_PACKAGE,
       MIS_001_QUESTION_STUDIO_PACKAGE,
       WFM001_STANDARD_REVIEW_ONLY_PACKAGE_V1,
       WFM_002_QUESTION_STUDIO_PACKAGE,
@@ -659,6 +661,10 @@ export const reasoningV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
     }
     if (isDm001QuestionStudioRequest(request)) {
       return generateDm001QuestionStudioBatch(request);
+    }
+    // RNK-002 must be checked before RNK-001, which claims every RNK-QL / RNK-CP selector and the topic.
+    if (isRnk002QuestionStudioRequest(request)) {
+      return generateRnk002QuestionStudioBatch(request);
     }
     if (isRnk001QuestionStudioRequest(request)) {
       const source = await generateRnk001QuestionStudioBatch(request);

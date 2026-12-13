@@ -8,6 +8,24 @@ Canonical root: `artifacts/api-server/src/reasoning-v1/topics/Ranking-and-Order/
 
 This is an **English content freeze with technically complete Hindi/Punjabi review candidates**, not a multilingual/product release freeze. The English source-backed Question Studio review route is now registered; Hindi/Punjabi product approval, Question Bank release, test eligibility and public publication remain locked.
 
+## Exam layer (Dec 2026)
+
+Every question served by Question Studio now goes through `exam-v1/` in English, Hindi or Punjabi.
+The frozen runtimes still choose the numbers, names and correct answer; the exam layer:
+
+- works the answer out again from the printed statements (its own position solver for CP-001..003,
+  an order solver with ties for CP-004..006, and the ratio arithmetic for CP-007) and is used only when
+  it lands on the frozen correct option;
+- prints every statement in the question (CP-005/006 used to hide them), keeps the direction of each
+  comparison as given, and gives short step-by-step explanations that end with `Answer: …`;
+- writes Hindi and Punjabi on their own, with no English words, gendered verbs and natural group names
+  (boys and girls, science and arts students, candidates from Punjab and Haryana, and so on).
+
+`rnk-001-exam-v1.test.ts` re-solves all 4,112 frozen instances in all three languages.
+The new exam types (class strength with failed or absent students, a person midway between two others,
+and two people interchanging places) live in `../RNK-002/` as `RNK-QL-043..045`, so the 42 frozen
+identities here are unchanged.
+
 ## Authority order
 
 1. `../../../REASONING-V1-MASTER-BLUEPRINT.md`;
