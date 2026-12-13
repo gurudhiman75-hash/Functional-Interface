@@ -32,6 +32,7 @@ import {
   RNK_CP007_PERMANENT_QL_ID,
   buildRnkCp007PermanentRuntime,
 } from "./RNK-CP-007/cp007-permanent-runtime-v1";
+import { applyRnkExamV1, type Lang as RnkLanguage } from "./exam-v1";
 
 export const RNK001_QUESTION_STUDIO_PACKAGE_ID_V1 = "RNK-001" as const;
 export const RNK001_QUESTION_STUDIO_RUNTIME_MODE_V1 = "review-only" as const;
@@ -89,14 +90,10 @@ function normalizeCount(value: number | undefined): number {
   return value;
 }
 
-function normalizeLanguage(value: QuestionStudioGenerationRequest["language"]): "en" {
+function normalizeLanguage(value: QuestionStudioGenerationRequest["language"]): RnkLanguage {
   const language = value ?? "en";
-  if (language !== "en") {
-    throw new Error(
-      "RNK-001 Question Studio activation is English-only until Hindi/Punjabi human product review is frozen.",
-    );
-  }
-  return "en";
+  if (language === "en" || language === "hi" || language === "pa") return language;
+  throw new Error(`RNK-001 supports English, Hindi and Punjabi; received ${String(value)}`);
 }
 
 function normalizeDifficulty(value: unknown): RnkDifficulty | undefined {
@@ -280,50 +277,23 @@ function correctIndexFor(question: SourceQuestion, options: readonly string[]): 
   throw new Error("RNK-001 source runtime emitted a question without a resolvable correct option.");
 }
 
-function explanationText(question: SourceQuestion): string {
-  const values: string[] = [];
-  const add = (value: unknown): void => {
-    if (typeof value === "string" || typeof value === "number") {
-      const rendered = String(value).trim();
-      if (rendered) values.push(rendered);
-      return;
-    }
-    if (Array.isArray(value)) {
-      value.forEach(add);
-      return;
-    }
-    if (!value || typeof value !== "object") return;
-    const record = value as Record<string, unknown>;
-    for (const key of [
-      "mentalPicture",
-      "given",
-      "keyRule",
-      "ruleStatement",
-      "lines",
-      "steps",
-      "stepByStepSolution",
-      "resultLine",
-      "conclusion",
-      "examSpeedShortcut",
-    ]) {
-      if (record[key] != null) add(record[key]);
-    }
-  };
-
-  add(question.visibleExplanation);
-  add(question.explanation);
-  return [...new Set(values)].join("\n\n");
-}
-
 function resolveInstance(
   preferredQl: string,
   pool: readonly string[],
   baseSeed: string,
   index: number,
   requestedDifficulty: RnkDifficulty | undefined,
+  language: RnkLanguage,
 ) {
+  const write = (qlId: string, generated: SourceQuestion) => {
+    try {
+      return applyRnkExamV1(qlId, generated, language);
+    } catch {
+      return undefined;
+    }
+  };
   const candidates = [preferredQl, ...pool.filter((qlId) => qlId !== preferredQl)];
-  const attemptLimit = requestedDifficulty ? 180 : 1;
+  const attemptLimit = requestedDifficulty ? 180 : 12;
 
   for (const qlId of candidates) {
     const checkpointId = cpForQl(qlId);
@@ -338,8 +308,12 @@ function resolveInstance(
       if (!runtime.length) continue;
       const itemSeed = `${baseSeed}:${qlId}:${index}:frozen-runtime`;
       const numericSeed = hash(itemSeed);
-      const generated = runtime[numericSeed % runtime.length]!;
-      return { qlId, generated, itemSeed, numericSeed, attempt: 0 };
+      for (let attempt = 0; attempt < runtime.length; attempt += 1) {
+        const generated = runtime[(numericSeed + attempt) % runtime.length]!;
+        const exam = write(qlId, generated);
+        if (exam) return { qlId, generated, exam, itemSeed, numericSeed, attempt };
+      }
+      continue;
     }
 
     for (let attempt = 0; attempt < attemptLimit; attempt += 1) {
@@ -350,7 +324,8 @@ function resolveInstance(
         const difficulty = normalizedDifficulty(generated.difficulty);
         if (!difficulty) continue;
         if (!requestedDifficulty || difficulty === requestedDifficulty) {
-          return { qlId, generated, itemSeed, numericSeed, attempt };
+          const exam = write(qlId, generated);
+          if (exam) return { qlId, generated, exam, itemSeed, numericSeed, attempt };
         }
       } catch {
         continue;
@@ -405,7 +380,7 @@ export const RNK001_STANDARD_REVIEW_ONLY_PACKAGE_V1: QuestionStudioPackageDefini
   label: "Reasoning · Ranking and Order · RNK-001",
   enabled: true,
   cpIds: [...CP_IDS],
-  supportedLanguages: ["en"],
+  supportedLanguages: ["en", "hi", "pa"],
   supportedDifficulties: ["Easy", "Medium", "Hard"],
   difficultyFilterSupported: true,
   runtimeMode: RNK001_QUESTION_STUDIO_RUNTIME_MODE_V1,
@@ -433,6 +408,8 @@ export const RNK001_STANDARD_REVIEW_ONLY_PACKAGE_V1: QuestionStudioPackageDefini
     sourceBackedChapterRoute: true,
     englishContentFreeze: true,
     multilingualProductFinalFreeze: false,
+    multilingualRuntime: true,
+    examLayer: "RNK-001-EXAM-V1",
     difficultyCalibrationStatus: "FROZEN_SOURCE_INSTANCE_LABEL",
     reviewOnly: true,
   },
@@ -460,12 +437,13 @@ export async function generateRnk001QuestionStudioBatch(
 
   for (let index = 0; index < count; index += 1) {
     const preferredQl = pool[(start + index) % pool.length]!;
-    const { qlId, generated, itemSeed, numericSeed, attempt } = resolveInstance(
+    const { qlId, generated, exam, itemSeed, numericSeed, attempt } = resolveInstance(
       preferredQl,
       pool,
       baseSeed,
       index,
       requestedDifficulty,
+      language,
     );
 
     const checkpointId = cpForQl(qlId);
@@ -475,15 +453,19 @@ export async function generateRnk001QuestionStudioBatch(
     }
     const difficulty = displayDifficulty(sourceDifficulty);
     const optionRecords = Array.isArray(generated.options) ? generated.options : [];
-    const options = optionRecords.map(optionText);
-    if (options.length < 2) {
+    const frozenOptions = optionRecords.map(optionText);
+    if (frozenOptions.length < 2) {
       throw new Error(`${qlId} emitted fewer than two answer options.`);
     }
-    const correctIndex = correctIndexFor(generated, options);
-    const answer = generated.answer ?? options[correctIndex]!;
-    const stem = String(generated.stem ?? generated.text ?? "").trim();
+    if (correctIndexFor(generated, frozenOptions) !== exam.correctIndex) {
+      throw new Error(`${qlId} exam layer disagrees with the frozen answer.`);
+    }
+    const options = [...exam.options];
+    const correctIndex = exam.correctIndex;
+    const answer = options[correctIndex]!;
+    const stem = exam.stem;
     if (!stem) throw new Error(`${qlId} emitted an empty learner stem.`);
-    const questionId = `RNK-001:${qlId}:${numericSeed}:en`;
+    const questionId = `RNK-001:${qlId}:${numericSeed}:${language}`;
 
     questions.push({
       ...lifecycle,
@@ -499,17 +481,18 @@ export async function generateRnk001QuestionStudioBatch(
       topic: "Ranking and Order",
       subtopic: "Ranking and Order",
       language,
-      locale: "en-IN",
+      locale: language === "hi" ? "hi-IN" : language === "pa" ? "pa-IN" : "en-IN",
       stem,
       text: stem,
       options,
-      optionRecords,
+      sourceOptionRecords: optionRecords,
       correctIndex,
       correct: correctIndex,
       answer,
       canonicalAnswer: options[correctIndex]!,
-      explanation: explanationText(generated),
-      packageExplanation: generated.explanation ?? generated.visibleExplanation ?? null,
+      explanation: exam.explanation,
+      explanationSteps: [...exam.steps],
+      frozenSourceAnswer: frozenOptions[correctIndex]!,
       difficulty,
       difficultyLabel: difficulty,
       requestedDifficulty: request.difficulty ?? null,

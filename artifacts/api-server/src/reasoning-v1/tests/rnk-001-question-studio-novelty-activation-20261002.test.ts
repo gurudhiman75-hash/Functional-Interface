@@ -7,7 +7,7 @@ const rnk = packages.find((entry) => entry.packageId === "RNK-001");
 
 assert.ok(rnk, "RNK-001 must be registered in the multi-engine Reasoning Question Studio adapter.");
 assert.equal(rnk.enabled, true);
-assert.deepEqual(rnk.supportedLanguages, ["en"]);
+assert.deepEqual(rnk.supportedLanguages, ["en", "hi", "pa"]);
 assert.deepEqual(rnk.supportedDifficulties, ["Easy", "Medium", "Hard"]);
 assert.deepEqual(rnk.cpIds, [
   "RNK-CP-001",
@@ -89,16 +89,21 @@ assert.equal(
 );
 assert.ok(scoped.questions.every((question) => question.cpId === "RNK-CP-004"));
 
-await assert.rejects(
-  () => reasoningV1QuestionStudioAdapter.generate({
-    engineId: "reasoning-v1",
-    packageId: "RNK-001",
-    language: "hi",
-    difficulty: "Medium",
-    count: 1,
-  }),
-  /English-only/u,
+// Hindi batches are written by the exam layer and never mixed with English novelty questions.
+const hindi = await reasoningV1QuestionStudioAdapter.generate({
+  engineId: "reasoning-v1",
+  packageId: "RNK-001",
+  language: "hi",
+  difficulty: "Medium",
+  count: 3,
+  seed: "rnk-hindi-proof",
+});
+assert.equal(hindi.questions.length, 3);
+assert.equal(
+  (hindi.generationContext?.noveltyMix as any)?.blockedReason,
+  "SUPPORTED_LANGUAGE_NOT_REVIEWED_FOR_NOVELTY",
 );
+assert.ok(hindi.questions.every((question) => question.language === "hi"));
 
 console.log(JSON.stringify({
   status: "PASS_RNK_001_QUESTION_STUDIO_NOVELTY_ACTIVATION_20261002",
@@ -107,5 +112,5 @@ console.log(JSON.stringify({
   controlledNovelCount: novel.length,
   sourceBackedCount: sourceBacked.length,
   explicitCpScopeProtected: true,
-  englishOnlyActivation: true,
+  hindiPunjabiServedWithoutNovelty: true,
 }, null, 2));
