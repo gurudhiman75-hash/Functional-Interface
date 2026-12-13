@@ -20,9 +20,15 @@ const tasks = new Set<string>(),
   domains = new Set<string>();
 let checked = 0,
   ratioCases = 0;
-// DI-005 pies are written natively in each language, so their Hindi and Punjabi
-// versions come from the generator itself rather than from the shared translator.
-const NATIVE_DI005 = new Set<unknown>([generateDi005FullyVisibleSet, generateDi005DonutSet, generateDi005ComparativePieSet]);
+// DI-005 pies and DI-006 Mains caselets are written natively in each language, so
+// their Hindi and Punjabi versions come from the generator itself rather than
+// from the shared translator.
+const NATIVE_DI005 = new Set<unknown>([
+  generateDi005FullyVisibleSet,
+  generateDi005DonutSet,
+  generateDi005ComparativePieSet,
+  generateDi006AdvancedCaseletSet,
+]);
 const generators: Array<(input: { seed: string; language?: "en" | "hi" | "pa" }) => any> = [
   generateDi005FullyVisibleSet,
   generateDi005DonutSet,
@@ -40,9 +46,8 @@ for (const generate of generators)
       const [a, b, c, d, e] = source.resolvedValues;
       // The learner facts now determine k = total/20 and every category uniquely.
       assert(
-        source.stimulus.learnerText.includes(
-          `${source.stimulus.categories[4]} had twice as many as ${source.stimulus.categories[0]}`,
-        ),
+        /is twice that/.test(source.stimulus.learnerText) &&
+          source.stimulus.categories.every((name: string) => source.stimulus.learnerText.includes(name)),
       );
       const k = source.stimulus.totalValue / 20;
       assert.deepEqual([a, b, c, d, e], [3 * k, 4 * k, 5 * k, 2 * k, 6 * k]);
@@ -79,7 +84,7 @@ for (const generate of generators)
       }
       const s = native.stimulus;
       if (s?.topology === "RATIO_NETWORK")
-        assert(s.learnerText.includes(language === "hi" ? "दोगुना" : "ਦੁੱਗਣਾ"));
+        assert(s.learnerText.includes(language === "hi" ? "दोगुनी" : "ਦੁੱਗਣੀ"));
       if (["FULLY_VISIBLE_PIE_V1", "RING_DONUT_V1"].includes(source.mode)) {
         const svg = renderDi005DonutSvg(s);
         assert(!/>Total</.test(svg));
