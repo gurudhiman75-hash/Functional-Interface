@@ -2,8 +2,10 @@ import assert from "node:assert/strict";
 
 import { reasoningV1QuestionStudioAdapter } from "../../../../question-studio/engines/reasoning-v1-adapter";
 import {
+  INE_001_CHECKPOINT_IDS,
   INE_001_CONTENT_CLOSURE,
   INE_001_PERMANENT_QL_IDS,
+  INE_001_QL_AUTHORITIES,
 } from "./ine-001-authority";
 import {
   INE_001_QUESTION_STUDIO_PACKAGE,
@@ -11,14 +13,21 @@ import {
 } from "./question-studio-integration";
 import { generateIne001Question } from "./ine-001-runtime";
 
-assert.equal(INE_001_CONTENT_CLOSURE.permanentQlCount, 4);
+assert.equal(INE_001_CONTENT_CLOSURE.permanentQlCount, 10);
 assert.deepEqual([...INE_001_PERMANENT_QL_IDS], [
   "INE-QL-001",
   "INE-QL-002",
   "INE-QL-003",
   "INE-QL-004",
+  "INE-QL-005",
+  "INE-QL-006",
+  "INE-QL-007",
+  "INE-QL-008",
+  "INE-QL-009",
+  "INE-QL-010",
 ]);
-assert.equal(INE_001_CONTENT_CLOSURE.nextAvailablePermanentQl, "INE-QL-005");
+assert.deepEqual([...INE_001_CHECKPOINT_IDS], ["INE-CP-001", "INE-CP-002", "INE-CP-003", "INE-CP-004", "INE-CP-005"]);
+assert.equal(INE_001_CONTENT_CLOSURE.nextAvailablePermanentQl, "INE-QL-011");
 assert.equal(INE_001_QUESTION_STUDIO_PACKAGE.questionBankWritable, false);
 assert.equal(INE_001_QUESTION_STUDIO_PACKAGE.testEligible, false);
 assert.equal(INE_001_QUESTION_STUDIO_PACKAGE.mockTestEligible, false);
@@ -44,7 +53,7 @@ for (const qlId of INE_001_PERMANENT_QL_IDS) {
       const second = generateIne001Question(qlId, seed, language);
       assert.deepEqual(first, second, qlId + ": generation must be deterministic.");
       assert.equal(first.qlId, qlId);
-      assert.ok(first.proof.worldCount > 0);
+      assert.ok(first.proof.checkedRelations > 0);
       assert.equal(first.metadata.solverVerified, true);
       assert.equal(first.metadata.reviewOnly, true);
       assert.ok(first.stem.length > 20);
@@ -52,20 +61,22 @@ for (const qlId of INE_001_PERMANENT_QL_IDS) {
       assert.equal(new Set(first.options).size, first.options.length);
       assert.ok(first.correctIndex >= 0 && first.correctIndex < first.options.length);
       assert.doesNotMatch(first.stem, /Directions:\s*(Study|Consider|Carefully)/i);
+      assert.doesNotMatch([first.stem, ...first.options, first.explanation].join("\n"), /\$/, "no '$' (it renders as LaTeX)");
       difficulties.add(first.difficulty);
-      if (qlId === "INE-QL-003") {
-        assert.equal(first.proof.exhaustiveEitherOr, true);
-        assert.equal(first.correctIndex, 3);
-      }
     }
   }
 }
 
-assert.ok(seenDifficulty.get("INE-QL-001")?.has("Easy"));
-assert.ok(seenDifficulty.get("INE-QL-001")?.has("Medium"));
-for (const qlId of ["INE-QL-002", "INE-QL-003", "INE-QL-004"]) {
-  assert.ok(seenDifficulty.get(qlId)?.has("Medium"), qlId + " needs Medium coverage.");
-  assert.ok(seenDifficulty.get(qlId)?.has("Hard"), qlId + " needs Hard coverage.");
+for (const authority of INE_001_QL_AUTHORITIES) {
+  for (const level of authority.supportedDifficulties) {
+    assert.ok(seenDifficulty.get(authority.qlId)?.has(level), authority.qlId + " needs " + level + " coverage.");
+  }
+}
+
+for (const cp of INE_001_CHECKPOINT_IDS) {
+  const batch = await generateIne001QuestionStudioBatch({ packageId: "INE-001", patternId: cp, language: "hi", count: 4, seed: "cp-" + cp });
+  assert.equal(batch.questions.length, 4, cp + " must generate.");
+  assert.ok(batch.questions.every((q) => q.cpId === cp));
 }
 
 const mixed = await generateIne001QuestionStudioBatch({
@@ -100,7 +111,7 @@ const easy = await reasoningV1QuestionStudioAdapter.generate({
   seed: "ine-easy-adapter-proof",
 });
 assert.equal(easy.questions.length, 3);
-assert.ok(easy.questions.every((q) => q.qlId === "INE-QL-001"));
+assert.ok(easy.questions.every((q) => ["INE-QL-001", "INE-QL-002", "INE-QL-005"].includes(String(q.qlId))));
 assert.ok(easy.questions.every((q) => q.difficulty === "Easy"));
 
 console.log(JSON.stringify({
