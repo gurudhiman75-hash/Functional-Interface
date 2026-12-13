@@ -259,15 +259,24 @@ function remaining(v: Vars) {
   return { q, c, t, total, need, soldAmt, rest, left, price, lines };
 }
 
+
+/** QL-092: describe which statement(s) actually carry the data, so the words match the answer. */
+function dsLines(l: Lang, v: Vars) {
+  const done = (t: unknown) => /(bought|purchase cost)/i.test(String(t)) && /(sold|brought in)/i.test(String(t));
+  const a = done(v.statementOne), b = done(v.statementTwo);
+  if (a && b) return [T(l, `Test the two statements separately. Statement 1 gives the quantity, the cost and the sale already made, and Statement 2 gives the same facts in total form. Each one alone is enough to find the price.`, `दोनों कथनों को अलग-अलग परखें। कथन 1 मात्रा, क्रय मूल्य और हो चुकी बिक्री देता है, और कथन 2 वही बातें कुल राशि के रूप में देता है। इनमें से हर एक अकेला मूल्य निकालने के लिए काफ़ी है।`, `ਦੋਵਾਂ ਕਥਨਾਂ ਨੂੰ ਵੱਖ-ਵੱਖ ਪਰਖੋ। ਕਥਨ 1 ਮਾਤਰਾ, ਖਰੀਦ ਮੁੱਲ ਅਤੇ ਹੋ ਚੁੱਕੀ ਵਿਕਰੀ ਦਿੰਦਾ ਹੈ, ਅਤੇ ਕਥਨ 2 ਉਹੀ ਗੱਲਾਂ ਕੁੱਲ ਰਕਮ ਦੇ ਰੂਪ ਵਿੱਚ ਦਿੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਹਰ ਇੱਕ ਇਕੱਲਾ ਮੁੱਲ ਕੱਢਣ ਲਈ ਕਾਫ਼ੀ ਹੈ।`)];
+  if (a) return [T(l, `Test the two statements separately. Statement 1 gives the quantity, the cost and the sale already made, so it is enough on its own. Statement 2 says nothing useful about the price.`, `दोनों कथनों को अलग-अलग परखें। कथन 1 मात्रा, क्रय मूल्य और हो चुकी बिक्री देता है, इसलिए वह अकेला काफ़ी है। कथन 2 मूल्य के बारे में कुछ काम का नहीं बताता।`, `ਦੋਵਾਂ ਕਥਨਾਂ ਨੂੰ ਵੱਖ-ਵੱਖ ਪਰਖੋ। ਕਥਨ 1 ਮਾਤਰਾ, ਖਰੀਦ ਮੁੱਲ ਅਤੇ ਹੋ ਚੁੱਕੀ ਵਿਕਰੀ ਦਿੰਦਾ ਹੈ, ਇਸ ਲਈ ਉਹ ਇਕੱਲਾ ਕਾਫ਼ੀ ਹੈ। ਕਥਨ 2 ਮੁੱਲ ਬਾਰੇ ਕੋਈ ਕੰਮ ਦੀ ਗੱਲ ਨਹੀਂ ਦੱਸਦਾ।`)];
+  if (b) return [T(l, `Test the two statements separately. Statement 2 gives the total cost and the amount already received, so it is enough on its own. Statement 1 says nothing useful about the price.`, `दोनों कथनों को अलग-अलग परखें। कथन 2 कुल क्रय मूल्य और अब तक मिली राशि देता है, इसलिए वह अकेला काफ़ी है। कथन 1 मूल्य के बारे में कुछ काम का नहीं बताता।`, `ਦੋਵਾਂ ਕਥਨਾਂ ਨੂੰ ਵੱਖ-ਵੱਖ ਪਰਖੋ। ਕਥਨ 2 ਕੁੱਲ ਖਰੀਦ ਮੁੱਲ ਅਤੇ ਹੁਣ ਤੱਕ ਮਿਲੀ ਰਕਮ ਦਿੰਦਾ ਹੈ, ਇਸ ਲਈ ਉਹ ਇਕੱਲਾ ਕਾਫ਼ੀ ਹੈ। ਕਥਨ 1 ਮੁੱਲ ਬਾਰੇ ਕੋਈ ਕੰਮ ਦੀ ਗੱਲ ਨਹੀਂ ਦੱਸਦਾ।`)];
+  return [T(l, `Test the two statements separately. Statement 1 gives only the quantity and the cost; Statement 2 gives only the units already sold and their price. Neither is enough alone, but together they are.`, `दोनों कथनों को अलग-अलग परखें। कथन 1 केवल मात्रा और क्रय मूल्य देता है; कथन 2 केवल बिक चुकी इकाइयाँ और उनका मूल्य देता है। अकेला कोई भी काफ़ी नहीं है, पर दोनों मिलकर काफ़ी हैं।`, `ਦੋਵਾਂ ਕਥਨਾਂ ਨੂੰ ਵੱਖ-ਵੱਖ ਪਰਖੋ। ਕਥਨ 1 ਸਿਰਫ਼ ਮਾਤਰਾ ਅਤੇ ਖਰੀਦ ਮੁੱਲ ਦਿੰਦਾ ਹੈ; ਕਥਨ 2 ਸਿਰਫ਼ ਵਿਕ ਚੁੱਕੀਆਂ ਇਕਾਈਆਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦਾ ਮੁੱਲ ਦਿੰਦਾ ਹੈ। ਇਕੱਲਾ ਕੋਈ ਵੀ ਕਾਫ਼ੀ ਨਹੀਂ, ਪਰ ਦੋਵੇਂ ਮਿਲ ਕੇ ਕਾਫ਼ੀ ਹਨ।`)];
+}
+
 const unsoldPrice: Composer = (i) => {
   const { language: l, variables: v } = i; const r = remaining(v);
   if (!r) return null;
   const [price, approx] = has(v, "statementOne") ? [r.price, false] : snap(i.answer, r.price);
   if (!(has(v, "statementOne") || hasNum(i.answer, price))) return null;
   r.price = price;
-  const ds = has(v, "statementOne")
-    ? [T(l, `Test Statement I and Statement II separately. Statement 1 gives the quantity and cost; statement 2 gives the units already sold and their price. One statement alone cannot fix the price, so both are needed.`, `कथन I और कथन II को अलग-अलग परखें। कथन 1 मात्रा और क्रय मूल्य देता है; कथन 2 बिक चुकी इकाइयाँ और उनका मूल्य देता है। एक अकेला कथन मूल्य तय नहीं कर सकता, इसलिए दोनों चाहिए।`, `ਕਥਨ I ਅਤੇ ਕਥਨ II ਨੂੰ ਵੱਖ-ਵੱਖ ਪਰਖੋ। ਕਥਨ 1 ਮਾਤਰਾ ਅਤੇ ਲਾਗਤ ਦਿੰਦਾ ਹੈ; ਕਥਨ 2 ਵਿਕ ਚੁੱਕੀਆਂ ਇਕਾਈਆਂ ਅਤੇ ਉਹਨਾਂ ਦਾ ਮੁੱਲ ਦਿੰਦਾ ਹੈ। ਇੱਕ ਕਥਨ ਇਕੱਲਾ ਮੁੱਲ ਤੈਅ ਨਹੀਂ ਕਰ ਸਕਦਾ, ਇਸ ਲਈ ਦੋਵੇਂ ਚਾਹੀਦੇ ਹਨ।`)]
-    : [];
+  const ds = has(v, "statementOne") ? dsLines(l, v) : [];
   return fin([
     ...ds,
     [T(l, `Total cost, and the total that must be received for the target:`, `कुल क्रय मूल्य, और लक्ष्य के लिए कुल मिलने वाली राशि:`, `ਕੁੱਲ ਲਾਗਤ, ਅਤੇ ਟੀਚੇ ਲਈ ਕੁੱਲ ਮਿਲਣ ਵਾਲੀ ਰਕਮ:`),T(l, `Begin with the full cost, then the amount the whole stock must earn to hit the target:`, `पूरे माल के क्रय मूल्य से शुरू करें, फिर लक्ष्य पाने के लिए कुल कितना आना चाहिए:`, `ਪੂਰੇ ਮਾਲ ਦੀ ਲਾਗਤ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ, ਫਿਰ ਟੀਚੇ ਲਈ ਕੁੱਲ ਕਿੰਨਾ ਆਉਣਾ ਚਾਹੀਦਾ ਹੈ:`),T(l, `Find what the entire stock costs and what it has to bring in:`, `पूरे माल की लागत और उससे कितना मिलना चाहिए, यह निकालें:`, `ਪੂਰੇ ਮਾਲ ਦੀ ਲਾਗਤ ਅਤੇ ਉਸ ਤੋਂ ਕਿੰਨਾ ਮਿਲਣਾ ਚਾਹੀਦਾ ਹੈ, ਇਹ ਕੱਢੋ:`)][Math.max(0, ["PNL-QL-080", "PNL-QL-081", "PNL-QL-092"].indexOf(i.qlId)) % 3],

@@ -147,7 +147,7 @@ for (let index = 0; index < 96; index += 1) {
   );
   assert.match(
     pkg.explanation.lines.join("\n\n"),
-    /Test Statement I and Statement II separately/,
+    /Test (?:Statement I and Statement II|the two statements) separately/,
   );
   assert.doesNotMatch(
     pkg.explanation.lines.join("\n\n"),

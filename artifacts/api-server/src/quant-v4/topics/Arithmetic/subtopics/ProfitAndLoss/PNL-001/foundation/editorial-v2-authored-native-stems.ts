@@ -734,6 +734,392 @@ export const AUTHORED_NATIVE_STEMS = {
         }
       ],
       "prompt": "चुनिए कि कोई एक कथन पर्याप्त है या दोनों कथन साथ लेने पड़ेंगे।"
+    },
+    "PNL-QL-071": {
+      "contextFamily": "hi:PNL-CP-003:71:इन्वेंटरी प्रबंधन",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक स्टेशनरी थोक विक्रेता नोटबुक के पैकेटों की दो खेपें खरीदता है और हर खेप को अलग भाव पर बेचता है। ब्योरा नीचे दिया है।"
+        },
+        {
+          "type": "table",
+          "caption": "हर खेप की खरीद और बिक्री",
+          "columns": [
+            "लॉट",
+            "मात्रा और क्रय मूल्य",
+            "बिक्री का ब्योरा"
+          ],
+          "rowSource": "lots"
+        }
+      ],
+      "prompt": "उसका कुल लाभ या हानि प्रतिशत कितना है?"
+    },
+    "PNL-QL-072": {
+      "contextFamily": "hi:PNL-CP-003:72:थोक माल",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक फल विक्रेता फलों के दो क्रेट ₹{commonSellingPrice} प्रति क्रेट की समान कीमत पर बेचता है। पहले क्रेट पर {firstRatePercent}% {firstDirection} और दूसरे पर {secondRatePercent}% {secondDirection} होता है।"
+        }
+      ],
+      "prompt": "उसका कुल लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+    },
+    "PNL-QL-073": {
+      "contextFamily": "hi:PNL-CP-003:73:स्टॉक निपटान",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक उपकरण विक्रेता ₹{commonCostPrice} प्रति मशीन की दर से दो छोटी मशीनें खरीदता है। पहली मशीन पर {firstRatePercent}% {firstDirection} और दूसरी पर {secondRatePercent}% {secondDirection} होता है।"
+        }
+      ],
+      "prompt": "उसका कुल लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+    },
+    "PNL-QL-074": {
+      "contextFamily": "hi:PNL-CP-003:74:क्षतिग्रस्त माल वसूली",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक खुदरा विक्रेता ₹{unitCostPrice} प्रति इकाई की दर से {totalQuantity} एक जैसी इकाइयाँ खरीदता है और माल का कुछ हिस्सा नीचे दी गई तालिका के अनुसार बेचता है।"
+        },
+        {
+          "type": "table",
+          "caption": "अब तक बिकी इकाइयाँ",
+          "columns": [
+            "समूह",
+            "मात्रा और क्रय मूल्य",
+            "बिक्री का ब्योरा"
+          ],
+          "rowSource": "soldGroups"
+        },
+        {
+          "type": "paragraph",
+          "content": "शेष {unsoldQuantity} इकाइयाँ ₹{unsoldRecoveryPerUnit} प्रति इकाई पर निकाल दी जाती हैं।"
+        }
+      ],
+      "prompt": "पूरे माल पर उसका कुल लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+    },
+    "PNL-QL-075": {
+      "contextFamily": "hi:PNL-CP-003:75:गोदाम स्टॉक",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक गृहसज्जा विक्रेता ₹{unitCostPrice} प्रति सेट की दर से {totalQuantity} सिरेमिक सेट खरीदता है। {damagedQuantity} सेट टूट जाते हैं और केवल ₹{damagedRecoveryPerUnit} प्रति सेट में बिक पाते हैं।"
+        },
+        {
+          "type": "paragraph",
+          "content": "वह पूरी खरीद पर कुल {targetRatePercent}% {targetDirection} चाहता है।"
+        }
+      ],
+      "prompt": "हर सही सेट किस भाव पर बेचना चाहिए?"
+    },
+    "PNL-QL-076": {
+      "contextFamily": "hi:PNL-CP-003:76:इन्वेंटरी प्रबंधन",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक थोक विक्रेता ₹{unitCostPrice} प्रति इकाई की दर से {paidQuantity} इकाइयों का भुगतान करता है और व्यापार ऑफ़र में {freeQuantity} इकाइयाँ मुफ़्त पाता है।"
+        },
+        {
+          "type": "paragraph",
+          "content": "सभी इकाइयाँ ₹{unitSellingPrice} प्रति इकाई की दर से बेची जाती हैं।"
+        }
+      ],
+      "prompt": "उसका कुल लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+    },
+    "PNL-QL-077": {
+      "contextFamily": "hi:PNL-CP-003:77:थोक माल",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक पुस्तक वितरक अपना माल दो समूहों में बेचता है, जैसा नीचे दिखाया गया है।"
+        },
+        {
+          "type": "table",
+          "caption": "दो समूहों में बिका माल",
+          "columns": [
+            "समूह",
+            "मात्रा और क्रय मूल्य",
+            "बिक्री का ब्योरा"
+          ],
+          "rowSource": "groups"
+        }
+      ],
+      "prompt": "उसका कुल लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+    },
+    "PNL-QL-078": {
+      "contextFamily": "hi:PNL-CP-003:78:स्टॉक निपटान",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक डेयरी विक्रेता अपने माल का कुछ हिस्सा नीचे दिखाए अनुसार बेच चुका है।"
+        },
+        {
+          "type": "table",
+          "caption": "माल का बिका हुआ हिस्सा",
+          "columns": [
+            "समूह",
+            "मात्रा और क्रय मूल्य",
+            "बिक्री का ब्योरा"
+          ],
+          "rowSource": "knownGroups"
+        },
+        {
+          "type": "paragraph",
+          "content": "शेष {unknownQuantity} इकाइयों की लागत ₹{unknownUnitCostPrice} प्रति इकाई है और इन्हें कुछ प्रतिशत {unknownDirection} पर बेचना है।"
+        }
+      ],
+      "prompt": "पूरे माल पर कुल {targetRatePercent}% {targetDirection} पाने के लिए शेष इकाइयाँ कितने प्रतिशत {unknownDirection} पर बेचनी होंगी?"
+    },
+    "PNL-QL-079": {
+      "contextFamily": "hi:PNL-CP-003:79:क्षतिग्रस्त माल वसूली",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक पुर्ज़े विक्रेता ने अपने माल का कुछ हिस्सा नीचे दिखाए अनुसार बेचा है।"
+        },
+        {
+          "type": "table",
+          "caption": "बिका हुआ माल",
+          "columns": [
+            "समूह",
+            "मात्रा और क्रय मूल्य",
+            "बिक्री का ब्योरा"
+          ],
+          "rowSource": "fixedGroups"
+        },
+        {
+          "type": "paragraph",
+          "content": "वह ₹{unknownUnitCostPrice} प्रति इकाई की दर से कुछ और इकाइयाँ खरीदकर उन्हें {unknownRatePercent}% {unknownDirection} पर बेचता है।"
+        }
+      ],
+      "prompt": "कुल {targetRatePercent}% {targetDirection} पाने के लिए उसे कितनी और इकाइयाँ खरीदकर बेचनी होंगी?"
+    },
+    "PNL-QL-080": {
+      "contextFamily": "hi:PNL-CP-003:80:गोदाम स्टॉक",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक दुकानदार ₹{unitCostPrice} प्रति इकाई की दर से {totalQuantity} इकाइयाँ खरीदता है। वह माल का कुछ हिस्सा नीचे दिखाए अनुसार बेच चुका है।"
+        },
+        {
+          "type": "table",
+          "caption": "अब तक बिका माल",
+          "columns": [
+            "समूह",
+            "मात्रा और क्रय मूल्य",
+            "बिक्री का ब्योरा"
+          ],
+          "rowSource": "soldGroups"
+        }
+      ],
+      "prompt": "पूरे माल पर कुल {targetRatePercent}% {targetDirection} पाने के लिए उसे शेष माल प्रति इकाई किस भाव पर बेचना चाहिए?"
+    },
+    "PNL-QL-081": {
+      "contextFamily": "hi:PNL-CP-003:81:इन्वेंटरी प्रबंधन",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक टाइल विक्रेता ₹{unitCostPrice} प्रति डिब्बा की दर से टाइलों के {totalQuantity} डिब्बे खरीदता है। वह माल का कुछ हिस्सा नीचे दिखाए अनुसार बेच चुका है।"
+        },
+        {
+          "type": "table",
+          "caption": "अब तक बिका माल",
+          "columns": [
+            "समूह",
+            "मात्रा और क्रय मूल्य",
+            "बिक्री का ब्योरा"
+          ],
+          "rowSource": "soldGroups"
+        }
+      ],
+      "prompt": "कुल {targetRatePercent}% {targetDirection} पाने के लिए उसे शेष डिब्बे कितने प्रतिशत लाभ या हानि पर बेचने चाहिए?"
+    },
+    "PNL-QL-082": {
+      "contextFamily": "hi:PNL-CP-003:82:थोक माल",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक फल व्यापारी ₹{unitCostPrice} प्रति क्रेट की दर से {totalQuantity} क्रेट फल खरीदता है। {goodQuantity} क्रेट ₹{goodUnitSellingPrice} प्रति क्रेट बिक जाते हैं और शेष {spoiledQuantity} क्रेट खराब हो जाते हैं।"
+        },
+        {
+          "type": "paragraph",
+          "content": "वह पूरी खरीद पर कुल {targetRatePercent}% {targetDirection} चाहता है।"
+        }
+      ],
+      "prompt": "हर खराब क्रेट से उसे कितनी राशि वसूलनी होगी?"
+    },
+    "PNL-QL-083": {
+      "contextFamily": "hi:PNL-CP-003:83:स्टॉक निपटान",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक दुकानदार दो वस्तुएँ समान विक्रय मूल्य पर बेचता है। एक पर उसे {ratePercent}% लाभ और दूसरी पर {ratePercent}% हानि होती है।"
+        }
+      ],
+      "prompt": "उसकी कुल हानि प्रतिशत ज्ञात कीजिए।"
+    },
+    "PNL-QL-084": {
+      "contextFamily": "hi:PNL-CP-003:84:क्षतिग्रस्त माल वसूली",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक व्यापारी दो इलेक्ट्रॉनिक वस्तुएँ समान राशि में बेचता है। पहली पर उसे {knownRatePercent}% {knownDirection} होता है। दूसरी पर {unknownDirection} होना चाहिए, ताकि दोनों बिक्री मिलाकर कुल {targetRatePercent}% {targetDirection} हो।"
+        }
+      ],
+      "prompt": "दूसरी वस्तु पर आवश्यक प्रतिशत ज्ञात कीजिए।"
+    },
+    "PNL-QL-085": {
+      "contextFamily": "hi:PNL-CP-003:85:गोदाम स्टॉक",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक व्यापारी के पूरे माल का कुल क्रय मूल्य ₹{totalCostPrice} है।"
+        }
+      ],
+      "prompt": "यदि वह पूरा माल {ratePercent}% {direction} पर बेचे, तो कुल विक्रय मूल्य कितना होगा?"
+    },
+    "PNL-QL-086": {
+      "contextFamily": "hi:PNL-CP-003:86:इन्वेंटरी प्रबंधन",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक व्यापारी अपना पूरा माल कुल ₹{totalSellingPrice} में बेचता है और उसे {ratePercent}% {direction} होता है।"
+        }
+      ],
+      "prompt": "माल का कुल क्रय मूल्य कितना था?"
+    },
+    "PNL-QL-087": {
+      "contextFamily": "hi:PNL-CP-003:87:थोक माल",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक व्यापारी के माल की कुल लागत ₹{totalCostPrice} है और उसे उस लागत का {recoveredFraction} भाग वसूल होता है।"
+        }
+      ],
+      "prompt": "उसका कुल लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+    },
+    "PNL-QL-088": {
+      "contextFamily": "hi:PNL-CP-003:88:स्टॉक निपटान",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक दुकानदार अपना माल समूहों में दर्ज करता है। हर समूह की मात्रा, प्रति इकाई क्रय मूल्य और बिक्री का ढंग नीचे दिया है।"
+        },
+        {
+          "type": "table",
+          "caption": "समूह के अनुसार माल",
+          "columns": [
+            "समूह",
+            "मात्रा और क्रय मूल्य",
+            "बिक्री का ब्योरा"
+          ],
+          "rowSource": "inventoryTable"
+        }
+      ],
+      "prompt": "उसका कुल लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+    },
+    "PNL-QL-089": {
+      "contextFamily": "hi:PNL-CP-003:89:क्षतिग्रस्त माल वसूली",
+      "blocks": [
+        {
+          "type": "caselet",
+          "title": "माल की निकासी",
+          "paragraphSource": "caseletData"
+        }
+      ],
+      "prompt": "व्यापारी का पूरे माल पर कुल लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+    },
+    "PNL-QL-090": {
+      "contextFamily": "hi:PNL-CP-003:90:गोदाम स्टॉक",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक दुकानदार दो वस्तुएँ समान मूल्य पर बेचता है, एक पर {ratePercent}% लाभ और दूसरी पर {ratePercent}% हानि।"
+        },
+        {
+          "type": "statements",
+          "lead": "निम्नलिखित कथनों पर विचार कीजिए:",
+          "statements": [
+            "बराबर लाभ और हानि प्रतिशत एक-दूसरे को पूरी तरह रद्द कर देते हैं।",
+            "दोनों वस्तुओं के क्रय मूल्य अलग-अलग होने के कारण कुल मिलाकर हानि होती है।"
+          ]
+        }
+      ],
+      "prompt": "कुल परिणाम के बारे में सही कथन चुनिए।"
+    },
+    "PNL-QL-091": {
+      "contextFamily": "hi:PNL-CP-003:91:इन्वेंटरी प्रबंधन",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक व्यापारी अपने माल का कुछ हिस्सा नीचे दिखाए अनुसार बेचता है।"
+        },
+        {
+          "type": "table",
+          "caption": "माल का बिका हुआ हिस्सा",
+          "columns": [
+            "समूह",
+            "मात्रा और क्रय मूल्य",
+            "बिक्री का ब्योरा"
+          ],
+          "rowSource": "knownGroups"
+        },
+        {
+          "type": "paragraph",
+          "content": "शेष {unknownQuantity} इकाइयों की लागत ₹{unknownUnitCostPrice} प्रति इकाई है और वे x% {unknownDirection} पर बिकती हैं।"
+        }
+      ],
+      "prompt": "यदि पूरे माल पर कुल {targetRatePercent}% {targetDirection} हो, तो x का मान ज्ञात कीजिए।"
+    },
+    "PNL-QL-092": {
+      "contextFamily": "hi:PNL-CP-003:92:थोक माल",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "माल का एक हिस्सा पहले ही बेचा जा चुका है।"
+        },
+        {
+          "type": "data_sufficiency",
+          "question": "क्या दिए गए कथनों से पूरे माल पर कुल {targetRatePercent}% {targetDirection} के लिए शेष माल का प्रति इकाई विक्रय मूल्य निश्चित रूप से ज्ञात किया जा सकता है?",
+          "statements": [
+            "{statementOne}",
+            "{statementTwo}"
+          ],
+          "answerScheme": "STANDARD_TWO_STATEMENT"
+        }
+      ],
+      "prompt": "जाँचिए कि कौन-सा कथन अकेला, या दोनों कथन मिलकर पर्याप्त हैं।"
+    },
+    "PNL-QL-093": {
+      "contextFamily": "hi:PNL-CP-003:93:स्टॉक निपटान",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक थोक व्यापारी माल की दो खेपें नीचे दिखाए अनुसार खरीदता और बेचता है।"
+        },
+        {
+          "type": "table",
+          "caption": "हर खेप की खरीद और बिक्री",
+          "columns": [
+            "लॉट",
+            "मात्रा और क्रय मूल्य",
+            "बिक्री का ब्योरा"
+          ],
+          "rowSource": "lots"
+        }
+      ],
+      "prompt": "उसके कुल लाभ या हानि की राशि ज्ञात कीजिए।"
+    },
+    "PNL-QL-094": {
+      "contextFamily": "hi:PNL-CP-003:94:क्षतिग्रस्त माल वसूली",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "एक खाद्य वितरक ₹{unitCostPrice} प्रति पैक की दर से {totalQuantity} नमकीन के पैक खरीदता है। {goodQuantity} पैक ₹{goodUnitSellingPrice} प्रति पैक बिक जाते हैं, पर {spoiledQuantity} पैक सामान्य रूप से नहीं बिक पाते।"
+        }
+      ],
+      "prompt": "हानि से बचने के लिए उसे हर खराब पैक से कम से कम कितनी राशि वसूलनी होगी?"
     }
   },
   "pa": {
@@ -1467,6 +1853,392 @@ export const AUTHORED_NATIVE_STEMS = {
         }
       ],
       "prompt": "ਚੁਣੋ ਕਿ ਕੋਈ ਇੱਕ ਕਥਨ ਕਾਫ਼ੀ ਹੈ ਜਾਂ ਦੋਵੇਂ ਕਥਨ ਇਕੱਠੇ ਲੈਣੇ ਪੈਣਗੇ।"
+    },
+    "PNL-QL-071": {
+      "contextFamily": "pa:PNL-CP-003:71:ਇਨਵੈਂਟਰੀ ਪ੍ਰਬੰਧਨ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਸਟੇਸ਼ਨਰੀ ਥੋਕ ਵਿਕਰੇਤਾ ਨੋਟਬੁੱਕ ਪੈਕਟਾਂ ਦੀਆਂ ਦੋ ਖੇਪਾਂ ਖਰੀਦਦਾ ਹੈ ਅਤੇ ਹਰ ਖੇਪ ਨੂੰ ਵੱਖਰੇ ਭਾਅ 'ਤੇ ਵੇਚਦਾ ਹੈ। ਵੇਰਵਾ ਹੇਠਾਂ ਦਿੱਤਾ ਹੈ।"
+        },
+        {
+          "type": "table",
+          "caption": "ਹਰ ਖੇਪ ਦੀ ਖਰੀਦ ਅਤੇ ਵਿਕਰੀ",
+          "columns": [
+            "ਲਾਟ",
+            "ਮਾਤਰਾ ਅਤੇ ਖਰੀਦ ਮੁੱਲ",
+            "ਵਿਕਰੀ ਦਾ ਵੇਰਵਾ"
+          ],
+          "rowSource": "lots"
+        }
+      ],
+      "prompt": "ਉਸ ਦਾ ਕੁੱਲ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੈ?"
+    },
+    "PNL-QL-072": {
+      "contextFamily": "pa:PNL-CP-003:72:ਥੋਕ ਮਾਲ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਫਲ ਵਿਕਰੇਤਾ ਫਲਾਂ ਦੇ ਦੋ ਕਰੇਟ ₹{commonSellingPrice} ਪ੍ਰਤੀ ਕਰੇਟ ਦੇ ਇੱਕੋ ਮੁੱਲ 'ਤੇ ਵੇਚਦਾ ਹੈ। ਪਹਿਲੇ ਕਰੇਟ 'ਤੇ {firstRatePercent}% {firstDirection} ਅਤੇ ਦੂਜੇ 'ਤੇ {secondRatePercent}% {secondDirection} ਹੁੰਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਉਸ ਦਾ ਕੁੱਲ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-073": {
+      "contextFamily": "pa:PNL-CP-003:73:ਸਟਾਕ ਨਿਪਟਾਰਾ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਉਪਕਰਣ ਵਿਕਰੇਤਾ ₹{commonCostPrice} ਪ੍ਰਤੀ ਮਸ਼ੀਨ ਦੇ ਹਿਸਾਬ ਨਾਲ ਦੋ ਛੋਟੀਆਂ ਮਸ਼ੀਨਾਂ ਖਰੀਦਦਾ ਹੈ। ਪਹਿਲੀ ਮਸ਼ੀਨ 'ਤੇ {firstRatePercent}% {firstDirection} ਅਤੇ ਦੂਜੀ 'ਤੇ {secondRatePercent}% {secondDirection} ਹੁੰਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਉਸ ਦਾ ਕੁੱਲ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-074": {
+      "contextFamily": "pa:PNL-CP-003:74:ਨੁਕਸਾਨੀ ਮਾਲ ਵਸੂਲੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਪਰਚੂਨ ਵਿਕਰੇਤਾ ₹{unitCostPrice} ਪ੍ਰਤੀ ਇਕਾਈ ਦੇ ਹਿਸਾਬ ਨਾਲ {totalQuantity} ਇੱਕੋ ਜਿਹੀਆਂ ਇਕਾਈਆਂ ਖਰੀਦਦਾ ਹੈ ਅਤੇ ਮਾਲ ਦਾ ਕੁਝ ਹਿੱਸਾ ਹੇਠਾਂ ਦਿੱਤੀ ਸਾਰਣੀ ਅਨੁਸਾਰ ਵੇਚਦਾ ਹੈ।"
+        },
+        {
+          "type": "table",
+          "caption": "ਹੁਣ ਤੱਕ ਵਿਕੀਆਂ ਇਕਾਈਆਂ",
+          "columns": [
+            "ਸਮੂਹ",
+            "ਮਾਤਰਾ ਅਤੇ ਖਰੀਦ ਮੁੱਲ",
+            "ਵਿਕਰੀ ਦਾ ਵੇਰਵਾ"
+          ],
+          "rowSource": "soldGroups"
+        },
+        {
+          "type": "paragraph",
+          "content": "ਬਾਕੀ {unsoldQuantity} ਇਕਾਈਆਂ ₹{unsoldRecoveryPerUnit} ਪ੍ਰਤੀ ਇਕਾਈ ਦੇ ਭਾਅ 'ਤੇ ਕੱਢ ਦਿੱਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।"
+        }
+      ],
+      "prompt": "ਪੂਰੇ ਮਾਲ 'ਤੇ ਉਸ ਦਾ ਕੁੱਲ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-075": {
+      "contextFamily": "pa:PNL-CP-003:75:ਗੋਦਾਮ ਸਟਾਕ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਘਰੇਲੂ ਸਜਾਵਟ ਵਿਕਰੇਤਾ ₹{unitCostPrice} ਪ੍ਰਤੀ ਸੈੱਟ ਦੇ ਹਿਸਾਬ ਨਾਲ {totalQuantity} ਸਿਰੈਮਿਕ ਸੈੱਟ ਖਰੀਦਦਾ ਹੈ। {damagedQuantity} ਸੈੱਟ ਟੁੱਟ ਜਾਂਦੇ ਹਨ ਅਤੇ ਸਿਰਫ਼ ₹{damagedRecoveryPerUnit} ਪ੍ਰਤੀ ਸੈੱਟ ਵਿੱਚ ਵਿਕਦੇ ਹਨ।"
+        },
+        {
+          "type": "paragraph",
+          "content": "ਉਹ ਪੂਰੀ ਖਰੀਦ 'ਤੇ ਕੁੱਲ {targetRatePercent}% {targetDirection} ਚਾਹੁੰਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਹਰ ਠੀਕ ਸੈੱਟ ਕਿਸ ਭਾਅ 'ਤੇ ਵੇਚਣਾ ਚਾਹੀਦਾ ਹੈ?"
+    },
+    "PNL-QL-076": {
+      "contextFamily": "pa:PNL-CP-003:76:ਇਨਵੈਂਟਰੀ ਪ੍ਰਬੰਧਨ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਥੋਕ ਵਿਕਰੇਤਾ ₹{unitCostPrice} ਪ੍ਰਤੀ ਇਕਾਈ ਦੇ ਹਿਸਾਬ ਨਾਲ {paidQuantity} ਇਕਾਈਆਂ ਦਾ ਭੁਗਤਾਨ ਕਰਦਾ ਹੈ ਅਤੇ ਵਪਾਰਕ ਪੇਸ਼ਕਸ਼ ਵਿੱਚ {freeQuantity} ਇਕਾਈਆਂ ਮੁਫ਼ਤ ਪਾਉਂਦਾ ਹੈ।"
+        },
+        {
+          "type": "paragraph",
+          "content": "ਸਾਰੀਆਂ ਇਕਾਈਆਂ ₹{unitSellingPrice} ਪ੍ਰਤੀ ਇਕਾਈ ਦੇ ਹਿਸਾਬ ਨਾਲ ਵੇਚੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।"
+        }
+      ],
+      "prompt": "ਉਸ ਦਾ ਕੁੱਲ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-077": {
+      "contextFamily": "pa:PNL-CP-003:77:ਥੋਕ ਮਾਲ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਕਿਤਾਬ ਵੰਡਕਾਰ ਆਪਣਾ ਮਾਲ ਦੋ ਸਮੂਹਾਂ ਵਿੱਚ ਵੇਚਦਾ ਹੈ, ਜਿਵੇਂ ਹੇਠਾਂ ਦਿਖਾਇਆ ਗਿਆ ਹੈ।"
+        },
+        {
+          "type": "table",
+          "caption": "ਦੋ ਸਮੂਹਾਂ ਵਿੱਚ ਵਿਕਿਆ ਮਾਲ",
+          "columns": [
+            "ਸਮੂਹ",
+            "ਮਾਤਰਾ ਅਤੇ ਖਰੀਦ ਮੁੱਲ",
+            "ਵਿਕਰੀ ਦਾ ਵੇਰਵਾ"
+          ],
+          "rowSource": "groups"
+        }
+      ],
+      "prompt": "ਉਸ ਦਾ ਕੁੱਲ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-078": {
+      "contextFamily": "pa:PNL-CP-003:78:ਸਟਾਕ ਨਿਪਟਾਰਾ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਡੇਅਰੀ ਵਿਕਰੇਤਾ ਆਪਣੇ ਮਾਲ ਦਾ ਕੁਝ ਹਿੱਸਾ ਹੇਠਾਂ ਦਿਖਾਏ ਅਨੁਸਾਰ ਵੇਚ ਚੁੱਕਾ ਹੈ।"
+        },
+        {
+          "type": "table",
+          "caption": "ਮਾਲ ਦਾ ਵਿਕਿਆ ਹੋਇਆ ਹਿੱਸਾ",
+          "columns": [
+            "ਸਮੂਹ",
+            "ਮਾਤਰਾ ਅਤੇ ਖਰੀਦ ਮੁੱਲ",
+            "ਵਿਕਰੀ ਦਾ ਵੇਰਵਾ"
+          ],
+          "rowSource": "knownGroups"
+        },
+        {
+          "type": "paragraph",
+          "content": "ਬਾਕੀ {unknownQuantity} ਇਕਾਈਆਂ ਦੀ ਲਾਗਤ ₹{unknownUnitCostPrice} ਪ੍ਰਤੀ ਇਕਾਈ ਹੈ। ਇਨ੍ਹਾਂ ਨੂੰ ਇੰਝ ਵੇਚਣਾ ਹੈ ਕਿ ਇਨ੍ਹਾਂ 'ਤੇ ਕੁਝ ਪ੍ਰਤੀਸ਼ਤ {unknownDirection} ਹੋਵੇ।"
+        }
+      ],
+      "prompt": "ਪੂਰੇ ਮਾਲ 'ਤੇ ਕੁੱਲ {targetRatePercent}% {targetDirection} ਪਾਉਣ ਲਈ ਬਾਕੀ ਇਕਾਈਆਂ 'ਤੇ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ {unknownDirection} ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ?"
+    },
+    "PNL-QL-079": {
+      "contextFamily": "pa:PNL-CP-003:79:ਨੁਕਸਾਨੀ ਮਾਲ ਵਸੂਲੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਪੁਰਜ਼ੇ ਵਿਕਰੇਤਾ ਨੇ ਆਪਣੇ ਮਾਲ ਦਾ ਕੁਝ ਹਿੱਸਾ ਹੇਠਾਂ ਦਿਖਾਏ ਅਨੁਸਾਰ ਵੇਚਿਆ ਹੈ।"
+        },
+        {
+          "type": "table",
+          "caption": "ਵਿਕਿਆ ਹੋਇਆ ਮਾਲ",
+          "columns": [
+            "ਸਮੂਹ",
+            "ਮਾਤਰਾ ਅਤੇ ਖਰੀਦ ਮੁੱਲ",
+            "ਵਿਕਰੀ ਦਾ ਵੇਰਵਾ"
+          ],
+          "rowSource": "fixedGroups"
+        },
+        {
+          "type": "paragraph",
+          "content": "ਉਹ ₹{unknownUnitCostPrice} ਪ੍ਰਤੀ ਇਕਾਈ ਦੇ ਹਿਸਾਬ ਨਾਲ ਕੁਝ ਹੋਰ ਇਕਾਈਆਂ ਖਰੀਦਦਾ ਹੈ, ਜਿਨ੍ਹਾਂ 'ਤੇ {unknownRatePercent}% {unknownDirection} ਹੁੰਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਕੁੱਲ ਨਤੀਜਾ {targetRatePercent}% {targetDirection} ਹੋਣ ਲਈ ਉਸ ਨੂੰ ਕਿੰਨੀਆਂ ਹੋਰ ਇਕਾਈਆਂ ਖਰੀਦਣੀਆਂ ਪੈਣਗੀਆਂ?"
+    },
+    "PNL-QL-080": {
+      "contextFamily": "pa:PNL-CP-003:80:ਗੋਦਾਮ ਸਟਾਕ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ₹{unitCostPrice} ਪ੍ਰਤੀ ਇਕਾਈ ਦੇ ਹਿਸਾਬ ਨਾਲ {totalQuantity} ਇਕਾਈਆਂ ਖਰੀਦਦਾ ਹੈ। ਉਹ ਮਾਲ ਦਾ ਕੁਝ ਹਿੱਸਾ ਹੇਠਾਂ ਦਿਖਾਏ ਅਨੁਸਾਰ ਵੇਚ ਚੁੱਕਾ ਹੈ।"
+        },
+        {
+          "type": "table",
+          "caption": "ਹੁਣ ਤੱਕ ਵਿਕਿਆ ਮਾਲ",
+          "columns": [
+            "ਸਮੂਹ",
+            "ਮਾਤਰਾ ਅਤੇ ਖਰੀਦ ਮੁੱਲ",
+            "ਵਿਕਰੀ ਦਾ ਵੇਰਵਾ"
+          ],
+          "rowSource": "soldGroups"
+        }
+      ],
+      "prompt": "ਪੂਰੇ ਮਾਲ 'ਤੇ ਕੁੱਲ ਨਤੀਜਾ {targetRatePercent}% {targetDirection} ਰੱਖਣ ਲਈ ਉਸ ਨੂੰ ਬਾਕੀ ਮਾਲ ਪ੍ਰਤੀ ਇਕਾਈ ਕਿਸ ਭਾਅ 'ਤੇ ਵੇਚਣਾ ਚਾਹੀਦਾ ਹੈ?"
+    },
+    "PNL-QL-081": {
+      "contextFamily": "pa:PNL-CP-003:81:ਇਨਵੈਂਟਰੀ ਪ੍ਰਬੰਧਨ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਟਾਈਲ ਵਿਕਰੇਤਾ ₹{unitCostPrice} ਪ੍ਰਤੀ ਡੱਬਾ ਦੇ ਹਿਸਾਬ ਨਾਲ ਟਾਈਲਾਂ ਦੇ {totalQuantity} ਡੱਬੇ ਖਰੀਦਦਾ ਹੈ। ਉਹ ਮਾਲ ਦਾ ਕੁਝ ਹਿੱਸਾ ਹੇਠਾਂ ਦਿਖਾਏ ਅਨੁਸਾਰ ਵੇਚ ਚੁੱਕਾ ਹੈ।"
+        },
+        {
+          "type": "table",
+          "caption": "ਹੁਣ ਤੱਕ ਵਿਕਿਆ ਮਾਲ",
+          "columns": [
+            "ਸਮੂਹ",
+            "ਮਾਤਰਾ ਅਤੇ ਖਰੀਦ ਮੁੱਲ",
+            "ਵਿਕਰੀ ਦਾ ਵੇਰਵਾ"
+          ],
+          "rowSource": "soldGroups"
+        }
+      ],
+      "prompt": "ਕੁੱਲ ਨਤੀਜਾ {targetRatePercent}% {targetDirection} ਰੱਖਣ ਲਈ ਉਸ ਨੂੰ ਬਾਕੀ ਡੱਬੇ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਮੁਨਾਫ਼ੇ ਜਾਂ ਘਾਟੇ 'ਤੇ ਵੇਚਣੇ ਚਾਹੀਦੇ ਹਨ?"
+    },
+    "PNL-QL-082": {
+      "contextFamily": "pa:PNL-CP-003:82:ਥੋਕ ਮਾਲ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਫਲ ਵਪਾਰੀ ₹{unitCostPrice} ਪ੍ਰਤੀ ਕਰੇਟ ਦੇ ਹਿਸਾਬ ਨਾਲ {totalQuantity} ਕਰੇਟ ਫਲ ਖਰੀਦਦਾ ਹੈ। {goodQuantity} ਕਰੇਟ ₹{goodUnitSellingPrice} ਪ੍ਰਤੀ ਕਰੇਟ ਵਿਕ ਜਾਂਦੇ ਹਨ ਅਤੇ ਬਾਕੀ {spoiledQuantity} ਕਰੇਟ ਖਰਾਬ ਹੋ ਜਾਂਦੇ ਹਨ।"
+        },
+        {
+          "type": "paragraph",
+          "content": "ਉਹ ਪੂਰੀ ਖਰੀਦ 'ਤੇ ਕੁੱਲ {targetRatePercent}% {targetDirection} ਚਾਹੁੰਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਹਰ ਖਰਾਬ ਕਰੇਟ ਤੋਂ ਉਸ ਨੂੰ ਕਿੰਨੀ ਰਕਮ ਵਸੂਲਣੀ ਪਵੇਗੀ?"
+    },
+    "PNL-QL-083": {
+      "contextFamily": "pa:PNL-CP-003:83:ਸਟਾਕ ਨਿਪਟਾਰਾ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਦੋ ਵਸਤਾਂ ਇੱਕੋ ਵਿਕਰੀ ਮੁੱਲ 'ਤੇ ਵੇਚਦਾ ਹੈ। ਇੱਕ 'ਤੇ ਉਸ ਨੂੰ {ratePercent}% ਮੁਨਾਫ਼ਾ ਅਤੇ ਦੂਜੀ 'ਤੇ {ratePercent}% ਘਾਟਾ ਹੁੰਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਉਸ ਦਾ ਕੁੱਲ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-084": {
+      "contextFamily": "pa:PNL-CP-003:84:ਨੁਕਸਾਨੀ ਮਾਲ ਵਸੂਲੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਵਪਾਰੀ ਦੋ ਇਲੈਕਟ੍ਰਾਨਿਕ ਵਸਤਾਂ ਇੱਕੋ ਰਕਮ ਵਿੱਚ ਵੇਚਦਾ ਹੈ। ਪਹਿਲੀ 'ਤੇ ਉਸ ਨੂੰ {knownRatePercent}% {knownDirection} ਹੁੰਦਾ ਹੈ। ਦੂਜੀ 'ਤੇ {unknownDirection} ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ, ਤਾਂ ਜੋ ਦੋਵੇਂ ਵਿਕਰੀਆਂ ਮਿਲਾ ਕੇ ਕੁੱਲ {targetRatePercent}% {targetDirection} ਹੋਵੇ।"
+        }
+      ],
+      "prompt": "ਦੂਜੀ ਵਸਤ 'ਤੇ ਲੋੜੀਂਦਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-085": {
+      "contextFamily": "pa:PNL-CP-003:85:ਗੋਦਾਮ ਸਟਾਕ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਵਪਾਰੀ ਦੇ ਪੂਰੇ ਮਾਲ ਦਾ ਕੁੱਲ ਖਰੀਦ ਮੁੱਲ ₹{totalCostPrice} ਹੈ।"
+        }
+      ],
+      "prompt": "ਜੇ ਪੂਰਾ ਮਾਲ ਵੇਚਣ 'ਤੇ ਉਸ ਨੂੰ {ratePercent}% {direction} ਹੋਵੇ, ਤਾਂ ਕੁੱਲ ਵਿਕਰੀ ਮੁੱਲ ਕਿੰਨਾ ਹੋਵੇਗਾ?"
+    },
+    "PNL-QL-086": {
+      "contextFamily": "pa:PNL-CP-003:86:ਇਨਵੈਂਟਰੀ ਪ੍ਰਬੰਧਨ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਵਪਾਰੀ ਆਪਣਾ ਪੂਰਾ ਮਾਲ ਕੁੱਲ ₹{totalSellingPrice} ਵਿੱਚ ਵੇਚਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ {ratePercent}% {direction} ਹੁੰਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਮਾਲ ਦਾ ਕੁੱਲ ਖਰੀਦ ਮੁੱਲ ਕਿੰਨਾ ਸੀ?"
+    },
+    "PNL-QL-087": {
+      "contextFamily": "pa:PNL-CP-003:87:ਥੋਕ ਮਾਲ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਵਪਾਰੀ ਦੇ ਮਾਲ ਦੀ ਕੁੱਲ ਲਾਗਤ ₹{totalCostPrice} ਹੈ ਅਤੇ ਉਸ ਨੂੰ ਉਸ ਲਾਗਤ ਦਾ {recoveredFraction} ਹਿੱਸਾ ਵਸੂਲ ਹੁੰਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਉਸ ਦਾ ਕੁੱਲ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-088": {
+      "contextFamily": "pa:PNL-CP-003:88:ਸਟਾਕ ਨਿਪਟਾਰਾ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਆਪਣਾ ਮਾਲ ਸਮੂਹਾਂ ਵਿੱਚ ਦਰਜ ਕਰਦਾ ਹੈ। ਹਰ ਸਮੂਹ ਦੀ ਮਾਤਰਾ, ਪ੍ਰਤੀ ਇਕਾਈ ਖਰੀਦ ਮੁੱਲ ਅਤੇ ਵਿਕਰੀ ਦਾ ਢੰਗ ਹੇਠਾਂ ਦਿੱਤਾ ਹੈ।"
+        },
+        {
+          "type": "table",
+          "caption": "ਸਮੂਹ ਅਨੁਸਾਰ ਮਾਲ",
+          "columns": [
+            "ਸਮੂਹ",
+            "ਮਾਤਰਾ ਅਤੇ ਖਰੀਦ ਮੁੱਲ",
+            "ਵਿਕਰੀ ਦਾ ਵੇਰਵਾ"
+          ],
+          "rowSource": "inventoryTable"
+        }
+      ],
+      "prompt": "ਉਸ ਦਾ ਕੁੱਲ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-089": {
+      "contextFamily": "pa:PNL-CP-003:89:ਨੁਕਸਾਨੀ ਮਾਲ ਵਸੂਲੀ",
+      "blocks": [
+        {
+          "type": "caselet",
+          "title": "ਮਾਲ ਦੀ ਨਿਕਾਸੀ",
+          "paragraphSource": "caseletData"
+        }
+      ],
+      "prompt": "ਵਪਾਰੀ ਦਾ ਪੂਰੇ ਮਾਲ 'ਤੇ ਕੁੱਲ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-090": {
+      "contextFamily": "pa:PNL-CP-003:90:ਗੋਦਾਮ ਸਟਾਕ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਦੋ ਵਸਤਾਂ ਇੱਕੋ ਮੁੱਲ 'ਤੇ ਵੇਚਦਾ ਹੈ, ਇੱਕ 'ਤੇ {ratePercent}% ਮੁਨਾਫ਼ਾ ਅਤੇ ਦੂਜੀ 'ਤੇ {ratePercent}% ਘਾਟਾ।"
+        },
+        {
+          "type": "statements",
+          "lead": "ਹੇਠਾਂ ਦਿੱਤੇ ਕਥਨਾਂ 'ਤੇ ਵਿਚਾਰ ਕਰੋ:",
+          "statements": [
+            "ਬਰਾਬਰ ਮੁਨਾਫ਼ਾ ਅਤੇ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਇੱਕ-ਦੂਜੇ ਨੂੰ ਪੂਰੀ ਤਰ੍ਹਾਂ ਰੱਦ ਕਰ ਦਿੰਦੇ ਹਨ।",
+            "ਦੋਵਾਂ ਵਸਤਾਂ ਦੇ ਖਰੀਦ ਮੁੱਲ ਵੱਖਰੇ ਹੋਣ ਕਾਰਨ ਕੁੱਲ ਮਿਲਾ ਕੇ ਘਾਟਾ ਹੁੰਦਾ ਹੈ।"
+          ]
+        }
+      ],
+      "prompt": "ਕੁੱਲ ਨਤੀਜੇ ਬਾਰੇ ਸਹੀ ਕਥਨ ਚੁਣੋ।"
+    },
+    "PNL-QL-091": {
+      "contextFamily": "pa:PNL-CP-003:91:ਇਨਵੈਂਟਰੀ ਪ੍ਰਬੰਧਨ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਵਪਾਰੀ ਆਪਣੇ ਮਾਲ ਦਾ ਕੁਝ ਹਿੱਸਾ ਹੇਠਾਂ ਦਿਖਾਏ ਅਨੁਸਾਰ ਵੇਚਦਾ ਹੈ।"
+        },
+        {
+          "type": "table",
+          "caption": "ਮਾਲ ਦਾ ਵਿਕਿਆ ਹੋਇਆ ਹਿੱਸਾ",
+          "columns": [
+            "ਸਮੂਹ",
+            "ਮਾਤਰਾ ਅਤੇ ਖਰੀਦ ਮੁੱਲ",
+            "ਵਿਕਰੀ ਦਾ ਵੇਰਵਾ"
+          ],
+          "rowSource": "knownGroups"
+        },
+        {
+          "type": "paragraph",
+          "content": "ਬਾਕੀ {unknownQuantity} ਇਕਾਈਆਂ ਦੀ ਲਾਗਤ ₹{unknownUnitCostPrice} ਪ੍ਰਤੀ ਇਕਾਈ ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ 'ਤੇ x% {unknownDirection} ਹੁੰਦਾ ਹੈ।"
+        }
+      ],
+      "prompt": "ਜੇ ਪੂਰੇ ਮਾਲ 'ਤੇ ਕੁੱਲ ਨਤੀਜਾ {targetRatePercent}% {targetDirection} ਹੋਵੇ, ਤਾਂ x ਦਾ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-092": {
+      "contextFamily": "pa:PNL-CP-003:92:ਥੋਕ ਮਾਲ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਮਾਲ ਦਾ ਇੱਕ ਹਿੱਸਾ ਪਹਿਲਾਂ ਹੀ ਵੇਚਿਆ ਜਾ ਚੁੱਕਾ ਹੈ।"
+        },
+        {
+          "type": "data_sufficiency",
+          "question": "ਕੀ ਦਿੱਤੇ ਕਥਨਾਂ ਤੋਂ ਪੂਰੇ ਮਾਲ 'ਤੇ ਕੁੱਲ ਨਤੀਜਾ {targetRatePercent}% {targetDirection} ਰੱਖਣ ਲਈ ਬਾਕੀ ਮਾਲ ਦਾ ਪ੍ਰਤੀ ਇਕਾਈ ਵਿਕਰੀ ਮੁੱਲ ਪੱਕੇ ਤੌਰ 'ਤੇ ਕੱਢਿਆ ਜਾ ਸਕਦਾ ਹੈ?",
+          "statements": [
+            "{statementOne}",
+            "{statementTwo}"
+          ],
+          "answerScheme": "STANDARD_TWO_STATEMENT"
+        }
+      ],
+      "prompt": "ਜਾਂਚੋ ਕਿ ਕਿਹੜਾ ਕਥਨ ਇਕੱਲਾ, ਜਾਂ ਦੋਵੇਂ ਕਥਨ ਮਿਲ ਕੇ ਕਾਫ਼ੀ ਹਨ।"
+    },
+    "PNL-QL-093": {
+      "contextFamily": "pa:PNL-CP-003:93:ਸਟਾਕ ਨਿਪਟਾਰਾ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਥੋਕ ਵਪਾਰੀ ਮਾਲ ਦੀਆਂ ਦੋ ਖੇਪਾਂ ਹੇਠਾਂ ਦਿਖਾਏ ਅਨੁਸਾਰ ਖਰੀਦਦਾ ਅਤੇ ਵੇਚਦਾ ਹੈ।"
+        },
+        {
+          "type": "table",
+          "caption": "ਹਰ ਖੇਪ ਦੀ ਖਰੀਦ ਅਤੇ ਵਿਕਰੀ",
+          "columns": [
+            "ਲਾਟ",
+            "ਮਾਤਰਾ ਅਤੇ ਖਰੀਦ ਮੁੱਲ",
+            "ਵਿਕਰੀ ਦਾ ਵੇਰਵਾ"
+          ],
+          "rowSource": "lots"
+        }
+      ],
+      "prompt": "ਉਸ ਦੇ ਕੁੱਲ ਮੁਨਾਫ਼ੇ ਜਾਂ ਘਾਟੇ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।"
+    },
+    "PNL-QL-094": {
+      "contextFamily": "pa:PNL-CP-003:94:ਨੁਕਸਾਨੀ ਮਾਲ ਵਸੂਲੀ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": "ਇੱਕ ਖਾਣ-ਪੀਣ ਵੰਡਕਾਰ ₹{unitCostPrice} ਪ੍ਰਤੀ ਪੈਕ ਦੇ ਹਿਸਾਬ ਨਾਲ {totalQuantity} ਨਮਕੀਨ ਦੇ ਪੈਕ ਖਰੀਦਦਾ ਹੈ। {goodQuantity} ਪੈਕ ₹{goodUnitSellingPrice} ਪ੍ਰਤੀ ਪੈਕ ਵਿਕ ਜਾਂਦੇ ਹਨ, ਪਰ {spoiledQuantity} ਪੈਕ ਆਮ ਤੌਰ 'ਤੇ ਨਹੀਂ ਵਿਕਦੇ।"
+        }
+      ],
+      "prompt": "ਘਾਟੇ ਤੋਂ ਬਚਣ ਲਈ ਉਸ ਨੂੰ ਹਰ ਖਰਾਬ ਪੈਕ ਤੋਂ ਘੱਟੋ-ਘੱਟ ਕਿੰਨੀ ਰਕਮ ਵਸੂਲਣੀ ਪਵੇਗੀ?"
     }
   }
 } as const;

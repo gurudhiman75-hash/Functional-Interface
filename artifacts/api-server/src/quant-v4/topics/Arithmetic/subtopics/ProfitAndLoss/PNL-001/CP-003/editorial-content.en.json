@@ -11,20 +11,20 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "The grain wholesaler purchases and sells several groups of grain lots."
+            "content": "A stationery wholesaler buys two lots of notebook packs and sells each lot at its own rate, as shown below."
           },
           {
             "type": "table",
-            "caption": "Given commercial data",
+            "caption": "Purchase and sale of each lot",
             "columns": [
-              "Group",
-              "Quantity or cost",
-              "Selling condition"
+              "Lot",
+              "Quantity and cost price",
+              "Sale details"
             ],
             "rowSource": "lots"
           }
         ],
-        "prompt": "Calculate the overall percentage gain or loss."
+        "prompt": "What is his overall profit or loss percentage?"
       },
       "explanation": {
         "opening": "Each purchase lot has its own quantity, unit cost and unit selling price, so the lots must be totalled in rupees.",
@@ -56,10 +56,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A fruit merchant sells two fruit crates for the same price of ₹{commonSellingPrice} each. The first is sold at {firstRatePercent}% {firstDirection}, while the second is sold at {secondRatePercent}% {secondDirection}."
+            "content": "A fruit merchant sells two crates of fruit for the same price of ₹{commonSellingPrice} each. The first crate gives {firstRatePercent}% {firstDirection} and the second gives {secondRatePercent}% {secondDirection}."
           }
         ],
-        "prompt": "Calculate the overall profit or loss percentage on the two crates together."
+        "prompt": "Find his overall profit or loss percentage."
       },
       "explanation": {
         "opening": "The two selling prices are equal, but the cost prices are different because the profit and loss rates differ.",
@@ -90,10 +90,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "An equipment dealer buys two small machines for the same cost of ₹{commonCostPrice} each. The first is sold at {firstRatePercent}% {firstDirection}, while the second is sold at {secondRatePercent}% {secondDirection}."
+            "content": "An equipment dealer buys two small machines at ₹{commonCostPrice} each. The first machine gives {firstRatePercent}% {firstDirection} and the second gives {secondRatePercent}% {secondDirection}."
           }
         ],
-        "prompt": "Find the overall profit or loss percentage."
+        "prompt": "Find his overall profit or loss percentage."
       },
       "explanation": {
         "opening": "Because both articles have the same cost price, their profit and loss amounts can be combined on equal bases.",
@@ -124,24 +124,24 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A retailer buys {totalQuantity} identical units at ₹{unitCostPrice} each."
+            "content": "A retailer buys {totalQuantity} identical units at ₹{unitCostPrice} each and sells part of the stock as shown below."
           },
           {
             "type": "table",
-            "caption": "Given commercial data",
+            "caption": "Units sold so far",
             "columns": [
               "Group",
-              "Quantity or cost",
-              "Selling condition"
+              "Quantity and cost price",
+              "Sale details"
             ],
             "rowSource": "soldGroups"
           },
           {
             "type": "paragraph",
-            "content": "{unsoldQuantity} units remain and recover ₹{unsoldRecoveryPerUnit} per unit."
+            "content": "The remaining {unsoldQuantity} units are cleared at ₹{unsoldRecoveryPerUnit} each."
           }
         ],
-        "prompt": "Calculate the overall percentage gain or loss on the complete inventory."
+        "prompt": "Find his overall profit or loss percentage on the whole stock."
       },
       "explanation": {
         "opening": "A partial-inventory question becomes manageable when every sold and unsold group is entered in one money ledger.",
@@ -172,10 +172,14 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A homeware seller buys {totalQuantity} ceramic sets at ₹{unitCostPrice} each. Of these, {damagedQuantity} sets are damaged and recover ₹{damagedRecoveryPerUnit} each. The seller wants an overall {targetRatePercent}% {targetDirection}."
+            "content": "A homeware seller buys {totalQuantity} ceramic sets at ₹{unitCostPrice} each. {damagedQuantity} sets get damaged and can be sold for only ₹{damagedRecoveryPerUnit} each."
+          },
+          {
+            "type": "paragraph",
+            "content": "He wants an overall {targetRatePercent}% {targetDirection} on the whole purchase."
           }
         ],
-        "prompt": "Find the required selling price per undamaged set."
+        "prompt": "At what price should he sell each good set?"
       },
       "explanation": {
         "opening": "Damaged units have a fixed recovery, so the undamaged units must supply the rest of the target receipt.",
@@ -206,10 +210,14 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A wholesaler pays for {paidQuantity} packaged units at ₹{unitCostPrice} each and receives {freeQuantity} additional units free. All units are sold at ₹{unitSellingPrice} each."
+            "content": "A wholesaler pays for {paidQuantity} units at ₹{unitCostPrice} each and receives {freeQuantity} more units free under a trade offer."
+          },
+          {
+            "type": "paragraph",
+            "content": "All the units are sold at ₹{unitSellingPrice} each."
           }
         ],
-        "prompt": "Calculate the overall profit or loss percentage."
+        "prompt": "Find his overall profit or loss percentage."
       },
       "explanation": {
         "opening": "Free units increase the number of units available for sale without increasing the purchase payment.",
@@ -240,20 +248,20 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "The book distributor divides book bundles into the groups shown below."
+            "content": "A book distributor sells his stock in two groups, as shown below."
           },
           {
             "type": "table",
-            "caption": "Given commercial data",
+            "caption": "Stock sold in two groups",
             "columns": [
               "Group",
-              "Quantity or cost",
-              "Selling condition"
+              "Quantity and cost price",
+              "Sale details"
             ],
             "rowSource": "groups"
           }
         ],
-        "prompt": "Calculate the overall percentage gain or loss."
+        "prompt": "Find his overall profit or loss percentage."
       },
       "explanation": {
         "opening": "The groups are quoted by profit or loss rate, so each rate must first be applied to that group's own cost base.",
@@ -283,21 +291,25 @@
         "contextFamily": "dairy-stock target rate",
         "blocks": [
           {
+            "type": "paragraph",
+            "content": "A dairy dealer has already sold part of his stock, as shown below."
+          },
+          {
             "type": "table",
-            "caption": "Given commercial data",
+            "caption": "Part of the stock already sold",
             "columns": [
               "Group",
-              "Quantity or cost",
-              "Selling condition"
+              "Quantity and cost price",
+              "Sale details"
             ],
             "rowSource": "knownGroups"
           },
           {
             "type": "paragraph",
-            "content": "The remaining {unknownQuantity} units cost ₹{unknownUnitCostPrice} each and will be sold at an unknown {unknownDirection} rate."
+            "content": "The remaining {unknownQuantity} units cost ₹{unknownUnitCostPrice} each and are to be sold at a certain percentage of {unknownDirection}."
           }
         ],
-        "prompt": "Find the unknown rate needed for an overall {targetRatePercent}% {targetDirection}."
+        "prompt": "At what percentage {unknownDirection} must the remaining units be sold to get an overall {targetRatePercent}% {targetDirection} on the whole stock?"
       },
       "explanation": {
         "opening": "The unknown group's rate must make the combined inventory reach a stated overall target.",
@@ -327,21 +339,25 @@
         "contextFamily": "spare-parts target quantity",
         "blocks": [
           {
+            "type": "paragraph",
+            "content": "A spare-parts dealer has already sold part of his stock, as shown below."
+          },
+          {
             "type": "table",
-            "caption": "Given commercial data",
+            "caption": "Stock already sold",
             "columns": [
               "Group",
-              "Quantity or cost",
-              "Selling condition"
+              "Quantity and cost price",
+              "Sale details"
             ],
             "rowSource": "fixedGroups"
           },
           {
             "type": "paragraph",
-            "content": "Additional units cost ₹{unknownUnitCostPrice} each and are sold at {unknownRatePercent}% {unknownDirection}."
+            "content": "He also buys more units at ₹{unknownUnitCostPrice} each and sells them at {unknownRatePercent}% {unknownDirection}."
           }
         ],
-        "prompt": "How many additional units are needed for an overall {targetRatePercent}% {targetDirection}?"
+        "prompt": "How many more units must he buy and sell to get an overall {targetRatePercent}% {targetDirection}?"
       },
       "explanation": {
         "opening": "Here the rate on the additional group is known, but its quantity must be chosen to make the full inventory meet the target.",
@@ -372,20 +388,20 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A dealer buys {totalQuantity} units at ₹{unitCostPrice} each."
+            "content": "A stationer buys {totalQuantity} units of an item at ₹{unitCostPrice} each. He has already sold part of the stock, as shown below."
           },
           {
             "type": "table",
-            "caption": "Given commercial data",
+            "caption": "Stock sold so far",
             "columns": [
               "Group",
-              "Quantity or cost",
-              "Selling condition"
+              "Quantity and cost price",
+              "Sale details"
             ],
             "rowSource": "soldGroups"
           }
         ],
-        "prompt": "At what unit price should the remaining stock be sold for an overall {targetRatePercent}% {targetDirection}?"
+        "prompt": "At what price per unit should he sell the remaining stock to get an overall {targetRatePercent}% {targetDirection}?"
       },
       "explanation": {
         "opening": "Part of the stock is already sold, so the remaining units must recover the exact balance needed for the overall target.",
@@ -416,20 +432,20 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A dealer buys {totalQuantity} units at ₹{unitCostPrice} each."
+            "content": "A tile dealer buys {totalQuantity} boxes of tiles at ₹{unitCostPrice} each. He has already sold part of the stock, as shown below."
           },
           {
             "type": "table",
-            "caption": "Given commercial data",
+            "caption": "Stock sold so far",
             "columns": [
               "Group",
-              "Quantity or cost",
-              "Selling condition"
+              "Quantity and cost price",
+              "Sale details"
             ],
             "rowSource": "soldGroups"
           }
         ],
-        "prompt": "At what profit or loss rate should the remaining stock be sold for an overall {targetRatePercent}% {targetDirection}?"
+        "prompt": "At what profit or loss percentage should he sell the remaining boxes to get an overall {targetRatePercent}% {targetDirection}?"
       },
       "explanation": {
         "opening": "The remaining stock needs a rate, so first determine its required unit selling price and then compare that price with unit cost.",
@@ -460,10 +476,14 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A produce merchant buys {totalQuantity} crates at ₹{unitCostPrice} each. Of these, {goodQuantity} good crates are sold at ₹{goodUnitSellingPrice} each and {spoiledQuantity} crates are spoiled. The merchant wants an overall {targetRatePercent}% {targetDirection}."
+            "content": "A produce merchant buys {totalQuantity} crates of fruit at ₹{unitCostPrice} each. {goodQuantity} crates are sold at ₹{goodUnitSellingPrice} each and the remaining {spoiledQuantity} crates are spoiled."
+          },
+          {
+            "type": "paragraph",
+            "content": "He wants an overall {targetRatePercent}% {targetDirection} on the whole purchase."
           }
         ],
-        "prompt": "Find the recovery required per spoiled crate."
+        "prompt": "How much must he recover from each spoiled crate?"
       },
       "explanation": {
         "opening": "The good stock produces a known receipt, while the spoiled stock must provide the remaining recovery needed for the target.",
@@ -494,10 +514,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "Two articles are sold at the same selling price. One is sold at a profit of {ratePercent}% and the other at an equal loss percentage."
+            "content": "A shopkeeper sells two articles at the same selling price. On one he gains {ratePercent}% and on the other he loses {ratePercent}%."
           }
         ],
-        "prompt": "Find the overall loss percentage."
+        "prompt": "Find his overall loss percentage."
       },
       "explanation": {
         "opening": "Equal profit and loss rates do not cancel when two articles are sold for the same price.",
@@ -529,7 +549,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "Two electronic items are sold for the same amount. The first is sold at {knownRatePercent}% {knownDirection}. The second must have a {unknownDirection} result, and the two sales together must produce an overall {targetRatePercent}% {targetDirection}."
+            "content": "A dealer sells two electronic items for the same amount. The first gives him {knownRatePercent}% {knownDirection}. The second must give a {unknownDirection}, so that the two sales together result in {targetRatePercent}% {targetDirection}."
           }
         ],
         "prompt": "Find the required percentage on the second item."
@@ -563,10 +583,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "The total cost price of a stock is ₹{totalCostPrice}."
+            "content": "A trader's stock cost him ₹{totalCostPrice} in all."
           }
         ],
-        "prompt": "If the stock is sold at {ratePercent}% {direction}, find the total selling price."
+        "prompt": "If he sells the whole stock at {ratePercent}% {direction}, what is the total selling price?"
       },
       "explanation": {
         "opening": "This inventory has already been condensed into one total cost or selling amount, so it behaves like a single commercial transaction.",
@@ -593,10 +613,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A stock is sold for a total of ₹{totalSellingPrice} at {ratePercent}% {direction}."
+            "content": "A trader sells his entire stock for ₹{totalSellingPrice} in all, at {ratePercent}% {direction}."
           }
         ],
-        "prompt": "Find its total cost price."
+        "prompt": "What was the total cost price of the stock?"
       },
       "explanation": {
         "opening": "This inventory has already been condensed into one total cost or selling amount, so it behaves like a single commercial transaction.",
@@ -623,10 +643,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "The total cost of the stock is ₹{totalCostPrice}, and the amount recovered is {recoveredFraction} of that cost."
+            "content": "A trader's stock costs ₹{totalCostPrice} in all, and the amount he recovers from it is {recoveredFraction} of that cost."
           }
         ],
-        "prompt": "Find the overall profit or loss percentage."
+        "prompt": "Find his overall profit or loss percentage."
       },
       "explanation": {
         "opening": "The recovered fraction tells us directly how much of the original inventory cost returned as revenue.",
@@ -657,20 +677,20 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "The inventory analyst records several inventory groups in the table below."
+            "content": "A shop owner records his stock in groups. For each group the quantity, the unit cost and the way it was sold are given below."
           },
           {
             "type": "table",
-            "caption": "Inventory groups",
+            "caption": "Stock by group",
             "columns": [
               "Group",
-              "Quantity and unit cost",
-              "Selling condition"
+              "Quantity and cost price",
+              "Sale details"
             ],
             "rowSource": "inventoryTable"
           }
         ],
-        "prompt": "Calculate the overall percentage gain or loss."
+        "prompt": "Find his overall profit or loss percentage."
       },
       "explanation": {
         "opening": "Read the inventory table row by row and convert each row into a cost total and a selling total.",
@@ -701,11 +721,11 @@
         "blocks": [
           {
             "type": "caselet",
-            "title": "Warehouse inventory caselet",
+            "title": "Stock clearance",
             "paragraphSource": "caseletData"
           }
         ],
-        "prompt": "Calculate the dealer's overall percentage gain or loss after accounting for sold and remaining stock."
+        "prompt": "Find the dealer's overall profit or loss percentage on the whole stock."
       },
       "explanation": {
         "opening": "A partial-inventory question becomes manageable when every sold and unsold group is entered in one money ledger.",
@@ -736,7 +756,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "Two items are sold at the same price, one at {ratePercent}% profit and the other at {ratePercent}% loss."
+            "content": "A shopkeeper sells two articles at the same price, one at {ratePercent}% profit and the other at {ratePercent}% loss."
           },
           {
             "type": "statements",
@@ -779,14 +799,24 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "The costs and selling conditions of inventory groups are expressed algebraically."
+            "content": "A dealer sells part of his stock as shown below."
           },
           {
-            "type": "equation",
-            "latex": "\\text{Group data}={groupCostExpressions},\\qquad \\text{target rate}={targetRatePercent}\\%"
+            "type": "table",
+            "caption": "Part of the stock already sold",
+            "columns": [
+              "Group",
+              "Quantity and cost price",
+              "Sale details"
+            ],
+            "rowSource": "knownGroups"
+          },
+          {
+            "type": "paragraph",
+            "content": "The remaining {unknownQuantity} units cost ₹{unknownUnitCostPrice} each and are sold at x% {unknownDirection}."
           }
         ],
-        "prompt": "Determine the unknown group rate required for the stated overall result."
+        "prompt": "Find the value of x if the whole stock gives an overall {targetRatePercent}% {targetDirection}."
       },
       "explanation": {
         "opening": "The unknown group's rate must make the combined inventory reach a stated overall target.",
@@ -817,7 +847,7 @@
         "blocks": [
           {
             "type": "data_sufficiency",
-            "question": "Can the required unit selling price of the remaining stock for an overall {targetRatePercent}% {targetDirection} be determined?",
+            "question": "Can the price per unit needed on the remaining stock, for an overall {targetRatePercent}% {targetDirection}, be determined?",
             "statements": [
               "{statementOne}",
               "{statementTwo}"
@@ -856,20 +886,20 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "The bulk trader purchases and sells several groups of purchase lots."
+            "content": "A bulk trader buys and sells two lots of goods, as shown below."
           },
           {
             "type": "table",
-            "caption": "Given commercial data",
+            "caption": "Purchase and sale of each lot",
             "columns": [
-              "Group",
-              "Quantity or cost",
-              "Selling condition"
+              "Lot",
+              "Quantity and cost price",
+              "Sale details"
             ],
             "rowSource": "lots"
           }
         ],
-        "prompt": "Find the overall profit or loss amount."
+        "prompt": "Find his overall profit or loss amount."
       },
       "explanation": {
         "opening": "This question asks for the overall rupee result, so only the two combined money totals are needed.",
@@ -901,10 +931,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A food distributor buys {totalQuantity} packs at ₹{unitCostPrice} each. Of these, {goodQuantity} good packs are sold at ₹{goodUnitSellingPrice} each and {spoiledQuantity} packs cannot be sold normally."
+            "content": "A food distributor buys {totalQuantity} packs of snacks at ₹{unitCostPrice} each. {goodQuantity} packs are sold at ₹{goodUnitSellingPrice} each, but {spoiledQuantity} packs cannot be sold normally."
           }
         ],
-        "prompt": "Find the minimum recovery per spoiled pack required to avoid an overall loss."
+        "prompt": "What is the minimum amount he must recover from each spoiled pack so that he does not make a loss?"
       },
       "explanation": {
         "opening": "The good stock produces a known receipt, while the spoiled stock must provide the remaining recovery needed for the target.",
