@@ -104,6 +104,71 @@ const COST_RUPEES = [
   2400, 3000, 3600, 4000, 4800, 6000, 7200, 8000, 9000, 9600, 12000, 14400,
   15000, 18000, 20000, 24000,
 ] as const;
+/**
+ * Price band per question language, matched to the items its stems talk about (a mixer is never priced like a laptop).
+ * All values are multiples of 40 so every 5%, 12.5%, 15% and 25% working lands on whole rupees.
+ */
+const QL_COST_BANDS: Readonly<Record<string, readonly number[]>> = {
+  "PNL-QL-001": [2400, 3200, 4000, 4800, 6000, 7200, 9600],
+  "PNL-QL-002": [4800, 6000, 7200, 9000, 12000, 15000],
+  "PNL-QL-003": [6000, 7200, 8000, 9600, 12000, 15000],
+  "PNL-QL-004": [8000, 9600, 12000, 15000, 18000, 24000],
+  "PNL-QL-005": [2400, 3200, 4000, 4800, 6000, 7200, 9600],
+  "PNL-QL-006": [8000, 9600, 12000, 15000, 18000, 24000],
+  "PNL-QL-007": [12000, 15000, 18000, 24000, 30000, 36000],
+  "PNL-QL-008": [4800, 6000, 7200, 9000, 12000, 15000],
+  "PNL-QL-009": [2400, 3200, 4000, 4800, 6000, 7200, 8000, 9600, 12000, 15000, 20000, 24000],
+  "PNL-QL-010": [8000, 9600, 12000, 15000, 18000, 24000],
+  "PNL-QL-011": [1600, 2000, 2400, 3200, 4000, 4800],
+  "PNL-QL-012": [2400, 3200, 4000, 4800, 6000, 7200, 9600],
+  "PNL-QL-013": [12000, 15000, 18000, 24000, 30000, 36000],
+  "PNL-QL-014": [2400, 3200, 4000, 4800, 6000, 7200, 8000, 9600, 12000, 15000, 20000, 24000],
+  "PNL-QL-015": [1200, 1600, 2000, 2400, 3200, 4000],
+  "PNL-QL-016": [2400, 3200, 4000, 4800, 6000, 7200, 8000, 9600, 12000, 15000, 20000, 24000],
+  "PNL-QL-017": [2400, 3200, 4000, 4800, 6000, 7200, 8000, 9600, 12000, 15000, 20000, 24000],
+  "PNL-QL-018": [12000, 15000, 18000, 24000, 30000, 36000],
+  "PNL-QL-019": [2400, 3200, 4000, 4800, 6000, 7200, 9600],
+  "PNL-QL-020": [4800, 6000, 7200, 9000, 12000, 15000],
+  "PNL-QL-021": [8000, 9600, 12000, 15000, 18000, 24000],
+  "PNL-QL-022": [2400, 3200, 4000, 4800, 6000, 7200],
+  "PNL-QL-023": [4800, 6000, 7200, 9000, 12000, 15000],
+  "PNL-QL-024": [2400, 3200, 4000, 4800, 6000, 7200, 8000, 9600, 12000, 15000, 20000, 24000],
+  "PNL-QL-025": [2400, 3200, 4000, 4800, 6000, 7200, 8000, 9600, 12000, 15000, 20000, 24000],
+  "PNL-QL-026": [2400, 3200, 4000, 4800, 6000, 7200, 8000, 9600, 12000, 15000, 20000, 24000],
+  "PNL-QL-027": [2400, 3200, 4000, 4800, 6000, 7200, 8000, 9600, 12000, 15000, 20000, 24000],
+  "PNL-QL-028": [2400, 3200, 4000, 4800, 6000, 7200, 8000, 9600, 12000, 15000, 20000, 24000],
+  "PNL-QL-029": [2400, 3200, 4000, 4800, 6000, 7200, 8000, 9600, 12000, 15000, 20000, 24000],
+  "PNL-QL-030": [2400, 3200, 4000, 4800, 6000, 7200, 9600],
+  "PNL-QL-031": [8000, 9600, 12000, 15000, 18000, 24000],
+  "PNL-QL-032": [2400, 3200, 4000, 4800, 6000, 7200, 8000, 9600, 12000, 15000, 20000, 24000],
+  "PNL-QL-033": [6000, 7200, 8000, 9600, 12000, 15000],
+  "PNL-QL-034": [4800, 6000, 7200, 9000, 12000, 15000],
+  "PNL-QL-035": [2400, 3200, 4000, 4800, 6000, 7200, 8000, 9600, 12000, 15000, 20000, 24000],
+  "PNL-QL-036": [8000, 9600, 12000, 15000, 18000, 24000],
+};
+/** Rates seen in real exam questions: modest profits, and losses that stay believable. */
+const PROFIT_RATE_VALUES: readonly Rational[] = [
+  rational(5),
+  rational(10),
+  rational(25, 2),
+  rational(15),
+  rational(20),
+  rational(25),
+  rational(30),
+  rational(40),
+];
+const LOSS_RATE_VALUES: readonly Rational[] = [
+  rational(5),
+  rational(10),
+  rational(25, 2),
+  rational(15),
+  rational(20),
+  rational(25),
+];
+const LOSS_DIRECTION_QL_IDS: ReadonlySet<string> = new Set([
+"PNL-QL-002", "PNL-QL-004", "PNL-QL-006", "PNL-QL-008", "PNL-QL-010", "PNL-QL-012", "PNL-QL-015", "PNL-QL-019", "PNL-QL-021", "PNL-QL-023", "PNL-QL-025", "PNL-QL-027", "PNL-QL-029", "PNL-QL-034",
+]);
+
 const RATE_VALUES: readonly Rational[] = [
   rational(5),
   rational(10),
@@ -253,18 +318,24 @@ function sellingPriceFromCost(
   );
 }
 
-function pickCost(random: SeededRandom) {
-  return moneyFromRupees(pickSeeded(random, COST_RUPEES));
+function pickCost(random: SeededRandom, qlId: string) {
+  return moneyFromRupees(pickSeeded(random, QL_COST_BANDS[qlId] ?? COST_RUPEES));
 }
 
-function pickRate(random: SeededRandom) {
-  return pickSeeded(random, RATE_VALUES);
-}
-
-function differentRate(random: SeededRandom, first: Rational) {
-  const eligible = RATE_VALUES.filter(
-    (value) => compareRational(value, first) !== 0,
+function pickRate(random: SeededRandom, qlId: string) {
+  return pickSeeded(
+    random,
+    LOSS_DIRECTION_QL_IDS.has(qlId) ? LOSS_RATE_VALUES : PROFIT_RATE_VALUES,
   );
+}
+
+function differentRate(
+  random: SeededRandom,
+  first: Rational,
+  direction: "PROFIT" | "LOSS" = "PROFIT",
+) {
+  const pool = direction === "LOSS" ? LOSS_RATE_VALUES : PROFIT_RATE_VALUES;
+  const eligible = pool.filter((value) => compareRational(value, first) !== 0);
   return pickSeeded(random, eligible);
 }
 
@@ -468,8 +539,8 @@ function generateCase(qlId: string, seed: string): GeneratedFundamentalCase {
   const registry = taskRegistry.entries[qlId];
   if (!registry) throw new Error(`Unknown CP-001 QL: ${qlId}`);
   const random = createSeededRandom(`${qlId}:${seed}:parameters`);
-  const costPrice = pickCost(random);
-  const ratePercent = pickRate(random);
+  const costPrice = pickCost(random, qlId);
+  const ratePercent = pickRate(random, qlId);
   let request: FundamentalSolveRequest;
 
   switch (qlId) {
@@ -625,7 +696,7 @@ function generateCase(qlId: string, seed: string): GeneratedFundamentalCase {
             ? pickSeeded(random, PROFIT_FOR_MARGIN_VALUES)
             : pickSeeded(
                 random,
-                RATE_VALUES.filter((value) => rationalToNumber(value) < 60),
+                LOSS_RATE_VALUES,
               ),
         fractionBase: "SELLING_PRICE",
       };
@@ -699,7 +770,7 @@ function generateCase(qlId: string, seed: string): GeneratedFundamentalCase {
       const secondRate =
         secondDirection === "NO_CHANGE"
           ? rational(0)
-          : differentRate(random, ratePercent);
+          : differentRate(random, ratePercent, secondDirection);
       request = {
         mode: "TWO_SELLING_CONDITIONS_TO_SECOND_RATE",
         firstSellingPrice: sellingPriceFromCost(

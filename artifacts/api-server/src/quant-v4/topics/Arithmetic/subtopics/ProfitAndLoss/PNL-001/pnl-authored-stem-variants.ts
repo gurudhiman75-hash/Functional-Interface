@@ -4,30 +4,30 @@ export type AuthoredStemLanguage = "en" | "hi" | "pa";
 const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, string]>> = {
   "PNL-QL-001": {
     "en": [
-      "A mixer bought for ₹{costPrice} is sold for ₹{sellingPrice}. Determine the profit or loss amount.",
-      "A retailer pays ₹{costPrice} for a mixer and receives ₹{sellingPrice} on sale. What is the profit or loss?"
+      "A trader pays ₹{costPrice} for a ceiling fan and sells it at ₹{sellingPrice}. Find his profit in rupees.",
+      "A dealer bought a microwave oven for ₹{costPrice} and later sold it for ₹{sellingPrice}. How much profit did he make on the sale?"
     ],
     "hi": [
-      "एक मिक्सर ₹{costPrice} में खरीदा और ₹{sellingPrice} में बेचा गया। लाभ या हानि की राशि ज्ञात कीजिए।",
-      "एक विक्रेता मिक्सर के लिए ₹{costPrice} देता है और उसे ₹{sellingPrice} में बेचता है। लाभ या हानि कितनी है?"
+      "एक व्यापारी सीलिंग फैन के लिए ₹{costPrice} देता है और उसे ₹{sellingPrice} में बेच देता है। उसका लाभ कितने रुपये है?",
+      "एक विक्रेता माइक्रोवेव ओवन ₹{costPrice} में खरीदता है और बाद में ₹{sellingPrice} में बेच देता है। इस बिक्री में उसे कितना लाभ हुआ?"
     ],
     "pa": [
-      "ਇੱਕ ਮਿਕਸਰ ₹{costPrice} ਵਿੱਚ ਖਰੀਦ ਕੇ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਿਆ ਗਿਆ। ਲਾਭ ਜਾਂ ਘਾਟੇ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
-      "ਇੱਕ ਵਿਕਰੇਤਾ ਮਿਕਸਰ ਲਈ ₹{costPrice} ਦਿੰਦਾ ਹੈ ਅਤੇ ਉਸਨੂੰ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਦਾ ਹੈ। ਲਾਭ ਜਾਂ ਘਾਟਾ ਕਿੰਨਾ ਹੈ?"
+      "ਇੱਕ ਵਪਾਰੀ ਸੀਲਿੰਗ ਫੈਨ ਲਈ ₹{costPrice} ਦਿੰਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ। ਉਸ ਦਾ ਲਾਭ ਕਿੰਨੇ ਰੁਪਏ ਹੈ?",
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਮਾਈਕ੍ਰੋਵੇਵ ਓਵਨ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ। ਇਸ ਵਿਕਰੀ ਵਿੱਚ ਉਸ ਨੂੰ ਕਿੰਨਾ ਲਾਭ ਹੋਇਆ?"
     ]
   },
   "PNL-QL-005": {
     "en": [
-      "An appliance costs ₹{costPrice}. What selling price will give a profit of {profitPercent}%?",
-      "A dealer buys an appliance for ₹{costPrice} and wants a {profitPercent}% profit. Find the required selling price."
+      "A ceiling fan costs a trader ₹{costPrice}. If he sells it at a profit of {profitPercent}%, find the selling price.",
+      "A dealer purchased a microwave oven at ₹{costPrice}. He sells it at a profit of {profitPercent}%. What is the selling price?"
     ],
     "hi": [
-      "एक उपकरण का क्रय मूल्य ₹{costPrice} है। {profitPercent}% लाभ के लिए उसका विक्रय मूल्य क्या होना चाहिए?",
-      "एक डीलर उपकरण ₹{costPrice} में खरीदता है और {profitPercent}% लाभ चाहता है। आवश्यक विक्रय मूल्य ज्ञात कीजिए।"
+      "एक व्यापारी की सीलिंग फैन की लागत ₹{costPrice} है। यदि वह इसे {profitPercent}% लाभ पर बेचे, तो विक्रय मूल्य ज्ञात कीजिए।",
+      "एक विक्रेता माइक्रोवेव ओवन ₹{costPrice} में खरीदता है। वह इसे {profitPercent}% लाभ पर बेचता है। विक्रय मूल्य क्या है?"
     ],
     "pa": [
-      "ਇੱਕ ਉਪਕਰਣ ਦਾ ਖਰੀਦ ਮੁੱਲ ₹{costPrice} ਹੈ। {profitPercent}% ਲਾਭ ਲਈ ਇਸਦਾ ਵਿਕਰੀ ਮੁੱਲ ਕਿੰਨਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ?",
-      "ਇੱਕ ਡੀਲਰ ਉਪਕਰਣ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ ਅਤੇ {profitPercent}% ਲਾਭ ਚਾਹੁੰਦਾ ਹੈ। ਲੋੜੀਂਦਾ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਵਪਾਰੀ ਦੀ ਸੀਲਿੰਗ ਫੈਨ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ। ਜੇ ਉਹ ਇਸ ਨੂੰ {profitPercent}% ਲਾਭ 'ਤੇ ਵੇਚੇ, ਤਾਂ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਮਾਈਕ੍ਰੋਵੇਵ ਓਵਨ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ। ਉਹ ਇਸ ਨੂੰ {profitPercent}% ਲਾਭ 'ਤੇ ਵੇਚਦਾ ਹੈ। ਵਿਕਰੀ ਮੁੱਲ ਕੀ ਹੈ?"
     ]
   },
   "PNL-QL-037": {
@@ -60,30 +60,30 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
   },
   "PNL-QL-002": {
     "en": [
-      "A study table costs a shopkeeper ₹{costPrice} and is sold for ₹{sellingPrice}. Find the profit or loss.",
-      "The purchase price of a study table is ₹{costPrice}, while its selling price is ₹{sellingPrice}. Determine the gain or loss amount."
+      "A trader pays ₹{costPrice} for a steel almirah and sells it at ₹{sellingPrice}. Find his loss in rupees.",
+      "A dealer bought a dining table for ₹{costPrice} and later sold it for ₹{sellingPrice}. How much loss did he bear on the sale?"
     ],
     "hi": [
-      "एक दुकानदार ने स्टडी टेबल ₹{costPrice} में खरीदी और ₹{sellingPrice} में बेची। लाभ या हानि ज्ञात कीजिए।",
-      "स्टडी टेबल का क्रय मूल्य ₹{costPrice} और विक्रय मूल्य ₹{sellingPrice} है। लाभ या हानि की राशि ज्ञात कीजिए।"
+      "एक व्यापारी स्टील की अलमारी के लिए ₹{costPrice} देता है और उसे ₹{sellingPrice} में बेच देता है। उसकी हानि कितने रुपये है?",
+      "एक विक्रेता डाइनिंग टेबल ₹{costPrice} में खरीदता है और बाद में ₹{sellingPrice} में बेच देता है। इस बिक्री में उसे कितनी हानि हुई?"
     ],
     "pa": [
-      "ਇੱਕ ਦੁਕਾਨਦਾਰ ਨੇ ਸਟਡੀ ਟੇਬਲ ₹{costPrice} ਵਿੱਚ ਖਰੀਦੀ ਅਤੇ ₹{sellingPrice} ਵਿੱਚ ਵੇਚੀ। ਲਾਭ ਜਾਂ ਘਾਟਾ ਪਤਾ ਕਰੋ।",
-      "ਸਟਡੀ ਟੇਬਲ ਦਾ ਖਰੀਦ ਮੁੱਲ ₹{costPrice} ਅਤੇ ਵਿਕਰੀ ਮੁੱਲ ₹{sellingPrice} ਹੈ। ਲਾਭ ਜਾਂ ਘਾਟੇ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਵਪਾਰੀ ਸਟੀਲ ਦੀ ਅਲਮਾਰੀ ਲਈ ₹{costPrice} ਦਿੰਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ। ਉਸ ਦੀ ਹਾਨੀ ਕਿੰਨੇ ਰੁਪਏ ਹੈ?",
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਡਾਈਨਿੰਗ ਟੇਬਲ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ। ਇਸ ਵਿਕਰੀ ਵਿੱਚ ਉਸ ਨੂੰ ਕਿੰਨੀ ਹਾਨੀ ਹੋਈ?"
     ]
   },
   "PNL-QL-006": {
     "en": [
-      "A machine costing ₹{costPrice} is sold at a loss of {lossPercent}%. Find its selling price.",
-      "If a machine bought for ₹{costPrice} is sold at {lossPercent}% loss, what amount is received?"
+      "A flour mill costs a trader ₹{costPrice}. If he sells it at a loss of {lossPercent}%, find the selling price.",
+      "A dealer purchased a generator at ₹{costPrice}. He sells it at a loss of {lossPercent}%. What is the selling price?"
     ],
     "hi": [
-      "₹{costPrice} की मशीन को {lossPercent}% हानि पर बेचा जाता है। उसका विक्रय मूल्य ज्ञात कीजिए।",
-      "₹{costPrice} में खरीदी गई मशीन को {lossPercent}% हानि पर बेचने पर कितनी राशि मिलेगी?"
+      "एक व्यापारी की आटा चक्की की लागत ₹{costPrice} है। यदि वह इसे {lossPercent}% हानि पर बेचे, तो विक्रय मूल्य ज्ञात कीजिए।",
+      "एक विक्रेता जनरेटर ₹{costPrice} में खरीदता है। वह इसे {lossPercent}% हानि पर बेचता है। विक्रय मूल्य क्या है?"
     ],
     "pa": [
-      "₹{costPrice} ਦੀ ਮਸ਼ੀਨ ਨੂੰ {lossPercent}% ਘਾਟੇ 'ਤੇ ਵੇਚਿਆ ਜਾਂਦਾ ਹੈ। ਇਸਦਾ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
-      "₹{costPrice} ਵਿੱਚ ਖਰੀਦੀ ਮਸ਼ੀਨ ਨੂੰ {lossPercent}% ਘਾਟੇ 'ਤੇ ਵੇਚਣ ਨਾਲ ਕਿੰਨੀ ਰਕਮ ਮਿਲੇਗੀ?"
+      "ਇੱਕ ਵਪਾਰੀ ਦੀ ਆਟਾ ਚੱਕੀ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ। ਜੇ ਉਹ ਇਸ ਨੂੰ {lossPercent}% ਹਾਨੀ 'ਤੇ ਵੇਚੇ, ਤਾਂ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਜਨਰੇਟਰ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ। ਉਹ ਇਸ ਨੂੰ {lossPercent}% ਹਾਨੀ 'ਤੇ ਵੇਚਦਾ ਹੈ। ਵਿਕਰੀ ਮੁੱਲ ਕੀ ਹੈ?"
     ]
   },
   "PNL-QL-039": {
@@ -1320,436 +1320,450 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
   },
   "PNL-QL-003": {
     "en": [
-      "A bicycle is bought for ₹{costPrice} and sold for ₹{sellingPrice}. Find the profit or loss percentage.",
-      "The cost price of a bicycle is ₹{costPrice} and its selling price is ₹{sellingPrice}. What is the percentage gain or loss?"
+      "A trader pays ₹{costPrice} for an exercise cycle and sells it at ₹{sellingPrice}. What is his profit percentage?",
+      "A dealer bought a sewing machine for ₹{costPrice} and later sold it for ₹{sellingPrice}. Find his profit percentage on this sale."
     ],
     "hi": [
-      "एक साइकिल ₹{costPrice} में खरीदी और ₹{sellingPrice} में बेची जाती है। लाभ या हानि प्रतिशत ज्ञात कीजिए।",
-      "साइकिल का क्रय मूल्य ₹{costPrice} और विक्रय मूल्य ₹{sellingPrice} है। प्रतिशत लाभ या हानि ज्ञात कीजिए।"
+      "एक व्यापारी एक्सरसाइज़ साइकिल के लिए ₹{costPrice} देता है और उसे ₹{sellingPrice} में बेच देता है। उसका लाभ प्रतिशत कितना है?",
+      "एक विक्रेता सिलाई मशीन ₹{costPrice} में खरीदता है और बाद में ₹{sellingPrice} में बेच देता है। इस बिक्री पर उसका लाभ प्रतिशत ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਇੱਕ ਸਾਈਕਲ ₹{costPrice} ਵਿੱਚ ਖਰੀਦੀ ਅਤੇ ₹{sellingPrice} ਵਿੱਚ ਵੇਚੀ ਜਾਂਦੀ ਹੈ। ਲਾਭ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
-      "ਸਾਈਕਲ ਦਾ ਖਰੀਦ ਮੁੱਲ ₹{costPrice} ਅਤੇ ਵਿਕਰੀ ਮੁੱਲ ₹{sellingPrice} ਹੈ। ਪ੍ਰਤੀਸ਼ਤ ਲਾਭ ਜਾਂ ਘਾਟਾ ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਵਪਾਰੀ ਐਕਸਰਸਾਈਜ਼ ਸਾਈਕਲ ਲਈ ₹{costPrice} ਦਿੰਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ। ਉਸ ਦਾ ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੈ?",
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਸਿਲਾਈ ਮਸ਼ੀਨ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ। ਇਸ ਵਿਕਰੀ 'ਤੇ ਉਸ ਦਾ ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-004": {
     "en": [
-      "A power tiller costs ₹{costPrice} and is sold for ₹{sellingPrice}. Calculate the percentage gain or loss.",
-      "An equipment trader pays ₹{costPrice} for a power tiller and receives ₹{sellingPrice} on sale. Find the profit or loss rate."
+      "A trader pays ₹{costPrice} for a flour mill and sells it at ₹{sellingPrice}. What is his loss percentage?",
+      "A dealer bought a generator for ₹{costPrice} and later sold it for ₹{sellingPrice}. Find his loss percentage on this sale."
     ],
     "hi": [
-      "पावर टिलर का क्रय मूल्य ₹{costPrice} और विक्रय मूल्य ₹{sellingPrice} है। प्रतिशत लाभ या हानि ज्ञात कीजिए।",
-      "एक उपकरण व्यापारी पावर टिलर के लिए ₹{costPrice} देता है और बिक्री पर ₹{sellingPrice} प्राप्त करता है। लाभ या हानि की दर ज्ञात कीजिए।"
+      "एक व्यापारी आटा चक्की के लिए ₹{costPrice} देता है और उसे ₹{sellingPrice} में बेच देता है। उसका हानि प्रतिशत कितना है?",
+      "एक विक्रेता जनरेटर ₹{costPrice} में खरीदता है और बाद में ₹{sellingPrice} में बेच देता है। इस बिक्री पर उसका हानि प्रतिशत ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਪਾਵਰ ਟਿਲਰ ਦਾ ਖਰੀਦ ਮੁੱਲ ₹{costPrice} ਅਤੇ ਵਿਕਰੀ ਮੁੱਲ ₹{sellingPrice} ਹੈ। ਪ੍ਰਤੀਸ਼ਤ ਲਾਭ ਜਾਂ ਘਾਟਾ ਪਤਾ ਕਰੋ।",
-      "ਇੱਕ ਉਪਕਰਣ ਵਪਾਰੀ ਪਾਵਰ ਟਿਲਰ ਲਈ ₹{costPrice} ਦਿੰਦਾ ਹੈ ਅਤੇ ਵਿਕਰੀ 'ਤੇ ₹{sellingPrice} ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ। ਲਾਭ ਜਾਂ ਘਾਟੇ ਦੀ ਦਰ ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਵਪਾਰੀ ਆਟਾ ਚੱਕੀ ਲਈ ₹{costPrice} ਦਿੰਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ। ਉਸ ਦਾ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੈ?",
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਜਨਰੇਟਰ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ। ਇਸ ਵਿਕਰੀ 'ਤੇ ਉਸ ਦਾ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-007": {
     "en": [
-      "A refurbished laptop is sold for ₹{sellingPrice} at {profitPercent}% profit. Find its cost price.",
-      "The selling price of a refurbished laptop is ₹{sellingPrice}, which includes a profit of {profitPercent}%. What was the original cost price?"
+      "A laptop was sold for ₹{sellingPrice}, giving a profit of {profitPercent}%. What was its cost price?",
+      "By selling an LED television for ₹{sellingPrice}, a dealer makes a profit of {profitPercent}%. How much did he pay for it?"
     ],
     "hi": [
-      "एक रिफर्बिश्ड लैपटॉप ₹{sellingPrice} में {profitPercent}% लाभ पर बेचा जाता है। उसका क्रय मूल्य ज्ञात कीजिए।",
-      "रिफर्बिश्ड लैपटॉप का विक्रय मूल्य ₹{sellingPrice} है, जिसमें {profitPercent}% लाभ शामिल है। मूल क्रय मूल्य क्या था?"
+      "एक व्यापारी लैपटॉप ₹{sellingPrice} में बेचता है और उसे {profitPercent}% लाभ होता है। उसने इसे कितने में खरीदा था?",
+      "एलईडी टीवी ₹{sellingPrice} में बेचने पर एक विक्रेता को {profitPercent}% लाभ होता है। उसने इसे कितने में खरीदा था?"
     ],
     "pa": [
-      "ਇੱਕ ਰੀਫਰਬਿਸ਼ਡ ਲੈਪਟਾਪ ₹{sellingPrice} ਵਿੱਚ {profitPercent}% ਲਾਭ 'ਤੇ ਵੇਚਿਆ ਜਾਂਦਾ ਹੈ। ਇਸਦਾ ਖਰੀਦ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
-      "ਰੀਫਰਬਿਸ਼ਡ ਲੈਪਟਾਪ ਦਾ ਵਿਕਰੀ ਮੁੱਲ ₹{sellingPrice} ਹੈ, ਜਿਸ ਵਿੱਚ {profitPercent}% ਲਾਭ ਸ਼ਾਮਲ ਹੈ। ਮੂਲ ਖਰੀਦ ਮੁੱਲ ਕੀ ਸੀ?"
+      "ਇੱਕ ਵਪਾਰੀ ਲੈਪਟਾਪ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ {profitPercent}% ਲਾਭ ਹੁੰਦਾ ਹੈ। ਉਸ ਨੇ ਇਸ ਨੂੰ ਕਿੰਨੇ ਵਿੱਚ ਖਰੀਦਿਆ ਸੀ?",
+      "ਐੱਲਈਡੀ ਟੀਵੀ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਿਕਰੇਤਾ ਨੂੰ {profitPercent}% ਲਾਭ ਹੁੰਦਾ ਹੈ। ਉਸ ਨੇ ਇਸ ਨੂੰ ਕਿੰਨੇ ਵਿੱਚ ਖਰੀਦਿਆ ਸੀ?"
     ]
   },
   "PNL-QL-008": {
     "en": [
-      "A cupboard is sold for ₹{sellingPrice} at a loss of {lossPercent}%. Find its cost price.",
-      "After a {lossPercent}% loss, a cupboard sells for ₹{sellingPrice}. What was its original cost price?"
+      "A steel almirah was sold for ₹{sellingPrice}, giving a loss of {lossPercent}%. What was its cost price?",
+      "By selling a dining table for ₹{sellingPrice}, a dealer makes a loss of {lossPercent}%. How much did he pay for it?"
     ],
     "hi": [
-      "एक अलमारी ₹{sellingPrice} में {lossPercent}% हानि पर बेची जाती है। उसका क्रय मूल्य ज्ञात कीजिए।",
-      "{lossPercent}% हानि के बाद अलमारी ₹{sellingPrice} में बिकती है। उसका मूल क्रय मूल्य क्या था?"
+      "एक व्यापारी स्टील की अलमारी ₹{sellingPrice} में बेचता है और उसे {lossPercent}% हानि होती है। उसने इसे कितने में खरीदा था?",
+      "डाइनिंग टेबल ₹{sellingPrice} में बेचने पर एक विक्रेता को {lossPercent}% हानि होती है। उसने इसे कितने में खरीदा था?"
     ],
     "pa": [
-      "ਇੱਕ ਅਲਮਾਰੀ ₹{sellingPrice} ਵਿੱਚ {lossPercent}% ਘਾਟੇ 'ਤੇ ਵੇਚੀ ਜਾਂਦੀ ਹੈ। ਇਸਦਾ ਖਰੀਦ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
-      "{lossPercent}% ਘਾਟੇ ਤੋਂ ਬਾਅਦ ਅਲਮਾਰੀ ₹{sellingPrice} ਵਿੱਚ ਵਿਕਦੀ ਹੈ। ਇਸਦਾ ਮੂਲ ਖਰੀਦ ਮੁੱਲ ਕੀ ਸੀ?"
+      "ਇੱਕ ਵਪਾਰੀ ਸਟੀਲ ਦੀ ਅਲਮਾਰੀ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ {lossPercent}% ਹਾਨੀ ਹੁੰਦੀ ਹੈ। ਉਸ ਨੇ ਇਸ ਨੂੰ ਕਿੰਨੇ ਵਿੱਚ ਖਰੀਦਿਆ ਸੀ?",
+      "ਡਾਈਨਿੰਗ ਟੇਬਲ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਿਕਰੇਤਾ ਨੂੰ {lossPercent}% ਹਾਨੀ ਹੁੰਦੀ ਹੈ। ਉਸ ਨੇ ਇਸ ਨੂੰ ਕਿੰਨੇ ਵਿੱਚ ਖਰੀਦਿਆ ਸੀ?"
     ]
   },
   "PNL-QL-009": {
     "en": [
-      "A wholesaler earns ₹{profitAmount}, equal to {profitPercent}% of cost price. Find the cost price.",
-      "A profit of ₹{profitAmount} represents {profitPercent}% of the original cost. What is the cost price?"
+      "The profit on an item is ₹{profitAmount}, equal to {profitPercent}% of what the trader paid for it. How much did the trader pay?",
+      "A dealer sells a product at a profit of ₹{profitAmount}. This is {profitPercent}% of the cost. What is the cost price?"
     ],
     "hi": [
-      "एक थोक व्यापारी ₹{profitAmount} लाभ कमाता है, जो क्रय मूल्य का {profitPercent}% है। क्रय मूल्य ज्ञात कीजिए।",
-      "₹{profitAmount} का लाभ मूल लागत का {profitPercent}% है। क्रय मूल्य क्या है?"
+      "एक चीज़ पर व्यापारी का लाभ ₹{profitAmount} है, जो उसके द्वारा चुकाई गई राशि का {profitPercent}% है। व्यापारी ने कितने रुपये चुकाए थे?",
+      "एक विक्रेता एक उत्पाद बेचकर ₹{profitAmount} का लाभ पाता है। यह लागत का {profitPercent}% है। क्रय मूल्य कितना है?"
     ],
     "pa": [
-      "ਇੱਕ ਥੋਕ ਵਪਾਰੀ ₹{profitAmount} ਲਾਭ ਕਮਾਉਂਦਾ ਹੈ, ਜੋ ਖਰੀਦ ਮੁੱਲ ਦਾ {profitPercent}% ਹੈ। ਖਰੀਦ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
-      "₹{profitAmount} ਦਾ ਲਾਭ ਮੂਲ ਲਾਗਤ ਦਾ {profitPercent}% ਹੈ। ਖਰੀਦ ਮੁੱਲ ਕੀ ਹੈ?"
+      "ਇੱਕ ਚੀਜ਼ 'ਤੇ ਵਪਾਰੀ ਦਾ ਲਾਭ ₹{profitAmount} ਹੈ, ਜੋ ਉਸ ਵੱਲੋਂ ਦਿੱਤੀ ਰਕਮ ਦਾ {profitPercent}% ਹੈ। ਵਪਾਰੀ ਨੇ ਕਿੰਨੇ ਰੁਪਏ ਦਿੱਤੇ ਸਨ?",
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਇੱਕ ਉਤਪਾਦ ਵੇਚ ਕੇ ₹{profitAmount} ਦਾ ਲਾਭ ਪਾਉਂਦਾ ਹੈ। ਇਹ ਲਾਗਤ ਦਾ {profitPercent}% ਹੈ। ਲਾਗਤ ਮੁੱਲ ਕਿੰਨਾ ਹੈ?"
     ]
   },
   "PNL-QL-010": {
     "en": [
-      "A spare-parts kit is sold at a loss of ₹{lossAmount}, which is {lossPercent}% of cost price. Find the cost price.",
-      "The loss on a spare-parts kit is ₹{lossAmount}, equal to {lossPercent}% of its original cost. What was the cost price?"
+      "The loss on a flour mill is ₹{lossAmount}, equal to {lossPercent}% of what the trader paid for it. How much did the trader pay?",
+      "A dealer sells a generator at a loss of ₹{lossAmount}. This is {lossPercent}% of the cost. What is the cost price?"
     ],
     "hi": [
-      "एक स्पेयर-पार्ट्स किट पर ₹{lossAmount} की हानि होती है, जो क्रय मूल्य का {lossPercent}% है। क्रय मूल्य ज्ञात कीजिए।",
-      "स्पेयर-पार्ट्स किट पर ₹{lossAmount} की हानि मूल लागत के {lossPercent}% के बराबर है। क्रय मूल्य क्या था?"
+      "आटा चक्की पर व्यापारी की हानि ₹{lossAmount} है, जो उसके द्वारा चुकाई गई राशि का {lossPercent}% है। व्यापारी ने कितने रुपये चुकाए थे?",
+      "एक विक्रेता जनरेटर बेचकर ₹{lossAmount} की हानि पाता है। यह लागत का {lossPercent}% है। क्रय मूल्य कितना है?"
     ],
     "pa": [
-      "ਇੱਕ ਸਪੇਅਰ-ਪਾਰਟਸ ਕਿਟ 'ਤੇ ₹{lossAmount} ਦਾ ਘਾਟਾ ਹੁੰਦਾ ਹੈ, ਜੋ ਖਰੀਦ ਮੁੱਲ ਦਾ {lossPercent}% ਹੈ। ਖਰੀਦ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
-      "ਸਪੇਅਰ-ਪਾਰਟਸ ਕਿਟ 'ਤੇ ₹{lossAmount} ਦਾ ਘਾਟਾ ਮੂਲ ਲਾਗਤ ਦੇ {lossPercent}% ਦੇ ਬਰਾਬਰ ਹੈ। ਖਰੀਦ ਮੁੱਲ ਕੀ ਸੀ?"
+      "ਆਟਾ ਚੱਕੀ 'ਤੇ ਵਪਾਰੀ ਦੀ ਹਾਨੀ ₹{lossAmount} ਹੈ, ਜੋ ਉਸ ਵੱਲੋਂ ਦਿੱਤੀ ਰਕਮ ਦਾ {lossPercent}% ਹੈ। ਵਪਾਰੀ ਨੇ ਕਿੰਨੇ ਰੁਪਏ ਦਿੱਤੇ ਸਨ?",
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਜਨਰੇਟਰ ਵੇਚ ਕੇ ₹{lossAmount} ਦੀ ਹਾਨੀ ਪਾਉਂਦਾ ਹੈ। ਇਹ ਲਾਗਤ ਦਾ {lossPercent}% ਹੈ। ਲਾਗਤ ਮੁੱਲ ਕਿੰਨਾ ਹੈ?"
     ]
   },
   "PNL-QL-011": {
     "en": [
-      "A cricket kit costs ₹{costPrice} and gives a profit of ₹{profitAmount}. Find the profit percentage.",
-      "The gain on a cricket kit is ₹{profitAmount} on a cost price of ₹{costPrice}. What is the profit rate?"
+      "A shopkeeper bought a badminton racket set for ₹{costPrice} and gained ₹{profitAmount} on selling it. What is his profit percentage?",
+      "A trader's cost for a football kit is ₹{costPrice}. On selling it he makes a profit of ₹{profitAmount}. Find the profit percentage on cost price."
     ],
     "hi": [
-      "क्रिकेट किट का क्रय मूल्य ₹{costPrice} है और उस पर ₹{profitAmount} लाभ होता है। लाभ प्रतिशत ज्ञात कीजिए।",
-      "₹{costPrice} लागत वाली क्रिकेट किट पर ₹{profitAmount} का लाभ होता है। लाभ की दर क्या है?"
+      "एक दुकानदार बैडमिंटन रैकेट सेट ₹{costPrice} में खरीदकर बेचने पर ₹{profitAmount} कमाता है। उसका लाभ प्रतिशत कितना है?",
+      "एक व्यापारी की फुटबॉल किट की लागत ₹{costPrice} है। इसे बेचने पर उसे ₹{profitAmount} का लाभ होता है। क्रय मूल्य पर लाभ प्रतिशत ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਕ੍ਰਿਕਟ ਕਿਟ ਦਾ ਖਰੀਦ ਮੁੱਲ ₹{costPrice} ਹੈ ਅਤੇ ਇਸ 'ਤੇ ₹{profitAmount} ਲਾਭ ਹੁੰਦਾ ਹੈ। ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
-      "₹{costPrice} ਲਾਗਤ ਵਾਲੀ ਕ੍ਰਿਕਟ ਕਿਟ 'ਤੇ ₹{profitAmount} ਦਾ ਲਾਭ ਹੁੰਦਾ ਹੈ। ਲਾਭ ਦੀ ਦਰ ਕੀ ਹੈ?"
+      "ਇੱਕ ਦੁਕਾਨਦਾਰ ਬੈਡਮਿੰਟਨ ਰੈਕੇਟ ਸੈੱਟ ₹{costPrice} ਵਿੱਚ ਖਰੀਦ ਕੇ ਵੇਚਣ 'ਤੇ ₹{profitAmount} ਕਮਾਉਂਦਾ ਹੈ। ਉਸ ਦਾ ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੈ?",
+      "ਇੱਕ ਵਪਾਰੀ ਦੀ ਫੁੱਟਬਾਲ ਕਿੱਟ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ। ਇਸ ਨੂੰ ਵੇਚਣ 'ਤੇ ਉਸ ਨੂੰ ₹{profitAmount} ਦਾ ਲਾਭ ਹੁੰਦਾ ਹੈ। ਲਾਗਤ ਮੁੱਲ 'ਤੇ ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-012": {
     "en": [
-      "A decorative lamp costs ₹{costPrice} and is sold at a loss of ₹{lossAmount}. Find the loss percentage.",
-      "On a lamp costing ₹{costPrice}, the seller loses ₹{lossAmount}. What is the percentage loss?"
+      "A shopkeeper bought a ceiling fan for ₹{costPrice} and lost ₹{lossAmount} on selling it. What is his loss percentage?",
+      "A trader's cost for a microwave oven is ₹{costPrice}. On selling it he makes a loss of ₹{lossAmount}. Find the loss percentage on cost price."
     ],
     "hi": [
-      "एक सजावटी लैम्प का क्रय मूल्य ₹{costPrice} है और उस पर ₹{lossAmount} की हानि होती है। हानि प्रतिशत ज्ञात कीजिए।",
-      "₹{costPrice} लागत वाले लैम्प पर विक्रेता को ₹{lossAmount} की हानि होती है। हानि प्रतिशत क्या है?"
+      "एक दुकानदार सीलिंग फैन ₹{costPrice} में खरीदकर बेचने पर ₹{lossAmount} गँवाता है। उसका हानि प्रतिशत कितना है?",
+      "एक व्यापारी की माइक्रोवेव ओवन की लागत ₹{costPrice} है। इसे बेचने पर उसे ₹{lossAmount} की हानि होती है। क्रय मूल्य पर हानि प्रतिशत ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਇੱਕ ਸਜਾਵਟੀ ਲੈਂਪ ਦਾ ਖਰੀਦ ਮੁੱਲ ₹{costPrice} ਹੈ ਅਤੇ ਇਸ 'ਤੇ ₹{lossAmount} ਦਾ ਘਾਟਾ ਹੁੰਦਾ ਹੈ। ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
-      "₹{costPrice} ਲਾਗਤ ਵਾਲੇ ਲੈਂਪ 'ਤੇ ਵਿਕਰੇਤਾ ਨੂੰ ₹{lossAmount} ਦਾ ਘਾਟਾ ਹੁੰਦਾ ਹੈ। ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਕੀ ਹੈ?"
+      "ਇੱਕ ਦੁਕਾਨਦਾਰ ਸੀਲਿੰਗ ਫੈਨ ₹{costPrice} ਵਿੱਚ ਖਰੀਦ ਕੇ ਵੇਚਣ 'ਤੇ ₹{lossAmount} ਗੁਆਉਂਦਾ ਹੈ। ਉਸ ਦਾ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੈ?",
+      "ਇੱਕ ਵਪਾਰੀ ਦੀ ਮਾਈਕ੍ਰੋਵੇਵ ਓਵਨ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ। ਇਸ ਨੂੰ ਵੇਚਣ 'ਤੇ ਉਸ ਨੂੰ ₹{lossAmount} ਦੀ ਹਾਨੀ ਹੁੰਦੀ ਹੈ। ਲਾਗਤ ਮੁੱਲ 'ਤੇ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-013": {
     "en": [
-      "The ratio of cost price to selling price is {costPart}:{sellingPart}. Find the profit or loss percentage.",
-      "For an item, CP:SP = {costPart}:{sellingPart}. What is the percentage gain or loss?"
+      "A dealer finds that the cost price of a laptop is to its selling price as {costPart} : {sellingPart}. What is his profit or loss percentage?",
+      "For an LED television, CP : SP = {costPart} : {sellingPart}. Find the gain or loss percentage."
     ],
     "hi": [
-      "क्रय मूल्य और विक्रय मूल्य का अनुपात {costPart}:{sellingPart} है। लाभ या हानि प्रतिशत ज्ञात कीजिए।",
-      "किसी वस्तु के लिए क्रय मूल्य : विक्रय मूल्य = {costPart}:{sellingPart} है। प्रतिशत लाभ या हानि ज्ञात कीजिए।"
+      "एक विक्रेता पाता है कि लैपटॉप का क्रय मूल्य : विक्रय मूल्य = {costPart} : {sellingPart} है। उसका लाभ या हानि प्रतिशत कितना है?",
+      "एलईडी टीवी के लिए क्रय मूल्य : विक्रय मूल्य = {costPart} : {sellingPart} है। लाभ या हानि प्रतिशत ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਖਰੀਦ ਮੁੱਲ ਅਤੇ ਵਿਕਰੀ ਮੁੱਲ ਦਾ ਅਨੁਪਾਤ {costPart}:{sellingPart} ਹੈ। ਲਾਭ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
-      "ਕਿਸੇ ਵਸਤ ਲਈ ਖਰੀਦ ਮੁੱਲ : ਵਿਕਰੀ ਮੁੱਲ = {costPart}:{sellingPart} ਹੈ। ਪ੍ਰਤੀਸ਼ਤ ਲਾਭ ਜਾਂ ਘਾਟਾ ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਦੇਖਦਾ ਹੈ ਕਿ ਲੈਪਟਾਪ ਦਾ ਲਾਗਤ ਮੁੱਲ : ਵਿਕਰੀ ਮੁੱਲ = {costPart} : {sellingPart} ਹੈ। ਉਸ ਦਾ ਲਾਭ ਜਾਂ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੈ?",
+      "ਐੱਲਈਡੀ ਟੀਵੀ ਲਈ ਲਾਗਤ ਮੁੱਲ : ਵਿਕਰੀ ਮੁੱਲ = {costPart} : {sellingPart} ਹੈ। ਲਾਭ ਜਾਂ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-014": {
     "en": [
-      "An item is sold at {profitPercent}% profit. Find the ratio of cost price to selling price.",
-      "A sale gives {profitPercent}% gain on cost price. What is the CP:SP ratio?"
+      "A trader sells an item at {profitPercent}% profit. What is the ratio of cost price to selling price?",
+      "A dealer sells a product at a profit of {profitPercent}%. Write the cost price to selling price ratio in its simplest form."
     ],
     "hi": [
-      "किसी वस्तु को {profitPercent}% लाभ पर बेचा जाता है। क्रय मूल्य और विक्रय मूल्य का अनुपात ज्ञात कीजिए।",
-      "बिक्री में क्रय मूल्य पर {profitPercent}% लाभ होता है। क्रय मूल्य : विक्रय मूल्य का अनुपात क्या है?"
+      "एक व्यापारी एक चीज़ {profitPercent}% लाभ पर बेचता है। क्रय मूल्य : विक्रय मूल्य क्या है?",
+      "एक विक्रेता एक उत्पाद {profitPercent}% लाभ पर बेचता है। क्रय मूल्य : विक्रय मूल्य को सरलतम रूप में लिखिए।"
     ],
     "pa": [
-      "ਕਿਸੇ ਵਸਤ ਨੂੰ {profitPercent}% ਲਾਭ 'ਤੇ ਵੇਚਿਆ ਜਾਂਦਾ ਹੈ। ਖਰੀਦ ਮੁੱਲ ਅਤੇ ਵਿਕਰੀ ਮੁੱਲ ਦਾ ਅਨੁਪਾਤ ਪਤਾ ਕਰੋ।",
-      "ਵਿਕਰੀ ਵਿੱਚ ਖਰੀਦ ਮੁੱਲ 'ਤੇ {profitPercent}% ਲਾਭ ਹੁੰਦਾ ਹੈ। ਖਰੀਦ ਮੁੱਲ : ਵਿਕਰੀ ਮੁੱਲ ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ?"
+      "ਇੱਕ ਵਪਾਰੀ ਇੱਕ ਚੀਜ਼ {profitPercent}% ਲਾਭ 'ਤੇ ਵੇਚਦਾ ਹੈ। ਲਾਗਤ ਮੁੱਲ : ਵਿਕਰੀ ਮੁੱਲ ਕੀ ਹੈ?",
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਇੱਕ ਉਤਪਾਦ {profitPercent}% ਲਾਭ 'ਤੇ ਵੇਚਦਾ ਹੈ। ਲਾਗਤ ਮੁੱਲ : ਵਿਕਰੀ ਮੁੱਲ ਨੂੰ ਸਭ ਤੋਂ ਸਰਲ ਰੂਪ ਵਿੱਚ ਲਿਖੋ।"
     ]
   },
   "PNL-QL-015": {
     "en": [
-      "An item is sold at {lossPercent}% loss. Find the ratio of cost price to selling price.",
-      "A sale results in {lossPercent}% loss on cost price. What is the CP:SP ratio?"
+      "A trader sells a blazer at {lossPercent}% loss. What is the ratio of cost price to selling price?",
+      "A dealer sells a leather bag at a loss of {lossPercent}%. Write the cost price to selling price ratio in its simplest form."
     ],
     "hi": [
-      "किसी वस्तु को {lossPercent}% हानि पर बेचा जाता है। क्रय मूल्य और विक्रय मूल्य का अनुपात ज्ञात कीजिए।",
-      "बिक्री में क्रय मूल्य पर {lossPercent}% हानि होती है। क्रय मूल्य : विक्रय मूल्य का अनुपात क्या है?"
+      "एक व्यापारी ब्लेज़र {lossPercent}% हानि पर बेचता है। क्रय मूल्य : विक्रय मूल्य क्या है?",
+      "एक विक्रेता लेदर बैग {lossPercent}% हानि पर बेचता है। क्रय मूल्य : विक्रय मूल्य को सरलतम रूप में लिखिए।"
     ],
     "pa": [
-      "ਕਿਸੇ ਵਸਤ ਨੂੰ {lossPercent}% ਘਾਟੇ 'ਤੇ ਵੇਚਿਆ ਜਾਂਦਾ ਹੈ। ਖਰੀਦ ਮੁੱਲ ਅਤੇ ਵਿਕਰੀ ਮੁੱਲ ਦਾ ਅਨੁਪਾਤ ਪਤਾ ਕਰੋ।",
-      "ਵਿਕਰੀ ਵਿੱਚ ਖਰੀਦ ਮੁੱਲ 'ਤੇ {lossPercent}% ਘਾਟਾ ਹੁੰਦਾ ਹੈ। ਖਰੀਦ ਮੁੱਲ : ਵਿਕਰੀ ਮੁੱਲ ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ?"
+      "ਇੱਕ ਵਪਾਰੀ ਬਲੇਜ਼ਰ {lossPercent}% ਹਾਨੀ 'ਤੇ ਵੇਚਦਾ ਹੈ। ਲਾਗਤ ਮੁੱਲ : ਵਿਕਰੀ ਮੁੱਲ ਕੀ ਹੈ?",
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਲੈਦਰ ਬੈਗ {lossPercent}% ਹਾਨੀ 'ਤੇ ਵੇਚਦਾ ਹੈ। ਲਾਗਤ ਮੁੱਲ : ਵਿਕਰੀ ਮੁੱਲ ਨੂੰ ਸਭ ਤੋਂ ਸਰਲ ਰੂਪ ਵਿੱਚ ਲਿਖੋ।"
     ]
   },
   "PNL-QL-016": {
     "en": [
-      "Profit is {marginPercent}% of the selling price. Find the profit percentage on cost price.",
-      "A seller's profit equals {marginPercent}% of SP. Express that profit as a percentage of CP."
+      "A shopkeeper's profit on an item equals {marginPercent}% of its selling price. What is his profit percentage on cost price?",
+      "The profit made on a product is {marginPercent}% of the price at which it is sold. Express this profit as a percentage of the cost price."
     ],
     "hi": [
-      "लाभ विक्रय मूल्य का {marginPercent}% है। क्रय मूल्य पर लाभ प्रतिशत ज्ञात कीजिए।",
-      "विक्रेता का लाभ विक्रय मूल्य के {marginPercent}% के बराबर है। इसे क्रय मूल्य के प्रतिशत के रूप में व्यक्त कीजिए।"
+      "एक दुकानदार का एक चीज़ पर लाभ उसके विक्रय मूल्य के {marginPercent}% के बराबर है। क्रय मूल्य पर उसका लाभ प्रतिशत कितना है?",
+      "एक उत्पाद पर हुआ लाभ उसके विक्रय मूल्य का {marginPercent}% है। इस लाभ को क्रय मूल्य के प्रतिशत के रूप में ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਲਾਭ ਵਿਕਰੀ ਮੁੱਲ ਦਾ {marginPercent}% ਹੈ। ਖਰੀਦ ਮੁੱਲ 'ਤੇ ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
-      "ਵਿਕਰੇਤਾ ਦਾ ਲਾਭ ਵਿਕਰੀ ਮੁੱਲ ਦੇ {marginPercent}% ਦੇ ਬਰਾਬਰ ਹੈ। ਇਸਨੂੰ ਖਰੀਦ ਮੁੱਲ ਦੇ ਪ੍ਰਤੀਸ਼ਤ ਵਜੋਂ ਦਰਸਾਓ।"
+      "ਇੱਕ ਦੁਕਾਨਦਾਰ ਦਾ ਇੱਕ ਚੀਜ਼ 'ਤੇ ਲਾਭ ਉਸ ਦੇ ਵਿਕਰੀ ਮੁੱਲ ਦੇ {marginPercent}% ਦੇ ਬਰਾਬਰ ਹੈ। ਲਾਗਤ ਮੁੱਲ 'ਤੇ ਉਸ ਦਾ ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੈ?",
+      "ਇੱਕ ਉਤਪਾਦ 'ਤੇ ਹੋਇਆ ਲਾਭ ਉਸ ਦੇ ਵਿਕਰੀ ਮੁੱਲ ਦਾ {marginPercent}% ਹੈ। ਇਸ ਲਾਭ ਨੂੰ ਲਾਗਤ ਮੁੱਲ ਦੇ ਪ੍ਰਤੀਸ਼ਤ ਵਜੋਂ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-017": {
     "en": [
-      "A seller earns {profitPercent}% profit on cost price. Express the profit as a percentage of selling price.",
-      "Profit is {profitPercent}% of CP. What percentage of SP does this profit represent?"
+      "A trader sells an item at a profit of {profitPercent}% on cost price. Express the profit as a percentage of the selling price.",
+      "The profit on a product is {profitPercent}% of its cost price. What is the profit as a percentage of the selling price?"
     ],
     "hi": [
-      "विक्रेता क्रय मूल्य पर {profitPercent}% लाभ कमाता है। लाभ को विक्रय मूल्य के प्रतिशत के रूप में व्यक्त कीजिए।",
-      "लाभ क्रय मूल्य का {profitPercent}% है। यह विक्रय मूल्य का कितने प्रतिशत है?"
+      "एक व्यापारी एक चीज़ क्रय मूल्य पर {profitPercent}% लाभ लेकर बेचता है। इस लाभ को विक्रय मूल्य के प्रतिशत के रूप में ज्ञात कीजिए।",
+      "एक उत्पाद पर लाभ उसके क्रय मूल्य का {profitPercent}% है। विक्रय मूल्य के प्रतिशत के रूप में लाभ कितना है?"
     ],
     "pa": [
-      "ਵਿਕਰੇਤਾ ਖਰੀਦ ਮੁੱਲ 'ਤੇ {profitPercent}% ਲਾਭ ਕਮਾਉਂਦਾ ਹੈ। ਲਾਭ ਨੂੰ ਵਿਕਰੀ ਮੁੱਲ ਦੇ ਪ੍ਰਤੀਸ਼ਤ ਵਜੋਂ ਦਰਸਾਓ।",
-      "ਲਾਭ ਖਰੀਦ ਮੁੱਲ ਦਾ {profitPercent}% ਹੈ। ਇਹ ਵਿਕਰੀ ਮੁੱਲ ਦਾ ਕਿੰਨਾ ਪ੍ਰਤੀਸ਼ਤ ਹੈ?"
+      "ਇੱਕ ਵਪਾਰੀ ਇੱਕ ਚੀਜ਼ ਲਾਗਤ ਮੁੱਲ 'ਤੇ {profitPercent}% ਲਾਭ ਲੈ ਕੇ ਵੇਚਦਾ ਹੈ। ਇਸ ਲਾਭ ਨੂੰ ਵਿਕਰੀ ਮੁੱਲ ਦੇ ਪ੍ਰਤੀਸ਼ਤ ਵਜੋਂ ਪਤਾ ਕਰੋ।",
+      "ਇੱਕ ਉਤਪਾਦ 'ਤੇ ਲਾਭ ਉਸ ਦੇ ਲਾਗਤ ਮੁੱਲ ਦਾ {profitPercent}% ਹੈ। ਵਿਕਰੀ ਮੁੱਲ ਦੇ ਪ੍ਰਤੀਸ਼ਤ ਵਜੋਂ ਲਾਭ ਕਿੰਨਾ ਹੈ?"
     ]
   },
   "PNL-QL-018": {
     "en": [
-      "A printer costs ₹{costPrice}. Find the profit amount at {profitPercent}% profit.",
-      "The cost price is ₹{costPrice}. How much profit is earned if the gain rate is {profitPercent}%?"
+      "A trader buys a laptop for ₹{costPrice}. If he sells it at {profitPercent}% profit, how many rupees is his profit?",
+      "The cost price of an LED television is ₹{costPrice}. What is the profit amount when it is sold at {profitPercent}% profit?"
     ],
     "hi": [
-      "प्रिंटर का क्रय मूल्य ₹{costPrice} है। {profitPercent}% लाभ पर लाभ राशि ज्ञात कीजिए।",
-      "क्रय मूल्य ₹{costPrice} है। यदि लाभ दर {profitPercent}% हो, तो लाभ राशि कितनी होगी?"
+      "एक व्यापारी लैपटॉप ₹{costPrice} में खरीदता है। यदि वह इसे {profitPercent}% लाभ पर बेचे, तो उसका लाभ कितने रुपये होगा?",
+      "एलईडी टीवी का क्रय मूल्य ₹{costPrice} है। {profitPercent}% लाभ पर बेचने पर लाभ की राशि कितनी होगी?"
     ],
     "pa": [
-      "ਪ੍ਰਿੰਟਰ ਦਾ ਖਰੀਦ ਮੁੱਲ ₹{costPrice} ਹੈ। {profitPercent}% ਲਾਭ 'ਤੇ ਲਾਭ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
-      "ਖਰੀਦ ਮੁੱਲ ₹{costPrice} ਹੈ। ਜੇ ਲਾਭ ਦਰ {profitPercent}% ਹੋਵੇ, ਤਾਂ ਲਾਭ ਦੀ ਰਕਮ ਕਿੰਨੀ ਹੋਵੇਗੀ?"
+      "ਇੱਕ ਵਪਾਰੀ ਲੈਪਟਾਪ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ। ਜੇ ਉਹ ਇਸ ਨੂੰ {profitPercent}% ਲਾਭ 'ਤੇ ਵੇਚੇ, ਤਾਂ ਉਸ ਦਾ ਲਾਭ ਕਿੰਨੇ ਰੁਪਏ ਹੋਵੇਗਾ?",
+      "ਐੱਲਈਡੀ ਟੀਵੀ ਦਾ ਲਾਗਤ ਮੁੱਲ ₹{costPrice} ਹੈ। {profitPercent}% ਲਾਭ 'ਤੇ ਵੇਚਣ 'ਤੇ ਲਾਭ ਦੀ ਰਕਮ ਕਿੰਨੀ ਹੋਵੇਗੀ?"
     ]
   },
   "PNL-QL-019": {
     "en": [
-      "A device costs ₹{costPrice}. Find the loss amount at {lossPercent}% loss.",
-      "The cost price is ₹{costPrice}. How much is lost if the loss rate is {lossPercent}%?"
+      "A trader buys a ceiling fan for ₹{costPrice}. If he sells it at {lossPercent}% loss, how many rupees is his loss?",
+      "The cost price of a microwave oven is ₹{costPrice}. What is the loss amount when it is sold at {lossPercent}% loss?"
     ],
     "hi": [
-      "किसी उपकरण का क्रय मूल्य ₹{costPrice} है। {lossPercent}% हानि पर हानि राशि ज्ञात कीजिए।",
-      "क्रय मूल्य ₹{costPrice} है। यदि हानि दर {lossPercent}% हो, तो हानि राशि कितनी होगी?"
+      "एक व्यापारी सीलिंग फैन ₹{costPrice} में खरीदता है। यदि वह इसे {lossPercent}% हानि पर बेचे, तो उसकी हानि कितने रुपये होगा?",
+      "माइक्रोवेव ओवन का क्रय मूल्य ₹{costPrice} है। {lossPercent}% हानि पर बेचने पर हानि की राशि कितनी होगी?"
     ],
     "pa": [
-      "ਕਿਸੇ ਉਪਕਰਣ ਦਾ ਖਰੀਦ ਮੁੱਲ ₹{costPrice} ਹੈ। {lossPercent}% ਘਾਟੇ 'ਤੇ ਘਾਟੇ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
-      "ਖਰੀਦ ਮੁੱਲ ₹{costPrice} ਹੈ। ਜੇ ਘਾਟੇ ਦੀ ਦਰ {lossPercent}% ਹੋਵੇ, ਤਾਂ ਘਾਟੇ ਦੀ ਰਕਮ ਕਿੰਨੀ ਹੋਵੇਗੀ?"
+      "ਇੱਕ ਵਪਾਰੀ ਸੀਲਿੰਗ ਫੈਨ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ। ਜੇ ਉਹ ਇਸ ਨੂੰ {lossPercent}% ਹਾਨੀ 'ਤੇ ਵੇਚੇ, ਤਾਂ ਉਸ ਦੀ ਹਾਨੀ ਕਿੰਨੇ ਰੁਪਏ ਹੋਵੇਗਾ?",
+      "ਮਾਈਕ੍ਰੋਵੇਵ ਓਵਨ ਦਾ ਲਾਗਤ ਮੁੱਲ ₹{costPrice} ਹੈ। {lossPercent}% ਹਾਨੀ 'ਤੇ ਵੇਚਣ 'ਤੇ ਹਾਨੀ ਦੀ ਰਕਮ ਕਿੰਨੀ ਹੋਵੇਗੀ?"
     ]
   },
   "PNL-QL-020": {
     "en": [
-      "A chair costs ₹{costPrice}. At what price should it be sold to earn ₹{profitAmount} profit?",
-      "The cost price of a chair is ₹{costPrice}. Find the selling price that gives a profit of ₹{profitAmount}."
+      "A shopkeeper bought a steel almirah for ₹{costPrice}. He earns ₹{profitAmount} on selling it. Find the selling price.",
+      "The cost of a dining table is ₹{costPrice}. If the seller wants a profit of ₹{profitAmount}, what will the selling price be?"
     ],
     "hi": [
-      "कुर्सी का क्रय मूल्य ₹{costPrice} है। ₹{profitAmount} लाभ कमाने के लिए उसे किस मूल्य पर बेचना चाहिए?",
-      "कुर्सी की लागत ₹{costPrice} है। ₹{profitAmount} लाभ देने वाला विक्रय मूल्य ज्ञात कीजिए।"
+      "एक दुकानदार स्टील की अलमारी ₹{costPrice} में खरीदता है। इसे बेचने पर उसे ₹{profitAmount} का लाभ होता है। विक्रय मूल्य ज्ञात कीजिए।",
+      "डाइनिंग टेबल की लागत ₹{costPrice} है। यदि विक्रेता ₹{profitAmount} का लाभ चाहता है, तो विक्रय मूल्य क्या होगा?"
     ],
     "pa": [
-      "ਕੁਰਸੀ ਦਾ ਖਰੀਦ ਮੁੱਲ ₹{costPrice} ਹੈ। ₹{profitAmount} ਲਾਭ ਕਮਾਉਣ ਲਈ ਇਸਨੂੰ ਕਿਸ ਕੀਮਤ 'ਤੇ ਵੇਚਣਾ ਚਾਹੀਦਾ ਹੈ?",
-      "ਕੁਰਸੀ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ। ₹{profitAmount} ਲਾਭ ਦੇਣ ਵਾਲਾ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਦੁਕਾਨਦਾਰ ਸਟੀਲ ਦੀ ਅਲਮਾਰੀ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ। ਇਸ ਨੂੰ ਵੇਚਣ 'ਤੇ ਉਸ ਨੂੰ ₹{profitAmount} ਦਾ ਲਾਭ ਹੁੰਦਾ ਹੈ। ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
+      "ਡਾਈਨਿੰਗ ਟੇਬਲ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ। ਜੇ ਵਿਕਰੇਤਾ ₹{profitAmount} ਦਾ ਲਾਭ ਚਾਹੁੰਦਾ ਹੈ, ਤਾਂ ਵਿਕਰੀ ਮੁੱਲ ਕੀ ਹੋਵੇਗਾ?"
     ]
   },
   "PNL-QL-021": {
     "en": [
-      "A machine costs ₹{costPrice} and is sold at a loss of ₹{lossAmount}. Find the selling price.",
-      "The cost price of a machine is ₹{costPrice}. If the seller accepts a loss of ₹{lossAmount}, what is the selling price?"
+      "A shopkeeper bought a flour mill for ₹{costPrice}. He loses ₹{lossAmount} on selling it. Find the selling price.",
+      "The cost of a generator is ₹{costPrice}. If the seller accepts a loss of ₹{lossAmount}, what will the selling price be?"
     ],
     "hi": [
-      "एक मशीन का क्रय मूल्य ₹{costPrice} है और उसे ₹{lossAmount} की हानि पर बेचा जाता है। विक्रय मूल्य ज्ञात कीजिए।",
-      "मशीन की लागत ₹{costPrice} है। यदि विक्रेता ₹{lossAmount} की हानि स्वीकार करता है, तो विक्रय मूल्य क्या होगा?"
+      "एक दुकानदार आटा चक्की ₹{costPrice} में खरीदता है। इसे बेचने पर उसे ₹{lossAmount} की हानि होती है। विक्रय मूल्य ज्ञात कीजिए।",
+      "जनरेटर की लागत ₹{costPrice} है। यदि विक्रेता ₹{lossAmount} की हानि स्वीकार करता है, तो विक्रय मूल्य क्या होगा?"
     ],
     "pa": [
-      "ਇੱਕ ਮਸ਼ੀਨ ਦਾ ਖਰੀਦ ਮੁੱਲ ₹{costPrice} ਹੈ ਅਤੇ ਇਸਨੂੰ ₹{lossAmount} ਦੇ ਘਾਟੇ 'ਤੇ ਵੇਚਿਆ ਜਾਂਦਾ ਹੈ। ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
-      "ਮਸ਼ੀਨ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ। ਜੇ ਵਿਕਰੇਤਾ ₹{lossAmount} ਦਾ ਘਾਟਾ ਮੰਨਦਾ ਹੈ, ਤਾਂ ਵਿਕਰੀ ਮੁੱਲ ਕੀ ਹੋਵੇਗਾ?"
+      "ਇੱਕ ਦੁਕਾਨਦਾਰ ਆਟਾ ਚੱਕੀ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ। ਇਸ ਨੂੰ ਵੇਚਣ 'ਤੇ ਉਸ ਨੂੰ ₹{lossAmount} ਦੀ ਹਾਨੀ ਹੁੰਦੀ ਹੈ। ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
+      "ਜਨਰੇਟਰ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ। ਜੇ ਵਿਕਰੇਤਾ ₹{lossAmount} ਦੀ ਹਾਨੀ ਮੰਨਦਾ ਹੈ, ਤਾਂ ਵਿਕਰੀ ਮੁੱਲ ਕੀ ਹੋਵੇਗਾ?"
     ]
   },
   "PNL-QL-022": {
     "en": [
-      "A watch is sold for ₹{sellingPrice} with a profit of ₹{profitAmount}. Find its cost price.",
-      "The selling price of a watch is ₹{sellingPrice}, including ₹{profitAmount} profit. What was the cost price?"
+      "A pair of shoes was sold for ₹{sellingPrice}, which gave a profit of ₹{profitAmount}. Find its cost price.",
+      "By selling a fitness band at ₹{sellingPrice}, a dealer makes a profit of ₹{profitAmount}. At what price did he buy it?"
     ],
     "hi": [
-      "एक घड़ी ₹{sellingPrice} में बेची जाती है और ₹{profitAmount} लाभ होता है। उसका क्रय मूल्य ज्ञात कीजिए।",
-      "घड़ी का विक्रय मूल्य ₹{sellingPrice} है, जिसमें ₹{profitAmount} लाभ शामिल है। क्रय मूल्य क्या था?"
+      "एक व्यापारी जूतों की जोड़ी ₹{sellingPrice} में बेचता है और उसे ₹{profitAmount} का लाभ होता है। इसका क्रय मूल्य ज्ञात कीजिए।",
+      "फ़िटनेस बैंड ₹{sellingPrice} में बेचने पर एक विक्रेता को ₹{profitAmount} का लाभ होता है। उसने इसे कितने में खरीदा था?"
     ],
     "pa": [
-      "ਇੱਕ ਘੜੀ ₹{sellingPrice} ਵਿੱਚ ਵੇਚੀ ਜਾਂਦੀ ਹੈ ਅਤੇ ₹{profitAmount} ਲਾਭ ਹੁੰਦਾ ਹੈ। ਇਸਦਾ ਖਰੀਦ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
-      "ਘੜੀ ਦਾ ਵਿਕਰੀ ਮੁੱਲ ₹{sellingPrice} ਹੈ, ਜਿਸ ਵਿੱਚ ₹{profitAmount} ਲਾਭ ਸ਼ਾਮਲ ਹੈ। ਖਰੀਦ ਮੁੱਲ ਕੀ ਸੀ?"
+      "ਇੱਕ ਵਪਾਰੀ ਬੂਟਾਂ ਦੀ ਜੋੜੀ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ₹{profitAmount} ਦਾ ਲਾਭ ਹੁੰਦਾ ਹੈ। ਇਸ ਦਾ ਲਾਗਤ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
+      "ਫ਼ਿਟਨੈੱਸ ਬੈਂਡ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਿਕਰੇਤਾ ਨੂੰ ₹{profitAmount} ਦਾ ਲਾਭ ਹੁੰਦਾ ਹੈ। ਉਸ ਨੇ ਇਸ ਨੂੰ ਕਿੰਨੇ ਵਿੱਚ ਖਰੀਦਿਆ ਸੀ?"
     ]
   },
   "PNL-QL-023": {
     "en": [
-      "A cabinet is sold for ₹{sellingPrice} after a loss of ₹{lossAmount}. Find its cost price.",
-      "The selling price of a cabinet is ₹{sellingPrice}, which is ₹{lossAmount} below cost. What was the cost price?"
+      "A steel almirah was sold for ₹{sellingPrice}, which gave a loss of ₹{lossAmount}. Find its cost price.",
+      "By selling a dining table at ₹{sellingPrice}, a dealer makes a loss of ₹{lossAmount}. At what price did he buy it?"
     ],
     "hi": [
-      "एक कैबिनेट ₹{sellingPrice} में ₹{lossAmount} की हानि पर बेची जाती है। उसका क्रय मूल्य ज्ञात कीजिए।",
-      "कैबिनेट का विक्रय मूल्य ₹{sellingPrice} है, जो लागत से ₹{lossAmount} कम है। क्रय मूल्य क्या था?"
+      "एक व्यापारी स्टील की अलमारी ₹{sellingPrice} में बेचता है और उसे ₹{lossAmount} की हानि होती है। इसका क्रय मूल्य ज्ञात कीजिए।",
+      "डाइनिंग टेबल ₹{sellingPrice} में बेचने पर एक विक्रेता को ₹{lossAmount} की हानि होती है। उसने इसे कितने में खरीदा था?"
     ],
     "pa": [
-      "ਇੱਕ ਕੈਬਿਨੇਟ ₹{sellingPrice} ਵਿੱਚ ₹{lossAmount} ਦੇ ਘਾਟੇ 'ਤੇ ਵੇਚੀ ਜਾਂਦੀ ਹੈ। ਇਸਦਾ ਖਰੀਦ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
-      "ਕੈਬਿਨੇਟ ਦਾ ਵਿਕਰੀ ਮੁੱਲ ₹{sellingPrice} ਹੈ, ਜੋ ਲਾਗਤ ਤੋਂ ₹{lossAmount} ਘੱਟ ਹੈ। ਖਰੀਦ ਮੁੱਲ ਕੀ ਸੀ?"
+      "ਇੱਕ ਵਪਾਰੀ ਸਟੀਲ ਦੀ ਅਲਮਾਰੀ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ₹{lossAmount} ਦੀ ਹਾਨੀ ਹੁੰਦੀ ਹੈ। ਇਸ ਦਾ ਲਾਗਤ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
+      "ਡਾਈਨਿੰਗ ਟੇਬਲ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਿਕਰੇਤਾ ਨੂੰ ₹{lossAmount} ਦੀ ਹਾਨੀ ਹੁੰਦੀ ਹੈ। ਉਸ ਨੇ ਇਸ ਨੂੰ ਕਿੰਨੇ ਵਿੱਚ ਖਰੀਦਿਆ ਸੀ?"
     ]
   },
   "PNL-QL-024": {
     "en": [
-      "Profit is {fractionNumerator}/{fractionDenominator} of cost price. Find the profit percentage.",
-      "A seller earns a profit equal to {fractionNumerator}/{fractionDenominator} of CP. What is the profit rate?"
+      "On selling an item, a trader makes a profit equal to {fractionNumerator}/{fractionDenominator} of the cost price. What is the profit rate?",
+      "The profit on a product is {fractionNumerator}/{fractionDenominator} of what the dealer paid for it. Express the profit as a percentage."
     ],
     "hi": [
-      "लाभ क्रय मूल्य का {fractionNumerator}/{fractionDenominator} है। लाभ प्रतिशत ज्ञात कीजिए।",
-      "विक्रेता का लाभ क्रय मूल्य के {fractionNumerator}/{fractionDenominator} के बराबर है। लाभ की दर क्या है?"
+      "एक चीज़ बेचने पर एक व्यापारी का लाभ क्रय मूल्य के {fractionNumerator}/{fractionDenominator} के बराबर है। लाभ की दर क्या है?",
+      "एक उत्पाद पर लाभ, विक्रेता द्वारा चुकाई गई राशि का {fractionNumerator}/{fractionDenominator} है। लाभ को प्रतिशत में व्यक्त कीजिए।"
     ],
     "pa": [
-      "ਲਾਭ ਖਰੀਦ ਮੁੱਲ ਦਾ {fractionNumerator}/{fractionDenominator} ਹੈ। ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
-      "ਵਿਕਰੇਤਾ ਦਾ ਲਾਭ ਖਰੀਦ ਮੁੱਲ ਦੇ {fractionNumerator}/{fractionDenominator} ਦੇ ਬਰਾਬਰ ਹੈ। ਲਾਭ ਦੀ ਦਰ ਕੀ ਹੈ?"
+      "ਇੱਕ ਚੀਜ਼ ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਪਾਰੀ ਦਾ ਲਾਭ ਲਾਗਤ ਮੁੱਲ ਦੇ {fractionNumerator}/{fractionDenominator} ਦੇ ਬਰਾਬਰ ਹੈ। ਲਾਭ ਦੀ ਦਰ ਕੀ ਹੈ?",
+      "ਇੱਕ ਉਤਪਾਦ 'ਤੇ ਲਾਭ, ਵਿਕਰੇਤਾ ਵੱਲੋਂ ਦਿੱਤੀ ਰਕਮ ਦਾ {fractionNumerator}/{fractionDenominator} ਹੈ। ਲਾਭ ਨੂੰ ਪ੍ਰਤੀਸ਼ਤ ਵਿੱਚ ਦੱਸੋ।"
     ]
   },
   "PNL-QL-025": {
     "en": [
-      "Loss is {fractionNumerator}/{fractionDenominator} of cost price. Find the loss percentage.",
-      "A seller incurs a loss equal to {fractionNumerator}/{fractionDenominator} of CP. What is the loss rate?"
+      "On selling an item, a trader makes a loss equal to {fractionNumerator}/{fractionDenominator} of the cost price. What is the loss rate?",
+      "The loss on a product is {fractionNumerator}/{fractionDenominator} of what the dealer paid for it. Express the loss as a percentage."
     ],
     "hi": [
-      "हानि क्रय मूल्य का {fractionNumerator}/{fractionDenominator} है। हानि प्रतिशत ज्ञात कीजिए।",
-      "विक्रेता की हानि क्रय मूल्य के {fractionNumerator}/{fractionDenominator} के बराबर है। हानि की दर क्या है?"
+      "एक चीज़ बेचने पर एक व्यापारी की हानि क्रय मूल्य के {fractionNumerator}/{fractionDenominator} के बराबर है। हानि की दर क्या है?",
+      "एक उत्पाद पर हानि, विक्रेता द्वारा चुकाई गई राशि का {fractionNumerator}/{fractionDenominator} है। हानि को प्रतिशत में व्यक्त कीजिए।"
     ],
     "pa": [
-      "ਘਾਟਾ ਖਰੀਦ ਮੁੱਲ ਦਾ {fractionNumerator}/{fractionDenominator} ਹੈ। ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
-      "ਵਿਕਰੇਤਾ ਦਾ ਘਾਟਾ ਖਰੀਦ ਮੁੱਲ ਦੇ {fractionNumerator}/{fractionDenominator} ਦੇ ਬਰਾਬਰ ਹੈ। ਘਾਟੇ ਦੀ ਦਰ ਕੀ ਹੈ?"
+      "ਇੱਕ ਚੀਜ਼ ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਪਾਰੀ ਦੀ ਹਾਨੀ ਲਾਗਤ ਮੁੱਲ ਦੇ {fractionNumerator}/{fractionDenominator} ਦੇ ਬਰਾਬਰ ਹੈ। ਹਾਨੀ ਦੀ ਦਰ ਕੀ ਹੈ?",
+      "ਇੱਕ ਉਤਪਾਦ 'ਤੇ ਹਾਨੀ, ਵਿਕਰੇਤਾ ਵੱਲੋਂ ਦਿੱਤੀ ਰਕਮ ਦਾ {fractionNumerator}/{fractionDenominator} ਹੈ। ਹਾਨੀ ਨੂੰ ਪ੍ਰਤੀਸ਼ਤ ਵਿੱਚ ਦੱਸੋ।"
     ]
   },
   "PNL-QL-026": {
     "en": [
-      "Profit is {fractionNumerator}/{fractionDenominator} of the selling price. Find the profit percentage on cost price.",
-      "A seller's profit equals {fractionNumerator}/{fractionDenominator} of SP. Express it as a percentage of CP."
+      "On selling an item, a trader's profit equals {fractionNumerator}/{fractionDenominator} of the selling price. What is his profit percentage on the cost price?",
+      "The profit made on a product is {fractionNumerator}/{fractionDenominator} of the price at which it is sold. Find the profit as a percentage of the cost price."
     ],
     "hi": [
-      "लाभ विक्रय मूल्य का {fractionNumerator}/{fractionDenominator} है। क्रय मूल्य पर लाभ प्रतिशत ज्ञात कीजिए।",
-      "विक्रेता का लाभ विक्रय मूल्य के {fractionNumerator}/{fractionDenominator} के बराबर है। इसे क्रय मूल्य के प्रतिशत के रूप में व्यक्त कीजिए।"
+      "एक चीज़ बेचने पर एक व्यापारी का लाभ विक्रय मूल्य के {fractionNumerator}/{fractionDenominator} के बराबर है। क्रय मूल्य पर उसका लाभ प्रतिशत कितना है?",
+      "एक उत्पाद पर हुआ लाभ उसके विक्रय मूल्य का {fractionNumerator}/{fractionDenominator} है। क्रय मूल्य के प्रतिशत के रूप में लाभ ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਲਾਭ ਵਿਕਰੀ ਮੁੱਲ ਦਾ {fractionNumerator}/{fractionDenominator} ਹੈ। ਖਰੀਦ ਮੁੱਲ 'ਤੇ ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
-      "ਵਿਕਰੇਤਾ ਦਾ ਲਾਭ ਵਿਕਰੀ ਮੁੱਲ ਦੇ {fractionNumerator}/{fractionDenominator} ਦੇ ਬਰਾਬਰ ਹੈ। ਇਸਨੂੰ ਖਰੀਦ ਮੁੱਲ ਦੇ ਪ੍ਰਤੀਸ਼ਤ ਵਜੋਂ ਦਰਸਾਓ।"
+      "ਇੱਕ ਚੀਜ਼ ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਪਾਰੀ ਦਾ ਲਾਭ ਵਿਕਰੀ ਮੁੱਲ ਦੇ {fractionNumerator}/{fractionDenominator} ਦੇ ਬਰਾਬਰ ਹੈ। ਲਾਗਤ ਮੁੱਲ 'ਤੇ ਉਸ ਦਾ ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੈ?",
+      "ਇੱਕ ਉਤਪਾਦ 'ਤੇ ਹੋਇਆ ਲਾਭ ਉਸ ਦੇ ਵਿਕਰੀ ਮੁੱਲ ਦਾ {fractionNumerator}/{fractionDenominator} ਹੈ। ਲਾਗਤ ਮੁੱਲ ਦੇ ਪ੍ਰਤੀਸ਼ਤ ਵਜੋਂ ਲਾਭ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-027": {
     "en": [
-      "Loss is {fractionNumerator}/{fractionDenominator} of the selling price. Find the loss percentage on cost price.",
-      "A seller's loss equals {fractionNumerator}/{fractionDenominator} of SP. Express it as a percentage of CP."
+      "On selling an item, a trader's loss equals {fractionNumerator}/{fractionDenominator} of the selling price. What is his loss percentage on the cost price?",
+      "The loss made on a product is {fractionNumerator}/{fractionDenominator} of the price at which it is sold. Find the loss as a percentage of the cost price."
     ],
     "hi": [
-      "हानि विक्रय मूल्य का {fractionNumerator}/{fractionDenominator} है। क्रय मूल्य पर हानि प्रतिशत ज्ञात कीजिए।",
-      "विक्रेता की हानि विक्रय मूल्य के {fractionNumerator}/{fractionDenominator} के बराबर है। इसे क्रय मूल्य के प्रतिशत के रूप में व्यक्त कीजिए।"
+      "एक चीज़ बेचने पर एक व्यापारी की हानि विक्रय मूल्य के {fractionNumerator}/{fractionDenominator} के बराबर है। क्रय मूल्य पर उसका हानि प्रतिशत कितना है?",
+      "एक उत्पाद पर हुआ हानि उसके विक्रय मूल्य का {fractionNumerator}/{fractionDenominator} है। क्रय मूल्य के प्रतिशत के रूप में हानि ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਘਾਟਾ ਵਿਕਰੀ ਮੁੱਲ ਦਾ {fractionNumerator}/{fractionDenominator} ਹੈ। ਖਰੀਦ ਮੁੱਲ 'ਤੇ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
-      "ਵਿਕਰੇਤਾ ਦਾ ਘਾਟਾ ਵਿਕਰੀ ਮੁੱਲ ਦੇ {fractionNumerator}/{fractionDenominator} ਦੇ ਬਰਾਬਰ ਹੈ। ਇਸਨੂੰ ਖਰੀਦ ਮੁੱਲ ਦੇ ਪ੍ਰਤੀਸ਼ਤ ਵਜੋਂ ਦਰਸਾਓ।"
+      "ਇੱਕ ਚੀਜ਼ ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਪਾਰੀ ਦੀ ਹਾਨੀ ਵਿਕਰੀ ਮੁੱਲ ਦੇ {fractionNumerator}/{fractionDenominator} ਦੇ ਬਰਾਬਰ ਹੈ। ਲਾਗਤ ਮੁੱਲ 'ਤੇ ਉਸ ਦਾ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੈ?",
+      "ਇੱਕ ਉਤਪਾਦ 'ਤੇ ਹੋਇਆ ਹਾਨੀ ਉਸ ਦੇ ਵਿਕਰੀ ਮੁੱਲ ਦਾ {fractionNumerator}/{fractionDenominator} ਹੈ। ਲਾਗਤ ਮੁੱਲ ਦੇ ਪ੍ਰਤੀਸ਼ਤ ਵਜੋਂ ਹਾਨੀ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-028": {
     "en": [
-      "An item is sold at {profitPercent}% profit on cost price. What fraction of the selling price is the profit?",
-      "Profit is {profitPercent}% of CP. Express the profit as a fraction of SP."
+      "A trader sells an item at {profitPercent}% profit on cost. Express the profit as a fraction of the selling price.",
+      "A dealer sells a product at a profit of {profitPercent}% on cost. Find the profit as a fraction of the selling price."
     ],
     "hi": [
-      "किसी वस्तु को क्रय मूल्य पर {profitPercent}% लाभ से बेचा जाता है। लाभ विक्रय मूल्य का कौन-सा अंश है?",
-      "लाभ क्रय मूल्य का {profitPercent}% है। लाभ को विक्रय मूल्य के अंश के रूप में व्यक्त कीजिए।"
+      "एक व्यापारी एक चीज़ लागत पर {profitPercent}% लाभ लेकर बेचता है। लाभ को विक्रय मूल्य के भिन्न के रूप में लिखिए।",
+      "एक विक्रेता एक उत्पाद लागत पर {profitPercent}% लाभ पर बेचता है। लाभ विक्रय मूल्य का कितना भिन्न है, ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਕਿਸੇ ਵਸਤ ਨੂੰ ਖਰੀਦ ਮੁੱਲ 'ਤੇ {profitPercent}% ਲਾਭ ਨਾਲ ਵੇਚਿਆ ਜਾਂਦਾ ਹੈ। ਲਾਭ ਵਿਕਰੀ ਮੁੱਲ ਦਾ ਕਿਹੜਾ ਅੰਸ਼ ਹੈ?",
-      "ਲਾਭ ਖਰੀਦ ਮੁੱਲ ਦਾ {profitPercent}% ਹੈ। ਲਾਭ ਨੂੰ ਵਿਕਰੀ ਮੁੱਲ ਦੇ ਅੰਸ਼ ਵਜੋਂ ਦਰਸਾਓ।"
+      "ਇੱਕ ਵਪਾਰੀ ਇੱਕ ਚੀਜ਼ ਲਾਗਤ 'ਤੇ {profitPercent}% ਲਾਭ ਲੈ ਕੇ ਵੇਚਦਾ ਹੈ। ਲਾਭ ਨੂੰ ਵਿਕਰੀ ਮੁੱਲ ਦੇ ਭਿੰਨ ਵਜੋਂ ਲਿਖੋ।",
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਇੱਕ ਉਤਪਾਦ ਲਾਗਤ 'ਤੇ {profitPercent}% ਲਾਭ 'ਤੇ ਵੇਚਦਾ ਹੈ। ਲਾਭ ਵਿਕਰੀ ਮੁੱਲ ਦਾ ਕਿੰਨਾ ਭਿੰਨ ਹੈ, ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-029": {
     "en": [
-      "An item is sold at {lossPercent}% loss on cost price. What fraction of the selling price is the loss?",
-      "Loss is {lossPercent}% of CP. Express the loss as a fraction of SP."
+      "A trader sells an item at {lossPercent}% loss on cost. Express the loss as a fraction of the selling price.",
+      "A dealer sells a product at a loss of {lossPercent}% on cost. Find the loss as a fraction of the selling price."
     ],
     "hi": [
-      "किसी वस्तु को क्रय मूल्य पर {lossPercent}% हानि से बेचा जाता है। हानि विक्रय मूल्य का कौन-सा अंश है?",
-      "हानि क्रय मूल्य का {lossPercent}% है। हानि को विक्रय मूल्य के अंश के रूप में व्यक्त कीजिए।"
+      "एक व्यापारी एक चीज़ लागत पर {lossPercent}% हानि लेकर बेचता है। हानि को विक्रय मूल्य के भिन्न के रूप में लिखिए।",
+      "एक विक्रेता एक उत्पाद लागत पर {lossPercent}% हानि पर बेचता है। हानि विक्रय मूल्य का कितना भिन्न है, ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਕਿਸੇ ਵਸਤ ਨੂੰ ਖਰੀਦ ਮੁੱਲ 'ਤੇ {lossPercent}% ਘਾਟੇ ਨਾਲ ਵੇਚਿਆ ਜਾਂਦਾ ਹੈ। ਘਾਟਾ ਵਿਕਰੀ ਮੁੱਲ ਦਾ ਕਿਹੜਾ ਅੰਸ਼ ਹੈ?",
-      "ਘਾਟਾ ਖਰੀਦ ਮੁੱਲ ਦਾ {lossPercent}% ਹੈ। ਘਾਟੇ ਨੂੰ ਵਿਕਰੀ ਮੁੱਲ ਦੇ ਅੰਸ਼ ਵਜੋਂ ਦਰਸਾਓ।"
+      "ਇੱਕ ਵਪਾਰੀ ਇੱਕ ਚੀਜ਼ ਲਾਗਤ 'ਤੇ {lossPercent}% ਹਾਨੀ ਲੈ ਕੇ ਵੇਚਦਾ ਹੈ। ਹਾਨੀ ਨੂੰ ਵਿਕਰੀ ਮੁੱਲ ਦੇ ਭਿੰਨ ਵਜੋਂ ਲਿਖੋ।",
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਇੱਕ ਉਤਪਾਦ ਲਾਗਤ 'ਤੇ {lossPercent}% ਹਾਨੀ 'ਤੇ ਵੇਚਦਾ ਹੈ। ਹਾਨੀ ਵਿਕਰੀ ਮੁੱਲ ਦਾ ਕਿੰਨਾ ਭਿੰਨ ਹੈ, ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-030": {
     "en": [
-      "An item costing ₹{costPrice} can be sold at {firstRatePercent}% or {secondRatePercent}% profit. Find the difference between the two selling prices.",
-      "For cost price ₹{costPrice}, compare selling prices at {firstRatePercent}% and {secondRatePercent}% profit. What is their difference?"
+      "A dealer bought a ceiling fan for ₹{costPrice}. He can sell it at {firstRatePercent}% profit or at {secondRatePercent}% profit. By how much do the two selling prices differ?",
+      "The cost price of a microwave oven is ₹{costPrice}. If the selling price is fixed at {firstRatePercent}% or {secondRatePercent}% above cost, what is the difference between the two prices?"
     ],
     "hi": [
-      "₹{costPrice} लागत वाली वस्तु को {firstRatePercent}% या {secondRatePercent}% लाभ पर बेचा जा सकता है। दोनों विक्रय मूल्यों का अंतर ज्ञात कीजिए।",
-      "क्रय मूल्य ₹{costPrice} के लिए {firstRatePercent}% और {secondRatePercent}% लाभ पर विक्रय मूल्यों की तुलना कीजिए। उनका अंतर कितना है?"
+      "एक विक्रेता सीलिंग फैन ₹{costPrice} में खरीदता है। वह इसे {firstRatePercent}% या {secondRatePercent}% लाभ पर बेच सकता है। दोनों विक्रय मूल्यों में कितना अंतर है?",
+      "माइक्रोवेव ओवन का क्रय मूल्य ₹{costPrice} है। यदि विक्रय मूल्य लागत से {firstRatePercent}% या {secondRatePercent}% अधिक रखा जाए, तो दोनों मूल्यों का अंतर कितना होगा?"
     ],
     "pa": [
-      "₹{costPrice} ਲਾਗਤ ਵਾਲੀ ਵਸਤ ਨੂੰ {firstRatePercent}% ਜਾਂ {secondRatePercent}% ਲਾਭ 'ਤੇ ਵੇਚਿਆ ਜਾ ਸਕਦਾ ਹੈ। ਦੋਵੇਂ ਵਿਕਰੀ ਮੁੱਲਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
-      "ਖਰੀਦ ਮੁੱਲ ₹{costPrice} ਲਈ {firstRatePercent}% ਅਤੇ {secondRatePercent}% ਲਾਭ 'ਤੇ ਵਿਕਰੀ ਮੁੱਲਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ। ਉਨ੍ਹਾਂ ਦਾ ਅੰਤਰ ਕਿੰਨਾ ਹੈ?"
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਸੀਲਿੰਗ ਫੈਨ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ। ਉਹ ਇਸ ਨੂੰ {firstRatePercent}% ਜਾਂ {secondRatePercent}% ਲਾਭ 'ਤੇ ਵੇਚ ਸਕਦਾ ਹੈ। ਦੋਵਾਂ ਵਿਕਰੀ ਮੁੱਲਾਂ ਵਿੱਚ ਕਿੰਨਾ ਅੰਤਰ ਹੈ?",
+      "ਮਾਈਕ੍ਰੋਵੇਵ ਓਵਨ ਦਾ ਲਾਗਤ ਮੁੱਲ ₹{costPrice} ਹੈ। ਜੇ ਵਿਕਰੀ ਮੁੱਲ ਲਾਗਤ ਤੋਂ {firstRatePercent}% ਜਾਂ {secondRatePercent}% ਵੱਧ ਰੱਖਿਆ ਜਾਵੇ, ਤਾਂ ਦੋਵਾਂ ਮੁੱਲਾਂ ਦਾ ਅੰਤਰ ਕਿੰਨਾ ਹੋਵੇਗਾ?"
     ]
   },
   "PNL-QL-031": {
     "en": [
-      "An item costs ₹{costPrice}. One selling price gives {profitPercent}% profit and another gives {lossPercent}% loss. Find the difference between the two selling prices.",
-      "For a cost price of ₹{costPrice}, compare a sale at {profitPercent}% profit with one at {lossPercent}% loss. What is the selling-price difference?"
+      "A dealer bought a flour mill for ₹{costPrice}. Selling it at one price gives a {profitPercent}% profit; selling it at another gives a {lossPercent}% loss. What is the difference between the two selling prices?",
+      "The cost of a generator is ₹{costPrice}. Find the gap between the selling price at a {profitPercent}% profit and the selling price at a {lossPercent}% loss."
     ],
     "hi": [
-      "किसी वस्तु का क्रय मूल्य ₹{costPrice} है। एक विक्रय मूल्य पर {profitPercent}% लाभ और दूसरे पर {lossPercent}% हानि होती है। दोनों विक्रय मूल्यों का अंतर ज्ञात कीजिए।",
-      "₹{costPrice} के क्रय मूल्य पर {profitPercent}% लाभ वाली बिक्री और {lossPercent}% हानि वाली बिक्री की तुलना कीजिए। विक्रय मूल्यों का अंतर कितना है?"
+      "एक विक्रेता आटा चक्की ₹{costPrice} में खरीदता है। एक मूल्य पर बेचने से {profitPercent}% लाभ होता है और दूसरे मूल्य पर {lossPercent}% हानि। दोनों विक्रय मूल्यों में कितना अंतर है?",
+      "जनरेटर की लागत ₹{costPrice} है। {profitPercent}% लाभ पर विक्रय मूल्य और {lossPercent}% हानि पर विक्रय मूल्य के बीच का अंतर ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਕਿਸੇ ਵਸਤ ਦਾ ਖਰੀਦ ਮੁੱਲ ₹{costPrice} ਹੈ। ਇੱਕ ਵਿਕਰੀ ਮੁੱਲ 'ਤੇ {profitPercent}% ਲਾਭ ਅਤੇ ਦੂਜੇ 'ਤੇ {lossPercent}% ਘਾਟਾ ਹੁੰਦਾ ਹੈ। ਦੋਵੇਂ ਵਿਕਰੀ ਮੁੱਲਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
-      "₹{costPrice} ਦੇ ਖਰੀਦ ਮੁੱਲ 'ਤੇ {profitPercent}% ਲਾਭ ਵਾਲੀ ਵਿਕਰੀ ਅਤੇ {lossPercent}% ਘਾਟੇ ਵਾਲੀ ਵਿਕਰੀ ਦੀ ਤੁਲਨਾ ਕਰੋ। ਵਿਕਰੀ ਮੁੱਲਾਂ ਦਾ ਅੰਤਰ ਕਿੰਨਾ ਹੈ?"
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਆਟਾ ਚੱਕੀ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ। ਇੱਕ ਮੁੱਲ 'ਤੇ ਵੇਚਣ ਨਾਲ {profitPercent}% ਲਾਭ ਹੁੰਦਾ ਹੈ ਅਤੇ ਦੂਜੇ ਮੁੱਲ 'ਤੇ {lossPercent}% ਹਾਨੀ। ਦੋਵਾਂ ਵਿਕਰੀ ਮੁੱਲਾਂ ਵਿੱਚ ਕਿੰਨਾ ਅੰਤਰ ਹੈ?",
+      "ਜਨਰੇਟਰ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ। {profitPercent}% ਲਾਭ 'ਤੇ ਵਿਕਰੀ ਮੁੱਲ ਅਤੇ {lossPercent}% ਹਾਨੀ 'ਤੇ ਵਿਕਰੀ ਮੁੱਲ ਵਿਚਕਾਰ ਅੰਤਰ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-032": {
     "en": [
-      "The selling prices at {firstRatePercent}% and {secondRatePercent}% profit differ by ₹{sellingPriceDifference}. Find the cost price.",
-      "Two profit rates, {firstRatePercent}% and {secondRatePercent}%, produce selling prices differing by ₹{sellingPriceDifference}. What is the original cost price?"
+      "A dealer can sell an item at a profit of {firstRatePercent}% or {secondRatePercent}%. The two selling prices differ by ₹{sellingPriceDifference}. What did the dealer pay for it?",
+      "Selling a product at {secondRatePercent}% profit instead of {firstRatePercent}% profit changes the price by ₹{sellingPriceDifference}. Find its cost price."
     ],
     "hi": [
-      "{firstRatePercent}% और {secondRatePercent}% लाभ पर विक्रय मूल्यों का अंतर ₹{sellingPriceDifference} है। क्रय मूल्य ज्ञात कीजिए।",
-      "{firstRatePercent}% और {secondRatePercent}% के दो लाभ प्रतिशतों से मिलने वाले विक्रय मूल्यों में ₹{sellingPriceDifference} का अंतर है। मूल क्रय मूल्य क्या है?"
+      "एक विक्रेता एक चीज़ को {firstRatePercent}% या {secondRatePercent}% लाभ पर बेच सकता है। दोनों विक्रय मूल्यों में ₹{sellingPriceDifference} का अंतर है। विक्रेता ने इसे कितने में खरीदा था?",
+      "एक उत्पाद को {firstRatePercent}% लाभ के बजाय {secondRatePercent}% लाभ पर बेचने से मूल्य ₹{sellingPriceDifference} बदल जाता है। इसका क्रय मूल्य ज्ञात कीजिए।"
     ],
     "pa": [
-      "{firstRatePercent}% ਅਤੇ {secondRatePercent}% ਲਾਭ 'ਤੇ ਵਿਕਰੀ ਮੁੱਲਾਂ ਦਾ ਅੰਤਰ ₹{sellingPriceDifference} ਹੈ। ਖਰੀਦ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
-      "{firstRatePercent}% ਅਤੇ {secondRatePercent}% ਦੇ ਦੋ ਲਾਭ ਪ੍ਰਤੀਸ਼ਤਾਂ ਨਾਲ ਮਿਲਣ ਵਾਲੇ ਵਿਕਰੀ ਮੁੱਲਾਂ ਵਿੱਚ ₹{sellingPriceDifference} ਦਾ ਅੰਤਰ ਹੈ। ਮੂਲ ਖਰੀਦ ਮੁੱਲ ਕੀ ਹੈ?"
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਇੱਕ ਚੀਜ਼ ਨੂੰ {firstRatePercent}% ਜਾਂ {secondRatePercent}% ਲਾਭ 'ਤੇ ਵੇਚ ਸਕਦਾ ਹੈ। ਦੋਵਾਂ ਵਿਕਰੀ ਮੁੱਲਾਂ ਵਿੱਚ ₹{sellingPriceDifference} ਦਾ ਅੰਤਰ ਹੈ। ਵਿਕਰੇਤਾ ਨੇ ਇਸ ਨੂੰ ਕਿੰਨੇ ਵਿੱਚ ਖਰੀਦਿਆ ਸੀ?",
+      "ਇੱਕ ਉਤਪਾਦ ਨੂੰ {firstRatePercent}% ਲਾਭ ਦੀ ਥਾਂ {secondRatePercent}% ਲਾਭ 'ਤੇ ਵੇਚਣ ਨਾਲ ਮੁੱਲ ₹{sellingPriceDifference} ਬਦਲ ਜਾਂਦਾ ਹੈ। ਇਸ ਦਾ ਲਾਗਤ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-033": {
     "en": [
-      "An item is sold for ₹{firstSellingPrice} at {firstRatePercent}% profit. If it is instead sold for ₹{secondSellingPrice}, find the new profit or loss percentage.",
-      "Selling at ₹{firstSellingPrice} gives {firstRatePercent}% profit. What percentage gain or loss results if the selling price changes to ₹{secondSellingPrice}?"
+      "A trader sells an exercise cycle for ₹{firstSellingPrice} and gets a profit of {firstRatePercent}%. What would be his profit or loss percentage if he had sold it for ₹{secondSellingPrice}?",
+      "By selling a sewing machine at ₹{firstSellingPrice}, a dealer gets a profit of {firstRatePercent}%. What is the profit or loss percentage if the selling price is ₹{secondSellingPrice}?"
     ],
     "hi": [
-      "किसी वस्तु को ₹{firstSellingPrice} में बेचने पर {firstRatePercent}% लाभ होता है। यदि उसे ₹{secondSellingPrice} में बेचा जाए, तो नया लाभ या हानि प्रतिशत ज्ञात कीजिए।",
-      "₹{firstSellingPrice} में बिक्री पर {firstRatePercent}% लाभ होता है। विक्रय मूल्य ₹{secondSellingPrice} होने पर प्रतिशत लाभ या हानि क्या होगी?"
+      "एक व्यापारी एक्सरसाइज़ साइकिल ₹{firstSellingPrice} में बेचता है और उसे {firstRatePercent}% लाभ होता है। यदि वह इसे ₹{secondSellingPrice} में बेचता, तो उसका लाभ या हानि प्रतिशत क्या होता?",
+      "सिलाई मशीन ₹{firstSellingPrice} में बेचने पर एक विक्रेता को {firstRatePercent}% लाभ होता है। यदि विक्रय मूल्य ₹{secondSellingPrice} हो, तो लाभ या हानि प्रतिशत क्या होगा?"
     ],
     "pa": [
-      "ਕਿਸੇ ਵਸਤ ਨੂੰ ₹{firstSellingPrice} ਵਿੱਚ ਵੇਚਣ 'ਤੇ {firstRatePercent}% ਲਾਭ ਹੁੰਦਾ ਹੈ। ਜੇ ਇਸਨੂੰ ₹{secondSellingPrice} ਵਿੱਚ ਵੇਚਿਆ ਜਾਵੇ, ਤਾਂ ਨਵਾਂ ਲਾਭ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
-      "₹{firstSellingPrice} ਵਿੱਚ ਵਿਕਰੀ 'ਤੇ {firstRatePercent}% ਲਾਭ ਹੁੰਦਾ ਹੈ। ਵਿਕਰੀ ਮੁੱਲ ₹{secondSellingPrice} ਹੋਣ 'ਤੇ ਪ੍ਰਤੀਸ਼ਤ ਲਾਭ ਜਾਂ ਘਾਟਾ ਕੀ ਹੋਵੇਗਾ?"
+      "ਇੱਕ ਵਪਾਰੀ ਐਕਸਰਸਾਈਜ਼ ਸਾਈਕਲ ₹{firstSellingPrice} ਵਿੱਚ ਵੇਚਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ {firstRatePercent}% ਲਾਭ ਹੁੰਦਾ ਹੈ। ਜੇ ਉਹ ਇਸ ਨੂੰ ₹{secondSellingPrice} ਵਿੱਚ ਵੇਚਦਾ, ਤਾਂ ਉਸ ਦਾ ਲਾਭ ਜਾਂ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕੀ ਹੁੰਦਾ?",
+      "ਸਿਲਾਈ ਮਸ਼ੀਨ ₹{firstSellingPrice} ਵਿੱਚ ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਿਕਰੇਤਾ ਨੂੰ {firstRatePercent}% ਲਾਭ ਹੁੰਦਾ ਹੈ। ਜੇ ਵਿਕਰੀ ਮੁੱਲ ₹{secondSellingPrice} ਹੋਵੇ, ਤਾਂ ਲਾਭ ਜਾਂ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕੀ ਹੋਵੇਗਾ?"
     ]
   },
   "PNL-QL-034": {
     "en": [
-      "An item is sold for ₹{firstSellingPrice} at {firstRatePercent}% loss. If it is instead sold for ₹{secondSellingPrice}, find the new gain or loss percentage.",
-      "Selling at ₹{firstSellingPrice} causes {firstRatePercent}% loss. What percentage result follows if the selling price is ₹{secondSellingPrice}?"
+      "A trader sells a steel almirah for ₹{firstSellingPrice} and gets a loss of {firstRatePercent}%. What would be his profit or loss percentage if he had sold it for ₹{secondSellingPrice}?",
+      "By selling a dining table at ₹{firstSellingPrice}, a dealer gets a loss of {firstRatePercent}%. What is the profit or loss percentage if the selling price is ₹{secondSellingPrice}?"
     ],
     "hi": [
-      "किसी वस्तु को ₹{firstSellingPrice} में बेचने पर {firstRatePercent}% हानि होती है। यदि उसे ₹{secondSellingPrice} में बेचा जाए, तो नया लाभ या हानि प्रतिशत ज्ञात कीजिए।",
-      "₹{firstSellingPrice} में बिक्री पर {firstRatePercent}% हानि होती है। विक्रय मूल्य ₹{secondSellingPrice} होने पर प्रतिशत परिणाम क्या होगा?"
+      "एक व्यापारी स्टील की अलमारी ₹{firstSellingPrice} में बेचता है और उसे {firstRatePercent}% हानि होती है। यदि वह इसे ₹{secondSellingPrice} में बेचता, तो उसका लाभ या हानि प्रतिशत क्या होता?",
+      "डाइनिंग टेबल ₹{firstSellingPrice} में बेचने पर एक विक्रेता को {firstRatePercent}% हानि होती है। यदि विक्रय मूल्य ₹{secondSellingPrice} हो, तो लाभ या हानि प्रतिशत क्या होगा?"
     ],
     "pa": [
-      "ਕਿਸੇ ਵਸਤ ਨੂੰ ₹{firstSellingPrice} ਵਿੱਚ ਵੇਚਣ 'ਤੇ {firstRatePercent}% ਘਾਟਾ ਹੁੰਦਾ ਹੈ। ਜੇ ਇਸਨੂੰ ₹{secondSellingPrice} ਵਿੱਚ ਵੇਚਿਆ ਜਾਵੇ, ਤਾਂ ਨਵਾਂ ਲਾਭ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
-      "₹{firstSellingPrice} ਵਿੱਚ ਵਿਕਰੀ 'ਤੇ {firstRatePercent}% ਘਾਟਾ ਹੁੰਦਾ ਹੈ। ਵਿਕਰੀ ਮੁੱਲ ₹{secondSellingPrice} ਹੋਣ 'ਤੇ ਪ੍ਰਤੀਸ਼ਤ ਨਤੀਜਾ ਕੀ ਹੋਵੇਗਾ?"
+      "ਇੱਕ ਵਪਾਰੀ ਸਟੀਲ ਦੀ ਅਲਮਾਰੀ ₹{firstSellingPrice} ਵਿੱਚ ਵੇਚਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ {firstRatePercent}% ਹਾਨੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਉਹ ਇਸ ਨੂੰ ₹{secondSellingPrice} ਵਿੱਚ ਵੇਚਦਾ, ਤਾਂ ਉਸ ਦਾ ਲਾਭ ਜਾਂ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕੀ ਹੁੰਦਾ?",
+      "ਡਾਈਨਿੰਗ ਟੇਬਲ ₹{firstSellingPrice} ਵਿੱਚ ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਿਕਰੇਤਾ ਨੂੰ {firstRatePercent}% ਹਾਨੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਵਿਕਰੀ ਮੁੱਲ ₹{secondSellingPrice} ਹੋਵੇ, ਤਾਂ ਲਾਭ ਜਾਂ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕੀ ਹੋਵੇਗਾ?"
+    ]
+  },
+  "PNL-QL-036": {
+    "en": [
+      "A water pump is sold at a {firstRatePercent}% profit in one case and at a {secondRatePercent}% loss in another, and the two selling prices differ by ₹{sellingPriceDifference}. Find the cost price.",
+      "Selling a water pump at {firstRatePercent}% profit brings ₹{sellingPriceDifference} more than selling it at {secondRatePercent}% loss. What is its cost price?"
+    ],
+    "hi": [
+      "एक वाटर पंप को एक बार {firstRatePercent}% लाभ पर और दूसरी बार {secondRatePercent}% हानि पर बेचा जाता है, और दोनों विक्रय मूल्यों में ₹{sellingPriceDifference} का अंतर है। क्रय मूल्य ज्ञात कीजिए।",
+      "वाटर पंप को {firstRatePercent}% लाभ पर बेचने से {secondRatePercent}% हानि पर बेचने की तुलना में ₹{sellingPriceDifference} अधिक मिलते हैं। उसका क्रय मूल्य कितना है?"
+    ],
+    "pa": [
+      "ਇੱਕ ਵਾਟਰ ਪੰਪ ਨੂੰ ਇੱਕ ਵਾਰ {firstRatePercent}% ਲਾਭ 'ਤੇ ਅਤੇ ਦੂਜੀ ਵਾਰ {secondRatePercent}% ਹਾਨੀ 'ਤੇ ਵੇਚਿਆ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਦੋਵਾਂ ਵਿਕਰੀ ਮੁੱਲਾਂ ਵਿੱਚ ₹{sellingPriceDifference} ਦਾ ਅੰਤਰ ਹੈ। ਲਾਗਤ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
+      "ਵਾਟਰ ਪੰਪ ਨੂੰ {firstRatePercent}% ਲਾਭ 'ਤੇ ਵੇਚਣ ਨਾਲ {secondRatePercent}% ਹਾਨੀ 'ਤੇ ਵੇਚਣ ਨਾਲੋਂ ₹{sellingPriceDifference} ਵੱਧ ਮਿਲਦੇ ਹਨ। ਉਸ ਦਾ ਲਾਗਤ ਮੁੱਲ ਕਿੰਨਾ ਹੈ?"
     ]
   },
   "PNL-QL-035": {
     "en": [
-      "An item is bought for ₹{costPrice} and sold for ₹{sellingPrice}. Find the profit or loss percentage.",
-      "The cost price is ₹{costPrice} and the selling price is ₹{sellingPrice}. Determine the percentage gain, loss, or no change."
+      "A trader pays ₹{costPrice} for an item and sells it at ₹{sellingPrice}. What is the profit or loss percentage?",
+      "A dealer bought a product for ₹{costPrice} and later sold it for ₹{sellingPrice}. Find his profit or loss percentage on this sale."
     ],
     "hi": [
-      "किसी वस्तु को ₹{costPrice} में खरीदा और ₹{sellingPrice} में बेचा जाता है। लाभ या हानि प्रतिशत ज्ञात कीजिए।",
-      "क्रय मूल्य ₹{costPrice} और विक्रय मूल्य ₹{sellingPrice} है। प्रतिशत लाभ, हानि या कोई परिवर्तन न होने की स्थिति ज्ञात कीजिए।"
+      "एक व्यापारी एक चीज़ के लिए ₹{costPrice} देता है और उसे ₹{sellingPrice} में बेच देता है। लाभ या हानि प्रतिशत कितना है?",
+      "एक विक्रेता एक उत्पाद ₹{costPrice} में खरीदता है और बाद में ₹{sellingPrice} में बेच देता है। इस बिक्री पर उसका लाभ या हानि प्रतिशत ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਕਿਸੇ ਵਸਤ ਨੂੰ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਿਆ ਅਤੇ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਿਆ ਜਾਂਦਾ ਹੈ। ਲਾਭ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
-      "ਖਰੀਦ ਮੁੱਲ ₹{costPrice} ਅਤੇ ਵਿਕਰੀ ਮੁੱਲ ₹{sellingPrice} ਹੈ। ਪ੍ਰਤੀਸ਼ਤ ਲਾਭ, ਘਾਟਾ ਜਾਂ ਕੋਈ ਬਦਲਾਅ ਨਾ ਹੋਣ ਦੀ ਸਥਿਤੀ ਪਤਾ ਕਰੋ।"
+      "ਇੱਕ ਵਪਾਰੀ ਇੱਕ ਚੀਜ਼ ਲਈ ₹{costPrice} ਦਿੰਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ। ਲਾਭ ਜਾਂ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੈ?",
+      "ਇੱਕ ਵਿਕਰੇਤਾ ਇੱਕ ਉਤਪਾਦ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ। ਇਸ ਵਿਕਰੀ 'ਤੇ ਉਸ ਦਾ ਲਾਭ ਜਾਂ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-041": {
