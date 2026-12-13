@@ -152,7 +152,13 @@ export async function generateIne001QuestionStudioBatch(
   const count = normalizeCount(request.count);
   const language = normalizeLanguage(request.language);
   const difficulty = normalizeDifficulty(request.difficulty);
-  const pool = qlPool(request);
+  const fullPool = qlPool(request);
+  const pool = difficulty
+    ? fullPool.filter((qlId) => (ine001AuthorityForQl(qlId).supportedDifficulties as readonly string[]).includes(difficulty))
+    : fullPool;
+  if (!pool.length) {
+    throw new Error("No INE-001 question type in this selection supports " + difficulty + ".");
+  }
   const baseSeed = String(request.seed ?? "").trim() || "ine001-question-studio-v1";
   const start = hash(baseSeed + ":ql-start") % pool.length;
   const questions: Record<string, unknown>[] = [];
@@ -162,9 +168,8 @@ export async function generateIne001QuestionStudioBatch(
   while (questions.length < count && attempt < maxAttempts) {
     const qlId = pool[(start + attempt) % pool.length]!;
     const itemSeed = baseSeed + ":" + qlId + ":" + attempt;
-    const generated = generateIne001Question(qlId, itemSeed, language);
+    const generated = generateIne001Question(qlId, itemSeed, language, difficulty);
     attempt += 1;
-    if (difficulty && generated.difficulty !== difficulty) continue;
 
     const authority = ine001AuthorityForQl(qlId);
     const questionId = "INE-001:" + qlId + ":" + language + ":" + hash(itemSeed);
@@ -190,6 +195,7 @@ export async function generateIne001QuestionStudioBatch(
       answer: generated.options[generated.correctIndex],
       canonicalAnswer: generated.canonicalAnswer,
       explanation: generated.explanation,
+      explanationSteps: [...generated.explanationSteps],
       difficulty: generated.difficulty,
       difficultyLabel: generated.difficulty,
       generationSeed: itemSeed,
@@ -214,7 +220,8 @@ export async function generateIne001QuestionStudioBatch(
         solverVerified: generated.metadata.solverVerified,
         deterministic: generated.metadata.deterministic,
         sourceBackedCore: generated.metadata.sourceBackedCore,
-        worldCount: generated.proof.worldCount,
+        proofMethod: generated.proof.method,
+        checkedRelations: generated.proof.checkedRelations,
         optionCount: generated.options.length,
         uniqueOptions: new Set(generated.options).size === generated.options.length,
         exactlyOneCorrectIndex: generated.correctIndex >= 0 && generated.correctIndex < generated.options.length,

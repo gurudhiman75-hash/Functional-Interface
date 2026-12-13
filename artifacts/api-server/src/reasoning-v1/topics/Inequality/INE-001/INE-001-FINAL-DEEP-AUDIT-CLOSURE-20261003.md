@@ -1,3 +1,5 @@
+> **Superseded on 13 Dec 2026.** The chapter was rewritten to exam standard at the content owner's request (frozen files may be edited). Current authority: 10 permanent QLs (`INE-QL-001..010`), 5 checkpoints, freeze `INE_001_CONTENT_FREEZE_2026_12_13_V2`. See `README.md`. The text below records the 3 Oct 2026 state.
+
 # INE-001 — Final Content Deep-Audit Closure
 
 Date: 2026-10-03
