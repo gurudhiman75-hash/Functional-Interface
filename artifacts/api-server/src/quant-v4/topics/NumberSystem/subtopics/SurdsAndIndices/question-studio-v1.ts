@@ -1,4 +1,5 @@
-import { wrapBareLatexInText, wrapBareLatexOption } from "../../../../common/bare-latex";
+import { examVariant } from "./exam-variants";
+import { examPaper } from "./exam-paper";
 import { createHash, randomUUID } from "node:crypto";
 
 import { QUESTION_STUDIO_STANDARD_REVIEW_ONLY_LIFECYCLE_V1 } from "../../../../../question-studio/standard-lifecycle";
@@ -16,7 +17,7 @@ import {
   SRI_PERMANENT_MULTILINGUAL_FREEZE_APPROVAL_V1,
 } from "./permanent-multilingual-freeze-v1";
 import { SRI_CHAPTER_MANIFEST, assertSriReleaseLocks } from "./chapter-manifest";
-import type { SriCheckpointId, SriDiscoveryQuestion, SriHumanExplanation } from "./discovery-types";
+import type { SriCheckpointId, SriDiscoveryQuestion } from "./discovery-types";
 
 export const SRI_QUESTION_STUDIO_RELEASE_ID_V1 = "SRI-QS-MULTILINGUAL-FROZEN-V1" as const;
 export const SRI_QUESTION_STUDIO_LANGUAGES_V1 = ["en", "hi", "pa"] as const;
@@ -170,30 +171,6 @@ function generateFrozenAuthority(
   return generateSriPermanentMultilingualFrozenQuestionV1(qlId, externalSeed, language === "hi" ? "hi-IN" : "pa-IN");
 }
 
-function buildExplanation(explanation: SriHumanExplanation, language: SriQuestionStudioLanguageV1) {
-  const labels = language === "hi"
-    ? { given: "दिया है", asked: "पूछा गया है", method: "विधि", answer: "उत्तर" }
-    : language === "pa"
-      ? { given: "ਦਿੱਤਾ ਹੈ", asked: "ਪੁੱਛਿਆ ਹੈ", method: "ਵਿਧੀ", answer: "ਉੱਤਰ" }
-      : { given: "Given", asked: "Asked", method: "Method", answer: "Answer" };
-  const lines = [
-    `${labels.given}: ${explanation.given}`,
-    `${labels.asked}: ${explanation.asked}`,
-    `${labels.method}: ${explanation.method}`,
-    ...explanation.working,
-    `${labels.answer}: ${explanation.answer}`,
-  ];
-  return Object.freeze({
-    standard: "SRI-HUMAN-WORKED-SOLUTION-V1" as const,
-    given: explanation.given,
-    asked: explanation.asked,
-    method: explanation.method,
-    working: Object.freeze([...explanation.working]),
-    answer: explanation.answer,
-    lines: Object.freeze(lines),
-  });
-}
-
 function normalizeFrozenQuestion(
   authority: ReturnType<typeof generateFrozenAuthority>,
   allocation: SriPermanentAllocationEntryV1,
@@ -202,7 +179,7 @@ function normalizeFrozenQuestion(
   difficulty: SriQuestionStudioDifficultyV1,
   presentationCorrectIndex: 0 | 1 | 2 | 3,
 ) {
-  const question = authority.question as SriDiscoveryQuestion;
+  const question = examVariant(authority.question as SriDiscoveryQuestion);
   if (
     authority.lifecycle.questionStudioDiscoverable
     || authority.lifecycle.questionStudioGenerationEnabled
@@ -219,16 +196,30 @@ function normalizeFrozenQuestion(
     throw new Error(`${allocation.qlId}: frozen SRI correct-option binding drift.`);
   }
 
-  const explanation = buildExplanation(question.explanation, language);
+  const paper = examPaper(question, language);
+  if (new Set(paper.options).size !== 4 || paper.options[question.correctIndex] !== paper.answer) {
+    throw new Error(`${allocation.qlId}: rendered choices must be unique and include the verified answer.`);
+  }
+  const answerLabel = language === "hi" ? "उत्तर" : language === "pa" ? "ਉੱਤਰ" : "Answer";
+  const explanation = Object.freeze({
+    standard: "SRI-HUMAN-WORKED-SOLUTION-V1" as const,
+    given: [...paper.stem.matchAll(/\\\((.*?)\\\)/g)].map(([expression]) => expression).join(", "),
+    asked: paper.stem,
+    method: paper.method,
+    working: Object.freeze(paper.working),
+    answer: paper.answer,
+    lines: Object.freeze([paper.method, ...paper.working, answerLabel + " — " + paper.answer]),
+  });
   const rotation = (question.correctIndex - presentationCorrectIndex + 4) % 4;
   const presentationOptions = [...question.options.slice(rotation), ...question.options.slice(0, rotation)];
   const identity = createHash("sha256").update(JSON.stringify({
     qlId: allocation.qlId,
     locale: localeForLanguage(language),
     seed: authority.sourceSeed,
-    stem: question.stem,
+    stem: paper.stem,
     answer: question.answer.canonicalKey,
     optionPresentationPolicy: SRI_QUESTION_STUDIO_OPTION_POLICY_V1,
+    choices: paper.options,
     presentationCorrectIndex,
   })).digest("hex").slice(0, 20);
 
@@ -241,8 +232,8 @@ function normalizeFrozenQuestion(
     permanentSolveModeId: authority.permanentSolveModeId,
     retainedGroupId: allocation.retainedGroupId,
     questionId: `SRI-${allocation.qlId.slice(4)}-${language.toUpperCase()}-${identity}`,
-    stem: question.stem,
-    options: Object.freeze(presentationOptions.map((option) => option.text)),
+    stem: paper.stem,
+    options: Object.freeze(presentationOptions.map((_, i) => paper.options[(i + rotation) % 4]!)),
     optionMetadata: Object.freeze(presentationOptions.map((option) => Object.freeze({
       canonicalKey: option.canonicalKey,
       misconceptionId: option.misconceptionId,
@@ -250,7 +241,7 @@ function normalizeFrozenQuestion(
     }))),
     correctIndex: presentationCorrectIndex,
     optionPresentationPolicy: SRI_QUESTION_STUDIO_OPTION_POLICY_V1,
-    answer: question.answer.text,
+    answer: paper.answer,
     canonicalAnswerKey: question.answer.canonicalKey,
     difficultyBand: difficulty,
     difficultyPolicy: SRI_QUESTION_STUDIO_DIFFICULTY_POLICY_V1,
@@ -281,6 +272,7 @@ function normalizeFrozenQuestion(
     validation: Object.freeze({ ok: true as const, valid: true as const, errors: Object.freeze([] as string[]) }),
     traceability: Object.freeze({
       releaseId: SRI_QUESTION_STUDIO_RELEASE_ID_V1,
+      editorialVersion: "SRI-EXAM-V2",
       localizationFreezeId: language === "en" ? null : "SRI-ML-V1-FROZEN",
       approvedLocalizationArtifactId: SRI_PERMANENT_MULTILINGUAL_FREEZE_APPROVAL_V1.approvedArtifactId,
       approvedLocalizationArtifactDigest: SRI_PERMANENT_MULTILINGUAL_FREEZE_APPROVAL_V1.approvedArtifactDigest,
@@ -295,7 +287,8 @@ function normalizeFrozenQuestion(
       englishFingerprint: authority.englishFingerprint,
       difficultyPolicy: SRI_QUESTION_STUDIO_DIFFICULTY_POLICY_V1,
       optionPresentationPolicy: SRI_QUESTION_STUDIO_OPTION_POLICY_V1,
-      sourceCorrectIndex: question.correctIndex,
+      examVariant: question.state.variant ?? null,
+      sourceCorrectIndex: authority.question.correctIndex,
       questionStudioDiscoverable: true as const,
       questionStudioGenerationEnabled: true as const,
       questionBankWritable: false as const,
@@ -308,13 +301,8 @@ function normalizeFrozenQuestion(
 }
 
 function toPreview(pkg: ReturnType<typeof normalizeFrozenQuestion>, index: number, count: number) {
-  // The frozen SRI content carries LaTeX commands with no math delimiters;
-  // delimit them here so learners do not see raw "\\frac{..}" / "\\sqrt{..}".
-  const stem = wrapBareLatexInText(pkg.stem);
-  const options = pkg.options.map(wrapBareLatexOption);
-  const answer = wrapBareLatexOption(pkg.answer);
-  const explanationLines = pkg.explanation.lines.map(wrapBareLatexInText);
-  const packageExplanation = Object.freeze({ ...pkg.explanation, lines: Object.freeze(explanationLines) });
+  const { stem, options, answer, explanation: packageExplanation } = pkg;
+  const explanationLines = packageExplanation.lines;
   const canonicalAnswer = Object.freeze({
     kind: "symbolic",
     value: pkg.answer,
@@ -441,6 +429,7 @@ export function listSriQuestionStudioPackagesV1() {
       automaticStudentPublication: QUESTION_STUDIO_STANDARD_REVIEW_ONLY_LIFECYCLE_V1.automaticStudentPublication,
       productionReleaseAuthorized: QUESTION_STUDIO_STANDARD_REVIEW_ONLY_LIFECYCLE_V1.productionReleaseAuthorized,
       releaseId: SRI_QUESTION_STUDIO_RELEASE_ID_V1,
+      editorialVersion: "SRI-EXAM-V2",
       localizationFreezeId: "SRI-ML-V1-FROZEN",
       approvedLocalizationArtifactId: SRI_PERMANENT_MULTILINGUAL_FREEZE_APPROVAL_V1.approvedArtifactId,
     });
@@ -481,13 +470,28 @@ export async function generateSriQuestionStudioBatchV1(request: SriQuestionStudi
   const count = Math.min(50, Math.max(1, Math.floor(Number(request.count ?? 1) || 1)));
   const allocations = eligibleAllocations(request, requestedDifficulty);
   const batchSeed = request.seed?.trim() || `question-studio:SRI:${language}:${randomUUID()}`;
-  const offset = stableOffset(`${batchSeed}:ql-offset`, allocations.length);
+  // Rotate each eligible CP independently. Exhaust the available QLs before repeating.
+  const groups = new Map<string, SriPermanentAllocationEntryV1[]>();
+  for (const entry of allocations) {
+    const group = groups.get(entry.checkpointId) ?? [];
+    group.push(entry);
+    groups.set(entry.checkpointId, group);
+  }
+  const order = [...groups.keys()].sort((a, b) =>
+    stableOffset(batchSeed + a, 0x7fffffff) - stableOffset(batchSeed + b, 0x7fffffff));
+  const schedule: SriPermanentAllocationEntryV1[] = [];
+  for (let round = 0; schedule.length < allocations.length; round++) {
+    for (const cp of order) {
+      const pool = groups.get(cp)!;
+      if (round < pool.length) schedule.push(pool[(stableOffset(batchSeed + ":ql:" + cp, pool.length) + round) % pool.length]!);
+    }
+  }
   const optionStart = optionOffset(batchSeed);
   const questionPackages = [];
   const questions = [];
 
   for (let index = 0; index < count; index += 1) {
-    const allocation = allocations[(offset + index) % allocations.length]!;
+    const allocation = schedule[index % schedule.length]!;
     const itemSeed = `${batchSeed}:${allocation.qlId}:${index}`;
     const difficulty = difficultyForAllocation(allocation);
     const authority = generateFrozenAuthority(allocation.qlId, itemSeed, language);
@@ -522,11 +526,15 @@ export async function generateSriQuestionStudioBatchV1(request: SriQuestionStudi
       publiclyPublishable: false,
       automaticStudentPublication: false,
       releaseId: SRI_QUESTION_STUDIO_RELEASE_ID_V1,
+      editorialVersion: "SRI-EXAM-V2",
       localizationFreezeId: "SRI-ML-V1-FROZEN",
       approvedLocalizationArtifactId: SRI_PERMANENT_MULTILINGUAL_FREEZE_APPROVAL_V1.approvedArtifactId,
       language,
       locale: localeForLanguage(language),
       requestedDifficulty,
+      eligibleCheckpoints: order,
+      coveredCheckpoints: checkpointsUsed,
+      missingCheckpoints: order.filter(cp => !checkpointsUsed.some(used => cp === used)),
       packageFilter: request.packageId ?? null,
       checkpointFilter: request.canonicalProblemId ?? request.cpId ?? null,
       explicitQl: request.questionLanguageId ?? null,

@@ -35,6 +35,15 @@ function powerAnswer(text: string, value: Rational): SriCandidateAnswer {
   return { text, canonicalKey: `R:${rationalKey(value)}` };
 }
 
+// Keep all alternatives in power form, even when two misconceptions coincide.
+function nearbyPowers(base: number, exponent: number) {
+  return [-1, 1, 2].map((delta) => ({
+    text: `${base}^${exponent + delta}`,
+    value: powRationalInteger(rational(base), exponent + delta),
+    misconceptionId: "INCORRECT_EXPONENT",
+  }));
+}
+
 function powerDistractors(items: readonly { text: string; value: Rational; misconceptionId: string }[], correctKey: string): SriDistractor[] {
   const seen = new Set<string>([correctKey]);
   const output: SriDistractor[] = [];
@@ -101,7 +110,8 @@ export function generateSriCp003Candidate(candidateId: string, seed: string): Sr
         powerDistractors([
           { text: `${commonBase}^${m + n}`, value: rational(intPow(commonBase, m + n)), misconceptionId: "IGNORE_BASE_TRANSFORMATION_POWER" },
           { text: `${commonBase}^${k1 + k2 + m + n}`, value: rational(intPow(commonBase, k1 + k2 + m + n)), misconceptionId: "ADD_ALL_VISIBLE_EXPONENTS" },
-          { text: `${commonBase}^${k1 * m - k2 * n}`, value: rational(intPow(commonBase, Math.abs(k1 * m - k2 * n))), misconceptionId: "SUBTRACT_ON_PRODUCT" },
+          { text: `${commonBase}^${Math.abs(k1 * m - k2 * n)}`, value: rational(intPow(commonBase, Math.abs(k1 * m - k2 * n))), misconceptionId: "SUBTRACT_ON_PRODUCT" },
+          ...nearbyPowers(commonBase, exponent),
         ], answer.canonicalKey),
         "Express each composite base as a power of the common base, then add exponents.",
         [`${visible1} = ${commonBase}^${k1} and ${visible2} = ${commonBase}^${k2}`, `Total exponent = ${k1}×${m} + ${k2}×${n} = ${exponent}`]);
@@ -117,7 +127,7 @@ export function generateSriCp003Candidate(candidateId: string, seed: string): Sr
       const answer = powerAnswer(net >= 0 ? `${commonBase}^${net}` : `1/${commonBase}^${-net}`, solver);
       return finish(candidateId, seed, { commonBase, visible1, visible2, numeratorExponent: m + n, denominatorExponent: n },
         `Simplify ${visible1}^${m + n} ÷ ${visible2}^${n}.`, answer, verifier,
-        rationalDistractors(solver),
+        powerDistractors(nearbyPowers(commonBase, net), answer.canonicalKey),
         "Convert both bases to the same prime base and subtract the denominator exponent contribution.",
         [`Net exponent of ${commonBase} = ${k1}×${m + n} - ${k2}×${n} = ${net}`, `Value = ${formatRational(solver)}`]);
     }
@@ -132,7 +142,7 @@ export function generateSriCp003Candidate(candidateId: string, seed: string): Sr
       const answer = powerAnswer(`${commonBase}^${netExponent}`, solver);
       return finish(candidateId, seed, { commonBase, reciprocalBase: `1/${reciprocalBase}`, reciprocalExponent: -exponent, positivePower },
         `Simplify (1/${reciprocalBase})^(-${exponent}) × ${commonBase}^${positivePower}.`, answer, verifier,
-        rationalDistractors(solver),
+        powerDistractors(nearbyPowers(commonBase, netExponent), answer.canonicalKey),
         "Reverse the reciprocal under the negative exponent, then express everything with the common base.",
         [`(1/${reciprocalBase})^(-${exponent}) = ${reciprocalBase}^${exponent} = ${commonBase}^${k1 * exponent}`, `Add ${positivePower}: net exponent = ${netExponent}`]);
     }
@@ -150,7 +160,7 @@ export function generateSriCp003Candidate(candidateId: string, seed: string): Sr
         `Which single power is equal to ${visible1}^${exponent} × ${visible2}^${exponent}?`,
       ]);
       return finish(candidateId, seed, { commonBase, visible1, visible2, exponent }, stem, answer, verifier,
-        rationalDistractors(solver),
+        powerDistractors(nearbyPowers(commonBase, commonExponent), answer.canonicalKey),
         "Equal exponents allow the bases to be multiplied; the composite result can also be harmonised to the prime base.",
         [`(${visible1}×${visible2})^${exponent} = ${combinedBase}^${exponent}`, `Since ${combinedBase} = ${commonBase}^${k1 + k2}, this is ${commonBase}^${commonExponent}.`]);
     }
@@ -188,6 +198,7 @@ export function generateSriCp003Candidate(candidateId: string, seed: string): Sr
           { text: `${commonBase}^${exponent + 1}`, value: rational(intPow(commonBase, exponent + 1)), misconceptionId: "OFF_BY_ONE_AFTER_HARMONISATION" },
           { text: `${commonBase}^${m + n}`, value: rational(intPow(commonBase, m + n)), misconceptionId: "IGNORE_COMPOSITE_BASE_POWERS" },
           { text: `${commonBase}^${Math.abs(k1 * m - k2 * n)}`, value: rational(intPow(commonBase, Math.abs(k1 * m - k2 * n))), misconceptionId: "SUBTRACT_PRODUCT_EXPONENTS" },
+          ...nearbyPowers(commonBase, exponent),
         ], answer.canonicalKey),
         "Normalize each visible base to the common prime base and compare canonical values.",
         [`${visible1}^${m} = ${commonBase}^${k1 * m}`, `${visible2}^${n} = ${commonBase}^${k2 * n}`, `Combined exponent = ${exponent}`]);
