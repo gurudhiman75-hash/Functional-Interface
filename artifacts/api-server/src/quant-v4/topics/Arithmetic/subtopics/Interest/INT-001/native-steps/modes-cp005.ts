@@ -134,10 +134,10 @@ const backward = (d: Dir): Mode => (c) => {
   const x = L(lang, "\\text{start}", "\\text{आरंभिक}", "\\text{ਸ਼ੁਰੂਆਤੀ}");
   return { answer: ans(q), lines: [
     idea(lang, rates.map(() => d)),
-    L(lang, `Going forward, ${m(`${x}\\times ${chain}=${tex(fin.v)}`)}. So divide the final figure by the same factors.`,
-      `आगे की ओर चलें तो ${m(`${x}\\times ${chain}=${tex(fin.v)}`)}। इसलिए अंतिम मान को इन्हीं गुणकों से भाग दें।`,
-      `ਅੱਗੇ ਵੱਲ ਚੱਲੀਏ ਤਾਂ ${m(`${x}\\times ${chain}=${tex(fin.v)}`)}। ਇਸ ਲਈ ਅੰਤਿਮ ਮੁੱਲ ਨੂੰ ਇਨ੍ਹਾਂ ਹੀ ਗੁਣਕਾਂ ਨਾਲ ਭਾਗ ਦਿਓ।`),
-    L(lang, `The factors multiply to ${m(`${chain}=${fTex(prod)}`)}.`, `गुणकों का गुणनफल ${m(`${chain}=${fTex(prod)}`)} है।`, `ਗੁਣਕਾਂ ਦਾ ਗੁਣਨਫਲ ${m(`${chain}=${fTex(prod)}`)} ਹੈ।`),
+    L(lang, `Going forward, ${m(`${x}\\times ${chain}=${tex(fin.v)}`)}. So divide the final figure by their product.`,
+      `आगे की ओर चलें तो ${m(`${x}\\times ${chain}=${tex(fin.v)}`)}। इसलिए अंतिम मान को इनके गुणनफल से भाग दें।`,
+      `ਅੱਗੇ ਵੱਲ ਚੱਲੀਏ ਤਾਂ ${m(`${x}\\times ${chain}=${tex(fin.v)}`)}। ਇਸ ਲਈ ਅੰਤਿਮ ਮੁੱਲ ਨੂੰ ਇਨ੍ਹਾਂ ਦੇ ਗੁਣਨਫਲ ਨਾਲ ਭਾਗ ਦਿਓ।`),
+    L(lang, `Their product is ${m(`${chain}=${fTex(prod)}`)}.`, `इनका गुणनफल ${m(`${chain}=${fTex(prod)}`)} है।`, `ਇਨ੍ਹਾਂ ਦਾ ਗੁਣਨਫਲ ${m(`${chain}=${fTex(prod)}`)} ਹੈ।`),
     `${m(`${x}=\\frac{${tex(fin.v)}}{${fTex(prod)}}=${tex(start)}`)}${L(lang, ".", "।", "।")}`,
     startSentence(lang, nounOf(stem), q),
   ] };
@@ -175,9 +175,9 @@ const missingRate: Mode = (c) => {
   const full = `${tex(P.v)}\\times ${parts.join("\\times ")}=${tex(A.v)}`;
   const knownChain = fs.map(fTex).join("\\times ");
   return { answer: { kind: "pct", v: R }, lines: [
-    L(lang, `Let the missing rate be x%. Every year multiplies the amount by its factor, so ${m(full)}.`,
-      `मान लें लुप्त दर x% है। हर वर्ष राशि अपने गुणक से गुणा होती है, इसलिए ${m(full)}।`,
-      `ਮੰਨ ਲਓ ਗੁੰਮ ਦਰ x% ਹੈ। ਹਰ ਸਾਲ ਰਕਮ ਆਪਣੇ ਗੁਣਕ ਨਾਲ ਗੁਣਾ ਹੁੰਦੀ ਹੈ, ਇਸ ਲਈ ${m(full)}।`),
+    L(lang, `Let the missing rate be x%. Each year multiplies the amount by ${m("1+\\frac{r}{100}")}, where r is that year's rate, so ${m(full)}.`,
+      `मान लें लुप्त दर x% है। हर वर्ष राशि ${m("1+\\frac{r}{100}")} से गुणा होती है, जहाँ r उस वर्ष की दर है, इसलिए ${m(full)}।`,
+      `ਮੰਨ ਲਓ ਗੁੰਮ ਦਰ x% ਹੈ। ਹਰ ਸਾਲ ਰਕਮ ${m("1+\\frac{r}{100}")} ਨਾਲ ਗੁਣਾ ਹੁੰਦੀ ਹੈ, ਜਿੱਥੇ r ਉਸ ਸਾਲ ਦੀ ਦਰ ਹੈ, ਇਸ ਲਈ ${m(full)}।`),
     L(lang, `The known years give ${m(`${tex(P.v)}\\times ${knownChain}=${tex(PK)}`)}.`, `ज्ञात वर्षों से ${m(`${tex(P.v)}\\times ${knownChain}=${tex(PK)}`)}।`, `ਜਾਣੇ ਸਾਲਾਂ ਤੋਂ ${m(`${tex(P.v)}\\times ${knownChain}=${tex(PK)}`)}।`),
     L(lang, `So ${m(`1+\\frac{x}{100}=\\frac{${tex(A.v)}}{${tex(PK)}}=${fTex(g)}`)}, which gives ${m(`x=${tex(R)}`)}.`,
       `इसलिए ${m(`1+\\frac{x}{100}=\\frac{${tex(A.v)}}{${tex(PK)}}=${fTex(g)}`)}, अतः ${m(`x=${tex(R)}`)}।`,
