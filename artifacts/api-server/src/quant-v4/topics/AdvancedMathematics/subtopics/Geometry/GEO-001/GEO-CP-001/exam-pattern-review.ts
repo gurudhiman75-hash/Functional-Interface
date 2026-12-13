@@ -37,3 +37,20 @@ export function generateCp001ExamPatternReview(index:number, locale:Cp001Locale,
   const ordered=options.slice(shift).concat(options.slice(0,shift));
   return {cpId:"GEO-CP-001",reviewId:"CP001-EXAM-"+(index+1),kind:c.kind,language:locale,stem:c.stem[l],explanation:c.explanation[l],options:ordered,correctIndex:(4-shift)%4,answer:c.answer+"°",equation:c.equation,reviewOnly:true as const};
 }
+
+// Append-only Question Studio identities, separate from historical freeze evidence.
+export const CP001_EXTENSION_QLS = Object.freeze([
+  {qlId:"GEO-QL-076",kind:"complement-difference",label:"Complementary angles with a given difference",difficulty:"Medium"},
+  {qlId:"GEO-QL-077",kind:"supplement-ratio",label:"Supplementary angles in a ratio",difficulty:"Medium"},
+  {qlId:"GEO-QL-078",kind:"complement-affine",label:"Algebraic complement relationship",difficulty:"Medium"},
+  {qlId:"GEO-QL-079",kind:"supplement-complement-affine",label:"Supplement and complement relationship with a difference",difficulty:"Medium"},
+  {qlId:"GEO-QL-080",kind:"derived-supplement",label:"Find the supplement from a ratio",difficulty:"Medium"},
+] as const);
+export function generateCp001Extension(qlId:string,seed:string,locale:Cp001Locale) {
+  const def=CP001_EXTENSION_QLS.find(q=>q.qlId===qlId);
+  if(!def)throw new Error("Unknown CP001 extension "+qlId);
+  let h=2166136261;for(const c of seed){h=Math.imul(h^c.charCodeAt(0),16777619);}
+  const indexes=cases.map((c,i)=>c.kind===def.kind?i:-1).filter(i=>i>=0);
+  const index=indexes[(h>>>0)%indexes.length]!;
+  return {...generateCp001ExamPatternReview(index,locale,(h>>>16)%4),definition:def,caseIndex:index};
+}
