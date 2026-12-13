@@ -1,4 +1,4 @@
-name: Validate floor and arrangement puzzles
+name: Validate floor, box, day and month puzzles
 
 on:
   pull_request:
@@ -45,5 +45,13 @@ jobs:
           --outfile=dist/reasoning-v1/flr-001-standalone-closure.test.mjs
       - name: Run FLR-001 chapter proof
         run: node artifacts/api-server/dist/reasoning-v1/flr-001-standalone-closure.test.mjs
+      - name: Bundle logic puzzle Question Studio proof
+        run: >-
+          pnpm --dir artifacts/api-server exec esbuild
+          src/reasoning-v1/topics/Logic-Puzzles/LP-001/question-studio-v9.test.ts
+          --bundle --platform=node --format=esm
+          --outfile=dist/reasoning-v1/lp-question-studio-v9.test.mjs
+      - name: Run logic puzzle Question Studio proof
+        run: node artifacts/api-server/dist/reasoning-v1/lp-question-studio-v9.test.mjs
       - name: Check patch whitespace
         run: git diff --check

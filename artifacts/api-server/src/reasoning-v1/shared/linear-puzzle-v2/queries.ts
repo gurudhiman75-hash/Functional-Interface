@@ -20,7 +20,10 @@ export type QueryKind =
   | "VACANT_FLOOR"
   | "RANK"
   | "AGE"
-  | "SHARED_PAIR";
+  | "SHARED_PAIR"
+  | "PAIR_MATCH"
+  | "TRIPLE_MATCH"
+  | "ATTR_POS";
 
 export interface Query {
   readonly kind: QueryKind;
@@ -472,7 +475,132 @@ const sharedPair: Builder = (v, rng) => {
   return { kind: "SHARED_PAIR", stem, options, correctIndex, answer, about: pair };
 };
 
+/** "On which floors do X and Y live, respectively?" */
+function pairStem(puz: Puzzle, x: ItemId, y: ItemId, lang: Lang): string {
+  const a = ref(puz, x, lang, "obl"), b = ref(puz, y, lang, "obl");
+  const as = ref(puz, x, lang, "subj"), bs = ref(puz, y, lang, "subj");
+  switch (puz.frame.kind) {
+    case "FLOOR":
+      return L(lang, `On which floors do ${a} and ${b} live, respectively?`, `${a} और ${b} क्रमशः किन मंज़िलों पर रहते हैं?`, `${a} ਅਤੇ ${b} ਕ੍ਰਮਵਾਰ ਕਿਹੜੀਆਂ ਮੰਜ਼ਿਲਾਂ ਉੱਤੇ ਰਹਿੰਦੇ ਹਨ?`);
+    case "FLAT":
+      return L(lang, `In which flats do ${a} and ${b} live, respectively?`, `${a} और ${b} क्रमशः किन घरों में रहते हैं?`, `${a} ਅਤੇ ${b} ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਘਰਾਂ ਵਿੱਚ ਰਹਿੰਦੇ ਹਨ?`);
+    case "BOX":
+      return L(lang, `At which positions from the bottom are ${as} and ${bs} kept, respectively?`, `${as} और ${bs} नीचे से क्रमशः किन स्थानों पर रखे गए हैं?`, `${as} ਅਤੇ ${bs} ਹੇਠਾਂ ਤੋਂ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਸਥਾਨਾਂ ਉੱਤੇ ਰੱਖੇ ਗਏ ਹਨ?`);
+    case "DAY":
+      return L(lang, `On which days are the meetings of ${a} and ${b}, respectively?`, `${a} और ${b} की बैठकें क्रमशः किन दिनों को हैं?`, `${a} ਅਤੇ ${b} ਦੀਆਂ ਬੈਠਕਾਂ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਦਿਨਾਂ ਨੂੰ ਹਨ?`);
+    case "DAY_SLOT":
+      return L(lang, `When are the meetings of ${a} and ${b}, respectively?`, `${a} और ${b} की बैठकें क्रमशः कब हैं?`, `${a} ਅਤੇ ${b} ਦੀਆਂ ਬੈਠਕਾਂ ਕ੍ਰਮਵਾਰ ਕਦੋਂ ਹਨ?`);
+    case "MONTH":
+      return L(lang, `In which months are the birthdays of ${a} and ${b}, respectively?`, `${a} और ${b} के जन्मदिन क्रमशः किन महीनों में हैं?`, `${a} ਅਤੇ ${b} ਦੇ ਜਨਮਦਿਨ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਮਹੀਨਿਆਂ ਵਿੱਚ ਹਨ?`);
+    case "MONTH_DATE":
+      return L(lang, `On which dates are the birthdays of ${a} and ${b}, respectively?`, `${a} और ${b} के जन्मदिन क्रमशः किन तारीख़ों को हैं?`, `${a} ਅਤੇ ${b} ਦੇ ਜਨਮਦਿਨ ਕ੍ਰਮਵਾਰ ਕਿਹੜੀਆਂ ਤਾਰੀਖ਼ਾਂ ਨੂੰ ਹਨ?`);
+    case "YEAR":
+      return L(lang, `In which years were ${a} and ${b} born, respectively?`, `${a} और ${b} का जन्म क्रमशः किन वर्षों में हुआ था?`, `${a} ਅਤੇ ${b} ਦਾ ਜਨਮ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਸਾਲਾਂ ਵਿੱਚ ਹੋਇਆ ਸੀ?`);
+  }
+}
+
+const TRIPLE_NOUN: Record<string, L3> = {
+  FLOOR: { en: "floors", hi: "उनकी मंज़िलों", pa: "ਉਹਨਾਂ ਦੀਆਂ ਮੰਜ਼ਿਲਾਂ" },
+  FLAT: { en: "flats", hi: "उनके घरों", pa: "ਉਹਨਾਂ ਦੇ ਘਰਾਂ" },
+  BOX: { en: "positions", hi: "उनके स्थानों", pa: "ਉਹਨਾਂ ਦੇ ਸਥਾਨਾਂ" },
+  DAY: { en: "meeting days", hi: "उनकी बैठक के दिनों", pa: "ਉਹਨਾਂ ਦੀਆਂ ਬੈਠਕਾਂ ਦੇ ਦਿਨਾਂ" },
+  DAY_SLOT: { en: "meeting times", hi: "उनकी बैठक के समय", pa: "ਉਹਨਾਂ ਦੀਆਂ ਬੈਠਕਾਂ ਦੇ ਸਮੇਂ" },
+  MONTH: { en: "birthday months", hi: "उनके जन्मदिन के महीनों", pa: "ਉਹਨਾਂ ਦੇ ਜਨਮਦਿਨ ਦੇ ਮਹੀਨਿਆਂ" },
+  MONTH_DATE: { en: "birthdays", hi: "उनके जन्मदिन की तारीख़ों", pa: "ਉਹਨਾਂ ਦੇ ਜਨਮਦਿਨ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ" },
+  YEAR: { en: "years of birth", hi: "उनके जन्म के वर्षों", pa: "ਉਹਨਾਂ ਦੇ ਜਨਮ ਦੇ ਸਾਲਾਂ" },
+};
+
+/** Two persons, their two positions in order; wrong options swap or shift one. */
+const pairMatch: Builder = (v, rng) => {
+  const puz = v.puz;
+  const ps = rng.shuffle(persons(v));
+  const x = ps[0], y = ps.find((z) => z !== x && v.pos(z) !== v.pos(x!));
+  if (!x || !y) return undefined;
+  const px = v.pos(x), py = v.pos(y);
+  const all = Array.from({ length: puz.frame.size }, (_, i) => i);
+  const nx = nearest(all.filter((i) => i !== px && i !== py), (i) => i, px)[0];
+  const ny = nearest(all.filter((i) => i !== px && i !== py && i !== nx), (i) => i, py)[0];
+  if (nx === undefined || ny === undefined) return undefined;
+  const opt = (a: number, b: number) => l3((lang) => `${posOption(puz, a, lang)}; ${posOption(puz, b, lang)}`);
+  const correct = opt(px, py);
+  const options = rng.shuffle([correct, opt(py, px), opt(nx, py), opt(px, ny)]);
+  if (new Set(options.map((o) => o.en)).size !== 4) return undefined;
+  return {
+    kind: "PAIR_MATCH",
+    stem: l3((lang) => pairStem(puz, x, y, lang)),
+    options,
+    correctIndex: options.findIndex((o) => o.en === correct.en),
+    answer: l3((lang) => `${atSentence(puz, x, px, lang)} ${atSentence(puz, y, py, lang)}`),
+    about: [x, y],
+  };
+};
+
+/** Three persons matched with their positions; wrong options move the positions round or change one. */
+const tripleMatch: Builder = (v, rng) => {
+  const puz = v.puz;
+  const chosen: ItemId[] = [];
+  for (const z of rng.shuffle(persons(v))) {
+    if (chosen.every((c) => v.pos(c) !== v.pos(z))) chosen.push(z);
+    if (chosen.length === 3) break;
+  }
+  if (chosen.length < 3) return undefined;
+  const [a, b, c] = chosen as [ItemId, ItemId, ItemId];
+  const pa = v.pos(a), pb = v.pos(b), pc = v.pos(c);
+  const all = Array.from({ length: puz.frame.size }, (_, i) => i);
+  const other = nearest(all.filter((i) => i !== pa && i !== pb && i !== pc), (i) => i, pc)[0];
+  if (other === undefined) return undefined;
+  const opt = (qa: number, qb: number, qc: number) =>
+    l3((lang) => [[a, qa], [b, qb], [c, qc]].map(([id, q]) => `${label(puz, id as ItemId, lang)} - ${posOption(puz, q as number, lang)}`).join("; "));
+  const correct = opt(pa, pb, pc);
+  const options = rng.shuffle([correct, opt(pb, pc, pa), opt(pc, pa, pb), opt(pa, pb, other)]);
+  const names = (lang: Lang) => {
+    const r = chosen.map((id) => ref(puz, id, lang, "obl"));
+    return L(lang, `${r[0]}, ${r[1]} and ${r[2]}`, `${r[0]}, ${r[1]} और ${r[2]}`, `${r[0]}, ${r[1]} ਅਤੇ ${r[2]}`);
+  };
+  const noun = TRIPLE_NOUN[puz.frame.kind]!;
+  const stem = l3((lang) =>
+    L(
+      lang,
+      `Which option correctly matches ${names(lang)} with their ${noun.en}?`,
+      `कौन-सा विकल्प ${names(lang)} को ${noun.hi} से सही मिलाता है?`,
+      `ਕਿਹੜਾ ਵਿਕਲਪ ${names(lang)} ਨੂੰ ${noun.pa} ਨਾਲ ਸਹੀ ਮਿਲਾਉਂਦਾ ਹੈ?`,
+    ),
+  );
+  return {
+    kind: "TRIPLE_MATCH",
+    stem,
+    options,
+    correctIndex: options.findIndex((o) => o.en === correct.en),
+    answer: l3((lang) => chosen.map((id) => atSentence(puz, id, v.pos(id), lang)).join(" ")),
+    about: chosen,
+  };
+};
+
+/** "At which position from the bottom is the Blue box kept?": the position of an attribute value. */
+const attrPos: Builder = (v, rng) => {
+  const puz = v.puz;
+  if (puz.attrs.length === 0) return undefined;
+  const x = rng.pick(persons(v));
+  const a = v.attrOf(x, 0);
+  if (!a) return undefined;
+  const p = v.pos(a);
+  const correct = l3((lang) => posOption(puz, p, lang));
+  const others = nearest(Array.from({ length: puz.frame.size }, (_, i) => i).filter((q) => q !== p), (q) => q, p).slice(0, 5);
+  const { options, correctIndex } = withOptions(rng, correct, others.map((q) => l3((lang) => posOption(puz, q, lang))));
+  return {
+    kind: "ATTR_POS",
+    stem: l3((lang) => posOfStem(puz, a, lang)),
+    options,
+    correctIndex,
+    answer: l3((lang) => `${linkSentence(puz, x, a, lang)} ${atSentence(puz, x, p, lang)}`),
+    about: [x, a],
+  };
+};
+
 const BUILDERS: Record<QueryKind, Builder> = {
+  PAIR_MATCH: pairMatch,
+  TRIPLE_MATCH: tripleMatch,
+  ATTR_POS: attrPos,
   SHARED_PAIR: sharedPair,
   WHO_AT: whoAt,
   POS_OF: posOf,

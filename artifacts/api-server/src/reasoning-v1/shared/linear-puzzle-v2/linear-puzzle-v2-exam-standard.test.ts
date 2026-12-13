@@ -16,6 +16,7 @@
 
 import assert from "node:assert/strict";
 import { generateCaselet, LAYOUTS, type Caselet, type LayoutKey } from "./index";
+import { generateLpCaselet, LP_FAMILIES, type LpFamilyId } from "./lp-families";
 import { groupOf, subOf, type Difficulty } from "./model";
 
 // ---------------------------------------------------------------------------
@@ -729,6 +730,35 @@ function optionTrue(world: World, sol: Solution, kind: string, stem: string, opt
       assert.ok(m && o, `${stem} / ${opt}`);
       return world.referenceYear! - slotOf(m[1]!).year! === Number(o[1]);
     }
+    case "ATTR_POS": {
+      m = /^At which position from the bottom is the (\w+) box kept\?$/.exec(stem);
+      const o = /^Position (\d+)$/.exec(opt);
+      assert.ok(m && o, `${stem} / ${opt}`);
+      return evalSentence(world, sol, `The ${m[1]} box is kept at position ${o[1]} from the bottom.`);
+    }
+    case "PAIR_MATCH": {
+      m =
+        /^On which floors do (\w+) and (\w+) live, respectively\?$/.exec(stem) ??
+        /^In which flats do (\w+) and (\w+) live, respectively\?$/.exec(stem) ??
+        /^At which positions from the bottom are Box ([A-Z]) and Box ([A-Z]) kept, respectively\?$/.exec(stem) ??
+        /^On which days are the meetings of (\w+) and (\w+), respectively\?$/.exec(stem) ??
+        /^When are the meetings of (\w+) and (\w+), respectively\?$/.exec(stem) ??
+        /^In which months are the birthdays of (\w+) and (\w+), respectively\?$/.exec(stem) ??
+        /^On which dates are the birthdays of (\w+) and (\w+), respectively\?$/.exec(stem) ??
+        /^In which years were (\w+) and (\w+) born, respectively\?$/.exec(stem);
+      assert.ok(m, stem);
+      const parts = opt.split("; ");
+      assert.equal(parts.length, 2, opt);
+      return evalSentence(world, sol, posStatement(world, m[1]!, parts[0]!)) && evalSentence(world, sol, posStatement(world, m[2]!, parts[1]!));
+    }
+    case "TRIPLE_MATCH": {
+      m = /^Which option correctly matches (.+), (.+) and (.+) with their [a-z ]+\?$/.exec(stem);
+      assert.ok(m, stem);
+      const names = [m[1]!, m[2]!, m[3]!].map((n) => n.replace(/^Box /, ""));
+      const parts = opt.split("; ").map((part) => part.split(" - "));
+      assert.deepEqual(parts.map((pt) => pt[0]), names, `${opt}: options name the asked persons in order`);
+      return parts.every(([who, pos]) => evalSentence(world, sol, posStatement(world, who!, pos!)));
+    }
     case "ODD_PAIR":
       return true; // judged as a set below
   }
@@ -841,7 +871,7 @@ function checkScript(text: string, lang: "hi" | "pa", where: string): void {
     assert.ok(ALLOWED_LATIN.test(token), `${lang} ${where} has the English word "${token}": ${text.slice(0, 160)}`);
   }
   const native = lang === "hi" ? /[ऀ-ॿ]/ : /[਀-੿]/;
-  assert.ok(native.test(text) || /^[\d\sA-Z,.\-|]+$/.test(text), `${lang} ${where} is not written in its own script: ${text}`);
+  assert.ok(native.test(text) || /^[\d\sA-Z,.;\-|]+$/.test(text), `${lang} ${where} is not written in its own script: ${text}`);
   const other = lang === "hi" ? /[\u0A00-\u0A7F]/ : /[\u0900-\u0963\u0966-\u097F]/; // the danda (U+0964) is shared
   assert.ok(!other.test(text), `${lang} ${where} mixes Hindi and Punjabi script`);
 }
@@ -939,10 +969,31 @@ for (const layout of LAYOUT_KEYS) {
   }
 }
 
+// The logic puzzle chapter's arrangement families: four questions per
+// caselet, one for each QL, in QL order.
+const lpLayouts = new Set<string>();
+for (const family of Object.values(LP_FAMILIES)) {
+  for (const difficulty of DIFFICULTIES) {
+    for (let s = 0; s < SEEDS; s += 1) {
+      const seed = `exam-${family.packageId}-${difficulty}-${s}`;
+      const r = generateLpCaselet(family.packageId as LpFamilyId, difficulty, seed);
+      const shape = family.layouts.find((l) => l.layout === r.layout)!;
+      assert.deepEqual(r.caselet.questions.map((q) => q.kind), [...shape.kinds], `${family.packageId} ${seed}: one question for each QL`);
+      lpLayouts.add(`${family.packageId}:${r.layout}`);
+      check(r.caselet, r.layout, difficulty, seed);
+      caselets += 1;
+    }
+  }
+}
+for (const family of Object.values(LP_FAMILIES)) {
+  for (const { layout } of family.layouts) assert.ok(lpLayouts.has(`${family.packageId}:${layout}`), `${family.packageId} uses ${layout}`);
+}
+
 console.log(JSON.stringify({
   status: "PASS",
   suite: "linear-puzzle-v2-exam-standard",
   layouts: LAYOUT_KEYS.length,
+  lpFamilies: Object.keys(LP_FAMILIES).length,
   caselets,
   questions,
   explanationClaimsChecked: claims,

@@ -1,5 +1,10 @@
 import assert from "node:assert/strict";
-import { generateLogicPuzzleQuestionStudioBatch, isLogicPuzzleQuestionStudioRequest, listLogicPuzzleQuestionStudioPackages } from "./question-studio.ts";
+// The earlier frozen generators stay reachable through V8; the live route (V9) is proved in question-studio-v9.test.ts.
+import {
+  generateLogicPuzzleQuestionStudioBatchV8 as generateLogicPuzzleQuestionStudioBatch,
+  isLogicPuzzleQuestionStudioRequestV8 as isLogicPuzzleQuestionStudioRequest,
+  listLogicPuzzleQuestionStudioPackagesV8 as listLogicPuzzleQuestionStudioPackages,
+} from "./question-studio-v8.ts";
 
 assert.equal(isLogicPuzzleQuestionStudioRequest({ packageId: "LP-008" }), true);
 assert.equal(isLogicPuzzleQuestionStudioRequest({ cpId: "LP-CP-008" }), true);

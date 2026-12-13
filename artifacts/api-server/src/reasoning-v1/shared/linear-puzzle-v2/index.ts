@@ -22,6 +22,7 @@ export type LayoutKey =
   | "BOX_COLOUR" // boxes stacked, each of a colour
   | "DAY" // meetings on days of a week
   | "DAY_ATTR"
+  | "DAY_CITY" // meetings on days, each person goes to a different city
   | "DAY_SLOT" // morning and evening meetings
   | "MONTH" // birthdays in months
   | "MONTH_DATE" // birthdays on two dates of each month
@@ -55,6 +56,7 @@ export const LAYOUTS: Record<LayoutKey, LayoutSpec> = {
   BOX_COLOUR: { frame: (_r, d) => boxFrame(bySize(d, 6, 7, 7)), attrs: () => [COLOURS], names: "BOXES", queries: ["POS_OF", "ATTR_OF", "WHO_ATTR", "BETWEEN_COUNT", "COMBINATION"] },
   DAY: { frame: (_r, d) => dayFrame(bySize(d, 6, 7, 7)), attrs: none, names: "PERSONS", queries: ["POS_OF", "WHO_AT", "BETWEEN_COUNT", "ODD_PAIR", "NEIGHBOR"] },
   DAY_ATTR: { frame: (_r, d) => dayFrame(bySize(d, 5, 6, 7)), attrs: oneAttr, names: "PERSONS", queries: ["POS_OF", "ATTR_OF", "WHO_ATTR", "COMBINATION", "BETWEEN_COUNT"] },
+  DAY_CITY: { frame: (_r, d) => dayFrame(bySize(d, 5, 6, 7)), attrs: () => [CITIES], names: "PERSONS", queries: ["POS_OF", "ATTR_OF", "WHO_AT", "COMBINATION", "WHO_ATTR"] },
   DAY_SLOT: { frame: (_r, d) => daySlotFrame(bySize(d, 3, 4, 4)), attrs: none, names: "PERSONS", queries: ["POS_OF", "WHO_AT", "NEIGHBOR", "BETWEEN_COUNT", "TRUE_STATEMENT"] },
   MONTH: { frame: (r, d) => monthFrame(r, bySize(d, 6, 7, 7)), attrs: none, names: "PERSONS", queries: ["POS_OF", "WHO_AT", "BETWEEN_COUNT", "ODD_PAIR", "NEIGHBOR"] },
   MONTH_DATE: { frame: (r, d) => monthDateFrame(r, bySize(d, 3, 4, 4)), attrs: none, names: "PERSONS", queries: ["POS_OF", "WHO_AT", "COMBINATION", "BETWEEN_COUNT", "NEIGHBOR"] },
