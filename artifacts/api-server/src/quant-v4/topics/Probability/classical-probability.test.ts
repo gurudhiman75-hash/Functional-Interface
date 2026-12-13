@@ -19,6 +19,22 @@ for (const { qlId: questionLanguageId } of entries) {
     assert.equal(new Set(q.options).size, q.options.length);
     assert.equal(q.options[q.correctIndex], q.answer);
     const p = q.parameters;
+    const [method, first, second, third, answer] = q.explanation.lines;
+    assert(method?.startsWith("Method") && answer?.includes(q.answer), seed);
+    assert(first?.startsWith("Step 1") && second?.startsWith("Step 2") && third?.startsWith("Step 3"), seed);
+    assert(third.includes(q.answer), seed);
+    if (p.target) {
+      const total = Number(p.red) + Number(p.blue) + Number(p.green);
+      assert(first.includes(`${p.red} + ${p.blue} + ${p.green} = ${total}`), seed);
+      assert(second.includes(`${p[String(p.target)]} of the ${total}`), seed);
+    }
+    if (p.context) {
+      assert(second.includes("One equal part"), seed);
+      assert(third.includes("\\times"), seed);
+    } else {
+      assert(third.includes("favourable count"), seed);
+    }
+    assert.doesNotMatch(q.stem, /\d+ Candidates|green coloured stones/);
     const labels = p.optionLabels as string[];
     if (p.state) {
       events.add(String(p.state));
@@ -37,6 +53,7 @@ for (const { qlId: questionLanguageId } of entries) {
     for (const language of ["hi", "pa"] as const) {
       const preview = renderProbabilityNativePreview(q, language).presentation;
       assert(preview.validation.valid, seed);
+      assert(preview.explanation.lines[3]!.includes(q.answer), seed);
       assert.deepEqual(preview.options, q.options);
       assert.equal(preview.correctIndex, q.correctIndex);
       assert.equal(preview.explanation.lines.length, q.explanation.lines.length);

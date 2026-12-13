@@ -87,6 +87,29 @@ export function naturalizeProbabilityExplanationBody(
     );
   }
 
+  m = value.match(/^Total (pens|coloured stones) in the (box|pouch) = (.+)\.$/u);
+  if (m) {
+    const pens = m[1] === "pens";
+    return pick(language,
+      `${pens ? "बॉक्स में कुल पेन" : "पाउच में कुल रंगीन पत्थर"} = ${m[3]}।`,
+      `${pens ? "ਬਾਕਸ ਵਿੱਚ ਕੁੱਲ ਪੈਨ" : "ਪਾਊਚ ਵਿੱਚ ਕੁੱਲ ਰੰਗੀਨ ਪੱਥਰ"} = ${m[3]}।`,
+    );
+  }
+  m = value.match(/^Favourable outcomes = (\d+) out of (\d+)\.$/u);
+  if (m) return pick(language, `कुल ${m[2]} परिणामों में से ${m[1]} अनुकूल हैं।`, `ਕੁੱਲ ${m[2]} ਨਤੀਜਿਆਂ ਵਿੱਚੋਂ ${m[1]} ਅਨੁਕੂਲ ਹਨ।`);
+  m = value.match(/^Probability = favourable count (¤\d+¤) total count = (.+)\.$/u);
+  if (m) return pick(language,
+    `प्रायिकता = अनुकूल परिणामों की संख्या ${m[1]} कुल परिणामों की संख्या = ${m[2]}।`,
+    `ਸੰਭਾਵਨਾ = ਅਨੁਕੂਲ ਨਤੀਜਿਆਂ ਦੀ ਗਿਣਤੀ ${m[1]} ਕੁੱਲ ਨਤੀਜਿਆਂ ਦੀ ਗਿਣਤੀ = ${m[2]}।`,
+  );
+  m = value.match(/^(One equal part|Total count|Required number) = (.+)\.$/u);
+  if (m) {
+    const label = m[1] === "One equal part" ? pick(language, "एक बराबर भाग", "ਇੱਕ ਬਰਾਬਰ ਹਿੱਸਾ")
+      : m[1] === "Total count" ? pick(language, "कुल संख्या", "ਕੁੱਲ ਗਿਣਤੀ")
+      : pick(language, "आवश्यक संख्या", "ਲੋੜੀਂਦੀ ਗਿਣਤੀ");
+    return `${label} = ${m[2]}।`;
+  }
+
   m = value.match(/^The (box|pouch) contains (\d+) (pens|coloured stones) altogether: (\d+) red, (\d+) blue and (\d+) green\.$/u);
   if (m) {
     const containerHi = m[1] === "box" ? "बॉक्स" : "पाउच";

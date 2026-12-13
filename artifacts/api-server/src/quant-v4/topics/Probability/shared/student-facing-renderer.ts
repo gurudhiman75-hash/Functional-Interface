@@ -88,7 +88,7 @@ function directProbabilityStem(p: GeneratedParameters): string {
   const scenario = text(p, "scenario", "LOTTERY_TICKETS");
   if (scenario === "DEFECTIVE_BULBS") return `A batch contains ${total} bulbs, of which ${favourable} are defective. One bulb is selected at random. What is the probability that it is defective?`;
   if (scenario === "RED_BALLS") return `A bag contains ${total} balls, of which ${favourable} are red. One ball is drawn at random. What is the probability that it is red?`;
-  if (scenario === "MATHEMATICS_BOOKS") return `A shelf contains ${total} books, of which ${favourable} are Mathematics books. One book is selected at random. What is the probability that it is a Mathematics book?`;
+  if (scenario === "MATHEMATICS_BOOKS") return `Of the ${total} books on a shelf, ${favourable} are mathematics books. What is the probability that a book chosen at random from the shelf is a mathematics book?`;
   return `A box contains ${total} lottery tickets, of which ${favourable} are prize-winning. One ticket is drawn at random. What is the probability that it is prize-winning?`;
 }
 
@@ -96,9 +96,9 @@ function reverseFavourableStem(p: GeneratedParameters): string {
   const total = num(p, "total");
   const probability = frac(num(p, "probabilityNumerator"), num(p, "probabilityDenominator", 1));
   const context = text(p, "context", "winning tickets");
-  if (/winning tickets?/i.test(context)) return `A box contains ${total} lottery tickets. The probability of drawing a prize-winning ticket is ${probability}. How many prize-winning tickets are in the box?`;
+  if (/winning tickets?/i.test(context)) return `A box contains ${total} lottery tickets. The probability that a ticket drawn at random wins a prize is ${probability}. How many prize-winning tickets are in the box?`;
   if (/defective bulbs?/i.test(context)) return `A batch contains ${total} bulbs. If one bulb is selected at random, the probability that it is defective is ${probability}. How many bulbs are defective?`;
-  if (/qualified candidates?/i.test(context)) return `One candidate is selected at random from ${total} candidates. The probability that the candidate has qualified is ${probability}. How many candidates have qualified?`;
+  if (/qualified candidates?/i.test(context)) return `A total of ${total} candidates took a test. The probability that a randomly selected candidate qualified for the next round is ${probability}. How many qualified for the next round?`;
   if (/female employees?/i.test(context)) return `A company has ${total} employees. If one employee is selected at random, the probability that the employee is a woman is ${probability}. How many women work in the company?`;
   return `A group has ${total} people. The probability that a randomly selected person satisfies the stated condition is ${probability}. How many people satisfy it?`;
 }
@@ -106,10 +106,10 @@ function reverseTotalStem(p: GeneratedParameters): string {
   const favourable = num(p, "favourable");
   const probability = frac(num(p, "probabilityNumerator"), num(p, "probabilityDenominator", 1));
   const context = text(p, "context", "winning tickets");
-  if (/winning tickets?/i.test(context)) return `A box contains ${favourable} prize-winning lottery tickets. If the probability of drawing a prize-winning ticket is ${probability}, how many lottery tickets are in the box altogether?`;
+  if (/winning tickets?/i.test(context)) return `A box contains ${favourable} prize-winning lottery tickets. If the probability that a ticket drawn at random wins a prize is ${probability}, how many lottery tickets are in the box altogether?`;
   if (/red balls?/i.test(context)) return `A bag contains ${favourable} red balls. If a ball drawn at random is red with probability ${probability}, how many balls are in the bag?`;
-  if (/approved loan applications?/i.test(context)) return `A bank approved ${favourable} loan applications. If a randomly selected application was approved with probability ${probability}, how many loan applications were received?`;
-  if (/successful candidates?/i.test(context)) return `${favourable} candidates passed an examination. If a randomly selected candidate passed with probability ${probability}, how many candidates appeared in the examination?`;
+  if (/approved loan applications?/i.test(context)) return `A bank approved ${favourable} of the loan applications it received in a month. The probability that an application chosen at random from this group was approved is ${probability}. How many loan applications did the bank receive that month?`;
+  if (/successful candidates?/i.test(context)) return `In an examination, ${favourable} candidates passed. The probability that a candidate chosen at random from those who took the examination passed is ${probability}. How many candidates took the examination?`;
   return `${favourable} people satisfy a condition. If a randomly selected person satisfies it with probability ${probability}, how many people are in the group?`;
 }
 function committeeStem(entry: ProbabilityTaskRegistryEntry, p: GeneratedParameters, solved: SolvedProbability): string {

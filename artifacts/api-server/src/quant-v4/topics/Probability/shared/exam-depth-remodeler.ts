@@ -278,7 +278,7 @@ export function remodelProbabilityStem(
   const red = numberValue(parameters, "red"), blue = numberValue(parameters, "blue"), green = numberValue(parameters, "green");
   const target = textValue(parameters, "target", "red");
   const context = frequencyContext(entry);
-  return tidy(`${context.container} contains ${red} red, ${blue} blue and ${green} green ${context.item}. One ${context.singular} is ${context.selectionVerb} at random. What is the probability that it is ${target}?`);
+  return tidy(`${context.container} contains ${red} red, ${blue} blue and ${green} green ${context.item === "coloured stones" ? "stones" : context.item}. One ${context.singular} is ${context.selectionVerb} at random. What is the probability that it is ${target}?`);
 }
 
   if (mode === "findNumberRangePropertyProbability") {
@@ -849,17 +849,40 @@ export function remodelProbabilityExplanation(
   let explanation = baseExplanation;
 
   if (mode === "findProbabilityFromSimpleFrequencyTable") {
-  const red = numberValue(parameters, "red"), blue = numberValue(parameters, "blue"), green = numberValue(parameters, "green");
-  const target = textValue(parameters, "target", "red");
-  const context = frequencyContext(entry);
-  const total = red + blue + green;
-  const targetCount = target === "red" ? red : target === "blue" ? blue : green;
-  explanation = [
-    `${definiteContainer(context.container)} contains ${total} ${context.item} altogether: ${red} red, ${blue} blue and ${green} green.`,
-    `${targetCount} of the ${total} ${context.item} are ${target}.`,
-    probabilityLine(targetCount, total, solved.exactDisplay),
-  ];
-}
+    const red = numberValue(parameters, "red"), blue = numberValue(parameters, "blue"), green = numberValue(parameters, "green");
+    const target = textValue(parameters, "target", "red");
+    const context = frequencyContext(entry);
+    const total = red + blue + green;
+    const targetCount = numberValue(parameters, target);
+    explanation = [
+      `Total ${context.item} in ${definiteContainer(context.container).toLowerCase()} = ${red} + ${blue} + ${green} = ${total}.`,
+      `${targetCount} of the ${total} ${context.item} are ${target}.`,
+      probabilityLine(targetCount, total, solved.exactDisplay),
+    ];
+  }
+
+  if (entry.cpId === "PRB-CP-001") {
+    const known = mode === "findTotalOutcomeCount" ? "favourable" : "total";
+    if (solved.answer.kind === "COUNT") {
+      const ratio = rational(numberValue(parameters, "probabilityNumerator"), numberValue(parameters, "probabilityDenominator"));
+      const parts = known === "total" ? ratio.denominator : ratio.numerator;
+      const required = known === "total" ? ratio.numerator : ratio.denominator;
+      const count = BigInt(numberValue(parameters, known));
+      const unit = count / parts;
+      explanation = [
+        baseExplanation[0]!,
+        parts === 1n ? `One equal part = ${count}.` : `One equal part = ${count} ÷ ${parts} = ${unit}.`,
+        `${known === "total" ? "Required number" : "Total count"} = ${unit} × ${required} = ${solved.exactDisplay}.`,
+      ];
+    } else {
+      const { totalOutcomeCount: total, favourableOutcomeCount: favourable } = solved.evidence;
+      if (total === undefined || favourable === undefined) throw new Error(`Missing classical counts for ${entry.qlId}`);
+      const raw = `${favourable}/${total}`;
+      const steps = explanation.slice(0, -1);
+      if (steps.length === 1) steps.push(`Favourable outcomes = ${favourable} out of ${total}.`);
+      explanation = [...steps, `Probability = favourable count ÷ total count = ${raw}${raw === solved.exactDisplay ? "" : " = " + solved.exactDisplay}.`];
+    }
+  }
 
 if (["findSingleDrawColourProbability", "findMissingObjectCountFromProbability"].includes(mode)) {
   const red = numberValue(parameters, "red"), blue = numberValue(parameters, "blue"), total = red + blue;
