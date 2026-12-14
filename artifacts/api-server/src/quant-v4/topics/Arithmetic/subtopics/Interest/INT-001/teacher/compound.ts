@@ -259,7 +259,7 @@ export function compound(c: Lesson) {
         ? `The amount grows by the same factor every six months. There are ${periods} such periods.|हर छह महीने में राशि एक ही गुणक से बढ़ती है। ऐसी ${periods} अवधियाँ हैं।|ਹਰ ਛੇ ਮਹੀਨੇ ਬਾਅਦ ਰਕਮ ਇੱਕੋ ਗੁਣਕ ਨਾਲ ਵਧਦੀ ਹੈ। ਅਜਿਹੀਆਂ ${periods} ਮਿਆਦਾਂ ਹਨ।`
         : q === 1
           ? grow
-          : `Interest is added ${q} times a year. Divide the annual rate by ${q} to get the rate for one period.|साल में ${q} बार ब्याज जुड़ता है। एक अवधि की दर के लिए वार्षिक दर को ${q} से भाग दें।|ਸਾਲ ਵਿੱਚ ${q} ਵਾਰ ਵਿਆਜ ਜੁੜਦਾ ਹੈ। ਇੱਕ ਮਿਆਦ ਦੀ ਦਰ ਲਈ ਸਾਲਾਨਾ ਦਰ ਨੂੰ ${q} ਨਾਲ ਭਾਗ ਦਿਓ।`;
+          : `The year has ${q} equal interest periods, so divide the annual rate by ${q}.|साल में ${q} बार ब्याज जुड़ता है। एक अवधि की दर के लिए वार्षिक दर को ${q} से भाग दें।|ਸਾਲ ਵਿੱਚ ${q} ਵਾਰ ਵਿਆਜ ਜੁੜਦਾ ਹੈ। ਇੱਕ ਮਿਆਦ ਦੀ ਦਰ ਲਈ ਸਾਲਾਨਾ ਦਰ ਨੂੰ ${q} ਨਾਲ ਭਾਗ ਦਿਓ।`;
     const lines =
       id === 71
         ? [
@@ -269,6 +269,9 @@ export function compound(c: Lesson) {
           ]
         : [
             q > 1 ? `${nom}% ÷ ${q} = ${per}%` : f(`1+${per} ÷ 100 = ${z}`),
+            q > 1
+              ? `At ${per}%, each ₹1 becomes ₹${z} in one period.|${per}% पर एक अवधि में ₹1 बढ़कर ₹${z} हो जाता है।|${per}% ਦੀ ਦਰ ਨਾਲ ਇੱਕ ਮਿਆਦ ਵਿੱਚ ₹1 ਵਧ ਕੇ ₹${z} ਹੋ ਜਾਂਦਾ ਹੈ।`
+              : "",
             q > 1 && id !== 72 ? `${time} ÷ ${12 / q} = ${periods}` : "",
             id === 69 || id === 70
               ? f(
@@ -421,7 +424,7 @@ export function compound(c: Lesson) {
     const base = k * 10000,
       s = [5, 10, 15][y - 2]!,
       z = 1 + s / 100;
-    const machine = id >= 90,
+    const machine = id >= 90 && id <= 92,
       inv = id === 88 || id === 91;
     const first = machine && id !== 92 ? 0.9 : 1.1,
       last = machine ? 1 - s / 100 : z;

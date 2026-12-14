@@ -90,3 +90,29 @@ test("a persisted unversioned item still reproduces its original English source"
   assert.equal(q.answer, "₹9,261");
   assert.match(q.stem, /₹8,000/);
 });
+
+test("the split deposit solution shows the extra interest and the full rate difference", () => {
+  const item = renderInterest(
+    "INT-QL-034",
+    prefix + "native-a:INT-QL-034:0",
+    "en",
+  );
+  assert.equal(item.answer, "2:3");
+  const solution = item.explanationLines.join("\n");
+  assert.ok(solution.includes("₹14,880 − ₹12,000 = ₹2,880"));
+  assert.ok(solution.includes("14% − 10% = 4%"));
+  assert.ok(solution.includes("₹30,000 − ₹18,000 = ₹12,000"));
+});
+
+test("a population growing at 10% increases in both years", () => {
+  for (const language of languages)
+    for (let i = 0; i < 30; i++) {
+      const item = renderInterest("INT-QL-093", prefix + i, language);
+      const base = Number(numbers(item.stem)[0]);
+      const first = (base * 11) / 10,
+        second = (first * 11) / 10;
+      const text = item.explanationLines.join("\n").replace(/ +/g, " ");
+      assert.ok(text.includes(base + " \\times 1.1 = " + first + " <"));
+      assert.ok(text.includes(first + " \\times 1.1 = " + second + " >"));
+    }
+});

@@ -1,3 +1,4 @@
+import { guide } from "./guide";
 import { createHash } from "node:crypto";
 export type Lang = "en" | "hi" | "pa";
 export const prefix = "int-teacher-v1:";
@@ -76,7 +77,18 @@ export function lesson(id: number, seed: string, lang: Lang) {
     const options = [...pool].filter((x) => x !== answer).slice(0, 3);
     if (options.length !== 3) throw Error("Interest choices " + id);
     options.splice(index, 0, answer);
-    const explanationLines = [t(why), ...steps.filter(Boolean).map(t)];
+    const explanationLines = guide(
+      id,
+      t,
+      t(why),
+      steps.filter(Boolean).map(t),
+      answer,
+      p,
+      r,
+      y,
+      cash,
+      math,
+    );
     return {
       stem: t(stem),
       answer,
