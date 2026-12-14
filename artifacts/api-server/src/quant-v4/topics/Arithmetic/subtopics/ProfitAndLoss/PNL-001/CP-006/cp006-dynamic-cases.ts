@@ -224,7 +224,9 @@ function sellingPrice(
 }
 
 function flatExpenseText(expenses: readonly Money[]): string {
-  return expenses.map(cp006FormatMoney).join(", ");
+  const parts = expenses.map(cp006FormatMoney);
+  if (parts.length < 2) return parts.join("");
+  return `${parts.slice(0, -1).join(", ")} and ${parts[parts.length - 1]}`;
 }
 
 function overheadBaseText(base: OverheadBase): string {
@@ -237,7 +239,7 @@ function productMixText(products: readonly ProductMixItem[]): string {
   return products
     .map(
       (product, index) =>
-        `Product ${String.fromCharCode(65 + index)}: ${product.unitsPerBundle} unit(s), selling price ${cp006FormatMoney(product.sellingPricePerUnit)}, variable cost ${cp006FormatMoney(product.variableCostPerUnit)}`,
+        `Product ${String.fromCharCode(65 + index)}: ${product.unitsPerBundle} ${Number(product.unitsPerBundle) === 1 ? "unit" : "units"}, selling price ${cp006FormatMoney(product.sellingPricePerUnit)}, variable cost ${cp006FormatMoney(product.variableCostPerUnit)}`,
     )
     .join("; ");
 }
@@ -718,8 +720,8 @@ export function generatePnlCp006Case(
         ...generated.context,
         purchasePriceExpression: `${cp006PlainMoney(generated.purchasePrice)}x`,
         flatExpenseExpression: `${generated.flatExpenses
-          .map((expense) => cp006PlainMoney(expense))
-          .join("x+")}x`,
+          .map((expense) => `${cp006PlainMoney(expense)}x`)
+          .join(" and ")}`,
         effectiveCostExpression: `${cp006PlainMoney(generated.result.effectiveCost)}x`,
       };
       return {
@@ -928,10 +930,12 @@ export function generatePnlCp006Case(
 
     case "PNL-QL-176":
     case "PNL-QL-177": {
-      const breakEvenRevenue = rupees(pickNumber(random, PURCHASE_PRICES));
-      const safetyAmount = rupees(pickNumber(random, FLAT_EXPENSES));
-      const actualRevenue = moneyFromPaise(
-        breakEvenRevenue.paise + safetyAmount.paise,
+      // Pick the actual revenue and a whole-number margin of safety so the
+      // percentage asked for is clean.
+      const actualRevenue = rupees(pickSeeded(random, [20000, 24000, 30000, 40000] as const));
+      const marginPercent = pickSeeded(random, [10, 20, 25] as const);
+      const breakEvenRevenue = moneyFromPaise(
+        (actualRevenue.paise * BigInt(100 - marginPercent)) / 100n,
       );
       return {
         qlId,

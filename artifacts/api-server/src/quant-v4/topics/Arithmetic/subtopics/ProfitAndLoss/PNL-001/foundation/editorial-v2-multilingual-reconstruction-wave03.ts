@@ -1,6 +1,7 @@
 import type { StructuredEditorialEntry } from "./editorial-content";
 import type { EditorialLibraryFile } from "./editorial-library";
 import { buildAllNormalizedMultilingualEditorialLibraries as buildWave02Libraries } from "./editorial-v2-multilingual-naturalness-wave02";
+import { AUTHORED_NATIVE_STEMS } from "./editorial-v2-authored-native-stems";
 import type { NativeEditorialLanguage } from "./editorial-v2-native-stems";
 
 type TextReplacement = readonly [from: string, to: string];
@@ -235,7 +236,22 @@ function reconstructEntry(
     },
   };
 
-  return applyTaskSpecificCorrection(language, qlId, reconstructed);
+  const authoredStem = (
+    AUTHORED_NATIVE_STEMS[language] as Record<
+      string,
+      StructuredEditorialEntry["stem"] | undefined
+    >
+  )[qlId];
+  return applyTaskSpecificCorrection(
+    language,
+    qlId,
+    authoredStem
+      ? {
+          ...reconstructed,
+          stem: JSON.parse(JSON.stringify(authoredStem)),
+        }
+      : reconstructed,
+  );
 }
 
 function reconstructLibrary(library: EditorialLibraryFile): EditorialLibraryFile {

@@ -7,14 +7,14 @@
   "entries": {
     "PNL-QL-001": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:1:ਖਪਤਕਾਰ ਵਸਤੂ ਵਿਕਰੀ",
+        "contextFamily": "appliance resale – mixer grinder",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਵਿਕਰੇਤਾ ਨੇ ਮਿਕਸਰ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਿਆ ਅਤੇ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਿਆ।"
+            "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਮਿਕਸਰ ਗ੍ਰਾਈਂਡਰ ₹{costPrice} ਵਿੱਚ ਖਰੀਦ ਕੇ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਉਸ ਨੂੰ ਕਿੰਨਾ ਲਾਭ ਹੋਇਆ?"
+        "prompt": "ਉਸ ਨੂੰ ਕਿੰਨਾ ਮੁਨਾਫ਼ਾ ਹੁੰਦਾ ਹੈ?"
       },
       "explanation": {
         "opening": "ਪਹਿਲਾਂ ਸਮਝੀਏ ਕਿ ਦਿੱਤੇ ਅੰਕੜਿਆਂ ਵਿਚਕਾਰ ਸੰਬੰਧ ਕੀ ਹੈ।",
@@ -38,14 +38,14 @@
     },
     "PNL-QL-002": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:2:ਸਥਾਨਕ ਦੁਕਾਨ",
+        "contextFamily": "furniture resale – study table",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਨੇ ਮੇਜ਼ ₹{costPrice} ਵਿੱਚ ਖਰੀਦੀ ਪਰ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੱਤੀ।"
+            "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਸਟੱਡੀ ਟੇਬਲ ₹{costPrice} ਵਿੱਚ ਖਰੀਦ ਕੇ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਹੋਈ ਹਾਨੀ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਉਸ ਨੂੰ ਕਿੰਨਾ ਘਾਟਾ ਹੁੰਦੀ ਹੈ?"
       },
       "explanation": {
         "opening": "ਇਸ ਪ੍ਰਸ਼ਨ ਵਿੱਚ ਸਹੀ ਆਧਾਰ ਚੁਣਨਾ ਸਭ ਤੋਂ ਮਹੱਤਵਪੂਰਨ ਹੈ।",
@@ -69,14 +69,14 @@
     },
     "PNL-QL-003": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:3:ਮੁੜ-ਵਿਕਰੀ",
+        "contextFamily": "wheels resale – bicycle",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਸਾਈਕਲ ₹{costPrice} ਵਿੱਚ ਖਰੀਦੀ ਅਤੇ ₹{sellingPrice} ਵਿੱਚ ਵੇਚੀ ਗਈ।"
+            "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਸਾਈਕਲ ₹{costPrice} ਵਿੱਚ ਖਰੀਦ ਕੇ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਗਣਨਾ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਵਪਾਰਕ ਸਥਿਤੀ ਨੂੰ ਢੰਗ ਨਾਲ ਲਗਾ ਲਵੋ।",
@@ -101,14 +101,14 @@
     },
     "PNL-QL-004": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:4:ਰਿਟੇਲ ਵਿਕਰੀ",
+        "contextFamily": "machine resale – water pump",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਵਪਾਰੀ ਨੇ ਦਫ਼ਤਰੀ ਸਮੱਗਰੀ ₹{costPrice} ਵਿੱਚ ਖਰੀਦੀ ਅਤੇ ₹{sellingPrice} ਵਿੱਚ ਵੇਚੀ।"
+            "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਵਾਟਰ ਪੰਪ ₹{costPrice} ਵਿੱਚ ਖਰੀਦ ਕੇ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਸੀ?"
+        "prompt": "ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਸਿਰਫ਼ ਫਾਰਮੂਲਾ ਲਗਾਉਣ ਦੀ ਬਜਾਇ ਅਰਥ ਸਮਝ ਕੇ ਹੱਲ ਕਰਨਾ ਜ਼ਿਆਦਾ ਸੁਰੱਖਿਅਤ ਹੈ।",
@@ -133,14 +133,14 @@
     },
     "PNL-QL-005": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:5:ਖਪਤਕਾਰ ਵਸਤੂ ਵਿਕਰੀ",
+        "contextFamily": "appliance resale – mixer grinder (2)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਉਪਕਰਣ ਦਾ ਲਾਗਤ ਮੁੱਲ ₹{costPrice} ਹੈ।"
+            "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਮਿਕਸਰ ਗ੍ਰਾਈਂਡਰ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ।"
           }
         ],
-        "prompt": "{profitPercent}% ਲਾਭ ਲਈ ਇਸ ਨੂੰ ਕਿਹੜੇ ਮੁੱਲ 'ਤੇ ਵੇਚਣਾ ਚਾਹੀਦਾ ਹੈ?"
+        "prompt": "{profitPercent}% ਮੁਨਾਫ਼ੇ ਲਈ ਉਸ ਨੂੰ ਇਹ ਕਿੰਨੇ ਵਿੱਚ ਵੇਚਣਾ ਚਾਹੀਦਾ ਹੈ?"
       },
       "explanation": {
         "opening": "ਆਓ ਪ੍ਰਸ਼ਨ ਨੂੰ ਛੋਟੇ ਅਤੇ ਸਪਸ਼ਟ ਪੜਾਅਵਾਂ ਵਿੱਚ ਹੱਲ ਕਰੀਏ।",
@@ -164,14 +164,14 @@
     },
     "PNL-QL-006": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:6:ਸਥਾਨਕ ਦੁਕਾਨ",
+        "contextFamily": "machine resale – water pump (2)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਮਸ਼ੀਨ ₹{costPrice} ਵਿੱਚ ਖਰੀਦੀ ਗਈ।"
+            "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਵਾਟਰ ਪੰਪ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ।"
           }
         ],
-        "prompt": "{lossPercent}% ਹਾਨੀ 'ਤੇ ਵੇਚਣ ਨਾਲ ਵਿਕਰੀ ਮੁੱਲ ਕੀ ਹੋਵੇਗਾ?"
+        "prompt": "{lossPercent}% ਘਾਟਾ ਸਹਿ ਕੇ ਉਸ ਨੂੰ ਇਹ ਕਿੰਨੇ ਵਿੱਚ ਵੇਚਣਾ ਪਵੇਗਾ?"
       },
       "explanation": {
         "opening": "ਪਹਿਲਾਂ ਸਮਝੀਏ ਕਿ ਦਿੱਤੇ ਅੰਕੜਿਆਂ ਵਿਚਕਾਰ ਸੰਬੰਧ ਕੀ ਹੈ।",
@@ -195,14 +195,14 @@
     },
     "PNL-QL-007": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:7:ਮੁੜ-ਵਿਕਰੀ",
+        "contextFamily": "electronics resale – smartphone",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਫਰਨੀਚਰ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਣ 'ਤੇ {profitPercent}% ਲਾਭ ਹੋਇਆ।"
+            "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਸਮਾਰਟਫ਼ੋਨ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਕੇ {profitPercent}% ਮੁਨਾਫ਼ਾ ਕਮਾਉਂਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਲਾਗਤ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਇਸ ਦਾ ਲਾਗਤ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਇਸ ਪ੍ਰਸ਼ਨ ਵਿੱਚ ਸਹੀ ਆਧਾਰ ਚੁਣਨਾ ਸਭ ਤੋਂ ਮਹੱਤਵਪੂਰਨ ਹੈ।",
@@ -226,14 +226,14 @@
     },
     "PNL-QL-008": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:8:ਰਿਟੇਲ ਵਿਕਰੀ",
+        "contextFamily": "furniture resale – study table (2)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਅਲਮਾਰੀ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਣ 'ਤੇ {lossPercent}% ਹਾਨੀ ਹੋਈ।"
+            "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਸਟੱਡੀ ਟੇਬਲ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਕੇ {lossPercent}% ਘਾਟਾ ਸਹਿੰਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਉਸ ਦਾ ਲਾਗਤ ਮੁੱਲ ਕੀ ਸੀ?"
+        "prompt": "ਇਸ ਦਾ ਲਾਗਤ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਗਣਨਾ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਵਪਾਰਕ ਸਥਿਤੀ ਨੂੰ ਢੰਗ ਨਾਲ ਲਗਾ ਲਵੋ।",
@@ -257,11 +257,11 @@
     },
     "PNL-QL-009": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:9:ਖਪਤਕਾਰ ਵਸਤੂ ਵਿਕਰੀ",
+        "contextFamily": "generic resale – article",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਵਪਾਰੀ ਨੂੰ ₹{profitAmount} ਲਾਭ ਹੋਇਆ, ਜੋ ਲਾਗਤ ਮੁੱਲ ਦਾ {profitPercent}% ਸੀ।"
+            "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਨੂੰ ਇੱਕ ਵਸਤੂ 'ਤੇ ₹{profitAmount} ਦਾ ਮੁਨਾਫ਼ਾ ਹੁੰਦਾ ਹੈ, ਜੋ ਉਸ ਦੇ ਲਾਗਤ ਮੁੱਲ ਦਾ {profitPercent}% ਹੈ।"
           }
         ],
         "prompt": "ਲਾਗਤ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
@@ -289,11 +289,11 @@
     },
     "PNL-QL-010": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:10:ਸਥਾਨਕ ਦੁਕਾਨ",
+        "contextFamily": "machine resale – water pump (3)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਦਫ਼ਤਰੀ ਸਮੱਗਰੀ ਵੇਚਣ 'ਤੇ ₹{lossAmount} ਦੀ ਹਾਨੀ ਹੋਈ, ਜੋ ਲਾਗਤ ਮੁੱਲ ਦਾ {lossPercent}% ਸੀ।"
+            "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਨੂੰ ਵਾਟਰ ਪੰਪ 'ਤੇ ₹{lossAmount} ਦਾ ਘਾਟਾ ਹੁੰਦਾ ਹੈ, ਜੋ ਉਸ ਦੇ ਲਾਗਤ ਮੁੱਲ ਦਾ {lossPercent}% ਹੈ।"
           }
         ],
         "prompt": "ਲਾਗਤ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
@@ -321,14 +321,14 @@
     },
     "PNL-QL-011": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:11:ਮੁੜ-ਵਿਕਰੀ",
+        "contextFamily": "sports resale – cricket kit",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{costPrice} ਦੀ ਕੱਪੜਿਆਂ ਦੀ ਖੇਪ 'ਤੇ ₹{profitAmount} ਲਾਭ ਹੋਇਆ।"
+            "content": "ਕ੍ਰਿਕਟ ਕਿੱਟ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ। ਇਸ ਨੂੰ ਵੇਚਣ 'ਤੇ ₹{profitAmount} ਦਾ ਮੁਨਾਫ਼ਾ ਹੁੰਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਪਹਿਲਾਂ ਸਮਝੀਏ ਕਿ ਦਿੱਤੇ ਅੰਕੜਿਆਂ ਵਿਚਕਾਰ ਸੰਬੰਧ ਕੀ ਹੈ।",
@@ -352,14 +352,14 @@
     },
     "PNL-QL-012": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:12:ਰਿਟੇਲ ਵਿਕਰੀ",
+        "contextFamily": "appliance resale – mixer grinder (3)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{costPrice} ਦੀ ਘਰੇਲੂ ਉਪਕਰਣ 'ਤੇ ₹{lossAmount} ਦੀ ਹਾਨੀ ਹੋਈ।"
+            "content": "ਮਿਕਸਰ ਗ੍ਰਾਈਂਡਰ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ। ਇਸ ਨੂੰ ਵੇਚਣ 'ਤੇ ₹{lossAmount} ਦਾ ਘਾਟਾ ਹੁੰਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਇਸ ਪ੍ਰਸ਼ਨ ਵਿੱਚ ਸਹੀ ਆਧਾਰ ਚੁਣਨਾ ਸਭ ਤੋਂ ਮਹੱਤਵਪੂਰਨ ਹੈ।",
@@ -383,14 +383,14 @@
     },
     "PNL-QL-013": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:13:ਖਪਤਕਾਰ ਵਸਤੂ ਵਿਕਰੀ",
+        "contextFamily": "electronics resale – smartphone (2)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਫਰਨੀਚਰ ਦੇ ਲਾਗਤ ਮੁੱਲ ਅਤੇ ਵਿਕਰੀ ਮੁੱਲ ਦਾ ਅਨੁਪਾਤ {costPart}:{sellingPart} ਹੈ।"
+            "content": "ਸਮਾਰਟਫ਼ੋਨ ਦਾ ਲਾਗਤ ਮੁੱਲ ਅਤੇ ਵਿਕਰੀ ਮੁੱਲ {costPart} : {sellingPart} ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਹਨ।"
           }
         ],
-        "prompt": "ਲਾਭ ਜਾਂ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਗਣਨਾ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਵਪਾਰਕ ਸਥਿਤੀ ਨੂੰ ਢੰਗ ਨਾਲ ਲਗਾ ਲਵੋ।",
@@ -414,14 +414,14 @@
     },
     "PNL-QL-014": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:14:ਸਥਾਨਕ ਦੁਕਾਨ",
+        "contextFamily": "generic resale – article (2)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਸਾਈਕਲ {profitPercent}% ਲਾਭ 'ਤੇ ਵੇਚੀ ਗਈ।"
+            "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਇੱਕ ਵਸਤੂ {profitPercent}% ਮੁਨਾਫ਼ੇ 'ਤੇ ਵੇਚਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਲਾਗਤ ਮੁੱਲ ਅਤੇ ਵਿਕਰੀ ਮੁੱਲ ਦਾ ਅਨੁਪਾਤ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਉਸ ਦੇ ਲਾਗਤ ਮੁੱਲ ਅਤੇ ਵਿਕਰੀ ਮੁੱਲ ਦਾ ਅਨੁਪਾਤ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਸਿਰਫ਼ ਫਾਰਮੂਲਾ ਲਗਾਉਣ ਦੀ ਬਜਾਇ ਅਰਥ ਸਮਝ ਕੇ ਹੱਲ ਕਰਨਾ ਜ਼ਿਆਦਾ ਸੁਰੱਖਿਅਤ ਹੈ।",
@@ -445,14 +445,14 @@
     },
     "PNL-QL-015": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:15:ਮੁੜ-ਵਿਕਰੀ",
+        "contextFamily": "apparel resale – woollen jacket",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇਲੈਕਟ੍ਰਾਨਿਕ ਉਪਕਰਣ {lossPercent}% ਹਾਨੀ 'ਤੇ ਵੇਚੀ ਗਈ।"
+            "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਊਨੀ ਜੈਕਟ {lossPercent}% ਘਾਟੇ 'ਤੇ ਵੇਚਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਲਾਗਤ ਮੁੱਲ ਅਤੇ ਵਿਕਰੀ ਮੁੱਲ ਦਾ ਅਨੁਪਾਤ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਉਸ ਦੇ ਲਾਗਤ ਮੁੱਲ ਅਤੇ ਵਿਕਰੀ ਮੁੱਲ ਦਾ ਅਨੁਪਾਤ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਆਓ ਪ੍ਰਸ਼ਨ ਨੂੰ ਛੋਟੇ ਅਤੇ ਸਪਸ਼ਟ ਪੜਾਅਵਾਂ ਵਿੱਚ ਹੱਲ ਕਰੀਏ।",
@@ -476,14 +476,14 @@
     },
     "PNL-QL-016": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:16:ਰਿਟੇਲ ਵਿਕਰੀ",
+        "contextFamily": "generic resale – article (3)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਦਫ਼ਤਰੀ ਸਮੱਗਰੀ 'ਤੇ ਲਾਭ ਉਸ ਦੇ ਵਿਕਰੀ ਮੁੱਲ ਦਾ {marginPercent}% ਹੈ।"
+            "content": "ਇੱਕ ਵਸਤੂ ਵੇਚਣ 'ਤੇ ਇੱਕ ਵਿਕਰੇਤਾ ਦਾ ਮੁਨਾਫ਼ਾ ਵਿਕਰੀ ਮੁੱਲ ਦਾ {marginPercent}% ਹੈ।"
           }
         ],
-        "prompt": "ਲਾਗਤ ਮੁੱਲ 'ਤੇ ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਲਾਗਤ ਮੁੱਲ 'ਤੇ ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਪਹਿਲਾਂ ਸਮਝੀਏ ਕਿ ਦਿੱਤੇ ਅੰਕੜਿਆਂ ਵਿਚਕਾਰ ਸੰਬੰਧ ਕੀ ਹੈ।",
@@ -507,14 +507,14 @@
     },
     "PNL-QL-017": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:17:ਖਪਤਕਾਰ ਵਸਤੂ ਵਿਕਰੀ",
+        "contextFamily": "generic resale – article (4)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਵਪਾਰੀ ਲਾਗਤ ਮੁੱਲ 'ਤੇ {profitPercent}% ਲਾਭ ਕਮਾਉਂਦਾ ਹੈ।"
+            "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਨੂੰ ਇੱਕ ਵਸਤੂ ਦੇ ਲਾਗਤ ਮੁੱਲ 'ਤੇ {profitPercent}% ਮੁਨਾਫ਼ਾ ਹੁੰਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਲਾਭ ਨੂੰ ਵਿਕਰੀ ਮੁੱਲ ਦੇ ਪ੍ਰਤੀਸ਼ਤ ਵਜੋਂ ਦਰਸਾਓ।"
+        "prompt": "ਇਹ ਮੁਨਾਫ਼ਾ ਵਿਕਰੀ ਮੁੱਲ ਦਾ ਕਿੰਨਾ ਪ੍ਰਤੀਸ਼ਤ ਹੈ?"
       },
       "explanation": {
         "opening": "ਇਸ ਪ੍ਰਸ਼ਨ ਵਿੱਚ ਸਹੀ ਆਧਾਰ ਚੁਣਨਾ ਸਭ ਤੋਂ ਮਹੱਤਵਪੂਰਨ ਹੈ।",
@@ -538,14 +538,14 @@
     },
     "PNL-QL-018": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:18:ਸਥਾਨਕ ਦੁਕਾਨ",
+        "contextFamily": "electronics resale – smartphone (3)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਪ੍ਰਿੰਟਰ ਦਾ ਲਾਗਤ ਮੁੱਲ ₹{costPrice} ਹੈ।"
+            "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਦੀ ਸਮਾਰਟਫ਼ੋਨ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ।"
           }
         ],
-        "prompt": "{profitPercent}% ਲਾਭ 'ਤੇ ਲਾਭ ਰਕਮ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਉਹ ਇਸ ਨੂੰ {profitPercent}% ਮੁਨਾਫ਼ੇ 'ਤੇ ਵੇਚਦਾ ਹੈ। ਰੁਪਇਆਂ ਵਿੱਚ ਮੁਨਾਫ਼ਾ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਗਣਨਾ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਵਪਾਰਕ ਸਥਿਤੀ ਨੂੰ ਢੰਗ ਨਾਲ ਲਗਾ ਲਵੋ।",
@@ -569,14 +569,14 @@
     },
     "PNL-QL-019": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:19:ਮੁੜ-ਵਿਕਰੀ",
+        "contextFamily": "appliance resale – mixer grinder (4)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਉਪਕਰਣ ਦਾ ਲਾਗਤ ਮੁੱਲ ₹{costPrice} ਹੈ।"
+            "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਦੀ ਮਿਕਸਰ ਗ੍ਰਾਈਂਡਰ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ।"
           }
         ],
-        "prompt": "{lossPercent}% ਹਾਨੀ 'ਤੇ ਹਾਨੀ ਰਕਮ ਕਿੰਨੀ ਹੋਵੇਗੀ?"
+        "prompt": "ਉਹ ਇਸ ਨੂੰ {lossPercent}% ਘਾਟੇ 'ਤੇ ਵੇਚਦਾ ਹੈ। ਰੁਪਇਆਂ ਵਿੱਚ ਘਾਟਾ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਸਿਰਫ਼ ਫਾਰਮੂਲਾ ਲਗਾਉਣ ਦੀ ਬਜਾਇ ਅਰਥ ਸਮਝ ਕੇ ਹੱਲ ਕਰਨਾ ਜ਼ਿਆਦਾ ਸੁਰੱਖਿਅਤ ਹੈ।",
@@ -600,14 +600,14 @@
     },
     "PNL-QL-020": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:20:ਰਿਟੇਲ ਵਿਕਰੀ",
+        "contextFamily": "furniture resale – study table (3)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਕੁਰਸੀ ਦਾ ਲਾਗਤ ਮੁੱਲ ₹{costPrice} ਹੈ।"
+            "content": "ਇੱਕ ਡੀਲਰ ਦੀ ਸਟੱਡੀ ਟੇਬਲ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ।"
           }
         ],
-        "prompt": "₹{profitAmount} ਲਾਭ ਲਈ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+        "prompt": "₹{profitAmount} ਦਾ ਮੁਨਾਫ਼ਾ ਕਮਾਉਣ ਲਈ ਉਸ ਨੂੰ ਇਹ ਕਿੰਨੇ ਵਿੱਚ ਵੇਚਣਾ ਚਾਹੀਦਾ ਹੈ?"
       },
       "explanation": {
         "opening": "ਆਓ ਪ੍ਰਸ਼ਨ ਨੂੰ ਛੋਟੇ ਅਤੇ ਸਪਸ਼ਟ ਪੜਾਅਵਾਂ ਵਿੱਚ ਹੱਲ ਕਰੀਏ।",
@@ -631,14 +631,14 @@
     },
     "PNL-QL-021": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:21:ਖਪਤਕਾਰ ਵਸਤੂ ਵਿਕਰੀ",
+        "contextFamily": "machine resale – water pump (4)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਮਸ਼ੀਨ ਦਾ ਲਾਗਤ ਮੁੱਲ ₹{costPrice} ਹੈ ਅਤੇ ਇਸ ਨੂੰ ₹{lossAmount} ਦੀ ਹਾਨੀ 'ਤੇ ਵੇਚਿਆ ਗਿਆ।"
+            "content": "ਇੱਕ ਡੀਲਰ ਦੀ ਵਾਟਰ ਪੰਪ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ।"
           }
         ],
-        "prompt": "ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+        "prompt": "₹{lossAmount} ਦਾ ਘਾਟਾ ਸਹਿਣ ਲਈ ਉਸ ਨੂੰ ਇਹ ਕਿੰਨੇ ਵਿੱਚ ਵੇਚਣਾ ਚਾਹੀਦਾ ਹੈ?"
       },
       "explanation": {
         "opening": "ਪਹਿਲਾਂ ਸਮਝੀਏ ਕਿ ਦਿੱਤੇ ਅੰਕੜਿਆਂ ਵਿਚਕਾਰ ਸੰਬੰਧ ਕੀ ਹੈ।",
@@ -662,14 +662,14 @@
     },
     "PNL-QL-022": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:22:ਸਥਾਨਕ ਦੁਕਾਨ",
+        "contextFamily": "gift resale – wrist watch",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਘੜੀ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਣ 'ਤੇ ₹{profitAmount} ਲਾਭ ਹੋਇਆ।"
+            "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਗੁੱਟ ਘੜੀ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਕੇ ₹{profitAmount} ਕਮਾਉਂਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਲਾਗਤ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਇਹ ਵਸਤੂ ਉਸ ਨੂੰ ਕਿੰਨੇ ਵਿੱਚ ਪਈ ਸੀ?"
       },
       "explanation": {
         "opening": "ਇਸ ਪ੍ਰਸ਼ਨ ਵਿੱਚ ਸਹੀ ਆਧਾਰ ਚੁਣਨਾ ਸਭ ਤੋਂ ਮਹੱਤਵਪੂਰਨ ਹੈ।",
@@ -693,14 +693,14 @@
     },
     "PNL-QL-023": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:23:ਮੁੜ-ਵਿਕਰੀ",
+        "contextFamily": "furniture resale – study table (4)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਅਲਮਾਰੀ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਣ 'ਤੇ ₹{lossAmount} ਦੀ ਹਾਨੀ ਹੋਈ।"
+            "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਸਟੱਡੀ ਟੇਬਲ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਕੇ ₹{lossAmount} ਗੁਆਉਂਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਲਾਗਤ ਮੁੱਲ ਕੀ ਸੀ?"
+        "prompt": "ਇਹ ਵਸਤੂ ਉਸ ਨੂੰ ਕਿੰਨੇ ਵਿੱਚ ਪਈ ਸੀ?"
       },
       "explanation": {
         "opening": "ਗਣਨਾ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਵਪਾਰਕ ਸਥਿਤੀ ਨੂੰ ਢੰਗ ਨਾਲ ਲਗਾ ਲਵੋ।",
@@ -724,14 +724,14 @@
     },
     "PNL-QL-024": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:24:ਰਿਟੇਲ ਵਿਕਰੀ",
+        "contextFamily": "generic resale – article (5)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਘਰੇਲੂ ਉਪਕਰਣ 'ਤੇ ਲਾਭ ਲਾਗਤ ਮੁੱਲ ਦਾ {fractionNumerator}/{fractionDenominator} ਹੈ।"
+            "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਦਾ ਇੱਕ ਵਸਤੂ 'ਤੇ ਮੁਨਾਫ਼ਾ ਉਸ ਦੇ ਲਾਗਤ ਮੁੱਲ ਦਾ {fractionNumerator}/{fractionDenominator} ਹੈ।"
           }
         ],
-        "prompt": "ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਸਿਰਫ਼ ਫਾਰਮੂਲਾ ਲਗਾਉਣ ਦੀ ਬਜਾਇ ਅਰਥ ਸਮਝ ਕੇ ਹੱਲ ਕਰਨਾ ਜ਼ਿਆਦਾ ਸੁਰੱਖਿਅਤ ਹੈ।",
@@ -755,14 +755,14 @@
     },
     "PNL-QL-025": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:25:ਖਪਤਕਾਰ ਵਸਤੂ ਵਿਕਰੀ",
+        "contextFamily": "generic resale – article (6)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਫਰਨੀਚਰ 'ਤੇ ਹਾਨੀ ਲਾਗਤ ਮੁੱਲ ਦਾ {fractionNumerator}/{fractionDenominator} ਹੈ।"
+            "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਦਾ ਇੱਕ ਵਸਤੂ 'ਤੇ ਘਾਟਾ ਉਸ ਦੇ ਲਾਗਤ ਮੁੱਲ ਦਾ {fractionNumerator}/{fractionDenominator} ਹੈ।"
           }
         ],
-        "prompt": "ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਆਓ ਪ੍ਰਸ਼ਨ ਨੂੰ ਛੋਟੇ ਅਤੇ ਸਪਸ਼ਟ ਪੜਾਅਵਾਂ ਵਿੱਚ ਹੱਲ ਕਰੀਏ।",
@@ -786,14 +786,14 @@
     },
     "PNL-QL-026": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:26:ਸਥਾਨਕ ਦੁਕਾਨ",
+        "contextFamily": "generic resale – article (7)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਵਪਾਰੀ ਦਾ ਲਾਭ ਵਿਕਰੀ ਮੁੱਲ ਦਾ {fractionNumerator}/{fractionDenominator} ਹੈ।"
+            "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਦਾ ਇੱਕ ਵਸਤੂ 'ਤੇ ਮੁਨਾਫ਼ਾ ਉਸ ਦੇ ਵਿਕਰੀ ਮੁੱਲ ਦਾ {fractionNumerator}/{fractionDenominator} ਹੈ।"
           }
         ],
-        "prompt": "ਲਾਗਤ ਮੁੱਲ 'ਤੇ ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਲਾਗਤ ਮੁੱਲ 'ਤੇ ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਪਹਿਲਾਂ ਸਮਝੀਏ ਕਿ ਦਿੱਤੇ ਅੰਕੜਿਆਂ ਵਿਚਕਾਰ ਸੰਬੰਧ ਕੀ ਹੈ।",
@@ -817,14 +817,14 @@
     },
     "PNL-QL-027": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:27:ਮੁੜ-ਵਿਕਰੀ",
+        "contextFamily": "generic resale – article (8)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਹੋਈ ਹਾਨੀ ਵਿਕਰੀ ਮੁੱਲ ਦਾ {fractionNumerator}/{fractionDenominator} ਹੈ।"
+            "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਦਾ ਇੱਕ ਵਸਤੂ 'ਤੇ ਘਾਟਾ ਉਸ ਦੇ ਵਿਕਰੀ ਮੁੱਲ ਦਾ {fractionNumerator}/{fractionDenominator} ਹੈ।"
           }
         ],
-        "prompt": "ਲਾਗਤ ਮੁੱਲ 'ਤੇ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਲਾਗਤ ਮੁੱਲ 'ਤੇ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਇਸ ਪ੍ਰਸ਼ਨ ਵਿੱਚ ਸਹੀ ਆਧਾਰ ਚੁਣਨਾ ਸਭ ਤੋਂ ਮਹੱਤਵਪੂਰਨ ਹੈ।",
@@ -848,14 +848,14 @@
     },
     "PNL-QL-028": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:28:ਰਿਟੇਲ ਵਿਕਰੀ",
+        "contextFamily": "generic resale – article (9)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਦਫ਼ਤਰੀ ਸਮੱਗਰੀ ਲਾਗਤ ਮੁੱਲ 'ਤੇ {profitPercent}% ਲਾਭ ਨਾਲ ਵੇਚੀ ਗਈ।"
+            "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਇੱਕ ਵਸਤੂ ਲਾਗਤ ਮੁੱਲ 'ਤੇ {profitPercent}% ਮੁਨਾਫ਼ੇ 'ਤੇ ਵੇਚਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਲਾਭ, ਵਿਕਰੀ ਮੁੱਲ ਦਾ ਕਿਹੜਾ ਭਾਗ ਹੈ?"
+        "prompt": "ਮੁਨਾਫ਼ਾ ਵਿਕਰੀ ਮੁੱਲ ਦਾ ਕਿਹੜਾ ਭਿੰਨ ਹੈ?"
       },
       "explanation": {
         "opening": "ਗਣਨਾ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਵਪਾਰਕ ਸਥਿਤੀ ਨੂੰ ਢੰਗ ਨਾਲ ਲਗਾ ਲਵੋ।",
@@ -878,14 +878,14 @@
     },
     "PNL-QL-029": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:29:ਖਪਤਕਾਰ ਵਸਤੂ ਵਿਕਰੀ",
+        "contextFamily": "generic resale – article (10)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਕੱਪੜਿਆਂ ਦੀ ਖੇਪ ਲਾਗਤ ਮੁੱਲ 'ਤੇ {lossPercent}% ਹਾਨੀ ਨਾਲ ਵੇਚੀ ਗਈ।"
+            "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਇੱਕ ਵਸਤੂ ਲਾਗਤ ਮੁੱਲ 'ਤੇ {lossPercent}% ਘਾਟੇ 'ਤੇ ਵੇਚਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਹਾਨੀ, ਵਿਕਰੀ ਮੁੱਲ ਦਾ ਕਿਹੜਾ ਭਾਗ ਹੈ?"
+        "prompt": "ਘਾਟਾ ਵਿਕਰੀ ਮੁੱਲ ਦਾ ਕਿਹੜਾ ਭਿੰਨ ਹੈ?"
       },
       "explanation": {
         "opening": "ਸਿਰਫ਼ ਫਾਰਮੂਲਾ ਲਗਾਉਣ ਦੀ ਬਜਾਇ ਅਰਥ ਸਮਝ ਕੇ ਹੱਲ ਕਰਨਾ ਜ਼ਿਆਦਾ ਸੁਰੱਖਿਅਤ ਹੈ।",
@@ -908,14 +908,14 @@
     },
     "PNL-QL-030": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:30:ਸਥਾਨਕ ਦੁਕਾਨ",
+        "contextFamily": "appliance resale – mixer grinder (5)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{costPrice} ਦੀ ਘਰੇਲੂ ਉਪਕਰਣ ਨੂੰ {firstRatePercent}% ਜਾਂ {secondRatePercent}% ਲਾਭ 'ਤੇ ਵੇਚਿਆ ਜਾ ਸਕਦਾ ਹੈ।"
+            "content": "ਮਿਕਸਰ ਗ੍ਰਾਈਂਡਰ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ। ਇਸ ਨੂੰ {firstRatePercent}% ਜਾਂ {secondRatePercent}% ਮੁਨਾਫ਼ੇ 'ਤੇ ਵੇਚਿਆ ਜਾ ਸਕਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਦੋਵੇਂ ਵਿਕਰੀ ਮੁੱਲਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਦੋਵਾਂ ਵਿਕਰੀ ਮੁੱਲਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਆਓ ਪ੍ਰਸ਼ਨ ਨੂੰ ਛੋਟੇ ਅਤੇ ਸਪਸ਼ਟ ਪੜਾਅਵਾਂ ਵਿੱਚ ਹੱਲ ਕਰੀਏ।",
@@ -939,14 +939,14 @@
     },
     "PNL-QL-031": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:31:ਮੁੜ-ਵਿਕਰੀ",
+        "contextFamily": "machine resale – water pump (5)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{costPrice} ਦੀ ਫਰਨੀਚਰ ਦਾ ਇੱਕ ਵਿਕਰੀ ਮੁੱਲ {profitPercent}% ਲਾਭ ਅਤੇ ਦੂਜਾ {lossPercent}% ਹਾਨੀ ਦਿੰਦਾ ਹੈ।"
+            "content": "ਵਾਟਰ ਪੰਪ ਦੀ ਲਾਗਤ ₹{costPrice} ਹੈ। ਇੱਕ ਵਿਕਰੀ ਮੁੱਲ 'ਤੇ ਇਸ ਨੂੰ {profitPercent}% ਮੁਨਾਫ਼ਾ ਹੁੰਦਾ ਹੈ ਅਤੇ ਦੂਜੇ 'ਤੇ {lossPercent}% ਘਾਟਾ।"
           }
         ],
-        "prompt": "ਅੰਤਰ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਦੋਵਾਂ ਵਿਕਰੀ ਮੁੱਲਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਪਹਿਲਾਂ ਸਮਝੀਏ ਕਿ ਦਿੱਤੇ ਅੰਕੜਿਆਂ ਵਿਚਕਾਰ ਸੰਬੰਧ ਕੀ ਹੈ।",
@@ -970,11 +970,11 @@
     },
     "PNL-QL-032": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:32:ਰਿਟੇਲ ਵਿਕਰੀ",
+        "contextFamily": "generic resale – article (11)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "{firstRatePercent}% ਅਤੇ {secondRatePercent}% ਲਾਭ ਵਾਲੇ ਵਿਕਰੀ ਮੁੱਲਾਂ ਦਾ ਅੰਤਰ ₹{sellingPriceDifference} ਹੈ।"
+            "content": "ਇੱਕ ਵਸਤੂ ਦੇ {firstRatePercent}% ਮੁਨਾਫ਼ਾ ਅਤੇ {secondRatePercent}% ਮੁਨਾਫ਼ੇ 'ਤੇ ਵਿਕਰੀ ਮੁੱਲਾਂ ਵਿੱਚ ₹{sellingPriceDifference} ਦਾ ਅੰਤਰ ਹੈ।"
           }
         ],
         "prompt": "ਲਾਗਤ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
@@ -1001,14 +1001,14 @@
     },
     "PNL-QL-033": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:33:ਖਪਤਕਾਰ ਵਸਤੂ ਵਿਕਰੀ",
+        "contextFamily": "wheels resale – bicycle (2)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇਲੈਕਟ੍ਰਾਨਿਕ ਉਪਕਰਣ ₹{firstSellingPrice} ਵਿੱਚ ਵੇਚਣ 'ਤੇ {firstRatePercent}% ਲਾਭ ਹੋਇਆ।"
+            "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਸਾਈਕਲ ₹{firstSellingPrice} ਵਿੱਚ ਵੇਚ ਕੇ {firstRatePercent}% ਮੁਨਾਫ਼ਾ ਕਮਾਉਂਦਾ ਹੈ।"
           }
         ],
-        "prompt": "₹{secondSellingPrice} ਵਿੱਚ ਵੇਚਣ 'ਤੇ ਲਾਭ ਜਾਂ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਜੇ ਉਹ ਇਸ ਨੂੰ ₹{secondSellingPrice} ਵਿੱਚ ਵੇਚਦਾ, ਤਾਂ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਗਣਨਾ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਵਪਾਰਕ ਸਥਿਤੀ ਨੂੰ ਢੰਗ ਨਾਲ ਲਗਾ ਲਵੋ।",
@@ -1031,14 +1031,14 @@
     },
     "PNL-QL-034": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:34:ਸਥਾਨਕ ਦੁਕਾਨ",
+        "contextFamily": "furniture resale – study table (5)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਦਫ਼ਤਰੀ ਸਮੱਗਰੀ ₹{firstSellingPrice} ਵਿੱਚ ਵੇਚਣ 'ਤੇ {firstRatePercent}% ਹਾਨੀ ਹੋਈ।"
+            "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਸਟੱਡੀ ਟੇਬਲ ₹{firstSellingPrice} ਵਿੱਚ ਵੇਚ ਕੇ {firstRatePercent}% ਘਾਟਾ ਸਹਿੰਦਾ ਹੈ।"
           }
         ],
-        "prompt": "₹{secondSellingPrice} ਵਿੱਚ ਵੇਚਣ 'ਤੇ ਲਾਭ ਜਾਂ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਜੇ ਉਹ ਇਸ ਨੂੰ ₹{secondSellingPrice} ਵਿੱਚ ਵੇਚਦਾ, ਤਾਂ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਸਿਰਫ਼ ਫਾਰਮੂਲਾ ਲਗਾਉਣ ਦੀ ਬਜਾਇ ਅਰਥ ਸਮਝ ਕੇ ਹੱਲ ਕਰਨਾ ਜ਼ਿਆਦਾ ਸੁਰੱਖਿਅਤ ਹੈ।",
@@ -1061,14 +1061,14 @@
     },
     "PNL-QL-035": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:35:ਮੁੜ-ਵਿਕਰੀ",
+        "contextFamily": "generic resale – article (12)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਕਮਿਊਨਿਟੀ ਸਪਲਾਇਰ ਨੇ ਸਕੂਲ-ਡੈਸਕ ਸੈੱਟ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਿਆ ਅਤੇ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੱਤਾ।"
+            "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ਇੱਕ ਵਸਤੂ ₹{costPrice} ਵਿੱਚ ਖਰੀਦ ਕੇ ₹{sellingPrice} ਵਿੱਚ ਵੇਚ ਦਿੰਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਲਾਭ ਜਾਂ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਦੱਸੋ।"
+        "prompt": "ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਆਓ ਪ੍ਰਸ਼ਨ ਨੂੰ ਛੋਟੇ ਅਤੇ ਸਪਸ਼ਟ ਪੜਾਅਵਾਂ ਵਿੱਚ ਹੱਲ ਕਰੀਏ।",
@@ -1093,15 +1093,11 @@
     },
     "PNL-QL-036": {
       "stem": {
-        "contextFamily": "pa:PNL-CP-001:36:ਰਿਟੇਲ ਵਿਕਰੀ",
+        "contextFamily": "machine resale – water pump (6)",
         "blocks": [
           {
             "type": "paragraph",
-            "content": "{firstRatePercent}% ਲਾਭ ਵਾਲਾ ਵਿਕਰੀ ਮੁੱਲ, {secondRatePercent}% ਹਾਨੀ ਵਾਲੇ ਵਿਕਰੀ ਮੁੱਲ ਤੋਂ ₹{sellingPriceDifference} ਵੱਧ ਹੈ।"
-          },
-          {
-            "type": "equation",
-            "latex": "S_1=C\\left(1+\\frac{{firstRatePercent}}{100}\\right),\\qquad S_2=C\\left(1-\\frac{{secondRatePercent}}{100}\\right)"
+            "content": "ਵਾਟਰ ਪੰਪ ਦੇ {firstRatePercent}% ਮੁਨਾਫ਼ਾ ਅਤੇ {secondRatePercent}% ਘਾਟੇ 'ਤੇ ਵਿਕਰੀ ਮੁੱਲਾਂ ਵਿੱਚ ₹{sellingPriceDifference} ਦਾ ਅੰਤਰ ਹੈ।"
           }
         ],
         "prompt": "ਲਾਗਤ ਮੁੱਲ ਪਤਾ ਕਰੋ।"

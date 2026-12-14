@@ -11,7 +11,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "एक मशीन ₹{purchasePrice} में खरीदी जाती है। खरीदार मरम्मत पर ₹{repairExpense}, परिवहन पर ₹{transportExpense} और स्थापना पर ₹{installationExpense} खर्च करता है।"
+            "content": "एक कार्यशाला ₹{purchasePrice} में मशीन खरीदती है। वह मरम्मत पर ₹{repairExpense}, परिवहन पर ₹{transportExpense} और स्थापना पर ₹{installationExpense} खर्च करती है।"
           }
         ],
         "prompt": "मशीन की प्रभावी लागत ज्ञात कीजिए।"
@@ -43,7 +43,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "एक व्यापारी मशीन ₹{purchasePrice} में खरीदता है। आकस्मिक व्यय क्रय मूल्य के {overheadPercent}% हैं।"
+            "content": "एक दुकानदार ₹{purchasePrice} में डिस्प्ले का सामान खरीदता है। लगवाने के आकस्मिक खर्च क्रय मूल्य के {overheadPercent}% हैं।"
           }
         ],
         "prompt": "प्रभावी लागत ज्ञात कीजिए।"
@@ -76,10 +76,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "व्यावसायिक उपकरण ₹{purchasePrice} में खरीदी गई और बिक्री से पहले ₹{expenses} खर्च किए गए।"
+            "content": "एक डीलर ₹{purchasePrice} में पुराना उपकरण खरीदता है और उसे बिक्री के लायक बनाने पर ₹{expenses} खर्च करता है।"
           }
         ],
-        "prompt": "प्रभावी लागत पर {profitPercent}% लाभ के लिए आवश्यक विक्रय मूल्य ज्ञात कीजिए।"
+        "prompt": "प्रभावी लागत पर {profitPercent}% लाभ पाने के लिए उसे किस मूल्य पर बेचा जाए?"
       },
       "explanation": {
         "opening": "इस प्रश्न में सही आधार चुनना सबसे महत्वपूर्ण है।",
@@ -109,10 +109,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "एक व्यापारी निर्मित इकाइयाँ ₹{purchasePrice} में खरीदता है और ₹{expenses} अतिरिक्त खर्च करता है।"
+            "content": "एक व्यापारी ₹{purchasePrice} में खराब उपकरण खरीदता है और उसे ठीक कराने पर ₹{expenses} खर्च करता है।"
           }
         ],
-        "prompt": "प्रभावी लागत पर {lossPercent}% हानि स्वीकार करने पर उसे किस मूल्य पर बेचना चाहिए?"
+        "prompt": "यदि प्रभावी लागत पर {lossPercent}% हानि स्वीकार है, तो उसे किस मूल्य पर बेचा जाए?"
       },
       "explanation": {
         "opening": "गणना शुरू करने से पहले व्यापारिक स्थिति को व्यवस्थित कर लेते हैं।",
@@ -141,7 +141,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "कारखाना लॉट ₹{purchasePrice} में खरीदी जाती है और ₹{expenses} अतिरिक्त खर्च होते हैं। इसे ₹{sellingPrice} में बेचा जाता है।"
+            "content": "एक पुरानी मेज ₹{purchasePrice} में खरीदी जाती है, उसकी मरम्मत पर ₹{expenses} और खर्च होते हैं और वह ₹{sellingPrice} में बिकती है।"
           }
         ],
         "prompt": "प्रभावी लागत पर लाभ या हानि प्रतिशत ज्ञात कीजिए।"
@@ -177,10 +177,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "मरम्मत किया उपकरण ₹{purchasePrice} में खरीदी और ₹{sellingPrice} में बेची जाती है।"
+            "content": "एक डीलर ₹{purchasePrice} में पुराना जनरेटर खरीदता है और उसे ₹{sellingPrice} में बेचने की आशा रखता है।"
           }
         ],
-        "prompt": "प्रभावी लागत पर {targetRatePercent}% {targetDirection} बनाए रखने के लिए अधिकतम अतिरिक्त व्यय ज्ञात कीजिए।"
+        "prompt": "यदि प्रभावी लागत पर परिणाम फिर भी {targetRatePercent}% {targetDirection} रहना चाहिए, तो वह अधिकतम कितना अतिरिक्त खर्च कर सकता है?"
       },
       "explanation": {
         "opening": "आइए प्रश्न को छोटे और स्पष्ट चरणों में हल करें।",
@@ -210,10 +210,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "एक उत्पादन बैच की लागत ₹{totalInputCost} है और उसमें {inputQuantity} इकाइयाँ हैं।"
+            "content": "एक बेकरी {inputQuantity} इकाई उत्पादन के लिए सामग्री पर ₹{totalInputCost} खर्च करती है। तैयारी के दौरान {wastedQuantity} इकाइयाँ नष्ट हो जाती हैं।"
           }
         ],
-        "prompt": "यदि {wastedQuantity} इकाइयाँ नष्ट हो जाएँ, तो प्रति उपयोगी इकाई प्रभावी लागत ज्ञात कीजिए।"
+        "prompt": "प्रति उपयोगी इकाई प्रभावी लागत ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "पहले यह समझते हैं कि दिए गए आंकड़ों के बीच संबंध क्या है।",
@@ -243,10 +243,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{totalInputCost} लागत वाले बैच में {inputQuantity} इकाइयाँ हैं, जिनमें से {wastedQuantity} इकाइयाँ नष्ट हो जाती हैं।"
+            "content": "खाद्य-प्रसंस्करण के एक बैच की लागत ₹{totalInputCost} है और उसमें {inputQuantity} इकाइयाँ बनती हैं। {wastedQuantity} इकाइयाँ नष्ट होने के बाद बची उपयोगी इकाइयों को बेचकर कुल {targetRatePercent}% {targetDirection} होना चाहिए।"
           }
         ],
-        "prompt": "कुल {targetRatePercent}% {targetDirection} के लिए प्रति उपयोगी इकाई आवश्यक विक्रय मूल्य ज्ञात कीजिए।"
+        "prompt": "प्रति उपयोगी इकाई विक्रय मूल्य ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "इस प्रश्न में सही आधार चुनना सबसे महत्वपूर्ण है।",
@@ -279,10 +279,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "एक निर्माता की स्थिर लागत ₹{fixedCost} है। प्रति इकाई परिवर्ती लागत ₹{variableCostPerUnit} और विक्रय मूल्य ₹{sellingPricePerUnit} है।"
+            "content": "एक छोटे कारखाने की स्थिर लागत ₹{fixedCost} है। प्रति इकाई परिवर्ती लागत ₹{variableCostPerUnit} और प्रति इकाई विक्रय मूल्य ₹{sellingPricePerUnit} है।"
           }
         ],
-        "prompt": "सम-विच्छेद के लिए न्यूनतम इकाइयाँ ज्ञात कीजिए।"
+        "prompt": "ब्रेक-ईवन के लिए न्यूनतम कितनी इकाइयाँ बेचनी होंगी?"
       },
       "explanation": {
         "opening": "गणना शुरू करने से पहले व्यापारिक स्थिति को व्यवस्थित कर लेते हैं।",
@@ -312,10 +312,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "एक निर्माता की स्थिर लागत ₹{fixedCost} है। प्रति इकाई उत्पादन लागत ₹{variableCostPerUnit} और विक्रय मूल्य ₹{sellingPricePerUnit} है।"
+            "content": "एक प्रिंटिंग प्रेस की स्थिर लागत ₹{fixedCost} है। हर पुस्तिका छापने की लागत ₹{variableCostPerUnit} है और वह ₹{sellingPricePerUnit} में बिकती है।"
           }
         ],
-        "prompt": "कम-से-कम ₹{targetProfit} लाभ के लिए कितनी इकाइयाँ बेचनी होंगी?"
+        "prompt": "कम-से-कम ₹{targetProfit} का लाभ कमाने के लिए कितनी पुस्तिकाएँ बेचनी होंगी?"
       },
       "explanation": {
         "opening": "इसे सीधे सूत्र लगाने के बजाय अर्थ समझकर हल करना अधिक सुरक्षित है।",
@@ -348,10 +348,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "एक व्यवसाय की स्थिर लागत ₹{fixedCost} और प्रति इकाई परिवर्ती लागत ₹{variableCostPerUnit} है।"
+            "content": "एक कार्यशाला की स्थिर लागत ₹{fixedCost} और प्रति इकाई परिवर्ती लागत ₹{variableCostPerUnit} है। वह {quantity} इकाइयाँ बनाकर बेचने की योजना बनाती है।"
           }
         ],
-        "prompt": "यदि {quantity} इकाइयाँ बनाई और बेची जाएँ, तो प्रति इकाई सम-विच्छेद विक्रय मूल्य ज्ञात कीजिए।"
+        "prompt": "प्रति इकाई ब्रेक-ईवन विक्रय मूल्य ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "आइए प्रश्न को छोटे और स्पष्ट चरणों में हल करें।",
@@ -381,10 +381,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "एक व्यापारी पहली मरम्मत किया उपकरण ₹{firstCostPrice} में खरीदकर ₹{firstSellingPrice} में हानि पर बेचता है। वह दूसरी मरम्मत किया उपकरण ₹{secondCostPrice} में खरीदता है।"
+            "content": "एक व्यापारी ₹{firstCostPrice} की एक संपत्ति ₹{firstSellingPrice} में बेचकर हानि उठाता है। फिर वह दूसरी संपत्ति ₹{secondCostPrice} में खरीदता है।"
           }
         ],
-        "prompt": "दोनों लेन-देन मिलाकर न लाभ न हानि के लिए दूसरी मरम्मत किया उपकरण का विक्रय मूल्य ज्ञात कीजिए।"
+        "prompt": "दूसरी संपत्ति किस मूल्य पर बेची जाए ताकि दोनों लेन-देन मिलाकर ब्रेक-ईवन हो जाए?"
       },
       "explanation": {
         "opening": "पहले यह समझते हैं कि दिए गए आंकड़ों के बीच संबंध क्या है।",
@@ -413,10 +413,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "एक व्यापारी पहली उत्पादन बैच ₹{firstCostPrice} में खरीदकर ₹{firstSellingPrice} में बेचता है और दूसरी उत्पादन बैच ₹{secondCostPrice} में खरीदता है।"
+            "content": "एक व्यापारी एक वस्तु ₹{firstCostPrice} में खरीदकर ₹{firstSellingPrice} में बेचता है। फिर वह दूसरी वस्तु ₹{secondCostPrice} में खरीदता है।"
           }
         ],
-        "prompt": "दोनों लेन-देन पर कुल {targetRatePercent}% {targetDirection} के लिए दूसरी उत्पादन बैच का विक्रय मूल्य ज्ञात कीजिए।"
+        "prompt": "दोनों लेन-देन मिलाकर कुल {targetRatePercent}% {targetDirection} के लिए दूसरी वस्तु का विक्रय मूल्य ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "इस प्रश्न में सही आधार चुनना सबसे महत्वपूर्ण है।",
@@ -450,7 +450,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "एक व्यावसायिक लेन-देन से कुल ₹{totalRecovery} प्राप्त हुए, जो प्रभावी लागत पर {ratePercent}% {direction} दर्शाते हैं।"
+            "content": "एक व्यावसायिक लेन-देन से कुल ₹{totalRecovery} प्राप्त होते हैं, जो प्रभावी लागत पर {ratePercent}% {direction} है।"
           }
         ],
         "prompt": "प्रभावी लागत ज्ञात कीजिए।"
@@ -482,7 +482,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "एक परिसंपत्ति ₹{purchasePrice} में खरीदी गई। समतल व्यय {flatExpenses} हैं और उसके बाद {overheadBase} पर {overheadPercent}% अधिभार लगाया जाता है।"
+            "content": "एक सोलर इंस्टॉलर ₹{purchasePrice} में उपकरण खरीदता है। उसमें {flatExpenses} के निश्चित खर्च जुड़ते हैं और फिर {overheadBase} पर {overheadPercent}% ओवरहेड लगाया जाता है।"
           }
         ],
         "prompt": "प्रभावी लागत ज्ञात कीजिए।"
@@ -517,10 +517,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{purchasePrice} में खरीदी गई परिसंपत्ति की प्रभावी लागत ₹{effectiveCost} है।"
+            "content": "₹{purchasePrice} में खरीदी गई एक संपत्ति की अंतिम प्रभावी लागत ₹{effectiveCost} है।"
           }
         ],
-        "prompt": "कुल अतिरिक्त व्यय ज्ञात कीजिए।"
+        "prompt": "लागत में शामिल कुल अतिरिक्त खर्च ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "अतिरिक्त खर्च प्रभावी लागत और खरीद मूल्य के बीच का अंतर है।",
@@ -545,10 +545,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "एक परिसंपत्ति ₹{purchasePrice} में खरीदी जाती है, समतल व्यय {flatExpenses} हैं और प्रभावी लागत ₹{effectiveCost} है।"
+            "content": "एक गोदाम-इकाई ₹{purchasePrice} में खरीदी जाती है और उसमें {flatExpenses} के निश्चित खर्च जुड़ते हैं। {overheadBase} पर ओवरहेड लगाने के बाद प्रभावी लागत ₹{effectiveCost} हो जाती है।"
           }
         ],
-        "prompt": "यदि शेष अधिभार {overheadBase} पर आधारित है, तो उसका प्रतिशत ज्ञात कीजिए।"
+        "prompt": "ओवरहेड प्रतिशत ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "पहले यह समझते हैं कि दिए गए आंकड़ों के बीच संबंध क्या है।",
@@ -584,7 +584,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "एक कारखाना सामग्री पर ₹{rawMaterialCost} और श्रम पर ₹{labourCost} खर्च करता है। कारखाना अधिभार प्रधान लागत का {factoryOverheadPercent}% है, पैकेजिंग ₹{packagingCost}, कबाड़ प्राप्ति ₹{scrapRecovery} और उत्पादन {outputQuantity} इकाइयाँ है।"
+            "content": "एक कारखाना कच्चे माल पर ₹{rawMaterialCost} और श्रम पर ₹{labourCost} खर्च करता है। कारखाना ओवरहेड प्राइम कॉस्ट का {factoryOverheadPercent}% है, पैकेजिंग पर ₹{packagingCost} लगते हैं, कबाड़ ₹{scrapRecovery} में बिकता है और कुल उत्पादन {outputQuantity} इकाइयाँ है।"
           }
         ],
         "prompt": "शुद्ध उत्पादन लागत ज्ञात कीजिए।"
@@ -624,7 +624,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "सामग्री लागत ₹{rawMaterialCost}, श्रम लागत ₹{labourCost}, प्रधान लागत पर कारखाना अधिभार {factoryOverheadPercent}%, पैकेजिंग ₹{packagingCost}, कबाड़ प्राप्ति ₹{scrapRecovery} और उत्पादन {outputQuantity} इकाइयाँ है।"
+            "content": "एक उत्पादन-चक्र में ₹{rawMaterialCost} की सामग्री और ₹{labourCost} का श्रम लगता है। कारखाना ओवरहेड प्राइम कॉस्ट का {factoryOverheadPercent}% है, पैकेजिंग पर ₹{packagingCost} लगते हैं, कबाड़ से ₹{scrapRecovery} मिलते हैं और {outputQuantity} उपयोगी इकाइयाँ बनती हैं।"
           }
         ],
         "prompt": "प्रति इकाई प्रभावी लागत ज्ञात कीजिए।"
@@ -660,7 +660,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{totalInputCost} लागत वाली सामग्री में {inputQuantity} इकाइयाँ हैं। {wastedQuantity} इकाइयाँ नष्ट होने के बाद अपशिष्ट ₹{scrapRecovery} में बिकता है।"
+            "content": "₹{totalInputCost} की धातु में {inputQuantity} इकाइयाँ हैं। कटाई में {wastedQuantity} इकाइयाँ बेकार हो जाती हैं और यह कतरन ₹{scrapRecovery} में बिकती है।"
           }
         ],
         "prompt": "प्रति उपयोगी इकाई प्रभावी लागत ज्ञात कीजिए।"
@@ -695,10 +695,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "एक उत्पाद {breakEvenQuantity} इकाइयों पर सम-विच्छेद करता है। प्रति इकाई परिवर्ती लागत ₹{variableCostPerUnit} और विक्रय मूल्य ₹{sellingPricePerUnit} है।"
+            "content": "एक बेकरी {breakEvenQuantity} बैच बेचने पर ब्रेक-ईवन पर पहुँचती है। प्रति बैच परिवर्ती लागत ₹{variableCostPerUnit} और प्रति बैच विक्रय मूल्य ₹{sellingPricePerUnit} है।"
           }
         ],
-        "prompt": "स्थिर लागत ज्ञात कीजिए।"
+        "prompt": "बेकरी की स्थिर लागत ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "आइए प्रश्न को छोटे और स्पष्ट चरणों में हल करें।",
@@ -727,10 +727,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "एक व्यवसाय की स्थिर लागत ₹{fixedCost} है और वह ₹{sellingPricePerUnit} प्रति इकाई पर {breakEvenQuantity} इकाइयाँ बेचकर सम-विच्छेद करता है।"
+            "content": "एक सेवा-व्यवसाय की स्थिर लागत ₹{fixedCost} है और वह ₹{sellingPricePerUnit} प्रति सदस्यता के भाव से {breakEvenQuantity} सदस्यताएँ बेचने पर ब्रेक-ईवन पर पहुँचता है।"
           }
         ],
-        "prompt": "प्रति इकाई परिवर्ती लागत ज्ञात कीजिए।"
+        "prompt": "प्रति सदस्यता परिवर्ती लागत ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "पहले यह समझते हैं कि दिए गए आंकड़ों के बीच संबंध क्या है।",
@@ -760,10 +760,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "एक व्यवसाय की स्थिर लागत ₹{fixedCost} और प्रति इकाई परिवर्ती लागत ₹{variableCostPerUnit} है।"
+            "content": "एक फ़र्नीचर निर्माता की स्थिर लागत ₹{fixedCost} और प्रति इकाई परिवर्ती लागत ₹{variableCostPerUnit} है। वह {quantity} इकाइयाँ बेचकर ₹{targetProfit} का लाभ कमाना चाहता है।"
           }
         ],
-        "prompt": "{quantity} इकाइयाँ बेचकर ₹{targetProfit} लाभ कमाने के लिए प्रति इकाई विक्रय मूल्य ज्ञात कीजिए।"
+        "prompt": "प्रति इकाई विक्रय मूल्य कितना होना चाहिए?"
       },
       "explanation": {
         "opening": "इस प्रश्न में सही आधार चुनना सबसे महत्वपूर्ण है।",
@@ -792,10 +792,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "एक व्यवसाय की स्थिर लागत ₹{fixedCost} और अंशदान-अंतर अनुपात {contributionMarginPercent}% है।"
+            "content": "एक खुदरा व्यवसाय की स्थिर लागत ₹{fixedCost} और योगदान-मार्जिन अनुपात {contributionMarginPercent}% है।"
           }
         ],
-        "prompt": "सम-विच्छेद राजस्व ज्ञात कीजिए।"
+        "prompt": "उसका ब्रेक-ईवन राजस्व ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "गणना शुरू करने से पहले व्यापारिक स्थिति को व्यवस्थित कर लेते हैं।",
@@ -824,10 +824,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "एक व्यवसाय की स्थिर लागत ₹{fixedCost} और सम-विच्छेद राजस्व ₹{breakEvenRevenue} है।"
+            "content": "एक व्यवसाय की स्थिर लागत ₹{fixedCost} और ब्रेक-ईवन राजस्व ₹{breakEvenRevenue} है।"
           }
         ],
-        "prompt": "अंशदान-अंतर अनुपात ज्ञात कीजिए।"
+        "prompt": "योगदान-मार्जिन अनुपात ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "इसे सीधे सूत्र लगाने के बजाय अर्थ समझकर हल करना अधिक सुरक्षित है।",
@@ -856,10 +856,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "एक व्यवसाय निश्चित मिश्रण {productMix} में उत्पाद बेचता है।"
+            "content": "एक कैफ़े अपने उत्पाद निश्चित बंडलों में बेचता है: {productMix}। उसकी कुल स्थिर लागत ₹{fixedCost} है।"
           }
         ],
-        "prompt": "यदि स्थिर लागत ₹{fixedCost} है, तो सम-विच्छेद के लिए न्यूनतम पूर्ण उत्पाद-मिश्रण बंडल ज्ञात कीजिए।"
+        "prompt": "ब्रेक-ईवन के लिए कम-से-कम कितने पूरे बंडल बेचने होंगे?"
       },
       "explanation": {
         "opening": "आइए प्रश्न को छोटे और स्पष्ट चरणों में हल करें।",
@@ -891,10 +891,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "वास्तविक राजस्व ₹{actualRevenue} और सम-विच्छेद राजस्व ₹{breakEvenRevenue} है।"
+            "content": "एक व्यवसाय का वास्तविक राजस्व ₹{actualRevenue} और ब्रेक-ईवन राजस्व ₹{breakEvenRevenue} है।"
           }
         ],
-        "prompt": "सुरक्षा-अंतर रुपये में ज्ञात कीजिए।"
+        "prompt": "रुपयों में सुरक्षा-मार्जिन ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "सुरक्षा-अंतर वास्तविक बिक्री और ब्रेक-ईवन बिक्री के बीच की अतिरिक्त राशि है।",
@@ -919,10 +919,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "वास्तविक राजस्व ₹{actualRevenue} और सम-विच्छेद राजस्व ₹{breakEvenRevenue} है।"
+            "content": "एक व्यवसाय का वास्तविक राजस्व ₹{actualRevenue} और ब्रेक-ईवन राजस्व ₹{breakEvenRevenue} है।"
           }
         ],
-        "prompt": "वास्तविक राजस्व पर सुरक्षा-अंतर प्रतिशत ज्ञात कीजिए।"
+        "prompt": "वास्तविक राजस्व के प्रतिशत के रूप में सुरक्षा-मार्जिन ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "इस प्रश्न में सही आधार चुनना सबसे महत्वपूर्ण है।",
@@ -951,10 +951,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "कई व्यावसायिक लेन-देन की कुल प्रभावी लागत ₹{totalCost} है। पूर्व प्राप्तियाँ {priorRecoveries} हैं।"
+            "content": "एक व्यापारी कई वस्तुएँ बेचता है, जिनकी कुल प्रभावी लागत ₹{totalCost} है। अब तक की बिक्री से {priorRecoveries} वसूल हो चुके हैं।"
           }
         ],
-        "prompt": "कुल {targetRatePercent}% {targetDirection} के लिए आवश्यक अंतिम प्राप्ति ज्ञात कीजिए।"
+        "prompt": "कुल परिणाम {targetRatePercent}% {targetDirection} रखने के लिए अंतिम वसूली कितनी होनी चाहिए?"
       },
       "explanation": {
         "opening": "गणना शुरू करने से पहले व्यापारिक स्थिति को व्यवस्थित कर लेते हैं।",
@@ -986,10 +986,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "एक व्यापारी अपनी पूँजी का {lossPercent}% खो देता है।"
+            "content": "एक व्यापारी की पूँजी का {lossPercent}% डूब जाता है।"
           }
         ],
-        "prompt": "मूल पूँजी वापस पाने के लिए शेष पूँजी पर कितने प्रतिशत लाभ की आवश्यकता है?"
+        "prompt": "मूल पूँजी वापस पाने के लिए बची हुई पूँजी पर कितने प्रतिशत लाभ चाहिए?"
       },
       "explanation": {
         "opening": "इसे सीधे सूत्र लगाने के बजाय अर्थ समझकर हल करना अधिक सुरक्षित है।",
@@ -1018,10 +1018,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "उत्पादन बैच की प्रभावी लागत ₹{effectiveCost} है और उसे ₹{grossSellingPrice} में बेचा जाता है। विक्रय मूल्य से {commissionPercent}% कमीशन काटा जाता है।"
+            "content": "एक उत्पाद की प्रभावी लागत ₹{effectiveCost} है और वह ऑनलाइन ₹{grossSellingPrice} में बिकता है। मार्केटप्लेस सकल विक्रय मूल्य का {commissionPercent}% काट लेता है।"
           }
         ],
-        "prompt": "लाभ या हानि राशि और प्रतिशत ज्ञात कीजिए।"
+        "prompt": "लाभ या हानि की राशि और प्रतिशत ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "आइए प्रश्न को छोटे और स्पष्ट चरणों में हल करें।",
@@ -1053,10 +1053,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "मशीन की प्रभावी लागत ₹{effectiveCost} है। सकल विक्रय मूल्य से {commissionPercent}% कमीशन काटा जाएगा।"
+            "content": "एक वस्तु की प्रभावी लागत ₹{effectiveCost} है। नीलामी प्लेटफ़ॉर्म सकल विक्रय मूल्य का {commissionPercent}% काट लेगा।"
           }
         ],
-        "prompt": "प्रभावी लागत पर {targetRatePercent}% {targetDirection} के लिए आवश्यक सकल विक्रय मूल्य ज्ञात कीजिए।"
+        "prompt": "प्रभावी लागत पर {targetRatePercent}% {targetDirection} के लिए सकल विक्रय मूल्य ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "पहले यह समझते हैं कि दिए गए आंकड़ों के बीच संबंध क्या है।",
@@ -1089,17 +1089,21 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "निर्माण तालिका में सामग्री, श्रम, अधिभार और पैकेजिंग लागत दी गई हैं। उत्पादन {outputQuantity} इकाइयाँ और कबाड़ प्राप्ति ₹{scrapRecovery} है।"
+            "content": "एक उत्पादन प्रबंधक बैच की लागत नीचे तालिका में दर्ज करता है।"
           },
           {
             "type": "table",
-            "caption": "दिए गए व्यावसायिक आंकड़े",
+            "caption": "उत्पादन लागत-पत्र",
             "columns": [
-              "समूह/विकल्प",
-              "मात्रा या मूल्य",
-              "बिक्री की शर्त"
+              "लागत मद",
+              "राशि या दर",
+              "गणना का आधार"
             ],
             "rowSource": "manufacturingTable"
+          },
+          {
+            "type": "paragraph",
+            "content": "बैच से {outputQuantity} इकाइयाँ बनती हैं और कबाड़ ₹{scrapRecovery} में बिकता है।"
           }
         ],
         "prompt": "प्रति इकाई प्रभावी लागत ज्ञात कीजिए।"
@@ -1133,16 +1137,19 @@
         "contextFamily": "hi:PNL-CP-006:183:ब्रेक-ईवन विश्लेषण",
         "blocks": [
           {
-            "type": "paragraph",
-            "content": "सम-विच्छेद केसलेट पढ़िए।"
+            "type": "caselet",
+            "title": "उत्पाद-मिश्रण की योजना",
+            "paragraphs": [
+              "व्यवसाय अपने उत्पाद केवल निश्चित बंडलों में बेचता है।",
+              "हर इकाई अपने विक्रय मूल्य में से परिवर्ती लागत घटाकर बची राशि साझा स्थिर लागत में योगदान देती है।"
+            ]
           },
           {
-            "type": "caselet",
-            "title": "व्यावसायिक केसलेट",
-            "paragraphSource": "caseletData"
+            "type": "paragraph",
+            "content": "स्थिर लागत ₹{fixedCost} है और उत्पाद इस निश्चित मिश्रण में बिकते हैं: {productMix}।"
           }
         ],
-        "prompt": "स्थिर लागत ₹{fixedCost} और उत्पाद मिश्रण {productMix} का उपयोग करके सम-विच्छेद के लिए न्यूनतम पूर्ण बंडल ज्ञात कीजिए।"
+        "prompt": "ब्रेक-ईवन के लिए कम-से-कम कितने पूरे बंडल चाहिए?"
       },
       "explanation": {
         "opening": "गणना शुरू करने से पहले व्यापारिक स्थिति को व्यवस्थित कर लेते हैं।",
@@ -1173,15 +1180,20 @@
         "contextFamily": "hi:PNL-CP-006:184:लागत वसूली",
         "blocks": [
           {
+            "type": "paragraph",
+            "content": "एक व्यापारी की पूँजी में {lossPercent}% की हानि होती है।"
+          },
+          {
             "type": "statements",
-            "lead": "निम्न कथनों पर विचार कीजिए:",
+            "lead": "पूँजी की वसूली के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
             "statements": [
-              "पहला कथन मांगी गई राशि को अकेले निर्धारित करता है।",
-              "सभी आवश्यक स्वतंत्र संबंधों की जाँच करना जरूरी है।"
+              "वही प्रतिशत लाभ हमेशा मूल पूँजी वापस ला देता है।",
+              "आवश्यक लाभ घटी हुई बची पूँजी पर मापा जाता है।",
+              "आवश्यक वसूली प्रतिशत, हानि प्रतिशत को 100 से भाग देने पर मिलता है।"
             ]
           }
         ],
-        "prompt": "पूँजी में {lossPercent}% हानि के बाद मूल राशि वापस पाने हेतु शेष पूँजी पर आवश्यक लाभ प्रतिशत के बारे में सही कथन चुनिए।"
+        "prompt": "सही कथन चुनिए।"
       },
       "explanation": {
         "opening": "इसे सीधे सूत्र लगाने के बजाय अर्थ समझकर हल करना अधिक सुरक्षित है।",
@@ -1209,14 +1221,14 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "क्रय मूल्य {purchasePriceExpression}, समतल व्यय {flatExpenseExpression} और प्रभावी लागत {effectiveCostExpression} है।"
+            "content": "क्रय मूल्य {purchasePriceExpression}, निश्चित खर्च {flatExpenseExpression} तथा प्रभावी लागत {effectiveCostExpression} है (x रुपयों की कोई धनात्मक संख्या है)। ओवरहेड {overheadBase} पर लगाया जाता है।"
           },
           {
             "type": "equation",
             "latex": "E=C+F+rB"
           }
         ],
-        "prompt": "यदि अधिभार {overheadBase} पर लगाया जाता है, तो अधिभार प्रतिशत ज्ञात कीजिए।"
+        "prompt": "ओवरहेड प्रतिशत बीजीय रूप से ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "आइए प्रश्न को छोटे और स्पष्ट चरणों में हल करें।",
@@ -1247,12 +1259,8 @@
         "contextFamily": "hi:PNL-CP-006:186:व्यवसाय लागत योजना",
         "blocks": [
           {
-            "type": "paragraph",
-            "content": "सम-विच्छेद मात्रा ज्ञात करने के लिए कथन I: {statementOne} और कथन II: {statementTwo} पर विचार कीजिए।"
-          },
-          {
             "type": "data_sufficiency",
-            "question": "क्या मांगी गई राशि या दर को निश्चित रूप से ज्ञात किया जा सकता है?",
+            "question": "एक व्यवसाय की ब्रेक-ईवन मात्रा ज्ञात करनी है।",
             "statements": [
               "{statementOne}",
               "{statementTwo}"
@@ -1260,7 +1268,7 @@
             "answerScheme": "STANDARD_TWO_STATEMENT"
           }
         ],
-        "prompt": "बताइए कि कोई एक कथन या दोनों मिलकर पर्याप्त हैं।"
+        "prompt": "बताइए कि कोई एक कथन अकेला या दोनों कथन मिलकर पर्याप्त हैं।"
       },
       "explanation": {
         "opening": "पहले यह समझते हैं कि दिए गए आंकड़ों के बीच संबंध क्या है।",

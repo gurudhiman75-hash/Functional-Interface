@@ -177,10 +177,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A dealer purchases a vehicle for ₹{purchasePrice} and expects to sell it for ₹{sellingPrice}."
+            "content": "A dealer purchases a second-hand generator for ₹{purchasePrice} and expects to sell it for ₹{sellingPrice}."
           }
         ],
-        "prompt": "What is the maximum additional expense allowed if the final result must still be {targetRatePercent}% {targetDirection} on effective cost?"
+        "prompt": "What is the maximum additional expense he can incur if the final result must still be {targetRatePercent}% {targetDirection} on effective cost?"
       },
       "explanation": {
         "opening": "The target rate tells us the largest effective cost compatible with the planned selling price.",
@@ -482,7 +482,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A solar installer buys equipment for ₹{purchasePrice}. Flat expenses are {flatExpenses}, followed by overhead of {overheadPercent}% calculated on {overheadBase}."
+            "content": "A solar installer buys equipment for ₹{purchasePrice}. Flat expenses of {flatExpenses} are added, and overhead of {overheadPercent}% is then charged on the {overheadBase}."
           }
         ],
         "prompt": "Find the effective cost."
@@ -545,7 +545,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A warehouse unit is purchased for ₹{purchasePrice}, incurs flat expenses {flatExpenses}, and has an effective cost of ₹{effectiveCost}. The remaining overhead is calculated on {overheadBase}."
+            "content": "A warehouse unit is purchased for ₹{purchasePrice}, and flat expenses of {flatExpenses} are added. After an overhead charged on the {overheadBase}, the effective cost is ₹{effectiveCost}."
           }
         ],
         "prompt": "Find the overhead percentage."
@@ -856,7 +856,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A cafe sells products in the fixed mix {productMix}. Its total fixed cost is ₹{fixedCost}."
+            "content": "A cafe sells its products in fixed bundles: {productMix}. Its total fixed cost is ₹{fixedCost}."
           }
         ],
         "prompt": "Find the minimum number of complete product-mix bundles required to break even."
@@ -951,7 +951,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "Several commercial items have a combined effective cost of ₹{totalCost}. Earlier recoveries are {priorRecoveries}."
+            "content": "A trader sells several items whose combined effective cost is ₹{totalCost}. The sales made so far have recovered {priorRecoveries}."
           }
         ],
         "prompt": "Find the final recovery required for an overall {targetRatePercent}% {targetDirection}."
@@ -1094,7 +1094,11 @@
           {
             "type": "table",
             "caption": "Manufacturing cost sheet",
-            "columns": ["Cost component", "Amount or rate", "Calculation base"],
+            "columns": [
+              "Cost component",
+              "Amount or rate",
+              "Calculation base"
+            ],
             "rowSource": "manufacturingTable"
           },
           {
@@ -1134,12 +1138,15 @@
         "blocks": [
           {
             "type": "caselet",
-            "title": "Product-mix planning caselet",
-            "paragraphSource": "caseletData"
+            "title": "Product-mix planning",
+            "paragraphs": [
+              "The business sells its products only in fixed bundles.",
+              "Each unit contributes its selling price less its variable cost towards the common fixed cost."
+            ]
           },
           {
             "type": "paragraph",
-            "content": "The business has fixed cost ₹{fixedCost} and sells products in the fixed mix {productMix}."
+            "content": "The fixed cost is ₹{fixedCost} and the products are sold in the fixed mix {productMix}."
           }
         ],
         "prompt": "Find the minimum number of complete mix bundles required to break even."
@@ -1214,7 +1221,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "Purchase price is {purchasePriceExpression}, flat expense is {flatExpenseExpression}, and effective cost is {effectiveCostExpression}. Overhead is calculated on {overheadBase}."
+            "content": "The purchase price is {purchasePriceExpression}, the flat expenses are {flatExpenseExpression}, and the effective cost is {effectiveCostExpression}, where x is a positive number of rupees. Overhead is calculated on the {overheadBase}."
           },
           {
             "type": "equation",
@@ -1254,7 +1261,10 @@
           {
             "type": "data_sufficiency",
             "question": "The break-even quantity of a business is to be determined.",
-            "statements": ["{statementOne}", "{statementTwo}"],
+            "statements": [
+              "{statementOne}",
+              "{statementTwo}"
+            ],
             "answerScheme": "STANDARD_TWO_STATEMENT"
           }
         ],

@@ -11,7 +11,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਮਸ਼ੀਨ ₹{purchasePrice} ਵਿੱਚ ਖਰੀਦੀ ਜਾਂਦੀ ਹੈ। ਖਰੀਦਦਾਰ ਮੁਰੰਮਤ 'ਤੇ ₹{repairExpense}, ਆਵਾਜਾਈ 'ਤੇ ₹{transportExpense} ਅਤੇ ਸਥਾਪਨਾ 'ਤੇ ₹{installationExpense} ਖਰਚ ਕਰਦਾ ਹੈ।"
+            "content": "ਇੱਕ ਵਰਕਸ਼ਾਪ ₹{purchasePrice} ਵਿੱਚ ਮਸ਼ੀਨ ਖਰੀਦਦੀ ਹੈ। ਉਹ ਮੁਰੰਮਤ 'ਤੇ ₹{repairExpense}, ਢੋਆ-ਢੁਆਈ 'ਤੇ ₹{transportExpense} ਅਤੇ ਲਗਵਾਈ 'ਤੇ ₹{installationExpense} ਖਰਚ ਕਰਦੀ ਹੈ।"
           }
         ],
         "prompt": "ਮਸ਼ੀਨ ਦੀ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
@@ -43,7 +43,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਵਪਾਰੀ ਮਸ਼ੀਨ ₹{purchasePrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ। ਸਹਾਇਕ ਖਰਚ ਖਰੀਦ ਮੁੱਲ ਦੇ {overheadPercent}% ਹਨ।"
+            "content": "ਇੱਕ ਦੁਕਾਨਦਾਰ ₹{purchasePrice} ਵਿੱਚ ਡਿਸਪਲੇਅ ਦਾ ਸਾਮਾਨ ਖਰੀਦਦਾ ਹੈ। ਲਗਵਾਉਣ ਦੇ ਸਹਾਇਕ ਖਰਚ ਖਰੀਦ ਮੁੱਲ ਦੇ {overheadPercent}% ਹਨ।"
           }
         ],
         "prompt": "ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
@@ -76,10 +76,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਵਪਾਰਕ ਉਪਕਰਣ ₹{purchasePrice} ਵਿੱਚ ਖਰੀਦੀ ਗਈ ਅਤੇ ਵਿਕਰੀ ਤੋਂ ਪਹਿਲਾਂ ₹{expenses} ਖਰਚ ਕੀਤੇ ਗਏ।"
+            "content": "ਇੱਕ ਡੀਲਰ ₹{purchasePrice} ਵਿੱਚ ਪੁਰਾਣਾ ਉਪਕਰਣ ਖਰੀਦਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ਵੇਚਣ ਯੋਗ ਬਣਾਉਣ 'ਤੇ ₹{expenses} ਖਰਚ ਕਰਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ {profitPercent}% ਲਾਭ ਲਈ ਲੋੜੀਂਦਾ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ {profitPercent}% ਮੁਨਾਫ਼ਾ ਪਾਉਣ ਲਈ ਉਸ ਨੂੰ ਕਿਸ ਮੁੱਲ 'ਤੇ ਵੇਚਿਆ ਜਾਵੇ?"
       },
       "explanation": {
         "opening": "ਇਸ ਪ੍ਰਸ਼ਨ ਵਿੱਚ ਸਹੀ ਆਧਾਰ ਚੁਣਨਾ ਸਭ ਤੋਂ ਮਹੱਤਵਪੂਰਨ ਹੈ।",
@@ -109,10 +109,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਵਪਾਰੀ ਤਿਆਰ ਇਕਾਈਆਂ ₹{purchasePrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ ਅਤੇ ₹{expenses} ਵਾਧੂ ਖਰਚ ਕਰਦਾ ਹੈ।"
+            "content": "ਇੱਕ ਵਪਾਰੀ ₹{purchasePrice} ਵਿੱਚ ਖਰਾਬ ਉਪਕਰਣ ਖਰੀਦਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ਠੀਕ ਕਰਵਾਉਣ 'ਤੇ ₹{expenses} ਖਰਚ ਕਰਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ {lossPercent}% ਹਾਨੀ ਮਨਜ਼ੂਰ ਹੋਣ 'ਤੇ ਇਸਨੂੰ ਕਿਹੜੇ ਮੁੱਲ 'ਤੇ ਵੇਚਣਾ ਚਾਹੀਦਾ ਹੈ?"
+        "prompt": "ਜੇ ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ {lossPercent}% ਘਾਟਾ ਮਨਜ਼ੂਰ ਹੈ, ਤਾਂ ਉਸ ਨੂੰ ਕਿਸ ਮੁੱਲ 'ਤੇ ਵੇਚਿਆ ਜਾਵੇ?"
       },
       "explanation": {
         "opening": "ਗਣਨਾ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਵਪਾਰਕ ਸਥਿਤੀ ਨੂੰ ਢੰਗ ਨਾਲ ਲਗਾ ਲਵੋ।",
@@ -141,10 +141,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਫੈਕਟਰੀ ਲਾਟ ₹{purchasePrice} ਵਿੱਚ ਖਰੀਦੀ ਜਾਂਦੀ ਹੈ ਅਤੇ ₹{expenses} ਵਾਧੂ ਖਰਚ ਹੁੰਦੇ ਹਨ। ਇਸਨੂੰ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਿਆ ਜਾਂਦਾ ਹੈ।"
+            "content": "ਇੱਕ ਪੁਰਾਣੀ ਮੇਜ਼ ₹{purchasePrice} ਵਿੱਚ ਖਰੀਦੀ ਜਾਂਦੀ ਹੈ, ਉਸ ਦੀ ਮੁਰੰਮਤ 'ਤੇ ₹{expenses} ਹੋਰ ਖਰਚ ਹੁੰਦੇ ਹਨ ਅਤੇ ਉਹ ₹{sellingPrice} ਵਿੱਚ ਵਿਕਦੀ ਹੈ।"
           }
         ],
-        "prompt": "ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ ਲਾਭ ਜਾਂ ਹਾਨੀ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਸਿਰਫ਼ ਫਾਰਮੂਲਾ ਲਗਾਉਣ ਦੀ ਬਜਾਇ ਅਰਥ ਸਮਝ ਕੇ ਹੱਲ ਕਰਨਾ ਜ਼ਿਆਦਾ ਸੁਰੱਖਿਅਤ ਹੈ।",
@@ -177,10 +177,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਮੁਰੰਮਤ ਕੀਤਾ ਉਪਕਰਣ ₹{purchasePrice} ਵਿੱਚ ਖਰੀਦੀ ਅਤੇ ₹{sellingPrice} ਵਿੱਚ ਵੇਚੀ ਜਾਂਦੀ ਹੈ।"
+            "content": "ਇੱਕ ਡੀਲਰ ₹{purchasePrice} ਵਿੱਚ ਪੁਰਾਣਾ ਜਨਰੇਟਰ ਖਰੀਦਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ₹{sellingPrice} ਵਿੱਚ ਵੇਚਣ ਦੀ ਆਸ ਰੱਖਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ {targetRatePercent}% {targetDirection} ਕਾਇਮ ਰੱਖਣ ਲਈ ਵੱਧ ਤੋਂ ਵੱਧ ਵਾਧੂ ਖਰਚ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਜੇ ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ ਨਤੀਜਾ ਫਿਰ ਵੀ {targetRatePercent}% {targetDirection} ਰਹਿਣਾ ਚਾਹੀਦਾ ਹੈ, ਤਾਂ ਉਹ ਵੱਧ ਤੋਂ ਵੱਧ ਕਿੰਨਾ ਵਾਧੂ ਖਰਚ ਕਰ ਸਕਦਾ ਹੈ?"
       },
       "explanation": {
         "opening": "ਆਓ ਪ੍ਰਸ਼ਨ ਨੂੰ ਛੋਟੇ ਅਤੇ ਸਪਸ਼ਟ ਪੜਾਅਵਾਂ ਵਿੱਚ ਹੱਲ ਕਰੀਏ।",
@@ -210,10 +210,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਉਤਪਾਦਨ ਬੈਚ ਦੀ ਲਾਗਤ ₹{totalInputCost} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ {inputQuantity} ਇਕਾਈਆਂ ਹਨ।"
+            "content": "ਇੱਕ ਬੇਕਰੀ {inputQuantity} ਇਕਾਈਆਂ ਦੇ ਉਤਪਾਦਨ ਲਈ ਸਮੱਗਰੀ 'ਤੇ ₹{totalInputCost} ਖਰਚ ਕਰਦੀ ਹੈ। ਤਿਆਰੀ ਦੌਰਾਨ {wastedQuantity} ਇਕਾਈਆਂ ਖ਼ਰਾਬ ਹੋ ਜਾਂਦੀਆਂ ਹਨ।"
           }
         ],
-        "prompt": "ਜੇ {wastedQuantity} ਇਕਾਈਆਂ ਬਰਬਾਦ ਹੋ ਜਾਣ, ਤਾਂ ਪ੍ਰਤੀ ਵਰਤਣਯੋਗ ਇਕਾਈ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਪ੍ਰਤੀ ਵਰਤਣਯੋਗ ਇਕਾਈ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਪਹਿਲਾਂ ਸਮਝੀਏ ਕਿ ਦਿੱਤੇ ਅੰਕੜਿਆਂ ਵਿਚਕਾਰ ਸੰਬੰਧ ਕੀ ਹੈ।",
@@ -243,10 +243,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{totalInputCost} ਲਾਗਤ ਵਾਲੇ ਬੈਚ ਵਿੱਚ {inputQuantity} ਇਕਾਈਆਂ ਹਨ, ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ {wastedQuantity} ਇਕਾਈਆਂ ਬਰਬਾਦ ਹੋ ਜਾਂਦੀਆਂ ਹਨ।"
+            "content": "ਖਾਧ-ਪ੍ਰੋਸੈਸਿੰਗ ਦੇ ਇੱਕ ਬੈਚ ਦੀ ਲਾਗਤ ₹{totalInputCost} ਹੈ ਅਤੇ ਉਸ ਵਿੱਚ {inputQuantity} ਇਕਾਈਆਂ ਬਣਦੀਆਂ ਹਨ। {wastedQuantity} ਇਕਾਈਆਂ ਖ਼ਰਾਬ ਹੋਣ ਤੋਂ ਬਾਅਦ ਬਚੀਆਂ ਵਰਤਣਯੋਗ ਇਕਾਈਆਂ ਨੂੰ ਵੇਚ ਕੇ ਕੁੱਲ {targetRatePercent}% {targetDirection} ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਕੁੱਲ {targetRatePercent}% {targetDirection} ਲਈ ਪ੍ਰਤੀ ਵਰਤਣਯੋਗ ਇਕਾਈ ਲੋੜੀਂਦਾ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਪ੍ਰਤੀ ਵਰਤਣਯੋਗ ਇਕਾਈ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਇਸ ਪ੍ਰਸ਼ਨ ਵਿੱਚ ਸਹੀ ਆਧਾਰ ਚੁਣਨਾ ਸਭ ਤੋਂ ਮਹੱਤਵਪੂਰਨ ਹੈ।",
@@ -279,10 +279,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਨਿਰਮਾਤਾ ਦੀ ਸਥਿਰ ਲਾਗਤ ₹{fixedCost} ਹੈ। ਪ੍ਰਤੀ ਇਕਾਈ ਪਰਿਵਰਤਨਸ਼ੀਲ ਲਾਗਤ ₹{variableCostPerUnit} ਅਤੇ ਵਿਕਰੀ ਮੁੱਲ ₹{sellingPricePerUnit} ਹੈ।"
+            "content": "ਇੱਕ ਛੋਟੀ ਫੈਕਟਰੀ ਦੀ ਸਥਿਰ ਲਾਗਤ ₹{fixedCost} ਹੈ। ਪ੍ਰਤੀ ਇਕਾਈ ਬਦਲਦੀ ਲਾਗਤ ₹{variableCostPerUnit} ਅਤੇ ਪ੍ਰਤੀ ਇਕਾਈ ਵਿਕਰੀ ਮੁੱਲ ₹{sellingPricePerUnit} ਹੈ।"
           }
         ],
-        "prompt": "ਬ੍ਰੇਕ-ਈਵਨ ਲਈ ਘੱਟੋ-ਘੱਟ ਇਕਾਈਆਂ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਬ੍ਰੇਕ-ਈਵਨ ਲਈ ਘੱਟੋ-ਘੱਟ ਕਿੰਨੀਆਂ ਇਕਾਈਆਂ ਵੇਚਣੀਆਂ ਪੈਣਗੀਆਂ?"
       },
       "explanation": {
         "opening": "ਗਣਨਾ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਵਪਾਰਕ ਸਥਿਤੀ ਨੂੰ ਢੰਗ ਨਾਲ ਲਗਾ ਲਵੋ।",
@@ -312,10 +312,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਨਿਰਮਾਤਾ ਦੀ ਸਥਿਰ ਲਾਗਤ ₹{fixedCost} ਹੈ। ਪ੍ਰਤੀ ਇਕਾਈ ਉਤਪਾਦਨ ਲਾਗਤ ₹{variableCostPerUnit} ਅਤੇ ਵਿਕਰੀ ਮੁੱਲ ₹{sellingPricePerUnit} ਹੈ।"
+            "content": "ਇੱਕ ਪ੍ਰਿੰਟਿੰਗ ਪ੍ਰੈੱਸ ਦੀ ਸਥਿਰ ਲਾਗਤ ₹{fixedCost} ਹੈ। ਹਰ ਕਿਤਾਬਚਾ ਛਾਪਣ ਦੀ ਲਾਗਤ ₹{variableCostPerUnit} ਹੈ ਅਤੇ ਉਹ ₹{sellingPricePerUnit} ਵਿੱਚ ਵਿਕਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਘੱਟੋ-ਘੱਟ ₹{targetProfit} ਲਾਭ ਲਈ ਕਿੰਨੀਆਂ ਇਕਾਈਆਂ ਵੇਚਣੀਆਂ ਪੈਣਗੀਆਂ?"
+        "prompt": "ਘੱਟੋ-ਘੱਟ ₹{targetProfit} ਦਾ ਮੁਨਾਫ਼ਾ ਕਮਾਉਣ ਲਈ ਕਿੰਨੇ ਕਿਤਾਬਚੇ ਵੇਚਣੇ ਪੈਣਗੇ?"
       },
       "explanation": {
         "opening": "ਸਿਰਫ਼ ਫਾਰਮੂਲਾ ਲਗਾਉਣ ਦੀ ਬਜਾਇ ਅਰਥ ਸਮਝ ਕੇ ਹੱਲ ਕਰਨਾ ਜ਼ਿਆਦਾ ਸੁਰੱਖਿਅਤ ਹੈ।",
@@ -348,10 +348,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਕਾਰੋਬਾਰ ਦੀ ਸਥਿਰ ਲਾਗਤ ₹{fixedCost} ਅਤੇ ਪ੍ਰਤੀ ਇਕਾਈ ਪਰਿਵਰਤਨਸ਼ੀਲ ਲਾਗਤ ₹{variableCostPerUnit} ਹੈ।"
+            "content": "ਇੱਕ ਵਰਕਸ਼ਾਪ ਦੀ ਸਥਿਰ ਲਾਗਤ ₹{fixedCost} ਅਤੇ ਪ੍ਰਤੀ ਇਕਾਈ ਬਦਲਦੀ ਲਾਗਤ ₹{variableCostPerUnit} ਹੈ। ਉਹ {quantity} ਇਕਾਈਆਂ ਬਣਾ ਕੇ ਵੇਚਣ ਦੀ ਯੋਜਨਾ ਬਣਾਉਂਦੀ ਹੈ।"
           }
         ],
-        "prompt": "ਜੇ {quantity} ਇਕਾਈਆਂ ਬਣਾਈਆਂ ਅਤੇ ਵੇਚੀਆਂ ਜਾਣ, ਤਾਂ ਪ੍ਰਤੀ ਇਕਾਈ ਬ੍ਰੇਕ-ਈਵਨ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਪ੍ਰਤੀ ਇਕਾਈ ਬ੍ਰੇਕ-ਈਵਨ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਆਓ ਪ੍ਰਸ਼ਨ ਨੂੰ ਛੋਟੇ ਅਤੇ ਸਪਸ਼ਟ ਪੜਾਅਵਾਂ ਵਿੱਚ ਹੱਲ ਕਰੀਏ।",
@@ -381,10 +381,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਵਪਾਰੀ ਪਹਿਲੀ ਮੁਰੰਮਤ ਕੀਤਾ ਉਪਕਰਣ ₹{firstCostPrice} ਵਿੱਚ ਖਰੀਦ ਕੇ ₹{firstSellingPrice} ਵਿੱਚ ਹਾਨੀ 'ਤੇ ਵੇਚਦਾ ਹੈ। ਉਹ ਦੂਜੀ ਮੁਰੰਮਤ ਕੀਤਾ ਉਪਕਰਣ ₹{secondCostPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ।"
+            "content": "ਇੱਕ ਵਪਾਰੀ ₹{firstCostPrice} ਦੀ ਇੱਕ ਸੰਪਤੀ ₹{firstSellingPrice} ਵਿੱਚ ਵੇਚ ਕੇ ਘਾਟਾ ਝੱਲਦਾ ਹੈ। ਫਿਰ ਉਹ ਦੂਜੀ ਸੰਪਤੀ ₹{secondCostPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਦੋਵੇਂ ਲੈਣ-ਦੇਣ ਮਿਲਾ ਕੇ ਨਾ ਲਾਭ ਨਾ ਹਾਨੀ ਲਈ ਦੂਜੀ ਮੁਰੰਮਤ ਕੀਤਾ ਉਪਕਰਣ ਦਾ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਦੂਜੀ ਸੰਪਤੀ ਕਿਸ ਮੁੱਲ 'ਤੇ ਵੇਚੀ ਜਾਵੇ ਤਾਂ ਜੋ ਦੋਵੇਂ ਲੈਣ-ਦੇਣ ਮਿਲਾ ਕੇ ਬ੍ਰੇਕ-ਈਵਨ ਹੋ ਜਾਵੇ?"
       },
       "explanation": {
         "opening": "ਪਹਿਲਾਂ ਸਮਝੀਏ ਕਿ ਦਿੱਤੇ ਅੰਕੜਿਆਂ ਵਿਚਕਾਰ ਸੰਬੰਧ ਕੀ ਹੈ।",
@@ -413,10 +413,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਵਪਾਰੀ ਪਹਿਲੀ ਉਤਪਾਦਨ ਬੈਚ ₹{firstCostPrice} ਵਿੱਚ ਖਰੀਦ ਕੇ ₹{firstSellingPrice} ਵਿੱਚ ਵੇਚਦਾ ਹੈ ਅਤੇ ਦੂਜੀ ਉਤਪਾਦਨ ਬੈਚ ₹{secondCostPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ।"
+            "content": "ਇੱਕ ਵਪਾਰੀ ਇੱਕ ਵਸਤੂ ₹{firstCostPrice} ਵਿੱਚ ਖਰੀਦ ਕੇ ₹{firstSellingPrice} ਵਿੱਚ ਵੇਚਦਾ ਹੈ। ਫਿਰ ਉਹ ਦੂਜੀ ਵਸਤੂ ₹{secondCostPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਦੋਵੇਂ ਲੈਣ-ਦੇਣਾਂ 'ਤੇ ਕੁੱਲ {targetRatePercent}% {targetDirection} ਲਈ ਦੂਜੀ ਉਤਪਾਦਨ ਬੈਚ ਦਾ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਦੋਵੇਂ ਲੈਣ-ਦੇਣ ਮਿਲਾ ਕੇ ਕੁੱਲ {targetRatePercent}% {targetDirection} ਲਈ ਦੂਜੀ ਵਸਤੂ ਦਾ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਇਸ ਪ੍ਰਸ਼ਨ ਵਿੱਚ ਸਹੀ ਆਧਾਰ ਚੁਣਨਾ ਸਭ ਤੋਂ ਮਹੱਤਵਪੂਰਨ ਹੈ।",
@@ -450,7 +450,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਵਪਾਰਕ ਲੈਣ-ਦੇਣ ਤੋਂ ਕੁੱਲ ₹{totalRecovery} ਪ੍ਰਾਪਤ ਹੋਏ, ਜੋ ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ {ratePercent}% {direction} ਦਰਸਾਉਂਦੇ ਹਨ।"
+            "content": "ਇੱਕ ਵਪਾਰਕ ਲੈਣ-ਦੇਣ ਤੋਂ ਕੁੱਲ ₹{totalRecovery} ਪ੍ਰਾਪਤ ਹੁੰਦੇ ਹਨ, ਜੋ ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ {ratePercent}% {direction} ਹੈ।"
           }
         ],
         "prompt": "ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
@@ -482,7 +482,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਸੰਪਤੀ ₹{purchasePrice} ਵਿੱਚ ਖਰੀਦੀ ਗਈ। ਸਮਤਲ ਖਰਚ {flatExpenses} ਹਨ ਅਤੇ ਫਿਰ {overheadBase} 'ਤੇ {overheadPercent}% ਓਵਰਹੈੱਡ ਲੱਗਦਾ ਹੈ।"
+            "content": "ਇੱਕ ਸੋਲਰ ਇੰਸਟਾਲਰ ₹{purchasePrice} ਵਿੱਚ ਉਪਕਰਣ ਖਰੀਦਦਾ ਹੈ। ਉਸ ਵਿੱਚ {flatExpenses} ਦੇ ਨਿਸ਼ਚਿਤ ਖਰਚ ਜੁੜਦੇ ਹਨ ਅਤੇ ਫਿਰ {overheadBase} 'ਤੇ {overheadPercent}% ਓਵਰਹੈੱਡ ਲਾਇਆ ਜਾਂਦਾ ਹੈ।"
           }
         ],
         "prompt": "ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
@@ -517,10 +517,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{purchasePrice} ਵਿੱਚ ਖਰੀਦੀ ਸੰਪਤੀ ਦੀ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ₹{effectiveCost} ਹੈ।"
+            "content": "₹{purchasePrice} ਵਿੱਚ ਖਰੀਦੀ ਗਈ ਇੱਕ ਸੰਪਤੀ ਦੀ ਅੰਤਿਮ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ₹{effectiveCost} ਹੈ।"
           }
         ],
-        "prompt": "ਕੁੱਲ ਵਾਧੂ ਖਰਚ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਲਾਗਤ ਵਿੱਚ ਸ਼ਾਮਲ ਕੁੱਲ ਵਾਧੂ ਖਰਚ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਵਾਧੂ ਖਰਚ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਅਤੇ ਖਰੀਦ ਮੁੱਲ ਵਿਚਕਾਰਲਾ ਫਰਕ ਹੈ।",
@@ -545,10 +545,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਸੰਪਤੀ ₹{purchasePrice} ਵਿੱਚ ਖਰੀਦੀ ਜਾਂਦੀ ਹੈ, ਸਮਤਲ ਖਰਚ {flatExpenses} ਹਨ ਅਤੇ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ₹{effectiveCost} ਹੈ।"
+            "content": "ਇੱਕ ਗੋਦਾਮ-ਇਕਾਈ ₹{purchasePrice} ਵਿੱਚ ਖਰੀਦੀ ਜਾਂਦੀ ਹੈ ਅਤੇ ਉਸ ਵਿੱਚ {flatExpenses} ਦੇ ਨਿਸ਼ਚਿਤ ਖਰਚ ਜੁੜਦੇ ਹਨ। {overheadBase} 'ਤੇ ਓਵਰਹੈੱਡ ਲਾਉਣ ਤੋਂ ਬਾਅਦ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ₹{effectiveCost} ਹੋ ਜਾਂਦੀ ਹੈ।"
           }
         ],
-        "prompt": "ਜੇ ਬਾਕੀ ਓਵਰਹੈੱਡ {overheadBase} 'ਤੇ ਆਧਾਰਿਤ ਹੈ, ਤਾਂ ਇਸਦਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਓਵਰਹੈੱਡ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਪਹਿਲਾਂ ਸਮਝੀਏ ਕਿ ਦਿੱਤੇ ਅੰਕੜਿਆਂ ਵਿਚਕਾਰ ਸੰਬੰਧ ਕੀ ਹੈ।",
@@ -584,7 +584,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਫੈਕਟਰੀ ਸਮੱਗਰੀ 'ਤੇ ₹{rawMaterialCost} ਅਤੇ ਮਜ਼ਦੂਰੀ 'ਤੇ ₹{labourCost} ਖਰਚ ਕਰਦੀ ਹੈ। ਫੈਕਟਰੀ ਓਵਰਹੈੱਡ ਪ੍ਰਾਈਮ ਲਾਗਤ ਦਾ {factoryOverheadPercent}% ਹੈ, ਪੈਕਿੰਗ ₹{packagingCost}, ਸਕ੍ਰੈਪ ਪ੍ਰਾਪਤੀ ₹{scrapRecovery} ਅਤੇ ਉਤਪਾਦਨ {outputQuantity} ਇਕਾਈਆਂ ਹੈ।"
+            "content": "ਇੱਕ ਫੈਕਟਰੀ ਕੱਚੇ ਮਾਲ 'ਤੇ ₹{rawMaterialCost} ਅਤੇ ਮਜ਼ਦੂਰੀ 'ਤੇ ₹{labourCost} ਖਰਚ ਕਰਦੀ ਹੈ। ਫੈਕਟਰੀ ਓਵਰਹੈੱਡ ਪ੍ਰਾਈਮ ਕਾਸਟ ਦਾ {factoryOverheadPercent}% ਹੈ, ਪੈਕਿੰਗ 'ਤੇ ₹{packagingCost} ਲੱਗਦੇ ਹਨ, ਸਕ੍ਰੈਪ ₹{scrapRecovery} ਵਿੱਚ ਵਿਕਦਾ ਹੈ ਅਤੇ ਕੁੱਲ ਉਤਪਾਦਨ {outputQuantity} ਇਕਾਈਆਂ ਹੈ।"
           }
         ],
         "prompt": "ਸ਼ੁੱਧ ਉਤਪਾਦਨ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
@@ -624,7 +624,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਸਮੱਗਰੀ ਲਾਗਤ ₹{rawMaterialCost}, ਮਜ਼ਦੂਰੀ ਲਾਗਤ ₹{labourCost}, ਪ੍ਰਾਈਮ ਲਾਗਤ 'ਤੇ ਫੈਕਟਰੀ ਓਵਰਹੈੱਡ {factoryOverheadPercent}%, ਪੈਕਿੰਗ ₹{packagingCost}, ਸਕ੍ਰੈਪ ਪ੍ਰਾਪਤੀ ₹{scrapRecovery} ਅਤੇ ਉਤਪਾਦਨ {outputQuantity} ਇਕਾਈਆਂ ਹੈ।"
+            "content": "ਇੱਕ ਉਤਪਾਦਨ-ਚੱਕਰ ਵਿੱਚ ₹{rawMaterialCost} ਦੀ ਸਮੱਗਰੀ ਅਤੇ ₹{labourCost} ਦੀ ਮਜ਼ਦੂਰੀ ਲੱਗਦੀ ਹੈ। ਫੈਕਟਰੀ ਓਵਰਹੈੱਡ ਪ੍ਰਾਈਮ ਕਾਸਟ ਦਾ {factoryOverheadPercent}% ਹੈ, ਪੈਕਿੰਗ 'ਤੇ ₹{packagingCost} ਲੱਗਦੇ ਹਨ, ਸਕ੍ਰੈਪ ਤੋਂ ₹{scrapRecovery} ਮਿਲਦੇ ਹਨ ਅਤੇ {outputQuantity} ਵਰਤਣਯੋਗ ਇਕਾਈਆਂ ਬਣਦੀਆਂ ਹਨ।"
           }
         ],
         "prompt": "ਪ੍ਰਤੀ ਇਕਾਈ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
@@ -660,7 +660,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{totalInputCost} ਲਾਗਤ ਵਾਲੀ ਸਮੱਗਰੀ ਵਿੱਚ {inputQuantity} ਇਕਾਈਆਂ ਹਨ। {wastedQuantity} ਇਕਾਈਆਂ ਬਰਬਾਦ ਹੋਣ ਤੋਂ ਬਾਅਦ ਬਚਿਆ ਸਕ੍ਰੈਪ ₹{scrapRecovery} ਵਿੱਚ ਵੇਚਿਆ ਜਾਂਦਾ ਹੈ।"
+            "content": "₹{totalInputCost} ਦੀ ਧਾਤ ਵਿੱਚ {inputQuantity} ਇਕਾਈਆਂ ਹਨ। ਕਟਾਈ ਵਿੱਚ {wastedQuantity} ਇਕਾਈਆਂ ਬੇਕਾਰ ਹੋ ਜਾਂਦੀਆਂ ਹਨ ਅਤੇ ਇਹ ਕਤਰਨ ₹{scrapRecovery} ਵਿੱਚ ਵਿਕਦੀ ਹੈ।"
           }
         ],
         "prompt": "ਪ੍ਰਤੀ ਵਰਤਣਯੋਗ ਇਕਾਈ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
@@ -695,10 +695,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਉਤਪਾਦ {breakEvenQuantity} ਇਕਾਈਆਂ 'ਤੇ ਬ੍ਰੇਕ-ਈਵਨ ਕਰਦਾ ਹੈ। ਪ੍ਰਤੀ ਇਕਾਈ ਪਰਿਵਰਤਨਸ਼ੀਲ ਲਾਗਤ ₹{variableCostPerUnit} ਅਤੇ ਵਿਕਰੀ ਮੁੱਲ ₹{sellingPricePerUnit} ਹੈ।"
+            "content": "ਇੱਕ ਬੇਕਰੀ {breakEvenQuantity} ਬੈਚ ਵੇਚਣ 'ਤੇ ਬ੍ਰੇਕ-ਈਵਨ 'ਤੇ ਪਹੁੰਚਦੀ ਹੈ। ਪ੍ਰਤੀ ਬੈਚ ਬਦਲਦੀ ਲਾਗਤ ₹{variableCostPerUnit} ਅਤੇ ਪ੍ਰਤੀ ਬੈਚ ਵਿਕਰੀ ਮੁੱਲ ₹{sellingPricePerUnit} ਹੈ।"
           }
         ],
-        "prompt": "ਸਥਿਰ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਬੇਕਰੀ ਦੀ ਸਥਿਰ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਆਓ ਪ੍ਰਸ਼ਨ ਨੂੰ ਛੋਟੇ ਅਤੇ ਸਪਸ਼ਟ ਪੜਾਅਵਾਂ ਵਿੱਚ ਹੱਲ ਕਰੀਏ।",
@@ -727,10 +727,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਕਾਰੋਬਾਰ ਦੀ ਸਥਿਰ ਲਾਗਤ ₹{fixedCost} ਹੈ ਅਤੇ ਉਹ ₹{sellingPricePerUnit} ਪ੍ਰਤੀ ਇਕਾਈ 'ਤੇ {breakEvenQuantity} ਇਕਾਈਆਂ ਵੇਚ ਕੇ ਬ੍ਰੇਕ-ਈਵਨ ਕਰਦਾ ਹੈ।"
+            "content": "ਇੱਕ ਸੇਵਾ-ਕਾਰੋਬਾਰ ਦੀ ਸਥਿਰ ਲਾਗਤ ₹{fixedCost} ਹੈ ਅਤੇ ਉਹ ₹{sellingPricePerUnit} ਪ੍ਰਤੀ ਮੈਂਬਰਸ਼ਿਪ ਦੇ ਭਾਅ ਨਾਲ {breakEvenQuantity} ਮੈਂਬਰਸ਼ਿਪਾਂ ਵੇਚਣ 'ਤੇ ਬ੍ਰੇਕ-ਈਵਨ 'ਤੇ ਪਹੁੰਚਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਪ੍ਰਤੀ ਇਕਾਈ ਪਰਿਵਰਤਨਸ਼ੀਲ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਪ੍ਰਤੀ ਮੈਂਬਰਸ਼ਿਪ ਬਦਲਦੀ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਪਹਿਲਾਂ ਸਮਝੀਏ ਕਿ ਦਿੱਤੇ ਅੰਕੜਿਆਂ ਵਿਚਕਾਰ ਸੰਬੰਧ ਕੀ ਹੈ।",
@@ -760,10 +760,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਕਾਰੋਬਾਰ ਦੀ ਸਥਿਰ ਲਾਗਤ ₹{fixedCost} ਅਤੇ ਪ੍ਰਤੀ ਇਕਾਈ ਪਰਿਵਰਤਨਸ਼ੀਲ ਲਾਗਤ ₹{variableCostPerUnit} ਹੈ।"
+            "content": "ਇੱਕ ਫਰਨੀਚਰ ਨਿਰਮਾਤਾ ਦੀ ਸਥਿਰ ਲਾਗਤ ₹{fixedCost} ਅਤੇ ਪ੍ਰਤੀ ਇਕਾਈ ਬਦਲਦੀ ਲਾਗਤ ₹{variableCostPerUnit} ਹੈ। ਉਹ {quantity} ਇਕਾਈਆਂ ਵੇਚ ਕੇ ₹{targetProfit} ਦਾ ਮੁਨਾਫ਼ਾ ਕਮਾਉਣਾ ਚਾਹੁੰਦਾ ਹੈ।"
           }
         ],
-        "prompt": "{quantity} ਇਕਾਈਆਂ ਵੇਚ ਕੇ ₹{targetProfit} ਲਾਭ ਲਈ ਪ੍ਰਤੀ ਇਕਾਈ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਪ੍ਰਤੀ ਇਕਾਈ ਵਿਕਰੀ ਮੁੱਲ ਕਿੰਨਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ?"
       },
       "explanation": {
         "opening": "ਇਸ ਪ੍ਰਸ਼ਨ ਵਿੱਚ ਸਹੀ ਆਧਾਰ ਚੁਣਨਾ ਸਭ ਤੋਂ ਮਹੱਤਵਪੂਰਨ ਹੈ।",
@@ -792,10 +792,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਕਾਰੋਬਾਰ ਦੀ ਸਥਿਰ ਲਾਗਤ ₹{fixedCost} ਅਤੇ ਯੋਗਦਾਨ-ਮਾਰਜਿਨ ਅਨੁਪਾਤ {contributionMarginPercent}% ਹੈ।"
+            "content": "ਇੱਕ ਪਰਚੂਨ ਕਾਰੋਬਾਰ ਦੀ ਸਥਿਰ ਲਾਗਤ ₹{fixedCost} ਅਤੇ ਯੋਗਦਾਨ-ਮਾਰਜਿਨ ਅਨੁਪਾਤ {contributionMarginPercent}% ਹੈ।"
           }
         ],
-        "prompt": "ਬ੍ਰੇਕ-ਈਵਨ ਆਮਦਨ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਉਸ ਦੀ ਬ੍ਰੇਕ-ਈਵਨ ਆਮਦਨ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਗਣਨਾ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਵਪਾਰਕ ਸਥਿਤੀ ਨੂੰ ਢੰਗ ਨਾਲ ਲਗਾ ਲਵੋ।",
@@ -856,10 +856,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਕਾਰੋਬਾਰ ਨਿਰਧਾਰਤ ਮਿਸ਼ਰਣ {productMix} ਵਿੱਚ ਉਤਪਾਦ ਵੇਚਦਾ ਹੈ।"
+            "content": "ਇੱਕ ਕੈਫ਼ੇ ਆਪਣੇ ਉਤਪਾਦ ਨਿਸ਼ਚਿਤ ਬੰਡਲਾਂ ਵਿੱਚ ਵੇਚਦਾ ਹੈ: {productMix}। ਉਸ ਦੀ ਕੁੱਲ ਸਥਿਰ ਲਾਗਤ ₹{fixedCost} ਹੈ।"
           }
         ],
-        "prompt": "ਜੇ ਸਥਿਰ ਲਾਗਤ ₹{fixedCost} ਹੈ, ਤਾਂ ਬ੍ਰੇਕ-ਈਵਨ ਲਈ ਘੱਟੋ-ਘੱਟ ਪੂਰੇ ਉਤਪਾਦ-ਮਿਸ਼ਰਣ ਬੰਡਲ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਬ੍ਰੇਕ-ਈਵਨ ਲਈ ਘੱਟੋ-ਘੱਟ ਕਿੰਨੇ ਪੂਰੇ ਬੰਡਲ ਵੇਚਣੇ ਪੈਣਗੇ?"
       },
       "explanation": {
         "opening": "ਆਓ ਪ੍ਰਸ਼ਨ ਨੂੰ ਛੋਟੇ ਅਤੇ ਸਪਸ਼ਟ ਪੜਾਅਵਾਂ ਵਿੱਚ ਹੱਲ ਕਰੀਏ।",
@@ -891,10 +891,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਅਸਲ ਆਮਦਨ ₹{actualRevenue} ਅਤੇ ਬ੍ਰੇਕ-ਈਵਨ ਆਮਦਨ ₹{breakEvenRevenue} ਹੈ।"
+            "content": "ਇੱਕ ਕਾਰੋਬਾਰ ਦੀ ਅਸਲ ਆਮਦਨ ₹{actualRevenue} ਅਤੇ ਬ੍ਰੇਕ-ਈਵਨ ਆਮਦਨ ₹{breakEvenRevenue} ਹੈ।"
           }
         ],
-        "prompt": "ਸੁਰੱਖਿਆ ਮਾਰਜਿਨ ਰੁਪਏ ਵਿੱਚ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਰੁਪਇਆਂ ਵਿੱਚ ਸੁਰੱਖਿਆ-ਮਾਰਜਿਨ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਸੁਰੱਖਿਆ ਅੰਤਰ ਅਸਲ ਵਿਕਰੀ ਅਤੇ ਬ੍ਰੇਕ-ਈਵਨ ਵਿਕਰੀ ਵਿਚਕਾਰਲੀ ਵਾਧੂ ਰਕਮ ਹੈ।",
@@ -919,10 +919,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਅਸਲ ਆਮਦਨ ₹{actualRevenue} ਅਤੇ ਬ੍ਰੇਕ-ਈਵਨ ਆਮਦਨ ₹{breakEvenRevenue} ਹੈ।"
+            "content": "ਇੱਕ ਕਾਰੋਬਾਰ ਦੀ ਅਸਲ ਆਮਦਨ ₹{actualRevenue} ਅਤੇ ਬ੍ਰੇਕ-ਈਵਨ ਆਮਦਨ ₹{breakEvenRevenue} ਹੈ।"
           }
         ],
-        "prompt": "ਅਸਲ ਆਮਦਨ 'ਤੇ ਸੁਰੱਖਿਆ ਮਾਰਜਿਨ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਅਸਲ ਆਮਦਨ ਦੇ ਪ੍ਰਤੀਸ਼ਤ ਵਜੋਂ ਸੁਰੱਖਿਆ-ਮਾਰਜਿਨ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਇਸ ਪ੍ਰਸ਼ਨ ਵਿੱਚ ਸਹੀ ਆਧਾਰ ਚੁਣਨਾ ਸਭ ਤੋਂ ਮਹੱਤਵਪੂਰਨ ਹੈ।",
@@ -951,10 +951,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਕਈ ਵਪਾਰਕ ਲੈਣ-ਦੇਣਾਂ ਦੀ ਕੁੱਲ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ₹{totalCost} ਹੈ। ਪਹਿਲੀਆਂ ਪ੍ਰਾਪਤੀਆਂ {priorRecoveries} ਹਨ।"
+            "content": "ਇੱਕ ਵਪਾਰੀ ਕਈ ਵਸਤਾਂ ਵੇਚਦਾ ਹੈ, ਜਿਨ੍ਹਾਂ ਦੀ ਕੁੱਲ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ₹{totalCost} ਹੈ। ਹੁਣ ਤੱਕ ਦੀ ਵਿਕਰੀ ਤੋਂ {priorRecoveries} ਵਸੂਲ ਹੋ ਚੁੱਕੇ ਹਨ।"
           }
         ],
-        "prompt": "ਕੁੱਲ {targetRatePercent}% {targetDirection} ਲਈ ਲੋੜੀਂਦੀ ਅੰਤਿਮ ਪ੍ਰਾਪਤੀ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਕੁੱਲ ਨਤੀਜਾ {targetRatePercent}% {targetDirection} ਰੱਖਣ ਲਈ ਅੰਤਿਮ ਵਸੂਲੀ ਕਿੰਨੀ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ?"
       },
       "explanation": {
         "opening": "ਗਣਨਾ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਵਪਾਰਕ ਸਥਿਤੀ ਨੂੰ ਢੰਗ ਨਾਲ ਲਗਾ ਲਵੋ।",
@@ -986,10 +986,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਇੱਕ ਵਪਾਰੀ ਆਪਣੀ ਪੂੰਜੀ ਦਾ {lossPercent}% ਗੁਆ ਲੈਂਦਾ ਹੈ।"
+            "content": "ਇੱਕ ਵਪਾਰੀ ਦੀ ਪੂੰਜੀ ਦਾ {lossPercent}% ਡੁੱਬ ਜਾਂਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਮੂਲ ਪੂੰਜੀ ਮੁੜ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਬਾਕੀ ਪੂੰਜੀ 'ਤੇ ਕਿੰਨਾ ਪ੍ਰਤੀਸ਼ਤ ਲਾਭ ਲੋੜੀਂਦਾ ਹੈ?"
+        "prompt": "ਮੂਲ ਪੂੰਜੀ ਵਾਪਸ ਪਾਉਣ ਲਈ ਬਚੀ ਹੋਈ ਪੂੰਜੀ 'ਤੇ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਮੁਨਾਫ਼ੇ ਦੀ ਲੋੜ ਹੈ?"
       },
       "explanation": {
         "opening": "ਸਿਰਫ਼ ਫਾਰਮੂਲਾ ਲਗਾਉਣ ਦੀ ਬਜਾਇ ਅਰਥ ਸਮਝ ਕੇ ਹੱਲ ਕਰਨਾ ਜ਼ਿਆਦਾ ਸੁਰੱਖਿਅਤ ਹੈ।",
@@ -1018,10 +1018,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਉਤਪਾਦਨ ਬੈਚ ਦੀ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ₹{effectiveCost} ਹੈ ਅਤੇ ਇਸਨੂੰ ₹{grossSellingPrice} ਵਿੱਚ ਵੇਚਿਆ ਜਾਂਦਾ ਹੈ। ਵਿਕਰੀ ਮੁੱਲ ਵਿੱਚੋਂ {commissionPercent}% ਕਮਿਸ਼ਨ ਕੱਟਿਆ ਜਾਂਦਾ ਹੈ।"
+            "content": "ਇੱਕ ਉਤਪਾਦ ਦੀ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ₹{effectiveCost} ਹੈ ਅਤੇ ਉਹ ਆਨਲਾਈਨ ₹{grossSellingPrice} ਵਿੱਚ ਵਿਕਦਾ ਹੈ। ਮਾਰਕੀਟਪਲੇਸ ਕੁੱਲ ਵਿਕਰੀ ਮੁੱਲ ਦਾ {commissionPercent}% ਕੱਟ ਲੈਂਦਾ ਹੈ।"
           }
         ],
-        "prompt": "ਲਾਭ ਜਾਂ ਹਾਨੀ ਰਕਮ ਅਤੇ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਮੁਨਾਫ਼ੇ ਜਾਂ ਘਾਟੇ ਦੀ ਰਕਮ ਅਤੇ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਆਓ ਪ੍ਰਸ਼ਨ ਨੂੰ ਛੋਟੇ ਅਤੇ ਸਪਸ਼ਟ ਪੜਾਅਵਾਂ ਵਿੱਚ ਹੱਲ ਕਰੀਏ।",
@@ -1053,10 +1053,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਮਸ਼ੀਨ ਦੀ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ₹{effectiveCost} ਹੈ। ਸਕਲ ਵਿਕਰੀ ਮੁੱਲ ਵਿੱਚੋਂ {commissionPercent}% ਕਮਿਸ਼ਨ ਕੱਟਿਆ ਜਾਵੇਗਾ।"
+            "content": "ਇੱਕ ਵਸਤੂ ਦੀ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ₹{effectiveCost} ਹੈ। ਨਿਲਾਮੀ ਪਲੇਟਫ਼ਾਰਮ ਕੁੱਲ ਵਿਕਰੀ ਮੁੱਲ ਦਾ {commissionPercent}% ਕੱਟ ਲਵੇਗਾ।"
           }
         ],
-        "prompt": "ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ {targetRatePercent}% {targetDirection} ਲਈ ਲੋੜੀਂਦਾ ਸਕਲ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ {targetRatePercent}% {targetDirection} ਲਈ ਕੁੱਲ ਵਿਕਰੀ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਪਹਿਲਾਂ ਸਮਝੀਏ ਕਿ ਦਿੱਤੇ ਅੰਕੜਿਆਂ ਵਿਚਕਾਰ ਸੰਬੰਧ ਕੀ ਹੈ।",
@@ -1089,17 +1089,21 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਨਿਰਮਾਣ ਟੇਬਲ ਵਿੱਚ ਸਮੱਗਰੀ, ਮਜ਼ਦੂਰੀ, ਓਵਰਹੈੱਡ ਅਤੇ ਪੈਕਿੰਗ ਲਾਗਤ ਦਿੱਤੀ ਹੈ। ਉਤਪਾਦਨ {outputQuantity} ਇਕਾਈਆਂ ਅਤੇ ਸਕ੍ਰੈਪ ਪ੍ਰਾਪਤੀ ₹{scrapRecovery} ਹੈ।"
+            "content": "ਇੱਕ ਉਤਪਾਦਨ ਪ੍ਰਬੰਧਕ ਬੈਚ ਦੀ ਲਾਗਤ ਹੇਠਾਂ ਸਾਰਣੀ ਵਿੱਚ ਦਰਜ ਕਰਦਾ ਹੈ।"
           },
           {
             "type": "table",
-            "caption": "ਦਿੱਤੇ ਗਏ ਵਪਾਰਕ ਅੰਕੜੇ",
+            "caption": "ਉਤਪਾਦਨ ਲਾਗਤ-ਪੱਤਰ",
             "columns": [
-              "ਸਮੂਹ/ਵਿਕਲਪ",
-              "ਮਾਤਰਾ ਜਾਂ ਮੁੱਲ",
-              "ਵਿਕਰੀ ਦੀ ਸ਼ਰਤ"
+              "ਲਾਗਤ ਮੱਦ",
+              "ਰਕਮ ਜਾਂ ਦਰ",
+              "ਗਣਨਾ ਦਾ ਆਧਾਰ"
             ],
             "rowSource": "manufacturingTable"
+          },
+          {
+            "type": "paragraph",
+            "content": "ਬੈਚ ਤੋਂ {outputQuantity} ਇਕਾਈਆਂ ਬਣਦੀਆਂ ਹਨ ਅਤੇ ਸਕ੍ਰੈਪ ₹{scrapRecovery} ਵਿੱਚ ਵਿਕਦਾ ਹੈ।"
           }
         ],
         "prompt": "ਪ੍ਰਤੀ ਇਕਾਈ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਪਤਾ ਕਰੋ।"
@@ -1133,16 +1137,19 @@
         "contextFamily": "pa:PNL-CP-006:183:ਬ੍ਰੇਕ-ਈਵਨ ਵਿਸ਼ਲੇਸ਼ਣ",
         "blocks": [
           {
-            "type": "paragraph",
-            "content": "ਬ੍ਰੇਕ-ਈਵਨ ਕੇਸਲੈਟ ਪੜ੍ਹੋ।"
+            "type": "caselet",
+            "title": "ਉਤਪਾਦ-ਮਿਸ਼ਰਣ ਦੀ ਯੋਜਨਾ",
+            "paragraphs": [
+              "ਕਾਰੋਬਾਰ ਆਪਣੇ ਉਤਪਾਦ ਸਿਰਫ਼ ਨਿਸ਼ਚਿਤ ਬੰਡਲਾਂ ਵਿੱਚ ਵੇਚਦਾ ਹੈ।",
+              "ਹਰ ਇਕਾਈ ਆਪਣੇ ਵਿਕਰੀ ਮੁੱਲ ਵਿੱਚੋਂ ਬਦਲਦੀ ਲਾਗਤ ਘਟਾ ਕੇ ਬਚੀ ਰਕਮ ਸਾਂਝੀ ਸਥਿਰ ਲਾਗਤ ਵਿੱਚ ਯੋਗਦਾਨ ਵਜੋਂ ਪਾਉਂਦੀ ਹੈ।"
+            ]
           },
           {
-            "type": "caselet",
-            "title": "ਵਪਾਰਕ ਕੇਸਲੈਟ",
-            "paragraphSource": "caseletData"
+            "type": "paragraph",
+            "content": "ਸਥਿਰ ਲਾਗਤ ₹{fixedCost} ਹੈ ਅਤੇ ਉਤਪਾਦ ਇਸ ਨਿਸ਼ਚਿਤ ਮਿਸ਼ਰਣ ਵਿੱਚ ਵਿਕਦੇ ਹਨ: {productMix}।"
           }
         ],
-        "prompt": "ਸਥਿਰ ਲਾਗਤ ₹{fixedCost} ਅਤੇ ਉਤਪਾਦ ਮਿਸ਼ਰਣ {productMix} ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਬ੍ਰੇਕ-ਈਵਨ ਲਈ ਘੱਟੋ-ਘੱਟ ਪੂਰੇ ਬੰਡਲ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਬ੍ਰੇਕ-ਈਵਨ ਲਈ ਘੱਟੋ-ਘੱਟ ਕਿੰਨੇ ਪੂਰੇ ਬੰਡਲ ਚਾਹੀਦੇ ਹਨ?"
       },
       "explanation": {
         "opening": "ਗਣਨਾ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਵਪਾਰਕ ਸਥਿਤੀ ਨੂੰ ਢੰਗ ਨਾਲ ਲਗਾ ਲਵੋ।",
@@ -1173,15 +1180,20 @@
         "contextFamily": "pa:PNL-CP-006:184:ਲਾਗਤ ਵਸੂਲੀ",
         "blocks": [
           {
+            "type": "paragraph",
+            "content": "ਇੱਕ ਵਪਾਰੀ ਦੀ ਪੂੰਜੀ ਵਿੱਚ {lossPercent}% ਘਾਟਾ ਪੈਂਦਾ ਹੈ।"
+          },
+          {
             "type": "statements",
-            "lead": "ਹੇਠਾਂ ਦਿੱਤੇ ਕਥਨਾਂ ਬਾਰੇ ਵਿਚਾਰ ਕਰੋ:",
+            "lead": "ਪੂੰਜੀ ਦੀ ਵਸੂਲੀ ਬਾਰੇ ਹੇਠਾਂ ਦਿੱਤੇ ਕਥਨਾਂ 'ਤੇ ਵਿਚਾਰ ਕਰੋ:",
             "statements": [
-              "ਪਹਿਲਾ ਕਥਨ ਮੰਗੀ ਰਕਮ ਨੂੰ ਇਕੱਲਾ ਨਿਰਧਾਰਤ ਕਰਦਾ ਹੈ।",
-              "ਸਾਰੇ ਲੋੜੀਂਦੇ ਸੁਤੰਤਰ ਸੰਬੰਧ ਜਾਂਚਣੇ ਜ਼ਰੂਰੀ ਹਨ।"
+              "ਉਹੀ ਪ੍ਰਤੀਸ਼ਤ ਮੁਨਾਫ਼ਾ ਹਮੇਸ਼ਾ ਮੂਲ ਪੂੰਜੀ ਵਾਪਸ ਲੈ ਆਉਂਦਾ ਹੈ।",
+              "ਲੋੜੀਂਦਾ ਮੁਨਾਫ਼ਾ ਘਟੀ ਹੋਈ ਬਚੀ ਪੂੰਜੀ 'ਤੇ ਮਾਪਿਆ ਜਾਂਦਾ ਹੈ।",
+              "ਲੋੜੀਂਦਾ ਵਸੂਲੀ ਪ੍ਰਤੀਸ਼ਤ, ਘਾਟੇ ਦੇ ਪ੍ਰਤੀਸ਼ਤ ਨੂੰ 100 ਨਾਲ ਭਾਗ ਕਰਨ 'ਤੇ ਮਿਲਦਾ ਹੈ।"
             ]
           }
         ],
-        "prompt": "ਪੂੰਜੀ ਵਿੱਚ {lossPercent}% ਹਾਨੀ ਤੋਂ ਬਾਅਦ ਮੂਲ ਰਕਮ ਵਾਪਸ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਬਾਕੀ ਪੂੰਜੀ 'ਤੇ ਲੋੜੀਂਦੇ ਲਾਭ ਪ੍ਰਤੀਸ਼ਤ ਬਾਰੇ ਸਹੀ ਕਥਨ ਚੁਣੋ।"
+        "prompt": "ਸਹੀ ਕਥਨ ਚੁਣੋ।"
       },
       "explanation": {
         "opening": "ਸਿਰਫ਼ ਫਾਰਮੂਲਾ ਲਗਾਉਣ ਦੀ ਬਜਾਇ ਅਰਥ ਸਮਝ ਕੇ ਹੱਲ ਕਰਨਾ ਜ਼ਿਆਦਾ ਸੁਰੱਖਿਅਤ ਹੈ।",
@@ -1209,14 +1221,14 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ਖਰੀਦ ਮੁੱਲ {purchasePriceExpression}, ਸਮਤਲ ਖਰਚ {flatExpenseExpression} ਅਤੇ ਪ੍ਰਭਾਵੀ ਲਾਗਤ {effectiveCostExpression} ਹੈ।"
+            "content": "ਖਰੀਦ ਮੁੱਲ {purchasePriceExpression}, ਨਿਸ਼ਚਿਤ ਖਰਚ {flatExpenseExpression}, ਜਦਕਿ ਪ੍ਰਭਾਵੀ ਲਾਗਤ {effectiveCostExpression} ਹੈ (x ਰੁਪਇਆਂ ਦੀ ਕੋਈ ਧਨਾਤਮਕ ਸੰਖਿਆ ਹੈ)। ਓਵਰਹੈੱਡ {overheadBase} 'ਤੇ ਲਾਇਆ ਜਾਂਦਾ ਹੈ।"
           },
           {
             "type": "equation",
             "latex": "E=C+F+rB"
           }
         ],
-        "prompt": "ਜੇ ਓਵਰਹੈੱਡ {overheadBase} 'ਤੇ ਲੱਗਦਾ ਹੈ, ਤਾਂ ਓਵਰਹੈੱਡ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+        "prompt": "ਓਵਰਹੈੱਡ ਪ੍ਰਤੀਸ਼ਤ ਬੀਜਗਣਿਤ ਰੂਪ ਵਿੱਚ ਪਤਾ ਕਰੋ।"
       },
       "explanation": {
         "opening": "ਆਓ ਪ੍ਰਸ਼ਨ ਨੂੰ ਛੋਟੇ ਅਤੇ ਸਪਸ਼ਟ ਪੜਾਅਵਾਂ ਵਿੱਚ ਹੱਲ ਕਰੀਏ।",
@@ -1247,12 +1259,8 @@
         "contextFamily": "pa:PNL-CP-006:186:ਕਾਰੋਬਾਰੀ ਲਾਗਤ ਯੋਜਨਾ",
         "blocks": [
           {
-            "type": "paragraph",
-            "content": "ਬ੍ਰੇਕ-ਈਵਨ ਮਾਤਰਾ ਪਤਾ ਕਰਨ ਲਈ ਕਥਨ I: {statementOne} ਅਤੇ ਕਥਨ II: {statementTwo} 'ਤੇ ਵਿਚਾਰ ਕਰੋ।"
-          },
-          {
             "type": "data_sufficiency",
-            "question": "ਕੀ ਮੰਗੀ ਗਈ ਰਕਮ ਜਾਂ ਦਰ ਨੂੰ ਪੱਕੇ ਤੌਰ 'ਤੇ ਕੱਢਿਆ ਜਾ ਸਕਦਾ ਹੈ?",
+            "question": "ਇੱਕ ਕਾਰੋਬਾਰ ਦੀ ਬ੍ਰੇਕ-ਈਵਨ ਮਾਤਰਾ ਪਤਾ ਕਰਨੀ ਹੈ।",
             "statements": [
               "{statementOne}",
               "{statementTwo}"
@@ -1260,7 +1268,7 @@
             "answerScheme": "STANDARD_TWO_STATEMENT"
           }
         ],
-        "prompt": "ਦੱਸੋ ਕਿ ਕੋਈ ਇੱਕ ਕਥਨ ਜਾਂ ਦੋਵੇਂ ਮਿਲ ਕੇ ਕਾਫ਼ੀ ਹਨ।"
+        "prompt": "ਦੱਸੋ ਕਿ ਕੋਈ ਇੱਕ ਕਥਨ ਇਕੱਲਾ ਜਾਂ ਦੋਵੇਂ ਕਥਨ ਮਿਲ ਕੇ ਕਾਫ਼ੀ ਹਨ।"
       },
       "explanation": {
         "opening": "ਪਹਿਲਾਂ ਸਮਝੀਏ ਕਿ ਦਿੱਤੇ ਅੰਕੜਿਆਂ ਵਿਚਕਾਰ ਸੰਬੰਧ ਕੀ ਹੈ।",

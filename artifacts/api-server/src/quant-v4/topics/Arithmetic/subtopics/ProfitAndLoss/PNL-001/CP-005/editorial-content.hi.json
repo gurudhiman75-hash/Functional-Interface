@@ -11,10 +11,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "एक विक्रेता {trueQuantity} इकाइयों का क्रय मूल्य ₹{costPricePerTrueQuantity} बताकर लागत मूल्य पर बेचने का दावा करता है, पर केवल {deliveredQuantity} इकाइयाँ देता है।"
+            "content": "एक अनाज व्यापारी कहता है कि वह गेहूँ लागत मूल्य पर बेचता है और {trueQuantity} किलो के ₹{costPricePerTrueQuantity} लेता है, पर उसके झूठे बाट से उस राशि में केवल {deliveredQuantity} किलो गेहूँ मिलता है।"
           }
         ],
-        "prompt": "वास्तविक लाभ प्रतिशत ज्ञात कीजिए।"
+        "prompt": "उसका वास्तविक लाभ प्रतिशत ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "पहले यह समझते हैं कि दिए गए आंकड़ों के बीच संबंध क्या है।",
@@ -44,10 +44,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "{trueQuantity} इकाइयों की वास्तविक लागत ₹{costPricePerTrueQuantity} है। विक्रेता ₹{quotedSellingPricePerNominalQuantity} लेता है, पर केवल {deliveredQuantity} इकाइयाँ देता है।"
+            "content": "एक दुकानदार चावल ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो के भाव से खरीदता है। वह ग्राहक से {trueQuantity} किलो के नाम पर ₹{quotedSellingPricePerNominalQuantity} लेता है, पर वास्तव में केवल {deliveredQuantity} किलो देता है।"
           }
         ],
-        "prompt": "वास्तविक लाभ या हानि राशि और प्रतिशत ज्ञात कीजिए।"
+        "prompt": "उसका वास्तविक लाभ या हानि रुपयों में और प्रतिशत में ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "इस प्रश्न में सही आधार चुनना सबसे महत्वपूर्ण है।",
@@ -82,10 +82,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "₹{costPricePerTrueQuantity} प्रति {trueQuantity} इकाइयों की फलों की पेटियाँ पर विक्रेता {declaredRatePercent}% {declaredDirection} घोषित करता है, पर {deliveredQuantity} इकाइयाँ देता है।"
+            "content": "एक फल विक्रेता केले ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो के भाव से खरीदता है और उन पर {declaredRatePercent}% {declaredDirection} का दावा करता है, पर जितने {trueQuantity} किलो का दाम लेता है उसके बदले केवल {deliveredQuantity} किलो देता है।"
           }
         ],
-        "prompt": "वास्तविक लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+        "prompt": "उसका वास्तविक लाभ या हानि प्रतिशत ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "गणना शुरू करने से पहले व्यापारिक स्थिति को व्यवस्थित कर लेते हैं।",
@@ -120,10 +120,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "पैक किए सामान की लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} इकाइयाँ है। विक्रेता {declaredRatePercent}% {declaredDirection} घोषित करके केवल {deliveredQuantity} इकाइयाँ देता है।"
+            "content": "एक दूध विक्रेता दूध ₹{costPricePerTrueQuantity} प्रति {trueQuantity} लीटर के भाव से खरीदता है। वह {declaredRatePercent}% {declaredDirection} बताता है, पर जितने {trueQuantity} लीटर का बिल बनाता है उसके बदले केवल {deliveredQuantity} लीटर नापकर देता है।"
           }
         ],
-        "prompt": "वास्तविक प्रतिशत लाभ या हानि ज्ञात कीजिए।"
+        "prompt": "उसका वास्तविक लाभ या हानि प्रतिशत ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "इसे सीधे सूत्र लगाने के बजाय अर्थ समझकर हल करना अधिक सुरक्षित है।",
@@ -156,10 +156,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "थोक किराना की लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} इकाइयाँ है और बिल ₹{quotedSellingPricePerNominalQuantity} बनाया जाता है।"
+            "content": "एक विक्रेता खाद ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो के भाव से खरीदता है और हर बोरी का बिल ₹{quotedSellingPricePerNominalQuantity} बनाता है, जबकि बोरी में {trueQuantity} किलो होना चाहिए।"
           }
         ],
-        "prompt": "वास्तविक {targetRatePercent}% {targetDirection} के लिए कितनी मात्रा देनी चाहिए?"
+        "prompt": "वास्तविक {targetRatePercent}% {targetDirection} पाने के लिए हर बोरी में वास्तव में कितने किलो खाद होनी चाहिए?"
       },
       "explanation": {
         "opening": "आइए प्रश्न को छोटे और स्पष्ट चरणों में हल करें।",
@@ -189,10 +189,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "{trueQuantity} इकाइयों की लागत ₹{costPricePerTrueQuantity} है।"
+            "content": "एक हार्डवेयर दुकान पेंच ₹{costPricePerTrueQuantity} प्रति {trueQuantity} नग के भाव से खरीदती है। हर पैकेट {trueQuantity} नग का बताकर बेचा जाता है, पर उसमें केवल {deliveredQuantity} नग होते हैं।"
           }
         ],
-        "prompt": "यदि केवल {deliveredQuantity} इकाइयाँ दी जाएँ, तो वास्तविक {targetRatePercent}% {targetDirection} के लिए कितना मूल्य लेना चाहिए?"
+        "prompt": "वास्तविक {targetRatePercent}% {targetDirection} पाने के लिए हर पैकेट किस मूल्य पर बेचना चाहिए?"
       },
       "explanation": {
         "opening": "पहले यह समझते हैं कि दिए गए आंकड़ों के बीच संबंध क्या है।",
@@ -222,10 +222,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "एक व्यापारी नाममात्र {nominalQuantity} इकाइयों के लिए ₹{purchasePricePerNominalQuantity} देता है, पर उसे {receivedQuantity} इकाइयाँ मिलती हैं। वह ₹{sellingPricePerNominalQuantity} लेकर केवल {deliveredQuantity} इकाइयाँ देता है।"
+            "content": "एक चीनी व्यापारी {nominalQuantity} किलो के ₹{purchasePricePerNominalQuantity} देता है, पर उसे वास्तव में {receivedQuantity} किलो मिलती है। फिर वह इसे {nominalQuantity} किलो के लॉट बनाकर ₹{sellingPricePerNominalQuantity} प्रति लॉट बेचता है, पर हर लॉट में केवल {deliveredQuantity} किलो देता है।"
           }
         ],
-        "prompt": "वास्तविक लाभ प्रतिशत ज्ञात कीजिए।"
+        "prompt": "उसका वास्तविक लाभ प्रतिशत ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "इस प्रश्न में सही आधार चुनना सबसे महत्वपूर्ण है।",
@@ -260,10 +260,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "एक विक्रेता नाममात्र {nominalQuantity} इकाइयाँ ₹{purchasePricePerNominalQuantity} में खरीदकर {receivedQuantity} इकाइयाँ प्राप्त करता है। वह नाममात्र मात्रा ₹{sellingPricePerNominalQuantity} में बेचते समय {deliveredQuantity} इकाइयाँ देता है।"
+            "content": "एक विक्रेता {nominalQuantity} लीटर दूध के ₹{purchasePricePerNominalQuantity} देता है, पर उसे {receivedQuantity} लीटर मिलता है। वह इसे {nominalQuantity} लीटर के लॉट में ₹{sellingPricePerNominalQuantity} प्रति लॉट बेचता है, पर हर लॉट में केवल {deliveredQuantity} लीटर देता है।"
           }
         ],
-        "prompt": "वास्तविक लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+        "prompt": "उसका वास्तविक लाभ या हानि प्रतिशत ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "गणना शुरू करने से पहले व्यापारिक स्थिति को व्यवस्थित कर लेते हैं।",
@@ -295,10 +295,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "फलों की पेटियाँ की लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} इकाइयाँ है। विक्रेता {markupPercent}% अधिक अंकित करता है, {discountPercent}% छूट देता है और केवल {deliveredQuantity} इकाइयाँ देता है।"
+            "content": "एक दुकानदार आटा ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो के भाव से खरीदता है। वह उस पर लागत से {markupPercent}% अधिक मूल्य अंकित करता है और {discountPercent}% छूट देता है, पर जितने {trueQuantity} किलो का बिल बनाता है उसके बदले केवल {deliveredQuantity} किलो देता है।"
           }
         ],
-        "prompt": "वास्तविक लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+        "prompt": "उसका वास्तविक लाभ या हानि प्रतिशत ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "इसे सीधे सूत्र लगाने के बजाय अर्थ समझकर हल करना अधिक सुरक्षित है।",
@@ -331,10 +331,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "पैक किए सामान की लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} इकाइयाँ है। विक्रेता {deliveredQuantity} इकाइयाँ देता और {discountPercent}% छूट देता है।"
+            "content": "एक विक्रेता चीनी ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो के भाव से खरीदता है। वह जितने {trueQuantity} किलो का बिल बनाता है उसके बदले केवल {deliveredQuantity} किलो देता है और अंकित मूल्य पर {discountPercent}% छूट देता है।"
           }
         ],
-        "prompt": "वास्तविक {targetRatePercent}% {targetDirection} के लिए कितना अंकन प्रतिशत चाहिए?"
+        "prompt": "वास्तविक {targetRatePercent}% {targetDirection} पाने के लिए उसे चीनी पर लागत से कितने प्रतिशत अधिक मूल्य अंकित करना चाहिए?"
       },
       "explanation": {
         "opening": "आइए प्रश्न को छोटे और स्पष्ट चरणों में हल करें।",
@@ -370,10 +370,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "थोक किराना की लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} इकाइयाँ है और इसे {markupPercent}% अधिक अंकित किया गया है।"
+            "content": "एक दुकानदार चावल ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो के भाव से खरीदकर लागत से {markupPercent}% अधिक मूल्य अंकित करता है। वह जितने {trueQuantity} किलो का बिल बनाता है उसके बदले केवल {deliveredQuantity} किलो देता है।"
           }
         ],
-        "prompt": "यदि केवल {deliveredQuantity} इकाइयाँ दी जाएँ, तो वास्तविक {targetRatePercent}% {targetDirection} के लिए कितनी छूट दी जाए?"
+        "prompt": "वास्तविक {targetRatePercent}% {targetDirection} पाने के लिए उसे अंकित मूल्य पर कितनी छूट देनी चाहिए?"
       },
       "explanation": {
         "opening": "पहले यह समझते हैं कि दिए गए आंकड़ों के बीच संबंध क्या है।",
@@ -409,10 +409,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "विक्रेता ₹{costPricePerTrueQuantity} प्रति {trueQuantity} इकाइयों की अनाज के मूल्य में {priceChangePercent}% {priceDirection} परिवर्तन करता है और {shortQuantityPercent}% कम मात्रा देता है।"
+            "content": "एक सीमेंट विक्रेता सीमेंट ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो के भाव से खरीदता है। वह भाव में {priceChangePercent}% ({priceDirection}) का बदलाव करता है और साथ ही बिल की तुलना में {shortQuantityPercent}% कम सीमेंट देता है।"
           }
         ],
-        "prompt": "वास्तविक लाभ प्रतिशत ज्ञात कीजिए।"
+        "prompt": "उसका वास्तविक लाभ प्रतिशत ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "इस प्रश्न में सही आधार चुनना सबसे महत्वपूर्ण है।",
@@ -444,10 +444,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "खाद्य तेल की लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} इकाइयाँ है। विक्रेता मूल्य में {priceChangePercent}% {priceDirection} परिवर्तन कर {shortQuantityPercent}% कम मात्रा देता है।"
+            "content": "एक विक्रेता पशु-आहार ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो के भाव से खरीदता है। वह भाव में {priceChangePercent}% ({priceDirection}) का बदलाव करता है और बिल की तुलना में {shortQuantityPercent}% कम आहार देता है।"
           }
         ],
-        "prompt": "वास्तविक लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+        "prompt": "उसका वास्तविक लाभ या हानि प्रतिशत ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "गणना शुरू करने से पहले व्यापारिक स्थिति को व्यवस्थित कर लेते हैं।",
@@ -480,10 +480,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ग्राहक {trueQuantity} इकाइयों का मूल्य देता है, पर केवल {deliveredQuantity} इकाइयाँ पाता है।"
+            "content": "एक ग्राहक {trueQuantity} किलो चीनी का मूल्य देता है, पर उसे केवल {deliveredQuantity} किलो मिलती है।"
           }
         ],
-        "prompt": "प्रति वास्तविक मात्रा प्रभावी मूल्य कितने प्रतिशत अधिक है?"
+        "prompt": "उसके द्वारा वास्तव में चुकाया गया प्रति किलो मूल्य उचित मूल्य से कितने प्रतिशत अधिक है?"
       },
       "explanation": {
         "opening": "इसे सीधे सूत्र लगाने के बजाय अर्थ समझकर हल करना अधिक सुरक्षित है।",
@@ -512,10 +512,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "विक्रेता {declaredRatePercent}% {declaredDirection} घोषित करता है, पर {trueQuantity} इकाइयों का मूल्य लेकर वास्तविक {actualRatePercent}% {actualDirection} चाहता है।"
+            "content": "एक विक्रेता चावल बेचकर {declaredRatePercent}% {declaredDirection} घोषित करता है। वह {trueQuantity} किलो का बिल बनाता है, पर चाहता है कि उसका वास्तविक परिणाम {actualRatePercent}% {actualDirection} रहे।"
           }
         ],
-        "prompt": "उसे कितनी मात्रा देनी चाहिए?"
+        "prompt": "हर {trueQuantity} किलो के बिल पर उसे वास्तव में कितने किलो चावल देना चाहिए?"
       },
       "explanation": {
         "opening": "आइए प्रश्न को छोटे और स्पष्ट चरणों में हल करें।",
@@ -547,10 +547,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "विक्रेता {trueQuantity} इकाइयों का मूल्य लेकर {deliveredQuantity} इकाइयाँ देता है और वास्तविक {actualRatePercent}% {actualDirection} कमाता है।"
+            "content": "एक विक्रेता {trueQuantity} किलो गेहूँ का बिल बनाकर केवल {deliveredQuantity} किलो देता है और इस तरह वास्तविक {actualRatePercent}% {actualDirection} कमाता है।"
           }
         ],
-        "prompt": "मूल्य सूची पर घोषित लाभ या हानि प्रतिशत ज्ञात कीजिए।"
+        "prompt": "उसने अपनी मूल्य-सूची पर कितना लाभ या हानि प्रतिशत घोषित किया था?"
       },
       "explanation": {
         "opening": "पहले यह समझते हैं कि दिए गए आंकड़ों के बीच संबंध क्या है।",
@@ -582,10 +582,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "विक्रेता {trueQuantity} इकाइयों के लिए ₹{quotedSellingPricePerNominalQuantity} लेता है, पर {deliveredQuantity} इकाइयाँ देता है और वास्तविक {actualRatePercent}% {actualDirection} होता है।"
+            "content": "एक विक्रेता {trueQuantity} किलो चावल के ₹{quotedSellingPricePerNominalQuantity} लेता है, पर केवल {deliveredQuantity} किलो देता है। इस तरह उसे वास्तविक {actualRatePercent}% {actualDirection} होता है।"
           }
         ],
-        "prompt": "प्रति {trueQuantity} इकाइयों का वास्तविक क्रय मूल्य ज्ञात कीजिए।"
+        "prompt": "उसका प्रति {trueQuantity} किलो वास्तविक क्रय मूल्य ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "इस प्रश्न में सही आधार चुनना सबसे महत्वपूर्ण है।",
@@ -614,10 +614,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "विक्रेता {trueQuantity} इकाइयों के लिए ₹{quotedSellingPricePerNominalQuantity} लेता है, {deliveredQuantity} इकाइयाँ देता है और ₹{actualAmount} का वास्तविक {actualDirection} होता है।"
+            "content": "एक विक्रेता {trueQuantity} किलो आटे के ₹{quotedSellingPricePerNominalQuantity} लेता है, पर केवल {deliveredQuantity} किलो देता है। इस बिक्री पर उसका वास्तविक {actualDirection} ₹{actualAmount} है।"
           }
         ],
-        "prompt": "प्रति {trueQuantity} इकाइयों का वास्तविक क्रय मूल्य ज्ञात कीजिए।"
+        "prompt": "उसका प्रति {trueQuantity} किलो वास्तविक क्रय मूल्य ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "गणना शुरू करने से पहले व्यापारिक स्थिति को व्यवस्थित कर लेते हैं।",
@@ -645,10 +645,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "व्यापारी ₹{purchasePricePerNominalQuantity} देकर {receivedQuantity} इकाइयाँ प्राप्त करता है। वह प्रति नाममात्र बिक्री ₹{sellingPricePerNominalQuantity} लेता है।"
+            "content": "एक दाल व्यापारी एक लॉट के ₹{purchasePricePerNominalQuantity} देता है, पर उसे 1000 किलो की जगह {receivedQuantity} किलो मिलती है। वह 1000 किलो के हर लॉट को ₹{sellingPricePerNominalQuantity} में बेचता है।"
           }
         ],
-        "prompt": "वास्तविक {targetRatePercent}% {targetDirection} के लिए हर बार कितनी मात्रा देनी चाहिए?"
+        "prompt": "वास्तविक {targetRatePercent}% {targetDirection} पाने के लिए उसे हर लॉट में कितने किलो देने चाहिए?"
       },
       "explanation": {
         "opening": "इसे सीधे सूत्र लगाने के बजाय अर्थ समझकर हल करना अधिक सुरक्षित है।",
@@ -680,10 +680,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "व्यापारी खरीद के लिए ₹{purchasePricePerNominalQuantity} देता है और बिक्री में ₹{sellingPricePerNominalQuantity} लेकर {deliveredQuantity} इकाइयाँ देता है।"
+            "content": "एक आटा व्यापारी एक खरीद-लॉट के ₹{purchasePricePerNominalQuantity} देता है, जो 1000 किलो का माना गया है। वह 1000 किलो के हर लॉट को ₹{sellingPricePerNominalQuantity} में बेचता है, पर हर लॉट में केवल {deliveredQuantity} किलो देता है।"
           }
         ],
-        "prompt": "वास्तविक {targetRatePercent}% {targetDirection} के लिए खरीद में कितनी मात्रा मिलनी चाहिए?"
+        "prompt": "वास्तविक {targetRatePercent}% {targetDirection} पाने के लिए खरीद-लॉट में वास्तव में कितने किलो आटा होना चाहिए?"
       },
       "explanation": {
         "opening": "आइए प्रश्न को छोटे और स्पष्ट चरणों में हल करें।",
@@ -715,10 +715,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "ग्राहक {trueQuantity} इकाइयों के लिए ₹{quotedSellingPricePerNominalQuantity} देता है, पर केवल {deliveredQuantity} इकाइयाँ पाता है।"
+            "content": "एक ग्राहक से {trueQuantity} किलो चीनी के ₹{quotedSellingPricePerNominalQuantity} लिए जाते हैं, पर उसे केवल {deliveredQuantity} किलो मिलती है।"
           }
         ],
-        "prompt": "प्रति वास्तविक {trueQuantity} इकाइयों का प्रभावी मूल्य ज्ञात कीजिए।"
+        "prompt": "पूरे {trueQuantity} किलो के लिए उसे वास्तव में कितना मूल्य चुकाना पड़ता है?"
       },
       "explanation": {
         "opening": "पहले यह समझते हैं कि दिए गए आंकड़ों के बीच संबंध क्या है।",
@@ -745,19 +745,15 @@
         "contextFamily": "hi:PNL-CP-005:142:कम तौल व्यापार",
         "blocks": [
           {
-            "type": "paragraph",
-            "content": "दो बेईमान बिक्री योजनाएँ {firstScheme} और {secondScheme} दी गई हैं।"
-          },
-          {
             "type": "caselet",
-            "title": "व्यावसायिक केसलेट",
+            "title": "दो दुकानदारों की योजनाएँ",
             "paragraphs": [
-              "व्यवसाय ने एक ही नीति के अंतर्गत खरीद, खर्च और बिक्री से जुड़े आंकड़े दर्ज किए।",
-              "नीचे दिए गए मूल्यों और दरों का उपयोग करके मांगा गया परिणाम निकालिए।"
+              "योजना A: {firstScheme}",
+              "योजना B: {secondScheme}"
             ]
           }
         ],
-        "prompt": "अधिक लाभ प्रतिशत वाली योजना तथा दोनों के बीच अंतर ज्ञात कीजिए।"
+        "prompt": "किस योजना में लाभ प्रतिशत अधिक है, और दोनों के लाभ प्रतिशत में कितने अंक का अंतर है?"
       },
       "explanation": {
         "opening": "इस प्रश्न में सही आधार चुनना सबसे महत्वपूर्ण है।",
@@ -789,10 +785,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "{trueQuantity} थोक किरानाओं की लागत ₹{costPricePerTrueQuantity} है। विक्रेता {trueQuantity} थोक किरानाओं के लिए ₹{quotedSellingPricePerNominalQuantity} लेता है, पर केवल {deliveredQuantity} थोक किरानाएँ देता है।"
+            "content": "एक दुकान नमक के {trueQuantity} पैकेट ₹{costPricePerTrueQuantity} में खरीदती है। वह {trueQuantity} पैकेट के ₹{quotedSellingPricePerNominalQuantity} लेती है, पर केवल {deliveredQuantity} पैकेट देती है।"
           }
         ],
-        "prompt": "वास्तविक लाभ प्रतिशत ज्ञात कीजिए।"
+        "prompt": "उसका वास्तविक लाभ प्रतिशत ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "गणना शुरू करने से पहले व्यापारिक स्थिति को व्यवस्थित कर लेते हैं।",
@@ -820,10 +816,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "कपड़ा विक्रेता {trueQuantity} सेंटीमीटर का मूल्य लेता है, पर उसका गलत मीटर केवल {deliveredQuantity} सेंटीमीटर मापता है।"
+            "content": "एक कपड़ा व्यापारी {trueQuantity} सेमी कपड़े का मूल्य लेता है, पर जिस छड़ को वह एक मीटर कहता है वह केवल {deliveredQuantity} सेमी लंबी है।"
           }
         ],
-        "prompt": "कम माप से हुई प्रतिशत अधिक वसूली ज्ञात कीजिए।"
+        "prompt": "छोटी छड़ से ग्राहक से कितने प्रतिशत अधिक वसूली होती है?"
       },
       "explanation": {
         "opening": "इसे सीधे सूत्र लगाने के बजाय अर्थ समझकर हल करना अधिक सुरक्षित है।",
@@ -852,20 +848,20 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "तालिका में दो मूल्य-मात्रा योजनाएँ {firstScheme} और {secondScheme} दी गई हैं।"
+            "content": "दो दुकानदारों की बिक्री योजनाएँ तालिका में दी गई हैं।"
           },
           {
             "type": "table",
-            "caption": "दिए गए व्यावसायिक आंकड़े",
+            "caption": "बिक्री योजनाएँ",
             "columns": [
-              "समूह/विकल्प",
-              "मात्रा या मूल्य",
-              "बिक्री की शर्त"
+              "योजना",
+              "मूल्य की शर्त",
+              "मात्रा की शर्त"
             ],
             "rowSource": "schemeTable"
           }
         ],
-        "prompt": "अधिक लाभदायक योजना और लाभ प्रतिशतों का अंतर ज्ञात कीजिए।"
+        "prompt": "अधिक लाभदायक योजना पहचानिए और दोनों के वास्तविक लाभ प्रतिशत का अंतर ज्ञात कीजिए।"
       },
       "explanation": {
         "opening": "आइए प्रश्न को छोटे और स्पष्ट चरणों में हल करें।",
@@ -896,13 +892,16 @@
         "contextFamily": "hi:PNL-CP-005:146:खुदरा माप बिक्री",
         "blocks": [
           {
-            "type": "paragraph",
-            "content": "केसलेट के अनुसार कपड़ा की लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} इकाइयाँ है, अंकन {markupPercent}%, छूट {discountPercent}% और दी गई मात्रा {deliveredQuantity} इकाइयाँ है।"
+            "type": "caselet",
+            "title": "खुदरा मूल्य-निर्धारण का केसलेट",
+            "paragraphs": [
+              "खुदरा विक्रेता पहले भाव बदलता है और फिर दी जाने वाली मात्रा घटा देता है।",
+              "छूट अंकित मूल्य पर दी जाती है, जबकि वास्तविक लाभ दी गई मात्रा की लागत पर निकाला जाता है।"
+            ]
           },
           {
-            "type": "caselet",
-            "title": "व्यावसायिक केसलेट",
-            "paragraphSource": "caseletData"
+            "type": "paragraph",
+            "content": "माल की लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो है, उस पर {markupPercent}% अधिक मूल्य अंकित है, {discountPercent}% छूट दी जाती है और जितने {trueQuantity} किलो का बिल बनता है उसके बदले केवल {deliveredQuantity} किलो दिया जाता है।"
           }
         ],
         "prompt": "वास्तविक लाभ प्रतिशत ज्ञात कीजिए।"
@@ -937,18 +936,19 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "विक्रेता {trueQuantity} इकाइयों का मूल्य लेकर {deliveredQuantity} इकाइयाँ देता है।"
+            "content": "एक विक्रेता {trueQuantity} किलो का मूल्य लेता है, पर केवल {deliveredQuantity} किलो देता है।"
           },
           {
             "type": "statements",
-            "lead": "निम्न कथनों पर विचार कीजिए:",
+            "lead": "निम्नलिखित कथनों पर विचार कीजिए:",
             "statements": [
-              "लाभ घोषित मात्रा की लागत पर मापा जाना चाहिए।",
-              "वास्तविक लागत दी गई वास्तविक मात्रा पर आधारित होती है।"
+              "प्रतिशत कमी हमेशा प्रतिशत अधिक वसूली के बराबर होती है।",
+              "प्रभावी मूल्य-गुणक वास्तविक मात्रा को दी गई मात्रा से भाग देने पर मिलता है।",
+              "अधिक वसूली उचित प्रति-इकाई मूल्य पर नहीं, बल्कि चुकाई गई राशि के आधार पर मापनी चाहिए।"
             ]
           }
         ],
-        "prompt": "ग्राहक पर प्रभावी अधिक वसूली के बारे में सही कथन चुनिए।"
+        "prompt": "सही कथन चुनिए।"
       },
       "explanation": {
         "opening": "इस प्रश्न में सही आधार चुनना सबसे महत्वपूर्ण है।",
@@ -975,12 +975,8 @@
         "contextFamily": "hi:PNL-CP-005:148:मात्रा-आधारित बिक्री",
         "blocks": [
           {
-            "type": "paragraph",
-            "content": "नाममात्र {trueQuantity} इकाइयों की बिक्री पर वास्तविक {targetRatePercent}% लाभ के लिए गलत मात्रा ज्ञात करने हेतु कथन I: {statementOne} और कथन II: {statementTwo} पर विचार कीजिए।"
-          },
-          {
             "type": "data_sufficiency",
-            "question": "क्या मांगी गई राशि या दर को निश्चित रूप से ज्ञात किया जा सकता है?",
+            "question": "{trueQuantity} किलो के बिल वाली बिक्री पर वास्तविक {targetRatePercent}% लाभ के लिए वास्तव में कितने किलो माल देना होगा, यह ज्ञात करना है।",
             "statements": [
               "{statementOne}",
               "{statementTwo}"
@@ -988,7 +984,7 @@
             "answerScheme": "STANDARD_TWO_STATEMENT"
           }
         ],
-        "prompt": "बताइए कि कोई एक या दोनों कथन पर्याप्त हैं।"
+        "prompt": "बताइए कि कोई एक कथन अकेला या दोनों कथन मिलकर पर्याप्त हैं।"
       },
       "explanation": {
         "opening": "गणना शुरू करने से पहले व्यापारिक स्थिति को व्यवस्थित कर लेते हैं।",
@@ -1020,7 +1016,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "विक्रेता {trueQuantityExpression} इकाइयों का मूल्य लेकर {deliveredQuantityExpression} इकाइयाँ देता है और वास्तविक {actualRatePercent}% लाभ कमाता है।"
+            "content": "एक विक्रेता {trueQuantityExpression} किलो का मूल्य लेता है, {deliveredQuantityExpression} किलो देता है और वास्तविक {actualRatePercent}% लाभ कमाता है।"
           },
           {
             "type": "equation",

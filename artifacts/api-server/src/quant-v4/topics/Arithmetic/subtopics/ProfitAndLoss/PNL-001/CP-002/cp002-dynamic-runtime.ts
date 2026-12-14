@@ -150,6 +150,44 @@ const TRIPLE_DISCOUNTS = [
   [25, 10, 20],
 ] as const;
 
+/** Realistic price bands (rupees) per QL, matched to the items used in its stems. */
+const QL_PRICE_BANDS: Readonly<Record<string, readonly number[]>> = {
+  "PNL-QL-037": [1200, 1500, 1800, 2000, 2400, 3000, 3600],
+  "PNL-QL-038": [1500, 1800, 2000, 2500, 3000, 4000],
+  "PNL-QL-039": [4500, 6000, 7200, 9000, 12000],
+  "PNL-QL-040": [3000, 3600, 4000, 4500, 5000, 6000, 7200, 8000],
+  "PNL-QL-041": [2000, 2400, 3000, 3600, 4000, 4500, 5000, 6000],
+  "PNL-QL-042": [600, 800, 1000, 1200, 1500, 2000, 2400],
+  "PNL-QL-043": [3000, 3600, 4000, 4500, 5000, 6000, 7200, 8000],
+  "PNL-QL-044": [1500, 1800, 2000, 2500, 3000, 4000],
+  "PNL-QL-045": [2000, 2400, 3000, 3600, 4000, 4500, 5000, 6000],
+  "PNL-QL-046": [12000, 15000, 18000, 20000, 24000, 30000],
+  "PNL-QL-047": [1600, 2000, 2400, 3000, 4000],
+  "PNL-QL-048": [1500, 1800, 2000, 2500, 3000, 4000],
+  "PNL-QL-049": [4000, 5000, 6000, 7200, 8000, 9000, 10000],
+  "PNL-QL-050": [2000, 2400, 3000, 3600, 4000, 4500, 5000, 6000],
+  "PNL-QL-051": [1200, 1500, 1800, 2000, 2400, 3000, 3600],
+  "PNL-QL-052": [1200, 1500, 1800, 2000, 2400, 3000, 3600],
+  "PNL-QL-053": [3000, 3600, 4000, 4500, 5000, 6000, 7200, 8000],
+  "PNL-QL-054": [12000, 15000, 18000, 20000, 24000, 30000],
+  "PNL-QL-055": [4500, 6000, 7200, 9000, 12000],
+  "PNL-QL-056": [2400, 3000, 3600, 4000],
+  "PNL-QL-057": [1200, 1500, 1800, 2000, 2400, 3000, 3600],
+  "PNL-QL-058": [12000, 15000, 18000, 20000, 24000, 30000],
+  "PNL-QL-059": [1500, 1800, 2000, 2500, 3000, 4000],
+  "PNL-QL-060": [12000, 15000, 18000, 20000, 24000, 30000],
+  "PNL-QL-061": [12000, 15000, 18000, 20000, 24000, 30000],
+  "PNL-QL-062": [2000, 2400, 3000, 3600, 4000, 4500, 5000, 6000],
+  "PNL-QL-063": [2000, 2400, 3000, 3600, 4000, 4500, 5000, 6000],
+  "PNL-QL-064": [3000, 3600, 4000, 4500, 5000, 6000, 7200, 8000],
+  "PNL-QL-065": [3000, 3600, 4000, 4500, 5000, 6000, 7200, 8000],
+  "PNL-QL-066": [1600, 2000, 2400, 3000, 4000],
+  "PNL-QL-067": [2000, 2400, 3000, 3600, 4000, 4500, 5000, 6000],
+  "PNL-QL-068": [2000, 2400, 3000, 3600, 4000, 4500, 5000, 6000],
+  "PNL-QL-069": [4500, 6000, 7200, 9000, 12000],
+  "PNL-QL-070": [4000, 5000, 6000, 7200, 8000, 9000, 10000],
+};
+
 function rupees(value: number): Money {
   return moneyFromRupees(value);
 }
@@ -226,7 +264,9 @@ function generateCase(qlId: string, seed: string): GeneratedCase {
   const registry = taskRegistry.entries[qlId];
   if (!registry) throw new Error(`Unknown CP-002 QL: ${qlId}`);
   const random = createSeededRandom(`${seed}:${qlId}:parameters`);
-  const markedPrice = rupees(pickNumber(random, MARKED_PRICES));
+  const markedPrice = rupees(
+    pickNumber(random, QL_PRICE_BANDS[qlId] ?? MARKED_PRICES),
+  );
   const discountPercent = rate(pickNumber(random, DISCOUNT_RATES));
   const pair = pickSeeded(random, SUCCESSIVE_PAIRS);
   const firstDiscountPercent = rate(pair[0]);
@@ -424,7 +464,9 @@ function generateCase(qlId: string, seed: string): GeneratedCase {
     case "PNL-QL-047":
     case "PNL-QL-048":
     case "PNL-QL-066": {
-      const costPrice = rupees(pickNumber(random, COST_PRICES));
+      const costPrice = rupees(
+        pickNumber(random, QL_PRICE_BANDS[qlId] ?? COST_PRICES),
+      );
       const markupPercent = rate(pickNumber(random, MARKUP_RATES));
       const chosenDiscount = rate(pickNumber(random, DISCOUNT_RATES));
       return {
@@ -550,7 +592,7 @@ function generateCase(qlId: string, seed: string): GeneratedCase {
       const freeUnits = BigInt(units[1]);
       const totalUnits = Number(paidUnits + freeUnits);
       const unitMarkedPrice = rupees(
-        totalUnits * pickNumber(random, [80, 100, 120, 150, 200]),
+        totalUnits * pickNumber(random, [150, 200, 250, 300]),
       );
       return {
         qlId,
@@ -1159,6 +1201,176 @@ function numericDistractors(answer: DynamicAnswer): readonly string[] {
   return [];
 }
 
+
+const rupeeNumber = (money: Money): number => Number(money.paise) / 100;
+const rs = (value: number): string => `₹${Number(value.toFixed(2))}`;
+const pctText = (value: number): string => `${Number(value.toFixed(2))}%`;
+
+/**
+ * Wrong options built from the question's own numbers (the common slips a
+ * student makes), instead of fixed placeholder amounts.
+ */
+function computedTextDistractors(
+  qlId: string,
+  request: SolverRequest,
+  correct: string,
+): readonly string[] | null {
+  const r = request as any;
+  let candidates: string[] = [];
+  switch (qlId) {
+    case "PNL-QL-046": {
+      const marked = rupeeNumber(r.markedPrice);
+      const single = (marked * rationalToNumber(r.singleDiscountPercent)) / 100;
+      const [a, b] = (r.successiveDiscountPercents as Rational[]).map(rationalToNumber) as [number, number];
+      const successive = marked * (1 - ((1 - a / 100) * (1 - b / 100)));
+      const additive = (marked * (a + b)) / 100;
+      const diff = Math.abs(successive - single);
+      const diffAdd = Math.abs(additive - single);
+      const winner = successive > single ? "Successive-discount offer" : "Single-discount offer";
+      const loser = successive > single ? "Single-discount offer" : "Successive-discount offer";
+      candidates = [
+        `${loser} is better by ${rs(diff)}`,
+        `${winner} is better by ${rs(diffAdd)}`,
+        `${loser} is better by ${rs(diffAdd)}`,
+        `${winner} is better by ${rs(diff * 2)}`,
+      ];
+      break;
+    }
+    case "PNL-QL-047":
+    case "PNL-QL-066": {
+      const markup = rationalToNumber(r.markupPercent);
+      const discount = rationalToNumber(r.discountPercent);
+      const net = ((1 + markup / 100) * (1 - discount / 100) - 1) * 100;
+      const additive = markup - discount;
+      const flip = (value: number) =>
+        Math.abs(value) < 0.005
+          ? "No profit, no loss"
+          : value > 0
+            ? `${pctText(value)} profit`
+            : `${pctText(-value)} loss`;
+      candidates = [flip(additive), flip(-net), `${pctText(markup)} profit`, `${pctText(discount)} loss`, flip(net + 5), flip(net - 5)];
+      break;
+    }
+    case "PNL-QL-048": {
+      const cost = rupeeNumber(r.costPrice);
+      const markup = rationalToNumber(r.markupPercent);
+      const discount = rationalToNumber(r.discountPercent);
+      const net = cost * ((1 + markup / 100) * (1 - discount / 100) - 1);
+      const additive = (cost * (markup - discount)) / 100;
+      const flip = (value: number) =>
+        Math.abs(value) < 0.005
+          ? "No profit, no loss"
+          : value > 0
+            ? `Profit of ${rs(value)}`
+            : `Loss of ${rs(-value)}`;
+      candidates = [flip(-net), flip(additive), `Profit of ${rs((cost * markup) / 100)}`, `Loss of ${rs((cost * discount) / 100)}`, flip(net * 2)];
+      break;
+    }
+    case "PNL-QL-056": {
+      const marked = rupeeNumber(r.markedPrice);
+      const cashback = rupeeNumber(r.cashbackAmount);
+      const discountAmount = (marked * rationalToNumber(r.discountPercent)) / 100;
+      const diff = Math.abs(discountAmount - cashback);
+      const winner = discountAmount > cashback ? "Discount offer" : "Cashback offer";
+      const loser = discountAmount > cashback ? "Cashback offer" : "Discount offer";
+      candidates = [
+        `${loser} is better by ${rs(diff)}`,
+        `${winner} is better by ${rs(discountAmount)}`,
+        `${loser} is better by ${rs(discountAmount)}`,
+        `${winner} is better by ${rs(cashback)}`,
+      ];
+      break;
+    }
+    case "PNL-QL-058": {
+      const billed = rupeeNumber(r.billedPrice);
+      const coupon = rupeeNumber(r.couponAmount);
+      const eligible = billed >= rupeeNumber(r.minimumSpend);
+      candidates = eligible
+        ? [
+            `Coupon does not apply; effective price ${rs(billed)}`,
+            `Coupon applies; effective price ${rs(billed - 2 * coupon)}`,
+            `Coupon does not apply; effective price ${rs(billed - coupon)}`,
+            `Coupon applies; effective price ${rs(billed + coupon)}`,
+          ]
+        : [
+            `Coupon applies; effective price ${rs(billed - coupon)}`,
+            `Coupon applies; effective price ${rs(billed - 2 * coupon)}`,
+            `Coupon does not apply; effective price ${rs(billed - coupon)}`,
+            `Coupon does not apply; effective price ${rs(billed + coupon)}`,
+          ];
+      break;
+    }
+    case "PNL-QL-060": {
+      const billed = rupeeNumber(r.billedPrice);
+      const cap = rupeeNumber(r.cashbackCap);
+      const uncapped = (billed * rationalToNumber(r.cashbackPercent)) / 100;
+      const received = Math.min(uncapped, cap);
+      candidates = [
+        `Cashback ${rs(uncapped)}; effective cost ${rs(billed - uncapped)}`,
+        `Cashback ${rs(received)}; effective cost ${rs(billed + received)}`,
+        `Cashback ${rs(received)}; effective cost ${rs(billed)}`,
+        `Cashback ${rs(cap)}; effective cost ${rs(billed - cap)}`,
+        `Cashback ${rs(received / 2)}; effective cost ${rs(billed - received / 2)}`,
+      ];
+      break;
+    }
+    case "PNL-QL-061": {
+      const marked = rupeeNumber(r.markedPrice);
+      const cap = rupeeNumber(r.cashbackCap);
+      const percent = rationalToNumber(r.cashbackPercent);
+      const billed = (marked * (100 - rationalToNumber(r.discountPercent))) / 100;
+      const received = Math.min((marked * percent) / 100, cap);
+      const onBilled = Math.min((billed * percent) / 100, cap);
+      const uncapped = (marked * percent) / 100;
+      const line = (b: number, c: number, e: number) =>
+        `Billed price ${rs(b)}; cashback ${rs(c)}; effective cost ${rs(e)}`;
+      candidates = [
+        line(billed, onBilled, billed - onBilled),
+        line(billed, uncapped, billed - uncapped),
+        line(billed, received, marked - received),
+        line(marked, received, marked - received),
+      ];
+      break;
+    }
+    case "PNL-QL-064": {
+      const billed = rupeeNumber(r.markedPrice);
+      const coupon = rupeeNumber(r.couponAmount);
+      const eligible = billed >= rupeeNumber(r.minimumSpend);
+      const discountAmount = (billed * rationalToNumber(r.discountPercent)) / 100;
+      const gap = Math.abs(discountAmount - coupon);
+      const status = eligible ? "Coupon is eligible" : "Coupon is not eligible";
+      const other = eligible ? "Coupon is not eligible" : "Coupon is eligible";
+      const trueDiff = eligible ? gap : discountAmount;
+      const discountWins = !eligible || discountAmount > coupon;
+      const better = discountWins ? "discount offer" : "coupon offer";
+      const worse = discountWins ? "coupon offer" : "discount offer";
+      candidates = [
+        `${status}; ${worse} is better by ${rs(trueDiff)}`,
+        `${other}; discount offer is better by ${rs(discountAmount)}`,
+        `${status}; ${better} is better by ${rs(eligible ? discountAmount : coupon)}`,
+        `${other}; coupon offer is better by ${rs(gap)}`,
+        `${status}; ${worse} is better by ${rs(eligible ? discountAmount : coupon)}`,
+      ];
+      break;
+    }
+    case "PNL-QL-069": {
+      const coupon = rupeeNumber(r.couponAmount);
+      const gain = (coupon * rationalToNumber(r.discountPercent)) / 100;
+      candidates = [
+        `Coupon then discount is better by ${rs(gain)}`,
+        `Discount then coupon is better by ${rs(coupon)}`,
+        `Coupon then discount is better by ${rs(coupon)}`,
+        "Both orders give the same price",
+      ];
+      break;
+    }
+    default:
+      return null;
+  }
+  const unique = [...new Set(candidates.filter((item) => item !== correct))];
+  return unique.length >= 3 ? unique.slice(0, 3) : null;
+}
+
 function textDistractors(qlId: string, correct: string): readonly string[] {
   const pools: Record<string, readonly string[]> = {
     "PNL-QL-046": [
@@ -1241,6 +1453,7 @@ function buildOptions(
   qlId: string,
   seed: string,
   answer: DynamicAnswer,
+  request?: SolverRequest,
 ): Readonly<{
   options: readonly string[];
   correctIndex: number;
@@ -1249,7 +1462,8 @@ function buildOptions(
   const correct = formatAnswer(answer);
   const source =
     answer.kind === "TEXT"
-      ? textDistractors(qlId, correct)
+      ? ((request && computedTextDistractors(qlId, request, correct)) ||
+        textDistractors(qlId, correct))
       : numericDistractors(answer);
   const unique = [...new Set(source.filter((item) => item !== correct))];
   while (unique.length < 3) unique.push(`Alternative ${unique.length + 1}`);
@@ -1441,7 +1655,7 @@ export function runPnlCp002DynamicPipeline(input: PnlCp002DynamicInput = {}) {
   const recomputed = solve(generated.request);
   const answerValue = answerFor(qlId, result);
   const answer = formatAnswer(answerValue);
-  const optionSet = buildOptions(qlId, seed, answerValue);
+  const optionSet = buildOptions(qlId, seed, answerValue, generated.request);
   const editorial = editorialLibrary.entries[qlId];
   if (!editorial)
     throw new Error(`${qlId}: English editorial entry is missing.`);

@@ -106,7 +106,7 @@ const UNSOLD_PRESETS = [
   { total: 100n, sold: 60n, cost: 100, soldPrice: 120, remainingPrice: 110 },
   { total: 100n, sold: 50n, cost: 120, soldPrice: 150, remainingPrice: 96 },
   { total: 80n, sold: 40n, cost: 150, soldPrice: 180, remainingPrice: 135 },
-  { total: 120n, sold: 80n, cost: 100, soldPrice: 110, remainingPrice: 120 },
+  { total: 120n, sold: 80n, cost: 100, soldPrice: 110, remainingPrice: 110 },
 ] as const;
 
 const SPOILED_PRESETS = [
@@ -258,6 +258,25 @@ function soldRow(
     `${quantity} units`,
     `sold at ${cp003FormatMoney(unitSellingPrice)} each`,
   ];
+}
+
+
+function isCleanTarget(ratePercent: Rational): boolean {
+  // Exam-friendly target: a whole number or a half-point (e.g. 22 or 22.5), never 22.19.
+  return (ratePercent.numerator * 2n) % ratePercent.denominator === 0n;
+}
+
+function pickCleanSeeded<T>(
+  random: SeededRandom,
+  build: () => T,
+  targetOf: (value: T) => Rational,
+): T {
+  let last = build();
+  for (let attempt = 0; attempt < 200; attempt += 1) {
+    if (isCleanTarget(targetOf(last))) return last;
+    last = build();
+  }
+  return last;
 }
 
 function pickDirection(random: SeededRandom): RateDirection {
@@ -524,34 +543,41 @@ export function generatePnlCp003Case(
 
     case "PNL-QL-078":
     case "PNL-QL-091": {
-      const knownDirection = pickDirection(random);
-      const knownGroups = [
-        {
-          quantity: pickSeeded(random, QUANTITIES),
-          unitCostPrice: rupees(pickNumber(random, UNIT_COSTS)),
-          direction: knownDirection,
-          ratePercent: rational(pickNumber(random, [10, 20, 25] as const)),
-        },
-      ];
-      const unknownQuantity = pickSeeded(random, [10n, 20n, 40n] as const);
-      const unknownUnitCostPrice = rupees(pickNumber(random, UNIT_COSTS));
-      const unknownDirection = knownDirection;
-      const unknownRatePercent = rational(
-        pickNumber(random, [10, 20, 25] as const),
-      );
-      const complete = solveInventoryAdvanced({
-        mode: "GROUP_RATES_TO_OVERALL_RESULT",
-        groups: [
-          ...knownGroups,
+      const { knownGroups, unknownQuantity, unknownUnitCostPrice, unknownDirection, target } = pickCleanSeeded(
+        random,
+        () => {
+        const knownDirection = pickDirection(random);
+        const knownGroups = [
           {
-            quantity: unknownQuantity,
-            unitCostPrice: unknownUnitCostPrice,
-            direction: unknownDirection,
-            ratePercent: unknownRatePercent,
+            quantity: pickSeeded(random, QUANTITIES),
+            unitCostPrice: rupees(pickNumber(random, UNIT_COSTS)),
+            direction: knownDirection,
+            ratePercent: rational(pickNumber(random, [10, 20, 25] as const)),
           },
-        ],
-      });
-      const target = overallTargetFromGroupResult(complete);
+        ];
+        const unknownQuantity = pickSeeded(random, [10n, 20n, 40n] as const);
+        const unknownUnitCostPrice = rupees(pickNumber(random, UNIT_COSTS));
+        const unknownDirection = knownDirection;
+        const unknownRatePercent = rational(
+          pickNumber(random, [10, 20, 25] as const),
+        );
+        const complete = solveInventoryAdvanced({
+          mode: "GROUP_RATES_TO_OVERALL_RESULT",
+          groups: [
+            ...knownGroups,
+            {
+              quantity: unknownQuantity,
+              unitCostPrice: unknownUnitCostPrice,
+              direction: unknownDirection,
+              ratePercent: unknownRatePercent,
+            },
+          ],
+        });
+        const target = overallTargetFromGroupResult(complete);
+        return { knownDirection, knownGroups, unknownQuantity, unknownUnitCostPrice, unknownDirection, target };
+        },
+        (built) => built.target.ratePercent,
+      );
       const rows = knownGroups.map((group, index) =>
         groupRow(
           `Known group ${index + 1}`,
@@ -581,7 +607,7 @@ export function generatePnlCp003Case(
           unknownDirection: unknownDirection.toLowerCase(),
           targetDirection: target.direction.toLowerCase(),
           targetRatePercent: cp003FormatRational(target.ratePercent),
-          groupCostExpressions: `${rows[0]![1]}, ${rows[0]![2]}; unknown group: ${unknownQuantity}x${cp003FormatMoney(unknownUnitCostPrice)} at r% ${unknownDirection.toLowerCase()}`,
+          groupCostExpressions: `known group ${rows[0]![1]}, sold at ${rows[0]![2]}; unknown group ${unknownQuantity} units at ${cp003FormatMoney(unknownUnitCostPrice)} each, sold at x% ${unknownDirection.toLowerCase()}`,
         },
         expectedDirection: unknownDirection,
       };

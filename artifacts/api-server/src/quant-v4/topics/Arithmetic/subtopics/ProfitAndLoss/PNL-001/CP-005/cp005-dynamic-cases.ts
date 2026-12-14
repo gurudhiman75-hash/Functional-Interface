@@ -59,8 +59,45 @@ export type PnlCp005GeneratedCase = Readonly<{
 const taskRegistry = taskRegistryJson as RegistryFile;
 export const PNL_CP005_QL_IDS = Object.keys(taskRegistry.entries);
 
-const COSTS = [1000, 1200, 1500, 2000, 2400, 3000] as const;
-const QUOTED_PRICES = [900, 1000, 1100, 1200, 1500, 1800] as const;
+const COSTS = [12000, 15000, 18000, 20000, 24000, 30000] as const;
+// QL-122 billed amount as a percentage of the cost of the full quantity.
+const QUOTED_PRICE_PERCENTS = [90, 110, 120, 125] as const;
+const BUY_SELL_PRICES = [12000, 15000, 18000] as const;
+// Clean-target presets: [markup %, discount %, delivered quantity] giving a whole-number actual profit rate.
+const MARKUP_DISCOUNT_PRESETS = [
+  [25, 10, 900n],
+  [40, 10, 900n],
+  [40, 20, 800n],
+  [50, 20, 800n],
+  [50, 20, 960n],
+  [60, 25, 800n],
+  [60, 25, 960n],
+] as const;
+// [declared profit %, delivered quantity] giving a whole-number actual profit rate.
+const DECLARED_ACTUAL_PRESETS = [
+  [20, 800n],
+  [40, 800n],
+  [20, 960n],
+  [20, 750n],
+  [40, 700n],
+  [10, 880n],
+] as const;
+// [billed amount as % of cost, delivered quantity] giving a whole-number actual profit rate.
+const TRUE_COST_PRESETS = [
+  [100, 800n],
+  [120, 800n],
+  [110, 880n],
+  [120, 960n],
+  [110, 800n],
+] as const;
+// [received quantity, delivered quantity] with the same buy and sell price: whole-number actual profit rate.
+const HEAVY_LIGHT_PRESETS = [
+  [1200n, 800n],
+  [1100n, 880n],
+  [1050n, 840n],
+  [1200n, 960n],
+  [1050n, 700n],
+] as const;
 const DELIVERED_QUANTITIES = [800n, 850n, 900n, 950n] as const;
 const RECEIVED_QUANTITIES = [1050n, 1100n, 1200n, 1250n] as const;
 const PROFIT_RATES = [10, 20, 25, 40] as const;
@@ -204,7 +241,7 @@ function buyHeavyForward(
 }
 
 function schemeText(scheme: DishonestScheme): string {
-  return `cost ${cp005FormatMoney(scheme.costPricePerTrueQuantity)} per ${scheme.trueQuantity} units, charge ${cp005FormatMoney(scheme.quotedSellingPricePerNominalQuantity)}, deliver ${scheme.deliveredQuantity} units`;
+  return `cost ${cp005FormatMoney(scheme.costPricePerTrueQuantity)} per ${scheme.trueQuantity} kg, charge ${cp005FormatMoney(scheme.quotedSellingPricePerNominalQuantity)}, deliver ${scheme.deliveredQuantity} kg`;
 }
 
 function comparisonSchemes(random: SeededRandom) {
@@ -271,7 +308,7 @@ export function generatePnlCp005Case(
       const quotedSellingPricePerNominalQuantity =
         qlId === "PNL-QL-143"
           ? costPricePerTrueQuantity
-          : rupees(pickNumber(random, QUOTED_PRICES));
+          : costPricePerTrueQuantity.paise === 0n ? costPricePerTrueQuantity : rupees((Number(costPricePerTrueQuantity.paise / 100n) * pickNumber(random, QUOTED_PRICE_PERCENTS)) / 100);
       return {
         qlId,
         registry,
@@ -432,12 +469,12 @@ export function generatePnlCp005Case(
     case "PNL-QL-127":
     case "PNL-QL-128": {
       const purchasePricePerNominalQuantity = rupees(
-        pickSeeded(random, [1000, 1200, 1500] as const),
+        pickSeeded(random, BUY_SELL_PRICES),
       );
       const sellingPricePerNominalQuantity =
         qlId === "PNL-QL-127"
           ? purchasePricePerNominalQuantity
-          : rupees(pickSeeded(random, [1000, 1200, 1500] as const));
+          : rupees(pickSeeded(random, BUY_SELL_PRICES));
       const receivedQuantity = pickSeeded(random, RECEIVED_QUANTITIES);
       const lightQuantity = pickDelivered(random);
       return {
@@ -500,8 +537,10 @@ export function generatePnlCp005Case(
 
     case "PNL-QL-130":
     case "PNL-QL-131": {
-      const markupPercent = rational(pickNumber(random, MARKUPS));
-      const discountPercent = rational(pickNumber(random, DISCOUNTS));
+      const preset = pickSeeded(random, MARKUP_DISCOUNT_PRESETS);
+      const markupPercent = rational(preset[0]);
+      const discountPercent = rational(preset[1]);
+      const deliveredQuantity = preset[2];
       const forward = markupForward(
         costPricePerTrueQuantity,
         deliveredQuantity,
@@ -620,9 +659,11 @@ export function generatePnlCp005Case(
     case "PNL-QL-135":
     case "PNL-QL-136":
     case "PNL-QL-149": {
+      const declaredPreset = pickSeeded(random, DECLARED_ACTUAL_PRESETS);
+      const deliveredQuantity = declaredPreset[1];
       const declared = {
         direction: "PROFIT" as const,
-        ratePercent: rational(pickNumber(random, PROFIT_RATES)),
+        ratePercent: rational(declaredPreset[0]),
       };
       const forward = solveDishonestTrade({
         mode: "DECLARED_RATE_FALSE_QUANTITY_TO_ACTUAL_RATE",
@@ -681,7 +722,11 @@ export function generatePnlCp005Case(
 
     case "PNL-QL-137":
     case "PNL-QL-138": {
-      const quotedSellingPricePerNominalQuantity = costPricePerTrueQuantity;
+      const quotePreset = pickSeeded(random, TRUE_COST_PRESETS);
+      const deliveredQuantity = quotePreset[1];
+      const quotedSellingPricePerNominalQuantity = rupees(
+        (Number(costPricePerTrueQuantity.paise / 100n) * quotePreset[0]) / 100,
+      );
       const forward = directFalseQuantity(
         costPricePerTrueQuantity,
         quotedSellingPricePerNominalQuantity,
@@ -728,12 +773,13 @@ export function generatePnlCp005Case(
     case "PNL-QL-139":
     case "PNL-QL-140": {
       const commonQuotedPrice = rupees(
-        pickSeeded(random, [1000, 1200, 1500] as const),
+        pickSeeded(random, BUY_SELL_PRICES),
       );
       const purchasePricePerNominalQuantity = commonQuotedPrice;
       const sellingPricePerNominalQuantity = commonQuotedPrice;
-      const receivedQuantity = pickSeeded(random, RECEIVED_QUANTITIES);
-      const lightQuantity = pickDelivered(random);
+      const heavyLight = pickSeeded(random, HEAVY_LIGHT_PRESETS);
+      const receivedQuantity = heavyLight[0];
+      const lightQuantity = heavyLight[1];
       const forward = buyHeavyForward(
         purchasePricePerNominalQuantity,
         sellingPricePerNominalQuantity,
@@ -790,10 +836,10 @@ export function generatePnlCp005Case(
 
     case "PNL-QL-141": {
       const pair = pickSeeded(random, [
-        [800n, 1000],
-        [800n, 1200],
-        [900n, 900],
-        [900n, 1800],
+        [800n, 10000],
+        [800n, 12000],
+        [900n, 9000],
+        [900n, 18000],
       ] as const);
       const effectiveDeliveredQuantity = pair[0];
       const quotedSellingPricePerNominalQuantity = rupees(pair[1]);
@@ -836,12 +882,12 @@ export function generatePnlCp005Case(
             [
               "A",
               `Charge ${cp005FormatMoney(schemes.firstScheme.quotedSellingPricePerNominalQuantity)} against cost ${cp005FormatMoney(schemes.firstScheme.costPricePerTrueQuantity)}`,
-              `Deliver ${schemes.firstScheme.deliveredQuantity} of ${schemes.firstScheme.trueQuantity} units`,
+              `Deliver ${schemes.firstScheme.deliveredQuantity} of ${schemes.firstScheme.trueQuantity} kg`,
             ],
             [
               "B",
               `Charge ${cp005FormatMoney(schemes.secondScheme.quotedSellingPricePerNominalQuantity)} against cost ${cp005FormatMoney(schemes.secondScheme.costPricePerTrueQuantity)}`,
-              `Deliver ${schemes.secondScheme.deliveredQuantity} of ${schemes.secondScheme.trueQuantity} units`,
+              `Deliver ${schemes.secondScheme.deliveredQuantity} of ${schemes.secondScheme.trueQuantity} kg`,
             ],
           ],
         },
