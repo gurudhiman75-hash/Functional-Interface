@@ -111,6 +111,11 @@ export async function nativeLocalizedQuestion(
     return nativeSourceQuestion(replayTsd002Question(payload, language));
   }
   if (!seed) throw new Error("NATIVE_LOCALIZATION_SOURCE_IDENTITY_MISSING");
+  if (packageId === "NUM-001" || packageId === "NUM-002") {
+    const { replayNumberSystemQuestion } = await import("./quant-number-system");
+    const profile = string(payload.requestedExamProfile) || string(payload.deliveryExamProfile) || undefined;
+    return nativeSourceQuestion(await replayNumberSystemQuestion(packageId, cpId, qlId, seed, language, profile));
+  }
   if (packageId === "TRG-001") {
     const question = generateApprovedTrg001QuestionStudioQuestion(qlId, seed, language);
     if (question.cpId !== cpId) throw new Error("NATIVE_LOCALIZATION_REGENERATED_IDENTITY_DRIFT");

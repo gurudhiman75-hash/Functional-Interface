@@ -78,6 +78,57 @@ function paperStem(n: number, s: Record<string, any>, original: string, l: NumLa
         `ਸੰਖਿਆ ${number}, ${by} ਨਾਲ ਪੂਰੀ ਵੰਡੀ ਜਾਂਦੀ ਹੈ। ${ask}`,
       );
     }
+    case 8:
+    case 9:
+    case 10:
+    case 11: {
+      const by = list(s.divisors.map(String));
+      const number = math(s.template);
+      const given = t(`In ${number}, X and Y are digits.`, `${number} में X और Y अंक हैं।`, `${number} ਵਿੱਚ X ਅਤੇ Y ਅੰਕ ਹਨ।`);
+      const sum = s.relation ? ` X + Y = ${s.relation.value}` + t(".", "।", "।") : "";
+      const ask = n === 8 ? t(
+        `For which ordered pair (X, Y) is the number divisible by ${by}?`,
+        `किस क्रमित युग्म (X, Y) के लिए यह संख्या ${by} से विभाज्य है?`,
+        `ਕਿਹੜੇ ਕ੍ਰਮਵਾਰ ਜੋੜੇ (X, Y) ਲਈ ਇਹ ਸੰਖਿਆ ${by} ਨਾਲ ਪੂਰੀ ਵੰਡੀ ਜਾਂਦੀ ਹੈ?`)
+        : n === 9 ? t(
+          `How many ordered pairs (X, Y) make the number divisible by ${by}?`,
+          `कितने क्रमित युग्मों (X, Y) के लिए यह संख्या ${by} से विभाज्य है?`,
+          `ਕਿੰਨੇ ਕ੍ਰਮਵਾਰ ਜੋੜਿਆਂ (X, Y) ਲਈ ਇਹ ਸੰਖਿਆ ${by} ਨਾਲ ਪੂਰੀ ਵੰਡੀ ਜਾਂਦੀ ਹੈ?`)
+        : n === 10 ? t(
+          `Which option lists all ordered pairs (X, Y) for which the number is divisible by ${by}?`,
+          `किस विकल्प में वे सभी क्रमित युग्म (X, Y) हैं जिनके लिए यह संख्या ${by} से विभाज्य है?`,
+          `ਕਿਹੜੇ ਵਿਕਲਪ ਵਿੱਚ ਉਹ ਸਾਰੇ ਕ੍ਰਮਵਾਰ ਜੋੜੇ (X, Y) ਹਨ ਜਿਨ੍ਹਾਂ ਲਈ ਇਹ ਸੰਖਿਆ ${by} ਨਾਲ ਪੂਰੀ ਵੰਡੀ ਜਾਂਦੀ ਹੈ?`)
+        : t(`If the number must be divisible by ${by}, which statement about the possible pairs (X, Y) is correct?`,
+          `संख्या ${by} से विभाज्य होनी चाहिए। संभव जोड़ों (X, Y) के बारे में कौन-सा कथन सही है?`,
+          `ਸੰਖਿਆ ${by} ਨਾਲ ਪੂਰੀ ਵੰਡੀ ਜਾਣੀ ਚਾਹੀਦੀ ਹੈ। ਸੰਭਵ ਜੋੜਿਆਂ (X, Y) ਬਾਰੇ ਕਿਹੜਾ ਕਥਨ ਸਹੀ ਹੈ?`);
+      return given + sum + " " + ask;
+    }
+    case 44: {
+      if (l === "en") break;
+      const values: number[] = s.candidates;
+      const condition = (subset: number[]) => {
+        const start = values.indexOf(subset[0]!);
+        const end = start + subset.length;
+        if (start < 0 || !subset.length || subset.length === values.length ||
+            subset.some((v, i) => v !== values[start + i])) return null;
+        return math(start === 0 ? `p < ${values[end]}` : end === values.length
+          ? `p > ${values[start - 1]}` : `${values[start - 1]} < p < ${values[end]}`);
+      };
+      const first = condition(s.statementI), second = condition(s.statementII);
+      if (!first || !second) return original;
+      const choices = values.join(", ");
+      return t(original,
+        `अभाज्य संख्या p, ${choices} में से एक है। क्या p का मान निश्चित किया जा सकता है?\nकथन I: ${first}\nकथन II: ${second}`,
+        `ਅਭਾਜ ਸੰਖਿਆ p, ${choices} ਵਿੱਚੋਂ ਇੱਕ ਹੈ। ਕੀ p ਦਾ ਮੁੱਲ ਪੱਕਾ ਦੱਸਿਆ ਜਾ ਸਕਦਾ ਹੈ?\nਕਥਨ I: ${first}\nਕਥਨ II: ${second}`);
+    }
+    case 52: {
+      if (l === "en") break;
+      const given = math("n=" + s.factorState.map((f: {prime:number, exponent:number}) =>
+        f.exponent === 1 ? String(f.prime) : `${f.prime}^{${f.exponent}}`).join(" \\times "));
+      return t(original,
+        `${given} के ठीक ${s.divisorCount} धनात्मक भाजक हैं। इन सभी भाजकों का गुणनफल क्या है?`,
+        `${given} ਦੇ ਕੁੱਲ ${s.divisorCount} ਧਨਾਤਮਕ ਭਾਜਕ ਹਨ। ਇਨ੍ਹਾਂ ਸਾਰੇ ਭਾਜਕਾਂ ਦਾ ਗੁਣਨਫਲ ਕੀ ਹੈ?`);
+    }
     case 13:
       return t(
         `How many multiples of ${s.divisor} are there from ${s.lower} to ${s.upper}, inclusive?`,
@@ -403,7 +454,7 @@ function paperProblem(n: number, s: Record<string, any>, language: NumLang, answ
     const x = s.integerValue;
     return {
       stem: t(`How many positive factors does ${x} have?`, `${x} के कितने धनात्मक गुणनखंड हैं?`, `${x} ਦੇ ਕਿੰਨੇ ਧਨਾਤਮਕ ਗੁਣਨਖੰਡ ਹਨ?`),
-      steps: [`${x} = ${s.factorisation}`],
+      steps: Number(x) === 1 ? [] : [`${x} = ${s.factorisation}`],
     };
   }
   if (n !== 120 || s.task !== "SUCCESSIVE_DIVISION_CHAIN") return;

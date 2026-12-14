@@ -204,11 +204,11 @@ const SPECS: readonly GeneratorSpec[] = [
 
 assert.equal(SPECS.length, 15, "Number System checkpoint generator count drifted.");
 assert.equal(NUMBER_SYSTEM_FINAL_CHECKPOINT_ALLOCATIONS.length, 15, "Final checkpoint authority must contain 15 checkpoints.");
-assert.equal(NUMBER_SYSTEM_FINAL_PERMANENT_QL_RANGE.count, 259, "Final permanent QL count must remain 259.");
+assert.equal(NUMBER_SYSTEM_FINAL_PERMANENT_QL_RANGE.count, 268, "Final permanent QL count must remain 268.");
 
 const runtimeQlIds = SPECS.flatMap((spec) => spec.qlIds.map(String));
-assert.equal(runtimeQlIds.length, 259, "Runtime allocation does not cover 259 permanent QLs.");
-assert.equal(new Set(runtimeQlIds).size, 259, "Runtime allocation contains duplicate QL identities.");
+assert.equal(runtimeQlIds.length, 268, "Runtime allocation does not cover 268 permanent QLs.");
+assert.equal(new Set(runtimeQlIds).size, 268, "Runtime allocation contains duplicate QL identities.");
 assert.deepEqual(
   [...runtimeQlIds].sort(),
   [...NUMBER_SYSTEM_FINAL_PERMANENT_QL_IDS].map(String).sort(),

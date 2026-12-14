@@ -108,6 +108,35 @@ function finalizeDelivered(question: Record<string, any>, language: string) {
   return out;
 }
 export async function generateNumberSystemEngineBatch(request: QuestionStudioGenerationRequest): Promise<QuestionStudioGenerationResult | null> {
+  return generateBatch(request);
+}
+
+// The unified draw has its own index and optional retry. Some checkpoint
+// providers then append an inner, single-item batch suffix. Remove only that
+// suffix and replay the chosen draw, without running selection or retries.
+export async function replayNumberSystemQuestion(
+  packageId: string, cp: string, ql: string, saved: string,
+  language: "en" | "hi" | "pa", examProfile?: string,
+) {
+  const n = Number(cp.slice(-3));
+  const suffix = n === 1 ? ":" + cp + ":" + ql + ":0"
+    : n === 3 || n === 4 ? ":" + cp + ":0" : n >= 8 ? ":" + ql + ":0" : "";
+  if (!saved.endsWith(suffix)) throw new Error("NUM_REPLAY_SUFFIX_MISMATCH");
+  const drawSeed = saved.slice(0, saved.length - suffix.length);
+  if (!/:\d+(?::retry:[1-9])?$/.test(drawSeed)) throw new Error("NUM_REPLAY_INVALID_DRAW");
+  const batch = await generateBatch({
+    packageId, canonicalProblemId: cp, questionLanguageId: ql,
+    language, count: 1, seed: drawSeed, examProfile,
+  }, drawSeed);
+  const question = batch?.questions[0];
+  if (!question || question.packageId !== packageId || question.canonicalProblemId !== cp ||
+      question.questionLanguageId !== ql || (language === "en" && question.seed !== saved)) {
+    throw new Error("NUM_REPLAY_IDENTITY_DRIFT");
+  }
+  return question;
+}
+
+async function generateBatch(request: QuestionStudioGenerationRequest, replaySeed?: string): Promise<QuestionStudioGenerationResult | null> {
   const matches = /^NUM-/i.test(request.packageId ?? "") || /^NUM-/i.test(request.canonicalProblemId ?? "") || /^NUM-/i.test(request.questionLanguageId ?? "")
     || /^num[ -]/i.test(request.patternId ?? "") || /^(number system|numbers|number theory)$/i.test(request.subtopic ?? request.topic ?? "");
   if (!matches) return null;
@@ -189,6 +218,10 @@ export async function generateNumberSystemEngineBatch(request: QuestionStudioGen
           return normalizeQuestion(source, packageId, cp, language, seed);
         }
       };
+      if (replaySeed !== undefined) {
+        questions.push(await draw(replaySeed));
+        continue;
+      }
       // Use the mathematical state, since different wording or shuffled choices
       // can conceal a repeat. Bound retries for small or fixed problem pools.
       let chosen: Record<string, any> | undefined;

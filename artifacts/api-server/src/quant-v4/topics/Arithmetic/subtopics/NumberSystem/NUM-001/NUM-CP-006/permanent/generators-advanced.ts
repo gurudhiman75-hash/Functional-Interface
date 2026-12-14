@@ -176,7 +176,7 @@ export function generateQl093(seed: number): NumCp006GeneratedContent {
   } else if (mode === 1) {
     claim = `For any three positive integers, HCF × LCM always equals the product of all three integers.`;
     correct = "False";
-    reason = `The two-number identity does not extend unchanged to three numbers; for ${a}, ${b}, ${c} it would compare ${gcdMany([a, b, c]) * lcmMany([a, b, c])} with ${a * b * c}.`;
+    reason = "For 2, 4 and 8, the HCF is 2 and the LCM is 8. Their product is 16, but 2 × 4 × 8 = 64.";
   } else if (mode === 2) {
     const coprime = gcd(a, b) === 1n;
     claim = `If two positive integers are co-prime, their LCM is their product.`;

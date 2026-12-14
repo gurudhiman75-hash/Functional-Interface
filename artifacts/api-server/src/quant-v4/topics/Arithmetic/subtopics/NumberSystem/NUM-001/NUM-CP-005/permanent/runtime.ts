@@ -208,7 +208,7 @@ export function runNumCp005PermanentPipeline(
   return {
     ...temporary,
     ...editorial,
-    stem: variant(Number(allocation.qlId.slice(-3)), temporary.hiddenState, "en", editorial.stem) ?? editorial.stem,
+    stem: variant(Number(allocation.qlId.slice(-3)), editorial.hiddenState ?? temporary.hiddenState, "en", editorial.stem) ?? editorial.stem,
     permanentQlId: allocation.qlId,
     questionLanguageId: allocation.qlId,
     questionId: `NUM-001:${allocation.qlId}:${seed}`,

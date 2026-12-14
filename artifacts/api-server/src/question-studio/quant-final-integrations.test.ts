@@ -6,7 +6,7 @@ import { ALGEBRA_QUESTION_STUDIO_PATTERNS } from "../quant-v4/topics/AdvancedMat
 import { generateAlgebraStudioBatchV5 } from "../quant-v4/topics/AdvancedMathematics/subtopics/Algebra/algebra-question-studio-runtime-v5";
 import { runNumCp004PermanentPipeline } from "../quant-v4/topics/Arithmetic/subtopics/NumberSystem/NUM-001/NUM-CP-004/permanent/runtime";
 const cards = adapter.listPackages();
-for (const [id, count, cps] of [["NUM-001",139,6],["NUM-002",120,9],["INT-001",133,10],["ALGEBRA",43,14]] as const) {
+for (const [id, count, cps] of [["NUM-001",139,6],["NUM-002",129,9],["INT-001",145,10],["ALGEBRA",43,16]] as const) {
   const matches = cards.filter(card => card.packageId === id);
   assert.equal(matches.length, 1, id);
   assert.equal(matches[0].metadata?.permanentQlCount, count, id);
@@ -81,12 +81,12 @@ for (const packageId of ["NUM-001", "NUM-002", "INT-001", "ALGEBRA"]) {
 for (const request of [
   {packageId: "NUM-001", questionLanguageId: "NUM-QL-253"},
   {packageId: "NUM-002", canonicalProblemId: "NUM-CP-001"},
-  {questionLanguageId: "NUM-QL-260"},
+  {questionLanguageId: "NUM-QL-269"},
   {canonicalProblemId: "NUM-CP-016"},
   {packageId: "INT-001", questionLanguageId: "INT-QL-999"},
   {packageId: "ALGEBRA", questionLanguageId: "ALG-QL-999"},
   {packageId: "ALGEBRA", examProfile: "UNKNOWN"},
-  {packageId: "ALGEBRA", canonicalProblemId: "ALG-CP-015"},
+  {packageId: "ALGEBRA", canonicalProblemId: "ALG-CP-017"},
 ]) await assert.rejects(adapter.generate(request), {statusCode: 400});
 const alias = await adapter.generate({questionLanguageId: "NUM-QL-098", count: 1, seed: "owner-inference"});
 assert.equal(alias.questions[0].packageId, "NUM-002");
@@ -99,4 +99,4 @@ for (let n = 18; n <= 45; n++) for (let seed = 1; seed <= 240; seed++) {
   assert.equal(q.options[q.correctIndex].value, q.canonicalAnswer);
   boundedSourceChecks++;
 }
-console.log(JSON.stringify({status: "PASS", numberSystemQLs:253, interestQLs:133, algebraQLs:43, surfaces, boundedSourceChecks}));
+console.log(JSON.stringify({status: "PASS", numberSystemQLs:numberSystemStates.size, interestQLs:interest.permanentQlIds.length, algebraQLs:43, surfaces, boundedSourceChecks}));

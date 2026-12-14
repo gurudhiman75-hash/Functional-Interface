@@ -10,8 +10,8 @@ import { generateProfiledQuantBatch } from "./quant-exam-profile";
 
 const languages = ["en", "hi", "pa"] as const;
 
-test("All 259 Number System templates retain the same problem and keyed position in three languages", async () => {
-  for (let n = 1; n <= 259; n++) {
+test("All 268 Number System templates retain the same problem and keyed position in three languages", async () => {
+  for (let n = 1; n <= 268; n++) {
     const questionLanguageId = "NUM-QL-" + String(n).padStart(3, "0");
     let reference: any;
     for (const language of languages) {
@@ -116,6 +116,25 @@ test("Worked solutions show the calculation using the numbers on the paper", asy
     return batch!.questions[0] as Record<string, any>;
   };
   for (const language of languages) {
+    const prime = await one(44, language, "review:0");
+    assert.match(prime.stem, /p < \$?71/);
+    assert.match(prime.stem, /p > \$?61/);
+    const product = await one(52, language, "review:0");
+    assert.match(product.stem, /\b9\b/);
+    for (const seed of ["slot:2", "review:8"]) {
+      const factors = await one(67, language, seed);
+      const { totalDivisors, squareDivisors } = factors.sourceMathematicalState;
+      const given = factors.stem.match(/\d+/g).map(Number);
+      assert.ok(given.includes(totalDivisors) && given.includes(squareDivisors));
+      assert.doesNotMatch(factors.stem, /सारणी|ਸਾਰਣੀ|table/i);
+    }
+    const counterexample = await one(93, language, "review:0");
+    assert.match(counterexample.explanation, /16/);
+    assert.match(counterexample.explanation, /64/);
+    const statements = await one(142, language, "review:0");
+    assert.doesNotMatch(statements.explanation, /(I{1,3}\. )\1/);
+    const zero = await one(227, language, "review:0");
+    assert.match(zero.explanation, /0.*= 0/);
     const bells = await one(81, language);
     assert.match(bells.explanation, /12, 24, 36, 48, 60/);
     assert.match(bells.explanation, /15, 30, 45, 60/);
@@ -262,5 +281,19 @@ test("Prime checks and perfect-power intervals stay manageable in every language
         }
       }
     }
+  }
+});
+
+test("A missing digit for divisibility by nine can be zero or nine", () => {
+  for (const language of languages) {
+    const result = composeNumberSystemExplanation({
+      qlId:"NUM-QL-004", language, answer:"2", stem:"",
+      state:{kind:"SINGLE_DIGIT_CANDIDATE_SET", template:"45X", divisors:["9"],
+        domain:[0,1,2,3,4,5,6,7,8,9], validDigits:[0,9], projection:"VALID_DIGIT_COUNT"},
+    });
+    assert.ok(result);
+    assert.ok(result.steps.includes("X = 9 − 9 = 0"));
+    assert.ok(result.steps.includes("X = 18 − 9 = 9"));
+    assert.doesNotMatch(result.steps.join(" "), /last digit|Count =|NaN|undefined/);
   }
 });

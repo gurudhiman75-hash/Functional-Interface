@@ -98,6 +98,16 @@ function buildQl046(input) {
   const state = primePowers(input.hiddenState);
   const proper = /\bproper\b/iu.test(input.stem);
   const total = divisorCountFromState(state);
+  if (!state.length && Number(input.hiddenState.integerValue) === 1 && !proper) {
+    return simpleExplanation(
+      "A positive divisor must divide 1 exactly.",
+      "Check 1 itself, then consider larger integers.",
+      ["1 ÷ 1 = 1.", "Every integer greater than 1 leaves remainder 1."],
+      "The only positive divisor of 1 is 1.",
+      ["Count positive divisors only.", "Include 1 itself.", "A divisor need not be prime."],
+      input.canonicalAnswer,
+    );
+  }
   const steps = state.map(({ prime, exponent }) => choiceLine(prime, exponent));
   steps.push(`Multiply the choices: ${math(`${divisorFormula(state)}=${total}`)}.`);
   if (proper) steps.push(`A proper divisor cannot be n itself, so ${math(`${total}-1=${input.canonicalAnswer}`)}.`);
