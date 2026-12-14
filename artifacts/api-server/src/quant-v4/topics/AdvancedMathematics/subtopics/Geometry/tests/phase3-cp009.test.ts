@@ -33,4 +33,24 @@ for (const prototype of GEO_CP_009_PHASE3_PROTOTYPES) {
   assertPhase3(question.independentVerifierResult.oracle !== "COORDINATE_ORACLE", `${prototype.temporaryPrototypeId}: polygon arithmetic should not pretend to need a coordinate oracle`);
   assertPhase3DeterministicAndShuffled(prototype.generate, prototype.temporaryPrototypeId);
 }
+// Half a turn divided by 40° or 24° used to offer 4.5 or 7.5 sides.
+// Check both inverse problems, including all six regular polygons in each pool.
+for (const source of ["INTERIOR", "EXTERIOR"]) {
+  const id = `GEO-TMP-CP009-N-FROM-${source}-V1`;
+  const prototype = GEO_CP_009_PHASE3_PROTOTYPES.find(p => p.temporaryPrototypeId === id)!;
+  const covered = new Set<string>();
+  for (let i = 0; i < 96; i++) {
+    const q = prototype.generate(`polygon-side-count-${i}`);
+    assertPhase3DiscoveryQuestion(q);
+    assertPhase3(q.answer === expectedFromStem(q.stem, id), `${id}: incorrect side count for ${q.stem}`);
+    for (const option of q.options) {
+      assertPhase3(/^[1-9]\d*$/.test(option) && Number(option) >= 3,
+        `${id}: impossible side count ${option} for ${q.stem}`);
+    }
+    covered.add(q.answer);
+  }
+  for (const n of [8, 9, 10, 12, 15, 18]) {
+    assertPhase3(covered.has(String(n)), `${id}: missing ${n}-sided polygon`);
+  }
+}
 passPhase3("cp009-polygon-wave1");

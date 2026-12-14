@@ -68,9 +68,9 @@ function generateSidesFromExterior(seed: string): Phase3PrototypeQuestion {
   const verifierPassed = state.n * state.exterior === 360 && equals(regularPolygonExteriorAngle(state.n), rational(state.exterior));
   const theoremTrace: TheoremId[] = ["POLYGON_EXTERIOR_SUM", "REGULAR_POLYGON_ANGLE"];
   const optionSet = buildOptions(expected, [
-    { text: String(180 / state.exterior), misconceptionId: "USED_180_INSTEAD_OF_360", rationale: "Uses 180° divided by the exterior angle instead of the full exterior-angle sum." },
+    { text: String(2 * state.n), misconceptionId: "COUNTED_BOTH_TURNS", rationale: "Counts both possible exterior angles at each vertex." },
     { text: String(state.exterior), misconceptionId: "COPIED_ANGLE_AS_SIDE_COUNT", rationale: "Copies the angle measure as the side count." },
-    { text: String(Math.max(3, state.n - 3)), misconceptionId: "ARBITRARY_SIDE_COUNT_OFFSET", rationale: "Subtracts from the correct side count without using the exterior-angle relation." },
+    { text: String(state.n - 3), misconceptionId: "DIAGONALS_FROM_ONE_VERTEX", rationale: "Reports the number of diagonals from one vertex instead of the number of sides." },
   ], seed);
   return finalizePhase3Question({
     cpId: CP_ID, temporaryPrototypeId: "GEO-TMP-CP009-N-FROM-EXTERIOR-V1", solveMode: "findRegularPolygonSideCountFromExterior", difficulty: "Easy", seed,
@@ -100,8 +100,8 @@ function generateSidesFromInterior(seed: string): Phase3PrototypeQuestion {
   const theoremTrace: TheoremId[] = ["REGULAR_POLYGON_ANGLE", "POLYGON_EXTERIOR_SUM"];
   const optionSet = buildOptions(expected, [
     { text: String(state.exterior), misconceptionId: "USED_INTERIOR_AS_EXTERIOR", rationale: "Confuses the converted exterior angle with the side count." },
-    { text: String(Math.max(3, state.n - 3)), misconceptionId: "ARBITRARY_SIDE_COUNT_OFFSET", rationale: "Chooses a nearby side count without solving from the interior angle." },
-    { text: String(state.n * 2), misconceptionId: "DOUBLED_SIDE_COUNT", rationale: "Mixes the 360° total with the 180° straight angle, which doubles the side count." },
+    { text: String(state.n - 3), misconceptionId: "DIAGONALS_FROM_ONE_VERTEX", rationale: "Reports the number of diagonals from one vertex instead of the number of sides." },
+    { text: String(state.n - 2), misconceptionId: "COUNTED_TRIANGLES", rationale: "Reports the number of triangles in a triangulation instead of the number of sides." },
   ], seed);
   return finalizePhase3Question({
     cpId: CP_ID, temporaryPrototypeId: "GEO-TMP-CP009-N-FROM-INTERIOR-V1", solveMode: "findRegularPolygonSideCountFromInterior", difficulty: "Medium", seed,
