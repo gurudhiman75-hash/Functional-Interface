@@ -12,11 +12,11 @@ import {
   listSriQuestionStudioPackagesV1,
   type SriQuestionStudioRequestV1,
 } from "../quant-v4/topics/NumberSystem/subtopics/SurdsAndIndices/question-studio-v1.ts";
+import { isDsf001NormalQuestionStudioRequest } from "../reasoning-v1/topics/Data-Sufficiency/DSF-001/DSF-CP-017/question-studio-review-v1.ts";
 import {
-  DSF_CP017_QUESTION_STUDIO_REVIEW_PACKAGE,
-  isDsf001NormalQuestionStudioRequest,
-  previewDsf001NormalQuestionStudioReview,
-} from "../reasoning-v1/topics/Data-Sufficiency/DSF-001/DSF-CP-017/question-studio-review-v1.ts";
+  DSF_EXAM_V2_PACKAGE,
+  generateDsfExamV2Batch,
+} from "../reasoning-v1/topics/Data-Sufficiency/DSF-001/exam-v2/question-studio.ts";
 import { CND_001_INTERNAL_TEST_BUILDER_ACTIVATION_AUTHORITY_V1 } from "../reasoning-v1/foundation/spatial/cubes-dice-test-builder-activation-v1.ts";
 import { SPATIAL_QUESTION_STUDIO_PACKAGE_V1 as SPATIAL_QUESTION_STUDIO_PACKAGE_V5 } from "../reasoning-v1/foundation/spatial/spatial-question-studio-integration-v6.ts";
 import { SER_001_INTERNAL_TEST_BUILDER_ACTIVATION_AUTHORITY_V1 } from "../reasoning-v1/topics/Series/SER-001/SER-CP-007-QUESTION-STUDIO-INTEGRATION/ser-001-internal-test-builder-activation-v1.ts";
@@ -123,10 +123,10 @@ const SER_001_QUESTION_STUDIO_PACKAGE = Object.freeze({
 export function listQuestionStudioPackages() {
   const previous = [...listPreviousPackages()] as any[];
 
-  if (previous.some((entry) => String(entry.packageId) === DSF_CP017_QUESTION_STUDIO_REVIEW_PACKAGE.packageId)) {
-    throw new Error("Question Studio package DSF-001 already exists before CP017 normal-workflow activation.");
+  if (previous.some((entry) => String(entry.packageId) === DSF_EXAM_V2_PACKAGE.packageId)) {
+    throw new Error("Question Studio package DSF-001 already exists before the Data Sufficiency exam-standard runtime.");
   }
-  previous.push(DSF_CP017_QUESTION_STUDIO_REVIEW_PACKAGE);
+  previous.push(DSF_EXAM_V2_PACKAGE);
 
   const sri = listSriQuestionStudioPackagesV1();
   for (const pkg of sri) {
@@ -148,7 +148,7 @@ export function listQuestionStudioPackages() {
 
 export async function generateQuestion(request: SharedQuestionStudioGenerationRequest | SriQuestionStudioRequestV1 = {}) {
   if (isDsf001NormalQuestionStudioRequest(request as any)) {
-    return previewDsf001NormalQuestionStudioReview(request as any);
+    return generateDsfExamV2Batch(request as any);
   }
   if (isSriQuestionStudioRequestV1(request)) return generateSriQuestionStudioBatchV1(request);
   return generatePreviousQuestion(request as SharedQuestionStudioGenerationRequest);

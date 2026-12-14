@@ -20,10 +20,10 @@ import {
   type PreviewCod001QuestionStudioInput,
 } from "./topics/Coding-Decoding/COD-001/question-studio-review";
 import {
-  DSF_CP017_QUESTION_STUDIO_REVIEW_PACKAGE,
-  previewDsf001NormalQuestionStudioReview,
-  type DsfCp017QuestionStudioInput,
-} from "./topics/Data-Sufficiency/DSF-001/DSF-CP-017/question-studio-review-v1";
+  DSF_EXAM_V2_PACKAGE,
+  generateDsfExamV2Batch,
+  type DsfExamV2Input,
+} from "./topics/Data-Sufficiency/DSF-001/exam-v2/question-studio";
 import {
   SYL_001_QUESTION_STUDIO_PACKAGE,
   SYL_001_QUESTION_STUDIO_PACKAGE_ID,
@@ -75,7 +75,7 @@ import {
 export type ReasoningV1QuestionStudioReviewPackageId =
   | typeof BLR_CP007_QUESTION_STUDIO_PACKAGE_ID
   | typeof COD_001_QUESTION_STUDIO_PACKAGE_ID
-  | typeof DSF_CP017_QUESTION_STUDIO_REVIEW_PACKAGE.packageId
+  | typeof DSF_EXAM_V2_PACKAGE.packageId
   | typeof SYL_001_QUESTION_STUDIO_PACKAGE_ID
   | typeof CAE_001_QUESTION_STUDIO_PACKAGE_ID
   | typeof STA_001_QUESTION_STUDIO_REVIEW_PACKAGE.packageId
@@ -90,7 +90,7 @@ export type ReasoningV1QuestionStudioReviewRequest =
   | (BlrCp007QuestionStudioReviewRequest & Readonly<{ packageId: typeof BLR_CP007_QUESTION_STUDIO_PACKAGE_ID }>)
   | (PreviewCae001QuestionStudioInput & Readonly<{ packageId: typeof CAE_001_QUESTION_STUDIO_PACKAGE_ID }>)
   | (PreviewCod001QuestionStudioInput & Readonly<{ packageId: typeof COD_001_QUESTION_STUDIO_PACKAGE_ID }>)
-  | (DsfCp017QuestionStudioInput & Readonly<{ packageId: typeof DSF_CP017_QUESTION_STUDIO_REVIEW_PACKAGE.packageId }>)
+  | (DsfExamV2Input & Readonly<{ packageId: typeof DSF_EXAM_V2_PACKAGE.packageId }>)
   | (Syl001QuestionStudioRequest & Readonly<{ packageId: typeof SYL_001_QUESTION_STUDIO_PACKAGE_ID }>)
   | (PreviewSta001QuestionStudioInput & Readonly<{ packageId: typeof STA_001_QUESTION_STUDIO_REVIEW_PACKAGE.packageId }>)
   | (PreviewSif001QuestionStudioInput & Readonly<{ packageId: typeof SIF_001_QUESTION_STUDIO_REVIEW_PACKAGE.packageId }>)
@@ -103,7 +103,7 @@ export type ReasoningV1QuestionStudioReviewRequest =
 const REVIEW_PACKAGES = [
   BLR_CP007_QUESTION_STUDIO_REVIEW_PACKAGE,
   COD_001_QUESTION_STUDIO_REVIEW_PACKAGE,
-  DSF_CP017_QUESTION_STUDIO_REVIEW_PACKAGE,
+  DSF_EXAM_V2_PACKAGE,
   SYL_001_QUESTION_STUDIO_PACKAGE,
   CAE_001_QUESTION_STUDIO_REVIEW_PACKAGE,
   STA_001_QUESTION_STUDIO_REVIEW_PACKAGE,
@@ -131,9 +131,9 @@ export function previewReasoningV1QuestionStudioReview(request: ReasoningV1Quest
     const { packageId: _packageId, ...input } = request;
     return previewCod001QuestionStudioReview(input);
   }
-  if (request.packageId === DSF_CP017_QUESTION_STUDIO_REVIEW_PACKAGE.packageId) {
+  if (request.packageId === DSF_EXAM_V2_PACKAGE.packageId) {
     const { packageId: _packageId, ...input } = request;
-    return previewDsf001NormalQuestionStudioReview(input);
+    return generateDsfExamV2Batch(input);
   }
   if (request.packageId === SYL_001_QUESTION_STUDIO_PACKAGE_ID) {
     return previewSyl001QuestionStudio(request);
@@ -180,7 +180,7 @@ export function persistReasoningV1QuestionStudioReview(request: ReasoningV1Quest
   if (request.packageId === COD_001_QUESTION_STUDIO_PACKAGE_ID) {
     return assertCod001QuestionStudioPersistenceAllowed();
   }
-  if (request.packageId === DSF_CP017_QUESTION_STUDIO_REVIEW_PACKAGE.packageId) {
+  if (request.packageId === DSF_EXAM_V2_PACKAGE.packageId) {
     throw new Error("DSF-001 persistence is enabled only through the authenticated shared Question Studio /runs route so RBAC, audit events, review status and downstream release locks are preserved.");
   }
   if (request.packageId === SYL_001_QUESTION_STUDIO_PACKAGE_ID) {

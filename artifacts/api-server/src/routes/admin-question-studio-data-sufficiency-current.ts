@@ -8,10 +8,10 @@ import {
   generateQuestion,
   isDsf001NormalQuestionStudioRequest,
 } from "../question-studio/shared-generation-engine-sri";
-import { DSF_CP017_QUESTION_STUDIO_AUTHORITY } from "../reasoning-v1/topics/Data-Sufficiency/DSF-001/DSF-CP-017/question-studio-review-v1";
+import { DSF_EXAM_V2_AUTHORITY as DSF_CP017_QUESTION_STUDIO_AUTHORITY } from "../reasoning-v1/topics/Data-Sufficiency/DSF-001/exam-v2/question-studio";
 
 const router = Router();
-const LANGUAGES = new Set(["en"]);
+const LANGUAGES = new Set(["en", "hi", "pa"]);
 const DIFFICULTIES = new Set(["Easy", "Medium", "Hard"]);
 
 function asString(value: unknown): string {
@@ -23,14 +23,12 @@ function asCount(value: unknown, fallback = 5, max = 50): number {
   return Number.isFinite(parsed) && parsed > 0 ? Math.min(parsed, max) : fallback;
 }
 
-function normalizeLanguage(value: unknown): "en" {
+function normalizeLanguage(value: unknown): "en" | "hi" | "pa" {
   const language = asString(value).toLowerCase() || "en";
   if (!LANGUAGES.has(language)) {
-    throw new Error(
-      `The current DSF normal-workflow breadth supports English only. '${language}' remains on the existing approved localization route.`,
-    );
+    throw new Error(`Unsupported Data Sufficiency language '${language}'. Use en, hi or pa.`);
   }
-  return "en";
+  return language as "en" | "hi" | "pa";
 }
 
 function normalizeDifficulty(value: unknown): "Easy" | "Medium" | "Hard" | undefined {
@@ -84,13 +82,19 @@ router.post("/runs", requireAdminPermission("content.generation.run"), async (re
     const patternId = asString(req.body?.patternId) || "DSF-QL-001";
     const canonicalProblemId = asString(req.body?.canonicalProblemId) || undefined;
     const cpId = asString(req.body?.cpId) || undefined;
-    const exam = asString(req.body?.exam) || "SSC CGL";
+    // The exam picks the form: banking papers (the default) use five options and allow
+    // three-statement questions; SSC papers use four options.
+    const exam = asString(req.body?.exam);
+    const examProfile = asString(req.body?.examProfile) || undefined;
+    const statementCount = asString(String(req.body?.statementCount ?? "")) || undefined;
     const subject = "Reasoning Ability";
     const topic = "Reasoning";
     const subtopic = "Data Sufficiency";
 
     const requestSnapshot = {
-      exam,
+      exam: exam || "Not set (banking form)",
+      examProfile,
+      statementCount,
       subject,
       topic,
       subtopic,
@@ -107,6 +111,9 @@ router.post("/runs", requireAdminPermission("content.generation.run"), async (re
     };
 
     const result = await generateQuestion({
+      exam: exam || undefined,
+      examProfile,
+      statementCount,
       packageId,
       patternId,
       topic,
@@ -117,7 +124,7 @@ router.post("/runs", requireAdminPermission("content.generation.run"), async (re
       language,
       seed,
       count,
-    });
+    } as Parameters<typeof generateQuestion>[0]);
     const generatedQuestions = Array.isArray((result as any).questions) ? (result as any).questions as Record<string, unknown>[] : [];
     if (!generatedQuestions.length) {
       res.status(422).json({ error: "The DSF Question Studio engine returned no questions." });
@@ -139,7 +146,7 @@ router.post("/runs", requireAdminPermission("content.generation.run"), async (re
         ) VALUES (
           ${runId}::uuid, ${publicCode}, 'review'::generation_run_status, 1,
           ${JSON.stringify(requestSnapshot)}::jsonb, ${JSON.stringify(requestSnapshot)}::jsonb,
-          'examtree', 'reasoning-v1-dsf-cp017-normal-review-v1', 0, 0, 0, 0,
+          'examtree', 'reasoning-v1-dsf-exam-v2', 0, 0, 0, 0,
           ${timestamp}, ${timestamp}, ${timestamp}, ${timestamp}, ${timestamp}
         )
       `;
