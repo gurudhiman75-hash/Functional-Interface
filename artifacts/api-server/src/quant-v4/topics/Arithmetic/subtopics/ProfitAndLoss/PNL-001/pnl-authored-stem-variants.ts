@@ -656,8 +656,8 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
       "उर्वरक बैग की कीमत ₹{quotedSellingPricePerNominalQuantity} है और वास्तविक लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो है। {targetRatePercent}% {targetDirection} के लिए प्रति बैग आवश्यक मात्रा ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਖਾਦ ਦੀ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋਗ੍ਰਾਮ ਹੈ ਅਤੇ ਪ੍ਰਤੀ ਬੋਰੀ ₹{quotedSellingPricePerNominalQuantity} ਲਿਆ ਜਾਂਦਾ ਹੈ। ਅਸਲ {targetRatePercent}% {targetDirection} ਲਈ ਬੋਰੀ ਵਿੱਚ ਕਿੰਨੀ ਮਾਤਰਾ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ?",
-      "ਖਾਦ ਦੀ ਬੋਰੀ ਦੀ ਕੀਮਤ ₹{quotedSellingPricePerNominalQuantity} ਹੈ ਅਤੇ ਅਸਲ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋਗ੍ਰਾਮ ਹੈ। {targetRatePercent}% {targetDirection} ਲਈ ਪ੍ਰਤੀ ਬੋਰੀ ਲੋੜੀਂਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।"
+      "ਖਾਦ ਦੀ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋਗ੍ਰਾਮ ਹੈ ਅਤੇ ਪ੍ਰਤੀ ਬੋਰੀ ₹{quotedSellingPricePerNominalQuantity} ਲਿਆ ਜਾਂਦਾ ਹੈ। ਅਸਲ {targetRatePercent}% {targetDirection} ਕਮਾਉਣ ਲਈ ਬੋਰੀ ਵਿੱਚ ਕਿੰਨੀ ਮਾਤਰਾ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ?",
+      "ਖਾਦ ਦੀ ਬੋਰੀ ਦੀ ਕੀਮਤ ₹{quotedSellingPricePerNominalQuantity} ਹੈ ਅਤੇ ਅਸਲ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋਗ੍ਰਾਮ ਹੈ। {targetRatePercent}% {targetDirection} ਕਮਾਉਣ ਲਈ ਪ੍ਰਤੀ ਬੋਰੀ ਲੋੜੀਂਦੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-126": {
@@ -718,16 +718,16 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
   },
   "PNL-QL-130": {
     "en": [
-      "Sugar costs ₹{costPricePerTrueQuantity} for {trueQuantity} kg. A bag contains only {deliveredQuantity} kg and gets {discountPercent}% discount. What markup is required for an actual {targetRatePercent}% {targetDirection}?",
-      "A dealer short-fills a sugar bag to {deliveredQuantity} kg instead of {trueQuantity} kg; true cost is ₹{costPricePerTrueQuantity} and discount is {discountPercent}%. Find the markup percentage needed for {targetRatePercent}% actual {targetDirection}."
+      "Sugar costs ₹{costPricePerTrueQuantity} per {trueQuantity} kg. A shopkeeper packs only {deliveredQuantity} kg and offers a {discountPercent}% discount on the marked price. What percentage above the full cost should he mark the packet to earn {targetRatePercent}% {targetDirection}?",
+      "A packet labelled {trueQuantity} kg contains only {deliveredQuantity} kg of sugar. The shopkeeper pays ₹{costPricePerTrueQuantity} for the full weight. What markup on that cost gives {targetRatePercent}% {targetDirection} after a {discountPercent}% discount?"
     ],
     "hi": [
-      "चीनी की लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो है। बोरे में केवल {deliveredQuantity} किलो चीनी भरी जाती है और {discountPercent}% छूट दी जाती है। वास्तविक {targetRatePercent}% {targetDirection} के लिए कितना मार्कअप चाहिए?",
-      "एक डीलर {trueQuantity} किलो की जगह केवल {deliveredQuantity} किलो चीनी भरता है; वास्तविक लागत ₹{costPricePerTrueQuantity} है और छूट {discountPercent}% है। {targetRatePercent}% वास्तविक {targetDirection} के लिए आवश्यक मार्कअप प्रतिशत ज्ञात कीजिए।"
+      "चीनी की लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो है। दुकानदार पैकेट में केवल {deliveredQuantity} किलो भरता है और अंकित मूल्य पर {discountPercent}% छूट देता है। {targetRatePercent}% {targetDirection} के लिए उसे पूरे वजन की लागत से कितने प्रतिशत अधिक मूल्य अंकित करना चाहिए?",
+      "पैकेट पर {trueQuantity} किलो लिखा है लेकिन उसमें केवल {deliveredQuantity} किलो चीनी है। पूरे वजन की लागत ₹{costPricePerTrueQuantity} है। {discountPercent}% छूट देने के बाद भी {targetRatePercent}% {targetDirection} पाने के लिए दुकानदार को इस लागत से कितने प्रतिशत अधिक दाम लिखना चाहिए?"
     ],
     "pa": [
-      "ਖੰਡ ਦੀ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋ ਹੈ। ਬੋਰੀ ਵਿੱਚ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋ ਖੰਡ ਭਰੀ ਜਾਂਦੀ ਹੈ ਅਤੇ {discountPercent}% ਛੂਟ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ। ਅਸਲ {targetRatePercent}% {targetDirection} ਲਈ ਕਿੰਨਾ ਮਾਰਕਅੱਪ ਚਾਹੀਦਾ ਹੈ?",
-      "ਇੱਕ ਡੀਲਰ {trueQuantity} ਕਿਲੋ ਦੀ ਥਾਂ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋ ਖੰਡ ਭਰਦਾ ਹੈ; ਅਸਲ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਹੈ ਅਤੇ ਛੂਟ {discountPercent}% ਹੈ। {targetRatePercent}% ਅਸਲ {targetDirection} ਲਈ ਲੋੜੀਂਦਾ ਮਾਰਕਅੱਪ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।"
+      "ਖੰਡ ਦੀ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋ ਹੈ। ਦੁਕਾਨਦਾਰ ਪੈਕਟ ਵਿੱਚ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋ ਭਰਦਾ ਹੈ ਤੇ ਅੰਕਿਤ ਮੁੱਲ ਉੱਤੇ {discountPercent}% ਛੂਟ ਦਿੰਦਾ ਹੈ। {targetRatePercent}% {targetDirection} ਕਮਾਉਣ ਲਈ ਉਸ ਨੂੰ ਪੂਰੇ ਭਾਰ ਦੀ ਲਾਗਤ ਤੋਂ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਵੱਧ ਮੁੱਲ ਲਿਖਣਾ ਚਾਹੀਦਾ ਹੈ?",
+      "ਪੈਕਟ ਉੱਤੇ {trueQuantity} ਕਿਲੋ ਲਿਖਿਆ ਹੈ ਪਰ ਉਸ ਵਿੱਚ ਸਿਰਫ਼ {deliveredQuantity} ਕਿਲੋ ਖੰਡ ਹੈ। ਪੂਰੇ ਭਾਰ ਦੀ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਹੈ। {discountPercent}% ਛੂਟ ਦੇਣ ਮਗਰੋਂ ਵੀ {targetRatePercent}% {targetDirection} ਕਮਾਉਣ ਲਈ ਦੁਕਾਨਦਾਰ ਨੂੰ ਇਸ ਲਾਗਤ ਤੋਂ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਵੱਧ ਭਾਅ ਲਿਖਣਾ ਚਾਹੀਦਾ ਹੈ?"
     ]
   },
   "PNL-QL-131": {
@@ -746,30 +746,30 @@ const STEMS: Record<string, Record<AuthoredStemLanguage, readonly [string, strin
   },
   "PNL-QL-132": {
     "en": [
-      "A cement bag costing ₹{costPricePerTrueQuantity} for {trueQuantity} kg has its quoted price changed by {priceChangePercent}% in the {priceDirection} direction, while quantity is reduced by {shortQuantityPercent}%. Find the actual profit percentage.",
-      "For cement costing ₹{costPricePerTrueQuantity} per {trueQuantity} kg, the seller changes price by {priceChangePercent}% in the {priceDirection} direction and gives {shortQuantityPercent}% less quantity. What is the true profit percentage?"
+      "A dealer pays ₹{costPricePerTrueQuantity} for a {trueQuantity} kg bag of cement. He raises the price by {priceChangePercent}% but puts {shortQuantityPercent}% less cement in each bag. Find his actual profit percentage.",
+      "A bag labelled {trueQuantity} kg contains {shortQuantityPercent}% less cement. The dealer charges {priceChangePercent}% above the full bag cost of ₹{costPricePerTrueQuantity}. What percentage profit does he earn?"
     ],
     "hi": [
-      "सीमेंट की लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो है। उद्धृत मूल्य में {priceChangePercent}% {priceDirection} परिवर्तन किया जाता है और मात्रा {shortQuantityPercent}% कम दी जाती है। वास्तविक लाभ प्रतिशत ज्ञात कीजिए।",
-      "₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो लागत वाले सीमेंट में विक्रेता मूल्य को {priceChangePercent}% {priceDirection} बदलता है और {shortQuantityPercent}% कम मात्रा देता है। वास्तविक लाभ प्रतिशत क्या है?"
+      "एक व्यापारी {trueQuantity} किलो सीमेंट ₹{costPricePerTrueQuantity} में खरीदता है। वह दाम {priceChangePercent}% बढ़ाता है और हर बोरी में {shortQuantityPercent}% कम सीमेंट भरता है। उसका वास्तविक लाभ प्रतिशत ज्ञात कीजिए।",
+      "एक बोरी पर {trueQuantity} किलो लिखा है, लेकिन उसमें {shortQuantityPercent}% कम सीमेंट है। व्यापारी पूरी बोरी की लागत ₹{costPricePerTrueQuantity} से {priceChangePercent}% अधिक लेता है। उसे कितने प्रतिशत लाभ होता है?"
     ],
     "pa": [
-      "ਸੀਮੈਂਟ ਦੀ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋਗ੍ਰਾਮ ਹੈ। ਦੱਸੀ ਕੀਮਤ ਵਿੱਚ {priceChangePercent}% {priceDirection} ਬਦਲਾਅ ਕੀਤਾ ਜਾਂਦਾ ਹੈ ਅਤੇ ਮਾਤਰਾ {shortQuantityPercent}% ਘੱਟ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ। ਅਸਲ ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
-      "₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋਗ੍ਰਾਮ ਲਾਗਤ ਵਾਲੇ ਸੀਮੈਂਟ ਵਿੱਚ ਵਿਕਰੇਤਾ ਕੀਮਤ ਨੂੰ {priceChangePercent}% {priceDirection} ਬਦਲਦਾ ਹੈ ਅਤੇ {shortQuantityPercent}% ਘੱਟ ਮਾਤਰਾ ਦਿੰਦਾ ਹੈ। ਅਸਲ ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਕੀ ਹੈ?"
+      "ਇੱਕ ਵਪਾਰੀ {trueQuantity} ਕਿਲੋ ਸੀਮੈਂਟ ₹{costPricePerTrueQuantity} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ। ਉਹ ਭਾਅ {priceChangePercent}% ਵਧਾਉਂਦਾ ਹੈ ਅਤੇ ਹਰ ਬੋਰੀ ਵਿੱਚ {shortQuantityPercent}% ਘੱਟ ਸੀਮੈਂਟ ਭਰਦਾ ਹੈ। ਉਸ ਦਾ ਅਸਲ ਮੁਨਾਫ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+      "ਇੱਕ ਬੋਰੀ ਉੱਤੇ {trueQuantity} ਕਿਲੋ ਲਿਖਿਆ ਹੈ ਪਰ ਉਸ ਵਿੱਚ {shortQuantityPercent}% ਘੱਟ ਸੀਮੈਂਟ ਹੈ। ਵਪਾਰੀ ਪੂਰੀ ਬੋਰੀ ਦੀ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਤੋਂ {priceChangePercent}% ਵੱਧ ਲੈਂਦਾ ਹੈ। ਉਸ ਨੂੰ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਮੁਨਾਫ਼ਾ ਹੁੰਦਾ ਹੈ?"
     ]
   },
   "PNL-QL-133": {
     "en": [
-      "Animal feed costs ₹{costPricePerTrueQuantity} per {trueQuantity} kg. The quoted price changes by {priceChangePercent}% in the {priceDirection} direction and delivery is short by {shortQuantityPercent}%. Find the actual percentage gain or loss.",
-      "A seller changes the price of feed costing ₹{costPricePerTrueQuantity} per {trueQuantity} kg by {priceChangePercent}% in the {priceDirection} direction and supplies {shortQuantityPercent}% less. Determine the true percentage result."
+      "Animal feed costs ₹{costPricePerTrueQuantity} per {trueQuantity} kg. The seller applies a {priceChangePercent}% {priceDirection} to this cost and supplies {shortQuantityPercent}% less feed than billed. Find the actual profit or loss percentage.",
+      "A bag marked {trueQuantity} kg contains {shortQuantityPercent}% less feed. The price reflects a {priceChangePercent}% {priceDirection} on the full bag cost of ₹{costPricePerTrueQuantity}. What is the actual profit or loss percentage?"
     ],
     "hi": [
-      "पशु-आहार की लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो है। उद्धृत मूल्य में {priceChangePercent}% {priceDirection} परिवर्तन होता है और {shortQuantityPercent}% कम मात्रा दी जाती है। वास्तविक लाभ या हानि प्रतिशत ज्ञात कीजिए।",
-      "₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो लागत वाले पशु-आहार का मूल्य {priceChangePercent}% {priceDirection} बदला जाता है और {shortQuantityPercent}% कम दिया जाता है। वास्तविक प्रतिशत परिणाम ज्ञात कीजिए।"
+      "पशु-आहार की लागत ₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो है। लागत पर {priceChangePercent}% की {priceDirection} करके दाम तय होता है और {shortQuantityPercent}% कम मात्रा दी जाती है। वास्तविक लाभ या हानि प्रतिशत ज्ञात कीजिए।",
+      "₹{costPricePerTrueQuantity} प्रति {trueQuantity} किलो लागत वाले पशु-आहार के दाम में {priceChangePercent}% की {priceDirection} की जाती है और {shortQuantityPercent}% कम दिया जाता है। वास्तविक प्रतिशत परिणाम ज्ञात कीजिए।"
     ],
     "pa": [
-      "ਪਸ਼ੂ-ਚਾਰੇ ਦੀ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋਗ੍ਰਾਮ ਹੈ। ਦੱਸੀ ਕੀਮਤ ਵਿੱਚ {priceChangePercent}% {priceDirection} ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ ਅਤੇ {shortQuantityPercent}% ਘੱਟ ਮਾਤਰਾ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ। ਅਸਲ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
-      "₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋਗ੍ਰਾਮ ਲਾਗਤ ਵਾਲੇ ਪਸ਼ੂ-ਚਾਰੇ ਦੀ ਕੀਮਤ {priceChangePercent}% {priceDirection} ਬਦਲੀ ਜਾਂਦੀ ਹੈ ਅਤੇ {shortQuantityPercent}% ਘੱਟ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ। ਅਸਲ ਪ੍ਰਤੀਸ਼ਤ ਨਤੀਜਾ ਪਤਾ ਕਰੋ।"
+      "ਪਸ਼ੂ-ਚਾਰੇ ਦੀ ਲਾਗਤ ₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋਗ੍ਰਾਮ ਹੈ। ਕੀਮਤ ਵਿੱਚ {priceChangePercent}% {priceDirection} ਹੁੰਦੀ ਹੈ ਅਤੇ {shortQuantityPercent}% ਘੱਟ ਮਾਤਰਾ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ। ਅਸਲ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+      "₹{costPricePerTrueQuantity} ਪ੍ਰਤੀ {trueQuantity} ਕਿਲੋਗ੍ਰਾਮ ਲਾਗਤ ਵਾਲੇ ਪਸ਼ੂ-ਚਾਰੇ ਦੀ ਕੀਮਤ ਵਿੱਚ {priceChangePercent}% {priceDirection} ਹੁੰਦੀ ਹੈ ਅਤੇ {shortQuantityPercent}% ਘੱਟ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ। ਅਸਲ ਪ੍ਰਤੀਸ਼ਤ ਨਤੀਜਾ ਪਤਾ ਕਰੋ।"
     ]
   },
   "PNL-QL-134": {
@@ -2140,7 +2140,7 @@ export function hasPnlAuthoredStemVariants(qlId: string): boolean {
   return Boolean(STEMS[qlId]);
 }
 
-function hash(value: string): number {
+export function stemHash(value: string): number {
   let h = 2166136261;
   for (const character of value) {
     h ^= character.charCodeAt(0);
@@ -2158,7 +2158,7 @@ export function selectPnlAuthoredStem(input: Readonly<{
 }>): Readonly<{ stem: string; variant: number }> {
   const variants = STEMS[input.qlId]?.[input.language];
   if (!variants) return { stem: input.canonicalStem, variant: 0 };
-  const variant = hash(input.seed + ":" + input.qlId + ":authored-stem") % 3;
+  const variant = stemHash(input.seed + ":" + input.qlId + ":authored-stem") % 3;
   if (variant === 0) return { stem: input.canonicalStem, variant };
   const stem = variants[variant - 1]!.replace(/\{([A-Za-z][A-Za-z0-9_]*)\}/g, (token, key: string) =>
     key in input.variables ? String(input.variables[key]) : token,

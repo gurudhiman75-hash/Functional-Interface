@@ -397,22 +397,22 @@ function localizeDynamicSentence(
       ? `${match[2]} ${kg ? "किलो" : "इकाइयों"} की लागत ₹${match[1]}, वसूली ₹${match[4]}, दी गई मात्रा ${match[5]} ${kg ? "किलो" : "इकाइयाँ"}`
       : `${match[2]} ${kg ? "ਕਿਲੋ" : "ਇਕਾਈਆਂ"} ਦੀ ਲਾਗਤ ₹${match[1]}, ਵਸੂਲੀ ₹${match[4]}, ਦਿੱਤੀ ਮਾਤਰਾ ${match[5]} ${kg ? "ਕਿਲੋ" : "ਇਕਾਈਆਂ"}`;
   }
-  match = /^The dealer bought (.+) units at ₹(.+) each\.$/u.exec(value);
-  if (match) return language === "hi" ? `व्यापारी ने ${match[1]} इकाइयाँ ₹${match[2]} प्रति इकाई खरीदीं।` : `ਵਪਾਰੀ ਨੇ ${match[1]} ਇਕਾਈਆਂ ₹${match[2]} ਪ੍ਰਤੀ ਇਕਾਈ ਖਰੀਦੀਆਂ।`;
   match = /^The dealer bought (.+) units at ₹(.+) each and sold (.+) units at ₹(.+) each\.$/u.exec(value);
   if (match) {
     return language === "hi"
       ? `व्यापारी ने ${match[1]} इकाइयाँ ₹${match[2]} प्रति इकाई खरीदीं और ${match[3]} इकाइयाँ ₹${match[4]} प्रति इकाई बेचीं।`
       : `ਵਪਾਰੀ ਨੇ ${match[1]} ਇਕਾਈਆਂ ₹${match[2]} ਪ੍ਰਤੀ ਇਕਾਈ ਖਰੀਦੀਆਂ ਅਤੇ ${match[3]} ਇਕਾਈਆਂ ₹${match[4]} ਪ੍ਰਤੀ ਇਕਾਈ ਵੇਚੀਆਂ।`;
   }
-  match = /^(.+) units were sold at ₹(.+) each\.$/u.exec(value);
-  if (match) return language === "hi" ? `${match[1]} इकाइयाँ ₹${match[2]} प्रति इकाई बेची गईं।` : `${match[1]} ਇਕਾਈਆਂ ₹${match[2]} ਪ੍ਰਤੀ ਇਕਾਈ ਵੇਚੀਆਂ ਗਈਆਂ।`;
+  match = /^The dealer bought (.+) units at ₹(.+) each\.$/u.exec(value);
+  if (match) return language === "hi" ? `व्यापारी ने ${match[1]} इकाइयाँ ₹${match[2]} प्रति इकाई खरीदीं।` : `ਵਪਾਰੀ ਨੇ ${match[1]} ਇਕਾਈਆਂ ₹${match[2]} ਪ੍ਰਤੀ ਇਕਾਈ ਖਰੀਦੀਆਂ।`;
   match = /^(.+) units were sold at ₹(.+) each, while (.+) units recovered ₹(.+) each\.$/u.exec(value);
   if (match) {
     return language === "hi"
-      ? `${match[1]} इकाइयाँ ₹${match[2]} प्रति इकाई बेची गईं, जबकि ${match[3]} इकाइयों से ₹${match[4]} प्रति इकाई वसूले गए।`
-      : `${match[1]} ਇਕਾਈਆਂ ₹${match[2]} ਪ੍ਰਤੀ ਇਕਾਈ ਵੇਚੀਆਂ ਗਈਆਂ, ਜਦਕਿ ${match[3]} ਇਕਾਈਆਂ ਤੋਂ ₹${match[4]} ਪ੍ਰਤੀ ਇਕਾਈ ਵਸੂਲੇ ਗਏ।`;
+      ? `${match[1]} इकाइयाँ ₹${match[2]} प्रति इकाई के हिसाब से बेची गईं और शेष ${match[3]} इकाइयों से ₹${match[4]} प्रति इकाई प्राप्त हुए।`
+      : `${match[1]} ਇਕਾਈਆਂ ₹${match[2]} ਪ੍ਰਤੀ ਇਕਾਈ ਦੇ ਹਿਸਾਬ ਨਾਲ ਵੇਚੀਆਂ ਗਈਆਂ ਅਤੇ ਬਾਕੀ ${match[3]} ਇਕਾਈਆਂ ਤੋਂ ₹${match[4]} ਪ੍ਰਤੀ ਇਕਾਈ ਮਿਲੇ।`;
   }
+  match = /^(.+) units were sold at ₹(.+) each\.$/u.exec(value);
+  if (match) return language === "hi" ? `${match[1]} इकाइयाँ ₹${match[2]} प्रति इकाई बेची गईं।` : `${match[1]} ਇਕਾਈਆਂ ₹${match[2]} ਪ੍ਰਤੀ ਇਕਾਈ ਵੇਚੀਆਂ ਗਈਆਂ।`;
   match = /^Fixed cost is ₹(.+), variable cost is ₹(.+) per unit, and selling price is ₹(.+) per unit\.$/u.exec(value);
   if (match) {
     return language === "hi"

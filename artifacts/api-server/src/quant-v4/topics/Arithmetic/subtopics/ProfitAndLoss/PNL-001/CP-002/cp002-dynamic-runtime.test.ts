@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import {
   listPnlCp002DynamicQlIds,
   runPnlCp002DynamicPipeline,
+  runPnlCp002DynamicPipelineCanonical,
 } from "./cp002-dynamic-runtime";
 
 const qlIds = listPnlCp002DynamicQlIds();
@@ -154,7 +155,7 @@ for (const owners of workingFingerprintOwners.values()) {
   );
 }
 
-const ql070 = runPnlCp002DynamicPipeline({
+const ql070 = runPnlCp002DynamicPipelineCanonical({
   questionLanguageId: "PNL-QL-070",
   language: "en",
   seed: "pnl-ql070-data-sufficiency-regression",

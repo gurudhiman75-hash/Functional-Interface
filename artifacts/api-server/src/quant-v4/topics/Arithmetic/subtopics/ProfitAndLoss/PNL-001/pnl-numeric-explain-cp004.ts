@@ -48,12 +48,20 @@ function stagesOf(v: Vars): number[] | null {
 const ORD = (l: Lang, idx: number) => T(l, `stage ${idx + 1}`, `चरण ${idx + 1}`, `ਪੜਾਅ ${idx + 1}`);
 
 /** Walk a price through the stages; lines explain each step. */
-function walk(l: Lang, start: number, rates: number[], upTo = rates.length) {
+function walk(l: Lang, start: number, rates: number[], upTo = rates.length, ledger = false) {
   const lines: string[] = []; const prices = [start]; let cur = start;
   rates.slice(0, upTo).forEach((r, idx) => {
     const f = 100 + r, next = (cur * f) / 100;
     lines.push(
-      T(l, `In ${ORD(l, idx)} the ${pc(Math.abs(r))} ${r >= 0 ? "profit" : "loss"} is on this stage's own buying price, so it becomes ${m(f)}% of ${m(cur)}.`,
+      T(l, ledger
+        ? idx === 0 ? `The first ledger entry starts at ${rs(cur)}. Its selling price becomes the next cost.` : `For entry ${idx+1}, apply ${m(f)}% to ${rs(cur)} to find the next purchase price.`
+        : idx === 0
+        ? (start === 100 ? `A ${pc(Math.abs(r))} ${r >= 0 ? "gain" : "loss"} on the first 100 leaves ${m(next)}.`
+          : upTo < rates.length ? `We only need the price up to stage ${upTo}. Start with ${rs(cur)} and apply the first ${pc(Math.abs(r))} ${r>=0 ? "gain" : "loss"}.` : `The first trader ${r >= 0 ? "earns" : "loses"} ${rs(Math.abs(next-cur))} on a purchase of ${rs(cur)}.`)
+        : idx === upTo - 1
+        ? (start === 100 ? `The last ${pc(Math.abs(r))} ${r >= 0 ? "gain" : "loss"} applies to ${m(cur)}, bringing the index to ${m(next)}.`
+          : `The trader at this point pays ${rs(cur)} and ${r >= 0 ? "adds" : "deducts"} ${rs(Math.abs(cur-next))}.`)
+        : `At ${ORD(l, idx)}, a ${pc(Math.abs(r))} ${r >= 0 ? "profit" : "loss"} ${r >= 0 ? "raises" : "lowers"} the price from ${m(cur)} to ${m(next)}.`,
         `${ORD(l, idx)} में ${pc(Math.abs(r))} ${r >= 0 ? "लाभ" : "हानि"} इस चरण के अपने क्रय मूल्य पर है, इसलिए यह ${m(cur)} का ${m(f)}% हो जाता है।`,
         `${ORD(l, idx)} ਵਿੱਚ ${pc(Math.abs(r))} ${r >= 0 ? "ਮੁਨਾਫ਼ਾ" : "ਘਾਟਾ"} ਇਸ ਪੜਾਅ ਦੇ ਆਪਣੇ ਖਰੀਦ ਮੁੱਲ 'ਤੇ ਹੈ, ਇਸ ਲਈ ਇਹ ${m(cur)} ਦਾ ${m(f)}% ਬਣ ਜਾਂਦਾ ਹੈ।`),
       math(`${m(cur)}\\times\\frac{${m(f)}}{100}=${m(next)}`),
@@ -74,7 +82,7 @@ const chainToFinalSp: Composer = (i) => {
     ? T(l, `After the last transfer the buyer pays ${rs(final)}.`, `अंतिम हस्तांतरण के बाद खरीदार ${rs(final)} देता है।`, `ਆਖਰੀ ਤਬਾਦਲੇ ਤੋਂ ਬਾਅਦ ਖਰੀਦਦਾਰ ${rs(final)} ਦਿੰਦਾ ਹੈ।`)
     : qn === 115
       ? T(l, `Following the table to the end gives a final selling price of ${rs(final)}.`, `तालिका को अंत तक देखने पर अंतिम विक्रय मूल्य ${rs(final)} मिलता है।`, `ਸਾਰਣੀ ਨੂੰ ਅੰਤ ਤੱਕ ਵੇਖਣ 'ਤੇ ਅੰਤਿਮ ਵਿਕਰੀ ਮੁੱਲ ${rs(final)} ਮਿਲਦਾ ਹੈ।`)
-      : T(l, `So the final price is ${rs(final)}.`, `अतः अंतिम मूल्य ${rs(final)} है।`, `ਇਸ ਲਈ ਅੰਤਿਮ ਮੁੱਲ ${rs(final)} ਹੈ।`);
+      : T(l, `The final buyer pays ${rs(final)} after ${rates.length} transfers.`, `अतः अंतिम मूल्य ${rs(final)} है।`, `ਇਸ ਲਈ ਅੰਤਿਮ ਮੁੱਲ ${rs(final)} ਹੈ।`);
   return fin([...lines, closing], i);
 };
 
@@ -100,11 +108,11 @@ const finalToInitial: Composer = (i) => {
   if (has(v, "statementOne") && !close(init, num(v.initialCostPrice))) return null;
   return fin([
     ...ds,
-    T(l, `Each stage multiplies the price, so the whole chain multiplies the original cost by:`, `हर चरण मूल्य को गुणा करता है, इसलिए पूरी श्रृंखला मूल क्रय मूल्य को इससे गुणा करती है:`, `ਹਰ ਪੜਾਅ ਮੁੱਲ ਨੂੰ ਗੁਣਾ ਕਰਦਾ ਹੈ, ਇਸ ਲਈ ਪੂਰੀ ਲੜੀ ਅਸਲ ਲਾਗਤ ਨੂੰ ਇਸ ਨਾਲ ਗੁਣਾ ਕਰਦੀ ਹੈ:`),
+    T(l, i.qlId.endsWith("113") ? `Work back from ${rs(fp)} through the listed transactions.` : has(v, "statementOne") ? `Use the given stages to recover the starting price.` : `Each seller hands the next trader a new cost. Multiply the ${rates.length} price factors to link the first purchase to the last sale.`, `हर चरण मूल्य को गुणा करता है, इसलिए पूरी श्रृंखला मूल क्रय मूल्य को इससे गुणा करती है:`, `ਹਰ ਪੜਾਅ ਮੁੱਲ ਨੂੰ ਗੁਣਾ ਕਰਦਾ ਹੈ, ਇਸ ਲਈ ਪੂਰੀ ਲੜੀ ਅਸਲ ਲਾਗਤ ਨੂੰ ਇਸ ਨਾਲ ਗੁਣਾ ਕਰਦੀ ਹੈ:`),
     math(`${parts}=${m(factor)}`),
-    T(l, `The final price ${rs(fp)} is this multiple of the original cost, so divide to go back.`, `अंतिम मूल्य ${rs(fp)} मूल क्रय मूल्य का यही गुणज है, इसलिए पीछे जाने के लिए भाग दें।`, `ਅੰਤਿਮ ਮੁੱਲ ${rs(fp)} ਅਸਲ ਲਾਗਤ ਦਾ ਇਹੀ ਗੁਣਜ ਹੈ, ਇਸ ਲਈ ਪਿੱਛੇ ਜਾਣ ਲਈ ਭਾਗ ਕਰੋ।`),
+    T(l, has(v, "statementOne") ? `Divide the stated final amount of ${rs(fp)} by ${m(factor)}.` : `The final ${rs(fp)} represents ${m(factor)} times the initial outlay. Undo that change by division.`, `अंतिम मूल्य ${rs(fp)} मूल क्रय मूल्य का यही गुणज है, इसलिए पीछे जाने के लिए भाग दें।`, `ਅੰਤਿਮ ਮੁੱਲ ${rs(fp)} ਅਸਲ ਲਾਗਤ ਦਾ ਇਹੀ ਗੁਣਜ ਹੈ, ਇਸ ਲਈ ਪਿੱਛੇ ਜਾਣ ਲਈ ਭਾਗ ਕਰੋ।`),
     math(`\\frac{${m(fp)}}{${m(factor)}}=${m(init)}`),
-    T(l, `So the original cost price is ${rs(init)}.`, `अतः मूल क्रय मूल्य ${rs(init)} है।`, `ਇਸ ਲਈ ਅਸਲ ਲਾਗਤ ਮੁੱਲ ${rs(init)} ਹੈ।`),
+    T(l, i.qlId.endsWith("113") ? `The first buyer therefore spent ${rs(init)}.` : has(v, "statementOne") ? `The two pieces of information fix the starting price at ${rs(init)}.` : `Starting at ${rs(init)} and multiplying by ${m(factor)} takes us back to ${rs(fp)}.`, `अतः मूल क्रय मूल्य ${rs(init)} है।`, `ਇਸ ਲਈ ਅਸਲ ਲਾਗਤ ਮੁੱਲ ${rs(init)} ਹੈ।`),
   ], i);
 };
 function close(a: number, b: number) { return Math.abs(a - b) < 1e-4 * Math.max(1, Math.abs(b)); }
@@ -115,7 +123,7 @@ const chainToIntermediate: Composer = (i) => {
   if (!rates || !(k >= 1)) return null;
   const { lines, final } = walk(l, c, rates, k);
   if (!hasNum(i.answer, final)) return null;
-  return fin([...lines, T(l, `So the price right after stage ${k} is ${rs(final)}.`, `अतः चरण ${k} के ठीक बाद मूल्य ${rs(final)} है।`, `ਇਸ ਲਈ ਪੜਾਅ ${k} ਤੋਂ ਠੀਕ ਬਾਅਦ ਮੁੱਲ ${rs(final)} ਹੈ।`)], i);
+  return fin([...lines, T(l, `Stop here because the question asks for the price immediately after stage ${k}. Later sales cannot change this amount of ${rs(final)}.`, `अतः चरण ${k} के ठीक बाद मूल्य ${rs(final)} है।`, `ਇਸ ਲਈ ਪੜਾਅ ${k} ਤੋਂ ਠੀਕ ਬਾਅਦ ਮੁੱਲ ${rs(final)} ਹੈ।`)], i);
 };
 
 const stagesToOverall: Composer = (i) => {
@@ -125,7 +133,7 @@ const stagesToOverall: Composer = (i) => {
   const { lines, final } = walk(l, 100, rates);
   const rate = final - 100, word = rate > 0 ? PROFIT(l) : LOSS(l);
   const statementStyle = /\d/.test(answer) && !hasNum(answer, Math.abs(rate)) && Math.abs(rate) > 1e-9 || (/Statement|कथन|ਕਥਨ/.test(answer));
-  const lead = T(l, `Take the first buying price as 100 and pass it through every stage.`, `पहला क्रय मूल्य 100 मानकर उसे हर चरण से गुजारें।`, `ਪਹਿਲਾ ਖਰੀਦ ਮੁੱਲ 100 ਮੰਨ ਕੇ ਉਸਨੂੰ ਹਰ ਪੜਾਅ ਵਿੱਚੋਂ ਲੰਘਾਓ।`);
+  const lead = T(l, rates.length > 2 ? `Start with 100 so that the final change directly gives the percentage across ${rates.length} trades.` : /Statement/.test(answer) ? `Test the claims with a starting cost of 100.` : `Take the first buying price as 100 and pass it through every stage.`, `पहला क्रय मूल्य 100 मानकर उसे हर चरण से गुजारें।`, `ਪਹਿਲਾ ਖਰੀਦ ਮੁੱਲ 100 ਮੰਨ ਕੇ ਉਸਨੂੰ ਹਰ ਪੜਾਅ ਵਿੱਚੋਂ ਲੰਘਾਓ।`);
   if (/Statement|कथन|ਕਥਨ/.test(answer)) {
     if (!/2/.test(answer) || /[13]/.test(answer)) return null;
     const sum = rates.reduce((a, b) => a + b, 0);
@@ -202,7 +210,7 @@ const ledger: Composer = (i) => {
     const pa = prices[a], pb = prices[b];
     return fin([
       T(l, `Work out the price after each stage, one stage at a time.`, `हर चरण के बाद का मूल्य एक-एक करके निकालें।`, `ਹਰ ਪੜਾਅ ਤੋਂ ਬਾਅਦ ਦਾ ਮੁੱਲ ਇੱਕ-ਇੱਕ ਕਰਕੇ ਕੱਢੋ।`),
-      ...walk(l, c, rates, Math.max(a, b)).lines,
+      ...walk(l, c, rates, Math.max(a, b), true).lines,
       T(l, `Take the difference between the prices after stages ${a} and ${b}.`, `चरण ${a} और ${b} के बाद के मूल्यों का अंतर लें।`, `ਪੜਾਅ ${a} ਅਤੇ ${b} ਤੋਂ ਬਾਅਦ ਦੇ ਮੁੱਲਾਂ ਦਾ ਅੰਤਰ ਲਓ।`),
       math(`${m(Math.max(pa, pb))}-${m(Math.min(pa, pb))}=${m(Math.abs(pb - pa))}`),
     ], i);
@@ -212,7 +220,7 @@ const ledger: Composer = (i) => {
     const intro2 = i.qlId === "PNL-QL-116"
       ? T(l, `Only transaction ${k} is asked about, but its buying price depends on the stages before it, so start from the beginning.`, `केवल लेन-देन ${k} पूछा गया है, पर उसका क्रय मूल्य पहले के चरणों पर निर्भर है, इसलिए शुरू से चलें।`, `ਸਿਰਫ਼ ਲੈਣ-ਦੇਣ ${k} ਪੁੱਛਿਆ ਗਿਆ ਹੈ, ਪਰ ਉਸਦਾ ਖਰੀਦ ਮੁੱਲ ਪਹਿਲਾਂ ਦੇ ਪੜਾਵਾਂ 'ਤੇ ਨਿਰਭਰ ਹੈ, ਇਸ ਲਈ ਸ਼ੁਰੂ ਤੋਂ ਚੱਲੋ।`)
       : intro;
-    return fin([intro2, ...walk(l, c, rates, k - 1).lines, ...stageLine(k - 1),
+    return fin([intro2, ...walk(l, c, rates, k - 1, true).lines, ...stageLine(k - 1),
       T(l, `So transaction ${k} gives a ${rates[k - 1] >= 0 ? "profit" : "loss"} of ${rs(Math.abs(amounts[k - 1]))}.`, `अतः लेन-देन ${k} में ${rs(Math.abs(amounts[k - 1]))} ${rates[k - 1] >= 0 ? "लाभ" : "हानि"} होती है।`, `ਇਸ ਲਈ ਲੈਣ-ਦੇਣ ${k} ਵਿੱਚ ${rs(Math.abs(amounts[k - 1]))} ${rates[k - 1] >= 0 ? "ਮੁਨਾਫ਼ਾ" : "ਘਾਟਾ"} ਹੁੰਦੀ ਹੈ।`)], i);
   }
   return fin([
@@ -264,7 +272,7 @@ const middleTrader: Composer = (i) => {
   const { language: l, variables: v } = i;
   const p = num(v.purchasePrice), e = num(v.buyerExpense), gp = num(v.grossSellingPrice), c = num(v.commissionPercent);
   const cost = p + e, com = (gp * c) / 100, net = gp - com;
-  const tail = totalsToResult(l, cost, net, i.answer);
+  const tail = totalsToResult(l, cost, net, i.answer, i.qlId);
   if (!tail) return null;
   return fin([
     T(l, `The trader's cost includes the extra expense.`, `व्यापारी की लागत में अतिरिक्त खर्च भी शामिल है।`, `ਵਪਾਰੀ ਦੀ ਲਾਗਤ ਵਿੱਚ ਵਾਧੂ ਖ਼ਰਚ ਵੀ ਸ਼ਾਮਲ ਹੈ।`),

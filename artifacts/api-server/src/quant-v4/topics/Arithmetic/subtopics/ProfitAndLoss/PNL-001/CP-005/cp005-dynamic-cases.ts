@@ -82,14 +82,6 @@ const DECLARED_ACTUAL_PRESETS = [
   [40, 700n],
   [10, 880n],
 ] as const;
-// [billed amount as % of cost, delivered quantity] giving a whole-number actual profit rate.
-const TRUE_COST_PRESETS = [
-  [100, 800n],
-  [120, 800n],
-  [110, 880n],
-  [120, 960n],
-  [110, 800n],
-] as const;
 // [received quantity, delivered quantity] with the same buy and sell price: whole-number actual profit rate.
 const HEAVY_LIGHT_PRESETS = [
   [1200n, 800n],
@@ -198,12 +190,13 @@ function directFalseQuantity(
   costPricePerTrueQuantity: Money,
   quotedSellingPricePerNominalQuantity: Money,
   deliveredQuantity: bigint,
+  trueQuantity = TRUE_QUANTITY,
 ) {
   return solveDishonestTrade({
     mode: "FALSE_QUANTITY_AT_QUOTED_PRICE_TO_RESULT",
     costPricePerTrueQuantity,
     quotedSellingPricePerNominalQuantity,
-    trueQuantity: TRUE_QUANTITY,
+    trueQuantity,
     deliveredQuantity,
   });
 }
@@ -283,8 +276,20 @@ export function generatePnlCp005Case(
   const registry = taskRegistry.entries[qlId];
   if (!registry) throw new Error(`Unknown CP-005 QL: ${qlId}`);
   const random = createSeededRandom(`${seedValue}:${qlId}:parameters`);
-  const costPricePerTrueQuantity = rupees(pickNumber(random, COSTS));
-  const deliveredQuantity = pickDelivered(random);
+  const number = Number(qlId.slice(-3));
+  // Retail prices are per kg (1000 g), litre (1000 ml) or full bag.
+  const prices: Record<number, readonly number[]> = {
+    121: [40, 50, 60, 80], 122: [40, 60, 80, 100], 123: [40, 50, 60, 80],
+    124: [50, 60, 70], 125: [300, 600, 900, 1200],
+    129: [32, 40, 48], 130: [40, 44, 48], 131: [40, 60, 80],
+    132: [300, 350, 400, 450], 133: [900, 1000, 1200, 1500],
+    137: [400, 500, 600, 800], 138: [300, 350, 400, 450],
+    146: [40, 60, 80, 100],
+  };
+  const costPricePerTrueQuantity = rupees(pickNumber(random, prices[number] ?? COSTS));
+  const deliveredQuantity = number === 125
+    ? pickSeeded(random, [40n, 42n, 44n, 45n, 48n] as const)
+    : pickDelivered(random);
 
   switch (qlId) {
     case "PNL-QL-121": {
@@ -354,18 +359,20 @@ export function generatePnlCp005Case(
 
     case "PNL-QL-125":
     case "PNL-QL-148": {
+      const bagWeight = number === 125 ? 50n : TRUE_QUANTITY;
       const targetDirection = "PROFIT" as const;
       const targetRatePercent = rational(pickSeeded(random, [20, 25] as const));
       const quotedSellingPricePerNominalQuantity = solveDishonestTrade({
         mode: "TARGET_RATE_AND_FALSE_QUANTITY_TO_QUOTED_SP",
         costPricePerTrueQuantity,
-        trueQuantity: TRUE_QUANTITY,
+        trueQuantity: bagWeight,
         deliveredQuantity,
         targetDirection,
         targetRatePercent,
       }).quotedSellingPrice;
       const commonContext = {
         ...baseContext(costPricePerTrueQuantity, deliveredQuantity),
+        trueQuantity: bagWeight.toString(),
         quotedSellingPricePerNominalQuantity: cp005PlainMoney(
           quotedSellingPricePerNominalQuantity,
         ),
@@ -381,7 +388,7 @@ export function generatePnlCp005Case(
             mode: "TARGET_RATE_TO_DELIVERED_QUANTITY",
             costPricePerTrueQuantity,
             quotedSellingPricePerNominalQuantity,
-            trueQuantity: TRUE_QUANTITY,
+            trueQuantity: bagWeight,
             targetDirection,
             targetRatePercent,
           },
@@ -427,7 +434,7 @@ export function generatePnlCp005Case(
           mode: "TARGET_RATE_TO_DELIVERED_QUANTITY",
           costPricePerTrueQuantity,
           quotedSellingPricePerNominalQuantity,
-          trueQuantity: TRUE_QUANTITY,
+          trueQuantity: bagWeight,
           targetDirection,
           targetRatePercent,
         },
@@ -469,12 +476,12 @@ export function generatePnlCp005Case(
     case "PNL-QL-127":
     case "PNL-QL-128": {
       const purchasePricePerNominalQuantity = rupees(
-        pickSeeded(random, BUY_SELL_PRICES),
+        pickSeeded(random, [40, 50, 60] as const),
       );
       const sellingPricePerNominalQuantity =
         qlId === "PNL-QL-127"
           ? purchasePricePerNominalQuantity
-          : rupees(pickSeeded(random, BUY_SELL_PRICES));
+          : rupees(pickSeeded(random, [40, 50, 60] as const));
       const receivedQuantity = pickSeeded(random, RECEIVED_QUANTITIES);
       const lightQuantity = pickDelivered(random);
       return {
@@ -613,12 +620,12 @@ export function generatePnlCp005Case(
           costPricePerTrueQuantity,
           priceDirection,
           priceChangePercent,
-          trueQuantity: TRUE_QUANTITY,
+          trueQuantity: 50n,
           shortQuantityPercent,
         },
         context: {
           costPricePerTrueQuantity: cp005PlainMoney(costPricePerTrueQuantity),
-          trueQuantity: TRUE_QUANTITY.toString(),
+          trueQuantity: "50",
           priceDirection: priceDirection.toLowerCase(),
           priceChangePercent: cp005FormatRational(priceChangePercent),
           shortQuantityPercent: cp005FormatRational(shortQuantityPercent),
@@ -722,15 +729,18 @@ export function generatePnlCp005Case(
 
     case "PNL-QL-137":
     case "PNL-QL-138": {
-      const quotePreset = pickSeeded(random, TRUE_COST_PRESETS);
-      const deliveredQuantity = quotePreset[1];
+      // Pair the weight with a bill that gives an exact reverse calculation.
+      const [deliveredQuantity, billedPercent] = pickSeeded(random, [
+        [8n, 90], [8n, 100], [8n, 110], [8n, 120], [9n, 108], [9n, 126],
+      ] as const);
       const quotedSellingPricePerNominalQuantity = rupees(
-        (Number(costPricePerTrueQuantity.paise / 100n) * quotePreset[0]) / 100,
+        (Number(costPricePerTrueQuantity.paise / 100n) * billedPercent) / 100,
       );
       const forward = directFalseQuantity(
         costPricePerTrueQuantity,
         quotedSellingPricePerNominalQuantity,
         deliveredQuantity,
+        10n,
       );
       if (forward.direction === "NO_CHANGE") {
         throw new Error(`${qlId}: generated actual result has no direction.`);
@@ -744,7 +754,7 @@ export function generatePnlCp005Case(
             ? {
                 mode: "ACTUAL_RATE_FALSE_QUANTITY_AND_QUOTED_SP_TO_COST_PRICE",
                 quotedSellingPricePerNominalQuantity,
-                trueQuantity: TRUE_QUANTITY,
+                trueQuantity: 10n,
                 deliveredQuantity,
                 actualDirection: forward.direction,
                 actualRatePercent: forward.ratePercent,
@@ -752,7 +762,7 @@ export function generatePnlCp005Case(
             : {
                 mode: "ACTUAL_AMOUNT_FALSE_QUANTITY_AND_QUOTED_SP_TO_COST_PRICE",
                 quotedSellingPricePerNominalQuantity,
-                trueQuantity: TRUE_QUANTITY,
+                trueQuantity: 10n,
                 deliveredQuantity,
                 actualDirection: forward.direction,
                 actualAmount: forward.amount,
@@ -761,7 +771,7 @@ export function generatePnlCp005Case(
           quotedSellingPricePerNominalQuantity: cp005PlainMoney(
             quotedSellingPricePerNominalQuantity,
           ),
-          trueQuantity: TRUE_QUANTITY.toString(),
+          trueQuantity: "10",
           deliveredQuantity: deliveredQuantity.toString(),
           actualDirection: forward.direction.toLowerCase(),
           actualRatePercent: cp005FormatRational(forward.ratePercent),

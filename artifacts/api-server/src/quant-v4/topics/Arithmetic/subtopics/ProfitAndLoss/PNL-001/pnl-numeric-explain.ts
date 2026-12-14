@@ -136,7 +136,7 @@ const cpRateToSp: Composer = (input) => {
       isProfit ? `लाभ को क्रय मूल्य में जोड़ें।` : `हानि को क्रय मूल्य में से घटाएँ।`,
       isProfit ? `ਲਾਭ ਨੂੰ ਲਾਗਤ ਮੁੱਲ ਵਿੱਚ ਜੋੜੋ।` : `ਹਾਨੀ ਨੂੰ ਲਾਗਤ ਮੁੱਲ ਵਿੱਚੋਂ ਘਟਾਓ।`),
     math(`${m(cp)}${isProfit ? "+" : "-"}${m(amount)}=${m(sp)}`),
-    P(language, `So the selling price is ${rs(sp)}.`, `अतः विक्रय मूल्य ${rs(sp)} है।`, `ਇਸ ਲਈ ਵਿਕਰੀ ਮੁੱਲ ${rs(sp)} ਹੈ।`),
+    P(language, `With the ${word} of ${rs(amount)} included, the buyer pays ${rs(sp)}.`, `अतः विक्रय मूल्य ${rs(sp)} है।`, `ਇਸ ਲਈ ਵਿਕਰੀ ਮੁੱਲ ${rs(sp)} ਹੈ।`),
   ], input);
 };
 
@@ -158,7 +158,7 @@ const spRateToCp: Composer = (input) => {
       `इसलिए क्रय मूल्य = विक्रय मूल्य ÷ ${g(factor)} × 100।`,
       `ਇਸ ਲਈ ਲਾਗਤ ਮੁੱਲ = ਵਿਕਰੀ ਮੁੱਲ ÷ ${g(factor)} × 100।`),
     math(`\\frac{${m(sp)}}{${m(factor)}}\\times100=${m(cp)}`),
-    P(language, `So the cost price is ${rs(cp)}.`, `अतः क्रय मूल्य ${rs(cp)} है।`, `ਇਸ ਲਈ ਲਾਗਤ ਮੁੱਲ ${rs(cp)} ਹੈ।`),
+    P(language, `The full 100% corresponds to ${rs(cp)}, the amount originally paid.`, `अतः क्रय मूल्य ${rs(cp)} है।`, `ਇਸ ਲਈ ਲਾਗਤ ਮੁੱਲ ${rs(cp)} ਹੈ।`),
   ], input);
 };
 
@@ -173,7 +173,7 @@ const amountRateToCp: Composer = (input) => {
   return finish([
     P(language, `The ${word} of ${rs(amount)} is ${pct(r)} of the cost price.`, `${rs(amount)} का ${word}, क्रय मूल्य का ${pct(r)} है।`, `${rs(amount)} ਦਾ ${word}, ਲਾਗਤ ਮੁੱਲ ਦਾ ${pct(r)} ਹੈ।`),
     math(`\\frac{${m(amount)}}{${m(r)}}\\times100=${m(cp)}`),
-    P(language, `So the cost price is ${rs(cp)}.`, `अतः क्रय मूल्य ${rs(cp)} है।`, `ਇਸ ਲਈ ਲਾਗਤ ਮੁੱਲ ${rs(cp)} ਹੈ।`),
+    P(language, `Check that ${pct(r)} of ${rs(cp)} gives the stated ${word} of ${rs(amount)}.`, `अतः क्रय मूल्य ${rs(cp)} है।`, `ਇਸ ਲਈ ਲਾਗਤ ਮੁੱਲ ${rs(cp)} ਹੈ।`),
   ], input);
 };
 
@@ -248,7 +248,7 @@ const profitCpToMarginSp: Composer = (input) => {
   const rate = (r / (100 + r)) * 100;
   if (!close(rate, answerNumber(input.answer))) return null;
   return finish([
-    P(language, `Take the cost price as 100. The profit is ${m(r)}, so the selling price is ${m(100 + r)}.`, `क्रय मूल्य 100 मान लें। लाभ ${m(r)} है, इसलिए विक्रय मूल्य ${m(100 + r)} होगा।`, `ਲਾਗਤ ਮੁੱਲ 100 ਮੰਨ ਲਓ। ਲਾਭ ${m(r)} ਹੈ, ਇਸ ਲਈ ਵਿਕਰੀ ਮੁੱਲ ${m(100 + r)} ਹੋਵੇਗਾ।`),
+    P(language, `To find the share of the selling price, start with a cost of 100. The profit is ${m(r)}, so the selling price is ${m(100 + r)}.`, `क्रय मूल्य 100 मान लें। लाभ ${m(r)} है, इसलिए विक्रय मूल्य ${m(100 + r)} होगा।`, `ਲਾਗਤ ਮੁੱਲ 100 ਮੰਨ ਲਓ। ਲਾਭ ${m(r)} ਹੈ, ਇਸ ਲਈ ਵਿਕਰੀ ਮੁੱਲ ${m(100 + r)} ਹੋਵੇਗਾ।`),
     P(language, `Now measure the same profit against the selling price.`, `अब इसी लाभ को विक्रय मूल्य के आधार पर निकालें।`, `ਹੁਣ ਇਸੇ ਲਾਭ ਨੂੰ ਵਿਕਰੀ ਮੁੱਲ ਦੇ ਆਧਾਰ 'ਤੇ ਕੱਢੋ।`),
     math(`\\frac{${m(r)}}{${m(100 + r)}}\\times100=${m(rate)}\\%`),
   ], input);
@@ -281,7 +281,7 @@ const cpAmountToSp: Composer = (input) => {
       isProfit ? `विक्रय मूल्य = क्रय मूल्य + लाभ।` : `विक्रय मूल्य = क्रय मूल्य − हानि।`,
       isProfit ? `ਵਿਕਰੀ ਮੁੱਲ = ਲਾਗਤ ਮੁੱਲ + ਲਾਭ।` : `ਵਿਕਰੀ ਮੁੱਲ = ਲਾਗਤ ਮੁੱਲ − ਹਾਨੀ।`),
     math(`${m(cp)}${isProfit ? "+" : "-"}${m(a)}=${m(sp)}`),
-    P(language, `So the selling price is ${rs(sp)}.`, `अतः विक्रय मूल्य ${rs(sp)} है।`, `ਇਸ ਲਈ ਵਿਕਰੀ ਮੁੱਲ ${rs(sp)} ਹੈ।`),
+    P(language, `The sale brings in ${rs(sp)}, which is ${rs(a)} ${isProfit ? "above" : "below"} cost.`, `अतः विक्रय मूल्य ${rs(sp)} है।`, `ਇਸ ਲਈ ਵਿਕਰੀ ਮੁੱਲ ${rs(sp)} ਹੈ।`),
   ], input) + (w ? "" : "");
 };
 
@@ -296,7 +296,7 @@ const spAmountToCp: Composer = (input) => {
       isProfit ? `विक्रय मूल्य में लाभ शामिल है, इसलिए उसे घटाने पर क्रय मूल्य मिलेगा।` : `विक्रय मूल्य लागत से ${rs(a)} कम है, इसलिए हानि जोड़ने पर क्रय मूल्य मिलेगा।`,
       isProfit ? `ਵਿਕਰੀ ਮੁੱਲ ਵਿੱਚ ਲਾਭ ਸ਼ਾਮਲ ਹੈ, ਇਸ ਲਈ ਉਸਨੂੰ ਘਟਾਉਣ 'ਤੇ ਲਾਗਤ ਮੁੱਲ ਮਿਲੇਗਾ।` : `ਵਿਕਰੀ ਮੁੱਲ ਲਾਗਤ ਤੋਂ ${rs(a)} ਘੱਟ ਹੈ, ਇਸ ਲਈ ਹਾਨੀ ਜੋੜਨ 'ਤੇ ਲਾਗਤ ਮੁੱਲ ਮਿਲੇਗਾ।`),
     math(`${m(sp)}${isProfit ? "-" : "+"}${m(a)}=${m(cp)}`),
-    P(language, `So the cost price is ${rs(cp)}.`, `अतः क्रय मूल्य ${rs(cp)} है।`, `ਇਸ ਲਈ ਲਾਗਤ ਮੁੱਲ ${rs(cp)} ਹੈ।`),
+    P(language, `Reversing the ${isProfit ? "profit" : "loss"} of ${rs(a)} brings us back to ${rs(cp)}.`, `अतः क्रय मूल्य ${rs(cp)} है।`, `ਇਸ ਲਈ ਲਾਗਤ ਮੁੱਲ ${rs(cp)} ਹੈ।`),
   ], input);
 };
 
@@ -338,7 +338,7 @@ const rateToFraction: Composer = (input) => {
   const w = WORDS[language];
   const word = isProfit ? w.profit : w.loss;
   return finish([
-    P(language, `Take the cost price as 100. The selling price is ${m(sp)}.`, `क्रय मूल्य 100 मान लें। विक्रय मूल्य ${m(sp)} होगा।`, `ਲਾਗਤ ਮੁੱਲ 100 ਮੰਨ ਲਓ। ਵਿਕਰੀ ਮੁੱਲ ${m(sp)} ਹੋਵੇਗਾ।`),
+    P(language, `For every 100 spent, the ${word} is ${m(r)}. The selling price is ${m(sp)}.`, `क्रय मूल्य 100 मान लें। विक्रय मूल्य ${m(sp)} होगा।`, `ਲਾਗਤ ਮੁੱਲ 100 ਮੰਨ ਲਓ। ਵਿਕਰੀ ਮੁੱਲ ${m(sp)} ਹੋਵੇਗਾ।`),
     P(language, `The ${word} is ${m(r)} out of this selling price.`, `${word} इस विक्रय मूल्य में से ${m(r)} है।`, `${word} ਇਸ ਵਿਕਰੀ ਮੁੱਲ ਵਿੱਚੋਂ ${m(r)} ਹੈ।`),
     math(`\\frac{${m(r)}}{${m(sp)}}=\\frac{${r / d}}{${sp / d}}`),
     void w as unknown as string,
@@ -381,7 +381,7 @@ const spDifferenceTwoRatesToCp: Composer = (input) => {
       : P(language, `Both prices are ${w.profit} prices, so they differ by ${pct(r2)} − ${pct(r1)} = ${pct(gap)} of the cost price.`, `दोनों मूल्य ${w.profit} वाले हैं, इसलिए अंतर क्रय मूल्य का ${pct(r2)} − ${pct(r1)} = ${pct(gap)} है।`, `ਦੋਵੇਂ ਮੁੱਲ ${w.profit} ਵਾਲੇ ਹਨ, ਇਸ ਲਈ ਅੰਤਰ ਲਾਗਤ ਮੁੱਲ ਦਾ ${pct(r2)} − ${pct(r1)} = ${pct(gap)} ਹੈ।`),
     math(`${m(gap)}\\%\\ \\text{${P(language, "of CP", "क्रय मूल्य का", "ਲਾਗਤ ਮੁੱਲ ਦਾ")}}=${m(d)}`),
     math(`CP=\\frac{${m(d)}\\times100}{${m(gap)}}=${m(cp)}`),
-    P(language, `So the cost price is ${rs(cp)}.`, `अतः क्रय मूल्य ${rs(cp)} है।`, `ਇਸ ਲਈ ਲਾਗਤ ਮੁੱਲ ${rs(cp)} ਹੈ।`),
+    P(language, `A gap of ${gap} percentage points accounts for ${rs(d)}, so the original cost was ${rs(cp)}.`, `अतः क्रय मूल्य ${rs(cp)} है।`, `ਇਸ ਲਈ ਲਾਗਤ ਮੁੱਲ ${rs(cp)} ਹੈ।`),
   ], input);
 };
 
@@ -443,6 +443,20 @@ const englishGuidance: Readonly<Record<string, string>> = {
   CP_RATE_TO_AMOUNT: "We need just the change in value. Multiplying the original cost by the rate as a fraction gives that change.",
   CP_AMOUNT_TO_SP: "The seller must receive more than the original cost to make a profit and less to make a loss.",
   SP_AMOUNT_TO_CP: "Work backwards from the money received. Undo the gain or loss to get back to the amount originally paid.",
+  "PNL-QL-028": "Profit is part of the price the buyer pays. Use that entire payment as the denominator.",
+  "PNL-QL-029": "After a loss the selling price is smaller than cost. Measure the lost amount against this smaller sum.",
+  "PNL-QL-030": "Both offers start at the same cost, so only the extra profit separates the two prices.",
+  "PNL-QL-031": "One price lies above cost and the other below it. The gap spans both the gain and the loss.",
+  "PNL-QL-049": "First find the selling price that meets the target. The reduction from the marked price gives the discount.",
+  "PNL-QL-063": "The missing parts represent the saving. Compare them with all the parts of the original marked price.",
+  "PNL-QL-109": "The commission comes out of the quoted amount. The owner receives only the remaining percentage of that amount.",
+  "PNL-QL-156": "The lost units still cost money to produce. The usable units must cover that expense as well.",
+  "PNL-QL-160": "At break-even each unit must pay for itself and also cover an equal share of the fixed expense.",
+  "PNL-QL-166": "Subtract the purchase and flat charges first. Only the unexplained expense represents overhead on the purchase.",
+  "PNL-QL-172": "Each unit needs to cover its own variable cost and a share of both fixed expenses and target profit.",
+  "PNL-QL-173": "Only the contribution from each rupee of sales goes towards fixed expenses. Divide by that share to recover total sales.",
+  "PNL-QL-181": "The platform keeps part of the advertised price. Work backwards from the amount the seller needs to keep.",
+  "PNL-QL-185": "All the amounts have the same positive factor. It cancels when we divide the overhead by the purchase price.",
   "PNL-QL-024": "The profit is already expressed as a share of cost, so we can convert the fraction directly to a percentage.",
   "PNL-QL-025": "Read the denominator as the original cost in equal parts. The numerator counts how many of those parts were lost.",
   "PNL-QL-026": "Take the denominator as the selling price in parts. Subtract the profit in parts to find the cost.",

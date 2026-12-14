@@ -7,7 +7,7 @@ type Vars = Readonly<Record<string, unknown>>;
 
 const num = (v: unknown): number => Number(String(v ?? "").replace(/[₹,%\s,]/g, ""));
 const m = (x: number) => String(Number(x.toFixed(4)));
-const g = (x: number) => Number(x.toFixed(2)).toLocaleString("en-US", { maximumFractionDigits: 2, useGrouping: false });
+const g = (x: number) => (Math.round(x * 100 + 1e-8) / 100).toLocaleString("en-US", { maximumFractionDigits: 2, useGrouping: false });
 const rs = (x: number) => `₹${g(x)}`;
 const pc = (x: number) => `${g(x)}%`;
 const math = (e: string) => `$$${e}$$`;
@@ -21,7 +21,8 @@ const sgn = (dir: unknown, rate: unknown) => (String(dir) === "loss" ? -num(rate
 
 function hasNum(answer: string, value: number): boolean {
   const a = answer.replace(/,/g, "");
-  const v = Number(value.toFixed(2));
+  // Stabilize half-paise and half-percent ties after floating-point division.
+  const v = Math.round(value * 100 + 1e-8) / 100;
   return [String(v), v.toFixed(2), v.toFixed(1)].some((c) => new RegExp(`(^|[^\\d.])${c.replace(".", "\\.")}(?![\\d])`).test(a));
 }
 /** Snap to the delivered answer when the stored target was rounded (within 2%); flag approximate. */
@@ -33,12 +34,25 @@ function snap(answer: string, value: number): [number, boolean] {
 }
 const eqs = (approx: boolean) => (approx ? "\\approx" : "=");
 
-const costOfDelivered = (l: Lang, C: number, Q: number, D: number) => [
-  T(l, `The seller really gives only ${m(D)} out of ${m(Q)}, so the goods he hands over cost him:`, `विक्रेता वास्तव में ${m(Q)} में से केवल ${m(D)} देता है, इसलिए दिए गए माल की उसे लागत:`, `ਵਿਕਰੇਤਾ ਅਸਲ ਵਿੱਚ ${m(Q)} ਵਿੱਚੋਂ ਸਿਰਫ਼ ${m(D)} ਦਿੰਦਾ ਹੈ, ਇਸ ਲਈ ਦਿੱਤੇ ਮਾਲ ਦੀ ਉਸਨੂੰ ਲਾਗਤ:`),
+function groupFor(id: string): number {
+  const n = Number(id.slice(-3));
+  if ([123, 124].includes(n)) return 1;
+  if ([129, 132, 133, 146].includes(n)) return 2;
+  if ([126, 130, 131].includes(n)) return 3;
+  return 0;
+}
+
+const costOfDelivered = (id: string, l: Lang, C: number, Q: number, D: number) => [
+  T(l, id.endsWith("126") ? `Start with the cost of ${m(D)} fasteners, since only those go into the packet.` : [
+      `The customer gets ${m(D)} of the billed ${m(Q)}. That fraction of ${rs(C)} is the cost to the seller.`,
+      `Only ${m(D)} units leave the shop. Multiply the full cost of ${rs(C)} by ${m(D)}/${m(Q)}.`,
+      id.endsWith("129") || id.endsWith("146") ? `The discount sets the bill, but the cost depends on the ${m(D)} grams supplied.` : `The price change affects the bill. The quantity change determines how much of the ${rs(C)} cost to count.`,
+      `Before setting a price, work out what the ${m(D)} units actually supplied cost.`,
+    ][groupFor(id)], `पूरी मात्रा की लागत ${rs(C)} है। ग्राहक को ${m(Q)} में से केवल ${m(D)} मिले, इसलिए लागत का ${m(D)}/${m(Q)} हिस्सा लें।`, `ਪੂਰੀ ਮਾਤਰਾ ਦੀ ਲਾਗਤ ${rs(C)} ਹੈ। ਗਾਹਕ ਨੂੰ ${m(Q)} ਵਿੱਚੋਂ ਸਿਰਫ਼ ${m(D)} ਮਿਲੇ, ਇਸ ਲਈ ਲਾਗਤ ਦਾ ${m(D)}/${m(Q)} ਹਿੱਸਾ ਲਓ।`),
   math(`${m(C)}\\times\\frac{${m(D)}}{${m(Q)}}=${m(C * D / Q)}`),
 ];
 
-function resultLines(l: Lang, S: number, cost: number): string[] {
+function resultLines(id: string, l: Lang, S: number, cost: number): string[] {
   const diff = S - cost, rate = (Math.abs(diff) / cost) * 100, word = diff >= 0 ? PROFIT(l) : LOSS(l);
   if (Math.abs(diff) < 1e-6) {
     return [
@@ -48,11 +62,23 @@ function resultLines(l: Lang, S: number, cost: number): string[] {
     ];
   }
   return [
-    T(l, `He collects ${rs(S)} against that cost.`, `उसे इस लागत के मुकाबले ${rs(S)} मिलते हैं।`, `ਉਸਨੂੰ ਇਸ ਲਾਗਤ ਦੇ ਮੁਕਾਬਲੇ ${rs(S)} ਮਿਲਦੇ ਹਨ।`),
+    T(l, [
+      `Compare the bill of ${rs(S)} with the ${rs(cost)} spent on those goods.`,
+      `The seller takes ${rs(S)} for goods worth ${rs(cost)} at cost.`,
+      `After the price adjustment, the seller collects ${rs(S)}. The goods supplied cost ${rs(cost)}.`,
+    ][groupFor(id)], `उसे इस लागत के मुकाबले ${rs(S)} मिलते हैं।`, `ਉਸਨੂੰ ਇਸ ਲਾਗਤ ਦੇ ਮੁਕਾਬਲੇ ${rs(S)} ਮਿਲਦੇ ਹਨ।`),
     math(diff >= 0 ? `${m(S)}-${m(cost)}=${m(diff)}` : `${m(cost)}-${m(S)}=${m(-diff)}`),
-    T(l, `The percentage is measured on the real cost of what was delivered.`, `प्रतिशत दिए गए माल की वास्तविक लागत पर निकाला जाता है।`, `ਪ੍ਰਤੀਸ਼ਤ ਦਿੱਤੇ ਮਾਲ ਦੀ ਅਸਲ ਲਾਗਤ 'ਤੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ।`),
+    T(l, [
+      `Divide the ${word} by ${rs(cost)}, the amount invested in the goods supplied.`,
+      `The advertised rate uses a full measure. For the actual rate, use the smaller cost of ${rs(cost)}.`,
+      `The ${word} of ${rs(Math.abs(diff))} came from spending ${rs(cost)}, so use that as the base.`,
+    ][groupFor(id)], `${rs(cost)} खर्च करने पर ${rs(Math.abs(diff))} का ${word} हुआ। प्रतिशत निकालने के लिए इस अंतर को ${rs(cost)} से भाग दें।`, `${rs(cost)} ਖ਼ਰਚ ਕਰਨ ਉੱਤੇ ${rs(Math.abs(diff))} ਦਾ ${word} ਹੋਇਆ। ਪ੍ਰਤੀਸ਼ਤ ਕੱਢਣ ਲਈ ਇਸ ਫ਼ਰਕ ਨੂੰ ${rs(cost)} ਨਾਲ ਭਾਗ ਦਿਓ।`),
     math(`\\frac{${m(Math.abs(diff))}}{${m(cost)}}\\times100=${m(rate)}\\%`),
-    T(l, `So the real ${word} is ${pc(rate)}.`, `अतः वास्तविक ${word} ${pc(rate)} है।`, `ਇਸ ਲਈ ਅਸਲ ${word} ${pc(rate)} ਹੈ।`),
+    T(l, id.endsWith("143") ? `Supplying fewer items gives a ${pc(rate)} ${word} on the carton.` : [
+      `The seller makes a ${word} of ${rs(Math.abs(diff))}, or ${pc(rate)} of cost.`,
+      `The actual ${word} on this short measure is ${pc(rate)}.`,
+      id.endsWith("129") || id.endsWith("146") ? `Even after discount, the actual ${word} amounts to ${pc(rate)}.` : `Combining the new price with the smaller quantity gives a ${pc(rate)} ${word}.`,
+    ][groupFor(id)], `अतः वास्तविक ${word} ${pc(rate)} है।`, `ਇਸ ਲਈ ਅਸਲ ${word} ${pc(rate)} ਹੈ।`),
   ];
 }
 
@@ -68,7 +94,7 @@ const falseQuantityResult: Composer = (i) => {
     : i.qlId === "PNL-QL-143"
       ? [T(l, `The customer pays the cost of ${m(Q)} items but receives fewer.`, `ग्राहक ${m(Q)} वस्तुओं की लागत देता है पर कम वस्तुएँ पाता है।`, `ਗਾਹਕ ${m(Q)} ਵਸਤਾਂ ਦੀ ਲਾਗਤ ਦਿੰਦਾ ਹੈ ਪਰ ਘੱਟ ਵਸਤਾਂ ਪਾਉਂਦਾ ਹੈ।`)]
       : [];
-  return fin([...lead, ...costOfDelivered(l, C, Q, D), ...resultLines(l, S, cost)], i);
+  return fin([...lead, ...costOfDelivered(i.qlId, l, C, Q, D), ...resultLines(i.qlId, l, S, cost)], i);
 };
 
 /** QL-123, 124: declared rate on cost, but short delivery. */
@@ -80,7 +106,7 @@ const declaredFalse: Composer = (i) => {
   return fin([
     T(l, `The declared ${pc(Math.abs(d))} ${d >= 0 ? "profit" : "loss"} is on the cost of the full ${m(Q)}, so the price charged is:`, `घोषित ${pc(Math.abs(d))} ${d >= 0 ? "लाभ" : "हानि"} पूरे ${m(Q)} की लागत पर है, इसलिए लिया गया मूल्य:`, `ਐਲਾਨਿਆ ${pc(Math.abs(d))} ${d >= 0 ? "ਮੁਨਾਫ਼ਾ" : "ਘਾਟਾ"} ਪੂਰੇ ${m(Q)} ਦੀ ਲਾਗਤ 'ਤੇ ਹੈ, ਇਸ ਲਈ ਲਿਆ ਮੁੱਲ:`),
     math(`${m(C)}\\times\\frac{${m(100 + d)}}{100}=${m(S)}`),
-    ...costOfDelivered(l, C, Q, D), ...resultLines(l, S, cost)], i);
+    ...costOfDelivered(i.qlId, l, C, Q, D), ...resultLines(i.qlId, l, S, cost)], i);
 };
 
 /** QL-125: required delivered quantity for a target, quoted price given. */
@@ -92,7 +118,7 @@ const targetToDelivered: Composer = (i) => {
   return fin([
     T(l, `The price charged is ${rs(S)}. For a ${pc(Math.abs(t))} ${t >= 0 ? "profit" : "loss"}, the goods delivered must cost:`, `लिया गया मूल्य ${rs(S)} है। ${pc(Math.abs(t))} ${t >= 0 ? "लाभ" : "हानि"} के लिए दिए गए माल की लागत होनी चाहिए:`, `ਲਿਆ ਮੁੱਲ ${rs(S)} ਹੈ। ${pc(Math.abs(t))} ${t >= 0 ? "ਮੁਨਾਫ਼ਾ" : "ਘਾਟਾ"} ਲਈ ਦਿੱਤੇ ਮਾਲ ਦੀ ਲਾਗਤ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ:`),
     math(`\\frac{${m(S)}\\times100}{${m(100 + t)}}=${m(need)}`),
-    T(l, `Goods worth ${rs(C)} make ${m(Q)}, so this much cost corresponds to:`, `${rs(C)} का माल ${m(Q)} होता है, इसलिए इतनी लागत का माल:`, `${rs(C)} ਦਾ ਮਾਲ ${m(Q)} ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ ਇੰਨੀ ਲਾਗਤ ਦਾ ਮਾਲ:`),
+    T(l, `Since ${m(Q)} kg cost ${rs(C)}, the same fraction of ${m(Q)} kg will cost ${rs(need)}. This gives the weight in each bag.`, `${m(Q)} किलो की लागत ${rs(C)} है। इसलिए ${rs(need)} में जितना माल आएगा, उतना ही वजन हर बोरी में होना चाहिए।`, `${m(Q)} ਕਿਲੋ ਦੀ ਲਾਗਤ ${rs(C)} ਹੈ। ਇਸ ਲਈ ${rs(need)} ਵਿੱਚ ਜਿੰਨਾ ਮਾਲ ਆਵੇਗਾ, ਓਨਾ ਹੀ ਭਾਰ ਹਰ ਬੋਰੀ ਵਿੱਚ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ।`),
     math(`\\frac{${m(need)}}{${m(C)}}\\times${m(Q)}${eqs(ap)}${m(D)}`),
   ], i);
 };
@@ -103,7 +129,7 @@ const targetToQuoted: Composer = (i) => {
   const C = num(v.costPricePerTrueQuantity), Q = num(v.trueQuantity), D = num(v.deliveredQuantity), t = sgn(v.targetDirection, v.targetRatePercent);
   const cost = (C * D) / Q, S = (cost * (100 + t)) / 100;
   if (!hasNum(i.answer, S)) return null;
-  return fin([...costOfDelivered(l, C, Q, D),
+  return fin([...costOfDelivered(i.qlId, l, C, Q, D),
     T(l, `Add the ${pc(Math.abs(t))} ${t >= 0 ? "profit" : "loss"} on this real cost to get the price to charge.`, `इस वास्तविक लागत पर ${pc(Math.abs(t))} ${t >= 0 ? "लाभ" : "हानि"} जोड़कर लेने योग्य मूल्य मिलता है।`, `ਇਸ ਅਸਲ ਲਾਗਤ 'ਤੇ ${pc(Math.abs(t))} ${t >= 0 ? "ਮੁਨਾਫ਼ਾ" : "ਘਾਟਾ"} ਜੋੜ ਕੇ ਲੈਣ ਯੋਗ ਮੁੱਲ ਮਿਲਦਾ ਹੈ।`),
     math(`${m(cost)}\\times\\frac{${m(100 + t)}}{100}=${m(S)}`)], i);
 };
@@ -136,7 +162,7 @@ const markupDiscountFalse: Composer = (i) => {
     math(`${m(C)}\\times\\frac{${m(100 + mk)}}{100}=${m(mp)}`),
     T(l, `After the ${pc(d)} discount, the customer pays:`, `${pc(d)} छूट के बाद ग्राहक देता है:`, `${pc(d)} ਛੂਟ ਤੋਂ ਬਾਅਦ ਗਾਹਕ ਦਿੰਦਾ ਹੈ:`),
     math(`${m(mp)}\\times\\frac{${m(100 - d)}}{100}=${m(sp)}`),
-    ...costOfDelivered(l, C, Q, D), ...resultLines(l, sp, cost)], i);
+    ...costOfDelivered(i.qlId, l, C, Q, D), ...resultLines(i.qlId, l, sp, cost)], i);
 };
 
 /** QL-130: required markup. */
@@ -145,7 +171,7 @@ const targetToMarkup: Composer = (i) => {
   const C = num(v.costPricePerTrueQuantity), Q = num(v.trueQuantity), D = num(v.deliveredQuantity), d = num(v.discountPercent), t = sgn(v.targetDirection, v.targetRatePercent);
   const cost = (C * D) / Q, sp = (cost * (100 + t)) / 100, mp = (sp * 100) / (100 - d), mk0 = ((mp - C) / C) * 100, [mk, ap] = snap(i.answer, mk0);
   if (!hasNum(i.answer, mk)) return null;
-  return fin([...costOfDelivered(l, C, Q, D),
+  return fin([...costOfDelivered(i.qlId, l, C, Q, D),
     T(l, `For a ${pc(t)} actual profit, the selling price must be:`, `${pc(t)} वास्तविक लाभ के लिए विक्रय मूल्य होना चाहिए:`, `${pc(t)} ਅਸਲ ਮੁਨਾਫ਼ੇ ਲਈ ਵਿਕਰੀ ਮੁੱਲ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ:`),
     math(`${m(cost)}\\times\\frac{${m(100 + t)}}{100}=${m(sp)}`),
     T(l, `This is ${pc(100 - d)} of the marked price, because a ${pc(d)} discount is allowed.`, `यह अंकित मूल्य का ${pc(100 - d)} है, क्योंकि ${pc(d)} छूट दी जाती है।`, `ਇਹ ਅੰਕਿਤ ਮੁੱਲ ਦਾ ${pc(100 - d)} ਹੈ, ਕਿਉਂਕਿ ${pc(d)} ਛੂਟ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ।`),
@@ -160,7 +186,7 @@ const targetToDiscount: Composer = (i) => {
   const C = num(v.costPricePerTrueQuantity), Q = num(v.trueQuantity), D = num(v.deliveredQuantity), mk = num(v.markupPercent), t = sgn(v.targetDirection, v.targetRatePercent);
   const cost = (C * D) / Q, sp = (cost * (100 + t)) / 100, mp = (C * (100 + mk)) / 100, d0 = ((mp - sp) / mp) * 100, [d, ap] = snap(i.answer, d0);
   if (!hasNum(i.answer, d)) return null;
-  return fin([...costOfDelivered(l, C, Q, D),
+  return fin([...costOfDelivered(i.qlId, l, C, Q, D),
     T(l, `For a ${pc(t)} actual profit, the selling price must be:`, `${pc(t)} वास्तविक लाभ के लिए विक्रय मूल्य होना चाहिए:`, `${pc(t)} ਅਸਲ ਮੁਨਾਫ਼ੇ ਲਈ ਵਿਕਰੀ ਮੁੱਲ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ:`),
     math(`${m(cost)}\\times\\frac{${m(100 + t)}}{100}${ap ? "\\approx" : "="}${m(sp)}`),
     T(l, `The marked price is ${pc(100 + mk)} of ${rs(C)}.`, `अंकित मूल्य ${rs(C)} का ${pc(100 + mk)} है।`, `ਅੰਕਿਤ ਮੁੱਲ ${rs(C)} ਦਾ ${pc(100 + mk)} ਹੈ।`),
@@ -179,7 +205,7 @@ const priceChangeShort: Composer = (i) => {
     T(l, `The quoted price is ${pc(up ? 100 + p : 100 - p)} of the cost ${rs(C)}.`, `उद्धृत मूल्य लागत ${rs(C)} का ${pc(up ? 100 + p : 100 - p)} है।`, `ਦੱਸਿਆ ਮੁੱਲ ਲਾਗਤ ${rs(C)} ਦਾ ${pc(up ? 100 + p : 100 - p)} ਹੈ।`),
     math(`${m(C)}\\times\\frac{${m(up ? 100 + p : 100 - p)}}{100}=${m(S)}`),
     T(l, `A ${pc(sh)} shortage means only ${m(D)} out of ${m(Q)} is delivered.`, `${pc(sh)} कमी का अर्थ है ${m(Q)} में से केवल ${m(D)} दिया जाता है।`, `${pc(sh)} ਕਮੀ ਦਾ ਮਤਲਬ ਹੈ ${m(Q)} ਵਿੱਚੋਂ ਸਿਰਫ਼ ${m(D)} ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ।`),
-    ...costOfDelivered(l, C, Q, D), ...resultLines(l, S, cost)], i);
+    ...costOfDelivered(i.qlId, l, C, Q, D), ...resultLines(i.qlId, l, S, cost)], i);
 };
 
 /** QL-134, 144, 147. */
@@ -190,11 +216,11 @@ const customerOvercharge: Composer = (i) => {
   if (!stmt && !hasNum(answer, r)) return null;
   if (stmt && (!/2/.test(answer) || /[13]/.test(answer))) return null;
   return fin([
-    T(l, `The customer pays for ${m(Q)} but gets ${m(D)}, so each real unit costs ${m(Q)}/${m(D)} times the fair price.`, `ग्राहक ${m(Q)} का भुगतान करता है पर ${m(D)} पाता है, इसलिए हर वास्तविक इकाई उचित मूल्य की ${m(Q)}/${m(D)} गुनी पड़ती है।`, `ਗਾਹਕ ${m(Q)} ਦਾ ਭੁਗਤਾਨ ਕਰਦਾ ਹੈ ਪਰ ${m(D)} ਪਾਉਂਦਾ ਹੈ, ਇਸ ਲਈ ਹਰ ਅਸਲ ਇਕਾਈ ਉਚਿਤ ਮੁੱਲ ਦੀ ${m(Q)}/${m(D)} ਗੁਣਾ ਪੈਂਦੀ ਹੈ।`),
+    T(l, stmt ? `Check the claims by comparing the price of ${m(Q)} grams with the fair price of ${m(D)} grams.` : `The customer pays for ${m(Q)} but gets ${m(D)}, so each real unit costs ${m(Q)}/${m(D)} times the fair price.`, `ग्राहक ${m(Q)} का भुगतान करता है पर ${m(D)} पाता है, इसलिए हर वास्तविक इकाई उचित मूल्य की ${m(Q)}/${m(D)} गुनी पड़ती है।`, `ਗਾਹਕ ${m(Q)} ਦਾ ਭੁਗਤਾਨ ਕਰਦਾ ਹੈ ਪਰ ${m(D)} ਪਾਉਂਦਾ ਹੈ, ਇਸ ਲਈ ਹਰ ਅਸਲ ਇਕਾਈ ਉਚਿਤ ਮੁੱਲ ਦੀ ${m(Q)}/${m(D)} ਗੁਣਾ ਪੈਂਦੀ ਹੈ।`),
     math(`\\frac{${m(Q)}}{${m(D)}}=${m(Q / D)}`),
-    T(l, `The overcharge is the extra over the fair price, measured on the fair price.`, `अधिक वसूली उचित मूल्य से अतिरिक्त राशि है, जो उचित मूल्य के आधार पर नापी जाती है।`, `ਵੱਧ ਵਸੂਲੀ ਉਚਿਤ ਮੁੱਲ ਤੋਂ ਵਾਧੂ ਰਕਮ ਹੈ, ਜੋ ਉਚਿਤ ਮੁੱਲ ਦੇ ਆਧਾਰ 'ਤੇ ਮਾਪੀ ਜਾਂਦੀ ਹੈ।`),
+    T(l, `The customer paid for ${m(Q-D)} extra units. Compare that excess with the ${m(D)} units actually received.`, `ग्राहक ने ${m(Q-D)} इकाइयों के पैसे अधिक दिए। इस अंतर की तुलना मिली हुई ${m(D)} इकाइयों से करें।`, `ਗਾਹਕ ਨੇ ${m(Q-D)} ਇਕਾਈਆਂ ਦੇ ਵੱਧ ਪੈਸੇ ਦਿੱਤੇ। ਇਸ ਫ਼ਰਕ ਦੀ ਤੁਲਨਾ ਮਿਲੀਆਂ ${m(D)} ਇਕਾਈਆਂ ਨਾਲ ਕਰੋ।`),
     math(`\\frac{${m(Q)}-${m(D)}}{${m(D)}}\\times100=${m(r)}\\%`),
-    ...(stmt ? [T(l, `The shortage is ${pc(((Q - D) / Q) * 100)} of the billed quantity but the overcharge is ${pc(r)}, so they are not equal; the factor true ÷ delivered is the correct tool.`, `कमी बिल की मात्रा की ${pc(((Q - D) / Q) * 100)} है पर अधिक वसूली ${pc(r)} है, इसलिए दोनों बराबर नहीं; सही साधन गुणक = सही मात्रा ÷ दी गई मात्रा है।`, `ਕਮੀ ਬਿੱਲ ਦੀ ਮਾਤਰਾ ਦੀ ${pc(((Q - D) / Q) * 100)} ਹੈ ਪਰ ਵੱਧ ਵਸੂਲੀ ${pc(r)} ਹੈ, ਇਸ ਲਈ ਦੋਵੇਂ ਬਰਾਬਰ ਨਹੀਂ; ਸਹੀ ਸਾਧਨ ਗੁਣਕ = ਸਹੀ ਮਾਤਰਾ ÷ ਦਿੱਤੀ ਮਾਤਰਾ ਹੈ।`)] : []),
+    ...(stmt ? [T(l, `The shortage is ${pc(((Q-D)/Q)*100)} of the billed weight. The overcharge is ${pc(r)} because we divide by the weight received.`, `बिल के वजन से ${pc(((Q-D)/Q)*100)} कम मिला। अधिक वसूली ${pc(r)} है क्योंकि इसका आधार मिला हुआ वजन है।`, `ਬਿੱਲ ਦੇ ਭਾਰ ਤੋਂ ${pc(((Q-D)/Q)*100)} ਘੱਟ ਮਿਲਿਆ। ਵੱਧ ਵਸੂਲੀ ${pc(r)} ਹੈ ਕਿਉਂਕਿ ਇਸ ਦਾ ਆਧਾਰ ਮਿਲਿਆ ਹੋਇਆ ਭਾਰ ਹੈ।`)] : []),
   ], i);
 };
 
@@ -222,7 +248,7 @@ const declaredFromActual: Composer = (i) => {
   if (!hasNum(i.answer, Math.abs(d))) return null;
   const word = d >= 0 ? PROFIT(l) : LOSS(l);
   return fin([
-    T(l, `Take the cost of the full ${m(Q)} as 100. Only ${m(D)} is delivered, so the goods given cost:`, `पूरे ${m(Q)} की लागत 100 मानें। केवल ${m(D)} दिया गया, इसलिए दिए गए माल की लागत:`, `ਪੂਰੇ ${m(Q)} ਦੀ ਲਾਗਤ 100 ਮੰਨੋ। ਸਿਰਫ਼ ${m(D)} ਦਿੱਤਾ ਗਿਆ, ਇਸ ਲਈ ਦਿੱਤੇ ਮਾਲ ਦੀ ਲਾਗਤ:`),
+    T(l, `Set the cost of a complete measure to 100 so we can recover the declared rate. Only ${m(D)} is delivered, so the goods given cost:`, `पूरे ${m(Q)} की लागत 100 मानें। केवल ${m(D)} दिया गया, इसलिए दिए गए माल की लागत:`, `ਪੂਰੇ ${m(Q)} ਦੀ ਲਾਗਤ 100 ਮੰਨੋ। ਸਿਰਫ਼ ${m(D)} ਦਿੱਤਾ ਗਿਆ, ਇਸ ਲਈ ਦਿੱਤੇ ਮਾਲ ਦੀ ਲਾਗਤ:`),
     math(`100\\times\\frac{${m(D)}}{${m(Q)}}=${m(delivCost)}`),
     T(l, `The actual ${pc(Math.abs(a))} ${a >= 0 ? "profit" : "loss"} on this cost gives the price charged:`, `इस लागत पर वास्तविक ${pc(Math.abs(a))} ${a >= 0 ? "लाभ" : "हानि"} से लिया गया मूल्य:`, `ਇਸ ਲਾਗਤ 'ਤੇ ਅਸਲ ${pc(Math.abs(a))} ${a >= 0 ? "ਮੁਨਾਫ਼ਾ" : "ਘਾਟਾ"} ਤੋਂ ਲਿਆ ਮੁੱਲ:`),
     math(`${m(delivCost)}\\times\\frac{${m(100 + a)}}{100}${eqs(ap || Math.abs(S - 100 - d) > 1e-9)}${m(100 + d)}`),

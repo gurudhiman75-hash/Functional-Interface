@@ -1,3 +1,4 @@
+import { varyStatements } from "../pnl-statement-variants";
 import { composePnlNumericExplanation } from "../pnl-numeric-explain";
 import taskRegistryJson from "./task-registry.library.json";
 import editorialContentJson from "./editorial-content.en.json";
@@ -1643,6 +1644,11 @@ export function listPnlCp002DynamicQlIds(): readonly string[] {
 }
 
 export function runPnlCp002DynamicPipeline(input: PnlCp002DynamicInput = {}) {
+  return varyStatements(runPnlCp002DynamicPipelineCanonical(input));
+}
+
+// Localize the canonical proof before moving claims into their seeded positions.
+export function runPnlCp002DynamicPipelineCanonical(input: PnlCp002DynamicInput = {}) {
   if (input.language && input.language !== "en") {
     throw new Error(
       "PNL-CP-002 dynamic runtime currently supports English only.",

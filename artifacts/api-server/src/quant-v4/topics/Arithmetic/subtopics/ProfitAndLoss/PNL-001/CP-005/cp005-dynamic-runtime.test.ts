@@ -210,8 +210,10 @@ const statements = runPnlCp005DynamicPipeline({
   questionLanguageId: "PNL-QL-147",
   seed: "cp005-statement-proof",
 });
-assert.match(statements.stem, /1\. The percentage shortage/);
-assert.equal(statements.answer, "Statement 2 only");
+assert.match(statements.stem, /[123]\. The percentage shortage/);
+const trueClaim = statements.stem.match(/^([123])\. The effective price factor/m);
+assert.ok(trueClaim);
+assert.equal(statements.answer, `Statement ${trueClaim[1]} only`);
 
 const dataSufficiency = runPnlCp005DynamicPipeline({
   questionLanguageId: "PNL-QL-148",

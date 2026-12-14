@@ -1392,7 +1392,7 @@ export const AUTHORED_NATIVE_STEMS = {
       "blocks": [
         {
           "type": "paragraph",
-          "content": "एक खेप दो बार दोबारा बिकती है। शुरू में उसका मूल्य {initialPriceExpression} और अंत में {finalPriceExpression} है (x रुपयों की कोई धनात्मक संख्या है)। पहली बिक्री पर {knownStageExpression} होता है, और दूसरी बिक्री पर अज्ञात दर से {missingDirection} होता है।"
+          "content": "माल की एक खेप दो बार बेची जाती है। शुरू में उसका मूल्य {initialPriceExpression} और अंत में {finalPriceExpression} है (x रुपयों की कोई धनात्मक संख्या है)। पहली बिक्री का परिणाम {knownStageExpression} है। दूसरी बिक्री में {missingDirection} की दर अज्ञात है।"
         },
         {
           "type": "equation",

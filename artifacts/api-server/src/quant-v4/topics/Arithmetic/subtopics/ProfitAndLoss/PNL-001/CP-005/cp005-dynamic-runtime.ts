@@ -1,3 +1,5 @@
+import { varyStatements } from "../pnl-statement-variants";
+import { retailStem } from "./retail-stem";
 import { composePnlNumericExplanation } from "../pnl-numeric-explain";
 import editorialContentJson from "./editorial-content.en.json";
 
@@ -892,6 +894,11 @@ export function listPnlCp005DynamicQlIds(): readonly string[] {
 }
 
 export function runPnlCp005DynamicPipeline(input: PnlCp005DynamicInput = {}) {
+  return varyStatements(runPnlCp005DynamicPipelineCanonical(input));
+}
+
+// Localize the canonical proof before moving claims into their seeded positions.
+export function runPnlCp005DynamicPipelineCanonical(input: PnlCp005DynamicInput = {}) {
   if (input.language && input.language !== "en") {
     throw new Error(
       "PNL-CP-005 dynamic runtime currently supports English only.",
@@ -914,7 +921,7 @@ export function runPnlCp005DynamicPipeline(input: PnlCp005DynamicInput = {}) {
     ...generated.context,
     ...resultContext(result, answer),
   };
-  const stem = renderStructuredStemMarkdown(editorial.stem, context);
+  const stem = retailStem(qlId, renderStructuredStemMarkdown(editorial.stem, context));
   const baseExplanation = renderFriendlyExplanationMarkdown(
     editorial.explanation,
     context,

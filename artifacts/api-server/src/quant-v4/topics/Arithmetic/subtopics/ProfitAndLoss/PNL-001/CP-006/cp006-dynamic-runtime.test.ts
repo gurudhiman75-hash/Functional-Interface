@@ -201,8 +201,10 @@ const statements = runPnlCp006DynamicPipeline({
   questionLanguageId: "PNL-QL-184",
   seed: "cp006-statement-proof",
 });
-assert.match(statements.stem, /1\. The same percentage profit/);
-assert.equal(statements.answer, "Statement 2 only");
+assert.match(statements.stem, /[123]\. The same percentage profit/);
+const trueClaim = statements.stem.match(/^([123])\. The required profit is measured/m);
+assert.ok(trueClaim);
+assert.equal(statements.answer, `Statement ${trueClaim[1]} only`);
 
 const algebraic = runPnlCp006DynamicPipeline({
   questionLanguageId: "PNL-QL-185",
