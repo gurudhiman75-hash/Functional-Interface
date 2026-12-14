@@ -1,3 +1,4 @@
+import { RAP001_VARIANT, usesVariedValues } from "./topics/Arithmetic/subtopics/RatioAndProportion/RAP-001/varied-values";
 import {
   generateQuestion as generateCoreQuestion,
   listQuantV4Packages as listCorePackages,
@@ -116,6 +117,7 @@ type RuntimeDefinition = Omit<QuantV4PackageDefinition, "run"> & {
       language?: QuantV4Language;
       questionLanguageId?: string;
       seed?: string;
+      diversityOrdinal?: number;
       examProfile?: ProbabilityExamProfile;
     },
   ) => Promise<any> | any;
@@ -135,6 +137,7 @@ const RAP_RUNTIME_PACKAGES: readonly RuntimeDefinition[] = [
         language: input.language,
         questionLanguageId: input.questionLanguageId,
         seed: input.seed,
+        diversityOrdinal: input.diversityOrdinal,
       }),
   },
   {
@@ -477,6 +480,9 @@ function rap004PackageForQuestionStudio() {
     subtopic: pkg.subtopic,
     name: `${pkg.packageId} ${pkg.label}`,
     label: pkg.label,
+    generationDomain: "quant-v4",
+    canonicalProblems: pkg.cpIds.map((cpId) => ({ id: cpId, label: cpId })),
+    supportedLanguages: [...RAP004_LANGUAGES],
   };
 }
 
@@ -619,6 +625,8 @@ async function generateWithRuntimePackage(
             language,
             questionLanguageId: request.questionLanguageId,
             examProfile: request.examProfile,
+            diversityOrdinal: pkg.packageId === "RAP-001" && usesVariedValues(batchSeed)
+              ? Math.floor(index / cpOrder.length) : undefined,
             seed,
           });
     results.push({
@@ -703,6 +711,13 @@ export async function generateQuestion(request: QuantV4GenerationRequest = {}) {
   if (probabilityPackage) return generateWithRuntimePackage(probabilityPackage, request, language);
 
   const rapPackage = resolveRapPackage(request);
+  // Version fresh batches before English and localized generation diverge.
+  // Replaying an existing seed must never change its numbers or answer.
+  const cp = request.canonicalProblemId ?? request.cpId;
+  if (request.seed == null && (rapPackage?.packageId === "RAP-001" || /^RAP-CP-00[1-6]$/.test(cp ?? ""))) {
+    const seed = ["quant-v4", "RAP-001", cp ?? "mixed", Date.now(), Math.random().toString(36).slice(2), RAP001_VARIANT].join(":");
+    request = { ...request, seed };
+  }
   if (!rapPackage || language === "en") {
     return generateCoreQuestion(request as CoreQuantV4GenerationRequest);
   }

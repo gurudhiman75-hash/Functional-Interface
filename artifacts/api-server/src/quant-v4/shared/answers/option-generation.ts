@@ -367,7 +367,7 @@ function percentageDistractors(
 ) {
   const precision = Math.max(0, answer.precision ?? 2);
   const round = (value: number) => Number(formatNumber(value, precision));
-  if (isBoundedPercentageContext(context) && !isReverseComparisonContext(context)) {
+  if (context?.canonicalProblemId === "RAP-CP-006" || (context?.questionLanguageId !== "RAP-QL-1018" && /^RAP-CP-0(15|16|17|20|21)$/.test(context?.canonicalProblemId ?? "")) || (isBoundedPercentageContext(context) && !isReverseComparisonContext(context))) {
     const candidates = [
       100 - answer.value,
       answer.value + 1,
@@ -407,6 +407,164 @@ function percentageDistractors(
     .map((value) => formatLikeReference(answer, referenceAnswer, value));
 }
 
+// Pick other shares, missed parts and one-part errors before generic offsets.
+function partitionDistractors(context: QuantV4OptionGenerationContext, answer: number) {
+  const variables = (context.variables?.variables ?? context.variables) as Record<string, unknown> | undefined;
+  if (!variables) return [];
+  const a = Number(variables.ratioA), b = Number(variables.ratioB), c = Number(variables.ratioC);
+  const sum = a + b + c;
+  let unit: number;
+  let counts: number[];
+  let limit = Number.POSITIVE_INFINITY;
+  switch (context.taskKind) {
+    case "salaryDistribution": {
+      const expenses = Number(variables.ratioExp), savings = Number(variables.ratioSav);
+      limit = Number(variables.totalSalary);
+      unit = limit / (expenses + savings);
+      counts = [expenses, 1, savings + 1, savings - 1, expenses + 1, expenses - 1];
+      break;
+    }
+    case "reversePartition":
+      unit = Number(variables.shareDifference) / (a - c);
+      counts = [a + c, a + b, sum - 1, sum + 1, sum + b];
+      break;
+    case "shareDifference":
+    case "basicPartition":
+      limit = Number(variables.totalAmount);
+      unit = limit / sum;
+      counts = [a, c, b, 1, a + c, b + c, a + b];
+      break;
+    default:
+      return [];
+  }
+  return counts.map(count => count * unit)
+    .filter(value => Number.isSafeInteger(value) && value > 0 && value < limit && value !== answer);
+}
+
+// Common mistakes include using the final count or answering for the other group.
+function changedRatioDistractors(context: QuantV4OptionGenerationContext, answer: number) {
+  const v = (context.variables?.variables ?? context.variables) as Record<string, unknown> | undefined;
+  if (!v) return [];
+  const a = Number(v.ratioA), b = Number(v.ratioB);
+  const added = Number(v.addedCount), removed = Number(v.removedCount);
+  switch (context.taskKind) {
+    case "twoStateAddition": {
+      const girls = answer * b / a;
+      return [answer + added, girls, answer + girls, answer + girls + added];
+    }
+    case "twoStateSubtraction": {
+      const boys = answer * a / (a + b);
+      return [answer - removed, boys, answer - boys, boys - removed, answer + removed];
+    }
+    case "twoStateTransfer": {
+      const change = Number(v.transferredCount), smaller = answer * a / b;
+      return [answer + change, smaller, smaller + change, answer + smaller, answer - change];
+    }
+    case "multiStageTransformation": {
+      const boys = answer * a / b;
+      return [answer - removed, boys, boys + added, boys + answer, answer + removed];
+    }
+    case "incomeExpenditureSystem": {
+      const other = answer * Number(v.incomeRatioB) / Number(v.incomeRatioA);
+      const savings = Number(v.savingsAmount);
+      return [other, answer - savings, other - savings, answer + savings, answer + other]
+        .filter(value => value > savings);
+    }
+    default:
+      return [];
+  }
+}
+
+function proportionDistractors(context: QuantV4OptionGenerationContext, answer: number) {
+  const v = (context.variables?.variables ?? context.variables) as Record<string, unknown> | undefined;
+  if (!v) return [];
+  const a = Number(v.numA), b = Number(v.numB), c = Number(v.numC);
+  const x = Number(v.varX1), y = Number(v.varY1), target = Number(v.varX2);
+  switch (context.taskKind) {
+    case "meanProportional":
+      return [Math.round((a + b) / 2), answer - Math.sqrt(a), answer + Math.sqrt(b), Math.sqrt(a) + Math.sqrt(b)];
+    case "thirdProportional":
+      return [2 * b - a, a * b, b * b, answer + b, answer - b, a + b, a * a / b];
+    case "fourthProportional":
+      return [b + c - a, a * c / b, b * c, b + c, c / a];
+    case "directVariation":
+      return [x * y / target, y + target - x, answer + y / x, answer - y / x, y / x];
+    case "inverseVariation":
+      return [y * target / x, y + x - target, answer + x, answer - x, x * y];
+    default:
+      return [];
+  }
+}
+
+function weightedDistractors(context: QuantV4OptionGenerationContext, answer: number) {
+  const v = (context.variables?.variables ?? context.variables) as Record<string, unknown> | undefined;
+  if (!v) return [];
+  if (context.taskKind === "coinCounting" || context.taskKind === "multiDenominationMapping") {
+    const fromValues = context.taskKind === "multiDenominationMapping";
+    const keys = fromValues ? [1, 2, 3, 4] : [1, 2, 3];
+    const target = Number(v.targetDenom);
+    const terms = keys.map(i => fromValues
+      ? Number(v[`valRatio${i}`]) / Number(v[`denom${i}`])
+      : Number(v[`ratio${i}`]));
+    const index = keys.findIndex(i => Number(v[`denom${i}`]) === target);
+    if (index < 0) return [];
+    const counts = terms.map(term => Math.round(term * answer / terms[index]!));
+    const total = counts.reduce((sum, count) => sum + count, 0);
+    // Other denominations, the value of the requested coins, or all other coins.
+    return [...counts, target * answer, total - answer].filter(value => value < total);
+  }
+  if (context.taskKind === "weightedMapping") {
+    const unit = answer / Number(v.ratioA);
+    return [Number(v.ratioB) * unit, Number(v.ratioC) * unit, unit, Number(v.countA) * answer];
+  }
+  if (context.taskKind === "weightedMarks") {
+    const unit = answer / Number(v.ratio1);
+    return [Number(v.ratio2) * unit, Number(v.ratio3) * unit, Number(v.w1) * answer, unit];
+  }
+  return [];
+}
+
+function mixtureDistractors(context: QuantV4OptionGenerationContext, answer: number) {
+  const v = (context.variables?.variables ?? context.variables) as Record<string, unknown> | undefined;
+  if (!v) return [];
+  const a = Number(v.ratio1), b = Number(v.ratio2), added = Number(v.addedAmount);
+  if (context.taskKind === "binaryMixture") {
+    const first = answer * a / b;
+    return [first, first + added, first + answer];
+  }
+  if (context.taskKind === "mixtureComponentFinding") {
+    const unit = Number(v.totalVolume) / (a + b);
+    return [b * unit + answer, b * unit, a * unit];
+  }
+  if (context.taskKind === "threeComponentMixture") {
+    const unit = answer / (a + b + Number(v.ratio3));
+    return [answer + added, (a + b) * unit, b * unit + added];
+  }
+  return [];
+}
+
+function reverseShareDistractors(context: QuantV4OptionGenerationContext, answer: number) {
+  const v = (context.variables?.variables ?? context.variables) as Record<string, unknown> | undefined;
+  if (!v) return [];
+  const a = Number(v.ratioA1), b = Number(v.ratioB1), c = Number(v.ratioB2), d = Number(v.ratioC2);
+  if (context.taskKind === "constrainedReverseChain") {
+    const first = answer * a / b, last = answer * d / c;
+    // Reporting either outside share, or the two together, omits the middle share.
+    return [first, last, first + last, Math.abs(first - last)];
+  }
+  const endpoint = context.taskKind === "reverseEndpointFinding";
+  const useA = endpoint ? v.targetEndpoint === "A" : context.questionLanguageId === "RAP-QL-307" || v.valueC === undefined;
+  const [known, wanted] = useA ? (endpoint ? [b, a] : [a, b]) : (endpoint ? [c, d] : [d, c]);
+  const amount = endpoint ? Number(v.valueB) : Number(useA ? v.valueA : v.valueC);
+  // Reversing the ratio, stopping at one part, or finding the sum or difference.
+  return [amount * known! / wanted!, amount / known!, amount + answer, Math.abs(amount - answer)];
+}
+
+function requiresPositiveOptions(context?: QuantV4OptionGenerationContext) {
+  return /^RAP-CP-0(?:0[4-9]|1[0-9]|2[0-2])$/.test(context?.canonicalProblemId ?? "");
+
+}
+
 function numericDistractors(
   answer: Extract<QuantV4CanonicalAnswer, { value: number }>,
   referenceAnswer: QuantV4CanonicalAnswer = answer,
@@ -422,12 +580,49 @@ function numericDistractors(
       ? Math.round(candidate)
       : candidate;
   });
+  if (context?.canonicalProblemId === "RAP-CP-010") {
+    const v = (context.variables?.variables ?? context.variables) as Record<string, unknown> | undefined;
+    if (v) {
+      const share = Number(v.totalValue) * Number(v.branchPart === "B" ? v.ratioB : v.ratioA) / (Number(v.ratioA) + Number(v.ratioB));
+      const unit = share / (Number(v.subRatioC) + Number(v.subRatioD));
+      const c = unit * Number(v.subRatioC), d = unit * Number(v.subRatioD);
+      values.unshift(...(context.taskKind === "weightedNestedPartition"
+        ? [c * Number(v.weightC), d * Number(v.weightD), share, c * Number(v.weightD) + d * Number(v.weightC)]
+        : [c, d, unit, share]).filter(Number.isSafeInteger));
+    }
+  } else if (context?.canonicalProblemId === "RAP-CP-002") {
+    values.unshift(...partitionDistractors(context, answer.value));
+  } else if (context?.canonicalProblemId === "RAP-CP-006") {
+    values.unshift(...mixtureDistractors(context, answer.value).filter(Number.isSafeInteger));
+  } else if (context?.canonicalProblemId === "RAP-CP-009") {
+    const v = (context.variables?.variables ?? context.variables) as Record<string, unknown> | undefined;
+    if (v?.finalValueA !== undefined) {
+      const final = Number(v.finalValueA), add = Number(v.valueAddA);
+      values.unshift(answer.value + add, final - add, answer.value - final + add);
+    } else if (v?.finalRatioA !== undefined) {
+      values.unshift(...[answer.value * 2, answer.value / 2].filter(Number.isSafeInteger));
+    }
+  } else if (context?.canonicalProblemId === "RAP-CP-008") {
+    values.unshift(...reverseShareDistractors(context, answer.value).filter(Number.isSafeInteger));
+  } else if (context?.canonicalProblemId === "RAP-CP-007") {
+    const v = (context.variables?.variables ?? context.variables) as Record<string, unknown> | undefined;
+    const left = answer.value * Number(v?.ratioA1) / Number(v?.ratioB1);
+    const right = answer.value * Number(v?.ratioC2) / Number(v?.ratioB2);
+    values.unshift(...[left, right, left + right].filter(Number.isSafeInteger));
+  } else if (context?.canonicalProblemId === "RAP-CP-005") {
+    values.unshift(...weightedDistractors(context, answer.value).filter(Number.isSafeInteger));
+  } else if (context?.canonicalProblemId === "RAP-CP-003" || context?.canonicalProblemId === "RAP-CP-004") {
+    const alternatives = context.canonicalProblemId === "RAP-CP-003"
+      ? changedRatioDistractors(context, answer.value)
+      : proportionDistractors(context, answer.value);
+    values.unshift(...alternatives.filter(value => Number.isSafeInteger(value) && value > 0));
+  }
   return values
     .filter(
       (value) =>
         Number.isFinite(value) &&
         (!isCountLikeContext(context) || Number.isInteger(value)) &&
-        value >= 0,
+        (requiresPositiveOptions(context) ? value > 0 : value >= 0),
     )
     .map((value) => formatLikeReference(answer, referenceAnswer, value));
 }
@@ -445,6 +640,49 @@ function fractionDistractors(
     formatFractionLikeReference(referenceAnswer, numerator, Math.max(1, denominator - 1)),
     formatFractionLikeReference(referenceAnswer, denominator, numerator || 1),
   ];
+}
+
+// A ratio and its multiples represent the same choice, even as distractors.
+function simplestRatioOption(option: string) {
+  const terms = option.split(":").map(Number);
+  const gcd = (a: number, b: number): number => b === 0 ? a : gcd(b, a % b);
+  const divisor = terms.reduce(gcd);
+  return terms.map(term => term / divisor).join(":");
+}
+
+// Compare with the given ratio and the result of changing only one side.
+function transformationDistractors(context: QuantV4OptionGenerationContext) {
+  const v = (context.variables?.variables ?? context.variables) as Record<string, unknown> | undefined;
+  if (!v) return [];
+  const undo = v.finalRatioA !== undefined;
+  const a = Number(undo ? v.finalRatioA : v.ratioA), b = Number(undo ? v.finalRatioB : v.ratioB);
+  const move = Number(v.transferValue ?? 0) * (v.transferDirection === "B_TO_A" ? 1 : -1);
+  const da = Number(v.valueAddA ?? v.commonAdd ?? 0) - Number(v.valueRemoveA ?? v.commonRemove ?? 0) + move;
+  const db = Number(v.valueAddB ?? v.commonAdd ?? 0) - Number(v.valueRemoveB ?? v.commonRemove ?? 0) - move;
+  const unit = (Number(v.originalTotal ?? v.totalValue) + (undo ? da + db : 0)) / (a + b);
+  const x = a * unit, y = b * unit, sign = undo ? -1 : 1;
+  return [[a, b], [x + sign * da, y], [x, y + sign * db], [x - sign * da, y - sign * db]]
+    .filter(pair => pair.every(n => Number.isSafeInteger(n) && n > 0))
+    .map(pair => pair.join(":"));
+}
+
+// Reverse one given relationship at a time, then recompute the requested terms.
+function linkedRatioDistractors(context: QuantV4OptionGenerationContext, size: number) {
+  const v = (context.variables?.variables ?? context.variables) as Record<string, unknown> | undefined;
+  if (!v) return [];
+  const links = [
+    [Number(v.ratioA1), Number(v.ratioB1)],
+    [Number(v.ratioB2), Number(v.ratioC2)],
+    [Number(v.ratioC3), Number(v.ratioD3)],
+  ];
+  if (v.targetPair === "BD") links.shift();
+  if (v.targetPair === "AC") links.pop();
+  if (!links.flat().every(n => Number.isSafeInteger(n) && n > 0)) return [];
+  return links.map((_, reversed) => {
+    const parts = Array.from({ length: links.length + 1 }, (_, j) =>
+      links.reduce((product, link, i) => product * link[(i < j) !== (i === reversed) ? 1 : 0]!, 1));
+    return (size === 2 ? [parts[0], parts.at(-1)] : parts).join(":");
+  });
 }
 
 function ratioDistractors(answer: Extract<QuantV4CanonicalAnswer, { kind: "ratio" }>) {
@@ -520,6 +758,22 @@ function symbolicDistractors(
   answer: Extract<QuantV4CanonicalAnswer, { kind: "symbolic" }>,
   context?: QuantV4OptionGenerationContext,
 ) {
+  if (context?.canonicalProblemId === "RAP-CP-012" || context?.canonicalProblemId === "RAP-CP-011") {
+    const label = (answer.display ?? answer.value).replace(/\$|\\text\{|\}/g, "").trim();
+    const order = label.split(/\s*>\s*/);
+    if (order.length >= 3) {
+      const [first, second, ...rest] = order;
+      return [[...order].reverse(), [second, first, ...rest], [...order.slice(1), first]].map(parts => parts.join(" > "));
+    }
+    if (/^(Not equivalent|Equivalent)$/.test(label)) {
+      return [label === "Equivalent" ? "Not equivalent" : "Equivalent", "One denominator is zero", "Cannot be determined"];
+    }
+    if (/[A-D]$/.test(label)) {
+      const pair = context.questionLanguageId === "RAP-QL-629" ? "AB" : context.questionLanguageId === "RAP-QL-704" ? "BD" : "AC";
+      const other = label.endsWith(pair[0]!) ? pair[1]! : pair[0]!;
+      return [label.slice(0, -1) + other, "Both are equal", "Cannot be determined"];
+    }
+  }
   const derived = inferSimpleCanonicalDistractorBase(answer);
   if (derived) {
     if (
@@ -623,8 +877,37 @@ function distractorsFor(
       return numericDistractors(answer, answer, context);
     case "fraction":
       return fractionDistractors(answer);
-    case "ratio":
-      return ratioDistractors(answer);
+    case "ratio": {
+      const candidates = ratioDistractors(answer);
+      if (context?.canonicalProblemId === "RAP-CP-006") {
+        const v = (context.variables?.variables ?? context.variables) as Record<string, unknown> | undefined;
+        const total = Number(v?.initialVolume), first = Number(v?.removedVolume1);
+        const removed = first + Number(v?.removedVolume2);
+        // Treating both withdrawals as pure liquid, or stopping after the first.
+        const mistakes = [removed, first].filter(n => n > 0 && n < total).map(n => [total - n, n].join(":"));
+        return [...mistakes, [...answer.terms].reverse().join(":"), ...candidates].map(simplestRatioOption);
+      }
+      if (context?.canonicalProblemId === "RAP-CP-009") {
+        return [...transformationDistractors(context), [...answer.terms].reverse().join(":"), ...candidates,
+          [answer.terms[0]! + 2, ...answer.terms.slice(1)].join(":")].map(simplestRatioOption);
+      }
+      if (context?.canonicalProblemId === "RAP-CP-007") {
+        return [
+          ...linkedRatioDistractors(context, answer.terms.length),
+          [...answer.terms].reverse().join(":"),
+          ...candidates,
+          [answer.terms[0]! + 2, ...answer.terms.slice(1)].join(":"),
+        ].map(simplestRatioOption);
+      }
+      if (context?.canonicalProblemId !== "RAP-CP-001" && !/^RAP-CP-0(1[1-9]|2[0-2])$/.test(context?.canonicalProblemId ?? "")) return candidates;
+      // Include reversed order, then vary a single term. Extra candidates
+      // keep 1:1 and other small ratios from exhausting the distinct choices.
+      return [
+        [...answer.terms].reverse().join(":"),
+        ...candidates,
+        [answer.terms[0]! + 2, ...answer.terms.slice(1)].join(":"),
+      ].map(simplestRatioOption);
+    }
     case "symbolic":
       return symbolicDistractors(answer, context);
   }
@@ -653,7 +936,8 @@ function fallbackOptionsFor(
         fallbackValue = Math.max(0, Math.min(100, fallbackValue));
       }
       if (isCountLikeContext(context) || answer.kind === "integer") {
-        fallbackValue = Math.max(0, Math.round(fallbackValue));
+        const minimum = requiresPositiveOptions(context) ? 1 : 0;
+        fallbackValue = Math.max(minimum, Math.round(fallbackValue));
       }
       return formatLike(answer, fallbackValue);
     });

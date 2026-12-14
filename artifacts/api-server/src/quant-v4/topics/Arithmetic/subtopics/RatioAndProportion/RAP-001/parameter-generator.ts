@@ -1,3 +1,4 @@
+import { distinctParts, draw, fractionPair, proportionValues, usesVariedValues } from "./varied-values";
 import distributionTargets from "./distribution-targets.library.json" assert { type: "json" };
 import variableRanges from "./variable-ranges.library.json" assert { type: "json" };
 import type { EntityReference } from "../../../../../common/entity-types";
@@ -316,11 +317,22 @@ function selectQuestionLanguageIdForDifficulty(cpId: Rap001CanonicalProblemId, d
 }
 
 function ratioUnits(seed: string, count: number, maxValue = 8) {
+  if (usesVariedValues(seed)) return distinctParts(seed, maxValue, count);
   return Array.from({ length: count }, (_value, index) => pickInt(1, maxValue, `${seed}:${index}`));
 }
 
 function constrainVariables(taskKind: Rap001TaskKind, variables: Rap001Variables, seed: string, scenario = "family"): Rap001Variables {
   const output = { ...variables };
+  const varied = usesVariedValues(seed);
+  if (varied && taskKind === "ratioNormalization") return { ...output, ...fractionPair(seed) };
+  if (varied && (taskKind === "meanProportional" || taskKind === "thirdProportional")) {
+    return { ...output, ...proportionValues(seed, taskKind === "thirdProportional") };
+  }
+  if (varied && taskKind === "fourthProportional") {
+    const [r,s] = distinctParts(seed, 10, 2);
+    const factor = 2 + draw(seed, "factor", 9);
+    return { ...output, numA: r!, numB: s!, numC: r! * factor };
+  }
 
   if (taskKind === "simpleLinkage") {
     const [a, b, c] = ratioUnits(`${seed}:simpleLinkage`, 3);
@@ -385,7 +397,7 @@ function constrainVariables(taskKind: Rap001TaskKind, variables: Rap001Variables
   if (taskKind === "basicPartition") {
     const [ratioA, ratioB, ratioC] = ratioUnits(`${seed}:partition`, 3);
     const sum = ratioA + ratioB + ratioC;
-    const unit = pickInt(20, 200, `${seed}:unit`, 10);
+    const unit = varied ? 20 + 10 * draw(seed, "unit", 19) : pickInt(20, 200, `${seed}:unit`, 10);
     const [personA, personB, personC] = uniqueEntityIds("personA", 3, `${seed}:people`, scenario);
     output.ratioA = ratioA;
     output.ratioB = ratioB;
@@ -399,9 +411,9 @@ function constrainVariables(taskKind: Rap001TaskKind, variables: Rap001Variables
 
   if (taskKind === "shareDifference") {
     const ratioA = pickInt(4, 9, `${seed}:ratioA`);
-    const ratioB = pickInt(2, 7, `${seed}:ratioB`);
+    const ratioB = varied ? 2 + draw(seed, "ratioB", 6) : pickInt(2, 7, `${seed}:ratioB`);
     const ratioC = pickInt(1, ratioA - 1, `${seed}:ratioC`);
-    const unit = pickInt(20, 200, `${seed}:unit`, 10);
+    const unit = varied ? 20 + 10 * draw(seed, "unit", 19) : pickInt(20, 200, `${seed}:unit`, 10);
     const [personA, personB, personC] = uniqueEntityIds("personA", 3, `${seed}:people`, scenario);
     output.ratioA = ratioA;
     output.ratioB = ratioB;
@@ -414,9 +426,9 @@ function constrainVariables(taskKind: Rap001TaskKind, variables: Rap001Variables
 
  if (taskKind === "reversePartition") {
     const ratioA = pickInt(4, 9, `${seed}:ratioA`);
-    const ratioB = pickInt(2, 7, `${seed}:ratioB`);
+    const ratioB = varied ? 2 + draw(seed, "ratioB", 6) : pickInt(2, 7, `${seed}:ratioB`);
     const ratioC = pickInt(1, ratioA - 1, `${seed}:ratioC`);
-    const unit = pickInt(20, 200, `${seed}:unit`, 10);
+    const unit = varied ? 20 + 10 * draw(seed, "unit", 19) : pickInt(20, 200, `${seed}:unit`, 10);
     const [personA, personB, personC] = uniqueEntityIds("personA", 3, `${seed}:people`, "family");
     output.ratioA = ratioA;
     output.ratioB = ratioB;
@@ -542,12 +554,13 @@ function constrainVariables(taskKind: Rap001TaskKind, variables: Rap001Variables
   if (taskKind === "directVariation") {
     const varX1 = pickInt(1, 20, `${seed}:varX1`);
     const multiplier = pickInt(2, 10, `${seed}:multiplier`);
-    const varY1 = varX1 * multiplier;
     const varX2 = pickInt(1, 20, `${seed}:varX2`);
     output.varX = "x";
     output.varY = "y";
-    output.varX1 = varX1;
-    output.varY1 = varY1;
+    // Keep the same rate and target even if the two generated inputs coincide.
+    const start = varX1 === varX2 ? (varX2 === 1 ? 2 : 1) : varX1;
+    output.varX1 = start;
+    output.varY1 = start * multiplier;
     output.varX2 = varX2;
   }
 
@@ -559,15 +572,18 @@ function constrainVariables(taskKind: Rap001TaskKind, variables: Rap001Variables
     const varX2 = pick(divisors.length ? divisors : [1], `${seed}:varX2`);
     output.varX = "x";
     output.varY = "y";
-    output.varX1 = varX1;
-    output.varY1 = varY1;
+    // Swapping the known pair preserves the product and the original answer.
+    output.varX1 = varX1 === varX2 ? varY1 : varX1;
+    output.varY1 = varX1 === varX2 ? varX1 : varY1;
     output.varX2 = varX2;
   }
 
   if (taskKind === "coinCounting") {
     const denoms = [1, 2, 5];
-    const [ratio1, ratio2, ratio3] = ratioUnits(`${seed}:coinRatios`, 3, 6);
-    const unit = pickInt(1, 3, `${seed}:unit`);
+    const [ratio1, ratio2, ratio3] = varied
+      ? simplifyRatio(distinctParts(seed, 8, 3))
+      : ratioUnits(`${seed}:coinRatios`, 3, 6);
+    const unit = varied ? 5 + draw(seed, "packs", 16) : pickInt(1, 3, `${seed}:unit`);
     const counts = [ratio1 * unit, ratio2 * unit, ratio3 * unit];
     output.denom1 = denoms[0];
     output.denom2 = denoms[1];
@@ -576,12 +592,18 @@ function constrainVariables(taskKind: Rap001TaskKind, variables: Rap001Variables
     output.ratio2 = ratio2;
     output.ratio3 = ratio3;
     output.totalValue = counts[0] * denoms[0] + counts[1] * denoms[1] + counts[2] * denoms[2];
-    output.targetDenom = pick(denoms, `${seed}:targetDenom`);
+    output.targetDenom = varied ? denoms[draw(seed, "target", denoms.length)]! : pick(denoms, `${seed}:targetDenom`);
   }
 
   if (taskKind === "multiDenominationMapping") {
     const denoms = [1, 2, 5, 10];
-    const counts = ratioUnits(`${seed}:counts`, 4, 8);
+    // Preserve the exact coin-v2 base-11 sequence for saved batches.
+    const code = stableBucket(`${seed}:counts`, 11 ** 4);
+    const counts = varied
+      ? denoms.map((_, i) => 5 + draw(seed, "count" + i, 11))
+      : seed.includes(":coin-v2:")
+        ? denoms.map((_, index) => 5 + Math.floor(code / 11 ** index) % 11)
+        : ratioUnits(`${seed}:counts`, 4, 8);
     const totalCoins = counts.reduce((sum, value) => sum + value, 0);
     const valueRatios = simplifyRatio(counts.map((count, index) => count * denoms[index]!));
     output.totalCoins = totalCoins;
@@ -593,14 +615,14 @@ function constrainVariables(taskKind: Rap001TaskKind, variables: Rap001Variables
     output.valRatio2 = valueRatios[1];
     output.valRatio3 = valueRatios[2];
     output.valRatio4 = valueRatios[3];
-    output.targetDenom = pick(denoms, `${seed}:targetDenom`);
+    output.targetDenom = varied ? denoms[draw(seed, "target", denoms.length)]! : pick(denoms, `${seed}:targetDenom`);
   }
 
   if (taskKind === "weightedMapping") {
     const [ratioA, ratioB, ratioC] = ratioUnits(`${seed}:weights`, 3);
-    const countA = pickInt(1, 5, `${seed}:countA`);
-    const countB = pickInt(1, 5, `${seed}:countB`);
-    const countC = pickInt(1, 5, `${seed}:countC`);
+    const countA = varied ? 1 + draw(seed, "countA", 5) : pickInt(1, 5, `${seed}:countA`);
+    const countB = varied ? 1 + draw(seed, "countB", 5) : pickInt(1, 5, `${seed}:countB`);
+    const countC = varied ? 1 + draw(seed, "countC", 5) : pickInt(1, 5, `${seed}:countC`);
     // Coin-mass questions use one-gram ratio units so even the largest ratio
     // part remains physically plausible for an Indian coin.
     const unit = 1;
@@ -686,8 +708,8 @@ function constrainVariables(taskKind: Rap001TaskKind, variables: Rap001Variables
   }
 
   if (taskKind === "acidConcentration") {
-    output.acidVolume = pickInt(5, 50, `${seed}:acidVolume`, 5);
-    output.waterVolume = pickInt(5, 100, `${seed}:waterVolume`, 5);
+    output.acidVolume = varied ? 5 + draw(seed, "acid", 46) : pickInt(5, 50, `${seed}:acidVolume`, 5);
+    output.waterVolume = varied ? 5 + draw(seed, "water", 96) : pickInt(5, 100, `${seed}:waterVolume`, 5);
   }
 
   return output;
@@ -779,7 +801,7 @@ export function generateRap001Parameters(cpId: Rap001CanonicalProblemId, input: 
     questionLanguageId,
     explanationId: getExplanationId(cpId, language),
     language,
-    difficultyBand,
+    difficultyBand: input.difficultyBand ?? getQuestionEntry(cpId, questionLanguageId, "en").difficulty,
     taskKind,
     answerType,
     requiredVariables,

@@ -1,6 +1,6 @@
 # RAP Canonical Answer Consistency Audit
 
-Reviewed date: `2026-07-15`
+Reviewed date: `2026-12-14`
 Forced seeds per active English QL: `12`
 
 ```json
@@ -8,7 +8,7 @@ Forced seeds per active English QL: `12`
   "RAP-001": {
     "questionCount": 804,
     "canonicalAnswerMismatchCount": 0,
-    "independentAnswerMismatchCount": 0,
+    "duplicateChoiceCount": 0,
     "correctOptionMismatchCount": 0,
     "explanationFinalAnswerMismatchCount": 0,
     "unsimplifiedRatioCount": 0,
@@ -21,7 +21,7 @@ Forced seeds per active English QL: `12`
   "RAP-002": {
     "questionCount": 1224,
     "canonicalAnswerMismatchCount": 0,
-    "independentAnswerMismatchCount": 0,
+    "duplicateChoiceCount": 0,
     "correctOptionMismatchCount": 0,
     "explanationFinalAnswerMismatchCount": 0,
     "unsimplifiedRatioCount": 0,
@@ -32,9 +32,22 @@ Forced seeds per active English QL: `12`
     "literalEscapeSequenceCount": 0
   },
   "RAP-003": {
-    "questionCount": 2664,
+    "questionCount": 2472,
     "canonicalAnswerMismatchCount": 0,
-    "independentAnswerMismatchCount": 0,
+    "duplicateChoiceCount": 0,
+    "correctOptionMismatchCount": 0,
+    "explanationFinalAnswerMismatchCount": 0,
+    "unsimplifiedRatioCount": 0,
+    "decimalDerivedRatioCount": 0,
+    "excessiveRatioMagnitudeCount": 0,
+    "malformedLatexCount": 0,
+    "nestedMathDelimiterCount": 0,
+    "literalEscapeSequenceCount": 0
+  },
+  "RAP-004": {
+    "questionCount": 216,
+    "canonicalAnswerMismatchCount": 0,
+    "duplicateChoiceCount": 0,
     "correctOptionMismatchCount": 0,
     "explanationFinalAnswerMismatchCount": 0,
     "unsimplifiedRatioCount": 0,

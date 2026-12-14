@@ -87,6 +87,7 @@ export function runRap001Pipeline(
   const resolvedInput = resolveRap001DefaultInput(cpId, input);
   const parameters = normalizeRap001EditorialParameters(
     generateRap001Parameters(cpId, resolvedInput),
+    resolvedInput.seed,
   );
   const solver = normalizeRap001EditorialSolver(parameters, solveRap001(parameters));
   const reasoningGraph = buildRap001ReasoningGraph(parameters, solver);

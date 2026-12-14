@@ -174,3 +174,60 @@ console.info("quant-v4 option-generation smoke passed");
   const result: any = buildQuantV4AnswerOptions("Riya, Meera से 20% अधिक है।", { seed: "comma-guard" } as any);
   for (const option of result.options ?? []) assert.ok(!/Riya1/.test(option), option);
 }
+
+for (const answer of ["3:2", "1:1", "2:3"]) {
+  const { options, correct } = buildQuantV4AnswerOptions(answer, {
+    seed: "audit-2",
+    context: { canonicalProblemId: "RAP-CP-001" },
+  });
+  assert.equal(options[correct], answer);
+  const values = options.map(option => {
+    const [left, right] = option.split(":").map(Number);
+    assert.ok(left! > 0 && right! > 0);
+    return left! / right!;
+  });
+  assert.equal(new Set(values).size, 4, "Equivalent ratios must not appear twice");
+}
+
+{
+  const { options, correct } = buildQuantV4AnswerOptions(1, {
+    seed: "audit-6",
+    context: {
+      canonicalProblemId: "RAP-CP-004",
+      taskKind: "thirdProportional",
+      variables: { numA: 1, numB: 1 },
+    },
+  });
+  assert.equal(options[correct], "1");
+  assert.equal(new Set(options).size, 4);
+  assert.ok(options.every(option => Number(option) > 0));
+}
+
+{
+  const context = { canonicalProblemId: "RAP-CP-006", taskKind: "acidConcentration" };
+  for (const value of [50, 55.5556, 90]) {
+    const { options, correct } = buildQuantV4AnswerOptions(String(value) + "%", {
+      seed: "audit-2", context,
+    });
+    assertHealthyOptions(options);
+    assert.equal(percentValue(options[correct]!), value);
+    assert.ok(options.every(option => {
+      const percent = percentValue(option);
+      return percent !== null && percent > 0 && percent < 100;
+    }));
+  }
+}
+
+{
+  const { options, correct } = buildQuantV4AnswerOptions(10, {
+    seed: "equal-bonus",
+    context: {
+      canonicalProblemId: "RAP-CP-009",
+      taskKind: "reconstructOriginalRatio",
+      variables: { ratioA: 26, ratioB: 8, totalValue: 646, finalRatioA: 28, finalRatioB: 9 },
+    },
+  });
+  assert.equal(options[correct], "10");
+  assert.ok(options.includes("20"), "Include the combined bonus as a distractor");
+  assertHealthyOptions(options);
+}

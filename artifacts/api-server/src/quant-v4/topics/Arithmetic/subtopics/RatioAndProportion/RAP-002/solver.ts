@@ -1,3 +1,4 @@
+import { reverseGiven, reverseTarget } from "./reverse-chain";
 import { alignChainRatios, alignThreeChainRatios, formatNumber, formatRatio, missingMiddleFromEndpointRatio, ratioLatex, simplifyRatio } from "./math";
 import type { Rap002Parameters, Rap002SolverResult } from "./types";
 
@@ -154,29 +155,22 @@ export function solveRap002(parameters: Rap002Parameters): Rap002SolverResult {
         },
       };
     }
-    case "reverseMiddleFinding": {
-      const aligned = solveThreePartChain(parameters);
-      const hasA = parameters.variables.valueA !== undefined;
-      const knownValue = hasA ? n(parameters, "valueA") : n(parameters, "valueC");
-      const knownRatioPart = hasA ? aligned[0]! : aligned[2]!;
-      const scale = knownValue / knownRatioPart;
-      const middle = aligned[1]! * scale;
-      return countResult(
-        middle,
-        { alignedChain: formatRatio(aligned), knownValue: formatNumber(knownValue), scale: formatNumber(scale), result: formatNumber(middle) },
-        `${aligned[1]}\\times${formatNumber(scale)}=${formatNumber(middle)}`,
-      );
-    }
+    case "reverseMiddleFinding":
     case "reverseEndpointFinding": {
-      const aligned = solveThreePartChain(parameters);
-      const scale = n(parameters, "valueB") / aligned[1]!;
-      const targetEndpoint = String(parameters.variables.targetEndpoint ?? "A");
-      const endpointRatioPart = targetEndpoint === "C" ? aligned[2]! : aligned[0]!;
-      const endpoint = endpointRatioPart * scale;
+      const given = reverseGiven(parameters), target = reverseTarget(parameters);
+      const useAB = given === "A" || target === "A";
+      const pair = useAB ? "AB" : "BC";
+      const parts = simplifyRatio(useAB
+        ? [n(parameters, "ratioA1"), n(parameters, "ratioB1")]
+        : [n(parameters, "ratioB2"), n(parameters, "ratioC2")]);
+      const knownValue = n(parameters, "value" + given);
+      const scale = knownValue / parts[pair.indexOf(given)]!;
+      const wanted = parts[pair.indexOf(target)]!;
+      const result = wanted * scale;
       return countResult(
-        endpoint,
-        { alignedChain: formatRatio(aligned), knownValue: formatNumber(n(parameters, "valueB")), targetEndpoint, scale: formatNumber(scale), result: formatNumber(endpoint) },
-        `${endpointRatioPart}\\times${formatNumber(scale)}=${formatNumber(endpoint)}`,
+        result,
+        { alignedChain: formatRatio(parts), knownValue, targetEndpoint: target, scale, result },
+        `${wanted}\\times${formatNumber(scale)}=${formatNumber(result)}`,
       );
     }
     case "constrainedReverseChain": {

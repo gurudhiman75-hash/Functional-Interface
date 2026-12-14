@@ -8,18 +8,24 @@ import { RAP_001_CP_IDS } from "./RAP-001/types";
 import { getRap002QuestionLanguageIds } from "./RAP-002/library";
 import { RAP_002_CP_IDS } from "./RAP-002/types";
 import { getRap003ActiveCanonicalProblemIds, getRap003QuestionLanguageIds } from "./RAP-003/library";
+import { RAP004_CP_IDS, RAP004_CP_QLS, type Rap004CpId } from "./RAP-004/rap004-generator";
 
-type PackageId = "RAP-001" | "RAP-002" | "RAP-003";
+type PackageId = "RAP-001" | "RAP-002" | "RAP-003" | "RAP-004";
 
 const SEEDS_PER_QL = 12;
 
+// Compare displayed words and percentages without their TeX presentation markup.
+function plain(value: unknown) {
+  return String(value ?? "").replace(/\\text\{([^{}]*)\}/g, "$1").replace(/\\%/g, "%");
+}
+
 function normalized(value: unknown) {
-  return getComparableAnswerKey(String(value ?? ""));
+  return getComparableAnswerKey(plain(value));
 }
 
 function answerShownInExplanation(explanation: string, canonical: string) {
-  const compact = String(explanation).replace(/[\s$\\]/g, "").toLowerCase();
-  const answer = String(canonical).replace(/[\s$\\]/g, "").toLowerCase();
+  const compact = plain(explanation).replace(/[\s$\\]/g, "").toLowerCase();
+  const answer = plain(canonical).replace(/[\s$\\]/g, "").toLowerCase();
   return compact.includes(answer);
 }
 
@@ -34,6 +40,7 @@ const packages: Array<{ id: PackageId; cpIds: readonly string[]; qlIds: (cp: str
   { id: "RAP-001", cpIds: RAP_001_CP_IDS, qlIds: (cp) => getRap001QlIds(cp as any, "en") },
   { id: "RAP-002", cpIds: RAP_002_CP_IDS, qlIds: (cp) => getRap002QuestionLanguageIds(cp as any) },
   { id: "RAP-003", cpIds: getRap003ActiveCanonicalProblemIds(), qlIds: (cp) => getRap003QuestionLanguageIds(cp as any) },
+  { id: "RAP-004", cpIds: RAP004_CP_IDS, qlIds: (cp) => [...RAP004_CP_QLS[cp as Rap004CpId]] },
 ];
 
 const report: Record<string, Record<string, number>> = {};
@@ -45,7 +52,7 @@ try {
     const counters = {
       questionCount: 0,
       canonicalAnswerMismatchCount: 0,
-      independentAnswerMismatchCount: 0,
+      duplicateChoiceCount: 0,
       correctOptionMismatchCount: 0,
       explanationFinalAnswerMismatchCount: 0,
       unsimplifiedRatioCount: 0,
@@ -71,14 +78,18 @@ try {
           const pkg: any = generated.questionPackages[0];
           const solverAnswer = String(pkg.solver?.answer ?? pkg.answer ?? "");
           const canonicalAnswer = question.canonicalAnswer;
-          const canonicalKey = getComparableAnswerKey(canonicalAnswer);
+          const canonicalKey = canonicalAnswer.kind === "symbolic"
+            ? normalized(canonicalAnswer.display ?? canonicalAnswer.value)
+            : getComparableAnswerKey(canonicalAnswer);
           const option = question.options?.[question.correctIndex];
           const explanation = String(question.explanation ?? pkg.explanation?.lines?.join("\n") ?? "");
+          assert.equal(pkg.questionLanguageId, qlId);
+          assert.equal(pkg.validation.valid, true);
+          assert.doesNotMatch(question.text + explanation, /MISSING_ENTITY|\b(?:undefined|NaN)\b/);
           counters.questionCount++;
 
           if (normalized(pkg.answer) !== normalized(solverAnswer) || canonicalKey !== normalized(solverAnswer)) counters.canonicalAnswerMismatchCount++;
-          // Solver evidence is independent from option construction and is checked before the shuffled options are read.
-          if (normalized(solverAnswer) !== canonicalKey) counters.independentAnswerMismatchCount++;
+          if (new Set(question.options.map(normalized)).size !== question.options.length) counters.duplicateChoiceCount++;
           if (normalized(option) !== canonicalKey || question.options.filter((value: string) => normalized(value) === canonicalKey).length !== 1) {
             counters.correctOptionMismatchCount++;
           }

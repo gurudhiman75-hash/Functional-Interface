@@ -86,3 +86,85 @@ test("RAP-002 chain equivalence answers match an independent cross-multiplicatio
   }
   assert.ok(equivalent > 20 && different > 20, `answers are lopsided: ${equivalent} equivalent, ${different} not`);
 });
+
+test("CP-007 asks for the keyed terms and never turns endpoint ratios into amounts", () => {
+  for (const questionLanguageId of getRap002QuestionLanguageIds("RAP-CP-007")) {
+    for (const language of LANGUAGES) {
+      for (let i = 0; i < 15; i++) {
+        const pkg = runRap002Pipeline("RAP-CP-007", { questionLanguageId, language, seed: "chain:" + i });
+        const v = pkg.parameters.variables;
+        const question = pkg.stem.split(/[.।]/).at(-1)!;
+        const work = pkg.explanation.lines.join(" ");
+        if (v.targetPair) {
+          const pair = String(v.targetPair);
+          assert.ok(question.includes(pair.split("").join(":")), pkg.stem);
+          if (pair === "BD") assert.doesNotMatch(pkg.stem + work, /A:B/);
+          if (pair === "AC") assert.doesNotMatch(pkg.stem + work, /C:D/);
+        } else if (pkg.parameters.taskKind === "missingChainRatio") {
+          assert.match(question, /A:B:C/);
+          assert.doesNotMatch(pkg.stem, /(?:^|\s)[AC]\s*=/);
+          const b = Number(pkg.solver.answerValue);
+          const a = b * Number(v.ratioA1) / Number(v.ratioB1);
+          const c = b * Number(v.ratioC2) / Number(v.ratioB2);
+          assert.ok([a, b, c].every(Number.isSafeInteger));
+          const gcd = (x: number, y: number): number => y ? gcd(y, x % y) : x;
+          assert.equal(gcd(gcd(a, b), c), 1);
+        } else {
+          assert.match(question, /A:B:C:D/);
+        }
+      }
+    }
+  }
+});
+
+test("CP-008 uses the stated amount and names the requested share in every language", () => {
+  for (const language of LANGUAGES) {
+    for (const id of getRap002QuestionLanguageIds("RAP-CP-008")) {
+      const n = Number(id.slice(-3));
+      for (const seed of ["reverse:0", "reverse:7", "reverse:42"]) {
+        const pkg = runRap002Pipeline("RAP-CP-008", { language, questionLanguageId: id, seed });
+        const v = pkg.parameters.variables;
+        const a = Number(v.ratioA1) * Number(v.ratioB2);
+        const b = Number(v.ratioB1) * Number(v.ratioB2);
+        const c = Number(v.ratioB1) * Number(v.ratioC2);
+        const given = [301, 307].includes(n) ? "valueA"
+          : [302, 308].includes(n) ? "valueC"
+          : [305, 311].includes(n) ? "valueDifference"
+          : [306, 310].includes(n) ? "totalValue" : "valueB";
+        const target = n === 303 ? "A" : [304, 309].includes(n) ? "C" : "B";
+        const parts = { valueA: a, valueB: b, valueC: c, valueDifference: Math.abs(a - c), totalValue: a + b + c };
+        const wanted = { A: a, B: b, C: c }[target];
+        assert.equal(Number(pkg.solver.answerValue) * parts[given], Number(v[given]) * wanted);
+        assert.ok(pkg.stem.includes(String(v[given])), pkg.stem);
+        assert.ok(pkg.stem.split(/[.।]/).at(-1)!.includes(target), pkg.stem);
+        assert.ok(pkg.stem.endsWith("?"), pkg.stem);
+        const work = pkg.explanation.lines.join(" ");
+        if (n === 308) assert.doesNotMatch(pkg.stem + work, /\bA\b/);
+        if (n === 311) assert.doesNotMatch(pkg.stem, /A \+ B \+ C/);
+      }
+    }
+  }
+});
+
+test("CP-009 states all givens and asks for the correct type of answer", () => {
+  for (const questionLanguageId of getRap002QuestionLanguageIds("RAP-CP-009")) {
+    for (const language of LANGUAGES) {
+      for (const seed of ["change:1", "change:14", "change:87"]) {
+        const q = runRap002Pipeline("RAP-CP-009", { language, questionLanguageId, seed });
+        const numbers = q.stem.match(/\d+/g) ?? [];
+        for (const value of Object.values(q.parameters.variables)) {
+          if (typeof value === "number") assert.ok(numbers.includes(String(value)), q.stem);
+        }
+        const ask = q.stem.split(/[.।]/).at(-1)!;
+        assert.ok(ask.endsWith("?"), q.stem);
+        assert.equal(/\bratio\b|अनुपात|ਅਨੁਪਾਤ/i.test(ask), q.solver.answerType === "RATIO", q.stem);
+        const { transferDirection, transferValue } = q.parameters.variables;
+        if (transferValue !== undefined) {
+          const [from, to] = transferDirection === "A_TO_B" ? ["A", "B"] : ["B", "A"];
+          const change = q.stem.split(/[.।]/).find(line => line.match(/\d+/g)?.includes(String(transferValue)))!;
+          assert.ok(change.includes(from!) && change.includes(to!), q.stem);
+        }
+      }
+    }
+  }
+});

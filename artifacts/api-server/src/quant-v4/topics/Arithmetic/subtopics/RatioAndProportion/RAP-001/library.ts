@@ -80,16 +80,40 @@ function semanticEntitiesById() {
   return records;
 }
 
+// Keep the seeded identity and order for replay, but give each participant
+// a distinct name in both the question and its worked solution.
+const participantNames: Record<string, Record<Rap001Language, string>> = {
+  boys: { en: "Gurpreet", hi: "गुरप्रीत", pa: "ਗੁਰਪ੍ਰੀਤ" },
+  girls: { en: "Jasleen", hi: "जसलीन", pa: "ਜਸਲੀਨ" },
+  teachers: { en: "Harjit", hi: "हरजीत", pa: "ਹਰਜੀਤ" },
+  father: { en: "Aman", hi: "अमन", pa: "ਅਮਨ" },
+  mother: { en: "Simran", hi: "सिमरन", pa: "ਸਿਮਰਨ" },
+  son: { en: "Ravi", hi: "रवि", pa: "ਰਵੀ" },
+  daughter: { en: "Meena", hi: "मीना", pa: "ਮੀਨਾ" },
+  brother: { en: "Karan", hi: "करण", pa: "ਕਰਨ" },
+  sister: { en: "Neha", hi: "नेहा", pa: "ਨੇਹਾ" },
+};
+
 export function resolveRap001EntityVariables(
   values: Rap001Variables,
   language: Rap001Language,
   entityReferences: Record<string, EntityReference> = {},
 ): Rap001Variables {
+  const useNames = "ratioA1" in values || "ratioB_prime" in values ||
+    "totalAmount" in values || "shareDifference" in values || "totalSalary" in values || "savingsAmount" in values;
   const records = semanticEntitiesById();
   const resolver = getQuantV4EntityResolver();
   return Object.fromEntries(
     Object.entries(values).map(([key, value]) => {
       if (typeof value !== "string") return [key, value];
+      if (useNames && (key === "targetPerson" || /^person[A-D]$/.test(key))) {
+        const name = participantNames[value]?.[language];
+        if (name) return [key, name];
+      }
+      // Weight templates supply the currency sign and the localized noun.
+      if ("totalWeight" in values && /^item[ABC]$/.test(key) && /^coin_\d+$/.test(value)) {
+        return [key, value.slice("coin_".length)];
+      }
       const sharedReference = entityReferences[key];
       if (sharedReference) {
         if (language === "en") {

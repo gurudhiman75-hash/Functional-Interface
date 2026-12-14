@@ -92,11 +92,16 @@ const PAIRS: readonly (readonly [number, number])[] = (() => {
 })();
 
 function textWrongs(correct: string, candidates: readonly string[]): Record<Lang, string[]> {
-  const seen = new Set<string>([correct]);
+  const key = (text: string) => {
+    const compact = text.replace(/\s/g, "");
+    if (!/^\d+(:\d+)+$|^\d+\/\d+$/.test(compact)) return text.trim();
+    return colon(reduce(compact.split(/[:/]/).map(Number)));
+  };
+  const seen = new Set<string>([key(correct)]);
   const list: string[] = [];
   const add = (c: string) => {
-    if (!c || seen.has(c) || list.length >= 3) return;
-    seen.add(c);
+    if (!c || seen.has(key(c)) || list.length >= 3) return;
+    seen.add(key(c));
     list.push(c);
   };
   candidates.forEach(add);
@@ -137,8 +142,8 @@ function ql001(rng: Rng): Rap004Case {
     qlId: "RAP4-QL-001", cpId: "RAP4-CP-001", taskKind: "DUPLICATE_RATIO",
     stem: T3(
       `Find the duplicate ratio of ${a} : ${b}.`,
-      `${a} : ${b} का द्विगुणित अनुपात (Duplicate Ratio) ज्ञात कीजिए।`,
-      `${a} : ${b} ਦਾ ਦੁਗੁਣਿਤ ਅਨੁਪਾਤ (Duplicate Ratio) ਪਤਾ ਕਰੋ।`,
+      `${a} : ${b} का द्विगुणित अनुपात ज्ञात कीजिए।`,
+      `${a} : ${b} ਦਾ ਦੁਗੁਣਿਤ ਅਨੁਪਾਤ ਪਤਾ ਕਰੋ।`,
     ),
     answer: { en: `${A} : ${B}`, hi: `${A} : ${B}`, pa: `${A} : ${B}` },
     distractors: textWrongs(`${A} : ${B}`, [`${a * a} : ${b}`, `${a} : ${b * b}`, `${a * a * a} : ${b * b * b}`, `${a * 2} : ${b + a}`]),
@@ -159,8 +164,8 @@ function ql002(rng: Rng): Rap004Case {
     qlId: "RAP4-QL-002", cpId: "RAP4-CP-001", taskKind: "TRIPLICATE_RATIO",
     stem: T3(
       `Find the triplicate ratio of ${a} : ${b}.`,
-      `${a} : ${b} का त्रिगुणित अनुपात (Triplicate Ratio) ज्ञात कीजिए।`,
-      `${a} : ${b} ਦਾ ਤਿਗੁਣਿਤ ਅਨੁਪਾਤ (Triplicate Ratio) ਪਤਾ ਕਰੋ।`,
+      `${a} : ${b} का त्रिगुणित अनुपात ज्ञात कीजिए।`,
+      `${a} : ${b} ਦਾ ਤਿਗੁਣਿਤ ਅਨੁਪਾਤ ਪਤਾ ਕਰੋ।`,
     ),
     answer: { en: `${A} : ${B}`, hi: `${A} : ${B}`, pa: `${A} : ${B}` },
     distractors: textWrongs(`${A} : ${B}`, [`${a * a} : ${b * b}`, `${a * 3} : ${b * 3 + 1}`, `${a ** 3} : ${b * b}`, `${a * a} : ${b ** 3}`]),
@@ -181,8 +186,8 @@ function ql003(rng: Rng): Rap004Case {
     qlId: "RAP4-QL-003", cpId: "RAP4-CP-001", taskKind: "SUB_DUPLICATE_RATIO",
     stem: T3(
       `Find the sub-duplicate ratio of ${A} : ${B}.`,
-      `${A} : ${B} का उपद्विगुणित अनुपात (Sub-duplicate Ratio) ज्ञात कीजिए।`,
-      `${A} : ${B} ਦਾ ਉਪ-ਦੁਗੁਣਿਤ ਅਨੁਪਾਤ (Sub-duplicate Ratio) ਪਤਾ ਕਰੋ।`,
+      `${A} : ${B} का उपद्विगुणित अनुपात ज्ञात कीजिए।`,
+      `${A} : ${B} ਦਾ ਉਪ-ਦੁਗੁਣਿਤ ਅਨੁਪਾਤ ਪਤਾ ਕਰੋ।`,
     ),
     answer: { en: `${p} : ${q}`, hi: `${p} : ${q}`, pa: `${p} : ${q}` },
     distractors: textWrongs(`${p} : ${q}`, [`${A} : ${q}`, `${p} : ${B}`, `${p + 1} : ${q}`, `${p} : ${q + 1}`]),
@@ -221,8 +226,8 @@ function ql004(rng: Rng): Rap004Case {
       qlId: "RAP4-QL-004", cpId: "RAP4-CP-001", taskKind: "COMPOUNDED_RATIO",
       stem: T3(
         `Find the ratio compounded of ${join(listEn, "and")}.`,
-        `${join(listEn, "और")} का संयुक्त अनुपात (Compounded Ratio) ज्ञात कीजिए।`,
-        `${join(listEn, "ਅਤੇ")} ਦਾ ਸੰਯੁਕਤ ਅਨੁਪਾਤ (Compounded Ratio) ਪਤਾ ਕਰੋ।`,
+        `${join(listEn, "और")} का संयुक्त अनुपात ज्ञात कीजिए।`,
+        `${join(listEn, "ਅਤੇ")} ਦਾ ਸੰਯੁਕਤ ਅਨੁਪਾਤ ਪਤਾ ਕਰੋ।`,
       ),
       answer: { en: `${A} : ${B}`, hi: `${A} : ${B}`, pa: `${A} : ${B}` },
       distractors: textWrongs(`${A} : ${B}`, wrong.map((w) => w.replace(":", " : "))),
@@ -258,9 +263,9 @@ function ql005(rng: Rng): Rap004Case {
     answer: { en: String(L), hi: String(L), pa: String(L) },
     distractors: numberWrongs(L, [a * b, (a + b) * h, L * h, a * b + h]),
     explanation: {
-      en: [`The numbers are ${a} and ${b} times their HCF, so they are ${a}×${h} and ${b}×${h}.`, math(`${a * h},\\ ${b * h}`), `Since ${a} and ${b} have no common factor, the LCM is the HCF multiplied by ${a} and ${b}.`, math(`${h}\\times${a}\\times${b}=${L}`)],
-      hi: [`संख्याएँ अपने ${HCF_EN} की ${a} और ${b} गुना हैं, इसलिए वे ${a}×${h} और ${b}×${h} हैं।`, math(`${a * h},\\ ${b * h}`), `${a} और ${b} में कोई उभयनिष्ठ गुणनखंड नहीं है, इसलिए ${LCM_EN} = ${HCF_EN} × ${a} × ${b}।`, math(`${h}\\times${a}\\times${b}=${L}`)],
-      pa: [`ਸੰਖਿਆਵਾਂ ਆਪਣੇ ${HCF_EN} ਦੀਆਂ ${a} ਅਤੇ ${b} ਗੁਣਾ ਹਨ, ਇਸ ਲਈ ਉਹ ${a}×${h} ਅਤੇ ${b}×${h} ਹਨ।`, math(`${a * h},\\ ${b * h}`), `${a} ਅਤੇ ${b} ਵਿੱਚ ਕੋਈ ਸਾਂਝਾ ਗੁਣਨਖੰਡ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ${LCM_EN} = ${HCF_EN} × ${a} × ${b}।`, math(`${h}\\times${a}\\times${b}=${L}`)],
+      en: [`The numbers are ${a} and ${b} times their HCF, so they are ${a}×${h} and ${b}×${h}.`, math(`${a * h},\\ ${b * h}`), `Since ${a} and ${b} have no common factor greater than 1, the LCM is the HCF multiplied by ${a} and ${b}.`, math(`${h}\\times${a}\\times${b}=${L}`)],
+      hi: [`संख्याएँ अपने ${HCF_EN} की ${a} और ${b} गुना हैं, इसलिए वे ${a}×${h} और ${b}×${h} हैं।`, math(`${a * h},\\ ${b * h}`), `${a} और ${b} में 1 से बड़ा कोई उभयनिष्ठ गुणनखंड नहीं है, इसलिए ${LCM_EN} = ${HCF_EN} × ${a} × ${b}।`, math(`${h}\\times${a}\\times${b}=${L}`)],
+      pa: [`ਸੰਖਿਆਵਾਂ ਆਪਣੇ ${HCF_EN} ਦੀਆਂ ${a} ਅਤੇ ${b} ਗੁਣਾ ਹਨ, ਇਸ ਲਈ ਉਹ ${a}×${h} ਅਤੇ ${b}×${h} ਹਨ।`, math(`${a * h},\\ ${b * h}`), `${a} ਅਤੇ ${b} ਵਿੱਚ 1 ਤੋਂ ਵੱਡਾ ਕੋਈ ਸਾਂਝਾ ਗੁਣਨਖੰਡ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ${LCM_EN} = ${HCF_EN} × ${a} × ${b}।`, math(`${h}\\times${a}\\times${b}=${L}`)],
     },
     variables: { a, b, hcf: h },
     numeric: L, numericKind: "COUNT",
@@ -282,9 +287,9 @@ function ql006(rng: Rng): Rap004Case {
     answer: { en: String(big), hi: String(big), pa: String(big) },
     distractors: numberWrongs(big, [a * h, h, L / b, L / a === big ? 0 : L / a]),
     explanation: {
-      en: [`Let the numbers be ${cf(a, "h")} and ${cf(b, "h")}, where h is their HCF. Because ${a} and ${b} have no common factor, their LCM is ${a}×${b}×h.`, math(`${a}\\times${b}\\times h=${L}\\ \\Rightarrow\\ h=${h}`), `The larger number is ${b} times h.`, math(`${b}\\times${h}=${big}`)],
-      hi: [`मान लें संख्याएँ ${cf(a, "h")} और ${cf(b, "h")} हैं, जहाँ h उनका ${HCF_EN} है। ${a} और ${b} में कोई उभयनिष्ठ गुणनखंड नहीं है, इसलिए ${LCM_EN} = ${a}×${b}×h।`, math(`${a}\\times${b}\\times h=${L}\\ \\Rightarrow\\ h=${h}`), `बड़ी संख्या h की ${b} गुना है।`, math(`${b}\\times${h}=${big}`)],
-      pa: [`ਮੰਨ ਲਓ ਸੰਖਿਆਵਾਂ ${cf(a, "h")} ਅਤੇ ${cf(b, "h")} ਹਨ, ਜਿੱਥੇ h ਉਨ੍ਹਾਂ ਦਾ ${HCF_EN} ਹੈ। ${a} ਅਤੇ ${b} ਵਿੱਚ ਕੋਈ ਸਾਂਝਾ ਗੁਣਨਖੰਡ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ${LCM_EN} = ${a}×${b}×h।`, math(`${a}\\times${b}\\times h=${L}\\ \\Rightarrow\\ h=${h}`), `ਵੱਡੀ ਸੰਖਿਆ h ਦੀ ${b} ਗੁਣਾ ਹੈ।`, math(`${b}\\times${h}=${big}`)],
+      en: [`Let the numbers be ${cf(a, "h")} and ${cf(b, "h")}, where h is their HCF. Because ${a} and ${b} have no common factor greater than 1, their LCM is ${a}×${b}×h.`, math(`${a}\\times${b}\\times h=${L}\\ \\Rightarrow\\ h=${h}`), `The larger number is ${b} times h.`, math(`${b}\\times${h}=${big}`)],
+      hi: [`मान लें संख्याएँ ${cf(a, "h")} और ${cf(b, "h")} हैं, जहाँ h उनका ${HCF_EN} है। ${a} और ${b} में 1 से बड़ा कोई उभयनिष्ठ गुणनखंड नहीं है, इसलिए ${LCM_EN} = ${a}×${b}×h।`, math(`${a}\\times${b}\\times h=${L}\\ \\Rightarrow\\ h=${h}`), `बड़ी संख्या h की ${b} गुना है।`, math(`${b}\\times${h}=${big}`)],
+      pa: [`ਮੰਨ ਲਓ ਸੰਖਿਆਵਾਂ ${cf(a, "h")} ਅਤੇ ${cf(b, "h")} ਹਨ, ਜਿੱਥੇ h ਉਨ੍ਹਾਂ ਦਾ ${HCF_EN} ਹੈ। ${a} ਅਤੇ ${b} ਵਿੱਚ 1 ਤੋਂ ਵੱਡਾ ਕੋਈ ਸਾਂਝਾ ਗੁਣਨਖੰਡ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ${LCM_EN} = ${a}×${b}×h।`, math(`${a}\\times${b}\\times h=${L}\\ \\Rightarrow\\ h=${h}`), `ਵੱਡੀ ਸੰਖਿਆ h ਦੀ ${b} ਗੁਣਾ ਹੈ।`, math(`${b}\\times${h}=${big}`)],
     },
     variables: { a, b, lcm: L },
     numeric: big, numericKind: "COUNT",
@@ -298,16 +303,16 @@ function ql007(rng: Rng): Rap004Case {
   return {
     qlId: "RAP4-QL-007", cpId: "RAP4-CP-002", taskKind: "RATIO_PRODUCT_TO_HCF",
     stem: T3(
-      `The product of two numbers is ${P} and their ratio is ${a} : ${b}. Find their ${HCF_EN}.`,
-      `दो संख्याओं का गुणनफल ${P} है और उनका अनुपात ${a} : ${b} है। उनका ${HCF_HI} ज्ञात कीजिए।`,
-      `ਦੋ ਸੰਖਿਆਵਾਂ ਦਾ ਗੁਣਨਫਲ ${P} ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਦਾ ਅਨੁਪਾਤ ${a} : ${b} ਹੈ। ਉਨ੍ਹਾਂ ਦਾ ${HCF_PA} ਪਤਾ ਕਰੋ।`,
+      `The product of two positive integers is ${P} and their ratio is ${a} : ${b}. Find their ${HCF_EN}.`,
+      `दो धनात्मक पूर्णांकों का गुणनफल ${P} है और उनका अनुपात ${a} : ${b} है। उनका ${HCF_HI} ज्ञात कीजिए।`,
+      `ਦੋ ਧਨਾਤਮਕ ਪੂਰਨ ਅੰਕਾਂ ਦਾ ਗੁਣਨਫਲ ${P} ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਦਾ ਅਨੁਪਾਤ ${a} : ${b} ਹੈ। ਉਨ੍ਹਾਂ ਦਾ ${HCF_PA} ਪਤਾ ਕਰੋ।`,
     ),
     answer: { en: String(h), hi: String(h), pa: String(h) },
     distractors: numberWrongs(h, [h * h, a * b * h, P / (a * b) === h ? 0 : P / (a * b), h + a]),
     explanation: {
-      en: [`Because ${a} and ${b} have no common factor, the numbers are ${cf(a, "h")} and ${cf(b, "h")}, where h is the HCF.`, math(`${cf(a, "h")}\\times${cf(b, "h")}=${P}\\ \\Rightarrow\\ h^2=\\frac{${P}}{${a * b}}=${h * h}`), `So the HCF is the square root.`, math(`h=${h}`)],
-      hi: [`${a} और ${b} में कोई उभयनिष्ठ गुणनखंड नहीं है, इसलिए संख्याएँ ${cf(a, "h")} और ${cf(b, "h")} हैं, जहाँ h उनका ${HCF_EN} है।`, math(`${cf(a, "h")}\\times${cf(b, "h")}=${P}\\ \\Rightarrow\\ h^2=\\frac{${P}}{${a * b}}=${h * h}`), `अतः ${HCF_EN} इसका वर्गमूल है।`, math(`h=${h}`)],
-      pa: [`${a} ਅਤੇ ${b} ਵਿੱਚ ਕੋਈ ਸਾਂਝਾ ਗੁਣਨਖੰਡ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਸੰਖਿਆਵਾਂ ${cf(a, "h")} ਅਤੇ ${cf(b, "h")} ਹਨ, ਜਿੱਥੇ h ਉਨ੍ਹਾਂ ਦਾ ${HCF_EN} ਹੈ।`, math(`${cf(a, "h")}\\times${cf(b, "h")}=${P}\\ \\Rightarrow\\ h^2=\\frac{${P}}{${a * b}}=${h * h}`), `ਇਸ ਲਈ ${HCF_EN} ਇਸਦਾ ਵਰਗਮੂਲ ਹੈ।`, math(`h=${h}`)],
+      en: [`Because ${a} and ${b} have no common factor greater than 1, the numbers are ${cf(a, "h")} and ${cf(b, "h")}, where h is the HCF.`, math(`${cf(a, "h")}\\times${cf(b, "h")}=${P}\\ \\Rightarrow\\ h^2=\\frac{${P}}{${a * b}}=${h * h}`), `So the HCF is the square root.`, math(`h=${h}`)],
+      hi: [`${a} और ${b} में 1 से बड़ा कोई उभयनिष्ठ गुणनखंड नहीं है, इसलिए संख्याएँ ${cf(a, "h")} और ${cf(b, "h")} हैं, जहाँ h उनका ${HCF_EN} है।`, math(`${cf(a, "h")}\\times${cf(b, "h")}=${P}\\ \\Rightarrow\\ h^2=\\frac{${P}}{${a * b}}=${h * h}`), `अतः ${HCF_EN} इसका वर्गमूल है।`, math(`h=${h}`)],
+      pa: [`${a} ਅਤੇ ${b} ਵਿੱਚ 1 ਤੋਂ ਵੱਡਾ ਕੋਈ ਸਾਂਝਾ ਗੁਣਨਖੰਡ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਸੰਖਿਆਵਾਂ ${cf(a, "h")} ਅਤੇ ${cf(b, "h")} ਹਨ, ਜਿੱਥੇ h ਉਨ੍ਹਾਂ ਦਾ ${HCF_EN} ਹੈ।`, math(`${cf(a, "h")}\\times${cf(b, "h")}=${P}\\ \\Rightarrow\\ h^2=\\frac{${P}}{${a * b}}=${h * h}`), `ਇਸ ਲਈ ${HCF_EN} ਇਸਦਾ ਵਰਗਮੂਲ ਹੈ।`, math(`h=${h}`)],
     },
     variables: { a, b, product: P },
     numeric: h, numericKind: "COUNT",
@@ -477,9 +482,9 @@ function ql013(rng: Rng): Rap004Case {
     return {
       qlId: "RAP4-QL-013", cpId: "RAP4-CP-004", taskKind: "EQUAL_PRODUCTS_TO_RATIO",
       stem: T3(
-        `If ${p}x = ${q}y = ${r}z, find x : y : z.`,
-        `यदि ${p}x = ${q}y = ${r}z है, तो x : y : z ज्ञात कीजिए।`,
-        `ਜੇ ${p}x = ${q}y = ${r}z ਹੈ, ਤਾਂ x : y : z ਪਤਾ ਕਰੋ।`,
+        `For positive x, y and z, if ${p}x = ${q}y = ${r}z, find x : y : z.`,
+        `यदि x, y और z धनात्मक हैं और ${p}x = ${q}y = ${r}z है, तो x : y : z ज्ञात कीजिए।`,
+        `ਜੇ x, y ਅਤੇ z ਧਨਾਤਮਕ ਹਨ ਅਤੇ ${p}x = ${q}y = ${r}z ਹੈ, ਤਾਂ x : y : z ਪਤਾ ਕਰੋ।`,
       ),
       answer: { en: ans, hi: ans, pa: ans },
       distractors: textWrongs(ans, wrong),

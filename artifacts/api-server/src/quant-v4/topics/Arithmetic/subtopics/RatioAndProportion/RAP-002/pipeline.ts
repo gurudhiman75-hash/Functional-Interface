@@ -1,3 +1,7 @@
+import { applicationStem } from "./application-stems";
+import { transformationStem } from "./transformation-stem";
+import { reverseText } from "./reverse-chain";
+import { renderChainStem } from "./chain-stem";
 import { renderRap002Explanation } from "./explanation-renderer";
 import { getRap002QuestionEntry, renderRap002Template } from "./library";
 import { generateRap002Parameters, type Rap002ParameterInput } from "./parameter-generator";
@@ -28,9 +32,11 @@ export function runRap002Pipeline(cpId: Rap002CanonicalProblemId = "RAP-CP-007",
   const explanation = stepLines
     ? { ...compacted, lines: [...stepLines, ...Array<string>(Math.max(0, 7 - stepLines.length)).fill("")] }
     : compacted;
-  const sourceStem = parameters.language === "en"
-    ? renderRap002Template(getRap002QuestionEntry(cpId, parameters.questionLanguageId, "en").template, parameters.variables)
-    : renderEffectiveLocalizedRap002Stem(parameters)!;
+  const sourceStem = applicationStem(parameters) ?? (parameters.language !== "en" ? renderEffectiveLocalizedRap002Stem(parameters)!
+    : cpId === "RAP-CP-007" ? renderChainStem(parameters)
+    : cpId === "RAP-CP-008" ? reverseText(parameters)
+    : (cpId === "RAP-CP-009" ? transformationStem(parameters) : undefined)
+      ?? renderRap002Template(getRap002QuestionEntry(cpId, parameters.questionLanguageId, "en").template, parameters.variables));
   const stem = polishEnglishRapStem(
     renderStemWithNumericDisplayPolicy(sourceStem, solver.answer, solver.answerType, parameters.language),
     parameters.language,

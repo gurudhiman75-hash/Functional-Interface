@@ -106,9 +106,17 @@ test("every QL x language x seed: clean options, working shown, correct script",
     for (let i = 0; i < 40; i += 1) {
       const seed = `s${i}`;
       const c = generateRap004Case(qlId, seed);
+      const positions = new Set<number>();
       for (const language of RAP004_LANGUAGES) {
         const pkg = runRap004Pipeline({ canonicalProblemId: c.cpId, questionLanguageId: qlId, language, seed });
         assert.equal(pkg.options[pkg.correctIndex], pkg.answer);
+        positions.add(pkg.correctIndex);
+        assert.equal(positions.size, 1, `${qlId}/${seed}: answer position changed with language`);
+        const keys = pkg.options.map(option => {
+          const compact = option.replace(/\s/g, "");
+          return /^\d+(:\d+)+$|^\d+\/\d+$/.test(compact) ? red(compact.split(/[:/]/).map(Number)) : compact;
+        });
+        assert.equal(new Set(keys).size, 4, `${qlId}/${seed}: equivalent choices`);
         assert.equal(new Set(pkg.options).size, 4, `${qlId}/${seed}/${language}: duplicate options`);
         assert.equal(new Set(pkg.options.map((o) => o.replace(/ /g, ""))).size, 4, `${qlId}/${seed}/${language}: options equal after spacing`);
         const text = [pkg.stem, ...pkg.explanation.lines].join("\n");

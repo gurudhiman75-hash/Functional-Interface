@@ -1,3 +1,4 @@
+import { reverseGiven, reverseTarget, reverseText } from "./reverse-chain";
 /**
  * RAP-002 step-by-step explanations in English, Hindi and Punjabi.
  *
@@ -32,7 +33,7 @@ class Ctx {
   has(key: string) { return this.p.variables[key] !== undefined; }
   /** Name of A..D: English keeps the stem wording (Group A), Hindi and Punjabi use the bare letter. */
   name(letter: string): string {
-    if (this.lang !== "en") return letter;
+    if (this.lang !== "en" || this.p.canonicalProblemId === "RAP-CP-010" || ["RAP-QL-603", "RAP-QL-604", "RAP-QL-605", "RAP-QL-606"].includes(this.p.questionLanguageId)) return letter;
     return String(this.p.variables[`person${letter}`] ?? letter);
   }
   t(en: string, hi: string, pa: string) { return pick(this.lang, [en, hi, pa]); }
@@ -114,381 +115,304 @@ const letterKey = (text: string) => text.split(">").map((part) => part.trim().sl
 
 /* ---------- builders by task ---------- */
 
-function chainAlignment(c: Ctx): string[] | null {
-  const { lines, chain } = chainFor(c);
-  if (ratio(chain) !== String(c.s.answerValue)) return null;
-  return [
-    ...lines,
-    c.t(`So the combined ratio is ${ratio(chain)}.`, `इसलिए संयुक्त अनुपात ${ratio(chain)} है।`, `ਇਸ ਲਈ ਸਾਂਝਾ ਅਨੁਪਾਤ ${ratio(chain)} ਹੈ।`),
-  ];
+// Use only the links shown in the question. Equal terms must represent
+// equal amounts before the two ratios can share a single term.
+function joinRatios(c: Ctx, links: [string, number, number][]) {
+  const lines: string[] = [];
+  if (links.some(([, x, y]) => gcd(x, y) > 1)) {
+    lines.push(c.t("First divide both terms of each ratio by their greatest common factor.",
+      "पहले हर अनुपात के दोनों पदों को उनके सबसे बड़े साझा गुणनखंड से भाग दें।",
+      "ਪਹਿਲਾਂ ਹਰੇਕ ਅਨੁਪਾਤ ਦੇ ਦੋਵਾਂ ਪਦਾਂ ਨੂੰ ਉਨ੍ਹਾਂ ਦੇ ਸਭ ਤੋਂ ਵੱਡੇ ਸਾਂਝੇ ਗੁਣਨਖੰਡ ਨਾਲ ਵੰਡੋ।"));
+    for (const link of links) {
+      const [label, x, y] = link, g = gcd(x, y);
+      if (g === 1) continue;
+      lines.push(M(`${label}=${x}:${y}=${x/g}:${y/g}`));
+      link[1] /= g;
+      link[2] /= g;
+    }
+  }
+  const [label, a, b] = links[0]!;
+  let names = label, values = [a, b];
+  for (const [next, x, y] of links.slice(1)) {
+    const shared = next[0]!, last = values.at(-1)!, common = lcm(last, x);
+    lines.push(last === x
+      ? c.t(`${shared} already has ${last} parts in both ratios. Write it only once when joining them.`,
+          `दोनों अनुपातों में ${shared} के ${last} भाग हैं। इन्हें मिलाते समय ${shared} को एक ही बार लिखें।`,
+          `ਦੋਵਾਂ ਅਨੁਪਾਤਾਂ ਵਿੱਚ ${shared} ਦੇ ${last} ਹਿੱਸੇ ਹਨ। ਇਨ੍ਹਾਂ ਨੂੰ ਮਿਲਾਉਣ ਵੇਲੇ ${shared} ਨੂੰ ਇੱਕੋ ਵਾਰ ਲਿਖੋ।`)
+      : c.t(`${shared} represents the same amount in ${names} and ${next}. The smallest multiple of both ${last} and ${x} is ${common}, so use ${common} parts for ${shared} in both ratios.`,
+          `${names} और ${next} में ${shared} की मात्रा एक ही है। ${last} और ${x} दोनों से पूरी तरह विभाजित होने वाली सबसे छोटी संख्या ${common} है। इसलिए दोनों अनुपातों में ${shared} के ${common} भाग रखें।`,
+          `${names} ਅਤੇ ${next} ਵਿੱਚ ${shared} ਦੀ ਮਾਤਰਾ ਇੱਕੋ ਹੈ। ${common} ਸਭ ਤੋਂ ਛੋਟੀ ਗਿਣਤੀ ਹੈ ਜੋ ${last} ਅਤੇ ${x} ਦੋਵਾਂ ਨਾਲ ਪੂਰੀ ਵੰਡੀ ਜਾਂਦੀ ਹੈ। ਇਸ ਲਈ ਦੋਵਾਂ ਅਨੁਪਾਤਾਂ ਵਿੱਚ ${shared} ਦੇ ${common} ਹਿੱਸੇ ਰੱਖੋ।`));
+    const scale = (key: string, terms: number[], factor: number) => {
+      const scaled = terms.map(n => n * factor);
+      if (factor > 1) lines.push(M(`${key}=${ratio(terms)}=${terms.map(n => n + "\\times " + factor).join(":")}=${ratio(scaled)}`));
+      return scaled;
+    };
+    const left = scale(names, values, common / last);
+    const right = scale(next, [x, y], common / x);
+    if (last !== x) lines.push(c.t(`Both ratios now give ${shared} the same number of parts. Include ${shared} just once.`,
+      `अब दोनों अनुपातों में ${shared} के भाग बराबर हैं। ${shared} को एक ही बार लिखें।`,
+      `ਹੁਣ ਦੋਵਾਂ ਅਨੁਪਾਤਾਂ ਵਿੱਚ ${shared} ਦੇ ਹਿੱਸੇ ਬਰਾਬਰ ਹਨ। ${shared} ਨੂੰ ਇੱਕੋ ਵਾਰ ਲਿਖੋ।`));
+    names += next.slice(1);
+    values = [...left, right[1]!];
+    lines.push(M(`${names}=${ratio(values)}`));
+  }
+  const g = gcdMany(values);
+  if (g > 1) {
+    lines.push(c.t(`Divide every term by ${g}.`, `हर पद को ${g} से भाग दें।`, `ਹਰੇਕ ਪਦ ਨੂੰ ${g} ਨਾਲ ਵੰਡੋ।`));
+    values = simplifyRatio(values);
+    lines.push(M(`${names}=${ratio(values)}`));
+  }
+  return { lines, names, values };
 }
 
-function extendedChain(c: Ctx): string[] | null {
-  const { lines, chain } = fourChain(c);
-  const pair = String(c.p.variables.targetPair ?? "AD");
-  const i = LETTERS.indexOf(pair[0]!), j = LETTERS.indexOf(pair[1]!);
-  const x = chain[i]!, y = chain[j]!;
-  const answer = ratio(simplifyRatio([x, y]));
-  if (answer !== String(c.s.answerValue)) return null;
-  const [P, Q] = [c.name(pair[0]!), c.name(pair[1]!)];
-  const reduced = gcd(x, y) > 1;
-  return [
-    ...lines,
-    c.t(
-      `From this chain, ${P} = ${x} and ${Q} = ${y}.`,
-      `इस श्रृंखला से ${P} = ${x} और ${Q} = ${y} है।`,
-      `ਇਸ ਲੜੀ ਤੋਂ ${P} = ${x} ਅਤੇ ${Q} = ${y} ਹੈ।`,
-    ),
-    M(reduced ? `${P}:${Q}=${x}:${y}=${answer}` : `${P}:${Q}=${x}:${y}`),
-    c.t(`So ${P}:${Q} = ${answer}.`, `इसलिए ${P}:${Q} = ${answer} है।`, `ਇਸ ਲਈ ${P}:${Q} = ${answer} ਹੈ।`),
-  ];
-}
+function linkedRatio(c: Ctx): string[] | null {
+  const pair = String(c.p.variables.targetPair ?? "");
+  const missing = c.p.taskKind === "missingChainRatio";
+  const links: [string, number, number][] = [];
+  if (pair !== "BD") links.push(["A:B", c.num("ratioA1"), c.num("ratioB1")]);
+  links.push(["B:C", c.num("ratioB2"), c.num("ratioC2")]);
+  if (!missing && pair !== "AC") links.push(["C:D", c.num("ratioC3"), c.num("ratioD3")]);
 
-function missingChain(c: Ctx): string[] | null {
-  const { lines, chain } = chainFor(c);
-  const [A, B, C] = [c.name("A"), c.name("B"), c.name("C")];
-  const endA = c.num("endpointA"), endC = c.num("endpointC");
-  const mine = simplifyRatio([chain[0]!, chain[2]!]);
-  const given = simplifyRatio([endA, endC]);
-  if (ratio(mine) !== ratio(given) || fmt(chain[1]!) !== String(c.s.answerValue)) return null;
-  return [
-    ...lines,
-    c.t(
-      `In this chain ${A}:${C} = ${chain[0]}:${chain[2]}${gcd(chain[0]!, chain[2]!) > 1 ? ` = ${ratio(mine)}` : ""}, which matches the given ${A}:${C} = ${endA}:${endC}. So the chain is correct.`,
-      `इस श्रृंखला में ${A}:${C} = ${chain[0]}:${chain[2]}${gcd(chain[0]!, chain[2]!) > 1 ? ` = ${ratio(mine)}` : ""} है, जो दिए गए ${A}:${C} = ${endA}:${endC} से मेल खाता है। इसलिए श्रृंखला सही है।`,
-      `ਇਸ ਲੜੀ ਵਿੱਚ ${A}:${C} = ${chain[0]}:${chain[2]}${gcd(chain[0]!, chain[2]!) > 1 ? ` = ${ratio(mine)}` : ""} ਹੈ, ਜੋ ਦਿੱਤੇ ${A}:${C} = ${endA}:${endC} ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਹੈ। ਇਸ ਲਈ ਲੜੀ ਸਹੀ ਹੈ।`,
-    ),
-    c.t(`The middle term of the chain is the value of ${B}.`, `श्रृंखला का बीच का पद ही ${B} का मान है।`, `ਲੜੀ ਦਾ ਵਿਚਲਾ ਪਦ ਹੀ ${B} ਦਾ ਮੁੱਲ ਹੈ।`),
-    c.t(`So ${B} = ${chain[1]}.`, `इसलिए ${B} = ${chain[1]} है।`, `ਇਸ ਲਈ ${B} = ${chain[1]} ਹੈ।`),
-  ];
+  const joined = joinRatios(c, links);
+  const { lines } = joined;
+  let { names, values } = joined;
+  if (missing) {
+    if (ratio(simplifyRatio([values[0]!, values[2]!])) !== ratio(simplifyRatio([c.num("endpointA"), c.num("endpointC")]))) return null;
+    if (values[1] !== c.s.answerValue) return null;
+    lines.push(c.t(`The three terms have no common factor greater than 1. The middle term B is ${values[1]}.`,
+      `तीनों पदों को 1 से बड़ी किसी एक संख्या से पूरा नहीं बाँट सकते। इसलिए बीच का पद B = ${values[1]} है।`,
+      `ਤਿੰਨੇ ਪਦ 1 ਤੋਂ ਵੱਡੀ ਕਿਸੇ ਇੱਕ ਗਿਣਤੀ ਨਾਲ ਪੂਰੇ ਨਹੀਂ ਵੰਡੇ ਜਾਂਦੇ। ਇਸ ਲਈ ਵਿਚਕਾਰਲਾ ਪਦ B = ${values[1]} ਹੈ।`));
+    return lines;
+  }
+  if (pair) {
+    const u = values[0]!, v = values.at(-1)!, divisor = gcd(u, v);
+    names = pair.split("").join(":");
+    lines.push(c.t(`For ${names}, take only the first and last terms, ${u} and ${v}.`,
+      `${names} के लिए केवल पहला और आखिरी पद लें, यानी ${u} और ${v}।`,
+      `${names} ਲਈ ਸਿਰਫ਼ ਪਹਿਲਾ ਅਤੇ ਆਖ਼ਰੀ ਪਦ ਲਓ, ਭਾਵ ${u} ਅਤੇ ${v}।`));
+    values = simplifyRatio([u, v]);
+    if (divisor > 1) lines.push(M(`${names}=${u}\\div ${divisor}:${v}\\div ${divisor}=${ratio(values)}`));
+  }
+  const answer = ratio(values);
+  if (answer !== c.s.answerValue) return null;
+  lines.push(c.t(`In lowest terms, ${names} = ${answer}.`, `सरलतम रूप में ${names} = ${answer} है।`, `ਸਰਲਤਮ ਰੂਪ ਵਿੱਚ ${names} = ${answer} ਹੈ।`));
+  return lines;
 }
 
 function reverseChain(c: Ctx): string[] | null {
-  const { lines, chain } = chainFor(c);
-  const kind = c.p.taskKind;
-  const [A, B, C] = [c.name("A"), c.name("B"), c.name("C")];
-  let step: string[];
-  let result: number;
-  let askName: string;
-  if (kind === "reverseMiddleFinding") {
-    const hasA = c.has("valueA");
-    const known = hasA ? c.num("valueA") : c.num("valueC");
-    const part = hasA ? chain[0]! : chain[2]!;
-    const knownName = hasA ? A : C;
-    const scale = known / part;
-    result = chain[1]! * scale;
-    askName = B;
-    step = [
-      c.t(
-        `${knownName} = ${part} parts = ${fmt(known)}, so one part = ${fmt(known)} ÷ ${part} = ${fmt(scale)}.`,
-        `${knownName} = ${part} भाग = ${fmt(known)}, इसलिए 1 भाग = ${fmt(known)} ÷ ${part} = ${fmt(scale)}।`,
-        `${knownName} = ${part} ਭਾਗ = ${fmt(known)}, ਇਸ ਲਈ 1 ਭਾਗ = ${fmt(known)} ÷ ${part} = ${fmt(scale)}।`,
-      ),
-      M(`${B}=${chain[1]}\\times${fmt(scale)}=${fmt(result)}`),
-    ];
-  } else if (kind === "reverseEndpointFinding") {
-    const known = c.num("valueB");
-    const scale = known / chain[1]!;
-    const target = String(c.p.variables.targetEndpoint ?? "A");
-    const part = target === "C" ? chain[2]! : chain[0]!;
-    result = part * scale;
-    askName = target === "C" ? C : A;
-    step = [
-      c.t(
-        `${B} = ${chain[1]} parts = ${fmt(known)}, so one part = ${fmt(known)} ÷ ${chain[1]} = ${fmt(scale)}.`,
-        `${B} = ${chain[1]} भाग = ${fmt(known)}, इसलिए 1 भाग = ${fmt(known)} ÷ ${chain[1]} = ${fmt(scale)}।`,
-        `${B} = ${chain[1]} ਭਾਗ = ${fmt(known)}, ਇਸ ਲਈ 1 ਭਾਗ = ${fmt(known)} ÷ ${chain[1]} = ${fmt(scale)}।`,
-      ),
-      M(`${askName}=${part}\\times${fmt(scale)}=${fmt(result)}`),
-    ];
+  const given = reverseGiven(c.p), target = reverseTarget(c.p);
+  const lines: string[] = [];
+  let known: number, parts: number, wanted: number;
+  if (given === "total" || given === "difference") {
+    const joined = joinRatios(c, [
+      ["A:B", c.num("ratioA1"), c.num("ratioB1")],
+      ["B:C", c.num("ratioB2"), c.num("ratioC2")],
+    ]);
+    lines.push(...joined.lines);
+    const [a, b, d] = joined.values as [number, number, number];
+    wanted = b;
+    if (given === "total") {
+      known = c.num("totalValue");
+      parts = a + b + d;
+      lines.push(c.t(`The total of ${known} covers A, B and C together. Add all three numbers of parts.`,
+        `कुल ${known} में A, B और C तीनों के हिस्से शामिल हैं। इसलिए तीनों के भाग जोड़ें।`,
+        `ਕੁੱਲ ${known} ਵਿੱਚ A, B ਅਤੇ C ਤਿੰਨਾਂ ਦੇ ਹਿੱਸੇ ਸ਼ਾਮਲ ਹਨ। ਇਸ ਲਈ ਤਿੰਨਾਂ ਦੇ ਹਿੱਸੇ ਜੋੜੋ।`),
+        M(`${a}+${b}+${d}=${parts}`));
+    } else {
+      known = c.num("valueDifference");
+      parts = Math.abs(a - d);
+      lines.push(c.t(`The difference of ${known} is between A and C. Subtract the smaller number of parts from the larger one.`,
+        `${known} का अंतर A और C के बीच है। इसलिए दोनों में से बड़े हिस्से के भागों में से छोटे हिस्से के भाग घटाएँ।`,
+        `${known} ਦਾ ਫ਼ਰਕ A ਅਤੇ C ਵਿਚਕਾਰ ਹੈ। ਇਸ ਲਈ ਵੱਡੇ ਹਿੱਸੇ ਵਿੱਚੋਂ ਛੋਟਾ ਹਿੱਸਾ ਘਟਾਓ।`),
+        M(`${Math.max(a, d)}-${Math.min(a, d)}=${parts}`));
+    }
   } else {
-    const total = String(c.p.variables.constraintKind) === "total";
-    const sum = chain[0]! + chain[1]! + chain[2]!;
-    const diff = Math.abs(chain[2]! - chain[0]!);
-    const known = total ? c.num("totalValue") : c.num("valueDifference");
-    const scale = known / (total ? sum : diff);
-    result = chain[1]! * scale;
-    askName = B;
-    step = total
-      ? [
-          c.t(
-            `Total parts = ${chain.join(" + ")} = ${sum}. One part = ${fmt(known)} ÷ ${sum} = ${fmt(scale)}.`,
-            `कुल भाग = ${chain.join(" + ")} = ${sum}। 1 भाग = ${fmt(known)} ÷ ${sum} = ${fmt(scale)}।`,
-            `ਕੁੱਲ ਭਾਗ = ${chain.join(" + ")} = ${sum}। 1 ਭਾਗ = ${fmt(known)} ÷ ${sum} = ${fmt(scale)}।`,
-          ),
-          M(`${B}=${chain[1]}\\times${fmt(scale)}=${fmt(result)}`),
-        ]
-      : [
-          c.t(
-            `Difference of ${A} and ${C} = ${Math.max(chain[0]!, chain[2]!)} − ${Math.min(chain[0]!, chain[2]!)} = ${diff} parts = ${fmt(known)}. One part = ${fmt(known)} ÷ ${diff} = ${fmt(scale)}.`,
-            `${A} और ${C} का अंतर = ${Math.max(chain[0]!, chain[2]!)} − ${Math.min(chain[0]!, chain[2]!)} = ${diff} भाग = ${fmt(known)}। 1 भाग = ${fmt(known)} ÷ ${diff} = ${fmt(scale)}।`,
-            `${A} ਅਤੇ ${C} ਦਾ ਅੰਤਰ = ${Math.max(chain[0]!, chain[2]!)} − ${Math.min(chain[0]!, chain[2]!)} = ${diff} ਭਾਗ = ${fmt(known)}। 1 ਭਾਗ = ${fmt(known)} ÷ ${diff} = ${fmt(scale)}।`,
-          ),
-          M(`${B}=${chain[1]}\\times${fmt(scale)}=${fmt(result)}`),
-        ];
+    const first = given === "A" || target === "A";
+    const left = first ? "A" : "B", right = first ? "B" : "C";
+    const x = c.num(first ? "ratioA1" : "ratioB2"), y = c.num(first ? "ratioB1" : "ratioC2");
+    const [u, v] = simplifyRatio([x, y]) as [number, number];
+    if (u !== x) {
+      lines.push(c.t(`Divide both terms by ${gcd(x, y)} to simplify the ratio.`,
+        `अनुपात को सरल करने के लिए दोनों पदों को ${gcd(x, y)} से भाग दें।`,
+        `ਅਨੁਪਾਤ ਨੂੰ ਸਰਲ ਕਰਨ ਲਈ ਦੋਵਾਂ ਪਦਾਂ ਨੂੰ ${gcd(x, y)} ਨਾਲ ਵੰਡੋ।`),
+        M(`${left}:${right}=${x}:${y}=${u}:${v}`));
+    }
+    known = c.num("value" + given);
+    parts = given === left ? u : v;
+    wanted = given === left ? v : u;
+    lines.push(c.t(`In the ratio ${left}:${right} = ${u}:${v}, the number for ${given} is ${parts} and the number for ${target} is ${wanted}.`,
+      `${left}:${right} = ${u}:${v} में ${given} के लिए ${parts} और ${target} के लिए ${wanted} भाग हैं।`,
+      `${left}:${right} = ${u}:${v} ਵਿੱਚ ${given} ਲਈ ${parts} ਅਤੇ ${target} ਲਈ ${wanted} ਹਿੱਸੇ ਹਨ।`));
   }
-  if (fmt(result) !== String(c.s.answerValue)) return null;
-  return [
-    ...lines,
-    ...step,
-    c.t(`So ${askName} = ${fmt(result)}.`, `इसलिए ${askName} = ${fmt(result)} है।`, `ਇਸ ਲਈ ${askName} = ${fmt(result)} ਹੈ।`),
-  ];
+  const unit = known / parts, result = unit * wanted;
+  if (!Number.isFinite(result) || fmt(result) !== String(c.s.answerValue)) return null;
+  if (parts === 1) {
+    lines.push(c.t(`One part is already worth ${known}.`, `एक भाग का मान ही ${known} है।`, `ਇੱਕ ਹਿੱਸੇ ਦਾ ਮੁੱਲ ਹੀ ${known} ਹੈ।`));
+  } else {
+    lines.push(c.t(`The ${parts} parts together are worth ${known}. Divide by ${parts} to find one part.`,
+      `${parts} भागों का मान ${known} है। एक भाग का मान जानने के लिए ${known} को ${parts} से भाग दें।`,
+      `${parts} ਹਿੱਸਿਆਂ ਦਾ ਮੁੱਲ ${known} ਹੈ। ਇੱਕ ਹਿੱਸੇ ਦਾ ਮੁੱਲ ਕੱਢਣ ਲਈ ${known} ਨੂੰ ${parts} ਨਾਲ ਵੰਡੋ।`),
+      M(`${known}\\div ${parts}=${fmt(unit)}`));
+  }
+  if (wanted === 1) {
+    lines.push(c.t(`${target} has just one part.`, `${target} का एक ही भाग है।`, `${target} ਦਾ ਇੱਕੋ ਹਿੱਸਾ ਹੈ।`));
+  } else {
+    lines.push(c.t(`${target} has ${wanted} parts. Multiply the value of one part by ${wanted}.`,
+      `${target} के ${wanted} भाग हैं। एक भाग के मान को ${wanted} से गुणा करें।`,
+      `${target} ਦੇ ${wanted} ਹਿੱਸੇ ਹਨ। ਇੱਕ ਹਿੱਸੇ ਦੇ ਮੁੱਲ ਨੂੰ ${wanted} ਨਾਲ ਗੁਣਾ ਕਰੋ।`),
+      M(`${target}=${fmt(unit)}\\times ${wanted}=${fmt(result)}`));
+  }
+  lines.push(reverseText(c.p, result));
+  return lines;
 }
 
 /* ---------- ratio changes ---------- */
 
-function initialSplit(c: Ctx, a: number, b: number, total: number): { lines: string[]; x: number; y: number } {
-  const [A, B] = [c.name("A"), c.name("B")];
-  const sum = a + b;
-  const unit = total / sum;
-  const x = a * unit, y = b * unit;
-  return {
-    x, y,
-    lines: [
-      c.t(
-        `Total parts = ${a} + ${b} = ${sum}. One part = ${fmt(total)} ÷ ${sum} = ${fmt(unit)}.`,
-        `कुल भाग = ${a} + ${b} = ${sum}। 1 भाग = ${fmt(total)} ÷ ${sum} = ${fmt(unit)}।`,
-        `ਕੁੱਲ ਭਾਗ = ${a} + ${b} = ${sum}। 1 ਭਾਗ = ${fmt(total)} ÷ ${sum} = ${fmt(unit)}।`,
-      ),
-      M(`${A}=${a}\\times${fmt(unit)}=${fmt(x)},\\ \\ ${B}=${b}\\times${fmt(unit)}=${fmt(y)}`),
-    ],
-  };
+function changeSplit(c: Ctx, total: number, final = false) {
+  const a = c.num(final ? "finalRatioA" : "ratioA"), b = c.num(final ? "finalRatioB" : "ratioB");
+  const unit = total / (a + b);
+  const lines = [
+    final ? c.t(`Use the new total of ${total} with the final ratio ${a}:${b} to find one part.`,
+      `बदलाव के बाद कुल ${total} है। नए अनुपात ${a}:${b} से एक भाग का मान निकालें।`,
+      `ਬਦਲਾਅ ਮਗਰੋਂ ਕੁੱਲ ${total} ਹੈ। ਨਵੇਂ ਅਨੁਪਾਤ ${a}:${b} ਤੋਂ ਇੱਕ ਹਿੱਸੇ ਦਾ ਮੁੱਲ ਕੱਢੋ।`)
+      : c.t(`Divide the starting total of ${total} by the sum of the ratio terms to find one part.`,
+        `एक भाग का मान निकालने के लिए शुरुआती कुल ${total} को अनुपात के दोनों पदों के योग से भाग दें।`,
+        `ਇੱਕ ਹਿੱਸੇ ਦਾ ਮੁੱਲ ਕੱਢਣ ਲਈ ਸ਼ੁਰੂ ਦੀ ਕੁੱਲ ਮਾਤਰਾ ${total} ਨੂੰ ਅਨੁਪਾਤ ਦੇ ਦੋਵਾਂ ਪਦਾਂ ਦੇ ਜੋੜ ਨਾਲ ਵੰਡੋ।`),
+    M(`${total}\\div(${a}+${b})=${unit}`),
+    M(`A=${a}\\times ${unit}=${a * unit},\\quad B=${b}\\times ${unit}=${b * unit}`),
+  ];
+  if (c.p.questionLanguageId === "RAP-QL-424") lines.unshift(c.t("Let A stand for boys and B for girls.",
+    "लड़कों की संख्या को A और लड़कियों की संख्या को B मानें।", "ਮੁੰਡਿਆਂ ਦੀ ਗਿਣਤੀ ਨੂੰ A ਅਤੇ ਕੁੜੀਆਂ ਦੀ ਗਿਣਤੀ ਨੂੰ B ਮੰਨੋ।"));
+  return { lines, a: a * unit, b: b * unit };
 }
 
-function finalRatioLines(c: Ctx, fa: number, fb: number): { lines: string[]; answer: string } {
-  const [A, B] = [c.name("A"), c.name("B")];
-  const red = simplifyRatio([fa, fb]);
-  const answer = ratio(red);
-  const reduced = gcd(fa, fb) > 1;
-  return {
-    answer,
-    lines: [
-      M(reduced ? `${A}:${B}=${fmt(fa)}:${fmt(fb)}=${answer}` : `${A}:${B}=${fmt(fa)}:${fmt(fb)}`),
-      c.t(`So the new ratio is ${answer}.`, `इसलिए नया अनुपात ${answer} है।`, `ਇਸ ਲਈ ਨਵਾਂ ਅਨੁਪਾਤ ${answer} ਹੈ।`),
-    ],
-  };
+function finishChange(c: Ctx, lines: string[], a: number, b: number, original = false) {
+  const divisor = gcd(a, b), result = ratio(simplifyRatio([a, b]));
+  if (result !== String(c.s.answerValue)) return null;
+  if (divisor > 1) lines.push(c.t(`Divide both terms by ${divisor} to simplify the ratio.`,
+    `अनुपात को सरल करने के लिए दोनों पदों को ${divisor} से भाग दें।`,
+    `ਅਨੁਪਾਤ ਨੂੰ ਸਰਲ ਕਰਨ ਲਈ ਦੋਵਾਂ ਪਦਾਂ ਨੂੰ ${divisor} ਨਾਲ ਵੰਡੋ।`));
+  lines.push(M(`A:B=${a}:${b}${divisor > 1 ? "=" + result : ""}`));
+  lines.push(original ? c.t(`The original ratio was ${result}.`, `शुरू में अनुपात ${result} था।`, `ਸ਼ੁਰੂ ਵਿੱਚ ਅਨੁਪਾਤ ${result} ਸੀ।`)
+    : c.t(`The new ratio is ${result}.`, `नया अनुपात ${result} है।`, `ਨਵਾਂ ਅਨੁਪਾਤ ${result} ਹੈ।`));
+  return lines;
+}
+
+function changeLine(label: string, value: number, delta: number) {
+  return M(`${label}=${value}${delta > 0 ? "+" : ""}${delta}=${value + delta}`);
 }
 
 function successiveChange(c: Ctx): string[] | null {
-  const [A, B] = [c.name("A"), c.name("B")];
-  const split = initialSplit(c, c.num("ratioA"), c.num("ratioB"), c.num("totalValue"));
-  const get = (k: string, alt?: string) => Number(c.p.variables[k] ?? (alt ? c.p.variables[alt] : 0) ?? 0);
-  const addA = get("valueAddA", "commonAdd"), remA = get("valueRemoveA", "commonRemove");
-  const addB = get("valueAddB", "commonAdd"), remB = get("valueRemoveB", "commonRemove");
-  const fa = split.x + addA - remA, fb = split.y + addB - remB;
-  const describe = (name: string, start: number, add: number, rem: number, end: number) => {
-    if (add && rem) return M(`${name}=${fmt(start)}+${fmt(add)}-${fmt(rem)}=${fmt(end)}`);
-    if (add) return M(`${name}=${fmt(start)}+${fmt(add)}=${fmt(end)}`);
-    if (rem) return M(`${name}=${fmt(start)}-${fmt(rem)}=${fmt(end)}`);
-    return M(`${name}=${fmt(end)}`);
-  };
-  const final = finalRatioLines(c, fa, fb);
-  if (final.answer !== String(c.s.answerValue)) return null;
-  return [
-    ...split.lines,
-    c.t(`Apply the change to each amount.`, `अब हर राशि में दिया गया बदलाव करें।`, `ਹੁਣ ਹਰ ਰਾਸ਼ੀ ਵਿੱਚ ਦਿੱਤੀ ਤਬਦੀਲੀ ਕਰੋ।`),
-    describe(A, split.x, addA, remA, fa),
-    describe(B, split.y, addB, remB, fb),
-    ...final.lines,
-  ];
+  const { lines, a, b } = changeSplit(c, c.num("totalValue"));
+  const v = c.p.variables;
+  const da = Number(v.valueAddA ?? v.commonAdd ?? 0) - Number(v.valueRemoveA ?? v.commonRemove ?? 0);
+  const db = Number(v.valueAddB ?? v.commonAdd ?? 0) - Number(v.valueRemoveB ?? v.commonRemove ?? 0);
+  if (!da || !db) {
+    const fixed = da ? "B" : "A", changed = da ? "A" : "B";
+    lines.push(c.t(`Only ${changed} changes. Keep ${fixed} at ${da ? b : a}.`,
+      `केवल ${changed} का मान बदला है। ${fixed} का मान ${da ? b : a} ही रहेगा।`,
+      `ਸਿਰਫ਼ ${changed} ਦਾ ਮੁੱਲ ਬਦਲਿਆ ਹੈ। ${fixed} ਦਾ ਮੁੱਲ ${da ? b : a} ਹੀ ਰਹੇਗਾ।`));
+  } else if (da * db < 0) {
+    const up = da > 0 ? "A" : "B", down = da > 0 ? "B" : "A";
+    lines.push(c.t(`${up} increases and ${down} decreases. Add to ${up} and subtract from ${down}.`,
+      `${up} का मान बढ़ा और ${down} का घटा। इसलिए ${up} में जोड़ें और ${down} में से घटाएँ।`,
+      `${up} ਦਾ ਮੁੱਲ ਵਧਿਆ ਅਤੇ ${down} ਦਾ ਘਟਿਆ। ਇਸ ਲਈ ${up} ਵਿੱਚ ਜੋੜੋ ਅਤੇ ${down} ਵਿੱਚੋਂ ਘਟਾਓ।`));
+  } else {
+    lines.push(da > 0 ? c.t("Add each increase to its own starting value.", "दोनों के शुरुआती मानों में उनकी अपनी बढ़ोतरी जोड़ें।", "ਦੋਵਾਂ ਦੇ ਸ਼ੁਰੂਆਤੀ ਮੁੱਲਾਂ ਵਿੱਚ ਆਪੋ-ਆਪਣਾ ਵਾਧਾ ਜੋੜੋ।")
+      : c.t("Subtract each decrease from its own starting value.", "दोनों के शुरुआती मानों में से उनकी अपनी कमी घटाएँ।", "ਦੋਵਾਂ ਦੇ ਸ਼ੁਰੂਆਤੀ ਮੁੱਲਾਂ ਵਿੱਚੋਂ ਆਪੋ-ਆਪਣੀ ਕਮੀ ਘਟਾਓ।"));
+  }
+  if (da) lines.push(changeLine("A", a, da));
+  if (db) lines.push(changeLine("B", b, db));
+  return finishChange(c, lines, a + da, b + db);
 }
 
 function transfer(c: Ctx): string[] | null {
-  const [A, B] = [c.name("A"), c.name("B")];
-  const split = initialSplit(c, c.num("ratioA"), c.num("ratioB"), c.num("totalValue"));
-  const t = c.num("transferValue");
-  const toA = String(c.p.variables.transferDirection ?? "B_TO_A") === "B_TO_A";
-  const fa = toA ? split.x + t : split.x - t;
-  const fb = toA ? split.y - t : split.y + t;
-  const final = finalRatioLines(c, fa, fb);
-  if (final.answer !== String(c.s.answerValue)) return null;
-  const [from, to] = toA ? [B, A] : [A, B];
-  return [
-    ...split.lines,
-    c.t(
-      `${fmt(t)} moves from ${from} to ${to}, so ${to} increases and ${from} decreases by ${fmt(t)}.`,
-      `${from} से ${to} को ${fmt(t)} जाता है, इसलिए ${to} में ${fmt(t)} बढ़ता है और ${from} में ${fmt(t)} घटता है।`,
-      `${from} ਤੋਂ ${to} ਕੋਲ ${fmt(t)} ਜਾਂਦਾ ਹੈ, ਇਸ ਲਈ ${to} ਵਿੱਚ ${fmt(t)} ਵਧਦਾ ਹੈ ਅਤੇ ${from} ਵਿੱਚ ${fmt(t)} ਘਟਦਾ ਹੈ।`,
-    ),
-    M(toA ? `${A}=${fmt(split.x)}+${fmt(t)}=${fmt(fa)},\\ \\ ${B}=${fmt(split.y)}-${fmt(t)}=${fmt(fb)}` : `${A}=${fmt(split.x)}-${fmt(t)}=${fmt(fa)},\\ \\ ${B}=${fmt(split.y)}+${fmt(t)}=${fmt(fb)}`),
-    ...final.lines,
-  ];
+  const undo = c.p.taskKind === "reconstructOriginalRatio";
+  const t = c.num("transferValue"), toA = c.p.variables.transferDirection === "B_TO_A";
+  const [from, to] = toA ? ["B", "A"] : ["A", "B"];
+  const { lines, a, b } = changeSplit(c, c.num("totalValue"), undo);
+  const da = toA !== undo ? t : -t;
+  if (undo) lines.unshift(c.t("A transfer leaves the total unchanged. First find the two amounts after the transfer.",
+    "एक से दूसरे में जाने पर कुल नहीं बदलता। पहले बदलाव के बाद के दोनों मान निकालें।",
+    "ਇੱਕ ਤੋਂ ਦੂਜੇ ਵਿੱਚ ਜਾਣ ਨਾਲ ਕੁੱਲ ਨਹੀਂ ਬਦਲਦਾ। ਪਹਿਲਾਂ ਬਦਲਾਅ ਮਗਰੋਂ ਦੋਵਾਂ ਦੇ ਮੁੱਲ ਕੱਢੋ।"));
+  lines.push(undo
+    ? c.t(`To undo the transfer, add ${t} back to ${from} and subtract ${t} from ${to}.`,
+      `पहले के मान पाने के लिए ${from} में ${t} वापस जोड़ें और ${to} में से ${t} घटाएँ।`,
+      `ਪਹਿਲਾਂ ਵਾਲੇ ਮੁੱਲ ਕੱਢਣ ਲਈ ${from} ਵਿੱਚ ${t} ਵਾਪਸ ਜੋੜੋ ਅਤੇ ${to} ਵਿੱਚੋਂ ${t} ਘਟਾਓ।`)
+    : c.t(`Whatever leaves ${from} goes to ${to}. Subtract ${t} from ${from} and add it to ${to}.`,
+      `${from} से जितना निकलता है, उतना ही ${to} में जाता है। इसलिए ${from} से ${t} घटाएँ और ${to} में जोड़ें।`,
+      `${from} ਵਿੱਚੋਂ ਜਿੰਨਾ ਨਿਕਲਦਾ ਹੈ, ਓਨਾ ਹੀ ${to} ਵਿੱਚ ਜਾਂਦਾ ਹੈ। ਇਸ ਲਈ ${from} ਵਿੱਚੋਂ ${t} ਘਟਾਓ ਅਤੇ ${to} ਵਿੱਚ ਜੋੜੋ।`),
+    changeLine("A", a, da), changeLine("B", b, -da));
+  return finishChange(c, lines, a + da, b - da, undo);
 }
 
 function reconstruct(c: Ctx): string[] | null {
-  const [A, B] = [c.name("A"), c.name("B")];
-  const v = c.p.variables;
-  const answer = String(c.s.answerValue);
-  const reduceTail = (oa: number, ob: number): { lines: string[]; ans: string } => {
-    const ans = ratio(simplifyRatio([oa, ob]));
-    return {
-      ans,
-      lines: [
-        M(gcd(oa, ob) > 1 ? `${A}:${B}=${fmt(oa)}:${fmt(ob)}=${ans}` : `${A}:${B}=${fmt(oa)}:${fmt(ob)}`),
-        c.t(`So the original ratio is ${ans}.`, `इसलिए मूल अनुपात ${ans} है।`, `ਇਸ ਲਈ ਮੂਲ ਅਨੁਪਾਤ ${ans} ਹੈ।`),
-      ],
-    };
-  };
-  const splitFinal = (total: number) => {
-    const fa = c.num("finalRatioA"), fb = c.num("finalRatioB");
-    const sum = fa + fb;
-    const unit = total / sum;
-    return {
-      fa: fa * unit, fb: fb * unit,
-      lines: [
-        c.t(
-          `Final parts = ${fa} + ${fb} = ${sum}. One part = ${fmt(total)} ÷ ${sum} = ${fmt(unit)}.`,
-          `अंतिम भाग = ${fa} + ${fb} = ${sum}। 1 भाग = ${fmt(total)} ÷ ${sum} = ${fmt(unit)}।`,
-          `ਅੰਤਿਮ ਭਾਗ = ${fa} + ${fb} = ${sum}। 1 ਭਾਗ = ${fmt(total)} ÷ ${sum} = ${fmt(unit)}।`,
-        ),
-        M(`${A}=${fa}\\times${fmt(unit)}=${fmt(fa * unit)},\\ \\ ${B}=${fb}\\times${fmt(unit)}=${fmt(fb * unit)}`),
-      ],
-    };
-  };
-
-  // 1. final amount of A is given; find the original total
-  if (v.finalValueA !== undefined && v.valueAddA !== undefined) {
-    const fa = c.num("finalRatioA"), fb = c.num("finalRatioB");
-    const finalA = c.num("finalValueA");
-    const finalB = finalA * fb / fa;
-    const add = c.num("valueAddA");
-    const total = finalA - add + finalB;
-    if (fmt(total) !== answer) return null;
+  if (c.has("transferValue")) return transfer(c);
+  const x = c.num("finalRatioA"), y = c.num("finalRatioB");
+  const matches = (value: number) => Number.isFinite(value) && String(value) === String(c.s.answerValue);
+  if (c.has("finalValueA")) {
+    const finalA = c.num("finalValueA"), add = c.num("valueAddA");
+    const unit = finalA / x, b = unit * y, a = finalA - add;
+    if (!matches(a + b)) return null;
     return [
-      c.t(
-        `${B} did not change, so it stays ${fmt(finalB)}. Final ${A}:${B} = ${fa}:${fb} and final ${A} = ${fmt(finalA)}, so ${B} = ${fmt(finalA)} × ${fb} ÷ ${fa} = ${fmt(finalB)}.`,
-        `${B} नहीं बदला, इसलिए वह ${fmt(finalB)} ही रहेगा। अंतिम ${A}:${B} = ${fa}:${fb} और अंतिम ${A} = ${fmt(finalA)}, इसलिए ${B} = ${fmt(finalA)} × ${fb} ÷ ${fa} = ${fmt(finalB)}।`,
-        `${B} ਨਹੀਂ ਬਦਲਿਆ, ਇਸ ਲਈ ਉਹ ${fmt(finalB)} ਹੀ ਰਹੇਗਾ। ਅੰਤਿਮ ${A}:${B} = ${fa}:${fb} ਅਤੇ ਅੰਤਿਮ ${A} = ${fmt(finalA)}, ਇਸ ਲਈ ${B} = ${fmt(finalA)} × ${fb} ÷ ${fa} = ${fmt(finalB)}।`,
-      ),
-      c.t(
-        `${A} was increased by ${fmt(add)}, so the original ${A} = ${fmt(finalA)} − ${fmt(add)} = ${fmt(finalA - add)}.`,
-        `${A} में ${fmt(add)} बढ़ाया गया था, इसलिए मूल ${A} = ${fmt(finalA)} − ${fmt(add)} = ${fmt(finalA - add)}।`,
-        `${A} ਵਿੱਚ ${fmt(add)} ਵਧਾਇਆ ਗਿਆ ਸੀ, ਇਸ ਲਈ ਮੂਲ ${A} = ${fmt(finalA)} − ${fmt(add)} = ${fmt(finalA - add)}।`,
-      ),
-      M(`${fmt(finalA - add)}+${fmt(finalB)}=${fmt(total)}`),
-      c.t(`So the original total is ${fmt(total)}.`, `इसलिए मूल कुल ${fmt(total)} है।`, `ਇਸ ਲਈ ਮੂਲ ਕੁੱਲ ${fmt(total)} ਹੈ।`),
+      c.t(`After the deposit, ${x} parts of A are worth ₹${finalA}. Find one part.`,
+        `जमा करने के बाद A के ${x} भागों का मान ₹${finalA} है। एक भाग का मान निकालें।`,
+        `ਰਕਮ ਜਮ੍ਹਾਂ ਹੋਣ ਮਗਰੋਂ A ਦੇ ${x} ਹਿੱਸਿਆਂ ਦਾ ਮੁੱਲ ₹${finalA} ਹੈ। ਇੱਕ ਹਿੱਸੇ ਦਾ ਮੁੱਲ ਕੱਢੋ।`),
+      M(`${finalA}\\div ${x}=${unit}`),
+      c.t(`B has ${y} parts. Its balance did not change.`, `B के ${y} भाग हैं। इसकी राशि नहीं बदली।`, `B ਦੇ ${y} ਹਿੱਸੇ ਹਨ। ਇਸ ਦੀ ਰਕਮ ਨਹੀਂ ਬਦਲੀ।`),
+      M(`B=${unit}\\times ${y}=${b}`),
+      c.t(`Subtract the ₹${add} deposit from A, then add the original balances.`,
+        `A में जमा किए गए ₹${add} घटाएँ। फिर दोनों खातों की शुरुआती राशियाँ जोड़ें।`,
+        `A ਵਿੱਚ ਜਮ੍ਹਾਂ ਕੀਤੇ ₹${add} ਘਟਾਓ। ਫਿਰ ਦੋਵਾਂ ਖਾਤਿਆਂ ਦੀਆਂ ਸ਼ੁਰੂਆਤੀ ਰਕਮਾਂ ਜੋੜੋ।`),
+      changeLine("A", finalA, -add), M(`${a}+${b}=${a + b}`),
+      c.t(`The original total was ₹${a + b}.`, `शुरू में कुल ₹${a + b} थे।`, `ਸ਼ੁਰੂ ਵਿੱਚ ਕੁੱਲ ₹${a + b} ਸਨ।`),
     ];
   }
-
-  // 2. the same number is added to both; find that number
-  if (v.ratioA !== undefined && v.finalRatioA !== undefined && v.transferDirection === undefined) {
-    const split = initialSplit(c, c.num("ratioA"), c.num("ratioB"), c.num("totalValue"));
-    const fa = c.num("finalRatioA"), fb = c.num("finalRatioB");
-    const diff = split.x - split.y;
-    const parts = fa - fb;
-    const unit = diff / parts;
-    const addNo = fa * unit - split.x;
-    if (fmt(addNo) !== answer || !Number.isFinite(addNo)) return null;
-    return [
-      ...split.lines,
-      c.t(
-        `Adding the same number to both does not change their difference, so the difference stays ${fmt(Math.abs(diff))}.`,
-        `दोनों में समान संख्या जोड़ने से उनका अंतर नहीं बदलता, इसलिए अंतर ${fmt(Math.abs(diff))} ही रहेगा।`,
-        `ਦੋਵਾਂ ਵਿੱਚ ਇੱਕੋ ਸੰਖਿਆ ਜੋੜਨ ਨਾਲ ਉਨ੍ਹਾਂ ਦਾ ਅੰਤਰ ਨਹੀਂ ਬਦਲਦਾ, ਇਸ ਲਈ ਅੰਤਰ ${fmt(Math.abs(diff))} ਹੀ ਰਹੇਗਾ।`,
-      ),
-      c.t(
-        `In the final ratio ${fa}:${fb} the difference is ${Math.abs(parts)} parts, so one part = ${fmt(Math.abs(diff))} ÷ ${Math.abs(parts)} = ${fmt(Math.abs(unit))}.`,
-        `अंतिम अनुपात ${fa}:${fb} में अंतर ${Math.abs(parts)} भाग है, इसलिए 1 भाग = ${fmt(Math.abs(diff))} ÷ ${Math.abs(parts)} = ${fmt(Math.abs(unit))}।`,
-        `ਅੰਤਿਮ ਅਨੁਪਾਤ ${fa}:${fb} ਵਿੱਚ ਅੰਤਰ ${Math.abs(parts)} ਭਾਗ ਹੈ, ਇਸ ਲਈ 1 ਭਾਗ = ${fmt(Math.abs(diff))} ÷ ${Math.abs(parts)} = ${fmt(Math.abs(unit))}।`,
-      ),
-      M(`${A}=${fa}\\times${fmt(unit)}=${fmt(fa * unit)}`),
-      M(`${fmt(fa * unit)}-${fmt(split.x)}=${fmt(addNo)}`),
-      c.t(`So the number added is ${fmt(addNo)}.`, `इसलिए जोड़ी गई संख्या ${fmt(addNo)} है।`, `ਇਸ ਲਈ ਜੋੜੀ ਗਈ ਸੰਖਿਆ ${fmt(addNo)} ਹੈ।`),
-    ];
+  if (c.has("ratioA")) {
+    const total = c.num("totalValue");
+    const { lines, a, b } = changeSplit(c, total);
+    if (c.has("transferDirection")) {
+      const finalA = total * x / (x + y), moved = a - finalA;
+      if (!matches(moved)) return null;
+      lines.push(c.t("The money moved between the accounts, so the total stayed the same. Use the new ratio to find A’s new balance.",
+        "रुपये एक खाते से दूसरे में गए, इसलिए कुल राशि वही रही। नए अनुपात से A की नई राशि निकालें।",
+        "ਰੁਪਏ ਇੱਕ ਖਾਤੇ ਤੋਂ ਦੂਜੇ ਵਿੱਚ ਗਏ, ਇਸ ਲਈ ਕੁੱਲ ਰਕਮ ਉਹੀ ਰਹੀ। ਨਵੇਂ ਅਨੁਪਾਤ ਤੋਂ A ਦੀ ਨਵੀਂ ਰਕਮ ਕੱਢੋ।"),
+        M(`A=\\frac{${total}}{${x}+${y}}\\times ${x}=${finalA}`),
+        c.t("The decrease in A is the amount sent to B.", "A की राशि में जितनी कमी आई, उतने ही रुपये B को भेजे गए।", "A ਦੀ ਰਕਮ ਜਿੰਨੀ ਘਟੀ, ਓਨੇ ਹੀ ਰੁਪਏ B ਨੂੰ ਭੇਜੇ ਗਏ।"),
+        M(`${a}-${finalA}=${moved}`),
+        c.t(`A transferred ₹${moved} to B.`, `A से B में ₹${moved} भेजे गए।`, `A ਤੋਂ B ਵਿੱਚ ₹${moved} ਭੇਜੇ ਗਏ।`));
+    } else {
+      const diff = Math.abs(a - b), gap = Math.abs(x - y), unit = diff / gap, bonus = x * unit - a;
+      if (!matches(bonus)) return null;
+      lines.push(c.t("Equal bonuses leave the difference unchanged. Find that difference in rupees.",
+        "दोनों को बराबर बोनस मिला, इसलिए उनकी राशियों का अंतर नहीं बदला। पहले यह अंतर निकालें।",
+        "ਦੋਵਾਂ ਨੂੰ ਬਰਾਬਰ ਬੋਨਸ ਮਿਲਿਆ, ਇਸ ਲਈ ਉਨ੍ਹਾਂ ਦੀਆਂ ਰਕਮਾਂ ਦਾ ਫ਼ਰਕ ਨਹੀਂ ਬਦਲਿਆ। ਪਹਿਲਾਂ ਇਹ ਫ਼ਰਕ ਕੱਢੋ।"),
+        M(`${Math.max(a,b)}-${Math.min(a,b)}=${diff}`),
+        c.t(`In the new ratio, the gap of ${gap} parts represents ₹${diff}. Find one new part.`,
+          `नए अनुपात में ${gap} भागों का अंतर ₹${diff} के बराबर है। एक नए भाग का मान निकालें।`,
+          `ਨਵੇਂ ਅਨੁਪਾਤ ਵਿੱਚ ${gap} ਹਿੱਸਿਆਂ ਦਾ ਫ਼ਰਕ ₹${diff} ਦੇ ਬਰਾਬਰ ਹੈ। ਇੱਕ ਨਵੇਂ ਹਿੱਸੇ ਦਾ ਮੁੱਲ ਕੱਢੋ।`),
+        M(`${diff}\\div(${Math.max(x,y)}-${Math.min(x,y)})=${unit}`),
+        c.t("Find A’s new balance, then subtract the original balance to get the bonus.",
+          "A की नई राशि में से पहले की राशि घटाने पर बोनस मिलेगा।", "A ਦੀ ਨਵੀਂ ਰਕਮ ਵਿੱਚੋਂ ਪਹਿਲਾਂ ਵਾਲੀ ਰਕਮ ਘਟਾਉਣ ਨਾਲ ਬੋਨਸ ਮਿਲੇਗਾ।"),
+        M(`A=${x}\\times ${unit}=${x * unit}`), M(`${x * unit}-${a}=${bonus}`),
+        c.t(`Each received ₹${bonus}.`, `प्रत्येक को ₹${bonus} का बोनस मिला।`, `ਹਰੇਕ ਨੂੰ ₹${bonus} ਬੋਨਸ ਮਿਲਿਆ।`));
+    }
+    return lines;
   }
-
-  // 3. the amount transferred is unknown
-  if (v.ratioA !== undefined && v.transferDirection !== undefined && v.transferValue === undefined) {
-    const split = initialSplit(c, c.num("ratioA"), c.num("ratioB"), c.num("totalValue"));
-    const fa = c.num("finalRatioA"), fb = c.num("finalRatioB");
-    const finalA = c.num("totalValue") * fa / (fa + fb);
-    const aToB = String(v.transferDirection) === "A_TO_B";
-    const moved = aToB ? split.x - finalA : finalA - split.x;
-    if (fmt(moved) !== answer) return null;
-    return [
-      ...split.lines,
-      c.t(
-        `The total does not change in a transfer. Final ${A} = ${fmt(c.num("totalValue"))} × ${fa} ÷ ${fa + fb} = ${fmt(finalA)}.`,
-        `स्थानांतरण में कुल नहीं बदलता। अंतिम ${A} = ${fmt(c.num("totalValue"))} × ${fa} ÷ ${fa + fb} = ${fmt(finalA)}।`,
-        `ਤਬਦੀਲੀ ਵਿੱਚ ਕੁੱਲ ਨਹੀਂ ਬਦਲਦਾ। ਅੰਤਿਮ ${A} = ${fmt(c.num("totalValue"))} × ${fa} ÷ ${fa + fb} = ${fmt(finalA)}।`,
-      ),
-      M(aToB ? `${fmt(split.x)}-${fmt(finalA)}=${fmt(moved)}` : `${fmt(finalA)}-${fmt(split.x)}=${fmt(moved)}`),
-      c.t(`So the amount transferred is ${fmt(moved)}.`, `इसलिए स्थानांतरित राशि ${fmt(moved)} है।`, `ਇਸ ਲਈ ਤਬਦੀਲ ਕੀਤੀ ਰਾਸ਼ੀ ${fmt(moved)} ਹੈ।`),
-    ];
-  }
-
-  // 4. A was increased; find the original ratio
-  if (v.valueAddA !== undefined && v.originalTotal !== undefined) {
-    const add = c.num("valueAddA");
-    const finalTotal = c.num("originalTotal") + add;
-    const sp = splitFinal(finalTotal);
-    const tail = reduceTail(sp.fa - add, sp.fb);
-    if (tail.ans !== answer) return null;
-    return [
-      c.t(
-        `${A} was increased by ${fmt(add)}, so the final total = ${fmt(c.num("originalTotal"))} + ${fmt(add)} = ${fmt(finalTotal)}.`,
-        `${A} में ${fmt(add)} बढ़ाया गया, इसलिए अंतिम कुल = ${fmt(c.num("originalTotal"))} + ${fmt(add)} = ${fmt(finalTotal)}।`,
-        `${A} ਵਿੱਚ ${fmt(add)} ਵਧਾਇਆ ਗਿਆ, ਇਸ ਲਈ ਅੰਤਿਮ ਕੁੱਲ = ${fmt(c.num("originalTotal"))} + ${fmt(add)} = ${fmt(finalTotal)}।`,
-      ),
-      ...sp.lines,
-      c.t(
-        `Take back the ${fmt(add)} from ${A}: original ${A} = ${fmt(sp.fa)} − ${fmt(add)} = ${fmt(sp.fa - add)}. ${B} is unchanged.`,
-        `${A} से ${fmt(add)} वापस घटाएं: मूल ${A} = ${fmt(sp.fa)} − ${fmt(add)} = ${fmt(sp.fa - add)}। ${B} नहीं बदला।`,
-        `${A} ਵਿੱਚੋਂ ${fmt(add)} ਵਾਪਸ ਘਟਾਓ: ਮੂਲ ${A} = ${fmt(sp.fa)} − ${fmt(add)} = ${fmt(sp.fa - add)}। ${B} ਨਹੀਂ ਬਦਲਿਆ।`,
-      ),
-      ...tail.lines,
-    ];
-  }
-
-  // 5. B was reduced; find the original ratio
-  if (v.valueRemoveB !== undefined) {
-    const rem = c.num("valueRemoveB");
-    const finalTotal = c.num("totalValue") - rem;
-    const sp = splitFinal(finalTotal);
-    const tail = reduceTail(sp.fa, sp.fb + rem);
-    if (tail.ans !== answer) return null;
-    return [
-      c.t(
-        `${fmt(rem)} was removed from ${B}, so the final total = ${fmt(c.num("totalValue"))} − ${fmt(rem)} = ${fmt(finalTotal)}.`,
-        `${B} से ${fmt(rem)} घटाया गया, इसलिए अंतिम कुल = ${fmt(c.num("totalValue"))} − ${fmt(rem)} = ${fmt(finalTotal)}।`,
-        `${B} ਵਿੱਚੋਂ ${fmt(rem)} ਘਟਾਇਆ ਗਿਆ, ਇਸ ਲਈ ਅੰਤਿਮ ਕੁੱਲ = ${fmt(c.num("totalValue"))} − ${fmt(rem)} = ${fmt(finalTotal)}।`,
-      ),
-      ...sp.lines,
-      c.t(
-        `Add back the ${fmt(rem)} to ${B}: original ${B} = ${fmt(sp.fb)} + ${fmt(rem)} = ${fmt(sp.fb + rem)}. ${A} is unchanged.`,
-        `${B} में ${fmt(rem)} वापस जोड़ें: मूल ${B} = ${fmt(sp.fb)} + ${fmt(rem)} = ${fmt(sp.fb + rem)}। ${A} नहीं बदला।`,
-        `${B} ਵਿੱਚ ${fmt(rem)} ਵਾਪਸ ਜੋੜੋ: ਮੂਲ ${B} = ${fmt(sp.fb)} + ${fmt(rem)} = ${fmt(sp.fb + rem)}। ${A} ਨਹੀਂ ਬਦਲਿਆ।`,
-      ),
-      ...tail.lines,
-    ];
-  }
-
-  // 6. a transfer happened; the final ratio is known, undo it
-  if (v.transferValue !== undefined && v.totalValue !== undefined) {
-    const t = c.num("transferValue");
-    const aToB = String(v.transferDirection ?? "A_TO_B") === "A_TO_B";
-    const sp = splitFinal(c.num("totalValue"));
-    const oa = aToB ? sp.fa + t : sp.fa - t;
-    const ob = aToB ? sp.fb - t : sp.fb + t;
-    const tail = reduceTail(oa, ob);
-    if (tail.ans !== answer) return null;
-    const [from, to] = aToB ? [A, B] : [B, A];
-    return [
-      c.t(`The total does not change in a transfer, so the final amounts are found from the total ${fmt(c.num("totalValue"))}.`, `स्थानांतरण में कुल नहीं बदलता, इसलिए अंतिम राशियां कुल ${fmt(c.num("totalValue"))} से निकालते हैं।`, `ਤਬਦੀਲੀ ਵਿੱਚ ਕੁੱਲ ਨਹੀਂ ਬਦਲਦਾ, ਇਸ ਲਈ ਅੰਤਿਮ ਰਾਸ਼ੀਆਂ ਕੁੱਲ ${fmt(c.num("totalValue"))} ਤੋਂ ਕੱਢਦੇ ਹਾਂ।`),
-      ...sp.lines,
-      c.t(
-        `${fmt(t)} went from ${from} to ${to}, so take it back: ${from} gets ${fmt(t)} more and ${to} gets ${fmt(t)} less.`,
-        `${from} से ${to} को ${fmt(t)} गया था, इसलिए वापस करें: ${from} में ${fmt(t)} जोड़ें और ${to} से ${fmt(t)} घटाएं।`,
-        `${from} ਤੋਂ ${to} ਕੋਲ ${fmt(t)} ਗਿਆ ਸੀ, ਇਸ ਲਈ ਵਾਪਸ ਕਰੋ: ${from} ਵਿੱਚ ${fmt(t)} ਜੋੜੋ ਅਤੇ ${to} ਵਿੱਚੋਂ ${fmt(t)} ਘਟਾਓ।`,
-      ),
-      M(aToB ? `${A}=${fmt(sp.fa)}+${fmt(t)}=${fmt(oa)},\\ \\ ${B}=${fmt(sp.fb)}-${fmt(t)}=${fmt(ob)}` : `${A}=${fmt(sp.fa)}-${fmt(t)}=${fmt(oa)},\\ \\ ${B}=${fmt(sp.fb)}+${fmt(t)}=${fmt(ob)}`),
-      ...tail.lines,
-    ];
-  }
-  return null;
+  const added = c.has("valueAddA");
+  const initial = c.num(added ? "originalTotal" : "totalValue");
+  const delta = added ? c.num("valueAddA") : -c.num("valueRemoveB");
+  const { lines, a, b } = changeSplit(c, initial + delta, true);
+  lines.unshift(added
+    ? c.t("Only A increased. Add that increase to the starting total.", "केवल A बढ़ा है। यह बढ़ोतरी शुरुआती कुल में जोड़ें।", "ਸਿਰਫ਼ A ਵਿੱਚ ਵਾਧਾ ਹੋਇਆ। ਇਹ ਵਾਧਾ ਸ਼ੁਰੂਆਤੀ ਕੁੱਲ ਵਿੱਚ ਜੋੜੋ।")
+    : c.t("Only B decreased. Subtract the books removed from the starting total.", "केवल B से पुस्तकें निकलीं। उनकी संख्या शुरुआती कुल से घटाएँ।", "ਸਿਰਫ਼ B ਵਿੱਚੋਂ ਕਿਤਾਬਾਂ ਕੱਢੀਆਂ ਗਈਆਂ। ਇਨ੍ਹਾਂ ਦੀ ਗਿਣਤੀ ਸ਼ੁਰੂਆਤੀ ਕੁੱਲ ਵਿੱਚੋਂ ਘਟਾਓ।"),
+    M(`${initial}${delta > 0 ? "+" : ""}${delta}=${initial + delta}`));
+  lines.push(added
+    ? c.t("Subtract the increase from A to recover its original value. B stayed the same.", "A का पुराना मान पाने के लिए बढ़ोतरी घटाएँ। B नहीं बदला।", "A ਦਾ ਪਹਿਲਾਂ ਵਾਲਾ ਮੁੱਲ ਕੱਢਣ ਲਈ ਵਾਧਾ ਘਟਾਓ। B ਦਾ ਮੁੱਲ ਉਹੀ ਰਿਹਾ।")
+    : c.t("Add the removed books back to B. A stayed the same.", "निकाली गई पुस्तकें B में वापस जोड़ें। A नहीं बदला।", "ਕੱਢੀਆਂ ਗਈਆਂ ਕਿਤਾਬਾਂ B ਵਿੱਚ ਵਾਪਸ ਜੋੜੋ। A ਦੀ ਗਿਣਤੀ ਉਹੀ ਰਹੀ।"),
+    changeLine(added ? "A" : "B", added ? a : b, -delta));
+  return finishChange(c, lines, added ? a - delta : a, added ? b : b - delta, true);
 }
-
-/* ---------- partitions ---------- */
 
 function partition(c: Ctx): string[] | null {
   const [A, B, C, D] = [c.name("A"), c.name("B"), c.name("C"), c.name("D")];
@@ -513,6 +437,7 @@ function partition(c: Ctx): string[] | null {
   ];
   const qlNumber = Number(String(c.p.questionLanguageId).replace(/\D/g, ""));
   if (kind === "conditionalDistribution" && (qlNumber === 503 || qlNumber === 504) && c.has("thresholdValue")) {
+    lines.push(M(`${branchShare}${qlNumber === 503 ? ">" : "\\ge "}${c.num("thresholdValue")}`));
     lines.push(c.t(
       `The share of ${branchName} is ${fmt(branchShare)}, which meets the condition about ${fmt(c.num("thresholdValue"))}, so it is divided further.`,
       `${branchName} का हिस्सा ${fmt(branchShare)} है, जो ${fmt(c.num("thresholdValue"))} वाली शर्त को पूरा करता है, इसलिए इसे आगे बांटा जाता है।`,
@@ -532,9 +457,9 @@ function partition(c: Ctx): string[] | null {
     const result = subC * wc + subD * wd;
     if (fmt(result) !== String(c.s.answerValue)) return null;
     lines.push(
-      c.t(`Multiply each share by its weight and add.`, `हर हिस्से को उसके भार से गुणा करके जोड़ें।`, `ਹਰ ਹਿੱਸੇ ਨੂੰ ਉਸਦੇ ਭਾਰ ਨਾਲ ਗੁਣਾ ਕਰਕੇ ਜੋੜੋ।`),
+      c.t(`Multiply each box count by the weight of one box, then add the two weights.`, `हर प्रकार के डिब्बों की संख्या को एक डिब्बे के वज़न से गुणा करें। फिर दोनों वज़न जोड़ें।`, `ਹਰ ਕਿਸਮ ਦੇ ਡੱਬਿਆਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਇੱਕ ਡੱਬੇ ਦੇ ਭਾਰ ਨਾਲ ਗੁਣਾ ਕਰੋ। ਫਿਰ ਦੋਵੇਂ ਭਾਰ ਜੋੜੋ।`),
       M(`${fmt(subC)}\\times${wc}+${fmt(subD)}\\times${wd}=${fmt(result)}`),
-      c.t(`So the total weighted value is ${fmt(result)}.`, `इसलिए कुल भारित मान ${fmt(result)} है।`, `ਇਸ ਲਈ ਕੁੱਲ ਭਾਰਿਤ ਮੁੱਲ ${fmt(result)} ਹੈ।`),
+      c.t(`The boxes weigh ${fmt(result)} kg in all.`, `कुल वज़न ${fmt(result)} किलो है।`, `ਕੁੱਲ ਭਾਰ ${fmt(result)} ਕਿਲੋ ਹੈ।`),
     );
     return lines;
   }
@@ -548,6 +473,8 @@ function partition(c: Ctx): string[] | null {
 
 function inverse(c: Ctx): string[] | null {
   const v = c.p.variables;
+  const hours = ["RAP-QL-603", "RAP-QL-604", "RAP-QL-612"].includes(c.p.questionLanguageId);
+  const unit = hours ? c.t("hours", "घंटे", "ਘੰਟੇ") : c.t("days", "दिन", "ਦਿਨ");
   const answer = String(c.s.answerValue);
   if (v.menA !== undefined) {
     const mA = c.num("menA"), dA = c.num("daysA"), mB = c.num("menB");
@@ -606,7 +533,7 @@ function inverse(c: Ctx): string[] | null {
         `ਸਮਾਂ, ਦਰ ਦੇ ਉਲਟ ਅਨੁਪਾਤ ਵਿੱਚ ਹੁੰਦਾ ਹੈ। ${kName} ਦੇ ${kPart} ਭਾਗ ਦੀ ਦਰ ਤੇ ਸਮਾਂ ${known}, ਤਾਂ ${tName} (${tPart} ਭਾਗ ਦੀ ਦਰ) ਦਾ ਸਮਾਂ ${kPart}/${tPart} ਗੁਣਾ ਹੋਵੇਗਾ।`,
       ),
       M(`${fmt(known)}\\times\\frac{${kPart}}{${tPart}}=${fmt(result)}`),
-      c.t(`So the time for ${tName} is ${fmt(result)}.`, `इसलिए ${tName} का समय ${fmt(result)} है।`, `ਇਸ ਲਈ ${tName} ਦਾ ਸਮਾਂ ${fmt(result)} ਹੈ।`),
+      c.t(`${tName} takes ${fmt(result)} ${unit}.`, `${tName} को ${fmt(result)} ${unit} लगेंगे।`, `${tName} ਨੂੰ ${fmt(result)} ${unit} ਲੱਗਣਗੇ।`),
     ];
   }
   if (v.ratioA !== undefined && (v.valueA !== undefined || v.valueB !== undefined)) {
@@ -630,7 +557,7 @@ function inverse(c: Ctx): string[] | null {
         `${kName} ਦਾ ਸਮਾਂ ${fmt(known)} ਹੈ, ਇਸ ਲਈ ${tName} ਦਾ ਸਮਾਂ = ${fmt(known)} × ${kRate} ÷ ${tRate}।`,
       ),
       M(`${fmt(known)}\\times\\frac{${kRate}}{${tRate}}=${fmt(result)}`),
-      c.t(`So the time for ${tName} is ${fmt(result)}.`, `इसलिए ${tName} का समय ${fmt(result)} है।`, `ਇਸ ਲਈ ${tName} ਦਾ ਸਮਾਂ ${fmt(result)} ਹੈ।`),
+      c.t(`${tName} takes ${fmt(result)} ${unit}.`, `${tName} को ${fmt(result)} ${unit} लगेंगे।`, `${tName} ਨੂੰ ${fmt(result)} ${unit} ਲੱਗਣਗੇ।`),
     ];
   }
   return null;
@@ -807,6 +734,13 @@ function combined(c: Ctx): string[] | null {
   }
   if (v.ratioA !== undefined && v.timeRatioA !== undefined) {
     const [rA, rB] = R(c, "ratioA", "ratioB"), [tA, tB] = R(c, "timeRatioA", "timeRatioB");
+    if (["RAP-QL-606", "RAP-QL-619"].includes(c.p.questionLanguageId)) {
+      return formula(c, [
+        "Distance equals speed multiplied by travel time. Multiply the matching terms for A and B.",
+        "दूरी निकालने के लिए चाल को समय से गुणा करते हैं। A और B के लिए अलग-अलग गुणा करें।",
+        "ਦੂਰੀ ਕੱਢਣ ਲਈ ਚਾਲ ਨੂੰ ਸਮੇਂ ਨਾਲ ਗੁਣਾ ਕਰਦੇ ਹਾਂ। A ਅਤੇ B ਲਈ ਵੱਖ-ਵੱਖ ਗੁਣਾ ਕਰੋ।",
+      ], [rA, tA], [rB, tB], ["the distance ratio", "दूरियों का अनुपात", "ਦੂਰੀਆਂ ਦਾ ਅਨੁਪਾਤ"]);
+    }
     return formula(c, [
       `Work done = rate × time. Work ratio A:B = ${rA}×${tA} : ${rB}×${tB}.`,
       `किया गया काम = दर × समय। काम का अनुपात A:B = ${rA}×${tA} : ${rB}×${tB}।`,
@@ -897,9 +831,9 @@ function sdt(c: Ctx): string[] | null {
 /* ---------- entry point ---------- */
 
 const BUILDERS: Partial<Record<string, (c: Ctx) => string[] | null>> = {
-  chainAlignment,
-  extendedChainAlignment: extendedChain,
-  missingChainRatio: missingChain,
+  chainAlignment: linkedRatio,
+  extendedChainAlignment: linkedRatio,
+  missingChainRatio: linkedRatio,
   reverseMiddleFinding: reverseChain,
   reverseEndpointFinding: reverseChain,
   constrainedReverseChain: reverseChain,

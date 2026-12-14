@@ -1,3 +1,4 @@
+import { fileURLToPath } from "node:url";
 import * as fs from "fs";
 import * as path from "path";
 import { EntityCategory } from "./entity-types";
@@ -80,7 +81,8 @@ function entityLibraryPath() {
     path.join(process.cwd(), "src/quant-v4/common/entity-libraries"),
     path.join(process.cwd(), "artifacts/api-server/src/quant-v4/common/entity-libraries"),
   ];
-  return candidates.find((candidate) => fs.existsSync(candidate)) ?? candidates[0]!;
+  return candidates.find((candidate) => fs.existsSync(candidate))
+    ?? fileURLToPath(new URL("./entity-libraries/", import.meta.url));
 }
 
 export function getEntityCategoryForVariable(variableName: string): EntityCategory | undefined {

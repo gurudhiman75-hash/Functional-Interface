@@ -1,3 +1,4 @@
+import { usesVariedValues } from "./varied-values";
 import type { Rap001Parameters } from "./types";
 import { stableHash } from "./math";
 
@@ -80,6 +81,7 @@ function normalizeIncomeExpenditure(parameters: Rap001Parameters): Rap001Paramet
  * Repairs invalid or non-diverse legacy parameter combinations before solving.
  * The normalization is deterministic and applies equally to every language.
  */
-export function normalizeRap001EditorialParameters(parameters: Rap001Parameters): Rap001Parameters {
+export function normalizeRap001EditorialParameters(parameters: Rap001Parameters, seed?: string): Rap001Parameters {
+  if (usesVariedValues(seed) && parameters.taskKind === "ratioNormalization") return parameters;
   return normalizeIncomeExpenditure(normalizeFractionRatio(parameters));
 }

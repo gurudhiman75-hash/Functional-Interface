@@ -38,7 +38,7 @@ export function runRap004Pipeline(input: Rap004RuntimeInput = {}) {
   const answer = c.answer[language];
   const wrong = c.distractors[language];
   if (wrong.length < 3) throw new Error(`${qlId}: could not build three distinct wrong options.`);
-  const options = shuffleOptions([answer, ...wrong.slice(0, 3)], `${qlId}:${seed}:${language}:options`);
+  const options = shuffleOptions([answer, ...wrong.slice(0, 3)], `${qlId}:${seed}:options`);
   const correctIndex = options.indexOf(answer);
   if (new Set(options).size !== 4 || correctIndex < 0) throw new Error(`${qlId}: option set is invalid.`);
 
