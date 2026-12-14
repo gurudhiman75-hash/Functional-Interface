@@ -1,6 +1,6 @@
 // GEO-CP-015: on-request exam-gap checkpoint for Geometry. It is never part of the default chapter mix
-// and it does not touch the 102 frozen GEO-001 QLs. Nine question types that SSC / banking / Punjab
-// papers ask often and that GEO-CP-001..014 do not cover. Every answer is computed from the stated
+// and it does not touch the 102 default GEO-001 QLs. Nine question types that SSC / banking / Punjab
+// practice can use. Every answer is computed from the stated
 // numbers and is re-derived independently in the test file.
 
 export const GEO_CP015_ID = "GEO-CP-015" as const;
@@ -69,19 +69,19 @@ const TRIPLES: ReadonlyArray<readonly [number, number, number]> = [[3, 4, 5], [5
 // ---------- 1. ladder / broken pole / two poles ----------
 function ladder(r: () => number, d: Diff): Built {
   if (d === "Easy") {
-    const [a, b, c] = pick(r, TRIPLES.slice(0, 4)); const k = pick(r, [1, 2, 3]);
+    const [a, b, c] = pick(r, TRIPLES.slice(0, 4)); const k = c === 5 ? pick(r, [1, 2, 3, 4]) : 1;
     const L = c * k, dist = pick(r, [a, b]) * k; const h = Math.sqrt(L * L - dist * dist);
     return {
       stem: T(`A ladder ${L} m long leans against a vertical wall. Its foot is ${dist} m away from the wall. How high up the wall does the ladder reach?`,
         `${L} m लंबी एक सीढ़ी ऊर्ध्वाधर दीवार के सहारे टिकी है। सीढ़ी का निचला सिरा दीवार से ${dist} m दूर है। सीढ़ी दीवार पर कितनी ऊँचाई तक पहुँचती है?`,
         `${L} m ਲੰਬੀ ਇੱਕ ਪੌੜੀ ਖੜ੍ਹੀ ਕੰਧ ਨਾਲ ਟਿਕੀ ਹੋਈ ਹੈ। ਪੌੜੀ ਦਾ ਹੇਠਲਾ ਸਿਰਾ ਕੰਧ ਤੋਂ ${dist} m ਦੂਰ ਹੈ। ਪੌੜੀ ਕੰਧ ਉੱਤੇ ਕਿੰਨੀ ਉਚਾਈ ਤੱਕ ਪਹੁੰਚਦੀ ਹੈ?`),
       lines: [
-        T(`The wall, the ground and the ladder make a right triangle. The ladder is the hypotenuse, ${L} m.`, `दीवार, ज़मीन और सीढ़ी मिलकर एक समकोण त्रिभुज बनाते हैं। सीढ़ी कर्ण है, जो ${L} m का है।`, `ਕੰਧ, ਜ਼ਮੀਨ ਅਤੇ ਪੌੜੀ ਮਿਲ ਕੇ ਇੱਕ ਸਮਕੋਣ ਤਿਕੋਣ ਬਣਾਉਂਦੇ ਹਨ। ਪੌੜੀ ਕਰਣ ਹੈ, ਜੋ ${L} m ਦੀ ਹੈ।`),
+        T(`The wall, the ground and the ladder make a right triangle. The ladder is the hypotenuse, ${L} m.`, `दीवार, ज़मीन और सीढ़ी मिलकर एक समकोण त्रिभुज बनाते हैं। सीढ़ी कर्ण है, जो ${L} m का है।`, `ਕੰਧ, ਜ਼ਮੀਨ ਅਤੇ ਪੌੜੀ ਮਿਲ ਕੇ ਇੱਕ ਸਮਕੋਣ ਤਿਕੋਣ ਬਣਾਉਂਦੇ ਹਨ। ਪੌੜੀ ਕਰਨ ਹੈ, ਜੋ ${L} m ਦੀ ਹੈ।`),
         T(`Height² = ${L}² − ${dist}² = ${L * L} − ${dist * dist} = ${h * h}.`, `ऊँचाई² = ${L}² − ${dist}² = ${L * L} − ${dist * dist} = ${h * h}।`, `ਉਚਾਈ² = ${L}² − ${dist}² = ${L * L} − ${dist * dist} = ${h * h}।`),
         T(`So the ladder reaches √${h * h} = ${h} m up the wall.`, `इसलिए सीढ़ी दीवार पर √${h * h} = ${h} m की ऊँचाई तक पहुँचती है।`, `ਇਸ ਲਈ ਪੌੜੀ ਕੰਧ ਉੱਤੇ √${h * h} = ${h} m ਦੀ ਉਚਾਈ ਤੱਕ ਪਹੁੰਚਦੀ ਹੈ।`),
       ],
       theorems: T("Pythagoras theorem", "पाइथागोरस प्रमेय", "ਪਾਇਥਾਗੋਰਸ ਪ੍ਰਮੇਯ"),
-      value: h, unit: " m", distractors: [L - dist, L + dist, Math.sqrt(L * L + dist * dist), h + 1, dist], params: { L, dist, h },
+      value: h, unit: " m", distractors: [L - dist, dist, L / 2, (L + dist) / 2], params: { L, dist, h },
     };
   }
   if (d === "Medium") {
@@ -92,7 +92,7 @@ function ladder(r: () => number, d: Diff): Built {
         `${H} m ऊँचा एक सीधा खंभा आँधी में किसी बिंदु पर टूट गया। उसका ऊपरी सिरा खंभे के आधार से ${g} m दूर ज़मीन को छूता है और टूटा हिस्सा टूटे बिंदु से जुड़ा रहता है। खंभा ज़मीन से कितनी ऊँचाई पर टूटा?`,
         `${H} m ਉੱਚਾ ਇੱਕ ਸਿੱਧਾ ਖੰਭਾ ਹਨੇਰੀ ਵਿੱਚ ਕਿਸੇ ਬਿੰਦੂ ਤੋਂ ਟੁੱਟ ਗਿਆ। ਉਸ ਦਾ ਉੱਪਰਲਾ ਸਿਰਾ ਖੰਭੇ ਦੇ ਅਧਾਰ ਤੋਂ ${g} m ਦੂਰ ਜ਼ਮੀਨ ਨੂੰ ਛੂਹਦਾ ਹੈ ਅਤੇ ਟੁੱਟਿਆ ਹਿੱਸਾ ਟੁੱਟੇ ਬਿੰਦੂ ਨਾਲ ਜੁੜਿਆ ਰਹਿੰਦਾ ਹੈ। ਖੰਭਾ ਜ਼ਮੀਨ ਤੋਂ ਕਿੰਨੀ ਉਚਾਈ ਉੱਤੇ ਟੁੱਟਿਆ?`),
       lines: [
-        T(`Let the pole break x m above the ground. The broken part is then ${H} − x m long and it is the hypotenuse of a right triangle with sides x and ${g}.`, `मान लीजिए खंभा ज़मीन से x m ऊपर टूटा। तब टूटा हिस्सा ${H} − x m लंबा है और यही x तथा ${g} भुजाओं वाले समकोण त्रिभुज का कर्ण है।`, `ਮੰਨ ਲਓ ਖੰਭਾ ਜ਼ਮੀਨ ਤੋਂ x m ਉੱਤੇ ਟੁੱਟਿਆ। ਤਦ ਟੁੱਟਿਆ ਹਿੱਸਾ ${H} − x m ਲੰਬਾ ਹੈ ਅਤੇ ਇਹੀ x ਅਤੇ ${g} ਭੁਜਾਵਾਂ ਵਾਲੇ ਸਮਕੋਣ ਤਿਕੋਣ ਦਾ ਕਰਣ ਹੈ।`),
+        T(`Let the pole break x m above the ground. The broken part is then ${H} − x m long and it is the hypotenuse of a right triangle with sides x and ${g}.`, `मान लीजिए खंभा ज़मीन से x m ऊपर टूटा। तब टूटा हिस्सा ${H} − x m लंबा है और यही x तथा ${g} भुजाओं वाले समकोण त्रिभुज का कर्ण है।`, `ਮੰਨ ਲਓ ਖੰਭਾ ਜ਼ਮੀਨ ਤੋਂ x m ਉੱਤੇ ਟੁੱਟਿਆ। ਤਦ ਟੁੱਟਿਆ ਹਿੱਸਾ ${H} − x m ਲੰਬਾ ਹੈ ਅਤੇ ਇਹੀ x ਅਤੇ ${g} ਭੁਜਾਵਾਂ ਵਾਲੇ ਸਮਕੋਣ ਤਿਕੋਣ ਦਾ ਕਰਨ ਹੈ।`),
         T(`(${H} − x)² = x² + ${g}², so ${H * H} − ${2 * H}x = ${g * g}.`, `(${H} − x)² = x² + ${g}², इसलिए ${H * H} − ${2 * H}x = ${g * g}।`, `(${H} − x)² = x² + ${g}², ਇਸ ਲਈ ${H * H} − ${2 * H}x = ${g * g}।`),
         T(`${2 * H}x = ${H * H} − ${g * g} = ${H * H - g * g}, so x = ${x}.`, `${2 * H}x = ${H * H} − ${g * g} = ${H * H - g * g}, इसलिए x = ${x}।`, `${2 * H}x = ${H * H} − ${g * g} = ${H * H - g * g}, ਇਸ ਲਈ x = ${x}।`),
         T(`The pole broke ${x} m above the ground. Check: ${x}² + ${g}² = ${x * x + g * g} = ${y}², and ${x} + ${y} = ${H}.`, `खंभा ज़मीन से ${x} m ऊपर टूटा। जाँच: ${x}² + ${g}² = ${x * x + g * g} = ${y}², और ${x} + ${y} = ${H}।`, `ਖੰਭਾ ਜ਼ਮੀਨ ਤੋਂ ${x} m ਉੱਤੇ ਟੁੱਟਿਆ। ਜਾਂਚ: ${x}² + ${g}² = ${x * x + g * g} = ${y}², ਅਤੇ ${x} + ${y} = ${H}।`),
@@ -122,14 +122,16 @@ function ladder(r: () => number, d: Diff): Built {
 // ---------- 2. altitude on the hypotenuse ----------
 function altitude(r: () => number, d: Diff): Built {
   if (d === "Easy") {
-    const [a0, b0, c0] = pick(r, [[3, 4, 5], [5, 12, 13], [8, 15, 17], [6, 8, 10]] as const); const k = pick(r, [1, 2]);
+    // The altitude ab/c must be exact with at most two decimal places.
+    const [a0, b0, c0] = pick(r, [[3, 4, 5], [7, 24, 25], [9, 12, 15], [15, 20, 25]] as const);
+    const k = pick(r, [1, 2]);
     const a = a0 * k, b = b0 * k, c = c0 * k; const h = (a * b) / c;
     return {
       stem: T(`In triangle ABC, ∠B = 90°, AB = ${a} cm and BC = ${b} cm. Find the length of the perpendicular BD drawn from B to the hypotenuse AC.`,
         `त्रिभुज ABC में ∠B = 90°, AB = ${a} cm और BC = ${b} cm है। B से कर्ण AC पर डाले गए लंब BD की लंबाई ज्ञात कीजिए।`,
-        `ਤਿਕੋਣ ABC ਵਿੱਚ ∠B = 90°, AB = ${a} cm ਅਤੇ BC = ${b} cm ਹੈ। B ਤੋਂ ਕਰਣ AC ਉੱਤੇ ਖਿੱਚੇ ਲੰਬ BD ਦੀ ਲੰਬਾਈ ਪਤਾ ਕਰੋ।`),
+        `ਤਿਕੋਣ ABC ਵਿੱਚ ∠B = 90°, AB = ${a} cm ਅਤੇ BC = ${b} cm ਹੈ। B ਤੋਂ ਕਰਨ AC ਉੱਤੇ ਖਿੱਚੇ ਲੰਬ BD ਦੀ ਲੰਬਾਈ ਪਤਾ ਕਰੋ।`),
       lines: [
-        T(`First the hypotenuse: AC² = ${a}² + ${b}² = ${a * a + b * b}, so AC = ${c} cm.`, `पहले कर्ण: AC² = ${a}² + ${b}² = ${a * a + b * b}, इसलिए AC = ${c} cm।`, `ਪਹਿਲਾਂ ਕਰਣ: AC² = ${a}² + ${b}² = ${a * a + b * b}, ਇਸ ਲਈ AC = ${c} cm।`),
+        T(`First the hypotenuse: AC² = ${a}² + ${b}² = ${a * a + b * b}, so AC = ${c} cm.`, `पहले कर्ण: AC² = ${a}² + ${b}² = ${a * a + b * b}, इसलिए AC = ${c} cm।`, `ਪਹਿਲਾਂ ਕਰਨ: AC² = ${a}² + ${b}² = ${a * a + b * b}, ਇਸ ਲਈ AC = ${c} cm।`),
         T(`The area of the triangle can be written in two ways: ½ × AB × BC = ½ × AC × BD.`, `त्रिभुज का क्षेत्रफल दो तरह से लिखा जा सकता है: ½ × AB × BC = ½ × AC × BD।`, `ਤਿਕੋਣ ਦਾ ਖੇਤਰਫਲ ਦੋ ਤਰ੍ਹਾਂ ਲਿਖਿਆ ਜਾ ਸਕਦਾ ਹੈ: ½ × AB × BC = ½ × AC × BD।`),
         T(`So BD = (${a} × ${b}) ÷ ${c} = ${a * b} ÷ ${c} = ${fmt(h)} cm.`, `इसलिए BD = (${a} × ${b}) ÷ ${c} = ${a * b} ÷ ${c} = ${fmt(h)} cm।`, `ਇਸ ਲਈ BD = (${a} × ${b}) ÷ ${c} = ${a * b} ÷ ${c} = ${fmt(h)} cm।`),
       ],
@@ -143,15 +145,15 @@ function altitude(r: () => number, d: Diff): Built {
     return {
       stem: T(`In a right triangle ABC with ∠B = 90°, the perpendicular BD from B meets the hypotenuse AC at D. If AD = ${p} cm and DC = ${q} cm, find BD.`,
         `समकोण त्रिभुज ABC में ∠B = 90° है। B से डाला गया लंब BD कर्ण AC को D पर मिलता है। यदि AD = ${p} cm और DC = ${q} cm हो, तो BD ज्ञात कीजिए।`,
-        `ਸਮਕੋਣ ਤਿਕੋਣ ABC ਵਿੱਚ ∠B = 90° ਹੈ। B ਤੋਂ ਖਿੱਚਿਆ ਲੰਬ BD ਕਰਣ AC ਨੂੰ D ਉੱਤੇ ਮਿਲਦਾ ਹੈ। ਜੇ AD = ${p} cm ਅਤੇ DC = ${q} cm ਹੋਵੇ, ਤਾਂ BD ਪਤਾ ਕਰੋ।`),
+        `ਸਮਕੋਣ ਤਿਕੋਣ ABC ਵਿੱਚ ∠B = 90° ਹੈ। B ਤੋਂ ਖਿੱਚਿਆ ਲੰਬ BD ਕਰਨ AC ਨੂੰ D ਉੱਤੇ ਮਿਲਦਾ ਹੈ। ਜੇ AD = ${p} cm ਅਤੇ DC = ${q} cm ਹੋਵੇ, ਤਾਂ BD ਪਤਾ ਕਰੋ।`),
       lines: [
         T(`Triangles ABD and BCD are similar to each other, because each is similar to triangle ABC.`, `त्रिभुज ABD और BCD आपस में समरूप हैं, क्योंकि दोनों त्रिभुज ABC के समरूप हैं।`, `ਤਿਕੋਣ ABD ਅਤੇ BCD ਆਪਸ ਵਿੱਚ ਸਮਰੂਪ ਹਨ, ਕਿਉਂਕਿ ਦੋਵੇਂ ਤਿਕੋਣ ABC ਦੇ ਸਮਰੂਪ ਹਨ।`),
         T(`From the similarity, BD² = AD × DC.`, `समरूपता से BD² = AD × DC।`, `ਸਮਰੂਪਤਾ ਤੋਂ BD² = AD × DC।`),
         T(`BD² = ${p} × ${q} = ${p * q}.`, `BD² = ${p} × ${q} = ${p * q}।`, `BD² = ${p} × ${q} = ${p * q}।`),
         T(`So BD = √${p * q} = ${fmt(h)} cm.`, `इसलिए BD = √${p * q} = ${fmt(h)} cm।`, `ਇਸ ਲਈ BD = √${p * q} = ${fmt(h)} cm।`),
       ],
-      theorems: T("Altitude on the hypotenuse (BD² = AD × DC)", "कर्ण पर लंब (BD² = AD × DC)", "ਕਰਣ ਉੱਤੇ ਲੰਬ (BD² = AD × DC)"),
-      value: h, unit: " cm", distractors: [(p + q) / 2, p + q, p * q, Math.sqrt(p * p + q * q), h + 2], params: { p, q, h },
+      theorems: T("Altitude on the hypotenuse (BD² = AD × DC)", "कर्ण पर लंब (BD² = AD × DC)", "ਕਰਨ ਉੱਤੇ ਲੰਬ (BD² = AD × DC)"),
+      value: h, unit: " cm", distractors: [(p + q) / 2, Math.abs(p - q), Math.min(p, q), Math.max(p, q)], params: { p, q, h },
     };
   }
   const [a0, b0, c0] = pick(r, [[3, 4, 5], [3, 4, 5], [5, 12, 13]] as const);
@@ -164,11 +166,11 @@ function altitude(r: () => number, d: Diff): Built {
       `ਤਿਕੋਣ ABC ਵਿੱਚ ∠B = 90°, AB = ${a} cm ਅਤੇ BC = ${b} cm ਹੈ। BD, AC ਉੱਤੇ ਲੰਬ ਹੈ। AD ਪਤਾ ਕਰੋ।`),
     lines: [
       T(`AC² = ${a}² + ${b}² = ${a * a + b * b}, so AC = ${c} cm.`, `AC² = ${a}² + ${b}² = ${a * a + b * b}, इसलिए AC = ${c} cm।`, `AC² = ${a}² + ${b}² = ${a * a + b * b}, ਇਸ ਲਈ AC = ${c} cm।`),
-      T(`In a right triangle, the square of a leg equals (the hypotenuse) × (the part of the hypotenuse next to that leg). So AB² = AD × AC.`, `समकोण त्रिभुज में भुजा का वर्ग = कर्ण × कर्ण का उस भुजा से लगा भाग। इसलिए AB² = AD × AC।`, `ਸਮਕੋਣ ਤਿਕੋਣ ਵਿੱਚ ਭੁਜਾ ਦਾ ਵਰਗ = ਕਰਣ × ਕਰਣ ਦਾ ਉਸ ਭੁਜਾ ਨਾਲ ਲੱਗਦਾ ਹਿੱਸਾ। ਇਸ ਲਈ AB² = AD × AC।`),
+      T(`In a right triangle, the square of a leg equals (the hypotenuse) × (the part of the hypotenuse next to that leg). So AB² = AD × AC.`, `समकोण त्रिभुज में भुजा का वर्ग = कर्ण × कर्ण का उस भुजा से लगा भाग। इसलिए AB² = AD × AC।`, `ਸਮਕੋਣ ਤਿਕੋਣ ਵਿੱਚ ਭੁਜਾ ਦਾ ਵਰਗ = ਕਰਨ × ਕਰਨ ਦਾ ਉਸ ਭੁਜਾ ਨਾਲ ਲੱਗਦਾ ਹਿੱਸਾ। ਇਸ ਲਈ AB² = AD × AC।`),
       T(`${a}² = AD × ${c}, so AD = ${a * a} ÷ ${c} = ${seg} cm.`, `${a}² = AD × ${c}, इसलिए AD = ${a * a} ÷ ${c} = ${seg} cm।`, `${a}² = AD × ${c}, ਇਸ ਲਈ AD = ${a * a} ÷ ${c} = ${seg} cm।`),
       T(`Check: DC = ${c} − ${seg} = ${c - seg} cm, and ${b}² ÷ ${c} = ${b * b / c} cm as well.`, `जाँच: DC = ${c} − ${seg} = ${c - seg} cm, और ${b}² ÷ ${c} = ${b * b / c} cm भी यही देता है।`, `ਜਾਂਚ: DC = ${c} − ${seg} = ${c - seg} cm, ਅਤੇ ${b}² ÷ ${c} = ${b * b / c} cm ਵੀ ਇਹੀ ਦਿੰਦਾ ਹੈ।`),
     ],
-    theorems: T("Leg² = hypotenuse × adjacent segment", "भुजा² = कर्ण × लगा हुआ खंड", "ਭੁਜਾ² = ਕਰਣ × ਲੱਗਦਾ ਖੰਡ"),
+    theorems: T("Leg² = hypotenuse × adjacent segment", "भुजा² = कर्ण × लगा हुआ खंड", "ਭੁਜਾ² = ਕਰਨ × ਲੱਗਦਾ ਖੰਡ"),
     value: seg, unit: " cm", distractors: [c - seg, (a * b) / c, c / 2, a * a / b, seg + 2], params: { a, b, c, seg },
   };
 }
@@ -180,8 +182,8 @@ function radii(r: () => number, d: Diff): Built {
     return {
       stem: T(`A right triangle has legs ${a} cm and ${b} cm. Find the radius of its circumcircle.`, `एक समकोण त्रिभुज की भुजाएँ ${a} cm और ${b} cm हैं। इसके परिवृत्त की त्रिज्या ज्ञात कीजिए।`, `ਇੱਕ ਸਮਕੋਣ ਤਿਕੋਣ ਦੀਆਂ ਭੁਜਾਵਾਂ ${a} cm ਅਤੇ ${b} cm ਹਨ। ਇਸ ਦੇ ਪਰਿਵਰਤੁਲ ਦੀ ਤ੍ਰਿਜਿਆ ਪਤਾ ਕਰੋ।`),
       lines: [
-        T(`The hypotenuse is √(${a}² + ${b}²) = √${a * a + b * b} = ${c} cm.`, `कर्ण = √(${a}² + ${b}²) = √${a * a + b * b} = ${c} cm।`, `ਕਰਣ = √(${a}² + ${b}²) = √${a * a + b * b} = ${c} cm।`),
-        T(`In a right triangle the circumcentre is the midpoint of the hypotenuse, so the hypotenuse is a diameter of the circumcircle.`, `समकोण त्रिभुज में परिकेंद्र कर्ण का मध्य-बिंदु होता है, इसलिए कर्ण परिवृत्त का व्यास है।`, `ਸਮਕੋਣ ਤਿਕੋਣ ਵਿੱਚ ਪਰਿਕੇਂਦਰ ਕਰਣ ਦਾ ਮੱਧ ਬਿੰਦੂ ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ ਕਰਣ ਪਰਿਵਰਤੁਲ ਦਾ ਵਿਆਸ ਹੈ।`),
+        T(`The hypotenuse is √(${a}² + ${b}²) = √${a * a + b * b} = ${c} cm.`, `कर्ण = √(${a}² + ${b}²) = √${a * a + b * b} = ${c} cm।`, `ਕਰਨ = √(${a}² + ${b}²) = √${a * a + b * b} = ${c} cm।`),
+        T(`In a right triangle the circumcentre is the midpoint of the hypotenuse, so the hypotenuse is a diameter of the circumcircle.`, `समकोण त्रिभुज में परिकेंद्र कर्ण का मध्य-बिंदु होता है, इसलिए कर्ण परिवृत्त का व्यास है।`, `ਸਮਕੋਣ ਤਿਕੋਣ ਵਿੱਚ ਪਰਿਕੇਂਦਰ ਕਰਨ ਦਾ ਮੱਧ ਬਿੰਦੂ ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ ਕਰਨ ਪਰਿਵਰਤੁਲ ਦਾ ਵਿਆਸ ਹੈ।`),
         T(`Circumradius = ${c} ÷ 2 = ${fmt(c / 2)} cm.`, `परिवृत्त की त्रिज्या = ${c} ÷ 2 = ${fmt(c / 2)} cm।`, `ਪਰਿਵਰਤੁਲ ਦੀ ਤ੍ਰਿਜਿਆ = ${c} ÷ 2 = ${fmt(c / 2)} cm।`),
       ],
       theorems: T("Circumcentre of a right triangle", "समकोण त्रिभुज का परिकेंद्र", "ਸਮਕੋਣ ਤਿਕੋਣ ਦਾ ਪਰਿਕੇਂਦਰ"),
@@ -192,7 +194,7 @@ function radii(r: () => number, d: Diff): Built {
     const [a, b, c] = pick(r, [[6, 8, 10], [5, 12, 13], [8, 15, 17], [9, 12, 15], [7, 24, 25], [20, 21, 29], [12, 16, 20]] as const);
     const inr = (a + b - c) / 2;
     return {
-      stem: T(`The sides of a right triangle (the two legs and the hypotenuse) are ${a} cm, ${b} cm and ${c} cm. Find the radius of its incircle.`, `एक समकोण त्रिभुज की भुजाएँ (दोनों लंब भुजाएँ और कर्ण) ${a} cm, ${b} cm और ${c} cm हैं। इसके अंतःवृत्त की त्रिज्या ज्ञात कीजिए।`, `ਇੱਕ ਸਮਕੋਣ ਤਿਕੋਣ ਦੀਆਂ ਭੁਜਾਵਾਂ (ਦੋਵੇਂ ਲੰਬ ਭੁਜਾਵਾਂ ਅਤੇ ਕਰਣ) ${a} cm, ${b} cm ਅਤੇ ${c} cm ਹਨ। ਇਸ ਦੇ ਅੰਤਰਵਰਤੁਲ ਦੀ ਤ੍ਰਿਜਿਆ ਪਤਾ ਕਰੋ।`),
+      stem: T(`The sides of a right triangle (the two legs and the hypotenuse) are ${a} cm, ${b} cm and ${c} cm. Find the radius of its incircle.`, `एक समकोण त्रिभुज की भुजाएँ (दोनों लंब भुजाएँ और कर्ण) ${a} cm, ${b} cm और ${c} cm हैं। इसके अंतःवृत्त की त्रिज्या ज्ञात कीजिए।`, `ਇੱਕ ਸਮਕੋਣ ਤਿਕੋਣ ਦੀਆਂ ਭੁਜਾਵਾਂ (ਦੋਵੇਂ ਲੰਬ ਭੁਜਾਵਾਂ ਅਤੇ ਕਰਨ) ${a} cm, ${b} cm ਅਤੇ ${c} cm ਹਨ। ਇਸ ਦੇ ਅੰਤਰਵਰਤੁਲ ਦੀ ਤ੍ਰਿਜਿਆ ਪਤਾ ਕਰੋ।`),
       lines: [
         T(`Area = ½ × ${a} × ${b} = ${a * b / 2} cm², and the semi-perimeter s = (${a} + ${b} + ${c}) ÷ 2 = ${(a + b + c) / 2} cm.`, `क्षेत्रफल = ½ × ${a} × ${b} = ${a * b / 2} cm² और अर्ध-परिमाप s = (${a} + ${b} + ${c}) ÷ 2 = ${(a + b + c) / 2} cm।`, `ਖੇਤਰਫਲ = ½ × ${a} × ${b} = ${a * b / 2} cm² ਅਤੇ ਅਰਧ-ਪਰਿਮਾਪ s = (${a} + ${b} + ${c}) ÷ 2 = ${(a + b + c) / 2} cm।`),
         T(`Inradius = Area ÷ s = ${a * b / 2} ÷ ${(a + b + c) / 2} = ${fmt(inr)} cm.`, `अंतःवृत्त की त्रिज्या = क्षेत्रफल ÷ s = ${a * b / 2} ÷ ${(a + b + c) / 2} = ${fmt(inr)} cm।`, `ਅੰਤਰਵਰਤੁਲ ਦੀ ਤ੍ਰਿਜਿਆ = ਖੇਤਰਫਲ ÷ s = ${a * b / 2} ÷ ${(a + b + c) / 2} = ${fmt(inr)} cm।`),
@@ -237,7 +239,7 @@ function concentric(r: () => number, d: Diff): Built {
       stem: T(`A chord of length ${2 * h} cm of a circle touches a smaller concentric circle of radius ${rr} cm. Find the radius of the larger circle.`, `एक वृत्त की ${2 * h} cm लंबी जीवा, ${rr} cm त्रिज्या वाले छोटे संकेंद्री वृत्त को स्पर्श करती है। बड़े वृत्त की त्रिज्या ज्ञात कीजिए।`, `ਇੱਕ ਵਰਤੁਲ ਦੀ ${2 * h} cm ਲੰਬੀ ਜੀਵਾ, ${rr} cm ਤ੍ਰਿਜਿਆ ਵਾਲੇ ਛੋਟੇ ਸਮਕੇਂਦਰੀ ਵਰਤੁਲ ਨੂੰ ਛੂਹਦੀ ਹੈ। ਵੱਡੇ ਵਰਤੁਲ ਦੀ ਤ੍ਰਿਜਿਆ ਪਤਾ ਕਰੋ।`),
       lines: [
         T(`The chord touches the small circle at its midpoint M, so OM = ${rr} cm and OM ⟂ chord. Half the chord is ${2 * h} ÷ 2 = ${h} cm.`, `जीवा छोटे वृत्त को अपने मध्य-बिंदु M पर छूती है, इसलिए OM = ${rr} cm और OM ⟂ जीवा। आधी जीवा = ${2 * h} ÷ 2 = ${h} cm।`, `ਜੀਵਾ ਛੋਟੇ ਵਰਤੁਲ ਨੂੰ ਆਪਣੇ ਮੱਧ ਬਿੰਦੂ M ਉੱਤੇ ਛੂਹਦੀ ਹੈ, ਇਸ ਲਈ OM = ${rr} cm ਅਤੇ OM ⟂ ਜੀਵਾ। ਅੱਧੀ ਜੀਵਾ = ${2 * h} ÷ 2 = ${h} cm।`),
-        T(`The radius of the larger circle is the hypotenuse of the right triangle with sides ${rr} and ${h}.`, `बड़े वृत्त की त्रिज्या उस समकोण त्रिभुज का कर्ण है जिसकी भुजाएँ ${rr} और ${h} हैं।`, `ਵੱਡੇ ਵਰਤੁਲ ਦੀ ਤ੍ਰਿਜਿਆ ਉਸ ਸਮਕੋਣ ਤਿਕੋਣ ਦਾ ਕਰਣ ਹੈ ਜਿਸ ਦੀਆਂ ਭੁਜਾਵਾਂ ${rr} ਅਤੇ ${h} ਹਨ।`),
+        T(`The radius of the larger circle is the hypotenuse of the right triangle with sides ${rr} and ${h}.`, `बड़े वृत्त की त्रिज्या उस समकोण त्रिभुज का कर्ण है जिसकी भुजाएँ ${rr} और ${h} हैं।`, `ਵੱਡੇ ਵਰਤੁਲ ਦੀ ਤ੍ਰਿਜਿਆ ਉਸ ਸਮਕੋਣ ਤਿਕੋਣ ਦਾ ਕਰਨ ਹੈ ਜਿਸ ਦੀਆਂ ਭੁਜਾਵਾਂ ${rr} ਅਤੇ ${h} ਹਨ।`),
         T(`R² = ${rr}² + ${h}² = ${rr * rr} + ${h * h} = ${R * R}, so R = ${R} cm.`, `R² = ${rr}² + ${h}² = ${rr * rr} + ${h * h} = ${R * R}, इसलिए R = ${R} cm।`, `R² = ${rr}² + ${h}² = ${rr * rr} + ${h * h} = ${R * R}, ਇਸ ਲਈ R = ${R} cm।`),
       ],
       theorems: T("Tangent ⟂ radius, Pythagoras theorem", "स्पर्श रेखा ⟂ त्रिज्या, पाइथागोरस प्रमेय", "ਸਪਰਸ਼ ਰੇਖਾ ⟂ ਤ੍ਰਿਜਿਆ, ਪਾਇਥਾਗੋਰਸ ਪ੍ਰਮੇਯ"),
@@ -266,7 +268,7 @@ function commonTangent(r: () => number, d: Diff): Built {
       stem: T(`The centres of two circles with radii ${r1} cm and ${r2} cm are ${dd} cm apart. Find the length of a direct common tangent.`, `${r1} cm और ${r2} cm त्रिज्या वाले दो वृत्तों के केंद्रों के बीच की दूरी ${dd} cm है। एक सीधी उभयनिष्ठ स्पर्श रेखा की लंबाई ज्ञात कीजिए।`, `${r1} cm ਅਤੇ ${r2} cm ਤ੍ਰਿਜਿਆ ਵਾਲੇ ਦੋ ਵਰਤੁਲਾਂ ਦੇ ਕੇਂਦਰਾਂ ਵਿਚਕਾਰ ਦੂਰੀ ${dd} cm ਹੈ। ਇੱਕ ਸਿੱਧੀ ਸਾਂਝੀ ਸਪਰਸ਼ ਰੇਖਾ ਦੀ ਲੰਬਾਈ ਪਤਾ ਕਰੋ।`),
       lines: [
         T(`Draw the line joining the centres (${dd} cm) and the two radii to the touching points. Both radii are perpendicular to the tangent.`, `केंद्रों को मिलाने वाली रेखा (${dd} cm) और स्पर्श-बिंदुओं तक की दोनों त्रिज्याएँ खींचिए। दोनों त्रिज्याएँ स्पर्श रेखा पर लंब हैं।`, `ਕੇਂਦਰਾਂ ਨੂੰ ਮਿਲਾਉਣ ਵਾਲੀ ਰੇਖਾ (${dd} cm) ਅਤੇ ਛੂਹ ਬਿੰਦੂਆਂ ਤੱਕ ਦੋਵੇਂ ਤ੍ਰਿਜਿਆਵਾਂ ਖਿੱਚੋ। ਦੋਵੇਂ ਤ੍ਰਿਜਿਆਵਾਂ ਸਪਰਸ਼ ਰੇਖਾ ਉੱਤੇ ਲੰਬ ਹਨ।`),
-        T(`This gives a right triangle with hypotenuse ${dd} and one side equal to the difference of the radii, ${r1} − ${r2} = ${r1 - r2}.`, `इससे एक समकोण त्रिभुज बनता है जिसका कर्ण ${dd} है और एक भुजा त्रिज्याओं का अंतर ${r1} − ${r2} = ${r1 - r2} है।`, `ਇਸ ਨਾਲ ਇੱਕ ਸਮਕੋਣ ਤਿਕੋਣ ਬਣਦਾ ਹੈ ਜਿਸ ਦਾ ਕਰਣ ${dd} ਹੈ ਅਤੇ ਇੱਕ ਭੁਜਾ ਤ੍ਰਿਜਿਆਵਾਂ ਦਾ ਅੰਤਰ ${r1} − ${r2} = ${r1 - r2} ਹੈ।`),
+        T(`This gives a right triangle with hypotenuse ${dd} and one side equal to the difference of the radii, ${r1} − ${r2} = ${r1 - r2}.`, `इससे एक समकोण त्रिभुज बनता है जिसका कर्ण ${dd} है और एक भुजा त्रिज्याओं का अंतर ${r1} − ${r2} = ${r1 - r2} है।`, `ਇਸ ਨਾਲ ਇੱਕ ਸਮਕੋਣ ਤਿਕੋਣ ਬਣਦਾ ਹੈ ਜਿਸ ਦਾ ਕਰਨ ${dd} ਹੈ ਅਤੇ ਇੱਕ ਭੁਜਾ ਤ੍ਰਿਜਿਆਵਾਂ ਦਾ ਅੰਤਰ ${r1} − ${r2} = ${r1 - r2} ਹੈ।`),
         T(`Tangent² = ${dd}² − ${r1 - r2}² = ${dd * dd} − ${(r1 - r2) ** 2} = ${L * L}, so the tangent is ${L} cm.`, `स्पर्श रेखा² = ${dd}² − ${r1 - r2}² = ${dd * dd} − ${(r1 - r2) ** 2} = ${L * L}, इसलिए स्पर्श रेखा ${L} cm है।`, `ਸਪਰਸ਼ ਰੇਖਾ² = ${dd}² − ${r1 - r2}² = ${dd * dd} − ${(r1 - r2) ** 2} = ${L * L}, ਇਸ ਲਈ ਸਪਰਸ਼ ਰੇਖਾ ${L} cm ਹੈ।`),
       ],
       theorems: T("Direct common tangent: L² = d² − (r₁ − r₂)²", "सीधी उभयनिष्ठ स्पर्श रेखा: L² = d² − (r₁ − r₂)²", "ਸਿੱਧੀ ਸਾਂਝੀ ਸਪਰਸ਼ ਰੇਖਾ: L² = d² − (r₁ − r₂)²"),
@@ -279,7 +281,7 @@ function commonTangent(r: () => number, d: Diff): Built {
       stem: T(`The centres of two circles with radii ${r1} cm and ${r2} cm are ${dd} cm apart. Find the length of a transverse (cross) common tangent.`, `${r1} cm और ${r2} cm त्रिज्या वाले दो वृत्तों के केंद्रों के बीच की दूरी ${dd} cm है। एक अनुप्रस्थ (तिरछी) उभयनिष्ठ स्पर्श रेखा की लंबाई ज्ञात कीजिए।`, `${r1} cm ਅਤੇ ${r2} cm ਤ੍ਰਿਜਿਆ ਵਾਲੇ ਦੋ ਵਰਤੁਲਾਂ ਦੇ ਕੇਂਦਰਾਂ ਵਿਚਕਾਰ ਦੂਰੀ ${dd} cm ਹੈ। ਇੱਕ ਆਡੀ (ਤਿਰਛੀ) ਸਾਂਝੀ ਸਪਰਸ਼ ਰੇਖਾ ਦੀ ਲੰਬਾਈ ਪਤਾ ਕਰੋ।`),
       lines: [
         T(`For a transverse tangent the two circles lie on opposite sides of the tangent, so the radii add up: ${r1} + ${r2} = ${r1 + r2} cm.`, `अनुप्रस्थ स्पर्श रेखा में दोनों वृत्त स्पर्श रेखा के विपरीत ओर होते हैं, इसलिए त्रिज्याएँ जुड़ती हैं: ${r1} + ${r2} = ${r1 + r2} cm।`, `ਆਡੀ ਸਪਰਸ਼ ਰੇਖਾ ਵਿੱਚ ਦੋਵੇਂ ਵਰਤੁਲ ਸਪਰਸ਼ ਰੇਖਾ ਦੇ ਉਲਟ ਪਾਸੇ ਹੁੰਦੇ ਹਨ, ਇਸ ਲਈ ਤ੍ਰਿਜਿਆਵਾਂ ਜੁੜਦੀਆਂ ਹਨ: ${r1} + ${r2} = ${r1 + r2} cm।`),
-        T(`The right triangle has hypotenuse ${dd} (distance between centres) and one side ${r1 + r2}.`, `समकोण त्रिभुज का कर्ण ${dd} (केंद्रों की दूरी) है और एक भुजा ${r1 + r2} है।`, `ਸਮਕੋਣ ਤਿਕੋਣ ਦਾ ਕਰਣ ${dd} (ਕੇਂਦਰਾਂ ਦੀ ਦੂਰੀ) ਹੈ ਅਤੇ ਇੱਕ ਭੁਜਾ ${r1 + r2} ਹੈ।`),
+        T(`The right triangle has hypotenuse ${dd} (distance between centres) and one side ${r1 + r2}.`, `समकोण त्रिभुज का कर्ण ${dd} (केंद्रों की दूरी) है और एक भुजा ${r1 + r2} है।`, `ਸਮਕੋਣ ਤਿਕੋਣ ਦਾ ਕਰਨ ${dd} (ਕੇਂਦਰਾਂ ਦੀ ਦੂਰੀ) ਹੈ ਅਤੇ ਇੱਕ ਭੁਜਾ ${r1 + r2} ਹੈ।`),
         T(`Tangent² = ${dd}² − ${r1 + r2}² = ${dd * dd} − ${(r1 + r2) ** 2} = ${L * L}, so the tangent is ${L} cm.`, `स्पर्श रेखा² = ${dd}² − ${r1 + r2}² = ${dd * dd} − ${(r1 + r2) ** 2} = ${L * L}, इसलिए स्पर्श रेखा ${L} cm है।`, `ਸਪਰਸ਼ ਰੇਖਾ² = ${dd}² − ${r1 + r2}² = ${dd * dd} − ${(r1 + r2) ** 2} = ${L * L}, ਇਸ ਲਈ ਸਪਰਸ਼ ਰੇਖਾ ${L} cm ਹੈ।`),
       ],
       theorems: T("Transverse common tangent: L² = d² − (r₁ + r₂)²", "अनुप्रस्थ उभयनिष्ठ स्पर्श रेखा: L² = d² − (r₁ + r₂)²", "ਆਡੀ ਸਾਂਝੀ ਸਪਰਸ਼ ਰੇਖਾ: L² = d² − (r₁ + r₂)²"),
@@ -344,13 +346,13 @@ function rhombusTrapezium(r: () => number, d: Diff): Built {
   if (d === "Easy") {
     const [d1, d2, s] = pick(r, [[24, 10, 13], [16, 12, 10], [30, 16, 17], [48, 14, 25], [18, 24, 15], [32, 24, 20]] as const);
     return {
-      stem: T(`The diagonals of a rhombus are ${d1} cm and ${d2} cm. Find the length of its side.`, `एक समचतुर्भुज (रोंबस) के विकर्ण ${d1} cm और ${d2} cm हैं। इसकी भुजा की लंबाई ज्ञात कीजिए।`, `ਇੱਕ ਸਮਚਤੁਰਭੁਜ (ਰੌਂਬਸ) ਦੇ ਵਿਕਰਣ ${d1} cm ਅਤੇ ${d2} cm ਹਨ। ਇਸ ਦੀ ਭੁਜਾ ਦੀ ਲੰਬਾਈ ਪਤਾ ਕਰੋ।`),
+      stem: T(`The diagonals of a rhombus are ${d1} cm and ${d2} cm. Find the length of its side.`, `एक समचतुर्भुज (रोंबस) के विकर्ण ${d1} cm और ${d2} cm हैं। इसकी भुजा की लंबाई ज्ञात कीजिए।`, `ਇੱਕ ਸਮਚਤੁਰਭੁਜ (ਰੌਂਬਸ) ਦੇ ਵਿਕਰਨ ${d1} cm ਅਤੇ ${d2} cm ਹਨ। ਇਸ ਦੀ ਭੁਜਾ ਦੀ ਲੰਬਾਈ ਪਤਾ ਕਰੋ।`),
       lines: [
-        T(`The diagonals of a rhombus cut each other at right angles and bisect each other. So each half-diagonal is ${d1} ÷ 2 = ${d1 / 2} cm and ${d2} ÷ 2 = ${d2 / 2} cm.`, `समचतुर्भुज के विकर्ण एक-दूसरे को समकोण पर समद्विभाजित करते हैं। इसलिए आधे विकर्ण ${d1} ÷ 2 = ${d1 / 2} cm और ${d2} ÷ 2 = ${d2 / 2} cm हैं।`, `ਸਮਚਤੁਰਭੁਜ ਦੇ ਵਿਕਰਣ ਇੱਕ-ਦੂਜੇ ਨੂੰ ਸਮਕੋਣ ਉੱਤੇ ਸਮਦੁਭਾਜਿਤ ਕਰਦੇ ਹਨ। ਇਸ ਲਈ ਅੱਧੇ ਵਿਕਰਣ ${d1} ÷ 2 = ${d1 / 2} cm ਅਤੇ ${d2} ÷ 2 = ${d2 / 2} cm ਹਨ।`),
-        T(`A side is the hypotenuse of the right triangle with these two sides: side² = ${d1 / 2}² + ${d2 / 2}² = ${(d1 / 2) ** 2} + ${(d2 / 2) ** 2} = ${s * s}.`, `भुजा इन दोनों भुजाओं वाले समकोण त्रिभुज का कर्ण है: भुजा² = ${d1 / 2}² + ${d2 / 2}² = ${(d1 / 2) ** 2} + ${(d2 / 2) ** 2} = ${s * s}।`, `ਭੁਜਾ ਇਨ੍ਹਾਂ ਦੋ ਭੁਜਾਵਾਂ ਵਾਲੇ ਸਮਕੋਣ ਤਿਕੋਣ ਦਾ ਕਰਣ ਹੈ: ਭੁਜਾ² = ${d1 / 2}² + ${d2 / 2}² = ${(d1 / 2) ** 2} + ${(d2 / 2) ** 2} = ${s * s}।`),
+        T(`The diagonals of a rhombus cut each other at right angles and bisect each other. So each half-diagonal is ${d1} ÷ 2 = ${d1 / 2} cm and ${d2} ÷ 2 = ${d2 / 2} cm.`, `समचतुर्भुज के विकर्ण एक-दूसरे को समकोण पर समद्विभाजित करते हैं। इसलिए आधे विकर्ण ${d1} ÷ 2 = ${d1 / 2} cm और ${d2} ÷ 2 = ${d2 / 2} cm हैं।`, `ਸਮਚਤੁਰਭੁਜ ਦੇ ਵਿਕਰਨ ਇੱਕ-ਦੂਜੇ ਨੂੰ ਸਮਕੋਣ ਉੱਤੇ ਸਮਦੁਭਾਜਿਤ ਕਰਦੇ ਹਨ। ਇਸ ਲਈ ਅੱਧੇ ਵਿਕਰਨ ${d1} ÷ 2 = ${d1 / 2} cm ਅਤੇ ${d2} ÷ 2 = ${d2 / 2} cm ਹਨ।`),
+        T(`A side is the hypotenuse of the right triangle with these two sides: side² = ${d1 / 2}² + ${d2 / 2}² = ${(d1 / 2) ** 2} + ${(d2 / 2) ** 2} = ${s * s}.`, `भुजा इन दोनों भुजाओं वाले समकोण त्रिभुज का कर्ण है: भुजा² = ${d1 / 2}² + ${d2 / 2}² = ${(d1 / 2) ** 2} + ${(d2 / 2) ** 2} = ${s * s}।`, `ਭੁਜਾ ਇਨ੍ਹਾਂ ਦੋ ਭੁਜਾਵਾਂ ਵਾਲੇ ਸਮਕੋਣ ਤਿਕੋਣ ਦਾ ਕਰਨ ਹੈ: ਭੁਜਾ² = ${d1 / 2}² + ${d2 / 2}² = ${(d1 / 2) ** 2} + ${(d2 / 2) ** 2} = ${s * s}।`),
         T(`So the side is √${s * s} = ${s} cm.`, `इसलिए भुजा = √${s * s} = ${s} cm।`, `ਇਸ ਲਈ ਭੁਜਾ = √${s * s} = ${s} cm।`),
       ],
-      theorems: T("Diagonals of a rhombus bisect at right angles", "समचतुर्भुज के विकर्ण समकोण पर समद्विभाजित करते हैं", "ਸਮਚਤੁਰਭੁਜ ਦੇ ਵਿਕਰਣ ਸਮਕੋਣ ਉੱਤੇ ਸਮਦੁਭਾਜਿਤ ਕਰਦੇ ਹਨ"),
+      theorems: T("Diagonals of a rhombus bisect at right angles", "समचतुर्भुज के विकर्ण समकोण पर समद्विभाजित करते हैं", "ਸਮਚਤੁਰਭੁਜ ਦੇ ਵਿਕਰਨ ਸਮਕੋਣ ਉੱਤੇ ਸਮਦੁਭਾਜਿਤ ਕਰਦੇ ਹਨ"),
       value: s, unit: " cm", distractors: [(d1 + d2) / 2, Math.sqrt(d1 * d1 + d2 * d2), (d1 + d2) / 4, d1 / 2 + d2 / 2 - 1, s + 2], params: { d1, d2, s },
     };
   }
@@ -371,7 +373,7 @@ function rhombusTrapezium(r: () => number, d: Diff): Built {
   const [a, b] = pick(r, [[30, 14], [26, 10], [36, 12], [40, 18], [34, 20], [28, 8]] as const);
   const rs = (a - b) / 2;
   return {
-    stem: T(`In trapezium ABCD, AB ∥ CD, AB = ${a} cm and CD = ${b} cm. P and Q are the midpoints of the non-parallel sides AD and BC. PQ meets the diagonals AC and BD at R and S. Find RS.`, `समलंब चतुर्भुज ABCD में AB ∥ CD, AB = ${a} cm और CD = ${b} cm है। P और Q असमांतर भुजाओं AD और BC के मध्य-बिंदु हैं। PQ विकर्णों AC और BD को R और S पर काटती है। RS ज्ञात कीजिए।`, `ਸਮਲੰਬ ਚਤੁਰਭੁਜ ABCD ਵਿੱਚ AB ∥ CD, AB = ${a} cm ਅਤੇ CD = ${b} cm ਹੈ। P ਅਤੇ Q ਗੈਰ-ਸਮਾਂਤਰ ਭੁਜਾਵਾਂ AD ਅਤੇ BC ਦੇ ਮੱਧ ਬਿੰਦੂ ਹਨ। PQ ਵਿਕਰਣਾਂ AC ਅਤੇ BD ਨੂੰ R ਅਤੇ S ਉੱਤੇ ਕੱਟਦੀ ਹੈ। RS ਪਤਾ ਕਰੋ।`),
+    stem: T(`In trapezium ABCD, AB ∥ CD, AB = ${a} cm and CD = ${b} cm. P and Q are the midpoints of the non-parallel sides AD and BC. PQ meets the diagonals AC and BD at R and S. Find RS.`, `समलंब चतुर्भुज ABCD में AB ∥ CD, AB = ${a} cm और CD = ${b} cm है। P और Q असमांतर भुजाओं AD और BC के मध्य-बिंदु हैं। PQ विकर्णों AC और BD को R और S पर काटती है। RS ज्ञात कीजिए।`, `ਸਮਲੰਬ ਚਤੁਰਭੁਜ ABCD ਵਿੱਚ AB ∥ CD, AB = ${a} cm ਅਤੇ CD = ${b} cm ਹੈ। P ਅਤੇ Q ਗੈਰ-ਸਮਾਂਤਰ ਭੁਜਾਵਾਂ AD ਅਤੇ BC ਦੇ ਮੱਧ ਬਿੰਦੂ ਹਨ। PQ ਵਿਕਰਨਾਂ AC ਅਤੇ BD ਨੂੰ R ਅਤੇ S ਉੱਤੇ ਕੱਟਦੀ ਹੈ। RS ਪਤਾ ਕਰੋ।`),
     lines: [
       T(`PQ is the midsegment, so PQ = (${a} + ${b}) ÷ 2 = ${(a + b) / 2} cm.`, `PQ मध्य-खंड है, इसलिए PQ = (${a} + ${b}) ÷ 2 = ${(a + b) / 2} cm।`, `PQ ਮੱਧ-ਖੰਡ ਹੈ, ਇਸ ਲਈ PQ = (${a} + ${b}) ÷ 2 = ${(a + b) / 2} cm।`),
       T(`In triangle ABD, P is the midpoint of AD and PS ∥ AB, so PS is half of AB: PS = ${a} ÷ 2 = ${a / 2} cm.`, `त्रिभुज ABD में P, AD का मध्य-बिंदु है और PS ∥ AB, इसलिए PS = AB का आधा = ${a} ÷ 2 = ${a / 2} cm।`, `ਤਿਕੋਣ ABD ਵਿੱਚ P, AD ਦਾ ਮੱਧ ਬਿੰਦੂ ਹੈ ਅਤੇ PS ∥ AB, ਇਸ ਲਈ PS = AB ਦਾ ਅੱਧਾ = ${a} ÷ 2 = ${a / 2} cm।`),
@@ -443,9 +445,9 @@ function medians(r: () => number, d: Diff): Built {
   if (d === "Easy") {
     const [a, b, d1, d2] = pick(r, PLAW_CASES.filter(([, , x]) => x <= 25).slice(0, 40));
     return {
-      stem: T(`In parallelogram ABCD, AB = ${a} cm, BC = ${b} cm and the diagonal AC = ${d1} cm. Find the other diagonal BD.`, `समांतर चतुर्भुज ABCD में AB = ${a} cm, BC = ${b} cm और विकर्ण AC = ${d1} cm है। दूसरा विकर्ण BD ज्ञात कीजिए।`, `ਸਮਾਂਤਰ ਚਤੁਰਭੁਜ ABCD ਵਿੱਚ AB = ${a} cm, BC = ${b} cm ਅਤੇ ਵਿਕਰਣ AC = ${d1} cm ਹੈ। ਦੂਜਾ ਵਿਕਰਣ BD ਪਤਾ ਕਰੋ।`),
+      stem: T(`In parallelogram ABCD, AB = ${a} cm, BC = ${b} cm and the diagonal AC = ${d1} cm. Find the other diagonal BD.`, `समांतर चतुर्भुज ABCD में AB = ${a} cm, BC = ${b} cm और विकर्ण AC = ${d1} cm है। दूसरा विकर्ण BD ज्ञात कीजिए।`, `ਸਮਾਂਤਰ ਚਤੁਰਭੁਜ ABCD ਵਿੱਚ AB = ${a} cm, BC = ${b} cm ਅਤੇ ਵਿਕਰਨ AC = ${d1} cm ਹੈ। ਦੂਜਾ ਵਿਕਰਨ BD ਪਤਾ ਕਰੋ।`),
       lines: [
-        T(`In a parallelogram, the sum of the squares of the diagonals equals the sum of the squares of all four sides: AC² + BD² = 2(AB² + BC²).`, `समांतर चतुर्भुज में विकर्णों के वर्गों का योग चारों भुजाओं के वर्गों के योग के बराबर होता है: AC² + BD² = 2(AB² + BC²)।`, `ਸਮਾਂਤਰ ਚਤੁਰਭੁਜ ਵਿੱਚ ਵਿਕਰਣਾਂ ਦੇ ਵਰਗਾਂ ਦਾ ਜੋੜ ਚਾਰੇ ਭੁਜਾਵਾਂ ਦੇ ਵਰਗਾਂ ਦੇ ਜੋੜ ਦੇ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ: AC² + BD² = 2(AB² + BC²)।`),
+        T(`In a parallelogram, the sum of the squares of the diagonals equals the sum of the squares of all four sides: AC² + BD² = 2(AB² + BC²).`, `समांतर चतुर्भुज में विकर्णों के वर्गों का योग चारों भुजाओं के वर्गों के योग के बराबर होता है: AC² + BD² = 2(AB² + BC²)।`, `ਸਮਾਂਤਰ ਚਤੁਰਭੁਜ ਵਿੱਚ ਵਿਕਰਨਾਂ ਦੇ ਵਰਗਾਂ ਦਾ ਜੋੜ ਚਾਰੇ ਭੁਜਾਵਾਂ ਦੇ ਵਰਗਾਂ ਦੇ ਜੋੜ ਦੇ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ: AC² + BD² = 2(AB² + BC²)।`),
         T(`${d1}² + BD² = 2 × (${a}² + ${b}²) = 2 × ${a * a + b * b} = ${2 * (a * a + b * b)}.`, `${d1}² + BD² = 2 × (${a}² + ${b}²) = 2 × ${a * a + b * b} = ${2 * (a * a + b * b)}।`, `${d1}² + BD² = 2 × (${a}² + ${b}²) = 2 × ${a * a + b * b} = ${2 * (a * a + b * b)}।`),
         T(`BD² = ${2 * (a * a + b * b)} − ${d1 * d1} = ${d2 * d2}, so BD = ${d2} cm.`, `BD² = ${2 * (a * a + b * b)} − ${d1 * d1} = ${d2 * d2}, इसलिए BD = ${d2} cm।`, `BD² = ${2 * (a * a + b * b)} − ${d1 * d1} = ${d2 * d2}, ਇਸ ਲਈ BD = ${d2} cm।`),
       ],
@@ -508,6 +510,9 @@ export function generateGeoCp015Item(input: { qlId?: string; difficulty?: string
   const built = BUILD[entry.solveMode](rng(`${seed}:${entry.qlId}`), entry.difficulty);
   const text = (n: number) => `${fmt(n)}${built.unit}`;
   const correct = built.value;
+  if (!Number.isFinite(correct) || correct <= 0 || Math.abs(Number(fmt(correct)) - correct) > 1e-9) {
+    throw new Error(`Inexact GEO-CP-015 answer for ${entry.qlId}`);
+  }
   const ro = rng(`${seed}:opts`);
   const seen = new Set<string>([fmt(correct)]);
   const opts: number[] = [];
@@ -568,11 +573,21 @@ export function generateGeoCp015StudioBatch(request: StudioRequest) {
   const qlId = ql && ql.toUpperCase().startsWith(`${GEO_CP015_PACKAGE_ID}-QL-`) ? ql.toUpperCase() : undefined;
   if (ql && !qlId) throw new Error(`Unknown question language '${ql}' for GEO-CP-015.`);
   if (qlId && !GEO_CP015_ENTRIES.some((e) => e.qlId === qlId)) throw new Error(`Unknown question language '${ql}' for GEO-CP-015.`);
-  if (cpRaw && cpRaw.toUpperCase() !== GEO_CP015_ID && cpRaw.toUpperCase() !== GEO_CP015_PACKAGE_ID && !qlId) throw new Error(`Unknown canonical problem '${cpRaw}' for GEO-CP-015.`);
+  if (cpRaw && cpRaw.toUpperCase() !== GEO_CP015_ID && cpRaw.toUpperCase() !== GEO_CP015_PACKAGE_ID) throw new Error(`Unknown canonical problem '${cpRaw}' for GEO-CP-015.`);
   const batchSeed = request.seed ?? `quant-v4:GEO-CP015:${language}:${Date.now()}:${Math.random().toString(36).slice(2)}`;
-  const questions: any[] = [];
+  const questions: ReturnType<typeof toStudioPreview>[] = [];
+  // Draw each eligible type once before repeating it within the batch.
+  const requested = String(request.difficulty ?? "").trim().toLowerCase();
+  const difficulty = requested === "moderate" ? "medium" : requested;
+  const eligible = GEO_CP015_ENTRIES.filter(e =>
+    (!qlId || qlId === e.qlId) && (!difficulty || difficulty === "mixed" || e.difficulty.toLowerCase() === difficulty));
+  if (!eligible.length) throw new Error(`GEO-CP-015 has no QL matching ${qlId ?? ""} ${difficulty}`);
+  const draw = rng(batchSeed + ":types");
+  const pending: GeoCp015Entry[] = [];
   for (let i = 0; i < count; i++) {
-    const item = generateGeoCp015Item({ qlId, difficulty: String(request.difficulty ?? ""), seed: batchSeed, language, index: i });
+    if (!pending.length) pending.push(...eligible);
+    const entry = pending.splice(Math.floor(draw() * pending.length), 1)[0]!;
+    const item = generateGeoCp015Item({ qlId: entry.qlId, seed: batchSeed, language, index: i });
     questions.push(toStudioPreview(item, { index: i + 1, count, seed: `${batchSeed}:${i}` }));
   }
   return {

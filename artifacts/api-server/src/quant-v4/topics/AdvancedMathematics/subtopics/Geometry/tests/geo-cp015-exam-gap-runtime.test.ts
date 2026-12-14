@@ -15,17 +15,18 @@ assert.equal(GEO_CP015_ENTRIES.length, 27);
 assert.equal(new Set(GEO_CP015_ENTRIES.map((e) => e.solveMode)).size, GEO_CP015_MODES.length);
 assert.ok(isGeoCp015Selector("GEO-CP-015") && isGeoCp015Selector("GEO-003-QL-004") && !isGeoCp015Selector("GEO-CP-014"));
 assert.equal(GEO_001_QUESTION_STUDIO_CP_IDS.length, 14, "GEO-CP-015 must not join the default CP list");
-assert.equal(GEO_001_QUESTION_STUDIO_QL_IDS.length, 102, "frozen QL count must stay 102 (CP01-CP14 after the exam-pattern refinement)");
+assert.equal(GEO_001_QUESTION_STUDIO_QL_IDS.length, 102, "default QL count must stay 102 (CP01-CP14 after the exam-pattern refinement)");
 const normal = await generateGeo001StandardQuestionStudioBatch({ seed: "default-mix", count: 80, language: "en" });
 assert.ok(normal.questions.every((q: any) => q.canonicalProblemId !== "GEO-CP-015"));
 
 // 2. every item: 4 distinct options, correct index, worked explanation, no English prose in hi/pa, answer re-derived independently
 for (const e of GEO_CP015_ENTRIES) {
   for (const language of LANGS) {
-    for (let i = 0; i < 12; i++) {
+    for (let i = 0; i < 96; i++) {
       const q = generateGeoCp015Item({ qlId: e.qlId, seed: `t${i}`, language, index: i });
       assert.equal(new Set(q.options).size, 4, `${e.qlId} options`);
       assert.equal(q.options[q.correctIndex], q.answer);
+      assert.ok(Math.abs(parseFloat(q.answer) - q.value) < 1e-9, `${e.qlId} rounded an exact answer`);
       assert.ok(q.explanationLines.length >= 2 && q.explanationLines.every((l) => l.trim().length > 8), `${e.qlId} explanation`);
       assert.ok(!/\d\.\d{3,}|NaN|undefined|Infinity/.test([q.stem, ...q.options, ...q.explanationLines].join(" ")), `${e.qlId} number formatting`);
       if (language !== "en") {
@@ -37,6 +38,7 @@ for (const e of GEO_CP015_ENTRIES) {
       const p = q.params; const v = q.value;
       switch (e.solveMode) {
         case "findLadderPoleRightTriangleLength":
+          if (p.L !== undefined) assert.ok(q.options.every(o => parseFloat(o) < p.L!), "height must be less than ladder length");
           if (p.L !== undefined) near(Math.sqrt(p.L! ** 2 - p.dist! ** 2), v, e.qlId);
           else if (p.x !== undefined) { near(p.x!, v, e.qlId); near((p.H! - p.x!) ** 2, p.x! ** 2 + p.g! ** 2, "broken pole closes"); }
           else near(dist([0, p.hA!], [p.gap!, p.hB!]), v, e.qlId);
@@ -54,7 +56,7 @@ for (const e of GEO_CP015_ENTRIES) {
           break;
         }
         case "findConcentricCircleChordRelation":
-          if (p.ring !== undefined) near(p.R! ** 2 - p.rr! ** 2, p.h! ** 2, e.qlId);
+          if (p.ring !== undefined) near((p.chord! / 2) ** 2, v, e.qlId);
           else if (e.difficulty === "Easy") near(2 * Math.sqrt(p.R! ** 2 - p.rr! ** 2), v, e.qlId);
           else near(Math.hypot(p.rr!, p.h!), v, e.qlId);
           break;
@@ -108,4 +110,28 @@ assert.ok(byQl.questions.every((q: any) => q.qlId === "GEO-003-QL-009"));
 const hard: any = await generateGeo001StandardQuestionStudioBatch({ canonicalProblemId: "GEO-CP-015", difficulty: "Hard", seed: "z", count: 6, language: "en" });
 assert.ok(hard.questions.every((q: any) => q.difficulty === "Hard"));
 await assert.rejects(() => generateGeo001StandardQuestionStudioBatch({ questionLanguageId: "GEO-003-QL-099", count: 1 }), /Unknown question language/);
+await assert.rejects(() => generateGeo001StandardQuestionStudioBatch({
+  canonicalProblemId: "GEO-CP-014", questionLanguageId: "GEO-003-QL-009",
+}), /Unknown canonical problem/);
+await assert.rejects(() => generateGeo001StandardQuestionStudioBatch({
+  questionLanguageId: "GEO-003-QL-001", difficulty: "Hard",
+}), /no QL matching/);
+for (const difficulty of ["Easy", "moderate", "Hard", "Mixed"]) {
+  const count = difficulty === "Mixed" ? 27 : 9;
+  const request = { canonicalProblemId: "GEO-CP-015", difficulty, count, seed: "cp15-parity" };
+  const baseline = await generateGeo001StandardQuestionStudioBatch({ ...request, language: "en" });
+  assert.equal(new Set(baseline.questions.map(q => q.qlId)).size, count);
+  for (const language of LANGS) {
+    const batch = await generateGeo001StandardQuestionStudioBatch({ ...request, language });
+    assert.equal(batch.questions.length, count);
+    batch.questions.forEach((q, i) => {
+      const en = baseline.questions[i]!;
+      assert.equal(q.qlId, en.qlId);
+      assert.deepEqual(q.options, en.options);
+      assert.equal(q.correctIndex, en.correctIndex);
+      if (difficulty !== "Mixed") assert.equal(q.difficulty, difficulty === "moderate" ? "Medium" : difficulty);
+      assert.ok(!q.questionBankWritable && !q.testEligible && !q.publiclyPublishable);
+    });
+  }
+}
 console.log(JSON.stringify({ test: "geo-cp015-exam-gap-runtime", qls: GEO_CP015_ENTRIES.length, status: "PASS" }));
