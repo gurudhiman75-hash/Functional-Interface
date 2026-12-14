@@ -1,3 +1,4 @@
+import {refineMixture} from "./learner-pass";
 import { applyMal001DualMethodExplanationV2 } from "./foundation/chapter-compact-explanation-v1";
 import type { Mal001LocalizedLanguage } from "./foundation/chapter-multilingual-question-studio-v1";
 import { applyMal001NativeExplanationsV9 } from "./foundation/chapter-native-explanations-v9";
@@ -406,7 +407,7 @@ export function runMal001QuestionStudioPipeline(
         : selectedCpId === "MAL-CP-005"
           ? (withMalCp005StepExplanation(base, localized, language) as Mal001QuestionStudioQuestion)
           : localized;
-  return input.skipDisplayTidy ? explained : withTidyMal001Explanation(explained, language);
+  return input.skipDisplayTidy ? explained : refineMixture(withTidyMal001Explanation(explained, language), language);
 }
 
 /**

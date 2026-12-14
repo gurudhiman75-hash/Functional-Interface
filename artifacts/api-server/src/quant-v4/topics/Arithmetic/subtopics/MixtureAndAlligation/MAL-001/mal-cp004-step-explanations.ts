@@ -116,9 +116,9 @@ const evaporationFixed = (c: Ctx) =>
   );
 const dilutionFixed = (c: Ctx) =>
   c.t(
-    `Adding water does not change the amount of ${c.X}, so work with the ${c.X}.`,
-    `पानी मिलाने से ${c.Xo} की मात्रा नहीं बदलती, इसलिए ${c.Xo} की मात्रा से हल करें।`,
-    `ਪਾਣੀ ਮਿਲਾਉਣ ਨਾਲ ${c.Xo} ਦੀ ਮਾਤਰਾ ਨਹੀਂ ਬਦਲਦੀ, ਇਸ ਲਈ ${c.Xo} ਦੀ ਮਾਤਰਾ ਨਾਲ ਹੱਲ ਕਰੋ।`,
+    `Adding water increases the total volume. The amount of ${c.X} stays the same, so its percentage falls.`,
+    `पानी मिलाने से कुल मात्रा बढ़ती है। ${c.Xo} की मात्रा नहीं बदलती, इसलिए उसका प्रतिशत घट जाता है।`,
+    `ਪਾਣੀ ਪਾਉਣ ਨਾਲ ਕੁੱਲ ਮਾਤਰਾ ਵਧ ਜਾਂਦੀ ਹੈ। ${c.Xo} ਦੀ ਮਾਤਰਾ ਨਹੀਂ ਬਦਲਦੀ, ਇਸ ਲਈ ਇਸ ਦੀ ਪ੍ਰਤੀਸ਼ਤ ਘਟ ਜਾਂਦੀ ਹੈ।`,
   );
 const dryingFixed = (c: Ctx) =>
   c.t(
