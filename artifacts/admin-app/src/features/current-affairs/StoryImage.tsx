@@ -17,6 +17,7 @@ export function StoryImage({ image, disabled, idea, onChange }: { image?: Image;
   const [query, setQuery] = useState('');
   const [results, setResults] = useState<CommonsPicture[] | null>(null);
   const [searching, setSearching] = useState(false);
+  const [commonsCredit, setCommonsCredit] = useState<{ url: string; text: string } | null>(null);
   const file = useRef<HTMLInputElement>(null);
   const [library, setLibrary] = useState(false);
   const [libraryQuery, setLibraryQuery] = useState('');
@@ -63,7 +64,8 @@ export function StoryImage({ image, disabled, idea, onChange }: { image?: Image;
       const blob = await (await fetch(picture.thumb, { signal: AbortSignal.timeout(30_000) })).blob();
       url = (await uploadMediaAsset(new File([blob], `${picture.title.slice(0, 60)}.${blob.type.split('/')[1] ?? 'jpg'}`, { type: blob.type }), 'Current Affairs Image')).url;
     } catch { showToast.error('Kept the Commons link', 'Could not copy the picture into your storage.'); }
-    onChange({ url, caption: image?.caption || picture.title, credit: creditFor(picture) });
+    setCommonsCredit({ url, text: creditFor(picture) });
+    onChange({ url, caption: image?.caption ?? '', credit: image?.credit ?? '' });
     setBusy(false);
     setFinder(false);
   };
@@ -78,7 +80,7 @@ export function StoryImage({ image, disabled, idea, onChange }: { image?: Image;
       </Button>
       <Button type="button" size="sm" variant="outline" disabled={disabled || busy} onClick={() => { setLibrary(false); setFinder((value) => !value); if (!finder && !query) { setQuery(idea); void find(idea); } }}><Search className="mr-2 h-4 w-4" />Find free picture</Button>
       <Button type="button" size="sm" variant="outline" disabled={disabled || busy} onClick={() => { setFinder(false); const open = !library; setLibrary(open); if (open) void loadLibrary(libraryQuery); }}><Images className="mr-2 h-4 w-4" />Choose from library</Button>
-      {image?.url ? <Button type="button" size="sm" variant="ghost" disabled={disabled || busy} onClick={() => onChange(undefined)}><Trash2 className="mr-2 h-4 w-4" />Remove</Button> : null}
+      {image?.url ? <Button type="button" size="sm" variant="ghost" disabled={disabled || busy} onClick={() => { setCommonsCredit(null); onChange(undefined); }}><Trash2 className="mr-2 h-4 w-4" />Remove</Button> : null}
     </div>
     {library ? <div className="space-y-2 rounded-md bg-muted/50 p-2">
       <form className="flex gap-2" onSubmit={(event) => { event.preventDefault(); void loadLibrary(libraryQuery); }}>
@@ -101,7 +103,7 @@ export function StoryImage({ image, disabled, idea, onChange }: { image?: Image;
         <Input aria-label="Search free pictures" placeholder="Search Wikimedia Commons" value={query} onChange={(event) => setQuery(event.target.value)} />
         <Button type="submit" size="sm" disabled={searching || !query.trim()}>{searching ? <Loader2 className="h-4 w-4 animate-spin" /> : 'Search'}</Button>
       </form>
-      <p className="text-xs text-muted-foreground">Only pictures that allow reuse with credit are shown. The credit is filled in for you; you can edit it.</p>
+      <p className="text-xs text-muted-foreground">Only pictures that allow reuse with credit are shown. Enter the attribution yourself before publishing if the licence requires it.</p>
       {results && results.length === 0 ? <p className="text-xs">No free picture found. Try other words, such as the place or the person's name.</p> : null}
       <ul className="grid grid-cols-2 gap-2 sm:grid-cols-4">
         {(results ?? []).map((picture) => <li key={picture.id}>
@@ -113,11 +115,12 @@ export function StoryImage({ image, disabled, idea, onChange }: { image?: Image;
         </li>)}
       </ul>
     </div> : null}
-    <Input aria-label="Picture link" placeholder="…or paste a picture link (https://)" disabled={disabled} value={image?.url ?? ''}
+    <Input aria-label="Picture link" placeholder="…or paste a picture link (https://)" disabled={disabled || busy} value={image?.url ?? ''}
       onChange={(event) => onChange(event.target.value.trim() ? { url: event.target.value.trim(), caption: image?.caption ?? '', credit: image?.credit ?? '' } : undefined)} />
     {image?.url ? <div className="grid gap-2 sm:grid-cols-2">
-      <Input aria-label="Picture caption" placeholder="Caption (optional)" disabled={disabled} value={image.caption} onChange={(event) => onChange({ ...image, caption: event.target.value })} />
-      <Input aria-label="Picture credit" placeholder="Credit (optional)" disabled={disabled} value={image.credit} onChange={(event) => onChange({ ...image, credit: event.target.value })} />
+      <Input aria-label="Picture caption" placeholder="Caption (optional)" autoComplete="off" disabled={disabled || busy} value={image.caption} onChange={(event) => onChange({ ...image, caption: event.target.value })} />
+      <Input aria-label="Picture credit" placeholder="Credit (optional)" autoComplete="off" disabled={disabled || busy} value={image.credit} onChange={(event) => onChange({ ...image, credit: event.target.value })} />
     </div> : null}
+    {image?.url && commonsCredit?.url === image.url ? <p className="text-xs text-muted-foreground">Commons attribution: {commonsCredit.text}</p> : null}
   </div>;
 }

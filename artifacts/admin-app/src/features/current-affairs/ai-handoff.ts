@@ -57,7 +57,7 @@ ${glossaryLines()}
 ` : `6. Write clear, simple English. Do not write Hindi or Punjabi.
 7. Write Indian figures the Indian way: crore and lakh instead of million where natural.
 `}8. "pictureIdea": the exact proper name of the ONE real, photographable subject of the story: an institution or building ("Reserve Bank of India headquarters Mumbai"), a named place ("Kovalam Vizhinjam port"), a named person who holds office, a named ship, aircraft, satellite or monument. 2-5 words. Do NOT use events, topics, agreements, reports or concepts ("rate cut", "trade deal", "inflation"), and do not describe a scene. If the story has no such subject, use "". An empty idea is better than a loose one.
-8b. "pictureUrl": a direct https link to ONE image file of the subject in rule 8. Do NOT use Wikimedia, Wikimedia Commons or Wikipedia, and no address containing "wikimedia.org" or "wikipedia.org". Take the picture from another relevant source: PIB or the ministry for government events and officials, the institution's or organisation's own website, a news agency or a newspaper or magazine photo, or any other site with a good photo. Search the web and give the best real image you actually found for EVERY story that has a picture idea. Prefer a large, recent, clear photo of exactly that subject. The link must open the image file itself (usually ending .jpg, .jpeg, .png or .webp), not a web page. Never invent or guess a link; the panel checks every link and drops any that do not load. "pictureCredit": the site or photographer name, for example "PIB", "The Hindu" or "Reuters".
+8b. "pictureUrl": a direct https link to ONE image file of the subject in rule 8. Do NOT use Wikimedia, Wikimedia Commons or Wikipedia, and no address containing "wikimedia.org" or "wikipedia.org". Take the picture from another relevant source: PIB or the ministry for government events and officials, the institution's or organisation's own website, a news agency or a newspaper or magazine photo, or any other site with a good photo. Search the web and give the best real image you actually found for EVERY story that has a picture idea. Prefer a large, recent, clear photo of exactly that subject. The link must open the image file itself (usually ending .jpg, .jpeg, .png or .webp), not a web page. Never invent or guess a link; the panel checks every link and drops any that do not load.
 9. "quickFacts": only when the story is mainly about ONE institution, organisation, body or country, give a small fact box about it: {"name":"","rows":[{"label":"","value":""}]} with 3-6 rows. Institutions: Headquarters, Established, Type, Head. Countries: Capital, Currency, Head of state or government. Other rows: well-established facts (headquarters, capital, currency, year founded). Always include the CURRENT head (Governor, Chairman, President, Director-General, Chief, Lieutenant Governor, Prime Minister), because exams ask who heads an institution. Take the name from the article if it gives one; otherwise find the present holder with Google Search, because appointments change and an out-of-date head is a serious error. If you are not sure who holds the post today, leave that one row out instead of guessing. Use {"name":"","rows":[]} when no single entity fits. Never guess.
 
 STORY FORMAT (plain text, no markdown):
@@ -69,13 +69,13 @@ STORY FORMAT (plain text, no markdown):
 - "revision": one short revision line, or ""
 - "categories": up to 3 keys from: ${TAGS.map((tag) => tag.key).join(', ')}
 - "pictureIdea": see rule 8
-- "pictureUrl" and "pictureCredit": see rule 8b
+- "pictureUrl": see rule 8b
 - "quickFacts": see rule 9${withTranslations ? ' (also give it in "hi" and "pa", in their script, with the same rows in the same order)' : ''}
 - "mcqs": each has "question", "options" (exactly 4), "answer" (0-3) and "explanation"
 ${withTranslations ? `- "hi" and "pa": the same fields (headline, summary, keyPoints, background, whyItMatters, revision, mcqs), with the same number of questions and the same option order as English` : ''}
 
 REPLY FORMAT: one JSON object only, in a code block, and if you can also offer it as a downloadable file named stories-${date}.json:
-{"stories":[{"id":"<id from the list>","headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","categories":[""],"pictureIdea":"","pictureUrl":"","pictureCredit":"","quickFacts":{"name":"","rows":[{"label":"","value":""}]},"mcqs":[{"question":"","options":["","","",""],"answer":0,"explanation":""}]${withTranslations ? `,"hi":{"headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","quickFacts":{"name":"","rows":[]},"mcqs":[]},"pa":{"headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","quickFacts":{"name":"","rows":[]},"mcqs":[]}` : ''}}]}
+{"stories":[{"id":"<id from the list>","headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","categories":[""],"pictureIdea":"","pictureUrl":"","quickFacts":{"name":"","rows":[{"label":"","value":""}]},"mcqs":[{"question":"","options":["","","",""],"answer":0,"explanation":""}]${withTranslations ? `,"hi":{"headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","quickFacts":{"name":"","rows":[]},"mcqs":[]},"pa":{"headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","quickFacts":{"name":"","rows":[]},"mcqs":[]}` : ''}}]}
 
 STORIES (${items.length}):
 ${stories.join('\n')}
@@ -242,7 +242,7 @@ export function readHandoff(text: string, headlines: HandoffHeadline[], existing
     // Any https address is accepted here; the browser check afterwards drops anything that is not a loadable picture.
     const pictureUrl = asText(item.pictureUrl);
     const image = /^https:\/\/[^\s"<>]+$/i.test(pictureUrl)
-      ? { url: pictureUrl, caption: idea, credit: asText(item.pictureCredit).slice(0, 80) } : undefined;
+      ? { url: pictureUrl, caption: '', credit: '' } : undefined;
     stories.push(emptyStory({ ...text, url: source.url, sourceName: source.sourceName, categories, translations, ...(idea ? { editorNote: `Picture idea: ${idea}` } : {}), ...(image ? { image } : {}) }));
     for (const note of [...new Set(notes)]) warnings.push(`${text.title.slice(0, 60)}: ${note}`);
   });

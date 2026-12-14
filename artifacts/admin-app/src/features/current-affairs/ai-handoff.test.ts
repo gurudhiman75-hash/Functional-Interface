@@ -39,6 +39,7 @@ describe('step 2: writing request', () => {
     expect(text).toContain('crore and lakh instead of million');
     expect(text).toContain('should not always be 0');
     expect(text).toContain('pictureIdea');
+    expect(text).not.toContain('pictureCredit');
     expect(text).toContain('STORIES (2)');
   });
 });
@@ -149,9 +150,10 @@ describe('pick request without a fixed count', () => {
 describe('picture links from the AI', () => {
   const heads = [{ id: 'h1', title: 'RBI keeps rate', url: 'https://x.test/1', sourceName: 'RBI', summary: '' }];
   const read = (extra: object) => readHandoff(JSON.stringify({ stories: [{ id: 'h1', headline: 'RBI', summary: 's', keyPoints: ['a'], pictureIdea: 'RBI headquarters Mumbai', ...extra }] }), heads).stories[0]!;
-  it('fills the picture from a direct https image link', () => {
-    expect(read({ pictureUrl: 'https://upload.wikimedia.org/a/ab/RBI.jpg', pictureCredit: 'Wikimedia Commons' }).image)
-      .toEqual({ url: 'https://upload.wikimedia.org/a/ab/RBI.jpg', caption: 'RBI headquarters Mumbai', credit: 'Wikimedia Commons' });
+  it('imports the image link without filling caption or credit, even from an older reply', () => {
+    const story = read({ pictureUrl: 'https://example.test/RBI.jpg', pictureCaption: 'AI caption', pictureCredit: 'AI credit' });
+    expect(story.image).toEqual({ url: 'https://example.test/RBI.jpg', caption: '', credit: '' });
+    expect(story.editorNote).toBe('Picture idea: RBI headquarters Mumbai');
   });
   it('accepts any https address, since the browser check decides if it is a picture', () => {
     expect(read({ pictureUrl: 'https://cdn.example.com/images/abc?w=1200' }).image?.url).toBe('https://cdn.example.com/images/abc?w=1200');
