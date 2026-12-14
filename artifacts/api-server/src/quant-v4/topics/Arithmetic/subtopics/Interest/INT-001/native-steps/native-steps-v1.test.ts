@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { generateInt001ChapterAdminQuestionStudioBatch } from "../int-001-chapter-question-studio-admin-adapter-v1";
+import { generateInt001ChapterAdminQuestionStudioBatch, generateInt001ExistingLocalizedQuestion } from "../int-001-chapter-question-studio-admin-adapter-v1";
 import { nativeInterestSteps } from "./apply";
 import { kinds, parseAnswer } from "./parse";
 import { NATIVE_MODES } from "./registry";
@@ -59,7 +59,7 @@ test("a stem the mode cannot read keeps the old steps", () => {
   assert.equal(nativeInterestSteps({ qlId: "INT-QL-999", language: "en", stem: "x", options: ["₹1", "₹2", "₹3", "₹4"], correctIndex: 0 }), null);
 });
 
-test("native steps are adopted for almost every sampled question and read clean in en, hi and pa", async () => {
+test("legacy saved questions: native steps are adopted for almost every sampled question and read clean in en, hi and pa", async () => {
   const ids = Object.keys(NATIVE_MODES).sort();
   assert.ok(ids.length >= 99, `expected at least 99 native modes, got ${ids.length}`);
   let total = 0;
@@ -68,8 +68,8 @@ test("native steps are adopted for almost every sampled question and read clean 
     let adopted = 0, seen = 0;
     for (const seed of SEEDS) {
       for (const language of LANGS) {
-        const batch = await generateInt001ChapterAdminQuestionStudioBatch({ qlId, language, seed, count: 1 });
-        const q = batch.questions[0]!;
+        // Exercise the original parser on the same unversioned item seeds as before.
+        const q = await generateInt001ExistingLocalizedQuestion(qlId, `${seed}:${qlId}:0:${qlId}:0`, language);
         seen += 1; total += 1;
         const native = nativeInterestSteps({ qlId, language, stem: q.stem, options: q.options, correctIndex: q.correctIndex });
         if (native) {
