@@ -15,7 +15,7 @@ assert.equal(GEO_CP015_ENTRIES.length, 27);
 assert.equal(new Set(GEO_CP015_ENTRIES.map((e) => e.solveMode)).size, GEO_CP015_MODES.length);
 assert.ok(isGeoCp015Selector("GEO-CP-015") && isGeoCp015Selector("GEO-003-QL-004") && !isGeoCp015Selector("GEO-CP-014"));
 assert.equal(GEO_001_QUESTION_STUDIO_CP_IDS.length, 14, "GEO-CP-015 must not join the default CP list");
-assert.equal(GEO_001_QUESTION_STUDIO_QL_IDS.length, 75, "frozen QL count must stay 75");
+assert.equal(GEO_001_QUESTION_STUDIO_QL_IDS.length, 102, "frozen QL count must stay 102 (CP01-CP14 after the exam-pattern refinement)");
 const normal = await generateGeo001StandardQuestionStudioBatch({ seed: "default-mix", count: 80, language: "en" });
 assert.ok(normal.questions.every((q: any) => q.canonicalProblemId !== "GEO-CP-015"));
 

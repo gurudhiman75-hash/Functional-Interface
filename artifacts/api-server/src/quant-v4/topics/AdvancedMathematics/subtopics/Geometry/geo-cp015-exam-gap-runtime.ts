@@ -1,5 +1,5 @@
 // GEO-CP-015: on-request exam-gap checkpoint for Geometry. It is never part of the default chapter mix
-// and it does not touch the 75 frozen GEO-001 QLs. Nine question types that SSC / banking / Punjab
+// and it does not touch the 102 frozen GEO-001 QLs. Nine question types that SSC / banking / Punjab
 // papers ask often and that GEO-CP-001..014 do not cover. Every answer is computed from the stated
 // numbers and is re-derived independently in the test file.
 
