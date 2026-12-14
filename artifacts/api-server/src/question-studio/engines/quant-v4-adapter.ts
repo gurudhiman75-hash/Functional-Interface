@@ -1,3 +1,4 @@
+import { statisticsPaper } from "../../quant-v4/topics/Statistics/exam-paper";
 import { numberSystemEnginePackages, generateNumberSystemEngineBatch } from "../quant-number-system";
 import { interestAlgebraEnginePackages, generateInterestAlgebraEngineBatch } from "../quant-interest-algebra";
 import {pncSourceReviewPackage, generatePncSourceReviewBatch} from "../quant-pnc-source-review";
@@ -941,46 +942,46 @@ export const quantV4QuestionStudioAdapter: QuestionStudioEngineAdapter = {
 
     const statRequest = toStatRequest(request);
     if (isStat014QuestionStudioRequest(statRequest)) {
-      return generateStat014QuestionStudioBatchForAdapter(statRequest) as unknown as QuestionStudioGenerationResult;
+      return statisticsPaper(await generateStat014QuestionStudioBatchForAdapter(statRequest), statRequest.language) as unknown as QuestionStudioGenerationResult;
     }
     if (isStat013QuestionStudioRequest(statRequest)) {
-      return generateStat013QuestionStudioBatchForAdapter(statRequest) as unknown as QuestionStudioGenerationResult;
+      return statisticsPaper(await generateStat013QuestionStudioBatchForAdapter(statRequest), statRequest.language) as unknown as QuestionStudioGenerationResult;
     }
     if (isStat012QuestionStudioRequest(statRequest)) {
-      return generateStat012QuestionStudioBatchForAdapter(statRequest) as unknown as QuestionStudioGenerationResult;
+      return statisticsPaper(await generateStat012QuestionStudioBatchForAdapter(statRequest), statRequest.language) as unknown as QuestionStudioGenerationResult;
     }
     if (isStat011QuestionStudioRequest(statRequest)) {
-      return generateStat011QuestionStudioBatchForAdapter(statRequest) as unknown as QuestionStudioGenerationResult;
+      return statisticsPaper(await generateStat011QuestionStudioBatchForAdapter(statRequest), statRequest.language) as unknown as QuestionStudioGenerationResult;
     }
     if (isStat010QuestionStudioRequest(statRequest)) {
-      return generateStat010QuestionStudioBatchForAdapter(statRequest) as unknown as QuestionStudioGenerationResult;
+      return statisticsPaper(await generateStat010QuestionStudioBatchForAdapter(statRequest), statRequest.language) as unknown as QuestionStudioGenerationResult;
     }
     if (isStat009QuestionStudioRequest(statRequest)) {
-      return generateStat009QuestionStudioBatchForAdapter(statRequest) as unknown as QuestionStudioGenerationResult;
+      return statisticsPaper(await generateStat009QuestionStudioBatchForAdapter(statRequest), statRequest.language) as unknown as QuestionStudioGenerationResult;
     }
     if (isStat008QuestionStudioRequest(statRequest)) {
-      return generateStat008QuestionStudioBatchForAdapter(statRequest) as unknown as QuestionStudioGenerationResult;
+      return statisticsPaper(await generateStat008QuestionStudioBatchForAdapter(statRequest), statRequest.language) as unknown as QuestionStudioGenerationResult;
     }
     if (isStat007QuestionStudioRequest(statRequest)) {
-      return generateStat007QuestionStudioBatchForAdapter(statRequest) as unknown as QuestionStudioGenerationResult;
+      return statisticsPaper(await generateStat007QuestionStudioBatchForAdapter(statRequest), statRequest.language) as unknown as QuestionStudioGenerationResult;
     }
     if (isStat006QuestionStudioRequest(statRequest)) {
-      return generateStat006QuestionStudioBatchForAdapter(statRequest) as unknown as QuestionStudioGenerationResult;
+      return statisticsPaper(await generateStat006QuestionStudioBatchForAdapter(statRequest), statRequest.language) as unknown as QuestionStudioGenerationResult;
     }
     if (isStat005QuestionStudioRequest(statRequest)) {
-      return generateStat005QuestionStudioBatchForAdapter(statRequest) as unknown as QuestionStudioGenerationResult;
+      return statisticsPaper(await generateStat005QuestionStudioBatchForAdapter(statRequest), statRequest.language) as unknown as QuestionStudioGenerationResult;
     }
     if (isStat004QuestionStudioRequest(statRequest)) {
-      return generateStat004QuestionStudioBatch(statRequest) as unknown as QuestionStudioGenerationResult;
+      return statisticsPaper(await generateStat004QuestionStudioBatch(statRequest), statRequest.language) as unknown as QuestionStudioGenerationResult;
     }
     if (isStat003QuestionStudioRequest(statRequest)) {
-      return generateStat003QuestionStudioBatch(statRequest) as unknown as QuestionStudioGenerationResult;
+      return statisticsPaper(await generateStat003QuestionStudioBatch(statRequest), statRequest.language) as unknown as QuestionStudioGenerationResult;
     }
     if (isStat002QuestionStudioRequest(statRequest)) {
-      return generateStat002QuestionStudioBatch(statRequest) as unknown as QuestionStudioGenerationResult;
+      return statisticsPaper(await generateStat002QuestionStudioBatch(statRequest), statRequest.language) as unknown as QuestionStudioGenerationResult;
     }
     if (isStat001QuestionStudioRequest(statRequest)) {
-      return generateStat001QuestionStudioBatch(statRequest) as unknown as QuestionStudioGenerationResult;
+      return statisticsPaper(await generateStat001QuestionStudioBatch(statRequest), statRequest.language) as unknown as QuestionStudioGenerationResult;
     }
 
     if (request.packageId === "SAP") {
