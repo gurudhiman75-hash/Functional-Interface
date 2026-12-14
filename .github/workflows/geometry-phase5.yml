@@ -7,6 +7,8 @@ on:
     paths:
       - artifacts/api-server/src/quant-v4/generation-engine.ts
       - artifacts/api-server/src/quant-v4/topics/AdvancedMathematics/subtopics/Geometry/question-studio-standard-integration.ts
+      - artifacts/api-server/src/quant-v4/topics/AdvancedMathematics/subtopics/Geometry/geo-cp015-exam-gap-runtime.ts
+      - artifacts/api-server/src/quant-v4/topics/AdvancedMathematics/subtopics/Geometry/tests/geo-cp015-exam-gap-runtime.test.ts
       - artifacts/api-server/src/quant-v4/topics/AdvancedMathematics/subtopics/Geometry/tests/geometry-question-studio-standard-integration-v1.test.ts
       - artifacts/api-server/src/quant-v4/topics/AdvancedMathematics/subtopics/Geometry/permanent-review/export-geometry-question-studio-standard-integration-v1.ts
   workflow_dispatch:
@@ -37,6 +39,10 @@ jobs:
         run: |
           pnpm --dir artifacts/api-server exec esbuild src/quant-v4/topics/AdvancedMathematics/subtopics/Geometry/tests/geometry-question-studio-standard-integration-v1.test.ts --bundle --platform=node --format=esm --outfile=dist/quant-v4/geometry-question-studio-standard-integration-v1.test.mjs
           node artifacts/api-server/dist/quant-v4/geometry-question-studio-standard-integration-v1.test.mjs
+      - name: Prove Geometry GEO-CP-015 on-request exam-gap checkpoint
+        run: |
+          pnpm --dir artifacts/api-server exec esbuild src/quant-v4/topics/AdvancedMathematics/subtopics/Geometry/tests/geo-cp015-exam-gap-runtime.test.ts --bundle --packages=external --platform=node --format=esm --outfile=dist/quant-v4/geo-cp015-exam-gap-runtime.test.mjs
+          node artifacts/api-server/dist/quant-v4/geo-cp015-exam-gap-runtime.test.mjs
       - name: Export Geometry normal Question Studio integration V1 evidence
         run: |
           pnpm --dir artifacts/api-server exec esbuild src/quant-v4/topics/AdvancedMathematics/subtopics/Geometry/permanent-review/export-geometry-question-studio-standard-integration-v1.ts --bundle --platform=node --format=esm --outfile=dist/quant-v4/geometry-question-studio-standard-integration-v1-export.mjs
