@@ -222,6 +222,12 @@
       "sourceOfTruth": "TYPED_EVENT_AST",
       "rendererUsesSameDefinition": true,
       "solverUsesSameDefinition": true
+    },
+    {
+      "id": "JOINT_RESTRICTIONS",
+      "sourceOfTruth": "TYPED_EVENT_AST",
+      "rendererUsesSameDefinition": true,
+      "solverUsesSameDefinition": true
     }
   ]
 }

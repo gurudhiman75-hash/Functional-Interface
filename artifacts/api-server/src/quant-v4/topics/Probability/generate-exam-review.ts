@@ -1,3 +1,4 @@
+import { needsProbabilityReview } from "./shared/exam-readiness-remodeler";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -152,7 +153,7 @@ function generatePackage(
 mkdirSync(join(root, "PRB-001"), { recursive: true });
 mkdirSync(join(root, "PRB-002"), { recursive: true });
 const reports = [
-  generatePackage("PRB-001", listPrb001QuestionEntries(), runPrb001Pipeline),
+  generatePackage("PRB-001", listPrb001QuestionEntries().filter(e => !needsProbabilityReview(e)), runPrb001Pipeline),
   generatePackage("PRB-002", listPrb002QuestionEntries(), runPrb002Pipeline),
 ];
 

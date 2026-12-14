@@ -1,3 +1,4 @@
+import { classicalReasons } from "./shared/classical-reasons";
 import assert from "node:assert/strict";
 import { listPrb001QuestionEntries, runPrb001Pipeline } from "./PRB-001";
 import { renderProbabilityNativePreview } from "./multilingual-runtime";
@@ -67,10 +68,28 @@ for (const { qlId: questionLanguageId } of entries) {
       contexts.add(String(p.context));
       assert(labels.some(label => /REMAINING|FAVOURABLE_TWICE|COMPLEMENT_COUNT|ONE_PART|NUMERATOR/.test(label)), seed);
     }
-    if (p.target) assert(labels.some(label => label === "OMIT_CATEGORY_FROM_TOTAL"), seed);
+    if (p.target) {
+      assert(labels.includes("OMIT_CATEGORY_FROM_TOTAL"), seed);
+      assert(new Set(labels).size >= 4, seed);
+    }
+    const reasons: (keyof typeof classicalReasons)[] = p.variant
+      ? [...(p.variant === "total" ? [] : ["losing" as const]), "numerator", ...(Number(p.added) ? ["undo" as const] : [])]
+      : p.context ? ["numerator", "denominator"]
+      : p.target ? ["colour"]
+      : p.state === "CERTAIN" ? ["certain"]
+      : p.state === "IMPOSSIBLE" ? ["impossible"]
+      : p.state === "POSSIBLE" ? ["possible"] : ["direct"];
+    function checkReasons(lines: readonly string[], locale: 0 | 1 | 2) {
+      for (const reason of reasons) {
+        const prefix = " — " + classicalReasons[reason][locale] + " ";
+        assert(lines.some(line => line.includes(prefix) && line.indexOf("=") > line.indexOf(prefix)), seed + " " + reason);
+      }
+    }
+    checkReasons(q.explanation.lines, 0);
     for (const language of ["hi", "pa"] as const) {
       const preview = renderProbabilityNativePreview(q, language).presentation;
       assert(preview.validation.valid, seed);
+      checkReasons(preview.explanation.lines, language === "hi" ? 1 : 2);
       assert(preview.explanation.lines.at(-2)!.includes(q.answer), seed);
       assert.deepEqual(preview.options, q.options);
       assert.equal(preview.correctIndex, q.correctIndex);

@@ -6,7 +6,7 @@ import { rational, rationalText } from "./shared/rational";
 import { renderProbabilityMathText } from "./shared/math-text";
 
 const cpId = "PRB-CP-002";
-const entries = listPrb001QuestionEntries().filter(e => e.cpId === cpId);
+const entries = listPrb001QuestionEntries().filter(entry => entry.cpId === cpId && entry.explanationStrategyId !== "FINITE_OUTCOMES");
 assert.equal(entries.length, 24);
 const fraction = (a: number, b: number) => renderProbabilityMathText(rationalText(rational(a,b)));
 const stems = new Set<string>();

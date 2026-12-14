@@ -113,10 +113,10 @@ function assertExplanationAuthority(
 }
 
 const allEntries = listProbabilityMl05QlEntries();
-assert.equal(allEntries.length, 216);
-assert.equal(listPrb001QuestionEntries().length, 120);
+assert.equal(allEntries.length, 226);
+assert.equal(listPrb001QuestionEntries().length, 130);
 assert.equal(listPrb002QuestionEntries().length, 96);
-assert.equal(new Set(allEntries.map((entry) => `${entry.packageId}:${entry.qlId}`)).size, 216);
+assert.equal(new Set(allEntries.map((entry) => `${entry.packageId}:${entry.qlId}`)).size, 226);
 
 const localizedQuestionIds = new Set<string>();
 const localizedExplanationIds = new Set<string>();
@@ -220,13 +220,13 @@ for (const entry of allEntries) {
   assert.equal(replay.answer, source.answer, `${entry.qlId}: seeded answer replay drifted`);
 }
 
-assert.equal(nativePresentationCount, 432);
-assert.equal(hindiCount, 216);
-assert.equal(punjabiCount, 216);
-assert.equal(prb001NativeCount, 240);
+assert.equal(nativePresentationCount, 452);
+assert.equal(hindiCount, 226);
+assert.equal(punjabiCount, 226);
+assert.equal(prb001NativeCount, 260);
 assert.equal(prb002NativeCount, 192);
-assert.equal(localizedQuestionIds.size, 432);
-assert.equal(localizedExplanationIds.size, 432);
+assert.equal(localizedQuestionIds.size, 452);
+assert.equal(localizedExplanationIds.size, 452);
 assert(explanationLinePairsChecked > 0);
 assert(visualCount > 0, "ML-05 parity suite must exercise at least one native visual path");
 
@@ -264,7 +264,7 @@ assert.throws(() => assertProbabilityLanguageQuestionStudioReady("pa"), /not Que
 const manifest = buildProbabilityMultilingualManifest();
 for (const language of ["hi", "pa"] as const) {
   const nativeRows = manifest.filter((row) => row.language === language);
-  assert.equal(nativeRows.length, 216);
+  assert.equal(nativeRows.length, 226);
   assert(nativeRows.every((row) => row.localizationStatus === "PENDING_NATIVE_EDITORIAL"));
   assert(nativeRows.every((row) => row.questionStudioEnabled === false));
   assert(nativeRows.every((row) => row.publiclyPublishable === false));
@@ -273,7 +273,7 @@ for (const language of ["hi", "pa"] as const) {
 console.log(JSON.stringify({
   status: "PASS",
   checkpoint: "ML-05-EXPLANATION-AUTHORITY",
-  englishQlCount: 216,
+  englishQlCount: 226,
   nativePresentationCount,
   hindiCount,
   punjabiCount,

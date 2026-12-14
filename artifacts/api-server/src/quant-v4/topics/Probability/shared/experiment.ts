@@ -17,6 +17,15 @@ export function buildProbabilityExperiment(entry: ProbabilityTaskRegistryEntry, 
   const kind = entry.experimentKinds[0]!;
   const replacementPolicy = resolveReplacement(entry), orderPolicy = resolveOrder(entry);
   const metadata: ProbabilityExperiment["metadata"] = { cpId: entry.cpId, qlId: entry.qlId, solveMode: entry.solveMode };
+  if (entry.cpId === "PRB-CP-007" && typeof parameters.mathTotal === "number") {
+    const both = numberValue(parameters, "both");
+    const conditionOnly = parameters.mathTotal - both;
+    const targetOnly = numberValue(parameters, "englishOnly"), neither = numberValue(parameters, "neither");
+    return { kind, equallyLikely:true, replacementPolicy, orderPolicy,
+      sampleSpaceLabel: `${parameters.mathTotal} ${parameters.populationPlural} who ${parameters.conditionLabel}`,
+      metadata: { ...metadata, both, conditionOnly, targetOnly, neither },
+      stages: [{stageId:"group-choice",kind,label:"Choose one person",outcomeField:"target",metadata:{}}] };
+  }
   if (kind === "COIN_TOSS") {
     const tosses = numberValue(parameters, "tosses" in parameters ? "tosses" : "trials");
     return { kind, equallyLikely: true, replacementPolicy: "NOT_APPLICABLE", orderPolicy: "ORDERED", sampleSpaceLabel: `${tosses} ordered fair-coin tosses`, metadata: { ...metadata, tosses }, stages: Array.from({ length: tosses }, (_, index) => ({ stageId: `toss-${index + 1}`, kind, label: `Toss ${index + 1}`, outcomeField: `toss${index + 1}`, metadata: { outcomes: ["H", "T"] } })) };

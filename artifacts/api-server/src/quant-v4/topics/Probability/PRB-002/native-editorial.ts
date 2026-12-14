@@ -64,7 +64,7 @@ const CONDITIONAL_EXPLANATION = explanation(
   "P(A|B) के लिए हर में B के परिणाम और अंश में A तथा B दोनों को पूरा करने वाले परिणाम रखें।",
   "शर्त लगने के बाद पुराने पूर्ण नमूना-स्थान का हर उपयोग न करें।",
   "ਦਿੱਤੀ ਸ਼ਰਤ ਨੂੰ ਨਵਾਂ ਨਮੂਨਾ ਅਵਕਾਸ ਮੰਨ ਕੇ ਸਿਰਫ਼ ਉਸੇ ਸੀਮਿਤ ਸਮੂਹ ਵਿੱਚ ਗਿਣਤੀ ਕਰੋ।",
-  "P(A|B) ਲਈ ਹਰ ਵਿੱਚ B ਦੇ ਨਤੀਜੇ ਅਤੇ ਅੰਸ਼ ਵਿੱਚ A ਅਤੇ B ਦੋਵੇਂ ਪੂਰੇ ਕਰਨ ਵਾਲੇ ਨਤੀਜੇ ਰੱਖੋ।",
+  "P(A|B) ਲਈ ਹਰ ਵਿੱਚ B ਦੇ ਪਰਿਣਾਮ ਅਤੇ ਅੰਸ਼ ਵਿੱਚ A ਅਤੇ B ਦੋਵੇਂ ਪੂਰੇ ਕਰਨ ਵਾਲੇ ਪਰਿਣਾਮ ਰੱਖੋ।",
   "ਸ਼ਰਤ ਲੱਗਣ ਤੋਂ ਬਾਅਦ ਪੁਰਾਣੇ ਪੂਰੇ ਨਮੂਨਾ ਅਵਕਾਸ ਦਾ ਹਰ ਨਾ ਵਰਤੋ।",
 );
 
@@ -98,9 +98,9 @@ const FAMILY_SPECS: Readonly<Record<string, NativeFamilySpec>> = {
   "Successive Dependent": {
     stem: pair(
       "एक थैले में {red} लाल और {blue} नीली गेंदें हैं। दो गेंदें बिना पुनःस्थापन के क्रमशः निकाली जाती हैं। दोनों के लाल होने की प्रायिकता ज्ञात करें। {answerInstruction}",
-      "ਇੱਕ ਥੈਲੇ ਵਿੱਚ {red} ਲਾਲ ਅਤੇ {blue} ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਦੋ ਗੇਂਦਾਂ ਵਾਪਸ ਨਾ ਰੱਖ ਕੇ ਲਗਾਤਾਰ ਕੱਢੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਦੋਵੇਂ ਦੇ ਲਾਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੱਢੋ। {answerInstruction}",
+      "ਇੱਕ ਥੈਲੇ ਵਿੱਚ {red} ਲਾਲ ਅਤੇ {blue} ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਦੋ ਗੇਂਦਾਂ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਲਗਾਤਾਰ ਕੱਢੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਦੋਵੇਂ ਦੇ ਲਾਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੱਢੋ। {answerInstruction}",
     ),
-    eventWording: pair("बिना पुनःस्थापन क्रमिक आश्रित ड्रॉ", "ਵਾਪਸ ਨਾ ਰੱਖ ਕੇ ਲਗਾਤਾਰ ਆਸ਼੍ਰਿਤ ਡਰਾਅ"),
+    eventWording: pair("बिना पुनःस्थापन क्रमिक आश्रित ड्रॉ", "ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਲਗਾਤਾਰ ਆਸ਼੍ਰਿਤ ਡਰਾਅ"),
     explanation: SUCCESSIVE_EXPLANATION,
   },
   "With Replacement": {
@@ -114,15 +114,15 @@ const FAMILY_SPECS: Readonly<Record<string, NativeFamilySpec>> = {
   "Without Replacement": {
     stem: pair(
       "एक थैले में {red} लाल और {blue} नीली गेंदें हैं। दो गेंदें एक के बाद एक बिना पुनःस्थापन के निकाली जाती हैं। दोनों के लाल होने की प्रायिकता ज्ञात करें। {answerInstruction}",
-      "ਇੱਕ ਥੈਲੇ ਵਿੱਚ {red} ਲਾਲ ਅਤੇ {blue} ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਦੋ ਗੇਂਦਾਂ ਇੱਕ ਤੋਂ ਬਾਅਦ ਇੱਕ ਵਾਪਸ ਨਾ ਰੱਖ ਕੇ ਕੱਢੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਦੋਵੇਂ ਦੇ ਲਾਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੱਢੋ। {answerInstruction}",
+      "ਇੱਕ ਥੈਲੇ ਵਿੱਚ {red} ਲਾਲ ਅਤੇ {blue} ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਦੋ ਗੇਂਦਾਂ ਇੱਕ ਤੋਂ ਬਾਅਦ ਇੱਕ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਕੱਢੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਦੋਵੇਂ ਦੇ ਲਾਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੱਢੋ। {answerInstruction}",
     ),
-    eventWording: pair("पुनःस्थापन के बिना", "ਵਾਪਸ ਨਾ ਰੱਖ ਕੇ"),
+    eventWording: pair("पुनःस्थापन के बिना", "ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ"),
     explanation: SUCCESSIVE_EXPLANATION,
   },
   "Ordered Sequence": {
     stem: pair(
       "एक थैले में {red} लाल और {blue} नीली गेंदें हैं। दो गेंदें बिना पुनःस्थापन के निकाली जाती हैं। पहले लाल और फिर नीली गेंद आने की प्रायिकता ज्ञात करें। {answerInstruction}",
-      "ਇੱਕ ਥੈਲੇ ਵਿੱਚ {red} ਲਾਲ ਅਤੇ {blue} ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਦੋ ਗੇਂਦਾਂ ਵਾਪਸ ਨਾ ਰੱਖ ਕੇ ਕੱਢੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਪਹਿਲਾਂ ਲਾਲ ਅਤੇ ਫਿਰ ਨੀਲੀ ਗੇਂਦ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੱਢੋ। {answerInstruction}",
+      "ਇੱਕ ਥੈਲੇ ਵਿੱਚ {red} ਲਾਲ ਅਤੇ {blue} ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਦੋ ਗੇਂਦਾਂ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਕੱਢੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਪਹਿਲਾਂ ਲਾਲ ਅਤੇ ਫਿਰ ਨੀਲੀ ਗੇਂਦ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੱਢੋ। {answerInstruction}",
     ),
     eventWording: pair("निर्धारित क्रम", "ਨਿਰਧਾਰਤ ਕ੍ਰਮ"),
     explanation: SUCCESSIVE_EXPLANATION,
@@ -130,7 +130,7 @@ const FAMILY_SPECS: Readonly<Record<string, NativeFamilySpec>> = {
   "Same Type Successive": {
     stem: pair(
       "एक थैले में {red} लाल और {blue} नीली गेंदें हैं। दो गेंदें क्रमशः बिना पुनःस्थापन के निकाली जाती हैं। दोनों गेंदों के एक ही रंग की होने की प्रायिकता ज्ञात करें। {answerInstruction}",
-      "ਇੱਕ ਥੈਲੇ ਵਿੱਚ {red} ਲਾਲ ਅਤੇ {blue} ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਦੋ ਗੇਂਦਾਂ ਲਗਾਤਾਰ ਵਾਪਸ ਨਾ ਰੱਖ ਕੇ ਕੱਢੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਦੋਵੇਂ ਗੇਂਦਾਂ ਦੇ ਇੱਕੋ ਰੰਗ ਦੀਆਂ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੱਢੋ। {answerInstruction}",
+      "ਇੱਕ ਥੈਲੇ ਵਿੱਚ {red} ਲਾਲ ਅਤੇ {blue} ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਦੋ ਗੇਂਦਾਂ ਲਗਾਤਾਰ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਕੱਢੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਦੋਵੇਂ ਗੇਂਦਾਂ ਦੇ ਇੱਕੋ ਰੰਗ ਦੀਆਂ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੱਢੋ। {answerInstruction}",
     ),
     eventWording: pair("क्रमिक ड्रॉ में एक ही रंग", "ਲਗਾਤਾਰ ਡਰਾਅ ਵਿੱਚ ਇੱਕੋ ਰੰਗ"),
     explanation: SUCCESSIVE_EXPLANATION,
@@ -138,7 +138,7 @@ const FAMILY_SPECS: Readonly<Record<string, NativeFamilySpec>> = {
   "Different Types Successive": {
     stem: pair(
       "एक थैले में {red} लाल और {blue} नीली गेंदें हैं। दो गेंदें क्रमशः बिना पुनःस्थापन के निकाली जाती हैं। दोनों गेंदों के अलग-अलग रंग की होने की प्रायिकता ज्ञात करें। {answerInstruction}",
-      "ਇੱਕ ਥੈਲੇ ਵਿੱਚ {red} ਲਾਲ ਅਤੇ {blue} ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਦੋ ਗੇਂਦਾਂ ਲਗਾਤਾਰ ਵਾਪਸ ਨਾ ਰੱਖ ਕੇ ਕੱਢੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਦੋਵੇਂ ਗੇਂਦਾਂ ਦੇ ਵੱਖ-ਵੱਖ ਰੰਗ ਦੀਆਂ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੱਢੋ। {answerInstruction}",
+      "ਇੱਕ ਥੈਲੇ ਵਿੱਚ {red} ਲਾਲ ਅਤੇ {blue} ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਦੋ ਗੇਂਦਾਂ ਲਗਾਤਾਰ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਕੱਢੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਦੋਵੇਂ ਗੇਂਦਾਂ ਦੇ ਵੱਖ-ਵੱਖ ਰੰਗ ਦੀਆਂ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੱਢੋ। {answerInstruction}",
     ),
     eventWording: pair("क्रमिक ड्रॉ में अलग रंग", "ਲਗਾਤਾਰ ਡਰਾਅ ਵਿੱਚ ਵੱਖ ਰੰਗ"),
     explanation: SUCCESSIVE_EXPLANATION,
@@ -162,7 +162,7 @@ const FAMILY_SPECS: Readonly<Record<string, NativeFamilySpec>> = {
   "Conditional Card": {
     stem: pair(
       "मानक 52-पत्तों की गड्डी से निकला पत्ता फेस कार्ड होना ज्ञात है। उसके बादशाह होने की प्रायिकता ज्ञात करें। {answerInstruction}",
-      "ਮਿਆਰੀ 52-ਪੱਤਿਆਂ ਦੀ ਗੱਡੀ ਵਿੱਚੋਂ ਨਿਕਲਿਆ ਪੱਤਾ ਫੇਸ ਕਾਰਡ ਹੋਣਾ ਪਤਾ ਹੈ। ਉਸ ਦੇ ਬਾਦਸ਼ਾਹ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੱਢੋ। {answerInstruction}",
+      "52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਤਸਵੀਰ ਵਾਲਾ ਪੱਤਾ ਕੱਢਿਆ ਗਿਆ ਹੈ। ਉਸ ਦੇ ਬਾਦਸ਼ਾਹ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੱਢੋ। {answerInstruction}",
     ),
     eventWording: pair("पत्तों पर सशर्त प्रायिकता", "ਪੱਤਿਆਂ ਉੱਤੇ ਸ਼ਰਤੀ ਸੰਭਾਵਨਾ"),
     explanation: CONDITIONAL_EXPLANATION,
@@ -178,7 +178,7 @@ const FAMILY_SPECS: Readonly<Record<string, NativeFamilySpec>> = {
   "Conditional Urn": {
     stem: pair(
       "एक थैले में {red} लाल और {blue} नीली गेंदें हैं। बिना पुनःस्थापन के पहली निकली गेंद लाल होना ज्ञात है। अगली गेंद के लाल होने की प्रायिकता ज्ञात करें। {answerInstruction}",
-      "ਇੱਕ ਥੈਲੇ ਵਿੱਚ {red} ਲਾਲ ਅਤੇ {blue} ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਵਾਪਸ ਨਾ ਰੱਖ ਕੇ ਪਹਿਲੀ ਕੱਢੀ ਗੇਂਦ ਲਾਲ ਹੋਣਾ ਪਤਾ ਹੈ। ਅਗਲੀ ਗੇਂਦ ਦੇ ਲਾਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੱਢੋ। {answerInstruction}",
+      "ਇੱਕ ਥੈਲੇ ਵਿੱਚ {red} ਲਾਲ ਅਤੇ {blue} ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਪਹਿਲੀ ਕੱਢੀ ਗੇਂਦ ਲਾਲ ਹੋਣਾ ਪਤਾ ਹੈ। ਅਗਲੀ ਗੇਂਦ ਦੇ ਲਾਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੱਢੋ। {answerInstruction}",
     ),
     eventWording: pair("गेंद चयन पर सशर्त प्रायिकता", "ਗੇਂਦ ਚੋਣ ਉੱਤੇ ਸ਼ਰਤੀ ਸੰਭਾਵਨਾ"),
     explanation: CONDITIONAL_EXPLANATION,
@@ -242,7 +242,7 @@ const FAMILY_SPECS: Readonly<Record<string, NativeFamilySpec>> = {
   "Number Formation": {
     stem: pair(
       "{minDigit} से {maxDigit} तक के अंकों से बिना पुनरावृत्ति एक {length}-अंकीय संख्या बनाई जाती है। उस संख्या के सम होने की प्रायिकता ज्ञात करें। {answerInstruction}",
-      "{minDigit} ਤੋਂ {maxDigit} ਤੱਕ ਦੇ ਅੰਕਾਂ ਨਾਲ ਬਿਨਾਂ ਦੁਹਰਾਵੇ ਇੱਕ {length}-ਅੰਕੀ ਸੰਖਿਆ ਬਣਾਈ ਜਾਂਦੀ ਹੈ। ਉਸ ਸੰਖਿਆ ਦੇ ਸਮ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੱਢੋ। {answerInstruction}",
+      "{minDigit} ਤੋਂ {maxDigit} ਤੱਕ ਦੇ ਅੰਕਾਂ ਨਾਲ ਬਿਨਾਂ ਦੁਹਰਾਵੇ ਇੱਕ {length}-ਅੰਕੀ ਸੰਖਿਆ ਬਣਾਈ ਜਾਂਦੀ ਹੈ। ਉਸ ਸੰਖਿਆ ਦੇ ਜਿਸਤ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੱਢੋ। {answerInstruction}",
     ),
     eventWording: pair("संख्या निर्माण", "ਸੰਖਿਆ ਬਣਤਰ"),
     explanation: COUNTING_EXPLANATION,
@@ -274,7 +274,7 @@ const FAMILY_SPECS: Readonly<Record<string, NativeFamilySpec>> = {
   Intersection: {
     stem: pair(
       "{total} समान रूप से संभावित परिणामों में {overlap} परिणाम A और B दोनों में हैं। P(A ∩ B) ज्ञात करें। {answerInstruction}",
-      "{total} ਇੱਕੋ-ਜਿਹੀ ਸੰਭਾਵਨਾ ਵਾਲੇ ਨਤੀਜਿਆਂ ਵਿੱਚ {overlap} ਨਤੀਜੇ A ਅਤੇ B ਦੋਵਾਂ ਵਿੱਚ ਹਨ। P(A ∩ B) ਕੱਢੋ। {answerInstruction}",
+      "{total} ਇੱਕੋ-ਜਿਹੀ ਸੰਭਾਵਨਾ ਵਾਲੇ ਪਰਿਣਾਮਾਂ ਵਿੱਚ {overlap} ਪਰਿਣਾਮ A ਅਤੇ B ਦੋਵਾਂ ਵਿੱਚ ਹਨ। P(A ∩ B) ਕੱਢੋ। {answerInstruction}",
     ),
     eventWording: pair("घटनाओं का प्रतिच्छेद", "ਘਟਨਾਵਾਂ ਦਾ ਪ੍ਰਤੀਛੇਦ"),
     explanation: EVENT_ALGEBRA_EXPLANATION,

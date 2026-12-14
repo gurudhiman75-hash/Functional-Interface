@@ -36,7 +36,7 @@ for (const entry of listProbabilityMl05QlEntries()) {
   }
 }
 
-assert.equal(nativeSurfaceCount, 432);
+assert.equal(nativeSurfaceCount, 452);
 assert(sourceLabelOccurrenceCount > 0, "Runtime sweep did not exercise any source event labels.");
 assert(localizedSurfaceCount > 0, "Runtime sweep did not exercise localized event-label surfaces.");
 

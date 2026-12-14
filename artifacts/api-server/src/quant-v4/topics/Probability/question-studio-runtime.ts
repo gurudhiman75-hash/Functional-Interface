@@ -1,3 +1,6 @@
+import { preferFreshStem } from "./shared/batch-stems";
+import { drawFamily } from "./shared/successive-steps";
+import { seededRandom, shuffleRandom } from "./shared/random";
 import {
   toQuestionStudioPreview,
   type QuantV4Difficulty,
@@ -6,11 +9,13 @@ import {
 } from "../../generation-engine-core";
 import {
   getPrb001ActiveCanonicalProblemIds,
+  listPrb001QuestionEntries,
   runPrb001Pipeline,
   type Prb001CanonicalProblemId,
 } from "./PRB-001";
 import {
   getPrb002ActiveCanonicalProblemIds,
+  listPrb002QuestionEntries,
   runPrb002Pipeline,
   type Prb002CanonicalProblemId,
 } from "./PRB-002";
@@ -130,6 +135,43 @@ function stableOrder<T extends { packageId: string; qlId: string }>(items: reado
     .map((item) => ({ item, score: seedHash(`${seed}:${item.packageId}:${item.qlId}`) }))
     .sort((left, right) => left.score - right.score || left.item.qlId.localeCompare(right.item.qlId))
     .map(({ item }) => item);
+}
+
+// Deal one entry per solution method before repeating a method. Keep all IDs
+// available for explicit requests and exhaust the catalog before cycling.
+const probabilityModes = new Map([...listPrb001QuestionEntries(), ...listPrb002QuestionEntries()].map(e => [e.qlId, e.solveMode]));
+function methodBatchOrder(cpId: string, difficulty: QuantV4Difficulty | undefined, seed: string) {
+  const pool = listProbabilityNativeReviewCatalog().filter(e =>
+    e.cpId === cpId && (!difficulty || e.difficulty === difficulty));
+  const groups = new Map<string, typeof pool>();
+  const random = seededRandom(seed);
+  for (const entry of shuffleRandom(random, pool)) {
+    const sourceMode = probabilityModes.get(entry.qlId)!;
+    // With two colours, a pair containing exactly one red is a mixed pair.
+    const mode = cpId === "PRB-CP-006" ? drawFamily(sourceMode) : cpId === "PRB-CP-005" && [
+      "findSimultaneousDifferentTypeProbability", "findExactCompositionProbability",
+      "findSelectionProbabilityUsingCombination",
+    ].includes(sourceMode) ? "mixedColours" : sourceMode;
+    const group = groups.get(mode) ?? [];
+    group.push(entry);
+    groups.set(mode, group);
+  }
+  const families = shuffleRandom(random, [...groups.values()]);
+  // Keep a direct complement in the opening group when the filter allows it.
+  if (cpId === "PRB-CP-002") {
+    const direct = groups.get("findComplementProbability");
+    if (direct && families.indexOf(direct) >= 3) {
+      families.splice(families.indexOf(direct), 1);
+      families.splice(2, 0, direct);
+    }
+  }
+  const ordered: typeof pool = [];
+  for (let round = 0; ordered.length < pool.length; round++) {
+    for (const group of families) {
+      if (group[round]) ordered.push(group[round]!);
+    }
+  }
+  return ordered;
 }
 
 function isGenericProbabilityChapterRequest(request: ProbabilityStandardQuestionStudioRequest): boolean {
@@ -281,7 +323,7 @@ function toEnglishStandardQuestion(
     automaticStudentPublication: false,
     reviewOnly: !questionBankWritable,
     manualApprovalRequired: true,
-    releaseFreezeStatus: questionBankWritable ? "ENGLISH_MOCK_READY" : "LEARNING_ONLY",
+    releaseFreezeStatus: source.parameters?.reviewStatus === "PENDING_EDITORIAL_REVIEW" ? "PENDING_HUMAN_REVIEW" : questionBankWritable ? "ENGLISH_MOCK_READY" : "LEARNING_ONLY",
   };
 }
 
@@ -376,10 +418,13 @@ function generateEnglishBatch(
   request: ProbabilityStandardQuestionStudioRequest,
   count: number,
   batchSeed: string,
+  used = new Set<string>(),
 ) {
   const difficulty = normalizeDifficulty(request.difficulty);
   const explicitCp = String(request.canonicalProblemId ?? request.cpId ?? "").trim();
   const cpIds = explicitCp ? [resolveCpId(pkg, request)] : [...pkg.cpIds] as ProbabilityCanonicalProblemId[];
+  const challenge = ["PRB-CP-008", "PRB-CP-009"].includes(explicitCp) && request.examProfile === "BANKING_MAINS" && difficulty === "Hard";
+  const order = request.questionLanguageId || !explicitCp || challenge ? [] : methodBatchOrder(explicitCp, difficulty, batchSeed);
   const cpOffset = seedHash(`${batchSeed}:${pkg.packageId}:cp-offset`) % cpIds.length;
   const questions: any[] = [];
   const questionPackages: any[] = [];
@@ -387,16 +432,17 @@ function generateEnglishBatch(
   for (let index = 0; index < count; index += 1) {
     const cpId = cpIds[(cpOffset + index) % cpIds.length]!;
     const seed = `${batchSeed}:${cpId}:${index}`;
-    const source = pkg.run(cpId, {
+    const source = preferFreshStem(used, seed, variantSeed => pkg.run(cpId, {
       difficulty,
-      questionLanguageId: request.questionLanguageId,
+      questionLanguageId: order.length ? order[index % order.length]!.qlId : request.questionLanguageId,
       examProfile: request.examProfile,
-      seed,
-    });
+      seed: variantSeed,
+    }), q => q.stem);
     questionPackages.push(source);
-    questions.push(toEnglishStandardQuestion(pkg, source, { index, count, seed }));
+    questions.push(toEnglishStandardQuestion(pkg, source, { index, count, seed: source.seed ?? seed }));
   }
 
+  const pending = questionPackages.some(q => q.parameters?.reviewStatus === "PENDING_EDITORIAL_REVIEW");
   return {
     generationContext: {
       generationDomain: "quant-v4" as const,
@@ -406,13 +452,13 @@ function generateEnglishBatch(
       timestamp: Date.now(),
       language: "en" as const,
       examProfile: request.examProfile,
-      runtimeMode: "ENGLISH_MOCK_READY" as const,
-      reviewStatus: "APPROVED_EDITORIAL_ENGLISH" as const,
+      runtimeMode: pending ? "REVIEW_ONLY" : "ENGLISH_MOCK_READY",
+      reviewStatus: pending ? "PENDING_EDITORIAL_REVIEW" : "APPROVED_EDITORIAL_ENGLISH",
       publiclyPublishable: false as const,
       automaticStudentPublication: false as const,
       itemPolicyAuthority: "QUESTION_TRACEABILITY" as const,
       maxPerMockPerFamily: 1,
-      freezeStatus: "ENGLISH_MOCK_READY" as const,
+      freezeStatus: pending ? "PENDING_HUMAN_REVIEW" : "ENGLISH_MOCK_READY",
     },
     questionPackages,
     questions,
@@ -425,6 +471,7 @@ function generateNativeBatch(
   language: ProbabilityNativeReviewLanguage,
   count: number,
   batchSeed: string,
+  used = new Set<string>(),
 ) {
   const difficulty = normalizeDifficulty(request.difficulty);
   const requestedCpId = String(request.canonicalProblemId ?? request.cpId ?? "").trim();
@@ -438,7 +485,7 @@ function generateNativeBatch(
       difficulty,
       seed: batchSeed,
       count,
-    });
+    }, used);
     return {
       generationContext: {
         ...result.generationContext,
@@ -461,7 +508,8 @@ function generateNativeBatch(
   if (!eligible.length) {
     throw new Error(`No ${pkg.packageId} native Probability QLs match ${requestedCpId}.`);
   }
-  const ordered = stableOrder(eligible, batchSeed);
+  const order = requestedQlId ? [] : methodBatchOrder(requestedCpId, difficulty, batchSeed);
+  const ordered = order.length ? order : stableOrder(eligible, batchSeed);
   const questions = [];
   for (let index = 0; index < count; index += 1) {
     const entry = ordered[index % ordered.length]!;
@@ -472,7 +520,7 @@ function generateNativeBatch(
       difficulty,
       seed: `${batchSeed}:${entry.qlId}:${Math.floor(index / ordered.length)}`,
       count: 1,
-    });
+    }, used);
     questions.push(toNativeStandardQuestion(result.questions[0]!));
   }
   return {
@@ -522,6 +570,7 @@ export function generateProbabilityStandardQuestionStudioBatch(
       Date.now(),
       Math.random().toString(36).slice(2),
     ].join(":");
+    const used = new Set<string>();
     const packageOffset = seedHash(`${chapterSeed}:package-offset`) % PACKAGES.length;
     const questions: any[] = [];
     const questionPackages: any[] = [];
@@ -531,8 +580,8 @@ export function generateProbabilityStandardQuestionStudioBatch(
       const itemSeed = `${chapterSeed}:${pkg.packageId}:${index}`;
       const itemRequest = { ...request, packageId: pkg.packageId, seed: itemSeed, count: 1 };
       const generated = language === "en"
-        ? generateEnglishBatch(pkg, itemRequest, 1, itemSeed)
-        : generateNativeBatch(pkg, itemRequest, language, 1, itemSeed);
+        ? generateEnglishBatch(pkg, itemRequest, 1, itemSeed, used)
+        : generateNativeBatch(pkg, itemRequest, language, 1, itemSeed, used);
       questions.push(...generated.questions);
       questionPackages.push(...generated.questionPackages);
     }

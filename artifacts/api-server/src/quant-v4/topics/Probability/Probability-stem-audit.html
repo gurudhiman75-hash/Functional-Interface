@@ -1,0 +1,501 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ExamTree · Probability review</title>
+<style>
+*{box-sizing:border-box}body{max-width:960px;padding:28px 22px 64px;margin:auto;background:#f5f7f5;color:#172e36;font:16px/1.6 system-ui,sans-serif}h1,h2,h3,p{margin:0 0 .6em}h1{font:600 clamp(28px,5vw,43px)/1.14 Georgia,serif;letter-spacing:-1px}h2{margin-top:36px;font-size:24px;line-height:1.25}small,b,a{color:#086459}small{font-weight:700;letter-spacing:.07em}a{font-weight:600}header{padding-bottom:15px}label,nav a{display:inline-block;padding:6px 14px;border-radius:6px;background:#e1ebe6;cursor:pointer;margin:0 3px 4px 0;text-decoration:none}nav{float:right}input{position:absolute;opacity:0}input:checked+label{background:#153c42;color:white}input:focus-visible+label{outline:3px solid #c57922}.lang{display:none}#en:checked~main .en,#hi:checked~main .hi,#pa:checked~main .pa{display:block}article{padding:21px 24px;margin:15px 0;background:white;border:1px solid #dce4e0;border-left:4px solid #00826e;border-radius:9px;break-inside:avoid}article.old{border-left-color:#a16e35;background:#fffbf3}article.old small{color:#845722}h3{font-size:18px;font-weight:550;line-height:1.6;margin:10px 0}.opts{display:flex;gap:12px;flex-wrap:wrap;margin:17px 0}.opt{border:1px solid #dce4e0;padding:7px 14px;border-radius:6px;min-width:85px}.opt b{margin-right:12px;font-size:13px;color:#647972}.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.18;font-variant-numeric:tabular-nums}.frac span:first-child{border-bottom:1px solid currentColor}summary{cursor:pointer;font-weight:650;color:#086459;padding:10px 0;border-top:1px solid #e0eae5}details p{margin:10px 0}details p:last-child{background:#ecf6f1;padding:10px}footer{margin-top:30px;font-size:14px;color:#53656a}@media(max-width:600px){nav{float:none;margin-bottom:10px}article{padding:16px}body{padding:18px 12px}.opts{gap:6px}.opt{min-width:60px;padding:6px}}@media print{nav,label,input{display:none}details>div{display:block!important}body{background:white;font-size:12px}h2{break-after:avoid}}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}.opt{min-width:64px;padding:5px 9px}.opts{gap:6px}article{padding:17px;margin:0}body{max-width:1150px}.jump{margin:15px 0}.jump a{display:inline-block;padding:4px 9px}h2 a{float:right;font-size:14px}h2{margin-bottom:10px}@media(max-width:820px){.pair{grid-template-columns:1fr}}@media print{.jump,h2 a{display:none}.pair{break-inside:avoid}}
+.pair>article{min-width:0;overflow-wrap:anywhere}sup,sub{font-size:.73em}details p{line-height:1.75}body{max-width:1210px}
+table{width:100%;border-collapse:collapse;text-align:left;margin:1em 0}th,td{padding:8px;border-bottom:1px solid #cbdad6}td:nth-child(n+2),th:nth-child(n+2){text-align:right}article p{margin-top:10px}summary{cursor:pointer;font-weight:600}details{margin:14px 0}header{max-width:960px}html{scroll-behavior:smooth}
+</style><header id="top"><small>EXAMTREE &nbsp; / &nbsp; PROBABILITY &nbsp; / &nbsp; CP-001 TO CP-009</small>
+<h1>Question stems and repetition</h1>
+<p>All 226 templates were checked using the same review seed before and after editing. The answers stayed the same. Changes cover 37 English stems, 16 Hindi stems and 16 Punjabi stems.</p>
+<table><thead><tr><th>Extra copies within a batch</th><th>Before</th><th>After</th></tr></thead>
+<tbody><tr><td>English</td><td>8</td><td>0</td></tr><tr><td>हिन्दी</td><td>3</td><td>0</td></tr><tr><td>ਪੰਜਾਬੀ</td><td>3</td><td>0</td></tr><tr><th>Total</th><th>14</th><th>0</th></tr></tbody></table>
+<p>We generated five full batches per CP in each language, giving 135 batches and 3,390 questions per run. A batch requested as many questions as the CP has templates. Every extra copy of the same stem within a batch counted once. Repeats across separate batches were allowed.</p>
+<p>All repeats came from CP-008 and CP-009. Those chapters now rotate through solution methods and use each eligible template before starting another round. When wording repeats, the generator tries up to eight other seeds. A fixed question or a small pool can still repeat if the requested count exceeds the available variations.</p>
+<details><summary>Template rotation and repeats across separate batches</summary>
+<p>In full batches, repeated template IDs fell from 88 to zero. In the first English CP-008 batch, the first eight templates were QL-718, 711, 721, 726, 726, 701, 705 and 702. The revised order was QL-705, 723, 708, 720, 726, 722, 701 and 711. Each of those first eight questions uses a different solution method.</p>
+<table><thead><tr><th>Distinct stems across five runs per CP</th><th>Before</th><th>After</th></tr></thead><tbody><tr><td>English</td><td>857</td><td>854</td></tr><tr><td>हिन्दी</td><td>876</td><td>879</td></tr><tr><td>ਪੰਜਾਬੀ</td><td>876</td><td>879</td></tr></tbody></table>
+<p>Each language contributed 1,130 questions. The generator keeps track of stems only within the current batch. A later practice set can repeat earlier questions, especially those with fixed coin or die outcomes.</p></details>
+<p>Start with <a href="#q405">QL-405</a> for two marbles, <a href="#q613">QL-613</a> for the selection group or <a href="#q801">QL-801</a> for shorter wording. See also <a href="#short">24 short stems retained</a>.</p></header>
+<input type="radio" name="language" id="en" checked><label for="en">English</label><input type="radio" name="language" id="hi"><label for="hi">हिन्दी</label><input type="radio" name="language" id="pa"><label for="pa">ਪੰਜਾਬੀ</label><main>
+<div class="jump">Jump to QL <a href="#q009">009</a><a href="#q405">405</a><a href="#q413">413</a><a href="#q421">421</a><a href="#q501">501</a><a href="#q503">503</a><a href="#q508">508</a><a href="#q509">509</a><a href="#q511">511</a><a href="#q516">516</a><a href="#q517">517</a><a href="#q519">519</a><a href="#q524">524</a><a href="#q601">601</a><a href="#q613">613</a><a href="#q619">619</a><a href="#q708">708</a><a href="#q716">716</a><a href="#q724">724</a><a href="#q801">801</a><a href="#q802">802</a><a href="#q803">803</a><a href="#q804">804</a><a href="#q807">807</a><a href="#q808">808</a><a href="#q809">809</a><a href="#q810">810</a><a href="#q811">811</a><a href="#q812">812</a><a href="#q815">815</a><a href="#q816">816</a><a href="#q817">817</a><a href="#q818">818</a><a href="#q819">819</a><a href="#q820">820</a><a href="#q823">823</a><a href="#q824">824</a></div>
+<h2 id="q009"><a href="#top">Back to top ↑</a>CP-001 · QL-009</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>Of all the loan applications a bank received last month, 40 were approved. The probability of choosing an approved application at random from the full set is <span class="frac"><span>10</span><span>11</span></span>. How many applications did the bank receive last month?</p></article><article class="new"><small>AFTER</small><p>A bank approved 40 of the loan applications it received last month. If one application from that month is chosen at random, the probability that it was approved is <span class="frac"><span>10</span><span>11</span></span>. How many applications did the bank receive in all?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<div class="pair"><article class="old"><small>BEFORE</small><p>एक महीने में बैंक को मिले ऋण आवेदनों में से 40 मंजूर हुए। उस महीने मिले सभी आवेदनों में से एक आवेदन यादृच्छिक रूप से चुना जाता है। यदि उसके मंजूर होने की प्रायिकता <span class="frac"><span>10</span><span>11</span></span> है, तो बैंक को उस महीने कुल कितने ऋण आवेदन मिले थे?</p></article><article class="new"><small>AFTER</small><p>एक बैंक ने पिछले महीने मिले ऋण आवेदनों में से 40 मंजूर किए। उस महीने मिले आवेदनों में से बिना देखे चुने गए आवेदन के मंजूर होने की प्रायिकता <span class="frac"><span>10</span><span>11</span></span> है। बैंक को कुल कितने आवेदन मिले थे?</p></article></div>
+</div>
+<div class="lang pa" lang="pa">
+<div class="pair"><article class="old"><small>BEFORE</small><p>ਇੱਕ ਮਹੀਨੇ ਵਿੱਚ ਬੈਂਕ ਨੂੰ ਮਿਲੀਆਂ ਕਰਜ਼ਾ ਅਰਜ਼ੀਆਂ ਵਿੱਚੋਂ 40 ਮਨਜ਼ੂਰ ਹੋਈਆਂ। ਉਸ ਮਹੀਨੇ ਮਿਲੀਆਂ ਸਾਰੀਆਂ ਅਰਜ਼ੀਆਂ ਵਿੱਚੋਂ ਇੱਕ ਅਰਜ਼ੀ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੀ ਜਾਂਦੀ ਹੈ। ਜੇ ਇਸ ਦੇ ਮਨਜ਼ੂਰ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>10</span><span>11</span></span> ਹੈ, ਤਾਂ ਬੈਂਕ ਨੂੰ ਉਸ ਮਹੀਨੇ ਕੁੱਲ ਕਿੰਨੀਆਂ ਕਰਜ਼ਾ ਅਰਜ਼ੀਆਂ ਮਿਲੀਆਂ ਸਨ?</p></article><article class="new"><small>AFTER</small><p>ਇੱਕ ਬੈਂਕ ਨੇ ਪਿਛਲੇ ਮਹੀਨੇ ਮਿਲੀਆਂ ਕਰਜ਼ੇ ਦੀਆਂ ਅਰਜ਼ੀਆਂ ਵਿੱਚੋਂ 40 ਮਨਜ਼ੂਰ ਕੀਤੀਆਂ। ਉਸ ਮਹੀਨੇ ਮਿਲੀਆਂ ਅਰਜ਼ੀਆਂ ਵਿੱਚੋਂ ਬਿਨਾਂ ਦੇਖੇ ਚੁਣੀ ਅਰਜ਼ੀ ਦੇ ਮਨਜ਼ੂਰ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>10</span><span>11</span></span> ਹੈ। ਬੈਂਕ ਨੂੰ ਕੁੱਲ ਕਿੰਨੀਆਂ ਅਰਜ਼ੀਆਂ ਮਿਲੀਆਂ ਸਨ?</p></article></div>
+</div>
+<p><b>Answer</b> &nbsp; 44</p>
+<h2 id="q405"><a href="#top">Back to top ↑</a>CP-005 · QL-405</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>A jar contains 5 red and 9 blue marbles. Two marbles are picked at random without replacement. What is the probability that none of them is red?</p></article><article class="new"><small>AFTER</small><p>A jar contains 5 red and 9 blue marbles. Two marbles are picked at random without replacement. What is the probability that neither marble is red?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<div class="pair"><article class="old"><small>BEFORE</small><p>एक जार में 5 लाल और 9 नीले कंचे हैं। बिना देखे 2 कंचे चुने जाते हैं। चुना हुआ कंचा वापस नहीं रखा जाता। क्या प्रायिकता है कि कोई भी कंचा लाल न हो?</p></article><article class="new"><small>AFTER</small><p>एक जार में 5 लाल और 9 नीले कंचे हैं। बिना देखे 2 कंचे चुने जाते हैं। चुना हुआ कंचा वापस नहीं रखा जाता। क्या प्रायिकता है कि दोनों में से कोई भी कंचा लाल न हो?</p></article></div>
+</div>
+<div class="lang pa" lang="pa">
+<div class="pair"><article class="old"><small>BEFORE</small><p>ਇੱਕ ਜਾਰ ਵਿੱਚ 5 ਲਾਲ ਅਤੇ 9 ਨੀਲੇ ਕੰਚੇ ਹਨ। 2 ਕੰਚੇ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਚੁਣੇ ਜਾਂਦੇ ਹਨ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਕੋਈ ਵੀ ਕੰਚਾ ਲਾਲ ਨਾ ਹੋਵੇ?</p></article><article class="new"><small>AFTER</small><p>ਇੱਕ ਜਾਰ ਵਿੱਚ 5 ਲਾਲ ਅਤੇ 9 ਨੀਲੇ ਕੰਚੇ ਹਨ। 2 ਕੰਚੇ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਚੁਣੇ ਜਾਂਦੇ ਹਨ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਦੋਵਾਂ ਵਿੱਚੋਂ ਕੋਈ ਵੀ ਕੰਚਾ ਲਾਲ ਨਾ ਹੋਵੇ?</p></article></div>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>36</span><span>91</span></span></p>
+<h2 id="q413"><a href="#top">Back to top ↑</a>CP-005 · QL-413</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>A jar contains 4 red and 5 blue marbles. Three marbles are picked at random without replacement. What is the probability that none of them is red?</p></article><article class="new"><small>AFTER</small><p>A jar contains 4 red and 5 blue marbles. Three marbles are picked at random without replacement. What is the probability that none of the three marbles is red?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<div class="pair"><article class="old"><small>BEFORE</small><p>एक जार में 4 लाल और 5 नीले कंचे हैं। बिना देखे 3 कंचे चुने जाते हैं। चुना हुआ कंचा वापस नहीं रखा जाता। क्या प्रायिकता है कि कोई भी कंचा लाल न हो?</p></article><article class="new"><small>AFTER</small><p>एक जार में 4 लाल और 5 नीले कंचे हैं। बिना देखे 3 कंचे चुने जाते हैं। चुना हुआ कंचा वापस नहीं रखा जाता। क्या प्रायिकता है कि तीनों में से कोई भी कंचा लाल न हो?</p></article></div>
+</div>
+<div class="lang pa" lang="pa">
+<div class="pair"><article class="old"><small>BEFORE</small><p>ਇੱਕ ਜਾਰ ਵਿੱਚ 4 ਲਾਲ ਅਤੇ 5 ਨੀਲੇ ਕੰਚੇ ਹਨ। 3 ਕੰਚੇ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਚੁਣੇ ਜਾਂਦੇ ਹਨ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਕੋਈ ਵੀ ਕੰਚਾ ਲਾਲ ਨਾ ਹੋਵੇ?</p></article><article class="new"><small>AFTER</small><p>ਇੱਕ ਜਾਰ ਵਿੱਚ 4 ਲਾਲ ਅਤੇ 5 ਨੀਲੇ ਕੰਚੇ ਹਨ। 3 ਕੰਚੇ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਚੁਣੇ ਜਾਂਦੇ ਹਨ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਤਿੰਨਾਂ ਵਿੱਚੋਂ ਕੋਈ ਵੀ ਕੰਚਾ ਲਾਲ ਨਾ ਹੋਵੇ?</p></article></div>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>5</span><span>42</span></span></p>
+<h2 id="q421"><a href="#top">Back to top ↑</a>CP-005 · QL-421</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>A jar contains 11 red and 4 blue marbles. Two marbles are picked at random without replacement. What is the probability that none of them is red?</p></article><article class="new"><small>AFTER</small><p>A jar contains 11 red and 4 blue marbles. Two marbles are picked at random without replacement. What is the probability that neither marble is red?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<div class="pair"><article class="old"><small>BEFORE</small><p>एक जार में 11 लाल और 4 नीले कंचे हैं। बिना देखे 2 कंचे चुने जाते हैं। चुना हुआ कंचा वापस नहीं रखा जाता। क्या प्रायिकता है कि कोई भी कंचा लाल न हो?</p></article><article class="new"><small>AFTER</small><p>एक जार में 11 लाल और 4 नीले कंचे हैं। बिना देखे 2 कंचे चुने जाते हैं। चुना हुआ कंचा वापस नहीं रखा जाता। क्या प्रायिकता है कि दोनों में से कोई भी कंचा लाल न हो?</p></article></div>
+</div>
+<div class="lang pa" lang="pa">
+<div class="pair"><article class="old"><small>BEFORE</small><p>ਇੱਕ ਜਾਰ ਵਿੱਚ 11 ਲਾਲ ਅਤੇ 4 ਨੀਲੇ ਕੰਚੇ ਹਨ। 2 ਕੰਚੇ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਚੁਣੇ ਜਾਂਦੇ ਹਨ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਕੋਈ ਵੀ ਕੰਚਾ ਲਾਲ ਨਾ ਹੋਵੇ?</p></article><article class="new"><small>AFTER</small><p>ਇੱਕ ਜਾਰ ਵਿੱਚ 11 ਲਾਲ ਅਤੇ 4 ਨੀਲੇ ਕੰਚੇ ਹਨ। 2 ਕੰਚੇ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਚੁਣੇ ਜਾਂਦੇ ਹਨ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਦੋਵਾਂ ਵਿੱਚੋਂ ਕੋਈ ਵੀ ਕੰਚਾ ਲਾਲ ਨਾ ਹੋਵੇ?</p></article></div>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>2</span><span>35</span></span></p>
+<h2 id="q501"><a href="#top">Back to top ↑</a>CP-006 · QL-501</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>A jar contains 5 red and 9 blue marbles. One marble is picked at random and put back in the jar before the second draw. What is the probability that red is drawn both times?</p></article><article class="new"><small>AFTER</small><p>A jar contains 5 red and 9 blue marbles. A marble is drawn at random and put back in the jar. A second marble is then drawn at random. What is the probability that a red marble is drawn both times?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<article class="new"><small>UNCHANGED</small><p>एक जार में 5 लाल और 9 नीले कंचे हैं। बिना देखे एक कंचा चुनते हैं। उसे वापस रखकर फिर से एक कंचा चुनते हैं। क्या प्रायिकता है कि दोनों बार लाल कंचा निकले?</p></article>
+</div>
+<div class="lang pa" lang="pa">
+<article class="new"><small>UNCHANGED</small><p>ਇੱਕ ਜਾਰ ਵਿੱਚ 5 ਲਾਲ ਅਤੇ 9 ਨੀਲੇ ਕੰਚੇ ਹਨ। ਬਿਨਾਂ ਦੇਖੇ ਇੱਕ ਕੰਚਾ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਨੂੰ ਵਾਪਸ ਰੱਖ ਕੇ ਫਿਰ ਇੱਕ ਕੰਚਾ ਚੁਣਦੇ ਹਾਂ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਦੋਵੇਂ ਵਾਰ ਲਾਲ ਕੰਚਾ ਨਿਕਲੇ?</p></article>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>25</span><span>196</span></span></p>
+<h2 id="q503"><a href="#top">Back to top ↑</a>CP-006 · QL-503</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>A pouch contains 5 red and 10 blue stones. One stone is picked at random and put back in the pouch before the second draw. What is the probability that red is drawn both times?</p></article><article class="new"><small>AFTER</small><p>A pouch contains 5 red and 10 blue stones. A stone is drawn at random and put back in the pouch. A second stone is then drawn at random. What is the probability that a red stone is drawn both times?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<article class="new"><small>UNCHANGED</small><p>एक पाउच में 5 लाल और 10 नीले पत्थर हैं। बिना देखे एक पत्थर चुनते हैं। उसे वापस रखकर फिर से एक पत्थर चुनते हैं। क्या प्रायिकता है कि दोनों बार लाल पत्थर निकले?</p></article>
+</div>
+<div class="lang pa" lang="pa">
+<article class="new"><small>UNCHANGED</small><p>ਇੱਕ ਪਾਊਚ ਵਿੱਚ 5 ਲਾਲ ਅਤੇ 10 ਨੀਲੇ ਪੱਥਰ ਹਨ। ਬਿਨਾਂ ਦੇਖੇ ਇੱਕ ਪੱਥਰ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਨੂੰ ਵਾਪਸ ਰੱਖ ਕੇ ਫਿਰ ਇੱਕ ਪੱਥਰ ਚੁਣਦੇ ਹਾਂ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਦੋਵੇਂ ਵਾਰ ਲਾਲ ਪੱਥਰ ਨਿਕਲੇ?</p></article>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>1</span><span>9</span></span></p>
+<h2 id="q508"><a href="#top">Back to top ↑</a>CP-006 · QL-508</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>A bag contains 6 red and 7 blue balls. One ball is picked at random and put back in the bag before the second draw. What is the probability that a red ball is drawn at least once?</p></article><article class="new"><small>AFTER</small><p>A bag contains 6 red and 7 blue balls. A ball is drawn at random and put back in the bag. A second ball is then drawn at random. What is the probability that a red ball is drawn at least once?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<article class="new"><small>UNCHANGED</small><p>एक थैले में 6 लाल और 7 नीली गेंदें हैं। बिना देखे एक गेंद चुनते हैं। उसे वापस रखकर फिर से एक गेंद चुनते हैं। क्या प्रायिकता है कि कम से कम एक बार लाल गेंद निकले?</p></article>
+</div>
+<div class="lang pa" lang="pa">
+<article class="new"><small>UNCHANGED</small><p>ਇੱਕ ਥੈਲੇ ਵਿੱਚ 6 ਲਾਲ ਅਤੇ 7 ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਬਿਨਾਂ ਦੇਖੇ ਇੱਕ ਗੇਂਦ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਨੂੰ ਵਾਪਸ ਰੱਖ ਕੇ ਫਿਰ ਇੱਕ ਗੇਂਦ ਚੁਣਦੇ ਹਾਂ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵਾਰ ਲਾਲ ਗੇਂਦ ਨਿਕਲੇ?</p></article>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>120</span><span>169</span></span></p>
+<h2 id="q509"><a href="#top">Back to top ↑</a>CP-006 · QL-509</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>A jar contains 10 red and 9 blue marbles. Two random draws are made with replacement, one marble at a time. What is the probability that red is drawn both times?</p></article><article class="new"><small>AFTER</small><p>A jar contains 10 red and 9 blue marbles. Two marbles are drawn at random, one at a time, with replacement. What is the probability that a red marble is drawn both times?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<article class="new"><small>UNCHANGED</small><p>एक जार में 10 लाल और 9 नीले कंचे हैं। बिना देखे एक कंचा चुनते हैं। उसे वापस रखकर फिर से एक कंचा चुनते हैं। क्या प्रायिकता है कि दोनों बार लाल कंचा निकले?</p></article>
+</div>
+<div class="lang pa" lang="pa">
+<article class="new"><small>UNCHANGED</small><p>ਇੱਕ ਜਾਰ ਵਿੱਚ 10 ਲਾਲ ਅਤੇ 9 ਨੀਲੇ ਕੰਚੇ ਹਨ। ਬਿਨਾਂ ਦੇਖੇ ਇੱਕ ਕੰਚਾ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਨੂੰ ਵਾਪਸ ਰੱਖ ਕੇ ਫਿਰ ਇੱਕ ਕੰਚਾ ਚੁਣਦੇ ਹਾਂ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਦੋਵੇਂ ਵਾਰ ਲਾਲ ਕੰਚਾ ਨਿਕਲੇ?</p></article>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>100</span><span>361</span></span></p>
+<h2 id="q511"><a href="#top">Back to top ↑</a>CP-006 · QL-511</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>A pouch contains 8 red and 10 blue stones. Two random draws are made with replacement, one stone at a time. What is the probability that red is drawn both times?</p></article><article class="new"><small>AFTER</small><p>A pouch contains 8 red and 10 blue stones. Two stones are drawn at random, one at a time, with replacement. What is the probability that a red stone is drawn both times?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<article class="new"><small>UNCHANGED</small><p>एक पाउच में 8 लाल और 10 नीले पत्थर हैं। बिना देखे एक पत्थर चुनते हैं। उसे वापस रखकर फिर से एक पत्थर चुनते हैं। क्या प्रायिकता है कि दोनों बार लाल पत्थर निकले?</p></article>
+</div>
+<div class="lang pa" lang="pa">
+<article class="new"><small>UNCHANGED</small><p>ਇੱਕ ਪਾਊਚ ਵਿੱਚ 8 ਲਾਲ ਅਤੇ 10 ਨੀਲੇ ਪੱਥਰ ਹਨ। ਬਿਨਾਂ ਦੇਖੇ ਇੱਕ ਪੱਥਰ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਨੂੰ ਵਾਪਸ ਰੱਖ ਕੇ ਫਿਰ ਇੱਕ ਪੱਥਰ ਚੁਣਦੇ ਹਾਂ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਦੋਵੇਂ ਵਾਰ ਲਾਲ ਪੱਥਰ ਨਿਕਲੇ?</p></article>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>16</span><span>81</span></span></p>
+<h2 id="q516"><a href="#top">Back to top ↑</a>CP-006 · QL-516</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>A bag contains 8 red and 13 blue balls. Two random draws are made with replacement, one ball at a time. What is the probability that a red ball is drawn at least once?</p></article><article class="new"><small>AFTER</small><p>A bag contains 8 red and 13 blue balls. Two balls are drawn at random, one at a time, with replacement. What is the probability that a red ball is drawn at least once?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<article class="new"><small>UNCHANGED</small><p>एक थैले में 8 लाल और 13 नीली गेंदें हैं। बिना देखे एक गेंद चुनते हैं। उसे वापस रखकर फिर से एक गेंद चुनते हैं। क्या प्रायिकता है कि कम से कम एक बार लाल गेंद निकले?</p></article>
+</div>
+<div class="lang pa" lang="pa">
+<article class="new"><small>UNCHANGED</small><p>ਇੱਕ ਥੈਲੇ ਵਿੱਚ 8 ਲਾਲ ਅਤੇ 13 ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਬਿਨਾਂ ਦੇਖੇ ਇੱਕ ਗੇਂਦ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਨੂੰ ਵਾਪਸ ਰੱਖ ਕੇ ਫਿਰ ਇੱਕ ਗੇਂਦ ਚੁਣਦੇ ਹਾਂ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵਾਰ ਲਾਲ ਗੇਂਦ ਨਿਕਲੇ?</p></article>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>272</span><span>441</span></span></p>
+<h2 id="q517"><a href="#top">Back to top ↑</a>CP-006 · QL-517</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>A jar contains 12 red and 11 blue marbles. A marble is drawn at random. It is put back and the jar is mixed before the next draw. What is the probability that red is drawn both times?</p></article><article class="new"><small>AFTER</small><p>A jar contains 12 red and 11 blue marbles. Two marbles are picked at random, one at a time. The first marble is put back before the second draw. What is the probability that a red marble is drawn both times?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<article class="new"><small>UNCHANGED</small><p>एक जार में 12 लाल और 11 नीले कंचे हैं। बिना देखे एक कंचा चुनते हैं। उसे वापस रखकर फिर से एक कंचा चुनते हैं। क्या प्रायिकता है कि दोनों बार लाल कंचा निकले?</p></article>
+</div>
+<div class="lang pa" lang="pa">
+<article class="new"><small>UNCHANGED</small><p>ਇੱਕ ਜਾਰ ਵਿੱਚ 12 ਲਾਲ ਅਤੇ 11 ਨੀਲੇ ਕੰਚੇ ਹਨ। ਬਿਨਾਂ ਦੇਖੇ ਇੱਕ ਕੰਚਾ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਨੂੰ ਵਾਪਸ ਰੱਖ ਕੇ ਫਿਰ ਇੱਕ ਕੰਚਾ ਚੁਣਦੇ ਹਾਂ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਦੋਵੇਂ ਵਾਰ ਲਾਲ ਕੰਚਾ ਨਿਕਲੇ?</p></article>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>144</span><span>529</span></span></p>
+<h2 id="q519"><a href="#top">Back to top ↑</a>CP-006 · QL-519</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>A pouch contains 11 red and 6 blue stones. A stone is drawn at random. It is put back and the pouch is mixed before the next draw. What is the probability that red is drawn both times?</p></article><article class="new"><small>AFTER</small><p>A pouch contains 11 red and 6 blue stones. Two stones are picked at random, one at a time. The first stone is put back before the second draw. What is the probability that a red stone is drawn both times?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<article class="new"><small>UNCHANGED</small><p>एक पाउच में 11 लाल और 6 नीले पत्थर हैं। बिना देखे एक पत्थर चुनते हैं। उसे वापस रखकर फिर से एक पत्थर चुनते हैं। क्या प्रायिकता है कि दोनों बार लाल पत्थर निकले?</p></article>
+</div>
+<div class="lang pa" lang="pa">
+<article class="new"><small>UNCHANGED</small><p>ਇੱਕ ਪਾਊਚ ਵਿੱਚ 11 ਲਾਲ ਅਤੇ 6 ਨੀਲੇ ਪੱਥਰ ਹਨ। ਬਿਨਾਂ ਦੇਖੇ ਇੱਕ ਪੱਥਰ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਨੂੰ ਵਾਪਸ ਰੱਖ ਕੇ ਫਿਰ ਇੱਕ ਪੱਥਰ ਚੁਣਦੇ ਹਾਂ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਦੋਵੇਂ ਵਾਰ ਲਾਲ ਪੱਥਰ ਨਿਕਲੇ?</p></article>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>121</span><span>289</span></span></p>
+<h2 id="q524"><a href="#top">Back to top ↑</a>CP-006 · QL-524</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>A bag contains 13 red and 7 blue balls. A ball is drawn at random. It is put back and the bag is mixed before the next draw. What is the probability that a red ball is drawn at least once?</p></article><article class="new"><small>AFTER</small><p>A bag contains 13 red and 7 blue balls. Two balls are picked at random, one at a time. The first ball is put back before the second draw. What is the probability that a red ball is drawn at least once?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<article class="new"><small>UNCHANGED</small><p>एक थैले में 13 लाल और 7 नीली गेंदें हैं। बिना देखे एक गेंद चुनते हैं। उसे वापस रखकर फिर से एक गेंद चुनते हैं। क्या प्रायिकता है कि कम से कम एक बार लाल गेंद निकले?</p></article>
+</div>
+<div class="lang pa" lang="pa">
+<article class="new"><small>UNCHANGED</small><p>ਇੱਕ ਥੈਲੇ ਵਿੱਚ 13 ਲਾਲ ਅਤੇ 7 ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਬਿਨਾਂ ਦੇਖੇ ਇੱਕ ਗੇਂਦ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਨੂੰ ਵਾਪਸ ਰੱਖ ਕੇ ਫਿਰ ਇੱਕ ਗੇਂਦ ਚੁਣਦੇ ਹਾਂ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵਾਰ ਲਾਲ ਗੇਂਦ ਨਿਕਲੇ?</p></article>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>351</span><span>400</span></span></p>
+<h2 id="q601"><a href="#top">Back to top ↑</a>CP-007 · QL-601</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>Of the 10 students who passed Mathematics, 3 also passed English. One student who passed Mathematics is chosen at random. What is the probability that they also passed English?</p></article><article class="new"><small>AFTER</small><p>Of the 10 students who passed Mathematics, 3 also passed English. One of the 10 students is chosen at random. What is the probability that this student also passed English?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<div class="pair"><article class="old"><small>BEFORE</small><p>गणित में पास होने वालों की संख्या 10 है। इनमें से 3 अंग्रेज़ी में भी पास हुए। गणित में पास हुए विद्यार्थियों में से एक को बिना देखे चुनते हैं। उसके अंग्रेज़ी में भी पास होने की प्रायिकता क्या है?</p></article><article class="new"><small>AFTER</small><p>गणित में पास हुए 10 विद्यार्थियों में से 3 अंग्रेज़ी में भी पास हुए। इन 10 में से एक को बिना देखे चुनते हैं। उसके अंग्रेज़ी में भी पास होने की प्रायिकता क्या है?</p></article></div>
+</div>
+<div class="lang pa" lang="pa">
+<div class="pair"><article class="old"><small>BEFORE</small><p>ਗਣਿਤ ਵਿੱਚੋਂ ਪਾਸ ਹੋਣ ਵਾਲਿਆਂ ਦੀ ਗਿਣਤੀ 10 ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ 3 ਅੰਗਰੇਜ਼ੀ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਏ। ਗਣਿਤ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ ਇੱਕ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p></article><article class="new"><small>AFTER</small><p>ਗਣਿਤ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ 10 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ 3 ਅੰਗਰੇਜ਼ੀ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਏ। ਇਨ੍ਹਾਂ 10 ਵਿੱਚੋਂ ਇੱਕ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p></article></div>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>3</span><span>10</span></span></p>
+<h2 id="q613"><a href="#top">Back to top ↑</a>CP-007 · QL-613</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>23 Candidates passed Section A and 19 of them passed Section B as well. One candidate who passed Section A is chosen at random. What is the probability that they also passed Section B?</p></article><article class="new"><small>AFTER</small><p>Of the 23 candidates who passed Section A, 19 also passed Section B. One of the 23 candidates is chosen at random. What is the probability that this candidate also passed Section B?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<div class="pair"><article class="old"><small>BEFORE</small><p>खंड क में पास होने वालों की संख्या 23 है। इनमें से 19 खंड ख में भी पास हुए। खंड क में पास हुए अभ्यर्थियों में से एक को बिना देखे चुनते हैं। उसके खंड ख में भी पास होने की प्रायिकता क्या है?</p></article><article class="new"><small>AFTER</small><p>खंड क में पास हुए 23 अभ्यर्थियों में से 19 खंड ख में भी पास हुए। इन 23 में से एक को बिना देखे चुनते हैं। उसके खंड ख में भी पास होने की प्रायिकता क्या है?</p></article></div>
+</div>
+<div class="lang pa" lang="pa">
+<div class="pair"><article class="old"><small>BEFORE</small><p>ਭਾਗ ਪਹਿਲਾ ਵਿੱਚੋਂ ਪਾਸ ਹੋਣ ਵਾਲਿਆਂ ਦੀ ਗਿਣਤੀ 23 ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ 19 ਭਾਗ ਦੂਜਾ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਏ। ਭਾਗ ਪਹਿਲਾ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ ਇੱਕ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਭਾਗ ਦੂਜਾ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p></article><article class="new"><small>AFTER</small><p>ਭਾਗ ਪਹਿਲਾ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ 23 ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ 19 ਭਾਗ ਦੂਜਾ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਏ। ਇਨ੍ਹਾਂ 23 ਵਿੱਚੋਂ ਇੱਕ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਭਾਗ ਦੂਜਾ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p></article></div>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>19</span><span>23</span></span></p>
+<h2 id="q619"><a href="#top">Back to top ↑</a>CP-007 · QL-619</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>A teacher lists the 8 students who passed Quantitative Aptitude. The list includes 6 who also passed Reasoning. One student who passed Quantitative Aptitude is chosen at random. What is the probability that they also passed Reasoning?</p></article><article class="new"><small>AFTER</small><p>Of the 8 students who passed Quantitative Aptitude, 6 also passed Reasoning. One of the 8 students is chosen at random. What is the probability that this student also passed Reasoning?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<div class="pair"><article class="old"><small>BEFORE</small><p>गणितीय योग्यता में पास होने वालों की संख्या 8 है। इनमें से 6 तर्कशक्ति में भी पास हुए। गणितीय योग्यता में पास हुए विद्यार्थियों में से एक को बिना देखे चुनते हैं। उसके तर्कशक्ति में भी पास होने की प्रायिकता क्या है?</p></article><article class="new"><small>AFTER</small><p>गणितीय योग्यता में पास हुए 8 विद्यार्थियों में से 6 तर्कशक्ति में भी पास हुए। इन 8 में से एक को बिना देखे चुनते हैं। उसके तर्कशक्ति में भी पास होने की प्रायिकता क्या है?</p></article></div>
+</div>
+<div class="lang pa" lang="pa">
+<div class="pair"><article class="old"><small>BEFORE</small><p>ਗਣਿਤਕ ਯੋਗਤਾ ਵਿੱਚੋਂ ਪਾਸ ਹੋਣ ਵਾਲਿਆਂ ਦੀ ਗਿਣਤੀ 8 ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ 6 ਤਰਕ ਸ਼ਕਤੀ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਏ। ਗਣਿਤਕ ਯੋਗਤਾ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ ਇੱਕ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਤਰਕ ਸ਼ਕਤੀ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p></article><article class="new"><small>AFTER</small><p>ਗਣਿਤਕ ਯੋਗਤਾ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ 8 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ 6 ਤਰਕ ਸ਼ਕਤੀ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਏ। ਇਨ੍ਹਾਂ 8 ਵਿੱਚੋਂ ਇੱਕ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਤਰਕ ਸ਼ਕਤੀ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p></article></div>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>3</span><span>4</span></span></p>
+<h2 id="q708"><a href="#top">Back to top ↑</a>CP-008 · QL-708</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>A committee of 4 is chosen at random from 7 men and 7 women. The probability that the committee includes exactly 1 woman is <span class="frac"><span>35</span><span>143</span></span>. How many committees include exactly 1 woman?</p></article><article class="new"><small>AFTER</small><p>A committee of 4 is chosen at random from 7 men and 7 women. The probability that the committee includes exactly 1 woman is <span class="frac"><span>35</span><span>143</span></span>. How many different committees meet this requirement?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<div class="pair"><article class="old"><small>BEFORE</small><p>7 पुरुषों और 7 महिलाओं में से 4 सदस्यों की एक समिति यादृच्छिक रूप से चुनी जाती है। समिति में ठीक 1 महिला होने की प्रायिकता <span class="frac"><span>35</span><span>143</span></span> है। ठीक 1 महिला वाली कितनी समितियाँ बन सकती हैं?</p></article><article class="new"><small>AFTER</small><p>7 पुरुषों और 7 महिलाओं में से 4 सदस्यों की एक समिति यादृच्छिक रूप से चुनी जाती है। समिति में ठीक 1 महिला होने की प्रायिकता <span class="frac"><span>35</span><span>143</span></span> है। ऐसी कितनी अलग-अलग समितियाँ बन सकती हैं?</p></article></div>
+</div>
+<div class="lang pa" lang="pa">
+<div class="pair"><article class="old"><small>BEFORE</small><p>7 ਆਦਮੀਆਂ ਅਤੇ 7 ਔਰਤਾਂ ਵਿੱਚੋਂ 4 ਮੈਂਬਰਾਂ ਦੀ ਇੱਕ ਕਮੇਟੀ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੀ ਜਾਂਦੀ ਹੈ। ਕਮੇਟੀ ਵਿੱਚ ਠੀਕ 1 ਔਰਤ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>35</span><span>143</span></span> ਹੈ। ਠੀਕ 1 ਔਰਤ ਵਾਲੀਆਂ ਕਿੰਨੀਆਂ ਕਮੇਟੀਆਂ ਬਣ ਸਕਦੀਆਂ ਹਨ?</p></article><article class="new"><small>AFTER</small><p>7 ਆਦਮੀਆਂ ਅਤੇ 7 ਔਰਤਾਂ ਵਿੱਚੋਂ 4 ਮੈਂਬਰਾਂ ਦੀ ਇੱਕ ਕਮੇਟੀ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੀ ਜਾਂਦੀ ਹੈ। ਕਮੇਟੀ ਵਿੱਚ ਠੀਕ 1 ਔਰਤ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>35</span><span>143</span></span> ਹੈ। ਅਜਿਹੀਆਂ ਕਿੰਨੀਆਂ ਵੱਖ-ਵੱਖ ਕਮੇਟੀਆਂ ਬਣ ਸਕਦੀਆਂ ਹਨ?</p></article></div>
+</div>
+<p><b>Answer</b> &nbsp; 245</p>
+<h2 id="q716"><a href="#top">Back to top ↑</a>CP-008 · QL-716</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>A club of 10 men and 9 women selects a committee of 4 at random. The probability that the committee includes exactly 1 woman is <span class="frac"><span>90</span><span>323</span></span>. How many committees include exactly 1 woman?</p></article><article class="new"><small>AFTER</small><p>A club of 10 men and 9 women selects a committee of 4 at random. The probability that the committee includes exactly 1 woman is <span class="frac"><span>90</span><span>323</span></span>. How many different committees meet this requirement?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<div class="pair"><article class="old"><small>BEFORE</small><p>10 पुरुषों और 9 महिलाओं में से 4 सदस्यों की एक समिति यादृच्छिक रूप से चुनी जाती है। समिति में ठीक 1 महिला होने की प्रायिकता <span class="frac"><span>90</span><span>323</span></span> है। ठीक 1 महिला वाली कितनी समितियाँ बन सकती हैं?</p></article><article class="new"><small>AFTER</small><p>10 पुरुषों और 9 महिलाओं में से 4 सदस्यों की एक समिति यादृच्छिक रूप से चुनी जाती है। समिति में ठीक 1 महिला होने की प्रायिकता <span class="frac"><span>90</span><span>323</span></span> है। ऐसी कितनी अलग-अलग समितियाँ बन सकती हैं?</p></article></div>
+</div>
+<div class="lang pa" lang="pa">
+<div class="pair"><article class="old"><small>BEFORE</small><p>10 ਆਦਮੀਆਂ ਅਤੇ 9 ਔਰਤਾਂ ਵਿੱਚੋਂ 4 ਮੈਂਬਰਾਂ ਦੀ ਇੱਕ ਕਮੇਟੀ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੀ ਜਾਂਦੀ ਹੈ। ਕਮੇਟੀ ਵਿੱਚ ਠੀਕ 1 ਔਰਤ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>90</span><span>323</span></span> ਹੈ। ਠੀਕ 1 ਔਰਤ ਵਾਲੀਆਂ ਕਿੰਨੀਆਂ ਕਮੇਟੀਆਂ ਬਣ ਸਕਦੀਆਂ ਹਨ?</p></article><article class="new"><small>AFTER</small><p>10 ਆਦਮੀਆਂ ਅਤੇ 9 ਔਰਤਾਂ ਵਿੱਚੋਂ 4 ਮੈਂਬਰਾਂ ਦੀ ਇੱਕ ਕਮੇਟੀ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੀ ਜਾਂਦੀ ਹੈ। ਕਮੇਟੀ ਵਿੱਚ ਠੀਕ 1 ਔਰਤ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>90</span><span>323</span></span> ਹੈ। ਅਜਿਹੀਆਂ ਕਿੰਨੀਆਂ ਵੱਖ-ਵੱਖ ਕਮੇਟੀਆਂ ਬਣ ਸਕਦੀਆਂ ਹਨ?</p></article></div>
+</div>
+<p><b>Answer</b> &nbsp; 1080</p>
+<h2 id="q724"><a href="#top">Back to top ↑</a>CP-008 · QL-724</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>A group has 13 men and 9 women. A committee of 4 is chosen at random from this group. The probability that the committee includes exactly 1 woman is <span class="frac"><span>234</span><span>665</span></span>. How many committees include exactly 1 woman?</p></article><article class="new"><small>AFTER</small><p>A group has 13 men and 9 women. A committee of 4 is chosen at random from this group. The probability that the committee includes exactly 1 woman is <span class="frac"><span>234</span><span>665</span></span>. How many different committees meet this requirement?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<div class="pair"><article class="old"><small>BEFORE</small><p>13 पुरुषों और 9 महिलाओं में से 4 सदस्यों की एक समिति यादृच्छिक रूप से चुनी जाती है। समिति में ठीक 1 महिला होने की प्रायिकता <span class="frac"><span>234</span><span>665</span></span> है। ठीक 1 महिला वाली कितनी समितियाँ बन सकती हैं?</p></article><article class="new"><small>AFTER</small><p>13 पुरुषों और 9 महिलाओं में से 4 सदस्यों की एक समिति यादृच्छिक रूप से चुनी जाती है। समिति में ठीक 1 महिला होने की प्रायिकता <span class="frac"><span>234</span><span>665</span></span> है। ऐसी कितनी अलग-अलग समितियाँ बन सकती हैं?</p></article></div>
+</div>
+<div class="lang pa" lang="pa">
+<div class="pair"><article class="old"><small>BEFORE</small><p>13 ਆਦਮੀਆਂ ਅਤੇ 9 ਔਰਤਾਂ ਵਿੱਚੋਂ 4 ਮੈਂਬਰਾਂ ਦੀ ਇੱਕ ਕਮੇਟੀ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੀ ਜਾਂਦੀ ਹੈ। ਕਮੇਟੀ ਵਿੱਚ ਠੀਕ 1 ਔਰਤ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>234</span><span>665</span></span> ਹੈ। ਠੀਕ 1 ਔਰਤ ਵਾਲੀਆਂ ਕਿੰਨੀਆਂ ਕਮੇਟੀਆਂ ਬਣ ਸਕਦੀਆਂ ਹਨ?</p></article><article class="new"><small>AFTER</small><p>13 ਆਦਮੀਆਂ ਅਤੇ 9 ਔਰਤਾਂ ਵਿੱਚੋਂ 4 ਮੈਂਬਰਾਂ ਦੀ ਇੱਕ ਕਮੇਟੀ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੀ ਜਾਂਦੀ ਹੈ। ਕਮੇਟੀ ਵਿੱਚ ਠੀਕ 1 ਔਰਤ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>234</span><span>665</span></span> ਹੈ। ਅਜਿਹੀਆਂ ਕਿੰਨੀਆਂ ਵੱਖ-ਵੱਖ ਕਮੇਟੀਆਂ ਬਣ ਸਕਦੀਆਂ ਹਨ?</p></article></div>
+</div>
+<p><b>Answer</b> &nbsp; 2574</p>
+<h2 id="q801"><a href="#top">Back to top ↑</a>CP-009 · QL-801</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>Of 71 students, 29 passed Mathematics, 21 passed English and 9 passed both subjects. One student is chosen at random. What is the probability that this student passed at least one of the two subjects?</p></article><article class="new"><small>AFTER</small><p>Of 71 students, 29 passed Mathematics, 21 passed English and 9 passed both subjects. What is the probability that a randomly chosen student passed at least one of the two subjects?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<div class="pair"><article class="old"><small>BEFORE</small><p>71 विद्यार्थियों में से 29 गणित में पास हुए, 21 अंग्रेज़ी में पास हुए और 9 दोनों विषय में पास हुए। एक विद्यार्थी को बिना देखे चुनते हैं। उसके कम से कम एक में पास होने की प्रायिकता क्या है?</p></article><article class="new"><small>AFTER</small><p>71 विद्यार्थियों में से 29 गणित में पास हुए, 21 अंग्रेज़ी में पास हुए और 9 दोनों में पास हुए। एक विद्यार्थी को बिना देखे चुनते हैं। उसके कम से कम एक में पास होने की प्रायिकता क्या है?</p></article></div>
+</div>
+<div class="lang pa" lang="pa">
+<div class="pair"><article class="old"><small>BEFORE</small><p>71 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ 29 ਗਣਿਤ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ, 21 ਅੰਗਰੇਜ਼ੀ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਅਤੇ 9 ਦੋਵੇਂ ਵਿਸ਼ੇ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ। ਇੱਕ ਵਿਦਿਆਰਥੀ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵਿਸ਼ਾ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p></article><article class="new"><small>AFTER</small><p>71 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ 29 ਗਣਿਤ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ, 21 ਅੰਗਰੇਜ਼ੀ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਅਤੇ 9 ਦੋਵੇਂ ਵਿਸ਼ੇ ਪਾਸ ਕਰ ਗਏ। ਇੱਕ ਵਿਦਿਆਰਥੀ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵਿਸ਼ਾ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p></article></div>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>41</span><span>71</span></span></p>
+<h2 id="q802"><a href="#top">Back to top ↑</a>CP-009 · QL-802</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>Of 67 students, 10 passed Mathematics and English. One student is chosen at random. What is the probability that this student passed both subjects?</p></article><article class="new"><small>AFTER</small><p>Of 67 students, 10 passed Mathematics and English. What is the probability that a randomly chosen student passed both subjects?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<article class="new"><small>UNCHANGED</small><p>67 विद्यार्थियों में से 10 गणित और अंग्रेज़ी में पास हुए। एक विद्यार्थी को बिना देखे चुनते हैं। उसके दोनों में पास होने की प्रायिकता क्या है?</p></article>
+</div>
+<div class="lang pa" lang="pa">
+<article class="new"><small>UNCHANGED</small><p>67 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ 10 ਗਣਿਤ ਅਤੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ। ਇੱਕ ਵਿਦਿਆਰਥੀ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਦੋਵੇਂ ਵਿਸ਼ੇ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p></article>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>10</span><span>67</span></span></p>
+<h2 id="q803"><a href="#top">Back to top ↑</a>CP-009 · QL-803</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>Of 67 students, 28 passed Mathematics, 24 passed English and 9 passed both subjects. One student is chosen at random. What is the probability that this student passed exactly one of the two subjects?</p></article><article class="new"><small>AFTER</small><p>Of 67 students, 28 passed Mathematics, 24 passed English and 9 passed both subjects. What is the probability that a randomly chosen student passed exactly one of the two subjects?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<div class="pair"><article class="old"><small>BEFORE</small><p>67 विद्यार्थियों में से 28 गणित में पास हुए, 24 अंग्रेज़ी में पास हुए और 9 दोनों विषय में पास हुए। एक विद्यार्थी को बिना देखे चुनते हैं। उसके केवल एक में पास होने की प्रायिकता क्या है?</p></article><article class="new"><small>AFTER</small><p>67 विद्यार्थियों में से 28 गणित में पास हुए, 24 अंग्रेज़ी में पास हुए और 9 दोनों में पास हुए। एक विद्यार्थी को बिना देखे चुनते हैं। उसके केवल एक में पास होने की प्रायिकता क्या है?</p></article></div>
+</div>
+<div class="lang pa" lang="pa">
+<div class="pair"><article class="old"><small>BEFORE</small><p>67 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ 28 ਗਣਿਤ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ, 24 ਅੰਗਰੇਜ਼ੀ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਅਤੇ 9 ਦੋਵੇਂ ਵਿਸ਼ੇ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ। ਇੱਕ ਵਿਦਿਆਰਥੀ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਸਿਰਫ਼ ਇੱਕ ਵਿਸ਼ਾ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p></article><article class="new"><small>AFTER</small><p>67 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ 28 ਗਣਿਤ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ, 24 ਅੰਗਰੇਜ਼ੀ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਅਤੇ 9 ਦੋਵੇਂ ਵਿਸ਼ੇ ਪਾਸ ਕਰ ਗਏ। ਇੱਕ ਵਿਦਿਆਰਥੀ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਸਿਰਫ਼ ਇੱਕ ਵਿਸ਼ਾ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p></article></div>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>34</span><span>67</span></span></p>
+<h2 id="q804"><a href="#top">Back to top ↑</a>CP-009 · QL-804</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>Of 74 students, 31 passed Mathematics, 29 passed English and 11 passed both subjects. One student is chosen at random. What is the probability that this student passed neither subject?</p></article><article class="new"><small>AFTER</small><p>Of 74 students, 31 passed Mathematics, 29 passed English and 11 passed both subjects. What is the probability that a randomly chosen student passed neither subject?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<div class="pair"><article class="old"><small>BEFORE</small><p>74 विद्यार्थियों में से 31 गणित में पास हुए, 29 अंग्रेज़ी में पास हुए और 11 दोनों विषय में पास हुए। एक विद्यार्थी को बिना देखे चुनते हैं। उसके दोनों में से किसी में भी पास न होने की प्रायिकता क्या है?</p></article><article class="new"><small>AFTER</small><p>74 विद्यार्थियों में से 31 गणित में पास हुए, 29 अंग्रेज़ी में पास हुए और 11 दोनों में पास हुए। एक विद्यार्थी को बिना देखे चुनते हैं। उसके दोनों में से किसी में भी पास न होने की प्रायिकता क्या है?</p></article></div>
+</div>
+<div class="lang pa" lang="pa">
+<div class="pair"><article class="old"><small>BEFORE</small><p>74 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ 31 ਗਣਿਤ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ, 29 ਅੰਗਰੇਜ਼ੀ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਅਤੇ 11 ਦੋਵੇਂ ਵਿਸ਼ੇ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ। ਇੱਕ ਵਿਦਿਆਰਥੀ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਦੋਵਾਂ ਵਿੱਚੋਂ ਕੋਈ ਵੀ ਪਾਸ ਨਾ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p></article><article class="new"><small>AFTER</small><p>74 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ 31 ਗਣਿਤ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ, 29 ਅੰਗਰੇਜ਼ੀ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਅਤੇ 11 ਦੋਵੇਂ ਵਿਸ਼ੇ ਪਾਸ ਕਰ ਗਏ। ਇੱਕ ਵਿਦਿਆਰਥੀ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਦੋਵਾਂ ਵਿੱਚੋਂ ਕੋਈ ਵੀ ਪਾਸ ਨਾ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p></article></div>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>25</span><span>74</span></span></p>
+<h2 id="q807"><a href="#top">Back to top ↑</a>CP-009 · QL-807</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>Of 68 students, 25 passed Mathematics and 23 passed English. In all, 41 passed at least one of the two subjects. One student is chosen at random. What is the probability that this student passed both subjects?</p></article><article class="new"><small>AFTER</small><p>Of 68 students, 25 passed Mathematics and 23 passed English. In all, 41 passed at least one of the two subjects. What is the probability that a randomly chosen student passed both subjects?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<article class="new"><small>UNCHANGED</small><p>68 विद्यार्थियों में से 25 गणित में पास हुए और 23 अंग्रेज़ी में पास हुए। कुल 41 कम से कम एक में पास हुए। एक विद्यार्थी को बिना देखे चुनते हैं। उसके दोनों में पास होने की प्रायिकता क्या है?</p></article>
+</div>
+<div class="lang pa" lang="pa">
+<article class="new"><small>UNCHANGED</small><p>68 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ 25 ਗਣਿਤ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਅਤੇ 23 ਅੰਗਰੇਜ਼ੀ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ। ਕੁੱਲ 41 ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ। ਇੱਕ ਵਿਦਿਆਰਥੀ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਦੋਵੇਂ ਵਿਸ਼ੇ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p></article>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>7</span><span>68</span></span></p>
+<h2 id="q808"><a href="#top">Back to top ↑</a>CP-009 · QL-808</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>A group of 66 candidates took tests in Quantitative Aptitude and Reasoning. Of these, 20 passed neither section and 8 passed both. One candidate is chosen at random. What is the probability that this candidate passed exactly one of the two sections?</p></article><article class="new"><small>AFTER</small><p>A group of 66 candidates took tests in Quantitative Aptitude and Reasoning. Of these, 20 passed neither section and 8 passed both. What is the probability that a randomly chosen candidate passed exactly one of the two sections?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<article class="new"><small>UNCHANGED</small><p>66 अभ्यर्थियों ने गणितीय योग्यता और तर्कशक्ति की परीक्षा दी। इनमें से 20 किसी भी खंड में पास नहीं हुए और 8 दोनों में पास हुए। एक अभ्यर्थी को बिना देखे चुनते हैं। उसके केवल एक में पास होने की प्रायिकता क्या है?</p></article>
+</div>
+<div class="lang pa" lang="pa">
+<article class="new"><small>UNCHANGED</small><p>66 ਉਮੀਦਵਾਰਾਂ ਨੇ ਗਣਿਤਕ ਯੋਗਤਾ ਅਤੇ ਤਰਕ ਸ਼ਕਤੀ ਦੀ ਪ੍ਰੀਖਿਆ ਦਿੱਤੀ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ 20 ਕੋਈ ਵੀ ਭਾਗ ਪਾਸ ਨਹੀਂ ਕਰ ਸਕੇ ਅਤੇ 8 ਦੋਵੇਂ ਭਾਗ ਪਾਸ ਕਰ ਗਏ। ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਸਿਰਫ਼ ਇੱਕ ਭਾਗ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p></article>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>19</span><span>33</span></span></p>
+<h2 id="q809"><a href="#top">Back to top ↑</a>CP-009 · QL-809</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>Of 81 candidates, 32 passed Quantitative Aptitude, 26 passed Reasoning and 12 passed both sections. One candidate is chosen at random. What is the probability that this candidate passed at least one of the two sections?</p></article><article class="new"><small>AFTER</small><p>Of 81 candidates, 32 passed Quantitative Aptitude, 26 passed Reasoning and 12 passed both sections. What is the probability that a randomly chosen candidate passed at least one of the two sections?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<div class="pair"><article class="old"><small>BEFORE</small><p>81 अभ्यर्थियों में से 32 गणितीय योग्यता में पास हुए, 26 तर्कशक्ति में पास हुए और 12 दोनों खंड में पास हुए। एक अभ्यर्थी को बिना देखे चुनते हैं। उसके कम से कम एक में पास होने की प्रायिकता क्या है?</p></article><article class="new"><small>AFTER</small><p>81 अभ्यर्थियों में से 32 गणितीय योग्यता में पास हुए, 26 तर्कशक्ति में पास हुए और 12 दोनों में पास हुए। एक अभ्यर्थी को बिना देखे चुनते हैं। उसके कम से कम एक में पास होने की प्रायिकता क्या है?</p></article></div>
+</div>
+<div class="lang pa" lang="pa">
+<div class="pair"><article class="old"><small>BEFORE</small><p>81 ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ 32 ਗਣਿਤਕ ਯੋਗਤਾ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ, 26 ਤਰਕ ਸ਼ਕਤੀ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਅਤੇ 12 ਦੋਵੇਂ ਭਾਗ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ। ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਭਾਗ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p></article><article class="new"><small>AFTER</small><p>81 ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ 32 ਗਣਿਤਕ ਯੋਗਤਾ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ, 26 ਤਰਕ ਸ਼ਕਤੀ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਅਤੇ 12 ਦੋਵੇਂ ਭਾਗ ਪਾਸ ਕਰ ਗਏ। ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਭਾਗ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p></article></div>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>46</span><span>81</span></span></p>
+<h2 id="q810"><a href="#top">Back to top ↑</a>CP-009 · QL-810</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>Of 84 candidates, 12 passed Quantitative Aptitude and Reasoning. One candidate is chosen at random. What is the probability that this candidate passed both sections?</p></article><article class="new"><small>AFTER</small><p>Of 84 candidates, 12 passed Quantitative Aptitude and Reasoning. What is the probability that a randomly chosen candidate passed both sections?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<article class="new"><small>UNCHANGED</small><p>84 अभ्यर्थियों में से 12 गणितीय योग्यता और तर्कशक्ति में पास हुए। एक अभ्यर्थी को बिना देखे चुनते हैं। उसके दोनों में पास होने की प्रायिकता क्या है?</p></article>
+</div>
+<div class="lang pa" lang="pa">
+<article class="new"><small>UNCHANGED</small><p>84 ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ 12 ਗਣਿਤਕ ਯੋਗਤਾ ਅਤੇ ਤਰਕ ਸ਼ਕਤੀ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ। ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਦੋਵੇਂ ਭਾਗ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p></article>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>1</span><span>7</span></span></p>
+<h2 id="q811"><a href="#top">Back to top ↑</a>CP-009 · QL-811</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>Of 87 candidates, 33 passed Quantitative Aptitude, 30 passed Reasoning and 11 passed both sections. One candidate is chosen at random. What is the probability that this candidate passed exactly one of the two sections?</p></article><article class="new"><small>AFTER</small><p>Of 87 candidates, 33 passed Quantitative Aptitude, 30 passed Reasoning and 11 passed both sections. What is the probability that a randomly chosen candidate passed exactly one of the two sections?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<div class="pair"><article class="old"><small>BEFORE</small><p>87 अभ्यर्थियों में से 33 गणितीय योग्यता में पास हुए, 30 तर्कशक्ति में पास हुए और 11 दोनों खंड में पास हुए। एक अभ्यर्थी को बिना देखे चुनते हैं। उसके केवल एक में पास होने की प्रायिकता क्या है?</p></article><article class="new"><small>AFTER</small><p>87 अभ्यर्थियों में से 33 गणितीय योग्यता में पास हुए, 30 तर्कशक्ति में पास हुए और 11 दोनों में पास हुए। एक अभ्यर्थी को बिना देखे चुनते हैं। उसके केवल एक में पास होने की प्रायिकता क्या है?</p></article></div>
+</div>
+<div class="lang pa" lang="pa">
+<div class="pair"><article class="old"><small>BEFORE</small><p>87 ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ 33 ਗਣਿਤਕ ਯੋਗਤਾ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ, 30 ਤਰਕ ਸ਼ਕਤੀ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਅਤੇ 11 ਦੋਵੇਂ ਭਾਗ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ। ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਸਿਰਫ਼ ਇੱਕ ਭਾਗ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p></article><article class="new"><small>AFTER</small><p>87 ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ 33 ਗਣਿਤਕ ਯੋਗਤਾ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ, 30 ਤਰਕ ਸ਼ਕਤੀ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਅਤੇ 11 ਦੋਵੇਂ ਭਾਗ ਪਾਸ ਕਰ ਗਏ। ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਸਿਰਫ਼ ਇੱਕ ਭਾਗ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p></article></div>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>41</span><span>87</span></span></p>
+<h2 id="q812"><a href="#top">Back to top ↑</a>CP-009 · QL-812</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>Of 87 candidates, 36 passed Quantitative Aptitude, 29 passed Reasoning and 13 passed both sections. One candidate is chosen at random. What is the probability that this candidate passed neither section?</p></article><article class="new"><small>AFTER</small><p>Of 87 candidates, 36 passed Quantitative Aptitude, 29 passed Reasoning and 13 passed both sections. What is the probability that a randomly chosen candidate passed neither section?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<div class="pair"><article class="old"><small>BEFORE</small><p>87 अभ्यर्थियों में से 36 गणितीय योग्यता में पास हुए, 29 तर्कशक्ति में पास हुए और 13 दोनों खंड में पास हुए। एक अभ्यर्थी को बिना देखे चुनते हैं। उसके दोनों में से किसी में भी पास न होने की प्रायिकता क्या है?</p></article><article class="new"><small>AFTER</small><p>87 अभ्यर्थियों में से 36 गणितीय योग्यता में पास हुए, 29 तर्कशक्ति में पास हुए और 13 दोनों में पास हुए। एक अभ्यर्थी को बिना देखे चुनते हैं। उसके दोनों में से किसी में भी पास न होने की प्रायिकता क्या है?</p></article></div>
+</div>
+<div class="lang pa" lang="pa">
+<div class="pair"><article class="old"><small>BEFORE</small><p>87 ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ 36 ਗਣਿਤਕ ਯੋਗਤਾ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ, 29 ਤਰਕ ਸ਼ਕਤੀ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਅਤੇ 13 ਦੋਵੇਂ ਭਾਗ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ। ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਦੋਵਾਂ ਵਿੱਚੋਂ ਕੋਈ ਵੀ ਪਾਸ ਨਾ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p></article><article class="new"><small>AFTER</small><p>87 ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ 36 ਗਣਿਤਕ ਯੋਗਤਾ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ, 29 ਤਰਕ ਸ਼ਕਤੀ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਅਤੇ 13 ਦੋਵੇਂ ਭਾਗ ਪਾਸ ਕਰ ਗਏ। ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਦੋਵਾਂ ਵਿੱਚੋਂ ਕੋਈ ਵੀ ਪਾਸ ਨਾ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p></article></div>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>35</span><span>87</span></span></p>
+<h2 id="q815"><a href="#top">Back to top ↑</a>CP-009 · QL-815</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>Of 76 candidates, 35 passed Quantitative Aptitude and 26 passed Reasoning. In all, 52 passed at least one of the two sections. One candidate is chosen at random. What is the probability that this candidate passed both sections?</p></article><article class="new"><small>AFTER</small><p>Of 76 candidates, 35 passed Quantitative Aptitude and 26 passed Reasoning. In all, 52 passed at least one of the two sections. What is the probability that a randomly chosen candidate passed both sections?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<article class="new"><small>UNCHANGED</small><p>76 अभ्यर्थियों में से 35 गणितीय योग्यता में पास हुए और 26 तर्कशक्ति में पास हुए। कुल 52 कम से कम एक में पास हुए। एक अभ्यर्थी को बिना देखे चुनते हैं। उसके दोनों में पास होने की प्रायिकता क्या है?</p></article>
+</div>
+<div class="lang pa" lang="pa">
+<article class="new"><small>UNCHANGED</small><p>76 ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ 35 ਗਣਿਤਕ ਯੋਗਤਾ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਅਤੇ 26 ਤਰਕ ਸ਼ਕਤੀ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ। ਕੁੱਲ 52 ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ। ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਦੋਵੇਂ ਭਾਗ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p></article>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>9</span><span>76</span></span></p>
+<h2 id="q816"><a href="#top">Back to top ↑</a>CP-009 · QL-816</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>A survey asked 86 students whether they play cricket or football. Of these, 25 play neither game and 9 play both. One student is chosen at random. What is the probability that this student plays exactly one of the two games?</p></article><article class="new"><small>AFTER</small><p>A survey asked 86 students whether they play cricket or football. Of these, 25 play neither game and 9 play both. What is the probability that a randomly chosen student plays exactly one of the two games?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<article class="new"><small>UNCHANGED</small><p>86 विद्यार्थियों से पूछा गया कि वे क्रिकेट या फुटबॉल खेलते हैं या नहीं। इनमें से 25 कोई भी खेल नहीं खेलते और 9 दोनों खेल खेलते हैं। एक विद्यार्थी को बिना देखे चुनते हैं। उसके केवल एक खेल खेलने की प्रायिकता क्या है?</p></article>
+</div>
+<div class="lang pa" lang="pa">
+<article class="new"><small>UNCHANGED</small><p>86 ਵਿਦਿਆਰਥੀਆਂ ਨੂੰ ਪੁੱਛਿਆ ਗਿਆ ਕਿ ਉਹ ਕ੍ਰਿਕਟ ਜਾਂ ਫੁੱਟਬਾਲ ਖੇਡਦੇ ਹਨ ਜਾਂ ਨਹੀਂ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ 25 ਕੋਈ ਵੀ ਖੇਡ ਨਹੀਂ ਖੇਡਦੇ ਅਤੇ 9 ਦੋਵੇਂ ਖੇਡਾਂ ਖੇਡਦੇ ਹਨ। ਇੱਕ ਵਿਦਿਆਰਥੀ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਸਿਰਫ਼ ਇੱਕ ਖੇਡ ਖੇਡਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p></article>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>26</span><span>43</span></span></p>
+<h2 id="q817"><a href="#top">Back to top ↑</a>CP-009 · QL-817</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>Of 86 students, 40 play cricket, 33 play football and 14 play both games. One student is chosen at random. What is the probability that this student plays at least one of the two games?</p></article><article class="new"><small>AFTER</small><p>Of 86 students, 40 play cricket, 33 play football and 14 play both games. What is the probability that a randomly chosen student plays at least one of the two games?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<article class="new"><small>UNCHANGED</small><p>86 विद्यार्थियों में से 40 क्रिकेट खेलते हैं, 33 फुटबॉल खेलते हैं और 14 दोनों खेल खेलते हैं। एक विद्यार्थी को बिना देखे चुनते हैं। उसके कम से कम एक खेल खेलने की प्रायिकता क्या है?</p></article>
+</div>
+<div class="lang pa" lang="pa">
+<article class="new"><small>UNCHANGED</small><p>86 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ 40 ਕ੍ਰਿਕਟ ਖੇਡਦੇ ਹਨ, 33 ਫੁੱਟਬਾਲ ਖੇਡਦੇ ਹਨ ਅਤੇ 14 ਦੋਵੇਂ ਖੇਡਾਂ ਖੇਡਦੇ ਹਨ। ਇੱਕ ਵਿਦਿਆਰਥੀ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਖੇਡ ਖੇਡਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p></article>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>59</span><span>86</span></span></p>
+<h2 id="q818"><a href="#top">Back to top ↑</a>CP-009 · QL-818</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>Of 92 students, 17 play cricket and football. One student is chosen at random. What is the probability that this student plays both games?</p></article><article class="new"><small>AFTER</small><p>Of 92 students, 17 play cricket and football. What is the probability that a randomly chosen student plays both games?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<article class="new"><small>UNCHANGED</small><p>92 विद्यार्थियों में से 17 क्रिकेट और फुटबॉल खेलते हैं। एक विद्यार्थी को बिना देखे चुनते हैं। उसके दोनों खेल खेलने की प्रायिकता क्या है?</p></article>
+</div>
+<div class="lang pa" lang="pa">
+<article class="new"><small>UNCHANGED</small><p>92 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ 17 ਕ੍ਰਿਕਟ ਅਤੇ ਫੁੱਟਬਾਲ ਖੇਡਦੇ ਹਨ। ਇੱਕ ਵਿਦਿਆਰਥੀ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਦੋਵੇਂ ਖੇਡਾਂ ਖੇਡਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p></article>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>17</span><span>92</span></span></p>
+<h2 id="q819"><a href="#top">Back to top ↑</a>CP-009 · QL-819</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>Of 93 students, 41 play cricket, 38 play football and 18 play both games. One student is chosen at random. What is the probability that this student plays exactly one of the two games?</p></article><article class="new"><small>AFTER</small><p>Of 93 students, 41 play cricket, 38 play football and 18 play both games. What is the probability that a randomly chosen student plays exactly one of the two games?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<article class="new"><small>UNCHANGED</small><p>93 विद्यार्थियों में से 41 क्रिकेट खेलते हैं, 38 फुटबॉल खेलते हैं और 18 दोनों खेल खेलते हैं। एक विद्यार्थी को बिना देखे चुनते हैं। उसके केवल एक खेल खेलने की प्रायिकता क्या है?</p></article>
+</div>
+<div class="lang pa" lang="pa">
+<article class="new"><small>UNCHANGED</small><p>93 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ 41 ਕ੍ਰਿਕਟ ਖੇਡਦੇ ਹਨ, 38 ਫੁੱਟਬਾਲ ਖੇਡਦੇ ਹਨ ਅਤੇ 18 ਦੋਵੇਂ ਖੇਡਾਂ ਖੇਡਦੇ ਹਨ। ਇੱਕ ਵਿਦਿਆਰਥੀ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਸਿਰਫ਼ ਇੱਕ ਖੇਡ ਖੇਡਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p></article>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>43</span><span>93</span></span></p>
+<h2 id="q820"><a href="#top">Back to top ↑</a>CP-009 · QL-820</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>Of 89 students, 38 play cricket, 32 play football and 15 play both games. One student is chosen at random. What is the probability that this student plays neither game?</p></article><article class="new"><small>AFTER</small><p>Of 89 students, 38 play cricket, 32 play football and 15 play both games. What is the probability that a randomly chosen student plays neither game?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<article class="new"><small>UNCHANGED</small><p>89 विद्यार्थियों में से 38 क्रिकेट खेलते हैं, 32 फुटबॉल खेलते हैं और 15 दोनों खेल खेलते हैं। एक विद्यार्थी को बिना देखे चुनते हैं। उसके दोनों में से कोई भी खेल न खेलने की प्रायिकता क्या है?</p></article>
+</div>
+<div class="lang pa" lang="pa">
+<article class="new"><small>UNCHANGED</small><p>89 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ 38 ਕ੍ਰਿਕਟ ਖੇਡਦੇ ਹਨ, 32 ਫੁੱਟਬਾਲ ਖੇਡਦੇ ਹਨ ਅਤੇ 15 ਦੋਵੇਂ ਖੇਡਾਂ ਖੇਡਦੇ ਹਨ। ਇੱਕ ਵਿਦਿਆਰਥੀ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਦੋਵਾਂ ਵਿੱਚੋਂ ਕੋਈ ਵੀ ਖੇਡ ਨਾ ਖੇਡਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p></article>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>34</span><span>89</span></span></p>
+<h2 id="q823"><a href="#top">Back to top ↑</a>CP-009 · QL-823</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>Of 87 students, 36 play cricket and 33 play football. In all, 58 play at least one of the two games. One student is chosen at random. What is the probability that this student plays both games?</p></article><article class="new"><small>AFTER</small><p>Of 87 students, 36 play cricket and 33 play football. In all, 58 play at least one of the two games. What is the probability that a randomly chosen student plays both games?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<article class="new"><small>UNCHANGED</small><p>87 विद्यार्थियों में से 36 क्रिकेट खेलते हैं और 33 फुटबॉल खेलते हैं। कुल 58 कम से कम एक खेल खेलते हैं। एक विद्यार्थी को बिना देखे चुनते हैं। उसके दोनों खेल खेलने की प्रायिकता क्या है?</p></article>
+</div>
+<div class="lang pa" lang="pa">
+<article class="new"><small>UNCHANGED</small><p>87 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ 36 ਕ੍ਰਿਕਟ ਖੇਡਦੇ ਹਨ ਅਤੇ 33 ਫੁੱਟਬਾਲ ਖੇਡਦੇ ਹਨ। ਕੁੱਲ 58 ਘੱਟੋ-ਘੱਟ ਇੱਕ ਖੇਡ ਖੇਡਦੇ ਹਨ। ਇੱਕ ਵਿਦਿਆਰਥੀ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਦੋਵੇਂ ਖੇਡਾਂ ਖੇਡਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p></article>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>11</span><span>87</span></span></p>
+<h2 id="q824"><a href="#top">Back to top ↑</a>CP-009 · QL-824</h2>
+<div class="lang en" lang="en">
+<div class="pair"><article class="old"><small>BEFORE</small><p>A group of 94 candidates took tests in Section A and Section B. Of these, 29 passed neither section and 13 passed both. One candidate is chosen at random. What is the probability that this candidate passed exactly one of the two sections?</p></article><article class="new"><small>AFTER</small><p>A group of 94 candidates took tests in Section A and Section B. Of these, 29 passed neither section and 13 passed both. What is the probability that a randomly chosen candidate passed exactly one of the two sections?</p></article></div>
+</div>
+<div class="lang hi" lang="hi">
+<article class="new"><small>UNCHANGED</small><p>94 अभ्यर्थियों ने खंड क और खंड ख की परीक्षा दी। इनमें से 29 किसी भी खंड में पास नहीं हुए और 13 दोनों में पास हुए। एक अभ्यर्थी को बिना देखे चुनते हैं। उसके केवल एक में पास होने की प्रायिकता क्या है?</p></article>
+</div>
+<div class="lang pa" lang="pa">
+<article class="new"><small>UNCHANGED</small><p>94 ਉਮੀਦਵਾਰਾਂ ਨੇ ਭਾਗ ਪਹਿਲਾ ਅਤੇ ਭਾਗ ਦੂਜਾ ਦੀ ਪ੍ਰੀਖਿਆ ਦਿੱਤੀ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ 29 ਕੋਈ ਵੀ ਭਾਗ ਪਾਸ ਨਹੀਂ ਕਰ ਸਕੇ ਅਤੇ 13 ਦੋਵੇਂ ਭਾਗ ਪਾਸ ਕਰ ਗਏ। ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਸਿਰਫ਼ ਇੱਕ ਭਾਗ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p></article>
+</div>
+<p><b>Answer</b> &nbsp; <span class="frac"><span>26</span><span>47</span></span></p>
+<h2 id="short"><a href="#top">Back to top ↑</a>24 short stems retained</h2><p>These English examples have fewer than 18 words. Each identifies the experiment, the number of tosses or rolls and the event to count. The matching translations are included for review.</p>
+<p class="lang en" lang="en"><b>QL-102</b> &nbsp; A fair coin is tossed twice. What is the probability of getting at least one head?</p>
+<p class="lang hi" lang="hi"><b>QL-102</b> &nbsp; एक निष्पक्ष सिक्के को 2 बार उछाला जाता है। कम-से-कम एक बार चित आने की प्रायिकता क्या है?</p>
+<p class="lang pa" lang="pa"><b>QL-102</b> &nbsp; ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ 2 ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵਾਰ ਚਿੱਤ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p>
+<p class="lang en" lang="en"><b>QL-103</b> &nbsp; A fair coin is tossed twice. What is the probability of getting no heads?</p>
+<p class="lang hi" lang="hi"><b>QL-103</b> &nbsp; एक निष्पक्ष सिक्के को 2 बार उछाला जाता है। एक भी चित न आने की प्रायिकता क्या है?</p>
+<p class="lang pa" lang="pa"><b>QL-103</b> &nbsp; ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ 2 ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਇੱਕ ਵੀ ਚਿੱਤ ਨਾ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p>
+<p class="lang en" lang="en"><b>QL-104</b> &nbsp; A fair coin is tossed twice. What is the probability of getting exactly one head?</p>
+<p class="lang hi" lang="hi"><b>QL-104</b> &nbsp; एक निष्पक्ष सिक्के को 2 बार उछाला जाता है। ठीक एक बार चित आने की प्रायिकता क्या है?</p>
+<p class="lang pa" lang="pa"><b>QL-104</b> &nbsp; ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ 2 ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਠੀਕ ਇੱਕ ਵਾਰ ਚਿੱਤ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p>
+<p class="lang en" lang="en"><b>QL-105</b> &nbsp; A fair coin is tossed 5 times. What is the probability of getting exactly 3 heads?</p>
+<p class="lang hi" lang="hi"><b>QL-105</b> &nbsp; एक निष्पक्ष सिक्के को 5 बार उछाला जाता है। ठीक 3 बार चित आने की प्रायिकता क्या है?</p>
+<p class="lang pa" lang="pa"><b>QL-105</b> &nbsp; ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ 5 ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਠੀਕ 3 ਵਾਰ ਚਿੱਤ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p>
+<p class="lang en" lang="en"><b>QL-106</b> &nbsp; A fair coin is tossed 3 times. What is the probability of getting at most one head?</p>
+<p class="lang hi" lang="hi"><b>QL-106</b> &nbsp; एक निष्पक्ष सिक्के को 3 बार उछाला जाता है। अधिकतम 1 बार चित आने की प्रायिकता क्या है?</p>
+<p class="lang pa" lang="pa"><b>QL-106</b> &nbsp; ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ 3 ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਵੱਧ ਤੋਂ ਵੱਧ 1 ਵਾਰ ਚਿੱਤ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p>
+<p class="lang en" lang="en"><b>QL-107</b> &nbsp; A fair coin is tossed twice. What is the probability of getting all heads or all tails?</p>
+<p class="lang hi" lang="hi"><b>QL-107</b> &nbsp; एक निष्पक्ष सिक्के को 2 बार उछाला जाता है। हर बार चित या हर बार पट आने की प्रायिकता क्या है?</p>
+<p class="lang pa" lang="pa"><b>QL-107</b> &nbsp; ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ 2 ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਹਰ ਵਾਰ ਚਿੱਤ ਜਾਂ ਹਰ ਵਾਰ ਪੱਟ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p>
+<p class="lang en" lang="en"><b>QL-109</b> &nbsp; A fair coin is tossed 3 times. What is the probability of getting at least one head?</p>
+<p class="lang hi" lang="hi"><b>QL-109</b> &nbsp; एक निष्पक्ष सिक्के को 3 बार उछाला जाता है। कम-से-कम एक बार चित आने की प्रायिकता क्या है?</p>
+<p class="lang pa" lang="pa"><b>QL-109</b> &nbsp; ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ 3 ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵਾਰ ਚਿੱਤ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p>
+<p class="lang en" lang="en"><b>QL-110</b> &nbsp; A fair coin is tossed 3 times. What is the probability of getting no heads?</p>
+<p class="lang hi" lang="hi"><b>QL-110</b> &nbsp; एक निष्पक्ष सिक्के को 3 बार उछाला जाता है। एक भी चित न आने की प्रायिकता क्या है?</p>
+<p class="lang pa" lang="pa"><b>QL-110</b> &nbsp; ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ 3 ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਇੱਕ ਵੀ ਚਿੱਤ ਨਾ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p>
+<p class="lang en" lang="en"><b>QL-111</b> &nbsp; A fair coin is tossed 3 times. What is the probability of getting exactly one head?</p>
+<p class="lang hi" lang="hi"><b>QL-111</b> &nbsp; एक निष्पक्ष सिक्के को 3 बार उछाला जाता है। ठीक एक बार चित आने की प्रायिकता क्या है?</p>
+<p class="lang pa" lang="pa"><b>QL-111</b> &nbsp; ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ 3 ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਠੀਕ ਇੱਕ ਵਾਰ ਚਿੱਤ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p>
+<p class="lang en" lang="en"><b>QL-112</b> &nbsp; A fair coin is tossed 4 times. What is the probability of getting exactly 2 heads?</p>
+<p class="lang hi" lang="hi"><b>QL-112</b> &nbsp; एक निष्पक्ष सिक्के को 4 बार उछाला जाता है। ठीक 2 बार चित आने की प्रायिकता क्या है?</p>
+<p class="lang pa" lang="pa"><b>QL-112</b> &nbsp; ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ 4 ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਠੀਕ 2 ਵਾਰ ਚਿੱਤ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p>
+<p class="lang en" lang="en"><b>QL-113</b> &nbsp; A fair coin is tossed 4 times. What is the probability of getting at most 2 heads?</p>
+<p class="lang hi" lang="hi"><b>QL-113</b> &nbsp; एक निष्पक्ष सिक्के को 4 बार उछाला जाता है। अधिकतम 2 बार चित आने की प्रायिकता क्या है?</p>
+<p class="lang pa" lang="pa"><b>QL-113</b> &nbsp; ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ 4 ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਵੱਧ ਤੋਂ ਵੱਧ 2 ਵਾਰ ਚਿੱਤ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p>
+<p class="lang en" lang="en"><b>QL-116</b> &nbsp; A fair coin is tossed 4 times. What is the probability of getting at least one head?</p>
+<p class="lang hi" lang="hi"><b>QL-116</b> &nbsp; एक निष्पक्ष सिक्के को 4 बार उछाला जाता है। कम-से-कम एक बार चित आने की प्रायिकता क्या है?</p>
+<p class="lang pa" lang="pa"><b>QL-116</b> &nbsp; ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ 4 ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵਾਰ ਚਿੱਤ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p>
+<p class="lang en" lang="en"><b>QL-117</b> &nbsp; A fair coin is tossed 4 times. What is the probability of getting no heads?</p>
+<p class="lang hi" lang="hi"><b>QL-117</b> &nbsp; एक निष्पक्ष सिक्के को 4 बार उछाला जाता है। एक भी चित न आने की प्रायिकता क्या है?</p>
+<p class="lang pa" lang="pa"><b>QL-117</b> &nbsp; ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ 4 ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਇੱਕ ਵੀ ਚਿੱਤ ਨਾ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p>
+<p class="lang en" lang="en"><b>QL-118</b> &nbsp; A fair coin is tossed 4 times. What is the probability of getting exactly one head?</p>
+<p class="lang hi" lang="hi"><b>QL-118</b> &nbsp; एक निष्पक्ष सिक्के को 4 बार उछाला जाता है। ठीक एक बार चित आने की प्रायिकता क्या है?</p>
+<p class="lang pa" lang="pa"><b>QL-118</b> &nbsp; ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ 4 ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਠੀਕ ਇੱਕ ਵਾਰ ਚਿੱਤ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p>
+<p class="lang en" lang="en"><b>QL-119</b> &nbsp; A fair coin is tossed 5 times. What is the probability of getting exactly 4 heads?</p>
+<p class="lang hi" lang="hi"><b>QL-119</b> &nbsp; एक निष्पक्ष सिक्के को 5 बार उछाला जाता है। ठीक 4 बार चित आने की प्रायिकता क्या है?</p>
+<p class="lang pa" lang="pa"><b>QL-119</b> &nbsp; ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ 5 ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਠੀਕ 4 ਵਾਰ ਚਿੱਤ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p>
+<p class="lang en" lang="en"><b>QL-120</b> &nbsp; A fair coin is tossed 5 times. What is the probability of getting at most 3 heads?</p>
+<p class="lang hi" lang="hi"><b>QL-120</b> &nbsp; एक निष्पक्ष सिक्के को 5 बार उछाला जाता है। अधिकतम 3 बार चित आने की प्रायिकता क्या है?</p>
+<p class="lang pa" lang="pa"><b>QL-120</b> &nbsp; ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ 5 ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਵੱਧ ਤੋਂ ਵੱਧ 3 ਵਾਰ ਚਿੱਤ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p>
+<p class="lang en" lang="en"><b>QL-123</b> &nbsp; A fair coin is tossed 5 times. What is the probability of getting at least one head?</p>
+<p class="lang hi" lang="hi"><b>QL-123</b> &nbsp; एक निष्पक्ष सिक्के को 5 बार उछाला जाता है। कम-से-कम एक बार चित आने की प्रायिकता क्या है?</p>
+<p class="lang pa" lang="pa"><b>QL-123</b> &nbsp; ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ 5 ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵਾਰ ਚਿੱਤ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p>
+<p class="lang en" lang="en"><b>QL-124</b> &nbsp; A fair coin is tossed 5 times. What is the probability of getting no heads?</p>
+<p class="lang hi" lang="hi"><b>QL-124</b> &nbsp; एक निष्पक्ष सिक्के को 5 बार उछाला जाता है। एक भी चित न आने की प्रायिकता क्या है?</p>
+<p class="lang pa" lang="pa"><b>QL-124</b> &nbsp; ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ 5 ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਇੱਕ ਵੀ ਚਿੱਤ ਨਾ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p>
+<p class="lang en" lang="en"><b>QL-201</b> &nbsp; A fair coin is tossed twice. What is the probability of getting tails followed by heads?</p>
+<p class="lang hi" lang="hi"><b>QL-201</b> &nbsp; एक निष्पक्ष सिक्के को 2 बार उछाला जाता है। ठीक इसी क्रम में पट-चित आने की प्रायिकता क्या है?</p>
+<p class="lang pa" lang="pa"><b>QL-201</b> &nbsp; ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ 2 ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਠੀਕ ਇਸੇ ਕ੍ਰਮ ਵਿੱਚ ਪੱਟ-ਚਿੱਤ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p>
+<p class="lang en" lang="en"><b>QL-202</b> &nbsp; A fair coin is tossed 3 times. What is the probability of getting exactly 2 heads?</p>
+<p class="lang hi" lang="hi"><b>QL-202</b> &nbsp; एक निष्पक्ष सिक्के को 3 बार उछाला जाता है। ठीक 2 बार चित आने की प्रायिकता क्या है?</p>
+<p class="lang pa" lang="pa"><b>QL-202</b> &nbsp; ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ 3 ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਠੀਕ 2 ਵਾਰ ਚਿੱਤ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p>
+<p class="lang en" lang="en"><b>QL-203</b> &nbsp; A fair six-sided die is rolled once. What is the probability that the result is even?</p>
+<p class="lang hi" lang="hi"><b>QL-203</b> &nbsp; छह फलकों वाला एक निष्पक्ष पासा एक बार फेंका जाता है। सम संख्या आने की प्रायिकता क्या है?</p>
+<p class="lang pa" lang="pa"><b>QL-203</b> &nbsp; ਛੇ ਫਲਕਾਂ ਵਾਲਾ ਇੱਕ ਨਿਰਪੱਖ ਪਾਸਾ ਇੱਕ ਵਾਰ ਸੁੱਟਿਆ ਜਾਂਦਾ ਹੈ। ਜਿਸਤ ਸੰਖਿਆ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p>
+<p class="lang en" lang="en"><b>QL-210</b> &nbsp; A fair coin is tossed 5 times. What is the probability of getting exactly 2 heads?</p>
+<p class="lang hi" lang="hi"><b>QL-210</b> &nbsp; एक निष्पक्ष सिक्के को 5 बार उछाला जाता है। ठीक 2 बार चित आने की प्रायिकता क्या है?</p>
+<p class="lang pa" lang="pa"><b>QL-210</b> &nbsp; ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ 5 ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਠੀਕ 2 ਵਾਰ ਚਿੱਤ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p>
+<p class="lang en" lang="en"><b>QL-211</b> &nbsp; A fair six-sided die is rolled once. What is the probability that the result is prime?</p>
+<p class="lang hi" lang="hi"><b>QL-211</b> &nbsp; छह फलकों वाला एक निष्पक्ष पासा एक बार फेंका जाता है। अभाज्य संख्या आने की प्रायिकता क्या है?</p>
+<p class="lang pa" lang="pa"><b>QL-211</b> &nbsp; ਛੇ ਫਲਕਾਂ ਵਾਲਾ ਇੱਕ ਨਿਰਪੱਖ ਪਾਸਾ ਇੱਕ ਵਾਰ ਸੁੱਟਿਆ ਜਾਂਦਾ ਹੈ। ਅਭਾਜ ਸੰਖਿਆ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p>
+<p class="lang en" lang="en"><b>QL-218</b> &nbsp; A fair coin is tossed 4 times. What is the probability of getting exactly 3 heads?</p>
+<p class="lang hi" lang="hi"><b>QL-218</b> &nbsp; एक निष्पक्ष सिक्के को 4 बार उछाला जाता है। ठीक 3 बार चित आने की प्रायिकता क्या है?</p>
+<p class="lang pa" lang="pa"><b>QL-218</b> &nbsp; ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ 4 ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਠੀਕ 3 ਵਾਰ ਚਿੱਤ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</p>
+</main><footer>Examtree · Probability · 13 December 2026</footer></html>

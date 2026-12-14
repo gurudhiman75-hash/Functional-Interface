@@ -19,6 +19,12 @@ export function canonicalDeck(): Array<{ id: string; rank: string; suit: string;
 }
 export function enumerateOutcomeSpace(experiment: ProbabilityExperiment, ceiling = 50000): ElementaryOutcome[] | undefined {
   const metadata = experiment.metadata;
+  if (metadata.cpId === "PRB-CP-007" && typeof metadata.conditionOnly === "number") {
+    const group = (count: unknown, condition: number, target: number) =>
+      Array.from({length:Number(count)}, () => ({fields:{condition,target}}));
+    return [...group(metadata.both,1,1), ...group(metadata.conditionOnly,1,0),
+      ...group(metadata.targetOnly,0,1), ...group(metadata.neither,0,0)];
+  }
   if (experiment.kind === "COIN_TOSS") {
     const tosses = Number(metadata.tosses); return cartesian(["H", "T"], tosses).map((sequence) => ({ fields: { ...Object.fromEntries(sequence.map((value, index) => [`toss${index + 1}`, value])), sequence: sequence.join(""), headCount: sequence.filter((value) => value === "H").length } }));
   }

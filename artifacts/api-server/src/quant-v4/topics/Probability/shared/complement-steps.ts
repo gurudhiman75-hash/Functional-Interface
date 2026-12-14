@@ -38,7 +38,11 @@ export function complementSteps(mode: string, p: Inputs, language: Language) {
         ? t("Probability of arriving on time", "समय पर पहुँचने की प्रायिकता", "ਸਮੇਂ ਸਿਰ ਪਹੁੰਚਣ ਦੀ ਸੰਭਾਵਨਾ")
         : t("Probability of passing inspection", "निरीक्षण में पास होने की प्रायिकता", "ਜਾਂਚ ਵਿੱਚ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ");
     return [
-      t("An event and its complement cover every possibility without overlap", "किसी घटना और उसकी पूरक घटना में से ठीक एक घटित होती है", "ਕਿਸੇ ਘਟਨਾ ਅਤੇ ਉਸ ਦੀ ਪੂਰਕ ਘਟਨਾ ਵਿੱਚੋਂ ਠੀਕ ਇੱਕ ਵਾਪਰਦੀ ਹੈ"),
+      p.eventLabel === "a candidate qualifies"
+        ? t("The candidate either qualifies or does not qualify. Subtract the probability of qualifying from one", "अभ्यर्थी या तो सफल होगा या असफल। असफल होने की प्रायिकता के लिए एक में से सफल होने की प्रायिकता घटाएँ", "ਉਮੀਦਵਾਰ ਜਾਂ ਤਾਂ ਸਫਲ ਹੋਵੇਗਾ ਜਾਂ ਅਸਫਲ। ਅਸਫਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਲਈ ਇੱਕ ਵਿੱਚੋਂ ਸਫਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਘਟਾਓ")
+        : p.eventLabel === "a train arrives on time"
+        ? t("We want the chance that the train does not arrive on time. Subtract the probability of arriving on time from one", "हमें ट्रेन के समय पर न आने की प्रायिकता चाहिए। एक में से समय पर आने की प्रायिकता घटाएँ", "ਸਾਨੂੰ ਰੇਲਗੱਡੀ ਦੇ ਸਮੇਂ ਸਿਰ ਨਾ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਚਾਹੀਦੀ ਹੈ। ਇੱਕ ਵਿੱਚੋਂ ਸਮੇਂ ਸਿਰ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਘਟਾਓ")
+        : t("The machine either passes or fails the inspection. Subtract the probability of passing from one to find the probability of failing", "मशीन जाँच में या तो पास होगी या फेल। फेल होने की प्रायिकता के लिए एक में से पास होने की प्रायिकता घटाएँ", "ਮਸ਼ੀਨ ਜਾਂਚ ਵਿੱਚ ਜਾਂ ਤਾਂ ਪਾਸ ਹੋਵੇਗੀ ਜਾਂ ਫੇਲ੍ਹ। ਫੇਲ੍ਹ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਲਈ ਇੱਕ ਵਿੱਚੋਂ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਘਟਾਓ"),
       `${event} = ${a}/${b}`,
       t("Write the total probability with the same denominator", "कुल प्रायिकता को इसी हर वाली भिन्न में लिखें", "ਕੁੱਲ ਸੰਭਾਵਨਾ ਨੂੰ ਇਸੇ ਹਰ ਵਾਲੀ ਭਿੰਨ ਵਿੱਚ ਲਿਖੋ") + ` — 1 = ${b}/${b}`,
       `${probability} = ${b}/${b} - ${a}/${b} = ${frac(b-a,b)}`,
@@ -51,7 +55,7 @@ export function complementSteps(mode: string, p: Inputs, language: Language) {
   const sequence = (heads: number) => Array.from({length: n}, (_, i) =>
     i < heads ? t("H", "चित", "ਚਿੱਤ") : t("T", "पट", "ਪੱਟ")).join(language === "en" ? "" : "-");
   const lines = [
-    t("Each toss has two equally likely results. Count different orders separately, with H for heads and T for tails", "हर उछाल में चित और पट की संभावना बराबर है। अलग-अलग क्रम अलग परिणाम हैं", "ਹਰ ਉਛਾਲ ਵਿੱਚ ਚਿੱਤ ਅਤੇ ਪੱਟ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਵੱਖਰੇ ਕ੍ਰਮ ਵੱਖਰੇ ਨਤੀਜੇ ਹਨ"),
+    t("Each toss has two equally likely results. Count different orders separately, with H for heads and T for tails", "हर उछाल में चित और पट की संभावना बराबर है। अलग-अलग क्रम अलग परिणाम हैं", "ਹਰ ਉਛਾਲ ਵਿੱਚ ਚਿੱਤ ਅਤੇ ਪੱਟ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਵੱਖਰੇ ਕ੍ਰਮ ਵੱਖਰੇ ਪਰਿਣਾਮ ਹਨ"),
     t("Total equally likely sequences", "कुल समसंभावी क्रम", "ਬਰਾਬਰ ਸੰਭਾਵਨਾ ਵਾਲੇ ਕੁੱਲ ਕ੍ਰਮ") + ` = 2^${n} = ${total}`,
   ];
   let hits: number;

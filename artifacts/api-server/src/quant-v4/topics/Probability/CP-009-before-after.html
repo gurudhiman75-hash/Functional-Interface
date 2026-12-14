@@ -1,0 +1,1539 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ExamTree · Probability review</title>
+<style>
+*{box-sizing:border-box}body{max-width:960px;padding:28px 22px 64px;margin:auto;background:#f5f7f5;color:#172e36;font:16px/1.6 system-ui,sans-serif}h1,h2,h3,p{margin:0 0 .6em}h1{font:600 clamp(28px,5vw,43px)/1.14 Georgia,serif;letter-spacing:-1px}h2{margin-top:36px;font-size:24px;line-height:1.25}small,b,a{color:#086459}small{font-weight:700;letter-spacing:.07em}a{font-weight:600}header{padding-bottom:15px}label,nav a{display:inline-block;padding:6px 14px;border-radius:6px;background:#e1ebe6;cursor:pointer;margin:0 3px 4px 0;text-decoration:none}nav{float:right}input{position:absolute;opacity:0}input:checked+label{background:#153c42;color:white}input:focus-visible+label{outline:3px solid #c57922}.lang{display:none}#en:checked~main .en,#hi:checked~main .hi,#pa:checked~main .pa{display:block}article{padding:21px 24px;margin:15px 0;background:white;border:1px solid #dce4e0;border-left:4px solid #00826e;border-radius:9px;break-inside:avoid}article.old{border-left-color:#a16e35;background:#fffbf3}article.old small{color:#845722}h3{font-size:18px;font-weight:550;line-height:1.6;margin:10px 0}.opts{display:flex;gap:12px;flex-wrap:wrap;margin:17px 0}.opt{border:1px solid #dce4e0;padding:7px 14px;border-radius:6px;min-width:85px}.opt b{margin-right:12px;font-size:13px;color:#647972}.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.18;font-variant-numeric:tabular-nums}.frac span:first-child{border-bottom:1px solid currentColor}summary{cursor:pointer;font-weight:650;color:#086459;padding:10px 0;border-top:1px solid #e0eae5}details p{margin:10px 0}details p:last-child{background:#ecf6f1;padding:10px}footer{margin-top:30px;font-size:14px;color:#53656a}@media(max-width:600px){nav{float:none;margin-bottom:10px}article{padding:16px}body{padding:18px 12px}.opts{gap:6px}.opt{min-width:60px;padding:6px}}@media print{nav,label,input{display:none}details>div{display:block!important}body{background:white;font-size:12px}h2{break-after:avoid}}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}.opt{min-width:64px;padding:5px 9px}.opts{gap:6px}article{padding:17px;margin:0}body{max-width:1150px}.jump{margin:15px 0}.jump a{display:inline-block;padding:4px 9px}h2 a{float:right;font-size:14px}h2{margin-bottom:10px}@media(max-width:820px){.pair{grid-template-columns:1fr}}@media print{.jump,h2 a{display:none}.pair{break-inside:avoid}}
+.pair>article{min-width:0;overflow-wrap:anywhere}sup,sub{font-size:.73em}details p{line-height:1.75}body{max-width:1210px}
+</style>
+<header id="top"><small>EXAMTREE &nbsp; / &nbsp; PROBABILITY &nbsp; / &nbsp; CP-009</small>
+<h1>Probability of two events</h1>
+<p>Compare all 24 questions in English, Hindi or Punjabi. The same seed, <code>review</code>, now produces different counts for some questions. Each answer uses the numbers in its own column.</p>
+<p>See how <a href="#q805">QL-805</a> allows a customer to choose neither plan. Compare <a href="#q803">QL-803</a> and <a href="#q808">QL-808</a> for two ways to count people who passed exactly one test.</p>
+<p><b>Across 60 seeds</b> &nbsp; 24 → 1,140 distinct English questions &nbsp; · &nbsp; 17 → 0 difficulty mismatches.</p>
+<p>The revised set has 9 easy, 12 medium and 3 hard questions. Each Method explains the approach in two sentences.</p></header>
+<input type="radio" name="language" id="en" checked><label for="en">English</label><input type="radio" name="language" id="hi"><label for="hi">हिन्दी</label><input type="radio" name="language" id="pa"><label for="pa">ਪੰਜਾਬੀ</label><main>
+<div class="jump">Jump to QL <a href="#q801">801</a><a href="#q802">802</a><a href="#q803">803</a><a href="#q804">804</a><a href="#q805">805</a><a href="#q806">806</a><a href="#q807">807</a><a href="#q808">808</a><a href="#q809">809</a><a href="#q810">810</a><a href="#q811">811</a><a href="#q812">812</a><a href="#q813">813</a><a href="#q814">814</a><a href="#q815">815</a><a href="#q816">816</a><a href="#q817">817</a><a href="#q818">818</a><a href="#q819">819</a><a href="#q820">820</a><a href="#q821">821</a><a href="#q822">822</a><a href="#q823">823</a><a href="#q824">824</a></div>
+<h2 id="q801"><a href="#top">Back to top ↑</a>QL-801 · At least one subject</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>In a group of 60 students, 24 students passed Mathematics, 20 students passed English, and 8 students passed both Mathematics and English. What is the probability that a randomly selected student passed at least one of the two subjects?</h3></div>
+<div class="lang hi" lang="hi"><h3>60 अभ्यर्थियों के एक समूह में 24 क्वांटिटेटिव एप्टीट्यूड में उत्तीर्ण हैं, 20 रीजनिंग में उत्तीर्ण हैं और 8 दोनों में उत्तीर्ण हैं। यादृच्छिक रूप से चुने गए अभ्यर्थी के कम-से-कम एक शर्त को पूरा करने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>60 ਉਮੀਦਵਾਰਾਂ ਦੇ ਇੱਕ ਸਮੂਹ ਵਿੱਚ 24 ਕੁਆਂਟੀਟੇਟਿਵ ਐਪਟੀਟਿਊਡ ਵਿੱਚ ਪਾਸ ਹਨ, 20 ਰੀਜ਼ਨਿੰਗ ਵਿੱਚ ਪਾਸ ਹਨ ਅਤੇ 8 ਦੋਵਾਂ ਵਿੱਚ ਪਾਸ ਹਨ। ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਉਮੀਦਵਾਰ ਦੇ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਸ਼ਰਤ ਨੂੰ ਪੂਰਾ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>B</b><span class="frac"><span>2</span><span>5</span></span></span><span class="opt"><b>C</b><span class="frac"><span>4</span><span>5</span></span></span><span class="opt"><b>D</b><span class="frac"><span>11</span><span>15</span></span></span><span class="opt"><b>E</b><span class="frac"><span>3</span><span>5</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use inclusion–exclusion so that members belonging to both groups are not counted twice.</p>
+<p><b>Step 1</b> &nbsp; Use n(A  ∪  B) = n(A) + n(B) - n(A  ∩  B), because the 8 people in both groups would otherwise be counted twice.</p>
+<p><b>Step 2</b> &nbsp; Required people = 24 + 20 - 8 = 36.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>36</span><span>60</span></span> = <span class="frac"><span>3</span><span>5</span></span>.</p>
+<p><b>Key point</b> &nbsp; Adding two group counts includes their overlap twice; inclusion–exclusion corrects that double counting.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>3</span><span>5</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; यह हल प्रश्न में दिए अभ्यर्थी/अभ्यर्थियों के उसी समूह पर आधारित है। समावेशन–बहिष्करण का उपयोग करें, ताकि दोनों समूहों में आने वाले सदस्यों को दो बार न गिना जाए। प्रश्न में दिए विद्यार्थी/विद्यार्थियों के उसी समूह को आधार मानें।</p>
+<p><b>चरण 1</b> &nbsp; n(A  ∪  B) = n(A) + n(B) - n(A  ∩  B) का उपयोग करें, क्योंकि दोनों समूहों में आने वाले 8 लोग अन्यथा दो बार गिने जाते।</p>
+<p><b>चरण 2</b> &nbsp; आवश्यक लोग = 24 + 20 - 8 = 36।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>36</span><span>60</span></span> = <span class="frac"><span>3</span><span>5</span></span> है।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; दोनों समूहों की संख्याएँ सीधे जोड़ने पर साझा भाग दो बार गिना जाता है; समावेशन–बहिष्करण इस दोहरी गिनती को ठीक करता है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>3</span><span>5</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਇਹ ਹੱਲ ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਉਮੀਦਵਾਰ/ਉਮੀਦਵਾਰਾਂ ਦੇ ਉਸੇ ਸਮੂਹ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ। ਸਮਾਵੇਸ਼–ਬਹਿਸ਼ਕਰਨ ਵਰਤੋ, ਤਾਂ ਜੋ ਦੋਵੇਂ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਮੈਂਬਰ ਦੋ ਵਾਰ ਨਾ ਗਿਣੇ ਜਾਣ। ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਵਿਦਿਆਰਥੀ/ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਉਸੇ ਸਮੂਹ ਨੂੰ ਆਧਾਰ ਮੰਨੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; n(A  ∪  B) = n(A) + n(B) - n(A  ∩  B) ਵਰਤੋ, ਕਿਉਂਕਿ ਦੋਵੇਂ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ 8 ਲੋਕ ਨਹੀਂ ਤਾਂ ਦੋ ਵਾਰ ਗਿਣੇ ਜਾਂਦੇ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਲੋੜੀਂਦਾ ਲੋਕ = 24 + 20 - 8 = 36।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>36</span><span>60</span></span> = <span class="frac"><span>3</span><span>5</span></span> ਹੈ।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਦੋਵੇਂ ਸਮੂਹਾਂ ਦੀਆਂ ਗਿਣਤੀਆਂ ਸਿੱਧੀਆਂ ਜੋੜਨ ਤੇ ਸਾਂਝਾ ਹਿੱਸਾ ਦੋ ਵਾਰ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ; ਸਮਾਵੇਸ਼–ਬਹਿਸ਼ਕਰਨ ਇਸ ਦੋਹਰੀ ਗਿਣਤੀ ਨੂੰ ਠੀਕ ਕਰਦਾ ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>5</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>Of 71 students, 29 passed Mathematics, 21 passed English and 9 passed both subjects. One student is chosen at random. What is the probability that this student passed at least one of the two subjects?</h3></div>
+<div class="lang hi" lang="hi"><h3>71 विद्यार्थियों में से 29 गणित में पास हुए, 21 अंग्रेज़ी में पास हुए और 9 दोनों विषय में पास हुए। एक विद्यार्थी को बिना देखे चुनते हैं। उसके कम से कम एक में पास होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>71 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ 29 ਗਣਿਤ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ, 21 ਅੰਗਰੇਜ਼ੀ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਅਤੇ 9 ਦੋਵੇਂ ਵਿਸ਼ੇ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ। ਇੱਕ ਵਿਦਿਆਰਥੀ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵਿਸ਼ਾ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>40</span><span>71</span></span></span><span class="opt"><b>B</b><span class="frac"><span>30</span><span>71</span></span></span><span class="opt"><b>C</b><span class="frac"><span>42</span><span>71</span></span></span><span class="opt"><b>D</b><span class="frac"><span>50</span><span>71</span></span></span><span class="opt"><b>E</b><span class="frac"><span>41</span><span>71</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Add the counts for Mathematics and English. Subtract the 9 students who passed both because they were counted twice.</p>
+<p><b>Step 1</b> &nbsp; Adding the two counts = 29 + 21 = 50.</p>
+<p><b>Step 2</b> &nbsp; The 9 students who passed both are counted twice in this sum. At least one = 50 - 9 = 41.</p>
+<p><b>Step 3</b> &nbsp; Total students = 71.</p>
+<p><b>Step 4</b> &nbsp; Probability = <span class="frac"><span>41</span><span>71</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>41</span><span>71</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; गणित और अंग्रेज़ी की गिनतियाँ जोड़ें। दोनों में शामिल 9 विद्यार्थी दो बार गिने गए हैं, इसलिए उन्हें एक बार घटाएँ।</p>
+<p><b>चरण 1</b> &nbsp; दोनों गिनतियों का जोड़ = 29 + 21 = 50।</p>
+<p><b>चरण 2</b> &nbsp; इस जोड़ में 9 विद्यार्थी दो बार गिने गए हैं। कम से कम एक = 50 - 9 = 41।</p>
+<p><b>चरण 3</b> &nbsp; कुल विद्यार्थी = 71।</p>
+<p><b>चरण 4</b> &nbsp; प्रायिकता = <span class="frac"><span>41</span><span>71</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>41</span><span>71</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਗਣਿਤ ਅਤੇ ਅੰਗਰੇਜ਼ੀ ਦੀਆਂ ਗਿਣਤੀਆਂ ਜੋੜੋ। ਦੋਵਾਂ ਵਿੱਚ ਸ਼ਾਮਲ 9 ਵਿਦਿਆਰਥੀ ਦੋ ਵਾਰ ਗਿਣੇ ਗਏ ਹਨ, ਇਸ ਲਈ ਉਨ੍ਹਾਂ ਨੂੰ ਇੱਕ ਵਾਰ ਘਟਾਓ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਦੋਵਾਂ ਗਿਣਤੀਆਂ ਦਾ ਜੋੜ = 29 + 21 = 50।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਇਸ ਜੋੜ ਵਿੱਚ 9 ਵਿਦਿਆਰਥੀ ਦੋ ਵਾਰ ਗਿਣੇ ਗਏ ਹਨ। ਘੱਟੋ-ਘੱਟ ਇੱਕ = 50 - 9 = 41।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਕੁੱਲ ਵਿਦਿਆਰਥੀ = 71।</p>
+<p><b>ਕਦਮ 4</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>41</span><span>71</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>41</span><span>71</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q802"><a href="#top">Back to top ↑</a>QL-802 · Both subjects</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>In a group of 64 students, 9 students passed both Mathematics and English. What is the probability that a randomly selected student passed both subjects?</h3></div>
+<div class="lang hi" lang="hi"><h3>64 विद्यार्थियों के एक समूह में 9 विद्यार्थी क्रिकेट और फुटबॉल दोनों खेलते हैं। यादृच्छिक रूप से चुने गए विद्यार्थी के दोनों खेल खेलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>64 ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਇੱਕ ਸਮੂਹ ਵਿੱਚ 9 ਵਿਦਿਆਰਥੀ ਕ੍ਰਿਕਟ ਅਤੇ ਫੁੱਟਬਾਲ ਦੋਵੇਂ ਖੇਡਦੇ ਹਨ। ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਵਿਦਿਆਰਥੀ ਦੇ ਦੋਵੇਂ ਖੇਡ ਖੇਡਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>5</span><span>32</span></span></span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>8</span></span></span><span class="opt"><b>C</b><span class="frac"><span>9</span><span>65</span></span></span><span class="opt"><b>D</b><span class="frac"><span>9</span><span>64</span></span></span><span class="opt"><b>E</b><span class="frac"><span>55</span><span>64</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The required event is the overlap of the two groups; compare that overlap with the complete group.</p>
+<p><b>Step 1</b> &nbsp; The intersection means the people who satisfy both Mathematics and English.</p>
+<p><b>Step 2</b> &nbsp; The question gives this overlap directly as 9 out of 64.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>9</span><span>64</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>9</span><span>64</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; आवश्यक घटना दोनों समूहों का साझा भाग है; उसकी संख्या की तुलना पूरे समूह से करें। प्रश्न में दिए विद्यार्थी/विद्यार्थियों के उसी समूह को आधार मानें।</p>
+<p><b>चरण 1</b> &nbsp; प्रतिच्छेद का अर्थ है लोग जो पूरी करते हैं दोनों गणित और अंग्रेज़ी।</p>
+<p><b>चरण 2</b> &nbsp; प्रश्न में यह साझा भाग सीधे 64 में से 9 दिया गया है।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>9</span><span>64</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>9</span><span>64</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਲੋੜੀਂਦੀ ਘਟਨਾ ਦੋਵੇਂ ਸਮੂਹਾਂ ਦਾ ਸਾਂਝਾ ਹਿੱਸਾ ਹੈ; ਇਸ ਦੀ ਗਿਣਤੀ ਦੀ ਤੁਲਨਾ ਪੂਰੇ ਸਮੂਹ ਨਾਲ ਕਰੋ। ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਵਿਦਿਆਰਥੀ/ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਉਸੇ ਸਮੂਹ ਨੂੰ ਆਧਾਰ ਮੰਨੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਸਾਂਝਾ ਹਿੱਸਾ ਦਾ ਅਰਥ ਹੈ ਲੋਕ ਜੋ ਪੂਰੀ ਕਰਦੇ ਹਨ ਦੋਵੇਂ ਗਣਿਤ ਅਤੇ ਅੰਗਰੇਜ਼ੀ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਪ੍ਰਸ਼ਨ ਵਿੱਚ ਇਹ ਸਾਂਝਾ ਹਿੱਸਾ ਸਿੱਧਾ 64 ਵਿੱਚੋਂ 9 ਦਿੱਤਾ ਗਿਆ ਹੈ।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>9</span><span>64</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>9</span><span>64</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>Of 67 students, 10 passed Mathematics and English. One student is chosen at random. What is the probability that this student passed both subjects?</h3></div>
+<div class="lang hi" lang="hi"><h3>67 विद्यार्थियों में से 10 गणित और अंग्रेज़ी में पास हुए। एक विद्यार्थी को बिना देखे चुनते हैं। उसके दोनों में पास होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>67 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ 10 ਗਣਿਤ ਅਤੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ। ਇੱਕ ਵਿਦਿਆਰਥੀ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਦੋਵੇਂ ਵਿਸ਼ੇ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>11</span><span>67</span></span></span><span class="opt"><b>B</b><span class="frac"><span>9</span><span>67</span></span></span><span class="opt"><b>C</b><span class="frac"><span>5</span><span>34</span></span></span><span class="opt"><b>D</b><span class="frac"><span>10</span><span>67</span></span></span><span class="opt"><b>E</b><span class="frac"><span>57</span><span>67</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; We need the students who passed both subjects. Divide their number by the total because anyone in the group can be chosen.</p>
+<p><b>Step 1</b> &nbsp; Total students = 67.</p>
+<p><b>Step 2</b> &nbsp; The question already gives the number who passed both Mathematics and English = 10.</p>
+<p><b>Step 3</b> &nbsp; Probability = <span class="frac"><span>10</span><span>67</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>10</span><span>67</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; हमें दोनों विषय में पास होने वाले विद्यार्थी गिनने हैं। समूह में से कोई भी चुना जा सकता है, इसलिए इस गिनती को कुल संख्या से भाग दें।</p>
+<p><b>चरण 1</b> &nbsp; कुल विद्यार्थी = 67।</p>
+<p><b>चरण 2</b> &nbsp; गणित और अंग्रेज़ी दोनों के लिए गिनती प्रश्न में दी गई है = 10।</p>
+<p><b>चरण 3</b> &nbsp; प्रायिकता = <span class="frac"><span>10</span><span>67</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>10</span><span>67</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਸਾਨੂੰ ਦੋਵੇਂ ਵਿਸ਼ੇ ਪਾਸ ਕਰਨ ਵਾਲੇ ਵਿਦਿਆਰਥੀ ਗਿਣਨੇ ਹਨ। ਗਰੁੱਪ ਵਿੱਚੋਂ ਕੋਈ ਵੀ ਚੁਣਿਆ ਜਾ ਸਕਦਾ ਹੈ, ਇਸ ਲਈ ਇਸ ਗਿਣਤੀ ਨੂੰ ਕੁੱਲ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਕੁੱਲ ਵਿਦਿਆਰਥੀ = 67।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਗਣਿਤ ਅਤੇ ਅੰਗਰੇਜ਼ੀ ਦੋਵਾਂ ਲਈ ਗਿਣਤੀ ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੀ ਹੈ = 10।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>10</span><span>67</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>10</span><span>67</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q803"><a href="#top">Back to top ↑</a>QL-803 · Exactly one subject</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>In a group of 66 students, 28 students passed Mathematics, 24 students passed English, and 7 students passed both Mathematics and English. What is the probability that a randomly selected student passed exactly one of the two subjects?</h3></div>
+<div class="lang hi" lang="hi"><h3>66 अभ्यर्थियों के एक समूह में 28 सेक्शन A में उत्तीर्ण हैं, 24 सेक्शन B में उत्तीर्ण हैं और 7 दोनों में उत्तीर्ण हैं। यादृच्छिक रूप से चुने गए अभ्यर्थी के ठीक एक शर्त को पूरा करने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>66 ਉਮੀਦਵਾਰਾਂ ਦੇ ਇੱਕ ਸਮੂਹ ਵਿੱਚ 28 ਸੈਕਸ਼ਨ A ਵਿੱਚ ਪਾਸ ਹਨ, 24 ਸੈਕਸ਼ਨ B ਵਿੱਚ ਪਾਸ ਹਨ ਅਤੇ 7 ਦੋਵਾਂ ਵਿੱਚ ਪਾਸ ਹਨ। ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਉਮੀਦਵਾਰ ਦੇ ਠੀਕ ਇੱਕ ਸ਼ਰਤ ਨੂੰ ਪੂਰਾ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>19</span><span>33</span></span></span><span class="opt"><b>B</b><span class="frac"><span>14</span><span>33</span></span></span><span class="opt"><b>C</b><span class="frac"><span>20</span><span>33</span></span></span><span class="opt"><b>D</b><span class="frac"><span>26</span><span>33</span></span></span><span class="opt"><b>E</b><span class="frac"><span>15</span><span>22</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use inclusion–exclusion so that members belonging to both groups are not counted twice.</p>
+<p><b>Step 1</b> &nbsp; For exactly one condition, remove the overlap once from each group.</p>
+<p><b>Step 2</b> &nbsp; Required people = 28 + 24 - 2 × 7 = 38.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>38</span><span>66</span></span> = <span class="frac"><span>19</span><span>33</span></span>.</p>
+<p><b>Key point</b> &nbsp; Adding two group counts includes their overlap twice; inclusion–exclusion corrects that double counting.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>19</span><span>33</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; यह हल प्रश्न में दिए अभ्यर्थी/अभ्यर्थियों के उसी समूह पर आधारित है। समावेशन–बहिष्करण का उपयोग करें, ताकि दोनों समूहों में आने वाले सदस्यों को दो बार न गिना जाए। प्रश्न में दिए विद्यार्थी/विद्यार्थियों के उसी समूह को आधार मानें।</p>
+<p><b>चरण 1</b> &nbsp; ठीक एक शर्त पूरी करने वालों के लिए साझा भाग को दोनों समूहों से एक-एक बार हटाएँ।</p>
+<p><b>चरण 2</b> &nbsp; आवश्यक लोग = 28 + 24 - 2 × 7 = 38।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>38</span><span>66</span></span> = <span class="frac"><span>19</span><span>33</span></span> है।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; दोनों समूहों की संख्याएँ सीधे जोड़ने पर साझा भाग दो बार गिना जाता है; समावेशन–बहिष्करण इस दोहरी गिनती को ठीक करता है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>19</span><span>33</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਇਹ ਹੱਲ ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਉਮੀਦਵਾਰ/ਉਮੀਦਵਾਰਾਂ ਦੇ ਉਸੇ ਸਮੂਹ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ। ਸਮਾਵੇਸ਼–ਬਹਿਸ਼ਕਰਨ ਵਰਤੋ, ਤਾਂ ਜੋ ਦੋਵੇਂ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਮੈਂਬਰ ਦੋ ਵਾਰ ਨਾ ਗਿਣੇ ਜਾਣ। ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਵਿਦਿਆਰਥੀ/ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਉਸੇ ਸਮੂਹ ਨੂੰ ਆਧਾਰ ਮੰਨੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਠੀਕ ਇੱਕ ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਵਾਲਿਆਂ ਲਈ ਸਾਂਝੇ ਹਿੱਸੇ ਨੂੰ ਦੋਵੇਂ ਸਮੂਹਾਂ ਵਿੱਚੋਂ ਇੱਕ-ਇੱਕ ਵਾਰ ਹਟਾਓ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਲੋੜੀਂਦਾ ਲੋਕ = 28 + 24 - 2 × 7 = 38।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>38</span><span>66</span></span> = <span class="frac"><span>19</span><span>33</span></span> ਹੈ।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਦੋਵੇਂ ਸਮੂਹਾਂ ਦੀਆਂ ਗਿਣਤੀਆਂ ਸਿੱਧੀਆਂ ਜੋੜਨ ਤੇ ਸਾਂਝਾ ਹਿੱਸਾ ਦੋ ਵਾਰ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ; ਸਮਾਵੇਸ਼–ਬਹਿਸ਼ਕਰਨ ਇਸ ਦੋਹਰੀ ਗਿਣਤੀ ਨੂੰ ਠੀਕ ਕਰਦਾ ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>19</span><span>33</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>Of 67 students, 28 passed Mathematics, 24 passed English and 9 passed both subjects. One student is chosen at random. What is the probability that this student passed exactly one of the two subjects?</h3></div>
+<div class="lang hi" lang="hi"><h3>67 विद्यार्थियों में से 28 गणित में पास हुए, 24 अंग्रेज़ी में पास हुए और 9 दोनों विषय में पास हुए। एक विद्यार्थी को बिना देखे चुनते हैं। उसके केवल एक में पास होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>67 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ 28 ਗਣਿਤ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ, 24 ਅੰਗਰੇਜ਼ੀ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਅਤੇ 9 ਦੋਵੇਂ ਵਿਸ਼ੇ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ। ਇੱਕ ਵਿਦਿਆਰਥੀ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਸਿਰਫ਼ ਇੱਕ ਵਿਸ਼ਾ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>34</span><span>67</span></span></span><span class="opt"><b>B</b><span class="frac"><span>33</span><span>67</span></span></span><span class="opt"><b>C</b><span class="frac"><span>35</span><span>67</span></span></span><span class="opt"><b>D</b><span class="frac"><span>52</span><span>67</span></span></span><span class="opt"><b>E</b><span class="frac"><span>43</span><span>67</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Remove the 9 students who passed both from each count. Add the two remaining counts because we want exactly one of the two subjects.</p>
+<p><b>Step 1</b> &nbsp; Only Mathematics = 28 - 9 = 19.</p>
+<p><b>Step 2</b> &nbsp; Only English = 24 - 9 = 15.</p>
+<p><b>Step 3</b> &nbsp; Exactly one = 19 + 15 = 34.</p>
+<p><b>Step 4</b> &nbsp; Probability = <span class="frac"><span>34</span><span>67</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>34</span><span>67</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; दोनों में शामिल 9 विद्यार्थी हर गिनती से घटाएँ। फिर दोनों बची हुई गिनतियाँ जोड़ें क्योंकि हमें केवल एक में शामिल विद्यार्थी चाहिए।</p>
+<p><b>चरण 1</b> &nbsp; केवल गणित = 28 - 9 = 19।</p>
+<p><b>चरण 2</b> &nbsp; केवल अंग्रेज़ी = 24 - 9 = 15।</p>
+<p><b>चरण 3</b> &nbsp; केवल एक = 19 + 15 = 34।</p>
+<p><b>चरण 4</b> &nbsp; प्रायिकता = <span class="frac"><span>34</span><span>67</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>34</span><span>67</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਦੋਵਾਂ ਵਿੱਚ ਸ਼ਾਮਲ 9 ਵਿਦਿਆਰਥੀ ਹਰ ਗਿਣਤੀ ਵਿੱਚੋਂ ਘਟਾਓ। ਫਿਰ ਦੋਵੇਂ ਬਚੀਆਂ ਗਿਣਤੀਆਂ ਜੋੜੋ ਕਿਉਂਕਿ ਸਾਨੂੰ ਸਿਰਫ਼ ਇੱਕ ਵਿੱਚ ਸ਼ਾਮਲ ਵਿਦਿਆਰਥੀ ਚਾਹੀਦੇ ਹਨ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਸਿਰਫ਼ ਗਣਿਤ = 28 - 9 = 19।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਸਿਰਫ਼ ਅੰਗਰੇਜ਼ੀ = 24 - 9 = 15।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਸਿਰਫ਼ ਇੱਕ = 19 + 15 = 34।</p>
+<p><b>ਕਦਮ 4</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>34</span><span>67</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>34</span><span>67</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q804"><a href="#top">Back to top ↑</a>QL-804 · Neither subject</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>In a group of 68 students, 25 students passed Mathematics, 23 students passed English, and 6 students passed both Mathematics and English. What is the probability that a randomly selected student passed neither subject?</h3></div>
+<div class="lang hi" lang="hi"><h3>68 विद्यार्थियों के एक समूह में 25 गणित में उत्तीर्ण हैं, 23 अंग्रेज़ी में उत्तीर्ण हैं और 6 दोनों में उत्तीर्ण हैं। यादृच्छिक रूप से चुने गए विद्यार्थी के किसी भी शर्त को पूरा न करने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>68 ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਇੱਕ ਸਮੂਹ ਵਿੱਚ 25 ਗਣਿਤ ਵਿੱਚ ਪਾਸ ਹਨ, 23 ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਪਾਸ ਹਨ ਅਤੇ 6 ਦੋਵਾਂ ਵਿੱਚ ਪਾਸ ਹਨ। ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਵਿਦਿਆਰਥੀ ਦੇ ਕਿਸੇ ਵੀ ਸ਼ਰਤ ਨੂੰ ਪੂਰਾ ਨਾ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>7</span><span>17</span></span></span><span class="opt"><b>B</b><span class="frac"><span>21</span><span>34</span></span></span><span class="opt"><b>C</b><span class="frac"><span>12</span><span>17</span></span></span><span class="opt"><b>D</b><span class="frac"><span>13</span><span>34</span></span></span><span class="opt"><b>E</b><span class="frac"><span>6</span><span>17</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use inclusion–exclusion to find those in at least one group, then subtract that count from the total.</p>
+<p><b>Step 1</b> &nbsp; First find those satisfying at least one condition: 25 + 23 - 6 = 42.</p>
+<p><b>Step 2</b> &nbsp; People satisfying neither condition = 68 - 42 = 26.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>26</span><span>68</span></span> = <span class="frac"><span>13</span><span>34</span></span>.</p>
+<p><b>Key point</b> &nbsp; Adding two group counts includes their overlap twice; inclusion–exclusion corrects that double counting.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>13</span><span>34</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहले समावेशन–बहिष्करण से कम-से-कम एक समूह में आने वालों की संख्या ज्ञात करें, फिर उसे कुल से घटाएँ। प्रश्न में दिए विद्यार्थी/विद्यार्थियों के उसी समूह को आधार मानें।</p>
+<p><b>चरण 1</b> &nbsp; पहले कम-से-कम एक शर्त पूरी करने वालों की संख्या ज्ञात करें: 25 + 23 - 6 = 42।</p>
+<p><b>चरण 2</b> &nbsp; किसी भी शर्त को पूरा न करने वाले लोगों की संख्या = 68 - 42 = 26।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>26</span><span>68</span></span> = <span class="frac"><span>13</span><span>34</span></span> है।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; दोनों समूहों की संख्याएँ सीधे जोड़ने पर साझा भाग दो बार गिना जाता है; समावेशन–बहिष्करण इस दोहरी गिनती को ठीक करता है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>13</span><span>34</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲਾਂ ਸਮਾਵੇਸ਼–ਬਹਿਸ਼ਕਰਨ ਨਾਲ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਸਮੂਹ ਵਿੱਚ ਆਉਣ ਵਾਲਿਆਂ ਦੀ ਗਿਣਤੀ ਕੱਢੋ, ਫਿਰ ਉਸ ਨੂੰ ਕੁੱਲ ਵਿੱਚੋਂ ਘਟਾਓ। ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਵਿਦਿਆਰਥੀ/ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਉਸੇ ਸਮੂਹ ਨੂੰ ਆਧਾਰ ਮੰਨੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਪਹਿਲਾਂ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਵਾਲਿਆਂ ਦੀ ਗਿਣਤੀ ਕੱਢੋ: 25 + 23 - 6 = 42।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਕਿਸੇ ਵੀ ਸ਼ਰਤ ਨੂੰ ਪੂਰਾ ਨਾ ਕਰਨ ਵਾਲੇ ਲੋਕਾਂ ਦੀ ਗਿਣਤੀ = 68 - 42 = 26।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>26</span><span>68</span></span> = <span class="frac"><span>13</span><span>34</span></span> ਹੈ।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਦੋਵੇਂ ਸਮੂਹਾਂ ਦੀਆਂ ਗਿਣਤੀਆਂ ਸਿੱਧੀਆਂ ਜੋੜਨ ਤੇ ਸਾਂਝਾ ਹਿੱਸਾ ਦੋ ਵਾਰ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ; ਸਮਾਵੇਸ਼–ਬਹਿਸ਼ਕਰਨ ਇਸ ਦੋਹਰੀ ਗਿਣਤੀ ਨੂੰ ਠੀਕ ਕਰਦਾ ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>13</span><span>34</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>Of 74 students, 31 passed Mathematics, 29 passed English and 11 passed both subjects. One student is chosen at random. What is the probability that this student passed neither subject?</h3></div>
+<div class="lang hi" lang="hi"><h3>74 विद्यार्थियों में से 31 गणित में पास हुए, 29 अंग्रेज़ी में पास हुए और 11 दोनों विषय में पास हुए। एक विद्यार्थी को बिना देखे चुनते हैं। उसके दोनों में से किसी में भी पास न होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>74 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ 31 ਗਣਿਤ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ, 29 ਅੰਗਰੇਜ਼ੀ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਅਤੇ 11 ਦੋਵੇਂ ਵਿਸ਼ੇ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ। ਇੱਕ ਵਿਦਿਆਰਥੀ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਦੋਵਾਂ ਵਿੱਚੋਂ ਕੋਈ ਵੀ ਪਾਸ ਨਾ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>13</span><span>37</span></span></span><span class="opt"><b>B</b><span class="frac"><span>49</span><span>74</span></span></span><span class="opt"><b>C</b><span class="frac"><span>30</span><span>37</span></span></span><span class="opt"><b>D</b><span class="frac"><span>25</span><span>74</span></span></span><span class="opt"><b>E</b><span class="frac"><span>12</span><span>37</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; First count the students who passed at least one of the two subjects. Subtract this count from the total to find how many passed neither.</p>
+<p><b>Step 1</b> &nbsp; Adding the two counts = 31 + 29 = 60.</p>
+<p><b>Step 2</b> &nbsp; The 11 students who passed both are counted twice in this sum. At least one = 60 - 11 = 49.</p>
+<p><b>Step 3</b> &nbsp; Neither = 74 - 49 = 25.</p>
+<p><b>Step 4</b> &nbsp; Probability = <span class="frac"><span>25</span><span>74</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>25</span><span>74</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहले कम से कम एक में पास होने वाले विद्यार्थी गिनें। फिर यह गिनती कुल संख्या से घटाएँ।</p>
+<p><b>चरण 1</b> &nbsp; दोनों गिनतियों का जोड़ = 31 + 29 = 60।</p>
+<p><b>चरण 2</b> &nbsp; इस जोड़ में 11 विद्यार्थी दो बार गिने गए हैं। कम से कम एक = 60 - 11 = 49।</p>
+<p><b>चरण 3</b> &nbsp; कोई भी नहीं = 74 - 49 = 25।</p>
+<p><b>चरण 4</b> &nbsp; प्रायिकता = <span class="frac"><span>25</span><span>74</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>25</span><span>74</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲਾਂ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਪਾਸ ਕਰਨ ਵਾਲੇ ਵਿਦਿਆਰਥੀ ਗਿਣੋ। ਫਿਰ ਇਹ ਗਿਣਤੀ ਕੁੱਲ ਗਿਣਤੀ ਵਿੱਚੋਂ ਘਟਾਓ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਦੋਵਾਂ ਗਿਣਤੀਆਂ ਦਾ ਜੋੜ = 31 + 29 = 60।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਇਸ ਜੋੜ ਵਿੱਚ 11 ਵਿਦਿਆਰਥੀ ਦੋ ਵਾਰ ਗਿਣੇ ਗਏ ਹਨ। ਘੱਟੋ-ਘੱਟ ਇੱਕ = 60 - 11 = 49।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਕੋਈ ਵੀ ਨਹੀਂ = 74 - 49 = 25।</p>
+<p><b>ਕਦਮ 4</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>25</span><span>74</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>25</span><span>74</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q805"><a href="#top">Back to top ↑</a>QL-805 · Choosing a plan</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>A customer chooses either Plan A or Plan B, and the two choices are mutually exclusive. If P(A) = <span class="frac"><span>1</span><span>10</span></span> and P(B) = <span class="frac"><span>1</span><span>5</span></span>, find the probability of choosing one of the two plans.</h3></div>
+<div class="lang hi" lang="hi"><h3>एक अभ्यर्थी को छात्रवृत्ति A या छात्रवृत्ति B में से कोई एक मिल सकती है, दोनों नहीं। यदि P(A) = <span class="frac"><span>1</span><span>10</span></span> और P(B) = <span class="frac"><span>1</span><span>5</span></span> है, तो अभ्यर्थी को कोई छात्रवृत्ति मिलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਸਕਾਲਰਸ਼ਿਪ A ਜਾਂ ਸਕਾਲਰਸ਼ਿਪ B ਵਿੱਚੋਂ ਕੋਈ ਇੱਕ ਮਿਲ ਸਕਦੀ ਹੈ, ਦੋਵੇਂ ਨਹੀਂ। ਜੇ P(A) = <span class="frac"><span>1</span><span>10</span></span> ਅਤੇ P(B) = <span class="frac"><span>1</span><span>5</span></span> ਹੈ, ਤਾਂ ਉਮੀਦਵਾਰ ਨੂੰ ਕੋਈ ਸਕਾਲਰਸ਼ਿਪ ਮਿਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>7</span><span>10</span></span></span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>5</span></span></span><span class="opt"><b>C</b><span class="frac"><span>3</span><span>11</span></span></span><span class="opt"><b>D</b><span class="frac"><span>3</span><span>10</span></span></span><span class="opt"><b>E</b><span class="frac"><span>2</span><span>5</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The events are mutually exclusive, so add their probabilities; there is no overlap to subtract.</p>
+<p><b>Step 1</b> &nbsp; The two events are mutually exclusive, so they cannot happen together and there is no overlap to subtract.</p>
+<p><b>Step 2</b> &nbsp; P(A or B) = P(A) + P(B) = <span class="frac"><span>1</span><span>10</span></span> + <span class="frac"><span>1</span><span>5</span></span>.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>3</span><span>10</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>3</span><span>10</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; यह हल प्रश्न में दिए अभ्यर्थी/अभ्यर्थियों के उसी समूह पर आधारित है। घटनाएँ परस्पर अपवर्ती हैं, इसलिए उनकी प्रायिकताएँ जोड़ें; घटाने के लिए कोई साझा भाग नहीं है।</p>
+<p><b>चरण 1</b> &nbsp; दोनों घटनाएँ परस्पर अपवर्ती हैं, इसलिए वे एक साथ घटित नहीं हो सकतीं और घटाने के लिए कोई साझा भाग नहीं है।</p>
+<p><b>चरण 2</b> &nbsp; P(A या B) = P(A) + P(B) = <span class="frac"><span>1</span><span>10</span></span> + <span class="frac"><span>1</span><span>5</span></span>।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>3</span><span>10</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>3</span><span>10</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਇਹ ਹੱਲ ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਉਮੀਦਵਾਰ/ਉਮੀਦਵਾਰਾਂ ਦੇ ਉਸੇ ਸਮੂਹ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ। ਘਟਨਾਵਾਂ ਪਰਸਪਰ ਅਲੱਗ ਹਨ, ਇਸ ਲਈ ਉਨ੍ਹਾਂ ਦੀਆਂ ਸੰਭਾਵਨਾਵਾਂ ਜੋੜੋ; ਘਟਾਉਣ ਲਈ ਕੋਈ ਸਾਂਝਾ ਹਿੱਸਾ ਨਹੀਂ ਹੈ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਦੋਵੇਂ ਘਟਨਾਵਾਂ ਪਰਸਪਰ ਅਲੱਗ ਹਨ, ਇਸ ਲਈ ਉਹ ਇਕੱਠੇ ਨਹੀਂ ਘਟ ਸਕਦੀਆਂ ਅਤੇ ਘਟਾਉਣ ਲਈ ਕੋਈ ਸਾਂਝਾ ਹਿੱਸਾ ਨਹੀਂ ਹੈ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; P(A ਜਾਂ B) = P(A) + P(B) = <span class="frac"><span>1</span><span>10</span></span> + <span class="frac"><span>1</span><span>5</span></span>।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>10</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>10</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>A customer can choose Plan A, Plan B or neither, but cannot choose both. The probability of choosing Plan A is <span class="frac"><span>1</span><span>13</span></span> and that of choosing Plan B is <span class="frac"><span>2</span><span>13</span></span>. What is the probability of choosing either plan?</h3></div>
+<div class="lang hi" lang="hi"><h3>एक ग्राहक योजना क या योजना ख चुन सकता है या दोनों में से कोई भी नहीं चुन सकता। वह दोनों योजनाएँ एक साथ नहीं ले सकता। योजना क चुनने की प्रायिकता <span class="frac"><span>1</span><span>13</span></span> और योजना ख चुनने की <span class="frac"><span>2</span><span>13</span></span> है। किसी एक योजना को चुनने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਗਾਹਕ ਯੋਜਨਾ ਕ ਜਾਂ ਯੋਜਨਾ ਖ ਚੁਣ ਸਕਦਾ ਹੈ ਜਾਂ ਦੋਵਾਂ ਵਿੱਚੋਂ ਕੋਈ ਵੀ ਨਹੀਂ ਚੁਣ ਸਕਦਾ। ਉਹ ਦੋਵੇਂ ਯੋਜਨਾਵਾਂ ਇਕੱਠੀਆਂ ਨਹੀਂ ਲੈ ਸਕਦਾ। ਯੋਜਨਾ ਕ ਚੁਣਨ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>13</span></span> ਅਤੇ ਯੋਜਨਾ ਖ ਚੁਣਨ ਦੀ <span class="frac"><span>2</span><span>13</span></span> ਹੈ। ਕੋਈ ਇੱਕ ਯੋਜਨਾ ਚੁਣਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>10</span><span>13</span></span></span><span class="opt"><b>B</b><span class="frac"><span>2</span><span>13</span></span></span><span class="opt"><b>C</b><span class="frac"><span>3</span><span>14</span></span></span><span class="opt"><b>D</b><span class="frac"><span>3</span><span>13</span></span></span><span class="opt"><b>E</b><span class="frac"><span>4</span><span>13</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The same person cannot get both. Add the two probabilities because no one is counted twice.</p>
+<p><b>Step 1</b> &nbsp; Write both fractions with 13 as the denominator so the parts are the same size.</p>
+<p><b>Step 2</b> &nbsp; Plan A = <span class="frac"><span>1</span><span>13</span></span>.</p>
+<p><b>Step 3</b> &nbsp; Plan B = <span class="frac"><span>2</span><span>13</span></span>.</p>
+<p><b>Step 4</b> &nbsp; Either plan = <span class="frac"><span>1</span><span>13</span></span> + <span class="frac"><span>2</span><span>13</span></span> = <span class="frac"><span>3</span><span>13</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>3</span><span>13</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; एक ही व्यक्ति को दोनों नहीं मिल सकते। दोनों प्रायिकताएँ जोड़ें क्योंकि किसी की गिनती दो बार नहीं होती।</p>
+<p><b>चरण 1</b> &nbsp; दोनों भिन्नों के हिस्से बराबर करने के लिए दोनों का हर 13 रखें।</p>
+<p><b>चरण 2</b> &nbsp; योजना क = <span class="frac"><span>1</span><span>13</span></span>।</p>
+<p><b>चरण 3</b> &nbsp; योजना ख = <span class="frac"><span>2</span><span>13</span></span>।</p>
+<p><b>चरण 4</b> &nbsp; कोई एक योजना = <span class="frac"><span>1</span><span>13</span></span> + <span class="frac"><span>2</span><span>13</span></span> = <span class="frac"><span>3</span><span>13</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>3</span><span>13</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਇੱਕੋ ਵਿਅਕਤੀ ਨੂੰ ਦੋਵੇਂ ਨਹੀਂ ਮਿਲ ਸਕਦੇ। ਦੋਵੇਂ ਸੰਭਾਵਨਾਵਾਂ ਜੋੜੋ ਕਿਉਂਕਿ ਕਿਸੇ ਦੀ ਗਿਣਤੀ ਦੋ ਵਾਰ ਨਹੀਂ ਹੁੰਦੀ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਦੋਵਾਂ ਭਿੰਨਾਂ ਦੇ ਹਿੱਸੇ ਬਰਾਬਰ ਕਰਨ ਲਈ ਦੋਵਾਂ ਦਾ ਹਰ 13 ਰੱਖੋ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਯੋਜਨਾ ਕ = <span class="frac"><span>1</span><span>13</span></span>।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਯੋਜਨਾ ਖ = <span class="frac"><span>2</span><span>13</span></span>।</p>
+<p><b>ਕਦਮ 4</b> &nbsp; ਕੋਈ ਇੱਕ ਯੋਜਨਾ = <span class="frac"><span>1</span><span>13</span></span> + <span class="frac"><span>2</span><span>13</span></span> = <span class="frac"><span>3</span><span>13</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>13</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q806"><a href="#top">Back to top ↑</a>QL-806 · Passing two sections</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>A candidate clears Section A with probability <span class="frac"><span>1</span><span>2</span></span> and Section B with probability <span class="frac"><span>1</span><span>3</span></span>. The two results are independent. Find the probability that the candidate clears both sections.</h3></div>
+<div class="lang hi" lang="hi"><h3>किसी अभ्यर्थी के सेक्शन A और सेक्शन B उत्तीर्ण करने की प्रायिकताएँ क्रमशः <span class="frac"><span>1</span><span>2</span></span> और <span class="frac"><span>1</span><span>3</span></span> हैं। दोनों परिणाम स्वतंत्र हैं। अभ्यर्थी के दोनों सेक्शन उत्तीर्ण करने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਕਿਸੇ ਉਮੀਦਵਾਰ ਦੇ ਸੈਕਸ਼ਨ A ਅਤੇ ਸੈਕਸ਼ਨ B ਪਾਸ ਕਰਨ ਦੀਆਂ ਸੰਭਾਵਨਾਵਾਂ ਕ੍ਰਮਵਾਰ <span class="frac"><span>1</span><span>2</span></span> ਅਤੇ <span class="frac"><span>1</span><span>3</span></span> ਹਨ। ਦੋਵੇਂ ਪਰਿਣਾਮ ਸੁਤੰਤਰ ਹਨ। ਉਮੀਦਵਾਰ ਦੇ ਦੋਵੇਂ ਸੈਕਸ਼ਨ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>7</span></span></span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>6</span></span></span><span class="opt"><b>C</b><span class="frac"><span>5</span><span>6</span></span></span><span class="opt"><b>D</b>0</span><span class="opt"><b>E</b><span class="frac"><span>1</span><span>3</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The events are independent, so multiply their probabilities to obtain the probability that both occur.</p>
+<p><b>Step 1</b> &nbsp; The two results are independent, so the outcome of one does not change the probability of the other.</p>
+<p><b>Step 2</b> &nbsp; P(both) = P(A) × P(B) = <span class="frac"><span>1</span><span>2</span></span> × <span class="frac"><span>1</span><span>3</span></span>.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>6</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>6</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; घटनाएँ स्वतंत्र हैं, इसलिए दोनों के एक साथ घटित होने की प्रायिकता के लिए उनकी प्रायिकताओं को गुणा करें। प्रश्न में दिए अभ्यर्थी/अभ्यर्थियों के संदर्भ को ही पूरे हल में बनाए रखें।</p>
+<p><b>चरण 1</b> &nbsp; दोनों परिणाम स्वतंत्र हैं, इसलिए एक परिणाम दूसरे की प्रायिकता को नहीं बदलता।</p>
+<p><b>चरण 2</b> &nbsp; P(दोनों घटनाएँ) = P(A) × P(B) = <span class="frac"><span>1</span><span>2</span></span> × <span class="frac"><span>1</span><span>3</span></span>।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>6</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>6</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਘਟਨਾਵਾਂ ਸੁਤੰਤਰ ਹਨ, ਇਸ ਲਈ ਦੋਵੇਂ ਇਕੱਠੇ ਘਟਣ ਦੀ ਸੰਭਾਵਨਾ ਲਈ ਉਨ੍ਹਾਂ ਦੀਆਂ ਸੰਭਾਵਨਾਵਾਂ ਨੂੰ ਗੁਣਾ ਕਰੋ। ਹੱਲ ਵਿੱਚ ਸਵਾਲ ਵਾਲੇ ਉਮੀਦਵਾਰ/ਉਮੀਦਵਾਰਾਂ ਦਾ ਹੀ ਸੰਦਰਭ ਬਣਾਈ ਰੱਖੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਦੋਵੇਂ ਪਰਿਣਾਮ ਸੁਤੰਤਰ ਹਨ, ਇਸ ਲਈ ਇੱਕ ਪਰਿਣਾਮ ਦੂਜੇ ਦੀ ਸੰਭਾਵਨਾ ਨੂੰ ਨਹੀਂ ਬਦਲਦਾ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; P(ਦੋਵੇਂ ਘਟਨਾਵਾਂ) = P(A) × P(B) = <span class="frac"><span>1</span><span>2</span></span> × <span class="frac"><span>1</span><span>3</span></span>।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>6</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>6</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>The probability that a candidate passes Section A is <span class="frac"><span>1</span><span>3</span></span>. For Section B, it is <span class="frac"><span>1</span><span>3</span></span>. The results are independent. What is the probability of passing both sections?</h3></div>
+<div class="lang hi" lang="hi"><h3>एक अभ्यर्थी के खंड क में पास होने की प्रायिकता <span class="frac"><span>1</span><span>3</span></span> और खंड ख में पास होने की <span class="frac"><span>1</span><span>3</span></span> है। दोनों परिणाम स्वतंत्र हैं। दोनों खंडों में पास होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਉਮੀਦਵਾਰ ਦੇ ਭਾਗ ਪਹਿਲਾ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>3</span></span> ਅਤੇ ਭਾਗ ਦੂਜਾ ਪਾਸ ਕਰਨ ਦੀ <span class="frac"><span>1</span><span>3</span></span> ਹੈ। ਦੋਵੇਂ ਪਰਿਣਾਮ ਸੁਤੰਤਰ ਹਨ। ਦੋਵੇਂ ਭਾਗ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b>0</span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>9</span></span></span><span class="opt"><b>C</b><span class="frac"><span>2</span><span>3</span></span></span><span class="opt"><b>D</b><span class="frac"><span>2</span><span>9</span></span></span><span class="opt"><b>E</b><span class="frac"><span>8</span><span>9</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The results are independent, so one result does not change the chance of the other. Multiply the two probabilities to find the chance of both.</p>
+<p><b>Step 1</b> &nbsp; Passing Section A = <span class="frac"><span>1</span><span>3</span></span>.</p>
+<p><b>Step 2</b> &nbsp; Passing Section B = <span class="frac"><span>1</span><span>3</span></span>.</p>
+<p><b>Step 3</b> &nbsp; Multiply the top numbers together and the bottom numbers together. <span class="frac"><span>1</span><span>3</span></span> × <span class="frac"><span>1</span><span>3</span></span> = (1 × 1)/(3 × 3).</p>
+<p><b>Step 4</b> &nbsp; Passing both sections = <span class="frac"><span>1</span><span>9</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>9</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; दोनों परिणाम स्वतंत्र हैं, इसलिए एक परिणाम से दूसरे की प्रायिकता नहीं बदलती। दोनों के एक साथ होने की प्रायिकता निकालने के लिए दोनों प्रायिकताएँ गुणा करें।</p>
+<p><b>चरण 1</b> &nbsp; अभ्यर्थी का खंड क में पास होना = <span class="frac"><span>1</span><span>3</span></span>।</p>
+<p><b>चरण 2</b> &nbsp; खंड ख में पास होना = <span class="frac"><span>1</span><span>3</span></span>।</p>
+<p><b>चरण 3</b> &nbsp; ऊपर की संख्याओं को आपस में और नीचे की संख्याओं को आपस में गुणा करें। <span class="frac"><span>1</span><span>3</span></span> × <span class="frac"><span>1</span><span>3</span></span> = (1 × 1)/(3 × 3)।</p>
+<p><b>चरण 4</b> &nbsp; दोनों खंडों में पास होना = <span class="frac"><span>1</span><span>9</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>9</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਦੋਵੇਂ ਪਰਿਣਾਮ ਸੁਤੰਤਰ ਹਨ, ਇਸ ਲਈ ਇੱਕ ਪਰਿਣਾਮ ਨਾਲ ਦੂਜੇ ਦੀ ਸੰਭਾਵਨਾ ਨਹੀਂ ਬਦਲਦੀ। ਦੋਵਾਂ ਦੇ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੱਢਣ ਲਈ ਦੋਵੇਂ ਸੰਭਾਵਨਾਵਾਂ ਗੁਣਾ ਕਰੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਉਮੀਦਵਾਰ ਦਾ ਭਾਗ ਪਹਿਲਾ ਪਾਸ ਕਰਨਾ = <span class="frac"><span>1</span><span>3</span></span>।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਭਾਗ ਦੂਜਾ ਪਾਸ ਕਰਨਾ = <span class="frac"><span>1</span><span>3</span></span>।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਉੱਪਰਲੀਆਂ ਸੰਖਿਆਵਾਂ ਨੂੰ ਆਪਸ ਵਿੱਚ ਅਤੇ ਹੇਠਲੀਆਂ ਨੂੰ ਆਪਸ ਵਿੱਚ ਗੁਣਾ ਕਰੋ। <span class="frac"><span>1</span><span>3</span></span> × <span class="frac"><span>1</span><span>3</span></span> = (1 × 1)/(3 × 3)।</p>
+<p><b>ਕਦਮ 4</b> &nbsp; ਦੋਵੇਂ ਭਾਗ ਪਾਸ ਕਰਨਾ = <span class="frac"><span>1</span><span>9</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>9</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q807"><a href="#top">Back to top ↑</a>QL-807 · Finding how many passed both subjects</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; HARD &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>For a group of 62 students, P(Mathematics) = <span class="frac"><span>23</span><span>62</span></span>, P(English) = <span class="frac"><span>21</span><span>62</span></span>, and P(Mathematics or English) = <span class="frac"><span>39</span><span>62</span></span>. Find P(Mathematics and English).</h3></div>
+<div class="lang hi" lang="hi"><h3>62 अभ्यर्थियों के एक समूह के लिए P(सेक्शन A) = <span class="frac"><span>23</span><span>62</span></span>, P(सेक्शन B) = <span class="frac"><span>21</span><span>62</span></span> और P(सेक्शन A या सेक्शन B) = <span class="frac"><span>39</span><span>62</span></span> है। P(सेक्शन A और सेक्शन B) ज्ञात करें।</h3></div>
+<div class="lang pa" lang="pa"><h3>62 ਉਮੀਦਵਾਰਾਂ ਦੇ ਇੱਕ ਸਮੂਹ ਲਈ P(ਸੈਕਸ਼ਨ A) = <span class="frac"><span>23</span><span>62</span></span>, P(ਸੈਕਸ਼ਨ B) = <span class="frac"><span>21</span><span>62</span></span> ਅਤੇ P(ਸੈਕਸ਼ਨ A ਜਾਂ ਸੈਕਸ਼ਨ B) = <span class="frac"><span>39</span><span>62</span></span> ਹੈ। P(ਸੈਕਸ਼ਨ A ਅਤੇ ਸੈਕਸ਼ਨ B) ਕੱਢੋ।</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>2</span><span>31</span></span></span><span class="opt"><b>B</b><span class="frac"><span>5</span><span>62</span></span></span><span class="opt"><b>C</b><span class="frac"><span>5</span><span>63</span></span></span><span class="opt"><b>D</b><span class="frac"><span>57</span><span>62</span></span></span><span class="opt"><b>E</b><span class="frac"><span>3</span><span>31</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use inclusion–exclusion so that members belonging to both groups are not counted twice.</p>
+<p><b>Step 1</b> &nbsp; Apply P(A  ∪  B) = P(A) + P(B) - P(A  ∩  B).</p>
+<p><b>Step 2</b> &nbsp; In counts, the overlap is 23 + 21 - 39 = 5.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>5</span><span>62</span></span>.</p>
+<p><b>Key point</b> &nbsp; Adding two group counts includes their overlap twice; inclusion–exclusion corrects that double counting.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>5</span><span>62</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; यह हल प्रश्न में दिए अभ्यर्थी/अभ्यर्थियों के उसी समूह पर आधारित है। समावेशन–बहिष्करण का उपयोग करें, ताकि दोनों समूहों में आने वाले सदस्यों को दो बार न गिना जाए। प्रश्न में दिए विद्यार्थी/विद्यार्थियों के उसी समूह को आधार मानें।</p>
+<p><b>चरण 1</b> &nbsp; सूत्र लगाएँ: P(A  ∪  B) = P(A) + P(B) - P(A  ∩  B)।</p>
+<p><b>चरण 2</b> &nbsp; संख्याओं के रूप में साझा भाग = 23 + 21 - 39 = 5।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>5</span><span>62</span></span> है।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; दोनों समूहों की संख्याएँ सीधे जोड़ने पर साझा भाग दो बार गिना जाता है; समावेशन–बहिष्करण इस दोहरी गिनती को ठीक करता है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>5</span><span>62</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਇਹ ਹੱਲ ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਉਮੀਦਵਾਰ/ਉਮੀਦਵਾਰਾਂ ਦੇ ਉਸੇ ਸਮੂਹ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ। ਸਮਾਵੇਸ਼–ਬਹਿਸ਼ਕਰਨ ਵਰਤੋ, ਤਾਂ ਜੋ ਦੋਵੇਂ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਮੈਂਬਰ ਦੋ ਵਾਰ ਨਾ ਗਿਣੇ ਜਾਣ। ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਵਿਦਿਆਰਥੀ/ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਉਸੇ ਸਮੂਹ ਨੂੰ ਆਧਾਰ ਮੰਨੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਸੂਤਰ ਲਗਾਓ: P(A  ∪  B) = P(A) + P(B) - P(A  ∩  B)।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਗਿਣਤੀਆਂ ਦੇ ਰੂਪ ਵਿੱਚ ਸਾਂਝਾ ਹਿੱਸਾ = 23 + 21 - 39 = 5।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>5</span><span>62</span></span> ਹੈ।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਦੋਵੇਂ ਸਮੂਹਾਂ ਦੀਆਂ ਗਿਣਤੀਆਂ ਸਿੱਧੀਆਂ ਜੋੜਨ ਤੇ ਸਾਂਝਾ ਹਿੱਸਾ ਦੋ ਵਾਰ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ; ਸਮਾਵੇਸ਼–ਬਹਿਸ਼ਕਰਨ ਇਸ ਦੋਹਰੀ ਗਿਣਤੀ ਨੂੰ ਠੀਕ ਕਰਦਾ ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>5</span><span>62</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; HARD &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>Of 68 students, 25 passed Mathematics and 23 passed English. In all, 41 passed at least one of the two subjects. One student is chosen at random. What is the probability that this student passed both subjects?</h3></div>
+<div class="lang hi" lang="hi"><h3>68 विद्यार्थियों में से 25 गणित में पास हुए और 23 अंग्रेज़ी में पास हुए। कुल 41 कम से कम एक में पास हुए। एक विद्यार्थी को बिना देखे चुनते हैं। उसके दोनों में पास होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>68 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ 25 ਗਣਿਤ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਅਤੇ 23 ਅੰਗਰੇਜ਼ੀ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ। ਕੁੱਲ 41 ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ। ਇੱਕ ਵਿਦਿਆਰਥੀ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਦੋਵੇਂ ਵਿਸ਼ੇ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>3</span><span>34</span></span></span><span class="opt"><b>B</b><span class="frac"><span>7</span><span>68</span></span></span><span class="opt"><b>C</b><span class="frac"><span>7</span><span>69</span></span></span><span class="opt"><b>D</b><span class="frac"><span>61</span><span>68</span></span></span><span class="opt"><b>E</b><span class="frac"><span>2</span><span>17</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Add the counts for Mathematics and English. Subtract the number who passed at least one to find how many were counted twice.</p>
+<p><b>Step 1</b> &nbsp; Adding the two counts = 25 + 23 = 48.</p>
+<p><b>Step 2</b> &nbsp; The question gives the number of students who passed at least one of the two subjects = 41.</p>
+<p><b>Step 3</b> &nbsp; Both subjects = 48 - 41 = 7.</p>
+<p><b>Step 4</b> &nbsp; Probability = <span class="frac"><span>7</span><span>68</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>7</span><span>68</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; गणित और अंग्रेज़ी की गिनतियाँ जोड़ें। इसमें से कम से कम एक में शामिल लोगों की गिनती घटाएँ ताकि दो बार गिने गए विद्यार्थी मिलें।</p>
+<p><b>चरण 1</b> &nbsp; दोनों गिनतियों का जोड़ = 25 + 23 = 48।</p>
+<p><b>चरण 2</b> &nbsp; हर व्यक्ति को एक बार गिनने पर कम से कम एक में शामिल लोगों की संख्या = 41।</p>
+<p><b>चरण 3</b> &nbsp; दोनों विषय = 48 - 41 = 7।</p>
+<p><b>चरण 4</b> &nbsp; प्रायिकता = <span class="frac"><span>7</span><span>68</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>7</span><span>68</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਗਣਿਤ ਅਤੇ ਅੰਗਰੇਜ਼ੀ ਦੀਆਂ ਗਿਣਤੀਆਂ ਜੋੜੋ। ਇਸ ਵਿੱਚੋਂ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵਿੱਚ ਸ਼ਾਮਲ ਲੋਕਾਂ ਦੀ ਗਿਣਤੀ ਘਟਾਓ ਤਾਂ ਜੋ ਦੋ ਵਾਰ ਗਿਣੇ ਗਏ ਵਿਦਿਆਰਥੀ ਮਿਲਣ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਦੋਵਾਂ ਗਿਣਤੀਆਂ ਦਾ ਜੋੜ = 25 + 23 = 48।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਹਰ ਵਿਅਕਤੀ ਨੂੰ ਇੱਕ ਵਾਰ ਗਿਣਨ ’ਤੇ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵਿੱਚ ਸ਼ਾਮਲ ਲੋਕਾਂ ਦੀ ਗਿਣਤੀ = 41।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਦੋਵੇਂ ਵਿਸ਼ੇ = 48 - 41 = 7।</p>
+<p><b>ਕਦਮ 4</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>7</span><span>68</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>7</span><span>68</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q808"><a href="#top">Back to top ↑</a>QL-808 · Excluding both and neither</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; HARD &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>In a group of 65 candidates, 27 candidates qualified in Quantitative Aptitude, 22 candidates qualified in Reasoning, and 6 candidates qualified in both Quantitative Aptitude and Reasoning. What is the probability that a randomly selected candidate qualified in exactly one of the two sections?</h3></div>
+<div class="lang hi" lang="hi"><h3>65 विद्यार्थियों के एक समूह में 27 गणित में उत्तीर्ण हैं, 22 अंग्रेज़ी में उत्तीर्ण हैं और 6 दोनों में उत्तीर्ण हैं। यादृच्छिक रूप से चुने गए विद्यार्थी के ठीक एक शर्त को पूरा करने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>65 ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਇੱਕ ਸਮੂਹ ਵਿੱਚ 27 ਗਣਿਤ ਵਿੱਚ ਪਾਸ ਹਨ, 22 ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਪਾਸ ਹਨ ਅਤੇ 6 ਦੋਵਾਂ ਵਿੱਚ ਪਾਸ ਹਨ। ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਵਿਦਿਆਰਥੀ ਦੇ ਠੀਕ ਇੱਕ ਸ਼ਰਤ ਨੂੰ ਪੂਰਾ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>43</span><span>65</span></span></span><span class="opt"><b>B</b><span class="frac"><span>28</span><span>65</span></span></span><span class="opt"><b>C</b><span class="frac"><span>36</span><span>65</span></span></span><span class="opt"><b>D</b><span class="frac"><span>37</span><span>65</span></span></span><span class="opt"><b>E</b><span class="frac"><span>38</span><span>65</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use inclusion–exclusion so that members belonging to both groups are not counted twice.</p>
+<p><b>Step 1</b> &nbsp; For exactly one condition, remove the overlap once from each group.</p>
+<p><b>Step 2</b> &nbsp; Required people = 27 + 22 - 2 × 6 = 37.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>37</span><span>65</span></span>.</p>
+<p><b>Key point</b> &nbsp; Adding two group counts includes their overlap twice; inclusion–exclusion corrects that double counting.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>37</span><span>65</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; यह हल प्रश्न में दिए विद्यार्थी/विद्यार्थियों के उसी समूह पर आधारित है। समावेशन–बहिष्करण का उपयोग करें, ताकि दोनों समूहों में आने वाले सदस्यों को दो बार न गिना जाए। प्रश्न में दिए अभ्यर्थी/अभ्यर्थियों के संदर्भ को ही पूरे हल में बनाए रखें।</p>
+<p><b>चरण 1</b> &nbsp; ठीक एक शर्त पूरी करने वालों के लिए साझा भाग को दोनों समूहों से एक-एक बार हटाएँ।</p>
+<p><b>चरण 2</b> &nbsp; आवश्यक लोग = 27 + 22 - 2 × 6 = 37।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>37</span><span>65</span></span> है।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; दोनों समूहों की संख्याएँ सीधे जोड़ने पर साझा भाग दो बार गिना जाता है; समावेशन–बहिष्करण इस दोहरी गिनती को ठीक करता है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>37</span><span>65</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਇਹ ਹੱਲ ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਵਿਦਿਆਰਥੀ/ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਉਸੇ ਸਮੂਹ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ। ਸਮਾਵੇਸ਼–ਬਹਿਸ਼ਕਰਨ ਵਰਤੋ, ਤਾਂ ਜੋ ਦੋਵੇਂ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਮੈਂਬਰ ਦੋ ਵਾਰ ਨਾ ਗਿਣੇ ਜਾਣ। ਹੱਲ ਵਿੱਚ ਸਵਾਲ ਵਾਲੇ ਉਮੀਦਵਾਰ/ਉਮੀਦਵਾਰਾਂ ਦਾ ਹੀ ਸੰਦਰਭ ਬਣਾਈ ਰੱਖੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਠੀਕ ਇੱਕ ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਵਾਲਿਆਂ ਲਈ ਸਾਂਝੇ ਹਿੱਸੇ ਨੂੰ ਦੋਵੇਂ ਸਮੂਹਾਂ ਵਿੱਚੋਂ ਇੱਕ-ਇੱਕ ਵਾਰ ਹਟਾਓ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਲੋੜੀਂਦਾ ਲੋਕ = 27 + 22 - 2 × 6 = 37।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>37</span><span>65</span></span> ਹੈ।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਦੋਵੇਂ ਸਮੂਹਾਂ ਦੀਆਂ ਗਿਣਤੀਆਂ ਸਿੱਧੀਆਂ ਜੋੜਨ ਤੇ ਸਾਂਝਾ ਹਿੱਸਾ ਦੋ ਵਾਰ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ; ਸਮਾਵੇਸ਼–ਬਹਿਸ਼ਕਰਨ ਇਸ ਦੋਹਰੀ ਗਿਣਤੀ ਨੂੰ ਠੀਕ ਕਰਦਾ ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>37</span><span>65</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>A group of 66 candidates took tests in Quantitative Aptitude and Reasoning. Of these, 20 passed neither section and 8 passed both. One candidate is chosen at random. What is the probability that this candidate passed exactly one of the two sections?</h3></div>
+<div class="lang hi" lang="hi"><h3>66 अभ्यर्थियों ने गणितीय योग्यता और तर्कशक्ति की परीक्षा दी। इनमें से 20 किसी भी खंड में पास नहीं हुए और 8 दोनों में पास हुए। एक अभ्यर्थी को बिना देखे चुनते हैं। उसके केवल एक में पास होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>66 ਉਮੀਦਵਾਰਾਂ ਨੇ ਗਣਿਤਕ ਯੋਗਤਾ ਅਤੇ ਤਰਕ ਸ਼ਕਤੀ ਦੀ ਪ੍ਰੀਖਿਆ ਦਿੱਤੀ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ 20 ਕੋਈ ਵੀ ਭਾਗ ਪਾਸ ਨਹੀਂ ਕਰ ਸਕੇ ਅਤੇ 8 ਦੋਵੇਂ ਭਾਗ ਪਾਸ ਕਰ ਗਏ। ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਸਿਰਫ਼ ਇੱਕ ਭਾਗ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>23</span><span>33</span></span></span><span class="opt"><b>B</b><span class="frac"><span>14</span><span>33</span></span></span><span class="opt"><b>C</b><span class="frac"><span>6</span><span>11</span></span></span><span class="opt"><b>D</b><span class="frac"><span>19</span><span>33</span></span></span><span class="opt"><b>E</b><span class="frac"><span>20</span><span>33</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Leave out the candidates who passed neither and those who passed both. Everyone left passed exactly one of the two sections.</p>
+<p><b>Step 1</b> &nbsp; We can add these groups because the 8 who passed both are separate from the 20 who passed neither.</p>
+<p><b>Step 2</b> &nbsp; Number to leave out = 20 + 8 = 28.</p>
+<p><b>Step 3</b> &nbsp; Exactly one = 66 - 28 = 38.</p>
+<p><b>Step 4</b> &nbsp; Probability = <span class="frac"><span>38</span><span>66</span></span> = <span class="frac"><span>19</span><span>33</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>19</span><span>33</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; जो दोनों में शामिल हैं या किसी में भी नहीं हैं, उन्हें हटा दें। बचे हुए अभ्यर्थी केवल एक में शामिल हैं।</p>
+<p><b>चरण 1</b> &nbsp; दोनों में शामिल 8 और किसी में भी शामिल न होने वाले 20 अलग-अलग लोग हैं।</p>
+<p><b>चरण 2</b> &nbsp; हटाने हैं = 20 + 8 = 28।</p>
+<p><b>चरण 3</b> &nbsp; केवल एक = 66 - 28 = 38।</p>
+<p><b>चरण 4</b> &nbsp; प्रायिकता = <span class="frac"><span>38</span><span>66</span></span> = <span class="frac"><span>19</span><span>33</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>19</span><span>33</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਜੋ ਦੋਵਾਂ ਵਿੱਚ ਸ਼ਾਮਲ ਹਨ ਜਾਂ ਕਿਸੇ ਵਿੱਚ ਵੀ ਨਹੀਂ ਹਨ, ਉਨ੍ਹਾਂ ਨੂੰ ਹਟਾ ਦਿਓ। ਬਾਕੀ ਉਮੀਦਵਾਰ ਸਿਰਫ਼ ਇੱਕ ਵਿੱਚ ਸ਼ਾਮਲ ਹਨ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਦੋਵਾਂ ਵਿੱਚ ਸ਼ਾਮਲ 8 ਅਤੇ ਕਿਸੇ ਵਿੱਚ ਵੀ ਸ਼ਾਮਲ ਨਾ ਹੋਣ ਵਾਲੇ 20 ਵੱਖ-ਵੱਖ ਲੋਕ ਹਨ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਹਟਾਉਣੇ ਹਨ = 20 + 8 = 28।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਸਿਰਫ਼ ਇੱਕ = 66 - 28 = 38।</p>
+<p><b>ਕਦਮ 4</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>38</span><span>66</span></span> = <span class="frac"><span>19</span><span>33</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>19</span><span>33</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q809"><a href="#top">Back to top ↑</a>QL-809 · At least one section</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>In a group of 70 candidates, 30 candidates qualified in Quantitative Aptitude, 26 candidates qualified in Reasoning, and 10 candidates qualified in both Quantitative Aptitude and Reasoning. What is the probability that a randomly selected candidate qualified in at least one of the two sections?</h3></div>
+<div class="lang hi" lang="hi"><h3>70 अभ्यर्थियों के एक समूह में 30 क्वांटिटेटिव एप्टीट्यूड में उत्तीर्ण हैं, 26 रीजनिंग में उत्तीर्ण हैं और 10 दोनों में उत्तीर्ण हैं। यादृच्छिक रूप से चुने गए अभ्यर्थी के कम-से-कम एक शर्त को पूरा करने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>70 ਉਮੀਦਵਾਰਾਂ ਦੇ ਇੱਕ ਸਮੂਹ ਵਿੱਚ 30 ਕੁਆਂਟੀਟੇਟਿਵ ਐਪਟੀਟਿਊਡ ਵਿੱਚ ਪਾਸ ਹਨ, 26 ਰੀਜ਼ਨਿੰਗ ਵਿੱਚ ਪਾਸ ਹਨ ਅਤੇ 10 ਦੋਵਾਂ ਵਿੱਚ ਪਾਸ ਹਨ। ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਉਮੀਦਵਾਰ ਦੇ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਸ਼ਰਤ ਨੂੰ ਪੂਰਾ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>12</span><span>35</span></span></span><span class="opt"><b>B</b><span class="frac"><span>4</span><span>5</span></span></span><span class="opt"><b>C</b><span class="frac"><span>23</span><span>35</span></span></span><span class="opt"><b>D</b><span class="frac"><span>22</span><span>35</span></span></span><span class="opt"><b>E</b><span class="frac"><span>24</span><span>35</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use inclusion–exclusion so that members belonging to both groups are not counted twice.</p>
+<p><b>Step 1</b> &nbsp; Use n(A  ∪  B) = n(A) + n(B) - n(A  ∩  B), because the 10 people in both groups would otherwise be counted twice.</p>
+<p><b>Step 2</b> &nbsp; Required people = 30 + 26 - 10 = 46.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>46</span><span>70</span></span> = <span class="frac"><span>23</span><span>35</span></span>.</p>
+<p><b>Key point</b> &nbsp; Adding two group counts includes their overlap twice; inclusion–exclusion corrects that double counting.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>23</span><span>35</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; समावेशन–बहिष्करण का उपयोग करें, ताकि दोनों समूहों में आने वाले सदस्यों को दो बार न गिना जाए। प्रश्न में दिए अभ्यर्थी/अभ्यर्थियों के संदर्भ को ही पूरे हल में बनाए रखें।</p>
+<p><b>चरण 1</b> &nbsp; n(A  ∪  B) = n(A) + n(B) - n(A  ∩  B) का उपयोग करें, क्योंकि दोनों समूहों में आने वाले 10 लोग अन्यथा दो बार गिने जाते।</p>
+<p><b>चरण 2</b> &nbsp; आवश्यक लोग = 30 + 26 - 10 = 46।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>46</span><span>70</span></span> = <span class="frac"><span>23</span><span>35</span></span> है।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; दोनों समूहों की संख्याएँ सीधे जोड़ने पर साझा भाग दो बार गिना जाता है; समावेशन–बहिष्करण इस दोहरी गिनती को ठीक करता है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>23</span><span>35</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਸਮਾਵੇਸ਼–ਬਹਿਸ਼ਕਰਨ ਵਰਤੋ, ਤਾਂ ਜੋ ਦੋਵੇਂ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਮੈਂਬਰ ਦੋ ਵਾਰ ਨਾ ਗਿਣੇ ਜਾਣ। ਹੱਲ ਵਿੱਚ ਸਵਾਲ ਵਾਲੇ ਉਮੀਦਵਾਰ/ਉਮੀਦਵਾਰਾਂ ਦਾ ਹੀ ਸੰਦਰਭ ਬਣਾਈ ਰੱਖੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; n(A  ∪  B) = n(A) + n(B) - n(A  ∩  B) ਵਰਤੋ, ਕਿਉਂਕਿ ਦੋਵੇਂ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ 10 ਲੋਕ ਨਹੀਂ ਤਾਂ ਦੋ ਵਾਰ ਗਿਣੇ ਜਾਂਦੇ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਲੋੜੀਂਦਾ ਲੋਕ = 30 + 26 - 10 = 46।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>46</span><span>70</span></span> = <span class="frac"><span>23</span><span>35</span></span> ਹੈ।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਦੋਵੇਂ ਸਮੂਹਾਂ ਦੀਆਂ ਗਿਣਤੀਆਂ ਸਿੱਧੀਆਂ ਜੋੜਨ ਤੇ ਸਾਂਝਾ ਹਿੱਸਾ ਦੋ ਵਾਰ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ; ਸਮਾਵੇਸ਼–ਬਹਿਸ਼ਕਰਨ ਇਸ ਦੋਹਰੀ ਗਿਣਤੀ ਨੂੰ ਠੀਕ ਕਰਦਾ ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>23</span><span>35</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>Of 81 candidates, 32 passed Quantitative Aptitude, 26 passed Reasoning and 12 passed both sections. One candidate is chosen at random. What is the probability that this candidate passed at least one of the two sections?</h3></div>
+<div class="lang hi" lang="hi"><h3>81 अभ्यर्थियों में से 32 गणितीय योग्यता में पास हुए, 26 तर्कशक्ति में पास हुए और 12 दोनों खंड में पास हुए। एक अभ्यर्थी को बिना देखे चुनते हैं। उसके कम से कम एक में पास होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>81 ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ 32 ਗਣਿਤਕ ਯੋਗਤਾ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ, 26 ਤਰਕ ਸ਼ਕਤੀ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਅਤੇ 12 ਦੋਵੇਂ ਭਾਗ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ। ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਭਾਗ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>35</span><span>81</span></span></span><span class="opt"><b>B</b><span class="frac"><span>58</span><span>81</span></span></span><span class="opt"><b>C</b><span class="frac"><span>46</span><span>81</span></span></span><span class="opt"><b>D</b><span class="frac"><span>5</span><span>9</span></span></span><span class="opt"><b>E</b><span class="frac"><span>47</span><span>81</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Add the counts for Quantitative Aptitude and Reasoning. Subtract the 12 candidates who passed both because they were counted twice.</p>
+<p><b>Step 1</b> &nbsp; Adding the two counts = 32 + 26 = 58.</p>
+<p><b>Step 2</b> &nbsp; The 12 candidates who passed both are counted twice in this sum. At least one = 58 - 12 = 46.</p>
+<p><b>Step 3</b> &nbsp; Total candidates = 81.</p>
+<p><b>Step 4</b> &nbsp; Probability = <span class="frac"><span>46</span><span>81</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>46</span><span>81</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; गणितीय योग्यता और तर्कशक्ति की गिनतियाँ जोड़ें। दोनों में शामिल 12 अभ्यर्थी दो बार गिने गए हैं, इसलिए उन्हें एक बार घटाएँ।</p>
+<p><b>चरण 1</b> &nbsp; दोनों गिनतियों का जोड़ = 32 + 26 = 58।</p>
+<p><b>चरण 2</b> &nbsp; इस जोड़ में 12 अभ्यर्थी दो बार गिने गए हैं। कम से कम एक = 58 - 12 = 46।</p>
+<p><b>चरण 3</b> &nbsp; कुल अभ्यर्थी = 81।</p>
+<p><b>चरण 4</b> &nbsp; प्रायिकता = <span class="frac"><span>46</span><span>81</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>46</span><span>81</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਗਣਿਤਕ ਯੋਗਤਾ ਅਤੇ ਤਰਕ ਸ਼ਕਤੀ ਦੀਆਂ ਗਿਣਤੀਆਂ ਜੋੜੋ। ਦੋਵਾਂ ਵਿੱਚ ਸ਼ਾਮਲ 12 ਉਮੀਦਵਾਰ ਦੋ ਵਾਰ ਗਿਣੇ ਗਏ ਹਨ, ਇਸ ਲਈ ਉਨ੍ਹਾਂ ਨੂੰ ਇੱਕ ਵਾਰ ਘਟਾਓ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਦੋਵਾਂ ਗਿਣਤੀਆਂ ਦਾ ਜੋੜ = 32 + 26 = 58।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਇਸ ਜੋੜ ਵਿੱਚ 12 ਉਮੀਦਵਾਰ ਦੋ ਵਾਰ ਗਿਣੇ ਗਏ ਹਨ। ਘੱਟੋ-ਘੱਟ ਇੱਕ = 58 - 12 = 46।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਕੁੱਲ ਉਮੀਦਵਾਰ = 81।</p>
+<p><b>ਕਦਮ 4</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>46</span><span>81</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>46</span><span>81</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q810"><a href="#top">Back to top ↑</a>QL-810 · Both sections</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>In a group of 72 candidates, 11 candidates qualified in both Quantitative Aptitude and Reasoning. What is the probability that a randomly selected candidate qualified in both sections?</h3></div>
+<div class="lang hi" lang="hi"><h3>72 विद्यार्थियों के एक समूह में 11 विद्यार्थी क्रिकेट और फुटबॉल दोनों खेलते हैं। यादृच्छिक रूप से चुने गए विद्यार्थी के दोनों खेल खेलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>72 ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਇੱਕ ਸਮੂਹ ਵਿੱਚ 11 ਵਿਦਿਆਰਥੀ ਕ੍ਰਿਕਟ ਅਤੇ ਫੁੱਟਬਾਲ ਦੋਵੇਂ ਖੇਡਦੇ ਹਨ। ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਵਿਦਿਆਰਥੀ ਦੇ ਦੋਵੇਂ ਖੇਡ ਖੇਡਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>6</span></span></span><span class="opt"><b>B</b><span class="frac"><span>61</span><span>72</span></span></span><span class="opt"><b>C</b><span class="frac"><span>11</span><span>72</span></span></span><span class="opt"><b>D</b><span class="frac"><span>5</span><span>36</span></span></span><span class="opt"><b>E</b><span class="frac"><span>11</span><span>73</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The required event is the overlap of the two groups; compare that overlap with the complete group.</p>
+<p><b>Step 1</b> &nbsp; The intersection means the people who satisfy both Quantitative Aptitude and Reasoning.</p>
+<p><b>Step 2</b> &nbsp; The question gives this overlap directly as 11 out of 72.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>11</span><span>72</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>11</span><span>72</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; यह हल प्रश्न में दिए विद्यार्थी/विद्यार्थियों के उसी समूह पर आधारित है। आवश्यक घटना दोनों समूहों का साझा भाग है; उसकी संख्या की तुलना पूरे समूह से करें। प्रश्न में दिए अभ्यर्थी/अभ्यर्थियों के संदर्भ को ही पूरे हल में बनाए रखें।</p>
+<p><b>चरण 1</b> &nbsp; प्रतिच्छेद का अर्थ है लोग जो पूरी करते हैं दोनों मात्रात्मक योग्यता और तर्कशक्ति।</p>
+<p><b>चरण 2</b> &nbsp; प्रश्न में यह साझा भाग सीधे 72 में से 11 दिया गया है।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>11</span><span>72</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>11</span><span>72</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਇਹ ਹੱਲ ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਵਿਦਿਆਰਥੀ/ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਉਸੇ ਸਮੂਹ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ। ਲੋੜੀਂਦੀ ਘਟਨਾ ਦੋਵੇਂ ਸਮੂਹਾਂ ਦਾ ਸਾਂਝਾ ਹਿੱਸਾ ਹੈ; ਇਸ ਦੀ ਗਿਣਤੀ ਦੀ ਤੁਲਨਾ ਪੂਰੇ ਸਮੂਹ ਨਾਲ ਕਰੋ। ਹੱਲ ਵਿੱਚ ਸਵਾਲ ਵਾਲੇ ਉਮੀਦਵਾਰ/ਉਮੀਦਵਾਰਾਂ ਦਾ ਹੀ ਸੰਦਰਭ ਬਣਾਈ ਰੱਖੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਸਾਂਝਾ ਹਿੱਸਾ ਦਾ ਅਰਥ ਹੈ ਲੋਕ ਜੋ ਪੂਰੀ ਕਰਦੇ ਹਨ ਦੋਵੇਂ ਗਣਿਤੀ ਯੋਗਤਾ ਅਤੇ ਤਰਕ-ਸ਼ਕਤੀ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਪ੍ਰਸ਼ਨ ਵਿੱਚ ਇਹ ਸਾਂਝਾ ਹਿੱਸਾ ਸਿੱਧਾ 72 ਵਿੱਚੋਂ 11 ਦਿੱਤਾ ਗਿਆ ਹੈ।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>11</span><span>72</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>11</span><span>72</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>Of 84 candidates, 12 passed Quantitative Aptitude and Reasoning. One candidate is chosen at random. What is the probability that this candidate passed both sections?</h3></div>
+<div class="lang hi" lang="hi"><h3>84 अभ्यर्थियों में से 12 गणितीय योग्यता और तर्कशक्ति में पास हुए। एक अभ्यर्थी को बिना देखे चुनते हैं। उसके दोनों में पास होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>84 ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ 12 ਗਣਿਤਕ ਯੋਗਤਾ ਅਤੇ ਤਰਕ ਸ਼ਕਤੀ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ। ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਦੋਵੇਂ ਭਾਗ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>2</span><span>7</span></span></span><span class="opt"><b>B</b><span class="frac"><span>6</span><span>7</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>7</span></span></span><span class="opt"><b>D</b>0</span><span class="opt"><b>E</b><span class="frac"><span>1</span><span>8</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; We need the candidates who passed both sections. Divide their number by the total because anyone in the group can be chosen.</p>
+<p><b>Step 1</b> &nbsp; Total candidates = 84.</p>
+<p><b>Step 2</b> &nbsp; The question already gives the number who passed both Quantitative Aptitude and Reasoning = 12.</p>
+<p><b>Step 3</b> &nbsp; Probability = <span class="frac"><span>12</span><span>84</span></span> = <span class="frac"><span>1</span><span>7</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>7</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; हमें दोनों खंड में पास होने वाले अभ्यर्थी गिनने हैं। समूह में से कोई भी चुना जा सकता है, इसलिए इस गिनती को कुल संख्या से भाग दें।</p>
+<p><b>चरण 1</b> &nbsp; कुल अभ्यर्थी = 84।</p>
+<p><b>चरण 2</b> &nbsp; गणितीय योग्यता और तर्कशक्ति दोनों के लिए गिनती प्रश्न में दी गई है = 12।</p>
+<p><b>चरण 3</b> &nbsp; प्रायिकता = <span class="frac"><span>12</span><span>84</span></span> = <span class="frac"><span>1</span><span>7</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>7</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਸਾਨੂੰ ਦੋਵੇਂ ਭਾਗ ਪਾਸ ਕਰਨ ਵਾਲੇ ਉਮੀਦਵਾਰ ਗਿਣਨੇ ਹਨ। ਗਰੁੱਪ ਵਿੱਚੋਂ ਕੋਈ ਵੀ ਚੁਣਿਆ ਜਾ ਸਕਦਾ ਹੈ, ਇਸ ਲਈ ਇਸ ਗਿਣਤੀ ਨੂੰ ਕੁੱਲ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਕੁੱਲ ਉਮੀਦਵਾਰ = 84।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਗਣਿਤਕ ਯੋਗਤਾ ਅਤੇ ਤਰਕ ਸ਼ਕਤੀ ਦੋਵਾਂ ਲਈ ਗਿਣਤੀ ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੀ ਹੈ = 12।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>12</span><span>84</span></span> = <span class="frac"><span>1</span><span>7</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>7</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q811"><a href="#top">Back to top ↑</a>QL-811 · Exactly one section</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>In a group of 75 candidates, 33 candidates qualified in Quantitative Aptitude, 29 candidates qualified in Reasoning, and 9 candidates qualified in both Quantitative Aptitude and Reasoning. What is the probability that a randomly selected candidate qualified in exactly one of the two sections?</h3></div>
+<div class="lang hi" lang="hi"><h3>75 अभ्यर्थियों के एक समूह में 33 सेक्शन A में उत्तीर्ण हैं, 29 सेक्शन B में उत्तीर्ण हैं और 9 दोनों में उत्तीर्ण हैं। यादृच्छिक रूप से चुने गए अभ्यर्थी के ठीक एक शर्त को पूरा करने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>75 ਉਮੀਦਵਾਰਾਂ ਦੇ ਇੱਕ ਸਮੂਹ ਵਿੱਚ 33 ਸੈਕਸ਼ਨ A ਵਿੱਚ ਪਾਸ ਹਨ, 29 ਸੈਕਸ਼ਨ B ਵਿੱਚ ਪਾਸ ਹਨ ਅਤੇ 9 ਦੋਵਾਂ ਵਿੱਚ ਪਾਸ ਹਨ। ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਉਮੀਦਵਾਰ ਦੇ ਠੀਕ ਇੱਕ ਸ਼ਰਤ ਨੂੰ ਪੂਰਾ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>3</span><span>5</span></span></span><span class="opt"><b>B</b><span class="frac"><span>62</span><span>75</span></span></span><span class="opt"><b>C</b><span class="frac"><span>31</span><span>75</span></span></span><span class="opt"><b>D</b><span class="frac"><span>53</span><span>75</span></span></span><span class="opt"><b>E</b><span class="frac"><span>44</span><span>75</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use inclusion–exclusion so that members belonging to both groups are not counted twice.</p>
+<p><b>Step 1</b> &nbsp; For exactly one condition, remove the overlap once from each group.</p>
+<p><b>Step 2</b> &nbsp; Required people = 33 + 29 - 2 × 9 = 44.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>44</span><span>75</span></span>.</p>
+<p><b>Key point</b> &nbsp; Adding two group counts includes their overlap twice; inclusion–exclusion corrects that double counting.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>44</span><span>75</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; समावेशन–बहिष्करण का उपयोग करें, ताकि दोनों समूहों में आने वाले सदस्यों को दो बार न गिना जाए। प्रश्न में दिए अभ्यर्थी/अभ्यर्थियों के संदर्भ को ही पूरे हल में बनाए रखें।</p>
+<p><b>चरण 1</b> &nbsp; ठीक एक शर्त पूरी करने वालों के लिए साझा भाग को दोनों समूहों से एक-एक बार हटाएँ।</p>
+<p><b>चरण 2</b> &nbsp; आवश्यक लोग = 33 + 29 - 2 × 9 = 44।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>44</span><span>75</span></span> है।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; दोनों समूहों की संख्याएँ सीधे जोड़ने पर साझा भाग दो बार गिना जाता है; समावेशन–बहिष्करण इस दोहरी गिनती को ठीक करता है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>44</span><span>75</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਸਮਾਵੇਸ਼–ਬਹਿਸ਼ਕਰਨ ਵਰਤੋ, ਤਾਂ ਜੋ ਦੋਵੇਂ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਮੈਂਬਰ ਦੋ ਵਾਰ ਨਾ ਗਿਣੇ ਜਾਣ। ਹੱਲ ਵਿੱਚ ਸਵਾਲ ਵਾਲੇ ਉਮੀਦਵਾਰ/ਉਮੀਦਵਾਰਾਂ ਦਾ ਹੀ ਸੰਦਰਭ ਬਣਾਈ ਰੱਖੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਠੀਕ ਇੱਕ ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਵਾਲਿਆਂ ਲਈ ਸਾਂਝੇ ਹਿੱਸੇ ਨੂੰ ਦੋਵੇਂ ਸਮੂਹਾਂ ਵਿੱਚੋਂ ਇੱਕ-ਇੱਕ ਵਾਰ ਹਟਾਓ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਲੋੜੀਂਦਾ ਲੋਕ = 33 + 29 - 2 × 9 = 44।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>44</span><span>75</span></span> ਹੈ।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਦੋਵੇਂ ਸਮੂਹਾਂ ਦੀਆਂ ਗਿਣਤੀਆਂ ਸਿੱਧੀਆਂ ਜੋੜਨ ਤੇ ਸਾਂਝਾ ਹਿੱਸਾ ਦੋ ਵਾਰ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ; ਸਮਾਵੇਸ਼–ਬਹਿਸ਼ਕਰਨ ਇਸ ਦੋਹਰੀ ਗਿਣਤੀ ਨੂੰ ਠੀਕ ਕਰਦਾ ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>44</span><span>75</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>Of 87 candidates, 33 passed Quantitative Aptitude, 30 passed Reasoning and 11 passed both sections. One candidate is chosen at random. What is the probability that this candidate passed exactly one of the two sections?</h3></div>
+<div class="lang hi" lang="hi"><h3>87 अभ्यर्थियों में से 33 गणितीय योग्यता में पास हुए, 30 तर्कशक्ति में पास हुए और 11 दोनों खंड में पास हुए। एक अभ्यर्थी को बिना देखे चुनते हैं। उसके केवल एक में पास होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>87 ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ 33 ਗਣਿਤਕ ਯੋਗਤਾ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ, 30 ਤਰਕ ਸ਼ਕਤੀ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਅਤੇ 11 ਦੋਵੇਂ ਭਾਗ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ। ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਸਿਰਫ਼ ਇੱਕ ਭਾਗ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>14</span><span>29</span></span></span><span class="opt"><b>B</b><span class="frac"><span>21</span><span>29</span></span></span><span class="opt"><b>C</b><span class="frac"><span>46</span><span>87</span></span></span><span class="opt"><b>D</b><span class="frac"><span>52</span><span>87</span></span></span><span class="opt"><b>E</b><span class="frac"><span>41</span><span>87</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Remove the 11 candidates who passed both from each count. Add the two remaining counts because we want exactly one of the two sections.</p>
+<p><b>Step 1</b> &nbsp; Only Quantitative Aptitude = 33 - 11 = 22.</p>
+<p><b>Step 2</b> &nbsp; Only Reasoning = 30 - 11 = 19.</p>
+<p><b>Step 3</b> &nbsp; Exactly one = 22 + 19 = 41.</p>
+<p><b>Step 4</b> &nbsp; Probability = <span class="frac"><span>41</span><span>87</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>41</span><span>87</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; दोनों में शामिल 11 अभ्यर्थी हर गिनती से घटाएँ। फिर दोनों बची हुई गिनतियाँ जोड़ें क्योंकि हमें केवल एक में शामिल अभ्यर्थी चाहिए।</p>
+<p><b>चरण 1</b> &nbsp; केवल गणितीय योग्यता = 33 - 11 = 22।</p>
+<p><b>चरण 2</b> &nbsp; केवल तर्कशक्ति = 30 - 11 = 19।</p>
+<p><b>चरण 3</b> &nbsp; केवल एक = 22 + 19 = 41।</p>
+<p><b>चरण 4</b> &nbsp; प्रायिकता = <span class="frac"><span>41</span><span>87</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>41</span><span>87</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਦੋਵਾਂ ਵਿੱਚ ਸ਼ਾਮਲ 11 ਉਮੀਦਵਾਰ ਹਰ ਗਿਣਤੀ ਵਿੱਚੋਂ ਘਟਾਓ। ਫਿਰ ਦੋਵੇਂ ਬਚੀਆਂ ਗਿਣਤੀਆਂ ਜੋੜੋ ਕਿਉਂਕਿ ਸਾਨੂੰ ਸਿਰਫ਼ ਇੱਕ ਵਿੱਚ ਸ਼ਾਮਲ ਉਮੀਦਵਾਰ ਚਾਹੀਦੇ ਹਨ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਸਿਰਫ਼ ਗਣਿਤਕ ਯੋਗਤਾ = 33 - 11 = 22।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਸਿਰਫ਼ ਤਰਕ ਸ਼ਕਤੀ = 30 - 11 = 19।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਸਿਰਫ਼ ਇੱਕ = 22 + 19 = 41।</p>
+<p><b>ਕਦਮ 4</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>41</span><span>87</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>41</span><span>87</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q812"><a href="#top">Back to top ↑</a>QL-812 · Neither section</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>In a group of 78 candidates, 32 candidates qualified in Quantitative Aptitude, 27 candidates qualified in Reasoning, and 8 candidates qualified in both Quantitative Aptitude and Reasoning. What is the probability that a randomly selected candidate qualified in neither section?</h3></div>
+<div class="lang hi" lang="hi"><h3>78 विद्यार्थियों के एक समूह में 32 गणित में उत्तीर्ण हैं, 27 अंग्रेज़ी में उत्तीर्ण हैं और 8 दोनों में उत्तीर्ण हैं। यादृच्छिक रूप से चुने गए विद्यार्थी के किसी भी शर्त को पूरा न करने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>78 ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਇੱਕ ਸਮੂਹ ਵਿੱਚ 32 ਗਣਿਤ ਵਿੱਚ ਪਾਸ ਹਨ, 27 ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਪਾਸ ਹਨ ਅਤੇ 8 ਦੋਵਾਂ ਵਿੱਚ ਪਾਸ ਹਨ। ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਵਿਦਿਆਰਥੀ ਦੇ ਕਿਸੇ ਵੀ ਸ਼ਰਤ ਨੂੰ ਪੂਰਾ ਨਾ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>4</span><span>13</span></span></span><span class="opt"><b>B</b><span class="frac"><span>5</span><span>13</span></span></span><span class="opt"><b>C</b><span class="frac"><span>17</span><span>26</span></span></span><span class="opt"><b>D</b><span class="frac"><span>9</span><span>26</span></span></span><span class="opt"><b>E</b><span class="frac"><span>59</span><span>78</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use inclusion–exclusion to find those in at least one group, then subtract that count from the total.</p>
+<p><b>Step 1</b> &nbsp; First find those satisfying at least one condition: 32 + 27 - 8 = 51.</p>
+<p><b>Step 2</b> &nbsp; People satisfying neither condition = 78 - 51 = 27.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>27</span><span>78</span></span> = <span class="frac"><span>9</span><span>26</span></span>.</p>
+<p><b>Key point</b> &nbsp; Adding two group counts includes their overlap twice; inclusion–exclusion corrects that double counting.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>9</span><span>26</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; यह हल प्रश्न में दिए विद्यार्थी/विद्यार्थियों के उसी समूह पर आधारित है। पहले समावेशन–बहिष्करण से कम-से-कम एक समूह में आने वालों की संख्या ज्ञात करें, फिर उसे कुल से घटाएँ। प्रश्न में दिए अभ्यर्थी/अभ्यर्थियों के संदर्भ को ही पूरे हल में बनाए रखें।</p>
+<p><b>चरण 1</b> &nbsp; पहले कम-से-कम एक शर्त पूरी करने वालों की संख्या ज्ञात करें: 32 + 27 - 8 = 51।</p>
+<p><b>चरण 2</b> &nbsp; किसी भी शर्त को पूरा न करने वाले लोगों की संख्या = 78 - 51 = 27।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>27</span><span>78</span></span> = <span class="frac"><span>9</span><span>26</span></span> है।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; दोनों समूहों की संख्याएँ सीधे जोड़ने पर साझा भाग दो बार गिना जाता है; समावेशन–बहिष्करण इस दोहरी गिनती को ठीक करता है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>9</span><span>26</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਇਹ ਹੱਲ ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਵਿਦਿਆਰਥੀ/ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਉਸੇ ਸਮੂਹ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ। ਪਹਿਲਾਂ ਸਮਾਵੇਸ਼–ਬਹਿਸ਼ਕਰਨ ਨਾਲ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਸਮੂਹ ਵਿੱਚ ਆਉਣ ਵਾਲਿਆਂ ਦੀ ਗਿਣਤੀ ਕੱਢੋ, ਫਿਰ ਉਸ ਨੂੰ ਕੁੱਲ ਵਿੱਚੋਂ ਘਟਾਓ। ਹੱਲ ਵਿੱਚ ਸਵਾਲ ਵਾਲੇ ਉਮੀਦਵਾਰ/ਉਮੀਦਵਾਰਾਂ ਦਾ ਹੀ ਸੰਦਰਭ ਬਣਾਈ ਰੱਖੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਪਹਿਲਾਂ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਵਾਲਿਆਂ ਦੀ ਗਿਣਤੀ ਕੱਢੋ: 32 + 27 - 8 = 51।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਕਿਸੇ ਵੀ ਸ਼ਰਤ ਨੂੰ ਪੂਰਾ ਨਾ ਕਰਨ ਵਾਲੇ ਲੋਕਾਂ ਦੀ ਗਿਣਤੀ = 78 - 51 = 27।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>27</span><span>78</span></span> = <span class="frac"><span>9</span><span>26</span></span> ਹੈ।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਦੋਵੇਂ ਸਮੂਹਾਂ ਦੀਆਂ ਗਿਣਤੀਆਂ ਸਿੱਧੀਆਂ ਜੋੜਨ ਤੇ ਸਾਂਝਾ ਹਿੱਸਾ ਦੋ ਵਾਰ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ; ਸਮਾਵੇਸ਼–ਬਹਿਸ਼ਕਰਨ ਇਸ ਦੋਹਰੀ ਗਿਣਤੀ ਨੂੰ ਠੀਕ ਕਰਦਾ ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>9</span><span>26</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>Of 87 candidates, 36 passed Quantitative Aptitude, 29 passed Reasoning and 13 passed both sections. One candidate is chosen at random. What is the probability that this candidate passed neither section?</h3></div>
+<div class="lang hi" lang="hi"><h3>87 अभ्यर्थियों में से 36 गणितीय योग्यता में पास हुए, 29 तर्कशक्ति में पास हुए और 13 दोनों खंड में पास हुए। एक अभ्यर्थी को बिना देखे चुनते हैं। उसके दोनों में से किसी में भी पास न होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>87 ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ 36 ਗਣਿਤਕ ਯੋਗਤਾ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ, 29 ਤਰਕ ਸ਼ਕਤੀ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਅਤੇ 13 ਦੋਵੇਂ ਭਾਗ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ। ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਦੋਵਾਂ ਵਿੱਚੋਂ ਕੋਈ ਵੀ ਪਾਸ ਨਾ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>34</span><span>87</span></span></span><span class="opt"><b>B</b><span class="frac"><span>12</span><span>29</span></span></span><span class="opt"><b>C</b><span class="frac"><span>52</span><span>87</span></span></span><span class="opt"><b>D</b><span class="frac"><span>35</span><span>87</span></span></span><span class="opt"><b>E</b><span class="frac"><span>65</span><span>87</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; First count the candidates who passed at least one of the two sections. Subtract this count from the total to find how many passed neither.</p>
+<p><b>Step 1</b> &nbsp; Adding the two counts = 36 + 29 = 65.</p>
+<p><b>Step 2</b> &nbsp; The 13 candidates who passed both are counted twice in this sum. At least one = 65 - 13 = 52.</p>
+<p><b>Step 3</b> &nbsp; Neither = 87 - 52 = 35.</p>
+<p><b>Step 4</b> &nbsp; Probability = <span class="frac"><span>35</span><span>87</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>35</span><span>87</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहले कम से कम एक में पास होने वाले अभ्यर्थी गिनें। फिर यह गिनती कुल संख्या से घटाएँ।</p>
+<p><b>चरण 1</b> &nbsp; दोनों गिनतियों का जोड़ = 36 + 29 = 65।</p>
+<p><b>चरण 2</b> &nbsp; इस जोड़ में 13 अभ्यर्थी दो बार गिने गए हैं। कम से कम एक = 65 - 13 = 52।</p>
+<p><b>चरण 3</b> &nbsp; कोई भी नहीं = 87 - 52 = 35।</p>
+<p><b>चरण 4</b> &nbsp; प्रायिकता = <span class="frac"><span>35</span><span>87</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>35</span><span>87</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲਾਂ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਪਾਸ ਕਰਨ ਵਾਲੇ ਉਮੀਦਵਾਰ ਗਿਣੋ। ਫਿਰ ਇਹ ਗਿਣਤੀ ਕੁੱਲ ਗਿਣਤੀ ਵਿੱਚੋਂ ਘਟਾਓ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਦੋਵਾਂ ਗਿਣਤੀਆਂ ਦਾ ਜੋੜ = 36 + 29 = 65।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਇਸ ਜੋੜ ਵਿੱਚ 13 ਉਮੀਦਵਾਰ ਦੋ ਵਾਰ ਗਿਣੇ ਗਏ ਹਨ। ਘੱਟੋ-ਘੱਟ ਇੱਕ = 65 - 13 = 52।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਕੋਈ ਵੀ ਨਹੀਂ = 87 - 52 = 35।</p>
+<p><b>ਕਦਮ 4</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>35</span><span>87</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>35</span><span>87</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q813"><a href="#top">Back to top ↑</a>QL-813 · Winning an award</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>Two awards A and B cannot be received together. Their probabilities are <span class="frac"><span>1</span><span>10</span></span> and <span class="frac"><span>3</span><span>10</span></span>. Find the probability of receiving A or B.</h3></div>
+<div class="lang hi" lang="hi"><h3>एक अभ्यर्थी को छात्रवृत्ति A या छात्रवृत्ति B में से कोई एक मिल सकती है, दोनों नहीं। यदि P(A) = <span class="frac"><span>1</span><span>10</span></span> और P(B) = <span class="frac"><span>3</span><span>10</span></span> है, तो अभ्यर्थी को कोई छात्रवृत्ति मिलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਸਕਾਲਰਸ਼ਿਪ A ਜਾਂ ਸਕਾਲਰਸ਼ਿਪ B ਵਿੱਚੋਂ ਕੋਈ ਇੱਕ ਮਿਲ ਸਕਦੀ ਹੈ, ਦੋਵੇਂ ਨਹੀਂ। ਜੇ P(A) = <span class="frac"><span>1</span><span>10</span></span> ਅਤੇ P(B) = <span class="frac"><span>3</span><span>10</span></span> ਹੈ, ਤਾਂ ਉਮੀਦਵਾਰ ਨੂੰ ਕੋਈ ਸਕਾਲਰਸ਼ਿਪ ਮਿਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>3</span><span>5</span></span></span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>3</span></span></span><span class="opt"><b>D</b><span class="frac"><span>2</span><span>5</span></span></span><span class="opt"><b>E</b><span class="frac"><span>1</span><span>5</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The events are mutually exclusive, so add their probabilities; there is no overlap to subtract.</p>
+<p><b>Step 1</b> &nbsp; The two events are mutually exclusive, so they cannot happen together and there is no overlap to subtract.</p>
+<p><b>Step 2</b> &nbsp; P(A or B) = P(A) + P(B) = <span class="frac"><span>1</span><span>10</span></span> + <span class="frac"><span>3</span><span>10</span></span>.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>2</span><span>5</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>2</span><span>5</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; यह हल प्रश्न में दिए अभ्यर्थी/अभ्यर्थियों के उसी समूह पर आधारित है। घटनाएँ परस्पर अपवर्ती हैं, इसलिए उनकी प्रायिकताएँ जोड़ें; घटाने के लिए कोई साझा भाग नहीं है।</p>
+<p><b>चरण 1</b> &nbsp; दोनों घटनाएँ परस्पर अपवर्ती हैं, इसलिए वे एक साथ घटित नहीं हो सकतीं और घटाने के लिए कोई साझा भाग नहीं है।</p>
+<p><b>चरण 2</b> &nbsp; P(A या B) = P(A) + P(B) = <span class="frac"><span>1</span><span>10</span></span> + <span class="frac"><span>3</span><span>10</span></span>।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>2</span><span>5</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>2</span><span>5</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਇਹ ਹੱਲ ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਉਮੀਦਵਾਰ/ਉਮੀਦਵਾਰਾਂ ਦੇ ਉਸੇ ਸਮੂਹ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ। ਘਟਨਾਵਾਂ ਪਰਸਪਰ ਅਲੱਗ ਹਨ, ਇਸ ਲਈ ਉਨ੍ਹਾਂ ਦੀਆਂ ਸੰਭਾਵਨਾਵਾਂ ਜੋੜੋ; ਘਟਾਉਣ ਲਈ ਕੋਈ ਸਾਂਝਾ ਹਿੱਸਾ ਨਹੀਂ ਹੈ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਦੋਵੇਂ ਘਟਨਾਵਾਂ ਪਰਸਪਰ ਅਲੱਗ ਹਨ, ਇਸ ਲਈ ਉਹ ਇਕੱਠੇ ਨਹੀਂ ਘਟ ਸਕਦੀਆਂ ਅਤੇ ਘਟਾਉਣ ਲਈ ਕੋਈ ਸਾਂਝਾ ਹਿੱਸਾ ਨਹੀਂ ਹੈ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; P(A ਜਾਂ B) = P(A) + P(B) = <span class="frac"><span>1</span><span>10</span></span> + <span class="frac"><span>3</span><span>10</span></span>।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>2</span><span>5</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>2</span><span>5</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>A student can win at most one of two awards. The probability of winning the first award is <span class="frac"><span>1</span><span>10</span></span> and the probability of winning the second is <span class="frac"><span>1</span><span>2</span></span>. What is the probability of winning an award?</h3></div>
+<div class="lang hi" lang="hi"><h3>एक विद्यार्थी दो पुरस्कारों में से अधिकतम एक जीत सकता है। पहला पुरस्कार जीतने की प्रायिकता <span class="frac"><span>1</span><span>10</span></span> और दूसरा जीतने की <span class="frac"><span>1</span><span>2</span></span> है। कोई एक पुरस्कार जीतने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਵਿਦਿਆਰਥੀ ਦੋ ਇਨਾਮਾਂ ਵਿੱਚੋਂ ਵੱਧ ਤੋਂ ਵੱਧ ਇੱਕ ਜਿੱਤ ਸਕਦਾ ਹੈ। ਪਹਿਲਾ ਇਨਾਮ ਜਿੱਤਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>10</span></span> ਅਤੇ ਦੂਜਾ ਜਿੱਤਣ ਦੀ <span class="frac"><span>1</span><span>2</span></span> ਹੈ। ਕੋਈ ਇੱਕ ਇਨਾਮ ਜਿੱਤਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>2</span><span>5</span></span></span><span class="opt"><b>B</b><span class="frac"><span>3</span><span>4</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>D</b><span class="frac"><span>3</span><span>5</span></span></span><span class="opt"><b>E</b><span class="frac"><span>4</span><span>5</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The same person cannot get both. Add the two probabilities because no one is counted twice.</p>
+<p><b>Step 1</b> &nbsp; Write both fractions with 10 as the denominator so the parts are the same size.</p>
+<p><b>Step 2</b> &nbsp; Student wins the first award = <span class="frac"><span>1</span><span>10</span></span>.</p>
+<p><b>Step 3</b> &nbsp; Student wins the second award = <span class="frac"><span>1</span><span>2</span></span> = <span class="frac"><span>5</span><span>10</span></span>.</p>
+<p><b>Step 4</b> &nbsp; Either award = <span class="frac"><span>1</span><span>10</span></span> + <span class="frac"><span>5</span><span>10</span></span> = <span class="frac"><span>6</span><span>10</span></span> = <span class="frac"><span>3</span><span>5</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>3</span><span>5</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; एक ही व्यक्ति को दोनों नहीं मिल सकते। दोनों प्रायिकताएँ जोड़ें क्योंकि किसी की गिनती दो बार नहीं होती।</p>
+<p><b>चरण 1</b> &nbsp; दोनों भिन्नों के हिस्से बराबर करने के लिए दोनों का हर 10 रखें।</p>
+<p><b>चरण 2</b> &nbsp; विद्यार्थी को पहला पुरस्कार = <span class="frac"><span>1</span><span>10</span></span>।</p>
+<p><b>चरण 3</b> &nbsp; विद्यार्थी को दूसरा पुरस्कार = <span class="frac"><span>1</span><span>2</span></span> = <span class="frac"><span>5</span><span>10</span></span>।</p>
+<p><b>चरण 4</b> &nbsp; कोई एक पुरस्कार = <span class="frac"><span>1</span><span>10</span></span> + <span class="frac"><span>5</span><span>10</span></span> = <span class="frac"><span>6</span><span>10</span></span> = <span class="frac"><span>3</span><span>5</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>3</span><span>5</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਇੱਕੋ ਵਿਅਕਤੀ ਨੂੰ ਦੋਵੇਂ ਨਹੀਂ ਮਿਲ ਸਕਦੇ। ਦੋਵੇਂ ਸੰਭਾਵਨਾਵਾਂ ਜੋੜੋ ਕਿਉਂਕਿ ਕਿਸੇ ਦੀ ਗਿਣਤੀ ਦੋ ਵਾਰ ਨਹੀਂ ਹੁੰਦੀ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਦੋਵਾਂ ਭਿੰਨਾਂ ਦੇ ਹਿੱਸੇ ਬਰਾਬਰ ਕਰਨ ਲਈ ਦੋਵਾਂ ਦਾ ਹਰ 10 ਰੱਖੋ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਵਿਦਿਆਰਥੀ ਨੂੰ ਪਹਿਲਾ ਇਨਾਮ = <span class="frac"><span>1</span><span>10</span></span>।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਵਿਦਿਆਰਥੀ ਨੂੰ ਦੂਜਾ ਇਨਾਮ = <span class="frac"><span>1</span><span>2</span></span> = <span class="frac"><span>5</span><span>10</span></span>।</p>
+<p><b>ਕਦਮ 4</b> &nbsp; ਕੋਈ ਇੱਕ ਇਨਾਮ = <span class="frac"><span>1</span><span>10</span></span> + <span class="frac"><span>5</span><span>10</span></span> = <span class="frac"><span>6</span><span>10</span></span> = <span class="frac"><span>3</span><span>5</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>5</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q814"><a href="#top">Back to top ↑</a>QL-814 · Solving a puzzle</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>Two independent events A and B have probabilities <span class="frac"><span>2</span><span>3</span></span> and <span class="frac"><span>1</span><span>4</span></span>. What is the probability that both events occur?</h3></div>
+<div class="lang hi" lang="hi"><h3>किसी अभ्यर्थी के सेक्शन A और सेक्शन B उत्तीर्ण करने की प्रायिकताएँ क्रमशः <span class="frac"><span>2</span><span>3</span></span> और <span class="frac"><span>1</span><span>4</span></span> हैं। दोनों परिणाम स्वतंत्र हैं। अभ्यर्थी के दोनों सेक्शन उत्तीर्ण करने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਕਿਸੇ ਉਮੀਦਵਾਰ ਦੇ ਸੈਕਸ਼ਨ A ਅਤੇ ਸੈਕਸ਼ਨ B ਪਾਸ ਕਰਨ ਦੀਆਂ ਸੰਭਾਵਨਾਵਾਂ ਕ੍ਰਮਵਾਰ <span class="frac"><span>2</span><span>3</span></span> ਅਤੇ <span class="frac"><span>1</span><span>4</span></span> ਹਨ। ਦੋਵੇਂ ਪਰਿਣਾਮ ਸੁਤੰਤਰ ਹਨ। ਉਮੀਦਵਾਰ ਦੇ ਦੋਵੇਂ ਸੈਕਸ਼ਨ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b>0</span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>6</span></span></span><span class="opt"><b>C</b><span class="frac"><span>5</span><span>6</span></span></span><span class="opt"><b>D</b><span class="frac"><span>11</span><span>12</span></span></span><span class="opt"><b>E</b><span class="frac"><span>1</span><span>3</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The events are independent, so multiply their probabilities to obtain the probability that both occur.</p>
+<p><b>Step 1</b> &nbsp; The two results are independent, so the outcome of one does not change the probability of the other.</p>
+<p><b>Step 2</b> &nbsp; P(both) = P(A) × P(B) = <span class="frac"><span>2</span><span>3</span></span> × <span class="frac"><span>1</span><span>4</span></span>.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>6</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>6</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; यह हल प्रश्न में दिए अभ्यर्थी/अभ्यर्थियों के उसी समूह पर आधारित है। घटनाएँ स्वतंत्र हैं, इसलिए दोनों के एक साथ घटित होने की प्रायिकता के लिए उनकी प्रायिकताओं को गुणा करें।</p>
+<p><b>चरण 1</b> &nbsp; दोनों परिणाम स्वतंत्र हैं, इसलिए एक परिणाम दूसरे की प्रायिकता को नहीं बदलता।</p>
+<p><b>चरण 2</b> &nbsp; P(दोनों घटनाएँ) = P(A) × P(B) = <span class="frac"><span>2</span><span>3</span></span> × <span class="frac"><span>1</span><span>4</span></span>।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>6</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>6</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਇਹ ਹੱਲ ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਉਮੀਦਵਾਰ/ਉਮੀਦਵਾਰਾਂ ਦੇ ਉਸੇ ਸਮੂਹ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ। ਘਟਨਾਵਾਂ ਸੁਤੰਤਰ ਹਨ, ਇਸ ਲਈ ਦੋਵੇਂ ਇਕੱਠੇ ਘਟਣ ਦੀ ਸੰਭਾਵਨਾ ਲਈ ਉਨ੍ਹਾਂ ਦੀਆਂ ਸੰਭਾਵਨਾਵਾਂ ਨੂੰ ਗੁਣਾ ਕਰੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਦੋਵੇਂ ਪਰਿਣਾਮ ਸੁਤੰਤਰ ਹਨ, ਇਸ ਲਈ ਇੱਕ ਪਰਿਣਾਮ ਦੂਜੇ ਦੀ ਸੰਭਾਵਨਾ ਨੂੰ ਨਹੀਂ ਬਦਲਦਾ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; P(ਦੋਵੇਂ ਘਟਨਾਵਾਂ) = P(A) × P(B) = <span class="frac"><span>2</span><span>3</span></span> × <span class="frac"><span>1</span><span>4</span></span>।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>6</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>6</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>Aman and Simran each try to solve a puzzle. Their results are independent. The probability that Aman solves it is <span class="frac"><span>2</span><span>3</span></span> and the probability that Simran solves it is <span class="frac"><span>1</span><span>8</span></span>. What is the probability that both solve it?</h3></div>
+<div class="lang hi" lang="hi"><h3>अमन और सिमरन अलग-अलग एक पहेली हल करने की कोशिश करते हैं। दोनों के परिणाम स्वतंत्र हैं। अमन के सफल होने की प्रायिकता <span class="frac"><span>2</span><span>3</span></span> और सिमरन के सफल होने की <span class="frac"><span>1</span><span>8</span></span> है। दोनों के सफल होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਅਮਨ ਤੇ ਸਿਮਰਨ ਇੱਕ ਬੁਝਾਰਤ ਸੁਤੰਤਰ ਤੌਰ ’ਤੇ ਹੱਲ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰਦੇ ਹਨ। ਅਮਨ ਦੇ ਸਫਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>2</span><span>3</span></span> ਤੇ ਸਿਮਰਨ ਦੇ ਸਫਲ ਹੋਣ ਦੀ <span class="frac"><span>1</span><span>8</span></span> ਹੈ। ਦੋਵਾਂ ਦੇ ਸਫਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b>0</span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>12</span></span></span><span class="opt"><b>C</b><span class="frac"><span>11</span><span>12</span></span></span><span class="opt"><b>D</b><span class="frac"><span>19</span><span>24</span></span></span><span class="opt"><b>E</b><span class="frac"><span>1</span><span>6</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The results are independent, so one result does not change the chance of the other. Multiply the two probabilities to find the chance of both.</p>
+<p><b>Step 1</b> &nbsp; Aman solves it = <span class="frac"><span>2</span><span>3</span></span>.</p>
+<p><b>Step 2</b> &nbsp; Simran solves it = <span class="frac"><span>1</span><span>8</span></span>.</p>
+<p><b>Step 3</b> &nbsp; Multiply the top numbers together and the bottom numbers together. <span class="frac"><span>2</span><span>3</span></span> × <span class="frac"><span>1</span><span>8</span></span> = (2 × 1)/(3 × 8).</p>
+<p><b>Step 4</b> &nbsp; Both solve it = <span class="frac"><span>2</span><span>24</span></span> = <span class="frac"><span>1</span><span>12</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>12</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; दोनों परिणाम स्वतंत्र हैं, इसलिए एक परिणाम से दूसरे की प्रायिकता नहीं बदलती। दोनों के एक साथ होने की प्रायिकता निकालने के लिए दोनों प्रायिकताएँ गुणा करें।</p>
+<p><b>चरण 1</b> &nbsp; अमन सफल = <span class="frac"><span>2</span><span>3</span></span>।</p>
+<p><b>चरण 2</b> &nbsp; सिमरन सफल = <span class="frac"><span>1</span><span>8</span></span>।</p>
+<p><b>चरण 3</b> &nbsp; ऊपर की संख्याओं को आपस में और नीचे की संख्याओं को आपस में गुणा करें। <span class="frac"><span>2</span><span>3</span></span> × <span class="frac"><span>1</span><span>8</span></span> = (2 × 1)/(3 × 8)।</p>
+<p><b>चरण 4</b> &nbsp; दोनों सफल = <span class="frac"><span>2</span><span>24</span></span> = <span class="frac"><span>1</span><span>12</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>12</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਦੋਵੇਂ ਪਰਿਣਾਮ ਸੁਤੰਤਰ ਹਨ, ਇਸ ਲਈ ਇੱਕ ਪਰਿਣਾਮ ਨਾਲ ਦੂਜੇ ਦੀ ਸੰਭਾਵਨਾ ਨਹੀਂ ਬਦਲਦੀ। ਦੋਵਾਂ ਦੇ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੱਢਣ ਲਈ ਦੋਵੇਂ ਸੰਭਾਵਨਾਵਾਂ ਗੁਣਾ ਕਰੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਅਮਨ ਸਫਲ = <span class="frac"><span>2</span><span>3</span></span>।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਸਿਮਰਨ ਸਫਲ = <span class="frac"><span>1</span><span>8</span></span>।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਉੱਪਰਲੀਆਂ ਸੰਖਿਆਵਾਂ ਨੂੰ ਆਪਸ ਵਿੱਚ ਅਤੇ ਹੇਠਲੀਆਂ ਨੂੰ ਆਪਸ ਵਿੱਚ ਗੁਣਾ ਕਰੋ। <span class="frac"><span>2</span><span>3</span></span> × <span class="frac"><span>1</span><span>8</span></span> = (2 × 1)/(3 × 8)।</p>
+<p><b>ਕਦਮ 4</b> &nbsp; ਦੋਵੇਂ ਸਫਲ = <span class="frac"><span>2</span><span>24</span></span> = <span class="frac"><span>1</span><span>12</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>12</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q815"><a href="#top">Back to top ↑</a>QL-815 · Finding how many passed both sections</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; HARD &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>For a group of 74 candidates, P(Quantitative Aptitude) = <span class="frac"><span>29</span><span>74</span></span>, P(Reasoning) = <span class="frac"><span>25</span><span>74</span></span>, and P(Quantitative Aptitude or Reasoning) = <span class="frac"><span>47</span><span>74</span></span>. Find P(Quantitative Aptitude and Reasoning).</h3></div>
+<div class="lang hi" lang="hi"><h3>74 अभ्यर्थियों के एक समूह के लिए P(सेक्शन A) = <span class="frac"><span>29</span><span>74</span></span>, P(सेक्शन B) = <span class="frac"><span>25</span><span>74</span></span> और P(सेक्शन A या सेक्शन B) = <span class="frac"><span>47</span><span>74</span></span> है। P(सेक्शन A और सेक्शन B) ज्ञात करें।</h3></div>
+<div class="lang pa" lang="pa"><h3>74 ਉਮੀਦਵਾਰਾਂ ਦੇ ਇੱਕ ਸਮੂਹ ਲਈ P(ਸੈਕਸ਼ਨ A) = <span class="frac"><span>29</span><span>74</span></span>, P(ਸੈਕਸ਼ਨ B) = <span class="frac"><span>25</span><span>74</span></span> ਅਤੇ P(ਸੈਕਸ਼ਨ A ਜਾਂ ਸੈਕਸ਼ਨ B) = <span class="frac"><span>47</span><span>74</span></span> ਹੈ। P(ਸੈਕਸ਼ਨ A ਅਤੇ ਸੈਕਸ਼ਨ B) ਕੱਢੋ।</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>3</span><span>37</span></span></span><span class="opt"><b>B</b><span class="frac"><span>7</span><span>74</span></span></span><span class="opt"><b>C</b><span class="frac"><span>7</span><span>75</span></span></span><span class="opt"><b>D</b><span class="frac"><span>4</span><span>37</span></span></span><span class="opt"><b>E</b><span class="frac"><span>67</span><span>74</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use inclusion–exclusion so that members belonging to both groups are not counted twice.</p>
+<p><b>Step 1</b> &nbsp; Apply P(A  ∪  B) = P(A) + P(B) - P(A  ∩  B).</p>
+<p><b>Step 2</b> &nbsp; In counts, the overlap is 29 + 25 - 47 = 7.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>7</span><span>74</span></span>.</p>
+<p><b>Key point</b> &nbsp; Adding two group counts includes their overlap twice; inclusion–exclusion corrects that double counting.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>7</span><span>74</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; समावेशन–बहिष्करण का उपयोग करें, ताकि दोनों समूहों में आने वाले सदस्यों को दो बार न गिना जाए। प्रश्न में दिए अभ्यर्थी/अभ्यर्थियों के संदर्भ को ही पूरे हल में बनाए रखें।</p>
+<p><b>चरण 1</b> &nbsp; सूत्र लगाएँ: P(A  ∪  B) = P(A) + P(B) - P(A  ∩  B)।</p>
+<p><b>चरण 2</b> &nbsp; संख्याओं के रूप में साझा भाग = 29 + 25 - 47 = 7।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>7</span><span>74</span></span> है।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; दोनों समूहों की संख्याएँ सीधे जोड़ने पर साझा भाग दो बार गिना जाता है; समावेशन–बहिष्करण इस दोहरी गिनती को ठीक करता है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>7</span><span>74</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਸਮਾਵੇਸ਼–ਬਹਿਸ਼ਕਰਨ ਵਰਤੋ, ਤਾਂ ਜੋ ਦੋਵੇਂ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਮੈਂਬਰ ਦੋ ਵਾਰ ਨਾ ਗਿਣੇ ਜਾਣ। ਹੱਲ ਵਿੱਚ ਸਵਾਲ ਵਾਲੇ ਉਮੀਦਵਾਰ/ਉਮੀਦਵਾਰਾਂ ਦਾ ਹੀ ਸੰਦਰਭ ਬਣਾਈ ਰੱਖੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਸੂਤਰ ਲਗਾਓ: P(A  ∪  B) = P(A) + P(B) - P(A  ∩  B)।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਗਿਣਤੀਆਂ ਦੇ ਰੂਪ ਵਿੱਚ ਸਾਂਝਾ ਹਿੱਸਾ = 29 + 25 - 47 = 7।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>7</span><span>74</span></span> ਹੈ।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਦੋਵੇਂ ਸਮੂਹਾਂ ਦੀਆਂ ਗਿਣਤੀਆਂ ਸਿੱਧੀਆਂ ਜੋੜਨ ਤੇ ਸਾਂਝਾ ਹਿੱਸਾ ਦੋ ਵਾਰ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ; ਸਮਾਵੇਸ਼–ਬਹਿਸ਼ਕਰਨ ਇਸ ਦੋਹਰੀ ਗਿਣਤੀ ਨੂੰ ਠੀਕ ਕਰਦਾ ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>7</span><span>74</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; HARD &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>Of 76 candidates, 35 passed Quantitative Aptitude and 26 passed Reasoning. In all, 52 passed at least one of the two sections. One candidate is chosen at random. What is the probability that this candidate passed both sections?</h3></div>
+<div class="lang hi" lang="hi"><h3>76 अभ्यर्थियों में से 35 गणितीय योग्यता में पास हुए और 26 तर्कशक्ति में पास हुए। कुल 52 कम से कम एक में पास हुए। एक अभ्यर्थी को बिना देखे चुनते हैं। उसके दोनों में पास होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>76 ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ 35 ਗਣਿਤਕ ਯੋਗਤਾ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਅਤੇ 26 ਤਰਕ ਸ਼ਕਤੀ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ। ਕੁੱਲ 52 ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ। ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਦੋਵੇਂ ਭਾਗ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>2</span><span>19</span></span></span><span class="opt"><b>B</b><span class="frac"><span>9</span><span>76</span></span></span><span class="opt"><b>C</b><span class="frac"><span>9</span><span>77</span></span></span><span class="opt"><b>D</b><span class="frac"><span>5</span><span>38</span></span></span><span class="opt"><b>E</b><span class="frac"><span>67</span><span>76</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Add the counts for Quantitative Aptitude and Reasoning. Subtract the number who passed at least one to find how many were counted twice.</p>
+<p><b>Step 1</b> &nbsp; Adding the two counts = 35 + 26 = 61.</p>
+<p><b>Step 2</b> &nbsp; The question gives the number of candidates who passed at least one of the two sections = 52.</p>
+<p><b>Step 3</b> &nbsp; Both sections = 61 - 52 = 9.</p>
+<p><b>Step 4</b> &nbsp; Probability = <span class="frac"><span>9</span><span>76</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>9</span><span>76</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; गणितीय योग्यता और तर्कशक्ति की गिनतियाँ जोड़ें। इसमें से कम से कम एक में शामिल लोगों की गिनती घटाएँ ताकि दो बार गिने गए अभ्यर्थी मिलें।</p>
+<p><b>चरण 1</b> &nbsp; दोनों गिनतियों का जोड़ = 35 + 26 = 61।</p>
+<p><b>चरण 2</b> &nbsp; हर व्यक्ति को एक बार गिनने पर कम से कम एक में शामिल लोगों की संख्या = 52।</p>
+<p><b>चरण 3</b> &nbsp; दोनों खंड = 61 - 52 = 9।</p>
+<p><b>चरण 4</b> &nbsp; प्रायिकता = <span class="frac"><span>9</span><span>76</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>9</span><span>76</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਗਣਿਤਕ ਯੋਗਤਾ ਅਤੇ ਤਰਕ ਸ਼ਕਤੀ ਦੀਆਂ ਗਿਣਤੀਆਂ ਜੋੜੋ। ਇਸ ਵਿੱਚੋਂ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵਿੱਚ ਸ਼ਾਮਲ ਲੋਕਾਂ ਦੀ ਗਿਣਤੀ ਘਟਾਓ ਤਾਂ ਜੋ ਦੋ ਵਾਰ ਗਿਣੇ ਗਏ ਉਮੀਦਵਾਰ ਮਿਲਣ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਦੋਵਾਂ ਗਿਣਤੀਆਂ ਦਾ ਜੋੜ = 35 + 26 = 61।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਹਰ ਵਿਅਕਤੀ ਨੂੰ ਇੱਕ ਵਾਰ ਗਿਣਨ ’ਤੇ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵਿੱਚ ਸ਼ਾਮਲ ਲੋਕਾਂ ਦੀ ਗਿਣਤੀ = 52।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਦੋਵੇਂ ਭਾਗ = 61 - 52 = 9।</p>
+<p><b>ਕਦਮ 4</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>9</span><span>76</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>9</span><span>76</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q816"><a href="#top">Back to top ↑</a>QL-816 · Exactly one game from a survey</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; HARD &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>In a group of 76 students, 31 students play cricket, 28 students play football, and 9 students play both cricket and football. What is the probability that a randomly selected student plays exactly one of the two games?</h3></div>
+<div class="lang hi" lang="hi"><h3>76 विद्यार्थियों के एक समूह में 31 गणित में उत्तीर्ण हैं, 28 अंग्रेज़ी में उत्तीर्ण हैं और 9 दोनों में उत्तीर्ण हैं। यादृच्छिक रूप से चुने गए विद्यार्थी के ठीक एक शर्त को पूरा करने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>76 ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਇੱਕ ਸਮੂਹ ਵਿੱਚ 31 ਗਣਿਤ ਵਿੱਚ ਪਾਸ ਹਨ, 28 ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਪਾਸ ਹਨ ਅਤੇ 9 ਦੋਵਾਂ ਵਿੱਚ ਪਾਸ ਹਨ। ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਵਿਦਿਆਰਥੀ ਦੇ ਠੀਕ ਇੱਕ ਸ਼ਰਤ ਨੂੰ ਪੂਰਾ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>35</span><span>76</span></span></span><span class="opt"><b>B</b><span class="frac"><span>41</span><span>76</span></span></span><span class="opt"><b>C</b><span class="frac"><span>10</span><span>19</span></span></span><span class="opt"><b>D</b><span class="frac"><span>25</span><span>38</span></span></span><span class="opt"><b>E</b><span class="frac"><span>21</span><span>38</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use inclusion–exclusion so that members belonging to both groups are not counted twice.</p>
+<p><b>Step 1</b> &nbsp; For exactly one condition, remove the overlap once from each group.</p>
+<p><b>Step 2</b> &nbsp; Required people = 31 + 28 - 2 × 9 = 41.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>41</span><span>76</span></span>.</p>
+<p><b>Key point</b> &nbsp; Adding two group counts includes their overlap twice; inclusion–exclusion corrects that double counting.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>41</span><span>76</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; समावेशन–बहिष्करण का उपयोग करें, ताकि दोनों समूहों में आने वाले सदस्यों को दो बार न गिना जाए। प्रश्न में दिए विद्यार्थी/विद्यार्थियों के उसी समूह को आधार मानें।</p>
+<p><b>चरण 1</b> &nbsp; ठीक एक शर्त पूरी करने वालों के लिए साझा भाग को दोनों समूहों से एक-एक बार हटाएँ।</p>
+<p><b>चरण 2</b> &nbsp; आवश्यक लोग = 31 + 28 - 2 × 9 = 41।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>41</span><span>76</span></span> है।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; दोनों समूहों की संख्याएँ सीधे जोड़ने पर साझा भाग दो बार गिना जाता है; समावेशन–बहिष्करण इस दोहरी गिनती को ठीक करता है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>41</span><span>76</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਸਮਾਵੇਸ਼–ਬਹਿਸ਼ਕਰਨ ਵਰਤੋ, ਤਾਂ ਜੋ ਦੋਵੇਂ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਮੈਂਬਰ ਦੋ ਵਾਰ ਨਾ ਗਿਣੇ ਜਾਣ। ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਵਿਦਿਆਰਥੀ/ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਉਸੇ ਸਮੂਹ ਨੂੰ ਆਧਾਰ ਮੰਨੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਠੀਕ ਇੱਕ ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਵਾਲਿਆਂ ਲਈ ਸਾਂਝੇ ਹਿੱਸੇ ਨੂੰ ਦੋਵੇਂ ਸਮੂਹਾਂ ਵਿੱਚੋਂ ਇੱਕ-ਇੱਕ ਵਾਰ ਹਟਾਓ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਲੋੜੀਂਦਾ ਲੋਕ = 31 + 28 - 2 × 9 = 41।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>41</span><span>76</span></span> ਹੈ।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਦੋਵੇਂ ਸਮੂਹਾਂ ਦੀਆਂ ਗਿਣਤੀਆਂ ਸਿੱਧੀਆਂ ਜੋੜਨ ਤੇ ਸਾਂਝਾ ਹਿੱਸਾ ਦੋ ਵਾਰ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ; ਸਮਾਵੇਸ਼–ਬਹਿਸ਼ਕਰਨ ਇਸ ਦੋਹਰੀ ਗਿਣਤੀ ਨੂੰ ਠੀਕ ਕਰਦਾ ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>41</span><span>76</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>A survey asked 86 students whether they play cricket or football. Of these, 25 play neither game and 9 play both. One student is chosen at random. What is the probability that this student plays exactly one of the two games?</h3></div>
+<div class="lang hi" lang="hi"><h3>86 विद्यार्थियों से पूछा गया कि वे क्रिकेट या फुटबॉल खेलते हैं या नहीं। इनमें से 25 कोई भी खेल नहीं खेलते और 9 दोनों खेल खेलते हैं। एक विद्यार्थी को बिना देखे चुनते हैं। उसके केवल एक खेल खेलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>86 ਵਿਦਿਆਰਥੀਆਂ ਨੂੰ ਪੁੱਛਿਆ ਗਿਆ ਕਿ ਉਹ ਕ੍ਰਿਕਟ ਜਾਂ ਫੁੱਟਬਾਲ ਖੇਡਦੇ ਹਨ ਜਾਂ ਨਹੀਂ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ 25 ਕੋਈ ਵੀ ਖੇਡ ਨਹੀਂ ਖੇਡਦੇ ਅਤੇ 9 ਦੋਵੇਂ ਖੇਡਾਂ ਖੇਡਦੇ ਹਨ। ਇੱਕ ਵਿਦਿਆਰਥੀ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਸਿਰਫ਼ ਇੱਕ ਖੇਡ ਖੇਡਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>17</span><span>43</span></span></span><span class="opt"><b>B</b><span class="frac"><span>26</span><span>43</span></span></span><span class="opt"><b>C</b><span class="frac"><span>25</span><span>43</span></span></span><span class="opt"><b>D</b><span class="frac"><span>61</span><span>86</span></span></span><span class="opt"><b>E</b><span class="frac"><span>27</span><span>43</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Leave out the students who play neither and those who play both. Everyone left plays exactly one of the two games.</p>
+<p><b>Step 1</b> &nbsp; We can add these groups because the 9 who play both are separate from the 25 who play neither.</p>
+<p><b>Step 2</b> &nbsp; Number to leave out = 25 + 9 = 34.</p>
+<p><b>Step 3</b> &nbsp; Exactly one = 86 - 34 = 52.</p>
+<p><b>Step 4</b> &nbsp; Probability = <span class="frac"><span>52</span><span>86</span></span> = <span class="frac"><span>26</span><span>43</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>26</span><span>43</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; जो दोनों में शामिल हैं या किसी में भी नहीं हैं, उन्हें हटा दें। बचे हुए विद्यार्थी केवल एक में शामिल हैं।</p>
+<p><b>चरण 1</b> &nbsp; दोनों में शामिल 9 और किसी में भी शामिल न होने वाले 25 अलग-अलग लोग हैं।</p>
+<p><b>चरण 2</b> &nbsp; हटाने हैं = 25 + 9 = 34।</p>
+<p><b>चरण 3</b> &nbsp; केवल एक = 86 - 34 = 52।</p>
+<p><b>चरण 4</b> &nbsp; प्रायिकता = <span class="frac"><span>52</span><span>86</span></span> = <span class="frac"><span>26</span><span>43</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>26</span><span>43</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਜੋ ਦੋਵਾਂ ਵਿੱਚ ਸ਼ਾਮਲ ਹਨ ਜਾਂ ਕਿਸੇ ਵਿੱਚ ਵੀ ਨਹੀਂ ਹਨ, ਉਨ੍ਹਾਂ ਨੂੰ ਹਟਾ ਦਿਓ। ਬਾਕੀ ਵਿਦਿਆਰਥੀ ਸਿਰਫ਼ ਇੱਕ ਵਿੱਚ ਸ਼ਾਮਲ ਹਨ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਦੋਵਾਂ ਵਿੱਚ ਸ਼ਾਮਲ 9 ਅਤੇ ਕਿਸੇ ਵਿੱਚ ਵੀ ਸ਼ਾਮਲ ਨਾ ਹੋਣ ਵਾਲੇ 25 ਵੱਖ-ਵੱਖ ਲੋਕ ਹਨ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਹਟਾਉਣੇ ਹਨ = 25 + 9 = 34।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਸਿਰਫ਼ ਇੱਕ = 86 - 34 = 52।</p>
+<p><b>ਕਦਮ 4</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>52</span><span>86</span></span> = <span class="frac"><span>26</span><span>43</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>26</span><span>43</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q817"><a href="#top">Back to top ↑</a>QL-817 · At least one game</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>In a group of 80 students, 34 students play cricket, 28 students play football, and 12 students play both cricket and football. What is the probability that a randomly selected student plays at least one of the two games?</h3></div>
+<div class="lang hi" lang="hi"><h3>80 अभ्यर्थियों के एक समूह में 34 क्वांटिटेटिव एप्टीट्यूड में उत्तीर्ण हैं, 28 रीजनिंग में उत्तीर्ण हैं और 12 दोनों में उत्तीर्ण हैं। यादृच्छिक रूप से चुने गए अभ्यर्थी के कम-से-कम एक शर्त को पूरा करने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>80 ਉਮੀਦਵਾਰਾਂ ਦੇ ਇੱਕ ਸਮੂਹ ਵਿੱਚ 34 ਕੁਆਂਟੀਟੇਟਿਵ ਐਪਟੀਟਿਊਡ ਵਿੱਚ ਪਾਸ ਹਨ, 28 ਰੀਜ਼ਨਿੰਗ ਵਿੱਚ ਪਾਸ ਹਨ ਅਤੇ 12 ਦੋਵਾਂ ਵਿੱਚ ਪਾਸ ਹਨ। ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਉਮੀਦਵਾਰ ਦੇ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਸ਼ਰਤ ਨੂੰ ਪੂਰਾ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>5</span><span>8</span></span></span><span class="opt"><b>B</b><span class="frac"><span>3</span><span>8</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>D</b><span class="frac"><span>3</span><span>4</span></span></span><span class="opt"><b>E</b><span class="frac"><span>31</span><span>40</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use inclusion–exclusion so that members belonging to both groups are not counted twice.</p>
+<p><b>Step 1</b> &nbsp; Use n(A  ∪  B) = n(A) + n(B) - n(A  ∩  B), because the 12 people in both groups would otherwise be counted twice.</p>
+<p><b>Step 2</b> &nbsp; Required people = 34 + 28 - 12 = 50.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>50</span><span>80</span></span> = <span class="frac"><span>5</span><span>8</span></span>.</p>
+<p><b>Key point</b> &nbsp; Adding two group counts includes their overlap twice; inclusion–exclusion corrects that double counting.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>5</span><span>8</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; यह हल प्रश्न में दिए अभ्यर्थी/अभ्यर्थियों के उसी समूह पर आधारित है। समावेशन–बहिष्करण का उपयोग करें, ताकि दोनों समूहों में आने वाले सदस्यों को दो बार न गिना जाए। प्रश्न में दिए विद्यार्थी/विद्यार्थियों के उसी समूह को आधार मानें।</p>
+<p><b>चरण 1</b> &nbsp; n(A  ∪  B) = n(A) + n(B) - n(A  ∩  B) का उपयोग करें, क्योंकि दोनों समूहों में आने वाले 12 लोग अन्यथा दो बार गिने जाते।</p>
+<p><b>चरण 2</b> &nbsp; आवश्यक लोग = 34 + 28 - 12 = 50।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>50</span><span>80</span></span> = <span class="frac"><span>5</span><span>8</span></span> है।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; दोनों समूहों की संख्याएँ सीधे जोड़ने पर साझा भाग दो बार गिना जाता है; समावेशन–बहिष्करण इस दोहरी गिनती को ठीक करता है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>5</span><span>8</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਇਹ ਹੱਲ ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਉਮੀਦਵਾਰ/ਉਮੀਦਵਾਰਾਂ ਦੇ ਉਸੇ ਸਮੂਹ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ। ਸਮਾਵੇਸ਼–ਬਹਿਸ਼ਕਰਨ ਵਰਤੋ, ਤਾਂ ਜੋ ਦੋਵੇਂ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਮੈਂਬਰ ਦੋ ਵਾਰ ਨਾ ਗਿਣੇ ਜਾਣ। ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਵਿਦਿਆਰਥੀ/ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਉਸੇ ਸਮੂਹ ਨੂੰ ਆਧਾਰ ਮੰਨੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; n(A  ∪  B) = n(A) + n(B) - n(A  ∩  B) ਵਰਤੋ, ਕਿਉਂਕਿ ਦੋਵੇਂ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ 12 ਲੋਕ ਨਹੀਂ ਤਾਂ ਦੋ ਵਾਰ ਗਿਣੇ ਜਾਂਦੇ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਲੋੜੀਂਦਾ ਲੋਕ = 34 + 28 - 12 = 50।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>50</span><span>80</span></span> = <span class="frac"><span>5</span><span>8</span></span> ਹੈ।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਦੋਵੇਂ ਸਮੂਹਾਂ ਦੀਆਂ ਗਿਣਤੀਆਂ ਸਿੱਧੀਆਂ ਜੋੜਨ ਤੇ ਸਾਂਝਾ ਹਿੱਸਾ ਦੋ ਵਾਰ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ; ਸਮਾਵੇਸ਼–ਬਹਿਸ਼ਕਰਨ ਇਸ ਦੋਹਰੀ ਗਿਣਤੀ ਨੂੰ ਠੀਕ ਕਰਦਾ ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>5</span><span>8</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>Of 86 students, 40 play cricket, 33 play football and 14 play both games. One student is chosen at random. What is the probability that this student plays at least one of the two games?</h3></div>
+<div class="lang hi" lang="hi"><h3>86 विद्यार्थियों में से 40 क्रिकेट खेलते हैं, 33 फुटबॉल खेलते हैं और 14 दोनों खेल खेलते हैं। एक विद्यार्थी को बिना देखे चुनते हैं। उसके कम से कम एक खेल खेलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>86 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ 40 ਕ੍ਰਿਕਟ ਖੇਡਦੇ ਹਨ, 33 ਫੁੱਟਬਾਲ ਖੇਡਦੇ ਹਨ ਅਤੇ 14 ਦੋਵੇਂ ਖੇਡਾਂ ਖੇਡਦੇ ਹਨ। ਇੱਕ ਵਿਦਿਆਰਥੀ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਖੇਡ ਖੇਡਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>59</span><span>86</span></span></span><span class="opt"><b>B</b><span class="frac"><span>27</span><span>86</span></span></span><span class="opt"><b>C</b><span class="frac"><span>29</span><span>43</span></span></span><span class="opt"><b>D</b><span class="frac"><span>30</span><span>43</span></span></span><span class="opt"><b>E</b><span class="frac"><span>73</span><span>86</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Add the counts for cricket and football. Subtract the 14 students who play both because they were counted twice.</p>
+<p><b>Step 1</b> &nbsp; Adding the two counts = 40 + 33 = 73.</p>
+<p><b>Step 2</b> &nbsp; The 14 students who play both are counted twice in this sum. At least one = 73 - 14 = 59.</p>
+<p><b>Step 3</b> &nbsp; Total students = 86.</p>
+<p><b>Step 4</b> &nbsp; Probability = <span class="frac"><span>59</span><span>86</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>59</span><span>86</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; क्रिकेट और फुटबॉल की गिनतियाँ जोड़ें। दोनों में शामिल 14 विद्यार्थी दो बार गिने गए हैं, इसलिए उन्हें एक बार घटाएँ।</p>
+<p><b>चरण 1</b> &nbsp; दोनों गिनतियों का जोड़ = 40 + 33 = 73।</p>
+<p><b>चरण 2</b> &nbsp; इस जोड़ में 14 विद्यार्थी दो बार गिने गए हैं। कम से कम एक = 73 - 14 = 59।</p>
+<p><b>चरण 3</b> &nbsp; कुल विद्यार्थी = 86।</p>
+<p><b>चरण 4</b> &nbsp; प्रायिकता = <span class="frac"><span>59</span><span>86</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>59</span><span>86</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਕ੍ਰਿਕਟ ਅਤੇ ਫੁੱਟਬਾਲ ਦੀਆਂ ਗਿਣਤੀਆਂ ਜੋੜੋ। ਦੋਵਾਂ ਵਿੱਚ ਸ਼ਾਮਲ 14 ਵਿਦਿਆਰਥੀ ਦੋ ਵਾਰ ਗਿਣੇ ਗਏ ਹਨ, ਇਸ ਲਈ ਉਨ੍ਹਾਂ ਨੂੰ ਇੱਕ ਵਾਰ ਘਟਾਓ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਦੋਵਾਂ ਗਿਣਤੀਆਂ ਦਾ ਜੋੜ = 40 + 33 = 73।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਇਸ ਜੋੜ ਵਿੱਚ 14 ਵਿਦਿਆਰਥੀ ਦੋ ਵਾਰ ਗਿਣੇ ਗਏ ਹਨ। ਘੱਟੋ-ਘੱਟ ਇੱਕ = 73 - 14 = 59।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਕੁੱਲ ਵਿਦਿਆਰਥੀ = 86।</p>
+<p><b>ਕਦਮ 4</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>59</span><span>86</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>59</span><span>86</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q818"><a href="#top">Back to top ↑</a>QL-818 · Both games</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>In a group of 84 students, 13 students play both cricket and football. What is the probability that a randomly selected student plays both games?</h3></div>
+<div class="lang hi" lang="hi"><h3>84 विद्यार्थियों के एक समूह में 13 विद्यार्थी क्रिकेट और फुटबॉल दोनों खेलते हैं। यादृच्छिक रूप से चुने गए विद्यार्थी के दोनों खेल खेलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>84 ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਇੱਕ ਸਮੂਹ ਵਿੱਚ 13 ਵਿਦਿਆਰਥੀ ਕ੍ਰਿਕਟ ਅਤੇ ਫੁੱਟਬਾਲ ਦੋਵੇਂ ਖੇਡਦੇ ਹਨ। ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਵਿਦਿਆਰਥੀ ਦੇ ਦੋਵੇਂ ਖੇਡ ਖੇਡਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>13</span><span>84</span></span></span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>7</span></span></span><span class="opt"><b>C</b><span class="frac"><span>71</span><span>84</span></span></span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>6</span></span></span><span class="opt"><b>E</b><span class="frac"><span>13</span><span>85</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The required event is the overlap of the two groups; compare that overlap with the complete group.</p>
+<p><b>Step 1</b> &nbsp; The intersection means the people who satisfy both cricket and football.</p>
+<p><b>Step 2</b> &nbsp; The question gives this overlap directly as 13 out of 84.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>13</span><span>84</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>13</span><span>84</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; आवश्यक घटना दोनों समूहों का साझा भाग है; उसकी संख्या की तुलना पूरे समूह से करें। प्रश्न में दिए विद्यार्थी/विद्यार्थियों के उसी समूह को आधार मानें।</p>
+<p><b>चरण 1</b> &nbsp; प्रतिच्छेद उन लोगों को दर्शाता है जो क्रिकेट और फुटबॉल दोनों की शर्त पूरी करते हैं।</p>
+<p><b>चरण 2</b> &nbsp; प्रश्न में यह साझा भाग सीधे 84 में से 13 दिया गया है।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>13</span><span>84</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>13</span><span>84</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਲੋੜੀਂਦੀ ਘਟਨਾ ਦੋਵੇਂ ਸਮੂਹਾਂ ਦਾ ਸਾਂਝਾ ਹਿੱਸਾ ਹੈ; ਇਸ ਦੀ ਗਿਣਤੀ ਦੀ ਤੁਲਨਾ ਪੂਰੇ ਸਮੂਹ ਨਾਲ ਕਰੋ। ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਵਿਦਿਆਰਥੀ/ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਉਸੇ ਸਮੂਹ ਨੂੰ ਆਧਾਰ ਮੰਨੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਸਾਂਝਾ ਹਿੱਸਾ ਉਹਨਾਂ ਲੋਕਾਂ ਨੂੰ ਦਰਸਾਉਂਦਾ ਹੈ ਜੋ ਕ੍ਰਿਕਟ ਅਤੇ ਫੁੱਟਬਾਲ ਦੋਵੇਂ ਦੀ ਸ਼ਰਤ ਪੂਰੀ ਕਰਦੇ ਹਨ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਪ੍ਰਸ਼ਨ ਵਿੱਚ ਇਹ ਸਾਂਝਾ ਹਿੱਸਾ ਸਿੱਧਾ 84 ਵਿੱਚੋਂ 13 ਦਿੱਤਾ ਗਿਆ ਹੈ।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>13</span><span>84</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>13</span><span>84</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>Of 92 students, 17 play cricket and football. One student is chosen at random. What is the probability that this student plays both games?</h3></div>
+<div class="lang hi" lang="hi"><h3>92 विद्यार्थियों में से 17 क्रिकेट और फुटबॉल खेलते हैं। एक विद्यार्थी को बिना देखे चुनते हैं। उसके दोनों खेल खेलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>92 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ 17 ਕ੍ਰਿਕਟ ਅਤੇ ਫੁੱਟਬਾਲ ਖੇਡਦੇ ਹਨ। ਇੱਕ ਵਿਦਿਆਰਥੀ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਦੋਵੇਂ ਖੇਡਾਂ ਖੇਡਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>17</span><span>92</span></span></span><span class="opt"><b>B</b><span class="frac"><span>4</span><span>23</span></span></span><span class="opt"><b>C</b><span class="frac"><span>75</span><span>92</span></span></span><span class="opt"><b>D</b><span class="frac"><span>9</span><span>46</span></span></span><span class="opt"><b>E</b><span class="frac"><span>17</span><span>93</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; We need the students who play both games. Divide their number by the total because anyone in the group can be chosen.</p>
+<p><b>Step 1</b> &nbsp; Total students = 92.</p>
+<p><b>Step 2</b> &nbsp; The question already gives the number who play both cricket and football = 17.</p>
+<p><b>Step 3</b> &nbsp; Probability = <span class="frac"><span>17</span><span>92</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>17</span><span>92</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; हमें दोनों खेल खेलने वाले विद्यार्थी गिनने हैं। समूह में से कोई भी चुना जा सकता है, इसलिए इस गिनती को कुल संख्या से भाग दें।</p>
+<p><b>चरण 1</b> &nbsp; कुल विद्यार्थी = 92।</p>
+<p><b>चरण 2</b> &nbsp; क्रिकेट और फुटबॉल दोनों के लिए गिनती प्रश्न में दी गई है = 17।</p>
+<p><b>चरण 3</b> &nbsp; प्रायिकता = <span class="frac"><span>17</span><span>92</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>17</span><span>92</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਸਾਨੂੰ ਦੋਵੇਂ ਖੇਡਾਂ ਖੇਡਣ ਵਾਲੇ ਵਿਦਿਆਰਥੀ ਗਿਣਨੇ ਹਨ। ਗਰੁੱਪ ਵਿੱਚੋਂ ਕੋਈ ਵੀ ਚੁਣਿਆ ਜਾ ਸਕਦਾ ਹੈ, ਇਸ ਲਈ ਇਸ ਗਿਣਤੀ ਨੂੰ ਕੁੱਲ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਕੁੱਲ ਵਿਦਿਆਰਥੀ = 92।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਕ੍ਰਿਕਟ ਅਤੇ ਫੁੱਟਬਾਲ ਦੋਵਾਂ ਲਈ ਗਿਣਤੀ ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੀ ਹੈ = 17।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>17</span><span>92</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>17</span><span>92</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q819"><a href="#top">Back to top ↑</a>QL-819 · Exactly one game</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>In a group of 90 students, 38 students play cricket, 32 students play football, and 14 students play both cricket and football. What is the probability that a randomly selected student plays exactly one of the two games?</h3></div>
+<div class="lang hi" lang="hi"><h3>90 अभ्यर्थियों के एक समूह में 38 सेक्शन A में उत्तीर्ण हैं, 32 सेक्शन B में उत्तीर्ण हैं और 14 दोनों में उत्तीर्ण हैं। यादृच्छिक रूप से चुने गए अभ्यर्थी के ठीक एक शर्त को पूरा करने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>90 ਉਮੀਦਵਾਰਾਂ ਦੇ ਇੱਕ ਸਮੂਹ ਵਿੱਚ 38 ਸੈਕਸ਼ਨ A ਵਿੱਚ ਪਾਸ ਹਨ, 32 ਸੈਕਸ਼ਨ B ਵਿੱਚ ਪਾਸ ਹਨ ਅਤੇ 14 ਦੋਵਾਂ ਵਿੱਚ ਪਾਸ ਹਨ। ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਉਮੀਦਵਾਰ ਦੇ ਠੀਕ ਇੱਕ ਸ਼ਰਤ ਨੂੰ ਪੂਰਾ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>7</span><span>9</span></span></span><span class="opt"><b>B</b><span class="frac"><span>8</span><span>15</span></span></span><span class="opt"><b>C</b><span class="frac"><span>28</span><span>45</span></span></span><span class="opt"><b>D</b><span class="frac"><span>2</span><span>5</span></span></span><span class="opt"><b>E</b><span class="frac"><span>7</span><span>15</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use inclusion–exclusion so that members belonging to both groups are not counted twice.</p>
+<p><b>Step 1</b> &nbsp; For exactly one condition, remove the overlap once from each group.</p>
+<p><b>Step 2</b> &nbsp; Required people = 38 + 32 - 2 × 14 = 42.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>42</span><span>90</span></span> = <span class="frac"><span>7</span><span>15</span></span>.</p>
+<p><b>Key point</b> &nbsp; Adding two group counts includes their overlap twice; inclusion–exclusion corrects that double counting.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>7</span><span>15</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; यह हल प्रश्न में दिए अभ्यर्थी/अभ्यर्थियों के उसी समूह पर आधारित है। समावेशन–बहिष्करण का उपयोग करें, ताकि दोनों समूहों में आने वाले सदस्यों को दो बार न गिना जाए। प्रश्न में दिए विद्यार्थी/विद्यार्थियों के उसी समूह को आधार मानें।</p>
+<p><b>चरण 1</b> &nbsp; ठीक एक शर्त पूरी करने वालों के लिए साझा भाग को दोनों समूहों से एक-एक बार हटाएँ।</p>
+<p><b>चरण 2</b> &nbsp; आवश्यक लोग = 38 + 32 - 2 × 14 = 42।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>42</span><span>90</span></span> = <span class="frac"><span>7</span><span>15</span></span> है।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; दोनों समूहों की संख्याएँ सीधे जोड़ने पर साझा भाग दो बार गिना जाता है; समावेशन–बहिष्करण इस दोहरी गिनती को ठीक करता है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>7</span><span>15</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਇਹ ਹੱਲ ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਉਮੀਦਵਾਰ/ਉਮੀਦਵਾਰਾਂ ਦੇ ਉਸੇ ਸਮੂਹ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ। ਸਮਾਵੇਸ਼–ਬਹਿਸ਼ਕਰਨ ਵਰਤੋ, ਤਾਂ ਜੋ ਦੋਵੇਂ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਮੈਂਬਰ ਦੋ ਵਾਰ ਨਾ ਗਿਣੇ ਜਾਣ। ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਵਿਦਿਆਰਥੀ/ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਉਸੇ ਸਮੂਹ ਨੂੰ ਆਧਾਰ ਮੰਨੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਠੀਕ ਇੱਕ ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਵਾਲਿਆਂ ਲਈ ਸਾਂਝੇ ਹਿੱਸੇ ਨੂੰ ਦੋਵੇਂ ਸਮੂਹਾਂ ਵਿੱਚੋਂ ਇੱਕ-ਇੱਕ ਵਾਰ ਹਟਾਓ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਲੋੜੀਂਦਾ ਲੋਕ = 38 + 32 - 2 × 14 = 42।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>42</span><span>90</span></span> = <span class="frac"><span>7</span><span>15</span></span> ਹੈ।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਦੋਵੇਂ ਸਮੂਹਾਂ ਦੀਆਂ ਗਿਣਤੀਆਂ ਸਿੱਧੀਆਂ ਜੋੜਨ ਤੇ ਸਾਂਝਾ ਹਿੱਸਾ ਦੋ ਵਾਰ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ; ਸਮਾਵੇਸ਼–ਬਹਿਸ਼ਕਰਨ ਇਸ ਦੋਹਰੀ ਗਿਣਤੀ ਨੂੰ ਠੀਕ ਕਰਦਾ ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>7</span><span>15</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>Of 93 students, 41 play cricket, 38 play football and 18 play both games. One student is chosen at random. What is the probability that this student plays exactly one of the two games?</h3></div>
+<div class="lang hi" lang="hi"><h3>93 विद्यार्थियों में से 41 क्रिकेट खेलते हैं, 38 फुटबॉल खेलते हैं और 18 दोनों खेल खेलते हैं। एक विद्यार्थी को बिना देखे चुनते हैं। उसके केवल एक खेल खेलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>93 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ 41 ਕ੍ਰਿਕਟ ਖੇਡਦੇ ਹਨ, 38 ਫੁੱਟਬਾਲ ਖੇਡਦੇ ਹਨ ਅਤੇ 18 ਦੋਵੇਂ ਖੇਡਾਂ ਖੇਡਦੇ ਹਨ। ਇੱਕ ਵਿਦਿਆਰਥੀ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਸਿਰਫ਼ ਇੱਕ ਖੇਡ ਖੇਡਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>79</span><span>93</span></span></span><span class="opt"><b>B</b><span class="frac"><span>50</span><span>93</span></span></span><span class="opt"><b>C</b><span class="frac"><span>61</span><span>93</span></span></span><span class="opt"><b>D</b><span class="frac"><span>44</span><span>93</span></span></span><span class="opt"><b>E</b><span class="frac"><span>43</span><span>93</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Remove the 18 students who play both from each count. Add the two remaining counts because we want exactly one of the two games.</p>
+<p><b>Step 1</b> &nbsp; Only cricket = 41 - 18 = 23.</p>
+<p><b>Step 2</b> &nbsp; Only football = 38 - 18 = 20.</p>
+<p><b>Step 3</b> &nbsp; Exactly one = 23 + 20 = 43.</p>
+<p><b>Step 4</b> &nbsp; Probability = <span class="frac"><span>43</span><span>93</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>43</span><span>93</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; दोनों में शामिल 18 विद्यार्थी हर गिनती से घटाएँ। फिर दोनों बची हुई गिनतियाँ जोड़ें क्योंकि हमें केवल एक में शामिल विद्यार्थी चाहिए।</p>
+<p><b>चरण 1</b> &nbsp; केवल क्रिकेट = 41 - 18 = 23।</p>
+<p><b>चरण 2</b> &nbsp; केवल फुटबॉल = 38 - 18 = 20।</p>
+<p><b>चरण 3</b> &nbsp; केवल एक = 23 + 20 = 43।</p>
+<p><b>चरण 4</b> &nbsp; प्रायिकता = <span class="frac"><span>43</span><span>93</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>43</span><span>93</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਦੋਵਾਂ ਵਿੱਚ ਸ਼ਾਮਲ 18 ਵਿਦਿਆਰਥੀ ਹਰ ਗਿਣਤੀ ਵਿੱਚੋਂ ਘਟਾਓ। ਫਿਰ ਦੋਵੇਂ ਬਚੀਆਂ ਗਿਣਤੀਆਂ ਜੋੜੋ ਕਿਉਂਕਿ ਸਾਨੂੰ ਸਿਰਫ਼ ਇੱਕ ਵਿੱਚ ਸ਼ਾਮਲ ਵਿਦਿਆਰਥੀ ਚਾਹੀਦੇ ਹਨ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਸਿਰਫ਼ ਕ੍ਰਿਕਟ = 41 - 18 = 23।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਸਿਰਫ਼ ਫੁੱਟਬਾਲ = 38 - 18 = 20।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਸਿਰਫ਼ ਇੱਕ = 23 + 20 = 43।</p>
+<p><b>ਕਦਮ 4</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>43</span><span>93</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>43</span><span>93</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q820"><a href="#top">Back to top ↑</a>QL-820 · Neither game</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>In a group of 88 students, 37 students play cricket, 31 students play football, and 12 students play both cricket and football. What is the probability that a randomly selected student plays neither game?</h3></div>
+<div class="lang hi" lang="hi"><h3>88 विद्यार्थियों के एक समूह में 37 गणित में उत्तीर्ण हैं, 31 अंग्रेज़ी में उत्तीर्ण हैं और 12 दोनों में उत्तीर्ण हैं। यादृच्छिक रूप से चुने गए विद्यार्थी के किसी भी शर्त को पूरा न करने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>88 ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਇੱਕ ਸਮੂਹ ਵਿੱਚ 37 ਗਣਿਤ ਵਿੱਚ ਪਾਸ ਹਨ, 31 ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਪਾਸ ਹਨ ਅਤੇ 12 ਦੋਵਾਂ ਵਿੱਚ ਪਾਸ ਹਨ। ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਵਿਦਿਆਰਥੀ ਦੇ ਕਿਸੇ ਵੀ ਸ਼ਰਤ ਨੂੰ ਪੂਰਾ ਨਾ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>4</span><span>11</span></span></span><span class="opt"><b>B</b><span class="frac"><span>3</span><span>11</span></span></span><span class="opt"><b>C</b><span class="frac"><span>17</span><span>22</span></span></span><span class="opt"><b>D</b><span class="frac"><span>7</span><span>11</span></span></span><span class="opt"><b>E</b><span class="frac"><span>5</span><span>11</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use inclusion–exclusion to find those in at least one group, then subtract that count from the total.</p>
+<p><b>Step 1</b> &nbsp; First find those satisfying at least one condition: 37 + 31 - 12 = 56.</p>
+<p><b>Step 2</b> &nbsp; People satisfying neither condition = 88 - 56 = 32.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>32</span><span>88</span></span> = <span class="frac"><span>4</span><span>11</span></span>.</p>
+<p><b>Key point</b> &nbsp; Adding two group counts includes their overlap twice; inclusion–exclusion corrects that double counting.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>4</span><span>11</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहले समावेशन–बहिष्करण से कम-से-कम एक समूह में आने वालों की संख्या ज्ञात करें, फिर उसे कुल से घटाएँ। प्रश्न में दिए विद्यार्थी/विद्यार्थियों के उसी समूह को आधार मानें।</p>
+<p><b>चरण 1</b> &nbsp; पहले कम-से-कम एक शर्त पूरी करने वालों की संख्या ज्ञात करें: 37 + 31 - 12 = 56।</p>
+<p><b>चरण 2</b> &nbsp; किसी भी शर्त को पूरा न करने वाले लोगों की संख्या = 88 - 56 = 32।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>32</span><span>88</span></span> = <span class="frac"><span>4</span><span>11</span></span> है।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; दोनों समूहों की संख्याएँ सीधे जोड़ने पर साझा भाग दो बार गिना जाता है; समावेशन–बहिष्करण इस दोहरी गिनती को ठीक करता है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>4</span><span>11</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲਾਂ ਸਮਾਵੇਸ਼–ਬਹਿਸ਼ਕਰਨ ਨਾਲ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਸਮੂਹ ਵਿੱਚ ਆਉਣ ਵਾਲਿਆਂ ਦੀ ਗਿਣਤੀ ਕੱਢੋ, ਫਿਰ ਉਸ ਨੂੰ ਕੁੱਲ ਵਿੱਚੋਂ ਘਟਾਓ। ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਵਿਦਿਆਰਥੀ/ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਉਸੇ ਸਮੂਹ ਨੂੰ ਆਧਾਰ ਮੰਨੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਪਹਿਲਾਂ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਵਾਲਿਆਂ ਦੀ ਗਿਣਤੀ ਕੱਢੋ: 37 + 31 - 12 = 56।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਕਿਸੇ ਵੀ ਸ਼ਰਤ ਨੂੰ ਪੂਰਾ ਨਾ ਕਰਨ ਵਾਲੇ ਲੋਕਾਂ ਦੀ ਗਿਣਤੀ = 88 - 56 = 32।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>32</span><span>88</span></span> = <span class="frac"><span>4</span><span>11</span></span> ਹੈ।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਦੋਵੇਂ ਸਮੂਹਾਂ ਦੀਆਂ ਗਿਣਤੀਆਂ ਸਿੱਧੀਆਂ ਜੋੜਨ ਤੇ ਸਾਂਝਾ ਹਿੱਸਾ ਦੋ ਵਾਰ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ; ਸਮਾਵੇਸ਼–ਬਹਿਸ਼ਕਰਨ ਇਸ ਦੋਹਰੀ ਗਿਣਤੀ ਨੂੰ ਠੀਕ ਕਰਦਾ ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>4</span><span>11</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>Of 89 students, 38 play cricket, 32 play football and 15 play both games. One student is chosen at random. What is the probability that this student plays neither game?</h3></div>
+<div class="lang hi" lang="hi"><h3>89 विद्यार्थियों में से 38 क्रिकेट खेलते हैं, 32 फुटबॉल खेलते हैं और 15 दोनों खेल खेलते हैं। एक विद्यार्थी को बिना देखे चुनते हैं। उसके दोनों में से कोई भी खेल न खेलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>89 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ 38 ਕ੍ਰਿਕਟ ਖੇਡਦੇ ਹਨ, 32 ਫੁੱਟਬਾਲ ਖੇਡਦੇ ਹਨ ਅਤੇ 15 ਦੋਵੇਂ ਖੇਡਾਂ ਖੇਡਦੇ ਹਨ। ਇੱਕ ਵਿਦਿਆਰਥੀ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਦੋਵਾਂ ਵਿੱਚੋਂ ਕੋਈ ਵੀ ਖੇਡ ਨਾ ਖੇਡਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>34</span><span>89</span></span></span><span class="opt"><b>B</b><span class="frac"><span>33</span><span>89</span></span></span><span class="opt"><b>C</b><span class="frac"><span>70</span><span>89</span></span></span><span class="opt"><b>D</b><span class="frac"><span>55</span><span>89</span></span></span><span class="opt"><b>E</b><span class="frac"><span>35</span><span>89</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; First count the students who play at least one of the two games. Subtract this count from the total to find how many play neither.</p>
+<p><b>Step 1</b> &nbsp; Adding the two counts = 38 + 32 = 70.</p>
+<p><b>Step 2</b> &nbsp; The 15 students who play both are counted twice in this sum. At least one = 70 - 15 = 55.</p>
+<p><b>Step 3</b> &nbsp; Neither = 89 - 55 = 34.</p>
+<p><b>Step 4</b> &nbsp; Probability = <span class="frac"><span>34</span><span>89</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>34</span><span>89</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहले कम से कम एक खेल खेलने वाले विद्यार्थी गिनें। फिर यह गिनती कुल संख्या से घटाएँ।</p>
+<p><b>चरण 1</b> &nbsp; दोनों गिनतियों का जोड़ = 38 + 32 = 70।</p>
+<p><b>चरण 2</b> &nbsp; इस जोड़ में 15 विद्यार्थी दो बार गिने गए हैं। कम से कम एक = 70 - 15 = 55।</p>
+<p><b>चरण 3</b> &nbsp; कोई भी नहीं = 89 - 55 = 34।</p>
+<p><b>चरण 4</b> &nbsp; प्रायिकता = <span class="frac"><span>34</span><span>89</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>34</span><span>89</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲਾਂ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਖੇਡ ਖੇਡਣ ਵਾਲੇ ਵਿਦਿਆਰਥੀ ਗਿਣੋ। ਫਿਰ ਇਹ ਗਿਣਤੀ ਕੁੱਲ ਗਿਣਤੀ ਵਿੱਚੋਂ ਘਟਾਓ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਦੋਵਾਂ ਗਿਣਤੀਆਂ ਦਾ ਜੋੜ = 38 + 32 = 70।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਇਸ ਜੋੜ ਵਿੱਚ 15 ਵਿਦਿਆਰਥੀ ਦੋ ਵਾਰ ਗਿਣੇ ਗਏ ਹਨ। ਘੱਟੋ-ਘੱਟ ਇੱਕ = 70 - 15 = 55।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਕੋਈ ਵੀ ਨਹੀਂ = 89 - 55 = 34।</p>
+<p><b>ਕਦਮ 4</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>34</span><span>89</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>34</span><span>89</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q821"><a href="#top">Back to top ↑</a>QL-821 · Receiving a scholarship</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>A candidate can receive Scholarship A or Scholarship B, but not both. If the probabilities are <span class="frac"><span>1</span><span>5</span></span> and <span class="frac"><span>3</span><span>10</span></span>, what is the probability that the candidate receives either scholarship?</h3></div>
+<div class="lang hi" lang="hi"><h3>एक अभ्यर्थी को छात्रवृत्ति A या छात्रवृत्ति B में से कोई एक मिल सकती है, दोनों नहीं। यदि P(A) = <span class="frac"><span>1</span><span>5</span></span> और P(B) = <span class="frac"><span>3</span><span>10</span></span> है, तो अभ्यर्थी को कोई छात्रवृत्ति मिलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਸਕਾਲਰਸ਼ਿਪ A ਜਾਂ ਸਕਾਲਰਸ਼ਿਪ B ਵਿੱਚੋਂ ਕੋਈ ਇੱਕ ਮਿਲ ਸਕਦੀ ਹੈ, ਦੋਵੇਂ ਨਹੀਂ। ਜੇ P(A) = <span class="frac"><span>1</span><span>5</span></span> ਅਤੇ P(B) = <span class="frac"><span>3</span><span>10</span></span> ਹੈ, ਤਾਂ ਉਮੀਦਵਾਰ ਨੂੰ ਕੋਈ ਸਕਾਲਰਸ਼ਿਪ ਮਿਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>3</span><span>4</span></span></span><span class="opt"><b>B</b>0</span><span class="opt"><b>C</b>1</span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>E</b><span class="frac"><span>1</span><span>3</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The events are mutually exclusive, so add their probabilities; there is no overlap to subtract.</p>
+<p><b>Step 1</b> &nbsp; The two events are mutually exclusive, so they cannot happen together and there is no overlap to subtract.</p>
+<p><b>Step 2</b> &nbsp; P(A or B) = P(A) + P(B) = <span class="frac"><span>1</span><span>5</span></span> + <span class="frac"><span>3</span><span>10</span></span>.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>2</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>2</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; घटनाएँ परस्पर अपवर्ती हैं, इसलिए उनकी प्रायिकताएँ जोड़ें; घटाने के लिए कोई साझा भाग नहीं है। प्रश्न में दिए अभ्यर्थी/अभ्यर्थियों के संदर्भ को ही पूरे हल में बनाए रखें।</p>
+<p><b>चरण 1</b> &nbsp; दोनों घटनाएँ परस्पर अपवर्ती हैं, इसलिए वे एक साथ घटित नहीं हो सकतीं और घटाने के लिए कोई साझा भाग नहीं है।</p>
+<p><b>चरण 2</b> &nbsp; P(A या B) = P(A) + P(B) = <span class="frac"><span>1</span><span>5</span></span> + <span class="frac"><span>3</span><span>10</span></span>।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>2</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>2</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਘਟਨਾਵਾਂ ਪਰਸਪਰ ਅਲੱਗ ਹਨ, ਇਸ ਲਈ ਉਨ੍ਹਾਂ ਦੀਆਂ ਸੰਭਾਵਨਾਵਾਂ ਜੋੜੋ; ਘਟਾਉਣ ਲਈ ਕੋਈ ਸਾਂਝਾ ਹਿੱਸਾ ਨਹੀਂ ਹੈ। ਹੱਲ ਵਿੱਚ ਸਵਾਲ ਵਾਲੇ ਉਮੀਦਵਾਰ/ਉਮੀਦਵਾਰਾਂ ਦਾ ਹੀ ਸੰਦਰਭ ਬਣਾਈ ਰੱਖੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਦੋਵੇਂ ਘਟਨਾਵਾਂ ਪਰਸਪਰ ਅਲੱਗ ਹਨ, ਇਸ ਲਈ ਉਹ ਇਕੱਠੇ ਨਹੀਂ ਘਟ ਸਕਦੀਆਂ ਅਤੇ ਘਟਾਉਣ ਲਈ ਕੋਈ ਸਾਂਝਾ ਹਿੱਸਾ ਨਹੀਂ ਹੈ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; P(A ਜਾਂ B) = P(A) + P(B) = <span class="frac"><span>1</span><span>5</span></span> + <span class="frac"><span>3</span><span>10</span></span>।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>2</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>2</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>The probability that an applicant receives Scholarship A is <span class="frac"><span>1</span><span>6</span></span>. For Scholarship B, it is <span class="frac"><span>1</span><span>3</span></span>. No applicant can receive both. What is the probability of receiving either scholarship?</h3></div>
+<div class="lang hi" lang="hi"><h3>एक आवेदक को छात्रवृत्ति क मिलने की प्रायिकता <span class="frac"><span>1</span><span>6</span></span> और छात्रवृत्ति ख मिलने की <span class="frac"><span>1</span><span>3</span></span> है। एक ही आवेदक को दोनों नहीं मिल सकतीं। उसे कोई एक छात्रवृत्ति मिलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਬਿਨੈਕਾਰ ਨੂੰ ਵਜ਼ੀਫ਼ਾ ਕ ਮਿਲਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>6</span></span> ਅਤੇ ਵਜ਼ੀਫ਼ਾ ਖ ਮਿਲਣ ਦੀ <span class="frac"><span>1</span><span>3</span></span> ਹੈ। ਇੱਕੋ ਬਿਨੈਕਾਰ ਨੂੰ ਦੋਵੇਂ ਨਹੀਂ ਮਿਲ ਸਕਦੇ। ਉਸ ਨੂੰ ਕੋਈ ਇੱਕ ਵਜ਼ੀਫ਼ਾ ਮਿਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>3</span><span>4</span></span></span><span class="opt"><b>B</b>0</span><span class="opt"><b>C</b>1</span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>E</b><span class="frac"><span>1</span><span>3</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The same person cannot get both. Add the two probabilities because no one is counted twice.</p>
+<p><b>Step 1</b> &nbsp; Write both fractions with 12 as the denominator so the parts are the same size.</p>
+<p><b>Step 2</b> &nbsp; Scholarship A = <span class="frac"><span>1</span><span>6</span></span> = <span class="frac"><span>2</span><span>12</span></span>.</p>
+<p><b>Step 3</b> &nbsp; Scholarship B = <span class="frac"><span>1</span><span>3</span></span> = <span class="frac"><span>4</span><span>12</span></span>.</p>
+<p><b>Step 4</b> &nbsp; Either scholarship = <span class="frac"><span>2</span><span>12</span></span> + <span class="frac"><span>4</span><span>12</span></span> = <span class="frac"><span>6</span><span>12</span></span> = <span class="frac"><span>1</span><span>2</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>2</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; एक ही व्यक्ति को दोनों नहीं मिल सकते। दोनों प्रायिकताएँ जोड़ें क्योंकि किसी की गिनती दो बार नहीं होती।</p>
+<p><b>चरण 1</b> &nbsp; दोनों भिन्नों के हिस्से बराबर करने के लिए दोनों का हर 12 रखें।</p>
+<p><b>चरण 2</b> &nbsp; छात्रवृत्ति क = <span class="frac"><span>1</span><span>6</span></span> = <span class="frac"><span>2</span><span>12</span></span>।</p>
+<p><b>चरण 3</b> &nbsp; छात्रवृत्ति ख = <span class="frac"><span>1</span><span>3</span></span> = <span class="frac"><span>4</span><span>12</span></span>।</p>
+<p><b>चरण 4</b> &nbsp; कोई एक छात्रवृत्ति = <span class="frac"><span>2</span><span>12</span></span> + <span class="frac"><span>4</span><span>12</span></span> = <span class="frac"><span>6</span><span>12</span></span> = <span class="frac"><span>1</span><span>2</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>2</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਇੱਕੋ ਵਿਅਕਤੀ ਨੂੰ ਦੋਵੇਂ ਨਹੀਂ ਮਿਲ ਸਕਦੇ। ਦੋਵੇਂ ਸੰਭਾਵਨਾਵਾਂ ਜੋੜੋ ਕਿਉਂਕਿ ਕਿਸੇ ਦੀ ਗਿਣਤੀ ਦੋ ਵਾਰ ਨਹੀਂ ਹੁੰਦੀ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਦੋਵਾਂ ਭਿੰਨਾਂ ਦੇ ਹਿੱਸੇ ਬਰਾਬਰ ਕਰਨ ਲਈ ਦੋਵਾਂ ਦਾ ਹਰ 12 ਰੱਖੋ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਵਜ਼ੀਫ਼ਾ ਕ = <span class="frac"><span>1</span><span>6</span></span> = <span class="frac"><span>2</span><span>12</span></span>।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਵਜ਼ੀਫ਼ਾ ਖ = <span class="frac"><span>1</span><span>3</span></span> = <span class="frac"><span>4</span><span>12</span></span>।</p>
+<p><b>ਕਦਮ 4</b> &nbsp; ਕੋਈ ਇੱਕ ਵਜ਼ੀਫ਼ਾ = <span class="frac"><span>2</span><span>12</span></span> + <span class="frac"><span>4</span><span>12</span></span> = <span class="frac"><span>6</span><span>12</span></span> = <span class="frac"><span>1</span><span>2</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>2</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q822"><a href="#top">Back to top ↑</a>QL-822 · Passing two machine tests</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>A machine independently passes a mechanical test with probability <span class="frac"><span>3</span><span>5</span></span> and an electrical test with probability <span class="frac"><span>2</span><span>7</span></span>. What is the probability that it passes both tests?</h3></div>
+<div class="lang hi" lang="hi"><h3>किसी अभ्यर्थी के सेक्शन A और सेक्शन B उत्तीर्ण करने की प्रायिकताएँ क्रमशः <span class="frac"><span>3</span><span>5</span></span> और <span class="frac"><span>2</span><span>7</span></span> हैं। दोनों परिणाम स्वतंत्र हैं। अभ्यर्थी के दोनों सेक्शन उत्तीर्ण करने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਕਿਸੇ ਉਮੀਦਵਾਰ ਦੇ ਸੈਕਸ਼ਨ A ਅਤੇ ਸੈਕਸ਼ਨ B ਪਾਸ ਕਰਨ ਦੀਆਂ ਸੰਭਾਵਨਾਵਾਂ ਕ੍ਰਮਵਾਰ <span class="frac"><span>3</span><span>5</span></span> ਅਤੇ <span class="frac"><span>2</span><span>7</span></span> ਹਨ। ਦੋਵੇਂ ਪਰਿਣਾਮ ਸੁਤੰਤਰ ਹਨ। ਉਮੀਦਵਾਰ ਦੇ ਦੋਵੇਂ ਸੈਕਸ਼ਨ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>29</span><span>35</span></span></span><span class="opt"><b>B</b><span class="frac"><span>6</span><span>35</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>7</span></span></span><span class="opt"><b>D</b><span class="frac"><span>31</span><span>35</span></span></span><span class="opt"><b>E</b><span class="frac"><span>1</span><span>5</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The events are independent, so multiply their probabilities to obtain the probability that both occur.</p>
+<p><b>Step 1</b> &nbsp; The two results are independent, so the outcome of one does not change the probability of the other.</p>
+<p><b>Step 2</b> &nbsp; P(both) = P(A) × P(B) = <span class="frac"><span>3</span><span>5</span></span> × <span class="frac"><span>2</span><span>7</span></span>.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>6</span><span>35</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>6</span><span>35</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; यह हल प्रश्न में दिए अभ्यर्थी/अभ्यर्थियों के उसी समूह पर आधारित है। घटनाएँ स्वतंत्र हैं, इसलिए दोनों के एक साथ घटित होने की प्रायिकता के लिए उनकी प्रायिकताओं को गुणा करें।</p>
+<p><b>चरण 1</b> &nbsp; दोनों परिणाम स्वतंत्र हैं, इसलिए एक परिणाम दूसरे की प्रायिकता को नहीं बदलता।</p>
+<p><b>चरण 2</b> &nbsp; P(दोनों घटनाएँ) = P(A) × P(B) = <span class="frac"><span>3</span><span>5</span></span> × <span class="frac"><span>2</span><span>7</span></span>।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>6</span><span>35</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>6</span><span>35</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਇਹ ਹੱਲ ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਉਮੀਦਵਾਰ/ਉਮੀਦਵਾਰਾਂ ਦੇ ਉਸੇ ਸਮੂਹ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ। ਘਟਨਾਵਾਂ ਸੁਤੰਤਰ ਹਨ, ਇਸ ਲਈ ਦੋਵੇਂ ਇਕੱਠੇ ਘਟਣ ਦੀ ਸੰਭਾਵਨਾ ਲਈ ਉਨ੍ਹਾਂ ਦੀਆਂ ਸੰਭਾਵਨਾਵਾਂ ਨੂੰ ਗੁਣਾ ਕਰੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਦੋਵੇਂ ਪਰਿਣਾਮ ਸੁਤੰਤਰ ਹਨ, ਇਸ ਲਈ ਇੱਕ ਪਰਿਣਾਮ ਦੂਜੇ ਦੀ ਸੰਭਾਵਨਾ ਨੂੰ ਨਹੀਂ ਬਦਲਦਾ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; P(ਦੋਵੇਂ ਘਟਨਾਵਾਂ) = P(A) × P(B) = <span class="frac"><span>3</span><span>5</span></span> × <span class="frac"><span>2</span><span>7</span></span>।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>6</span><span>35</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>6</span><span>35</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>A machine undergoes two independent tests. It passes the mechanical test with probability <span class="frac"><span>3</span><span>7</span></span> and the electrical test with probability <span class="frac"><span>1</span><span>4</span></span>. What is the probability that it passes both tests?</h3></div>
+<div class="lang hi" lang="hi"><h3>एक मशीन की दो स्वतंत्र जाँच होती हैं। यांत्रिक जाँच में पास होने की प्रायिकता <span class="frac"><span>3</span><span>7</span></span> और बिजली की जाँच में पास होने की <span class="frac"><span>1</span><span>4</span></span> है। दोनों जाँचों में पास होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਮਸ਼ੀਨ ਦੇ ਦੋ ਸੁਤੰਤਰ ਟੈਸਟ ਹੁੰਦੇ ਹਨ। ਮਕੈਨੀਕਲ ਟੈਸਟ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>7</span></span> ਅਤੇ ਬਿਜਲੀ ਦਾ ਟੈਸਟ ਪਾਸ ਕਰਨ ਦੀ <span class="frac"><span>1</span><span>4</span></span> ਹੈ। ਦੋਵੇਂ ਟੈਸਟ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>25</span><span>28</span></span></span><span class="opt"><b>B</b><span class="frac"><span>3</span><span>28</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>14</span></span></span><span class="opt"><b>D</b><span class="frac"><span>19</span><span>28</span></span></span><span class="opt"><b>E</b><span class="frac"><span>1</span><span>7</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The results are independent, so one result does not change the chance of the other. Multiply the two probabilities to find the chance of both.</p>
+<p><b>Step 1</b> &nbsp; Mechanical test = <span class="frac"><span>3</span><span>7</span></span>.</p>
+<p><b>Step 2</b> &nbsp; Electrical test = <span class="frac"><span>1</span><span>4</span></span>.</p>
+<p><b>Step 3</b> &nbsp; Multiply the top numbers together and the bottom numbers together. <span class="frac"><span>3</span><span>7</span></span> × <span class="frac"><span>1</span><span>4</span></span> = (3 × 1)/(7 × 4).</p>
+<p><b>Step 4</b> &nbsp; Passing both tests = <span class="frac"><span>3</span><span>28</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>3</span><span>28</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; दोनों परिणाम स्वतंत्र हैं, इसलिए एक परिणाम से दूसरे की प्रायिकता नहीं बदलती। दोनों के एक साथ होने की प्रायिकता निकालने के लिए दोनों प्रायिकताएँ गुणा करें।</p>
+<p><b>चरण 1</b> &nbsp; यांत्रिक जाँच = <span class="frac"><span>3</span><span>7</span></span>।</p>
+<p><b>चरण 2</b> &nbsp; बिजली की जाँच = <span class="frac"><span>1</span><span>4</span></span>।</p>
+<p><b>चरण 3</b> &nbsp; ऊपर की संख्याओं को आपस में और नीचे की संख्याओं को आपस में गुणा करें। <span class="frac"><span>3</span><span>7</span></span> × <span class="frac"><span>1</span><span>4</span></span> = (3 × 1)/(7 × 4)।</p>
+<p><b>चरण 4</b> &nbsp; दोनों जाँचों में पास होना = <span class="frac"><span>3</span><span>28</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>3</span><span>28</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਦੋਵੇਂ ਪਰਿਣਾਮ ਸੁਤੰਤਰ ਹਨ, ਇਸ ਲਈ ਇੱਕ ਪਰਿਣਾਮ ਨਾਲ ਦੂਜੇ ਦੀ ਸੰਭਾਵਨਾ ਨਹੀਂ ਬਦਲਦੀ। ਦੋਵਾਂ ਦੇ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੱਢਣ ਲਈ ਦੋਵੇਂ ਸੰਭਾਵਨਾਵਾਂ ਗੁਣਾ ਕਰੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਮਕੈਨੀਕਲ ਟੈਸਟ = <span class="frac"><span>3</span><span>7</span></span>।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਬਿਜਲੀ ਦਾ ਟੈਸਟ = <span class="frac"><span>1</span><span>4</span></span>।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਉੱਪਰਲੀਆਂ ਸੰਖਿਆਵਾਂ ਨੂੰ ਆਪਸ ਵਿੱਚ ਅਤੇ ਹੇਠਲੀਆਂ ਨੂੰ ਆਪਸ ਵਿੱਚ ਗੁਣਾ ਕਰੋ। <span class="frac"><span>3</span><span>7</span></span> × <span class="frac"><span>1</span><span>4</span></span> = (3 × 1)/(7 × 4)।</p>
+<p><b>ਕਦਮ 4</b> &nbsp; ਦੋਵੇਂ ਟੈਸਟ ਪਾਸ ਕਰਨਾ = <span class="frac"><span>3</span><span>28</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>28</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q823"><a href="#top">Back to top ↑</a>QL-823 · Finding how many play both games</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; HARD &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>For a group of 86 students, P(cricket) = <span class="frac"><span>35</span><span>86</span></span>, P(football) = <span class="frac"><span>29</span><span>86</span></span>, and P(cricket or football) = <span class="frac"><span>53</span><span>86</span></span>. Find P(cricket and football).</h3></div>
+<div class="lang hi" lang="hi"><h3>86 अभ्यर्थियों के एक समूह के लिए P(सेक्शन A) = <span class="frac"><span>35</span><span>86</span></span>, P(सेक्शन B) = <span class="frac"><span>29</span><span>86</span></span> और P(सेक्शन A या सेक्शन B) = <span class="frac"><span>53</span><span>86</span></span> है। P(सेक्शन A और सेक्शन B) ज्ञात करें।</h3></div>
+<div class="lang pa" lang="pa"><h3>86 ਉਮੀਦਵਾਰਾਂ ਦੇ ਇੱਕ ਸਮੂਹ ਲਈ P(ਸੈਕਸ਼ਨ A) = <span class="frac"><span>35</span><span>86</span></span>, P(ਸੈਕਸ਼ਨ B) = <span class="frac"><span>29</span><span>86</span></span> ਅਤੇ P(ਸੈਕਸ਼ਨ A ਜਾਂ ਸੈਕਸ਼ਨ B) = <span class="frac"><span>53</span><span>86</span></span> ਹੈ। P(ਸੈਕਸ਼ਨ A ਅਤੇ ਸੈਕਸ਼ਨ B) ਕੱਢੋ।</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>75</span><span>86</span></span></span><span class="opt"><b>B</b><span class="frac"><span>11</span><span>87</span></span></span><span class="opt"><b>C</b><span class="frac"><span>5</span><span>43</span></span></span><span class="opt"><b>D</b><span class="frac"><span>6</span><span>43</span></span></span><span class="opt"><b>E</b><span class="frac"><span>11</span><span>86</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use inclusion–exclusion so that members belonging to both groups are not counted twice.</p>
+<p><b>Step 1</b> &nbsp; Apply P(A  ∪  B) = P(A) + P(B) - P(A  ∩  B).</p>
+<p><b>Step 2</b> &nbsp; In counts, the overlap is 35 + 29 - 53 = 11.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>11</span><span>86</span></span>.</p>
+<p><b>Key point</b> &nbsp; Adding two group counts includes their overlap twice; inclusion–exclusion corrects that double counting.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>11</span><span>86</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; यह हल प्रश्न में दिए अभ्यर्थी/अभ्यर्थियों के उसी समूह पर आधारित है। समावेशन–बहिष्करण का उपयोग करें, ताकि दोनों समूहों में आने वाले सदस्यों को दो बार न गिना जाए। प्रश्न में दिए विद्यार्थी/विद्यार्थियों के उसी समूह को आधार मानें।</p>
+<p><b>चरण 1</b> &nbsp; सूत्र लगाएँ: P(A  ∪  B) = P(A) + P(B) - P(A  ∩  B)।</p>
+<p><b>चरण 2</b> &nbsp; संख्याओं के रूप में साझा भाग = 35 + 29 - 53 = 11।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>11</span><span>86</span></span> है।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; दोनों समूहों की संख्याएँ सीधे जोड़ने पर साझा भाग दो बार गिना जाता है; समावेशन–बहिष्करण इस दोहरी गिनती को ठीक करता है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>11</span><span>86</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਇਹ ਹੱਲ ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਉਮੀਦਵਾਰ/ਉਮੀਦਵਾਰਾਂ ਦੇ ਉਸੇ ਸਮੂਹ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ। ਸਮਾਵੇਸ਼–ਬਹਿਸ਼ਕਰਨ ਵਰਤੋ, ਤਾਂ ਜੋ ਦੋਵੇਂ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਮੈਂਬਰ ਦੋ ਵਾਰ ਨਾ ਗਿਣੇ ਜਾਣ। ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਵਿਦਿਆਰਥੀ/ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਉਸੇ ਸਮੂਹ ਨੂੰ ਆਧਾਰ ਮੰਨੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਸੂਤਰ ਲਗਾਓ: P(A  ∪  B) = P(A) + P(B) - P(A  ∩  B)।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਗਿਣਤੀਆਂ ਦੇ ਰੂਪ ਵਿੱਚ ਸਾਂਝਾ ਹਿੱਸਾ = 35 + 29 - 53 = 11।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>11</span><span>86</span></span> ਹੈ।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਦੋਵੇਂ ਸਮੂਹਾਂ ਦੀਆਂ ਗਿਣਤੀਆਂ ਸਿੱਧੀਆਂ ਜੋੜਨ ਤੇ ਸਾਂਝਾ ਹਿੱਸਾ ਦੋ ਵਾਰ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ; ਸਮਾਵੇਸ਼–ਬਹਿਸ਼ਕਰਨ ਇਸ ਦੋਹਰੀ ਗਿਣਤੀ ਨੂੰ ਠੀਕ ਕਰਦਾ ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>11</span><span>86</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; HARD &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>Of 87 students, 36 play cricket and 33 play football. In all, 58 play at least one of the two games. One student is chosen at random. What is the probability that this student plays both games?</h3></div>
+<div class="lang hi" lang="hi"><h3>87 विद्यार्थियों में से 36 क्रिकेट खेलते हैं और 33 फुटबॉल खेलते हैं। कुल 58 कम से कम एक खेल खेलते हैं। एक विद्यार्थी को बिना देखे चुनते हैं। उसके दोनों खेल खेलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>87 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ 36 ਕ੍ਰਿਕਟ ਖੇਡਦੇ ਹਨ ਅਤੇ 33 ਫੁੱਟਬਾਲ ਖੇਡਦੇ ਹਨ। ਕੁੱਲ 58 ਘੱਟੋ-ਘੱਟ ਇੱਕ ਖੇਡ ਖੇਡਦੇ ਹਨ। ਇੱਕ ਵਿਦਿਆਰਥੀ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਦੋਵੇਂ ਖੇਡਾਂ ਖੇਡਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>76</span><span>87</span></span></span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>8</span></span></span><span class="opt"><b>C</b><span class="frac"><span>10</span><span>87</span></span></span><span class="opt"><b>D</b><span class="frac"><span>4</span><span>29</span></span></span><span class="opt"><b>E</b><span class="frac"><span>11</span><span>87</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Add the counts for cricket and football. Subtract the number who play at least one to find how many were counted twice.</p>
+<p><b>Step 1</b> &nbsp; Adding the two counts = 36 + 33 = 69.</p>
+<p><b>Step 2</b> &nbsp; The question gives the number of students who play at least one of the two games = 58.</p>
+<p><b>Step 3</b> &nbsp; Both games = 69 - 58 = 11.</p>
+<p><b>Step 4</b> &nbsp; Probability = <span class="frac"><span>11</span><span>87</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>11</span><span>87</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; क्रिकेट और फुटबॉल की गिनतियाँ जोड़ें। इसमें से कम से कम एक में शामिल लोगों की गिनती घटाएँ ताकि दो बार गिने गए विद्यार्थी मिलें।</p>
+<p><b>चरण 1</b> &nbsp; दोनों गिनतियों का जोड़ = 36 + 33 = 69।</p>
+<p><b>चरण 2</b> &nbsp; हर व्यक्ति को एक बार गिनने पर कम से कम एक में शामिल लोगों की संख्या = 58।</p>
+<p><b>चरण 3</b> &nbsp; दोनों खेल = 69 - 58 = 11।</p>
+<p><b>चरण 4</b> &nbsp; प्रायिकता = <span class="frac"><span>11</span><span>87</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>11</span><span>87</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਕ੍ਰਿਕਟ ਅਤੇ ਫੁੱਟਬਾਲ ਦੀਆਂ ਗਿਣਤੀਆਂ ਜੋੜੋ। ਇਸ ਵਿੱਚੋਂ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵਿੱਚ ਸ਼ਾਮਲ ਲੋਕਾਂ ਦੀ ਗਿਣਤੀ ਘਟਾਓ ਤਾਂ ਜੋ ਦੋ ਵਾਰ ਗਿਣੇ ਗਏ ਵਿਦਿਆਰਥੀ ਮਿਲਣ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਦੋਵਾਂ ਗਿਣਤੀਆਂ ਦਾ ਜੋੜ = 36 + 33 = 69।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਹਰ ਵਿਅਕਤੀ ਨੂੰ ਇੱਕ ਵਾਰ ਗਿਣਨ ’ਤੇ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵਿੱਚ ਸ਼ਾਮਲ ਲੋਕਾਂ ਦੀ ਗਿਣਤੀ = 58।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਦੋਵੇਂ ਖੇਡਾਂ = 69 - 58 = 11।</p>
+<p><b>ਕਦਮ 4</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>11</span><span>87</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>11</span><span>87</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q824"><a href="#top">Back to top ↑</a>QL-824 · Exactly one section from the two excluded groups</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; HARD &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>In a group of 92 candidates, 39 candidates cleared Section A, 33 candidates cleared Section B, and 13 candidates cleared both Section A and Section B. What is the probability that a randomly selected candidate cleared exactly one of the two sections?</h3></div>
+<div class="lang hi" lang="hi"><h3>92 विद्यार्थियों के एक समूह में 39 गणित में उत्तीर्ण हैं, 33 अंग्रेज़ी में उत्तीर्ण हैं और 13 दोनों में उत्तीर्ण हैं। यादृच्छिक रूप से चुने गए विद्यार्थी के ठीक एक शर्त को पूरा करने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>92 ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਇੱਕ ਸਮੂਹ ਵਿੱਚ 39 ਗਣਿਤ ਵਿੱਚ ਪਾਸ ਹਨ, 33 ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਪਾਸ ਹਨ ਅਤੇ 13 ਦੋਵਾਂ ਵਿੱਚ ਪਾਸ ਹਨ। ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਵਿਦਿਆਰਥੀ ਦੇ ਠੀਕ ਇੱਕ ਸ਼ਰਤ ਨੂੰ ਪੂਰਾ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b>1</span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>C</b><span class="frac"><span>59</span><span>92</span></span></span><span class="opt"><b>D</b>0</span><span class="opt"><b>E</b><span class="frac"><span>1</span><span>3</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use inclusion–exclusion so that members belonging to both groups are not counted twice.</p>
+<p><b>Step 1</b> &nbsp; For exactly one condition, remove the overlap once from each group.</p>
+<p><b>Step 2</b> &nbsp; Required people = 39 + 33 - 2 × 13 = 46.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>46</span><span>92</span></span> = <span class="frac"><span>1</span><span>2</span></span>.</p>
+<p><b>Key point</b> &nbsp; Adding two group counts includes their overlap twice; inclusion–exclusion corrects that double counting.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>2</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; यह हल प्रश्न में दिए विद्यार्थी/विद्यार्थियों के उसी समूह पर आधारित है। समावेशन–बहिष्करण का उपयोग करें, ताकि दोनों समूहों में आने वाले सदस्यों को दो बार न गिना जाए। प्रश्न में दिए अभ्यर्थी/अभ्यर्थियों के संदर्भ को ही पूरे हल में बनाए रखें।</p>
+<p><b>चरण 1</b> &nbsp; ठीक एक शर्त पूरी करने वालों के लिए साझा भाग को दोनों समूहों से एक-एक बार हटाएँ।</p>
+<p><b>चरण 2</b> &nbsp; आवश्यक लोग = 39 + 33 - 2 × 13 = 46।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>46</span><span>92</span></span> = <span class="frac"><span>1</span><span>2</span></span> है।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; दोनों समूहों की संख्याएँ सीधे जोड़ने पर साझा भाग दो बार गिना जाता है; समावेशन–बहिष्करण इस दोहरी गिनती को ठीक करता है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>2</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਇਹ ਹੱਲ ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਵਿਦਿਆਰਥੀ/ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਉਸੇ ਸਮੂਹ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ। ਸਮਾਵੇਸ਼–ਬਹਿਸ਼ਕਰਨ ਵਰਤੋ, ਤਾਂ ਜੋ ਦੋਵੇਂ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਮੈਂਬਰ ਦੋ ਵਾਰ ਨਾ ਗਿਣੇ ਜਾਣ। ਹੱਲ ਵਿੱਚ ਸਵਾਲ ਵਾਲੇ ਉਮੀਦਵਾਰ/ਉਮੀਦਵਾਰਾਂ ਦਾ ਹੀ ਸੰਦਰਭ ਬਣਾਈ ਰੱਖੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਠੀਕ ਇੱਕ ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਵਾਲਿਆਂ ਲਈ ਸਾਂਝੇ ਹਿੱਸੇ ਨੂੰ ਦੋਵੇਂ ਸਮੂਹਾਂ ਵਿੱਚੋਂ ਇੱਕ-ਇੱਕ ਵਾਰ ਹਟਾਓ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਲੋੜੀਂਦਾ ਲੋਕ = 39 + 33 - 2 × 13 = 46।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>46</span><span>92</span></span> = <span class="frac"><span>1</span><span>2</span></span> ਹੈ।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਦੋਵੇਂ ਸਮੂਹਾਂ ਦੀਆਂ ਗਿਣਤੀਆਂ ਸਿੱਧੀਆਂ ਜੋੜਨ ਤੇ ਸਾਂਝਾ ਹਿੱਸਾ ਦੋ ਵਾਰ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ; ਸਮਾਵੇਸ਼–ਬਹਿਸ਼ਕਰਨ ਇਸ ਦੋਹਰੀ ਗਿਣਤੀ ਨੂੰ ਠੀਕ ਕਰਦਾ ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>2</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>A group of 94 candidates took tests in Section A and Section B. Of these, 29 passed neither section and 13 passed both. One candidate is chosen at random. What is the probability that this candidate passed exactly one of the two sections?</h3></div>
+<div class="lang hi" lang="hi"><h3>94 अभ्यर्थियों ने खंड क और खंड ख की परीक्षा दी। इनमें से 29 किसी भी खंड में पास नहीं हुए और 13 दोनों में पास हुए। एक अभ्यर्थी को बिना देखे चुनते हैं। उसके केवल एक में पास होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>94 ਉਮੀਦਵਾਰਾਂ ਨੇ ਭਾਗ ਪਹਿਲਾ ਅਤੇ ਭਾਗ ਦੂਜਾ ਦੀ ਪ੍ਰੀਖਿਆ ਦਿੱਤੀ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ 29 ਕੋਈ ਵੀ ਭਾਗ ਪਾਸ ਨਹੀਂ ਕਰ ਸਕੇ ਅਤੇ 13 ਦੋਵੇਂ ਭਾਗ ਪਾਸ ਕਰ ਗਏ। ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਸਿਰਫ਼ ਇੱਕ ਭਾਗ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>21</span><span>47</span></span></span><span class="opt"><b>B</b><span class="frac"><span>26</span><span>47</span></span></span><span class="opt"><b>C</b><span class="frac"><span>65</span><span>94</span></span></span><span class="opt"><b>D</b><span class="frac"><span>27</span><span>47</span></span></span><span class="opt"><b>E</b><span class="frac"><span>25</span><span>47</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Leave out the candidates who passed neither and those who passed both. Everyone left passed exactly one of the two sections.</p>
+<p><b>Step 1</b> &nbsp; We can add these groups because the 13 who passed both are separate from the 29 who passed neither.</p>
+<p><b>Step 2</b> &nbsp; Number to leave out = 29 + 13 = 42.</p>
+<p><b>Step 3</b> &nbsp; Exactly one = 94 - 42 = 52.</p>
+<p><b>Step 4</b> &nbsp; Probability = <span class="frac"><span>52</span><span>94</span></span> = <span class="frac"><span>26</span><span>47</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>26</span><span>47</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; जो दोनों में शामिल हैं या किसी में भी नहीं हैं, उन्हें हटा दें। बचे हुए अभ्यर्थी केवल एक में शामिल हैं।</p>
+<p><b>चरण 1</b> &nbsp; दोनों में शामिल 13 और किसी में भी शामिल न होने वाले 29 अलग-अलग लोग हैं।</p>
+<p><b>चरण 2</b> &nbsp; हटाने हैं = 29 + 13 = 42।</p>
+<p><b>चरण 3</b> &nbsp; केवल एक = 94 - 42 = 52।</p>
+<p><b>चरण 4</b> &nbsp; प्रायिकता = <span class="frac"><span>52</span><span>94</span></span> = <span class="frac"><span>26</span><span>47</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>26</span><span>47</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਜੋ ਦੋਵਾਂ ਵਿੱਚ ਸ਼ਾਮਲ ਹਨ ਜਾਂ ਕਿਸੇ ਵਿੱਚ ਵੀ ਨਹੀਂ ਹਨ, ਉਨ੍ਹਾਂ ਨੂੰ ਹਟਾ ਦਿਓ। ਬਾਕੀ ਉਮੀਦਵਾਰ ਸਿਰਫ਼ ਇੱਕ ਵਿੱਚ ਸ਼ਾਮਲ ਹਨ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਦੋਵਾਂ ਵਿੱਚ ਸ਼ਾਮਲ 13 ਅਤੇ ਕਿਸੇ ਵਿੱਚ ਵੀ ਸ਼ਾਮਲ ਨਾ ਹੋਣ ਵਾਲੇ 29 ਵੱਖ-ਵੱਖ ਲੋਕ ਹਨ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਹਟਾਉਣੇ ਹਨ = 29 + 13 = 42।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਸਿਰਫ਼ ਇੱਕ = 94 - 42 = 52।</p>
+<p><b>ਕਦਮ 4</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>52</span><span>94</span></span> = <span class="frac"><span>26</span><span>47</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>26</span><span>47</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+</main><footer>Checks covered 1,440 generated questions and 4,320 language views. The separate PRB-002 audit still flags 85 explanations under its word-count thresholds.</footer></html>

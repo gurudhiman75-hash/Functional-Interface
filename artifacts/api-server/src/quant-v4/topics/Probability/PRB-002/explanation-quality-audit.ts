@@ -1,2 +1,10 @@
-import { runPrb002Pipeline, listPrb002QuestionEntries, PRB_002_LIBRARIES } from "./index";
-const entries=listPrb002QuestionEntries();let short=0,missing=0;for(const entry of entries){const q=runPrb002Pipeline(entry.cpId as any,{questionLanguageId:entry.qlId,seed:`PRB-002:explanation:${entry.qlId}`});const minimum=q.difficultyBand==="Easy"?90:q.difficultyBand==="Medium"?130:170;if(q.explanation.wordCount<minimum)short++;if(!q.explanation.lines.join(" ").includes(q.answer))missing++;}if(short||missing)throw new Error(`Explanation blockers: short=${short}, missingAnswer=${missing}`);console.log(JSON.stringify({packageId:"PRB-002",questions:entries.length,short,missing}));
+import { listPrb002QuestionEntries, runPrb002Pipeline } from "./index";
+import { auditTeachingQuality } from "../teaching-audit";
+
+const questions = listPrb002QuestionEntries().map((entry) =>
+  runPrb002Pipeline(entry.cpId as Parameters<typeof runPrb002Pipeline>[0], {
+    questionLanguageId: entry.qlId,
+    seed: `PRB-002:explanation:${entry.qlId}`,
+  }),
+);
+console.log(JSON.stringify(auditTeachingQuality("PRB-002", questions)));

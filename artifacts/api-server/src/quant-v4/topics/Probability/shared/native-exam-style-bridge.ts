@@ -1,3 +1,10 @@
+import { eventLesson } from "./event-steps";
+import { countingLesson } from "./teaching-calculation-remodeler";
+import { conditionalLesson } from "./conditional-steps";
+import { drawLesson } from "./successive-steps";
+import { selectionLesson } from "./selection-steps";
+import { cardLesson } from "./card-steps";
+import { getPrb001NativeEditorialEntry } from "../PRB-001/native-editorial";
 import { alarmStem } from "./complement-steps";
 import type { ProbabilityNativeLanguage } from "../multilingual-foundation";
 import type { ProbabilityQuestion } from "./types";
@@ -11,7 +18,7 @@ function numericTokens(value: string): Set<string> {
 function allowedImplicitNumbers(source: string): Set<string> {
   const allowed = new Set<string>();
   const words: Readonly<Record<string, string>> = {
-    one: "1", two: "2", three: "3", four: "4", five: "5",
+    one: "1", two: "2", twice: "2", three: "3", four: "4", five: "5",
     six: "6", seven: "7", eight: "8", nine: "9", ten: "10",
   };
   for (const [word, digit] of Object.entries(words)) {
@@ -51,7 +58,20 @@ export function renderNativeStudentFacingStem(
   source: ProbabilityQuestion,
   language: ProbabilityNativeLanguage,
 ): string {
-  const stem = source.parameters.firstDenominator
+  const stem = source.canonicalProblemId === "PRB-CP-009"
+    ? eventLesson(source.questionLanguageId, source.solveMode, source.parameters, language).stem
+    : source.canonicalProblemId === "PRB-CP-008"
+    ? countingLesson(source.questionLanguageId, source.parameters, language).stem
+    : source.canonicalProblemId === "PRB-CP-007"
+    ? conditionalLesson(source.questionLanguageId, source.solveMode, source.parameters, language).stem
+    : source.canonicalProblemId === "PRB-CP-006"
+    ? drawLesson(source.questionLanguageId, source.solveMode, source.parameters, language).stem
+    : source.canonicalProblemId === "PRB-CP-005"
+    ? selectionLesson(source.questionLanguageId, source.solveMode, source.parameters, language).stem
+    : source.canonicalProblemId === "PRB-CP-004" ? cardLesson(source.parameters, language).stem
+    : source.parameters.finiteCase
+    ? getPrb001NativeEditorialEntry(source.questionLanguageId, language).stemTemplate.replace(/\{(\w+)\}/g, (_, key: string) => String(source.parameters[key]))
+    : source.parameters.firstDenominator
     ? alarmStem(source.parameters, language)
     : renderNativeClassicalContextStem(source, language, renderNativeFinalStem(source, language));
   const sourceNumbers = numericTokens(source.stem);

@@ -2,14 +2,14 @@
   "packageId": "PRB-002",
   "difficultyTargets": {
     "PRB-CP-006": {
-      "Easy": 4,
+      "Easy": 6,
       "Medium": 12,
-      "Hard": 8
+      "Hard": 6
     },
     "PRB-CP-007": {
-      "Easy": 2,
-      "Medium": 10,
-      "Hard": 10
+      "Easy": 8,
+      "Medium": 9,
+      "Hard": 5
     },
     "PRB-CP-008": {
       "Easy": 1,

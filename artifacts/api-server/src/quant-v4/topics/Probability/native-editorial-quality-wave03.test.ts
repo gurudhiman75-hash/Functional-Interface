@@ -17,8 +17,8 @@ for (const qlId of QLS) {
     assert(!native.includes("ਹੈ—"), `${qlId}/${language}: literal Punjabi face-card construction survived`);
     assert(
       native.includes(language === "hi"
-        ? "पत्ता फेस कार्ड दिया गया है, इसलिए अब कुल संभावित पत्ते केवल 12 गुलाम, बेगम और बादशाह हैं।"
-        : "ਪੱਤਾ ਫੇਸ ਕਾਰਡ ਦਿੱਤਾ ਹੋਇਆ ਹੈ, ਇਸ ਲਈ ਹੁਣ ਕੁੱਲ ਸੰਭਵ ਪੱਤੇ ਕੇਵਲ 12 ਗੁਲਾਮ, ਬੇਗਮ ਅਤੇ ਬਾਦਸ਼ਾਹ ਹਨ।"),
+        ? "हर निशान का एक गुलाम, एक बेगम और एक बादशाह है। इस तरह कुल 12 चित्र वाले पत्ते हैं।"
+        : "ਹਰ ਕਿਸਮ ਦੇ ਪੱਤਿਆਂ ਵਿੱਚ ਗੁਲਾਮ, ਬੇਗਮ ਅਤੇ ਬਾਦਸ਼ਾਹ ਹੁੰਦੇ ਹਨ। ਇਸ ਤਰ੍ਹਾਂ ਕੁੱਲ 12 ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ ਹਨ।"),
       `${qlId}/${language}: natural conditional-card explanation is missing`,
     );
   }

@@ -7,24 +7,24 @@
       "Hard": 3
     },
     "PRB-CP-002": {
-      "Easy": 7,
-      "Medium": 11,
-      "Hard": 6
-    },
-    "PRB-CP-003": {
-      "Easy": 8,
-      "Medium": 11,
+      "Easy": 10,
+      "Medium": 15,
       "Hard": 5
     },
+    "PRB-CP-003": {
+      "Easy": 14,
+      "Medium": 10,
+      "Hard": 4
+    },
     "PRB-CP-004": {
-      "Easy": 7,
-      "Medium": 11,
-      "Hard": 6
+      "Easy": 16,
+      "Medium": 5,
+      "Hard": 3
     },
     "PRB-CP-005": {
       "Easy": 7,
-      "Medium": 12,
-      "Hard": 7
+      "Medium": 13,
+      "Hard": 6
     }
   },
   "residualPreviewMinimum": 1500,

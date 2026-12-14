@@ -67,17 +67,17 @@ export function naturalizeProbabilityExplanationBody(
     `${m[1]} ਦੇ ਗੁਣਜ ${m[2]} ਤੋਂ ${m[3]} ਤੱਕ ਹਨ। ${m[4]} ਦੇ ਫ਼ਰਕ ਨਾਲ ਗਿਣਨ ਤੇ ${m[5]} ਗੁਣਜ ਮਿਲਦੇ ਹਨ।`,
   );
 
-  if (value === "Divide the known count by its probability to find the total.") {
-    return pick(language, "कुल संख्या निकालने के लिए दी गई संख्या को उसकी प्रायिकता से भाग दें।", "ਕੁੱਲ ਗਿਣਤੀ ਕੱਢਣ ਲਈ ਦਿੱਤੀ ਗਿਣਤੀ ਨੂੰ ਉਸ ਦੀ ਸੰਭਾਵਨਾ ਨਾਲ ਭਾਗ ਦਿਓ।");
+  if (value === "The given count is only part of the whole group. Divide it by the given probability to find the total.") {
+    return pick(language, "दी गई संख्या पूरे समूह का एक हिस्सा है। कुल संख्या जानने के लिए इसे दी गई प्रायिकता से भाग दें।", "ਦਿੱਤੀ ਗਿਣਤੀ ਪੂਰੇ ਗਰੁੱਪ ਦਾ ਇੱਕ ਹਿੱਸਾ ਹੈ। ਕੁੱਲ ਗਿਣਤੀ ਕੱਢਣ ਲਈ ਇਸ ਨੂੰ ਦਿੱਤੀ ਸੰਭਾਵਨਾ ਨਾਲ ਭਾਗ ਦਿਓ।");
   }
-  if (value === "Multiply the total by the probability of the event to count the favourable outcomes.") {
-    return pick(language, "अनुकूल परिणामों की संख्या निकालने के लिए कुल संख्या को घटना की प्रायिकता से गुणा करें।", "ਅਨੁਕੂਲ ਨਤੀਜਿਆਂ ਦੀ ਗਿਣਤੀ ਕੱਢਣ ਲਈ ਕੁੱਲ ਗਿਣਤੀ ਨੂੰ ਘਟਨਾ ਦੀ ਸੰਭਾਵਨਾ ਨਾਲ ਗੁਣਾ ਕਰੋ।");
+  if (value === "The probability tells us what fraction of the group to count. Multiply the total by this fraction.") {
+    return pick(language, "प्रायिकता बताती है कि पूरे समूह का कितना हिस्सा हमें गिनना है। कुल संख्या को इस भिन्न से गुणा करें।", "ਸੰਭਾਵਨਾ ਦੱਸਦੀ ਹੈ ਕਿ ਪੂਰੇ ਗਰੁੱਪ ਦਾ ਕਿੰਨਾ ਹਿੱਸਾ ਅਸੀਂ ਗਿਣਨਾ ਹੈ। ਕੁੱਲ ਗਿਣਤੀ ਨੂੰ ਇਸ ਭਿੰਨ ਨਾਲ ਗੁਣਾ ਕਰੋ।");
   }
-  if (value === "Add the three counts, then divide the count for the requested colour by this total.") {
+  if (value === "Add the counts for all three colours to find the total. Divide the count for the colour asked about by this total.") {
     return pick(language, "तीनों रंगों की संख्याएँ जोड़ें। फिर पूछे गए रंग की वस्तुओं की संख्या को इस योग से भाग दें।", "ਤਿੰਨਾਂ ਰੰਗਾਂ ਦੀਆਂ ਵਸਤੂਆਂ ਦੀ ਗਿਣਤੀ ਜੋੜੋ। ਫਿਰ ਪੁੱਛੇ ਗਏ ਰੰਗ ਦੀਆਂ ਵਸਤੂਆਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਇਸ ਜੋੜ ਨਾਲ ਭਾਗ ਦਿਓ।");
   }
-  if (value === "Count the integers that meet the condition and divide by the number of integers in the range.") {
-    return pick(language, "शर्त पूरी करने वाले पूर्णांकों को गिनें और उनकी संख्या को कुल पूर्णांकों की संख्या से भाग दें।", "ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਵਾਲੇ ਪੂਰਨ ਅੰਕ ਗਿਣੋ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਪੂਰਨ ਅੰਕਾਂ ਦੀ ਕੁੱਲ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।");
+  if (value === "Count all the integers from the first number to the last, including both. Then count how many match what the question asks for.") {
+    return pick(language, "पहली और आखिरी संख्या समेत सभी पूर्णांक गिनें। फिर देखें कि इनमें से कितने प्रश्न की शर्त पूरी करते हैं।", "ਪਹਿਲੀ ਤੇ ਆਖ਼ਰੀ ਸੰਖਿਆ ਸਮੇਤ ਸਾਰੇ ਪੂਰਨ ਅੰਕ ਗਿਣੋ। ਫਿਰ ਦੇਖੋ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਵਾਲ ਦੀ ਸ਼ਰਤ ਪੂਰੀ ਕਰਦੇ ਹਨ।");
   }
   if (value === "Each item is equally likely to be selected. Divide the number of matching items by the total.") {
     return pick(language, "हर वस्तु के चुने जाने की संभावना समान है। शर्त पूरी करने वाली वस्तुओं की संख्या को कुल संख्या से भाग दें।", "ਹਰ ਵਸਤੂ ਦੇ ਚੁਣੇ ਜਾਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਵਾਲੀਆਂ ਵਸਤੂਆਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਕੁੱਲ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।");
@@ -107,11 +107,11 @@ export function naturalizeProbabilityExplanationBody(
     );
   }
   m = value.match(/^Favourable outcomes = (\d+) out of (\d+)\.$/u);
-  if (m) return pick(language, `कुल ${m[2]} परिणामों में से ${m[1]} अनुकूल हैं।`, `ਕੁੱਲ ${m[2]} ਨਤੀਜਿਆਂ ਵਿੱਚੋਂ ${m[1]} ਅਨੁਕੂਲ ਹਨ।`);
+  if (m) return pick(language, `कुल ${m[2]} परिणामों में से ${m[1]} अनुकूल हैं।`, `ਕੁੱਲ ${m[2]} ਪਰਿਣਾਮਾਂ ਵਿੱਚੋਂ ${m[1]} ਅਨੁਕੂਲ ਹਨ।`);
   m = value.match(/^Probability = favourable count (¤\d+¤) total count = (.+)\.$/u);
   if (m) return pick(language,
     `प्रायिकता = अनुकूल परिणामों की संख्या ${m[1]} कुल परिणामों की संख्या = ${m[2]}।`,
-    `ਸੰਭਾਵਨਾ = ਅਨੁਕੂਲ ਨਤੀਜਿਆਂ ਦੀ ਗਿਣਤੀ ${m[1]} ਕੁੱਲ ਨਤੀਜਿਆਂ ਦੀ ਗਿਣਤੀ = ${m[2]}।`,
+    `ਸੰਭਾਵਨਾ = ਅਨੁਕੂਲ ਪਰਿਣਾਮਾਂ ਦੀ ਗਿਣਤੀ ${m[1]} ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮਾਂ ਦੀ ਗਿਣਤੀ = ${m[2]}।`,
   );
   m = value.match(/^(One equal part|Total count|Required number) = (.+)\.$/u);
   if (m) {
@@ -151,25 +151,25 @@ export function naturalizeProbabilityExplanationBody(
     const colourPa = m[2] === "black" ? "ਕਾਲੇ" : "ਲਾਲ";
     return language === "hi"
       ? "ताश की गड्डी में " + m[1] + " " + colourHi + " पत्ते हैं।"
-      : "ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚ " + m[1] + " " + colourPa + " ਪੱਤੇ ਹਨ।";
+      : "ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚ " + m[1] + " " + colourPa + " ਪੱਤੇ ਹਨ।";
   }
 
   m = value.match(/^A deck has (\d+) (diamonds|spades|hearts|clubs), so cards that are not (diamonds|spades|hearts|clubs) = (\d+) - (\d+) = (\d+)\.$/u);
   if (m) {
     const suitHi: Record<string, string> = { diamonds: "डायमंड", spades: "स्पेड", hearts: "हार्ट", clubs: "क्लब" };
-    const suitPa: Record<string, string> = { diamonds: "ਡਾਇਮੰਡ", spades: "ਸਪੇਡ", hearts: "ਹਾਰਟ", clubs: "ਕਲੱਬ" };
+    const suitPa: Record<string, string> = { diamonds: "ਇੱਟ", spades: "ਹੁਕਮ", hearts: "ਪਾਨ", clubs: "ਚਿੜੀ" };
     const hi = suitHi[m[2]!]!;
     const pa = suitPa[m[2]!]!;
     return language === "hi"
       ? "एक ताश की गड्डी में " + m[1] + " " + hi + " होते हैं। इसलिए " + hi + " न होने वाले पत्तों की संख्या = " + m[4] + " - " + m[5] + " = " + m[6] + "।"
-      : "ਤਾਸ਼ ਦੀ ਇੱਕ ਗੱਡੀ ਵਿੱਚ " + m[1] + " " + pa + " ਹੁੰਦੇ ਹਨ। ਇਸ ਲਈ " + pa + " ਨਾ ਹੋਣ ਵਾਲੇ ਪੱਤਿਆਂ ਦੀ ਗਿਣਤੀ = " + m[4] + " - " + m[5] + " = " + m[6] + "।";
+      : "ਤਾਸ਼ ਦੀ ਇੱਕ ਗੁੱਟੀ ਵਿੱਚ " + m[1] + " " + pa + " ਹੁੰਦੇ ਹਨ। ਇਸ ਲਈ " + pa + " ਨਾ ਹੋਣ ਵਾਲੇ ਪੱਤਿਆਂ ਦੀ ਗਿਣਤੀ = " + m[4] + " - " + m[5] + " = " + m[6] + "।";
   }
 
   if (value === "Knowing that the card is a face card reduces the sample space to the 12 jacks, queens and kings.") {
     return pick(
       language,
       "पत्ता फेस कार्ड दिया गया है, इसलिए अब कुल संभावित पत्ते केवल 12 गुलाम, बेगम और बादशाह हैं।",
-      "ਪੱਤਾ ਫੇਸ ਕਾਰਡ ਦਿੱਤਾ ਹੋਇਆ ਹੈ, ਇਸ ਲਈ ਹੁਣ ਕੁੱਲ ਸੰਭਵ ਪੱਤੇ ਕੇਵਲ 12 ਗੁਲਾਮ, ਬੇਗਮ ਅਤੇ ਬਾਦਸ਼ਾਹ ਹਨ।",
+      "ਹਰ ਕਿਸਮ ਦੇ ਪੱਤਿਆਂ ਵਿੱਚ ਗੁਲਾਮ, ਬੇਗਮ ਅਤੇ ਬਾਦਸ਼ਾਹ ਹੁੰਦੇ ਹਨ। ਇਸ ਤਰ੍ਹਾਂ ਕੁੱਲ 12 ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ ਹਨ।",
     );
   }
 
@@ -270,7 +270,7 @@ export function naturalizeProbabilityExplanationBody(
   if (m) return pick(
     language,
     "इकाई स्थान के लिए " + m[1] + " सम अंकों के विकल्प हैं। इसे तय करने के बाद बाकी " + m[2] + " स्थानों को " + m[3] + " तरीकों से भरा जा सकता है।",
-    "ਇਕਾਈ ਸਥਾਨ ਲਈ " + m[1] + " ਜੋੜੇ ਅੰਕਾਂ ਦੀਆਂ ਚੋਣਾਂ ਹਨ। ਇਸ ਨੂੰ ਨਿਰਧਾਰਤ ਕਰਨ ਤੋਂ ਬਾਅਦ ਬਾਕੀ " + m[2] + " ਸਥਾਨ " + m[3] + " ਤਰੀਕਿਆਂ ਨਾਲ ਭਰੇ ਜਾ ਸਕਦੇ ਹਨ।",
+    "ਇਕਾਈ ਸਥਾਨ ਲਈ " + m[1] + " ਜਿਸਤ ਅੰਕਾਂ ਦੀਆਂ ਚੋਣਾਂ ਹਨ। ਇਸ ਨੂੰ ਨਿਰਧਾਰਤ ਕਰਨ ਤੋਂ ਬਾਅਦ ਬਾਕੀ " + m[2] + " ਸਥਾਨ " + m[3] + " ਤਰੀਕਿਆਂ ਨਾਲ ਭਰੇ ਜਾ ਸਕਦੇ ਹਨ।",
   );
 
   m = value.match(/^Use the complement\. Committees containing no woman are all-men committees: (.+)\.$/u);
@@ -328,7 +328,7 @@ export function naturalizeProbabilityExplanationBody(
     return pick(
       language,
       "36 क्रमित युग्मों में से 18 में एक फलक विषम और दूसरा सम है, जबकि बाकी 18 में दोनों फलकों की सम-विषम प्रकृति समान है।",
-      "36 ਕ੍ਰਮਿਤ ਜੋੜਿਆਂ ਵਿੱਚੋਂ 18 ਵਿੱਚ ਇੱਕ ਪਾਸਾ ਟਾਂਕ ਅਤੇ ਦੂਜਾ ਜੋੜਾ ਹੈ, ਜਦਕਿ ਬਾਕੀ 18 ਵਿੱਚ ਦੋਵੇਂ ਪਾਸਿਆਂ ਦੀ ਸਮ-ਵਿਸਮ ਪ੍ਰਕਿਰਤੀ ਇੱਕੋ ਹੈ।",
+      "36 ਕ੍ਰਮਿਤ ਜੋੜਿਆਂ ਵਿੱਚੋਂ 18 ਵਿੱਚ ਇੱਕ ਪਾਸਾ ਟਾਂਕ ਅਤੇ ਦੂਜਾ ਜਿਸਤ ਹੈ, ਜਦਕਿ ਬਾਕੀ 18 ਵਿੱਚ ਦੋਵੇਂ ਪਾਸਿਆਂ ਦੀ ਜਿਸਤ-ਟਾਂਕ ਪ੍ਰਕਿਰਤੀ ਇੱਕੋ ਹੈ।",
     );
   }
 
@@ -336,7 +336,7 @@ export function naturalizeProbabilityExplanationBody(
     return pick(
       language,
       "विषम फलक 1, 3, 5 हैं और सम फलक 2, 4, 6 हैं। समान सम-विषम प्रकृति के लिए दोनों परिणाम या तो विषम-विषम होंगे या सम-सम।",
-      "ਟਾਂਕ ਪਾਸੇ 1, 3, 5 ਹਨ ਅਤੇ ਜੋੜੇ ਪਾਸੇ 2, 4, 6 ਹਨ। ਇੱਕੋ ਸਮ-ਵਿਸਮ ਪ੍ਰਕਿਰਤੀ ਲਈ ਦੋਵੇਂ ਨਤੀਜੇ ਜਾਂ ਤਾਂ ਟਾਂਕ-ਟਾਂਕ ਹੋਣਗੇ ਜਾਂ ਜੋੜਾ-ਜੋੜਾ।",
+      "ਟਾਂਕ ਪਾਸੇ 1, 3, 5 ਹਨ ਅਤੇ ਜਿਸਤ ਪਾਸੇ 2, 4, 6 ਹਨ। ਇੱਕੋ ਜਿਸਤ-ਟਾਂਕ ਪ੍ਰਕਿਰਤੀ ਲਈ ਦੋਵੇਂ ਪਰਿਣਾਮ ਜਾਂ ਤਾਂ ਟਾਂਕ-ਟਾਂਕ ਹੋਣਗੇ ਜਾਂ ਜਿਸਤ-ਜਿਸਤ।",
     );
   }
 
@@ -344,7 +344,7 @@ export function naturalizeProbabilityExplanationBody(
     return pick(
       language,
       "विषम फलक 1, 3, 5 हैं और सम फलक 2, 4, 6 हैं। अलग सम-विषम प्रकृति के लिए एक परिणाम विषम और दूसरा सम होगा।",
-      "ਟਾਂਕ ਪਾਸੇ 1, 3, 5 ਹਨ ਅਤੇ ਜੋੜੇ ਪਾਸੇ 2, 4, 6 ਹਨ। ਵੱਖ ਸਮ-ਵਿਸਮ ਪ੍ਰਕਿਰਤੀ ਲਈ ਇੱਕ ਨਤੀਜਾ ਟਾਂਕ ਅਤੇ ਦੂਜਾ ਜੋੜਾ ਹੋਵੇਗਾ।",
+      "ਟਾਂਕ ਪਾਸੇ 1, 3, 5 ਹਨ ਅਤੇ ਜਿਸਤ ਪਾਸੇ 2, 4, 6 ਹਨ। ਵੱਖ ਜਿਸਤ-ਟਾਂਕ ਪ੍ਰਕਿਰਤੀ ਲਈ ਇੱਕ ਪਰਿਣਾਮ ਟਾਂਕ ਅਤੇ ਦੂਜਾ ਜਿਸਤ ਹੋਵੇਗਾ।",
     );
   }
 
@@ -363,7 +363,7 @@ export function naturalizeProbabilityExplanationBody(
     return pick(
       language,
       "विषम और सम फलकों की संख्या अलग कर लेने पर सम-विषम वाले प्रश्न जल्दी हल हो जाते हैं।",
-      "ਟਾਂਕ ਅਤੇ ਜੋੜੇ ਪਾਸਿਆਂ ਦੀ ਗਿਣਤੀ ਵੱਖ ਕਰ ਲੈਣ ਨਾਲ ਸਮ-ਵਿਸਮ ਵਾਲੇ ਪ੍ਰਸ਼ਨ ਤੇਜ਼ੀ ਨਾਲ ਹੱਲ ਹੋ ਜਾਂਦੇ ਹਨ।",
+      "ਟਾਂਕ ਅਤੇ ਜਿਸਤ ਪਾਸਿਆਂ ਦੀ ਗਿਣਤੀ ਵੱਖ ਕਰ ਲੈਣ ਨਾਲ ਜਿਸਤ-ਟਾਂਕ ਵਾਲੇ ਪ੍ਰਸ਼ਨ ਤੇਜ਼ੀ ਨਾਲ ਹੱਲ ਹੋ ਜਾਂਦੇ ਹਨ।",
     );
   }
 
@@ -397,7 +397,7 @@ export function naturalizeProbabilityExplanationBody(
   if (m) return pick(
     language,
     `प्रायिकता = अनुकूल स्थितियाँ ${m[1]} कुल स्थितियाँ = ${m[2]}।`,
-    `ਸੰਭਾਵਨਾ = ਅਨੁਕੂਲ ਮਾਮਲੇ ${m[1]} ਕੁੱਲ ਮਾਮਲੇ = ${m[2]}।`,
+    `ਸੰਭਾਵਨਾ = ਅਨੁਕੂਲ ਪਰਿਣਾਮ ${m[1]} ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮ = ${m[2]}।`,
   );
 
   m = value.match(/^Divide the numerator and denominator by (\d+): \((\d+) (.+) (\d+)\)\/\((\d+) (.+) (\d+)\) = (.+)\.$/u);
@@ -411,7 +411,7 @@ export function naturalizeProbabilityExplanationBody(
     return pick(
       language,
       "एक यादृच्छिक चयन में ¤0¤ = अनुकूल स्थितियों की संख्या ¤1¤ कुल समान-संभावित स्थितियों की संख्या।",
-      "ਇੱਕ ਬੇਤਰਤੀਬ ਚੋਣ ਵਿੱਚ ¤0¤ = ਅਨੁਕੂਲ ਮਾਮਲਿਆਂ ਦੀ ਗਿਣਤੀ ¤1¤ ਕੁੱਲ ਬਰਾਬਰ ਸੰਭਾਵਨਾ ਵਾਲੇ ਮਾਮਲਿਆਂ ਦੀ ਗਿਣਤੀ।",
+      "ਇੱਕ ਬੇਤਰਤੀਬ ਚੋਣ ਵਿੱਚ ¤0¤ = ਅਨੁਕੂਲ ਪਰਿਣਾਮਾਂ ਦੀ ਗਿਣਤੀ ¤1¤ ਕੁੱਲ ਬਰਾਬਰ ਸੰਭਾਵਨਾ ਵਾਲੇ ਮਾਮਲਿਆਂ ਦੀ ਗਿਣਤੀ।",
     );
   }
 
@@ -506,7 +506,7 @@ export function naturalizeProbabilityExplanationBody(
     return pick(
       language,
       "¤0¤ = अनुकूल स्थितियाँ ¤1¤ कुल स्थितियाँ लिखें और अज्ञात संख्या ज्ञात करने के लिए संबंध को पुनर्व्यवस्थित करें।",
-      "¤0¤ = ਅਨੁਕੂਲ ਮਾਮਲੇ ¤1¤ ਕੁੱਲ ਮਾਮਲੇ ਲਿਖੋ ਅਤੇ ਅਣਜਾਣ ਗਿਣਤੀ ਕੱਢਣ ਲਈ ਸੰਬੰਧ ਨੂੰ ਦੁਬਾਰਾ ਲਿਖੋ।",
+      "¤0¤ = ਅਨੁਕੂਲ ਪਰਿਣਾਮ ¤1¤ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮ ਲਿਖੋ ਅਤੇ ਅਣਜਾਣ ਗਿਣਤੀ ਕੱਢਣ ਲਈ ਸੰਬੰਧ ਨੂੰ ਦੁਬਾਰਾ ਲਿਖੋ।",
     );
   }
 
@@ -528,7 +528,7 @@ export function naturalizeProbabilityExplanationBody(
     return pick(
       language,
       "चित की संख्या समान होने पर भी अलग-अलग स्थानों पर चित आने वाले क्रम अलग परिणाम माने जाते हैं।",
-      "ਚਿੱਤਾਂ ਦੀ ਗਿਣਤੀ ਇੱਕੋ ਹੋਵੇ ਤਾਂ ਵੀ ਵੱਖ-ਵੱਖ ਸਥਾਨਾਂ ਤੇ ਚਿੱਤ ਆਉਣ ਵਾਲੇ ਕ੍ਰਮ ਵੱਖ ਨਤੀਜੇ ਮੰਨੇ ਜਾਂਦੇ ਹਨ।",
+      "ਚਿੱਤਾਂ ਦੀ ਗਿਣਤੀ ਇੱਕੋ ਹੋਵੇ ਤਾਂ ਵੀ ਵੱਖ-ਵੱਖ ਸਥਾਨਾਂ ਤੇ ਚਿੱਤ ਆਉਣ ਵਾਲੇ ਕ੍ਰਮ ਵੱਖ ਪਰਿਣਾਮ ਮੰਨੇ ਜਾਂਦੇ ਹਨ।",
     );
   }
 
@@ -584,14 +584,14 @@ export function naturalizeProbabilityExplanationBody(
   if (m) return pick(
     language,
     `परिणामों को क्रमित युग्म मानें। दो निष्पक्ष पासों के ${m[1]} ${m[2]} ${m[3]} = ${m[4]} समान-संभावित क्रमित युग्म (पहला पासा, दूसरा पासा) होते हैं।`,
-    `ਨਤੀਜਿਆਂ ਨੂੰ ਕ੍ਰਮਿਤ ਜੋੜੇ ਮੰਨੋ। ਦੋ ਨਿਰਪੱਖ ਪਾਸਿਆਂ ਦੇ ${m[1]} ${m[2]} ${m[3]} = ${m[4]} ਬਰਾਬਰ ਸੰਭਾਵਨਾ ਵਾਲੇ ਕ੍ਰਮਿਤ ਜੋੜੇ (ਪਹਿਲਾ ਪਾਸਾ, ਦੂਜਾ ਪਾਸਾ) ਹੁੰਦੇ ਹਨ।`,
+    `ਪਰਿਣਾਮਾਂ ਨੂੰ ਕ੍ਰਮਿਤ ਜੋੜੇ ਮੰਨੋ। ਦੋ ਨਿਰਪੱਖ ਪਾਸਿਆਂ ਦੇ ${m[1]} ${m[2]} ${m[3]} = ${m[4]} ਬਰਾਬਰ ਸੰਭਾਵਨਾ ਵਾਲੇ ਕ੍ਰਮਿਤ ਜੋੜੇ (ਪਹਿਲਾ ਪਾਸਾ, ਦੂਜਾ ਪਾਸਾ) ਹੁੰਦੇ ਹਨ।`,
   );
 
   if (value === "For distinguishable dice, (a,b) and (b,a) are different outcomes unless a = b.") {
     return pick(
       language,
       "अलग पहचाने जाने वाले पासों में (a,b) और (b,a) अलग परिणाम हैं; केवल a = b होने पर वे समान होते हैं।",
-      "ਵੱਖ ਪਛਾਣਯੋਗ ਪਾਸਿਆਂ ਵਿੱਚ (a,b) ਅਤੇ (b,a) ਵੱਖ ਨਤੀਜੇ ਹਨ; ਕੇਵਲ a = b ਹੋਣ ਤੇ ਉਹ ਇੱਕੋ ਹੁੰਦੇ ਹਨ।",
+      "ਵੱਖ ਪਛਾਣਯੋਗ ਪਾਸਿਆਂ ਵਿੱਚ (a,b) ਅਤੇ (b,a) ਵੱਖ ਪਰਿਣਾਮ ਹਨ; ਕੇਵਲ a = b ਹੋਣ ਤੇ ਉਹ ਇੱਕੋ ਹੁੰਦੇ ਹਨ।",
     );
   }
 
@@ -621,21 +621,21 @@ export function naturalizeProbabilityExplanationBody(
   if (m) return pick(
     language,
     `${m[1]} पत्तों की मानक ताश-गड्डी की ज्ञात संख्याओं का उपयोग करें और दोनों आवश्यक समूहों में आने वाले पत्ते को केवल एक बार गिनें।`,
-    `${m[1]} ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼-ਗੱਡੀ ਦੀਆਂ ਜਾਣੀਆਂ ਗਿਣਤੀਆਂ ਵਰਤੋ ਅਤੇ ਦੋਵੇਂ ਲੋੜੀਂਦੇ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਪੱਤੇ ਨੂੰ ਕੇਵਲ ਇੱਕ ਵਾਰ ਗਿਣੋ।`,
+    `${m[1]} ਪੱਤਿਆਂ ਦੀ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਦੀਆਂ ਜਾਣੀਆਂ ਗਿਣਤੀਆਂ ਵਰਤੋ ਅਤੇ ਦੋਵੇਂ ਲੋੜੀਂਦੇ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਪੱਤੇ ਨੂੰ ਕੇਵਲ ਇੱਕ ਵਾਰ ਗਿਣੋ।`,
   );
 
   m = value.match(/^Each suit has a jack, queen and king, so there are (\d+) (.+) (\d+) = (\d+) face cards\.$/u);
   if (m) return pick(
     language,
-    `हर सूट में एक गुलाम, एक बेगम और एक बादशाह होता है; इसलिए फेस कार्डों की कुल संख्या ${m[1]} ${m[2]} ${m[3]} = ${m[4]} है।`,
-    `ਹਰ ਸੂਟ ਵਿੱਚ ਇੱਕ ਗੁਲਾਮ, ਇੱਕ ਬੇਗਮ ਅਤੇ ਇੱਕ ਬਾਦਸ਼ਾਹ ਹੁੰਦਾ ਹੈ; ਇਸ ਲਈ ਫੇਸ ਕਾਰਡਾਂ ਦੀ ਕੁੱਲ ਗਿਣਤੀ ${m[1]} ${m[2]} ${m[3]} = ${m[4]} ਹੈ।`,
+    `हर निशान का एक गुलाम, एक बेगम और एक बादशाह होता है; इसलिए फेस कार्डों की कुल संख्या ${m[1]} ${m[2]} ${m[3]} = ${m[4]} है।`,
+    `ਹਰ ਕਿਸਮ ਦਾ ਇੱਕ ਗੁਲਾਮ, ਇੱਕ ਬੇਗਮ ਅਤੇ ਇੱਕ ਬਾਦਸ਼ਾਹ ਹੁੰਦਾ ਹੈ; ਇਸ ਲਈ ਤਸਵੀਰ ਵਾਲੇ ਪੱਤਿਆਂ ਦੀ ਕੁੱਲ ਗਿਣਤੀ ${m[1]} ${m[2]} ${m[3]} = ${m[4]} ਹੈ।`,
   );
 
   if (value === "The card common to the rank and suit groups must be subtracted once after the two counts are added.") {
     return pick(
       language,
-      "रैंक और सूट दोनों समूहों में आने वाले साझा पत्ते को दोनों संख्याएँ जोड़ने के बाद एक बार घटाना होगा।",
-      "ਰੈਂਕ ਅਤੇ ਸੂਟ ਦੋਵੇਂ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਸਾਂਝੇ ਪੱਤੇ ਨੂੰ ਦੋਵੇਂ ਗਿਣਤੀਆਂ ਜੋੜਨ ਤੋਂ ਬਾਅਦ ਇੱਕ ਵਾਰ ਘਟਾਉਣਾ ਪਵੇਗਾ।",
+      "जो पत्ता दोनों गिनतियों में आया है, उसे एक बार घटाएँ।",
+      "ਜਿਹੜਾ ਪੱਤਾ ਦੋਵਾਂ ਗਿਣਤੀਆਂ ਵਿੱਚ ਆਇਆ ਹੈ, ਉਸ ਨੂੰ ਇੱਕ ਵਾਰ ਘਟਾਓ।",
     );
   }
 
@@ -643,7 +643,7 @@ export function naturalizeProbabilityExplanationBody(
     return pick(
       language,
       "दी गई शर्त से अनुमत पत्तों को ही नया कुल समूह मानें; उस सीमित समूह से बाहर के पत्ते अब संभव नहीं हैं।",
-      "ਦਿੱਤੀ ਸ਼ਰਤ ਨਾਲ ਮਨਜ਼ੂਰ ਪੱਤਿਆਂ ਨੂੰ ਹੀ ਨਵਾਂ ਕੁੱਲ ਸਮੂਹ ਮੰਨੋ; ਉਸ ਸੀਮਿਤ ਸਮੂਹ ਤੋਂ ਬਾਹਰ ਦੇ ਪੱਤੇ ਹੁਣ ਸੰਭਵ ਨਹੀਂ ਹਨ।",
+      "ਸਾਨੂੰ ਪਤਾ ਹੈ ਕਿ ਕੱਢਿਆ ਪੱਤਾ ਤਸਵੀਰ ਵਾਲਾ ਹੈ। ਇਸ ਲਈ ਸਿਰਫ਼ ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ ਗਿਣੋ।",
     );
   }
 
@@ -651,11 +651,11 @@ export function naturalizeProbabilityExplanationBody(
   if (m) return pick(
     language,
     `पत्ता फेस कार्ड है—इस शर्त के बाद कुल समूह केवल ${m[1]} गुलाम, बेगम और बादशाह पत्तों तक सीमित हो जाता है।`,
-    `ਪੱਤਾ ਫੇਸ ਕਾਰਡ ਹੈ—ਇਸ ਸ਼ਰਤ ਤੋਂ ਬਾਅਦ ਕੁੱਲ ਸਮੂਹ ਕੇਵਲ ${m[1]} ਗੁਲਾਮ, ਬੇਗਮ ਅਤੇ ਬਾਦਸ਼ਾਹ ਪੱਤਿਆਂ ਤੱਕ ਸੀਮਿਤ ਹੋ ਜਾਂਦਾ ਹੈ।`,
+    `ਗੁਲਾਮ, ਬੇਗਮ ਅਤੇ ਬਾਦਸ਼ਾਹ ਮਿਲਾ ਕੇ ਕੁੱਲ ${m[1]} ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ ਹਨ।`,
   );
 
   m = value.match(/^Exactly (\d+) of these (\d+) face cards are kings\.$/u);
-  if (m) return pick(language, `इन ${m[2]} फेस कार्डों में ठीक ${m[1]} बादशाह हैं।`, `ਇਨ੍ਹਾਂ ${m[2]} ਫੇਸ ਕਾਰਡਾਂ ਵਿੱਚ ਠੀਕ ${m[1]} ਬਾਦਸ਼ਾਹ ਹਨ।`);
+  if (m) return pick(language, `इन ${m[2]} फेस कार्डों में ठीक ${m[1]} बादशाह हैं।`, `ਇਨ੍ਹਾਂ ${m[2]} ਤਸਵੀਰ ਵਾਲੇ ਪੱਤਿਆਂ ਵਿੱਚ ਠੀਕ ${m[1]} ਬਾਦਸ਼ਾਹ ਹਨ।`);
 
   m = value.match(/^Since the (pens|balls|marbles|coloured stones) are selected together, order does not matter\. Use (.+) = n!\/\[r!\(n-r\)!\], then use probability = favourable selections (.+) total selections\.$/u);
   if (m) {
@@ -800,7 +800,7 @@ export function naturalizeProbabilityExplanationBody(
     return pick(
       language,
       "पहले दी गई शर्त के अनुसार कुल संभावित परिणामों को सीमित करें। फिर प्रायिकता = अनुकूल स्थितियाँ ¤0¤ सीमित कुल स्थितियाँ लें।",
-      "ਪਹਿਲਾਂ ਦਿੱਤੀ ਸ਼ਰਤ ਅਨੁਸਾਰ ਕੁੱਲ ਸੰਭਵ ਨਤੀਜਿਆਂ ਨੂੰ ਸੀਮਿਤ ਕਰੋ। ਫਿਰ ਸੰਭਾਵਨਾ = ਅਨੁਕੂਲ ਮਾਮਲੇ ¤0¤ ਸੀਮਿਤ ਕੁੱਲ ਮਾਮਲੇ ਲਵੋ।",
+      "ਪਹਿਲਾਂ ਦਿੱਤੀ ਸ਼ਰਤ ਅਨੁਸਾਰ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮਾਂ ਨੂੰ ਸੀਮਿਤ ਕਰੋ। ਫਿਰ ਸੰਭਾਵਨਾ = ਅਨੁਕੂਲ ਪਰਿਣਾਮ ¤0¤ ਸੀਮਿਤ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮ ਲਵੋ।",
     );
   }
 
@@ -892,7 +892,7 @@ export function naturalizeProbabilityExplanationBody(
   }
 
   if (value === "Position matters, so use permutations. For an even number, first fix an even unit digit and then arrange the remaining digits.") {
-    return pick(language, "स्थान का क्रम महत्वपूर्ण है, इसलिए क्रमचय का उपयोग करें। सम संख्या के लिए पहले इकाई स्थान पर सम अंक तय करें, फिर बाकी अंकों को व्यवस्थित करें।", "ਸਥਾਨ ਦਾ ਕ੍ਰਮ ਮਹੱਤਵਪੂਰਨ ਹੈ, ਇਸ ਲਈ ਕ੍ਰਮਚਯ ਵਰਤੋ। ਜੋੜੀ ਸੰਖਿਆ ਲਈ ਪਹਿਲਾਂ ਇਕਾਈ ਸਥਾਨ ਤੇ ਜੋੜਾ ਅੰਕ ਨਿਰਧਾਰਤ ਕਰੋ, ਫਿਰ ਬਾਕੀ ਅੰਕ ਲਗਾਓ।");
+    return pick(language, "स्थान का क्रम महत्वपूर्ण है, इसलिए क्रमचय का उपयोग करें। सम संख्या के लिए पहले इकाई स्थान पर सम अंक तय करें, फिर बाकी अंकों को व्यवस्थित करें।", "ਸਥਾਨ ਦਾ ਕ੍ਰਮ ਮਹੱਤਵਪੂਰਨ ਹੈ, ਇਸ ਲਈ ਕ੍ਰਮਚਯ ਵਰਤੋ। ਜਿਸਤ ਸੰਖਿਆ ਲਈ ਪਹਿਲਾਂ ਇਕਾਈ ਸਥਾਨ ਤੇ ਜਿਸਤ ਅੰਕ ਨਿਰਧਾਰਤ ਕਰੋ, ਫਿਰ ਬਾਕੀ ਅੰਕ ਲਗਾਓ।");
   }
 
   if (value === "Once the unit digit is fixed, it cannot be reused in the other positions.") {
@@ -946,7 +946,7 @@ export function naturalizeProbabilityExplanationBody(
   }
 
   if (value === "The two results are independent, so the outcome of one does not change the probability of the other.") {
-    return pick(language, "दोनों परिणाम स्वतंत्र हैं, इसलिए एक परिणाम दूसरे की प्रायिकता को नहीं बदलता।", "ਦੋਵੇਂ ਨਤੀਜੇ ਸੁਤੰਤਰ ਹਨ, ਇਸ ਲਈ ਇੱਕ ਨਤੀਜਾ ਦੂਜੇ ਦੀ ਸੰਭਾਵਨਾ ਨੂੰ ਨਹੀਂ ਬਦਲਦਾ।");
+    return pick(language, "दोनों परिणाम स्वतंत्र हैं, इसलिए एक परिणाम दूसरे की प्रायिकता को नहीं बदलता।", "ਦੋਵੇਂ ਪਰਿਣਾਮ ਸੁਤੰਤਰ ਹਨ, ਇਸ ਲਈ ਇੱਕ ਪਰਿਣਾਮ ਦੂਜੇ ਦੀ ਸੰਭਾਵਨਾ ਨੂੰ ਨਹੀਂ ਬਦਲਦਾ।");
   }
 
   if (value === "The required event is the opposite of the given event, so use ¤0¤ = 1 − ¤1¤.") {

@@ -230,6 +230,16 @@
       "id": "USE_WRONG_CATEGORY",
       "kind": "TASK_SPECIFIC_MISCONCEPTION",
       "mustRemainValidProbability": true
+    },
+    {
+      "id": "PARTIAL_EVENT_COUNT",
+      "kind": "TASK_SPECIFIC_MISCONCEPTION",
+      "mustRemainValidProbability": true
+    },
+    {
+      "id": "MISCOUNTED_FAVOURABLE",
+      "kind": "TASK_SPECIFIC_MISCONCEPTION",
+      "mustRemainValidProbability": true
     }
   ]
 }

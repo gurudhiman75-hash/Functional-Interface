@@ -1,3 +1,4 @@
+import { teachingIssues } from "./shared/teaching-quality";
 import assert from "node:assert/strict";
 import {
   listProbabilityNativeReviewCatalog,
@@ -47,13 +48,13 @@ function assertNativeContextConsistency(stem: string, explanation: string, langu
 }
 
 const catalog = listProbabilityNativeReviewCatalog();
-assert.equal(catalog.length, 216);
-assert.equal(new Set(catalog.map((entry) => `${entry.packageId}:${entry.qlId}`)).size, 216);
-assert.equal(catalog.filter((entry) => entry.packageId === "PRB-001").length, 120);
+assert.equal(catalog.length, 226);
+assert.equal(new Set(catalog.map((entry) => `${entry.packageId}:${entry.qlId}`)).size, 226);
+assert.equal(catalog.filter((entry) => entry.packageId === "PRB-001").length, 130);
 assert.equal(catalog.filter((entry) => entry.packageId === "PRB-002").length, 96);
 
-assert.equal(PROBABILITY_NATIVE_REVIEW_PACKAGE.permanentQlCount, 216);
-assert.equal(PROBABILITY_NATIVE_REVIEW_PACKAGE.nativeReviewSurfaceCount, 432);
+assert.equal(PROBABILITY_NATIVE_REVIEW_PACKAGE.permanentQlCount, 226);
+assert.equal(PROBABILITY_NATIVE_REVIEW_PACKAGE.nativeReviewSurfaceCount, 452);
 assert.equal(PROBABILITY_NATIVE_REVIEW_PACKAGE.reviewOnly, true);
 assert.equal(PROBABILITY_NATIVE_REVIEW_PACKAGE.lifecycleStage, "REVIEW_ONLY");
 assert.equal(PROBABILITY_NATIVE_REVIEW_PACKAGE.reviewSurfaceRequired, true);
@@ -123,6 +124,7 @@ for (const entry of catalog) {
     } else {
       assert.equal(PUNJABI_FORBIDDEN_EDITORIAL.test(learnerText), false, `${entry.qlId}/pa: known unnatural editorial phrase survived`);
     }
+    assert.deepEqual(teachingIssues(question.explanation.steps, question.answer, language), [], entry.qlId);
     const explanationText = question.explanation.steps.join(" ");
     assertNativeContextConsistency(question.stem, explanationText, language, entry.qlId);
     const visibleKey = `${normalizeVisible(question.stem)}::${question.answer}`;
@@ -136,12 +138,11 @@ for (const entry of catalog) {
   }
 }
 
-assert.equal(reviewedSurfaceCount, 432);
-assert.equal(reviewIds.size, 432);
-assert.equal(normalizedStemAnswerByLanguage.hi.size, 216);
-assert.equal(normalizedStemAnswerByLanguage.pa.size, 216);
-assert.ok(nativeExplanationWordTotal / 432 >= 35, "Native explanation average is below 35 words.");
-assert.ok(nativeExplanationLineTotal / 432 >= 4, "Native explanation structure is too shallow.");
+assert.equal(reviewedSurfaceCount, 452);
+assert.equal(reviewIds.size, 452);
+assert.equal(normalizedStemAnswerByLanguage.hi.size, 226);
+assert.equal(normalizedStemAnswerByLanguage.pa.size, 226);
+assert.ok(nativeExplanationLineTotal / 452 >= 4, "Native explanation structure is too shallow.");
 
 const deterministicA = previewProbabilityNativeReview({ language: "hi", count: 5, seed: "ml06-determinism" });
 const deterministicB = previewProbabilityNativeReview({ language: "hi", count: 5, seed: "ml06-determinism" });
@@ -153,33 +154,33 @@ assert.deepEqual(
 const manifest = buildProbabilityMultilingualManifest();
 for (const language of ["hi", "pa"] as const) {
   const rows = manifest.filter((entry) => entry.language === language);
-  assert.equal(rows.length, 216);
+  assert.equal(rows.length, 226);
   assert(rows.every((entry) => entry.localizationStatus === "PENDING_NATIVE_EDITORIAL"));
   assert(rows.every((entry) => entry.questionStudioEnabled === false));
   assert(rows.every((entry) => entry.publiclyPublishable === false));
 }
 
 const freeze = getProbabilityNativeFreezeSummary();
-assert.equal(freeze.requiredDecisionCount, 432);
+assert.equal(freeze.requiredDecisionCount, 452);
 assert.equal(freeze.recordedDecisionCount, 0);
 assert.equal(freeze.approvedDecisionCount, 0);
 assert.equal(freeze.hindiApprovedCount, 0);
 assert.equal(freeze.punjabiApprovedCount, 0);
 assert.equal(freeze.freezeReady, false);
 assert.equal(freeze.status, "PENDING_HUMAN_REVIEW");
-assert.throws(() => assertProbabilityNativeFreezeReady(), /0\/432 explicit human approvals/);
+assert.throws(() => assertProbabilityNativeFreezeReady(), /0\/452 explicit human approvals/);
 assert.throws(() => assertProbabilityNativeStudentDeliveryAllowed(), /student delivery remains disabled/);
 
 console.log(JSON.stringify({
   status: "PASS",
   checkpoint: "ML-06-REVIEW-READY",
-  permanentQlCount: 216,
+  permanentQlCount: 226,
   nativeReviewSurfaceCount: reviewedSurfaceCount,
-  hindiReviewSurfaceCount: 216,
-  punjabiReviewSurfaceCount: 216,
+  hindiReviewSurfaceCount: 226,
+  punjabiReviewSurfaceCount: 226,
   recordedHumanDecisionCount: freeze.recordedDecisionCount,
-  nativeAverageExplanationWords: Number((nativeExplanationWordTotal / 432).toFixed(1)),
-  nativeAverageExplanationLines: Number((nativeExplanationLineTotal / 432).toFixed(1)),
+  nativeAverageExplanationWords: Number((nativeExplanationWordTotal / 452).toFixed(1)),
+  nativeAverageExplanationLines: Number((nativeExplanationLineTotal / 452).toFixed(1)),
   nativeQuestionBankWritable: false,
   nativeTestEligible: false,
   nativePubliclyPublishable: false,

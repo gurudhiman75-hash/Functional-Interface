@@ -1,3 +1,4 @@
+import { explainClassical } from "./classical-reasons";
 import type { GeneratedParameters } from "./types";
 import { pickRandom, randomInt } from "./random";
 
@@ -37,9 +38,9 @@ export function reverseStem(p: Record<string, unknown>, language: "en" | "hi" | 
     return `${start} इसमें ${added} इनाम वाले टिकट और डालने के बाद यादृच्छिक रूप से एक टिकट निकालने पर इनाम मिलने की प्रायिकता ${ratio} है। शुरू में कितने टिकटों पर इनाम था?`;
   }
   if (language === "pa") {
-    if (losers) return `ਇੱਕ ਬਾਕਸ ਵਿੱਚ ${given} ਟਿਕਟਾਂ ਅਜਿਹੀਆਂ ਹਨ ਜਿਨ੍ਹਾਂ ਉੱਤੇ ਕੋਈ ਇਨਾਮ ਨਹੀਂ ਹੈ। ਬਾਕਸ ਵਿੱਚੋਂ ਇੱਕ ਟਿਕਟ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢਣ ਉੱਤੇ ਇਨਾਮ ਮਿਲਣ ਦੀ ਸੰਭਾਵਨਾ ${ratio} ਹੈ। ਕਿੰਨੀਆਂ ਟਿਕਟਾਂ ਉੱਤੇ ਇਨਾਮ ਹੈ?`;
+    if (losers) return `ਇੱਕ ਬਾਕਸ ਵਿੱਚ ${given} ਟਿਕਟਾਂ ਅਜਿਹੀਆਂ ਹਨ ਜਿਨ੍ਹਾਂ ਉੱਤੇ ਕੋਈ ਇਨਾਮ ਨਹੀਂ ਹੈ। ਬਾਕਸ ਵਿੱਚੋਂ ਇੱਕ ਟਿਕਟ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਕੱਢਣ ਉੱਤੇ ਇਨਾਮ ਮਿਲਣ ਦੀ ਸੰਭਾਵਨਾ ${ratio} ਹੈ। ਕਿੰਨੀਆਂ ਟਿਕਟਾਂ ਉੱਤੇ ਇਨਾਮ ਹੈ?`;
     const start = gap ? `ਇੱਕ ਬਾਕਸ ਵਿੱਚ ਬਿਨਾਂ ਇਨਾਮ ਵਾਲੀਆਂ ਟਿਕਟਾਂ ਦੀ ਗਿਣਤੀ ਇਨਾਮ ਵਾਲੀਆਂ ਟਿਕਟਾਂ ਨਾਲੋਂ ${given} ਵੱਧ ਹੈ।` : `ਇੱਕ ਬਾਕਸ ਵਿੱਚ ਕੁੱਲ ${given} ਟਿਕਟਾਂ ਹਨ।`;
-    return `${start} ਇਸ ਵਿੱਚ ${added} ਹੋਰ ਇਨਾਮ ਵਾਲੀਆਂ ਟਿਕਟਾਂ ਪਾਉਣ ਤੋਂ ਬਾਅਦ ਇੱਕ ਟਿਕਟ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢਣ ਉੱਤੇ ਇਨਾਮ ਮਿਲਣ ਦੀ ਸੰਭਾਵਨਾ ${ratio} ਹੈ। ਸ਼ੁਰੂ ਵਿੱਚ ਕਿੰਨੀਆਂ ਟਿਕਟਾਂ ਉੱਤੇ ਇਨਾਮ ਸੀ?`;
+    return `${start} ਇਸ ਵਿੱਚ ${added} ਹੋਰ ਇਨਾਮ ਵਾਲੀਆਂ ਟਿਕਟਾਂ ਪਾਉਣ ਤੋਂ ਬਾਅਦ ਇੱਕ ਟਿਕਟ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਕੱਢਣ ਉੱਤੇ ਇਨਾਮ ਮਿਲਣ ਦੀ ਸੰਭਾਵਨਾ ${ratio} ਹੈ। ਸ਼ੁਰੂ ਵਿੱਚ ਕਿੰਨੀਆਂ ਟਿਕਟਾਂ ਉੱਤੇ ਇਨਾਮ ਸੀ?`;
   }
   if (losers) return `A box contains winning tickets and ${given} losing tickets. The probability of drawing a winning ticket at random is ${ratio}. How many winning tickets are in the box?`;
   const start = gap ? `A box contains ${given} more losing tickets than winning tickets.` : `A box contains ${given} tickets, some of which are winning tickets.`;
@@ -48,7 +49,7 @@ export function reverseStem(p: Record<string, unknown>, language: "en" | "hi" | 
 
 // Share arithmetic across languages. Only the descriptions are translated.
 export const reverseLabels = {
-  "Use the ratio of winning to losing tickets to find the size of one part.": ["इनाम वाले और बिना इनाम वाले टिकटों के अनुपात से एक भाग का मान निकालें।", "ਇਨਾਮ ਵਾਲੀਆਂ ਅਤੇ ਬਿਨਾਂ ਇਨਾਮ ਵਾਲੀਆਂ ਟਿਕਟਾਂ ਦੇ ਅਨੁਪਾਤ ਤੋਂ ਇੱਕ ਹਿੱਸੇ ਦਾ ਮੁੱਲ ਕੱਢੋ।"],
+  "The losing tickets tell us how many tickets make up one part. Use that number to count the winning tickets.": ["बिना इनाम वाले टिकटों से पता चलता है कि एक हिस्से में कितने टिकट हैं। इससे इनाम वाले टिकटों की संख्या निकालें।", "ਬਿਨਾਂ ਇਨਾਮ ਵਾਲੀਆਂ ਟਿਕਟਾਂ ਤੋਂ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਇੱਕ ਹਿੱਸੇ ਵਿੱਚ ਕਿੰਨੀਆਂ ਟਿਕਟਾਂ ਹਨ। ਇਸ ਤੋਂ ਇਨਾਮ ਵਾਲੀਆਂ ਟਿਕਟਾਂ ਦੀ ਗਿਣਤੀ ਕੱਢੋ।"],
   "Adding winning tickets reduces the difference between the two counts. Use the new difference to find one part.": ["इनाम वाले टिकट जोड़ने से दोनों संख्याओं का अंतर घटता है। नए अंतर से एक भाग का मान निकालें।", "ਇਨਾਮ ਵਾਲੀਆਂ ਟਿਕਟਾਂ ਪਾਉਣ ਨਾਲ ਦੋਵਾਂ ਗਿਣਤੀਆਂ ਦਾ ਫ਼ਰਕ ਘਟਦਾ ਹੈ। ਨਵੇਂ ਫ਼ਰਕ ਤੋਂ ਇੱਕ ਹਿੱਸੇ ਦਾ ਮੁੱਲ ਕੱਢੋ।"],
   "Find the new total and use the given probability to count the winning tickets. Then subtract the tickets added.": ["नए कुल और दी गई प्रायिकता से इनाम वाले टिकटों की संख्या निकालें। फिर जोड़े गए टिकट घटाएँ।", "ਨਵੀਂ ਕੁੱਲ ਗਿਣਤੀ ਅਤੇ ਦਿੱਤੀ ਸੰਭਾਵਨਾ ਤੋਂ ਇਨਾਮ ਵਾਲੀਆਂ ਟਿਕਟਾਂ ਦੀ ਗਿਣਤੀ ਕੱਢੋ। ਫਿਰ ਪਾਈਆਂ ਗਈਆਂ ਟਿਕਟਾਂ ਘਟਾਓ।"],
   "Parts for losing tickets": ["बिना इनाम वाले टिकटों के भाग", "ਬਿਨਾਂ ਇਨਾਮ ਵਾਲੀਆਂ ਟਿਕਟਾਂ ਦੇ ਹਿੱਸੇ"],
@@ -63,16 +64,16 @@ export const reverseLabels = {
 export function reverseSolution(p: GeneratedParameters): string[] {
   const { a, b, given, added, parts, known, unit, winners, gap, losers } = reverseCounts(p);
   const method = gap ? "Adding winning tickets reduces the difference between the two counts. Use the new difference to find one part."
-    : losers ? "Use the ratio of winning to losing tickets to find the size of one part."
+    : losers ? "The losing tickets tell us how many tickets make up one part. Use that number to count the winning tickets."
     : "Find the new total and use the given probability to count the winning tickets. Then subtract the tickets added.";
   const steps: string[] = [];
-  if (gap || losers) steps.push(`Parts for losing tickets = ${b} - ${a} = ${b - a}.`);
+  if (gap || losers) steps.push(explainClassical("losing", `Parts for losing tickets = ${b} - ${a} = ${b - a}.`));
   if (gap) {
     steps.push(`Difference in parts = ${b - a} - ${a} = ${parts}.`);
     steps.push(`New difference in ticket counts = ${given} - ${added} = ${known}.`);
   } else if (!losers) steps.push(`New total of tickets = ${given} + ${added} = ${known}.`);
   steps.push(`Tickets per part = ${known} ÷ ${parts} = ${unit}.`);
-  steps.push(`Winning tickets = ${unit} × ${a} = ${unit * a}.`);
-  if (added) steps.push(`Original winning tickets = ${unit * a} - ${added} = ${winners}.`);
+  steps.push(explainClassical("numerator", `Winning tickets = ${unit} × ${a} = ${unit * a}.`));
+  if (added) steps.push(explainClassical("undo", `Original winning tickets = ${unit * a} - ${added} = ${winners}.`));
   return [`Method — ${method}`, ...steps.map((line, i) => `Step ${i + 1} — ${line}`), `Answer — The required number is ${winners}.`];
 }

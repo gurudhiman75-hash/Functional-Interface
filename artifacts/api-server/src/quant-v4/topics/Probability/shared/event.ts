@@ -1,9 +1,15 @@
+import { cardEvent } from "./card-deck";
 import type { AtomicEvent, EventExpression, GeneratedParameters, ProbabilityTaskRegistryEntry } from "./types";
 function atomic(entry: ProbabilityTaskRegistryEntry, label: string, predicate: AtomicEvent["predicate"], args: AtomicEvent["args"] = {}): AtomicEvent {
   return { type: "ATOMIC", eventId: `${entry.qlId}-EVENT`, label, predicate, args };
 }
 export function buildProbabilityEvent(entry: ProbabilityTaskRegistryEntry, p: GeneratedParameters): EventExpression {
   const mode = entry.solveMode;
+  if (p.finiteCase) {
+    const args: AtomicEvent["args"] = { mode };
+    for (const key of entry.requiredVariables) args[key] = Number(p[key]);
+    return atomic(entry, String(p.eventLabel), "ABSTRACT_COUNT", args);
+  }
   if (["findDirectProbability", "findFavourableOutcomeCount", "findTotalOutcomeCount", "findMissingEventCountFromProbability", "findProbabilityFromSimpleFrequencyTable"].includes(mode)) {
     return atomic(entry, String(p.context ?? p.target ?? "the stated event"), mode === "findProbabilityFromSimpleFrequencyTable" ? "FIELD_EQUALS" : "ABSTRACT_COUNT", { field: "category", value: String(p.target ?? "event"), favourable: Number(p.favourable ?? 0) });
   }
@@ -25,14 +31,7 @@ export function buildProbabilityEvent(entry: ProbabilityTaskRegistryEntry, p: Ge
   if (mode === "findSpinnerEventProbability" || mode === "findReverseDiceOrSpinnerEventCount") return atomic(entry, "the pointer lands on a marked sector", "FIELD_IN_SET", { field: "sector", values: Array.from({ length: Number(p.favourableSectors) }, (_, i) => i + 1) });
   if (mode === "findNumberRangePropertyProbability") return atomic(entry, `the selected integer satisfies ${String(p.property).toLowerCase()}`, "NUMBER_PROPERTY", { field: "number", property: String(p.property), divisor: Number(p.divisor) });
 
-  if (["findRankProbability", "findSuitProbability", "findColourProbability", "findFaceCardProbability", "findCardPropertyIntersection", "findMissingDeckCountOrEventCount"].includes(mode)) {
-    const property = mode === "findRankProbability" || mode === "findMissingDeckCountOrEventCount" ? "RANK" : mode === "findSuitProbability" ? "SUIT" : mode === "findColourProbability" ? "COLOUR" : mode === "findFaceCardProbability" ? "FACE" : "RANK_AND_SUIT";
-    return atomic(entry, "the required card property", "CARD_PROPERTY", { property, rank: String(p.rank), suit: String(p.suit), colour: String(p.colour) });
-  }
-  if (mode === "findUnionCardEventProbability") {
-    return { type: "UNION", eventId: `${entry.qlId}-UNION`, label: `${String(p.rank)} or ${String(p.suit)}`, events: [atomic(entry, String(p.rank), "CARD_PROPERTY", { property: "RANK", rank: String(p.rank) }), atomic(entry, String(p.suit), "CARD_PROPERTY", { property: "SUIT", suit: String(p.suit) })] };
-  }
-  if (mode === "findComplementCardProbability") return { type: "COMPLEMENT", eventId: `${entry.qlId}-CARD-COMPLEMENT`, label: `not ${String(p.suit)}`, universeLabel: "standard 52-card deck", event: atomic(entry, String(p.suit), "CARD_PROPERTY", { property: "SUIT", suit: String(p.suit) }) };
+  if (entry.cpId === "PRB-CP-004") return cardEvent(entry.qlId, p);
 
   if (["findSingleDrawColourProbability", "findMissingObjectCountFromProbability"].includes(mode)) return atomic(entry, "a red ball is selected", "URN_COLOUR_COUNT", { colour: "red", count: 1 });
   if (mode === "findSimultaneousSameTypeProbability") return atomic(entry, "all selected balls have the same colour", "SELECTION_COMPOSITION", { composition: "SAME_COLOUR", draw: Number(p.draw) });
@@ -56,9 +55,14 @@ export function buildProbabilityEvent(entry: ProbabilityTaskRegistryEntry, p: Ge
   ] };
   if (mode === "findAtLeastOneAcrossIndependentStages") return { type: "COMPLEMENT", eventId: `${entry.qlId}-AT-LEAST-ONE`, label: "at least one red", universeLabel: "two independent draws", event: { type: "INTERSECTION", eventId: `${entry.qlId}-BB`, label: "both blue", events: [blueFirst, blueSecond] } };
 
-  if (["findConditionalProbabilityByCounting", "findConditionalFromTwoWayTable"].includes(mode)) return { type: "CONDITIONAL", eventId: `${entry.qlId}-CONDITIONAL`, label: `${String(p.targetLabel)} given ${String(p.conditionLabel)}`, event: atomic(entry, String(p.targetLabel), "ABSTRACT_COUNT"), given: atomic(entry, String(p.conditionLabel), "ABSTRACT_COUNT") };
-  if (mode === "findConditionalCardProbability") return { type: "CONDITIONAL", eventId: `${entry.qlId}-CARD-CONDITIONAL`, label: "king given face card", event: atomic(entry, "king", "CARD_PROPERTY", { property: "RANK", rank: "king" }), given: atomic(entry, "face card", "CARD_PROPERTY", { property: "FACE" }) };
-  if (mode === "findConditionalNumberProbability") return { type: "CONDITIONAL", eventId: `${entry.qlId}-NUMBER-CONDITIONAL`, label: "divisible by 4 given even", event: atomic(entry, "divisible by 4", "NUMBER_PROPERTY", { property: "DIVISIBLE", divisor: Number(p.targetDivisor) }), given: atomic(entry, "even", "NUMBER_PROPERTY", { property: "DIVISIBLE", divisor: Number(p.conditionDivisor) }) };
+  if (["findConditionalProbabilityByCounting", "findConditionalFromTwoWayTable"].includes(mode)) return { type: "CONDITIONAL", eventId: `${entry.qlId}-CONDITIONAL`, label: `${String(p.targetLabel)} given ${String(p.conditionLabel)}`, event: atomic(entry, String(p.targetLabel), "FIELD_EQUALS", {field:"target",value:1}), given: atomic(entry, String(p.conditionLabel), "FIELD_EQUALS", {field:"condition",value:1}) };
+  if (mode === "findConditionalCardProbability") {
+    const target = String(p.target);
+    return { type:"CONDITIONAL",eventId:entry.qlId+"-CARD-CONDITIONAL",label:target+" given face card",
+      event:atomic(entry,target,"CARD_PROPERTY",{property:String(p.property),rank:target,suit:target,colour:target}),
+      given:atomic(entry,"face card","CARD_PROPERTY",{property:"FACE"}) };
+  }
+  if (mode === "findConditionalNumberProbability") return { type: "CONDITIONAL", eventId: `${entry.qlId}-NUMBER-CONDITIONAL`, label: `divisible by ${p.targetDivisor} given even`, event: atomic(entry, `divisible by ${p.targetDivisor}`, "NUMBER_PROPERTY", { property: "DIVISIBLE", divisor: Number(p.targetDivisor) }), given: atomic(entry, "even", "NUMBER_PROPERTY", { property: "DIVISIBLE", divisor: Number(p.conditionDivisor) }) };
   if (mode === "findConditionalUrnProbability") return { type: "CONDITIONAL", eventId: `${entry.qlId}-URN-CONDITIONAL`, label: "next ball red given first ball red", event: redSecond, given: redFirst };
   if (mode === "findReverseConditionalCount") return { type: "CONDITIONAL", eventId: `${entry.qlId}-REVERSE-CONDITIONAL`, label: `${String(p.targetLabel)} within ${String(p.conditionLabel)}`, event: atomic(entry, String(p.targetLabel), "ABSTRACT_COUNT"), given: atomic(entry, String(p.conditionLabel), "ABSTRACT_COUNT") };
 
@@ -69,8 +73,8 @@ export function buildProbabilityEvent(entry: ProbabilityTaskRegistryEntry, p: Ge
   if (mode === "findNumberFormationProbability") return atomic(entry, "the formed number ends in an even digit", "ARRANGEMENT_PROPERTY", { property: "EVEN_LAST_DIGIT" });
 
   const eventA = atomic(entry, "event A", "ABSTRACT_COUNT"), eventB = atomic(entry, "event B", "ABSTRACT_COUNT");
-  if (mode === "findUnionProbability" || mode === "findMutuallyExclusiveUnion" || mode === "findMissingIntersectionOrUnionProbability") return { type: "UNION", eventId: `${entry.qlId}-UNION`, label: "A or B", events: [eventA, eventB] };
-  if (mode === "findIntersectionProbability" || mode === "findIndependentIntersection") return { type: "INTERSECTION", eventId: `${entry.qlId}-INTERSECTION`, label: "A and B", events: [eventA, eventB] };
+  if (mode === "findUnionProbability" || mode === "findMutuallyExclusiveUnion") return { type: "UNION", eventId: `${entry.qlId}-UNION`, label: "A or B", events: [eventA, eventB] };
+  if (mode === "findMissingIntersectionOrUnionProbability" || mode === "findIntersectionProbability" || mode === "findIndependentIntersection") return { type: "INTERSECTION", eventId: `${entry.qlId}-INTERSECTION`, label: "A and B", events: [eventA, eventB] };
   if (mode === "findExactlyOneOfTwoEvents" || mode === "findMixedEventExpressionProbability") return atomic(entry, "exactly one of A and B", "ABSTRACT_COUNT");
   if (mode === "findNeitherEventProbability") return { type: "COMPLEMENT", eventId: `${entry.qlId}-NEITHER`, label: "neither A nor B", universeLabel: "all outcomes", event: { type: "UNION", eventId: `${entry.qlId}-UNION-INNER`, label: "A or B", events: [eventA, eventB] } };
   throw new Error(`No event strategy for ${entry.qlId} / ${mode}`);

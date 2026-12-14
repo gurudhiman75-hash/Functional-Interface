@@ -1,0 +1,1337 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ExamTree · Probability review</title>
+<style>
+*{box-sizing:border-box}body{max-width:960px;padding:28px 22px 64px;margin:auto;background:#f5f7f5;color:#172e36;font:16px/1.6 system-ui,sans-serif}h1,h2,h3,p{margin:0 0 .6em}h1{font:600 clamp(28px,5vw,43px)/1.14 Georgia,serif;letter-spacing:-1px}h2{margin-top:36px;font-size:24px;line-height:1.25}small,b,a{color:#086459}small{font-weight:700;letter-spacing:.07em}a{font-weight:600}header{padding-bottom:15px}label,nav a{display:inline-block;padding:6px 14px;border-radius:6px;background:#e1ebe6;cursor:pointer;margin:0 3px 4px 0;text-decoration:none}nav{float:right}input{position:absolute;opacity:0}input:checked+label{background:#153c42;color:white}input:focus-visible+label{outline:3px solid #c57922}.lang{display:none}#en:checked~main .en,#hi:checked~main .hi,#pa:checked~main .pa{display:block}article{padding:21px 24px;margin:15px 0;background:white;border:1px solid #dce4e0;border-left:4px solid #00826e;border-radius:9px;break-inside:avoid}article.old{border-left-color:#a16e35;background:#fffbf3}article.old small{color:#845722}h3{font-size:18px;font-weight:550;line-height:1.6;margin:10px 0}.opts{display:flex;gap:12px;flex-wrap:wrap;margin:17px 0}.opt{border:1px solid #dce4e0;padding:7px 14px;border-radius:6px;min-width:85px}.opt b{margin-right:12px;font-size:13px;color:#647972}.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.18;font-variant-numeric:tabular-nums}.frac span:first-child{border-bottom:1px solid currentColor}summary{cursor:pointer;font-weight:650;color:#086459;padding:10px 0;border-top:1px solid #e0eae5}details p{margin:10px 0}details p:last-child{background:#ecf6f1;padding:10px}footer{margin-top:30px;font-size:14px;color:#53656a}@media(max-width:600px){nav{float:none;margin-bottom:10px}article{padding:16px}body{padding:18px 12px}.opts{gap:6px}.opt{min-width:60px;padding:6px}}@media print{nav,label,input{display:none}details>div{display:block!important}body{background:white;font-size:12px}h2{break-after:avoid}}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}.opt{min-width:64px;padding:5px 9px}.opts{gap:6px}article{padding:17px;margin:0}body{max-width:1150px}.jump{margin:15px 0}.jump a{display:inline-block;padding:4px 9px}h2 a{float:right;font-size:14px}h2{margin-bottom:10px}@media(max-width:820px){.pair{grid-template-columns:1fr}}@media print{.jump,h2 a{display:none}.pair{break-inside:avoid}}
+</style>
+<header id="top"><small>EXAMTREE &nbsp; / &nbsp; PROBABILITY &nbsp; / &nbsp; CP-004</small>
+<h1>Drawing a card from a deck</h1>
+<p>Compare all 24 questions, their options and worked answers. Both versions use the same seed, <code>review</code>. Ranks and suits can change because the revised questions now vary the cards drawn.</p>
+<p><b>Across 60 seeds</b> &nbsp; 24 → 112 distinct English questions &nbsp; · &nbsp; 17 → 0 difficulty mismatches &nbsp; · &nbsp; 4.1 → 6 different methods per six-question batch across ten batches.</p>
+<p>The mix changed from 18 easy and 6 medium to 16 easy, 5 medium and 3 hard. Seven revised tasks are marked for review and excluded from scored mocks. The other 17 retain the original task type.</p></header>
+<input type="radio" name="language" id="en" checked><label for="en">English</label><input type="radio" name="language" id="hi"><label for="hi">हिन्दी</label><input type="radio" name="language" id="pa"><label for="pa">ਪੰਜਾਬੀ</label><main>
+<div class="jump">Jump to QL <a href="#q301">301</a><a href="#q302">302</a><a href="#q303">303</a><a href="#q304">304</a><a href="#q305">305</a><a href="#q306">306</a><a href="#q307">307</a><a href="#q308">308</a><a href="#q309">309</a><a href="#q310">310</a><a href="#q311">311</a><a href="#q312">312</a><a href="#q313">313</a><a href="#q314">314</a><a href="#q315">315</a><a href="#q316">316</a><a href="#q317">317</a><a href="#q318">318</a><a href="#q319">319</a><a href="#q320">320</a><a href="#q321">321</a><a href="#q322">322</a><a href="#q323">323</a><a href="#q324">324</a></div>
+<h2 id="q301"><a href="#top">Back to top ↑</a>QL-301 · One rank</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability of drawing an ace?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक मानक ताश की गड्डी से एक पत्ता यादृच्छिक रूप से निकाला जाता है। इक्का निकलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਇੱਕਾ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>13</span></span></span><span class="opt"><b>B</b>0</span><span class="opt"><b>C</b><span class="frac"><span>2</span><span>13</span></span></span><span class="opt"><b>D</b><span class="frac"><span>12</span><span>13</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use the standard 52-card deck counts, and count any card belonging to two required groups only once.</p>
+<p><b>Step 1</b> &nbsp; There are 4 aces, one in each suit.</p>
+<p><b>Step 2</b> &nbsp; The probability is <span class="frac"><span>4</span><span>52</span></span> = <span class="frac"><span>1</span><span>13</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>13</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; 52 पत्तों की मानक ताश-गड्डी की ज्ञात संख्याओं का उपयोग करें और दोनों आवश्यक समूहों में आने वाले पत्ते को केवल एक बार गिनें।</p>
+<p><b>चरण 1</b> &nbsp; हैं 4 इक्के, एक में प्रत्येक सूट।</p>
+<p><b>चरण 2</b> &nbsp; प्रायिकता <span class="frac"><span>4</span><span>52</span></span> = <span class="frac"><span>1</span><span>13</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>13</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; 52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼-ਗੱਡੀ ਦੀਆਂ ਜਾਣੀਆਂ ਗਿਣਤੀਆਂ ਵਰਤੋ ਅਤੇ ਦੋਵੇਂ ਲੋੜੀਂਦੇ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਪੱਤੇ ਨੂੰ ਕੇਵਲ ਇੱਕ ਵਾਰ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਨ 4 ਇੱਕੇ, ਇੱਕ ਵਿੱਚ ਹਰ ਸੂਟ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਸੰਭਾਵਨਾ <span class="frac"><span>4</span><span>52</span></span> = <span class="frac"><span>1</span><span>13</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>13</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is an ace?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह इक्का हो?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਯੱਕਾ ਹੋਵੇ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>13</span></span></span><span class="opt"><b>B</b><span class="frac"><span>3</span><span>13</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>52</span></span></span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>4</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Look for an ace in each suit.</p>
+<p><b>Step 1</b> &nbsp; There are 4 aces, one in each suit.</p>
+<p><b>Step 2</b> &nbsp; Each card is equally likely, so the probability is <span class="frac"><span>4</span><span>52</span></span> = <span class="frac"><span>1</span><span>13</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>13</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; स्पेड, क्लब, हार्ट और डायमंड के पत्तों में इक्का गिनें।</p>
+<p><b>चरण 1</b> &nbsp; हर निशान का एक इक्का है। कुल इक्के = 4।</p>
+<p><b>चरण 2</b> &nbsp; हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>4</span><span>52</span></span> = <span class="frac"><span>1</span><span>13</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>13</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਹੁਕਮ, ਚਿੜੀ, ਪਾਨ ਅਤੇ ਇੱਟ ਦੇ ਪੱਤਿਆਂ ਵਿੱਚੋਂ ਯੱਕਾ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਰ ਕਿਸਮ ਦਾ ਇੱਕ ਯੱਕਾ ਹੈ। ਕੁੱਲ ਯੱਕੇ = 4।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>4</span><span>52</span></span> = <span class="frac"><span>1</span><span>13</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>13</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q302"><a href="#top">Back to top ↑</a>QL-302 · One suit</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability of drawing a heart?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक मानक ताश की गड्डी से एक पत्ता यादृच्छिक रूप से निकाला जाता है। हार्ट का पत्ता निकलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਹਾਰਟ ਦਾ ਪੱਤਾ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b>0</span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>4</span></span></span><span class="opt"><b>D</b><span class="frac"><span>3</span><span>4</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use the standard 52-card deck counts, and count any card belonging to two required groups only once.</p>
+<p><b>Step 1</b> &nbsp; There are 13 hearts in a standard deck.</p>
+<p><b>Step 2</b> &nbsp; The probability is <span class="frac"><span>13</span><span>52</span></span> = <span class="frac"><span>1</span><span>4</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>4</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; 52 पत्तों की मानक ताश-गड्डी की ज्ञात संख्याओं का उपयोग करें और दोनों आवश्यक समूहों में आने वाले पत्ते को केवल एक बार गिनें।</p>
+<p><b>चरण 1</b> &nbsp; हैं 13 हार्ट में एक मानक ताश की गड्डी।</p>
+<p><b>चरण 2</b> &nbsp; प्रायिकता <span class="frac"><span>13</span><span>52</span></span> = <span class="frac"><span>1</span><span>4</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>4</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; 52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼-ਗੱਡੀ ਦੀਆਂ ਜਾਣੀਆਂ ਗਿਣਤੀਆਂ ਵਰਤੋ ਅਤੇ ਦੋਵੇਂ ਲੋੜੀਂਦੇ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਪੱਤੇ ਨੂੰ ਕੇਵਲ ਇੱਕ ਵਾਰ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਨ 13 ਹਾਰਟ ਵਿੱਚ ਇੱਕ ਮਿਆਰੀ ਤਾਸ਼ ਦੀ ਗੱਡੀ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਸੰਭਾਵਨਾ <span class="frac"><span>13</span><span>52</span></span> = <span class="frac"><span>1</span><span>4</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>4</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is a diamond?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह डायमंड का हो?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਇੱਟ ਦਾ ਹੋਵੇ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>3</span><span>4</span></span></span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>4</span></span></span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>13</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The deck has 4 suits. Each suit has the same number of cards.</p>
+<p><b>Step 1</b> &nbsp; Each suit has 52 ÷ 4 = 13 cards.</p>
+<p><b>Step 2</b> &nbsp; Each card is equally likely, so the probability is <span class="frac"><span>13</span><span>52</span></span> = <span class="frac"><span>1</span><span>4</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>4</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; ताश की गड्डी में 4 निशान हैं — स्पेड, क्लब, हार्ट और डायमंड। हर निशान के पत्तों की संख्या बराबर है।</p>
+<p><b>चरण 1</b> &nbsp; हर निशान के पत्ते = 52 ÷ 4 = 13।</p>
+<p><b>चरण 2</b> &nbsp; हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>13</span><span>52</span></span> = <span class="frac"><span>1</span><span>4</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>4</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਤਾਸ਼ ਦੇ ਪੱਤੇ 4 ਕਿਸਮਾਂ ਦੇ ਹੁੰਦੇ ਹਨ — ਹੁਕਮ, ਚਿੜੀ, ਪਾਨ ਅਤੇ ਇੱਟ। ਹਰ ਕਿਸਮ ਦੇ ਪੱਤਿਆਂ ਦੀ ਗਿਣਤੀ ਬਰਾਬਰ ਹੈ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਰ ਕਿਸਮ ਦੇ ਪੱਤੇ = 52 ÷ 4 = 13।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>13</span><span>52</span></span> = <span class="frac"><span>1</span><span>4</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>4</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q303"><a href="#top">Back to top ↑</a>QL-303 · Red cards</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability of drawing a red card?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक मानक ताश की गड्डी से एक पत्ता यादृच्छिक रूप से निकाला जाता है। लाल रंग का पत्ता निकलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਲਾਲ ਰੰਗ ਦਾ ਪੱਤਾ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b>1</span><span class="opt"><b>B</b>0</span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>3</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use the standard 52-card deck counts, and count any card belonging to two required groups only once.</p>
+<p><b>Step 1</b> &nbsp; The deck has 26 red cards.</p>
+<p><b>Step 2</b> &nbsp; The probability is <span class="frac"><span>26</span><span>52</span></span> = <span class="frac"><span>1</span><span>2</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>2</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; 52 पत्तों की मानक ताश-गड्डी की ज्ञात संख्याओं का उपयोग करें और दोनों आवश्यक समूहों में आने वाले पत्ते को केवल एक बार गिनें।</p>
+<p><b>चरण 1</b> &nbsp; ताश की गड्डी में 26 लाल पत्ते हैं।</p>
+<p><b>चरण 2</b> &nbsp; प्रायिकता <span class="frac"><span>26</span><span>52</span></span> = <span class="frac"><span>1</span><span>2</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>2</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; 52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼-ਗੱਡੀ ਦੀਆਂ ਜਾਣੀਆਂ ਗਿਣਤੀਆਂ ਵਰਤੋ ਅਤੇ ਦੋਵੇਂ ਲੋੜੀਂਦੇ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਪੱਤੇ ਨੂੰ ਕੇਵਲ ਇੱਕ ਵਾਰ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚ 26 ਲਾਲ ਪੱਤੇ ਹਨ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਸੰਭਾਵਨਾ <span class="frac"><span>26</span><span>52</span></span> = <span class="frac"><span>1</span><span>2</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>2</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is red?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह लाल रंग का हो?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਲਾਲ ਰੰਗ ਦਾ ਹੋਵੇ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>4</span></span></span><span class="opt"><b>B</b><span class="frac"><span>3</span><span>4</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>13</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The 2 red suits are hearts and diamonds.</p>
+<p><b>Step 1</b> &nbsp; Each has 13 cards, so the two suits together have 13 + 13 = 26 cards.</p>
+<p><b>Step 2</b> &nbsp; Each card is equally likely, so the probability is <span class="frac"><span>26</span><span>52</span></span> = <span class="frac"><span>1</span><span>2</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>2</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; ताश की गड्डी में लाल रंग के 2 निशान हैं — हार्ट और डायमंड।</p>
+<p><b>चरण 1</b> &nbsp; हर निशान के 13 पत्ते हैं। दोनों में कुल पत्ते = 13 + 13 = 26।</p>
+<p><b>चरण 2</b> &nbsp; हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>26</span><span>52</span></span> = <span class="frac"><span>1</span><span>2</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>2</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚ ਲਾਲ ਰੰਗ ਦੇ ਪੱਤੇ 2 ਕਿਸਮਾਂ ਦੇ ਹੁੰਦੇ ਹਨ — ਪਾਨ ਅਤੇ ਇੱਟ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਰ ਕਿਸਮ ਦੇ 13 ਪੱਤੇ ਹਨ। ਦੋਵਾਂ ਵਿੱਚ ਕੁੱਲ ਪੱਤੇ = 13 + 13 = 26।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>26</span><span>52</span></span> = <span class="frac"><span>1</span><span>2</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>2</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q304"><a href="#top">Back to top ↑</a>QL-304 · Jack, queen or king</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability of drawing a king, queen or jack?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक मानक ताश की गड्डी से एक पत्ता यादृच्छिक रूप से निकाला जाता है। बादशाह, बेगम या गुलाम निकलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਬਾਦਸ਼ਾਹ, ਬੇਗਮ ਜਾਂ ਗੁਲਾਮ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>10</span><span>13</span></span></span><span class="opt"><b>B</b><span class="frac"><span>2</span><span>13</span></span></span><span class="opt"><b>C</b><span class="frac"><span>4</span><span>13</span></span></span><span class="opt"><b>D</b><span class="frac"><span>3</span><span>13</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use the standard 52-card deck counts, and count any card belonging to two required groups only once.</p>
+<p><b>Step 1</b> &nbsp; Each suit has a jack, queen and king, so there are 3 × 4 = 12 face cards.</p>
+<p><b>Step 2</b> &nbsp; The probability is <span class="frac"><span>12</span><span>52</span></span> = <span class="frac"><span>3</span><span>13</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>3</span><span>13</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; 52 पत्तों की मानक ताश-गड्डी की ज्ञात संख्याओं का उपयोग करें और दोनों आवश्यक समूहों में आने वाले पत्ते को केवल एक बार गिनें।</p>
+<p><b>चरण 1</b> &nbsp; हर सूट में एक गुलाम, एक बेगम और एक बादशाह होता है; इसलिए फेस कार्डों की कुल संख्या 3 × 4 = 12 है।</p>
+<p><b>चरण 2</b> &nbsp; प्रायिकता <span class="frac"><span>12</span><span>52</span></span> = <span class="frac"><span>3</span><span>13</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>3</span><span>13</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; 52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼-ਗੱਡੀ ਦੀਆਂ ਜਾਣੀਆਂ ਗਿਣਤੀਆਂ ਵਰਤੋ ਅਤੇ ਦੋਵੇਂ ਲੋੜੀਂਦੇ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਪੱਤੇ ਨੂੰ ਕੇਵਲ ਇੱਕ ਵਾਰ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਰ ਸੂਟ ਵਿੱਚ ਇੱਕ ਗੁਲਾਮ, ਇੱਕ ਬੇਗਮ ਅਤੇ ਇੱਕ ਬਾਦਸ਼ਾਹ ਹੁੰਦਾ ਹੈ; ਇਸ ਲਈ ਫੇਸ ਕਾਰਡਾਂ ਦੀ ਕੁੱਲ ਗਿਣਤੀ 3 × 4 = 12 ਹੈ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਸੰਭਾਵਨਾ <span class="frac"><span>12</span><span>52</span></span> = <span class="frac"><span>3</span><span>13</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>13</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is a jack, a queen or a king?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह गुलाम, बेगम या बादशाह हो?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਗੁਲਾਮ, ਬੇਗਮ ਜਾਂ ਬਾਦਸ਼ਾਹ ਹੋਵੇ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>3</span><span>52</span></span></span><span class="opt"><b>B</b><span class="frac"><span>4</span><span>13</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>13</span></span></span><span class="opt"><b>D</b><span class="frac"><span>3</span><span>13</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Each suit has 3 face cards, a jack, a queen and a king.</p>
+<p><b>Step 1</b> &nbsp; There are 4 suits, so the deck has 4 × 3 = 12 face cards.</p>
+<p><b>Step 2</b> &nbsp; Each card is equally likely, so the probability is <span class="frac"><span>12</span><span>52</span></span> = <span class="frac"><span>3</span><span>13</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>3</span><span>13</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; हर निशान के 3 चित्र वाले पत्ते हैं — गुलाम, बेगम और बादशाह।</p>
+<p><b>चरण 1</b> &nbsp; 4 निशानों के कुल चित्र वाले पत्ते = 4 × 3 = 12।</p>
+<p><b>चरण 2</b> &nbsp; हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>12</span><span>52</span></span> = <span class="frac"><span>3</span><span>13</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>3</span><span>13</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਹਰ ਕਿਸਮ ਦੇ 3 ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ ਹਨ — ਗੁਲਾਮ, ਬੇਗਮ ਅਤੇ ਬਾਦਸ਼ਾਹ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; 4 ਕਿਸਮਾਂ ਦੇ ਕੁੱਲ ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ = 4 × 3 = 12।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>12</span><span>52</span></span> = <span class="frac"><span>3</span><span>13</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>13</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q305"><a href="#top">Back to top ↑</a>QL-305 · Count the shared card once</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability of drawing an ace or a heart?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक मानक ताश की गड्डी से एक पत्ता यादृच्छिक रूप से निकाला जाता है। इक्का या हार्ट का पत्ता निकलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਇੱਕਾ ਜਾਂ ਹਾਰਟ ਦਾ ਪੱਤਾ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>5</span><span>13</span></span></span><span class="opt"><b>B</b><span class="frac"><span>4</span><span>13</span></span></span><span class="opt"><b>C</b><span class="frac"><span>3</span><span>13</span></span></span><span class="opt"><b>D</b><span class="frac"><span>9</span><span>13</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use the standard 52-card deck counts, and count any card belonging to two required groups only once.</p>
+<p><b>Step 1</b> &nbsp; There are 4 aces and 13 hearts. The ace of hearts is counted twice, so subtract 1.</p>
+<p><b>Step 2</b> &nbsp; Required cards = 4 + 13 - 1 = 16. So the probability is <span class="frac"><span>16</span><span>52</span></span> = <span class="frac"><span>4</span><span>13</span></span>.</p>
+<p><b>Key point</b> &nbsp; The card common to the rank and suit groups must be subtracted once after the two counts are added.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>4</span><span>13</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; 52 पत्तों की मानक ताश-गड्डी की ज्ञात संख्याओं का उपयोग करें और दोनों आवश्यक समूहों में आने वाले पत्ते को केवल एक बार गिनें।</p>
+<p><b>चरण 1</b> &nbsp; हैं 4 इक्के और 13 हार्ट। इक्का का हार्ट है गिना गया दो बार, इसलिए घटाएँ 1।</p>
+<p><b>चरण 2</b> &nbsp; आवश्यक पत्ते = 4 + 13 - 1 = 16। इसलिए प्रायिकता है <span class="frac"><span>16</span><span>52</span></span> = <span class="frac"><span>4</span><span>13</span></span>।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; रैंक और सूट दोनों समूहों में आने वाले साझा पत्ते को दोनों संख्याएँ जोड़ने के बाद एक बार घटाना होगा।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>4</span><span>13</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; 52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼-ਗੱਡੀ ਦੀਆਂ ਜਾਣੀਆਂ ਗਿਣਤੀਆਂ ਵਰਤੋ ਅਤੇ ਦੋਵੇਂ ਲੋੜੀਂਦੇ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਪੱਤੇ ਨੂੰ ਕੇਵਲ ਇੱਕ ਵਾਰ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਨ 4 ਇੱਕੇ ਅਤੇ 13 ਹਾਰਟ। ਇੱਕਾ ਦਾ ਹਾਰਟ ਹੈ ਗਿਣਿਆ ਦੋ ਵਾਰ, ਇਸ ਲਈ ਘਟਾਓ 1।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਲੋੜੀਂਦਾ ਪੱਤੇ = 4 + 13 - 1 = 16। ਇਸ ਲਈ ਸੰਭਾਵਨਾ ਹੈ <span class="frac"><span>16</span><span>52</span></span> = <span class="frac"><span>4</span><span>13</span></span>।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਰੈਂਕ ਅਤੇ ਸੂਟ ਦੋਵੇਂ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਸਾਂਝੇ ਪੱਤੇ ਨੂੰ ਦੋਵੇਂ ਗਿਣਤੀਆਂ ਜੋੜਨ ਤੋਂ ਬਾਅਦ ਇੱਕ ਵਾਰ ਘਟਾਉਣਾ ਪਵੇਗਾ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>4</span><span>13</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is an ace or a heart?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह इक्का हो या हार्ट का हो?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਯੱਕਾ ਹੋਵੇ ਜਾਂ ਪਾਨ ਦਾ ਹੋਵੇ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>15</span><span>52</span></span></span><span class="opt"><b>B</b><span class="frac"><span>4</span><span>13</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>4</span></span></span><span class="opt"><b>D</b><span class="frac"><span>17</span><span>52</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Count the 4 aces and the 13 hearts.</p>
+<p><b>Step 1</b> &nbsp; The ace of hearts is in both groups, so we counted it twice.</p>
+<p><b>Step 2</b> &nbsp; Count that card just once. That gives us 4 + 13 - 1 = 16 cards.</p>
+<p><b>Step 3</b> &nbsp; Each card is equally likely, so the probability is <span class="frac"><span>16</span><span>52</span></span> = <span class="frac"><span>4</span><span>13</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>4</span><span>13</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहले 4 इक्के और हार्ट के 13 पत्ते गिनें।</p>
+<p><b>चरण 1</b> &nbsp; हार्ट का इक्का दोनों में है, इसलिए हमने इसे दो बार गिना।</p>
+<p><b>चरण 2</b> &nbsp; इस पत्ते को एक बार ही गिनना है। कुल पत्ते = 4 + 13 - 1 = 16।</p>
+<p><b>चरण 3</b> &nbsp; हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>16</span><span>52</span></span> = <span class="frac"><span>4</span><span>13</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>4</span><span>13</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲਾਂ 4 ਯੱਕੇ ਅਤੇ ਪਾਨ ਦੇ 13 ਪੱਤੇ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਪਾਨ ਦਾ ਯੱਕਾ ਦੋਵਾਂ ਵਿੱਚ ਹੈ, ਇਸ ਲਈ ਅਸੀਂ ਇਸ ਨੂੰ ਦੋ ਵਾਰ ਗਿਣਿਆ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਇਸ ਪੱਤੇ ਨੂੰ ਇੱਕ ਵਾਰ ਹੀ ਗਿਣਨਾ ਹੈ। ਕੁੱਲ ਪੱਤੇ = 4 + 13 - 1 = 16।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>16</span><span>52</span></span> = <span class="frac"><span>4</span><span>13</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>4</span><span>13</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q306"><a href="#top">Back to top ↑</a>QL-306 · Leave out one suit</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability of drawing not a heart?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक मानक ताश की गड्डी से एक पत्ता यादृच्छिक रूप से निकाला जाता है। हार्ट का न होने वाला पत्ता निकलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਹਾਰਟ ਦਾ ਨਾ ਹੋਣ ਵਾਲਾ ਪੱਤਾ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>3</span><span>4</span></span></span><span class="opt"><b>B</b>1</span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>4</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use the standard 52-card deck counts, and count any card belonging to two required groups only once.</p>
+<p><b>Step 1</b> &nbsp; A deck has 13 hearts, so cards that are not hearts = 52 - 13 = 39.</p>
+<p><b>Step 2</b> &nbsp; The probability is <span class="frac"><span>39</span><span>52</span></span> = <span class="frac"><span>3</span><span>4</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>3</span><span>4</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; 52 पत्तों की मानक ताश-गड्डी की ज्ञात संख्याओं का उपयोग करें और दोनों आवश्यक समूहों में आने वाले पत्ते को केवल एक बार गिनें।</p>
+<p><b>चरण 1</b> &nbsp; एक ताश की गड्डी में 13 हार्ट होते हैं। इसलिए हार्ट न होने वाले पत्तों की संख्या = 52 - 13 = 39।</p>
+<p><b>चरण 2</b> &nbsp; प्रायिकता <span class="frac"><span>39</span><span>52</span></span> = <span class="frac"><span>3</span><span>4</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>3</span><span>4</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; 52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼-ਗੱਡੀ ਦੀਆਂ ਜਾਣੀਆਂ ਗਿਣਤੀਆਂ ਵਰਤੋ ਅਤੇ ਦੋਵੇਂ ਲੋੜੀਂਦੇ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਪੱਤੇ ਨੂੰ ਕੇਵਲ ਇੱਕ ਵਾਰ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਤਾਸ਼ ਦੀ ਇੱਕ ਗੱਡੀ ਵਿੱਚ 13 ਹਾਰਟ ਹੁੰਦੇ ਹਨ। ਇਸ ਲਈ ਹਾਰਟ ਨਾ ਹੋਣ ਵਾਲੇ ਪੱਤਿਆਂ ਦੀ ਗਿਣਤੀ = 52 - 13 = 39।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਸੰਭਾਵਨਾ <span class="frac"><span>39</span><span>52</span></span> = <span class="frac"><span>3</span><span>4</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>4</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is not a heart?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह हार्ट का न हो?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਪਾਨ ਦਾ ਨਾ ਹੋਵੇ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>3</span><span>4</span></span></span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>C</b><span class="frac"><span>19</span><span>26</span></span></span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>4</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The deck has 4 suits. Each suit has the same number of cards.</p>
+<p><b>Step 1</b> &nbsp; Each suit has 52 ÷ 4 = 13 cards.</p>
+<p><b>Step 2</b> &nbsp; Leave out all the hearts. That leaves 52 - 13 = 39 cards.</p>
+<p><b>Step 3</b> &nbsp; Each card is equally likely, so the probability is <span class="frac"><span>39</span><span>52</span></span> = <span class="frac"><span>3</span><span>4</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>3</span><span>4</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; ताश की गड्डी में 4 निशान हैं — स्पेड, क्लब, हार्ट और डायमंड। हर निशान के पत्तों की संख्या बराबर है।</p>
+<p><b>चरण 1</b> &nbsp; हर निशान के पत्ते = 52 ÷ 4 = 13।</p>
+<p><b>चरण 2</b> &nbsp; हार्ट के सभी पत्ते हटा दें। बचे हुए पत्ते = 52 - 13 = 39।</p>
+<p><b>चरण 3</b> &nbsp; हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>39</span><span>52</span></span> = <span class="frac"><span>3</span><span>4</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>3</span><span>4</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਤਾਸ਼ ਦੇ ਪੱਤੇ 4 ਕਿਸਮਾਂ ਦੇ ਹੁੰਦੇ ਹਨ — ਹੁਕਮ, ਚਿੜੀ, ਪਾਨ ਅਤੇ ਇੱਟ। ਹਰ ਕਿਸਮ ਦੇ ਪੱਤਿਆਂ ਦੀ ਗਿਣਤੀ ਬਰਾਬਰ ਹੈ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਰ ਕਿਸਮ ਦੇ ਪੱਤੇ = 52 ÷ 4 = 13।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਪਾਨ ਦੇ ਸਾਰੇ ਪੱਤੇ ਹਟਾ ਦਿਓ। ਬਾਕੀ ਪੱਤੇ = 52 - 13 = 39।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>39</span><span>52</span></span> = <span class="frac"><span>3</span><span>4</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>4</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q307"><a href="#top">Back to top ↑</a>QL-307 · One specific card</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability of drawing the ace of hearts?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक मानक ताश की गड्डी से एक पत्ता यादृच्छिक रूप से निकाला जाता है। हार्ट का इक्का निकलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਹਾਰਟ ਦਾ ਇੱਕਾ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>52</span></span></span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>26</span></span></span><span class="opt"><b>C</b><span class="frac"><span>17</span><span>52</span></span></span><span class="opt"><b>D</b><span class="frac"><span>51</span><span>52</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use the standard 52-card deck counts, and count any card belonging to two required groups only once.</p>
+<p><b>Step 1</b> &nbsp; Only one card is both the ace and a heart: the ace of hearts.</p>
+<p><b>Step 2</b> &nbsp; The probability is <span class="frac"><span>1</span><span>52</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>52</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; 52 पत्तों की मानक ताश-गड्डी की ज्ञात संख्याओं का उपयोग करें और दोनों आवश्यक समूहों में आने वाले पत्ते को केवल एक बार गिनें।</p>
+<p><b>चरण 1</b> &nbsp; केवल एक पत्ता है दोनों इक्का और एक हार्ट: इक्का का हार्ट।</p>
+<p><b>चरण 2</b> &nbsp; प्रायिकता <span class="frac"><span>1</span><span>52</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>52</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; 52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼-ਗੱਡੀ ਦੀਆਂ ਜਾਣੀਆਂ ਗਿਣਤੀਆਂ ਵਰਤੋ ਅਤੇ ਦੋਵੇਂ ਲੋੜੀਂਦੇ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਪੱਤੇ ਨੂੰ ਕੇਵਲ ਇੱਕ ਵਾਰ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਕੇਵਲ ਇੱਕ ਪੱਤਾ ਹੈ ਦੋਵੇਂ ਇੱਕਾ ਅਤੇ ਇੱਕ ਹਾਰਟ: ਇੱਕਾ ਦਾ ਹਾਰਟ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>52</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>52</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is the ace of hearts?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह हार्ट का इक्का हो?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਪਾਨ ਦਾ ਯੱਕਾ ਹੋਵੇ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>52</span></span></span><span class="opt"><b>B</b><span class="frac"><span>4</span><span>13</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>13</span></span></span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>4</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; There are 4 aces, one in each suit.</p>
+<p><b>Step 1</b> &nbsp; Only 1 of them is a heart. It is the ace of hearts.</p>
+<p><b>Step 2</b> &nbsp; Each card is equally likely, so the probability is <span class="frac"><span>1</span><span>52</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>52</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; हर निशान का एक इक्का है। कुल इक्के = 4।</p>
+<p><b>चरण 1</b> &nbsp; इनमें से सिर्फ 1 पत्ता हार्ट का है। वह है हार्ट का इक्का।</p>
+<p><b>चरण 2</b> &nbsp; हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>1</span><span>52</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>52</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਹਰ ਕਿਸਮ ਦਾ ਇੱਕ ਯੱਕਾ ਹੈ। ਕੁੱਲ ਯੱਕੇ = 4।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਸਿਰਫ਼ 1 ਪੱਤਾ ਪਾਨ ਦਾ ਹੈ। ਉਹ ਹੈ ਪਾਨ ਦਾ ਯੱਕਾ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>1</span><span>52</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>52</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q308"><a href="#top">Back to top ↑</a>QL-308 · Find the number of cards of one rank</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>In a standard deck, the probability of drawing an ace is <span class="frac"><span>1</span><span>13</span></span>. How many cards satisfy this condition?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की मानक ताश की गड्डी में इक्का निकलने की प्रायिकता <span class="frac"><span>1</span><span>13</span></span> है। इस शर्त को पूरा करने वाले कितने पत्ते हैं?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚ ਇੱਕਾ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>13</span></span> ਹੈ। ਇਸ ਸ਼ਰਤ ਨੂੰ ਪੂਰਾ ਕਰਨ ਵਾਲੇ ਕਿੰਨੇ ਪੱਤੇ ਹਨ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b>4</span><span class="opt"><b>B</b>6</span><span class="opt"><b>C</b>3</span><span class="opt"><b>D</b>5</span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use P(E) = favourable cases ÷ total cases and rearrange the relation to find the missing count.</p>
+<p><b>Step 1</b> &nbsp; The required cards form <span class="frac"><span>1</span><span>13</span></span> of the 52-card deck.</p>
+<p><b>Step 2</b> &nbsp; Required cards = 52 × <span class="frac"><span>1</span><span>13</span></span> = 4.</p>
+<p><b>Answer</b> &nbsp; The required number is 4.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; P(E) = अनुकूल स्थितियाँ ÷ कुल स्थितियाँ लिखें और अज्ञात संख्या ज्ञात करने के लिए संबंध को पुनर्व्यवस्थित करें।</p>
+<p><b>चरण 1</b> &nbsp; आवश्यक पत्ते बनाएँ <span class="frac"><span>1</span><span>13</span></span> में से 52-ताश की गड्डी।</p>
+<p><b>चरण 2</b> &nbsp; आवश्यक पत्ते = 52 × <span class="frac"><span>1</span><span>13</span></span> = 4।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक संख्या 4 है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; P(E) = ਅਨੁਕੂਲ ਮਾਮਲੇ ÷ ਕੁੱਲ ਮਾਮਲੇ ਲਿਖੋ ਅਤੇ ਅਣਜਾਣ ਗਿਣਤੀ ਕੱਢਣ ਲਈ ਸੰਬੰਧ ਨੂੰ ਦੁਬਾਰਾ ਲਿਖੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਲੋੜੀਂਦਾ ਪੱਤੇ ਬਣਾਓ <span class="frac"><span>1</span><span>13</span></span> ਵਿੱਚੋਂ 52-ਤਾਸ਼ ਦੀ ਗੱਡੀ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਲੋੜੀਂਦਾ ਪੱਤੇ = 52 × <span class="frac"><span>1</span><span>13</span></span> = 4।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਗਿਣਤੀ 4 ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>A card is drawn at random from a standard deck of 52 cards. The probability of drawing a queen is <span class="frac"><span>1</span><span>13</span></span>. How many queens are in the deck?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की गड्डी से बिना देखे एक पत्ता निकाला जाता है। बेगम निकलने की प्रायिकता <span class="frac"><span>1</span><span>13</span></span> है। गड्डी में कितनी बेगमें हैं?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਬਿਨਾਂ ਦੇਖੇ ਇੱਕ ਪੱਤਾ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਬੇਗਮ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>13</span></span> ਹੈ। ਗੁੱਟੀ ਵਿੱਚ ਕਿੰਨੀਆਂ ਬੇਗਮਾਂ ਹਨ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b>4</span><span class="opt"><b>B</b>3</span><span class="opt"><b>C</b>1</span><span class="opt"><b>D</b>13</span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Split the deck into 13 equal groups.</p>
+<p><b>Step 1</b> &nbsp; Cards in each group = 52 ÷ 13 = 4.</p>
+<p><b>Step 2</b> &nbsp; The fraction <span class="frac"><span>1</span><span>13</span></span> means we need one group. So there are 4 queens in the deck.</p>
+<p><b>Answer</b> &nbsp; The required number is 4.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; गड्डी को 13 बराबर हिस्सों में बाँटें।</p>
+<p><b>चरण 1</b> &nbsp; हर हिस्से में पत्ते = 52 ÷ 13 = 4।</p>
+<p><b>चरण 2</b> &nbsp; <span class="frac"><span>1</span><span>13</span></span> का मतलब है एक हिस्सा। इसलिए गड्डी में 4 बेगमें हैं।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक संख्या 4 है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਗੁੱਟੀ ਨੂੰ 13 ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਰ ਹਿੱਸੇ ਵਿੱਚ ਪੱਤੇ = 52 ÷ 13 = 4।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; <span class="frac"><span>1</span><span>13</span></span> ਦਾ ਮਤਲਬ ਹੈ ਇੱਕ ਹਿੱਸਾ। ਇਸ ਲਈ ਗੁੱਟੀ ਵਿੱਚ 4 ਬੇਗਮਾਂ ਹਨ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਗਿਣਤੀ 4 ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q309"><a href="#top">Back to top ↑</a>QL-309 · One rank</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability of drawing a king?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक मानक ताश की गड्डी से एक पत्ता यादृच्छिक रूप से निकाला जाता है। बादशाह निकलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਬਾਦਸ਼ਾਹ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>13</span></span></span><span class="opt"><b>B</b><span class="frac"><span>12</span><span>13</span></span></span><span class="opt"><b>C</b><span class="frac"><span>2</span><span>13</span></span></span><span class="opt"><b>D</b>0</span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use the standard 52-card deck counts, and count any card belonging to two required groups only once.</p>
+<p><b>Step 1</b> &nbsp; There are 4 kings, one in each suit.</p>
+<p><b>Step 2</b> &nbsp; The probability is <span class="frac"><span>4</span><span>52</span></span> = <span class="frac"><span>1</span><span>13</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>13</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; 52 पत्तों की मानक ताश-गड्डी की ज्ञात संख्याओं का उपयोग करें और दोनों आवश्यक समूहों में आने वाले पत्ते को केवल एक बार गिनें।</p>
+<p><b>चरण 1</b> &nbsp; हैं 4 बादशाह, एक में प्रत्येक सूट।</p>
+<p><b>चरण 2</b> &nbsp; प्रायिकता <span class="frac"><span>4</span><span>52</span></span> = <span class="frac"><span>1</span><span>13</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>13</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; 52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼-ਗੱਡੀ ਦੀਆਂ ਜਾਣੀਆਂ ਗਿਣਤੀਆਂ ਵਰਤੋ ਅਤੇ ਦੋਵੇਂ ਲੋੜੀਂਦੇ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਪੱਤੇ ਨੂੰ ਕੇਵਲ ਇੱਕ ਵਾਰ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਨ 4 ਬਾਦਸ਼ਾਹ, ਇੱਕ ਵਿੱਚ ਹਰ ਸੂਟ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਸੰਭਾਵਨਾ <span class="frac"><span>4</span><span>52</span></span> = <span class="frac"><span>1</span><span>13</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>13</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is a king?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह बादशाह हो?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਬਾਦਸ਼ਾਹ ਹੋਵੇ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>13</span></span></span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>4</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>52</span></span></span><span class="opt"><b>D</b><span class="frac"><span>3</span><span>13</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Look for a king in each suit.</p>
+<p><b>Step 1</b> &nbsp; There are 4 kings, one in each suit.</p>
+<p><b>Step 2</b> &nbsp; Each card is equally likely, so the probability is <span class="frac"><span>4</span><span>52</span></span> = <span class="frac"><span>1</span><span>13</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>13</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; स्पेड, क्लब, हार्ट और डायमंड के पत्तों में बादशाह गिनें।</p>
+<p><b>चरण 1</b> &nbsp; हर निशान का एक बादशाह है। कुल बादशाह = 4।</p>
+<p><b>चरण 2</b> &nbsp; हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>4</span><span>52</span></span> = <span class="frac"><span>1</span><span>13</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>13</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਹੁਕਮ, ਚਿੜੀ, ਪਾਨ ਅਤੇ ਇੱਟ ਦੇ ਪੱਤਿਆਂ ਵਿੱਚੋਂ ਬਾਦਸ਼ਾਹ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਰ ਕਿਸਮ ਦਾ ਇੱਕ ਬਾਦਸ਼ਾਹ ਹੈ। ਕੁੱਲ ਬਾਦਸ਼ਾਹ = 4।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>4</span><span>52</span></span> = <span class="frac"><span>1</span><span>13</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>13</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q310"><a href="#top">Back to top ↑</a>QL-310 · One suit</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability of drawing a club?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक मानक ताश की गड्डी से एक पत्ता यादृच्छिक रूप से निकाला जाता है। क्लब का पत्ता निकलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕਲੱਬ ਦਾ ਪੱਤਾ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>4</span></span></span><span class="opt"><b>C</b>0</span><span class="opt"><b>D</b><span class="frac"><span>3</span><span>4</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use the standard 52-card deck counts, and count any card belonging to two required groups only once.</p>
+<p><b>Step 1</b> &nbsp; There are 13 clubs in a standard deck.</p>
+<p><b>Step 2</b> &nbsp; The probability is <span class="frac"><span>13</span><span>52</span></span> = <span class="frac"><span>1</span><span>4</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>4</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; 52 पत्तों की मानक ताश-गड्डी की ज्ञात संख्याओं का उपयोग करें और दोनों आवश्यक समूहों में आने वाले पत्ते को केवल एक बार गिनें।</p>
+<p><b>चरण 1</b> &nbsp; हैं 13 क्लब में एक मानक ताश की गड्डी।</p>
+<p><b>चरण 2</b> &nbsp; प्रायिकता <span class="frac"><span>13</span><span>52</span></span> = <span class="frac"><span>1</span><span>4</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>4</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; 52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼-ਗੱਡੀ ਦੀਆਂ ਜਾਣੀਆਂ ਗਿਣਤੀਆਂ ਵਰਤੋ ਅਤੇ ਦੋਵੇਂ ਲੋੜੀਂਦੇ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਪੱਤੇ ਨੂੰ ਕੇਵਲ ਇੱਕ ਵਾਰ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਨ 13 ਕਲੱਬ ਵਿੱਚ ਇੱਕ ਮਿਆਰੀ ਤਾਸ਼ ਦੀ ਗੱਡੀ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਸੰਭਾਵਨਾ <span class="frac"><span>13</span><span>52</span></span> = <span class="frac"><span>1</span><span>4</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>4</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is a club?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह क्लब का हो?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਚਿੜੀ ਦਾ ਹੋਵੇ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>4</span></span></span><span class="opt"><b>C</b><span class="frac"><span>3</span><span>4</span></span></span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>13</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The deck has 4 suits. Each suit has the same number of cards.</p>
+<p><b>Step 1</b> &nbsp; Each suit has 52 ÷ 4 = 13 cards.</p>
+<p><b>Step 2</b> &nbsp; Each card is equally likely, so the probability is <span class="frac"><span>13</span><span>52</span></span> = <span class="frac"><span>1</span><span>4</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>4</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; ताश की गड्डी में 4 निशान हैं — स्पेड, क्लब, हार्ट और डायमंड। हर निशान के पत्तों की संख्या बराबर है।</p>
+<p><b>चरण 1</b> &nbsp; हर निशान के पत्ते = 52 ÷ 4 = 13।</p>
+<p><b>चरण 2</b> &nbsp; हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>13</span><span>52</span></span> = <span class="frac"><span>1</span><span>4</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>4</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਤਾਸ਼ ਦੇ ਪੱਤੇ 4 ਕਿਸਮਾਂ ਦੇ ਹੁੰਦੇ ਹਨ — ਹੁਕਮ, ਚਿੜੀ, ਪਾਨ ਅਤੇ ਇੱਟ। ਹਰ ਕਿਸਮ ਦੇ ਪੱਤਿਆਂ ਦੀ ਗਿਣਤੀ ਬਰਾਬਰ ਹੈ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਰ ਕਿਸਮ ਦੇ ਪੱਤੇ = 52 ÷ 4 = 13।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>13</span><span>52</span></span> = <span class="frac"><span>1</span><span>4</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>4</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q311"><a href="#top">Back to top ↑</a>QL-311 · Black cards</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability of drawing a card from the black colour class?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक मानक ताश की गड्डी से एक पत्ता यादृच्छिक रूप से निकाला जाता है। काली रंग-समूह का पत्ता निकलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕਾਲੀ ਰੰਗ-ਵਰਗ ਦਾ ਪੱਤਾ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b>1</span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>3</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>D</b>0</span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use the standard 52-card deck counts, and count any card belonging to two required groups only once.</p>
+<p><b>Step 1</b> &nbsp; The deck has 26 black cards.</p>
+<p><b>Step 2</b> &nbsp; The probability is <span class="frac"><span>26</span><span>52</span></span> = <span class="frac"><span>1</span><span>2</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>2</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; 52 पत्तों की मानक ताश-गड्डी की ज्ञात संख्याओं का उपयोग करें और दोनों आवश्यक समूहों में आने वाले पत्ते को केवल एक बार गिनें।</p>
+<p><b>चरण 1</b> &nbsp; ताश की गड्डी में 26 काले पत्ते हैं।</p>
+<p><b>चरण 2</b> &nbsp; प्रायिकता <span class="frac"><span>26</span><span>52</span></span> = <span class="frac"><span>1</span><span>2</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>2</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; 52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼-ਗੱਡੀ ਦੀਆਂ ਜਾਣੀਆਂ ਗਿਣਤੀਆਂ ਵਰਤੋ ਅਤੇ ਦੋਵੇਂ ਲੋੜੀਂਦੇ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਪੱਤੇ ਨੂੰ ਕੇਵਲ ਇੱਕ ਵਾਰ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚ 26 ਕਾਲੇ ਪੱਤੇ ਹਨ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਸੰਭਾਵਨਾ <span class="frac"><span>26</span><span>52</span></span> = <span class="frac"><span>1</span><span>2</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>2</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is black?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह काले रंग का हो?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਕਾਲੇ ਰੰਗ ਦਾ ਹੋਵੇ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>4</span></span></span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>13</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>D</b><span class="frac"><span>3</span><span>4</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The 2 black suits are clubs and spades.</p>
+<p><b>Step 1</b> &nbsp; Each has 13 cards, so the two suits together have 13 + 13 = 26 cards.</p>
+<p><b>Step 2</b> &nbsp; Each card is equally likely, so the probability is <span class="frac"><span>26</span><span>52</span></span> = <span class="frac"><span>1</span><span>2</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>2</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; ताश की गड्डी में काले रंग के 2 निशान हैं — क्लब और स्पेड।</p>
+<p><b>चरण 1</b> &nbsp; हर निशान के 13 पत्ते हैं। दोनों में कुल पत्ते = 13 + 13 = 26।</p>
+<p><b>चरण 2</b> &nbsp; हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>26</span><span>52</span></span> = <span class="frac"><span>1</span><span>2</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>2</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚ ਕਾਲੇ ਰੰਗ ਦੇ ਪੱਤੇ 2 ਕਿਸਮਾਂ ਦੇ ਹੁੰਦੇ ਹਨ — ਚਿੜੀ ਅਤੇ ਹੁਕਮ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਰ ਕਿਸਮ ਦੇ 13 ਪੱਤੇ ਹਨ। ਦੋਵਾਂ ਵਿੱਚ ਕੁੱਲ ਪੱਤੇ = 13 + 13 = 26।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>26</span><span>52</span></span> = <span class="frac"><span>1</span><span>2</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>2</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q312"><a href="#top">Back to top ↑</a>QL-312 · Face cards</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability of drawing a face card?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक मानक ताश की गड्डी से एक पत्ता यादृच्छिक रूप से निकाला जाता है। फेस कार्ड निकलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਫੇਸ ਕਾਰਡ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>10</span><span>13</span></span></span><span class="opt"><b>B</b><span class="frac"><span>2</span><span>13</span></span></span><span class="opt"><b>C</b><span class="frac"><span>3</span><span>13</span></span></span><span class="opt"><b>D</b><span class="frac"><span>4</span><span>13</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use the standard 52-card deck counts, and count any card belonging to two required groups only once.</p>
+<p><b>Step 1</b> &nbsp; Each suit has a jack, queen and king, so there are 3 × 4 = 12 face cards.</p>
+<p><b>Step 2</b> &nbsp; The probability is <span class="frac"><span>12</span><span>52</span></span> = <span class="frac"><span>3</span><span>13</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>3</span><span>13</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; 52 पत्तों की मानक ताश-गड्डी की ज्ञात संख्याओं का उपयोग करें और दोनों आवश्यक समूहों में आने वाले पत्ते को केवल एक बार गिनें।</p>
+<p><b>चरण 1</b> &nbsp; हर सूट में एक गुलाम, एक बेगम और एक बादशाह होता है; इसलिए फेस कार्डों की कुल संख्या 3 × 4 = 12 है।</p>
+<p><b>चरण 2</b> &nbsp; प्रायिकता <span class="frac"><span>12</span><span>52</span></span> = <span class="frac"><span>3</span><span>13</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>3</span><span>13</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; 52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼-ਗੱਡੀ ਦੀਆਂ ਜਾਣੀਆਂ ਗਿਣਤੀਆਂ ਵਰਤੋ ਅਤੇ ਦੋਵੇਂ ਲੋੜੀਂਦੇ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਪੱਤੇ ਨੂੰ ਕੇਵਲ ਇੱਕ ਵਾਰ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਰ ਸੂਟ ਵਿੱਚ ਇੱਕ ਗੁਲਾਮ, ਇੱਕ ਬੇਗਮ ਅਤੇ ਇੱਕ ਬਾਦਸ਼ਾਹ ਹੁੰਦਾ ਹੈ; ਇਸ ਲਈ ਫੇਸ ਕਾਰਡਾਂ ਦੀ ਕੁੱਲ ਗਿਣਤੀ 3 × 4 = 12 ਹੈ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਸੰਭਾਵਨਾ <span class="frac"><span>12</span><span>52</span></span> = <span class="frac"><span>3</span><span>13</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>13</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is a face card?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह चित्र वाला पत्ता हो?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਤਸਵੀਰ ਵਾਲਾ ਪੱਤਾ ਹੋਵੇ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>3</span><span>52</span></span></span><span class="opt"><b>B</b><span class="frac"><span>4</span><span>13</span></span></span><span class="opt"><b>C</b><span class="frac"><span>3</span><span>13</span></span></span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>13</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Each suit has 3 face cards, a jack, a queen and a king.</p>
+<p><b>Step 1</b> &nbsp; There are 4 suits, so the deck has 4 × 3 = 12 face cards.</p>
+<p><b>Step 2</b> &nbsp; Each card is equally likely, so the probability is <span class="frac"><span>12</span><span>52</span></span> = <span class="frac"><span>3</span><span>13</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>3</span><span>13</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; हर निशान के 3 चित्र वाले पत्ते हैं — गुलाम, बेगम और बादशाह।</p>
+<p><b>चरण 1</b> &nbsp; 4 निशानों के कुल चित्र वाले पत्ते = 4 × 3 = 12।</p>
+<p><b>चरण 2</b> &nbsp; हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>12</span><span>52</span></span> = <span class="frac"><span>3</span><span>13</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>3</span><span>13</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਹਰ ਕਿਸਮ ਦੇ 3 ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ ਹਨ — ਗੁਲਾਮ, ਬੇਗਮ ਅਤੇ ਬਾਦਸ਼ਾਹ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; 4 ਕਿਸਮਾਂ ਦੇ ਕੁੱਲ ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ = 4 × 3 = 12।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>12</span><span>52</span></span> = <span class="frac"><span>3</span><span>13</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>13</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q313"><a href="#top">Back to top ↑</a>QL-313 · Count the shared card once</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability of drawing a king or a club?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक मानक ताश की गड्डी से एक पत्ता यादृच्छिक रूप से निकाला जाता है। बादशाह या क्लब का पत्ता निकलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਬਾਦਸ਼ਾਹ ਜਾਂ ਕਲੱਬ ਦਾ ਪੱਤਾ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>5</span><span>13</span></span></span><span class="opt"><b>B</b><span class="frac"><span>3</span><span>13</span></span></span><span class="opt"><b>C</b><span class="frac"><span>4</span><span>13</span></span></span><span class="opt"><b>D</b><span class="frac"><span>9</span><span>13</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use the standard 52-card deck counts, and count any card belonging to two required groups only once.</p>
+<p><b>Step 1</b> &nbsp; There are 4 kings and 13 clubs. The king of clubs is counted twice, so subtract 1.</p>
+<p><b>Step 2</b> &nbsp; Required cards = 4 + 13 - 1 = 16. So the probability is <span class="frac"><span>16</span><span>52</span></span> = <span class="frac"><span>4</span><span>13</span></span>.</p>
+<p><b>Key point</b> &nbsp; The card common to the rank and suit groups must be subtracted once after the two counts are added.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>4</span><span>13</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; 52 पत्तों की मानक ताश-गड्डी की ज्ञात संख्याओं का उपयोग करें और दोनों आवश्यक समूहों में आने वाले पत्ते को केवल एक बार गिनें।</p>
+<p><b>चरण 1</b> &nbsp; हैं 4 बादशाह और 13 क्लब। बादशाह का क्लब है गिना गया दो बार, इसलिए घटाएँ 1।</p>
+<p><b>चरण 2</b> &nbsp; आवश्यक पत्ते = 4 + 13 - 1 = 16। इसलिए प्रायिकता है <span class="frac"><span>16</span><span>52</span></span> = <span class="frac"><span>4</span><span>13</span></span>।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; रैंक और सूट दोनों समूहों में आने वाले साझा पत्ते को दोनों संख्याएँ जोड़ने के बाद एक बार घटाना होगा।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>4</span><span>13</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; 52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼-ਗੱਡੀ ਦੀਆਂ ਜਾਣੀਆਂ ਗਿਣਤੀਆਂ ਵਰਤੋ ਅਤੇ ਦੋਵੇਂ ਲੋੜੀਂਦੇ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਪੱਤੇ ਨੂੰ ਕੇਵਲ ਇੱਕ ਵਾਰ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਨ 4 ਬਾਦਸ਼ਾਹ ਅਤੇ 13 ਕਲੱਬ। ਬਾਦਸ਼ਾਹ ਦਾ ਕਲੱਬ ਹੈ ਗਿਣਿਆ ਦੋ ਵਾਰ, ਇਸ ਲਈ ਘਟਾਓ 1।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਲੋੜੀਂਦਾ ਪੱਤੇ = 4 + 13 - 1 = 16। ਇਸ ਲਈ ਸੰਭਾਵਨਾ ਹੈ <span class="frac"><span>16</span><span>52</span></span> = <span class="frac"><span>4</span><span>13</span></span>।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਰੈਂਕ ਅਤੇ ਸੂਟ ਦੋਵੇਂ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਸਾਂਝੇ ਪੱਤੇ ਨੂੰ ਦੋਵੇਂ ਗਿਣਤੀਆਂ ਜੋੜਨ ਤੋਂ ਬਾਅਦ ਇੱਕ ਵਾਰ ਘਟਾਉਣਾ ਪਵੇਗਾ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>4</span><span>13</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is a king or a heart?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह बादशाह हो या हार्ट का हो?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਬਾਦਸ਼ਾਹ ਹੋਵੇ ਜਾਂ ਪਾਨ ਦਾ ਹੋਵੇ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>15</span><span>52</span></span></span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>4</span></span></span><span class="opt"><b>C</b><span class="frac"><span>4</span><span>13</span></span></span><span class="opt"><b>D</b><span class="frac"><span>17</span><span>52</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Count the 4 kings and the 13 hearts.</p>
+<p><b>Step 1</b> &nbsp; The king of hearts is in both groups, so we counted it twice.</p>
+<p><b>Step 2</b> &nbsp; Count that card just once. That gives us 4 + 13 - 1 = 16 cards.</p>
+<p><b>Step 3</b> &nbsp; Each card is equally likely, so the probability is <span class="frac"><span>16</span><span>52</span></span> = <span class="frac"><span>4</span><span>13</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>4</span><span>13</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहले 4 बादशाह और हार्ट के 13 पत्ते गिनें।</p>
+<p><b>चरण 1</b> &nbsp; हार्ट का बादशाह दोनों में है, इसलिए हमने इसे दो बार गिना।</p>
+<p><b>चरण 2</b> &nbsp; इस पत्ते को एक बार ही गिनना है। कुल पत्ते = 4 + 13 - 1 = 16।</p>
+<p><b>चरण 3</b> &nbsp; हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>16</span><span>52</span></span> = <span class="frac"><span>4</span><span>13</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>4</span><span>13</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲਾਂ 4 ਬਾਦਸ਼ਾਹ ਅਤੇ ਪਾਨ ਦੇ 13 ਪੱਤੇ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਪਾਨ ਦਾ ਬਾਦਸ਼ਾਹ ਦੋਵਾਂ ਵਿੱਚ ਹੈ, ਇਸ ਲਈ ਅਸੀਂ ਇਸ ਨੂੰ ਦੋ ਵਾਰ ਗਿਣਿਆ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਇਸ ਪੱਤੇ ਨੂੰ ਇੱਕ ਵਾਰ ਹੀ ਗਿਣਨਾ ਹੈ। ਕੁੱਲ ਪੱਤੇ = 4 + 13 - 1 = 16।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>16</span><span>52</span></span> = <span class="frac"><span>4</span><span>13</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>4</span><span>13</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q314"><a href="#top">Back to top ↑</a>QL-314 · Leave out one suit</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability of drawing not a club?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक मानक ताश की गड्डी से एक पत्ता यादृच्छिक रूप से निकाला जाता है। क्लब का न होने वाला पत्ता निकलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕਲੱਬ ਦਾ ਨਾ ਹੋਣ ਵਾਲਾ ਪੱਤਾ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>B</b>1</span><span class="opt"><b>C</b><span class="frac"><span>3</span><span>4</span></span></span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>4</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use the standard 52-card deck counts, and count any card belonging to two required groups only once.</p>
+<p><b>Step 1</b> &nbsp; A deck has 13 clubs, so cards that are not clubs = 52 - 13 = 39.</p>
+<p><b>Step 2</b> &nbsp; The probability is <span class="frac"><span>39</span><span>52</span></span> = <span class="frac"><span>3</span><span>4</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>3</span><span>4</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; 52 पत्तों की मानक ताश-गड्डी की ज्ञात संख्याओं का उपयोग करें और दोनों आवश्यक समूहों में आने वाले पत्ते को केवल एक बार गिनें।</p>
+<p><b>चरण 1</b> &nbsp; एक ताश की गड्डी में 13 क्लब होते हैं। इसलिए क्लब न होने वाले पत्तों की संख्या = 52 - 13 = 39।</p>
+<p><b>चरण 2</b> &nbsp; प्रायिकता <span class="frac"><span>39</span><span>52</span></span> = <span class="frac"><span>3</span><span>4</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>3</span><span>4</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; 52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼-ਗੱਡੀ ਦੀਆਂ ਜਾਣੀਆਂ ਗਿਣਤੀਆਂ ਵਰਤੋ ਅਤੇ ਦੋਵੇਂ ਲੋੜੀਂਦੇ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਪੱਤੇ ਨੂੰ ਕੇਵਲ ਇੱਕ ਵਾਰ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਤਾਸ਼ ਦੀ ਇੱਕ ਗੱਡੀ ਵਿੱਚ 13 ਕਲੱਬ ਹੁੰਦੇ ਹਨ। ਇਸ ਲਈ ਕਲੱਬ ਨਾ ਹੋਣ ਵਾਲੇ ਪੱਤਿਆਂ ਦੀ ਗਿਣਤੀ = 52 - 13 = 39।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਸੰਭਾਵਨਾ <span class="frac"><span>39</span><span>52</span></span> = <span class="frac"><span>3</span><span>4</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>4</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is not a club?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह क्लब का न हो?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਚਿੜੀ ਦਾ ਨਾ ਹੋਵੇ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>19</span><span>26</span></span></span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>C</b><span class="frac"><span>3</span><span>4</span></span></span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>4</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The deck has 4 suits. Each suit has the same number of cards.</p>
+<p><b>Step 1</b> &nbsp; Each suit has 52 ÷ 4 = 13 cards.</p>
+<p><b>Step 2</b> &nbsp; Leave out all the clubs. That leaves 52 - 13 = 39 cards.</p>
+<p><b>Step 3</b> &nbsp; Each card is equally likely, so the probability is <span class="frac"><span>39</span><span>52</span></span> = <span class="frac"><span>3</span><span>4</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>3</span><span>4</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; ताश की गड्डी में 4 निशान हैं — स्पेड, क्लब, हार्ट और डायमंड। हर निशान के पत्तों की संख्या बराबर है।</p>
+<p><b>चरण 1</b> &nbsp; हर निशान के पत्ते = 52 ÷ 4 = 13।</p>
+<p><b>चरण 2</b> &nbsp; क्लब के सभी पत्ते हटा दें। बचे हुए पत्ते = 52 - 13 = 39।</p>
+<p><b>चरण 3</b> &nbsp; हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>39</span><span>52</span></span> = <span class="frac"><span>3</span><span>4</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>3</span><span>4</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਤਾਸ਼ ਦੇ ਪੱਤੇ 4 ਕਿਸਮਾਂ ਦੇ ਹੁੰਦੇ ਹਨ — ਹੁਕਮ, ਚਿੜੀ, ਪਾਨ ਅਤੇ ਇੱਟ। ਹਰ ਕਿਸਮ ਦੇ ਪੱਤਿਆਂ ਦੀ ਗਿਣਤੀ ਬਰਾਬਰ ਹੈ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਰ ਕਿਸਮ ਦੇ ਪੱਤੇ = 52 ÷ 4 = 13।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਚਿੜੀ ਦੇ ਸਾਰੇ ਪੱਤੇ ਹਟਾ ਦਿਓ। ਬਾਕੀ ਪੱਤੇ = 52 - 13 = 39।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>39</span><span>52</span></span> = <span class="frac"><span>3</span><span>4</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>4</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q315"><a href="#top">Back to top ↑</a>QL-315 · One specific card</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability of drawing the king of clubs?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक मानक ताश की गड्डी से एक पत्ता यादृच्छिक रूप से निकाला जाता है। क्लब का बादशाह निकलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕਲੱਬ ਦਾ ਬਾਦਸ਼ਾਹ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>17</span><span>52</span></span></span><span class="opt"><b>B</b><span class="frac"><span>51</span><span>52</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>52</span></span></span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>26</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use the standard 52-card deck counts, and count any card belonging to two required groups only once.</p>
+<p><b>Step 1</b> &nbsp; Only one card is both the king and a club: the king of clubs.</p>
+<p><b>Step 2</b> &nbsp; The probability is <span class="frac"><span>1</span><span>52</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>52</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; 52 पत्तों की मानक ताश-गड्डी की ज्ञात संख्याओं का उपयोग करें और दोनों आवश्यक समूहों में आने वाले पत्ते को केवल एक बार गिनें।</p>
+<p><b>चरण 1</b> &nbsp; केवल एक पत्ता है दोनों बादशाह और एक क्लब: बादशाह का क्लब।</p>
+<p><b>चरण 2</b> &nbsp; प्रायिकता <span class="frac"><span>1</span><span>52</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>52</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; 52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼-ਗੱਡੀ ਦੀਆਂ ਜਾਣੀਆਂ ਗਿਣਤੀਆਂ ਵਰਤੋ ਅਤੇ ਦੋਵੇਂ ਲੋੜੀਂਦੇ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਪੱਤੇ ਨੂੰ ਕੇਵਲ ਇੱਕ ਵਾਰ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਕੇਵਲ ਇੱਕ ਪੱਤਾ ਹੈ ਦੋਵੇਂ ਬਾਦਸ਼ਾਹ ਅਤੇ ਇੱਕ ਕਲੱਬ: ਬਾਦਸ਼ਾਹ ਦਾ ਕਲੱਬ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>52</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>52</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is the king of hearts?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह हार्ट का बादशाह हो?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਪਾਨ ਦਾ ਬਾਦਸ਼ਾਹ ਹੋਵੇ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>13</span></span></span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>4</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>52</span></span></span><span class="opt"><b>D</b><span class="frac"><span>4</span><span>13</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; There are 4 kings, one in each suit.</p>
+<p><b>Step 1</b> &nbsp; Only 1 of them is a heart. It is the king of hearts.</p>
+<p><b>Step 2</b> &nbsp; Each card is equally likely, so the probability is <span class="frac"><span>1</span><span>52</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>52</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; हर निशान का एक बादशाह है। कुल बादशाह = 4।</p>
+<p><b>चरण 1</b> &nbsp; इनमें से सिर्फ 1 पत्ता हार्ट का है। वह है हार्ट का बादशाह।</p>
+<p><b>चरण 2</b> &nbsp; हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>1</span><span>52</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>52</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਹਰ ਕਿਸਮ ਦਾ ਇੱਕ ਬਾਦਸ਼ਾਹ ਹੈ। ਕੁੱਲ ਬਾਦਸ਼ਾਹ = 4।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਸਿਰਫ਼ 1 ਪੱਤਾ ਪਾਨ ਦਾ ਹੈ। ਉਹ ਹੈ ਪਾਨ ਦਾ ਬਾਦਸ਼ਾਹ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>1</span><span>52</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>52</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q316"><a href="#top">Back to top ↑</a>QL-316 · Find the number of cards in one suit</h2>
+<p>Changed task · Pending editorial review</p>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>In a standard deck, the probability of drawing a king is <span class="frac"><span>1</span><span>13</span></span>. How many cards satisfy this condition?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की मानक ताश की गड्डी में बादशाह निकलने की प्रायिकता <span class="frac"><span>1</span><span>13</span></span> है। इस शर्त को पूरा करने वाले कितने पत्ते हैं?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚ ਬਾਦਸ਼ਾਹ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>13</span></span> ਹੈ। ਇਸ ਸ਼ਰਤ ਨੂੰ ਪੂਰਾ ਕਰਨ ਵਾਲੇ ਕਿੰਨੇ ਪੱਤੇ ਹਨ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b>3</span><span class="opt"><b>B</b>4</span><span class="opt"><b>C</b>5</span><span class="opt"><b>D</b>6</span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use P(E) = favourable cases ÷ total cases and rearrange the relation to find the missing count.</p>
+<p><b>Step 1</b> &nbsp; The required cards form <span class="frac"><span>1</span><span>13</span></span> of the 52-card deck.</p>
+<p><b>Step 2</b> &nbsp; Required cards = 52 × <span class="frac"><span>1</span><span>13</span></span> = 4.</p>
+<p><b>Answer</b> &nbsp; The required number is 4.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; P(E) = अनुकूल स्थितियाँ ÷ कुल स्थितियाँ लिखें और अज्ञात संख्या ज्ञात करने के लिए संबंध को पुनर्व्यवस्थित करें।</p>
+<p><b>चरण 1</b> &nbsp; आवश्यक पत्ते बनाएँ <span class="frac"><span>1</span><span>13</span></span> में से 52-ताश की गड्डी।</p>
+<p><b>चरण 2</b> &nbsp; आवश्यक पत्ते = 52 × <span class="frac"><span>1</span><span>13</span></span> = 4।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक संख्या 4 है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; P(E) = ਅਨੁਕੂਲ ਮਾਮਲੇ ÷ ਕੁੱਲ ਮਾਮਲੇ ਲਿਖੋ ਅਤੇ ਅਣਜਾਣ ਗਿਣਤੀ ਕੱਢਣ ਲਈ ਸੰਬੰਧ ਨੂੰ ਦੁਬਾਰਾ ਲਿਖੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਲੋੜੀਂਦਾ ਪੱਤੇ ਬਣਾਓ <span class="frac"><span>1</span><span>13</span></span> ਵਿੱਚੋਂ 52-ਤਾਸ਼ ਦੀ ਗੱਡੀ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਲੋੜੀਂਦਾ ਪੱਤੇ = 52 × <span class="frac"><span>1</span><span>13</span></span> = 4।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਗਿਣਤੀ 4 ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>A card is drawn at random from a standard deck of 52 cards. The probability of drawing a diamond is <span class="frac"><span>1</span><span>4</span></span>. How many diamonds are in the deck?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की गड्डी से बिना देखे एक पत्ता निकाला जाता है। डायमंड का पत्ता निकलने की प्रायिकता <span class="frac"><span>1</span><span>4</span></span> है। गड्डी में कितने डायमंड के पत्ते हैं?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਬਿਨਾਂ ਦੇਖੇ ਇੱਕ ਪੱਤਾ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਇੱਟ ਦਾ ਪੱਤਾ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>4</span></span> ਹੈ। ਗੁੱਟੀ ਵਿੱਚ ਕਿੰਨੇ ਇੱਟ ਦੇ ਪੱਤੇ ਹਨ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b>12</span><span class="opt"><b>B</b>13</span><span class="opt"><b>C</b>4</span><span class="opt"><b>D</b>26</span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Split the deck into 4 equal groups.</p>
+<p><b>Step 1</b> &nbsp; Cards in each group = 52 ÷ 4 = 13.</p>
+<p><b>Step 2</b> &nbsp; The fraction <span class="frac"><span>1</span><span>4</span></span> means we need one group. So there are 13 diamonds in the deck.</p>
+<p><b>Answer</b> &nbsp; The required number is 13.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; गड्डी को 4 बराबर हिस्सों में बाँटें।</p>
+<p><b>चरण 1</b> &nbsp; हर हिस्से में पत्ते = 52 ÷ 4 = 13।</p>
+<p><b>चरण 2</b> &nbsp; <span class="frac"><span>1</span><span>4</span></span> का मतलब है एक हिस्सा। इसलिए गड्डी में 13 डायमंड के पत्ते हैं।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक संख्या 13 है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਗੁੱਟੀ ਨੂੰ 4 ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਰ ਹਿੱਸੇ ਵਿੱਚ ਪੱਤੇ = 52 ÷ 4 = 13।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; <span class="frac"><span>1</span><span>4</span></span> ਦਾ ਮਤਲਬ ਹੈ ਇੱਕ ਹਿੱਸਾ। ਇਸ ਲਈ ਗੁੱਟੀ ਵਿੱਚ 13 ਇੱਟ ਦੇ ਪੱਤੇ ਹਨ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਗਿਣਤੀ 13 ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q317"><a href="#top">Back to top ↑</a>QL-317 · Number cards of one rank</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability of drawing a queen?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक मानक ताश की गड्डी से एक पत्ता यादृच्छिक रूप से निकाला जाता है। बेगम निकलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਬੇਗਮ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b>0</span><span class="opt"><b>B</b><span class="frac"><span>12</span><span>13</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>13</span></span></span><span class="opt"><b>D</b><span class="frac"><span>2</span><span>13</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use the standard 52-card deck counts, and count any card belonging to two required groups only once.</p>
+<p><b>Step 1</b> &nbsp; There are 4 queens, one in each suit.</p>
+<p><b>Step 2</b> &nbsp; The probability is <span class="frac"><span>4</span><span>52</span></span> = <span class="frac"><span>1</span><span>13</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>13</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; 52 पत्तों की मानक ताश-गड्डी की ज्ञात संख्याओं का उपयोग करें और दोनों आवश्यक समूहों में आने वाले पत्ते को केवल एक बार गिनें।</p>
+<p><b>चरण 1</b> &nbsp; हैं 4 बेगम, एक में प्रत्येक सूट।</p>
+<p><b>चरण 2</b> &nbsp; प्रायिकता <span class="frac"><span>4</span><span>52</span></span> = <span class="frac"><span>1</span><span>13</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>13</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; 52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼-ਗੱਡੀ ਦੀਆਂ ਜਾਣੀਆਂ ਗਿਣਤੀਆਂ ਵਰਤੋ ਅਤੇ ਦੋਵੇਂ ਲੋੜੀਂਦੇ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਪੱਤੇ ਨੂੰ ਕੇਵਲ ਇੱਕ ਵਾਰ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਨ 4 ਬੇਗਮ, ਇੱਕ ਵਿੱਚ ਹਰ ਸੂਟ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਸੰਭਾਵਨਾ <span class="frac"><span>4</span><span>52</span></span> = <span class="frac"><span>1</span><span>13</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>13</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is a nine?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह नहला हो?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਨਹਿਲਾ ਹੋਵੇ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>3</span><span>13</span></span></span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>4</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>13</span></span></span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>52</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Look for a nine in each suit.</p>
+<p><b>Step 1</b> &nbsp; There are 4 nines, one in each suit.</p>
+<p><b>Step 2</b> &nbsp; Each card is equally likely, so the probability is <span class="frac"><span>4</span><span>52</span></span> = <span class="frac"><span>1</span><span>13</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>13</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; स्पेड, क्लब, हार्ट और डायमंड के पत्तों में नहला गिनें।</p>
+<p><b>चरण 1</b> &nbsp; हर निशान का एक नहला है। कुल नहले = 4।</p>
+<p><b>चरण 2</b> &nbsp; हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>4</span><span>52</span></span> = <span class="frac"><span>1</span><span>13</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>13</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਹੁਕਮ, ਚਿੜੀ, ਪਾਨ ਅਤੇ ਇੱਟ ਦੇ ਪੱਤਿਆਂ ਵਿੱਚੋਂ ਨਹਿਲਾ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਰ ਕਿਸਮ ਦਾ ਇੱਕ ਨਹਿਲਾ ਹੈ। ਕੁੱਲ ਨਹਿਲੇ = 4।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>4</span><span>52</span></span> = <span class="frac"><span>1</span><span>13</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>13</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q318"><a href="#top">Back to top ↑</a>QL-318 · One suit</h2>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability of drawing a spade?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक मानक ताश की गड्डी से एक पत्ता यादृच्छिक रूप से निकाला जाता है। स्पेड का पत्ता निकलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਸਪੇਡ ਦਾ ਪੱਤਾ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>B</b>0</span><span class="opt"><b>C</b><span class="frac"><span>3</span><span>4</span></span></span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>4</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use the standard 52-card deck counts, and count any card belonging to two required groups only once.</p>
+<p><b>Step 1</b> &nbsp; There are 13 spades in a standard deck.</p>
+<p><b>Step 2</b> &nbsp; The probability is <span class="frac"><span>13</span><span>52</span></span> = <span class="frac"><span>1</span><span>4</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>4</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; 52 पत्तों की मानक ताश-गड्डी की ज्ञात संख्याओं का उपयोग करें और दोनों आवश्यक समूहों में आने वाले पत्ते को केवल एक बार गिनें।</p>
+<p><b>चरण 1</b> &nbsp; हैं 13 स्पेड में एक मानक ताश की गड्डी।</p>
+<p><b>चरण 2</b> &nbsp; प्रायिकता <span class="frac"><span>13</span><span>52</span></span> = <span class="frac"><span>1</span><span>4</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>4</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; 52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼-ਗੱਡੀ ਦੀਆਂ ਜਾਣੀਆਂ ਗਿਣਤੀਆਂ ਵਰਤੋ ਅਤੇ ਦੋਵੇਂ ਲੋੜੀਂਦੇ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਪੱਤੇ ਨੂੰ ਕੇਵਲ ਇੱਕ ਵਾਰ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਨ 13 ਸਪੇਡ ਵਿੱਚ ਇੱਕ ਮਿਆਰੀ ਤਾਸ਼ ਦੀ ਗੱਡੀ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਸੰਭਾਵਨਾ <span class="frac"><span>13</span><span>52</span></span> = <span class="frac"><span>1</span><span>4</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>4</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is a spade?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह स्पेड का हो?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਹੁਕਮ ਦਾ ਹੋਵੇ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>B</b><span class="frac"><span>3</span><span>4</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>13</span></span></span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>4</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The deck has 4 suits. Each suit has the same number of cards.</p>
+<p><b>Step 1</b> &nbsp; Each suit has 52 ÷ 4 = 13 cards.</p>
+<p><b>Step 2</b> &nbsp; Each card is equally likely, so the probability is <span class="frac"><span>13</span><span>52</span></span> = <span class="frac"><span>1</span><span>4</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>4</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; ताश की गड्डी में 4 निशान हैं — स्पेड, क्लब, हार्ट और डायमंड। हर निशान के पत्तों की संख्या बराबर है।</p>
+<p><b>चरण 1</b> &nbsp; हर निशान के पत्ते = 52 ÷ 4 = 13।</p>
+<p><b>चरण 2</b> &nbsp; हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>13</span><span>52</span></span> = <span class="frac"><span>1</span><span>4</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>4</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਤਾਸ਼ ਦੇ ਪੱਤੇ 4 ਕਿਸਮਾਂ ਦੇ ਹੁੰਦੇ ਹਨ — ਹੁਕਮ, ਚਿੜੀ, ਪਾਨ ਅਤੇ ਇੱਟ। ਹਰ ਕਿਸਮ ਦੇ ਪੱਤਿਆਂ ਦੀ ਗਿਣਤੀ ਬਰਾਬਰ ਹੈ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਰ ਕਿਸਮ ਦੇ ਪੱਤੇ = 52 ÷ 4 = 13।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>13</span><span>52</span></span> = <span class="frac"><span>1</span><span>4</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>4</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q319"><a href="#top">Back to top ↑</a>QL-319 · Number cards of one colour</h2>
+<p>Changed task · Pending editorial review</p>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability of drawing a card whose colour is red?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक मानक ताश की गड्डी से एक पत्ता यादृच्छिक रूप से निकाला जाता है। ऐसा पत्ता जिसका रंग लाल हो निकलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਅਜਿਹਾ ਪੱਤਾ ਜਿਸ ਦਾ ਰੰਗ ਲਾਲ ਹੋਵੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>3</span></span></span><span class="opt"><b>B</b>0</span><span class="opt"><b>C</b>1</span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>2</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use the standard 52-card deck counts, and count any card belonging to two required groups only once.</p>
+<p><b>Step 1</b> &nbsp; The deck has 26 red cards.</p>
+<p><b>Step 2</b> &nbsp; The probability is <span class="frac"><span>26</span><span>52</span></span> = <span class="frac"><span>1</span><span>2</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>2</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; 52 पत्तों की मानक ताश-गड्डी की ज्ञात संख्याओं का उपयोग करें और दोनों आवश्यक समूहों में आने वाले पत्ते को केवल एक बार गिनें।</p>
+<p><b>चरण 1</b> &nbsp; ताश की गड्डी में 26 लाल पत्ते हैं।</p>
+<p><b>चरण 2</b> &nbsp; प्रायिकता <span class="frac"><span>26</span><span>52</span></span> = <span class="frac"><span>1</span><span>2</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>2</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; 52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼-ਗੱਡੀ ਦੀਆਂ ਜਾਣੀਆਂ ਗਿਣਤੀਆਂ ਵਰਤੋ ਅਤੇ ਦੋਵੇਂ ਲੋੜੀਂਦੇ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਪੱਤੇ ਨੂੰ ਕੇਵਲ ਇੱਕ ਵਾਰ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚ 26 ਲਾਲ ਪੱਤੇ ਹਨ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਸੰਭਾਵਨਾ <span class="frac"><span>26</span><span>52</span></span> = <span class="frac"><span>1</span><span>2</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>2</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is a red card numbered from 2 to 10?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह लाल रंग का हो और उस पर 2 से 10 तक की कोई संख्या हो?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਲਾਲ ਰੰਗ ਦਾ ਹੋਵੇ ਅਤੇ ਉਸ ਉੱਤੇ 2 ਤੋਂ 10 ਤੱਕ ਕੋਈ ਸੰਖਿਆ ਲਿਖੀ ਹੋਵੇ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>9</span><span>52</span></span></span><span class="opt"><b>B</b><span class="frac"><span>5</span><span>13</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>D</b><span class="frac"><span>9</span><span>26</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The 2 red suits are hearts and diamonds.</p>
+<p><b>Step 1</b> &nbsp; Count both 2 and 10. Each suit has 10 - 2 + 1 = 9 such cards.</p>
+<p><b>Step 2</b> &nbsp; Together the two suits give us 2 × 9 = 18 cards.</p>
+<p><b>Step 3</b> &nbsp; Each card is equally likely, so the probability is <span class="frac"><span>18</span><span>52</span></span> = <span class="frac"><span>9</span><span>26</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>9</span><span>26</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; ताश की गड्डी में लाल रंग के 2 निशान हैं — हार्ट और डायमंड।</p>
+<p><b>चरण 1</b> &nbsp; 2 और 10 दोनों गिनें। हर निशान के ऐसे पत्ते = 10 - 2 + 1 = 9।</p>
+<p><b>चरण 2</b> &nbsp; दोनों निशानों के ऐसे पत्ते = 2 × 9 = 18।</p>
+<p><b>चरण 3</b> &nbsp; हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>18</span><span>52</span></span> = <span class="frac"><span>9</span><span>26</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>9</span><span>26</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚ ਲਾਲ ਰੰਗ ਦੇ ਪੱਤੇ 2 ਕਿਸਮਾਂ ਦੇ ਹੁੰਦੇ ਹਨ — ਪਾਨ ਅਤੇ ਇੱਟ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; 2 ਅਤੇ 10 ਦੋਵੇਂ ਗਿਣੋ। ਹਰ ਕਿਸਮ ਦੇ ਅਜਿਹੇ ਪੱਤੇ = 10 - 2 + 1 = 9।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਦੋਵਾਂ ਕਿਸਮਾਂ ਦੇ ਅਜਿਹੇ ਪੱਤੇ = 2 × 9 = 18।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>18</span><span>52</span></span> = <span class="frac"><span>9</span><span>26</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>9</span><span>26</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q320"><a href="#top">Back to top ↑</a>QL-320 · Leave out one suit and one rank</h2>
+<p>Changed task · Pending editorial review</p>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability of drawing one of the 12 face cards?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक मानक ताश की गड्डी से एक पत्ता यादृच्छिक रूप से निकाला जाता है। 12 फेस कार्डों में से कोई एक निकलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। 12 ਫੇਸ ਕਾਰਡਾਂ ਵਿੱਚੋਂ ਕੋਈ ਇੱਕ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>10</span><span>13</span></span></span><span class="opt"><b>B</b><span class="frac"><span>3</span><span>13</span></span></span><span class="opt"><b>C</b><span class="frac"><span>4</span><span>13</span></span></span><span class="opt"><b>D</b><span class="frac"><span>2</span><span>13</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use the standard 52-card deck counts, and count any card belonging to two required groups only once.</p>
+<p><b>Step 1</b> &nbsp; Each suit has a jack, queen and king, so there are 3 × 4 = 12 face cards.</p>
+<p><b>Step 2</b> &nbsp; The probability is <span class="frac"><span>12</span><span>52</span></span> = <span class="frac"><span>3</span><span>13</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>3</span><span>13</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; 52 पत्तों की मानक ताश-गड्डी की ज्ञात संख्याओं का उपयोग करें और दोनों आवश्यक समूहों में आने वाले पत्ते को केवल एक बार गिनें।</p>
+<p><b>चरण 1</b> &nbsp; हर सूट में एक गुलाम, एक बेगम और एक बादशाह होता है; इसलिए फेस कार्डों की कुल संख्या 3 × 4 = 12 है।</p>
+<p><b>चरण 2</b> &nbsp; प्रायिकता <span class="frac"><span>12</span><span>52</span></span> = <span class="frac"><span>3</span><span>13</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>3</span><span>13</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; 52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼-ਗੱਡੀ ਦੀਆਂ ਜਾਣੀਆਂ ਗਿਣਤੀਆਂ ਵਰਤੋ ਅਤੇ ਦੋਵੇਂ ਲੋੜੀਂਦੇ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਪੱਤੇ ਨੂੰ ਕੇਵਲ ਇੱਕ ਵਾਰ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਰ ਸੂਟ ਵਿੱਚ ਇੱਕ ਗੁਲਾਮ, ਇੱਕ ਬੇਗਮ ਅਤੇ ਇੱਕ ਬਾਦਸ਼ਾਹ ਹੁੰਦਾ ਹੈ; ਇਸ ਲਈ ਫੇਸ ਕਾਰਡਾਂ ਦੀ ਕੁੱਲ ਗਿਣਤੀ 3 × 4 = 12 ਹੈ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਸੰਭਾਵਨਾ <span class="frac"><span>12</span><span>52</span></span> = <span class="frac"><span>3</span><span>13</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>13</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; HARD &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is a face card but neither a king nor a spade?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह चित्र वाला पत्ता हो, लेकिन न तो बादशाह हो और न ही स्पेड का हो?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਤਸਵੀਰ ਵਾਲਾ ਪੱਤਾ ਹੋਵੇ ਪਰ ਨਾ ਤਾਂ ਬਾਦਸ਼ਾਹ ਹੋਵੇ ਤੇ ਨਾ ਹੀ ਹੁਕਮ ਦਾ ਹੋਵੇ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>2</span><span>13</span></span></span><span class="opt"><b>B</b><span class="frac"><span>3</span><span>26</span></span></span><span class="opt"><b>C</b><span class="frac"><span>9</span><span>52</span></span></span><span class="opt"><b>D</b><span class="frac"><span>5</span><span>52</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Leave out all the spades first. We can then count the face cards in each of the other suits.</p>
+<p><b>Step 1</b> &nbsp; That leaves 4 - 1 = 3 suits.</p>
+<p><b>Step 2</b> &nbsp; Each has a jack, a queen and a king. Leave out the king to get 3 - 1 = 2 face cards per suit.</p>
+<p><b>Step 3</b> &nbsp; In all we have 3 × 2 = 6 cards.</p>
+<p><b>Step 4</b> &nbsp; Each card is equally likely, so the probability is <span class="frac"><span>6</span><span>52</span></span> = <span class="frac"><span>3</span><span>26</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>3</span><span>26</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहले स्पेड के सभी पत्ते हटा दें। अब बाकी निशानों के पत्तों में से चित्र वाले पत्ते गिनें।</p>
+<p><b>चरण 1</b> &nbsp; बाकी निशान = 4 - 1 = 3।</p>
+<p><b>चरण 2</b> &nbsp; हर निशान के पत्तों में गुलाम, बेगम और बादशाह हैं। बादशाह हटाने पर बचे चित्र वाले पत्ते = 3 - 1 = 2।</p>
+<p><b>चरण 3</b> &nbsp; कुल पत्ते = 3 × 2 = 6।</p>
+<p><b>चरण 4</b> &nbsp; हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>6</span><span>52</span></span> = <span class="frac"><span>3</span><span>26</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>3</span><span>26</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲਾਂ ਹੁਕਮ ਦੇ ਸਾਰੇ ਪੱਤੇ ਹਟਾ ਦਿਓ। ਹੁਣ ਬਾਕੀ ਕਿਸਮਾਂ ਦੇ ਪੱਤਿਆਂ ਵਿੱਚੋਂ ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਬਾਕੀ ਕਿਸਮਾਂ = 4 - 1 = 3।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਹਰ ਕਿਸਮ ਦੇ ਪੱਤਿਆਂ ਵਿੱਚ ਗੁਲਾਮ, ਬੇਗਮ ਅਤੇ ਬਾਦਸ਼ਾਹ ਹਨ। ਬਾਦਸ਼ਾਹ ਹਟਾਉਣ ਮਗਰੋਂ ਬਚੇ ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ = 3 - 1 = 2।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਕੁੱਲ ਪੱਤੇ = 3 × 2 = 6।</p>
+<p><b>ਕਦਮ 4</b> &nbsp; ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>6</span><span>52</span></span> = <span class="frac"><span>3</span><span>26</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>26</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q321"><a href="#top">Back to top ↑</a>QL-321 · Leave out the shared card</h2>
+<p>Changed task · Pending editorial review</p>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability of drawing a queen or a spade?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक मानक ताश की गड्डी से एक पत्ता यादृच्छिक रूप से निकाला जाता है। बेगम या स्पेड का पत्ता निकलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਬੇਗਮ ਜਾਂ ਸਪੇਡ ਦਾ ਪੱਤਾ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>5</span><span>13</span></span></span><span class="opt"><b>B</b><span class="frac"><span>4</span><span>13</span></span></span><span class="opt"><b>C</b><span class="frac"><span>9</span><span>13</span></span></span><span class="opt"><b>D</b><span class="frac"><span>3</span><span>13</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use the standard 52-card deck counts, and count any card belonging to two required groups only once.</p>
+<p><b>Step 1</b> &nbsp; There are 4 queens and 13 spades. The queen of spades is counted twice, so subtract 1.</p>
+<p><b>Step 2</b> &nbsp; Required cards = 4 + 13 - 1 = 16. So the probability is <span class="frac"><span>16</span><span>52</span></span> = <span class="frac"><span>4</span><span>13</span></span>.</p>
+<p><b>Key point</b> &nbsp; The card common to the rank and suit groups must be subtracted once after the two counts are added.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>4</span><span>13</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; 52 पत्तों की मानक ताश-गड्डी की ज्ञात संख्याओं का उपयोग करें और दोनों आवश्यक समूहों में आने वाले पत्ते को केवल एक बार गिनें।</p>
+<p><b>चरण 1</b> &nbsp; हैं 4 बेगम और 13 स्पेड। बेगम का स्पेड है गिना गया दो बार, इसलिए घटाएँ 1।</p>
+<p><b>चरण 2</b> &nbsp; आवश्यक पत्ते = 4 + 13 - 1 = 16। इसलिए प्रायिकता है <span class="frac"><span>16</span><span>52</span></span> = <span class="frac"><span>4</span><span>13</span></span>।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; रैंक और सूट दोनों समूहों में आने वाले साझा पत्ते को दोनों संख्याएँ जोड़ने के बाद एक बार घटाना होगा।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>4</span><span>13</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; 52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼-ਗੱਡੀ ਦੀਆਂ ਜਾਣੀਆਂ ਗਿਣਤੀਆਂ ਵਰਤੋ ਅਤੇ ਦੋਵੇਂ ਲੋੜੀਂਦੇ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਪੱਤੇ ਨੂੰ ਕੇਵਲ ਇੱਕ ਵਾਰ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਨ 4 ਬੇਗਮ ਅਤੇ 13 ਸਪੇਡ। ਬੇਗਮ ਦਾ ਸਪੇਡ ਹੈ ਗਿਣਿਆ ਦੋ ਵਾਰ, ਇਸ ਲਈ ਘਟਾਓ 1।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਲੋੜੀਂਦਾ ਪੱਤੇ = 4 + 13 - 1 = 16। ਇਸ ਲਈ ਸੰਭਾਵਨਾ ਹੈ <span class="frac"><span>16</span><span>52</span></span> = <span class="frac"><span>4</span><span>13</span></span>।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਰੈਂਕ ਅਤੇ ਸੂਟ ਦੋਵੇਂ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਸਾਂਝੇ ਪੱਤੇ ਨੂੰ ਦੋਵੇਂ ਗਿਣਤੀਆਂ ਜੋੜਨ ਤੋਂ ਬਾਅਦ ਇੱਕ ਵਾਰ ਘਟਾਉਣਾ ਪਵੇਗਾ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>4</span><span>13</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; HARD &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is a queen or a diamond, but not both?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह बेगम हो या डायमंड का हो, लेकिन दोनों नहीं?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਬੇਗਮ ਹੋਵੇ ਜਾਂ ਇੱਟ ਦਾ ਹੋਵੇ, ਪਰ ਦੋਵੇਂ ਨਹੀਂ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>17</span><span>52</span></span></span><span class="opt"><b>B</b><span class="frac"><span>15</span><span>52</span></span></span><span class="opt"><b>C</b><span class="frac"><span>4</span><span>13</span></span></span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>52</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Count the 4 queens and the 13 diamonds.</p>
+<p><b>Step 1</b> &nbsp; The queen of diamonds is in both groups, so we counted it twice.</p>
+<p><b>Step 2</b> &nbsp; Leave out the queen of diamonds from both groups. This leaves 4 - 1 = 3 queens and 13 - 1 = 12 diamonds.</p>
+<p><b>Step 3</b> &nbsp; That leaves 3 + 12 = 15 cards.</p>
+<p><b>Step 4</b> &nbsp; Each card is equally likely, so the probability is <span class="frac"><span>15</span><span>52</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>15</span><span>52</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहले 4 बेगमें और डायमंड के 13 पत्ते गिनें।</p>
+<p><b>चरण 1</b> &nbsp; डायमंड की बेगम दोनों में है, इसलिए हमने इसे दो बार गिना।</p>
+<p><b>चरण 2</b> &nbsp; दोनों जगह से डायमंड की बेगम हटाएँ। अब 4 - 1 = 3 बेगमें और डायमंड के 13 - 1 = 12 पत्ते बचे।</p>
+<p><b>चरण 3</b> &nbsp; बचे हुए पत्ते = 3 + 12 = 15।</p>
+<p><b>चरण 4</b> &nbsp; हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>15</span><span>52</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>15</span><span>52</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲਾਂ 4 ਬੇਗਮਾਂ ਅਤੇ ਇੱਟ ਦੇ 13 ਪੱਤੇ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਇੱਟ ਦੀ ਬੇਗਮ ਦੋਵਾਂ ਵਿੱਚ ਹੈ, ਇਸ ਲਈ ਅਸੀਂ ਇਸ ਨੂੰ ਦੋ ਵਾਰ ਗਿਣਿਆ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਦੋਵਾਂ ਥਾਵਾਂ ਤੋਂ ਇੱਟ ਦੀ ਬੇਗਮ ਹਟਾਓ। ਹੁਣ 4 - 1 = 3 ਬੇਗਮਾਂ ਅਤੇ ਇੱਟ ਦੇ 13 - 1 = 12 ਪੱਤੇ ਬਚੇ।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਬਾਕੀ ਪੱਤੇ = 3 + 12 = 15।</p>
+<p><b>ਕਦਮ 4</b> &nbsp; ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>15</span><span>52</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>15</span><span>52</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q322"><a href="#top">Back to top ↑</a>QL-322 · Neither group</h2>
+<p>Changed task · Pending editorial review</p>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability of drawing not a spade?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक मानक ताश की गड्डी से एक पत्ता यादृच्छिक रूप से निकाला जाता है। स्पेड का न होने वाला पत्ता निकलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਸਪੇਡ ਦਾ ਨਾ ਹੋਣ ਵਾਲਾ ਪੱਤਾ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b>1</span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>4</span></span></span><span class="opt"><b>C</b><span class="frac"><span>3</span><span>4</span></span></span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>2</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use the standard 52-card deck counts, and count any card belonging to two required groups only once.</p>
+<p><b>Step 1</b> &nbsp; A deck has 13 spades, so cards that are not spades = 52 - 13 = 39.</p>
+<p><b>Step 2</b> &nbsp; The probability is <span class="frac"><span>39</span><span>52</span></span> = <span class="frac"><span>3</span><span>4</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>3</span><span>4</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; 52 पत्तों की मानक ताश-गड्डी की ज्ञात संख्याओं का उपयोग करें और दोनों आवश्यक समूहों में आने वाले पत्ते को केवल एक बार गिनें।</p>
+<p><b>चरण 1</b> &nbsp; एक ताश की गड्डी में 13 स्पेड होते हैं। इसलिए स्पेड न होने वाले पत्तों की संख्या = 52 - 13 = 39।</p>
+<p><b>चरण 2</b> &nbsp; प्रायिकता <span class="frac"><span>39</span><span>52</span></span> = <span class="frac"><span>3</span><span>4</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>3</span><span>4</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; 52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼-ਗੱਡੀ ਦੀਆਂ ਜਾਣੀਆਂ ਗਿਣਤੀਆਂ ਵਰਤੋ ਅਤੇ ਦੋਵੇਂ ਲੋੜੀਂਦੇ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਪੱਤੇ ਨੂੰ ਕੇਵਲ ਇੱਕ ਵਾਰ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਤਾਸ਼ ਦੀ ਇੱਕ ਗੱਡੀ ਵਿੱਚ 13 ਸਪੇਡ ਹੁੰਦੇ ਹਨ। ਇਸ ਲਈ ਸਪੇਡ ਨਾ ਹੋਣ ਵਾਲੇ ਪੱਤਿਆਂ ਦੀ ਗਿਣਤੀ = 52 - 13 = 39।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਸੰਭਾਵਨਾ <span class="frac"><span>39</span><span>52</span></span> = <span class="frac"><span>3</span><span>4</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>4</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; HARD &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is neither a queen nor a heart?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह न तो बेगम हो और न ही हार्ट का हो?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਨਾ ਤਾਂ ਬੇਗਮ ਹੋਵੇ ਤੇ ਨਾ ਹੀ ਪਾਨ ਦਾ ਹੋਵੇ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>3</span><span>4</span></span></span><span class="opt"><b>B</b><span class="frac"><span>35</span><span>52</span></span></span><span class="opt"><b>C</b><span class="frac"><span>9</span><span>13</span></span></span><span class="opt"><b>D</b><span class="frac"><span>4</span><span>13</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Count the 4 queens and the 13 hearts.</p>
+<p><b>Step 1</b> &nbsp; The queen of hearts is in both groups, so we counted it twice.</p>
+<p><b>Step 2</b> &nbsp; Count that card just once. That gives us 4 + 13 - 1 = 16 cards.</p>
+<p><b>Step 3</b> &nbsp; Now leave out all those cards. We have 52 - 16 = 36 cards left.</p>
+<p><b>Step 4</b> &nbsp; Each card is equally likely, so the probability is <span class="frac"><span>36</span><span>52</span></span> = <span class="frac"><span>9</span><span>13</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>9</span><span>13</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहले 4 बेगमें और हार्ट के 13 पत्ते गिनें।</p>
+<p><b>चरण 1</b> &nbsp; हार्ट की बेगम दोनों में है, इसलिए हमने इसे दो बार गिना।</p>
+<p><b>चरण 2</b> &nbsp; इस पत्ते को एक बार ही गिनना है। कुल पत्ते = 4 + 13 - 1 = 16।</p>
+<p><b>चरण 3</b> &nbsp; अब ये सभी पत्ते हटा दें। बचे हुए पत्ते = 52 - 16 = 36।</p>
+<p><b>चरण 4</b> &nbsp; हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>36</span><span>52</span></span> = <span class="frac"><span>9</span><span>13</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>9</span><span>13</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲਾਂ 4 ਬੇਗਮਾਂ ਅਤੇ ਪਾਨ ਦੇ 13 ਪੱਤੇ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਪਾਨ ਦੀ ਬੇਗਮ ਦੋਵਾਂ ਵਿੱਚ ਹੈ, ਇਸ ਲਈ ਅਸੀਂ ਇਸ ਨੂੰ ਦੋ ਵਾਰ ਗਿਣਿਆ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਇਸ ਪੱਤੇ ਨੂੰ ਇੱਕ ਵਾਰ ਹੀ ਗਿਣਨਾ ਹੈ। ਕੁੱਲ ਪੱਤੇ = 4 + 13 - 1 = 16।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਹੁਣ ਇਹ ਸਾਰੇ ਪੱਤੇ ਹਟਾ ਦਿਓ। ਬਾਕੀ ਪੱਤੇ = 52 - 16 = 36।</p>
+<p><b>ਕਦਮ 4</b> &nbsp; ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>36</span><span>52</span></span> = <span class="frac"><span>9</span><span>13</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>9</span><span>13</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q323"><a href="#top">Back to top ↑</a>QL-323 · One rank in one colour</h2>
+<p>Changed task · Pending editorial review</p>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability of drawing the queen of spades?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक मानक ताश की गड्डी से एक पत्ता यादृच्छिक रूप से निकाला जाता है। स्पेड का बेगम निकलने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਸਪੇਡ ਦਾ ਬੇਗਮ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>51</span><span>52</span></span></span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>52</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>26</span></span></span><span class="opt"><b>D</b><span class="frac"><span>17</span><span>52</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use the standard 52-card deck counts, and count any card belonging to two required groups only once.</p>
+<p><b>Step 1</b> &nbsp; Only one card is both the queen and a spade: the queen of spades.</p>
+<p><b>Step 2</b> &nbsp; The probability is <span class="frac"><span>1</span><span>52</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>52</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; 52 पत्तों की मानक ताश-गड्डी की ज्ञात संख्याओं का उपयोग करें और दोनों आवश्यक समूहों में आने वाले पत्ते को केवल एक बार गिनें।</p>
+<p><b>चरण 1</b> &nbsp; केवल एक पत्ता है दोनों बेगम और एक स्पेड: बेगम का स्पेड।</p>
+<p><b>चरण 2</b> &nbsp; प्रायिकता <span class="frac"><span>1</span><span>52</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>52</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; 52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼-ਗੱਡੀ ਦੀਆਂ ਜਾਣੀਆਂ ਗਿਣਤੀਆਂ ਵਰਤੋ ਅਤੇ ਦੋਵੇਂ ਲੋੜੀਂਦੇ ਸਮੂਹਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਪੱਤੇ ਨੂੰ ਕੇਵਲ ਇੱਕ ਵਾਰ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਕੇਵਲ ਇੱਕ ਪੱਤਾ ਹੈ ਦੋਵੇਂ ਬੇਗਮ ਅਤੇ ਇੱਕ ਸਪੇਡ: ਬੇਗਮ ਦਾ ਸਪੇਡ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>52</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>52</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is a red ace?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह लाल रंग का इक्का हो?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਲਾਲ ਰੰਗ ਦਾ ਯੱਕਾ ਹੋਵੇ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>52</span></span></span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>26</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>13</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The 2 red suits are hearts and diamonds.</p>
+<p><b>Step 1</b> &nbsp; There are 4 aces, one in each suit.</p>
+<p><b>Step 2</b> &nbsp; We need only the aces in those two suits. Each has one, so we have 1 + 1 = 2 cards.</p>
+<p><b>Step 3</b> &nbsp; Each card is equally likely, so the probability is <span class="frac"><span>2</span><span>52</span></span> = <span class="frac"><span>1</span><span>26</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>26</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; ताश की गड्डी में लाल रंग के 2 निशान हैं — हार्ट और डायमंड।</p>
+<p><b>चरण 1</b> &nbsp; हर निशान का एक इक्का है। कुल इक्के = 4।</p>
+<p><b>चरण 2</b> &nbsp; हमें सिर्फ इन दोनों निशानों के इक्के चाहिए। दोनों में एक-एक है, इसलिए कुल पत्ते = 1 + 1 = 2।</p>
+<p><b>चरण 3</b> &nbsp; हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>2</span><span>52</span></span> = <span class="frac"><span>1</span><span>26</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>26</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚ ਲਾਲ ਰੰਗ ਦੇ ਪੱਤੇ 2 ਕਿਸਮਾਂ ਦੇ ਹੁੰਦੇ ਹਨ — ਪਾਨ ਅਤੇ ਇੱਟ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਰ ਕਿਸਮ ਦਾ ਇੱਕ ਯੱਕਾ ਹੈ। ਕੁੱਲ ਯੱਕੇ = 4।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਸਾਨੂੰ ਸਿਰਫ਼ ਇਨ੍ਹਾਂ ਦੋਵਾਂ ਕਿਸਮਾਂ ਦੇ ਯੱਕੇ ਚਾਹੀਦੇ ਹਨ। ਦੋਵਾਂ ਵਿੱਚ ਇੱਕ-ਇੱਕ ਹੈ, ਇਸ ਲਈ ਕੁੱਲ ਪੱਤੇ = 1 + 1 = 2।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>2</span><span>52</span></span> = <span class="frac"><span>1</span><span>26</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>26</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q324"><a href="#top">Back to top ↑</a>QL-324 · Find the number of face cards</h2>
+<p>Changed task · Pending editorial review</p>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>In a standard deck, the probability of drawing a queen is <span class="frac"><span>1</span><span>13</span></span>. How many cards satisfy this condition?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की मानक ताश की गड्डी में बेगम निकलने की प्रायिकता <span class="frac"><span>1</span><span>13</span></span> है। इस शर्त को पूरा करने वाले कितने पत्ते हैं?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚ ਬੇਗਮ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>13</span></span> ਹੈ। ਇਸ ਸ਼ਰਤ ਨੂੰ ਪੂਰਾ ਕਰਨ ਵਾਲੇ ਕਿੰਨੇ ਪੱਤੇ ਹਨ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b>6</span><span class="opt"><b>B</b>5</span><span class="opt"><b>C</b>3</span><span class="opt"><b>D</b>4</span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use P(E) = favourable cases ÷ total cases and rearrange the relation to find the missing count.</p>
+<p><b>Step 1</b> &nbsp; The required cards form <span class="frac"><span>1</span><span>13</span></span> of the 52-card deck.</p>
+<p><b>Step 2</b> &nbsp; Required cards = 52 × <span class="frac"><span>1</span><span>13</span></span> = 4.</p>
+<p><b>Answer</b> &nbsp; The required number is 4.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; P(E) = अनुकूल स्थितियाँ ÷ कुल स्थितियाँ लिखें और अज्ञात संख्या ज्ञात करने के लिए संबंध को पुनर्व्यवस्थित करें।</p>
+<p><b>चरण 1</b> &nbsp; आवश्यक पत्ते बनाएँ <span class="frac"><span>1</span><span>13</span></span> में से 52-ताश की गड्डी।</p>
+<p><b>चरण 2</b> &nbsp; आवश्यक पत्ते = 52 × <span class="frac"><span>1</span><span>13</span></span> = 4।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक संख्या 4 है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; P(E) = ਅਨੁਕੂਲ ਮਾਮਲੇ ÷ ਕੁੱਲ ਮਾਮਲੇ ਲਿਖੋ ਅਤੇ ਅਣਜਾਣ ਗਿਣਤੀ ਕੱਢਣ ਲਈ ਸੰਬੰਧ ਨੂੰ ਦੁਬਾਰਾ ਲਿਖੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਲੋੜੀਂਦਾ ਪੱਤੇ ਬਣਾਓ <span class="frac"><span>1</span><span>13</span></span> ਵਿੱਚੋਂ 52-ਤਾਸ਼ ਦੀ ਗੱਡੀ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਲੋੜੀਂਦਾ ਪੱਤੇ = 52 × <span class="frac"><span>1</span><span>13</span></span> = 4।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਗਿਣਤੀ 4 ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>A card is drawn at random from a standard deck of 52 cards. The probability of drawing a face card is <span class="frac"><span>3</span><span>13</span></span>. How many face cards are in the deck?</h3></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की गड्डी से बिना देखे एक पत्ता निकाला जाता है। चित्र वाला पत्ता निकलने की प्रायिकता <span class="frac"><span>3</span><span>13</span></span> है। गड्डी में कितने चित्र वाले पत्ते हैं?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਬਿਨਾਂ ਦੇਖੇ ਇੱਕ ਪੱਤਾ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਤਸਵੀਰ ਵਾਲਾ ਪੱਤਾ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>13</span></span> ਹੈ। ਗੁੱਟੀ ਵਿੱਚ ਕਿੰਨੇ ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ ਹਨ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b>13</span><span class="opt"><b>B</b>3</span><span class="opt"><b>C</b>4</span><span class="opt"><b>D</b>12</span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Split the deck into 13 equal groups.</p>
+<p><b>Step 1</b> &nbsp; Cards in each group = 52 ÷ 13 = 4.</p>
+<p><b>Step 2</b> &nbsp; The fraction <span class="frac"><span>3</span><span>13</span></span> means we need three of those groups. Each group has 4 cards, so the number of face cards is 3 × 4 = 12.</p>
+<p><b>Answer</b> &nbsp; The required number is 12.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; गड्डी को 13 बराबर हिस्सों में बाँटें।</p>
+<p><b>चरण 1</b> &nbsp; हर हिस्से में पत्ते = 52 ÷ 13 = 4।</p>
+<p><b>चरण 2</b> &nbsp; <span class="frac"><span>3</span><span>13</span></span> का मतलब है तीन हिस्से। हर हिस्से में 4 पत्ते हैं, इसलिए चित्र वाले पत्ते = 3 × 4 = 12।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक संख्या 12 है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਗੁੱਟੀ ਨੂੰ 13 ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਰ ਹਿੱਸੇ ਵਿੱਚ ਪੱਤੇ = 52 ÷ 13 = 4।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; <span class="frac"><span>3</span><span>13</span></span> ਦਾ ਮਤਲਬ ਹੈ ਤਿੰਨ ਹਿੱਸੇ। ਹਰ ਹਿੱਸੇ ਵਿੱਚ 4 ਪੱਤੇ ਹਨ, ਇਸ ਲਈ ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ = 3 × 4 = 12।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਗਿਣਤੀ 12 ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+</main><footer>All 1,440 generated answers matched independent deck enumeration. Automated checks covered English, Hindi and Punjabi. Native wording still needs human review. The wider package audit still flags 108 explanations below its minimum word counts and two weak distractors, unchanged from the baseline.</footer></html>

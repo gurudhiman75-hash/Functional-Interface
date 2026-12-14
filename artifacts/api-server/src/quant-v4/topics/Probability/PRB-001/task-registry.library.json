@@ -1268,6 +1268,156 @@
       "visualStrategyId": "COIN_OUTCOME_TREE"
     },
     {
+      "qlId": "PRB-QL-125",
+      "packageId": "PRB-001",
+      "cpId": "PRB-CP-002",
+      "taskKind": "COMPLEMENT",
+      "solveMode": "findDieThresholdHit",
+      "experimentKinds": [
+        "COMPOUND_EXPERIMENT"
+      ],
+      "eventStrategyId": "COMPLEMENT_EVENT",
+      "answerDimension": "PROBABILITY",
+      "answerSemantic": "COMPLEMENT_PROBABILITY",
+      "requiredVariables": [
+        "rolls",
+        "limit"
+      ],
+      "difficulty": "Medium",
+      "replacementPolicy": "NOT_APPLICABLE",
+      "orderPolicy": "ORDERED",
+      "explanationStrategyId": "FINITE_OUTCOMES",
+      "distractorStrategyIds": [
+        "FORGET_COMPLEMENT",
+        "PARTIAL_EVENT_COUNT"
+      ]
+    },
+    {
+      "qlId": "PRB-QL-126",
+      "packageId": "PRB-001",
+      "cpId": "PRB-CP-002",
+      "taskKind": "COMPLEMENT",
+      "solveMode": "findShadedSpinHit",
+      "experimentKinds": [
+        "COMPOUND_EXPERIMENT"
+      ],
+      "eventStrategyId": "COMPLEMENT_EVENT",
+      "answerDimension": "PROBABILITY",
+      "answerSemantic": "COMPLEMENT_PROBABILITY",
+      "requiredVariables": [
+        "size",
+        "marked"
+      ],
+      "difficulty": "Medium",
+      "replacementPolicy": "NOT_APPLICABLE",
+      "orderPolicy": "ORDERED",
+      "explanationStrategyId": "FINITE_OUTCOMES",
+      "distractorStrategyIds": [
+        "FORGET_COMPLEMENT",
+        "PARTIAL_EVENT_COUNT"
+      ]
+    },
+    {
+      "qlId": "PRB-QL-127",
+      "packageId": "PRB-001",
+      "cpId": "PRB-CP-002",
+      "taskKind": "COMPLEMENT",
+      "solveMode": "findPrizeInTwoDraws",
+      "experimentKinds": [
+        "COMPOUND_EXPERIMENT"
+      ],
+      "eventStrategyId": "COMPLEMENT_EVENT",
+      "answerDimension": "PROBABILITY",
+      "answerSemantic": "COMPLEMENT_PROBABILITY",
+      "requiredVariables": [
+        "size",
+        "marked"
+      ],
+      "difficulty": "Medium",
+      "replacementPolicy": "WITHOUT_REPLACEMENT",
+      "orderPolicy": "ORDERED",
+      "explanationStrategyId": "FINITE_OUTCOMES",
+      "distractorStrategyIds": [
+        "FORGET_COMPLEMENT",
+        "PARTIAL_EVENT_COUNT"
+      ]
+    },
+    {
+      "qlId": "PRB-QL-128",
+      "packageId": "PRB-001",
+      "cpId": "PRB-CP-002",
+      "taskKind": "COMPLEMENT",
+      "solveMode": "findNeitherMultiple",
+      "experimentKinds": [
+        "COMPOUND_EXPERIMENT"
+      ],
+      "eventStrategyId": "COMPLEMENT_EVENT",
+      "answerDimension": "PROBABILITY",
+      "answerSemantic": "COMPLEMENT_PROBABILITY",
+      "requiredVariables": [
+        "upper",
+        "a",
+        "b"
+      ],
+      "difficulty": "Hard",
+      "replacementPolicy": "NOT_APPLICABLE",
+      "orderPolicy": "UNORDERED",
+      "explanationStrategyId": "FINITE_OUTCOMES",
+      "distractorStrategyIds": [
+        "FORGET_COMPLEMENT",
+        "PARTIAL_EVENT_COUNT"
+      ]
+    },
+    {
+      "qlId": "PRB-QL-129",
+      "packageId": "PRB-001",
+      "cpId": "PRB-CP-002",
+      "taskKind": "COMPLEMENT",
+      "solveMode": "findSharedDay",
+      "experimentKinds": [
+        "COMPOUND_EXPERIMENT"
+      ],
+      "eventStrategyId": "COMPLEMENT_EVENT",
+      "answerDimension": "PROBABILITY",
+      "answerSemantic": "COMPLEMENT_PROBABILITY",
+      "requiredVariables": [
+        "size"
+      ],
+      "difficulty": "Hard",
+      "replacementPolicy": "NOT_APPLICABLE",
+      "orderPolicy": "ORDERED",
+      "explanationStrategyId": "FINITE_OUTCOMES",
+      "distractorStrategyIds": [
+        "FORGET_COMPLEMENT",
+        "PARTIAL_EVENT_COUNT"
+      ]
+    },
+    {
+      "qlId": "PRB-QL-130",
+      "packageId": "PRB-001",
+      "cpId": "PRB-CP-002",
+      "taskKind": "COMPLEMENT",
+      "solveMode": "findCorrectGuess",
+      "experimentKinds": [
+        "COMPOUND_EXPERIMENT"
+      ],
+      "eventStrategyId": "COMPLEMENT_EVENT",
+      "answerDimension": "PROBABILITY",
+      "answerSemantic": "COMPLEMENT_PROBABILITY",
+      "requiredVariables": [
+        "items",
+        "choices"
+      ],
+      "difficulty": "Medium",
+      "replacementPolicy": "NOT_APPLICABLE",
+      "orderPolicy": "ORDERED",
+      "explanationStrategyId": "FINITE_OUTCOMES",
+      "distractorStrategyIds": [
+        "FORGET_COMPLEMENT",
+        "PARTIAL_EVENT_COUNT"
+      ]
+    },
+    {
       "qlId": "PRB-QL-201",
       "packageId": "PRB-001",
       "cpId": "PRB-CP-003",
@@ -1895,6 +2045,104 @@
       ]
     },
     {
+      "qlId": "PRB-QL-225",
+      "packageId": "PRB-001",
+      "cpId": "PRB-CP-003",
+      "taskKind": "COUNTING",
+      "solveMode": "findDistinctDiceTail",
+      "experimentKinds": [
+        "COMPOUND_EXPERIMENT"
+      ],
+      "eventStrategyId": "JOINT_RESTRICTIONS",
+      "answerDimension": "PROBABILITY",
+      "answerSemantic": "EVENT_PROBABILITY",
+      "requiredVariables": [
+        "limit"
+      ],
+      "difficulty": "Hard",
+      "replacementPolicy": "NOT_APPLICABLE",
+      "orderPolicy": "ORDERED",
+      "explanationStrategyId": "FINITE_OUTCOMES",
+      "distractorStrategyIds": [
+        "PARTIAL_EVENT_COUNT",
+        "MISCOUNTED_FAVOURABLE"
+      ]
+    },
+    {
+      "qlId": "PRB-QL-226",
+      "packageId": "PRB-001",
+      "cpId": "PRB-CP-003",
+      "taskKind": "COUNTING",
+      "solveMode": "findDistinctDiceMultiple",
+      "experimentKinds": [
+        "COMPOUND_EXPERIMENT"
+      ],
+      "eventStrategyId": "JOINT_RESTRICTIONS",
+      "answerDimension": "PROBABILITY",
+      "answerSemantic": "EVENT_PROBABILITY",
+      "requiredVariables": [
+        "divisor"
+      ],
+      "difficulty": "Hard",
+      "replacementPolicy": "NOT_APPLICABLE",
+      "orderPolicy": "ORDERED",
+      "explanationStrategyId": "FINITE_OUTCOMES",
+      "distractorStrategyIds": [
+        "PARTIAL_EVENT_COUNT",
+        "MISCOUNTED_FAVOURABLE"
+      ]
+    },
+    {
+      "qlId": "PRB-QL-227",
+      "packageId": "PRB-001",
+      "cpId": "PRB-CP-003",
+      "taskKind": "COUNTING",
+      "solveMode": "findPairWithSum",
+      "experimentKinds": [
+        "COMPOUND_EXPERIMENT"
+      ],
+      "eventStrategyId": "JOINT_RESTRICTIONS",
+      "answerDimension": "PROBABILITY",
+      "answerSemantic": "EVENT_PROBABILITY",
+      "requiredVariables": [
+        "target"
+      ],
+      "difficulty": "Hard",
+      "replacementPolicy": "NOT_APPLICABLE",
+      "orderPolicy": "ORDERED",
+      "explanationStrategyId": "FINITE_OUTCOMES",
+      "distractorStrategyIds": [
+        "PARTIAL_EVENT_COUNT",
+        "MISCOUNTED_FAVOURABLE"
+      ]
+    },
+    {
+      "qlId": "PRB-QL-228",
+      "packageId": "PRB-001",
+      "cpId": "PRB-CP-003",
+      "taskKind": "COUNTING",
+      "solveMode": "findExclusiveMultiple",
+      "experimentKinds": [
+        "COMPOUND_EXPERIMENT"
+      ],
+      "eventStrategyId": "JOINT_RESTRICTIONS",
+      "answerDimension": "PROBABILITY",
+      "answerSemantic": "EVENT_PROBABILITY",
+      "requiredVariables": [
+        "upper",
+        "a",
+        "b"
+      ],
+      "difficulty": "Hard",
+      "replacementPolicy": "NOT_APPLICABLE",
+      "orderPolicy": "UNORDERED",
+      "explanationStrategyId": "FINITE_OUTCOMES",
+      "distractorStrategyIds": [
+        "PARTIAL_EVENT_COUNT",
+        "MISCOUNTED_FAVOURABLE"
+      ]
+    },
+    {
       "qlId": "PRB-QL-301",
       "packageId": "PRB-001",
       "cpId": "PRB-CP-004",
@@ -1940,7 +2188,7 @@
         "colour",
         "deckSize"
       ],
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "CARD_DIRECT",
@@ -1968,7 +2216,7 @@
         "colour",
         "deckSize"
       ],
-      "difficulty": "Hard",
+      "difficulty": "Easy",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "CARD_DIRECT",
@@ -1996,7 +2244,7 @@
         "colour",
         "deckSize"
       ],
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "CARD_DIRECT",
@@ -2024,7 +2272,7 @@
         "colour",
         "deckSize"
       ],
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "CARD_UNION",
@@ -2052,7 +2300,7 @@
         "colour",
         "deckSize"
       ],
-      "difficulty": "Hard",
+      "difficulty": "Easy",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "CARD_COMPLEMENT",
@@ -2080,7 +2328,7 @@
         "colour",
         "deckSize"
       ],
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "CARD_INTERSECTION",
@@ -2136,7 +2384,7 @@
         "colour",
         "deckSize"
       ],
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "CARD_DIRECT",
@@ -2164,7 +2412,7 @@
         "colour",
         "deckSize"
       ],
-      "difficulty": "Hard",
+      "difficulty": "Easy",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "CARD_DIRECT",
@@ -2192,7 +2440,7 @@
         "colour",
         "deckSize"
       ],
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "CARD_DIRECT",
@@ -2248,7 +2496,7 @@
         "colour",
         "deckSize"
       ],
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "CARD_UNION",
@@ -2276,7 +2524,7 @@
         "colour",
         "deckSize"
       ],
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "CARD_COMPLEMENT",
@@ -2332,7 +2580,7 @@
         "colour",
         "deckSize"
       ],
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "REVERSE_COUNT",
@@ -2360,7 +2608,7 @@
         "colour",
         "deckSize"
       ],
-      "difficulty": "Hard",
+      "difficulty": "Easy",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "CARD_DIRECT",
@@ -2388,7 +2636,7 @@
         "colour",
         "deckSize"
       ],
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "CARD_DIRECT",
@@ -2416,7 +2664,7 @@
         "colour",
         "deckSize"
       ],
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "CARD_DIRECT",
@@ -2472,7 +2720,7 @@
         "colour",
         "deckSize"
       ],
-      "difficulty": "Medium",
+      "difficulty": "Hard",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "CARD_UNION",
@@ -2500,7 +2748,7 @@
         "colour",
         "deckSize"
       ],
-      "difficulty": "Easy",
+      "difficulty": "Hard",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "CARD_COMPLEMENT",
@@ -2711,7 +2959,7 @@
         "secondaryColour",
         "exactRed"
       ],
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "replacementPolicy": "WITHOUT_REPLACEMENT",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "URN_NONE",
@@ -2773,7 +3021,7 @@
         "secondaryColour",
         "exactRed"
       ],
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "REVERSE_COUNT",
@@ -2804,7 +3052,7 @@
         "secondaryColour",
         "exactRed"
       ],
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "replacementPolicy": "WITHOUT_REPLACEMENT",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "URN_EXACT_COMPOSITION",
@@ -2835,7 +3083,7 @@
         "secondaryColour",
         "exactRed"
       ],
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "URN_SINGLE",
@@ -2928,7 +3176,7 @@
         "secondaryColour",
         "exactRed"
       ],
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "replacementPolicy": "WITHOUT_REPLACEMENT",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "URN_EXACT_COMPOSITION",
@@ -3083,7 +3331,7 @@
         "secondaryColour",
         "exactRed"
       ],
-      "difficulty": "Hard",
+      "difficulty": "Easy",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "URN_SINGLE",
@@ -3145,7 +3393,7 @@
         "secondaryColour",
         "exactRed"
       ],
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "replacementPolicy": "WITHOUT_REPLACEMENT",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "URN_DIFFERENT_TYPE",
@@ -3238,7 +3486,7 @@
         "secondaryColour",
         "exactRed"
       ],
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "replacementPolicy": "WITHOUT_REPLACEMENT",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "URN_AT_LEAST_ONE",
@@ -3269,7 +3517,7 @@
         "secondaryColour",
         "exactRed"
       ],
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "REVERSE_COUNT",
@@ -3331,7 +3579,7 @@
         "secondaryColour",
         "exactRed"
       ],
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "URN_SINGLE",

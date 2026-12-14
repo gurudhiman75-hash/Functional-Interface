@@ -83,7 +83,7 @@ assert.deepEqual(
 );
 
 assertProbabilityNativeTextValid("अनुकूल परिणामों की संख्या 3 है।", "hi");
-assertProbabilityNativeTextValid("ਅਨੁਕੂਲ ਨਤੀਜਿਆਂ ਦੀ ਗਿਣਤੀ 3 ਹੈ।", "pa");
+assertProbabilityNativeTextValid("ਅਨੁਕੂਲ ਪਰਿਣਾਮਾਂ ਦੀ ਗਿਣਤੀ 3 ਹੈ।", "pa");
 assertProbabilityNativeTextValid("A और B दोनों", "hi");
 assertProbabilityNativeTextValid("3/5", "hi", { allowMathOnly: true });
 assertProbabilityNativeTextValid("\\(\\frac{3}{5}\\)", "pa", { allowMathOnly: true });

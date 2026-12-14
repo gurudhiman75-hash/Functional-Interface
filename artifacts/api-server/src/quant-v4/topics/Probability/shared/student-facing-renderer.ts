@@ -1,3 +1,7 @@
+import { conditionalLesson } from "./conditional-steps";
+import { drawLesson } from "./successive-steps";
+import { selectionLesson } from "./selection-steps";
+import { cardLesson } from "./card-steps";
 import { alarmStem } from "./complement-steps";
 import { reverseStem } from "./classical-reverse";
 import type { EventExpression, GeneratedParameters, ProbabilityTaskRegistryEntry, SolvedProbability } from "./types";
@@ -7,7 +11,6 @@ const num = (p: GeneratedParameters, key: string, fallback = 0) => typeof p[key]
 const text = (p: GeneratedParameters, key: string, fallback = "") => typeof p[key] === "string" ? p[key] as string : fallback;
 const frac = (a: number | bigint, b: number | bigint) => rationalText(rational(a, b));
 const noun = (count: number, one: string, many = `${one}s`) => count === 1 ? one : many;
-const article = (word: string) => /^[aeiou]/i.test(word) ? "an" : "a";
 const tidy = (value: string) => value.replace(/\s+/g, " ").replace(/\s+([?.!,])/g, "$1").trim();
 const clean = (value: string) => value.replace(/_/g, " ").replace(/\bnot \((.+)\)$/i, "not $1").toLowerCase().replace(/\s+/g, " ").trim();
 const eventName = (event: EventExpression) => clean(event.label);
@@ -38,6 +41,10 @@ function containerFor(object: string): string {
   return "A box";
 }
 
+function coinTossStem(tosses: number): string {
+  return tosses === 2 ? "A fair coin is tossed twice." : `A fair coin is tossed ${tosses} times.`;
+}
+
 function propertyPhrase(p: GeneratedParameters): string {
   const property = text(p, "property");
   if (property === "EVEN") return "even";
@@ -47,33 +54,6 @@ function propertyPhrase(p: GeneratedParameters): string {
   if (property === "LESS_THAN") return `less than ${num(p, "threshold")}`;
   if (property === "DIVISIBLE") return `divisible by ${num(p, "divisor")}`;
   return clean(property);
-}
-
-function suitSingular(suit: string): string {
-  return suit.replace(/s$/i, "");
-}
-
-function cardCondition(entry: ProbabilityTaskRegistryEntry, p: GeneratedParameters): string {
-  const rank = text(p, "rank", "king");
-  const suit = suitSingular(text(p, "suit", "spades"));
-  const colour = text(p, "colour", "red");
-  if (entry.solveMode === "findSuitProbability") return `${article(suit)} ${suit}`;
-  if (entry.solveMode === "findColourProbability") {
-    const form = qlVariant(entry, 3);
-    if (form === 0) return `${article(colour)} ${colour} card`;
-    if (form === 1) return `a card whose colour is ${colour}`;
-    return `a card from the ${colour} colour class`;
-  }
-  if (entry.solveMode === "findFaceCardProbability") {
-    const form = qlVariant(entry, 3);
-    if (form === 0) return "a face card";
-    if (form === 1) return "a king, queen or jack";
-    return "one of the 12 face cards";
-  }
-  if (entry.solveMode === "findUnionCardEventProbability") return `${article(rank)} ${rank} or ${article(suit)} ${suit}`;
-  if (entry.solveMode === "findComplementCardProbability") return `not ${article(suit)} ${suit}`;
-  if (entry.solveMode === "findCardPropertyIntersection") return `the ${rank} of ${suit}s`;
-  return `${article(rank)} ${rank}`;
 }
 
 function oppositeEvent(eventLabel: string): string {
@@ -90,7 +70,7 @@ function directProbabilityStem(p: GeneratedParameters): string {
   const scenario = text(p, "scenario", "LOTTERY_TICKETS");
   if (scenario === "DEFECTIVE_BULBS") return `A batch contains ${total} bulbs, of which ${favourable} are defective. One bulb is selected at random. What is the probability that it is defective?`;
   if (scenario === "RED_BALLS") return `A bag contains ${total} balls, of which ${favourable} are red. One ball is drawn at random. What is the probability that it is red?`;
-  if (scenario === "MATHEMATICS_BOOKS") return `Of the ${total} books on a shelf, ${favourable} are mathematics books. What is the probability that a book chosen at random from the shelf is a mathematics book?`;
+  if (scenario === "MATHEMATICS_BOOKS") return `A shelf holds ${total} books, including ${favourable} mathematics books. If one book is chosen at random, what is the probability that it is a mathematics book?`;
   return `A box contains ${total} lottery tickets, of which ${favourable} are prize-winning. One ticket is drawn at random. What is the probability that it is prize-winning?`;
 }
 
@@ -100,8 +80,8 @@ function reverseFavourableStem(p: GeneratedParameters): string {
   const context = text(p, "context", "winning tickets");
   if (/winning tickets?/i.test(context)) return `A box contains ${total} lottery tickets. The probability that a ticket drawn at random wins a prize is ${probability}. How many prize-winning tickets are in the box?`;
   if (/defective bulbs?/i.test(context)) return `A batch contains ${total} bulbs. If one bulb is selected at random, the probability that it is defective is ${probability}. How many bulbs are defective?`;
-  if (/qualified candidates?/i.test(context)) return `A total of ${total} candidates took a test. The probability that a randomly selected candidate qualified for the next round is ${probability}. How many qualified for the next round?`;
-  if (/female employees?/i.test(context)) return `A company has ${total} employees. If one employee is selected at random, the probability that the employee is a woman is ${probability}. How many women work in the company?`;
+  if (/qualified candidates?/i.test(context)) return `A test was taken by ${total} candidates. The probability that a randomly selected candidate qualified for the next round is ${probability}. How many candidates qualified?`;
+  if (/female employees?/i.test(context)) return `A company has ${total} employees. The probability that a randomly selected employee is a woman is ${probability}. How many women work in the company?`;
   return `A group has ${total} people. The probability that a randomly selected person satisfies the stated condition is ${probability}. How many people satisfy it?`;
 }
 function reverseTotalStem(p: GeneratedParameters): string {
@@ -110,8 +90,8 @@ function reverseTotalStem(p: GeneratedParameters): string {
   const context = text(p, "context", "winning tickets");
   if (/winning tickets?/i.test(context)) return `A box contains ${favourable} prize-winning lottery tickets. If the probability that a ticket drawn at random wins a prize is ${probability}, how many lottery tickets are in the box altogether?`;
   if (/red balls?/i.test(context)) return `A bag contains ${favourable} red balls. If a ball drawn at random is red with probability ${probability}, how many balls are in the bag?`;
-  if (/approved loan applications?/i.test(context)) return `A bank approved ${favourable} of the loan applications it received in a month. The probability that an application chosen at random from this group was approved is ${probability}. How many loan applications did the bank receive that month?`;
-  if (/successful candidates?/i.test(context)) return `In an examination, ${favourable} candidates passed. The probability that a candidate chosen at random from those who took the examination passed is ${probability}. How many candidates took the examination?`;
+  if (/approved loan applications?/i.test(context)) return `A bank approved ${favourable} of the loan applications it received last month. If one application from that month is chosen at random, the probability that it was approved is ${probability}. How many applications did the bank receive in all?`;
+  if (/successful candidates?/i.test(context)) return `In an exam, ${favourable} candidates passed. One candidate is chosen at random from everyone who took the exam. The probability that this candidate passed is ${probability}. How many candidates took the exam?`;
   return `${favourable} people satisfy a condition. If a randomly selected person satisfies it with probability ${probability}, how many people are in the group?`;
 }
 function committeeStem(entry: ProbabilityTaskRegistryEntry, p: GeneratedParameters, solved: SolvedProbability): string {
@@ -147,7 +127,7 @@ function eventGroupStem(mode: string, p: GeneratedParameters): string {
 
 export function renderStudentFacingStem(entry: ProbabilityTaskRegistryEntry, p: GeneratedParameters, solved: SolvedProbability, event: EventExpression, legacyStem: string): string {
   const mode = entry.solveMode;
-  const red = num(p, "red"), blue = num(p, "blue"), draw = num(p, "draw", 1);
+  const red = num(p, "red"), blue = num(p, "blue");
   const trials = num(p, "trials", num(p, "tosses"));
 
   if (entry.cpId === "PRB-CP-008" && ["findSelectionProbabilityUsingCombination", "findCommitteeCompositionProbability", "findRestrictedSelectionProbability", "findReverseCountFromProbability"].includes(mode)) return tidy(committeeStem(entry, p, solved));
@@ -160,8 +140,13 @@ export function renderStudentFacingStem(entry: ProbabilityTaskRegistryEntry, p: 
       return tidy(reverseFavourableStem(p));
     case "findTotalOutcomeCount":
       return tidy(reverseTotalStem(p));
-    case "identifyImpossibleCertainOrPossibleEvent":
-      return tidy(`An integer is selected at random from 1 to ${num(p, "n")}. What is the probability of selecting ${text(p, "eventLabel", eventName(event))}?`);
+    case "identifyImpossibleCertainOrPossibleEvent": {
+      const condition = text(p, "eventLabel", eventName(event))
+        .replace(/^an? (even|odd|prime|composite) integer$/, "$1")
+        .replace(/^an integer /, "")
+        .replace(/^not exceeding /, "at most ");
+      return tidy(`An integer is chosen at random from 1 to ${num(p, "n")}, inclusive. What is the probability that it is ${condition}?`);
+    }
     case "findProbabilityFromSimpleFrequencyTable":
       return tidy(`A bag contains ${red} red, ${blue} blue and ${num(p, "green")} green balls. One ball is drawn at random. What is the probability of drawing a ${text(p, "target", "red")} ball?`);
     case "findComplementProbability": {
@@ -169,23 +154,27 @@ export function renderStudentFacingStem(entry: ProbabilityTaskRegistryEntry, p: 
       const label = text(p, "eventLabel", "the event occurs");
       return tidy(`The probability that ${label} is ${frac(num(p, "givenNumerator"), num(p, "givenDenominator", 1))}. What is the probability that ${oppositeEvent(label)}?`);
     }
-    case "findAtLeastOneUsingComplement": return `A fair coin is tossed ${trials} times. What is the probability of getting at least one head?`;
-    case "findNoneProbability": return `A fair coin is tossed ${trials} times. What is the probability of getting no heads?`;
-    case "findExactlyOneSuccess": return `A fair coin is tossed ${trials} times. What is the probability of getting exactly one head?`;
-    case "findExactlyKSuccessSmallCase": { const k = num(p, "k"), count = k === 1 ? "one" : String(k); return `A fair coin is tossed ${trials} times. What is the probability of getting exactly ${count} ${noun(k, "head")}?`; }
-    case "findAtMostKSuccessSmallCase": { const k = num(p, "k"), count = k === 1 ? "one" : String(k); return `A fair coin is tossed ${trials} times. What is the probability of getting at most ${count} ${noun(k, "head")}?`; }
-    case "findAllSuccessOrNotAll": return `A fair coin is tossed ${trials} times. What is the probability that all tosses show the same face?`;
-    case "findCoinPatternProbability": return `A fair coin is tossed ${num(p, "tosses")} times. What is the probability of obtaining the sequence ${text(p, "pattern")}?`;
-    case "findCoinHeadCountProbability": { const heads = num(p, "heads"), count = heads === 1 ? "one" : String(heads); return `A fair coin is tossed ${num(p, "tosses")} times. What is the probability of getting exactly ${count} ${noun(heads, "head")}?`; }
-    case "findSingleDieEventProbability": return `A fair die is rolled once. What is the probability of rolling a number that is ${propertyPhrase(p)}?`;
-    case "findTwoDiceSumProbability": return `Two fair dice are rolled. What is the probability that the sum of the numbers obtained is ${num(p, "targetSum")}?`;
+    case "findAtLeastOneUsingComplement": return `${coinTossStem(trials)} What is the probability of getting at least one head?`;
+    case "findNoneProbability": return `${coinTossStem(trials)} What is the probability of getting no heads?`;
+    case "findExactlyOneSuccess": return `${coinTossStem(trials)} What is the probability of getting exactly one head?`;
+    case "findExactlyKSuccessSmallCase": { const k = num(p, "k"), count = k === 1 ? "one" : String(k); return `${coinTossStem(trials)} What is the probability of getting exactly ${count} ${noun(k, "head")}?`; }
+    case "findAtMostKSuccessSmallCase": { const k = num(p, "k"), count = k === 1 ? "one" : String(k); return `${coinTossStem(trials)} What is the probability of getting at most ${count} ${noun(k, "head")}?`; }
+    case "findAllSuccessOrNotAll": return `${coinTossStem(trials)} What is the probability of getting all heads or all tails?`;
+    case "findCoinPatternProbability": {
+      const sequence = [...text(p, "pattern")].map(face => face === "H" ? "heads" : "tails");
+      const order = sequence.length === 2 ? sequence.join(" followed by ") : sequence.join(", ") + " in that order";
+      return `${coinTossStem(trials)} What is the probability of getting ${order}?`;
+    }
+    case "findCoinHeadCountProbability": { const heads = num(p, "heads"), count = heads === 1 ? "one" : String(heads); return `${coinTossStem(trials)} What is the probability of getting exactly ${count} ${noun(heads, "head")}?`; }
+    case "findSingleDieEventProbability": return `A fair six-sided die is rolled once. What is the probability that the result is ${propertyPhrase(p)}?`;
+    case "findTwoDiceSumProbability": return `Two fair six-sided dice are rolled independently. What is the probability that the sum of the two numbers is ${num(p, "targetSum")}?`;
     case "findTwoDiceProductOrParityProbability": {
       const kind = text(p, "eventType");
-      if (kind === "PRODUCT") return `Two fair dice are rolled. What is the probability that the product of the numbers obtained is ${num(p, "targetProduct")}?`;
-      return kind === "SAME_PARITY" ? "Two fair dice are rolled. What is the probability that both numbers are even or both are odd?" : "Two fair dice are rolled. What is the probability that one number is odd and the other is even?";
+      if (kind === "PRODUCT") return `Two fair six-sided dice are rolled independently. What is the probability that the product of the two numbers is ${num(p, "targetProduct")}?`;
+      return kind === "SAME_PARITY" ? "Two fair six-sided dice are rolled independently. What is the probability that both numbers are even or both are odd?" : "Two fair six-sided dice are rolled independently. What is the probability that one number is odd and the other is even?";
     }
-    case "findSpinnerEventProbability": return `A spinner has ${num(p, "sectors")} equal sectors, of which ${num(p, "favourableSectors")} are shaded. If it is spun once, what is the probability that it stops on a shaded sector?`;
-    case "findReverseDiceOrSpinnerEventCount": return `A spinner has ${num(p, "sectors")} equal sectors. The probability that it stops on a marked sector is ${frac(num(p, "favourableSectors"), num(p, "sectors", 1))}. How many sectors are marked?`;
+    case "findSpinnerEventProbability": return `A fair spinner has ${num(p, "sectors")} equal sectors, of which ${num(p, "favourableSectors")} are shaded. If it is spun once, what is the probability that it stops on a shaded sector?`;
+    case "findReverseDiceOrSpinnerEventCount": return `A fair spinner has ${num(p, "sectors")} equal sectors. The probability that it stops on a marked sector is ${frac(num(p, "favourableSectors"), num(p, "sectors", 1))}. How many sectors are marked?`;
     case "findNumberRangePropertyProbability": return `An integer is selected at random from ${num(p, "lower", 1)} to ${num(p, "upper")}. What is the probability that it is ${propertyPhrase(p)}?`;
     case "findRankProbability":
     case "findSuitProbability":
@@ -193,65 +182,30 @@ export function renderStudentFacingStem(entry: ProbabilityTaskRegistryEntry, p: 
     case "findFaceCardProbability":
     case "findUnionCardEventProbability":
     case "findComplementCardProbability":
-    case "findCardPropertyIntersection": return `One card is drawn at random from a standard deck of 52 cards. What is the probability of drawing ${cardCondition(entry, p)}?`;
-    case "findMissingDeckCountOrEventCount": return `In a standard deck, the probability of drawing ${cardCondition(entry, p)} is ${frac(solved.evidence.favourableOutcomeCount ?? 0n, 52n)}. How many cards satisfy this condition?`;
-    case "findSingleDrawColourProbability": return `A bag contains ${red} red and ${blue} blue balls. One ball is drawn at random. What is the probability that it is red?`;
-    case "findMissingObjectCountFromProbability": return `A bag contains ${red + blue} balls. The probability of drawing a red ball is ${frac(red, red + blue)}. How many red balls are in the bag?`;
-    case "findSimultaneousSameTypeProbability": return `A bag contains ${red} red and ${blue} blue balls. ${draw} balls are drawn together without replacement. What is the probability that all the drawn balls are of the same colour?`;
-    case "findSimultaneousDifferentTypeProbability": return draw === 2
-      ? `A bag contains ${red} red and ${blue} blue balls. Two balls are drawn together without replacement. What is the probability of drawing one red and one blue ball?`
-      : `A bag contains ${red} red and ${blue} blue balls. ${draw} balls are drawn together without replacement. What is the probability that at least one ball of each colour is drawn?`;
+    case "findCardPropertyIntersection":
+    case "findMissingDeckCountOrEventCount": return cardLesson(p, "en").stem;
+    case "findSingleDrawColourProbability":
+    case "findMissingObjectCountFromProbability":
+    case "findSimultaneousSameTypeProbability":
+    case "findSimultaneousDifferentTypeProbability":
     case "findExactCompositionProbability":
-    case "findSelectionProbabilityUsingCombination": { const exact = num(p, "exactRed", 1), count = exact === 1 ? "one" : String(exact); return `A bag contains ${red} red and ${blue} blue balls. ${draw} balls are drawn together without replacement. What is the probability that exactly ${count} of the drawn ${noun(draw, "ball")} ${exact === 1 ? "is" : "are"} red?`; }
-    case "findNoObjectOfTypeProbability": return `A bag contains ${red} red and ${blue} blue balls. ${draw} balls are drawn together without replacement. What is the probability that all the drawn balls are blue?`;
-    case "findAtLeastOneObjectOfType": return `A bag contains ${red} red and ${blue} blue balls. ${draw} balls are drawn together without replacement. What is the probability that at least one red ball is drawn?`;
+    case "findSelectionProbabilityUsingCombination":
+    case "findNoObjectOfTypeProbability":
+    case "findAtLeastOneObjectOfType": return selectionLesson(entry.qlId, entry.solveMode, p, "en").stem;
     case "findSuccessiveIndependentProbability":
-    case "findWithReplacementProbability": return `A bag contains ${red} red and ${blue} blue balls. One ball is drawn and replaced before a second ball is drawn. What is the probability that both balls are red?`;
+    case "findWithReplacementProbability":
     case "findSuccessiveDependentProbability":
-    case "findWithoutReplacementProbability": return `A bag contains ${red} red and ${blue} blue balls. Two balls are drawn successively without replacement. What is the probability that both balls are red?`;
-    case "findOrderedDrawSequenceProbability": return `A bag contains ${red} red and ${blue} blue balls. Two balls are drawn successively without replacement. What is the probability of drawing a red ball followed by a blue ball?`;
-    case "findSameTypeInSuccessiveDraws": return `A bag contains ${red} red and ${blue} blue balls. Two balls are drawn successively without replacement. What is the probability that both balls have the same colour?`;
-    case "findDifferentTypesInSuccessiveDraws": return `A bag contains ${red} red and ${blue} blue balls. Two balls are drawn successively without replacement. What is the probability that the two balls have different colours?`;
-    case "findAtLeastOneAcrossIndependentStages": return `A bag contains ${red} red and ${blue} blue balls. Two balls are drawn with replacement. What is the probability of drawing at least one red ball?`;
+    case "findWithoutReplacementProbability":
+    case "findOrderedDrawSequenceProbability":
+    case "findSameTypeInSuccessiveDraws":
+    case "findDifferentTypesInSuccessiveDraws":
+    case "findAtLeastOneAcrossIndependentStages": return drawLesson(entry.qlId, entry.solveMode, p, "en").stem;
     case "findConditionalProbabilityByCounting":
-    case "findConditionalFromTwoWayTable": {
-      const total = num(p, "mathTotal"), both = num(p, "both");
-      const context = text(p, "conditionalContext", "STUDENT_SUBJECTS");
-      if (context === "CANDIDATE_STAGES") {
-        return `${total} candidates cleared the written test, and ${both} of them also qualified the interview. If one written-test qualifier is selected at random, what is the probability that the selected candidate also qualified the interview?`;
-      }
-      if (context === "COMMITTEE_MEMBERS") {
-        const condition = text(p, "conditionLabel", "are graduate members").replace(/^are\s+/i, "");
-        const target = text(p, "targetLabel", "are women").replace(/^are\s+/i, "");
-        return `A committee has ${total} members who are ${condition}; ${both} of them are ${target}. If one member is selected at random from this group, what is the probability that the selected member is ${target}?`;
-      }
-      const condition = text(p, "conditionLabel", "passed Mathematics").replace(/^passed\s+/i, "");
-      const target = text(p, "targetLabel", "passed English").replace(/^passed\s+/i, "");
-      return `Of the ${total} students who passed ${condition}, ${both} also passed ${target}. One of these students is selected at random. What is the probability that the selected student also passed ${target}?`;
-    }
-    case "findConditionalCardProbability": {
-      const form = qlSeriesVariant(entry, 6, 4);
-      if (form === 0) return "A card drawn from a standard deck is known to be a face card. What is the probability that the card is a king?";
-      if (form === 1) return "One face card is selected at random from the face cards of a standard deck. Find the probability that it is a king.";
-      if (form === 2) return "Given that a card chosen from a standard deck is a face card, what is the probability that it is a king?";
-      return "A card has been selected from a standard deck and is known to belong to the set of face cards. Find the probability that the selected card is a king.";
-    }
-    case "findConditionalNumberProbability": {
-      const upper = num(p, "upper"), condition = num(p, "conditionDivisor"), target = num(p, "targetDivisor");
-      const form = qlSeriesVariant(entry, 6, 4);
-      if (form === 0) return `An integer is selected at random from 1 to ${upper} and is known to be divisible by ${condition}. What is the probability that it is also divisible by ${target}?`;
-      if (form === 1) return `One number is chosen at random from the multiples of ${condition} between 1 and ${upper}. Find the probability that the chosen number is also a multiple of ${target}.`;
-      if (form === 2) return `A number selected uniformly from 1 to ${upper} is known to lie among the multiples of ${condition}. Given this information, find the probability that it is divisible by ${target} as well.`;
-      return `Consider only the integers from 1 to ${upper} that are divisible by ${condition}. If one of these integers is selected at random, what is the probability that it is also divisible by ${target}?`;
-    }
-    case "findConditionalUrnProbability": {
-      const form = qlSeriesVariant(entry, 6, 4);
-      if (form === 0) return `A bag contains ${red} red and ${blue} blue balls. Two balls are drawn without replacement. Given that the first ball is red, what is the probability that the second ball is also red?`;
-      if (form === 1) return `A bag has ${red} red and ${blue} blue balls. A red ball is drawn first without replacement. What is the probability that the next ball drawn is red?`;
-      if (form === 2) return `From a bag containing ${red} red and ${blue} blue balls, two balls are drawn successively without replacement. If the first draw is known to be red, find the probability that the second draw is red.`;
-      return `A bag contains ${red} red and ${blue} blue balls. After a red ball is drawn and kept aside, another ball is drawn at random. Find the probability that the second ball is red.`;
-    }
-    case "findReverseConditionalCount": return `Among ${num(p, "restrictedTotal")} shortlisted candidates, the probability that a randomly selected candidate is ${text(p, "targetLabel", "certified")} is ${frac(num(p, "favourable"), num(p, "restrictedTotal", 1))}. How many candidates are ${text(p, "targetLabel", "certified")}?`;
+    case "findConditionalFromTwoWayTable":
+    case "findConditionalCardProbability":
+    case "findConditionalNumberProbability":
+    case "findConditionalUrnProbability":
+    case "findReverseConditionalCount": return conditionalLesson(entry.qlId, entry.solveMode, p, "en").stem;
     case "findRandomArrangementPropertyProbability": return `${num(p, "people")} people stand in a random order. What is the probability that a particular person is first?`;
     case "findTogetherOrApartProbability": return `${num(p, "people")} people stand in a random order. What is the probability that two particular people are ${text(p, "relation", "TOGETHER") === "APART" ? "not next to each other" : "next to each other"}?`;
     case "findPositionRestrictionProbability": {
