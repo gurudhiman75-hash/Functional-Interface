@@ -14,8 +14,8 @@ function requireFragments(source: string, label: string, fragments: readonly str
 
 const probability = read("src/quant-v4/topics/Probability/native-review-freeze.ts");
 requireFragments(probability, "Probability", [
-  "requiredQlCountPerLanguage: 216",
-  "requiredDecisionCount: 432",
+  "requiredQlCountPerLanguage: 226",
+  "requiredDecisionCount: 452",
   "PROBABILITY_NATIVE_REVIEW_DECISIONS: readonly ProbabilityNativeReviewDecision[] = Object.freeze([])",
   'status: "PENDING_HUMAN_REVIEW"',
   "nativeQuestionStudioGenerationEnabled: false",
