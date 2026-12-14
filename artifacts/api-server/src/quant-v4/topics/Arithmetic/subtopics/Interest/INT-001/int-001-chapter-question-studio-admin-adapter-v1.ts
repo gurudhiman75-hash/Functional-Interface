@@ -1,3 +1,4 @@
+import {renderInterest, prefix as teacherPrefix} from "./teacher";
 import { createHash } from "node:crypto";
 
 import { generateIntCp001QuestionStudioBatch, listIntCp001QuestionStudioPackages } from "./cp001-question-studio-integration-v1";
@@ -198,15 +199,10 @@ async function sourceQuestion(qlId: string, language: Int001ChapterAdminLanguage
 }
 
 function normalizeQuestion(source: any, checkpointId: Int001ChapterAdminCheckpoint, qlId: string, language: Int001ChapterAdminLanguage, requestSeed: string) {
-  const stem = polishInterestStem(String(source?.stem ?? source?.text ?? "").trim(), language, qlId);
-  const options = Object.freeze((source?.options ?? []).map(optionText).map(polishInterestOption));
-  const correctIndex = Number(source?.correctIndex ?? source?.correct);
-  const answer = polishInterestOption(String(source?.answer ?? source?.correctAnswer ?? source?.canonicalAnswer?.display ?? source?.canonicalAnswer?.value ?? options[correctIndex] ?? "").trim());
-  // Native steps are built from this question's own numbers and used only when they reach the frozen answer.
-  const native = nativeInterestSteps({ qlId, language, stem, options, correctIndex });
-  const lines = Object.freeze(native
-    ? [...native]
-    : dropRepeatedAnswerLine(friendlyInterestExplanation(explanationLines(source).map(polishInterestExplanationLine), { checkpointId, language, answer }), answer));
+  const authored: ReturnType<typeof renderInterest> | undefined = source?.teacherItem;
+  const {stem, options, correctIndex, answer, lines} = authored ? {
+    ...authored, options: Object.freeze(authored.options), lines: Object.freeze(authored.explanationLines),
+  } : legacyText(source, checkpointId, qlId, language);
   if (stem.length < 10) throw new Error(`${qlId}/${language}: learner stem is empty or too thin.`);
   if (options.length !== 4 || options.some((option) => !option) || new Set(options).size !== 4) throw new Error(`${qlId}/${language}: expected four unique options.`);
   if (!Number.isInteger(correctIndex) || correctIndex < 0 || correctIndex > 3 || options[correctIndex] !== answer) throw new Error(`${qlId}/${language}: answer ownership is invalid.`);
@@ -307,11 +303,15 @@ export function ownerOfInt001PermanentQl(qlId: string) {
   return qlOwnerMap.get(String(qlId).toUpperCase()) ?? null;
 }
 
-/**
- * Rebuild the existing locale of one exact permanent Interest QL/seed.
- * Used only for equality-checked canonical translation drafts; never
- * substitutes another QL or invents an unapproved localization.
- */
+function teacherQuestion(owner: Int001ChapterAdminCheckpoint, ql: string, language: Int001ChapterAdminLanguage, seed: string) {
+  const teacherItem = renderInterest(ql, seed, language);
+  // Preserve the pre-rewrite QL bands while sharing one calculation across locales.
+  const id = Number(ql.slice(-3));
+  const difficultyBand = [1,39,46,67,68,73,74,109,110].includes(id) ? "Easy" :
+    [9,10,11,12,13,14,15,16,17,21,24,25,26,27,29,30,31,32,33,34,36,37,38,42,43,44,45,52,61,64,65,71,77,78,81,82,83,84,85,89,93,95,114,126,127,129,130,131,134].includes(id) ? "Hard" : "Medium";
+  return normalizeQuestion({teacherItem, seed, difficultyBand, integrationAuthority: "INT-001-TEACHER-V1"}, owner, ql, language, seed);
+}
+
 export async function generateInt001ExistingLocalizedQuestion(
   qlId: string,
   seed: string,
@@ -321,6 +321,7 @@ export async function generateInt001ExistingLocalizedQuestion(
   if (!canonicalQl || !seed.trim()) throw new Error("Interest localization requires an exact QL and seed.");
   const owner = qlOwnerMap.get(canonicalQl);
   if (!owner) throw new Error("Interest localization QL owner is missing.");
+  if (seed.startsWith(teacherPrefix)) return teacherQuestion(owner, canonicalQl, language, seed);
   // Persisted seeds are *item* seeds: the surface generators derive them from a
   // batch seed as "<batch>:<QL>:<index>" (CP-001/002…) or "<batch>:<round>:<QL>"
   // (CP-004/007). Replaying the item seed as a batch seed appended the suffix a
@@ -350,12 +351,18 @@ export async function generateInt001ChapterAdminQuestionStudioBatch(request: Int
   if (!pool.length) throw new Error("No Interest QLs match the requested filters.");
   const ordered = [...pool].sort((left, right) => stableScore(`${batchSeed}:${left}`).localeCompare(stableScore(`${batchSeed}:${right}`)) || left.localeCompare(right));
   const questions = [];
+  const seen = new Set<string>();
   for (let index = 0; index < count; index += 1) {
     const qlId = ordered[index % ordered.length]!;
     const owner = qlOwnerMap.get(qlId)!;
     const itemSeed = `${batchSeed}:${qlId}:${index}`;
-    const source = await sourceQuestion(qlId, language, itemSeed);
-    questions.push(normalizeQuestion(source, owner, qlId, language, itemSeed));
+    // Keep alternate seeds reproducible across locales, including saved drafts.
+    let q = teacherQuestion(owner, qlId, language, teacherPrefix + itemSeed);
+    for (let retry = 1; seen.has(q.stem) && retry <= 24; retry++) {
+      q = teacherQuestion(owner, qlId, language, teacherPrefix + itemSeed + ":" + retry);
+    }
+    seen.add(q.stem);
+    questions.push(q);
   }
   const result = Object.freeze({
     ok: true as const,
@@ -372,3 +379,16 @@ export async function generateInt001ChapterAdminQuestionStudioBatch(request: Int
   return result;
 }
 
+
+function legacyText(source: any, checkpointId: Int001ChapterAdminCheckpoint, qlId: string, language: Int001ChapterAdminLanguage) {
+  const stem = polishInterestStem(String(source?.stem ?? source?.text ?? "").trim(), language, qlId);
+  const options: readonly string[] = Object.freeze((source?.options ?? []).map(optionText).map(polishInterestOption));
+  const correctIndex = Number(source?.correctIndex ?? source?.correct);
+  const answer = polishInterestOption(String(source?.answer ?? source?.correctAnswer ?? source?.canonicalAnswer?.display ?? source?.canonicalAnswer?.value ?? options[correctIndex] ?? "").trim());
+  // Native steps are built from this question's own numbers and used only when they reach the frozen answer.
+  const native = nativeInterestSteps({ qlId, language, stem, options, correctIndex });
+  const lines = Object.freeze(native
+    ? [...native]
+    : dropRepeatedAnswerLine(friendlyInterestExplanation(explanationLines(source).map(polishInterestExplanationLine), { checkpointId, language, answer }), answer));
+  return {stem, options, correctIndex, answer, lines};
+}
