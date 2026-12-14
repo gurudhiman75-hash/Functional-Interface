@@ -82,9 +82,27 @@ describe('step 3: reading the stories', () => {
     expect(warnings).toContain('Cabinet approves scheme: no Punjabi version');
   });
 
-  it('warns when a question can be answered from the headline alone', () => {
-    const trivial = { stories: [{ id: 'h1', headline: 'Cabinet approves scheme', summary: 'S', keyPoints: ['a'], mcqs: [{ question: 'Who approved the scheme?', options: ['Cabinet', 'Court', 'RBI', 'SEBI'], answer: 0 }] }] };
-    expect(readHandoff(JSON.stringify(trivial), headlines).warnings.some((note) => /answered from the headline alone/.test(note))).toBe(true);
+  it('keeps exam recall even when the answer appears in the headline or the scheme name', () => {
+    const heads = [{ ...headlines[0]!, title: 'Punjab launches the Punjab Water Renewal scheme' }];
+    const result = readHandoff(JSON.stringify({ stories: [{
+      id: 'h1', headline: heads[0]!.title, summary: 'The state announced a water scheme.', keyPoints: ['The scheme aims to conserve water.'],
+      mcqs: [{ question: 'Which state launched the Punjab Water Renewal scheme?', options: ['Punjab', 'Haryana', 'Rajasthan', 'Himachal Pradesh'], answer: 0 }],
+    }] }), heads);
+    const [question] = result.stories[0]!.mcqs;
+    expect(question?.options[question.answer]).toBe('Punjab');
+    expect(result.warnings).not.toContainEqual(expect.stringMatching(/question 1/));
+  });
+
+  it.each([
+    'Punjab launched the Water Renewal scheme. Which state launched it?',
+    'The Water Renewal scheme was launched by Punjab. Which state launched it?',
+  ])('flags obvious answer disclosures in the question for editor review: %s', (question) => {
+    const result = readHandoff(JSON.stringify({ stories: [{
+      id: 'h1', headline: 'A new water scheme launches', summary: 'A new scheme was announced.', keyPoints: ['Water conservation'],
+      mcqs: [{ question, options: ['Punjab', 'Haryana', 'Rajasthan', 'Himachal Pradesh'], answer: 0 }],
+    }] }), [{ ...headlines[0]!, title: 'A new water scheme launches' }]);
+    expect(result.warnings).toContain('A new water scheme launches: question 1 may give away its answer in the question itself');
+    expect(result.stories[0]!.mcqs).toHaveLength(1);
   });
 
   it('skips unknown, repeated and already-added stories, and flags the wrong script and mismatched questions', () => {

@@ -50,7 +50,9 @@ RULES
 2. "background" may add one or two sentences of well-known STATIC context (what the body, law, ratio, place or scheme is). It must not add new facts about this event. Use "" when nothing is needed.
 3. Make every bullet add something. Do not write bullets such as "Issued by X" or "Titled Y" that repeat the headline.
 4. "whyItMatters" must say something specific to this story, not a generic line about exams.
-5. Practice questions (1-2 per story) must test a fact worth remembering: a figure, date, name, place, body, article/section or concept. They must not be answerable just by reading the headline. All four options must be plausible and of the same kind. Never use options from unrelated stories. Vary the position of the correct answer: "answer" is 0, 1, 2 or 3 and should not always be 0.
+5. Practice questions (0-2 per story) are for exam revision after students have read the news. Test facts worth recalling, such as which state launched a scheme, which body released a report, who received an award, or an important figure, date, place, provision or concept. A fact is eligible even if it appears in the headline. Make the question stand alone: name the scheme, report or event without giving the answer away in the question itself.
+   Example: keep "Which state launched the [scheme name]?" even when the headline names the state. Rewrite "Punjab launched the [scheme name]. Which state launched it?" because the question itself gives away the answer.
+   Verify the correct answer against the supplied source. Give four distinct, plausible options of the same kind, with exactly one correct answer and a short explanation. Never use options from unrelated stories. Skip the question if there is no worthwhile, verified fact to test. Vary the correct answer position: "answer" is 0, 1, 2 or 3 and should not always be 0.
 ${withTranslations ? `6. Hindi uses only Devanagari script and Punjabi only Gurmukhi script. No English words in brackets. Keep names, numbers and dates the same as English. ${crore}
 7. Use these preferred terms. If you are not sure of a Hindi or Punjabi term, write the English word in that script instead of inventing a word:
 ${glossaryLines()}
@@ -182,6 +184,23 @@ export function extractJson(text: string): unknown {
   throw new Error('No readable JSON found. Ask the AI to reply with the JSON only, then upload that.');
 }
 
+const stemWords = (text: string) => text.normalize('NFKC').toLowerCase().match(/[\p{L}\p{M}\p{N}]+/gu)?.join(' ') ?? '';
+
+/** Flag clear answer disclosures in the stem, not overlap with the original headline or a scheme name. */
+function stemGivesAnswer(mcq: Mcq): boolean {
+  const answer = stemWords(mcq.options[mcq.answer] ?? '');
+  if (!answer) return false;
+  const parts = mcq.question.split(/[.!?;:।]\s+(?=(?:which|what|who|where|when|how|whom|whose|identify|name|select|choose)\b)/iu);
+  if (parts.length < 2) return false;
+  return parts.slice(0, -1).some((part) => {
+    const context = stemWords(part);
+    const subject = [answer, 'the ' + answer].find((candidate) => context.startsWith(candidate + ' '));
+    const afterSubject = subject ? context.slice(subject.length + 1) : '';
+    return /^(?:has |have |had |will )?(?:launched|announced|introduced|approved|released|published|won|received|hosted|appointed|passed|issued|signed|headed|chairs|chaired|is|was|are|were)\b/u.test(afterSubject)
+      || (context.endsWith(' by ' + answer) && /\b(?:launched|announced|introduced|approved|released|published|won|hosted|issued|signed|written|prepared|chaired|established) by /u.test(context));
+  });
+}
+
 export type HandoffResult = { stories: Story[]; skipped: string[]; warnings: string[] };
 
 export function readHandoff(text: string, headlines: HandoffHeadline[], existingUrls: ReadonlySet<string> = new Set()): HandoffResult {
@@ -214,10 +233,8 @@ export function readHandoff(text: string, headlines: HandoffHeadline[], existing
     if (text.keyFacts.length === 0) notes.push('no bullet points');
     // Questions get their options shuffled the same way in every language, so the answer is not always A.
     const orders = text.mcqs.map((_, number) => permutationFor(`${id}:${number}`));
-    const headlineWords = new Set(source.title.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter((word) => word.length > 2));
     text.mcqs.forEach((mcq, number) => {
-      const answerWords = (mcq.options[mcq.answer] ?? '').toLowerCase().split(/[^\p{L}\p{N}]+/u).filter((word) => word.length > 2);
-      if (answerWords.length > 0 && answerWords.every((word) => headlineWords.has(word))) notes.push(`question ${number + 1} can be answered from the headline alone`);
+      if (stemGivesAnswer(mcq)) notes.push(`question ${number + 1} may give away its answer in the question itself`);
     });
     text.mcqs = text.mcqs.map((mcq, number) => shuffleMcq(mcq, orders[number]!));
     const translations: Story['translations'] = {};
