@@ -1,3 +1,5 @@
+import { localizePnl001StandaloneChoice } from "./pnl-standalone-native-localizer";
+
 export type Pnl001NativeReviewLanguage = "hi" | "pa";
 
 type Pair = Readonly<{ hi: string; pa: string }>;
@@ -250,5 +252,10 @@ export function localizePnl001CanonicalChoiceV2(
   if (structured) return structured;
   const compact = localizeCompactChoice(value, language);
   if (compact) return compact;
-  throw new Error(`Unsupported PNL-001 canonical textual choice: ${value}`);
+  // Chapter rewrites phrase some choices like the dynamic runtime does; reuse its localizer.
+  try {
+    return localizePnl001StandaloneChoice(value, language);
+  } catch {
+    throw new Error(`Unsupported PNL-001 canonical textual choice: ${value}`);
+  }
 }

@@ -381,7 +381,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A grain lot bought for ₹{initialCostPrice} passes through the trading stages {stages}."
+            "content": "A grain lot bought for ₹{initialCostPrice} passes through these trading stages: {stages}."
           }
         ],
         "prompt": "Which transaction produces the largest absolute profit or loss amount?"
@@ -420,7 +420,7 @@
             "content": "A workshop buys a used generator for ₹{purchasePrice} and spends ₹{buyerExpense} on repairs before resale."
           }
         ],
-        "prompt": "At what price should it be sold to obtain {ratePercent}% {direction} on the effective cost?"
+        "prompt": "At what price should it be sold so that the result is {ratePercent}% {direction} on the effective cost?"
       },
       "explanation": {
         "opening": "Purchase price alone is not the workshop's true cost.",
@@ -553,7 +553,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "An appliance lot bought for ₹{initialCostPrice} passes through the successive transfers {stages}."
+            "content": "An appliance lot bought for ₹{initialCostPrice} passes through these successive transfers: {stages}."
           }
         ],
         "prompt": "Calculate the profit or loss amount made by each trader."
@@ -622,7 +622,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A laptop is resold through the mixed profit-and-loss stages {stages}. The final customer pays ₹{finalSellingPrice}."
+            "content": "A laptop is resold through these profit-and-loss stages: {stages}. The final customer pays ₹{finalSellingPrice}."
           }
         ],
         "prompt": "Find the first seller's original purchase price."
@@ -655,7 +655,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A consignment of construction material bought for ₹{initialCostPrice} passes through the transfers {stages}."
+            "content": "A consignment of construction material bought for ₹{initialCostPrice} passes through these transfers: {stages}."
           }
         ],
         "prompt": "Find the difference between the prices after transaction {firstStageNumber} and transaction {secondStageNumber}."
@@ -737,7 +737,7 @@
           },
           {
             "type": "paragraph",
-            "content": "The consignment starts at ₹{initialCostPrice} and follows the stage data {stages}."
+            "content": "The consignment starts at ₹{initialCostPrice} and goes through these stages: {stages}."
           }
         ],
         "prompt": "Calculate the profit or loss amount in transaction {selectedStage}."
@@ -769,7 +769,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A product is sold successively through the stages {stages}."
+            "content": "A product is sold in these successive transactions: {stages}."
           },
           {
             "type": "statements",
@@ -809,14 +809,14 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "The initial price is {initialPriceExpression}, the final price is {finalPriceExpression}, and the known transfer is represented by {knownStageExpression}. The missing transfer is a {missingDirection}."
+            "content": "A consignment is resold twice. Its price is {initialPriceExpression} at the start and {finalPriceExpression} at the end, where x is a positive number of rupees. The first resale gives {knownStageExpression}, and the second resale gives a {missingDirection} at an unknown rate."
           },
           {
             "type": "equation",
             "latex": "P_f=P_0\\,m_{known}\\,m_{missing}"
           }
         ],
-        "prompt": "Determine the missing percentage algebraically."
+        "prompt": "Find the missing percentage."
       },
       "explanation": {
         "opening": "The algebra is the same chain rule written with symbols instead of numbers.",
@@ -845,7 +845,7 @@
         "blocks": [
           {
             "type": "data_sufficiency",
-            "question": "The original cost price of an item in a successive transaction chain is required.",
+            "question": "Can the original cost price of an item that passes through successive resales be determined?",
             "statements": [
               "{statementOne}",
               "{statementTwo}"

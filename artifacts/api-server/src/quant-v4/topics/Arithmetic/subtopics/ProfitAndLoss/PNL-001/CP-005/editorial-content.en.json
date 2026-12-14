@@ -11,7 +11,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A grain merchant claims to sell at the cost price of ₹{costPricePerTrueQuantity} for {trueQuantity} kg, but his scale delivers only {deliveredQuantity} kg."
+            "content": "A grain merchant says he sells wheat at cost price, taking ₹{costPricePerTrueQuantity} for {trueQuantity} kg, but his false weight delivers only {deliveredQuantity} kg for that amount."
           }
         ],
         "prompt": "What is his actual profit percentage?"
@@ -44,10 +44,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A shopkeeper's true cost for {trueQuantity} kg of packaged rice is ₹{costPricePerTrueQuantity}. He charges ₹{quotedSellingPricePerNominalQuantity} for the pack but supplies only {deliveredQuantity} kg."
+            "content": "A shopkeeper buys rice at ₹{costPricePerTrueQuantity} per {trueQuantity} kg. He bills a customer ₹{quotedSellingPricePerNominalQuantity} for what is called a {trueQuantity} kg lot, but actually hands over only {deliveredQuantity} kg."
           }
         ],
-        "prompt": "Find the actual profit or loss amount and percentage."
+        "prompt": "Find his actual profit or loss in rupees and as a percentage."
       },
       "explanation": {
         "opening": "Let us separate the billed amount from the cost of the quantity actually supplied.",
@@ -82,10 +82,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A fruit seller declares a {declaredRatePercent}% {declaredDirection} on fruit costing ₹{costPricePerTrueQuantity} per {trueQuantity} kg, but supplies only {deliveredQuantity} kg for each billed lot."
+            "content": "A fruit seller buys bananas at ₹{costPricePerTrueQuantity} per {trueQuantity} kg and claims a {declaredRatePercent}% {declaredDirection} on them, but he gives only {deliveredQuantity} kg for every {trueQuantity} kg he charges for."
           }
         ],
-        "prompt": "Calculate the actual percentage gain or loss."
+        "prompt": "Find his actual profit or loss percentage."
       },
       "explanation": {
         "opening": "The declared rate determines the billed price, while the short delivery changes the seller's actual cost.",
@@ -120,10 +120,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "Cooking oil costs ₹{costPricePerTrueQuantity} per {trueQuantity} litres. A retailer advertises a {declaredRatePercent}% {declaredDirection} but dispenses only {deliveredQuantity} litres for the billed quantity."
+            "content": "A milk vendor buys milk at ₹{costPricePerTrueQuantity} per {trueQuantity} litres. He announces a {declaredRatePercent}% {declaredDirection}, but measures out only {deliveredQuantity} litres for every {trueQuantity} litres he bills."
           }
         ],
-        "prompt": "Find the retailer's actual profit or loss percentage."
+        "prompt": "Find his actual profit or loss percentage."
       },
       "explanation": {
         "opening": "A declared loss can still become an actual profit when the delivered quantity is short.",
@@ -156,10 +156,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "Fertilizer costs ₹{costPricePerTrueQuantity} for {trueQuantity} kg and is billed at ₹{quotedSellingPricePerNominalQuantity} per bag."
+            "content": "A dealer buys fertilizer at ₹{costPricePerTrueQuantity} per {trueQuantity} kg and bills each bag at ₹{quotedSellingPricePerNominalQuantity}, where a bag is supposed to hold {trueQuantity} kg."
           }
         ],
-        "prompt": "How much fertilizer should each bag contain to produce an actual {targetRatePercent}% {targetDirection}?"
+        "prompt": "How many kg should each bag actually contain so that he makes an actual {targetRatePercent}% {targetDirection}?"
       },
       "explanation": {
         "opening": "This time the target result is known and the delivered quantity is the unknown.",
@@ -189,10 +189,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "The cost of {trueQuantity} fasteners is ₹{costPricePerTrueQuantity}. A seller supplies only {deliveredQuantity} fasteners in each nominal pack."
+            "content": "A hardware shop buys screws at ₹{costPricePerTrueQuantity} per {trueQuantity} pieces. Each packet is sold as {trueQuantity} pieces, but it holds only {deliveredQuantity}."
           }
         ],
-        "prompt": "What price should be charged to obtain an actual {targetRatePercent}% {targetDirection}?"
+        "prompt": "At what price should each packet be sold to make an actual {targetRatePercent}% {targetDirection}?"
       },
       "explanation": {
         "opening": "The selling price must be based on the cost of the reduced pack, not the nominal pack.",
@@ -222,7 +222,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A sugar trader pays ₹{purchasePricePerNominalQuantity} for a nominal {nominalQuantity} kg but receives {receivedQuantity} kg. He later charges ₹{sellingPricePerNominalQuantity} for each nominal lot while delivering only {deliveredQuantity} kg."
+            "content": "A sugar trader pays ₹{purchasePricePerNominalQuantity} for {nominalQuantity} kg but actually receives {receivedQuantity} kg. He then sells it in {nominalQuantity} kg lots at ₹{sellingPricePerNominalQuantity} per lot, giving only {deliveredQuantity} kg in each lot."
           }
         ],
         "prompt": "Find his actual profit percentage."
@@ -260,10 +260,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "An oil dealer pays ₹{purchasePricePerNominalQuantity} for a nominal {nominalQuantity}-litre purchase but receives {receivedQuantity} litres. He charges ₹{sellingPricePerNominalQuantity} per nominal sale and supplies {deliveredQuantity} litres."
+            "content": "A dealer pays ₹{purchasePricePerNominalQuantity} for {nominalQuantity} litres of milk but receives {receivedQuantity} litres. He sells it in {nominalQuantity}-litre lots at ₹{sellingPricePerNominalQuantity} per lot, giving only {deliveredQuantity} litres in each lot."
           }
         ],
-        "prompt": "Calculate the actual percentage gain or loss."
+        "prompt": "Find his actual profit or loss percentage."
       },
       "explanation": {
         "opening": "We should remove the misleading nominal quantities and compare true per-litre values.",
@@ -295,10 +295,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "Spices cost ₹{costPricePerTrueQuantity} per {trueQuantity} g. A retailer marks them {markupPercent}% above cost, allows {discountPercent}% discount, and supplies only {deliveredQuantity} g for each billed pack."
+            "content": "A shopkeeper buys flour at ₹{costPricePerTrueQuantity} per {trueQuantity} kg. He marks it {markupPercent}% above cost and allows a {discountPercent}% discount, but gives only {deliveredQuantity} kg for every {trueQuantity} kg he bills."
           }
         ],
-        "prompt": "Find the actual profit or loss percentage."
+        "prompt": "Find his actual profit or loss percentage."
       },
       "explanation": {
         "opening": "Three effects are interacting here: markup, discount, and short delivery.",
@@ -331,10 +331,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "Paint costs ₹{costPricePerTrueQuantity} for {trueQuantity} litres. A dealer fills only {deliveredQuantity} litres, allows {discountPercent}% discount, and wants an actual {targetRatePercent}% {targetDirection}."
+            "content": "A dealer buys sugar at ₹{costPricePerTrueQuantity} per {trueQuantity} kg. He gives only {deliveredQuantity} kg for every {trueQuantity} kg he bills and allows a {discountPercent}% discount on the marked price."
           }
         ],
-        "prompt": "By what percentage should the can be marked above cost?"
+        "prompt": "By what percentage above cost should he mark the sugar to make an actual {targetRatePercent}% {targetDirection}?"
       },
       "explanation": {
         "opening": "The unknown markup must compensate for both the discount and the reduced delivered cost.",
@@ -370,10 +370,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "Cereal costs ₹{costPricePerTrueQuantity} per {trueQuantity} g and is marked {markupPercent}% above cost. Each packet contains only {deliveredQuantity} g."
+            "content": "A shopkeeper buys rice at ₹{costPricePerTrueQuantity} per {trueQuantity} kg and marks it {markupPercent}% above cost. He gives only {deliveredQuantity} kg for every {trueQuantity} kg he bills."
           }
         ],
-        "prompt": "What discount should be allowed to obtain an actual {targetRatePercent}% {targetDirection}?"
+        "prompt": "What discount should he allow on the marked price to make an actual {targetRatePercent}% {targetDirection}?"
       },
       "explanation": {
         "opening": "We know the marked price and target result, so the discount can be isolated.",
@@ -409,10 +409,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A cement dealer changes the quoted price by {priceChangePercent}% in the {priceDirection} direction on bags costing ₹{costPricePerTrueQuantity} for {trueQuantity} kg, and supplies {shortQuantityPercent}% less cement."
+            "content": "A cement dealer buys cement at ₹{costPricePerTrueQuantity} per {trueQuantity} kg. He changes the price by {priceChangePercent}% ({priceDirection}) and, at the same time, supplies {shortQuantityPercent}% less cement than billed."
           }
         ],
-        "prompt": "Find the actual profit percentage."
+        "prompt": "Find his actual profit percentage."
       },
       "explanation": {
         "opening": "Both the price and the quantity have changed, so their factors should be combined.",
@@ -444,10 +444,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "Animal feed costs ₹{costPricePerTrueQuantity} per {trueQuantity} kg. The seller changes the quoted price by {priceChangePercent}% in the {priceDirection} direction and short-delivers by {shortQuantityPercent}%."
+            "content": "A dealer buys cattle feed at ₹{costPricePerTrueQuantity} per {trueQuantity} kg. He changes the price by {priceChangePercent}% ({priceDirection}) and delivers {shortQuantityPercent}% less feed than billed."
           }
         ],
-        "prompt": "Calculate the actual percentage gain or loss."
+        "prompt": "Find his actual profit or loss percentage."
       },
       "explanation": {
         "opening": "A price reduction can be offset by short delivery, so the final direction must be calculated rather than guessed.",
@@ -480,10 +480,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A customer pays for {trueQuantity} units of a product but receives only {deliveredQuantity} units."
+            "content": "A customer pays for {trueQuantity} kg of sugar but receives only {deliveredQuantity} kg."
           }
         ],
-        "prompt": "By what percentage is the effective price per true unit higher?"
+        "prompt": "By what percentage is the price he effectively pays per kg higher than the fair price?"
       },
       "explanation": {
         "opening": "The same payment is spread over fewer units, so the effective unit price rises.",
@@ -512,10 +512,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A dry-fruit seller declares a {declaredRatePercent}% {declaredDirection} while billing for {trueQuantity} g. He wants the actual result to be {actualRatePercent}% {actualDirection}."
+            "content": "A dealer sells rice and declares a {declaredRatePercent}% {declaredDirection}. He bills for {trueQuantity} kg but wants his actual result to be {actualRatePercent}% {actualDirection}."
           }
         ],
-        "prompt": "How much should each pack actually contain?"
+        "prompt": "How many kg should he actually deliver for every {trueQuantity} kg billed?"
       },
       "explanation": {
         "opening": "The billed price comes from the declared rate, but the target actual rate determines the allowable delivered cost.",
@@ -547,10 +547,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A seller charges for {trueQuantity} g of coffee but supplies {deliveredQuantity} g and earns an actual {actualRatePercent}% {actualDirection}."
+            "content": "A seller bills for {trueQuantity} kg of wheat but delivers only {deliveredQuantity} kg, and in this way earns an actual {actualRatePercent}% {actualDirection}."
           }
         ],
-        "prompt": "Find the declared profit or loss percentage on the price list."
+        "prompt": "What profit or loss percentage did he declare on his price list?"
       },
       "explanation": {
         "opening": "We know the true result after short delivery and must reconstruct the rate printed on the price list.",
@@ -582,10 +582,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A tea seller charges ₹{quotedSellingPricePerNominalQuantity} for {trueQuantity} g but supplies {deliveredQuantity} g. This gives an actual {actualRatePercent}% {actualDirection}."
+            "content": "A seller charges ₹{quotedSellingPricePerNominalQuantity} for {trueQuantity} kg of rice but delivers only {deliveredQuantity} kg. In this way he earns an actual {actualRatePercent}% {actualDirection}."
           }
         ],
-        "prompt": "Find the true cost price per {trueQuantity} g."
+        "prompt": "Find his true cost price per {trueQuantity} kg."
       },
       "explanation": {
         "opening": "The quoted amount and actual rate first tell us the cost of the tea actually delivered.",
@@ -614,10 +614,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A retailer charges ₹{quotedSellingPricePerNominalQuantity} for {trueQuantity} g of nuts, supplies {deliveredQuantity} g, and makes an actual {actualDirection} of ₹{actualAmount}."
+            "content": "A dealer charges ₹{quotedSellingPricePerNominalQuantity} for {trueQuantity} kg of flour but supplies only {deliveredQuantity} kg. His actual {actualDirection} on the sale is ₹{actualAmount}."
           }
         ],
-        "prompt": "Find the true cost price per {trueQuantity} g."
+        "prompt": "Find his true cost price per {trueQuantity} kg."
       },
       "explanation": {
         "opening": "The actual amount result lets us recover the cost of the quantity supplied directly.",
@@ -645,10 +645,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A pulses trader pays ₹{purchasePricePerNominalQuantity} and receives {receivedQuantity} kg. He charges ₹{sellingPricePerNominalQuantity} for each nominal sale."
+            "content": "A pulses trader pays ₹{purchasePricePerNominalQuantity} for a lot but receives {receivedQuantity} kg instead of 1000 kg. He sells each 1000 kg lot at ₹{sellingPricePerNominalQuantity}."
           }
         ],
-        "prompt": "How much should he deliver per sale to obtain an actual {targetRatePercent}% {targetDirection}?"
+        "prompt": "How many kg should he deliver per lot to make an actual {targetRatePercent}% {targetDirection}?"
       },
       "explanation": {
         "opening": "The purchase side fixes actual unit cost; the target rate then fixes allowable cost per sale.",
@@ -680,10 +680,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A flour trader pays ₹{purchasePricePerNominalQuantity} for a purchase lot and charges ₹{sellingPricePerNominalQuantity} while delivering {deliveredQuantity} kg per sale."
+            "content": "A flour trader pays ₹{purchasePricePerNominalQuantity} for a purchase lot, which is supposed to be 1000 kg. He sells 1000 kg lots at ₹{sellingPricePerNominalQuantity} each but delivers only {deliveredQuantity} kg per lot."
           }
         ],
-        "prompt": "How much flour must he receive in the purchase lot to obtain an actual {targetRatePercent}% {targetDirection}?"
+        "prompt": "How many kg must the purchase lot really contain for him to make an actual {targetRatePercent}% {targetDirection}?"
       },
       "explanation": {
         "opening": "Here the selling side is known and the extra quantity received while buying is the unknown advantage.",
@@ -715,10 +715,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A customer is charged ₹{quotedSellingPricePerNominalQuantity} for {trueQuantity} units but receives only {deliveredQuantity} units."
+            "content": "A customer is charged ₹{quotedSellingPricePerNominalQuantity} for {trueQuantity} kg of sugar but receives only {deliveredQuantity} kg."
           }
         ],
-        "prompt": "Find the effective price per true {trueQuantity} units."
+        "prompt": "Find the price he effectively pays for each full {trueQuantity} kg."
       },
       "explanation": {
         "opening": "The charge remains unchanged, but fewer units are supplied.",
@@ -785,10 +785,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "The cost of {trueQuantity} packaged items is ₹{costPricePerTrueQuantity}. A seller charges ₹{quotedSellingPricePerNominalQuantity} for {trueQuantity} items but places only {deliveredQuantity} items in the carton."
+            "content": "A shop buys {trueQuantity} packets of salt for ₹{costPricePerTrueQuantity}. It charges ₹{quotedSellingPricePerNominalQuantity} for {trueQuantity} packets, but delivers only {deliveredQuantity} packets."
           }
         ],
-        "prompt": "Find the actual profit percentage."
+        "prompt": "Find its actual profit percentage."
       },
       "explanation": {
         "opening": "A false count works exactly like a false weight: cost follows the number of items actually supplied.",
@@ -816,10 +816,10 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A cloth merchant charges for {trueQuantity} cm, but the measuring rod marked as one metre is only {deliveredQuantity} cm long."
+            "content": "A cloth merchant charges for {trueQuantity} cm of cloth, but the rod he calls one metre is only {deliveredQuantity} cm long."
           }
         ],
-        "prompt": "Find the percentage overcharge caused by the short measure."
+        "prompt": "By what percentage does the short rod overcharge the customer?"
       },
       "explanation": {
         "opening": "The buyer pays for the full marked length but receives a shorter physical length.",
@@ -853,7 +853,11 @@
           {
             "type": "table",
             "caption": "Price and quantity schemes",
-            "columns": ["Scheme", "Price condition", "Quantity condition"],
+            "columns": [
+              "Scheme",
+              "Price condition",
+              "Quantity condition"
+            ],
             "rowSource": "schemeTable"
           }
         ],
@@ -894,7 +898,7 @@
           },
           {
             "type": "paragraph",
-            "content": "Goods cost ₹{costPricePerTrueQuantity} per {trueQuantity} units, are marked up {markupPercent}%, discounted {discountPercent}%, and only {deliveredQuantity} units are supplied."
+            "content": "The goods cost ₹{costPricePerTrueQuantity} per {trueQuantity} kg, are marked up {markupPercent}%, sold at a {discountPercent}% discount, and only {deliveredQuantity} kg is supplied for each {trueQuantity} kg billed."
           }
         ],
         "prompt": "Find the actual profit percentage."
@@ -929,7 +933,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A dealer charges for {trueQuantity} units but supplies only {deliveredQuantity} units."
+            "content": "A dealer charges for {trueQuantity} kg but supplies only {deliveredQuantity} kg."
           },
           {
             "type": "statements",
@@ -969,8 +973,11 @@
         "blocks": [
           {
             "type": "data_sufficiency",
-            "question": "The false quantity required for an actual {targetRatePercent}% profit on a nominal {trueQuantity}-unit sale is to be determined.",
-            "statements": ["{statementOne}", "{statementTwo}"],
+            "question": "The number of kg that must really be delivered for an actual {targetRatePercent}% profit on a sale billed for {trueQuantity} kg is to be determined.",
+            "statements": [
+              "{statementOne}",
+              "{statementTwo}"
+            ],
             "answerScheme": "STANDARD_TWO_STATEMENT"
           }
         ],
@@ -1006,7 +1013,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A dealer charges for {trueQuantityExpression} units, supplies {deliveredQuantityExpression} units, and earns an actual profit of {actualRatePercent}%."
+            "content": "A dealer charges for {trueQuantityExpression} kg, supplies {deliveredQuantityExpression} kg, and earns an actual profit of {actualRatePercent}%."
           },
           {
             "type": "equation",

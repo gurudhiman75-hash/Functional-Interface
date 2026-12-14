@@ -193,7 +193,7 @@ const productMixCaselet = runPnlCp006DynamicPipeline({
   questionLanguageId: "PNL-QL-183",
   seed: "cp006-product-mix-caselet-proof",
 });
-assert.match(productMixCaselet.stem, /Product-mix planning caselet/);
+assert.match(productMixCaselet.stem, /Product-mix planning/);
 assert.match(productMixCaselet.stem, /Product A/);
 assert.match(productMixCaselet.stem, /Product B/);
 

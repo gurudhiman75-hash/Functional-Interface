@@ -194,7 +194,7 @@ function replaceAnswerNodeValues(
   };
 }
 
-/** Indian digit grouping (1,50,000) for rupee amounts of 5+ digits in Hindi/Punjabi prose; math blocks are left alone. */
+/** Indian digit grouping (1,50,000) for rupee amounts of 4+ digits in English, Hindi and Punjabi prose; math blocks are left alone. */
 function indianGroup(digits: string): string {
   if (digits.length <= 3) return digits;
   const last3 = digits.slice(-3);
@@ -207,7 +207,7 @@ function groupRupeesIndian(text: string): string {
     .map((part) =>
       part.startsWith("$$")
         ? part
-        : part.replace(/₹\s?(\d{5,})(?!\d)(\.\d+)?/g, (_m, d: string, f?: string) => `₹${indianGroup(d)}${f ?? ""}`),
+        : part.replace(/₹\s?(\d{4,})(?!\d)(\.\d+)?/g, (_m, d: string, f?: string) => `₹${indianGroup(d)}${f ?? ""}`),
     )
     .join("");
 }
@@ -371,7 +371,31 @@ export function getPnl001StandaloneDynamicCpIds(): readonly Pnl001StandaloneDyna
 export function runPnl001StandaloneDynamicPipeline(
   input: Pnl001StandaloneDynamicInput = {},
 ): any {
-  return beautifyPnlPackageFractions(runPnl001StandaloneDynamicPipelineRaw(input));
+  return groupPnlPackageRupees(
+    beautifyPnlPackageFractions(runPnl001StandaloneDynamicPipelineRaw(input)),
+  );
+}
+
+/** One display convention for every language: rupee amounts of 4+ digits use Indian grouping. */
+function groupPnlPackageRupees<T extends Record<string, any>>(pkg: T): T {
+  const out: Record<string, any> = { ...pkg };
+  for (const key of ["stem", "text", "question", "answer"]) {
+    if (typeof out[key] === "string") out[key] = groupRupeesIndian(out[key]);
+  }
+  if (Array.isArray(out.options)) {
+    out.options = out.options.map((option: unknown) =>
+      typeof option === "string" ? groupRupeesIndian(option) : option,
+    );
+  }
+  if (out.explanation && Array.isArray(out.explanation.lines)) {
+    out.explanation = {
+      ...out.explanation,
+      lines: out.explanation.lines.map((line: unknown) =>
+        typeof line === "string" ? groupRupeesIndian(line) : line,
+      ),
+    };
+  }
+  return out as T;
 }
 
 function runPnl001StandaloneDynamicPipelineRaw(

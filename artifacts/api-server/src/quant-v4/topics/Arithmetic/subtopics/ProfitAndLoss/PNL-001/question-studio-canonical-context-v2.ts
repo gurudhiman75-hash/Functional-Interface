@@ -86,7 +86,7 @@ function recoverQl092CanonicalContext(): Pnl001CanonicalContextV2Recovery {
     throw new Error(`${OVERRIDE_QL_ID}: canonical keyed-answer contract is invalid.`);
   }
 
-  const exactPattern = /^Can the unit selling price required on the remaining stock for an overall ([^%\n]+)% ([^?\n]+) be determined\?\n\n\*\*Statement 1:\*\* ([^\n]+)\n\n\*\*Statement 2:\*\* ([^\n]+)\n\nUse the standard two-statement data-sufficiency answer scheme\.\n\nDecide whether either statement alone or both together are sufficient\.$/u;
+  const exactPattern = /^Can the price per unit needed on the remaining stock, for an overall ([^%\n]+)% ([^,\n]+), be determined\?\n\n\*\*Statement 1:\*\* ([^\n]+)\n\n\*\*Statement 2:\*\* ([^\n]+)\n\nUse the standard two-statement data-sufficiency answer scheme\.\n\nDecide whether either statement alone or both together are sufficient\.$/u;
   const match = exactPattern.exec(canonicalEntry.stem);
   if (!match) {
     throw new Error(

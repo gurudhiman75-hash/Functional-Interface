@@ -177,7 +177,7 @@ const lotsTable = runPnlCp003DynamicPipeline({
 });
 assert.match(
   lotsTable.stem,
-  /\| Group \| Quantity or cost \| Selling condition \|/,
+  /\| Lot \| Quantity and cost price \| Sale details \|/,
 );
 
 const partialTable = runPnlCp003DynamicPipeline({
@@ -192,14 +192,14 @@ const inventoryTable = runPnlCp003DynamicPipeline({
 });
 assert.match(
   inventoryTable.stem,
-  /\| Group \| Quantity and unit cost \| Selling condition \|/,
+  /\| Group \| Quantity and cost price \| Sale details \|/,
 );
 
 const caselet = runPnlCp003DynamicPipeline({
   questionLanguageId: "PNL-QL-089",
   seed: "cp003-caselet-proof",
 });
-assert.match(caselet.stem, /Warehouse inventory caselet/);
+assert.match(caselet.stem, /Stock clearance/);
 
 const statements = runPnlCp003DynamicPipeline({
   questionLanguageId: "PNL-QL-090",
@@ -212,7 +212,7 @@ const algebraic = runPnlCp003DynamicPipeline({
   questionLanguageId: "PNL-QL-091",
   seed: "cp003-algebraic-proof",
 });
-assert.match(algebraic.stem, /Group data/);
+assert.match(algebraic.stem, /sold at x% (?:profit|loss)/);
 
 const dataSufficiency = runPnlCp003DynamicPipeline({
   questionLanguageId: "PNL-QL-092",

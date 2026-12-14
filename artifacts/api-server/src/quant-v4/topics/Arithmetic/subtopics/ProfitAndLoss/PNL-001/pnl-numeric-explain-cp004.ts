@@ -15,8 +15,8 @@ const math = (e: string) => `$$${e}$$`;
 const T = (l: Lang, en: string, hi: string, pa: string) => (l === "hi" ? hi : l === "pa" ? pa : en);
 const FINAL: Record<Lang, string> = { en: "Final answer", hi: "अंतिम उत्तर", pa: "ਅੰਤਿਮ ਉੱਤਰ" };
 const fin = (lines: string[], i: PnlExplainInput) => `${lines.join("\n\n")}\n\n**${FINAL[i.language]}:** ${i.answer}`;
-const PROFIT = (l: Lang) => T(l, "profit", "लाभ", "ਲਾਭ");
-const LOSS = (l: Lang) => T(l, "loss", "हानि", "ਹਾਨੀ");
+const PROFIT = (l: Lang) => T(l, "profit", "लाभ", "ਮੁਨਾਫ਼ਾ");
+const LOSS = (l: Lang) => T(l, "loss", "हानि", "ਘਾਟਾ");
 const has = (v: Vars, k: string) => v[k] !== undefined && v[k] !== "";
 
 function answerNumbers(answer: string): number[] {
@@ -55,7 +55,7 @@ function walk(l: Lang, start: number, rates: number[], upTo = rates.length) {
     lines.push(
       T(l, `In ${ORD(l, idx)} the ${pc(Math.abs(r))} ${r >= 0 ? "profit" : "loss"} is on this stage's own buying price, so it becomes ${m(f)}% of ${m(cur)}.`,
         `${ORD(l, idx)} में ${pc(Math.abs(r))} ${r >= 0 ? "लाभ" : "हानि"} इस चरण के अपने क्रय मूल्य पर है, इसलिए यह ${m(cur)} का ${m(f)}% हो जाता है।`,
-        `${ORD(l, idx)} ਵਿੱਚ ${pc(Math.abs(r))} ${r >= 0 ? "ਲਾਭ" : "ਹਾਨੀ"} ਇਸ ਪੜਾਅ ਦੇ ਆਪਣੇ ਖਰੀਦ ਮੁੱਲ 'ਤੇ ਹੈ, ਇਸ ਲਈ ਇਹ ${m(cur)} ਦਾ ${m(f)}% ਬਣ ਜਾਂਦਾ ਹੈ।`),
+        `${ORD(l, idx)} ਵਿੱਚ ${pc(Math.abs(r))} ${r >= 0 ? "ਮੁਨਾਫ਼ਾ" : "ਘਾਟਾ"} ਇਸ ਪੜਾਅ ਦੇ ਆਪਣੇ ਖਰੀਦ ਮੁੱਲ 'ਤੇ ਹੈ, ਇਸ ਲਈ ਇਹ ${m(cur)} ਦਾ ${m(f)}% ਬਣ ਜਾਂਦਾ ਹੈ।`),
       math(`${m(cur)}\\times\\frac{${m(f)}}{100}=${m(next)}`),
     );
     cur = next; prices.push(cur);
@@ -138,7 +138,7 @@ const stagesToOverall: Composer = (i) => {
   if (Math.abs(rate) > 1e-9 && !hasNum(answer, Math.abs(rate))) return null;
   return fin([lead, ...lines,
     Math.abs(rate) < 1e-9
-      ? T(l, `The chain ends at 100, the same as it began, so there is no profit and no loss.`, `श्रृंखला 100 पर ही समाप्त होती है, जहाँ से शुरू हुई थी, इसलिए न लाभ है, न हानि।`, `ਲੜੀ 100 'ਤੇ ਹੀ ਖ਼ਤਮ ਹੁੰਦੀ ਹੈ, ਜਿੱਥੋਂ ਸ਼ੁਰੂ ਹੋਈ ਸੀ, ਇਸ ਲਈ ਨਾ ਲਾਭ ਹੈ, ਨਾ ਹਾਨੀ।`)
+      ? T(l, `The chain ends at 100, the same as it began, so there is no profit and no loss.`, `श्रृंखला 100 पर ही समाप्त होती है, जहाँ से शुरू हुई थी, इसलिए न लाभ है, न हानि।`, `ਲੜੀ 100 'ਤੇ ਹੀ ਖ਼ਤਮ ਹੁੰਦੀ ਹੈ, ਜਿੱਥੋਂ ਸ਼ੁਰੂ ਹੋਈ ਸੀ, ਇਸ ਲਈ ਨਾ ਮੁਨਾਫ਼ਾ ਹੈ, ਨਾ ਘਾਟਾ।`)
       : T(l, `It started at 100 and ends at ${m(final)}, so the overall ${word} is ${pc(Math.abs(rate))}.`, `यह 100 से शुरू होकर ${m(final)} पर समाप्त होती है, इसलिए कुल ${word} ${pc(Math.abs(rate))} है।`, `ਇਹ 100 ਤੋਂ ਸ਼ੁਰੂ ਹੋ ਕੇ ${m(final)} 'ਤੇ ਖ਼ਤਮ ਹੁੰਦੀ ਹੈ, ਇਸ ਲਈ ਕੁੱਲ ${word} ${pc(Math.abs(rate))} ਹੈ।`),
   ], i);
 };
@@ -159,7 +159,7 @@ const missingRate: Composer = (i) => {
   return fin([
     T(l, `The whole chain changes ${m(init)}${xs} into ${m(fp)}${xs}, so its multiplier is:`, `पूरी श्रृंखला ${m(init)}${xs} को ${m(fp)}${xs} में बदलती है, इसलिए उसका गुणक:`, `ਪੂਰੀ ਲੜੀ ${m(init)}${xs} ਨੂੰ ${m(fp)}${xs} ਵਿੱਚ ਬਦਲਦੀ ਹੈ, ਇਸ ਲਈ ਉਸਦਾ ਗੁਣਕ:`),
     math(`\\frac{${m(fp)}${xs}}{${m(init)}${xs}}=${m(fp / init)}`),
-    T(l, `The known stage (${pc(known)} ${kLoss ? "loss" : "profit"}) already multiplies by ${m(kf / 100)}. The missing stage must supply the rest:`, `ज्ञात चरण (${pc(known)} ${kLoss ? "हानि" : "लाभ"}) पहले ही ${m(kf / 100)} से गुणा करता है। बाकी गुणक छूटा हुआ चरण देगा:`, `ਜਾਣਿਆ ਪੜਾਅ (${pc(known)} ${kLoss ? "ਹਾਨੀ" : "ਲਾਭ"}) ਪਹਿਲਾਂ ਹੀ ${m(kf / 100)} ਨਾਲ ਗੁਣਾ ਕਰਦਾ ਹੈ। ਬਾਕੀ ਗੁਣਕ ਛੁੱਟਿਆ ਪੜਾਅ ਦੇਵੇਗਾ:`),
+    T(l, `The known stage (${pc(known)} ${kLoss ? "loss" : "profit"}) already multiplies by ${m(kf / 100)}. The missing stage must supply the rest:`, `ज्ञात चरण (${pc(known)} ${kLoss ? "हानि" : "लाभ"}) पहले ही ${m(kf / 100)} से गुणा करता है। बाकी गुणक छूटा हुआ चरण देगा:`, `ਜਾਣਿਆ ਪੜਾਅ (${pc(known)} ${kLoss ? "ਘਾਟਾ" : "ਮੁਨਾਫ਼ਾ"}) ਪਹਿਲਾਂ ਹੀ ${m(kf / 100)} ਨਾਲ ਗੁਣਾ ਕਰਦਾ ਹੈ। ਬਾਕੀ ਗੁਣਕ ਛੁੱਟਿਆ ਪੜਾਅ ਦੇਵੇਗਾ:`),
     math(`\\frac{${m(fp / init)}}{${m(kf / 100)}}=${m(mf / 100)}`),
     T(l, `A multiplier of ${m(mf / 100)} means a ${pc(Math.abs(rate))} ${word}.`, `${m(mf / 100)} के गुणक का अर्थ ${pc(Math.abs(rate))} ${word} है।`, `${m(mf / 100)} ਦੇ ਗੁਣਕ ਦਾ ਮਤਲਬ ${pc(Math.abs(rate))} ${word} ਹੈ।`),
   ], i);
@@ -181,11 +181,11 @@ const ledger: Composer = (i) => {
   for (let a = 0; a < prices.length; a++) for (let b = a + 1; b < prices.length; b++) known.add(Number(Math.abs(prices[b] - prices[a]).toFixed(2)));
   const nums = answerNumbers(i.answer);
   if (!nums.length || !nums.every((n) => known.has(Number(n.toFixed(2))))) return null;
-  const intro = T(l, `Each trader's profit or loss is worked on that trader's own buying price.`, `हर व्यापारी का लाभ या हानि उसके अपने क्रय मूल्य पर निकलती है।`, `ਹਰ ਵਪਾਰੀ ਦਾ ਲਾਭ ਜਾਂ ਹਾਨੀ ਉਸਦੇ ਆਪਣੇ ਖਰੀਦ ਮੁੱਲ 'ਤੇ ਨਿਕਲਦੀ ਹੈ।`);
+  const intro = T(l, `Each trader's profit or loss is worked on that trader's own buying price.`, `हर व्यापारी का लाभ या हानि उसके अपने क्रय मूल्य पर निकलती है।`, `ਹਰ ਵਪਾਰੀ ਦਾ ਮੁਨਾਫ਼ਾ ਜਾਂ ਘਾਟਾ ਉਸਦੇ ਆਪਣੇ ਖਰੀਦ ਮੁੱਲ 'ਤੇ ਨਿਕਲਦੀ ਹੈ।`);
   const stageLine = (idx: number) => {
     const r = rates[idx];
     return [
-      T(l, `${ORD(l, idx)[0].toUpperCase()}${ORD(l, idx).slice(1)}: ${pc(Math.abs(r))} ${r >= 0 ? "profit" : "loss"} on ${rs(prices[idx])}.`, `${ORD(l, idx)}: ${rs(prices[idx])} पर ${pc(Math.abs(r))} ${r >= 0 ? "लाभ" : "हानि"}।`, `${ORD(l, idx)}: ${rs(prices[idx])} 'ਤੇ ${pc(Math.abs(r))} ${r >= 0 ? "ਲਾਭ" : "ਹਾਨੀ"}।`),
+      T(l, `${ORD(l, idx)[0].toUpperCase()}${ORD(l, idx).slice(1)}: ${pc(Math.abs(r))} ${r >= 0 ? "profit" : "loss"} on ${rs(prices[idx])}.`, `${ORD(l, idx)}: ${rs(prices[idx])} पर ${pc(Math.abs(r))} ${r >= 0 ? "लाभ" : "हानि"}।`, `${ORD(l, idx)}: ${rs(prices[idx])} 'ਤੇ ${pc(Math.abs(r))} ${r >= 0 ? "ਮੁਨਾਫ਼ਾ" : "ਘਾਟਾ"}।`),
       math(`${m(prices[idx])}\\times\\frac{${m(Math.abs(r))}}{100}=${m(Math.abs(amounts[idx]))},\\quad ${m(prices[idx])}${r >= 0 ? "+" : "-"}${m(Math.abs(amounts[idx]))}=${m(prices[idx + 1])}`),
     ];
   };
@@ -213,12 +213,12 @@ const ledger: Composer = (i) => {
       ? T(l, `Only transaction ${k} is asked about, but its buying price depends on the stages before it, so start from the beginning.`, `केवल लेन-देन ${k} पूछा गया है, पर उसका क्रय मूल्य पहले के चरणों पर निर्भर है, इसलिए शुरू से चलें।`, `ਸਿਰਫ਼ ਲੈਣ-ਦੇਣ ${k} ਪੁੱਛਿਆ ਗਿਆ ਹੈ, ਪਰ ਉਸਦਾ ਖਰੀਦ ਮੁੱਲ ਪਹਿਲਾਂ ਦੇ ਪੜਾਵਾਂ 'ਤੇ ਨਿਰਭਰ ਹੈ, ਇਸ ਲਈ ਸ਼ੁਰੂ ਤੋਂ ਚੱਲੋ।`)
       : intro;
     return fin([intro2, ...walk(l, c, rates, k - 1).lines, ...stageLine(k - 1),
-      T(l, `So transaction ${k} gives a ${rates[k - 1] >= 0 ? "profit" : "loss"} of ${rs(Math.abs(amounts[k - 1]))}.`, `अतः लेन-देन ${k} में ${rs(Math.abs(amounts[k - 1]))} ${rates[k - 1] >= 0 ? "लाभ" : "हानि"} होती है।`, `ਇਸ ਲਈ ਲੈਣ-ਦੇਣ ${k} ਵਿੱਚ ${rs(Math.abs(amounts[k - 1]))} ${rates[k - 1] >= 0 ? "ਲਾਭ" : "ਹਾਨੀ"} ਹੁੰਦੀ ਹੈ।`)], i);
+      T(l, `So transaction ${k} gives a ${rates[k - 1] >= 0 ? "profit" : "loss"} of ${rs(Math.abs(amounts[k - 1]))}.`, `अतः लेन-देन ${k} में ${rs(Math.abs(amounts[k - 1]))} ${rates[k - 1] >= 0 ? "लाभ" : "हानि"} होती है।`, `ਇਸ ਲਈ ਲੈਣ-ਦੇਣ ${k} ਵਿੱਚ ${rs(Math.abs(amounts[k - 1]))} ${rates[k - 1] >= 0 ? "ਮੁਨਾਫ਼ਾ" : "ਘਾਟਾ"} ਹੁੰਦੀ ਹੈ।`)], i);
   }
   return fin([
     T(l, `To compare the stages, find the money amount in each one, on that stage's own buying price.`, `चरणों की तुलना के लिए हर चरण की धनराशि उसके अपने क्रय मूल्य पर निकालें।`, `ਪੜਾਵਾਂ ਦੀ ਤੁਲਨਾ ਲਈ ਹਰ ਪੜਾਅ ਦੀ ਰਕਮ ਉਸਦੇ ਆਪਣੇ ਖਰੀਦ ਮੁੱਲ 'ਤੇ ਕੱਢੋ।`),
     math(amounts.map((a, idx) => `${m(prices[idx])}\\times\\frac{${m(Math.abs(rates[idx]))}}{100}=${m(Math.abs(a))}`).join(",\\quad ")),
-    T(l, `The largest amount, whether profit or loss, is in transaction ${k}.`, `सबसे बड़ी राशि, चाहे लाभ हो या हानि, लेन-देन ${k} में है।`, `ਸਭ ਤੋਂ ਵੱਡੀ ਰਕਮ, ਭਾਵੇਂ ਲਾਭ ਹੋਵੇ ਜਾਂ ਹਾਨੀ, ਲੈਣ-ਦੇਣ ${k} ਵਿੱਚ ਹੈ।`),
+    T(l, `The largest amount, whether profit or loss, is in transaction ${k}.`, `सबसे बड़ी राशि, चाहे लाभ हो या हानि, लेन-देन ${k} में है।`, `ਸਭ ਤੋਂ ਵੱਡੀ ਰਕਮ, ਭਾਵੇਂ ਮੁਨਾਫ਼ਾ ਹੋਵੇ ਜਾਂ ਘਾਟਾ, ਲੈਣ-ਦੇਣ ${k} ਵਿੱਚ ਹੈ।`),
   ], i);
 };
 
@@ -230,7 +230,7 @@ const buyerExpense: Composer = (i) => {
   return fin([
     T(l, `The repair or other expense is part of the cost, so the effective cost is the sum.`, `मरम्मत या अन्य खर्च लागत का हिस्सा है, इसलिए प्रभावी लागत दोनों का योग है।`, `ਮੁਰੰਮਤ ਜਾਂ ਹੋਰ ਖ਼ਰਚ ਲਾਗਤ ਦਾ ਹਿੱਸਾ ਹੈ, ਇਸ ਲਈ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਦੋਵਾਂ ਦਾ ਜੋੜ ਹੈ।`),
     math(`${m(p)}+${m(e)}=${m(eff)}`),
-    T(l, `The ${pc(Math.abs(r))} ${r >= 0 ? "profit" : "loss"} is on this effective cost.`, `${pc(Math.abs(r))} ${r >= 0 ? "लाभ" : "हानि"} इसी प्रभावी लागत पर है।`, `${pc(Math.abs(r))} ${r >= 0 ? "ਲਾਭ" : "ਹਾਨੀ"} ਇਸੇ ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ ਹੈ।`),
+    T(l, `The ${pc(Math.abs(r))} ${r >= 0 ? "profit" : "loss"} is on this effective cost.`, `${pc(Math.abs(r))} ${r >= 0 ? "लाभ" : "हानि"} इसी प्रभावी लागत पर है।`, `${pc(Math.abs(r))} ${r >= 0 ? "ਮੁਨਾਫ਼ਾ" : "ਘਾਟਾ"} ਇਸੇ ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ ਹੈ।`),
     math(`${m(eff)}\\times\\frac{${m(100 + r)}}{100}=${m(sp)}`),
     T(l, `So the selling price is ${rs(sp)}.`, `अतः विक्रय मूल्य ${rs(sp)} है।`, `ਇਸ ਲਈ ਵਿਕਰੀ ਮੁੱਲ ${rs(sp)} ਹੈ।`),
   ], i);

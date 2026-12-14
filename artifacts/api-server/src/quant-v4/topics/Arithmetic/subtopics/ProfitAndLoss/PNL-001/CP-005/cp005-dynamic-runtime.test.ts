@@ -183,7 +183,7 @@ const falseCount = runPnlCp005DynamicPipeline({
   questionLanguageId: "PNL-QL-143",
   seed: "cp005-false-count-proof",
 });
-assert.match(falseCount.stem, /items|carton/i);
+assert.match(falseCount.stem, /packets|carton/i);
 
 const falseMetre = runPnlCp005DynamicPipeline({
   questionLanguageId: "PNL-QL-144",
