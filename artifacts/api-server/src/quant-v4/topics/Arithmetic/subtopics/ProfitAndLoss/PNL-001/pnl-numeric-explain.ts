@@ -432,13 +432,53 @@ const REGISTRY: Record<string, Composer> = {
   TWO_SELLING_CONDITIONS_TO_SECOND_RATE: twoSellingConditionsToSecondRate,
 };
 
+// Explain the choice of base or operation alongside the worked figures.
+const englishGuidance: Readonly<Record<string, string>> = {
+  CP_SP_TO_AMOUNT: "Compare what the seller received with what the seller originally paid. The gap gives the amount gained or lost.",
+  CP_SP_TO_RATE: "First find the change in rupees. Then express it as a share of the original cost.",
+  CP_RATE_TO_SP: "Start from the amount paid for the article. A gain raises the selling price and a loss lowers it.",
+  AMOUNT_RATE_TO_CP: "The given amount represents only part of the original cost. Divide by its percentage share to recover the whole.",
+  AMOUNT_CP_TO_RATE: "Think of the cost as the whole and the amount gained or lost as the part to compare with it.",
+  RATE_TO_CP_SP_RATIO: "A ratio stays the same when both prices are scaled together, so we can choose a convenient starting cost.",
+  CP_RATE_TO_AMOUNT: "We need just the change in value. Multiplying the original cost by the rate as a fraction gives that change.",
+  CP_AMOUNT_TO_SP: "The seller must receive more than the original cost to make a profit and less to make a loss.",
+  SP_AMOUNT_TO_CP: "Work backwards from the money received. Undo the gain or loss to get back to the amount originally paid.",
+  "PNL-QL-024": "The profit is already expressed as a share of cost, so we can convert the fraction directly to a percentage.",
+  "PNL-QL-025": "Read the denominator as the original cost in equal parts. The numerator counts how many of those parts were lost.",
+  "PNL-QL-026": "Take the denominator as the selling price in parts. Subtract the profit in parts to find the cost.",
+  "PNL-QL-027": "Here the loss is measured against the selling price. Add the lost parts back to recover the cost.",
+  MP_DISCOUNT_TO_SP: "The price on the tag is the starting point. The buyer pays only the part left after the reduction.",
+  MP_SP_TO_DISCOUNT: "Compare the price on the tag with the price actually paid. The difference is the saving in rupees.",
+  MP_DISCOUNT_TO_AMOUNT: "We need the saving alone. Take the stated share of the price on the tag and stop there.",
+  MP_AMOUNT_TO_DISCOUNT: "To find what fraction of the original bill was saved, compare the saving with the price before the reduction.",
+  MP_AMOUNT_TO_SP: "The amount saved is already given in rupees. Deduct it directly from the price printed on the tag.",
+  BUY_X_GET_Y_TO_EQUIVALENT_DISCOUNT: "The saving is the value of the free articles. Compare it with the usual price of the whole bundle.",
+  BUY_X_GET_Y_TO_EFFECTIVE_UNIT_PRICE: "Spread the bill equally over every article taken home, including those supplied free of charge.",
+  CASHBACK_TO_EFFECTIVE_PRICE: "Track the money in both directions. The difference between what leaves the account and what returns is the actual cost.",
+  CASHBACK_PERCENT_TO_EFFECTIVE_PRICE: "First convert the promised share of the payment into rupees. Only then can we deduct it from the bill.",
+  DISCOUNT_THEN_FLAT_COUPON_TO_EFFECTIVE_PRICE: "The order matters because using the coupon first would reduce the amount on which the percentage discount is calculated.",
+  COUPON_MINIMUM_SPEND_TO_EFFECTIVE_PRICE: "Check eligibility against the bill before applying the coupon. A bill exactly at the minimum also qualifies.",
+  DISCOUNT_FRACTION_TO_PERCENT: "The fraction already describes the saving. Express the same share out of a hundred to get the discount rate.",
+  GROSS_SP_AND_COMMISSION_TO_NET_RECEIPT: "The agent keeps a share of the sale proceeds. The seller receives only what remains after that deduction.",
+  FALSE_QUANTITY_TO_EFFECTIVE_PRICE_PER_TRUE_QUANTITY: "Find the price per unit actually delivered, then scale it to the full quantity the customer expected.",
+  PURCHASE_AND_OVERHEAD_RATE_TO_EFFECTIVE_COST: "The purchase price covers the item alone. Convert the additional charge to rupees before adding it to the purchase price.",
+  EFFECTIVE_COST_AND_RATE_TO_SELLING_PRICE: "The seller must account for every expense before measuring the gain or loss on the transaction.",
+  TOTAL_RECOVERY_AND_RATE_TO_EFFECTIVE_COST: "Work backwards by expressing the money recovered as a share of the original cost, then divide by that share.",
+  MIXED_FLAT_PERCENT_OVERHEAD_TO_EFFECTIVE_COST: "Keep fixed charges separate from percentage charges until each expense is in rupees. Count each charge only once.",
+  EFFECTIVE_COST_AND_PURCHASE_TO_TOTAL_EXPENSE: "The full cost includes both the purchase and the extra charges. Removing the purchase leaves just those charges.",
+  BREAK_EVEN_QUANTITY_TO_FIXED_COST: "At break-even, the amount left after paying all variable costs exactly covers the fixed costs.",
+  ACTUAL_AND_BREAK_EVEN_REVENUE_TO_MARGIN_OF_SAFETY: "We want the amount by which sales can fall before the business starts losing money.",
+};
+
 /** Returns a number-specific explanation, or null to keep the existing one. */
 export function composePnlNumericExplanation(taskKind: string, input: PnlExplainInput): string | null {
   const composer = REGISTRY[taskKind] ?? CP002_COMPOSERS[taskKind] ?? CP003_COMPOSERS[taskKind] ?? CP004_COMPOSERS[taskKind] ?? CP005_COMPOSERS[taskKind] ?? CP006_COMPOSERS[taskKind];
   if (!composer) return null;
   try {
     const out = composer(input);
-    return out && !/NaN|undefined|Infinity/.test(out) ? out : null;
+    if (!out || /NaN|undefined|Infinity/.test(out)) return null;
+    const guidance = input.language === "en" && (englishGuidance[input.qlId] ?? englishGuidance[taskKind]);
+    return guidance ? out.replace("\n\n", "\n\n" + guidance + "\n\n") : out;
   } catch {
     return null;
   }

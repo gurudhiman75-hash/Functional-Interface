@@ -990,6 +990,11 @@
         "contextFamily": "travel offer – travel suitcase (3)",
         "blocks": [
           {
+            "type": "caselet",
+            "title": "ਸੂਟਕੇਸ ਦੀ ਵਿਕਰੀ",
+            "paragraphSource": "caseletData"
+          },
+          {
             "type": "paragraph",
             "content": "ਇੱਕ ਪ੍ਰਚੂਨ ਵਿਕਰੇਤਾ ਇੱਕ ਟ੍ਰੈਵਲ ਸੂਟਕੇਸ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ। ਉਹ ਅੰਕਿਤ ਮੁੱਲ ਲਾਗਤ ਤੋਂ {markupPercent}% ਵੱਧ ਰੱਖਦਾ ਹੈ ਅਤੇ ਇਸ਼ਤਿਹਾਰੀ {discountPercent}% ਛੂਟ ਅੰਕਿਤ ਮੁੱਲ 'ਤੇ ਦਿੰਦਾ ਹੈ।"
           }

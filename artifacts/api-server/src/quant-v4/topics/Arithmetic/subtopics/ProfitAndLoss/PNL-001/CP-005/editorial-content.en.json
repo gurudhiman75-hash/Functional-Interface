@@ -156,7 +156,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A dealer buys fertilizer at ₹{costPricePerTrueQuantity} per {trueQuantity} kg and bills each bag at ₹{quotedSellingPricePerNominalQuantity}, where a bag is supposed to hold {trueQuantity} kg."
+            "content": "A farm supplier buys fertilizer at ₹{costPricePerTrueQuantity} per {trueQuantity} kg and bills each bag at ₹{quotedSellingPricePerNominalQuantity}, where a bag is supposed to hold {trueQuantity} kg."
           }
         ],
         "prompt": "How many kg should each bag actually contain so that he makes an actual {targetRatePercent}% {targetDirection}?"
@@ -260,7 +260,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A dealer pays ₹{purchasePricePerNominalQuantity} for {nominalQuantity} litres of milk but receives {receivedQuantity} litres. He sells it in {nominalQuantity}-litre lots at ₹{sellingPricePerNominalQuantity} per lot, giving only {deliveredQuantity} litres in each lot."
+            "content": "A shopkeeper pays ₹{purchasePricePerNominalQuantity} for {nominalQuantity} litres of milk but receives {receivedQuantity} litres. He sells it in {nominalQuantity}-litre lots at ₹{sellingPricePerNominalQuantity} per lot, giving only {deliveredQuantity} litres in each lot."
           }
         ],
         "prompt": "Find his actual profit or loss percentage."
@@ -331,7 +331,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A dealer buys sugar at ₹{costPricePerTrueQuantity} per {trueQuantity} kg. He gives only {deliveredQuantity} kg for every {trueQuantity} kg he bills and allows a {discountPercent}% discount on the marked price."
+            "content": "A grocer buys sugar at ₹{costPricePerTrueQuantity} per {trueQuantity} kg. He gives only {deliveredQuantity} kg for every {trueQuantity} kg he bills and allows a {discountPercent}% discount on the marked price."
           }
         ],
         "prompt": "By what percentage above cost should he mark the sugar to make an actual {targetRatePercent}% {targetDirection}?"
@@ -444,7 +444,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A dealer buys cattle feed at ₹{costPricePerTrueQuantity} per {trueQuantity} kg. He changes the price by {priceChangePercent}% ({priceDirection}) and delivers {shortQuantityPercent}% less feed than billed."
+            "content": "A feed supplier buys cattle feed at ₹{costPricePerTrueQuantity} per {trueQuantity} kg. He changes the price by {priceChangePercent}% ({priceDirection}) and delivers {shortQuantityPercent}% less feed than billed."
           }
         ],
         "prompt": "Find his actual profit or loss percentage."
@@ -512,7 +512,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A dealer sells rice and declares a {declaredRatePercent}% {declaredDirection}. He bills for {trueQuantity} kg but wants his actual result to be {actualRatePercent}% {actualDirection}."
+            "content": "A rice merchant sells rice and declares a {declaredRatePercent}% {declaredDirection}. He bills for {trueQuantity} kg but wants his actual result to be {actualRatePercent}% {actualDirection}."
           }
         ],
         "prompt": "How many kg should he actually deliver for every {trueQuantity} kg billed?"
@@ -614,7 +614,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A dealer charges ₹{quotedSellingPricePerNominalQuantity} for {trueQuantity} kg of flour but supplies only {deliveredQuantity} kg. His actual {actualDirection} on the sale is ₹{actualAmount}."
+            "content": "A shopkeeper charges ₹{quotedSellingPricePerNominalQuantity} for {trueQuantity} kg of flour but supplies only {deliveredQuantity} kg. His actual {actualDirection} on the sale is ₹{actualAmount}."
           }
         ],
         "prompt": "Find his true cost price per {trueQuantity} kg."
@@ -933,7 +933,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A dealer charges for {trueQuantity} kg but supplies only {deliveredQuantity} kg."
+            "content": "A grocer charges for {trueQuantity} kg but supplies only {deliveredQuantity} kg."
           },
           {
             "type": "statements",
@@ -1013,7 +1013,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A dealer charges for {trueQuantityExpression} kg, supplies {deliveredQuantityExpression} kg, and earns an actual profit of {actualRatePercent}%."
+            "content": "A wholesaler charges for {trueQuantityExpression} kg, supplies {deliveredQuantityExpression} kg, and earns an actual profit of {actualRatePercent}%."
           },
           {
             "type": "equation",

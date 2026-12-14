@@ -989,6 +989,11 @@
         "contextFamily": "travel offer – travel suitcase (3)",
         "blocks": [
           {
+            "type": "caselet",
+            "title": "Suitcase sale",
+            "paragraphSource": "caseletData"
+          },
+          {
             "type": "paragraph",
             "content": "A retailer buys a travel suitcase for ₹{costPrice}. He fixes the marked price {markupPercent}% above cost, and the advertised discount of {discountPercent}% is taken on the marked price."
           }

@@ -149,9 +149,11 @@ for (
       taskSpecificCorrections += 1;
       assert.equal(
         candidateEntry.explanation.steps.length,
-        1,
-        `${qlId}: corrected native explanation must match the one-step English task.`,
+        2,
+        `${qlId}: corrected native explanation must include the calculation and its check.`,
       );
+      assert.equal(candidateEntry.explanation.steps[1]?.equationLatex,
+        qlId === "PNL-QL-165" ? "C+e=E" : "R_A-MOS=R_{BE}");
       const sourceEquation = sourceEntry.explanation.steps.find(
         (step) => step.equationLatex,
       )?.equationLatex;

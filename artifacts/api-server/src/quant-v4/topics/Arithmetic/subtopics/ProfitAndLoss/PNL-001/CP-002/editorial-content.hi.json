@@ -990,6 +990,11 @@
         "contextFamily": "travel offer – travel suitcase (3)",
         "blocks": [
           {
+            "type": "caselet",
+            "title": "सूटकेस की बिक्री",
+            "paragraphSource": "caseletData"
+          },
+          {
             "type": "paragraph",
             "content": "एक खुदरा विक्रेता एक ट्रैवल सूटकेस ₹{costPrice} में खरीदता है। वह अंकित मूल्य लागत से {markupPercent}% अधिक रखता है और विज्ञापित {discountPercent}% छूट अंकित मूल्य पर देता है।"
           }

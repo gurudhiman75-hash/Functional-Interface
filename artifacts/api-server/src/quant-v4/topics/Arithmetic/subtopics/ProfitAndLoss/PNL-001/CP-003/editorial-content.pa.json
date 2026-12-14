@@ -812,6 +812,10 @@
           {
             "type": "paragraph",
             "content": "ਬਾਕੀ {unknownQuantity} ਇਕਾਈਆਂ ਦੀ ਲਾਗਤ ₹{unknownUnitCostPrice} ਪ੍ਰਤੀ ਇਕਾਈ ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ 'ਤੇ x% {unknownDirection} ਹੁੰਦਾ ਹੈ।"
+          },
+          {
+            "type": "equation",
+            "latex": "C_2={unknownQuantity}\\times {unknownUnitCostPrice}"
           }
         ],
         "prompt": "ਜੇ ਪੂਰੇ ਮਾਲ 'ਤੇ ਕੁੱਲ ਨਤੀਜਾ {targetRatePercent}% {targetDirection} ਹੋਵੇ, ਤਾਂ x ਦਾ ਮੁੱਲ ਪਤਾ ਕਰੋ।"

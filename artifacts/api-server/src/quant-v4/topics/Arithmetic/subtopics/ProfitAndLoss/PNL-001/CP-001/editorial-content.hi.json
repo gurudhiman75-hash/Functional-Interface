@@ -1098,6 +1098,10 @@
           {
             "type": "paragraph",
             "content": "वाटर पंप के {firstRatePercent}% लाभ और {secondRatePercent}% हानि पर विक्रय मूल्यों में ₹{sellingPriceDifference} का अंतर है।"
+          },
+          {
+            "type": "equation",
+            "latex": "S_1=C\\left(1+\\frac{{firstRatePercent}}{100}\\right),\\qquad S_2=C\\left(1-\\frac{{secondRatePercent}}{100}\\right)"
           }
         ],
         "prompt": "क्रय मूल्य ज्ञात कीजिए।"
