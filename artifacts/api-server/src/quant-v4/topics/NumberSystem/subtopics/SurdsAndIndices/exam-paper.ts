@@ -79,7 +79,7 @@ export function examPaper(q: SriDiscoveryQuestion, language: "en" | "hi" | "pa")
     const irrationalKey = id === "C007-D" ? "SURD" : "IRRATIONAL";
     labels[irrationalKey] = t("It is irrational.", "यह अपरिमेय है।", "ਇਹ ਅਪਰਿਮੇਯ ਹੈ।");
     labels[id === "C007-D" ? "IRRATIONAL" : "SURD"] = t(
-      "It is undefined.",
+      "It has no defined value.",
       "यह अपरिभाषित है।",
       "ਇਹ ਅਪਰਿਭਾਸ਼ਿਤ ਹੈ।",
     );
