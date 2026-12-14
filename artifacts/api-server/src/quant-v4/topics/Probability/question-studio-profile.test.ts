@@ -33,6 +33,7 @@ async function main() {
     examProfile: "SSC_CGL_CHSL",
     count: 3,
     seed: "question-studio:ssc",
+    questionLanguageId: "PRB-QL-204", // Exercise a previously approved entry.
   } as any);
   const bank = await generateQuestion({
     packageId: "PRB-002",

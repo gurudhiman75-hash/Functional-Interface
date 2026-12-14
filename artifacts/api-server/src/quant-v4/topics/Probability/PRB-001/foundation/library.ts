@@ -8,4 +8,4 @@ import coverageTargets from "../coverage-targets.library.json";
 import distributionTargets from "../distribution-targets.library.json";
 import { validateProbabilityLibraries } from "../../shared/library";
 import type { ProbabilityPackageLibraries } from "../../shared/types";
-export const PRB_001_LIBRARIES: ProbabilityPackageLibraries = validateProbabilityLibraries({ packageId: "PRB-001", registry: taskRegistry.entries as ProbabilityPackageLibraries["registry"], language: questionLanguage.entries as ProbabilityPackageLibraries["language"], variables: variableRanges, experimentDomains, eventStrategies, distractorStrategies, coverageTargets, distributionTargets }, 120);
+export const PRB_001_LIBRARIES: ProbabilityPackageLibraries = validateProbabilityLibraries({ packageId: "PRB-001", registry: taskRegistry.entries as ProbabilityPackageLibraries["registry"], language: questionLanguage.entries as ProbabilityPackageLibraries["language"], variables: variableRanges, experimentDomains, eventStrategies, distractorStrategies, coverageTargets, distributionTargets }, 130);

@@ -24,7 +24,7 @@ function factLine(k: number): string {
   return `${k}! = ${shown} = ${fact(k)}`;
 }
 const descending = (n: number, r: number) => Array.from({ length: r }, (_, i) => n - i);
-const bin = (n: number, r: number) => `\\binom{${n}}{${r}}`;
+const bin = (n: number, r: number) => `{}^{${n}}C_{${r}}`;
 const perm = (n: number, r: number) => `{}^{${n}}P_{${r}}`;
 const binValue = (n: number, r: number) => { let v = 1; for (let i = 0; i < r; i++) v = (v * (n - i)) / (i + 1); return Math.round(v); };
 const permValue = (n: number, r: number) => prod(descending(n, r));
@@ -253,15 +253,15 @@ function build(q: Pnc001QuestionPackage): { parts: Parts; value: number } | null
       const value = isN ? n : r;
       const expr = `${bin(n, r)} = \\frac{${join(descending(n, r))}}{${r}!} = ${t}`;
       return { value, parts: isN ? [
-        [`${M(`\\binom{n}{${r}} = ${t}`)}: try values of n until the combination equals ${t}.`,
-          `${M(`\\binom{n}{${r}} = ${t}`)}: n के मान आज़माएँ जब तक संयोजन ${t} न हो जाए।`,
-          `${M(`\\binom{n}{${r}} = ${t}`)}: n ਦੇ ਮੁੱਲ ਅਜ਼ਮਾਓ ਜਦੋਂ ਤੱਕ ਸੰਯੋਜਨ ${t} ਨਾ ਹੋ ਜਾਵੇ।`],
+        [`${M(`{}^{n}C_{${r}} = ${t}`)}: try values of n until the combination equals ${t}.`,
+          `${M(`{}^{n}C_{${r}} = ${t}`)}: n के मान आज़माएँ जब तक संयोजन ${t} न हो जाए।`,
+          `${M(`{}^{n}C_{${r}} = ${t}`)}: n ਦੇ ਮੁੱਲ ਅਜ਼ਮਾਓ ਜਦੋਂ ਤੱਕ ਸੰਯੋਜਨ ${t} ਨਾ ਹੋ ਜਾਵੇ।`],
         [`${M(expr)}, so n = ${n}.`, `${M(expr)}, इसलिए n = ${n}।`, `${M(expr)}, ਇਸ ਲਈ n = ${n}।`],
         ans(value),
       ] : [
-        [`${M(`\\binom{${n}}{r} = ${t}`)}: r is limited to the lower half, so try r = 1, 2, 3, … in that range.`,
-          `${M(`\\binom{${n}}{r} = ${t}`)}: r निचले आधे भाग तक सीमित है, इसलिए उस सीमा में r = 1, 2, 3, … आज़माएँ।`,
-          `${M(`\\binom{${n}}{r} = ${t}`)}: r ਹੇਠਲੇ ਅੱਧ ਤੱਕ ਸੀਮਿਤ ਹੈ, ਇਸ ਲਈ ਉਸ ਸੀਮਾ ਵਿੱਚ r = 1, 2, 3, … ਅਜ਼ਮਾਓ।`],
+        [`${M(`{}^{${n}}C_{r} = ${t}`)}: r is limited to the lower half, so try r = 1, 2, 3, … in that range.`,
+          `${M(`{}^{${n}}C_{r} = ${t}`)}: r निचले आधे भाग तक सीमित है, इसलिए उस सीमा में r = 1, 2, 3, … आज़माएँ।`,
+          `${M(`{}^{${n}}C_{r} = ${t}`)}: r ਹੇਠਲੇ ਅੱਧ ਤੱਕ ਸੀਮਿਤ ਹੈ, ਇਸ ਲਈ ਉਸ ਸੀਮਾ ਵਿੱਚ r = 1, 2, 3, … ਅਜ਼ਮਾਓ।`],
         [`${M(expr)}, so r = ${r}.`, `${M(expr)}, इसलिए r = ${r}।`, `${M(expr)}, ਇਸ ਲਈ r = ${r}।`],
         ans(value),
       ] };
@@ -542,7 +542,7 @@ function mathInProse(line: string): string {
   return line.split(/(\\\(.*?\\\))/u).map((seg, i) => {
     if (i % 2 === 1) return seg;
     return seg
-      .replace(/C\(n, r\) = C\(n, n − r\)/gu, "\\(\\binom{n}{r} = \\binom{n}{n-r}\\)")
+      .replace(/C\(n, r\) = C\(n, n − r\)/gu, "\\({}^{n}C_{r} = {}^{n}C_{n-r}\\)")
       .replace(/\b([01]!) = 1/gu, "\\($1 = 1\\)")
       .replace(/\(n − 2\)!/gu, "\\((n-2)!\\)")
       .replace(/\bn\(n − 1\)/gu, "\\(n(n-1)\\)")

@@ -647,6 +647,90 @@
       }
     },
     {
+      "qlId": "PRB-QL-125",
+      "locale": "en",
+      "stemTemplateId": "PRB-QL-125-STEM-1",
+      "stemTemplate": "Roll a fair six-sided die independently {rolls} times. What is the probability of rolling at least one number greater than {limit}?",
+      "contextFamily": "COMPLEMENT",
+      "eventWording": "Die Threshold Hit",
+      "explanationLead": "Count the opposite event first.",
+      "terminology": {
+        "probability": "probability",
+        "event": "event",
+        "sampleSpace": "sample space"
+      }
+    },
+    {
+      "qlId": "PRB-QL-126",
+      "locale": "en",
+      "stemTemplateId": "PRB-QL-126-STEM-1",
+      "stemTemplate": "A fair spinner has {size} equal sectors, of which {marked} are shaded. It is spun twice independently. What is the probability of landing on a shaded sector at least once?",
+      "contextFamily": "COMPLEMENT",
+      "eventWording": "Shaded Spin Hit",
+      "explanationLead": "Count the opposite event first.",
+      "terminology": {
+        "probability": "probability",
+        "event": "event",
+        "sampleSpace": "sample space"
+      }
+    },
+    {
+      "qlId": "PRB-QL-127",
+      "locale": "en",
+      "stemTemplateId": "PRB-QL-127-STEM-1",
+      "stemTemplate": "A box holds {size} tickets, including {marked} winning tickets. Two tickets are drawn at random without replacement. What is the probability of drawing at least one winning ticket?",
+      "contextFamily": "COMPLEMENT",
+      "eventWording": "Prize In Two Draws",
+      "explanationLead": "Count the opposite event first.",
+      "terminology": {
+        "probability": "probability",
+        "event": "event",
+        "sampleSpace": "sample space"
+      }
+    },
+    {
+      "qlId": "PRB-QL-128",
+      "locale": "en",
+      "stemTemplateId": "PRB-QL-128-STEM-1",
+      "stemTemplate": "An integer is chosen at random from 1 to {upper}, inclusive. What is the probability that it is divisible by neither {a} nor {b}?",
+      "contextFamily": "COMPLEMENT",
+      "eventWording": "Neither Multiple",
+      "explanationLead": "Count the opposite event first.",
+      "terminology": {
+        "probability": "probability",
+        "event": "event",
+        "sampleSpace": "sample space"
+      }
+    },
+    {
+      "qlId": "PRB-QL-129",
+      "locale": "en",
+      "stemTemplateId": "PRB-QL-129-STEM-1",
+      "stemTemplate": "Three customers independently choose a delivery day. Each of the {size} available days is equally likely for each customer. What is the probability that at least two customers choose the same day?",
+      "contextFamily": "COMPLEMENT",
+      "eventWording": "Shared Day",
+      "explanationLead": "Count the opposite event first.",
+      "terminology": {
+        "probability": "probability",
+        "event": "event",
+        "sampleSpace": "sample space"
+      }
+    },
+    {
+      "qlId": "PRB-QL-130",
+      "locale": "en",
+      "stemTemplateId": "PRB-QL-130-STEM-1",
+      "stemTemplate": "A student guesses independently on {items} questions. Each question has {choices} equally likely choices and exactly one correct answer. What is the probability of at least one correct guess?",
+      "contextFamily": "COMPLEMENT",
+      "eventWording": "Correct Guess",
+      "explanationLead": "Count the opposite event first.",
+      "terminology": {
+        "probability": "probability",
+        "event": "event",
+        "sampleSpace": "sample space"
+      }
+    },
+    {
       "qlId": "PRB-QL-201",
       "locale": "en",
       "stemTemplateId": "PRB-QL-201-STEM-1",
@@ -976,6 +1060,62 @@
       "contextFamily": "REVERSE_STANDARD_EXPERIMENT",
       "eventWording": "Reverse Spinner Count",
       "explanationLead": "First identify the favourable outcome.",
+      "terminology": {
+        "probability": "probability",
+        "event": "event",
+        "sampleSpace": "sample space"
+      }
+    },
+    {
+      "qlId": "PRB-QL-225",
+      "locale": "en",
+      "stemTemplateId": "PRB-QL-225-STEM-1",
+      "stemTemplate": "Two fair six-sided dice are rolled independently. What is the probability that the sum is at least {limit} and the numbers are different?",
+      "contextFamily": "RESTRICTED_COUNTING",
+      "eventWording": "Distinct Dice Tail",
+      "explanationLead": "Apply both conditions before counting.",
+      "terminology": {
+        "probability": "probability",
+        "event": "event",
+        "sampleSpace": "sample space"
+      }
+    },
+    {
+      "qlId": "PRB-QL-226",
+      "locale": "en",
+      "stemTemplateId": "PRB-QL-226-STEM-1",
+      "stemTemplate": "Two fair six-sided dice are rolled independently. What is the probability that the numbers are different and their product is divisible by {divisor}?",
+      "contextFamily": "RESTRICTED_COUNTING",
+      "eventWording": "Distinct Dice Multiple",
+      "explanationLead": "Apply both conditions before counting.",
+      "terminology": {
+        "probability": "probability",
+        "event": "event",
+        "sampleSpace": "sample space"
+      }
+    },
+    {
+      "qlId": "PRB-QL-227",
+      "locale": "en",
+      "stemTemplateId": "PRB-QL-227-STEM-1",
+      "stemTemplate": "Three fair six-sided dice are rolled independently. What is the probability that exactly two dice show the same number and the sum of all three numbers is {target}?",
+      "contextFamily": "RESTRICTED_COUNTING",
+      "eventWording": "Pair With Sum",
+      "explanationLead": "Apply both conditions before counting.",
+      "terminology": {
+        "probability": "probability",
+        "event": "event",
+        "sampleSpace": "sample space"
+      }
+    },
+    {
+      "qlId": "PRB-QL-228",
+      "locale": "en",
+      "stemTemplateId": "PRB-QL-228-STEM-1",
+      "stemTemplate": "One ticket is drawn at random from tickets numbered consecutively from 1 to {upper}. What is the probability that its number is divisible by exactly one of {a} and {b}?",
+      "contextFamily": "RESTRICTED_COUNTING",
+      "eventWording": "Exclusive Multiple",
+      "explanationLead": "Apply both conditions before counting.",
       "terminology": {
         "probability": "probability",
         "event": "event",

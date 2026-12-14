@@ -10,7 +10,7 @@ const cases = [
   {
     source: "The unit digit has 2 even choices. After fixing it, the remaining 3 positions can be filled in 6 ways.",
     hi: "इकाई स्थान के लिए 2 सम अंकों के विकल्प हैं। इसे तय करने के बाद बाकी 3 स्थानों को 6 तरीकों से भरा जा सकता है।",
-    pa: "ਇਕਾਈ ਸਥਾਨ ਲਈ 2 ਜੋੜੇ ਅੰਕਾਂ ਦੀਆਂ ਚੋਣਾਂ ਹਨ। ਇਸ ਨੂੰ ਨਿਰਧਾਰਤ ਕਰਨ ਤੋਂ ਬਾਅਦ ਬਾਕੀ 3 ਸਥਾਨ 6 ਤਰੀਕਿਆਂ ਨਾਲ ਭਰੇ ਜਾ ਸਕਦੇ ਹਨ।",
+    pa: "ਇਕਾਈ ਸਥਾਨ ਲਈ 2 ਜਿਸਤ ਅੰਕਾਂ ਦੀਆਂ ਚੋਣਾਂ ਹਨ। ਇਸ ਨੂੰ ਨਿਰਧਾਰਤ ਕਰਨ ਤੋਂ ਬਾਅਦ ਬਾਕੀ 3 ਸਥਾਨ 6 ਤਰੀਕਿਆਂ ਨਾਲ ਭਰੇ ਜਾ ਸਕਦੇ ਹਨ।",
   },
   {
     source: "Use the complement. Committees containing no woman are all-men committees: 15.",

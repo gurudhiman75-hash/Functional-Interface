@@ -24,10 +24,10 @@ const manifest = buildProbabilityMultilingualManifest();
 const summary = getProbabilityMultilingualReadinessSummary();
 
 assert(PROBABILITY_LANGUAGES.join(",") === "en,hi,pa", "Probability language order changed.");
-assert(summary.englishQlCount === 216, `Expected 216 English QLs, found ${summary.englishQlCount}.`);
-assert(summary.manifestEntryCount === 648, `Expected 648 language records, found ${summary.manifestEntryCount}.`);
-assert(summary.pendingHindiCount === 216, `Expected 216 pending Hindi entries, found ${summary.pendingHindiCount}.`);
-assert(summary.pendingPunjabiCount === 216, `Expected 216 pending Punjabi entries, found ${summary.pendingPunjabiCount}.`);
+assert(summary.englishQlCount === 226, `Expected 226 English QLs, found ${summary.englishQlCount}.`);
+assert(summary.manifestEntryCount === 678, `Expected 678 language records, found ${summary.manifestEntryCount}.`);
+assert(summary.pendingHindiCount === 226, `Expected 226 pending Hindi entries, found ${summary.pendingHindiCount}.`);
+assert(summary.pendingPunjabiCount === 226, `Expected 226 pending Punjabi entries, found ${summary.pendingPunjabiCount}.`);
 assert(
   summary.questionStudioEnabledLanguages.length === 1 &&
     summary.questionStudioEnabledLanguages[0] === "en",

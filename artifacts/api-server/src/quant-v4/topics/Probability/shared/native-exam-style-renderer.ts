@@ -116,7 +116,7 @@ function objectContext(source: ProbabilityQuestion, language: ProbabilityNativeL
     singular: "ਗੇਂਦ",
     plural: "ਗੇਂਦਾਂ",
     redBlueComposition: (red, blue) => `${red} ਲਾਲ ਅਤੇ ${blue} ਨੀਲੀਆਂ ਗੇਂਦਾਂ`,
-    oneSelected: "ਇੱਕ ਗੇਂਦ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢੀ ਜਾਂਦੀ ਹੈ",
+    oneSelected: "ਇੱਕ ਗੇਂਦ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਕੱਢੀ ਜਾਂਦੀ ਹੈ",
     oneSelectedAndReplaced: "ਇੱਕ ਗੇਂਦ ਕੱਢ ਕੇ ਵਾਪਸ ਰੱਖ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ, ਫਿਰ ਦੂਜੀ ਗੇਂਦ ਕੱਢੀ ਜਾਂਦੀ ਹੈ",
     twoSelectedWithoutReplacement: "ਦੋ ਗੇਂਦਾਂ ਇੱਕ ਤੋਂ ਬਾਅਦ ਇੱਕ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਕੱਢੀਆਂ ਜਾਂਦੀਆਂ ਹਨ",
     selectedTogether: (draw) => `${draw} ਗੇਂਦਾਂ ਇਕੱਠੀਆਂ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਕੱਢੀਆਂ ਜਾਂਦੀਆਂ ਹਨ`,
@@ -132,7 +132,7 @@ function objectContext(source: ProbabilityQuestion, language: ProbabilityNativeL
     singular: "ਕੰਚਾ",
     plural: "ਕੰਚੇ",
     redBlueComposition: (red, blue) => `${red} ਲਾਲ ਅਤੇ ${blue} ਨੀਲੇ ਕੰਚੇ`,
-    oneSelected: "ਇੱਕ ਕੰਚਾ ਬੇਤਰਤੀਬੀ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ",
+    oneSelected: "ਇੱਕ ਕੰਚਾ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ",
     oneSelectedAndReplaced: "ਇੱਕ ਕੰਚਾ ਚੁਣ ਕੇ ਵਾਪਸ ਰੱਖ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ, ਫਿਰ ਦੂਜਾ ਕੰਚਾ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ",
     twoSelectedWithoutReplacement: "ਦੋ ਕੰਚੇ ਇੱਕ ਤੋਂ ਬਾਅਦ ਇੱਕ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਚੁਣੇ ਜਾਂਦੇ ਹਨ",
     selectedTogether: (draw) => `${draw} ਕੰਚੇ ਇਕੱਠੇ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਚੁਣੇ ਜਾਂਦੇ ਹਨ`,
@@ -148,7 +148,7 @@ function objectContext(source: ProbabilityQuestion, language: ProbabilityNativeL
     singular: "ਪੈਨ",
     plural: "ਪੈਨ",
     redBlueComposition: (red, blue) => `${red} ਲਾਲ ਅਤੇ ${blue} ਨੀਲੇ ਪੈਨ`,
-    oneSelected: "ਇੱਕ ਪੈਨ ਬੇਤਰਤੀਬੀ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ",
+    oneSelected: "ਇੱਕ ਪੈਨ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ",
     oneSelectedAndReplaced: "ਇੱਕ ਪੈਨ ਚੁਣ ਕੇ ਵਾਪਸ ਰੱਖ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ, ਫਿਰ ਦੂਜਾ ਪੈਨ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ",
     twoSelectedWithoutReplacement: "ਦੋ ਪੈਨ ਇੱਕ ਤੋਂ ਬਾਅਦ ਇੱਕ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਚੁਣੇ ਜਾਂਦੇ ਹਨ",
     selectedTogether: (draw) => `${draw} ਪੈਨ ਇਕੱਠੇ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਚੁਣੇ ਜਾਂਦੇ ਹਨ`,
@@ -164,7 +164,7 @@ function objectContext(source: ProbabilityQuestion, language: ProbabilityNativeL
     singular: "ਰੰਗੀਨ ਪੱਥਰ",
     plural: "ਰੰਗੀਨ ਪੱਥਰ",
     redBlueComposition: (red, blue) => `${red} ਲਾਲ ਅਤੇ ${blue} ਨੀਲੇ ਰੰਗੀਨ ਪੱਥਰ`,
-    oneSelected: "ਇੱਕ ਰੰਗੀਨ ਪੱਥਰ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ",
+    oneSelected: "ਇੱਕ ਰੰਗੀਨ ਪੱਥਰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ",
     oneSelectedAndReplaced: "ਇੱਕ ਰੰਗੀਨ ਪੱਥਰ ਕੱਢ ਕੇ ਵਾਪਸ ਰੱਖ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ, ਫਿਰ ਦੂਜਾ ਰੰਗੀਨ ਪੱਥਰ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ",
     twoSelectedWithoutReplacement: "ਦੋ ਰੰਗੀਨ ਪੱਥਰ ਇੱਕ ਤੋਂ ਬਾਅਦ ਇੱਕ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਕੱਢੇ ਜਾਂਦੇ ਹਨ",
     selectedTogether: (draw) => `${draw} ਰੰਗੀਨ ਪੱਥਰ ਇਕੱਠੇ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਕੱਢੇ ਜਾਂਦੇ ਹਨ`,
@@ -202,7 +202,7 @@ function renderObjectStem(source: ProbabilityQuestion, language: ProbabilityNati
       const ratio = `${red / divisor}:${blue / divisor}`;
       return language === "hi"
         ? `एक पात्र में लाल और नीले ${context.plural} का अनुपात ${ratio} है। एक ${context.singular} यादृच्छिक रूप से चुना जाता है। उसके लाल होने की प्रायिकता क्या है?`
-        : `ਇੱਕ ਭਾਂਡੇ ਵਿੱਚ ਲਾਲ ਅਤੇ ਨੀਲੇ ${context.plural} ਦਾ ਅਨੁਪਾਤ ${ratio} ਹੈ। ਇੱਕ ${context.singular} ਬੇਤਰਤੀਬੀ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਉਸ ਦੇ ਲਾਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+        : `ਇੱਕ ਭਾਂਡੇ ਵਿੱਚ ਲਾਲ ਅਤੇ ਨੀਲੇ ${context.plural} ਦਾ ਅਨੁਪਾਤ ${ratio} ਹੈ। ਇੱਕ ${context.singular} ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਉਸ ਦੇ ਲਾਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
     }
     return language === "hi"
       ? `${opening} ${context.oneSelected}। उसके लाल होने की ${probability} क्या है?`
@@ -310,7 +310,7 @@ function propertyCondition(source: ProbabilityQuestion, language: ProbabilityNat
     if (property === "LESS_THAN") return `${num(source, "threshold")} से छोटा`;
     if (property === "DIVISIBLE") return `${num(source, "divisor")} से विभाज्य`;
   } else {
-    if (property === "EVEN") return "ਜੋੜੀ";
+    if (property === "EVEN") return "ਜਿਸਤ";
     if (property === "PRIME") return "ਅਭਾਜ";
     if (property === "COMPOSITE") return "ਸੰਯੁਕਤ";
     if (property === "GREATER_THAN") return `${num(source, "threshold")} ਤੋਂ ਵੱਡਾ`;
@@ -324,8 +324,8 @@ function renderNumberTicketStem(source: ProbabilityQuestion, language: Probabili
   const lower = num(source, "lower", 1), upper = num(source, "upper");
   const condition = propertyCondition(source, language);
   return language === "hi"
-    ? `${lower} से ${upper} तक क्रमांकित टिकटों को अच्छी तरह मिलाया जाता है और एक टिकट यादृच्छिक रूप से निकाला जाता है। उसके क्रमांक के ${condition} होने की प्रायिकता क्या है?`
-    : `${lower} ਤੋਂ ${upper} ਤੱਕ ਨੰਬਰ ਲੱਗੇ ਟਿਕਟਾਂ ਨੂੰ ਚੰਗੀ ਤਰ੍ਹਾਂ ਮਿਲਾਇਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਇੱਕ ਟਿਕਟ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਉਸ ਦੇ ਨੰਬਰ ਦੇ ${condition} ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+    ? `${lower} से ${upper} तक क्रमांकित टिकटों में से एक टिकट यादृच्छिक रूप से निकाला जाता है। इस टिकट के क्रमांक के ${condition} होने की प्रायिकता क्या है?`
+    : `${lower} ਤੋਂ ${upper} ਤੱਕ ਨੰਬਰਾਂ ਵਾਲੀਆਂ ਟਿਕਟਾਂ ਵਿੱਚੋਂ ਇੱਕ ਟਿਕਟ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਕੱਢੀ ਜਾਂਦੀ ਹੈ। ਇਸ ਟਿਕਟ ਦਾ ਨੰਬਰ ${condition} ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
 }
 
 function renderCertaintyStem(source: ProbabilityQuestion, language: ProbabilityNativeLanguage): string {
@@ -339,7 +339,7 @@ function renderCertaintyStem(source: ProbabilityQuestion, language: ProbabilityN
   if (language === "hi") {
     if (greater) condition = `${greater[1]} से बड़ा`;
     else if (less) condition = `${less[1]} से छोटा`;
-    else if (notExceeding) condition = `${notExceeding[1]} से अधिक न होने वाला`;
+    else if (notExceeding) condition = `${notExceeding[1]} या उससे छोटा`;
     else if (divisible) condition = `${divisible[1]} से विभाज्य`;
     else if (/^an? even integer$/u.test(label)) condition = "सम";
     else if (/^an? odd integer$/u.test(label)) condition = "विषम";
@@ -350,14 +350,14 @@ function renderCertaintyStem(source: ProbabilityQuestion, language: ProbabilityN
   }
   if (greater) condition = `${greater[1]} ਤੋਂ ਵੱਡਾ`;
   else if (less) condition = `${less[1]} ਤੋਂ ਛੋਟਾ`;
-  else if (notExceeding) condition = `${notExceeding[1]} ਤੋਂ ਵੱਧ ਨਾ ਹੋਣ ਵਾਲਾ`;
+  else if (notExceeding) condition = `${notExceeding[1]} ਜਾਂ ਉਸ ਤੋਂ ਛੋਟਾ`;
   else if (divisible) condition = `${divisible[1]} ਨਾਲ ਭਾਗਯੋਗ`;
-  else if (/^an? even integer$/u.test(label)) condition = "ਜੋੜੀ";
-  else if (/^an? odd integer$/u.test(label)) condition = "ਬੇਜੋੜ";
+  else if (/^an? even integer$/u.test(label)) condition = "ਜਿਸਤ";
+  else if (/^an? odd integer$/u.test(label)) condition = "ਟਾਂਕ";
   else if (/^an? prime integer$/u.test(label)) condition = "ਅਭਾਜ";
   else if (/^an? composite integer$/u.test(label)) condition = "ਸੰਯੁਕਤ";
   else throw new Error(`Unhandled certainty event label ${label}.`);
-  return `1 ਤੋਂ ${n} ਤੱਕ ਦੇ ਪੂਰਨ ਅੰਕਾਂ ਵਿੱਚੋਂ ਇੱਕ ਪੂਰਨ ਅੰਕ ਬੇਤਰਤੀਬੀ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਚੁਣੇ ਗਏ ਪੂਰਨ ਅੰਕ ਦੇ ${condition} ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+  return `1 ਤੋਂ ${n} ਤੱਕ ਦੇ ਪੂਰਨ ਅੰਕਾਂ ਵਿੱਚੋਂ ਇੱਕ ਪੂਰਨ ਅੰਕ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਚੁਣੇ ਗਏ ਪੂਰਨ ਅੰਕ ਦੇ ${condition} ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
 }
 
 type GroupContext = Readonly<{ kind: "SUBJECTS" | "SPORTS"; first: string; second: string; people: string; person: string; action: string }>;
@@ -401,17 +401,17 @@ function renderGroupStem(source: ProbabilityQuestion, language: ProbabilityNativ
 
   if (context.kind === "SPORTS") {
     const facts = `${total} ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਇੱਕ ਸਮੂਹ ਵਿੱਚ ${a} ਵਿਦਿਆਰਥੀ ${context.first} ਖੇਡਦੇ ਹਨ, ${b} ਵਿਦਿਆਰਥੀ ${context.second} ਖੇਡਦੇ ਹਨ ਅਤੇ ${both} ਵਿਦਿਆਰਥੀ ਦੋਵੇਂ ਖੇਡ ਖੇਡਦੇ ਹਨ।`;
-    if (mode === "findIntersectionProbability") return `${total} ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਇੱਕ ਸਮੂਹ ਵਿੱਚ ${both} ਵਿਦਿਆਰਥੀ ${context.first} ਅਤੇ ${context.second} ਦੋਵੇਂ ਖੇਡਦੇ ਹਨ। ਬੇਤਰਤੀਬੀ ਨਾਲ ਚੁਣੇ ਵਿਦਿਆਰਥੀ ਦੇ ਦੋਵੇਂ ਖੇਡ ਖੇਡਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
-    if (mode === "findUnionProbability") return `${facts} ਬੇਤਰਤੀਬੀ ਨਾਲ ਚੁਣੇ ਵਿਦਿਆਰਥੀ ਦੇ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਖੇਡ ਖੇਡਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
-    if (["findExactlyOneOfTwoEvents", "findMixedEventExpressionProbability"].includes(mode)) return `${facts} ਬੇਤਰਤੀਬੀ ਨਾਲ ਚੁਣੇ ਵਿਦਿਆਰਥੀ ਦੇ ਠੀਕ ਇੱਕ ਖੇਡ ਖੇਡਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
-    if (mode === "findNeitherEventProbability") return `${facts} ਬੇਤਰਤੀਬੀ ਨਾਲ ਚੁਣੇ ਵਿਦਿਆਰਥੀ ਦੇ ਕੋਈ ਵੀ ਖੇਡ ਨਾ ਖੇਡਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+    if (mode === "findIntersectionProbability") return `${total} ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਇੱਕ ਸਮੂਹ ਵਿੱਚ ${both} ਵਿਦਿਆਰਥੀ ${context.first} ਅਤੇ ${context.second} ਦੋਵੇਂ ਖੇਡਦੇ ਹਨ। ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਵਿਦਿਆਰਥੀ ਦੇ ਦੋਵੇਂ ਖੇਡ ਖੇਡਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+    if (mode === "findUnionProbability") return `${facts} ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਵਿਦਿਆਰਥੀ ਦੇ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਖੇਡ ਖੇਡਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+    if (["findExactlyOneOfTwoEvents", "findMixedEventExpressionProbability"].includes(mode)) return `${facts} ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਵਿਦਿਆਰਥੀ ਦੇ ਠੀਕ ਇੱਕ ਖੇਡ ਖੇਡਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+    if (mode === "findNeitherEventProbability") return `${facts} ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਵਿਦਿਆਰਥੀ ਦੇ ਕੋਈ ਵੀ ਖੇਡ ਨਾ ਖੇਡਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
     return `${total} ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਇੱਕ ਸਮੂਹ ਲਈ P(${context.first}) = ${frac(a, total)}, P(${context.second}) = ${frac(b, total)} ਅਤੇ P(${context.first} ਜਾਂ ${context.second}) = ${frac(union, total)} ਹੈ। P(${context.first} ਅਤੇ ${context.second}) ਕੱਢੋ।`;
   }
   const facts = `${total} ${context.people} ਦੇ ਇੱਕ ਸਮੂਹ ਵਿੱਚ ${a} ${context.first} ਵਿੱਚ ${context.action} ਹਨ, ${b} ${context.second} ਵਿੱਚ ${context.action} ਹਨ ਅਤੇ ${both} ਦੋਵਾਂ ਵਿੱਚ ${context.action} ਹਨ।`;
-  if (mode === "findIntersectionProbability") return `${total} ${context.people} ਦੇ ਇੱਕ ਸਮੂਹ ਵਿੱਚ ${both} ${context.first} ਅਤੇ ${context.second} ਦੋਵਾਂ ਵਿੱਚ ${context.action} ਹਨ। ਬੇਤਰਤੀਬੀ ਨਾਲ ਚੁਣੇ ${context.person} ਦੇ ਦੋਵੇਂ ਸ਼ਰਤਾਂ ਪੂਰੀਆਂ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
-  if (mode === "findUnionProbability") return `${facts} ਬੇਤਰਤੀਬੀ ਨਾਲ ਚੁਣੇ ${context.person} ਦੇ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
-  if (["findExactlyOneOfTwoEvents", "findMixedEventExpressionProbability"].includes(mode)) return `${facts} ਬੇਤਰਤੀਬੀ ਨਾਲ ਚੁਣੇ ${context.person} ਦੇ ਠੀਕ ਇੱਕ ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
-  if (mode === "findNeitherEventProbability") return `${facts} ਬੇਤਰਤੀਬੀ ਨਾਲ ਚੁਣੇ ${context.person} ਦੇ ਕੋਈ ਵੀ ਸ਼ਰਤ ਪੂਰੀ ਨਾ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+  if (mode === "findIntersectionProbability") return `${total} ${context.people} ਦੇ ਇੱਕ ਸਮੂਹ ਵਿੱਚ ${both} ${context.first} ਅਤੇ ${context.second} ਦੋਵਾਂ ਵਿੱਚ ${context.action} ਹਨ। ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ${context.person} ਦੇ ਦੋਵੇਂ ਸ਼ਰਤਾਂ ਪੂਰੀਆਂ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+  if (mode === "findUnionProbability") return `${facts} ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ${context.person} ਦੇ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+  if (["findExactlyOneOfTwoEvents", "findMixedEventExpressionProbability"].includes(mode)) return `${facts} ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ${context.person} ਦੇ ਠੀਕ ਇੱਕ ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+  if (mode === "findNeitherEventProbability") return `${facts} ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ${context.person} ਦੇ ਕੋਈ ਵੀ ਸ਼ਰਤ ਪੂਰੀ ਨਾ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
   return `${total} ${context.people} ਦੇ ਇੱਕ ਸਮੂਹ ਲਈ P(${context.first}) = ${frac(a, total)}, P(${context.second}) = ${frac(b, total)} ਅਤੇ P(${context.first} ਜਾਂ ${context.second}) = ${frac(union, total)} ਹੈ। P(${context.first} ਅਤੇ ${context.second}) ਕੱਢੋ।`;
 }
 
@@ -422,8 +422,8 @@ function renderConditionalCountStem(source: ProbabilityQuestion, language: Proba
     if (alternate) return `क्वांटिटेटिव एप्टीट्यूड में उत्तीर्ण ${total} अभ्यर्थियों में से ${both} रीजनिंग में भी उत्तीर्ण हैं। इन ${total} अभ्यर्थियों में से एक को यादृच्छिक रूप से चुना जाता है। चुने गए अभ्यर्थी के रीजनिंग में भी उत्तीर्ण होने की प्रायिकता क्या है?`;
     return `गणित में उत्तीर्ण ${total} विद्यार्थियों में से ${both} अंग्रेज़ी में भी उत्तीर्ण हैं। इन ${total} विद्यार्थियों में से एक को यादृच्छिक रूप से चुना जाता है। चुने गए विद्यार्थी के अंग्रेज़ी में भी उत्तीर्ण होने की प्रायिकता क्या है?`;
   }
-  if (alternate) return `ਕੁਆਂਟੀਟੇਟਿਵ ਐਪਟੀਟਿਊਡ ਵਿੱਚ ਪਾਸ ${total} ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ ${both} ਰੀਜ਼ਨਿੰਗ ਵਿੱਚ ਵੀ ਪਾਸ ਹਨ। ਇਨ੍ਹਾਂ ${total} ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ ਇੱਕ ਨੂੰ ਬੇਤਰਤੀਬੀ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਚੁਣੇ ਉਮੀਦਵਾਰ ਦੇ ਰੀਜ਼ਨਿੰਗ ਵਿੱਚ ਵੀ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
-  return `ਗਣਿਤ ਵਿੱਚ ਪਾਸ ${total} ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ ${both} ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਵੀ ਪਾਸ ਹਨ। ਇਨ੍ਹਾਂ ${total} ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ ਇੱਕ ਨੂੰ ਬੇਤਰਤੀਬੀ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਚੁਣੇ ਵਿਦਿਆਰਥੀ ਦੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਵੀ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+  if (alternate) return `ਕੁਆਂਟੀਟੇਟਿਵ ਐਪਟੀਟਿਊਡ ਵਿੱਚ ਪਾਸ ${total} ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ ${both} ਰੀਜ਼ਨਿੰਗ ਵਿੱਚ ਵੀ ਪਾਸ ਹਨ। ਇਨ੍ਹਾਂ ${total} ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ ਇੱਕ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਚੁਣੇ ਉਮੀਦਵਾਰ ਦੇ ਰੀਜ਼ਨਿੰਗ ਵਿੱਚ ਵੀ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+  return `ਗਣਿਤ ਵਿੱਚ ਪਾਸ ${total} ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ ${both} ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਵੀ ਪਾਸ ਹਨ। ਇਨ੍ਹਾਂ ${total} ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ ਇੱਕ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਚੁਣੇ ਵਿਦਿਆਰਥੀ ਦੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਵੀ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
 }
 
 function renderArrangementStem(source: ProbabilityQuestion, language: ProbabilityNativeLanguage): string {
@@ -454,7 +454,7 @@ function renderIndependentStem(source: ProbabilityQuestion, language: Probabilit
   const pB = frac(num(source, "bNumerator"), num(source, "bDenominator", 1));
   return language === "hi"
     ? `एक मशीन के यांत्रिक परीक्षण में पास होने की प्रायिकता ${pA} और विद्युत परीक्षण में पास होने की प्रायिकता ${pB} है। दोनों परिणाम स्वतंत्र हैं। मशीन के दोनों परीक्षणों में पास होने की प्रायिकता क्या है?`
-    : `ਇੱਕ ਮਸ਼ੀਨ ਦੇ ਮਕੈਨਿਕਲ ਟੈਸਟ ਵਿੱਚ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ${pA} ਅਤੇ ਇਲੈਕਟ੍ਰਿਕਲ ਟੈਸਟ ਵਿੱਚ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ${pB} ਹੈ। ਦੋਵੇਂ ਨਤੀਜੇ ਸੁਤੰਤਰ ਹਨ। ਮਸ਼ੀਨ ਦੇ ਦੋਵੇਂ ਟੈਸਟਾਂ ਵਿੱਚ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+    : `ਇੱਕ ਮਸ਼ੀਨ ਦੇ ਮਕੈਨਿਕਲ ਟੈਸਟ ਵਿੱਚ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ${pA} ਅਤੇ ਇਲੈਕਟ੍ਰਿਕਲ ਟੈਸਟ ਵਿੱਚ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ${pB} ਹੈ। ਦੋਵੇਂ ਪਰਿਣਾਮ ਸੁਤੰਤਰ ਹਨ। ਮਸ਼ੀਨ ਦੇ ਦੋਵੇਂ ਟੈਸਟਾਂ ਵਿੱਚ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
 }
 
 const OBJECT_MODES = new Set([

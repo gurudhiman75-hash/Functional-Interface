@@ -21,8 +21,8 @@ export const PROBABILITY_NATIVE_REVIEW_DECISIONS: readonly ProbabilityNativeRevi
 export const PROBABILITY_NATIVE_FREEZE = Object.freeze({
   freezeId: PROBABILITY_NATIVE_FREEZE_ID,
   sourceParityCheckpoint: "ML-05",
-  requiredQlCountPerLanguage: 216,
-  requiredDecisionCount: 432,
+  requiredQlCountPerLanguage: 226,
+  requiredDecisionCount: 452,
   recordedDecisionCount: PROBABILITY_NATIVE_REVIEW_DECISIONS.length,
   hindiApprovedCount: 0,
   punjabiApprovedCount: 0,
@@ -42,11 +42,11 @@ export function getProbabilityNativeFreezeSummary() {
     PROBABILITY_NATIVE_REVIEW_DECISIONS.map((decision) => `${decision.qlId}:${decision.language}`),
   );
   const freezeReady =
-    PROBABILITY_NATIVE_REVIEW_DECISIONS.length === 432
-    && uniqueReviewed.size === 432
-    && approved.length === 432
-    && hindiApprovedCount === 216
-    && punjabiApprovedCount === 216;
+    PROBABILITY_NATIVE_REVIEW_DECISIONS.length === 452
+    && uniqueReviewed.size === 452
+    && approved.length === 452
+    && hindiApprovedCount === 226
+    && punjabiApprovedCount === 226;
 
   return Object.freeze({
     ...PROBABILITY_NATIVE_FREEZE,
@@ -64,7 +64,7 @@ export function assertProbabilityNativeFreezeReady(): void {
   const summary = getProbabilityNativeFreezeSummary();
   if (summary.freezeReady) return;
   throw new Error(
-    `Probability native freeze is not ready: ${summary.approvedDecisionCount}/432 explicit human approvals recorded.`,
+    `Probability native freeze is not ready: ${summary.approvedDecisionCount}/452 explicit human approvals recorded.`,
   );
 }
 

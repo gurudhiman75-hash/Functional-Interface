@@ -39,7 +39,7 @@ for (const entry of listProbabilityMl05QlEntries()) {
   }
 }
 
-assert.equal(nativeSurfaceCount, 432);
+assert.equal(nativeSurfaceCount, 452);
 assert.equal(jarSurfaceCount, 6);
 assert.equal(pouchSurfaceCount, 6);
 console.log(JSON.stringify({ status: "PASS", nativeSurfaceCount, jarSurfaceCount, pouchSurfaceCount, genericContainerLeakCount: 0 }));

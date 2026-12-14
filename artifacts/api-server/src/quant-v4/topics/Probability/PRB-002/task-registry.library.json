@@ -82,7 +82,7 @@
         "firstColour",
         "secondColour"
       ],
-      "difficulty": "Hard",
+      "difficulty": "Easy",
       "replacementPolicy": "WITH_REPLACEMENT",
       "orderPolicy": "ORDERED",
       "explanationStrategyId": "SUCCESSIVE_INDEPENDENT",
@@ -142,7 +142,7 @@
         "firstColour",
         "secondColour"
       ],
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "replacementPolicy": "WITHOUT_REPLACEMENT",
       "orderPolicy": "ORDERED",
       "explanationStrategyId": "ORDERED_SEQUENCE",
@@ -202,7 +202,7 @@
         "firstColour",
         "secondColour"
       ],
-      "difficulty": "Medium",
+      "difficulty": "Hard",
       "replacementPolicy": "WITHOUT_REPLACEMENT",
       "orderPolicy": "ORDERED",
       "explanationStrategyId": "DIFFERENT_TYPES_SUCCESSIVE",
@@ -232,7 +232,7 @@
         "firstColour",
         "secondColour"
       ],
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "replacementPolicy": "WITH_REPLACEMENT",
       "orderPolicy": "ORDERED",
       "explanationStrategyId": "AT_LEAST_ONE",
@@ -262,7 +262,7 @@
         "firstColour",
         "secondColour"
       ],
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "replacementPolicy": "WITH_REPLACEMENT",
       "orderPolicy": "ORDERED",
       "explanationStrategyId": "SUCCESSIVE_INDEPENDENT",
@@ -292,7 +292,7 @@
         "firstColour",
         "secondColour"
       ],
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "replacementPolicy": "WITHOUT_REPLACEMENT",
       "orderPolicy": "ORDERED",
       "explanationStrategyId": "SUCCESSIVE_DEPENDENT",
@@ -322,7 +322,7 @@
         "firstColour",
         "secondColour"
       ],
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "replacementPolicy": "WITH_REPLACEMENT",
       "orderPolicy": "ORDERED",
       "explanationStrategyId": "SUCCESSIVE_INDEPENDENT",
@@ -352,7 +352,7 @@
         "firstColour",
         "secondColour"
       ],
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "replacementPolicy": "WITHOUT_REPLACEMENT",
       "orderPolicy": "ORDERED",
       "explanationStrategyId": "SUCCESSIVE_DEPENDENT",
@@ -382,7 +382,7 @@
         "firstColour",
         "secondColour"
       ],
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "replacementPolicy": "WITHOUT_REPLACEMENT",
       "orderPolicy": "ORDERED",
       "explanationStrategyId": "ORDERED_SEQUENCE",
@@ -412,7 +412,7 @@
         "firstColour",
         "secondColour"
       ],
-      "difficulty": "Medium",
+      "difficulty": "Hard",
       "replacementPolicy": "WITHOUT_REPLACEMENT",
       "orderPolicy": "ORDERED",
       "explanationStrategyId": "SAME_TYPE_SUCCESSIVE",
@@ -442,7 +442,7 @@
         "firstColour",
         "secondColour"
       ],
-      "difficulty": "Medium",
+      "difficulty": "Hard",
       "replacementPolicy": "WITHOUT_REPLACEMENT",
       "orderPolicy": "ORDERED",
       "explanationStrategyId": "DIFFERENT_TYPES_SUCCESSIVE",
@@ -502,7 +502,7 @@
         "firstColour",
         "secondColour"
       ],
-      "difficulty": "Hard",
+      "difficulty": "Easy",
       "replacementPolicy": "WITH_REPLACEMENT",
       "orderPolicy": "ORDERED",
       "explanationStrategyId": "SUCCESSIVE_INDEPENDENT",
@@ -562,7 +562,7 @@
         "firstColour",
         "secondColour"
       ],
-      "difficulty": "Hard",
+      "difficulty": "Easy",
       "replacementPolicy": "WITH_REPLACEMENT",
       "orderPolicy": "ORDERED",
       "explanationStrategyId": "SUCCESSIVE_INDEPENDENT",
@@ -592,7 +592,7 @@
         "firstColour",
         "secondColour"
       ],
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "replacementPolicy": "WITHOUT_REPLACEMENT",
       "orderPolicy": "ORDERED",
       "explanationStrategyId": "SUCCESSIVE_DEPENDENT",
@@ -652,7 +652,7 @@
         "firstColour",
         "secondColour"
       ],
-      "difficulty": "Medium",
+      "difficulty": "Hard",
       "replacementPolicy": "WITHOUT_REPLACEMENT",
       "orderPolicy": "ORDERED",
       "explanationStrategyId": "SAME_TYPE_SUCCESSIVE",
@@ -682,7 +682,7 @@
         "firstColour",
         "secondColour"
       ],
-      "difficulty": "Medium",
+      "difficulty": "Hard",
       "replacementPolicy": "WITHOUT_REPLACEMENT",
       "orderPolicy": "ORDERED",
       "explanationStrategyId": "DIFFERENT_TYPES_SUCCESSIVE",
@@ -712,7 +712,7 @@
         "firstColour",
         "secondColour"
       ],
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "replacementPolicy": "WITH_REPLACEMENT",
       "orderPolicy": "ORDERED",
       "explanationStrategyId": "AT_LEAST_ONE",
@@ -769,7 +769,7 @@
         "conditionCount",
         "favourable"
       ],
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "CONDITIONAL_CARD",
@@ -797,7 +797,7 @@
         "conditionDivisor",
         "targetDivisor"
       ],
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "CONDITIONAL_NUMBER",
@@ -852,7 +852,7 @@
         "conditionLabel",
         "targetLabel"
       ],
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "REVERSE_COUNT",
@@ -910,7 +910,7 @@
         "conditionLabel",
         "targetLabel"
       ],
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "CONDITIONAL_COUNT",
@@ -937,7 +937,7 @@
         "conditionCount",
         "favourable"
       ],
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "CONDITIONAL_CARD",
@@ -992,7 +992,7 @@
         "knownFirstColour",
         "targetColour"
       ],
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "replacementPolicy": "WITHOUT_REPLACEMENT",
       "orderPolicy": "ORDERED",
       "explanationStrategyId": "CONDITIONAL_URN",
@@ -1078,7 +1078,7 @@
         "conditionLabel",
         "targetLabel"
       ],
-      "difficulty": "Hard",
+      "difficulty": "Easy",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "CONDITIONAL_COUNT",
@@ -1105,7 +1105,7 @@
         "conditionCount",
         "favourable"
       ],
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "CONDITIONAL_CARD",
@@ -1133,7 +1133,7 @@
         "conditionDivisor",
         "targetDivisor"
       ],
-      "difficulty": "Medium",
+      "difficulty": "Hard",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "CONDITIONAL_NUMBER",
@@ -1188,7 +1188,7 @@
         "conditionLabel",
         "targetLabel"
       ],
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "REVERSE_COUNT",
@@ -1217,7 +1217,7 @@
         "conditionLabel",
         "targetLabel"
       ],
-      "difficulty": "Medium",
+      "difficulty": "Hard",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "CONDITIONAL_TABLE",
@@ -1246,7 +1246,7 @@
         "conditionLabel",
         "targetLabel"
       ],
-      "difficulty": "Hard",
+      "difficulty": "Easy",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "CONDITIONAL_COUNT",
@@ -1273,7 +1273,7 @@
         "conditionCount",
         "favourable"
       ],
-      "difficulty": "Hard",
+      "difficulty": "Easy",
       "replacementPolicy": "NOT_APPLICABLE",
       "orderPolicy": "UNORDERED",
       "explanationStrategyId": "CONDITIONAL_CARD",
@@ -1328,7 +1328,7 @@
         "knownFirstColour",
         "targetColour"
       ],
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "replacementPolicy": "WITHOUT_REPLACEMENT",
       "orderPolicy": "ORDERED",
       "explanationStrategyId": "CONDITIONAL_URN",

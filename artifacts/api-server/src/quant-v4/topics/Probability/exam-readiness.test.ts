@@ -1,3 +1,4 @@
+import { needsProbabilityReview } from "./shared/exam-readiness-remodeler";
 import { listPrb001QuestionEntries, runPrb001Pipeline } from "./PRB-001";
 import { listPrb002QuestionEntries, runPrb002Pipeline } from "./PRB-002";
 import { BANKING_MAINS_PROBABILITY_CHALLENGE_BANK } from "./banking-mains-challenge-bank";
@@ -38,7 +39,9 @@ for (const entry of listPrb001QuestionEntries()) {
   const mockPolicy = mockPolicyOf(question);
   assert(mockPolicy.familyId.length > 0, `${entry.qlId}: missing mock family`);
   assert(mockPolicy.maxPerMock === 1, `${entry.qlId}: mock family limit must be one`);
-  if (!mockPolicy.eligible) learningOnlyQuestions += 1;
+  if (needsProbabilityReview(entry)) {
+    assert(!mockPolicy.eligible && question.parameters.testEligibility === "INELIGIBLE", entry.qlId);
+  } else if (!mockPolicy.eligible) learningOnlyQuestions += 1;
   questions += 1;
   explanationWords += question.explanation.wordCount;
   if (question.options.length === 4) fourOptionQuestions += 1;
@@ -80,10 +83,10 @@ const q115 = runPrb002Pipeline("PRB-CP-008", { questionLanguageId: "PRB-QL-705",
 const q116 = runPrb002Pipeline("PRB-CP-008", { questionLanguageId: "PRB-QL-706", seed: "editorial:PRB-QL-706" });
 const q118 = runPrb002Pipeline("PRB-CP-008", { questionLanguageId: "PRB-QL-708", seed: "editorial:PRB-QL-708" });
 const q127 = runPrb002Pipeline("PRB-CP-009", { questionLanguageId: "PRB-QL-802", seed: "editorial:PRB-QL-802" });
-assert(q115.explanation.lines.join(" ").includes("symmetry at the first post"), "Q115 must use the correct symmetry method");
-assert(/\d+P3/.test(q116.explanation.lines.join(" ")), "Q116 must expand the remaining-position permutation");
+assert(q115.explanation.lines.join(" ").includes("same chance of getting the first post"), "Q115 must use the correct symmetry method");
+assert(/\{\}\^\{\d+\}P_\{3\}\\\) = \d+!\/\d+!/.test(q116.explanation.lines.join(" ")), "Q116 must expand the remaining-position permutation");
 assert(q118.stem.includes("probability") && q118.stem.includes("exactly 1 woman"), "Q118 must preserve the supplied reverse-probability premise");
-assert(q118.explanation.lines.join(" ").includes("Required probability") && q118.explanation.lines.join(" ").includes("Required committees"), "Q118 must recover the favourable committee count from the probability relation");
+assert(q118.explanation.lines.join(" ").includes("Given probability") && q118.explanation.lines.join(" ").includes("Required committees"), "Q118 must recover the favourable committee count from the probability relation");
 assert(q127.stem.includes("Mathematics") && q127.stem.includes("English"), "Q127 must name both subjects in the stem");
 assert(mockPolicyOf(q115).effectiveDifficulty === "Medium", "Routine position symmetry must not be treated as genuine hard mock material");
 

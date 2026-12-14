@@ -28,7 +28,7 @@ for (const entry of getPnc001QuestionEntries()) {
 }
 // LaTeX in hi/pa stems
 assert.equal(pncStemToLatex("6!/4! को सरल कीजिए।"), "\\(\\frac{6!}{4!}\\) को सरल कीजिए।");
-assert.equal(pncStemToLatex("C(n,4)=210 हो तो n ज्ञात कीजिए।"), "\\(\\binom{n}{4}=210\\) हो तो n ज्ञात कीजिए।");
+assert.equal(pncStemToLatex("C(n,4)=210 हो तो n ज्ञात कीजिए।"), "\\({}^{n}C_{4}=210\\) हो तो n ज्ञात कीजिए।");
 assert.equal(pncStemToLatex("ਜੇ n!/(n−2)!=56 ਹੋਵੇ ਤਾਂ n ਲੱਭੋ।"), "ਜੇ \\(\\frac{n!}{(n-2)!}=56\\) ਹੋਵੇ ਤਾਂ n ਲੱਭੋ।");
 assert.equal(pncStemToLatex("1 से 5 तक के अंकों से 3000 से बड़ी"), "1 से 5 तक के अंकों से 3000 से बड़ी");
 assert.equal(pncPolishStem("but 1 pairs are unavailable.", "en"), "but 1 pair is unavailable.");

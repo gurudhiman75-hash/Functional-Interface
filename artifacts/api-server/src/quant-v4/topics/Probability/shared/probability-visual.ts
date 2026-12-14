@@ -1,3 +1,4 @@
+import { selectionObjects } from "./selection-steps";
 import type { EventExpression, GeneratedParameters, ProbabilityExperiment, ProbabilityTaskRegistryEntry, ProbabilityVisual, SolvedProbability } from "./types";
 export function buildProbabilityVisuals(entry: ProbabilityTaskRegistryEntry, parameters: GeneratedParameters, experiment: ProbabilityExperiment, event: EventExpression, solved: SolvedProbability): ProbabilityVisual[] {
   const id = entry.visualStrategyId; if (!id) return [];
@@ -17,6 +18,13 @@ export function buildProbabilityVisuals(entry: ProbabilityTaskRegistryEntry, par
   }
   if (id === "CARD_DECK_SUMMARY") {
     return [{strategyId:id,kind:"TABLE",title:"Standard deck summary",data:{deck:52,suits:4,cardsPerSuit:13,red:26,black:26,faceCards:12,ranks:{ace:4,king:4,queen:4,jack:4}},altText:"A summary table of the canonical 52-card deck counts used in the solution."}];
+  }
+  if (id === "URN_COMPOSITION_DISPLAY" && entry.cpId === "PRB-CP-005") {
+    if (entry.solveMode === "findMissingObjectCountFromProbability") return [];
+    const { box, items } = selectionObjects(entry.qlId);
+    return [{ strategyId: id, kind: "URN", title: box + " of " + items,
+      data: { red: parameters.red, blue: parameters.blue, draws: parameters.draw, replacementPolicy: experiment.replacementPolicy, event: event.label },
+      altText: `${box} with ${parameters.red} red and ${parameters.blue} blue ${items}.` }];
   }
   if (id === "URN_COMPOSITION_DISPLAY") {
     return [{strategyId:id,kind:"URN",title:"Bag composition",data:{red:parameters.red,blue:parameters.blue,draws:parameters.draw ?? parameters.draws,replacementPolicy:experiment.replacementPolicy,event:event.label},altText:`An urn diagram with ${parameters.red} red and ${parameters.blue} blue balls.`}];

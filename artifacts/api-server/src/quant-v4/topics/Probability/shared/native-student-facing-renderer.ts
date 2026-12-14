@@ -36,7 +36,7 @@ function propertyPhrase(source: ProbabilityQuestion, language: ProbabilityNative
     if (property === "LESS_THAN") return `${num(source, "threshold")} से छोटी`;
     if (property === "DIVISIBLE") return `${num(source, "divisor")} से विभाज्य`;
   } else {
-    if (property === "EVEN") return "ਜੋੜੀ";
+    if (property === "EVEN") return "ਜਿਸਤ";
     if (property === "PRIME") return "ਅਭਾਜ";
     if (property === "COMPOSITE") return "ਸੰਯੁਕਤ";
     if (property === "GREATER_THAN") return `${num(source, "threshold")} ਤੋਂ ਵੱਡੀ`;
@@ -56,8 +56,8 @@ function eventLabel(value: string, language: ProbabilityNativeLanguage): string 
   if (less) return language === "hi" ? `${less[1]} से छोटा पूर्णांक` : `${less[1]} ਤੋਂ ਛੋਟਾ ਪੂਰਨ ਅੰਕ`;
   if (notExceeding) return language === "hi" ? `${notExceeding[1]} से अधिक न होने वाला पूर्णांक` : `${notExceeding[1]} ਤੋਂ ਵੱਧ ਨਾ ਹੋਣ ਵਾਲਾ ਪੂਰਨ ਅੰਕ`;
   if (divisible) return language === "hi" ? `${divisible[1]} से विभाज्य पूर्णांक` : `${divisible[1]} ਨਾਲ ਭਾਗਯੋਗ ਪੂਰਨ ਅੰਕ`;
-  if (/^an? even integer$/u.test(normalized)) return language === "hi" ? "सम पूर्णांक" : "ਜੋੜੀ ਪੂਰਨ ਅੰਕ";
-  if (/^an? odd integer$/u.test(normalized)) return language === "hi" ? "विषम पूर्णांक" : "ਬੇਜੋੜ ਪੂਰਨ ਅੰਕ";
+  if (/^an? even integer$/u.test(normalized)) return language === "hi" ? "सम पूर्णांक" : "ਜਿਸਤ ਪੂਰਨ ਅੰਕ";
+  if (/^an? odd integer$/u.test(normalized)) return language === "hi" ? "विषम पूर्णांक" : "ਟਾਂਕ ਪੂਰਨ ਅੰਕ";
   if (/^an? prime integer$/u.test(normalized)) return language === "hi" ? "अभाज्य पूर्णांक" : "ਅਭਾਜ ਪੂਰਨ ਅੰਕ";
   if (/^an? composite integer$/u.test(normalized)) return language === "hi" ? "संयोज्य पूर्णांक" : "ਸੰਯੁਕਤ ਪੂਰਨ ਅੰਕ";
   const hi: Record<string, string> = {
@@ -99,10 +99,10 @@ function directProbabilityStem(source: ProbabilityQuestion, language: Probabilit
     if (scenario === "MATHEMATICS_BOOKS") return `एक शेल्फ पर ${total} पुस्तकें हैं, जिनमें से ${favourable} गणित की पुस्तकें हैं। एक पुस्तक यादृच्छिक रूप से चुनी जाती है। उसके गणित की पुस्तक होने की प्रायिकता क्या है?`;
     return `एक बॉक्स में ${total} लॉटरी टिकट हैं, जिनमें से ${favourable} इनाम वाले हैं। एक टिकट यादृच्छिक रूप से निकाला जाता है। उसके इनाम वाला टिकट होने की प्रायिकता क्या है?`;
   }
-  if (scenario === "DEFECTIVE_BULBS") return `ਇੱਕ ਬੈਚ ਵਿੱਚ ${total} ਬਲਬ ਹਨ, ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ ${favourable} ਖਰਾਬ ਹਨ। ਇੱਕ ਬਲਬ ਬੇਤਰਤੀਬੀ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਉਸ ਦੇ ਖਰਾਬ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
-  if (scenario === "RED_BALLS") return `ਇੱਕ ${bagWord(language)} ਵਿੱਚ ${total} ਗੇਂਦਾਂ ਹਨ, ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ ${favourable} ਲਾਲ ਹਨ। ਇੱਕ ਗੇਂਦ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢੀ ਜਾਂਦੀ ਹੈ। ਉਸ ਦੇ ਲਾਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
-  if (scenario === "MATHEMATICS_BOOKS") return `ਇੱਕ ਸ਼ੈਲਫ਼ ਉੱਤੇ ${total} ਕਿਤਾਬਾਂ ਹਨ, ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ ${favourable} ਗਣਿਤ ਦੀਆਂ ਕਿਤਾਬਾਂ ਹਨ। ਇੱਕ ਕਿਤਾਬ ਬੇਤਰਤੀਬੀ ਨਾਲ ਚੁਣੀ ਜਾਂਦੀ ਹੈ। ਉਸ ਦੇ ਗਣਿਤ ਦੀ ਕਿਤਾਬ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
-  return `ਇੱਕ ਬਾਕਸ ਵਿੱਚ ${total} ਲਾਟਰੀ ਟਿਕਟ ਹਨ, ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ ${favourable} ਇਨਾਮ ਵਾਲੇ ਹਨ। ਇੱਕ ਟਿਕਟ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਉਸ ਦੇ ਇਨਾਮ ਵਾਲਾ ਟਿਕਟ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+  if (scenario === "DEFECTIVE_BULBS") return `ਇੱਕ ਬੈਚ ਵਿੱਚ ${total} ਬਲਬ ਹਨ, ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ ${favourable} ਖਰਾਬ ਹਨ। ਇੱਕ ਬਲਬ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਉਸ ਦੇ ਖਰਾਬ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+  if (scenario === "RED_BALLS") return `ਇੱਕ ${bagWord(language)} ਵਿੱਚ ${total} ਗੇਂਦਾਂ ਹਨ, ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ ${favourable} ਲਾਲ ਹਨ। ਇੱਕ ਗੇਂਦ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਕੱਢੀ ਜਾਂਦੀ ਹੈ। ਉਸ ਦੇ ਲਾਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+  if (scenario === "MATHEMATICS_BOOKS") return `ਇੱਕ ਸ਼ੈਲਫ਼ ਉੱਤੇ ${total} ਕਿਤਾਬਾਂ ਹਨ, ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ ${favourable} ਗਣਿਤ ਦੀਆਂ ਕਿਤਾਬਾਂ ਹਨ। ਇੱਕ ਕਿਤਾਬ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੀ ਜਾਂਦੀ ਹੈ। ਉਸ ਦੇ ਗਣਿਤ ਦੀ ਕਿਤਾਬ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+  return `ਇੱਕ ਬਾਕਸ ਵਿੱਚ ${total} ਲਾਟਰੀ ਟਿਕਟ ਹਨ, ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ ${favourable} ਇਨਾਮ ਵਾਲੇ ਹਨ। ਇੱਕ ਟਿਕਟ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਉਸ ਦੇ ਇਨਾਮ ਵਾਲਾ ਟਿਕਟ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
 }
 
 function reverseFavourableStem(source: ProbabilityQuestion, language: ProbabilityNativeLanguage): string {
@@ -117,10 +117,10 @@ function reverseFavourableStem(source: ProbabilityQuestion, language: Probabilit
     return `एक समूह में ${total} व्यक्ति हैं। यादृच्छिक रूप से चुने गए व्यक्ति के दी गई शर्त पूरी करने की प्रायिकता ${probability} है। कितने व्यक्ति यह शर्त पूरी करते हैं?`;
   }
   if (/winning tickets?/iu.test(context)) return `ਇੱਕ ਬਾਕਸ ਵਿੱਚ ${total} ਲਾਟਰੀ ਟਿਕਟ ਹਨ। ਇਨਾਮ ਵਾਲਾ ਟਿਕਟ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ${probability} ਹੈ। ਬਾਕਸ ਵਿੱਚ ਕਿੰਨੇ ਇਨਾਮ ਵਾਲੇ ਟਿਕਟ ਹਨ?`;
-  if (/defective bulbs?/iu.test(context)) return `ਇੱਕ ਬੈਚ ਵਿੱਚ ${total} ਬਲਬ ਹਨ। ਇੱਕ ਬਲਬ ਬੇਤਰਤੀਬੀ ਨਾਲ ਚੁਣਨ ਤੇ ਉਸ ਦੇ ਖਰਾਬ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ${probability} ਹੈ। ਖਰਾਬ ਬਲਬਾਂ ਦੀ ਗਿਣਤੀ ਕਿੰਨੀ ਹੈ?`;
-  if (/qualified candidates?/iu.test(context)) return `${total} ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ ਇੱਕ ਉਮੀਦਵਾਰ ਬੇਤਰਤੀਬੀ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਉਸ ਦੇ ਯੋਗ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ${probability} ਹੈ। ਕਿੰਨੇ ਉਮੀਦਵਾਰ ਯੋਗ ਹਨ?`;
-  if (/female employees?/iu.test(context)) return `ਇੱਕ ਕੰਪਨੀ ਵਿੱਚ ${total} ਕਰਮਚਾਰੀ ਹਨ। ਇੱਕ ਕਰਮਚਾਰੀ ਬੇਤਰਤੀਬੀ ਨਾਲ ਚੁਣਨ ਤੇ ਉਸ ਦੇ ਔਰਤ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ${probability} ਹੈ। ਕੰਪਨੀ ਵਿੱਚ ਕਿੰਨੀਆਂ ਔਰਤਾਂ ਕੰਮ ਕਰਦੀਆਂ ਹਨ?`;
-  return `ਇੱਕ ਸਮੂਹ ਵਿੱਚ ${total} ਵਿਅਕਤੀ ਹਨ। ਬੇਤਰਤੀਬੀ ਨਾਲ ਚੁਣੇ ਵਿਅਕਤੀ ਵੱਲੋਂ ਦਿੱਤੀ ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ${probability} ਹੈ। ਕਿੰਨੇ ਵਿਅਕਤੀ ਇਹ ਸ਼ਰਤ ਪੂਰੀ ਕਰਦੇ ਹਨ?`;
+  if (/defective bulbs?/iu.test(context)) return `ਇੱਕ ਬੈਚ ਵਿੱਚ ${total} ਬਲਬ ਹਨ। ਇੱਕ ਬਲਬ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਨ ਤੇ ਉਸ ਦੇ ਖਰਾਬ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ${probability} ਹੈ। ਖਰਾਬ ਬਲਬਾਂ ਦੀ ਗਿਣਤੀ ਕਿੰਨੀ ਹੈ?`;
+  if (/qualified candidates?/iu.test(context)) return `${total} ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ ਇੱਕ ਉਮੀਦਵਾਰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਉਸ ਦੇ ਯੋਗ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ${probability} ਹੈ। ਕਿੰਨੇ ਉਮੀਦਵਾਰ ਯੋਗ ਹਨ?`;
+  if (/female employees?/iu.test(context)) return `ਇੱਕ ਕੰਪਨੀ ਵਿੱਚ ${total} ਕਰਮਚਾਰੀ ਹਨ। ਇੱਕ ਕਰਮਚਾਰੀ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਨ ਤੇ ਉਸ ਦੇ ਔਰਤ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ${probability} ਹੈ। ਕੰਪਨੀ ਵਿੱਚ ਕਿੰਨੀਆਂ ਔਰਤਾਂ ਕੰਮ ਕਰਦੀਆਂ ਹਨ?`;
+  return `ਇੱਕ ਸਮੂਹ ਵਿੱਚ ${total} ਵਿਅਕਤੀ ਹਨ। ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਵਿਅਕਤੀ ਵੱਲੋਂ ਦਿੱਤੀ ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ${probability} ਹੈ। ਕਿੰਨੇ ਵਿਅਕਤੀ ਇਹ ਸ਼ਰਤ ਪੂਰੀ ਕਰਦੇ ਹਨ?`;
 }
 
 function reverseTotalStem(source: ProbabilityQuestion, language: ProbabilityNativeLanguage): string {
@@ -135,10 +135,10 @@ function reverseTotalStem(source: ProbabilityQuestion, language: ProbabilityNati
     return `${favourable} व्यक्ति एक शर्त पूरी करते हैं। यदि यादृच्छिक रूप से चुने गए व्यक्ति के यह शर्त पूरी करने की प्रायिकता ${probability} है, तो समूह में कुल कितने व्यक्ति हैं?`;
   }
   if (/winning tickets?/iu.test(context)) return `ਇੱਕ ਬਾਕਸ ਵਿੱਚ ${favourable} ਇਨਾਮ ਵਾਲੇ ਲਾਟਰੀ ਟਿਕਟ ਹਨ। ਜੇ ਇਨਾਮ ਵਾਲਾ ਟਿਕਟ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ${probability} ਹੈ, ਤਾਂ ਬਾਕਸ ਵਿੱਚ ਕੁੱਲ ਕਿੰਨੇ ਲਾਟਰੀ ਟਿਕਟ ਹਨ?`;
-  if (/red balls?/iu.test(context)) return `ਇੱਕ ${bagWord(language)} ਵਿੱਚ ${favourable} ਲਾਲ ਗੇਂਦਾਂ ਹਨ। ਜੇ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢੀ ਗੇਂਦ ਦੇ ਲਾਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ${probability} ਹੈ, ਤਾਂ ${bagWord(language)} ਵਿੱਚ ਕੁੱਲ ਕਿੰਨੀਆਂ ਗੇਂਦਾਂ ਹਨ?`;
-  if (/approved loan applications?/iu.test(context)) return `ਇੱਕ ਬੈਂਕ ਨੇ ${favourable} ਕਰਜ਼ਾ ਅਰਜ਼ੀਆਂ ਮਨਜ਼ੂਰ ਕੀਤੀਆਂ। ਜੇ ਬੇਤਰਤੀਬੀ ਨਾਲ ਚੁਣੀ ਅਰਜ਼ੀ ਦੇ ਮਨਜ਼ੂਰ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ${probability} ਹੈ, ਤਾਂ ਕੁੱਲ ਕਿੰਨੀਆਂ ਕਰਜ਼ਾ ਅਰਜ਼ੀਆਂ ਪ੍ਰਾਪਤ ਹੋਈਆਂ ਸਨ?`;
-  if (/successful candidates?/iu.test(context)) return `${favourable} ਉਮੀਦਵਾਰ ਇੱਕ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਪਾਸ ਹੋਏ। ਜੇ ਬੇਤਰਤੀਬੀ ਨਾਲ ਚੁਣੇ ਉਮੀਦਵਾਰ ਦੇ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ${probability} ਹੈ, ਤਾਂ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਕੁੱਲ ਕਿੰਨੇ ਉਮੀਦਵਾਰ ਬੈਠੇ ਸਨ?`;
-  return `${favourable} ਵਿਅਕਤੀ ਇੱਕ ਸ਼ਰਤ ਪੂਰੀ ਕਰਦੇ ਹਨ। ਜੇ ਬੇਤਰਤੀਬੀ ਨਾਲ ਚੁਣੇ ਵਿਅਕਤੀ ਵੱਲੋਂ ਇਹ ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ${probability} ਹੈ, ਤਾਂ ਸਮੂਹ ਵਿੱਚ ਕੁੱਲ ਕਿੰਨੇ ਵਿਅਕਤੀ ਹਨ?`;
+  if (/red balls?/iu.test(context)) return `ਇੱਕ ${bagWord(language)} ਵਿੱਚ ${favourable} ਲਾਲ ਗੇਂਦਾਂ ਹਨ। ਜੇ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਕੱਢੀ ਗੇਂਦ ਦੇ ਲਾਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ${probability} ਹੈ, ਤਾਂ ${bagWord(language)} ਵਿੱਚ ਕੁੱਲ ਕਿੰਨੀਆਂ ਗੇਂਦਾਂ ਹਨ?`;
+  if (/approved loan applications?/iu.test(context)) return `ਇੱਕ ਬੈਂਕ ਨੇ ${favourable} ਕਰਜ਼ਾ ਅਰਜ਼ੀਆਂ ਮਨਜ਼ੂਰ ਕੀਤੀਆਂ। ਜੇ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੀ ਅਰਜ਼ੀ ਦੇ ਮਨਜ਼ੂਰ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ${probability} ਹੈ, ਤਾਂ ਕੁੱਲ ਕਿੰਨੀਆਂ ਕਰਜ਼ਾ ਅਰਜ਼ੀਆਂ ਪ੍ਰਾਪਤ ਹੋਈਆਂ ਸਨ?`;
+  if (/successful candidates?/iu.test(context)) return `${favourable} ਉਮੀਦਵਾਰ ਇੱਕ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਪਾਸ ਹੋਏ। ਜੇ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਉਮੀਦਵਾਰ ਦੇ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ${probability} ਹੈ, ਤਾਂ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਕੁੱਲ ਕਿੰਨੇ ਉਮੀਦਵਾਰ ਬੈਠੇ ਸਨ?`;
+  return `${favourable} ਵਿਅਕਤੀ ਇੱਕ ਸ਼ਰਤ ਪੂਰੀ ਕਰਦੇ ਹਨ। ਜੇ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਵਿਅਕਤੀ ਵੱਲੋਂ ਇਹ ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ${probability} ਹੈ, ਤਾਂ ਸਮੂਹ ਵਿੱਚ ਕੁੱਲ ਕਿੰਨੇ ਵਿਅਕਤੀ ਹਨ?`;
 }
 
 function conditionalCardNativeForm(source: ProbabilityQuestion): number {
@@ -160,14 +160,14 @@ function sourceQlVariant(source: ProbabilityQuestion, count: number): number {
 function cardRank(value: string, language: ProbabilityNativeLanguage): string {
   const key = value.toLowerCase();
   const hi: Record<string, string> = { ace: "इक्का", king: "बादशाह", queen: "बेगम", jack: "गुलाम" };
-  const pa: Record<string, string> = { ace: "ਇੱਕਾ", king: "ਬਾਦਸ਼ਾਹ", queen: "ਬੇਗਮ", jack: "ਗੁਲਾਮ" };
+  const pa: Record<string, string> = { ace: "ਯੱਕਾ", king: "ਬਾਦਸ਼ਾਹ", queen: "ਬੇਗਮ", jack: "ਗੁਲਾਮ" };
   return (language === "hi" ? hi : pa)[key] ?? value;
 }
 
 function cardSuit(value: string, language: ProbabilityNativeLanguage): string {
   const key = value.replace(/s$/iu, "").toLowerCase();
   const hi: Record<string, string> = { spade: "स्पेड", heart: "हार्ट", diamond: "डायमंड", club: "क्लब" };
-  const pa: Record<string, string> = { spade: "ਸਪੇਡ", heart: "ਹਾਰਟ", diamond: "ਡਾਇਮੰਡ", club: "ਕਲੱਬ" };
+  const pa: Record<string, string> = { spade: "ਹੁਕਮ", heart: "ਪਾਨ", diamond: "ਇੱਟ", club: "ਚਿੜੀ" };
   return (language === "hi" ? hi : pa)[key] ?? value;
 }
 
@@ -204,9 +204,9 @@ function cardCondition(source: ProbabilityQuestion, language: ProbabilityNativeL
   }
   if (mode === "findFaceCardProbability") {
     const form = sourceQlVariant(source, 3);
-    if (form === 0) return "ਫੇਸ ਕਾਰਡ";
+    if (form === 0) return "ਤਸਵੀਰ ਵਾਲਾ ਪੱਤਾ";
     if (form === 1) return "ਬਾਦਸ਼ਾਹ, ਬੇਗਮ ਜਾਂ ਗੁਲਾਮ";
-    return "12 ਫੇਸ ਕਾਰਡਾਂ ਵਿੱਚੋਂ ਕੋਈ ਇੱਕ";
+    return "12 ਤਸਵੀਰ ਵਾਲੇ ਪੱਤਿਆਂ ਵਿੱਚੋਂ ਕੋਈ ਇੱਕ";
   }
   if (mode === "findUnionCardEventProbability") return `${rank} ਜਾਂ ${suit} ਦਾ ਪੱਤਾ`;
   if (mode === "findComplementCardProbability") return `${suit} ਦਾ ਨਾ ਹੋਣ ਵਾਲਾ ਪੱਤਾ`;
@@ -227,9 +227,9 @@ function committeeStem(source: ProbabilityQuestion, language: ProbabilityNativeL
     if (mode === "findReverseCountFromProbability") return `${men} पुरुषों और ${women} महिलाओं में से ${size} सदस्यों की एक समिति बनाई जाती है। समिति में ठीक ${required} महिला होने की प्रायिकता ${frac(favourable, total)} है। ऐसी कितनी समितियाँ बनाई जा सकती हैं?`;
     return `${men} पुरुषों और ${women} महिलाओं में से ${size} सदस्यों की एक समिति यादृच्छिक रूप से बनाई जाती है। समिति में ठीक ${required} महिला होने की प्रायिकता क्या है?`;
   }
-  if (mode === "findRestrictedSelectionProbability") return `${men} ਮਰਦਾਂ ਅਤੇ ${women} ਔਰਤਾਂ ਵਿੱਚੋਂ ${size} ਮੈਂਬਰਾਂ ਦੀ ਇੱਕ ਕਮੇਟੀ ਬੇਤਰਤੀਬੀ ਨਾਲ ਬਣਾਈ ਜਾਂਦੀ ਹੈ। ਕਮੇਟੀ ਵਿੱਚ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਔਰਤ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+  if (mode === "findRestrictedSelectionProbability") return `${men} ਮਰਦਾਂ ਅਤੇ ${women} ਔਰਤਾਂ ਵਿੱਚੋਂ ${size} ਮੈਂਬਰਾਂ ਦੀ ਇੱਕ ਕਮੇਟੀ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਬਣਾਈ ਜਾਂਦੀ ਹੈ। ਕਮੇਟੀ ਵਿੱਚ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਔਰਤ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
   if (mode === "findReverseCountFromProbability") return `${men} ਮਰਦਾਂ ਅਤੇ ${women} ਔਰਤਾਂ ਵਿੱਚੋਂ ${size} ਮੈਂਬਰਾਂ ਦੀ ਇੱਕ ਕਮੇਟੀ ਬਣਾਈ ਜਾਂਦੀ ਹੈ। ਕਮੇਟੀ ਵਿੱਚ ਠੀਕ ${required} ਔਰਤ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ${frac(favourable, total)} ਹੈ। ਅਜਿਹੀਆਂ ਕਿੰਨੀਆਂ ਕਮੇਟੀਆਂ ਬਣਾਈਆਂ ਜਾ ਸਕਦੀਆਂ ਹਨ?`;
-  return `${men} ਮਰਦਾਂ ਅਤੇ ${women} ਔਰਤਾਂ ਵਿੱਚੋਂ ${size} ਮੈਂਬਰਾਂ ਦੀ ਇੱਕ ਕਮੇਟੀ ਬੇਤਰਤੀਬੀ ਨਾਲ ਬਣਾਈ ਜਾਂਦੀ ਹੈ। ਕਮੇਟੀ ਵਿੱਚ ਠੀਕ ${required} ਔਰਤ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+  return `${men} ਮਰਦਾਂ ਅਤੇ ${women} ਔਰਤਾਂ ਵਿੱਚੋਂ ${size} ਮੈਂਬਰਾਂ ਦੀ ਇੱਕ ਕਮੇਟੀ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਬਣਾਈ ਜਾਂਦੀ ਹੈ। ਕਮੇਟੀ ਵਿੱਚ ਠੀਕ ${required} ਔਰਤ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
 }
 
 function eventGroupStem(source: ProbabilityQuestion, language: ProbabilityNativeLanguage): string {
@@ -246,10 +246,10 @@ function eventGroupStem(source: ProbabilityQuestion, language: ProbabilityNative
     if (mode === "findNeitherEventProbability") return `${total} विद्यार्थियों के एक समूह में ${maths} गणित में, ${english} अंग्रेज़ी में और ${both} दोनों में उत्तीर्ण हैं। यादृच्छिक रूप से चुने गए विद्यार्थी के किसी भी विषय में उत्तीर्ण न होने की प्रायिकता क्या है?`;
     return `${total} विद्यार्थियों के एक समूह के लिए P(गणित) = ${frac(maths, total)}, P(अंग्रेज़ी) = ${frac(english, total)} और P(गणित या अंग्रेज़ी) = ${frac(union, total)} है। P(गणित और अंग्रेज़ी) ज्ञात करें।`;
   }
-  if (mode === "findUnionProbability") return `${total} ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਇੱਕ ਸਮੂਹ ਵਿੱਚ ${maths} ਗਣਿਤ ਵਿੱਚ, ${english} ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਅਤੇ ${both} ਦੋਵੇਂ ਵਿਸ਼ਿਆਂ ਵਿੱਚ ਪਾਸ ਹਨ। ਬੇਤਰਤੀਬੀ ਨਾਲ ਚੁਣੇ ਵਿਦਿਆਰਥੀ ਦੇ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵਿਸ਼ੇ ਵਿੱਚ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
-  if (mode === "findIntersectionProbability") return `${total} ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਇੱਕ ਸਮੂਹ ਵਿੱਚ ${both} ਵਿਦਿਆਰਥੀ ਗਣਿਤ ਅਤੇ ਅੰਗਰੇਜ਼ੀ ਦੋਵੇਂ ਵਿੱਚ ਪਾਸ ਹਨ। ਬੇਤਰਤੀਬੀ ਨਾਲ ਚੁਣੇ ਵਿਦਿਆਰਥੀ ਦੇ ਦੋਵੇਂ ਵਿਸ਼ਿਆਂ ਵਿੱਚ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
-  if (["findExactlyOneOfTwoEvents", "findMixedEventExpressionProbability"].includes(mode)) return `${total} ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਇੱਕ ਸਮੂਹ ਵਿੱਚ ${maths} ਗਣਿਤ ਵਿੱਚ, ${english} ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਅਤੇ ${both} ਦੋਵੇਂ ਵਿੱਚ ਪਾਸ ਹਨ। ਬੇਤਰਤੀਬੀ ਨਾਲ ਚੁਣੇ ਵਿਦਿਆਰਥੀ ਦੇ ਠੀਕ ਇੱਕ ਵਿਸ਼ੇ ਵਿੱਚ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
-  if (mode === "findNeitherEventProbability") return `${total} ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਇੱਕ ਸਮੂਹ ਵਿੱਚ ${maths} ਗਣਿਤ ਵਿੱਚ, ${english} ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਅਤੇ ${both} ਦੋਵੇਂ ਵਿੱਚ ਪਾਸ ਹਨ। ਬੇਤਰਤੀਬੀ ਨਾਲ ਚੁਣੇ ਵਿਦਿਆਰਥੀ ਦੇ ਕਿਸੇ ਵੀ ਵਿਸ਼ੇ ਵਿੱਚ ਪਾਸ ਨਾ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+  if (mode === "findUnionProbability") return `${total} ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਇੱਕ ਸਮੂਹ ਵਿੱਚ ${maths} ਗਣਿਤ ਵਿੱਚ, ${english} ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਅਤੇ ${both} ਦੋਵੇਂ ਵਿਸ਼ਿਆਂ ਵਿੱਚ ਪਾਸ ਹਨ। ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਵਿਦਿਆਰਥੀ ਦੇ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵਿਸ਼ੇ ਵਿੱਚ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+  if (mode === "findIntersectionProbability") return `${total} ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਇੱਕ ਸਮੂਹ ਵਿੱਚ ${both} ਵਿਦਿਆਰਥੀ ਗਣਿਤ ਅਤੇ ਅੰਗਰੇਜ਼ੀ ਦੋਵੇਂ ਵਿੱਚ ਪਾਸ ਹਨ। ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਵਿਦਿਆਰਥੀ ਦੇ ਦੋਵੇਂ ਵਿਸ਼ਿਆਂ ਵਿੱਚ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+  if (["findExactlyOneOfTwoEvents", "findMixedEventExpressionProbability"].includes(mode)) return `${total} ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਇੱਕ ਸਮੂਹ ਵਿੱਚ ${maths} ਗਣਿਤ ਵਿੱਚ, ${english} ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਅਤੇ ${both} ਦੋਵੇਂ ਵਿੱਚ ਪਾਸ ਹਨ। ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਵਿਦਿਆਰਥੀ ਦੇ ਠੀਕ ਇੱਕ ਵਿਸ਼ੇ ਵਿੱਚ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+  if (mode === "findNeitherEventProbability") return `${total} ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਇੱਕ ਸਮੂਹ ਵਿੱਚ ${maths} ਗਣਿਤ ਵਿੱਚ, ${english} ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਅਤੇ ${both} ਦੋਵੇਂ ਵਿੱਚ ਪਾਸ ਹਨ। ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਵਿਦਿਆਰਥੀ ਦੇ ਕਿਸੇ ਵੀ ਵਿਸ਼ੇ ਵਿੱਚ ਪਾਸ ਨਾ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
   return `${total} ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਇੱਕ ਸਮੂਹ ਲਈ P(ਗਣਿਤ) = ${frac(maths, total)}, P(ਅੰਗਰੇਜ਼ੀ) = ${frac(english, total)} ਅਤੇ P(ਗਣਿਤ ਜਾਂ ਅੰਗਰੇਜ਼ੀ) = ${frac(union, total)} ਹੈ। P(ਗਣਿਤ ਅਤੇ ਅੰਗਰੇਜ਼ੀ) ਕੱਢੋ।`;
 }
 
@@ -274,19 +274,19 @@ export function renderNativeStudentFacingStem(source: ProbabilityQuestion, langu
       case "identifyImpossibleCertainOrPossibleEvent": return tidy(`1 से ${num(source, "n")} तक के पूर्णांकों में से एक पूर्णांक यादृच्छिक रूप से चुना जाता है। उसके ${eventLabel(text(source, "eventLabel"), language)} की प्रायिकता क्या है?`);
       case "findProbabilityFromSimpleFrequencyTable": return tidy(`एक ${bagWord(language)} में ${red} लाल, ${blue} नीली और ${num(source, "green")} हरी गेंदें हैं। एक गेंद यादृच्छिक रूप से निकाली जाती है। ${colour(text(source, "target", "red"), language)} गेंद निकलने की प्रायिकता क्या है?`);
       case "findComplementProbability": { const label = text(source, "eventLabel", "the event occurs"); return tidy(`${eventLabel(label, language)} की प्रायिकता ${frac(num(source, "givenNumerator"), num(source, "givenDenominator", 1))} है। ${oppositeEvent(label, language)} की प्रायिकता क्या है?`); }
-      case "findAtLeastOneUsingComplement": return `एक निष्पक्ष सिक्के को ${trials} बार उछाला जाता है। कम-से-कम एक चित आने की प्रायिकता क्या है?`;
+      case "findAtLeastOneUsingComplement": return `एक निष्पक्ष सिक्के को ${trials} बार उछाला जाता है। कम-से-कम एक बार चित आने की प्रायिकता क्या है?`;
       case "findNoneProbability": return `एक निष्पक्ष सिक्के को ${trials} बार उछाला जाता है। एक भी चित न आने की प्रायिकता क्या है?`;
-      case "findExactlyOneSuccess": return `एक निष्पक्ष सिक्के को ${trials} बार उछाला जाता है। ठीक एक चित आने की प्रायिकता क्या है?`;
-      case "findExactlyKSuccessSmallCase": return `एक निष्पक्ष सिक्के को ${trials} बार उछाला जाता है। ठीक ${num(source, "k")} चित आने की प्रायिकता क्या है?`;
-      case "findAtMostKSuccessSmallCase": return `एक निष्पक्ष सिक्के को ${trials} बार उछाला जाता है। अधिकतम ${num(source, "k")} चित आने की प्रायिकता क्या है?`;
-      case "findAllSuccessOrNotAll": return `एक निष्पक्ष सिक्के को ${trials} बार उछाला जाता है। सभी उछालों में एक ही पक्ष आने की प्रायिकता क्या है?`;
-      case "findCoinPatternProbability": { const pattern = [...text(source, "pattern")].map((token) => token === "H" ? "चित" : "पट").join("-"); return `एक निष्पक्ष सिक्के को ${num(source, "tosses")} बार उछाला जाता है। क्रम ${pattern} प्राप्त होने की प्रायिकता क्या है?`; }
-      case "findCoinHeadCountProbability": return `एक निष्पक्ष सिक्के को ${num(source, "tosses")} बार उछाला जाता है। ठीक ${num(source, "heads")} चित आने की प्रायिकता क्या है?`;
-      case "findSingleDieEventProbability": return `एक निष्पक्ष पासा एक बार फेंका जाता है। ${propertyPhrase(source, language)} संख्या आने की प्रायिकता क्या है?`;
-      case "findTwoDiceSumProbability": return `दो निष्पक्ष पासे फेंके जाते हैं। प्राप्त संख्याओं का योग ${num(source, "targetSum")} होने की प्रायिकता क्या है?`;
-      case "findTwoDiceProductOrParityProbability": { const kind = text(source, "eventType"); if (kind === "PRODUCT") return `दो निष्पक्ष पासे फेंके जाते हैं। प्राप्त संख्याओं का गुणनफल ${num(source, "targetProduct")} होने की प्रायिकता क्या है?`; return kind === "SAME_PARITY" ? "दो निष्पक्ष पासे फेंके जाते हैं। दोनों संख्याओं के सम या दोनों के विषम होने की प्रायिकता क्या है?" : "दो निष्पक्ष पासे फेंके जाते हैं। एक संख्या सम और दूसरी विषम होने की प्रायिकता क्या है?"; }
-      case "findSpinnerEventProbability": return `एक स्पिनर में ${num(source, "sectors")} समान भाग हैं, जिनमें से ${num(source, "favourableSectors")} रंगे हुए हैं। स्पिनर को एक बार घुमाने पर उसके रंगे हुए भाग पर रुकने की प्रायिकता क्या है?`;
-      case "findReverseDiceOrSpinnerEventCount": return `एक स्पिनर में ${num(source, "sectors")} समान भाग हैं। उसके चिन्हित भाग पर रुकने की प्रायिकता ${frac(num(source, "favourableSectors"), num(source, "sectors", 1))} है। कितने भाग चिन्हित हैं?`;
+      case "findExactlyOneSuccess": return `एक निष्पक्ष सिक्के को ${trials} बार उछाला जाता है। ठीक एक बार चित आने की प्रायिकता क्या है?`;
+      case "findExactlyKSuccessSmallCase": return `एक निष्पक्ष सिक्के को ${trials} बार उछाला जाता है। ठीक ${num(source, "k")} बार चित आने की प्रायिकता क्या है?`;
+      case "findAtMostKSuccessSmallCase": return `एक निष्पक्ष सिक्के को ${trials} बार उछाला जाता है। अधिकतम ${num(source, "k")} बार चित आने की प्रायिकता क्या है?`;
+      case "findAllSuccessOrNotAll": return `एक निष्पक्ष सिक्के को ${trials} बार उछाला जाता है। हर बार चित या हर बार पट आने की प्रायिकता क्या है?`;
+      case "findCoinPatternProbability": { const pattern = [...text(source, "pattern")].map((token) => token === "H" ? "चित" : "पट").join("-"); return `एक निष्पक्ष सिक्के को ${num(source, "tosses")} बार उछाला जाता है। ठीक इसी क्रम में ${pattern} आने की प्रायिकता क्या है?`; }
+      case "findCoinHeadCountProbability": return `एक निष्पक्ष सिक्के को ${num(source, "tosses")} बार उछाला जाता है। ठीक ${num(source, "heads")} बार चित आने की प्रायिकता क्या है?`;
+      case "findSingleDieEventProbability": return `छह फलकों वाला एक निष्पक्ष पासा एक बार फेंका जाता है। ${propertyPhrase(source, language)} संख्या आने की प्रायिकता क्या है?`;
+      case "findTwoDiceSumProbability": return `छह-छह फलकों वाले दो निष्पक्ष पासे स्वतंत्र रूप से फेंके जाते हैं। प्राप्त संख्याओं का योग ${num(source, "targetSum")} होने की प्रायिकता क्या है?`;
+      case "findTwoDiceProductOrParityProbability": { const kind = text(source, "eventType"); if (kind === "PRODUCT") return `छह-छह फलकों वाले दो निष्पक्ष पासे स्वतंत्र रूप से फेंके जाते हैं। प्राप्त संख्याओं का गुणनफल ${num(source, "targetProduct")} होने की प्रायिकता क्या है?`; return kind === "SAME_PARITY" ? "छह-छह फलकों वाले दो निष्पक्ष पासे स्वतंत्र रूप से फेंके जाते हैं। दोनों संख्याओं के सम या दोनों के विषम होने की प्रायिकता क्या है?" : "छह-छह फलकों वाले दो निष्पक्ष पासे स्वतंत्र रूप से फेंके जाते हैं। एक संख्या सम और दूसरी विषम होने की प्रायिकता क्या है?"; }
+      case "findSpinnerEventProbability": return `एक निष्पक्ष स्पिनर में ${num(source, "sectors")} समान भाग हैं, जिनमें से ${num(source, "favourableSectors")} रंगे हुए हैं। स्पिनर को एक बार घुमाने पर उसके रंगे हुए भाग पर रुकने की प्रायिकता क्या है?`;
+      case "findReverseDiceOrSpinnerEventCount": return `एक निष्पक्ष स्पिनर में ${num(source, "sectors")} समान भाग हैं। उसके चिन्हित भाग पर रुकने की प्रायिकता ${frac(num(source, "favourableSectors"), num(source, "sectors", 1))} है। कितने भाग चिन्हित हैं?`;
       case "findNumberRangePropertyProbability": return `${num(source, "lower", 1)} से ${num(source, "upper")} तक के पूर्णांकों में से एक पूर्णांक यादृच्छिक रूप से चुना जाता है। उसके ${propertyPhrase(source, language)} होने की प्रायिकता क्या है?`;
       case "findRankProbability": case "findSuitProbability": case "findColourProbability": case "findFaceCardProbability": case "findUnionCardEventProbability": case "findComplementCardProbability": case "findCardPropertyIntersection": return `52 पत्तों की एक मानक ताश की गड्डी से एक पत्ता यादृच्छिक रूप से निकाला जाता है। ${cardCondition(source, language)} निकलने की प्रायिकता क्या है?`;
       case "findMissingDeckCountOrEventCount": { const evidence = source.solver.evidence as Record<string, unknown> | undefined; const fav = BigInt(String(evidence?.favourableOutcomeCount ?? 0)); return `52 पत्तों की मानक ताश की गड्डी में ${cardCondition(source, language)} निकलने की प्रायिकता ${frac(fav, 52n)} है। इस शर्त को पूरा करने वाले कितने पत्ते हैं?`; }
@@ -324,26 +324,26 @@ export function renderNativeStudentFacingStem(source: ProbabilityQuestion, langu
     }
   } else {
     switch (mode) {
-      case "identifyImpossibleCertainOrPossibleEvent": return tidy(`1 ਤੋਂ ${num(source, "n")} ਤੱਕ ਦੇ ਪੂਰਨ ਅੰਕਾਂ ਵਿੱਚੋਂ ਇੱਕ ਪੂਰਨ ਅੰਕ ਬੇਤਰਤੀਬੀ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਉਸ ਦੇ ${eventLabel(text(source, "eventLabel"), language)} ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`);
-      case "findProbabilityFromSimpleFrequencyTable": return tidy(`ਇੱਕ ${bagWord(language)} ਵਿੱਚ ${red} ਲਾਲ, ${blue} ਨੀਲੀਆਂ ਅਤੇ ${num(source, "green")} ਹਰੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਇੱਕ ਗੇਂਦ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢੀ ਜਾਂਦੀ ਹੈ। ${colour(text(source, "target", "red"), language)} ਗੇਂਦ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`);
+      case "identifyImpossibleCertainOrPossibleEvent": return tidy(`1 ਤੋਂ ${num(source, "n")} ਤੱਕ ਦੇ ਪੂਰਨ ਅੰਕਾਂ ਵਿੱਚੋਂ ਇੱਕ ਪੂਰਨ ਅੰਕ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਉਸ ਦੇ ${eventLabel(text(source, "eventLabel"), language)} ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`);
+      case "findProbabilityFromSimpleFrequencyTable": return tidy(`ਇੱਕ ${bagWord(language)} ਵਿੱਚ ${red} ਲਾਲ, ${blue} ਨੀਲੀਆਂ ਅਤੇ ${num(source, "green")} ਹਰੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਇੱਕ ਗੇਂਦ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਕੱਢੀ ਜਾਂਦੀ ਹੈ। ${colour(text(source, "target", "red"), language)} ਗੇਂਦ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`);
       case "findComplementProbability": { const label = text(source, "eventLabel", "the event occurs"); return tidy(`${eventLabel(label, language)} ਦੀ ਸੰਭਾਵਨਾ ${frac(num(source, "givenNumerator"), num(source, "givenDenominator", 1))} ਹੈ। ${oppositeEvent(label, language)} ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`); }
-      case "findAtLeastOneUsingComplement": return `ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ ${trials} ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਘੱਟੋ-ਘੱਟ ਇੱਕ ਚਿੱਤ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+      case "findAtLeastOneUsingComplement": return `ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ ${trials} ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵਾਰ ਚਿੱਤ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
       case "findNoneProbability": return `ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ ${trials} ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਇੱਕ ਵੀ ਚਿੱਤ ਨਾ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
-      case "findExactlyOneSuccess": return `ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ ${trials} ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਠੀਕ ਇੱਕ ਚਿੱਤ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
-      case "findExactlyKSuccessSmallCase": return `ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ ${trials} ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਠੀਕ ${num(source, "k")} ਚਿੱਤ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
-      case "findAtMostKSuccessSmallCase": return `ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ ${trials} ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਵੱਧ ਤੋਂ ਵੱਧ ${num(source, "k")} ਚਿੱਤ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
-      case "findAllSuccessOrNotAll": return `ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ ${trials} ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਸਾਰੇ ਉਛਾਲਾਂ ਵਿੱਚ ਇੱਕੋ ਪਾਸਾ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
-      case "findCoinPatternProbability": { const pattern = [...text(source, "pattern")].map((token) => token === "H" ? "ਚਿੱਤ" : "ਪੱਟ").join("-"); return `ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ ${num(source, "tosses")} ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਕ੍ਰਮ ${pattern} ਪ੍ਰਾਪਤ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`; }
-      case "findCoinHeadCountProbability": return `ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ ${num(source, "tosses")} ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਠੀਕ ${num(source, "heads")} ਚਿੱਤ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
-      case "findSingleDieEventProbability": return `ਇੱਕ ਨਿਰਪੱਖ ਪਾਸਾ ਇੱਕ ਵਾਰ ਸੁੱਟਿਆ ਜਾਂਦਾ ਹੈ। ${propertyPhrase(source, language)} ਸੰਖਿਆ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
-      case "findTwoDiceSumProbability": return `ਦੋ ਨਿਰਪੱਖ ਪਾਸੇ ਸੁੱਟੇ ਜਾਂਦੇ ਹਨ। ਪ੍ਰਾਪਤ ਸੰਖਿਆਵਾਂ ਦਾ ਜੋੜ ${num(source, "targetSum")} ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
-      case "findTwoDiceProductOrParityProbability": { const kind = text(source, "eventType"); if (kind === "PRODUCT") return `ਦੋ ਨਿਰਪੱਖ ਪਾਸੇ ਸੁੱਟੇ ਜਾਂਦੇ ਹਨ। ਪ੍ਰਾਪਤ ਸੰਖਿਆਵਾਂ ਦਾ ਗੁਣਨਫਲ ${num(source, "targetProduct")} ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`; return kind === "SAME_PARITY" ? "ਦੋ ਨਿਰਪੱਖ ਪਾਸੇ ਸੁੱਟੇ ਜਾਂਦੇ ਹਨ। ਦੋਵੇਂ ਸੰਖਿਆਵਾਂ ਦੇ ਜੋੜੀ ਜਾਂ ਦੋਵੇਂ ਦੇ ਬੇਜੋੜ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?" : "ਦੋ ਨਿਰਪੱਖ ਪਾਸੇ ਸੁੱਟੇ ਜਾਂਦੇ ਹਨ। ਇੱਕ ਸੰਖਿਆ ਜੋੜੀ ਅਤੇ ਦੂਜੀ ਬੇਜੋੜ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?"; }
-      case "findSpinnerEventProbability": return `ਇੱਕ ਸਪਿਨਰ ਵਿੱਚ ${num(source, "sectors")} ਬਰਾਬਰ ਭਾਗ ਹਨ, ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ ${num(source, "favourableSectors")} ਰੰਗੇ ਹੋਏ ਹਨ। ਸਪਿਨਰ ਨੂੰ ਇੱਕ ਵਾਰ ਘੁਮਾਉਣ ਤੇ ਉਸ ਦੇ ਰੰਗੇ ਭਾਗ ਉੱਤੇ ਰੁਕਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
-      case "findReverseDiceOrSpinnerEventCount": return `ਇੱਕ ਸਪਿਨਰ ਵਿੱਚ ${num(source, "sectors")} ਬਰਾਬਰ ਭਾਗ ਹਨ। ਉਸ ਦੇ ਨਿਸ਼ਾਨ ਲੱਗੇ ਭਾਗ ਉੱਤੇ ਰੁਕਣ ਦੀ ਸੰਭਾਵਨਾ ${frac(num(source, "favourableSectors"), num(source, "sectors", 1))} ਹੈ। ਕਿੰਨੇ ਭਾਗਾਂ ਉੱਤੇ ਨਿਸ਼ਾਨ ਲੱਗੇ ਹਨ?`;
-      case "findNumberRangePropertyProbability": return `${num(source, "lower", 1)} ਤੋਂ ${num(source, "upper")} ਤੱਕ ਦੇ ਪੂਰਨ ਅੰਕਾਂ ਵਿੱਚੋਂ ਇੱਕ ਪੂਰਨ ਅੰਕ ਬੇਤਰਤੀਬੀ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਉਸ ਦੇ ${propertyPhrase(source, language)} ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
-      case "findRankProbability": case "findSuitProbability": case "findColourProbability": case "findFaceCardProbability": case "findUnionCardEventProbability": case "findComplementCardProbability": case "findCardPropertyIntersection": return `52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ${cardCondition(source, language)} ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
-      case "findMissingDeckCountOrEventCount": { const evidence = source.solver.evidence as Record<string, unknown> | undefined; const fav = BigInt(String(evidence?.favourableOutcomeCount ?? 0)); return `52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚ ${cardCondition(source, language)} ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ${frac(fav, 52n)} ਹੈ। ਇਸ ਸ਼ਰਤ ਨੂੰ ਪੂਰਾ ਕਰਨ ਵਾਲੇ ਕਿੰਨੇ ਪੱਤੇ ਹਨ?`; }
-      case "findSingleDrawColourProbability": return `ਇੱਕ ${bagWord(language)} ਵਿੱਚ ${red} ਲਾਲ ਅਤੇ ${blue} ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਇੱਕ ਗੇਂਦ ਬੇਤਰਤੀਬੀ ਨਾਲ ਕੱਢੀ ਜਾਂਦੀ ਹੈ। ਉਸ ਦੇ ਲਾਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+      case "findExactlyOneSuccess": return `ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ ${trials} ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਠੀਕ ਇੱਕ ਵਾਰ ਚਿੱਤ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+      case "findExactlyKSuccessSmallCase": return `ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ ${trials} ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਠੀਕ ${num(source, "k")} ਵਾਰ ਚਿੱਤ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+      case "findAtMostKSuccessSmallCase": return `ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ ${trials} ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਵੱਧ ਤੋਂ ਵੱਧ ${num(source, "k")} ਵਾਰ ਚਿੱਤ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+      case "findAllSuccessOrNotAll": return `ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ ${trials} ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਹਰ ਵਾਰ ਚਿੱਤ ਜਾਂ ਹਰ ਵਾਰ ਪੱਟ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+      case "findCoinPatternProbability": { const pattern = [...text(source, "pattern")].map((token) => token === "H" ? "ਚਿੱਤ" : "ਪੱਟ").join("-"); return `ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ ${num(source, "tosses")} ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਠੀਕ ਇਸੇ ਕ੍ਰਮ ਵਿੱਚ ${pattern} ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`; }
+      case "findCoinHeadCountProbability": return `ਇੱਕ ਨਿਰਪੱਖ ਸਿੱਕੇ ਨੂੰ ${num(source, "tosses")} ਵਾਰ ਉਛਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਠੀਕ ${num(source, "heads")} ਵਾਰ ਚਿੱਤ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+      case "findSingleDieEventProbability": return `ਛੇ ਫਲਕਾਂ ਵਾਲਾ ਇੱਕ ਨਿਰਪੱਖ ਪਾਸਾ ਇੱਕ ਵਾਰ ਸੁੱਟਿਆ ਜਾਂਦਾ ਹੈ। ${propertyPhrase(source, language)} ਸੰਖਿਆ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+      case "findTwoDiceSumProbability": return `ਛੇ-ਛੇ ਫਲਕਾਂ ਵਾਲੇ ਦੋ ਨਿਰਪੱਖ ਪਾਸੇ ਸੁਤੰਤਰ ਤੌਰ ’ਤੇ ਸੁੱਟੇ ਜਾਂਦੇ ਹਨ। ਪ੍ਰਾਪਤ ਸੰਖਿਆਵਾਂ ਦਾ ਜੋੜ ${num(source, "targetSum")} ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+      case "findTwoDiceProductOrParityProbability": { const kind = text(source, "eventType"); if (kind === "PRODUCT") return `ਛੇ-ਛੇ ਫਲਕਾਂ ਵਾਲੇ ਦੋ ਨਿਰਪੱਖ ਪਾਸੇ ਸੁਤੰਤਰ ਤੌਰ ’ਤੇ ਸੁੱਟੇ ਜਾਂਦੇ ਹਨ। ਪ੍ਰਾਪਤ ਸੰਖਿਆਵਾਂ ਦਾ ਗੁਣਨਫਲ ${num(source, "targetProduct")} ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`; return kind === "SAME_PARITY" ? "ਛੇ-ਛੇ ਫਲਕਾਂ ਵਾਲੇ ਦੋ ਨਿਰਪੱਖ ਪਾਸੇ ਸੁਤੰਤਰ ਤੌਰ ’ਤੇ ਸੁੱਟੇ ਜਾਂਦੇ ਹਨ। ਦੋਵੇਂ ਸੰਖਿਆਵਾਂ ਦੇ ਜਿਸਤ ਜਾਂ ਦੋਵੇਂ ਦੇ ਟਾਂਕ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?" : "ਛੇ-ਛੇ ਫਲਕਾਂ ਵਾਲੇ ਦੋ ਨਿਰਪੱਖ ਪਾਸੇ ਸੁਤੰਤਰ ਤੌਰ ’ਤੇ ਸੁੱਟੇ ਜਾਂਦੇ ਹਨ। ਇੱਕ ਸੰਖਿਆ ਜਿਸਤ ਅਤੇ ਦੂਜੀ ਟਾਂਕ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?"; }
+      case "findSpinnerEventProbability": return `ਇੱਕ ਨਿਰਪੱਖ ਸਪਿਨਰ ਵਿੱਚ ${num(source, "sectors")} ਬਰਾਬਰ ਭਾਗ ਹਨ, ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ ${num(source, "favourableSectors")} ਰੰਗੇ ਹੋਏ ਹਨ। ਸਪਿਨਰ ਨੂੰ ਇੱਕ ਵਾਰ ਘੁਮਾਉਣ ਤੇ ਉਸ ਦੇ ਰੰਗੇ ਭਾਗ ਉੱਤੇ ਰੁਕਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+      case "findReverseDiceOrSpinnerEventCount": return `ਇੱਕ ਨਿਰਪੱਖ ਸਪਿਨਰ ਵਿੱਚ ${num(source, "sectors")} ਬਰਾਬਰ ਭਾਗ ਹਨ। ਉਸ ਦੇ ਨਿਸ਼ਾਨ ਲੱਗੇ ਭਾਗ ਉੱਤੇ ਰੁਕਣ ਦੀ ਸੰਭਾਵਨਾ ${frac(num(source, "favourableSectors"), num(source, "sectors", 1))} ਹੈ। ਕਿੰਨੇ ਭਾਗਾਂ ਉੱਤੇ ਨਿਸ਼ਾਨ ਲੱਗੇ ਹਨ?`;
+      case "findNumberRangePropertyProbability": return `${num(source, "lower", 1)} ਤੋਂ ${num(source, "upper")} ਤੱਕ ਦੇ ਪੂਰਨ ਅੰਕਾਂ ਵਿੱਚੋਂ ਇੱਕ ਪੂਰਨ ਅੰਕ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਉਸ ਦੇ ${propertyPhrase(source, language)} ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+      case "findRankProbability": case "findSuitProbability": case "findColourProbability": case "findFaceCardProbability": case "findUnionCardEventProbability": case "findComplementCardProbability": case "findCardPropertyIntersection": return `52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ${cardCondition(source, language)} ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+      case "findMissingDeckCountOrEventCount": { const evidence = source.solver.evidence as Record<string, unknown> | undefined; const fav = BigInt(String(evidence?.favourableOutcomeCount ?? 0)); return `52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚ ${cardCondition(source, language)} ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ${frac(fav, 52n)} ਹੈ। ਇਸ ਸ਼ਰਤ ਨੂੰ ਪੂਰਾ ਕਰਨ ਵਾਲੇ ਕਿੰਨੇ ਪੱਤੇ ਹਨ?`; }
+      case "findSingleDrawColourProbability": return `ਇੱਕ ${bagWord(language)} ਵਿੱਚ ${red} ਲਾਲ ਅਤੇ ${blue} ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਇੱਕ ਗੇਂਦ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਕੱਢੀ ਜਾਂਦੀ ਹੈ। ਉਸ ਦੇ ਲਾਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
       case "findMissingObjectCountFromProbability": return `ਇੱਕ ${bagWord(language)} ਵਿੱਚ ਕੁੱਲ ${red + blue} ਗੇਂਦਾਂ ਹਨ। ਲਾਲ ਗੇਂਦ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ${frac(red, red + blue)} ਹੈ। ${bagWord(language)} ਵਿੱਚ ਕਿੰਨੀਆਂ ਲਾਲ ਗੇਂਦਾਂ ਹਨ?`;
       case "findSimultaneousSameTypeProbability": return `ਇੱਕ ${bagWord(language)} ਵਿੱਚ ${red} ਲਾਲ ਅਤੇ ${blue} ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ${draw} ਗੇਂਦਾਂ ਇਕੱਠੀਆਂ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਕੱਢੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਸਾਰੀਆਂ ਕੱਢੀਆਂ ਗੇਂਦਾਂ ਦੇ ਇੱਕੋ ਰੰਗ ਦੀਆਂ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
       case "findSimultaneousDifferentTypeProbability": return draw === 2 ? `ਇੱਕ ${bagWord(language)} ਵਿੱਚ ${red} ਲਾਲ ਅਤੇ ${blue} ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਦੋ ਗੇਂਦਾਂ ਇਕੱਠੀਆਂ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਕੱਢੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਇੱਕ ਲਾਲ ਅਤੇ ਇੱਕ ਨੀਲੀ ਗੇਂਦ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?` : `ਇੱਕ ${bagWord(language)} ਵਿੱਚ ${red} ਲਾਲ ਅਤੇ ${blue} ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ${draw} ਗੇਂਦਾਂ ਇਕੱਠੀਆਂ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਕੱਢੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਦੋਵੇਂ ਰੰਗਾਂ ਵਿੱਚੋਂ ਘੱਟੋ-ਘੱਟ ਇੱਕ-ਇੱਕ ਗੇਂਦ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
@@ -356,24 +356,24 @@ export function renderNativeStudentFacingStem(source: ProbabilityQuestion, langu
       case "findSameTypeInSuccessiveDraws": return `ਇੱਕ ${bagWord(language)} ਵਿੱਚ ${red} ਲਾਲ ਅਤੇ ${blue} ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਦੋ ਗੇਂਦਾਂ ਲਗਾਤਾਰ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਕੱਢੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਦੋਵੇਂ ਗੇਂਦਾਂ ਦੇ ਇੱਕੋ ਰੰਗ ਦੀਆਂ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
       case "findDifferentTypesInSuccessiveDraws": return `ਇੱਕ ${bagWord(language)} ਵਿੱਚ ${red} ਲਾਲ ਅਤੇ ${blue} ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਦੋ ਗੇਂਦਾਂ ਲਗਾਤਾਰ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਕੱਢੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਦੋਵੇਂ ਗੇਂਦਾਂ ਦੇ ਵੱਖ-ਵੱਖ ਰੰਗ ਦੀਆਂ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
       case "findAtLeastOneAcrossIndependentStages": return `ਇੱਕ ${bagWord(language)} ਵਿੱਚ ${red} ਲਾਲ ਅਤੇ ${blue} ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਦੋ ਗੇਂਦਾਂ ਵਾਪਸ ਰੱਖ ਕੇ ਕੱਢੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਘੱਟੋ-ਘੱਟ ਇੱਕ ਲਾਲ ਗੇਂਦ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
-      case "findConditionalProbabilityByCounting": case "findConditionalFromTwoWayTable": return `ਗਣਿਤ ਵਿੱਚ ਪਾਸ ${num(source, "mathTotal")} ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ ${num(source, "both")} ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਵੀ ਪਾਸ ਹਨ। ਗਣਿਤ ਵਿੱਚ ਪਾਸ ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ ਇੱਕ ਵਿਦਿਆਰਥੀ ਬੇਤਰਤੀਬੀ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਉਸ ਦੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਵੀ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+      case "findConditionalProbabilityByCounting": case "findConditionalFromTwoWayTable": return `ਗਣਿਤ ਵਿੱਚ ਪਾਸ ${num(source, "mathTotal")} ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ ${num(source, "both")} ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਵੀ ਪਾਸ ਹਨ। ਗਣਿਤ ਵਿੱਚ ਪਾਸ ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ ਇੱਕ ਵਿਦਿਆਰਥੀ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਉਸ ਦੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਵੀ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
       case "findConditionalCardProbability": {
         const form = conditionalCardNativeForm(source);
-        if (form === 0) return "ਮਿਆਰੀ 52 ਪੱਤਿਆਂ ਦੀ ਗੱਡੀ ਵਿੱਚੋਂ ਕੱਢਿਆ ਪੱਤਾ ਫੇਸ ਕਾਰਡ ਹੈ। ਉਸ ਦੇ ਬਾਦਸ਼ਾਹ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?";
-        if (form === 1) return "ਇਹ ਦਿੱਤਾ ਹੈ ਕਿ ਮਿਆਰੀ ਗੱਡੀ ਵਿੱਚੋਂ ਚੁਣਿਆ ਪੱਤਾ ਫੇਸ ਕਾਰਡ ਹੈ। ਉਸ ਦੇ ਬਾਦਸ਼ਾਹ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?";
-        if (form === 2) return "ਮਿਆਰੀ ਗੱਡੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਕੱਢਿਆ ਗਿਆ ਅਤੇ ਉਹ ਫੇਸ ਕਾਰਡ ਨਿਕਲਿਆ। ਉਸ ਪੱਤੇ ਦੇ ਬਾਦਸ਼ਾਹ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੱਢੋ।";
-        return "ਫੇਸ ਕਾਰਡਾਂ ਦੇ ਸਮੂਹ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਸਮਾਨ ਸੰਭਾਵਨਾ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਉਸ ਦੇ ਬਾਦਸ਼ਾਹ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?";
+        if (form === 0) return "52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਤਸਵੀਰ ਵਾਲਾ ਪੱਤਾ ਕੱਢਿਆ ਗਿਆ ਹੈ। ਉਸ ਦੇ ਬਾਦਸ਼ਾਹ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?";
+        if (form === 1) return "ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਤਸਵੀਰ ਵਾਲਾ ਪੱਤਾ ਚੁਣਿਆ ਗਿਆ ਹੈ। ਉਸ ਦੇ ਬਾਦਸ਼ਾਹ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?";
+        if (form === 2) return "ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਕੱਢਿਆ ਗਿਆ ਅਤੇ ਉਹ ਤਸਵੀਰ ਵਾਲਾ ਪੱਤਾ ਨਿਕਲਿਆ। ਉਸ ਪੱਤੇ ਦੇ ਬਾਦਸ਼ਾਹ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੱਢੋ।";
+        return "ਤਸਵੀਰ ਵਾਲੇ ਪੱਤਿਆਂ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਉਸ ਦੇ ਬਾਦਸ਼ਾਹ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?";
       }
       case "findConditionalNumberProbability": return `1 ਤੋਂ ${num(source, "upper")} ਤੱਕ ਚੁਣਿਆ ਗਿਆ ਇੱਕ ਪੂਰਨ ਅੰਕ ${num(source, "conditionDivisor")} ਨਾਲ ਭਾਗਯੋਗ ਹੈ। ਉਸ ਦੇ ${num(source, "targetDivisor")} ਨਾਲ ਵੀ ਭਾਗਯੋਗ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
       case "findConditionalUrnProbability": return `ਇੱਕ ${bagWord(language)} ਵਿੱਚ ${red} ਲਾਲ ਅਤੇ ${blue} ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਦੋ ਗੇਂਦਾਂ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਕੱਢੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਜੇ ਪਹਿਲੀ ਗੇਂਦ ਲਾਲ ਹੈ, ਤਾਂ ਦੂਜੀ ਗੇਂਦ ਦੇ ਵੀ ਲਾਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
-      case "findReverseConditionalCount": { const status = text(source, "targetLabel", "certified") === "certified" ? "ਪ੍ਰਮਾਣਿਤ" : "ਸ਼ਾਰਟਲਿਸਟ"; return `${num(source, "restrictedTotal")} ਸ਼ਾਰਟਲਿਸਟ ਕੀਤੇ ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ ਬੇਤਰਤੀਬੀ ਨਾਲ ਚੁਣੇ ਉਮੀਦਵਾਰ ਦੇ ${status} ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ${frac(num(source, "favourable"), num(source, "restrictedTotal", 1))} ਹੈ। ਅਜਿਹੇ ਕਿੰਨੇ ਉਮੀਦਵਾਰ ਹਨ?`; }
+      case "findReverseConditionalCount": { const status = text(source, "targetLabel", "certified") === "certified" ? "ਪ੍ਰਮਾਣਿਤ" : "ਸ਼ਾਰਟਲਿਸਟ"; return `${num(source, "restrictedTotal")} ਸ਼ਾਰਟਲਿਸਟ ਕੀਤੇ ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਉਮੀਦਵਾਰ ਦੇ ${status} ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ${frac(num(source, "favourable"), num(source, "restrictedTotal", 1))} ਹੈ। ਅਜਿਹੇ ਕਿੰਨੇ ਉਮੀਦਵਾਰ ਹਨ?`; }
       case "findRandomArrangementPropertyProbability": return `${num(source, "people")} ਵਿਅਕਤੀ ਬੇਤਰਤੀਬ ਕ੍ਰਮ ਵਿੱਚ ਖੜ੍ਹੇ ਹੁੰਦੇ ਹਨ। ਕਿਸੇ ਇੱਕ ਨਿਸ਼ਚਿਤ ਵਿਅਕਤੀ ਦੇ ਪਹਿਲੇ ਸਥਾਨ ਉੱਤੇ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
       case "findTogetherOrApartProbability": return `${num(source, "people")} ਵਿਅਕਤੀ ਬੇਤਰਤੀਬ ਕ੍ਰਮ ਵਿੱਚ ਖੜ੍ਹੇ ਹੁੰਦੇ ਹਨ। ਦੋ ਨਿਸ਼ਚਿਤ ਵਿਅਕਤੀਆਂ ਦੇ ${text(source, "relation", "TOGETHER") === "APART" ? "ਇੱਕ-ਦੂਜੇ ਦੇ ਨਾਲ ਨਾ ਖੜ੍ਹੇ ਹੋਣ" : "ਇੱਕ-ਦੂਜੇ ਦੇ ਨਾਲ ਖੜ੍ਹੇ ਹੋਣ"} ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
-      case "findPositionRestrictionProbability": return `${num(source, "positions")} ਵੱਖ-ਵੱਖ ਅਹੁਦੇ ${num(source, "men")} ਮਰਦਾਂ ਅਤੇ ${num(source, "women")} ਔਰਤਾਂ ਵਿੱਚ ਬੇਤਰਤੀਬੀ ਨਾਲ ਵੰਡੇ ਜਾਂਦੇ ਹਨ। ਪਹਿਲਾ ਅਹੁਦਾ ਕਿਸੇ ਔਰਤ ਨੂੰ ਮਿਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
-      case "findNumberFormationProbability": return `${num(source, "minDigit", 1)} ਤੋਂ ${num(source, "maxDigit")} ਤੱਕ ਦੇ ਅੰਕਾਂ ਨੂੰ ਬਿਨਾਂ ਦੁਹਰਾਏ ਵਰਤ ਕੇ ${num(source, "length")} ਅੰਕਾਂ ਦੀ ਇੱਕ ਸੰਖਿਆ ਬਣਾਈ ਜਾਂਦੀ ਹੈ। ਸੰਖਿਆ ਦੇ ਜੋੜੀ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+      case "findPositionRestrictionProbability": return `${num(source, "positions")} ਵੱਖ-ਵੱਖ ਅਹੁਦੇ ${num(source, "men")} ਮਰਦਾਂ ਅਤੇ ${num(source, "women")} ਔਰਤਾਂ ਵਿੱਚ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਵੰਡੇ ਜਾਂਦੇ ਹਨ। ਪਹਿਲਾ ਅਹੁਦਾ ਕਿਸੇ ਔਰਤ ਨੂੰ ਮਿਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+      case "findNumberFormationProbability": return `${num(source, "minDigit", 1)} ਤੋਂ ${num(source, "maxDigit")} ਤੱਕ ਦੇ ਅੰਕਾਂ ਨੂੰ ਬਿਨਾਂ ਦੁਹਰਾਏ ਵਰਤ ਕੇ ${num(source, "length")} ਅੰਕਾਂ ਦੀ ਇੱਕ ਸੰਖਿਆ ਬਣਾਈ ਜਾਂਦੀ ਹੈ। ਸੰਖਿਆ ਦੇ ਜਿਸਤ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
       case "findUnionProbability": case "findIntersectionProbability": case "findExactlyOneOfTwoEvents": case "findMixedEventExpressionProbability": case "findNeitherEventProbability": case "findMissingIntersectionOrUnionProbability": return eventGroupStem(source, language);
       case "findMutuallyExclusiveUnion": return `ਕਿਸੇ ਉਮੀਦਵਾਰ ਨੂੰ ਇਨਾਮ A ਜਾਂ ਇਨਾਮ B ਮਿਲ ਸਕਦਾ ਹੈ, ਪਰ ਦੋਵੇਂ ਨਹੀਂ। ਜੇ P(A) = ${frac(num(source, "aNumerator"), num(source, "aDenominator", 1))} ਅਤੇ P(B) = ${frac(num(source, "bNumerator"), num(source, "bDenominator", 1))} ਹੈ, ਤਾਂ ਕਿਸੇ ਇੱਕ ਇਨਾਮ ਦੇ ਮਿਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
-      case "findIndependentIntersection": return `ਕਿਸੇ ਉਮੀਦਵਾਰ ਦੇ ਸੈਕਸ਼ਨ A ਅਤੇ ਸੈਕਸ਼ਨ B ਪਾਸ ਕਰਨ ਦੀਆਂ ਸੰਭਾਵਨਾਵਾਂ ਕ੍ਰਮਵਾਰ ${frac(num(source, "aNumerator"), num(source, "aDenominator", 1))} ਅਤੇ ${frac(num(source, "bNumerator"), num(source, "bDenominator", 1))} ਹਨ। ਦੋਵੇਂ ਨਤੀਜੇ ਸੁਤੰਤਰ ਹਨ। ਉਮੀਦਵਾਰ ਦੇ ਦੋਵੇਂ ਸੈਕਸ਼ਨ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
+      case "findIndependentIntersection": return `ਕਿਸੇ ਉਮੀਦਵਾਰ ਦੇ ਸੈਕਸ਼ਨ A ਅਤੇ ਸੈਕਸ਼ਨ B ਪਾਸ ਕਰਨ ਦੀਆਂ ਸੰਭਾਵਨਾਵਾਂ ਕ੍ਰਮਵਾਰ ${frac(num(source, "aNumerator"), num(source, "aDenominator", 1))} ਅਤੇ ${frac(num(source, "bNumerator"), num(source, "bDenominator", 1))} ਹਨ। ਦੋਵੇਂ ਪਰਿਣਾਮ ਸੁਤੰਤਰ ਹਨ। ਉਮੀਦਵਾਰ ਦੇ ਦੋਵੇਂ ਸੈਕਸ਼ਨ ਪਾਸ ਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`;
     }
   }
 

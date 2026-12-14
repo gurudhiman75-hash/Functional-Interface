@@ -208,9 +208,9 @@ function build(mode: PncCp013Mode, diff: PncGapDifficulty, r: () => number): Bui
           [`A rectangle is fixed by choosing 2 of the ${m + 1} horizontal lines and 2 of the ${n + 1} vertical lines of the grid.`,
             `जाल की ${m + 1} क्षैतिज रेखाओं में से 2 और ${n + 1} ऊर्ध्वाधर रेखाओं में से 2 चुनने से एक आयत तय हो जाता है।`,
             `ਜਾਲ ਦੀਆਂ ${m + 1} ਲੇਟਵੀਆਂ ਰੇਖਾਵਾਂ ਵਿੱਚੋਂ 2 ਅਤੇ ${n + 1} ਖੜ੍ਹਵੀਆਂ ਰੇਖਾਵਾਂ ਵਿੱਚੋਂ 2 ਚੁਣਨ ਨਾਲ ਇੱਕ ਆਇਤ ਤੈਅ ਹੋ ਜਾਂਦਾ ਹੈ।`],
-          [`Rectangles = ${M(`\\binom{${m + 1}}{2}${T}\\binom{${n + 1}}{2} = ${C(m + 1, 2)}${T}${C(n + 1, 2)} = ${value}`)}.`,
-            `आयत = ${M(`\\binom{${m + 1}}{2}${T}\\binom{${n + 1}}{2} = ${C(m + 1, 2)}${T}${C(n + 1, 2)} = ${value}`)}।`,
-            `ਆਇਤ = ${M(`\\binom{${m + 1}}{2}${T}\\binom{${n + 1}}{2} = ${C(m + 1, 2)}${T}${C(n + 1, 2)} = ${value}`)}।`],
+          [`Rectangles = ${M(`{}^{${m + 1}}C_{2}${T}{}^{${n + 1}}C_{2} = ${C(m + 1, 2)}${T}${C(n + 1, 2)} = ${value}`)}.`,
+            `आयत = ${M(`{}^{${m + 1}}C_{2}${T}{}^{${n + 1}}C_{2} = ${C(m + 1, 2)}${T}${C(n + 1, 2)} = ${value}`)}।`,
+            `ਆਇਤ = ${M(`{}^{${m + 1}}C_{2}${T}{}^{${n + 1}}C_{2} = ${C(m + 1, 2)}${T}${C(n + 1, 2)} = ${value}`)}।`],
         ],
         answer: value, wrong: [m * n, C(m, 2) * C(n, 2), C(m + 1, 2) + C(n + 1, 2)], params: { rows: m, cols: n },
       };
@@ -227,7 +227,7 @@ function build(mode: PncCp013Mode, diff: PncGapDifficulty, r: () => number): Bui
           `${m} ਸਮਾਂਤਰ ਰੇਖਾਵਾਂ ਨੂੰ ${n} ਸਮਾਂਤਰ ਰੇਖਾਵਾਂ ਦੇ ਦੂਜੇ ਸਮੂਹ ਨੇ ਕੱਟਿਆ ਹੈ (ਦੋਵੇਂ ਸਮੂਹ ਆਪਸ ਵਿੱਚ ਸਮਾਂਤਰ ਨਹੀਂ ਹਨ)। ਕਿੰਨੇ ਸਮਾਂਤਰ ਚਤੁਰਭੁਜ ਬਣਦੇ ਹਨ?`],
         steps: [
           [`A parallelogram needs 2 lines from the first set and 2 lines from the second set.`, `एक समांतर चतुर्भुज के लिए पहले समूह की 2 रेखाएँ और दूसरे समूह की 2 रेखाएँ चाहिए।`, `ਇੱਕ ਸਮਾਂਤਰ ਚਤੁਰਭੁਜ ਲਈ ਪਹਿਲੇ ਸਮੂਹ ਦੀਆਂ 2 ਰੇਖਾਵਾਂ ਅਤੇ ਦੂਜੇ ਸਮੂਹ ਦੀਆਂ 2 ਰੇਖਾਵਾਂ ਚਾਹੀਦੀਆਂ ਹਨ।`],
-          [`Parallelograms = ${M(`\\binom{${m}}{2}${T}\\binom{${n}}{2} = ${C(m, 2)}${T}${C(n, 2)} = ${value}`)}.`, `समांतर चतुर्भुज = ${M(`\\binom{${m}}{2}${T}\\binom{${n}}{2} = ${C(m, 2)}${T}${C(n, 2)} = ${value}`)}।`, `ਸਮਾਂਤਰ ਚਤੁਰਭੁਜ = ${M(`\\binom{${m}}{2}${T}\\binom{${n}}{2} = ${C(m, 2)}${T}${C(n, 2)} = ${value}`)}।`],
+          [`Parallelograms = ${M(`{}^{${m}}C_{2}${T}{}^{${n}}C_{2} = ${C(m, 2)}${T}${C(n, 2)} = ${value}`)}.`, `समांतर चतुर्भुज = ${M(`{}^{${m}}C_{2}${T}{}^{${n}}C_{2} = ${C(m, 2)}${T}${C(n, 2)} = ${value}`)}।`, `ਸਮਾਂਤਰ ਚਤੁਰਭੁਜ = ${M(`{}^{${m}}C_{2}${T}{}^{${n}}C_{2} = ${C(m, 2)}${T}${C(n, 2)} = ${value}`)}।`],
         ],
         answer: value, wrong: [m * n, C(m + n, 2), C(m, 2) + C(n, 2)], params: { m, n },
       };
@@ -239,10 +239,10 @@ function build(mode: PncCp013Mode, diff: PncGapDifficulty, r: () => number): Bui
       return {
         stem: [`How many diagonals does a convex polygon with ${n} sides have?`, `${n} भुजाओं वाले उत्तल बहुभुज के कितने विकर्ण होते हैं?`, `${n} ਭੁਜਾਵਾਂ ਵਾਲੇ ਉੱਤਲ ਬਹੁਭੁਜ ਦੇ ਕਿੰਨੇ ਵਿਕਰਣ ਹੁੰਦੇ ਹਨ?`],
         steps: [
-          [`Join every pair of the ${n} vertices: ${M(`\\binom{${n}}{2} = ${C(n, 2)}`)} segments. The ${n} sides are among them, but they are not diagonals.`,
-            `${n} शीर्षों के हर जोड़े को मिलाएँ: ${M(`\\binom{${n}}{2} = ${C(n, 2)}`)} रेखाखंड। इनमें ${n} भुजाएँ भी हैं, पर वे विकर्ण नहीं हैं।`,
-            `${n} ਸਿਖਰਾਂ ਦੇ ਹਰ ਜੋੜੇ ਨੂੰ ਮਿਲਾਓ: ${M(`\\binom{${n}}{2} = ${C(n, 2)}`)} ਰੇਖਾਖੰਡ। ਇਨ੍ਹਾਂ ਵਿੱਚ ${n} ਭੁਜਾਵਾਂ ਵੀ ਹਨ, ਪਰ ਉਹ ਵਿਕਰਣ ਨਹੀਂ ਹਨ।`],
-          [`Diagonals = ${M(`\\binom{${n}}{2} - ${n} = ${C(n, 2)} - ${n} = ${value}`)}.`, `विकर्ण = ${M(`\\binom{${n}}{2} - ${n} = ${C(n, 2)} - ${n} = ${value}`)}।`, `ਵਿਕਰਣ = ${M(`\\binom{${n}}{2} - ${n} = ${C(n, 2)} - ${n} = ${value}`)}।`],
+          [`Join every pair of the ${n} vertices: ${M(`{}^{${n}}C_{2} = ${C(n, 2)}`)} segments. The ${n} sides are among them, but they are not diagonals.`,
+            `${n} शीर्षों के हर जोड़े को मिलाएँ: ${M(`{}^{${n}}C_{2} = ${C(n, 2)}`)} रेखाखंड। इनमें ${n} भुजाएँ भी हैं, पर वे विकर्ण नहीं हैं।`,
+            `${n} ਸਿਖਰਾਂ ਦੇ ਹਰ ਜੋੜੇ ਨੂੰ ਮਿਲਾਓ: ${M(`{}^{${n}}C_{2} = ${C(n, 2)}`)} ਰੇਖਾਖੰਡ। ਇਨ੍ਹਾਂ ਵਿੱਚ ${n} ਭੁਜਾਵਾਂ ਵੀ ਹਨ, ਪਰ ਉਹ ਵਿਕਰਣ ਨਹੀਂ ਹਨ।`],
+          [`Diagonals = ${M(`{}^{${n}}C_{2} - ${n} = ${C(n, 2)} - ${n} = ${value}`)}.`, `विकर्ण = ${M(`{}^{${n}}C_{2} - ${n} = ${C(n, 2)} - ${n} = ${value}`)}।`, `ਵਿਕਰਣ = ${M(`{}^{${n}}C_{2} - ${n} = ${C(n, 2)} - ${n} = ${value}`)}।`],
         ],
         answer: value, wrong: [C(n, 2), n * (n - 3), n * (n - 1) - n], params: { n },
       };
@@ -259,7 +259,7 @@ function build(mode: PncCp013Mode, diff: PncGapDifficulty, r: () => number): Bui
           [`Any 3 of the ${n} points would make a triangle, but 3 collinear points make only a straight line. So take all choices of 3 and remove the collinear ones.`,
             `${n} बिंदुओं में से कोई भी 3 त्रिभुज बनाते, पर एक रेखा पर स्थित 3 बिंदु केवल सरल रेखा बनाते हैं। इसलिए 3 बिंदुओं के सभी चयन लें और संरेख वाले हटा दें।`,
             `${n} ਬਿੰਦੂਆਂ ਵਿੱਚੋਂ ਕੋਈ ਵੀ 3 ਤਿਕੋਣ ਬਣਾਉਂਦੇ, ਪਰ ਇੱਕ ਰੇਖਾ ਉੱਤੇ ਸਥਿਤ 3 ਬਿੰਦੂ ਸਿਰਫ਼ ਸਿੱਧੀ ਰੇਖਾ ਬਣਾਉਂਦੇ ਹਨ। ਇਸ ਲਈ 3 ਬਿੰਦੂਆਂ ਦੇ ਸਾਰੇ ਚੋਣ ਲਓ ਅਤੇ ਇੱਕ ਰੇਖਾ ਵਾਲੇ ਹਟਾ ਦਿਓ।`],
-          [`Triangles = ${M(`\\binom{${n}}{3} - \\binom{${k}}{3} = ${C(n, 3)} - ${C(k, 3)} = ${value}`)}.`, `त्रिभुज = ${M(`\\binom{${n}}{3} - \\binom{${k}}{3} = ${C(n, 3)} - ${C(k, 3)} = ${value}`)}।`, `ਤਿਕੋਣ = ${M(`\\binom{${n}}{3} - \\binom{${k}}{3} = ${C(n, 3)} - ${C(k, 3)} = ${value}`)}।`],
+          [`Triangles = ${M(`{}^{${n}}C_{3} - {}^{${k}}C_{3} = ${C(n, 3)} - ${C(k, 3)} = ${value}`)}.`, `त्रिभुज = ${M(`{}^{${n}}C_{3} - {}^{${k}}C_{3} = ${C(n, 3)} - ${C(k, 3)} = ${value}`)}।`, `ਤਿਕੋਣ = ${M(`{}^{${n}}C_{3} - {}^{${k}}C_{3} = ${C(n, 3)} - ${C(k, 3)} = ${value}`)}।`],
         ],
         answer: value, wrong: [C(n, 3), C(n, 3) - k, C(n, 3) - C(k, 2)], params: { n, k },
       };

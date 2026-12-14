@@ -56,7 +56,7 @@ for (const entry of listProbabilityMl05QlEntries()) {
 
     for (const bad of language === "hi"
       ? ["समान रूप से संभावित परिणाम", "अनुकूल परिणामों की संख्या कितनी"]
-      : ["ਇੱਕੋ-ਜਿਹੀ ਸੰਭਾਵਨਾ ਵਾਲੇ ਨਤੀਜੇ", "ਅਨੁਕੂਲ ਨਤੀਜਿਆਂ ਦੀ ਗਿਣਤੀ ਕਿੰਨੀ"]) {
+      : ["ਇੱਕੋ-ਜਿਹੀ ਸੰਭਾਵਨਾ ਵਾਲੇ ਪਰਿਣਾਮ", "ਅਨੁਕੂਲ ਪਰਿਣਾਮਾਂ ਦੀ ਗਿਣਤੀ ਕਿੰਨੀ"]) {
       assert(!stem.includes(bad), `${entry.qlId}/${language}: abstract fallback survived: ${bad}\n${stem}`);
     }
   }

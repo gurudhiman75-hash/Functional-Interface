@@ -11,7 +11,8 @@ import { renderStudentFacingStem } from "./student-facing-renderer";
 import { sanitizeProbabilityLearnerStem } from "./editorial-surface-guard";
 import { explanationWordCount, renderProbabilityExplanation } from "./explanation-renderer";
 import { remodelProbabilityExplanation, remodelProbabilityStem } from "./exam-depth-remodeler";
-import { remodelTeachingCalculation } from "./teaching-calculation-remodeler";
+import { eventLesson } from "./event-steps";
+import { countingLesson } from "./teaching-calculation-remodeler";
 import { renderProbabilityMathLines, renderProbabilityMathText } from "./math-text";
 import { validateProbabilityQuestion } from "./validator";
 import { calibrateEntryDifficulty, assessProbabilityDifficulty } from "./difficulty-calibrator";
@@ -75,10 +76,10 @@ export function runProbabilityPackagePipeline(
   const renderContext = buildRenderContext(parameters, solved);
   const legacyStem = renderQuestionStem(language, renderContext);
   const baseStem = renderStudentFacingStem(entry, parameters, solved, event, legacyStem);
-  const plainStem = sanitizeProbabilityLearnerStem(remodelProbabilityStem(entry, parameters, solved, baseStem));
-  const baseExplanation = renderProbabilityExplanation(entry, language, parameters, solved, verification, visuals);
-  const examDepthExplanation = remodelProbabilityExplanation(entry, parameters, solved, baseExplanation);
-  const plainExplanation = remodelTeachingCalculation(entry, parameters, solved, examDepthExplanation);
+  const lesson = entry.cpId === "PRB-CP-009" ? eventLesson(entry.qlId, entry.solveMode, parameters, "en") : entry.cpId === "PRB-CP-008" ? countingLesson(entry.qlId, parameters, "en") : undefined;
+  const plainStem = sanitizeProbabilityLearnerStem(lesson?.stem ?? remodelProbabilityStem(entry, parameters, solved, baseStem));
+  const baseExplanation = lesson?.lines ?? renderProbabilityExplanation(entry, language, parameters, solved, verification, visuals);
+  const plainExplanation = remodelProbabilityExplanation(entry, parameters, solved, baseExplanation);
   const difficultyAssessment = assessProbabilityDifficulty(entry, parameters);
   const validation = validateProbabilityQuestion({ entry, language, parameters, experiment, stem: plainStem, solved, options, explanation: plainExplanation, verification, examProfile });
 

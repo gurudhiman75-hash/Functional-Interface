@@ -1,0 +1,1436 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ExamTree · Probability review</title>
+<style>
+*{box-sizing:border-box}body{max-width:960px;padding:28px 22px 64px;margin:auto;background:#f5f7f5;color:#172e36;font:16px/1.6 system-ui,sans-serif}h1,h2,h3,p{margin:0 0 .6em}h1{font:600 clamp(28px,5vw,43px)/1.14 Georgia,serif;letter-spacing:-1px}h2{margin-top:36px;font-size:24px;line-height:1.25}small,b,a{color:#086459}small{font-weight:700;letter-spacing:.07em}a{font-weight:600}header{padding-bottom:15px}label,nav a{display:inline-block;padding:6px 14px;border-radius:6px;background:#e1ebe6;cursor:pointer;margin:0 3px 4px 0;text-decoration:none}nav{float:right}input{position:absolute;opacity:0}input:checked+label{background:#153c42;color:white}input:focus-visible+label{outline:3px solid #c57922}.lang{display:none}#en:checked~main .en,#hi:checked~main .hi,#pa:checked~main .pa{display:block}article{padding:21px 24px;margin:15px 0;background:white;border:1px solid #dce4e0;border-left:4px solid #00826e;border-radius:9px;break-inside:avoid}article.old{border-left-color:#a16e35;background:#fffbf3}article.old small{color:#845722}h3{font-size:18px;font-weight:550;line-height:1.6;margin:10px 0}.opts{display:flex;gap:12px;flex-wrap:wrap;margin:17px 0}.opt{border:1px solid #dce4e0;padding:7px 14px;border-radius:6px;min-width:85px}.opt b{margin-right:12px;font-size:13px;color:#647972}.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.18;font-variant-numeric:tabular-nums}.frac span:first-child{border-bottom:1px solid currentColor}summary{cursor:pointer;font-weight:650;color:#086459;padding:10px 0;border-top:1px solid #e0eae5}details p{margin:10px 0}details p:last-child{background:#ecf6f1;padding:10px}footer{margin-top:30px;font-size:14px;color:#53656a}@media(max-width:600px){nav{float:none;margin-bottom:10px}article{padding:16px}body{padding:18px 12px}.opts{gap:6px}.opt{min-width:60px;padding:6px}}@media print{nav,label,input{display:none}details>div{display:block!important}body{background:white;font-size:12px}h2{break-after:avoid}}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}.opt{min-width:64px;padding:5px 9px}.opts{gap:6px}article{padding:17px;margin:0}body{max-width:1150px}.jump{margin:15px 0}.jump a{display:inline-block;padding:4px 9px}h2 a{float:right;font-size:14px}h2{margin-bottom:10px}@media(max-width:820px){.pair{grid-template-columns:1fr}}@media print{.jump,h2 a{display:none}.pair{break-inside:avoid}}
+.pair>article{min-width:0;overflow-wrap:anywhere}sup,sub{font-size:.73em}details p{line-height:1.75}body{max-width:1210px}
+</style>
+<header id="top"><small>EXAMTREE &nbsp; / &nbsp; PROBABILITY &nbsp; / &nbsp; CP-007</small>
+<h1>Conditional probability</h1>
+<p>Each question starts with the short and revised Method lines. Below them, compare the original and revised versions of all 22 questions. Choose a language below. Both versions use the same seed, <code>review</code>. The counts and some of the events now vary, so the answers can change.</p>
+<p>Start with <a href="#q606">QL-606</a> for the corrected exam context, <a href="#q607">QL-607</a> for committee wording or <a href="#q615">QL-615</a> for an example where some multiples must be excluded.</p>
+<p><b>Across 60 seeds</b> &nbsp; 22 → 630 distinct English questions &nbsp; · &nbsp; 17 → 0 difficulty mismatches &nbsp; · &nbsp; 22 → 0 fixed questions.</p>
+<p>The mix changed from 8 easy and 14 medium to 8 easy, 9 medium and 5 hard. In ten batches of six questions, the average number of different methods rose from 4.3 to 6.</p></header>
+<input type="radio" name="language" id="en" checked><label for="en">English</label><input type="radio" name="language" id="hi"><label for="hi">हिन्दी</label><input type="radio" name="language" id="pa"><label for="pa">ਪੰਜਾਬੀ</label><main>
+<div class="jump">Jump to QL <a href="#q601">601</a><a href="#q602">602</a><a href="#q603">603</a><a href="#q604">604</a><a href="#q605">605</a><a href="#q606">606</a><a href="#q607">607</a><a href="#q608">608</a><a href="#q609">609</a><a href="#q610">610</a><a href="#q611">611</a><a href="#q612">612</a><a href="#q613">613</a><a href="#q614">614</a><a href="#q615">615</a><a href="#q616">616</a><a href="#q617">617</a><a href="#q618">618</a><a href="#q619">619</a><a href="#q620">620</a><a href="#q621">621</a><a href="#q622">622</a></div>
+<h2 id="q601"><a href="#top">Back to top ↑</a>QL-601 · Students who passed Mathematics</h2>
+<div class="lang en" lang="en"><p><b>Short version</b> &nbsp; Method — Count only the students who passed Mathematics.</p><p><b>Revised</b> &nbsp; Method — Start with the students who passed Mathematics. Count how many of them also passed English.</p></div>
+<div class="lang hi" lang="hi"><p><b>Short version</b> &nbsp; विधि — सिर्फ़ गणित में पास हुए विद्यार्थी गिनें।</p><p><b>Revised</b> &nbsp; विधि — पहले गणित में पास हुए विद्यार्थी गिनें। फिर देखें कि इनमें से कितने अंग्रेज़ी में भी पास हुए।</p></div>
+<div class="lang pa" lang="pa"><p><b>Short version</b> &nbsp; ਵਿਧੀ — ਸਿਰਫ਼ ਗਣਿਤ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਵਿਦਿਆਰਥੀ ਗਿਣੋ।</p><p><b>Revised</b> &nbsp; ਵਿਧੀ — ਪਹਿਲਾਂ ਗਣਿਤ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਵਿਦਿਆਰਥੀ ਗਿਣੋ। ਫਿਰ ਦੇਖੋ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਏ।</p></div>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>Of the 8 students who passed Mathematics, 3 also passed English. One of these students is selected at random. What is the probability that the selected student also passed English?</h3></div>
+<div class="lang hi" lang="hi"><h3>क्वांटिटेटिव एप्टीट्यूड में उत्तीर्ण 8 अभ्यर्थियों में से 3 रीजनिंग में भी उत्तीर्ण हैं। इन 8 अभ्यर्थियों में से एक को यादृच्छिक रूप से चुना जाता है। चुने गए अभ्यर्थी के रीजनिंग में भी उत्तीर्ण होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਕੁਆਂਟੀਟੇਟਿਵ ਐਪਟੀਟਿਊਡ ਵਿੱਚ ਪਾਸ 8 ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ 3 ਰੀਜ਼ਨਿੰਗ ਵਿੱਚ ਵੀ ਪਾਸ ਹਨ। ਇਨ੍ਹਾਂ 8 ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ ਇੱਕ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਚੁਣੇ ਉਮੀਦਵਾਰ ਦੇ ਰੀਜ਼ਨਿੰਗ ਵਿੱਚ ਵੀ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>4</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>3</span></span></span><span class="opt"><b>D</b><span class="frac"><span>3</span><span>8</span></span></span><span class="opt"><b>E</b><span class="frac"><span>5</span><span>8</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; First restrict the sample space to the outcomes allowed by the given condition, then use favourable cases ÷ restricted total.</p>
+<p><b>Step 1</b> &nbsp; The given condition restricts the sample space to the 8 people who satisfy the first condition.</p>
+<p><b>Step 2</b> &nbsp; 3 of these 8 people also satisfy the second condition.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>3</span><span>8</span></span>.</p>
+<p><b>Key point</b> &nbsp; The group named in the condition becomes the new sample space and therefore the new denominator.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>3</span><span>8</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; यह हल प्रश्न में दिए अभ्यर्थी/अभ्यर्थियों के उसी समूह पर आधारित है। पहले दी गई शर्त के अनुसार कुल संभावित परिणामों को सीमित करें। फिर प्रायिकता = अनुकूल स्थितियाँ ÷ सीमित कुल स्थितियाँ लें। प्रश्न में दिए विद्यार्थी/विद्यार्थियों के उसी समूह को आधार मानें।</p>
+<p><b>चरण 1</b> &nbsp; दी गई शर्त के बाद कुल समूह केवल उन 8 लोगों तक सीमित है जो पहली शर्त पूरी करते हैं।</p>
+<p><b>चरण 2</b> &nbsp; इन 8 लोगों में से 3 दूसरी शर्त भी पूरी करते हैं।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>3</span><span>8</span></span> है।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; शर्त में दिया गया समूह ही नया कुल समूह बन जाता है; इसलिए वही नया हर होगा।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>3</span><span>8</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਇਹ ਹੱਲ ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਉਮੀਦਵਾਰ/ਉਮੀਦਵਾਰਾਂ ਦੇ ਉਸੇ ਸਮੂਹ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ। ਪਹਿਲਾਂ ਦਿੱਤੀ ਸ਼ਰਤ ਅਨੁਸਾਰ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮਾਂ ਨੂੰ ਸੀਮਿਤ ਕਰੋ। ਫਿਰ ਸੰਭਾਵਨਾ = ਅਨੁਕੂਲ ਪਰਿਣਾਮ ÷ ਸੀਮਿਤ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮ ਲਵੋ। ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਵਿਦਿਆਰਥੀ/ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਉਸੇ ਸਮੂਹ ਨੂੰ ਆਧਾਰ ਮੰਨੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਦਿੱਤੀ ਸ਼ਰਤ ਤੋਂ ਬਾਅਦ ਕੁੱਲ ਸਮੂਹ ਕੇਵਲ ਉਹਨਾਂ 8 ਲੋਕਾਂ ਤੱਕ ਸੀਮਿਤ ਹੈ ਜੋ ਪਹਿਲੀ ਸ਼ਰਤ ਪੂਰੀ ਕਰਦੇ ਹਨ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਇਨ੍ਹਾਂ 8 ਲੋਕਾਂ ਵਿੱਚੋਂ 3 ਦੂਜੀ ਸ਼ਰਤ ਵੀ ਪੂਰੀ ਕਰਦੇ ਹਨ।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>8</span></span> ਹੈ।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਸ਼ਰਤ ਵਿੱਚ ਦਿੱਤਾ ਸਮੂਹ ਹੀ ਨਵਾਂ ਕੁੱਲ ਸਮੂਹ ਬਣ ਜਾਂਦਾ ਹੈ; ਇਸ ਲਈ ਉਹੀ ਨਵਾਂ ਹਰ ਹੋਵੇਗਾ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>8</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>Of the 10 students who passed Mathematics, 3 also passed English. One student who passed Mathematics is chosen at random. What is the probability that they also passed English?</h3></div>
+<div class="lang hi" lang="hi"><h3>गणित में पास होने वालों की संख्या 10 है। इनमें से 3 अंग्रेज़ी में भी पास हुए। गणित में पास हुए विद्यार्थियों में से एक को बिना देखे चुनते हैं। उसके अंग्रेज़ी में भी पास होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਗਣਿਤ ਵਿੱਚੋਂ ਪਾਸ ਹੋਣ ਵਾਲਿਆਂ ਦੀ ਗਿਣਤੀ 10 ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ 3 ਅੰਗਰੇਜ਼ੀ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਏ। ਗਣਿਤ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ ਇੱਕ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>2</span><span>5</span></span></span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>5</span></span></span><span class="opt"><b>C</b><span class="frac"><span>3</span><span>11</span></span></span><span class="opt"><b>D</b><span class="frac"><span>3</span><span>10</span></span></span><span class="opt"><b>E</b><span class="frac"><span>7</span><span>10</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Start with the students who passed Mathematics. Count how many of them also passed English.</p>
+<p><b>Step 1</b> &nbsp; Number of people we can choose from = 10.</p>
+<p><b>Step 2</b> &nbsp; Of these 10 students, 3 also passed English.</p>
+<p><b>Step 3</b> &nbsp; Probability = <span class="frac"><span>3</span><span>10</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>3</span><span>10</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहले गणित में पास हुए विद्यार्थी गिनें। फिर देखें कि इनमें से कितने अंग्रेज़ी में भी पास हुए।</p>
+<p><b>चरण 1</b> &nbsp; जिनमें से चुन सकते हैं उनकी गिनती = 10।</p>
+<p><b>चरण 2</b> &nbsp; इन 10 में से 3 अंग्रेज़ी में भी पास हुए।</p>
+<p><b>चरण 3</b> &nbsp; प्रायिकता = <span class="frac"><span>3</span><span>10</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>3</span><span>10</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲਾਂ ਗਣਿਤ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਵਿਦਿਆਰਥੀ ਗਿਣੋ। ਫਿਰ ਦੇਖੋ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਏ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ ਚੁਣ ਸਕਦੇ ਹਾਂ ਉਨ੍ਹਾਂ ਦੀ ਗਿਣਤੀ = 10।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਇਨ੍ਹਾਂ 10 ਵਿੱਚੋਂ 3 ਅੰਗਰੇਜ਼ੀ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਏ।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>3</span><span>10</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>10</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q602"><a href="#top">Back to top ↑</a>QL-602 · Rank of a face card</h2>
+<div class="lang en" lang="en"><p><b>Short version</b> &nbsp; Method — Count only jacks, queens and kings.</p><p><b>Revised</b> &nbsp; Method — The card is a face card. So count only the jacks, queens and kings in the deck.</p></div>
+<div class="lang hi" lang="hi"><p><b>Short version</b> &nbsp; विधि — सिर्फ़ गुलाम, बेगम और बादशाह गिनें।</p><p><b>Revised</b> &nbsp; विधि — चुना गया पत्ता चित्र वाला है। इसलिए गड्डी में सिर्फ़ गुलाम, बेगम और बादशाह गिनें।</p></div>
+<div class="lang pa" lang="pa"><p><b>Short version</b> &nbsp; ਵਿਧੀ — ਸਿਰਫ਼ ਗੁਲਾਮ, ਬੇਗਮ ਤੇ ਬਾਦਸ਼ਾਹ ਗਿਣੋ।</p><p><b>Revised</b> &nbsp; ਵਿਧੀ — ਚੁਣਿਆ ਗਿਆ ਪੱਤਾ ਤਸਵੀਰ ਵਾਲਾ ਹੈ। ਇਸ ਲਈ ਗੁੱਟੀ ਵਿੱਚ ਸਿਰਫ਼ ਗੁਲਾਮ, ਬੇਗਮਾਂ ਤੇ ਬਾਦਸ਼ਾਹ ਗਿਣੋ।</p></div>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>A card drawn from a standard deck is known to be a face card. What is the probability that the card is a king?</h3></div>
+<div class="lang hi" lang="hi"><h3>मानक 52 पत्तों की गड्डी से निकला पत्ता फेस कार्ड है। उसके बादशाह होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਤਸਵੀਰ ਵਾਲਾ ਪੱਤਾ ਕੱਢਿਆ ਗਿਆ ਹੈ। ਉਸ ਦੇ ਬਾਦਸ਼ਾਹ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b>0</span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>4</span></span></span><span class="opt"><b>C</b><span class="frac"><span>2</span><span>3</span></span></span><span class="opt"><b>D</b><span class="frac"><span>5</span><span>52</span></span></span><span class="opt"><b>E</b><span class="frac"><span>1</span><span>3</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use only the cards allowed by the given condition as the sample space; cards outside that restricted set are no longer possible.</p>
+<p><b>Step 1</b> &nbsp; Knowing that the card is a face card reduces the sample space to the 12 jacks, queens and kings.</p>
+<p><b>Step 2</b> &nbsp; Exactly 4 of these 12 face cards are kings.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>4</span><span>12</span></span> = <span class="frac"><span>1</span><span>3</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>3</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; दी गई शर्त से अनुमत पत्तों को ही नया कुल समूह मानें; उस सीमित समूह से बाहर के पत्ते अब संभव नहीं हैं।</p>
+<p><b>चरण 1</b> &nbsp; पत्ता फेस कार्ड दिया गया है, इसलिए अब कुल संभावित पत्ते केवल 12 गुलाम, बेगम और बादशाह हैं।</p>
+<p><b>चरण 2</b> &nbsp; इन 12 फेस कार्डों में ठीक 4 बादशाह हैं।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>4</span><span>12</span></span> = <span class="frac"><span>1</span><span>3</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>3</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਸਾਨੂੰ ਪਤਾ ਹੈ ਕਿ ਕੱਢਿਆ ਪੱਤਾ ਤਸਵੀਰ ਵਾਲਾ ਹੈ। ਇਸ ਲਈ ਸਿਰਫ਼ ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਰ ਕਿਸਮ ਦੇ ਪੱਤਿਆਂ ਵਿੱਚ ਗੁਲਾਮ, ਬੇਗਮ ਅਤੇ ਬਾਦਸ਼ਾਹ ਹੁੰਦੇ ਹਨ। ਇਸ ਤਰ੍ਹਾਂ ਕੁੱਲ 12 ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ ਹਨ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਇਨ੍ਹਾਂ 12 ਤਸਵੀਰ ਵਾਲੇ ਪੱਤਿਆਂ ਵਿੱਚ ਠੀਕ 4 ਬਾਦਸ਼ਾਹ ਹਨ।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>4</span><span>12</span></span> = <span class="frac"><span>1</span><span>3</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>3</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>A card drawn at random from a standard deck is a face card. What is the probability that it is a jack?</h3></div>
+<div class="lang hi" lang="hi"><h3>ताश की गड्डी के चित्र वाले पत्तों में से बिना देखे एक पत्ता चुना जाता है। क्या प्रायिकता है कि वह गुलाम हो?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਦੇ ਤਸਵੀਰ ਵਾਲੇ ਪੱਤਿਆਂ ਵਿੱਚੋਂ ਬਿਨਾਂ ਦੇਖੇ ਇੱਕ ਪੱਤਾ ਚੁਣਦੇ ਹਾਂ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਗੁਲਾਮ ਹੋਵੇ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>2</span><span>3</span></span></span><span class="opt"><b>B</b><span class="frac"><span>5</span><span>12</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>4</span></span></span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>13</span></span></span><span class="opt"><b>E</b><span class="frac"><span>1</span><span>3</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The card is a face card. So count only the jacks, queens and kings in the deck.</p>
+<p><b>Step 1</b> &nbsp; Each suit has a jack, a queen and a king. That gives 12 face cards in all.</p>
+<p><b>Step 2</b> &nbsp; Each suit has one jack, so there are 4 jacks.</p>
+<p><b>Step 3</b> &nbsp; Probability = <span class="frac"><span>4</span><span>12</span></span> = <span class="frac"><span>1</span><span>3</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>3</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; चुना गया पत्ता चित्र वाला है। इसलिए गड्डी में सिर्फ़ गुलाम, बेगम और बादशाह गिनें।</p>
+<p><b>चरण 1</b> &nbsp; हर निशान का एक गुलाम, एक बेगम और एक बादशाह है। इस तरह कुल 12 चित्र वाले पत्ते हैं।</p>
+<p><b>चरण 2</b> &nbsp; हर निशान में एक गुलाम है। कुल गिनती = 4।</p>
+<p><b>चरण 3</b> &nbsp; प्रायिकता = <span class="frac"><span>4</span><span>12</span></span> = <span class="frac"><span>1</span><span>3</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>3</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਚੁਣਿਆ ਗਿਆ ਪੱਤਾ ਤਸਵੀਰ ਵਾਲਾ ਹੈ। ਇਸ ਲਈ ਗੁੱਟੀ ਵਿੱਚ ਸਿਰਫ਼ ਗੁਲਾਮ, ਬੇਗਮਾਂ ਤੇ ਬਾਦਸ਼ਾਹ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਰ ਕਿਸਮ ਦੇ ਪੱਤਿਆਂ ਵਿੱਚ ਗੁਲਾਮ, ਬੇਗਮ ਅਤੇ ਬਾਦਸ਼ਾਹ ਹੁੰਦੇ ਹਨ। ਇਸ ਤਰ੍ਹਾਂ ਕੁੱਲ 12 ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ ਹਨ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਹਰ ਕਿਸਮ ਵਿੱਚ ਇੱਕ ਗੁਲਾਮ ਹੈ। ਕੁੱਲ ਗਿਣਤੀ = 4।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>4</span><span>12</span></span> = <span class="frac"><span>1</span><span>3</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>3</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q603"><a href="#top">Back to top ↑</a>QL-603 · Even numbers divisible by 4</h2>
+<div class="lang en" lang="en"><p><b>Short version</b> &nbsp; Method — Count only the even numbers from 1 to 27.</p><p><b>Revised</b> &nbsp; Method — First count the even numbers from 1 to 27. Then check which of them are divisible by 4.</p></div>
+<div class="lang hi" lang="hi"><p><b>Short version</b> &nbsp; विधि — 1 से 27 तक सिर्फ़ सम संख्याएँ गिनें।</p><p><b>Revised</b> &nbsp; विधि — पहले 1 से 27 तक की सम संख्याएँ गिनें। फिर देखें कि इनमें से कौन सी संख्याएँ 4 से पूरी तरह कटती हैं।</p></div>
+<div class="lang pa" lang="pa"><p><b>Short version</b> &nbsp; ਵਿਧੀ — 1 ਤੋਂ 27 ਤੱਕ ਸਿਰਫ਼ ਜਿਸਤ ਸੰਖਿਆਵਾਂ ਗਿਣੋ।</p><p><b>Revised</b> &nbsp; ਵਿਧੀ — ਪਹਿਲਾਂ 1 ਤੋਂ 27 ਤੱਕ ਦੀਆਂ ਜਿਸਤ ਸੰਖਿਆਵਾਂ ਗਿਣੋ। ਫਿਰ ਦੇਖੋ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੀਆਂ ਸੰਖਿਆਵਾਂ ਨੂੰ 4 ਨਾਲ ਪੂਰਾ ਭਾਗ ਲੱਗਦਾ ਹੈ।</p></div>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>An integer is selected at random from 1 to 20 and is known to be divisible by 2. What is the probability that it is also divisible by 4?</h3></div>
+<div class="lang hi" lang="hi"><h3>1 से 20 तक चुना गया एक पूर्णांक 2 से विभाज्य है। उसके 4 से भी विभाज्य होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>1 ਤੋਂ 20 ਤੱਕ ਚੁਣਿਆ ਗਿਆ ਇੱਕ ਪੂਰਨ ਅੰਕ 2 ਨਾਲ ਭਾਗਯੋਗ ਹੈ। ਉਸ ਦੇ 4 ਨਾਲ ਵੀ ਭਾਗਯੋਗ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b>1</span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>3</span></span></span><span class="opt"><b>C</b>0</span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>4</span></span></span><span class="opt"><b>E</b><span class="frac"><span>1</span><span>2</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; First restrict the sample space to the outcomes allowed by the given condition, then use favourable cases ÷ restricted total.</p>
+<p><b>Step 1</b> &nbsp; The restricted numbers are 2, 4, 6, 8, 10, 12, 14, 16, 18, 20.</p>
+<p><b>Step 2</b> &nbsp; Among them, 4, 8, 12, 16, 20 are divisible by 4. So the probability is <span class="frac"><span>5</span><span>10</span></span> = <span class="frac"><span>1</span><span>2</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>2</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहले दी गई शर्त के अनुसार कुल संभावित परिणामों को सीमित करें। फिर प्रायिकता = अनुकूल स्थितियाँ ÷ सीमित कुल स्थितियाँ लें।</p>
+<p><b>चरण 1</b> &nbsp; सीमित संख्याएँ हैं 2, 4, 6, 8, 10, 12, 14, 16, 18, 20।</p>
+<p><b>चरण 2</b> &nbsp; इनमें से 4, 8, 12, 16, 20 संख्याएँ 4 से विभाज्य हैं। इसलिए प्रायिकता <span class="frac"><span>5</span><span>10</span></span> = <span class="frac"><span>1</span><span>2</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>2</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲਾਂ ਦਿੱਤੀ ਸ਼ਰਤ ਅਨੁਸਾਰ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮਾਂ ਨੂੰ ਸੀਮਿਤ ਕਰੋ। ਫਿਰ ਸੰਭਾਵਨਾ = ਅਨੁਕੂਲ ਪਰਿਣਾਮ ÷ ਸੀਮਿਤ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮ ਲਵੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਸੀਮਿਤ ਸੰਖਿਆਵਾਂ ਹਨ 2, 4, 6, 8, 10, 12, 14, 16, 18, 20।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ 4, 8, 12, 16, 20 ਸੰਖਿਆਵਾਂ 4 ਨਾਲ ਭਾਗਯੋਗ ਹਨ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ <span class="frac"><span>5</span><span>10</span></span> = <span class="frac"><span>1</span><span>2</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>2</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>An integer is chosen at random from 1 to 27. It is even. What is the probability that it is divisible by 4?</h3></div>
+<div class="lang hi" lang="hi"><h3>1 से 27 तक की सम संख्याओं में से एक संख्या बिना देखे चुनी जाती है। उसके 4 से विभाज्य होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>1 ਤੋਂ 27 ਤੱਕ ਦੀਆਂ ਜਿਸਤ ਸੰਖਿਆਵਾਂ ਵਿੱਚੋਂ ਇੱਕ ਸੰਖਿਆ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੀ ਜਾਂਦੀ ਹੈ। ਉਸ ਦੇ 4 ਨਾਲ ਭਾਗਯੋਗ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>7</span><span>13</span></span></span><span class="opt"><b>B</b><span class="frac"><span>3</span><span>7</span></span></span><span class="opt"><b>C</b><span class="frac"><span>5</span><span>13</span></span></span><span class="opt"><b>D</b><span class="frac"><span>2</span><span>9</span></span></span><span class="opt"><b>E</b><span class="frac"><span>6</span><span>13</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; First count the even numbers from 1 to 27. Then check which of them are divisible by 4.</p>
+<p><b>Step 1</b> &nbsp; Every second number is even. The last even number is 26. Total choices = 26 ÷ 2 = 13.</p>
+<p><b>Step 2</b> &nbsp; The even multiples of 4 are 4, 8, 12, 16, 20, 24.</p>
+<p><b>Step 3</b> &nbsp; Count of these numbers = 6.</p>
+<p><b>Step 4</b> &nbsp; Probability = <span class="frac"><span>6</span><span>13</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>6</span><span>13</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहले 1 से 27 तक की सम संख्याएँ गिनें। फिर देखें कि इनमें से कौन सी संख्याएँ 4 से पूरी तरह कटती हैं।</p>
+<p><b>चरण 1</b> &nbsp; हर दूसरी संख्या सम है। आखिरी सम संख्या 26 है। कुल विकल्प = 26 ÷ 2 = 13।</p>
+<p><b>चरण 2</b> &nbsp; 4 के सम गुणज हैं 4, 8, 12, 16, 20, 24।</p>
+<p><b>चरण 3</b> &nbsp; ऐसी संख्याओं की गिनती = 6।</p>
+<p><b>चरण 4</b> &nbsp; प्रायिकता = <span class="frac"><span>6</span><span>13</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>6</span><span>13</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲਾਂ 1 ਤੋਂ 27 ਤੱਕ ਦੀਆਂ ਜਿਸਤ ਸੰਖਿਆਵਾਂ ਗਿਣੋ। ਫਿਰ ਦੇਖੋ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੀਆਂ ਸੰਖਿਆਵਾਂ ਨੂੰ 4 ਨਾਲ ਪੂਰਾ ਭਾਗ ਲੱਗਦਾ ਹੈ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਰ ਦੂਜੀ ਸੰਖਿਆ ਜਿਸਤ ਹੈ। ਆਖ਼ਰੀ ਜਿਸਤ ਸੰਖਿਆ 26 ਹੈ। ਕੁੱਲ ਚੋਣਾਂ = 26 ÷ 2 = 13।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; 4 ਦੇ ਜਿਸਤ ਗੁਣਜ ਹਨ 4, 8, 12, 16, 20, 24।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਅਜਿਹੀਆਂ ਸੰਖਿਆਵਾਂ ਦੀ ਗਿਣਤੀ = 6।</p>
+<p><b>ਕਦਮ 4</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>6</span><span>13</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>6</span><span>13</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q604"><a href="#top">Back to top ↑</a>QL-604 · Second red ball</h2>
+<div class="lang en" lang="en"><p><b>Short version</b> &nbsp; Method — Count the balls left after removing one red ball.</p><p><b>Revised</b> &nbsp; Method — The first red ball is not put back. Count the remaining red balls and the total balls left in the bag.</p></div>
+<div class="lang hi" lang="hi"><p><b>Short version</b> &nbsp; विधि — एक लाल गेंद निकालने के बाद बची गेंदें गिनें।</p><p><b>Revised</b> &nbsp; विधि — पहली लाल गेंद वापस नहीं रखी गई। अब गिनें कि थैले में कितनी लाल गेंदें और कुल कितनी गेंदें बची हैं।</p></div>
+<div class="lang pa" lang="pa"><p><b>Short version</b> &nbsp; ਵਿਧੀ — ਇੱਕ ਲਾਲ ਗੇਂਦ ਕੱਢਣ ਤੋਂ ਬਾਅਦ ਬਚੀਆਂ ਗੇਂਦਾਂ ਗਿਣੋ।</p><p><b>Revised</b> &nbsp; ਵਿਧੀ — ਪਹਿਲੀ ਲਾਲ ਗੇਂਦ ਵਾਪਸ ਨਹੀਂ ਰੱਖੀ ਗਈ। ਹੁਣ ਗਿਣੋ ਕਿ ਥੈਲੇ ਵਿੱਚ ਕਿੰਨੀਆਂ ਲਾਲ ਗੇਂਦਾਂ ਤੇ ਕੁੱਲ ਕਿੰਨੀਆਂ ਗੇਂਦਾਂ ਬਚੀਆਂ ਹਨ।</p></div>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>A bag contains 7 red and 8 blue balls. Two balls are drawn without replacement. Given that the first ball is red, what is the probability that the second ball is also red?</h3></div>
+<div class="lang hi" lang="hi"><h3>एक बैग में 7 लाल और 8 नीली गेंदें हैं। दो गेंदें बिना वापस रखे निकाली जाती हैं। यदि पहली गेंद लाल है, तो दूसरी गेंद के भी लाल होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਬੈਗ ਵਿੱਚ 7 ਲਾਲ ਅਤੇ 8 ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਦੋ ਗੇਂਦਾਂ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਕੱਢੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਜੇ ਪਹਿਲੀ ਗੇਂਦ ਲਾਲ ਹੈ, ਤਾਂ ਦੂਜੀ ਗੇਂਦ ਦੇ ਵੀ ਲਾਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>3</span><span>8</span></span></span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>C</b><span class="frac"><span>2</span><span>7</span></span></span><span class="opt"><b>D</b><span class="frac"><span>4</span><span>7</span></span></span><span class="opt"><b>E</b><span class="frac"><span>3</span><span>7</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; First restrict the sample space to the outcomes allowed by the given condition, then use favourable cases ÷ restricted total.</p>
+<p><b>Step 1</b> &nbsp; The condition tells us that the first selected ball was red and was not replaced.</p>
+<p><b>Step 2</b> &nbsp; 6 red balls remain among 14 balls for the second selection.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>6</span><span>14</span></span> = <span class="frac"><span>3</span><span>7</span></span>.</p>
+<p><b>Key point</b> &nbsp; After the known first draw, the second draw is made only from the remaining objects, so both remaining counts must be used.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>3</span><span>7</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहले दी गई शर्त के अनुसार कुल संभावित परिणामों को सीमित करें। फिर प्रायिकता = अनुकूल स्थितियाँ ÷ सीमित कुल स्थितियाँ लें।</p>
+<p><b>चरण 1</b> &nbsp; शर्त से ज्ञात है कि पहली चुनी गई गेंद लाल थी और उसे वापस नहीं रखा गया।</p>
+<p><b>चरण 2</b> &nbsp; दूसरे चयन के लिए कुल 14 गेंदों में 6 लाल गेंदें बची हैं।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>6</span><span>14</span></span> = <span class="frac"><span>3</span><span>7</span></span> है।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; पहले चयन की जानकारी मिलने के बाद दूसरा चयन केवल बची वस्तुओं में से होता है; इसलिए दोनों बची संख्याओं का उपयोग करें।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>3</span><span>7</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲਾਂ ਦਿੱਤੀ ਸ਼ਰਤ ਅਨੁਸਾਰ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮਾਂ ਨੂੰ ਸੀਮਿਤ ਕਰੋ। ਫਿਰ ਸੰਭਾਵਨਾ = ਅਨੁਕੂਲ ਪਰਿਣਾਮ ÷ ਸੀਮਿਤ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮ ਲਵੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਸ਼ਰਤ ਤੋਂ ਪਤਾ ਹੈ ਕਿ ਪਹਿਲੀ ਕੱਢੀ ਗੇਂਦ ਲਾਲ ਸੀ ਅਤੇ ਉਸ ਨੂੰ ਵਾਪਸ ਨਹੀਂ ਰੱਖਿਆ ਗਿਆ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਦੂਜੀ ਚੋਣ ਲਈ ਕੁੱਲ 14 ਗੇਂਦਾਂ ਵਿੱਚ 6 ਲਾਲ ਗੇਂਦਾਂ ਬਚੀਆਂ ਹਨ।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>6</span><span>14</span></span> = <span class="frac"><span>3</span><span>7</span></span> ਹੈ।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਪਹਿਲੀ ਚੋਣ ਦੀ ਜਾਣਕਾਰੀ ਮਿਲਣ ਤੋਂ ਬਾਅਦ ਦੂਜੀ ਚੋਣ ਕੇਵਲ ਬਚੀਆਂ ਵਸਤੂਆਂ ਵਿੱਚੋਂ ਹੁੰਦੀ ਹੈ; ਇਸ ਲਈ ਦੋਵੇਂ ਬਚੀਆਂ ਗਿਣਤੀਆਂ ਵਰਤੋ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>7</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>A bag contains 6 red and 4 blue balls. Two balls are drawn at random without replacement. The first is red. What is the probability that the second is red?</h3></div>
+<div class="lang hi" lang="hi"><h3>एक थैले में 6 लाल और 4 नीली गेंदें हैं। पहली गेंद लाल निकली। उसे वापस रखे बिना दूसरी गेंद चुनते हैं। दूसरी गेंद के लाल होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਥੈਲੇ ਵਿੱਚ 6 ਲਾਲ ਤੇ 4 ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਪਹਿਲੀ ਗੇਂਦ ਲਾਲ ਨਿਕਲੀ। ਉਸ ਨੂੰ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਦੂਜੀ ਗੇਂਦ ਚੁਣਦੇ ਹਾਂ। ਦੂਜੀ ਗੇਂਦ ਦੇ ਲਾਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>2</span><span>3</span></span></span><span class="opt"><b>B</b><span class="frac"><span>4</span><span>9</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>D</b><span class="frac"><span>3</span><span>5</span></span></span><span class="opt"><b>E</b><span class="frac"><span>5</span><span>9</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The first red ball is not put back. Count the remaining red balls and the total balls left in the bag.</p>
+<p><b>Step 1</b> &nbsp; Red balls left = 6 - 1 = 5.</p>
+<p><b>Step 2</b> &nbsp; All 4 blue balls are still there. Total balls left = 5 + 4 = 9.</p>
+<p><b>Step 3</b> &nbsp; Probability = <span class="frac"><span>5</span><span>9</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>5</span><span>9</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहली लाल गेंद वापस नहीं रखी गई। अब गिनें कि थैले में कितनी लाल गेंदें और कुल कितनी गेंदें बची हैं।</p>
+<p><b>चरण 1</b> &nbsp; बची लाल गेंदें = 6 - 1 = 5।</p>
+<p><b>चरण 2</b> &nbsp; सभी 4 नीली गेंदें अभी भी हैं। कुल बची गेंदें = 5 + 4 = 9।</p>
+<p><b>चरण 3</b> &nbsp; प्रायिकता = <span class="frac"><span>5</span><span>9</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>5</span><span>9</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲੀ ਲਾਲ ਗੇਂਦ ਵਾਪਸ ਨਹੀਂ ਰੱਖੀ ਗਈ। ਹੁਣ ਗਿਣੋ ਕਿ ਥੈਲੇ ਵਿੱਚ ਕਿੰਨੀਆਂ ਲਾਲ ਗੇਂਦਾਂ ਤੇ ਕੁੱਲ ਕਿੰਨੀਆਂ ਗੇਂਦਾਂ ਬਚੀਆਂ ਹਨ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਬਾਕੀ ਲਾਲ ਗੇਂਦਾਂ = 6 - 1 = 5।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਸਾਰੀਆਂ 4 ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਅਜੇ ਵੀ ਹਨ। ਕੁੱਲ ਬਚੀਆਂ ਗੇਂਦਾਂ = 5 + 4 = 9।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>5</span><span>9</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>5</span><span>9</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q605"><a href="#top">Back to top ↑</a>QL-605 · Certified candidates</h2>
+<div class="lang en" lang="en"><p><b>Short version</b> &nbsp; Method — Split the 20 candidates into 5 equal groups.</p><p><b>Revised</b> &nbsp; Method — For every 5 candidates, 2 are certified. Find <span class="frac"><span>2</span><span>5</span></span> of the 20 candidates.</p></div>
+<div class="lang hi" lang="hi"><p><b>Short version</b> &nbsp; विधि — 20 अभ्यर्थियों को 5 बराबर समूहों में बाँटें।</p><p><b>Revised</b> &nbsp; विधि — हर 5 में से 2 अभ्यर्थियों के पास प्रमाणपत्र है। इसलिए 20 अभ्यर्थियों का <span class="frac"><span>2</span><span>5</span></span> निकालें।</p></div>
+<div class="lang pa" lang="pa"><p><b>Short version</b> &nbsp; ਵਿਧੀ — 20 ਉਮੀਦਵਾਰਾਂ ਨੂੰ 5 ਬਰਾਬਰ ਸਮੂਹਾਂ ਵਿੱਚ ਵੰਡੋ।</p><p><b>Revised</b> &nbsp; ਵਿਧੀ — ਹਰ 5 ਵਿੱਚੋਂ 2 ਉਮੀਦਵਾਰਾਂ ਕੋਲ ਸਰਟੀਫਿਕੇਟ ਹੈ। ਇਸ ਲਈ 20 ਉਮੀਦਵਾਰਾਂ ਦਾ <span class="frac"><span>2</span><span>5</span></span> ਕੱਢੋ।</p></div>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>Among 24 shortlisted candidates, the probability that a randomly selected candidate is certified is <span class="frac"><span>1</span><span>8</span></span>. How many candidates are certified?</h3></div>
+<div class="lang hi" lang="hi"><h3>24 शॉर्टलिस्ट किए गए अभ्यर्थियों में से यादृच्छिक रूप से चुने गए अभ्यर्थी के प्रमाणित होने की प्रायिकता <span class="frac"><span>1</span><span>8</span></span> है। ऐसे कितने अभ्यर्थी हैं?</h3></div>
+<div class="lang pa" lang="pa"><h3>24 ਸ਼ਾਰਟਲਿਸਟ ਕੀਤੇ ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਉਮੀਦਵਾਰ ਦੇ ਪ੍ਰਮਾਣਿਤ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>8</span></span> ਹੈ। ਅਜਿਹੇ ਕਿੰਨੇ ਉਮੀਦਵਾਰ ਹਨ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b>2</span><span class="opt"><b>B</b>5</span><span class="opt"><b>C</b>1</span><span class="opt"><b>D</b>3</span><span class="opt"><b>E</b>4</span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use P(E) = favourable cases ÷ total cases and rearrange the relation to find the missing count.</p>
+<p><b>Step 1</b> &nbsp; Because the selection is made only from the restricted group, let the required number be x. Then x/24 = <span class="frac"><span>1</span><span>8</span></span>.</p>
+<p><b>Step 2</b> &nbsp; x = 24 × <span class="frac"><span>1</span><span>8</span></span> = 3.</p>
+<p><b>Step 3</b> &nbsp; 3 people satisfy the required condition.</p>
+<p><b>Key point</b> &nbsp; The shortlisted group is the complete sample space here, so its size is the denominator of the probability relation.</p>
+<p><b>Answer</b> &nbsp; The required number is 3.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; P(E) = अनुकूल स्थितियाँ ÷ कुल स्थितियाँ लिखें और अज्ञात संख्या ज्ञात करने के लिए संबंध को पुनर्व्यवस्थित करें। प्रश्न में दिए अभ्यर्थी/अभ्यर्थियों के संदर्भ को ही पूरे हल में बनाए रखें।</p>
+<p><b>चरण 1</b> &nbsp; चयन केवल सीमित समूह में से है। आवश्यक संख्या x मानें; तब x/24 = <span class="frac"><span>1</span><span>8</span></span>।</p>
+<p><b>चरण 2</b> &nbsp; x = 24 × <span class="frac"><span>1</span><span>8</span></span> = 3।</p>
+<p><b>चरण 3</b> &nbsp; 3 लोग आवश्यक शर्त पूरी करते हैं।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; यहाँ शॉर्टलिस्ट समूह ही पूरा कुल समूह है, इसलिए उसकी संख्या प्रायिकता संबंध का हर है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक संख्या 3 है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; P(E) = ਅਨੁਕੂਲ ਪਰਿਣਾਮ ÷ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮ ਲਿਖੋ ਅਤੇ ਅਣਜਾਣ ਗਿਣਤੀ ਕੱਢਣ ਲਈ ਸੰਬੰਧ ਨੂੰ ਦੁਬਾਰਾ ਲਿਖੋ। ਹੱਲ ਵਿੱਚ ਸਵਾਲ ਵਾਲੇ ਉਮੀਦਵਾਰ/ਉਮੀਦਵਾਰਾਂ ਦਾ ਹੀ ਸੰਦਰਭ ਬਣਾਈ ਰੱਖੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਚੋਣ ਕੇਵਲ ਸੀਮਿਤ ਸਮੂਹ ਵਿੱਚੋਂ ਹੈ। ਲੋੜੀਂਦੀ ਗਿਣਤੀ x ਮੰਨੋ; ਤਦ x/24 = <span class="frac"><span>1</span><span>8</span></span>।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; x = 24 × <span class="frac"><span>1</span><span>8</span></span> = 3।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; 3 ਲੋਕ ਲੋੜੀਂਦੀ ਸ਼ਰਤ ਪੂਰੀ ਕਰਦੇ ਹਨ।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਇੱਥੇ ਸ਼ਾਰਟਲਿਸਟ ਸਮੂਹ ਹੀ ਪੂਰਾ ਕੁੱਲ ਸਮੂਹ ਹੈ, ਇਸ ਲਈ ਉਸ ਦੀ ਗਿਣਤੀ ਸੰਭਾਵਨਾ ਸੰਬੰਧ ਦਾ ਹਰ ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਗਿਣਤੀ 3 ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>A shortlist has 20 candidates. The probability that a candidate chosen at random from this list is certified is <span class="frac"><span>2</span><span>5</span></span>. How many shortlisted candidates are certified?</h3></div>
+<div class="lang hi" lang="hi"><h3>चुने गए 20 अभ्यर्थियों में से किसी एक को बिना देखे चुनने पर उसके पास प्रमाणपत्र होने की प्रायिकता <span class="frac"><span>2</span><span>5</span></span> है। इस सूची में कितने अभ्यर्थियों के पास प्रमाणपत्र है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਸੂਚੀ ਵਿੱਚ 20 ਉਮੀਦਵਾਰ ਹਨ। ਇਸ ਵਿੱਚੋਂ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਉਮੀਦਵਾਰ ਕੋਲ ਸਰਟੀਫਿਕੇਟ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>2</span><span>5</span></span> ਹੈ। ਸੂਚੀ ਵਿੱਚ ਕਿੰਨੇ ਉਮੀਦਵਾਰਾਂ ਕੋਲ ਸਰਟੀਫਿਕੇਟ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b>12</span><span class="opt"><b>B</b>4</span><span class="opt"><b>C</b>9</span><span class="opt"><b>D</b>8</span><span class="opt"><b>E</b>2</span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; For every 5 candidates, 2 are certified. Find <span class="frac"><span>2</span><span>5</span></span> of the 20 candidates.</p>
+<p><b>Step 1</b> &nbsp; The fraction <span class="frac"><span>2</span><span>5</span></span> means certified candidates make up 2 of 5 equal parts.</p>
+<p><b>Step 2</b> &nbsp; Candidates in one part = 20 ÷ 5 = 4.</p>
+<p><b>Step 3</b> &nbsp; Certified candidates = 2 × 4 = 8.</p>
+<p><b>Answer</b> &nbsp; The required number is 8.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; हर 5 में से 2 अभ्यर्थियों के पास प्रमाणपत्र है। इसलिए 20 अभ्यर्थियों का <span class="frac"><span>2</span><span>5</span></span> निकालें।</p>
+<p><b>चरण 1</b> &nbsp; <span class="frac"><span>2</span><span>5</span></span> का मतलब है कि 5 बराबर हिस्सों में से 2 हिस्से प्रमाणपत्र वालों के हैं।</p>
+<p><b>चरण 2</b> &nbsp; एक हिस्से में अभ्यर्थी = 20 ÷ 5 = 4।</p>
+<p><b>चरण 3</b> &nbsp; प्रमाणपत्र वाले अभ्यर्थी = 2 × 4 = 8।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक संख्या 8 है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਹਰ 5 ਵਿੱਚੋਂ 2 ਉਮੀਦਵਾਰਾਂ ਕੋਲ ਸਰਟੀਫਿਕੇਟ ਹੈ। ਇਸ ਲਈ 20 ਉਮੀਦਵਾਰਾਂ ਦਾ <span class="frac"><span>2</span><span>5</span></span> ਕੱਢੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; <span class="frac"><span>2</span><span>5</span></span> ਦਾ ਮਤਲਬ ਹੈ ਕਿ 5 ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚੋਂ 2 ਹਿੱਸੇ ਸਰਟੀਫਿਕੇਟ ਵਾਲਿਆਂ ਦੇ ਹਨ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਇੱਕ ਹਿੱਸੇ ਵਿੱਚ ਉਮੀਦਵਾਰ = 20 ÷ 5 = 4।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਸਰਟੀਫਿਕੇਟ ਵਾਲੇ ਉਮੀਦਵਾਰ = 2 × 4 = 8।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਗਿਣਤੀ 8 ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q606"><a href="#top">Back to top ↑</a>QL-606 · Written test and interview</h2>
+<div class="lang en" lang="en"><p><b>Short version</b> &nbsp; Method — Count only the candidates who passed the written test.</p><p><b>Revised</b> &nbsp; Method — Start with the candidates who passed the written test. Count how many of them also passed the interview.</p></div>
+<div class="lang hi" lang="hi"><p><b>Short version</b> &nbsp; विधि — सिर्फ़ लिखित परीक्षा में पास हुए अभ्यर्थी गिनें।</p><p><b>Revised</b> &nbsp; विधि — पहले लिखित परीक्षा में पास हुए अभ्यर्थी गिनें। फिर देखें कि इनमें से कितने साक्षात्कार में भी पास हुए।</p></div>
+<div class="lang pa" lang="pa"><p><b>Short version</b> &nbsp; ਵਿਧੀ — ਸਿਰਫ਼ ਲਿਖਤੀ ਪ੍ਰੀਖਿਆ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਉਮੀਦਵਾਰ ਗਿਣੋ।</p><p><b>Revised</b> &nbsp; ਵਿਧੀ — ਪਹਿਲਾਂ ਲਿਖਤੀ ਪ੍ਰੀਖਿਆ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਉਮੀਦਵਾਰ ਗਿਣੋ। ਫਿਰ ਦੇਖੋ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਇੰਟਰਵਿਊ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਏ।</p></div>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>Among 17 candidates who cleared Section A, 7 also cleared Section B. If a candidate is selected at random from the Section A group, what is the probability that the candidate also cleared Section B?</h3></div>
+<div class="lang hi" lang="hi"><h3>गणित में उत्तीर्ण 17 विद्यार्थियों में से 7 अंग्रेज़ी में भी उत्तीर्ण हैं। इन 17 विद्यार्थियों में से एक को यादृच्छिक रूप से चुना जाता है। चुने गए विद्यार्थी के अंग्रेज़ी में भी उत्तीर्ण होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਗਣਿਤ ਵਿੱਚ ਪਾਸ 17 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ 7 ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਵੀ ਪਾਸ ਹਨ। ਇਨ੍ਹਾਂ 17 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ ਇੱਕ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਚੁਣੇ ਵਿਦਿਆਰਥੀ ਦੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਵੀ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>8</span><span>17</span></span></span><span class="opt"><b>B</b><span class="frac"><span>6</span><span>17</span></span></span><span class="opt"><b>C</b><span class="frac"><span>10</span><span>17</span></span></span><span class="opt"><b>D</b><span class="frac"><span>7</span><span>17</span></span></span><span class="opt"><b>E</b><span class="frac"><span>7</span><span>18</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; First restrict the sample space to the outcomes allowed by the given condition, then use favourable cases ÷ restricted total.</p>
+<p><b>Step 1</b> &nbsp; The given condition restricts the sample space to the 17 people who satisfy the first condition.</p>
+<p><b>Step 2</b> &nbsp; 7 of these 17 people also satisfy the second condition.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>7</span><span>17</span></span>.</p>
+<p><b>Key point</b> &nbsp; The group named in the condition becomes the new sample space and therefore the new denominator.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>7</span><span>17</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; यह हल प्रश्न में दिए विद्यार्थी/विद्यार्थियों के उसी समूह पर आधारित है। पहले दी गई शर्त के अनुसार कुल संभावित परिणामों को सीमित करें। फिर प्रायिकता = अनुकूल स्थितियाँ ÷ सीमित कुल स्थितियाँ लें। प्रश्न में दिए अभ्यर्थी/अभ्यर्थियों के संदर्भ को ही पूरे हल में बनाए रखें।</p>
+<p><b>चरण 1</b> &nbsp; दी गई शर्त के बाद कुल समूह केवल उन 17 लोगों तक सीमित है जो पहली शर्त पूरी करते हैं।</p>
+<p><b>चरण 2</b> &nbsp; इन 17 लोगों में से 7 दूसरी शर्त भी पूरी करते हैं।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>7</span><span>17</span></span> है।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; शर्त में दिया गया समूह ही नया कुल समूह बन जाता है; इसलिए वही नया हर होगा।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>7</span><span>17</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਇਹ ਹੱਲ ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਵਿਦਿਆਰਥੀ/ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਉਸੇ ਸਮੂਹ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ। ਪਹਿਲਾਂ ਦਿੱਤੀ ਸ਼ਰਤ ਅਨੁਸਾਰ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮਾਂ ਨੂੰ ਸੀਮਿਤ ਕਰੋ। ਫਿਰ ਸੰਭਾਵਨਾ = ਅਨੁਕੂਲ ਪਰਿਣਾਮ ÷ ਸੀਮਿਤ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮ ਲਵੋ। ਹੱਲ ਵਿੱਚ ਸਵਾਲ ਵਾਲੇ ਉਮੀਦਵਾਰ/ਉਮੀਦਵਾਰਾਂ ਦਾ ਹੀ ਸੰਦਰਭ ਬਣਾਈ ਰੱਖੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਦਿੱਤੀ ਸ਼ਰਤ ਤੋਂ ਬਾਅਦ ਕੁੱਲ ਸਮੂਹ ਕੇਵਲ ਉਹਨਾਂ 17 ਲੋਕਾਂ ਤੱਕ ਸੀਮਿਤ ਹੈ ਜੋ ਪਹਿਲੀ ਸ਼ਰਤ ਪੂਰੀ ਕਰਦੇ ਹਨ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਇਨ੍ਹਾਂ 17 ਲੋਕਾਂ ਵਿੱਚੋਂ 7 ਦੂਜੀ ਸ਼ਰਤ ਵੀ ਪੂਰੀ ਕਰਦੇ ਹਨ।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>7</span><span>17</span></span> ਹੈ।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਸ਼ਰਤ ਵਿੱਚ ਦਿੱਤਾ ਸਮੂਹ ਹੀ ਨਵਾਂ ਕੁੱਲ ਸਮੂਹ ਬਣ ਜਾਂਦਾ ਹੈ; ਇਸ ਲਈ ਉਹੀ ਨਵਾਂ ਹਰ ਹੋਵੇਗਾ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>7</span><span>17</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; HARD &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>Of 20 candidates, 12 failed the written test. Everyone else passed it. Of those who passed, 2 also passed the interview. One candidate who passed the written test is chosen at random. What is the probability that they also passed the interview?</h3></div>
+<div class="lang hi" lang="hi"><h3>कुल 20 अभ्यर्थियों में से 12 लिखित परीक्षा में असफल रहे। बाकी सभी पास हुए। इनमें से 2 साक्षात्कार में भी सफल रहे। लिखित परीक्षा में पास हुए अभ्यर्थियों में से एक को बिना देखे चुनते हैं। उसके साक्षात्कार में भी पास होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਕੁੱਲ 20 ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ 12 ਲਿਖਤੀ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਫੇਲ੍ਹ ਹੋਏ। ਬਾਕੀ ਸਾਰੇ ਪਾਸ ਹੋਏ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ 2 ਇੰਟਰਵਿਊ ਵਿੱਚ ਵੀ ਪਾਸ ਹੋਏ। ਲਿਖਤੀ ਪ੍ਰੀਖਿਆ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ ਇੱਕ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਇੰਟਰਵਿਊ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>6</span></span></span><span class="opt"><b>B</b><span class="frac"><span>2</span><span>5</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>10</span></span></span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>4</span></span></span><span class="opt"><b>E</b><span class="frac"><span>3</span><span>4</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Start with the candidates who passed the written test. Count how many of them also passed the interview.</p>
+<p><b>Step 1</b> &nbsp; Subtract the number who failed the written test from the total to find how many passed.</p>
+<p><b>Step 2</b> &nbsp; Number of people we can choose from = 20 - 12 = 8.</p>
+<p><b>Step 3</b> &nbsp; Of these 8 candidates, 2 also passed the interview.</p>
+<p><b>Step 4</b> &nbsp; Probability = <span class="frac"><span>2</span><span>8</span></span> = <span class="frac"><span>1</span><span>4</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>4</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहले लिखित परीक्षा में पास हुए अभ्यर्थी गिनें। फिर देखें कि इनमें से कितने साक्षात्कार में भी पास हुए।</p>
+<p><b>चरण 1</b> &nbsp; पास होने वालों की गिनती के लिए कुल में से असफल लोगों को घटाएँ।</p>
+<p><b>चरण 2</b> &nbsp; जिनमें से चुन सकते हैं उनकी गिनती = 20 - 12 = 8।</p>
+<p><b>चरण 3</b> &nbsp; इन 8 में से 2 साक्षात्कार में भी पास हुए।</p>
+<p><b>चरण 4</b> &nbsp; प्रायिकता = <span class="frac"><span>2</span><span>8</span></span> = <span class="frac"><span>1</span><span>4</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>4</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲਾਂ ਲਿਖਤੀ ਪ੍ਰੀਖਿਆ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਉਮੀਦਵਾਰ ਗਿਣੋ। ਫਿਰ ਦੇਖੋ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਇੰਟਰਵਿਊ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਏ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਪਾਸ ਹੋਣ ਵਾਲੇ ਗਿਣਨ ਲਈ ਕੁੱਲ ਵਿੱਚੋਂ ਫੇਲ੍ਹ ਹੋਣ ਵਾਲੇ ਘਟਾਓ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ ਚੁਣ ਸਕਦੇ ਹਾਂ ਉਨ੍ਹਾਂ ਦੀ ਗਿਣਤੀ = 20 - 12 = 8।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਇਨ੍ਹਾਂ 8 ਵਿੱਚੋਂ 2 ਇੰਟਰਵਿਊ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਏ।</p>
+<p><b>ਕਦਮ 4</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>2</span><span>8</span></span> = <span class="frac"><span>1</span><span>4</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>4</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q607"><a href="#top">Back to top ↑</a>QL-607 · Graduates on a committee</h2>
+<div class="lang en" lang="en"><p><b>Short version</b> &nbsp; Method — Count only the graduates on the committee.</p><p><b>Revised</b> &nbsp; Method — Only the graduates on the committee can be chosen. Count how many of them are women.</p></div>
+<div class="lang hi" lang="hi"><p><b>Short version</b> &nbsp; विधि — समिति के सिर्फ़ स्नातक सदस्य गिनें।</p><p><b>Revised</b> &nbsp; विधि — चुनाव समिति के सिर्फ़ स्नातक सदस्यों में से होगा। गिनें कि इनमें कितनी महिलाएँ हैं।</p></div>
+<div class="lang pa" lang="pa"><p><b>Short version</b> &nbsp; ਵਿਧੀ — ਕਮੇਟੀ ਦੇ ਸਿਰਫ਼ ਗ੍ਰੈਜੂਏਟ ਮੈਂਬਰ ਗਿਣੋ।</p><p><b>Revised</b> &nbsp; ਵਿਧੀ — ਚੋਣ ਕਮੇਟੀ ਦੇ ਸਿਰਫ਼ ਗ੍ਰੈਜੂਏਟ ਮੈਂਬਰਾਂ ਵਿੱਚੋਂ ਹੋਵੇਗੀ। ਗਿਣੋ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੀਆਂ ਔਰਤਾਂ ਹਨ।</p></div>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>Of the 10 committee members who are graduate members, 4 are women. If one of these members is chosen at random, what is the probability that the chosen member is women?</h3></div>
+<div class="lang hi" lang="hi"><h3>क्वांटिटेटिव एप्टीट्यूड में उत्तीर्ण 10 अभ्यर्थियों में से 4 रीजनिंग में भी उत्तीर्ण हैं। इन 10 अभ्यर्थियों में से एक को यादृच्छिक रूप से चुना जाता है। चुने गए अभ्यर्थी के रीजनिंग में भी उत्तीर्ण होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਕੁਆਂਟੀਟੇਟਿਵ ਐਪਟੀਟਿਊਡ ਵਿੱਚ ਪਾਸ 10 ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ 4 ਰੀਜ਼ਨਿੰਗ ਵਿੱਚ ਵੀ ਪਾਸ ਹਨ। ਇਨ੍ਹਾਂ 10 ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ ਇੱਕ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਚੁਣੇ ਉਮੀਦਵਾਰ ਦੇ ਰੀਜ਼ਨਿੰਗ ਵਿੱਚ ਵੀ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>3</span></span></span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>C</b><span class="frac"><span>3</span><span>5</span></span></span><span class="opt"><b>D</b><span class="frac"><span>2</span><span>5</span></span></span><span class="opt"><b>E</b><span class="frac"><span>1</span><span>5</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; First restrict the sample space to the outcomes allowed by the given condition, then use favourable cases ÷ restricted total.</p>
+<p><b>Step 1</b> &nbsp; The given condition restricts the sample space to the 10 people who satisfy the first condition.</p>
+<p><b>Step 2</b> &nbsp; 4 of these 10 people also satisfy the second condition.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>4</span><span>10</span></span> = <span class="frac"><span>2</span><span>5</span></span>.</p>
+<p><b>Key point</b> &nbsp; The group named in the condition becomes the new sample space and therefore the new denominator.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>2</span><span>5</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; यह हल प्रश्न में दिए अभ्यर्थी/अभ्यर्थियों के उसी समूह पर आधारित है। पहले दी गई शर्त के अनुसार कुल संभावित परिणामों को सीमित करें। फिर प्रायिकता = अनुकूल स्थितियाँ ÷ सीमित कुल स्थितियाँ लें। सभी गणनाएँ इसी समिति-चयन के संदर्भ में हैं।</p>
+<p><b>चरण 1</b> &nbsp; दी गई शर्त के बाद कुल समूह केवल उन 10 लोगों तक सीमित है जो पहली शर्त पूरी करते हैं।</p>
+<p><b>चरण 2</b> &nbsp; इन 10 लोगों में से 4 दूसरी शर्त भी पूरी करते हैं।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>4</span><span>10</span></span> = <span class="frac"><span>2</span><span>5</span></span> है।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; शर्त में दिया गया समूह ही नया कुल समूह बन जाता है; इसलिए वही नया हर होगा।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>2</span><span>5</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਇਹ ਹੱਲ ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਉਮੀਦਵਾਰ/ਉਮੀਦਵਾਰਾਂ ਦੇ ਉਸੇ ਸਮੂਹ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ। ਪਹਿਲਾਂ ਦਿੱਤੀ ਸ਼ਰਤ ਅਨੁਸਾਰ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮਾਂ ਨੂੰ ਸੀਮਿਤ ਕਰੋ। ਫਿਰ ਸੰਭਾਵਨਾ = ਅਨੁਕੂਲ ਪਰਿਣਾਮ ÷ ਸੀਮਿਤ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮ ਲਵੋ। ਸਾਰੀ ਗਿਣਤੀ ਇਸੇ ਕਮੇਟੀ-ਚੋਣ ਦੇ ਸੰਦਰਭ ਵਿੱਚ ਹੈ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਦਿੱਤੀ ਸ਼ਰਤ ਤੋਂ ਬਾਅਦ ਕੁੱਲ ਸਮੂਹ ਕੇਵਲ ਉਹਨਾਂ 10 ਲੋਕਾਂ ਤੱਕ ਸੀਮਿਤ ਹੈ ਜੋ ਪਹਿਲੀ ਸ਼ਰਤ ਪੂਰੀ ਕਰਦੇ ਹਨ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਇਨ੍ਹਾਂ 10 ਲੋਕਾਂ ਵਿੱਚੋਂ 4 ਦੂਜੀ ਸ਼ਰਤ ਵੀ ਪੂਰੀ ਕਰਦੇ ਹਨ।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>4</span><span>10</span></span> = <span class="frac"><span>2</span><span>5</span></span> ਹੈ।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਸ਼ਰਤ ਵਿੱਚ ਦਿੱਤਾ ਸਮੂਹ ਹੀ ਨਵਾਂ ਕੁੱਲ ਸਮੂਹ ਬਣ ਜਾਂਦਾ ਹੈ; ਇਸ ਲਈ ਉਹੀ ਨਵਾਂ ਹਰ ਹੋਵੇਗਾ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>2</span><span>5</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>A committee has 9 graduates, of whom 4 are women. One of the graduates is chosen at random. What is the probability of choosing a woman?</h3></div>
+<div class="lang hi" lang="hi"><h3>एक समिति में 9 सदस्य स्नातक हैं। इनमें से 4 महिलाएँ हैं। स्नातक सदस्यों में से एक को बिना देखे चुनते हैं। चुने गए सदस्य के महिला होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਕਮੇਟੀ ਦੇ 9 ਮੈਂਬਰ ਗ੍ਰੈਜੂਏਟ ਹਨ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ 4 ਔਰਤਾਂ ਹਨ। ਗ੍ਰੈਜੂਏਟ ਮੈਂਬਰਾਂ ਵਿੱਚੋਂ ਇੱਕ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਚੁਣੇ ਗਏ ਮੈਂਬਰ ਦੇ ਔਰਤ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>2</span><span>5</span></span></span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>C</b><span class="frac"><span>5</span><span>9</span></span></span><span class="opt"><b>D</b><span class="frac"><span>4</span><span>9</span></span></span><span class="opt"><b>E</b><span class="frac"><span>1</span><span>3</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Only the graduates on the committee can be chosen. Count how many of them are women.</p>
+<p><b>Step 1</b> &nbsp; Number of people we can choose from = 9.</p>
+<p><b>Step 2</b> &nbsp; Of these 9 members, 4 are women.</p>
+<p><b>Step 3</b> &nbsp; Probability = <span class="frac"><span>4</span><span>9</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>4</span><span>9</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; चुनाव समिति के सिर्फ़ स्नातक सदस्यों में से होगा। गिनें कि इनमें कितनी महिलाएँ हैं।</p>
+<p><b>चरण 1</b> &nbsp; जिनमें से चुन सकते हैं उनकी गिनती = 9।</p>
+<p><b>चरण 2</b> &nbsp; इन 9 सदस्यों में 4 महिलाएँ हैं।</p>
+<p><b>चरण 3</b> &nbsp; प्रायिकता = <span class="frac"><span>4</span><span>9</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>4</span><span>9</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਚੋਣ ਕਮੇਟੀ ਦੇ ਸਿਰਫ਼ ਗ੍ਰੈਜੂਏਟ ਮੈਂਬਰਾਂ ਵਿੱਚੋਂ ਹੋਵੇਗੀ। ਗਿਣੋ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੀਆਂ ਔਰਤਾਂ ਹਨ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ ਚੁਣ ਸਕਦੇ ਹਾਂ ਉਨ੍ਹਾਂ ਦੀ ਗਿਣਤੀ = 9।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਇਨ੍ਹਾਂ 9 ਮੈਂਬਰਾਂ ਵਿੱਚੋਂ 4 ਔਰਤਾਂ ਹਨ।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>4</span><span>9</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>4</span><span>9</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q608"><a href="#top">Back to top ↑</a>QL-608 · Suit of a face card</h2>
+<div class="lang en" lang="en"><p><b>Short version</b> &nbsp; Method — Count only jacks, queens and kings.</p><p><b>Revised</b> &nbsp; Method — The card is a face card. So count only the jacks, queens and kings in the deck.</p></div>
+<div class="lang hi" lang="hi"><p><b>Short version</b> &nbsp; विधि — सिर्फ़ गुलाम, बेगम और बादशाह गिनें।</p><p><b>Revised</b> &nbsp; विधि — चुना गया पत्ता चित्र वाला है। इसलिए गड्डी में सिर्फ़ गुलाम, बेगम और बादशाह गिनें।</p></div>
+<div class="lang pa" lang="pa"><p><b>Short version</b> &nbsp; ਵਿਧੀ — ਸਿਰਫ਼ ਗੁਲਾਮ, ਬੇਗਮ ਤੇ ਬਾਦਸ਼ਾਹ ਗਿਣੋ।</p><p><b>Revised</b> &nbsp; ਵਿਧੀ — ਚੁਣਿਆ ਗਿਆ ਪੱਤਾ ਤਸਵੀਰ ਵਾਲਾ ਹੈ। ਇਸ ਲਈ ਗੁੱਟੀ ਵਿੱਚ ਸਿਰਫ਼ ਗੁਲਾਮ, ਬੇਗਮਾਂ ਤੇ ਬਾਦਸ਼ਾਹ ਗਿਣੋ।</p></div>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>One face card is selected at random from the face cards of a standard deck. Find the probability that it is a king.</h3></div>
+<div class="lang hi" lang="hi"><h3>यह ज्ञात है कि मानक गड्डी से चुना गया पत्ता फेस कार्ड है। उसके बादशाह होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਤਸਵੀਰ ਵਾਲਾ ਪੱਤਾ ਚੁਣਿਆ ਗਿਆ ਹੈ। ਉਸ ਦੇ ਬਾਦਸ਼ਾਹ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>3</span></span></span><span class="opt"><b>B</b><span class="frac"><span>5</span><span>52</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>4</span></span></span><span class="opt"><b>D</b><span class="frac"><span>2</span><span>3</span></span></span><span class="opt"><b>E</b>0</span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use only the cards allowed by the given condition as the sample space; cards outside that restricted set are no longer possible.</p>
+<p><b>Step 1</b> &nbsp; Knowing that the card is a face card reduces the sample space to the 12 jacks, queens and kings.</p>
+<p><b>Step 2</b> &nbsp; Exactly 4 of these 12 face cards are kings.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>4</span><span>12</span></span> = <span class="frac"><span>1</span><span>3</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>3</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; दी गई शर्त से अनुमत पत्तों को ही नया कुल समूह मानें; उस सीमित समूह से बाहर के पत्ते अब संभव नहीं हैं।</p>
+<p><b>चरण 1</b> &nbsp; पत्ता फेस कार्ड दिया गया है, इसलिए अब कुल संभावित पत्ते केवल 12 गुलाम, बेगम और बादशाह हैं।</p>
+<p><b>चरण 2</b> &nbsp; इन 12 फेस कार्डों में ठीक 4 बादशाह हैं।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>4</span><span>12</span></span> = <span class="frac"><span>1</span><span>3</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>3</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਸਾਨੂੰ ਪਤਾ ਹੈ ਕਿ ਕੱਢਿਆ ਪੱਤਾ ਤਸਵੀਰ ਵਾਲਾ ਹੈ। ਇਸ ਲਈ ਸਿਰਫ਼ ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਰ ਕਿਸਮ ਦੇ ਪੱਤਿਆਂ ਵਿੱਚ ਗੁਲਾਮ, ਬੇਗਮ ਅਤੇ ਬਾਦਸ਼ਾਹ ਹੁੰਦੇ ਹਨ। ਇਸ ਤਰ੍ਹਾਂ ਕੁੱਲ 12 ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ ਹਨ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਇਨ੍ਹਾਂ 12 ਤਸਵੀਰ ਵਾਲੇ ਪੱਤਿਆਂ ਵਿੱਚ ਠੀਕ 4 ਬਾਦਸ਼ਾਹ ਹਨ।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>4</span><span>12</span></span> = <span class="frac"><span>1</span><span>3</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>3</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>A face card is picked at random from a standard deck. What is the probability that it is a spade?</h3></div>
+<div class="lang hi" lang="hi"><h3>ताश की गड्डी के चित्र वाले पत्तों में से बिना देखे एक पत्ता चुना जाता है। क्या प्रायिकता है कि वह स्पेड का हो?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਦੇ ਤਸਵੀਰ ਵਾਲੇ ਪੱਤਿਆਂ ਵਿੱਚੋਂ ਬਿਨਾਂ ਦੇਖੇ ਇੱਕ ਪੱਤਾ ਚੁਣਦੇ ਹਾਂ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਹੁਕਮ ਦਾ ਹੋਵੇ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>4</span></span></span><span class="opt"><b>B</b><span class="frac"><span>3</span><span>52</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>6</span></span></span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>3</span></span></span><span class="opt"><b>E</b><span class="frac"><span>3</span><span>4</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The card is a face card. So count only the jacks, queens and kings in the deck.</p>
+<p><b>Step 1</b> &nbsp; Each suit has a jack, a queen and a king. That gives 12 face cards in all.</p>
+<p><b>Step 2</b> &nbsp; The jack, queen and king of spades give us 3 cards.</p>
+<p><b>Step 3</b> &nbsp; Probability = <span class="frac"><span>3</span><span>12</span></span> = <span class="frac"><span>1</span><span>4</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>4</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; चुना गया पत्ता चित्र वाला है। इसलिए गड्डी में सिर्फ़ गुलाम, बेगम और बादशाह गिनें।</p>
+<p><b>चरण 1</b> &nbsp; हर निशान का एक गुलाम, एक बेगम और एक बादशाह है। इस तरह कुल 12 चित्र वाले पत्ते हैं।</p>
+<p><b>चरण 2</b> &nbsp; स्पेड के गुलाम, बेगम और बादशाह मिलाकर 3 पत्ते हैं।</p>
+<p><b>चरण 3</b> &nbsp; प्रायिकता = <span class="frac"><span>3</span><span>12</span></span> = <span class="frac"><span>1</span><span>4</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>4</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਚੁਣਿਆ ਗਿਆ ਪੱਤਾ ਤਸਵੀਰ ਵਾਲਾ ਹੈ। ਇਸ ਲਈ ਗੁੱਟੀ ਵਿੱਚ ਸਿਰਫ਼ ਗੁਲਾਮ, ਬੇਗਮਾਂ ਤੇ ਬਾਦਸ਼ਾਹ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਰ ਕਿਸਮ ਦੇ ਪੱਤਿਆਂ ਵਿੱਚ ਗੁਲਾਮ, ਬੇਗਮ ਅਤੇ ਬਾਦਸ਼ਾਹ ਹੁੰਦੇ ਹਨ। ਇਸ ਤਰ੍ਹਾਂ ਕੁੱਲ 12 ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ ਹਨ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਹੁਕਮ ਦੇ ਗੁਲਾਮ, ਬੇਗਮ ਤੇ ਬਾਦਸ਼ਾਹ ਮਿਲਾ ਕੇ 3 ਪੱਤੇ ਹਨ।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>3</span><span>12</span></span> = <span class="frac"><span>1</span><span>4</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>4</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q609"><a href="#top">Back to top ↑</a>QL-609 · Even multiples of 6</h2>
+<div class="lang en" lang="en"><p><b>Short version</b> &nbsp; Method — Count only the even numbers from 1 to 25.</p><p><b>Revised</b> &nbsp; Method — First count the even numbers from 1 to 25. Then check which of them are divisible by 6.</p></div>
+<div class="lang hi" lang="hi"><p><b>Short version</b> &nbsp; विधि — 1 से 25 तक सिर्फ़ सम संख्याएँ गिनें।</p><p><b>Revised</b> &nbsp; विधि — पहले 1 से 25 तक की सम संख्याएँ गिनें। फिर देखें कि इनमें से कौन सी संख्याएँ 6 से पूरी तरह कटती हैं।</p></div>
+<div class="lang pa" lang="pa"><p><b>Short version</b> &nbsp; ਵਿਧੀ — 1 ਤੋਂ 25 ਤੱਕ ਸਿਰਫ਼ ਜਿਸਤ ਸੰਖਿਆਵਾਂ ਗਿਣੋ।</p><p><b>Revised</b> &nbsp; ਵਿਧੀ — ਪਹਿਲਾਂ 1 ਤੋਂ 25 ਤੱਕ ਦੀਆਂ ਜਿਸਤ ਸੰਖਿਆਵਾਂ ਗਿਣੋ। ਫਿਰ ਦੇਖੋ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੀਆਂ ਸੰਖਿਆਵਾਂ ਨੂੰ 6 ਨਾਲ ਪੂਰਾ ਭਾਗ ਲੱਗਦਾ ਹੈ।</p></div>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>One number is chosen at random from the multiples of 2 between 1 and 24. Find the probability that the chosen number is also a multiple of 4.</h3></div>
+<div class="lang hi" lang="hi"><h3>1 से 24 तक चुना गया एक पूर्णांक 2 से विभाज्य है। उसके 4 से भी विभाज्य होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>1 ਤੋਂ 24 ਤੱਕ ਚੁਣਿਆ ਗਿਆ ਇੱਕ ਪੂਰਨ ਅੰਕ 2 ਨਾਲ ਭਾਗਯੋਗ ਹੈ। ਉਸ ਦੇ 4 ਨਾਲ ਵੀ ਭਾਗਯੋਗ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>3</span></span></span><span class="opt"><b>C</b>0</span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>4</span></span></span><span class="opt"><b>E</b>1</span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; First restrict the sample space to the outcomes allowed by the given condition, then use favourable cases ÷ restricted total.</p>
+<p><b>Step 1</b> &nbsp; The restricted numbers are 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24.</p>
+<p><b>Step 2</b> &nbsp; Among them, 4, 8, 12, 16, 20, 24 are divisible by 4. So the probability is <span class="frac"><span>6</span><span>12</span></span> = <span class="frac"><span>1</span><span>2</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>2</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहले दी गई शर्त के अनुसार कुल संभावित परिणामों को सीमित करें। फिर प्रायिकता = अनुकूल स्थितियाँ ÷ सीमित कुल स्थितियाँ लें।</p>
+<p><b>चरण 1</b> &nbsp; सीमित संख्याएँ हैं 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24।</p>
+<p><b>चरण 2</b> &nbsp; इनमें से 4, 8, 12, 16, 20, 24 संख्याएँ 4 से विभाज्य हैं। इसलिए प्रायिकता <span class="frac"><span>6</span><span>12</span></span> = <span class="frac"><span>1</span><span>2</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>2</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲਾਂ ਦਿੱਤੀ ਸ਼ਰਤ ਅਨੁਸਾਰ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮਾਂ ਨੂੰ ਸੀਮਿਤ ਕਰੋ। ਫਿਰ ਸੰਭਾਵਨਾ = ਅਨੁਕੂਲ ਪਰਿਣਾਮ ÷ ਸੀਮਿਤ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮ ਲਵੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਸੀਮਿਤ ਸੰਖਿਆਵਾਂ ਹਨ 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ 4, 8, 12, 16, 20, 24 ਸੰਖਿਆਵਾਂ 4 ਨਾਲ ਭਾਗਯੋਗ ਹਨ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ <span class="frac"><span>6</span><span>12</span></span> = <span class="frac"><span>1</span><span>2</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>2</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>One of the even numbers from 1 to 25 is picked at random. What is the probability that it is a multiple of 6?</h3></div>
+<div class="lang hi" lang="hi"><h3>1 से 25 तक की सम संख्याओं में से एक संख्या बिना देखे चुनी जाती है। उसके 6 से विभाज्य होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>1 ਤੋਂ 25 ਤੱਕ ਦੀਆਂ ਜਿਸਤ ਸੰਖਿਆਵਾਂ ਵਿੱਚੋਂ ਇੱਕ ਸੰਖਿਆ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੀ ਜਾਂਦੀ ਹੈ। ਉਸ ਦੇ 6 ਨਾਲ ਭਾਗਯੋਗ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>3</span></span></span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>4</span></span></span><span class="opt"><b>C</b><span class="frac"><span>5</span><span>12</span></span></span><span class="opt"><b>D</b><span class="frac"><span>4</span><span>25</span></span></span><span class="opt"><b>E</b><span class="frac"><span>2</span><span>3</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; First count the even numbers from 1 to 25. Then check which of them are divisible by 6.</p>
+<p><b>Step 1</b> &nbsp; Every second number is even. The last even number is 24. Total choices = 24 ÷ 2 = 12.</p>
+<p><b>Step 2</b> &nbsp; The even multiples of 6 are 6, 12, 18, 24.</p>
+<p><b>Step 3</b> &nbsp; Count of these numbers = 4.</p>
+<p><b>Step 4</b> &nbsp; Probability = <span class="frac"><span>4</span><span>12</span></span> = <span class="frac"><span>1</span><span>3</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>3</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहले 1 से 25 तक की सम संख्याएँ गिनें। फिर देखें कि इनमें से कौन सी संख्याएँ 6 से पूरी तरह कटती हैं।</p>
+<p><b>चरण 1</b> &nbsp; हर दूसरी संख्या सम है। आखिरी सम संख्या 24 है। कुल विकल्प = 24 ÷ 2 = 12।</p>
+<p><b>चरण 2</b> &nbsp; 6 के सम गुणज हैं 6, 12, 18, 24।</p>
+<p><b>चरण 3</b> &nbsp; ऐसी संख्याओं की गिनती = 4।</p>
+<p><b>चरण 4</b> &nbsp; प्रायिकता = <span class="frac"><span>4</span><span>12</span></span> = <span class="frac"><span>1</span><span>3</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>3</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲਾਂ 1 ਤੋਂ 25 ਤੱਕ ਦੀਆਂ ਜਿਸਤ ਸੰਖਿਆਵਾਂ ਗਿਣੋ। ਫਿਰ ਦੇਖੋ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੀਆਂ ਸੰਖਿਆਵਾਂ ਨੂੰ 6 ਨਾਲ ਪੂਰਾ ਭਾਗ ਲੱਗਦਾ ਹੈ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਰ ਦੂਜੀ ਸੰਖਿਆ ਜਿਸਤ ਹੈ। ਆਖ਼ਰੀ ਜਿਸਤ ਸੰਖਿਆ 24 ਹੈ। ਕੁੱਲ ਚੋਣਾਂ = 24 ÷ 2 = 12।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; 6 ਦੇ ਜਿਸਤ ਗੁਣਜ ਹਨ 6, 12, 18, 24।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਅਜਿਹੀਆਂ ਸੰਖਿਆਵਾਂ ਦੀ ਗਿਣਤੀ = 4।</p>
+<p><b>ਕਦਮ 4</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>4</span><span>12</span></span> = <span class="frac"><span>1</span><span>3</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>3</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q610"><a href="#top">Back to top ↑</a>QL-610 · Red ball set aside</h2>
+<div class="lang en" lang="en"><p><b>Short version</b> &nbsp; Method — Count the balls left after removing one red ball.</p><p><b>Revised</b> &nbsp; Method — The first red ball is not put back. Count the remaining red balls and the total balls left in the bag.</p></div>
+<div class="lang hi" lang="hi"><p><b>Short version</b> &nbsp; विधि — एक लाल गेंद निकालने के बाद बची गेंदें गिनें।</p><p><b>Revised</b> &nbsp; विधि — पहली लाल गेंद वापस नहीं रखी गई। अब गिनें कि थैले में कितनी लाल गेंदें और कुल कितनी गेंदें बची हैं।</p></div>
+<div class="lang pa" lang="pa"><p><b>Short version</b> &nbsp; ਵਿਧੀ — ਇੱਕ ਲਾਲ ਗੇਂਦ ਕੱਢਣ ਤੋਂ ਬਾਅਦ ਬਚੀਆਂ ਗੇਂਦਾਂ ਗਿਣੋ।</p><p><b>Revised</b> &nbsp; ਵਿਧੀ — ਪਹਿਲੀ ਲਾਲ ਗੇਂਦ ਵਾਪਸ ਨਹੀਂ ਰੱਖੀ ਗਈ। ਹੁਣ ਗਿਣੋ ਕਿ ਥੈਲੇ ਵਿੱਚ ਕਿੰਨੀਆਂ ਲਾਲ ਗੇਂਦਾਂ ਤੇ ਕੁੱਲ ਕਿੰਨੀਆਂ ਗੇਂਦਾਂ ਬਚੀਆਂ ਹਨ।</p></div>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>A bag has 8 red and 5 blue balls. A red ball is drawn first without replacement. What is the probability that the next ball drawn is red?</h3></div>
+<div class="lang hi" lang="hi"><h3>एक बैग में 8 लाल और 5 नीली गेंदें हैं। दो गेंदें बिना वापस रखे निकाली जाती हैं। यदि पहली गेंद लाल है, तो दूसरी गेंद के भी लाल होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਬੈਗ ਵਿੱਚ 8 ਲਾਲ ਅਤੇ 5 ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਦੋ ਗੇਂਦਾਂ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਕੱਢੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਜੇ ਪਹਿਲੀ ਗੇਂਦ ਲਾਲ ਹੈ, ਤਾਂ ਦੂਜੀ ਗੇਂਦ ਦੇ ਵੀ ਲਾਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>5</span><span>12</span></span></span><span class="opt"><b>B</b><span class="frac"><span>7</span><span>13</span></span></span><span class="opt"><b>C</b><span class="frac"><span>7</span><span>12</span></span></span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>E</b><span class="frac"><span>2</span><span>3</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; First restrict the sample space to the outcomes allowed by the given condition, then use favourable cases ÷ restricted total.</p>
+<p><b>Step 1</b> &nbsp; The condition tells us that the first selected ball was red and was not replaced.</p>
+<p><b>Step 2</b> &nbsp; 7 red balls remain among 12 balls for the second selection.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>7</span><span>12</span></span>.</p>
+<p><b>Key point</b> &nbsp; After the known first draw, the second draw is made only from the remaining objects, so both remaining counts must be used.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>7</span><span>12</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहले दी गई शर्त के अनुसार कुल संभावित परिणामों को सीमित करें। फिर प्रायिकता = अनुकूल स्थितियाँ ÷ सीमित कुल स्थितियाँ लें।</p>
+<p><b>चरण 1</b> &nbsp; शर्त से ज्ञात है कि पहली चुनी गई गेंद लाल थी और उसे वापस नहीं रखा गया।</p>
+<p><b>चरण 2</b> &nbsp; दूसरे चयन के लिए कुल 12 गेंदों में 7 लाल गेंदें बची हैं।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>7</span><span>12</span></span> है।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; पहले चयन की जानकारी मिलने के बाद दूसरा चयन केवल बची वस्तुओं में से होता है; इसलिए दोनों बची संख्याओं का उपयोग करें।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>7</span><span>12</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲਾਂ ਦਿੱਤੀ ਸ਼ਰਤ ਅਨੁਸਾਰ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮਾਂ ਨੂੰ ਸੀਮਿਤ ਕਰੋ। ਫਿਰ ਸੰਭਾਵਨਾ = ਅਨੁਕੂਲ ਪਰਿਣਾਮ ÷ ਸੀਮਿਤ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮ ਲਵੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਸ਼ਰਤ ਤੋਂ ਪਤਾ ਹੈ ਕਿ ਪਹਿਲੀ ਕੱਢੀ ਗੇਂਦ ਲਾਲ ਸੀ ਅਤੇ ਉਸ ਨੂੰ ਵਾਪਸ ਨਹੀਂ ਰੱਖਿਆ ਗਿਆ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਦੂਜੀ ਚੋਣ ਲਈ ਕੁੱਲ 12 ਗੇਂਦਾਂ ਵਿੱਚ 7 ਲਾਲ ਗੇਂਦਾਂ ਬਚੀਆਂ ਹਨ।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>7</span><span>12</span></span> ਹੈ।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਪਹਿਲੀ ਚੋਣ ਦੀ ਜਾਣਕਾਰੀ ਮਿਲਣ ਤੋਂ ਬਾਅਦ ਦੂਜੀ ਚੋਣ ਕੇਵਲ ਬਚੀਆਂ ਵਸਤੂਆਂ ਵਿੱਚੋਂ ਹੁੰਦੀ ਹੈ; ਇਸ ਲਈ ਦੋਵੇਂ ਬਚੀਆਂ ਗਿਣਤੀਆਂ ਵਰਤੋ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>7</span><span>12</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>A bag contains 7 red and 9 blue balls. The first ball is red and is set aside. What is the probability that a ball picked at random from the rest is red?</h3></div>
+<div class="lang hi" lang="hi"><h3>एक थैले में 7 लाल और 9 नीली गेंदें हैं। पहली गेंद लाल निकली। उसे वापस रखे बिना दूसरी गेंद चुनते हैं। दूसरी गेंद के लाल होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਥੈਲੇ ਵਿੱਚ 7 ਲਾਲ ਤੇ 9 ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਪਹਿਲੀ ਗੇਂਦ ਲਾਲ ਨਿਕਲੀ। ਉਸ ਨੂੰ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਦੂਜੀ ਗੇਂਦ ਚੁਣਦੇ ਹਾਂ। ਦੂਜੀ ਗੇਂਦ ਦੇ ਲਾਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>7</span><span>16</span></span></span><span class="opt"><b>B</b><span class="frac"><span>3</span><span>5</span></span></span><span class="opt"><b>C</b><span class="frac"><span>2</span><span>5</span></span></span><span class="opt"><b>D</b><span class="frac"><span>7</span><span>15</span></span></span><span class="opt"><b>E</b><span class="frac"><span>3</span><span>8</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The first red ball is not put back. Count the remaining red balls and the total balls left in the bag.</p>
+<p><b>Step 1</b> &nbsp; Red balls left = 7 - 1 = 6.</p>
+<p><b>Step 2</b> &nbsp; All 9 blue balls are still there. Total balls left = 6 + 9 = 15.</p>
+<p><b>Step 3</b> &nbsp; Probability = <span class="frac"><span>6</span><span>15</span></span> = <span class="frac"><span>2</span><span>5</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>2</span><span>5</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहली लाल गेंद वापस नहीं रखी गई। अब गिनें कि थैले में कितनी लाल गेंदें और कुल कितनी गेंदें बची हैं।</p>
+<p><b>चरण 1</b> &nbsp; बची लाल गेंदें = 7 - 1 = 6।</p>
+<p><b>चरण 2</b> &nbsp; सभी 9 नीली गेंदें अभी भी हैं। कुल बची गेंदें = 6 + 9 = 15।</p>
+<p><b>चरण 3</b> &nbsp; प्रायिकता = <span class="frac"><span>6</span><span>15</span></span> = <span class="frac"><span>2</span><span>5</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>2</span><span>5</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲੀ ਲਾਲ ਗੇਂਦ ਵਾਪਸ ਨਹੀਂ ਰੱਖੀ ਗਈ। ਹੁਣ ਗਿਣੋ ਕਿ ਥੈਲੇ ਵਿੱਚ ਕਿੰਨੀਆਂ ਲਾਲ ਗੇਂਦਾਂ ਤੇ ਕੁੱਲ ਕਿੰਨੀਆਂ ਗੇਂਦਾਂ ਬਚੀਆਂ ਹਨ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਬਾਕੀ ਲਾਲ ਗੇਂਦਾਂ = 7 - 1 = 6।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਸਾਰੀਆਂ 9 ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਅਜੇ ਵੀ ਹਨ। ਕੁੱਲ ਬਚੀਆਂ ਗੇਂਦਾਂ = 6 + 9 = 15।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>6</span><span>15</span></span> = <span class="frac"><span>2</span><span>5</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>2</span><span>5</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q611"><a href="#top">Back to top ↑</a>QL-611 · Certified candidates</h2>
+<div class="lang en" lang="en"><p><b>Short version</b> &nbsp; Method — Split the 72 candidates into 9 equal groups.</p><p><b>Revised</b> &nbsp; Method — For every 9 candidates, 2 are certified. Find <span class="frac"><span>2</span><span>9</span></span> of the 72 candidates.</p></div>
+<div class="lang hi" lang="hi"><p><b>Short version</b> &nbsp; विधि — 72 अभ्यर्थियों को 9 बराबर समूहों में बाँटें।</p><p><b>Revised</b> &nbsp; विधि — हर 9 में से 2 अभ्यर्थियों के पास प्रमाणपत्र है। इसलिए 72 अभ्यर्थियों का <span class="frac"><span>2</span><span>9</span></span> निकालें।</p></div>
+<div class="lang pa" lang="pa"><p><b>Short version</b> &nbsp; ਵਿਧੀ — 72 ਉਮੀਦਵਾਰਾਂ ਨੂੰ 9 ਬਰਾਬਰ ਸਮੂਹਾਂ ਵਿੱਚ ਵੰਡੋ।</p><p><b>Revised</b> &nbsp; ਵਿਧੀ — ਹਰ 9 ਵਿੱਚੋਂ 2 ਉਮੀਦਵਾਰਾਂ ਕੋਲ ਸਰਟੀਫਿਕੇਟ ਹੈ। ਇਸ ਲਈ 72 ਉਮੀਦਵਾਰਾਂ ਦਾ <span class="frac"><span>2</span><span>9</span></span> ਕੱਢੋ।</p></div>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>Among 18 shortlisted candidates, the probability that a randomly selected candidate is certified is <span class="frac"><span>1</span><span>3</span></span>. How many candidates are certified?</h3></div>
+<div class="lang hi" lang="hi"><h3>18 शॉर्टलिस्ट किए गए अभ्यर्थियों में से यादृच्छिक रूप से चुने गए अभ्यर्थी के प्रमाणित होने की प्रायिकता <span class="frac"><span>1</span><span>3</span></span> है। ऐसे कितने अभ्यर्थी हैं?</h3></div>
+<div class="lang pa" lang="pa"><h3>18 ਸ਼ਾਰਟਲਿਸਟ ਕੀਤੇ ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਉਮੀਦਵਾਰ ਦੇ ਪ੍ਰਮਾਣਿਤ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>3</span></span> ਹੈ। ਅਜਿਹੇ ਕਿੰਨੇ ਉਮੀਦਵਾਰ ਹਨ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b>7</span><span class="opt"><b>B</b>5</span><span class="opt"><b>C</b>6</span><span class="opt"><b>D</b>4</span><span class="opt"><b>E</b>8</span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use P(E) = favourable cases ÷ total cases and rearrange the relation to find the missing count.</p>
+<p><b>Step 1</b> &nbsp; Because the selection is made only from the restricted group, let the required number be x. Then x/18 = <span class="frac"><span>1</span><span>3</span></span>.</p>
+<p><b>Step 2</b> &nbsp; x = 18 × <span class="frac"><span>1</span><span>3</span></span> = 6.</p>
+<p><b>Step 3</b> &nbsp; 6 people satisfy the required condition.</p>
+<p><b>Key point</b> &nbsp; The shortlisted group is the complete sample space here, so its size is the denominator of the probability relation.</p>
+<p><b>Answer</b> &nbsp; The required number is 6.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; P(E) = अनुकूल स्थितियाँ ÷ कुल स्थितियाँ लिखें और अज्ञात संख्या ज्ञात करने के लिए संबंध को पुनर्व्यवस्थित करें। प्रश्न में दिए अभ्यर्थी/अभ्यर्थियों के संदर्भ को ही पूरे हल में बनाए रखें।</p>
+<p><b>चरण 1</b> &nbsp; चयन केवल सीमित समूह में से है। आवश्यक संख्या x मानें; तब x/18 = <span class="frac"><span>1</span><span>3</span></span>।</p>
+<p><b>चरण 2</b> &nbsp; x = 18 × <span class="frac"><span>1</span><span>3</span></span> = 6।</p>
+<p><b>चरण 3</b> &nbsp; 6 लोग आवश्यक शर्त पूरी करते हैं।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; यहाँ शॉर्टलिस्ट समूह ही पूरा कुल समूह है, इसलिए उसकी संख्या प्रायिकता संबंध का हर है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक संख्या 6 है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; P(E) = ਅਨੁਕੂਲ ਪਰਿਣਾਮ ÷ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮ ਲਿਖੋ ਅਤੇ ਅਣਜਾਣ ਗਿਣਤੀ ਕੱਢਣ ਲਈ ਸੰਬੰਧ ਨੂੰ ਦੁਬਾਰਾ ਲਿਖੋ। ਹੱਲ ਵਿੱਚ ਸਵਾਲ ਵਾਲੇ ਉਮੀਦਵਾਰ/ਉਮੀਦਵਾਰਾਂ ਦਾ ਹੀ ਸੰਦਰਭ ਬਣਾਈ ਰੱਖੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਚੋਣ ਕੇਵਲ ਸੀਮਿਤ ਸਮੂਹ ਵਿੱਚੋਂ ਹੈ। ਲੋੜੀਂਦੀ ਗਿਣਤੀ x ਮੰਨੋ; ਤਦ x/18 = <span class="frac"><span>1</span><span>3</span></span>।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; x = 18 × <span class="frac"><span>1</span><span>3</span></span> = 6।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; 6 ਲੋਕ ਲੋੜੀਂਦੀ ਸ਼ਰਤ ਪੂਰੀ ਕਰਦੇ ਹਨ।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਇੱਥੇ ਸ਼ਾਰਟਲਿਸਟ ਸਮੂਹ ਹੀ ਪੂਰਾ ਕੁੱਲ ਸਮੂਹ ਹੈ, ਇਸ ਲਈ ਉਸ ਦੀ ਗਿਣਤੀ ਸੰਭਾਵਨਾ ਸੰਬੰਧ ਦਾ ਹਰ ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਗਿਣਤੀ 6 ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>A shortlist has 72 candidates. The probability that a candidate chosen at random from this list is certified is <span class="frac"><span>2</span><span>9</span></span>. How many shortlisted candidates are certified?</h3></div>
+<div class="lang hi" lang="hi"><h3>चुने गए 72 अभ्यर्थियों में से किसी एक को बिना देखे चुनने पर उसके पास प्रमाणपत्र होने की प्रायिकता <span class="frac"><span>2</span><span>9</span></span> है। इस सूची में कितने अभ्यर्थियों के पास प्रमाणपत्र है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਸੂਚੀ ਵਿੱਚ 72 ਉਮੀਦਵਾਰ ਹਨ। ਇਸ ਵਿੱਚੋਂ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਉਮੀਦਵਾਰ ਕੋਲ ਸਰਟੀਫਿਕੇਟ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>2</span><span>9</span></span> ਹੈ। ਸੂਚੀ ਵਿੱਚ ਕਿੰਨੇ ਉਮੀਦਵਾਰਾਂ ਕੋਲ ਸਰਟੀਫਿਕੇਟ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b>2</span><span class="opt"><b>B</b>56</span><span class="opt"><b>C</b>16</span><span class="opt"><b>D</b>24</span><span class="opt"><b>E</b>8</span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; For every 9 candidates, 2 are certified. Find <span class="frac"><span>2</span><span>9</span></span> of the 72 candidates.</p>
+<p><b>Step 1</b> &nbsp; The fraction <span class="frac"><span>2</span><span>9</span></span> means certified candidates make up 2 of 9 equal parts.</p>
+<p><b>Step 2</b> &nbsp; Candidates in one part = 72 ÷ 9 = 8.</p>
+<p><b>Step 3</b> &nbsp; Certified candidates = 2 × 8 = 16.</p>
+<p><b>Answer</b> &nbsp; The required number is 16.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; हर 9 में से 2 अभ्यर्थियों के पास प्रमाणपत्र है। इसलिए 72 अभ्यर्थियों का <span class="frac"><span>2</span><span>9</span></span> निकालें।</p>
+<p><b>चरण 1</b> &nbsp; <span class="frac"><span>2</span><span>9</span></span> का मतलब है कि 9 बराबर हिस्सों में से 2 हिस्से प्रमाणपत्र वालों के हैं।</p>
+<p><b>चरण 2</b> &nbsp; एक हिस्से में अभ्यर्थी = 72 ÷ 9 = 8।</p>
+<p><b>चरण 3</b> &nbsp; प्रमाणपत्र वाले अभ्यर्थी = 2 × 8 = 16।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक संख्या 16 है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਹਰ 9 ਵਿੱਚੋਂ 2 ਉਮੀਦਵਾਰਾਂ ਕੋਲ ਸਰਟੀਫਿਕੇਟ ਹੈ। ਇਸ ਲਈ 72 ਉਮੀਦਵਾਰਾਂ ਦਾ <span class="frac"><span>2</span><span>9</span></span> ਕੱਢੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; <span class="frac"><span>2</span><span>9</span></span> ਦਾ ਮਤਲਬ ਹੈ ਕਿ 9 ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚੋਂ 2 ਹਿੱਸੇ ਸਰਟੀਫਿਕੇਟ ਵਾਲਿਆਂ ਦੇ ਹਨ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਇੱਕ ਹਿੱਸੇ ਵਿੱਚ ਉਮੀਦਵਾਰ = 72 ÷ 9 = 8।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਸਰਟੀਫਿਕੇਟ ਵਾਲੇ ਉਮੀਦਵਾਰ = 2 × 8 = 16।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਗਿਣਤੀ 16 ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q612"><a href="#top">Back to top ↑</a>QL-612 · Mathematics and English</h2>
+<div class="lang en" lang="en"><p><b>Short version</b> &nbsp; Method — Count only the students who passed Mathematics.</p><p><b>Revised</b> &nbsp; Method — Start with the students who passed Mathematics. Count how many of them also passed English.</p></div>
+<div class="lang hi" lang="hi"><p><b>Short version</b> &nbsp; विधि — सिर्फ़ गणित में पास हुए विद्यार्थी गिनें।</p><p><b>Revised</b> &nbsp; विधि — पहले गणित में पास हुए विद्यार्थी गिनें। फिर देखें कि इनमें से कितने अंग्रेज़ी में भी पास हुए।</p></div>
+<div class="lang pa" lang="pa"><p><b>Short version</b> &nbsp; ਵਿਧੀ — ਸਿਰਫ਼ ਗਣਿਤ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਵਿਦਿਆਰਥੀ ਗਿਣੋ।</p><p><b>Revised</b> &nbsp; ਵਿਧੀ — ਪਹਿਲਾਂ ਗਣਿਤ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਵਿਦਿਆਰਥੀ ਗਿਣੋ। ਫਿਰ ਦੇਖੋ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਏ।</p></div>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>Of the 15 students who passed Mathematics, 13 also passed English. One of these students is selected at random. What is the probability that the selected student also passed English?</h3></div>
+<div class="lang hi" lang="hi"><h3>गणित में उत्तीर्ण 15 विद्यार्थियों में से 13 अंग्रेज़ी में भी उत्तीर्ण हैं। इन 15 विद्यार्थियों में से एक को यादृच्छिक रूप से चुना जाता है। चुने गए विद्यार्थी के अंग्रेज़ी में भी उत्तीर्ण होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਗਣਿਤ ਵਿੱਚ ਪਾਸ 15 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ 13 ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਵੀ ਪਾਸ ਹਨ। ਇਨ੍ਹਾਂ 15 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ ਇੱਕ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਚੁਣੇ ਵਿਦਿਆਰਥੀ ਦੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਵੀ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>13</span><span>16</span></span></span><span class="opt"><b>B</b><span class="frac"><span>14</span><span>15</span></span></span><span class="opt"><b>C</b><span class="frac"><span>2</span><span>15</span></span></span><span class="opt"><b>D</b><span class="frac"><span>13</span><span>15</span></span></span><span class="opt"><b>E</b><span class="frac"><span>4</span><span>5</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; First restrict the sample space to the outcomes allowed by the given condition, then use favourable cases ÷ restricted total.</p>
+<p><b>Step 1</b> &nbsp; The given condition restricts the sample space to the 15 people who satisfy the first condition.</p>
+<p><b>Step 2</b> &nbsp; 13 of these 15 people also satisfy the second condition.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>13</span><span>15</span></span>.</p>
+<p><b>Key point</b> &nbsp; The group named in the condition becomes the new sample space and therefore the new denominator.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>13</span><span>15</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहले दी गई शर्त के अनुसार कुल संभावित परिणामों को सीमित करें। फिर प्रायिकता = अनुकूल स्थितियाँ ÷ सीमित कुल स्थितियाँ लें। प्रश्न में दिए विद्यार्थी/विद्यार्थियों के उसी समूह को आधार मानें।</p>
+<p><b>चरण 1</b> &nbsp; दी गई शर्त के बाद कुल समूह केवल उन 15 लोगों तक सीमित है जो पहली शर्त पूरी करते हैं।</p>
+<p><b>चरण 2</b> &nbsp; इन 15 लोगों में से 13 दूसरी शर्त भी पूरी करते हैं।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>13</span><span>15</span></span> है।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; शर्त में दिया गया समूह ही नया कुल समूह बन जाता है; इसलिए वही नया हर होगा।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>13</span><span>15</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲਾਂ ਦਿੱਤੀ ਸ਼ਰਤ ਅਨੁਸਾਰ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮਾਂ ਨੂੰ ਸੀਮਿਤ ਕਰੋ। ਫਿਰ ਸੰਭਾਵਨਾ = ਅਨੁਕੂਲ ਪਰਿਣਾਮ ÷ ਸੀਮਿਤ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮ ਲਵੋ। ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਵਿਦਿਆਰਥੀ/ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਉਸੇ ਸਮੂਹ ਨੂੰ ਆਧਾਰ ਮੰਨੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਦਿੱਤੀ ਸ਼ਰਤ ਤੋਂ ਬਾਅਦ ਕੁੱਲ ਸਮੂਹ ਕੇਵਲ ਉਹਨਾਂ 15 ਲੋਕਾਂ ਤੱਕ ਸੀਮਿਤ ਹੈ ਜੋ ਪਹਿਲੀ ਸ਼ਰਤ ਪੂਰੀ ਕਰਦੇ ਹਨ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਇਨ੍ਹਾਂ 15 ਲੋਕਾਂ ਵਿੱਚੋਂ 13 ਦੂਜੀ ਸ਼ਰਤ ਵੀ ਪੂਰੀ ਕਰਦੇ ਹਨ।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>13</span><span>15</span></span> ਹੈ।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਸ਼ਰਤ ਵਿੱਚ ਦਿੱਤਾ ਸਮੂਹ ਹੀ ਨਵਾਂ ਕੁੱਲ ਸਮੂਹ ਬਣ ਜਾਂਦਾ ਹੈ; ਇਸ ਲਈ ਉਹੀ ਨਵਾਂ ਹਰ ਹੋਵੇਗਾ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>13</span><span>15</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; HARD &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>Of 23 students, 11 failed Mathematics. Everyone else passed it. Of those who passed, 2 also passed English. One student who passed Mathematics is chosen at random. What is the probability that they also passed English?</h3></div>
+<div class="lang hi" lang="hi"><h3>कुल 23 विद्यार्थियों में से 11 गणित में असफल रहे। बाकी सभी पास हुए। इनमें से 2 अंग्रेज़ी में भी सफल रहे। गणित में पास हुए विद्यार्थियों में से एक को बिना देखे चुनते हैं। उसके अंग्रेज़ी में भी पास होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਕੁੱਲ 23 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ 11 ਗਣਿਤ ਵਿੱਚ ਫੇਲ੍ਹ ਹੋਏ। ਬਾਕੀ ਸਾਰੇ ਪਾਸ ਹੋਏ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ 2 ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਵੀ ਪਾਸ ਹੋਏ। ਗਣਿਤ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ ਇੱਕ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>5</span><span>6</span></span></span><span class="opt"><b>B</b><span class="frac"><span>2</span><span>11</span></span></span><span class="opt"><b>C</b><span class="frac"><span>2</span><span>23</span></span></span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>6</span></span></span><span class="opt"><b>E</b><span class="frac"><span>12</span><span>23</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Start with the students who passed Mathematics. Count how many of them also passed English.</p>
+<p><b>Step 1</b> &nbsp; Subtract the number who failed Mathematics from the total to find how many passed.</p>
+<p><b>Step 2</b> &nbsp; Number of people we can choose from = 23 - 11 = 12.</p>
+<p><b>Step 3</b> &nbsp; Of these 12 students, 2 also passed English.</p>
+<p><b>Step 4</b> &nbsp; Probability = <span class="frac"><span>2</span><span>12</span></span> = <span class="frac"><span>1</span><span>6</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>6</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहले गणित में पास हुए विद्यार्थी गिनें। फिर देखें कि इनमें से कितने अंग्रेज़ी में भी पास हुए।</p>
+<p><b>चरण 1</b> &nbsp; पास होने वालों की गिनती के लिए कुल में से असफल लोगों को घटाएँ।</p>
+<p><b>चरण 2</b> &nbsp; जिनमें से चुन सकते हैं उनकी गिनती = 23 - 11 = 12।</p>
+<p><b>चरण 3</b> &nbsp; इन 12 में से 2 अंग्रेज़ी में भी पास हुए।</p>
+<p><b>चरण 4</b> &nbsp; प्रायिकता = <span class="frac"><span>2</span><span>12</span></span> = <span class="frac"><span>1</span><span>6</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>6</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲਾਂ ਗਣਿਤ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਵਿਦਿਆਰਥੀ ਗਿਣੋ। ਫਿਰ ਦੇਖੋ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਏ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਪਾਸ ਹੋਣ ਵਾਲੇ ਗਿਣਨ ਲਈ ਕੁੱਲ ਵਿੱਚੋਂ ਫੇਲ੍ਹ ਹੋਣ ਵਾਲੇ ਘਟਾਓ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ ਚੁਣ ਸਕਦੇ ਹਾਂ ਉਨ੍ਹਾਂ ਦੀ ਗਿਣਤੀ = 23 - 11 = 12।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਇਨ੍ਹਾਂ 12 ਵਿੱਚੋਂ 2 ਅੰਗਰੇਜ਼ੀ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਏ।</p>
+<p><b>ਕਦਮ 4</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>2</span><span>12</span></span> = <span class="frac"><span>1</span><span>6</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>6</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q613"><a href="#top">Back to top ↑</a>QL-613 · Sections A and B</h2>
+<div class="lang en" lang="en"><p><b>Short version</b> &nbsp; Method — Count only the candidates who passed Section A.</p><p><b>Revised</b> &nbsp; Method — Start with the candidates who passed Section A. Count how many of them also passed Section B.</p></div>
+<div class="lang hi" lang="hi"><p><b>Short version</b> &nbsp; विधि — सिर्फ़ खंड क में पास हुए अभ्यर्थी गिनें।</p><p><b>Revised</b> &nbsp; विधि — पहले खंड क में पास हुए अभ्यर्थी गिनें। फिर देखें कि इनमें से कितने खंड ख में भी पास हुए।</p></div>
+<div class="lang pa" lang="pa"><p><b>Short version</b> &nbsp; ਵਿਧੀ — ਸਿਰਫ਼ ਭਾਗ ਪਹਿਲਾ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਉਮੀਦਵਾਰ ਗਿਣੋ।</p><p><b>Revised</b> &nbsp; ਵਿਧੀ — ਪਹਿਲਾਂ ਭਾਗ ਪਹਿਲਾ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਉਮੀਦਵਾਰ ਗਿਣੋ। ਫਿਰ ਦੇਖੋ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਭਾਗ ਦੂਜਾ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਏ।</p></div>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>15 Candidates cleared the written test, and 10 of them also qualified the interview. One written-test qualifier is chosen at random. Find the probability that the chosen candidate qualified the interview.</h3></div>
+<div class="lang hi" lang="hi"><h3>क्वांटिटेटिव एप्टीट्यूड में उत्तीर्ण 15 अभ्यर्थियों में से 10 रीजनिंग में भी उत्तीर्ण हैं। इन 15 अभ्यर्थियों में से एक को यादृच्छिक रूप से चुना जाता है। चुने गए अभ्यर्थी के रीजनिंग में भी उत्तीर्ण होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਕੁਆਂਟੀਟੇਟਿਵ ਐਪਟੀਟਿਊਡ ਵਿੱਚ ਪਾਸ 15 ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ 10 ਰੀਜ਼ਨਿੰਗ ਵਿੱਚ ਵੀ ਪਾਸ ਹਨ। ਇਨ੍ਹਾਂ 15 ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ ਇੱਕ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਚੁਣੇ ਉਮੀਦਵਾਰ ਦੇ ਰੀਜ਼ਨਿੰਗ ਵਿੱਚ ਵੀ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>B</b><span class="frac"><span>11</span><span>15</span></span></span><span class="opt"><b>C</b>1</span><span class="opt"><b>D</b><span class="frac"><span>2</span><span>3</span></span></span><span class="opt"><b>E</b><span class="frac"><span>1</span><span>3</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; First restrict the sample space to the outcomes allowed by the given condition, then use favourable cases ÷ restricted total.</p>
+<p><b>Step 1</b> &nbsp; The given condition restricts the sample space to the 15 people who satisfy the first condition.</p>
+<p><b>Step 2</b> &nbsp; 10 of these 15 people also satisfy the second condition.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>10</span><span>15</span></span> = <span class="frac"><span>2</span><span>3</span></span>.</p>
+<p><b>Key point</b> &nbsp; The group named in the condition becomes the new sample space and therefore the new denominator.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>2</span><span>3</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहले दी गई शर्त के अनुसार कुल संभावित परिणामों को सीमित करें। फिर प्रायिकता = अनुकूल स्थितियाँ ÷ सीमित कुल स्थितियाँ लें। प्रश्न में दिए अभ्यर्थी/अभ्यर्थियों के संदर्भ को ही पूरे हल में बनाए रखें।</p>
+<p><b>चरण 1</b> &nbsp; दी गई शर्त के बाद कुल समूह केवल उन 15 लोगों तक सीमित है जो पहली शर्त पूरी करते हैं।</p>
+<p><b>चरण 2</b> &nbsp; इन 15 लोगों में से 10 दूसरी शर्त भी पूरी करते हैं।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>10</span><span>15</span></span> = <span class="frac"><span>2</span><span>3</span></span> है।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; शर्त में दिया गया समूह ही नया कुल समूह बन जाता है; इसलिए वही नया हर होगा।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>2</span><span>3</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲਾਂ ਦਿੱਤੀ ਸ਼ਰਤ ਅਨੁਸਾਰ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮਾਂ ਨੂੰ ਸੀਮਿਤ ਕਰੋ। ਫਿਰ ਸੰਭਾਵਨਾ = ਅਨੁਕੂਲ ਪਰਿਣਾਮ ÷ ਸੀਮਿਤ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮ ਲਵੋ। ਹੱਲ ਵਿੱਚ ਸਵਾਲ ਵਾਲੇ ਉਮੀਦਵਾਰ/ਉਮੀਦਵਾਰਾਂ ਦਾ ਹੀ ਸੰਦਰਭ ਬਣਾਈ ਰੱਖੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਦਿੱਤੀ ਸ਼ਰਤ ਤੋਂ ਬਾਅਦ ਕੁੱਲ ਸਮੂਹ ਕੇਵਲ ਉਹਨਾਂ 15 ਲੋਕਾਂ ਤੱਕ ਸੀਮਿਤ ਹੈ ਜੋ ਪਹਿਲੀ ਸ਼ਰਤ ਪੂਰੀ ਕਰਦੇ ਹਨ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਇਨ੍ਹਾਂ 15 ਲੋਕਾਂ ਵਿੱਚੋਂ 10 ਦੂਜੀ ਸ਼ਰਤ ਵੀ ਪੂਰੀ ਕਰਦੇ ਹਨ।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>10</span><span>15</span></span> = <span class="frac"><span>2</span><span>3</span></span> ਹੈ।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਸ਼ਰਤ ਵਿੱਚ ਦਿੱਤਾ ਸਮੂਹ ਹੀ ਨਵਾਂ ਕੁੱਲ ਸਮੂਹ ਬਣ ਜਾਂਦਾ ਹੈ; ਇਸ ਲਈ ਉਹੀ ਨਵਾਂ ਹਰ ਹੋਵੇਗਾ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>2</span><span>3</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>23 Candidates passed Section A and 19 of them passed Section B as well. One candidate who passed Section A is chosen at random. What is the probability that they also passed Section B?</h3></div>
+<div class="lang hi" lang="hi"><h3>खंड क में पास होने वालों की संख्या 23 है। इनमें से 19 खंड ख में भी पास हुए। खंड क में पास हुए अभ्यर्थियों में से एक को बिना देखे चुनते हैं। उसके खंड ख में भी पास होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਭਾਗ ਪਹਿਲਾ ਵਿੱਚੋਂ ਪਾਸ ਹੋਣ ਵਾਲਿਆਂ ਦੀ ਗਿਣਤੀ 23 ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ 19 ਭਾਗ ਦੂਜਾ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਏ। ਭਾਗ ਪਹਿਲਾ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ ਇੱਕ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਭਾਗ ਦੂਜਾ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>18</span><span>23</span></span></span><span class="opt"><b>B</b><span class="frac"><span>19</span><span>24</span></span></span><span class="opt"><b>C</b><span class="frac"><span>20</span><span>23</span></span></span><span class="opt"><b>D</b><span class="frac"><span>19</span><span>23</span></span></span><span class="opt"><b>E</b><span class="frac"><span>4</span><span>23</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Start with the candidates who passed Section A. Count how many of them also passed Section B.</p>
+<p><b>Step 1</b> &nbsp; Number of people we can choose from = 23.</p>
+<p><b>Step 2</b> &nbsp; Of these 23 candidates, 19 also passed Section B.</p>
+<p><b>Step 3</b> &nbsp; Probability = <span class="frac"><span>19</span><span>23</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>19</span><span>23</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहले खंड क में पास हुए अभ्यर्थी गिनें। फिर देखें कि इनमें से कितने खंड ख में भी पास हुए।</p>
+<p><b>चरण 1</b> &nbsp; जिनमें से चुन सकते हैं उनकी गिनती = 23।</p>
+<p><b>चरण 2</b> &nbsp; इन 23 में से 19 खंड ख में भी पास हुए।</p>
+<p><b>चरण 3</b> &nbsp; प्रायिकता = <span class="frac"><span>19</span><span>23</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>19</span><span>23</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲਾਂ ਭਾਗ ਪਹਿਲਾ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਉਮੀਦਵਾਰ ਗਿਣੋ। ਫਿਰ ਦੇਖੋ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਭਾਗ ਦੂਜਾ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਏ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ ਚੁਣ ਸਕਦੇ ਹਾਂ ਉਨ੍ਹਾਂ ਦੀ ਗਿਣਤੀ = 23।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਇਨ੍ਹਾਂ 23 ਵਿੱਚੋਂ 19 ਭਾਗ ਦੂਜਾ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਏ।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>19</span><span>23</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>19</span><span>23</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q614"><a href="#top">Back to top ↑</a>QL-614 · Colour of a face card</h2>
+<div class="lang en" lang="en"><p><b>Short version</b> &nbsp; Method — Count only jacks, queens and kings.</p><p><b>Revised</b> &nbsp; Method — The card is a face card. So count only the jacks, queens and kings in the deck.</p></div>
+<div class="lang hi" lang="hi"><p><b>Short version</b> &nbsp; विधि — सिर्फ़ गुलाम, बेगम और बादशाह गिनें।</p><p><b>Revised</b> &nbsp; विधि — चुना गया पत्ता चित्र वाला है। इसलिए गड्डी में सिर्फ़ गुलाम, बेगम और बादशाह गिनें।</p></div>
+<div class="lang pa" lang="pa"><p><b>Short version</b> &nbsp; ਵਿਧੀ — ਸਿਰਫ਼ ਗੁਲਾਮ, ਬੇਗਮ ਤੇ ਬਾਦਸ਼ਾਹ ਗਿਣੋ।</p><p><b>Revised</b> &nbsp; ਵਿਧੀ — ਚੁਣਿਆ ਗਿਆ ਪੱਤਾ ਤਸਵੀਰ ਵਾਲਾ ਹੈ। ਇਸ ਲਈ ਗੁੱਟੀ ਵਿੱਚ ਸਿਰਫ਼ ਗੁਲਾਮ, ਬੇਗਮਾਂ ਤੇ ਬਾਦਸ਼ਾਹ ਗਿਣੋ।</p></div>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>Given that a card chosen from a standard deck is a face card, what is the probability that it is a king?</h3></div>
+<div class="lang hi" lang="hi"><h3>मानक गड्डी में से एक पत्ता चुना गया और वह फेस कार्ड निकला। उस पत्ते के बादशाह होने की प्रायिकता ज्ञात कीजिए।</h3></div>
+<div class="lang pa" lang="pa"><h3>ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਕੱਢਿਆ ਗਿਆ ਅਤੇ ਉਹ ਤਸਵੀਰ ਵਾਲਾ ਪੱਤਾ ਨਿਕਲਿਆ। ਉਸ ਪੱਤੇ ਦੇ ਬਾਦਸ਼ਾਹ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੱਢੋ।</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>4</span></span></span><span class="opt"><b>B</b><span class="frac"><span>2</span><span>3</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>3</span></span></span><span class="opt"><b>D</b>0</span><span class="opt"><b>E</b><span class="frac"><span>5</span><span>52</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use only the cards allowed by the given condition as the sample space; cards outside that restricted set are no longer possible.</p>
+<p><b>Step 1</b> &nbsp; Knowing that the card is a face card reduces the sample space to the 12 jacks, queens and kings.</p>
+<p><b>Step 2</b> &nbsp; Exactly 4 of these 12 face cards are kings.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>4</span><span>12</span></span> = <span class="frac"><span>1</span><span>3</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>3</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; दी गई शर्त से अनुमत पत्तों को ही नया कुल समूह मानें; उस सीमित समूह से बाहर के पत्ते अब संभव नहीं हैं।</p>
+<p><b>चरण 1</b> &nbsp; पत्ता फेस कार्ड दिया गया है, इसलिए अब कुल संभावित पत्ते केवल 12 गुलाम, बेगम और बादशाह हैं।</p>
+<p><b>चरण 2</b> &nbsp; इन 12 फेस कार्डों में ठीक 4 बादशाह हैं।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>4</span><span>12</span></span> = <span class="frac"><span>1</span><span>3</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>3</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਸਾਨੂੰ ਪਤਾ ਹੈ ਕਿ ਕੱਢਿਆ ਪੱਤਾ ਤਸਵੀਰ ਵਾਲਾ ਹੈ। ਇਸ ਲਈ ਸਿਰਫ਼ ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਰ ਕਿਸਮ ਦੇ ਪੱਤਿਆਂ ਵਿੱਚ ਗੁਲਾਮ, ਬੇਗਮ ਅਤੇ ਬਾਦਸ਼ਾਹ ਹੁੰਦੇ ਹਨ। ਇਸ ਤਰ੍ਹਾਂ ਕੁੱਲ 12 ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ ਹਨ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਇਨ੍ਹਾਂ 12 ਤਸਵੀਰ ਵਾਲੇ ਪੱਤਿਆਂ ਵਿੱਚ ਠੀਕ 4 ਬਾਦਸ਼ਾਹ ਹਨ।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>4</span><span>12</span></span> = <span class="frac"><span>1</span><span>3</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>3</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>Only the face cards from a standard deck are shuffled. What is the probability that the top card is red?</h3></div>
+<div class="lang hi" lang="hi"><h3>ताश की गड्डी के चित्र वाले पत्तों में से बिना देखे एक पत्ता चुना जाता है। क्या प्रायिकता है कि वह लाल हो?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਦੇ ਤਸਵੀਰ ਵਾਲੇ ਪੱਤਿਆਂ ਵਿੱਚੋਂ ਬਿਨਾਂ ਦੇਖੇ ਇੱਕ ਪੱਤਾ ਚੁਣਦੇ ਹਾਂ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਲਾਲ ਹੋਵੇ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>7</span><span>12</span></span></span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>4</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>3</span></span></span><span class="opt"><b>E</b><span class="frac"><span>3</span><span>26</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The card is a face card. So count only the jacks, queens and kings in the deck.</p>
+<p><b>Step 1</b> &nbsp; Each suit has a jack, a queen and a king. That gives 12 face cards in all.</p>
+<p><b>Step 2</b> &nbsp; The red suits are hearts and diamonds. Together they have 3 + 3 = 6 face cards.</p>
+<p><b>Step 3</b> &nbsp; Probability = <span class="frac"><span>6</span><span>12</span></span> = <span class="frac"><span>1</span><span>2</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>2</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; चुना गया पत्ता चित्र वाला है। इसलिए गड्डी में सिर्फ़ गुलाम, बेगम और बादशाह गिनें।</p>
+<p><b>चरण 1</b> &nbsp; हर निशान का एक गुलाम, एक बेगम और एक बादशाह है। इस तरह कुल 12 चित्र वाले पत्ते हैं।</p>
+<p><b>चरण 2</b> &nbsp; हार्ट और डायमंड में चित्र वाले पत्ते = 3 + 3 = 6।</p>
+<p><b>चरण 3</b> &nbsp; प्रायिकता = <span class="frac"><span>6</span><span>12</span></span> = <span class="frac"><span>1</span><span>2</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>2</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਚੁਣਿਆ ਗਿਆ ਪੱਤਾ ਤਸਵੀਰ ਵਾਲਾ ਹੈ। ਇਸ ਲਈ ਗੁੱਟੀ ਵਿੱਚ ਸਿਰਫ਼ ਗੁਲਾਮ, ਬੇਗਮਾਂ ਤੇ ਬਾਦਸ਼ਾਹ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਰ ਕਿਸਮ ਦੇ ਪੱਤਿਆਂ ਵਿੱਚ ਗੁਲਾਮ, ਬੇਗਮ ਅਤੇ ਬਾਦਸ਼ਾਹ ਹੁੰਦੇ ਹਨ। ਇਸ ਤਰ੍ਹਾਂ ਕੁੱਲ 12 ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ ਹਨ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਪਾਨ ਅਤੇ ਇੱਟ ਦੇ ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ = 3 + 3 = 6।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>6</span><span>12</span></span> = <span class="frac"><span>1</span><span>2</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>2</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q615"><a href="#top">Back to top ↑</a>QL-615 · Even ticket numbers divisible by 3</h2>
+<div class="lang en" lang="en"><p><b>Short version</b> &nbsp; Method — Count only the even numbers from 1 to 42.</p><p><b>Revised</b> &nbsp; Method — First count the even numbers from 1 to 42. Then check which of them are divisible by 3.</p></div>
+<div class="lang hi" lang="hi"><p><b>Short version</b> &nbsp; विधि — 1 से 42 तक सिर्फ़ सम संख्याएँ गिनें।</p><p><b>Revised</b> &nbsp; विधि — पहले 1 से 42 तक की सम संख्याएँ गिनें। फिर देखें कि इनमें से कौन सी संख्याएँ 3 से पूरी तरह कटती हैं।</p></div>
+<div class="lang pa" lang="pa"><p><b>Short version</b> &nbsp; ਵਿਧੀ — 1 ਤੋਂ 42 ਤੱਕ ਸਿਰਫ਼ ਜਿਸਤ ਸੰਖਿਆਵਾਂ ਗਿਣੋ।</p><p><b>Revised</b> &nbsp; ਵਿਧੀ — ਪਹਿਲਾਂ 1 ਤੋਂ 42 ਤੱਕ ਦੀਆਂ ਜਿਸਤ ਸੰਖਿਆਵਾਂ ਗਿਣੋ। ਫਿਰ ਦੇਖੋ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੀਆਂ ਸੰਖਿਆਵਾਂ ਨੂੰ 3 ਨਾਲ ਪੂਰਾ ਭਾਗ ਲੱਗਦਾ ਹੈ।</p></div>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>A number selected uniformly from 1 to 36 is known to lie among the multiples of 2. Given this information, find the probability that it is divisible by 4 as well.</h3></div>
+<div class="lang hi" lang="hi"><h3>1 से 36 तक चुना गया एक पूर्णांक 2 से विभाज्य है। उसके 4 से भी विभाज्य होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>1 ਤੋਂ 36 ਤੱਕ ਚੁਣਿਆ ਗਿਆ ਇੱਕ ਪੂਰਨ ਅੰਕ 2 ਨਾਲ ਭਾਗਯੋਗ ਹੈ। ਉਸ ਦੇ 4 ਨਾਲ ਵੀ ਭਾਗਯੋਗ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>3</span></span></span><span class="opt"><b>B</b>0</span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>4</span></span></span><span class="opt"><b>E</b>1</span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; First restrict the sample space to the outcomes allowed by the given condition, then use favourable cases ÷ restricted total.</p>
+<p><b>Step 1</b> &nbsp; The restricted numbers are 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36.</p>
+<p><b>Step 2</b> &nbsp; Among them, 4, 8, 12, 16, 20, 24, 28, 32, 36 are divisible by 4. So the probability is <span class="frac"><span>9</span><span>18</span></span> = <span class="frac"><span>1</span><span>2</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>2</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहले दी गई शर्त के अनुसार कुल संभावित परिणामों को सीमित करें। फिर प्रायिकता = अनुकूल स्थितियाँ ÷ सीमित कुल स्थितियाँ लें।</p>
+<p><b>चरण 1</b> &nbsp; सीमित संख्याएँ हैं 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36।</p>
+<p><b>चरण 2</b> &nbsp; इनमें से 4, 8, 12, 16, 20, 24, 28, 32, 36 संख्याएँ 4 से विभाज्य हैं। इसलिए प्रायिकता <span class="frac"><span>9</span><span>18</span></span> = <span class="frac"><span>1</span><span>2</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>2</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲਾਂ ਦਿੱਤੀ ਸ਼ਰਤ ਅਨੁਸਾਰ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮਾਂ ਨੂੰ ਸੀਮਿਤ ਕਰੋ। ਫਿਰ ਸੰਭਾਵਨਾ = ਅਨੁਕੂਲ ਪਰਿਣਾਮ ÷ ਸੀਮਿਤ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮ ਲਵੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਸੀਮਿਤ ਸੰਖਿਆਵਾਂ ਹਨ 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ 4, 8, 12, 16, 20, 24, 28, 32, 36 ਸੰਖਿਆਵਾਂ 4 ਨਾਲ ਭਾਗਯੋਗ ਹਨ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ <span class="frac"><span>9</span><span>18</span></span> = <span class="frac"><span>1</span><span>2</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>2</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; HARD &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>A box holds tickets numbered 1 to 42. An even-numbered ticket is drawn at random. What is the probability that its number is divisible by 3?</h3></div>
+<div class="lang hi" lang="hi"><h3>एक डिब्बे में 1 से 42 तक के नंबर वाले टिकट हैं। सम नंबर वाले टिकटों में से एक बिना देखे चुना जाता है। उसके नंबर के 3 से विभाज्य होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਡੱਬੇ ਵਿੱਚ 1 ਤੋਂ 42 ਤੱਕ ਨੰਬਰਾਂ ਵਾਲੀਆਂ ਟਿਕਟਾਂ ਹਨ। ਜਿਸਤ ਨੰਬਰ ਵਾਲੀਆਂ ਟਿਕਟਾਂ ਵਿੱਚੋਂ ਇੱਕ ਬਿਨਾਂ ਦੇਖੇ ਚੁਣੀ ਜਾਂਦੀ ਹੈ। ਉਸ ਦਾ ਨੰਬਰ 3 ਨਾਲ ਭਾਗਯੋਗ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>2</span><span>7</span></span></span><span class="opt"><b>B</b><span class="frac"><span>8</span><span>21</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>3</span></span></span><span class="opt"><b>D</b><span class="frac"><span>2</span><span>3</span></span></span><span class="opt"><b>E</b><span class="frac"><span>1</span><span>6</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; First count the even numbers from 1 to 42. Then check which of them are divisible by 3.</p>
+<p><b>Step 1</b> &nbsp; Every second number is even. The last even number is 42. Total choices = 42 ÷ 2 = 21.</p>
+<p><b>Step 2</b> &nbsp; The first positive multiple of 3 is odd. Take every second multiple, starting with 6.</p>
+<p><b>Step 3</b> &nbsp; The even multiples of 3 are 6, 12, 18, 24, 30, 36, 42.</p>
+<p><b>Step 4</b> &nbsp; Count of these numbers = 7.</p>
+<p><b>Step 5</b> &nbsp; Probability = <span class="frac"><span>7</span><span>21</span></span> = <span class="frac"><span>1</span><span>3</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>3</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहले 1 से 42 तक की सम संख्याएँ गिनें। फिर देखें कि इनमें से कौन सी संख्याएँ 3 से पूरी तरह कटती हैं।</p>
+<p><b>चरण 1</b> &nbsp; हर दूसरी संख्या सम है। आखिरी सम संख्या 42 है। कुल विकल्प = 42 ÷ 2 = 21।</p>
+<p><b>चरण 2</b> &nbsp; 3 का पहला गुणज विषम है। 6 से शुरू करके हर दूसरा गुणज लें।</p>
+<p><b>चरण 3</b> &nbsp; 3 के सम गुणज हैं 6, 12, 18, 24, 30, 36, 42।</p>
+<p><b>चरण 4</b> &nbsp; ऐसी संख्याओं की गिनती = 7।</p>
+<p><b>चरण 5</b> &nbsp; प्रायिकता = <span class="frac"><span>7</span><span>21</span></span> = <span class="frac"><span>1</span><span>3</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>3</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲਾਂ 1 ਤੋਂ 42 ਤੱਕ ਦੀਆਂ ਜਿਸਤ ਸੰਖਿਆਵਾਂ ਗਿਣੋ। ਫਿਰ ਦੇਖੋ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੀਆਂ ਸੰਖਿਆਵਾਂ ਨੂੰ 3 ਨਾਲ ਪੂਰਾ ਭਾਗ ਲੱਗਦਾ ਹੈ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਰ ਦੂਜੀ ਸੰਖਿਆ ਜਿਸਤ ਹੈ। ਆਖ਼ਰੀ ਜਿਸਤ ਸੰਖਿਆ 42 ਹੈ। ਕੁੱਲ ਚੋਣਾਂ = 42 ÷ 2 = 21।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; 3 ਦਾ ਪਹਿਲਾ ਗੁਣਜ ਟਾਂਕ ਹੈ। 6 ਤੋਂ ਸ਼ੁਰੂ ਕਰਕੇ ਹਰ ਦੂਜਾ ਗੁਣਜ ਲਓ।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; 3 ਦੇ ਜਿਸਤ ਗੁਣਜ ਹਨ 6, 12, 18, 24, 30, 36, 42।</p>
+<p><b>ਕਦਮ 4</b> &nbsp; ਅਜਿਹੀਆਂ ਸੰਖਿਆਵਾਂ ਦੀ ਗਿਣਤੀ = 7।</p>
+<p><b>ਕਦਮ 5</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>7</span><span>21</span></span> = <span class="frac"><span>1</span><span>3</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>3</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q616"><a href="#top">Back to top ↑</a>QL-616 · Second draw without replacement</h2>
+<div class="lang en" lang="en"><p><b>Short version</b> &nbsp; Method — Count the balls left after removing one red ball.</p><p><b>Revised</b> &nbsp; Method — The first red ball is not put back. Count the remaining red balls and the total balls left in the bag.</p></div>
+<div class="lang hi" lang="hi"><p><b>Short version</b> &nbsp; विधि — एक लाल गेंद निकालने के बाद बची गेंदें गिनें।</p><p><b>Revised</b> &nbsp; विधि — पहली लाल गेंद वापस नहीं रखी गई। अब गिनें कि थैले में कितनी लाल गेंदें और कुल कितनी गेंदें बची हैं।</p></div>
+<div class="lang pa" lang="pa"><p><b>Short version</b> &nbsp; ਵਿਧੀ — ਇੱਕ ਲਾਲ ਗੇਂਦ ਕੱਢਣ ਤੋਂ ਬਾਅਦ ਬਚੀਆਂ ਗੇਂਦਾਂ ਗਿਣੋ।</p><p><b>Revised</b> &nbsp; ਵਿਧੀ — ਪਹਿਲੀ ਲਾਲ ਗੇਂਦ ਵਾਪਸ ਨਹੀਂ ਰੱਖੀ ਗਈ। ਹੁਣ ਗਿਣੋ ਕਿ ਥੈਲੇ ਵਿੱਚ ਕਿੰਨੀਆਂ ਲਾਲ ਗੇਂਦਾਂ ਤੇ ਕੁੱਲ ਕਿੰਨੀਆਂ ਗੇਂਦਾਂ ਬਚੀਆਂ ਹਨ।</p></div>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>From a bag containing 9 red and 4 blue balls, two balls are drawn successively without replacement. If the first draw is known to be red, find the probability that the second draw is red.</h3></div>
+<div class="lang hi" lang="hi"><h3>एक बैग में 9 लाल और 4 नीली गेंदें हैं। दो गेंदें बिना वापस रखे निकाली जाती हैं। यदि पहली गेंद लाल है, तो दूसरी गेंद के भी लाल होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਬੈਗ ਵਿੱਚ 9 ਲਾਲ ਅਤੇ 4 ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਦੋ ਗੇਂਦਾਂ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਕੱਢੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਜੇ ਪਹਿਲੀ ਗੇਂਦ ਲਾਲ ਹੈ, ਤਾਂ ਦੂਜੀ ਗੇਂਦ ਦੇ ਵੀ ਲਾਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>B</b>1</span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>3</span></span></span><span class="opt"><b>D</b><span class="frac"><span>2</span><span>3</span></span></span><span class="opt"><b>E</b><span class="frac"><span>3</span><span>4</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; First restrict the sample space to the outcomes allowed by the given condition, then use favourable cases ÷ restricted total.</p>
+<p><b>Step 1</b> &nbsp; The condition tells us that the first selected ball was red and was not replaced.</p>
+<p><b>Step 2</b> &nbsp; 8 red balls remain among 12 balls for the second selection.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>8</span><span>12</span></span> = <span class="frac"><span>2</span><span>3</span></span>.</p>
+<p><b>Key point</b> &nbsp; After the known first draw, the second draw is made only from the remaining objects, so both remaining counts must be used.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>2</span><span>3</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहले दी गई शर्त के अनुसार कुल संभावित परिणामों को सीमित करें। फिर प्रायिकता = अनुकूल स्थितियाँ ÷ सीमित कुल स्थितियाँ लें।</p>
+<p><b>चरण 1</b> &nbsp; शर्त से ज्ञात है कि पहली चुनी गई गेंद लाल थी और उसे वापस नहीं रखा गया।</p>
+<p><b>चरण 2</b> &nbsp; दूसरे चयन के लिए कुल 12 गेंदों में 8 लाल गेंदें बची हैं।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>8</span><span>12</span></span> = <span class="frac"><span>2</span><span>3</span></span> है।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; पहले चयन की जानकारी मिलने के बाद दूसरा चयन केवल बची वस्तुओं में से होता है; इसलिए दोनों बची संख्याओं का उपयोग करें।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>2</span><span>3</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲਾਂ ਦਿੱਤੀ ਸ਼ਰਤ ਅਨੁਸਾਰ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮਾਂ ਨੂੰ ਸੀਮਿਤ ਕਰੋ। ਫਿਰ ਸੰਭਾਵਨਾ = ਅਨੁਕੂਲ ਪਰਿਣਾਮ ÷ ਸੀਮਿਤ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮ ਲਵੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਸ਼ਰਤ ਤੋਂ ਪਤਾ ਹੈ ਕਿ ਪਹਿਲੀ ਕੱਢੀ ਗੇਂਦ ਲਾਲ ਸੀ ਅਤੇ ਉਸ ਨੂੰ ਵਾਪਸ ਨਹੀਂ ਰੱਖਿਆ ਗਿਆ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਦੂਜੀ ਚੋਣ ਲਈ ਕੁੱਲ 12 ਗੇਂਦਾਂ ਵਿੱਚ 8 ਲਾਲ ਗੇਂਦਾਂ ਬਚੀਆਂ ਹਨ।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>8</span><span>12</span></span> = <span class="frac"><span>2</span><span>3</span></span> ਹੈ।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਪਹਿਲੀ ਚੋਣ ਦੀ ਜਾਣਕਾਰੀ ਮਿਲਣ ਤੋਂ ਬਾਅਦ ਦੂਜੀ ਚੋਣ ਕੇਵਲ ਬਚੀਆਂ ਵਸਤੂਆਂ ਵਿੱਚੋਂ ਹੁੰਦੀ ਹੈ; ਇਸ ਲਈ ਦੋਵੇਂ ਬਚੀਆਂ ਗਿਣਤੀਆਂ ਵਰਤੋ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>2</span><span>3</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>A bag contains 10 red and 4 blue balls. After a red ball is removed, a second ball is drawn at random. What is the probability that it is red?</h3></div>
+<div class="lang hi" lang="hi"><h3>एक थैले में 10 लाल और 4 नीली गेंदें हैं। पहली गेंद लाल निकली। उसे वापस रखे बिना दूसरी गेंद चुनते हैं। दूसरी गेंद के लाल होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਥੈਲੇ ਵਿੱਚ 10 ਲਾਲ ਤੇ 4 ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਪਹਿਲੀ ਗੇਂਦ ਲਾਲ ਨਿਕਲੀ। ਉਸ ਨੂੰ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਦੂਜੀ ਗੇਂਦ ਚੁਣਦੇ ਹਾਂ। ਦੂਜੀ ਗੇਂਦ ਦੇ ਲਾਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>10</span><span>13</span></span></span><span class="opt"><b>B</b><span class="frac"><span>9</span><span>14</span></span></span><span class="opt"><b>C</b><span class="frac"><span>5</span><span>7</span></span></span><span class="opt"><b>D</b><span class="frac"><span>9</span><span>13</span></span></span><span class="opt"><b>E</b><span class="frac"><span>4</span><span>13</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The first red ball is not put back. Count the remaining red balls and the total balls left in the bag.</p>
+<p><b>Step 1</b> &nbsp; Red balls left = 10 - 1 = 9.</p>
+<p><b>Step 2</b> &nbsp; All 4 blue balls are still there. Total balls left = 9 + 4 = 13.</p>
+<p><b>Step 3</b> &nbsp; Probability = <span class="frac"><span>9</span><span>13</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>9</span><span>13</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहली लाल गेंद वापस नहीं रखी गई। अब गिनें कि थैले में कितनी लाल गेंदें और कुल कितनी गेंदें बची हैं।</p>
+<p><b>चरण 1</b> &nbsp; बची लाल गेंदें = 10 - 1 = 9।</p>
+<p><b>चरण 2</b> &nbsp; सभी 4 नीली गेंदें अभी भी हैं। कुल बची गेंदें = 9 + 4 = 13।</p>
+<p><b>चरण 3</b> &nbsp; प्रायिकता = <span class="frac"><span>9</span><span>13</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>9</span><span>13</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲੀ ਲਾਲ ਗੇਂਦ ਵਾਪਸ ਨਹੀਂ ਰੱਖੀ ਗਈ। ਹੁਣ ਗਿਣੋ ਕਿ ਥੈਲੇ ਵਿੱਚ ਕਿੰਨੀਆਂ ਲਾਲ ਗੇਂਦਾਂ ਤੇ ਕੁੱਲ ਕਿੰਨੀਆਂ ਗੇਂਦਾਂ ਬਚੀਆਂ ਹਨ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਬਾਕੀ ਲਾਲ ਗੇਂਦਾਂ = 10 - 1 = 9।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਸਾਰੀਆਂ 4 ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਅਜੇ ਵੀ ਹਨ। ਕੁੱਲ ਬਚੀਆਂ ਗੇਂਦਾਂ = 9 + 4 = 13।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>9</span><span>13</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>9</span><span>13</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q617"><a href="#top">Back to top ↑</a>QL-617 · Certified candidates</h2>
+<div class="lang en" lang="en"><p><b>Short version</b> &nbsp; Method — Split the 44 candidates into 4 equal groups.</p><p><b>Revised</b> &nbsp; Method — For every 4 candidates, 1 is certified. Find <span class="frac"><span>1</span><span>4</span></span> of the 44 candidates.</p></div>
+<div class="lang hi" lang="hi"><p><b>Short version</b> &nbsp; विधि — 44 अभ्यर्थियों को 4 बराबर समूहों में बाँटें।</p><p><b>Revised</b> &nbsp; विधि — हर 4 में से 1 अभ्यर्थी के पास प्रमाणपत्र है। इसलिए 44 अभ्यर्थियों का <span class="frac"><span>1</span><span>4</span></span> निकालें।</p></div>
+<div class="lang pa" lang="pa"><p><b>Short version</b> &nbsp; ਵਿਧੀ — 44 ਉਮੀਦਵਾਰਾਂ ਨੂੰ 4 ਬਰਾਬਰ ਸਮੂਹਾਂ ਵਿੱਚ ਵੰਡੋ।</p><p><b>Revised</b> &nbsp; ਵਿਧੀ — ਹਰ 4 ਵਿੱਚੋਂ 1 ਉਮੀਦਵਾਰ ਕੋਲ ਸਰਟੀਫਿਕੇਟ ਹੈ। ਇਸ ਲਈ 44 ਉਮੀਦਵਾਰਾਂ ਦਾ <span class="frac"><span>1</span><span>4</span></span> ਕੱਢੋ।</p></div>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>Among 30 shortlisted candidates, the probability that a randomly selected candidate is certified is <span class="frac"><span>1</span><span>6</span></span>. How many candidates are certified?</h3></div>
+<div class="lang hi" lang="hi"><h3>30 शॉर्टलिस्ट किए गए अभ्यर्थियों में से यादृच्छिक रूप से चुने गए अभ्यर्थी के प्रमाणित होने की प्रायिकता <span class="frac"><span>1</span><span>6</span></span> है। ऐसे कितने अभ्यर्थी हैं?</h3></div>
+<div class="lang pa" lang="pa"><h3>30 ਸ਼ਾਰਟਲਿਸਟ ਕੀਤੇ ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਉਮੀਦਵਾਰ ਦੇ ਪ੍ਰਮਾਣਿਤ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>6</span></span> ਹੈ। ਅਜਿਹੇ ਕਿੰਨੇ ਉਮੀਦਵਾਰ ਹਨ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b>4</span><span class="opt"><b>B</b>3</span><span class="opt"><b>C</b>5</span><span class="opt"><b>D</b>6</span><span class="opt"><b>E</b>7</span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use P(E) = favourable cases ÷ total cases and rearrange the relation to find the missing count.</p>
+<p><b>Step 1</b> &nbsp; Because the selection is made only from the restricted group, let the required number be x. Then x/30 = <span class="frac"><span>1</span><span>6</span></span>.</p>
+<p><b>Step 2</b> &nbsp; x = 30 × <span class="frac"><span>1</span><span>6</span></span> = 5.</p>
+<p><b>Step 3</b> &nbsp; 5 people satisfy the required condition.</p>
+<p><b>Key point</b> &nbsp; The shortlisted group is the complete sample space here, so its size is the denominator of the probability relation.</p>
+<p><b>Answer</b> &nbsp; The required number is 5.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; P(E) = अनुकूल स्थितियाँ ÷ कुल स्थितियाँ लिखें और अज्ञात संख्या ज्ञात करने के लिए संबंध को पुनर्व्यवस्थित करें। प्रश्न में दिए अभ्यर्थी/अभ्यर्थियों के संदर्भ को ही पूरे हल में बनाए रखें।</p>
+<p><b>चरण 1</b> &nbsp; चयन केवल सीमित समूह में से है। आवश्यक संख्या x मानें; तब x/30 = <span class="frac"><span>1</span><span>6</span></span>।</p>
+<p><b>चरण 2</b> &nbsp; x = 30 × <span class="frac"><span>1</span><span>6</span></span> = 5।</p>
+<p><b>चरण 3</b> &nbsp; 5 लोग आवश्यक शर्त पूरी करते हैं।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; यहाँ शॉर्टलिस्ट समूह ही पूरा कुल समूह है, इसलिए उसकी संख्या प्रायिकता संबंध का हर है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक संख्या 5 है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; P(E) = ਅਨੁਕੂਲ ਪਰਿਣਾਮ ÷ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮ ਲਿਖੋ ਅਤੇ ਅਣਜਾਣ ਗਿਣਤੀ ਕੱਢਣ ਲਈ ਸੰਬੰਧ ਨੂੰ ਦੁਬਾਰਾ ਲਿਖੋ। ਹੱਲ ਵਿੱਚ ਸਵਾਲ ਵਾਲੇ ਉਮੀਦਵਾਰ/ਉਮੀਦਵਾਰਾਂ ਦਾ ਹੀ ਸੰਦਰਭ ਬਣਾਈ ਰੱਖੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਚੋਣ ਕੇਵਲ ਸੀਮਿਤ ਸਮੂਹ ਵਿੱਚੋਂ ਹੈ। ਲੋੜੀਂਦੀ ਗਿਣਤੀ x ਮੰਨੋ; ਤਦ x/30 = <span class="frac"><span>1</span><span>6</span></span>।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; x = 30 × <span class="frac"><span>1</span><span>6</span></span> = 5।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; 5 ਲੋਕ ਲੋੜੀਂਦੀ ਸ਼ਰਤ ਪੂਰੀ ਕਰਦੇ ਹਨ।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਇੱਥੇ ਸ਼ਾਰਟਲਿਸਟ ਸਮੂਹ ਹੀ ਪੂਰਾ ਕੁੱਲ ਸਮੂਹ ਹੈ, ਇਸ ਲਈ ਉਸ ਦੀ ਗਿਣਤੀ ਸੰਭਾਵਨਾ ਸੰਬੰਧ ਦਾ ਹਰ ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਗਿਣਤੀ 5 ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>A shortlist has 44 candidates. The probability that a candidate chosen at random from this list is certified is <span class="frac"><span>1</span><span>4</span></span>. How many shortlisted candidates are certified?</h3></div>
+<div class="lang hi" lang="hi"><h3>चुने गए 44 अभ्यर्थियों में से किसी एक को बिना देखे चुनने पर उसके पास प्रमाणपत्र होने की प्रायिकता <span class="frac"><span>1</span><span>4</span></span> है। इस सूची में कितने अभ्यर्थियों के पास प्रमाणपत्र है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਸੂਚੀ ਵਿੱਚ 44 ਉਮੀਦਵਾਰ ਹਨ। ਇਸ ਵਿੱਚੋਂ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਉਮੀਦਵਾਰ ਕੋਲ ਸਰਟੀਫਿਕੇਟ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>4</span></span> ਹੈ। ਸੂਚੀ ਵਿੱਚ ਕਿੰਨੇ ਉਮੀਦਵਾਰਾਂ ਕੋਲ ਸਰਟੀਫਿਕੇਟ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b>33</span><span class="opt"><b>B</b>12</span><span class="opt"><b>C</b>11</span><span class="opt"><b>D</b>1</span><span class="opt"><b>E</b>22</span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; For every 4 candidates, 1 is certified. Find <span class="frac"><span>1</span><span>4</span></span> of the 44 candidates.</p>
+<p><b>Step 1</b> &nbsp; The fraction <span class="frac"><span>1</span><span>4</span></span> means certified candidates make up 1 of 4 equal parts.</p>
+<p><b>Step 2</b> &nbsp; Candidates in one part = 44 ÷ 4 = 11.</p>
+<p><b>Step 3</b> &nbsp; Certified candidates = 1 × 11 = 11.</p>
+<p><b>Answer</b> &nbsp; The required number is 11.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; हर 4 में से 1 अभ्यर्थी के पास प्रमाणपत्र है। इसलिए 44 अभ्यर्थियों का <span class="frac"><span>1</span><span>4</span></span> निकालें।</p>
+<p><b>चरण 1</b> &nbsp; <span class="frac"><span>1</span><span>4</span></span> का मतलब है कि 4 बराबर हिस्सों में से 1 हिस्से प्रमाणपत्र वालों के हैं।</p>
+<p><b>चरण 2</b> &nbsp; एक हिस्से में अभ्यर्थी = 44 ÷ 4 = 11।</p>
+<p><b>चरण 3</b> &nbsp; प्रमाणपत्र वाले अभ्यर्थी = 1 × 11 = 11।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक संख्या 11 है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਹਰ 4 ਵਿੱਚੋਂ 1 ਉਮੀਦਵਾਰ ਕੋਲ ਸਰਟੀਫਿਕੇਟ ਹੈ। ਇਸ ਲਈ 44 ਉਮੀਦਵਾਰਾਂ ਦਾ <span class="frac"><span>1</span><span>4</span></span> ਕੱਢੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; <span class="frac"><span>1</span><span>4</span></span> ਦਾ ਮਤਲਬ ਹੈ ਕਿ 4 ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚੋਂ 1 ਹਿੱਸੇ ਸਰਟੀਫਿਕੇਟ ਵਾਲਿਆਂ ਦੇ ਹਨ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਇੱਕ ਹਿੱਸੇ ਵਿੱਚ ਉਮੀਦਵਾਰ = 44 ÷ 4 = 11।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਸਰਟੀਫਿਕੇਟ ਵਾਲੇ ਉਮੀਦਵਾਰ = 1 × 11 = 11।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਗਿਣਤੀ 11 ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q618"><a href="#top">Back to top ↑</a>QL-618 · Senior committee members</h2>
+<div class="lang en" lang="en"><p><b>Short version</b> &nbsp; Method — Count only the senior members on the committee.</p><p><b>Revised</b> &nbsp; Method — Only the senior members on the committee can be chosen. Count how many of them are women.</p></div>
+<div class="lang hi" lang="hi"><p><b>Short version</b> &nbsp; विधि — समिति के सिर्फ़ वरिष्ठ सदस्य गिनें।</p><p><b>Revised</b> &nbsp; विधि — चुनाव समिति के सिर्फ़ वरिष्ठ सदस्यों में से होगा। गिनें कि इनमें कितनी महिलाएँ हैं।</p></div>
+<div class="lang pa" lang="pa"><p><b>Short version</b> &nbsp; ਵਿਧੀ — ਕਮੇਟੀ ਦੇ ਸਿਰਫ਼ ਸੀਨੀਅਰ ਮੈਂਬਰ ਗਿਣੋ।</p><p><b>Revised</b> &nbsp; ਵਿਧੀ — ਚੋਣ ਕਮੇਟੀ ਦੇ ਸਿਰਫ਼ ਸੀਨੀਅਰ ਮੈਂਬਰਾਂ ਵਿੱਚੋਂ ਹੋਵੇਗੀ। ਗਿਣੋ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੀਆਂ ਔਰਤਾਂ ਹਨ।</p></div>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>Of the 18 committee members who are senior members, 8 are women. If one of these members is chosen at random, what is the probability that the chosen member is women?</h3></div>
+<div class="lang hi" lang="hi"><h3>गणित में उत्तीर्ण 18 विद्यार्थियों में से 8 अंग्रेज़ी में भी उत्तीर्ण हैं। इन 18 विद्यार्थियों में से एक को यादृच्छिक रूप से चुना जाता है। चुने गए विद्यार्थी के अंग्रेज़ी में भी उत्तीर्ण होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਗਣਿਤ ਵਿੱਚ ਪਾਸ 18 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ 8 ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਵੀ ਪਾਸ ਹਨ। ਇਨ੍ਹਾਂ 18 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ ਇੱਕ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਚੁਣੇ ਵਿਦਿਆਰਥੀ ਦੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਵੀ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>2</span><span>5</span></span></span><span class="opt"><b>B</b><span class="frac"><span>4</span><span>9</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>3</span></span></span><span class="opt"><b>E</b><span class="frac"><span>5</span><span>9</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; First restrict the sample space to the outcomes allowed by the given condition, then use favourable cases ÷ restricted total.</p>
+<p><b>Step 1</b> &nbsp; The given condition restricts the sample space to the 18 people who satisfy the first condition.</p>
+<p><b>Step 2</b> &nbsp; 8 of these 18 people also satisfy the second condition.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>8</span><span>18</span></span> = <span class="frac"><span>4</span><span>9</span></span>.</p>
+<p><b>Key point</b> &nbsp; The group named in the condition becomes the new sample space and therefore the new denominator.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>4</span><span>9</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; यह हल प्रश्न में दिए विद्यार्थी/विद्यार्थियों के उसी समूह पर आधारित है। पहले दी गई शर्त के अनुसार कुल संभावित परिणामों को सीमित करें। फिर प्रायिकता = अनुकूल स्थितियाँ ÷ सीमित कुल स्थितियाँ लें। सभी गणनाएँ इसी समिति-चयन के संदर्भ में हैं।</p>
+<p><b>चरण 1</b> &nbsp; दी गई शर्त के बाद कुल समूह केवल उन 18 लोगों तक सीमित है जो पहली शर्त पूरी करते हैं।</p>
+<p><b>चरण 2</b> &nbsp; इन 18 लोगों में से 8 दूसरी शर्त भी पूरी करते हैं।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>8</span><span>18</span></span> = <span class="frac"><span>4</span><span>9</span></span> है।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; शर्त में दिया गया समूह ही नया कुल समूह बन जाता है; इसलिए वही नया हर होगा।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>4</span><span>9</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਇਹ ਹੱਲ ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਵਿਦਿਆਰਥੀ/ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਉਸੇ ਸਮੂਹ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ। ਪਹਿਲਾਂ ਦਿੱਤੀ ਸ਼ਰਤ ਅਨੁਸਾਰ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮਾਂ ਨੂੰ ਸੀਮਿਤ ਕਰੋ। ਫਿਰ ਸੰਭਾਵਨਾ = ਅਨੁਕੂਲ ਪਰਿਣਾਮ ÷ ਸੀਮਿਤ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮ ਲਵੋ। ਸਾਰੀ ਗਿਣਤੀ ਇਸੇ ਕਮੇਟੀ-ਚੋਣ ਦੇ ਸੰਦਰਭ ਵਿੱਚ ਹੈ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਦਿੱਤੀ ਸ਼ਰਤ ਤੋਂ ਬਾਅਦ ਕੁੱਲ ਸਮੂਹ ਕੇਵਲ ਉਹਨਾਂ 18 ਲੋਕਾਂ ਤੱਕ ਸੀਮਿਤ ਹੈ ਜੋ ਪਹਿਲੀ ਸ਼ਰਤ ਪੂਰੀ ਕਰਦੇ ਹਨ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਇਨ੍ਹਾਂ 18 ਲੋਕਾਂ ਵਿੱਚੋਂ 8 ਦੂਜੀ ਸ਼ਰਤ ਵੀ ਪੂਰੀ ਕਰਦੇ ਹਨ।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>8</span><span>18</span></span> = <span class="frac"><span>4</span><span>9</span></span> ਹੈ।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਸ਼ਰਤ ਵਿੱਚ ਦਿੱਤਾ ਸਮੂਹ ਹੀ ਨਵਾਂ ਕੁੱਲ ਸਮੂਹ ਬਣ ਜਾਂਦਾ ਹੈ; ਇਸ ਲਈ ਉਹੀ ਨਵਾਂ ਹਰ ਹੋਵੇਗਾ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>4</span><span>9</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; HARD &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>A committee has 16 members. Of these, 7 are junior members. The rest are senior members, including 6 women. One of the senior members is chosen at random. What is the probability of choosing a woman?</h3></div>
+<div class="lang hi" lang="hi"><h3>एक समिति में 16 सदस्य हैं। इनमें 7 कनिष्ठ हैं। बाकी वरिष्ठ हैं, जिनमें 6 महिलाएँ हैं। वरिष्ठ सदस्यों में से एक को बिना देखे चुनते हैं। चुने गए सदस्य के महिला होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਕਮੇਟੀ ਵਿੱਚ 16 ਮੈਂਬਰ ਹਨ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ 7 ਜੂਨੀਅਰ ਹਨ। ਬਾਕੀ ਸੀਨੀਅਰ ਹਨ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ 6 ਔਰਤਾਂ ਹਨ। ਸੀਨੀਅਰ ਮੈਂਬਰਾਂ ਵਿੱਚੋਂ ਇੱਕ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਚੁਣੇ ਗਏ ਮੈਂਬਰ ਦੇ ਔਰਤ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>9</span><span>16</span></span></span><span class="opt"><b>B</b><span class="frac"><span>2</span><span>3</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>3</span></span></span><span class="opt"><b>D</b><span class="frac"><span>6</span><span>7</span></span></span><span class="opt"><b>E</b><span class="frac"><span>3</span><span>8</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Only the senior members on the committee can be chosen. Count how many of them are women.</p>
+<p><b>Step 1</b> &nbsp; Leave out the junior members to find how many senior members there are.</p>
+<p><b>Step 2</b> &nbsp; Number of people we can choose from = 16 - 7 = 9.</p>
+<p><b>Step 3</b> &nbsp; Of these 9 members, 6 are women.</p>
+<p><b>Step 4</b> &nbsp; Probability = <span class="frac"><span>6</span><span>9</span></span> = <span class="frac"><span>2</span><span>3</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>2</span><span>3</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; चुनाव समिति के सिर्फ़ वरिष्ठ सदस्यों में से होगा। गिनें कि इनमें कितनी महिलाएँ हैं।</p>
+<p><b>चरण 1</b> &nbsp; वरिष्ठ सदस्यों की गिनती के लिए कनिष्ठ सदस्यों को घटाएँ।</p>
+<p><b>चरण 2</b> &nbsp; जिनमें से चुन सकते हैं उनकी गिनती = 16 - 7 = 9।</p>
+<p><b>चरण 3</b> &nbsp; इन 9 सदस्यों में 6 महिलाएँ हैं।</p>
+<p><b>चरण 4</b> &nbsp; प्रायिकता = <span class="frac"><span>6</span><span>9</span></span> = <span class="frac"><span>2</span><span>3</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>2</span><span>3</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਚੋਣ ਕਮੇਟੀ ਦੇ ਸਿਰਫ਼ ਸੀਨੀਅਰ ਮੈਂਬਰਾਂ ਵਿੱਚੋਂ ਹੋਵੇਗੀ। ਗਿਣੋ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੀਆਂ ਔਰਤਾਂ ਹਨ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਸੀਨੀਅਰ ਮੈਂਬਰ ਗਿਣਨ ਲਈ ਜੂਨੀਅਰ ਮੈਂਬਰ ਘਟਾਓ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ ਚੁਣ ਸਕਦੇ ਹਾਂ ਉਨ੍ਹਾਂ ਦੀ ਗਿਣਤੀ = 16 - 7 = 9।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਇਨ੍ਹਾਂ 9 ਮੈਂਬਰਾਂ ਵਿੱਚੋਂ 6 ਔਰਤਾਂ ਹਨ।</p>
+<p><b>ਕਦਮ 4</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>6</span><span>9</span></span> = <span class="frac"><span>2</span><span>3</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>2</span><span>3</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q619"><a href="#top">Back to top ↑</a>QL-619 · Quantitative Aptitude and Reasoning</h2>
+<div class="lang en" lang="en"><p><b>Short version</b> &nbsp; Method — Count only the students who passed Quantitative Aptitude.</p><p><b>Revised</b> &nbsp; Method — Start with the students who passed Quantitative Aptitude. Count how many of them also passed Reasoning.</p></div>
+<div class="lang hi" lang="hi"><p><b>Short version</b> &nbsp; विधि — सिर्फ़ गणितीय योग्यता में पास हुए विद्यार्थी गिनें।</p><p><b>Revised</b> &nbsp; विधि — पहले गणितीय योग्यता में पास हुए विद्यार्थी गिनें। फिर देखें कि इनमें से कितने तर्कशक्ति में भी पास हुए।</p></div>
+<div class="lang pa" lang="pa"><p><b>Short version</b> &nbsp; ਵਿਧੀ — ਸਿਰਫ਼ ਗਣਿਤਕ ਯੋਗਤਾ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਵਿਦਿਆਰਥੀ ਗਿਣੋ।</p><p><b>Revised</b> &nbsp; ਵਿਧੀ — ਪਹਿਲਾਂ ਗਣਿਤਕ ਯੋਗਤਾ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਵਿਦਿਆਰਥੀ ਗਿਣੋ। ਫਿਰ ਦੇਖੋ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਤਰਕ ਸ਼ਕਤੀ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਏ।</p></div>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>Among 12 students who qualified in Quantitative Aptitude, 5 also qualified in Reasoning. One student is chosen at random from this group. Find the probability that the student qualified in Reasoning as well.</h3></div>
+<div class="lang hi" lang="hi"><h3>क्वांटिटेटिव एप्टीट्यूड में उत्तीर्ण 12 अभ्यर्थियों में से 5 रीजनिंग में भी उत्तीर्ण हैं। इन 12 अभ्यर्थियों में से एक को यादृच्छिक रूप से चुना जाता है। चुने गए अभ्यर्थी के रीजनिंग में भी उत्तीर्ण होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਕੁਆਂਟੀਟੇਟਿਵ ਐਪਟੀਟਿਊਡ ਵਿੱਚ ਪਾਸ 12 ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ 5 ਰੀਜ਼ਨਿੰਗ ਵਿੱਚ ਵੀ ਪਾਸ ਹਨ। ਇਨ੍ਹਾਂ 12 ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ ਇੱਕ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਚੁਣੇ ਉਮੀਦਵਾਰ ਦੇ ਰੀਜ਼ਨਿੰਗ ਵਿੱਚ ਵੀ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>7</span><span>12</span></span></span><span class="opt"><b>B</b><span class="frac"><span>5</span><span>13</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>3</span></span></span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>E</b><span class="frac"><span>5</span><span>12</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; First restrict the sample space to the outcomes allowed by the given condition, then use favourable cases ÷ restricted total.</p>
+<p><b>Step 1</b> &nbsp; The given condition restricts the sample space to the 12 people who satisfy the first condition.</p>
+<p><b>Step 2</b> &nbsp; 5 of these 12 people also satisfy the second condition.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>5</span><span>12</span></span>.</p>
+<p><b>Key point</b> &nbsp; The group named in the condition becomes the new sample space and therefore the new denominator.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>5</span><span>12</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; यह हल प्रश्न में दिए अभ्यर्थी/अभ्यर्थियों के उसी समूह पर आधारित है। पहले दी गई शर्त के अनुसार कुल संभावित परिणामों को सीमित करें। फिर प्रायिकता = अनुकूल स्थितियाँ ÷ सीमित कुल स्थितियाँ लें। प्रश्न में दिए विद्यार्थी/विद्यार्थियों के उसी समूह को आधार मानें।</p>
+<p><b>चरण 1</b> &nbsp; दी गई शर्त के बाद कुल समूह केवल उन 12 लोगों तक सीमित है जो पहली शर्त पूरी करते हैं।</p>
+<p><b>चरण 2</b> &nbsp; इन 12 लोगों में से 5 दूसरी शर्त भी पूरी करते हैं।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>5</span><span>12</span></span> है।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; शर्त में दिया गया समूह ही नया कुल समूह बन जाता है; इसलिए वही नया हर होगा।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>5</span><span>12</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਇਹ ਹੱਲ ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਉਮੀਦਵਾਰ/ਉਮੀਦਵਾਰਾਂ ਦੇ ਉਸੇ ਸਮੂਹ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ। ਪਹਿਲਾਂ ਦਿੱਤੀ ਸ਼ਰਤ ਅਨੁਸਾਰ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮਾਂ ਨੂੰ ਸੀਮਿਤ ਕਰੋ। ਫਿਰ ਸੰਭਾਵਨਾ = ਅਨੁਕੂਲ ਪਰਿਣਾਮ ÷ ਸੀਮਿਤ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮ ਲਵੋ। ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਵਿਦਿਆਰਥੀ/ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਉਸੇ ਸਮੂਹ ਨੂੰ ਆਧਾਰ ਮੰਨੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਦਿੱਤੀ ਸ਼ਰਤ ਤੋਂ ਬਾਅਦ ਕੁੱਲ ਸਮੂਹ ਕੇਵਲ ਉਹਨਾਂ 12 ਲੋਕਾਂ ਤੱਕ ਸੀਮਿਤ ਹੈ ਜੋ ਪਹਿਲੀ ਸ਼ਰਤ ਪੂਰੀ ਕਰਦੇ ਹਨ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਇਨ੍ਹਾਂ 12 ਲੋਕਾਂ ਵਿੱਚੋਂ 5 ਦੂਜੀ ਸ਼ਰਤ ਵੀ ਪੂਰੀ ਕਰਦੇ ਹਨ।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>5</span><span>12</span></span> ਹੈ।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਸ਼ਰਤ ਵਿੱਚ ਦਿੱਤਾ ਸਮੂਹ ਹੀ ਨਵਾਂ ਕੁੱਲ ਸਮੂਹ ਬਣ ਜਾਂਦਾ ਹੈ; ਇਸ ਲਈ ਉਹੀ ਨਵਾਂ ਹਰ ਹੋਵੇਗਾ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>5</span><span>12</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>A teacher lists the 8 students who passed Quantitative Aptitude. The list includes 6 who also passed Reasoning. One student who passed Quantitative Aptitude is chosen at random. What is the probability that they also passed Reasoning?</h3></div>
+<div class="lang hi" lang="hi"><h3>गणितीय योग्यता में पास होने वालों की संख्या 8 है। इनमें से 6 तर्कशक्ति में भी पास हुए। गणितीय योग्यता में पास हुए विद्यार्थियों में से एक को बिना देखे चुनते हैं। उसके तर्कशक्ति में भी पास होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਗਣਿਤਕ ਯੋਗਤਾ ਵਿੱਚੋਂ ਪਾਸ ਹੋਣ ਵਾਲਿਆਂ ਦੀ ਗਿਣਤੀ 8 ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ 6 ਤਰਕ ਸ਼ਕਤੀ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਏ। ਗਣਿਤਕ ਯੋਗਤਾ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ ਇੱਕ ਨੂੰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਤਰਕ ਸ਼ਕਤੀ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>4</span></span></span><span class="opt"><b>B</b><span class="frac"><span>2</span><span>3</span></span></span><span class="opt"><b>C</b><span class="frac"><span>5</span><span>8</span></span></span><span class="opt"><b>D</b><span class="frac"><span>7</span><span>8</span></span></span><span class="opt"><b>E</b><span class="frac"><span>3</span><span>4</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Start with the students who passed Quantitative Aptitude. Count how many of them also passed Reasoning.</p>
+<p><b>Step 1</b> &nbsp; Number of people we can choose from = 8.</p>
+<p><b>Step 2</b> &nbsp; Of these 8 students, 6 also passed Reasoning.</p>
+<p><b>Step 3</b> &nbsp; Probability = <span class="frac"><span>6</span><span>8</span></span> = <span class="frac"><span>3</span><span>4</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>3</span><span>4</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहले गणितीय योग्यता में पास हुए विद्यार्थी गिनें। फिर देखें कि इनमें से कितने तर्कशक्ति में भी पास हुए।</p>
+<p><b>चरण 1</b> &nbsp; जिनमें से चुन सकते हैं उनकी गिनती = 8।</p>
+<p><b>चरण 2</b> &nbsp; इन 8 में से 6 तर्कशक्ति में भी पास हुए।</p>
+<p><b>चरण 3</b> &nbsp; प्रायिकता = <span class="frac"><span>6</span><span>8</span></span> = <span class="frac"><span>3</span><span>4</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>3</span><span>4</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲਾਂ ਗਣਿਤਕ ਯੋਗਤਾ ਵਿੱਚੋਂ ਪਾਸ ਹੋਏ ਵਿਦਿਆਰਥੀ ਗਿਣੋ। ਫਿਰ ਦੇਖੋ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਤਰਕ ਸ਼ਕਤੀ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਏ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ ਚੁਣ ਸਕਦੇ ਹਾਂ ਉਨ੍ਹਾਂ ਦੀ ਗਿਣਤੀ = 8।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਇਨ੍ਹਾਂ 8 ਵਿੱਚੋਂ 6 ਤਰਕ ਸ਼ਕਤੀ ਵਿੱਚੋਂ ਵੀ ਪਾਸ ਹੋਏ।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>6</span><span>8</span></span> = <span class="frac"><span>3</span><span>4</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>4</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q620"><a href="#top">Back to top ↑</a>QL-620 · Rank of a face card</h2>
+<div class="lang en" lang="en"><p><b>Short version</b> &nbsp; Method — Count only jacks, queens and kings.</p><p><b>Revised</b> &nbsp; Method — The card is a face card. So count only the jacks, queens and kings in the deck.</p></div>
+<div class="lang hi" lang="hi"><p><b>Short version</b> &nbsp; विधि — सिर्फ़ गुलाम, बेगम और बादशाह गिनें।</p><p><b>Revised</b> &nbsp; विधि — चुना गया पत्ता चित्र वाला है। इसलिए गड्डी में सिर्फ़ गुलाम, बेगम और बादशाह गिनें।</p></div>
+<div class="lang pa" lang="pa"><p><b>Short version</b> &nbsp; ਵਿਧੀ — ਸਿਰਫ਼ ਗੁਲਾਮ, ਬੇਗਮ ਤੇ ਬਾਦਸ਼ਾਹ ਗਿਣੋ।</p><p><b>Revised</b> &nbsp; ਵਿਧੀ — ਚੁਣਿਆ ਗਿਆ ਪੱਤਾ ਤਸਵੀਰ ਵਾਲਾ ਹੈ। ਇਸ ਲਈ ਗੁੱਟੀ ਵਿੱਚ ਸਿਰਫ਼ ਗੁਲਾਮ, ਬੇਗਮਾਂ ਤੇ ਬਾਦਸ਼ਾਹ ਗਿਣੋ।</p></div>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>A card has been selected from a standard deck and is known to belong to the set of face cards. Find the probability that the selected card is a king.</h3></div>
+<div class="lang hi" lang="hi"><h3>फेस कार्डों के समूह में से एक पत्ता समान संभावना से चुना जाता है। उसके बादशाह होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਤਸਵੀਰ ਵਾਲੇ ਪੱਤਿਆਂ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਉਸ ਦੇ ਬਾਦਸ਼ਾਹ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>2</span><span>3</span></span></span><span class="opt"><b>B</b><span class="frac"><span>5</span><span>52</span></span></span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>4</span></span></span><span class="opt"><b>D</b>0</span><span class="opt"><b>E</b><span class="frac"><span>1</span><span>3</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; Use only the cards allowed by the given condition as the sample space; cards outside that restricted set are no longer possible.</p>
+<p><b>Step 1</b> &nbsp; Knowing that the card is a face card reduces the sample space to the 12 jacks, queens and kings.</p>
+<p><b>Step 2</b> &nbsp; Exactly 4 of these 12 face cards are kings.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>4</span><span>12</span></span> = <span class="frac"><span>1</span><span>3</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>3</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; दी गई शर्त से अनुमत पत्तों को ही नया कुल समूह मानें; उस सीमित समूह से बाहर के पत्ते अब संभव नहीं हैं।</p>
+<p><b>चरण 1</b> &nbsp; पत्ता फेस कार्ड दिया गया है, इसलिए अब कुल संभावित पत्ते केवल 12 गुलाम, बेगम और बादशाह हैं।</p>
+<p><b>चरण 2</b> &nbsp; इन 12 फेस कार्डों में ठीक 4 बादशाह हैं।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>4</span><span>12</span></span> = <span class="frac"><span>1</span><span>3</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>3</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਸਾਨੂੰ ਪਤਾ ਹੈ ਕਿ ਕੱਢਿਆ ਪੱਤਾ ਤਸਵੀਰ ਵਾਲਾ ਹੈ। ਇਸ ਲਈ ਸਿਰਫ਼ ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਰ ਕਿਸਮ ਦੇ ਪੱਤਿਆਂ ਵਿੱਚ ਗੁਲਾਮ, ਬੇਗਮ ਅਤੇ ਬਾਦਸ਼ਾਹ ਹੁੰਦੇ ਹਨ। ਇਸ ਤਰ੍ਹਾਂ ਕੁੱਲ 12 ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ ਹਨ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਇਨ੍ਹਾਂ 12 ਤਸਵੀਰ ਵਾਲੇ ਪੱਤਿਆਂ ਵਿੱਚ ਠੀਕ 4 ਬਾਦਸ਼ਾਹ ਹਨ।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>4</span><span>12</span></span> = <span class="frac"><span>1</span><span>3</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>3</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK EASY</small>
+<div class="lang en" lang="en"><h3>From the jacks, queens and kings in a standard deck, one card is chosen at random. What is the probability of choosing a king?</h3></div>
+<div class="lang hi" lang="hi"><h3>ताश की गड्डी से सभी गुलाम, बेगम और बादशाह अलग करके उनमें से एक पत्ता बिना देखे चुनते हैं। उसके बादशाह होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਸਾਰੇ ਗੁਲਾਮ, ਬੇਗਮਾਂ ਤੇ ਬਾਦਸ਼ਾਹ ਵੱਖ ਕਰਕੇ ਉਨ੍ਹਾਂ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ ਬਾਦਸ਼ਾਹ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>4</span></span></span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>13</span></span></span><span class="opt"><b>C</b><span class="frac"><span>5</span><span>12</span></span></span><span class="opt"><b>D</b><span class="frac"><span>2</span><span>3</span></span></span><span class="opt"><b>E</b><span class="frac"><span>1</span><span>3</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The card is a face card. So count only the jacks, queens and kings in the deck.</p>
+<p><b>Step 1</b> &nbsp; Each suit has a jack, a queen and a king. That gives 12 face cards in all.</p>
+<p><b>Step 2</b> &nbsp; Each suit has one king, so there are 4 kings.</p>
+<p><b>Step 3</b> &nbsp; Probability = <span class="frac"><span>4</span><span>12</span></span> = <span class="frac"><span>1</span><span>3</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>3</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; चुना गया पत्ता चित्र वाला है। इसलिए गड्डी में सिर्फ़ गुलाम, बेगम और बादशाह गिनें।</p>
+<p><b>चरण 1</b> &nbsp; हर निशान का एक गुलाम, एक बेगम और एक बादशाह है। इस तरह कुल 12 चित्र वाले पत्ते हैं।</p>
+<p><b>चरण 2</b> &nbsp; हर निशान में एक बादशाह है। कुल गिनती = 4।</p>
+<p><b>चरण 3</b> &nbsp; प्रायिकता = <span class="frac"><span>4</span><span>12</span></span> = <span class="frac"><span>1</span><span>3</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>3</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਚੁਣਿਆ ਗਿਆ ਪੱਤਾ ਤਸਵੀਰ ਵਾਲਾ ਹੈ। ਇਸ ਲਈ ਗੁੱਟੀ ਵਿੱਚ ਸਿਰਫ਼ ਗੁਲਾਮ, ਬੇਗਮਾਂ ਤੇ ਬਾਦਸ਼ਾਹ ਗਿਣੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਰ ਕਿਸਮ ਦੇ ਪੱਤਿਆਂ ਵਿੱਚ ਗੁਲਾਮ, ਬੇਗਮ ਅਤੇ ਬਾਦਸ਼ਾਹ ਹੁੰਦੇ ਹਨ। ਇਸ ਤਰ੍ਹਾਂ ਕੁੱਲ 12 ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ ਹਨ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਹਰ ਕਿਸਮ ਵਿੱਚ ਇੱਕ ਬਾਦਸ਼ਾਹ ਹੈ। ਕੁੱਲ ਗਿਣਤੀ = 4।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>4</span><span>12</span></span> = <span class="frac"><span>1</span><span>3</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>3</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q621"><a href="#top">Back to top ↑</a>QL-621 · Even multiples of 5</h2>
+<div class="lang en" lang="en"><p><b>Short version</b> &nbsp; Method — Count only the even numbers from 1 to 32.</p><p><b>Revised</b> &nbsp; Method — First count the even numbers from 1 to 32. Then check which of them are divisible by 5.</p></div>
+<div class="lang hi" lang="hi"><p><b>Short version</b> &nbsp; विधि — 1 से 32 तक सिर्फ़ सम संख्याएँ गिनें।</p><p><b>Revised</b> &nbsp; विधि — पहले 1 से 32 तक की सम संख्याएँ गिनें। फिर देखें कि इनमें से कौन सी संख्याएँ 5 से पूरी तरह कटती हैं।</p></div>
+<div class="lang pa" lang="pa"><p><b>Short version</b> &nbsp; ਵਿਧੀ — 1 ਤੋਂ 32 ਤੱਕ ਸਿਰਫ਼ ਜਿਸਤ ਸੰਖਿਆਵਾਂ ਗਿਣੋ।</p><p><b>Revised</b> &nbsp; ਵਿਧੀ — ਪਹਿਲਾਂ 1 ਤੋਂ 32 ਤੱਕ ਦੀਆਂ ਜਿਸਤ ਸੰਖਿਆਵਾਂ ਗਿਣੋ। ਫਿਰ ਦੇਖੋ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੀਆਂ ਸੰਖਿਆਵਾਂ ਨੂੰ 5 ਨਾਲ ਪੂਰਾ ਭਾਗ ਲੱਗਦਾ ਹੈ।</p></div>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; EASY &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>Consider only the integers from 1 to 40 that are divisible by 2. If one of these integers is selected at random, what is the probability that it is also divisible by 4?</h3></div>
+<div class="lang hi" lang="hi"><h3>1 से 40 तक चुना गया एक पूर्णांक 2 से विभाज्य है। उसके 4 से भी विभाज्य होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>1 ਤੋਂ 40 ਤੱਕ ਚੁਣਿਆ ਗਿਆ ਇੱਕ ਪੂਰਨ ਅੰਕ 2 ਨਾਲ ਭਾਗਯੋਗ ਹੈ। ਉਸ ਦੇ 4 ਨਾਲ ਵੀ ਭਾਗਯੋਗ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>3</span></span></span><span class="opt"><b>B</b>1</span><span class="opt"><b>C</b><span class="frac"><span>1</span><span>4</span></span></span><span class="opt"><b>D</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>E</b>0</span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; First restrict the sample space to the outcomes allowed by the given condition, then use favourable cases ÷ restricted total.</p>
+<p><b>Step 1</b> &nbsp; The restricted numbers are 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40.</p>
+<p><b>Step 2</b> &nbsp; Among them, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40 are divisible by 4. So the probability is <span class="frac"><span>10</span><span>20</span></span> = <span class="frac"><span>1</span><span>2</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>1</span><span>2</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहले दी गई शर्त के अनुसार कुल संभावित परिणामों को सीमित करें। फिर प्रायिकता = अनुकूल स्थितियाँ ÷ सीमित कुल स्थितियाँ लें।</p>
+<p><b>चरण 1</b> &nbsp; सीमित संख्याएँ हैं 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40।</p>
+<p><b>चरण 2</b> &nbsp; इनमें से 4, 8, 12, 16, 20, 24, 28, 32, 36, 40 संख्याएँ 4 से विभाज्य हैं। इसलिए प्रायिकता <span class="frac"><span>10</span><span>20</span></span> = <span class="frac"><span>1</span><span>2</span></span> है।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>1</span><span>2</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲਾਂ ਦਿੱਤੀ ਸ਼ਰਤ ਅਨੁਸਾਰ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮਾਂ ਨੂੰ ਸੀਮਿਤ ਕਰੋ। ਫਿਰ ਸੰਭਾਵਨਾ = ਅਨੁਕੂਲ ਪਰਿਣਾਮ ÷ ਸੀਮਿਤ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮ ਲਵੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਸੀਮਿਤ ਸੰਖਿਆਵਾਂ ਹਨ 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ 4, 8, 12, 16, 20, 24, 28, 32, 36, 40 ਸੰਖਿਆਵਾਂ 4 ਨਾਲ ਭਾਗਯੋਗ ਹਨ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ <span class="frac"><span>10</span><span>20</span></span> = <span class="frac"><span>1</span><span>2</span></span> ਹੈ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>2</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; HARD &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>The odd numbers are crossed out of the list from 1 to 32. If one remaining number is chosen at random, what is the probability that it is a multiple of 5?</h3></div>
+<div class="lang hi" lang="hi"><h3>1 से 32 तक की सूची से विषम संख्याएँ काट दी गईं। बची संख्याओं में से एक बिना देखे चुनते हैं। उसके 5 से विभाज्य होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>1 ਤੋਂ 32 ਤੱਕ ਦੀ ਸੂਚੀ ਵਿੱਚੋਂ ਟਾਂਕ ਸੰਖਿਆਵਾਂ ਕੱਟ ਦਿੱਤੀਆਂ। ਬਾਕੀ ਸੰਖਿਆਵਾਂ ਵਿੱਚੋਂ ਇੱਕ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਦੇ ਹਾਂ। ਉਸ ਦੇ 5 ਨਾਲ ਭਾਗਯੋਗ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>1</span><span>4</span></span></span><span class="opt"><b>B</b><span class="frac"><span>3</span><span>32</span></span></span><span class="opt"><b>C</b><span class="frac"><span>3</span><span>8</span></span></span><span class="opt"><b>D</b><span class="frac"><span>3</span><span>16</span></span></span><span class="opt"><b>E</b><span class="frac"><span>13</span><span>16</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; First count the even numbers from 1 to 32. Then check which of them are divisible by 5.</p>
+<p><b>Step 1</b> &nbsp; Every second number is even. The last even number is 32. Total choices = 32 ÷ 2 = 16.</p>
+<p><b>Step 2</b> &nbsp; The first positive multiple of 5 is odd. Take every second multiple, starting with 10.</p>
+<p><b>Step 3</b> &nbsp; The even multiples of 5 are 10, 20, 30.</p>
+<p><b>Step 4</b> &nbsp; Count of these numbers = 3.</p>
+<p><b>Step 5</b> &nbsp; Probability = <span class="frac"><span>3</span><span>16</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>3</span><span>16</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहले 1 से 32 तक की सम संख्याएँ गिनें। फिर देखें कि इनमें से कौन सी संख्याएँ 5 से पूरी तरह कटती हैं।</p>
+<p><b>चरण 1</b> &nbsp; हर दूसरी संख्या सम है। आखिरी सम संख्या 32 है। कुल विकल्प = 32 ÷ 2 = 16।</p>
+<p><b>चरण 2</b> &nbsp; 5 का पहला गुणज विषम है। 10 से शुरू करके हर दूसरा गुणज लें।</p>
+<p><b>चरण 3</b> &nbsp; 5 के सम गुणज हैं 10, 20, 30।</p>
+<p><b>चरण 4</b> &nbsp; ऐसी संख्याओं की गिनती = 3।</p>
+<p><b>चरण 5</b> &nbsp; प्रायिकता = <span class="frac"><span>3</span><span>16</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>3</span><span>16</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲਾਂ 1 ਤੋਂ 32 ਤੱਕ ਦੀਆਂ ਜਿਸਤ ਸੰਖਿਆਵਾਂ ਗਿਣੋ। ਫਿਰ ਦੇਖੋ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੀਆਂ ਸੰਖਿਆਵਾਂ ਨੂੰ 5 ਨਾਲ ਪੂਰਾ ਭਾਗ ਲੱਗਦਾ ਹੈ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਹਰ ਦੂਜੀ ਸੰਖਿਆ ਜਿਸਤ ਹੈ। ਆਖ਼ਰੀ ਜਿਸਤ ਸੰਖਿਆ 32 ਹੈ। ਕੁੱਲ ਚੋਣਾਂ = 32 ÷ 2 = 16।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; 5 ਦਾ ਪਹਿਲਾ ਗੁਣਜ ਟਾਂਕ ਹੈ। 10 ਤੋਂ ਸ਼ੁਰੂ ਕਰਕੇ ਹਰ ਦੂਜਾ ਗੁਣਜ ਲਓ।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; 5 ਦੇ ਜਿਸਤ ਗੁਣਜ ਹਨ 10, 20, 30।</p>
+<p><b>ਕਦਮ 4</b> &nbsp; ਅਜਿਹੀਆਂ ਸੰਖਿਆਵਾਂ ਦੀ ਗਿਣਤੀ = 3।</p>
+<p><b>ਕਦਮ 5</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>3</span><span>16</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>16</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+<h2 id="q622"><a href="#top">Back to top ↑</a>QL-622 · Another red ball</h2>
+<div class="lang en" lang="en"><p><b>Short version</b> &nbsp; Method — Count the balls left after removing one red ball.</p><p><b>Revised</b> &nbsp; Method — The first red ball is not put back. Count the remaining red balls and the total balls left in the bag.</p></div>
+<div class="lang hi" lang="hi"><p><b>Short version</b> &nbsp; विधि — एक लाल गेंद निकालने के बाद बची गेंदें गिनें।</p><p><b>Revised</b> &nbsp; विधि — पहली लाल गेंद वापस नहीं रखी गई। अब गिनें कि थैले में कितनी लाल गेंदें और कुल कितनी गेंदें बची हैं।</p></div>
+<div class="lang pa" lang="pa"><p><b>Short version</b> &nbsp; ਵਿਧੀ — ਇੱਕ ਲਾਲ ਗੇਂਦ ਕੱਢਣ ਤੋਂ ਬਾਅਦ ਬਚੀਆਂ ਗੇਂਦਾਂ ਗਿਣੋ।</p><p><b>Revised</b> &nbsp; ਵਿਧੀ — ਪਹਿਲੀ ਲਾਲ ਗੇਂਦ ਵਾਪਸ ਨਹੀਂ ਰੱਖੀ ਗਈ। ਹੁਣ ਗਿਣੋ ਕਿ ਥੈਲੇ ਵਿੱਚ ਕਿੰਨੀਆਂ ਲਾਲ ਗੇਂਦਾਂ ਤੇ ਕੁੱਲ ਕਿੰਨੀਆਂ ਗੇਂਦਾਂ ਬਚੀਆਂ ਹਨ।</p></div>
+<div class="pair">
+<article class="old"><small>BEFORE &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK HARD</small>
+<div class="lang en" lang="en"><h3>A bag contains 10 red and 7 blue balls. After a red ball is drawn and kept aside, another ball is drawn at random. Find the probability that the second ball is red.</h3></div>
+<div class="lang hi" lang="hi"><h3>एक बैग में 10 लाल और 7 नीली गेंदें हैं। दो गेंदें बिना वापस रखे निकाली जाती हैं। यदि पहली गेंद लाल है, तो दूसरी गेंद के भी लाल होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਬੈਗ ਵਿੱਚ 10 ਲਾਲ ਅਤੇ 7 ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਦੋ ਗੇਂਦਾਂ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਕੱਢੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਜੇ ਪਹਿਲੀ ਗੇਂਦ ਲਾਲ ਹੈ, ਤਾਂ ਦੂਜੀ ਗੇਂਦ ਦੇ ਵੀ ਲਾਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>7</span><span>16</span></span></span><span class="opt"><b>B</b><span class="frac"><span>1</span><span>2</span></span></span><span class="opt"><b>C</b><span class="frac"><span>9</span><span>16</span></span></span><span class="opt"><b>D</b><span class="frac"><span>5</span><span>8</span></span></span><span class="opt"><b>E</b><span class="frac"><span>9</span><span>17</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; First restrict the sample space to the outcomes allowed by the given condition, then use favourable cases ÷ restricted total.</p>
+<p><b>Step 1</b> &nbsp; The condition tells us that the first selected ball was red and was not replaced.</p>
+<p><b>Step 2</b> &nbsp; 9 red balls remain among 16 balls for the second selection.</p>
+<p><b>Step 3</b> &nbsp; The required probability is <span class="frac"><span>9</span><span>16</span></span>.</p>
+<p><b>Key point</b> &nbsp; After the known first draw, the second draw is made only from the remaining objects, so both remaining counts must be used.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>9</span><span>16</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहले दी गई शर्त के अनुसार कुल संभावित परिणामों को सीमित करें। फिर प्रायिकता = अनुकूल स्थितियाँ ÷ सीमित कुल स्थितियाँ लें।</p>
+<p><b>चरण 1</b> &nbsp; शर्त से ज्ञात है कि पहली चुनी गई गेंद लाल थी और उसे वापस नहीं रखा गया।</p>
+<p><b>चरण 2</b> &nbsp; दूसरे चयन के लिए कुल 16 गेंदों में 9 लाल गेंदें बची हैं।</p>
+<p><b>चरण 3</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>9</span><span>16</span></span> है।</p>
+<p><b>मुख्य बिंदु</b> &nbsp; पहले चयन की जानकारी मिलने के बाद दूसरा चयन केवल बची वस्तुओं में से होता है; इसलिए दोनों बची संख्याओं का उपयोग करें।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>9</span><span>16</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲਾਂ ਦਿੱਤੀ ਸ਼ਰਤ ਅਨੁਸਾਰ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮਾਂ ਨੂੰ ਸੀਮਿਤ ਕਰੋ। ਫਿਰ ਸੰਭਾਵਨਾ = ਅਨੁਕੂਲ ਪਰਿਣਾਮ ÷ ਸੀਮਿਤ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮ ਲਵੋ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਸ਼ਰਤ ਤੋਂ ਪਤਾ ਹੈ ਕਿ ਪਹਿਲੀ ਕੱਢੀ ਗੇਂਦ ਲਾਲ ਸੀ ਅਤੇ ਉਸ ਨੂੰ ਵਾਪਸ ਨਹੀਂ ਰੱਖਿਆ ਗਿਆ।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਦੂਜੀ ਚੋਣ ਲਈ ਕੁੱਲ 16 ਗੇਂਦਾਂ ਵਿੱਚ 9 ਲਾਲ ਗੇਂਦਾਂ ਬਚੀਆਂ ਹਨ।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>9</span><span>16</span></span> ਹੈ।</p>
+<p><b>ਮੁੱਖ ਬਿੰਦੂ</b> &nbsp; ਪਹਿਲੀ ਚੋਣ ਦੀ ਜਾਣਕਾਰੀ ਮਿਲਣ ਤੋਂ ਬਾਅਦ ਦੂਜੀ ਚੋਣ ਕੇਵਲ ਬਚੀਆਂ ਵਸਤੂਆਂ ਵਿੱਚੋਂ ਹੁੰਦੀ ਹੈ; ਇਸ ਲਈ ਦੋਵੇਂ ਬਚੀਆਂ ਗਿਣਤੀਆਂ ਵਰਤੋ।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>9</span><span>16</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+<article class="new"><small>AFTER &nbsp; / &nbsp; MEDIUM &nbsp; / &nbsp; MOCK MEDIUM</small>
+<div class="lang en" lang="en"><h3>A bag contains 13 red and 8 blue balls. The first ball drawn is red and is kept out of the bag. If the next ball is picked at random, what is the probability that it is also red?</h3></div>
+<div class="lang hi" lang="hi"><h3>एक थैले में 13 लाल और 8 नीली गेंदें हैं। पहली गेंद लाल निकली। उसे वापस रखे बिना दूसरी गेंद चुनते हैं। दूसरी गेंद के लाल होने की प्रायिकता क्या है?</h3></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਥੈਲੇ ਵਿੱਚ 13 ਲਾਲ ਤੇ 8 ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਹਨ। ਪਹਿਲੀ ਗੇਂਦ ਲਾਲ ਨਿਕਲੀ। ਉਸ ਨੂੰ ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ ਦੂਜੀ ਗੇਂਦ ਚੁਣਦੇ ਹਾਂ। ਦੂਜੀ ਗੇਂਦ ਦੇ ਲਾਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3></div>
+<div class="opts"><span class="opt"><b>A</b><span class="frac"><span>13</span><span>21</span></span></span><span class="opt"><b>B</b><span class="frac"><span>13</span><span>20</span></span></span><span class="opt"><b>C</b><span class="frac"><span>3</span><span>5</span></span></span><span class="opt"><b>D</b><span class="frac"><span>4</span><span>7</span></span></span><span class="opt"><b>E</b><span class="frac"><span>2</span><span>5</span></span></span></div>
+<details open><summary><span class="lang en">Answer and worked solution</span><span class="lang hi">उत्तर और हल</span><span class="lang pa">ਉੱਤਰ ਅਤੇ ਹੱਲ</span></summary><div>
+<div class="lang en" lang="en">
+<p><b>Method</b> &nbsp; The first red ball is not put back. Count the remaining red balls and the total balls left in the bag.</p>
+<p><b>Step 1</b> &nbsp; Red balls left = 13 - 1 = 12.</p>
+<p><b>Step 2</b> &nbsp; All 8 blue balls are still there. Total balls left = 12 + 8 = 20.</p>
+<p><b>Step 3</b> &nbsp; Probability = <span class="frac"><span>12</span><span>20</span></span> = <span class="frac"><span>3</span><span>5</span></span>.</p>
+<p><b>Answer</b> &nbsp; The required probability is <span class="frac"><span>3</span><span>5</span></span>.</p>
+</div>
+<div class="lang hi" lang="hi">
+<p><b>विधि</b> &nbsp; पहली लाल गेंद वापस नहीं रखी गई। अब गिनें कि थैले में कितनी लाल गेंदें और कुल कितनी गेंदें बची हैं।</p>
+<p><b>चरण 1</b> &nbsp; बची लाल गेंदें = 13 - 1 = 12।</p>
+<p><b>चरण 2</b> &nbsp; सभी 8 नीली गेंदें अभी भी हैं। कुल बची गेंदें = 12 + 8 = 20।</p>
+<p><b>चरण 3</b> &nbsp; प्रायिकता = <span class="frac"><span>12</span><span>20</span></span> = <span class="frac"><span>3</span><span>5</span></span>।</p>
+<p><b>उत्तर</b> &nbsp; आवश्यक प्रायिकता <span class="frac"><span>3</span><span>5</span></span> है।</p>
+</div>
+<div class="lang pa" lang="pa">
+<p><b>ਵਿਧੀ</b> &nbsp; ਪਹਿਲੀ ਲਾਲ ਗੇਂਦ ਵਾਪਸ ਨਹੀਂ ਰੱਖੀ ਗਈ। ਹੁਣ ਗਿਣੋ ਕਿ ਥੈਲੇ ਵਿੱਚ ਕਿੰਨੀਆਂ ਲਾਲ ਗੇਂਦਾਂ ਤੇ ਕੁੱਲ ਕਿੰਨੀਆਂ ਗੇਂਦਾਂ ਬਚੀਆਂ ਹਨ।</p>
+<p><b>ਕਦਮ 1</b> &nbsp; ਬਾਕੀ ਲਾਲ ਗੇਂਦਾਂ = 13 - 1 = 12।</p>
+<p><b>ਕਦਮ 2</b> &nbsp; ਸਾਰੀਆਂ 8 ਨੀਲੀਆਂ ਗੇਂਦਾਂ ਅਜੇ ਵੀ ਹਨ। ਕੁੱਲ ਬਚੀਆਂ ਗੇਂਦਾਂ = 12 + 8 = 20।</p>
+<p><b>ਕਦਮ 3</b> &nbsp; ਸੰਭਾਵਨਾ = <span class="frac"><span>12</span><span>20</span></span> = <span class="frac"><span>3</span><span>5</span></span>।</p>
+<p><b>ਉੱਤਰ</b> &nbsp; ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>5</span></span> ਹੈ।</p>
+</div>
+</div></details></article>
+</div>
+</main><footer>Verification covered 1,140 answers by counting outcomes and 180 by checking the calculated count against the given fraction. Automated checks covered 3,960 language views and 76 Studio batches. The wider PRB-002 audit still flags 88 short explanations and six omitted counts in CP-008.</footer></html>

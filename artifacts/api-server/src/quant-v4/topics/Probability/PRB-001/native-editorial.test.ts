@@ -24,15 +24,15 @@ function templateProseForAudit(value: string): string {
 const library = buildPrb001NativeEditorialLibrary();
 const summary = getPrb001NativeEditorialReadinessSummary();
 
-assert.equal(PRB_001_LIBRARIES.language.length, 120);
-assert.equal(PRB_001_NATIVE_FAMILY_COUNT, 37);
-assert.equal(library.length, 240);
-assert.equal(summary.englishQlCount, 120);
-assert.equal(summary.nativeEntryCount, 240);
-assert.equal(summary.hindiEntryCount, 120);
-assert.equal(summary.punjabiEntryCount, 120);
-assert.equal(summary.familyCount, 37);
-assert.equal(summary.draftCount, 240);
+assert.equal(PRB_001_LIBRARIES.language.length, 130);
+assert.equal(PRB_001_NATIVE_FAMILY_COUNT, 47);
+assert.equal(library.length, 260);
+assert.equal(summary.englishQlCount, 130);
+assert.equal(summary.nativeEntryCount, 260);
+assert.equal(summary.hindiEntryCount, 130);
+assert.equal(summary.punjabiEntryCount, 130);
+assert.equal(summary.familyCount, 47);
+assert.equal(summary.draftCount, 260);
 assert.equal(summary.questionStudioEnabledCount, 0);
 assert.equal(summary.publiclyPublishableCount, 0);
 
@@ -130,7 +130,7 @@ assert.throws(
 const manifest = buildProbabilityMultilingualManifest();
 for (const language of ["hi", "pa"] as const) {
   const prb001Manifest = manifest.filter((entry) => entry.packageId === "PRB-001" && entry.language === language);
-  assert.equal(prb001Manifest.length, 120);
+  assert.equal(prb001Manifest.length, 130);
   assert(prb001Manifest.every((entry) => entry.localizationStatus === "PENDING_NATIVE_EDITORIAL"));
   assert(prb001Manifest.every((entry) => entry.questionStudioEnabled === false));
   assert.throws(() => assertProbabilityLanguageQuestionStudioReady(language), /not Question Studio-ready/);

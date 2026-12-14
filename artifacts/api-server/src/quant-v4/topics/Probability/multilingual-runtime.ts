@@ -1,3 +1,9 @@
+import { eventLesson } from "./shared/event-steps";
+import { countingLesson } from "./shared/teaching-calculation-remodeler";
+import { conditionalLesson } from "./shared/conditional-steps";
+import { drawLesson } from "./shared/successive-steps";
+import { selectionLesson } from "./shared/selection-steps";
+import { cardLesson } from "./shared/card-steps";
 import {
   listPrb001QuestionEntries,
   runPrb001Pipeline,
@@ -88,12 +94,7 @@ export interface ProbabilityMultilingualPreview {
 }
 
 type NativeEditorial = Prb001NativeEditorialEntry | Prb002NativeEditorialEntry;
-type NativeBindingLocalizer = (
-  value: unknown,
-  language: ProbabilityNativeLanguage,
-  context?: Record<string, unknown>,
-) => unknown;
-
+type NativeBindingLocalizer = typeof localizePrb001NativeBindingValue;
 function sourceExplanationId(source: ProbabilityQuestion): string {
   return source.explanation.explanationId;
 }
@@ -102,7 +103,7 @@ function buildNativeRenderContext(source: ProbabilityQuestion): Record<string, u
   const context: Record<string, unknown> = {
     ...source.parameters,
     answerInstruction: source.answer,
-    answerDimension: source.answerDimension,
+    answerDimension: source.parameters.answerDimension,
   };
 
   for (const [key, value] of Object.entries(source.parameters)) {
@@ -176,18 +177,18 @@ function localizeNativeVisual(
   let altText: string;
   switch (visual.strategyId) {
     case "TWO_DICE_OUTCOME_GRID":
-      title = language === "hi" ? "दो पासों के क्रमित परिणाम" : "ਦੋ ਪਾਸਿਆਂ ਦੇ ਕ੍ਰਮਿਤ ਨਤੀਜੇ";
+      title = language === "hi" ? "दो पासों के क्रमित परिणाम" : "ਦੋ ਪਾਸਿਆਂ ਦੇ ਕ੍ਰਮਿਤ ਪਰਿਣਾਮ";
       altText = language === "hi"
         ? `6 × 6 क्रमित पासा-परिणामों का ग्रिड, जिसमें ${eventWording} दर्शाया गया है।`
-        : `6 × 6 ਕ੍ਰਮਿਤ ਪਾਸਾ-ਨਤੀਜਿਆਂ ਦਾ ਗ੍ਰਿਡ, ਜਿਸ ਵਿੱਚ ${eventWording} ਦਰਸਾਇਆ ਗਿਆ ਹੈ।`;
+        : `6 × 6 ਕ੍ਰਮਿਤ ਪਾਸਾ-ਪਰਿਣਾਮਾਂ ਦਾ ਗ੍ਰਿਡ, ਜਿਸ ਵਿੱਚ ${eventWording} ਦਰਸਾਇਆ ਗਿਆ ਹੈ।`;
       break;
     case "COIN_OUTCOME_TREE": {
       const tosses = String(data.tosses ?? "");
       const leaves = Array.isArray(data.leaves) ? data.leaves.length : "";
-      title = language === "hi" ? "सिक्का परिणाम वृक्ष" : "ਸਿੱਕਾ ਨਤੀਜਾ ਦਰੱਖਤ";
+      title = language === "hi" ? "सिक्का परिणाम वृक्ष" : "ਸਿੱਕਾ ਪਰਿਣਾਮ ਦਰੱਖਤ";
       altText = language === "hi"
         ? `${tosses} सिक्का उछालों के ${leaves} क्रमित परिणामों का शाखा-वृक्ष।`
-        : `${tosses} ਸਿੱਕਾ ਉਛਾਲਾਂ ਦੇ ${leaves} ਕ੍ਰਮਿਤ ਨਤੀਜਿਆਂ ਦਾ ਸ਼ਾਖਾ-ਦਰੱਖਤ।`;
+        : `${tosses} ਸਿੱਕਾ ਉਛਾਲਾਂ ਦੇ ${leaves} ਕ੍ਰਮਿਤ ਪਰਿਣਾਮਾਂ ਦਾ ਸ਼ਾਖਾ-ਦਰੱਖਤ।`;
       break;
     }
     case "SUCCESSIVE_DRAW_TREE":
@@ -203,10 +204,10 @@ function localizeNativeVisual(
         : `ਦੋ ਚੱਕਰਾਂ ਦਾ ਵੇਨ ਮਾਡਲ, ਜਿਸ ਵਿੱਚ ${eventWording} ਨਾਲ ਸੰਬੰਧਿਤ ਖੇਤਰ ਦਰਸਾਏ ਗਏ ਹਨ।`;
       break;
     case "CARD_DECK_SUMMARY":
-      title = language === "hi" ? "मानक ताश-गड्डी सारांश" : "ਮਿਆਰੀ ਤਾਸ਼-ਗੱਡੀ ਸਾਰ";
+      title = language === "hi" ? "मानक ताश-गड्डी सारांश" : "ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚ ਪੱਤਿਆਂ ਦੀ ਗਿਣਤੀ";
       altText = language === "hi"
         ? "52 पत्तों की मानक गड्डी की आवश्यक गणनाओं का सारांश।"
-        : "52 ਪੱਤਿਆਂ ਦੀ ਮਿਆਰੀ ਗੱਡੀ ਦੀਆਂ ਲੋੜੀਂਦੀਆਂ ਗਿਣਤੀਆਂ ਦਾ ਸਾਰ।";
+        : "52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਦੀਆਂ ਲੋੜੀਂਦੀਆਂ ਗਿਣਤੀਆਂ ਦਾ ਸਾਰ।";
       break;
     case "URN_COMPOSITION_DISPLAY":
       title = language === "hi" ? "बैग में गेंदों की संरचना" : "ਬੈਗ ਵਿੱਚ ਗੇਂਦਾਂ ਦੀ ਬਣਤਰ";
@@ -376,7 +377,22 @@ export function renderProbabilityNativePreview(
     sourceQuestionId: source.questionId,
     sourceExplanationId: englishExplanationId,
     qlId: source.questionLanguageId,
-    eventWording: editorial.eventWording,
+    eventWording: source.canonicalProblemId === "PRB-CP-009"
+    ? eventLesson(source.questionLanguageId, source.solveMode, source.parameters, language).event
+    : source.canonicalProblemId === "PRB-CP-008"
+    ? countingLesson(source.questionLanguageId, source.parameters, language).event
+    : source.canonicalProblemId === "PRB-CP-007"
+    ? conditionalLesson(source.questionLanguageId, source.solveMode, source.parameters, language).event
+    : source.canonicalProblemId === "PRB-CP-006"
+    ? drawLesson(source.questionLanguageId, source.solveMode, source.parameters, language).event
+    : source.canonicalProblemId === "PRB-CP-005"
+    ? selectionLesson(source.questionLanguageId, source.solveMode, source.parameters, language).event
+    : source.canonicalProblemId === "PRB-CP-004" ? cardLesson(source.parameters, language).event
+      : source.questionLanguageId === "PRB-QL-122"
+      ? (language === "hi" ? "कम से कम एक अलार्म बजना" : "ਘੱਟੋ-ਘੱਟ ਇੱਕ ਅਲਾਰਮ ਵੱਜਣਾ")
+      : source.canonicalProblemId === "PRB-CP-002" && source.parameters.k
+        ? editorial.eventWording.replace(/\bk\b/g, String(source.parameters.k))
+        : editorial.eventWording,
     stem,
     options,
     correctIndex,

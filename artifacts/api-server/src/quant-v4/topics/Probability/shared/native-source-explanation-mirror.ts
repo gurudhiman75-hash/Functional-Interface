@@ -1,3 +1,14 @@
+import { eventLesson } from "./event-steps";
+import { countingLesson } from "./teaching-calculation-remodeler";
+import { conditionalLesson } from "./conditional-steps";
+import { drawLesson } from "./successive-steps";
+import { selectionLesson } from "./selection-steps";
+import { cardLesson } from "./card-steps";
+import { finiteWork } from "./finite-experiments";
+import { experimentSteps } from "./experiment-steps";
+import { classicalReasons } from "./classical-reasons";
+import { complementSteps } from "./complement-steps";
+import { renderProbabilityMathText } from "./math-text";
 import type { ProbabilityNativeLanguage } from "../multilingual-foundation";
 import { assertProbabilityNativeTextValid } from "../native-language-primitives";
 import type { ProbabilityQuestion } from "./types";
@@ -10,9 +21,9 @@ import {
 type Rule = readonly [source: string, hi: string, pa: string];
 
 const RULES: readonly Rule[] = [
-  ["favourable cases", "अनुकूल स्थितियाँ", "ਅਨੁਕੂਲ ਮਾਮਲੇ"],
+  ["favourable cases", "अनुकूल स्थितियाँ", "ਅਨੁਕੂਲ ਪਰਿਣਾਮ"],
   ["total equally likely cases", "कुल समान-संभावित स्थितियाँ", "ਕੁੱਲ ਬਰਾਬਰ ਸੰਭਾਵਨਾ ਵਾਲੇ ਮਾਮਲੇ"],
-  ["total cases", "कुल स्थितियाँ", "ਕੁੱਲ ਮਾਮਲੇ"],
+  ["total cases", "कुल स्थितियाँ", "ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮ"],
   ["favourable selections", "अनुकूल चयन", "ਅਨੁਕੂਲ ਚੋਣਾਂ"],
   ["total selections", "कुल चयन", "ਕੁੱਲ ਚੋਣਾਂ"],
   ["required probability", "आवश्यक प्रायिकता", "ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ"],
@@ -21,7 +32,7 @@ const RULES: readonly Rule[] = [
   ["required committees", "आवश्यक समितियाँ", "ਲੋੜੀਂਦੀਆਂ ਕਮੇਟੀਆਂ"],
   ["total committees", "कुल समितियाँ", "ਕੁੱਲ ਕਮੇਟੀਆਂ"],
   ["possible committees", "संभावित समितियाँ", "ਸੰਭਵ ਕਮੇਟੀਆਂ"],
-  ["sample space", "कुल संभावित परिणामों का समूह", "ਕੁੱਲ ਸੰਭਵ ਨਤੀਜਿਆਂ ਦਾ ਸਮੂਹ"],
+  ["sample space", "कुल संभावित परिणामों का समूह", "ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮਾਂ ਦਾ ਸਮੂਹ"],
   ["restricted total", "सीमित कुल संख्या", "ਸੀਮਿਤ ਕੁੱਲ ਗਿਣਤੀ"],
   ["restricted group", "सीमित समूह", "ਸੀਮਿਤ ਸਮੂਹ"],
   ["first condition", "पहली शर्त", "ਪਹਿਲੀ ਸ਼ਰਤ"],
@@ -35,20 +46,20 @@ const RULES: readonly Rule[] = [
   ["Section B", "खंड B", "ਭਾਗ B"],
   ["cricket", "क्रिकेट", "ਕ੍ਰਿਕਟ"],
   ["football", "फुटबॉल", "ਫੁੱਟਬਾਲ"],
-  ["face cards", "फेस कार्ड", "ਫੇਸ ਕਾਰਡ"],
-  ["face card", "फेस कार्ड", "ਫੇਸ ਕਾਰਡ"],
-  ["standard deck", "मानक ताश की गड्डी", "ਮਿਆਰੀ ਤਾਸ਼ ਦੀ ਗੱਡੀ"],
-  ["card deck", "ताश की गड्डी", "ਤਾਸ਼ ਦੀ ਗੱਡੀ"],
+  ["face cards", "फेस कार्ड", "ਤਸਵੀਰ ਵਾਲਾ ਪੱਤਾ"],
+  ["face card", "फेस कार्ड", "ਤਸਵੀਰ ਵਾਲਾ ਪੱਤਾ"],
+  ["standard deck", "मानक ताश की गड्डी", "ਮਿਆਰੀ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ"],
+  ["card deck", "ताश की गड्डी", "ਤਾਸ਼ ਦੀ ਗੁੱਟੀ"],
   ["fair tosses", "निष्पक्ष उछाल", "ਨਿਰਪੱਖ ਉਛਾਲ"],
   ["fair dice", "निष्पक्ष पासे", "ਨਿਰਪੱਖ ਪਾਸੇ"],
   ["fair die", "निष्पक्ष पासा", "ਨਿਰਪੱਖ ਪਾਸਾ"],
   ["ordered pairs", "क्रमित युग्म", "ਕ੍ਰਮਿਤ ਜੋੜੇ"],
-  ["ordered outcomes", "क्रमित परिणाम", "ਕ੍ਰਮਿਤ ਨਤੀਜੇ"],
+  ["ordered outcomes", "क्रमित परिणाम", "ਕ੍ਰਮਿਤ ਪਰਿਣਾਮ"],
   ["equally likely", "समान रूप से संभावित", "ਬਰਾਬਰ ਸੰਭਾਵਨਾ ਵਾਲੇ"],
   ["mutually exclusive", "परस्पर अपवर्ती", "ਪਰਸਪਰ ਅਲੱਗ"],
   ["independent choices", "स्वतंत्र चयन", "ਸੁਤੰਤਰ ਚੋਣਾਂ"],
   ["independent", "स्वतंत्र", "ਸੁਤੰਤਰ"],
-  ["without replacement", "बिना वापस रखे", "ਵਾਪਸ ਨਾ ਰੱਖ ਕੇ"],
+  ["without replacement", "बिना वापस रखे", "ਬਿਨਾਂ ਵਾਪਸ ਰੱਖੇ"],
   ["with replacement", "वापस रखकर", "ਵਾਪਸ ਰੱਖ ਕੇ"],
   ["not replaced", "वापस नहीं रखा गया", "ਵਾਪਸ ਨਹੀਂ ਰੱਖਿਆ ਗਿਆ"],
   ["not returned", "वापस नहीं रखी जाती", "ਵਾਪਸ ਨਹੀਂ ਰੱਖੀ ਜਾਂਦੀ"],
@@ -65,9 +76,9 @@ const RULES: readonly Rule[] = [
   ["two specified candidates", "दो निर्दिष्ट अभ्यर्थी", "ਦੋ ਨਿਰਧਾਰਤ ਉਮੀਦਵਾਰ"],
   ["two specified people", "दो निर्दिष्ट व्यक्ति", "ਦੋ ਨਿਰਧਾਰਤ ਵਿਅਕਤੀ"],
   ["unit digit", "इकाई अंक", "ਇਕਾਈ ਅੰਕ"],
-  ["even choices", "सम अंक के विकल्प", "ਜੋੜੇ ਅੰਕਾਂ ਦੀਆਂ ਚੋਣਾਂ"],
-  ["even digits", "सम अंक", "ਜੋੜੇ ਅੰਕ"],
-  ["even number", "सम संख्या", "ਜੋੜੀ ਸੰਖਿਆ"],
+  ["even choices", "सम अंक के विकल्प", "ਜਿਸਤ ਅੰਕਾਂ ਦੀਆਂ ਚੋਣਾਂ"],
+  ["even digits", "सम अंक", "ਜਿਸਤ ਅੰਕ"],
+  ["even number", "सम संख्या", "ਜਿਸਤ ਸੰਖਿਆ"],
   ["same colour", "एक ही रंग", "ਇੱਕੋ ਰੰਗ"],
   ["different colours", "अलग-अलग रंग", "ਵੱਖ-ਵੱਖ ਰੰਗ"],
   ["same face", "एक ही पक्ष", "ਇੱਕੋ ਪਾਸਾ"],
@@ -146,7 +157,7 @@ const RULES: readonly Rule[] = [
   ["stated range", "दी गई सीमा", "ਦਿੱਤੀ ਸੀਮਾ"],
   ["restricted numbers", "सीमित संख्याएँ", "ਸੀਮਿਤ ਸੰਖਿਆਵਾਂ"],
   ["required integers", "आवश्यक पूर्णांक", "ਲੋੜੀਂਦੇ ਪੂਰਨ ਅੰਕ"],
-  ["even numbers", "सम संख्याएँ", "ਜੋੜੀਆਂ ਸੰਖਿਆਵਾਂ"],
+  ["even numbers", "सम संख्याएँ", "ਜਿਸਤ ਸੰਖਿਆਵਾਂ"],
   ["integers", "पूर्णांक", "ਪੂਰਨ ਅੰਕ"],
   ["integer", "पूर्णांक", "ਪੂਰਨ ਅੰਕ"],
   ["prize-winning tickets", "इनाम वाले टिकट", "ਇਨਾਮ ਵਾਲੀਆਂ ਟਿਕਟਾਂ"],
@@ -160,31 +171,31 @@ const RULES: readonly Rule[] = [
   ["red cards", "लाल पत्ते", "ਲਾਲ ਪੱਤੇ"],
   ["cards", "पत्ते", "ਪੱਤੇ"],
   ["card", "पत्ता", "ਪੱਤਾ"],
-  ["diamonds", "डायमंड", "ਡਾਇਮੰਡ"],
-  ["diamond", "डायमंड", "ਡਾਇਮੰਡ"],
-  ["hearts", "हार्ट", "ਹਾਰਟ"],
-  ["heart", "हार्ट", "ਹਾਰਟ"],
-  ["spades", "स्पेड", "ਸਪੇਡ"],
-  ["spade", "स्पेड", "ਸਪੇਡ"],
-  ["clubs", "क्लब", "ਕਲੱਬ"],
-  ["club", "क्लब", "ਕਲੱਬ"],
+  ["diamonds", "डायमंड", "ਇੱਟ"],
+  ["diamond", "डायमंड", "ਇੱਟ"],
+  ["hearts", "हार्ट", "ਪਾਨ"],
+  ["heart", "हार्ट", "ਪਾਨ"],
+  ["spades", "स्पेड", "ਹੁਕਮ"],
+  ["spade", "स्पेड", "ਹੁਕਮ"],
+  ["clubs", "क्लब", "ਚਿੜੀ"],
+  ["club", "क्लब", "ਚਿੜੀ"],
   ["kings", "बादशाह", "ਬਾਦਸ਼ਾਹ"],
   ["king", "बादशाह", "ਬਾਦਸ਼ਾਹ"],
   ["queens", "बेगम", "ਬੇਗਮ"],
   ["queen", "बेगम", "ਬੇਗਮ"],
   ["jacks", "गुलाम", "ਗੁਲਾਮ"],
   ["jack", "गुलाम", "ਗੁਲਾਮ"],
-  ["aces", "इक्के", "ਇੱਕੇ"],
-  ["ace", "इक्का", "ਇੱਕਾ"],
+  ["aces", "इक्के", "ਯੱਕੇ"],
+  ["ace", "इक्का", "ਯੱਕਾ"],
   ["first die", "पहला पासा", "ਪਹਿਲਾ ਪਾਸਾ"],
   ["second die", "दूसरा पासा", "ਦੂਜਾ ਪਾਸਾ"],
   ["dice", "पासे", "ਪਾਸੇ"],
   ["die", "पासा", "ਪਾਸਾ"],
   ["faces", "फलक", "ਪਾਸੇ"],
   ["face", "फलक", "ਪਾਸਾ"],
-  ["different parity", "अलग सम-विषम प्रकार", "ਵੱਖ ਜੋੜਾ-ਬੇਜੋੜ ਕਿਸਮ"],
-  ["odd faces", "विषम फलक", "ਬੇਜੋੜ ਪਾਸੇ"],
-  ["even faces", "सम फलक", "ਜੋੜੇ ਪਾਸੇ"],
+  ["different parity", "अलग सम-विषम प्रकार", "ਵੱਖ ਜਿਸਤ-ਟਾਂਕ ਕਿਸਮ"],
+  ["odd faces", "विषम फलक", "ਟਾਂਕ ਪਾਸੇ"],
+  ["even faces", "सम फलक", "ਜਿਸਤ ਪਾਸੇ"],
   ["probability relation", "प्रायिकता संबंध", "ਸੰਭਾਵਨਾ ਸੰਬੰਧ"],
   ["stage probabilities", "चरण की प्रायिकताएँ", "ਪੜਾਅ ਦੀਆਂ ਸੰਭਾਵਨਾਵਾਂ"],
   ["second-stage probability", "दूसरे चरण की प्रायिकता", "ਦੂਜੇ ਪੜਾਅ ਦੀ ਸੰਭਾਵਨਾ"],
@@ -196,8 +207,8 @@ const RULES: readonly Rule[] = [
   ["numerator", "अंश", "ਅੰਸ਼"],
   ["selection", "चयन", "ਚੋਣ"],
   ["selections", "चयन", "ਚੋਣਾਂ"],
-  ["outcomes", "परिणाम", "ਨਤੀਜੇ"],
-  ["outcome", "परिणाम", "ਨਤੀਜਾ"],
+  ["outcomes", "परिणाम", "ਪਰਿਣਾਮ"],
+  ["outcome", "परिणाम", "ਪਰਿਣਾਮ"],
   ["events", "घटनाएँ", "ਘਟਨਾਵਾਂ"],
   ["event", "घटना", "ਘਟਨਾ"],
   ["condition", "शर्त", "ਸ਼ਰਤ"],
@@ -214,8 +225,8 @@ const RULES: readonly Rule[] = [
   ["posts", "पद", "ਅਹੁਦੇ"],
   ["order", "क्रम", "ਕ੍ਰਮ"],
   ["range", "सीमा", "ਸੀਮਾ"],
-  ["result", "परिणाम", "ਨਤੀਜਾ"],
-  ["results", "परिणाम", "ਨਤੀਜੇ"],
+  ["result", "परिणाम", "ਪਰਿਣਾਮ"],
+  ["results", "परिणाम", "ਪਰਿਣਾਮ"],
   ["favourable", "अनुकूल", "ਅਨੁਕੂਲ"],
   ["total", "कुल", "ਕੁੱਲ"],
   ["red", "लाल", "ਲਾਲ"],
@@ -298,7 +309,7 @@ const RULES: readonly Rule[] = [
   ["together", "साथ", "ਇਕੱਠੇ"],
   ["separately", "अलग-अलग", "ਵੱਖ-ਵੱਖ"],
   ["exactly", "ठीक", "ਠੀਕ"],
-  ["randomly", "यादृच्छिक रूप से", "ਬੇਤਰਤੀਬੀ ਨਾਲ"],
+  ["randomly", "यादृच्छिक रूप से", "ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ"],
   ["random", "यादृच्छिक", "ਬੇਤਰਤੀਬ"],
   ["selected", "चुने गए", "ਚੁਣੇ"],
   ["selecting", "चुनने पर", "ਚੁਣਨ ਤੇ"],
@@ -392,8 +403,8 @@ const EXTRA_SOURCE_EXPLANATION_RULES: readonly Rule[] = [
   ["relation", "संबंध", "ਸੰਬੰਧ"],
   ["stated", "दी गई", "ਦਿੱਤੀ"],
   ["likely", "संभावित", "ਸੰਭਾਵਨਾ ਵਾਲੇ"],
-  ["deck", "ताश की गड्डी", "ਤਾਸ਼ ਦੀ ਗੱਡੀ"],
-  ["the deck", "ताश की गड्डी", "ਤਾਸ਼ ਦੀ ਗੱਡੀ"],
+  ["deck", "ताश की गड्डी", "ਤਾਸ਼ ਦੀ ਗੁੱਟੀ"],
+  ["the deck", "ताश की गड्डी", "ਤਾਸ਼ ਦੀ ਗੁੱਟੀ"],
   ["part", "भाग", "ਹਿੱਸਾ"],
   ["marked part", "चिह्नित भाग", "ਨਿਸ਼ਾਨਿਤ ਹਿੱਸਾ"],
   ["pair", "युग्म", "ਜੋੜਾ"],
@@ -420,7 +431,7 @@ const EXTRA_SOURCE_EXPLANATION_RULES: readonly Rule[] = [
   ["based", "आधारित", "ਆਧਾਰਿਤ"],
   ["restores", "मूल स्थिति फिर बना देता है", "ਮੂਲ ਹਾਲਤ ਮੁੜ ਬਣਾ ਦਿੰਦਾ ਹੈ"],
   ["subtracted", "घटाया जाता है", "ਘਟਾਇਆ ਜਾਂਦਾ ਹੈ"],
-  ["odd", "विषम", "ਬੇਜੋੜ"],
+  ["odd", "विषम", "ਟਾਂਕ"],
   ["occur", "घटित हों", "ਘਟਣ"],
   ["occurs", "घटित होती है", "ਘਟਦੀ ਹੈ"],
   ["exclusive", "अपवर्ती", "ਅਲੱਗ"],
@@ -428,8 +439,8 @@ const EXTRA_SOURCE_EXPLANATION_RULES: readonly Rule[] = [
   ["exclusion", "बहिष्करण", "ਬਹਿਸ਼ਕਰਨ"],
   ["inclusion", "समावेशन", "ਸਮਾਵੇਸ਼"],
   ["second-stage", "दूसरे चरण की", "ਦੂਜੇ ਪੜਾਅ ਦੀ"],
-  ["even-odd", "सम-विषम", "ਜੋੜਾ-ਬੇਜੋੜ"],
-  ["odd-even", "विषम-सम", "ਬੇਜੋੜ-ਜੋੜਾ"],
+  ["even-odd", "सम-विषम", "ਜਿਸਤ-ਟਾਂਕ"],
+  ["odd-even", "विषम-सम", "ਟਾਂਕ-ਜਿਸਤ"],
   ["blue-only", "केवल नीला", "ਕੇਵਲ ਨੀਲਾ"],
   ["red-only", "केवल लाल", "ਕੇਵਲ ਲਾਲ"],
   ["all-men", "सभी पुरुष", "ਸਾਰੇ ਮਰਦ"],
@@ -517,8 +528,8 @@ const EXTRA_SOURCE_EXPLANATION_RULES: readonly Rule[] = [
   ["matter", "महत्वपूर्ण होना", "ਮਹੱਤਵਪੂਰਨ ਹੋਣਾ"],
   ["matters", "महत्वपूर्ण होता है", "ਮਹੱਤਵਪੂਰਨ ਹੁੰਦਾ ਹੈ"],
   ["marked", "चिह्नित", "ਨਿਸ਼ਾਨਿਤ"],
-  ["suit", "सूट", "ਸੂਟ"],
-  ["suits", "सूट", "ਸੂਟ"],
+  ["suit", "निशान", "ਕਿਸਮ"],
+  ["suits", "निशान", "ਕਿਸਮਾਂ"],
   ["rank", "रैंक", "ਰੈਂਕ"],
   ["ranks", "रैंक", "ਰੈਂਕ"],
   ["question", "प्रश्न", "ਪ੍ਰਸ਼ਨ"],
@@ -564,7 +575,7 @@ const EXTRA_SOURCE_EXPLANATION_RULES: readonly Rule[] = [
   ["produces", "बनाता है", "ਬਣਾਉਂਦਾ ਹੈ"],
   ["form", "बनाएँ", "ਬਣਾਓ"],
   ["forms", "बनाता है", "ਬਣਾਉਂਦਾ ਹੈ"],
-  ["parity", "सम-विषम प्रकार", "ਜੋੜਾ-ਬੇਜੋੜ ਕਿਸਮ"],
+  ["parity", "सम-विषम प्रकार", "ਜਿਸਤ-ਟਾਂਕ ਕਿਸਮ"],
   ["distinguishable", "पहचाने जा सकने वाले", "ਪਛਾਣਯੋਗ"],
   ["included", "शामिल", "ਸ਼ਾਮਲ"],
   ["draws", "चयन", "ਚੋਣਾਂ"],
@@ -629,8 +640,8 @@ const CLAUSE_RULES: readonly Rule[] = [
   ["A committee is an unordered selection", "समिति का चयन क्रमरहित होता है", "ਕਮੇਟੀ ਦੀ ਚੋਣ ਵਿੱਚ ਕ੍ਰਮ ਮਹੱਤਵਪੂਰਨ ਨਹੀਂ ਹੁੰਦਾ"],
   ["Choose the required women and men separately with combinations, then multiply the independent choices", "आवश्यक महिलाओं और पुरुषों को अलग-अलग संचय से चुनें, फिर दोनों चयन के तरीकों को गुणा करें", "ਲੋੜੀਂਦੀਆਂ ਔਰਤਾਂ ਅਤੇ ਮਰਦਾਂ ਨੂੰ ਵੱਖ-ਵੱਖ ਸੰਚਯ ਨਾਲ ਚੁਣੋ, ਫਿਰ ਦੋਵਾਂ ਚੋਣਾਂ ਦੇ ਤਰੀਕਿਆਂ ਨੂੰ ਗੁਣਾ ਕਰੋ"],
   ["Position matters, so use permutations", "स्थान का क्रम महत्वपूर्ण है, इसलिए क्रमचय का उपयोग करें", "ਸਥਾਨ ਦਾ ਕ੍ਰਮ ਮਹੱਤਵਪੂਰਨ ਹੈ, ਇਸ ਲਈ ਕ੍ਰਮਚਯ ਵਰਤੋ"],
-  ["For an even number, first fix an even unit digit and then arrange the remaining digits", "सम संख्या के लिए पहले इकाई स्थान पर सम अंक तय करें, फिर बाकी अंकों को व्यवस्थित करें", "ਜੋੜੀ ਸੰਖਿਆ ਲਈ ਪਹਿਲਾਂ ਇਕਾਈ ਸਥਾਨ ਤੇ ਜੋੜਾ ਅੰਕ ਨਿਰਧਾਰਤ ਕਰੋ, ਫਿਰ ਬਾਕੀ ਅੰਕ ਲਗਾਓ"],
-  ["Treat the outcomes as ordered pairs", "परिणामों को क्रमित युग्म मानें", "ਨਤੀਜਿਆਂ ਨੂੰ ਕ੍ਰਮਿਤ ਜੋੜੇ ਮੰਨੋ"],
+  ["For an even number, first fix an even unit digit and then arrange the remaining digits", "सम संख्या के लिए पहले इकाई स्थान पर सम अंक तय करें, फिर बाकी अंकों को व्यवस्थित करें", "ਜਿਸਤ ਸੰਖਿਆ ਲਈ ਪਹਿਲਾਂ ਇਕਾਈ ਸਥਾਨ ਤੇ ਜਿਸਤ ਅੰਕ ਨਿਰਧਾਰਤ ਕਰੋ, ਫਿਰ ਬਾਕੀ ਅੰਕ ਲਗਾਓ"],
+  ["Treat the outcomes as ordered pairs", "परिणामों को क्रमित युग्म मानें", "ਪਰਿਣਾਮਾਂ ਨੂੰ ਕ੍ਰਮਿਤ ਜੋੜੇ ਮੰਨੋ"],
   ["The events are independent, so multiply their probabilities to obtain the probability that both occur", "घटनाएँ स्वतंत्र हैं, इसलिए दोनों के एक साथ घटित होने की प्रायिकता के लिए उनकी प्रायिकताओं को गुणा करें", "ਘਟਨਾਵਾਂ ਸੁਤੰਤਰ ਹਨ, ਇਸ ਲਈ ਦੋਵੇਂ ਇਕੱਠੇ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਲਈ ਉਨ੍ਹਾਂ ਦੀਆਂ ਸੰਭਾਵਨਾਵਾਂ ਨੂੰ ਗੁਣਾ ਕਰੋ"],
   ["The events are mutually exclusive, so add their probabilities; there is no overlap to subtract", "घटनाएँ परस्पर अपवर्ती हैं, इसलिए उनकी प्रायिकताएँ जोड़ें; घटाने के लिए कोई साझा भाग नहीं है", "ਘਟਨਾਵਾਂ ਪਰਸਪਰ ਅਲੱਗ ਹਨ, ਇਸ ਲਈ ਉਨ੍ਹਾਂ ਦੀਆਂ ਸੰਭਾਵਨਾਵਾਂ ਜੋੜੋ; ਘਟਾਉਣ ਲਈ ਕੋਈ ਸਾਂਝਾ ਹਿੱਸਾ ਨਹੀਂ"],
   ["The required event is the overlap of the two groups; compare that overlap with the complete group", "आवश्यक घटना दोनों समूहों का साझा भाग है; उसकी संख्या की तुलना पूरे समूह से करें", "ਲੋੜੀਂਦੀ ਘਟਨਾ ਦੋਵੇਂ ਸਮੂਹਾਂ ਦਾ ਸਾਂਝਾ ਹਿੱਸਾ ਹੈ; ਇਸ ਦੀ ਗਿਣਤੀ ਦੀ ਤੁਲਨਾ ਪੂਰੇ ਸਮੂਹ ਨਾਲ ਕਰੋ"],
@@ -688,6 +699,11 @@ function localizeRole(role: string, step: string | undefined, language: Probabil
 }
 
 function translateBody(value: string, language: ProbabilityNativeLanguage): string {
+  for (const [en, hi, pa] of Object.values(classicalReasons)) {
+    if (value.startsWith(en + " ")) {
+      return (language === "hi" ? hi : pa) + " " + translateBody(value.slice(en.length + 1), language);
+    }
+  }
   const natural = naturalizeProbabilityExplanationBody(value, language);
   if (natural !== null) return natural;
   const equallyPossible = value.match(/^Thus, (\d+) of the (\d+) equally possible (marbles|balls|pens|coloured stones) are favourable\.$/iu);
@@ -737,15 +753,17 @@ function mathSegments(value: string): string[] {
   return [...value.matchAll(MATH)].map((match) => match[0]!);
 }
 
-function translateSourceLine(sourceLine: string, language: ProbabilityNativeLanguage): string {
+function translateSourceLine(sourceLine: string, language: ProbabilityNativeLanguage, authoredBody?: string): string {
   const protectedLine = protectMath(sourceLine, language);
   const match = protectedLine.text.match(ROLE);
   if (!match) throw new Error(`Probability English explanation line has unsupported structure: ${sourceLine}`);
   const role = match[1]!;
   const step = match[2];
   const body = match[3]!;
-  const translatedBody = translateBody(body, language);
-  const nativeLine = restoreMath(`${localizeRole(role, step, language)} — ${translatedBody}`, protectedLine.math);
+  const translatedBody = authoredBody === undefined
+    ? restoreMath(translateBody(body, language), protectedLine.math)
+    : localizeProbabilityExplanationMathSegment(renderProbabilityMathText(authoredBody), language);
+  const nativeLine = `${localizeRole(role, step, language)} — ${translatedBody}`;
 
   const canonicalNativeMath = mathSegments(nativeLine).map((segment) =>
     canonicalizeProbabilityExplanationMathSegment(segment, language));
@@ -821,12 +839,29 @@ export function renderNativeSourceExplanationLines(
   language: ProbabilityNativeLanguage,
 ): string[] {
   const english = [...source.explanation.lines];
+  const authored = source.canonicalProblemId === "PRB-CP-009"
+    ? eventLesson(source.questionLanguageId, source.solveMode, source.parameters, language).lines
+    : source.canonicalProblemId === "PRB-CP-008"
+    ? countingLesson(source.questionLanguageId, source.parameters, language).lines
+    : source.canonicalProblemId === "PRB-CP-007"
+    ? conditionalLesson(source.questionLanguageId, source.solveMode, source.parameters, language).lines
+    : source.canonicalProblemId === "PRB-CP-006"
+    ? drawLesson(source.questionLanguageId, source.solveMode, source.parameters, language).lines
+    : source.canonicalProblemId === "PRB-CP-005"
+    ? selectionLesson(source.questionLanguageId, source.solveMode, source.parameters, language).lines
+    : source.canonicalProblemId === "PRB-CP-004" ? cardLesson(source.parameters, language).lines
+    : source.parameters.finiteCase ? finiteWork(source.parameters, language).lines
+    : source.canonicalProblemId === "PRB-CP-002"
+    ? complementSteps(source.solveMode, source.parameters, language)
+    : source.canonicalProblemId === "PRB-CP-003"
+      ? experimentSteps(source.solveMode, source.parameters, language) : undefined;
+  if (authored && authored.length !== english.length - 1) throw new Error(`${source.canonicalProblemId} solution length mismatch`);
   const native = naturalizeFinalPunjabiSelectionPhrases(
     language,
     preserveNamedHumanContext(
       source,
       language,
-      english.map((line) => translateSourceLine(line, language)),
+      english.map((line, i) => translateSourceLine(line, language, authored?.[i])),
     ),
   );
   if (native.length !== english.length) {

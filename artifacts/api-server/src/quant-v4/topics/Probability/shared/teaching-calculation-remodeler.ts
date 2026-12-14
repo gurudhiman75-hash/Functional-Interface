@@ -1,10 +1,4 @@
-import type { GeneratedParameters, ProbabilityTaskRegistryEntry, SolvedProbability } from "./types";
-
-function numberValue(parameters: GeneratedParameters, key: string, fallback = 0): number {
-  const value = parameters[key];
-  return typeof value === "number" ? value : fallback;
-}
-
+import { rational, rationalText } from "./rational";
 function choose(total: number, selected: number): number {
   if (selected < 0 || selected > total) return 0;
   let result = 1;
@@ -21,13 +15,6 @@ function factorial(value: number): number {
   return result;
 }
 
-function gcd(left: number, right: number): number {
-  let a = Math.abs(left);
-  let b = Math.abs(right);
-  while (b !== 0) [a, b] = [b, a % b];
-  return a || 1;
-}
-
 function productText(values: number[]): string {
   return values.join(" × ");
 }
@@ -36,39 +23,25 @@ function descendingProduct(start: number, count: number): number[] {
   return Array.from({ length: count }, (_, index) => start - index);
 }
 
-function plural(count: number, singular: string, pluralForm = `${singular}s`): string {
+function plural(
+  count: number,
+  singular: string,
+  pluralForm = `${singular}s`,
+): string {
   return count === 1 ? singular : pluralForm;
-}
-
-function qlNumber(entry: ProbabilityTaskRegistryEntry): number {
-  const match = entry.qlId.match(/(\d+)$/);
-  return match ? Number(match[1]) : 0;
-}
-
-interface ObjectContext {
-  item: string;
-  singular: string;
-}
-
-function objectContext(entry: ProbabilityTaskRegistryEntry): ObjectContext {
-  const contexts: ObjectContext[] = [
-    { item: "balls", singular: "ball" },
-    { item: "marbles", singular: "marble" },
-    { item: "pens", singular: "pen" },
-    { item: "coloured stones", singular: "stone" },
-  ];
-  return contexts[qlNumber(entry) % contexts.length]!;
 }
 
 function combinationExpansion(total: number, selected: number): string {
   const result = choose(total, selected);
-  if (selected === 0 || selected === total) return `C(${total},${selected}) = 1.`;
-  if (selected === 1 || selected === total - 1) return `C(${total},${selected}) = ${total}.`;
+  if (selected === 0 || selected === total)
+    return `C(${total},${selected}) = 1.`;
+  if (selected === 1 || selected === total - 1)
+    return `C(${total},${selected}) = ${total}.`;
 
   const compactSelected = Math.min(selected, total - selected);
   const numerator = descendingProduct(total, compactSelected);
   const denominator = descendingProduct(compactSelected, compactSelected);
-  return `C(${total},${selected}) = ${total}!/(${selected}! × ${total - selected}!) = (${productText(numerator)})/(${productText(denominator)}) = ${result}.`;
+  return `C(${total},${selected}) = (${productText(numerator)})/(${productText(denominator)}) = ${result}.`;
 }
 
 function permutationExpansion(total: number, selected: number): string {
@@ -77,220 +50,395 @@ function permutationExpansion(total: number, selected: number): string {
   return `${total}P${selected} = ${total}!/${total - selected}! = ${productText(factors)} = ${result}.`;
 }
 
-function probabilityClosing(lines: string[], favourable: number, total: number, answer: string, stepNumber: number): void {
-  lines.push(`Step ${stepNumber} — Probability = favourable cases ÷ total cases = ${favourable}/${total}.`);
-  const divisor = gcd(favourable, total);
-  if (divisor > 1) {
-    lines.push(`Simplification — Divide the numerator and denominator by ${divisor}: (${favourable} ÷ ${divisor})/(${total} ÷ ${divisor}) = ${answer}.`);
-  }
-}
-
-function simultaneousSelectionExplanation(
-  entry: ProbabilityTaskRegistryEntry,
-  parameters: GeneratedParameters,
-  solved: SolvedProbability,
-): string[] {
-  const mode = entry.solveMode;
-  const red = numberValue(parameters, "red");
-  const blue = numberValue(parameters, "blue");
-  const draw = numberValue(parameters, "draw", 2);
-  const context = objectContext(entry);
-  const totalItems = red + blue;
-  const totalSelections = choose(totalItems, draw);
-  const favourable = Number(solved.evidence.favourableOutcomeCount ?? 0n);
-  const lines: string[] = [
-    `Method — Since the ${context.item} are selected together, order does not matter. Use C(n,r) = n!/[r!(n-r)!], then use probability = favourable selections ÷ total selections.`,
-    `Step 1 — Total possible selections of ${context.item} = C(${totalItems},${draw}).`,
-    `Step 2 — ${combinationExpansion(totalItems, draw)}`,
-  ];
-
-  let nextStep = 3;
-  if (mode === "findSimultaneousSameTypeProbability") {
-    const redWays = choose(red, draw);
-    const blueWays = choose(blue, draw);
-    lines.push(`Step ${nextStep} — Red-only ${context.item}: ${combinationExpansion(red, draw)}`);
-    nextStep += 1;
-    lines.push(`Step ${nextStep} — Blue-only ${context.item}: ${combinationExpansion(blue, draw)}`);
-    nextStep += 1;
-    lines.push(`Step ${nextStep} — Favourable selections of ${context.item} = ${redWays} + ${blueWays} = ${favourable}.`);
-    nextStep += 1;
-  } else if (mode === "findSimultaneousDifferentTypeProbability" && draw === 2) {
-    const redWays = choose(red, 1);
-    const blueWays = choose(blue, 1);
-    lines.push(`Step ${nextStep} — Choose 1 red ${context.singular} and 1 blue ${context.singular}: C(${red},1) × C(${blue},1) = ${redWays} × ${blueWays} = ${favourable}.`);
-    nextStep += 1;
-  } else if (mode === "findSimultaneousDifferentTypeProbability") {
-    const allRed = choose(red, draw);
-    const allBlue = choose(blue, draw);
-    lines.push(`Step ${nextStep} — All-red selections of ${context.item}: ${combinationExpansion(red, draw)}`);
-    nextStep += 1;
-    lines.push(`Step ${nextStep} — All-blue selections of ${context.item}: ${combinationExpansion(blue, draw)}`);
-    nextStep += 1;
-    lines.push(`Step ${nextStep} — Favourable selections of ${context.item} = ${totalSelections} - ${allRed} - ${allBlue} = ${favourable}.`);
-    nextStep += 1;
-  } else if (["findExactCompositionProbability", "findSelectionProbabilityUsingCombination"].includes(mode)) {
-    const exactRed = numberValue(parameters, "exactRed", 1);
-    const exactBlue = draw - exactRed;
-    const redWays = choose(red, exactRed);
-    const blueWays = choose(blue, exactBlue);
-    lines.push(`Step ${nextStep} — Ways to choose the red ${context.item}: ${combinationExpansion(red, exactRed)}`);
-    nextStep += 1;
-    lines.push(`Step ${nextStep} — Ways to choose the blue ${context.item}: ${combinationExpansion(blue, exactBlue)}`);
-    nextStep += 1;
-    lines.push(`Step ${nextStep} — Favourable selections of ${context.item} = ${redWays} × ${blueWays} = ${favourable}.`);
-    nextStep += 1;
-  } else if (mode === "findNoObjectOfTypeProbability") {
-    lines.push(`Step ${nextStep} — No red ${context.singular} means all selected ${context.item} are blue: ${combinationExpansion(blue, draw)}`);
-    nextStep += 1;
-  } else if (mode === "findAtLeastOneObjectOfType") {
-    const allBlue = choose(blue, draw);
-    lines.push(`Step ${nextStep} — Use the complement. Selections of ${context.item} with no red ${context.singular}: ${combinationExpansion(blue, draw)}`);
-    nextStep += 1;
-    lines.push(`Step ${nextStep} — Favourable selections of ${context.item} = ${totalSelections} - ${allBlue} = ${favourable}.`);
-    nextStep += 1;
-  }
-
-  probabilityClosing(lines, favourable, totalSelections, solved.exactDisplay, nextStep);
-  lines.push(`Key point — C(n,r) is used because selecting the same ${context.item} in a different order does not create a new selection.`);
-  lines.push(`Answer — The required probability is ${solved.exactDisplay}.`);
-  return lines;
-}
-
-function committeeExplanation(
-  entry: ProbabilityTaskRegistryEntry,
-  parameters: GeneratedParameters,
-  solved: SolvedProbability,
-): string[] {
-  const mode = entry.solveMode;
-  const men = numberValue(parameters, "men");
-  const women = numberValue(parameters, "women");
-  const committeeSize = numberValue(parameters, "committeeSize");
-  const requiredWomen = numberValue(parameters, "requiredWomen", 1);
-  const requiredMen = committeeSize - requiredWomen;
-  const totalPeople = men + women;
-  const totalCommittees = choose(totalPeople, committeeSize);
-  const womenLabel = plural(requiredWomen, "woman", "women");
-  const menLabel = plural(requiredMen, "man", "men");
-  const lines: string[] = [
-    "Method — A committee is an unordered selection. Use C(n,r) = n!/[r!(n-r)!]. For a probability, divide the number of required committees by the total number of committees.",
-  ];
-
-  if (mode === "findReverseCountFromProbability") {
-    const womenWays = choose(women, requiredWomen);
-    const menWays = choose(men, requiredMen);
-    lines.push(`Step 1 — Choose ${requiredWomen} ${womenLabel} from ${women}: ${combinationExpansion(women, requiredWomen)}`);
-    lines.push(`Step 2 — Choose ${requiredMen} ${menLabel} from ${men}: ${combinationExpansion(men, requiredMen)}`);
-    lines.push(`Step 3 — Required committees = ${womenWays} × ${menWays} = ${solved.exactDisplay}.`);
-    lines.push("Key point — The order in which committee members are named is irrelevant, so each committee must be counted only once.");
-    lines.push(`Answer — The required number is ${solved.exactDisplay}.`);
-    return lines;
-  }
-
-  lines.push(`Step 1 — Total committees = C(${totalPeople},${committeeSize}).`);
-  lines.push(`Step 2 — ${combinationExpansion(totalPeople, committeeSize)}`);
-
-  if (mode === "findRestrictedSelectionProbability") {
-    const excluded = choose(men, committeeSize);
-    const favourable = totalCommittees - excluded;
-    lines.push(`Step 3 — Use the complement. Committees containing no woman are all-men committees: ${combinationExpansion(men, committeeSize)}`);
-    lines.push(`Step 4 — Committees with at least one woman = ${totalCommittees} - ${excluded} = ${favourable}.`);
-    probabilityClosing(lines, favourable, totalCommittees, solved.exactDisplay, 5);
-  } else {
-    const womenWays = choose(women, requiredWomen);
-    const menWays = choose(men, requiredMen);
-    const favourable = womenWays * menWays;
-    lines.push(`Step 3 — Choose ${requiredWomen} ${womenLabel} from ${women}: ${combinationExpansion(women, requiredWomen)}`);
-    lines.push(`Step 4 — Choose ${requiredMen} ${menLabel} from ${men}: ${combinationExpansion(men, requiredMen)}`);
-    lines.push(`Step 5 — Required committees = ${womenWays} × ${menWays} = ${favourable}.`);
-    probabilityClosing(lines, favourable, totalCommittees, solved.exactDisplay, 6);
-  }
-
-  lines.push("Key point — Combinations count each committee once because changing the order of the same members does not create a different committee.");
-  lines.push(`Answer — The required probability is ${solved.exactDisplay}.`);
-  return lines;
-}
-
-function arrangementExplanation(
-  entry: ProbabilityTaskRegistryEntry,
-  parameters: GeneratedParameters,
-  solved: SolvedProbability,
-): string[] | null {
-  const mode = entry.solveMode;
-  if (mode === "findTogetherOrApartProbability") {
-    const people = numberValue(parameters, "people");
-    const relation = typeof parameters.relation === "string" ? parameters.relation : "TOGETHER";
-    const total = factorial(people);
-    const adjacent = 2 * factorial(people - 1);
-    const favourable = relation === "APART" ? total - adjacent : adjacent;
-    const lines = [
-      "Method — For n distinct people, total linear arrangements = n!. To count two specified people together, treat them as one block and multiply by 2 for their internal order.",
-      `Step 1 — Total arrangements = ${people}! = ${productText(descendingProduct(people, people))} = ${total}.`,
-      `Step 2 — Adjacent arrangements = 2 × ${people - 1}! = 2 × ${productText(descendingProduct(people - 1, people - 1))} = ${adjacent}.`,
+export function countingLesson(
+  ql: string,
+  p: Readonly<Record<string, unknown>>,
+  lang: "en" | "hi" | "pa",
+) {
+  const id = Number(ql.slice(-3)),
+    t = (en: string, hi: string, pa: string) => ({ en, hi, pa })[lang];
+  const finish = (stem: string, event: string, steps: string[]) => ({
+    stem,
+    event,
+    lines: steps.map((x) => x.replace(/\.$/, "") + t(".", "।", "।")),
+  });
+  const prob = (f: number, n: number) =>
+    t("Probability", "प्रायिकता", "ਸੰਭਾਵਨਾ") +
+    " = " +
+    f +
+    "/" +
+    n +
+    (rationalText(rational(f, n)) !== f + "/" + n
+      ? " = " + rationalText(rational(f, n))
+      : "");
+  const m = Number(p.men),
+    w = Number(p.women),
+    n = m + w,
+    r = Number(p.committeeSize),
+    k = Number(p.requiredWomen);
+  if (r) {
+    const total = choose(n, r),
+      allMen = choose(m, r),
+      withWomen = total - allMen,
+      a = choose(w, k),
+      b = choose(m, r - k),
+      f = a * b,
+      fraction = rationalText(rational(f, total));
+    const women = t(
+        `${k} ${plural(k, "woman", "women")}`,
+        k === 1 ? "1 महिला" : k + " महिलाएँ",
+        k === 1 ? "1 ਔਰਤ" : k + " ਔਰਤਾਂ",
+      ),
+      men = t(
+        `${r - k} ${plural(r - k, "man", "men")}`,
+        r - k + " पुरुष",
+        r - k + " ਆਦਮੀ",
+      );
+    const intro = t(
+      (
+        {
+          701: `A group of ${m} men and ${w} women chooses a committee of ${r} at random.`,
+          702: `A committee of ${r} is chosen at random from ${m} men and ${w} women.`,
+          707: `A group has ${m} men and ${w} women. A committee of ${r} is chosen at random.`,
+          708: `A committee of ${r} is chosen at random from ${m} men and ${w} women.`,
+          709: `A committee needs ${r} members. They are chosen at random from ${m} men and ${w} women.`,
+          710: `There are ${m} men and ${w} women in a group. A committee of ${r} is chosen at random from this group.`,
+          715: `A club has ${m} men and ${w} women. It chooses ${r} members at random for a committee.`,
+          716: `A club of ${m} men and ${w} women selects a committee of ${r} at random.`,
+          717: `A club selects ${r} people at random from its ${m} men and ${w} women to form a committee.`,
+          718: `A club chooses a committee of ${r} at random from ${m} men and ${w} women.`,
+          723: `A committee of ${r} is chosen at random from ${m} men and ${w} women.`,
+          724: `A group has ${m} men and ${w} women. A committee of ${r} is chosen at random from this group.`,
+          725: `There are ${m} men and ${w} women on a list. A committee of ${r} is chosen at random from the list.`,
+          726: `A committee needs ${r} members. The members are chosen at random from ${m} men and ${w} women.`,
+        } as Record<number, string>
+      )[id]!,
+      `${m} पुरुषों और ${w} महिलाओं में से ${r} सदस्यों की एक समिति यादृच्छिक रूप से चुनी जाती है।`,
+      `${m} ਆਦਮੀਆਂ ਅਤੇ ${w} ਔਰਤਾਂ ਵਿੱਚੋਂ ${r} ਮੈਂਬਰਾਂ ਦੀ ਇੱਕ ਕਮੇਟੀ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੀ ਜਾਂਦੀ ਹੈ।`,
+    );
+    const count = [
+      t("Total people", "कुल लोग", "ਕੁੱਲ ਲੋਕ") + ` = ${m} + ${w} = ${n}`,
+      t(
+        `The same ${r} people can be listed in ${r}! = ${factorial(r)} different orders. Divide by ${factorial(r)} to count each committee once`,
+        `उन्हीं ${r} लोगों के नाम ${r}! = ${factorial(r)} अलग-अलग क्रम में लिख सकते हैं। हर समिति को एक बार गिनने के लिए ${factorial(r)} से भाग दें`,
+        `ਉਨ੍ਹਾਂ ਹੀ ${r} ਜਣਿਆਂ ਦੇ ਨਾਂ ${r}! = ${factorial(r)} ਵੱਖ-ਵੱਖ ਕ੍ਰਮਾਂ ਵਿੱਚ ਲਿਖ ਸਕਦੇ ਹਾਂ। ਹਰ ਕਮੇਟੀ ਨੂੰ ਇੱਕ ਵਾਰ ਗਿਣਨ ਲਈ ${factorial(r)} ਨਾਲ ਭਾਗ ਦਿਓ`,
+      ),
+      t("Total committees", "कुल समितियाँ", "ਕੁੱਲ ਕਮੇਟੀਆਂ") +
+        " = " +
+        combinationExpansion(n, r),
     ];
-    if (relation === "APART") lines.push(`Step 3 — Non-adjacent arrangements = ${total} - ${adjacent} = ${favourable}.`);
-    probabilityClosing(lines, favourable, total, solved.exactDisplay, relation === "APART" ? 4 : 3);
-    lines.push("Key point — The two specified people can appear inside the block in either order.");
-    lines.push(`Answer — The required probability is ${solved.exactDisplay}.`);
-    return lines;
+    if ([708, 716, 724].includes(id)) {
+      const { numerator, denominator } = rational(f, total),
+        num = Number(numerator),
+        den = Number(denominator);
+      return finish(
+        intro +
+          t(
+            ` The probability that the committee includes exactly 1 woman is ${fraction}. How many different committees meet this requirement?`,
+            ` समिति में ठीक 1 महिला होने की प्रायिकता ${fraction} है। ऐसी कितनी अलग-अलग समितियाँ बन सकती हैं?`,
+            ` ਕਮੇਟੀ ਵਿੱਚ ਠੀਕ 1 ਔਰਤ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ${fraction} ਹੈ। ਅਜਿਹੀਆਂ ਕਿੰਨੀਆਂ ਵੱਖ-ਵੱਖ ਕਮੇਟੀਆਂ ਬਣ ਸਕਦੀਆਂ ਹਨ?`,
+          ),
+        t("exactly one woman", "ठीक एक महिला", "ਠੀਕ ਇੱਕ ਔਰਤ"),
+        [
+          t(
+            `For every ${den} committees, ${num} ${num === 1 ? "has" : "have"} exactly one woman. Multiply the total number of committees by ${fraction}`,
+            `हर ${den} समितियों में से ${num} में ठीक एक महिला है। इसलिए कुल समितियों की संख्या को ${fraction} से गुणा करें`,
+            `ਹਰ ${den} ਕਮੇਟੀਆਂ ਵਿੱਚੋਂ ${num} ਵਿੱਚ ਠੀਕ ਇੱਕ ਔਰਤ ਹੈ। ਇਸ ਲਈ ਕੁੱਲ ਕਮੇਟੀਆਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ${fraction} ਨਾਲ ਗੁਣਾ ਕਰੋ`,
+          ),
+          ...count,
+          t(
+            "Given probability",
+            "प्रश्न में दी गई प्रायिकता",
+            "ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੀ ਗਈ ਸੰਭਾਵਨਾ",
+          ) +
+            " = " +
+            fraction,
+          t(
+            "Required committees",
+            "ठीक एक महिला वाली समितियाँ",
+            "ਠੀਕ ਇੱਕ ਔਰਤ ਵਾਲੀਆਂ ਕਮੇਟੀਆਂ",
+          ) + ` = ${total} × ${fraction} = (${total} ÷ ${den}) × ${num} = ${f}`,
+        ],
+      );
+    }
+    if ([707, 715, 723].includes(id))
+      return finish(
+        intro +
+          t(
+            " What is the probability that the committee includes at least one woman?",
+            " समिति में कम से कम एक महिला होने की प्रायिकता क्या है?",
+            " ਕਮੇਟੀ ਵਿੱਚ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਔਰਤ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?",
+          ),
+        t("at least one woman", "कम से कम एक महिला", "ਘੱਟੋ-ਘੱਟ ਇੱਕ ਔਰਤ"),
+        [
+          t(
+            "Count all committees, then subtract those made up entirely of men. Every committee left has at least one woman",
+            "कुल समितियों में से केवल पुरुषों वाली समितियाँ घटाएँ। बची हुई हर समिति में कम से कम एक महिला होगी",
+            "ਕੁੱਲ ਕਮੇਟੀਆਂ ਵਿੱਚੋਂ ਸਿਰਫ਼ ਆਦਮੀਆਂ ਵਾਲੀਆਂ ਕਮੇਟੀਆਂ ਘਟਾਓ। ਬਾਕੀ ਹਰ ਕਮੇਟੀ ਵਿੱਚ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਔਰਤ ਹੋਵੇਗੀ",
+          ),
+          ...count,
+          t(
+            "Committees with only men",
+            "केवल पुरुषों वाली समितियाँ",
+            "ਸਿਰਫ਼ ਆਦਮੀਆਂ ਵਾਲੀਆਂ ਕਮੇਟੀਆਂ",
+          ) +
+            " = " +
+            combinationExpansion(m, r),
+          t(
+            "Committees with at least one woman",
+            "कम से कम एक महिला वाली समितियाँ",
+            "ਘੱਟੋ-ਘੱਟ ਇੱਕ ਔਰਤ ਵਾਲੀਆਂ ਕਮੇਟੀਆਂ",
+          ) + ` = ${total} - ${allMen} = ${withWomen}`,
+          prob(withWomen, total),
+        ],
+      );
+    return finish(
+      intro +
+        t(
+          ` What is the probability that the committee includes exactly ${women}?`,
+          ` समिति में ठीक ${women} होने की प्रायिकता क्या है?`,
+          ` ਕਮੇਟੀ ਵਿੱਚ ਠੀਕ ${women} ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`,
+        ),
+      women,
+      [
+        t(
+          `The committee needs ${women} and ${men}. Count the ways to choose each group separately, then multiply the two counts`,
+          `समिति में ${women} और ${men} चाहिए। महिलाओं और पुरुषों को चुनने के तरीके अलग-अलग गिनें, फिर दोनों संख्याओं को गुणा करें`,
+          `ਕਮੇਟੀ ਵਿੱਚ ${women} ਅਤੇ ${men} ਚਾਹੀਦੇ ਹਨ। ਔਰਤਾਂ ਤੇ ਆਦਮੀਆਂ ਨੂੰ ਚੁਣਨ ਦੇ ਤਰੀਕੇ ਵੱਖ-ਵੱਖ ਗਿਣੋ, ਫਿਰ ਦੋਵੇਂ ਗਿਣਤੀਆਂ ਗੁਣਾ ਕਰੋ`,
+        ),
+        ...count,
+        t(
+          `Ways to choose ${women}`,
+          `${women} चुनने के तरीके`,
+          `${women} ਚੁਣਨ ਦੇ ਤਰੀਕੇ`,
+        ) +
+          " = " +
+          combinationExpansion(w, k),
+        t(`Ways to choose ${men}`, `${men} चुनने के तरीके`, `${men} ਚੁਣਨ ਦੇ ਤਰੀਕੇ`) +
+          " = " +
+          combinationExpansion(m, r - k),
+        t(
+          "Committees with exactly " + women,
+          "ठीक " + women + " वाली समितियाँ",
+          "ਠੀਕ " + women + " ਵਾਲੀਆਂ ਕਮੇਟੀਆਂ",
+        ) + ` = ${a} × ${b} = ${f}`,
+        prob(f, total),
+      ],
+    );
   }
-
-  if (mode === "findNumberFormationProbability") {
-    const minDigit = numberValue(parameters, "minDigit", 1);
-    const maxDigit = numberValue(parameters, "maxDigit");
-    const length = numberValue(parameters, "length");
-    const availableDigits = maxDigit - minDigit + 1;
-    const evenDigits = Array.from({ length: availableDigits }, (_, index) => minDigit + index).filter((digit) => digit % 2 === 0).length;
-    const total = descendingProduct(availableDigits, length).reduce((product, value) => product * value, 1);
-    const remainingWays = descendingProduct(availableDigits - 1, length - 1).reduce((product, value) => product * value, 1);
-    const favourable = evenDigits * remainingWays;
-    const lines = [
-      "Method — Without repetition, use nPr = n!/(n-r)! for ordered digit arrangements. An even number must have an even final digit.",
-      `Step 1 — Total numbers: ${permutationExpansion(availableDigits, length)}`,
-      `Step 2 — The final digit has ${evenDigits} even choices. After fixing it, the other ${length - 1} places can be filled in ${remainingWays} ways.`,
-      `Step 3 — Favourable even numbers = ${evenDigits} × ${remainingWays} = ${favourable}.`,
-    ];
-    probabilityClosing(lines, favourable, total, solved.exactDisplay, 4);
-    lines.push("Key point — Position matters in a number, so permutations—not combinations—are required.");
-    lines.push(`Answer — The required probability is ${solved.exactDisplay}.`);
-    return lines;
+  if (p.people) {
+    const size = Number(p.people),
+      total = factorial(size),
+      rest = factorial(size - 1),
+      pair = 2 * rest;
+    const all =
+      t(
+        "Ways to line up everyone",
+        "सभी को कतार में लगाने के तरीके",
+        "ਸਾਰਿਆਂ ਨੂੰ ਕਤਾਰ ਵਿੱਚ ਖੜ੍ਹੇ ਕਰਨ ਦੇ ਤਰੀਕੇ",
+      ) +
+      ` = ${size}! = ${productText(descendingProduct(size, size))} = ${total}`;
+    if ([703, 711, 719].includes(id)) {
+      const name =
+        id === 703
+          ? t("Aman", "अमन", "ਅਮਨ")
+          : id === 711
+            ? t("Simran", "सिमरन", "ਸਿਮਰਨ")
+            : t("Ravi", "रवि", "ਰਵੀ");
+      return finish(
+        t(
+          id === 703
+            ? `Aman is one of ${size} people who form a line at random. What is the probability that Aman is first?`
+            : id === 711
+              ? `A group of ${size} people, including Simran, lines up at random. What is the probability that Simran is at the front of the line?`
+              : `A queue of ${size} people includes Ravi. If the order is random, what is the probability that Ravi is first?`,
+          `${name} सहित ${size} लोग यादृच्छिक क्रम में कतार बनाते हैं। कतार में ${name} के सबसे आगे होने की प्रायिकता क्या है?`,
+          `${name} ਸਮੇਤ ${size} ਜਣੇ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਕਤਾਰ ਵਿੱਚ ਖੜ੍ਹੇ ਹੁੰਦੇ ਹਨ। ਕਤਾਰ ਵਿੱਚ ${name} ਦੇ ਸਭ ਤੋਂ ਅੱਗੇ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`,
+        ),
+        name + t(" is first", " सबसे आगे", " ਸਭ ਤੋਂ ਅੱਗੇ"),
+        [
+          t(
+            `Everyone has the same chance of being first. Put ${name} first and count the ways the others can line up`,
+            `कतार में सबसे आगे कोई भी आ सकता है। ${name} को सबसे आगे रखकर बाकी लोगों की कतार बनाने के तरीके गिनें`,
+            `ਹਰ ਕਿਸੇ ਦੇ ਸਭ ਤੋਂ ਅੱਗੇ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ${name} ਨੂੰ ਸਭ ਤੋਂ ਅੱਗੇ ਰੱਖ ਕੇ ਬਾਕੀਆਂ ਦੀ ਕਤਾਰ ਬਣਾਉਣ ਦੇ ਤਰੀਕੇ ਗਿਣੋ`,
+          ),
+          all,
+          t(
+            `With ${name} first, the remaining people can stand in any order. People left`,
+            `${name} के पीछे बाकी लोग किसी भी क्रम में खड़े हो सकते हैं। बचे लोग`,
+            `${name} ਦੇ ਪਿੱਛੇ ਬਾਕੀ ਜਣੇ ਕਿਸੇ ਵੀ ਕ੍ਰਮ ਵਿੱਚ ਖੜ੍ਹੇ ਹੋ ਸਕਦੇ ਹਨ। ਬਾਕੀ ਜਣੇ`,
+          ) + ` = ${size} - 1 = ${size - 1}`,
+          t(
+            `Lines with ${name} first`,
+            `${name} को सबसे आगे रखने के तरीके`,
+            `${name} ਨੂੰ ਸਭ ਤੋਂ ਅੱਗੇ ਰੱਖਣ ਦੇ ਤਰੀਕੇ`,
+          ) +
+            ` = ${size - 1}! = ${productText(descendingProduct(size - 1, size - 1))} = ${rest}`,
+          prob(rest, total),
+        ],
+      );
+    }
+    const apart = p.relation === "APART";
+    const event = apart
+      ? t(
+          "do not stand next to each other",
+          "एक दूसरे के पास न हों",
+          "ਨਾਲੋ-ਨਾਲ ਨਾ ਹੋਣ",
+        )
+      : t("stand next to each other", "एक दूसरे के पास हों", "ਨਾਲੋ-ਨਾਲ ਹੋਣ");
+    return finish(
+      t(
+        (id === 704
+          ? `Aman and Ravi are among ${size} people who line up at random.`
+          : id === 712
+            ? `A group of ${size} people, including Aman and Ravi, forms a line at random.`
+            : `A line of ${size} people includes Aman and Ravi. The order is random.`) +
+          ` What is the probability that Aman and Ravi ${event}?`,
+        `अमन और रवि सहित ${size} लोग यादृच्छिक क्रम में कतार बनाते हैं। अमन और रवि के कतार में ${apart ? "साथ खड़े न होने" : "साथ खड़े होने"} की प्रायिकता क्या है?`,
+        `ਅਮਨ ਤੇ ਰਵੀ ਸਮੇਤ ${size} ਜਣੇ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਕਤਾਰ ਵਿੱਚ ਖੜ੍ਹੇ ਹੁੰਦੇ ਹਨ। ਅਮਨ ਤੇ ਰਵੀ ਦੇ ਨਾਲੋ-ਨਾਲ ਖੜ੍ਹੇ ${apart ? "ਨਾ " : ""}ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`,
+      ),
+      event,
+      [
+        t(
+          "Treat Aman and Ravi as one pair so they stand together. ",
+          "अमन और रवि को साथ रखने के लिए उनकी एक जोड़ी बनाएँ। ",
+          "ਅਮਨ ਤੇ ਰਵੀ ਨੂੰ ਨਾਲੋ-ਨਾਲ ਰੱਖਣ ਲਈ ਉਨ੍ਹਾਂ ਦੀ ਇੱਕ ਜੋੜੀ ਬਣਾਓ। ",
+        ) +
+          (apart
+            ? t(
+                "Subtract the number of lines with them together from the total",
+                "जिन कतारों में दोनों साथ हैं, उन्हें कुल कतारों में से घटाएँ",
+                "ਜਿਨ੍ਹਾਂ ਕਤਾਰਾਂ ਵਿੱਚ ਦੋਵੇਂ ਨਾਲੋ-ਨਾਲ ਹਨ, ਉਹ ਕੁੱਲ ਕਤਾਰਾਂ ਵਿੱਚੋਂ ਘਟਾਓ",
+              )
+            : t(
+                "Count both orders within the pair, since either person can stand first",
+                "जोड़ी में कोई भी पहले खड़ा हो सकता है, इसलिए दोनों क्रम गिनें",
+                "ਜੋੜੀ ਵਿੱਚ ਕੋਈ ਵੀ ਪਹਿਲਾਂ ਖੜ੍ਹ ਸਕਦਾ ਹੈ, ਇਸ ਲਈ ਦੋਵੇਂ ਕ੍ਰਮ ਗਿਣੋ",
+              )),
+        all,
+        t(
+          "Count the pair as one place in the line. Places to arrange",
+          "जोड़ी को एक जगह मानें। कुल जगहें",
+          "ਜੋੜੀ ਨੂੰ ਇੱਕ ਥਾਂ ਮੰਨੋ। ਕੁੱਲ ਥਾਵਾਂ",
+        ) + ` = ${size} - 2 + 1 = ${size - 1}`,
+        t(
+          "Ways to arrange the pair and the others",
+          "जोड़ी और बाकी लोगों को खड़ा करने के तरीके",
+          "ਜੋੜੀ ਅਤੇ ਬਾਕੀਆਂ ਨੂੰ ਖੜ੍ਹੇ ਕਰਨ ਦੇ ਤਰੀਕੇ",
+        ) + ` = ${size - 1}! = ${rest}`,
+        t(
+          "The pair has 2 orders, Aman first or Ravi first. Lines with both together",
+          "जोड़ी के 2 क्रम हैं, पहले अमन या पहले रवि। दोनों के साथ खड़े होने के तरीके",
+          "ਜੋੜੀ ਦੇ 2 ਕ੍ਰਮ ਹਨ, ਪਹਿਲਾਂ ਅਮਨ ਜਾਂ ਪਹਿਲਾਂ ਰਵੀ। ਦੋਵਾਂ ਦੇ ਨਾਲੋ-ਨਾਲ ਖੜ੍ਹੇ ਹੋਣ ਦੇ ਤਰੀਕੇ",
+        ) + ` = 2 × ${rest} = ${pair}`,
+        ...(apart
+          ? [
+              t(
+                "Lines where they stand apart",
+                "दोनों के अलग खड़े होने के तरीके",
+                "ਦੋਵਾਂ ਦੇ ਵੱਖ ਖੜ੍ਹੇ ਹੋਣ ਦੇ ਤਰੀਕੇ",
+              ) + ` = ${total} - ${pair} = ${total - pair}`,
+            ]
+          : []),
+        prob(apart ? total - pair : pair, total),
+      ],
+    );
   }
-
-  return null;
-}
-
-const simultaneousModes = new Set([
-  "findSimultaneousSameTypeProbability",
-  "findSimultaneousDifferentTypeProbability",
-  "findExactCompositionProbability",
-  "findSelectionProbabilityUsingCombination",
-  "findNoObjectOfTypeProbability",
-  "findAtLeastOneObjectOfType",
-]);
-
-const committeeModes = new Set([
-  "findSelectionProbabilityUsingCombination",
-  "findCommitteeCompositionProbability",
-  "findRestrictedSelectionProbability",
-  "findReverseCountFromProbability",
-]);
-
-export function remodelTeachingCalculation(
-  entry: ProbabilityTaskRegistryEntry,
-  parameters: GeneratedParameters,
-  solved: SolvedProbability,
-  existingExplanation: string[],
-): string[] {
-  if (entry.cpId === "PRB-CP-005" && simultaneousModes.has(entry.solveMode)) {
-    return simultaneousSelectionExplanation(entry, parameters, solved);
-  }
-
-  if (entry.cpId === "PRB-CP-008" && committeeModes.has(entry.solveMode)) {
-    return committeeExplanation(entry, parameters, solved);
-  }
-
-  if (entry.cpId === "PRB-CP-008") {
-    return arrangementExplanation(entry, parameters, solved) ?? existingExplanation;
-  }
-
-  return existingExplanation;
+  const posts = !!p.positions,
+    len = Number(posts ? p.positions : p.length),
+    lo = Number(p.minDigit),
+    hi = Number(p.maxDigit),
+    symbols = posts ? n : Number(p.symbolCount);
+  const evens = Array.from({ length: symbols }, (_, i) => lo + i).filter(
+      (x) => x % 2 === 0,
+    ),
+    choices = posts ? w : evens.length;
+  const rest = descendingProduct(symbols - 1, len - 1).reduce(
+    (a, b) => a * b,
+    1,
+  );
+  if (posts)
+    return finish(
+      t(
+        (id === 705
+          ? `A group of ${m} men and ${w} women fills ${len} different posts at random.`
+          : id === 713
+            ? `There are ${len} different posts to fill. The candidates are ${m} men and ${w} women, and the assignments are random.`
+            : `A club assigns ${len} different posts at random among ${m} men and ${w} women.`) +
+          " Each person can hold only one post. What is the probability that a woman gets the first post?",
+        `${m} पुरुषों और ${w} महिलाओं में से ${len} अलग-अलग पदों के लिए यादृच्छिक रूप से चयन होता है। हर व्यक्ति को केवल एक पद मिल सकता है। पहला पद किसी महिला को मिलने की प्रायिकता क्या है?`,
+        `${m} ਆਦਮੀਆਂ ਅਤੇ ${w} ਔਰਤਾਂ ਵਿੱਚੋਂ ${len} ਵੱਖ-ਵੱਖ ਅਹੁਦਿਆਂ ਲਈ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੋਣ ਹੁੰਦੀ ਹੈ। ਹਰ ਵਿਅਕਤੀ ਨੂੰ ਸਿਰਫ਼ ਇੱਕ ਅਹੁਦਾ ਮਿਲ ਸਕਦਾ ਹੈ। ਪਹਿਲਾ ਅਹੁਦਾ ਕਿਸੇ ਔਰਤ ਨੂੰ ਮਿਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`,
+      ),
+      t("a woman gets the first post", "पहला पद महिला को", "ਪਹਿਲਾ ਅਹੁਦਾ ਔਰਤ ਨੂੰ"),
+      [
+        t(
+          "Everyone has the same chance of getting the first post. Compare the number of women with the total number of candidates",
+          "पहला पद मिलने की संभावना सभी के लिए बराबर है। महिलाओं की संख्या की तुलना कुल अभ्यर्थियों की संख्या से करें",
+          "ਪਹਿਲਾ ਅਹੁਦਾ ਮਿਲਣ ਦੀ ਸੰਭਾਵਨਾ ਸਾਰਿਆਂ ਲਈ ਬਰਾਬਰ ਹੈ। ਔਰਤਾਂ ਦੀ ਗਿਣਤੀ ਦੀ ਤੁਲਨਾ ਕੁੱਲ ਉਮੀਦਵਾਰਾਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਕਰੋ",
+        ),
+        t("Total candidates", "कुल अभ्यर्थी", "ਕੁੱਲ ਉਮੀਦਵਾਰ") +
+          ` = ${m} + ${w} = ${n}`,
+        t(
+          "After the first post is filled, the other posts can be filled in the same number of ways for every first choice",
+          "पहला पद किसी को भी मिले, बाकी पद भरने के तरीके बराबर हैं",
+          "ਪਹਿਲਾ ਅਹੁਦਾ ਕਿਸੇ ਨੂੰ ਵੀ ਮਿਲੇ, ਬਾਕੀ ਅਹੁਦੇ ਭਰਨ ਦੇ ਤਰੀਕੇ ਬਰਾਬਰ ਹਨ",
+        ) +
+          " = " +
+          permutationExpansion(n - 1, len - 1),
+        t("All assignments", "सभी पद भरने के तरीके", "ਸਾਰੇ ਅਹੁਦੇ ਭਰਨ ਦੇ ਤਰੀਕੇ") +
+          ` = ${n} × ${rest} = ${n * rest}`,
+        t(
+          "Assignments with a woman in the first post",
+          "पहला पद महिला को मिलने के तरीके",
+          "ਪਹਿਲਾ ਅਹੁਦਾ ਔਰਤ ਨੂੰ ਮਿਲਣ ਦੇ ਤਰੀਕੇ",
+        ) + ` = ${w} × ${rest} = ${w * rest}`,
+        prob(w * rest, n * rest),
+      ],
+    );
+  return finish(
+    t(
+      id === 706
+        ? `A ${len}-digit number is formed at random using digits from ${lo} to ${hi} without repetition. What is the probability that its last digit is even?`
+        : id === 714
+          ? `Consider all ${len}-digit numbers formed using digits from ${lo} to ${hi} without repetition. If one is chosen at random, what is the probability that it is even?`
+          : `The digits from ${lo} to ${hi} are used to form a ${len}-digit number at random. No digit is repeated. What is the probability that the number is even?`,
+      `${lo} से ${hi} तक के अंकों से बिना कोई अंक दोहराए ${len} अंकों की एक संख्या यादृच्छिक रूप से बनाई जाती है। उसके सम होने की प्रायिकता क्या है?`,
+      `${lo} ਤੋਂ ${hi} ਤੱਕ ਦੇ ਅੰਕਾਂ ਨਾਲ ਕੋਈ ਅੰਕ ਦੁਹਰਾਏ ਬਿਨਾਂ ${len} ਅੰਕਾਂ ਦੀ ਇੱਕ ਸੰਖਿਆ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਬਣਾਈ ਜਾਂਦੀ ਹੈ। ਉਸ ਦੇ ਜਿਸਤ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?`,
+    ),
+    t("even number", "सम संख्या", "ਜਿਸਤ ਸੰਖਿਆ"),
+    [
+      t(
+        "A number is even when its last digit is even. Choose an even last digit, then fill the other places without repeating any digit",
+        "संख्या सम होने के लिए आखिरी अंक सम होना चाहिए। पहले आखिरी अंक चुनें, फिर बिना अंक दोहराए बाकी स्थान भरें",
+        "ਸੰਖਿਆ ਜਿਸਤ ਹੋਣ ਲਈ ਆਖ਼ਰੀ ਅੰਕ ਜਿਸਤ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ। ਪਹਿਲਾਂ ਆਖ਼ਰੀ ਅੰਕ ਚੁਣੋ, ਫਿਰ ਅੰਕ ਦੁਹਰਾਏ ਬਿਨਾਂ ਬਾਕੀ ਥਾਵਾਂ ਭਰੋ",
+      ),
+      t(
+        "Each digit can be used only once, so each new place has one fewer choice. Total numbers",
+        "हर अंक एक ही बार ले सकते हैं, इसलिए हर अगले स्थान के लिए एक विकल्प कम होता है। कुल संख्याएँ",
+        "ਹਰ ਅੰਕ ਇੱਕੋ ਵਾਰ ਵਰਤ ਸਕਦੇ ਹਾਂ, ਇਸ ਲਈ ਹਰ ਅਗਲੀ ਥਾਂ ਲਈ ਇੱਕ ਚੋਣ ਘਟ ਜਾਂਦੀ ਹੈ। ਕੁੱਲ ਸੰਖਿਆਵਾਂ",
+      ) +
+        " = " +
+        permutationExpansion(symbols, len),
+      t("Even digits", "सम अंक", "ਜਿਸਤ ਅੰਕ") +
+        " = " +
+        evens.join(", ") +
+        t(
+          ". Choices for the last digit",
+          "। आखिरी अंक के विकल्प",
+          "। ਆਖ਼ਰੀ ਅੰਕ ਲਈ ਚੋਣਾਂ",
+        ) +
+        " = " +
+        choices,
+      t(
+        "Ways to fill the remaining places",
+        "बाकी स्थान भरने के तरीके",
+        "ਬਾਕੀ ਥਾਵਾਂ ਭਰਨ ਦੇ ਤਰੀਕੇ",
+      ) +
+        " = " +
+        permutationExpansion(symbols - 1, len - 1),
+      t("Even numbers", "सम संख्याएँ", "ਜਿਸਤ ਸੰਖਿਆਵਾਂ") +
+        ` = ${choices} × ${rest} = ${choices * rest}`,
+      prob(choices * rest, symbols * rest),
+    ],
+  );
 }

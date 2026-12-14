@@ -1,3 +1,4 @@
+import { preferFreshStem } from "./shared/batch-stems";
 import { QUESTION_STUDIO_STANDARD_REVIEW_ONLY_LIFECYCLE_V1 } from "../../../question-studio/standard-lifecycle";
 import {
   listPrb001QuestionEntries,
@@ -65,7 +66,7 @@ export const PROBABILITY_NATIVE_REVIEW_PACKAGE = Object.freeze({
   topic: "Probability",
   chapterId: "Probability",
   name: "Probability — Hindi/Punjabi parity review",
-  label: "Probability · 216 QLs · Hindi/Punjabi review",
+  label: "Probability · 226 QLs · Hindi/Punjabi review",
   generationDomain: "quant-v4",
   qlIds: REVIEW_CATALOG.map((entry) => entry.qlId),
   packageIds: [...PROBABILITY_NATIVE_REVIEW_PACKAGES],
@@ -95,7 +96,6 @@ export const PROBABILITY_NATIVE_REVIEW_PACKAGE = Object.freeze({
   questionStudioVisible: true,
   questionStudioDiscoverable: true,
   questionBankEligible: false,
-  manualApprovalRequired: true,
   automaticStudentPublication: false,
   integrationAuthority: PROBABILITY_NATIVE_REVIEW_AUTHORITY,
   permanentQlCount: REVIEW_CATALOG.length,
@@ -256,6 +256,7 @@ export function listProbabilityNativeReviewCatalog(): readonly CatalogEntry[] {
 
 export function previewProbabilityNativeReview(
   request: ProbabilityNativeReviewRequest = {},
+  used = new Set<string>(),
 ) {
   const language = request.language ?? "hi";
   const count = Math.min(50, Math.max(1, Math.floor(Number(request.count ?? 1) || 1)));
@@ -279,10 +280,15 @@ export function previewProbabilityNativeReview(
   const rounds = Math.max(2, Math.ceil(count / ordered.length) + 1);
   for (let round = 0; round < rounds && questions.length < count; round += 1) {
     for (const entry of ordered) {
-      const preview = runProbabilityNativePreview(entry.packageId, entry.cpId, language, {
-        questionLanguageId: entry.qlId,
-        seed: `${seed}:${round}:${entry.packageId}:${entry.qlId}`,
-      });
+      const preview = preferFreshStem(
+        used,
+        `${seed}:${round}:${entry.packageId}:${entry.qlId}`,
+        variantSeed => runProbabilityNativePreview(entry.packageId, entry.cpId, language, {
+          questionLanguageId: entry.qlId,
+          seed: variantSeed,
+        }),
+        item => item.presentation.stem,
+      );
       questions.push(toReviewPreview(preview, entry, language));
       if (questions.length >= count) break;
     }

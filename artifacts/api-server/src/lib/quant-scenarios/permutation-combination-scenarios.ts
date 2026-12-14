@@ -446,7 +446,7 @@ function createPcDefinition(
           ],
           [
             "multi-step",
-            `Place $3$ vowels in $5$ gaps: $P(5,3)$. Total $=4!\\times P(5,3)=1440$.`,
+            `Place $3$ vowels in $5$ gaps: \${}^{5}P_{3}$. Total $=4!\\times {}^{5}P_{3}=1440$.`,
           ],
         ],
         distractors: [
@@ -543,7 +543,7 @@ function createPcDefinition(
         steps: [
           [
             "direct",
-            `Only selection is required, so order does not matter: $\\binom{8}{3}=56$.`,
+            `Only selection is required, so order does not matter: \${}^{8}C_{3}=56$.`,
           ],
         ],
         distractors: [
@@ -582,7 +582,7 @@ function createPcDefinition(
           ],
           [
             "multi-step",
-            `Total $=\\binom{4}{2}\\binom{5}{3}+\\binom{4}{3}\\binom{5}{2}+\\binom{4}{4}\\binom{5}{1}=105$.`,
+            `Total $={}^{4}C_{2}{}^{5}C_{3}+{}^{4}C_{3}{}^{5}C_{2}+{}^{4}C_{4}{}^{5}C_{1}=105$.`,
           ],
         ],
         distractors: [
@@ -616,7 +616,7 @@ function createPcDefinition(
           ],
           [
             "direct",
-            `Number of handshakes $=\\binom{${n}}{2}=66$.`,
+            `Number of handshakes $={}^{${n}}C_{2}=66$.`,
           ],
         ],
         distractors: [
@@ -647,11 +647,11 @@ function createPcDefinition(
         steps: [
           [
             "conditional",
-            `Without collinearity, lines would be $\\binom{8}{2}$.`,
+            `Without collinearity, lines would be \${}^{8}C_{2}$.`,
           ],
           [
             "multi-step",
-            `The $4$ collinear points give one line, not $\\binom{4}{2}$ lines. Count $=\\binom{8}{2}-\\binom{4}{2}+1=23$.`,
+            `The $4$ collinear points give one line, not \${}^{4}C_{2}$ lines. Count $={}^{8}C_{2}-{}^{4}C_{2}+1=23$.`,
           ],
         ],
         distractors: [
@@ -686,7 +686,7 @@ function createPcDefinition(
           ],
           [
             "direct",
-            `Triangles $=\\binom{9}{3}-\\binom{4}{3}=80$.`,
+            `Triangles $={}^{9}C_{3}-{}^{4}C_{3}=80$.`,
           ],
         ],
         distractors: [
@@ -783,7 +783,7 @@ function createPcDefinition(
           ],
           [
             "direct",
-            `Ways $=\\binom{${items + boxes - 1}}{${boxes - 1}}=36$.`,
+            `Ways $={}^{${items + boxes - 1}}C_{${boxes - 1}}=36$.`,
           ],
         ],
         distractors: [

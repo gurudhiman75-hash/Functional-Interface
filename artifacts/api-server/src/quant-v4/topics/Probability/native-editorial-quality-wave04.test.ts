@@ -21,7 +21,7 @@ for (const entry of catalog) {
     checkedSurfaceCount += 1;
     for (const bad of language === "hi"
       ? ["बॉक्स में हैं", "पाउच में हैं", "ताश की गड्डी में हैं", "पत्ते कि हैं नहीं", "पेन हैं नीला", "पत्थर हैं लाल"]
-      : ["ਬਾਕਸ ਵਿੱਚ ਹਨ", "ਪਾਊਚ ਵਿੱਚ ਹਨ", "ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚ ਹਨ", "ਪੱਤੇ ਕਿ ਹਨ ਨਹੀਂ", "ਪੈਨ ਹਨ ਨੀਲਾ", "ਪੱਥਰ ਹਨ ਲਾਲ"]) {
+      : ["ਬਾਕਸ ਵਿੱਚ ਹਨ", "ਪਾਊਚ ਵਿੱਚ ਹਨ", "ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚ ਹਨ", "ਪੱਤੇ ਕਿ ਹਨ ਨਹੀਂ", "ਪੈਨ ਹਨ ਨੀਲਾ", "ਪੱਥਰ ਹਨ ਲਾਲ"]) {
       assert(
         !native.includes(bad),
         `${entry.qlId}/${language}: machine-like direct-selection phrase survived: ${bad}\n${native}`,
@@ -37,10 +37,11 @@ for (const entry of catalog) {
       assert(native.includes(language === "hi" ? "रंगीन पत्थरों में से" : "ਰੰਗੀਨ ਪੱਥਰਾਂ ਵਿੱਚੋਂ"));
     }
     if (["PRB-QL-303", "PRB-QL-311", "PRB-QL-319"].includes(entry.qlId)) {
-      assert(native.includes(language === "hi" ? "ताश की गड्डी में" : "ਤਾਸ਼ ਦੀ ਗੱਡੀ ਵਿੱਚ"));
+      assert(native.includes(language === "hi" ? "ताश की गड्डी में" : "ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚ"));
     }
     if (["PRB-QL-306", "PRB-QL-314", "PRB-QL-322"].includes(entry.qlId)) {
-      assert(native.includes(language === "hi" ? "न होने वाले पत्तों की संख्या" : "ਨਾ ਹੋਣ ਵਾਲੇ ਪੱਤਿਆਂ ਦੀ ਗਿਣਤੀ"));
+      assert(native.includes(language === "hi" ? "बचे हुए पत्ते" : "ਬਾਕੀ ਪੱਤੇ"));
+      assert(native.includes(entry.qlId === "PRB-QL-322" ? "52 - 16 = 36" : "52 - 13 = 39"));
     }
   }
 }

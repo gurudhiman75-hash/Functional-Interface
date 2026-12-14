@@ -1,3 +1,4 @@
+import { needsProbabilityReview } from "../../shared/exam-readiness-remodeler";
 import { runProbabilityPackagePipeline } from "../../shared/pipeline";
 import { buildProbabilityMockPolicy } from "../../shared/exam-readiness-remodeler";
 import type { ProbabilityGenerationInput, ProbabilityQuestion } from "../../shared/types";
@@ -19,24 +20,26 @@ function applyMockPolicy(question: ProbabilityQuestion): ProbabilityQuestion {
   const entry = PRB_001_LIBRARIES.registry.find((item) => item.qlId === question.questionLanguageId);
   if (!entry) throw new Error(`Missing PRB-001 registry entry ${question.questionLanguageId}`);
   const mockPolicy = buildProbabilityMockPolicy(entry);
-  const testEligibility = mockPolicy.eligible ? "ELIGIBLE_WITH_FAMILY_LIMIT" : "LEARNING_ONLY";
+  const pending = needsProbabilityReview(entry);
+  const reviewStatus = pending ? "PENDING_EDITORIAL_REVIEW" : "APPROVED_EDITORIAL_ENGLISH";
+  const testEligibility = pending ? "INELIGIBLE" : mockPolicy.eligible ? "ELIGIBLE_WITH_FAMILY_LIMIT" : "LEARNING_ONLY";
   return {
     ...question,
     parameters: {
       ...question.parameters,
       mockPolicy,
-      reviewStatus: "APPROVED_EDITORIAL_ENGLISH",
+      reviewStatus,
       questionBankStatus: mockPolicy.eligible ? "WRITABLE" : "NOT_STORED",
       testEligibility,
     },
     traceability: {
       ...question.traceability,
       mockPolicy,
-      reviewStatus: "APPROVED_EDITORIAL_ENGLISH",
+      reviewStatus,
       questionBankStatus: mockPolicy.eligible ? "WRITABLE" : "NOT_STORED",
       testEligibility,
       effectiveDifficulty: mockPolicy.effectiveDifficulty,
-      freezeStatus: "ENGLISH_MOCK_READY",
+      freezeStatus: pending ? "PENDING_HUMAN_REVIEW" : "ENGLISH_MOCK_READY",
     },
   };
 }

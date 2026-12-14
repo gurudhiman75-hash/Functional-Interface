@@ -1,3 +1,8 @@
+import { conditionalLesson } from "./conditional-steps";
+import { drawLesson } from "./successive-steps";
+import { selectionLesson } from "./selection-steps";
+import { cardLesson } from "./card-steps";
+import { reverseSolution } from "./classical-reverse";
 import type { GeneratedParameters, ProbabilityQuestionLanguageEntry, ProbabilityTaskRegistryEntry, ProbabilityVisual, SolvedProbability, VerificationResult } from "./types";
 import { rational, rationalText } from "./rational";
 
@@ -5,12 +10,12 @@ function wordCount(lines: string[]): number {
   return lines.join(" ").trim().split(/\s+/).filter(Boolean).length;
 }
 
-function n(parameters: GeneratedParameters, key: string, fallback = 0): number {
+function n(parameters: Readonly<Record<string, unknown>>, key: string, fallback = 0): number {
   const value = parameters[key];
   return typeof value === "number" ? value : fallback;
 }
 
-function s(parameters: GeneratedParameters, key: string, fallback = ""): string {
+function s(parameters: Readonly<Record<string, unknown>>, key: string, fallback = ""): string {
   const value = parameters[key];
   return typeof value === "string" ? value : fallback;
 }
@@ -38,13 +43,13 @@ function factorial(value: number): number {
   return result;
 }
 
-function coinSequences(tosses: number): string[] {
+export function coinSequences(tosses: number): string[] {
   let sequences = [""];
   for (let toss = 0; toss < tosses; toss += 1) sequences = sequences.flatMap((prefix) => [`${prefix}H`, `${prefix}T`]);
   return sequences;
 }
 
-function headCount(sequence: string): number {
+export function headCount(sequence: string): number {
   return [...sequence].filter((face) => face === "H").length;
 }
 
@@ -52,7 +57,7 @@ function sequenceList(sequences: string[]): string {
   return sequences.join(", ");
 }
 
-function integerRangeMatches(parameters: GeneratedParameters): number[] {
+export function integerRangeMatches(parameters: Readonly<Record<string, unknown>>): number[] {
   const lower = n(parameters, "lower", 1), upper = n(parameters, "upper");
   const property = s(parameters, "property");
   const divisor = n(parameters, "divisor", 1);
@@ -97,7 +102,7 @@ function colourCount(parameters: GeneratedParameters, colour: string): number {
   return n(parameters, colour.toLowerCase());
 }
 
-function singleDieFaces(parameters: GeneratedParameters): number[] {
+export function singleDieFaces(parameters: Readonly<Record<string, unknown>>): number[] {
   const property = s(parameters, "property");
   const threshold = n(parameters, "threshold");
   return [1, 2, 3, 4, 5, 6].filter((face) => {
@@ -111,16 +116,16 @@ function singleDieFaces(parameters: GeneratedParameters): number[] {
   });
 }
 
-function dicePairsForSum(target: number): string {
+export function dicePairsForSum(target: number): string[] {
   const pairs: string[] = [];
   for (let first = 1; first <= 6; first += 1) {
     const second = target - first;
     if (second >= 1 && second <= 6) pairs.push(`(${first},${second})`);
   }
-  return pairs.join(", ");
+  return pairs;
 }
 
-function diceProductPairs(target: number): string[] {
+export function diceProductPairs(target: number): string[] {
   const pairs: string[] = [];
   for (let first = 1; first <= 6; first += 1) {
     for (let second = 1; second <= 6; second += 1) {
@@ -171,13 +176,17 @@ function renderCertainPossibleExplanation(parameters: GeneratedParameters, solve
   const total = n(parameters, "n");
   const state = s(parameters, "state");
   const favourable = n(parameters, "favourable");
+  if (parameters.divisor) {
+    const d = n(parameters, "divisor");
+    return [`The multiples of ${d} run from ${d} to ${d * favourable} in steps of ${d}, giving ${favourable} outcomes.`, probabilityCalculation(favourable, total, solved.exactDisplay)];
+  }
   if (state === "CERTAIN") {
     return [`Every integer from 1 to ${total} satisfies the condition.`, probabilityCalculation(total, total, solved.exactDisplay)];
   }
   if (state === "IMPOSSIBLE") {
     return [`No integer from 1 to ${total} satisfies the condition.`, `So the probability is 0/${total} = ${solved.exactDisplay}.`];
   }
-  return [`The required integers are the ${favourable} even numbers in the range.`, probabilityCalculation(favourable, total, solved.exactDisplay)];
+  return [`The even integers run from 2 to ${2 * favourable} in steps of 2, giving ${favourable} outcomes.`, probabilityCalculation(favourable, total, solved.exactDisplay)];
 }
 
 export function renderProbabilityExplanation(
@@ -193,7 +202,8 @@ export function renderProbabilityExplanation(
   const favourable = solved.evidence.favourableOutcomeCount;
 
   if (mode === "findDirectProbability") return renderDirectExplanation(parameters, solved);
-  if (["findFavourableOutcomeCount", "findMissingEventCountFromProbability"].includes(mode)) return renderReverseFavourable(parameters, solved);
+  if (mode === "findMissingEventCountFromProbability") return reverseSolution(parameters);
+  if (mode === "findFavourableOutcomeCount") return renderReverseFavourable(parameters, solved);
   if (mode === "findTotalOutcomeCount") return renderReverseTotal(parameters, solved);
   if (mode === "identifyImpossibleCertainOrPossibleEvent") return renderCertainPossibleExplanation(parameters, solved);
 
@@ -280,7 +290,7 @@ export function renderProbabilityExplanation(
     const target = n(parameters, "targetSum");
     const pairs = dicePairsForSum(target);
     return [
-      `Two dice have 6 × 6 = 36 ordered outcomes. The pairs with sum ${target} are ${pairs}.`,
+      `Two dice have 6 × 6 = 36 ordered outcomes. The pairs with sum ${target} are ${pairs.join(", ")}.`,
       probabilityCalculation(favourable ?? 0n, 36, solved.exactDisplay),
     ];
   }
@@ -329,164 +339,12 @@ export function renderProbabilityExplanation(
       : `The first required integers are ${matches.slice(0, 10).join(", ")}; there are ${matches.length} in all.`;
     return [shown, probabilityCalculation(matches.length, rangeSize, solved.exactDisplay)];
   }
-  if (["findRankProbability", "findSuitProbability", "findColourProbability", "findFaceCardProbability", "findCardPropertyIntersection"].includes(mode)) {
-    const rank = s(parameters, "rank", "king");
-    const suit = suitSingular(s(parameters, "suit", "spades"));
-    const colour = s(parameters, "colour", "red");
-    let reason = `There are ${favourable ?? 0n} required cards in a 52-card deck.`;
-    if (mode === "findRankProbability") reason = `There are 4 ${rank}s, one in each suit.`;
-    if (mode === "findSuitProbability") reason = `There are 13 ${suit}s in a standard deck.`;
-    if (mode === "findColourProbability") reason = `The deck has 26 ${colour} cards.`;
-    if (mode === "findFaceCardProbability") reason = `Each suit has a jack, queen and king, so there are 3 × 4 = 12 face cards.`;
-    if (mode === "findCardPropertyIntersection") reason = `Only one card is both the ${rank} and a ${suit}: the ${rank} of ${suit}s.`;
-    return [reason, probabilityCalculation(favourable ?? 0n, 52, solved.exactDisplay)];
-  }
+  if (entry.cpId === "PRB-CP-004") return cardLesson(parameters, "en").lines;
 
-  if (mode === "findUnionCardEventProbability") {
-    const rank = s(parameters, "rank", "king");
-    const suit = suitSingular(s(parameters, "suit", "spades"));
-    return [
-      `There are 4 ${rank}s and 13 ${suit}s. The ${rank} of ${suit}s is counted twice, so subtract 1.`,
-      `Required cards = 4 + 13 - 1 = ${favourable ?? 16n}. ${probabilityCalculation(favourable ?? 16n, 52, solved.exactDisplay)}`,
-    ];
-  }
+  if (entry.cpId === "PRB-CP-005") return selectionLesson(entry.qlId, mode, parameters, "en").lines;
 
-  if (mode === "findComplementCardProbability") {
-    const suit = suitSingular(s(parameters, "suit", "spades"));
-    return [
-      `A deck has 13 ${suit}s, so cards that are not ${suit}s = 52 - 13 = 39.`,
-      probabilityCalculation(39, 52, solved.exactDisplay),
-    ];
-  }
-
-  if (mode === "findMissingDeckCountOrEventCount") {
-    const probability = fraction(solved.evidence.favourableOutcomeCount ?? 0n, 52n);
-    return [
-      `The required cards form ${probability} of the 52-card deck.`,
-      `Required cards = 52 × ${probability} = ${solved.exactDisplay}.`,
-    ];
-  }
-
-  if (mode === "findSingleDrawColourProbability") {
-    const red = n(parameters, "red"), blue = n(parameters, "blue"), all = red + blue;
-    return [`The bag has ${all} balls, of which ${red} are red.`, probabilityCalculation(red, all, solved.exactDisplay)];
-  }
-
-  if (mode === "findMissingObjectCountFromProbability") {
-    const all = n(parameters, "red") + n(parameters, "blue");
-    const probability = fraction(n(parameters, "red"), all);
-    return [`Red balls form ${probability} of all ${all} balls.`, `Red balls = ${all} × ${probability} = ${solved.exactDisplay}.`];
-  }
-
-  if (["findSimultaneousSameTypeProbability", "findSimultaneousDifferentTypeProbability", "findExactCompositionProbability", "findNoObjectOfTypeProbability", "findAtLeastOneObjectOfType", "findSelectionProbabilityUsingCombination"].includes(mode) && entry.cpId === "PRB-CP-005") {
-    const red = n(parameters, "red"), blue = n(parameters, "blue"), draw = n(parameters, "draw"), all = red + blue;
-    const totalSelections = choose(all, draw);
-    const totalReason = `Total selections = C(${all},${draw}) = ${totalSelections}.`;
-    let requiredReason = `The stated condition is met by ${favourable ?? 0n} selections.`;
-    if (mode === "findSimultaneousSameTypeProbability") {
-      requiredReason = `All one colour: C(${red},${draw}) + C(${blue},${draw}) = ${favourable ?? 0n}.`;
-    } else if (mode === "findSimultaneousDifferentTypeProbability") {
-      requiredReason = `Use all selections minus all-red and all-blue selections: ${totalSelections} - C(${red},${draw}) - C(${blue},${draw}) = ${favourable ?? 0n}.`;
-    } else if (["findExactCompositionProbability", "findSelectionProbabilityUsingCombination"].includes(mode)) {
-      const exactRed = n(parameters, "exactRed", 1);
-      requiredReason = `Choose ${exactRed} red and ${draw - exactRed} blue: C(${red},${exactRed}) × C(${blue},${draw - exactRed}) = ${favourable ?? 0n}.`;
-    } else if (mode === "findNoObjectOfTypeProbability") {
-      requiredReason = `No red means all ${draw} balls are blue: C(${blue},${draw}) = ${favourable ?? 0n}.`;
-    } else if (mode === "findAtLeastOneObjectOfType") {
-      requiredReason = `Subtract the all-blue selections: ${totalSelections} - C(${blue},${draw}) = ${favourable ?? 0n}.`;
-    }
-    return [totalReason, requiredReason, probabilityCalculation(favourable ?? 0n, total ?? BigInt(totalSelections), solved.exactDisplay)];
-  }
-
-  if (["findSuccessiveIndependentProbability", "findWithReplacementProbability"].includes(mode)) {
-    const red = n(parameters, "red"), all = red + n(parameters, "blue");
-    return [
-      `Because the first ball is replaced, the chance of red stays ${red}/${all} on both draws.`,
-      `P(both red) = ${red}/${all} × ${red}/${all} = ${solved.exactDisplay}.`,
-    ];
-  }
-
-  if (["findSuccessiveDependentProbability", "findWithoutReplacementProbability"].includes(mode)) {
-    const red = n(parameters, "red"), all = red + n(parameters, "blue");
-    return [
-      `After drawing one red ball, ${red - 1} red balls remain among ${all - 1} balls.`,
-      `P(both red) = ${red}/${all} × ${red - 1}/${all - 1} = ${solved.exactDisplay}.`,
-    ];
-  }
-
-  if (mode === "findOrderedDrawSequenceProbability") {
-    const red = n(parameters, "red"), blue = n(parameters, "blue"), all = red + blue;
-    return [
-      `The first draw must be red; then ${blue} blue balls remain among ${all - 1} balls.`,
-      `P(red then blue) = ${red}/${all} × ${blue}/${all - 1} = ${solved.exactDisplay}.`,
-    ];
-  }
-
-  if (mode === "findSameTypeInSuccessiveDraws") {
-    const red = n(parameters, "red"), blue = n(parameters, "blue"), all = red + blue;
-    return [
-      `Same colour means red-red or blue-blue.`,
-      `P = ${red}/${all} × ${red - 1}/${all - 1} + ${blue}/${all} × ${blue - 1}/${all - 1} = ${solved.exactDisplay}.`,
-    ];
-  }
-
-  if (mode === "findDifferentTypesInSuccessiveDraws") {
-    const red = n(parameters, "red"), blue = n(parameters, "blue"), all = red + blue;
-    return [
-      `Different colours means red-blue or blue-red.`,
-      `P = ${red}/${all} × ${blue}/${all - 1} + ${blue}/${all} × ${red}/${all - 1} = ${solved.exactDisplay}.`,
-    ];
-  }
-
-  if (mode === "findAtLeastOneAcrossIndependentStages") {
-    const blue = n(parameters, "blue"), all = n(parameters, "red") + blue;
-    return [
-      `The only unwanted case is blue on both draws. Replacement keeps the chance of blue at ${blue}/${all}.`,
-      `P(at least one red) = 1 - (${blue}/${all} × ${blue}/${all}) = ${solved.exactDisplay}.`,
-    ];
-  }
-
-  if (["findConditionalProbabilityByCounting", "findConditionalFromTwoWayTable"].includes(mode)) {
-    const mathTotal = n(parameters, "mathTotal"), both = n(parameters, "both");
-    return [
-      `The student is chosen only from the ${mathTotal} students who passed Mathematics.`,
-      `${both} of them also passed English. ${probabilityCalculation(both, mathTotal, solved.exactDisplay)}`,
-    ];
-  }
-
-  if (mode === "findConditionalCardProbability") {
-    return [
-      `The condition limits the deck to the 12 face cards. Four of these are kings.`,
-      probabilityCalculation(4, 12, solved.exactDisplay),
-    ];
-  }
-
-  if (mode === "findConditionalNumberProbability") {
-    const upper = n(parameters, "upper"), conditionDivisor = n(parameters, "conditionDivisor"), targetDivisor = n(parameters, "targetDivisor");
-    const restricted = Array.from({ length: Math.floor(upper / conditionDivisor) }, (_, index) => (index + 1) * conditionDivisor);
-    const required = restricted.filter((value) => value % targetDivisor === 0);
-    return [
-      `The restricted numbers are ${restricted.join(", ")}.`,
-      `Among them, ${required.join(", ")} are divisible by ${targetDivisor}. ${probabilityCalculation(required.length, restricted.length, solved.exactDisplay)}`,
-    ];
-  }
-  if (mode === "findConditionalUrnProbability") {
-    const red = n(parameters, "red"), all = red + n(parameters, "blue");
-    return [
-      `The first ball was red, so ${red - 1} red balls remain among ${all - 1} balls.`,
-      probabilityCalculation(red - 1, all - 1, solved.exactDisplay),
-    ];
-  }
-
-  if (mode === "findReverseConditionalCount") {
-    const restrictedTotal = n(parameters, "restrictedTotal");
-    const probability = fraction(n(parameters, "favourable"), restrictedTotal);
-    return [
-      `Certified candidates form ${probability} of the ${restrictedTotal} shortlisted candidates.`,
-      `Certified candidates = ${restrictedTotal} × ${probability} = ${solved.exactDisplay}.`,
-    ];
-  }
-
+  if (entry.cpId === "PRB-CP-006") return drawLesson(entry.qlId, mode, parameters, "en").lines;
+  if (entry.cpId === "PRB-CP-007") return conditionalLesson(entry.qlId, mode, parameters, "en").lines;
   if (["findSelectionProbabilityUsingCombination", "findCommitteeCompositionProbability", "findRestrictedSelectionProbability", "findReverseCountFromProbability"].includes(mode)) {
     const men = n(parameters, "men"), women = n(parameters, "women"), size = n(parameters, "committeeSize"), requiredWomen = n(parameters, "requiredWomen", 1);
     const allPeople = men + women;

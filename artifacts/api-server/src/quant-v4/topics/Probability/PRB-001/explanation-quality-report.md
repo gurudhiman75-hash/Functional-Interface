@@ -1,11 +1,13 @@
-# PRB-001 Explanation Quality Report
+# PRB-001 explanation quality
 
-- Forced explanations reviewed automatically: **120**
-- Difficulty-specific word-range failures: **0**
-- Missing sample-space reason: **0**
-- Missing method reason: **0**
-- Explanation/answer mismatch: **0**
-- Repeated normalized explanation shells in residual preview: **0**
-- Deterministic visual/explanation state mismatch: **0**
+| Check | Result |
+|---|---:|
+| Templates | 130 |
+| English, Hindi and Punjabi views | 390 |
+| Automated teaching failures | 0 |
+| Missing method reasons | 0 |
+| Answer mismatches | 0 |
+| Additional English questions | 1,500 |
+| Teaching failures in the additional sample | 0 |
 
-Explanations are teacher-style, exact, parameter-grounded and include a misconception warning plus an independent verification statement. Human editorial review remains required.
+The [teaching policy](../Probability-teaching-policy.md) replaces minimum explanation lengths with checks on the Method, worked steps, arithmetic, final answer and language consistency. Clarity and meaning still require editorial review. See the [additional sample report](residual-qa-report.md) for other observations.

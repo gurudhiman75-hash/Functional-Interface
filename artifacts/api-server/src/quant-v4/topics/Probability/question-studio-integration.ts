@@ -152,7 +152,17 @@ export function generateProbabilityQuestionStudioBatch(
     : generated;
   if ((resolved.language ?? "en") !== "en") return result;
 
-  const readinessContext = {
+  const pending = result.questionPackages.some((q: any) => q.parameters?.reviewStatus === "PENDING_EDITORIAL_REVIEW");
+  const readinessContext = pending ? {
+    ...result.generationContext,
+    runtimeMode: "REVIEW_ONLY",
+    reviewStatus: "PENDING_EDITORIAL_REVIEW",
+    questionBankStatus: "NOT_STORED",
+    testEligibility: "INELIGIBLE",
+    publiclyPublishable: false,
+    freezeStatus: "PENDING_HUMAN_REVIEW",
+    maxPerMockPerFamily: 1,
+  } : {
     ...result.generationContext,
     runtimeMode: "ENGLISH_MOCK_READY",
     reviewStatus: "APPROVED_EDITORIAL_ENGLISH",

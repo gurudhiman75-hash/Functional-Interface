@@ -1,10 +1,10 @@
 {
   "packageId": "PRB-001",
-  "questionCount": 120,
+  "questionCount": 130,
   "cpTargets": {
     "PRB-CP-001": 22,
-    "PRB-CP-002": 24,
-    "PRB-CP-003": 24,
+    "PRB-CP-002": 30,
+    "PRB-CP-003": 28,
     "PRB-CP-004": 24,
     "PRB-CP-005": 26
   },

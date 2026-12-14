@@ -1,0 +1,1181 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ExamTree · Probability review</title>
+<style>
+*{box-sizing:border-box}body{max-width:960px;padding:28px 22px 64px;margin:auto;background:#f5f7f5;color:#172e36;font:16px/1.6 system-ui,sans-serif}h1,h2,h3,p{margin:0 0 .6em}h1{font:600 clamp(28px,5vw,43px)/1.14 Georgia,serif;letter-spacing:-1px}h2{margin-top:36px;font-size:24px;line-height:1.25}small,b,a{color:#086459}small{font-weight:700;letter-spacing:.07em}a{font-weight:600}header{padding-bottom:15px}label,nav a{display:inline-block;padding:6px 14px;border-radius:6px;background:#e1ebe6;cursor:pointer;margin:0 3px 4px 0;text-decoration:none}nav{float:right}input{position:absolute;opacity:0}input:checked+label{background:#153c42;color:white}input:focus-visible+label{outline:3px solid #c57922}.lang{display:none}#en:checked~main .en,#hi:checked~main .hi,#pa:checked~main .pa{display:block}article{padding:21px 24px;margin:15px 0;background:white;border:1px solid #dce4e0;border-left:4px solid #00826e;border-radius:9px;break-inside:avoid}article.old{border-left-color:#a16e35;background:#fffbf3}article.old small{color:#845722}h3{font-size:18px;font-weight:550;line-height:1.6;margin:10px 0}.opts{display:flex;gap:12px;flex-wrap:wrap;margin:17px 0}.opt{border:1px solid #dce4e0;padding:7px 14px;border-radius:6px;min-width:85px}.opt b{margin-right:12px;font-size:13px;color:#647972}.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.18;font-variant-numeric:tabular-nums}.frac span:first-child{border-bottom:1px solid currentColor}summary{cursor:pointer;font-weight:650;color:#086459;padding:10px 0;border-top:1px solid #e0eae5}details p{margin:10px 0}details p:last-child{background:#ecf6f1;padding:10px}footer{margin-top:30px;font-size:14px;color:#53656a}@media(max-width:600px){nav{float:none;margin-bottom:10px}article{padding:16px}body{padding:18px 12px}.opts{gap:6px}.opt{min-width:60px;padding:6px}}@media print{nav,label,input{display:none}details>div{display:block!important}body{background:white;font-size:12px}h2{break-after:avoid}}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}.opt{min-width:64px;padding:5px 9px}.opts{gap:6px}article{padding:17px;margin:0}body{max-width:1150px}.jump{margin:15px 0}.jump a{display:inline-block;padding:4px 9px}h2 a{float:right;font-size:14px}h2{margin-bottom:10px}@media(max-width:820px){.pair{grid-template-columns:1fr}}@media print{.jump,h2 a{display:none}.pair{break-inside:avoid}}
+.pair>article{min-width:0;overflow-wrap:anywhere}sup,sub{font-size:.73em}details p{line-height:1.75}body{max-width:1210px}
+</style>
+<header id="top"><small>EXAMTREE &nbsp; / &nbsp; PROBABILITY &nbsp; / &nbsp; CP-001 to CP-009</small>
+<h1>How to start each solution</h1>
+<p>Compare the Method lines that changed in 60 questions from CP-001 through CP-005. Choose a language below. The question, working and answer are the same in each pair.</p>
+<p>Start with <a href="#q125">QL-125</a> for dice, <a href="#q305">QL-305</a> for cards or <a href="#q401">QL-401</a> for marbles.</p></header>
+<input type="radio" name="language" id="en" checked><label for="en">English</label><input type="radio" name="language" id="hi"><label for="hi">हिन्दी</label><input type="radio" name="language" id="pa"><label for="pa">ਪੰਜਾਬੀ</label><main>
+<div class="jump"><b>CP-001</b> <a href="#q002">002</a><a href="#q003">003</a><a href="#q004">004</a><a href="#q005">005</a><a href="#q008">008</a><a href="#q009">009</a><a href="#q010">010</a><a href="#q011">011</a><a href="#q012">012</a><a href="#q014">014</a><a href="#q015">015</a><a href="#q016">016</a><a href="#q017">017</a><a href="#q020">020</a><a href="#q021">021</a><a href="#q022">022</a></div>
+<div class="jump"><b>CP-002</b> <a href="#q101">101</a><a href="#q108">108</a><a href="#q115">115</a><a href="#q125">125</a><a href="#q130">130</a></div>
+<div class="jump"><b>CP-003</b> <a href="#q203">203</a><a href="#q206">206</a><a href="#q207">207</a><a href="#q208">208</a><a href="#q211">211</a><a href="#q214">214</a><a href="#q215">215</a><a href="#q216">216</a><a href="#q219">219</a><a href="#q222">222</a><a href="#q223">223</a><a href="#q224">224</a><a href="#q225">225</a><a href="#q226">226</a></div>
+<div class="jump"><b>CP-004</b> <a href="#q301">301</a><a href="#q303">303</a><a href="#q304">304</a><a href="#q305">305</a><a href="#q307">307</a><a href="#q308">308</a><a href="#q309">309</a><a href="#q311">311</a><a href="#q312">312</a><a href="#q313">313</a><a href="#q315">315</a><a href="#q316">316</a><a href="#q317">317</a><a href="#q319">319</a><a href="#q321">321</a><a href="#q322">322</a><a href="#q323">323</a><a href="#q324">324</a></div>
+<div class="jump"><b>CP-005</b> <a href="#q401">401</a><a href="#q407">407</a><a href="#q409">409</a><a href="#q415">415</a><a href="#q417">417</a><a href="#q423">423</a><a href="#q425">425</a></div>
+<h2 id="q002"><a href="#top">Back to top ↑</a>CP-001 · QL-002</h2>
+<div class="lang en" lang="en"><h3>A batch contains 44 bulbs. If one bulb is selected at random, the probability that it is defective is <span class="frac"><span>5</span><span>11</span></span>. How many bulbs are defective?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Multiply the total by the probability of the event to count the favourable outcomes.</p></article><article class="new"><small>AFTER</small><p>Method — The probability tells us what fraction of the group to count. Multiply the total by this fraction.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Defective bulbs make up <span class="frac"><span>5</span><span>11</span></span> of all 44 bulbs.</p>
+<p>Step 2 — The denominator tells us how many equal parts make up the whole group. One equal part = 44 ÷ 11 = 4.</p>
+<p>Step 3 — The numerator tells us how many of those parts are favourable. Required number = 4 × 5 = 20.</p>
+<p>Answer — The required number is 20.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>एक बैच में 44 बल्ब हैं। एक बल्ब यादृच्छिक रूप से चुनने पर उसके खराब होने की प्रायिकता <span class="frac"><span>5</span><span>11</span></span> है। कितने बल्ब खराब हैं?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — अनुकूल परिणामों की संख्या निकालने के लिए कुल संख्या को घटना की प्रायिकता से गुणा करें।</p></article><article class="new"><small>AFTER</small><p>विधि — प्रायिकता बताती है कि पूरे समूह का कितना हिस्सा हमें गिनना है। कुल संख्या को इस भिन्न से गुणा करें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — कुल 44 बल्बों में से <span class="frac"><span>5</span><span>11</span></span> भाग खराब बल्ब हैं।</p>
+<p>चरण 2 — हर बताता है कि पूरा समूह कितने बराबर भागों में बँटा है। एक बराबर भाग = 44 ÷ 11 = 4।</p>
+<p>चरण 3 — अंश बताता है कि इनमें से कितने भाग अनुकूल हैं। आवश्यक संख्या = 4 × 5 = 20।</p>
+<p>उत्तर — आवश्यक संख्या 20 है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਬੈਚ ਵਿੱਚ 44 ਬਲਬ ਹਨ। ਇੱਕ ਬਲਬ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਨ ਉੱਤੇ ਉਸ ਦੇ ਖਰਾਬ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>5</span><span>11</span></span> ਹੈ। ਕਿੰਨੇ ਬਲਬ ਖਰਾਬ ਹਨ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਅਨੁਕੂਲ ਪਰਿਣਾਮਾਂ ਦੀ ਗਿਣਤੀ ਕੱਢਣ ਲਈ ਕੁੱਲ ਗਿਣਤੀ ਨੂੰ ਘਟਨਾ ਦੀ ਸੰਭਾਵਨਾ ਨਾਲ ਗੁਣਾ ਕਰੋ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਸੰਭਾਵਨਾ ਦੱਸਦੀ ਹੈ ਕਿ ਪੂਰੇ ਗਰੁੱਪ ਦਾ ਕਿੰਨਾ ਹਿੱਸਾ ਅਸੀਂ ਗਿਣਨਾ ਹੈ। ਕੁੱਲ ਗਿਣਤੀ ਨੂੰ ਇਸ ਭਿੰਨ ਨਾਲ ਗੁਣਾ ਕਰੋ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਕੁੱਲ 44 ਬਲਬਾਂ ਵਿੱਚੋਂ <span class="frac"><span>5</span><span>11</span></span> ਹਿੱਸਾ ਖਰਾਬ ਬਲਬ ਹਨ।</p>
+<p>ਕਦਮ 2 — ਹਰ ਦੱਸਦਾ ਹੈ ਕਿ ਪੂਰਾ ਸਮੂਹ ਕਿੰਨੇ ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡਿਆ ਹੈ। ਇੱਕ ਬਰਾਬਰ ਹਿੱਸਾ = 44 ÷ 11 = 4।</p>
+<p>ਕਦਮ 3 — ਅੰਸ਼ ਦੱਸਦਾ ਹੈ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਹਿੱਸੇ ਅਨੁਕੂਲ ਹਨ। ਲੋੜੀਂਦੀ ਗਿਣਤੀ = 4 × 5 = 20।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਗਿਣਤੀ 20 ਹੈ।</p>
+</details></div>
+<h2 id="q003"><a href="#top">Back to top ↑</a>CP-001 · QL-003</h2>
+<div class="lang en" lang="en"><h3>A bag contains 20 red balls. If a ball drawn at random is red with probability <span class="frac"><span>5</span><span>6</span></span>, how many balls are in the bag?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Divide the known count by its probability to find the total.</p></article><article class="new"><small>AFTER</small><p>Method — The given count is only part of the whole group. Divide it by the given probability to find the total.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — 20 red balls represent <span class="frac"><span>5</span><span>6</span></span> of the full group.</p>
+<p>Step 2 — The numerator tells us how many of those parts are favourable. One equal part = 20 ÷ 5 = 4.</p>
+<p>Step 3 — The denominator tells us how many equal parts make up the whole group. Total count = 4 × 6 = 24.</p>
+<p>Answer — The required number is 24.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>एक बैग में 20 लाल गेंदें हैं। यदि यादृच्छिक रूप से निकाली गई गेंद के लाल होने की प्रायिकता <span class="frac"><span>5</span><span>6</span></span> है, तो बैग में कुल कितनी गेंदें हैं?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — कुल संख्या निकालने के लिए दी गई संख्या को उसकी प्रायिकता से भाग दें।</p></article><article class="new"><small>AFTER</small><p>विधि — दी गई संख्या पूरे समूह का एक हिस्सा है। कुल संख्या जानने के लिए इसे दी गई प्रायिकता से भाग दें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — 20 लाल गेंदें पूरे समूह का <span class="frac"><span>5</span><span>6</span></span> भाग हैं।</p>
+<p>चरण 2 — अंश बताता है कि इनमें से कितने भाग अनुकूल हैं। एक बराबर भाग = 20 ÷ 5 = 4।</p>
+<p>चरण 3 — हर बताता है कि पूरा समूह कितने बराबर भागों में बँटा है। कुल संख्या = 4 × 6 = 24।</p>
+<p>उत्तर — आवश्यक संख्या 24 है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਬੈਗ ਵਿੱਚ 20 ਲਾਲ ਗੇਂਦਾਂ ਹਨ। ਜੇ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਕੱਢੀ ਗਈ ਗੇਂਦ ਦੇ ਲਾਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>5</span><span>6</span></span> ਹੈ, ਤਾਂ ਬੈਗ ਵਿੱਚ ਕੁੱਲ ਕਿੰਨੀਆਂ ਗੇਂਦਾਂ ਹਨ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਕੁੱਲ ਗਿਣਤੀ ਕੱਢਣ ਲਈ ਦਿੱਤੀ ਗਿਣਤੀ ਨੂੰ ਉਸ ਦੀ ਸੰਭਾਵਨਾ ਨਾਲ ਭਾਗ ਦਿਓ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਦਿੱਤੀ ਗਿਣਤੀ ਪੂਰੇ ਗਰੁੱਪ ਦਾ ਇੱਕ ਹਿੱਸਾ ਹੈ। ਕੁੱਲ ਗਿਣਤੀ ਕੱਢਣ ਲਈ ਇਸ ਨੂੰ ਦਿੱਤੀ ਸੰਭਾਵਨਾ ਨਾਲ ਭਾਗ ਦਿਓ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — 20 ਲਾਲ ਗੇਂਦਾਂ ਪੂਰੇ ਸਮੂਹ ਦਾ <span class="frac"><span>5</span><span>6</span></span> ਹਿੱਸਾ ਹਨ।</p>
+<p>ਕਦਮ 2 — ਅੰਸ਼ ਦੱਸਦਾ ਹੈ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਹਿੱਸੇ ਅਨੁਕੂਲ ਹਨ। ਇੱਕ ਬਰਾਬਰ ਹਿੱਸਾ = 20 ÷ 5 = 4।</p>
+<p>ਕਦਮ 3 — ਹਰ ਦੱਸਦਾ ਹੈ ਕਿ ਪੂਰਾ ਸਮੂਹ ਕਿੰਨੇ ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡਿਆ ਹੈ। ਕੁੱਲ ਗਿਣਤੀ = 4 × 6 = 24।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਗਿਣਤੀ 24 ਹੈ।</p>
+</details></div>
+<h2 id="q004"><a href="#top">Back to top ↑</a>CP-001 · QL-004</h2>
+<div class="lang en" lang="en"><h3>An integer is chosen at random from 1 to 10, inclusive. What is the probability that it is at most 10?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Count the integers that meet the condition and divide by the number of integers in the range.</p></article><article class="new"><small>AFTER</small><p>Method — Count all the integers from the first number to the last, including both. Then count how many match what the question asks for.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Every integer from 1 to 10 satisfies the condition.</p>
+<p>Step 2 — Favourable outcomes = 10 out of 10.</p>
+<p>Step 3 — Every outcome is favourable, so the event is certain. Probability = favourable count ÷ total count = <span class="frac"><span>10</span><span>10</span></span> = 1.</p>
+<p>Answer — The required probability is 1.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>1 से 10 तक के पूर्णांकों में से एक पूर्णांक यादृच्छिक रूप से चुना जाता है। चुने गए पूर्णांक के 10 या उससे छोटा होने की प्रायिकता क्या है?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — शर्त पूरी करने वाले पूर्णांकों को गिनें और उनकी संख्या को कुल पूर्णांकों की संख्या से भाग दें।</p></article><article class="new"><small>AFTER</small><p>विधि — पहली और आखिरी संख्या समेत सभी पूर्णांक गिनें। फिर देखें कि इनमें से कितने प्रश्न की शर्त पूरी करते हैं।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — 1 से 10 तक सभी पूर्णांक दी गई शर्त पूरी करते हैं।</p>
+<p>चरण 2 — कुल 10 परिणामों में से 10 अनुकूल हैं।</p>
+<p>चरण 3 — हर परिणाम अनुकूल है, इसलिए घटना निश्चित है। प्रायिकता = अनुकूल परिणामों की संख्या ÷ कुल परिणामों की संख्या = <span class="frac"><span>10</span><span>10</span></span> = 1।</p>
+<p>उत्तर — आवश्यक प्रायिकता 1 है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>1 ਤੋਂ 10 ਤੱਕ ਦੇ ਪੂਰਨ ਅੰਕਾਂ ਵਿੱਚੋਂ ਇੱਕ ਪੂਰਨ ਅੰਕ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਚੁਣੇ ਗਏ ਪੂਰਨ ਅੰਕ ਦੇ 10 ਜਾਂ ਉਸ ਤੋਂ ਛੋਟਾ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਵਾਲੇ ਪੂਰਨ ਅੰਕ ਗਿਣੋ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਪੂਰਨ ਅੰਕਾਂ ਦੀ ਕੁੱਲ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਪਹਿਲੀ ਤੇ ਆਖ਼ਰੀ ਸੰਖਿਆ ਸਮੇਤ ਸਾਰੇ ਪੂਰਨ ਅੰਕ ਗਿਣੋ। ਫਿਰ ਦੇਖੋ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਵਾਲ ਦੀ ਸ਼ਰਤ ਪੂਰੀ ਕਰਦੇ ਹਨ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — 1 ਤੋਂ 10 ਤੱਕ ਸਾਰੇ ਪੂਰਨ ਅੰਕ ਦਿੱਤੀ ਸ਼ਰਤ ਪੂਰੀ ਕਰਦੇ ਹਨ।</p>
+<p>ਕਦਮ 2 — ਕੁੱਲ 10 ਪਰਿਣਾਮਾਂ ਵਿੱਚੋਂ 10 ਅਨੁਕੂਲ ਹਨ।</p>
+<p>ਕਦਮ 3 — ਹਰ ਪਰਿਣਾਮ ਅਨੁਕੂਲ ਹੈ, ਇਸ ਲਈ ਘਟਨਾ ਨਿਸ਼ਚਿਤ ਹੈ। ਸੰਭਾਵਨਾ = ਅਨੁਕੂਲ ਪਰਿਣਾਮਾਂ ਦੀ ਗਿਣਤੀ ÷ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮਾਂ ਦੀ ਗਿਣਤੀ = <span class="frac"><span>10</span><span>10</span></span> = 1।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ 1 ਹੈ।</p>
+</details></div>
+<h2 id="q005"><a href="#top">Back to top ↑</a>CP-001 · QL-005</h2>
+<div class="lang en" lang="en"><h3>A box contains 9 red, 11 blue and 4 green pens. One pen is selected at random. What is the probability that it is green?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Add the three counts, then divide the count for the requested colour by this total.</p></article><article class="new"><small>AFTER</small><p>Method — Add the counts for all three colours to find the total. Divide the count for the colour asked about by this total.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Total pens in the box = 9 + 11 + 4 = 24.</p>
+<p>Step 2 — 4 of the 24 pens are green.</p>
+<p>Step 3 — Any colour can be drawn, so the denominator includes all three colours. Probability = favourable count ÷ total count = <span class="frac"><span>4</span><span>24</span></span> = <span class="frac"><span>1</span><span>6</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>1</span><span>6</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>एक बॉक्स में 9 लाल, 11 नीले और 4 हरे पेन हैं। एक पेन यादृच्छिक रूप से चुना जाता है। हरा पेन चुने जाने की प्रायिकता क्या है?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — तीनों रंगों की संख्याएँ जोड़ें। फिर पूछे गए रंग की वस्तुओं की संख्या को इस योग से भाग दें।</p></article><article class="new"><small>AFTER</small><p>विधि — तीनों रंगों की संख्याएँ जोड़ें। फिर पूछे गए रंग की वस्तुओं की संख्या को इस योग से भाग दें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — बॉक्स में कुल पेन = 9 + 11 + 4 = 24।</p>
+<p>चरण 2 — कुल 24 पेन में से 4 हरे हैं।</p>
+<p>चरण 3 — किसी भी रंग की वस्तु निकल सकती है, इसलिए हर में तीनों रंगों की कुल संख्या आएगी। प्रायिकता = अनुकूल परिणामों की संख्या ÷ कुल परिणामों की संख्या = <span class="frac"><span>4</span><span>24</span></span> = <span class="frac"><span>1</span><span>6</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>1</span><span>6</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਬਾਕਸ ਵਿੱਚ 9 ਲਾਲ, 11 ਨੀਲੇ ਅਤੇ 4 ਹਰੇ ਪੈਨ ਹਨ। ਇੱਕ ਪੈਨ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਹਰਾ ਪੈਨ ਚੁਣੇ ਜਾਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਤਿੰਨਾਂ ਰੰਗਾਂ ਦੀਆਂ ਵਸਤੂਆਂ ਦੀ ਗਿਣਤੀ ਜੋੜੋ। ਫਿਰ ਪੁੱਛੇ ਗਏ ਰੰਗ ਦੀਆਂ ਵਸਤੂਆਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਇਸ ਜੋੜ ਨਾਲ ਭਾਗ ਦਿਓ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਤਿੰਨਾਂ ਰੰਗਾਂ ਦੀਆਂ ਵਸਤੂਆਂ ਦੀ ਗਿਣਤੀ ਜੋੜੋ। ਫਿਰ ਪੁੱਛੇ ਗਏ ਰੰਗ ਦੀਆਂ ਵਸਤੂਆਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਇਸ ਜੋੜ ਨਾਲ ਭਾਗ ਦਿਓ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਬਾਕਸ ਵਿੱਚ ਕੁੱਲ ਪੈਨ = 9 + 11 + 4 = 24।</p>
+<p>ਕਦਮ 2 — ਕੁੱਲ 24 ਪੈਨਾਂ ਵਿੱਚੋਂ 4 ਹਰੇ ਹਨ।</p>
+<p>ਕਦਮ 3 — ਕਿਸੇ ਵੀ ਰੰਗ ਦੀ ਵਸਤੂ ਨਿਕਲ ਸਕਦੀ ਹੈ, ਇਸ ਲਈ ਹਰ ਵਿੱਚ ਤਿੰਨਾਂ ਰੰਗਾਂ ਦੀ ਕੁੱਲ ਗਿਣਤੀ ਆਵੇਗੀ। ਸੰਭਾਵਨਾ = ਅਨੁਕੂਲ ਪਰਿਣਾਮਾਂ ਦੀ ਗਿਣਤੀ ÷ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮਾਂ ਦੀ ਗਿਣਤੀ = <span class="frac"><span>4</span><span>24</span></span> = <span class="frac"><span>1</span><span>6</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>6</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q008"><a href="#top">Back to top ↑</a>CP-001 · QL-008</h2>
+<div class="lang en" lang="en"><h3>A test was taken by 25 candidates. The probability that a randomly selected candidate qualified for the next round is <span class="frac"><span>2</span><span>5</span></span>. How many candidates qualified?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Multiply the total by the probability of the event to count the favourable outcomes.</p></article><article class="new"><small>AFTER</small><p>Method — The probability tells us what fraction of the group to count. Multiply the total by this fraction.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Qualified candidates make up <span class="frac"><span>2</span><span>5</span></span> of all 25 candidates.</p>
+<p>Step 2 — The denominator tells us how many equal parts make up the whole group. One equal part = 25 ÷ 5 = 5.</p>
+<p>Step 3 — The numerator tells us how many of those parts are favourable. Required number = 5 × 2 = 10.</p>
+<p>Answer — The required number is 10.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>एक परीक्षा में 25 अभ्यर्थी शामिल हुए। इन अभ्यर्थियों में से यादृच्छिक रूप से चुने गए एक अभ्यर्थी के अगले चरण के लिए योग्य होने की प्रायिकता <span class="frac"><span>2</span><span>5</span></span> है। कितने अभ्यर्थी अगले चरण के लिए योग्य हैं?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — अनुकूल परिणामों की संख्या निकालने के लिए कुल संख्या को घटना की प्रायिकता से गुणा करें।</p></article><article class="new"><small>AFTER</small><p>विधि — प्रायिकता बताती है कि पूरे समूह का कितना हिस्सा हमें गिनना है। कुल संख्या को इस भिन्न से गुणा करें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — कुल 25 अभ्यर्थियों में से <span class="frac"><span>2</span><span>5</span></span> भाग योग्य अभ्यर्थी हैं।</p>
+<p>चरण 2 — हर बताता है कि पूरा समूह कितने बराबर भागों में बँटा है। एक बराबर भाग = 25 ÷ 5 = 5।</p>
+<p>चरण 3 — अंश बताता है कि इनमें से कितने भाग अनुकूल हैं। आवश्यक संख्या = 5 × 2 = 10।</p>
+<p>उत्तर — आवश्यक संख्या 10 है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਪ੍ਰੀਖਿਆ ਵਿੱਚ 25 ਉਮੀਦਵਾਰ ਬੈਠੇ। ਇਨ੍ਹਾਂ ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੇ ਗਏ ਇੱਕ ਉਮੀਦਵਾਰ ਦੇ ਅਗਲੇ ਗੇੜ ਲਈ ਯੋਗ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>2</span><span>5</span></span> ਹੈ। ਕਿੰਨੇ ਉਮੀਦਵਾਰ ਅਗਲੇ ਗੇੜ ਲਈ ਯੋਗ ਹਨ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਅਨੁਕੂਲ ਪਰਿਣਾਮਾਂ ਦੀ ਗਿਣਤੀ ਕੱਢਣ ਲਈ ਕੁੱਲ ਗਿਣਤੀ ਨੂੰ ਘਟਨਾ ਦੀ ਸੰਭਾਵਨਾ ਨਾਲ ਗੁਣਾ ਕਰੋ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਸੰਭਾਵਨਾ ਦੱਸਦੀ ਹੈ ਕਿ ਪੂਰੇ ਗਰੁੱਪ ਦਾ ਕਿੰਨਾ ਹਿੱਸਾ ਅਸੀਂ ਗਿਣਨਾ ਹੈ। ਕੁੱਲ ਗਿਣਤੀ ਨੂੰ ਇਸ ਭਿੰਨ ਨਾਲ ਗੁਣਾ ਕਰੋ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਕੁੱਲ 25 ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ <span class="frac"><span>2</span><span>5</span></span> ਹਿੱਸਾ ਯੋਗ ਉਮੀਦਵਾਰ ਹਨ।</p>
+<p>ਕਦਮ 2 — ਹਰ ਦੱਸਦਾ ਹੈ ਕਿ ਪੂਰਾ ਸਮੂਹ ਕਿੰਨੇ ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡਿਆ ਹੈ। ਇੱਕ ਬਰਾਬਰ ਹਿੱਸਾ = 25 ÷ 5 = 5।</p>
+<p>ਕਦਮ 3 — ਅੰਸ਼ ਦੱਸਦਾ ਹੈ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਹਿੱਸੇ ਅਨੁਕੂਲ ਹਨ। ਲੋੜੀਂਦੀ ਗਿਣਤੀ = 5 × 2 = 10।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਗਿਣਤੀ 10 ਹੈ।</p>
+</details></div>
+<h2 id="q009"><a href="#top">Back to top ↑</a>CP-001 · QL-009</h2>
+<div class="lang en" lang="en"><h3>Of all the loan applications a bank received last month, 40 were approved. The probability of choosing an approved application at random from the full set is <span class="frac"><span>10</span><span>11</span></span>. How many applications did the bank receive last month?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Divide the known count by its probability to find the total.</p></article><article class="new"><small>AFTER</small><p>Method — The given count is only part of the whole group. Divide it by the given probability to find the total.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — 40 approved applications represent <span class="frac"><span>10</span><span>11</span></span> of the full group.</p>
+<p>Step 2 — The numerator tells us how many of those parts are favourable. One equal part = 40 ÷ 10 = 4.</p>
+<p>Step 3 — The denominator tells us how many equal parts make up the whole group. Total count = 4 × 11 = 44.</p>
+<p>Answer — The required number is 44.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>एक महीने में बैंक को मिले ऋण आवेदनों में से 40 मंजूर हुए। उस महीने मिले सभी आवेदनों में से एक आवेदन यादृच्छिक रूप से चुना जाता है। यदि उसके मंजूर होने की प्रायिकता <span class="frac"><span>10</span><span>11</span></span> है, तो बैंक को उस महीने कुल कितने ऋण आवेदन मिले थे?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — कुल संख्या निकालने के लिए दी गई संख्या को उसकी प्रायिकता से भाग दें।</p></article><article class="new"><small>AFTER</small><p>विधि — दी गई संख्या पूरे समूह का एक हिस्सा है। कुल संख्या जानने के लिए इसे दी गई प्रायिकता से भाग दें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — 40 स्वीकृत आवेदन पूरे समूह का <span class="frac"><span>10</span><span>11</span></span> भाग हैं।</p>
+<p>चरण 2 — अंश बताता है कि इनमें से कितने भाग अनुकूल हैं। एक बराबर भाग = 40 ÷ 10 = 4।</p>
+<p>चरण 3 — हर बताता है कि पूरा समूह कितने बराबर भागों में बँटा है। कुल संख्या = 4 × 11 = 44।</p>
+<p>उत्तर — आवश्यक संख्या 44 है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਮਹੀਨੇ ਵਿੱਚ ਬੈਂਕ ਨੂੰ ਮਿਲੀਆਂ ਕਰਜ਼ਾ ਅਰਜ਼ੀਆਂ ਵਿੱਚੋਂ 40 ਮਨਜ਼ੂਰ ਹੋਈਆਂ। ਉਸ ਮਹੀਨੇ ਮਿਲੀਆਂ ਸਾਰੀਆਂ ਅਰਜ਼ੀਆਂ ਵਿੱਚੋਂ ਇੱਕ ਅਰਜ਼ੀ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣੀ ਜਾਂਦੀ ਹੈ। ਜੇ ਇਸ ਦੇ ਮਨਜ਼ੂਰ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>10</span><span>11</span></span> ਹੈ, ਤਾਂ ਬੈਂਕ ਨੂੰ ਉਸ ਮਹੀਨੇ ਕੁੱਲ ਕਿੰਨੀਆਂ ਕਰਜ਼ਾ ਅਰਜ਼ੀਆਂ ਮਿਲੀਆਂ ਸਨ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਕੁੱਲ ਗਿਣਤੀ ਕੱਢਣ ਲਈ ਦਿੱਤੀ ਗਿਣਤੀ ਨੂੰ ਉਸ ਦੀ ਸੰਭਾਵਨਾ ਨਾਲ ਭਾਗ ਦਿਓ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਦਿੱਤੀ ਗਿਣਤੀ ਪੂਰੇ ਗਰੁੱਪ ਦਾ ਇੱਕ ਹਿੱਸਾ ਹੈ। ਕੁੱਲ ਗਿਣਤੀ ਕੱਢਣ ਲਈ ਇਸ ਨੂੰ ਦਿੱਤੀ ਸੰਭਾਵਨਾ ਨਾਲ ਭਾਗ ਦਿਓ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — 40 ਮਨਜ਼ੂਰ ਅਰਜ਼ੀਆਂ ਪੂਰੇ ਸਮੂਹ ਦਾ <span class="frac"><span>10</span><span>11</span></span> ਹਿੱਸਾ ਹਨ।</p>
+<p>ਕਦਮ 2 — ਅੰਸ਼ ਦੱਸਦਾ ਹੈ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਹਿੱਸੇ ਅਨੁਕੂਲ ਹਨ। ਇੱਕ ਬਰਾਬਰ ਹਿੱਸਾ = 40 ÷ 10 = 4।</p>
+<p>ਕਦਮ 3 — ਹਰ ਦੱਸਦਾ ਹੈ ਕਿ ਪੂਰਾ ਸਮੂਹ ਕਿੰਨੇ ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡਿਆ ਹੈ। ਕੁੱਲ ਗਿਣਤੀ = 4 × 11 = 44।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਗਿਣਤੀ 44 ਹੈ।</p>
+</details></div>
+<h2 id="q010"><a href="#top">Back to top ↑</a>CP-001 · QL-010</h2>
+<div class="lang en" lang="en"><h3>An integer is chosen at random from 1 to 14, inclusive. What is the probability that it is greater than 14?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Count the integers that meet the condition and divide by the number of integers in the range.</p></article><article class="new"><small>AFTER</small><p>Method — Count all the integers from the first number to the last, including both. Then count how many match what the question asks for.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — No integer from 1 to 14 satisfies the condition.</p>
+<p>Step 2 — Favourable outcomes = 0 out of 14.</p>
+<p>Step 3 — No outcome is favourable, so the event is impossible. Probability = favourable count ÷ total count = <span class="frac"><span>0</span><span>14</span></span> = 0.</p>
+<p>Answer — The required probability is 0.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>1 से 14 तक के पूर्णांकों में से एक पूर्णांक यादृच्छिक रूप से चुना जाता है। चुने गए पूर्णांक के 14 से बड़ा होने की प्रायिकता क्या है?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — शर्त पूरी करने वाले पूर्णांकों को गिनें और उनकी संख्या को कुल पूर्णांकों की संख्या से भाग दें।</p></article><article class="new"><small>AFTER</small><p>विधि — पहली और आखिरी संख्या समेत सभी पूर्णांक गिनें। फिर देखें कि इनमें से कितने प्रश्न की शर्त पूरी करते हैं।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — 1 से 14 तक कोई भी पूर्णांक दी गई शर्त पूरी नहीं करता।</p>
+<p>चरण 2 — कुल 14 परिणामों में से 0 अनुकूल हैं।</p>
+<p>चरण 3 — कोई भी परिणाम अनुकूल नहीं है, इसलिए घटना असंभव है। प्रायिकता = अनुकूल परिणामों की संख्या ÷ कुल परिणामों की संख्या = <span class="frac"><span>0</span><span>14</span></span> = 0।</p>
+<p>उत्तर — आवश्यक प्रायिकता 0 है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>1 ਤੋਂ 14 ਤੱਕ ਦੇ ਪੂਰਨ ਅੰਕਾਂ ਵਿੱਚੋਂ ਇੱਕ ਪੂਰਨ ਅੰਕ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਚੁਣੇ ਗਏ ਪੂਰਨ ਅੰਕ ਦੇ 14 ਤੋਂ ਵੱਡਾ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਵਾਲੇ ਪੂਰਨ ਅੰਕ ਗਿਣੋ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਪੂਰਨ ਅੰਕਾਂ ਦੀ ਕੁੱਲ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਪਹਿਲੀ ਤੇ ਆਖ਼ਰੀ ਸੰਖਿਆ ਸਮੇਤ ਸਾਰੇ ਪੂਰਨ ਅੰਕ ਗਿਣੋ। ਫਿਰ ਦੇਖੋ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਵਾਲ ਦੀ ਸ਼ਰਤ ਪੂਰੀ ਕਰਦੇ ਹਨ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — 1 ਤੋਂ 14 ਤੱਕ ਕੋਈ ਵੀ ਪੂਰਨ ਅੰਕ ਦਿੱਤੀ ਸ਼ਰਤ ਪੂਰੀ ਨਹੀਂ ਕਰਦਾ।</p>
+<p>ਕਦਮ 2 — ਕੁੱਲ 14 ਪਰਿਣਾਮਾਂ ਵਿੱਚੋਂ 0 ਅਨੁਕੂਲ ਹਨ।</p>
+<p>ਕਦਮ 3 — ਕੋਈ ਵੀ ਪਰਿਣਾਮ ਅਨੁਕੂਲ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਘਟਨਾ ਅਸੰਭਵ ਹੈ। ਸੰਭਾਵਨਾ = ਅਨੁਕੂਲ ਪਰਿਣਾਮਾਂ ਦੀ ਗਿਣਤੀ ÷ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮਾਂ ਦੀ ਗਿਣਤੀ = <span class="frac"><span>0</span><span>14</span></span> = 0।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ 0 ਹੈ।</p>
+</details></div>
+<h2 id="q011"><a href="#top">Back to top ↑</a>CP-001 · QL-011</h2>
+<div class="lang en" lang="en"><h3>A pouch contains 11 red, 6 blue and 8 green stones. One stone is drawn at random. What is the probability that it is green?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Add the three counts, then divide the count for the requested colour by this total.</p></article><article class="new"><small>AFTER</small><p>Method — Add the counts for all three colours to find the total. Divide the count for the colour asked about by this total.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Total coloured stones in the pouch = 11 + 6 + 8 = 25.</p>
+<p>Step 2 — 8 of the 25 coloured stones are green.</p>
+<p>Step 3 — Any colour can be drawn, so the denominator includes all three colours. Probability = favourable count ÷ total count = <span class="frac"><span>8</span><span>25</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>8</span><span>25</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>एक पाउच में 11 लाल, 6 नीले और 8 हरे रंगीन पत्थर हैं। एक रंगीन पत्थर यादृच्छिक रूप से निकाला जाता है। हरा रंगीन पत्थर निकलने की प्रायिकता क्या है?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — तीनों रंगों की संख्याएँ जोड़ें। फिर पूछे गए रंग की वस्तुओं की संख्या को इस योग से भाग दें।</p></article><article class="new"><small>AFTER</small><p>विधि — तीनों रंगों की संख्याएँ जोड़ें। फिर पूछे गए रंग की वस्तुओं की संख्या को इस योग से भाग दें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — पाउच में कुल रंगीन पत्थर = 11 + 6 + 8 = 25।</p>
+<p>चरण 2 — कुल 25 रंगीन पत्थरों में से 8 हरे हैं।</p>
+<p>चरण 3 — किसी भी रंग की वस्तु निकल सकती है, इसलिए हर में तीनों रंगों की कुल संख्या आएगी। प्रायिकता = अनुकूल परिणामों की संख्या ÷ कुल परिणामों की संख्या = <span class="frac"><span>8</span><span>25</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>8</span><span>25</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਪਾਊਚ ਵਿੱਚ 11 ਲਾਲ, 6 ਨੀਲੇ ਅਤੇ 8 ਹਰੇ ਰੰਗੀਨ ਪੱਥਰ ਹਨ। ਇੱਕ ਰੰਗੀਨ ਪੱਥਰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਹਰਾ ਰੰਗੀਨ ਪੱਥਰ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਤਿੰਨਾਂ ਰੰਗਾਂ ਦੀਆਂ ਵਸਤੂਆਂ ਦੀ ਗਿਣਤੀ ਜੋੜੋ। ਫਿਰ ਪੁੱਛੇ ਗਏ ਰੰਗ ਦੀਆਂ ਵਸਤੂਆਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਇਸ ਜੋੜ ਨਾਲ ਭਾਗ ਦਿਓ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਤਿੰਨਾਂ ਰੰਗਾਂ ਦੀਆਂ ਵਸਤੂਆਂ ਦੀ ਗਿਣਤੀ ਜੋੜੋ। ਫਿਰ ਪੁੱਛੇ ਗਏ ਰੰਗ ਦੀਆਂ ਵਸਤੂਆਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਇਸ ਜੋੜ ਨਾਲ ਭਾਗ ਦਿਓ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਪਾਊਚ ਵਿੱਚ ਕੁੱਲ ਰੰਗੀਨ ਪੱਥਰ = 11 + 6 + 8 = 25।</p>
+<p>ਕਦਮ 2 — ਕੁੱਲ 25 ਰੰਗੀਨ ਪੱਥਰਾਂ ਵਿੱਚੋਂ 8 ਹਰੇ ਹਨ।</p>
+<p>ਕਦਮ 3 — ਕਿਸੇ ਵੀ ਰੰਗ ਦੀ ਵਸਤੂ ਨਿਕਲ ਸਕਦੀ ਹੈ, ਇਸ ਲਈ ਹਰ ਵਿੱਚ ਤਿੰਨਾਂ ਰੰਗਾਂ ਦੀ ਕੁੱਲ ਗਿਣਤੀ ਆਵੇਗੀ। ਸੰਭਾਵਨਾ = ਅਨੁਕੂਲ ਪਰਿਣਾਮਾਂ ਦੀ ਗਿਣਤੀ ÷ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮਾਂ ਦੀ ਗਿਣਤੀ = <span class="frac"><span>8</span><span>25</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>8</span><span>25</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q012"><a href="#top">Back to top ↑</a>CP-001 · QL-012</h2>
+<div class="lang en" lang="en"><h3>A box contains winning tickets and 42 losing tickets. The probability of drawing a winning ticket at random is <span class="frac"><span>5</span><span>12</span></span>. How many winning tickets are in the box?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Use the ratio of winning to losing tickets to find the size of one part.</p></article><article class="new"><small>AFTER</small><p>Method — The losing tickets tell us how many tickets make up one part. Use that number to count the winning tickets.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — The denominator counts all parts and the numerator counts the winning parts. The rest are losing parts. Parts for losing tickets = 12 - 5 = 7.</p>
+<p>Step 2 — Tickets per part = 42 ÷ 7 = 6.</p>
+<p>Step 3 — The numerator tells us how many of those parts are favourable. Winning tickets = 6 × 5 = 30.</p>
+<p>Answer — The required number is 30.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>एक बॉक्स में 42 टिकट ऐसे हैं जिन पर कोई इनाम नहीं है। बॉक्स से यादृच्छिक रूप से एक टिकट निकालने पर इनाम मिलने की प्रायिकता <span class="frac"><span>5</span><span>12</span></span> है। कितने टिकटों पर इनाम है?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — इनाम वाले और बिना इनाम वाले टिकटों के अनुपात से एक भाग का मान निकालें।</p></article><article class="new"><small>AFTER</small><p>विधि — बिना इनाम वाले टिकटों से पता चलता है कि एक हिस्से में कितने टिकट हैं। इससे इनाम वाले टिकटों की संख्या निकालें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — हर में सभी भाग हैं और अंश में इनाम वाले भाग हैं। बाकी भाग बिना इनाम वाले टिकटों के हैं। बिना इनाम वाले टिकटों के भाग = 12 - 5 = 7।</p>
+<p>चरण 2 — प्रति भाग टिकट = 42 ÷ 7 = 6।</p>
+<p>चरण 3 — अंश बताता है कि इनमें से कितने भाग अनुकूल हैं। इनाम वाले टिकट = 6 × 5 = 30।</p>
+<p>उत्तर — आवश्यक संख्या 30 है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਬਾਕਸ ਵਿੱਚ 42 ਟਿਕਟਾਂ ਅਜਿਹੀਆਂ ਹਨ ਜਿਨ੍ਹਾਂ ਉੱਤੇ ਕੋਈ ਇਨਾਮ ਨਹੀਂ ਹੈ। ਬਾਕਸ ਵਿੱਚੋਂ ਇੱਕ ਟਿਕਟ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਕੱਢਣ ਉੱਤੇ ਇਨਾਮ ਮਿਲਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>5</span><span>12</span></span> ਹੈ। ਕਿੰਨੀਆਂ ਟਿਕਟਾਂ ਉੱਤੇ ਇਨਾਮ ਹੈ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਇਨਾਮ ਵਾਲੀਆਂ ਅਤੇ ਬਿਨਾਂ ਇਨਾਮ ਵਾਲੀਆਂ ਟਿਕਟਾਂ ਦੇ ਅਨੁਪਾਤ ਤੋਂ ਇੱਕ ਹਿੱਸੇ ਦਾ ਮੁੱਲ ਕੱਢੋ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਬਿਨਾਂ ਇਨਾਮ ਵਾਲੀਆਂ ਟਿਕਟਾਂ ਤੋਂ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਇੱਕ ਹਿੱਸੇ ਵਿੱਚ ਕਿੰਨੀਆਂ ਟਿਕਟਾਂ ਹਨ। ਇਸ ਤੋਂ ਇਨਾਮ ਵਾਲੀਆਂ ਟਿਕਟਾਂ ਦੀ ਗਿਣਤੀ ਕੱਢੋ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਹਰ ਵਿੱਚ ਸਾਰੇ ਹਿੱਸੇ ਹਨ ਅਤੇ ਅੰਸ਼ ਵਿੱਚ ਇਨਾਮ ਵਾਲੇ ਹਿੱਸੇ ਹਨ। ਬਾਕੀ ਹਿੱਸੇ ਬਿਨਾਂ ਇਨਾਮ ਵਾਲੀਆਂ ਟਿਕਟਾਂ ਦੇ ਹਨ। ਬਿਨਾਂ ਇਨਾਮ ਵਾਲੀਆਂ ਟਿਕਟਾਂ ਦੇ ਹਿੱਸੇ = 12 - 5 = 7।</p>
+<p>ਕਦਮ 2 — ਹਰ ਹਿੱਸੇ ਵਿੱਚ ਟਿਕਟਾਂ = 42 ÷ 7 = 6।</p>
+<p>ਕਦਮ 3 — ਅੰਸ਼ ਦੱਸਦਾ ਹੈ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਹਿੱਸੇ ਅਨੁਕੂਲ ਹਨ। ਇਨਾਮ ਵਾਲੀਆਂ ਟਿਕਟਾਂ = 6 × 5 = 30।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਗਿਣਤੀ 30 ਹੈ।</p>
+</details></div>
+<h2 id="q014"><a href="#top">Back to top ↑</a>CP-001 · QL-014</h2>
+<div class="lang en" lang="en"><h3>A company has 15 employees. The probability that a randomly selected employee is a woman is <span class="frac"><span>2</span><span>5</span></span>. How many women work in the company?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Multiply the total by the probability of the event to count the favourable outcomes.</p></article><article class="new"><small>AFTER</small><p>Method — The probability tells us what fraction of the group to count. Multiply the total by this fraction.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Female employees make up <span class="frac"><span>2</span><span>5</span></span> of all 15 employees.</p>
+<p>Step 2 — The denominator tells us how many equal parts make up the whole group. One equal part = 15 ÷ 5 = 3.</p>
+<p>Step 3 — The numerator tells us how many of those parts are favourable. Required number = 3 × 2 = 6.</p>
+<p>Answer — The required number is 6.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>एक कंपनी में 15 कर्मचारी हैं। एक कर्मचारी यादृच्छिक रूप से चुनने पर उसके महिला होने की प्रायिकता <span class="frac"><span>2</span><span>5</span></span> है। कंपनी में महिला कर्मचारियों की संख्या कितनी है?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — अनुकूल परिणामों की संख्या निकालने के लिए कुल संख्या को घटना की प्रायिकता से गुणा करें।</p></article><article class="new"><small>AFTER</small><p>विधि — प्रायिकता बताती है कि पूरे समूह का कितना हिस्सा हमें गिनना है। कुल संख्या को इस भिन्न से गुणा करें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — कुल 15 कर्मचारियों में से <span class="frac"><span>2</span><span>5</span></span> भाग महिला कर्मचारी हैं।</p>
+<p>चरण 2 — हर बताता है कि पूरा समूह कितने बराबर भागों में बँटा है। एक बराबर भाग = 15 ÷ 5 = 3।</p>
+<p>चरण 3 — अंश बताता है कि इनमें से कितने भाग अनुकूल हैं। आवश्यक संख्या = 3 × 2 = 6।</p>
+<p>उत्तर — आवश्यक संख्या 6 है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਕੰਪਨੀ ਵਿੱਚ 15 ਕਰਮਚਾਰੀ ਹਨ। ਇੱਕ ਕਰਮਚਾਰੀ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਨ ਉੱਤੇ ਉਸ ਦੇ ਮਹਿਲਾ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>2</span><span>5</span></span> ਹੈ। ਕੰਪਨੀ ਵਿੱਚ ਮਹਿਲਾ ਕਰਮਚਾਰੀਆਂ ਦੀ ਗਿਣਤੀ ਕਿੰਨੀ ਹੈ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਅਨੁਕੂਲ ਪਰਿਣਾਮਾਂ ਦੀ ਗਿਣਤੀ ਕੱਢਣ ਲਈ ਕੁੱਲ ਗਿਣਤੀ ਨੂੰ ਘਟਨਾ ਦੀ ਸੰਭਾਵਨਾ ਨਾਲ ਗੁਣਾ ਕਰੋ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਸੰਭਾਵਨਾ ਦੱਸਦੀ ਹੈ ਕਿ ਪੂਰੇ ਗਰੁੱਪ ਦਾ ਕਿੰਨਾ ਹਿੱਸਾ ਅਸੀਂ ਗਿਣਨਾ ਹੈ। ਕੁੱਲ ਗਿਣਤੀ ਨੂੰ ਇਸ ਭਿੰਨ ਨਾਲ ਗੁਣਾ ਕਰੋ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਕੁੱਲ 15 ਕਰਮਚਾਰੀਆਂ ਵਿੱਚੋਂ <span class="frac"><span>2</span><span>5</span></span> ਹਿੱਸਾ ਮਹਿਲਾ ਕਰਮਚਾਰੀ ਹਨ।</p>
+<p>ਕਦਮ 2 — ਹਰ ਦੱਸਦਾ ਹੈ ਕਿ ਪੂਰਾ ਸਮੂਹ ਕਿੰਨੇ ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡਿਆ ਹੈ। ਇੱਕ ਬਰਾਬਰ ਹਿੱਸਾ = 15 ÷ 5 = 3।</p>
+<p>ਕਦਮ 3 — ਅੰਸ਼ ਦੱਸਦਾ ਹੈ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਹਿੱਸੇ ਅਨੁਕੂਲ ਹਨ। ਲੋੜੀਂਦੀ ਗਿਣਤੀ = 3 × 2 = 6।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਗਿਣਤੀ 6 ਹੈ।</p>
+</details></div>
+<h2 id="q015"><a href="#top">Back to top ↑</a>CP-001 · QL-015</h2>
+<div class="lang en" lang="en"><h3>In an exam, 10 candidates passed. One candidate is chosen at random from everyone who took the exam. The probability that this candidate passed is <span class="frac"><span>1</span><span>4</span></span>. How many candidates took the exam?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Divide the known count by its probability to find the total.</p></article><article class="new"><small>AFTER</small><p>Method — The given count is only part of the whole group. Divide it by the given probability to find the total.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — 10 successful candidates represent <span class="frac"><span>1</span><span>4</span></span> of the full group.</p>
+<p>Step 2 — The numerator tells us how many of those parts are favourable. One equal part = 10.</p>
+<p>Step 3 — The denominator tells us how many equal parts make up the whole group. Total count = 10 × 4 = 40.</p>
+<p>Answer — The required number is 40.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>एक परीक्षा में 10 अभ्यर्थी उत्तीर्ण हुए। परीक्षा देने वालों में से एक अभ्यर्थी यादृच्छिक रूप से चुना जाता है। यदि उसके उत्तीर्ण होने की प्रायिकता <span class="frac"><span>1</span><span>4</span></span> है, तो परीक्षा में कुल कितने अभ्यर्थी शामिल हुए थे?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — कुल संख्या निकालने के लिए दी गई संख्या को उसकी प्रायिकता से भाग दें।</p></article><article class="new"><small>AFTER</small><p>विधि — दी गई संख्या पूरे समूह का एक हिस्सा है। कुल संख्या जानने के लिए इसे दी गई प्रायिकता से भाग दें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — 10 सफल अभ्यर्थी पूरे समूह का <span class="frac"><span>1</span><span>4</span></span> भाग हैं।</p>
+<p>चरण 2 — अंश बताता है कि इनमें से कितने भाग अनुकूल हैं। एक बराबर भाग = 10।</p>
+<p>चरण 3 — हर बताता है कि पूरा समूह कितने बराबर भागों में बँटा है। कुल संख्या = 10 × 4 = 40।</p>
+<p>उत्तर — आवश्यक संख्या 40 है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਪ੍ਰੀਖਿਆ ਵਿੱਚ 10 ਉਮੀਦਵਾਰ ਪਾਸ ਹੋਏ। ਪ੍ਰੀਖਿਆ ਦੇਣ ਵਾਲਿਆਂ ਵਿੱਚੋਂ ਇੱਕ ਉਮੀਦਵਾਰ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਜੇ ਉਸ ਦੇ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>4</span></span> ਹੈ, ਤਾਂ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਕੁੱਲ ਕਿੰਨੇ ਉਮੀਦਵਾਰ ਸ਼ਾਮਲ ਹੋਏ ਸਨ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਕੁੱਲ ਗਿਣਤੀ ਕੱਢਣ ਲਈ ਦਿੱਤੀ ਗਿਣਤੀ ਨੂੰ ਉਸ ਦੀ ਸੰਭਾਵਨਾ ਨਾਲ ਭਾਗ ਦਿਓ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਦਿੱਤੀ ਗਿਣਤੀ ਪੂਰੇ ਗਰੁੱਪ ਦਾ ਇੱਕ ਹਿੱਸਾ ਹੈ। ਕੁੱਲ ਗਿਣਤੀ ਕੱਢਣ ਲਈ ਇਸ ਨੂੰ ਦਿੱਤੀ ਸੰਭਾਵਨਾ ਨਾਲ ਭਾਗ ਦਿਓ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — 10 ਸਫਲ ਉਮੀਦਵਾਰ ਪੂਰੇ ਸਮੂਹ ਦਾ <span class="frac"><span>1</span><span>4</span></span> ਹਿੱਸਾ ਹਨ।</p>
+<p>ਕਦਮ 2 — ਅੰਸ਼ ਦੱਸਦਾ ਹੈ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਹਿੱਸੇ ਅਨੁਕੂਲ ਹਨ। ਇੱਕ ਬਰਾਬਰ ਹਿੱਸਾ = 10।</p>
+<p>ਕਦਮ 3 — ਹਰ ਦੱਸਦਾ ਹੈ ਕਿ ਪੂਰਾ ਸਮੂਹ ਕਿੰਨੇ ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡਿਆ ਹੈ। ਕੁੱਲ ਗਿਣਤੀ = 10 × 4 = 40।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਗਿਣਤੀ 40 ਹੈ।</p>
+</details></div>
+<h2 id="q016"><a href="#top">Back to top ↑</a>CP-001 · QL-016</h2>
+<div class="lang en" lang="en"><h3>An integer is chosen at random from 1 to 30, inclusive. What is the probability that it is divisible by 4?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Count the integers that meet the condition and divide by the number of integers in the range.</p></article><article class="new"><small>AFTER</small><p>Method — Count all the integers from the first number to the last, including both. Then count how many match what the question asks for.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — The multiples of 4 run from 4 to 28 in steps of 4, giving 7 outcomes.</p>
+<p>Step 2 — Favourable outcomes = 7 out of 30.</p>
+<p>Step 3 — Only some integers qualify, so the event is possible but not certain. Probability = favourable count ÷ total count = <span class="frac"><span>7</span><span>30</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>7</span><span>30</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>1 से 30 तक के पूर्णांकों में से एक पूर्णांक यादृच्छिक रूप से चुना जाता है। चुने गए पूर्णांक के 4 से विभाज्य होने की प्रायिकता क्या है?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — शर्त पूरी करने वाले पूर्णांकों को गिनें और उनकी संख्या को कुल पूर्णांकों की संख्या से भाग दें।</p></article><article class="new"><small>AFTER</small><p>विधि — पहली और आखिरी संख्या समेत सभी पूर्णांक गिनें। फिर देखें कि इनमें से कितने प्रश्न की शर्त पूरी करते हैं।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — 4 के गुणज 4 से 28 तक हैं। 4 के अंतर से गिनने पर 7 गुणज मिलते हैं।</p>
+<p>चरण 2 — कुल 30 परिणामों में से 7 अनुकूल हैं।</p>
+<p>चरण 3 — केवल कुछ पूर्णांक शर्त पूरी करते हैं, इसलिए घटना संभव है पर निश्चित नहीं। प्रायिकता = अनुकूल परिणामों की संख्या ÷ कुल परिणामों की संख्या = <span class="frac"><span>7</span><span>30</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>7</span><span>30</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>1 ਤੋਂ 30 ਤੱਕ ਦੇ ਪੂਰਨ ਅੰਕਾਂ ਵਿੱਚੋਂ ਇੱਕ ਪੂਰਨ ਅੰਕ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਚੁਣੇ ਗਏ ਪੂਰਨ ਅੰਕ ਦੇ 4 ਨਾਲ ਭਾਗਯੋਗ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਵਾਲੇ ਪੂਰਨ ਅੰਕ ਗਿਣੋ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਪੂਰਨ ਅੰਕਾਂ ਦੀ ਕੁੱਲ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਪਹਿਲੀ ਤੇ ਆਖ਼ਰੀ ਸੰਖਿਆ ਸਮੇਤ ਸਾਰੇ ਪੂਰਨ ਅੰਕ ਗਿਣੋ। ਫਿਰ ਦੇਖੋ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਵਾਲ ਦੀ ਸ਼ਰਤ ਪੂਰੀ ਕਰਦੇ ਹਨ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — 4 ਦੇ ਗੁਣਜ 4 ਤੋਂ 28 ਤੱਕ ਹਨ। 4 ਦੇ ਫ਼ਰਕ ਨਾਲ ਗਿਣਨ ਤੇ 7 ਗੁਣਜ ਮਿਲਦੇ ਹਨ।</p>
+<p>ਕਦਮ 2 — ਕੁੱਲ 30 ਪਰਿਣਾਮਾਂ ਵਿੱਚੋਂ 7 ਅਨੁਕੂਲ ਹਨ।</p>
+<p>ਕਦਮ 3 — ਸਿਰਫ਼ ਕੁਝ ਪੂਰਨ ਅੰਕ ਸ਼ਰਤ ਪੂਰੀ ਕਰਦੇ ਹਨ, ਇਸ ਲਈ ਘਟਨਾ ਸੰਭਵ ਹੈ ਪਰ ਨਿਸ਼ਚਿਤ ਨਹੀਂ। ਸੰਭਾਵਨਾ = ਅਨੁਕੂਲ ਪਰਿਣਾਮਾਂ ਦੀ ਗਿਣਤੀ ÷ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮਾਂ ਦੀ ਗਿਣਤੀ = <span class="frac"><span>7</span><span>30</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>7</span><span>30</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q017"><a href="#top">Back to top ↑</a>CP-001 · QL-017</h2>
+<div class="lang en" lang="en"><h3>A box contains 4 red, 14 blue and 6 green pens. One pen is selected at random. What is the probability that it is red?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Add the three counts, then divide the count for the requested colour by this total.</p></article><article class="new"><small>AFTER</small><p>Method — Add the counts for all three colours to find the total. Divide the count for the colour asked about by this total.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Total pens in the box = 4 + 14 + 6 = 24.</p>
+<p>Step 2 — 4 of the 24 pens are red.</p>
+<p>Step 3 — Any colour can be drawn, so the denominator includes all three colours. Probability = favourable count ÷ total count = <span class="frac"><span>4</span><span>24</span></span> = <span class="frac"><span>1</span><span>6</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>1</span><span>6</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>एक बॉक्स में 4 लाल, 14 नीले और 6 हरे पेन हैं। एक पेन यादृच्छिक रूप से चुना जाता है। लाल पेन चुने जाने की प्रायिकता क्या है?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — तीनों रंगों की संख्याएँ जोड़ें। फिर पूछे गए रंग की वस्तुओं की संख्या को इस योग से भाग दें।</p></article><article class="new"><small>AFTER</small><p>विधि — तीनों रंगों की संख्याएँ जोड़ें। फिर पूछे गए रंग की वस्तुओं की संख्या को इस योग से भाग दें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — बॉक्स में कुल पेन = 4 + 14 + 6 = 24।</p>
+<p>चरण 2 — कुल 24 पेन में से 4 लाल हैं।</p>
+<p>चरण 3 — किसी भी रंग की वस्तु निकल सकती है, इसलिए हर में तीनों रंगों की कुल संख्या आएगी। प्रायिकता = अनुकूल परिणामों की संख्या ÷ कुल परिणामों की संख्या = <span class="frac"><span>4</span><span>24</span></span> = <span class="frac"><span>1</span><span>6</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>1</span><span>6</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਬਾਕਸ ਵਿੱਚ 4 ਲਾਲ, 14 ਨੀਲੇ ਅਤੇ 6 ਹਰੇ ਪੈਨ ਹਨ। ਇੱਕ ਪੈਨ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਲਾਲ ਪੈਨ ਚੁਣੇ ਜਾਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਤਿੰਨਾਂ ਰੰਗਾਂ ਦੀਆਂ ਵਸਤੂਆਂ ਦੀ ਗਿਣਤੀ ਜੋੜੋ। ਫਿਰ ਪੁੱਛੇ ਗਏ ਰੰਗ ਦੀਆਂ ਵਸਤੂਆਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਇਸ ਜੋੜ ਨਾਲ ਭਾਗ ਦਿਓ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਤਿੰਨਾਂ ਰੰਗਾਂ ਦੀਆਂ ਵਸਤੂਆਂ ਦੀ ਗਿਣਤੀ ਜੋੜੋ। ਫਿਰ ਪੁੱਛੇ ਗਏ ਰੰਗ ਦੀਆਂ ਵਸਤੂਆਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਇਸ ਜੋੜ ਨਾਲ ਭਾਗ ਦਿਓ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਬਾਕਸ ਵਿੱਚ ਕੁੱਲ ਪੈਨ = 4 + 14 + 6 = 24।</p>
+<p>ਕਦਮ 2 — ਕੁੱਲ 24 ਪੈਨਾਂ ਵਿੱਚੋਂ 4 ਲਾਲ ਹਨ।</p>
+<p>ਕਦਮ 3 — ਕਿਸੇ ਵੀ ਰੰਗ ਦੀ ਵਸਤੂ ਨਿਕਲ ਸਕਦੀ ਹੈ, ਇਸ ਲਈ ਹਰ ਵਿੱਚ ਤਿੰਨਾਂ ਰੰਗਾਂ ਦੀ ਕੁੱਲ ਗਿਣਤੀ ਆਵੇਗੀ। ਸੰਭਾਵਨਾ = ਅਨੁਕੂਲ ਪਰਿਣਾਮਾਂ ਦੀ ਗਿਣਤੀ ÷ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮਾਂ ਦੀ ਗਿਣਤੀ = <span class="frac"><span>4</span><span>24</span></span> = <span class="frac"><span>1</span><span>6</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>6</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q020"><a href="#top">Back to top ↑</a>CP-001 · QL-020</h2>
+<div class="lang en" lang="en"><h3>A box contains 48 lottery tickets. The probability that a ticket drawn at random wins a prize is <span class="frac"><span>7</span><span>8</span></span>. How many prize-winning tickets are in the box?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Multiply the total by the probability of the event to count the favourable outcomes.</p></article><article class="new"><small>AFTER</small><p>Method — The probability tells us what fraction of the group to count. Multiply the total by this fraction.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Prize-winning tickets make up <span class="frac"><span>7</span><span>8</span></span> of all 48 tickets.</p>
+<p>Step 2 — The denominator tells us how many equal parts make up the whole group. One equal part = 48 ÷ 8 = 6.</p>
+<p>Step 3 — The numerator tells us how many of those parts are favourable. Required number = 6 × 7 = 42.</p>
+<p>Answer — The required number is 42.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>एक बॉक्स में 48 लॉटरी टिकट हैं। एक टिकट यादृच्छिक रूप से निकालने पर इनाम मिलने की प्रायिकता <span class="frac"><span>7</span><span>8</span></span> है। कितने टिकटों पर इनाम है?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — अनुकूल परिणामों की संख्या निकालने के लिए कुल संख्या को घटना की प्रायिकता से गुणा करें।</p></article><article class="new"><small>AFTER</small><p>विधि — प्रायिकता बताती है कि पूरे समूह का कितना हिस्सा हमें गिनना है। कुल संख्या को इस भिन्न से गुणा करें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — कुल 48 टिकटों में से <span class="frac"><span>7</span><span>8</span></span> भाग इनाम वाले टिकट हैं।</p>
+<p>चरण 2 — हर बताता है कि पूरा समूह कितने बराबर भागों में बँटा है। एक बराबर भाग = 48 ÷ 8 = 6।</p>
+<p>चरण 3 — अंश बताता है कि इनमें से कितने भाग अनुकूल हैं। आवश्यक संख्या = 6 × 7 = 42।</p>
+<p>उत्तर — आवश्यक संख्या 42 है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਬਾਕਸ ਵਿੱਚ 48 ਲਾਟਰੀ ਟਿਕਟਾਂ ਹਨ। ਇੱਕ ਟਿਕਟ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਕੱਢਣ ਉੱਤੇ ਇਨਾਮ ਮਿਲਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>7</span><span>8</span></span> ਹੈ। ਕਿੰਨੀਆਂ ਟਿਕਟਾਂ ਉੱਤੇ ਇਨਾਮ ਹੈ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਅਨੁਕੂਲ ਪਰਿਣਾਮਾਂ ਦੀ ਗਿਣਤੀ ਕੱਢਣ ਲਈ ਕੁੱਲ ਗਿਣਤੀ ਨੂੰ ਘਟਨਾ ਦੀ ਸੰਭਾਵਨਾ ਨਾਲ ਗੁਣਾ ਕਰੋ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਸੰਭਾਵਨਾ ਦੱਸਦੀ ਹੈ ਕਿ ਪੂਰੇ ਗਰੁੱਪ ਦਾ ਕਿੰਨਾ ਹਿੱਸਾ ਅਸੀਂ ਗਿਣਨਾ ਹੈ। ਕੁੱਲ ਗਿਣਤੀ ਨੂੰ ਇਸ ਭਿੰਨ ਨਾਲ ਗੁਣਾ ਕਰੋ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਕੁੱਲ 48 ਟਿਕਟਾਂ ਵਿੱਚੋਂ <span class="frac"><span>7</span><span>8</span></span> ਹਿੱਸਾ ਇਨਾਮ ਵਾਲੇ ਟਿਕਟ ਹਨ।</p>
+<p>ਕਦਮ 2 — ਹਰ ਦੱਸਦਾ ਹੈ ਕਿ ਪੂਰਾ ਸਮੂਹ ਕਿੰਨੇ ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡਿਆ ਹੈ। ਇੱਕ ਬਰਾਬਰ ਹਿੱਸਾ = 48 ÷ 8 = 6।</p>
+<p>ਕਦਮ 3 — ਅੰਸ਼ ਦੱਸਦਾ ਹੈ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਹਿੱਸੇ ਅਨੁਕੂਲ ਹਨ। ਲੋੜੀਂਦੀ ਗਿਣਤੀ = 6 × 7 = 42।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਗਿਣਤੀ 42 ਹੈ।</p>
+</details></div>
+<h2 id="q021"><a href="#top">Back to top ↑</a>CP-001 · QL-021</h2>
+<div class="lang en" lang="en"><h3>A box contains 12 prize-winning lottery tickets. If the probability that a ticket drawn at random wins a prize is <span class="frac"><span>1</span><span>4</span></span>, how many lottery tickets are in the box altogether?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Divide the known count by its probability to find the total.</p></article><article class="new"><small>AFTER</small><p>Method — The given count is only part of the whole group. Divide it by the given probability to find the total.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — 12 prize-winning tickets represent <span class="frac"><span>1</span><span>4</span></span> of the full group.</p>
+<p>Step 2 — The numerator tells us how many of those parts are favourable. One equal part = 12.</p>
+<p>Step 3 — The denominator tells us how many equal parts make up the whole group. Total count = 12 × 4 = 48.</p>
+<p>Answer — The required number is 48.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>एक बॉक्स में रखे लॉटरी टिकटों में से 12 पर इनाम है। एक टिकट यादृच्छिक रूप से निकालने पर इनाम मिलने की प्रायिकता <span class="frac"><span>1</span><span>4</span></span> है। बॉक्स में कुल कितने टिकट हैं?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — कुल संख्या निकालने के लिए दी गई संख्या को उसकी प्रायिकता से भाग दें।</p></article><article class="new"><small>AFTER</small><p>विधि — दी गई संख्या पूरे समूह का एक हिस्सा है। कुल संख्या जानने के लिए इसे दी गई प्रायिकता से भाग दें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — 12 इनाम वाले टिकट पूरे समूह का <span class="frac"><span>1</span><span>4</span></span> भाग हैं।</p>
+<p>चरण 2 — अंश बताता है कि इनमें से कितने भाग अनुकूल हैं। एक बराबर भाग = 12।</p>
+<p>चरण 3 — हर बताता है कि पूरा समूह कितने बराबर भागों में बँटा है। कुल संख्या = 12 × 4 = 48।</p>
+<p>उत्तर — आवश्यक संख्या 48 है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਬਾਕਸ ਵਿੱਚ ਪਈਆਂ ਲਾਟਰੀ ਟਿਕਟਾਂ ਵਿੱਚੋਂ 12 ਉੱਤੇ ਇਨਾਮ ਹੈ। ਇੱਕ ਟਿਕਟ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਕੱਢਣ ਉੱਤੇ ਇਨਾਮ ਮਿਲਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>4</span></span> ਹੈ। ਬਾਕਸ ਵਿੱਚ ਕੁੱਲ ਕਿੰਨੀਆਂ ਟਿਕਟਾਂ ਹਨ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਕੁੱਲ ਗਿਣਤੀ ਕੱਢਣ ਲਈ ਦਿੱਤੀ ਗਿਣਤੀ ਨੂੰ ਉਸ ਦੀ ਸੰਭਾਵਨਾ ਨਾਲ ਭਾਗ ਦਿਓ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਦਿੱਤੀ ਗਿਣਤੀ ਪੂਰੇ ਗਰੁੱਪ ਦਾ ਇੱਕ ਹਿੱਸਾ ਹੈ। ਕੁੱਲ ਗਿਣਤੀ ਕੱਢਣ ਲਈ ਇਸ ਨੂੰ ਦਿੱਤੀ ਸੰਭਾਵਨਾ ਨਾਲ ਭਾਗ ਦਿਓ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — 12 ਇਨਾਮ ਵਾਲੇ ਟਿਕਟ ਪੂਰੇ ਸਮੂਹ ਦਾ <span class="frac"><span>1</span><span>4</span></span> ਹਿੱਸਾ ਹਨ।</p>
+<p>ਕਦਮ 2 — ਅੰਸ਼ ਦੱਸਦਾ ਹੈ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਹਿੱਸੇ ਅਨੁਕੂਲ ਹਨ। ਇੱਕ ਬਰਾਬਰ ਹਿੱਸਾ = 12।</p>
+<p>ਕਦਮ 3 — ਹਰ ਦੱਸਦਾ ਹੈ ਕਿ ਪੂਰਾ ਸਮੂਹ ਕਿੰਨੇ ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡਿਆ ਹੈ। ਕੁੱਲ ਗਿਣਤੀ = 12 × 4 = 48।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਗਿਣਤੀ 48 ਹੈ।</p>
+</details></div>
+<h2 id="q022"><a href="#top">Back to top ↑</a>CP-001 · QL-022</h2>
+<div class="lang en" lang="en"><h3>An integer is chosen at random from 1 to 8, inclusive. What is the probability that it is even?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Count the integers that meet the condition and divide by the number of integers in the range.</p></article><article class="new"><small>AFTER</small><p>Method — Count all the integers from the first number to the last, including both. Then count how many match what the question asks for.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — The even integers run from 2 to 8 in steps of 2, giving 4 outcomes.</p>
+<p>Step 2 — Favourable outcomes = 4 out of 8.</p>
+<p>Step 3 — Only some integers qualify, so the event is possible but not certain. Probability = favourable count ÷ total count = <span class="frac"><span>4</span><span>8</span></span> = <span class="frac"><span>1</span><span>2</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>1</span><span>2</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>1 से 8 तक के पूर्णांकों में से एक पूर्णांक यादृच्छिक रूप से चुना जाता है। चुने गए पूर्णांक के सम होने की प्रायिकता क्या है?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — शर्त पूरी करने वाले पूर्णांकों को गिनें और उनकी संख्या को कुल पूर्णांकों की संख्या से भाग दें।</p></article><article class="new"><small>AFTER</small><p>विधि — पहली और आखिरी संख्या समेत सभी पूर्णांक गिनें। फिर देखें कि इनमें से कितने प्रश्न की शर्त पूरी करते हैं।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — 2 से 8 तक 2 के अंतर से गिनने पर 4 सम संख्याएँ मिलती हैं।</p>
+<p>चरण 2 — कुल 8 परिणामों में से 4 अनुकूल हैं।</p>
+<p>चरण 3 — केवल कुछ पूर्णांक शर्त पूरी करते हैं, इसलिए घटना संभव है पर निश्चित नहीं। प्रायिकता = अनुकूल परिणामों की संख्या ÷ कुल परिणामों की संख्या = <span class="frac"><span>4</span><span>8</span></span> = <span class="frac"><span>1</span><span>2</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>1</span><span>2</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>1 ਤੋਂ 8 ਤੱਕ ਦੇ ਪੂਰਨ ਅੰਕਾਂ ਵਿੱਚੋਂ ਇੱਕ ਪੂਰਨ ਅੰਕ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਚੁਣੇ ਗਏ ਪੂਰਨ ਅੰਕ ਦੇ ਜਿਸਤ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਵਾਲੇ ਪੂਰਨ ਅੰਕ ਗਿਣੋ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਪੂਰਨ ਅੰਕਾਂ ਦੀ ਕੁੱਲ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਪਹਿਲੀ ਤੇ ਆਖ਼ਰੀ ਸੰਖਿਆ ਸਮੇਤ ਸਾਰੇ ਪੂਰਨ ਅੰਕ ਗਿਣੋ। ਫਿਰ ਦੇਖੋ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਵਾਲ ਦੀ ਸ਼ਰਤ ਪੂਰੀ ਕਰਦੇ ਹਨ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — 2 ਤੋਂ 8 ਤੱਕ 2 ਦੇ ਫ਼ਰਕ ਨਾਲ ਗਿਣਨ ਤੇ 4 ਜਿਸਤ ਸੰਖਿਆਵਾਂ ਮਿਲਦੀਆਂ ਹਨ।</p>
+<p>ਕਦਮ 2 — ਕੁੱਲ 8 ਪਰਿਣਾਮਾਂ ਵਿੱਚੋਂ 4 ਅਨੁਕੂਲ ਹਨ।</p>
+<p>ਕਦਮ 3 — ਸਿਰਫ਼ ਕੁਝ ਪੂਰਨ ਅੰਕ ਸ਼ਰਤ ਪੂਰੀ ਕਰਦੇ ਹਨ, ਇਸ ਲਈ ਘਟਨਾ ਸੰਭਵ ਹੈ ਪਰ ਨਿਸ਼ਚਿਤ ਨਹੀਂ। ਸੰਭਾਵਨਾ = ਅਨੁਕੂਲ ਪਰਿਣਾਮਾਂ ਦੀ ਗਿਣਤੀ ÷ ਕੁੱਲ ਸੰਭਵ ਪਰਿਣਾਮਾਂ ਦੀ ਗਿਣਤੀ = <span class="frac"><span>4</span><span>8</span></span> = <span class="frac"><span>1</span><span>2</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>2</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q101"><a href="#top">Back to top ↑</a>CP-002 · QL-101</h2>
+<div class="lang en" lang="en"><h3>The probability that a machine passes inspection is <span class="frac"><span>2</span><span>3</span></span>. What is the probability that the machine fails the inspection?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — An event and its complement cover every possibility without overlap.</p></article><article class="new"><small>AFTER</small><p>Method — The machine either passes or fails the inspection. Subtract the probability of passing from one to find the probability of failing.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Probability of passing inspection = <span class="frac"><span>2</span><span>3</span></span>.</p>
+<p>Step 2 — Write the total probability with the same denominator — 1 = <span class="frac"><span>3</span><span>3</span></span>.</p>
+<p>Step 3 — Required probability = <span class="frac"><span>3</span><span>3</span></span> - <span class="frac"><span>2</span><span>3</span></span> = <span class="frac"><span>1</span><span>3</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>1</span><span>3</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>मशीन के निरीक्षण में पास होने की प्रायिकता <span class="frac"><span>2</span><span>3</span></span> है। मशीन के निरीक्षण में पास न होने की प्रायिकता क्या है?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — किसी घटना और उसकी पूरक घटना में से ठीक एक घटित होती है।</p></article><article class="new"><small>AFTER</small><p>विधि — मशीन जाँच में या तो पास होगी या फेल। फेल होने की प्रायिकता के लिए एक में से पास होने की प्रायिकता घटाएँ।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — निरीक्षण में पास होने की प्रायिकता = <span class="frac"><span>2</span><span>3</span></span>।</p>
+<p>चरण 2 — कुल प्रायिकता को इसी हर वाली भिन्न में लिखें — 1 = <span class="frac"><span>3</span><span>3</span></span>।</p>
+<p>चरण 3 — अभीष्ट प्रायिकता = <span class="frac"><span>3</span><span>3</span></span> - <span class="frac"><span>2</span><span>3</span></span> = <span class="frac"><span>1</span><span>3</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>1</span><span>3</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਮਸ਼ੀਨ ਦੇ ਜਾਂਚ ਵਿੱਚ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>2</span><span>3</span></span> ਹੈ। ਮਸ਼ੀਨ ਦੇ ਜਾਂਚ ਵਿੱਚ ਪਾਸ ਨਾ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਕਿਸੇ ਘਟਨਾ ਅਤੇ ਉਸ ਦੀ ਪੂਰਕ ਘਟਨਾ ਵਿੱਚੋਂ ਠੀਕ ਇੱਕ ਵਾਪਰਦੀ ਹੈ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਮਸ਼ੀਨ ਜਾਂਚ ਵਿੱਚ ਜਾਂ ਤਾਂ ਪਾਸ ਹੋਵੇਗੀ ਜਾਂ ਫੇਲ੍ਹ। ਫੇਲ੍ਹ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਲਈ ਇੱਕ ਵਿੱਚੋਂ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਘਟਾਓ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਜਾਂਚ ਵਿੱਚ ਪਾਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ = <span class="frac"><span>2</span><span>3</span></span>।</p>
+<p>ਕਦਮ 2 — ਕੁੱਲ ਸੰਭਾਵਨਾ ਨੂੰ ਇਸੇ ਹਰ ਵਾਲੀ ਭਿੰਨ ਵਿੱਚ ਲਿਖੋ — 1 = <span class="frac"><span>3</span><span>3</span></span>।</p>
+<p>ਕਦਮ 3 — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ = <span class="frac"><span>3</span><span>3</span></span> - <span class="frac"><span>2</span><span>3</span></span> = <span class="frac"><span>1</span><span>3</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>3</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q108"><a href="#top">Back to top ↑</a>CP-002 · QL-108</h2>
+<div class="lang en" lang="en"><h3>The probability that a candidate qualifies is <span class="frac"><span>3</span><span>4</span></span>. What is the probability that the candidate does not qualify?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — An event and its complement cover every possibility without overlap.</p></article><article class="new"><small>AFTER</small><p>Method — The candidate either qualifies or does not qualify. Subtract the probability of qualifying from one.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Probability of qualifying = <span class="frac"><span>3</span><span>4</span></span>.</p>
+<p>Step 2 — Write the total probability with the same denominator — 1 = <span class="frac"><span>4</span><span>4</span></span>.</p>
+<p>Step 3 — Required probability = <span class="frac"><span>4</span><span>4</span></span> - <span class="frac"><span>3</span><span>4</span></span> = <span class="frac"><span>1</span><span>4</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>1</span><span>4</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>एक अभ्यर्थी के उत्तीर्ण होने की प्रायिकता <span class="frac"><span>3</span><span>4</span></span> है। अभ्यर्थी के उत्तीर्ण न होने की प्रायिकता क्या है?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — किसी घटना और उसकी पूरक घटना में से ठीक एक घटित होती है। प्रश्न में दिए अभ्यर्थी/अभ्यर्थियों के संदर्भ को ही पूरे हल में बनाए रखें।</p></article><article class="new"><small>AFTER</small><p>विधि — अभ्यर्थी या तो सफल होगा या असफल। असफल होने की प्रायिकता के लिए एक में से सफल होने की प्रायिकता घटाएँ।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — सफल होने की प्रायिकता = <span class="frac"><span>3</span><span>4</span></span>।</p>
+<p>चरण 2 — कुल प्रायिकता को इसी हर वाली भिन्न में लिखें — 1 = <span class="frac"><span>4</span><span>4</span></span>।</p>
+<p>चरण 3 — अभीष्ट प्रायिकता = <span class="frac"><span>4</span><span>4</span></span> - <span class="frac"><span>3</span><span>4</span></span> = <span class="frac"><span>1</span><span>4</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>1</span><span>4</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਕਿਸੇ ਉਮੀਦਵਾਰ ਦੇ ਯੋਗ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>4</span></span> ਹੈ। ਉਮੀਦਵਾਰ ਦੇ ਯੋਗ ਨਾ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਕਿਸੇ ਘਟਨਾ ਅਤੇ ਉਸ ਦੀ ਪੂਰਕ ਘਟਨਾ ਵਿੱਚੋਂ ਠੀਕ ਇੱਕ ਵਾਪਰਦੀ ਹੈ। ਹੱਲ ਵਿੱਚ ਸਵਾਲ ਵਾਲੇ ਉਮੀਦਵਾਰ/ਉਮੀਦਵਾਰਾਂ ਦਾ ਹੀ ਸੰਦਰਭ ਬਣਾਈ ਰੱਖੋ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਉਮੀਦਵਾਰ ਜਾਂ ਤਾਂ ਸਫਲ ਹੋਵੇਗਾ ਜਾਂ ਅਸਫਲ। ਅਸਫਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਲਈ ਇੱਕ ਵਿੱਚੋਂ ਸਫਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਘਟਾਓ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਸਫਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ = <span class="frac"><span>3</span><span>4</span></span>।</p>
+<p>ਕਦਮ 2 — ਕੁੱਲ ਸੰਭਾਵਨਾ ਨੂੰ ਇਸੇ ਹਰ ਵਾਲੀ ਭਿੰਨ ਵਿੱਚ ਲਿਖੋ — 1 = <span class="frac"><span>4</span><span>4</span></span>।</p>
+<p>ਕਦਮ 3 — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ = <span class="frac"><span>4</span><span>4</span></span> - <span class="frac"><span>3</span><span>4</span></span> = <span class="frac"><span>1</span><span>4</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>4</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q115"><a href="#top">Back to top ↑</a>CP-002 · QL-115</h2>
+<div class="lang en" lang="en"><h3>The probability that a train arrives on time is <span class="frac"><span>5</span><span>8</span></span>. What is the probability that the train does not arrive on time?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — An event and its complement cover every possibility without overlap.</p></article><article class="new"><small>AFTER</small><p>Method — We want the chance that the train does not arrive on time. Subtract the probability of arriving on time from one.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Probability of arriving on time = <span class="frac"><span>5</span><span>8</span></span>.</p>
+<p>Step 2 — Write the total probability with the same denominator — 1 = <span class="frac"><span>8</span><span>8</span></span>.</p>
+<p>Step 3 — Required probability = <span class="frac"><span>8</span><span>8</span></span> - <span class="frac"><span>5</span><span>8</span></span> = <span class="frac"><span>3</span><span>8</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>3</span><span>8</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>ट्रेन के समय पर पहुँचने की प्रायिकता <span class="frac"><span>5</span><span>8</span></span> है। ट्रेन के समय पर न पहुँचने की प्रायिकता क्या है?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — किसी घटना और उसकी पूरक घटना में से ठीक एक घटित होती है।</p></article><article class="new"><small>AFTER</small><p>विधि — हमें ट्रेन के समय पर न आने की प्रायिकता चाहिए। एक में से समय पर आने की प्रायिकता घटाएँ।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — समय पर पहुँचने की प्रायिकता = <span class="frac"><span>5</span><span>8</span></span>।</p>
+<p>चरण 2 — कुल प्रायिकता को इसी हर वाली भिन्न में लिखें — 1 = <span class="frac"><span>8</span><span>8</span></span>।</p>
+<p>चरण 3 — अभीष्ट प्रायिकता = <span class="frac"><span>8</span><span>8</span></span> - <span class="frac"><span>5</span><span>8</span></span> = <span class="frac"><span>3</span><span>8</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>3</span><span>8</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਰੇਲਗੱਡੀ ਦੇ ਸਮੇਂ ਸਿਰ ਪਹੁੰਚਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>5</span><span>8</span></span> ਹੈ। ਰੇਲਗੱਡੀ ਦੇ ਸਮੇਂ ਸਿਰ ਨਾ ਪਹੁੰਚਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਕਿਸੇ ਘਟਨਾ ਅਤੇ ਉਸ ਦੀ ਪੂਰਕ ਘਟਨਾ ਵਿੱਚੋਂ ਠੀਕ ਇੱਕ ਵਾਪਰਦੀ ਹੈ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਸਾਨੂੰ ਰੇਲਗੱਡੀ ਦੇ ਸਮੇਂ ਸਿਰ ਨਾ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਚਾਹੀਦੀ ਹੈ। ਇੱਕ ਵਿੱਚੋਂ ਸਮੇਂ ਸਿਰ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਘਟਾਓ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਸਮੇਂ ਸਿਰ ਪਹੁੰਚਣ ਦੀ ਸੰਭਾਵਨਾ = <span class="frac"><span>5</span><span>8</span></span>।</p>
+<p>ਕਦਮ 2 — ਕੁੱਲ ਸੰਭਾਵਨਾ ਨੂੰ ਇਸੇ ਹਰ ਵਾਲੀ ਭਿੰਨ ਵਿੱਚ ਲਿਖੋ — 1 = <span class="frac"><span>8</span><span>8</span></span>।</p>
+<p>ਕਦਮ 3 — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ = <span class="frac"><span>8</span><span>8</span></span> - <span class="frac"><span>5</span><span>8</span></span> = <span class="frac"><span>3</span><span>8</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>8</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q125"><a href="#top">Back to top ↑</a>CP-002 · QL-125</h2>
+<div class="lang en" lang="en"><h3>Roll a fair six-sided die independently 3 times. What is the probability of rolling at least one number greater than 5?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Only 6 is greater than 5. We want at least one 6. It is easier to count the ways to get no 6 first.</p></article><article class="new"><small>AFTER</small><p>Method — Only 6 is greater than 5. First count the ways to roll no 6, then subtract that count from the total.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Each roll has 6 possible results. For 3 rolls, multiply these together — 6 × 6 × 6 = 216.</p>
+<p>Step 2 — If every roll gives 5 or less, the numbers can only be — 1, 2, 3, 4, 5.</p>
+<p>Step 3 — That gives us 5 choices on each of the 3 rolls. Multiply again to count these cases — 5 × 5 × 5 = 125.</p>
+<p>Step 4 — Subtract these cases. The rest all have at least one number greater than 5 — 216 - 125 = 91.</p>
+<p>Step 5 — Of the 216 possible outcomes, 91 give us what we want. The probability is — <span class="frac"><span>91</span><span>216</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>91</span><span>216</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>छह फलकों वाला एक निष्पक्ष पासा स्वतंत्र रूप से 3 बार फेंका जाता है। कम से कम एक बार 5 से बड़ी संख्या आने की प्रायिकता क्या है?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — केवल 6 ही 5 से बड़ा है। हमें कम से कम एक बार 6 चाहिए। पहले वे क्रम गिनें जिनमें 6 कभी नहीं आता।</p></article><article class="new"><small>AFTER</small><p>विधि — केवल 6 ही 5 से बड़ा है। पहले वे क्रम गिनें जिनमें 6 नहीं आता, फिर उन्हें कुल क्रमों में से घटाएँ।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — हर बार 6 में से कोई भी अंक आ सकता है। 3 बार पासा फेंकने पर कुल क्रम गिनने के लिए गुणा करें — 6 × 6 × 6 = 216।</p>
+<p>चरण 2 — अगर हर बार 5 या उससे छोटा अंक आए, तो केवल ये अंक आ सकते हैं — 1, 2, 3, 4, 5।</p>
+<p>चरण 3 — अब 3 बार में हर बार 5 विकल्प हैं। ऐसे क्रम गिनने के लिए फिर से गुणा करें — 5 × 5 × 5 = 125।</p>
+<p>चरण 4 — ये क्रम कुल में से घटाएँ। हर बचे हुए क्रम में कम से कम एक अंक 5 से बड़ा है — 216 - 125 = 91।</p>
+<p>चरण 5 — कुल 216 में से 91 परिणाम वैसे हैं जैसे हमें चाहिए। इसलिए प्रायिकता है — <span class="frac"><span>91</span><span>216</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>91</span><span>216</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਛੇ ਫਲਕਾਂ ਵਾਲਾ ਇੱਕ ਨਿਰਪੱਖ ਪਾਸਾ ਸੁਤੰਤਰ ਤੌਰ ’ਤੇ 3 ਵਾਰ ਸੁੱਟਿਆ ਜਾਂਦਾ ਹੈ। ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵਾਰ 5 ਤੋਂ ਵੱਡੀ ਸੰਖਿਆ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਸਿਰਫ਼ 6 ਹੀ 5 ਤੋਂ ਵੱਡਾ ਹੈ। ਸਾਨੂੰ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵਾਰ 6 ਚਾਹੀਦਾ ਹੈ। ਪਹਿਲਾਂ ਉਹ ਕ੍ਰਮ ਗਿਣੋ ਜਿਨ੍ਹਾਂ ਵਿੱਚ 6 ਕਦੇ ਨਹੀਂ ਆਉਂਦਾ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਸਿਰਫ਼ 6 ਹੀ 5 ਤੋਂ ਵੱਡਾ ਹੈ। ਪਹਿਲਾਂ ਉਹ ਕ੍ਰਮ ਗਿਣੋ ਜਿਨ੍ਹਾਂ ਵਿੱਚ 6 ਨਹੀਂ ਆਉਂਦਾ, ਫਿਰ ਉਨ੍ਹਾਂ ਨੂੰ ਕੁੱਲ ਕ੍ਰਮਾਂ ਵਿੱਚੋਂ ਘਟਾਓ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਹਰ ਵਾਰ 6 ਵਿੱਚੋਂ ਕੋਈ ਵੀ ਅੰਕ ਆ ਸਕਦਾ ਹੈ। 3 ਵਾਰ ਪਾਸਾ ਸੁੱਟਣ ਦੇ ਕੁੱਲ ਕ੍ਰਮ ਗਿਣਨ ਲਈ ਗੁਣਾ ਕਰੋ — 6 × 6 × 6 = 216।</p>
+<p>ਕਦਮ 2 — ਜੇ ਹਰ ਵਾਰ 5 ਜਾਂ ਇਸ ਤੋਂ ਛੋਟਾ ਅੰਕ ਆਵੇ ਤਾਂ ਸਿਰਫ਼ ਇਹ ਅੰਕ ਆ ਸਕਦੇ ਹਨ — 1, 2, 3, 4, 5।</p>
+<p>ਕਦਮ 3 — ਹੁਣ 3 ਵਾਰ ਵਿੱਚੋਂ ਹਰ ਵਾਰ 5 ਚੋਣਾਂ ਹਨ। ਅਜਿਹੇ ਕ੍ਰਮ ਗਿਣਨ ਲਈ ਫਿਰ ਗੁਣਾ ਕਰੋ — 5 × 5 × 5 = 125।</p>
+<p>ਕਦਮ 4 — ਇਹ ਕ੍ਰਮ ਕੁੱਲ ਵਿੱਚੋਂ ਘਟਾਓ। ਹਰ ਬਚੇ ਹੋਏ ਕ੍ਰਮ ਵਿੱਚ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਅੰਕ 5 ਤੋਂ ਵੱਡਾ ਹੈ — 216 - 125 = 91।</p>
+<p>ਕਦਮ 5 — ਕੁੱਲ 216 ਵਿੱਚੋਂ 91 ਪਰਿਣਾਮ ਉਹ ਹਨ ਜੋ ਸਾਨੂੰ ਚਾਹੀਦੇ ਹਨ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ ਹੈ — <span class="frac"><span>91</span><span>216</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>91</span><span>216</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q130"><a href="#top">Back to top ↑</a>CP-002 · QL-130</h2>
+<div class="lang en" lang="en"><h3>A student guesses independently on 2 questions. Each question has 3 equally likely choices and exactly one correct answer. What is the probability of at least one correct guess?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — At least one correct answer means the student can get one, several or all answers right. The only cases to leave out are those where every answer is wrong.</p></article><article class="new"><small>AFTER</small><p>Method — First count the ways the student can get every answer wrong. In every other case, at least one answer is correct.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Each of the 2 questions has 3 choices. Multiply to count all the ways the student can answer — 3 × 3 = 9.</p>
+<p>Step 2 — Only one choice is correct for each question. The number of wrong choices per question is — 3 - 1 = 2.</p>
+<p>Step 3 — To get every answer wrong, the student must pick one of these 2 wrong choices each time — 2 × 2 = 4.</p>
+<p>Step 4 — Subtract the ways to get every answer wrong. All the remaining ways give at least one correct answer — 9 - 4 = 5.</p>
+<p>Step 5 — Of the 9 possible outcomes, 5 give us what we want. The probability is — <span class="frac"><span>5</span><span>9</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>5</span><span>9</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>एक विद्यार्थी 2 प्रश्नों के उत्तर स्वतंत्र रूप से अनुमान लगाकर देता है। हर प्रश्न के 3 विकल्पों में से केवल एक सही है और हर विकल्प चुने जाने की संभावना समान है। कम से कम एक उत्तर सही होने की प्रायिकता क्या है?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — कम से कम एक सही उत्तर का मतलब है कि एक, कई या सभी उत्तर सही हो सकते हैं। केवल वे मामले हटाएँ जिनमें सभी उत्तर गलत हैं। प्रश्न में दिए विद्यार्थी/विद्यार्थियों के उसी समूह को आधार मानें।</p></article><article class="new"><small>AFTER</small><p>विधि — पहले वे तरीके गिनें जिनमें विद्यार्थी के सभी उत्तर गलत हैं। बाकी हर तरीके में कम से कम एक उत्तर सही है।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — हर प्रश्न में 3 विकल्प हैं। 2 प्रश्नों के उत्तर देने के कुल तरीके गिनें — 3 × 3 = 9।</p>
+<p>चरण 2 — हर प्रश्न में एक ही विकल्प सही है। हर प्रश्न के गलत विकल्पों की संख्या है — 3 - 1 = 2।</p>
+<p>चरण 3 — सभी उत्तर गलत होने के लिए हर बार इन्हीं 2 गलत विकल्पों में से एक चुनना होगा — 2 × 2 = 4।</p>
+<p>चरण 4 — सभी उत्तर गलत होने के तरीके घटाएँ। बाकी हर तरीके में कम से कम एक उत्तर सही है — 9 - 4 = 5।</p>
+<p>चरण 5 — कुल 9 में से 5 परिणाम वैसे हैं जैसे हमें चाहिए। इसलिए प्रायिकता है — <span class="frac"><span>5</span><span>9</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>5</span><span>9</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਵਿਦਿਆਰਥੀ 2 ਪ੍ਰਸ਼ਨਾਂ ਦੇ ਉੱਤਰ ਸੁਤੰਤਰ ਤੌਰ ’ਤੇ ਅੰਦਾਜ਼ੇ ਨਾਲ ਦਿੰਦਾ ਹੈ। ਹਰ ਪ੍ਰਸ਼ਨ ਦੇ 3 ਵਿਕਲਪਾਂ ਵਿੱਚੋਂ ਸਿਰਫ਼ ਇੱਕ ਸਹੀ ਹੈ ਅਤੇ ਹਰੇਕ ਵਿਕਲਪ ਚੁਣਨ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਘੱਟੋ-ਘੱਟ ਇੱਕ ਉੱਤਰ ਸਹੀ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਘੱਟੋ-ਘੱਟ ਇੱਕ ਸਹੀ ਉੱਤਰ ਦਾ ਮਤਲਬ ਹੈ ਕਿ ਇੱਕ, ਕਈ ਜਾਂ ਸਾਰੇ ਉੱਤਰ ਸਹੀ ਹੋ ਸਕਦੇ ਹਨ। ਸਿਰਫ਼ ਉਹ ਮਾਮਲੇ ਹਟਾਓ ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਸਾਰੇ ਉੱਤਰ ਗਲਤ ਹਨ। ਸਵਾਲ ਵਿੱਚ ਦਿੱਤੇ ਵਿਦਿਆਰਥੀ/ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਉਸੇ ਸਮੂਹ ਨੂੰ ਆਧਾਰ ਮੰਨੋ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਪਹਿਲਾਂ ਉਹ ਤਰੀਕੇ ਗਿਣੋ ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਵਿਦਿਆਰਥੀ ਦੇ ਸਾਰੇ ਉੱਤਰ ਗ਼ਲਤ ਹਨ। ਬਾਕੀ ਹਰ ਤਰੀਕੇ ਵਿੱਚ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਉੱਤਰ ਸਹੀ ਹੈ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਹਰ ਪ੍ਰਸ਼ਨ ਦੇ 3 ਵਿਕਲਪ ਹਨ। 2 ਪ੍ਰਸ਼ਨਾਂ ਦੇ ਉੱਤਰ ਦੇਣ ਦੇ ਕੁੱਲ ਤਰੀਕੇ ਗਿਣੋ — 3 × 3 = 9।</p>
+<p>ਕਦਮ 2 — ਹਰ ਪ੍ਰਸ਼ਨ ਵਿੱਚ ਇੱਕੋ ਵਿਕਲਪ ਸਹੀ ਹੈ। ਹਰ ਪ੍ਰਸ਼ਨ ਦੇ ਗਲਤ ਵਿਕਲਪਾਂ ਦੀ ਗਿਣਤੀ ਹੈ — 3 - 1 = 2।</p>
+<p>ਕਦਮ 3 — ਸਾਰੇ ਉੱਤਰ ਗਲਤ ਹੋਣ ਲਈ ਹਰ ਵਾਰ ਇਨ੍ਹਾਂ 2 ਗਲਤ ਵਿਕਲਪਾਂ ਵਿੱਚੋਂ ਇੱਕ ਚੁਣਨਾ ਪਵੇਗਾ — 2 × 2 = 4।</p>
+<p>ਕਦਮ 4 — ਸਾਰੇ ਉੱਤਰ ਗਲਤ ਹੋਣ ਦੇ ਤਰੀਕੇ ਘਟਾਓ। ਬਾਕੀ ਹਰ ਤਰੀਕੇ ਵਿੱਚ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਉੱਤਰ ਸਹੀ ਹੈ — 9 - 4 = 5।</p>
+<p>ਕਦਮ 5 — ਕੁੱਲ 9 ਵਿੱਚੋਂ 5 ਪਰਿਣਾਮ ਉਹ ਹਨ ਜੋ ਸਾਨੂੰ ਚਾਹੀਦੇ ਹਨ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ ਹੈ — <span class="frac"><span>5</span><span>9</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>5</span><span>9</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q203"><a href="#top">Back to top ↑</a>CP-003 · QL-203</h2>
+<div class="lang en" lang="en"><h3>A fair six-sided die is rolled once. What is the probability that the result is even?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Each face is equally likely.</p></article><article class="new"><small>AFTER</small><p>Method — Each face is equally likely. List the faces that give the result we want.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Possible faces — 1, 2, 3, 4, 5, 6.</p>
+<p>Step 2 — Count multiples of 2.</p>
+<p>Step 3 — The favourable faces are 2, 4, 6 — total = 3.</p>
+<p>Step 4 — Required probability = <span class="frac"><span>3</span><span>6</span></span> = <span class="frac"><span>1</span><span>2</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>1</span><span>2</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>छह फलकों वाला एक निष्पक्ष पासा एक बार फेंका जाता है। सम संख्या आने की प्रायिकता क्या है?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — हर अंक आने की संभावना समान है।</p></article><article class="new"><small>AFTER</small><p>विधि — हर अंक आने की संभावना बराबर है। वे अंक लिखें जो प्रश्न की शर्त पूरी करते हैं।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — संभव अंक — 1, 2, 3, 4, 5, 6।</p>
+<p>चरण 2 — 2 के गुणज गिनें।</p>
+<p>चरण 3 — अनुकूल संख्याएँ हैं 2, 4, 6 — कुल = 3।</p>
+<p>चरण 4 — अभीष्ट प्रायिकता = <span class="frac"><span>3</span><span>6</span></span> = <span class="frac"><span>1</span><span>2</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>1</span><span>2</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਛੇ ਫਲਕਾਂ ਵਾਲਾ ਇੱਕ ਨਿਰਪੱਖ ਪਾਸਾ ਇੱਕ ਵਾਰ ਸੁੱਟਿਆ ਜਾਂਦਾ ਹੈ। ਜਿਸਤ ਸੰਖਿਆ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਹਰ ਅੰਕ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਹਰ ਅੰਕ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਉਹ ਅੰਕ ਲਿਖੋ ਜੋ ਸਵਾਲ ਦੀ ਸ਼ਰਤ ਪੂਰੀ ਕਰਦੇ ਹਨ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਸੰਭਵ ਅੰਕ — 1, 2, 3, 4, 5, 6।</p>
+<p>ਕਦਮ 2 — 2 ਦੇ ਗੁਣਜ ਗਿਣੋ।</p>
+<p>ਕਦਮ 3 — ਅਨੁਕੂਲ ਸੰਖਿਆਵਾਂ ਹਨ 2, 4, 6 — ਕੁੱਲ = 3।</p>
+<p>ਕਦਮ 4 — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ = <span class="frac"><span>3</span><span>6</span></span> = <span class="frac"><span>1</span><span>2</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>2</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q206"><a href="#top">Back to top ↑</a>CP-003 · QL-206</h2>
+<div class="lang en" lang="en"><h3>A fair spinner has 7 equal sectors, of which 3 are shaded. If it is spun once, what is the probability that it stops on a shaded sector?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Equal sectors have the same chance of being selected.</p></article><article class="new"><small>AFTER</small><p>Method — The spinner is equally likely to stop on any sector. Divide the number of shaded sectors by the total number of sectors.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Count every sector in the denominator = 7.</p>
+<p>Step 2 — Only shaded sectors count in the numerator = 3.</p>
+<p>Step 3 — Required probability = <span class="frac"><span>3</span><span>7</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>3</span><span>7</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>एक निष्पक्ष स्पिनर में 7 समान भाग हैं, जिनमें से 3 रंगे हुए हैं। स्पिनर को एक बार घुमाने पर उसके रंगे हुए भाग पर रुकने की प्रायिकता क्या है?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — सभी खंड बराबर हैं, इसलिए प्रत्येक पर रुकने की संभावना समान है।</p></article><article class="new"><small>AFTER</small><p>विधि — हर खंड पर रुकने की संभावना बराबर है। रंगे हुए खंडों की संख्या को कुल खंडों की संख्या से भाग दें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — हर में सभी खंड गिनें = 7।</p>
+<p>चरण 2 — अंश में केवल छायांकित खंड गिनें = 3।</p>
+<p>चरण 3 — अभीष्ट प्रायिकता = <span class="frac"><span>3</span><span>7</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>3</span><span>7</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਨਿਰਪੱਖ ਸਪਿਨਰ ਵਿੱਚ 7 ਬਰਾਬਰ ਭਾਗ ਹਨ, ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ 3 ਰੰਗੇ ਹੋਏ ਹਨ। ਸਪਿਨਰ ਨੂੰ ਇੱਕ ਵਾਰ ਘੁਮਾਉਣ ਤੇ ਉਸ ਦੇ ਰੰਗੇ ਭਾਗ ਉੱਤੇ ਰੁਕਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਸਾਰੇ ਖੰਡ ਬਰਾਬਰ ਹਨ, ਇਸ ਲਈ ਹਰੇਕ ਉੱਤੇ ਰੁਕਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਹਰ ਖੰਡ ਉੱਤੇ ਰੁਕਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਰੰਗੇ ਹੋਏ ਖੰਡਾਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਕੁੱਲ ਖੰਡਾਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਹਰ ਵਿੱਚ ਸਾਰੇ ਖੰਡ ਗਿਣੋ = 7।</p>
+<p>ਕਦਮ 2 — ਅੰਸ਼ ਵਿੱਚ ਸਿਰਫ਼ ਛਾਂ ਵਾਲੇ ਖੰਡ ਗਿਣੋ = 3।</p>
+<p>ਕਦਮ 3 — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ = <span class="frac"><span>3</span><span>7</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>7</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q207"><a href="#top">Back to top ↑</a>CP-003 · QL-207</h2>
+<div class="lang en" lang="en"><h3>One ticket is drawn at random from tickets numbered consecutively from 1 to 29. What is the probability that its number is prime?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Each ticket is equally likely.</p></article><article class="new"><small>AFTER</small><p>Method — Each ticket is equally likely to be drawn. Count the ticket numbers that match the question and divide by the total number of tickets.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Include both endpoints — 29 - 1 + 1 = 29.</p>
+<p>Step 2 — A prime has exactly two positive factors, so 1 is excluded.</p>
+<p>Step 3 — The required integers are 2, 3, 5, 7, 11, 13, 17, 19, 23, 29 — total = 10.</p>
+<p>Step 4 — Required probability = <span class="frac"><span>10</span><span>29</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>10</span><span>29</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>1 से 29 तक क्रमांकित टिकटों में से एक टिकट यादृच्छिक रूप से निकाला जाता है। इस टिकट के क्रमांक के अभाज्य होने की प्रायिकता क्या है?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — हर टिकट के निकलने की संभावना समान है।</p></article><article class="new"><small>AFTER</small><p>विधि — हर टिकट के निकलने की संभावना बराबर है। सही नंबर वाले टिकट गिनें और इस गिनती को कुल टिकटों की संख्या से भाग दें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — दोनों सिरों की संख्याएँ भी गिनें — 29 - 1 + 1 = 29।</p>
+<p>चरण 2 — अभाज्य संख्या के ठीक दो धनात्मक गुणनखंड होते हैं, इसलिए 1 को नहीं गिनते।</p>
+<p>चरण 3 — अनुकूल संख्याएँ हैं 2, 3, 5, 7, 11, 13, 17, 19, 23, 29 — कुल = 10।</p>
+<p>चरण 4 — अभीष्ट प्रायिकता = <span class="frac"><span>10</span><span>29</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>10</span><span>29</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>1 ਤੋਂ 29 ਤੱਕ ਨੰਬਰਾਂ ਵਾਲੀਆਂ ਟਿਕਟਾਂ ਵਿੱਚੋਂ ਇੱਕ ਟਿਕਟ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਕੱਢੀ ਜਾਂਦੀ ਹੈ। ਇਸ ਟਿਕਟ ਦਾ ਨੰਬਰ ਅਭਾਜ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਹਰ ਟਿਕਟ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਹਰ ਟਿਕਟ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਸਵਾਲ ਦੀ ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਵਾਲੀਆਂ ਟਿਕਟਾਂ ਗਿਣੋ ਤੇ ਇਸ ਗਿਣਤੀ ਨੂੰ ਕੁੱਲ ਟਿਕਟਾਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਦੋਵੇਂ ਸਿਰਿਆਂ ਦੀਆਂ ਸੰਖਿਆਵਾਂ ਵੀ ਗਿਣੋ — 29 - 1 + 1 = 29।</p>
+<p>ਕਦਮ 2 — ਅਭਾਜ ਸੰਖਿਆ ਦੇ ਠੀਕ ਦੋ ਧਨਾਤਮਕ ਗੁਣਨਖੰਡ ਹੁੰਦੇ ਹਨ, ਇਸ ਲਈ 1 ਨੂੰ ਨਹੀਂ ਗਿਣਦੇ।</p>
+<p>ਕਦਮ 3 — ਅਨੁਕੂਲ ਸੰਖਿਆਵਾਂ ਹਨ 2, 3, 5, 7, 11, 13, 17, 19, 23, 29 — ਕੁੱਲ = 10।</p>
+<p>ਕਦਮ 4 — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ = <span class="frac"><span>10</span><span>29</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>10</span><span>29</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q208"><a href="#top">Back to top ↑</a>CP-003 · QL-208</h2>
+<div class="lang en" lang="en"><h3>A fair spinner has 16 equal sectors. The probability that it stops on a marked sector is <span class="frac"><span>5</span><span>8</span></span>. How many sectors are marked?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Equal sectors have the same chance of being selected.</p></article><article class="new"><small>AFTER</small><p>Method — The probability tells us what fraction of the sectors are marked. Multiply the total number of sectors by this fraction.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — The given probability is the fraction of sectors marked = <span class="frac"><span>5</span><span>8</span></span>.</p>
+<p>Step 2 — Divide all sectors into as many equal groups as the denominator indicates — 16 ÷ 8 = 2.</p>
+<p>Step 3 — The numerator counts the marked groups — 5 × 2 = 10.</p>
+<p>Answer — The required number is 10.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>एक निष्पक्ष स्पिनर में 16 समान भाग हैं। उसके चिन्हित भाग पर रुकने की प्रायिकता <span class="frac"><span>5</span><span>8</span></span> है। कितने भाग चिन्हित हैं?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — सभी खंड बराबर हैं, इसलिए प्रत्येक पर रुकने की संभावना समान है।</p></article><article class="new"><small>AFTER</small><p>विधि — प्रायिकता बताती है कि कुल खंडों के कितने हिस्से पर निशान है। कुल खंडों की संख्या को इस भिन्न से गुणा करें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — दी गई प्रायिकता चिह्नित खंडों का अनुपात है = <span class="frac"><span>5</span><span>8</span></span>।</p>
+<p>चरण 2 — हर के अनुसार सभी खंड बराबर समूहों में बाँटें — 16 ÷ 8 = 2।</p>
+<p>चरण 3 — अंश चिह्नित समूहों की संख्या बताता है — 5 × 2 = 10।</p>
+<p>उत्तर — आवश्यक संख्या 10 है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਨਿਰਪੱਖ ਸਪਿਨਰ ਵਿੱਚ 16 ਬਰਾਬਰ ਭਾਗ ਹਨ। ਉਸ ਦੇ ਨਿਸ਼ਾਨ ਲੱਗੇ ਭਾਗ ਉੱਤੇ ਰੁਕਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>5</span><span>8</span></span> ਹੈ। ਕਿੰਨੇ ਭਾਗਾਂ ਉੱਤੇ ਨਿਸ਼ਾਨ ਲੱਗੇ ਹਨ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਸਾਰੇ ਖੰਡ ਬਰਾਬਰ ਹਨ, ਇਸ ਲਈ ਹਰੇਕ ਉੱਤੇ ਰੁਕਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਸੰਭਾਵਨਾ ਦੱਸਦੀ ਹੈ ਕਿ ਕੁੱਲ ਖੰਡਾਂ ਦੇ ਕਿੰਨੇ ਹਿੱਸੇ ਉੱਤੇ ਨਿਸ਼ਾਨ ਹੈ। ਕੁੱਲ ਖੰਡਾਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਇਸ ਭਿੰਨ ਨਾਲ ਗੁਣਾ ਕਰੋ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਦਿੱਤੀ ਸੰਭਾਵਨਾ ਨਿਸ਼ਾਨ ਵਾਲੇ ਖੰਡਾਂ ਦਾ ਅਨੁਪਾਤ ਹੈ = <span class="frac"><span>5</span><span>8</span></span>।</p>
+<p>ਕਦਮ 2 — ਹਰ ਅਨੁਸਾਰ ਸਾਰੇ ਖੰਡ ਬਰਾਬਰ ਸਮੂਹਾਂ ਵਿੱਚ ਵੰਡੋ — 16 ÷ 8 = 2।</p>
+<p>ਕਦਮ 3 — ਅੰਸ਼ ਨਿਸ਼ਾਨ ਵਾਲੇ ਸਮੂਹਾਂ ਦੀ ਗਿਣਤੀ ਦੱਸਦਾ ਹੈ — 5 × 2 = 10।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਗਿਣਤੀ 10 ਹੈ।</p>
+</details></div>
+<h2 id="q211"><a href="#top">Back to top ↑</a>CP-003 · QL-211</h2>
+<div class="lang en" lang="en"><h3>A fair six-sided die is rolled once. What is the probability that the result is prime?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Each face is equally likely.</p></article><article class="new"><small>AFTER</small><p>Method — Each face is equally likely. List the faces that give the result we want.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Possible faces — 1, 2, 3, 4, 5, 6.</p>
+<p>Step 2 — A prime has exactly two positive factors, so 1 is excluded.</p>
+<p>Step 3 — The favourable faces are 2, 3, 5 — total = 3.</p>
+<p>Step 4 — Required probability = <span class="frac"><span>3</span><span>6</span></span> = <span class="frac"><span>1</span><span>2</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>1</span><span>2</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>छह फलकों वाला एक निष्पक्ष पासा एक बार फेंका जाता है। अभाज्य संख्या आने की प्रायिकता क्या है?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — हर अंक आने की संभावना समान है।</p></article><article class="new"><small>AFTER</small><p>विधि — हर अंक आने की संभावना बराबर है। वे अंक लिखें जो प्रश्न की शर्त पूरी करते हैं।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — संभव अंक — 1, 2, 3, 4, 5, 6।</p>
+<p>चरण 2 — अभाज्य संख्या के ठीक दो धनात्मक गुणनखंड होते हैं, इसलिए 1 को नहीं गिनते।</p>
+<p>चरण 3 — अनुकूल संख्याएँ हैं 2, 3, 5 — कुल = 3।</p>
+<p>चरण 4 — अभीष्ट प्रायिकता = <span class="frac"><span>3</span><span>6</span></span> = <span class="frac"><span>1</span><span>2</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>1</span><span>2</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਛੇ ਫਲਕਾਂ ਵਾਲਾ ਇੱਕ ਨਿਰਪੱਖ ਪਾਸਾ ਇੱਕ ਵਾਰ ਸੁੱਟਿਆ ਜਾਂਦਾ ਹੈ। ਅਭਾਜ ਸੰਖਿਆ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਹਰ ਅੰਕ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਹਰ ਅੰਕ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਉਹ ਅੰਕ ਲਿਖੋ ਜੋ ਸਵਾਲ ਦੀ ਸ਼ਰਤ ਪੂਰੀ ਕਰਦੇ ਹਨ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਸੰਭਵ ਅੰਕ — 1, 2, 3, 4, 5, 6।</p>
+<p>ਕਦਮ 2 — ਅਭਾਜ ਸੰਖਿਆ ਦੇ ਠੀਕ ਦੋ ਧਨਾਤਮਕ ਗੁਣਨਖੰਡ ਹੁੰਦੇ ਹਨ, ਇਸ ਲਈ 1 ਨੂੰ ਨਹੀਂ ਗਿਣਦੇ।</p>
+<p>ਕਦਮ 3 — ਅਨੁਕੂਲ ਸੰਖਿਆਵਾਂ ਹਨ 2, 3, 5 — ਕੁੱਲ = 3।</p>
+<p>ਕਦਮ 4 — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ = <span class="frac"><span>3</span><span>6</span></span> = <span class="frac"><span>1</span><span>2</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>2</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q214"><a href="#top">Back to top ↑</a>CP-003 · QL-214</h2>
+<div class="lang en" lang="en"><h3>A fair spinner has 8 equal sectors, of which 4 are shaded. If it is spun once, what is the probability that it stops on a shaded sector?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Equal sectors have the same chance of being selected.</p></article><article class="new"><small>AFTER</small><p>Method — The spinner is equally likely to stop on any sector. Divide the number of shaded sectors by the total number of sectors.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Count every sector in the denominator = 8.</p>
+<p>Step 2 — Only shaded sectors count in the numerator = 4.</p>
+<p>Step 3 — Required probability = <span class="frac"><span>4</span><span>8</span></span> = <span class="frac"><span>1</span><span>2</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>1</span><span>2</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>एक निष्पक्ष स्पिनर में 8 समान भाग हैं, जिनमें से 4 रंगे हुए हैं। स्पिनर को एक बार घुमाने पर उसके रंगे हुए भाग पर रुकने की प्रायिकता क्या है?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — सभी खंड बराबर हैं, इसलिए प्रत्येक पर रुकने की संभावना समान है।</p></article><article class="new"><small>AFTER</small><p>विधि — हर खंड पर रुकने की संभावना बराबर है। रंगे हुए खंडों की संख्या को कुल खंडों की संख्या से भाग दें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — हर में सभी खंड गिनें = 8।</p>
+<p>चरण 2 — अंश में केवल छायांकित खंड गिनें = 4।</p>
+<p>चरण 3 — अभीष्ट प्रायिकता = <span class="frac"><span>4</span><span>8</span></span> = <span class="frac"><span>1</span><span>2</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>1</span><span>2</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਨਿਰਪੱਖ ਸਪਿਨਰ ਵਿੱਚ 8 ਬਰਾਬਰ ਭਾਗ ਹਨ, ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ 4 ਰੰਗੇ ਹੋਏ ਹਨ। ਸਪਿਨਰ ਨੂੰ ਇੱਕ ਵਾਰ ਘੁਮਾਉਣ ਤੇ ਉਸ ਦੇ ਰੰਗੇ ਭਾਗ ਉੱਤੇ ਰੁਕਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਸਾਰੇ ਖੰਡ ਬਰਾਬਰ ਹਨ, ਇਸ ਲਈ ਹਰੇਕ ਉੱਤੇ ਰੁਕਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਹਰ ਖੰਡ ਉੱਤੇ ਰੁਕਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਰੰਗੇ ਹੋਏ ਖੰਡਾਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਕੁੱਲ ਖੰਡਾਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਹਰ ਵਿੱਚ ਸਾਰੇ ਖੰਡ ਗਿਣੋ = 8।</p>
+<p>ਕਦਮ 2 — ਅੰਸ਼ ਵਿੱਚ ਸਿਰਫ਼ ਛਾਂ ਵਾਲੇ ਖੰਡ ਗਿਣੋ = 4।</p>
+<p>ਕਦਮ 3 — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ = <span class="frac"><span>4</span><span>8</span></span> = <span class="frac"><span>1</span><span>2</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>2</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q215"><a href="#top">Back to top ↑</a>CP-003 · QL-215</h2>
+<div class="lang en" lang="en"><h3>One ticket is drawn at random from tickets numbered consecutively from 1 to 23. What is the probability that its number is even?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Each ticket is equally likely.</p></article><article class="new"><small>AFTER</small><p>Method — Each ticket is equally likely to be drawn. Count the ticket numbers that match the question and divide by the total number of tickets.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Include both endpoints — 23 - 1 + 1 = 23.</p>
+<p>Step 2 — Count multiples of 2.</p>
+<p>Step 3 — The required integers are 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22 — total = 11.</p>
+<p>Step 4 — Required probability = <span class="frac"><span>11</span><span>23</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>11</span><span>23</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>1 से 23 तक क्रमांकित टिकटों में से एक टिकट यादृच्छिक रूप से निकाला जाता है। इस टिकट के क्रमांक के सम होने की प्रायिकता क्या है?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — हर टिकट के निकलने की संभावना समान है।</p></article><article class="new"><small>AFTER</small><p>विधि — हर टिकट के निकलने की संभावना बराबर है। सही नंबर वाले टिकट गिनें और इस गिनती को कुल टिकटों की संख्या से भाग दें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — दोनों सिरों की संख्याएँ भी गिनें — 23 - 1 + 1 = 23।</p>
+<p>चरण 2 — 2 के गुणज गिनें।</p>
+<p>चरण 3 — अनुकूल संख्याएँ हैं 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22 — कुल = 11।</p>
+<p>चरण 4 — अभीष्ट प्रायिकता = <span class="frac"><span>11</span><span>23</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>11</span><span>23</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>1 ਤੋਂ 23 ਤੱਕ ਨੰਬਰਾਂ ਵਾਲੀਆਂ ਟਿਕਟਾਂ ਵਿੱਚੋਂ ਇੱਕ ਟਿਕਟ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਕੱਢੀ ਜਾਂਦੀ ਹੈ। ਇਸ ਟਿਕਟ ਦਾ ਨੰਬਰ ਜਿਸਤ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਹਰ ਟਿਕਟ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਹਰ ਟਿਕਟ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਸਵਾਲ ਦੀ ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਵਾਲੀਆਂ ਟਿਕਟਾਂ ਗਿਣੋ ਤੇ ਇਸ ਗਿਣਤੀ ਨੂੰ ਕੁੱਲ ਟਿਕਟਾਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਦੋਵੇਂ ਸਿਰਿਆਂ ਦੀਆਂ ਸੰਖਿਆਵਾਂ ਵੀ ਗਿਣੋ — 23 - 1 + 1 = 23।</p>
+<p>ਕਦਮ 2 — 2 ਦੇ ਗੁਣਜ ਗਿਣੋ।</p>
+<p>ਕਦਮ 3 — ਅਨੁਕੂਲ ਸੰਖਿਆਵਾਂ ਹਨ 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22 — ਕੁੱਲ = 11।</p>
+<p>ਕਦਮ 4 — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ = <span class="frac"><span>11</span><span>23</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>11</span><span>23</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q216"><a href="#top">Back to top ↑</a>CP-003 · QL-216</h2>
+<div class="lang en" lang="en"><h3>A fair spinner has 13 equal sectors. The probability that it stops on a marked sector is <span class="frac"><span>7</span><span>13</span></span>. How many sectors are marked?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Equal sectors have the same chance of being selected.</p></article><article class="new"><small>AFTER</small><p>Method — The probability tells us what fraction of the sectors are marked. Multiply the total number of sectors by this fraction.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — The given probability is the fraction of sectors marked = <span class="frac"><span>7</span><span>13</span></span>.</p>
+<p>Step 2 — Divide all sectors into as many equal groups as the denominator indicates — 13 ÷ 13 = 1.</p>
+<p>Step 3 — The numerator counts the marked groups — 7 × 1 = 7.</p>
+<p>Answer — The required number is 7.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>एक निष्पक्ष स्पिनर में 13 समान भाग हैं। उसके चिन्हित भाग पर रुकने की प्रायिकता <span class="frac"><span>7</span><span>13</span></span> है। कितने भाग चिन्हित हैं?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — सभी खंड बराबर हैं, इसलिए प्रत्येक पर रुकने की संभावना समान है।</p></article><article class="new"><small>AFTER</small><p>विधि — प्रायिकता बताती है कि कुल खंडों के कितने हिस्से पर निशान है। कुल खंडों की संख्या को इस भिन्न से गुणा करें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — दी गई प्रायिकता चिह्नित खंडों का अनुपात है = <span class="frac"><span>7</span><span>13</span></span>।</p>
+<p>चरण 2 — हर के अनुसार सभी खंड बराबर समूहों में बाँटें — 13 ÷ 13 = 1।</p>
+<p>चरण 3 — अंश चिह्नित समूहों की संख्या बताता है — 7 × 1 = 7।</p>
+<p>उत्तर — आवश्यक संख्या 7 है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਨਿਰਪੱਖ ਸਪਿਨਰ ਵਿੱਚ 13 ਬਰਾਬਰ ਭਾਗ ਹਨ। ਉਸ ਦੇ ਨਿਸ਼ਾਨ ਲੱਗੇ ਭਾਗ ਉੱਤੇ ਰੁਕਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>7</span><span>13</span></span> ਹੈ। ਕਿੰਨੇ ਭਾਗਾਂ ਉੱਤੇ ਨਿਸ਼ਾਨ ਲੱਗੇ ਹਨ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਸਾਰੇ ਖੰਡ ਬਰਾਬਰ ਹਨ, ਇਸ ਲਈ ਹਰੇਕ ਉੱਤੇ ਰੁਕਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਸੰਭਾਵਨਾ ਦੱਸਦੀ ਹੈ ਕਿ ਕੁੱਲ ਖੰਡਾਂ ਦੇ ਕਿੰਨੇ ਹਿੱਸੇ ਉੱਤੇ ਨਿਸ਼ਾਨ ਹੈ। ਕੁੱਲ ਖੰਡਾਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਇਸ ਭਿੰਨ ਨਾਲ ਗੁਣਾ ਕਰੋ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਦਿੱਤੀ ਸੰਭਾਵਨਾ ਨਿਸ਼ਾਨ ਵਾਲੇ ਖੰਡਾਂ ਦਾ ਅਨੁਪਾਤ ਹੈ = <span class="frac"><span>7</span><span>13</span></span>।</p>
+<p>ਕਦਮ 2 — ਹਰ ਅਨੁਸਾਰ ਸਾਰੇ ਖੰਡ ਬਰਾਬਰ ਸਮੂਹਾਂ ਵਿੱਚ ਵੰਡੋ — 13 ÷ 13 = 1।</p>
+<p>ਕਦਮ 3 — ਅੰਸ਼ ਨਿਸ਼ਾਨ ਵਾਲੇ ਸਮੂਹਾਂ ਦੀ ਗਿਣਤੀ ਦੱਸਦਾ ਹੈ — 7 × 1 = 7।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਗਿਣਤੀ 7 ਹੈ।</p>
+</details></div>
+<h2 id="q219"><a href="#top">Back to top ↑</a>CP-003 · QL-219</h2>
+<div class="lang en" lang="en"><h3>A fair six-sided die is rolled once. What is the probability that the result is greater than 3?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Each face is equally likely.</p></article><article class="new"><small>AFTER</small><p>Method — Each face is equally likely. List the faces that give the result we want.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Possible faces — 1, 2, 3, 4, 5, 6.</p>
+<p>Step 2 — Start just above the given number — 3 + 1 = 4.</p>
+<p>Step 3 — The favourable faces are 4, 5, 6 — total = 3.</p>
+<p>Step 4 — Required probability = <span class="frac"><span>3</span><span>6</span></span> = <span class="frac"><span>1</span><span>2</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>1</span><span>2</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>छह फलकों वाला एक निष्पक्ष पासा एक बार फेंका जाता है। 3 से बड़ी संख्या आने की प्रायिकता क्या है?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — हर अंक आने की संभावना समान है।</p></article><article class="new"><small>AFTER</small><p>विधि — हर अंक आने की संभावना बराबर है। वे अंक लिखें जो प्रश्न की शर्त पूरी करते हैं।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — संभव अंक — 1, 2, 3, 4, 5, 6।</p>
+<p>चरण 2 — दी गई संख्या के ठीक बाद से गिनें — 3 + 1 = 4।</p>
+<p>चरण 3 — अनुकूल संख्याएँ हैं 4, 5, 6 — कुल = 3।</p>
+<p>चरण 4 — अभीष्ट प्रायिकता = <span class="frac"><span>3</span><span>6</span></span> = <span class="frac"><span>1</span><span>2</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>1</span><span>2</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਛੇ ਫਲਕਾਂ ਵਾਲਾ ਇੱਕ ਨਿਰਪੱਖ ਪਾਸਾ ਇੱਕ ਵਾਰ ਸੁੱਟਿਆ ਜਾਂਦਾ ਹੈ। 3 ਤੋਂ ਵੱਡੀ ਸੰਖਿਆ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਹਰ ਅੰਕ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਹਰ ਅੰਕ ਆਉਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਉਹ ਅੰਕ ਲਿਖੋ ਜੋ ਸਵਾਲ ਦੀ ਸ਼ਰਤ ਪੂਰੀ ਕਰਦੇ ਹਨ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਸੰਭਵ ਅੰਕ — 1, 2, 3, 4, 5, 6।</p>
+<p>ਕਦਮ 2 — ਦਿੱਤੀ ਸੰਖਿਆ ਤੋਂ ਅਗਲੇ ਅੰਕ ਤੋਂ ਗਿਣੋ — 3 + 1 = 4।</p>
+<p>ਕਦਮ 3 — ਅਨੁਕੂਲ ਸੰਖਿਆਵਾਂ ਹਨ 4, 5, 6 — ਕੁੱਲ = 3।</p>
+<p>ਕਦਮ 4 — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ = <span class="frac"><span>3</span><span>6</span></span> = <span class="frac"><span>1</span><span>2</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>2</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q222"><a href="#top">Back to top ↑</a>CP-003 · QL-222</h2>
+<div class="lang en" lang="en"><h3>A fair spinner has 15 equal sectors, of which 13 are shaded. If it is spun once, what is the probability that it stops on a shaded sector?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Equal sectors have the same chance of being selected.</p></article><article class="new"><small>AFTER</small><p>Method — The spinner is equally likely to stop on any sector. Divide the number of shaded sectors by the total number of sectors.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Count every sector in the denominator = 15.</p>
+<p>Step 2 — Only shaded sectors count in the numerator = 13.</p>
+<p>Step 3 — Required probability = <span class="frac"><span>13</span><span>15</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>13</span><span>15</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>एक निष्पक्ष स्पिनर में 15 समान भाग हैं, जिनमें से 13 रंगे हुए हैं। स्पिनर को एक बार घुमाने पर उसके रंगे हुए भाग पर रुकने की प्रायिकता क्या है?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — सभी खंड बराबर हैं, इसलिए प्रत्येक पर रुकने की संभावना समान है।</p></article><article class="new"><small>AFTER</small><p>विधि — हर खंड पर रुकने की संभावना बराबर है। रंगे हुए खंडों की संख्या को कुल खंडों की संख्या से भाग दें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — हर में सभी खंड गिनें = 15।</p>
+<p>चरण 2 — अंश में केवल छायांकित खंड गिनें = 13।</p>
+<p>चरण 3 — अभीष्ट प्रायिकता = <span class="frac"><span>13</span><span>15</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>13</span><span>15</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਨਿਰਪੱਖ ਸਪਿਨਰ ਵਿੱਚ 15 ਬਰਾਬਰ ਭਾਗ ਹਨ, ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ 13 ਰੰਗੇ ਹੋਏ ਹਨ। ਸਪਿਨਰ ਨੂੰ ਇੱਕ ਵਾਰ ਘੁਮਾਉਣ ਤੇ ਉਸ ਦੇ ਰੰਗੇ ਭਾਗ ਉੱਤੇ ਰੁਕਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਸਾਰੇ ਖੰਡ ਬਰਾਬਰ ਹਨ, ਇਸ ਲਈ ਹਰੇਕ ਉੱਤੇ ਰੁਕਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਹਰ ਖੰਡ ਉੱਤੇ ਰੁਕਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਰੰਗੇ ਹੋਏ ਖੰਡਾਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਕੁੱਲ ਖੰਡਾਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਹਰ ਵਿੱਚ ਸਾਰੇ ਖੰਡ ਗਿਣੋ = 15।</p>
+<p>ਕਦਮ 2 — ਅੰਸ਼ ਵਿੱਚ ਸਿਰਫ਼ ਛਾਂ ਵਾਲੇ ਖੰਡ ਗਿਣੋ = 13।</p>
+<p>ਕਦਮ 3 — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ = <span class="frac"><span>13</span><span>15</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>13</span><span>15</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q223"><a href="#top">Back to top ↑</a>CP-003 · QL-223</h2>
+<div class="lang en" lang="en"><h3>One ticket is drawn at random from tickets numbered consecutively from 1 to 55. What is the probability that its number is divisible by 7?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Each ticket is equally likely.</p></article><article class="new"><small>AFTER</small><p>Method — Each ticket is equally likely to be drawn. Count the ticket numbers that match the question and divide by the total number of tickets.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Include both endpoints — 55 - 1 + 1 = 55.</p>
+<p>Step 2 — Count multiples of 7.</p>
+<p>Step 3 — The required integers are 7, 14, 21, 28, 35, 42, 49 — total = 7.</p>
+<p>Step 4 — Required probability = <span class="frac"><span>7</span><span>55</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>7</span><span>55</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>1 से 55 तक क्रमांकित टिकटों में से एक टिकट यादृच्छिक रूप से निकाला जाता है। इस टिकट के क्रमांक के 7 से विभाज्य होने की प्रायिकता क्या है?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — हर टिकट के निकलने की संभावना समान है।</p></article><article class="new"><small>AFTER</small><p>विधि — हर टिकट के निकलने की संभावना बराबर है। सही नंबर वाले टिकट गिनें और इस गिनती को कुल टिकटों की संख्या से भाग दें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — दोनों सिरों की संख्याएँ भी गिनें — 55 - 1 + 1 = 55।</p>
+<p>चरण 2 — 7 के गुणज गिनें।</p>
+<p>चरण 3 — अनुकूल संख्याएँ हैं 7, 14, 21, 28, 35, 42, 49 — कुल = 7।</p>
+<p>चरण 4 — अभीष्ट प्रायिकता = <span class="frac"><span>7</span><span>55</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>7</span><span>55</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>1 ਤੋਂ 55 ਤੱਕ ਨੰਬਰਾਂ ਵਾਲੀਆਂ ਟਿਕਟਾਂ ਵਿੱਚੋਂ ਇੱਕ ਟਿਕਟ ਬੇਤਰਤੀਬ ਢੰਗ ਨਾਲ ਕੱਢੀ ਜਾਂਦੀ ਹੈ। ਇਸ ਟਿਕਟ ਦਾ ਨੰਬਰ 7 ਨਾਲ ਭਾਗਯੋਗ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਹਰ ਟਿਕਟ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਹਰ ਟਿਕਟ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਸਵਾਲ ਦੀ ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਵਾਲੀਆਂ ਟਿਕਟਾਂ ਗਿਣੋ ਤੇ ਇਸ ਗਿਣਤੀ ਨੂੰ ਕੁੱਲ ਟਿਕਟਾਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਦੋਵੇਂ ਸਿਰਿਆਂ ਦੀਆਂ ਸੰਖਿਆਵਾਂ ਵੀ ਗਿਣੋ — 55 - 1 + 1 = 55।</p>
+<p>ਕਦਮ 2 — 7 ਦੇ ਗੁਣਜ ਗਿਣੋ।</p>
+<p>ਕਦਮ 3 — ਅਨੁਕੂਲ ਸੰਖਿਆਵਾਂ ਹਨ 7, 14, 21, 28, 35, 42, 49 — ਕੁੱਲ = 7।</p>
+<p>ਕਦਮ 4 — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ = <span class="frac"><span>7</span><span>55</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>7</span><span>55</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q224"><a href="#top">Back to top ↑</a>CP-003 · QL-224</h2>
+<div class="lang en" lang="en"><h3>A fair spinner has 8 equal sectors. The probability that it stops on a marked sector is <span class="frac"><span>3</span><span>8</span></span>. How many sectors are marked?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Equal sectors have the same chance of being selected.</p></article><article class="new"><small>AFTER</small><p>Method — The probability tells us what fraction of the sectors are marked. Multiply the total number of sectors by this fraction.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — The given probability is the fraction of sectors marked = <span class="frac"><span>3</span><span>8</span></span>.</p>
+<p>Step 2 — Divide all sectors into as many equal groups as the denominator indicates — 8 ÷ 8 = 1.</p>
+<p>Step 3 — The numerator counts the marked groups — 3 × 1 = 3.</p>
+<p>Answer — The required number is 3.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>एक निष्पक्ष स्पिनर में 8 समान भाग हैं। उसके चिन्हित भाग पर रुकने की प्रायिकता <span class="frac"><span>3</span><span>8</span></span> है। कितने भाग चिन्हित हैं?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — सभी खंड बराबर हैं, इसलिए प्रत्येक पर रुकने की संभावना समान है।</p></article><article class="new"><small>AFTER</small><p>विधि — प्रायिकता बताती है कि कुल खंडों के कितने हिस्से पर निशान है। कुल खंडों की संख्या को इस भिन्न से गुणा करें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — दी गई प्रायिकता चिह्नित खंडों का अनुपात है = <span class="frac"><span>3</span><span>8</span></span>।</p>
+<p>चरण 2 — हर के अनुसार सभी खंड बराबर समूहों में बाँटें — 8 ÷ 8 = 1।</p>
+<p>चरण 3 — अंश चिह्नित समूहों की संख्या बताता है — 3 × 1 = 3।</p>
+<p>उत्तर — आवश्यक संख्या 3 है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਨਿਰਪੱਖ ਸਪਿਨਰ ਵਿੱਚ 8 ਬਰਾਬਰ ਭਾਗ ਹਨ। ਉਸ ਦੇ ਨਿਸ਼ਾਨ ਲੱਗੇ ਭਾਗ ਉੱਤੇ ਰੁਕਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>8</span></span> ਹੈ। ਕਿੰਨੇ ਭਾਗਾਂ ਉੱਤੇ ਨਿਸ਼ਾਨ ਲੱਗੇ ਹਨ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਸਾਰੇ ਖੰਡ ਬਰਾਬਰ ਹਨ, ਇਸ ਲਈ ਹਰੇਕ ਉੱਤੇ ਰੁਕਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਸੰਭਾਵਨਾ ਦੱਸਦੀ ਹੈ ਕਿ ਕੁੱਲ ਖੰਡਾਂ ਦੇ ਕਿੰਨੇ ਹਿੱਸੇ ਉੱਤੇ ਨਿਸ਼ਾਨ ਹੈ। ਕੁੱਲ ਖੰਡਾਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਇਸ ਭਿੰਨ ਨਾਲ ਗੁਣਾ ਕਰੋ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਦਿੱਤੀ ਸੰਭਾਵਨਾ ਨਿਸ਼ਾਨ ਵਾਲੇ ਖੰਡਾਂ ਦਾ ਅਨੁਪਾਤ ਹੈ = <span class="frac"><span>3</span><span>8</span></span>।</p>
+<p>ਕਦਮ 2 — ਹਰ ਅਨੁਸਾਰ ਸਾਰੇ ਖੰਡ ਬਰਾਬਰ ਸਮੂਹਾਂ ਵਿੱਚ ਵੰਡੋ — 8 ÷ 8 = 1।</p>
+<p>ਕਦਮ 3 — ਅੰਸ਼ ਨਿਸ਼ਾਨ ਵਾਲੇ ਸਮੂਹਾਂ ਦੀ ਗਿਣਤੀ ਦੱਸਦਾ ਹੈ — 3 × 1 = 3।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਗਿਣਤੀ 3 ਹੈ।</p>
+</details></div>
+<h2 id="q225"><a href="#top">Back to top ↑</a>CP-003 · QL-225</h2>
+<div class="lang en" lang="en"><h3>Two fair six-sided dice are rolled independently. What is the probability that the sum is at least 9 and the numbers are different?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — The dice must show different numbers. Write the smaller one first. We will count both orders later.</p></article><article class="new"><small>AFTER</small><p>Method — The dice must show different numbers. List each pair with the smaller number first, then count both orders.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — For each number on the first die, any of the six numbers can come up on the second die — 6 × 6 = 36.</p>
+<p>Step 2 — Leave out these pairs. Both dice show the same number — (5,5), (6,6).</p>
+<p>Step 3 — For example, if one die shows 3, what must the other show to make at least 9? Subtract 3 from 9 — 9 - 3 = 6.</p>
+<p>Step 4 — Now swap the two numbers. The first die shows a different number, so we count both ways — (3,6), (6,3).</p>
+<p>Step 5 — Keep unequal pairs with sum at least 9 — (3,6), (4,5), (4,6), (5,6).</p>
+<p>Step 6 — Each listed pair can occur in either order — 4 × 2 = 8.</p>
+<p>Step 7 — Of the 36 possible outcomes, 8 give us what we want. The probability is — <span class="frac"><span>8</span><span>36</span></span> = <span class="frac"><span>2</span><span>9</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>2</span><span>9</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>छह फलकों वाले दो निष्पक्ष पासे स्वतंत्र रूप से फेंके जाते हैं। दोनों अंक अलग हों और उनका योग कम से कम 9 हो, इसकी प्रायिकता क्या है?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — दोनों पासों पर अलग अंक चाहिए। सूची छोटी रखने के लिए छोटा अंक पहले लिखें। बाद में दोनों क्रम गिनेंगे।</p></article><article class="new"><small>AFTER</small><p>विधि — दोनों पासों पर अलग अंक चाहिए। हर जोड़ी में छोटा अंक पहले लिखें, फिर दोनों क्रम गिनें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — पहले पासे के हर अंक के साथ दूसरे पासे के छह में से कोई भी अंक आ सकता है — 6 × 6 = 36।</p>
+<p>चरण 2 — इन जोड़ियों को छोड़ दें। ये पहली शर्त पूरी करती हैं, लेकिन दोनों अंक एक जैसे हैं — (5,5), (6,6)।</p>
+<p>चरण 3 — उदाहरण के लिए, एक पासे पर 3 है। योग कम से कम 9 होने के लिए दूसरे पर कम से कम कितना चाहिए? 9 में से 3 घटाएँ — 9 - 3 = 6।</p>
+<p>चरण 4 — अब दोनों अंक आपस में बदलें। पहले पासे का अंक बदल गया है, इसलिए दोनों तरीके गिनें — (3,6), (6,3)।</p>
+<p>चरण 5 — अलग अंकों का योग कम से कम इतना हो 9 — (3,6), (4,5), (4,6), (5,6)।</p>
+<p>चरण 6 — हर जोड़ा दोनों क्रमों में आ सकता है — 4 × 2 = 8।</p>
+<p>चरण 7 — कुल 36 में से 8 परिणाम वैसे हैं जैसे हमें चाहिए। इसलिए प्रायिकता है — <span class="frac"><span>8</span><span>36</span></span> = <span class="frac"><span>2</span><span>9</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>2</span><span>9</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਛੇ ਫਲਕਾਂ ਵਾਲੇ ਦੋ ਨਿਰਪੱਖ ਪਾਸੇ ਸੁਤੰਤਰ ਤੌਰ ’ਤੇ ਸੁੱਟੇ ਜਾਂਦੇ ਹਨ। ਦੋਵੇਂ ਅੰਕ ਵੱਖਰੇ ਹੋਣ ਅਤੇ ਉਨ੍ਹਾਂ ਦਾ ਜੋੜ ਘੱਟੋ-ਘੱਟ 9 ਹੋਵੇ, ਇਸ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਦੋਵੇਂ ਪਾਸਿਆਂ ਉੱਤੇ ਵੱਖਰੇ ਅੰਕ ਚਾਹੀਦੇ ਹਨ। ਸੂਚੀ ਛੋਟੀ ਰੱਖਣ ਲਈ ਛੋਟਾ ਅੰਕ ਪਹਿਲਾਂ ਲਿਖੋ। ਬਾਅਦ ਵਿੱਚ ਦੋਵੇਂ ਕ੍ਰਮ ਗਿਣਾਂਗੇ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਦੋਵੇਂ ਪਾਸਿਆਂ ਉੱਤੇ ਵੱਖਰੇ ਅੰਕ ਚਾਹੀਦੇ ਹਨ। ਹਰ ਜੋੜੀ ਵਿੱਚ ਛੋਟਾ ਅੰਕ ਪਹਿਲਾਂ ਲਿਖੋ, ਫਿਰ ਦੋਵੇਂ ਕ੍ਰਮ ਗਿਣੋ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਪਹਿਲੇ ਪਾਸੇ ਦੇ ਹਰ ਅੰਕ ਨਾਲ ਦੂਜੇ ਪਾਸੇ ਦੇ ਛੇ ਅੰਕਾਂ ਵਿੱਚੋਂ ਕੋਈ ਵੀ ਅੰਕ ਆ ਸਕਦਾ ਹੈ — 6 × 6 = 36।</p>
+<p>ਕਦਮ 2 — ਇਹ ਜੋੜੇ ਛੱਡ ਦਿਓ। ਇਹ ਪਹਿਲੀ ਸ਼ਰਤ ਪੂਰੀ ਕਰਦੇ ਹਨ ਪਰ ਦੋਵੇਂ ਅੰਕ ਇੱਕੋ ਹਨ — (5,5), (6,6)।</p>
+<p>ਕਦਮ 3 — ਉਦਾਹਰਨ ਲਈ, ਇੱਕ ਪਾਸੇ ਉੱਤੇ 3 ਹੈ। ਜੋੜ ਘੱਟੋ-ਘੱਟ 9 ਹੋਣ ਲਈ ਦੂਜੇ ਉੱਤੇ ਘੱਟੋ-ਘੱਟ ਕਿੰਨਾ ਚਾਹੀਦਾ ਹੈ? 9 ਵਿੱਚੋਂ 3 ਘਟਾਓ — 9 - 3 = 6।</p>
+<p>ਕਦਮ 4 — ਹੁਣ ਦੋਵੇਂ ਅੰਕ ਆਪਸ ਵਿੱਚ ਬਦਲੋ। ਪਹਿਲੇ ਪਾਸੇ ਦਾ ਅੰਕ ਬਦਲ ਗਿਆ ਹੈ, ਇਸ ਲਈ ਦੋਵੇਂ ਤਰੀਕੇ ਗਿਣੋ — (3,6), (6,3)।</p>
+<p>ਕਦਮ 5 — ਵੱਖਰੇ ਅੰਕਾਂ ਦਾ ਜੋੜ ਘੱਟੋ-ਘੱਟ ਇੰਨਾ ਹੋਵੇ 9 — (3,6), (4,5), (4,6), (5,6)।</p>
+<p>ਕਦਮ 6 — ਹਰ ਜੋੜਾ ਦੋਵੇਂ ਕ੍ਰਮਾਂ ਵਿੱਚ ਆ ਸਕਦਾ ਹੈ — 4 × 2 = 8।</p>
+<p>ਕਦਮ 7 — ਕੁੱਲ 36 ਵਿੱਚੋਂ 8 ਪਰਿਣਾਮ ਉਹ ਹਨ ਜੋ ਸਾਨੂੰ ਚਾਹੀਦੇ ਹਨ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ ਹੈ — <span class="frac"><span>8</span><span>36</span></span> = <span class="frac"><span>2</span><span>9</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>2</span><span>9</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q226"><a href="#top">Back to top ↑</a>CP-003 · QL-226</h2>
+<div class="lang en" lang="en"><h3>Two fair six-sided dice are rolled independently. What is the probability that the numbers are different and their product is divisible by 8?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — The dice must show different numbers. Write the smaller one first. We will count both orders later.</p></article><article class="new"><small>AFTER</small><p>Method — The dice must show different numbers. List each pair with the smaller number first, then count both orders.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — For each number on the first die, any of the six numbers can come up on the second die — 6 × 6 = 36.</p>
+<p>Step 2 — Leave out these pairs. Both dice show the same number — (4,4).</p>
+<p>Step 3 — For example, multiply 2 by 4. Divide the result by 8. There is no remainder, so we can use this pair — 2 × 4 ÷ 8 = 1.</p>
+<p>Step 4 — Now swap the two numbers. The first die shows a different number, so we count both ways — (2,4), (4,2).</p>
+<p>Step 5 — Keep unequal pairs whose product is a multiple of 8 — (2,4), (4,6).</p>
+<p>Step 6 — Each listed pair can occur in either order — 2 × 2 = 4.</p>
+<p>Step 7 — Of the 36 possible outcomes, 4 give us what we want. The probability is — <span class="frac"><span>4</span><span>36</span></span> = <span class="frac"><span>1</span><span>9</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>1</span><span>9</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>छह फलकों वाले दो निष्पक्ष पासे स्वतंत्र रूप से फेंके जाते हैं। दोनों अंक अलग हों और उनका गुणनफल 8 से विभाज्य हो, इसकी प्रायिकता क्या है?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — दोनों पासों पर अलग अंक चाहिए। सूची छोटी रखने के लिए छोटा अंक पहले लिखें। बाद में दोनों क्रम गिनेंगे।</p></article><article class="new"><small>AFTER</small><p>विधि — दोनों पासों पर अलग अंक चाहिए। हर जोड़ी में छोटा अंक पहले लिखें, फिर दोनों क्रम गिनें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — पहले पासे के हर अंक के साथ दूसरे पासे के छह में से कोई भी अंक आ सकता है — 6 × 6 = 36।</p>
+<p>चरण 2 — इन जोड़ियों को छोड़ दें। ये पहली शर्त पूरी करती हैं, लेकिन दोनों अंक एक जैसे हैं — (4,4)।</p>
+<p>चरण 3 — उदाहरण के लिए, 2 को 4 से गुणा करें। फिर 8 से भाग दें। शेष शून्य है, इसलिए यह जोड़ी सही है — 2 × 4 ÷ 8 = 1।</p>
+<p>चरण 4 — अब दोनों अंक आपस में बदलें। पहले पासे का अंक बदल गया है, इसलिए दोनों तरीके गिनें — (2,4), (4,2)।</p>
+<p>चरण 5 — अलग अंकों का गुणनफल इस संख्या का गुणज हो 8 — (2,4), (4,6)।</p>
+<p>चरण 6 — हर जोड़ा दोनों क्रमों में आ सकता है — 2 × 2 = 4।</p>
+<p>चरण 7 — कुल 36 में से 4 परिणाम वैसे हैं जैसे हमें चाहिए। इसलिए प्रायिकता है — <span class="frac"><span>4</span><span>36</span></span> = <span class="frac"><span>1</span><span>9</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>1</span><span>9</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਛੇ ਫਲਕਾਂ ਵਾਲੇ ਦੋ ਨਿਰਪੱਖ ਪਾਸੇ ਸੁਤੰਤਰ ਤੌਰ ’ਤੇ ਸੁੱਟੇ ਜਾਂਦੇ ਹਨ। ਦੋਵੇਂ ਅੰਕ ਵੱਖਰੇ ਹੋਣ ਅਤੇ ਉਨ੍ਹਾਂ ਦਾ ਗੁਣਨਫਲ 8 ਨਾਲ ਭਾਗਯੋਗ ਹੋਵੇ, ਇਸ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਦੋਵੇਂ ਪਾਸਿਆਂ ਉੱਤੇ ਵੱਖਰੇ ਅੰਕ ਚਾਹੀਦੇ ਹਨ। ਸੂਚੀ ਛੋਟੀ ਰੱਖਣ ਲਈ ਛੋਟਾ ਅੰਕ ਪਹਿਲਾਂ ਲਿਖੋ। ਬਾਅਦ ਵਿੱਚ ਦੋਵੇਂ ਕ੍ਰਮ ਗਿਣਾਂਗੇ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਦੋਵੇਂ ਪਾਸਿਆਂ ਉੱਤੇ ਵੱਖਰੇ ਅੰਕ ਚਾਹੀਦੇ ਹਨ। ਹਰ ਜੋੜੀ ਵਿੱਚ ਛੋਟਾ ਅੰਕ ਪਹਿਲਾਂ ਲਿਖੋ, ਫਿਰ ਦੋਵੇਂ ਕ੍ਰਮ ਗਿਣੋ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਪਹਿਲੇ ਪਾਸੇ ਦੇ ਹਰ ਅੰਕ ਨਾਲ ਦੂਜੇ ਪਾਸੇ ਦੇ ਛੇ ਅੰਕਾਂ ਵਿੱਚੋਂ ਕੋਈ ਵੀ ਅੰਕ ਆ ਸਕਦਾ ਹੈ — 6 × 6 = 36।</p>
+<p>ਕਦਮ 2 — ਇਹ ਜੋੜੇ ਛੱਡ ਦਿਓ। ਇਹ ਪਹਿਲੀ ਸ਼ਰਤ ਪੂਰੀ ਕਰਦੇ ਹਨ ਪਰ ਦੋਵੇਂ ਅੰਕ ਇੱਕੋ ਹਨ — (4,4)।</p>
+<p>ਕਦਮ 3 — ਉਦਾਹਰਨ ਲਈ, 2 ਨੂੰ 4 ਨਾਲ ਗੁਣਾ ਕਰੋ। ਫਿਰ 8 ਨਾਲ ਭਾਗ ਦਿਓ। ਬਾਕੀ ਸਿਫ਼ਰ ਹੈ, ਇਸ ਲਈ ਇਹ ਜੋੜਾ ਸਹੀ ਹੈ — 2 × 4 ÷ 8 = 1।</p>
+<p>ਕਦਮ 4 — ਹੁਣ ਦੋਵੇਂ ਅੰਕ ਆਪਸ ਵਿੱਚ ਬਦਲੋ। ਪਹਿਲੇ ਪਾਸੇ ਦਾ ਅੰਕ ਬਦਲ ਗਿਆ ਹੈ, ਇਸ ਲਈ ਦੋਵੇਂ ਤਰੀਕੇ ਗਿਣੋ — (2,4), (4,2)।</p>
+<p>ਕਦਮ 5 — ਵੱਖਰੇ ਅੰਕਾਂ ਦਾ ਗੁਣਨਫਲ ਇਸ ਸੰਖਿਆ ਦਾ ਗੁਣਜ ਹੋਵੇ 8 — (2,4), (4,6)।</p>
+<p>ਕਦਮ 6 — ਹਰ ਜੋੜਾ ਦੋਵੇਂ ਕ੍ਰਮਾਂ ਵਿੱਚ ਆ ਸਕਦਾ ਹੈ — 2 × 2 = 4।</p>
+<p>ਕਦਮ 7 — ਕੁੱਲ 36 ਵਿੱਚੋਂ 4 ਪਰਿਣਾਮ ਉਹ ਹਨ ਜੋ ਸਾਨੂੰ ਚਾਹੀਦੇ ਹਨ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ ਹੈ — <span class="frac"><span>4</span><span>36</span></span> = <span class="frac"><span>1</span><span>9</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>9</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q301"><a href="#top">Back to top ↑</a>CP-004 · QL-301</h2>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is an ace?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Look for an ace in each suit.</p></article><article class="new"><small>AFTER</small><p>Method — Look for an ace in each suit. Divide the number of aces by the total number of cards.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — There are 4 aces, one in each suit.</p>
+<p>Step 2 — Each card is equally likely, so the probability is <span class="frac"><span>4</span><span>52</span></span> = <span class="frac"><span>1</span><span>13</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>1</span><span>13</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह इक्का हो?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — स्पेड, क्लब, हार्ट और डायमंड के पत्तों में इक्का गिनें।</p></article><article class="new"><small>AFTER</small><p>विधि — हर निशान के पत्तों में इक्का गिनें। इस गिनती को कुल पत्तों की संख्या से भाग दें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — हर निशान का एक इक्का है। कुल इक्के = 4।</p>
+<p>चरण 2 — हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>4</span><span>52</span></span> = <span class="frac"><span>1</span><span>13</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>1</span><span>13</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਯੱਕਾ ਹੋਵੇ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਹੁਕਮ, ਚਿੜੀ, ਪਾਨ ਅਤੇ ਇੱਟ ਦੇ ਪੱਤਿਆਂ ਵਿੱਚੋਂ ਯੱਕਾ ਗਿਣੋ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਹਰ ਕਿਸਮ ਦੇ ਪੱਤਿਆਂ ਵਿੱਚੋਂ ਯੱਕਾ ਗਿਣੋ। ਇਸ ਗਿਣਤੀ ਨੂੰ ਕੁੱਲ ਪੱਤਿਆਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਹਰ ਕਿਸਮ ਦਾ ਇੱਕ ਯੱਕਾ ਹੈ। ਕੁੱਲ ਯੱਕੇ = 4।</p>
+<p>ਕਦਮ 2 — ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>4</span><span>52</span></span> = <span class="frac"><span>1</span><span>13</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>13</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q303"><a href="#top">Back to top ↑</a>CP-004 · QL-303</h2>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is red?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — The 2 red suits are hearts and diamonds.</p></article><article class="new"><small>AFTER</small><p>Method — The 2 red suits are hearts and diamonds. Add the cards in these suits to find the total for this colour.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Each has 13 cards, so the two suits together have 13 + 13 = 26 cards.</p>
+<p>Step 2 — Each card is equally likely, so the probability is <span class="frac"><span>26</span><span>52</span></span> = <span class="frac"><span>1</span><span>2</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>1</span><span>2</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह लाल रंग का हो?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — ताश की गड्डी में लाल रंग के 2 निशान हैं — हार्ट और डायमंड।</p></article><article class="new"><small>AFTER</small><p>विधि — ताश की गड्डी में लाल रंग के 2 निशान हैं — हार्ट और डायमंड। इस रंग के सभी पत्ते गिनने के लिए इन दोनों की गिनती जोड़ें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — हर निशान के 13 पत्ते हैं। दोनों में कुल पत्ते = 13 + 13 = 26।</p>
+<p>चरण 2 — हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>26</span><span>52</span></span> = <span class="frac"><span>1</span><span>2</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>1</span><span>2</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਲਾਲ ਰੰਗ ਦਾ ਹੋਵੇ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚ ਲਾਲ ਰੰਗ ਦੇ ਪੱਤੇ 2 ਕਿਸਮਾਂ ਦੇ ਹੁੰਦੇ ਹਨ — ਪਾਨ ਅਤੇ ਇੱਟ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚ ਲਾਲ ਰੰਗ ਦੇ ਪੱਤੇ 2 ਕਿਸਮਾਂ ਦੇ ਹੁੰਦੇ ਹਨ — ਪਾਨ ਅਤੇ ਇੱਟ। ਇਸ ਰੰਗ ਦੇ ਸਾਰੇ ਪੱਤੇ ਗਿਣਨ ਲਈ ਇਨ੍ਹਾਂ ਦੋਵਾਂ ਕਿਸਮਾਂ ਦੀ ਗਿਣਤੀ ਜੋੜੋ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਹਰ ਕਿਸਮ ਦੇ 13 ਪੱਤੇ ਹਨ। ਦੋਵਾਂ ਵਿੱਚ ਕੁੱਲ ਪੱਤੇ = 13 + 13 = 26।</p>
+<p>ਕਦਮ 2 — ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>26</span><span>52</span></span> = <span class="frac"><span>1</span><span>2</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>2</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q304"><a href="#top">Back to top ↑</a>CP-004 · QL-304</h2>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is a jack, a queen or a king?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Each suit has 3 face cards, a jack, a queen and a king.</p></article><article class="new"><small>AFTER</small><p>Method — Each suit has 3 face cards, a jack, a queen and a king. Multiply this count by the number of suits.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — There are 4 suits, so the deck has 4 × 3 = 12 face cards.</p>
+<p>Step 2 — Each card is equally likely, so the probability is <span class="frac"><span>12</span><span>52</span></span> = <span class="frac"><span>3</span><span>13</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>3</span><span>13</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह गुलाम, बेगम या बादशाह हो?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — हर निशान के 3 चित्र वाले पत्ते हैं — गुलाम, बेगम और बादशाह।</p></article><article class="new"><small>AFTER</small><p>विधि — हर निशान के 3 चित्र वाले पत्ते हैं — गुलाम, बेगम और बादशाह। इस गिनती को निशानों की संख्या से गुणा करें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — 4 निशानों के कुल चित्र वाले पत्ते = 4 × 3 = 12।</p>
+<p>चरण 2 — हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>12</span><span>52</span></span> = <span class="frac"><span>3</span><span>13</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>3</span><span>13</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਗੁਲਾਮ, ਬੇਗਮ ਜਾਂ ਬਾਦਸ਼ਾਹ ਹੋਵੇ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਹਰ ਕਿਸਮ ਦੇ 3 ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ ਹਨ — ਗੁਲਾਮ, ਬੇਗਮ ਅਤੇ ਬਾਦਸ਼ਾਹ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਹਰ ਕਿਸਮ ਦੇ 3 ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ ਹਨ — ਗੁਲਾਮ, ਬੇਗਮ ਅਤੇ ਬਾਦਸ਼ਾਹ। ਇਸ ਗਿਣਤੀ ਨੂੰ ਪੱਤਿਆਂ ਦੀਆਂ ਕਿਸਮਾਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਗੁਣਾ ਕਰੋ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — 4 ਕਿਸਮਾਂ ਦੇ ਕੁੱਲ ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ = 4 × 3 = 12।</p>
+<p>ਕਦਮ 2 — ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>12</span><span>52</span></span> = <span class="frac"><span>3</span><span>13</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>13</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q305"><a href="#top">Back to top ↑</a>CP-004 · QL-305</h2>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is an ace or a heart?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Count the 4 aces and the 13 hearts.</p></article><article class="new"><small>AFTER</small><p>Method — Count the 4 aces and the 13 hearts. Count the card that belongs to both groups only once.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — The ace of hearts is in both groups, so we counted it twice.</p>
+<p>Step 2 — Count that card just once. That gives us 4 + 13 - 1 = 16 cards.</p>
+<p>Step 3 — Each card is equally likely, so the probability is <span class="frac"><span>16</span><span>52</span></span> = <span class="frac"><span>4</span><span>13</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>4</span><span>13</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह इक्का हो या हार्ट का हो?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — पहले 4 इक्के और हार्ट के 13 पत्ते गिनें।</p></article><article class="new"><small>AFTER</small><p>विधि — पहले 4 इक्के और हार्ट के 13 पत्ते गिनें। जो पत्ता दोनों में है उसे एक ही बार गिनें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — हार्ट का इक्का दोनों में है, इसलिए हमने इसे दो बार गिना।</p>
+<p>चरण 2 — इस पत्ते को एक बार ही गिनना है। कुल पत्ते = 4 + 13 - 1 = 16।</p>
+<p>चरण 3 — हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>16</span><span>52</span></span> = <span class="frac"><span>4</span><span>13</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>4</span><span>13</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਯੱਕਾ ਹੋਵੇ ਜਾਂ ਪਾਨ ਦਾ ਹੋਵੇ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਪਹਿਲਾਂ 4 ਯੱਕੇ ਅਤੇ ਪਾਨ ਦੇ 13 ਪੱਤੇ ਗਿਣੋ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਪਹਿਲਾਂ 4 ਯੱਕੇ ਅਤੇ ਪਾਨ ਦੇ 13 ਪੱਤੇ ਗਿਣੋ। ਜਿਹੜਾ ਪੱਤਾ ਦੋਵਾਂ ਵਿੱਚ ਹੈ ਉਸ ਨੂੰ ਇੱਕੋ ਵਾਰ ਗਿਣੋ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਪਾਨ ਦਾ ਯੱਕਾ ਦੋਵਾਂ ਵਿੱਚ ਹੈ, ਇਸ ਲਈ ਅਸੀਂ ਇਸ ਨੂੰ ਦੋ ਵਾਰ ਗਿਣਿਆ।</p>
+<p>ਕਦਮ 2 — ਇਸ ਪੱਤੇ ਨੂੰ ਇੱਕ ਵਾਰ ਹੀ ਗਿਣਨਾ ਹੈ। ਕੁੱਲ ਪੱਤੇ = 4 + 13 - 1 = 16।</p>
+<p>ਕਦਮ 3 — ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>16</span><span>52</span></span> = <span class="frac"><span>4</span><span>13</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>4</span><span>13</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q307"><a href="#top">Back to top ↑</a>CP-004 · QL-307</h2>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is the ace of hearts?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — There are 4 aces, one in each suit.</p></article><article class="new"><small>AFTER</small><p>Method — There are 4 aces in the deck. Keep only the one that belongs to the suit asked for.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Only 1 of them is a heart. It is the ace of hearts.</p>
+<p>Step 2 — Each card is equally likely, so the probability is <span class="frac"><span>1</span><span>52</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>1</span><span>52</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह हार्ट का इक्का हो?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — हर निशान का एक इक्का है। कुल इक्के = 4।</p></article><article class="new"><small>AFTER</small><p>विधि — गड्डी में 4 इक्के हैं। इनमें से केवल पूछे गए निशान वाला पत्ता गिनें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — इनमें से सिर्फ 1 पत्ता हार्ट का है। वह है हार्ट का इक्का।</p>
+<p>चरण 2 — हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>1</span><span>52</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>1</span><span>52</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਪਾਨ ਦਾ ਯੱਕਾ ਹੋਵੇ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਹਰ ਕਿਸਮ ਦਾ ਇੱਕ ਯੱਕਾ ਹੈ। ਕੁੱਲ ਯੱਕੇ = 4।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਗੁੱਟੀ ਵਿੱਚ 4 ਯੱਕੇ ਹਨ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਸਿਰਫ਼ ਪੁੱਛੀ ਗਈ ਕਿਸਮ ਵਾਲਾ ਪੱਤਾ ਗਿਣੋ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਸਿਰਫ਼ 1 ਪੱਤਾ ਪਾਨ ਦਾ ਹੈ। ਉਹ ਹੈ ਪਾਨ ਦਾ ਯੱਕਾ।</p>
+<p>ਕਦਮ 2 — ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>1</span><span>52</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>52</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q308"><a href="#top">Back to top ↑</a>CP-004 · QL-308</h2>
+<div class="lang en" lang="en"><h3>A card is drawn at random from a standard deck of 52 cards. The probability of drawing a queen is <span class="frac"><span>1</span><span>13</span></span>. How many queens are in the deck?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Split the deck into 13 equal groups.</p></article><article class="new"><small>AFTER</small><p>Method — The probability tells us what fraction of the deck we need. Split the deck into 13 equal groups.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Cards in each group = 52 ÷ 13 = 4.</p>
+<p>Step 2 — The fraction <span class="frac"><span>1</span><span>13</span></span> means we need one group. So there are 4 queens in the deck.</p>
+<p>Answer — The required number is 4.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की गड्डी से बिना देखे एक पत्ता निकाला जाता है। बेगम निकलने की प्रायिकता <span class="frac"><span>1</span><span>13</span></span> है। गड्डी में कितनी बेगमें हैं?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — गड्डी को 13 बराबर हिस्सों में बाँटें।</p></article><article class="new"><small>AFTER</small><p>विधि — प्रायिकता बताती है कि गड्डी का कितना हिस्सा चाहिए। गड्डी को 13 बराबर हिस्सों में बाँटें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — हर हिस्से में पत्ते = 52 ÷ 13 = 4।</p>
+<p>चरण 2 — <span class="frac"><span>1</span><span>13</span></span> का मतलब है एक हिस्सा। इसलिए गड्डी में 4 बेगमें हैं।</p>
+<p>उत्तर — आवश्यक संख्या 4 है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਬਿਨਾਂ ਦੇਖੇ ਇੱਕ ਪੱਤਾ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਬੇਗਮ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>13</span></span> ਹੈ। ਗੁੱਟੀ ਵਿੱਚ ਕਿੰਨੀਆਂ ਬੇਗਮਾਂ ਹਨ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਗੁੱਟੀ ਨੂੰ 13 ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡੋ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਸੰਭਾਵਨਾ ਦੱਸਦੀ ਹੈ ਕਿ ਗੁੱਟੀ ਦਾ ਕਿੰਨਾ ਹਿੱਸਾ ਚਾਹੀਦਾ ਹੈ। ਗੁੱਟੀ ਨੂੰ 13 ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡੋ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਹਰ ਹਿੱਸੇ ਵਿੱਚ ਪੱਤੇ = 52 ÷ 13 = 4।</p>
+<p>ਕਦਮ 2 — <span class="frac"><span>1</span><span>13</span></span> ਦਾ ਮਤਲਬ ਹੈ ਇੱਕ ਹਿੱਸਾ। ਇਸ ਲਈ ਗੁੱਟੀ ਵਿੱਚ 4 ਬੇਗਮਾਂ ਹਨ।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਗਿਣਤੀ 4 ਹੈ।</p>
+</details></div>
+<h2 id="q309"><a href="#top">Back to top ↑</a>CP-004 · QL-309</h2>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is a king?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Look for a king in each suit.</p></article><article class="new"><small>AFTER</small><p>Method — Look for a king in each suit. Divide the number of kings by the total number of cards.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — There are 4 kings, one in each suit.</p>
+<p>Step 2 — Each card is equally likely, so the probability is <span class="frac"><span>4</span><span>52</span></span> = <span class="frac"><span>1</span><span>13</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>1</span><span>13</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह बादशाह हो?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — स्पेड, क्लब, हार्ट और डायमंड के पत्तों में बादशाह गिनें।</p></article><article class="new"><small>AFTER</small><p>विधि — हर निशान के पत्तों में बादशाह गिनें। इस गिनती को कुल पत्तों की संख्या से भाग दें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — हर निशान का एक बादशाह है। कुल बादशाह = 4।</p>
+<p>चरण 2 — हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>4</span><span>52</span></span> = <span class="frac"><span>1</span><span>13</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>1</span><span>13</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਬਾਦਸ਼ਾਹ ਹੋਵੇ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਹੁਕਮ, ਚਿੜੀ, ਪਾਨ ਅਤੇ ਇੱਟ ਦੇ ਪੱਤਿਆਂ ਵਿੱਚੋਂ ਬਾਦਸ਼ਾਹ ਗਿਣੋ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਹਰ ਕਿਸਮ ਦੇ ਪੱਤਿਆਂ ਵਿੱਚੋਂ ਬਾਦਸ਼ਾਹ ਗਿਣੋ। ਇਸ ਗਿਣਤੀ ਨੂੰ ਕੁੱਲ ਪੱਤਿਆਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਹਰ ਕਿਸਮ ਦਾ ਇੱਕ ਬਾਦਸ਼ਾਹ ਹੈ। ਕੁੱਲ ਬਾਦਸ਼ਾਹ = 4।</p>
+<p>ਕਦਮ 2 — ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>4</span><span>52</span></span> = <span class="frac"><span>1</span><span>13</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>13</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q311"><a href="#top">Back to top ↑</a>CP-004 · QL-311</h2>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is black?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — The 2 black suits are clubs and spades.</p></article><article class="new"><small>AFTER</small><p>Method — The 2 black suits are clubs and spades. Add the cards in these suits to find the total for this colour.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Each has 13 cards, so the two suits together have 13 + 13 = 26 cards.</p>
+<p>Step 2 — Each card is equally likely, so the probability is <span class="frac"><span>26</span><span>52</span></span> = <span class="frac"><span>1</span><span>2</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>1</span><span>2</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह काले रंग का हो?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — ताश की गड्डी में काले रंग के 2 निशान हैं — क्लब और स्पेड।</p></article><article class="new"><small>AFTER</small><p>विधि — ताश की गड्डी में काले रंग के 2 निशान हैं — क्लब और स्पेड। इस रंग के सभी पत्ते गिनने के लिए इन दोनों की गिनती जोड़ें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — हर निशान के 13 पत्ते हैं। दोनों में कुल पत्ते = 13 + 13 = 26।</p>
+<p>चरण 2 — हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>26</span><span>52</span></span> = <span class="frac"><span>1</span><span>2</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>1</span><span>2</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਕਾਲੇ ਰੰਗ ਦਾ ਹੋਵੇ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚ ਕਾਲੇ ਰੰਗ ਦੇ ਪੱਤੇ 2 ਕਿਸਮਾਂ ਦੇ ਹੁੰਦੇ ਹਨ — ਚਿੜੀ ਅਤੇ ਹੁਕਮ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚ ਕਾਲੇ ਰੰਗ ਦੇ ਪੱਤੇ 2 ਕਿਸਮਾਂ ਦੇ ਹੁੰਦੇ ਹਨ — ਚਿੜੀ ਅਤੇ ਹੁਕਮ। ਇਸ ਰੰਗ ਦੇ ਸਾਰੇ ਪੱਤੇ ਗਿਣਨ ਲਈ ਇਨ੍ਹਾਂ ਦੋਵਾਂ ਕਿਸਮਾਂ ਦੀ ਗਿਣਤੀ ਜੋੜੋ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਹਰ ਕਿਸਮ ਦੇ 13 ਪੱਤੇ ਹਨ। ਦੋਵਾਂ ਵਿੱਚ ਕੁੱਲ ਪੱਤੇ = 13 + 13 = 26।</p>
+<p>ਕਦਮ 2 — ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>26</span><span>52</span></span> = <span class="frac"><span>1</span><span>2</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>2</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q312"><a href="#top">Back to top ↑</a>CP-004 · QL-312</h2>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is a face card?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Each suit has 3 face cards, a jack, a queen and a king.</p></article><article class="new"><small>AFTER</small><p>Method — Each suit has 3 face cards, a jack, a queen and a king. Multiply this count by the number of suits.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — There are 4 suits, so the deck has 4 × 3 = 12 face cards.</p>
+<p>Step 2 — Each card is equally likely, so the probability is <span class="frac"><span>12</span><span>52</span></span> = <span class="frac"><span>3</span><span>13</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>3</span><span>13</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह चित्र वाला पत्ता हो?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — हर निशान के 3 चित्र वाले पत्ते हैं — गुलाम, बेगम और बादशाह।</p></article><article class="new"><small>AFTER</small><p>विधि — हर निशान के 3 चित्र वाले पत्ते हैं — गुलाम, बेगम और बादशाह। इस गिनती को निशानों की संख्या से गुणा करें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — 4 निशानों के कुल चित्र वाले पत्ते = 4 × 3 = 12।</p>
+<p>चरण 2 — हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>12</span><span>52</span></span> = <span class="frac"><span>3</span><span>13</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>3</span><span>13</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਤਸਵੀਰ ਵਾਲਾ ਪੱਤਾ ਹੋਵੇ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਹਰ ਕਿਸਮ ਦੇ 3 ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ ਹਨ — ਗੁਲਾਮ, ਬੇਗਮ ਅਤੇ ਬਾਦਸ਼ਾਹ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਹਰ ਕਿਸਮ ਦੇ 3 ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ ਹਨ — ਗੁਲਾਮ, ਬੇਗਮ ਅਤੇ ਬਾਦਸ਼ਾਹ। ਇਸ ਗਿਣਤੀ ਨੂੰ ਪੱਤਿਆਂ ਦੀਆਂ ਕਿਸਮਾਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਗੁਣਾ ਕਰੋ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — 4 ਕਿਸਮਾਂ ਦੇ ਕੁੱਲ ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ = 4 × 3 = 12।</p>
+<p>ਕਦਮ 2 — ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>12</span><span>52</span></span> = <span class="frac"><span>3</span><span>13</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>13</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q313"><a href="#top">Back to top ↑</a>CP-004 · QL-313</h2>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is a king or a heart?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Count the 4 kings and the 13 hearts.</p></article><article class="new"><small>AFTER</small><p>Method — Count the 4 kings and the 13 hearts. Count the card that belongs to both groups only once.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — The king of hearts is in both groups, so we counted it twice.</p>
+<p>Step 2 — Count that card just once. That gives us 4 + 13 - 1 = 16 cards.</p>
+<p>Step 3 — Each card is equally likely, so the probability is <span class="frac"><span>16</span><span>52</span></span> = <span class="frac"><span>4</span><span>13</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>4</span><span>13</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह बादशाह हो या हार्ट का हो?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — पहले 4 बादशाह और हार्ट के 13 पत्ते गिनें।</p></article><article class="new"><small>AFTER</small><p>विधि — पहले 4 बादशाह और हार्ट के 13 पत्ते गिनें। जो पत्ता दोनों में है उसे एक ही बार गिनें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — हार्ट का बादशाह दोनों में है, इसलिए हमने इसे दो बार गिना।</p>
+<p>चरण 2 — इस पत्ते को एक बार ही गिनना है। कुल पत्ते = 4 + 13 - 1 = 16।</p>
+<p>चरण 3 — हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>16</span><span>52</span></span> = <span class="frac"><span>4</span><span>13</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>4</span><span>13</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਬਾਦਸ਼ਾਹ ਹੋਵੇ ਜਾਂ ਪਾਨ ਦਾ ਹੋਵੇ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਪਹਿਲਾਂ 4 ਬਾਦਸ਼ਾਹ ਅਤੇ ਪਾਨ ਦੇ 13 ਪੱਤੇ ਗਿਣੋ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਪਹਿਲਾਂ 4 ਬਾਦਸ਼ਾਹ ਅਤੇ ਪਾਨ ਦੇ 13 ਪੱਤੇ ਗਿਣੋ। ਜਿਹੜਾ ਪੱਤਾ ਦੋਵਾਂ ਵਿੱਚ ਹੈ ਉਸ ਨੂੰ ਇੱਕੋ ਵਾਰ ਗਿਣੋ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਪਾਨ ਦਾ ਬਾਦਸ਼ਾਹ ਦੋਵਾਂ ਵਿੱਚ ਹੈ, ਇਸ ਲਈ ਅਸੀਂ ਇਸ ਨੂੰ ਦੋ ਵਾਰ ਗਿਣਿਆ।</p>
+<p>ਕਦਮ 2 — ਇਸ ਪੱਤੇ ਨੂੰ ਇੱਕ ਵਾਰ ਹੀ ਗਿਣਨਾ ਹੈ। ਕੁੱਲ ਪੱਤੇ = 4 + 13 - 1 = 16।</p>
+<p>ਕਦਮ 3 — ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>16</span><span>52</span></span> = <span class="frac"><span>4</span><span>13</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>4</span><span>13</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q315"><a href="#top">Back to top ↑</a>CP-004 · QL-315</h2>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is the king of hearts?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — There are 4 kings, one in each suit.</p></article><article class="new"><small>AFTER</small><p>Method — There are 4 kings in the deck. Keep only the one that belongs to the suit asked for.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Only 1 of them is a heart. It is the king of hearts.</p>
+<p>Step 2 — Each card is equally likely, so the probability is <span class="frac"><span>1</span><span>52</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>1</span><span>52</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह हार्ट का बादशाह हो?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — हर निशान का एक बादशाह है। कुल बादशाह = 4।</p></article><article class="new"><small>AFTER</small><p>विधि — गड्डी में 4 बादशाह हैं। इनमें से केवल पूछे गए निशान वाला पत्ता गिनें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — इनमें से सिर्फ 1 पत्ता हार्ट का है। वह है हार्ट का बादशाह।</p>
+<p>चरण 2 — हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>1</span><span>52</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>1</span><span>52</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਪਾਨ ਦਾ ਬਾਦਸ਼ਾਹ ਹੋਵੇ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਹਰ ਕਿਸਮ ਦਾ ਇੱਕ ਬਾਦਸ਼ਾਹ ਹੈ। ਕੁੱਲ ਬਾਦਸ਼ਾਹ = 4।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਗੁੱਟੀ ਵਿੱਚ 4 ਬਾਦਸ਼ਾਹ ਹਨ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਸਿਰਫ਼ ਪੁੱਛੀ ਗਈ ਕਿਸਮ ਵਾਲਾ ਪੱਤਾ ਗਿਣੋ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਸਿਰਫ਼ 1 ਪੱਤਾ ਪਾਨ ਦਾ ਹੈ। ਉਹ ਹੈ ਪਾਨ ਦਾ ਬਾਦਸ਼ਾਹ।</p>
+<p>ਕਦਮ 2 — ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>1</span><span>52</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>52</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q316"><a href="#top">Back to top ↑</a>CP-004 · QL-316</h2>
+<div class="lang en" lang="en"><h3>A card is drawn at random from a standard deck of 52 cards. The probability of drawing a diamond is <span class="frac"><span>1</span><span>4</span></span>. How many diamonds are in the deck?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Split the deck into 4 equal groups.</p></article><article class="new"><small>AFTER</small><p>Method — The probability tells us what fraction of the deck we need. Split the deck into 4 equal groups.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Cards in each group = 52 ÷ 4 = 13.</p>
+<p>Step 2 — The fraction <span class="frac"><span>1</span><span>4</span></span> means we need one group. So there are 13 diamonds in the deck.</p>
+<p>Answer — The required number is 13.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की गड्डी से बिना देखे एक पत्ता निकाला जाता है। डायमंड का पत्ता निकलने की प्रायिकता <span class="frac"><span>1</span><span>4</span></span> है। गड्डी में कितने डायमंड के पत्ते हैं?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — गड्डी को 4 बराबर हिस्सों में बाँटें।</p></article><article class="new"><small>AFTER</small><p>विधि — प्रायिकता बताती है कि गड्डी का कितना हिस्सा चाहिए। गड्डी को 4 बराबर हिस्सों में बाँटें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — हर हिस्से में पत्ते = 52 ÷ 4 = 13।</p>
+<p>चरण 2 — <span class="frac"><span>1</span><span>4</span></span> का मतलब है एक हिस्सा। इसलिए गड्डी में 13 डायमंड के पत्ते हैं।</p>
+<p>उत्तर — आवश्यक संख्या 13 है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਬਿਨਾਂ ਦੇਖੇ ਇੱਕ ਪੱਤਾ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਇੱਟ ਦਾ ਪੱਤਾ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>4</span></span> ਹੈ। ਗੁੱਟੀ ਵਿੱਚ ਕਿੰਨੇ ਇੱਟ ਦੇ ਪੱਤੇ ਹਨ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਗੁੱਟੀ ਨੂੰ 4 ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡੋ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਸੰਭਾਵਨਾ ਦੱਸਦੀ ਹੈ ਕਿ ਗੁੱਟੀ ਦਾ ਕਿੰਨਾ ਹਿੱਸਾ ਚਾਹੀਦਾ ਹੈ। ਗੁੱਟੀ ਨੂੰ 4 ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡੋ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਹਰ ਹਿੱਸੇ ਵਿੱਚ ਪੱਤੇ = 52 ÷ 4 = 13।</p>
+<p>ਕਦਮ 2 — <span class="frac"><span>1</span><span>4</span></span> ਦਾ ਮਤਲਬ ਹੈ ਇੱਕ ਹਿੱਸਾ। ਇਸ ਲਈ ਗੁੱਟੀ ਵਿੱਚ 13 ਇੱਟ ਦੇ ਪੱਤੇ ਹਨ।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਗਿਣਤੀ 13 ਹੈ।</p>
+</details></div>
+<h2 id="q317"><a href="#top">Back to top ↑</a>CP-004 · QL-317</h2>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is a nine?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Look for a nine in each suit.</p></article><article class="new"><small>AFTER</small><p>Method — Look for a nine in each suit. Divide the number of nines by the total number of cards.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — There are 4 nines, one in each suit.</p>
+<p>Step 2 — Each card is equally likely, so the probability is <span class="frac"><span>4</span><span>52</span></span> = <span class="frac"><span>1</span><span>13</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>1</span><span>13</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह नहला हो?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — स्पेड, क्लब, हार्ट और डायमंड के पत्तों में नहला गिनें।</p></article><article class="new"><small>AFTER</small><p>विधि — हर निशान के पत्तों में नहला गिनें। इस गिनती को कुल पत्तों की संख्या से भाग दें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — हर निशान का एक नहला है। कुल नहले = 4।</p>
+<p>चरण 2 — हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>4</span><span>52</span></span> = <span class="frac"><span>1</span><span>13</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>1</span><span>13</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਨਹਿਲਾ ਹੋਵੇ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਹੁਕਮ, ਚਿੜੀ, ਪਾਨ ਅਤੇ ਇੱਟ ਦੇ ਪੱਤਿਆਂ ਵਿੱਚੋਂ ਨਹਿਲਾ ਗਿਣੋ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਹਰ ਕਿਸਮ ਦੇ ਪੱਤਿਆਂ ਵਿੱਚੋਂ ਨਹਿਲਾ ਗਿਣੋ। ਇਸ ਗਿਣਤੀ ਨੂੰ ਕੁੱਲ ਪੱਤਿਆਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਹਰ ਕਿਸਮ ਦਾ ਇੱਕ ਨਹਿਲਾ ਹੈ। ਕੁੱਲ ਨਹਿਲੇ = 4।</p>
+<p>ਕਦਮ 2 — ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>4</span><span>52</span></span> = <span class="frac"><span>1</span><span>13</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>13</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q319"><a href="#top">Back to top ↑</a>CP-004 · QL-319</h2>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is a red card numbered from 2 to 10?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — The 2 red suits are hearts and diamonds.</p></article><article class="new"><small>AFTER</small><p>Method — The 2 red suits are hearts and diamonds. Count only the numbered cards in these suits.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Count both 2 and 10. Each suit has 10 - 2 + 1 = 9 such cards.</p>
+<p>Step 2 — Together the two suits give us 2 × 9 = 18 cards.</p>
+<p>Step 3 — Each card is equally likely, so the probability is <span class="frac"><span>18</span><span>52</span></span> = <span class="frac"><span>9</span><span>26</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>9</span><span>26</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह लाल रंग का हो और उस पर 2 से 10 तक की कोई संख्या हो?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — ताश की गड्डी में लाल रंग के 2 निशान हैं — हार्ट और डायमंड।</p></article><article class="new"><small>AFTER</small><p>विधि — ताश की गड्डी में लाल रंग के 2 निशान हैं — हार्ट और डायमंड। सिर्फ़ इन दोनों निशानों के संख्या वाले पत्ते गिनें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — 2 और 10 दोनों गिनें। हर निशान के ऐसे पत्ते = 10 - 2 + 1 = 9।</p>
+<p>चरण 2 — दोनों निशानों के ऐसे पत्ते = 2 × 9 = 18।</p>
+<p>चरण 3 — हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>18</span><span>52</span></span> = <span class="frac"><span>9</span><span>26</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>9</span><span>26</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਲਾਲ ਰੰਗ ਦਾ ਹੋਵੇ ਅਤੇ ਉਸ ਉੱਤੇ 2 ਤੋਂ 10 ਤੱਕ ਕੋਈ ਸੰਖਿਆ ਲਿਖੀ ਹੋਵੇ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚ ਲਾਲ ਰੰਗ ਦੇ ਪੱਤੇ 2 ਕਿਸਮਾਂ ਦੇ ਹੁੰਦੇ ਹਨ — ਪਾਨ ਅਤੇ ਇੱਟ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚ ਲਾਲ ਰੰਗ ਦੇ ਪੱਤੇ 2 ਕਿਸਮਾਂ ਦੇ ਹੁੰਦੇ ਹਨ — ਪਾਨ ਅਤੇ ਇੱਟ। ਸਿਰਫ਼ ਇਨ੍ਹਾਂ ਦੋਵਾਂ ਕਿਸਮਾਂ ਦੇ ਅੰਕਾਂ ਵਾਲੇ ਪੱਤੇ ਗਿਣੋ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — 2 ਅਤੇ 10 ਦੋਵੇਂ ਗਿਣੋ। ਹਰ ਕਿਸਮ ਦੇ ਅਜਿਹੇ ਪੱਤੇ = 10 - 2 + 1 = 9।</p>
+<p>ਕਦਮ 2 — ਦੋਵਾਂ ਕਿਸਮਾਂ ਦੇ ਅਜਿਹੇ ਪੱਤੇ = 2 × 9 = 18।</p>
+<p>ਕਦਮ 3 — ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>18</span><span>52</span></span> = <span class="frac"><span>9</span><span>26</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>9</span><span>26</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q321"><a href="#top">Back to top ↑</a>CP-004 · QL-321</h2>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is a queen or a diamond, but not both?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Count the 4 queens and the 13 diamonds.</p></article><article class="new"><small>AFTER</small><p>Method — Count the 4 queens and the 13 diamonds. Leave out the card that belongs to both groups.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — The queen of diamonds is in both groups, so we counted it twice.</p>
+<p>Step 2 — Leave out the queen of diamonds from both groups. This leaves 4 - 1 = 3 queens and 13 - 1 = 12 diamonds.</p>
+<p>Step 3 — That leaves 3 + 12 = 15 cards.</p>
+<p>Step 4 — Each card is equally likely, so the probability is <span class="frac"><span>15</span><span>52</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>15</span><span>52</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह बेगम हो या डायमंड का हो, लेकिन दोनों नहीं?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — पहले 4 बेगमें और डायमंड के 13 पत्ते गिनें।</p></article><article class="new"><small>AFTER</small><p>विधि — पहले 4 बेगमें और डायमंड के 13 पत्ते गिनें। जो पत्ता दोनों में है उसे हटा दें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — डायमंड की बेगम दोनों में है, इसलिए हमने इसे दो बार गिना।</p>
+<p>चरण 2 — दोनों जगह से डायमंड की बेगम हटाएँ। अब 4 - 1 = 3 बेगमें और डायमंड के 13 - 1 = 12 पत्ते बचे।</p>
+<p>चरण 3 — बचे हुए पत्ते = 3 + 12 = 15।</p>
+<p>चरण 4 — हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>15</span><span>52</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>15</span><span>52</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਬੇਗਮ ਹੋਵੇ ਜਾਂ ਇੱਟ ਦਾ ਹੋਵੇ, ਪਰ ਦੋਵੇਂ ਨਹੀਂ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਪਹਿਲਾਂ 4 ਬੇਗਮਾਂ ਅਤੇ ਇੱਟ ਦੇ 13 ਪੱਤੇ ਗਿਣੋ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਪਹਿਲਾਂ 4 ਬੇਗਮਾਂ ਅਤੇ ਇੱਟ ਦੇ 13 ਪੱਤੇ ਗਿਣੋ। ਜਿਹੜਾ ਪੱਤਾ ਦੋਵਾਂ ਵਿੱਚ ਹੈ ਉਸ ਨੂੰ ਹਟਾ ਦਿਓ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਇੱਟ ਦੀ ਬੇਗਮ ਦੋਵਾਂ ਵਿੱਚ ਹੈ, ਇਸ ਲਈ ਅਸੀਂ ਇਸ ਨੂੰ ਦੋ ਵਾਰ ਗਿਣਿਆ।</p>
+<p>ਕਦਮ 2 — ਦੋਵਾਂ ਥਾਵਾਂ ਤੋਂ ਇੱਟ ਦੀ ਬੇਗਮ ਹਟਾਓ। ਹੁਣ 4 - 1 = 3 ਬੇਗਮਾਂ ਅਤੇ ਇੱਟ ਦੇ 13 - 1 = 12 ਪੱਤੇ ਬਚੇ।</p>
+<p>ਕਦਮ 3 — ਬਾਕੀ ਪੱਤੇ = 3 + 12 = 15।</p>
+<p>ਕਦਮ 4 — ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>15</span><span>52</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>15</span><span>52</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q322"><a href="#top">Back to top ↑</a>CP-004 · QL-322</h2>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is neither a queen nor a heart?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Count the 4 queens and the 13 hearts.</p></article><article class="new"><small>AFTER</small><p>Method — Count the 4 queens and the 13 hearts. We need the cards left after removing both groups.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — The queen of hearts is in both groups, so we counted it twice.</p>
+<p>Step 2 — Count that card just once. That gives us 4 + 13 - 1 = 16 cards.</p>
+<p>Step 3 — Now leave out all those cards. We have 52 - 16 = 36 cards left.</p>
+<p>Step 4 — Each card is equally likely, so the probability is <span class="frac"><span>36</span><span>52</span></span> = <span class="frac"><span>9</span><span>13</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>9</span><span>13</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह न तो बेगम हो और न ही हार्ट का हो?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — पहले 4 बेगमें और हार्ट के 13 पत्ते गिनें।</p></article><article class="new"><small>AFTER</small><p>विधि — पहले 4 बेगमें और हार्ट के 13 पत्ते गिनें। दोनों समूह हटाने के बाद बचे पत्ते गिनें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — हार्ट की बेगम दोनों में है, इसलिए हमने इसे दो बार गिना।</p>
+<p>चरण 2 — इस पत्ते को एक बार ही गिनना है। कुल पत्ते = 4 + 13 - 1 = 16।</p>
+<p>चरण 3 — अब ये सभी पत्ते हटा दें। बचे हुए पत्ते = 52 - 16 = 36।</p>
+<p>चरण 4 — हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>36</span><span>52</span></span> = <span class="frac"><span>9</span><span>13</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>9</span><span>13</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਨਾ ਤਾਂ ਬੇਗਮ ਹੋਵੇ ਤੇ ਨਾ ਹੀ ਪਾਨ ਦਾ ਹੋਵੇ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਪਹਿਲਾਂ 4 ਬੇਗਮਾਂ ਅਤੇ ਪਾਨ ਦੇ 13 ਪੱਤੇ ਗਿਣੋ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਪਹਿਲਾਂ 4 ਬੇਗਮਾਂ ਅਤੇ ਪਾਨ ਦੇ 13 ਪੱਤੇ ਗਿਣੋ। ਦੋਵੇਂ ਗਰੁੱਪ ਹਟਾਉਣ ਤੋਂ ਬਾਅਦ ਬਚੇ ਪੱਤੇ ਗਿਣੋ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਪਾਨ ਦੀ ਬੇਗਮ ਦੋਵਾਂ ਵਿੱਚ ਹੈ, ਇਸ ਲਈ ਅਸੀਂ ਇਸ ਨੂੰ ਦੋ ਵਾਰ ਗਿਣਿਆ।</p>
+<p>ਕਦਮ 2 — ਇਸ ਪੱਤੇ ਨੂੰ ਇੱਕ ਵਾਰ ਹੀ ਗਿਣਨਾ ਹੈ। ਕੁੱਲ ਪੱਤੇ = 4 + 13 - 1 = 16।</p>
+<p>ਕਦਮ 3 — ਹੁਣ ਇਹ ਸਾਰੇ ਪੱਤੇ ਹਟਾ ਦਿਓ। ਬਾਕੀ ਪੱਤੇ = 52 - 16 = 36।</p>
+<p>ਕਦਮ 4 — ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>36</span><span>52</span></span> = <span class="frac"><span>9</span><span>13</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>9</span><span>13</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q323"><a href="#top">Back to top ↑</a>CP-004 · QL-323</h2>
+<div class="lang en" lang="en"><h3>One card is drawn at random from a standard deck of 52 cards. What is the probability that it is a red ace?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — The 2 red suits are hearts and diamonds.</p></article><article class="new"><small>AFTER</small><p>Method — The 2 red suits are hearts and diamonds. Count only the aces in these suits.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — There are 4 aces, one in each suit.</p>
+<p>Step 2 — We need only the aces in those two suits. Each has one, so we have 1 + 1 = 2 cards.</p>
+<p>Step 3 — Each card is equally likely, so the probability is <span class="frac"><span>2</span><span>52</span></span> = <span class="frac"><span>1</span><span>26</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>1</span><span>26</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की एक सामान्य गड्डी से बिना देखे एक पत्ता निकाला जाता है। क्या प्रायिकता है कि वह लाल रंग का इक्का हो?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — ताश की गड्डी में लाल रंग के 2 निशान हैं — हार्ट और डायमंड।</p></article><article class="new"><small>AFTER</small><p>विधि — ताश की गड्डी में लाल रंग के 2 निशान हैं — हार्ट और डायमंड। सिर्फ़ इन दोनों निशानों के इक्के गिनें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — हर निशान का एक इक्का है। कुल इक्के = 4।</p>
+<p>चरण 2 — हमें सिर्फ इन दोनों निशानों के इक्के चाहिए। दोनों में एक-एक है, इसलिए कुल पत्ते = 1 + 1 = 2।</p>
+<p>चरण 3 — हर पत्ते के निकलने की संभावना बराबर है। इसलिए प्रायिकता = <span class="frac"><span>2</span><span>52</span></span> = <span class="frac"><span>1</span><span>26</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>1</span><span>26</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਇੱਕ ਪੱਤਾ ਬਿਨਾਂ ਦੇਖੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਕੀ ਸੰਭਾਵਨਾ ਹੈ ਕਿ ਉਹ ਲਾਲ ਰੰਗ ਦਾ ਯੱਕਾ ਹੋਵੇ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚ ਲਾਲ ਰੰਗ ਦੇ ਪੱਤੇ 2 ਕਿਸਮਾਂ ਦੇ ਹੁੰਦੇ ਹਨ — ਪਾਨ ਅਤੇ ਇੱਟ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚ ਲਾਲ ਰੰਗ ਦੇ ਪੱਤੇ 2 ਕਿਸਮਾਂ ਦੇ ਹੁੰਦੇ ਹਨ — ਪਾਨ ਅਤੇ ਇੱਟ। ਸਿਰਫ਼ ਇਨ੍ਹਾਂ ਦੋਵਾਂ ਕਿਸਮਾਂ ਦੇ ਯੱਕੇ ਗਿਣੋ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਹਰ ਕਿਸਮ ਦਾ ਇੱਕ ਯੱਕਾ ਹੈ। ਕੁੱਲ ਯੱਕੇ = 4।</p>
+<p>ਕਦਮ 2 — ਸਾਨੂੰ ਸਿਰਫ਼ ਇਨ੍ਹਾਂ ਦੋਵਾਂ ਕਿਸਮਾਂ ਦੇ ਯੱਕੇ ਚਾਹੀਦੇ ਹਨ। ਦੋਵਾਂ ਵਿੱਚ ਇੱਕ-ਇੱਕ ਹੈ, ਇਸ ਲਈ ਕੁੱਲ ਪੱਤੇ = 1 + 1 = 2।</p>
+<p>ਕਦਮ 3 — ਹਰ ਪੱਤੇ ਦੇ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਇਸ ਲਈ ਸੰਭਾਵਨਾ = <span class="frac"><span>2</span><span>52</span></span> = <span class="frac"><span>1</span><span>26</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>1</span><span>26</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q324"><a href="#top">Back to top ↑</a>CP-004 · QL-324</h2>
+<div class="lang en" lang="en"><h3>A card is drawn at random from a standard deck of 52 cards. The probability of drawing a face card is <span class="frac"><span>3</span><span>13</span></span>. How many face cards are in the deck?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Split the deck into 13 equal groups.</p></article><article class="new"><small>AFTER</small><p>Method — The probability tells us what fraction of the deck we need. Split the deck into 13 equal groups.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Cards in each group = 52 ÷ 13 = 4.</p>
+<p>Step 2 — The fraction <span class="frac"><span>3</span><span>13</span></span> means we need three of those groups. Each group has 4 cards, so the number of face cards is 3 × 4 = 12.</p>
+<p>Answer — The required number is 12.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>52 पत्तों की गड्डी से बिना देखे एक पत्ता निकाला जाता है। चित्र वाला पत्ता निकलने की प्रायिकता <span class="frac"><span>3</span><span>13</span></span> है। गड्डी में कितने चित्र वाले पत्ते हैं?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — गड्डी को 13 बराबर हिस्सों में बाँटें।</p></article><article class="new"><small>AFTER</small><p>विधि — प्रायिकता बताती है कि गड्डी का कितना हिस्सा चाहिए। गड्डी को 13 बराबर हिस्सों में बाँटें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — हर हिस्से में पत्ते = 52 ÷ 13 = 4।</p>
+<p>चरण 2 — <span class="frac"><span>3</span><span>13</span></span> का मतलब है तीन हिस्से। हर हिस्से में 4 पत्ते हैं, इसलिए चित्र वाले पत्ते = 3 × 4 = 12।</p>
+<p>उत्तर — आवश्यक संख्या 12 है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>52 ਪੱਤਿਆਂ ਦੀ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੈਂਟੀ ਹੋਈ ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਵਿੱਚੋਂ ਬਿਨਾਂ ਦੇਖੇ ਇੱਕ ਪੱਤਾ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਤਸਵੀਰ ਵਾਲਾ ਪੱਤਾ ਨਿਕਲਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>13</span></span> ਹੈ। ਗੁੱਟੀ ਵਿੱਚ ਕਿੰਨੇ ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ ਹਨ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਗੁੱਟੀ ਨੂੰ 13 ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡੋ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਸੰਭਾਵਨਾ ਦੱਸਦੀ ਹੈ ਕਿ ਗੁੱਟੀ ਦਾ ਕਿੰਨਾ ਹਿੱਸਾ ਚਾਹੀਦਾ ਹੈ। ਗੁੱਟੀ ਨੂੰ 13 ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡੋ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਹਰ ਹਿੱਸੇ ਵਿੱਚ ਪੱਤੇ = 52 ÷ 13 = 4।</p>
+<p>ਕਦਮ 2 — <span class="frac"><span>3</span><span>13</span></span> ਦਾ ਮਤਲਬ ਹੈ ਤਿੰਨ ਹਿੱਸੇ। ਹਰ ਹਿੱਸੇ ਵਿੱਚ 4 ਪੱਤੇ ਹਨ, ਇਸ ਲਈ ਤਸਵੀਰ ਵਾਲੇ ਪੱਤੇ = 3 × 4 = 12।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਗਿਣਤੀ 12 ਹੈ।</p>
+</details></div>
+<h2 id="q401"><a href="#top">Back to top ↑</a>CP-005 · QL-401</h2>
+<div class="lang en" lang="en"><h3>A jar contains 3 red and 11 blue marbles. One marble is picked at random. What is the probability that it is red?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Each marble has the same chance of being picked.</p></article><article class="new"><small>AFTER</small><p>Method — Each marble has the same chance of being picked. Divide the number of red marbles by the total number of marbles.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Total marbles = 3 + 11 = 14.</p>
+<p>Step 2 — Of these 14 marbles, 3 are red.</p>
+<p>Step 3 — Probability = <span class="frac"><span>3</span><span>14</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>3</span><span>14</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>एक जार में 3 लाल और 11 नीले कंचे हैं। बिना देखे एक कंचा चुना जाता है। उसके लाल होने की प्रायिकता क्या है?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — हर कंचे के चुने जाने की संभावना बराबर है।</p></article><article class="new"><small>AFTER</small><p>विधि — हर कंचे के चुने जाने की संभावना बराबर है। लाल कंचों की संख्या को कुल कंचों की संख्या से भाग दें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — कुल कंचे = 3 + 11 = 14।</p>
+<p>चरण 2 — इन 14 कंचों में से 3 लाल हैं।</p>
+<p>चरण 3 — प्रायिकता = <span class="frac"><span>3</span><span>14</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>3</span><span>14</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਜਾਰ ਵਿੱਚ 3 ਲਾਲ ਅਤੇ 11 ਨੀਲੇ ਕੰਚੇ ਹਨ। ਬਿਨਾਂ ਦੇਖੇ ਇੱਕ ਕੰਚਾ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਉਸ ਦੇ ਲਾਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਹਰ ਕੰਚੇ ਦੇ ਚੁਣੇ ਜਾਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਹਰ ਕੰਚੇ ਦੇ ਚੁਣੇ ਜਾਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਲਾਲ ਕੰਚਿਆਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਕੁੱਲ ਕੰਚਿਆਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਕੁੱਲ ਕੰਚੇ = 3 + 11 = 14।</p>
+<p>ਕਦਮ 2 — ਇਨ੍ਹਾਂ 14 ਕੰਚਿਆਂ ਵਿੱਚੋਂ 3 ਲਾਲ ਹਨ।</p>
+<p>ਕਦਮ 3 — ਸੰਭਾਵਨਾ = <span class="frac"><span>3</span><span>14</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>14</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q407"><a href="#top">Back to top ↑</a>CP-005 · QL-407</h2>
+<div class="lang en" lang="en"><h3>A pouch contains 22 stones. The probability of picking a red stone at random is <span class="frac"><span>6</span><span>11</span></span>. How many stones are red?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — The fraction <span class="frac"><span>6</span><span>11</span></span> tells us that the red stones make up 6 of 11 equal parts.</p></article><article class="new"><small>AFTER</small><p>Method — The fraction <span class="frac"><span>6</span><span>11</span></span> tells us that the red stones make up 6 of 11 equal parts. Multiply the number of stones in one part by the number of red parts.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Divide the 22 stones into 11 equal groups.</p>
+<p>Step 2 — Stones in each group = 22 ÷ 11 = 2.</p>
+<p>Step 3 — Multiply the number in one group by 6 to find the red stones — 6 × 2 = 12.</p>
+<p>Answer — The required number is 12.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>एक थैली में 22 पत्थर हैं। बिना देखे एक पत्थर चुनने पर उसके लाल होने की प्रायिकता <span class="frac"><span>6</span><span>11</span></span> है। कितने पत्थर लाल हैं?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — <span class="frac"><span>6</span><span>11</span></span> का मतलब है कि 11 बराबर हिस्सों में से 6 हिस्से लाल पत्थरों के हैं।</p></article><article class="new"><small>AFTER</small><p>विधि — <span class="frac"><span>6</span><span>11</span></span> का मतलब है कि 11 बराबर हिस्सों में से 6 हिस्से लाल पत्थरों के हैं। पहले एक हिस्से में पत्थर गिनें, फिर लाल पत्थरों वाले हिस्सों की गिनती से गुणा करें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — 22 पत्थरों को 11 बराबर हिस्सों में बाँटें।</p>
+<p>चरण 2 — हर हिस्से में पत्थर = 22 ÷ 11 = 2।</p>
+<p>चरण 3 — लाल पत्थरों के 6 हिस्से हैं — 6 × 2 = 12।</p>
+<p>उत्तर — आवश्यक संख्या 12 है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਥੈਲੀ ਵਿੱਚ 22 ਪੱਥਰ ਹਨ। ਬਿਨਾਂ ਦੇਖੇ ਇੱਕ ਪੱਥਰ ਚੁਣਨ &#x27;ਤੇ ਉਸ ਦੇ ਲਾਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>6</span><span>11</span></span> ਹੈ। ਕਿੰਨੇ ਪੱਥਰ ਲਾਲ ਹਨ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — <span class="frac"><span>6</span><span>11</span></span> ਦਾ ਮਤਲਬ ਹੈ ਕਿ 11 ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚੋਂ 6 ਹਿੱਸੇ ਲਾਲ ਪੱਥਰਾਂ ਦੇ ਹਨ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — <span class="frac"><span>6</span><span>11</span></span> ਦਾ ਮਤਲਬ ਹੈ ਕਿ 11 ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚੋਂ 6 ਹਿੱਸੇ ਲਾਲ ਪੱਥਰਾਂ ਦੇ ਹਨ। ਪਹਿਲਾਂ ਇੱਕ ਹਿੱਸੇ ਵਿੱਚ ਪੱਥਰ ਗਿਣੋ, ਫਿਰ ਲਾਲ ਪੱਥਰਾਂ ਵਾਲੇ ਹਿੱਸਿਆਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਗੁਣਾ ਕਰੋ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — 22 ਪੱਥਰਾਂ ਨੂੰ 11 ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡੋ।</p>
+<p>ਕਦਮ 2 — ਹਰ ਹਿੱਸੇ ਵਿੱਚ ਪੱਥਰ = 22 ÷ 11 = 2।</p>
+<p>ਕਦਮ 3 — ਲਾਲ ਪੱਥਰਾਂ ਦੇ 6 ਹਿੱਸੇ ਹਨ — 6 × 2 = 12।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਗਿਣਤੀ 12 ਹੈ।</p>
+</details></div>
+<h2 id="q409"><a href="#top">Back to top ↑</a>CP-005 · QL-409</h2>
+<div class="lang en" lang="en"><h3>A jar contains 8 red and 7 blue marbles. One marble is picked at random. What is the probability that it is red?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Each marble has the same chance of being picked.</p></article><article class="new"><small>AFTER</small><p>Method — Each marble has the same chance of being picked. Divide the number of red marbles by the total number of marbles.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Total marbles = 8 + 7 = 15.</p>
+<p>Step 2 — Of these 15 marbles, 8 are red.</p>
+<p>Step 3 — Probability = <span class="frac"><span>8</span><span>15</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>8</span><span>15</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>एक जार में 8 लाल और 7 नीले कंचे हैं। बिना देखे एक कंचा चुना जाता है। उसके लाल होने की प्रायिकता क्या है?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — हर कंचे के चुने जाने की संभावना बराबर है।</p></article><article class="new"><small>AFTER</small><p>विधि — हर कंचे के चुने जाने की संभावना बराबर है। लाल कंचों की संख्या को कुल कंचों की संख्या से भाग दें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — कुल कंचे = 8 + 7 = 15।</p>
+<p>चरण 2 — इन 15 कंचों में से 8 लाल हैं।</p>
+<p>चरण 3 — प्रायिकता = <span class="frac"><span>8</span><span>15</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>8</span><span>15</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਜਾਰ ਵਿੱਚ 8 ਲਾਲ ਅਤੇ 7 ਨੀਲੇ ਕੰਚੇ ਹਨ। ਬਿਨਾਂ ਦੇਖੇ ਇੱਕ ਕੰਚਾ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਉਸ ਦੇ ਲਾਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਹਰ ਕੰਚੇ ਦੇ ਚੁਣੇ ਜਾਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਹਰ ਕੰਚੇ ਦੇ ਚੁਣੇ ਜਾਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਲਾਲ ਕੰਚਿਆਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਕੁੱਲ ਕੰਚਿਆਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਕੁੱਲ ਕੰਚੇ = 8 + 7 = 15।</p>
+<p>ਕਦਮ 2 — ਇਨ੍ਹਾਂ 15 ਕੰਚਿਆਂ ਵਿੱਚੋਂ 8 ਲਾਲ ਹਨ।</p>
+<p>ਕਦਮ 3 — ਸੰਭਾਵਨਾ = <span class="frac"><span>8</span><span>15</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>8</span><span>15</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q415"><a href="#top">Back to top ↑</a>CP-005 · QL-415</h2>
+<div class="lang en" lang="en"><h3>A pouch contains 33 stones. The probability of picking a red stone at random is <span class="frac"><span>6</span><span>11</span></span>. How many stones are red?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — The fraction <span class="frac"><span>6</span><span>11</span></span> tells us that the red stones make up 6 of 11 equal parts.</p></article><article class="new"><small>AFTER</small><p>Method — The fraction <span class="frac"><span>6</span><span>11</span></span> tells us that the red stones make up 6 of 11 equal parts. Multiply the number of stones in one part by the number of red parts.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Divide the 33 stones into 11 equal groups.</p>
+<p>Step 2 — Stones in each group = 33 ÷ 11 = 3.</p>
+<p>Step 3 — Multiply the number in one group by 6 to find the red stones — 6 × 3 = 18.</p>
+<p>Answer — The required number is 18.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>एक थैली में 33 पत्थर हैं। बिना देखे एक पत्थर चुनने पर उसके लाल होने की प्रायिकता <span class="frac"><span>6</span><span>11</span></span> है। कितने पत्थर लाल हैं?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — <span class="frac"><span>6</span><span>11</span></span> का मतलब है कि 11 बराबर हिस्सों में से 6 हिस्से लाल पत्थरों के हैं।</p></article><article class="new"><small>AFTER</small><p>विधि — <span class="frac"><span>6</span><span>11</span></span> का मतलब है कि 11 बराबर हिस्सों में से 6 हिस्से लाल पत्थरों के हैं। पहले एक हिस्से में पत्थर गिनें, फिर लाल पत्थरों वाले हिस्सों की गिनती से गुणा करें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — 33 पत्थरों को 11 बराबर हिस्सों में बाँटें।</p>
+<p>चरण 2 — हर हिस्से में पत्थर = 33 ÷ 11 = 3।</p>
+<p>चरण 3 — लाल पत्थरों के 6 हिस्से हैं — 6 × 3 = 18।</p>
+<p>उत्तर — आवश्यक संख्या 18 है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਥੈਲੀ ਵਿੱਚ 33 ਪੱਥਰ ਹਨ। ਬਿਨਾਂ ਦੇਖੇ ਇੱਕ ਪੱਥਰ ਚੁਣਨ &#x27;ਤੇ ਉਸ ਦੇ ਲਾਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>6</span><span>11</span></span> ਹੈ। ਕਿੰਨੇ ਪੱਥਰ ਲਾਲ ਹਨ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — <span class="frac"><span>6</span><span>11</span></span> ਦਾ ਮਤਲਬ ਹੈ ਕਿ 11 ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚੋਂ 6 ਹਿੱਸੇ ਲਾਲ ਪੱਥਰਾਂ ਦੇ ਹਨ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — <span class="frac"><span>6</span><span>11</span></span> ਦਾ ਮਤਲਬ ਹੈ ਕਿ 11 ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚੋਂ 6 ਹਿੱਸੇ ਲਾਲ ਪੱਥਰਾਂ ਦੇ ਹਨ। ਪਹਿਲਾਂ ਇੱਕ ਹਿੱਸੇ ਵਿੱਚ ਪੱਥਰ ਗਿਣੋ, ਫਿਰ ਲਾਲ ਪੱਥਰਾਂ ਵਾਲੇ ਹਿੱਸਿਆਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਗੁਣਾ ਕਰੋ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — 33 ਪੱਥਰਾਂ ਨੂੰ 11 ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡੋ।</p>
+<p>ਕਦਮ 2 — ਹਰ ਹਿੱਸੇ ਵਿੱਚ ਪੱਥਰ = 33 ÷ 11 = 3।</p>
+<p>ਕਦਮ 3 — ਲਾਲ ਪੱਥਰਾਂ ਦੇ 6 ਹਿੱਸੇ ਹਨ — 6 × 3 = 18।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਗਿਣਤੀ 18 ਹੈ।</p>
+</details></div>
+<h2 id="q417"><a href="#top">Back to top ↑</a>CP-005 · QL-417</h2>
+<div class="lang en" lang="en"><h3>A jar contains 11 red and 7 blue marbles. One marble is picked at random. What is the probability that it is red?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Each marble has the same chance of being picked.</p></article><article class="new"><small>AFTER</small><p>Method — Each marble has the same chance of being picked. Divide the number of red marbles by the total number of marbles.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Total marbles = 11 + 7 = 18.</p>
+<p>Step 2 — Of these 18 marbles, 11 are red.</p>
+<p>Step 3 — Probability = <span class="frac"><span>11</span><span>18</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>11</span><span>18</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>एक जार में 11 लाल और 7 नीले कंचे हैं। बिना देखे एक कंचा चुना जाता है। उसके लाल होने की प्रायिकता क्या है?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — हर कंचे के चुने जाने की संभावना बराबर है।</p></article><article class="new"><small>AFTER</small><p>विधि — हर कंचे के चुने जाने की संभावना बराबर है। लाल कंचों की संख्या को कुल कंचों की संख्या से भाग दें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — कुल कंचे = 11 + 7 = 18।</p>
+<p>चरण 2 — इन 18 कंचों में से 11 लाल हैं।</p>
+<p>चरण 3 — प्रायिकता = <span class="frac"><span>11</span><span>18</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>11</span><span>18</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਜਾਰ ਵਿੱਚ 11 ਲਾਲ ਅਤੇ 7 ਨੀਲੇ ਕੰਚੇ ਹਨ। ਬਿਨਾਂ ਦੇਖੇ ਇੱਕ ਕੰਚਾ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਉਸ ਦੇ ਲਾਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਹਰ ਕੰਚੇ ਦੇ ਚੁਣੇ ਜਾਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਹਰ ਕੰਚੇ ਦੇ ਚੁਣੇ ਜਾਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਲਾਲ ਕੰਚਿਆਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਕੁੱਲ ਕੰਚਿਆਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਕੁੱਲ ਕੰਚੇ = 11 + 7 = 18।</p>
+<p>ਕਦਮ 2 — ਇਨ੍ਹਾਂ 18 ਕੰਚਿਆਂ ਵਿੱਚੋਂ 11 ਲਾਲ ਹਨ।</p>
+<p>ਕਦਮ 3 — ਸੰਭਾਵਨਾ = <span class="frac"><span>11</span><span>18</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>11</span><span>18</span></span> ਹੈ।</p>
+</details></div>
+<h2 id="q423"><a href="#top">Back to top ↑</a>CP-005 · QL-423</h2>
+<div class="lang en" lang="en"><h3>A pouch contains 20 stones. The probability of picking a red stone at random is <span class="frac"><span>3</span><span>5</span></span>. How many stones are red?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — The fraction <span class="frac"><span>3</span><span>5</span></span> tells us that the red stones make up 3 of 5 equal parts.</p></article><article class="new"><small>AFTER</small><p>Method — The fraction <span class="frac"><span>3</span><span>5</span></span> tells us that the red stones make up 3 of 5 equal parts. Multiply the number of stones in one part by the number of red parts.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Divide the 20 stones into 5 equal groups.</p>
+<p>Step 2 — Stones in each group = 20 ÷ 5 = 4.</p>
+<p>Step 3 — Multiply the number in one group by 3 to find the red stones — 3 × 4 = 12.</p>
+<p>Answer — The required number is 12.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>एक थैली में 20 पत्थर हैं। बिना देखे एक पत्थर चुनने पर उसके लाल होने की प्रायिकता <span class="frac"><span>3</span><span>5</span></span> है। कितने पत्थर लाल हैं?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — <span class="frac"><span>3</span><span>5</span></span> का मतलब है कि 5 बराबर हिस्सों में से 3 हिस्से लाल पत्थरों के हैं।</p></article><article class="new"><small>AFTER</small><p>विधि — <span class="frac"><span>3</span><span>5</span></span> का मतलब है कि 5 बराबर हिस्सों में से 3 हिस्से लाल पत्थरों के हैं। पहले एक हिस्से में पत्थर गिनें, फिर लाल पत्थरों वाले हिस्सों की गिनती से गुणा करें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — 20 पत्थरों को 5 बराबर हिस्सों में बाँटें।</p>
+<p>चरण 2 — हर हिस्से में पत्थर = 20 ÷ 5 = 4।</p>
+<p>चरण 3 — लाल पत्थरों के 3 हिस्से हैं — 3 × 4 = 12।</p>
+<p>उत्तर — आवश्यक संख्या 12 है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਥੈਲੀ ਵਿੱਚ 20 ਪੱਥਰ ਹਨ। ਬਿਨਾਂ ਦੇਖੇ ਇੱਕ ਪੱਥਰ ਚੁਣਨ &#x27;ਤੇ ਉਸ ਦੇ ਲਾਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>3</span><span>5</span></span> ਹੈ। ਕਿੰਨੇ ਪੱਥਰ ਲਾਲ ਹਨ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — <span class="frac"><span>3</span><span>5</span></span> ਦਾ ਮਤਲਬ ਹੈ ਕਿ 5 ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚੋਂ 3 ਹਿੱਸੇ ਲਾਲ ਪੱਥਰਾਂ ਦੇ ਹਨ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — <span class="frac"><span>3</span><span>5</span></span> ਦਾ ਮਤਲਬ ਹੈ ਕਿ 5 ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚੋਂ 3 ਹਿੱਸੇ ਲਾਲ ਪੱਥਰਾਂ ਦੇ ਹਨ। ਪਹਿਲਾਂ ਇੱਕ ਹਿੱਸੇ ਵਿੱਚ ਪੱਥਰ ਗਿਣੋ, ਫਿਰ ਲਾਲ ਪੱਥਰਾਂ ਵਾਲੇ ਹਿੱਸਿਆਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਗੁਣਾ ਕਰੋ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — 20 ਪੱਥਰਾਂ ਨੂੰ 5 ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡੋ।</p>
+<p>ਕਦਮ 2 — ਹਰ ਹਿੱਸੇ ਵਿੱਚ ਪੱਥਰ = 20 ÷ 5 = 4।</p>
+<p>ਕਦਮ 3 — ਲਾਲ ਪੱਥਰਾਂ ਦੇ 3 ਹਿੱਸੇ ਹਨ — 3 × 4 = 12।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਗਿਣਤੀ 12 ਹੈ।</p>
+</details></div>
+<h2 id="q425"><a href="#top">Back to top ↑</a>CP-005 · QL-425</h2>
+<div class="lang en" lang="en"><h3>A jar contains 12 red and 5 blue marbles. One marble is picked at random. What is the probability that it is red?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>Method — Each marble has the same chance of being picked.</p></article><article class="new"><small>AFTER</small><p>Method — Each marble has the same chance of being picked. Divide the number of red marbles by the total number of marbles.</p></article></div><details><summary>Worked solution</summary>
+<p>Step 1 — Total marbles = 12 + 5 = 17.</p>
+<p>Step 2 — Of these 17 marbles, 12 are red.</p>
+<p>Step 3 — Probability = <span class="frac"><span>12</span><span>17</span></span>.</p>
+<p>Answer — The required probability is <span class="frac"><span>12</span><span>17</span></span>.</p>
+</details></div>
+<div class="lang hi" lang="hi"><h3>एक जार में 12 लाल और 5 नीले कंचे हैं। बिना देखे एक कंचा चुना जाता है। उसके लाल होने की प्रायिकता क्या है?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>विधि — हर कंचे के चुने जाने की संभावना बराबर है।</p></article><article class="new"><small>AFTER</small><p>विधि — हर कंचे के चुने जाने की संभावना बराबर है। लाल कंचों की संख्या को कुल कंचों की संख्या से भाग दें।</p></article></div><details><summary>Worked solution</summary>
+<p>चरण 1 — कुल कंचे = 12 + 5 = 17।</p>
+<p>चरण 2 — इन 17 कंचों में से 12 लाल हैं।</p>
+<p>चरण 3 — प्रायिकता = <span class="frac"><span>12</span><span>17</span></span>।</p>
+<p>उत्तर — आवश्यक प्रायिकता <span class="frac"><span>12</span><span>17</span></span> है।</p>
+</details></div>
+<div class="lang pa" lang="pa"><h3>ਇੱਕ ਜਾਰ ਵਿੱਚ 12 ਲਾਲ ਅਤੇ 5 ਨੀਲੇ ਕੰਚੇ ਹਨ। ਬਿਨਾਂ ਦੇਖੇ ਇੱਕ ਕੰਚਾ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਉਸ ਦੇ ਲਾਲ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਕੀ ਹੈ?</h3><div class="pair"><article class="old"><small>BEFORE</small><p>ਵਿਧੀ — ਹਰ ਕੰਚੇ ਦੇ ਚੁਣੇ ਜਾਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ।</p></article><article class="new"><small>AFTER</small><p>ਵਿਧੀ — ਹਰ ਕੰਚੇ ਦੇ ਚੁਣੇ ਜਾਣ ਦੀ ਸੰਭਾਵਨਾ ਬਰਾਬਰ ਹੈ। ਲਾਲ ਕੰਚਿਆਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਕੁੱਲ ਕੰਚਿਆਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।</p></article></div><details><summary>Worked solution</summary>
+<p>ਕਦਮ 1 — ਕੁੱਲ ਕੰਚੇ = 12 + 5 = 17।</p>
+<p>ਕਦਮ 2 — ਇਨ੍ਹਾਂ 17 ਕੰਚਿਆਂ ਵਿੱਚੋਂ 12 ਲਾਲ ਹਨ।</p>
+<p>ਕਦਮ 3 — ਸੰਭਾਵਨਾ = <span class="frac"><span>12</span><span>17</span></span>।</p>
+<p>ਉੱਤਰ — ਲੋੜੀਂਦੀ ਸੰਭਾਵਨਾ <span class="frac"><span>12</span><span>17</span></span> ਹੈ।</p>
+</details></div>
+</main><footer>All 226 templates were checked in three languages across six seeds. The separate word-count audits flag 120 explanations in PRB-001 and 85 in PRB-002.</footer></html>

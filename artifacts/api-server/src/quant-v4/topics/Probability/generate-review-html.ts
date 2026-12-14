@@ -34,7 +34,8 @@ function texToLinear(expression: string): string {
     previous = value;
     value = value
       .replace(/\\frac\{([^{}]+)\}\{([^{}]+)\}/g, "($1/$2)")
-      .replace(/\\binom\{([^{}]+)\}\{([^{}]+)\}/g, "C($1, $2)");
+      .replace(/\{\}\^\{([^{}]+)\}([CP])_\{([^{}]+)\}/g, "$1$2$3")
+      .replace(/\\binom\{([^{}]+)\}\{([^{}]+)\}/g, "$1C$2");
   }
 
   value = value

@@ -326,7 +326,7 @@ export function solveCp011DistributionWave1(parameters: Cp011DistributionWave1Pa
       const stirling = stirlingSecondKindExact(objectCount, nonEmptyBoxCount);
       const onto = factorialExact(nonEmptyBoxCount) * stirling;
       const answer = countDistinctToLabelledBoxesExactlyKNonEmptyExact(objectCount, boxCount, nonEmptyBoxCount);
-      return result(answer, `C(${boxCount}, ${nonEmptyBoxCount}) × ${nonEmptyBoxCount}! × S(${objectCount}, ${nonEmptyBoxCount}) = ${answer}`, `\binom{${boxCount}}{${nonEmptyBoxCount}}${nonEmptyBoxCount}!\,S(${objectCount},${nonEmptyBoxCount}) = ${answer}`, {
+      return result(answer, `C(${boxCount}, ${nonEmptyBoxCount}) × ${nonEmptyBoxCount}! × S(${objectCount}, ${nonEmptyBoxCount}) = ${answer}`, String.raw`\binom{${boxCount}}{${nonEmptyBoxCount}}${nonEmptyBoxCount}!\,S(${objectCount},${nonEmptyBoxCount}) = ${answer}`, {
         operation: "DISTINCT_TO_EXACTLY_K_LABELLED_BOXES",
         objectCount,
         boxCount,
@@ -368,7 +368,7 @@ export function solveCp011DistributionWave1(parameters: Cp011DistributionWave1Pa
       const remainingObjects = objectCount - specifiedOccupancy;
       const remainingAssignments = powerExact(boxCount - 1, remainingObjects);
       const answer = countDistinctSpecifiedBoxExactExact(objectCount, boxCount, specifiedOccupancy);
-      return result(answer, `C(${objectCount}, ${specifiedOccupancy}) × ${boxCount - 1}^${remainingObjects} = ${answer}`, `\binom{${objectCount}}{${specifiedOccupancy}}(${boxCount - 1})^{${remainingObjects}} = ${answer}`, {
+      return result(answer, `C(${objectCount}, ${specifiedOccupancy}) × ${boxCount - 1}^${remainingObjects} = ${answer}`, String.raw`\binom{${objectCount}}{${specifiedOccupancy}}(${boxCount - 1})^{${remainingObjects}} = ${answer}`, {
         operation: "DISTINCT_SPECIFIED_BOX_EXACT",
         objectCount,
         boxCount,
@@ -387,7 +387,7 @@ export function solveCp011DistributionWave1(parameters: Cp011DistributionWave1Pa
       const remainingBoxes = boxCount - 1;
       const onto = countDistinctToLabelledBoxesNonEmptyExact(remainingObjects, remainingBoxes);
       const answer = countDistinctSpecifiedBoxExactOthersNonEmptyExact(objectCount, boxCount, specifiedOccupancy);
-      return result(answer, `C(${objectCount}, ${specifiedOccupancy}) × ${remainingBoxes}! × S(${remainingObjects}, ${remainingBoxes}) = ${answer}`, `\binom{${objectCount}}{${specifiedOccupancy}}${remainingBoxes}!\,S(${remainingObjects},${remainingBoxes}) = ${answer}`, {
+      return result(answer, `C(${objectCount}, ${specifiedOccupancy}) × ${remainingBoxes}! × S(${remainingObjects}, ${remainingBoxes}) = ${answer}`, String.raw`\binom{${objectCount}}{${specifiedOccupancy}}${remainingBoxes}!\,S(${remainingObjects},${remainingBoxes}) = ${answer}`, {
         operation: "DISTINCT_SPECIFIED_BOX_EXACT_OTHERS_NONEMPTY",
         objectCount,
         boxCount,
