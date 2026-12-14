@@ -90,7 +90,7 @@ export function remainderStem(
                 "सबसे छोटा धनात्मक पूर्णांक x ज्ञात कीजिए।",
                 "ਸਭ ਤੋਂ ਛੋਟਾ ਧਨਾਤਮਕ ਪੂਰਨ ਅੰਕ x ਪਤਾ ਕਰੋ।",
               );
-    return (n === 175 ? `x = ${s.x}. ` : "") + info + " " + question;
+    return info + " " + question;
   }
   if (n === 176)
     return first

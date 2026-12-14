@@ -368,7 +368,7 @@ export function divisionStem(
   if (n === 105) {
     const add = s.operation === "ADD";
     const expr = `${a} ${add ? "+" : "−"} x`;
-    if (first)
+    if (first || Number(a) > 10000)
       return t(
         `For what least integer x ≥ 0 is ${expr} a multiple of ${d}?`,
         `x ≥ 0 के लिए x का सबसे छोटा पूर्णांक मान क्या है जिससे ${expr}, ${d} का गुणज हो?`,

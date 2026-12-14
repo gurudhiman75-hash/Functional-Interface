@@ -32,7 +32,7 @@ export function nativeSourceHash(source:NativeReviewQuestion):string {
   ])).digest("hex");
 }
 const EXACT_NATIVE_REPLAY_PACKAGES = new Set([
-  "TRG-001", "DIR-001", "CAE-001", "CAL-001", "OPS-001", "TSD-AUDIT-REVIEW", "TSD-002",
+  "NUM-001", "NUM-002", "TRG-001", "DIR-001", "CAE-001", "CAL-001", "OPS-001", "TSD-AUDIT-REVIEW", "TSD-002",
   "ARG-001", "reasoning-v1:sif-001:review-v1",
   "STC-001-V2-2-SATURATED-REVIEW", "STA-001",
 ]);

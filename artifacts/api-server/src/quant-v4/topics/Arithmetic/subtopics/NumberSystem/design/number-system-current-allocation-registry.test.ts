@@ -37,10 +37,10 @@ for (const allocation of NUMBER_SYSTEM_COMPLETED_CHECKPOINT_ALLOCATIONS) {
   total += allocation.permanentQlCount;
 }
 
-assert(total === 259, "chapter permanent QL count");
-assert(expectedFirst === 260, "chapter next-free identity after contiguous allocation");
-assert(NUMBER_SYSTEM_FINAL_PERMANENT_QL_IDS.length === 259, "final QL ID inventory size");
-assert(new Set(NUMBER_SYSTEM_FINAL_PERMANENT_QL_IDS).size === 259, "duplicate final QL identity");
+assert(total === 268, "chapter permanent QL count");
+assert(expectedFirst === 269, "chapter next-free identity after contiguous allocation");
+assert(NUMBER_SYSTEM_FINAL_PERMANENT_QL_IDS.length === 268, "final QL ID inventory size");
+assert(new Set(NUMBER_SYSTEM_FINAL_PERMANENT_QL_IDS).size === 268, "duplicate final QL identity");
 for (const [index, qlId] of NUMBER_SYSTEM_FINAL_PERMANENT_QL_IDS.entries()) {
   assert(qlId === formatNumberSystemQlId(index + 1), `${qlId}: non-contiguous final identity`);
 }
@@ -60,7 +60,7 @@ const expectedRanges = Object.freeze({
   "NUM-CP-012": [226, 236, 11],
   "NUM-CP-013": [237, 247, 11],
   "NUM-CP-014": [248, 253, 6],
-  "NUM-CP-015": [254, 259, 6],
+  "NUM-CP-015": [254, 268, 15],
 } as const);
 
 for (const allocation of NUMBER_SYSTEM_COMPLETED_CHECKPOINT_ALLOCATIONS) {
@@ -72,10 +72,10 @@ for (const allocation of NUMBER_SYSTEM_COMPLETED_CHECKPOINT_ALLOCATIONS) {
 }
 
 assert(NUMBER_SYSTEM_CURRENT_PERMANENT_QL_RANGE.first === 1, "chapter first QL");
-assert(NUMBER_SYSTEM_CURRENT_PERMANENT_QL_RANGE.last === 259, "chapter last QL");
-assert(NUMBER_SYSTEM_CURRENT_PERMANENT_QL_RANGE.count === 259, "chapter QL count");
-assert(NUMBER_SYSTEM_NEXT_PERMANENT_QL_NUMBER_CURRENT === 260, "next chapter QL identity");
-assert(!NUMBER_SYSTEM_FINAL_PERMANENT_QL_IDS.includes("NUM-QL-260" as never), "QL260 must remain unallocated");
+assert(NUMBER_SYSTEM_CURRENT_PERMANENT_QL_RANGE.last === 268, "chapter last QL");
+assert(NUMBER_SYSTEM_CURRENT_PERMANENT_QL_RANGE.count === 268, "chapter QL count");
+assert(NUMBER_SYSTEM_NEXT_PERMANENT_QL_NUMBER_CURRENT === 269, "next chapter QL identity");
+assert(!NUMBER_SYSTEM_FINAL_PERMANENT_QL_IDS.includes("NUM-QL-269" as never), "QL269 must remain unallocated");
 
 console.log(JSON.stringify({
   status: "PASS_NUMBER_SYSTEM_FINAL_ALLOCATION_AUTHORITY",
@@ -84,7 +84,7 @@ console.log(JSON.stringify({
   permanentChapterRange: NUMBER_SYSTEM_CURRENT_PERMANENT_QL_RANGE,
   permanentQlCount: total,
   nextPermanentQlNumber: NUMBER_SYSTEM_NEXT_PERMANENT_QL_NUMBER_CURRENT,
-  ql260Allocated: false,
+  ql269Allocated: false,
   activeCheckpointCount: NUMBER_SYSTEM_COMPLETED_CHECKPOINT_ALLOCATIONS.filter((entry) => entry.active).length,
   questionBankWritableCheckpointCount: NUMBER_SYSTEM_COMPLETED_CHECKPOINT_ALLOCATIONS.filter((entry) => entry.questionBankWritable).length,
   testEligibleCheckpointCount: NUMBER_SYSTEM_COMPLETED_CHECKPOINT_ALLOCATIONS.filter((entry) => entry.testEligible).length,

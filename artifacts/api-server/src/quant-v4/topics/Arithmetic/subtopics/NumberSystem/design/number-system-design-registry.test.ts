@@ -94,9 +94,9 @@ for (const checkpoint of NUMBER_SYSTEM_CHECKPOINT_DESIGNS) {
 }
 
 equal(NUMBER_SYSTEM_FINAL_PERMANENT_QL_RANGE.first, 1, "final chapter first QL");
-equal(NUMBER_SYSTEM_FINAL_PERMANENT_QL_RANGE.last, 259, "final chapter last QL");
-equal(NUMBER_SYSTEM_FINAL_PERMANENT_QL_RANGE.count, 259, "final chapter QL count");
-equal(NUMBER_SYSTEM_FINAL_NEXT_PERMANENT_QL_NUMBER, 260, "next permanent QL number");
+equal(NUMBER_SYSTEM_FINAL_PERMANENT_QL_RANGE.last, 268, "final chapter last QL");
+equal(NUMBER_SYSTEM_FINAL_PERMANENT_QL_RANGE.count, 268, "final chapter QL count");
+equal(NUMBER_SYSTEM_FINAL_NEXT_PERMANENT_QL_NUMBER, 269, "next permanent QL number");
 
 let nextExpected = 1;
 for (const allocation of NUMBER_SYSTEM_FINAL_CHECKPOINT_ALLOCATIONS) {
@@ -104,7 +104,7 @@ for (const allocation of NUMBER_SYSTEM_FINAL_CHECKPOINT_ALLOCATIONS) {
   equal(allocation.lastQlNumber - allocation.firstQlNumber + 1, allocation.permanentQlCount, `${allocation.cpId}: range/count drift`);
   nextExpected = allocation.lastQlNumber + 1;
 }
-equal(nextExpected, 260, "contiguous final ledger endpoint");
+equal(nextExpected, 269, "contiguous final ledger endpoint");
 
 const cp014 = checkpointById.get("NUM-CP-014");
 ok(cp014, "missing CP-014");
@@ -157,5 +157,5 @@ console.log(JSON.stringify({
   representationCount: NUMBER_SYSTEM_REPRESENTATION_BASELINE.length,
   crossChapterBoundaryCount: NUMBER_SYSTEM_CROSS_CHAPTER_BOUNDARIES.length,
   dependencyGraphNodes: visited.size,
-  cp015Exists: false,
+  cp015Exists: true,
 }, null, 2));

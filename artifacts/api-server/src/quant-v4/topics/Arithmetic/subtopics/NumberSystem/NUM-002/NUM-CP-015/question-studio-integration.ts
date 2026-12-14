@@ -1,15 +1,16 @@
+import { examApplication } from "./exam-applications";
 import { variant } from "../../more-stems";
 import { createHash } from "node:crypto";
 
 /**
- * NUM-CP-015 — Counting, Series and Digit-Usage Applications (NUM-QL-254..259).
+ * NUM-CP-015 — Counting, Series and Digit-Usage Applications (NUM-QL-254..268).
  * Added from the standing exam-gap policy: question types that appear regularly in SSC / banking /
  * state exams but were not owned by NUM-CP-001..014. Each QL is generated natively in en / hi / pa,
  * with an independently recomputed answer and exam-style distractors.
  */
 export const NUM_CP015_PACKAGE_ID = "NUM-002" as const;
 export const NUM_CP015_CHECKPOINT_ID = "NUM-CP-015" as const;
-export const NUM_CP015_QL_IDS = Object.freeze(["NUM-QL-254", "NUM-QL-255", "NUM-QL-256", "NUM-QL-257", "NUM-QL-258", "NUM-QL-259"] as const);
+export const NUM_CP015_QL_IDS = Object.freeze(["NUM-QL-254", "NUM-QL-255", "NUM-QL-256", "NUM-QL-257", "NUM-QL-258", "NUM-QL-259", "NUM-QL-260", "NUM-QL-261", "NUM-QL-262", "NUM-QL-263", "NUM-QL-264", "NUM-QL-265", "NUM-QL-266", "NUM-QL-267", "NUM-QL-268"] as const);
 type Lang = "en" | "hi" | "pa";
 type Ql = typeof NUM_CP015_QL_IDS[number];
 export type NumCp015Request = Readonly<{ packageId?: string; canonicalProblemId?: string; cpId?: string; questionLanguageId?: string; language?: string; seed?: string; count?: number; difficulty?: unknown }>;
@@ -25,6 +26,7 @@ const isPrime = (n: number) => { if (n < 2) return false; for (let i = 2; i * i 
 type Built = { stem: string; answer: number | string; distractors: Array<number | string>; state: any; concept: string; steps: string[]; shortcut: string; trap: string };
 export function numCp015Generate(ql: Ql, seed: number, language: Lang): Built {
   const rng = rngOf(seed * 7919 + Number(ql.slice(-3)));
+  if (Number(ql.slice(-3)) >= 260) return examApplication(Number(ql.slice(-3)),rng,language);
   const T = (en: string, hi: string, pa: string) => (language === "hi" ? hi : language === "pa" ? pa : en);
   const cnt = (lo: number, hi: number, k: number) => Math.floor(hi / k) - Math.floor((lo - 1) / k);
   if (ql === "NUM-QL-254") {
@@ -149,7 +151,7 @@ export function buildNumCp015Package(ql: Ql, language: Lang, seedText: string) {
   const raw = numCp015Generate(ql, seed, language);
   const b = { ...raw, stem: variant(Number(ql.slice(-3)), raw.state, language, raw.stem) ?? raw.stem };
   const ans = String(b.answer);
-  const pool: string[] = [ans]; for (const d of b.distractors) { const s = String(d); if (!pool.includes(s) && /^-?\d+$/.test(s) && Number(s) >= 0) pool.push(s); }
+  const pool: string[] = [ans]; for (const d of b.distractors) { const s = String(d); if (!pool.includes(s) && /^-?\d+$/.test(s) && (ql === "NUM-QL-262" || Number(s) >= 0)) pool.push(s); }
   for (let bump = 1; pool.length < 4; bump++) { const s = String(Number(b.answer) + bump * 3); if (!pool.includes(s)) pool.push(s); }
   const rng = rngOf(seed + 17); const opts = pool.slice(0, 4); for (let i = opts.length - 1; i > 0; i--) { const j = Math.floor(rng.next() * (i + 1)); [opts[i], opts[j]] = [opts[j]!, opts[i]!]; }
   const correctIndex = opts.indexOf(ans); if (correctIndex < 0) throw new Error(`${ql}: answer dropped from options`);

@@ -276,8 +276,8 @@ function localizedStem(
       const total = stateValue<number>(question, "totalDivisors");
       const square = stateValue<number>(question, "squareDivisors");
       return hi
-        ? `अभाज्य-घात सारणी में n के चार संभव रूप दिए हैं। वह पंक्ति चुनिए जिसमें n के ठीक ${total} धनात्मक भाजक और ठीक ${square} पूर्ण-वर्ग धनात्मक भाजक हैं।`
-        : `ਅਭਾਜ-ਘਾਤ ਸਾਰਣੀ ਵਿੱਚ n ਦੇ ਚਾਰ ਸੰਭਵ ਰੂਪ ਦਿੱਤੇ ਹਨ। ਉਹ ਲਾਈਨ ਚੁਣੋ ਜਿਸ ਵਿੱਚ n ਦੇ ਠੀਕ ${total} ਧਨਾਤਮਕ ਭਾਜਕ ਅਤੇ ਠੀਕ ${square} ਪੂਰਨ-ਵਰਗ ਧਨਾਤਮਕ ਭਾਜਕ ਹਨ।`;
+        ? `किस संख्या के ठीक ${total} धनात्मक भाजक हैं जिनमें से ${square} पूर्ण वर्ग हैं?`
+        : `ਕਿਹੜੀ ਸੰਖਿਆ ਦੇ ਕੁੱਲ ${total} ਧਨਾਤਮਕ ਭਾਜਕ ਹਨ ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ ${square} ਪੂਰਨ ਵਰਗ ਹਨ?`;
     }
     case "NUM-QL-068": {
       const first = factorStateText(state(question).factorState);
