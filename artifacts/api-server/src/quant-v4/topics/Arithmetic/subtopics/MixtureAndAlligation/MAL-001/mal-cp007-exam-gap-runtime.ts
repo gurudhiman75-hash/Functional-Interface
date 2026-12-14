@@ -333,14 +333,14 @@ function ratioForTarget(d: MalCp007Difficulty, rnd: () => number): Built {
   const f = (v: number) => `\\(\\frac{${v}}{${L}}\\)`;
   const steps: L3[] = [
     T(
-      `Compare the share of ${S.en} in each: vessel 1 ${fx(s.p)}, vessel 2 ${fx(s.q)}, required ${fx(s.t)}. Over ${L} these are ${f(P)}, ${f(Q)} and ${f(Tg)}.`,
-      `हर मिश्रण में ${S.hi} का हिस्सा देखें: पहला बर्तन ${fx(s.p)}, दूसरा बर्तन ${fx(s.q)}, चाहिए ${fx(s.t)}। ${L} के हर पर ये ${f(P)}, ${f(Q)} और ${f(Tg)} हैं।`,
-      `ਹਰ ਮਿਸ਼ਰਣ ਵਿੱਚ ${S.pa} ਦਾ ਹਿੱਸਾ ਵੇਖੋ: ਪਹਿਲਾ ਭਾਂਡਾ ${fx(s.p)}, ਦੂਜਾ ਭਾਂਡਾ ${fx(s.q)}, ਲੋੜੀਂਦਾ ${fx(s.t)}। ${L} ਦੇ ਹਰ ਤੇ ਇਹ ${f(P)}, ${f(Q)} ਅਤੇ ${f(Tg)} ਹਨ।`,
+      `Compare the share of ${S.en} in each: vessel 1 ${fx(s.p)}, vessel 2 ${fx(s.q)}, required ${fx(s.t)}. With a common denominator of ${L}, the shares are ${f(P)}, ${f(Q)} and ${f(Tg)}.`,
+      `हर मिश्रण में ${S.hi} का हिस्सा देखें: पहला बर्तन ${fx(s.p)}, दूसरा बर्तन ${fx(s.q)}, चाहिए ${fx(s.t)}। हर ${L} रखने पर ये ${f(P)}, ${f(Q)} और ${f(Tg)} हैं।`,
+      `ਹਰ ਮਿਸ਼ਰਣ ਵਿੱਚ ${S.pa} ਦਾ ਹਿੱਸਾ ਵੇਖੋ: ਪਹਿਲਾ ਭਾਂਡਾ ${fx(s.p)}, ਦੂਜਾ ਭਾਂਡਾ ${fx(s.q)}, ਲੋੜੀਂਦਾ ${fx(s.t)}। ਹਰ ${L} ਰੱਖਣ ਨਾਲ ਇਹ ${f(P)}, ${f(Q)} ਅਤੇ ${f(Tg)} ਹਨ।`,
     ),
     T(
-      `Alligation cross: vessel 1 : vessel 2 = (${Tg} − ${Q}) : (${P} − ${Tg}) = ${ratioSteps(Tg - Q, P - Tg)}.`,
-      `क्रॉस नियम: पहला बर्तन : दूसरा बर्तन = (${Tg} − ${Q}) : (${P} − ${Tg}) = ${ratioSteps(Tg - Q, P - Tg)}।`,
-      `ਕ੍ਰਾਸ ਨਿਯਮ: ਪਹਿਲਾ ਭਾਂਡਾ : ਦੂਜਾ ਭਾਂਡਾ = (${Tg} − ${Q}) : (${P} − ${Tg}) = ${ratioSteps(Tg - Q, P - Tg)}।`,
+      `The extra amount in the first mixture must balance the shortfall in the second. So vessel 1 : vessel 2 = (${Tg} − ${Q}) : (${P} − ${Tg}) = ${ratioSteps(Tg - Q, P - Tg)}.`,
+      `पहले मिश्रण की अधिकता से दूसरे की कमी पूरी होगी। इसलिए पहला बर्तन : दूसरा बर्तन = (${Tg} − ${Q}) : (${P} − ${Tg}) = ${ratioSteps(Tg - Q, P - Tg)}।`,
+      `ਪਹਿਲੇ ਮਿਸ਼ਰਣ ਦੀ ਵਾਧੂ ਮਾਤਰਾ ਨਾਲ ਦੂਜੇ ਦੀ ਘਾਟ ਪੂਰੀ ਹੋਵੇਗੀ। ਇਸ ਲਈ ਪਹਿਲਾ ਭਾਂਡਾ : ਦੂਜਾ ਭਾਂਡਾ = (${Tg} − ${Q}) : (${P} − ${Tg}) = ${ratioSteps(Tg - Q, P - Tg)}।`,
     ),
     T(
       `Check: ${parts(ans[0])} of vessel 1 and ${parts(ans[1])} of vessel 2 give ${S.en} = \\(\\frac{${ans[0]}\\times${P}+${ans[1]}\\times${Q}}{${ans[0] + ans[1]}}=${ans[0] * P + ans[1] * Q}\\div${ans[0] + ans[1]}=${Tg}\\) out of ${L}, as required.`,
@@ -705,9 +705,9 @@ function secondAlloyQuantity(d: MalCp007Difficulty, rnd: () => number): Built {
       );
   const steps: L3[] = [
     T(
-      `Share of ${A.en}: first alloy ${fx(p)}, second alloy ${fx(q)}, new alloy ${fx(t)}. Over ${L}: ${f(P)}, ${f(Q)} and ${f(Tg)}.`,
-      `${A.hi} का हिस्सा: पहली मिश्र धातु ${fx(p)}, दूसरी ${fx(q)}, नई ${fx(t)}। ${L} के हर पर: ${f(P)}, ${f(Q)} और ${f(Tg)}।`,
-      `${A.pa} ਦਾ ਹਿੱਸਾ: ਪਹਿਲੀ ਮਿਸ਼ਰਤ ਧਾਤ ${fx(p)}, ਦੂਜੀ ${fx(q)}, ਨਵੀਂ ${fx(t)}। ${L} ਦੇ ਹਰ ਤੇ: ${f(P)}, ${f(Q)} ਅਤੇ ${f(Tg)}।`,
+      `Share of ${A.en}: first alloy ${fx(p)}, second alloy ${fx(q)}, new alloy ${fx(t)}. Write all three fractions with denominator ${L} to compare them: ${f(P)}, ${f(Q)} and ${f(Tg)}.`,
+      `${A.hi.replace(/ा$/u,"े")} का हिस्सा: पहली मिश्र धातु ${fx(p)}, दूसरी ${fx(q)}, नई ${fx(t)}। हर ${L} रखने पर: ${f(P)}, ${f(Q)} और ${f(Tg)}।`,
+      `${A.pa.replace(/ਾ$/u,"ੇ")} ਦਾ ਹਿੱਸਾ: ਪਹਿਲੀ ਮਿਸ਼ਰਤ ਧਾਤ ${fx(p)}, ਦੂਜੀ ${fx(q)}, ਨਵੀਂ ${fx(t)}। ਹਰ ${L} ਰੱਖਣ ਨਾਲ: ${f(P)}, ${f(Q)} ਅਤੇ ${f(Tg)}।`,
     ),
     T(
       `Alligation cross: first : second = ${gapA} : ${gapB} = ${ratioSteps(Math.abs(Tg - Q), Math.abs(P - Tg))}.`,

@@ -131,9 +131,9 @@ const pureP = (c: Ctx) => c.t(`pure ${c.P}`, `शुद्ध ${c.P}`, `ਸ਼�
 /** The idea behind every free-water question, said with this question's item. */
 const waterIsProfit = (c: Ctx) =>
   c.t(
-    `Water costs nothing but is sold at the price of pure ${c.P}, so the water is the seller's profit.`,
-    `पानी मुफ़्त है, पर शुद्ध ${c.Po} के भाव बिकता है, इसलिए पानी ही विक्रेता का लाभ है।`,
-    `ਪਾਣੀ ਮੁਫ਼ਤ ਹੈ, ਪਰ ਸ਼ੁੱਧ ${c.Po} ਦੇ ਭਾਅ ਵਿਕਦਾ ਹੈ, ਇਸ ਲਈ ਪਾਣੀ ਹੀ ਵਿਕਰੇਤਾ ਦਾ ਲਾਭ ਹੈ।`,
+    `The seller pays only for the ${c.P} but charges the same price for the added water. The money received for that water is the profit.`,
+    `विक्रेता ने केवल ${c.Po} के पैसे दिए। मिलाया हुआ पानी भी उसी भाव पर बिका, इसलिए पानी के बदले मिली रकम ही लाभ है।`,
+    `ਦੁਕਾਨਦਾਰ ਨੇ ਸਿਰਫ਼ ${c.Po} ਦੇ ਪੈਸੇ ਦਿੱਤੇ। ਮਿਲਾਇਆ ਪਾਣੀ ਵੀ ਉਸੇ ਭਾਅ ਵਿਕਿਆ, ਇਸ ਲਈ ਪਾਣੀ ਬਦਲੇ ਮਿਲੀ ਰਕਮ ਹੀ ਮੁਨਾਫ਼ਾ ਹੈ।`,
   );
 /** Profit % = water ÷ pure × 100, the rule the free-water questions turn on. */
 const freeRule = (c: Ctx) =>
