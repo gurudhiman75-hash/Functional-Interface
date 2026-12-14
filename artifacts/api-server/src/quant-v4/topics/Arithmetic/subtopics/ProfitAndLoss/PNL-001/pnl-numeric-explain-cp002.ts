@@ -33,16 +33,22 @@ const W = {
 };
 
 /** Step through successive percentage discounts from a starting amount. */
-function successiveSteps(l: Lang, start: number, rates: number[]): { lines: string[]; final: number } {
+function successiveSteps(l: Lang, start: number, rates: number[], coupon = false): { lines: string[]; final: number } {
   const lines: string[] = [];
   let cur = start;
   rates.forEach((r, idx) => {
     const next = cur * (1 - r / 100);
     const ord = T(l, ["first", "second", "third", "fourth"][idx], ["पहली", "दूसरी", "तीसरी", "चौथी"][idx], ["ਪਹਿਲੀ", "ਦੂਜੀ", "ਤੀਜੀ", "ਚੌਥੀ"][idx]);
     lines.push(
-      T(l, `After the ${ord} discount of ${pc(r)}, ${pc(100 - r)} of the price is left.`,
-        `${ord} ${pc(r)} छूट के बाद मूल्य का ${pc(100 - r)} बचता है।`,
-        `${ord} ${pc(r)} ਛੂਟ ਤੋਂ ਬਾਅਦ ਮੁੱਲ ਦਾ ${pc(100 - r)} ਬਚਦਾ ਹੈ।`),
+      T(l, coupon
+          ? `The ${ord} reduction of ${pc(r)} applies to ${rs(cur)}, leaving ${rs(next)}.`
+          : rates.length > 2
+            ? `Reduction ${idx+1} saves ${rs(cur-next)} on the current price of ${rs(cur)}.`
+            : start === 100
+              ? `On a base of ${m(cur)}, the ${ord} reduction saves ${m(cur-next)}.`
+              : `The ${ord} discount takes ${pc(r)} off ${m(cur)}, leaving ${m(next)} for ${idx + 1 === rates.length ? "the buyer to pay" : "the next reduction"}.`,
+        `${ord} छूट ${m(cur)} पर लगेगी। ${pc(r)} घटाने पर ${m(next)} बचेंगे।`,
+        `${ord} ਛੂਟ ${m(cur)} ਉੱਤੇ ਲੱਗੇਗੀ। ${pc(r)} ਘਟਾਉਣ ਤੇ ${m(next)} ਬਚਣਗੇ।`),
       math(`${m(cur)}\\times\\frac{${m(100 - r)}}{100}=${m(next)}`),
     );
     cur = next;
@@ -126,7 +132,7 @@ const successiveToSp: Composer = (i) => {
   return fin([
     opening,
     ...lines,
-    T(l, `So the final selling price is ${rs(final)}.`, `अतः अंतिम विक्रय मूल्य ${rs(final)} है।`, `ਇਸ ਲਈ ਅੰਤਿਮ ਵਿਕਰੀ ਮੁੱਲ ${rs(final)} ਹੈ।`),
+    T(l, qn === 65 ? `The selected row therefore gives a price of ${rs(final)}.` : `${rs_.length} reductions bring the marked price of ${rs(mp)} down to ${rs(final)}.`, `अतः अंतिम विक्रय मूल्य ${rs(final)} है।`, `ਇਸ ਲਈ ਅੰਤਿਮ ਵਿਕਰੀ ਮੁੱਲ ${rs(final)} ਹੈ।`),
   ], i);
 };
 
@@ -355,7 +361,7 @@ const discountVsCashback: Composer = (i) => {
     math(`${m(mp)}\\times\\frac{${m(100 - d)}}{100}=${m(e1)}`),
     T(l, `With the cashback of ${rs(c)} the net cost is:`, `${rs(c)} कैशबैक पर शुद्ध लागत:`, `${rs(c)} ਕੈਸ਼ਬੈਕ 'ਤੇ ਸ਼ੁੱਧ ਲਾਗਤ:`),
     math(`${m(mp)}-${m(c)}=${m(e2)}`),
-    T(l, `The cheaper offer is the better one. The difference is ${rs(diff)}.`, `सस्ता ऑफ़र बेहतर है। अंतर ${rs(diff)} है।`, `ਸਸਤਾ ਆਫ਼ਰ ਬਿਹਤਰ ਹੈ। ਅੰਤਰ ${rs(diff)} ਹੈ।`),
+    T(l, `Choosing the cheaper offer saves ${rs(diff)}.`, `सस्ता ऑफ़र बेहतर है। अंतर ${rs(diff)} है।`, `ਸਸਤਾ ਆਫ਼ਰ ਬਿਹਤਰ ਹੈ। ਅੰਤਰ ${rs(diff)} ਹੈ।`),
   ], i);
 };
 
@@ -380,12 +386,12 @@ const couponMinimumSpend: Composer = (i) => {
 const discountThenPercentCoupon: Composer = (i) => {
   const { language: l, variables: v } = i;
   const mp = num(v.markedPrice), d = num(v.discountPercent), c = num(v.couponPercent);
-  const { lines, final } = successiveSteps(l, mp, [d, c]);
+  const { lines, final } = successiveSteps(l, mp, [d, c], true);
   if (!hasNum(i.answer, final)) return null;
   return fin([
     T(l, `The coupon works on the discounted price, so it acts like a second discount.`, `कूपन छूट वाले मूल्य पर लगता है, इसलिए यह दूसरी छूट की तरह काम करता है।`, `ਕੂਪਨ ਛੂਟ ਵਾਲੇ ਮੁੱਲ 'ਤੇ ਲੱਗਦਾ ਹੈ, ਇਸ ਲਈ ਇਹ ਦੂਜੀ ਛੂਟ ਵਾਂਗ ਕੰਮ ਕਰਦਾ ਹੈ।`),
     ...lines,
-    T(l, `So the final price is ${rs(final)}.`, `अतः अंतिम मूल्य ${rs(final)} है।`, `ਇਸ ਲਈ ਅੰਤਿਮ ਮੁੱਲ ${rs(final)} ਹੈ।`),
+    T(l, `After both reductions the customer pays ${rs(final)}.`, `अतः अंतिम मूल्य ${rs(final)} है।`, `ਇਸ ਲਈ ਅੰਤਿਮ ਮੁੱਲ ${rs(final)} ਹੈ।`),
   ], i);
 };
 

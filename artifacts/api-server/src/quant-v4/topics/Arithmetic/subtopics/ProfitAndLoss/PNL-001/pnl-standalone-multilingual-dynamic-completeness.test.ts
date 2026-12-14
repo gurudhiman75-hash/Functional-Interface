@@ -82,6 +82,7 @@ const nativeMathJaxPackages = new Map<string, number>();
 let packageCount = 0;
 let deterministicReplayCount = 0;
 
+const stemOwners = new Map<string, string>();
 for (const qlId of qlIds) {
   const cpId = expectedCpId(qlId);
   cpCounts.set(cpId, (cpCounts.get(cpId) ?? 0) + 1);
@@ -135,6 +136,63 @@ for (const qlId of qlIds) {
         assert.equal(unresolvedPlaceholders(`${pkg.stem}\n${pkg.explanation.lines.join("\n")}`).length, 0);
         assertMathJaxIntegrity(pkg.stem, `${qlId}/${seed}/${language}/stem`);
         assertMathJaxIntegrity(pkg.explanation.lines.join("\n"), `${qlId}/${seed}/${language}/explanation`);
+
+        const explanation = pkg.explanation.lines.join(" ");
+        const visible = [pkg.stem, ...pkg.options, explanation].join(" ");
+        assert.equal(pkg.traceability.misconceptionLabels[pkg.correctIndex], "CORRECT");
+        if ([67, 70, 90, 117, 147, 184].includes(Number(qlId.slice(-3)))) {
+          assert.equal(pkg.solver.answer, pkg.answer);
+          assert.equal(pkg.reasoningGraph.nodes.find((node: { id: string }) => node.id === "answer").value, pkg.answer);
+        }
+        assert.ok(explanation.includes(pkg.answer), qlId + " explanation disagrees with answer");
+        if (language === "en") {
+          assert.ok(explanation.split(/\s+/).length >= 30, qlId + " needs more working");
+        } else {
+          const prose = visible.replace(/\\\[[\s\S]*?\\\]/g, "").replace(/\\[a-zA-Z]+/g, "");
+          assert.doesNotMatch(prose, /[a-zA-Z]{3,}/, qlId + " contains untranslated prose");
+        }
+        const key = language + "/" + pkg.stem;
+        assert.equal(stemOwners.get(key) ?? qlId, qlId, "Duplicate stem across templates");
+        stemOwners.set(key, qlId);
+        const n = Number(qlId.slice(-3));
+        const vars = pkg.parameters.variables;
+        if ([121,122,123,124,127,128,129,130,131,135,136,146,147].includes(n)) {
+          assert.doesNotMatch(pkg.stem, /\d{3}[- ]?(?:kg|किलो|ਕਿਲੋ|ਲੀਟਰ|लीटर|litre)/i);
+          assert.match(pkg.stem, n === 124 || n === 128 ? /\bml\b|मिलीलीटर|ਮਿਲੀਲੀਟਰ/ : /\bg\b|ग्राम|ਗ੍ਰਾਮ/);
+        }
+        if ([125,132,133,137,138].includes(n)) {
+          assert.equal(Number(vars.trueQuantity), n >= 137 ? 10 : 50);
+          assert.ok(Number(vars.costPricePerTrueQuantity) <= 1500);
+        }
+        if (n === 70) {
+          const statements = [vars.statementOne, vars.statementTwo];
+          for (const fact of statements) assert.ok(pkg.stem.replaceAll(",", "").includes(fact.replaceAll(",", "")));
+          const sufficient = statements.findIndex(fact => fact.includes("%") && fact.split("₹").length === 3);
+          assert.equal(english.answer, sufficient < 0 ? "Both statements together are required" : "Statement " + (sufficient + 1) + " alone is sufficient");
+        }
+        if (language === "en" && [89,125,130,137,138].includes(n)) {
+          // Verify the displayed values independently of the solver.
+          const cost = Number(vars.costPricePerTrueQuantity);
+          const delivered = Number(vars.deliveredQuantity);
+          const bill = Number(vars.quotedSellingPricePerNominalQuantity);
+          const actual = Number(pkg.answer.replaceAll(",", "").match(/[\d.]+/)[0]);
+          let expected: number;
+          if (n === 89) {
+            const spent = vars.totalQuantity * vars.unitCostPrice;
+            const received = (vars.totalQuantity - vars.unsoldQuantity) * Number(vars.soldGroups[0][2].match(/₹([\d.]+)/)[1])
+              + vars.unsoldQuantity * vars.unsoldRecoveryPerUnit;
+            expected = Math.abs(received - spent) * 100 / spent;
+            assert.ok(pkg.answer.includes(received > spent ? "profit" : "loss"));
+          } else if (n === 125) {
+            expected = bill * 50 / (cost * (1 + vars.targetRatePercent / 100));
+          } else if (n === 130) {
+            expected = 100 * (delivered / 1000 * (1 + vars.targetRatePercent / 100) / (1 - vars.discountPercent / 100) - 1);
+          } else {
+            const suppliedCost = n === 137 ? bill / (1 + vars.actualRatePercent / 100) : bill - vars.actualAmount;
+            expected = suppliedCost * 10 / delivered;
+          }
+          assert.ok(Math.abs(expected - actual) <= 0.00501, qlId + " independent calculation " + expected + " vs " + actual);
+        }
 
         const uniqueId = `${language}:${pkg.questionId}`;
         assert.equal(generatedIds.has(uniqueId), false, `duplicate generated ID ${uniqueId}`);

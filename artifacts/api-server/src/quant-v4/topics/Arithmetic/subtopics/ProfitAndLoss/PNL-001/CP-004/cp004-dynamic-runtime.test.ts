@@ -167,8 +167,10 @@ const statements = runPnlCp004DynamicPipeline({
   questionLanguageId: "PNL-QL-117",
   seed: "cp004-statement-proof",
 });
-assert.match(statements.stem, /1\. The overall result/);
-assert.equal(statements.answer, "Statement 2 only");
+assert.match(statements.stem, /[123]\. The overall result/);
+const trueClaim = statements.stem.match(/^([123])\. The combined multiplier/m);
+assert.ok(trueClaim);
+assert.equal(statements.answer, `Statement ${trueClaim[1]} only`);
 
 const algebraic = runPnlCp004DynamicPipeline({
   questionLanguageId: "PNL-QL-118",

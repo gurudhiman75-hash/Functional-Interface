@@ -1,3 +1,4 @@
+import { teachingNotes } from "./native-teaching-notes";
 import type { StructuredEditorialEntry } from "./editorial-content";
 import type { EditorialLibraryFile } from "./editorial-library";
 import { buildAllNormalizedMultilingualEditorialLibraries as buildWave02Libraries } from "./editorial-v2-multilingual-naturalness-wave02";
@@ -252,7 +253,7 @@ function reconstructEntry(
       StructuredEditorialEntry["stem"] | undefined
     >
   )[qlId];
-  return applyTaskSpecificCorrection(
+  const corrected = applyTaskSpecificCorrection(
     language,
     qlId,
     authoredStem
@@ -262,6 +263,7 @@ function reconstructEntry(
         }
       : reconstructed,
   );
+  return { ...corrected, explanation: teachingNotes(qlId, language, corrected.explanation) };
 }
 
 function reconstructLibrary(library: EditorialLibraryFile): EditorialLibraryFile {

@@ -78,7 +78,7 @@ const effectiveToSelling: Composer = (i) => {
 const expensesAndSpToResult: Composer = (i) => {
   const { language: l, variables: v } = i;
   const P = num(v.purchasePrice), e = num(v.expenses), sp = num(v.sellingPrice), eff = P + e;
-  const tail = totalsToResult(l, eff, sp, i.answer);
+  const tail = totalsToResult(l, eff, sp, i.answer, i.qlId);
   if (!tail) return null;
   return fin([
     T(l, `The effective cost includes the restoration expense.`, `प्रभावी लागत में मरम्मत का खर्च शामिल है।`, `ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਵਿੱਚ ਮੁਰੰਮਤ ਦਾ ਖ਼ਰਚ ਸ਼ਾਮਲ ਹੈ।`),
@@ -312,7 +312,7 @@ const recoveryToCost: Composer = (i) => {
     T(l, `A ${pc(Math.abs(t))} ${t >= 0 ? "profit" : "loss"} means the recovery is ${pc(100 + t)} of the effective cost.`, `${pc(Math.abs(t))} ${t >= 0 ? "लाभ" : "हानि"} का अर्थ है कि वसूली प्रभावी लागत का ${pc(100 + t)} है।`, `${pc(Math.abs(t))} ${t >= 0 ? "ਮੁਨਾਫ਼ਾ" : "ਘਾਟਾ"} ਦਾ ਮਤਲਬ ਹੈ ਕਿ ਵਸੂਲੀ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ਦਾ ${pc(100 + t)} ਹੈ।`),
     math(`${m(100 + t)}\\%\\ \\times\\ C=${m(R)}`),
     math(`C=\\frac{${m(R)}\\times100}{${m(100 + t)}}=${m(c)}`),
-    T(l, `So the effective cost is ${rs(c)}.`, `अतः प्रभावी लागत ${rs(c)} है।`, `ਇਸ ਲਈ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ${rs(c)} ਹੈ।`),
+    T(l, `The amount recovered, ${rs(R)}, therefore came from an outlay of ${rs(c)}.`, `अतः प्रभावी लागत ${rs(c)} है।`, `ਇਸ ਲਈ ਪ੍ਰਭਾਵੀ ਲਾਗਤ ${rs(c)} ਹੈ।`),
   ], i);
 };
 
@@ -368,7 +368,7 @@ const manufacturing: Composer = (i) => {
   const perUnit = hasNum(i.answer, unit) && !hasNum(i.answer, total);
   if (!hasNum(i.answer, perUnit ? unit : total)) return null;
   return fin([
-    T(l, `Prime cost is material plus labour.`, `प्राइम लागत सामग्री और श्रम का योग है।`, `ਪ੍ਰਾਈਮ ਲਾਗਤ ਸਮੱਗਰੀ ਅਤੇ ਮਜ਼ਦੂਰੀ ਦਾ ਜੋੜ ਹੈ।`),
+    T(l, perUnit ? `Before dividing by ${m(q)} units, combine material and labour costs for the whole batch.` : `The factory spends ${rs(rm)} on materials and ${rs(lb)} on labour. Together they form the base for overheads.`, `प्राइम लागत सामग्री और श्रम का योग है।`, `ਪ੍ਰਾਈਮ ਲਾਗਤ ਸਮੱਗਰੀ ਅਤੇ ਮਜ਼ਦੂਰੀ ਦਾ ਜੋੜ ਹੈ।`),
     math(`${m(rm)}+${m(lb)}=${m(prime)}`),
     T(l, `The factory overhead is ${pc(oh)} of the prime cost.`, `फैक्ट्री ओवरहेड प्राइम लागत का ${pc(oh)} है।`, `ਫੈਕਟਰੀ ਓਵਰਹੈੱਡ ਪ੍ਰਾਈਮ ਲਾਗਤ ਦਾ ${pc(oh)} ਹੈ।`),
     math(`${m(prime)}\\times\\frac{${m(oh)}}{100}=${m(over)}`),
@@ -412,7 +412,7 @@ const recoveryRate: Composer = (i) => {
 const commissionResult: Composer = (i) => {
   const { language: l, variables: v } = i;
   const E = num(v.effectiveCost), gp = num(v.grossSellingPrice), c = num(v.commissionPercent), com = (gp * c) / 100, net = gp - com;
-  const tail = totalsToResult(l, E, net, i.answer);
+  const tail = totalsToResult(l, E, net, i.answer, i.qlId);
   if (!tail) return null;
   return fin([
     T(l, `The marketplace keeps ${pc(c)} of the gross price.`, `मार्केटप्लेस सकल मूल्य का ${pc(c)} रखता है।`, `ਮਾਰਕੀਟਪਲੇਸ ਕੁੱਲ ਮੁੱਲ ਦਾ ${pc(c)} ਰੱਖਦਾ ਹੈ।`),

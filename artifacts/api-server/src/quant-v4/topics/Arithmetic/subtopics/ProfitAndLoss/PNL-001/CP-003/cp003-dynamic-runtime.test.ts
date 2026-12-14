@@ -205,8 +205,10 @@ const statements = runPnlCp003DynamicPipeline({
   questionLanguageId: "PNL-QL-090",
   seed: "cp003-statement-proof",
 });
-assert.match(statements.stem, /1\. The equal profit and loss rates/);
-assert.equal(statements.answer, "Statement 2 only");
+assert.match(statements.stem, /[123]\. The equal profit and loss rates/);
+const trueClaim = statements.stem.match(/^([123])\. The pair produces/m);
+assert.ok(trueClaim);
+assert.equal(statements.answer, `Statement ${trueClaim[1]} only`);
 
 const algebraic = runPnlCp003DynamicPipeline({
   questionLanguageId: "PNL-QL-091",

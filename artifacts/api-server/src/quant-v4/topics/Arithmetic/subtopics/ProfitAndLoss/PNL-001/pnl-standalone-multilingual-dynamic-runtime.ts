@@ -1,3 +1,5 @@
+import { varyStatements } from "./pnl-statement-variants";
+import { retailStem } from "./CP-005/retail-stem";
 import { composePnlNumericExplanation } from "./pnl-numeric-explain";
 import {
   listPnlCp001DynamicQlIds,
@@ -5,23 +7,23 @@ import {
 } from "./CP-001/cp001-dynamic-runtime";
 import {
   listPnlCp002DynamicQlIds,
-  runPnlCp002DynamicPipeline,
+  runPnlCp002DynamicPipelineCanonical,
 } from "./CP-002/cp002-dynamic-runtime";
 import {
   listPnlCp003DynamicQlIds,
-  runPnlCp003DynamicPipeline,
+  runPnlCp003DynamicPipelineCanonical,
 } from "./CP-003/cp003-dynamic-runtime";
 import {
   listPnlCp004DynamicQlIds,
-  runPnlCp004DynamicPipeline,
+  runPnlCp004DynamicPipelineCanonical,
 } from "./CP-004/cp004-dynamic-runtime";
 import {
   listPnlCp005DynamicQlIds,
-  runPnlCp005DynamicPipeline,
+  runPnlCp005DynamicPipelineCanonical,
 } from "./CP-005/cp005-dynamic-runtime";
 import {
   listPnlCp006DynamicQlIds,
-  runPnlCp006DynamicPipeline,
+  runPnlCp006DynamicPipelineCanonical,
 } from "./CP-006/cp006-dynamic-runtime";
 import {
   buildAllWave03MultilingualEditorialLibraries,
@@ -85,27 +87,27 @@ const authorities: readonly EnglishRuntimeAuthority[] = [
   {
     cpId: "PNL-CP-002",
     listQlIds: listPnlCp002DynamicQlIds,
-    run: runPnlCp002DynamicPipeline,
+    run: runPnlCp002DynamicPipelineCanonical,
   },
   {
     cpId: "PNL-CP-003",
     listQlIds: listPnlCp003DynamicQlIds,
-    run: runPnlCp003DynamicPipeline,
+    run: runPnlCp003DynamicPipelineCanonical,
   },
   {
     cpId: "PNL-CP-004",
     listQlIds: listPnlCp004DynamicQlIds,
-    run: runPnlCp004DynamicPipeline,
+    run: runPnlCp004DynamicPipelineCanonical,
   },
   {
     cpId: "PNL-CP-005",
     listQlIds: listPnlCp005DynamicQlIds,
-    run: runPnlCp005DynamicPipeline,
+    run: runPnlCp005DynamicPipelineCanonical,
   },
   {
     cpId: "PNL-CP-006",
     listQlIds: listPnlCp006DynamicQlIds,
-    run: runPnlCp006DynamicPipeline,
+    run: runPnlCp006DynamicPipelineCanonical,
   },
 ];
 
@@ -244,7 +246,7 @@ function buildNativePackage(
     variables: nativeContext,
     canonicalStem,
   });
-  const stem = groupRupeesIndian(selectedStem.stem);
+  const stem = retailStem(qlId, selectedStem.stem);
   const nativeEditorialExplanation = renderLocalizedFriendlyExplanationMarkdown(
     nativeEntry.explanation,
     language,
@@ -372,7 +374,7 @@ export function runPnl001StandaloneDynamicPipeline(
   input: Pnl001StandaloneDynamicInput = {},
 ): any {
   return groupPnlPackageRupees(
-    beautifyPnlPackageFractions(runPnl001StandaloneDynamicPipelineRaw(input)),
+    beautifyPnlPackageFractions(varyStatements(runPnl001StandaloneDynamicPipelineRaw(input))),
   );
 }
 
@@ -422,7 +424,7 @@ function runPnl001StandaloneDynamicPipelineRaw(
     });
     return selectedStem.variant === 0 ? englishPackage : {
       ...englishPackage,
-      stem: selectedStem.stem,
+      stem: retailStem(englishPackage.questionLanguageId, selectedStem.stem),
       traceability: {
         ...englishPackage.traceability,
         authoredStemVariant: selectedStem.variant,

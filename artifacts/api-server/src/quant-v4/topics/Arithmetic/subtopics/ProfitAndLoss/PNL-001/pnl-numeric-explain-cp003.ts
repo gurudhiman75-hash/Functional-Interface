@@ -59,15 +59,17 @@ export function totalsToResult(l: Lang, totalCost: number, totalSell: number, an
   const diff = totalSell - totalCost, rate = (Math.abs(diff) / totalCost) * 100;
   const none = Math.abs(diff) < 1e-9;
   if (!none && !(hasNum(answer, rate) || hasNum(answer, Math.abs(diff)))) return null;
-  const vi = Math.max(0, ["PNL-QL-071", "PNL-QL-077", "PNL-QL-088", "PNL-QL-093"].indexOf(qlId)) % 4;
+  const group = Number(qlId.slice(-3));
+  const vi = [71, 72, 73, 74, 76, 77, 88, 93, 89, 87, 110, 120, 154, 180].indexOf(group);
+  const style = Math.max(0, vi) % 4;
   const word = diff > 0 ? PROFIT(l) : LOSS(l);
   const out = [
     [
-      T(l, `Total cost and total selling price:`, `कुल क्रय मूल्य और कुल विक्रय मूल्य:`, `ਕੁੱਲ ਲਾਗਤ ਮੁੱਲ ਅਤੇ ਕੁੱਲ ਵਿਕਰੀ ਮੁੱਲ:`),
-      T(l, `Add up everything spent and everything received:`, `कुल खर्च और कुल प्राप्ति जोड़ें:`, `ਕੁੱਲ ਖ਼ਰਚ ਅਤੇ ਕੁੱਲ ਪ੍ਰਾਪਤੀ ਜੋੜੋ:`),
+      T(l, group >= 110 ? `Compare the amount kept with the full expense.` : `Total cost and total selling price:`, `कुल क्रय मूल्य और कुल विक्रय मूल्य:`, `ਕੁੱਲ ਲਾਗਤ ਮੁੱਲ ਅਤੇ ਕੁੱਲ ਵਿਕਰੀ ਮੁੱਲ:`),
+      T(l, group >= 110 ? `The net receipt is ${rs(totalSell)} against a cost of ${rs(totalCost)}.` : `Add up everything spent and everything received:`, `कुल खर्च और कुल प्राप्ति जोड़ें:`, `ਕੁੱਲ ਖ਼ਰਚ ਅਤੇ ਕੁੱਲ ਪ੍ਰਾਪਤੀ ਜੋੜੋ:`),
       T(l, `Put the two overall figures side by side:`, `दोनों कुल राशियों को साथ रखें:`, `ਦੋਵੇਂ ਕੁੱਲ ਰਕਮਾਂ ਨੂੰ ਨਾਲ-ਨਾਲ ਰੱਖੋ:`),
       T(l, `Combine all parts into one cost and one selling total:`, `सभी भागों को मिलाकर एक कुल क्रय और एक कुल विक्रय बनाएँ:`, `ਸਾਰੇ ਹਿੱਸਿਆਂ ਨੂੰ ਮਿਲਾ ਕੇ ਇੱਕ ਕੁੱਲ ਲਾਗਤ ਅਤੇ ਇੱਕ ਕੁੱਲ ਵਿਕਰੀ ਬਣਾਓ:`),
-    ][Math.max(0, ["PNL-QL-071", "PNL-QL-077", "PNL-QL-088", "PNL-QL-093"].indexOf(qlId)) % 4],
+    ][style],
     math(`\\text{CP}=${m(totalCost)},\\quad \\text{SP}=${m(totalSell)}`),
   ];
   if (none) {
@@ -80,21 +82,21 @@ export function totalsToResult(l: Lang, totalCost: number, totalSell: number, an
       T(l, `Subtract one total from the other to get the ${word}.`, `एक कुल को दूसरे में से घटाकर ${word} निकालें।`, `ਇੱਕ ਕੁੱਲ ਨੂੰ ਦੂਜੇ ਵਿੱਚੋਂ ਘਟਾ ਕੇ ${word} ਕੱਢੋ।`),
       T(l, `The gap between the two totals is the ${word}.`, `दोनों कुल के बीच का अंतर ${word} है।`, `ਦੋਵੇਂ ਕੁੱਲਾਂ ਵਿਚਲਾ ਅੰਤਰ ${word} ਹੈ।`),
       T(l, `Comparing the totals shows a ${word} of:`, `कुल की तुलना से ${word} मिलता है:`, `ਕੁੱਲਾਂ ਦੀ ਤੁਲਨਾ ਤੋਂ ${word} ਮਿਲਦਾ ਹੈ:`),
-    ][vi],
+    ][style],
     math(diff > 0 ? `${m(totalSell)}-${m(totalCost)}=${m(diff)}` : `${m(totalCost)}-${m(totalSell)}=${m(-diff)}`),
     [
-      T(l, `The percentage is taken on the total cost.`, `प्रतिशत कुल क्रय मूल्य पर निकाला जाता है।`, `ਪ੍ਰਤੀਸ਼ਤ ਕੁੱਲ ਲਾਗਤ ਮੁੱਲ 'ਤੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ।`),
-      T(l, `Measure that against the money spent in all.`, `इसे कुल खर्च के सामने मापें।`, `ਇਸਨੂੰ ਕੁੱਲ ਖ਼ਰਚ ਦੇ ਮੁਕਾਬਲੇ ਮਾਪੋ।`),
-      T(l, `Express it as a percentage of the combined cost.`, `इसे संयुक्त क्रय मूल्य के प्रतिशत के रूप में लिखें।`, `ਇਸਨੂੰ ਸਾਂਝੀ ਲਾਗਤ ਦੇ ਪ੍ਰਤੀਸ਼ਤ ਵਜੋਂ ਲਿਖੋ।`),
-      T(l, `Divide by the overall cost and multiply by 100.`, `कुल क्रय मूल्य से भाग देकर 100 से गुणा करें।`, `ਕੁੱਲ ਲਾਗਤ ਨਾਲ ਭਾਗ ਕਰਕੇ 100 ਨਾਲ ਗੁਣਾ ਕਰੋ।`),
-    ][vi],
+      T(l, `We spent ${rs(totalCost)} and received ${rs(totalSell)}. Compare the ${word} of ${rs(Math.abs(diff))} with the full amount spent.`, `कुल खर्च ${rs(totalCost)} था और ${rs(totalSell)} मिले। इसलिए ${rs(Math.abs(diff))} के ${word} की तुलना पूरे खर्च से करें।`, `ਕੁੱਲ ਖ਼ਰਚ ${rs(totalCost)} ਸੀ ਅਤੇ ${rs(totalSell)} ਮਿਲੇ। ਇਸ ਲਈ ${rs(Math.abs(diff))} ਦੇ ${word} ਦੀ ਤੁਲਨਾ ਪੂਰੇ ਖ਼ਰਚ ਨਾਲ ਕਰੋ।`),
+      T(l, `The ${word} is ${rs(Math.abs(diff))} on an investment of ${rs(totalCost)}. Divide by that investment and multiply by 100.`, `इसे कुल खर्च के सामने मापें।`, `ਇਸਨੂੰ ਕੁੱਲ ਖ਼ਰਚ ਦੇ ਮੁਕਾਬਲੇ ਮਾਪੋ।`),
+      T(l, `Since the ${word} covers the entire purchase, use the combined cost of ${rs(totalCost)} as the denominator.`, `इसे संयुक्त क्रय मूल्य के प्रतिशत के रूप में लिखें।`, `ਇਸਨੂੰ ਸਾਂਝੀ ਲਾਗਤ ਦੇ ਪ੍ਰਤੀਸ਼ਤ ਵਜੋਂ ਲਿਖੋ।`),
+      T(l, `What share of the original ${rs(totalCost)} does the ${word} of ${rs(Math.abs(diff))} represent?`, `कुल क्रय मूल्य से भाग देकर 100 से गुणा करें।`, `ਕੁੱਲ ਲਾਗਤ ਨਾਲ ਭਾਗ ਕਰਕੇ 100 ਨਾਲ ਗੁਣਾ ਕਰੋ।`),
+    ][style],
     math(`\\frac{${m(Math.abs(diff))}}{${m(totalCost)}}\\times100=${m(rate)}\\%`),
     [
-      T(l, `So the overall ${word} is ${pc(rate)}.`, `अतः कुल ${word} ${pc(rate)} है।`, `ਇਸ ਲਈ ਕੁੱਲ ${word} ${pc(rate)} ਹੈ।`),
+      T(l, group >= 110 ? `After expenses, the ${word} is ${pc(rate)} of the outlay.` : `So the overall ${word} is ${pc(rate)}.`, `अतः कुल ${word} ${pc(rate)} है।`, `ਇਸ ਲਈ ਕੁੱਲ ${word} ${pc(rate)} ਹੈ।`),
       T(l, `Overall, the ${word} comes to ${pc(rate)}.`, `कुल मिलाकर ${word} ${pc(rate)} होता है।`, `ਕੁੱਲ ਮਿਲਾ ਕੇ ${word} ${pc(rate)} ਹੁੰਦਾ ਹੈ।`),
       T(l, `The whole deal ends with a ${word} of ${pc(rate)}.`, `पूरे सौदे में ${pc(rate)} ${word} रहता है।`, `ਪੂਰੇ ਸੌਦੇ ਵਿੱਚ ${pc(rate)} ${word} ਰਹਿੰਦਾ ਹੈ।`),
       T(l, `That makes the combined ${word} ${pc(rate)}.`, `इस प्रकार संयुक्त ${word} ${pc(rate)} है।`, `ਇਸ ਤਰ੍ਹਾਂ ਸਾਂਝਾ ${word} ${pc(rate)} ਹੈ।`),
-    ][vi],
+    ][style],
   );
   return out;
 }
@@ -138,7 +140,7 @@ const equalSpTwo: Composer = (i) => {
   const { language: l, variables: v } = i;
   const s = num(v.commonSellingPrice), r1 = signed(v.firstDirection, v.firstRatePercent), r2 = signed(v.secondDirection, v.secondRatePercent);
   const c1 = (s * 100) / (100 + r1), c2 = (s * 100) / (100 + r2);
-  const tail = totalsToResult(l, c1 + c2, 2 * s, i.answer);
+  const tail = totalsToResult(l, c1 + c2, 2 * s, i.answer, i.qlId);
   if (!tail) return null;
   return fin([
     T(l, `Both articles sell for ${rs(s)}. The cost of each follows from its own rate.`, `दोनों वस्तुएँ ${rs(s)} में बिकती हैं। हर एक का क्रय मूल्य उसकी अपनी दर से निकलता है।`, `ਦੋਵੇਂ ਵਸਤਾਂ ${rs(s)} ਵਿੱਚ ਵਿਕਦੀਆਂ ਹਨ। ਹਰ ਇੱਕ ਦੀ ਲਾਗਤ ਉਸਦੀ ਆਪਣੀ ਦਰ ਤੋਂ ਨਿਕਲਦੀ ਹੈ।`),
@@ -150,7 +152,7 @@ const equalCpTwo: Composer = (i) => {
   const { language: l, variables: v } = i;
   const c = num(v.commonCostPrice), r1 = signed(v.firstDirection, v.firstRatePercent), r2 = signed(v.secondDirection, v.secondRatePercent);
   const s1 = (c * (100 + r1)) / 100, s2 = (c * (100 + r2)) / 100;
-  const tail = totalsToResult(l, 2 * c, s1 + s2, i.answer);
+  const tail = totalsToResult(l, 2 * c, s1 + s2, i.answer, i.qlId);
   if (!tail) return null;
   return fin([
     T(l, `Both articles cost ${rs(c)}. Find each selling price from its own rate.`, `दोनों वस्तुओं का क्रय मूल्य ${rs(c)} है। हर एक का विक्रय मूल्य उसकी अपनी दर से निकालें।`, `ਦੋਵੇਂ ਵਸਤਾਂ ਦੀ ਲਾਗਤ ${rs(c)} ਹੈ। ਹਰ ਇੱਕ ਦਾ ਵਿਕਰੀ ਮੁੱਲ ਉਸਦੀ ਆਪਣੀ ਦਰ ਨਾਲ ਕੱਢੋ।`),
@@ -169,7 +171,7 @@ const partialInventory: Composer = (i) => {
   }
   const uq = num(v.unsoldQuantity), ur = num(v.unsoldRecoveryPerUnit);
   sell += uq * ur;
-  const tail = totalsToResult(l, q * c, sell, i.answer);
+  const tail = totalsToResult(l, q * c, sell, i.answer, i.qlId);
   if (!tail) return null;
   return fin([
     SECOND.has(i.qlId)
@@ -184,7 +186,7 @@ const partialInventory: Composer = (i) => {
 const freeUnits: Composer = (i) => {
   const { language: l, variables: v } = i;
   const p = num(v.paidQuantity), f = num(v.freeQuantity), c = num(v.unitCostPrice), s = num(v.unitSellingPrice);
-  const tail = totalsToResult(l, p * c, (p + f) * s, i.answer);
+  const tail = totalsToResult(l, p * c, (p + f) * s, i.answer, i.qlId);
   if (!tail) return null;
   return fin([
     T(l, `Only the ${m(p)} paid units cost money; all ${m(p + f)} units are sold.`, `केवल ${m(p)} खरीदी इकाइयों पर पैसा लगा; सभी ${m(p + f)} इकाइयाँ बिकीं।`, `ਸਿਰਫ਼ ${m(p)} ਖਰੀਦੀਆਂ ਇਕਾਈਆਂ 'ਤੇ ਪੈਸਾ ਲੱਗਿਆ; ਸਾਰੀਆਂ ${m(p + f)} ਇਕਾਈਆਂ ਵਿਕੀਆਂ।`),
@@ -412,7 +414,7 @@ const recoveryFraction: Composer = (i) => {
   const c = num(v.totalCostPrice), [a, b] = String(v.recoveredFraction).split("/").map(Number);
   if (!(a > 0 && b > 0)) return null;
   const rec = (c * a) / b;
-  const tail = totalsToResult(l, c, rec, i.answer);
+  const tail = totalsToResult(l, c, rec, i.answer, i.qlId);
   if (!tail) return null;
   return fin([
     T(l, `The amount recovered is ${a}/${b} of the cost.`, `वसूली गई राशि क्रय मूल्य का ${a}/${b} है।`, `ਵਸੂਲੀ ਗਈ ਰਕਮ ਲਾਗਤ ਦਾ ${a}/${b} ਹੈ।`),
