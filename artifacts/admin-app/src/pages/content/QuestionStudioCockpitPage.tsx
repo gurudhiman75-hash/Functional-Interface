@@ -19,6 +19,7 @@ import {
   Search,
   ShieldCheck,
   Sparkles,
+  Trash2,
   X,
   XCircle,
 } from 'lucide-react';
@@ -60,6 +61,8 @@ import {
   getQuestionStudioRunProgress,
   getQuestionStudioReviewPage,
   updateGenerationItems,
+  deleteGenerationItems,
+  deleteGenerationRun,
   acceptQuestionStudioNativeBatch,
   getQuestionStudioStagingOperations,
   type QuestionStudioStagingOperations,
@@ -245,7 +248,7 @@ export function QuestionStudioCockpitPage() {
     capabilities,
     loading,
     generating,
-    updating,
+    updating: updatingStatus,
     revisingItemId,
     error,
     refresh,
@@ -254,6 +257,8 @@ export function QuestionStudioCockpitPage() {
     reviseItem,
   } = useQuestionStudio();
 
+  const [deleting, setDeleting] = useState(false);
+  const updating = updatingStatus || deleting;
   const [batchApprovalLanguages, setBatchApprovalLanguages] = useState<'en' | 'all'>('en');
   const [batchRunIds, setBatchRunIds] = useState<string[]>([]);
   const [batchSelection, setBatchSelection] = useState<QuestionStudioItem[]>([]);
@@ -1154,6 +1159,44 @@ export function QuestionStudioCockpitPage() {
     }
   };
 
+  async function deleteFromQueue(run: QuestionStudioRun, target: QuestionStudioItem | 'batch') {
+    if (!canReview || updating || batchReviewBusy || loadingReviewPage || revisingItemId) return;
+    if (!canDeleteFromRun(run, target)) return;
+    const message = target === 'batch'
+      ? `Permanently delete batch ${run.publicCode} and all its questions, including those outside this view?`
+      : `Permanently delete question ${target.itemNumber} from batch ${run.publicCode}?`;
+    if (!window.confirm(`${message} This cannot be undone.`)) return;
+
+    setDeleting(true);
+    try {
+      if (target === 'batch') {
+        const result = await deleteGenerationRun(run.id);
+        showToast.success('Batch deleted', `${result.publicCode} · ${result.deletedItemCount} question(s) removed.`);
+      } else {
+        await deleteGenerationItems([target.id]);
+        showToast.success('Question deleted', `Question ${target.itemNumber} removed from ${run.publicCode}.`);
+      }
+      // Batch approval selections can include questions on other pages.
+      const keep = (item: QuestionStudioItem) => target === 'batch'
+        ? item.generationRunId !== run.id
+        : item.id !== target.id;
+      setBatchSelection(current => current.filter(keep));
+      const removed = new Set([...run.items, ...batchSelection].filter(item => !keep(item)).map(item => item.id));
+      setBatchFailures(current => current.filter(failure => !removed.has(failure.itemId)));
+      setSelectedIds(current => new Set([...current].filter(id => !removed.has(id))));
+      if (run.items.some(item => item.id === editingItemId && !keep(item))) setEditingItemId(null);
+      if (target === 'batch' && batchRunIds.includes(run.id)) {
+        setBatchRunIds(current => current.filter(id => id !== run.id));
+      } else {
+        await refreshReviewPage();
+      }
+    } catch (caught) {
+      showToast.error('Delete failed', caught instanceof Error ? caught.message : 'Unable to delete from the review queue.');
+    } finally {
+      setDeleting(false);
+    }
+  }
+
   function canSelectForBatchHandoff(item: QuestionStudioItem) {
     if (firstText(item.payload, ['language', 'languageCode'], 'en') !== 'en') return false;
     if (batchApprovalLanguages === 'all' && item.status === 'approved' && item.acceptedQuestionId) return true;
@@ -1161,7 +1204,7 @@ export function QuestionStudioCockpitPage() {
   }
 
   async function selectEligibleBatch() {
-    if (!batchRunFilter || batchReviewBusy) return;
+    if (!batchRunFilter || batchReviewBusy || deleting) return;
     setBatchReviewBusy(true);
     try {
       const first = await getQuestionStudioReviewPage({ runIds: batchRunFilter, pageSize: 50 });
@@ -1772,10 +1815,10 @@ export function QuestionStudioCockpitPage() {
           </div>}
         </CardHeader>
         <CardContent className="flex flex-wrap items-center gap-2">
-          <Button variant="outline" disabled={batchReviewBusy || !canReview} onClick={() => void selectEligibleBatch()}>
+          <Button variant="outline" disabled={batchReviewBusy || deleting || !canReview} onClick={() => void selectEligibleBatch()}>
             Select eligible across batch
           </Button>
-          <Button variant="outline" disabled={batchReviewBusy || !canReview || !selectedIds.size}
+          <Button variant="outline" disabled={batchReviewBusy || deleting || !canReview || !selectedIds.size}
             onClick={() => setBatchSelection(allItems.map(({ item }) => item).filter(item => selectedIds.has(item.id) && canSelectForBatchHandoff(item)))}>
             Use checked questions
           </Button>
@@ -1873,7 +1916,7 @@ export function QuestionStudioCockpitPage() {
             className="max-h-72 overflow-auto border-b xl:max-h-[32rem] xl:border-b-0 xl:border-r">
             {focusEntries.map(({ item }, index) => <li key={item.id} className="flex items-center gap-2 border-b px-3 py-2">
               <Checkbox aria-label={`Select question ${index + 1}`} checked={batchSelection.some(selected => selected.id === item.id)}
-                disabled={batchReviewBusy || !canReview || !canSelectForBatchHandoff(item)}
+                disabled={batchReviewBusy || deleting || !canReview || !canSelectForBatchHandoff(item)}
                 onCheckedChange={checked => setBatchSelection(current => checked === true
                   ? [...current.filter(selected => selected.id !== item.id), item] : current.filter(selected => selected.id !== item.id))} />
               <button type="button" aria-current={index === safeFocusedIndex ? 'true' : undefined}
@@ -1883,7 +1926,8 @@ export function QuestionStudioCockpitPage() {
               </button>
             </li>)}
           </ul>}
-          {loadingReviewPage && reviewRuns.length === 0 ? <div className="flex items-center justify-center gap-2 p-12 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin" /> Loading review queue…</div> : filteredRuns.length === 0 ? <div className="p-12 text-center"><Database className="mx-auto h-7 w-7 text-muted-foreground" /><p className="mt-3 text-sm font-semibold">No generated items match this view</p><p className="mt-1 text-xs text-muted-foreground">Create a run or clear the filters.</p></div> : <div className="divide-y">{reviewDisplayRuns.map(({ run, items }) => <RunSection key={run.id} compact={compactView && !focusedReview} run={run} items={items} nativeLanguagesByPackage={reviewNativeLanguagesByPackage} expanded={focusedReview || expandedRuns.has(run.id)} selectedIds={selectedIds} qualityByItem={qualityByItem} duplicates={duplicates} expandedItems={focusedReview ? new Set(items.map(item=>item.id)) : expandedItems} editingItemId={editingItemId} revisingItemId={revisingItemId} canReview={canReview && !updating && !loadingReviewPage && !revisingItemId} onToggle={() => focusedReview ? setFocusedReview(false) : setExpandedRuns((current) => { const next = new Set(current); next.has(run.id) ? next.delete(run.id) : next.add(run.id); return next; })} onToggleItem={(id) => focusedReview ? setFocusedReview(false) : setExpandedItems((current) => { const next = new Set(current); next.has(id) ? next.delete(id) : next.add(id); return next; })} onSelect={(id, checked) => setSelectedIds((current) => { const next = new Set(current); checked ? next.add(id) : next.delete(id); return next; })} onSelectRun={(checked) => setSelectedIds((current) => { const next = new Set(current); items.forEach((item) => checked ? next.add(item.id) : next.delete(item.id)); return next; })} onEdit={setEditingItemId} onDecision={(status, id) => void applyStatus(status, [id])} onRevise={async (input) => { try { const result = await reviseItem(input); applyRevision(result.item); setEditingItemId(null); showToast.success('Revision saved', 'Question updated in place. The rest of your review list stays open.'); } catch (caught) { showToast.error('Revision failed', caught instanceof Error ? caught.message : 'Unable to save revision.'); } }} />)}</div>}
+          {loadingReviewPage && reviewRuns.length === 0 ? <div className="flex items-center justify-center gap-2 p-12 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin" /> Loading review queue…</div> : filteredRuns.length === 0 ? <div className="p-12 text-center"><Database className="mx-auto h-7 w-7 text-muted-foreground" /><p className="mt-3 text-sm font-semibold">No generated items match this view</p><p className="mt-1 text-xs text-muted-foreground">Create a run or clear the filters.</p></div> : <div className="divide-y">{reviewDisplayRuns.map(({ run, items }) => <RunSection key={run.id} compact={compactView && !focusedReview} run={run} items={items} nativeLanguagesByPackage={reviewNativeLanguagesByPackage} expanded={focusedReview || expandedRuns.has(run.id)} selectedIds={selectedIds} qualityByItem={qualityByItem} duplicates={duplicates} expandedItems={focusedReview ? new Set(items.map(item=>item.id)) : expandedItems} editingItemId={editingItemId} revisingItemId={revisingItemId} canReview={canReview && !updating && !loadingReviewPage && !revisingItemId && !batchReviewBusy}
+            onDelete={target => void deleteFromQueue(run, target)} onToggle={() => focusedReview ? setFocusedReview(false) : setExpandedRuns((current) => { const next = new Set(current); next.has(run.id) ? next.delete(run.id) : next.add(run.id); return next; })} onToggleItem={(id) => focusedReview ? setFocusedReview(false) : setExpandedItems((current) => { const next = new Set(current); next.has(id) ? next.delete(id) : next.add(id); return next; })} onSelect={(id, checked) => setSelectedIds((current) => { const next = new Set(current); checked ? next.add(id) : next.delete(id); return next; })} onSelectRun={(checked) => setSelectedIds((current) => { const next = new Set(current); items.forEach((item) => checked ? next.add(item.id) : next.delete(item.id)); return next; })} onEdit={setEditingItemId} onDecision={(status, id) => void applyStatus(status, [id])} onRevise={async (input) => { try { const result = await reviseItem(input); applyRevision(result.item); setEditingItemId(null); showToast.success('Revision saved', 'Question updated in place. The rest of your review list stays open.'); } catch (caught) { showToast.error('Revision failed', caught instanceof Error ? caught.message : 'Unable to save revision.'); } }} />)}</div>}
           </div>
         </CardContent>
         <div className="flex flex-col gap-3 border-t px-4 py-3 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
@@ -1944,15 +1988,34 @@ export function QuestionStudioCockpitPage() {
   );
 }
 
-function RunSection({ compact, run, items, nativeLanguagesByPackage, expanded, selectedIds, qualityByItem, duplicates, expandedItems, editingItemId, revisingItemId, canReview, onToggle, onToggleItem, onSelect, onSelectRun, onEdit, onDecision, onRevise }: { compact?: boolean; run: QuestionStudioRun; items: QuestionStudioItem[]; nativeLanguagesByPackage: ReadonlyMap<string, string[]>; expanded: boolean; selectedIds: Set<string>; qualityByItem: Map<string, ItemQualityReport>; duplicates: Map<string, DuplicateMatch>; expandedItems: Set<string>; editingItemId: string | null; revisingItemId: string | null; canReview: boolean; onToggle: () => void; onToggleItem: (id: string) => void; onSelect: (id: string, checked: boolean) => void; onSelectRun: (checked: boolean) => void; onEdit: (id: string | null) => void; onDecision: (status: GenerationItemStatus, id: string) => void; onRevise: (input: { itemId: string; expectedVersionNumber: number; stem: string; explanation: string; options: string[]; correctIndex: number; changeReason: string }) => Promise<void> }) {
+function canDeleteFromRun(run: QuestionStudioRun, target: QuestionStudioItem | 'batch') {
+  if (['queued', 'running', 'paused', 'validation'].includes(run.status)) return false;
+  return target === 'batch'
+    ? !run.items.some(item => item.acceptedQuestionId)
+    : target.generationRunId === run.id && !target.acceptedQuestionId;
+}
+
+function RunSection({ onDelete, compact, run, items, nativeLanguagesByPackage, expanded, selectedIds, qualityByItem, duplicates, expandedItems, editingItemId, revisingItemId, canReview, onToggle, onToggleItem, onSelect, onSelectRun, onEdit, onDecision, onRevise }: { onDelete: (target: QuestionStudioItem | 'batch') => void; compact?: boolean; run: QuestionStudioRun; items: QuestionStudioItem[]; nativeLanguagesByPackage: ReadonlyMap<string, string[]>; expanded: boolean; selectedIds: Set<string>; qualityByItem: Map<string, ItemQualityReport>; duplicates: Map<string, DuplicateMatch>; expandedItems: Set<string>; editingItemId: string | null; revisingItemId: string | null; canReview: boolean; onToggle: () => void; onToggleItem: (id: string) => void; onSelect: (id: string, checked: boolean) => void; onSelectRun: (checked: boolean) => void; onEdit: (id: string | null) => void; onDecision: (status: GenerationItemStatus, id: string) => void; onRevise: (input: { itemId: string; expectedVersionNumber: number; stem: string; explanation: string; options: string[]; correctIndex: number; changeReason: string }) => Promise<void> }) {
   const runSelected = items.length > 0 && items.every((item) => selectedIds.has(item.id));
   const blocked = run.items.filter((item) => (qualityByItem.get(item.id)?.blockerCount ?? 0) > 0).length;
   const editorialState = runReviewState(run);
   const summary = run.reviewSummary;
-  return <div><div className="flex flex-col gap-3 px-4 py-4 xl:flex-row xl:items-center"><div className="flex items-center gap-3"><Checkbox checked={runSelected} onCheckedChange={(checked) => onSelectRun(checked === true)} aria-label={`Select items in ${run.publicCode}`} /><button type="button" aria-label={`${expanded ? "Collapse" : "Expand"} run ${run.publicCode}`} aria-expanded={expanded} onClick={onToggle} className="rounded-md p-1 hover:bg-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">{expanded ? <ChevronDown className="h-4 w-4" /> : <ChevronRight className="h-4 w-4" />}</button></div><div className="min-w-0 flex-1"><div className="flex flex-wrap items-center gap-2"><span className="font-mono text-xs font-bold">{run.publicCode}</span><StatusBadge tone={runStatusTone(run.status)} dot>{formatStatus(run.status)}</StatusBadge><StatusBadge tone={editorialState.tone}>{editorialState.label}</StatusBadge><Badge variant="secondary" className="text-[10px]">{items.length} item(s) in view · {summary.total} total</Badge>{blocked > 0 && <Badge variant="outline" className="border-destructive/30 text-destructive">{blocked} blocked in view</Badge>}</div><p className="mt-1 text-xs text-muted-foreground">{LANGUAGE_LABELS[runSnapshotText(run, 'language')] ?? runSnapshotText(run, 'language')} · {runSnapshotText(run, 'subject')} · {runSnapshotText(run, 'exam')} · {runSnapshotText(run, 'difficulty')} · {runSnapshotText(run, 'packageId', runSnapshotText(run, 'patternId'))}</p><p className="mt-1 text-[10px] text-muted-foreground">{new Date(run.createdAt).toLocaleString()} · {run.model ?? run.provider ?? 'generator'}</p></div><div className="grid grid-cols-4 gap-2 text-center text-[10px] xl:w-72"><RunCount label="Review" value={summary.unreviewed} /><RunCount label="Fix" value={summary.needsFix} /><RunCount label="Approved" value={summary.approved} /><RunCount label="Rejected" value={summary.rejected} /></div></div>{expanded && <div className="border-t bg-muted/10">{items.map((item) => { const Row = compact ? CompactRow : ReviewItem; return <Row key={item.id} item={item} supportedLanguages={nativeLanguagesByPackage.get(firstText(item.payload, ['packageId'], '')) ?? []} quality={qualityByItem.get(item.id) ?? analyzeItemQuality(item.payload)} duplicate={duplicates.get(item.id)} selected={selectedIds.has(item.id)} expanded={expandedItems.has(item.id)} editing={editingItemId === item.id} revising={revisingItemId === item.id} canReview={canReview} onSelected={(checked) => onSelect(item.id, checked)} onExpanded={() => onToggleItem(item.id)} onEdit={() => onEdit(editingItemId === item.id ? null : item.id)} onDecision={(status) => onDecision(status, item.id)} onRevise={onRevise} />; })}</div>}</div>;
+  const deleteButton = (target: QuestionStudioItem | 'batch') => {
+    const allowed = canDeleteFromRun(run, target);
+    return (
+      <Button type="button" size="sm" variant="outline" className="text-destructive"
+        disabled={!canReview || !allowed}
+        title={allowed ? undefined : 'Active batches and questions in the Question Bank are protected.'}
+        onClick={() => onDelete(target)}>
+        <Trash2 className="mr-1.5 h-3.5 w-3.5" />
+        {target === 'batch' ? 'Delete whole batch' : 'Delete question'}
+      </Button>
+    );
+  };
+  return <div><div className="flex flex-col gap-3 px-4 py-4 xl:flex-row xl:items-center"><div className="flex items-center gap-3"><Checkbox checked={runSelected} onCheckedChange={(checked) => onSelectRun(checked === true)} aria-label={`Select items in ${run.publicCode}`} /><button type="button" aria-label={`${expanded ? "Collapse" : "Expand"} run ${run.publicCode}`} aria-expanded={expanded} onClick={onToggle} className="rounded-md p-1 hover:bg-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">{expanded ? <ChevronDown className="h-4 w-4" /> : <ChevronRight className="h-4 w-4" />}</button></div><div className="min-w-0 flex-1"><div className="flex flex-wrap items-center gap-2"><span className="font-mono text-xs font-bold">{run.publicCode}</span><StatusBadge tone={runStatusTone(run.status)} dot>{formatStatus(run.status)}</StatusBadge><StatusBadge tone={editorialState.tone}>{editorialState.label}</StatusBadge><Badge variant="secondary" className="text-[10px]">{items.length} item(s) in view · {summary.total} total</Badge>{blocked > 0 && <Badge variant="outline" className="border-destructive/30 text-destructive">{blocked} blocked in view</Badge>}</div><p className="mt-1 text-xs text-muted-foreground">{LANGUAGE_LABELS[runSnapshotText(run, 'language')] ?? runSnapshotText(run, 'language')} · {runSnapshotText(run, 'subject')} · {runSnapshotText(run, 'exam')} · {runSnapshotText(run, 'difficulty')} · {runSnapshotText(run, 'packageId', runSnapshotText(run, 'patternId'))}</p><p className="mt-1 text-[10px] text-muted-foreground">{new Date(run.createdAt).toLocaleString()} · {run.model ?? run.provider ?? 'generator'}</p></div><div className="grid grid-cols-4 gap-2 text-center text-[10px] xl:w-72"><RunCount label="Review" value={summary.unreviewed} /><RunCount label="Fix" value={summary.needsFix} /><RunCount label="Approved" value={summary.approved} /><RunCount label="Rejected" value={summary.rejected} /></div>{deleteButton('batch')}</div>{expanded && <div className="border-t bg-muted/10">{items.map((item) => { const Row = compact ? CompactRow : ReviewItem; return <Row deleteButton={deleteButton(item)} key={item.id} item={item} supportedLanguages={nativeLanguagesByPackage.get(firstText(item.payload, ['packageId'], '')) ?? []} quality={qualityByItem.get(item.id) ?? analyzeItemQuality(item.payload)} duplicate={duplicates.get(item.id)} selected={selectedIds.has(item.id)} expanded={expandedItems.has(item.id)} editing={editingItemId === item.id} revising={revisingItemId === item.id} canReview={canReview} onSelected={(checked) => onSelect(item.id, checked)} onExpanded={() => onToggleItem(item.id)} onEdit={() => onEdit(editingItemId === item.id ? null : item.id)} onDecision={(status) => onDecision(status, item.id)} onRevise={onRevise} />; })}</div>}</div>;
 }
 
-function ReviewItem({ item, supportedLanguages, quality, duplicate, selected, expanded, editing, revising, canReview, onSelected, onExpanded, onEdit, onDecision, onRevise }: { item: QuestionStudioItem; supportedLanguages: readonly string[]; quality: ItemQualityReport; duplicate?: DuplicateMatch; selected: boolean; expanded: boolean; editing: boolean; revising: boolean; canReview: boolean; onSelected: (checked: boolean) => void; onExpanded: () => void; onEdit: () => void; onDecision: (status: GenerationItemStatus) => void; onRevise: (input: { itemId: string; expectedVersionNumber: number; stem: string; explanation: string; options: string[]; correctIndex: number; changeReason: string }) => Promise<void> }) {
+function ReviewItem({ deleteButton, item, supportedLanguages, quality, duplicate, selected, expanded, editing, revising, canReview, onSelected, onExpanded, onEdit, onDecision, onRevise }: { deleteButton: ReactNode; item: QuestionStudioItem; supportedLanguages: readonly string[]; quality: ItemQualityReport; duplicate?: DuplicateMatch; selected: boolean; expanded: boolean; editing: boolean; revising: boolean; canReview: boolean; onSelected: (checked: boolean) => void; onExpanded: () => void; onEdit: () => void; onDecision: (status: GenerationItemStatus) => void; onRevise: (input: { itemId: string; expectedVersionNumber: number; stem: string; explanation: string; options: string[]; correctIndex: number; changeReason: string }) => Promise<void> }) {
   const stem = itemStem(item.payload) || 'Generated stem unavailable';
   const cpId = firstText(item.payload, ['selectedCpId', 'canonicalProblemId', 'cpId'], '');
   return <div className="border-b px-4 py-4 last:border-b-0"><div className="flex items-start gap-3"><Checkbox checked={selected} onCheckedChange={(checked) => onSelected(checked === true)} aria-label={`Select generated item ${item.itemNumber}`} /><button type="button" aria-label={`${expanded ? "Collapse" : "Expand"} item ${item.itemNumber}`} aria-expanded={expanded} onClick={onExpanded} className="mt-0.5 rounded-md p-1 hover:bg-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">{expanded ? <ChevronDown className="h-4 w-4" /> : <ChevronRight className="h-4 w-4" />}</button><div className="min-w-0 flex-1"><div className="flex flex-wrap items-center gap-2"><span className="font-mono text-[10px] text-muted-foreground">Item {item.itemNumber} · v{item.currentVersionNumber}</span>{cpId && <Badge variant="secondary" className="font-mono text-[10px]">{cpId}</Badge>}{hasRegisteredNativeLocales(item, supportedLanguages) ? <NativeLanguageStatus item={item} supportedLanguages={supportedLanguages} /> : firstText(item.payload, ['language'], '') ? <Badge variant="outline" className="text-[10px]">{LANGUAGE_LABELS[firstText(item.payload, ['language'], '')] ?? firstText(item.payload, ['language'], '')}</Badge> : null}<StatusBadge tone={itemStatusTone(item.status)}>{formatStatus(item.status)}</StatusBadge><Badge variant="outline" className={cn('text-[10px]', qualityTone(quality))}>{quality.readyForApproval ? quality.warningCount ? `${quality.score} · warnings` : `${quality.score} · ready` : `${quality.score} · blocked`}</Badge>{duplicate && <Badge variant="outline" className="border-warning/30 text-warning">{duplicate.exact ? 'Exact duplicate' : `${Math.round(duplicate.similarity * 100)}% similar`}</Badge>}{item.acceptedQuestionId && <Badge className="bg-success/10 text-success hover:bg-success/10">In Question Bank</Badge>}</div><p className="mt-2 text-sm leading-relaxed">{stem}</p>{item.retryReason && <p className="mt-2 text-xs text-warning">Review reason: {item.retryReason}</p>}<div className="mt-3 flex flex-wrap gap-2">{item.acceptedQuestionId ? <><Button asChild size="sm" variant="outline"><Link to={`/content/questions/${item.acceptedQuestionId}`}><ExternalLink className="mr-1.5 h-3.5 w-3.5" /> Open canonical question</Link></Button>
@@ -1966,7 +2029,7 @@ function ReviewItem({ item, supportedLanguages, quality, duplicate, selected, ex
                     </Link>
                   </Button>
                 ))}
-            </> : <><Button size="sm" variant="outline" onClick={onEdit} disabled={!canReview}><PencilLine className="mr-1.5 h-3.5 w-3.5" /> {editing ? 'Close editor' : 'Revise'}</Button><Button size="sm" onClick={() => onDecision('approved')} disabled={!canReview || quality.blockerCount > 0 || item.status === 'approved'}><CheckCircle2 className="mr-1.5 h-3.5 w-3.5" /> Approve</Button><Button size="sm" variant="outline" onClick={() => onDecision('needs_fix')} disabled={!canReview || item.status === 'needs_fix'}><AlertTriangle className="mr-1.5 h-3.5 w-3.5" /> Needs fix</Button><Button size="sm" variant="ghost" onClick={() => onDecision('rejected')} disabled={!canReview || item.status === 'rejected'} className="text-destructive"><XCircle className="mr-1.5 h-3.5 w-3.5" /> Reject</Button></>}</div></div></div><div className="ml-8 mt-2 lg:ml-16"><button type="button" onClick={onExpanded}
+            </> : <><Button size="sm" variant="outline" onClick={onEdit} disabled={!canReview}><PencilLine className="mr-1.5 h-3.5 w-3.5" /> {editing ? 'Close editor' : 'Revise'}</Button><Button size="sm" onClick={() => onDecision('approved')} disabled={!canReview || quality.blockerCount > 0 || item.status === 'approved'}><CheckCircle2 className="mr-1.5 h-3.5 w-3.5" /> Approve</Button><Button size="sm" variant="outline" onClick={() => onDecision('needs_fix')} disabled={!canReview || item.status === 'needs_fix'}><AlertTriangle className="mr-1.5 h-3.5 w-3.5" /> Needs fix</Button><Button size="sm" variant="ghost" onClick={() => onDecision('rejected')} disabled={!canReview || item.status === 'rejected'} className="text-destructive"><XCircle className="mr-1.5 h-3.5 w-3.5" /> Reject</Button>{deleteButton}</>}</div></div></div><div className="ml-8 mt-2 lg:ml-16"><button type="button" onClick={onExpanded}
     onMouseEnter={() => { if(NATIVE_GROUPED_REVIEW_ENABLED && hasVerifiedNativeLocaleEngine(item,supportedLanguages)) prefetchNativePreview(item.id,item.currentVersionNumber); }}
     onFocus={() => { if(NATIVE_GROUPED_REVIEW_ENABLED && hasVerifiedNativeLocaleEngine(item,supportedLanguages)) prefetchNativePreview(item.id,item.currentVersionNumber); }}
     aria-expanded={expanded} className="rounded-md px-2 py-1.5 text-xs font-semibold text-primary hover:bg-muted/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">{expanded ? "Hide options & explanation" : "View options & explanation"}</button></div>{expanded && <section aria-label={`Options, correct answer, explanation and quality for item ${item.itemNumber}`} className="mt-3"><ItemInspection item={item} quality={quality} duplicate={duplicate} />{NATIVE_GROUPED_REVIEW_ENABLED && <NativeLocaleReview item={item} supportedLanguages={supportedLanguages} />}</section>}{editing && !item.acceptedQuestionId && <RevisionEditor item={item} saving={revising} onCancel={onEdit} onSave={onRevise} />}</div>;
@@ -1994,6 +2057,7 @@ function CompactRow(props: Parameters<typeof ReviewItem>[0]) {
       <Button type="button" size="sm" variant="outline" aria-expanded={expanded} aria-label={`${expanded ? 'Collapse' : 'Expand'} item ${item.itemNumber}`}
         onMouseEnter={() => { if (NATIVE_GROUPED_REVIEW_ENABLED && hasVerifiedNativeLocaleEngine(item, supportedLanguages)) prefetchNativePreview(item.id, item.currentVersionNumber); }}
         onClick={onExpanded} className="min-h-9">{expanded ? 'Collapse' : 'Expand'}</Button>
+      {!item.acceptedQuestionId && props.deleteButton}
     </div>
     {expanded && <section aria-label={`Details for item ${item.itemNumber}`} className="border-t bg-background px-3 pb-4">
       <ItemInspection item={item} quality={quality} duplicate={duplicate} />
