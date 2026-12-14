@@ -812,6 +812,10 @@
           {
             "type": "paragraph",
             "content": "शेष {unknownQuantity} इकाइयों की लागत ₹{unknownUnitCostPrice} प्रति इकाई है और वे x% {unknownDirection} पर बिकती हैं।"
+          },
+          {
+            "type": "equation",
+            "latex": "C_2={unknownQuantity}\\times {unknownUnitCostPrice}"
           }
         ],
         "prompt": "यदि पूरे माल पर कुल {targetRatePercent}% {targetDirection} हो, तो x का मान ज्ञात कीजिए।"

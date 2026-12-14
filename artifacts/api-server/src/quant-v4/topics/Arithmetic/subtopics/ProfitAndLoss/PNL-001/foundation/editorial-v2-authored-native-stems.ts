@@ -360,6 +360,10 @@ export const AUTHORED_NATIVE_STEMS = {
         {
           "type": "paragraph",
           "content": "वाटर पंप के {firstRatePercent}% लाभ और {secondRatePercent}% हानि पर विक्रय मूल्यों में ₹{sellingPriceDifference} का अंतर है।"
+        },
+        {
+          "type": "equation",
+          "latex": "S_1=C\\left(1+\\frac{{firstRatePercent}}{100}\\right),\\qquad S_2=C\\left(1-\\frac{{secondRatePercent}}{100}\\right)"
         }
       ],
       "prompt": "क्रय मूल्य ज्ञात कीजिए।"
@@ -667,6 +671,11 @@ export const AUTHORED_NATIVE_STEMS = {
     "PNL-QL-066": {
       "contextFamily": "travel offer – travel suitcase (3)",
       "blocks": [
+        {
+          "type": "caselet",
+          "title": "सूटकेस की बिक्री",
+          "paragraphSource": "caseletData"
+        },
         {
           "type": "paragraph",
           "content": "एक खुदरा विक्रेता एक ट्रैवल सूटकेस ₹{costPrice} में खरीदता है। वह अंकित मूल्य लागत से {markupPercent}% अधिक रखता है और विज्ञापित {discountPercent}% छूट अंकित मूल्य पर देता है।"
@@ -1068,6 +1077,10 @@ export const AUTHORED_NATIVE_STEMS = {
         {
           "type": "paragraph",
           "content": "शेष {unknownQuantity} इकाइयों की लागत ₹{unknownUnitCostPrice} प्रति इकाई है और वे x% {unknownDirection} पर बिकती हैं।"
+        },
+        {
+          "type": "equation",
+          "latex": "C_2={unknownQuantity}\\times {unknownUnitCostPrice}"
         }
       ],
       "prompt": "यदि पूरे माल पर कुल {targetRatePercent}% {targetDirection} हो, तो x का मान ज्ञात कीजिए।"
@@ -1687,10 +1700,7 @@ export const AUTHORED_NATIVE_STEMS = {
         {
           "type": "caselet",
           "title": "खुदरा मूल्य-निर्धारण का केसलेट",
-          "paragraphs": [
-            "खुदरा विक्रेता पहले भाव बदलता है और फिर दी जाने वाली मात्रा घटा देता है।",
-            "छूट अंकित मूल्य पर दी जाती है, जबकि वास्तविक लाभ दी गई मात्रा की लागत पर निकाला जाता है।"
-          ]
+          "paragraphSource": "caseletData"
         },
         {
           "type": "paragraph",
@@ -2097,10 +2107,7 @@ export const AUTHORED_NATIVE_STEMS = {
         {
           "type": "caselet",
           "title": "उत्पाद-मिश्रण की योजना",
-          "paragraphs": [
-            "व्यवसाय अपने उत्पाद केवल निश्चित बंडलों में बेचता है।",
-            "हर इकाई अपने विक्रय मूल्य में से परिवर्ती लागत घटाकर बची राशि साझा स्थिर लागत में योगदान देती है।"
-          ]
+          "paragraphSource": "caseletData"
         },
         {
           "type": "paragraph",
@@ -2515,6 +2522,10 @@ export const AUTHORED_NATIVE_STEMS = {
         {
           "type": "paragraph",
           "content": "ਵਾਟਰ ਪੰਪ ਦੇ {firstRatePercent}% ਮੁਨਾਫ਼ਾ ਅਤੇ {secondRatePercent}% ਘਾਟੇ 'ਤੇ ਵਿਕਰੀ ਮੁੱਲਾਂ ਵਿੱਚ ₹{sellingPriceDifference} ਦਾ ਅੰਤਰ ਹੈ।"
+        },
+        {
+          "type": "equation",
+          "latex": "S_1=C\\left(1+\\frac{{firstRatePercent}}{100}\\right),\\qquad S_2=C\\left(1-\\frac{{secondRatePercent}}{100}\\right)"
         }
       ],
       "prompt": "ਲਾਗਤ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
@@ -2822,6 +2833,11 @@ export const AUTHORED_NATIVE_STEMS = {
     "PNL-QL-066": {
       "contextFamily": "travel offer – travel suitcase (3)",
       "blocks": [
+        {
+          "type": "caselet",
+          "title": "ਸੂਟਕੇਸ ਦੀ ਵਿਕਰੀ",
+          "paragraphSource": "caseletData"
+        },
         {
           "type": "paragraph",
           "content": "ਇੱਕ ਪ੍ਰਚੂਨ ਵਿਕਰੇਤਾ ਇੱਕ ਟ੍ਰੈਵਲ ਸੂਟਕੇਸ ₹{costPrice} ਵਿੱਚ ਖਰੀਦਦਾ ਹੈ। ਉਹ ਅੰਕਿਤ ਮੁੱਲ ਲਾਗਤ ਤੋਂ {markupPercent}% ਵੱਧ ਰੱਖਦਾ ਹੈ ਅਤੇ ਇਸ਼ਤਿਹਾਰੀ {discountPercent}% ਛੂਟ ਅੰਕਿਤ ਮੁੱਲ 'ਤੇ ਦਿੰਦਾ ਹੈ।"
@@ -3223,6 +3239,10 @@ export const AUTHORED_NATIVE_STEMS = {
         {
           "type": "paragraph",
           "content": "ਬਾਕੀ {unknownQuantity} ਇਕਾਈਆਂ ਦੀ ਲਾਗਤ ₹{unknownUnitCostPrice} ਪ੍ਰਤੀ ਇਕਾਈ ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ 'ਤੇ x% {unknownDirection} ਹੁੰਦਾ ਹੈ।"
+        },
+        {
+          "type": "equation",
+          "latex": "C_2={unknownQuantity}\\times {unknownUnitCostPrice}"
         }
       ],
       "prompt": "ਜੇ ਪੂਰੇ ਮਾਲ 'ਤੇ ਕੁੱਲ ਨਤੀਜਾ {targetRatePercent}% {targetDirection} ਹੋਵੇ, ਤਾਂ x ਦਾ ਮੁੱਲ ਪਤਾ ਕਰੋ।"
@@ -3842,10 +3862,7 @@ export const AUTHORED_NATIVE_STEMS = {
         {
           "type": "caselet",
           "title": "ਪਰਚੂਨ ਮੁੱਲ-ਨਿਰਧਾਰਨ ਦਾ ਕੇਸਲੈਟ",
-          "paragraphs": [
-            "ਪਰਚੂਨ ਵਿਕਰੇਤਾ ਪਹਿਲਾਂ ਭਾਅ ਬਦਲਦਾ ਹੈ ਅਤੇ ਫਿਰ ਦਿੱਤੀ ਜਾਣ ਵਾਲੀ ਮਾਤਰਾ ਘਟਾ ਦਿੰਦਾ ਹੈ।",
-            "ਛੋਟ ਅੰਕਿਤ ਮੁੱਲ 'ਤੇ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ, ਜਦਕਿ ਅਸਲ ਮੁਨਾਫ਼ਾ ਦਿੱਤੀ ਮਾਤਰਾ ਦੀ ਲਾਗਤ 'ਤੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ।"
-          ]
+          "paragraphSource": "caseletData"
         },
         {
           "type": "paragraph",
@@ -4252,10 +4269,7 @@ export const AUTHORED_NATIVE_STEMS = {
         {
           "type": "caselet",
           "title": "ਉਤਪਾਦ-ਮਿਸ਼ਰਣ ਦੀ ਯੋਜਨਾ",
-          "paragraphs": [
-            "ਕਾਰੋਬਾਰ ਆਪਣੇ ਉਤਪਾਦ ਸਿਰਫ਼ ਨਿਸ਼ਚਿਤ ਬੰਡਲਾਂ ਵਿੱਚ ਵੇਚਦਾ ਹੈ।",
-            "ਹਰ ਇਕਾਈ ਆਪਣੇ ਵਿਕਰੀ ਮੁੱਲ ਵਿੱਚੋਂ ਬਦਲਦੀ ਲਾਗਤ ਘਟਾ ਕੇ ਬਚੀ ਰਕਮ ਸਾਂਝੀ ਸਥਿਰ ਲਾਗਤ ਵਿੱਚ ਯੋਗਦਾਨ ਵਜੋਂ ਪਾਉਂਦੀ ਹੈ।"
-          ]
+          "paragraphSource": "caseletData"
         },
         {
           "type": "paragraph",

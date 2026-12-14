@@ -12,7 +12,7 @@ const firstStem = renderStructuredStemMarkdown(cp001.entries["PNL-QL-001"].stem,
   sellingPrice: "4,600",
 });
 assert.ok(!firstStem.includes(". the "));
-assert.ok(firstStem.includes("The appliance retailer"));
+assert.ok(firstStem.includes("A shopkeeper buys a mixer grinder"));
 
 const margin = cp001.entries["PNL-QL-016"];
 const marginStem = renderStructuredStemMarkdown(margin.stem, { marginPercent: 20 });
@@ -31,7 +31,7 @@ const noChange = renderStructuredStemMarkdown(cp001.entries["PNL-QL-035"].stem, 
   costPrice: "5,000",
   sellingPrice: "5,000",
 });
-assert.ok(noChange.includes("buys a school-desk set for ₹5,000 and sells it for ₹5,000"));
+assert.ok(noChange.includes("buys an article for ₹5,000 and sells it for ₹5,000"));
 assert.ok(!noChange.includes("Additional given value"));
 
 const offerTable = cp002.entries["PNL-QL-065"];
@@ -43,21 +43,21 @@ const offerStem = renderStructuredStemMarkdown(offerTable.stem, {
     ["B", "10% discount", "Additional 15% discount"],
   ],
 });
-assert.ok(offerStem.includes("| Offer | First reduction | Second reduction |"));
+assert.ok(offerStem.includes("| Offer | First discount | Second discount |"));
 assert.ok(offerStem.includes("| B | 10% discount | Additional 15% discount |"));
 assert.ok(!offerStem.includes("{offerTable}"));
 
 const caselet = cp002.entries["PNL-QL-066"];
 const caseletStem = renderStructuredStemMarkdown(caselet.stem, {
   caseletData: [
-    "A retail chain purchases a backpack line for a seasonal campaign.",
+    "A retail chain purchases a suitcase line for a seasonal campaign.",
     "The chain uses one markup policy and one customer discount across all branches.",
   ],
   costPrice: "2,000",
   markupPercent: 40,
   discountPercent: 20,
 });
-assert.ok(caseletStem.includes("Retail pricing caselet"));
+assert.ok(caseletStem.includes("Suitcase sale"));
 assert.ok(caseletStem.includes("seasonal campaign"));
 assert.ok(caseletStem.includes("₹2,000"));
 
@@ -68,7 +68,7 @@ const inventoryStem = renderStructuredStemMarkdown(inventoryTable.stem, {
     ["B", "60 units at ₹40", "10% loss"],
   ],
 });
-assert.ok(inventoryStem.includes("| Group | Quantity and unit cost | Selling condition |"));
+assert.ok(inventoryStem.includes("| Group | Quantity and cost price | Sale details |"));
 assert.ok(inventoryStem.includes("| A | 40 units at ₹50 | 20% profit |"));
 
 const sufficiency = cp003.entries["PNL-QL-092"];

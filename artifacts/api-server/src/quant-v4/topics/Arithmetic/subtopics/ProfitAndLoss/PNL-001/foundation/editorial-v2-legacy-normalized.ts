@@ -1,3 +1,4 @@
+import { AUTHORED_ENGLISH_STEMS } from "./editorial-v2-authored-english-stems";
 import type {
   FriendlyExplanation,
   QuestionStemBlock,
@@ -271,11 +272,12 @@ function normalizeEntry(
   qlId: string,
   entry: StructuredEditorialEntry,
 ): StructuredEditorialEntry {
-  return compactEditorialEntry("en", {
+  const normalized = compactEditorialEntry("en", {
     ...entry,
     stem: normalizeStem(qlId, entry.stem),
     explanation: normalizeExplanation(entry.explanation),
   });
+  return { ...normalized, stem: AUTHORED_ENGLISH_STEMS[qlId] ?? normalized.stem };
 }
 
 function normalizeLibrary(library: EditorialLibraryFile): EditorialLibraryFile {

@@ -1,3 +1,4 @@
+import { isEntryAllowedForExamProfile, resolveProbabilityExamProfile } from "./shared/exam-profile";
 import { preferFreshStem } from "./shared/batch-stems";
 import { drawFamily } from "./shared/successive-steps";
 import { seededRandom, shuffleRandom } from "./shared/random";
@@ -139,14 +140,15 @@ function stableOrder<T extends { packageId: string; qlId: string }>(items: reado
 
 // Deal one entry per solution method before repeating a method. Keep all IDs
 // available for explicit requests and exhaust the catalog before cycling.
-const probabilityModes = new Map([...listPrb001QuestionEntries(), ...listPrb002QuestionEntries()].map(e => [e.qlId, e.solveMode]));
-function methodBatchOrder(cpId: string, difficulty: QuantV4Difficulty | undefined, seed: string) {
+const probabilityEntries = new Map([...listPrb001QuestionEntries(), ...listPrb002QuestionEntries()].map(e => [e.qlId, e] as const));
+function methodBatchOrder(cpId: string, difficulty: QuantV4Difficulty | undefined, seed: string, profile?: ReturnType<typeof resolveProbabilityExamProfile>) {
   const pool = listProbabilityNativeReviewCatalog().filter(e =>
-    e.cpId === cpId && (!difficulty || e.difficulty === difficulty));
+    e.cpId === cpId && (!difficulty || e.difficulty === difficulty)
+    && (!profile || isEntryAllowedForExamProfile(probabilityEntries.get(e.qlId)!, profile)));
   const groups = new Map<string, typeof pool>();
   const random = seededRandom(seed);
   for (const entry of shuffleRandom(random, pool)) {
-    const sourceMode = probabilityModes.get(entry.qlId)!;
+    const sourceMode = probabilityEntries.get(entry.qlId)!.solveMode;
     // With two colours, a pair containing exactly one red is a mixed pair.
     const mode = cpId === "PRB-CP-006" ? drawFamily(sourceMode) : cpId === "PRB-CP-005" && [
       "findSimultaneousDifferentTypeProbability", "findExactCompositionProbability",
@@ -424,7 +426,8 @@ function generateEnglishBatch(
   const explicitCp = String(request.canonicalProblemId ?? request.cpId ?? "").trim();
   const cpIds = explicitCp ? [resolveCpId(pkg, request)] : [...pkg.cpIds] as ProbabilityCanonicalProblemId[];
   const challenge = ["PRB-CP-008", "PRB-CP-009"].includes(explicitCp) && request.examProfile === "BANKING_MAINS" && difficulty === "Hard";
-  const order = request.questionLanguageId || !explicitCp || challenge ? [] : methodBatchOrder(explicitCp, difficulty, batchSeed);
+  const order = request.questionLanguageId || !explicitCp || challenge ? [] : methodBatchOrder(explicitCp, difficulty, batchSeed,
+    resolveProbabilityExamProfile(request.examProfile, pkg.packageId, cpIds[0]!));
   const cpOffset = seedHash(`${batchSeed}:${pkg.packageId}:cp-offset`) % cpIds.length;
   const questions: any[] = [];
   const questionPackages: any[] = [];
@@ -499,16 +502,20 @@ function generateNativeBatch(
     };
   }
 
+  const profile = request.examProfile
+    ? resolveProbabilityExamProfile(request.examProfile, pkg.packageId, resolveCpId(pkg, request))
+    : undefined;
   const eligible = listProbabilityNativeReviewCatalog().filter((entry) =>
     entry.packageId === pkg.packageId
     && entry.cpId === requestedCpId
+    && (!profile || isEntryAllowedForExamProfile(probabilityEntries.get(entry.qlId)!, profile))
     && (!requestedQlId || entry.qlId === requestedQlId)
     && (!difficulty || entry.difficulty === difficulty)
   );
   if (!eligible.length) {
     throw new Error(`No ${pkg.packageId} native Probability QLs match ${requestedCpId}.`);
   }
-  const order = requestedQlId ? [] : methodBatchOrder(requestedCpId, difficulty, batchSeed);
+  const order = requestedQlId ? [] : methodBatchOrder(requestedCpId, difficulty, batchSeed, profile);
   const ordered = order.length ? order : stableOrder(eligible, batchSeed);
   const questions = [];
   for (let index = 0; index < count; index += 1) {

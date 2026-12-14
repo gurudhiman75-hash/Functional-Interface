@@ -1,9 +1,9 @@
+import { buildAllWave03MultilingualEditorialLibraries } from "./foundation/editorial-v2-multilingual-reconstruction-wave03";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import {
-  buildAllNormalizedMultilingualEditorialLibraries,
   renderLocalizedFriendlyExplanationMarkdown,
   renderLocalizedStructuredStemMarkdown,
   type NativeEditorialLanguage,
@@ -125,7 +125,7 @@ function latexValues(entry: StructuredEditorialEntry): readonly string[] {
   return values;
 }
 
-const libraries = buildAllNormalizedMultilingualEditorialLibraries();
+const libraries = buildAllWave03MultilingualEditorialLibraries();
 assert.equal(libraries.length, 12, "Six CPs in two native languages must produce 12 libraries.");
 
 let totalEntries = 0;
@@ -149,14 +149,15 @@ for (const [cpIndex, meta] of CP_META.entries()) {
       const englishEntry = english.entries[qlId];
       const registryEntry = registry.entries[qlId];
       totalEntries += 1;
-      contextFamilies.add(entry.stem.contextFamily);
+      contextFamilies.add(`${language}:${entry.stem.contextFamily}`);
       conceptsByLanguage[language].add(entry.explanation.concept);
 
       assert.equal(entry.difficulty, englishEntry.difficulty, `${qlId} ${language}: difficulty must match approved English.`);
       assert.deepEqual(specialBlockTypes(entry), specialBlockTypes(englishEntry), `${qlId} ${language}: structured representation must match English.`);
       assert.deepEqual(
         stemVariables(entry, registryEntry.requiredVariables),
-        [...registryEntry.requiredVariables].sort(),
+        // QL-145 renders both schemes as rows of the required schemeTable.
+        registryEntry.requiredVariables.filter(key => qlId !== "PNL-QL-145" || !["firstScheme", "secondScheme"].includes(key)).sort(),
         `${qlId} ${language}: required placeholders must match the registry.`,
       );
 

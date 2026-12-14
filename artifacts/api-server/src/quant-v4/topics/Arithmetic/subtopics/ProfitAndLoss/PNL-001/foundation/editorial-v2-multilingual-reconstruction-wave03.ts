@@ -157,6 +157,11 @@ function applyTaskSpecificCorrection(
             equationLatex:
               "e=E-C=\\text{₹}{effectiveCost}-\\text{₹}{purchasePrice}",
           },
+          {
+            title: language === "hi" ? "खर्च की जाँच करें" : "ਖਰਚ ਦੀ ਜਾਂਚ ਕਰੋ",
+            body: language === "hi" ? "खरीद मूल्य में यह खर्च जोड़ने पर पूरी लागत मिलनी चाहिए।" : "ਖਰੀਦ ਮੁੱਲ ਵਿੱਚ ਇਹ ਖਰਚ ਜੋੜ ਕੇ ਕੁੱਲ ਲਾਗਤ ਮਿਲਣੀ ਚਾਹੀਦੀ ਹੈ। ਜੇ ਜੋੜ ਘੱਟ ਹੈ ਤਾਂ ਵੇਖੋ ਕਿ ਕੋਈ ਖਰਚ ਰਹਿ ਤਾਂ ਨਹੀਂ ਗਿਆ।",
+            equationLatex: "C+e=E",
+          },
         ],
         conclusion:
           language === "hi"
@@ -195,6 +200,11 @@ function applyTaskSpecificCorrection(
                 : "ਅਸਲ ਆਮਦਨ ਵਿਚੋਂ ਬ੍ਰੇਕ-ਈਵਨ ਆਮਦਨ ਘਟਾਓ।",
             equationLatex:
               "MOS=R_A-R_{BE}=\\text{₹}{actualRevenue}-\\text{₹}{breakEvenRevenue}",
+          },
+          {
+            title: language === "hi" ? "अंतर का अर्थ समझें" : "ਫ਼ਰਕ ਦਾ ਮਤਲਬ ਸਮਝੋ",
+            body: language === "hi" ? "बिक्री इतनी घट जाए तो आय और लागत बराबर हो जाएँगी। इससे कम बिक्री होने पर नुकसान होगा।" : "ਜੇ ਵਿਕਰੀ ਇੰਨੀ ਘਟ ਜਾਵੇ ਤਾਂ ਆਮਦਨ ਅਤੇ ਲਾਗਤ ਬਰਾਬਰ ਹੋ ਜਾਣਗੀਆਂ। ਇਸ ਤੋਂ ਹੋਰ ਘੱਟ ਵਿਕਰੀ ਹੋਣ ਉੱਤੇ ਘਾਟਾ ਪਵੇਗਾ।",
+            equationLatex: "R_A-MOS=R_{BE}",
           },
         ],
         conclusion:

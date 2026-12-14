@@ -76,7 +76,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A dealer buys used equipment for ₹{purchasePrice} and spends ₹{expenses} making it ready for sale."
+            "content": "A repair shop owner buys used equipment for ₹{purchasePrice} and spends ₹{expenses} making it ready for sale."
           }
         ],
         "prompt": "At what price should it be sold to earn {profitPercent}% profit on effective cost?"
@@ -109,7 +109,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A trader buys a damaged appliance for ₹{purchasePrice} and spends ₹{expenses} restoring it."
+            "content": "A repair shop owner buys a damaged appliance for ₹{purchasePrice} and spends ₹{expenses} restoring it."
           }
         ],
         "prompt": "At what price should it be sold if a loss of {lossPercent}% is accepted on effective cost?"
@@ -177,7 +177,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A dealer purchases a second-hand generator for ₹{purchasePrice} and expects to sell it for ₹{sellingPrice}."
+            "content": "A workshop owner purchases a second-hand generator for ₹{purchasePrice} and expects to sell it for ₹{sellingPrice}."
           }
         ],
         "prompt": "What is the maximum additional expense he can incur if the final result must still be {targetRatePercent}% {targetDirection} on effective cost?"
@@ -381,7 +381,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A trader buys one asset for ₹{firstCostPrice} and sells it for ₹{firstSellingPrice}, making a loss. He then buys another asset for ₹{secondCostPrice}."
+            "content": "An investor buys one asset for ₹{firstCostPrice} and sells it for ₹{firstSellingPrice}, making a loss. He then buys another asset for ₹{secondCostPrice}."
           }
         ],
         "prompt": "At what price should the second asset be sold so that the two transactions together break even?"
@@ -413,7 +413,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A trader buys one item for ₹{firstCostPrice} and sells it for ₹{firstSellingPrice}. He then purchases another item for ₹{secondCostPrice}."
+            "content": "A shopkeeper buys one item for ₹{firstCostPrice} and sells it for ₹{firstSellingPrice}. He then purchases another item for ₹{secondCostPrice}."
           }
         ],
         "prompt": "Find the second selling price required for an overall {targetRatePercent}% {targetDirection} across both transactions."
@@ -530,6 +530,11 @@
             "title": "Rearrange the cost relation",
             "body": "Subtract purchase price from effective cost.",
             "equationLatex": "e=E-C"
+          },
+          {
+            "title": "Check the expense",
+            "body": "Add the expense back to the purchase price. The sum should equal the effective cost.",
+            "equationLatex": "C+e=E"
           }
         ],
         "conclusion": "The difference is the total additional expense.",
@@ -904,6 +909,11 @@
             "title": "Subtract break-even revenue",
             "body": "Margin of safety = actual revenue − break-even revenue.",
             "equationLatex": "MOS=R_A-R_{BE}"
+          },
+          {
+            "title": "Interpret the difference",
+            "body": "Sales can fall by this amount before revenue just covers costs. Any further fall would cause a loss.",
+            "equationLatex": "R_A-MOS=R_{BE}"
           }
         ],
         "conclusion": "The difference is the rupee margin of safety.",
@@ -951,7 +961,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A trader sells several items whose combined effective cost is ₹{totalCost}. The sales made so far have recovered {priorRecoveries}."
+            "content": "A retailer sells several items whose combined effective cost is ₹{totalCost}. The sales made so far have recovered {priorRecoveries}."
           }
         ],
         "prompt": "Find the final recovery required for an overall {targetRatePercent}% {targetDirection}."
@@ -986,7 +996,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A trader loses {lossPercent}% of his capital."
+            "content": "An investor loses {lossPercent}% of his capital."
           }
         ],
         "prompt": "What profit percentage on the remaining capital is required to restore the original capital?"
@@ -1139,10 +1149,7 @@
           {
             "type": "caselet",
             "title": "Product-mix planning",
-            "paragraphs": [
-              "The business sells its products only in fixed bundles.",
-              "Each unit contributes its selling price less its variable cost towards the common fixed cost."
-            ]
+            "paragraphSource": "caseletData"
           },
           {
             "type": "paragraph",
@@ -1181,7 +1188,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A trader loses {lossPercent}% of capital."
+            "content": "An investor loses {lossPercent}% of capital."
           },
           {
             "type": "statements",

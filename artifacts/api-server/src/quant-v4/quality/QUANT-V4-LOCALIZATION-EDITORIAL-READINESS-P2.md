@@ -20,10 +20,10 @@ No P2 audit may convert a pending human-review state into an approval merely bec
 
 ### Probability
 
-- 216 permanent English QLs.
-- 216 Hindi + 216 Punjabi native review surfaces = **432** explicit review decisions required.
+- 226 permanent English QLs.
+- 226 Hindi + 226 Punjabi native review surfaces = **452** explicit review decisions required.
 - ML-06 Question Studio native-review surface is available.
-- Recorded human decisions remain **0/432**.
+- Recorded human decisions remain **0/452**.
 - Normal localized generation, scored mocks and public publication remain locked.
 
 State: `ENGINEERING_REVIEW_READY_HUMAN_SIGNOFF_PENDING`.

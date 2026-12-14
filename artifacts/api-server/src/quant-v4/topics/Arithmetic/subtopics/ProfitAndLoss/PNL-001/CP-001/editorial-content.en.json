@@ -418,7 +418,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "An article is sold at a profit of {profitPercent}%."
+            "content": "A shopkeeper sells an article at a profit of {profitPercent}%."
           }
         ],
         "prompt": "Find the ratio of its cost price to its selling price."
@@ -852,7 +852,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "An article is sold at a profit of {profitPercent}% on its cost price."
+            "content": "A shopkeeper sells an article at a profit of {profitPercent}% on its cost price."
           }
         ],
         "prompt": "What fraction of the selling price is the profit?"
@@ -882,7 +882,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "An article is sold at a loss of {lossPercent}% on its cost price."
+            "content": "A shopkeeper sells an article at a loss of {lossPercent}% on its cost price."
           }
         ],
         "prompt": "What fraction of the selling price is the loss?"
@@ -1098,6 +1098,10 @@
           {
             "type": "paragraph",
             "content": "The selling prices of a water pump at {firstRatePercent}% profit and at {secondRatePercent}% loss differ by ₹{sellingPriceDifference}."
+          },
+          {
+            "type": "equation",
+            "latex": "S_1=C\\left(1+\\frac{{firstRatePercent}}{100}\\right),\\qquad S_2=C\\left(1-\\frac{{secondRatePercent}}{100}\\right)"
           }
         ],
         "prompt": "Find the cost price."

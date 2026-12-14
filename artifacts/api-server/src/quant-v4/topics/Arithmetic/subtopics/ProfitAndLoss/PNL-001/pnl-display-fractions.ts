@@ -37,17 +37,28 @@ export function repeatingDecimalToMixedLatex(token: string): string | null {
   return null;
 }
 
-const TOKEN = /(?<![\d.])(\d+\.\d{4,})(?![\d])(\s*\\?%)?/g;
+const TOKEN = /(?<![\d.])([+-]?\d+\.\d{4,})(?![\d])(\s*\\?%)?/g;
+const MATH = /(?<!\\)(?:\$\$[\s\S]*?(?<!\\)\$\$|\\\[[\s\S]*?\\\]|\\\([\s\S]*?\\\)|\$(?!\$)[^\n$]*?(?<!\\)\$)/g;
 
 export function beautifyRepeatingDecimals(text: string): string {
   if (typeof text !== "string" || !/\d\.\d{4,}/.test(text)) return text;
-  const wholeLineMath = /^\s*\$\$[\s\S]*\$\$\s*$/.test(text);
-  return text.replace(TOKEN, (full, num: string, pct?: string) => {
-    const latex = repeatingDecimalToMixedLatex(num);
-    if (!latex) return full;
-    const withPct = pct ? `${latex}\\%` : latex;
-    return wholeLineMath ? withPct : `$${withPct}$`;
-  });
+  const rewrite = (part: string, inMath: boolean) =>
+    part.replace(TOKEN, (full, num: string, pct?: string) => {
+      const sign = /^[+-]/.test(num) ? num[0] : "";
+      const latex = repeatingDecimalToMixedLatex(sign ? num.slice(1) : num);
+      if (!latex) return full;
+      const expression = sign + latex + (pct ? "\\%" : "");
+      return inMath ? expression : "$" + expression + "$";
+    });
+  let result = "";
+  let cursor = 0;
+  for (const match of text.matchAll(MATH)) {
+    const start = match.index!;
+    result += rewrite(text.slice(cursor, start), false);
+    result += rewrite(match[0], true);
+    cursor = start + match[0].length;
+  }
+  return result + rewrite(text.slice(cursor), false);
 }
 
 function mapDeep<T>(value: T): T {

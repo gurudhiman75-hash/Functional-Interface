@@ -549,7 +549,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A dealer sells two electronic items for the same amount. The first gives him {knownRatePercent}% {knownDirection}. The second must give a {unknownDirection}, so that the two sales together result in {targetRatePercent}% {targetDirection}."
+            "content": "An electronics retailer sells two electronic items for the same amount. The first gives him {knownRatePercent}% {knownDirection}. The second must give a {unknownDirection}, so that the two sales together result in {targetRatePercent}% {targetDirection}."
           }
         ],
         "prompt": "Find the required percentage on the second item."
@@ -799,7 +799,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "content": "A dealer sells part of his stock as shown below."
+            "content": "A shopkeeper sells part of his stock as shown below."
           },
           {
             "type": "table",
@@ -814,6 +814,10 @@
           {
             "type": "paragraph",
             "content": "The remaining {unknownQuantity} units cost ₹{unknownUnitCostPrice} each and are sold at x% {unknownDirection}."
+          },
+          {
+            "type": "equation",
+            "latex": "C_2={unknownQuantity}\\times {unknownUnitCostPrice}"
           }
         ],
         "prompt": "Find the value of x if the whole stock gives an overall {targetRatePercent}% {targetDirection}."
