@@ -22,7 +22,10 @@ const readBlob = (blob: Blob) => new Promise<string>((resolve, reject) => {
 it.each([true, false])('includes the recall rule in the Stories download (translations=%s)', async (withTranslations) => {
   const createObjectURL = vi.fn((_blob: Blob) => 'blob:stories');
   vi.stubGlobal('URL', Object.assign(class extends URL {}, { createObjectURL, revokeObjectURL: vi.fn() }));
-  const click = vi.spyOn(HTMLAnchorElement.prototype, 'click').mockImplementation(() => {});
+  let filename: string | undefined;
+  const click = vi.spyOn(HTMLAnchorElement.prototype, 'click').mockImplementation(function (this: HTMLAnchorElement) {
+    filename = this.download;
+  });
   const headline = {
     id: 'h1', title: 'Punjab launches Water Renewal scheme', url: 'https://example.test/scheme',
     sourceName: 'Example Gazette', summary: 'The state announced a water scheme.',
@@ -37,7 +40,7 @@ it.each([true, false])('includes the recall rule in the Stories download (transl
   fireEvent.click(screen.getByRole('button', { name: 'Download 1 stories for Gemini to write' }));
 
   await waitFor(() => expect(click).toHaveBeenCalledOnce());
-  expect(click.mock.contexts[0]?.download).toBe('stories-for-ai-2026-12-14.txt');
+  expect(filename).toBe('stories-for-ai-2026-12-14.txt');
   const download = await readBlob(createObjectURL.mock.calls[0]![0]);
   expect(download).toContain('A fact is eligible even if it appears in the headline.');
   expect(download).toContain('without giving the answer away in the question itself');
