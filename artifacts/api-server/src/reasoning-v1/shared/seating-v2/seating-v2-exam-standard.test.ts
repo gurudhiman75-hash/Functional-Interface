@@ -1262,7 +1262,7 @@ for (const ql of SEA_QLS) {
           const p = generateSeaPassage({ qlId: ql.qlId, difficulty: d, seed: `ql-${s}`, exam });
           const m = exam === "IBPS PO" ? 5 : 4;
           const natural = d === "Easy" ? 3 : d === "Medium" ? 4 : 5;
-          assert.ok(p.questions.length >= 3 && p.questions.length <= natural, `${label}: ${p.questions.length} linked questions`);
+          assert.ok(p.questions.length === natural, `${label}: ${p.questions.length} linked questions`);
           for (const q of p.questions) assert.equal(q.options.length, m, `${label}: ${m} options`);
           if (ql.uncertain) {
             textChecks(label, [p.setup, ...p.conditions, ...p.questions.flatMap((q) => [q.question, q.text, q.explanation, ...q.options])]);
@@ -1282,6 +1282,7 @@ for (const ql of SEA_QLS) {
 
 // 3. Question Studio hands out every QL as review-only passages in all three languages
 for (const qlId of SEA_V2_QL_IDS) {
+  let reference: unknown;
   for (const language of ["en", "hi", "pa"]) {
     const label = `Question Studio ${qlId} ${language}`;
     try {
@@ -1290,6 +1291,11 @@ for (const qlId of SEA_V2_QL_IDS) {
         questions: Record<string, unknown>[];
       };
       assert.equal(batch.questions.length, 6, `${label}: six questions`);
+      assert.deepEqual(batch.questions.map((q) => q.passageQuestionCount), [3, 3, 3, 3, 3, 3], label);
+      assert.deepEqual(batch.questions.map((q) => q.passageQuestionNumber), [1, 2, 3, 1, 2, 3], label);
+      const signature = batch.questions.map((q) => [q.questionId, q.cpId, q.correctIndex, q.difficulty]);
+      if (language === "en") reference = signature;
+      else assert.deepEqual(signature, reference, label + " matches English IDs, CPs, keys and difficulty");
       for (const ctx of [batch.generationContext, ...batch.questions]) {
         assert.equal(ctx.lifecycleStatus, "REVIEW_ONLY", `${label}: review only`);
         for (const flag of ["questionBankWritable", "testEligible", "mockTestEligible", "publiclyPublishable", "automaticStudentPublication"]) assert.equal(ctx[flag], false, `${label}: ${flag} stays off`);
@@ -1304,6 +1310,24 @@ for (const qlId of SEA_V2_QL_IDS) {
     } catch (e) {
       failures.push(`${label}: ${(e as Error).message.split("\n")[0]}`);
     }
+  }
+}
+
+// Exercise preview counts, a five-question unknown row, and larger mixed batches.
+for (const count of [1, 2, 5, 7, 8, 11, 50]) {
+  const batch = await generateSeatingQuestionStudioBatchV2({
+    canonicalProblemId: "SEA-QL-050", count, difficulty: count === 5 ? "Easy" : "Mixed", seed: "boundaries",
+  });
+  const rows: readonly Record<string, unknown>[] = batch.questions;
+  assert.equal(rows.length, count);
+  for (let i = 0; i < count;) {
+    const size = Number(rows[i]!.passageQuestionCount);
+    assert.ok(size >= Math.min(count, 3) && size <= 5 && i + size <= count);
+    for (let j = 0; j < size; j++) {
+      assert.equal(rows[i + j]!.passageId, rows[i]!.passageId);
+      assert.equal(rows[i + j]!.passageQuestionNumber, j + 1);
+    }
+    i += size;
   }
 }
 

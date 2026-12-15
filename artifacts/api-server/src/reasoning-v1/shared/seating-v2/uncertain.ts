@@ -447,8 +447,7 @@ export function uncertainQueries(p: UPuzzle, seed: string, count: number, m: num
   });
   const given = (x: number, y: number) => p.clues.some((c) => (c.t === "REL" || c.t === "GAP") && ((c.x === x && c.y === y) || (c.x === y && c.y === x)));
   const pairs = rng.shuffle(p.names.flatMap((_, x) => p.names.map((__, y) => [x, y] as const).filter(([a, b]) => a < b && !given(a, b) && Math.abs(p.pos[a]! - p.pos[b]!) > 2)));
-  if (pairs.length) {
-    const [x, y] = pairs[0]!;
+  function addBetween([x, y]: readonly [number, number]) {
     const between = Math.abs(p.pos[x]! - p.pos[y]!) - 1;
     out.push({
       kind: "U_BETWEEN",
@@ -464,6 +463,7 @@ export function uncertainQueries(p: UPuzzle, seed: string, count: number, m: num
       ),
     });
   }
+  if (pairs.length) addBetween(pairs[0]!);
   // position from the end that no clue names
   const fromRightGiven = (x: number) => p.clues.some((c) => (c.t === "FROM_RIGHT" || (c.t === "COUNT_SIDE" && c.dir === "R")) && c.x === x);
   const cands = rng.shuffle(p.names.map((_, i) => i).filter((i) => !fromRightGiven(i) && total - p.pos[i]! + 1 > 1));
@@ -503,5 +503,7 @@ export function uncertainQueries(p: UPuzzle, seed: string, count: number, m: num
       ),
     });
   }
+  // Fill a fifth slot with a different pair whose gap is not given in the clues.
+  for (let i = 1; i < pairs.length && out.length < count; i++) addBetween(pairs[i]!);
   return out.slice(0, count);
 }
