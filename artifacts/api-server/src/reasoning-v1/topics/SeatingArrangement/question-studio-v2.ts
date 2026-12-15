@@ -139,6 +139,11 @@ export async function generateSeatingQuestionStudioBatchV2(request: Request = {}
   const selection = seatingSelection(request);
   if (!selection) throw new Error("Not a Seating Arrangement request.");
   const { packageId, qlIds } = selection;
+  const requestedCp = findId([request.cpId, request.canonicalProblemId, request.patternId], "CP");
+  const requestedQl = findId([request.canonicalProblemId, request.questionLanguageId, request.patternId], "QL");
+  if ((requestedCp && requestedCp !== selection.cpId) || (requestedQl && !qlIds.includes(requestedQl))) {
+    throw new Error("The selected Seating Arrangement package, CP and QL do not match.");
+  }
   const language = normalizeLanguage(request.language);
   const requested = normalizeDifficulty(request.difficulty);
   const count = Math.min(50, Math.max(1, Math.floor(Number(request.count ?? 5) || 5)));

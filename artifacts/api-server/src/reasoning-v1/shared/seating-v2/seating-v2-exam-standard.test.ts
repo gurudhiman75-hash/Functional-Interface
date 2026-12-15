@@ -158,11 +158,11 @@ function parseSetup(setup: string): World {
     else if (/Persons in row 1 face south and persons in row 2 face north/.test(setup)) facing = "FACE_TO_FACE";
     else if (/Persons in the inner circle face outside and persons in the outer circle face the centre, so each person faces the person opposite\./.test(setup)) facing = "RINGS";
     else if (/Persons in the inner circle face outside; in the outer circle some face the centre and the others face outside\./.test(setup)) facing = "RINGS_MIXED";
-    else if ((m = /Some of them face (north|the centre) and the others face (south|outside); exactly (\w+) of them face (north|the centre)\./.exec(setup))) {
+    else if ((m = /Exactly (\w+) face (north|the centre)\. The rest face (south|outside)\./.exec(setup))) {
       facing = "FREE";
-      zeroCount = num(m[3]!);
-      assert.equal(m[1], m[4]);
-      assert.equal(m[1] === "north", !cyclic, "north/south only for rows");
+      zeroCount = num(m[1]!);
+      assert.equal(m[3], cyclic ? "outside" : "south");
+      assert.equal(m[2] === "north", !cyclic, "north/south only for rows");
     } else throw new Error(`no facing rule: ${setup}`);
   }
 
@@ -848,7 +848,7 @@ function evalQuestion(rd: Reader, st: St, stem: string, options: readonly string
     assert.ok(y >= 0);
     return options.map((o) => isName(o, y));
   }
-  if (R("Who sit at the two extreme ends of the row\\?")) {
+  if (R("Which two people occupy the ends of the row\\?")) {
     assert.equal(w.shape, "ROW");
     return options.map((o) => pairIs(o, st.at(0), st.at(w.len - 1)));
   }
@@ -871,7 +871,7 @@ function evalQuestion(rd: Reader, st: St, stem: string, options: readonly string
     const n = m[1] === "persons" ? who.length : who.filter((p) => w.gender![p] === (m![1] === "men" ? "M" : "F")).length;
     return options.map((o) => countWord(o) === n);
   }
-  if ((m = R(`What is the position of ${P} with respect to ${P}\\?`))) {
+  if ((m = R(`Where does ${P} sit relative to ${P}\\?`))) {
     const [x, y] = [rd.p(m[1]!), rd.p(m[2]!)];
     return options.map((o) => {
       const mm = /^(Immediately|First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth|Ninth|Tenth|Eleventh) to the (left|right)$/.exec(o);
@@ -888,7 +888,7 @@ function evalQuestion(rd: Reader, st: St, stem: string, options: readonly string
     const k = west ? i + 1 : w.len - i;
     return options.map((o) => ordinal(o) === k);
   }
-  if ((m = R(`Who are the immediate neighbours of ${P}\\?`))) {
+  if ((m = R(`Which two people sit immediately on either side of ${P}\\?`))) {
     const x = rd.p(m[1]!);
     const s = st.seat[x]!;
     return options.map((o) => pairIs(o, st.at(move(w, s, -1)), st.at(move(w, s, 1))));
@@ -901,11 +901,11 @@ function evalQuestion(rd: Reader, st: St, stem: string, options: readonly string
     for (let s = move(w, st.seat[x]!, sgn); s >= 0; s = move(w, s, sgn)) if (st.occ[s]! >= 0) n += 1;
     return options.map((o) => countWord(o) === n);
   }
-  if ((m = R("Which of the following persons faces (north|south|the centre|outside)\\?"))) {
+  if ((m = R("Who among the following faces (north|south|the centre|outside)\\?"))) {
     const f = m[1] === "north" || m[1] === "the centre" ? 0 : 1;
     return none(options.map((o) => o !== "None of these" && st.F(rd.p(o)) === f));
   }
-  if ((m = R(`Which of the following persons faces the same direction as ${P}\\?`))) {
+  if ((m = R(`Who among the following faces the same direction as ${P}\\?`))) {
     const x = rd.p(m[1]!);
     return none(options.map((o) => o !== "None of these" && rd.p(o) !== x && st.F(rd.p(o)) === st.F(x)));
   }
@@ -914,14 +914,14 @@ function evalQuestion(rd: Reader, st: St, stem: string, options: readonly string
     if (m[1] === "faces") assert.ok(w.facing === "FACE_TO_FACE" || w.facing === "RINGS");
     return options.map((o) => isName(o, st.at(opposite(w, st.seat[x]!))));
   }
-  if ((m = R(`Who sits diagonally opposite ${P}\\?`))) {
+  if ((m = R(`Who is seated diagonally opposite ${P}\\?`))) {
     assert.equal(w.shape, "PARALLEL");
     const s = st.seat[rd.p(m[1]!)]!;
     const i = idxOf(w, s);
     assert.ok(i === 0 || i === w.len - 1, "diagonally opposite is asked of a person at an end");
     return options.map((o) => isName(o, st.at((1 - lineOf(w, s)) * w.len + (w.len - 1 - i))));
   }
-  if ((m = R("Which of the following statements is (true|NOT true) according to the given arrangement\\?"))) {
+  if ((m = R("Which statement is (true|NOT true) of the final arrangement\\?"))) {
     const want = m[1] === "true";
     return options.map((o) => {
       const r = rd.rule(`${o}.`);
@@ -931,7 +931,7 @@ function evalQuestion(rd: Reader, st: St, stem: string, options: readonly string
       return v === want;
     });
   }
-  if ((m = R("(\\w+) of the following (\\w+) are alike in a certain way based on their seating positions and so form a group\\. Which one does not belong to that group\\?"))) {
+  if ((m = R("(\\w+) of these (\\w+) pairs follow the same seating pattern\\. Which pair is the exception\\?"))) {
     assert.equal(num(m[2]!), options.length);
     assert.equal(num(m[1]!), options.length - 1);
     const keys = options.map((o) => {
@@ -948,11 +948,11 @@ function evalQuestion(rd: Reader, st: St, stem: string, options: readonly string
     assert.ok(group, `a group of ${options.length - 1} alike pairs: ${keys.join(",")}`);
     return keys.map((k) => k !== group[0]);
   }
-  if ((m = R("Which of the following persons sits (at a corner|at the middle of a side|on a shorter side|on a longer side)(?: of the table)?\\?"))) {
+  if ((m = R("Who among the following sits (at a corner|at the middle of a side|on a shorter side|on a longer side)(?: of the table)?\\?"))) {
     const want = m[1] === "at a corner" ? "CORNER" : m[1] === "at the middle of a side" ? "MIDDLE" : m[1] === "on a shorter side" ? "SHORT" : "LONG";
     return options.map((o) => role(w, st.seat[rd.p(o)]!) === want);
   }
-  if ((m = R("Which of the following persons sits in (row 1|row 2|the inner circle|the outer circle)\\?"))) {
+  if ((m = R("Who among the following sits in (row 1|row 2|the inner circle|the outer circle)\\?"))) {
     const line = m[1] === "row 1" || m[1] === "the inner circle" ? 0 : 1;
     return options.map((o) => lineOf(w, st.seat[rd.p(o)]!) === line);
   }
@@ -972,7 +972,7 @@ function evalQuestion(rd: Reader, st: St, stem: string, options: readonly string
     const same = sorted.filter((p, i) => st.seat[p] === order[i]).length;
     return options.map((o) => countWord(o) === same);
   }
-  if ((m = R(`If ${P} and ${P} interchange their seats, who will sit ${REL_RE} of ${P}\\?`))) {
+  if ((m = R(`If ${P} and ${P} exchange seats, who will be sitting ${REL_RE} of ${P}\\?`))) {
     assert.ok(!freeFace(w), "a person's facing follows the seat");
     const [x, y] = [rd.p(m[1]!), rd.p(m[2]!)];
     const { k, dir } = relOf(m[3]!, m[4]!);
@@ -1001,7 +1001,7 @@ function evalQuestion(rd: Reader, st: St, stem: string, options: readonly string
     const x = whoP(st, rd.who(m[1]!));
     return options.map((o) => isName(o, x));
   }
-  if ((m = R("Which of the following combinations of person and (colour|subject|city|game|profession) is correct\\?"))) {
+  if ((m = R("Which pairing of a person with a (colour|subject|city|game|profession) is correct\\?"))) {
     const fam = famOf(m[1]!);
     return options.map((o) => {
       const [a, b] = o.split(" – ");
@@ -1015,7 +1015,7 @@ function evalQuestion(rd: Reader, st: St, stem: string, options: readonly string
     for (let s = Math.min(a, b) + 1; s < Math.max(a, b); s += 1) if (st.occ[s]! < 0) n += 1;
     return options.map((o) => countWord(o) === n);
   }
-  if (R("Who sits exactly in the middle of the row\\?")) {
+  if (R("Who occupies the middle seat in the row\\?")) {
     assert.equal(w.len % 2, 1);
     return options.map((o) => isName(o, st.at((w.len - 1) / 2)));
   }
@@ -1032,7 +1032,7 @@ function isColourFamily(values: readonly string[]): boolean {
 
 function checkUncertain(p: SeaPassage, label: string): void {
   const setup = p.setup.en;
-  assert.equal(setup, "Some persons sit in a row, all facing north. Only some of them are named.");
+  assert.equal(setup, "A group of people sit in a row facing north. The clues name only some of them.");
   const names: string[] = [];
   const seen = (n: string) => {
     if (!names.includes(n)) names.push(n);
@@ -1125,7 +1125,7 @@ function checkUncertain(p: SeaPassage, label: string): void {
     const opts = q.options.map((o) => o.en);
     let truth: boolean[];
     let m: RegExpExecArray | null;
-    if (stem === "How many persons sit in the row?") truth = opts.map((o) => Number(o) === sol.total);
+    if (stem === "How many people are seated in the entire row?") truth = opts.map((o) => Number(o) === sol.total);
     else if ((m = new RegExp(`^How many persons sit between ${NAME} and ${NAME}\\?$`).exec(stem))) {
       const n = Math.abs(posOf(m[1]!) - posOf(m[2]!)) - 1;
       truth = opts.map((o) => Number(o) === n);
@@ -1234,6 +1234,9 @@ for (const layout of Object.keys(LAYOUTS) as LayoutId[]) {
       attempt(label, () => {
         const c = generateSeatingCaselet(layout, d, `proof-${s}`, { count: 5, optionCount: s % 2 === 0 ? 5 : 4 });
         const puz = c.puzzle;
+        if (puz.config.strictDifficulty && d === "Hard") {
+          assert.ok(puz.steps.filter(step => step.after.length > 1).length >= 2, label + " requires two branching steps");
+        }
         const byName = new Map(puz.persons.map((p) => [puz.labels.get(p)!.en, p]));
         checkCaselet(
           label,
@@ -1303,6 +1306,12 @@ for (const qlId of SEA_V2_QL_IDS) {
       assert.equal(batch.questions[0]!.qlId, qlId, `${label}: the first passage leads with the QL asked for`);
       for (const q of batch.questions) {
         const options = q.options as string[];
+        const explanation = String(q.explanation);
+        const start = language === "en" ? "Step 1." : language === "hi" ? "चरण 1." : "ਕਦਮ 1.";
+        const end = language === "en" ? "Answer: " : language === "hi" ? "उत्तर: " : "ਉੱਤਰ: ";
+        assert.ok(explanation.includes(start), label + " has a worked solution");
+        assert.ok(explanation.endsWith(end + q.answer), label + " finishes with the exact option");
+        if (qlId === "SEA-QL-049" || qlId === "SEA-QL-050") assert.match(explanation, /\d+ \+ \d+ − 1 = \d+/);
         assert.equal(options.length, 5, `${label}: banking passages print five options`);
         assert.equal(q.answer, options[q.correctIndex as number], `${label}: answer matches the marked option`);
         if (language !== "en") assert.ok(!LATIN.test(String(q.text)) && !LATIN.test(options.join(" ")), `${label}: no English letters in ${language}`);
@@ -1312,6 +1321,12 @@ for (const qlId of SEA_V2_QL_IDS) {
     }
   }
 }
+
+for (const request of [
+  { packageId: "SEA-001", cpId: "SEA-CP-019" },
+  { packageId: "SEA-002", canonicalProblemId: "SEA-QL-001" },
+  { cpId: "SEA-CP-003", canonicalProblemId: "SEA-QL-001" },
+]) await assert.rejects(generateSeatingQuestionStudioBatchV2(request), /do not match/);
 
 // Exercise preview counts, a five-question unknown row, and larger mixed batches.
 for (const count of [1, 2, 5, 7, 8, 11, 50]) {

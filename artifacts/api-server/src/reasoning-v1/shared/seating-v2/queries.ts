@@ -238,7 +238,7 @@ const chain: Builder = (v, rng, m) => {
   return undefined;
 };
 
-/** What is the position of X with respect to Y? */
+/** Where does X sit relative to Y? */
 const relOf: Builder = (v, rng, m) => {
   const g = v.g;
   for (const y of rng.shuffle(v.puz.persons)) {
@@ -257,7 +257,7 @@ const relOf: Builder = (v, rng, m) => {
       const { options, correctIndex } = withOptions(rng, correct, wrong, m);
       return {
         kind: "REL_OF",
-        stem: l3((lang) => L(lang, `What is the position of ${v.nm(x, "en")} with respect to ${v.nm(y, "en")}?`, `${v.nm(y, "hi")} के संदर्भ में ${v.nm(x, "hi")} का स्थान क्या है?`, `${v.nm(y, "pa")} ਦੇ ਸੰਦਰਭ ਵਿੱਚ ${v.nm(x, "pa")} ਦਾ ਸਥਾਨ ਕੀ ਹੈ?`)),
+        stem: l3((lang) => L(lang, `Where does ${v.nm(x, "en")} sit relative to ${v.nm(y, "en")}?`, `${v.nm(y, "hi")} के संदर्भ में ${v.nm(x, "hi")} का स्थान क्या है?`, `${v.nm(y, "pa")} ਦੇ ਸੰਦਰਭ ਵਿੱਚ ${v.nm(x, "pa")} ਦਾ ਸਥਾਨ ਕੀ ਹੈ?`)),
         options,
         correctIndex,
         answer: l3((lang) => clueSentence(v.puz, relClue(x, y, r.k, r.dir), lang)),
@@ -281,7 +281,7 @@ const pairText = (v: View, a: ItemId, b: ItemId) => l3((lang) => {
   return and2(v.nm(p!, lang), v.nm(q!, lang), lang);
 });
 
-/** Who are the immediate neighbours of X? */
+/** Which two people sit immediately on either side of X? */
 const neighbours: Builder = (v, rng, m) => {
   for (const x of rng.shuffle(v.puz.persons)) {
     const nb = neighboursOf(v, x);
@@ -302,7 +302,7 @@ const neighbours: Builder = (v, rng, m) => {
     const { options, correctIndex } = withOptions(rng, correct, wrong, m);
     return {
       kind: "NEIGHBOURS",
-      stem: l3((lang) => L(lang, `Who are the immediate neighbours of ${v.nm(x, "en")}?`, `${v.nm(x, "hi")} के ठीक बगल में कौन-कौन बैठे हैं?`, `${v.nm(x, "pa")} ਦੇ ਬਿਲਕੁਲ ਨਾਲ ਕੌਣ-ਕੌਣ ਬੈਠੇ ਹਨ?`)),
+      stem: l3((lang) => L(lang, `Which two people sit immediately on either side of ${v.nm(x, "en")}?`, `${v.nm(x, "hi")} के ठीक बगल में कौन-कौन बैठे हैं?`, `${v.nm(x, "pa")} ਦੇ ਬਿਲਕੁਲ ਨਾਲ ਕੌਣ-ਕੌਣ ਬੈਠੇ ਹਨ?`)),
       options,
       correctIndex,
       answer: l3((lang) =>
@@ -355,7 +355,7 @@ const betweenCount: Builder = (v, rng, m) => {
   return undefined;
 };
 
-/** Who sit at the two extreme ends of the row? (one row) */
+/** Which two people occupy the ends of the row? (one row) */
 const ends: Builder = (v, rng, m) => {
   const g = v.g;
   if (g.kind !== "ROW") return undefined;
@@ -372,7 +372,7 @@ const ends: Builder = (v, rng, m) => {
   const { options, correctIndex } = withOptions(rng, correct, rng.shuffle(wrong), m);
   return {
     kind: "ENDS",
-    stem: l3((lang) => L(lang, "Who sit at the two extreme ends of the row?", "पंक्ति के दोनों छोरों पर कौन बैठे हैं?", "ਕਤਾਰ ਦੇ ਦੋਵਾਂ ਸਿਰਿਆਂ 'ਤੇ ਕੌਣ ਬੈਠੇ ਹਨ?")),
+    stem: l3((lang) => L(lang, "Which two people occupy the ends of the row?", "पंक्ति के दोनों सिरों पर कौन-कौन बैठे हैं?", "ਕਤਾਰ ਦੇ ਦੋਵੇਂ ਸਿਰਿਆਂ ਉੱਤੇ ਕੌਣ-ਕੌਣ ਬੈਠੇ ਹਨ?")),
     options,
     correctIndex,
     answer: l3((lang) => L(lang, `${and2(v.nm(a, "en"), v.nm(b, "en"), "en")} sit at the two ends.`, `${and2(v.nm(a, "hi"), v.nm(b, "hi"), "hi")} दोनों छोरों पर बैठे हैं।`, `${and2(v.nm(a, "pa"), v.nm(b, "pa"), "pa")} ਦੋਵਾਂ ਸਿਰਿਆਂ 'ਤੇ ਬੈਠੇ ਹਨ।`)),
@@ -380,7 +380,7 @@ const ends: Builder = (v, rng, m) => {
   };
 };
 
-/** Who sits exactly in the middle of the row? */
+/** Who occupies the middle seat in the row? */
 const middle: Builder = (v, rng, m) => {
   const g = v.g;
   if (g.kind !== "ROW" || g.lineLen % 2 === 0) return undefined;
@@ -390,7 +390,7 @@ const middle: Builder = (v, rng, m) => {
   const { options, correctIndex } = withOptions(rng, l3((lang) => v.nm(x, lang)), v.personOptions(s, [x]), m);
   return {
     kind: "MIDDLE",
-    stem: l3((lang) => L(lang, "Who sits exactly in the middle of the row?", "पंक्ति के ठीक बीच में कौन बैठे हैं?", "ਕਤਾਰ ਦੇ ਬਿਲਕੁਲ ਵਿਚਕਾਰ ਕੌਣ ਬੈਠੇ ਹਨ?")),
+    stem: l3((lang) => L(lang, "Who occupies the middle seat in the row?", "पंक्ति के ठीक बीच में कौन बैठे हैं?", "ਕਤਾਰ ਦੇ ਬਿਲਕੁਲ ਵਿਚਕਾਰ ਕੌਣ ਬੈਠੇ ਹਨ?")),
     options,
     correctIndex,
     answer: l3((lang) => clueSentence(v.puz, { t: "MIDDLE", x }, lang)),
@@ -444,7 +444,7 @@ const diagonal: Builder = (v, rng, m) => {
     const X = (lang: Lang) => v.nm(x, lang);
     return {
       kind: "DIAGONAL",
-      stem: l3((lang) => L(lang, `Who sits diagonally opposite ${X("en")}?`, `${X("hi")} के विकर्णतः सामने (दूसरी पंक्ति के दूसरे छोर पर) कौन बैठे हैं?`, `${X("pa")} ਦੇ ਤਿਰਛੇ ਸਾਹਮਣੇ (ਦੂਜੀ ਕਤਾਰ ਦੇ ਦੂਜੇ ਸਿਰੇ 'ਤੇ) ਕੌਣ ਬੈਠੇ ਹਨ?`)),
+      stem: l3((lang) => L(lang, `Who is seated diagonally opposite ${X("en")}?`, `${X("hi")} के विकर्णतः सामने (दूसरी पंक्ति के दूसरे छोर पर) कौन बैठे हैं?`, `${X("pa")} ਦੇ ਤਿਰਛੇ ਸਾਹਮਣੇ (ਦੂਜੀ ਕਤਾਰ ਦੇ ਦੂਜੇ ਸਿਰੇ 'ਤੇ) ਕੌਣ ਬੈਠੇ ਹਨ?`)),
       options,
       correctIndex,
       answer: l3((lang) =>
@@ -504,9 +504,9 @@ const oddOne: Builder = (v, rng, m) => {
       stem: l3((lang) =>
         L(
           lang,
-          `${cap(less("en"))} of the following ${word("en")} are alike in a certain way based on their seating positions and so form a group. Which one does not belong to that group?`,
-          `निम्नलिखित ${word("hi")} में से ${less("hi")} अपनी बैठने की स्थिति के आधार पर किसी प्रकार एक समान हैं और एक समूह बनाते हैं। कौन-सा उस समूह से संबंधित नहीं है?`,
-          `ਹੇਠ ਲਿਖੇ ${word("pa")} ਵਿੱਚੋਂ ${less("pa")} ਆਪਣੀ ਬੈਠਣ ਦੀ ਸਥਿਤੀ ਦੇ ਆਧਾਰ 'ਤੇ ਕਿਸੇ ਤਰ੍ਹਾਂ ਇੱਕੋ ਜਿਹੇ ਹਨ ਅਤੇ ਇੱਕ ਸਮੂਹ ਬਣਾਉਂਦੇ ਹਨ। ਕਿਹੜਾ ਉਸ ਸਮੂਹ ਨਾਲ ਸੰਬੰਧਿਤ ਨਹੀਂ ਹੈ?`,
+          `${cap(less("en"))} of these ${word("en")} pairs follow the same seating pattern. Which pair is the exception?`,
+          `इन ${word("hi")} जोड़ियों में से ${less("hi")} में दोनों व्यक्तियों के बैठने का क्रम एक जैसा है। कौन-सी जोड़ी अलग है?`,
+          `ਇਨ੍ਹਾਂ ${word("pa")} ਜੋੜਿਆਂ ਵਿੱਚੋਂ ${less("pa")} ਵਿੱਚ ਦੋਵੇਂ ਵਿਅਕਤੀ ਇੱਕੋ ਢੰਗ ਨਾਲ ਬੈਠੇ ਹਨ। ਕਿਹੜਾ ਜੋੜਾ ਵੱਖਰਾ ਹੈ?`,
         ),
       ),
       options,
@@ -586,8 +586,8 @@ function statementQuery(v: View, rng: Rng, m: number, wantTrue: boolean): Query 
     kind: wantTrue ? "TRUE_STATEMENT" : "FALSE_STATEMENT",
     stem: l3((lang) =>
       wantTrue
-        ? L(lang, "Which of the following statements is true according to the given arrangement?", "दी गई व्यवस्था के अनुसार निम्नलिखित में से कौन-सा कथन सत्य है?", "ਦਿੱਤੀ ਗਈ ਤਰਤੀਬ ਅਨੁਸਾਰ ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਕਥਨ ਸੱਚ ਹੈ?")
-        : L(lang, "Which of the following statements is NOT true according to the given arrangement?", "दी गई व्यवस्था के अनुसार निम्नलिखित में से कौन-सा कथन सत्य नहीं है?", "ਦਿੱਤੀ ਗਈ ਤਰਤੀਬ ਅਨੁਸਾਰ ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਕਥਨ ਸੱਚ ਨਹੀਂ ਹੈ?"),
+        ? L(lang, "Which statement is true of the final arrangement?", "दी गई व्यवस्था के अनुसार निम्नलिखित में से कौन-सा कथन सत्य है?", "ਦਿੱਤੀ ਗਈ ਤਰਤੀਬ ਅਨੁਸਾਰ ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਕਥਨ ਸੱਚ ਹੈ?")
+        : L(lang, "Which statement is NOT true of the final arrangement?", "दी गई व्यवस्था के अनुसार निम्नलिखित में से कौन-सा कथन सत्य नहीं है?", "ਦਿੱਤੀ ਗਈ ਤਰਤੀਬ ਅਨੁਸਾਰ ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਕਥਨ ਸੱਚ ਨਹੀਂ ਹੈ?"),
     ),
     options,
     correctIndex: options.findIndex((o) => o.en === correct.en),
@@ -603,7 +603,7 @@ function statementQuery(v: View, rng: Rng, m: number, wantTrue: boolean): Query 
 const trueStatement: Builder = (v, rng, m) => statementQuery(v, rng, m, true);
 const falseStatement: Builder = (v, rng, m) => statementQuery(v, rng, m, false);
 
-/** Which of the following persons faces north (the centre)? */
+/** Who among the following faces north (the centre)? */
 const whoFaces: Builder = (v, rng, m) => {
   if (!freeFacing(v.puz.ctx.mode)) return undefined;
   for (const f of rng.shuffle([0, 1])) {
@@ -615,7 +615,7 @@ const whoFaces: Builder = (v, rng, m) => {
     const w = (lang: Lang) => facingWord(v.puz, f, lang);
     return {
       kind: "WHO_FACES",
-      stem: l3((lang) => L(lang, `Which of the following persons faces ${w("en")}?`, `निम्नलिखित में से किस व्यक्ति का मुख ${w("hi")} की ओर है?`, `ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਸ ਵਿਅਕਤੀ ਦਾ ਮੂੰਹ ${w("pa")} ਵੱਲ ਹੈ?`)),
+      stem: l3((lang) => L(lang, `Who among the following faces ${w("en")}?`, `निम्नलिखित में से किस व्यक्ति का मुख ${w("hi")} की ओर है?`, `ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਸ ਵਿਅਕਤੀ ਦਾ ਮੂੰਹ ${w("pa")} ਵੱਲ ਹੈ?`)),
       options,
       correctIndex,
       answer: l3((lang) => facesSentence(v.puz, v.nm(x, lang), f, lang)),
@@ -638,7 +638,7 @@ const sameFace: Builder = (v, rng, m) => {
     const w = (lang: Lang) => facingWord(v.puz, f, lang);
     return {
       kind: "SAME_FACE",
-      stem: l3((lang) => L(lang, `Which of the following persons faces the same direction as ${v.nm(x, "en")}?`, `निम्नलिखित में से किस व्यक्ति का मुख उसी दिशा में है जिस दिशा में ${v.nm(x, "hi")} का है?`, `ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਸ ਵਿਅਕਤੀ ਦਾ ਮੂੰਹ ਉਸੇ ਦਿਸ਼ਾ ਵੱਲ ਹੈ ਜਿਸ ਵੱਲ ${v.nm(x, "pa")} ਦਾ ਹੈ?`)),
+      stem: l3((lang) => L(lang, `Who among the following faces the same direction as ${v.nm(x, "en")}?`, `निम्नलिखित में से किस व्यक्ति का मुख उसी दिशा में है जिस दिशा में ${v.nm(x, "hi")} का है?`, `ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਸ ਵਿਅਕਤੀ ਦਾ ਮੂੰਹ ਉਸੇ ਦਿਸ਼ਾ ਵੱਲ ਹੈ ਜਿਸ ਵੱਲ ${v.nm(x, "pa")} ਦਾ ਹੈ?`)),
       options,
       correctIndex,
       answer: l3((lang) => L(lang, `${v.nm(x, "en")} and ${v.nm(y, "en")} both face ${w("en")}; each of the others offered faces the other way.`, `${v.nm(x, "hi")} और ${v.nm(y, "hi")} दोनों का मुख ${w("hi")} की ओर है; बाकी विकल्पों के व्यक्तियों का मुख दूसरी ओर है।`, `${v.nm(x, "pa")} ਅਤੇ ${v.nm(y, "pa")} ਦੋਵਾਂ ਦਾ ਮੂੰਹ ${w("pa")} ਵੱਲ ਹੈ; ਬਾਕੀ ਵਿਕਲਪਾਂ ਦੇ ਵਿਅਕਤੀਆਂ ਦਾ ਮੂੰਹ ਦੂਜੇ ਪਾਸੇ ਹੈ।`)),
@@ -763,7 +763,7 @@ const combination: Builder = (v, rng, m) => {
   const { options, correctIndex } = withOptions(rng, fmt(right, a), wrong, m);
   return {
     kind: "COMBINATION",
-    stem: l3((lang) => L(lang, `Which of the following combinations of person and ${familyText(v.puz.family.get(a)!).noun("en")} is correct?`, `व्यक्ति और ${familyText(v.puz.family.get(a)!).noun("hi")} का निम्नलिखित में से कौन-सा संयोजन सही है?`, `ਵਿਅਕਤੀ ਅਤੇ ${familyText(v.puz.family.get(a)!).noun("pa")} ਦਾ ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਸੰਯੋਜਨ ਸਹੀ ਹੈ?`)),
+    stem: l3((lang) => L(lang, `Which pairing of a person with a ${familyText(v.puz.family.get(a)!).noun("en")} is correct?`, `व्यक्ति और ${familyText(v.puz.family.get(a)!).noun("hi")} का निम्नलिखित में से कौन-सा संयोजन सही है?`, `ਵਿਅਕਤੀ ਅਤੇ ${familyText(v.puz.family.get(a)!).noun("pa")} ਦਾ ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਸੰਯੋਜਨ ਸਹੀ ਹੈ?`)),
     options,
     correctIndex,
     answer: l3((lang) => attrSentence(v, right, a, lang)),
@@ -786,7 +786,7 @@ const roleQ: Builder = (v, rng, m) => {
     target === "CORNER" ? L(lang, "at a corner", "किसी कोने पर", "ਕਿਸੇ ਕੋਨੇ 'ਤੇ") : target === "MIDDLE" ? L(lang, "at the middle of a side", "किसी भुजा के बीच में", "ਕਿਸੇ ਪਾਸੇ ਦੇ ਵਿਚਕਾਰ") : L(lang, "on a shorter side of the table", "मेज़ की किसी छोटी भुजा पर", "ਮੇਜ਼ ਦੇ ਕਿਸੇ ਛੋਟੇ ਪਾਸੇ 'ਤੇ");
   return {
     kind: "ROLE_Q",
-    stem: l3((lang) => L(lang, `Which of the following persons sits ${place("en")}?`, `निम्नलिखित में से कौन ${place("hi")} बैठे हैं?`, `ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕੌਣ ${place("pa")} ਬੈਠੇ ਹਨ?`)),
+    stem: l3((lang) => L(lang, `Who among the following sits ${place("en")}?`, `निम्नलिखित में से कौन ${place("hi")} बैठे हैं?`, `ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕੌਣ ${place("pa")} ਬੈਠੇ ਹਨ?`)),
     options,
     correctIndex,
     answer: l3((lang) => L(lang, `In the final arrangement only ${v.nm(x, "en")} among these sits ${place("en")}.`, `अंतिम व्यवस्था में इनमें से केवल ${v.nm(x, "hi")} ${place("hi")} बैठे हैं।`, `ਅੰਤਿਮ ਤਰਤੀਬ ਵਿੱਚ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਸਿਰਫ਼ ${v.nm(x, "pa")} ${place("pa")} ਬੈਠੇ ਹਨ।`)),
@@ -807,7 +807,7 @@ const lineQ: Builder = (v, rng, m) => {
   const ln = (lang: Lang) => lineName(v.puz, line, lang);
   return {
     kind: "LINE_Q",
-    stem: l3((lang) => L(lang, `Which of the following persons sits in ${ln("en")}?`, `निम्नलिखित में से कौन ${ln("hi")} में बैठे हैं?`, `ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕੌਣ ${ln("pa")} ਵਿੱਚ ਬੈਠੇ ਹਨ?`)),
+    stem: l3((lang) => L(lang, `Who among the following sits in ${ln("en")}?`, `निम्नलिखित में से कौन ${ln("hi")} में बैठे हैं?`, `ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕੌਣ ${ln("pa")} ਵਿੱਚ ਬੈਠੇ ਹਨ?`)),
     options,
     correctIndex,
     answer: l3((lang) => clueSentence(v.puz, { t: "LINE", x, line }, lang)),
@@ -913,7 +913,7 @@ const interchange: Builder = (v, rng, m) => {
       stem: l3((lang) =>
         L(
           lang,
-          `If ${X("en")} and ${Y("en")} interchange their seats, who will sit ${relPhrase(Z("en"), k, dir, "en")}?`,
+          `If ${X("en")} and ${Y("en")} exchange seats, who will be sitting ${relPhrase(Z("en"), k, dir, "en")}?`,
           `यदि ${X("hi")} और ${Y("hi")} अपनी सीटें आपस में बदल लें, तो ${relPhrase(Z("hi"), k, dir, "hi")} कौन बैठे होंगे?`,
           `ਜੇ ${X("pa")} ਅਤੇ ${Y("pa")} ਆਪਣੀਆਂ ਸੀਟਾਂ ਆਪਸ ਵਿੱਚ ਬਦਲ ਲੈਣ, ਤਾਂ ${relPhrase(Z("pa"), k, dir, "pa")} ਕੌਣ ਬੈਠੇ ਹੋਣਗੇ?`,
         ),

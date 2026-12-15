@@ -44,11 +44,14 @@ function ordNum(k: number, lang: Lang): string {
     const suf = t >= 11 && t <= 13 ? "th" : k % 10 === 1 ? "st" : k % 10 === 2 ? "nd" : k % 10 === 3 ? "rd" : "th";
     return `${k}${suf}`;
   }
-  return lang === "hi" ? `${k}वें` : `${k}ਵੇਂ`;
+  if (lang === "hi") return ["", "पहले", "दूसरे", "तीसरे", "चौथे", "पाँचवें", "छठे", "सातवें", "आठवें", "नौवें", "दसवें"][k] ?? `${k}वें`;
+  return ["", "ਪਹਿਲੇ", "ਦੂਜੇ", "ਤੀਜੇ", "ਚੌਥੇ", "ਪੰਜਵੇਂ", "ਛੇਵੇਂ", "ਸੱਤਵੇਂ", "ਅੱਠਵੇਂ", "ਨੌਵੇਂ", "ਦਸਵੇਂ"][k] ?? `${k}ਵੇਂ`;
 }
 
 function ordNom(k: number, lang: Lang): string {
-  return lang === "en" ? ordNum(k, "en") : lang === "hi" ? `${k}वाँ` : `${k}ਵਾਂ`;
+  if (lang === "en") return ordNum(k, "en");
+  if (lang === "hi") return ["", "पहला", "दूसरा", "तीसरा", "चौथा", "पाँचवाँ", "छठा", "सातवाँ", "आठवाँ", "नौवाँ", "दसवाँ"][k] ?? `${k}वाँ`;
+  return ["", "ਪਹਿਲਾ", "ਦੂਜਾ", "ਤੀਜਾ", "ਚੌਥਾ", "ਪੰਜਵਾਂ", "ਛੇਵਾਂ", "ਸੱਤਵਾਂ", "ਅੱਠਵਾਂ", "ਨੌਵਾਂ", "ਦਸਵਾਂ"][k] ?? `${k}ਵਾਂ`;
 }
 
 function personsWord(m: number, lang: Lang): string {
@@ -192,7 +195,7 @@ export function uClueSentence(p: { names: UPuzzle["names"] }, c: UClue, lang: La
 export function uSetup(p: UPuzzle, lang: Lang): string {
   return L(
     lang,
-    "Some persons sit in a row, all facing north. Only some of them are named.",
+    "A group of people sit in a row facing north. The clues name only some of them.",
     "कुछ व्यक्ति एक पंक्ति में उत्तर की ओर मुख करके बैठे हैं। उनमें से केवल कुछ के नाम दिए गए हैं।",
     "ਕੁਝ ਵਿਅਕਤੀ ਇੱਕ ਕਤਾਰ ਵਿੱਚ ਉੱਤਰ ਵੱਲ ਮੂੰਹ ਕਰਕੇ ਬੈਠੇ ਹਨ। ਉਨ੍ਹਾਂ ਵਿੱਚੋਂ ਸਿਰਫ਼ ਕੁਝ ਦੇ ਨਾਂ ਦਿੱਤੇ ਗਏ ਹਨ।",
   );
@@ -318,7 +321,7 @@ function planU(n: number, clues: readonly UClue[], maxTotal: number): UStep[] | 
 
 function stepLines(p: { names: UPuzzle["names"] }, steps: readonly UStep[], lang: Lang): string[] {
   const out: string[] = [];
-  for (const s of steps) {
+  for (const [index, s] of steps.entries()) {
     let line = uClueSentence(p, s.clue, lang);
     if (s.after.length === 2 && s.before.length === 1)
       line += ` ${L(lang, "This can happen in two ways, so we keep two cases.", "ऐसा दो तरह से हो सकता है, इसलिए दो स्थितियाँ बनती हैं।", "ਇਹ ਦੋ ਤਰ੍ਹਾਂ ਹੋ ਸਕਦਾ ਹੈ, ਇਸ ਲਈ ਦੋ ਸਥਿਤੀਆਂ ਬਣਦੀਆਂ ਹਨ।")}`;
@@ -326,7 +329,11 @@ function stepLines(p: { names: UPuzzle["names"] }, steps: readonly UStep[], lang
       line += ` ${L(lang, "Only one case fits this, so the other is ruled out.", "यह केवल एक स्थिति में संभव है, इसलिए दूसरी स्थिति हट जाती है।", "ਇਹ ਸਿਰਫ਼ ਇੱਕ ਸਥਿਤੀ ਵਿੱਚ ਸੰਭਵ ਹੈ, ਇਸ ਲਈ ਦੂਜੀ ਸਥਿਤੀ ਹਟ ਜਾਂਦੀ ਹੈ।")}`;
     else if (s.dropped > 0)
       line += ` ${L(lang, "The other possible place goes against a clue already used.", "दूसरा संभावित स्थान पहले ली गई किसी शर्त के विरुद्ध है।", "ਦੂਜਾ ਸੰਭਵ ਸਥਾਨ ਪਹਿਲਾਂ ਵਰਤੀ ਕਿਸੇ ਸ਼ਰਤ ਦੇ ਉਲਟ ਹੈ।")}`;
-    out.push(line);
+    if (s.clue.t === "GAP") {
+      const m = s.clue.m;
+      line += " " + L(lang, `The positions differ by ${m} + 1 = ${m + 1}.`, `दोनों स्थानों का अंतर ${m} + 1 = ${m + 1} है।`, `ਦੋਵਾਂ ਸਥਾਨਾਂ ਦਾ ਫ਼ਰਕ ${m} + 1 = ${m + 1} ਹੈ।`);
+    }
+    out.push(`\n${L(lang, "Step", "चरण", "ਕਦਮ")} ${index + 1}. ${line}`);
     s.after.forEach((k, i) => {
       const head = s.after.length > 1 ? `${L(lang, "Case", "स्थिति", "ਸਥਿਤੀ")} ${i + 1}: ` : "";
       out.push(`→ ${head}${rowView(p, k, lang)}`);
@@ -404,10 +411,19 @@ export function generateUncertain(focus: UFocus, difficulty: Difficulty, seed: s
     if (difficulty === "Easy" && opened) continue;
     const printed = rng.shuffle(clues);
     const puz = { names };
+    const anchor = clues.find(c => c.t === "MIDDLE" || c.t === "FROM_RIGHT" || (c.t === "COUNT_SIDE" && c.dir === "R"))!;
+    const left = pos[anchor.x]!;
+    const right = total - left + 1;
+    const equation = `${left} + ${right} − 1 = ${total}`;
     const lines = each((lang) =>
       [
+        L(lang, "Number the seats from the left, starting at 1. Leave space for people whose names are missing.", "बाएँ सिरे से सीटें गिनिए। पहली सीट को 1 लिखिए और जिनके नाम नहीं दिए हैं उनके लिए जगह छोड़िए।", "ਖੱਬੇ ਸਿਰੇ ਤੋਂ ਸੀਟਾਂ ਗਿਣੋ। ਪਹਿਲੀ ਸੀਟ ਨੂੰ 1 ਲਿਖੋ ਤੇ ਜਿਨ੍ਹਾਂ ਦੇ ਨਾਂ ਨਹੀਂ ਦਿੱਤੇ ਉਨ੍ਹਾਂ ਲਈ ਥਾਂ ਛੱਡੋ।"),
         ...stepLines(puz, steps, lang),
-        L(lang, `So there are ${total} persons in the row.`, `अतः पंक्ति में ${total} व्यक्ति बैठे हैं।`, `ਇਸ ਲਈ ਕਤਾਰ ਵਿੱਚ ${total} ਵਿਅਕਤੀ ਬੈਠੇ ਹਨ।`),
+        anchor.t === "MIDDLE" ? L(lang, "The middle seat has the same rank from both ends.", "बीच की सीट का स्थान दोनों सिरों से समान होता है।", "ਵਿਚਕਾਰਲੀ ਸੀਟ ਦਾ ਸਥਾਨ ਦੋਵਾਂ ਸਿਰਿਆਂ ਤੋਂ ਇੱਕੋ ਹੁੰਦਾ ਹੈ।") :
+          anchor.t === "COUNT_SIDE" ? L(lang, `Include the person too. The rank from the right is ${anchor.m} + 1 = ${right}.`, `व्यक्ति को भी गिनिए। दाएँ से स्थान ${anchor.m} + 1 = ${right} है।`, `ਵਿਅਕਤੀ ਨੂੰ ਵੀ ਗਿਣੋ। ਸੱਜੇ ਤੋਂ ਸਥਾਨ ${anchor.m} + 1 = ${right} ਹੈ।`) : "",
+        L(lang, `${names[anchor.x]!.en} is at position ${left} from the left and ${right} from the right. Adding the ranks counts the same person twice, so subtract 1. Total = ${equation}.`,
+          `${names[anchor.x]!.hi} का स्थान बाएँ से ${left} और दाएँ से ${right} है। जोड़ने पर एक ही व्यक्ति दो बार गिना जाता है, इसलिए 1 घटाइए। कुल = ${equation}।`,
+          `${names[anchor.x]!.pa} ਦਾ ਸਥਾਨ ਖੱਬੇ ਤੋਂ ${left} ਤੇ ਸੱਜੇ ਤੋਂ ${right} ਹੈ। ਜੋੜਨ ਵੇਲੇ ਇੱਕੋ ਵਿਅਕਤੀ ਦੋ ਵਾਰ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ, ਇਸ ਲਈ 1 ਘਟਾਓ। ਕੁੱਲ = ${equation}।`),
       ].join("\n"),
     );
     return { focus, names, pos, total, clues: printed, steps: [lines] };
@@ -441,7 +457,7 @@ export function uncertainQueries(p: UPuzzle, seed: string, count: number, m: num
   const total = p.total;
   out.push({
     kind: "U_TOTAL",
-    stem: each((lang) => L(lang, "How many persons sit in the row?", "पंक्ति में कुल कितने व्यक्ति बैठे हैं?", "ਕਤਾਰ ਵਿੱਚ ਕੁੱਲ ਕਿੰਨੇ ਵਿਅਕਤੀ ਬੈਠੇ ਹਨ?")),
+    stem: each((lang) => L(lang, "How many people are seated in the entire row?", "पंक्ति में कुल कितने व्यक्ति बैठे हैं?", "ਕਤਾਰ ਵਿੱਚ ਕੁੱਲ ਕਿੰਨੇ ਵਿਅਕਤੀ ਬੈਠੇ ਹਨ?")),
     ...numberOptions(rng, total, m, p.names.length, (v) => String(v)),
     answer: each((lang) => L(lang, `The row has ${total} persons.`, `पंक्ति में ${total} व्यक्ति हैं।`, `ਕਤਾਰ ਵਿੱਚ ${total} ਵਿਅਕਤੀ ਹਨ।`)),
   });
@@ -449,6 +465,7 @@ export function uncertainQueries(p: UPuzzle, seed: string, count: number, m: num
   const pairs = rng.shuffle(p.names.flatMap((_, x) => p.names.map((__, y) => [x, y] as const).filter(([a, b]) => a < b && !given(a, b) && Math.abs(p.pos[a]! - p.pos[b]!) > 2)));
   function addBetween([x, y]: readonly [number, number]) {
     const between = Math.abs(p.pos[x]! - p.pos[y]!) - 1;
+    const gap = `${Math.max(p.pos[x]!, p.pos[y]!)} − ${Math.min(p.pos[x]!, p.pos[y]!)} − 1 = ${between}`;
     out.push({
       kind: "U_BETWEEN",
       stem: each((lang) => L(lang, `How many persons sit between ${n(x, "en")} and ${n(y, "en")}?`, `${n(x, "hi")} और ${n(y, "hi")} के बीच कितने व्यक्ति बैठे हैं?`, `${n(x, "pa")} ਅਤੇ ${n(y, "pa")} ਦੇ ਵਿਚਕਾਰ ਕਿੰਨੇ ਵਿਅਕਤੀ ਬੈਠੇ ਹਨ?`)),
@@ -456,9 +473,9 @@ export function uncertainQueries(p: UPuzzle, seed: string, count: number, m: num
       answer: each((lang) =>
         L(
           lang,
-          `${n(x, "en")} is ${ordNum(p.pos[x]!, "en")} and ${n(y, "en")} is ${ordNum(p.pos[y]!, "en")} from the left end, so ${between} persons sit between them.`,
-          `बाएँ छोर से ${n(x, "hi")} ${ordNum(p.pos[x]!, "hi")} और ${n(y, "hi")} ${ordNum(p.pos[y]!, "hi")} स्थान पर हैं, इसलिए उनके बीच ${between} व्यक्ति बैठे हैं।`,
-          `ਖੱਬੇ ਸਿਰੇ ਤੋਂ ${n(x, "pa")} ${ordNum(p.pos[x]!, "pa")} ਅਤੇ ${n(y, "pa")} ${ordNum(p.pos[y]!, "pa")} ਸਥਾਨ 'ਤੇ ਹਨ, ਇਸ ਲਈ ਉਨ੍ਹਾਂ ਦੇ ਵਿਚਕਾਰ ${between} ਵਿਅਕਤੀ ਬੈਠੇ ਹਨ।`,
+          `From the left, ${n(x, "en")} is at position ${p.pos[x]} and ${n(y, "en")} at position ${p.pos[y]}. Subtract the smaller rank from the larger, then subtract 1 to exclude both endpoints. People between them = ${gap}.`,
+          `बाएँ से ${n(x, "hi")} का स्थान ${p.pos[x]} और ${n(y, "hi")} का स्थान ${p.pos[y]} है। बड़े अंक से छोटा अंक घटाइए। दोनों सिरों को गिनती से बाहर रखने के लिए 1 और घटाइए। बीच में बैठे व्यक्ति = ${gap}।`,
+          `ਖੱਬੇ ਤੋਂ ${n(x, "pa")} ਦਾ ਸਥਾਨ ${p.pos[x]} ਤੇ ${n(y, "pa")} ਦਾ ਸਥਾਨ ${p.pos[y]} ਹੈ। ਵੱਡੇ ਅੰਕ ਵਿੱਚੋਂ ਛੋਟਾ ਅੰਕ ਘਟਾਓ। ਦੋਵਾਂ ਸਿਰਿਆਂ ਨੂੰ ਗਿਣਤੀ ਤੋਂ ਬਾਹਰ ਰੱਖਣ ਲਈ 1 ਹੋਰ ਘਟਾਓ। ਵਿਚਕਾਰ ਬੈਠੇ ਵਿਅਕਤੀ = ${gap}।`,
         ),
       ),
     });

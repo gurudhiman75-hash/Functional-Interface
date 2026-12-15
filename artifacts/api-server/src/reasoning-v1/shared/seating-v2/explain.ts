@@ -1,5 +1,6 @@
 import { idxOf, lineOf, L, cap, freeFacing, type ItemId, type Lang } from "./model";
 import type { Puzzle, Step } from "./puzzle";
+import { relSeat } from "./clues";
 import type { Case } from "./solver";
 import { clueSentence, facesSentence, familyText, facingWord, name } from "./text";
 
@@ -288,8 +289,8 @@ function restSentences(puz: Puzzle, step: Step, lang: Lang): string[] {
 }
 
 export function explanationLines(puz: Puzzle, lang: Lang): string[] {
-  const lines: string[] = [];
-  const lg = legend(puz, lang);
+  const lines: string[] = [startHere(puz, lang)];
+  const lg = puz.ctx.g.cyclic && puz.ctx.g.kind !== "CIRCLE" ? legend(puz, lang) : null;
   if (lg) lines.push(lg);
   const steps = puz.steps;
   steps.forEach((s, i) => {
@@ -306,29 +307,150 @@ export function explanationLines(puz: Puzzle, lang: Lang): string[] {
           ),
         );
       parts.push(...restSentences(puz, s, lang));
-      if (parts.length) lines.push(parts.join(" "));
+      if (parts.length) lines.push(`\n${L(lang, "Step", "चरण", "ਕਦਮ")} ${i + 1}. ${parts.join(" ")}`);
       return;
     }
     const keep = survivors(s);
     parts.push(clueSentence(puz, s.clue!, lang));
+    const move = explainMove(puz, s, lang);
+    if (move) parts.push(move);
+    for (const n of out) {
+      const why = conflict(puz, s, n, lang);
+      if (why) parts.push(why);
+    }
     if (s.before.length > 1 && out.length > 0) parts.push(ruledOutSentence(out, lang, keep.length === 1 && s.after.length > 1 ? 2 : s.after.length));
     if (s.after.length > 1) {
       if (s.after.length > keep.length) parts.push(casesSentence(s.after.length, lang));
       else if (out.length === 0) parts.push(fillSentence(s.after.length, lang));
     }
-    lines.push(parts.join(" "));
+    lines.push(`\n${L(lang, "Step", "चरण", "ਕਦਮ")} ${i + 1}. ${parts.join(" ")}`);
     if (s.after.length === 1) {
       // show the arrangement after a step that fixed something new
       const seatPlaced = s.after[0]!.some((v, k) => v >= 0 && puz.universe.isSeatItem(k));
       const changed = seatPlaced && (s.kind === "PLACE" || s.before.length > 1);
-      if (changed) lines.push(`→ ${lineView(puz, s.after[0]!, lang)}`);
+      if (changed && (s.before.length > 1 || i === 0)) lines.push(`→ ${lineView(puz, s.after[0]!, lang)}`);
     } else {
       const next = steps[i + 1];
       const changes = s.after.length !== s.before.length || out.length > 0 || s.kind === "PLACE";
       if (changes || next?.kind === "REST") lines.push(casesTable(puz, s.after, lang));
     }
   });
-  lines.push(L(lang, "Final arrangement:", "अंतिम व्यवस्था:", "ਅੰਤਿਮ ਤਰਤੀਬ:"));
+  lines.push(L(lang, "\nFinal arrangement", "\nअंतिम व्यवस्था", "\nਅੰਤਿਮ ਤਰਤੀਬ"));
   lines.push(finalTable(puz, lang));
   return lines;
+}
+
+
+function startHere(p: Puzzle, l: Lang): string {
+  const g = p.ctx.g;
+  const draw = g.kind === "RINGS"
+    ? L(l, "Draw two circles. Give seats on the same radius the same number.", "दो वृत्त बनाइए। एक ही सीध में अंदर और बाहर की सीटों को एक ही अंक दीजिए।", "ਦੋ ਚੱਕਰ ਬਣਾਓ। ਇੱਕੋ ਸੇਧ ਵਿੱਚ ਅੰਦਰਲੀ ਤੇ ਬਾਹਰਲੀ ਸੀਟ ਨੂੰ ਇੱਕੋ ਨੰਬਰ ਦਿਓ।")
+    : g.cyclic
+      ? L(l, `Mark ${g.lineLen} seats clockwise. Choose a starting point that fits the clues.`, `घड़ी की दिशा में ${g.lineLen} सीटें बनाइए। संकेतों के अनुसार शुरुआती सीट चुनिए।`, `ਘੜੀ ਦੀ ਦਿਸ਼ਾ ਵਿੱਚ ${g.lineLen} ਸੀਟਾਂ ਬਣਾਓ। ਸੰਕੇਤਾਂ ਮੁਤਾਬਕ ਸ਼ੁਰੂਆਤੀ ਸੀਟ ਚੁਣੋ।`)
+      : g.lines === 2
+        ? L(l, `Draw two rows of ${g.lineLen} seats. Seats in the same column are opposite each other.`, `${g.lineLen} सीटों की दो पंक्तियाँ बनाइए। एक ही स्तंभ की दोनों सीटें आमने-सामने हैं।`, `${g.lineLen} ਸੀਟਾਂ ਦੀਆਂ ਦੋ ਕਤਾਰਾਂ ਬਣਾਓ। ਇੱਕੋ ਕਾਲਮ ਦੀਆਂ ਦੋਵੇਂ ਸੀਟਾਂ ਆਹਮੋ-ਸਾਹਮਣੇ ਹਨ।`)
+        : L(l, `Number the ${g.lineLen} seats from west to east.`, `पश्चिम से पूर्व की ओर ${g.lineLen} सीटों पर क्रम से अंक लिखिए।`, `ਪੱਛਮ ਤੋਂ ਪੂਰਬ ਵੱਲ ${g.lineLen} ਸੀਟਾਂ ਨੂੰ ਕ੍ਰਮਵਾਰ ਨੰਬਰ ਦਿਓ।`);
+  const rule = g.cyclic
+    ? L(l, "For someone facing the centre, left is clockwise and right is anticlockwise. Reverse this for someone facing out.", "केंद्र की ओर मुख हो तो बायाँ घड़ी की दिशा में और दायाँ उसके उलट होता है। बाहर की ओर मुख हो तो दिशाएँ बदल जाती हैं।", "ਕੇਂਦਰ ਵੱਲ ਮੂੰਹ ਹੋਵੇ ਤਾਂ ਖੱਬਾ ਪਾਸਾ ਘੜੀ ਦੀ ਦਿਸ਼ਾ ਵਿੱਚ ਤੇ ਸੱਜਾ ਉਸ ਦੇ ਉਲਟ ਹੁੰਦਾ ਹੈ। ਬਾਹਰ ਵੱਲ ਮੂੰਹ ਹੋਵੇ ਤਾਂ ਦਿਸ਼ਾਵਾਂ ਉਲਟ ਜਾਂਦੀਆਂ ਹਨ।")
+    : L(l, "Use the seated person’s left and right. When they face south, their right is west.", "दायाँ और बायाँ बैठे हुए व्यक्ति के अनुसार देखिए। दक्षिण की ओर मुख हो तो दायाँ हाथ पश्चिम की ओर होता है।", "ਸੱਜਾ ਤੇ ਖੱਬਾ ਪਾਸਾ ਬੈਠੇ ਵਿਅਕਤੀ ਮੁਤਾਬਕ ਦੇਖੋ। ਦੱਖਣ ਵੱਲ ਮੂੰਹ ਹੋਵੇ ਤਾਂ ਸੱਜਾ ਹੱਥ ਪੱਛਮ ਵੱਲ ਹੁੰਦਾ ਹੈ।");
+  if (p.ctx.mode === "NORTH") return draw + " " + L(l, "Everyone faces north, so left is west and right is east.", "सभी उत्तर की ओर देख रहे हैं। बायाँ पश्चिम है और दायाँ पूर्व।", "ਸਾਰਿਆਂ ਦਾ ਮੂੰਹ ਉੱਤਰ ਵੱਲ ਹੈ। ਖੱਬਾ ਪਾਸਾ ਪੱਛਮ ਹੈ ਤੇ ਸੱਜਾ ਪੂਰਬ।");
+  if (p.ctx.mode === "SOUTH") return draw + " " + L(l, "Everyone faces south, so left is east and right is west.", "सभी दक्षिण की ओर देख रहे हैं। बायाँ पूर्व है और दायाँ पश्चिम।", "ਸਾਰਿਆਂ ਦਾ ਮੂੰਹ ਦੱਖਣ ਵੱਲ ਹੈ। ਖੱਬਾ ਪਾਸਾ ਪੂਰਬ ਹੈ ਤੇ ਸੱਜਾ ਪੱਛਮ।");
+  return draw + " " + rule;
+}
+
+// Explain a discarded placement only when the earlier diagram proves the conflict.
+function conflict(p: Puzzle, step: Step, n: number, l: Lang): string {
+  const c = step.clue;
+  if (c?.t !== "REL" && c?.t !== "AREL") return "";
+  const before = step.before[n - 1]!;
+  const env = p.universe.env(before);
+  const origin = env.seat(c.y);
+  if (origin < 0 || env.facing(c.y) < 0) return "";
+  const target = relSeat(p.ctx.g, origin, env.facing(c.y), c.k, c.dir);
+  const y = name(p, c.y, l);
+  if (target === null) {
+    return L(l, `In Case ${n}, moving ${c.k} ${c.k === 1 ? "seat" : "seats"} from ${y} in that direction takes us past the end of the row.`,
+      `स्थिति ${n} में ${y} से उस ओर ${c.k} कदम चलने पर हम पंक्ति से बाहर पहुँच जाएँगे।`,
+      `ਸਥਿਤੀ ${n} ਵਿੱਚ ${y} ਤੋਂ ਉਸ ਪਾਸੇ ${c.k} ਕਦਮ ਚੱਲਣ ਨਾਲ ਅਸੀਂ ਕਤਾਰ ਤੋਂ ਬਾਹਰ ਪਹੁੰਚ ਜਾਵਾਂਗੇ।`);
+  }
+  if (c.t === "REL") {
+    const other = p.persons.find(id => id !== c.x && env.seat(id) === target);
+    if (other) {
+      const a = name(p, c.x, l), b = name(p, other, l);
+      return L(l, `In Case ${n}, ${a} would need the seat already taken by ${b}.`,
+        `स्थिति ${n} में ${a} को उसी सीट पर बैठना होगा जहाँ ${b} पहले से बैठे हैं।`,
+        `ਸਥਿਤੀ ${n} ਵਿੱਚ ${a} ਨੂੰ ਉਸੇ ਸੀਟ ਉੱਤੇ ਬੈਠਣਾ ਪਵੇਗਾ ਜਿੱਥੇ ${b} ਪਹਿਲਾਂ ਹੀ ਬੈਠੇ ਹਨ।`);
+    }
+  }
+  return "";
+}
+
+// Only use information already established at this step, never the hidden solution.
+function explainMove(p: Puzzle, s: Step, l: Lang): string {
+  const c = s.clue;
+  if (!c) return "";
+  if (c.t === "BETWEEN" || c.t === "BETWEEN_DIR") {
+    return L(l, `Count ${c.m} + 1 = ${c.m + 1} steps from the first seat to reach the second.`,
+      `पहली सीट से दूसरी तक पहुँचने के लिए ${c.m} + 1 = ${c.m + 1} कदम गिनिए।`,
+      `ਪਹਿਲੀ ਸੀਟ ਤੋਂ ਦੂਜੀ ਤੱਕ ਪਹੁੰਚਣ ਲਈ ${c.m} + 1 = ${c.m + 1} ਕਦਮ ਗਿਣੋ।`);
+  }
+  if (c.t === "DIFF_FACE" || c.t === "SAME_FACE") {
+    const facts = [c.x, c.y].flatMap(id => {
+      const i = p.universe.index.get("F" + id.slice(1));
+      if (i == null) return [];
+      const f = s.after[0]![i]!;
+      if (f < 0 || !s.after.every(a => a[i] === f) || s.before.every(a => a[i] === f)) return [];
+      return [facesSentence(p, name(p, id, l), f, l)];
+    });
+    return facts.length ? L(l, "So ", "इसलिए ", "ਇਸ ਲਈ ") + facts.join(" ") : "";
+  }
+  if ((c.t !== "REL" && c.t !== "AREL") || !p.persons.includes(c.y)) return "";
+  const g = p.ctx.g;
+  const u = p.universe;
+  const faces = s.after.map(a => a[u.index.get(c.y)!]! < 0 ? -1 : u.env(a).facing(c.y));
+  const f = faces[0];
+  if (f == null || f < 0 || !faces.every(v => v === f)) return "";
+  const forward = (c.dir === "R") === (g.cyclic ? f === 1 : f === 0);
+  const way = g.cyclic
+    ? forward ? L(l, "clockwise", "घड़ी की दिशा में", "ਘੜੀ ਦੀ ਦਿਸ਼ਾ ਵਿੱਚ") : L(l, "anticlockwise", "घड़ी की उलटी दिशा में", "ਘੜੀ ਦੀ ਉਲਟੀ ਦਿਸ਼ਾ ਵਿੱਚ")
+    : forward ? L(l, "east", "पूर्व की ओर", "ਪੂਰਬ ਵੱਲ") : L(l, "west", "पश्चिम की ओर", "ਪੱਛਮ ਵੱਲ");
+  const y = name(p, c.y, l);
+  const gap = c.k - 1;
+  if (g.kind === "ROW" && s.after.length === 1) {
+    const origin = u.env(s.after[0]!).seat(c.y) + 1;
+    const equation = `${origin} ${forward ? "+" : "−"} ${c.k} = ${origin + (forward ? c.k : -c.k)}`;
+    return L(l, `From ${y}’s seat, count ${way}. The required seat is ${equation}.`,
+      `${y} की सीट से ${way} गिनिए। सीट का क्रमांक ${equation} है।`,
+      `${y} ਦੀ ਸੀਟ ਤੋਂ ${way} ਗਿਣੋ। ਸੀਟ ਦਾ ਨੰਬਰ ${equation} ਹੈ।`);
+  }
+  return L(l, `Start at ${y} and move ${c.k} ${c.k === 1 ? "seat" : "seats"} ${way}. ${gap === 0 ? "The seats are adjacent." : `That leaves ${gap} ${gap === 1 ? "seat" : "seats"} in between.`}`,
+    `${y} से ${way} ${c.k} सीट आगे गिनिए। ${gap ? `बीच में ${gap} ${gap === 1 ? "सीट है" : "सीटें हैं"}।` : "दोनों सीटें पास-पास हैं।"}`,
+    `${y} ਤੋਂ ${way} ${c.k} ${c.k === 1 ? "ਸੀਟ" : "ਸੀਟਾਂ"} ਅੱਗੇ ਗਿਣੋ। ${gap ? `ਵਿਚਕਾਰ ${gap} ${gap === 1 ? "ਸੀਟ ਹੈ" : "ਸੀਟਾਂ ਹਨ"}।` : "ਦੋਵੇਂ ਸੀਟਾਂ ਨਾਲੋ-ਨਾਲ ਹਨ।"}`);
+}
+
+export function readAnswer(p: Puzzle, q: import("./queries").Query, l: Lang): string {
+  const order = displayOrder(p, p.solution);
+  const env = p.universe.env(p.solution);
+  const positions = [...new Set(q.about)].filter(id => p.persons.includes(id)).map(id => {
+    const seat = env.seat(id);
+    const label = seatLabel(p, order.indexOf(seat), seat, l);
+    const facing = showsFacingColumn(p) ? ", " + facingWord(p, env.facing(id), l) : "";
+    return `${name(p, id, l)} (${label}${facing})`;
+  });
+  const tip = (() => {
+    switch (q.kind) {
+      case "CHAIN": return L(l, "Find the first person, then count again from that person’s seat using their facing direction.", "पहले अंदर वाले संकेत से व्यक्ति खोजिए। फिर उसी के मुख की दिशा देखकर उसकी सीट से गिनिए।", "ਪਹਿਲਾਂ ਅੰਦਰਲੇ ਸੰਕੇਤ ਤੋਂ ਵਿਅਕਤੀ ਲੱਭੋ। ਫਿਰ ਉਸ ਦੇ ਮੂੰਹ ਦੀ ਦਿਸ਼ਾ ਦੇਖ ਕੇ ਉਸ ਦੀ ਸੀਟ ਤੋਂ ਗਿਣੋ।");
+      case "BETWEEN_COUNT": case "VACANT_BETWEEN": case "GENDER_BETWEEN":
+        return L(l, "Leave out both end seats. Count only what the question asks for in between.", "दोनों सिरों की सीटें छोड़िए। बीच में केवल वही गिनिए जो पूछा गया है।", "ਦੋਵੇਂ ਸਿਰਿਆਂ ਦੀਆਂ ਸੀਟਾਂ ਛੱਡੋ। ਵਿਚਕਾਰ ਸਿਰਫ਼ ਉਹੀ ਗਿਣੋ ਜੋ ਪੁੱਛਿਆ ਹੈ।");
+      case "INTERCHANGE": return L(l, "Swap only the two names. Keep every other seat unchanged.", "केवल दोनों नाम आपस में बदलिए। बाकी सभी को वहीं रहने दीजिए।", "ਸਿਰਫ਼ ਦੋਵੇਂ ਨਾਂ ਆਪਸ ਵਿੱਚ ਬਦਲੋ। ਬਾਕੀ ਸਾਰੇ ਆਪਣੀ ਥਾਂ ਉੱਤੇ ਰਹਿਣਗੇ।");
+      case "ALPHA": return L(l, "Write the new order below the original one. Count matching names in the same column.", "पहले क्रम के नीचे नया क्रम लिखिए। एक ही स्तंभ में जो नाम समान हैं, उन्हें गिनिए।", "ਪਹਿਲੇ ਕ੍ਰਮ ਹੇਠਾਂ ਨਵਾਂ ਕ੍ਰਮ ਲਿਖੋ। ਇੱਕੋ ਕਾਲਮ ਵਿੱਚ ਮਿਲਦੇ ਨਾਂ ਗਿਣੋ।");
+      case "FALSE_STATEMENT": return L(l, "Look for the statement that contradicts the table.", "वह कथन चुनिए जो तालिका से मेल नहीं खाता।", "ਉਹ ਕਥਨ ਚੁਣੋ ਜੋ ਸਾਰਣੀ ਨਾਲ ਮੇਲ ਨਹੀਂ ਖਾਂਦਾ।");
+      case "ATTR_OF": case "WHO_ATTR": case "WHO_REL_ATTR": case "ATTR_REL": case "COMBINATION":
+        return L(l, "Match each name with the details on the same line of the table.", "तालिका में नाम और उससे जुड़ी जानकारी एक ही पंक्ति में पढ़िए।", "ਸਾਰਣੀ ਵਿੱਚ ਨਾਂ ਅਤੇ ਉਸ ਨਾਲ ਜੁੜੀ ਜਾਣਕਾਰੀ ਇੱਕੋ ਲਾਈਨ ਵਿੱਚ ਪੜ੍ਹੋ।");
+      case "NEIGHBOURS": return L(l, "Check the seats immediately on either side.", "दोनों ओर की ठीक अगली सीटें देखिए।", "ਦੋਵੇਂ ਪਾਸੇ ਨਾਲ ਲੱਗਦੀਆਂ ਸੀਟਾਂ ਦੇਖੋ।");
+      default: return "";
+    }
+  })();
+  const evidence = positions.length ? L(l, "Seats", "सीटें", "ਸੀਟਾਂ") + " → " + positions.join(" · ") : "";
+  return [tip, evidence, q.answer[l]].filter(Boolean).join("\n");
 }

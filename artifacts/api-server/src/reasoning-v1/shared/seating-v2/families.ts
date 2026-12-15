@@ -193,8 +193,8 @@ function buildPassage(req: PassageRequest, spec: SeaQlSpec, count: number): SeaP
         question: q.stem,
         options: q.options,
         correctIndex: q.correctIndex,
-        answerLine: q.answer,
-        explanation: each((lang) => `${p.steps[0]![lang]}\n\n${answerWord(lang)}${q.answer[lang]}`),
+        answerLine: q.options[q.correctIndex]!,
+        explanation: each((lang) => `${p.steps[0]![lang]}\n\n${q.answer[lang]}\n\n${answerWord(lang)}${q.options[q.correctIndex]![lang]}`),
       })),
     };
   }

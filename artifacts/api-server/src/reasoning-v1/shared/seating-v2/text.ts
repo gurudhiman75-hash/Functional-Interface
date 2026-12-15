@@ -297,9 +297,9 @@ export function setupText(puz: Puzzle, lang: Lang): string {
     const z = zero ?? 0;
     return L(
       lang,
-      `Some of them face ${zeroWord} and the others face ${oneWord}; exactly ${numWord(z, "en")} of them face ${zeroWord}.`,
-      `इनमें से कुछ का मुख ${zeroWord} की ओर है और बाकी का ${oneWord} की ओर; ठीक ${numWord(z, "hi")} व्यक्तियों का मुख ${zeroWord} की ओर है।`,
-      `ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੁਝ ਦਾ ਮੂੰਹ ${zeroWord} ਵੱਲ ਹੈ ਅਤੇ ਬਾਕੀਆਂ ਦਾ ${oneWord} ਵੱਲ; ਠੀਕ ${numWord(z, "pa")} ਵਿਅਕਤੀਆਂ ਦਾ ਮੂੰਹ ${zeroWord} ਵੱਲ ਹੈ।`,
+      `Exactly ${numWord(z, "en")} face ${zeroWord}. The rest face ${oneWord}.`,
+      `ठीक ${numWord(z, "hi")} व्यक्तियों का मुख ${zeroWord} की ओर है और बाकी का ${oneWord} की ओर।`,
+      `ਠੀਕ ${numWord(z, "pa")} ਵਿਅਕਤੀਆਂ ਦਾ ਮੂੰਹ ${zeroWord} ਵੱਲ ਹੈ ਤੇ ਬਾਕੀਆਂ ਦਾ ${oneWord} ਵੱਲ।`,
     );
   };
   switch (g.kind) {
@@ -493,5 +493,5 @@ export function setupText(puz: Puzzle, lang: Lang): string {
 }
 
 export function cluesHeading(lang: Lang): string {
-  return L(lang, "Study the following information carefully and answer the question.", "निम्नलिखित जानकारी को ध्यान से पढ़कर प्रश्न का उत्तर दीजिए।", "ਹੇਠ ਲਿਖੀ ਜਾਣਕਾਰੀ ਧਿਆਨ ਨਾਲ ਪੜ੍ਹ ਕੇ ਪ੍ਰਸ਼ਨ ਦਾ ਉੱਤਰ ਦਿਓ।");
+  return L(lang, "Use the following clues to determine the seating arrangement.", "नीचे दिए गए संकेतों से बैठने का क्रम तय कीजिए।", "ਹੇਠਾਂ ਦਿੱਤੇ ਸੰਕੇਤਾਂ ਤੋਂ ਬੈਠਣ ਦਾ ਕ੍ਰਮ ਪਤਾ ਕਰੋ।");
 }
