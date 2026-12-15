@@ -1,3 +1,4 @@
+import { coverageDeck } from "./number-system-coverage";
 // Universal deterministic Question Studio execution. The caller is responsible
 // for authenticated admin access and the existing atomic Neon review transaction.
 // This module NEVER writes, approves or publishes questions.
@@ -16,6 +17,7 @@ export type UniversalStudioComputeInput = {
   request: QuestionStudioGenerationRequest;
   count: number;
   selectedCpIds: string[];
+  numberSystemQlIds?: string[];
   examProfileId?: unknown;
   difficultyPreset?: unknown;
   difficultyDistribution?: unknown;
@@ -123,7 +125,27 @@ export async function executeUniversalStudioCompute(
     return questions.map((question, index) => ({ ...question, nativeCompanionRef: { key, index } }));
   };
 
-  if (pkg.engineId === "quant-v4") {
+  if (input.numberSystemQlIds !== undefined) {
+    const ids = input.numberSystemQlIds;
+    if (!Array.isArray(ids) || ids.length !== input.count || new Set(ids).size !== ids.length ||
+        input.selectedCpIds.length || pkg.engineId !== "quant-v4" || request.questionLanguageId || request.patternId)
+      fail("INVALID_NUMBER_COVERAGE", "Expected distinct Number System templates");
+    const { generateNumberSystemEngineBatch } = await import("./quant-number-system");
+    for (const id of ids) {
+      const slot = coverageDeck.find(s => s.qlId === id && s.packageId === pkg.packageId);
+      if (!slot || !pkg.cpIds.includes(slot.cpId))
+        fail("INVALID_NUMBER_COVERAGE", "Template outside the registered package");
+      const draw = { ...request, count: 1, difficulty: undefined, canonicalProblemId: slot.cpId,
+        questionLanguageId: id, seed: String(request.seed) + ":" + id };
+      const batch = await generateNumberSystemEngineBatch(draw);
+      const q = batch?.questions?.[0] as Record<string, unknown> | undefined;
+      if (!q || q.qlId !== id || q.canonicalProblemId !== slot.cpId)
+        fail("NUMBER_COVERAGE_MISMATCH", "Expected " + id);
+      generatedQuestions.push(...tagBatch(draw, [{ ...q, packageId: slot.packageId,
+        selectedCpId: slot.cpId, engineId: pkg.engineId, generationContext: batch?.generationContext }]));
+    }
+    generationContexts.push({ packageId: pkg.packageId, numberSystemQlIds: ids, difficultyFilterApplied: false });
+  } else if (pkg.engineId === "quant-v4") {
     // GEO-001 frozen QLs have checkpoint-specific difficulty availability.
     // Mixed exam profiles cannot assign a Hard slot to a CP with no Hard QLs.
     const supportedDifficultiesByCp = pkg.packageId === "GEO-001" && input.selectedCpIds.length
