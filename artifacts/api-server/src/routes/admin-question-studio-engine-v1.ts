@@ -1,3 +1,4 @@
+import { mixtureWindow } from "../question-studio/mixture-coverage";
 import { coverageWindow } from "../question-studio/number-system-coverage";
 import { randomUUID } from "node:crypto";
 import { Router } from "express";
@@ -431,6 +432,18 @@ router.get("/number-system-coverage", authenticate, requireAdminPermission("cont
     } catch (error) { next(error); }
   });
 
+async function mixtureCursor() {
+  const rows = await sqlClient`select coalesce(max((metadata->'requestSnapshot'->'mixtureCoverage'->>'end')::bigint), 0) as cursor from platform.audit_events where action_key = 'question_studio.generation_run.created' and metadata->'requestSnapshot' ? 'mixtureCoverage'`;
+  return Number(rows[0]?.cursor ?? 0);
+}
+
+router.get("/mixture-coverage", authenticate, requireAdminPermission("content.generation.read"),
+  async (_req, res, next) => {
+    try {
+      res.set("Cache-Control", "no-store").json(mixtureWindow(await mixtureCursor(), 0).progress);
+    } catch (error) { next(error); }
+  });
+
 router.post(
   "/runs",
   authenticate,
@@ -503,7 +516,7 @@ router.post(
       ? validatePackageLanguage(selectedPackage, req.body?.language)
       : normalizeLanguage(req.body?.language);
     const difficulty = selectedPackage
-      ? validatePackageDifficulty(selectedPackage, req.body?.difficulty)
+      ? (packageId === "MAL-001" && req.body?.mixtureCoverage === true ? "Mixed" : validatePackageDifficulty(selectedPackage, req.body?.difficulty))
       : selectedEngineId === "quant-v4"
         ? (asString(req.body?.difficulty) || "Medium")
         : difficultyForRequest(req.body?.difficulty, packageId);
@@ -602,22 +615,29 @@ router.post(
       const generationContexts: Array<Record<string, unknown>> = [];
       let quantPlan: QuantExamProfilePlan | null = null;
 
+      const mixture = req.body?.mixtureCoverage === true;
+      if (mixture && (packageId !== "MAL-001" || selectedCpIds.length || patternId || questionLanguageId ||
+          req.body?.numberSystemCoverage || selectedEngineId !== "quant-v4")) {
+        res.status(400).json({ error: "Mixture coverage requires an unfiltered MAL-001 request" });
+        return;
+      }
       const combined = req.body?.numberSystemCoverage === true;
       if (combined && (selectedEngineId !== "quant-v4" || !["NUM-001", "NUM-002"].includes(packageId ?? "") ||
           selectedCpIds.length || questionLanguageId || patternId)) {
         res.status(400).json({ error: "Full Number System coverage requires an unfiltered Number System request" });
         return;
       }
-      const window = combined ? coverageWindow(await numberCoverageCursor(), count) : undefined;
+      const window = mixture ? mixtureWindow(await mixtureCursor(), count) : combined ? coverageWindow(await numberCoverageCursor(), count) : undefined;
       // One canonical opt-in dispatcher for ALL registered packages. The
       // dedicated compute process does not own Neon, user permissions or
       // publication. Any remote error fails closed without local fallback.
       if (window) {
         generationRequest.seed = seed || runId;
+        if (mixture) generationRequest.difficulty = "Mixed";
         const batches = await Promise.all([...new Set(window.slots.map(s => s.packageId))].map(async owner => {
           const ids = window.slots.filter(s => s.packageId === owner).map(s => s.qlId);
-          const input = { request: { ...generationRequest, packageId: owner, count: ids.length, difficulty: undefined },
-            selectedCpIds: [], count: ids.length, numberSystemQlIds: ids };
+          const input = { request: { ...generationRequest, packageId: owner, count: ids.length, difficulty: mixture ? "Mixed" : undefined },
+            selectedCpIds: [], count: ids.length, ...(mixture ? {mixtureQlIds: ids} : {numberSystemQlIds: ids}) };
           return universalStudioRemoteConfigured()
             ? runUniversalStudioRemote(input)
             : (await import("../question-studio/universal-executor")).executeUniversalStudioCompute(input);
@@ -626,7 +646,7 @@ router.post(
         for (const slot of window.slots) {
           const q = byId.get(slot.qlId);
           if (!q || q.packageId !== slot.packageId || q.canonicalProblemId !== slot.cpId)
-            throw new Error("Number System worker returned incorrect coverage for " + slot.qlId);
+            throw new Error("Coverage worker returned incorrect coverage for " + slot.qlId);
           generatedQuestions.push(q);
         }
         generationContexts.push(...batches.flatMap(b => b.generationContexts));
@@ -657,7 +677,7 @@ router.post(
           selectedCpIds,
           availableCpIds: runtimeMode === "DYNAMIC_CANDIDATE"
             ? selectedPackage?.dynamicCandidateCpIds ?? selectedPackage?.cpIds
-            : selectedPackage?.cpIds,
+            : packageId === "MAL-001" && !selectedCpIds.length ? selectedPackage?.cpIds.filter(id => id !== "MAL-CP-007") : selectedPackage?.cpIds,
           examProfileId: req.body?.examProfileId,
           difficultyPreset: req.body?.difficultyPreset,
           difficultyDistribution: req.body?.difficultyDistribution,
@@ -776,7 +796,7 @@ router.post(
         })()
         : [];
       const requestSnapshot = {
-        ...(window && { numberSystemCoverage: window.progress, coveredQlIds: window.slots.map(s => s.qlId) }),
+        ...(window && { ...(mixture ? {mixtureCoverage:window.progress} : {numberSystemCoverage:window.progress}), coveredQlIds: window.slots.map(s => s.qlId) }),
         ...generationRequest,
         seed: quantPlan?.seed ?? generationRequest.seed,
         difficulty: quantPlan?.requestedDifficulty ?? generationRequest.difficulty,
@@ -801,7 +821,12 @@ router.post(
       const model = quantPlan ? "quant-v4-exam-profile" : selectedEngineId;
 
       await sqlClient.begin(async (tx) => {
-        if (window) {
+        if (mixture && window) {
+          await tx`select pg_advisory_xact_lock(91827, 67)`;
+          const rows = await tx`select coalesce(max((metadata->'requestSnapshot'->'mixtureCoverage'->>'end')::bigint), 0) as cursor from platform.audit_events where action_key = 'question_studio.generation_run.created' and metadata->'requestSnapshot' ? 'mixtureCoverage'`;
+          if (Number(rows[0]?.cursor ?? 0) !== window.progress.start)
+            throw Object.assign(new Error("Another Mixture and Alligation batch was saved. Generate again to continue coverage."), { statusCode: 409 });
+        } else if (window) {
           await tx`select pg_advisory_xact_lock(91827, 268)`;
           const rows = await tx`select coalesce(max((metadata->'requestSnapshot'->'numberSystemCoverage'->>'end')::bigint), 0) as cursor from platform.audit_events where action_key = 'question_studio.generation_run.created' and metadata->'requestSnapshot' ? 'numberSystemCoverage'`;
           if (Number(rows[0]?.cursor ?? 0) !== window.progress.start)
@@ -889,7 +914,7 @@ router.post(
       });
 
       res.status(201).json({
-        ...(window && { numberSystemCoverage: window.progress }),
+        ...(window && (mixture ? {mixtureCoverage:window.progress} : {numberSystemCoverage:window.progress})),
         id: runId,
         publicCode: code,
         status: "review",
