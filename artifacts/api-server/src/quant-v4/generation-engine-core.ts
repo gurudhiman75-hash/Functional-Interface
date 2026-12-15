@@ -56,7 +56,7 @@ import {
 } from "./topics/Arithmetic/subtopics/RatioAndProportion/RAP-003";
 import {
   getPrt001ActiveCanonicalProblemIds,
-  PRT_001_EXPLICIT_REQUEST_CP_IDS,
+  PRT_CP008_ID,
   runPrt001Pipeline,
   type Prt001PilotCanonicalProblemId,
 } from "./topics/Arithmetic/subtopics/Partnership/PRT-001";
@@ -308,9 +308,7 @@ const RUNTIME_PACKAGES: readonly QuantV4PackageDefinition[] = [
     topic: "Arithmetic",
     subtopic: "Partnership",
     label: "Partnership",
-    cpIds: getPrt001ActiveCanonicalProblemIds(),
-    // PRT-CP-008 (exam-gap types) is selectable but never part of the chapter mix
-    explicitRequestCpIds: PRT_001_EXPLICIT_REQUEST_CP_IDS,
+    cpIds: [...getPrt001ActiveCanonicalProblemIds(), PRT_CP008_ID],
     supportedLanguages: MULTILINGUAL_PREVIEW_LANGUAGES,
     run: (cpId, input) =>
       runPrt001Pipeline(cpId as Prt001PilotCanonicalProblemId, {

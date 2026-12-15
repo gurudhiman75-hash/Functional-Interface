@@ -1,3 +1,4 @@
+import { examWording } from "./exam-wording";
 import questionLanguageSource from "../question-language.en.json" assert { type: "json" };
 import questionLanguageHiSource from "../question-language.hi.json" assert { type: "json" };
 import questionLanguagePaSource from "../question-language.pa.json" assert { type: "json" };
@@ -160,6 +161,11 @@ function hashStemSeed(value: string): number {
 }
 
 export function getPrt001QuestionTemplates(questionLanguageId: string, language: Prt001Language = "en"): string[] {
+  return [...examWording(questionLanguageId, language).stems];
+}
+
+// The frozen source libraries retain their original variable contracts.
+function frozenTemplates(questionLanguageId: string, language: Prt001Language = "en"): string[] {
   const baseTemplate = questionLanguages[language].entries[questionLanguageId];
   if (!baseTemplate) throw new Error(`missing ${language} PRT-001 QL: ${questionLanguageId}`);
   return [baseTemplate, ...(stemVariants[language].entries[questionLanguageId] ?? [])];
@@ -168,7 +174,8 @@ export function getPrt001QuestionTemplates(questionLanguageId: string, language:
 export function getPrt001QuestionTemplate(questionLanguageId: string, language: Prt001Language = "en", seed?: string): string {
   const templates = getPrt001QuestionTemplates(questionLanguageId, language);
   if (!seed || templates.length === 1) return templates[0]!;
-  return templates[hashStemSeed(`${seed}:${language}:${questionLanguageId}:stem`) % templates.length]!;
+  // A saved draw must select the same wording variant in all three languages.
+  return templates[hashStemSeed(`${seed}:shared:${questionLanguageId}:stem`) % templates.length]!;
 }
 
 function sameStrings(left: readonly string[], right: readonly string[]): boolean {
@@ -204,7 +211,26 @@ export function validatePrt001PilotLibraries(): string[] {
     if (!sameStrings(Object.keys(variants.entries).sort(), registryIds)) failures.push(`${language} combined stem variants must cover every active QL`);
     for (const questionLanguageId of registryIds) {
       const entry = taskRegistry.entries[questionLanguageId]!;
-      const templates = getPrt001QuestionTemplates(questionLanguageId, language);
+      // The business name is decorative. QL038 spells out both fixed multipliers,
+      // and QL110 asks for C directly using the two terms of the combined ratio.
+      const slots = new Set<string>(entry.requiredVariables);
+      slots.delete("business");
+      if (questionLanguageId === "PRT-QL-038") {
+        slots.delete("capitalRelationB");
+        slots.delete("capitalRelationC");
+      }
+      if (questionLanguageId === "PRT-QL-110") {
+        slots.delete("relationStatement");
+        slots.delete("targetPartner");
+        slots.add("aggregateNumerator");
+        slots.add("aggregateDenominator");
+      }
+      const active = getPrt001QuestionTemplates(questionLanguageId, language);
+      if (active.length !== 3 || new Set(active).size !== 3) failures.push(`${language}:${questionLanguageId} needs three distinct active stems`);
+      for (const stem of active) {
+        if (!sameStrings(extractPrt001Placeholders(stem), [...slots])) failures.push(`${language}:${questionLanguageId} active stem variables do not match`);
+      }
+      const templates = frozenTemplates(questionLanguageId, language);
       if (templates.length !== 3) failures.push(`${language}:${questionLanguageId} must have exactly three authored stem skeletons`);
       if (new Set(templates).size !== templates.length) failures.push(`${language}:${questionLanguageId} has duplicate stem skeletons`);
       for (const template of templates) {

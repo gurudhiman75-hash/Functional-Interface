@@ -124,7 +124,7 @@ function partnerExpr(c: Ctx, i: number, timeline: boolean): string {
 function weightsLine(c: Ctx, timeline: boolean, only?: readonly number[]): string {
   const idx = only ?? c.P.map((_, i) => i);
   const body = idx.map((i) => partnerExpr(c, i, timeline)).join("; ");
-  return c.t(`Capital × months: ${body}.`, `पूंजी × महीने: ${body}।`, `ਪੂੰਜੀ × ਮਹੀਨੇ: ${body}।`);
+  return c.t(`Capital × months for each partner = ${body}.`, `हर साझेदार की पूंजी × महीने = ${body}।`, `ਹਰ ਭਾਈਵਾਲ ਦੀ ਪੂੰਜੀ × ਮਹੀਨੇ = ${body}।`);
 }
 
 function ratioText(values: readonly Rational[]): { text: string; ratio: bigint[]; g: bigint | null } {
@@ -167,9 +167,9 @@ function sameTimeLine(c: Ctx, label: "profit" | "loss" = "profit"): string {
     );
   }
   return c.t(
-    `${two ? "Both" : "All"} invested for the same time, so profit ratio = capital ratio = ${caps$} = ${ratio}.`,
-    `${two ? "दोनों" : "सभी"} का समय बराबर है, इसलिए लाभ अनुपात = पूंजी अनुपात = ${caps$} = ${ratio}।`,
-    `${two ? "ਦੋਹਾਂ" : "ਸਾਰਿਆਂ"} ਦਾ ਸਮਾਂ ਬਰਾਬਰ ਹੈ, ਇਸ ਲਈ ਮੁਨਾਫ਼ਾ ਅਨੁਪਾਤ = ਪੂੰਜੀ ਅਨੁਪਾਤ = ${caps$} = ${ratio}।`,
+    `Profit ratio = ${caps$} = ${ratio}.`,
+    `मुनाफे का अनुपात = ${caps$} = ${ratio}।`,
+    `ਮੁਨਾਫ਼ੇ ਦਾ ਅਨੁਪਾਤ = ${caps$} = ${ratio}।`,
   );
 }
 
@@ -438,7 +438,13 @@ function done(c: Ctx, lines: (string | null | undefined)[], v: Rational | readon
     if (c.ans.kind !== "RATIONAL" || !equalRational(c.ans.exact, v as Rational)) return null;
   }
   const out = lines.filter((l): l is string => Boolean(l));
-  out.push(answerLine(c));
+  // Keep a separate conclusion only when the last calculation needs one.
+  if (out.length === 1 && out[0]!.replace(/[.।]$/, "").endsWith(c.ans.display)) {
+    const cut = out[0]!.search(/[।.] /);
+    if (cut > 0) out.splice(0, 1, out[0]!.slice(0, cut + 1), out[0]!.slice(cut + 2));
+  }
+  const last = out.at(-1) ?? "";
+  if (out.length < 2 || !last.replace(/[.।]$/, "").endsWith(c.ans.display)) out.push(answerLine(c));
   return { lines: out, value: v };
 }
 
@@ -629,7 +635,22 @@ const changer = (c: Ctx) => find(c, (p) => p.capitalSegments.length > 1);
 
 const B: Record<string, Builder> = {
   /* ---- CP-001: equal periods ---- */
-  findProfitRatioFromCapitals: ratioOnly(false),
+  findProfitRatioFromCapitals: (c) => {
+    if (!sameTime(c)) return null;
+    const capitals = c.P.map((_, i) => capOf(c, i));
+    const { g, ratio } = ratioText(capitals);
+    if (!g) return ratioOnly(false)(c);
+    const division = capitals.map(v => `(${money(v)} ÷ ${fmtInt(g)})`).join(" : ");
+    return done(c, [
+      c.t("Both partners invested for the same time, so they share the profit in the ratio of their investments.",
+        "दोनों ने बराबर समय के लिए पैसे लगाए, इसलिए लाभ उनकी पूंजी के अनुपात में बँटेगा।",
+        "ਦੋਵਾਂ ਨੇ ਬਰਾਬਰ ਸਮੇਂ ਲਈ ਪੈਸੇ ਲਾਏ, ਇਸ ਲਈ ਮੁਨਾਫ਼ਾ ਉਨ੍ਹਾਂ ਦੀ ਪੂੰਜੀ ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਵੰਡਿਆ ਜਾਵੇਗਾ।"),
+      c.t(`Divide both amounts by ${fmtInt(g)} to simplify the ratio.`,
+        `अनुपात सरल करने के लिए दोनों रकमों को ${fmtInt(g)} से भाग दें।`,
+        `ਅਨੁਪਾਤ ਸਰਲ ਕਰਨ ਲਈ ਦੋਵਾਂ ਰਕਮਾਂ ਨੂੰ ${fmtInt(g)} ਨਾਲ ਵੰਡੋ।`),
+      `${division} = ${ratio.join(":")}`,
+    ], ratio);
+  },
   findPartnerShareFromTotalProfitAndCapitals: forwardShare(false),
   findTotalProfitFromPartnerShareAndCapitals: totalFromShare(false),
   findProfitDifferenceFromTotalProfitAndCapitals: difference(false),
@@ -663,7 +684,7 @@ const B: Record<string, Builder> = {
     const ck = need(c, capOf(c, k));
     const v = mul(ck, R(c.ratio[i]!, c.ratio[k]!));
     return done(c, [
-      c.t(`For the same time, capital ratio = profit ratio, so ${c.ids[i]} : ${c.ids[k]} = ${c.ratio[i]} : ${c.ratio[k]}.`,
+      c.t(`Both invested for the same period. Their investments are therefore in the same ratio as their profit shares: ${c.ids[i]} : ${c.ids[k]} = ${c.ratio[i]} : ${c.ratio[k]}.`,
         `समय बराबर होने पर पूंजी अनुपात = लाभ अनुपात, इसलिए ${c.ids[i]} : ${c.ids[k]} = ${c.ratio[i]} : ${c.ratio[k]}।`,
         `ਸਮਾਂ ਬਰਾਬਰ ਹੋਣ ਤੇ ਪੂੰਜੀ ਅਨੁਪਾਤ = ਮੁਨਾਫ਼ਾ ਅਨੁਪਾਤ, ਇਸ ਲਈ ${c.ids[i]} : ${c.ids[k]} = ${c.ratio[i]} : ${c.ratio[k]}।`),
       c.t(`${c.ids[i]}'s capital = ${money(ck)} × ${c.ratio[i]}/${c.ratio[k]} = ${money(v)}.`,
@@ -686,7 +707,9 @@ const B: Record<string, Builder> = {
     const s = c.ids.map((id) => need(c, c.sol.distributedShares[id]!));
     const r = normalizeRatio(s);
     return done(c, [
-      c.t(`For the same time, capital ratio = profit ratio.`, `समय बराबर होने पर पूंजी अनुपात = लाभ अनुपात।`, `ਸਮਾਂ ਬਰਾਬਰ ਹੋਣ ਤੇ ਪੂੰਜੀ ਅਨੁਪਾਤ = ਮੁਨਾਫ਼ਾ ਅਨੁਪਾਤ।`),
+      c.t("Both partners invested for the same period. Their investments are in the same ratio as their profits. Reduce the two amounts to their simplest ratio.",
+        "दोनों ने बराबर समय के लिए पैसे लगाए। इसलिए दोनों के लाभ का अनुपात ही उनकी पूंजी का अनुपात है। इसे सरल करें।",
+        "ਦੋਵਾਂ ਨੇ ਬਰਾਬਰ ਸਮੇਂ ਲਈ ਪੈਸੇ ਲਾਏ। ਇਸ ਲਈ ਦੋਵਾਂ ਦੇ ਮੁਨਾਫ਼ੇ ਦਾ ਅਨੁਪਾਤ ਹੀ ਉਨ੍ਹਾਂ ਦੀ ਪੂੰਜੀ ਦਾ ਅਨੁਪਾਤ ਹੈ। ਇਸ ਨੂੰ ਸਰਲ ਕਰੋ।"),
       c.t(`Capital ratio = ${s.map(money).join(" : ")} = ${r.join(":")}.`, `पूंजी अनुपात = ${s.map(money).join(" : ")} = ${r.join(":")}।`, `ਪੂੰਜੀ ਅਨੁਪਾਤ = ${s.map(money).join(" : ")} = ${r.join(":")}।`),
     ], r);
   },
@@ -697,7 +720,9 @@ const B: Record<string, Builder> = {
     const total = sumRationals(c.P.map((_, j) => capOf(c, j)));
     const v = mul(total, R(c.ratio[i]!, c.sum));
     return done(c, [
-      c.t(`For the same time, capital ratio = profit ratio = ${c.ratio.join(":")}.`, `समय बराबर होने पर पूंजी अनुपात = लाभ अनुपात = ${c.ratio.join(":")}।`, `ਸਮਾਂ ਬਰਾਬਰ ਹੋਣ ਤੇ ਪੂੰਜੀ ਅਨੁਪਾਤ = ਮੁਨਾਫ਼ਾ ਅਨੁਪਾਤ = ${c.ratio.join(":")}।`),
+      c.t(`With equal investment periods, the capital ratio is the profit ratio, ${c.ratio.join(":")}. Divide the total capital into ${c.ratio.join(" + ")} = ${c.sum} parts.`,
+        `समय बराबर है, इसलिए पूंजी का अनुपात भी ${c.ratio.join(":")} है। कुल पूंजी के ${c.ratio.join(" + ")} = ${c.sum} बराबर भाग करें।`,
+        `ਸਮਾਂ ਬਰਾਬਰ ਹੈ, ਇਸ ਲਈ ਪੂੰਜੀ ਦਾ ਅਨੁਪਾਤ ਵੀ ${c.ratio.join(":")} ਹੈ। ਕੁੱਲ ਪੂੰਜੀ ਦੇ ${c.ratio.join(" + ")} = ${c.sum} ਬਰਾਬਰ ਹਿੱਸੇ ਕਰੋ।`),
       c.t(`${c.ids[i]}'s capital = ${frac(c.ratio[i]!, c.sum)} × ${money(total)} = ${money(v)}.`,
         `${c.ids[i]} की पूंजी = ${frac(c.ratio[i]!, c.sum)} × ${money(total)} = ${money(v)}।`,
         `${c.ids[i]} ਦੀ ਪੂੰਜੀ = ${frac(c.ratio[i]!, c.sum)} × ${money(total)} = ${money(v)}।`),
@@ -1053,7 +1078,10 @@ const B: Record<string, Builder> = {
     const si = sub(fi.value, sal);
     const r = normalizeRatio(i === 0 ? [si, fk.value] : [fk.value, si]);
     return done(c, [
-      c.t(`Remove the salary: ${c.ids[i]}'s profit share = ${money(fi.value)} − ${money(sal)} = ${money(si)}.`,
+      c.t("The salary was paid separately. Compare only the amounts left after subtracting it.",
+        "वेतन अलग से मिला था। उसे घटाकर दोनों के लाभ की तुलना करें।",
+        "ਤਨਖ਼ਾਹ ਵੱਖਰੀ ਮਿਲੀ ਸੀ। ਇਸ ਨੂੰ ਘਟਾ ਕੇ ਦੋਵਾਂ ਦੇ ਮੁਨਾਫ਼ੇ ਦੀ ਤੁਲਨਾ ਕਰੋ।"),
+      c.t(`${c.ids[i]}'s profit share = ${money(fi.value)} − ${money(sal)} = ${money(si)}.`,
         `वेतन हटाएँ: ${c.ids[i]} का लाभ-हिस्सा = ${money(fi.value)} − ${money(sal)} = ${money(si)}।`,
         `ਤਨਖਾਹ ਹਟਾਓ: ${c.ids[i]} ਦਾ ਮੁਨਾਫ਼ਾ-ਹਿੱਸਾ = ${money(fi.value)} − ${money(sal)} = ${money(si)}।`),
       c.t(`Ratio = ${money(i === 0 ? si : fk.value)} : ${money(i === 0 ? fk.value : si)} = ${r.join(":")}.`,
@@ -1080,9 +1108,9 @@ const B: Record<string, Builder> = {
     const v = mul(pool, R(r[i]!, sum));
     const pl = poolLine(c);
     return done(c, [
-      c.t(`Capital ratio = ${caps.map(money).join(" : ")} = ${capR.join(":")}. ${c.ids[s]} gets only ${sm(m)} of the normal share: ${capR[s]} × ${sm(m)} = ${sm(adj[s]!)}.`,
-        `पूंजी अनुपात = ${caps.map(money).join(" : ")} = ${capR.join(":")}। ${c.ids[s]} को सामान्य हिस्से का केवल ${sm(m)} मिलता है: ${capR[s]} × ${sm(m)} = ${sm(adj[s]!)}।`,
-        `ਪੂੰਜੀ ਅਨੁਪਾਤ = ${caps.map(money).join(" : ")} = ${capR.join(":")}। ${c.ids[s]} ਨੂੰ ਆਮ ਹਿੱਸੇ ਦਾ ਸਿਰਫ਼ ${sm(m)} ਮਿਲਦਾ ਹੈ: ${capR[s]} × ${sm(m)} = ${sm(adj[s]!)}।`),
+      c.t(`Capital ratio = ${caps.map(money).join(" : ")} = ${capR.join(":")}. ${c.ids[s]} counts for ${sm(m)} of the original number of parts: ${capR[s]} × ${sm(m)} = ${sm(adj[s]!)}.`,
+        `पूंजी अनुपात = ${caps.map(money).join(" : ")} = ${capR.join(":")}। ${c.ids[s]} की पूंजी का केवल ${sm(m)} भाग गिनें: ${capR[s]} × ${sm(m)} = ${sm(adj[s]!)}।`,
+        `ਪੂੰਜੀ ਅਨੁਪਾਤ = ${caps.map(money).join(" : ")} = ${capR.join(":")}। ${c.ids[s]} ਦੀ ਪੂੰਜੀ ਦਾ ਸਿਰਫ਼ ${sm(m)} ਹਿੱਸਾ ਗਿਣੋ: ${capR[s]} × ${sm(m)} = ${sm(adj[s]!)}।`),
       c.t(`New ratio = ${adj.map(sm).join(" : ")} = ${r.join(":")}.`, `नया अनुपात = ${adj.map(sm).join(" : ")} = ${r.join(":")}।`, `ਨਵਾਂ ਅਨੁਪਾਤ = ${adj.map(sm).join(" : ")} = ${r.join(":")}।`),
       pl,
       c.t(`${c.ids[i]}'s share = ${r[i]}/${sum} × ${money(pool)} = ${money(v)}.`, `${c.ids[i]} का हिस्सा = ${r[i]}/${sum} × ${money(pool)} = ${money(v)}।`, `${c.ids[i]} ਦਾ ਹਿੱਸਾ = ${r[i]}/${sum} × ${money(pool)} = ${money(v)}।`),
@@ -1213,12 +1241,16 @@ function perUnitRatio(c: Ctx, want: "capital" | "time"): Result | null {
   const body = `${divs}${scaleText}${tail}`;
   if (want === "capital") {
     return done(c, [
-      c.t(`Profit = capital × time, so capital = profit ÷ time.`, `लाभ = पूंजी × समय, इसलिए पूंजी = लाभ ÷ समय।`, `ਮੁਨਾਫ਼ਾ = ਪੂੰਜੀ × ਸਮਾਂ, ਇਸ ਲਈ ਪੂੰਜੀ = ਮੁਨਾਫ਼ਾ ÷ ਸਮਾਂ।`),
+      c.t("Profit shares are proportional to investment times duration. Divide each profit share by its time to compare the investments.",
+        "लाभ का हिस्सा पूंजी और समय के गुणनफल के अनुपात में होता है। पूंजी की तुलना के लिए हर हिस्से को उसके समय से भाग दें।",
+        "ਮੁਨਾਫ਼ਾ ਪੂੰਜੀ ਤੇ ਸਮੇਂ ਦੇ ਗੁਣਨਫਲ ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਵੰਡਿਆ ਜਾਂਦਾ ਹੈ। ਪੂੰਜੀ ਦੀ ਤੁਲਨਾ ਲਈ ਹਰ ਹਿੱਸੇ ਨੂੰ ਉਸ ਦੇ ਸਮੇਂ ਨਾਲ ਵੰਡੋ।"),
       c.t(`Capital ratio = ${body}.`, `पूंजी अनुपात = ${body}।`, `ਪੂੰਜੀ ਅਨੁਪਾਤ = ${body}।`),
     ], out);
   }
   return done(c, [
-    c.t(`Profit = capital × time, so time = profit ÷ capital.`, `लाभ = पूंजी × समय, इसलिए समय = लाभ ÷ पूंजी।`, `ਮੁਨਾਫ਼ਾ = ਪੂੰਜੀ × ਸਮਾਂ, ਇਸ ਲਈ ਸਮਾਂ = ਮੁਨਾਫ਼ਾ ÷ ਪੂੰਜੀ।`),
+    c.t("A larger investment earns more in the same time. To compare how long each partner invested, divide each profit share by the corresponding capital.",
+      "बराबर समय में अधिक पूंजी पर अधिक लाभ मिलता है। समय की तुलना के लिए हर साझेदार के लाभ को उसकी पूंजी से भाग दें।",
+      "ਬਰਾਬਰ ਸਮੇਂ ਵਿੱਚ ਵੱਧ ਪੂੰਜੀ ਦਾ ਮੁਨਾਫ਼ਾ ਵੱਧ ਹੁੰਦਾ ਹੈ। ਸਮੇਂ ਦੀ ਤੁਲਨਾ ਲਈ ਹਰ ਸਾਂਝੀਦਾਰ ਦੇ ਮੁਨਾਫ਼ੇ ਨੂੰ ਉਸ ਦੀ ਪੂੰਜੀ ਨਾਲ ਵੰਡੋ।"),
     lead,
     c.t(`Time ratio = ${body}.`, `समय अनुपात = ${body}।`, `ਸਮਾਂ ਅਨੁਪਾਤ = ${body}।`),
   ], out);
@@ -1317,18 +1349,15 @@ function relationShare(c: Ctx): Result | null {
   const k = BigInt(m[1]!), j = BigInt(m[2]!), d = BigInt(m[3]!);
   if (j !== d) return null;
   const [a, b, p] = c.ids;
-  const total = R(k + d, d);
   const share = R(d, k + d);
   const v = mul(c.G, share);
-  const rel = `(${k} × ${p} − ${j} × ${a})/${d}`;
-  const kd = sm(R(k, d));
   return done(c, [
-    c.t(`Time is equal, so profit is shared by capital. Total capital = ${a} + ${rel} + ${p} = ${a} + ${kd} × ${p} − ${a} + ${p} = ${sm(total)} × ${p}.`,
-      `समय बराबर है, इसलिए लाभ पूंजी के अनुपात में बँटेगा। कुल पूंजी = ${a} + ${rel} + ${p} = ${a} + ${kd} × ${p} − ${a} + ${p} = ${sm(total)} × ${p}।`,
-      `ਸਮਾਂ ਬਰਾਬਰ ਹੈ, ਇਸ ਲਈ ਮੁਨਾਫ਼ਾ ਪੂੰਜੀ ਅਨੁਸਾਰ ਵੰਡਿਆ ਜਾਵੇਗਾ। ਕੁੱਲ ਪੂੰਜੀ = ${a} + ${rel} + ${p} = ${a} + ${kd} × ${p} − ${a} + ${p} = ${sm(total)} × ${p}।`),
-    c.t(`${a} cancels out, so ${p}'s part of the capital is ${p} ÷ (${sm(total)} × ${p}) = ${sm(share)}, whatever the other capitals are.`,
-      `${a} कट जाता है, इसलिए बाकी पूंजी कुछ भी हो, ${p} का पूंजी में भाग = ${p} ÷ (${sm(total)} × ${p}) = ${sm(share)}।`,
-      `${a} ਕੱਟ ਜਾਂਦਾ ਹੈ, ਇਸ ਲਈ ਬਾਕੀ ਪੂੰਜੀ ਕੁਝ ਵੀ ਹੋਵੇ, ${p} ਦਾ ਪੂੰਜੀ ਵਿੱਚ ਹਿੱਸਾ = ${p} ÷ (${sm(total)} × ${p}) = ${sm(share)}।`),
+    c.t(`If ${p} invested ${d} parts, ${a} and ${b} together invested ${k} parts.`,
+      `यदि ${p} की पूंजी ${d} भाग है, तो ${a} और ${b} की कुल पूंजी ${k} भाग है।`,
+      `ਜੇ ${p} ਦੀ ਪੂੰਜੀ ${d} ਹਿੱਸੇ ਹੈ, ਤਾਂ ${a} ਤੇ ${b} ਦੀ ਸਾਂਝੀ ਪੂੰਜੀ ${k} ਹਿੱਸੇ ਹੈ।`),
+    c.t(`All three invested for the same time, so divide the profit into ${k} + ${d} = ${k+d} parts.`,
+      `तीनों ने बराबर समय के लिए निवेश किया, इसलिए लाभ के ${k} + ${d} = ${k+d} बराबर भाग करें।`,
+      `ਤਿੰਨਾਂ ਨੇ ਬਰਾਬਰ ਸਮੇਂ ਲਈ ਪੈਸੇ ਲਾਏ, ਇਸ ਲਈ ਮੁਨਾਫ਼ੇ ਦੇ ${k} + ${d} = ${k+d} ਬਰਾਬਰ ਹਿੱਸੇ ਕਰੋ।`),
     c.t(`${p}'s share = ${sm(share)} × ${money(c.G)} = ${money(v)}.`, `${p} का हिस्सा = ${sm(share)} × ${money(c.G)} = ${money(v)}।`, `${p} ਦਾ ਹਿੱਸਾ = ${sm(share)} × ${money(c.G)} = ${money(v)}।`),
   ], v);
 }
@@ -1389,6 +1418,7 @@ export function renderPrt001NativeExplanation(input: {
   solution: Prt001Solution;
   answer: Prt001TaskAnswer;
   stem: string;
+  reason?: string;
 }): string[] | null {
   const { parameters: p, solution: sol, answer: ans } = input;
   if (PRT_NATIVE_SKIP.has(p.questionLanguageId)) return null;
@@ -1423,6 +1453,16 @@ export function renderPrt001NativeExplanation(input: {
     lines[0] = t(`${n} years = ${m} months. `, `${n} वर्ष = ${m} महीने। `, `${n} ਸਾਲ = ${m} ਮਹੀਨੇ। `) + lines[0];
   }
   const max = lang === "en" ? 430 : 520;
+  if (input.reason) {
+    if (lines.at(-1) === answerLine(c) && lines.slice(0, -1).join(" ").includes(ans.display)) lines.pop();
+    if (["001", "002", "044", "045", "050", "060", "063", "072"].includes(p.questionLanguageId.slice(-3))
+        && lines.length > 1 && !/\d/.test(lines[0]!)) lines.shift();
+    lines.unshift(input.reason);
+    if (lines.length > 5) {
+      const i = lines.findIndex((line, j) => j > 0 && line.length + lines[j - 1]!.length + 1 <= max);
+      if (i > 0) lines.splice(i - 1, 2, lines[i - 1] + " " + lines[i]);
+    }
+  }
   if (lines.length < 2 || lines.length > 5 || lines.some((l) => l.length > max || /[{}]/.test(l))) return null;
   if (!lines.join(" ").includes(ans.display)) return null;
   return lines;

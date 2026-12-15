@@ -1,3 +1,4 @@
+import { examWording } from "./exam-wording";
 import { generatePrt001AdvancedParameters } from "./advanced-parameter-generator";
 import { generatePrt001E1Parameters, isPrt001E1SolveMode } from "./e1-parameter-generator";
 import { generatePrt001E2Parameters, isPrt001E2SolveMode } from "./e2-parameter-generator";
@@ -56,9 +57,15 @@ import {
   type Prt001QuestionPackage,
 } from "./types";
 
+// The bundled JSON registry is static. Each generated question is still verified below.
+let registryValidated = false;
+
 export function runPrt001PilotPipeline(input: { questionLanguageId?: string; seed?: string; language?: Prt001Language } = {}): Prt001QuestionPackage {
-  const libraryFailures = validatePrt001PilotLibraries();
-  if (libraryFailures.length > 0) throw new Error(libraryFailures.join("\n"));
+  if (!registryValidated) {
+    const libraryFailures = validatePrt001PilotLibraries();
+    if (libraryFailures.length > 0) throw new Error(libraryFailures.join("\n"));
+    registryValidated = true;
+  }
   const language = input.language ?? "en";
   const questionLanguageId = input.questionLanguageId ?? getPrt001QuestionLanguageIds()[0]!;
   const seed = input.seed ?? `prt-001:${questionLanguageId}:default`;
@@ -129,7 +136,9 @@ export function runPrt001PilotPipeline(input: { questionLanguageId?: string; see
                 : isE1
                   ? independentlySolvePrt001E1Task(parameters, verification)
                   : independentlySolvePrt001Task(parameters, verification);
+  const wording = examWording(questionLanguageId, language);
   const stem = renderPrt001Template(getPrt001QuestionTemplate(questionLanguageId, language, seed), parameters.renderVariables);
+  const reason = renderPrt001Template(wording.reason, parameters.renderVariables);
   const rawExplanationLines = isE13
     ? renderPrt001E13Explanation({ parameters, solution, answer: taskAnswer })
     : isE8
@@ -147,7 +156,7 @@ export function runPrt001PilotPipeline(input: { questionLanguageId?: string; see
                 : isE1
                   ? renderPrt001E1Explanation({ parameters, solution, answer: taskAnswer })
                   : renderPrt001Explanation({ parameters, solution, answer: taskAnswer });
-  const nativeLines = renderPrt001NativeExplanation({ parameters, solution, answer: taskAnswer, stem });
+  const nativeLines = renderPrt001NativeExplanation({ parameters, solution, answer: taskAnswer, stem, reason });
   const explanationLines = (
     nativeLines ??
     polishPrt001LocalizedExplanation({ parameters, solution, answer: taskAnswer, lines: rawExplanationLines })
@@ -206,7 +215,7 @@ export function runPrt001PilotPipeline(input: { questionLanguageId?: string; see
 
 export function getPrt001ActiveCanonicalProblemIds(): readonly Prt001PilotCanonicalProblemId[] { return PRT_001_CP_IDS; }
 
-/** PRT-CP-008 exam-gap types: served only when that CP or one of its QLs is asked for by name. */
+/** Legacy selector list. Chapter Mix also includes CP008. */
 export const PRT_001_EXPLICIT_REQUEST_CP_IDS = [PRT_CP008_ID] as const;
 
 export function runPrt001Pipeline(cpId: Prt001PilotCanonicalProblemId | typeof PRT_CP008_ID, input: { difficultyBand?: Prt001Difficulty; language?: Prt001Language; questionLanguageId?: string; seed?: string } = {}): Prt001QuestionPackage | PrtCp008Package {

@@ -1,3 +1,4 @@
+import { runPrt001Pipeline } from "../quant-v4/topics/Arithmetic/subtopics/Partnership/PRT-001/foundation/pipeline";
 import { presentSapPackage } from "../quant-v4/topics/Arithmetic/subtopics/SimplificationAndApproximation/exam-presentation";
 import { replaySapQuestionStudioSource } from "../quant-v4/topics/Arithmetic/subtopics/SimplificationAndApproximation/question-studio-adapter";
 import { localizeSapQuestionPackage } from "../quant-v4/topics/Arithmetic/subtopics/SimplificationAndApproximation/localization/runtime";
@@ -185,6 +186,20 @@ export async function nativeLocalizedQuestion(
       options: [...pkg.options],
       correctIndex: pkg.correctIndex,
     };
+  }
+  // A saved Partnership seed already identifies one draw. Rebuilding a batch
+  // would replay every earlier slot and could attach a different CP or seed.
+  if (packageId === "PRT-001") {
+    if (!/^PRT-CP-00[1-8]$/.test(cpId) || !/^PRT-QL-\d{3}$/.test(qlId)) {
+      throw new Error("NATIVE_LOCALIZATION_PRT_SELECTOR_INVALID");
+    }
+    const pkg = runPrt001Pipeline(cpId as Parameters<typeof runPrt001Pipeline>[0], {
+      questionLanguageId: qlId, seed, language,
+    });
+    if (!pkg.validation.valid || pkg.canonicalProblemId !== cpId || pkg.questionLanguageId !== qlId || pkg.seed !== seed) {
+      throw new Error("NATIVE_LOCALIZATION_REGENERATED_IDENTITY_DRIFT");
+    }
+    return nativeSourceQuestion(toQuestionStudioPreview(pkg, { seed }));
   }
   // MAL-001 persists a *per-question* seed from its standard batch adapter.
   // Calling the batch API here would append another :CP:index suffix and

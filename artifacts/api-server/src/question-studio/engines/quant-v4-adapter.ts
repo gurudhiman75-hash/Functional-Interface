@@ -625,14 +625,13 @@ export const quantV4QuestionStudioAdapter: QuestionStudioEngineAdapter = {
 
     // The shared planner requests exam-gap CPs explicitly, like other selectable CPs.
     const prtPackage = packages.find((pkg) => pkg.packageId === "PRT-001");
-    if (prtPackage?.enabled && !prtPackage.cpIds.includes(PRT_CP008_ID)) {
+    if (prtPackage?.enabled) {
       Object.assign(prtPackage, {
-        cpIds: [...prtPackage.cpIds, PRT_CP008_ID],
         metadata: {
           ...(prtPackage.metadata ?? {}),
           cpTitles: {
             ...((prtPackage.metadata as { cpTitles?: Record<string, string> } | undefined)?.cpTitles ?? {}),
-            [PRT_CP008_ID]: `${PRT_CP008_ID} · exam-gap types`,
+            [PRT_CP008_ID]: `${PRT_CP008_ID} · Mixed partnership problems`,
           },
         },
       });
