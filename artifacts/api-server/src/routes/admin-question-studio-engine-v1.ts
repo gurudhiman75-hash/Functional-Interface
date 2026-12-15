@@ -1,3 +1,4 @@
+import { coverageWindow } from "../question-studio/number-system-coverage";
 import { randomUUID } from "node:crypto";
 import { Router } from "express";
 
@@ -417,6 +418,19 @@ router.get(
   },
 );
 
+// Audit history survives review queue cleanup. All editors share one cycle.
+async function numberCoverageCursor() {
+  const rows = await sqlClient`select coalesce(max((metadata->'requestSnapshot'->'numberSystemCoverage'->>'end')::bigint), 0) as cursor from platform.audit_events where action_key = 'question_studio.generation_run.created' and metadata->'requestSnapshot' ? 'numberSystemCoverage'`;
+  return Number(rows[0]?.cursor ?? 0);
+}
+
+router.get("/number-system-coverage", authenticate, requireAdminPermission("content.generation.read"),
+  async (_req, res, next) => {
+    try {
+      res.set("Cache-Control", "no-store").json(coverageWindow(await numberCoverageCursor(), 0).progress);
+    } catch (error) { next(error); }
+  });
+
 router.post(
   "/runs",
   authenticate,
@@ -588,10 +602,35 @@ router.post(
       const generationContexts: Array<Record<string, unknown>> = [];
       let quantPlan: QuantExamProfilePlan | null = null;
 
+      const combined = req.body?.numberSystemCoverage === true;
+      if (combined && (selectedEngineId !== "quant-v4" || !["NUM-001", "NUM-002"].includes(packageId ?? "") ||
+          selectedCpIds.length || questionLanguageId || patternId)) {
+        res.status(400).json({ error: "Full Number System coverage requires an unfiltered Number System request" });
+        return;
+      }
+      const window = combined ? coverageWindow(await numberCoverageCursor(), count) : undefined;
       // One canonical opt-in dispatcher for ALL registered packages. The
       // dedicated compute process does not own Neon, user permissions or
       // publication. Any remote error fails closed without local fallback.
-      if (universalStudioRemoteConfigured() && packageId) {
+      if (window) {
+        generationRequest.seed = seed || runId;
+        const batches = await Promise.all([...new Set(window.slots.map(s => s.packageId))].map(async owner => {
+          const ids = window.slots.filter(s => s.packageId === owner).map(s => s.qlId);
+          const input = { request: { ...generationRequest, packageId: owner, count: ids.length, difficulty: undefined },
+            selectedCpIds: [], count: ids.length, numberSystemQlIds: ids };
+          return universalStudioRemoteConfigured()
+            ? runUniversalStudioRemote(input)
+            : (await import("../question-studio/universal-executor")).executeUniversalStudioCompute(input);
+        }));
+        const byId = new Map(batches.flatMap(b => b.questions.map(q => [q.qlId, q] as const)));
+        for (const slot of window.slots) {
+          const q = byId.get(slot.qlId);
+          if (!q || q.packageId !== slot.packageId || q.canonicalProblemId !== slot.cpId)
+            throw new Error("Number System worker returned incorrect coverage for " + slot.qlId);
+          generatedQuestions.push(q);
+        }
+        generationContexts.push(...batches.flatMap(b => b.generationContexts));
+      } else if (universalStudioRemoteConfigured() && packageId) {
         const remote = await runUniversalStudioRemote({
           request: generationRequest,
           count,
@@ -737,6 +776,7 @@ router.post(
         })()
         : [];
       const requestSnapshot = {
+        ...(window && { numberSystemCoverage: window.progress, coveredQlIds: window.slots.map(s => s.qlId) }),
         ...generationRequest,
         seed: quantPlan?.seed ?? generationRequest.seed,
         difficulty: quantPlan?.requestedDifficulty ?? generationRequest.difficulty,
@@ -761,6 +801,12 @@ router.post(
       const model = quantPlan ? "quant-v4-exam-profile" : selectedEngineId;
 
       await sqlClient.begin(async (tx) => {
+        if (window) {
+          await tx`select pg_advisory_xact_lock(91827, 268)`;
+          const rows = await tx`select coalesce(max((metadata->'requestSnapshot'->'numberSystemCoverage'->>'end')::bigint), 0) as cursor from platform.audit_events where action_key = 'question_studio.generation_run.created' and metadata->'requestSnapshot' ? 'numberSystemCoverage'`;
+          if (Number(rows[0]?.cursor ?? 0) !== window.progress.start)
+            throw Object.assign(new Error("Another Number System batch was saved. Generate again to continue coverage."), { statusCode: 409 });
+        }
         await tx`
           INSERT INTO content.generation_runs (
             id, public_code, status, attempt_number, prompt_snapshot, request_snapshot,
@@ -843,6 +889,7 @@ router.post(
       });
 
       res.status(201).json({
+        ...(window && { numberSystemCoverage: window.progress }),
         id: runId,
         publicCode: code,
         status: "review",
