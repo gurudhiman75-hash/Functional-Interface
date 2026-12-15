@@ -230,6 +230,80 @@ function runSnapshotText(run: QuestionStudioRun, key: string, fallback = '—') 
   return typeof value === 'string' && value.trim() ? value : fallback;
 }
 
+function reviewCpId(item: QuestionStudioItem) {
+  return firstText(item.payload, ['selectedCpId', 'canonicalProblemId', 'cpId'], '');
+}
+
+function summarizeReviewCps(entries: { run: QuestionStudioRun; item: QuestionStudioItem }[]) {
+  const groups = new Map<string, {
+    packageId: string;
+    cpId: string;
+    count: number;
+    runs: Map<string, number>;
+  }>();
+  for (const { run, item } of entries) {
+    const cpId = reviewCpId(item);
+    const packageId = firstText(item.payload, ['packageId'], runSnapshotText(run, 'packageId', ''));
+    const key = JSON.stringify([packageId, cpId]);
+    let group = groups.get(key);
+    if (!group) {
+      group = { packageId, cpId, count: 0, runs: new Map() };
+      groups.set(key, group);
+    }
+    group.count++;
+    group.runs.set(run.publicCode, (group.runs.get(run.publicCode) ?? 0) + 1);
+  }
+  return [...groups.values()].sort((a, b) =>
+    b.count - a.count || a.cpId.localeCompare(b.cpId, 'en', { numeric: true }) ||
+    a.packageId.localeCompare(b.packageId));
+}
+
+function ReviewCpSummary({ entries, packages }: {
+  entries: { run: QuestionStudioRun; item: QuestionStudioItem }[];
+  packages: GenerationPackage[];
+}) {
+  const rows = useMemo(() => summarizeReviewCps(entries), [entries]);
+  const byPackage = useMemo(() => new Map(packages.map(pkg => [pkg.packageId, pkg])), [packages]);
+  if (!entries.length) return null;
+  return (
+    <details className="rounded-lg border bg-muted/10 text-xs">
+      <summary className="cursor-pointer px-3 py-2.5 font-semibold">
+        Generated questions by CP
+        <span className="ml-2 font-normal text-muted-foreground">
+          {entries.length} matching {entries.length === 1 ? 'question' : 'questions'} on this page
+        </span>
+      </summary>
+      <div className="max-h-64 overflow-auto border-t">
+        <table className="w-full text-left">
+          <thead className="sticky top-0 bg-muted">
+            <tr><th className="px-3 py-2">CP / Family</th><th className="px-3 py-2">Run counts</th>
+              <th className="px-3 py-2 text-right">Total</th></tr>
+          </thead>
+          <tbody className="divide-y">
+            {rows.map(({ packageId, cpId, count, runs }) => {
+              const pkg = byPackage.get(packageId);
+              const label = pkg && cpId ? cpDisplayLabel(pkg, cpId) : '';
+              return (
+                <tr key={JSON.stringify([packageId, cpId])}>
+                  <th scope="row" className="px-3 py-2 font-medium">
+                    <span className="font-mono">{cpId || 'Unassigned'}</span>
+                    {label && <span> · {label}</span>}
+                    <span className="block text-muted-foreground">{packageId}</span>
+                  </th>
+                  <td className="break-words px-3 py-2 text-muted-foreground">
+                    {Array.from(runs, ([code, total]) => `${code} (${total})`).join(', ')}
+                  </td>
+                  <td className="px-3 py-2 text-right font-semibold tabular-nums">{count}</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+    </details>
+  );
+}
+
 function qualityTone(report: ItemQualityReport) {
   if (report.blockerCount > 0) return 'border-destructive/30 bg-destructive/5 text-destructive';
   if (report.warningCount > 0) return 'border-warning/30 bg-warning/5 text-warning';
@@ -2014,6 +2088,7 @@ export function QuestionStudioCockpitPage() {
             <Select value={statusFilter} onValueChange={(value) => { setStatusFilter(value); setReviewPageNumber(1); }}><SelectTrigger><Filter className="mr-2 h-4 w-4" /><SelectValue /></SelectTrigger><SelectContent><SelectItem value={ALL}>All statuses</SelectItem><SelectItem value="unreviewed">Unreviewed</SelectItem><SelectItem value="needs_fix">Needs fix</SelectItem><SelectItem value="approved">Approved</SelectItem><SelectItem value="rejected">Rejected</SelectItem></SelectContent></Select>
             <Select value={qualityFilter} onValueChange={(value) => setQualityFilter(value as QualityFilter)}><SelectTrigger><ShieldCheck className="mr-2 h-4 w-4" /><SelectValue /></SelectTrigger><SelectContent><SelectItem value="all">All quality states</SelectItem><SelectItem value="ready">Approval ready</SelectItem><SelectItem value="warning">Warnings only</SelectItem><SelectItem value="blocked">Approval blocked</SelectItem><SelectItem value="duplicate">Duplicate signals</SelectItem></SelectContent></Select>
           </div>
+          {!loadingReviewPage && !reviewPageError && <ReviewCpSummary entries={focusEntries} packages={capabilities.packages} />}
           <div className="grid gap-3 lg:grid-cols-[1fr_auto] lg:items-end">
             <Field label="Reason for needs-fix or rejection"><Textarea value={reason} onChange={(event) => setReason(event.target.value)} placeholder="State the accuracy, language, duplication, explanation, or policy issue" className="min-h-20" /></Field>
             <div className="flex flex-wrap gap-2"><Button onClick={() => void applyStatus('approved')} disabled={updating || loadingReviewPage || Boolean(revisingItemId) || selectedIds.size === 0 || !canReview}><CheckCircle2 className="mr-1.5 h-4 w-4" /> Approve</Button><Button variant="outline" onClick={() => void applyStatus('needs_fix')} disabled={updating || loadingReviewPage || Boolean(revisingItemId) || selectedIds.size === 0 || !canReview}><AlertTriangle className="mr-1.5 h-4 w-4" /> Needs fix</Button><Button variant="outline" onClick={() => void applyStatus('unreviewed')} disabled={updating || loadingReviewPage || Boolean(revisingItemId) || selectedIds.size === 0 || !canReview}><RefreshCw className="mr-1.5 h-4 w-4" /> Return</Button><Button variant="destructive" onClick={() => void applyStatus('rejected')} disabled={updating || loadingReviewPage || Boolean(revisingItemId) || selectedIds.size === 0 || !canReview}><XCircle className="mr-1.5 h-4 w-4" /> Reject</Button></div>
@@ -2202,7 +2277,7 @@ function RunSection({ onDelete, allLanguagesAction, languageApprovalRefresh, com
 
 function ReviewItem({ deleteButton, allLanguagesAction, languageApprovalRefresh, item, supportedLanguages, quality, duplicate, selected, expanded, editing, revising, canReview, onSelected, onExpanded, onEdit, onDecision, onRevise }: { deleteButton: ReactNode; allLanguagesAction: ReactNode; languageApprovalRefresh: number; item: QuestionStudioItem; supportedLanguages: readonly string[]; quality: ItemQualityReport; duplicate?: DuplicateMatch; selected: boolean; expanded: boolean; editing: boolean; revising: boolean; canReview: boolean; onSelected: (checked: boolean) => void; onExpanded: () => void; onEdit: () => void; onDecision: (status: GenerationItemStatus) => void; onRevise: (input: { itemId: string; expectedVersionNumber: number; stem: string; explanation: string; options: string[]; correctIndex: number; changeReason: string }) => Promise<void> }) {
   const stem = itemStem(item.payload) || 'Generated stem unavailable';
-  const cpId = firstText(item.payload, ['selectedCpId', 'canonicalProblemId', 'cpId'], '');
+  const cpId = reviewCpId(item);
   return <div className="border-b px-4 py-4 last:border-b-0"><div className="flex items-start gap-3"><Checkbox checked={selected} onCheckedChange={(checked) => onSelected(checked === true)} aria-label={`Select generated item ${item.itemNumber}`} /><button type="button" aria-label={`${expanded ? "Collapse" : "Expand"} item ${item.itemNumber}`} aria-expanded={expanded} onClick={onExpanded} className="mt-0.5 rounded-md p-1 hover:bg-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">{expanded ? <ChevronDown className="h-4 w-4" /> : <ChevronRight className="h-4 w-4" />}</button><div className="min-w-0 flex-1"><div className="flex flex-wrap items-center gap-2"><span className="font-mono text-[10px] text-muted-foreground">Item {item.itemNumber} · v{item.currentVersionNumber}</span>{cpId && <Badge variant="secondary" className="font-mono text-[10px]">{cpId}</Badge>}{hasRegisteredNativeLocales(item, supportedLanguages) ? <NativeLanguageStatus item={item} supportedLanguages={supportedLanguages} /> : firstText(item.payload, ['language'], '') ? <Badge variant="outline" className="text-[10px]">{LANGUAGE_LABELS[firstText(item.payload, ['language'], '')] ?? firstText(item.payload, ['language'], '')}</Badge> : null}<StatusBadge tone={itemStatusTone(item.status)}>{formatStatus(item.status)}</StatusBadge><Badge variant="outline" className={cn('text-[10px]', qualityTone(quality))}>{quality.readyForApproval ? quality.warningCount ? `${quality.score} · warnings` : `${quality.score} · ready` : `${quality.score} · blocked`}</Badge>{duplicate && <Badge variant="outline" className="border-warning/30 text-warning">{duplicate.exact ? 'Exact duplicate' : `${Math.round(duplicate.similarity * 100)}% similar`}</Badge>}{item.acceptedQuestionId && <Badge className="bg-success/10 text-success hover:bg-success/10">In Question Bank</Badge>}</div><p className="mt-2 text-sm leading-relaxed">{stem}</p>{item.retryReason && <p className="mt-2 text-xs text-warning">Review reason: {item.retryReason}</p>}<div className="mt-3 flex flex-wrap gap-2">{allLanguagesAction}{item.acceptedQuestionId ? <><Button asChild size="sm" variant="outline"><Link to={`/content/questions/${item.acceptedQuestionId}`}><ExternalLink className="mr-1.5 h-3.5 w-3.5" /> Open canonical question</Link></Button>
               {item.acceptedQuestionVersionId &&
                 supportedLanguages.includes('en') && supportedLanguages.some(locale=>locale==='hi'||locale==='pa') &&
@@ -2223,7 +2298,7 @@ function ReviewItem({ deleteButton, allLanguagesAction, languageApprovalRefresh,
 function CompactRow(props: Parameters<typeof ReviewItem>[0]) {
   const { item, supportedLanguages, quality, duplicate, selected, expanded, editing, revising, canReview, onSelected, onExpanded, onEdit, onDecision, onRevise, languageApprovalRefresh } = props;
   const stem = itemStem(item.payload) || 'Generated stem unavailable';
-  const cpId = firstText(item.payload, ['selectedCpId', 'canonicalProblemId', 'cpId'], '');
+  const cpId = reviewCpId(item);
   const bankVersionId = item.currentApprovedQuestionVersionId ?? item.acceptedQuestionVersionId;
   return <div className={cn('border-b last:border-b-0', selected && 'bg-primary/5')}>
     <div className="flex flex-wrap items-center gap-x-3 gap-y-2 px-3 py-1.5">
