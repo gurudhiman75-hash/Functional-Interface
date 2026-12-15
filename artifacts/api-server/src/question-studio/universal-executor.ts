@@ -1,3 +1,4 @@
+import { mixtureDeck } from "./mixture-coverage";
 import { coverageDeck } from "./number-system-coverage";
 // Universal deterministic Question Studio execution. The caller is responsible
 // for authenticated admin access and the existing atomic Neon review transaction.
@@ -17,6 +18,7 @@ export type UniversalStudioComputeInput = {
   request: QuestionStudioGenerationRequest;
   count: number;
   selectedCpIds: string[];
+  mixtureQlIds?: string[];
   numberSystemQlIds?: string[];
   examProfileId?: unknown;
   difficultyPreset?: unknown;
@@ -125,7 +127,27 @@ export async function executeUniversalStudioCompute(
     return questions.map((question, index) => ({ ...question, nativeCompanionRef: { key, index } }));
   };
 
-  if (input.numberSystemQlIds !== undefined) {
+  if (input.mixtureQlIds !== undefined) {
+    const ids = input.mixtureQlIds;
+    if (pkg.packageId !== "MAL-001" || !Array.isArray(ids) || ids.length !== input.count ||
+        new Set(ids).size !== ids.length || input.selectedCpIds.length || input.numberSystemQlIds ||
+        request.questionLanguageId || request.patternId || request.difficulty !== "Mixed")
+      fail("INVALID_MIXTURE_SELECTION", "Invalid Mixture and Alligation coverage request");
+    const {generateMal001StandardQuestionStudioBatch} = await import("../quant-v4/topics/Arithmetic/subtopics/MixtureAndAlligation/MAL-001/question-studio-standard-integration");
+    for (const id of ids) {
+      const slot = mixtureDeck.find(s => s.qlId === id);
+      if (!slot || !pkg.cpIds.includes(slot.cpId)) fail("INVALID_MIXTURE_QL", "Unknown mixture template");
+      const draw = {...request, count:1, difficulty:undefined, canonicalProblemId:slot.cpId,
+        questionLanguageId:id, seed:String(request.seed) + ":" + id};
+      const batch = await generateMal001StandardQuestionStudioBatch(draw);
+      const q = batch?.questions[0];
+      if (q?.metadata?.questionLanguageId !== id || q.metadata.canonicalProblemId !== slot.cpId)
+        fail("MIXTURE_TEMPLATE_MISMATCH", "Expected " + id);
+      generatedQuestions.push(...tagBatch(draw, [{...q, qlId:id, questionLanguageId:id,
+        engineId:pkg.engineId, canonicalProblemId:slot.cpId, selectedCpId:slot.cpId}]));
+    }
+    generationContexts.push({ packageId:pkg.packageId, mixtureQlIds:ids, difficultyFilterApplied:false });
+  } else if (input.numberSystemQlIds !== undefined) {
     const ids = input.numberSystemQlIds;
     if (!Array.isArray(ids) || ids.length !== input.count || new Set(ids).size !== ids.length ||
         input.selectedCpIds.length || pkg.engineId !== "quant-v4" || request.questionLanguageId || request.patternId)
@@ -163,7 +185,7 @@ export async function executeUniversalStudioCompute(
       selectedCpIds: input.selectedCpIds,
       availableCpIds: request.runtimeMode === "DYNAMIC_CANDIDATE"
         ? pkg.dynamicCandidateCpIds ?? pkg.cpIds
-        : pkg.cpIds,
+        : pkg.packageId === "MAL-001" && !input.selectedCpIds.length ? pkg.cpIds.filter(id => id !== "MAL-CP-007") : pkg.cpIds,
       examProfileId: input.examProfileId,
       difficultyPreset: input.difficultyPreset,
       difficultyDistribution: input.difficultyDistribution,
