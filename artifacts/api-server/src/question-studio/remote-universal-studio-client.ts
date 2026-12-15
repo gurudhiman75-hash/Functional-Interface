@@ -74,7 +74,7 @@ export async function runUniversalStudioRemote(input: UniversalStudioComputeInpu
         data.batch.engineId !== input.request.engineId ||
         !Array.isArray(data.batch.questions) || data.batch.questions.length !== input.count ||
         !Array.isArray(data.batch.generationContexts) ||
-        (data.batch.engineId === "quant-v4" && !data.batch.quantPlan)) {
+        (data.batch.engineId === "quant-v4" && !input.numberSystemQlIds && !data.batch.quantPlan)) {
       throw Object.assign(new Error("Universal worker returned a mismatched generation batch"), {
         statusCode: 502, code: "UNIVERSAL_WORKER_BATCH_MISMATCH",
       });

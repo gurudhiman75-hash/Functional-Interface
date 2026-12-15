@@ -149,7 +149,14 @@ export interface QuestionStudioCapabilities {
   maxBatchSize: number;
 }
 
+export type NumberCoverage = { cycle: number; total: number; covered: number; start: number; end: number };
+export function getNumberCoverage() {
+  return adminRequest<NumberCoverage>('/admin/question-studio/number-system-coverage', undefined,
+    { fallbackMessage: 'Unable to load Number System coverage.' });
+}
+
 export interface CreateGenerationRunInput {
+  numberSystemCoverage?: boolean;
   engineId?: string;
   exam: string;
   subject: string;
@@ -458,6 +465,7 @@ export function getQuestionStudioStagingOperations() {
 
 export function createGenerationRun(input: CreateGenerationRunInput) {
   return adminRequest<{
+    numberSystemCoverage?: NumberCoverage;
     id: string;
     publicCode: string;
     status: GenerationRunStatus;
