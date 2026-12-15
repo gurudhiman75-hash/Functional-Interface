@@ -478,28 +478,44 @@ function paperProblem(n: number, s: Record<string, any>, language: NumLang, answ
   };
 }
 
+// CP-003 uses commas both for Indian digit grouping and for separate values.
+// Preserve lists, sets and ordered pairs, including ones with no spaces.
+export function divisibilityDigits(line: string): string {
+  return line.replace(
+    /\\\{[^{}]*\\\}|(?<!\\)\(\d+,\s*\d+\)|\d+(?:,\d+)*/g,
+    token => {
+      if (!/^\d/.test(token)) return token;
+      return token.replace(/^(\d{1,3}(?:,\d{2})*,\d{3})$/, (_, digits) =>
+        digits.replaceAll(",", ""));
+    },
+  );
+}
+
 export function editNumberSystemQuestion(q: Record<string, any>, language: NumLang) {
+  const display = (line: string) => numberSystemMath(
+    (q.canonicalProblemId ?? q.checkpointId) === "NUM-CP-003" ? divisibilityDigits(line) : line,
+  );
   const n = Number(q.qlId.slice(-3));
   const direct = paperStem(n, q.sourceMathematicalState, q.stem ?? q.text, language);
   const problem = paperProblem(n, q.sourceMathematicalState, language, q.answer);
-  const stem = numberSystemMath(problem?.stem ?? variant(n, q.sourceMathematicalState, language, direct) ?? direct);
+  const stem = display(problem?.stem ?? variant(n, q.sourceMathematicalState, language, direct) ?? direct);
   const rich = q.richExplanation;
   // Keep tips in their dedicated rich fields. Reading the worked solution
   // should not require reading a second method or a list of common errors.
-  const steps = rich?.stepByStep && [...(problem?.steps ?? []), ...rich.stepByStep].map(numberSystemMath);
-  const concept = rich?.coreConcept && numberSystemMath(rich.coreConcept);
-  const last = rich?.finalAnswer && numberSystemMath(rich.finalAnswer);
+  const steps = rich?.stepByStep && [...(problem?.steps ?? []), ...rich.stepByStep].map(display);
+  const concept = rich?.coreConcept && display(rich.coreConcept);
+  const last = rich?.finalAnswer && display(rich.finalAnswer);
   const explanation =
     concept && steps?.length && last
       ? [concept, ...steps, last].join("\n")
-      : q.explanation.split("\n").map(numberSystemMath).join("\n");
-  const options = q.options.map(numberSystemMath);
-  const answer = numberSystemMath(q.answer);
+      : q.explanation.split("\n").map(display).join("\n");
+  const options = q.options.map(display);
+  const answer = display(q.answer);
   if (options[q.correctIndex] !== answer || new Set(options).size !== options.length) {
     throw new Error(`${q.qlId}: inconsistent answer after math formatting`);
   }
   const canonicalAnswer =
-    typeof q.canonicalAnswer === "string" ? numberSystemMath(q.canonicalAnswer) : q.canonicalAnswer;
+    typeof q.canonicalAnswer === "string" ? display(q.canonicalAnswer) : q.canonicalAnswer;
   return {
     ...q,
     options,
@@ -513,8 +529,8 @@ export function editNumberSystemQuestion(q: Record<string, any>, language: NumLa
       finalAnswer: last,
       coreConcept: concept,
       stepByStep: steps,
-      examSpeedMethod: rich.examSpeedMethod && numberSystemMath(rich.examSpeedMethod),
-      commonTraps: rich.commonTraps?.map(numberSystemMath),
+      examSpeedMethod: rich.examSpeedMethod && display(rich.examSpeedMethod),
+      commonTraps: rich.commonTraps?.map(display),
     },
   };
 }
