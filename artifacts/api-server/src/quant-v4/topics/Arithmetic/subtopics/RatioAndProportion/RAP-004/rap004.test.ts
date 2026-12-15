@@ -73,6 +73,21 @@ function independent(qlId: string, v: Record<string, number | string>): number |
       const sum = parts.reduce((s, x) => s + x, 0);
       return (Math.max(...parts) * n("total")) / sum;
     }
+    case "RAP4-QL-019": {
+      const first=n("sum")*n("c")/(n("c")+n("d")), second=n("sum")-first;
+      for (let x=1;x<first;x++) if ((first-x)*n("b")===(second-x)*n("a")) return x;
+      break;
+    }
+    case "RAP4-QL-020": {
+      for (let a=1;a<=5;a++) for (let b=a+1;b<=8;b++) for (let c=b+1;c<=12;c++)
+        if (a*a+b*b===n("u") && b*b+c*c===n("v") && c*c+a*a===n("w")) return red([a+b,b+c,c+a]);
+      break;
+    }
+    case "RAP4-QL-021": {
+      for (let x=1;x<n("a");x++)
+        if (red([n("a")-x,n("b")-x])===red([n("c")-x,n("d")-x])) return x;
+      break;
+    }
     case "RAP4-QL-017": case "RAP4-QL-018": {
       const rs = String(v.ratios).split(" | ").map((r) => r.split(" : ").map(Number) as [number, number]);
       let best = rs[0]!;
@@ -86,9 +101,9 @@ function independent(qlId: string, v: Record<string, number | string>): number |
   throw new Error(qlId);
 }
 
-test("RAP-004 has 18 QLs across 6 CPs", () => {
-  assert.equal(RAP004_QL_IDS.length, 18);
-  assert.equal(Object.values(RAP004_CP_QLS).flat().length, 18);
+test("RAP-004 has 21 QLs across 6 CPs", () => {
+  assert.equal(RAP004_QL_IDS.length, 21);
+  assert.equal(Object.values(RAP004_CP_QLS).flat().length, 21);
 });
 
 test("every QL x seed: answer matches independent brute-force recomputation", () => {

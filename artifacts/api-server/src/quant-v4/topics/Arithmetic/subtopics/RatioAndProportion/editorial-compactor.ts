@@ -34,7 +34,7 @@ const CHECK_MATH_PROSE = /^(?:quick check|check|for checking|verify|the reverse
 
 function polishSingularUnits(line: string) {
   return line.replace(
-    /\b1\s+(years|months|hours|days|minutes|seconds|litres|liters|votes|voters|coins|items|units|metres|meters|kilometres|kilometers)\b/gi,
+    /(?<!₹)\b1\s+(years|months|hours|days|minutes|seconds|litres|liters|votes|voters|coins|items|units|metres|meters|kilometres|kilometers)\b/gi,
     (_match, unit: string) => `1 ${SINGULAR_UNITS[unit.toLowerCase()] ?? unit}`,
   );
 }

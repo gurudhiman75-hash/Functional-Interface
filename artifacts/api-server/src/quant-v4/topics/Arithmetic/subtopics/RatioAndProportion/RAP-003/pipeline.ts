@@ -1,3 +1,4 @@
+import { moneyReview } from "./money-review";
 import { reviewStem, reviewSteps } from "./application-review";
 import { renderRap003Explanation } from "./explanation-renderer";
 import { getRap003QuestionEntry, renderRap003Template } from "./library";
@@ -73,7 +74,8 @@ export function runRap003Pipeline(cpId: Rap003CanonicalProblemId = "RAP-CP-014",
   const concludedExplanation = ensureRap003EditorialConclusion(editorialParameters, solver, geometryExplanation);
   const polishedExplanation = polishRap003EditorialLines(editorialParameters, concludedExplanation);
   const localizedExplanation = renderLocalizedRap003Explanation(parameters, solver, polishedExplanation);
-  const reviewed = { ...localizedExplanation, lines: reviewSteps(parameters, solver, localizedExplanation.lines) };
+  const money = moneyReview(parameters);
+  const reviewed = { ...localizedExplanation, lines: money?.lines ?? reviewSteps(parameters, solver, localizedExplanation.lines) };
   const explanation = compactEnglishRapExplanation(reviewed, parameters.language, {
     maxMeaningfulLines: 6,
     padToLength: 7,
@@ -85,7 +87,7 @@ export function runRap003Pipeline(cpId: Rap003CanonicalProblemId = "RAP-CP-014",
     throw new Error(`Missing localized RAP-003 stem: cpId=${cpId}; qlId=${parameters.questionLanguageId}; taskKind=${parameters.taskKind}; language=${parameters.language}`);
   }
   const stem = polishEnglishRapStem(
-    renderStemWithNumericDisplayPolicy(reviewStem(parameters, renderedStem), solver.answer, solver.answerType, parameters.language),
+    renderStemWithNumericDisplayPolicy(money?.stem ?? reviewStem(parameters, renderedStem), solver.answer, solver.answerType, parameters.language),
     parameters.language,
   );
   const basePackage = {
