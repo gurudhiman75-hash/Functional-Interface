@@ -398,6 +398,7 @@ async function run(){
 try {
   await run();
   await sql.end({timeout:2});
+  await import("./ci-grouped-approval.mjs");
   process.exit(0);
 } catch(e) {
   console.error("FAIL: isolated Question Studio queue Node integration",e?.code||"",e?.message||String(e));

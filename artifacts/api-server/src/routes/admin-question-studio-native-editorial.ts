@@ -1,4 +1,6 @@
 import { Router } from "express";
+import type { TransactionSql } from "postgres";
+import { assertGroupedSourceState, matchesGroupedApprovalLanguages } from "../question-studio/grouped-approval";
 import { sqlClient } from "../lib/db";
 import { requireAdminPermission } from "../lib/admin-rbac";
 
@@ -150,7 +152,7 @@ router.put(itemPath+"/:language",requireAdminPermission("content.generation.revi
       const records=old ? await tx`
         UPDATE content.question_studio_native_locales
         SET stem=${question.stem.trim()},explanation=${question.explanation.trim()},
-            options=${JSON.stringify(question.options.map(o=>o.trim()))}::jsonb,
+            options=${tx.json(question.options.map(o=>o.trim()))},
             correct_index=${question.correctIndex},status='draft',revision=revision+1,
             change_reason=${reason},editor_user_id=${userId}::uuid,
             reviewer_user_id=NULL,reviewed_at=NULL,updated_at=now()
@@ -159,7 +161,7 @@ router.put(itemPath+"/:language",requireAdminPermission("content.generation.revi
         INSERT INTO content.question_studio_native_locales
           (source_generation_version_id,language_code,stem,explanation,options,correct_index,change_reason,editor_user_id)
         VALUES (${result.sourceVersionId}::uuid,${language},${question.stem.trim()},
-          ${question.explanation.trim()},${JSON.stringify(question.options.map(o=>o.trim()))}::jsonb,
+          ${question.explanation.trim()},${tx.json(question.options.map(o=>o.trim()))},
           ${question.correctIndex},${reason},${userId}::uuid)
         ON CONFLICT (source_generation_version_id,language_code) DO NOTHING
         RETURNING id::text AS id,revision`;
@@ -168,7 +170,7 @@ router.put(itemPath+"/:language",requireAdminPermission("content.generation.revi
       await tx`INSERT INTO content.question_studio_native_locale_events
         (native_locale_id,revision,action,actor_user_id,reason,snapshot)
         VALUES (${next.id}::uuid,${next.revision},'save_draft',${userId}::uuid,${reason},
-          ${JSON.stringify({language,stem:question.stem,explanation:question.explanation,options:question.options,correctIndex:question.correctIndex})}::jsonb)`;
+          ${tx.json({language,stem:question.stem,explanation:question.explanation,options:question.options,correctIndex:question.correctIndex})})`;
       return {language,revision:Number(next.revision),status:"draft"};
     });
     if(!saved){res.status(409).json({code:"NATIVE_EDITORIAL_REVISION_CHANGED"});return;}
@@ -238,7 +240,7 @@ router.post(itemPath+"/:language/decision",requireAdminPermission("content.gener
         (native_locale_id,revision,action,actor_user_id,reason,snapshot)
         VALUES(${old.id}::uuid,${next[0]!.revision},
           ${decision==="approved"?"approve":"needs_fix"},${userId}::uuid,${reason},
-          ${JSON.stringify({language,...q,status:decision})}::jsonb)`;
+          ${tx.json({language,...q,status:decision})})`;
       return {language,status:decision,revision:Number(next[0]!.revision)};
     });
     if(updated==="english_first"){res.status(409).json({code:"NATIVE_APPROVE_ENGLISH_FIRST"});return;}
@@ -293,9 +295,10 @@ router.post(itemPath+"/approve-languages",requireAdminPermission("content.genera
     res.status(500).json({code:"NATIVE_APPROVE_UNAVAILABLE"});
   }
 });
-async function approveNativeLanguages(
+export async function approveNativeLanguages(
   itemId:string, version:number, reason:string, actor:string, selected:Locale[],
   revisions?:Record<string,unknown>,
+  grouped?: { expectedStatus: "unreviewed" | "approved"; approve: (tx: TransactionSql) => Promise<void> },
 ) {
   const result=await sourceFor(itemId,version);
   if("code" in result) abortNativeReview(result.code,undefined,result.http);
@@ -314,8 +317,8 @@ async function approveNativeLanguages(
     SELECT language_code AS language, revision, status
     FROM content.question_studio_native_locales
     WHERE source_generation_version_id=${result.sourceVersionId}::uuid`;
-  if (!revisions && existingRows.some(row=>selected.includes(row.language as Locale) && row.status!=="approved"))
-    abortNativeReview("NATIVE_APPROVE_SAVED_EDIT_REQUIRES_REVIEW");
+  const savedEdit = !revisions && existingRows.find(row=>selected.includes(row.language as Locale) && row.status!=="approved");
+  if (savedEdit) abortNativeReview("NATIVE_APPROVE_SAVED_EDIT_REQUIRES_REVIEW",{language:savedEdit.language});
   const expectedRevisions=revisions ?? Object.fromEntries(existingRows.map(row=>[String(row.language),Number(row.revision)]));
   const hasSaved=new Set(existingRows.map(row=>String(row.language)));
   for(const language of selected as ("hi"|"pa")[]){
@@ -343,16 +346,27 @@ async function approveNativeLanguages(
   return sqlClient.begin(async tx=>{
     const sourceRows=await tx`
       SELECT i.current_version_number AS version,i.status::text AS status,
-        v.id::text AS "sourceVersionId"
+        v.id::text AS "sourceVersionId", r.status::text AS "runStatus", r.request_snapshot->'languages' AS "requestedLanguages"
       FROM content.generation_run_items i
       JOIN content.generation_item_versions v ON v.generation_item_id=i.id
         AND v.version_number=i.current_version_number
+      JOIN content.generation_runs r ON r.id=i.generation_run_id
       WHERE i.id=${itemId}::uuid FOR UPDATE OF i`;
     const src=sourceRows[0];
     if(!src||Number(src.version)!==version||src.sourceVersionId!==result.sourceVersionId)
       abortNativeReview("NATIVE_APPROVE_SOURCE_CHANGED");
-    if(src.status!=="approved")
+    if(grouped){
+      const sourceError=assertGroupedSourceState(src.status,src.runStatus,grouped.expectedStatus);
+      if(sourceError) abortNativeReview(sourceError);
+      if(!matchesGroupedApprovalLanguages(selected,src.requestedLanguages ?? embedded?.variants.map(variant=>variant.language),pkg.supportedLanguages))
+        abortNativeReview("NATIVE_APPROVE_GROUP_LANGUAGES_CHANGED");
+      // Use the normal English approval, including manual-bank-only routing,
+      // under the same lock and transaction as the native draft decisions.
+      // Any failure below rolls back this exact question in every language.
+      if(src.status!=="approved") await grouped.approve(tx);
+    }else if(src.status!=="approved"){
       abortNativeReview("NATIVE_APPROVE_ENGLISH_FIRST");
+    }
     const outcome:Array<{language:string;status:string;revision:number}>=[];
     for(const language of selected as ("hi"|"pa")[]){
       const rows=await tx`
@@ -370,13 +384,13 @@ async function approveNativeLanguages(
         continue;
       }
       if(old?.status==="needs_fix")
-        abortNativeReview("NATIVE_APPROVE_FIX_REQUIRED");
+        abortNativeReview("NATIVE_APPROVE_FIX_REQUIRED",{language});
       const q=old?{stem:String(old.stem),explanation:String(old.explanation),
         options:old.options as string[],correctIndex:Number(old.correctIndex)}
         :precomputed[language];
       if(!q||!validQuestion(q)||(!revisedSource&&(q.correctIndex!==result.source.correctIndex||
          q.options.length!==result.source.options.length)))
-        abortNativeReview("NATIVE_APPROVE_ANSWER_MAPPING_CHANGED");
+        abortNativeReview("NATIVE_APPROVE_ANSWER_MAPPING_CHANGED",{language});
       const quality=evaluateTranslationQuality({
         allowIndependentExplanation: true,
         source:{stem:result.source.stem,explanation:result.source.explanation,
@@ -417,7 +431,7 @@ async function approveNativeLanguages(
               options,correct_index,status,change_reason,editor_user_id,
               reviewer_user_id,reviewed_at)
           VALUES(${result.sourceVersionId}::uuid,${language},${q.stem},
-            ${q.explanation},${JSON.stringify(q.options)}::jsonb,${q.correctIndex},
+            ${q.explanation},${tx.json(q.options)},${q.correctIndex},
             'approved','Native machine-generated snapshot',${actor}::uuid,${actor}::uuid,now())
           ON CONFLICT (source_generation_version_id,language_code) DO NOTHING
           RETURNING id::text AS id,revision`;
@@ -429,7 +443,7 @@ async function approveNativeLanguages(
         INSERT INTO content.question_studio_native_locale_events
           (native_locale_id,revision,action,actor_user_id,reason,snapshot)
         VALUES(${nativeId}::uuid,${newRevision},'approve',${actor}::uuid,${reason},
-          ${JSON.stringify({language,...q,status:"approved",machineGenerated:!old,quality,selfReviewedByPolicy:Boolean(old&&String(old.editorUserId)===actor&&selfReviewPermitted(actor))})}::jsonb)`;
+          ${tx.json({language,...q,status:"approved",machineGenerated:!old,quality,selfReviewedByPolicy:Boolean(old&&String(old.editorUserId)===actor&&selfReviewPermitted(actor))})})`;
       outcome.push({language,status:"approved",revision:newRevision});
     }
     return {approved:outcome,englishStatus:"approved"};
@@ -612,7 +626,7 @@ async function promoteNativeLanguages(
           ${String(d.explanation)},${bankStatus},
           ${machineAuthored.has(language)?null:String(d.editorUserId)}::uuid,
           ${acceptApprovedLocales?String(d.reviewerUserId):null}::uuid,
-          CASE WHEN ${acceptApprovedLocales} THEN now() ELSE NULL END,${JSON.stringify(quality)}::jsonb)
+          CASE WHEN ${acceptApprovedLocales} THEN now() ELSE NULL END,${tx.json(quality)})
         ON CONFLICT (question_version_id,language_id) DO NOTHING RETURNING id::text AS id`;
       if(!inserted.length) abortNativeReview("NATIVE_PROMOTION_TRANSLATION_ALREADY_EXISTS");
       const translationId=String(inserted[0]!.id);
@@ -624,7 +638,7 @@ async function promoteNativeLanguages(
         (native_locale_id,revision,action,actor_user_id,reason,snapshot)
         VALUES(${String(d.id)}::uuid,${Number(d.revision)},'send_to_bank_review',
           ${userId}::uuid,${reason},
-          ${JSON.stringify({translationId,questionVersionId:b.versionId,language,quality,bankStatus})}::jsonb)`;
+          ${tx.json({translationId,questionVersionId:b.versionId,language,quality,bankStatus})})`;
       result[language]=translationId;
     }
     return {translations:result,questionVersionId:String(b.versionId),status:bankStatus};

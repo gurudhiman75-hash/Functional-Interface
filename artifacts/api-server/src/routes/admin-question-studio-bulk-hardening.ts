@@ -1,5 +1,6 @@
 import { randomUUID } from "node:crypto";
 import { Router, type Request, type Response } from "express";
+import type { TransactionSql } from "postgres";
 
 import {
   convertApprovedGenerationItem,
@@ -13,6 +14,7 @@ import {
 import { requireAdminPermission } from "../lib/admin-rbac";
 import { sqlClient } from "../lib/db";
 import { analyzeGeneratedQuestionPayload } from "../lib/question-studio-quality";
+import { parseGroupedApprovalItems } from "../question-studio/grouped-approval";
 import { authenticate } from "../middlewares/auth";
 import adminQuestionStudioRunStatusRouter from "./admin-question-studio-run-status";
 import adminQuestionStudioAsyncStagingRouter from "./admin-question-studio-async-staging";
@@ -100,6 +102,275 @@ router.patch("/items/bulk-bank", requireAdminPermission("content.generation.revi
   await reviewItems(req, res, true);
 });
 
+// One click or a selection: each question is transactional, while a blocked
+// question must not prevent other selected questions from being reviewed.
+router.post("/native-editorial/approve-selected",
+  requireAdminPermission("content.generation.review"), async (req, res) => {
+    res.setHeader("Cache-Control", "private, no-store");
+    if (process.env.EXAMTREE_NATIVE_EDITORIAL_ENABLED !== "true") {
+      res.status(404).json({ code: "NATIVE_EDITORIAL_NOT_ENABLED" }); return;
+    }
+    const actor = req.adminSession?.user.id;
+    const submitted: unknown = req.body?.items;
+    const ready = parseGroupedApprovalItems(submitted);
+    if (!actor || !ready) {
+      res.status(400).json({ code: "NATIVE_APPROVE_INVALID_REQUEST" }); return;
+    }
+    const { approveNativeLanguages } = await import("./admin-question-studio-native-editorial");
+    const reason = "Reviewed the English question and all requested native versions together in Question Studio.";
+    const results = [];
+    const runIds = new Set<string>();
+    for (const spec of ready) {
+      let runId: string | undefined;
+      try {
+        const result = await approveNativeLanguages(
+          spec.itemId, spec.expectedVersion, reason, actor, spec.languages, undefined,
+          { expectedStatus: spec.expectedStatus, approve: async tx => {
+            const english = await reviewItem(tx, {
+              itemId: spec.itemId, actorUserId: actor, status: "approved", reason,
+              bankHandoff: false, expectedStatus: spec.expectedStatus, expectedVersion: spec.expectedVersion,
+            });
+            runId = english.generationRunId;
+          } },
+        );
+        if (runId) runIds.add(runId);
+        results.push({ itemId: spec.itemId, ok: true, approved: result.approved });
+      } catch (error) {
+        const err = error as { nativeReviewCode?: string; code?: string; message?: string; nativeReviewDetails?: unknown };
+        const code = err.nativeReviewCode ?? (
+          err.code && /^(QUESTION_STUDIO_|GENERATION_|ITEM_|NO_REVIEW_|CONVERSION_FAILED)/.test(err.code)
+            ? err.code : "NATIVE_APPROVE_UNAVAILABLE"
+        );
+        if (code === "NATIVE_APPROVE_UNAVAILABLE") console.error("Question Studio group approval failed", spec.itemId, err.message);
+        results.push({
+          itemId: spec.itemId, ok: false, code,
+          details: err.nativeReviewCode ? err.nativeReviewDetails : undefined,
+        });
+      }
+    }
+    for (const runId of runIds) {
+      try { await refreshRunStatus(runId); }
+      catch (error) { console.error("Unable to refresh generation run status", runId, error); }
+    }
+    res.json({ results });
+  },
+);
+
+async function reviewItem(tx: TransactionSql, {
+  itemId, actorUserId, status, reason, bankHandoff, expectedStatus, expectedVersion,
+}: {
+  itemId: string;
+  actorUserId: string;
+  status: string;
+  reason: string;
+  bankHandoff: boolean;
+  expectedStatus: string;
+  expectedVersion?: number;
+}): Promise<ItemResult> {
+  const rows = await tx`
+    SELECT
+      i.id::text AS id,
+      i.generation_run_id::text AS "generationRunId",
+      i.status::text AS status,
+      i.accepted_question_id::text AS "acceptedQuestionId",
+      i.accepted_question_version_id::text AS "acceptedQuestionVersionId",
+      i.current_version_number AS "currentVersionNumber",
+      r.status::text AS "runStatus",
+      v.payload
+    FROM content.generation_run_items i
+    INNER JOIN content.generation_runs r
+      ON r.id = i.generation_run_id
+    LEFT JOIN content.generation_item_versions v
+      ON v.generation_item_id = i.id
+     AND v.version_number = i.current_version_number
+    WHERE i.id = ${itemId}::uuid
+    FOR UPDATE OF i
+  `;
+  const item = rows[0];
+  if (!item) throw Object.assign(new Error("Generated item not found"), { code: "ITEM_NOT_FOUND" });
+
+  if (bankHandoff && text(item.payload?.language || item.payload?.languageCode || "en") !== "en") {
+    throw Object.assign(new Error("Batch bank handoff requires an English source question"), { code: "ENGLISH_SOURCE_REQUIRED" });
+  }
+  if (expectedVersion !== undefined && Number(item.currentVersionNumber) !== expectedVersion) {
+    throw Object.assign(new Error("Question was revised. Review the latest version before approving it."), { code: "GENERATION_ITEM_VERSION_CONFLICT" });
+  }
+  if (bankHandoff && item.status === "approved" && item.acceptedQuestionId && item.acceptedQuestionVersionId) {
+    const convertedQuestion = await convertApprovedGenerationItem(
+      tx as QuestionSqlExecutor, itemId, actorUserId, { manualBankOnly: true },
+    );
+    if (!convertedQuestion) {
+      throw Object.assign(new Error("Bank question could not be recovered"), { code: "CONVERSION_FAILED" });
+    }
+    return {
+      itemId, generationRunId: String(item.generationRunId), previousStatus: "approved",
+      status: "approved", ok: true, approvalMode: "question_bank", convertedQuestion,
+    } satisfies ItemResult;
+  }
+  if (String(item.status) !== expectedStatus) {
+    throw Object.assign(
+      new Error(`Generated item changed from ${expectedStatus} to ${String(item.status)}; refresh before reviewing`),
+      {
+        code: "GENERATION_ITEM_STATUS_CONFLICT",
+        expectedStatus,
+        currentStatus: String(item.status),
+      },
+    );
+  }
+
+  if (String(item.runStatus) === "cancelled") {
+    throw Object.assign(
+      new Error("Cancelled generation runs are immutable"),
+      { code: "GENERATION_RUN_CANCELLED" },
+    );
+  }
+  if (item.acceptedQuestionId) {
+    throw Object.assign(
+      new Error("Generated item is already converted to Question Bank; review the canonical question instead"),
+      { code: "ITEM_ALREADY_CONVERTED" },
+    );
+  }
+
+  if (String(item.status) === status) {
+    throw Object.assign(
+      new Error(`Generated item is already ${status.replaceAll("_", " ")}`),
+      { code: "NO_REVIEW_STATUS_CHANGE" },
+    );
+  }
+
+  if (status === "approved") {
+    const quality = analyzeGeneratedQuestionPayload(item.payload);
+    if (!quality.readyForApproval) {
+      throw Object.assign(
+        new Error("Generated item failed the transactional approval quality gate"),
+        {
+          code: "QUESTION_STUDIO_QUALITY_BLOCKED",
+          quality,
+        },
+      );
+    }
+
+    const payload = item.payload && typeof item.payload === "object"
+      ? item.payload as Record<string, unknown>
+      : {};
+    const sourceStem = text(payload.text) || text(payload.stem);
+    const sourceFingerprint = text(payload.contentFingerprint) || null;
+    const duplicates = sourceStem
+      ? await tx`
+          SELECT other.id::text AS "matchedItemId", run.public_code AS "matchedRunCode"
+          FROM content.generation_item_versions version
+          INNER JOIN content.generation_run_items other
+            ON other.id = version.generation_item_id
+           AND version.version_number = other.current_version_number
+          INNER JOIN content.generation_runs run
+            ON run.id = other.generation_run_id
+          WHERE other.id <> ${itemId}::uuid
+            AND LOWER(REGEXP_REPLACE(TRIM(COALESCE(NULLIF(version.payload ->> 'text', ''), version.payload ->> 'stem', '')), '[[:space:][:punct:]]+', ' ', 'g'))
+              = LOWER(REGEXP_REPLACE(TRIM(${sourceStem}), '[[:space:][:punct:]]+', ' ', 'g'))
+            AND (
+              ${sourceFingerprint}::text IS NULL
+              OR NULLIF(version.payload ->> 'contentFingerprint', '') IS NULL
+              OR NULLIF(version.payload ->> 'contentFingerprint', '') = ${sourceFingerprint}
+            )
+          LIMIT 1
+        `
+      : [];
+
+    if (duplicates.length > 0) {
+      throw Object.assign(
+        new Error("Generated item is an exact duplicate of an existing generated question"),
+        {
+          code: "QUESTION_STUDIO_DUPLICATE_BLOCKED",
+          duplicate: {
+            matchedItemId: String(duplicates[0]?.matchedItemId ?? ""),
+            matchedRunCode: String(duplicates[0]?.matchedRunCode ?? ""),
+            similarity: 1,
+            exact: true,
+          },
+        },
+      );
+    }
+  }
+
+  if (String(item.status) === "approved" && status !== "approved" && !reason) {
+    throw Object.assign(
+      new Error("A reason is required to reopen an approved review-only item"),
+      { code: "APPROVED_REOPEN_REASON_REQUIRED" },
+    );
+  }
+
+  await tx`
+    UPDATE content.generation_run_items
+    SET status = ${status}::generation_item_status,
+        retry_reason = ${reason || null},
+        reviewer_user_id = ${actorUserId}::uuid,
+        updated_at = now()
+    WHERE id = ${itemId}::uuid
+  `;
+
+  let approvalMode: GeneratedItemApprovalMode | null = null;
+  let conversionSkippedReason: string | null = null;
+  let convertedQuestion: ConvertedQuestion | null = null;
+  if (status === "approved") {
+    const disposition = getGeneratedItemApprovalDisposition(item.payload, { manualApproval: true });
+    if (bankHandoff && disposition.mode !== "question_bank") {
+      throw Object.assign(new Error(disposition.reason ?? "This question is eligible for editorial review only."), { code: "QUESTION_BANK_HANDOFF_BLOCKED" });
+    }
+    approvalMode = disposition.mode;
+    conversionSkippedReason = disposition.reason;
+
+    if (disposition.mode === "question_bank") {
+      convertedQuestion = await convertApprovedGenerationItem(
+        tx as QuestionSqlExecutor,
+        itemId,
+        actorUserId,
+        { manualBankOnly: true },
+      );
+      if (!convertedQuestion) {
+        throw Object.assign(new Error("Approved item could not be converted to Question Bank"), { code: "CONVERSION_FAILED" });
+      }
+    }
+  }
+
+  await tx`
+    INSERT INTO platform.audit_events (
+      id, actor_type, actor_user_id, action_key, entity_type,
+      entity_id, entity_version_id, reason, summary, metadata
+    ) VALUES (
+      ${randomUUID()}::uuid,
+      'user'::audit_actor_type,
+      ${actorUserId}::uuid,
+      ${`question_studio.generated_item.${status}`},
+      'generation_item',
+      ${itemId}::uuid,
+      ${convertedQuestion?.questionVersionId ?? null}::uuid,
+      ${reason || conversionSkippedReason || null},
+      ${approvalMode === "review_only"
+        ? `Generated item approved for editorial review only from ${String(item.status)}`
+        : `Generated item moved from ${String(item.status)} to ${status}`},
+      ${tx.json({
+        previousStatus: item.status,
+        status,
+        approvalMode,
+        conversionSkippedReason,
+        questionId: convertedQuestion?.questionId ?? null,
+        questionVersionId: convertedQuestion?.questionVersionId ?? null,
+      })}
+    )
+  `;
+
+  return {
+    itemId,
+    generationRunId: String(item.generationRunId),
+    previousStatus: String(item.status),
+    status,
+    ok: true,
+    approvalMode,
+    conversionSkippedReason,
+    convertedQuestion,
+  } satisfies ItemResult;
+}
+
 async function reviewItems(req: Request, res: Response, bankHandoff: boolean) {
   const rawIds = Array.isArray(req.body?.itemIds) ? req.body.itemIds.map(text).filter(Boolean) : [];
   if (rawIds.length > MAX_BULK_REVIEW_ITEMS) {
@@ -166,211 +437,11 @@ async function reviewItems(req: Request, res: Response, bankHandoff: boolean) {
 
   for (const itemId of itemIds) {
     try {
-      const result = await sqlClient.begin(async (tx) => {
-        const rows = await tx`
-          SELECT
-            i.id::text AS id,
-            i.generation_run_id::text AS "generationRunId",
-            i.status::text AS status,
-            i.accepted_question_id::text AS "acceptedQuestionId",
-            i.accepted_question_version_id::text AS "acceptedQuestionVersionId",
-            i.current_version_number AS "currentVersionNumber",
-            r.status::text AS "runStatus",
-            v.payload
-          FROM content.generation_run_items i
-          INNER JOIN content.generation_runs r
-            ON r.id = i.generation_run_id
-          LEFT JOIN content.generation_item_versions v
-            ON v.generation_item_id = i.id
-           AND v.version_number = i.current_version_number
-          WHERE i.id = ${itemId}::uuid
-          FOR UPDATE OF i
-        `;
-        const item = rows[0];
-        if (!item) throw Object.assign(new Error("Generated item not found"), { code: "ITEM_NOT_FOUND" });
-
-        if (bankHandoff && text(item.payload?.language || item.payload?.languageCode || "en") !== "en") {
-          throw Object.assign(new Error("Batch bank handoff requires an English source question"), { code: "ENGLISH_SOURCE_REQUIRED" });
-        }
-        if (bankHandoff && Number(item.currentVersionNumber) !== expectedVersions[itemId]) {
-          throw Object.assign(new Error("Question was revised. Review the latest version before adding it to the bank."), { code: "GENERATION_ITEM_VERSION_CONFLICT" });
-        }
-        if (bankHandoff && item.status === "approved" && item.acceptedQuestionId && item.acceptedQuestionVersionId) {
-          const convertedQuestion = await convertApprovedGenerationItem(
-            tx as QuestionSqlExecutor, itemId, actorUserId, { manualBankOnly: true },
-          );
-          if (!convertedQuestion) {
-            throw Object.assign(new Error("Bank question could not be recovered"), { code: "CONVERSION_FAILED" });
-          }
-          return {
-            itemId, generationRunId: String(item.generationRunId), previousStatus: "approved",
-            status: "approved", ok: true, approvalMode: "question_bank", convertedQuestion,
-          } satisfies ItemResult;
-        }
-        const expectedStatus = text(expectedStatuses[itemId]);
-        if (String(item.status) !== expectedStatus) {
-          throw Object.assign(
-            new Error(`Generated item changed from ${expectedStatus} to ${String(item.status)}; refresh before reviewing`),
-            {
-              code: "GENERATION_ITEM_STATUS_CONFLICT",
-              expectedStatus,
-              currentStatus: String(item.status),
-            },
-          );
-        }
-
-        if (String(item.runStatus) === "cancelled") {
-          throw Object.assign(
-            new Error("Cancelled generation runs are immutable"),
-            { code: "GENERATION_RUN_CANCELLED" },
-          );
-        }
-        if (item.acceptedQuestionId) {
-          throw Object.assign(
-            new Error("Generated item is already converted to Question Bank; review the canonical question instead"),
-            { code: "ITEM_ALREADY_CONVERTED" },
-          );
-        }
-
-        if (String(item.status) === status) {
-          throw Object.assign(
-            new Error(`Generated item is already ${status.replaceAll("_", " ")}`),
-            { code: "NO_REVIEW_STATUS_CHANGE" },
-          );
-        }
-
-        if (status === "approved") {
-          const quality = analyzeGeneratedQuestionPayload(item.payload);
-          if (!quality.readyForApproval) {
-            throw Object.assign(
-              new Error("Generated item failed the transactional approval quality gate"),
-              {
-                code: "QUESTION_STUDIO_QUALITY_BLOCKED",
-                quality,
-              },
-            );
-          }
-
-          const payload = item.payload && typeof item.payload === "object"
-            ? item.payload as Record<string, unknown>
-            : {};
-          const sourceStem = text(payload.text) || text(payload.stem);
-          const sourceFingerprint = text(payload.contentFingerprint) || null;
-          const duplicates = sourceStem
-            ? await tx`
-                SELECT other.id::text AS "matchedItemId", run.public_code AS "matchedRunCode"
-                FROM content.generation_item_versions version
-                INNER JOIN content.generation_run_items other
-                  ON other.id = version.generation_item_id
-                 AND version.version_number = other.current_version_number
-                INNER JOIN content.generation_runs run
-                  ON run.id = other.generation_run_id
-                WHERE other.id <> ${itemId}::uuid
-                  AND LOWER(REGEXP_REPLACE(TRIM(COALESCE(NULLIF(version.payload ->> 'text', ''), version.payload ->> 'stem', '')), '[[:space:][:punct:]]+', ' ', 'g'))
-                    = LOWER(REGEXP_REPLACE(TRIM(${sourceStem}), '[[:space:][:punct:]]+', ' ', 'g'))
-                  AND (
-                    ${sourceFingerprint}::text IS NULL
-                    OR NULLIF(version.payload ->> 'contentFingerprint', '') IS NULL
-                    OR NULLIF(version.payload ->> 'contentFingerprint', '') = ${sourceFingerprint}
-                  )
-                LIMIT 1
-              `
-            : [];
-
-          if (duplicates.length > 0) {
-            throw Object.assign(
-              new Error("Generated item is an exact duplicate of an existing generated question"),
-              {
-                code: "QUESTION_STUDIO_DUPLICATE_BLOCKED",
-                duplicate: {
-                  matchedItemId: String(duplicates[0]?.matchedItemId ?? ""),
-                  matchedRunCode: String(duplicates[0]?.matchedRunCode ?? ""),
-                  similarity: 1,
-                  exact: true,
-                },
-              },
-            );
-          }
-        }
-
-        if (String(item.status) === "approved" && status !== "approved" && !reason) {
-          throw Object.assign(
-            new Error("A reason is required to reopen an approved review-only item"),
-            { code: "APPROVED_REOPEN_REASON_REQUIRED" },
-          );
-        }
-
-        await tx`
-          UPDATE content.generation_run_items
-          SET status = ${status}::generation_item_status,
-              retry_reason = ${reason || null},
-              reviewer_user_id = ${actorUserId}::uuid,
-              updated_at = now()
-          WHERE id = ${itemId}::uuid
-        `;
-
-        let approvalMode: GeneratedItemApprovalMode | null = null;
-        let conversionSkippedReason: string | null = null;
-        let convertedQuestion: ConvertedQuestion | null = null;
-        if (status === "approved") {
-          const disposition = getGeneratedItemApprovalDisposition(item.payload, { manualApproval: true });
-          if (bankHandoff && disposition.mode !== "question_bank") {
-            throw Object.assign(new Error(disposition.reason ?? "This question is eligible for editorial review only."), { code: "QUESTION_BANK_HANDOFF_BLOCKED" });
-          }
-          approvalMode = disposition.mode;
-          conversionSkippedReason = disposition.reason;
-
-          if (disposition.mode === "question_bank") {
-            convertedQuestion = await convertApprovedGenerationItem(
-              tx as QuestionSqlExecutor,
-              itemId,
-              actorUserId,
-              { manualBankOnly: true },
-            );
-            if (!convertedQuestion) {
-              throw Object.assign(new Error("Approved item could not be converted to Question Bank"), { code: "CONVERSION_FAILED" });
-            }
-          }
-        }
-
-        await tx`
-          INSERT INTO platform.audit_events (
-            id, actor_type, actor_user_id, action_key, entity_type,
-            entity_id, entity_version_id, reason, summary, metadata
-          ) VALUES (
-            ${randomUUID()}::uuid,
-            'user'::audit_actor_type,
-            ${actorUserId}::uuid,
-            ${`question_studio.generated_item.${status}`},
-            'generation_item',
-            ${itemId}::uuid,
-            ${convertedQuestion?.questionVersionId ?? null}::uuid,
-            ${reason || conversionSkippedReason || null},
-            ${approvalMode === "review_only"
-              ? `Generated item approved for editorial review only from ${String(item.status)}`
-              : `Generated item moved from ${String(item.status)} to ${status}`},
-            ${tx.json({
-              previousStatus: item.status,
-              status,
-              approvalMode,
-              conversionSkippedReason,
-              questionId: convertedQuestion?.questionId ?? null,
-              questionVersionId: convertedQuestion?.questionVersionId ?? null,
-            })}
-          )
-        `;
-
-        return {
-          itemId,
-          generationRunId: String(item.generationRunId),
-          previousStatus: String(item.status),
-          status,
-          ok: true,
-          approvalMode,
-          conversionSkippedReason,
-          convertedQuestion,
-        } satisfies ItemResult;
-      });
+      const result = await sqlClient.begin(tx => reviewItem(tx, {
+        itemId, actorUserId, status, reason, bankHandoff,
+        expectedStatus: text(expectedStatuses[itemId]),
+        expectedVersion: bankHandoff ? expectedVersions[itemId] : undefined,
+      }));
       results.push(result);
       if (result.generationRunId) affectedRunIds.add(result.generationRunId);
       if (result.convertedQuestion) converted.push(result.convertedQuestion);

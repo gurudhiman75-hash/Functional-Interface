@@ -24,6 +24,8 @@ import {
 // never from a hardcoded chapter-name allowlist.
 const LANGUAGE_NAMES = { hi: 'हिन्दी · Hindi', pa: 'ਪੰਜਾਬੀ · Punjabi' } as const;
 const EDITORIAL_ENABLED = import.meta.env.VITE_QUESTION_STUDIO_NATIVE_EDITORIAL_ENABLED === 'true';
+export const ALL_LANGUAGE_APPROVAL_ENABLED = EDITORIAL_ENABLED &&
+  import.meta.env.VITE_QUESTION_STUDIO_NATIVE_GROUPED_REVIEW === 'true';
 
 function sourceLanguage(item: QuestionStudioItem): string {
   return typeof item.payload?.language === 'string' ? item.payload.language : '';
