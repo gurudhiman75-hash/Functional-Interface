@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ExamTree — Coming soon</title>
+<link rel="icon" href="/favicon.svg">
+<style>
+*{box-sizing:border-box}
+body{margin:auto;width:min(90%,1260px);background:#fffbf3;color:#101e36;font:18px/1.5 system-ui,sans-serif;min-height:100svh;display:flex;flex-direction:column}
+header,footer,main,form{display:flex;align-items:center}
+header{font-size:clamp(26px,3vw,42px);font-weight:850;letter-spacing:-.05em;gap:10px;border-bottom:1px solid #14213730;padding:18px 0}
+header img{width:1.5em;border-radius:22%}
+main{flex:1;padding:4vh 0;justify-content:space-between}
+section{width:52%}
+.hero{width:48%;height:auto;max-height:72vh;object-fit:contain}
+strong,small{text-transform:uppercase;letter-spacing:.2em;font-size:13px;color:#006961;font-weight:800}
+strong:before{content:"";display:inline-block;background:#00776c;border-radius:50%;width:12px;height:12px;margin-right:14px}
+h1{font-size:min(6.1vw,86px);line-height:1.04;letter-spacing:-.065em;margin:.4em 0 .75em;font-weight:850}
+span{color:#00736a;position:relative}
+span:after{content:"";position:absolute;left:1%;width:97%;bottom:-.16em;border-top:.09em solid #ffc317;border-radius:70%;height:.05em;transform:rotate(-2deg)}
+p{font-size:clamp(17px,1.65vw,24px);max-width:26em;margin:0 0 1.6em}
+form{background:white;border:1px solid #819099;border-radius:13px;max-width:540px;padding:4px}
+input,button{font:inherit;font-size:16px;border:none;border-radius:10px;padding:15px}
+input{flex:1;min-width:0}
+button{background:#006961;color:white;font-weight:bold;cursor:pointer;transition:background .2s}
+button:hover{background:#004b48}
+button:disabled{opacity:.7}
+output{display:block;font-size:14px;margin-top:10px;color:#425265}
+footer{border-top:1px solid #14213730;padding:26px 0;justify-content:space-between;font-weight:650;gap:16px;flex-wrap:wrap}
+@media(max-width:760px){
+main{flex-direction:column;justify-content:center;text-align:center;gap:22px}
+section{width:100%}
+h1{font-size:min(11vw,64px)}
+p,form{margin-inline:auto}
+.hero{width:min(66vw,320px)}
+footer{justify-content:center;font-size:14px}
+small{width:100%;text-align:center}
+input,button{padding:13px 9px}
+}
+</style>
+<header><img src="/favicon.svg" alt="">ExamTree</header>
+<main>
+<section>
+<strong>Coming soon</strong>
+<h1>Meet your new<br><span>study partner.</span></h1>
+<p>Practise with timed mock tests, track your progress and revise daily current affairs.</p>
+<form method="post" action="/launch-list">
+<input type="email" aria-label="Email address" autocomplete="email" placeholder="Enter your email" required maxlength="254" pattern=".+@.+\..+">
+<button>Notify me →</button>
+</form>
+<output aria-live="polite">We’ll use your email only to let you know when ExamTree launches.</output>
+</section>
+<img class="hero" src="/launch-books.webp" width="880" height="880" alt="">
+</main>
+<footer><small>Exam coverage</small><b>Punjab Govt Exams</b><b>SSC</b><b>Banking</b><b>Railways</b></footer>
+<script>
+const form = document.querySelector('form');
+const statusLine = document.querySelector('output');
+form.onsubmit = async event => {
+  event.preventDefault();
+  const button = form.querySelector('button');
+  button.disabled = true;
+  statusLine.textContent = 'Saving…';
+  try {
+    const response = await fetch(form.action,{method:'POST',body:form.querySelector('input').value});
+    if (response.status !== 204) throw Error();
+    form.style.display = 'none';
+    statusLine.textContent = 'You’re on the list. We’ll email you when ExamTree launches.';
+  } catch {
+    button.disabled = false;
+    statusLine.textContent = 'We couldn’t save your email. Please try again later.';
+  }
+};
+</script>
+</html>
