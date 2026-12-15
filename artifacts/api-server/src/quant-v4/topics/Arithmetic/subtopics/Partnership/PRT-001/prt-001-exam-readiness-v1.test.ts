@@ -8,12 +8,14 @@
  * - a whole-number answer never sits among fractional options, and no stem
  *   shows a fractional rupee amount
  * - QL-071 no longer states the asked share as the known share
- * - PRT-CP-008 (QL-113..120) builds for many seeds with a cross-checked key,
- *   the same numbers in every language, and is never part of the chapter mix
+ * - PRT-CP-008 (QL-113..124) builds for many seeds with a cross-checked key,
+ *   the same numbers in every language, and is eligible for Chapter Mix
  */
 import assert from "node:assert/strict";
 
-import { getPrt001TaskEntries } from "./foundation/library";
+import { localizePrt001Names } from "./foundation/localized-names-v1";
+import { examWording } from "./foundation/exam-wording";
+import { renderPrt001Template, getPrt001TaskEntries } from "./foundation/library";
 import { getPrt001ActiveCanonicalProblemIds, runPrt001PilotPipeline, runPrt001Pipeline } from "./foundation/pipeline";
 import { PRT_CP008_ID, PRT_CP008_QLS, runPrtCp008Pipeline } from "./exam-gap/prt-cp008-exam-gap-v1";
 
@@ -32,10 +34,16 @@ let frozenRuns = 0;
 let native = 0;
 for (const { questionLanguageId } of getPrt001TaskEntries()) {
   for (let i = 0; i < SEEDS; i += 1) {
+    let englishNumbers: string[] | undefined;
     for (const language of LANGUAGES) {
       const seed = `PRT-001-EXAM-READINESS-V1:${questionLanguageId}:${i}`;
       const pkg = runPrt001PilotPipeline({ questionLanguageId, seed, language });
       frozenRuns += 1;
+      const numbers = Array.from(pkg.stem.matchAll(/\d+/g), (m) => m[0]).sort();
+      if (language === "en") englishNumbers = numbers;
+      else assert.deepEqual(numbers, englishNumbers, seed + " numeric givens differ in " + language);
+      const reason = renderPrt001Template(examWording(questionLanguageId, language).reason, pkg.parameters);
+      assert.ok(pkg.explanation.lines.join(" ").includes(localizePrt001Names(reason, language)), seed + " missing teaching step in " + language);
       const where = `${questionLanguageId} seed ${i} ${language}`;
       if (pkg.traceability.explanationSource === "NATIVE_STEPS_V1") native += 1;
       else fail(`${where}: old generic explanation served`);
@@ -61,6 +69,40 @@ for (const entry of PRT_CP008_QLS) {
       const where = `${entry.qlId} seed ${i} ${pkg.language}`;
       assert.equal(pkg.canonicalProblemId, PRT_CP008_ID);
       if (!pkg.validation.valid || pkg.validation.checks.some((check) => !check.passed)) fail(`${where}: validation failed`);
+      // Recompute from the givens without using the worked ratio or the stored key.
+      const v = pkg.parameters as Record<string, number>;
+      const correct = (candidate: number) => {
+        switch (pkg.solveMode) {
+          case "MANAGEMENT_PERCENT":
+            return (candidate - v.salary!) * (v.x! + v.y! + v.z!) === (100 - v.salary!) * v.x!;
+          case "LINKED_PERCENT": {
+            const first = v.p! * v.q!;
+            return candidate * (first + 100 * v.q! + 10000) === v.profit! * first;
+          }
+          case "JOIN_INCREASE": {
+            let capital = 0;
+            let third = 0;
+            for (let month = 1; month <= 12; month++) {
+              capital += v.x! + (month <= v.m! ? v.y! : v.z!);
+              if (month > v.n!) third += v.w!;
+            }
+            return candidate * (capital + third) === third * v.profit!;
+          }
+          case "TWO_EXITS": {
+            // Start with 100, 120 and 150. One partner leaves after six months.
+            const first = 100 * 6;
+            const second = 120 * 6 + 60 * v.extra!;
+            const third = 150 * 6 + 200 * 6;
+            return candidate * (third - first - second) === v.difference! * second;
+          }
+          default:
+            return undefined;
+        }
+      };
+      if (correct(0) !== undefined) {
+        const matches = pkg.options.filter(option => correct(Number(option.replace(/[₹,%]/g, ""))));
+        assert.deepEqual(matches, [pkg.answer], where);
+      }
       if (new Set(pkg.options).size !== 4 || pkg.options[pkg.correctIndex] !== pkg.answer) fail(`${where}: options broken`);
       if (!pkg.explanation.lines.at(-1)!.includes(pkg.answer)) fail(`${where}: last line misses the answer`);
       if (pkg.language !== "en" && [pkg.stem, ...pkg.explanation.lines, ...pkg.options].some(latin)) fail(`${where}: English in hi/pa text`);
@@ -73,7 +115,7 @@ for (const entry of PRT_CP008_QLS) {
   }
 }
 
-// explicit request only: the chapter mix list stays at the 7 frozen CPs
+// The legacy pilot registry contains seven CPs. The engine adds CP008.
 assert.deepEqual([...getPrt001ActiveCanonicalProblemIds()], [
   "PRT-CP-001", "PRT-CP-002", "PRT-CP-003", "PRT-CP-004", "PRT-CP-005", "PRT-CP-006", "PRT-CP-007",
 ]);

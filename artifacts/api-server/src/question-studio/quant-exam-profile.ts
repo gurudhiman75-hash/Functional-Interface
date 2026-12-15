@@ -513,10 +513,26 @@ export async function generateProfiledQuantBatch(input: {
   const automaticMix = mixIds.length > 1 && !input.selectedCpIds.length
     && !input.request.canonicalProblemId && !input.request.questionLanguageId
     && (!input.request.patternId || input.request.patternId === packageId);
+  if (!sourceBands && packageId === "PRT-001" && (automaticMix || input.selectedCpIds.length)) {
+    const { getPrt001TaskEntries } = await import("../quant-v4/topics/Arithmetic/subtopics/Partnership/PRT-001/foundation/library");
+    const { PRT_CP008_ID, PRT_CP008_QLS } = await import("../quant-v4/topics/Arithmetic/subtopics/Partnership/PRT-001/exam-gap/prt-cp008-exam-gap-v1");
+    const available: Record<string, QuantProfileDifficulty[]> = {};
+    for (const { entry } of getPrt001TaskEntries()) {
+      const bands = available[entry.cpId] ??= [];
+      if (!bands.includes(entry.difficulty)) bands.push(entry.difficulty);
+    }
+    available[PRT_CP008_ID] = [...new Set(PRT_CP008_QLS.map(item => item.difficulty))];
+    // Partial or custom inventories must negotiate availability with their own generator.
+    const requested = automaticMix ? mixIds : input.selectedCpIds;
+    if (requested.every(cp => Object.hasOwn(available, cp))) sourceBands = available;
+  }
   const plan = buildQuantExamProfilePlan({
     exam: input.request.exam,
     examProfileId: input.examProfileId,
-    requestedDifficulty: input.request.difficulty,
+    // An unfiltered Partnership mix needs a Hard slot for CP007.
+    // Keep explicit difficulty filters and other chapters' defaults intact.
+    requestedDifficulty: packageId === "PRT-001" && automaticMix && !text(input.request.difficulty)
+      ? "Mixed" : input.request.difficulty,
     difficultyPreset: input.difficultyPreset,
     difficultyDistribution: input.difficultyDistribution,
     count: input.count,

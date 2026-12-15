@@ -64,7 +64,10 @@ function makeState(partners: readonly Partner[], grossProfit: number, allocation
 }
 function cleanGross(partners: readonly Partner[], perPart: number): number {
   const probe = solvePrt001State(makeState(partners, 1));
-  return Number(probe.normalizedRatio.reduce((sum, item) => sum + item, 0n)) * perPart;
+  // Scale a whole part rather than rounding individual partner shares.
+  const parts = Number(probe.normalizedRatio.reduce((sum, item) => sum + item, 0n));
+  while (parts * perPart > 400_000 && perPart % 10 === 0) perPart /= 10;
+  return parts * perPart;
 }
 function abs(value: Rational): Rational {
   return value.numerator < 0n ? rational(-value.numerator, value.denominator) : value;
