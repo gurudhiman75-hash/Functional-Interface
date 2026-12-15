@@ -602,7 +602,7 @@ export const quantV4QuestionStudioAdapter: QuestionStudioEngineAdapter = {
     const standardQuantReviewIds = new Set([
       "PCT-001", "PCT-002", "PCT-003", "PCT-004",
       "PCT-005", "PCT-006", "PCT-007",
-      "RAP-001", "RAP-002", "RAP-003", "PRT-001",
+      "RAP-001", "RAP-002", "RAP-003", "RAP-004", "PRT-001",
     ]);
     for (const pkg of packages) {
       if (!standardQuantReviewIds.has(pkg.packageId) || !pkg.enabled || !pkg.cpIds.length) continue;
