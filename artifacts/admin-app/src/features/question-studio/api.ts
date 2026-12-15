@@ -310,6 +310,26 @@ export function approveQuestionStudioNativeLanguages(
   );
 }
 
+export type AllLanguagesApprovalItem = {
+  itemId: string;
+  expectedVersion: number;
+  expectedStatus: 'unreviewed' | 'approved';
+  languages: Array<'hi' | 'pa'>;
+};
+
+export function approveQuestionStudioAllLanguages(items: AllLanguagesApprovalItem[]) {
+  return adminRequest<{ results: Array<{
+    itemId: string;
+    ok: boolean;
+    approved?: Array<{ language: 'hi' | 'pa'; revision: number }>;
+    code?: string;
+    details?: { language?: 'hi' | 'pa'; issues?: Array<{ message: string }> };
+  }> }>('/admin/question-studio/native-editorial/approve-selected',
+    { method: 'POST', body: JSON.stringify({ items }) },
+    { fallbackMessage: 'Could not approve all languages.' },
+  );
+}
+
 export function acceptQuestionStudioNativeBatch(
   items: Array<{ itemId: string; expectedVersion: number }>,
   languages: Array<'hi' | 'pa'>,
