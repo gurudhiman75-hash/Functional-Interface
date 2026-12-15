@@ -74,6 +74,7 @@ import {
   launchQuestionStudioBulkReviewChild,
   reconcileQuestionStudioBulkReviewChild,
   recoverExpiredQuestionStudioBulkReviewChild,
+  getNumberCoverage, type NumberCoverage,
 } from '@/features/question-studio/api';
 import { isProductionChapterPackage, productionChapterCpIds, PRODUCTION_CHAPTER_BATCH_LIMIT } from '@/features/question-studio/production-chapter';
 import {
@@ -297,7 +298,21 @@ export function QuestionStudioCockpitPage() {
   const bulkAutoAttemptedChildren = useRef(new Set<string>());
 
   const [seed, setSeed] = useState('');
-  const [stagingAsyncSelected, setStagingAsyncSelected] = useState(CHAPTER_ASYNC_ENABLED);
+  const [asyncPreference, setStagingAsyncSelected] = useState(CHAPTER_ASYNC_ENABLED);
+  const [fullNumberSystem, setFullNumberSystem] = useState(true);
+  const coveringNumbers = fullNumberSystem && /^NUM-00[12]$/.test(packageId);
+  const stagingAsyncSelected = !coveringNumbers && asyncPreference;
+  const [coverage, setCoverage] = useState<NumberCoverage | null>(null);
+  const [coverageError, setCoverageError] = useState(false);
+  useEffect(() => {
+    if (!coveringNumbers) return;
+    let live = true;
+    setCoverageError(false);
+    getNumberCoverage().then(value => {
+      if (live) setCoverage(current => current && current.end > value.end ? current : value);
+    }).catch(() => { if (live) setCoverageError(true); });
+    return () => { live = false; };
+  }, [coveringNumbers, workspaceView]);
   const [retryingChapterDispatch, setRetryingChapterDispatch] = useState(false);
   const [stagingAsyncSubmitting, setStagingAsyncSubmitting] = useState(false);
   const [stagingAsyncRun, setStagingAsyncRun] = useState<QuestionStudioRunProgress | null>(null);
@@ -596,9 +611,12 @@ export function QuestionStudioCockpitPage() {
     }
   }, [chapterPackages, packageId]);
 
-  const activePackage = chapterPackages.find((entry) => entry.packageId === packageId);
+  const activePackage = useMemo(() => {
+    const source = chapterPackages.find(entry => entry.packageId === packageId);
+    return source && { ...source, numberSystemCoverage: coveringNumbers };
+  }, [chapterPackages, packageId, coveringNumbers]);
   const availableCpIds = useMemo(
-    () => activePackage ? (CHAPTER_ASYNC_ENABLED && stagingAsyncSelected
+    () => activePackage && !activePackage.numberSystemCoverage ? (CHAPTER_ASYNC_ENABLED && stagingAsyncSelected
       ? productionChapterCpIds(activePackage) : packageCpIds(activePackage)) : [],
     [activePackage, stagingAsyncSelected],
   );
@@ -862,7 +880,7 @@ export function QuestionStudioCockpitPage() {
       showToast.error('Generation source required', 'Select a subject and chapter with an enabled generation source.');
       return;
     }
-    const cpIds = [...selectedCpIds];
+    const cpIds = activePackage.numberSystemCoverage ? [] : [...selectedCpIds];
     // Released native localizers reuse one QL/seed, so generating independent
     // HI/PA review runs would create unrelated canonical questions. Generate
     // the English source once and display paired variants in its review item.
@@ -892,6 +910,7 @@ export function QuestionStudioCockpitPage() {
       const input: CreateGenerationRunInput = {
         exam: selectedExam?.name ?? exam,
         engineId: activePackage.engineId,
+        ...(activePackage.numberSystemCoverage && { numberSystemCoverage: true }),
         subject: packageSubject(activePackage),
         difficulty: difficultyFilterSupported ? difficulty : 'Mixed',
         count: bulkAsyncMode ? count : Math.min(asyncMode ? limit : capabilities.maxBatchSize, count),
@@ -1050,6 +1069,10 @@ export function QuestionStudioCockpitPage() {
             });
             for (const { cpId, reason } of result.chapterMixOmissions ?? []) {
               if (reason !== 'Batch size or difficulty distribution') omissions.add(`${cpId} — ${reason}`);
+            }
+            if (result.numberSystemCoverage) {
+              setCoverage(result.numberSystemCoverage);
+              setCoverageError(false);
             }
             savedRuns.push(result.publicCode);
             savedRunIds.push(result.id);
@@ -1602,9 +1625,14 @@ export function QuestionStudioCockpitPage() {
               </Select>
             </Field>
             <Field label="Generation package" className="md:col-span-2 xl:col-span-6">
-              <Select value={packageId} onValueChange={(value) => { setPackageId(value); setSelectedCpIds(new Set()); setCpSearch(''); }} disabled={!chapter || chapterPackages.length === 0}>
+              <Select value={coveringNumbers ? 'NUM-ALL' : packageId} onValueChange={(value) => {
+                setFullNumberSystem(value === 'NUM-ALL' || !/^NUM-00[12]$/.test(value));
+                if (value !== 'NUM-ALL') setPackageId(value); setSelectedCpIds(new Set()); setCpSearch(''); }} disabled={!chapter || chapterPackages.length === 0}>
                 <SelectTrigger><SelectValue placeholder="Select generation package" /></SelectTrigger>
-                <SelectContent>{chapterPackages.map((entry) => (
+                <SelectContent>
+                  {chapterPackages.some(p => /^NUM-00[12]$/.test(p.packageId)) &&
+                    <SelectItem value="NUM-ALL">Number System · All QLs (both packages)</SelectItem>}
+                  {chapterPackages.map((entry) => (
                   <SelectItem key={entry.packageId} value={entry.packageId}>
                     {entry.label} · {entry.packageId}
                   </SelectItem>
@@ -1613,6 +1641,16 @@ export function QuestionStudioCockpitPage() {
             </Field>
           </div>
 
+          {coveringNumbers && <div className="rounded-xl border bg-muted/10 p-4 text-sm" aria-live="polite">
+            <strong>Number System · All 15 checkpoints</strong>
+            {coverage && <>
+              <div className="mt-2 flex justify-between"><span>Cycle {coverage.cycle}</span>
+                <span>{coverage.covered} / {coverage.total} QLs · {coverage.total - coverage.covered} remaining</span></div>
+              <progress className="w-full accent-emerald-600" value={coverage.covered} max={coverage.total} />
+            </>}
+            {coverageError && <p>Coverage could not be refreshed.</p>}
+            <p className="text-xs text-muted-foreground">Shared across editors. Each template appears once per cycle. Exam ranking and difficulty filters are off. Batches save directly to review.</p>
+          </div>}
           {activePackage && availableCpIds.length > 0 && (
             <div className="rounded-xl border bg-muted/10">
               <div className="flex flex-col gap-3 border-b px-4 py-3 sm:flex-row sm:items-center sm:justify-between">
@@ -1879,7 +1917,7 @@ export function QuestionStudioCockpitPage() {
             <Field label={CHAPTER_ASYNC_ENABLED && stagingAsyncSelected ? "Server-assigned production seed" : "Optional deterministic seed"}><Input value={seed} onChange={(event) => setSeed(event.target.value)} disabled={CHAPTER_ASYNC_ENABLED && stagingAsyncSelected} placeholder={CHAPTER_ASYNC_ENABLED && stagingAsyncSelected ? "Assigned after enqueue" : "Leave blank for a fresh generated seed"} /></Field>
 
             <div className="space-y-2">
-              {ASYNC_ENABLED && (
+              {ASYNC_ENABLED && !coveringNumbers && (
                 <label className="flex max-w-80 items-start gap-2 text-xs text-muted-foreground">
                   <Checkbox checked={stagingAsyncSelected}
                     onCheckedChange={(value) => setStagingAsyncSelected(value === true)}
@@ -1890,7 +1928,7 @@ export function QuestionStudioCockpitPage() {
               <Button onClick={() => void handleGenerate()} disabled={loading || generating || stagingAsyncSubmitting || bulkAsyncSubmitting || bulkBusy || !activePackage || !canRun} className="min-w-44">{generating || stagingAsyncSubmitting || bulkAsyncSubmitting || bulkBusy ? <Loader2 className="mr-1.5 h-4 w-4 animate-spin" /> : <Sparkles className="mr-1.5 h-4 w-4" />}{generating || stagingAsyncSubmitting || bulkAsyncSubmitting || bulkBusy ? 'Working…' : BULK_ASYNC_ENABLED && stagingAsyncSelected && bulkAsyncSelected ? 'Create bulk review job' : stagingAsyncSelected && ASYNC_ENABLED ? (CHAPTER_ASYNC_ENABLED ? 'Queue chapter review batch' : 'Queue staging batch') : 'Generate review batch'}</Button>
             </div>
           </div>
-          {activePackage && <div className="rounded-lg border bg-muted/20 px-3 py-2 text-xs text-muted-foreground"><span className="font-semibold text-foreground">{packageSubject(activePackage)} · {packageMainTopic(activePackage)} · {generationChapter(activePackage)}</span> · {activePackage.packageId} · {selectedCpIds.size > 0 ? `${selectedCpIds.size} selected CP(s)` : `${availableCpIds.length} CP(s), chapter mix`} · {difficultyFilterSupported ? `Difficulty: ${difficulty}` : 'Difficulty: engine managed'} · {activePackage.lifecycleStage ? `Lifecycle: ${activePackage.lifecycleStage.replace(/_/g, ' ')}` : 'Lifecycle: legacy'} · {activePackage.engineId ?? capabilities.defaultGenerationSystem ?? capabilities.generationSystem}</div>}
+          {activePackage && !coveringNumbers && <div className="rounded-lg border bg-muted/20 px-3 py-2 text-xs text-muted-foreground"><span className="font-semibold text-foreground">{packageSubject(activePackage)} · {packageMainTopic(activePackage)} · {generationChapter(activePackage)}</span> · {activePackage.packageId} · {selectedCpIds.size > 0 ? `${selectedCpIds.size} selected CP(s)` : `${availableCpIds.length} CP(s), chapter mix`} · {difficultyFilterSupported ? `Difficulty: ${difficulty}` : 'Difficulty: engine managed'} · {activePackage.lifecycleStage ? `Lifecycle: ${activePackage.lifecycleStage.replace(/_/g, ' ')}` : 'Lifecycle: legacy'} · {activePackage.engineId ?? capabilities.defaultGenerationSystem ?? capabilities.generationSystem}</div>}
         </CardContent>
       </Card>
         </TabsContent>
