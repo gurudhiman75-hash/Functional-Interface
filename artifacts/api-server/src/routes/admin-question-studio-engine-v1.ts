@@ -432,6 +432,18 @@ router.get("/number-system-coverage", authenticate, requireAdminPermission("cont
     } catch (error) { next(error); }
   });
 
+async function ratioCursor() {
+  const rows = await sqlClient`select coalesce(max((metadata->'requestSnapshot'->'ratioCoverage'->>'end')::bigint), 0) as cursor from platform.audit_events where action_key = 'question_studio.generation_run.created' and metadata->'requestSnapshot' ? 'ratioCoverage'`;
+  return Number(rows[0]?.cursor ?? 0);
+}
+
+router.get("/ratio-coverage", authenticate, requireAdminPermission("content.generation.read"),
+  async (_req, res, next) => {
+    try {
+      res.set("Cache-Control", "no-store").json((await import("../question-studio/ratio-coverage")).ratioWindow(await ratioCursor(), 0).progress);
+    } catch (error) { next(error); }
+  });
+
 async function mixtureCursor() {
   const rows = await sqlClient`select coalesce(max((metadata->'requestSnapshot'->'mixtureCoverage'->>'end')::bigint), 0) as cursor from platform.audit_events where action_key = 'question_studio.generation_run.created' and metadata->'requestSnapshot' ? 'mixtureCoverage'`;
   return Number(rows[0]?.cursor ?? 0);
@@ -516,7 +528,7 @@ router.post(
       ? validatePackageLanguage(selectedPackage, req.body?.language)
       : normalizeLanguage(req.body?.language);
     const difficulty = selectedPackage
-      ? (packageId === "MAL-001" && req.body?.mixtureCoverage === true ? "Mixed" : validatePackageDifficulty(selectedPackage, req.body?.difficulty))
+      ? ((packageId === "MAL-001" && req.body?.mixtureCoverage === true || req.body?.ratioCoverage === true) ? "Mixed" : validatePackageDifficulty(selectedPackage, req.body?.difficulty))
       : selectedEngineId === "quant-v4"
         ? (asString(req.body?.difficulty) || "Medium")
         : difficultyForRequest(req.body?.difficulty, packageId);
@@ -615,6 +627,12 @@ router.post(
       const generationContexts: Array<Record<string, unknown>> = [];
       let quantPlan: QuantExamProfilePlan | null = null;
 
+      const ratio = req.body?.ratioCoverage === true;
+      if (ratio && (!/^RAP-00[1-4]$/.test(packageId ?? "") || selectedCpIds.length || patternId ||
+          questionLanguageId || req.body?.numberSystemCoverage || req.body?.mixtureCoverage || selectedEngineId !== "quant-v4")) {
+        res.status(400).json({ error: "Ratio coverage requires an unfiltered Ratio and Proportion request" });
+        return;
+      }
       const mixture = req.body?.mixtureCoverage === true;
       if (mixture && (packageId !== "MAL-001" || selectedCpIds.length || patternId || questionLanguageId ||
           req.body?.numberSystemCoverage || selectedEngineId !== "quant-v4")) {
@@ -627,24 +645,26 @@ router.post(
         res.status(400).json({ error: "Full Number System coverage requires an unfiltered Number System request" });
         return;
       }
-      const window = mixture ? mixtureWindow(await mixtureCursor(), count) : combined ? coverageWindow(await numberCoverageCursor(), count) : undefined;
+      const window = ratio
+        ? (await import("../question-studio/ratio-coverage")).ratioWindow(await ratioCursor(), count)
+        : mixture ? mixtureWindow(await mixtureCursor(), count) : combined ? coverageWindow(await numberCoverageCursor(), count) : undefined;
       // One canonical opt-in dispatcher for ALL registered packages. The
       // dedicated compute process does not own Neon, user permissions or
       // publication. Any remote error fails closed without local fallback.
       if (window) {
         generationRequest.seed = seed || runId;
-        if (mixture) generationRequest.difficulty = "Mixed";
+        if (mixture || ratio) generationRequest.difficulty = "Mixed";
         const batches = await Promise.all([...new Set(window.slots.map(s => s.packageId))].map(async owner => {
           const ids = window.slots.filter(s => s.packageId === owner).map(s => s.qlId);
-          const input = { request: { ...generationRequest, packageId: owner, count: ids.length, difficulty: mixture ? "Mixed" : undefined },
-            selectedCpIds: [], count: ids.length, ...(mixture ? {mixtureQlIds: ids} : {numberSystemQlIds: ids}) };
+          const input = { request: { ...generationRequest, packageId: owner, count: ids.length, difficulty: mixture || ratio ? "Mixed" : undefined },
+            selectedCpIds: [], count: ids.length, ...(ratio ? {ratioQlIds:ids} : mixture ? {mixtureQlIds: ids} : {numberSystemQlIds: ids}) };
           return universalStudioRemoteConfigured()
             ? runUniversalStudioRemote(input)
             : (await import("../question-studio/universal-executor")).executeUniversalStudioCompute(input);
         }));
-        const byId = new Map(batches.flatMap(b => b.questions.map(q => [q.qlId, q] as const)));
+        const byId = new Map(batches.flatMap(b => b.questions.map(q => [String(q.packageId) + "/" + q.qlId, q] as const)));
         for (const slot of window.slots) {
-          const q = byId.get(slot.qlId);
+          const q = byId.get(slot.packageId + "/" + slot.qlId);
           if (!q || q.packageId !== slot.packageId || q.canonicalProblemId !== slot.cpId)
             throw new Error("Coverage worker returned incorrect coverage for " + slot.qlId);
           generatedQuestions.push(q);
@@ -796,7 +816,7 @@ router.post(
         })()
         : [];
       const requestSnapshot = {
-        ...(window && { ...(mixture ? {mixtureCoverage:window.progress} : {numberSystemCoverage:window.progress}), coveredQlIds: window.slots.map(s => s.qlId) }),
+        ...(window && { ...(ratio ? {ratioCoverage:window.progress} : mixture ? {mixtureCoverage:window.progress} : {numberSystemCoverage:window.progress}), coveredQlIds: window.slots.map(s => ratio ? s.packageId + "/" + s.qlId : s.qlId) }),
         ...generationRequest,
         seed: quantPlan?.seed ?? generationRequest.seed,
         difficulty: quantPlan?.requestedDifficulty ?? generationRequest.difficulty,
@@ -821,7 +841,12 @@ router.post(
       const model = quantPlan ? "quant-v4-exam-profile" : selectedEngineId;
 
       await sqlClient.begin(async (tx) => {
-        if (mixture && window) {
+        if (ratio && window) {
+          await tx`select pg_advisory_xact_lock(91827, 393)`;
+          const rows = await tx`select coalesce(max((metadata->'requestSnapshot'->'ratioCoverage'->>'end')::bigint), 0) as cursor from platform.audit_events where action_key = 'question_studio.generation_run.created' and metadata->'requestSnapshot' ? 'ratioCoverage'`;
+          if (Number(rows[0]?.cursor ?? 0) !== window.progress.start)
+            throw Object.assign(new Error("Another Ratio and Proportion batch was saved. Generate again to continue coverage."), { statusCode: 409 });
+        } else if (mixture && window) {
           await tx`select pg_advisory_xact_lock(91827, 67)`;
           const rows = await tx`select coalesce(max((metadata->'requestSnapshot'->'mixtureCoverage'->>'end')::bigint), 0) as cursor from platform.audit_events where action_key = 'question_studio.generation_run.created' and metadata->'requestSnapshot' ? 'mixtureCoverage'`;
           if (Number(rows[0]?.cursor ?? 0) !== window.progress.start)
@@ -914,7 +939,7 @@ router.post(
       });
 
       res.status(201).json({
-        ...(window && (mixture ? {mixtureCoverage:window.progress} : {numberSystemCoverage:window.progress})),
+        ...(window && (ratio ? {ratioCoverage:window.progress} : mixture ? {mixtureCoverage:window.progress} : {numberSystemCoverage:window.progress})),
         id: runId,
         publicCode: code,
         status: "review",

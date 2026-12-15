@@ -1,0 +1,29 @@
+import { getQuestionLanguageIds as getRap001QuestionLanguageIds } from "../quant-v4/topics/Arithmetic/subtopics/RatioAndProportion/RAP-001/library";
+import { RAP004_CP_IDS, RAP004_CP_QLS } from "../quant-v4/topics/Arithmetic/subtopics/RatioAndProportion/RAP-004/rap004-generator";
+import { RAP_001_CP_IDS } from "../quant-v4/topics/Arithmetic/subtopics/RatioAndProportion/RAP-001/types";
+import { getRap002QuestionLanguageIds } from "../quant-v4/topics/Arithmetic/subtopics/RatioAndProportion/RAP-002/library";
+import { RAP_002_CP_IDS } from "../quant-v4/topics/Arithmetic/subtopics/RatioAndProportion/RAP-002/types";
+import { getRap003ActiveCanonicalProblemIds, getRap003QuestionLanguageIds } from "../quant-v4/topics/Arithmetic/subtopics/RatioAndProportion/RAP-003/library";
+
+const packages = [
+  { packageId: "RAP-001", groups: RAP_001_CP_IDS.map(cp => [cp, getRap001QuestionLanguageIds(cp, "en")] as const) },
+  { packageId: "RAP-002", groups: RAP_002_CP_IDS.map(cp => [cp, getRap002QuestionLanguageIds(cp)] as const) },
+  { packageId: "RAP-003", groups: getRap003ActiveCanonicalProblemIds().map(cp => [cp, getRap003QuestionLanguageIds(cp)] as const) },
+  { packageId: "RAP-004", groups: RAP004_CP_IDS.map(cp => [cp, RAP004_CP_QLS[cp]] as const) },
+] as const;
+
+// QL labels overlap across packages. Keep the owner through selection and replay.
+export const ratioDeck = packages.flatMap(({packageId,groups}) =>
+  [...groups].flatMap(([cpId,ids]) => [...ids].map((qlId,i) =>
+    ({packageId,cpId,qlId,coverageId: packageId + "/" + qlId,position:i/ids.length})))
+).sort((a,b)=>a.position-b.position);
+
+export function ratioWindow(start:number,count:number) {
+  if(!Number.isSafeInteger(start) || start<0 || !Number.isInteger(count) || count<0 || count>50)
+    throw new Error("Invalid ratio coverage window");
+  const total=ratioDeck.length, end=start+count;
+  return {
+    slots:Array.from({length:count},(_,i)=>ratioDeck[(start+i)%total]!),
+    progress:{start,end,total,covered:end?(end-1)%total+1:0,cycle:Math.max(1,Math.ceil(end/total))}
+  };
+}

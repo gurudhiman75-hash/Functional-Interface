@@ -471,6 +471,7 @@ function pnlPackageForQuestionStudio() {
 function rap004PackageForQuestionStudio() {
   const pkg = RAP004_RUNTIME_PACKAGE;
   return {
+    enabled: true,
     id: pkg.packageId,
     packageId: pkg.packageId,
     type: "quant-v4",

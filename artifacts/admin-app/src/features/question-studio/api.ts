@@ -150,12 +150,13 @@ export interface QuestionStudioCapabilities {
 }
 
 export type NumberCoverage = { cycle: number; total: number; covered: number; start: number; end: number };
-export function getNumberCoverage(mixture = false) {
-  return adminRequest<NumberCoverage>(mixture ? '/admin/question-studio/mixture-coverage' : '/admin/question-studio/number-system-coverage', undefined,
+export function getNumberCoverage(mixture = false, ratio = false) {
+  return adminRequest<NumberCoverage>(ratio ? '/admin/question-studio/ratio-coverage' : mixture ? '/admin/question-studio/mixture-coverage' : '/admin/question-studio/number-system-coverage', undefined,
     { fallbackMessage: 'Unable to load template coverage.' });
 }
 
 export interface CreateGenerationRunInput {
+  ratioCoverage?: boolean;
   mixtureCoverage?: boolean;
   numberSystemCoverage?: boolean;
   engineId?: string;
@@ -466,6 +467,7 @@ export function getQuestionStudioStagingOperations() {
 
 export function createGenerationRun(input: CreateGenerationRunInput) {
   return adminRequest<{
+    ratioCoverage?: NumberCoverage;
     mixtureCoverage?: NumberCoverage;
     numberSystemCoverage?: NumberCoverage;
     id: string;
