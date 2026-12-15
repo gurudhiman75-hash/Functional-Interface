@@ -37,13 +37,13 @@ export type Rap004Case = Readonly<{
   numericKind: "RATIO" | "COUNT" | "FRACTION" | "MONEY" | "CHOICE";
 }>;
 
-export const RAP004_QL_IDS = Array.from({ length: 18 }, (_, i) => `RAP4-QL-${String(i + 1).padStart(3, "0")}`);
+export const RAP004_QL_IDS = Array.from({ length: 21 }, (_, i) => `RAP4-QL-${String(i + 1).padStart(3, "0")}`);
 export const RAP004_CP_QLS: Readonly<Record<Rap004CpId, readonly string[]>> = {
   "RAP4-CP-001": RAP004_QL_IDS.slice(0, 4),
   "RAP4-CP-002": RAP004_QL_IDS.slice(4, 7),
-  "RAP4-CP-003": RAP004_QL_IDS.slice(7, 10),
-  "RAP4-CP-004": RAP004_QL_IDS.slice(10, 13),
-  "RAP4-CP-005": RAP004_QL_IDS.slice(13, 16),
+  "RAP4-CP-003": [...RAP004_QL_IDS.slice(7, 10), RAP004_QL_IDS[19]!],
+  "RAP4-CP-004": [...RAP004_QL_IDS.slice(10, 13), RAP004_QL_IDS[18]!],
+  "RAP4-CP-005": [...RAP004_QL_IDS.slice(13, 16), RAP004_QL_IDS[20]!],
   "RAP4-CP-006": RAP004_QL_IDS.slice(16, 18),
 };
 
@@ -524,9 +524,9 @@ function ql014(rng: Rng): Rap004Case {
     answer: { en: String(ans), hi: String(ans), pa: String(ans) },
     distractors: numberWrongs(ans, [known, c * t + d * t, xFirst ? d * m + 1 : c * m + 1, known + c]),
     explanation: {
-      en: [`In a proportion, the product of the means equals the product of the extremes. Cross-multiply.`, math(eq), math(solve)],
-      hi: [`समानुपात में मध्य पदों का गुणनफल बाह्य पदों के गुणनफल के बराबर होता है। तिरछा गुणा करें।`, math(eq), math(solve)],
-      pa: [`ਸਮਾਨ-ਅਨੁਪਾਤ ਵਿੱਚ ਵਿਚਕਾਰਲੇ ਪਦਾਂ ਦਾ ਗੁਣਨਫਲ ਬਾਹਰਲੇ ਪਦਾਂ ਦੇ ਗੁਣਨਫਲ ਦੇ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ। ਤਿਰਛਾ ਗੁਣਾ ਕਰੋ।`, math(eq), math(solve)],
+      en: [`The two ratios are equal. Multiply the first term by the fourth and the second by the third. Divide both sides by ${xFirst ? d*t : c*t} to find x.`, math(eq), math(solve)],
+      hi: [`दोनों अनुपात बराबर हैं। पहले पद को चौथे से और दूसरे को तीसरे से गुणा करें। फिर दोनों ओर ${xFirst ? d*t : c*t} से भाग दें।`, math(eq), math(solve)],
+      pa: [`ਦੋਵੇਂ ਅਨੁਪਾਤ ਬਰਾਬਰ ਹਨ। ਪਹਿਲੇ ਪਦ ਨੂੰ ਚੌਥੇ ਨਾਲ ਅਤੇ ਦੂਜੇ ਨੂੰ ਤੀਜੇ ਨਾਲ ਗੁਣਾ ਕਰੋ। ਫਿਰ ਦੋਵੇਂ ਪਾਸੇ ${xFirst ? d*t : c*t} ਨਾਲ ਭਾਗ ਦਿਓ।`, math(eq), math(solve)],
     },
     variables: { known, ratioFirst: c * t, ratioSecond: d * t, xFirst: xFirst ? 1 : 0 },
     numeric: ans, numericKind: "COUNT",
@@ -635,8 +635,9 @@ function compareCase(rng: Rng, qlId: string, greatest: boolean): Rap004Case {
     const listPa = `${texts.slice(0, -1).join(", ")} ਅਤੇ ${texts.at(-1)}`;
     const listEn = `${texts.slice(0, -1).join(", ")} and ${texts.at(-1)}`;
     void list;
-    const dec = picks.map(([x, y]) => `\\frac{${x}}{${y}}=${(x / y).toFixed(2)}`).join(",\\quad ");
-    const order = (picks.map((p, i) => ({ p, v: vals[i]! })).sort((u, w) => (greatest ? w.v - u.v : u.v - w.v)));
+    const common = picks.reduce((den, [,y]) => lcm(den,y), 1);
+    const tops = picks.map(([x,y]) => x * (common/y));
+    const fractions = picks.map(([x,y],i) => `\\frac{${x}}{${y}}=\\frac{${tops[i]}}{${common}}`);
     return {
       qlId, cpId: "RAP4-CP-006", taskKind: greatest ? "GREATEST_RATIO" : "SMALLEST_RATIO",
       stem: greatest
@@ -645,9 +646,15 @@ function compareCase(rng: Rng, qlId: string, greatest: boolean): Rap004Case {
       answer: { en: ans, hi: ans, pa: ans },
       distractors: textWrongs(ans, texts.filter((t) => t !== ans)),
       explanation: {
-        en: [`Write each ratio as a fraction and change it to a decimal.`, math(dec), greatest ? `The largest value is ${order[0]!.v.toFixed(2)}, which belongs to ${ans}.` : `The smallest value is ${order[0]!.v.toFixed(2)}, which belongs to ${ans}.`],
-        hi: [`हर अनुपात को भिन्न लिखकर दशमलव में बदलें।`, math(dec), greatest ? `सबसे बड़ा मान ${order[0]!.v.toFixed(2)} है, जो ${ans} का है।` : `सबसे छोटा मान ${order[0]!.v.toFixed(2)} है, जो ${ans} का है।`],
-        pa: [`ਹਰ ਅਨੁਪਾਤ ਨੂੰ ਭਿੰਨ ਲਿਖ ਕੇ ਦਸ਼ਮਲਵ ਵਿੱਚ ਬਦਲੋ।`, math(dec), greatest ? `ਸਭ ਤੋਂ ਵੱਡਾ ਮੁੱਲ ${order[0]!.v.toFixed(2)} ਹੈ, ਜੋ ${ans} ਦਾ ਹੈ।` : `ਸਭ ਤੋਂ ਛੋਟਾ ਮੁੱਲ ${order[0]!.v.toFixed(2)} ਹੈ, ਜੋ ${ans} ਦਾ ਹੈ।`],
+        ...perLang(l=>[
+          L3(l,`Write the ratios as fractions. Use ${common} as the common denominator so that we can compare the numerators.`,
+            `हर अनुपात को भिन्न के रूप में लिखें। सभी के हर ${common} कर लें ताकि केवल अंशों की तुलना करनी पड़े।`,
+            `ਹਰ ਅਨੁਪਾਤ ਨੂੰ ਭਿੰਨ ਦੇ ਰੂਪ ਵਿੱਚ ਲਿਖੋ। ਸਾਰੇ ਹਰ ${common} ਕਰ ਲਓ ਤਾਂ ਜੋ ਸਿਰਫ਼ ਅੰਸ਼ਾਂ ਦੀ ਤੁਲਨਾ ਕਰਨੀ ਪਵੇ।`),
+          math(fractions.slice(0,2).join(",\\quad ")), math(fractions.slice(2).join(",\\quad ")),
+          L3(l,`The ${greatest?"largest":"smallest"} numerator is ${tops[idx]}, so ${ans} is the ${greatest?"greatest":"smallest"} ratio.`,
+            `सबसे ${greatest?"बड़ा":"छोटा"} अंश ${tops[idx]} है। इसलिए सबसे ${greatest?"बड़ा":"छोटा"} अनुपात ${ans} है।`,
+            `ਸਭ ਤੋਂ ${greatest?"ਵੱਡਾ":"ਛੋਟਾ"} ਅੰਸ਼ ${tops[idx]} ਹੈ। ਇਸ ਲਈ ਸਭ ਤੋਂ ${greatest?"ਵੱਡਾ":"ਛੋਟਾ"} ਅਨੁਪਾਤ ${ans} ਹੈ।`),
+        ]),
       },
       variables: { ratios: texts.join(" | ") },
       numeric: ans.replace(/ /g, ""), numericKind: "CHOICE",
@@ -658,6 +665,85 @@ function compareCase(rng: Rng, qlId: string, greatest: boolean): Rap004Case {
 const ql017 = (rng: Rng) => compareCase(rng, "RAP4-QL-017", true);
 const ql018 = (rng: Rng) => compareCase(rng, "RAP4-QL-018", false);
 
+// Work from two actual numbers. The difference is unchanged by the addition.
+function ql019(rng: Rng): Rap004Case {
+  const a = int(rng, 2, 8), b = a + 1, k = int(rng, 3, 11), extra = int(rng, 2, 6);
+  const c = a + extra, d = b + extra, sum = (c + d) * k, x = extra * k;
+  const answer = String(x);
+  const lines = perLang(l => [
+    L3(l, `The new numbers make up ${c+d} equal parts. Divide their sum by ${c+d} to find one part.`,
+      `नई संख्याओं में कुल ${c+d} बराबर हिस्से हैं। एक हिस्से का मान निकालने के लिए योग को ${c+d} से भाग दें।`,
+      `ਨਵੀਆਂ ਸੰਖਿਆਵਾਂ ਦੇ ਕੁੱਲ ${c+d} ਬਰਾਬਰ ਹਿੱਸੇ ਹਨ। ਇੱਕ ਹਿੱਸੇ ਦਾ ਮੁੱਲ ਕੱਢਣ ਲਈ ਜੋੜ ਨੂੰ ${c+d} ਨਾਲ ਭਾਗ ਦਿਓ।`),
+    math(`${sum}\\div(${c}+${d})=${k}`),
+    L3(l, `Adding the same amount to both numbers keeps their difference unchanged. The difference is one part in each ratio, so one part is worth ${k} in both.`,
+      `दोनों में एक ही संख्या जोड़ने से अंतर नहीं बदलता। दोनों अनुपातों में अंतर एक हिस्से का है, इसलिए दोनों में एक हिस्सा ${k} के बराबर है।`,
+      `ਦੋਵਾਂ ਵਿੱਚ ਇੱਕੋ ਸੰਖਿਆ ਜੋੜਨ ਨਾਲ ਫ਼ਰਕ ਨਹੀਂ ਬਦਲਦਾ। ਦੋਵਾਂ ਅਨੁਪਾਤਾਂ ਵਿੱਚ ਫ਼ਰਕ ਇੱਕ ਹਿੱਸੇ ਦਾ ਹੈ, ਇਸ ਲਈ ਦੋਵਾਂ ਵਿੱਚ ਇੱਕ ਹਿੱਸੇ ਦਾ ਮੁੱਲ ${k} ਹੈ।`),
+    L3(l, `The smaller number grew from ${a} parts to ${c} parts. Find the value of the extra parts.`,
+      `छोटी संख्या ${a} हिस्सों से बढ़कर ${c} हिस्से हो गई। बढ़े हुए हिस्सों का मान निकालें।`,
+      `ਛੋਟੀ ਸੰਖਿਆ ${a} ਹਿੱਸਿਆਂ ਤੋਂ ਵਧ ਕੇ ${c} ਹਿੱਸੇ ਹੋ ਗਈ। ਵਧੇ ਹੋਏ ਹਿੱਸਿਆਂ ਦਾ ਮੁੱਲ ਕੱਢੋ।`),
+    math(`(${c}-${a})\\times ${k}=${x}`),
+  ]);
+  return { qlId:"RAP4-QL-019", cpId:"RAP4-CP-004", taskKind:"EQUAL_ADDITION_FROM_SUM",
+    stem:T3(`Two numbers are in the ratio ${a}:${b}. After the same number is added to both, their ratio is ${c}:${d} and their sum is ${sum}. What number was added to each?`,
+      `दो संख्याओं का अनुपात ${a}:${b} है। दोनों में एक ही संख्या जोड़ने पर उनका अनुपात ${c}:${d} और योग ${sum} हो जाता है। प्रत्येक में कौन-सी संख्या जोड़ी गई?`,
+      `ਦੋ ਸੰਖਿਆਵਾਂ ਦਾ ਅਨੁਪਾਤ ${a}:${b} ਹੈ। ਦੋਵਾਂ ਵਿੱਚ ਇੱਕੋ ਸੰਖਿਆ ਜੋੜਨ ਨਾਲ ਉਨ੍ਹਾਂ ਦਾ ਅਨੁਪਾਤ ${c}:${d} ਅਤੇ ਜੋੜ ${sum} ਹੋ ਜਾਂਦਾ ਹੈ। ਹਰੇਕ ਵਿੱਚ ਕਿਹੜੀ ਸੰਖਿਆ ਜੋੜੀ ਗਈ?`),
+    answer:T3(answer,answer,answer), numeric:x, numericKind:"COUNT",
+    distractors:numberWrongs(x,[2*x,k,c*k,a*k,d*k]), explanation:lines, variables:{a,b,c,d,sum} };
+}
+
+function ql020(rng: Rng): Rap004Case {
+  const a = int(rng,2,5), b = a+int(rng,1,3), c = b+int(rng,1,4);
+  const u = a*a+b*b, v = b*b+c*c, w = c*c+a*a, total = a*a+b*b+c*c;
+  const answer = colon(reduce([a+b,b+c,c+a]));
+  return { qlId:"RAP4-QL-020", cpId:"RAP4-CP-003", taskKind:"PAIR_SQUARES_TO_PAIR_SUMS",
+    stem:T3(`For positive numbers a, b and c, (a² + b²):(b² + c²):(c² + a²) = ${u}:${v}:${w}. Find (a + b):(b + c):(c + a).`,
+      `धनात्मक संख्याओं a, b और c के लिए (a² + b²):(b² + c²):(c² + a²) = ${u}:${v}:${w} है। (a + b):(b + c):(c + a) ज्ञात कीजिए।`,
+      `ਧਨਾਤਮਕ ਸੰਖਿਆਵਾਂ a, b ਅਤੇ c ਲਈ (a² + b²):(b² + c²):(c² + a²) = ${u}:${v}:${w} ਹੈ। (a + b):(b + c):(c + a) ਪਤਾ ਕਰੋ।`),
+    answer:T3(answer,answer,answer), numeric:answer, numericKind:"RATIO", variables:{u,v,w},
+    distractors:textWrongs(answer,[[a,b,c],[u,v,w],[a+b,a+c,b+c],[a*a,b*b,c*c]].map(r=>colon(reduce(r)))),
+    explanation:perLang(l=>[
+      L3(l,"Each square appears twice. Add the three parts and divide by two to get the total parts for the three squares.",
+        "हर वर्ग दो बार आता है। तीनों पद जोड़कर दो से भाग दें। इससे तीनों वर्गों के कुल हिस्से मिलेंगे।",
+        "ਹਰੇਕ ਵਰਗ ਦੋ ਵਾਰ ਆਉਂਦਾ ਹੈ। ਤਿੰਨੇ ਪਦ ਜੋੜ ਕੇ ਦੋ ਨਾਲ ਭਾਗ ਦਿਓ। ਇਸ ਨਾਲ ਤਿੰਨਾਂ ਵਰਗਾਂ ਦੇ ਕੁੱਲ ਹਿੱਸੇ ਮਿਲਣਗੇ।"),
+      math(`(${u}+${v}+${w})\\div 2=${total}`),
+      L3(l,"To get the parts for a², subtract the parts for b² + c². Repeat for b² and c².",
+        "a² के हिस्से निकालने के लिए कुल में से b² + c² के हिस्से घटाएँ। इसी तरह b² और c² के हिस्से निकालें।",
+        "a² ਦੇ ਹਿੱਸੇ ਕੱਢਣ ਲਈ ਕੁੱਲ ਵਿੱਚੋਂ b² + c² ਦੇ ਹਿੱਸੇ ਘਟਾਓ। ਇਸੇ ਤਰ੍ਹਾਂ b² ਅਤੇ c² ਦੇ ਹਿੱਸੇ ਕੱਢੋ।"),
+      math(`a^2:b^2:c^2=(${total}-${v}):(${total}-${w}):(${total}-${u})=${a*a}:${b*b}:${c*c}`),
+      L3(l,"Take the positive square roots, then add each pair in the order asked.",
+        "धनात्मक वर्गमूल लें। फिर दिए गए क्रम में हर जोड़ी को जोड़ें।","ਧਨਾਤਮਕ ਵਰਗਮੂਲ ਲਓ। ਫਿਰ ਦਿੱਤੇ ਕ੍ਰਮ ਵਿੱਚ ਹਰੇਕ ਜੋੜੀ ਨੂੰ ਜੋੜੋ।"),
+      math(`a:b:c=${a}:${b}:${c}`),
+      math(`(${a}+${b}):(${b}+${c}):(${c}+${a})=${answer}`),
+    ]) };
+}
+
+function ql021(rng: Rng): Rap004Case {
+  const m=int(rng,2,6), n=m+int(rng,1,4), k=int(rng,2,5), j=k+int(rng,1,4), x=int(rng,2,12);
+  const a=m*k+x, b=n*k+x, c=m*j+x, d=n*j+x;
+  const coef=b+c-a-d, diff=b*c-a*d;
+  const answer=String(x);
+  const sign=coef<0 ? -1 : 1;
+  return { qlId:"RAP4-QL-021", cpId:"RAP4-CP-005", taskKind:"COMMON_SUBTRACTION_PROPORTION",
+    stem:T3(`Subtracting the same number x from ${a}, ${b}, ${c} and ${d} gives two equal ratios, (${a} − x):(${b} − x) = (${c} − x):(${d} − x). Find x.`,
+      `${a}, ${b}, ${c} और ${d} में से एक ही संख्या x घटाने पर (${a} − x):(${b} − x) = (${c} − x):(${d} − x) मिलता है। x का मान ज्ञात कीजिए।`,
+      `${a}, ${b}, ${c} ਅਤੇ ${d} ਵਿੱਚੋਂ ਇੱਕੋ ਸੰਖਿਆ x ਘਟਾਉਣ ਨਾਲ (${a} − x):(${b} − x) = (${c} − x):(${d} − x) ਮਿਲਦਾ ਹੈ। x ਦਾ ਮੁੱਲ ਪਤਾ ਕਰੋ।`),
+    answer:T3(answer,answer,answer), numeric:x, numericKind:"COUNT", variables:{a,b,c,d},
+    distractors:numberWrongs(x,[Math.abs(diff),Math.abs(coef),b-a,c-a,d-a,a-x,b-x]),
+    explanation:perLang(l=>[
+      L3(l,"The ratios are equal. Multiply the first term by the fourth and the second by the third. The two products are equal.",
+        "दोनों अनुपात बराबर हैं। पहले पद को चौथे से और दूसरे को तीसरे से गुणा करें। दोनों गुणनफल बराबर होंगे।",
+        "ਦੋਵੇਂ ਅਨੁਪਾਤ ਬਰਾਬਰ ਹਨ। ਪਹਿਲੇ ਪਦ ਨੂੰ ਚੌਥੇ ਨਾਲ ਅਤੇ ਦੂਜੇ ਨੂੰ ਤੀਜੇ ਨਾਲ ਗੁਣਾ ਕਰੋ। ਦੋਵੇਂ ਗੁਣਨਫਲ ਬਰਾਬਰ ਹੋਣਗੇ।"),
+      math(`(${a}-x)(${d}-x)=(${b}-x)(${c}-x)`),
+      L3(l,"Expand both products. The same x² appears on both sides, so subtract it from each side.",
+        "कोष्ठक खोलें। दोनों ओर x² है, इसलिए दोनों ओर से x² घटाएँ।","ਬਰੈਕਟਾਂ ਖੋਲ੍ਹੋ। ਦੋਵੇਂ ਪਾਸੇ x² ਹੈ, ਇਸ ਲਈ ਦੋਵਾਂ ਪਾਸਿਆਂ ਤੋਂ x² ਘਟਾਓ।"),
+      math(`${a*d}-${a+d}x=${b*c}-${b+c}x`),
+      L3(l,"Collect the terms with x on one side and the numbers on the other. Then divide to find x.",
+        "x वाले पद एक ओर और संख्याएँ दूसरी ओर रखें। फिर भाग देकर x निकालें।","x ਵਾਲੇ ਪਦ ਇੱਕ ਪਾਸੇ ਅਤੇ ਸੰਖਿਆਵਾਂ ਦੂਜੇ ਪਾਸੇ ਰੱਖੋ। ਫਿਰ ਭਾਗ ਦੇ ਕੇ x ਕੱਢੋ।"),
+      math(`${cf(sign*coef,"x")}=${sign*diff}\\quad\\Rightarrow\\quad x=${sign*diff}\\div ${sign*coef}=${x}`),
+    ]) };
+}
+
+
 /* ---------------- public API ---------------- */
 
 const BUILDERS: Readonly<Record<string, (rng: Rng) => Rap004Case>> = {
@@ -666,6 +752,7 @@ const BUILDERS: Readonly<Record<string, (rng: Rng) => Rap004Case>> = {
   "RAP4-QL-009": ql009, "RAP4-QL-010": ql010, "RAP4-QL-011": ql011, "RAP4-QL-012": ql012,
   "RAP4-QL-013": ql013, "RAP4-QL-014": ql014, "RAP4-QL-015": ql015, "RAP4-QL-016": ql016,
   "RAP4-QL-017": ql017, "RAP4-QL-018": ql018,
+  "RAP4-QL-019": ql019, "RAP4-QL-020": ql020, "RAP4-QL-021": ql021,
 };
 
 export function generateRap004Case(qlId: string, seed: string): Rap004Case {

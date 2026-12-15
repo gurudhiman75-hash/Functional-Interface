@@ -719,9 +719,9 @@ function combined(c: Ctx): string[] | null {
   if (v.workerRatioA !== undefined && v.efficiencyRatioA !== undefined) {
     const [wA, wB] = R(c, "workerRatioA", "workerRatioB"), [eA, eB] = R(c, "efficiencyRatioA", "efficiencyRatioB");
     return formula(c, [
-      `For the same work, time is inverse to workers × efficiency. Time ratio A:B = ${wB}×${eB} : ${wA}×${eA}.`,
-      `समान काम के लिए समय, कामगार × कार्यक्षमता के उल्टे अनुपात में होता है। समय का अनुपात A:B = ${wB}×${eB} : ${wA}×${eA}।`,
-      `ਇੱਕੋ ਕੰਮ ਲਈ ਸਮਾਂ, ਮਜ਼ਦੂਰ × ਕਾਰਗੁਜ਼ਾਰੀ ਦੇ ਉਲਟ ਅਨੁਪਾਤ ਵਿੱਚ ਹੁੰਦਾ ਹੈ। ਸਮੇਂ ਦਾ ਅਨੁਪਾਤ A:B = ${wB}×${eB} : ${wA}×${eA}।`,
+      `Multiply each team's worker count by the work done by one worker. The teams' work rates are in the ratio ${wA} × ${eA} : ${wB} × ${eB} = ${wA*eA}:${wB*eB}. For the same job, the faster team takes less time, so reverse this ratio.`,
+      `हर टीम के मज़दूरों की संख्या को एक मज़दूर के काम से गुणा करें। दोनों टीमों के काम की दरों का अनुपात ${wA} × ${eA} : ${wB} × ${eB} = ${wA*eA}:${wB*eB} है। बराबर काम करने में तेज़ टीम को कम समय लगेगा, इसलिए अनुपात उलट दें।`,
+      `ਹਰੇਕ ਟੀਮ ਦੇ ਮਜ਼ਦੂਰਾਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਇੱਕ ਮਜ਼ਦੂਰ ਦੇ ਕੰਮ ਨਾਲ ਗੁਣਾ ਕਰੋ। ਦੋਵਾਂ ਟੀਮਾਂ ਦੇ ਕੰਮ ਦੀਆਂ ਦਰਾਂ ਦਾ ਅਨੁਪਾਤ ${wA} × ${eA} : ${wB} × ${eB} = ${wA*eA}:${wB*eB} ਹੈ। ਬਰਾਬਰ ਕੰਮ ਕਰਨ ਲਈ ਤੇਜ਼ ਟੀਮ ਨੂੰ ਘੱਟ ਸਮਾਂ ਲੱਗੇਗਾ, ਇਸ ਲਈ ਅਨੁਪਾਤ ਉਲਟ ਦਿਓ।`,
     ], [wB, eB], [wA, eA], ["the time ratio", "समय का अनुपात", "ਸਮੇਂ ਦਾ ਅਨੁਪਾਤ"]);
   }
   if (v.efficiencyRatioA !== undefined) {
@@ -780,9 +780,9 @@ function inverseExtra(c: Ctx): string[] | null {
   if (v.workerRatioA !== undefined && v.efficiencyRatioA !== undefined) {
     const [wA, wB] = R(c, "workerRatioA", "workerRatioB"), [eA, eB] = R(c, "efficiencyRatioA", "efficiencyRatioB");
     return formula(c, [
-      `For the same work, days are inverse to workers × efficiency. Days ratio A:B = ${wB}×${eB} : ${wA}×${eA}.`,
-      `समान काम के लिए दिन, कामगार × कार्यक्षमता के उल्टे अनुपात में होते हैं। दिनों का अनुपात A:B = ${wB}×${eB} : ${wA}×${eA}।`,
-      `ਇੱਕੋ ਕੰਮ ਲਈ ਦਿਨ, ਮਜ਼ਦੂਰ × ਕਾਰਗੁਜ਼ਾਰੀ ਦੇ ਉਲਟ ਅਨੁਪਾਤ ਵਿੱਚ ਹੁੰਦੇ ਹਨ। ਦਿਨਾਂ ਦਾ ਅਨੁਪਾਤ A:B = ${wB}×${eB} : ${wA}×${eA}।`,
+      `Multiply each team's worker count by the work done by one worker. The teams' work rates are in the ratio ${wA} × ${eA} : ${wB} × ${eB} = ${wA*eA}:${wB*eB}. For the same job, the faster team takes less time, so reverse this ratio.`,
+      `हर टीम के मज़दूरों की संख्या को एक मज़दूर के काम से गुणा करें। दोनों टीमों के काम की दरों का अनुपात ${wA} × ${eA} : ${wB} × ${eB} = ${wA*eA}:${wB*eB} है। बराबर काम करने में तेज़ टीम को कम समय लगेगा, इसलिए अनुपात उलट दें।`,
+      `ਹਰੇਕ ਟੀਮ ਦੇ ਮਜ਼ਦੂਰਾਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਇੱਕ ਮਜ਼ਦੂਰ ਦੇ ਕੰਮ ਨਾਲ ਗੁਣਾ ਕਰੋ। ਦੋਵਾਂ ਟੀਮਾਂ ਦੇ ਕੰਮ ਦੀਆਂ ਦਰਾਂ ਦਾ ਅਨੁਪਾਤ ${wA} × ${eA} : ${wB} × ${eB} = ${wA*eA}:${wB*eB} ਹੈ। ਬਰਾਬਰ ਕੰਮ ਕਰਨ ਲਈ ਤੇਜ਼ ਟੀਮ ਨੂੰ ਘੱਟ ਸਮਾਂ ਲੱਗੇਗਾ, ਇਸ ਲਈ ਅਨੁਪਾਤ ਉਲਟ ਦਿਓ।`,
     ], [wB, eB], [wA, eA], ["the days ratio", "दिनों का अनुपात", "ਦਿਨਾਂ ਦਾ ਅਨੁਪਾਤ"]);
   }
   if (v.workerRatioA !== undefined && v.daysRatioA !== undefined) {

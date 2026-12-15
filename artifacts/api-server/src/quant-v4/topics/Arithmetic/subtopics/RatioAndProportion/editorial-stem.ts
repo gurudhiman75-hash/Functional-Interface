@@ -42,7 +42,7 @@ export function polishEnglishRapStem(stem: string, language: string) {
   let result = stem.trim();
 
   result = result.replace(
-    /\b1\s+(litres|liters|years|months|hours|days|votes|coins|workers|students|metres|meters|kilometres|kilometers)\b/gi,
+    /(?<!₹)\b1\s+(litres|liters|years|months|hours|days|votes|coins|workers|students|metres|meters|kilometres|kilometers)\b/gi,
     (_match, unit: string) => `1 ${SINGULAR_UNITS[unit.toLowerCase()] ?? unit}`,
   );
 
@@ -50,7 +50,7 @@ export function polishEnglishRapStem(stem: string, language: string) {
     const count = Number(countText);
     return `${countText} ${denomination} ${count === 1 ? "coin" : "coins"}`;
   });
-  result = result.replace(/\b1\s+(Rs\.\s*\d+)\s+coin\b/g, "one $1 coin");
+  result = result.replace(/(?<!₹)\b1\s+(Rs\.\s*\d+)\s+coin\b/g, "one $1 coin");
 
   result = result
     .replace(/^Class has\b/, "A class has")

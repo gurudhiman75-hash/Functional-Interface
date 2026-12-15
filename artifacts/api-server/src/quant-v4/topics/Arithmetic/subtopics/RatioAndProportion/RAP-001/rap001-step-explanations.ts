@@ -98,9 +98,9 @@ function ratioNormalization(c: Ctx): string[] | null {
   const left = n1 * (factor / d1), right = n2 * (factor / d2);
   return simplifyPair(c, left, right, [
     c.local(
-      `${factor} is divisible by both denominators. Multiply both fractions by ${factor} to get whole numbers.`,
-      `${factor} दोनों हरों से पूरा कटता है। पूर्ण संख्याएँ पाने के लिए दोनों भिन्नों को ${factor} से गुणा करें।`,
-      `${factor} ਦੋਵਾਂ ਹਰਾਂ ਨਾਲ ਪੂਰਾ ਵੰਡਿਆ ਜਾਂਦਾ ਹੈ। ਪੂਰਨ ਸੰਖਿਆਵਾਂ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਦੋਵਾਂ ਭਿੰਨਾਂ ਨੂੰ ${factor} ਨਾਲ ਗੁਣਾ ਕਰੋ।`,
+      `Multiplying both quantities by the same number keeps the ratio unchanged. Use ${factor} because both ${d1} and ${d2} divide it exactly.`,
+      `दोनों मात्राओं को एक ही संख्या से गुणा करने पर अनुपात नहीं बदलता। ${factor} से गुणा करें क्योंकि यह ${d1} और ${d2} दोनों से पूरी तरह विभाजित होता है।`,
+      `ਦੋਵੇਂ ਮਾਤਰਾਵਾਂ ਨੂੰ ਇੱਕੋ ਸੰਖਿਆ ਨਾਲ ਗੁਣਾ ਕਰਨ ਨਾਲ ਅਨੁਪਾਤ ਨਹੀਂ ਬਦਲਦਾ। ${factor} ਨਾਲ ਗੁਣਾ ਕਰੋ ਕਿਉਂਕਿ ਇਹ ${d1} ਅਤੇ ${d2} ਦੋਵਾਂ ਨਾਲ ਪੂਰਾ ਵੰਡਿਆ ਜਾਂਦਾ ਹੈ।`,
     ),
     M(`\\frac{${n1}}{${d1}}:\\frac{${n2}}{${d2}}`),
     M(`(\\frac{${n1}}{${d1}}\\times${factor}):(\\frac{${n2}}{${d2}}\\times${factor})=${left}:${right}`),

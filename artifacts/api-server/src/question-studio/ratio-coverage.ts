@@ -5,6 +5,8 @@ import { getRap002QuestionLanguageIds } from "../quant-v4/topics/Arithmetic/subt
 import { RAP_002_CP_IDS } from "../quant-v4/topics/Arithmetic/subtopics/RatioAndProportion/RAP-002/types";
 import { getRap003ActiveCanonicalProblemIds, getRap003QuestionLanguageIds } from "../quant-v4/topics/Arithmetic/subtopics/RatioAndProportion/RAP-003/library";
 
+// Keep the original 393 positions intact for saved review cursors.
+const additions = new Set(["RAP4-QL-019","RAP4-QL-020","RAP4-QL-021"]);
 const packages = [
   { packageId: "RAP-001", groups: RAP_001_CP_IDS.map(cp => [cp, getRap001QuestionLanguageIds(cp, "en")] as const) },
   { packageId: "RAP-002", groups: RAP_002_CP_IDS.map(cp => [cp, getRap002QuestionLanguageIds(cp)] as const) },
@@ -14,8 +16,13 @@ const packages = [
 
 // QL labels overlap across packages. Keep the owner through selection and replay.
 export const ratioDeck = packages.flatMap(({packageId,groups}) =>
-  [...groups].flatMap(([cpId,ids]) => [...ids].map((qlId,i) =>
-    ({packageId,cpId,qlId,coverageId: packageId + "/" + qlId,position:i/ids.length})))
+  [...groups].flatMap(([cpId,ids]) => {
+    const originalSize = [...ids].filter(id => !additions.has(id)).length;
+    return [...ids].map((qlId,i) => ({
+      packageId, cpId, qlId, coverageId: packageId + "/" + qlId,
+      position: additions.has(qlId) ? 1 : i / originalSize,
+    }));
+  })
 ).sort((a,b)=>a.position-b.position);
 
 export function ratioWindow(start:number,count:number) {

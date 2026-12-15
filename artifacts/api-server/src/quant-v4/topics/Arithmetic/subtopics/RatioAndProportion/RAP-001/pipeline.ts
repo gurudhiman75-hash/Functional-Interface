@@ -1,3 +1,4 @@
+import { contextStem } from "./context-stems";
 import { renderRap001Explanation } from "./explanation-renderer";
 import {
   buildRap001SemanticTrace,
@@ -118,7 +119,7 @@ export function runRap001Pipeline(
     parameters.language,
     parameters.entityReferences,
   );
-  const renderedStem = renderTemplate(
+  const renderedStem = contextStem(parameters) ?? renderTemplate(
     getEffectiveRap001QuestionEntry(
       cpId,
       parameters.questionLanguageId,

@@ -84,6 +84,10 @@ export function applicationStem(p: Rap002Parameters) {
   }
   if (id === 611 || id === 616) {
     const workers = `${v.workerRatioA}:${v.workerRatioB}`, rates = `${v.efficiencyRatioA}:${v.efficiencyRatioB}`;
+    if (id===611) return t(
+      `Teams A and B must each pack the same number of boxes. The numbers of workers in A and B are in the ratio ${workers}. One worker from each team packs boxes per day in the ratio ${rates}. What is the ratio of the days taken by A and B?`,
+      `टीम A और B को बराबर संख्या में डिब्बे पैक करने हैं। दोनों टीमों में मज़दूरों की संख्या का अनुपात ${workers} है। दोनों टीमों के एक-एक मज़दूर रोज़ ${rates} के अनुपात में डिब्बे पैक करते हैं। काम पूरा करने में दोनों टीमों को लगने वाले दिनों का अनुपात क्या है?`,
+      `ਟੀਮ A ਅਤੇ B ਨੇ ਬਰਾਬਰ ਗਿਣਤੀ ਵਿੱਚ ਡੱਬੇ ਪੈਕ ਕਰਨੇ ਹਨ। ਦੋਵਾਂ ਟੀਮਾਂ ਵਿੱਚ ਮਜ਼ਦੂਰਾਂ ਦੀ ਗਿਣਤੀ ਦਾ ਅਨੁਪਾਤ ${workers} ਹੈ। ਦੋਵਾਂ ਟੀਮਾਂ ਦੇ ਇੱਕ-ਇੱਕ ਮਜ਼ਦੂਰ ਰੋਜ਼ ${rates} ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਡੱਬੇ ਪੈਕ ਕਰਦੇ ਹਨ। ਕੰਮ ਪੂਰਾ ਕਰਨ ਲਈ ਦੋਵਾਂ ਟੀਮਾਂ ਨੂੰ ਲੱਗਣ ਵਾਲੇ ਦਿਨਾਂ ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ?`);
     return t(`Teams A and B have workers in the ratio ${workers}. Output per worker per hour is in the ratio ${rates}. What is the ratio of the times the teams need to produce the same quantity?`,
       `टीम A और B में मज़दूरों की संख्या का अनुपात ${workers} है। प्रति मज़दूर प्रति घंटे उत्पादन का अनुपात ${rates} है। बराबर उत्पादन के लिए दोनों टीमों को लगने वाले समय का अनुपात क्या है?`,
       `ਟੀਮ A ਅਤੇ B ਵਿੱਚ ਮਜ਼ਦੂਰਾਂ ਦੀ ਗਿਣਤੀ ਦਾ ਅਨੁਪਾਤ ${workers} ਹੈ। ਦੋਵਾਂ ਟੀਮਾਂ ਦੇ ਇੱਕ-ਇੱਕ ਮਜ਼ਦੂਰ ਵੱਲੋਂ ਇੱਕ ਘੰਟੇ ਵਿੱਚ ਕੀਤੇ ਕੰਮ ਦਾ ਅਨੁਪਾਤ ${rates} ਹੈ। ਬਰਾਬਰ ਕੰਮ ਕਰਨ ਲਈ ਦੋਵਾਂ ਟੀਮਾਂ ਨੂੰ ਲੱਗਣ ਵਾਲੇ ਸਮੇਂ ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ?`);

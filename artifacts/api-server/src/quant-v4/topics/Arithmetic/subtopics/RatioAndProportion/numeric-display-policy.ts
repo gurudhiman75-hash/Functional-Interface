@@ -20,7 +20,9 @@ export function numericDisplayPolicy(answer: string, answerType: string): Numeri
 
 export function renderStemWithNumericDisplayPolicy(stem: string, answer: string, answerType: string, language: string) {
   const policy = numericDisplayPolicy(answer, answerType);
-  if (policy !== "ROUND_TO_2_DP" || language !== "en") return stem;
+  if (policy !== "ROUND_TO_2_DP") return stem;
+  if (language === "hi") return stem.includes("दशमलव") ? stem : `${stem} उत्तर दशमलव के दो स्थानों तक दें।`;
+  if (language === "pa") return stem.includes("ਦਸ਼ਮਲਵ") ? stem : `${stem} ਉੱਤਰ ਦਸ਼ਮਲਵ ਤੋਂ ਬਾਅਦ ਦੋ ਅੰਕਾਂ ਤੱਕ ਦਿਓ।`;
   if (/correct to \d+ decimal places|nearest (?:rupee|integer|whole number)|round(?:ed)? to/i.test(stem)) return stem;
   return `${stem} Give your answer correct to two decimal places.`;
 }
