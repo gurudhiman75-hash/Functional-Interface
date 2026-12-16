@@ -3,11 +3,12 @@ import { Download, Loader2, Upload } from 'lucide-react';
 
 import { showToast } from '@/components/shared/toast';
 import { Button } from '@/components/ui/button';
+import { unpickedBankingHeadlines } from '@/features/current-affairs/banking-handoff';
 import { checkPictures } from '@/features/current-affairs/picture-check';
 import {
   buildPickRequest, buildWriteRequest, readHandoff, readPicks, BATCH_OPTIONS, DEFAULT_BATCH, type HandoffHeadline, type HandoffResult, type Picked, type WriteItem,
 } from '@/features/current-affairs/ai-handoff';
-import { getSourceText, type Story } from '@/features/current-affairs/quick-desk-api';
+import { getSourceText, type BankingSourceCheck, type Story } from '@/features/current-affairs/quick-desk-api';
 
 const save = (name: string, text: string) => {
   const link = document.createElement('a');
@@ -36,8 +37,8 @@ function Pick({ label, accept, disabled, onText, children }: { label: string; ac
 }
 
 /** Work with an outside AI (the Gemini app, say) in three steps: choose the news, write the stories, bring them back. */
-export function GeminiHandoff({ date, headlines, added, disabled, onAdd }: {
-  date: string; headlines: HandoffHeadline[]; added: ReadonlySet<string>; disabled: boolean; onAdd: (stories: Story[]) => void;
+export function GeminiHandoff({ date, headlines, bankingSources, added, disabled, onAdd }: {
+  date: string; headlines: HandoffHeadline[]; bankingSources?: BankingSourceCheck[]; added: ReadonlySet<string>; disabled: boolean; onAdd: (stories: Story[]) => void;
 }) {
   const [count, setCount] = useState(0);
   const [withTranslations, setWithTranslations] = useState(true);
@@ -47,6 +48,16 @@ export function GeminiHandoff({ date, headlines, added, disabled, onAdd }: {
   const [chosen, setChosen] = useState<Set<string>>(new Set());
   const [preparing, setPreparing] = useState('');
   const [result, setResult] = useState<HandoffResult | null>(null);
+
+  const bankingOmissions = unpickedBankingHeadlines(headlines, added, chosen);
+  const checkedCount = bankingSources?.filter((source) => source.status === 'success').length ?? 0;
+  const includeBankingHeadline = (headline: HandoffHeadline) => {
+    setPicks((current) => current?.some((pick) => pick.id === headline.id) ? current : [...(current ?? []), {
+      id: headline.id, title: headline.title, sourceName: headline.sourceName,
+      score: 0, reason: 'Added during banking coverage review', alsoSee: [],
+    }]);
+    setChosen((current) => new Set([...current, headline.id]));
+  };
 
   const fail = (title: string, error: unknown) => showToast.error(title, error instanceof Error ? error.message : 'Unknown error');
 
@@ -121,12 +132,33 @@ export function GeminiHandoff({ date, headlines, added, disabled, onAdd }: {
       <Pick label="Upload Gemini's picks" accept=".json,.txt,.md,application/json,text/plain" disabled={disabled} onText={readPickReply} />
     </div>
 
+    {bankingSources?.length || bankingOmissions.length ? <div className="space-y-2 rounded-md border border-amber-500/40 p-2 text-xs">
+      <p className="font-semibold">Banking coverage before export</p>
+      {bankingSources?.length ? <details>
+        <summary>{checkedCount} of {bankingSources.length} official-source searches completed for this date</summary>
+        <ul className="space-y-1 pt-1">
+          {bankingSources.map((source) => <li key={source.key}>
+            <a href={source.page} target="_blank" rel="noopener noreferrer" className="underline">{source.label}</a>
+            {' · '}{source.status === 'success' ? (source.count ? `${source.count} leads` : 'No dated leads returned')
+              : source.status === 'failed' ? 'Search failed' : 'No completed search recorded'}
+          </li>)}
+        </ul>
+      </details> : null}
+      {bankingOmissions.length ? <><p>{bankingOmissions.length} potentially important banking headlines are not selected. Verify the source before including them.</p>
+        <ul className="max-h-56 space-y-2 overflow-y-auto">
+          {bankingOmissions.map((headline) => <li key={headline.id} className="flex items-center justify-between gap-2">
+            <span><a href={headline.url} target="_blank" rel="noopener noreferrer" className="underline">{headline.title}</a><br />{headline.bankingReview}</span>
+            <Button size="sm" variant="outline" disabled={disabled || Boolean(preparing)} onClick={() => includeBankingHeadline(headline)}>Include</Button>
+          </li>)}
+        </ul></> : <p>No unselected banking leads were flagged in the loaded headlines. This does not prove the day is complete.</p>}
+    </div> : null}
+
     {picks ? <div className="space-y-2">
       <p className="text-xs font-semibold text-muted-foreground">Step 2. Check the picks, then get the writing file</p>
       <ul className="max-h-64 divide-y overflow-y-auto text-sm">
         {picks.map((pick) => <li key={pick.id} className="flex items-start gap-2 py-1.5">
           <input type="checkbox" className="mt-1" aria-label={`Include: ${pick.title}`} checked={chosen.has(pick.id)} onChange={(event) => setChosen((current) => { const copy = new Set(current); if (event.target.checked) copy.add(pick.id); else copy.delete(pick.id); return copy; })} />
-          <span className="mt-0.5 w-7 shrink-0 rounded bg-muted text-center text-xs font-semibold">{pick.score}</span>
+          <span className="mt-0.5 w-7 shrink-0 rounded bg-muted text-center text-xs font-semibold">{pick.score || '–'}</span>
           <span className="min-w-0 flex-1"><span className="block">{pick.title}</span><span className="block text-xs text-muted-foreground">{pick.reason} · {pick.sourceName}</span></span>
         </li>)}
       </ul>

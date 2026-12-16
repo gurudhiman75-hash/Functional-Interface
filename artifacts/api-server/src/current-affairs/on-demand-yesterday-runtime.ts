@@ -185,7 +185,7 @@ export async function generateYesterdayCurrentAffairsOnDemand(now = new Date(), 
   // Hydrate PIB evidence for that one day so historical replay has the same rescue
   // opportunity as a live run. This is not a previous-day news import.
   const oneDayRescueSourceDate = previousCalendarDate(targetDate);
-  const oneDayRescueOfficialBackfill = await ensurePibHistoricalCandidates(oneDayRescueSourceDate);
+  const oneDayRescueOfficialBackfill = await ensurePibHistoricalCandidates(oneDayRescueSourceDate, { includeRegionalBanking: false });
 
   // Rights-safe broad discovery now runs a mandatory exam-category matrix,
   // retries categories with zero target-date hits, and performs a bounded 72-hour

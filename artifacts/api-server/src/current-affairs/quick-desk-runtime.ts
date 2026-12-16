@@ -2,6 +2,7 @@ import { randomUUID } from "node:crypto";
 
 import { sqlClient } from "../lib/db";
 import { onDemandFeedRunKey, runScheduledFeedIngestion } from "./automation";
+import { BANKING_SOURCE_SWEEPS, bankingReviewReason, bankingSourceForUrl } from "./banking-coverage-policy";
 import { quickDeskAIAvailable } from "./quick-desk-assist";
 import {
   LANGUAGES, approvalProblems, contentHash, currentApprovals, describeChanges, normalizeStories,
@@ -92,7 +93,7 @@ async function loadReferences() {
 }
 
 export async function loadQuickDesk(date: string) {
-  const [headlines, day, published, references] = await Promise.all([
+  const [headlines, day, published, references, bankingChecks] = await Promise.all([
     sqlClient`
       SELECT candidate.id::text AS id, candidate.raw_title AS title,
         candidate.source_url AS url, source.name AS "sourceName",
@@ -101,32 +102,45 @@ export async function loadQuickDesk(date: string) {
         to_char(candidate.published_at AT TIME ZONE 'Asia/Kolkata', 'HH12:MI AM') AS "publishedTime"
       FROM content.current_affairs_ingestion_candidates candidate
       JOIN content.current_affairs_sources source ON source.id=candidate.source_id
-      WHERE source.ingestion_mode <> 'api'
+      WHERE (source.ingestion_mode <> 'api' OR (source.source_key = 'tavily_open_news'
+        AND candidate.payload->>'bankingOfficialDiscovery' = 'true'))
         AND candidate.status <> 'rejected'
         AND COALESCE(
           NULLIF(candidate.payload->>'historicalTargetDate',''),
           NULLIF(candidate.payload->>'discoveryTargetDate',''),
           (candidate.published_at AT TIME ZONE 'Asia/Kolkata')::date::text
         )=${date}
-      ORDER BY candidate.published_at DESC NULLS LAST, candidate.created_at DESC
+      ORDER BY (candidate.payload->>'bankingOfficialDiscovery' = 'true') DESC NULLS LAST,
+        candidate.published_at DESC NULLS LAST, candidate.created_at DESC
       LIMIT 1500
     `,
     readDay(sqlClient, date),
     publishedLanguages(sqlClient, date),
     loadReferences(),
+    sqlClient`
+      SELECT metadata->'lastBankingSourceResults' AS results FROM content.current_affairs_sources
+      WHERE source_key = 'tavily_open_news' AND metadata->>'lastBankingSourceCheckDate' = ${date}
+    `,
   ]);
   const cleaned = headlines.map((row) => ({
+    bankingReview: bankingReviewReason(String(row.title ?? ""), String(row.summary ?? ""), String(row.url ?? "")),
     id: String(row.id),
     title: String(row.title ?? "").replace(/\s+/g, " ").trim(),
     url: String(row.url ?? ""),
-    sourceName: String(row.sourceName),
+    sourceName: (row.sourceName === "Tavily Open-Web News Discovery" ? bankingSourceForUrl(String(row.url ?? ""))?.label : null) ?? String(row.sourceName),
     domain: String(row.domain ?? ""),
     sourceType: String(row.sourceType ?? ""),
     summary: String(row.summary ?? "").replace(/\s+/g, " ").trim().slice(0, 300),
   }));
   const { visible, hidden } = splitByRelevance(cleaned);
+  const results = bankingChecks[0]?.results;
+  const checkRows = Array.isArray(results) ? results as Array<{ key: string; status: string; count: number }> : [];
   return {
     date,
+    bankingSources: BANKING_SOURCE_SWEEPS.map(({ key, label, page }) => {
+      const check = checkRows.find((item) => item.key === key);
+      return { key, label, page, status: check?.status ?? "not_checked", count: check?.count ?? 0 };
+    }),
     headlines: groupDuplicateHeadlines(visible),
     hidden: hidden.slice(0, 300),
     hiddenCount: hidden.length,

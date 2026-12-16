@@ -2,6 +2,7 @@ import { createHash, randomUUID } from "node:crypto";
 
 import { sqlClient } from "../lib/db";
 import { classifyCurrentAffairsSignal } from "./ingestion";
+import { BANKING_SOURCE_SWEEPS, bankingReviewReason, bankingSourceForUrl } from "./banking-coverage-policy";
 import {
   COVERAGE_CATEGORY_SWEEPS,
   COVERAGE_CATCHUP_LOOKBACK_DAYS,
@@ -493,7 +494,7 @@ function mergeArticle(
     if (!existing.queryKeys.includes(queryKey)) existing.queryKeys.push(queryKey);
     if (coverageCategory && !existing.coverageCategories.includes(coverageCategory)) existing.coverageCategories.push(coverageCategory);
     if (!existing.searchPasses.includes(searchPass)) existing.searchPasses.push(searchPass);
-    if (providerRank(provider) > providerRank(existing.discoveryProvider)) {
+    if ((searchPass === "banking_official" && existing.syntheticTimestamp) || providerRank(provider) > providerRank(existing.discoveryProvider)) {
       existing.discoveryProvider = provider;
       existing.syntheticTimestamp = syntheticTimestamp;
       existing.title = article.title;
@@ -537,6 +538,7 @@ async function insertDiscoveredArticle(article: CombinedDiscoveryArticle, target
     queryKeys: article.queryKeys,
     coverageCategories: article.coverageCategories,
     coverageSearchPasses: article.searchPasses,
+    ...(article.searchPasses.includes("banking_official") ? { bankingOfficialDiscovery: true } : {}),
     coverageDiscoveryVersion: COVERAGE_DISCOVERY_VERSION,
     lateCatchup,
     catchupLookbackDays: lateCatchup ? COVERAGE_CATCHUP_LOOKBACK_DAYS : 0,
@@ -638,6 +640,24 @@ export async function runOpenNewsDiscovery(targetDate: string) {
     trustedQueryResults.push({ key: "trusted_news_search", status: "failed", count: 0,
       error: tavilyConfigured ? "No active trusted-news publisher domains are registered" : "TAVILY_API_KEY is not configured" });
   }
+
+  const bankingSourceResults = await mapWithConcurrency(BANKING_SOURCE_SWEEPS, async (source) => {
+    if (!tavilyConfigured) return { key: source.key, status: "unavailable", count: 0 };
+    try {
+      const articles = await fetchTavilyNewsQuery(
+        `${source.focus} ${targetDate}`, targetDate, targetEndDate, [source.domain], true,
+      );
+      const candidates = articles.filter((article) => bankingSourceForUrl(article.url)?.domain === source.domain
+        && bankingReviewReason(article.title, "", article.url));
+      for (const article of candidates) {
+        mergeArticle(byUrl, article, `banking_official_${source.key}`, "tavily_open_web_v1", false, "banking_rbi", "banking_official");
+      }
+      return { key: source.key, status: "success", count: candidates.length };
+    } catch {
+      // One unavailable source must not stop the other checks or the daily job.
+      return { key: source.key, status: "failed", count: 0 };
+    }
+  });
 
   if (tavilyConfigured) {
     const firstPass = await mapWithConcurrency(COVERAGE_CATEGORY_SWEEPS, async (descriptor) => {
@@ -833,6 +853,8 @@ export async function runOpenNewsDiscovery(targetDate: string) {
           lastCoverageDiagnostics: coverageDiagnostics,
           lastCoverageQueryResults: coverageQueryResults,
           lastCatchupQueryResults: catchupQueryResults,
+          lastBankingSourceCheckDate: targetDate,
+          lastBankingSourceResults: bankingSourceResults,
         })}::jsonb,
         updated_at=now()
     WHERE source_key=${TAVILY_PROVIDER_SOURCE_KEY}
@@ -850,6 +872,7 @@ export async function runOpenNewsDiscovery(targetDate: string) {
     coverageDiscovery: {
       queryResults: coverageQueryResults,
       catchupQueryResults,
+      bankingSourceResults,
       diagnostics: coverageDiagnostics,
     },
     gdeltFallbackUsed,
