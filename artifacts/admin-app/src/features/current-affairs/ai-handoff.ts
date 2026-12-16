@@ -4,7 +4,7 @@ import { englishOf, wrongScriptWords, withoutEnglishBrackets } from './local-tra
 import { TAGS } from './quick-desk-tags';
 import { glossaryLines } from './translation-glossary';
 
-export type HandoffHeadline = { id: string; title: string; url: string; sourceName: string; summary: string; bankingReview?: string | null; relatedUrls?: string[] };
+export type HandoffHeadline = { id: string; title: string; url: string; sourceName: string; summary: string; bankingReview?: string | null; priorityReview?: string | null; relatedUrls?: string[] };
 
 const HEAD_LABEL = /governor|chairman|chairperson|president|prime minister|chief|director|\bhead\b|minister|secretary|ceo|managing|commissioner|speaker|leader|general/i;
 const MAX_HEADLINES = 400;
@@ -18,15 +18,16 @@ const crore = 'Write Indian figures the Indian way in Hindi and Punjabi: crore a
 
 export function buildPickRequest(date: string, headlines: HandoffHeadline[], count: number, skipUrls: ReadonlySet<string> = new Set()) {
   const available = headlines.filter((item) => !skipUrls.has(item.url) && !item.relatedUrls?.some((url) => skipUrls.has(url)));
-  const open = [...available.filter((item) => item.bankingReview), ...available.filter((item) => !item.bankingReview)].slice(0, MAX_HEADLINES);
-  const lines = open.map((item) => JSON.stringify({ id: item.id, headline: item.title, source: item.sourceName, summary: item.summary, ...(item.bankingReview ? { bankingReview: item.bankingReview } : {}) }));
+  const priority = (item: HandoffHeadline) => item.priorityReview || item.bankingReview;
+  const open = [...available.filter(priority), ...available.filter((item) => !priority(item))].slice(0, MAX_HEADLINES);
+  const lines = open.map((item) => JSON.stringify({ id: item.id, headline: item.title, source: item.sourceName, summary: item.summary, ...(item.bankingReview ? { bankingReview: item.bankingReview } : {}), ...(item.priorityReview ? { priorityReview: item.priorityReview } : {}) }));
   return `TASK: Pick the most exam-relevant news for ${date} for Indian government exam preparation (SSC, Banking, Punjab state exams).
 
 Below are news headlines, one JSON object per line. ${count > 0 ? `Choose the ${count} that are most likely to be asked in exams.` : 'Choose every headline that deserves a place in an exam-prep daily brief. There is NO fixed number: a quiet day may have 20, a busy day 50 or more. Include anything likely to be asked; skip routine, repeated and weak items, and never pad the list.'} Do NOT write stories yet; only choose.
 
 PREFER (highest first): Parliament, Constitution, laws, bills and court rulings; Union Cabinet and government schemes; RBI rate decisions and economy figures (GDP, inflation, rates, budget numbers); international summits, treaties and visits; appointments; awards and rankings; reports and indices with figures; science, space and defence; national-level sports results and squads; Punjab state policy and Punjab-related news.
 AVOID: crime or accidents involving individuals, gossip, local civic news, party-political rows and quotes, routine notices (bank-specific directions, auction results, weekly statistics) unless they carry an examinable change.
-BALANCE: Use no more than 3 stories on routine RBI or regulator notices, and normally no more than 4 from one source. Prioritise exam-relevant development-bank loans, rural finance, schemes and regulator decisions flagged as bankingReview. The routine-notice cap does not apply to substantive banking developments. Cover different subjects; do not skip a major item merely because the same provider published other stories.
+BALANCE: Use no more than 3 stories on routine RBI or regulator notices, and normally no more than 4 from one source. Prioritise exam-relevant development-bank loans, rural finance, schemes and regulator decisions flagged as bankingReview. Review priorityReview items for state schemes, national decisions, official reports, appointments, honours, science and major sports. No category quotas. The routine-notice cap does not apply to substantive banking developments. Cover different subjects; do not skip a major item merely because the same provider published other stories.
 If several headlines are about the same event, choose the one with the most information and mention the others' ids in "alsoSee".
 
 REPLY FORMAT: one JSON object only, in a code block, and if you can also offer it as a downloadable file named picks-${date}.json:

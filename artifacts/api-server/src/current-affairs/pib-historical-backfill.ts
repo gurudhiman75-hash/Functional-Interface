@@ -2,13 +2,14 @@ import { randomUUID } from "node:crypto";
 
 import { sqlClient } from "../lib/db";
 import { sourceCandidateDedupeKey } from "./core";
-import { BANKING_SOURCE_SWEEPS, bankingReviewReason } from "./banking-coverage-policy";
+import { BANKING_SOURCE_SWEEPS } from "./banking-coverage-policy";
+import { editorialPriorityReason } from "./editorial-coverage-policy";
 import { discoveryKeywords } from "./ingestion";
 import { findListingDate } from "./official-listing";
 import { fetchBoundedOfficialText } from "./source-fetch";
 
 const PIB_MONTH_ARCHIVE_URL = "https://www.pib.gov.in/AllRelease.aspx?MenuId=30&lang=1&reg=3";
-const PIB_REGIONAL_BANKING_ARCHIVE_URL = BANKING_SOURCE_SWEEPS.find((source) => source.key === "pib_regional")!.page;
+const PIB_REGIONAL_COVERAGE_ARCHIVE_URL = BANKING_SOURCE_SWEEPS.find((source) => source.key === "pib_regional")!.page;
 const PIB_MODERN_ARCHIVE_URL = "https://www.pib.gov.in/AllReleasem.aspx?lang=1&reg=3";
 const MAX_ARCHIVE_BYTES = 10_000_000;
 const MAX_ARCHIVE_ENTRIES = 180;
@@ -182,21 +183,27 @@ export function parsePibPostedDateListing(
   return entries;
 }
 
-/** The broader PIB archive carries additional regional releases. Keep this backstop banking-only. */
-export function parsePibRegionalBankingListing(html: string, targetDate: string): PibHistoricalEntry[] {
-  return parsePibPostedDateListing(html, targetDate, MAX_ARCHIVE_ENTRIES, PIB_REGIONAL_BANKING_ARCHIVE_URL)
-    .filter((entry) => bankingReviewReason(entry.title, "", entry.link));
+/** The broader PIB archive carries additional regional releases. Keep this backstop restricted to high-priority editorial leads. */
+export function parsePibRegionalPriorityListing(html: string, targetDate: string): PibHistoricalEntry[] {
+  return parsePibPostedDateListing(html, targetDate, MAX_ARCHIVE_ENTRIES, PIB_REGIONAL_COVERAGE_ARCHIVE_URL)
+    .filter((entry) => editorialPriorityReason(entry.title, "", entry.link));
 }
 
-async function loadRegionalBankingEntries(targetDate: string) {
+async function loadRegionalPriorityEntries(targetDate: string) {
   try {
-    const html = await fetchBoundedOfficialText(PIB_REGIONAL_BANKING_ARCHIVE_URL, {
+    const html = await fetchBoundedOfficialText(PIB_REGIONAL_COVERAGE_ARCHIVE_URL, {
       accept: "text/html,application/xhtml+xml;q=0.9,text/plain;q=0.5",
       maxBytes: MAX_ARCHIVE_BYTES,
-      label: "PIB regional banking archive",
+      label: "PIB regional priority archive",
     });
-    // Match the exact date, not whichever day the archive currently defaults to.
-    return { status: "completed" as const, entries: parsePibRegionalBankingListing(html, targetDate), error: null };
+    // Distinguish a recognized edition with no priority leads from a page whose
+    // dates or HTML we could not verify (including a different default edition).
+    const dated = parsePibPostedDateListing(html, targetDate, MAX_ARCHIVE_ENTRIES, PIB_REGIONAL_COVERAGE_ARCHIVE_URL);
+    if (!dated.length && pibDisplayedDate(html) !== targetDate) {
+      throw new Error("The PIB regional archive did not expose verifiable entries for the requested edition");
+    }
+    return { status: "completed" as const,
+      entries: dated.filter((entry) => editorialPriorityReason(entry.title, "", entry.link)), error: null };
   } catch (error) {
     return { status: "failed" as const, entries: [] as PibHistoricalEntry[],
       error: error instanceof Error ? error.message.slice(0, 300) : "Unknown regional PIB archive failure" };
@@ -370,7 +377,7 @@ async function upsertPibHistoricalCandidate(source: Record<string, unknown>, ent
   return Boolean(rows[0]?.inserted);
 }
 
-export async function ensurePibHistoricalCandidates(targetDate: string, options: { includeRegionalBanking?: boolean } = {}) {
+export async function ensurePibHistoricalCandidates(targetDate: string, options: { includeRegionalPriority?: boolean } = {}) {
   const existingRows = await sqlClient`
     SELECT count(*)::int AS count
     FROM content.current_affairs_ingestion_candidates candidate
@@ -398,10 +405,10 @@ export async function ensurePibHistoricalCandidates(targetDate: string, options:
       loadArchiveEntries(targetDate).then((archive) => ({ archive, error: null })).catch((error: unknown) => ({
         archive: null, error: error instanceof Error ? error.message : "Unknown PIB national archive failure",
       })),
-      options.includeRegionalBanking !== false ? loadRegionalBankingEntries(targetDate) : null,
+      options.includeRegionalPriority !== false ? loadRegionalPriorityEntries(targetDate) : null,
     ]);
     const archive = primary.archive;
-    if (!archive && !regional?.entries.length) throw new Error(primary.error ?? "PIB archive could not be read");
+
     const nationalEntries = archive?.entries ?? [];
     const releaseKey = (entry: PibHistoricalEntry) => entry.externalId ?? entry.link;
     const nationalReleases = new Set(nationalEntries.map(releaseKey));
@@ -418,7 +425,7 @@ export async function ensurePibHistoricalCandidates(targetDate: string, options:
       const key = releaseKey(entry);
       if (nationalReleases.has(key)) continue;
       nationalReleases.add(key);
-      const inserted = await upsertPibHistoricalCandidate(source, entry, "regional_banking_listing_posted_date");
+      const inserted = await upsertPibHistoricalCandidate(source, entry, "regional_priority_listing_posted_date");
       if (inserted) { created += 1; regionalAdded += 1; }
       else updated += 1;
     }
@@ -434,7 +441,7 @@ export async function ensurePibHistoricalCandidates(targetDate: string, options:
       archiveUrl: archive?.archiveUrl ?? null,
       attempts: archive?.attempts ?? [],
       error: primary.error,
-      regionalBanking: regional ? {
+      regionalPriority: regional ? {
         status: regional.status, found: regional.entries.length, created: regionalAdded, error: regional.error,
       } : null,
     };
@@ -450,6 +457,7 @@ export async function ensurePibHistoricalCandidates(targetDate: string, options:
       strategy: null,
       archiveUrl: null,
       attempts: [] as string[],
+      regionalPriority: null,
       error: error instanceof Error ? error.message.slice(0, 1800) : "Unknown PIB historical backfill failure",
     };
   }

@@ -185,13 +185,16 @@ export async function generateYesterdayCurrentAffairsOnDemand(now = new Date(), 
   // Hydrate PIB evidence for that one day so historical replay has the same rescue
   // opportunity as a live run. This is not a previous-day news import.
   const oneDayRescueSourceDate = previousCalendarDate(targetDate);
-  const oneDayRescueOfficialBackfill = await ensurePibHistoricalCandidates(oneDayRescueSourceDate, { includeRegionalBanking: false });
+  const oneDayRescueOfficialBackfill = await ensurePibHistoricalCandidates(oneDayRescueSourceDate, { includeRegionalPriority: false });
 
   // Rights-safe broad discovery now runs a mandatory exam-category matrix,
   // retries categories with zero target-date hits, and performs a bounded 72-hour
   // missed-story catch-up. Search results remain metadata-only; catch-up candidates
   // retain their original publication date and still require editorial selection.
-  const openNewsDiscovery = await runOpenNewsDiscovery(targetDate);
+  const openNewsDiscovery = await runOpenNewsDiscovery(targetDate, [
+    { key: "pib_national_archive", status: historicalSourceBackfill.status === "completed" ? "success" : "failed", count: historicalSourceBackfill.archiveEntries },
+    { key: "pib_regional_archive", status: historicalSourceBackfill.regionalPriority?.status === "completed" ? "success" : "failed", count: historicalSourceBackfill.regionalPriority?.found ?? 0 },
+  ]);
 
   // Reclassify bounded official evidence before intelligence. CP-043 also makes a
   // narrow, reversible exclusion for residual PIB titles that are explicitly

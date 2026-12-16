@@ -2,7 +2,7 @@ import { strict as assert } from "node:assert";
 import { test } from "node:test";
 
 import { BANKING_SOURCE_SWEEPS, bankingReviewReason, bankingSourceForUrl } from "./banking-coverage-policy";
-import { parsePibRegionalBankingListing } from "./pib-historical-backfill";
+import { parsePibRegionalPriorityListing } from "./pib-historical-backfill";
 
 const nabard = "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348691&lang=2&reg=48";
 const adb = "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348278&lang=1&reg=3";
@@ -33,13 +33,13 @@ test("material regulator decisions and banking schemes qualify; routine and fore
   assert.equal(bankingReviewReason("Government announces annual cultural awards", "", adb), null);
 });
 
-test("the regional archive backstop admits only material banking leads on the exact edition date", () => {
+test("the regional archive backstop admits only material priority leads on the exact edition date", () => {
   const archive = [
     '<a href="/PressReleasePage.aspx?PRID=2348691&amp;lang=1&amp;reg=1">NABARD and AIIB Inks USD 200 Million Loan Agreement to Power India&#39;s Green Transition</a> Posted on: 12 Dec 2026',
     '<a href="/PressReleasePage.aspx?PRID=2348278&amp;lang=1&amp;reg=3">Government of India and ADB sign three loan agreements worth over $366 million for development projects in Karnataka, Nagaland and Sikkim</a> Posted on: 11 Dec 2026',
     '<a href="/PressReleasePage.aspx?PRID=2348692">Ministry launches annual cultural awards</a> Posted on: 12 Dec 2026',
   ].join("\n");
-  assert.deepEqual(parsePibRegionalBankingListing(archive, "2026-12-12").map((item) => item.externalId), ["2348691"]);
-  assert.deepEqual(parsePibRegionalBankingListing(archive, "2026-12-11").map((item) => item.externalId), ["2348278"]);
-  assert.deepEqual(parsePibRegionalBankingListing(archive, "2026-12-10"), []);
+  assert.deepEqual(parsePibRegionalPriorityListing(archive, "2026-12-12").map((item) => item.externalId), ["2348691"]);
+  assert.deepEqual(parsePibRegionalPriorityListing(archive, "2026-12-11").map((item) => item.externalId), ["2348278"]);
+  assert.deepEqual(parsePibRegionalPriorityListing(archive, "2026-12-10"), []);
 });

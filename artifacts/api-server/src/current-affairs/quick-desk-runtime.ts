@@ -3,6 +3,7 @@ import { randomUUID } from "node:crypto";
 import { sqlClient } from "../lib/db";
 import { onDemandFeedRunKey, runScheduledFeedIngestion } from "./automation";
 import { BANKING_SOURCE_SWEEPS, bankingReviewReason, bankingSourceForUrl } from "./banking-coverage-policy";
+import { PRIORITY_SOURCE_SWEEPS, editorialPriorityReason, sourceHost } from "./editorial-coverage-policy";
 import { quickDeskAIAvailable } from "./quick-desk-assist";
 import {
   LANGUAGES, approvalProblems, contentHash, currentApprovals, describeChanges, normalizeStories,
@@ -103,14 +104,14 @@ export async function loadQuickDesk(date: string) {
       FROM content.current_affairs_ingestion_candidates candidate
       JOIN content.current_affairs_sources source ON source.id=candidate.source_id
       WHERE (source.ingestion_mode <> 'api' OR (source.source_key = 'tavily_open_news'
-        AND candidate.payload->>'bankingOfficialDiscovery' = 'true'))
+        AND (candidate.payload->>'bankingOfficialDiscovery' = 'true' OR candidate.payload->>'priorityOfficialDiscovery' = 'true')))
         AND candidate.status <> 'rejected'
         AND COALESCE(
           NULLIF(candidate.payload->>'historicalTargetDate',''),
           NULLIF(candidate.payload->>'discoveryTargetDate',''),
           (candidate.published_at AT TIME ZONE 'Asia/Kolkata')::date::text
         )=${date}
-      ORDER BY (candidate.payload->>'bankingOfficialDiscovery' = 'true') DESC NULLS LAST,
+      ORDER BY (candidate.payload->>'bankingOfficialDiscovery' = 'true' OR candidate.payload->>'priorityOfficialDiscovery' = 'true') DESC NULLS LAST,
         candidate.published_at DESC NULLS LAST, candidate.created_at DESC
       LIMIT 1500
     `,
@@ -118,26 +119,36 @@ export async function loadQuickDesk(date: string) {
     publishedLanguages(sqlClient, date),
     loadReferences(),
     sqlClient`
-      SELECT metadata->'lastBankingSourceResults' AS results FROM content.current_affairs_sources
-      WHERE source_key = 'tavily_open_news' AND metadata->>'lastBankingSourceCheckDate' = ${date}
+      SELECT COALESCE(metadata->'editorialCoverageChecks'->(${date}::text),
+        CASE WHEN metadata->>'lastBankingSourceCheckDate' = ${date} THEN metadata->'lastBankingSourceResults' END
+      ) AS results FROM content.current_affairs_sources WHERE source_key = 'tavily_open_news'
     `,
   ]);
   const cleaned = headlines.map((row) => ({
     bankingReview: bankingReviewReason(String(row.title ?? ""), String(row.summary ?? ""), String(row.url ?? "")),
+    priorityReview: editorialPriorityReason(String(row.title ?? ""), String(row.summary ?? ""), String(row.url ?? ""))?.label ?? null,
     id: String(row.id),
     title: String(row.title ?? "").replace(/\s+/g, " ").trim(),
     url: String(row.url ?? ""),
-    sourceName: (row.sourceName === "Tavily Open-Web News Discovery" ? bankingSourceForUrl(String(row.url ?? ""))?.label : null) ?? String(row.sourceName),
+    sourceName: row.sourceName === "Tavily Open-Web News Discovery"
+      ? bankingSourceForUrl(String(row.url ?? ""))?.label ?? (sourceHost(String(row.url ?? "")) === "newsonair.gov.in" ? "Akashvani (government broadcaster)" : sourceHost(String(row.url ?? "")) || String(row.sourceName))
+      : String(row.sourceName),
     domain: String(row.domain ?? ""),
     sourceType: String(row.sourceType ?? ""),
     summary: String(row.summary ?? "").replace(/\s+/g, " ").trim().slice(0, 300),
   }));
-  const { visible, hidden } = splitByRelevance(cleaned);
+  const { visible: regularVisible, hidden } = splitByRelevance(cleaned.filter((item) => !item.priorityReview));
+  const visibleIds = new Set(regularVisible.map((item) => item.id));
+  const visible = cleaned.filter((item) => item.priorityReview || visibleIds.has(item.id));
   const results = bankingChecks[0]?.results;
   const checkRows = Array.isArray(results) ? results as Array<{ key: string; status: string; count: number }> : [];
   return {
     date,
-    bankingSources: BANKING_SOURCE_SWEEPS.map(({ key, label, page }) => {
+    coverageSources: [
+      { key: "pib_national_archive", label: "PIB national dated archive", page: "https://www.pib.gov.in/AllRelease.aspx?lang=1&reg=3" },
+      { key: "pib_regional_archive", label: "PIB regional dated archive", page: "https://www.pib.gov.in/AllRelease.aspx?lang=1&reg=1" },
+      ...BANKING_SOURCE_SWEEPS, ...PRIORITY_SOURCE_SWEEPS,
+    ].map(({ key, label, page }) => {
       const check = checkRows.find((item) => item.key === key);
       return { key, label, page, status: check?.status ?? "not_checked", count: check?.count ?? 0 };
     }),
