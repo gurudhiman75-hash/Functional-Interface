@@ -43,7 +43,7 @@ function info(word: string): WordInfo {
 const WORDS: Record<PncGapDifficulty, string[]> = {
   Easy: ["STUDIO", "PLAYER", "GARDEN", "LEADER"],
   Medium: ["MACHINE", "PRODUCT", "CHAPTER", "CAPITAL"],
-  Hard: ["DAUGHTER", "TRIANGLE", "CAPITAL"],
+  Hard: ["DAUGHTER", "TRIANGLE", "AEROBICS", "TELEGRAM"],
 };
 
 export interface PncGapMode {
@@ -110,9 +110,9 @@ function build(mode: PncCp013Mode, diff: PncGapDifficulty, r: () => number): Bui
       const wrongs = not ? [together, total, total - together + v] : [fact(c + 1), fact(c) * fact(v) / w.rep, total];
       return {
         stem: not
-          ? [`In how many ways can the letters of the word ${w.word} be arranged so that all the vowels do not come together?`,
-              `${w.word} शब्द के अक्षरों को कितने तरीकों से सजाया जा सकता है कि सभी स्वर एक साथ न आएँ?`,
-              `${w.word} ਸ਼ਬਦ ਦੇ ਅੱਖਰਾਂ ਨੂੰ ਕਿੰਨੇ ਤਰੀਕਿਆਂ ਨਾਲ ਸਜਾਇਆ ਜਾ ਸਕਦਾ ਹੈ ਕਿ ਸਾਰੇ ਸਵਰ ਇਕੱਠੇ ਨਾ ਆਉਣ?`]
+          ? [`In how many ways can the letters of the word ${w.word} be arranged so that the vowels do not all occur in a single block?`,
+              `${w.word} शब्द के अक्षरों को कितने तरीकों से सजाया जा सकता है कि सभी स्वर एक ही समूह में लगातार न हों?`,
+              `${w.word} ਸ਼ਬਦ ਦੇ ਅੱਖਰਾਂ ਨੂੰ ਕਿੰਨੇ ਤਰੀਕਿਆਂ ਨਾਲ ਸਜਾਇਆ ਜਾ ਸਕਦਾ ਹੈ ਕਿ ਸਾਰੇ ਸਵਰ ਇੱਕੋ ਲੜੀ ਵਿੱਚ ਇਕੱਠੇ ਨਾ ਹੋਣ?`]
           : [`In how many ways can the letters of the word ${w.word} be arranged so that all the vowels come together?`,
               `${w.word} शब्द के अक्षरों को कितने तरीकों से सजाया जा सकता है कि सभी स्वर एक साथ रहें?`,
               `${w.word} ਸ਼ਬਦ ਦੇ ਅੱਖਰਾਂ ਨੂੰ ਕਿੰਨੇ ਤਰੀਕਿਆਂ ਨਾਲ ਸਜਾਇਆ ਜਾ ਸਕਦਾ ਹੈ ਕਿ ਸਾਰੇ ਸਵਰ ਇਕੱਠੇ ਰਹਿਣ?`],
@@ -126,7 +126,7 @@ function build(mode: PncCp013Mode, diff: PncGapDifficulty, r: () => number): Bui
       };
     }
     case "countVowelsOnlyInOddPlaces": {
-      const pool = WORDS[diff].filter((x) => info(x).distinct);
+      const pool = [...WORDS[diff].filter(x => info(x).distinct), { Easy: "RADIO", Medium: "AUDITOR", Hard: "BLACKTOP" }[diff]];
       const w = info(pool[between(r, 0, pool.length - 1)]);
       const L = w.word.length, v = w.vowels.length, c = w.consonants.length;
       const odd = Math.ceil(L / 2);
@@ -148,12 +148,12 @@ function build(mode: PncCp013Mode, diff: PncGapDifficulty, r: () => number): Bui
       };
     }
     case "countBeginAndEndWithVowel": {
-      const pool = WORDS[diff].filter((x) => info(x).distinct);
+      const pool = [...WORDS[diff].filter(x => info(x).distinct), { Easy: "RADIO", Medium: "AUDITOR", Hard: "BLACKTOP" }[diff]];
       const w = info(pool[between(r, 0, pool.length - 1)]);
       const L = w.word.length, v = w.vowels.length;
       const value = P(v, 2) * fact(L - 2);
       return {
-        stem: [`In how many ways can the letters of the word ${w.word} be arranged so that every arrangement begins and ends with a vowel?`,
+        stem: [`How many arrangements of all the letters of ${w.word} begin and end with a vowel?`,
           `${w.word} शब्द के अक्षरों को कितने तरीकों से सजाया जा सकता है कि हर क्रम स्वर से शुरू हो और स्वर पर ही समाप्त हो?`,
           `${w.word} ਸ਼ਬਦ ਦੇ ਅੱਖਰਾਂ ਨੂੰ ਕਿੰਨੇ ਤਰੀਕਿਆਂ ਨਾਲ ਸਜਾਇਆ ਜਾ ਸਕਦਾ ਹੈ ਕਿ ਹਰ ਕ੍ਰਮ ਸਵਰ ਨਾਲ ਸ਼ੁਰੂ ਹੋਵੇ ਅਤੇ ਸਵਰ ਉੱਤੇ ਹੀ ਖ਼ਤਮ ਹੋਵੇ?`],
         steps: [
@@ -168,8 +168,10 @@ function build(mode: PncCp013Mode, diff: PncGapDifficulty, r: () => number): Bui
     }
     case "sumOfAllNumbersFromDigits": {
       const k = diff === "Hard" ? 4 : 3;
-      const pool = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+      // Three-digit questions share a length, so separate them by maximum digit.
+      const pool = diff === "Easy" ? [1, 2, 3, 4, 5, 6] : [1, 2, 3, 4, 5, 6, 7, 8, 9];
       const digits: number[] = [];
+      if (diff === "Medium") digits.push(pool.splice(between(r, 6, 8), 1)[0]);
       while (digits.length < k) { const d = pool.splice(between(r, 0, pool.length - 1), 1)[0]; digits.push(d); }
       digits.sort((a, b) => a - b);
       const S = digits.reduce((a, b) => a + b, 0);
@@ -195,7 +197,7 @@ function build(mode: PncCp013Mode, diff: PncGapDifficulty, r: () => number): Bui
       };
     }
     case "countRectanglesInGrid": {
-      const [lo, hi] = diff === "Easy" ? [3, 5] : diff === "Medium" ? [5, 8] : [6, 9];
+      const [lo, hi] = diff === "Easy" ? [3, 5] : diff === "Medium" ? [6, 8] : [9, 12];
       const m = between(r, lo, hi);
       let n = between(r, lo, hi);
       if (diff === "Hard" && n === m) n = n === hi ? n - 1 : n + 1;
@@ -216,7 +218,7 @@ function build(mode: PncCp013Mode, diff: PncGapDifficulty, r: () => number): Bui
       };
     }
     case "countParallelogramsFromParallelLines": {
-      const [lo, hi] = diff === "Easy" ? [3, 5] : diff === "Medium" ? [5, 8] : [6, 10];
+      const [lo, hi] = diff === "Easy" ? [3, 5] : diff === "Medium" ? [6, 8] : [9, 12];
       const m = between(r, lo, hi);
       let n = between(r, lo, hi);
       if (n === m) n = n === hi ? n - 1 : n + 1;
@@ -248,7 +250,7 @@ function build(mode: PncCp013Mode, diff: PncGapDifficulty, r: () => number): Bui
       };
     }
     case "countTrianglesWithCollinearPoints": {
-      const [nlo, nhi, klo, khi] = diff === "Easy" ? [7, 9, 3, 4] : diff === "Medium" ? [9, 12, 4, 6] : [12, 16, 5, 8];
+      const [nlo, nhi, klo, khi] = diff === "Easy" ? [7, 9, 3, 4] : diff === "Medium" ? [10, 12, 4, 6] : [13, 16, 5, 8];
       const n = between(r, nlo, nhi), k = between(r, klo, khi);
       const value = C(n, 3) - C(k, 3);
       return {
@@ -265,7 +267,7 @@ function build(mode: PncCp013Mode, diff: PncGapDifficulty, r: () => number): Bui
       };
     }
     case "countDivisibleByThreeNumbers": {
-      const [N, L] = diff === "Easy" ? [5, 3] : diff === "Medium" ? [6, 3] : [7, 4];
+      const [N, L] = diff === "Easy" ? [between(r, 3, 5), 3] : diff === "Medium" ? [between(r, 6, 8), 3] : [between(r, 5, 7), 4];
       const sets: number[][] = [];
       const go = (start: number, cur: number[]) => {
         if (cur.length === L) { if (cur.reduce((a, b) => a + b, 0) % 3 === 0) sets.push([...cur]); return; }
@@ -276,8 +278,8 @@ function build(mode: PncCp013Mode, diff: PncGapDifficulty, r: () => number): Bui
       const listing = sets.map((s) => `\\{${s.join(",")}\\}`).join(",\\; ");
       return {
         stem: [`How many ${L}-digit numbers divisible by 3 can be formed using the digits 1 to ${N} without repetition?`,
-          `अंकों 1 से ${N} तक का प्रयोग करके, बिना दोहराव के, 3 से विभाज्य कितनी ${L}-अंकीय संख्याएँ बन सकती हैं?`,
-          `ਅੰਕਾਂ 1 ਤੋਂ ${N} ਤੱਕ ਵਰਤ ਕੇ, ਬਿਨਾਂ ਦੁਹਰਾਓ ਦੇ, 3 ਨਾਲ ਭਾਗਯੋਗ ਕਿੰਨੀਆਂ ${L}-ਅੰਕੀ ਸੰਖਿਆਵਾਂ ਬਣ ਸਕਦੀਆਂ ਹਨ?`],
+          `1 से ${N} तक के अंकों को दोहराए बिना कितनी ${L} अंकों की संख्याएँ बनाई जा सकती हैं जो 3 से विभाज्य हों?`,
+          `1 ਤੋਂ ${N} ਤੱਕ ਦੇ ਅੰਕਾਂ ਨੂੰ ਦੁਹਰਾਏ ਬਿਨਾਂ ਕਿੰਨੀਆਂ ${L}-ਅੰਕੀ ਸੰਖਿਆਵਾਂ ਬਣ ਸਕਦੀਆਂ ਹਨ ਜੋ 3 ਨਾਲ ਪੂਰੀਆਂ ਵੰਡੀਆਂ ਜਾਂਦੀਆਂ ਹਨ?`],
         steps: [
           [`A number is divisible by 3 when the sum of its digits is divisible by 3, and the order of the digits does not change that sum. So first find the sets of ${L} digits whose sum is a multiple of 3.`,
             `कोई संख्या 3 से विभाज्य तब होती है जब उसके अंकों का योग 3 से विभाज्य हो, और अंकों का क्रम इस योग को नहीं बदलता। इसलिए पहले ${L} अंकों के वे समूह खोजें जिनका योग 3 का गुणज हो।`,
@@ -310,8 +312,8 @@ function build(mode: PncCp013Mode, diff: PncGapDifficulty, r: () => number): Bui
           `${n} अलग वस्तुओं में से एक या अधिक वस्तुएँ कितने तरीकों से चुनी जा सकती हैं यदि दो निश्चित वस्तुएँ कभी एक साथ न चुनी जाएँ?`,
           `${n} ਵੱਖਰੀਆਂ ਵਸਤੂਆਂ ਵਿੱਚੋਂ ਇੱਕ ਜਾਂ ਵੱਧ ਵਸਤੂਆਂ ਕਿੰਨੇ ਤਰੀਕਿਆਂ ਨਾਲ ਚੁਣੀਆਂ ਜਾ ਸਕਦੀਆਂ ਹਨ ਜੇ ਦੋ ਖ਼ਾਸ ਵਸਤੂਆਂ ਕਦੇ ਇਕੱਠੀਆਂ ਨਾ ਚੁਣੀਆਂ ਜਾਣ?`],
         steps: [
-          [`All selections (empty one included): ${M(`2^{${n}} = ${2 ** n}`)}.`, `सभी चयन (खाली चयन सहित): ${M(`2^{${n}} = ${2 ** n}`)}।`, `ਸਾਰੇ ਚੋਣ (ਖਾਲੀ ਚੋਣ ਸਮੇਤ): ${M(`2^{${n}} = ${2 ** n}`)}।`],
-          [`Selections containing both particular items: the other ${n - 2} items are free, ${M(`2^{${n - 2}} = ${2 ** (n - 2)}`)}.`, `दोनों निश्चित वस्तुओं वाले चयन: शेष ${n - 2} वस्तुएँ स्वतंत्र हैं, ${M(`2^{${n - 2}} = ${2 ** (n - 2)}`)}।`, `ਦੋਵੇਂ ਖ਼ਾਸ ਵਸਤੂਆਂ ਵਾਲੇ ਚੋਣ: ਬਾਕੀ ${n - 2} ਵਸਤੂਆਂ ਆਜ਼ਾਦ ਹਨ, ${M(`2^{${n - 2}} = ${2 ** (n - 2)}`)}।`],
+          [`All selections (empty one included): ${M(`2^{${n}} = ${2 ** n}`)}.`, `सभी चयन (खाली चयन सहित): ${M(`2^{${n}} = ${2 ** n}`)}।`, `ਖਾਲੀ ਚੋਣ ਸਮੇਤ ਕੁੱਲ ਚੋਣਾਂ: ${M(`2^{${n}} = ${2 ** n}`)}।`],
+          [`Selections containing both particular items: the other ${n - 2} items are free, ${M(`2^{${n - 2}} = ${2 ** (n - 2)}`)}.`, `दोनों निश्चित वस्तुओं वाले चयन: शेष ${n - 2} वस्तुएँ स्वतंत्र हैं, ${M(`2^{${n - 2}} = ${2 ** (n - 2)}`)}।`, `ਦੋਵੇਂ ਖ਼ਾਸ ਵਸਤੂਆਂ ਵਾਲੀਆਂ ਚੋਣਾਂ: ਬਾਕੀ ${n - 2} ਵਸਤੂਆਂ ਆਜ਼ਾਦ ਹਨ, ${M(`2^{${n - 2}} = ${2 ** (n - 2)}`)}।`],
           [`Remove those and the empty selection: ${M(`${2 ** n} - ${2 ** (n - 2)} - 1 = ${value}`)}.`, `इन्हें और खाली चयन को हटाएँ: ${M(`${2 ** n} - ${2 ** (n - 2)} - 1 = ${value}`)}।`, `ਇਨ੍ਹਾਂ ਨੂੰ ਅਤੇ ਖਾਲੀ ਚੋਣ ਨੂੰ ਹਟਾਓ: ${M(`${2 ** n} - ${2 ** (n - 2)} - 1 = ${value}`)}।`],
         ],
         answer: value, wrong: [2 ** n - 2 ** (n - 2), 2 ** n - 1, 2 ** n - 2 ** (n - 2) - 2], params: { n },

@@ -1,7 +1,9 @@
+import {pncPracticePackage} from "../pnc-practice";
 import { statisticsPaper } from "../../quant-v4/topics/Statistics/exam-paper";
 import { numberSystemEnginePackages, generateNumberSystemEngineBatch } from "../quant-number-system";
 import { interestAlgebraEnginePackages, generateInterestAlgebraEngineBatch } from "../quant-interest-algebra";
-import {pncSourceReviewPackage, generatePncSourceReviewBatch} from "../quant-pnc-source-review";
+import {generateAlignedSourceBatch as generatePncSourceReviewBatch} from "../pnc-source-presentation";
+import {pncSourceReviewPackage} from "../quant-pnc-source-review";
 import {pncReviewPackages, generatePncReviewBatch} from "../quant-pnc-review";
 import { permutationExamGapPackages, generatePermutationEngineBatch } from "../permutation-learner-polish";
 import { sriEnginePackages, generateSriEngineBatch } from "../quant-surds-indices";
@@ -806,6 +808,7 @@ export const quantV4QuestionStudioAdapter: QuestionStudioEngineAdapter = {
       ...pncReviewPackages(),
       pncSourceReviewPackage(),
       ...permutationExamGapPackages(),
+      pncPracticePackage(),
       toSharedPackage(num001EnginePackageCard()),
     ]) {
       const index = packages.findIndex((pkg) => pkg.packageId === specializedPackage.packageId);

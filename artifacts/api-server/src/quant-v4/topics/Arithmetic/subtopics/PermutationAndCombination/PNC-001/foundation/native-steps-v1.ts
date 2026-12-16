@@ -176,7 +176,7 @@ function build(q: Pnc001QuestionPackage): { parts: Parts; value: number } | null
       if ((n * (n - 1) !== t) || n !== q.parameters.values.solutionN) return null;
       const expr = `\\frac{n!}{(n-2)!} = n(n-1) = ${t} = ${n}${TIMES}${n - 1} \\Rightarrow n = ${n}`;
       return { value: n, parts: [
-        ["Cancel (n − 2)! from n! first. What is left is n(n − 1), a product of two consecutive numbers.",
+        ["Expand n! and cancel (n − 2)! first. What is left is n(n − 1), a product of two consecutive numbers.",
           "पहले n! में से (n − 2)! को काट दें। शेष n(n − 1) बचता है, जो दो क्रमागत संख्याओं का गुणनफल है।",
           "ਪਹਿਲਾਂ n! ਵਿੱਚੋਂ (n − 2)! ਕੱਟ ਦਿਓ। ਬਾਕੀ n(n − 1) ਬਚਦਾ ਹੈ, ਜੋ ਦੋ ਲਗਾਤਾਰ ਸੰਖਿਆਵਾਂ ਦਾ ਗੁਣਨਫਲ ਹੈ।"],
         [`Split ${t} into two consecutive numbers: ${M(expr)}.`, `${t} को दो क्रमागत संख्याओं में बाँटें: ${M(expr)}।`, `${t} ਨੂੰ ਦੋ ਲਗਾਤਾਰ ਸੰਖਿਆਵਾਂ ਵਿੱਚ ਵੰਡੋ: ${M(expr)}।`],
@@ -497,9 +497,9 @@ function build(q: Pnc001QuestionPackage): { parts: Parts; value: number } | null
       if (value !== e.mixedEquivalentPermutationCount) return null;
       const expr = `${bin(n, s)}${TIMES}${s}! = ${binValue(n, s)}${TIMES}${fact(s)} = ${value} = ${perm(n, s)}`;
       return { value, parts: [
-        ["Choose the group first, then arrange all of its members in order. Choosing and then arranging is the same as picking directly in order, so the answer is also nPr.",
-          `पहले समूह चुनें, फिर उसके सभी सदस्यों को क्रम में रखें। चुनकर सजाना सीधे क्रम से चुनने के बराबर है, इसलिए उत्तर ${M("{}^{n}P_{r}")} भी होता है।`,
-          `ਪਹਿਲਾਂ ਸਮੂਹ ਚੁਣੋ, ਫਿਰ ਉਸ ਦੇ ਸਾਰੇ ਮੈਂਬਰਾਂ ਨੂੰ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ। ਚੁਣ ਕੇ ਸਜਾਉਣਾ ਸਿੱਧਾ ਕ੍ਰਮ ਨਾਲ ਚੁਣਨ ਦੇ ਬਰਾਬਰ ਹੈ, ਇਸ ਲਈ ਉੱਤਰ ${M("{}^{n}P_{r}")} ਵੀ ਹੁੰਦਾ ਹੈ।`],
+        ["Choose the group first. Each group can then be put in any order.",
+          `पहले समूह चुनें। फिर चुने हुए सदस्यों को किसी भी क्रम में रख सकते हैं।`,
+          `ਪਹਿਲਾਂ ਸਮੂਹ ਚੁਣੋ। ਫਿਰ ਚੁਣੇ ਹੋਏ ਮੈਂਬਰ ਕਿਸੇ ਵੀ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖ ਸਕਦੇ ਹੋ।`],
         [M(expr), M(expr), M(expr)],
         ans(value),
       ] };
