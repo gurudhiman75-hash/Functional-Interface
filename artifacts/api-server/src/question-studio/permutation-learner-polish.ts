@@ -1,3 +1,9 @@
+import {generatePncPractice} from "./pnc-practice";
+import { reviewStem } from "../quant-v4/topics/Arithmetic/subtopics/PermutationAndCombination/PNC-001/foundation/pnc-stem-review";
+import {variedReview} from "./pnc-varied-review";
+import {advancedReview} from "./advanced-review";
+import {wordReview} from "./word-review";
+import {reviewCardPositions} from "../quant-v4/topics/Arithmetic/subtopics/PermutationAndCombination/PNC-002/foundation/card-positions-review";
 // Learner-facing polish for the Permutation & Combination chapter plus the on-request exam-gap checkpoint PNC-CP-013.
 // The hash-frozen review modules (quant-pnc-review.ts, PNC-001 localization-review.ts, ...) are NOT edited: this layer
 // wraps their output, so the frozen content hashes and the REVIEW_ONLY lifecycle stay exactly as audited.
@@ -6,6 +12,7 @@ import {QUESTION_STUDIO_STANDARD_REVIEW_ONLY_LIFECYCLE_V1 as standardLifecycle} 
 import type {QuestionStudioGenerationRequest, QuestionStudioGenerationResult, QuestionStudioPackageDefinition, QuestionStudioGeneratedQuestion} from "./engine-types";
 import {runPnc001Pipeline} from "../quant-v4/topics/Arithmetic/subtopics/PermutationAndCombination/PNC-001/foundation/pipeline";
 import {buildPnc001NativeReview} from "../quant-v4/topics/Arithmetic/subtopics/PermutationAndCombination/PNC-001/foundation/localization-review";
+import {countingReview, alignCountingStem} from "../quant-v4/topics/Arithmetic/subtopics/PermutationAndCombination/PNC-001/foundation/counting-review";
 import {buildPnc001NativeSteps} from "../quant-v4/topics/Arithmetic/subtopics/PermutationAndCombination/PNC-001/foundation/native-steps-v1";
 import {pncStemToLatex, pncPolishStem} from "../quant-v4/topics/Arithmetic/subtopics/PermutationAndCombination/PNC-001/foundation/stem-latex-v1";
 import {polishPnc002Explanation} from "../quant-v4/topics/Arithmetic/subtopics/PermutationAndCombination/PNC-002/foundation/explanation-polish-v1";
@@ -59,30 +66,51 @@ function examGapBatch(request: QuestionStudioGenerationRequest): QuestionStudioG
 
 export function generatePermutationEngineBatch(request: QuestionStudioGenerationRequest): QuestionStudioGenerationResult | null {
   const packageId = String(request.packageId ?? request.patternId ?? "").toUpperCase();
+  if (packageId === "PNC-004") return generatePncPractice(request);
   if (packageId === PNC_CP013_PACKAGE_ID) return examGapBatch(request);
   if (!["PNC-001", "PNC-002"].includes(packageId)) return null;
   const base = generatePncReviewBatch(request);
   if (!base) return null;
   const seed = String(request.seed ?? "PNC-REVIEW");
+  const occurrences = new Map<string, number>();
   const questions = base.questions.map((q): QuestionStudioGeneratedQuestion => {
     const language = q.language as Lang;
     if (packageId === "PNC-002") {
+      const key = String(q.questionLanguageId);
+      const offset = occurrences.get(key) ?? 0;
+      const varied = variedReview(Number(key.slice(-3)), language, hash(seed + key) + offset, Number(q.correctIndex), offset);
+      if (varied) {
+        occurrences.set(key, offset + 1);
+        return {...q, ...varied};
+      }
+      const cards = reviewCardPositions(String(q.questionLanguageId), language, String(q.stem), String(q.answer));
+      if (cards) return {...q, ...cards};
+      const revised = advancedReview(Number(String(q.questionLanguageId).slice(-3)),language,String(q.stem),String(q.explanation),String(q.answer));
+      if (revised) return {...q, ...revised};
       return {...q, explanation: polishPnc002Explanation(String(q.explanation), language, String(q.answer))};
     }
     const ql = String(q.questionLanguageId);
+    const ordinal = occurrences.get(ql) ?? 0;
+    const word = wordReview(Number(ql.slice(-3)), language, hash(seed + ql) + ordinal, Number(q.correctIndex));
+    if (word) {
+      occurrences.set(ql, ordinal + 1);
+      return {...q, ...word};
+    }
     let attempt = -1;
     for (let a = 0; a < Math.max(100, (request.count ?? 1) * 20); a++) if (String(q.questionId).includes(`:${ql}:${hash(`${seed}:${a}`)}:`)) { attempt = a; break; }
     if (attempt < 0) return q;
     const source = runPnc001Pipeline({questionLanguageId: ql, seed: `${seed}:${attempt}`} as never) as unknown as Parameters<typeof buildPnc001NativeReview>[0];
-    if (source.stem !== undefined && language === "en") {
-      const native = buildPnc001NativeSteps(source, "en");
-      return {...q, stem: pncPolishStem(String(q.stem), "en"), text: pncPolishStem(String(q.text ?? q.stem), "en"), explanation: native ? native.join("\n\n") : q.explanation};
+    const raw = language === "en" ? String(q.stem) : buildPnc001NativeReview(source, language).stem;
+    const aligned = alignCountingStem(ql, language, pncPolishStem(raw, language));
+    const v = source.parameters.values;
+    const stem = reviewStem(Number(ql.slice(-3)), language, [Number(v.totalObjects), Number(v.selectedObjects), Number(v.roleCount)], language === "en" ? aligned : pncStemToLatex(aligned));
+    if (source.canonicalProblemId === "PNC-CP-001") {
+      const revised = countingReview(source, language, stem);
+      if (revised) return {...q, ...revised};
     }
-    if (language === "en") return q;
-    const review = buildPnc001NativeReview(source, language);
     const native = buildPnc001NativeSteps(source, language);
-    const stem = pncStemToLatex(pncPolishStem(review.stem, language));
     return {...q, stem, text: stem, explanation: native ? native.join("\n\n") : q.explanation};
   });
+  if(new Set(questions.map(q=>q.stem)).size !== questions.length) throw Error("The selected PNC pool has too few distinct questions for this batch.");
   return {...base, questions};
 }
