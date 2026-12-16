@@ -159,18 +159,25 @@ export interface PassageRequest {
 export function generateSeaPassage(req: PassageRequest): SeaPassage {
   const spec = seaQl(req.qlId);
   if (!spec) throw new Error(`${req.qlId} is not a Seating Arrangement QL.`);
+  const size = Math.max(1, Math.min(5, req.count ?? (req.difficulty === "Easy" ? 3 : req.difficulty === "Medium" ? 4 : 5)));
+  for (let attempt = 0; attempt < 24; attempt++) {
+    const seed = attempt === 0 ? req.seed : `${req.seed}:retry:${attempt}`;
+    const passage = buildPassage({ ...req, seed }, spec, size);
+    if (passage.questions.length === size) return passage;
+  }
+  throw new Error(`Unable to build ${size} linked questions for ${spec.qlId}.`);
+}
+
+function buildPassage(req: PassageRequest, spec: SeaQlSpec, count: number): SeaPassage {
   const cpIds = Object.keys(spec.cps);
   const cpId = req.cpId && cpIds.includes(req.cpId) ? req.cpId : cpIds[new Rng(`${req.seed}:cp`).int(cpIds.length)]!;
   const optionCount = optionCountFor(examProfileOf(req.exam, req.difficulty));
-  const natural = req.difficulty === "Easy" ? 3 : req.difficulty === "Medium" ? 4 : 5;
-  const count = Math.max(1, Math.min(natural, req.count ?? natural));
-
   if (spec.uncertain) {
     const p = generateUncertain(spec.uncertain, req.difficulty, req.seed);
     const setup = each((lang) => uSetup(p, lang));
     const conditions = p.clues.map((c) => each((lang) => uClueSentence(p, c, lang)));
     const head = each((lang) => `${setup[lang]}\n\n${cluesHeading(lang)}\n${conditions.map((c) => `- ${c[lang]}`).join("\n")}`);
-    const qs = uncertainQueries(p, req.seed, Math.min(count, 4), optionCount);
+    const qs = uncertainQueries(p, req.seed, count, optionCount);
     return {
       qlId: spec.qlId,
       cpId,
@@ -186,8 +193,8 @@ export function generateSeaPassage(req: PassageRequest): SeaPassage {
         question: q.stem,
         options: q.options,
         correctIndex: q.correctIndex,
-        answerLine: q.answer,
-        explanation: each((lang) => `${p.steps[0]![lang]}\n\n${answerWord(lang)}${q.answer[lang]}`),
+        answerLine: q.options[q.correctIndex]!,
+        explanation: each((lang) => `${p.steps[0]![lang]}\n\n${q.answer[lang]}\n\n${answerWord(lang)}${q.options[q.correctIndex]![lang]}`),
       })),
     };
   }

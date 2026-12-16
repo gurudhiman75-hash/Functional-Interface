@@ -18,6 +18,7 @@ export interface SeatConfig {
   readonly profile?: Partial<Record<ClueType, number>>;
   readonly minClues?: number;
   readonly maxClues?: number;
+  readonly strictDifficulty?: boolean;
   /** clue types that must appear at least once (for the checkpoint the caselet stands for) */
   readonly mustUse?: readonly ClueType[];
   /** two-line layouts: the setup names who sits in each row / circle */
@@ -372,7 +373,7 @@ export function generatePuzzle(cfg: SeatConfig, seed: string): Puzzle {
     if (clues.length < minClues) continue;
     if (cfg.maxClues && clues.length > cfg.maxClues) continue;
     const target: Difficulty = attempt < 60 ? cfg.difficulty : cfg.difficulty === "Hard" ? "Medium" : cfg.difficulty;
-    if (attempt < 95 && !difficultyOk(steps, target)) continue;
+    if (cfg.strictDifficulty ? !difficultyOk(steps, cfg.difficulty) : attempt < 95 && !difficultyOk(steps, target)) continue;
     // final safety: the clue set has exactly one solution (up to turning the table)
     const all = solveAll(u, clues, 2);
     if (all.length !== 1) continue;

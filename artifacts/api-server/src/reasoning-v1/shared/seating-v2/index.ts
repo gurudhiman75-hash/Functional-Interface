@@ -6,7 +6,7 @@
  * single solution, and explained step by step with case tables in English, Hindi and Punjabi.
  */
 import type { ClueType } from "./clues";
-import { explanationLines } from "./explain";
+import { explanationLines, readAnswer } from "./explain";
 import { COLOURS, CITIES, PROFESSIONS, Rng, SPORTS, SUBJECTS, geometry, type AttributeDef, type Difficulty, type FacingMode, type GeoKind, type L3, type Lang } from "./model";
 import { generatePuzzle, type Puzzle, type SeatConfig } from "./puzzle";
 import { ALL_QUERY_KINDS, buildQuerySet, type Query, type QueryKind } from "./queries";
@@ -164,13 +164,14 @@ export function layoutConfig(layout: LayoutId, difficulty: Difficulty, seed: str
   const geo = geometry(spec.kind, size);
   const persons = spec.persons ? spec.persons(difficulty, geo.seats) : geo.seats;
   const attrDefs = rng.shuffle(ATTR_CHOICES).slice(0, spec.attrs?.(difficulty) ?? 0);
-  return { geo, mode: spec.mode, persons, attrDefs, names: "NAMES", gender: spec.gender, difficulty, profile: spec.profile, mustUse: spec.mustUse, fixedLines: spec.fixedLines };
+  const strictDifficulty = ["ROW_N", "ROW_S", "ROW_MIXED", "CIRCLE_IN", "CIRCLE_OUT", "CIRCLE_MIXED"].includes(layout);
+  return { geo, strictDifficulty, mode: spec.mode, persons, attrDefs, names: "NAMES", gender: spec.gender, difficulty, profile: spec.profile, mustUse: spec.mustUse, fixedLines: spec.fixedLines };
 }
 
 /** A few fresh seeds first; then the same layout without its must-use clue types, so a request never fails. */
 function makePuzzle(layout: LayoutId, difficulty: Difficulty, seed: string): Puzzle {
   let last: unknown;
-  for (let i = 0; i < 4; i += 1) {
+  for (let i = 0; i < 8; i += 1) {
     const s = i === 0 ? seed : `${seed}~${i}`;
     try {
       return generatePuzzle(layoutConfig(layout, difficulty, s), `${s}:${layout}`);
@@ -215,7 +216,7 @@ function buildCaselet(layout: LayoutId, difficulty: Difficulty, seed: string, pu
   const count = options.count ?? (difficulty === "Easy" ? 3 : difficulty === "Medium" ? 4 : 5);
   const optionCount = options.optionCount ?? optionCountFor(examProfileOf(undefined, difficulty));
   const rng = new Rng(`${puzzleSeed}:${layout}:queries`);
-  const preferred = [...(options.focus ?? []), ...rng.shuffle(spec.queries).filter((k) => !(options.focus ?? []).includes(k))];
+  const preferred = [...rng.shuffle([...(options.focus ?? [])]), ...rng.shuffle(spec.queries).filter((k) => !(options.focus ?? []).includes(k))];
   const fallback = rng.shuffle(ALL_QUERY_KINDS);
   const queries: Query[] = buildQuerySet(puzzle, preferred, puzzleSeed, count, optionCount, fallback);
   const head = each((lang) => `${setup[lang]}\n\n${cluesHeading(lang)}\n${conditions.map((c) => `- ${c[lang]}`).join("\n")}`);
@@ -226,8 +227,8 @@ function buildCaselet(layout: LayoutId, difficulty: Difficulty, seed: string, pu
       question: q.stem,
       options: q.options,
       correctIndex: q.correctIndex,
-      answerLine: q.answer,
-      explanation: each((lang) => `${solution[lang]}\n\n${answerWord(lang)}${q.answer[lang]}`),
+      answerLine: q.options[q.correctIndex]!,
+      explanation: each((lang) => `${solution[lang]}\n\n${readAnswer(puzzle, q, lang)}\n\n${answerWord(lang)}${q.options[q.correctIndex]![lang]}`),
     }),
   );
   return { layout, difficulty, seed, puzzle, setup, conditions, solution, questions };

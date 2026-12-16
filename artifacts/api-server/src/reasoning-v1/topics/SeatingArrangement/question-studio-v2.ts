@@ -127,14 +127,23 @@ function hash(value: string): number {
 
 const lifecycle = QUESTION_STUDIO_STANDARD_REVIEW_ONLY_LIFECYCLE_V1;
 
-/**
- * `count` is the number of questions. Passages are filled in order, so a request for 7 Medium
- * questions gives one passage of four and one of three.
- */
+// Keep the preferred size unless it leaves one or two children stranded.
+// Totals of 1 or 2 are explicit previews. Every total >= 6 can leave at least 3.
+function passageSize(remaining: number, difficulty: Difficulty): number {
+  if (remaining <= 5) return remaining;
+  const preferred = difficulty === "Easy" ? 3 : difficulty === "Medium" ? 4 : 5;
+  return Math.min(preferred, remaining - 3);
+}
+
 export async function generateSeatingQuestionStudioBatchV2(request: Request = {}) {
   const selection = seatingSelection(request);
   if (!selection) throw new Error("Not a Seating Arrangement request.");
   const { packageId, qlIds } = selection;
+  const requestedCp = findId([request.cpId, request.canonicalProblemId, request.patternId], "CP");
+  const requestedQl = findId([request.canonicalProblemId, request.questionLanguageId, request.patternId], "QL");
+  if ((requestedCp && requestedCp !== selection.cpId) || (requestedQl && !qlIds.includes(requestedQl))) {
+    throw new Error("The selected Seating Arrangement package, CP and QL do not match.");
+  }
   const language = normalizeLanguage(request.language);
   const requested = normalizeDifficulty(request.difficulty);
   const count = Math.min(50, Math.max(1, Math.floor(Number(request.count ?? 5) || 5)));
@@ -148,8 +157,9 @@ export async function generateSeatingQuestionStudioBatchV2(request: Request = {}
   for (let passageIndex = 0; questions.length < count && passageIndex < count * 3; passageIndex += 1) {
     const difficulty = requested ?? order[(dStart + passageIndex) % order.length]!;
     const qlId = qlIds[(qStart + passageIndex) % qlIds.length]!;
+    const size = passageSize(count - questions.length, difficulty);
     const passageSeed = `${seed}:${qlId}:${passageIndex}:${difficulty}`;
-    const passage = generateSeaPassage({ qlId, cpId: selection.cpId, difficulty, seed: passageSeed, count: count - questions.length, exam });
+    const passage = generateSeaPassage({ qlId, cpId: selection.cpId, difficulty, seed: passageSeed, count: size, exam });
     const passageId = `${packageId}:${passage.layout}:${hash(passageSeed)}`;
     passage.questions.forEach((q, childIndex) => {
       const options = q.options.map((o) => o[language]);
