@@ -1,4 +1,4 @@
-import { deterministicShuffle } from "../../knowledge-v1/deterministic";
+import { deterministicShuffle, hashKnowledgeSeed } from "../../knowledge-v1/deterministic";
 import {
   generatePgk001LocalizedOverlayCorpusV1,
   type PgkNativeLocaleV1,
@@ -288,10 +288,55 @@ const englishRegisteredCorpus: readonly RegisteredPgkQuestion[] = Object.freeze(
   ),
 );
 
+// Plan once against the full English lanes. A filtered request or a separate
+// translation request must never change the option order for the same ID.
+function historyCultureOrders(rows: readonly RegisteredPgkQuestion[]) {
+  const lanes = new Map<string, RegisteredPgkQuestion[]>();
+  for (const row of rows) {
+    if (!/^PGK-001-CP-0(1[0-8]|2[1-4])$/.test(row.cpId)) continue;
+    const lane = lanes.get(row.qlId) ?? [];
+    lane.push(row);
+    lanes.set(row.qlId, lane);
+  }
+
+  const orders = new Map<string, readonly number[]>();
+  for (const [qlId, lane] of lanes) {
+    // Each six-question lane uses all four slots. Consecutive lanes
+    // take complementary extra slots, keeping each 42-question CP balanced.
+    const number = Number(qlId.slice(-3));
+    const offset = ((number - 1) % 2) * 2;
+    const extra = deterministicShuffle([0, 1, 2, 3], `pgk-pair-${Math.ceil(number / 2)}`);
+    const slots = [0, 1, 2, 3, ...extra.slice(offset, offset + 2)];
+    // Rank by ID to avoid mirroring the Easy-to-Hard authoring order.
+    const rank = (row: RegisteredPgkQuestion) => hashKnowledgeSeed(row.englishQuestionId + "target");
+    lane.sort((a, b) => rank(a) - rank(b)).forEach((row, i) => {
+      const distractors = [0, 1, 2, 3].filter((index) => index !== row.correctIndex);
+      const order = deterministicShuffle(distractors, `pgk-options-${row.englishQuestionId}`);
+      order.splice(slots[i % slots.length]!, 0, row.correctIndex);
+      orders.set(row.englishQuestionId, order);
+    });
+  }
+  return orders;
+}
+
+const optionOrders = historyCultureOrders(englishRegisteredCorpus);
+
+function orderForStudio(rows: readonly RegisteredPgkQuestion[]) {
+  return Object.freeze(rows.map((row) => {
+    const order = optionOrders.get(row.englishQuestionId);
+    if (!order) return row;
+    return Object.freeze({
+      ...row,
+      options: Object.freeze(order.map((index) => row.options[index]!)),
+      correctIndex: order.indexOf(row.correctIndex),
+    });
+  }));
+}
+
 export const PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1 = Object.freeze({
-  en: englishRegisteredCorpus,
-  hi: PGK_001_QUESTION_STUDIO_HINDI_CORPUS_V1,
-  pa: PGK_001_QUESTION_STUDIO_PUNJABI_CORPUS_V1,
+  en: orderForStudio(englishRegisteredCorpus),
+  hi: orderForStudio(PGK_001_QUESTION_STUDIO_HINDI_CORPUS_V1),
+  pa: orderForStudio(PGK_001_QUESTION_STUDIO_PUNJABI_CORPUS_V1),
 });
 
 const lifecycle = PGK_001_FULL_RELEASE_LIFECYCLE_V1;

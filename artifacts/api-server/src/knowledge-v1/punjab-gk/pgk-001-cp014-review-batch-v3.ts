@@ -15,8 +15,8 @@ const revisions: readonly Revision[] = Object.freeze([
   { stem: "Which option correctly matches Dal Khalsa with its year, place and leaders?", explanation: "Dal Khalsa was organised at Amritsar in 1748 under Nawab Kapur Singh. Jassa Singh Ahluwalia became its chief commander." },
 
   { stem: "Who organised Budha Dal and Taruna Dal?", explanation: "Nawab Kapur Singh organised the Sikh fighting groups into Budha Dal and Taruna Dal. This division helped separate the older veterans from the younger fighting force." },
-  { stem: "Which group formed the Budha Dal?", explanation: "Budha Dal consisted of older veterans, generally above the age of 40 in the PSEB account. Younger fighters formed the Taruna Dal." },
-  { stem: "Which group formed the Taruna Dal?", explanation: "Taruna Dal consisted of younger fighters. Budha Dal contained the older veterans." },
+  { stem: "Which group formed the Budha Dal?", explanation: "The Budha Dal brought older, experienced fighters together. Younger fighters formed the Taruna Dal." },
+  { stem: "Which group formed the Taruna Dal?", explanation: "The Taruna Dal brought together the younger fighters. Older, more experienced fighters belonged to the Budha Dal." },
   { stem: "Into how many jathas was Taruna Dal divided?", explanation: "Taruna Dal was divided into five jathas. Each jatha functioned under its own leader within the wider Sikh military organisation." },
   { stem: "What was the general assembly of the Sikhs at Amritsar called?", explanation: "The general Sikh assembly was called Sarbat Khalsa. It met at Amritsar to discuss important matters affecting the community as a whole." },
   { stem: "The resolutions passed by the Sarbat Khalsa were called:", explanation: "The collective resolutions of the Sarbat Khalsa were called Gurmata. These decisions dealt with important common political and military matters." },
@@ -26,7 +26,7 @@ const revisions: readonly Revision[] = Object.freeze([
   { stem: "Under the Rakhi system, what share of estimated village revenue was paid for protection?", explanation: "A protected village paid one-fifth of its estimated revenue under the Rakhi system. In return, the Sikh chief undertook to protect the village and its property." },
   { stem: "Which statement correctly distinguishes Sarbat Khalsa from Gurmata?", explanation: "Sarbat Khalsa was the collective assembly of the Sikhs. Gurmata was the decision or resolution adopted by that assembly." },
   { stem: "What was a collective decision on matters such as security and military strategy called?", explanation: "Such a collective decision was called a Gurmata. Gurmatas could deal with common security, military action and disputes among Sikh chiefs." },
-  { stem: "Which pair is correctly matched?", explanation: "Rakhi was a village-protection system. Sarbat Khalsa was the assembly, while Gurmata referred to a collective decision taken there." },
+  { stem: "Which term from the Misl period is correctly paired with its meaning?", explanation: "Rakhi was a village-protection system. Sarbat Khalsa was the assembly, while Gurmata referred to a collective decision taken there." },
 
   { stem: "Who founded the Faizalpuria Misl?", explanation: "Nawab Kapur Singh founded the Faizalpuria Misl. The same misl was also called the Singhpuria Misl." },
   { stem: "Who founded the Ahluwalia Misl?", explanation: "Jassa Singh Ahluwalia founded the Ahluwalia Misl. He also became a major commander of Dal Khalsa." },
@@ -54,7 +54,7 @@ const revisions: readonly Revision[] = Object.freeze([
   { stem: "Which set of alternate Misl names is correctly matched?", explanation: "Faizalpuria was also called Singhpuria, Karorsinghia was also called Panjgarhia, and Shahid was also called Nihang. These alternate names refer to the same respective misls." },
   { stem: "Consider the following statements about Dal Khalsa:\nI. It was organised at Amritsar in 1748.\nII. Jassa Singh Ahluwalia became its chief commander.\nIII. The Sikh confederacy consisted of twelve major misls.\nWhich of the statements given above are correct?", explanation: "All three statements are correct. Dal Khalsa was organised in 1748, Jassa Singh Ahluwalia became its chief commander, and twelve major misls made up the Sikh confederacy." },
   { stem: "Consider the following pairs:\nI. Budha Dal — older veterans\nII. Taruna Dal — younger fighters\nIII. Rakhi — village protection\nIV. Gurmata — collective decision\nWhich of the pairs given above are correctly matched?", explanation: "All four pairs are correctly matched. Together they cover the main military and collective-decision arrangements of the Sikh confederacy period." },
-  { stem: "Which statement correctly places the Misl period in Punjab history?", explanation: "The Dal Khalsa and misl period came before Maharaja Ranjit Singh built the Sikh Empire. Ranjit Singh later brought many separate Sikh territories under a more centralised state." },
+  { stem: "Which sequence places these developments in Punjab in order from earliest to latest?", explanation: "The Dal Khalsa and misl period came before Maharaja Ranjit Singh built the Sikh Empire. Ranjit Singh later brought many separate Sikh territories under a more centralised state." },
 ]);
 
 if (revisions.length !== PGK_001_CP014_REVIEW_BATCH_V2.length) {

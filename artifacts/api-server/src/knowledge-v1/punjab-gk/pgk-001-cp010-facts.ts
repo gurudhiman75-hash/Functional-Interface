@@ -1,4 +1,6 @@
 export const PGK_001_CP010_SOURCE_IDS = Object.freeze({
+  malerkotlaVillages: "MALERKOTLA-VILLAGES",
+  malerkotlaHistory: "MALERKOTLA-HISTORY",
   psebClass6: "PSEB-SOCIAL-SCIENCE-6-ANCIENT-INDIA",
   psebClass9Punjab: "PSEB-SOCIAL-SCIENCE-9-PUNJAB-INTRO",
   psebClass11Syllabus: "PSEB-PUNJAB-HISTORY-CULTURE-XI-2026-27",
@@ -9,6 +11,8 @@ export const PGK_001_CP010_SOURCE_IDS = Object.freeze({
 } as const);
 
 export const PGK_001_CP010_SOURCE_REGISTRY = Object.freeze({
+  [PGK_001_CP010_SOURCE_IDS.malerkotlaVillages]: { authority: "District Administration Malerkotla", title: "Village Panchayats", url: "https://malerkotla.nic.in/village-panchayats/" },
+  [PGK_001_CP010_SOURCE_IDS.malerkotlaHistory]: { authority: "District Administration Malerkotla", title: "About District", url: "https://malerkotla.nic.in/about-district/" },
   [PGK_001_CP010_SOURCE_IDS.psebClass6]: { authority: "Punjab School Education Board", title: "Social Science Class VI", url: "https://static.pseb.ac.in/media/1692771547_Scocial%20Science-6%28English%29%28done%29.pdf" },
   [PGK_001_CP010_SOURCE_IDS.psebClass9Punjab]: { authority: "Punjab School Education Board", title: "Social Science IX Part I — Punjab: An Introduction", url: "https://static.pseb.ac.in/media/1670479881_Social%20Science-9%28english%29%20Part-I.pdf" },
   [PGK_001_CP010_SOURCE_IDS.psebClass11Syllabus]: { authority: "Punjab School Education Board", title: "Punjab History and Culture XI 2026-27", url: "https://static.pseb.ac.in/media/1775037521_11thPunjabHistoryandCultureSyllabus2026-27.pdf" },
@@ -21,7 +25,7 @@ export const PGK_001_CP010_SOURCE_REGISTRY = Object.freeze({
 export const PGK_001_CP010_HARAPPAN_SITES = Object.freeze([
   { id: "harappan-rupnagar", site: "Rupnagar (Ropar)", district: "Rupnagar" },
   { id: "harappan-sanghol", site: "Sanghol", district: "Fatehgarh Sahib" },
-  { id: "harappan-rohira", site: "Rohira", district: "Sangrur" },
+  { id: "harappan-rohira", site: "Rohira", district: "Malerkotla" },
   { id: "harappan-sunet", site: "Sunet", district: "Ludhiana" },
   { id: "harappan-kotla", site: "Kotla Nihang Khan", district: "Rupnagar" },
 ]);
