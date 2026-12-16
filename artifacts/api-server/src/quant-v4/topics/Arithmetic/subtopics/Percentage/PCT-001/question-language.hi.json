@@ -506,7 +506,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-015": {
-        "template": "एक व्यक्ति का वेतन {percentageRate}% बढ़कर Rs. {finalValue} हो गया। पुराना वेतन ज्ञात कीजिए।",
+        "template": "एक कर्मचारी का मासिक वेतन {percentageRate}% बढ़कर ₹{finalValue} हो गया। पहले उसका मासिक वेतन कितना था?",
         "difficulty": "Medium"
       },
       "PCT-QL-016": {
@@ -590,15 +590,15 @@
         "difficulty": "Medium"
       },
       "PCT-QL-114": {
-        "template": "एक संशोधन टिप्पणी में {percentageRate}% वृद्धि के बाद मान {finalValue} दर्ज है। पहले का मान ज्ञात कीजिए।",
+        "template": "एक संख्या {percentageRate}% बढ़कर {finalValue} हो जाती है। पहले यह संख्या कितनी थी?",
         "difficulty": "Medium"
       },
       "PCT-QL-214": {
-        "template": "एक भंडार रजिस्टर में {percentageRate}% वृद्धि के बाद {finalValue} इकाइयाँ दर्ज हैं। पहले का भंडार ज्ञात कीजिए।",
+        "template": "नया माल आने पर दुकान में सामान की संख्या {percentageRate}% बढ़कर {finalValue} इकाइयाँ हो गई। पहले कितनी इकाइयाँ थीं?",
         "difficulty": "Medium"
       },
       "PCT-QL-314": {
-        "template": "एक पुस्तकालय रजिस्टर में {percentageRate}% वृद्धि के बाद प्रविष्टियों की संख्या {finalValue} हो गई। पहले की संख्या ज्ञात कीजिए।",
+        "template": "एक पुस्तकालय में सदस्यों की संख्या {percentageRate}% बढ़कर {finalValue} हो गई। पहले कितने सदस्य थे?",
         "difficulty": "Medium"
       },
       "PCT-QL-414": {
@@ -606,19 +606,19 @@
         "difficulty": "Medium"
       },
       "PCT-QL-115": {
-        "template": "एक वेतन-संशोधन ज्ञापन में {percentageRate}% वृद्धि के बाद संशोधित वेतन Rs. {finalValue} दिखाया गया है। पहले का वेतन ज्ञात कीजिए।",
+        "template": "एक शिक्षक का मासिक वेतन {percentageRate}% बढ़कर ₹{finalValue} हो गया। पहले उसका मासिक वेतन कितना था?",
         "difficulty": "Medium"
       },
       "PCT-QL-215": {
-        "template": "एक वेतन-पर्ची में {percentageRate}% वृद्धि के बाद वेतन Rs. {finalValue} दिखाया गया है। पहले का वेतन ज्ञात कीजिए।",
+        "template": "एक तकनीशियन का मासिक वेतन {percentageRate}% बढ़कर ₹{finalValue} हो गया। पहले उसका मासिक वेतन कितना था?",
         "difficulty": "Medium"
       },
       "PCT-QL-315": {
-        "template": "एक कर्मचारी संशोधन सूची में {percentageRate}% वृद्धि के बाद नया वेतन Rs. {finalValue} दिया गया है। पहले का वेतन ज्ञात कीजिए।",
+        "template": "एक लेखापाल का मासिक वेतन {percentageRate}% बढ़कर ₹{finalValue} हो गया। पहले उसका मासिक वेतन कितना था?",
         "difficulty": "Medium"
       },
       "PCT-QL-415": {
-        "template": "एक वेतन रजिस्टर में {percentageRate}% वृद्धि के बाद वेतन Rs. {finalValue} दर्ज है। पहले का वेतन ज्ञात कीजिए।",
+        "template": "एक प्रबंधक का मासिक वेतन {percentageRate}% बढ़कर ₹{finalValue} हो गया। पहले उसका मासिक वेतन कितना था?",
         "difficulty": "Medium"
       },
       "PCT-QL-116": {
@@ -730,7 +730,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-320": {
-        "template": "एक विद्यालय नामांकन अभिलेख एक सत्र में {rate1}% और अगले सत्र में {rate2}% बढ़ा। इसके बराबर एकल वृद्धि प्रतिशत ज्ञात कीजिए।",
+        "template": "एक स्कूल में विद्यार्थियों की संख्या पहले सत्र में {rate1}% और अगले सत्र में {rate2}% बढ़ी। दोनों सत्रों में कुल कितने प्रतिशत की वृद्धि हुई?",
         "difficulty": "Medium"
       },
       "PCT-QL-420": {
@@ -874,7 +874,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-033": {
-        "template": "टैक्स {rate1}% घटता है और बिक्री {rate2}% बढ़ती है। कुल कमाई में प्रतिशत बदलाव ज्ञात कीजिए।",
+        "template": "प्रति वस्तु कर {rate1}% घट गया और बिक्री की संख्या {rate2}% बढ़ गई। कुल कर संग्रह में कितने प्रतिशत का बदलाव हुआ?",
         "difficulty": "Hard"
       },
       "PCT-QL-034": {
@@ -966,19 +966,19 @@
         "difficulty": "Medium"
       },
       "PCT-QL-133": {
-        "template": "एक शुल्क परिपत्र में कर {rate1}% घटाया गया, जबकि बिक्री {rate2}% बढ़ी। राजस्व में कुल प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "प्रति सिनेमा टिकट कर {rate1}% घट गया और बिक्री की संख्या {rate2}% बढ़ गई। कुल कर संग्रह में कितने प्रतिशत का बदलाव हुआ?",
         "difficulty": "Hard"
       },
       "PCT-QL-233": {
-        "template": "एक टिकटिंग सूचना में कर {rate1}% घटाया गया और बिक्री में {rate2}% वृद्धि दर्ज हुई। राजस्व में कुल प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "प्रति बस टिकट कर {rate1}% घट गया और बिक्री की संख्या {rate2}% बढ़ गई। कुल कर संग्रह में कितने प्रतिशत का बदलाव हुआ?",
         "difficulty": "Hard"
       },
       "PCT-QL-333": {
-        "template": "एक बाज़ार रिपोर्ट में कर {rate1}% घटा और बिक्री की मात्रा {rate2}% बढ़ी। राजस्व में कुल प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "प्रति उपकरण कर {rate1}% घट गया और बिक्री की संख्या {rate2}% बढ़ गई। कुल कर संग्रह में कितने प्रतिशत का बदलाव हुआ?",
         "difficulty": "Hard"
       },
       "PCT-QL-433": {
-        "template": "एक दुकान राजस्व टिप्पणी में कर {rate1}% घटा जबकि बिक्री {rate2}% बढ़ी। राजस्व में कुल प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "प्रति उत्पाद कर {rate1}% घट गया और बिक्री की संख्या {rate2}% बढ़ गई। कुल कर संग्रह में कितने प्रतिशत का बदलाव हुआ?",
         "difficulty": "Hard"
       },
       "PCT-QL-134": {
@@ -1102,7 +1102,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-140": {
-        "template": "एक परिणाम-पत्र के अनुसार पास अंक, अधिकतम अंकों का {passRate}% है। एक छात्र को {marksObtained} अंक मिले और वह {failMargin} अंकों से फेल हुआ। अधिकतम अंक ज्ञात कीजिए।",
+        "template": "एक विद्यार्थी को {marksObtained} अंक मिले और वह {failMargin} अंकों से अनुत्तीर्ण हुआ। यदि उत्तीर्ण होने के लिए कुल अंकों का {passRate}% चाहिए, तो परीक्षा कितने अंकों की थी?",
         "difficulty": "Medium"
       },
       "PCT-QL-240": {
@@ -1142,7 +1142,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-142": {
-        "template": "एक जनगणना-पत्र के अनुसार {totalPopulation} लोगों में {percentageRate}% पुरुष हैं। महिलाओं की संख्या ज्ञात कीजिए।",
+        "template": "एक ज़िले में सर्वेक्षण में शामिल {totalPopulation} वयस्कों में {percentageRate}% पुरुष और बाकी महिलाएँ थीं। कितनी महिलाओं ने भाग लिया?",
         "difficulty": "Easy"
       },
       "PCT-QL-242": {
@@ -1150,7 +1150,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-342": {
-        "template": "एक नगर-रिकॉर्ड में {totalPopulation} निवासियों में {percentageRate}% पुरुष हैं। महिलाओं की संख्या ज्ञात कीजिए।",
+        "template": "एक नगर में सर्वेक्षण में शामिल {totalPopulation} वयस्कों में {percentageRate}% पुरुष और बाकी महिलाएँ थीं। कितनी महिलाओं ने भाग लिया?",
         "difficulty": "Easy"
       },
       "PCT-QL-442": {
@@ -1302,23 +1302,23 @@
         "difficulty": "Hard"
       },
       "PCT-QL-050": {
-        "template": "{totalMixture} लीटर नमक के घोल में {percentageRate}% नमक है। इसे {newRate}% घोल बनाने के लिए कितना नमक मिलाना होगा?",
+        "template": "एक टंकी में {totalMixture} किग्रा नमक का घोल है। इसमें भार के अनुसार {percentageRate}% नमक है। घोल में नमक का प्रतिशत {newRate}% करने के लिए कितने किग्रा शुद्ध नमक मिलाना होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-150": {
-        "template": "एक घोल-शक्ति नोट में {totalMixture} लीटर नमक का घोल {percentageRate}% नमक वाला है। इसे {newRate}% घोल बनाने के लिए कितना नमक मिलाना होगा?",
+        "template": "एक पात्र में {totalMixture} किग्रा नमक का घोल है। इसमें भार के अनुसार {percentageRate}% नमक है। घोल में नमक का प्रतिशत {newRate}% करने के लिए कितने किग्रा शुद्ध नमक मिलाना होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-250": {
-        "template": "एक टैंक में {totalMixture} लीटर नमक का घोल है, जिसमें {percentageRate}% नमक है। इसे {newRate}% घोल बनाने के लिए कितना नमक मिलाना होगा?",
+        "template": "एक खाद्य प्रसंस्करण इकाई में {totalMixture} किग्रा नमक का घोल है। इसमें भार के अनुसार {percentageRate}% नमक है। घोल में नमक का प्रतिशत {newRate}% करने के लिए कितने किग्रा शुद्ध नमक मिलाना होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-350": {
-        "template": "एक खारे पानी के पात्र में {totalMixture} लीटर घोल है, जिसमें {percentageRate}% नमक है। इसे {newRate}% घोल बनाने के लिए कितना नमक मिलाना होगा?",
+        "template": "एक पीपे में {totalMixture} किग्रा नमक का घोल है। इसमें भार के अनुसार {percentageRate}% नमक है। घोल में नमक का प्रतिशत {newRate}% करने के लिए कितने किग्रा शुद्ध नमक मिलाना होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-450": {
-        "template": "एक नमक-जल मिश्रण {totalMixture} लीटर है और उसमें {percentageRate}% नमक है। इसे {newRate}% घोल बनाने के लिए कितना नमक मिलाना होगा?",
+        "template": "एक अचार कारखाने में {totalMixture} किग्रा नमक का घोल है। इसमें भार के अनुसार {percentageRate}% नमक है। घोल में नमक का प्रतिशत {newRate}% करने के लिए कितने किग्रा शुद्ध नमक मिलाना होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-051": {
@@ -1326,7 +1326,7 @@
         "difficulty": "Hard"
       },
       "PCT-QL-151": {
-        "template": "एक पतला करने वाली तालिका में {totalMixture} लीटर के {percentageRate}% अल्कोहल घोल में {value} लीटर पानी मिलाया गया। अब अल्कोहल का प्रतिशत कितना होगा?",
+        "template": "एक प्रयोगशाला में {totalMixture} लीटर घोल में {percentageRate}% अल्कोहल है। इसमें {value} लीटर पानी मिलाने पर नए घोल में अल्कोहल का प्रतिशत कितना होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-251": {
@@ -1366,7 +1366,7 @@
         "difficulty": "Hard"
       },
       "PCT-QL-153": {
-        "template": "एक प्रयोगशाला-घोल रिकॉर्ड में {totalMixture} मिलीलीटर का {percentageRate}% घोल है। इसे {newRate}% प्रबल बनाने के लिए कितना शुद्ध अल्कोहल मिलाना होगा?",
+        "template": "{totalMixture} मिलीलीटर घोल में आयतन के अनुसार {percentageRate}% अल्कोहल है। इसे {newRate}% करने के लिए कितना शुद्ध अल्कोहल मिलाना होगा? मानें कि दोनों आयतन जुड़ते हैं।",
         "difficulty": "Hard"
       },
       "PCT-QL-253": {
@@ -1386,7 +1386,7 @@
         "difficulty": "Hard"
       },
       "PCT-QL-154": {
-        "template": "एक चीनी-घोल नोट में शुरुआत में {percentageRate}% चीनी है। {value} किलोग्राम पानी उड़ने के बाद चीनी {newRate}% हो जाती है। प्रारंभिक भार ज्ञात कीजिए।",
+        "template": "एक घोल में भार के अनुसार {percentageRate}% चीनी है। {value} किग्रा पानी भाप बनकर उड़ जाने पर चीनी का प्रतिशत {newRate}% हो जाता है। घोल का आरंभिक भार कितना था?",
         "difficulty": "Hard"
       },
       "PCT-QL-254": {

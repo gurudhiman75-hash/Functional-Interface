@@ -157,11 +157,11 @@
       },
       "reversePercent": {
         "steps": [
-          "{percentageRate}% = {value} ਦਿੱਤਾ ਹੈ।",
-          "ਇਸ ਲਈ 1% = {value} / {percentageRate}।",
-          "ਹੁਣ 100% ਲਈ 100 ਨਾਲ ਗੁਣਾ ਕਰੋ।",
-          "ਇਸ ਲਈ 100% = {value} x 100 / {percentageRate} = {answer}।",
-          "ਉੱਤਰ {answer} ਹੈ।"
+          "ਕੁੱਲ ਮਾਨ ਦੇ {percentageRate}% ਦਾ ਮੁੱਲ {value} ਹੈ।",
+          "ਇੱਕ ਪ੍ਰਤੀਸ਼ਤ ਦਾ ਮਾਨ ਕੱਢਣ ਲਈ {value} ਨੂੰ {percentageRate} ਨਾਲ ਭਾਗ ਦਿਓ।",
+          "ਕੁੱਲ ਮਾਨ ਲਈ ਅਜਿਹੇ 100 ਹਿੱਸੇ ਜੋੜਨੇ ਪੈਣਗੇ।",
+          "ਇਸ ਲਈ ਇੱਕ ਹਿੱਸੇ ਨੂੰ 100 ਨਾਲ ਗੁਣਾ ਕਰੋ।",
+          "ਕੁੱਲ ਮਾਨ {answer} ਹੈ।"
         ],
         "variants": [
           [

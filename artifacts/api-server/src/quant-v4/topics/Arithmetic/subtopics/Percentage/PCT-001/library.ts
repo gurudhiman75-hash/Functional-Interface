@@ -64,8 +64,6 @@ export const PCT_001_LIBRARY_REGISTRY = {
  * untouched until their learner-surface audit is run independently.
  */
 const PCT_001_EN_NATURAL_STEM_OVERRIDES: Readonly<Record<string, string>> = {
-  "PCT-QL-415":
-    "After a {percentageRate}% increase, a person's pay becomes Rs. {finalValue}. Find the earlier pay.",
   "PCT-QL-117":
     "If {rate1}% of the total marks is {value1}, find the marks corresponding to {rate2}% of the same total.",
   "PCT-QL-417":
@@ -80,8 +78,6 @@ const PCT_001_EN_NATURAL_STEM_OVERRIDES: Readonly<Record<string, string>> = {
     "Fresh grapes contain {rate1}% water, while dry grapes contain {rate2}% water. If the dry grapes weigh {value} kg, find their original fresh weight.",
   "PCT-QL-420":
     "A quantity increases by {rate1}% in one month and by {rate2}% in the next month. Find the equivalent single percentage increase.",
-  "PCT-QL-433":
-    "The price of an item decreases by {rate1}% while the number of units sold increases by {rate2}%. Find the percentage change in total revenue.",
 };
 
 export function getQuestionLanguageIds(cpId: Pct001CanonicalProblemId, language: Pct001Language) {

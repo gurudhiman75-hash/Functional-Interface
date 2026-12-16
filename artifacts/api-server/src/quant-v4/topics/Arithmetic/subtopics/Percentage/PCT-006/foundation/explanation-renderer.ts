@@ -1,4 +1,5 @@
-import { formatNumber, formatPercent, mathJaxBlock, percentMultiplier } from "./math";
+import { comparisonSteps } from "../../comparison-steps";
+import { formatNumber, mathJaxBlock, percentMultiplier } from "./math";
 import type { Pct006Explanation, Pct006Parameters, Pct006ReasoningGraph, Pct006SolverResult } from "./types";
 
 function sentenceWithMath(statement: string, consequence: string) {
@@ -250,37 +251,6 @@ function renderLocalizedPct006Explanation(
         ),
       );
       break;
-    case "compareAfterDifferentPercentageChanges":
-      lines.push(
-        ...sentenceWithMath(
-          localizedText(
-            parameters,
-            `Apply the stated percentage change to each value separately.`,
-            `दिए गए प्रतिशत परिवर्तन को दोनों मानों पर अलग-अलग लागू कीजिए।`,
-            `ਦਿੱਤਾ ਗਿਆ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਦੋਵੇਂ ਮਾਨਾਂ ਤੇ ਵੱਖ-ਵੱਖ ਲਾਗੂ ਕਰੋ।`,
-          ),
-          `${formatNumber(Number(solver.evidence["final1"] ?? 0))},\\;${formatNumber(Number(solver.evidence["final2"] ?? 0))}`,
-        ),
-        ...sentenceWithMath(
-          localizedText(
-            parameters,
-            `Now compare the two final values.`,
-            `अब दोनों अंतिम मानों की तुलना कीजिए।`,
-            `ਹੁਣ ਦੋਵੇਂ ਅੰਤਿਮ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।`,
-          ),
-          `${formatNumber(Number(solver.evidence["difference"] ?? 0))}`,
-        ),
-        ...sentenceWithMath(
-          localizedText(
-            parameters,
-            `So the required comparison is ${renderedAnswer}.`,
-            `अतः आवश्यक तुलना ${renderedAnswer} है।`,
-            `ਇਸ ਲਈ ਲੋੜੀਂਦੀ ਤੁਲਨਾ ${renderedAnswer} ਹੈ।`,
-          ),
-          parameters.language === "hi" ? `\\text{तुलना}=${renderedAnswer}` : `\\text{ਤੁਲਨਾ}=${renderedAnswer}`,
-        ),
-      );
-      break;
     case "chainPercentageComparison":
       lines.push(
         ...sentenceWithMath(
@@ -343,37 +313,6 @@ function renderLocalizedPct006Explanation(
         ),
       );
       break;
-    case "crossBasePercentageComparison":
-      lines.push(
-        ...sentenceWithMath(
-          localizedText(
-            parameters,
-            `When the totals are different, convert each percentage into its actual value first.`,
-            `जब कुल अलग-अलग हों, तो पहले प्रत्येक प्रतिशत को उसके वास्तविक मान में बदलें।`,
-            `ਜਦੋਂ ਕੁੱਲ ਵੱਖਰੇ ਹੋਣ, ਤਾਂ ਪਹਿਲਾਂ ਹਰ ਪ੍ਰਤੀਸ਼ਤ ਨੂੰ ਉਸਦੇ ਅਸਲ ਮਾਨ ਵਿੱਚ ਬਦਲੋ।`,
-          ),
-          `${formatNumber(Number(solver.evidence["actual1"] ?? 0))},\\;${formatNumber(Number(solver.evidence["actual2"] ?? 0))}`,
-        ),
-        ...sentenceWithMath(
-          localizedText(
-            parameters,
-            `Now compare the actual values, not the percentages alone.`,
-            `अब केवल प्रतिशत नहीं, बल्कि वास्तविक मानों की तुलना कीजिए।`,
-            `ਹੁਣ ਕੇਵਲ ਪ੍ਰਤੀਸ਼ਤ ਨਹੀਂ, ਸਗੋਂ ਅਸਲ ਮਾਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।`,
-          ),
-          `${formatNumber(Number(solver.evidence["difference"] ?? 0))}`,
-        ),
-        ...sentenceWithMath(
-          localizedText(
-            parameters,
-            `So the required answer is ${renderedAnswer}.`,
-            `अतः आवश्यक उत्तर ${renderedAnswer} है।`,
-            `ਇਸ ਲਈ ਲੋੜੀਂਦਾ ਜਵਾਬ ${renderedAnswer} ਹੈ।`,
-          ),
-          parameters.language === "hi" ? `\\text{उत्तर}=${renderedAnswer}` : `\\text{ਜਵਾਬ}=${renderedAnswer}`,
-        ),
-      );
-      break;
   }
 
   return lines;
@@ -384,6 +323,13 @@ export function renderPct006Explanation(
   solver: Pct006SolverResult,
   _graph: Pct006ReasoningGraph,
 ): Pct006Explanation {
+  const change = parameters.taskKind === "compareAfterDifferentPercentageChanges";
+  if (change || parameters.taskKind === "crossBasePercentageComparison") {
+    return {
+      explanationId: parameters.explanationId,
+      lines: comparisonSteps(parameters, solver.evidence, change, formatNumber, mathJaxBlock),
+    };
+  }
   const localizedLines = renderLocalizedPct006Explanation(parameters, solver);
   if (localizedLines) {
     return {
@@ -512,19 +458,6 @@ export function renderPct006Explanation(
         ...sentenceWithMath(`So the required percentage change is ${renderedAnswer}.`, `\\text{Answer}=${renderedAnswer}`),
       );
       break;
-    case "compareAfterDifferentPercentageChanges":
-      lines.push(
-        ...sentenceWithMath(
-          `Apply the stated percentage change to each value separately.`,
-          `\\text{Final 1}=${formatNumber(Number(solver.evidence["final1"] ?? 0))},\\;\\text{Final 2}=${formatNumber(Number(solver.evidence["final2"] ?? 0))}`,
-        ),
-        ...sentenceWithMath(
-          `Now compare the two final values.`,
-          `\\text{Difference}=${formatNumber(Number(solver.evidence["difference"] ?? 0))}`,
-        ),
-        ...sentenceWithMath(`So the required comparison is ${renderedAnswer}.`, `\\text{Answer}=${renderedAnswer}`),
-      );
-      break;
     case "chainPercentageComparison":
       lines.push(
         ...sentenceWithMath(
@@ -549,19 +482,6 @@ export function renderPct006Explanation(
           String(solver.mathJax["core"] ?? ""),
         ),
         ...sentenceWithMath(`So the required result is ${renderedAnswer}.`, `\\text{Answer}=${renderedAnswer}`),
-      );
-      break;
-    case "crossBasePercentageComparison":
-      lines.push(
-        ...sentenceWithMath(
-          `When the totals are different, convert each percentage into its actual value first.`,
-          `\\text{Actual 1}=${formatNumber(Number(solver.evidence["actual1"] ?? 0))},\\;\\text{Actual 2}=${formatNumber(Number(solver.evidence["actual2"] ?? 0))}`,
-        ),
-        ...sentenceWithMath(
-          `Now compare the actual values, not the percentages alone.`,
-          `\\text{Difference}=${formatNumber(Number(solver.evidence["difference"] ?? 0))}`,
-        ),
-        ...sentenceWithMath(`So the required answer is ${renderedAnswer}.`, `\\text{Answer}=${renderedAnswer}`),
       );
       break;
   }

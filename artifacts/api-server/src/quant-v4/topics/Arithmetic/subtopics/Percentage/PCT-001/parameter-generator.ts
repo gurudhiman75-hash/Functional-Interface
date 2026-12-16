@@ -180,7 +180,9 @@ function constrainVariables(
   if (taskKind === "reverseIncrease") {
     const percentageRate = variableDomain("percentageRate", difficulty, `${seed}:rate`);
     output.percentageRate = percentageRate;
-    const originalValue = pick([100, 200, 300, 400, 500, 600, 800, 1000, 1200, 1500, 2000, 2500, 3000, 4000, 5000, 10000], `${seed}:orig`);
+    const originalValue = /monthly salary/i.test(template)
+      ? pick([18000, 20000, 25000, 30000, 36000, 40000, 48000, 50000, 60000], `${seed}:salary`)
+      : pick([100, 200, 300, 400, 500, 600, 800, 1000, 1200, 1500, 2000, 2500, 3000, 4000, 5000, 10000], `${seed}:orig`);
     output.finalValue = Math.round(originalValue * (100 + percentageRate) / 100);
   }
   if (taskKind === "reverseDecrease") {
@@ -267,7 +269,15 @@ function constrainVariables(
     const multiplier = pick([1, 2, 3, 4, 5], `${seed}:mult`);
     output.totalMixture = denom * multiplier * 10;
   }
-  if (taskKind === "addSolute" || taskKind === "addPureComponent") {
+  if (taskKind === "addSolute") {
+    // Keep brine below saturation and give every case an integral added mass.
+    const [start, end] = pick([[5, 10], [5, 20], [10, 20], [10, 25], [15, 20], [15, 25], [20, 25]] as const, seed + ":brine");
+    output.percentageRate = start;
+    output.newRate = end;
+    const unit = (100 - end) / gcd(end - start, 100 - end);
+    output.totalMixture = unit * pick([2, 3, 4, 5, 6, 8], seed + ":mass");
+  }
+  if (taskKind === "addPureComponent") {
     const percentageRate = variableDomain("percentageRate", difficulty, `${seed}:rate`);
     const newRate = chooseGreaterThan("newRate", Number(percentageRate), difficulty, `${seed}:strengthen`);
     output.percentageRate = percentageRate;

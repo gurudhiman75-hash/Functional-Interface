@@ -148,8 +148,8 @@ export const PCT_007_EXTRA_DEFINITIONS: Pct007ExtraDefinition[] = [
       return {
         value, evidence: { scoreGap: gap },
         steps: [
-          tag("The pass mark is the same for both students, so the gap between their scores is the sum of the shortfall and the extra marks: " + f(x) + " + " + f(y) + ".", "उत्तीर्ण अंक दोनों विद्यार्थियों के लिए समान है, इसलिए उनके अंकों का अंतर कमी और अधिक अंकों के योग " + f(x) + " + " + f(y) + " के बराबर है।", "ਪਾਸ ਅੰਕ ਦੋਵਾਂ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਇੱਕੋ ਹੈ, ਇਸ ਲਈ ਉਨ੍ਹਾਂ ਦੇ ਅੰਕਾਂ ਦਾ ਫ਼ਰਕ ਘਾਟ ਅਤੇ ਵਾਧੂ ਅੰਕਾਂ ਦੇ ਜੋੜ " + f(x) + " + " + f(y) + " ਦੇ ਬਰਾਬਰ ਹੈ।", `${f(b)}\\%-${f(a)}\\%=${f(b - a)}\\%=${f(gap)}`),
-          tag(f(b - a) + "% of the total is " + f(gap) + ", so find the whole.", "कुल अंकों का " + f(b - a) + "% = " + f(gap) + " है, इसलिए पूरे अंक निकालिए।", "ਕੁੱਲ ਅੰਕਾਂ ਦਾ " + f(b - a) + "% = " + f(gap) + " ਹੈ, ਇਸ ਲਈ ਪੂਰੇ ਅੰਕ ਪਤਾ ਕਰੋ।", `\\text{Total}=\\frac{${f(gap)}}{${f(b - a)}}\\times100=${f(value)}`),
+          tag("The pass mark is the same for both students, so the gap between their scores is the sum of the shortfall and the extra marks: " + f(x) + " + " + f(y) + ".", "उत्तीर्ण अंक दोनों विद्यार्थियों के लिए समान है, इसलिए उनके अंकों का अंतर कमी और अधिक अंकों के योग " + f(x) + " + " + f(y) + " के बराबर है।", "ਪਾਸ ਅੰਕ ਦੋਵਾਂ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਇੱਕੋ ਹੈ, ਇਸ ਲਈ ਉਨ੍ਹਾਂ ਦੇ ਅੰਕਾਂ ਦਾ ਫ਼ਰਕ ਘਾਟ ਅਤੇ ਵਾਧੂ ਅੰਕਾਂ ਦੇ ਜੋੜ " + f(x) + " + " + f(y) + " ਦੇ ਬਰਾਬਰ ਹੈ।", `${f(b)}\\%-${f(a)}\\%=${f(b - a)}\\%,\\quad ${f(x)}+${f(y)}=${f(gap)}`),
+          tag(f(b - a) + "% of the total is " + f(gap) + ", so find the whole.", "कुल अंकों का " + f(b - a) + "% भाग " + f(gap) + " अंक है। इससे कुल अंक निकालें।", "ਕੁੱਲ ਅੰਕਾਂ ਦਾ " + f(b - a) + "% ਹਿੱਸਾ " + f(gap) + " ਅੰਕ ਹੈ। ਇਸ ਤੋਂ ਕੁੱਲ ਅੰਕ ਕੱਢੋ।", `\\text{Total}=\\frac{${f(gap)}}{${f(b - a)}}\\times100=${f(value)}`),
         ],
       };
     },

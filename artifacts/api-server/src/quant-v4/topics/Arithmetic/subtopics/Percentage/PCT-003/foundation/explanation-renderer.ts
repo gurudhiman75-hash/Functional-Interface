@@ -1,3 +1,4 @@
+import { quantityName } from "../../quantity-name";
 import { composeEducationalExplanation, renderEducationalExplanation, type ChapterOwnedEducationalStep } from "../../../../../../shared/education";
 import { formatNumber, mathJaxBlock } from "./math";
 import type { Pct003Explanation, Pct003Parameters, Pct003ReasoningGraph, Pct003SolverResult } from "./types";
@@ -105,7 +106,7 @@ function renderLocalizedPct003Explanation(parameters: Pct003Parameters, solver: 
         ...sentenceWithMath(
           localizedText(
             parameters,
-            `Therefore the new ${wholeLabel} is ${displayValue(parameters, solver.numericAnswer ?? 0)}.`,
+            `Therefore the new ${quantityName(wholeLabel)} is ${displayValue(parameters, solver.numericAnswer ?? 0)}.`,
             `अतः नया ${wholeLabel} ${displayValue(parameters, solver.numericAnswer ?? 0)} है।`,
             `ਇਸ ਲਈ ਨਵਾਂ ${wholeLabel} ${displayValue(parameters, solver.numericAnswer ?? 0)} ਹੈ।`,
           ),
@@ -173,7 +174,7 @@ function renderLocalizedPct003Explanation(parameters: Pct003Parameters, solver: 
       break;
     case "repeatedPercentageIncrease":
       lines.push(
-        ...sentenceWithMath(localizedText(parameters, `After the first increase of ${formatNumber(rate1)}%, the new ${wholeLabel} is ${formatNumber(100 + rate1)}% of the original ${wholeLabel}.`, `पहली ${formatNumber(rate1)}% वृद्धि के बाद ${wholeLabel}, अपने मूल मान का ${formatNumber(100 + rate1)}% हो जाता है।`, `ਪਹਿਲੇ ${formatNumber(rate1)}% ਵਾਧੇ ਤੋਂ ਬਾਅਦ ${wholeLabel}, ਆਪਣੇ ਮੂਲ ਮਾਨ ਦਾ ${formatNumber(100 + rate1)}% ਬਣ ਜਾਂਦਾ ਹੈ।`), `${formatNumber(originalValue)}\\times\\frac{${formatNumber(100 + rate1)}}{100}=${formatNumber(afterFirstValue)}`),
+        ...sentenceWithMath(localizedText(parameters, `After the first increase of ${formatNumber(rate1)}%, the new ${quantityName(wholeLabel)} is ${formatNumber(100 + rate1)}% of the original ${wholeLabel}.`, `पहली ${formatNumber(rate1)}% वृद्धि के बाद ${wholeLabel}, अपने मूल मान का ${formatNumber(100 + rate1)}% हो जाता है।`, `ਪਹਿਲੇ ${formatNumber(rate1)}% ਵਾਧੇ ਤੋਂ ਬਾਅਦ ${wholeLabel}, ਆਪਣੇ ਮੂਲ ਮਾਨ ਦਾ ${formatNumber(100 + rate1)}% ਬਣ ਜਾਂਦਾ ਹੈ।`), `${formatNumber(originalValue)}\\times\\frac{${formatNumber(100 + rate1)}}{100}=${formatNumber(afterFirstValue)}`),
         ...sentenceWithMath(localizedText(parameters, `Now apply the second increase of ${formatNumber(rate2)}% to this new value.`, `अब इस नए मान पर दूसरी ${formatNumber(rate2)}% वृद्धि लागू कीजिए।`, `ਹੁਣ ਇਸ ਨਵੇਂ ਮਾਨ ਉੱਤੇ ਦੂਜਾ ${formatNumber(rate2)}% ਵਾਧਾ ਲਾਗੂ ਕਰੋ।`), `${formatNumber(afterFirstValue)}\\times\\frac{${formatNumber(100 + rate2)}}{100}=${formatNumber(solver.numericAnswer ?? 0)}`),
         ...sentenceWithMath(localizedText(parameters, `Therefore the ${wholeLabel} after both increases is ${displayValue(parameters, solver.numericAnswer ?? 0)}.`, `अतः दोनों वृद्धियों के बाद ${wholeLabel} ${displayValue(parameters, solver.numericAnswer ?? 0)} है।`, `ਇਸ ਲਈ ਦੋਵੇਂ ਵਾਧਿਆਂ ਤੋਂ ਬਾਅਦ ${wholeLabel} ${displayValue(parameters, solver.numericAnswer ?? 0)} ਹੈ।`), parameters.language === "hi" ? `\\text{अंतिम मान}=${renderedAnswer}` : `\\text{ਅੰਤਿਮ ਮਾਨ}=${renderedAnswer}`),
       );
@@ -205,13 +206,13 @@ function renderLocalizedPct003Explanation(parameters: Pct003Parameters, solver: 
     case "requiredIncrease":
       if (currentValue === targetValue) {
         lines.push(
-          ...sentenceWithMath(localizedText(parameters, `The current ${wholeLabel} is already equal to the target ${wholeLabel}.`, `वर्तमान ${wholeLabel} पहले से ही लक्ष्य ${wholeLabel} के बराबर है।`, `ਮੌਜੂਦਾ ${wholeLabel} ਪਹਿਲਾਂ ਹੀ ਨਿਸ਼ਾਨੇ ਵਾਲੇ ${wholeLabel} ਦੇ ਬਰਾਬਰ ਹੈ।`), `${displayValue(parameters, currentValue)}=${displayValue(parameters, targetValue)}`),
+          ...sentenceWithMath(localizedText(parameters, `The current ${quantityName(wholeLabel)} is already equal to the target ${wholeLabel}.`, `वर्तमान ${wholeLabel} पहले से ही लक्ष्य ${wholeLabel} के बराबर है।`, `ਮੌਜੂਦਾ ${wholeLabel} ਪਹਿਲਾਂ ਹੀ ਨਿਸ਼ਾਨੇ ਵਾਲੇ ${wholeLabel} ਦੇ ਬਰਾਬਰ ਹੈ।`), `${displayValue(parameters, currentValue)}=${displayValue(parameters, targetValue)}`),
           ...sentenceWithMath(localizedText(parameters, "So no increase is required.", "अतः किसी वृद्धि की आवश्यकता नहीं है।", "ਇਸ ਲਈ ਕਿਸੇ ਵਾਧੇ ਦੀ ਲੋੜ ਨਹੀਂ ਹੈ।"), `0\\%`),
           ...sentenceWithMath(localizedText(parameters, "Therefore the required percentage increase is 0%.", "अतः आवश्यक प्रतिशत वृद्धि 0% है।", "ਇਸ ਲਈ ਲੋੜੀਂਦੀ ਪ੍ਰਤੀਸ਼ਤ ਵਾਧਾ 0% ਹੈ।"), parameters.language === "hi" ? `\\text{आवश्यक वृद्धि}=0\\%` : `\\text{ਲੋੜੀਂਦਾ ਵਾਧਾ}=0\\%`),
         );
       } else {
         lines.push(
-          ...sentenceWithMath(localizedText(parameters, `First find how much extra ${wholeLabel} is needed to reach the target.`, `पहले लक्ष्य तक पहुँचने के लिए आवश्यक अतिरिक्त ${wholeLabel} ज्ञात कीजिए।`, `ਪਹਿਲਾਂ ਨਿਸ਼ਾਨੇ ਤੱਕ ਪਹੁੰਚਣ ਲਈ ਲੋੜੀਂਦੀ ਵਾਧੂ ${wholeLabel} ਕੱਢੋ।`), `${formatNumber(targetValue)}-${formatNumber(currentValue)}=${formatNumber(neededAmount)}`),
+          ...sentenceWithMath(localizedText(parameters, `Subtract the current ${quantityName(wholeLabel)} from the target to find the increase needed.`, `पहले लक्ष्य तक पहुँचने के लिए आवश्यक अतिरिक्त ${wholeLabel} ज्ञात कीजिए।`, `ਪਹਿਲਾਂ ਨਿਸ਼ਾਨੇ ਤੱਕ ਪਹੁੰਚਣ ਲਈ ਲੋੜੀਂਦੀ ਵਾਧੂ ${wholeLabel} ਕੱਢੋ।`), `${formatNumber(targetValue)}-${formatNumber(currentValue)}=${formatNumber(neededAmount)}`),
           ...sentenceWithMath(localizedText(parameters, `Now compare this extra amount with the current ${wholeLabel}.`, `अब इस अतिरिक्त मात्रा की तुलना वर्तमान ${wholeLabel} से कीजिए।`, `ਹੁਣ ਇਸ ਵਾਧੂ ਮਾਤਰਾ ਦੀ ਤੁਲਨਾ ਮੌਜੂਦਾ ${wholeLabel} ਨਾਲ ਕਰੋ।`), `\\frac{${formatNumber(neededAmount)}}{${formatNumber(currentValue)}}\\times100=${percent(solver.numericAnswer ?? 0)}`),
           ...sentenceWithMath(localizedText(parameters, `Therefore the required percentage increase is ${formatNumber(solver.numericAnswer ?? 0)}%.`, `अतः आवश्यक प्रतिशत वृद्धि ${formatNumber(solver.numericAnswer ?? 0)}% है।`, `ਇਸ ਲਈ ਲੋੜੀਂਦੀ ਪ੍ਰਤੀਸ਼ਤ ਵਾਧਾ ${formatNumber(solver.numericAnswer ?? 0)}% ਹੈ।`), parameters.language === "hi" ? `\\text{आवश्यक वृद्धि}=${renderedAnswer}` : `\\text{ਲੋੜੀਂਦਾ ਵਾਧਾ}=${renderedAnswer}`),
         );
@@ -295,7 +296,7 @@ export function renderPct003Explanation(
           `\\text{New ${wholeLabel}}=${formatNumber(originalValue)}\\times\\frac{${formatNumber(100 + increaseRate)}}{100}=${formatNumber(solver.numericAnswer ?? 0)}`,
         ),
         ...sentenceWithMath(
-          `Therefore the new ${wholeLabel} is ${displayValue(parameters, solver.numericAnswer ?? 0)}.`,
+          `Therefore the new ${quantityName(wholeLabel)} is ${displayValue(parameters, solver.numericAnswer ?? 0)}.`,
           `\\text{New ${wholeLabel}}=${renderedAnswer}`,
         ),
       );
@@ -432,7 +433,7 @@ export function renderPct003Explanation(
       if (currentValue === targetValue) {
         lines.push(
           ...sentenceWithMath(
-            `The current ${wholeLabel} is already equal to the target ${wholeLabel}.`,
+            `The current ${quantityName(wholeLabel)} is already equal to the target ${wholeLabel}.`,
             `${displayValue(parameters, currentValue)}=${displayValue(parameters, targetValue)}`,
           ),
           ...sentenceWithMath(
@@ -447,7 +448,7 @@ export function renderPct003Explanation(
       } else {
         lines.push(
           ...sentenceWithMath(
-            `First find how much extra ${wholeLabel} is needed to reach the target.`,
+            `Subtract the current ${quantityName(wholeLabel)} from the target to find the increase needed.`,
             `\\text{Needed amount}=${formatNumber(targetValue)}-${formatNumber(currentValue)}=${formatNumber(neededAmount)}`,
           ),
           ...sentenceWithMath(

@@ -74,11 +74,11 @@
         "difficulty": "Medium"
       },
       "PCT-QL-024": {
-        "template": "{wholeLabel} का {knownRate}% {knownValue} है। उसी {wholeLabel} का {targetRate}% कितना होगा?",
+        "template": "{wholeLabel} का {knownRate}% ₹{knownValue} है। उसी {wholeLabel} का {targetRate}% कितना होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-025": {
-        "template": "एक स्कूल में कुल {wholeLabel} का {knownRate}% {knownValue} है। उसी कुल का {targetRate}% कितना होगा?",
+        "template": "एक विद्यालय में वरिष्ठ कक्षाओं के {knownValue} विद्यार्थी कुल {wholeLabel} का {knownRate}% हैं। कुल संख्या के {targetRate}% में कितने विद्यार्थी होंगे?",
         "difficulty": "Medium"
       },
       "PCT-QL-026": {
@@ -202,11 +202,11 @@
         "difficulty": "Medium"
       },
       "PCT-QL-030": {
-        "template": "यदि {knownValue}, {wholeLabel} का {knownRate}% है, तो उसी कुल का {targetValue} कितने प्रतिशत है?",
+        "template": "यदि ₹{knownValue}, {wholeLabel} का {knownRate}% है, तो उसी कुल का ₹{targetValue} कितने प्रतिशत है?",
         "difficulty": "Medium"
       },
       "PCT-QL-031": {
-        "template": "यदि {wholeLabel} का {knownRate}% {knownValue} है, तो {targetValue} उसी कुल का कितने प्रतिशत है?",
+        "template": "एक पुस्तकालय से दी गई {knownValue} {wholeLabel} उसके संग्रह का {knownRate}% हैं। इसी संग्रह की {targetValue} {wholeLabel} कितने प्रतिशत होंगी?",
         "difficulty": "Medium"
       },
       "PCT-QL-032": {
@@ -334,11 +334,11 @@
         "difficulty": "Easy"
       },
       "PCT-QL-037": {
-        "template": "यदि बैटरी चार्ज का {knownRate}% {partLabel} है, तो {complementLabel} का प्रतिशत ज्ञात कीजिए।",
+        "template": "एक फ़ोन की बैटरी पूरी भरी थी। उसका {knownRate}% चार्ज {partLabel} है। {complementLabel} चार्ज मूल चार्ज का कितना प्रतिशत है?",
         "difficulty": "Easy"
       },
       "PCT-QL-038": {
-        "template": "यदि स्टॉक का {knownRate}% {partLabel} है, तो {complementLabel} का प्रतिशत ज्ञात कीजिए।",
+        "template": "दुकान में कुल स्टॉक का {knownRate}% हिस्सा {partLabel} है। {complementLabel} हिस्सा कुल स्टॉक का कितना प्रतिशत है?",
         "difficulty": "Medium"
       },
       "PCT-QL-101": {
@@ -350,35 +350,35 @@
         "difficulty": "Easy"
       },
       "PCT-QL-103": {
-        "template": "यदि {knownRate}% {partLabel} हैं, तो {complementLabel} का प्रतिशत ज्ञात कीजिए।",
+        "template": "पिछले सप्ताह भर्ती हुए रोगियों में से {knownRate}% {partLabel} हैं। अभी तक {complementLabel} रोगियों का प्रतिशत कितना है?",
         "difficulty": "Easy"
       },
       "PCT-QL-104": {
-        "template": "यदि जल-आपूर्ति का {knownRate}% {partLabel} है, तो {complementLabel} का प्रतिशत ज्ञात कीजिए।",
+        "template": "एक गाँव में दिन के लिए मिले पानी का {knownRate}% {partLabel} है। {complementLabel} पानी कुल मात्रा का कितना प्रतिशत है?",
         "difficulty": "Medium"
       },
       "PCT-QL-105": {
-        "template": "यदि अभ्यर्थियों में से {knownRate}% {partLabel} हैं, तो {complementLabel} का प्रतिशत ज्ञात कीजिए।",
+        "template": "परीक्षा देने वाले अभ्यर्थियों में से {knownRate}% {partLabel} हैं। कितने प्रतिशत अभ्यर्थी {complementLabel} हैं?",
         "difficulty": "Easy"
       },
       "PCT-QL-106": {
-        "template": "यदि {knownRate}% {partLabel} है, तो {complementLabel} का प्रतिशत ज्ञात कीजिए।",
+        "template": "यदि {knownRate}% सीटें {partLabel} हैं, तो कितने प्रतिशत सीटें {complementLabel} हैं?",
         "difficulty": "Easy"
       },
       "PCT-QL-107": {
-        "template": "यदि {knownRate}% {partLabel} है, तो {complementLabel} का प्रतिशत ज्ञात कीजिए।",
+        "template": "यदि {knownRate}% मत {partLabel} हैं, तो कितने प्रतिशत मत {complementLabel} हैं?",
         "difficulty": "Medium"
       },
       "PCT-QL-108": {
-        "template": "यदि {knownRate}% {partLabel} है, तो {complementLabel} का प्रतिशत ज्ञात कीजिए।",
+        "template": "यदि {knownRate}% फ़ॉर्म {partLabel} हैं, तो कितने प्रतिशत फ़ॉर्म {complementLabel} हैं?",
         "difficulty": "Medium"
       },
       "PCT-QL-109": {
-        "template": "यदि {knownRate}% {partLabel} हैं, तो {complementLabel} का प्रतिशत ज्ञात कीजिए।",
+        "template": "यदि {knownRate}% आवेदक {partLabel} हैं, तो कितने प्रतिशत आवेदक {complementLabel} हैं?",
         "difficulty": "Easy"
       },
       "PCT-QL-110": {
-        "template": "यदि {knownRate}% {partLabel} है, तो {complementLabel} का प्रतिशत ज्ञात कीजिए।",
+        "template": "यदि {knownRate}% पार्सल {partLabel} हैं, तो कितने प्रतिशत पार्सल {complementLabel} हैं?",
         "difficulty": "Medium"
       }
     }
@@ -426,7 +426,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-116": {
-        "template": "एक स्कूल परिणाम में {rate1}% विद्यार्थी {partLabel} हैं और {rate2}% {otherLabel} हैं। दोनों हिस्सों का अंतर ज्ञात कीजिए।",
+        "template": "एक स्कूल में पंजीकृत विद्यार्थियों में से {rate1}% {partLabel} और {rate2}% {otherLabel} हुए। बाकी अनुपस्थित थे। दोनों दरों में कितने प्रतिशत अंकों का अंतर है?",
         "difficulty": "Easy"
       },
       "PCT-QL-117": {
@@ -462,7 +462,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-043": {
-        "template": "कुल {totalValue} {wholeLabel} के स्टॉक में {targetRate}% {targetLabel}, {otherRate}% {otherLabel} और {thirdRate}% {thirdLabel} हैं। {targetLabel} की संख्या ज्ञात कीजिए।",
+        "template": "एक गोदाम के {wholeLabel} में {totalValue} इकाइयाँ हैं। इनमें {targetRate}% {targetLabel}, {otherRate}% {otherLabel} और {thirdRate}% {thirdLabel} हैं। कितनी इकाइयाँ भेजने के लिए तैयार हैं?",
         "difficulty": "Medium"
       },
       "PCT-QL-044": {
@@ -474,7 +474,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-122": {
-        "template": "कुल {totalValue} {wholeLabel} वाले एक स्कूल में {targetRate}% {targetLabel}, {otherRate}% {otherLabel} और {thirdRate}% {thirdLabel} हैं। {targetLabel} की संख्या ज्ञात कीजिए।",
+        "template": "एक विद्यालय में कुल {totalValue} {wholeLabel} हैं। कुल संख्या में {targetRate}% वरिष्ठ कक्षाओं की {targetLabel}, {otherRate}% वरिष्ठ कक्षाओं के {otherLabel} और {thirdRate}% {thirdLabel} हैं। वरिष्ठ कक्षाओं में कितनी लड़कियाँ हैं?",
         "difficulty": "Easy"
       },
       "PCT-QL-123": {
@@ -610,7 +610,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-144": {
-        "template": "एक स्कूल में {totalValue} {wholeLabel} हैं। यदि {rate1}% {otherLabel}, {rate2}% {thirdLabel} और {targetRate}% {targetLabel} हैं, तो {targetLabel} की संख्या ज्ञात कीजिए।",
+        "template": "एक स्कूल में {totalValue} {wholeLabel} हैं। कुल संख्या में {rate1}% घर से आने वाले {otherLabel}, {rate2}% घर से आने वाली {thirdLabel} और {targetRate}% {targetLabel} हैं। छात्रावास में कितने विद्यार्थी रहते हैं?",
         "difficulty": "Medium"
       },
       "PCT-QL-145": {

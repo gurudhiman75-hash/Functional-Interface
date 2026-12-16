@@ -213,15 +213,15 @@ function arithmeticChain(taskKind: string, evidence: ExplanationEvidence): strin
     case "decreaseNewValue":
       return [`${n("baseValue")}\\times\\frac{100-${n("percentageRate")}}{100}`, `${n("baseValue")}\\times\\frac{${100 - n("percentageRate")}}{100}`, result];
     case "reverseIncrease":
-      return [`100+${n("percentageRate")}=${100 + n("percentageRate")}\\%`, `\\frac{${n("finalValue")}\\times100}{${100 + n("percentageRate")}}`, result];
+      return [`100\\%+${n("percentageRate")}\\%=${100 + n("percentageRate")}\\%`, `\\frac{${n("finalValue")}\\times100}{${100 + n("percentageRate")}}`, result];
     case "reverseDecrease":
-      return [`100-${n("percentageRate")}=${100 - n("percentageRate")}\\%`, `\\frac{${n("finalValue")}\\times100}{${100 - n("percentageRate")}}`, result];
+      return [`100\\%-${n("percentageRate")}\\%=${100 - n("percentageRate")}\\%`, `\\frac{${n("finalValue")}\\times100}{${100 - n("percentageRate")}}`, result];
     case "increaseByAmount":
-      return [`${n("percentageRate")}\\%=${n("value")}`, `\\frac{${n("value")}\\times100}{${n("percentageRate")}}`, result];
+      return [`${n("percentageRate")}\\%\\longrightarrow ${n("value")}`, `\\frac{${n("value")}\\times100}{${n("percentageRate")}}`, result];
     case "percentOfKnownNumber":
-      return [`${n("rate1")}\\%=${n("value1")}`, `${n("rate2")}\\%=\\frac{${n("value1")}\\times${n("rate2")}}{${n("rate1")}}`, result];
+      return [`${n("rate1")}\\%\\longrightarrow ${n("value1")}`, `${n("rate2")}\\%\\longrightarrow \\frac{${n("value1")}\\times${n("rate2")}}{${n("rate1")}}`, result];
     case "differenceOfPercents":
-      return [`|${n("rate1")}-${n("rate2")}|\\%=${n("value")}`, `\\frac{${n("value")}\\times100}{|${n("rate1")}-${n("rate2")}|}`, result];
+      return [`|${n("rate1")}-${n("rate2")}|\\%\\longrightarrow ${n("value")}`, `\\frac{${n("value")}\\times100}{|${n("rate1")}-${n("rate2")}|}`, result];
     case "restoreAfterDecrease":
       return [`\\text{Remaining}=100-${n("percentageRate")}=${100 - n("percentageRate")}`, `\\frac{${n("percentageRate")}\\times100}{${100 - n("percentageRate")}}`, result];
     case "successiveIncrease":
@@ -267,7 +267,7 @@ function arithmeticChain(taskKind: string, evidence: ExplanationEvidence): strin
     case "partToTotal":
       return [`\\text{Known part}=${100 - n("rate1")}\\%`, `\\frac{${n("value")}\\times100}{${100 - n("rate1")}}`, result];
     case "complementOfTotal":
-      return [`100-${n("percentageRate")}=${100 - n("percentageRate")}\\%`, `\\frac{${n("totalPopulation")}\\times${100 - n("percentageRate")}}{100}`, result];
+      return [`100\\%-${n("percentageRate")}\\%=${100 - n("percentageRate")}\\%`, `\\frac{${n("totalPopulation")}\\times${100 - n("percentageRate")}}{100}`, result];
     case "moreMarksBase":
       return [`100+${n("rate1")}=${100 + n("rate1")}\\%`, `\\frac{${n("marks")}\\times100}{${100 + n("rate1")}}`, result];
     case "twoShareRemainder": {
@@ -285,7 +285,7 @@ function arithmeticChain(taskKind: string, evidence: ExplanationEvidence): strin
     case "dryFromFresh":
       return [`\\text{Solid matter}=\\frac{${100 - n("waterRate")}}{100}\\times${n("totalQuantity")}`, `\\text{Dry weight}=\\frac{${n("totalQuantity")}\\times${100 - n("waterRate")}}{${100 - n("dryWaterRate")}}`, result];
     case "addSolute":
-      return [`\\text{Water}=\\frac{${100 - n("percentageRate")}}{100}\\times${n("totalMixture")}`, `\\text{Final volume}=\\frac{${n("totalMixture")}\\times${100 - n("percentageRate")}}{${100 - n("newRate")}}`, `\\text{Solute added}=\\text{Final volume}-${n("totalMixture")}=${answer}`];
+      return [`\\text{Water}=\\frac{${100 - n("percentageRate")}}{100}\\times${n("totalMixture")}`, `M=\\frac{${n("totalMixture")}\\times${100 - n("percentageRate")}}{${100 - n("newRate")}}`, `\\text{Solute added}=M-${n("totalMixture")}=${answer}`];
     case "dilutedPercent":
       return [`\\text{Alcohol}=\\frac{${n("percentageRate")}}{100}\\times${n("totalMixture")}`, `\\frac{${n("totalMixture")}\\times${n("percentageRate")}}{${n("totalMixture") + n("value")}}`, result];
     case "freshFromDry":
@@ -295,7 +295,7 @@ function arithmeticChain(taskKind: string, evidence: ExplanationEvidence): strin
     case "evaporationOriginal":
       return [`\\frac{${n("percentageRate")}}{100}W=\\frac{${n("newRate")}}{100}(W-${n("value")})`, `${n("percentageRate")}W=${n("newRate")}W-${n("newRate") * n("value")}`, result];
     case "alloyComplement":
-      return [`100-${n("percentageRate")}=${100 - n("percentageRate")}\\%`, `\\frac{${n("totalWeight")}\\times${100 - n("percentageRate")}}{100}`, result];
+      return [`100\\%-${n("percentageRate")}\\%=${100 - n("percentageRate")}\\%`, `\\frac{${n("totalWeight")}\\times${100 - n("percentageRate")}}{100}`, result];
     case "fractionalError":
       return [`\\text{Correct}=\\frac{${n("correctNumerator")}}{${n("correctDenominator")}},\\quad\\text{Wrong}=\\frac{${n("wrongNumerator")}}{${n("wrongDenominator")}}`, `\\left(\\frac{\\frac{${n("wrongNumerator")}}{${n("wrongDenominator")}}}{\\frac{${n("correctNumerator")}}{${n("correctDenominator")}}}-1\\right)100`, result];
     case "wrongMultiplier":

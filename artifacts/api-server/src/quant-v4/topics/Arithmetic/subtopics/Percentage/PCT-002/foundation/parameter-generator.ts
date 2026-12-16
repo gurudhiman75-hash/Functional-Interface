@@ -230,7 +230,7 @@ const SCENARIO_VARIABLE_OVERRIDES: Record<string, Partial<Pct002Variables>> = {
   "PCT-QL-046": { partLabel: "Candidate A", otherLabel: "Candidate B", thirdLabel: "Candidate C", complementLabel: "other candidates" },
   "PCT-QL-047": { partLabel: "passed", otherLabel: "failed", thirdLabel: "absent", complementLabel: "compartment cases" },
   "PCT-QL-048": { wholeLabel: "people", targetLabel: "children", otherLabel: "men", thirdLabel: "women" },
-  "PCT-QL-050": { wholeLabel: "passengers", targetLabel: "other passengers", otherLabel: "daily commuters", thirdLabel: "students", fourthLabel: "senior citizens" },
+  "PCT-QL-050": { valuePrefix: "", wholeLabel: "passengers", targetLabel: "other passengers", otherLabel: "daily commuters", thirdLabel: "students", fourthLabel: "senior citizens" },
   "PCT-QL-051": { wholeLabel: "respondents", partLabel: "Option A" },
   "PCT-QL-052": { wholeLabel: "items", partLabel: "damaged" },
   "PCT-QL-053": { wholeLabel: "students", partLabel: "present" },
@@ -331,7 +331,7 @@ const SCENARIO_VARIABLE_OVERRIDES: Record<string, Partial<Pct002Variables>> = {
   "PCT-QL-147": { wholeLabel: "patients", targetLabel: "maternity cases", otherLabel: "general-ward patients", thirdLabel: "ICU patients" },
   "PCT-QL-148": { wholeLabel: "bags", targetLabel: "maize bags", otherLabel: "wheat bags", thirdLabel: "rice bags" },
   "PCT-QL-149": { wholeLabel: "respondents", targetLabel: "neutral respondents", otherLabel: "satisfied respondents", thirdLabel: "dissatisfied respondents" },
-  "PCT-QL-150": { wholeLabel: "parcels", targetLabel: "national parcels", otherLabel: "local parcels", thirdLabel: "regional parcels", fourthLabel: "express parcels" },
+  "PCT-QL-150": { valuePrefix: "", wholeLabel: "parcels", targetLabel: "national parcels", otherLabel: "local parcels", thirdLabel: "regional parcels", fourthLabel: "express parcels" },
 };
 
 const NON_ENGLISH_LABEL_ENTITY_MAP: Record<

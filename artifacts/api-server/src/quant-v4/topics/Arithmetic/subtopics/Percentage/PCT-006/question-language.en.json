@@ -1386,43 +1386,43 @@
         "difficulty": "Hard"
       },
       "PCT-QL-341": {
-        "template": "If {subjectA}'s salary is now Rs. {value1} and increases by {rate1}% while {subjectB}'s salary is now Rs. {value2} and increases by {rate2}%, whose final salary is higher and by how much?",
+        "template": "The monthly salaries of {subjectA} and {subjectB} are ₹{value1} and ₹{value2}, respectively. They receive raises of {rate1}% and {rate2}%, respectively. Who earns more after the raises, and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-342": {
-        "template": "If {subjectA} now has {value1} marks and decreases by {rate1}% while {subjectB} now has {value2} marks and decreases by {rate2}%, whose final score is higher and by how much?",
+        "template": "{subjectA} scored {value1} marks and {subjectB} scored {value2} marks. After rechecking, their scores fell by {rate1}% and {rate2}%, respectively. Who scored more after rechecking, and by how many marks?",
         "difficulty": "Hard"
       },
       "PCT-QL-343": {
-        "template": "If {subjectA} now has {value1} people and increases by {rate1}% while {subjectB} now has {value2} people and decreases by {rate2}%, which place has the higher final population and by how much?",
+        "template": "The population of {subjectA} rises by {rate1}% from {value1}, while that of {subjectB} falls by {rate2}% from {value2}. Which town now has more residents, and how many more?",
         "difficulty": "Hard"
       },
       "PCT-QL-344": {
-        "template": "If {subjectA} now produces {value1} units and decreases by {rate1}% while {subjectB} now produces {value2} units and increases by {rate2}%, which unit has the higher final output and by how much?",
+        "template": "Last month, {subjectA} produced {value1} units and {subjectB} produced {value2} units. This month, output fell by {rate1}% at {subjectA} and rose by {rate2}% at {subjectB}. Which produced more this month, and by how many units?",
         "difficulty": "Hard"
       },
       "PCT-QL-345": {
-        "template": "If {subjectA} is now priced at Rs. {value1} and increases by {rate1}% while {subjectB} is now priced at Rs. {value2} and increases by {rate2}%, which article has the higher final price and by how much?",
+        "template": "{subjectA} costs ₹{value1} and {subjectB} costs ₹{value2}. Their prices rise by {rate1}% and {rate2}%, respectively. Which article now costs more, and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-346": {
-        "template": "If {subjectA}'s present sales figure is Rs. {value1} and decreases by {rate1}% while {subjectB}'s present sales figure is Rs. {value2} and decreases by {rate2}%, whose final sales are higher and by how much?",
+        "template": "Sales at {subjectA} fell by {rate1}% from ₹{value1}. Sales at {subjectB} fell by {rate2}% from ₹{value2}. Which store had higher sales after the decline, and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-347": {
-        "template": "If {subjectA} now has {value1} students present and increases by {rate1}% while {subjectB} now has {value2} students present and decreases by {rate2}%, which section has the higher final attendance and by how much?",
+        "template": "Yesterday, {value1} students attended {subjectA} and {value2} attended {subjectB}. Today, attendance rose by {rate1}% in {subjectA} and fell by {rate2}% in {subjectB}. Which section had more students present today, and how many more?",
         "difficulty": "Hard"
       },
       "PCT-QL-348": {
-        "template": "If {subjectA} now has {value1} items in stock and decreases by {rate1}% while {subjectB} now has {value2} items and increases by {rate2}%, which warehouse has the higher final stock and by how much?",
+        "template": "{subjectA} held {value1} items and {subjectB} held {value2} items. Stock fell by {rate1}% at {subjectA} and rose by {rate2}% at {subjectB}. Which warehouse now holds more items, and how many more?",
         "difficulty": "Hard"
       },
       "PCT-QL-349": {
-        "template": "If {subjectA} now carries {value1} passengers and increases by {rate1}% while {subjectB} now carries {value2} passengers and increases by {rate2}%, which route carries more passengers finally and by how many?",
+        "template": "Passenger numbers on {subjectA} and {subjectB} were {value1} and {value2}, respectively. They increased by {rate1}% and {rate2}%, respectively. Which route now carries more passengers, and how many more?",
         "difficulty": "Hard"
       },
       "PCT-QL-350": {
-        "template": "If {subjectA} now uses {value1} units and decreases by {rate1}% while {subjectB} now uses {value2} units and decreases by {rate2}%, which block has the higher final usage and by how many units?",
+        "template": "Electricity consumption in {subjectA} fell by {rate1}% from {value1} units. In {subjectB} it fell by {rate2}% from {value2} units. Which block now uses more electricity, and by how many units?",
         "difficulty": "Hard"
       }
     }

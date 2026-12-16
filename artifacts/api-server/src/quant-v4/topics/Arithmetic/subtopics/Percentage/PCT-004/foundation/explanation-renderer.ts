@@ -1,3 +1,4 @@
+import { quantityName } from "../../quantity-name";
 import { getFractionEquivalent } from "../../../../../../shared/percentage/fraction-equivalent-service";
 import { formatNumber, mathJaxBlock } from "./math";
 import type { Pct004Explanation, Pct004Parameters, Pct004ReasoningGraph, Pct004SolverResult } from "./types";
@@ -87,7 +88,7 @@ function renderLocalizedPct004Explanation(parameters: Pct004Parameters, solver: 
         ...sentenceWithMath(localizedText(parameters, `Decrease = ${formatNumber(decreaseRate)}%. So the remaining value is ${formatNumber(remainingPercent)}% of the original.`, `कमी = ${formatNumber(decreaseRate)}% है। इसलिए शेष मान मूल का ${formatNumber(remainingPercent)}% है।`, `ਘਟਾਉ = ${formatNumber(decreaseRate)}% ਹੈ। ਇਸ ਲਈ ਬਚਿਆ ਮਾਨ ਮੂਲ ਦਾ ${formatNumber(remainingPercent)}% ਹੈ।`), `100\\%-${percent(decreaseRate)}=${percent(remainingPercent)}`),
         ...fractionShortcut(parameters, remainingPercent),
         ...sentenceWithMath(localizedText(parameters, `Now take ${formatNumber(remainingPercent)}% of the original ${wholeLabel}.`, `अब मूल ${wholeLabel} का ${formatNumber(remainingPercent)}% ज्ञात कीजिए।`, `ਹੁਣ ਮੂਲ ${wholeLabel} ਦਾ ${formatNumber(remainingPercent)}% ਕੱਢੋ।`), `${formatNumber(originalValue)}\\times\\frac{${formatNumber(remainingPercent)}}{100}=${formatNumber(solver.numericAnswer ?? 0)}`),
-        ...sentenceWithMath(localizedText(parameters, `So the new ${wholeLabel} is ${displayValue(parameters, solver.numericAnswer ?? 0)}.`, `अतः नया ${wholeLabel} ${displayValue(parameters, solver.numericAnswer ?? 0)} है।`, `ਇਸ ਲਈ ਨਵਾਂ ${wholeLabel} ${displayValue(parameters, solver.numericAnswer ?? 0)} ਹੈ।`), parameters.language === "hi" ? `\\text{नया मान}=${renderedAnswer}` : `\\text{ਨਵਾਂ ਮਾਨ}=${renderedAnswer}`),
+        ...sentenceWithMath(localizedText(parameters, `So the new ${quantityName(wholeLabel)} is ${displayValue(parameters, solver.numericAnswer ?? 0)}.`, `अतः नया ${wholeLabel} ${displayValue(parameters, solver.numericAnswer ?? 0)} है।`, `ਇਸ ਲਈ ਨਵਾਂ ${wholeLabel} ${displayValue(parameters, solver.numericAnswer ?? 0)} ਹੈ।`), parameters.language === "hi" ? `\\text{नया मान}=${renderedAnswer}` : `\\text{ਨਵਾਂ ਮਾਨ}=${renderedAnswer}`),
       );
       break;
     case "decreaseAmount":
@@ -117,7 +118,7 @@ function renderLocalizedPct004Explanation(parameters: Pct004Parameters, solver: 
       break;
     case "successiveDecrease":
       lines.push(
-        ...sentenceWithMath(localizedText(parameters, `After the first decrease of ${formatNumber(rate1)}%, the new ${wholeLabel} is ${formatNumber(100 - rate1)}% of the original ${wholeLabel}.`, `पहली ${formatNumber(rate1)}% कमी के बाद ${wholeLabel}, अपने मूल मान का ${formatNumber(100 - rate1)}% रह जाता है।`, `ਪਹਿਲੀ ${formatNumber(rate1)}% ਘਟਾਉ ਤੋਂ ਬਾਅਦ ${wholeLabel}, ਆਪਣੇ ਮੂਲ ਮਾਨ ਦਾ ${formatNumber(100 - rate1)}% ਰਹਿ ਜਾਂਦਾ ਹੈ।`), `${formatNumber(originalValue)}\\times\\frac{${formatNumber(100 - rate1)}}{100}=${formatNumber(afterFirstValue)}`),
+        ...sentenceWithMath(localizedText(parameters, `After the first decrease of ${formatNumber(rate1)}%, the new ${quantityName(wholeLabel)} is ${formatNumber(100 - rate1)}% of the original ${wholeLabel}.`, `पहली ${formatNumber(rate1)}% कमी के बाद ${wholeLabel}, अपने मूल मान का ${formatNumber(100 - rate1)}% रह जाता है।`, `ਪਹਿਲੀ ${formatNumber(rate1)}% ਘਟਾਉ ਤੋਂ ਬਾਅਦ ${wholeLabel}, ਆਪਣੇ ਮੂਲ ਮਾਨ ਦਾ ${formatNumber(100 - rate1)}% ਰਹਿ ਜਾਂਦਾ ਹੈ।`), `${formatNumber(originalValue)}\\times\\frac{${formatNumber(100 - rate1)}}{100}=${formatNumber(afterFirstValue)}`),
         ...sentenceWithMath(localizedText(parameters, `Now decrease this new value by ${formatNumber(rate2)}%.`, `अब इस नए मान में ${formatNumber(rate2)}% की कमी कीजिए।`, `ਹੁਣ ਇਸ ਨਵੇਂ ਮਾਨ ਵਿੱਚ ${formatNumber(rate2)}% ਦੀ ਘਟਾਉ ਕਰੋ।`), `${formatNumber(afterFirstValue)}\\times\\frac{${formatNumber(100 - rate2)}}{100}=${formatNumber(solver.numericAnswer ?? 0)}`),
         ...sentenceWithMath(localizedText(parameters, `So the ${wholeLabel} after both decreases is ${displayValue(parameters, solver.numericAnswer ?? 0)}.`, `अतः दोनों कमियों के बाद ${wholeLabel} ${displayValue(parameters, solver.numericAnswer ?? 0)} है।`, `ਇਸ ਲਈ ਦੋਵੇਂ ਘਟਾਵਾਂ ਤੋਂ ਬਾਅਦ ${wholeLabel} ${displayValue(parameters, solver.numericAnswer ?? 0)} ਹੈ।`), parameters.language === "hi" ? `\\text{अंतिम मान}=${renderedAnswer}` : `\\text{ਅੰਤਿਮ ਮਾਨ}=${renderedAnswer}`),
       );
@@ -233,7 +234,7 @@ export function renderPct004Explanation(
           `\\text{New ${wholeLabel}}=${formatNumber(originalValue)}\\times\\frac{${formatNumber(remainingPercent)}}{100}=${formatNumber(solver.numericAnswer ?? 0)}`,
         ),
         ...sentenceWithMath(
-          `So the new ${wholeLabel} is ${displayValue(parameters, solver.numericAnswer ?? 0)}.`,
+          `So the new ${quantityName(wholeLabel)} is ${displayValue(parameters, solver.numericAnswer ?? 0)}.`,
           `\\text{New ${wholeLabel}}=${renderedAnswer}`,
         ),
       );

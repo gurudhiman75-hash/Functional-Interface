@@ -284,9 +284,58 @@ export function renderPct001Explanation(parameters: Pct001Parameters, solver: Pc
     };
   }
 
-  const validatedSteps = validateExplanationPipeline(evidence, renderer);
+  const hints = englishPercentageSteps(parameters);
+  const validatedSteps = validateExplanationPipeline(evidence, hints ? {
+    render: (facts) => renderer.render(facts).map((step, index) =>
+      index < hints.length ? { ...step, narrative: hints[index]! } : step),
+  } : renderer);
   return {
     explanationId: parameters.explanationId,
     lines: formatExplanationSteps(validatedSteps),
   };
+}
+
+// The same change can use the original or the revised quantity as the
+// denominator. Make that choice explicit before showing the arithmetic.
+function englishPercentageSteps(p: Pct001Parameters): string[] | undefined {
+  const v = p.variables;
+  const r = Number(v["percentageRate"]);
+  const a = Number(v["rate1"]), b = Number(v["rate2"]);
+  switch (p.taskKind) {
+    case "moreToLess":
+    case "lessToMore": {
+      const base = p.taskKind === "moreToLess" ? 100 + r : 100 - r;
+      return [
+        `Take B as 100. A is ${r} units ${base > 100 ? "higher" : "lower"}, so A is ${base}.`,
+        `The question now compares B with A. Divide the difference of ${r} by ${base}, the value of A, and multiply by 100.`,
+      ];
+    }
+    case "reverseIncrease":
+    case "reverseDecrease": {
+      const rise = p.taskKind === "reverseIncrease";
+      const share = rise ? 100 + r : 100 - r;
+      return [
+        `Take the original as 100%. A ${r}% ${rise ? "rise" : "fall"} makes the new value ${share}% of the original.`,
+        `Since ${v["finalValue"]} represents ${share}%, divide by ${share} to find one percent and multiply by 100.`,
+      ];
+    }
+    case "increaseByAmount":
+      return [`The increase of ${v["value"]} represents ${r}% of the original number.`,
+        `Divide the increase by ${r} for one percent, then multiply by 100 for the original number.`];
+    case "percentOfKnownNumber":
+      return [`The given part, ${v["value1"]}, accounts for ${a}% of the total.`,
+        `Divide by ${a} to find one percent. The requested ${b}% contains ${b} such parts.`];
+    case "differenceOfPercents":
+      return [`Both percentages refer to the same total. Their difference is ${Math.abs(a-b)}% of that total.`,
+        `The difference is ${v["value"]}. Divide it by ${Math.abs(a-b)} to find one percent, then multiply by 100.`];
+    case "addSolute":
+      return [
+        `Water accounts for ${100-r}% of the original ${v["totalMixture"]} kg.`,
+        `The same water now forms ${100-Number(v["newRate"])}%. Find the new mass M.`,
+        `For the salt added, subtract ${v["totalMixture"]} kg from M.`,
+      ];
+    case "restoreAfterDecrease":
+      return [`Start with 100. A fall of ${r}% leaves ${100-r}.`,
+        `To return to 100, the amount must rise by ${r}. Measure that rise against the reduced value of ${100-r}.`];
+  }
 }

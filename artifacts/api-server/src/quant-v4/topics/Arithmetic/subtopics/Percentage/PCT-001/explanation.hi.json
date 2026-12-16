@@ -157,11 +157,11 @@
       },
       "reversePercent": {
         "steps": [
-          "{percentageRate}% = {value} दिया है।",
-          "इसलिए 1% = {value} / {percentageRate}।",
-          "अब 100% के लिए 100 से गुणा करें।",
-          "इसलिए 100% = {value} x 100 / {percentageRate} = {answer}।",
-          "उत्तर {answer} है।"
+          "कुल राशि के {percentageRate}% का मान {value} है।",
+          "एक प्रतिशत का मान पाने के लिए {value} को {percentageRate} से भाग दें।",
+          "कुल मान के लिए ऐसे 100 हिस्से जोड़ने होंगे।",
+          "इसलिए एक हिस्से को 100 से गुणा करें।",
+          "कुल मान {answer} है।"
         ],
         "variants": [
           [

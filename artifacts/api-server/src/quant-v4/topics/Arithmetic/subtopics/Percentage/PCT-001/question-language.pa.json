@@ -506,7 +506,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-015": {
-        "template": "ਇੱਕ ਵਿਅਕਤੀ ਦੀ ਤਨਖਾਹ {percentageRate}% ਵੱਧ ਕੇ Rs. {finalValue} ਹੋ ਗਈ। ਪੁਰਾਣੀ ਤਨਖਾਹ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਕਰਮਚਾਰੀ ਦੀ ਮਹੀਨਾਵਾਰ ਤਨਖ਼ਾਹ {percentageRate}% ਵਧ ਕੇ ₹{finalValue} ਹੋ ਗਈ। ਪਹਿਲਾਂ ਮਹੀਨਾਵਾਰ ਤਨਖ਼ਾਹ ਕਿੰਨੀ ਸੀ?",
         "difficulty": "Medium"
       },
       "PCT-QL-016": {
@@ -590,15 +590,15 @@
         "difficulty": "Medium"
       },
       "PCT-QL-114": {
-        "template": "ਇੱਕ ਸੋਧ ਨੋਟ ਵਿੱਚ {percentageRate}% ਵਾਧੇ ਤੋਂ ਬਾਅਦ ਮੁੱਲ {finalValue} ਦਰਜ ਹੈ। ਪਹਿਲਾਂ ਦਾ ਮੁੱਲ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਸੰਖਿਆ {percentageRate}% ਵਧ ਕੇ {finalValue} ਹੋ ਜਾਂਦੀ ਹੈ। ਪਹਿਲਾਂ ਇਹ ਸੰਖਿਆ ਕਿੰਨੀ ਸੀ?",
         "difficulty": "Medium"
       },
       "PCT-QL-214": {
-        "template": "ਇੱਕ ਸਟਾਕ ਰਜਿਸਟਰ ਵਿੱਚ {percentageRate}% ਵਾਧੇ ਤੋਂ ਬਾਅਦ {finalValue} ਇਕਾਈਆਂ ਦਰਜ ਹਨ। ਪਹਿਲਾਂ ਦਾ ਸਟਾਕ ਪਤਾ ਕਰੋ।",
+        "template": "ਨਵਾਂ ਮਾਲ ਆਉਣ ਨਾਲ ਦੁਕਾਨ ਵਿੱਚ ਇਕਾਈਆਂ ਦੀ ਗਿਣਤੀ {percentageRate}% ਵਧ ਕੇ {finalValue} ਹੋ ਗਈ। ਪਹਿਲਾਂ ਕਿੰਨੀਆਂ ਇਕਾਈਆਂ ਸਨ?",
         "difficulty": "Medium"
       },
       "PCT-QL-314": {
-        "template": "ਇੱਕ ਲਾਇਬ੍ਰੇਰੀ ਰਜਿਸਟਰ ਵਿੱਚ {percentageRate}% ਵਾਧੇ ਤੋਂ ਬਾਅਦ ਐਂਟਰੀਆਂ ਦੀ ਗਿਣਤੀ {finalValue} ਹੋ ਗਈ। ਪਹਿਲੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਮੈਂਬਰਾਂ ਦੀ ਗਿਣਤੀ {percentageRate}% ਵਧ ਕੇ {finalValue} ਹੋ ਗਈ। ਪਹਿਲਾਂ ਕਿੰਨੇ ਮੈਂਬਰ ਸਨ?",
         "difficulty": "Medium"
       },
       "PCT-QL-414": {
@@ -606,19 +606,19 @@
         "difficulty": "Medium"
       },
       "PCT-QL-115": {
-        "template": "ਇੱਕ ਤਨਖ਼ਾਹ-ਸੋਧ ਮੈਮੋ ਵਿੱਚ {percentageRate}% ਵਾਧੇ ਤੋਂ ਬਾਅਦ ਸੋਧੀ ਤਨਖ਼ਾਹ Rs. {finalValue} ਦਿਖਾਈ ਗਈ ਹੈ। ਪਹਿਲਾਂ ਦੀ ਤਨਖ਼ਾਹ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਅਧਿਆਪਕ ਦੀ ਮਹੀਨਾਵਾਰ ਤਨਖ਼ਾਹ {percentageRate}% ਵਧ ਕੇ ₹{finalValue} ਹੋ ਗਈ। ਪਹਿਲਾਂ ਮਹੀਨਾਵਾਰ ਤਨਖ਼ਾਹ ਕਿੰਨੀ ਸੀ?",
         "difficulty": "Medium"
       },
       "PCT-QL-215": {
-        "template": "ਇੱਕ ਵੇਤਨ-ਪੱਤਰ ਵਿੱਚ {percentageRate}% ਵਾਧੇ ਤੋਂ ਬਾਅਦ ਤਨਖ਼ਾਹ Rs. {finalValue} ਦਿਖਾਈ ਗਈ ਹੈ। ਪਹਿਲਾਂ ਦੀ ਤਨਖ਼ਾਹ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਤਕਨੀਸ਼ੀਅਨ ਦੀ ਮਹੀਨਾਵਾਰ ਤਨਖ਼ਾਹ {percentageRate}% ਵਧ ਕੇ ₹{finalValue} ਹੋ ਗਈ। ਪਹਿਲਾਂ ਮਹੀਨਾਵਾਰ ਤਨਖ਼ਾਹ ਕਿੰਨੀ ਸੀ?",
         "difficulty": "Medium"
       },
       "PCT-QL-315": {
-        "template": "ਇੱਕ ਕਰਮਚਾਰੀ ਸੋਧ-ਸੂਚੀ ਵਿੱਚ {percentageRate}% ਵਾਧੇ ਤੋਂ ਬਾਅਦ ਨਵੀਂ ਤਨਖ਼ਾਹ Rs. {finalValue} ਦਿੱਤੀ ਗਈ ਹੈ। ਪਹਿਲਾਂ ਦੀ ਤਨਖ਼ਾਹ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਲੇਖਾਕਾਰ ਦੀ ਮਹੀਨਾਵਾਰ ਤਨਖ਼ਾਹ {percentageRate}% ਵਧ ਕੇ ₹{finalValue} ਹੋ ਗਈ। ਪਹਿਲਾਂ ਮਹੀਨਾਵਾਰ ਤਨਖ਼ਾਹ ਕਿੰਨੀ ਸੀ?",
         "difficulty": "Medium"
       },
       "PCT-QL-415": {
-        "template": "ਇੱਕ ਵੇਤਨ ਰਜਿਸਟਰ ਵਿੱਚ {percentageRate}% ਵਾਧੇ ਤੋਂ ਬਾਅਦ ਤਨਖ਼ਾਹ Rs. {finalValue} ਦਰਜ ਹੈ। ਪਹਿਲਾਂ ਦੀ ਤਨਖ਼ਾਹ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਮੈਨੇਜਰ ਦੀ ਮਹੀਨਾਵਾਰ ਤਨਖ਼ਾਹ {percentageRate}% ਵਧ ਕੇ ₹{finalValue} ਹੋ ਗਈ। ਪਹਿਲਾਂ ਮਹੀਨਾਵਾਰ ਤਨਖ਼ਾਹ ਕਿੰਨੀ ਸੀ?",
         "difficulty": "Medium"
       },
       "PCT-QL-116": {
@@ -730,7 +730,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-320": {
-        "template": "ਇੱਕ ਸਕੂਲੀ ਦਾਖਲਾ ਰਿਕਾਰਡ ਇੱਕ ਟਰਮ ਵਿੱਚ {rate1}% ਅਤੇ ਅਗਲੀ ਟਰਮ ਵਿੱਚ {rate2}% ਵਧਿਆ। ਇਸ ਦੇ ਬਰਾਬਰ ਇੱਕੋ ਵਾਧਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਸਕੂਲ ਵਿੱਚ ਵਿਦਿਆਰਥੀਆਂ ਦੀ ਗਿਣਤੀ ਪਹਿਲੇ ਸੈਸ਼ਨ ਵਿੱਚ {rate1}% ਅਤੇ ਅਗਲੇ ਸੈਸ਼ਨ ਵਿੱਚ {rate2}% ਵਧੀ। ਦੋਵਾਂ ਸੈਸ਼ਨਾਂ ਵਿੱਚ ਕੁੱਲ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਵਾਧਾ ਹੋਇਆ?",
         "difficulty": "Medium"
       },
       "PCT-QL-420": {
@@ -874,7 +874,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-033": {
-        "template": "ਟੈਕਸ {rate1}% ਘਟਦਾ ਹੈ ਅਤੇ ਵਿਕਰੀ {rate2}% ਵਧਦੀ ਹੈ। ਕੁੱਲ ਕਮਾਈ ਵਿੱਚ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
+        "template": "ਪ੍ਰਤੀ ਵਸਤੂ ਟੈਕਸ {rate1}% ਘਟ ਗਿਆ ਅਤੇ ਵਿਕੀ ਗਿਣਤੀ {rate2}% ਵਧ ਗਈ। ਕੁੱਲ ਇਕੱਠੇ ਹੋਏ ਟੈਕਸ ਵਿੱਚ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਤਬਦੀਲੀ ਆਈ?",
         "difficulty": "Hard"
       },
       "PCT-QL-034": {
@@ -966,19 +966,19 @@
         "difficulty": "Medium"
       },
       "PCT-QL-133": {
-        "template": "ਇੱਕ ਫੀਸ ਪਰਚੇ ਵਿੱਚ ਟੈਕਸ {rate1}% ਘਟਾਇਆ ਗਿਆ, ਜਦਕਿ ਵਿਕਰੀ {rate2}% ਵਧੀ। ਆਮਦਨ ਵਿੱਚ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
+        "template": "ਪ੍ਰਤੀ ਸਿਨੇਮਾ ਟਿਕਟ ਟੈਕਸ {rate1}% ਘਟ ਗਿਆ ਅਤੇ ਵਿਕੀ ਗਿਣਤੀ {rate2}% ਵਧ ਗਈ। ਕੁੱਲ ਇਕੱਠੇ ਹੋਏ ਟੈਕਸ ਵਿੱਚ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਤਬਦੀਲੀ ਆਈ?",
         "difficulty": "Hard"
       },
       "PCT-QL-233": {
-        "template": "ਇੱਕ ਟਿਕਟਿੰਗ ਸੂਚਨਾ ਵਿੱਚ ਟੈਕਸ {rate1}% ਘਟਾਇਆ ਗਿਆ ਅਤੇ ਵਿਕਰੀ ਵਿੱਚ {rate2}% ਵਾਧਾ ਦਰਜ ਹੋਇਆ। ਆਮਦਨ ਵਿੱਚ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
+        "template": "ਪ੍ਰਤੀ ਬੱਸ ਟਿਕਟ ਟੈਕਸ {rate1}% ਘਟ ਗਿਆ ਅਤੇ ਵਿਕੀ ਗਿਣਤੀ {rate2}% ਵਧ ਗਈ। ਕੁੱਲ ਇਕੱਠੇ ਹੋਏ ਟੈਕਸ ਵਿੱਚ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਤਬਦੀਲੀ ਆਈ?",
         "difficulty": "Hard"
       },
       "PCT-QL-333": {
-        "template": "ਇੱਕ ਬਾਜ਼ਾਰ ਰਿਪੋਰਟ ਵਿੱਚ ਟੈਕਸ {rate1}% ਘੱਟਿਆ ਅਤੇ ਵਿਕਰੀ ਦੀ ਮਾਤਰਾ {rate2}% ਵਧੀ। ਆਮਦਨ ਵਿੱਚ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
+        "template": "ਪ੍ਰਤੀ ਉਪਕਰਨ ਟੈਕਸ {rate1}% ਘਟ ਗਿਆ ਅਤੇ ਵਿਕੀ ਗਿਣਤੀ {rate2}% ਵਧ ਗਈ। ਕੁੱਲ ਇਕੱਠੇ ਹੋਏ ਟੈਕਸ ਵਿੱਚ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਤਬਦੀਲੀ ਆਈ?",
         "difficulty": "Hard"
       },
       "PCT-QL-433": {
-        "template": "ਇੱਕ ਦੁਕਾਨ ਆਮਦਨ ਨੋਟ ਵਿੱਚ ਟੈਕਸ {rate1}% ਘਟਿਆ ਜਦਕਿ ਵਿਕਰੀ {rate2}% ਵਧੀ। ਆਮਦਨ ਵਿੱਚ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
+        "template": "ਪ੍ਰਤੀ ਉਤਪਾਦ ਟੈਕਸ {rate1}% ਘਟ ਗਿਆ ਅਤੇ ਵਿਕੀ ਗਿਣਤੀ {rate2}% ਵਧ ਗਈ। ਕੁੱਲ ਇਕੱਠੇ ਹੋਏ ਟੈਕਸ ਵਿੱਚ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਤਬਦੀਲੀ ਆਈ?",
         "difficulty": "Hard"
       },
       "PCT-QL-134": {
@@ -1102,7 +1102,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-140": {
-        "template": "ਇੱਕ ਨਤੀਜਾ-ਪੱਤਰ ਅਨੁਸਾਰ ਪਾਸ ਅੰਕ, ਵੱਧ ਤੋਂ ਵੱਧ ਅੰਕਾਂ ਦਾ {passRate}% ਹਨ। ਇੱਕ ਵਿਦਿਆਰਥੀ ਨੂੰ {marksObtained} ਅੰਕ ਮਿਲੇ ਅਤੇ ਉਹ {failMargin} ਅੰਕਾਂ ਨਾਲ ਫੇਲ ਹੋਇਆ। ਵੱਧ ਤੋਂ ਵੱਧ ਅੰਕ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਵਿਦਿਆਰਥੀ ਨੂੰ {marksObtained} ਅੰਕ ਮਿਲੇ ਅਤੇ ਉਹ {failMargin} ਅੰਕਾਂ ਨਾਲ ਫੇਲ੍ਹ ਹੋ ਗਿਆ। ਜੇ ਪਾਸ ਹੋਣ ਲਈ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {passRate}% ਚਾਹੀਦਾ ਹੈ, ਤਾਂ ਪ੍ਰੀਖਿਆ ਕਿੰਨੇ ਅੰਕਾਂ ਦੀ ਸੀ?",
         "difficulty": "Medium"
       },
       "PCT-QL-240": {
@@ -1142,7 +1142,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-142": {
-        "template": "ਇੱਕ ਜਨਗਣਨਾ-ਪੱਤਰ ਅਨੁਸਾਰ {totalPopulation} ਲੋਕਾਂ ਵਿੱਚੋਂ {percentageRate}% ਮਰਦ ਹਨ। ਔਰਤਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਸਰਵੇਖਣ ਵਿੱਚ ਸ਼ਾਮਲ {totalPopulation} ਬਾਲਗਾਂ ਵਿੱਚੋਂ {percentageRate}% ਪੁਰਸ਼ ਅਤੇ ਬਾਕੀ ਔਰਤਾਂ ਸਨ। ਕਿੰਨੀਆਂ ਔਰਤਾਂ ਨੇ ਭਾਗ ਲਿਆ?",
         "difficulty": "Easy"
       },
       "PCT-QL-242": {
@@ -1150,7 +1150,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-342": {
-        "template": "ਇੱਕ ਸ਼ਹਿਰੀ ਰਿਕਾਰਡ ਵਿੱਚ {totalPopulation} ਨਿਵਾਸੀਆਂ ਵਿੱਚੋਂ {percentageRate}% ਮਰਦ ਹਨ। ਔਰਤਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਸ਼ਹਿਰ ਵਿੱਚ ਸਰਵੇਖਣ ਵਿੱਚ ਸ਼ਾਮਲ {totalPopulation} ਬਾਲਗਾਂ ਵਿੱਚੋਂ {percentageRate}% ਪੁਰਸ਼ ਅਤੇ ਬਾਕੀ ਔਰਤਾਂ ਸਨ। ਕਿੰਨੀਆਂ ਔਰਤਾਂ ਨੇ ਭਾਗ ਲਿਆ?",
         "difficulty": "Easy"
       },
       "PCT-QL-442": {
@@ -1302,23 +1302,23 @@
         "difficulty": "Hard"
       },
       "PCT-QL-050": {
-        "template": "{totalMixture} ਲੀਟਰ ਨਮਕ ਦੇ ਘੋਲ ਵਿੱਚ {percentageRate}% ਨਮਕ ਹੈ। ਇਸਨੂੰ {newRate}% ਘੋਲ ਬਣਾਉਣ ਲਈ ਕਿੰਨਾ ਨਮਕ ਮਿਲਾਉਣਾ ਪਵੇਗਾ?",
+        "template": "ਇੱਕ ਟੈਂਕੀ ਵਿੱਚ {totalMixture} ਕਿਲੋ ਨਮਕ ਦਾ ਘੋਲ ਹੈ। ਇਸ ਵਿੱਚ ਭਾਰ ਅਨੁਸਾਰ {percentageRate}% ਨਮਕ ਹੈ। ਘੋਲ ਵਿੱਚ ਨਮਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {newRate}% ਕਰਨ ਲਈ ਕਿੰਨੇ ਕਿਲੋ ਸ਼ੁੱਧ ਨਮਕ ਮਿਲਾਉਣਾ ਪਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-150": {
-        "template": "ਇੱਕ ਘੋਲ-ਸ਼ਕਤੀ ਨੋਟ ਵਿੱਚ {totalMixture} ਲੀਟਰ ਨਮਕ ਦਾ ਘੋਲ {percentageRate}% ਨਮਕ ਵਾਲਾ ਹੈ। ਇਸਨੂੰ {newRate}% ਘੋਲ ਬਣਾਉਣ ਲਈ ਕਿੰਨਾ ਨਮਕ ਮਿਲਾਉਣਾ ਪਵੇਗਾ?",
+        "template": "ਇੱਕ ਭਾਂਡੇ ਵਿੱਚ {totalMixture} ਕਿਲੋ ਨਮਕ ਦਾ ਘੋਲ ਹੈ। ਇਸ ਵਿੱਚ ਭਾਰ ਅਨੁਸਾਰ {percentageRate}% ਨਮਕ ਹੈ। ਘੋਲ ਵਿੱਚ ਨਮਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {newRate}% ਕਰਨ ਲਈ ਕਿੰਨੇ ਕਿਲੋ ਸ਼ੁੱਧ ਨਮਕ ਮਿਲਾਉਣਾ ਪਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-250": {
-        "template": "ਇੱਕ ਟੈਂਕ ਵਿੱਚ {totalMixture} ਲੀਟਰ ਨਮਕ ਦਾ ਘੋਲ ਹੈ, ਜਿਸ ਵਿੱਚ {percentageRate}% ਨਮਕ ਹੈ। ਇਸਨੂੰ {newRate}% ਘੋਲ ਬਣਾਉਣ ਲਈ ਕਿੰਨਾ ਨਮਕ ਮਿਲਾਉਣਾ ਪਵੇਗਾ?",
+        "template": "ਇੱਕ ਖੁਰਾਕ ਪ੍ਰੋਸੈਸਿੰਗ ਇਕਾਈ ਵਿੱਚ {totalMixture} ਕਿਲੋ ਨਮਕ ਦਾ ਘੋਲ ਹੈ। ਇਸ ਵਿੱਚ ਭਾਰ ਅਨੁਸਾਰ {percentageRate}% ਨਮਕ ਹੈ। ਘੋਲ ਵਿੱਚ ਨਮਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {newRate}% ਕਰਨ ਲਈ ਕਿੰਨੇ ਕਿਲੋ ਸ਼ੁੱਧ ਨਮਕ ਮਿਲਾਉਣਾ ਪਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-350": {
-        "template": "ਇੱਕ ਖਾਰੇ ਪਾਣੀ ਦੇ ਭਾਂਡੇ ਵਿੱਚ {totalMixture} ਲੀਟਰ ਘੋਲ ਹੈ, ਜਿਸ ਵਿੱਚ {percentageRate}% ਨਮਕ ਹੈ। ਇਸਨੂੰ {newRate}% ਘੋਲ ਬਣਾਉਣ ਲਈ ਕਿੰਨਾ ਨਮਕ ਮਿਲਾਉਣਾ ਪਵੇਗਾ?",
+        "template": "ਇੱਕ ਪੀਪੇ ਵਿੱਚ {totalMixture} ਕਿਲੋ ਨਮਕ ਦਾ ਘੋਲ ਹੈ। ਇਸ ਵਿੱਚ ਭਾਰ ਅਨੁਸਾਰ {percentageRate}% ਨਮਕ ਹੈ। ਘੋਲ ਵਿੱਚ ਨਮਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {newRate}% ਕਰਨ ਲਈ ਕਿੰਨੇ ਕਿਲੋ ਸ਼ੁੱਧ ਨਮਕ ਮਿਲਾਉਣਾ ਪਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-450": {
-        "template": "ਇੱਕ ਨਮਕ-ਪਾਣੀ ਮਿਸ਼ਰਣ {totalMixture} ਲੀਟਰ ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ {percentageRate}% ਨਮਕ ਹੈ। ਇਸਨੂੰ {newRate}% ਘੋਲ ਬਣਾਉਣ ਲਈ ਕਿੰਨਾ ਨਮਕ ਮਿਲਾਉਣਾ ਪਵੇਗਾ?",
+        "template": "ਇੱਕ ਅਚਾਰ ਫੈਕਟਰੀ ਵਿੱਚ {totalMixture} ਕਿਲੋ ਨਮਕ ਦਾ ਘੋਲ ਹੈ। ਇਸ ਵਿੱਚ ਭਾਰ ਅਨੁਸਾਰ {percentageRate}% ਨਮਕ ਹੈ। ਘੋਲ ਵਿੱਚ ਨਮਕ ਦਾ ਪ੍ਰਤੀਸ਼ਤ {newRate}% ਕਰਨ ਲਈ ਕਿੰਨੇ ਕਿਲੋ ਸ਼ੁੱਧ ਨਮਕ ਮਿਲਾਉਣਾ ਪਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-051": {
@@ -1326,7 +1326,7 @@
         "difficulty": "Hard"
       },
       "PCT-QL-151": {
-        "template": "ਇੱਕ ਪਤਲਾ ਕਰਨ ਵਾਲੀ ਤਾਲਿਕਾ ਵਿੱਚ {totalMixture} ਲੀਟਰ ਦੇ {percentageRate}% ਅਲਕੋਹਲ ਘੋਲ ਵਿੱਚ {value} ਲੀਟਰ ਪਾਣੀ ਮਿਲਾਇਆ ਗਿਆ। ਹੁਣ ਅਲਕੋਹਲ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੋਵੇਗਾ?",
+        "template": "ਇੱਕ ਪ੍ਰਯੋਗਸ਼ਾਲਾ ਵਿੱਚ {totalMixture} ਲੀਟਰ ਘੋਲ ਵਿੱਚ {percentageRate}% ਅਲਕੋਹਲ ਹੈ। ਇਸ ਵਿੱਚ {value} ਲੀਟਰ ਪਾਣੀ ਮਿਲਾਉਣ ਤੋਂ ਬਾਅਦ ਨਵੇਂ ਘੋਲ ਵਿੱਚ ਅਲਕੋਹਲ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਕਿੰਨਾ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-251": {
@@ -1366,7 +1366,7 @@
         "difficulty": "Hard"
       },
       "PCT-QL-153": {
-        "template": "ਇੱਕ ਪ੍ਰਯੋਗਸ਼ਾਲਾ-ਘੋਲ ਰਿਕਾਰਡ ਵਿੱਚ {totalMixture} ਮਿਲੀਲੀਟਰ ਦਾ {percentageRate}% ਘੋਲ ਹੈ। ਇਸਨੂੰ {newRate}% ਪ੍ਰਬਲ ਬਣਾਉਣ ਲਈ ਕਿੰਨਾ ਸ਼ੁੱਧ ਅਲਕੋਹਲ ਮਿਲਾਉਣਾ ਪਵੇਗਾ?",
+        "template": "{totalMixture} ਮਿਲੀਲੀਟਰ ਘੋਲ ਵਿੱਚ ਆਇਤਨ ਅਨੁਸਾਰ {percentageRate}% ਅਲਕੋਹਲ ਹੈ। ਇਸ ਨੂੰ {newRate}% ਕਰਨ ਲਈ ਕਿੰਨੀ ਸ਼ੁੱਧ ਅਲਕੋਹਲ ਮਿਲਾਉਣੀ ਪਵੇਗੀ? ਮੰਨੋ ਕਿ ਦੋਵੇਂ ਆਇਤਨ ਜੁੜਦੇ ਹਨ।",
         "difficulty": "Hard"
       },
       "PCT-QL-253": {
@@ -1386,7 +1386,7 @@
         "difficulty": "Hard"
       },
       "PCT-QL-154": {
-        "template": "ਇੱਕ ਖੰਡ-ਘੋਲ ਨੋਟ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ {percentageRate}% ਖੰਡ ਹੈ। {value} ਕਿਲੋਗ੍ਰਾਮ ਪਾਣੀ ਉੱਡਣ ਤੋਂ ਬਾਅਦ ਖੰਡ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਸ਼ੁਰੂਆਤੀ ਭਾਰ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਘੋਲ ਵਿੱਚ ਭਾਰ ਅਨੁਸਾਰ {percentageRate}% ਖੰਡ ਹੈ। {value} ਕਿਲੋ ਪਾਣੀ ਭਾਫ਼ ਬਣ ਕੇ ਉੱਡਣ ਤੋਂ ਬਾਅਦ ਖੰਡ ਦੀ ਮਾਤਰਾ {newRate}% ਹੋ ਜਾਂਦੀ ਹੈ। ਘੋਲ ਦਾ ਮੁੱਢਲਾ ਭਾਰ ਕਿੰਨਾ ਸੀ?",
         "difficulty": "Hard"
       },
       "PCT-QL-254": {
