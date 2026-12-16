@@ -10,6 +10,7 @@ import { knowledgeV1QuestionStudioAdapter } from "./knowledge-v1-adapter";
 import {
   PGK_001_ENGLISH_FREEZE_AUTHORITY_V1,
   PGK_001_QUESTION_STUDIO_CORPUS_V1,
+  PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1,
   PGK_001_QUESTION_STUDIO_HINDI_CORPUS_V1,
   PGK_001_QUESTION_STUDIO_PUNJABI_CORPUS_V1,
   PGK_001_QUESTION_STUDIO_REGISTRATION_AUTHORITY_V1,
@@ -610,3 +611,35 @@ await assert.rejects(
   /only supports CANONICAL_REVIEW runtime/i,
 );
 
+// Authored options stay in source order. Studio presents the same permutation
+// across locales, including when only one language is requested.
+const studio = PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1;
+const historyCulture = studio.en.filter((q) => /^PGK-001-CP-0(1[0-8]|2[1-4])$/.test(q.cpId));
+assert.equal(historyCulture.length, 546);
+for (const field of ["cpId", "qlId"] as const) {
+  for (const id of new Set(historyCulture.map((q) => q[field]))) {
+    const rows = historyCulture.filter((q) => q[field] === id);
+    const counts = [0, 1, 2, 3].map((i) => rows.filter((q) => q.correctIndex === i).length);
+    assert.ok(Math.max(...counts) - Math.min(...counts) <= 1, id);
+  }
+}
+for (const [lang, source] of [
+  ["en", PGK_001_QUESTION_STUDIO_CORPUS_V1],
+  ["hi", PGK_001_QUESTION_STUDIO_HINDI_CORPUS_V1],
+  ["pa", PGK_001_QUESTION_STUDIO_PUNJABI_CORPUS_V1],
+] as const) {
+  const byId = new Map(source.map((row) => [row.questionId, row] as const));
+  const localized = new Map(studio[lang].map((q) => [q.englishQuestionId, q] as const));
+  for (const en of historyCulture) {
+    const row = localized.get(en.questionId)!;
+    const original = byId.get(row.questionId)!;
+    const english = englishById.get(en.questionId)!;
+    const expected = en.options.map((option) => original.options[english.options.indexOf(option)]);
+    assert.deepEqual(row.options, expected, row.questionId);
+    assert.equal(row.correctIndex, en.correctIndex);
+    assert.equal(row.options[row.correctIndex], row.canonicalAnswer);
+    assert.doesNotMatch([row.stem, ...row.options, row.explanation].join(" "), /CP0\d\d|first (set|sequence)|पहले समूह|ਪਹਿਲੇ ਸਮੂਹ/i);
+  }
+  assert.equal(localized.get("PGK-001-CP010-Q003")!.canonicalAnswer,
+    { en: "Malerkotla", hi: "मलेरकोटला", pa: "ਮਾਲੇਰਕੋਟਲਾ" }[lang]);
+}
