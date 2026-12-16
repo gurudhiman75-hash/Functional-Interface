@@ -24,6 +24,7 @@
 // on their right. Two rows or two circles: line 0 is row 1 / the inner circle.
 
 import assert from "node:assert/strict";
+import { generateUncertain } from "./uncertain";
 import { generateSeaPassage, SEA_QLS, type SeaPassage } from "./families";
 import { generateSeatingCaselet, LAYOUTS, type LayoutId } from "./index";
 import type { Difficulty } from "./model";
@@ -1226,6 +1227,22 @@ const attempt = (label: string, f: () => void) => {
   }
 };
 
+// Check the complete calculation, including both subtractions in an endpoint
+// count and the addition followed by subtraction in a two-ended rank sum.
+function checkCalculations(text: { en: string; hi: string; pa: string }, label: string): void {
+  const sums = (value: string) => Array.from(value.matchAll(/(\d+(?: [−+] \d+)+) = (-?\d+)/g), match => {
+    const terms = match[1]!.split(" ");
+    let actual = Number(terms[0]);
+    for (let i = 1; i < terms.length; i += 2) actual += (terms[i] === "+" ? 1 : -1) * Number(terms[i + 1]);
+    assert.equal(actual, Number(match[2]), label + " " + match[0]);
+    return match[0];
+  });
+  const expected = sums(text.en);
+  assert.deepEqual(sums(text.hi), expected, label + " Hindi seat calculations");
+  assert.deepEqual(sums(text.pa), expected, label + " Punjabi seat calculations");
+}
+assert.throws(() => checkCalculations({ en: "5 − 1 − 1 = 4", hi: "", pa: "" }, "invalid"), /invalid 5/);
+
 // The known seat is Om's. Work back to Manav before eliminating the second case.
 const demo = generateSeatingCaselet("ROW_MIXED", "Easy", "review", { focus: ["ENDS", "POS_FROM_END"], optionCount: 5 });
 for (const language of ["en", "hi", "pa"] as const) {
@@ -1243,6 +1260,26 @@ assert.match(demo.solution.en, /If Kavya faced south.*outside the row.*Kavya fac
 assert.match(demo.solution.en, /exactly two facing north.*Manav faces south/);
 assert.match(demo.solution.en, /5 \+ 2 = 7.*Only seats 1 to 6 exist/);
 
+// These seeds cover rejected branches that previously only repeated the clue.
+const complexExamples = [
+  ["CIRCLE_IN", "Medium", 5, /Neha at 1 \/ 7.*only available position is 4/],
+  ["ROW_GENDER", "Hard", 0, /Heena.*Simran.*two women together.*Continue with Case 2.*Heena is 1/],
+  ["ROW_ATTR", "Medium", 2, /History at 4 \/ 5.*Continue with Case 3/],
+  ["PAR_FIXED", "Medium", 5, /opposite each other, which the clue forbids/],
+  ["ROW_MIXED", "Medium", 3, /allow only north \/ north/],
+] as const;
+for (const [layout, level, seed, proof] of complexExamples) {
+  const worked = generateSeatingCaselet(layout, level, `audit-${seed}`).solution;
+  assert.match(worked.en, proof, layout);
+  assert.match(worked.hi, /अब स्थिति/);
+  assert.match(worked.pa, /ਹੁਣ ਸਥਿਤੀ/);
+}
+const middleRow = generateUncertain("MIDDLE", "Hard", "s").steps[0]!;
+assert.match(middleRow.en, /Uma is at 3, to the left of Eshan at 8.*opposite side/);
+assert.match(middleRow.en, /Keep Case 2/);
+assert.match(middleRow.hi, /स्थिति 2 को रखिए/);
+assert.match(middleRow.pa, /ਸਥਿਤੀ 2 ਰੱਖੋ/);
+
 // 1. Every layout, every level, five options (the most a passage prints)
 for (const layout of Object.keys(LAYOUTS) as LayoutId[]) {
   for (const d of DIFFS) {
@@ -1251,14 +1288,7 @@ for (const layout of Object.keys(LAYOUTS) as LayoutId[]) {
       attempt(label, () => {
         const c = generateSeatingCaselet(layout, d, `proof-${s}`, { count: 5, optionCount: s % 2 === 0 ? 5 : 4 });
         const puz = c.puzzle;
-        const equations = (text: string) => Array.from(text.matchAll(/(\d+) ([+−]) (\d+) = (-?\d+)/g), match => {
-          const [, a, op, b, result] = match;
-          assert.equal(Number(a) + (op === "+" ? 1 : -1) * Number(b), Number(result), label + " " + match[0]);
-          return match[0];
-        });
-        const sums = equations(c.solution.en);
-        assert.deepEqual(equations(c.solution.hi), sums, label + " Hindi seat calculations");
-        assert.deepEqual(equations(c.solution.pa), sums, label + " Punjabi seat calculations");
+        checkCalculations(c.solution, label);
         if (puz.config.strictDifficulty && d === "Hard") {
           assert.ok(puz.steps.filter(step => step.after.length > 1).length >= 2, label + " requires two branching steps");
         }
@@ -1294,6 +1324,7 @@ for (const ql of SEA_QLS) {
           for (const q of p.questions) assert.equal(q.options.length, m, `${label}: ${m} options`);
           if (ql.uncertain) {
             textChecks(label, [p.setup, ...p.conditions, ...p.questions.flatMap((q) => [q.question, q.text, q.explanation, ...q.options])]);
+            for (const q of p.questions) checkCalculations(q.explanation, label);
             checkUncertain(p, label);
             stats.passages += 1;
             stats.questions += p.questions.length;

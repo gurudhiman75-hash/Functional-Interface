@@ -214,17 +214,23 @@ function rowView(p: { names: UPuzzle["names"] }, c: UCase, lang: Lang): string {
 // ----------------------------------------------------------------------------------- step planning
 
 /** What applying clue c to case k gives: new cases, or null when c tells nothing new yet. */
-function applyClue(c: UClue, k: UCase, maxTotal: number): UCase[] | null {
+function applyClue(c: UClue, k: UCase, maxTotal: number, blockedSeat?: (person: number, rank: number) => void, blockedLength?: (total: number) => void): UCase[] | null {
   const P = k.pos;
   const T = k.total;
   const set = (i: number, v: number): UCase | null => {
-    if (v < 1 || (T && v > T) || P.some((q, j) => j !== i && q === v)) return null;
+    if (v < 1 || (T && v > T) || P.some((q, j) => j !== i && q === v)) {
+      blockedSeat?.(i, v);
+      return null;
+    }
     const pos = [...P];
     pos[i] = v;
     return { pos, total: T };
   };
   const setT = (t: number): UCase | null => {
-    if (t < P.filter((q) => q > 0).length || P.some((q) => q > t) || t > maxTotal) return null;
+    if (t < P.filter((q) => q > 0).length || P.some((q) => q > t) || t > maxTotal) {
+      blockedLength?.(t);
+      return null;
+    }
     return { pos: [...P], total: t };
   };
   const keep = (xs: (UCase | null)[]) => xs.filter((x): x is UCase => x !== null);
@@ -319,24 +325,87 @@ function planU(n: number, clues: readonly UClue[], maxTotal: number): UStep[] | 
   return done ? steps : null;
 }
 
+// Replay a proposed rank against the earlier clues, preserving the old case numbers.
+function rankReasons(p: Pick<UPuzzle, "names">, steps: readonly UStep[], index: number, l: Lang): string[] {
+  const s = steps[index]!;
+  const previous = steps.slice(0,index).map(t => t.clue);
+  const bound = uncertainBound(p.names.length, steps.map(t => t.clue));
+  const reasons: string[] = [];
+  const nm = (id: number) => p.names[id]![l];
+  for (const [i, k] of s.before.entries()) {
+    const prefix = s.before.length > 1 ? L(l, "Case", "स्थिति", "ਸਥਿਤੀ") + " " + (i + 1) + " → " : "";
+    const offer = (person: number, rank: number) => {
+      const other = k.pos.findIndex((v,j) => v === rank && j !== person && v > 0);
+      const who = nm(person);
+      if (other >= 0) reasons.push(prefix + L(l,
+        `${who} cannot take position ${rank} because ${nm(other)} already sits there.`,
+        `${who} स्थान ${rank} पर नहीं बैठ सकते क्योंकि वहाँ ${nm(other)} पहले से बैठे हैं।`,
+        `${who} ਸਥਾਨ ${rank} ਉੱਤੇ ਨਹੀਂ ਬੈਠ ਸਕਦੇ ਕਿਉਂਕਿ ਉੱਥੇ ${nm(other)} ਪਹਿਲਾਂ ਹੀ ਬੈਠੇ ਹਨ।`));
+      else if (rank < 1 || (k.total && rank > k.total)) reasons.push(prefix + L(l,
+        `Position ${rank} for ${who} falls outside the row.`, `${who} का स्थान ${rank} पंक्ति के बाहर है।`, `${who} ਦਾ ਸਥਾਨ ${rank} ਕਤਾਰ ਤੋਂ ਬਾਹਰ ਹੈ।`));
+    };
+    const length = (total: number) => {
+      const far = Math.max(...k.pos);
+      const required = Math.max(far, p.names.length);
+      reasons.push(prefix + L(l, `This would give only ${total} seats. We need at least ${required}.`,
+        `इससे केवल ${total} सीटें मिलती हैं। कम से कम ${required} सीटें चाहिए।`,
+        `ਇਸ ਨਾਲ ਸਿਰਫ਼ ${total} ਸੀਟਾਂ ਮਿਲਦੀਆਂ ਹਨ। ਘੱਟੋ-ਘੱਟ ${required} ਸੀਟਾਂ ਚਾਹੀਦੀਆਂ ਹਨ।`));
+    };
+    const candidates = applyClue(s.clue, k, bound, offer, length);
+    if (s.clue.t === "MIDDLE" && !k.pos[s.clue.x] && k.total && k.total % 2 === 0) {
+      reasons.push(prefix + L(l, `${k.total} seats have no single middle seat.`, `${k.total} सीटों में ठीक बीच की कोई एक सीट नहीं है।`, `${k.total} ਸੀਟਾਂ ਵਿੱਚ ਐਨ ਵਿਚਕਾਰ ਕੋਈ ਇੱਕ ਸੀਟ ਨਹੀਂ ਹੈ।`));
+    }
+    for (const trial of candidates ?? [k]) {
+      const broken = [...previous, s.clue].find(c => !caseOk(c, trial));
+      if (!broken) continue;
+      if (broken.t === "SIDE") {
+        const x = nm(broken.x), y = nm(broken.y);
+        const a = trial.pos[broken.x]!, b = trial.pos[broken.y]!;
+        const actual = side(a < b ? "L" : "R", l);
+        reasons.push(prefix + L(l,
+          `${x} is at ${a}, to the ${actual} of ${y} at ${b}. The clue requires the opposite side.`,
+          `${x} स्थान ${a} पर हैं, यानी स्थान ${b} पर बैठे ${y} के ${actual} ओर। संकेत के अनुसार उन्हें दूसरी ओर होना चाहिए।`,
+          `${x} ਸਥਾਨ ${a} ਉੱਤੇ ਹਨ, ਯਾਨੀ ਸਥਾਨ ${b} ਉੱਤੇ ਬੈਠੇ ${y} ਦੇ ${actual} ਪਾਸੇ। ਸੰਕੇਤ ਮੁਤਾਬਕ ਉਹ ਦੂਜੇ ਪਾਸੇ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ।`));
+        continue;
+      }
+      const facts = clueAbout(broken).map(j => nm(j) + " (" + trial.pos[j] + ")").join(", ");
+      const ref = previous.indexOf(broken);
+      const which = ref < 0 ? index + 1 : ref + 1;
+      reasons.push(prefix + L(l, `Counting from the left gives ${facts}. This contradicts Step ${which}.`,
+        `बाएँ से गिनने पर ${facts} मिलते हैं। यह चरण ${which} से मेल नहीं खाता।`,
+        `ਖੱਬੇ ਤੋਂ ਗਿਣਨ ਉੱਤੇ ${facts} ਮਿਲਦੇ ਹਨ। ਇਹ ਕਦਮ ${which} ਨਾਲ ਮੇਲ ਨਹੀਂ ਖਾਂਦਾ।`));
+    }
+  }
+  return [...new Set(reasons)];
+}
+
 function stepLines(p: { names: UPuzzle["names"] }, steps: readonly UStep[], lang: Lang): string[] {
   const out: string[] = [];
   for (const [index, s] of steps.entries()) {
     let line = uClueSentence(p, s.clue, lang);
     if (s.after.length === 2 && s.before.length === 1)
       line += ` ${L(lang, "This can happen in two ways, so we keep two cases.", "ऐसा दो तरह से हो सकता है, इसलिए दो स्थितियाँ बनती हैं।", "ਇਹ ਦੋ ਤਰ੍ਹਾਂ ਹੋ ਸਕਦਾ ਹੈ, ਇਸ ਲਈ ਦੋ ਸਥਿਤੀਆਂ ਬਣਦੀਆਂ ਹਨ।")}`;
-    else if (s.after.length < s.before.length)
-      line += ` ${L(lang, "Only one case fits this, so the other is ruled out.", "यह केवल एक स्थिति में संभव है, इसलिए दूसरी स्थिति हट जाती है।", "ਇਹ ਸਿਰਫ਼ ਇੱਕ ਸਥਿਤੀ ਵਿੱਚ ਸੰਭਵ ਹੈ, ਇਸ ਲਈ ਦੂਜੀ ਸਥਿਤੀ ਹਟ ਜਾਂਦੀ ਹੈ।")}`;
-    else if (s.dropped > 0)
-      line += ` ${L(lang, "The other possible place goes against a clue already used.", "दूसरा संभावित स्थान पहले ली गई किसी शर्त के विरुद्ध है।", "ਦੂਜਾ ਸੰਭਵ ਸਥਾਨ ਪਹਿਲਾਂ ਵਰਤੀ ਕਿਸੇ ਸ਼ਰਤ ਦੇ ਉਲਟ ਹੈ।")}`;
     if (s.clue.t === "GAP") {
       const m = s.clue.m;
       line += " " + L(lang, `The positions differ by ${m} + 1 = ${m + 1}.`, `दोनों स्थानों का अंतर ${m} + 1 = ${m + 1} है।`, `ਦੋਵਾਂ ਸਥਾਨਾਂ ਦਾ ਫ਼ਰਕ ${m} + 1 = ${m + 1} ਹੈ।`);
     }
     out.push(`\n${L(lang, "Step", "चरण", "ਕਦਮ")} ${index + 1}. ${line}`);
+    out.push(...rankReasons(p, steps, index, lang));
+    if (s.before.length === 2 && s.after.length === 1) {
+      const kept = s.before.findIndex(k => (!k.total || k.total === s.after[0]!.total) &&
+        k.pos.every((v, j) => !v || v === s.after[0]!.pos[j])) + 1;
+      if (kept) out.push(L(lang, `Keep Case ${kept}.`, `स्थिति ${kept} को रखिए।`, `ਸਥਿਤੀ ${kept} ਰੱਖੋ।`));
+    }
     s.after.forEach((k, i) => {
       const head = s.after.length > 1 ? `${L(lang, "Case", "स्थिति", "ਸਥਿਤੀ")} ${i + 1}: ` : "";
-      out.push(`→ ${head}${rowView(p, k, lang)}`);
+      const c = s.clue;
+      const prior = s.before.find(a => (!a.total || a.total === k.total) && a.pos.every((v, j) => !v || v === k.pos[j]));
+      if (prior && (c.t === "GAP" || c.t === "REL") && !!prior.pos[c.x] !== !!prior.pos[c.y]) {
+        const [from, to] = prior.pos[c.x] ? [c.x, c.y] : [c.y, c.x];
+        const start = k.pos[from]!, finish = k.pos[to]!;
+        const offset = c.t === "GAP" ? c.m + 1 : c.k;
+        out.push(`${head}${p.names[to]![lang]} → ${start} ${finish > start ? "+" : "−"} ${offset} = ${finish}`);
+      } else out.push(`${head}${rowView(p, k, lang)}`);
     });
   }
   return out;
@@ -419,6 +488,7 @@ export function generateUncertain(focus: UFocus, difficulty: Difficulty, seed: s
       [
         L(lang, "Number the seats from the left, starting at 1. Leave space for people whose names are missing.", "बाएँ सिरे से सीटें गिनिए। पहली सीट को 1 लिखिए और जिनके नाम नहीं दिए हैं उनके लिए जगह छोड़िए।", "ਖੱਬੇ ਸਿਰੇ ਤੋਂ ਸੀਟਾਂ ਗਿਣੋ। ਪਹਿਲੀ ਸੀਟ ਨੂੰ 1 ਲਿਖੋ ਤੇ ਜਿਨ੍ਹਾਂ ਦੇ ਨਾਂ ਨਹੀਂ ਦਿੱਤੇ ਉਨ੍ਹਾਂ ਲਈ ਥਾਂ ਛੱਡੋ।"),
         ...stepLines(puz, steps, lang),
+        ...(["GAP", "REL"].includes(steps[steps.length - 1]!.clue.t) ? [rowView(puz, { pos, total }, lang)] : []),
         anchor.t === "MIDDLE" ? L(lang, "The middle seat has the same rank from both ends.", "बीच की सीट का स्थान दोनों सिरों से समान होता है।", "ਵਿਚਕਾਰਲੀ ਸੀਟ ਦਾ ਸਥਾਨ ਦੋਵਾਂ ਸਿਰਿਆਂ ਤੋਂ ਇੱਕੋ ਹੁੰਦਾ ਹੈ।") :
           anchor.t === "COUNT_SIDE" ? L(lang, `Include the person too. The rank from the right is ${anchor.m} + 1 = ${right}.`, `व्यक्ति को भी गिनिए। दाएँ से स्थान ${anchor.m} + 1 = ${right} है।`, `ਵਿਅਕਤੀ ਨੂੰ ਵੀ ਗਿਣੋ। ਸੱਜੇ ਤੋਂ ਸਥਾਨ ${anchor.m} + 1 = ${right} ਹੈ।`) : "",
         L(lang, `${names[anchor.x]!.en} is at position ${left} from the left and ${right} from the right. Adding the ranks counts the same person twice, so subtract 1. Total = ${equation}.`,

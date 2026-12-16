@@ -1,7 +1,7 @@
-import { numWord, rightSign, idxOf, lineOf, L, cap, freeFacing, type ItemId, type Lang } from "./model";
+import { move, stepsTo, numWord, rightSign, idxOf, lineOf, L, cap, freeFacing, type ItemId, type Lang } from "./model";
 import type { Puzzle, Step } from "./puzzle";
 import { clueItems, clueTrue, relSeat } from "./clues";
-import type { Case } from "./solver";
+import { expand, type Case } from "./solver";
 import { clueSentence, facesSentence, familyText, facingWord, name } from "./text";
 
 // Explanations follow the order a student uses: start from a clue that fixes
@@ -235,17 +235,9 @@ function caseList(nums: readonly number[], lang: Lang): string {
 
 const twoThree = (n: number, lang: Lang) => L(lang, n === 2 ? "two" : "three", n === 2 ? "दो" : "तीन", n === 2 ? "ਦੋ" : "ਤਿੰਨ");
 
-function ruledOutSentence(nums: readonly number[], lang: Lang, remaining: number): string {
-  const list = caseList(nums, lang);
-  const one = nums.length === 1;
-  const base = L(
-    lang,
-    `This does not fit ${list}, so ${one ? "it is" : "they are"} ruled out.`,
-    `यह ${list} में संभव नहीं है, इसलिए ${one ? "वह स्थिति रद्द हो जाती है" : "वे स्थितियाँ रद्द हो जाती हैं"}।`,
-    `ਇਹ ${list} ਵਿੱਚ ਸੰਭਵ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ${one ? "ਉਹ ਸਥਿਤੀ ਰੱਦ ਹੋ ਜਾਂਦੀ ਹੈ" : "ਉਹ ਸਥਿਤੀਆਂ ਰੱਦ ਹੋ ਜਾਂਦੀਆਂ ਹਨ"}।`,
-  );
-  if (remaining === 1) return `${base} ${L(lang, "Only one case remains.", "अब केवल एक स्थिति बचती है।", "ਹੁਣ ਸਿਰਫ਼ ਇੱਕ ਸਥਿਤੀ ਬਚਦੀ ਹੈ।")}`;
-  return base;
+function keepCases(step: Step, l: Lang): string {
+  const keep = caseList(survivors(step), l);
+  return L(l, `Continue with ${keep}.`, `अब ${keep} से आगे बढ़िए।`, `ਹੁਣ ${keep} ਤੋਂ ਅੱਗੇ ਵਧੋ।`);
 }
 
 function casesSentence(n: number, lang: Lang): string {
@@ -266,8 +258,12 @@ function restSentences(puz: Puzzle, step: Step, lang: Lang): string[] {
   const u = puz.universe;
   const seat = (id: ItemId) => c[u.index.get(id)!]!;
   const out: string[] = [];
-  for (const p of step.items.filter((id) => id[0] === "P"))
-    out.push(L(lang, `Only one seat is left, so ${name(puz, p, "en")} sits there.`, `अब केवल एक सीट बची है, इसलिए ${name(puz, p, "hi")} वहीं बैठे हैं।`, `ਹੁਣ ਸਿਰਫ਼ ਇੱਕ ਸੀਟ ਬਚੀ ਹੈ, ਇਸ ਲਈ ${name(puz, p, "pa")} ਉੱਥੇ ਬੈਠੇ ਹਨ।`));
+  const order = displayOrder(puz, c);
+  for (const p of step.items.filter(id => id.startsWith("P"))) {
+    const last = seatLabel(puz, order.indexOf(seat(p)), seat(p), lang);
+    const who = name(puz, p, lang);
+    out.push(L(lang, `The remaining seat for ${who} is ${last}.`, `${who} के लिए सीट ${last} बचती है।`, `${who} ਲਈ ਸੀਟ ${last} ਬਚਦੀ ਹੈ।`));
+  }
   if (step.items.some((id) => id[0] === "V") && !step.items.some((id) => id[0] === "P"))
     out.push(L(lang, "The seats left empty are the vacant seats.", "जो सीटें बची हैं, वही खाली सीटें हैं।", "ਜੋ ਸੀਟਾਂ ਬਚੀਆਂ ਹਨ, ਉਹੀ ਖਾਲੀ ਸੀਟਾਂ ਹਨ।"));
   for (const f of step.items.filter((id) => id[0] === "F")) {
@@ -297,15 +293,8 @@ export function explanationLines(puz: Puzzle, lang: Lang): string[] {
     const parts: string[] = [];
     const out = ruledOut(s);
     if (s.kind === "REST") {
-      if (s.before.length > 1)
-        parts.push(
-          L(
-            lang,
-            `The remaining persons fit only one case; ${caseList(out, "en")} cannot be completed, so it is ruled out.`,
-            `बचे हुए व्यक्ति केवल एक ही स्थिति में ठीक बैठते हैं; ${caseList(out, "hi")} पूरी नहीं हो सकती, इसलिए वह रद्द हो जाती है।`,
-            `ਬਾਕੀ ਵਿਅਕਤੀ ਸਿਰਫ਼ ਇੱਕ ਹੀ ਸਥਿਤੀ ਵਿੱਚ ਠੀਕ ਬੈਠਦੇ ਹਨ; ${caseList(out, "pa")} ਪੂਰੀ ਨਹੀਂ ਹੋ ਸਕਦੀ, ਇਸ ਲਈ ਉਹ ਰੱਦ ਹੋ ਜਾਂਦੀ ਹੈ।`,
-          ),
-        );
+      for (const n of out) parts.push(placementEvidence(puz, s, n, lang));
+      if (out.length) parts.push(keepCases(s, lang));
       parts.push(...restSentences(puz, s, lang));
       if (parts.length) lines.push(`\n${L(lang, "Step", "चरण", "ਕਦਮ")} ${i + 1}. ${parts.join(" ")}`);
       return;
@@ -315,14 +304,15 @@ export function explanationLines(puz: Puzzle, lang: Lang): string[] {
     const lesson = relativeLesson(puz, s, lang);
     const rowExplained = lesson && puz.ctx.g.kind === "ROW";
     const move = rowExplained ? lesson : [lesson, explainMove(puz, s, lang)].filter(Boolean).join(" ");
-    if (move) parts.push(move);
+
     if (out.length && s.before.length > 1 && !rowExplained) {
       for (const n of out) {
-        const why = conflict(puz, s, n, lang);
+        const why = conflict(puz, s, n, lang) || placementEvidence(puz, s, n, lang);
         if (why) parts.push(why);
       }
-      parts.push(ruledOutSentence(out, lang, keep.length === 1 && s.after.length > 1 ? 2 : s.after.length));
+      parts.push(keepCases(s, lang));
     }
+    if (move) parts.push(move);
     if (s.after.length > 1) {
       if (s.after.length > keep.length) parts.push(casesSentence(s.after.length, lang));
       else if (!lesson && out.length === 0) parts.push(fillSentence(s.after.length, lang));
@@ -562,4 +552,128 @@ function relativeLesson(p: Puzzle, s: Step, l: Lang): string | undefined {
     } else return;
   }
   return reasons.join(" ").replace(/ \n/g, "\n");
+}
+
+// Replay just this step against the preceding diagram. No later clue or final seat is used.
+function placementEvidence(p: Puzzle, step: Step, n: number, l: Lang): string {
+  const before = step.before[n - 1]!;
+  const u = p.universe;
+  const g = p.ctx.g;
+  const c = step.clue;
+  const order = displayOrder(p, before);
+  const label = (seat: number) => seatLabel(p, order.indexOf(seat), seat, l);
+  const nm = (id: ItemId) => name(p, id, l);
+  const prefix = caseWord(l) + " " + n + " → ";
+  const end = l === "en" ? "." : "।";
+  const remaining = step.items.filter(id => id.startsWith("P"));
+  if (!c && remaining.length === 1) {
+    const id = remaining[0]!;
+    const seats = u.domain(before, u.index.get(id)!);
+    const k = p.persons.indexOf(id);
+    if (seats.length === 1) {
+      const seat = seats[0]!;
+      const a = nm(id), b = label(seat);
+      const adjacent = (other: number) => other >= 0 && (move(g, seat, 1) === other || move(g, seat, -1) === other);
+      const partner = p.rules.couples?.find(pair => pair.includes(k))?.find(i => i !== k);
+      if (partner != null) {
+        const other = p.persons[partner]!;
+        const place = u.env(before).seat(other);
+        if (!adjacent(place)) return prefix + L(l,
+          `${a} would have to sit in seat ${b}. That seat is not next to ${nm(other)} (${label(place)}), so the couple would be separated.`,
+          `${a} के लिए केवल सीट ${b} बची है। यह ${nm(other)} की सीट ${label(place)} के बगल में नहीं है, इसलिए यह जोड़ा साथ नहीं बैठ पाएगा।`,
+          `${a} ਲਈ ਸਿਰਫ਼ ਸੀਟ ${b} ਬਚੀ ਹੈ। ਇਹ ${nm(other)} ਦੀ ਸੀਟ ${label(place)} ਦੇ ਨਾਲ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਇਹ ਜੋੜਾ ਇਕੱਠਾ ਨਹੀਂ ਬੈਠ ਸਕਦਾ।`);
+      }
+      const neighbour = p.persons.find((other, i) => adjacent(u.env(before).seat(other)) && p.gender[i] === p.gender[k]);
+      if (neighbour && (p.rules.alternate || (p.rules.noTwoWomen && p.gender[k] === "F"))) {
+        const both = p.gender[k] === "F" ? L(l, "two women", "दो महिलाएँ", "ਦੋ ਔਰਤਾਂ") : L(l, "two men", "दो पुरुष", "ਦੋ ਮਰਦ");
+        return prefix + L(l, `Putting ${a} in the last seat (${b}) next to ${nm(neighbour)} would put ${both} together, which the rules forbid.`,
+          `आखिरी बची सीट ${b} पर ${a} को बैठाने से ${nm(neighbour)} और ${a} साथ बैठेंगे। शर्त के अनुसार ${both} साथ नहीं बैठ सकते।`,
+          `ਆਖ਼ਰੀ ਬਚੀ ਸੀਟ ${b} ਉੱਤੇ ${a} ਨੂੰ ਬਿਠਾਉਣ ਨਾਲ ${nm(neighbour)} ਅਤੇ ${a} ਇਕੱਠੇ ਬੈਠਣਗੇ। ਸ਼ਰਤ ਮੁਤਾਬਕ ${both} ਇਕੱਠੇ ਨਹੀਂ ਬੈਠ ਸਕਦੇ।`);
+      }
+    }
+  }
+  // All earlier clues concern items that have already been placed. Extend only
+  // the new items under the setup rules, then compare their actual values.
+  const choices = expand(u, [before], step.items, [], Infinity);
+  const ids = c ? clueItems(p.ctx, c) : step.items;
+  const list = (xs: string[]) => [...new Set(xs)].join(", ");
+  const values = (id: ItemId) => {
+    const i = u.index.get(id)!;
+    const raw = choices.length ? choices.map(a => a[i]!) : before[i]! >= 0 ? [before[i]!] : u.domain(before, i);
+    return [...new Set(raw)].sort((a,b) => order.indexOf(a) - order.indexOf(b));
+  };
+  const show = (id: ItemId) => {
+    const face = id.startsWith("F");
+    const title = face ? nm("P" + id.slice(1)) : id.startsWith("V") ? vacantWord(l) : nm(id);
+    const options = values(id).map(v => face ? facingWord(p, v, l) : label(v));
+    if (face) return title + " " + L(l, "faces", "का मुख", "ਦਾ ਮੂੰਹ") + " (" + options.join(" / ") + ")";
+    return title + " (" + (options.join(g.lines > 1 ? " / " : ", ") || L(l, "no seat", "कोई सीट नहीं", "ਕੋਈ ਸੀਟ ਨਹੀਂ")) + ")";
+  };
+  const facts = [...new Set(ids)].map(show).join(" · ");
+  if (!choices.length) {
+    const constraint = p.rules.alternate ? L(l, "men and women must alternate", "पुरुष और महिलाएँ बारी-बारी से बैठेंगे", "ਮਰਦ ਤੇ ਔਰਤਾਂ ਵਾਰੀ-ਵਾਰੀ ਬੈਠਣਗੇ")
+      : p.rules.noTwoWomen ? L(l, "two women cannot sit together", "दो महिलाएँ साथ नहीं बैठ सकतीं", "ਦੋ ਔਰਤਾਂ ਇਕੱਠੀਆਂ ਨਹੀਂ ਬੈਠ ਸਕਦੀਆਂ")
+      : p.rules.couples ? L(l, "each couple must sit together", "हर जोड़े को साथ बैठना है", "ਹਰ ਜੋੜੇ ਨੇ ਇਕੱਠੇ ਬੈਠਣਾ ਹੈ")
+      : L(l, "each person needs a distinct seat in the permitted row or circle", "हर व्यक्ति को अपनी पंक्ति या वृत्त में अलग सीट चाहिए", "ਹਰ ਵਿਅਕਤੀ ਨੂੰ ਆਪਣੀ ਕਤਾਰ ਜਾਂ ਚੱਕਰ ਵਿੱਚ ਵੱਖਰੀ ਸੀਟ ਚਾਹੀਦੀ ਹੈ");
+    return prefix + facts + end + " " + L(l, "Remember that ", "याद रखिए कि ", "ਯਾਦ ਰੱਖੋ ਕਿ ") + constraint + end;
+  }
+  const positions = prefix + facts + end;
+  if (!c) return positions;
+  const envs = choices.map(a => u.env(a));
+  if (c.t === "REL" || c.t === "AREL" || c.t === "BETWEEN_DIR" || c.t === "OPP" || c.t === "AOPP") {
+    const target = c.t === "BETWEEN_DIR" ? c.y : "a" in c ? c.a : c.x;
+    const required = envs.map(e => {
+      if (c.t === "BETWEEN_DIR") return relSeat(g, e.seat(c.x), e.facing(c.x), c.m + 1, c.dir);
+      if (c.t === "OPP" || c.t === "AOPP") return g.oppositeOf[e.seat(c.y)]!;
+      return relSeat(g, e.seat(c.y), e.facing(c.y), c.k, c.dir);
+    });
+    if (required.every(v => v == null || v < 0)) return positions + " " + L(l,
+      "Every move goes past the end of the row.", "हर बार गिनती पंक्ति के बाहर पहुँचती है।", "ਹਰ ਵਾਰ ਗਿਣਤੀ ਕਤਾਰ ਤੋਂ ਬਾਹਰ ਜਾਂਦੀ ਹੈ।");
+    const need = [...new Set(required.flatMap(v => v != null && v >= 0 ? [label(v)] : []))].join(" / ");
+    const who = nm(target);
+    if (required.some(v => v != null && values(target).includes(v))) {
+      const distances = list(envs.flatMap(e => {
+        const source = c.t === "BETWEEN_DIR" ? c.x : c.y;
+        const a = e.seat(source), b = e.seat(target);
+        if (lineOf(g,a) !== lineOf(g,b) || !("dir" in c)) return [];
+        const sign = rightSign(g, e.facing(source)) * (c.dir === "R" ? 1 : -1);
+        return [String(g.cyclic ? stepsTo(g,a,b,sign) : (b - a) * sign)];
+      }));
+      if (distances) return positions + " " + L(l, `Counting in the stated direction gives these signed distances (${distances}). A negative value means the opposite direction.`,
+        `बताई गई दिशा में दूरियाँ (${distances}) हैं। ऋण चिह्न उलटी दिशा दिखाता है।`,
+        `ਦੱਸੀ ਦਿਸ਼ਾ ਵਿੱਚ ਦੂਰੀਆਂ (${distances}) ਹਨ। ਘਟਾਓ ਦਾ ਨਿਸ਼ਾਨ ਉਲਟੀ ਦਿਸ਼ਾ ਦਿਖਾਉਂਦਾ ਹੈ।`);
+    }
+    if (values(target).length === 1 && !required.includes(values(target)[0]!)) {
+      const actual = label(values(target)[0]!);
+      return positions + " " + L(l, `The clue would put ${who} at ${need}, but the only available position is ${actual}.`,
+        `संकेत के अनुसार ${who} के लिए स्थान ${need} चाहिए, लेकिन केवल स्थान ${actual} संभव है।`,
+        `ਸੰਕੇਤ ਮੁਤਾਬਕ ${who} ਲਈ ਸਥਾਨ ${need} ਚਾਹੀਦਾ ਹੈ, ਪਰ ਸਿਰਫ਼ ਸਥਾਨ ${actual} ਸੰਭਵ ਹੈ।`);
+    }
+    return positions + " " + L(l, `The clue requires ${who} at ${need}. None of the possible placements works.`,
+      `संकेत के अनुसार ${who} के लिए आवश्यक स्थान है ${need}। कोई भी विकल्प मेल नहीं खाता।`,
+      `ਸੰਕੇਤ ਮੁਤਾਬਕ ${who} ਲਈ ਲੋੜੀਂਦਾ ਸਥਾਨ ਹੈ ${need}। ਕੋਈ ਵੀ ਚੋਣ ਮੇਲ ਨਹੀਂ ਖਾਂਦੀ।`);
+  }
+  if (c.t === "BETWEEN" || c.t === "NBR" || c.t === "ANBR") {
+    const x = c.t === "ANBR" ? c.a : c.x;
+    const gaps = envs.flatMap(e => {
+      const a = e.seat(x), b = e.seat(c.y);
+      if (lineOf(g,a) !== lineOf(g,b) || a === b) return [];
+      const d = Math.abs(idxOf(g,a) - idxOf(g,b));
+      return [String((g.cyclic ? Math.min(d, g.lineLen - d) : d) - 1)];
+    });
+    const gap = c.t === "BETWEEN" ? c.m : 0;
+    if (gaps.length) return positions + " " + L(l,
+      `Possible gaps between the seats are ${list(gaps)}. We need ${gap}.`,
+      `बीच में सीटों की संभावित संख्या ${list(gaps)} है। हमें ${gap} चाहिए।`,
+      `ਵਿਚਕਾਰ ਸੀਟਾਂ ਦੀ ਸੰਭਵ ਗਿਣਤੀ ${list(gaps)} ਹੈ। ਸਾਨੂੰ ${gap} ਚਾਹੀਦੀ ਹੈ।`);
+  }
+  if (c.t === "NOT_OPP") return positions + " " + L(l, "Every choice puts them opposite each other, which the clue forbids.", "हर विकल्प में दोनों आमने-सामने हैं, जबकि संकेत के अनुसार ऐसा नहीं हो सकता।", "ਹਰ ਚੋਣ ਵਿੱਚ ਦੋਵੇਂ ਆਹਮੋ-ਸਾਹਮਣੇ ਹਨ ਜਦਕਿ ਸੰਕੇਤ ਮੁਤਾਬਕ ਅਜਿਹਾ ਨਹੀਂ ਹੋ ਸਕਦਾ।");
+  if (c.t === "ATTR") return positions + " " + (c.neg
+    ? L(l, "This forces the very match the clue excludes.", "यही मेल बनता है जिसे संकेत ने मना किया है।", "ਉਹੀ ਮੇਲ ਬਣਦਾ ਹੈ ਜਿਸ ਨੂੰ ਸੰਕੇਤ ਨੇ ਮਨ੍ਹਾ ਕੀਤਾ ਹੈ।")
+    : L(l, "The name and the attribute need the same seat, but they have no seat in common.", "नाम और गुण के लिए एक ही सीट चाहिए। कोई भी सीट दोनों के लिए संभव नहीं है।", "ਨਾਂ ਤੇ ਵਿਸ਼ੇਸ਼ਤਾ ਲਈ ਇੱਕੋ ਸੀਟ ਚਾਹੀਦੀ ਹੈ। ਕੋਈ ਵੀ ਸੀਟ ਦੋਵਾਂ ਲਈ ਸੰਭਵ ਨਹੀਂ ਹੈ।"));
+  if (c.t === "SAME_FACE" || c.t === "DIFF_FACE") {
+    const pairs = list(envs.map(e => facingWord(p,e.facing(c.x),l) + " / " + facingWord(p,e.facing(c.y),l)));
+    return prefix + L(l, "The facing counts allow only ", "दिशाओं की तय संख्या के अनुसार केवल ये जोड़े संभव हैं ", "ਦਿਸ਼ਾਵਾਂ ਦੀ ਤੈਅ ਗਿਣਤੀ ਮੁਤਾਬਕ ਸਿਰਫ਼ ਇਹ ਜੋੜੇ ਸੰਭਵ ਹਨ ") + pairs + end;
+  }
+  return positions;
 }
