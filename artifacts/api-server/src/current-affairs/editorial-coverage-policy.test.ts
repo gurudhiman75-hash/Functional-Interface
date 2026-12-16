@@ -129,3 +129,12 @@ test("Dec 11 archive recovers both Shilp Guru releases, not the advance notice o
   assert.deepEqual(parsePibRegionalPriorityListing(archive, "2026-12-07"), []);
   assert.deepEqual(parsePibRegionalPriorityListing(archive, "2025-12-11"), []);
 });
+
+test("formal RBI circular titles are priority without a headline verb", () => {
+  const title = "Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026";
+  const circular = "https://rbi.org.in/SCRIPTs/BS_CircularIndexDisplay.aspx?Id=13791";
+  assert.equal(editorialPriorityReason(title, "", circular)?.category, "banking");
+  assert.equal(editorialPriorityReason(title, "", "https://www.rbi.org.in/scripts/NotificationUser.aspx?id=13791&Mode=0")?.category, "banking");
+  assert.equal(editorialPriorityReason(title, "", "https://rbi.org.in/SCRIPTS/BS_CircularIndexDisplay.aspx"), null);
+  assert.equal(editorialPriorityReason("RBI imposes monetary penalty on a bank", "", circular), null);
+});

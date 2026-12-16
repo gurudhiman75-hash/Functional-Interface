@@ -26,6 +26,8 @@ const FINANCIAL_POLICY = /\b(?:interest subvention|interest subsidy|credit guara
 const POLICY_CHANGE = /\b(?:scheme|programme?|mission|facility|framework|directions?|regulations?|monetary policy|repo rate|bank rate|cash reserve ratio|statutory liquidity ratio|policy decision)\b/i;
 const MATERIAL_ACTION = /\b(?:set[st]?|sign(?:s|ed|ing)?|ink(?:s|ed)?|launch(?:es|ed)?|approv(?:es|ed|al)|announc(?:es|ed|ement)|introduc(?:es|ed|tion)|establish(?:es|ed)?|rais(?:es|ed)|cuts?|reduc(?:es|ed|tion)|revis(?:es|ed|ion)|expand(?:s|ed)?|issue[sd]?|notifi(?:es|ed|cation)|operationali[sz](?:es|ed|ation))\b/i;
 const ROUTINE = /\b(?:weekly statistical supplement|daily reference rate|auction results?|treasury bills? auction|penalty|monetary penalty|cancellation of (?:the )?licen[cs]e|market watch|training programme|tender notice)\b/i;
+const RBI_CIRCULAR_PATH = /^\/scripts\/(?:bs_circularindexdisplay|notificationuser)\.aspx$/i;
+const RBI_FORMAL_CHANGE_TITLE = /\b(?:amendment|repeal) directions\b/i;
 
 export function bankingSourceForUrl(value: string) {
   try {
@@ -47,6 +49,15 @@ export function bankingReviewReason(title: string, summary: string, url: string)
   // Partner banks announce projects worldwide; the item needs an Indian link.
   const india = domestic || INDIA_LINK.test(context) || INDIA_LINK.test(new URL(url).pathname);
   if (development && !india) return null;
+  // RBI circulars often use a formal document title rather than a headline verb.
+  // Match a document ID, not the circular index, and keep routine exclusions above.
+  if (source.key === "rbi" && RBI_FORMAL_CHANGE_TITLE.test(title)) {
+    const documentUrl = new URL(url);
+    if (RBI_CIRCULAR_PATH.test(documentUrl.pathname)
+      && [...documentUrl.searchParams].some(([key, value]) => key.toLowerCase() === "id" && /^\d+$/.test(value))) {
+      return "Banking scheme, regulator decision or policy change";
+    }
+  }
   if (!MATERIAL_ACTION.test(title) && !/\bmonetary policy statement\b/i.test(title)) return null;
   if (FINANCING.test(title) && (domestic || development || GOVERNMENT.test(context))) {
     return "Major loan, credit or development financing";
