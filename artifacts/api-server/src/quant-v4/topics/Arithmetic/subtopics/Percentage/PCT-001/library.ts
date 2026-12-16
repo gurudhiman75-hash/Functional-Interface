@@ -72,8 +72,6 @@ const PCT_001_EN_NATURAL_STEM_OVERRIDES: Readonly<Record<string, string>> = {
     "If {rate1}% of the total output is {value1}, find the output corresponding to {rate2}% of the total.",
   "PCT-QL-119":
     "A value decreases by {percentageRate}%. By what percent must it increase to return to its original value?",
-  "PCT-QL-218":
-    "The difference between {rate1}% and {rate2}% of the total votes is {value}. Find the total number of votes.",
   "PCT-QL-1102":
     "A fruit seller has {baseValue} apples and sells {percentageRate}% of them. Find the number of apples sold.",
   "PCT-QL-111":

@@ -258,11 +258,11 @@
   "PCT-CP-005": {
     "families": {
       "PCT-QL-009": {
-        "template": "ਕਿਸੇ ਮਾਤਰਾ ਨੂੰ {partA}:{partB} ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਵੰਡਿਆ ਗਿਆ ਹੈ। {targetPartLabel} ਨਾਲ ਸੰਬੰਧਿਤ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਰੱਖ ਵਿੱਚ ਰਹਿੰਦੇ ਜਾਨਵਰਾਂ ਨੂੰ {partA}:{partB} ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਦੋ ਸਮੂਹਾਂ ਵਿੱਚ ਵੰਡਿਆ ਗਿਆ ਹੈ। ਕੁੱਲ ਗਿਣਤੀ ਵਿੱਚ {targetPartLabel} ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਹੈ?",
         "difficulty": "Easy"
       },
       "PCT-QL-010": {
-        "template": "ਦੋ ਭਾਗਾਂ ਦਾ ਅਨੁਪਾਤ {partA}:{partB} ਹੈ। {targetPartLabel} ਨੂੰ ਪੂਰੇ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਵਜੋਂ ਦਰਸਾਓ।",
+        "template": "ਅਜਾਇਬ ਘਰ ਦੀਆਂ ਵਸਤਾਂ ਨੂੰ {partA}:{partB} ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਦੋ ਸਮੂਹਾਂ ਵਿੱਚ ਵੰਡਿਆ ਗਿਆ ਹੈ। ਕੁੱਲ ਗਿਣਤੀ ਵਿੱਚ {targetPartLabel} ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਹੈ?",
         "difficulty": "Easy"
       },
       "PCT-QL-033": {
@@ -386,7 +386,7 @@
   "PCT-CP-007": {
     "families": {
       "PCT-QL-013": {
-        "template": "{rate1}% ਵਿਦਿਆਰਥੀ {partLabel} ਹਨ ਅਤੇ {rate2}% {otherLabel} ਹਨ। ਇਨ੍ਹਾਂ ਪ੍ਰਤੀਸ਼ਤਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਸਕੂਲ ਵਿੱਚ {rate1}% {partLabel} ਅਤੇ {rate2}% {otherLabel} ਸ਼ਤਰੰਜ ਖੇਡਦੇ ਹਨ। ਭਾਗੀਦਾਰੀ ਦੀਆਂ ਦੋਵਾਂ ਦਰਾਂ ਵਿੱਚ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਅੰਕਾਂ ਦਾ ਫ਼ਰਕ ਹੈ?",
         "difficulty": "Easy"
       },
       "PCT-QL-014": {
@@ -578,7 +578,7 @@
   "PCT-CP-010": {
     "families": {
       "PCT-QL-019": {
-        "template": "{totalValue} ਦੀ {wholeLabel} ਵਿੱਚ {rate1}% {otherLabel}, {rate2}% {thirdLabel} ਅਤੇ {targetRate}% {targetLabel} ਹਨ। {targetLabel} ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਸ਼ਹਿਰ ਦੀ {wholeLabel} {totalValue} ਹੈ। ਇਸ ਵਿੱਚ {rate1}% ਬਾਲਗ {otherLabel}, {rate2}% ਬਾਲਗ {thirdLabel} ਅਤੇ {targetRate}% {targetLabel} ਹਨ। ਸ਼ਹਿਰ ਵਿੱਚ ਕਿੰਨੇ {targetLabel} ਹਨ?",
         "difficulty": "Medium"
       },
       "PCT-QL-020": {

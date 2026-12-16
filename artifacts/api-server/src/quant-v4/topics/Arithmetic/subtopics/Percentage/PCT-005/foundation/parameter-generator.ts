@@ -1,3 +1,4 @@
+import { compatibleCount } from "../../discrete-counts";
 import {
   getAnswerType,
   getQuestionLanguageIds,
@@ -67,23 +68,46 @@ function rateFactor(direction: string | undefined, rate: number | undefined) {
 
 function constrainDiscreteCountVariables(
   variables: Pct005Variables,
+  taskKind: string,
   answerType: string,
   seed: string,
 ) {
+  if (typeof variables.labelA === "string" && /attendance|passengers|stock|output/i.test(variables.labelA)) {
+    const counts: Pct005Variables = { ...variables, valuePrefix: "" };
+    for (const side of ["A", "B"] as const) {
+      const change = (stage: number) => rateFactor(
+        String(variables["direction" + side + stage]), Number(variables["rate" + side + stage]),
+      );
+      const first = change(1);
+      const base = Number(variables["original" + side]);
+      const start = /attendance/i.test(variables.labelA) ? base / 10 : base;
+      counts["original" + side] = compatibleCount(start, [first, first * change(2)]);
+    }
+    return counts;
+  }
+  if (typeof variables.originalValue === "number" &&
+      (answerType === "COUNT" || isDiscreteCountLabel(String(variables.wholeLabel)))) {
+    // Direct two-stage tasks encode the signs in the task, not in direction fields.
+    const signs: Record<string, number[]> = {
+      successiveIncrease: [1, 1], successiveDecrease: [-1, -1],
+      increaseThenDecrease: [1, -1], decreaseThenIncrease: [-1, 1],
+    };
+    let factor = 1;
+    const factors = [];
+    for (let i = 1; i <= 4; i++) {
+      const rate = variables["rate" + i];
+      if (typeof rate !== "number") break;
+      const sign = signs[taskKind]?.[i - 1] ?? (variables["direction" + i] === "decrease" ? -1 : 1);
+      factor *= 1 + sign * rate / 100;
+      factors.push(factor);
+    }
+    return { ...variables, originalValue: compatibleCount(variables.originalValue, factors) };
+  }
   if (answerType !== "ABSOLUTE" || !isDiscreteCountLabel(String(variables.wholeLabel ?? ""))) {
     return variables;
   }
 
   const output = { ...variables };
-
-  if (typeof output.originalValue === "number") {
-    const factor =
-      rateFactor(String(output.direction1 ?? ""), typeof output.rate1 === "number" ? output.rate1 : undefined) *
-      rateFactor(String(output.direction2 ?? ""), typeof output.rate2 === "number" ? output.rate2 : undefined) *
-      rateFactor(String(output.direction3 ?? ""), typeof output.rate3 === "number" ? output.rate3 : undefined) *
-      rateFactor(String(output.direction4 ?? ""), typeof output.rate4 === "number" ? output.rate4 : undefined);
-    output.originalValue = chooseCompatibleDiscreteBase(output.originalValue, factor, `${seed}:original-value`);
-  }
 
   if (typeof output.finalValue === "number" && typeof output.rate1 === "number" && typeof output.rate2 === "number") {
     const factor = rateFactor(String(output.direction1 ?? ""), typeof output.rate1 === "number" ? output.rate1 : undefined) * rateFactor(String(output.direction2 ?? ""), typeof output.rate2 === "number" ? output.rate2 : undefined);
@@ -620,6 +644,7 @@ export function generatePct005Parameters(cpId: Pct005CanonicalProblemId, input: 
   const requiredVariables = getRequiredVariables(cpId, questionLanguageId);
   const numericVariables = constrainDiscreteCountVariables(
     createVariables(questionLanguageId, resolvedDifficulty, seed, "en"),
+    taskKind,
     answerType,
     seed,
   );

@@ -194,7 +194,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-803": {
-        "template": "{percentageRate}% को सरल भिन्न के रूप में लिखिए।",
+        "template": "एक पूरे चक्कर का {percentageRate}% किस भिन्न के बराबर है? उत्तर सरलतम रूप में दीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-903": {
@@ -202,7 +202,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-1003": {
-        "template": "{percentageRate}% को न्यूनतम रूप वाले भिन्न में लिखिए।",
+        "template": "एक टंकी {percentageRate}% भरी है। इसकी कुल क्षमता का कितना भाग भरा है? उत्तर भिन्न में दीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-1103": {
@@ -346,7 +346,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-106": {
-        "template": "यदि A, B से {percentageRate}% अधिक है, तो B, A से कितने प्रतिशत कम है?",
+        "template": "A का वेतन B के वेतन से {percentageRate}% अधिक है। B का वेतन A के वेतन से कितने प्रतिशत कम है?",
         "difficulty": "Medium"
       },
       "PCT-QL-206": {
@@ -354,11 +354,11 @@
         "difficulty": "Medium"
       },
       "PCT-QL-306": {
-        "template": "A, B से {percentageRate}% अधिक है। B, A से कितने प्रतिशत कम है?",
+        "template": "A का किराया B के किराये से {percentageRate}% अधिक है। B का किराया A के किराये से कितने प्रतिशत कम है?",
         "difficulty": "Medium"
       },
       "PCT-QL-406": {
-        "template": "यदि A, B से {percentageRate}% अधिक है, तो B, A से कितने प्रतिशत कम है?",
+        "template": "A का शुल्क B के शुल्क से {percentageRate}% अधिक है। B का शुल्क A के शुल्क से कितने प्रतिशत कम है?",
         "difficulty": "Medium"
       },
       "PCT-QL-007": {
@@ -366,7 +366,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-107": {
-        "template": "यदि A, B से {percentageRate}% कम है, तो B, A से कितने प्रतिशत अधिक है?",
+        "template": "A का वेतन B के वेतन से {percentageRate}% कम है। B का वेतन A के वेतन से कितने प्रतिशत अधिक है?",
         "difficulty": "Medium"
       },
       "PCT-QL-207": {
@@ -374,11 +374,11 @@
         "difficulty": "Medium"
       },
       "PCT-QL-307": {
-        "template": "A, B से {percentageRate}% कम है। B, A से कितने प्रतिशत अधिक है?",
+        "template": "A का किराया B के किराये से {percentageRate}% कम है। B का किराया A के किराये से कितने प्रतिशत अधिक है?",
         "difficulty": "Medium"
       },
       "PCT-QL-407": {
-        "template": "यदि A, B से {percentageRate}% कम है, तो B, A से कितने प्रतिशत अधिक है?",
+        "template": "A का शुल्क B के शुल्क से {percentageRate}% कम है। B का शुल्क A के शुल्क से कितने प्रतिशत अधिक है?",
         "difficulty": "Medium"
       },
       "PCT-QL-008": {
@@ -386,7 +386,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-108": {
-        "template": "यदि A का {rate1}%, B के {rate2}% के बराबर है, तो A:B ज्ञात कीजिए।",
+        "template": "दो निधियों A और B से बराबर राशि दी गई। यह A का {rate1}% और B का {rate2}% है। A और B की मूल राशियों का अनुपात क्या है?",
         "difficulty": "Medium"
       },
       "PCT-QL-208": {
@@ -418,7 +418,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-409": {
-        "template": "अपना {percentageRate}% धन खर्च करने के बाद किसी व्यक्ति के पास Rs. {value} शेष बचते हैं। उसकी प्रारंभिक कुल राशि ज्ञात कीजिए।",
+        "template": "किसी व्यक्ति ने ₹{value} खर्च किए। यह उसकी कुल राशि का {percentageRate}% है। शुरू में उसके पास कितने रुपये थे?",
         "difficulty": "Easy"
       },
       "PCT-QL-509": {
@@ -454,7 +454,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-1309": {
-        "template": "एक कक्षा में अनुपस्थित छात्रों की संख्या {value} है, जो कुल संख्या का {percentageRate}% है। कुल छात्रों की संख्या ज्ञात कीजिए।",
+        "template": "एक विद्यालय में एक दिन {value} विद्यार्थी अनुपस्थित थे। ये कुल विद्यार्थियों का {percentageRate}% थे। विद्यालय में कुल कितने विद्यार्थी हैं?",
         "difficulty": "Easy"
       },
       "PCT-QL-1409": {
@@ -654,19 +654,19 @@
         "difficulty": "Easy"
       },
       "PCT-QL-118": {
-        "template": "एक अनुदान-पत्र में {rate1}% और {rate2}% हिस्सों का अंतर {value} है। कुल अनुदान ज्ञात कीजिए।",
+        "template": "दो विभागों को कुल अनुदान का क्रमशः {rate1}% और {rate2}% मिला। दोनों हिस्सों में ₹{value} का अंतर है। कुल अनुदान कितना था?",
         "difficulty": "Medium"
       },
       "PCT-QL-218": {
-        "template": "एक मत-अभिलेख में {rate1}% और {rate2}% हिस्सों का अंतर {value} है। कुल मत ज्ञात कीजिए।",
+        "template": "चुनाव में दो उम्मीदवारों को डाले गए मतों के क्रमशः {rate1}% और {rate2}% मिले। उनके मतों का अंतर {value} है। कुल कितने मत डाले गए?",
         "difficulty": "Medium"
       },
       "PCT-QL-318": {
-        "template": "एक भंडार-पत्र में {rate1}% और {rate2}% हिस्सों का अंतर {value} है। कुल भंडार ज्ञात कीजिए।",
+        "template": "दो विभागों को कुल स्टॉक का क्रमशः {rate1}% और {rate2}% मिला। दोनों हिस्सों में {value} इकाइयों का अंतर है। कुल स्टॉक कितना था?",
         "difficulty": "Medium"
       },
       "PCT-QL-418": {
-        "template": "एक बजट टिप्पणी में {rate1}% और {rate2}% आवंटनों का अंतर {value} है। कुल बजट ज्ञात कीजिए।",
+        "template": "दो विभागों को कुल बजट का क्रमशः {rate1}% और {rate2}% मिला। दोनों हिस्सों में ₹{value} का अंतर है। कुल बजट कितना था?",
         "difficulty": "Medium"
       },
       "PCT-QL-119": {
@@ -1246,7 +1246,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-247": {
-        "template": "दो उम्मीदवारों वाले चुनाव में एक उम्मीदवार को {rate1}% वोट मिले और वह {voteDifference} वोटों से हार गया। कुल वोट ज्ञात कीजिए।",
+        "template": "एक कॉलेज के चुनाव में सभी वैध मत दो उम्मीदवारों को मिले। हारने वाले को {rate1}% वैध मत मिले और वह {voteDifference} मतों से हारा। कुल कितने वैध मत पड़े?",
         "difficulty": "Medium"
       },
       "PCT-QL-347": {

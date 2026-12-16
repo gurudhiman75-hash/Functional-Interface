@@ -258,11 +258,11 @@
   "PCT-CP-005": {
     "families": {
       "PCT-QL-009": {
-        "template": "A wildlife reserve divides its recorded animals in the ratio {partA}:{partB}. Find the percentage of the {targetPartLabel}.",
+        "template": "The animals in a reserve are divided into two groups in the ratio {partA}:{partB}. What percentage of the total does the {targetPartLabel} represent?",
         "difficulty": "Easy"
       },
       "PCT-QL-010": {
-        "template": "A museum collection record splits exhibits in the ratio {partA}:{partB}. Express the {targetPartLabel} as a percentage of the whole.",
+        "template": "The exhibits in a museum are divided into two groups in the ratio {partA}:{partB}. What percentage of the total does the {targetPartLabel} represent?",
         "difficulty": "Easy"
       },
       "PCT-QL-033": {
@@ -386,7 +386,7 @@
   "PCT-CP-007": {
     "families": {
       "PCT-QL-013": {
-        "template": "{rate1}% of the students are {partLabel} and {rate2}% are {otherLabel}. Find the difference between the two percentages.",
+        "template": "In a school, {rate1}% of the {partLabel} and {rate2}% of the {otherLabel} play chess. How many percentage points separate the two participation rates?",
         "difficulty": "Easy"
       },
       "PCT-QL-014": {
@@ -578,7 +578,7 @@
   "PCT-CP-010": {
     "families": {
       "PCT-QL-019": {
-        "template": "Out of {totalValue} {wholeLabel}, {rate1}% are {otherLabel}, {rate2}% are {thirdLabel}, and {targetRate}% are {targetLabel}. Find the number of {targetLabel}.",
+        "template": "A town has a {wholeLabel} of {totalValue}. Adult {otherLabel} account for {rate1}%, adult {thirdLabel} for {rate2}% and {targetLabel} for {targetRate}%. How many {targetLabel} live in the town?",
         "difficulty": "Medium"
       },
       "PCT-QL-020": {

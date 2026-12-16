@@ -194,7 +194,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-803": {
-        "template": "Write {percentageRate}% as a simple fraction.",
+        "template": "What fraction of a full turn is {percentageRate}% of a turn? Give the answer in lowest terms.",
         "difficulty": "Easy"
       },
       "PCT-QL-903": {
@@ -202,7 +202,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-1003": {
-        "template": "Write {percentageRate}% in lowest terms.",
+        "template": "A tank is {percentageRate}% full. What fraction of its capacity is filled?",
         "difficulty": "Easy"
       },
       "PCT-QL-1103": {
@@ -346,7 +346,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-106": {
-        "template": "If A is {percentageRate}% more than B, by what percent is B less than A?",
+        "template": "A's salary is {percentageRate}% more than B's. By what percentage is B's salary lower than A's?",
         "difficulty": "Medium"
       },
       "PCT-QL-206": {
@@ -354,11 +354,11 @@
         "difficulty": "Medium"
       },
       "PCT-QL-306": {
-        "template": "A exceeds B by {percentageRate}%. By what percent is B less than A?",
+        "template": "A's rent is {percentageRate}% more than B's. By what percentage is B's rent lower than A's?",
         "difficulty": "Medium"
       },
       "PCT-QL-406": {
-        "template": "If A is {percentageRate}% above B, by what percent is B below A?",
+        "template": "A's fee is {percentageRate}% more than B's. By what percentage is B's fee lower than A's?",
         "difficulty": "Medium"
       },
       "PCT-QL-007": {
@@ -366,7 +366,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-107": {
-        "template": "If A is {percentageRate}% less than B, by what percent is B more than A?",
+        "template": "A's salary is {percentageRate}% less than B's. By what percentage is B's salary higher than A's?",
         "difficulty": "Medium"
       },
       "PCT-QL-207": {
@@ -374,11 +374,11 @@
         "difficulty": "Medium"
       },
       "PCT-QL-307": {
-        "template": "A is lower than B by {percentageRate}%. By what percent is B greater than A?",
+        "template": "A's rent is {percentageRate}% less than B's. By what percentage is B's rent higher than A's?",
         "difficulty": "Medium"
       },
       "PCT-QL-407": {
-        "template": "If A is {percentageRate}% below B, by what percent is B above A?",
+        "template": "A's fee is {percentageRate}% less than B's. By what percentage is B's fee higher than A's?",
         "difficulty": "Medium"
       },
       "PCT-QL-008": {
@@ -386,7 +386,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-108": {
-        "template": "If {rate1}% of A equals {rate2}% of B, find A:B.",
+        "template": "Two funds A and B contribute equal amounts to a project. The contributions are {rate1}% of A and {rate2}% of B. What is the ratio A:B?",
         "difficulty": "Medium"
       },
       "PCT-QL-208": {
@@ -418,7 +418,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-409": {
-        "template": "After spending {percentageRate}% of his money, a man has Rs. {value} left as his expenditure. Find his initial total amount.",
+        "template": "A person spends ₹{value}, which is {percentageRate}% of the money available. How much money did the person have initially?",
         "difficulty": "Easy"
       },
       "PCT-QL-509": {
@@ -454,7 +454,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-1309": {
-        "template": "The number of absent students in a class is {value}, which is {percentageRate}% of the total. Find the total students.",
+        "template": "On a school day, {value} students are absent. They account for {percentageRate}% of the school enrolment. How many students are enrolled?",
         "difficulty": "Easy"
       },
       "PCT-QL-1409": {
@@ -526,7 +526,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-012": {
-        "template": "If {percentageRate}% is added to a number, it becomes {finalValue}. Find the number.",
+        "template": "A number increases by {percentageRate}% of its original value to {finalValue}. What was the original number?",
         "difficulty": "Medium"
       },
       "PCT-QL-112": {
@@ -546,7 +546,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-013": {
-        "template": "If {percentageRate}% is subtracted from a number, it becomes {finalValue}. Find the number.",
+        "template": "A number is reduced by {percentageRate}% to {finalValue}. What was the original number?",
         "difficulty": "Medium"
       },
       "PCT-QL-113": {
@@ -566,7 +566,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-014": {
-        "template": "After increasing a number by {percentageRate}%, it becomes {finalValue}. Find the old number.",
+        "template": "After increasing a number by {percentageRate}%, it becomes {finalValue}. What was the original number?",
         "difficulty": "Medium"
       },
       "PCT-QL-114": {
@@ -650,19 +650,19 @@
         "difficulty": "Medium"
       },
       "PCT-QL-118": {
-        "template": "A grant sheet says {rate1}% and {rate2}% shares differ by {value}. Find the total grant.",
+        "template": "Two departments receive {rate1}% and {rate2}% of the same grant. Their allocations differ by ₹{value}. What is the total grant?",
         "difficulty": "Medium"
       },
       "PCT-QL-218": {
-        "template": "A vote record shows the difference between {rate1}% and {rate2}% shares is {value}. Find the total votes.",
+        "template": "Two candidates receive {rate1}% and {rate2}% of the votes cast in an election. Their vote totals differ by {value}. How many votes were cast?",
         "difficulty": "Medium"
       },
       "PCT-QL-318": {
-        "template": "A stock sheet shows the difference between {rate1}% and {rate2}% portions is {value}. Find the total stock.",
+        "template": "Two departments receive {rate1}% and {rate2}% of the same stock. Their allocations differ by {value} units. What is the total stock?",
         "difficulty": "Medium"
       },
       "PCT-QL-418": {
-        "template": "A budget note shows the difference between {rate1}% and {rate2}% allocations is {value}. Find the total budget.",
+        "template": "Two departments receive {rate1}% and {rate2}% of the same budget. Their allocations differ by ₹{value}. What is the total budget?",
         "difficulty": "Medium"
       },
       "PCT-QL-019": {
@@ -690,7 +690,7 @@
   "PCT-CP-003": {
     "families": {
       "PCT-QL-020": {
-        "template": "Two successive increases of {rate1}% and {rate2}% are equal to a single increase of how much?",
+        "template": "What single percentage increase is equivalent to successive increases of {rate1}% and {rate2}%?",
         "difficulty": "Medium"
       },
       "PCT-QL-120": {
@@ -730,43 +730,43 @@
         "difficulty": "Medium"
       },
       "PCT-QL-022": {
-        "template": "A number is increased by {rate1}% and then decreased by {rate2}%. Find the total change percent.",
+        "template": "A number is increased by {rate1}% and then decreased by {rate2}%. What is the net percentage change from the original number?",
         "difficulty": "Medium"
       },
       "PCT-QL-122": {
-        "template": "A ticket price rose by {rate1}% after revision and then fell by {rate2}% after a concession. Find the total change percent.",
+        "template": "A ticket price rose by {rate1}% after revision and then fell by {rate2}% after a concession. What is the net percentage change from the original number?",
         "difficulty": "Medium"
       },
       "PCT-QL-222": {
-        "template": "A ticket count rose by {rate1}% after advance booking and then fell by {rate2}% after cancellations. Find the total change percent.",
+        "template": "A ticket count rose by {rate1}% after advance booking and then fell by {rate2}% after cancellations. What is the net percentage change from the original number?",
         "difficulty": "Medium"
       },
       "PCT-QL-322": {
-        "template": "A stock register first rose by {rate1}% after fresh supply and later fell by {rate2}% after sales. Find the total change percent.",
+        "template": "A stock register first rose by {rate1}% after fresh supply and later fell by {rate2}% after sales. What is the net percentage change from the original number?",
         "difficulty": "Medium"
       },
       "PCT-QL-422": {
-        "template": "A website traffic note shows a {rate1}% rise during a campaign and a {rate2}% fall after it ended. Find the total change percent.",
+        "template": "A website traffic note shows a {rate1}% rise during a campaign and a {rate2}% fall after it ended. What is the net percentage change from the original number?",
         "difficulty": "Medium"
       },
       "PCT-QL-023": {
-        "template": "The price of an item is increased by {rate1}% and then decreased by {rate2}%. Find the net change in price percent.",
+        "template": "The price of an item is increased by {rate1}% and then decreased by {rate2}%. What is the net percentage change in the price?",
         "difficulty": "Medium"
       },
       "PCT-QL-123": {
-        "template": "A sale notice first raises the marked price by {rate1}% and later gives a {rate2}% reduction. Find the net change in price percent.",
+        "template": "A sale notice first raises the marked price by {rate1}% and later gives a {rate2}% reduction. What is the net percentage change in the price?",
         "difficulty": "Medium"
       },
       "PCT-QL-223": {
-        "template": "A bill revision first raised the price by {rate1}% and later reduced it by {rate2}%. Find the net change in price percent.",
+        "template": "A bill revision first raised the price by {rate1}% and later reduced it by {rate2}%. What is the net percentage change in the price?",
         "difficulty": "Medium"
       },
       "PCT-QL-323": {
-        "template": "A sale circular first increased the marked price by {rate1}% and later allowed a {rate2}% concession. Find the net change in price percent.",
+        "template": "A sale circular first increased the marked price by {rate1}% and later allowed a {rate2}% concession. What is the net percentage change in the price?",
         "difficulty": "Medium"
       },
       "PCT-QL-423": {
-        "template": "A tax note first raised the item price by {rate1}% and then lowered it by {rate2}%. Find the net change in price percent.",
+        "template": "A tax note first raised the item price by {rate1}% and then lowered it by {rate2}%. What is the net percentage change in the price?",
         "difficulty": "Medium"
       },
       "PCT-QL-024": {
@@ -854,7 +854,7 @@
   "PCT-CP-004": {
     "families": {
       "PCT-QL-028": {
-        "template": "If the price of sugar increases by {percentageRate}%, by how much percent should a family reduce its consumption to keep the expenditure same?",
+        "template": "If the price of sugar increases by {percentageRate}%, by what percentage should a family reduce its consumption to keep its spending on sugar unchanged?",
         "difficulty": "Medium"
       },
       "PCT-QL-128": {
@@ -874,7 +874,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-029": {
-        "template": "The price of petrol falls by {percentageRate}%. By what percent can a person increase his consumption so that the total cost remains same?",
+        "template": "The price of petrol falls by {percentageRate}%. By what percent can a person increase his consumption without increasing the total cost?",
         "difficulty": "Medium"
       },
       "PCT-QL-129": {
@@ -1246,7 +1246,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-247": {
-        "template": "In a two-candidate election, one candidate got {rate1}% votes and lost by {voteDifference} votes. Find the total number of votes.",
+        "template": "In a college election, two candidates share all valid votes. The runner-up receives {rate1}% of them and loses by {voteDifference} votes. How many valid votes were cast?",
         "difficulty": "Medium"
       },
       "PCT-QL-347": {

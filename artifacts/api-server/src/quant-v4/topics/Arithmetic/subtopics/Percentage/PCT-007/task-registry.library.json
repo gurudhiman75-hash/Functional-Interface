@@ -2494,7 +2494,7 @@
         "totalValue"
       ],
       "scenarioFamily": "component_from_total",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-202": {
       "cpId": "PCT-CP-005",
@@ -2506,7 +2506,7 @@
         "totalValue"
       ],
       "scenarioFamily": "component_from_total",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-203": {
       "cpId": "PCT-CP-005",
@@ -2518,7 +2518,7 @@
         "totalValue"
       ],
       "scenarioFamily": "component_from_total",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-204": {
       "cpId": "PCT-CP-005",
@@ -2530,7 +2530,7 @@
         "totalValue"
       ],
       "scenarioFamily": "component_from_total",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-205": {
       "cpId": "PCT-CP-005",
@@ -2542,7 +2542,7 @@
         "totalValue"
       ],
       "scenarioFamily": "component_from_total",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-206": {
       "cpId": "PCT-CP-005",
@@ -2554,7 +2554,7 @@
         "totalValue"
       ],
       "scenarioFamily": "component_from_total",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-207": {
       "cpId": "PCT-CP-005",
@@ -2566,7 +2566,7 @@
         "totalValue"
       ],
       "scenarioFamily": "component_from_total",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-208": {
       "cpId": "PCT-CP-005",
@@ -2602,7 +2602,7 @@
         "totalValue"
       ],
       "scenarioFamily": "component_from_total",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-211": {
       "cpId": "PCT-CP-005",
@@ -2614,7 +2614,7 @@
         "totalValue"
       ],
       "scenarioFamily": "other_component_from_total",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-212": {
       "cpId": "PCT-CP-005",
@@ -2626,7 +2626,7 @@
         "totalValue"
       ],
       "scenarioFamily": "other_component_from_total",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-213": {
       "cpId": "PCT-CP-005",
@@ -2638,7 +2638,7 @@
         "totalValue"
       ],
       "scenarioFamily": "other_component_from_total",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-214": {
       "cpId": "PCT-CP-005",
@@ -2650,7 +2650,7 @@
         "totalValue"
       ],
       "scenarioFamily": "other_component_from_total",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-215": {
       "cpId": "PCT-CP-005",
@@ -2662,7 +2662,7 @@
         "totalValue"
       ],
       "scenarioFamily": "other_component_from_total",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-216": {
       "cpId": "PCT-CP-005",
@@ -2674,7 +2674,7 @@
         "totalValue"
       ],
       "scenarioFamily": "other_component_from_total",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-217": {
       "cpId": "PCT-CP-005",
@@ -2686,7 +2686,7 @@
         "totalValue"
       ],
       "scenarioFamily": "other_component_from_total",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-218": {
       "cpId": "PCT-CP-005",
@@ -2722,7 +2722,7 @@
         "totalValue"
       ],
       "scenarioFamily": "other_component_from_total",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-221": {
       "cpId": "PCT-CP-005",
@@ -2734,7 +2734,7 @@
         "value1"
       ],
       "scenarioFamily": "total_from_component",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-222": {
       "cpId": "PCT-CP-005",
@@ -2746,7 +2746,7 @@
         "value1"
       ],
       "scenarioFamily": "total_from_component",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-223": {
       "cpId": "PCT-CP-005",
@@ -2758,7 +2758,7 @@
         "value1"
       ],
       "scenarioFamily": "total_from_component",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-224": {
       "cpId": "PCT-CP-005",
@@ -2770,7 +2770,7 @@
         "value1"
       ],
       "scenarioFamily": "total_from_component",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-225": {
       "cpId": "PCT-CP-005",
@@ -2782,7 +2782,7 @@
         "value1"
       ],
       "scenarioFamily": "total_from_component",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-226": {
       "cpId": "PCT-CP-005",
@@ -2794,7 +2794,7 @@
         "value1"
       ],
       "scenarioFamily": "total_from_component",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-227": {
       "cpId": "PCT-CP-005",
@@ -2806,7 +2806,7 @@
         "value1"
       ],
       "scenarioFamily": "total_from_component",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-228": {
       "cpId": "PCT-CP-005",
@@ -2842,7 +2842,7 @@
         "value1"
       ],
       "scenarioFamily": "total_from_component",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-231": {
       "cpId": "PCT-CP-005",
@@ -2854,7 +2854,7 @@
         "totalValue"
       ],
       "scenarioFamily": "rate_from_component",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-232": {
       "cpId": "PCT-CP-005",
@@ -2866,7 +2866,7 @@
         "totalValue"
       ],
       "scenarioFamily": "rate_from_component",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-233": {
       "cpId": "PCT-CP-005",
@@ -2878,7 +2878,7 @@
         "totalValue"
       ],
       "scenarioFamily": "rate_from_component",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-234": {
       "cpId": "PCT-CP-005",
@@ -2890,7 +2890,7 @@
         "totalValue"
       ],
       "scenarioFamily": "rate_from_component",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-235": {
       "cpId": "PCT-CP-005",
@@ -2902,7 +2902,7 @@
         "totalValue"
       ],
       "scenarioFamily": "rate_from_component",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-236": {
       "cpId": "PCT-CP-005",
@@ -2914,7 +2914,7 @@
         "totalValue"
       ],
       "scenarioFamily": "rate_from_component",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-237": {
       "cpId": "PCT-CP-005",
@@ -2926,7 +2926,7 @@
         "totalValue"
       ],
       "scenarioFamily": "rate_from_component",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-238": {
       "cpId": "PCT-CP-005",
@@ -2962,7 +2962,7 @@
         "totalValue"
       ],
       "scenarioFamily": "rate_from_component",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-241": {
       "cpId": "PCT-CP-005",
@@ -2974,7 +2974,7 @@
         "value1"
       ],
       "scenarioFamily": "total_from_other_component",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-242": {
       "cpId": "PCT-CP-005",
@@ -2986,7 +2986,7 @@
         "value1"
       ],
       "scenarioFamily": "total_from_other_component",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-243": {
       "cpId": "PCT-CP-005",
@@ -2998,7 +2998,7 @@
         "value1"
       ],
       "scenarioFamily": "total_from_other_component",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-244": {
       "cpId": "PCT-CP-005",
@@ -3010,7 +3010,7 @@
         "value1"
       ],
       "scenarioFamily": "total_from_other_component",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-245": {
       "cpId": "PCT-CP-005",
@@ -3022,7 +3022,7 @@
         "value1"
       ],
       "scenarioFamily": "total_from_other_component",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-246": {
       "cpId": "PCT-CP-005",
@@ -3034,7 +3034,7 @@
         "value1"
       ],
       "scenarioFamily": "total_from_other_component",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-247": {
       "cpId": "PCT-CP-005",
@@ -3046,7 +3046,7 @@
         "value1"
       ],
       "scenarioFamily": "total_from_other_component",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-248": {
       "cpId": "PCT-CP-005",
@@ -3082,7 +3082,7 @@
         "value1"
       ],
       "scenarioFamily": "total_from_other_component",
-      "contextTag": "litres|mixture|plain"
+      "contextTag": "kg|mixture|plain"
     },
     "PCT-QL-251": {
       "cpId": "PCT-CP-006",

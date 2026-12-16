@@ -25,7 +25,7 @@ function decimalsOf(text: string) {
 
 function stemNumbers(stem: string): number[] {
   const found = (stem.match(/\d[\d,]*\.?\d*/g) ?? []).map(parseNumber).filter((n) => Number.isFinite(n) && n > 0);
-  return [...new Set(found)].slice(0, 6);
+  return [...new Set(found)].sort((a, b) => a - b).slice(0, 6);
 }
 
 export function isSimplePctAnswer(answer: string) {

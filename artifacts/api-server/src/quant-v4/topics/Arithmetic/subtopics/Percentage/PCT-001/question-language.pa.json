@@ -194,7 +194,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-803": {
-        "template": "{percentageRate}% ਨੂੰ ਸਰਲ ਭਿੰਨ ਦੇ ਰੂਪ ਵਿੱਚ ਲਿਖੋ।",
+        "template": "ਇੱਕ ਪੂਰੇ ਚੱਕਰ ਦਾ {percentageRate}% ਕਿਹੜੀ ਭਿੰਨ ਦੇ ਬਰਾਬਰ ਹੈ? ਉੱਤਰ ਸਰਲਤਮ ਰੂਪ ਵਿੱਚ ਦਿਓ।",
         "difficulty": "Easy"
       },
       "PCT-QL-903": {
@@ -202,7 +202,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-1003": {
-        "template": "{percentageRate}% ਨੂੰ ਸਭ ਤੋਂ ਸਰਲ ਭਿੰਨ ਰੂਪ ਵਿੱਚ ਲਿਖੋ।",
+        "template": "ਇੱਕ ਟੈਂਕੀ {percentageRate}% ਭਰੀ ਹੈ। ਇਸ ਦੀ ਕੁੱਲ ਸਮਰੱਥਾ ਦਾ ਕਿੰਨਾ ਹਿੱਸਾ ਭਰਿਆ ਹੈ? ਉੱਤਰ ਭਿੰਨ ਵਿੱਚ ਦਿਓ।",
         "difficulty": "Easy"
       },
       "PCT-QL-1103": {
@@ -346,7 +346,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-106": {
-        "template": "ਜੇ A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ, ਤਾਂ B, A ਨਾਲੋਂ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਘੱਟ ਹੈ?",
+        "template": "A ਦੀ ਤਨਖ਼ਾਹ B ਦੀ ਤਨਖ਼ਾਹ ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। B ਦੀ ਤਨਖ਼ਾਹ A ਦੀ ਤਨਖ਼ਾਹ ਨਾਲੋਂ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਘੱਟ ਹੈ?",
         "difficulty": "Medium"
       },
       "PCT-QL-206": {
@@ -354,11 +354,11 @@
         "difficulty": "Medium"
       },
       "PCT-QL-306": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। B, A ਨਾਲੋਂ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਘੱਟ ਹੈ?",
+        "template": "A ਦਾ ਕਿਰਾਇਆ B ਦੇ ਕਿਰਾਏ ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। B ਦਾ ਕਿਰਾਇਆ A ਦੇ ਕਿਰਾਏ ਨਾਲੋਂ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਘੱਟ ਹੈ?",
         "difficulty": "Medium"
       },
       "PCT-QL-406": {
-        "template": "ਜੇ A, B ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ, ਤਾਂ B, A ਨਾਲੋਂ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਘੱਟ ਹੈ?",
+        "template": "A ਦੀ ਫ਼ੀਸ B ਦੀ ਫ਼ੀਸ ਨਾਲੋਂ {percentageRate}% ਵੱਧ ਹੈ। B ਦੀ ਫ਼ੀਸ A ਦੀ ਫ਼ੀਸ ਨਾਲੋਂ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਘੱਟ ਹੈ?",
         "difficulty": "Medium"
       },
       "PCT-QL-007": {
@@ -366,7 +366,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-107": {
-        "template": "ਜੇ A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ, ਤਾਂ B, A ਨਾਲੋਂ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਵੱਧ ਹੈ?",
+        "template": "A ਦੀ ਤਨਖ਼ਾਹ B ਦੀ ਤਨਖ਼ਾਹ ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। B ਦੀ ਤਨਖ਼ਾਹ A ਦੀ ਤਨਖ਼ਾਹ ਨਾਲੋਂ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਵੱਧ ਹੈ?",
         "difficulty": "Medium"
       },
       "PCT-QL-207": {
@@ -374,11 +374,11 @@
         "difficulty": "Medium"
       },
       "PCT-QL-307": {
-        "template": "A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। B, A ਨਾਲੋਂ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਵੱਧ ਹੈ?",
+        "template": "A ਦਾ ਕਿਰਾਇਆ B ਦੇ ਕਿਰਾਏ ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। B ਦਾ ਕਿਰਾਇਆ A ਦੇ ਕਿਰਾਏ ਨਾਲੋਂ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਵੱਧ ਹੈ?",
         "difficulty": "Medium"
       },
       "PCT-QL-407": {
-        "template": "ਜੇ A, B ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ, ਤਾਂ B, A ਨਾਲੋਂ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਵੱਧ ਹੈ?",
+        "template": "A ਦੀ ਫ਼ੀਸ B ਦੀ ਫ਼ੀਸ ਨਾਲੋਂ {percentageRate}% ਘੱਟ ਹੈ। B ਦੀ ਫ਼ੀਸ A ਦੀ ਫ਼ੀਸ ਨਾਲੋਂ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਵੱਧ ਹੈ?",
         "difficulty": "Medium"
       },
       "PCT-QL-008": {
@@ -386,7 +386,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-108": {
-        "template": "ਜੇ A ਦਾ {rate1}%, B ਦੇ {rate2}% ਦੇ ਬਰਾਬਰ ਹੈ, ਤਾਂ A:B ਪਤਾ ਕਰੋ।",
+        "template": "ਦੋ ਫੰਡਾਂ A ਅਤੇ B ਵਿੱਚੋਂ ਬਰਾਬਰ ਰਕਮ ਦਿੱਤੀ ਗਈ। ਇਹ A ਦਾ {rate1}% ਅਤੇ B ਦਾ {rate2}% ਹੈ। A ਅਤੇ B ਦੀਆਂ ਮੁੱਢਲੀਆਂ ਰਕਮਾਂ ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ?",
         "difficulty": "Medium"
       },
       "PCT-QL-208": {
@@ -418,7 +418,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-409": {
-        "template": "ਆਪਣਾ {percentageRate}% ਧਨ ਖਰਚ ਕਰਨ ਤੋਂ ਬਾਅਦ ਕਿਸੇ ਵਿਅਕਤੀ ਕੋਲ Rs. {value} ਬਚਦੇ ਹਨ। ਉਸਦੀ ਸ਼ੁਰੂਆਤੀ ਕੁੱਲ ਰਕਮ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਵਿਅਕਤੀ ਨੇ ₹{value} ਖਰਚੇ। ਇਹ ਉਸ ਦੀ ਕੁੱਲ ਰਕਮ ਦਾ {percentageRate}% ਹੈ। ਸ਼ੁਰੂ ਵਿੱਚ ਉਸ ਕੋਲ ਕਿੰਨੇ ਰੁਪਏ ਸਨ?",
         "difficulty": "Easy"
       },
       "PCT-QL-509": {
@@ -454,7 +454,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-1309": {
-        "template": "ਇੱਕ ਕਲਾਸ ਵਿੱਚ ਗੈਰਹਾਜ਼ਰ ਵਿਦਿਆਰਥੀਆਂ ਦੀ ਗਿਣਤੀ {value} ਹੈ, ਜੋ ਕੁੱਲ ਦਾ {percentageRate}% ਹੈ। ਕੁੱਲ ਵਿਦਿਆਰਥੀਆਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਸਕੂਲ ਵਿੱਚ ਇੱਕ ਦਿਨ {value} ਵਿਦਿਆਰਥੀ ਗ਼ੈਰਹਾਜ਼ਰ ਸਨ। ਇਹ ਕੁੱਲ ਵਿਦਿਆਰਥੀਆਂ ਦਾ {percentageRate}% ਸਨ। ਸਕੂਲ ਵਿੱਚ ਕੁੱਲ ਕਿੰਨੇ ਵਿਦਿਆਰਥੀ ਹਨ?",
         "difficulty": "Easy"
       },
       "PCT-QL-1409": {
@@ -654,19 +654,19 @@
         "difficulty": "Easy"
       },
       "PCT-QL-118": {
-        "template": "ਇੱਕ ਅਨੁਦਾਨ-ਪੱਤਰ ਵਿੱਚ {rate1}% ਅਤੇ {rate2}% ਹਿੱਸਿਆਂ ਦਾ ਫਰਕ {value} ਹੈ। ਕੁੱਲ ਅਨੁਦਾਨ ਪਤਾ ਕਰੋ।",
+        "template": "ਦੋ ਵਿਭਾਗਾਂ ਨੂੰ ਕੁੱਲ ਗ੍ਰਾਂਟ ਦਾ ਕ੍ਰਮਵਾਰ {rate1}% ਅਤੇ {rate2}% ਮਿਲਿਆ। ਦੋਵਾਂ ਹਿੱਸਿਆਂ ਵਿੱਚ ₹{value} ਦਾ ਫ਼ਰਕ ਹੈ। ਕੁੱਲ ਗ੍ਰਾਂਟ ਕਿੰਨੀ ਸੀ?",
         "difficulty": "Medium"
       },
       "PCT-QL-218": {
-        "template": "ਇੱਕ ਵੋਟ ਰਿਕਾਰਡ ਵਿੱਚ {rate1}% ਅਤੇ {rate2}% ਹਿੱਸਿਆਂ ਦਾ ਫਰਕ {value} ਹੈ। ਕੁੱਲ ਵੋਟਾਂ ਪਤਾ ਕਰੋ।",
+        "template": "ਚੋਣ ਵਿੱਚ ਦੋ ਉਮੀਦਵਾਰਾਂ ਨੂੰ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚੋਂ ਕ੍ਰਮਵਾਰ {rate1}% ਅਤੇ {rate2}% ਮਿਲੀਆਂ। ਉਨ੍ਹਾਂ ਦੀਆਂ ਵੋਟਾਂ ਵਿੱਚ {value} ਦਾ ਫ਼ਰਕ ਹੈ। ਕੁੱਲ ਕਿੰਨੀਆਂ ਵੋਟਾਂ ਪਈਆਂ?",
         "difficulty": "Medium"
       },
       "PCT-QL-318": {
-        "template": "ਇੱਕ ਸਟਾਕ-ਸ਼ੀਟ ਵਿੱਚ {rate1}% ਅਤੇ {rate2}% ਹਿੱਸਿਆਂ ਦਾ ਫਰਕ {value} ਹੈ। ਕੁੱਲ ਸਟਾਕ ਪਤਾ ਕਰੋ।",
+        "template": "ਦੋ ਵਿਭਾਗਾਂ ਨੂੰ ਕੁੱਲ ਸਟਾਕ ਦਾ ਕ੍ਰਮਵਾਰ {rate1}% ਅਤੇ {rate2}% ਮਿਲਿਆ। ਦੋਵਾਂ ਹਿੱਸਿਆਂ ਵਿੱਚ {value} ਇਕਾਈਆਂ ਦਾ ਫ਼ਰਕ ਹੈ। ਕੁੱਲ ਸਟਾਕ ਕਿੰਨਾ ਸੀ?",
         "difficulty": "Medium"
       },
       "PCT-QL-418": {
-        "template": "ਇੱਕ ਬਜਟ ਨੋਟ ਵਿੱਚ {rate1}% ਅਤੇ {rate2}% ਵੰਡਾਂ ਦਾ ਫਰਕ {value} ਹੈ। ਕੁੱਲ ਬਜਟ ਪਤਾ ਕਰੋ।",
+        "template": "ਦੋ ਵਿਭਾਗਾਂ ਨੂੰ ਕੁੱਲ ਬਜਟ ਦਾ ਕ੍ਰਮਵਾਰ {rate1}% ਅਤੇ {rate2}% ਮਿਲਿਆ। ਦੋਵਾਂ ਹਿੱਸਿਆਂ ਵਿੱਚ ₹{value} ਦਾ ਫ਼ਰਕ ਹੈ। ਕੁੱਲ ਬਜਟ ਕਿੰਨਾ ਸੀ?",
         "difficulty": "Medium"
       },
       "PCT-QL-119": {
@@ -1246,7 +1246,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-247": {
-        "template": "ਦੋ ਉਮੀਦਵਾਰਾਂ ਵਾਲੀ ਚੋਣ ਵਿੱਚ ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ {rate1}% ਵੋਟਾਂ ਮਿਲੀਆਂ ਅਤੇ ਉਹ {voteDifference} ਵੋਟਾਂ ਨਾਲ ਹਾਰ ਗਿਆ। ਕੁੱਲ ਵੋਟਾਂ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਕਾਲਜ ਦੀ ਚੋਣ ਵਿੱਚ ਸਾਰੀਆਂ ਜਾਇਜ਼ ਵੋਟਾਂ ਦੋ ਉਮੀਦਵਾਰਾਂ ਨੂੰ ਮਿਲੀਆਂ। ਹਾਰਨ ਵਾਲੇ ਨੂੰ {rate1}% ਜਾਇਜ਼ ਵੋਟਾਂ ਮਿਲੀਆਂ ਤੇ ਉਹ {voteDifference} ਵੋਟਾਂ ਨਾਲ ਹਾਰਿਆ। ਕੁੱਲ ਕਿੰਨੀਆਂ ਜਾਇਜ਼ ਵੋਟਾਂ ਪਈਆਂ?",
         "difficulty": "Medium"
       },
       "PCT-QL-347": {

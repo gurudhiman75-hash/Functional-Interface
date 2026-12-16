@@ -2,11 +2,11 @@
   "PCT-CP-001": {
     "families": {
       "PCT-QL-001": {
-        "template": "A {wholeLabel} is {valuePrefix}{originalValue}. If it increases by {increaseRate}%, find the new {wholeLabel}.",
+        "template": "The {wholeLabel} rises by {increaseRate}% from {valuePrefix}{originalValue}. What is the new {wholeLabel}?",
         "difficulty": "Easy"
       },
       "PCT-QL-002": {
-        "template": "A {wholeLabel} is {originalValue}. If it increases by {increaseRate}%, find the new {wholeLabel}.",
+        "template": "The {wholeLabel} rises by {increaseRate}% from {originalValue}. What is the new {wholeLabel}?",
         "difficulty": "Easy"
       },
       "PCT-QL-021": {
@@ -66,15 +66,15 @@
   "PCT-CP-002": {
     "families": {
       "PCT-QL-003": {
-        "template": "A {wholeLabel} of {valuePrefix}{originalValue} increases by {increaseRate}%. Find the amount of increase only.",
+        "template": "The {wholeLabel} rises by {increaseRate}% from {valuePrefix}{originalValue}. How much does it increase?",
         "difficulty": "Easy"
       },
       "PCT-QL-004": {
-        "template": "A {wholeLabel} is {originalValue} and increases by {increaseRate}%. Find the increase only.",
+        "template": "The {wholeLabel} rises by {increaseRate}% from {originalValue}. How much does it increase?",
         "difficulty": "Easy"
       },
       "PCT-QL-024": {
-        "template": "A {wholeLabel} of {originalValue} increases by {increaseRate}%. Find the amount of increase only.",
+        "template": "The starting {wholeLabel} rises by {increaseRate}% from {valuePrefix}{originalValue}. How much does it increase?",
         "difficulty": "Easy"
       },
       "PCT-QL-025": {
@@ -130,15 +130,15 @@
   "PCT-CP-003": {
     "families": {
       "PCT-QL-005": {
-        "template": "After a {increaseRate}% increase, the {wholeLabel} became {valuePrefix}{increasedValue}. Find the original {wholeLabel}.",
+        "template": "After a {increaseRate}% increase, the {wholeLabel} stands at {valuePrefix}{increasedValue}. What was it before the increase?",
         "difficulty": "Medium"
       },
       "PCT-QL-006": {
-        "template": "After a {increaseRate}% increase, the {wholeLabel} became {increasedValue}. Find the original {wholeLabel}.",
+        "template": "After a {increaseRate}% increase, the {wholeLabel} stands at {increasedValue}. What was it before the increase?",
         "difficulty": "Medium"
       },
       "PCT-QL-027": {
-        "template": "After a {increaseRate}% increase, the {wholeLabel} became {increasedValue}. Find the original price.",
+        "template": "After a {increaseRate}% increase, the {wholeLabel} stands at {valuePrefix}{increasedValue}. What was it before the increase?",
         "difficulty": "Medium"
       },
       "PCT-QL-028": {
@@ -150,7 +150,7 @@
         "difficulty": "Hard"
       },
       "PCT-QL-071": {
-        "template": "After a {increaseRate}% increase, a {wholeLabel} becomes {valuePrefix}{increasedValue}. Find the original {wholeLabel}.",
+        "template": "After a {increaseRate}% increase, a retail {wholeLabel} becomes {valuePrefix}{increasedValue}. Find the original retail {wholeLabel}.",
         "difficulty": "Medium"
       },
       "PCT-QL-072": {
@@ -166,7 +166,7 @@
         "difficulty": "Hard"
       },
       "PCT-QL-075": {
-        "template": "The revised {wholeLabel} is {valuePrefix}{increasedValue} after a {increaseRate}% rise. Find the original {wholeLabel}.",
+        "template": "The revised basic {wholeLabel} is {valuePrefix}{increasedValue} after a {increaseRate}% rise. Find the original basic {wholeLabel}.",
         "difficulty": "Hard"
       },
       "PCT-QL-076": {
@@ -194,63 +194,63 @@
   "PCT-CP-004": {
     "families": {
       "PCT-QL-007": {
-        "template": "If a {wholeLabel} increases by {increaseRate}%, what is the corresponding multiplier?",
+        "template": "The {wholeLabel} rises by {increaseRate}%. By what factor must the original {wholeLabel} be multiplied to obtain the revised figure?",
         "difficulty": "Easy"
       },
       "PCT-QL-008": {
-        "template": "A {wholeLabel} increases by {increaseRate}%. Find the multiplier representing this increase.",
+        "template": "The {wholeLabel} rises by {increaseRate}%. By what factor must the original {wholeLabel} be multiplied to obtain the revised figure?",
         "difficulty": "Easy"
       },
       "PCT-QL-030": {
-        "template": "Find the multiplier corresponding to a {increaseRate}% increase in the {wholeLabel}.",
+        "template": "The {wholeLabel} rises by {increaseRate}%. By what factor must the original {wholeLabel} be multiplied to obtain the revised figure?",
         "difficulty": "Easy"
       },
       "PCT-QL-031": {
-        "template": "If the {wholeLabel} rises by {increaseRate}%, find the corresponding multiplier.",
+        "template": "The {wholeLabel} rises by {increaseRate}%. By what factor must the original {wholeLabel} be multiplied to obtain the revised figure?",
         "difficulty": "Easy"
       },
       "PCT-QL-032": {
-        "template": "If the {wholeLabel} increases by {increaseRate}%, find the multiplier representing the increase.",
+        "template": "The {wholeLabel} rises by {increaseRate}%. By what factor must the original {wholeLabel} be multiplied to obtain the revised figure?",
         "difficulty": "Medium"
       },
       "PCT-QL-081": {
-        "template": "If a {wholeLabel} rises by {increaseRate}%, find the multiplying factor.",
+        "template": "The basic {wholeLabel} rises by {increaseRate}%. By what factor must the original basic {wholeLabel} be multiplied to obtain the revised figure?",
         "difficulty": "Easy"
       },
       "PCT-QL-082": {
-        "template": "A {wholeLabel} is increased by {increaseRate}%. What multiplier should be used to get the new value?",
+        "template": "The list {wholeLabel} rises by {increaseRate}%. By what factor must the original list {wholeLabel} be multiplied to obtain the revised figure?",
         "difficulty": "Easy"
       },
       "PCT-QL-083": {
-        "template": "What is the multiplication factor for a {increaseRate}% increase in a {wholeLabel}?",
+        "template": "The urban {wholeLabel} rises by {increaseRate}%. By what factor must the original urban {wholeLabel} be multiplied to obtain the revised figure?",
         "difficulty": "Easy"
       },
       "PCT-QL-084": {
-        "template": "For a {wholeLabel}, a rise of {increaseRate}% is equivalent to what multiplier?",
+        "template": "The annual {wholeLabel} rises by {increaseRate}%. By what factor must the original annual {wholeLabel} be multiplied to obtain the revised figure?",
         "difficulty": "Easy"
       },
       "PCT-QL-085": {
-        "template": "If the {wholeLabel} increases by {increaseRate}%, what multiplier gives the new value from the original value?",
+        "template": "The {wholeLabel} rises by {increaseRate}%. By what factor must the original {wholeLabel} be multiplied to obtain the revised figure?",
         "difficulty": "Medium"
       },
       "PCT-QL-086": {
-        "template": "A {wholeLabel} is revised upward by {increaseRate}%. Find the corresponding multiplier.",
+        "template": "The {wholeLabel} rises by {increaseRate}%. By what factor must the original {wholeLabel} be multiplied to obtain the revised figure?",
         "difficulty": "Medium"
       },
       "PCT-QL-087": {
-        "template": "Find the multiplier that represents a {increaseRate}% increase in the {wholeLabel}.",
+        "template": "The {wholeLabel} figure rises by {increaseRate}%. By what factor must the original {wholeLabel} be multiplied to obtain the revised figure?",
         "difficulty": "Medium"
       },
       "PCT-QL-088": {
-        "template": "By what multiplying factor does a {wholeLabel} change when it increases by {increaseRate}%?",
+        "template": "The {wholeLabel} rises by {increaseRate}%. By what factor must the original {wholeLabel} be multiplied to obtain the revised figure?",
         "difficulty": "Medium"
       },
       "PCT-QL-089": {
-        "template": "When the {wholeLabel} increases by {increaseRate}%, what is the new-value factor?",
+        "template": "The {wholeLabel} rises by {increaseRate}%. By what factor must the original {wholeLabel} be multiplied to obtain the revised figure?",
         "difficulty": "Medium"
       },
       "PCT-QL-090": {
-        "template": "Express a {increaseRate}% rise in the {wholeLabel} as a multiplier.",
+        "template": "The hourly {wholeLabel} rises by {increaseRate}%. By what factor must the original hourly {wholeLabel} be multiplied to obtain the revised figure?",
         "difficulty": "Medium"
       }
     }
@@ -258,11 +258,11 @@
   "PCT-CP-005": {
     "families": {
       "PCT-QL-009": {
-        "template": "A {wholeLabel} of {valuePrefix}{originalValue} increases first by {rate1}% and then by {rate2}%. Find the final {wholeLabel}.",
+        "template": "The initial {wholeLabel} is {valuePrefix}{originalValue}. It rises by {rate1}% and then by {rate2}% of the revised figure. What is the final {wholeLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-010": {
-        "template": "The {wholeLabel} was {originalValue}. It increased by {rate1}% and then by {rate2}%. Find the new {wholeLabel}.",
+        "template": "The initial {wholeLabel} is {originalValue}. It rises by {rate1}% and then by {rate2}% of the revised figure. What is the final {wholeLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-033": {
@@ -286,7 +286,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-093": {
-        "template": "A {wholeLabel} worth {valuePrefix}{originalValue} goes up first by {rate1}% and then by {rate2}%. Find the final {wholeLabel}.",
+        "template": "Under a revised pay agreement, a {wholeLabel} of {valuePrefix}{originalValue} goes up first by {rate1}% and then by {rate2}%. Find the final {wholeLabel}.",
         "difficulty": "Medium"
       },
       "PCT-QL-094": {
@@ -310,7 +310,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-099": {
-        "template": "A school had {originalValue} {wholeLabel}. After increases of {rate1}% and {rate2}% in two sessions, find the final number of {wholeLabel}.",
+        "template": "A school had {originalValue} enrolled {wholeLabel}. After increases of {rate1}% and {rate2}% in two sessions, find the final number of enrolled {wholeLabel}.",
         "difficulty": "Hard"
       },
       "PCT-QL-100": {
@@ -322,63 +322,63 @@
   "PCT-CP-006": {
     "families": {
       "PCT-QL-011": {
-        "template": "A {wholeLabel} increases first by {rate1}% and then by {rate2}%. Find the overall percentage increase.",
+        "template": "The {wholeLabel} rises by {rate1}% and then by {rate2}% of the revised figure. What single percentage increase would give the same result?",
         "difficulty": "Medium"
       },
       "PCT-QL-012": {
-        "template": "A {wholeLabel} increases by {rate1}% and then again by {rate2}%. Find the net percentage increase.",
+        "template": "The {wholeLabel} rises by {rate1}% and then by {rate2}% of the revised figure. What single percentage increase would give the same result?",
         "difficulty": "Medium"
       },
       "PCT-QL-036": {
-        "template": "The {wholeLabel} increases by {rate1}% and then by {rate2}%. Find the net percentage increase.",
+        "template": "The {wholeLabel} figure rises by {rate1}% and then by {rate2}% of the revised figure. What single percentage increase would give the same result?",
         "difficulty": "Medium"
       },
       "PCT-QL-037": {
-        "template": "The {wholeLabel} increases by {rate1}% and then by {rate2}%. Find the overall percentage increase.",
+        "template": "The {wholeLabel} rises by {rate1}% and then by {rate2}% of the revised figure. What single percentage increase would give the same result?",
         "difficulty": "Hard"
       },
       "PCT-QL-038": {
-        "template": "For a {wholeLabel}, two successive increases are {rate1}% and {rate2}%. Find the equivalent one-step percentage increase.",
+        "template": "The {wholeLabel} rises by {rate1}% and then by {rate2}% of the revised figure. What single percentage increase would give the same result?",
         "difficulty": "Hard"
       },
       "PCT-QL-101": {
-        "template": "A {wholeLabel} increases by {rate1}% and then by {rate2}%. Find the net percentage increase.",
+        "template": "The wholesale {wholeLabel} rises by {rate1}% and then by {rate2}% of the revised figure. What single percentage increase would give the same result?",
         "difficulty": "Medium"
       },
       "PCT-QL-102": {
-        "template": "Successive increases of {rate1}% and {rate2}% are applied to a {wholeLabel}. What is the overall percentage increase?",
+        "template": "The {wholeLabel} rises by {rate1}% and then by {rate2}% of the revised figure. What single percentage increase would give the same result?",
         "difficulty": "Medium"
       },
       "PCT-QL-103": {
-        "template": "The {wholeLabel} rises first by {rate1}% and then by {rate2}%. Find the equivalent single percentage increase.",
+        "template": "The monthly {wholeLabel} revenue rises by {rate1}% and then by {rate2}% of the revised figure. What single percentage increase would give the same result?",
         "difficulty": "Medium"
       },
       "PCT-QL-104": {
-        "template": "A {wholeLabel} is increased successively by {rate1}% and {rate2}%. Find the equivalent single percentage increase.",
+        "template": "The {wholeLabel} rises by {rate1}% and then by {rate2}% of the revised figure. What single percentage increase would give the same result?",
         "difficulty": "Medium"
       },
       "PCT-QL-105": {
-        "template": "A {wholeLabel} increases by {rate1}% and then by {rate2}%. By what percentage has it increased overall?",
+        "template": "The rural {wholeLabel} rises by {rate1}% and then by {rate2}% of the revised figure. What single percentage increase would give the same result?",
         "difficulty": "Medium"
       },
       "PCT-QL-106": {
-        "template": "A {wholeLabel} increases by {rate1}% and then by {rate2}%. Find the net percentage increase.",
+        "template": "The {wholeLabel} rises by {rate1}% and then by {rate2}% of the revised figure. What single percentage increase would give the same result?",
         "difficulty": "Hard"
       },
       "PCT-QL-107": {
-        "template": "Two successive rises of {rate1}% and {rate2}% are made in a {wholeLabel}. Find the final percentage increase.",
+        "template": "The {wholeLabel} rises by {rate1}% and then by {rate2}% of the revised figure. What single percentage increase would give the same result?",
         "difficulty": "Hard"
       },
       "PCT-QL-108": {
-        "template": "The value of a {wholeLabel} is raised by {rate1}% and then by {rate2}%. What is the overall percent rise?",
+        "template": "The {wholeLabel} rises by {rate1}% and then by {rate2}% of the revised figure. What single percentage increase would give the same result?",
         "difficulty": "Hard"
       },
       "PCT-QL-109": {
-        "template": "A {wholeLabel} increases by {rate1}% and then by {rate2}%. Find the combined percentage increase.",
+        "template": "The {wholeLabel} rises by {rate1}% and then by {rate2}% of the revised figure. What single percentage increase would give the same result?",
         "difficulty": "Hard"
       },
       "PCT-QL-110": {
-        "template": "If the {wholeLabel} increases by {rate1}% in one stage and {rate2}% in the next stage, find the net percentage increase.",
+        "template": "The daily {wholeLabel} rises by {rate1}% and then by {rate2}% of the revised figure. What single percentage increase would give the same result?",
         "difficulty": "Hard"
       }
     }
@@ -386,63 +386,63 @@
   "PCT-CP-007": {
     "families": {
       "PCT-QL-013": {
-        "template": "{labelA} is {valuePrefix}{originalA} and increases by {rateA}%, while {labelB} is {valuePrefix}{originalB} and increases by {rateB}%. Find the difference between their new values.",
+        "template": "Initially, {labelA} and {labelB} are {valuePrefix}{originalA} and {valuePrefix}{originalB}, respectively. They increase by {rateA}% and {rateB}%, respectively. What is the difference between the revised figures?",
         "difficulty": "Hard"
       },
       "PCT-QL-014": {
-        "template": "{labelA} is {originalA} and increases by {rateA}%, while {labelB} is {originalB} and increases by {rateB}%. Find the difference between their new values.",
+        "template": "Initially, {labelA} and {labelB} are {originalA} and {originalB}, respectively. They increase by {rateA}% and {rateB}%, respectively. What is the difference between the revised figures?",
         "difficulty": "Hard"
       },
       "PCT-QL-039": {
-        "template": "The value of {labelA} was {originalA} and the value of {labelB} was {originalB}. They increased by {rateA}% and {rateB}% respectively. Find the difference between their new sales.",
+        "template": "Initially, {labelA} and {labelB} are {valuePrefix}{originalA} and {valuePrefix}{originalB}, respectively. They increase by {rateA}% and {rateB}%, respectively. What is the difference between the revised figures?",
         "difficulty": "Hard"
       },
       "PCT-QL-040": {
-        "template": "The {labelA} was {originalA} and the {labelB} was {originalB}. They increased by {rateA}% and {rateB}% respectively. Find the difference between the new populations.",
+        "template": "Initially, {labelA} and {labelB} are {originalA} and {originalB}, respectively. They increase by {rateA}% and {rateB}%, respectively. What is the difference between the revised figures?",
         "difficulty": "Hard"
       },
       "PCT-QL-041": {
-        "template": "The {labelA} was {originalA} and the {labelB} was {originalB}. They increased by {rateA}% and {rateB}% respectively. Find the difference between the new prices.",
+        "template": "Initially, {labelA} and {labelB} are {valuePrefix}{originalA} and {valuePrefix}{originalB}, respectively. They increase by {rateA}% and {rateB}%, respectively. What is the difference between the revised figures?",
         "difficulty": "Hard"
       },
       "PCT-QL-111": {
-        "template": "{labelA} is {valuePrefix}{originalA} and rises by {rateA}%, while {labelB} is {valuePrefix}{originalB} and rises by {rateB}%. Find the difference between their final values.",
+        "template": "At a bank, initially, {labelA} and {labelB} are {valuePrefix}{originalA} and {valuePrefix}{originalB}, respectively. They increase by {rateA}% and {rateB}%, respectively. What is the difference between the revised figures?",
         "difficulty": "Hard"
       },
       "PCT-QL-112": {
-        "template": "The initial {labelA} is {valuePrefix}{originalA} and the initial {labelB} is {valuePrefix}{originalB}. After increases of {rateA}% and {rateB}% respectively, find the difference between the new values.",
+        "template": "At a logistics firm, initially, {labelA} and {labelB} are {valuePrefix}{originalA} and {valuePrefix}{originalB}, respectively. They increase by {rateA}% and {rateB}%, respectively. What is the difference between the revised figures?",
         "difficulty": "Hard"
       },
       "PCT-QL-113": {
-        "template": "A {labelA} of {valuePrefix}{originalA} and a {labelB} of {valuePrefix}{originalB} are increased by {rateA}% and {rateB}% respectively. Find the difference between the resulting amounts.",
+        "template": "At a wholesale market, initially, {labelA} and {labelB} are {valuePrefix}{originalA} and {valuePrefix}{originalB}, respectively. They increase by {rateA}% and {rateB}%, respectively. What is the difference between the revised figures?",
         "difficulty": "Hard"
       },
       "PCT-QL-114": {
-        "template": "{labelA} starts at {valuePrefix}{originalA} and {labelB} starts at {valuePrefix}{originalB}. If they increase by {rateA}% and {rateB}%, find the gap between their final values.",
+        "template": "Initially, {labelA} and {labelB} are {valuePrefix}{originalA} and {valuePrefix}{originalB}, respectively. They increase by {rateA}% and {rateB}%, respectively. What is the difference between the revised figures?",
         "difficulty": "Hard"
       },
       "PCT-QL-115": {
-        "template": "The {labelA} is {valuePrefix}{originalA}, while the {labelB} is {valuePrefix}{originalB}. After percentage rises of {rateA}% and {rateB}%, find the difference between the two updated values.",
+        "template": "Initially, {labelA} and {labelB} are {valuePrefix}{originalA} and {valuePrefix}{originalB}, respectively. They increase by {rateA}% and {rateB}%, respectively. What is the difference between the revised figures?",
         "difficulty": "Hard"
       },
       "PCT-QL-116": {
-        "template": "{labelA} is {originalA} and rises by {rateA}%, while {labelB} is {originalB} and rises by {rateB}%. Find the difference between their new totals.",
+        "template": "In a coastal district, initially, {labelA} and {labelB} are {originalA} and {originalB}, respectively. They increase by {rateA}% and {rateB}%, respectively. What is the difference between the revised figures?",
         "difficulty": "Hard"
       },
       "PCT-QL-117": {
-        "template": "The initial {labelA} is {originalA} and the initial {labelB} is {originalB}. After increases of {rateA}% and {rateB}% respectively, find the difference between the final numbers.",
+        "template": "Initially, {labelA} and {labelB} are {originalA} and {originalB}, respectively. They increase by {rateA}% and {rateB}%, respectively. What is the difference between the revised figures?",
         "difficulty": "Hard"
       },
       "PCT-QL-118": {
-        "template": "A {labelA} of {originalA} and a {labelB} of {originalB} are increased by {rateA}% and {rateB}% respectively. Find the difference between the resulting counts.",
+        "template": "Initially, {labelA} and {labelB} are {originalA} and {originalB}, respectively. They increase by {rateA}% and {rateB}%, respectively. What is the difference between the revised figures?",
         "difficulty": "Hard"
       },
       "PCT-QL-119": {
-        "template": "{labelA} begins at {originalA} and {labelB} begins at {originalB}. If they rise by {rateA}% and {rateB}%, find the difference between the final values.",
+        "template": "Initially, {labelA} and {labelB} are {originalA} and {originalB}, respectively. They increase by {rateA}% and {rateB}%, respectively. What is the difference between the revised figures?",
         "difficulty": "Hard"
       },
       "PCT-QL-120": {
-        "template": "The {labelA} was {originalA}, while the {labelB} was {originalB}. After percentage increases of {rateA}% and {rateB}%, find the difference between the updated figures.",
+        "template": "Initially, {labelA} and {labelB} are {originalA} and {originalB}, respectively. They increase by {rateA}% and {rateB}%, respectively. What is the difference between the revised figures?",
         "difficulty": "Hard"
       }
     }
@@ -450,63 +450,63 @@
   "PCT-CP-008": {
     "families": {
       "PCT-QL-015": {
-        "template": "Out of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. If the number of {partLabel} increases by {partIncreaseRate}% and the number of {otherLabel} increases by {otherIncreaseRate}%, find the new percentage of {partLabel}.",
+        "template": "Of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. The two groups grow by {partIncreaseRate}% and {otherIncreaseRate}%, respectively. What percentage of the new total are {partLabel}?",
         "difficulty": "Hard"
       },
       "PCT-QL-016": {
-        "template": "Out of {totalValue} {wholeLabel}, {partRate}% are {partLabel}. If the number of {partLabel} increases by {partIncreaseRate}% and the number of {otherLabel} increases by {otherIncreaseRate}%, find the new percentage of {partLabel}.",
+        "template": "Of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. The two groups grow by {partIncreaseRate}% and {otherIncreaseRate}%, respectively. What percentage of the new total are {partLabel}?",
         "difficulty": "Hard"
       },
       "PCT-QL-042": {
-        "template": "A company has {totalValue} {wholeLabel}, of which {partRate}% are {partLabel}. If the numbers of {partLabel} and {otherLabel} increase by {partIncreaseRate}% and {otherIncreaseRate}% respectively, find the new percentage of {partLabel}.",
+        "template": "Of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. The two groups grow by {partIncreaseRate}% and {otherIncreaseRate}%, respectively. What percentage of the new total are {partLabel}?",
         "difficulty": "Hard"
       },
       "PCT-QL-043": {
-        "template": "In a survey of {totalValue} {wholeLabel}, {partRate}% are {partLabel}. If the numbers of {partLabel} and {otherLabel} increase by {partIncreaseRate}% and {otherIncreaseRate}% respectively, find the new percentage of {partLabel}.",
+        "template": "Of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. The two groups grow by {partIncreaseRate}% and {otherIncreaseRate}%, respectively. What percentage of the new total are {partLabel}?",
         "difficulty": "Hard"
       },
       "PCT-QL-044": {
-        "template": "Out of {totalValue} {wholeLabel}, {partRate}% are {partLabel}. If the numbers of {partLabel} and {otherLabel} increase by {partIncreaseRate}% and {otherIncreaseRate}% respectively, find the revised percentage of {partLabel}.",
+        "template": "Of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. The two groups grow by {partIncreaseRate}% and {otherIncreaseRate}%, respectively. What percentage of the new total are {partLabel}?",
         "difficulty": "Hard"
       },
       "PCT-QL-121": {
-        "template": "Out of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. If {partLabel} increase by {partIncreaseRate}% and {otherLabel} increase by {otherIncreaseRate}%, find the new percentage of {partLabel}.",
+        "template": "Of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. The two groups grow by {partIncreaseRate}% and {otherIncreaseRate}%, respectively. What percentage of the new total are {partLabel}?",
         "difficulty": "Hard"
       },
       "PCT-QL-122": {
-        "template": "A group has {totalValue} {wholeLabel}. {partRate}% of them are {partLabel}, and the remaining are {otherLabel}. If the numbers of {partLabel} and {otherLabel} rise by {partIncreaseRate}% and {otherIncreaseRate}% respectively, find the revised percentage of {partLabel}.",
+        "template": "At a textile mill, of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. The two groups grow by {partIncreaseRate}% and {otherIncreaseRate}%, respectively. What percentage of the new total are {partLabel}?",
         "difficulty": "Hard"
       },
       "PCT-QL-123": {
-        "template": "In a set of {totalValue} {wholeLabel}, {partRate}% are {partLabel}. The remaining are {otherLabel}. If {partLabel} increase by {partIncreaseRate}% and {otherLabel} by {otherIncreaseRate}%, what percent of the new total are {partLabel}?",
+        "template": "Of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. The two groups grow by {partIncreaseRate}% and {otherIncreaseRate}%, respectively. What percentage of the new total are {partLabel}?",
         "difficulty": "Hard"
       },
       "PCT-QL-124": {
-        "template": "In a survey of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. If the numbers of {partLabel} and {otherLabel} increase by {partIncreaseRate}% and {otherIncreaseRate}% respectively, find the new percentage of {partLabel}.",
+        "template": "Of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. The two groups grow by {partIncreaseRate}% and {otherIncreaseRate}%, respectively. What percentage of the new total are {partLabel}?",
         "difficulty": "Hard"
       },
       "PCT-QL-125": {
-        "template": "Among {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. After increases of {partIncreaseRate}% for {partLabel} and {otherIncreaseRate}% for {otherLabel}, find the updated percentage of {partLabel}.",
+        "template": "Of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. The two groups grow by {partIncreaseRate}% and {otherIncreaseRate}%, respectively. What percentage of the new total are {partLabel}?",
         "difficulty": "Hard"
       },
       "PCT-QL-126": {
-        "template": "A batch contains {totalValue} {wholeLabel}. {partRate}% are {partLabel}, while the remainder are {otherLabel}. If the counts of {partLabel} and {otherLabel} increase by {partIncreaseRate}% and {otherIncreaseRate}% respectively, find the new percentage of {partLabel}.",
+        "template": "Of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. The two groups grow by {partIncreaseRate}% and {otherIncreaseRate}%, respectively. What percentage of the new total are {partLabel}?",
         "difficulty": "Hard"
       },
       "PCT-QL-127": {
-        "template": "Out of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. If the numbers of {partLabel} and {otherLabel} increase by {partIncreaseRate}% and {otherIncreaseRate}% respectively, what is the revised percentage of {partLabel}?",
+        "template": "Of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. The two groups grow by {partIncreaseRate}% and {otherIncreaseRate}%, respectively. What percentage of the new total are {partLabel}?",
         "difficulty": "Hard"
       },
       "PCT-QL-128": {
-        "template": "Of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. After the two groups increase by {partIncreaseRate}% and {otherIncreaseRate}% respectively, find the new percentage of {partLabel}.",
+        "template": "Of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. The two groups grow by {partIncreaseRate}% and {otherIncreaseRate}%, respectively. What percentage of the new total are {partLabel}?",
         "difficulty": "Hard"
       },
       "PCT-QL-129": {
-        "template": "A total of {totalValue} {wholeLabel} includes {partRate}% {partLabel} and the rest {otherLabel}. If the two groups increase by {partIncreaseRate}% and {otherIncreaseRate}% respectively, find the new percentage of {partLabel}.",
+        "template": "Of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. The two groups grow by {partIncreaseRate}% and {otherIncreaseRate}%, respectively. What percentage of the new total are {partLabel}?",
         "difficulty": "Hard"
       },
       "PCT-QL-130": {
-        "template": "In a total of {totalValue} {wholeLabel}, {partRate}% are {partLabel}. The rest are {otherLabel}. After the numbers of {partLabel} and {otherLabel} rise by {partIncreaseRate}% and {otherIncreaseRate}% respectively, find the percentage of {partLabel} in the new total.",
+        "template": "Of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. The two groups grow by {partIncreaseRate}% and {otherIncreaseRate}%, respectively. What percentage of the new total are {partLabel}?",
         "difficulty": "Hard"
       }
     }
@@ -514,19 +514,19 @@
   "PCT-CP-009": {
     "families": {
       "PCT-QL-017": {
-        "template": "The current {wholeLabel} is {valuePrefix}{currentValue}. To reach {valuePrefix}{targetValue}, what percentage increase is required?",
+        "template": "What percentage increase in the {wholeLabel} is needed to go from {valuePrefix}{currentValue} to {valuePrefix}{targetValue}?",
         "difficulty": "Easy"
       },
       "PCT-QL-018": {
-        "template": "The current {wholeLabel} is {currentValue} and the target is {targetValue}. What percentage increase is required?",
+        "template": "What percentage increase in the {wholeLabel} is needed to go from {currentValue} to {targetValue}?",
         "difficulty": "Easy"
       },
       "PCT-QL-045": {
-        "template": "For {wholeLabel}, the current value is {currentValue} and the target is {targetValue}. What percentage increase is required?",
+        "template": "What percentage increase in the {wholeLabel} is needed to go from {valuePrefix}{currentValue} to {valuePrefix}{targetValue}?",
         "difficulty": "Easy"
       },
       "PCT-QL-046": {
-        "template": "The current {wholeLabel} is {currentValue} units and the target is {targetValue} units. Find the percentage increase needed.",
+        "template": "At a factory, the current {wholeLabel} is {currentValue} units and the target is {targetValue} units. Find the percentage increase needed.",
         "difficulty": "Medium"
       },
       "PCT-QL-047": {
@@ -534,7 +534,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-131": {
-        "template": "The current {wholeLabel} is {valuePrefix}{currentValue}. Find the percentage increase needed to make it {valuePrefix}{targetValue}.",
+        "template": "The current basic {wholeLabel} is {valuePrefix}{currentValue}. Find the percentage increase needed to make it {valuePrefix}{targetValue}.",
         "difficulty": "Easy"
       },
       "PCT-QL-132": {
@@ -550,7 +550,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-135": {
-        "template": "A {wholeLabel} is {valuePrefix}{currentValue} at present. By what percent should it increase to become {valuePrefix}{targetValue}?",
+        "template": "What percentage increase in the {wholeLabel} is needed to go from {valuePrefix}{currentValue} to {valuePrefix}{targetValue}?",
         "difficulty": "Medium"
       },
       "PCT-QL-136": {
@@ -578,11 +578,11 @@
   "PCT-CP-010": {
     "families": {
       "PCT-QL-019": {
-        "template": "A {wholeLabel} is {currentValue} and grows by {growthRate}% every year. Find the {wholeLabel} after {periodCount} years.",
+        "template": "The current {wholeLabel} is {currentValue}. It rises by {growthRate}% each year. What will the {wholeLabel} be after {periodCount} years?",
         "difficulty": "Medium"
       },
       "PCT-QL-020": {
-        "template": "A {wholeLabel} is {valuePrefix}{currentValue} and grows by {growthRate}% every year. Find the {wholeLabel} after {periodCount} years.",
+        "template": "The current {wholeLabel} is {valuePrefix}{currentValue}. It rises by {growthRate}% each year. What will the {wholeLabel} be after {periodCount} years?",
         "difficulty": "Medium"
       },
       "PCT-QL-048": {
@@ -598,7 +598,7 @@
         "difficulty": "Hard"
       },
       "PCT-QL-141": {
-        "template": "A {wholeLabel} is {currentValue} at present and grows by {growthRate}% per year. Find the {wholeLabel} after {periodCount} years.",
+        "template": "The current district {wholeLabel} is {currentValue}. It rises by {growthRate}% each year. What will the district {wholeLabel} be after {periodCount} years?",
         "difficulty": "Medium"
       },
       "PCT-QL-142": {
@@ -618,7 +618,7 @@
         "difficulty": "Hard"
       },
       "PCT-QL-146": {
-        "template": "A {wholeLabel} is {valuePrefix}{currentValue} at present and grows by {growthRate}% per year. Find the {wholeLabel} after {periodCount} years.",
+        "template": "The current {wholeLabel} is {valuePrefix}{currentValue}. It rises by {growthRate}% each year. What will the {wholeLabel} be after {periodCount} years?",
         "difficulty": "Medium"
       },
       "PCT-QL-147": {
@@ -626,7 +626,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-148": {
-        "template": "An investment has a {wholeLabel} of {valuePrefix}{currentValue}. If it grows by {growthRate}% annually, find its value after {periodCount} years.",
+        "template": "An investment has a current {wholeLabel} of {valuePrefix}{currentValue}. If it grows by {growthRate}% annually, find its value after {periodCount} years.",
         "difficulty": "Medium"
       },
       "PCT-QL-149": {

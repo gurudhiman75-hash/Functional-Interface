@@ -978,43 +978,43 @@
         "difficulty": "Easy"
       },
       "PCT-QL-241": {
-        "template": "The salaries of A and B are in the ratio {ratioA}:{ratioB}. By what percent is A's salary more than B's salary?",
+        "template": "During the probation period, the salaries of A and B are in the ratio {ratioA}:{ratioB}. By what percent is A's salary more than B's salary?",
         "difficulty": "Easy"
       },
       "PCT-QL-242": {
-        "template": "The marks scored by Riya and Karan are in the ratio {ratioA}:{ratioB}. By what percent are Karan's marks less than Riya's marks?",
+        "template": "In a mock test, the marks scored by Riya and Karan are in the ratio {ratioA}:{ratioB}. By what percent are Karan's marks less than Riya's marks?",
         "difficulty": "Easy"
       },
       "PCT-QL-243": {
-        "template": "The populations of Town A and Town B are in the ratio {ratioA}:{ratioB}. By what percent is Town A more populated than Town B?",
+        "template": "According to the latest census, the populations of Town A and Town B are in the ratio {ratioA}:{ratioB}. By what percent is Town A more populated than Town B?",
         "difficulty": "Easy"
       },
       "PCT-QL-244": {
-        "template": "The output of Unit A and Unit B is in the ratio {ratioA}:{ratioB}. By what percent is Unit B's output less than Unit A's?",
+        "template": "During the morning shift, the output of Unit A and Unit B is in the ratio {ratioA}:{ratioB}. By what percent is Unit B's output less than Unit A's?",
         "difficulty": "Easy"
       },
       "PCT-QL-245": {
-        "template": "The prices of Article A and Article B are in the ratio {ratioA}:{ratioB}. By what percent is Article A costlier than Article B?",
+        "template": "At a clearance sale, the prices of Article A and Article B are in the ratio {ratioA}:{ratioB}. By what percent is Article A costlier than Article B?",
         "difficulty": "Easy"
       },
       "PCT-QL-246": {
-        "template": "The sales of Store A and Store B are in the ratio {ratioA}:{ratioB}. By what percent are Store B's sales less than Store A's?",
+        "template": "During the festive season, the sales of Store A and Store B are in the ratio {ratioA}:{ratioB}. By what percent are Store B's sales less than Store A's?",
         "difficulty": "Easy"
       },
       "PCT-QL-247": {
-        "template": "The attendance in Section A and Section B is in the ratio {ratioA}:{ratioB}. By what percent is Section A's attendance more than Section B's?",
+        "template": "On the day of a sports meet, the attendance in Section A and Section B is in the ratio {ratioA}:{ratioB}. By what percent is Section A's attendance more than Section B's?",
         "difficulty": "Easy"
       },
       "PCT-QL-248": {
-        "template": "The stock in Warehouse A and Warehouse B is in the ratio {ratioA}:{ratioB}. By what percent is Warehouse B's stock less than Warehouse A's?",
+        "template": "After a delivery, the stock in Warehouse A and Warehouse B is in the ratio {ratioA}:{ratioB}. By what percent is Warehouse B's stock less than Warehouse A's?",
         "difficulty": "Easy"
       },
       "PCT-QL-249": {
-        "template": "The passenger counts on Route A and Route B are in the ratio {ratioA}:{ratioB}. By what percent is Route A busier than Route B?",
+        "template": "During rush hour, the passenger counts on Route A and Route B are in the ratio {ratioA}:{ratioB}. By what percent is Route A busier than Route B?",
         "difficulty": "Easy"
       },
       "PCT-QL-250": {
-        "template": "The electricity usages of Block A and Block B are in the ratio {ratioA}:{ratioB}. By what percent is Block B's usage less than Block A's?",
+        "template": "In summer, electricity consumption in Block A and Block B is in the ratio {ratioA}:{ratioB}. By what percent is Block B's usage less than Block A's?",
         "difficulty": "Easy"
       }
     }
@@ -1182,43 +1182,43 @@
         "difficulty": "Medium"
       },
       "PCT-QL-291": {
-        "template": "A's salary is Rs. {value1}, while B's salary is Rs. {value2}. By what percent should A's salary be increased to match B's salary?",
+        "template": "During the probation period, A's salary is Rs. {value1}, while B's salary is Rs. {value2}. By what percent should A's salary be increased to match B's salary?",
         "difficulty": "Medium"
       },
       "PCT-QL-292": {
-        "template": "Riya scored {value1} marks, while Karan scored {value2} marks. By what percent should Riya's marks be reduced to equal Karan's marks?",
+        "template": "In a mock test, Riya scored {value1} marks, while Karan scored {value2} marks. By what percent should Riya's marks be reduced to equal Karan's marks?",
         "difficulty": "Medium"
       },
       "PCT-QL-293": {
-        "template": "Town A has {value1} people, while Town B has {value2} people. By what percent should Town A's population be increased to match Town B's population?",
+        "template": "According to the latest census, Town A has {value1} people, while Town B has {value2} people. By what percent should Town A's population be increased to match Town B's population?",
         "difficulty": "Medium"
       },
       "PCT-QL-294": {
-        "template": "Unit A produced {value1} units, while Unit B produced {value2} units. By what percent should Unit A's production be reduced to match Unit B's production?",
+        "template": "During the morning shift, Unit A produced {value1} units, while Unit B produced {value2} units. By what percent should Unit A's production be reduced to match Unit B's production?",
         "difficulty": "Medium"
       },
       "PCT-QL-295": {
-        "template": "Article A costs Rs. {value1}, while Article B costs Rs. {value2}. By what percent should the price of Article A be increased to match Article B?",
+        "template": "At a clearance sale, Article A costs Rs. {value1}, while Article B costs Rs. {value2}. By what percent should the price of Article A be increased to match Article B?",
         "difficulty": "Medium"
       },
       "PCT-QL-296": {
-        "template": "Store A recorded sales of Rs. {value1}, while Store B recorded sales of Rs. {value2}. By what percent should Store A's sales be reduced to match Store B's sales?",
+        "template": "During the festive season, Store A recorded sales of Rs. {value1}, while Store B recorded sales of Rs. {value2}. By what percent should Store A's sales be reduced to match Store B's sales?",
         "difficulty": "Medium"
       },
       "PCT-QL-297": {
-        "template": "Section A has {value1} students present, while Section B has {value2} students present. By what percent should Section A's attendance be increased to equal Section B's attendance?",
+        "template": "On the day of a sports meet, Section A has {value1} students present, while Section B has {value2} students present. By what percent should Section A's attendance be increased to equal Section B's attendance?",
         "difficulty": "Medium"
       },
       "PCT-QL-298": {
-        "template": "Warehouse A has {value1} items, while Warehouse B has {value2} items. By what percent should Warehouse A's stock be reduced to match Warehouse B's stock?",
+        "template": "After a delivery, Warehouse A has {value1} items, while Warehouse B has {value2} items. By what percent should Warehouse A's stock be reduced to match Warehouse B's stock?",
         "difficulty": "Medium"
       },
       "PCT-QL-299": {
-        "template": "Route A carried {value1} passengers, while Route B carried {value2} passengers. By what percent should Route A's passenger count be increased to match Route B's?",
+        "template": "During rush hour, Route A carried {value1} passengers, while Route B carried {value2} passengers. By what percent should Route A's passenger count be increased to match Route B's?",
         "difficulty": "Medium"
       },
       "PCT-QL-300": {
-        "template": "Block A used {value1} units, while Block B used {value2} units. By what percent should Block A's usage be reduced to match Block B's usage?",
+        "template": "In summer, Block A used {value1} units of electricity and Block B used {value2} units. By what percentage must Block A reduce its consumption to match Block B?",
         "difficulty": "Medium"
       }
     }
@@ -1226,163 +1226,163 @@
   "PCT-CP-007": {
     "families": {
       "PCT-QL-301": {
-        "template": "{subjectA}'s salary increases by {rate1}% and {subjectB}'s salary increases by {rate2}%. If their present figures are Rs. {value1} and Rs. {value2}, compare their final salaries.",
+        "template": "{subjectA}'s salary increases by {rate1}% and {subjectB}'s salary increases by {rate2}%. If their present figures are Rs. {value1} and Rs. {value2}, which final figure is higher and by how much?",
         "difficulty": "Medium"
       },
       "PCT-QL-302": {
-        "template": "{subjectA}'s marks increase by {rate1}% and {subjectB}'s marks increase by {rate2}%. If their present figures are {value1} marks and {value2} marks, compare their final marks.",
+        "template": "{subjectA}'s marks increase by {rate1}% and {subjectB}'s marks increase by {rate2}%. If their present figures are {value1} marks and {value2} marks, which final figure is higher and by how much?",
         "difficulty": "Medium"
       },
       "PCT-QL-303": {
-        "template": "{subjectA}'s population increases by {rate1}% and {subjectB}'s population increases by {rate2}%. If their present figures are {value1} people and {value2} people, compare their final populations.",
+        "template": "{subjectA}'s population increases by {rate1}% and {subjectB}'s population increases by {rate2}%. If their present figures are {value1} people and {value2} people, which final figure is higher and by how much?",
         "difficulty": "Medium"
       },
       "PCT-QL-304": {
-        "template": "{subjectA}'s production increases by {rate1}% and {subjectB}'s production increases by {rate2}%. If their present figures are {value1} units and {value2} units, compare their final outputs.",
+        "template": "{subjectA}'s production increases by {rate1}% and {subjectB}'s production increases by {rate2}%. If their present figures are {value1} units and {value2} units, which final figure is higher and by how much?",
         "difficulty": "Medium"
       },
       "PCT-QL-305": {
-        "template": "{subjectA}'s price increases by {rate1}% and {subjectB}'s price increases by {rate2}%. If their present figures are Rs. {value1} and Rs. {value2}, compare their final prices.",
+        "template": "{subjectA}'s price increases by {rate1}% and {subjectB}'s price increases by {rate2}%. If their present figures are Rs. {value1} and Rs. {value2}, which final figure is higher and by how much?",
         "difficulty": "Medium"
       },
       "PCT-QL-306": {
-        "template": "{subjectA}'s sales figure increases by {rate1}% and {subjectB}'s sales figure increases by {rate2}%. If their present figures are Rs. {value1} and Rs. {value2}, compare their final sales figures.",
+        "template": "{subjectA}'s sales figure increases by {rate1}% and {subjectB}'s sales figure increases by {rate2}%. If their present figures are Rs. {value1} and Rs. {value2}, which final figure is higher and by how much?",
         "difficulty": "Medium"
       },
       "PCT-QL-307": {
-        "template": "{subjectA}'s attendance increases by {rate1}% and {subjectB}'s attendance increases by {rate2}%. If their present figures are {value1} students and {value2} students, compare their final attendance totals.",
+        "template": "{subjectA}'s attendance increases by {rate1}% and {subjectB}'s attendance increases by {rate2}%. If their present figures are {value1} students and {value2} students, which final figure is higher and by how much?",
         "difficulty": "Medium"
       },
       "PCT-QL-308": {
-        "template": "{subjectA}'s stock increases by {rate1}% and {subjectB}'s stock increases by {rate2}%. If their present figures are {value1} items and {value2} items, compare their final stock totals.",
+        "template": "{subjectA}'s stock increases by {rate1}% and {subjectB}'s stock increases by {rate2}%. If their present figures are {value1} items and {value2} items, which final figure is higher and by how much?",
         "difficulty": "Medium"
       },
       "PCT-QL-309": {
-        "template": "{subjectA}'s passenger count increases by {rate1}% and {subjectB}'s passenger count increases by {rate2}%. If their present figures are {value1} passengers and {value2} passengers, compare their final passenger totals.",
+        "template": "{subjectA}'s passenger count increases by {rate1}% and {subjectB}'s passenger count increases by {rate2}%. If their present figures are {value1} passengers and {value2} passengers, which final figure is higher and by how much?",
         "difficulty": "Medium"
       },
       "PCT-QL-310": {
-        "template": "{subjectA}'s electricity usage increases by {rate1}% and {subjectB}'s electricity usage increases by {rate2}%. If their present figures are {value1} units and {value2} units, compare their final usage totals.",
+        "template": "{subjectA}'s electricity usage increases by {rate1}% and {subjectB}'s electricity usage increases by {rate2}%. If their present figures are {value1} units and {value2} units, which final figure is higher and by how much?",
         "difficulty": "Medium"
       },
       "PCT-QL-311": {
-        "template": "{subjectA}'s salary decreases by {rate1}% and {subjectB}'s salary decreases by {rate2}%. If their present figures are Rs. {value1} and Rs. {value2}, compare their final salaries.",
+        "template": "{subjectA}'s salary decreases by {rate1}% and {subjectB}'s salary decreases by {rate2}%. If their present figures are Rs. {value1} and Rs. {value2}, which final figure is higher and by how much?",
         "difficulty": "Medium"
       },
       "PCT-QL-312": {
-        "template": "{subjectA}'s marks decrease by {rate1}% and {subjectB}'s marks decrease by {rate2}%. If their present figures are {value1} marks and {value2} marks, compare their final marks.",
+        "template": "{subjectA}'s marks decrease by {rate1}% and {subjectB}'s marks decrease by {rate2}%. If their present figures are {value1} marks and {value2} marks, which final figure is higher and by how much?",
         "difficulty": "Medium"
       },
       "PCT-QL-313": {
-        "template": "{subjectA}'s population decreases by {rate1}% and {subjectB}'s population decreases by {rate2}%. If their present figures are {value1} people and {value2} people, compare their final populations.",
+        "template": "{subjectA}'s population decreases by {rate1}% and {subjectB}'s population decreases by {rate2}%. If their present figures are {value1} people and {value2} people, which final figure is higher and by how much?",
         "difficulty": "Medium"
       },
       "PCT-QL-314": {
-        "template": "{subjectA}'s production decreases by {rate1}% and {subjectB}'s production decreases by {rate2}%. If their present figures are {value1} units and {value2} units, compare their final outputs.",
+        "template": "{subjectA}'s production decreases by {rate1}% and {subjectB}'s production decreases by {rate2}%. If their present figures are {value1} units and {value2} units, which final figure is higher and by how much?",
         "difficulty": "Medium"
       },
       "PCT-QL-315": {
-        "template": "{subjectA}'s price decreases by {rate1}% and {subjectB}'s price decreases by {rate2}%. If their present figures are Rs. {value1} and Rs. {value2}, compare their final prices.",
+        "template": "{subjectA}'s price decreases by {rate1}% and {subjectB}'s price decreases by {rate2}%. If their present figures are Rs. {value1} and Rs. {value2}, which final figure is higher and by how much?",
         "difficulty": "Medium"
       },
       "PCT-QL-316": {
-        "template": "{subjectA}'s sales figure decreases by {rate1}% and {subjectB}'s sales figure decreases by {rate2}%. If their present figures are Rs. {value1} and Rs. {value2}, compare their final sales figures.",
+        "template": "{subjectA}'s sales figure decreases by {rate1}% and {subjectB}'s sales figure decreases by {rate2}%. If their present figures are Rs. {value1} and Rs. {value2}, which final figure is higher and by how much?",
         "difficulty": "Medium"
       },
       "PCT-QL-317": {
-        "template": "{subjectA}'s attendance decreases by {rate1}% and {subjectB}'s attendance decreases by {rate2}%. If their present figures are {value1} students and {value2} students, compare their final attendance totals.",
+        "template": "{subjectA}'s attendance decreases by {rate1}% and {subjectB}'s attendance decreases by {rate2}%. If their present figures are {value1} students and {value2} students, which final figure is higher and by how much?",
         "difficulty": "Medium"
       },
       "PCT-QL-318": {
-        "template": "{subjectA}'s stock decreases by {rate1}% and {subjectB}'s stock decreases by {rate2}%. If their present figures are {value1} items and {value2} items, compare their final stock totals.",
+        "template": "{subjectA}'s stock decreases by {rate1}% and {subjectB}'s stock decreases by {rate2}%. If their present figures are {value1} items and {value2} items, which final figure is higher and by how much?",
         "difficulty": "Medium"
       },
       "PCT-QL-319": {
-        "template": "{subjectA}'s passenger count decreases by {rate1}% and {subjectB}'s passenger count decreases by {rate2}%. If their present figures are {value1} passengers and {value2} passengers, compare their final passenger totals.",
+        "template": "{subjectA}'s passenger count decreases by {rate1}% and {subjectB}'s passenger count decreases by {rate2}%. If their present figures are {value1} passengers and {value2} passengers, which final figure is higher and by how much?",
         "difficulty": "Medium"
       },
       "PCT-QL-320": {
-        "template": "{subjectA}'s electricity usage decreases by {rate1}% and {subjectB}'s electricity usage decreases by {rate2}%. If their present figures are {value1} units and {value2} units, compare their final usage totals.",
+        "template": "{subjectA}'s electricity usage decreases by {rate1}% and {subjectB}'s electricity usage decreases by {rate2}%. If their present figures are {value1} units and {value2} units, which final figure is higher and by how much?",
         "difficulty": "Medium"
       },
       "PCT-QL-321": {
-        "template": "{subjectA}'s salary increases by {rate1}% while {subjectB}'s salary decreases by {rate2}%. If the present values are Rs. {value1} and Rs. {value2}, compare the two final values.",
+        "template": "{subjectA}'s salary increases by {rate1}% while {subjectB}'s salary decreases by {rate2}%. If the present values are Rs. {value1} and Rs. {value2}, which final figure is higher and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-322": {
-        "template": "{subjectA}'s marks increase by {rate1}% while {subjectB}'s marks decrease by {rate2}%. If the present values are {value1} marks and {value2} marks, compare the two final values.",
+        "template": "{subjectA}'s marks increase by {rate1}% while {subjectB}'s marks decrease by {rate2}%. If the present values are {value1} marks and {value2} marks, which final figure is higher and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-323": {
-        "template": "{subjectA}'s population increases by {rate1}% while {subjectB}'s population decreases by {rate2}%. If the present values are {value1} people and {value2} people, compare the two final values.",
+        "template": "{subjectA}'s population increases by {rate1}% while {subjectB}'s population decreases by {rate2}%. If the present values are {value1} people and {value2} people, which final figure is higher and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-324": {
-        "template": "{subjectA}'s production increases by {rate1}% while {subjectB}'s production decreases by {rate2}%. If the present values are {value1} units and {value2} units, compare the two final values.",
+        "template": "{subjectA}'s production increases by {rate1}% while {subjectB}'s production decreases by {rate2}%. If the present values are {value1} units and {value2} units, which final figure is higher and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-325": {
-        "template": "{subjectA}'s price increases by {rate1}% while {subjectB}'s price decreases by {rate2}%. If the present values are Rs. {value1} and Rs. {value2}, compare the two final values.",
+        "template": "{subjectA}'s price increases by {rate1}% while {subjectB}'s price decreases by {rate2}%. If the present values are Rs. {value1} and Rs. {value2}, which final figure is higher and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-326": {
-        "template": "{subjectA}'s sales figure increases by {rate1}% while {subjectB}'s sales figure decreases by {rate2}%. If the present values are Rs. {value1} and Rs. {value2}, compare the two final values.",
+        "template": "{subjectA}'s sales figure increases by {rate1}% while {subjectB}'s sales figure decreases by {rate2}%. If the present values are Rs. {value1} and Rs. {value2}, which final figure is higher and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-327": {
-        "template": "{subjectA}'s attendance increases by {rate1}% while {subjectB}'s attendance decreases by {rate2}%. If the present values are {value1} students and {value2} students, compare the two final values.",
+        "template": "{subjectA}'s attendance increases by {rate1}% while {subjectB}'s attendance decreases by {rate2}%. If the present values are {value1} students and {value2} students, which final figure is higher and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-328": {
-        "template": "{subjectA}'s stock increases by {rate1}% while {subjectB}'s stock decreases by {rate2}%. If the present values are {value1} items and {value2} items, compare the two final values.",
+        "template": "{subjectA}'s stock increases by {rate1}% while {subjectB}'s stock decreases by {rate2}%. If the present values are {value1} items and {value2} items, which final figure is higher and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-329": {
-        "template": "{subjectA}'s passenger count increases by {rate1}% while {subjectB}'s passenger count decreases by {rate2}%. If the present values are {value1} passengers and {value2} passengers, compare the two final values.",
+        "template": "{subjectA}'s passenger count increases by {rate1}% while {subjectB}'s passenger count decreases by {rate2}%. If the present values are {value1} passengers and {value2} passengers, which final figure is higher and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-330": {
-        "template": "{subjectA}'s electricity usage increases by {rate1}% while {subjectB}'s electricity usage decreases by {rate2}%. If the present values are {value1} units and {value2} units, compare the two final values.",
+        "template": "{subjectA}'s electricity usage increases by {rate1}% while {subjectB}'s electricity usage decreases by {rate2}%. If the present values are {value1} units and {value2} units, which final figure is higher and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-331": {
-        "template": "{subjectA}'s salary decreases by {rate1}% while {subjectB}'s salary increases by {rate2}%. If the present values are Rs. {value1} and Rs. {value2}, compare the two final values.",
+        "template": "{subjectA}'s salary decreases by {rate1}% while {subjectB}'s salary increases by {rate2}%. If the present values are Rs. {value1} and Rs. {value2}, which final figure is higher and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-332": {
-        "template": "{subjectA}'s marks decrease by {rate1}% while {subjectB}'s marks increase by {rate2}%. If the present values are {value1} marks and {value2} marks, compare the two final values.",
+        "template": "{subjectA}'s marks decrease by {rate1}% while {subjectB}'s marks increase by {rate2}%. If the present values are {value1} marks and {value2} marks, which final figure is higher and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-333": {
-        "template": "{subjectA}'s population decreases by {rate1}% while {subjectB}'s population increases by {rate2}%. If the present values are {value1} people and {value2} people, compare the two final values.",
+        "template": "{subjectA}'s population decreases by {rate1}% while {subjectB}'s population increases by {rate2}%. If the present values are {value1} people and {value2} people, which final figure is higher and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-334": {
-        "template": "{subjectA}'s production decreases by {rate1}% while {subjectB}'s production increases by {rate2}%. If the present values are {value1} units and {value2} units, compare the two final values.",
+        "template": "{subjectA}'s production decreases by {rate1}% while {subjectB}'s production increases by {rate2}%. If the present values are {value1} units and {value2} units, which final figure is higher and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-335": {
-        "template": "{subjectA}'s price decreases by {rate1}% while {subjectB}'s price increases by {rate2}%. If the present values are Rs. {value1} and Rs. {value2}, compare the two final values.",
+        "template": "{subjectA}'s price decreases by {rate1}% while {subjectB}'s price increases by {rate2}%. If the present values are Rs. {value1} and Rs. {value2}, which final figure is higher and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-336": {
-        "template": "{subjectA}'s sales figure decreases by {rate1}% while {subjectB}'s sales figure increases by {rate2}%. If the present values are Rs. {value1} and Rs. {value2}, compare the two final values.",
+        "template": "{subjectA}'s sales figure decreases by {rate1}% while {subjectB}'s sales figure increases by {rate2}%. If the present values are Rs. {value1} and Rs. {value2}, which final figure is higher and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-337": {
-        "template": "{subjectA}'s attendance decreases by {rate1}% while {subjectB}'s attendance increases by {rate2}%. If the present values are {value1} students and {value2} students, compare the two final values.",
+        "template": "{subjectA}'s attendance decreases by {rate1}% while {subjectB}'s attendance increases by {rate2}%. If the present values are {value1} students and {value2} students, which final figure is higher and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-338": {
-        "template": "{subjectA}'s stock decreases by {rate1}% while {subjectB}'s stock increases by {rate2}%. If the present values are {value1} items and {value2} items, compare the two final values.",
+        "template": "{subjectA}'s stock decreases by {rate1}% while {subjectB}'s stock increases by {rate2}%. If the present values are {value1} items and {value2} items, which final figure is higher and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-339": {
-        "template": "{subjectA}'s passenger count decreases by {rate1}% while {subjectB}'s passenger count increases by {rate2}%. If the present values are {value1} passengers and {value2} passengers, compare the two final values.",
+        "template": "{subjectA}'s passenger count decreases by {rate1}% while {subjectB}'s passenger count increases by {rate2}%. If the present values are {value1} passengers and {value2} passengers, which final figure is higher and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-340": {
-        "template": "{subjectA}'s electricity usage decreases by {rate1}% while {subjectB}'s electricity usage increases by {rate2}%. If the present values are {value1} units and {value2} units, compare the two final values.",
+        "template": "{subjectA}'s electricity usage decreases by {rate1}% while {subjectB}'s electricity usage increases by {rate2}%. If the present values are {value1} units and {value2} units, which final figure is higher and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-341": {
@@ -1838,43 +1838,43 @@
   "PCT-CP-010": {
     "families": {
       "PCT-QL-451": {
-        "template": "{subjectA} earns {rate1}% of Rs. {baseValue1}, while {subjectB} earns {rate2}% of Rs. {baseValue2}. Who earns more in actual amount, and by how much?",
+        "template": "{subjectA} earns {rate1}% of Rs. {baseValue1}, while {subjectB} earns {rate2}% of Rs. {baseValue2}. Which amount is larger, and by how much?",
         "difficulty": "Medium"
       },
       "PCT-QL-452": {
-        "template": "{subjectA} scores {rate1}% of {baseValue1} marks, while {subjectB} scores {rate2}% of {baseValue2} marks. Who scores more, and by how many marks?",
+        "template": "{subjectA} scores {rate1}% of {baseValue1} marks, while {subjectB} scores {rate2}% of {baseValue2} marks. Which amount is larger, and by how much?",
         "difficulty": "Medium"
       },
       "PCT-QL-453": {
-        "template": "In {subjectA}, {rate1}% of {baseValue1} people are literate. In {subjectB}, {rate2}% of {baseValue2} people are literate. Which place has more literate people, and by how many?",
+        "template": "In {subjectA}, {rate1}% of {baseValue1} people are literate. In {subjectB}, {rate2}% of {baseValue2} people are literate. Which amount is larger, and by how much?",
         "difficulty": "Medium"
       },
       "PCT-QL-454": {
-        "template": "{subjectA} produces {rate1}% of {baseValue1} units, while {subjectB} produces {rate2}% of {baseValue2} units. Which unit produces more, and by how many units?",
+        "template": "{subjectA} produces {rate1}% of {baseValue1} units, while {subjectB} produces {rate2}% of {baseValue2} units. Which amount is larger, and by how much?",
         "difficulty": "Medium"
       },
       "PCT-QL-455": {
-        "template": "{subjectA} is sold at {rate1}% of Rs. {baseValue1}, while {subjectB} is sold at {rate2}% of Rs. {baseValue2}. Which article has the higher actual selling value, and by how much?",
+        "template": "{subjectA} is sold at {rate1}% of Rs. {baseValue1}, while {subjectB} is sold at {rate2}% of Rs. {baseValue2}. Which amount is larger, and by how much?",
         "difficulty": "Medium"
       },
       "PCT-QL-456": {
-        "template": "{subjectA} records sales equal to {rate1}% of Rs. {baseValue1}, while {subjectB} records sales equal to {rate2}% of Rs. {baseValue2}. Compare their actual sales figures.",
+        "template": "{subjectA} records sales equal to {rate1}% of Rs. {baseValue1}, while {subjectB} records sales equal to {rate2}% of Rs. {baseValue2}. Which amount is larger, and by how much?",
         "difficulty": "Medium"
       },
       "PCT-QL-457": {
-        "template": "In {subjectA}, {rate1}% of {baseValue1} students were present. In {subjectB}, {rate2}% of {baseValue2} students were present. Which section had more students present, and by how many?",
+        "template": "In {subjectA}, {rate1}% of {baseValue1} students were present. In {subjectB}, {rate2}% of {baseValue2} students were present. Which amount is larger, and by how much?",
         "difficulty": "Medium"
       },
       "PCT-QL-458": {
-        "template": "{subjectA} sold {rate1}% of {baseValue1} items, while {subjectB} sold {rate2}% of {baseValue2} items. Compare the actual number of items sold.",
+        "template": "{subjectA} sold {rate1}% of {baseValue1} items, while {subjectB} sold {rate2}% of {baseValue2} items. Which amount is larger, and by how much?",
         "difficulty": "Medium"
       },
       "PCT-QL-459": {
-        "template": "{subjectA} carried {rate1}% of {baseValue1} passengers, while {subjectB} carried {rate2}% of {baseValue2} passengers. Which route carried more passengers, and by how many?",
+        "template": "{subjectA} carried {rate1}% of {baseValue1} passengers, while {subjectB} carried {rate2}% of {baseValue2} passengers. Which amount is larger, and by how much?",
         "difficulty": "Medium"
       },
       "PCT-QL-460": {
-        "template": "{subjectA} consumed {rate1}% of {baseValue1} units, while {subjectB} consumed {rate2}% of {baseValue2} units. Which block used more units, and by how many?",
+        "template": "{subjectA} consumed {rate1}% of {baseValue1} units, while {subjectB} consumed {rate2}% of {baseValue2} units. Which amount is larger, and by how much?",
         "difficulty": "Medium"
       },
       "PCT-QL-461": {
@@ -1918,43 +1918,43 @@
         "difficulty": "Medium"
       },
       "PCT-QL-471": {
-        "template": "{subjectA} earns {rate1}% of Rs. {baseValue1}, whereas {subjectB} earns {rate2}% of Rs. {baseValue2}. Compare their actual earnings.",
+        "template": "{subjectA} earns {rate1}% of Rs. {baseValue1}, whereas {subjectB} earns {rate2}% of Rs. {baseValue2}. Which figure exceeds the other, and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-472": {
-        "template": "{subjectA} scores {rate1}% of {baseValue1} marks, whereas {subjectB} scores {rate2}% of {baseValue2} marks. Compare their actual marks.",
+        "template": "{subjectA} scores {rate1}% of {baseValue1} marks, whereas {subjectB} scores {rate2}% of {baseValue2} marks. Which figure exceeds the other, and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-473": {
-        "template": "In {subjectA}, {rate1}% of {baseValue1} people are literate, whereas in {subjectB}, {rate2}% of {baseValue2} people are literate. Compare the actual number of literate people.",
+        "template": "In {subjectA}, {rate1}% of {baseValue1} people are literate, whereas in {subjectB}, {rate2}% of {baseValue2} people are literate. Which figure exceeds the other, and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-474": {
-        "template": "{subjectA} produces {rate1}% of {baseValue1} units, whereas {subjectB} produces {rate2}% of {baseValue2} units. Compare their actual outputs.",
+        "template": "{subjectA} produces {rate1}% of {baseValue1} units, whereas {subjectB} produces {rate2}% of {baseValue2} units. Which figure exceeds the other, and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-475": {
-        "template": "{subjectA} is sold at {rate1}% of Rs. {baseValue1}, whereas {subjectB} is sold at {rate2}% of Rs. {baseValue2}. Compare their actual selling values.",
+        "template": "{subjectA} is sold at {rate1}% of Rs. {baseValue1}, whereas {subjectB} is sold at {rate2}% of Rs. {baseValue2}. Which figure exceeds the other, and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-476": {
-        "template": "{subjectA} records sales equal to {rate1}% of Rs. {baseValue1}, whereas {subjectB} records sales equal to {rate2}% of Rs. {baseValue2}. Compare their actual sales figures.",
+        "template": "{subjectA} records sales equal to {rate1}% of Rs. {baseValue1}, whereas {subjectB} records sales equal to {rate2}% of Rs. {baseValue2}. Which figure exceeds the other, and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-477": {
-        "template": "In {subjectA}, {rate1}% of {baseValue1} students were present, whereas in {subjectB}, {rate2}% of {baseValue2} students were present. Compare the actual numbers present.",
+        "template": "In {subjectA}, {rate1}% of {baseValue1} students were present, whereas in {subjectB}, {rate2}% of {baseValue2} students were present. Which figure exceeds the other, and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-478": {
-        "template": "{subjectA} sold {rate1}% of {baseValue1} items, whereas {subjectB} sold {rate2}% of {baseValue2} items. Compare the actual numbers of items sold.",
+        "template": "{subjectA} sold {rate1}% of {baseValue1} items, whereas {subjectB} sold {rate2}% of {baseValue2} items. Which figure exceeds the other, and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-479": {
-        "template": "{subjectA} carried {rate1}% of {baseValue1} passengers, whereas {subjectB} carried {rate2}% of {baseValue2} passengers. Compare their actual passenger counts.",
+        "template": "{subjectA} carried {rate1}% of {baseValue1} passengers, whereas {subjectB} carried {rate2}% of {baseValue2} passengers. Which figure exceeds the other, and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-480": {
-        "template": "{subjectA} consumed {rate1}% of {baseValue1} units, whereas {subjectB} consumed {rate2}% of {baseValue2} units. Compare their actual usage.",
+        "template": "{subjectA} consumed {rate1}% of {baseValue1} units, whereas {subjectB} consumed {rate2}% of {baseValue2} units. Which figure exceeds the other, and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-481": {
@@ -1998,43 +1998,43 @@
         "difficulty": "Hard"
       },
       "PCT-QL-491": {
-        "template": "{subjectA} earns {rate1}% of Rs. {baseValue1}, while {subjectB} earns {rate2}% of Rs. {baseValue2}. Which side has the larger actual earning?",
+        "template": "{subjectA} earns {rate1}% of Rs. {baseValue1}, while {subjectB} earns {rate2}% of Rs. {baseValue2}. Compare the two figures for earnings. Which is higher, and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-492": {
-        "template": "{subjectA} scores {rate1}% of {baseValue1} marks, while {subjectB} scores {rate2}% of {baseValue2} marks. What is the difference between their actual scores?",
+        "template": "{subjectA} scores {rate1}% of {baseValue1} marks, while {subjectB} scores {rate2}% of {baseValue2} marks. Compare the two figures for score. Which is higher, and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-493": {
-        "template": "In {subjectA}, {rate1}% of {baseValue1} people are literate, while in {subjectB}, {rate2}% of {baseValue2} people are literate. Which place has the larger actual count?",
+        "template": "In {subjectA}, {rate1}% of {baseValue1} people are literate, while in {subjectB}, {rate2}% of {baseValue2} people are literate. Compare the two figures for the number of literate residents. Which is higher, and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-494": {
-        "template": "{subjectA} produces {rate1}% of {baseValue1} units, while {subjectB} produces {rate2}% of {baseValue2} units. What is the difference between their actual outputs?",
+        "template": "{subjectA} produces {rate1}% of {baseValue1} units, while {subjectB} produces {rate2}% of {baseValue2} units. Compare the two figures for output. Which is higher, and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-495": {
-        "template": "{subjectA} is sold at {rate1}% of Rs. {baseValue1}, while {subjectB} is sold at {rate2}% of Rs. {baseValue2}. Which side has the higher actual selling value?",
+        "template": "{subjectA} is sold at {rate1}% of Rs. {baseValue1}, while {subjectB} is sold at {rate2}% of Rs. {baseValue2}. Compare the two figures for price. Which is higher, and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-496": {
-        "template": "{subjectA} records sales equal to {rate1}% of Rs. {baseValue1}, while {subjectB} records sales equal to {rate2}% of Rs. {baseValue2}. Find the difference in their actual sales figures.",
+        "template": "{subjectA} records sales equal to {rate1}% of Rs. {baseValue1}, while {subjectB} records sales equal to {rate2}% of Rs. {baseValue2}. Compare the two figures for sales. Which is higher, and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-497": {
-        "template": "In {subjectA}, {rate1}% of {baseValue1} students were present, while in {subjectB}, {rate2}% of {baseValue2} students were present. Which side had the larger actual attendance?",
+        "template": "In {subjectA}, {rate1}% of {baseValue1} students were present, while in {subjectB}, {rate2}% of {baseValue2} students were present. Compare the two figures for attendance. Which is higher, and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-498": {
-        "template": "{subjectA} sold {rate1}% of {baseValue1} items, while {subjectB} sold {rate2}% of {baseValue2} items. What is the difference in the actual number of items sold?",
+        "template": "{subjectA} sold {rate1}% of {baseValue1} items, while {subjectB} sold {rate2}% of {baseValue2} items. Compare the two figures for sales volume. Which is higher, and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-499": {
-        "template": "{subjectA} carried {rate1}% of {baseValue1} passengers, while {subjectB} carried {rate2}% of {baseValue2} passengers. Which side had the larger actual passenger count?",
+        "template": "{subjectA} carried {rate1}% of {baseValue1} passengers, while {subjectB} carried {rate2}% of {baseValue2} passengers. Compare the two figures for passenger count. Which is higher, and by how much?",
         "difficulty": "Hard"
       },
       "PCT-QL-500": {
-        "template": "{subjectA} consumed {rate1}% of {baseValue1} units, while {subjectB} consumed {rate2}% of {baseValue2} units. Find the difference between the actual units used.",
+        "template": "{subjectA} consumed {rate1}% of {baseValue1} units, while {subjectB} consumed {rate2}% of {baseValue2} units. Compare the two figures for consumption. Which is higher, and by how much?",
         "difficulty": "Hard"
       }
     }

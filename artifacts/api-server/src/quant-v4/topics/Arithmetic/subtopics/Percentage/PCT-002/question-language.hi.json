@@ -258,11 +258,11 @@
   "PCT-CP-005": {
     "families": {
       "PCT-QL-009": {
-        "template": "किसी मात्रा को {partA}:{partB} के अनुपात में बाँटा गया है। {targetPartLabel} का प्रतिशत ज्ञात कीजिए।",
+        "template": "अभयारण्य के जानवरों को {partA}:{partB} के अनुपात में दो समूहों में बाँटा गया है। कुल संख्या में {targetPartLabel} कितने प्रतिशत है?",
         "difficulty": "Easy"
       },
       "PCT-QL-010": {
-        "template": "दो भागों का अनुपात {partA}:{partB} है। {targetPartLabel} को कुल के प्रतिशत के रूप में व्यक्त कीजिए।",
+        "template": "संग्रहालय की वस्तुओं को {partA}:{partB} के अनुपात में दो समूहों में बाँटा गया है। कुल संख्या में {targetPartLabel} कितने प्रतिशत है?",
         "difficulty": "Easy"
       },
       "PCT-QL-033": {
@@ -386,7 +386,7 @@
   "PCT-CP-007": {
     "families": {
       "PCT-QL-013": {
-        "template": "{rate1}% विद्यार्थी {partLabel} हैं और {rate2}% {otherLabel} हैं। इन प्रतिशतों का अंतर ज्ञात कीजिए।",
+        "template": "एक विद्यालय में {rate1}% {partLabel} और {rate2}% {otherLabel} शतरंज खेलते हैं। भागीदारी की दोनों दरों में कितने प्रतिशत अंकों का अंतर है?",
         "difficulty": "Easy"
       },
       "PCT-QL-014": {
@@ -578,7 +578,7 @@
   "PCT-CP-010": {
     "families": {
       "PCT-QL-019": {
-        "template": "{totalValue} की {wholeLabel} में {rate1}% {otherLabel}, {rate2}% {thirdLabel} और {targetRate}% {targetLabel} हैं। {targetLabel} की संख्या ज्ञात कीजिए।",
+        "template": "एक नगर की {wholeLabel} {totalValue} है। इसमें {rate1}% वयस्क {otherLabel}, {rate2}% वयस्क {thirdLabel} और {targetRate}% {targetLabel} हैं। नगर में कितने {targetLabel} हैं?",
         "difficulty": "Medium"
       },
       "PCT-QL-020": {

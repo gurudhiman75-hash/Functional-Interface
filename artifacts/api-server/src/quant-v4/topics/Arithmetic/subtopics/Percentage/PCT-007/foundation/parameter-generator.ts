@@ -461,7 +461,11 @@ function buildBillingVariables(questionLanguageId: string, solveMode: string, co
 
 function buildErrorVariables(questionLanguageId: string, solveMode: string, contextTag: string, seed: string, language: Pct007Language): Pct007Variables {
   const meta = localizedBaseMeta(questionLanguageId, contextTag, language);
-  const correctValue = pick(getMagnitudePool(parseContextTag(contextTag).unitLabel, String(meta.valuePrefix ?? "")), `${seed}:correctValue`);
+  const correctValue = pick(
+    /^PCT-QL-3[5-9]8$/.test(questionLanguageId) ? [15000, 20000, 25000, 30000, 40000] :
+      getMagnitudePool(parseContextTag(contextTag).unitLabel, String(meta.valuePrefix ?? "")),
+    `${seed}:correctValue`,
+  );
   const percentageRate = pick(ERROR_RATE_CASES, `${seed}:percentageRate`);
   const overstatedWrong = (correctValue * (100 + percentageRate)) / 100;
   const understatedWrong = (correctValue * (100 - percentageRate)) / 100;

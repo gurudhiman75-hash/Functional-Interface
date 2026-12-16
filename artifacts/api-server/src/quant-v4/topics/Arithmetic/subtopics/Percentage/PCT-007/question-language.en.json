@@ -2,203 +2,203 @@
   "PCT-CP-001": {
     "families": {
       "PCT-QL-001": {
-        "template": "A clerk spends {percentageRate}% of monthly income of Rs. {baseValue}. Find the savings.",
+        "template": "A clerk spends {percentageRate}% of a monthly income of ₹{baseValue}. How much is saved each month?",
         "difficulty": "Easy"
       },
       "PCT-QL-002": {
-        "template": "A teacher spends {percentageRate}% of monthly income of Rs. {baseValue}. Find the savings.",
+        "template": "A teacher spends {percentageRate}% of a monthly income of ₹{baseValue}. How much is saved each month?",
         "difficulty": "Easy"
       },
       "PCT-QL-003": {
-        "template": "A tailor spends {percentageRate}% of monthly income of Rs. {baseValue}. Find the savings.",
+        "template": "A tailor spends {percentageRate}% of a monthly income of ₹{baseValue}. How much is saved each month?",
         "difficulty": "Easy"
       },
       "PCT-QL-004": {
-        "template": "A driver spends {percentageRate}% of monthly income of Rs. {baseValue}. Find the savings.",
+        "template": "A driver spends {percentageRate}% of a monthly income of ₹{baseValue}. How much is saved each month?",
         "difficulty": "Easy"
       },
       "PCT-QL-005": {
-        "template": "A shopkeeper spends {percentageRate}% of monthly income of Rs. {baseValue}. Find the savings.",
+        "template": "A shopkeeper spends {percentageRate}% of a monthly income of ₹{baseValue}. How much is saved each month?",
         "difficulty": "Easy"
       },
       "PCT-QL-006": {
-        "template": "A nurse spends {percentageRate}% of monthly income of Rs. {baseValue}. Find the savings.",
+        "template": "A nurse spends {percentageRate}% of a monthly income of ₹{baseValue}. How much is saved each month?",
         "difficulty": "Easy"
       },
       "PCT-QL-007": {
-        "template": "An electrician spends {percentageRate}% of monthly income of Rs. {baseValue}. Find the savings.",
+        "template": "An electrician spends {percentageRate}% of a monthly income of ₹{baseValue}. How much is saved each month?",
         "difficulty": "Easy"
       },
       "PCT-QL-008": {
-        "template": "A school employee spends {percentageRate}% of monthly income of Rs. {baseValue}. Find the savings.",
+        "template": "A school employee spends {percentageRate}% of a monthly income of ₹{baseValue}. How much is saved each month?",
         "difficulty": "Easy"
       },
       "PCT-QL-009": {
-        "template": "A farmer spends {percentageRate}% of monthly income of Rs. {baseValue}. Find the savings.",
+        "template": "A farmer spends {percentageRate}% of a monthly income of ₹{baseValue}. How much is saved each month?",
         "difficulty": "Easy"
       },
       "PCT-QL-010": {
-        "template": "A tutor spends {percentageRate}% of monthly income of Rs. {baseValue}. Find the savings.",
+        "template": "A tutor spends {percentageRate}% of a monthly income of ₹{baseValue}. How much is saved each month?",
         "difficulty": "Easy"
       },
       "PCT-QL-011": {
-        "template": "A clerk saves {percentageRate}% of monthly income of Rs. {baseValue}. Find the expenditure.",
+        "template": "A clerk saves {percentageRate}% of a monthly income of ₹{baseValue}. How much is spent each month?",
         "difficulty": "Easy"
       },
       "PCT-QL-012": {
-        "template": "A teacher saves {percentageRate}% of monthly income of Rs. {baseValue}. Find the expenditure.",
+        "template": "A teacher saves {percentageRate}% of a monthly income of ₹{baseValue}. How much is spent each month?",
         "difficulty": "Easy"
       },
       "PCT-QL-013": {
-        "template": "A tailor saves {percentageRate}% of monthly income of Rs. {baseValue}. Find the expenditure.",
+        "template": "A tailor saves {percentageRate}% of a monthly income of ₹{baseValue}. How much is spent each month?",
         "difficulty": "Easy"
       },
       "PCT-QL-014": {
-        "template": "A driver saves {percentageRate}% of monthly income of Rs. {baseValue}. Find the expenditure.",
+        "template": "A driver saves {percentageRate}% of a monthly income of ₹{baseValue}. How much is spent each month?",
         "difficulty": "Easy"
       },
       "PCT-QL-015": {
-        "template": "A shopkeeper saves {percentageRate}% of monthly income of Rs. {baseValue}. Find the expenditure.",
+        "template": "A shopkeeper saves {percentageRate}% of a monthly income of ₹{baseValue}. How much is spent each month?",
         "difficulty": "Easy"
       },
       "PCT-QL-016": {
-        "template": "A nurse saves {percentageRate}% of monthly income of Rs. {baseValue}. Find the expenditure.",
+        "template": "A nurse saves {percentageRate}% of a monthly income of ₹{baseValue}. How much is spent each month?",
         "difficulty": "Easy"
       },
       "PCT-QL-017": {
-        "template": "An electrician saves {percentageRate}% of monthly income of Rs. {baseValue}. Find the expenditure.",
+        "template": "An electrician saves {percentageRate}% of a monthly income of ₹{baseValue}. How much is spent each month?",
         "difficulty": "Easy"
       },
       "PCT-QL-018": {
-        "template": "A school employee saves {percentageRate}% of monthly income of Rs. {baseValue}. Find the expenditure.",
+        "template": "A school employee saves {percentageRate}% of a monthly income of ₹{baseValue}. How much is spent each month?",
         "difficulty": "Easy"
       },
       "PCT-QL-019": {
-        "template": "A farmer saves {percentageRate}% of monthly income of Rs. {baseValue}. Find the expenditure.",
+        "template": "A farmer saves {percentageRate}% of a monthly income of ₹{baseValue}. How much is spent each month?",
         "difficulty": "Easy"
       },
       "PCT-QL-020": {
-        "template": "A tutor saves {percentageRate}% of monthly income of Rs. {baseValue}. Find the expenditure.",
+        "template": "A tutor saves {percentageRate}% of a monthly income of ₹{baseValue}. How much is spent each month?",
         "difficulty": "Easy"
       },
       "PCT-QL-021": {
-        "template": "A clerk saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, find the income.",
+        "template": "A clerk saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, what is the monthly income?",
         "difficulty": "Medium"
       },
       "PCT-QL-022": {
-        "template": "A teacher saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, find the income.",
+        "template": "A teacher saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, what is the monthly income?",
         "difficulty": "Medium"
       },
       "PCT-QL-023": {
-        "template": "A tailor saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, find the income.",
+        "template": "A tailor saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, what is the monthly income?",
         "difficulty": "Medium"
       },
       "PCT-QL-024": {
-        "template": "A driver saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, find the income.",
+        "template": "A driver saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, what is the monthly income?",
         "difficulty": "Medium"
       },
       "PCT-QL-025": {
-        "template": "A shopkeeper saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, find the income.",
+        "template": "A shopkeeper saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, what is the monthly income?",
         "difficulty": "Medium"
       },
       "PCT-QL-026": {
-        "template": "A nurse saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, find the income.",
+        "template": "A nurse saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, what is the monthly income?",
         "difficulty": "Medium"
       },
       "PCT-QL-027": {
-        "template": "An electrician saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, find the income.",
+        "template": "An electrician saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, what is the monthly income?",
         "difficulty": "Medium"
       },
       "PCT-QL-028": {
-        "template": "A school employee saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, find the income.",
+        "template": "A school employee saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, what is the monthly income?",
         "difficulty": "Medium"
       },
       "PCT-QL-029": {
-        "template": "A farmer saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, find the income.",
+        "template": "A farmer saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, what is the monthly income?",
         "difficulty": "Medium"
       },
       "PCT-QL-030": {
-        "template": "A tutor saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, find the income.",
+        "template": "A tutor saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, what is the monthly income?",
         "difficulty": "Medium"
       },
       "PCT-QL-031": {
-        "template": "A clerk spends {percentageRate}% of monthly income. If the expenditure is Rs. {value1}, find the income.",
+        "template": "A clerk spends {percentageRate}% of monthly income. If the expenditure is Rs. {value1}, what is the monthly income?",
         "difficulty": "Medium"
       },
       "PCT-QL-032": {
-        "template": "A teacher spends {percentageRate}% of monthly income. If the expenditure is Rs. {value1}, find the income.",
+        "template": "A teacher spends {percentageRate}% of monthly income. If the expenditure is Rs. {value1}, what is the monthly income?",
         "difficulty": "Medium"
       },
       "PCT-QL-033": {
-        "template": "A tailor spends {percentageRate}% of monthly income. If the expenditure is Rs. {value1}, find the income.",
+        "template": "A tailor spends {percentageRate}% of monthly income. If the expenditure is Rs. {value1}, what is the monthly income?",
         "difficulty": "Medium"
       },
       "PCT-QL-034": {
-        "template": "A driver spends {percentageRate}% of monthly income. If the expenditure is Rs. {value1}, find the income.",
+        "template": "A driver spends {percentageRate}% of monthly income. If the expenditure is Rs. {value1}, what is the monthly income?",
         "difficulty": "Medium"
       },
       "PCT-QL-035": {
-        "template": "A shopkeeper spends {percentageRate}% of monthly income. If the expenditure is Rs. {value1}, find the income.",
+        "template": "A shopkeeper spends {percentageRate}% of monthly income. If the expenditure is Rs. {value1}, what is the monthly income?",
         "difficulty": "Medium"
       },
       "PCT-QL-036": {
-        "template": "A nurse spends {percentageRate}% of monthly income. If the expenditure is Rs. {value1}, find the income.",
+        "template": "A nurse spends {percentageRate}% of monthly income. If the expenditure is Rs. {value1}, what is the monthly income?",
         "difficulty": "Medium"
       },
       "PCT-QL-037": {
-        "template": "An electrician spends {percentageRate}% of monthly income. If the expenditure is Rs. {value1}, find the income.",
+        "template": "An electrician spends {percentageRate}% of monthly income. If the expenditure is Rs. {value1}, what is the monthly income?",
         "difficulty": "Medium"
       },
       "PCT-QL-038": {
-        "template": "A school employee spends {percentageRate}% of monthly income. If the expenditure is Rs. {value1}, find the income.",
+        "template": "A school employee spends {percentageRate}% of monthly income. If the expenditure is Rs. {value1}, what is the monthly income?",
         "difficulty": "Medium"
       },
       "PCT-QL-039": {
-        "template": "A farmer spends {percentageRate}% of monthly income. If the expenditure is Rs. {value1}, find the income.",
+        "template": "A farmer spends {percentageRate}% of monthly income. If the expenditure is Rs. {value1}, what is the monthly income?",
         "difficulty": "Medium"
       },
       "PCT-QL-040": {
-        "template": "A tutor spends {percentageRate}% of monthly income. If the expenditure is Rs. {value1}, find the income.",
+        "template": "A tutor spends {percentageRate}% of monthly income. If the expenditure is Rs. {value1}, what is the monthly income?",
         "difficulty": "Medium"
       },
       "PCT-QL-041": {
-        "template": "A clerk saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, find the expenditure.",
+        "template": "A clerk saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, how much is spent each month?",
         "difficulty": "Medium"
       },
       "PCT-QL-042": {
-        "template": "A teacher saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, find the expenditure.",
+        "template": "A teacher saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, how much is spent each month?",
         "difficulty": "Medium"
       },
       "PCT-QL-043": {
-        "template": "A tailor saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, find the expenditure.",
+        "template": "A tailor saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, how much is spent each month?",
         "difficulty": "Medium"
       },
       "PCT-QL-044": {
-        "template": "A driver saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, find the expenditure.",
+        "template": "A driver saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, how much is spent each month?",
         "difficulty": "Medium"
       },
       "PCT-QL-045": {
-        "template": "A shopkeeper saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, find the expenditure.",
+        "template": "A shopkeeper saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, how much is spent each month?",
         "difficulty": "Medium"
       },
       "PCT-QL-046": {
-        "template": "A nurse saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, find the expenditure.",
+        "template": "A nurse saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, how much is spent each month?",
         "difficulty": "Medium"
       },
       "PCT-QL-047": {
-        "template": "An electrician saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, find the expenditure.",
+        "template": "An electrician saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, how much is spent each month?",
         "difficulty": "Medium"
       },
       "PCT-QL-048": {
-        "template": "A school employee saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, find the expenditure.",
+        "template": "A school employee saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, how much is spent each month?",
         "difficulty": "Medium"
       },
       "PCT-QL-049": {
-        "template": "A farmer saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, find the expenditure.",
+        "template": "A farmer saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, how much is spent each month?",
         "difficulty": "Medium"
       },
       "PCT-QL-050": {
-        "template": "A tutor saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, find the expenditure.",
+        "template": "A tutor saves {percentageRate}% of monthly income. If the savings are Rs. {value1}, how much is spent each month?",
         "difficulty": "Medium"
       },
       "PCT-QL-501": {
@@ -542,43 +542,43 @@
         "difficulty": "Medium"
       },
       "PCT-QL-131": {
-        "template": "In a municipal election, {turnoutRate}% of {totalVoters} voters cast votes and {invalidRate}% of the polled votes were invalid. If Candidate A gets {rate1}% of the valid votes and Candidate B gets {rate2}% of the valid votes, find the winning margin.",
+        "template": "In a municipal election, {turnoutRate}% of {totalVoters} voters cast votes and {invalidRate}% of the polled votes were invalid. If Candidate A gets {rate1}% of the valid votes and Candidate B gets {rate2}% of the valid votes, how many more votes does Candidate A receive than Candidate B?",
         "difficulty": "Hard"
       },
       "PCT-QL-132": {
-        "template": "In a ward election, {turnoutRate}% of {totalVoters} voters cast votes and {invalidRate}% of the polled votes were invalid. If Candidate A gets {rate1}% of the valid votes and Candidate B gets {rate2}% of the valid votes, find the winning margin.",
+        "template": "In a ward election, {turnoutRate}% of {totalVoters} voters cast votes and {invalidRate}% of the polled votes were invalid. If Candidate A gets {rate1}% of the valid votes and Candidate B gets {rate2}% of the valid votes, how many more votes does Candidate A receive than Candidate B?",
         "difficulty": "Hard"
       },
       "PCT-QL-133": {
-        "template": "In a panchayat election, {turnoutRate}% of {totalVoters} voters cast votes and {invalidRate}% of the polled votes were invalid. If Candidate A gets {rate1}% of the valid votes and Candidate B gets {rate2}% of the valid votes, find the winning margin.",
+        "template": "In a panchayat election, {turnoutRate}% of {totalVoters} voters cast votes and {invalidRate}% of the polled votes were invalid. If Candidate A gets {rate1}% of the valid votes and Candidate B gets {rate2}% of the valid votes, how many more votes does Candidate A receive than Candidate B?",
         "difficulty": "Hard"
       },
       "PCT-QL-134": {
-        "template": "In a cooperative election, {turnoutRate}% of {totalVoters} voters cast votes and {invalidRate}% of the polled votes were invalid. If Candidate A gets {rate1}% of the valid votes and Candidate B gets {rate2}% of the valid votes, find the winning margin.",
+        "template": "In a cooperative election, {turnoutRate}% of {totalVoters} voters cast votes and {invalidRate}% of the polled votes were invalid. If Candidate A gets {rate1}% of the valid votes and Candidate B gets {rate2}% of the valid votes, how many more votes does Candidate A receive than Candidate B?",
         "difficulty": "Hard"
       },
       "PCT-QL-135": {
-        "template": "In a union election, {turnoutRate}% of {totalVoters} voters cast votes and {invalidRate}% of the polled votes were invalid. If Candidate A gets {rate1}% of the valid votes and Candidate B gets {rate2}% of the valid votes, find the winning margin.",
+        "template": "In a union election, {turnoutRate}% of {totalVoters} voters cast votes and {invalidRate}% of the polled votes were invalid. If Candidate A gets {rate1}% of the valid votes and Candidate B gets {rate2}% of the valid votes, how many more votes does Candidate A receive than Candidate B?",
         "difficulty": "Hard"
       },
       "PCT-QL-136": {
-        "template": "In a colony election, {turnoutRate}% of {totalVoters} voters cast votes and {invalidRate}% of the polled votes were invalid. If Candidate A gets {rate1}% of the valid votes and Candidate B gets {rate2}% of the valid votes, find the winning margin.",
+        "template": "In a colony election, {turnoutRate}% of {totalVoters} voters cast votes and {invalidRate}% of the polled votes were invalid. If Candidate A gets {rate1}% of the valid votes and Candidate B gets {rate2}% of the valid votes, how many more votes does Candidate A receive than Candidate B?",
         "difficulty": "Hard"
       },
       "PCT-QL-137": {
-        "template": "In a market committee election, {turnoutRate}% of {totalVoters} voters cast votes and {invalidRate}% of the polled votes were invalid. If Candidate A gets {rate1}% of the valid votes and Candidate B gets {rate2}% of the valid votes, find the winning margin.",
+        "template": "In a market committee election, {turnoutRate}% of {totalVoters} voters cast votes and {invalidRate}% of the polled votes were invalid. If Candidate A gets {rate1}% of the valid votes and Candidate B gets {rate2}% of the valid votes, how many more votes does Candidate A receive than Candidate B?",
         "difficulty": "Hard"
       },
       "PCT-QL-138": {
-        "template": "In a resident welfare election, {turnoutRate}% of {totalVoters} voters cast votes and {invalidRate}% of the polled votes were invalid. If Candidate A gets {rate1}% of the valid votes and Candidate B gets {rate2}% of the valid votes, find the winning margin.",
+        "template": "In a resident welfare election, {turnoutRate}% of {totalVoters} voters cast votes and {invalidRate}% of the polled votes were invalid. If Candidate A gets {rate1}% of the valid votes and Candidate B gets {rate2}% of the valid votes, how many more votes does Candidate A receive than Candidate B?",
         "difficulty": "Hard"
       },
       "PCT-QL-139": {
-        "template": "In a college union election, {turnoutRate}% of {totalVoters} voters cast votes and {invalidRate}% of the polled votes were invalid. If Candidate A gets {rate1}% of the valid votes and Candidate B gets {rate2}% of the valid votes, find the winning margin.",
+        "template": "In a college union election, {turnoutRate}% of {totalVoters} voters cast votes and {invalidRate}% of the polled votes were invalid. If Candidate A gets {rate1}% of the valid votes and Candidate B gets {rate2}% of the valid votes, how many more votes does Candidate A receive than Candidate B?",
         "difficulty": "Hard"
       },
       "PCT-QL-140": {
-        "template": "In a block-level election, {turnoutRate}% of {totalVoters} voters cast votes and {invalidRate}% of the polled votes were invalid. If Candidate A gets {rate1}% of the valid votes and Candidate B gets {rate2}% of the valid votes, find the winning margin.",
+        "template": "In a block-level election, {turnoutRate}% of {totalVoters} voters cast votes and {invalidRate}% of the polled votes were invalid. If Candidate A gets {rate1}% of the valid votes and Candidate B gets {rate2}% of the valid votes, how many more votes does Candidate A receive than Candidate B?",
         "difficulty": "Hard"
       },
       "PCT-QL-141": {
@@ -850,31 +850,31 @@
   "PCT-CP-005": {
     "families": {
       "PCT-QL-201": {
-        "template": "A salt solution contains {componentRate}% salt. Find the quantity of salt in {totalValue} litres of the mixture.",
+        "template": "A salt solution contains {componentRate}% salt. Find the quantity of salt in {totalValue} kg of the mixture.",
         "difficulty": "Easy"
       },
       "PCT-QL-202": {
-        "template": "A sugar solution contains {componentRate}% sugar. Find the quantity of sugar in {totalValue} litres of the mixture.",
+        "template": "A sugar solution contains {componentRate}% sugar. Find the quantity of sugar in {totalValue} kg of the mixture.",
         "difficulty": "Easy"
       },
       "PCT-QL-203": {
-        "template": "A milk-water mixture contains {componentRate}% milk. Find the quantity of milk in {totalValue} litres of the mixture.",
+        "template": "A milk-water mixture contains {componentRate}% milk. Find the quantity of milk in {totalValue} kg of the mixture.",
         "difficulty": "Easy"
       },
       "PCT-QL-204": {
-        "template": "An acid solution contains {componentRate}% acid. Find the quantity of acid in {totalValue} litres of the mixture.",
+        "template": "An acid solution contains {componentRate}% acid. Find the quantity of acid in {totalValue} kg of the mixture.",
         "difficulty": "Easy"
       },
       "PCT-QL-205": {
-        "template": "An alcohol solution contains {componentRate}% alcohol. Find the quantity of alcohol in {totalValue} litres of the mixture.",
+        "template": "An alcohol solution contains {componentRate}% alcohol. Find the quantity of alcohol in {totalValue} kg of the mixture.",
         "difficulty": "Easy"
       },
       "PCT-QL-206": {
-        "template": "A paint mixture contains {componentRate}% pigment. Find the quantity of pigment in {totalValue} litres of the mixture.",
+        "template": "A paint mixture contains {componentRate}% pigment. Find the quantity of pigment in {totalValue} kg of the mixture.",
         "difficulty": "Easy"
       },
       "PCT-QL-207": {
-        "template": "A sugar syrup contains {componentRate}% sugar. Find the quantity of sugar in {totalValue} litres of the syrup.",
+        "template": "A sugar syrup contains {componentRate}% sugar. Find the quantity of sugar in {totalValue} kg of the syrup.",
         "difficulty": "Easy"
       },
       "PCT-QL-208": {
@@ -886,35 +886,35 @@
         "difficulty": "Easy"
       },
       "PCT-QL-210": {
-        "template": "A chemical solution contains {componentRate}% solute. Find the quantity of solute in {totalValue} litres of the mixture.",
+        "template": "A chemical solution contains {componentRate}% solute. Find the quantity of solute in {totalValue} kg of the mixture.",
         "difficulty": "Easy"
       },
       "PCT-QL-211": {
-        "template": "A salt solution contains {componentRate}% salt. Find the quantity of water in {totalValue} litres of the mixture.",
+        "template": "A salt solution contains {componentRate}% salt. Find the quantity of water in {totalValue} kg of the mixture.",
         "difficulty": "Easy"
       },
       "PCT-QL-212": {
-        "template": "A sugar solution contains {componentRate}% sugar. Find the quantity of water in {totalValue} litres of the mixture.",
+        "template": "A sugar solution contains {componentRate}% sugar. Find the quantity of water in {totalValue} kg of the mixture.",
         "difficulty": "Easy"
       },
       "PCT-QL-213": {
-        "template": "A milk-water mixture contains {componentRate}% milk. Find the quantity of water in {totalValue} litres of the mixture.",
+        "template": "A milk-water mixture contains {componentRate}% milk. Find the quantity of water in {totalValue} kg of the mixture.",
         "difficulty": "Easy"
       },
       "PCT-QL-214": {
-        "template": "An acid solution contains {componentRate}% acid. Find the quantity of water in {totalValue} litres of the mixture.",
+        "template": "An acid solution contains {componentRate}% acid. Find the quantity of water in {totalValue} kg of the mixture.",
         "difficulty": "Easy"
       },
       "PCT-QL-215": {
-        "template": "An alcohol solution contains {componentRate}% alcohol. Find the quantity of water in {totalValue} litres of the mixture.",
+        "template": "An alcohol solution contains {componentRate}% alcohol. Find the quantity of water in {totalValue} kg of the mixture.",
         "difficulty": "Easy"
       },
       "PCT-QL-216": {
-        "template": "A paint mixture contains {componentRate}% pigment. Find the quantity of thinner in {totalValue} litres of the mixture.",
+        "template": "A paint mixture contains {componentRate}% pigment. Find the quantity of thinner in {totalValue} kg of the mixture.",
         "difficulty": "Easy"
       },
       "PCT-QL-217": {
-        "template": "A sugar syrup contains {componentRate}% sugar. Find the quantity of water in {totalValue} litres of the syrup.",
+        "template": "A sugar syrup contains {componentRate}% sugar. Find the quantity of water in {totalValue} kg of the syrup.",
         "difficulty": "Easy"
       },
       "PCT-QL-218": {
@@ -926,35 +926,35 @@
         "difficulty": "Easy"
       },
       "PCT-QL-220": {
-        "template": "A chemical solution contains {componentRate}% solute. Find the quantity of solvent in {totalValue} litres of the mixture.",
+        "template": "A chemical solution contains {componentRate}% solute. Find the quantity of solvent in {totalValue} kg of the mixture.",
         "difficulty": "Easy"
       },
       "PCT-QL-221": {
-        "template": "A salt solution contains {componentRate}% salt. If the salt present is {value1} litres, find the total quantity of the mixture.",
+        "template": "A salt solution contains {componentRate}% salt. If the salt present is {value1} kg, find the total quantity of the mixture.",
         "difficulty": "Medium"
       },
       "PCT-QL-222": {
-        "template": "A sugar solution contains {componentRate}% sugar. If the sugar present is {value1} litres, find the total quantity of the mixture.",
+        "template": "A sugar solution contains {componentRate}% sugar. If the sugar present is {value1} kg, find the total quantity of the mixture.",
         "difficulty": "Medium"
       },
       "PCT-QL-223": {
-        "template": "A milk-water mixture contains {componentRate}% milk. If the milk present is {value1} litres, find the total quantity of the mixture.",
+        "template": "A milk-water mixture contains {componentRate}% milk. If the milk present is {value1} kg, find the total quantity of the mixture.",
         "difficulty": "Medium"
       },
       "PCT-QL-224": {
-        "template": "An acid solution contains {componentRate}% acid. If the acid present is {value1} litres, find the total quantity of the mixture.",
+        "template": "An acid solution contains {componentRate}% acid. If the acid present is {value1} kg, find the total quantity of the mixture.",
         "difficulty": "Medium"
       },
       "PCT-QL-225": {
-        "template": "An alcohol solution contains {componentRate}% alcohol. If the alcohol present is {value1} litres, find the total quantity of the mixture.",
+        "template": "An alcohol solution contains {componentRate}% alcohol. If the alcohol present is {value1} kg, find the total quantity of the mixture.",
         "difficulty": "Medium"
       },
       "PCT-QL-226": {
-        "template": "A paint mixture contains {componentRate}% pigment. If the pigment present is {value1} litres, find the total quantity of the mixture.",
+        "template": "A paint mixture contains {componentRate}% pigment. If the pigment present is {value1} kg, find the total quantity of the mixture.",
         "difficulty": "Medium"
       },
       "PCT-QL-227": {
-        "template": "A sugar syrup contains {componentRate}% sugar. If the sugar present is {value1} litres, find the total quantity of the syrup.",
+        "template": "A sugar syrup contains {componentRate}% sugar. If the sugar present is {value1} kg, find the total quantity of the syrup.",
         "difficulty": "Medium"
       },
       "PCT-QL-228": {
@@ -966,75 +966,75 @@
         "difficulty": "Medium"
       },
       "PCT-QL-230": {
-        "template": "A chemical solution contains {componentRate}% solute. If the solute present is {value1} litres, find the total quantity of the mixture.",
+        "template": "A chemical solution contains {componentRate}% solute. If the solute present is {value1} kg, find the total quantity of the mixture.",
         "difficulty": "Medium"
       },
       "PCT-QL-231": {
-        "template": "In a salt solution, {value1} litres is salt out of {totalValue} litres. Find the percentage of salt.",
+        "template": "A {totalValue} kg sample of salt solution contains {value1} kg of salt. What percentage of the sample is salt by mass?",
         "difficulty": "Medium"
       },
       "PCT-QL-232": {
-        "template": "In a sugar solution, {value1} litres is sugar out of {totalValue} litres. Find the percentage of sugar.",
+        "template": "A {totalValue} kg sample of sugar solution contains {value1} kg of sugar. What percentage of the sample is sugar by mass?",
         "difficulty": "Medium"
       },
       "PCT-QL-233": {
-        "template": "In a milk-water mixture, {value1} litres is milk out of {totalValue} litres. Find the percentage of milk.",
+        "template": "A {totalValue} kg sample of milk-water mixture contains {value1} kg of milk. What percentage of the sample is milk by mass?",
         "difficulty": "Medium"
       },
       "PCT-QL-234": {
-        "template": "In an acid solution, {value1} litres is acid out of {totalValue} litres. Find the percentage of acid.",
+        "template": "A {totalValue} kg sample of acid solution contains {value1} kg of acid. What percentage of the sample is acid by mass?",
         "difficulty": "Medium"
       },
       "PCT-QL-235": {
-        "template": "In an alcohol solution, {value1} litres is alcohol out of {totalValue} litres. Find the percentage of alcohol.",
+        "template": "A {totalValue} kg sample of alcohol solution contains {value1} kg of alcohol. What percentage of the sample is alcohol by mass?",
         "difficulty": "Medium"
       },
       "PCT-QL-236": {
-        "template": "In a paint mixture, {value1} litres is pigment out of {totalValue} litres. Find the percentage of pigment.",
+        "template": "A {totalValue} kg sample of paint mixture contains {value1} kg of pigment. What percentage of the sample is pigment by mass?",
         "difficulty": "Medium"
       },
       "PCT-QL-237": {
-        "template": "In a sugar syrup, {value1} litres is sugar out of {totalValue} litres. Find the percentage of sugar.",
+        "template": "A {totalValue} kg sample of sugar syrup contains {value1} kg of sugar. What percentage of the sample is sugar by mass?",
         "difficulty": "Medium"
       },
       "PCT-QL-238": {
-        "template": "In a fertilizer mix, {value1} kg is nutrient material out of {totalValue} kg. Find the percentage of nutrient material.",
+        "template": "A {totalValue} kg sample of fertilizer mix contains {value1} kg of nutrient material. What percentage of the sample is nutrient material by mass?",
         "difficulty": "Medium"
       },
       "PCT-QL-239": {
-        "template": "In a metal blend, {value1} kg is copper out of {totalValue} kg. Find the percentage of copper.",
+        "template": "A {totalValue} kg sample of metal blend contains {value1} kg of copper. What percentage of the sample is copper by mass?",
         "difficulty": "Medium"
       },
       "PCT-QL-240": {
-        "template": "In a chemical solution, {value1} litres is solute out of {totalValue} litres. Find the percentage of solute.",
+        "template": "A {totalValue} kg sample of chemical solution contains {value1} kg of solute. What percentage of the sample is solute by mass?",
         "difficulty": "Medium"
       },
       "PCT-QL-241": {
-        "template": "A salt solution contains {componentRate}% salt. If the water present is {value1} litres, find the total quantity of the mixture.",
+        "template": "A salt solution contains {componentRate}% salt. If the water present is {value1} kg, find the total quantity of the mixture.",
         "difficulty": "Medium"
       },
       "PCT-QL-242": {
-        "template": "A sugar solution contains {componentRate}% sugar. If the water present is {value1} litres, find the total quantity of the mixture.",
+        "template": "A sugar solution contains {componentRate}% sugar. If the water present is {value1} kg, find the total quantity of the mixture.",
         "difficulty": "Medium"
       },
       "PCT-QL-243": {
-        "template": "A milk-water mixture contains {componentRate}% milk. If the water present is {value1} litres, find the total quantity of the mixture.",
+        "template": "A milk-water mixture contains {componentRate}% milk. If the water present is {value1} kg, find the total quantity of the mixture.",
         "difficulty": "Medium"
       },
       "PCT-QL-244": {
-        "template": "An acid solution contains {componentRate}% acid. If the water present is {value1} litres, find the total quantity of the mixture.",
+        "template": "An acid solution contains {componentRate}% acid. If the water present is {value1} kg, find the total quantity of the mixture.",
         "difficulty": "Medium"
       },
       "PCT-QL-245": {
-        "template": "An alcohol solution contains {componentRate}% alcohol. If the water present is {value1} litres, find the total quantity of the mixture.",
+        "template": "An alcohol solution contains {componentRate}% alcohol. If the water present is {value1} kg, find the total quantity of the mixture.",
         "difficulty": "Medium"
       },
       "PCT-QL-246": {
-        "template": "A paint mixture contains {componentRate}% pigment. If the thinner present is {value1} litres, find the total quantity of the mixture.",
+        "template": "A paint mixture contains {componentRate}% pigment. If the thinner present is {value1} kg, find the total quantity of the mixture.",
         "difficulty": "Medium"
       },
       "PCT-QL-247": {
-        "template": "A sugar syrup contains {componentRate}% sugar. If the water present is {value1} litres, find the total quantity of the syrup.",
+        "template": "A sugar syrup contains {componentRate}% sugar. If the water present is {value1} kg, find the total quantity of the syrup.",
         "difficulty": "Medium"
       },
       "PCT-QL-248": {
@@ -1046,7 +1046,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-250": {
-        "template": "A chemical solution contains {componentRate}% solute. If the solvent present is {value1} litres, find the total quantity of the mixture.",
+        "template": "A chemical solution contains {componentRate}% solute. If the solvent present is {value1} kg, find the total quantity of the mixture.",
         "difficulty": "Medium"
       }
     }
@@ -1462,43 +1462,43 @@
   "PCT-CP-008": {
     "families": {
       "PCT-QL-351": {
-        "template": "A value is entered as {wrongValue} instead of {correctValue}. Find the percentage error.",
+        "template": "A value is entered as {wrongValue} instead of {correctValue}. What is the absolute error as a percentage of the correct value?",
         "difficulty": "Medium"
       },
       "PCT-QL-352": {
-        "template": "A bill is issued for Rs. {wrongValue} instead of the correct amount Rs. {correctValue}. Find the percentage error.",
+        "template": "A bill is issued for Rs. {wrongValue} instead of the correct amount Rs. {correctValue}. What is the absolute error as a percentage of the correct value?",
         "difficulty": "Medium"
       },
       "PCT-QL-353": {
-        "template": "A weight is entered as {wrongValue} kg instead of {correctValue} kg. Find the percentage error.",
+        "template": "A weight is entered as {wrongValue} kg instead of {correctValue} kg. What is the absolute error as a percentage of the correct value?",
         "difficulty": "Medium"
       },
       "PCT-QL-354": {
-        "template": "A population figure is entered as {wrongValue} instead of {correctValue}. Find the percentage error.",
+        "template": "A population figure is entered as {wrongValue} instead of {correctValue}. What is the absolute error as a percentage of the correct value?",
         "difficulty": "Medium"
       },
       "PCT-QL-355": {
-        "template": "A measurement is recorded as {wrongValue} instead of {correctValue}. Find the percentage error.",
+        "template": "A measurement is recorded as {wrongValue} instead of {correctValue}. What is the absolute error as a percentage of the correct value?",
         "difficulty": "Medium"
       },
       "PCT-QL-356": {
-        "template": "Marks are entered as {wrongValue} instead of {correctValue}. Find the percentage error.",
+        "template": "Marks are entered as {wrongValue} instead of {correctValue}. What is the absolute error as a percentage of the correct value?",
         "difficulty": "Medium"
       },
       "PCT-QL-357": {
-        "template": "Stock is recorded as {wrongValue} items instead of {correctValue} items. Find the percentage error.",
+        "template": "Stock is recorded as {wrongValue} items instead of {correctValue} items. What is the absolute error as a percentage of the correct value?",
         "difficulty": "Medium"
       },
       "PCT-QL-358": {
-        "template": "A salary is entered as Rs. {wrongValue} instead of Rs. {correctValue}. Find the percentage error.",
+        "template": "A salary is entered as Rs. {wrongValue} instead of Rs. {correctValue}. What is the absolute error as a percentage of the correct value?",
         "difficulty": "Medium"
       },
       "PCT-QL-359": {
-        "template": "A fee is entered as Rs. {wrongValue} instead of Rs. {correctValue}. Find the percentage error.",
+        "template": "A fee is entered as Rs. {wrongValue} instead of Rs. {correctValue}. What is the absolute error as a percentage of the correct value?",
         "difficulty": "Medium"
       },
       "PCT-QL-360": {
-        "template": "A production figure is entered as {wrongValue} units instead of {correctValue} units. Find the percentage error.",
+        "template": "A production figure is entered as {wrongValue} units instead of {correctValue} units. What is the absolute error as a percentage of the correct value?",
         "difficulty": "Medium"
       },
       "PCT-QL-361": {
@@ -1582,43 +1582,43 @@
         "difficulty": "Medium"
       },
       "PCT-QL-381": {
-        "template": "A bill is prepared as Rs. {wrongValue} instead of the correct amount Rs. {correctValue}. Find the percentage error.",
+        "template": "A bill is prepared as Rs. {wrongValue} instead of the correct amount Rs. {correctValue}. What is the absolute error as a percentage of the correct value?",
         "difficulty": "Medium"
       },
       "PCT-QL-382": {
-        "template": "An invoice amount is entered as Rs. {wrongValue} instead of the correct amount Rs. {correctValue}. Find the percentage error.",
+        "template": "An invoice amount is entered as Rs. {wrongValue} instead of the correct amount Rs. {correctValue}. What is the absolute error as a percentage of the correct value?",
         "difficulty": "Medium"
       },
       "PCT-QL-383": {
-        "template": "A freight charge is entered as Rs. {wrongValue} instead of the correct amount Rs. {correctValue}. Find the percentage error.",
+        "template": "A freight charge is entered as Rs. {wrongValue} instead of the correct amount Rs. {correctValue}. What is the absolute error as a percentage of the correct value?",
         "difficulty": "Medium"
       },
       "PCT-QL-384": {
-        "template": "A utility bill is prepared as Rs. {wrongValue} instead of the correct amount Rs. {correctValue}. Find the percentage error.",
+        "template": "A utility bill is prepared as Rs. {wrongValue} instead of the correct amount Rs. {correctValue}. What is the absolute error as a percentage of the correct value?",
         "difficulty": "Medium"
       },
       "PCT-QL-385": {
-        "template": "A laboratory fee is entered as Rs. {wrongValue} instead of the correct amount Rs. {correctValue}. Find the percentage error.",
+        "template": "A laboratory fee is entered as Rs. {wrongValue} instead of the correct amount Rs. {correctValue}. What is the absolute error as a percentage of the correct value?",
         "difficulty": "Medium"
       },
       "PCT-QL-386": {
-        "template": "An examination fee is entered as Rs. {wrongValue} instead of the correct amount Rs. {correctValue}. Find the percentage error.",
+        "template": "An examination fee is entered as Rs. {wrongValue} instead of the correct amount Rs. {correctValue}. What is the absolute error as a percentage of the correct value?",
         "difficulty": "Medium"
       },
       "PCT-QL-387": {
-        "template": "A stock valuation is entered as Rs. {wrongValue} instead of the correct amount Rs. {correctValue}. Find the percentage error.",
+        "template": "A stock valuation is entered as Rs. {wrongValue} instead of the correct amount Rs. {correctValue}. What is the absolute error as a percentage of the correct value?",
         "difficulty": "Medium"
       },
       "PCT-QL-388": {
-        "template": "A salary payment is entered as Rs. {wrongValue} instead of the correct amount Rs. {correctValue}. Find the percentage error.",
+        "template": "A salary payment is entered as Rs. {wrongValue} instead of the correct amount Rs. {correctValue}. What is the absolute error as a percentage of the correct value?",
         "difficulty": "Medium"
       },
       "PCT-QL-389": {
-        "template": "A tuition fee is entered as Rs. {wrongValue} instead of the correct amount Rs. {correctValue}. Find the percentage error.",
+        "template": "A tuition fee is entered as Rs. {wrongValue} instead of the correct amount Rs. {correctValue}. What is the absolute error as a percentage of the correct value?",
         "difficulty": "Medium"
       },
       "PCT-QL-390": {
-        "template": "A production cost is entered as Rs. {wrongValue} instead of the correct amount Rs. {correctValue}. Find the percentage error.",
+        "template": "A production cost is entered as Rs. {wrongValue} instead of the correct amount Rs. {correctValue}. What is the absolute error as a percentage of the correct value?",
         "difficulty": "Medium"
       },
       "PCT-QL-391": {
@@ -1718,123 +1718,123 @@
         "difficulty": "Easy"
       },
       "PCT-QL-411": {
-        "template": "A water tank contains {totalValue} litres. If it is reduced by {percentageRate}% and again by the same percentage, find the quantity left.",
+        "template": "A water tank contains {totalValue} litres. In each of two rounds, {percentageRate}% of the quantity available at the start of that round is used. How much remains?",
         "difficulty": "Medium"
       },
       "PCT-QL-412": {
-        "template": "A warehouse stock contains {totalValue} items. If it is reduced by {percentageRate}% and again by the same percentage, find the quantity left.",
+        "template": "A warehouse stock contains {totalValue} items. In each of two rounds, {percentageRate}% of the quantity available at the start of that round is used. How much remains?",
         "difficulty": "Medium"
       },
       "PCT-QL-413": {
-        "template": "A grain store contains {totalValue} bags. If it is reduced by {percentageRate}% and again by the same percentage, find the quantity left.",
+        "template": "A grain store contains {totalValue} bags. In each of two rounds, {percentageRate}% of the quantity available at the start of that round is used. How much remains?",
         "difficulty": "Medium"
       },
       "PCT-QL-414": {
-        "template": "A battery pack contains {totalValue} units. If it is reduced by {percentageRate}% and again by the same percentage, find the quantity left.",
+        "template": "A battery pack contains {totalValue} units. In each of two rounds, {percentageRate}% of the quantity available at the start of that round is used. How much remains?",
         "difficulty": "Medium"
       },
       "PCT-QL-415": {
-        "template": "A fuel reserve contains {totalValue} litres. If it is reduced by {percentageRate}% and again by the same percentage, find the quantity left.",
+        "template": "A fuel reserve contains {totalValue} litres. In each of two rounds, {percentageRate}% of the quantity available at the start of that round is used. How much remains?",
         "difficulty": "Medium"
       },
       "PCT-QL-416": {
-        "template": "A paper stock contains {totalValue} reams. If it is reduced by {percentageRate}% and again by the same percentage, find the quantity left.",
+        "template": "A paper stock contains {totalValue} reams. In each of two rounds, {percentageRate}% of the quantity available at the start of that round is used. How much remains?",
         "difficulty": "Medium"
       },
       "PCT-QL-417": {
-        "template": "A ration stock contains {totalValue} kg. If it is reduced by {percentageRate}% and again by the same percentage, find the quantity left.",
+        "template": "A ration stock contains {totalValue} kg. In each of two rounds, {percentageRate}% of the quantity available at the start of that round is used. How much remains?",
         "difficulty": "Medium"
       },
       "PCT-QL-418": {
-        "template": "A medicine stock contains {totalValue} boxes. If it is reduced by {percentageRate}% and again by the same percentage, find the quantity left.",
+        "template": "A medicine stock contains {totalValue} boxes. In each of two rounds, {percentageRate}% of the quantity available at the start of that round is used. How much remains?",
         "difficulty": "Medium"
       },
       "PCT-QL-419": {
-        "template": "A fruit stock contains {totalValue} crates. If it is reduced by {percentageRate}% and again by the same percentage, find the quantity left.",
+        "template": "A fruit stock contains {totalValue} crates. In each of two rounds, {percentageRate}% of the quantity available at the start of that round is used. How much remains?",
         "difficulty": "Medium"
       },
       "PCT-QL-420": {
-        "template": "A library stock contains {totalValue} books. If it is reduced by {percentageRate}% and again by the same percentage, find the quantity left.",
+        "template": "A library stock contains {totalValue} books. In each of two rounds, {percentageRate}% of the quantity available at the start of that round is used. How much remains?",
         "difficulty": "Medium"
       },
       "PCT-QL-421": {
-        "template": "A water tank contains {totalValue} litres. If it is reduced by {percentageRate}% three times in succession, find the remaining quantity.",
+        "template": "A water tank contains {totalValue} litres. Each day, {percentageRate}% of the quantity available at the start of the day is used. After three days, how much remains?",
         "difficulty": "Hard"
       },
       "PCT-QL-422": {
-        "template": "A warehouse stock contains {totalValue} items. If it is reduced by {percentageRate}% three times in succession, find the remaining quantity.",
+        "template": "A warehouse stock contains {totalValue} items. Each day, {percentageRate}% of the quantity available at the start of the day is used. After three days, how much remains?",
         "difficulty": "Hard"
       },
       "PCT-QL-423": {
-        "template": "A grain store contains {totalValue} bags. If it is reduced by {percentageRate}% three times in succession, find the remaining quantity.",
+        "template": "A grain store contains {totalValue} bags. Each day, {percentageRate}% of the quantity available at the start of the day is used. After three days, how much remains?",
         "difficulty": "Hard"
       },
       "PCT-QL-424": {
-        "template": "A battery pack contains {totalValue} units. If it is reduced by {percentageRate}% three times in succession, find the remaining quantity.",
+        "template": "A battery pack contains {totalValue} units. Each day, {percentageRate}% of the quantity available at the start of the day is used. After three days, how much remains?",
         "difficulty": "Hard"
       },
       "PCT-QL-425": {
-        "template": "A fuel reserve contains {totalValue} litres. If it is reduced by {percentageRate}% three times in succession, find the remaining quantity.",
+        "template": "A fuel reserve contains {totalValue} litres. Each day, {percentageRate}% of the quantity available at the start of the day is used. After three days, how much remains?",
         "difficulty": "Hard"
       },
       "PCT-QL-426": {
-        "template": "A paper stock contains {totalValue} reams. If it is reduced by {percentageRate}% three times in succession, find the remaining quantity.",
+        "template": "A paper stock contains {totalValue} reams. Each day, {percentageRate}% of the quantity available at the start of the day is used. After three days, how much remains?",
         "difficulty": "Hard"
       },
       "PCT-QL-427": {
-        "template": "A ration stock contains {totalValue} kg. If it is reduced by {percentageRate}% three times in succession, find the remaining quantity.",
+        "template": "A ration stock contains {totalValue} kg. Each day, {percentageRate}% of the quantity available at the start of the day is used. After three days, how much remains?",
         "difficulty": "Hard"
       },
       "PCT-QL-428": {
-        "template": "A medicine stock contains {totalValue} boxes. If it is reduced by {percentageRate}% three times in succession, find the remaining quantity.",
+        "template": "A medicine stock contains {totalValue} boxes. Each day, {percentageRate}% of the quantity available at the start of the day is used. After three days, how much remains?",
         "difficulty": "Hard"
       },
       "PCT-QL-429": {
-        "template": "A fruit stock contains {totalValue} crates. If it is reduced by {percentageRate}% three times in succession, find the remaining quantity.",
+        "template": "A fruit stock contains {totalValue} crates. Each day, {percentageRate}% of the quantity available at the start of the day is used. After three days, how much remains?",
         "difficulty": "Hard"
       },
       "PCT-QL-430": {
-        "template": "A library stock contains {totalValue} books. If it is reduced by {percentageRate}% three times in succession, find the remaining quantity.",
+        "template": "A library stock contains {totalValue} books. Each day, {percentageRate}% of the quantity available at the start of the day is used. After three days, how much remains?",
         "difficulty": "Hard"
       },
       "PCT-QL-431": {
-        "template": "A water tank contains {totalValue} litres. If it is reduced by {rate1}% and then by {rate2}%, find the quantity left.",
+        "template": "A water tank contains {totalValue} litres. First {rate1}% is used, followed by {rate2}% of the remainder. How much remains?",
         "difficulty": "Hard"
       },
       "PCT-QL-432": {
-        "template": "A warehouse stock contains {totalValue} items. If it is reduced by {rate1}% and then by {rate2}%, find the quantity left.",
+        "template": "A warehouse stock contains {totalValue} items. First {rate1}% is used, followed by {rate2}% of the remainder. How much remains?",
         "difficulty": "Hard"
       },
       "PCT-QL-433": {
-        "template": "A grain store contains {totalValue} bags. If it is reduced by {rate1}% and then by {rate2}%, find the quantity left.",
+        "template": "A grain store contains {totalValue} bags. First {rate1}% is used, followed by {rate2}% of the remainder. How much remains?",
         "difficulty": "Hard"
       },
       "PCT-QL-434": {
-        "template": "A battery pack contains {totalValue} units. If it is reduced by {rate1}% and then by {rate2}%, find the quantity left.",
+        "template": "A battery pack contains {totalValue} units. First {rate1}% is used, followed by {rate2}% of the remainder. How much remains?",
         "difficulty": "Hard"
       },
       "PCT-QL-435": {
-        "template": "A fuel reserve contains {totalValue} litres. If it is reduced by {rate1}% and then by {rate2}%, find the quantity left.",
+        "template": "A fuel reserve contains {totalValue} litres. First {rate1}% is used, followed by {rate2}% of the remainder. How much remains?",
         "difficulty": "Hard"
       },
       "PCT-QL-436": {
-        "template": "A paper stock contains {totalValue} reams. If it is reduced by {rate1}% and then by {rate2}%, find the quantity left.",
+        "template": "A paper stock contains {totalValue} reams. First {rate1}% is used, followed by {rate2}% of the remainder. How much remains?",
         "difficulty": "Hard"
       },
       "PCT-QL-437": {
-        "template": "A ration stock contains {totalValue} kg. If it is reduced by {rate1}% and then by {rate2}%, find the quantity left.",
+        "template": "A ration stock contains {totalValue} kg. First {rate1}% is used, followed by {rate2}% of the remainder. How much remains?",
         "difficulty": "Hard"
       },
       "PCT-QL-438": {
-        "template": "A medicine stock contains {totalValue} boxes. If it is reduced by {rate1}% and then by {rate2}%, find the quantity left.",
+        "template": "A medicine stock contains {totalValue} boxes. First {rate1}% is used, followed by {rate2}% of the remainder. How much remains?",
         "difficulty": "Hard"
       },
       "PCT-QL-439": {
-        "template": "A fruit stock contains {totalValue} crates. If it is reduced by {rate1}% and then by {rate2}%, find the quantity left.",
+        "template": "A fruit stock contains {totalValue} crates. First {rate1}% is used, followed by {rate2}% of the remainder. How much remains?",
         "difficulty": "Hard"
       },
       "PCT-QL-440": {
-        "template": "A library stock contains {totalValue} books. If it is reduced by {rate1}% and then by {rate2}%, find the quantity left.",
+        "template": "A library stock contains {totalValue} books. First {rate1}% is used, followed by {rate2}% of the remainder. How much remains?",
         "difficulty": "Hard"
       },
       "PCT-QL-441": {

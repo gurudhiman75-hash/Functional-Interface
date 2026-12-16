@@ -64,6 +64,18 @@ for (const { packageId, run, library } of [
         };
         const en = run(cp, { ...options, language: "en" });
         assert(en.validation.valid);
+        const english = toQuestionStudioPreview(en, { seed: options.seed });
+        const numbers = (value: string) => value.replaceAll(",", "").match(/\d+(?:\.\d+)?/g) ?? [];
+        if (packageId === "PCT-001" && ql === "PCT-QL-003") {
+          const values = english.options.map((choice: string) => {
+            const [a, b] = numbers(choice).map(Number);
+            return a! / b!;
+          });
+          assert.equal(new Set(values).size, 4, "Equivalent fraction choices");
+        }
+        if (packageId === "PCT-005" && ql === "PCT-QL-044") {
+          assert.doesNotMatch(english.text, /₹|Rs\./);
+        }
         for (const language of ["hi", "pa"] as const) {
           const q = run(cp, { ...options, language });
           assert(
@@ -95,6 +107,13 @@ for (const { packageId, run, library } of [
             snapshot,
             "Review projection mutated source",
           );
+          const label = [packageId, ql, language, options.seed].join("/");
+          assert.equal(preview.correctIndex, english.correctIndex, label);
+          assert.deepEqual(numbers(preview.text).sort(), numbers(english.text).sort(), label);
+          assert.deepEqual(preview.options.map(numbers), english.options.map(numbers), label);
+          if (packageId === "PCT-005" && ql === "PCT-QL-014") {
+            assert.match(preview.text, language === "hi" ? /वृद्धि.*कमी/ : /ਵਾਧੇ?.*ਕਮੀ|ਵਾਧਾ.*ਕਮੀ/);
+          }
           assert.equal(preview.metadata.language, language);
           assert.equal(preview.reviewStatus, "NATIVE_REVIEW_CANDIDATE");
           assert.equal(preview.questionBankWritable, false);
@@ -126,3 +145,16 @@ console.log(
     lifecycleLocked: true,
   }),
 );
+
+// These count scenarios previously rounded 7187.5 units and 3187.5 people.
+for (const [run, id, seed, sign] of [
+  [runPct003Pipeline, "PCT-QL-034", "pct-reaudit:PCT-003:PCT-QL-034:9", 1],
+  [runPct004Pipeline, "PCT-QL-010", "pct-reaudit:PCT-004:PCT-QL-010:13", -1],
+] as const) {
+  const q = run("PCT-CP-005", { questionLanguageId: id, seed, language: "en" });
+  const v = q.parameters.variables;
+  const first = Number(v.originalValue) * (100 + sign * Number(v.rate1)) / 100;
+  const final = first * (100 + sign * Number(v.rate2)) / 100;
+  assert(Number.isInteger(first) && Number.isInteger(final), id);
+  assert.equal(Number(toQuestionStudioPreview(q, { seed }).canonicalAnswer.display.replaceAll(",", "")), final, id);
+}

@@ -94,7 +94,7 @@ function getDivisors(num: number): number[] {
 }
 
 function isCountLikeTemplate(template: string) {
-  return /\b(population|residents?|students?|passengers?|employees?|workers?|applicants?|voters?|items?|cartons?|boxes?|bags?|books?|accounts?|users?|inventory)\b/i.test(template);
+  return /\b(population|votes?|residents?|students?|passengers?|employees?|workers?|applicants?|voters?|items?|cartons?|boxes?|bags?|books?|accounts?|users?|inventory)\b/i.test(template);
 }
 
 function isWholeNumber(value: number) {
@@ -198,12 +198,22 @@ function constrainVariables(
   if (taskKind === "differenceOfPercents") {
     const ratePool = [10, 15, 20, 25, 30, 40, 45, 50, 60, 80];
     const rate1 = Number(output.rate1 ?? variableDomain("rate1", difficulty, `${seed}:rate1`));
-    const distinctRate2 = ratePool.filter((rate) => rate !== rate1);
+    const partition = /departments|candidates receive/i.test(template);
+    const distinctRate2 = ratePool.filter(rate => rate !== rate1 && (!partition || rate + rate1 <= 100));
     output.rate1 = rate1;
     output.rate2 = pick(
       (distinctRate2.length > 0 ? distinctRate2 : [rate1 + 5]) as readonly number[],
       `${seed}:rate2`,
     );
+  }
+  if ((isCountLikeTemplate(template) || /departments/i.test(template)) && (taskKind === "reversePercent" || taskKind === "differenceOfPercents")) {
+    const hundreds = pick([4, 6, 8, 10, 12, 15, 18, 20, 24, 30], seed + ":count");
+    if (taskKind === "reversePercent") {
+      output.percentageRate = pick([10, 15, 20, 25, 30, 35, 40, 60, 75], seed + ":count-rate");
+      output.value = hundreds * Number(output.percentageRate);
+    } else {
+      output.value = hundreds * Math.abs(Number(output.rate1) - Number(output.rate2));
+    }
   }
   if (taskKind === "passMarks") {
     const passRate = variableDomain("passRate", difficulty, `${seed}:rate`);

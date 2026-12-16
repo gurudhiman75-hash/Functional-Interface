@@ -2,63 +2,63 @@
   "PCT-CP-001": {
     "families": {
       "PCT-QL-001": {
-        "template": "यदि {wholeLabel} {valuePrefix}{originalValue} है और इसमें {decreaseRate}% की कमी होती है, तो नया {wholeLabel} ज्ञात कीजिए।",
+        "template": "वर्तमान में {wholeLabel} {valuePrefix}{originalValue} है। इसमें {decreaseRate}% की कमी के बाद नया मान क्या होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-002": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें {decreaseRate}% की कमी होती है, तो नया {wholeLabel} ज्ञात कीजिए।",
+        "template": "वर्तमान में {wholeLabel} {originalValue} है। इसमें {decreaseRate}% की कमी के बाद नया मान क्या होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-021": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें {decreaseRate}% की कमी होती है, तो नया {wholeLabel} ज्ञात कीजिए।",
+        "template": "वर्तमान में {wholeLabel} {originalValue} इकाइयाँ है। इसमें {decreaseRate}% की कमी के बाद नया मान क्या होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-022": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें {decreaseRate}% की कमी होती है, तो नया {wholeLabel} ज्ञात कीजिए।",
+        "template": "वर्तमान में {wholeLabel} {originalValue} मिमी है। इसमें {decreaseRate}% की कमी के बाद नया मान क्या होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-023": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें {decreaseRate}% की कमी होती है, तो नया {wholeLabel} ज्ञात कीजिए।",
+        "template": "वर्तमान में {wholeLabel} {valuePrefix}{originalValue} है। इसमें {decreaseRate}% की कमी के बाद नया मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-051": {
-        "template": "यदि {wholeLabel} {valuePrefix}{originalValue} है और इसमें {decreaseRate}% की कमी होती है, तो नया {wholeLabel} ज्ञात कीजिए।",
+        "template": "वर्तमान में {wholeLabel} {valuePrefix}{originalValue} है। इसमें {decreaseRate}% की कमी के बाद नया मान क्या होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-052": {
-        "template": "यदि {wholeLabel} {valuePrefix}{originalValue} है और इसमें {decreaseRate}% की कमी होती है, तो नया {wholeLabel} ज्ञात कीजिए।",
+        "template": "वर्तमान में {wholeLabel} {valuePrefix}{originalValue} है। इसमें {decreaseRate}% की कमी के बाद नया मान क्या होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-053": {
-        "template": "यदि {wholeLabel} {valuePrefix}{originalValue} है और इसमें {decreaseRate}% की कमी होती है, तो नया {wholeLabel} ज्ञात कीजिए।",
+        "template": "वर्तमान में {wholeLabel} {valuePrefix}{originalValue} है। इसमें {decreaseRate}% की कमी के बाद नया मान क्या होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-054": {
-        "template": "यदि {wholeLabel} {valuePrefix}{originalValue} है और इसमें {decreaseRate}% की कमी होती है, तो नया {wholeLabel} ज्ञात कीजिए।",
+        "template": "वर्तमान में {wholeLabel} {valuePrefix}{originalValue} है। इसमें {decreaseRate}% की कमी के बाद नया मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-055": {
-        "template": "यदि {wholeLabel} {valuePrefix}{originalValue} है और इसमें {decreaseRate}% की कमी होती है, तो नया {wholeLabel} ज्ञात कीजिए।",
+        "template": "वर्तमान में {wholeLabel} {valuePrefix}{originalValue} है। इसमें {decreaseRate}% की कमी के बाद नया मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-056": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें {decreaseRate}% की कमी होती है, तो नया {wholeLabel} ज्ञात कीजिए।",
+        "template": "वर्तमान में {wholeLabel} की संख्या {originalValue} है। इसमें {decreaseRate}% की कमी के बाद नया मान क्या होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-057": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें {decreaseRate}% की कमी होती है, तो नया {wholeLabel} ज्ञात कीजिए।",
+        "template": "वर्तमान में {wholeLabel} की संख्या {originalValue} है। इसमें {decreaseRate}% की कमी के बाद नया मान क्या होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-058": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें {decreaseRate}% की कमी होती है, तो नया {wholeLabel} ज्ञात कीजिए।",
+        "template": "वर्तमान में {wholeLabel} की संख्या {originalValue} है। इसमें {decreaseRate}% की कमी के बाद नया मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-059": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें {decreaseRate}% की कमी होती है, तो नया {wholeLabel} ज्ञात कीजिए।",
+        "template": "वर्तमान में {wholeLabel} की संख्या {originalValue} है। इसमें {decreaseRate}% की कमी के बाद नया मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-060": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें {decreaseRate}% की कमी होती है, तो नया {wholeLabel} ज्ञात कीजिए।",
+        "template": "वर्तमान में {wholeLabel} की संख्या {originalValue} है। इसमें {decreaseRate}% की कमी के बाद नया मान क्या होगा?",
         "difficulty": "Medium"
       }
     }
@@ -66,63 +66,63 @@
   "PCT-CP-002": {
     "families": {
       "PCT-QL-003": {
-        "template": "यदि {wholeLabel} {valuePrefix}{originalValue} है और इसमें {decreaseRate}% की कमी होती है, तो केवल कमी की मात्रा ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {valuePrefix}{originalValue} है। इसमें {decreaseRate}% की कमी होती है। मूल और नए मान में कितना अंतर है?",
         "difficulty": "Easy"
       },
       "PCT-QL-004": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें {decreaseRate}% की कमी होती है, तो केवल कमी की मात्रा ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें {decreaseRate}% की कमी होती है। मूल और नए मान में कितना अंतर है?",
         "difficulty": "Easy"
       },
       "PCT-QL-024": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें {decreaseRate}% की कमी होती है, तो केवल कमी की मात्रा ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {valuePrefix}{originalValue} है। इसमें {decreaseRate}% की कमी होती है। मूल और नए मान में कितना अंतर है?",
         "difficulty": "Easy"
       },
       "PCT-QL-025": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें {decreaseRate}% की कमी होती है, तो केवल कमी की मात्रा ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें {decreaseRate}% की कमी होती है। मूल और नए मान में कितना अंतर है?",
         "difficulty": "Easy"
       },
       "PCT-QL-026": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें {decreaseRate}% की कमी होती है, तो केवल कमी की मात्रा ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} क्विंटल है। इसमें {decreaseRate}% की कमी होती है। मूल और नए मान में कितना अंतर है?",
         "difficulty": "Medium"
       },
       "PCT-QL-061": {
-        "template": "यदि {wholeLabel} {valuePrefix}{originalValue} है और इसमें {decreaseRate}% की कमी होती है, तो केवल कमी की मात्रा ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {valuePrefix}{originalValue} है। इसमें {decreaseRate}% की कमी होती है। मूल और नए मान में कितना अंतर है?",
         "difficulty": "Easy"
       },
       "PCT-QL-062": {
-        "template": "यदि {wholeLabel} {valuePrefix}{originalValue} है और इसमें {decreaseRate}% की कमी होती है, तो केवल कमी की मात्रा ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {valuePrefix}{originalValue} है। इसमें {decreaseRate}% की कमी होती है। मूल और नए मान में कितना अंतर है?",
         "difficulty": "Easy"
       },
       "PCT-QL-063": {
-        "template": "यदि {wholeLabel} {valuePrefix}{originalValue} है और इसमें {decreaseRate}% की कमी होती है, तो केवल कमी की मात्रा ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {valuePrefix}{originalValue} है। इसमें {decreaseRate}% की कमी होती है। मूल और नए मान में कितना अंतर है?",
         "difficulty": "Easy"
       },
       "PCT-QL-064": {
-        "template": "यदि {wholeLabel} {valuePrefix}{originalValue} है और इसमें {decreaseRate}% की कमी होती है, तो केवल कमी की मात्रा ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {valuePrefix}{originalValue} है। इसमें {decreaseRate}% की कमी होती है। मूल और नए मान में कितना अंतर है?",
         "difficulty": "Medium"
       },
       "PCT-QL-065": {
-        "template": "यदि {wholeLabel} {valuePrefix}{originalValue} है और इसमें {decreaseRate}% की कमी होती है, तो केवल कमी की मात्रा ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {valuePrefix}{originalValue} है। इसमें {decreaseRate}% की कमी होती है। मूल और नए मान में कितना अंतर है?",
         "difficulty": "Medium"
       },
       "PCT-QL-066": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें {decreaseRate}% की कमी होती है, तो केवल कमी की मात्रा ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} है। इसमें {decreaseRate}% की कमी होती है। मूल और नए मान में कितना अंतर है?",
         "difficulty": "Easy"
       },
       "PCT-QL-067": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें {decreaseRate}% की कमी होती है, तो केवल कमी की मात्रा ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} है। इसमें {decreaseRate}% की कमी होती है। मूल और नए मान में कितना अंतर है?",
         "difficulty": "Easy"
       },
       "PCT-QL-068": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें {decreaseRate}% की कमी होती है, तो केवल कमी की मात्रा ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} है। इसमें {decreaseRate}% की कमी होती है। मूल और नए मान में कितना अंतर है?",
         "difficulty": "Medium"
       },
       "PCT-QL-069": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें {decreaseRate}% की कमी होती है, तो केवल कमी की मात्रा ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} है। इसमें {decreaseRate}% की कमी होती है। मूल और नए मान में कितना अंतर है?",
         "difficulty": "Medium"
       },
       "PCT-QL-070": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें {decreaseRate}% की कमी होती है, तो केवल कमी की मात्रा ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} इकाइयाँ है। इसमें {decreaseRate}% की कमी होती है। मूल और नए मान में कितना अंतर है?",
         "difficulty": "Medium"
       }
     }
@@ -130,63 +130,63 @@
   "PCT-CP-003": {
     "families": {
       "PCT-QL-005": {
-        "template": "यदि {decreaseRate}% की कमी के बाद {wholeLabel} {decreasedValue} हो जाता है, तो प्रारम्भिक {wholeLabel} ज्ञात कीजिए।",
+        "template": "{wholeLabel} में {decreaseRate}% की कमी के बाद नया मान {valuePrefix}{decreasedValue} है। इससे पहले इसका मान क्या था?",
         "difficulty": "Medium"
       },
       "PCT-QL-006": {
-        "template": "यदि {decreaseRate}% की कमी के बाद {wholeLabel} {decreasedValue} हो जाता है, तो प्रारम्भिक {wholeLabel} ज्ञात कीजिए।",
+        "template": "{wholeLabel} में {decreaseRate}% की कमी के बाद नया मान {decreasedValue} है। इससे पहले इसका मान क्या था?",
         "difficulty": "Medium"
       },
       "PCT-QL-027": {
-        "template": "यदि {decreaseRate}% की कमी के बाद {wholeLabel} {decreasedValue} हो जाता है, तो प्रारम्भिक {wholeLabel} ज्ञात कीजिए।",
+        "template": "{wholeLabel} में {decreaseRate}% की कमी के बाद नया मान {valuePrefix}{decreasedValue} है। इससे पहले इसका मान क्या था?",
         "difficulty": "Medium"
       },
       "PCT-QL-028": {
-        "template": "यदि {decreaseRate}% की कमी के बाद {wholeLabel} {decreasedValue} हो जाता है, तो प्रारम्भिक {wholeLabel} ज्ञात कीजिए।",
+        "template": "{wholeLabel} में {decreaseRate}% की कमी के बाद नया मान {decreasedValue} है। इससे पहले इसका मान क्या था?",
         "difficulty": "Medium"
       },
       "PCT-QL-029": {
-        "template": "यदि {decreaseRate}% की कमी के बाद {wholeLabel} {decreasedValue} हो जाता है, तो प्रारम्भिक {wholeLabel} ज्ञात कीजिए।",
+        "template": "{wholeLabel} में {decreaseRate}% की कमी के बाद नया मान {valuePrefix}{decreasedValue} है। इससे पहले इसका मान क्या था?",
         "difficulty": "Hard"
       },
       "PCT-QL-071": {
-        "template": "यदि {decreaseRate}% की कमी के बाद {wholeLabel} {valuePrefix}{decreasedValue} हो जाता है, तो प्रारम्भिक {wholeLabel} ज्ञात कीजिए।",
+        "template": "{wholeLabel} में {decreaseRate}% की कमी के बाद नया मान {valuePrefix}{decreasedValue} है। इससे पहले इसका मान क्या था?",
         "difficulty": "Medium"
       },
       "PCT-QL-072": {
-        "template": "यदि {decreaseRate}% की कमी के बाद {wholeLabel} {valuePrefix}{decreasedValue} हो जाता है, तो प्रारम्भिक {wholeLabel} ज्ञात कीजिए।",
+        "template": "{wholeLabel} में {decreaseRate}% की कमी के बाद नया मान {valuePrefix}{decreasedValue} है। इससे पहले इसका मान क्या था?",
         "difficulty": "Medium"
       },
       "PCT-QL-073": {
-        "template": "यदि {decreaseRate}% की कमी के बाद {wholeLabel} {valuePrefix}{decreasedValue} हो जाता है, तो प्रारम्भिक {wholeLabel} ज्ञात कीजिए।",
+        "template": "{wholeLabel} में {decreaseRate}% की कमी के बाद नया मान {valuePrefix}{decreasedValue} है। इससे पहले इसका मान क्या था?",
         "difficulty": "Medium"
       },
       "PCT-QL-074": {
-        "template": "यदि {decreaseRate}% की कमी के बाद {wholeLabel} {valuePrefix}{decreasedValue} हो जाता है, तो प्रारम्भिक {wholeLabel} ज्ञात कीजिए।",
+        "template": "{wholeLabel} में {decreaseRate}% की कमी के बाद नया मान {valuePrefix}{decreasedValue} है। इससे पहले इसका मान क्या था?",
         "difficulty": "Hard"
       },
       "PCT-QL-075": {
-        "template": "यदि {decreaseRate}% की कमी के बाद {wholeLabel} {valuePrefix}{decreasedValue} हो जाता है, तो प्रारम्भिक {wholeLabel} ज्ञात कीजिए।",
+        "template": "{wholeLabel} में {decreaseRate}% की कमी के बाद नया मान {valuePrefix}{decreasedValue} है। इससे पहले इसका मान क्या था?",
         "difficulty": "Hard"
       },
       "PCT-QL-076": {
-        "template": "यदि {decreaseRate}% की कमी के बाद {wholeLabel} {decreasedValue} हो जाता है, तो प्रारम्भिक {wholeLabel} ज्ञात कीजिए।",
+        "template": "{wholeLabel} की संख्या में {decreaseRate}% की कमी के बाद नया मान {decreasedValue} है। इससे पहले इसका मान क्या था?",
         "difficulty": "Medium"
       },
       "PCT-QL-077": {
-        "template": "यदि {decreaseRate}% की कमी के बाद {wholeLabel} {decreasedValue} हो जाता है, तो प्रारम्भिक {wholeLabel} ज्ञात कीजिए।",
+        "template": "{wholeLabel} की संख्या में {decreaseRate}% की कमी के बाद नया मान {decreasedValue} है। इससे पहले इसका मान क्या था?",
         "difficulty": "Medium"
       },
       "PCT-QL-078": {
-        "template": "यदि {decreaseRate}% की कमी के बाद {wholeLabel} {decreasedValue} हो जाता है, तो प्रारम्भिक {wholeLabel} ज्ञात कीजिए।",
+        "template": "{wholeLabel} की संख्या में {decreaseRate}% की कमी के बाद नया मान {decreasedValue} है। इससे पहले इसका मान क्या था?",
         "difficulty": "Medium"
       },
       "PCT-QL-079": {
-        "template": "यदि {decreaseRate}% की कमी के बाद {wholeLabel} {decreasedValue} हो जाता है, तो प्रारम्भिक {wholeLabel} ज्ञात कीजिए।",
+        "template": "{wholeLabel} की संख्या में {decreaseRate}% की कमी के बाद नया मान {decreasedValue} है। इससे पहले इसका मान क्या था?",
         "difficulty": "Hard"
       },
       "PCT-QL-080": {
-        "template": "यदि {decreaseRate}% की कमी के बाद {wholeLabel} {decreasedValue} हो जाता है, तो प्रारम्भिक {wholeLabel} ज्ञात कीजिए।",
+        "template": "{wholeLabel} की संख्या में {decreaseRate}% की कमी के बाद नया मान {decreasedValue} है। इससे पहले इसका मान क्या था?",
         "difficulty": "Hard"
       }
     }
@@ -194,63 +194,63 @@
   "PCT-CP-004": {
     "families": {
       "PCT-QL-007": {
-        "template": "यदि {wholeLabel} में {decreaseRate}% की कमी हो, तो शेष मान का गुणक ज्ञात कीजिए।",
+        "template": "{wholeLabel} में {decreaseRate}% की कमी होती है। नया मान पाने के लिए मूल मान को किस संख्या से गुणा करना होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-008": {
-        "template": "यदि {wholeLabel} में {decreaseRate}% की कमी हो, तो शेष मान का गुणक ज्ञात कीजिए।",
+        "template": "{wholeLabel} में {decreaseRate}% की कमी होती है। नया मान पाने के लिए मूल मान को किस संख्या से गुणा करना होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-030": {
-        "template": "यदि {wholeLabel} में {decreaseRate}% की कमी हो, तो शेष मान का गुणक ज्ञात कीजिए।",
+        "template": "{wholeLabel} में {decreaseRate}% की कमी होती है। नया मान पाने के लिए मूल मान को किस संख्या से गुणा करना होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-031": {
-        "template": "यदि {wholeLabel} में {decreaseRate}% की कमी हो, तो शेष मान का गुणक ज्ञात कीजिए।",
+        "template": "{wholeLabel} में {decreaseRate}% की कमी होती है। नया मान पाने के लिए मूल मान को किस संख्या से गुणा करना होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-032": {
-        "template": "यदि {wholeLabel} में {decreaseRate}% की कमी हो, तो शेष मान का गुणक ज्ञात कीजिए।",
+        "template": "{wholeLabel} में {decreaseRate}% की कमी होती है। नया मान पाने के लिए मूल मान को किस संख्या से गुणा करना होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-081": {
-        "template": "यदि {wholeLabel} में {decreaseRate}% की कमी हो, तो शेष मान का गुणक ज्ञात कीजिए।",
+        "template": "मूल {wholeLabel} में {decreaseRate}% की कमी होती है। नया मान पाने के लिए मूल मान को किस संख्या से गुणा करना होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-082": {
-        "template": "यदि {wholeLabel} में {decreaseRate}% की कमी हो, तो शेष मान का गुणक ज्ञात कीजिए।",
+        "template": "{wholeLabel} में {decreaseRate}% की कमी होती है। नया मान पाने के लिए मूल मान को किस संख्या से गुणा करना होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-083": {
-        "template": "यदि {wholeLabel} में {decreaseRate}% की कमी हो, तो शेष मान का गुणक ज्ञात कीजिए।",
+        "template": "{wholeLabel} में {decreaseRate}% की कमी होती है। नया मान पाने के लिए मूल मान को किस संख्या से गुणा करना होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-084": {
-        "template": "यदि {wholeLabel} में {decreaseRate}% की कमी हो, तो शेष मान का गुणक ज्ञात कीजिए।",
+        "template": "वार्षिक {wholeLabel} में {decreaseRate}% की कमी होती है। नया मान पाने के लिए मूल मान को किस संख्या से गुणा करना होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-085": {
-        "template": "यदि {wholeLabel} में {decreaseRate}% की कमी हो, तो शेष मान का गुणक ज्ञात कीजिए।",
+        "template": "{wholeLabel} में {decreaseRate}% की कमी होती है। नया मान पाने के लिए मूल मान को किस संख्या से गुणा करना होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-086": {
-        "template": "यदि {wholeLabel} में {decreaseRate}% की कमी हो, तो शेष मान का गुणक ज्ञात कीजिए।",
+        "template": "{wholeLabel} में {decreaseRate}% की कमी होती है। नया मान पाने के लिए मूल मान को किस संख्या से गुणा करना होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-087": {
-        "template": "यदि {wholeLabel} में {decreaseRate}% की कमी हो, तो शेष मान का गुणक ज्ञात कीजिए।",
+        "template": "{wholeLabel} में {decreaseRate}% की कमी होती है। नया मान पाने के लिए मूल मान को किस संख्या से गुणा करना होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-088": {
-        "template": "यदि {wholeLabel} में {decreaseRate}% की कमी हो, तो शेष मान का गुणक ज्ञात कीजिए।",
+        "template": "शेष {wholeLabel} में {decreaseRate}% की कमी होती है। नया मान पाने के लिए मूल मान को किस संख्या से गुणा करना होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-089": {
-        "template": "यदि {wholeLabel} में {decreaseRate}% की कमी हो, तो शेष मान का गुणक ज्ञात कीजिए।",
+        "template": "{wholeLabel} में {decreaseRate}% की कमी होती है। नया मान पाने के लिए मूल मान को किस संख्या से गुणा करना होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-090": {
-        "template": "यदि {wholeLabel} में {decreaseRate}% की कमी हो, तो शेष मान का गुणक ज्ञात कीजिए।",
+        "template": "प्रति घंटा {wholeLabel} में {decreaseRate}% की कमी होती है। नया मान पाने के लिए मूल मान को किस संख्या से गुणा करना होगा?",
         "difficulty": "Medium"
       }
     }
@@ -258,63 +258,63 @@
   "PCT-CP-005": {
     "families": {
       "PCT-QL-009": {
-        "template": "यदि {wholeLabel} {valuePrefix}{originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {valuePrefix}{originalValue} है। इसमें पहले {rate1}% और फिर नए मान पर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-010": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% और फिर नए मान पर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-033": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} है। इसमें पहले {rate1}% और फिर नए मान पर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-034": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} इकाइयाँ है। इसमें पहले {rate1}% और फिर नए मान पर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-035": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% और फिर नए मान पर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-091": {
-        "template": "यदि {wholeLabel} {valuePrefix}{originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {valuePrefix}{originalValue} है। इसमें पहले {rate1}% और फिर नए मान पर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-092": {
-        "template": "यदि {wholeLabel} {valuePrefix}{originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {valuePrefix}{originalValue} है। इसमें पहले {rate1}% और फिर नए मान पर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-093": {
-        "template": "यदि {wholeLabel} {valuePrefix}{originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "नए वेतन समझौते के तहत शुरू में {wholeLabel} {valuePrefix}{originalValue} है। इसमें पहले {rate1}% और फिर नए मान पर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-094": {
-        "template": "यदि {wholeLabel} {valuePrefix}{originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {valuePrefix}{originalValue} है। इसमें पहले {rate1}% और फिर नए मान पर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-095": {
-        "template": "यदि {wholeLabel} {valuePrefix}{originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {valuePrefix}{originalValue} है। इसमें पहले {rate1}% और फिर नए मान पर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-096": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} है। इसमें पहले {rate1}% और फिर नए मान पर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-097": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} है। इसमें पहले {rate1}% और फिर नए मान पर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-098": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} है। इसमें पहले {rate1}% और फिर नए मान पर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-099": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} है। इसमें पहले {rate1}% और फिर नए मान पर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-100": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} इकाइयाँ है। इसमें पहले {rate1}% और फिर नए मान पर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       }
     }
@@ -322,63 +322,63 @@
   "PCT-CP-006": {
     "families": {
       "PCT-QL-011": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% की कमी होती है, तो कुल प्रतिशत कमी ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% और फिर नए मान पर {rate2}% की कमी होती है। मूल मान की तुलना में कुल कितने प्रतिशत की कमी हुई?",
         "difficulty": "Medium"
       },
       "PCT-QL-012": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% की कमी होती है, तो कुल प्रतिशत कमी ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% और फिर नए मान पर {rate2}% की कमी होती है। मूल मान की तुलना में कुल कितने प्रतिशत की कमी हुई?",
         "difficulty": "Medium"
       },
       "PCT-QL-036": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% की कमी होती है, तो कुल प्रतिशत कमी ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% और फिर नए मान पर {rate2}% की कमी होती है। मूल मान की तुलना में कुल कितने प्रतिशत की कमी हुई?",
         "difficulty": "Medium"
       },
       "PCT-QL-037": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% की कमी होती है, तो कुल प्रतिशत कमी ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% और फिर नए मान पर {rate2}% की कमी होती है। मूल मान की तुलना में कुल कितने प्रतिशत की कमी हुई?",
         "difficulty": "Hard"
       },
       "PCT-QL-038": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% की कमी होती है, तो कुल प्रतिशत कमी ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% और फिर नए मान पर {rate2}% की कमी होती है। मूल मान की तुलना में कुल कितने प्रतिशत की कमी हुई?",
         "difficulty": "Hard"
       },
       "PCT-QL-101": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% की कमी होती है, तो कुल प्रतिशत कमी ज्ञात कीजिए।",
+        "template": "थोक {wholeLabel} में पहले {rate1}% और फिर नए मान पर {rate2}% की कमी होती है। मूल मान की तुलना में कुल कितने प्रतिशत की कमी हुई?",
         "difficulty": "Medium"
       },
       "PCT-QL-102": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% की कमी होती है, तो कुल प्रतिशत कमी ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% और फिर नए मान पर {rate2}% की कमी होती है। मूल मान की तुलना में कुल कितने प्रतिशत की कमी हुई?",
         "difficulty": "Medium"
       },
       "PCT-QL-103": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% की कमी होती है, तो कुल प्रतिशत कमी ज्ञात कीजिए।",
+        "template": "मासिक {wholeLabel} में पहले {rate1}% और फिर नए मान पर {rate2}% की कमी होती है। मूल मान की तुलना में कुल कितने प्रतिशत की कमी हुई?",
         "difficulty": "Medium"
       },
       "PCT-QL-104": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% की कमी होती है, तो कुल प्रतिशत कमी ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% और फिर नए मान पर {rate2}% की कमी होती है। मूल मान की तुलना में कुल कितने प्रतिशत की कमी हुई?",
         "difficulty": "Medium"
       },
       "PCT-QL-105": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% की कमी होती है, तो कुल प्रतिशत कमी ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% और फिर नए मान पर {rate2}% की कमी होती है। मूल मान की तुलना में कुल कितने प्रतिशत की कमी हुई?",
         "difficulty": "Medium"
       },
       "PCT-QL-106": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% की कमी होती है, तो कुल प्रतिशत कमी ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% और फिर नए मान पर {rate2}% की कमी होती है। मूल मान की तुलना में कुल कितने प्रतिशत की कमी हुई?",
         "difficulty": "Hard"
       },
       "PCT-QL-107": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% की कमी होती है, तो कुल प्रतिशत कमी ज्ञात कीजिए।",
+        "template": "दैनिक {wholeLabel} में पहले {rate1}% और फिर नए मान पर {rate2}% की कमी होती है। मूल मान की तुलना में कुल कितने प्रतिशत की कमी हुई?",
         "difficulty": "Hard"
       },
       "PCT-QL-108": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% की कमी होती है, तो कुल प्रतिशत कमी ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% और फिर नए मान पर {rate2}% की कमी होती है। मूल मान की तुलना में कुल कितने प्रतिशत की कमी हुई?",
         "difficulty": "Hard"
       },
       "PCT-QL-109": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% की कमी होती है, तो कुल प्रतिशत कमी ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% और फिर नए मान पर {rate2}% की कमी होती है। मूल मान की तुलना में कुल कितने प्रतिशत की कमी हुई?",
         "difficulty": "Hard"
       },
       "PCT-QL-110": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% की कमी होती है, तो कुल प्रतिशत कमी ज्ञात कीजिए।",
+        "template": "दैनिक {wholeLabel} में पहले {rate1}% और फिर नए मान पर {rate2}% की कमी होती है। मूल मान की तुलना में कुल कितने प्रतिशत की कमी हुई?",
         "difficulty": "Hard"
       }
     }
@@ -386,63 +386,63 @@
   "PCT-CP-007": {
     "families": {
       "PCT-QL-013": {
-        "template": "{labelA} {valuePrefix}{originalA} था और इसमें {rateA}% की कमी हुई। {labelB} {valuePrefix}{originalB} था और इसमें {rateB}% की कमी हुई। उनके नए मानों का अंतर ज्ञात कीजिए।",
+        "template": "शुरू में {labelA} का मान {valuePrefix}{originalA} और {labelB} का मान {valuePrefix}{originalB} है। इनमें क्रमशः {rateA}% और {rateB}% की कमी होती है। नए मानों में कितना अंतर है?",
         "difficulty": "Hard"
       },
       "PCT-QL-014": {
-        "template": "{labelA} {originalA} था और इसमें {rateA}% की कमी हुई। {labelB} {originalB} था और इसमें {rateB}% की कमी हुई। उनके नए मानों का अंतर ज्ञात कीजिए।",
+        "template": "शुरू में {labelA} का मान {originalA} और {labelB} का मान {originalB} है। इनमें क्रमशः {rateA}% और {rateB}% की कमी होती है। नए मानों में कितना अंतर है?",
         "difficulty": "Hard"
       },
       "PCT-QL-039": {
-        "template": "{labelA} {originalA} था और इसमें {rateA}% की कमी हुई। {labelB} {originalB} था और इसमें {rateB}% की कमी हुई। उनके नए मानों का अंतर ज्ञात कीजिए।",
+        "template": "शुरू में {labelA} का मान {originalA} और {labelB} का मान {originalB} है। इनमें क्रमशः {rateA}% और {rateB}% की कमी होती है। नए मानों में कितना अंतर है?",
         "difficulty": "Hard"
       },
       "PCT-QL-040": {
-        "template": "{labelA} {originalA} था और इसमें {rateA}% की कमी हुई। {labelB} {originalB} था और इसमें {rateB}% की कमी हुई। उनके नए मानों का अंतर ज्ञात कीजिए।",
+        "template": "शुरू में {labelA} का मान {valuePrefix}{originalA} और {labelB} का मान {valuePrefix}{originalB} है। इनमें क्रमशः {rateA}% और {rateB}% की कमी होती है। नए मानों में कितना अंतर है?",
         "difficulty": "Hard"
       },
       "PCT-QL-041": {
-        "template": "{labelA} {originalA} था और इसमें {rateA}% की कमी हुई। {labelB} {originalB} था और इसमें {rateB}% की कमी हुई। उनके नए मानों का अंतर ज्ञात कीजिए।",
+        "template": "शुरू में {labelA} का मान {originalA} और {labelB} का मान {originalB} है। इनमें क्रमशः {rateA}% और {rateB}% की कमी होती है। नए मानों में कितना अंतर है?",
         "difficulty": "Hard"
       },
       "PCT-QL-111": {
-        "template": "{labelA} {valuePrefix}{originalA} था और इसमें {rateA}% की कमी हुई। {labelB} {valuePrefix}{originalB} था और इसमें {rateB}% की कमी हुई। उनके नए मानों का अंतर ज्ञात कीजिए।",
+        "template": "शुरू में {labelA} का मान {valuePrefix}{originalA} और {labelB} का मान {valuePrefix}{originalB} है। इनमें क्रमशः {rateA}% और {rateB}% की कमी होती है। नए मानों में कितना अंतर है?",
         "difficulty": "Hard"
       },
       "PCT-QL-112": {
-        "template": "{labelA} {valuePrefix}{originalA} था और इसमें {rateA}% की कमी हुई। {labelB} {valuePrefix}{originalB} था और इसमें {rateB}% की कमी हुई। उनके नए मानों का अंतर ज्ञात कीजिए।",
+        "template": "एक परिवहन कंपनी में शुरू में {labelA} का मान {valuePrefix}{originalA} और {labelB} का मान {valuePrefix}{originalB} है। इनमें क्रमशः {rateA}% और {rateB}% की कमी होती है। नए मानों में कितना अंतर है?",
         "difficulty": "Hard"
       },
       "PCT-QL-113": {
-        "template": "{labelA} {valuePrefix}{originalA} था और इसमें {rateA}% की कमी हुई। {labelB} {valuePrefix}{originalB} था और इसमें {rateB}% की कमी हुई। उनके नए मानों का अंतर ज्ञात कीजिए।",
+        "template": "शुरू में {labelA} का मान {valuePrefix}{originalA} और {labelB} का मान {valuePrefix}{originalB} है। इनमें क्रमशः {rateA}% और {rateB}% की कमी होती है। नए मानों में कितना अंतर है?",
         "difficulty": "Hard"
       },
       "PCT-QL-114": {
-        "template": "{labelA} {valuePrefix}{originalA} था और इसमें {rateA}% की कमी हुई। {labelB} {valuePrefix}{originalB} था और इसमें {rateB}% की कमी हुई। उनके नए मानों का अंतर ज्ञात कीजिए।",
+        "template": "शुरू में {labelA} का मान {valuePrefix}{originalA} और {labelB} का मान {valuePrefix}{originalB} है। इनमें क्रमशः {rateA}% और {rateB}% की कमी होती है। नए मानों में कितना अंतर है?",
         "difficulty": "Hard"
       },
       "PCT-QL-115": {
-        "template": "{labelA} {valuePrefix}{originalA} था और इसमें {rateA}% की कमी हुई। {labelB} {valuePrefix}{originalB} था और इसमें {rateB}% की कमी हुई। उनके नए मानों का अंतर ज्ञात कीजिए।",
+        "template": "शुरू में {labelA} का मान {valuePrefix}{originalA} और {labelB} का मान {valuePrefix}{originalB} है। इनमें क्रमशः {rateA}% और {rateB}% की कमी होती है। नए मानों में कितना अंतर है?",
         "difficulty": "Hard"
       },
       "PCT-QL-116": {
-        "template": "{labelA} {originalA} था और इसमें {rateA}% की कमी हुई। {labelB} {originalB} था और इसमें {rateB}% की कमी हुई। उनके नए मानों का अंतर ज्ञात कीजिए।",
+        "template": "शुरू में {labelA} का मान {originalA} और {labelB} का मान {originalB} है। इनमें क्रमशः {rateA}% और {rateB}% की कमी होती है। नए मानों में कितना अंतर है?",
         "difficulty": "Hard"
       },
       "PCT-QL-117": {
-        "template": "{labelA} {originalA} था और इसमें {rateA}% की कमी हुई। {labelB} {originalB} था और इसमें {rateB}% की कमी हुई। उनके नए मानों का अंतर ज्ञात कीजिए।",
+        "template": "शुरू में {labelA} का मान {originalA} और {labelB} का मान {originalB} है। इनमें क्रमशः {rateA}% और {rateB}% की कमी होती है। नए मानों में कितना अंतर है?",
         "difficulty": "Hard"
       },
       "PCT-QL-118": {
-        "template": "{labelA} {originalA} था और इसमें {rateA}% की कमी हुई। {labelB} {originalB} था और इसमें {rateB}% की कमी हुई। उनके नए मानों का अंतर ज्ञात कीजिए।",
+        "template": "शुरू में {labelA} का मान {originalA} और {labelB} का मान {originalB} है। इनमें क्रमशः {rateA}% और {rateB}% की कमी होती है। नए मानों में कितना अंतर है?",
         "difficulty": "Hard"
       },
       "PCT-QL-119": {
-        "template": "{labelA} {originalA} था और इसमें {rateA}% की कमी हुई। {labelB} {originalB} था और इसमें {rateB}% की कमी हुई। उनके नए मानों का अंतर ज्ञात कीजिए।",
+        "template": "शुरू में {labelA} का मान {originalA} और {labelB} का मान {originalB} है। इनमें क्रमशः {rateA}% और {rateB}% की कमी होती है। नए मानों में कितना अंतर है?",
         "difficulty": "Hard"
       },
       "PCT-QL-120": {
-        "template": "{labelA} {originalA} था और इसमें {rateA}% की कमी हुई। {labelB} {originalB} था और इसमें {rateB}% की कमी हुई। उनके नए मानों का अंतर ज्ञात कीजिए।",
+        "template": "शुरू में {labelA} का मान {originalA} और {labelB} का मान {originalB} है। इनमें क्रमशः {rateA}% और {rateB}% की कमी होती है। नए मानों में कितना अंतर है?",
         "difficulty": "Hard"
       }
     }
@@ -450,63 +450,63 @@
   "PCT-CP-008": {
     "families": {
       "PCT-QL-015": {
-        "template": "कुल {totalValue} {wholeLabel} में से {partRate}% {partLabel} थे और शेष {otherLabel} थे। यदि {partLabel} की संख्या {partDecreaseRate}% और {otherLabel} की संख्या {otherDecreaseRate}% घटती है, तो {partLabel} का नया प्रतिशत ज्ञात कीजिए।",
+        "template": "कुल {totalValue} {wholeLabel} में से {partRate}% {partLabel} हैं और बाकी {otherLabel} हैं। दोनों समूहों की संख्या में क्रमशः {partDecreaseRate}% और {otherDecreaseRate}% की कमी होती है। अब कुल संख्या में {partLabel} का प्रतिशत कितना है?",
         "difficulty": "Hard"
       },
       "PCT-QL-016": {
-        "template": "कुल {totalValue} {wholeLabel} में से {partRate}% {partLabel} थे और शेष {otherLabel} थे। यदि {partLabel} की संख्या {partDecreaseRate}% और {otherLabel} की संख्या {otherDecreaseRate}% घटती है, तो {partLabel} का नया प्रतिशत ज्ञात कीजिए।",
+        "template": "कुल {totalValue} {wholeLabel} में से {partRate}% {partLabel} हैं और बाकी {otherLabel} हैं। दोनों समूहों की संख्या में क्रमशः {partDecreaseRate}% और {otherDecreaseRate}% की कमी होती है। अब कुल संख्या में {partLabel} का प्रतिशत कितना है?",
         "difficulty": "Hard"
       },
       "PCT-QL-042": {
-        "template": "कुल {totalValue} {wholeLabel} में से {partRate}% {partLabel} थे और शेष {otherLabel} थे। यदि {partLabel} की संख्या {partDecreaseRate}% और {otherLabel} की संख्या {otherDecreaseRate}% घटती है, तो {partLabel} का नया प्रतिशत ज्ञात कीजिए।",
+        "template": "कुल {totalValue} {wholeLabel} में से {partRate}% {partLabel} हैं और बाकी {otherLabel} हैं। दोनों समूहों की संख्या में क्रमशः {partDecreaseRate}% और {otherDecreaseRate}% की कमी होती है। अब कुल संख्या में {partLabel} का प्रतिशत कितना है?",
         "difficulty": "Hard"
       },
       "PCT-QL-043": {
-        "template": "कुल {totalValue} {wholeLabel} में से {partRate}% {partLabel} थे और शेष {otherLabel} थे। यदि {partLabel} की संख्या {partDecreaseRate}% और {otherLabel} की संख्या {otherDecreaseRate}% घटती है, तो {partLabel} का नया प्रतिशत ज्ञात कीजिए।",
+        "template": "कुल {totalValue} {wholeLabel} में से {partRate}% {partLabel} हैं और बाकी {otherLabel} हैं। दोनों समूहों की संख्या में क्रमशः {partDecreaseRate}% और {otherDecreaseRate}% की कमी होती है। अब कुल संख्या में {partLabel} का प्रतिशत कितना है?",
         "difficulty": "Hard"
       },
       "PCT-QL-044": {
-        "template": "कुल {totalValue} {wholeLabel} में से {partRate}% {partLabel} थे और शेष {otherLabel} थे। यदि {partLabel} की संख्या {partDecreaseRate}% और {otherLabel} की संख्या {otherDecreaseRate}% घटती है, तो {partLabel} का नया प्रतिशत ज्ञात कीजिए।",
+        "template": "कुल {totalValue} {wholeLabel} में से {partRate}% {partLabel} हैं और बाकी {otherLabel} हैं। दोनों समूहों की संख्या में क्रमशः {partDecreaseRate}% और {otherDecreaseRate}% की कमी होती है। अब कुल संख्या में {partLabel} का प्रतिशत कितना है?",
         "difficulty": "Hard"
       },
       "PCT-QL-121": {
-        "template": "कुल {totalValue} {wholeLabel} में से {partRate}% {partLabel} थे और शेष {otherLabel} थे। यदि {partLabel} की संख्या {partDecreaseRate}% और {otherLabel} की संख्या {otherDecreaseRate}% घटती है, तो {partLabel} का नया प्रतिशत ज्ञात कीजिए।",
+        "template": "कुल {totalValue} {wholeLabel} में से {partRate}% {partLabel} हैं और बाकी {otherLabel} हैं। दोनों समूहों की संख्या में क्रमशः {partDecreaseRate}% और {otherDecreaseRate}% की कमी होती है। अब कुल संख्या में {partLabel} का प्रतिशत कितना है?",
         "difficulty": "Hard"
       },
       "PCT-QL-122": {
-        "template": "कुल {totalValue} {wholeLabel} में से {partRate}% {partLabel} थे और शेष {otherLabel} थे। यदि {partLabel} की संख्या {partDecreaseRate}% और {otherLabel} की संख्या {otherDecreaseRate}% घटती है, तो {partLabel} का नया प्रतिशत ज्ञात कीजिए।",
+        "template": "एक कपड़ा मिल में कुल {totalValue} {wholeLabel} में से {partRate}% {partLabel} हैं और बाकी {otherLabel} हैं। दोनों समूहों की संख्या में क्रमशः {partDecreaseRate}% और {otherDecreaseRate}% की कमी होती है। अब कुल संख्या में {partLabel} का प्रतिशत कितना है?",
         "difficulty": "Hard"
       },
       "PCT-QL-123": {
-        "template": "कुल {totalValue} {wholeLabel} में से {partRate}% {partLabel} थे और शेष {otherLabel} थे। यदि {partLabel} की संख्या {partDecreaseRate}% और {otherLabel} की संख्या {otherDecreaseRate}% घटती है, तो {partLabel} का नया प्रतिशत ज्ञात कीजिए।",
+        "template": "कुल {totalValue} {wholeLabel} में से {partRate}% {partLabel} हैं और बाकी {otherLabel} हैं। दोनों समूहों की संख्या में क्रमशः {partDecreaseRate}% और {otherDecreaseRate}% की कमी होती है। अब कुल संख्या में {partLabel} का प्रतिशत कितना है?",
         "difficulty": "Hard"
       },
       "PCT-QL-124": {
-        "template": "कुल {totalValue} {wholeLabel} में से {partRate}% {partLabel} थे और शेष {otherLabel} थे। यदि {partLabel} की संख्या {partDecreaseRate}% और {otherLabel} की संख्या {otherDecreaseRate}% घटती है, तो {partLabel} का नया प्रतिशत ज्ञात कीजिए।",
+        "template": "कुल {totalValue} {wholeLabel} में से {partRate}% {partLabel} हैं और बाकी {otherLabel} हैं। दोनों समूहों की संख्या में क्रमशः {partDecreaseRate}% और {otherDecreaseRate}% की कमी होती है। अब कुल संख्या में {partLabel} का प्रतिशत कितना है?",
         "difficulty": "Hard"
       },
       "PCT-QL-125": {
-        "template": "कुल {totalValue} {wholeLabel} में से {partRate}% {partLabel} थे और शेष {otherLabel} थे। यदि {partLabel} की संख्या {partDecreaseRate}% और {otherLabel} की संख्या {otherDecreaseRate}% घटती है, तो {partLabel} का नया प्रतिशत ज्ञात कीजिए।",
+        "template": "कुल {totalValue} {wholeLabel} में से {partRate}% {partLabel} हैं और बाकी {otherLabel} हैं। दोनों समूहों की संख्या में क्रमशः {partDecreaseRate}% और {otherDecreaseRate}% की कमी होती है। अब कुल संख्या में {partLabel} का प्रतिशत कितना है?",
         "difficulty": "Hard"
       },
       "PCT-QL-126": {
-        "template": "कुल {totalValue} {wholeLabel} में से {partRate}% {partLabel} थे और शेष {otherLabel} थे। यदि {partLabel} की संख्या {partDecreaseRate}% और {otherLabel} की संख्या {otherDecreaseRate}% घटती है, तो {partLabel} का नया प्रतिशत ज्ञात कीजिए।",
+        "template": "कुल {totalValue} {wholeLabel} में से {partRate}% {partLabel} हैं और बाकी {otherLabel} हैं। दोनों समूहों की संख्या में क्रमशः {partDecreaseRate}% और {otherDecreaseRate}% की कमी होती है। अब कुल संख्या में {partLabel} का प्रतिशत कितना है?",
         "difficulty": "Hard"
       },
       "PCT-QL-127": {
-        "template": "कुल {totalValue} {wholeLabel} में से {partRate}% {partLabel} थे और शेष {otherLabel} थे। यदि {partLabel} की संख्या {partDecreaseRate}% और {otherLabel} की संख्या {otherDecreaseRate}% घटती है, तो {partLabel} का नया प्रतिशत ज्ञात कीजिए।",
+        "template": "कुल {totalValue} {wholeLabel} में से {partRate}% {partLabel} हैं और बाकी {otherLabel} हैं। दोनों समूहों की संख्या में क्रमशः {partDecreaseRate}% और {otherDecreaseRate}% की कमी होती है। अब कुल संख्या में {partLabel} का प्रतिशत कितना है?",
         "difficulty": "Hard"
       },
       "PCT-QL-128": {
-        "template": "कुल {totalValue} {wholeLabel} में से {partRate}% {partLabel} थे और शेष {otherLabel} थे। यदि {partLabel} की संख्या {partDecreaseRate}% और {otherLabel} की संख्या {otherDecreaseRate}% घटती है, तो {partLabel} का नया प्रतिशत ज्ञात कीजिए।",
+        "template": "कुल {totalValue} {wholeLabel} में से {partRate}% {partLabel} हैं और बाकी {otherLabel} हैं। दोनों समूहों की संख्या में क्रमशः {partDecreaseRate}% और {otherDecreaseRate}% की कमी होती है। अब कुल संख्या में {partLabel} का प्रतिशत कितना है?",
         "difficulty": "Hard"
       },
       "PCT-QL-129": {
-        "template": "कुल {totalValue} {wholeLabel} में से {partRate}% {partLabel} थे और शेष {otherLabel} थे। यदि {partLabel} की संख्या {partDecreaseRate}% और {otherLabel} की संख्या {otherDecreaseRate}% घटती है, तो {partLabel} का नया प्रतिशत ज्ञात कीजिए।",
+        "template": "कुल {totalValue} {wholeLabel} में से {partRate}% {partLabel} हैं और बाकी {otherLabel} हैं। दोनों समूहों की संख्या में क्रमशः {partDecreaseRate}% और {otherDecreaseRate}% की कमी होती है। अब कुल संख्या में {partLabel} का प्रतिशत कितना है?",
         "difficulty": "Hard"
       },
       "PCT-QL-130": {
-        "template": "कुल {totalValue} {wholeLabel} में से {partRate}% {partLabel} थे और शेष {otherLabel} थे। यदि {partLabel} की संख्या {partDecreaseRate}% और {otherLabel} की संख्या {otherDecreaseRate}% घटती है, तो {partLabel} का नया प्रतिशत ज्ञात कीजिए।",
+        "template": "कुल {totalValue} {wholeLabel} में से {partRate}% {partLabel} हैं और बाकी {otherLabel} हैं। दोनों समूहों की संख्या में क्रमशः {partDecreaseRate}% और {otherDecreaseRate}% की कमी होती है। अब कुल संख्या में {partLabel} का प्रतिशत कितना है?",
         "difficulty": "Hard"
       }
     }
@@ -514,63 +514,63 @@
   "PCT-CP-009": {
     "families": {
       "PCT-QL-017": {
-        "template": "यदि वर्तमान {wholeLabel} {valuePrefix}{currentValue} है, तो इसे {valuePrefix}{targetValue} बनाने के लिए आवश्यक प्रतिशत कमी ज्ञात कीजिए।",
+        "template": "{wholeLabel} को {valuePrefix}{currentValue} से {valuePrefix}{targetValue} करने के लिए कितने प्रतिशत की कमी करनी होगी?",
         "difficulty": "Easy"
       },
       "PCT-QL-018": {
-        "template": "यदि वर्तमान {wholeLabel} {currentValue} है, तो इसे {targetValue} बनाने के लिए आवश्यक प्रतिशत कमी ज्ञात कीजिए।",
+        "template": "{wholeLabel} को {currentValue} से {targetValue} करने के लिए कितने प्रतिशत की कमी करनी होगी?",
         "difficulty": "Easy"
       },
       "PCT-QL-045": {
-        "template": "यदि वर्तमान {wholeLabel} {currentValue} है, तो इसे {targetValue} बनाने के लिए आवश्यक प्रतिशत कमी ज्ञात कीजिए।",
+        "template": "{wholeLabel} को {valuePrefix}{currentValue} से {valuePrefix}{targetValue} करने के लिए कितने प्रतिशत की कमी करनी होगी?",
         "difficulty": "Easy"
       },
       "PCT-QL-046": {
-        "template": "यदि वर्तमान {wholeLabel} {currentValue} है, तो इसे {targetValue} बनाने के लिए आवश्यक प्रतिशत कमी ज्ञात कीजिए।",
+        "template": "{wholeLabel} को {currentValue} से {targetValue} करने के लिए कितने प्रतिशत की कमी करनी होगी?",
         "difficulty": "Medium"
       },
       "PCT-QL-047": {
-        "template": "यदि वर्तमान {wholeLabel} {currentValue} है, तो इसे {targetValue} बनाने के लिए आवश्यक प्रतिशत कमी ज्ञात कीजिए।",
+        "template": "{wholeLabel} को {currentValue} से {targetValue} करने के लिए कितने प्रतिशत की कमी करनी होगी?",
         "difficulty": "Medium"
       },
       "PCT-QL-131": {
-        "template": "यदि वर्तमान {wholeLabel} {valuePrefix}{currentValue} है, तो इसे {valuePrefix}{targetValue} बनाने के लिए आवश्यक प्रतिशत कमी ज्ञात कीजिए।",
+        "template": "मूल {wholeLabel} को {valuePrefix}{currentValue} से {valuePrefix}{targetValue} करने के लिए कितने प्रतिशत की कमी करनी होगी?",
         "difficulty": "Easy"
       },
       "PCT-QL-132": {
-        "template": "यदि वर्तमान {wholeLabel} {valuePrefix}{currentValue} है, तो इसे {valuePrefix}{targetValue} बनाने के लिए आवश्यक प्रतिशत कमी ज्ञात कीजिए।",
+        "template": "{wholeLabel} को {valuePrefix}{currentValue} से {valuePrefix}{targetValue} करने के लिए कितने प्रतिशत की कमी करनी होगी?",
         "difficulty": "Easy"
       },
       "PCT-QL-133": {
-        "template": "यदि वर्तमान {wholeLabel} {valuePrefix}{currentValue} है, तो इसे {valuePrefix}{targetValue} बनाने के लिए आवश्यक प्रतिशत कमी ज्ञात कीजिए।",
+        "template": "{wholeLabel} को {valuePrefix}{currentValue} से {valuePrefix}{targetValue} करने के लिए कितने प्रतिशत की कमी करनी होगी?",
         "difficulty": "Medium"
       },
       "PCT-QL-134": {
-        "template": "यदि वर्तमान {wholeLabel} {valuePrefix}{currentValue} है, तो इसे {valuePrefix}{targetValue} बनाने के लिए आवश्यक प्रतिशत कमी ज्ञात कीजिए।",
+        "template": "{wholeLabel} को {valuePrefix}{currentValue} से {valuePrefix}{targetValue} करने के लिए कितने प्रतिशत की कमी करनी होगी?",
         "difficulty": "Medium"
       },
       "PCT-QL-135": {
-        "template": "यदि वर्तमान {wholeLabel} {valuePrefix}{currentValue} है, तो इसे {valuePrefix}{targetValue} बनाने के लिए आवश्यक प्रतिशत कमी ज्ञात कीजिए।",
+        "template": "{wholeLabel} को {valuePrefix}{currentValue} से {valuePrefix}{targetValue} करने के लिए कितने प्रतिशत की कमी करनी होगी?",
         "difficulty": "Medium"
       },
       "PCT-QL-136": {
-        "template": "यदि वर्तमान {wholeLabel} {currentValue} है, तो इसे {targetValue} बनाने के लिए आवश्यक प्रतिशत कमी ज्ञात कीजिए।",
+        "template": "{wholeLabel} की संख्या को {currentValue} से {targetValue} करने के लिए कितने प्रतिशत की कमी करनी होगी?",
         "difficulty": "Easy"
       },
       "PCT-QL-137": {
-        "template": "यदि वर्तमान {wholeLabel} {currentValue} है, तो इसे {targetValue} बनाने के लिए आवश्यक प्रतिशत कमी ज्ञात कीजिए।",
+        "template": "{wholeLabel} की संख्या को {currentValue} से {targetValue} करने के लिए कितने प्रतिशत की कमी करनी होगी?",
         "difficulty": "Easy"
       },
       "PCT-QL-138": {
-        "template": "यदि वर्तमान {wholeLabel} {currentValue} है, तो इसे {targetValue} बनाने के लिए आवश्यक प्रतिशत कमी ज्ञात कीजिए।",
+        "template": "{wholeLabel} की संख्या को {currentValue} से {targetValue} करने के लिए कितने प्रतिशत की कमी करनी होगी?",
         "difficulty": "Medium"
       },
       "PCT-QL-139": {
-        "template": "यदि वर्तमान {wholeLabel} {currentValue} है, तो इसे {targetValue} बनाने के लिए आवश्यक प्रतिशत कमी ज्ञात कीजिए।",
+        "template": "{wholeLabel} की संख्या को {currentValue} से {targetValue} करने के लिए कितने प्रतिशत की कमी करनी होगी?",
         "difficulty": "Medium"
       },
       "PCT-QL-140": {
-        "template": "यदि वर्तमान {wholeLabel} {currentValue} है, तो इसे {targetValue} बनाने के लिए आवश्यक प्रतिशत कमी ज्ञात कीजिए।",
+        "template": "{wholeLabel} की संख्या को {currentValue} से {targetValue} करने के लिए कितने प्रतिशत की कमी करनी होगी?",
         "difficulty": "Medium"
       }
     }
@@ -578,63 +578,63 @@
   "PCT-CP-010": {
     "families": {
       "PCT-QL-019": {
-        "template": "यदि {wholeLabel} वर्तमान में {currentValue} है और यह प्रत्येक अवधि में {decreaseRate}% की दर से {periodCount} अवधियों तक घटता है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "अभी {wholeLabel} {currentValue} है। इसमें हर महीने {decreaseRate}% की कमी होती है। {periodCount} महीनों बाद इसका मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-020": {
-        "template": "यदि {wholeLabel} वर्तमान में {valuePrefix}{currentValue} है और यह प्रत्येक अवधि में {decreaseRate}% की दर से {periodCount} अवधियों तक घटता है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "अभी {wholeLabel} {valuePrefix}{currentValue} है। इसमें हर वर्ष {decreaseRate}% की कमी होती है। {periodCount} वर्ष बाद इसका मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-048": {
-        "template": "यदि {wholeLabel} वर्तमान में {currentValue} है और यह प्रत्येक अवधि में {decreaseRate}% की दर से {periodCount} अवधियों तक घटता है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "अभी {wholeLabel} {valuePrefix}{currentValue} है। इसमें हर वर्ष {decreaseRate}% की कमी होती है। {periodCount} वर्ष बाद इसका मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-049": {
-        "template": "यदि {wholeLabel} वर्तमान में {currentValue} है और यह प्रत्येक अवधि में {decreaseRate}% की दर से {periodCount} अवधियों तक घटता है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "अभी {wholeLabel} {currentValue} है। इसमें हर महीने {decreaseRate}% की कमी होती है। {periodCount} महीनों बाद इसका मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-050": {
-        "template": "यदि {wholeLabel} वर्तमान में {currentValue} है और यह प्रत्येक अवधि में {decreaseRate}% की दर से {periodCount} अवधियों तक घटता है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "अभी {wholeLabel} {currentValue} इकाइयाँ है। इसमें हर अवधि {decreaseRate}% की कमी होती है। {periodCount} अवधियों बाद इसका मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-141": {
-        "template": "यदि {wholeLabel} वर्तमान में {currentValue} है और यह प्रत्येक अवधि में {decreaseRate}% की दर से {periodCount} अवधियों तक घटता है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "अभी सक्रिय {wholeLabel} {currentValue} है। इसमें हर महीने {decreaseRate}% की कमी होती है। {periodCount} महीनों बाद इसका मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-142": {
-        "template": "यदि {wholeLabel} वर्तमान में {currentValue} है और यह प्रत्येक अवधि में {decreaseRate}% की दर से {periodCount} अवधियों तक घटता है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "अभी गोदाम का {wholeLabel} {currentValue} है। इसमें हर महीने {decreaseRate}% की कमी होती है। {periodCount} महीनों बाद इसका मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-143": {
-        "template": "यदि {wholeLabel} वर्तमान में {currentValue} है और यह प्रत्येक अवधि में {decreaseRate}% की दर से {periodCount} अवधियों तक घटता है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "अभी {wholeLabel} की संख्या {currentValue} है। इसमें हर महीने {decreaseRate}% की कमी होती है। {periodCount} महीनों बाद इसका मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-144": {
-        "template": "यदि {wholeLabel} वर्तमान में {currentValue} है और यह प्रत्येक अवधि में {decreaseRate}% की दर से {periodCount} अवधियों तक घटता है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "अभी {wholeLabel} की संख्या {currentValue} है। इसमें हर महीने {decreaseRate}% की कमी होती है। {periodCount} महीनों बाद इसका मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-145": {
-        "template": "यदि {wholeLabel} वर्तमान में {currentValue} है और यह प्रत्येक अवधि में {decreaseRate}% की दर से {periodCount} अवधियों तक घटता है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "अभी {wholeLabel} की संख्या {currentValue} इकाइयाँ है। इसमें हर अवधि {decreaseRate}% की कमी होती है। {periodCount} अवधियों बाद इसका मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-146": {
-        "template": "यदि {wholeLabel} वर्तमान में {valuePrefix}{currentValue} है और यह प्रत्येक अवधि में {decreaseRate}% की दर से {periodCount} अवधियों तक घटता है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "अभी {wholeLabel} {valuePrefix}{currentValue} है। इसमें हर वर्ष {decreaseRate}% की कमी होती है। {periodCount} वर्ष बाद इसका मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-147": {
-        "template": "यदि {wholeLabel} वर्तमान में {valuePrefix}{currentValue} है और यह प्रत्येक अवधि में {decreaseRate}% की दर से {periodCount} अवधियों तक घटता है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "अभी {wholeLabel} {valuePrefix}{currentValue} है। इसमें हर वर्ष {decreaseRate}% की कमी होती है। {periodCount} वर्ष बाद इसका मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-148": {
-        "template": "यदि {wholeLabel} वर्तमान में {valuePrefix}{currentValue} है और यह प्रत्येक अवधि में {decreaseRate}% की दर से {periodCount} अवधियों तक घटता है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "अभी वर्तमान {wholeLabel} {valuePrefix}{currentValue} है। इसमें हर वर्ष {decreaseRate}% की कमी होती है। {periodCount} वर्ष बाद इसका मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-149": {
-        "template": "यदि {wholeLabel} वर्तमान में {valuePrefix}{currentValue} है और यह प्रत्येक अवधि में {decreaseRate}% की दर से {periodCount} अवधियों तक घटता है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "अभी {wholeLabel} {valuePrefix}{currentValue} है। इसमें हर वर्ष {decreaseRate}% की कमी होती है। {periodCount} वर्ष बाद इसका मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-150": {
-        "template": "यदि {wholeLabel} वर्तमान में {valuePrefix}{currentValue} है और यह प्रत्येक अवधि में {decreaseRate}% की दर से {periodCount} अवधियों तक घटता है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "अभी {wholeLabel} {valuePrefix}{currentValue} है। इसमें हर वर्ष {decreaseRate}% की कमी होती है। {periodCount} वर्ष बाद इसका मान क्या होगा?",
         "difficulty": "Hard"
       }
     }

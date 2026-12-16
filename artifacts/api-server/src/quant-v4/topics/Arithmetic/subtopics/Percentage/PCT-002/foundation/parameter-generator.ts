@@ -167,13 +167,13 @@ const SCENARIO_BUILDERS: Record<string, ScenarioFactory> = {
   "PCT-QL-017": (_difficulty, seed) => {
     const rate1 = pick([25, 30, 35], `${seed}:rate1`);
     const rate2 = pick([15, 20, 25], `${seed}:rate2`);
-    const rate3 = pick([10, 15, 20], `${seed}:rate3`);
+    const rate3 = pick([5, 10, 15, 20], `${seed}:rate3`);
     return { rate1, rate2, rate3, partLabel: entityRef("financial-concept", "food"), otherLabel: entityRef("financial-concept", "rent"), thirdLabel: entityRef("financial-concept", "transport"), complementLabel: entityRef("financial-concept", "remaining") };
   },
   "PCT-QL-018": (_difficulty, seed) => {
     const rate1 = pick([20, 25, 30], `${seed}:rate1`);
     const rate2 = pick([15, 20, 25], `${seed}:rate2`);
-    const rate3 = pick([10, 15, 20], `${seed}:rate3`);
+    const rate3 = pick([5, 10, 15, 20], `${seed}:rate3`);
     return { rate1, rate2, rate3, partLabel: entityRef("financial-concept", "marketing"), otherLabel: entityRef("financial-concept", "salaries"), thirdLabel: entityRef("financial-concept", "rent"), complementLabel: entityRef("financial-concept", "other_expenses") };
   },
   "PCT-QL-019": (_difficulty, seed) => {
