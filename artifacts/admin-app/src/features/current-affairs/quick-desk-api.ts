@@ -19,15 +19,17 @@ export type Story = StoryText & {
 };
 export type Stage = 'draft' | 'review' | 'approved' | 'published';
 export type DeskAction = 'save' | 'submit' | 'return' | 'approve' | 'publish' | 'unpublish';
-export type Headline = { id: string; title: string; url: string; sourceName: string; summary: string; domain: string; sourceType: string; /** Time published, India time, e.g. "09:42 PM". */ publishedTime?: string | null };
+export type Headline = { id: string; bankingReview?: string | null; priorityReview?: string | null; title: string; url: string; sourceName: string; summary: string; domain: string; sourceType: string; /** Time published, India time, e.g. "09:42 PM". */ publishedTime?: string | null };
 export type References = {
   subjects: { id: string; name: string }[];
   topics: { id: string; name: string; subjectId: string | null }[];
   exams: { code: string; name: string }[];
   people: { id: string; name: string }[];
 };
+export type BankingSourceCheck = { key: string; label: string; page: string; status: string; count: number };
 export type QuickDesk = {
   date: string; headlines: (Headline & { duplicates: Headline[] })[];
+  bankingSources?: BankingSourceCheck[]; coverageSources?: BankingSourceCheck[];
   hidden?: (Headline & { hiddenReason: string })[]; hiddenCount?: number;
   stage: Stage; revision: number; stories: Story[];
   approved: Language[]; published: Language[];

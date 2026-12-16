@@ -3,11 +3,12 @@ import { Download, Loader2, Upload } from 'lucide-react';
 
 import { showToast } from '@/components/shared/toast';
 import { Button } from '@/components/ui/button';
+import { editorialCoverage, readCoverageSkips, writeCoverageSkips } from '@/features/current-affairs/editorial-handoff';
 import { checkPictures } from '@/features/current-affairs/picture-check';
 import {
   buildPickRequest, buildWriteRequest, readHandoff, readPicks, BATCH_OPTIONS, DEFAULT_BATCH, type HandoffHeadline, type HandoffResult, type Picked, type WriteItem,
 } from '@/features/current-affairs/ai-handoff';
-import { getSourceText, type Story } from '@/features/current-affairs/quick-desk-api';
+import { getSourceText, type BankingSourceCheck, type Story } from '@/features/current-affairs/quick-desk-api';
 
 const save = (name: string, text: string) => {
   const link = document.createElement('a');
@@ -36,9 +37,10 @@ function Pick({ label, accept, disabled, onText, children }: { label: string; ac
 }
 
 /** Work with an outside AI (the Gemini app, say) in three steps: choose the news, write the stories, bring them back. */
-export function GeminiHandoff({ date, headlines, added, disabled, onAdd }: {
-  date: string; headlines: HandoffHeadline[]; added: ReadonlySet<string>; disabled: boolean; onAdd: (stories: Story[]) => void;
+export function GeminiHandoff({ date, headlines, coverageSources, added, disabled, onAdd }: {
+  date: string; headlines: HandoffHeadline[]; coverageSources?: BankingSourceCheck[]; added: ReadonlySet<string>; disabled: boolean; onAdd: (stories: Story[]) => void;
 }) {
+  const acknowledgedCoverage = useRef('');
   const [count, setCount] = useState(0);
   const [withTranslations, setWithTranslations] = useState(true);
   const [batch, setBatch] = useState<number>(DEFAULT_BATCH);
@@ -48,6 +50,29 @@ export function GeminiHandoff({ date, headlines, added, disabled, onAdd }: {
   const [preparing, setPreparing] = useState('');
   const [result, setResult] = useState<HandoffResult | null>(null);
 
+  const [skipped, setSkipped] = useState<Set<string>>(() => readCoverageSkips(date));
+  const [skipPersisted, setSkipPersisted] = useState(true);
+  const review = editorialCoverage(headlines, added, chosen, skipped);
+  const unpickedCount = review.filter((item) => item.status === 'needs_review').length;
+  const deliberatelySkipped = new Set(review.filter((item) => item.status === 'skipped').flatMap((item) => item.headlines.map((headline) => headline.id)));
+  const exportExclusions = new Set([...added, ...headlines.filter((item) => deliberatelySkipped.has(item.id)).map((item) => item.url)]);
+  const checkedCount = coverageSources?.filter((source) => source.status === 'success').length ?? 0;
+  const updateSkip = (keys: string[], skip: boolean) => {
+    const next = new Set(skipped);
+    for (const key of keys) { if (skip) next.add(key); else next.delete(key); }
+    setSkipped(next);
+    setSkipPersisted(writeCoverageSkips(date, next));
+  };
+
+  const includePriorityHeadline = (headline: HandoffHeadline, keys: string[]) => {
+    updateSkip(keys, false);
+    setPicks((current) => current?.some((pick) => pick.id === headline.id) ? current : [...(current ?? []), {
+      id: headline.id, title: headline.title, sourceName: headline.sourceName,
+      score: 0, reason: 'Added during priority coverage review', alsoSee: [],
+    }]);
+    setChosen((current) => new Set([...current, headline.id]));
+  };
+
   const fail = (title: string, error: unknown) => showToast.error(title, error instanceof Error ? error.message : 'Unknown error');
 
   const readPickReply = (text: string) => {
@@ -55,12 +80,22 @@ export function GeminiHandoff({ date, headlines, added, disabled, onAdd }: {
       const parsed = readPicks(text, headlines, added);
       setPicks(parsed.picks);
       setSkippedPicks(parsed.skipped);
-      setChosen(new Set(parsed.picks.map((pick) => pick.id)));
+      setChosen(new Set(parsed.picks.filter((pick) => !deliberatelySkipped.has(pick.id)).map((pick) => pick.id)));
       setResult(null);
     } catch (error) { setPicks(null); fail('Could not read the picks', error); }
   };
 
   const downloadStories = async (part: number) => {
+    const needsReview = review.filter((item) => item.status === 'needs_review');
+    const incompleteChecks = (coverageSources ?? []).filter((source) => source.status !== 'success');
+    const coverageKey = JSON.stringify([needsReview.map((item) => item.headline.id), incompleteChecks.map((source) => [source.key, source.status])]);
+    if ((needsReview.length || incompleteChecks.length) && acknowledgedCoverage.current !== coverageKey) {
+      const proceed = window.confirm(
+        `Priority coverage: ${needsReview.length} still need review; ${incompleteChecks.length} source checks are incomplete. Continue with this download anyway?`,
+      );
+      if (!proceed) return;
+      acknowledgedCoverage.current = coverageKey;
+    }
     const all = (picks ?? []).filter((pick) => chosen.has(pick.id));
     const list = all.slice(part * batch, (part + 1) * batch);
     const byId = new Map(headlines.map((item) => [item.id, item]));
@@ -111,7 +146,7 @@ export function GeminiHandoff({ date, headlines, added, disabled, onAdd }: {
     <div className="space-y-2">
       <p className="text-xs font-semibold text-muted-foreground">Step 1. Choose the news</p>
       <div className="flex flex-wrap items-center gap-2">
-        <Button size="sm" variant="outline" disabled={headlines.length === 0} onClick={() => save(`headlines-for-ai-${date}.txt`, buildPickRequest(date, headlines, count, added))}><Download className="mr-2 h-4 w-4" />Download headlines</Button>
+        <Button size="sm" variant="outline" disabled={headlines.length === 0} onClick={() => save(`headlines-for-ai-${date}.txt`, buildPickRequest(date, headlines, count, exportExclusions))}><Download className="mr-2 h-4 w-4" />Download headlines</Button>
         <select aria-label="How many stories to ask for" className="h-8 rounded-md border bg-background px-2 text-sm" value={count} onChange={(event) => setCount(Number(event.target.value))}>
           <option value={0}>Gemini decides how many</option>
           {[15, 25, 40, 60].map((value) => <option key={value} value={value}>Pick {value}</option>)}
@@ -121,12 +156,46 @@ export function GeminiHandoff({ date, headlines, added, disabled, onAdd }: {
       <Pick label="Upload Gemini's picks" accept=".json,.txt,.md,application/json,text/plain" disabled={disabled} onText={readPickReply} />
     </div>
 
+    {coverageSources?.length || review.length ? <section aria-label="Priority coverage before export" className="space-y-2 rounded-md border border-amber-500/40 p-2 text-xs">
+      <p className="font-semibold">Priority coverage before export</p>
+      {coverageSources?.length ? <>
+        <p>{checkedCount} of {coverageSources.length} source checks completed for this edition.
+          {coverageSources.filter((source) => source.status === 'failed').map((source) => <span key={source.key}> {source.label}: failed.</span>)}
+          {coverageSources.some((source) => source.status === 'unavailable') ? ' Some searches were unavailable.' : ''}
+        </p>
+        <details>
+          <summary>Source checks and official links</summary>
+          <ul className="space-y-1 pt-1">
+            {coverageSources.map((source) => <li key={source.key}>
+              <a href={source.page} target="_blank" rel="noopener noreferrer" className="underline">{source.label}</a>
+              {' · '}{source.status === 'success' ? (source.count ? `${source.count} leads` : 'No dated leads returned')
+                : source.status === 'failed' ? 'Check failed' : source.status === 'unavailable' ? 'Search not configured' : 'No completed check recorded'}
+            </li>)}
+          </ul>
+        </details>
+      </> : null}
+      <p>{unpickedCount} need review · {review.filter((item) => item.status === 'picked').length} picked · {review.filter((item) => item.status === 'skipped').length} deliberately skipped</p>
+      {!skipPersisted ? <p>Skips could not be saved in this browser. They apply only until you reload.</p> : <p>Skips are saved on this browser for this edition only.</p>}
+      {review.length ? <ul className="max-h-64 space-y-2 overflow-y-auto">
+        {[...review].sort((a, b) => Number(b.status === 'needs_review') - Number(a.status === 'needs_review')).map(({ headline, headlines: group, keys, status }) => <li key={headline.id} className="flex flex-wrap items-center justify-between gap-2 border-t pt-1.5">
+          <span><a href={headline.url} target="_blank" rel="noopener noreferrer" className="underline">{headline.title}</a><br />
+            {headline.priorityReview ?? headline.bankingReview} · <strong>{status === 'picked' ? 'Picked' : status === 'skipped' ? 'Deliberately skipped' : 'Needs review'}</strong>
+            {group.length > 1 ? ` · ${group.length} matching releases` : ''}
+          </span>
+          {status === 'needs_review' ? <span className="flex gap-1">
+            <Button size="sm" variant="outline" disabled={disabled || Boolean(preparing)} onClick={() => includePriorityHeadline(headline, keys)}>Include</Button>
+            <Button size="sm" variant="ghost" disabled={disabled || Boolean(preparing)} onClick={() => updateSkip(keys, true)}>Skip</Button>
+          </span> : status === 'skipped' ? <Button size="sm" variant="ghost" disabled={disabled || Boolean(preparing)} onClick={() => updateSkip(keys, false)}>Restore</Button> : null}
+        </li>)}
+      </ul> : <p>No priority leads were flagged in the loaded headlines. This does not prove the day is complete.</p>}
+    </section> : null}
+
     {picks ? <div className="space-y-2">
       <p className="text-xs font-semibold text-muted-foreground">Step 2. Check the picks, then get the writing file</p>
       <ul className="max-h-64 divide-y overflow-y-auto text-sm">
         {picks.map((pick) => <li key={pick.id} className="flex items-start gap-2 py-1.5">
-          <input type="checkbox" className="mt-1" aria-label={`Include: ${pick.title}`} checked={chosen.has(pick.id)} onChange={(event) => setChosen((current) => { const copy = new Set(current); if (event.target.checked) copy.add(pick.id); else copy.delete(pick.id); return copy; })} />
-          <span className="mt-0.5 w-7 shrink-0 rounded bg-muted text-center text-xs font-semibold">{pick.score}</span>
+          <input type="checkbox" className="mt-1" aria-label={`Include: ${pick.title}`} checked={chosen.has(pick.id)} onChange={(event) => { const checked = event.target.checked; const row = review.find((item) => item.headlines.some((candidate) => candidate.id === pick.id)); if (checked && row?.status === 'skipped') updateSkip(row.keys, false); setChosen((current) => { const copy = new Set(current); if (checked) copy.add(pick.id); else copy.delete(pick.id); return copy; }); }} />
+          <span className="mt-0.5 w-7 shrink-0 rounded bg-muted text-center text-xs font-semibold">{pick.score || '–'}</span>
           <span className="min-w-0 flex-1"><span className="block">{pick.title}</span><span className="block text-xs text-muted-foreground">{pick.reason} · {pick.sourceName}</span></span>
         </li>)}
       </ul>

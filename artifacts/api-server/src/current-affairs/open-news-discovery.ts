@@ -2,6 +2,8 @@ import { createHash, randomUUID } from "node:crypto";
 
 import { sqlClient } from "../lib/db";
 import { classifyCurrentAffairsSignal } from "./ingestion";
+import { BANKING_SOURCE_SWEEPS, bankingReviewReason, bankingSourceForUrl } from "./banking-coverage-policy";
+import { PRIORITY_SOURCE_SWEEPS, editorialPriorityReason, matchesPriorityDomain } from "./editorial-coverage-policy";
 import {
   COVERAGE_CATEGORY_SWEEPS,
   COVERAGE_CATCHUP_LOOKBACK_DAYS,
@@ -297,6 +299,7 @@ async function fetchTavilyNewsQuery(
   endDateExclusive: string,
   domains: readonly string[] = [],
   requirePublishedDate = false,
+  rejectUnverifiableResponse = false,
 ) {
   const apiKey = String(process.env.TAVILY_API_KEY ?? "").trim();
   if (!apiKey) throw new Error("TAVILY_API_KEY is not configured for Current Affairs news discovery");
@@ -314,7 +317,17 @@ async function fetchTavilyNewsQuery(
       const body = await response.text();
       throw new Error(`Tavily news search returned HTTP ${response.status}: ${body.slice(0, 240)}`);
     }
-    return parseTavilySearchResultsWindow(await response.json() as unknown, startDate, endDateExclusive, domains, requirePublishedDate);
+    const payload = await response.json() as unknown;
+    const results = payload && typeof payload === "object" ? (payload as { results?: unknown }).results : undefined;
+    if (rejectUnverifiableResponse && (
+      !Array.isArray(results) || (results.length > 0 && !results.some((item) => {
+        if (!item || typeof item !== "object") return false;
+        const row = item as Record<string, unknown>;
+        return typeof row.title === "string" && typeof row.url === "string"
+          && Boolean(normalizeSeenDate(row.published_date ?? row.publishedDate ?? row.date));
+      }))
+    )) throw new Error("The official-source search did not return verifiable dated metadata");
+    return parseTavilySearchResultsWindow(payload, startDate, endDateExclusive, domains, requirePublishedDate);
   } finally { clearTimeout(timer); }
 }
 
@@ -493,7 +506,7 @@ function mergeArticle(
     if (!existing.queryKeys.includes(queryKey)) existing.queryKeys.push(queryKey);
     if (coverageCategory && !existing.coverageCategories.includes(coverageCategory)) existing.coverageCategories.push(coverageCategory);
     if (!existing.searchPasses.includes(searchPass)) existing.searchPasses.push(searchPass);
-    if (providerRank(provider) > providerRank(existing.discoveryProvider)) {
+    if (((searchPass === "banking_official" || searchPass === "priority_official") && existing.syntheticTimestamp) || providerRank(provider) > providerRank(existing.discoveryProvider)) {
       existing.discoveryProvider = provider;
       existing.syntheticTimestamp = syntheticTimestamp;
       existing.title = article.title;
@@ -537,6 +550,8 @@ async function insertDiscoveredArticle(article: CombinedDiscoveryArticle, target
     queryKeys: article.queryKeys,
     coverageCategories: article.coverageCategories,
     coverageSearchPasses: article.searchPasses,
+    ...(article.searchPasses.includes("banking_official") ? { bankingOfficialDiscovery: true } : {}),
+    ...(article.searchPasses.includes("priority_official") && !article.syntheticTimestamp ? { priorityOfficialDiscovery: true } : {}),
     coverageDiscoveryVersion: COVERAGE_DISCOVERY_VERSION,
     lateCatchup,
     catchupLookbackDays: lateCatchup ? COVERAGE_CATCHUP_LOOKBACK_DAYS : 0,
@@ -608,7 +623,7 @@ async function mapWithConcurrency<T, R>(items: readonly T[], worker: (item: T) =
   return results;
 }
 
-export async function runOpenNewsDiscovery(targetDate: string) {
+export async function runOpenNewsDiscovery(targetDate: string, officialArchiveChecks: { key: string; status: string; count: number }[] = []) {
   assertDateOnly(targetDate);
   const { gdeltProvider, tavilyProvider, publisherDomains, trustedNewsDomains } = await loadDiscoverySources();
   const byUrl = new Map<string, CombinedDiscoveryArticle>();
@@ -639,6 +654,41 @@ export async function runOpenNewsDiscovery(targetDate: string) {
       error: tavilyConfigured ? "No active trusted-news publisher domains are registered" : "TAVILY_API_KEY is not configured" });
   }
 
+  const bankingSourceResults = await mapWithConcurrency(BANKING_SOURCE_SWEEPS, async (source) => {
+    if (!tavilyConfigured) return { key: source.key, status: "unavailable", count: 0 };
+    try {
+      const articles = await fetchTavilyNewsQuery(
+        `${source.focus} ${targetDate}`, targetDate, targetEndDate, [source.domain], true, true,
+      );
+      const candidates = articles.filter((article) => bankingSourceForUrl(article.url)?.domain === source.domain
+        && bankingReviewReason(article.title, "", article.url));
+      for (const article of candidates) {
+        mergeArticle(byUrl, article, `banking_official_${source.key}`, "tavily_open_web_v1", false, "banking_rbi", "banking_official");
+      }
+      return { key: source.key, status: "success", count: candidates.length };
+    } catch {
+      // One unavailable source must not stop the other checks or the daily job.
+      return { key: source.key, status: "failed", count: 0 };
+    }
+  });
+
+  const prioritySourceResults = await mapWithConcurrency(PRIORITY_SOURCE_SWEEPS, async (source) => {
+    if (!tavilyConfigured) return { key: source.key, status: "unavailable", count: 0 };
+    try {
+      const articles = await fetchTavilyNewsQuery(
+        `${source.focus} ${targetDate}`, targetDate, targetEndDate, source.domains, true, true,
+      );
+      const candidates = articles.filter((article) => matchesPriorityDomain(article.url, source.domains)
+        && editorialPriorityReason(article.title, "", article.url)?.category === source.key);
+      for (const article of candidates) {
+        mergeArticle(byUrl, article, `priority_official_${source.key}`, "tavily_open_web_v1", false, source.category, "priority_official");
+      }
+      return { key: source.key, status: "success", count: candidates.length };
+    } catch {
+      return { key: source.key, status: "failed", count: 0 };
+    }
+  });
+
   if (tavilyConfigured) {
     const firstPass = await mapWithConcurrency(COVERAGE_CATEGORY_SWEEPS, async (descriptor) => {
       try {
@@ -647,6 +697,10 @@ export async function runOpenNewsDiscovery(targetDate: string) {
         categoryCounts[descriptor.key] = (categoryCounts[descriptor.key] ?? 0) + articles.length;
         for (const article of articles) {
           mergeArticle(byUrl, article, descriptor.key, "tavily_open_web_v1", article.seenAt === synthetic, descriptor.key, "target_date");
+          const priority = article.seenAt !== synthetic && editorialPriorityReason(article.title, "", article.url);
+          if (priority && priority.category !== "banking") {
+            mergeArticle(byUrl, article, `priority_official_${priority.category}`, "tavily_open_web_v1", false, descriptor.key, "priority_official");
+          }
         }
         return { key: descriptor.key, pass: "target_date", status: "success" as const, count: articles.length, error: null };
       } catch (error) {
@@ -833,8 +887,16 @@ export async function runOpenNewsDiscovery(targetDate: string) {
           lastCoverageDiagnostics: coverageDiagnostics,
           lastCoverageQueryResults: coverageQueryResults,
           lastCatchupQueryResults: catchupQueryResults,
-        })}::jsonb,
-        updated_at=now()
+          lastBankingSourceCheckDate: targetDate,
+          lastBankingSourceResults: bankingSourceResults,
+        })}::jsonb || jsonb_build_object('editorialCoverageChecks', (
+          SELECT jsonb_object_agg(days.key, days.value) FROM (
+            SELECT key, value FROM jsonb_each(
+              COALESCE(metadata->'editorialCoverageChecks', '{}'::jsonb) ||
+              jsonb_build_object(${targetDate}::text, ${JSON.stringify([...officialArchiveChecks, ...bankingSourceResults, ...prioritySourceResults])}::jsonb)
+            ) ORDER BY key DESC LIMIT 14
+          ) days
+        )), updated_at=now()
     WHERE source_key=${TAVILY_PROVIDER_SOURCE_KEY}
   `;
 
@@ -850,6 +912,9 @@ export async function runOpenNewsDiscovery(targetDate: string) {
     coverageDiscovery: {
       queryResults: coverageQueryResults,
       catchupQueryResults,
+      bankingSourceResults,
+      prioritySourceResults,
+      officialArchiveChecks,
       diagnostics: coverageDiagnostics,
     },
     gdeltFallbackUsed,

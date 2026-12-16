@@ -173,7 +173,7 @@ export function CurrentAffairsQuickDeskPage() {
               }).catch(fail).finally(() => setBusy(null));
             }}>{spin('fetch', <RefreshCw className="mr-2 h-4 w-4" />)}Fetch latest</Button>
           </div>
-          <GeminiHandoff key={date} date={date} headlines={(desk?.headlines ?? []).map(({ id, title, url, sourceName, summary }) => ({ id, title, url, sourceName, summary }))} added={added} disabled={!canEdit || !idle}
+          <GeminiHandoff key={date} date={date} headlines={(desk?.headlines ?? []).map(({ id, title, url, sourceName, summary, bankingReview, priorityReview, duplicates }) => ({ id, title, url, sourceName, summary, bankingReview: bankingReview ?? duplicates.find((item) => item.bankingReview)?.bankingReview, priorityReview: priorityReview ?? duplicates.find((item) => item.priorityReview)?.priorityReview, relatedUrls: duplicates.map((item) => item.url) }))} coverageSources={desk?.coverageSources ?? desk?.bankingSources} added={added} disabled={!canEdit || !idle}
             onAdd={(incoming) => change((current) => [...current, ...incoming.filter((item) => !current.some((story) => story.url === item.url))])} />
           <AiPick items={(desk?.headlines ?? []).map(({ id, title, url, sourceName }) => ({ id, title, url, sourceName }))} added={added} disabled={!canEdit || !idle}
             onAdd={(picked) => change((current) => [...current, ...picked.filter((item) => !current.some((story) => story.url === item.url)).map((item) => {

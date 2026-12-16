@@ -1,0 +1,14 @@
+# Stories Desk priority coverage
+
+The Current Affairs **daily** job checks priority leads without requiring a story in every category. It runs targeted, dated official-domain metadata searches through the existing Tavily integration, for national and regional PIB, RBI, NABARD, SIDBI, ADB, AIIB, plus state/Punjab schemes, national decisions, reports, appointments, awards, science and major sports. This adds fourteen focused search calls per daily run when the existing Tavily API key is configured. Search metadata is only a lead: it does not establish publication rights or automatically verify, select, or publish an event. The editor should open the official source. Akashvani is noted as a government broadcaster, not the appointing authority.
+
+The native exact-edition PIB archive check independently retrieves and deduplicates priority items from the broader `reg=1` English archive while preserving the national `reg=3` archive. This works without Tavily and does not broaden the one-day older event rescue. A retrieved regional page whose edition could not be verified records a failed check, not zero. The broader archive contains the Dec 12 Mumbai NABARD–AIIB release that was not found in the national archive. The national archive contains the Dec 11 ADB package and Shilp Guru/National Handicrafts awards. The sidebar marks missing keys, search failures and missing edition checks separately from a search that completed with no dated leads. Source outcome history is retained by edition for up to 14 recent checked dates.
+
+In the Gemini handoff, each priority group shows **Picked**, **Deliberately skipped**, or **Needs review**. Selecting an item takes it into the writing file. Skips are remembered locally by browser and edition, can be restored, and never change the saved story drafts, approval state, or published dates. Before downloading stories with unresolved priorities or unfinished source checks, the editor can review them or explicitly continue anyway. No category quotas. Known duplicate source URLs and the two same-edition Shilp Guru releases are grouped. The existing 400-headline pick export prioritizes flagged candidates without adding extra stories.
+
+Production rollout checklist:
+
+1. Verify the actual daily job image and schedule, API image, and Pages admin bundle. Check whether the existing search provider is configured before claiming per-lane searches work.
+2. Use staging or the local benchmark to compare exact publication editions Dec 9–15. Include the Dec 11 Shilp Guru/ADB and Dec 12 NABARD recovery checks. Do not overwrite published editions to test.
+3. Confirm failed sources are visible; an editor can Include, Skip, and Restore; and an unresolved choice prompts a deliberate continuation before download.
+4. Check regular publishing and draft metadata remain unchanged. A focused fixture passing proves classification against those sources, not exhaustive discovery recall.
