@@ -1226,6 +1226,23 @@ const attempt = (label: string, f: () => void) => {
   }
 };
 
+// The known seat is Om's. Work back to Manav before eliminating the second case.
+const demo = generateSeatingCaselet("ROW_MIXED", "Easy", "review", { focus: ["ENDS", "POS_FROM_END"], optionCount: 5 });
+for (const language of ["en", "hi", "pa"] as const) {
+  const solution = demo.solution[language];
+  const calculations = ["1 + 3 = 4", "2 + 3 = 5", "4 + 2 = 6", "5 + 2 = 7", "6 − 3 = 3"];
+  let previous = -1;
+  for (const equation of calculations) {
+    const at = solution.indexOf(equation);
+    assert.ok(at > previous, language + " must derive the seats in order: " + equation);
+    previous = at;
+  }
+  assert.ok(!solution.includes("6 − 2 = 4"), "avoid circular explanation");
+}
+assert.match(demo.solution.en, /If Kavya faced south.*outside the row.*Kavya faces north/);
+assert.match(demo.solution.en, /exactly two facing north.*Manav faces south/);
+assert.match(demo.solution.en, /5 \+ 2 = 7.*Only seats 1 to 6 exist/);
+
 // 1. Every layout, every level, five options (the most a passage prints)
 for (const layout of Object.keys(LAYOUTS) as LayoutId[]) {
   for (const d of DIFFS) {
@@ -1234,6 +1251,14 @@ for (const layout of Object.keys(LAYOUTS) as LayoutId[]) {
       attempt(label, () => {
         const c = generateSeatingCaselet(layout, d, `proof-${s}`, { count: 5, optionCount: s % 2 === 0 ? 5 : 4 });
         const puz = c.puzzle;
+        const equations = (text: string) => Array.from(text.matchAll(/(\d+) ([+−]) (\d+) = (-?\d+)/g), match => {
+          const [, a, op, b, result] = match;
+          assert.equal(Number(a) + (op === "+" ? 1 : -1) * Number(b), Number(result), label + " " + match[0]);
+          return match[0];
+        });
+        const sums = equations(c.solution.en);
+        assert.deepEqual(equations(c.solution.hi), sums, label + " Hindi seat calculations");
+        assert.deepEqual(equations(c.solution.pa), sums, label + " Punjabi seat calculations");
         if (puz.config.strictDifficulty && d === "Hard") {
           assert.ok(puz.steps.filter(step => step.after.length > 1).length >= 2, label + " requires two branching steps");
         }

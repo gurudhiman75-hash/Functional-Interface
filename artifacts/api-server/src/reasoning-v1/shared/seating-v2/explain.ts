@@ -1,6 +1,6 @@
-import { idxOf, lineOf, L, cap, freeFacing, type ItemId, type Lang } from "./model";
+import { numWord, rightSign, idxOf, lineOf, L, cap, freeFacing, type ItemId, type Lang } from "./model";
 import type { Puzzle, Step } from "./puzzle";
-import { relSeat } from "./clues";
+import { clueItems, clueTrue, relSeat } from "./clues";
 import type { Case } from "./solver";
 import { clueSentence, facesSentence, familyText, facingWord, name } from "./text";
 
@@ -312,16 +312,20 @@ export function explanationLines(puz: Puzzle, lang: Lang): string[] {
     }
     const keep = survivors(s);
     parts.push(clueSentence(puz, s.clue!, lang));
-    const move = explainMove(puz, s, lang);
+    const lesson = relativeLesson(puz, s, lang);
+    const rowExplained = lesson && puz.ctx.g.kind === "ROW";
+    const move = rowExplained ? lesson : [lesson, explainMove(puz, s, lang)].filter(Boolean).join(" ");
     if (move) parts.push(move);
-    for (const n of out) {
-      const why = conflict(puz, s, n, lang);
-      if (why) parts.push(why);
+    if (out.length && s.before.length > 1 && !rowExplained) {
+      for (const n of out) {
+        const why = conflict(puz, s, n, lang);
+        if (why) parts.push(why);
+      }
+      parts.push(ruledOutSentence(out, lang, keep.length === 1 && s.after.length > 1 ? 2 : s.after.length));
     }
-    if (s.before.length > 1 && out.length > 0) parts.push(ruledOutSentence(out, lang, keep.length === 1 && s.after.length > 1 ? 2 : s.after.length));
     if (s.after.length > 1) {
       if (s.after.length > keep.length) parts.push(casesSentence(s.after.length, lang));
-      else if (out.length === 0) parts.push(fillSentence(s.after.length, lang));
+      else if (!lesson && out.length === 0) parts.push(fillSentence(s.after.length, lang));
     }
     lines.push(`\n${L(lang, "Step", "चरण", "ਕਦਮ")} ${i + 1}. ${parts.join(" ")}`);
     if (s.after.length === 1) {
@@ -361,9 +365,32 @@ function startHere(p: Puzzle, l: Lang): string {
 // Explain a discarded placement only when the earlier diagram proves the conflict.
 function conflict(p: Puzzle, step: Step, n: number, l: Lang): string {
   const c = step.clue;
-  if (c?.t !== "REL" && c?.t !== "AREL") return "";
   const before = step.before[n - 1]!;
   const env = p.universe.env(before);
+  if (!c) return "";
+  if (c.t !== "REL" && c.t !== "AREL") {
+    // Never treat an unknown seat as a vacancy. Only cite fully placed clues.
+    if (c.t === "VAC_NEXT" || c.t === "VAC_BETWEEN") return "";
+    const ids = clueItems(p.ctx, c);
+    if (!ids.every(id => env.seat(id) >= 0) || clueTrue(env, c)) return "";
+    const order = displayOrder(p, before);
+    const evidence = ids.map(id => {
+      if (id.startsWith("F")) {
+        const person = "P" + id.slice(1);
+        return name(p, person, l) + " → " + facingWord(p, env.facing(person), l);
+      }
+      const seat = env.seat(id);
+      return name(p, id, l) + " → " + seatLabel(p, order.indexOf(seat), seat, l);
+    });
+    if (c.t === "BETWEEN" && lineOf(p.ctx.g, env.seat(c.x)) === lineOf(p.ctx.g, env.seat(c.y))) {
+      const a = idxOf(p.ctx.g, env.seat(c.x)) + 1, b = idxOf(p.ctx.g, env.seat(c.y)) + 1;
+      const sum = `${Math.max(a, b)} − ${Math.min(a, b)} − 1 = ${Math.abs(a - b) - 1}`;
+      return L(l, `Case ${n} gives ${sum} seats between them. The clue requires ${c.m}.`,
+        `स्थिति ${n} में बीच की सीटें ${sum} हैं। संकेत के अनुसार ${c.m} होनी चाहिए।`,
+        `ਸਥਿਤੀ ${n} ਵਿੱਚ ਵਿਚਕਾਰਲੀਆਂ ਸੀਟਾਂ ${sum} ਹਨ। ਸੰਕੇਤ ਮੁਤਾਬਕ ${c.m} ਹੋਣੀਆਂ ਚਾਹੀਦੀਆਂ ਹਨ।`);
+    }
+    return `${caseWord(l)} ${n} (${evidence.join(", ")}).`;
+  }
   const origin = env.seat(c.y);
   if (origin < 0 || env.facing(c.y) < 0) return "";
   const target = relSeat(p.ctx.g, origin, env.facing(c.y), c.k, c.dir);
@@ -453,4 +480,86 @@ export function readAnswer(p: Puzzle, q: import("./queries").Query, l: Lang): st
   })();
   const evidence = positions.length ? L(l, "Seats", "सीटें", "ਸੀਟਾਂ") + " → " + positions.join(" · ") : "";
   return [tip, evidence, q.answer[l]].filter(Boolean).join("\n");
+}
+
+// Use only the preceding diagrams to justify a direction or a rejected seat.
+// An undefined result means this clue needs more than one local deduction.
+function relativeLesson(p: Puzzle, s: Step, l: Lang): string | undefined {
+  const c = s.clue;
+  if (c?.t !== "REL" && c?.t !== "AREL") return;
+  const g = p.ctx.g;
+  const mixed = freeFacing(p.ctx.mode);
+  const u = p.universe;
+  const x = c.t === "REL" ? c.x : c.a;
+  const y = c.y;
+  const X = name(p, x, l), Y = name(p, y, l);
+  const before = s.before.map(a => u.env(a));
+  const f = u.env(s.after[0]!).facing(y);
+  if (f < 0 || !s.after.every(a => u.env(a).seat(y) >= 0 && u.env(a).facing(y) === f)) return;
+  const other = 1 - f;
+  const total = p.rules.facingZeroCount;
+  const quota = total == null ? undefined : other === 0 ? total : p.persons.length - total;
+  const known = mixed ? p.persons.filter(id => before.every(e => e.facing(id) === other)) : [];
+  const reasons: string[] = [];
+  const stepsPa = c.k === 1 ? "ਇੱਕ ਥਾਂ" : `${c.k} ਥਾਂਵਾਂ`;
+  const rule = facesSentence(p, Y, f, l);
+  const direction = facingWord(p, other, l);
+  if (mixed && before.every(e => e.facing(y) < 0)) {
+    if (quota === known.length && quota > 0) {
+      const people = known.map(id => name(p, id, l)).join(", ");
+      reasons.push(L(l, `The clue allows exactly ${numWord(quota, "en")} facing ${direction}. We have already identified them (${people}). So ${rule}`,
+        `${direction} की ओर मुख वाले ${numWord(quota, "hi")} व्यक्तियों की पहचान हो चुकी है (${people})। इसलिए ${rule}`,
+        `${direction} ਵੱਲ ਮੂੰਹ ਵਾਲੇ ${numWord(quota, "pa")} ਵਿਅਕਤੀਆਂ ਦੀ ਪਛਾਣ ਹੋ ਚੁੱਕੀ ਹੈ (${people})। ਇਸ ਲਈ ${rule}`));
+    } else if (before.every(e => e.seat(y) >= 0)) {
+      const alternatives = before.map(e => relSeat(g, e.seat(y), other, c.k, c.dir));
+      if (alternatives.every(a => a === null)) {
+        reasons.push(L(l, `If ${Y} faced ${direction}, counting ${c.k} places would take us outside the row. So ${rule}`,
+          `यदि ${Y} का मुख ${direction} की ओर होता, तो ${c.k} स्थान गिनने पर हम पंक्ति से बाहर पहुँच जाते। इसलिए ${rule}`,
+          `ਜੇ ${Y} ਦਾ ਮੂੰਹ ${direction} ਵੱਲ ਹੁੰਦਾ ਤਾਂ ${stepsPa} ਗਿਣਨ ਨਾਲ ਅਸੀਂ ਕਤਾਰ ਤੋਂ ਬਾਹਰ ਪਹੁੰਚ ਜਾਂਦੇ। ਇਸ ਲਈ ${rule}`));
+      } else if (c.t === "REL" && alternatives.every((a, i) => a != null && p.persons.some(id => id !== x && before[i]!.seat(id) === a))) {
+        reasons.push(L(l, `If ${Y} faced ${direction}, ${X} would need an occupied seat. So ${rule}`,
+          `यदि ${Y} का मुख ${direction} की ओर होता, तो ${X} को ऐसी सीट चाहिए होती जिस पर कोई पहले से बैठा है। इसलिए ${rule}`,
+          `ਜੇ ${Y} ਦਾ ਮੂੰਹ ${direction} ਵੱਲ ਹੁੰਦਾ ਤਾਂ ${X} ਨੂੰ ਉਹ ਸੀਟ ਚਾਹੀਦੀ ਸੀ ਜਿੱਥੇ ਕੋਈ ਪਹਿਲਾਂ ਹੀ ਬੈਠਾ ਹੈ। ਇਸ ਲਈ ${rule}`));
+      }
+    }
+    if (!reasons.length) return;
+  } else if (mixed && !before.every(e => e.facing(y) === f)) return;
+  if (g.kind !== "ROW") return reasons.length ? reasons.join(" ") : undefined;
+  if (c.t === "AREL") return;
+  const delta = rightSign(g, f) * (c.dir === "R" ? 1 : -1) * c.k;
+  const reverse = before.every(e => e.seat(x) >= 0 && e.seat(y) < 0);
+  if (!reverse && !before.every(e => e.seat(y) >= 0)) return;
+  const offset = reverse ? -delta : delta;
+  const target = reverse ? y : x;
+  const source = reverse ? x : y;
+  const who = name(p, target, l);
+  const from = name(p, source, l);
+  if (before.some(e => e.seat(target) >= 0)) return;
+  const way = offset > 0 ? L(l, "east", "पूर्व", "ਪੂਰਬ") : L(l, "west", "पश्चिम", "ਪੱਛਮ");
+  reasons.push(reverse
+    ? L(l, `We know ${from}’s seat. Work backwards and count ${c.k} ${c.k === 1 ? "place" : "places"} ${way} to find ${who}.`,
+      `${from} की सीट पता है। ${who} की सीट खोजने के लिए उलटी दिशा में यानी ${way} की ओर ${c.k} स्थान गिनिए।`,
+      `${from} ਦੀ ਸੀਟ ਪਤਾ ਹੈ। ${who} ਦੀ ਸੀਟ ਲੱਭਣ ਲਈ ਉਲਟੀ ਦਿਸ਼ਾ ਵਿੱਚ ਯਾਨੀ ${way} ਵੱਲ ${stepsPa} ਗਿਣੋ।`)
+    : L(l, `From ${from}’s seat, count ${c.k} ${c.k === 1 ? "place" : "places"} ${way}.`,
+      `${from} की सीट से ${way} की ओर ${c.k} स्थान गिनिए।`, `${from} ਦੀ ਸੀਟ ਤੋਂ ${way} ਵੱਲ ${stepsPa} ਗਿਣੋ।`));
+  for (const [i, e] of before.entries()) {
+    const start = e.seat(source) + 1;
+    const seat = start + offset;
+    const sum = `${start} ${offset > 0 ? "+" : "−"} ${c.k} = ${seat}`;
+    const prefix = before.length > 1 ? `\n${caseWord(l)} ${i + 1} → ` : "";
+    const occupant = p.persons.find(id => e.seat(id) === seat - 1);
+    if (seat < 1 || seat > g.lineLen) {
+      reasons.push(prefix + L(l, `${sum}. Only seats 1 to ${g.lineLen} exist, so this case is impossible.`,
+        `${sum}। सीटें 1 से ${g.lineLen} तक ही हैं, इसलिए यह स्थिति संभव नहीं है।`,
+        `${sum}। ਸੀਟਾਂ 1 ਤੋਂ ${g.lineLen} ਤੱਕ ਹੀ ਹਨ, ਇਸ ਲਈ ਇਹ ਸਥਿਤੀ ਸੰਭਵ ਨਹੀਂ ਹੈ।`));
+    } else if (occupant) {
+      const taken = name(p, occupant, l);
+      reasons.push(prefix + L(l, `${sum}. ${taken} already occupies that seat, so this case fails.`,
+        `${sum}। यहाँ ${taken} पहले से बैठे हैं, इसलिए यह स्थिति संभव नहीं है।`,
+        `${sum}। ਇੱਥੇ ${taken} ਪਹਿਲਾਂ ਹੀ ਬੈਠੇ ਹਨ, ਇਸ ਲਈ ਇਹ ਸਥਿਤੀ ਸੰਭਵ ਨਹੀਂ ਹੈ।`));
+    } else if (s.after.some(a => extendsCase(a, s.before[i]!) && u.env(a).seat(target) === seat - 1)) {
+      reasons.push(prefix + L(l, `${who} goes in seat ${sum}.`, `${who} की सीट का क्रमांक ${sum} है।`, `${who} ਦੀ ਸੀਟ ਦਾ ਨੰਬਰ ${sum} ਹੈ।`));
+    } else return;
+  }
+  return reasons.join(" ").replace(/ \n/g, "\n");
 }
