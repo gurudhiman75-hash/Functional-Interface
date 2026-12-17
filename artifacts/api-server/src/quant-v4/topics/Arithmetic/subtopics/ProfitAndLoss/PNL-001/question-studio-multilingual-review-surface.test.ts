@@ -30,6 +30,12 @@ const failures: Array<{
   message: string;
 }> = [];
 
+function calculations(explanation: string): string[] {
+  return Array.from(explanation.matchAll(/\$\$([\s\S]+?)\$\$/g), match =>
+    match[1]!.replace(/\\text\{[^}]*\}/g, "").trim(),
+  );
+}
+
 for (const qlId of Object.keys(canonical.entries).sort()) {
   const source = canonical.entries[qlId]!;
   for (const language of languages) {
@@ -74,7 +80,14 @@ for (const qlId of Object.keys(canonical.entries).sort()) {
         if (!surface.options.some((option) => script.test(option)) && /[A-Za-z]/u.test(source.options.join(" "))) {
           throw new Error("textual options were not localized into native script");
         }
-        if (/\\\[|\\\(/u.test(surface.explanation)) nativeMathJaxSurfaces += 1;
+        const worked = calculations(surface.explanation);
+        if (!worked.length || JSON.stringify(worked) !== JSON.stringify(calculations(source.explanation))) {
+          throw new Error("Worked arithmetic differs from the reviewed solution");
+        }
+        if (!surface.explanation.endsWith(surface.answer)) {
+          throw new Error("Worked solution must end with the localized answer");
+        }
+        nativeMathJaxSurfaces += 1;
         nativeSurfaces += 1;
       }
     } catch (error) {

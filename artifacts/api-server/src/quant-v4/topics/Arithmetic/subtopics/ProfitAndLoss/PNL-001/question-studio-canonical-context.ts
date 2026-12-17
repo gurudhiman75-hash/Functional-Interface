@@ -15,6 +15,7 @@ import { PNL_001_CANONICAL_REVIEW_LIBRARY } from "./question-studio-review.libra
 const CP_FOLDERS = ["CP-001", "CP-002", "CP-003", "CP-004", "CP-005", "CP-006"] as const;
 
 type CanonicalEntry = Readonly<{
+  solveMode: string;
   qlId: string;
   cpId: string;
   stem: string;
