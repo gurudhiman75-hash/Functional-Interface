@@ -424,7 +424,10 @@ export function QuestionStudioCockpitPage() {
   const [fullRatio, setFullRatio] = useState(true);
   const isRatio = /^RAP-00[1-4]$/.test(packageId);
   const coveringRatio = fullRatio && isRatio;
-  const fullCoverage = coveringNumbers || coveringMixture || coveringRatio;
+  const [fullPercentage, setFullPercentage] = useState(true);
+  const isPercentage = /^PCT-00[1-7]$/.test(packageId);
+  const coveringPercentage = fullPercentage && isPercentage;
+  const fullCoverage = coveringPercentage || coveringNumbers || coveringMixture || coveringRatio;
   const stagingAsyncSelected = !fullCoverage && asyncPreference;
   const [coverage, setCoverage] = useState<NumberCoverage | null>(null);
   const [coverageError, setCoverageError] = useState(false);
@@ -433,11 +436,11 @@ export function QuestionStudioCockpitPage() {
     setCoverage(null);
     let live = true;
     setCoverageError(false);
-    getNumberCoverage(coveringMixture, coveringRatio).then(value => {
+    getNumberCoverage(coveringMixture, coveringRatio, coveringPercentage).then(value => {
       if (live) setCoverage(current => current && current.end > value.end ? current : value);
     }).catch(() => { if (live) setCoverageError(true); });
     return () => { live = false; };
-  }, [fullCoverage, coveringMixture, coveringRatio, workspaceView]);
+  }, [fullCoverage, coveringMixture, coveringRatio, coveringPercentage, workspaceView]);
   const [retryingChapterDispatch, setRetryingChapterDispatch] = useState(false);
   const [stagingAsyncSubmitting, setStagingAsyncSubmitting] = useState(false);
   const [stagingAsyncRun, setStagingAsyncRun] = useState<QuestionStudioRunProgress | null>(null);
@@ -730,6 +733,7 @@ export function QuestionStudioCockpitPage() {
       return;
     }
     if (!packageId || !chapterPackages.some((entry) => entry.packageId === packageId)) {
+      setFullPercentage(true);
       setPackageId(chapterPackages[0]!.packageId);
       setSelectedCpIds(new Set());
       setCpSearch('');
@@ -738,14 +742,14 @@ export function QuestionStudioCockpitPage() {
 
   const activePackage = useMemo(() => {
     const source = chapterPackages.find(entry => entry.packageId === packageId);
-    return source && { ...source, numberSystemCoverage: coveringNumbers, mixtureCoverage: coveringMixture, ratioCoverage: coveringRatio };
-  }, [chapterPackages, packageId, coveringNumbers, coveringMixture, coveringRatio]);
+    return source && { ...source, numberSystemCoverage: coveringNumbers, mixtureCoverage: coveringMixture, ratioCoverage: coveringRatio, percentageCoverage: coveringPercentage };
+  }, [chapterPackages, packageId, coveringNumbers, coveringMixture, coveringRatio, coveringPercentage]);
   const [selectedQl, setSelectedQl] = useState('');
   const qlChoices = useMemo(() => reasoningTypes(activePackage ?? undefined, exam), [activePackage, exam]);
   const exactQl = qlChoices.includes(selectedQl) ? selectedQl : '';
   useEffect(() => { setSelectedQl(''); }, [packageId, exam]);
   const availableCpIds = useMemo(() => {
-    if (!activePackage || activePackage.numberSystemCoverage || activePackage.mixtureCoverage || activePackage.ratioCoverage) return [];
+    if (!activePackage || activePackage.numberSystemCoverage || activePackage.mixtureCoverage || activePackage.percentageCoverage || activePackage.ratioCoverage) return [];
     const ids = CHAPTER_ASYNC_ENABLED && stagingAsyncSelected
       ? productionChapterCpIds(activePackage) : packageCpIds(activePackage);
     if (activePackage.packageId !== 'WFM-001') return ids;
@@ -785,7 +789,7 @@ export function QuestionStudioCockpitPage() {
     () => activePackage?.supportedLanguages.length ? activePackage.supportedLanguages : ['en'],
     [activePackage],
   );
-  const difficultyFilterSupported = !coveringMixture && !coveringRatio && activePackage?.difficultyFilterSupported !== false;
+  const difficultyFilterSupported = !coveringPercentage && !coveringMixture && !coveringRatio && activePackage?.difficultyFilterSupported !== false;
   const supportedDifficulties = useMemo(
     () => activePackage?.supportedDifficulties?.length
       ? activePackage.supportedDifficulties
@@ -1013,7 +1017,7 @@ export function QuestionStudioCockpitPage() {
       showToast.error('Generation source required', 'Select a subject and chapter with an enabled generation source.');
       return;
     }
-    const cpIds = activePackage.numberSystemCoverage || activePackage.mixtureCoverage || activePackage.ratioCoverage ? [] : [...selectedCpIds];
+    const cpIds = activePackage.numberSystemCoverage || activePackage.mixtureCoverage || activePackage.percentageCoverage || activePackage.ratioCoverage ? [] : [...selectedCpIds];
     // Released native localizers reuse one QL/seed, so generating independent
     // HI/PA review runs would create unrelated canonical questions. Generate
     // the English source once and display paired variants in its review item.
@@ -1043,6 +1047,7 @@ export function QuestionStudioCockpitPage() {
       const input: CreateGenerationRunInput = {
         exam: selectedExam?.name ?? exam,
         engineId: activePackage.engineId,
+        ...(activePackage.percentageCoverage && { percentageCoverage: true }),
         ...(activePackage.ratioCoverage && {ratioCoverage:true}),
         ...(activePackage.mixtureCoverage && { mixtureCoverage: true }),
         ...(activePackage.numberSystemCoverage && { numberSystemCoverage: true }),
@@ -1206,8 +1211,8 @@ export function QuestionStudioCockpitPage() {
             for (const { cpId, reason } of result.chapterMixOmissions ?? []) {
               if (reason !== 'Batch size or difficulty distribution') omissions.add(`${cpId} — ${reason}`);
             }
-            if (result.ratioCoverage || result.mixtureCoverage || result.numberSystemCoverage) {
-              setCoverage(result.ratioCoverage ?? result.mixtureCoverage ?? result.numberSystemCoverage ?? null);
+            if (result.percentageCoverage || result.ratioCoverage || result.mixtureCoverage || result.numberSystemCoverage) {
+              setCoverage(result.percentageCoverage ?? result.ratioCoverage ?? result.mixtureCoverage ?? result.numberSystemCoverage ?? null);
               setCoverageError(false);
             }
             savedRuns.push(result.publicCode);
@@ -1764,13 +1769,15 @@ export function QuestionStudioCockpitPage() {
               </Select>
             </Field>
             <Field label="Generation package" className="md:col-span-2 xl:col-span-6">
-              <Select value={coveringRatio ? 'RAP-ALL' : coveringNumbers ? 'NUM-ALL' : coveringMixture ? 'MAL-AUTO' : packageId} onValueChange={(value) => {
+              <Select value={coveringPercentage ? 'PCT-ALL' : coveringRatio ? 'RAP-ALL' : coveringNumbers ? 'NUM-ALL' : coveringMixture ? 'MAL-AUTO' : packageId} onValueChange={(value) => {
                 setFullNumberSystem(value === 'NUM-ALL' || !/^NUM-00[12]$/.test(value));
                 setFullMixture(value !== 'MAL-001');
                 setFullRatio(!/^RAP-00[1-4]$/.test(value));
-                if (!['RAP-ALL','NUM-ALL','MAL-AUTO'].includes(value)) setPackageId(value); setSelectedCpIds(new Set()); setCpSearch(''); }} disabled={!chapter || chapterPackages.length === 0}>
+                setFullPercentage(!/^PCT-00[1-7]$/.test(value));
+                if (!['PCT-ALL','RAP-ALL','NUM-ALL','MAL-AUTO'].includes(value)) setPackageId(value); setSelectedCpIds(new Set()); setCpSearch(''); }} disabled={!chapter || chapterPackages.length === 0}>
                 <SelectTrigger><SelectValue placeholder="Select generation package" /></SelectTrigger>
                 <SelectContent>
+                  {isPercentage && <SelectItem value="PCT-ALL">Percentage · All seven packages · PCT-ALL</SelectItem>}
                   {isRatio && <SelectItem value="RAP-ALL">Ratio and Proportion · All four packages</SelectItem>}
                   {packageId === 'MAL-001' && <SelectItem value="MAL-AUTO">Mixture and Alligation · 67 automatic QLs</SelectItem>}
                   {chapterPackages.some(p => /^NUM-00[12]$/.test(p.packageId)) &&
@@ -1785,7 +1792,7 @@ export function QuestionStudioCockpitPage() {
           </div>
 
           {fullCoverage && <div className="rounded-xl border bg-muted/10 p-4 text-sm" aria-live="polite">
-            <strong>{coveringRatio ? 'Ratio and Proportion · 27 checkpoints' : coveringMixture ? 'Mixture and Alligation · CP-001 to CP-006' : 'Number System · All 15 checkpoints'}</strong>
+            <strong>{coveringPercentage ? 'Percentage · 66 checkpoints' : coveringRatio ? 'Ratio and Proportion · 27 checkpoints' : coveringMixture ? 'Mixture and Alligation · CP-001 to CP-006' : 'Number System · All 15 checkpoints'}</strong>
             {coveringMixture && <p className="text-xs">Choose MAL-001 for difficulty filters or to select CP-007 and its 18 additional templates.</p>}
             {coverage && <>
               <div className="mt-2 flex justify-between"><span>Cycle {coverage.cycle}</span>

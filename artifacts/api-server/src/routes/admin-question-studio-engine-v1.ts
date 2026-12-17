@@ -432,6 +432,18 @@ router.get("/number-system-coverage", authenticate, requireAdminPermission("cont
     } catch (error) { next(error); }
   });
 
+async function percentageCursor() {
+  const rows = await sqlClient`select coalesce(max((metadata->'requestSnapshot'->'percentageCoverage'->>'end')::bigint), 0) as cursor from platform.audit_events where action_key = 'question_studio.generation_run.created' and metadata->'requestSnapshot' ? 'percentageCoverage'`;
+  return Number(rows[0]?.cursor ?? 0);
+}
+
+router.get("/percentage-coverage", authenticate, requireAdminPermission("content.generation.read"),
+  async (_req, res, next) => {
+    try {
+      res.set("Cache-Control", "no-store").json((await import("../question-studio/percentage-coverage")).percentageWindow(await percentageCursor(), 0).progress);
+    } catch (error) { next(error); }
+  });
+
 async function ratioCursor() {
   const rows = await sqlClient`select coalesce(max((metadata->'requestSnapshot'->'ratioCoverage'->>'end')::bigint), 0) as cursor from platform.audit_events where action_key = 'question_studio.generation_run.created' and metadata->'requestSnapshot' ? 'ratioCoverage'`;
   return Number(rows[0]?.cursor ?? 0);
@@ -473,6 +485,7 @@ router.post(
     }
 
     const packageId = asString(req.body?.packageId) || undefined;
+    const percentage = req.body?.percentageCoverage === true;
     const rawCpIds = Array.isArray(req.body?.cpIds)
       ? req.body.cpIds.map(asString).filter(Boolean)
       : [];
@@ -486,6 +499,13 @@ router.post(
     const requestedCpIds = [...new Set(rawCpIds)];
     const packageEngineId = engineForPackage(packageId);
     const selectedEngineId = requestedEngineId ?? packageEngineId ?? "quant-v4";
+    if (percentage && (!/^PCT-00[1-7]$/.test(packageId ?? "") || requestedCpIds.length ||
+        asString(req.body?.canonicalProblemId) || asString(req.body?.cpId) || asString(req.body?.patternId) ||
+        asString(req.body?.questionLanguageId) || req.body?.ratioCoverage || req.body?.numberSystemCoverage ||
+        req.body?.mixtureCoverage || selectedEngineId !== "quant-v4")) {
+      res.status(400).json({ error: "Percentage coverage requires an unfiltered Percentage request" });
+      return;
+    }
 
     if (
       selectedEngineId === "quant-v4"
@@ -528,7 +548,7 @@ router.post(
       ? validatePackageLanguage(selectedPackage, req.body?.language)
       : normalizeLanguage(req.body?.language);
     const difficulty = selectedPackage
-      ? ((packageId === "MAL-001" && req.body?.mixtureCoverage === true || req.body?.ratioCoverage === true) ? "Mixed" : validatePackageDifficulty(selectedPackage, req.body?.difficulty))
+      ? ((packageId === "MAL-001" && req.body?.mixtureCoverage === true || req.body?.ratioCoverage === true || percentage) ? "Mixed" : validatePackageDifficulty(selectedPackage, req.body?.difficulty))
       : selectedEngineId === "quant-v4"
         ? (asString(req.body?.difficulty) || "Medium")
         : difficultyForRequest(req.body?.difficulty, packageId);
@@ -645,7 +665,9 @@ router.post(
         res.status(400).json({ error: "Full Number System coverage requires an unfiltered Number System request" });
         return;
       }
-      const window = ratio
+      const window = percentage
+        ? (await import("../question-studio/percentage-coverage")).percentageWindow(await percentageCursor(), count)
+        : ratio
         ? (await import("../question-studio/ratio-coverage")).ratioWindow(await ratioCursor(), count)
         : mixture ? mixtureWindow(await mixtureCursor(), count) : combined ? coverageWindow(await numberCoverageCursor(), count) : undefined;
       // One canonical opt-in dispatcher for ALL registered packages. The
@@ -653,11 +675,11 @@ router.post(
       // publication. Any remote error fails closed without local fallback.
       if (window) {
         generationRequest.seed = seed || (ratio ? runId + ":rap-v4:cursor-" + window.progress.start : runId);
-        if (mixture || ratio) generationRequest.difficulty = "Mixed";
+        if (mixture || ratio || percentage) generationRequest.difficulty = "Mixed";
         const batches = await Promise.all([...new Set(window.slots.map(s => s.packageId))].map(async owner => {
           const ids = window.slots.filter(s => s.packageId === owner).map(s => s.qlId);
-          const input = { request: { ...generationRequest, packageId: owner, count: ids.length, difficulty: mixture || ratio ? "Mixed" : undefined },
-            selectedCpIds: [], count: ids.length, ...(ratio ? {ratioQlIds:ids} : mixture ? {mixtureQlIds: ids} : {numberSystemQlIds: ids}) };
+          const input = { request: { ...generationRequest, packageId: owner, count: ids.length, difficulty: mixture || ratio || percentage ? "Mixed" : undefined },
+            selectedCpIds: [], count: ids.length, ...(percentage ? {percentageQlIds: ids} : ratio ? {ratioQlIds:ids} : mixture ? {mixtureQlIds: ids} : {numberSystemQlIds: ids}) };
           return universalStudioRemoteConfigured()
             ? runUniversalStudioRemote(input)
             : (await import("../question-studio/universal-executor")).executeUniversalStudioCompute(input);
@@ -815,8 +837,14 @@ router.post(
           return computed.map((snapshot,index)=>snapshot || prepared[index]);
         })()
         : [];
+      const coverageProgress = !window ? {} :
+        percentage ? { percentageCoverage: window.progress } :
+        ratio ? { ratioCoverage: window.progress } :
+        mixture ? { mixtureCoverage: window.progress } : { numberSystemCoverage: window.progress };
       const requestSnapshot = {
-        ...(window && { ...(ratio ? {ratioCoverage:window.progress} : mixture ? {mixtureCoverage:window.progress} : {numberSystemCoverage:window.progress}), coveredQlIds: window.slots.map(s => ratio ? s.packageId + "/" + s.qlId : s.qlId) }),
+        ...coverageProgress,
+        ...(window && { coveredQlIds: window.slots.map(s =>
+          percentage || ratio ? s.packageId + "/" + s.qlId : s.qlId) }),
         ...generationRequest,
         seed: quantPlan?.seed ?? generationRequest.seed,
         difficulty: quantPlan?.requestedDifficulty ?? generationRequest.difficulty,
@@ -841,7 +869,12 @@ router.post(
       const model = quantPlan ? "quant-v4-exam-profile" : selectedEngineId;
 
       await sqlClient.begin(async (tx) => {
-        if (ratio && window) {
+        if (percentage && window) {
+          await tx`select pg_advisory_xact_lock(91827, 1964)`;
+          const rows = await tx`select coalesce(max((metadata->'requestSnapshot'->'percentageCoverage'->>'end')::bigint), 0) as cursor from platform.audit_events where action_key = 'question_studio.generation_run.created' and metadata->'requestSnapshot' ? 'percentageCoverage'`;
+          if (Number(rows[0]?.cursor ?? 0) !== window.progress.start)
+            throw Object.assign(new Error("Another Percentage batch was saved. Generate again to continue coverage."), { statusCode: 409 });
+        } else if (ratio && window) {
           await tx`select pg_advisory_xact_lock(91827, 393)`;
           const rows = await tx`select coalesce(max((metadata->'requestSnapshot'->'ratioCoverage'->>'end')::bigint), 0) as cursor from platform.audit_events where action_key = 'question_studio.generation_run.created' and metadata->'requestSnapshot' ? 'ratioCoverage'`;
           if (Number(rows[0]?.cursor ?? 0) !== window.progress.start)
@@ -939,7 +972,7 @@ router.post(
       });
 
       res.status(201).json({
-        ...(window && (ratio ? {ratioCoverage:window.progress} : mixture ? {mixtureCoverage:window.progress} : {numberSystemCoverage:window.progress})),
+        ...coverageProgress,
         id: runId,
         publicCode: code,
         status: "review",

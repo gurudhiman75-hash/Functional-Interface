@@ -18,6 +18,7 @@ export type UniversalStudioComputeInput = {
   request: QuestionStudioGenerationRequest;
   count: number;
   selectedCpIds: string[];
+  percentageQlIds?: string[];
   ratioQlIds?: string[];
   mixtureQlIds?: string[];
   numberSystemQlIds?: string[];
@@ -128,7 +129,28 @@ export async function executeUniversalStudioCompute(
     return questions.map((question, index) => ({ ...question, nativeCompanionRef: { key, index } }));
   };
 
-  if (input.ratioQlIds !== undefined) {
+  if (input.percentageQlIds !== undefined) {
+    const ids = input.percentageQlIds;
+    if (!/^PCT-00[1-7]$/.test(pkg.packageId) || !Array.isArray(ids) || ids.length !== input.count ||
+        new Set(ids).size !== ids.length || input.selectedCpIds.length || input.numberSystemQlIds ||
+        input.ratioQlIds !== undefined || input.mixtureQlIds || request.canonicalProblemId || request.questionLanguageId || request.patternId || request.difficulty !== "Mixed")
+      fail("INVALID_PERCENTAGE_SELECTION", "Invalid Percentage coverage request");
+    const {percentageDeck} = await import("./percentage-coverage");
+    const {generateQuestion} = await import("../quant-v4/generation-engine");
+    for (const id of ids) {
+      const slot = percentageDeck.find(s => s.packageId === pkg.packageId && s.qlId === id);
+      if (!slot || !pkg.cpIds.includes(slot.cpId)) fail("INVALID_PERCENTAGE_QL", "Unknown Percentage template");
+      const draw = {packageId:slot.packageId, language:request.language, count:1,
+        canonicalProblemId:slot.cpId, questionLanguageId:id, seed:String(request.seed) + ":" + slot.coverageId};
+      const batch = await generateQuestion(draw);
+      const q = batch.questions[0] as Record<string, unknown> | undefined;
+      if (!q || q.questionLanguageId !== id || q.packageId !== slot.packageId || q.canonicalProblemId !== slot.cpId)
+        fail("PERCENTAGE_TEMPLATE_MISMATCH", "Expected " + slot.packageId + "/" + id);
+      generatedQuestions.push(...tagBatch({...request,...draw,difficulty:undefined}, [{...q, packageId:slot.packageId, qlId:id,
+        engineId:pkg.engineId, selectedCpId:slot.cpId}]));
+    }
+    generationContexts.push({packageId:pkg.packageId,percentageQlIds:ids,difficultyFilterApplied:false});
+  } else if (input.ratioQlIds !== undefined) {
     const ids = input.ratioQlIds;
     if (!/^RAP-00[1-4]$/.test(pkg.packageId) || !Array.isArray(ids) || ids.length !== input.count ||
         new Set(ids).size !== ids.length || input.selectedCpIds.length || input.numberSystemQlIds ||
