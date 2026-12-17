@@ -167,6 +167,7 @@ export interface CreateGenerationRunInput {
   packageId?: string;
   cpIds?: string[];
   patternId?: string;
+  questionLanguageId?: string;
   topic?: string;
   subtopic?: string;
   language: string;
@@ -519,7 +520,7 @@ export function enqueueQuestionStudioStagingRun(
     seed: input.seed,
     // Match the selected package's registered runtime; never override all chapters with review-only.
     runtimeMode: input.runtimeMode,
-    patternId: input.patternId,
+    patternId: input.patternId, questionLanguageId: input.questionLanguageId,
     canonicalProblemId: input.canonicalProblemId,
   };
   return adminRequest<QuestionStudioStagingEnqueueReceipt>(
@@ -558,7 +559,7 @@ export function enqueueQuestionStudioProductionChapterRun(
     difficulty: input.difficulty,
     count: input.count,
     runtimeMode: input.runtimeMode,
-    patternId: input.patternId,
+    patternId: input.patternId, questionLanguageId: input.questionLanguageId,
     canonicalProblemId: input.canonicalProblemId,
     // Production seed is always assigned by the durable enqueue transaction.
   };
@@ -631,7 +632,7 @@ export function reserveQuestionStudioBulkReview(
         language: input.language, nativeGroupedReview: input.nativeGroupedReview || undefined,
         difficulty: input.difficulty,
         count: input.count, runtimeMode: input.runtimeMode,
-        patternId: input.patternId, canonicalProblemId: input.canonicalProblemId,
+        patternId: input.patternId, questionLanguageId: input.questionLanguageId, canonicalProblemId: input.canonicalProblemId,
       },
       count: input.count, selectedCpIds: input.cpIds ?? [],
     }),

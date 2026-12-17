@@ -12,8 +12,9 @@ test("sync Generate remains default unless production chapter review is explicit
   assert.match(page,/VITE_QUESTION_STUDIO_ASYNC_PRODUCTION_CHAPTER === 'true'/);
   const flags=page.match(/^const (?:STAGING_ASYNC_ENABLED|CHAPTER_ASYNC_ENABLED|ASYNC_ENABLED) = .+;$/gm);
   assert.equal(flags?.length,3,"both independent flags and their combined availability must be declared");
-  const initial=page.match(/stagingAsyncSelected, setStagingAsyncSelected\] = useState\(([^)]+)\)/)?.[1];
+  const initial=page.match(/asyncPreference, setStagingAsyncSelected\] = useState\(([^)]+)\)/)?.[1];
   assert.ok(initial,"missing initial async selection");
+  assert.match(page,/const stagingAsyncSelected = !fullCoverage && asyncPreference;/);
   for(const [staging,chapter,available,selected] of [
     [undefined,undefined,false,false],
     ['true',undefined,true,false],
