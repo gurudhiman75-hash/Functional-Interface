@@ -182,3 +182,21 @@
   .ca-revision, .ca-profile { background: transparent; border-color: #aaa; }
   .ca-story-label, .ca-profile dt, .ca-profile .ca-story-label, .ca-revision .ca-story-label { color: #222; }
 }
+
+/* A one-takeaway list, separate from the full story cards. */
+.ca-revision-head time { color: var(--ca-muted); font-size: 0.875rem; }
+.ca-revision-head h2 { margin: 3px 0 4px; font-size: 1.375rem; font-weight: 800; }
+.ca-revision-head p { margin: 0; color: var(--ca-muted); }
+.ca-revision-quiz { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 4px; text-align: start; }
+.ca-revision-list { list-style: decimal outside; padding: 0 0 0 2.6rem; margin: 16px 0 0; border: 1px solid var(--ca-line); border-radius: 16px; background: var(--ca-card); }
+.ca-revision-list li { padding: 14px 16px 14px 0; overflow-wrap: anywhere; }
+.ca-revision-list li + li { border-top: 1px solid var(--ca-line); }
+.ca-revision-list li::marker { color: var(--ca-accent-dark); font-weight: 800; }
+.ca-revision-list h3 { margin: 0 0 4px; font-size: 1rem; line-height: 1.45; font-weight: 800; }
+.ca-revision-list a { text-decoration: underline; text-underline-offset: 3px; }
+.ca-revision-list p { margin: 0; line-height: 1.55; }
+
+@media (max-width: 440px) {
+  .ca-tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ca-tabs button { white-space: normal; overflow-wrap: anywhere; padding: 4px 8px; }
+}

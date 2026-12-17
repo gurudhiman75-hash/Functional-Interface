@@ -1,5 +1,5 @@
 import { articleHref } from "@/lib/current-affairs-link";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { Link } from "wouter";
 import { Bookmark, CalendarDays, Check, FileText, Link2, Newspaper, Printer, RotateCcw } from "lucide-react";
@@ -11,6 +11,7 @@ import {
   type LearningResourceSummary,
 } from "@/lib/learning-resources";
 import { parseDay, parseQuiz, quickDay, type DayStory, type QuizQuestion } from "@/lib/current-affairs-day";
+import { factHighlights, studentStoryDetails } from "@/lib/current-affairs-story-format";
 import { StoryCard } from "./current-affairs-story-card";
 import "./current-affairs.css";
 
@@ -19,8 +20,13 @@ const LANGUAGES = [
   ["hi", "हिन्दी"],
   ["pa", "ਪੰਜਾਬੀ"],
 ] as const;
-type Tab = "stories" | "quiz" | "saved";
-const TABS: [Tab, string][] = [["stories", "Stories"], ["quiz", "Daily quiz"], ["saved", "Saved"]];
+type Tab = "stories" | "revision" | "quiz" | "saved";
+const TABS: [Tab, string][] = [["stories", "Stories"], ["revision", "Quick revision"], ["quiz", "Daily quiz"], ["saved", "Saved"]];
+const REVISION_COPY = {
+  en: { title: "Quick revision", quiz: "Take the daily quiz", intro: "One takeaway per headline from this edition.", empty: "No headlines for this day", unavailable: "A short takeaway isn’t available for this headline." },
+  hi: { title: "झटपट दोहराएँ", quiz: "दैनिक क्विज़ दें", intro: "इस अंक की हर खबर की एक ज़रूरी बात।", empty: "इस दिन की कोई खबर नहीं है", unavailable: "इस खबर का संक्षिप्त सार उपलब्ध नहीं है।" },
+  pa: { title: "ਝਟਪਟ ਦੁਹਰਾਈ", quiz: "ਰੋਜ਼ਾਨਾ ਕੁਇਜ਼ ਦਿਓ", intro: "ਇਸ ਅੰਕ ਦੀ ਹਰ ਖ਼ਬਰ ਦੀ ਇੱਕ ਜ਼ਰੂਰੀ ਗੱਲ।", empty: "ਇਸ ਦਿਨ ਦੀ ਕੋਈ ਖ਼ਬਰ ਨਹੀਂ ਹੈ", unavailable: "ਇਸ ਖ਼ਬਰ ਦਾ ਛੋਟਾ ਸਾਰ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।" },
+} as const;
 
 const savedKey = "examtree-current-affairs-saved-v2";
 type SavedStory = { id: string; date: string; language: string; story: DayStory };
@@ -95,6 +101,23 @@ export default function CurrentAffairsPage({ publicReader = false }: { publicRea
   const [topic, setTopic] = useState("all");
   const [saved, setSaved] = useState(loadSaved);
   const [notice, setNotice] = useState("");
+  const quizHeading = useRef<HTMLHeadingElement>(null);
+  const focusQuiz = useRef(false);
+  const locale = language === "hi" || language === "pa" ? language : "en";
+  const revisionCopy = REVISION_COPY[locale];
+
+  function takeQuiz() {
+    focusQuiz.current = true;
+    setTab("quiz");
+  }
+
+  useEffect(() => {
+    if (tab === "quiz" && focusQuiz.current) {
+      focusQuiz.current = false;
+      window.scrollTo({ top: 0 });
+      quizHeading.current?.focus({ preventScroll: true });
+    }
+  }, [tab]);
 
   const feed = useQuery({
     queryKey: ["current-affairs", language],
@@ -177,6 +200,11 @@ export default function CurrentAffairsPage({ publicReader = false }: { publicRea
 
   const loading = feed.isLoading || (Boolean(current?.article) && article.isLoading);
   const savedHere = saved.filter((item) => item.language === language);
+  const revisionQuiz = selected && !feed.isError && !quiz.isError && questions.length > 0 ? (
+    <button type="button" className="ca-primary ca-revision-quiz" onClick={takeQuiz}>
+      {revisionCopy.quiz} <span aria-hidden="true">→</span>
+    </button>
+  ) : null;
 
   return (
     <div className="ca-page">
@@ -216,8 +244,8 @@ export default function CurrentAffairsPage({ publicReader = false }: { publicRea
 
         <nav className="ca-tabs" aria-label="Current affairs views">
           {TABS.map(([id, label]) => (
-            <button key={id} type="button" className={tab === id ? "is-active" : ""} aria-current={tab === id ? "page" : undefined} onClick={() => setTab(id)}>
-              {label}{id === "quiz" && questions.length > 0 ? ` (${questions.length})` : ""}{id === "saved" && savedHere.length > 0 ? ` (${savedHere.length})` : ""}
+            <button key={id} type="button" className={tab === id ? "is-active" : ""} aria-current={tab === id ? "page" : undefined} lang={id === "revision" ? locale : undefined} onClick={() => setTab(id)}>
+              {id === "revision" ? revisionCopy.title : label}{id === "quiz" && questions.length > 0 ? ` (${questions.length})` : ""}{id === "saved" && savedHere.length > 0 ? ` (${savedHere.length})` : ""}
             </button>
           ))}
         </nav>
@@ -285,9 +313,44 @@ export default function CurrentAffairsPage({ publicReader = false }: { publicRea
           </main>
         )}
 
+        {tab === "revision" && (
+          <main className="ca-main" lang={locale}>
+            <div className="ca-revision-head">
+              {selected && <time dateTime={selected}>{dayFormat(selected, { day: "numeric", month: "long", year: "numeric" })}</time>}
+              <h2>{revisionCopy.title}</h2>
+              <p>{revisionCopy.intro}</p>
+            </div>
+            {revisionQuiz}
+            {loading ? (
+              <div className="ca-list" role="status" aria-label="Loading current affairs"><div className="skeleton-shimmer ca-skeleton" /></div>
+            ) : feed.isError || article.isError ? (
+              <div className="ca-empty" role="alert">
+                <Newspaper aria-hidden="true" />
+                <h3>Current affairs could not be loaded</h3>
+                <button type="button" className="ca-primary" onClick={() => { void feed.refetch(); if (current?.article) void article.refetch(); }}>Try again</button>
+              </div>
+            ) : stories.length ? (
+              <ol className="ca-revision-list">
+                {stories.map((story, index) => {
+                  const takeaway = studentStoryDetails(story.more).revision || story.summary.trim() || story.points.find((point) => point.trim());
+                  return (
+                    <li key={`${index}:${story.title}`}>
+                      <h3>{publicReader && current?.article ? <a href={articleHref(current.article.id, story.title)}>{story.title}</a> : story.title}</h3>
+                      <p>{takeaway ? factHighlights(takeaway).map((part, i) => part.bold ? <strong key={i}>{part.text}</strong> : part.text) : revisionCopy.unavailable}</p>
+                    </li>
+                  );
+                })}
+              </ol>
+            ) : (
+              <div className="ca-empty"><FileText aria-hidden="true" /><h3>{revisionCopy.empty}</h3></div>
+            )}
+            {stories.length > 1 && !loading && !article.isError && revisionQuiz}
+          </main>
+        )}
+
         {tab === "quiz" && (
           <main className="ca-main">
-            {selected && <div className="ca-day-head"><h2>Daily quiz, {dayFormat(selected, { day: "numeric", month: "long" })}</h2></div>}
+            {selected && <div className="ca-day-head"><h2 ref={quizHeading} tabIndex={-1}>Daily quiz, {dayFormat(selected, { day: "numeric", month: "long" })}</h2></div>}
             {quiz.isLoading ? (
               <div className="ca-list" role="status" aria-label="Loading quiz"><div className="skeleton-shimmer ca-skeleton" /></div>
             ) : questions.length > 0 ? (
