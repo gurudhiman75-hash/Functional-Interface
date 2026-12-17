@@ -1,9 +1,10 @@
+import {addedFamilies, extraCapacity, extraLimits} from "../../punjabi-v1/packages/PUN-001/checkpoints/expansion";
 import type {
   PunjabiDifficulty,
   PunjabiGeneratedQuestion,
 } from "../../punjabi-v1/core/types";
-import { CP001_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP001";
-import { CP002_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP002";
+import { CP001_FAMILIES, CP001_ADDED_CAPACITY, getCP001BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP001";
+import { CP002_FAMILIES, balancedDiagnosisSeed } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP002";
 import { CP003_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP003";
 import { CP004_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP004";
 import { CP005_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP005";
@@ -42,7 +43,7 @@ type CpDefinition = Readonly<{
   families: readonly PunjabiFamily[];
 }>;
 
-const cpDefinitions: readonly CpDefinition[] = [
+const baseDefinitions: readonly CpDefinition[] = [
   { cpId: "PUN-001-CP001", families: CP001_FAMILIES as readonly PunjabiFamily[] },
   { cpId: "PUN-001-CP002", families: CP002_FAMILIES as readonly PunjabiFamily[] },
   { cpId: "PUN-001-CP003", families: CP003_FAMILIES as readonly PunjabiFamily[] },
@@ -59,10 +60,15 @@ const cpDefinitions: readonly CpDefinition[] = [
   { cpId: "PUN-001-CP014", families: CP014_FAMILIES as readonly PunjabiFamily[] },
 ];
 
+const cpDefinitions: readonly CpDefinition[] = baseDefinitions.map(cp=>({
+  ...cp, families:[...cp.families,...addedFamilies(cp.cpId.slice(-5))],
+}));
+
 export const PUN_001_QUESTION_STUDIO_CP_IDS_V1 = Object.freeze(
   cpDefinitions.map((definition) => definition.cpId),
 );
 
+const cp001Capacity: Record<string, number> = getCP001BreadthReport().capacities;
 const lifecycle = QUESTION_STUDIO_STANDARD_REVIEW_ONLY_LIFECYCLE_V1;
 const difficulties: readonly PunjabiDifficulty[] = ["Easy", "Medium", "Hard"];
 
@@ -238,11 +244,12 @@ export const PUN_001_STANDARD_REVIEW_ONLY_PACKAGE_V1: QuestionStudioPackageDefin
     approvedCombinedContentTip: "b1c416e0463dd16c4e388864ba75877e0c727934",
     finalGapClosureMergeCommit: "b1c416e0463dd16c4e388864ba75877e0c727934",
     finalClosureDate: "2026-09-24",
-    chapterFreezeStatus: "OWNER_APPROVED_REVIEW_ONLY",
-    atomicAuthorityCount: 3828,
-    questionFamilyCount: 133,
-    aggregateSemanticCapacity: 9755590464,
-    humanReviewApproved: true,
+    chapterFreezeStatus: "CP001_014_EDITORIAL_REVIEW_PENDING",
+    pendingEditorialCheckpoints: [...PUN_001_QUESTION_STUDIO_CP_IDS_V1],
+    atomicAuthorityCount: 3828 + extraCapacity,
+    questionFamilyCount: cpDefinitions.reduce((n, cp) => n + cp.families.length, 0),
+    aggregateSemanticCapacity: 9755590464 + CP001_ADDED_CAPACITY + extraCapacity,
+    humanReviewApproved: false,
     chapterContentComplete: true,
     reviewOnly: true,
     deterministicGeneration: true,
@@ -304,6 +311,8 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
     const baseSeed = normalizedText(request.seed) || "pun001-question-studio-review-v1";
     const cpOffset = stableSeed(`${baseSeed}:cp`) - 1;
     const questions: Record<string, unknown>[] = [];
+    let spellingIndex = 0;
+    const seenByFamily = new Map<string, Set<string>>();
 
     for (let index = 0; index < count; index += 1) {
       const cp = selection.cpId
@@ -331,10 +340,26 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
         selection.familyId,
         preliminarySeed,
       );
-      const generationSeed = stableSeed(
+      let generationSeed = stableSeed(
         `${baseSeed}:${index}:${cp.cpId}:${family.familyId}:${difficulty}`,
       );
-      const question = family.generate(generationSeed, difficulty);
+      if(cp.cpId==="PUN-001-CP002" && family.familyId==="F07"){
+        generationSeed=balancedDiagnosisSeed(generationSeed,baseSeed,spellingIndex++);
+      }
+      let question = family.generate(generationSeed, difficulty);
+      const selector = cp.cpId + "-" + family.familyId;
+      const limit = cp.cpId === "PUN-001-CP001" ? cp001Capacity[family.familyId] : extraLimits.get(selector);
+      if (limit) {
+        // Only apply this to families with one distinct prompt per ordinal.
+        const seen = seenByFamily.get(selector) ?? new Set<string>();
+        if (seen.size >= limit) seen.clear();
+        for (let i = 0; i < seen.size && seen.has(question.stem); i++) {
+          generationSeed++;
+          question = family.generate(generationSeed, difficulty);
+        }
+        seen.add(question.stem);
+        seenByFamily.set(selector, seen);
+      }
 
       if (question.metadata.cpId !== cp.cpId) {
         throw new Error(
@@ -377,7 +402,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
         generationSeed,
         registrationStatus: "REGISTERED_REVIEW_ONLY",
         registrationAuthorityId: PUN_001_QUESTION_STUDIO_REGISTRATION_AUTHORITY_V1,
-        humanReviewApproved: true,
+        humanReviewApproved: false,
         reviewOnly: true,
         questionStudioDiscoverable: true,
         questionStudioGenerationEnabled: true,
@@ -402,7 +427,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
         runtimeMode: PUN_001_QUESTION_STUDIO_RUNTIME_MODE_V1,
         registrationStatus: "REGISTERED_REVIEW_ONLY",
         registrationAuthorityId: PUN_001_QUESTION_STUDIO_REGISTRATION_AUTHORITY_V1,
-        humanReviewApproved: true,
+        humanReviewApproved: questions.every(q => q.humanReviewApproved === true),
         reviewOnly: true,
         revisionPolicy: PUN_001_REVISION_POLICY_V1,
         permanentQlAllocation: "NOT_ALLOCATED",

@@ -101,6 +101,37 @@ function assemble(input: {
   };
 }
 
+// Keep a vowel, nasal sign or subjoined consonant with its base letter.
+function units(word: string): string[] {
+  return norm(word).match(/\P{M}(?:\u0a4d\P{M}|\p{M})*/gu) ?? [];
+}
+
+function spellingNote(t: ActiveSpellingAuthority, wrong = t.incorrect[0]!): string {
+  const right = units(t.correct), other = units(wrong);
+  let start = 0;
+  while (start < right.length && right[start] === other[start]) start++;
+  let end = 0;
+  while (end < Math.min(right.length, other.length) - start &&
+    right[right.length - end - 1] === other[other.length - end - 1]) end++;
+  // Include a neighbour for a missing or extra letter.
+  if (start + end === Math.min(right.length, other.length)) {
+    if (start) start--;
+    else if (end) end--;
+  }
+  const from = other.slice(start, other.length - end).join("");
+  const to = right.slice(start, right.length - end).join("");
+  const place = !start ? "ਸ਼ੁਰੂ" : !end ? "ਅੰਤ" : "ਵਿਚਕਾਰ";
+  const marks = [["ੱ","ਅੱਧਕ"], ["ੰ","ਟਿੱਪੀ"], ["ਂ","ਬਿੰਦੀ"], ["ਿ","ਸਿਹਾਰੀ"], ["ੀ","ਬਿਹਾਰੀ"],
+    ["ੁ","ਔਂਕੜ"], ["ੂ","ਦੁਲੈਂਕੜ"], ["ੇ","ਲਾਂ"], ["ੈ","ਦੁਲਾਵਾਂ"], ["ੋ","ਹੋੜਾ"], ["ੌ","ਕਨੌੜਾ"], ["ਾ","ਕੰਨਾ"]] as const;
+  const sign = marks.find(([symbol]) => to.includes(symbol) && !from.includes(symbol));
+  if (sign) return `‘${t.correct}’ ${place === "ਵਿਚਕਾਰ" ? "ਦੇ ਵਿਚਕਾਰ" : `ਦੇ ${place} ਵਿੱਚ`} ‘${to}’ ਲਿਖਦੇ ਹਾਂ। ਇੱਥੇ ${sign[1]} ਦੀ ਵਰਤੋਂ ਹੁੰਦੀ ਹੈ।`;
+  return `‘${t.correct}’ ${place === "ਵਿਚਕਾਰ" ? "ਦੇ ਵਿਚਕਾਰ" : `ਦੇ ${place} ਵਿੱਚ`} ‘${from}’ ਦੀ ਥਾਂ ‘${to}’ ਲਿਖਦੇ ਹਾਂ।`;
+}
+
+function guide(t: ActiveSpellingAuthority): string {
+  return t.explanationPa.startsWith("ਸਹੀ") ? spellingNote(t) : t.explanationPa;
+}
+
 function item(seed: number, pool: readonly ActiveSpellingAuthority[] = CP002_ACTIVE_AUTHORITIES): ActiveSpellingAuthority {
   return pool[ordinal(seed, pool.length)]!;
 }
@@ -118,10 +149,10 @@ export function generateCP002F01(seed: number, difficulty: PunjabiDifficulty): P
     difficulty,
     familyId: "F01",
     subtype: "CORRECT_FORM_RECOGNITION",
-    stem: "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਸ਼ੁੱਧ ਸ਼ਬਦ ਚੁਣੋ।",
+    stem: ["ਕਿਹੜੇ ਸ਼ਬਦ ਦੇ ਜੋੜ ਸਹੀ ਹਨ?","ਸ਼ੁੱਧ ਸ਼ਬਦ ਚੁਣੋ।","ਦਿੱਤੇ ਰੂਪਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਠੀਕ ਲਿਖਿਆ ਹੈ?"][ordinal(seed,3)]!,
     correctAnswer: target.correct,
     distractors: target.incorrect,
-    explanation: target.explanationPa,
+    explanation: guide(target),
     authorityIds: [target.id],
   });
 }
@@ -137,10 +168,10 @@ export function generateCP002F02(seed: number, difficulty: PunjabiDifficulty): P
     difficulty,
     familyId: "F02",
     subtype: "SENTENCE_ERROR_CORRECTION",
-    stem: `ਵਾਕ ਵਿੱਚ ਗਲਤ ਲਿਖੇ ਸ਼ਬਦ ਦਾ ਸਹੀ ਰੂਪ ਚੁਣੋ।\n\n“${sentence}”`,
+    stem: `ਇਸ ਵਾਕ ਵਿੱਚ ਕਿਹੜਾ ਸ਼ਬਦ ਗ਼ਲਤ ਲਿਖਿਆ ਹੈ? ਉਸ ਦਾ ਸ਼ੁੱਧ ਰੂਪ ਚੁਣੋ।\n\n“${sentence}”`,
     correctAnswer: target.correct,
     distractors: target.incorrect,
-    explanation: `ਵਾਕ ਵਿੱਚ ‘${wrong}’ ਦੀ ਥਾਂ ‘${target.correct}’ ਲਿਖਿਆ ਜਾਵੇਗਾ। ${target.explanationPa}`,
+    explanation: `ਸ਼ੁੱਧ ਵਾਕ ਹੈ “${target.contextPa}” ${spellingNote(target, wrong)}`,
     authorityIds: [target.id],
   });
 }
@@ -157,7 +188,7 @@ export function generateCP002F03(seed: number, difficulty: PunjabiDifficulty): P
     stem: `ਖਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸ਼ਬਦ-ਜੋੜ ਚੁਣੋ।\n\n“${blanked}”`,
     correctAnswer: target.correct,
     distractors: target.incorrect,
-    explanation: `ਖਾਲੀ ਥਾਂ ਵਿੱਚ ‘${target.correct}’ ਆਵੇਗਾ। ${target.explanationPa}`,
+    explanation: `“${target.contextPa}” ${guide(target)}`,
     authorityIds: [target.id],
   });
 }
@@ -183,10 +214,10 @@ export function generateCP002F04(seed: number, difficulty: PunjabiDifficulty): P
     difficulty,
     familyId: "F04",
     subtype: "MULTI_ERROR_SENTENCE_REPAIR",
-    stem: `ਦੋਵੇਂ ਸ਼ਬਦ-ਜੋੜ ਠੀਕ ਕਰਕੇ ਸਹੀ ਵਾਕ-ਰੂਪ ਚੁਣੋ।\n\n“${broken}”`,
+    stem: `ਹਰੇਕ ਵਾਕ ਵਿੱਚ ਇੱਕ ਸ਼ਬਦ ਗ਼ਲਤ ਲਿਖਿਆ ਹੈ। ਕਿਸ ਵਿਕਲਪ ਵਿੱਚ ਦੋਵੇਂ ਗ਼ਲਤੀਆਂ ਸੁਧਾਰੀਆਂ ਗਈਆਂ ਹਨ?\n\n“${broken}”`,
     correctAnswer: correct,
     distractors: [d1, d2, d3],
-    explanation: `ਪਹਿਲੇ ਵਾਕ ਵਿੱਚ ‘${wrongA}’ ਦੀ ਥਾਂ ‘${a.correct}’ ਅਤੇ ਦੂਜੇ ਵਾਕ ਵਿੱਚ ‘${wrongB}’ ਦੀ ਥਾਂ ‘${b.correct}’ ਲਿਖਿਆ ਜਾਵੇਗਾ।`,
+    explanation: `${spellingNote(a, wrongA)} ${spellingNote(b, wrongB)}`,
     authorityIds: [a.id, b.id],
   });
 }
@@ -209,10 +240,10 @@ export function generateCP002F05(seed: number, difficulty: PunjabiDifficulty): P
     difficulty,
     familyId: "F05",
     subtype: "TWO_WORD_PRECISION",
-    stem: "ਉਹ ਵਿਕਲਪ ਚੁਣੋ ਜਿਸ ਵਿੱਚ ਦੋਵੇਂ ਸ਼ਬਦ ਸ਼ੁੱਧ ਲਿਖੇ ਹੋਏ ਹਨ।",
+    stem: ["ਕਿਹੜੇ ਜੋੜੇ ਵਿੱਚ ਦੋਵੇਂ ਸ਼ਬਦ ਸ਼ੁੱਧ ਹਨ?","ਦੋਵੇਂ ਸ਼ਬਦ ਠੀਕ ਲਿਖੇ ਹੋਏ ਕਿਸ ਜੋੜੇ ਵਿੱਚ ਹਨ?","ਸ਼ਬਦਾਂ ਦਾ ਸ਼ੁੱਧ ਜੋੜਾ ਚੁਣੋ।"][ordinal(seed,3)]!,
     correctAnswer: correct,
     distractors: [d1, d2, d3],
-    explanation: `ਸਹੀ ਜੋੜ ‘${correct}’ ਹੈ।`,
+    explanation: `${spellingNote(a, a.incorrect[variantA])} ${spellingNote(b, b.incorrect[variantB])}`,
     authorityIds: [a.id, b.id],
   });
 }
@@ -235,12 +266,22 @@ export function generateCP002F06(seed: number, difficulty: PunjabiDifficulty): P
     difficulty,
     familyId: "F06",
     subtype: "INCORRECT_FORM_DETECTION",
-    stem: "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਅਸ਼ੁੱਧ ਸ਼ਬਦ ਚੁਣੋ।",
+    stem: ["ਕਿਹੜੇ ਸ਼ਬਦ ਦੇ ਜੋੜ ਗ਼ਲਤ ਹਨ?","ਅਸ਼ੁੱਧ ਸ਼ਬਦ ਪਛਾਣੋ।","ਕਿਹੜੇ ਸ਼ਬਦ ਦੇ ਜੋੜ ਸੁਧਾਰਨ ਦੀ ਲੋੜ ਹੈ?"][ordinal(seed,3)]!,
     correctAnswer: wrong,
     distractors,
-    explanation: `‘${wrong}’ ਅਸ਼ੁੱਧ ਹੈ। ਸਹੀ ਰੂਪ ‘${target.correct}’ ਹੈ।`,
+    explanation: `‘${wrong}’ ਨੂੰ ‘${target.correct}’ ਲਿਖਣਾ ਚਾਹੀਦਾ ਹੈ। ${spellingNote(target, wrong)}`,
     authorityIds: quartet.map((x) => x.id),
   });
+}
+
+// The 16 variants for each pair have verdict frequencies 1:3:3:9.
+// Cycle shuffled verdicts for review, keeping every original variant addressable.
+export function balancedDiagnosisSeed(seed:number,batch:string,index:number):number {
+  const block=createRng(`CP002:F07:${batch}:${Math.floor(index/4)}`);
+  const verdict=block.shuffle([0,1,2,3])[index%4]!;
+  const rng=createRng(`CP002:F07:variant:${seed}`);
+  const state=verdict===0?0:verdict===1?rng.nextInt(1,3):verdict===2?rng.nextInt(4,6):rng.nextInt(7,15);
+  return 1+Math.floor((seed-1)/16)*16+state;
 }
 
 export function generateCP002F07(seed: number, difficulty: PunjabiDifficulty): PunjabiGeneratedQuestion {
@@ -253,18 +294,18 @@ export function generateCP002F07(seed: number, difficulty: PunjabiDifficulty): P
   let sentenceA = a.contextPa!;
   let sentenceB = b.contextPa!;
   let correctAnswer = "ਦੋਵੇਂ ਵਾਕ ਸ਼ੁੱਧ ਹਨ।";
-  let explanation = "ਦੋਵੇਂ ਵਾਕਾਂ ਵਿੱਚ ਸ਼ਬਦ-ਜੋੜ ਸ਼ੁੱਧ ਹਨ।";
+  let explanation = "ਦੋਵੇਂ ਵਾਕਾਂ ਵਿੱਚ ਸ਼ਬਦ-ਜੋੜ ਸ਼ੁੱਧ ਹਨ।" + ` ${guide(a)} ${guide(b)}`;
 
   if (state >= 1 && state <= 3) {
     const wrongA = a.incorrect[state - 1]!;
     sentenceA = sentenceA.replace(a.correct, wrongA);
     correctAnswer = "ਕੇਵਲ ਵਾਕ 2 ਸ਼ੁੱਧ ਹੈ।";
-    explanation = `ਵਾਕ 1 ਵਿੱਚ ‘${wrongA}’ ਦੀ ਥਾਂ ‘${a.correct}’ ਲਿਖਿਆ ਜਾਵੇਗਾ; ਵਾਕ 2 ਸ਼ੁੱਧ ਹੈ।`;
+    explanation = `${spellingNote(a, wrongA)} ਦੂਜਾ ਵਾਕ ਸ਼ੁੱਧ ਹੈ।`;
   } else if (state >= 4 && state <= 6) {
     const wrongB = b.incorrect[state - 4]!;
     sentenceB = sentenceB.replace(b.correct, wrongB);
     correctAnswer = "ਕੇਵਲ ਵਾਕ 1 ਸ਼ੁੱਧ ਹੈ।";
-    explanation = `ਵਾਕ 1 ਸ਼ੁੱਧ ਹੈ; ਵਾਕ 2 ਵਿੱਚ ‘${wrongB}’ ਦੀ ਥਾਂ ‘${b.correct}’ ਲਿਖਿਆ ਜਾਵੇਗਾ।`;
+    explanation = `ਪਹਿਲਾ ਵਾਕ ਸ਼ੁੱਧ ਹੈ। ${spellingNote(b, wrongB)}`;
   } else if (state >= 7) {
     const both = state - 7;
     const variantA = Math.floor(both / 3);
@@ -274,7 +315,7 @@ export function generateCP002F07(seed: number, difficulty: PunjabiDifficulty): P
     sentenceA = sentenceA.replace(a.correct, wrongA);
     sentenceB = sentenceB.replace(b.correct, wrongB);
     correctAnswer = "ਦੋਵੇਂ ਵਾਕ ਅਸ਼ੁੱਧ ਹਨ।";
-    explanation = `ਵਾਕ 1 ਵਿੱਚ ‘${wrongA}’ ਦੀ ਥਾਂ ‘${a.correct}’ ਅਤੇ ਵਾਕ 2 ਵਿੱਚ ‘${wrongB}’ ਦੀ ਥਾਂ ‘${b.correct}’ ਲਿਖਿਆ ਜਾਵੇਗਾ।`;
+    explanation = `${spellingNote(a, wrongA)} ${spellingNote(b, wrongB)}`;
   }
 
   return assemble({
@@ -282,7 +323,7 @@ export function generateCP002F07(seed: number, difficulty: PunjabiDifficulty): P
     difficulty,
     familyId: "F07",
     subtype: "TWO_SENTENCE_SPELLING_DIAGNOSIS",
-    stem: `ਦੋਵੇਂ ਵਾਕ ਪੜ੍ਹ ਕੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।\n\n1. ${sentenceA}\n2. ${sentenceB}`,
+    stem: `ਸ਼ਬਦਾਂ ਦੇ ਜੋੜਾਂ ਅਨੁਸਾਰ ਕਿਹੜੇ ਵਾਕ ਸ਼ੁੱਧ ਹਨ?\n\n1. ${sentenceA}\n2. ${sentenceB}`,
     correctAnswer,
     distractors: [
       "ਕੇਵਲ ਵਾਕ 1 ਸ਼ੁੱਧ ਹੈ।",

@@ -25,15 +25,24 @@ function affixDistractors(a:CP008AffixAuthority){return (a.type==="PREFIX"?CP008
 function wordDistractors(w:CP008WordAuthority){return CP008_WORD_AUTHORITIES.filter(x=>x.type===w.type&&x.affixId!==w.affixId&&x.derived!==w.derived).map(x=>x.derived);}
 function rootDistractors(d:CP008DerivationAuthority){return CP008_DERIVATION_AUTHORITIES.filter(x=>x.type===d.type&&x.id!==d.id).map(x=>x.root);}
 function analysis(d:CP008DerivationAuthority){return d.type==="PREFIX"?`${d.affix} + ${d.root}`:`${d.root} + ${d.affix}`;}
-function analysisDistractors(d:CP008DerivationAuthority){const peers=CP008_DERIVATION_AUTHORITIES.filter(x=>x.type===d.type&&x.id!==d.id);const reversed=d.type==="PREFIX"?`${d.root} + ${d.affix}`:`${d.affix} + ${d.root}`;return uniq([reversed,...peers.map(analysis)]);}
+function analysisDistractors(d:CP008DerivationAuthority){
+ const other=CP008_DERIVATION_AUTHORITIES.find(x=>x.type===d.type&&x.affix!==d.affix&&x.root!==d.root)!;
+ return [analysis({...d,root:other.root}),analysis({...d,affix:other.affix}),analysis(other)];
+}
+function affixNote(w:CP008WordAuthority,a:CP008AffixAuthority){
+ const derivation=CP008_DERIVATION_AUTHORITIES.find(d=>d.derived===w.derived && d.affixId===a.id);
+ if(derivation)return `${analysis(derivation)} = ${w.derived}। ${w.explanationPa}`;
+ const example=CP008_WORD_AUTHORITIES.find(x=>x.affixId===a.id&&x.derived!==w.derived);
+ return example?`${w.explanationPa} ਇਹੀ ${a.type==="PREFIX"?"ਅਗੇਤਰ":"ਪਿਛੇਤਰ"} ‘${example.derived}’ ਵਿੱਚ ਵੀ ਹੈ।`:w.explanationPa;
+}
 
 export function generateCP008F01(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Easy"],"F01");const i=ord(seed,CP008_PREFIX_WORDS.length),w=CP008_PREFIX_WORDS[i]!,a=affixById(w.affixId);
- return assemble({seed,difficulty,familyId:"F01",subtype:"PREFIX_IDENTIFICATION",stem:pickVariant([`‘${w.derived}’ ਸ਼ਬਦ ਵਿੱਚ ਅਗੇਤਰ ਕਿਹੜਾ ਹੈ?`,`ਸ਼ਬਦ ‘${w.derived}’ ਵਿੱਚ ਵਰਤਿਆ ਅਗੇਤਰ ਪਛਾਣੋ।`,`‘${w.derived}’ ਦੀ ਰਚਨਾ ਵਿੱਚ ਕਿਹੜਾ ਅਗੇਤਰ ਵਰਤਿਆ ਗਿਆ ਹੈ?`],i),correctAnswer:w.affix,distractors:affixDistractors(a),explanation:w.explanationPa,authorityIds:[a.id,w.id]});
+ return assemble({seed,difficulty,familyId:"F01",subtype:"PREFIX_IDENTIFICATION",stem:pickVariant([`‘${w.derived}’ ਸ਼ਬਦ ਵਿੱਚ ਅਗੇਤਰ ਕਿਹੜਾ ਹੈ?`,`ਸ਼ਬਦ ‘${w.derived}’ ਵਿੱਚ ਵਰਤਿਆ ਅਗੇਤਰ ਪਛਾਣੋ।`,`‘${w.derived}’ ਦੀ ਰਚਨਾ ਵਿੱਚ ਕਿਹੜਾ ਅਗੇਤਰ ਵਰਤਿਆ ਗਿਆ ਹੈ?`],i),correctAnswer:w.affix,distractors:affixDistractors(a),explanation:affixNote(w,a),authorityIds:[a.id,w.id]});
 }
 export function generateCP008F02(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Easy"],"F02");const i=ord(seed,CP008_SUFFIX_WORDS.length),w=CP008_SUFFIX_WORDS[i]!,a=affixById(w.affixId);
- return assemble({seed,difficulty,familyId:"F02",subtype:"SUFFIX_IDENTIFICATION",stem:pickVariant([`‘${w.derived}’ ਸ਼ਬਦ ਵਿੱਚ ਪਿਛੇਤਰ ਕਿਹੜਾ ਹੈ?`,`ਸ਼ਬਦ ‘${w.derived}’ ਵਿੱਚ ਵਰਤਿਆ ਪਿਛੇਤਰ ਪਛਾਣੋ।`,`‘${w.derived}’ ਦੀ ਰਚਨਾ ਵਿੱਚ ਕਿਹੜਾ ਪਿਛੇਤਰ ਵਰਤਿਆ ਗਿਆ ਹੈ?`],i),correctAnswer:w.affix,distractors:affixDistractors(a),explanation:w.explanationPa,authorityIds:[a.id,w.id]});
+ return assemble({seed,difficulty,familyId:"F02",subtype:"SUFFIX_IDENTIFICATION",stem:pickVariant([`‘${w.derived}’ ਸ਼ਬਦ ਵਿੱਚ ਪਿਛੇਤਰ ਕਿਹੜਾ ਹੈ?`,`ਸ਼ਬਦ ‘${w.derived}’ ਵਿੱਚ ਵਰਤਿਆ ਪਿਛੇਤਰ ਪਛਾਣੋ।`,`‘${w.derived}’ ਦੀ ਰਚਨਾ ਵਿੱਚ ਕਿਹੜਾ ਪਿਛੇਤਰ ਵਰਤਿਆ ਗਿਆ ਹੈ?`],i),correctAnswer:w.affix,distractors:affixDistractors(a),explanation:affixNote(w,a),authorityIds:[a.id,w.id]});
 }
 export function generateCP008F03(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Medium"],"F03");const i=ord(seed,CP008_DERIVATION_AUTHORITIES.length),d=CP008_DERIVATION_AUTHORITIES[i]!;
@@ -42,11 +51,15 @@ export function generateCP008F03(seed:number,difficulty:PunjabiDifficulty){
 export function generateCP008F04(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Medium"],"F04");const i=ord(seed,CP008_AFFIX_AUTHORITIES.length),a=CP008_AFFIX_AUTHORITIES[i]!;
  const labels=CP008_AFFIX_AUTHORITIES.filter(x=>x.id!==a.id).map(x=>x.functionLabelPa);
- return assemble({seed,difficulty,familyId:"F04",subtype:"AFFIX_FUNCTION",stem:pickVariant([`‘${a.affix}’ ${a.type==="PREFIX"?"ਅਗੇਤਰ":"ਪਿਛੇਤਰ"} ਆਮ ਤੌਰ ਤੇ ਕਿਹੜਾ ਭਾਵ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ?`,`ਦਿੱਤੇ ${a.type==="PREFIX"?"ਅਗੇਤਰ":"ਪਿਛੇਤਰ"} ‘${a.affix}’ ਦਾ ਢੁਕਵਾਂ ਕਾਰਜ-ਭਾਵ ਚੁਣੋ।`,`‘${a.affix}’ ਨਾਲ ਬਣੇ ਸ਼ਬਦਾਂ ਵਿੱਚ ਮੁੱਖ ਭਾਵ ਕਿਹੜਾ ਹੁੰਦਾ ਹੈ?`],i),correctAnswer:a.functionLabelPa,distractors:labels,explanation:`‘${a.affix}’ ${a.meaningPa}।`,authorityIds:[a.id]});
+ const word=CP008_WORD_AUTHORITIES.find(x=>x.affixId===a.id)!;
+ const name=a.type==="PREFIX"?"ਅਗੇਤਰ":"ਪਿਛੇਤਰ";
+ return assemble({seed,difficulty,familyId:"F04",subtype:"AFFIX_FUNCTION",
+  stem:`‘${word.derived}’ ਵਿੱਚ ‘${a.affix}’ ${name} ਕਿਹੜਾ ਭਾਵ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ?`,
+  correctAnswer:a.functionLabelPa,distractors:labels,explanation:`‘${a.affix}’ ${a.meaningPa} ਹੈ। ${affixNote(word,a)}`,authorityIds:[a.id,word.id]});
 }
 export function generateCP008F05(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Easy"],"F05");const i=ord(seed,CP008_WORD_AUTHORITIES.length),w=CP008_WORD_AUTHORITIES[i]!,a=affixById(w.affixId);
- return assemble({seed,difficulty,familyId:"F05",subtype:"VALID_AFFIX_WORD",stem:pickVariant([`ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ‘${a.affix}’ ${a.type==="PREFIX"?"ਅਗੇਤਰ":"ਪਿਛੇਤਰ"} ਨਾਲ ਬਣਿਆ ਸ਼ਬਦ ਕਿਹੜਾ ਹੈ?`,`ਕਿਹੜੇ ਸ਼ਬਦ ਵਿੱਚ ‘${a.affix}’ ਨੂੰ ${a.type==="PREFIX"?"ਅਗੇਤਰ":"ਪਿਛੇਤਰ"} ਵਜੋਂ ਵਰਤਿਆ ਗਿਆ ਹੈ?`,`‘${a.affix}’ ਨਾਲ ਬਣਿਆ ਸਹੀ ਸ਼ਬਦ ਚੁਣੋ।`],i),correctAnswer:w.derived,distractors:wordDistractors(w),explanation:w.explanationPa,authorityIds:[a.id,w.id]});
+ return assemble({seed,difficulty,familyId:"F05",subtype:"VALID_AFFIX_WORD",stem:pickVariant([`ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ‘${a.affix}’ ${a.type==="PREFIX"?"ਅਗੇਤਰ":"ਪਿਛੇਤਰ"} ਨਾਲ ਬਣਿਆ ਸ਼ਬਦ ਕਿਹੜਾ ਹੈ?`,`ਕਿਹੜੇ ਸ਼ਬਦ ਵਿੱਚ ‘${a.affix}’ ਨੂੰ ${a.type==="PREFIX"?"ਅਗੇਤਰ":"ਪਿਛੇਤਰ"} ਵਜੋਂ ਵਰਤਿਆ ਗਿਆ ਹੈ?`,`‘${a.affix}’ ਨਾਲ ਬਣਿਆ ਸਹੀ ਸ਼ਬਦ ਚੁਣੋ।`],i),correctAnswer:w.derived,distractors:wordDistractors(w),explanation:affixNote(w,a),authorityIds:[a.id,w.id]});
 }
 export function generateCP008F06(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Medium"],"F06");const i=ord(seed,CP008_DERIVATION_AUTHORITIES.length),d=CP008_DERIVATION_AUTHORITIES[i]!;
@@ -54,8 +67,16 @@ export function generateCP008F06(seed:number,difficulty:PunjabiDifficulty){
 }
 export function generateCP008F07(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Hard"],"F07");const cap=CP008_PREFIX_WORDS.length*CP008_SUFFIX_WORDS.length,r=ord(seed,cap),p=CP008_PREFIX_WORDS[Math.floor(r/CP008_SUFFIX_WORDS.length)]!,s=CP008_SUFFIX_WORDS[r%CP008_SUFFIX_WORDS.length]!;
- const correct=`${p.affix} — ${s.affix}`,combos:string[]=[];for(const pa of CP008_PREFIX_AFFIXES)for(const sa of CP008_SUFFIX_AFFIXES)combos.push(`${pa.affix} — ${sa.affix}`);
- return assemble({seed,difficulty,familyId:"F07",subtype:"DUAL_AFFIX_DIAGNOSIS",stem:pickVariant([`ਦੋਵੇਂ ਸ਼ਬਦਾਂ ਲਈ ਸਹੀ ਅਗੇਤਰ–ਪਿਛੇਤਰ ਜੋੜਾ ਚੁਣੋ।\n1. ${p.derived}\n2. ${s.derived}`,`ਪਹਿਲੇ ਸ਼ਬਦ ਦਾ ਅਗੇਤਰ ਅਤੇ ਦੂਜੇ ਸ਼ਬਦ ਦਾ ਪਿਛੇਤਰ ਦੋਵੇਂ ਸਹੀ ਪਛਾਣੋ।\n1. ${p.derived}\n2. ${s.derived}`,`ਹੇਠਲੇ ਦੋ ਸ਼ਬਦਾਂ ਦੀ ਮਿਲੀ-ਜੁਲੀ ਰਚਨਾ ਪਛਾਣੋ।\n‘${p.derived}’ + ‘${s.derived}’`],r),correctAnswer:correct,distractors:combos,explanation:`‘${p.derived}’ ਵਿੱਚ ‘${p.affix}’ ਅਗੇਤਰ ਹੈ ਅਤੇ ‘${s.derived}’ ਵਿੱਚ ‘${s.affix}’ ਪਿਛੇਤਰ ਹੈ।`,authorityIds:[p.affixId,p.id,s.affixId,s.id]});
+ const prefixes=CP008_PREFIX_AFFIXES.filter(x=>x.affix!==p.affix);
+ const suffixes=CP008_SUFFIX_AFFIXES.filter(x=>x.affix!==s.affix);
+ const altP=prefixes[r%prefixes.length]!.affix,altS=suffixes[r%suffixes.length]!.affix;
+ const combos=[`${altP} — ${s.affix}`,`${p.affix} — ${altS}`,`${altP} — ${altS}`];
+ return assemble({seed,difficulty,familyId:"F07",subtype:"DUAL_AFFIX_DIAGNOSIS",
+  stem:pickVariant([`‘${p.derived}’ ਦਾ ਅਗੇਤਰ ਅਤੇ ‘${s.derived}’ ਦਾ ਪਿਛੇਤਰ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।`,
+   `ਪਹਿਲੇ ਸ਼ਬਦ ਦਾ ਅਗੇਤਰ ਤੇ ਦੂਜੇ ਦਾ ਪਿਛੇਤਰ ਕਿਹੜਾ ਹੈ?\n1. ${p.derived}\n2. ${s.derived}`],r),
+  correctAnswer:`${p.affix} — ${s.affix}`,distractors:combos,
+  explanation:`${affixNote(p,affixById(p.affixId))}\n${affixNote(s,affixById(s.affixId))}`,
+  authorityIds:[p.affixId,p.id,s.affixId,s.id]});
 }
 const VERDICTS=["ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ","ਕੇਵਲ ਕਥਨ 1 ਸਹੀ ਹੈ","ਕੇਵਲ ਕਥਨ 2 ਸਹੀ ਹੈ","ਦੋਵੇਂ ਕਥਨ ਗਲਤ ਹਨ"] as const;
 function wrongAffix(a:CP008AffixAuthority){const pool=a.type==="PREFIX"?CP008_PREFIX_AFFIXES:CP008_SUFFIX_AFFIXES;return pool.find(x=>x.id!==a.id)!.affix;}
@@ -63,7 +84,7 @@ export function generateCP008F08(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Hard"],"F08");const pairCap=CP008_PREFIX_DERIVATIONS.length*CP008_SUFFIX_DERIVATIONS.length,cap=pairCap*4,r=ord(seed,cap),pattern=r%4,pair=Math.floor(r/4),p=CP008_PREFIX_DERIVATIONS[Math.floor(pair/CP008_SUFFIX_DERIVATIONS.length)]!,s=CP008_SUFFIX_DERIVATIONS[pair%CP008_SUFFIX_DERIVATIONS.length]!;
  const pa=affixById(p.affixId),sa=affixById(s.affixId),t1=pattern===0||pattern===1,t2=pattern===0||pattern===2;
  const claim1=`‘${p.derived}’ = ‘${t1?p.affix:wrongAffix(pa)}’ + ‘${p.root}’।`,claim2=`‘${s.derived}’ = ‘${s.root}’ + ‘${t2?s.affix:wrongAffix(sa)}’।`,correct=VERDICTS[pattern]!;
- return assemble({seed,difficulty,familyId:"F08",subtype:"DUAL_STATEMENT_VERIFICATION",stem:pickVariant([`ਕਥਨਾਂ ਦੀ ਸਹੀ ਸਥਿਤੀ ਚੁਣੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,`ਹੇਠਲੇ ਦੋ ਸ਼ਬਦ-ਨਿਖੇੜਾਂ ਨੂੰ ਪਰਖੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,`ਕਿਹੜਾ ਵਿਕਲਪ ਦੋਵੇਂ ਕਥਨਾਂ ਬਾਰੇ ਸਹੀ ਹੈ?\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`],r),correctAnswer:correct,distractors:VERDICTS,explanation:`ਸਹੀ ਨਿਖੇੜ: ${analysis(p)} = ${p.derived}; ${analysis(s)} = ${s.derived}। ਇਸ ਲਈ ${correct}।`,authorityIds:[p.affixId,p.id,s.affixId,s.id]});
+ return assemble({seed,difficulty,familyId:"F08",subtype:"DUAL_STATEMENT_VERIFICATION",stem:pickVariant([`ਕਥਨਾਂ ਦੀ ਸਹੀ ਸਥਿਤੀ ਚੁਣੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,`ਹੇਠਲੇ ਦੋ ਸ਼ਬਦ-ਨਿਖੇੜਾਂ ਨੂੰ ਪਰਖੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,`ਕਿਹੜਾ ਵਿਕਲਪ ਦੋਵੇਂ ਕਥਨਾਂ ਬਾਰੇ ਸਹੀ ਹੈ?\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`],r),correctAnswer:correct,distractors:VERDICTS,explanation:`ਕਥਨ 1 ${t1?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। ${analysis(p)} = ${p.derived}।\nਕਥਨ 2 ${t2?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। ${analysis(s)} = ${s.derived}।`,authorityIds:[p.affixId,p.id,s.affixId,s.id]});
 }
 export const CP008_FAMILIES=[
  {familyId:"F01",subtype:"PREFIX_IDENTIFICATION",targetDifficulties:["Easy"] as PunjabiDifficulty[],semanticCapacity:CP008_PREFIX_WORDS.length,generate:generateCP008F01},

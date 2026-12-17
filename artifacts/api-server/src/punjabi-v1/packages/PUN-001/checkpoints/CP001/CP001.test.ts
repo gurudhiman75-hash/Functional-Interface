@@ -75,6 +75,7 @@ const sampleSizes: Record<string, number> = {
   F10: 500,
   F11: 2000,
   F12: 1500,
+  F13: 12, F14: 14, F15: 30, F16: 2000, F17: 561, F18: 1000, F19: 1820,
 };
 
 const globalFingerprints = new Set<string>();
@@ -114,7 +115,7 @@ assert.equal(breadth.vowelCarrierCount, 3);
 assert.equal(breadth.lagaCount, 10);
 assert.equal(breadth.lagakharCount, 3);
 assert.equal(breadth.duttCount, 3);
-assert.equal(breadth.familyCount, 12);
+assert.equal(breadth.familyCount, 19);
 assert(breadth.capacities.F11 > 9_600_000);
 assert(breadth.totalSemanticCapacity > 9_700_000);
 

@@ -100,25 +100,20 @@ function wrongClassLabel(item:SentenceClassificationItem,seed:number){
 
 function classLabel(item:SentenceClassificationItem){return `${item.structureType} — ${item.functionType}`;}
 function structureReason(item:SentenceClassificationItem){
- if(item.structureType==="ਸਧਾਰਨ ਵਾਕ")return "ਬਣਤਰ ਪੱਖੋਂ ਇਹ ਸਧਾਰਨ ਵਾਕ ਹੈ, ਕਿਉਂਕਿ ਇਸ ਵਿੱਚ ਇੱਕ ਮੁੱਖ ਸੁਤੰਤਰ ਵਾਕੀ ਇਕਾਈ ਹੈ।";
- if(item.structureType==="ਸੰਯੁਕਤ ਵਾਕ")return "ਬਣਤਰ ਪੱਖੋਂ ਇਹ ਸੰਯੁਕਤ ਵਾਕ ਹੈ, ਕਿਉਂਕਿ ਇਸ ਵਿੱਚ ਦੋ ਸੁਤੰਤਰ ਉਪਵਾਕ ਸਮਾਨ ਯੋਜਕ ਨਾਲ ਜੁੜੇ ਹਨ।";
- return "ਬਣਤਰ ਪੱਖੋਂ ਇਹ ਮਿਸ਼ਰਤ ਵਾਕ ਹੈ, ਕਿਉਂਕਿ ਮੁੱਖ ਉਪਵਾਕ ਨਾਲ ਇੱਕ ਅਧੀਨ ਉਪਵਾਕ ਜੁੜਿਆ ਹੈ।";
+ if(item.structureType==="ਸਧਾਰਨ ਵਾਕ")return "ਇਸ ਵਿੱਚ ਇੱਕੋ ਸੁਤੰਤਰ ਉਪਵਾਕ ਹੈ। ਇਸ ਲਈ ਬਣਤਰ ਸਧਾਰਨ ਹੈ।";
+ if(item.structureType==="ਸੰਯੁਕਤ ਵਾਕ")return "ਦੋਵੇਂ ਹਿੱਸੇ ਵੱਖੋ-ਵੱਖ ਵੀ ਪੂਰਾ ਅਰਥ ਦਿੰਦੇ ਹਨ। ਯੋਜਕ ਨਾਲ ਜੁੜ ਕੇ ਇਹ ਸੰਯੁਕਤ ਵਾਕ ਬਣਾਉਂਦੇ ਹਨ।";
+ return "ਇੱਕ ਹਿੱਸਾ ਪੂਰੇ ਅਰਥ ਲਈ ਮੁੱਖ ਉਪਵਾਕ ਉੱਤੇ ਨਿਰਭਰ ਹੈ। ਇਸ ਲਈ ਇਹ ਮਿਸ਼ਰਤ ਵਾਕ ਹੈ।";
 }
 function functionReason(item:SentenceClassificationItem){
- if(item.functionType==="ਹਾਂ-ਵਾਚਕ ਵਾਕ")return "ਕਾਰਜ ਪੱਖੋਂ ਇਹ ਹਾਂ-ਵਾਚਕ ਵਾਕ ਹੈ, ਕਿਉਂਕਿ ਵਾਕ ਕਿਸੇ ਗੱਲ ਨੂੰ ਸਵੀਕਾਰਾਤਮਕ ਰੂਪ ਵਿੱਚ ਦੱਸਦਾ ਹੈ।";
- if(item.functionType==="ਨਾਂਹ-ਵਾਚਕ ਵਾਕ")return "ਕਾਰਜ ਪੱਖੋਂ ਇਹ ਨਾਂਹ-ਵਾਚਕ ਵਾਕ ਹੈ, ਕਿਉਂਕਿ ਵਾਕ ਵਿੱਚ ਨਕਾਰ ਜਾਂ ਮਨਾਹੀ ਦਾ ਭਾਵ ਹੈ।";
- if(item.functionType==="ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ")return "ਕਾਰਜ ਪੱਖੋਂ ਇਹ ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ ਹੈ, ਕਿਉਂਕਿ ਇਸ ਵਿੱਚ ਜਾਣਕਾਰੀ ਲਈ ਪ੍ਰਸ਼ਨ ਪੁੱਛਿਆ ਗਿਆ ਹੈ।";
- if(item.functionType==="ਹੁਕਮੀ ਵਾਕ")return "ਕਾਰਜ ਪੱਖੋਂ ਇਹ ਹੁਕਮੀ ਵਾਕ ਹੈ, ਕਿਉਂਕਿ ਇਸ ਵਿੱਚ ਹੁਕਮ, ਬੇਨਤੀ, ਸਲਾਹ ਜਾਂ ਹਦਾਇਤ ਦਿੱਤੀ ਗਈ ਹੈ।";
- return "ਕਾਰਜ ਪੱਖੋਂ ਇਹ ਵਿਸਮਈ ਵਾਕ ਹੈ, ਕਿਉਂਕਿ ਇਸ ਵਿੱਚ ਹੈਰਾਨੀ, ਖ਼ੁਸ਼ੀ, ਦੁੱਖ ਜਾਂ ਹੋਰ ਤੀਬਰ ਭਾਵ ਪ੍ਰਗਟ ਹੁੰਦਾ ਹੈ।";
+ return `${item.functionType}। ${item.functionReasonPa}`;
 }
 
 export function generateCP013F01(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Medium"],"F01");
  const i=ord(seed,CP013_CLASSIFICATION_ITEMS.length),a=CP013_CLASSIFICATION_ITEMS[i]!,correct=classLabel(a);
- const candidates:string[]=[];
- for(const structure of STRUCTURES)for(const fn of FUNCTIONS){
-  const v=`${structure} — ${fn}`; if(v!==correct)candidates.push(v);
- }
+ const structure=STRUCTURES.filter(x=>x!==a.structureType)[i%2]!;
+ const fn=FUNCTIONS.filter(x=>x!==a.functionType)[i%4]!;
+ const candidates=[`${structure} — ${a.functionType}`,`${a.structureType} — ${fn}`,`${structure} — ${fn}`];
  return assemble({
   seed,difficulty,familyId:"F01",subtype:"COMBINED_STRUCTURE_FUNCTION_CLASSIFICATION",
   stem:pickVariant([
@@ -137,8 +132,8 @@ export function generateCP013F02(seed:number,difficulty:PunjabiDifficulty){
   seed,difficulty,familyId:"F02",subtype:"FUNCTION_CLASSIFICATION",
   stem:pickVariant([
    `ਕਾਰਜ ਪੱਖੋਂ ਵਾਕ “${a.sentencePa}” ਦੀ ਕਿਸਮ ਕਿਹੜੀ ਹੈ?`,
-   `“${a.sentencePa}” ਕਿਹੜੀ ਕਾਰਜਕ ਕਿਸਮ ਦਾ ਵਾਕ ਹੈ?`,
-   `ਦਿੱਤੇ ਵਾਕ ਦਾ ਕਾਰਜ ਪੱਖੋਂ ਸਹੀ ਵਰਗ ਚੁਣੋ।\n${a.sentencePa}`
+   `“${a.sentencePa}”\nਇਹ ਵਾਕ ਕਾਰਜ ਪੱਖੋਂ ਕਿਸ ਕਿਸਮ ਦਾ ਹੈ?`,
+   `ਵਾਕ ਦਾ ਭਾਵ ਸਮਝ ਕੇ ਇਸ ਦੀ ਕਿਸਮ ਚੁਣੋ।\n${a.sentencePa}`
   ],i),
   correctAnswer:a.functionType,distractors:FUNCTIONS.filter(x=>x!==a.functionType),explanation:functionReason(a),authorityIds:[a.id]
  });
@@ -231,10 +226,8 @@ export function generateCP013F08(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Hard"],"F08");
  const {r,first,second}=orderedClassificationPair(seed);
  const correct=`${classLabel(first)} | ${classLabel(second)}`;
- const allLabels:string[]=[];
- for(const s1 of STRUCTURES)for(const f1 of FUNCTIONS)for(const s2 of STRUCTURES)for(const f2 of FUNCTIONS){
-  const value=`${s1} — ${f1} | ${s2} — ${f2}`; if(value!==correct)allLabels.push(value);
- }
+ const left=wrongClassLabel(first,r+3),right=wrongClassLabel(second,r+11);
+ const allLabels=[`${classLabel(first)} | ${right}`,`${left} | ${classLabel(second)}`,`${left} | ${right}`];
  return assemble({
   seed,difficulty,familyId:"F08",subtype:"DUAL_STRUCTURAL_ANALYSIS",
   stem:pickVariant([
@@ -243,7 +236,7 @@ export function generateCP013F08(seed:number,difficulty:PunjabiDifficulty){
    `ਹੇਠਲੇ ਦੋ ਵਾਕਾਂ ਦਾ ਪੂਰਾ ਵਿਆਕਰਨਕ ਵਰਗੀਕਰਨ ਕਰੋ।\n1. ${first.sentencePa}\n2. ${second.sentencePa}`
   ],r),
   correctAnswer:correct,distractors:allLabels,
-  explanation:`ਪਹਿਲਾ ਵਾਕ ‘${first.structureType}’ ਅਤੇ ‘${first.functionType}’ ਹੈ; ਦੂਜਾ ਵਾਕ ‘${second.structureType}’ ਅਤੇ ‘${second.functionType}’ ਹੈ।`,
+  explanation:`1. ${structureReason(first)} ${functionReason(first)}\n2. ${structureReason(second)} ${functionReason(second)}`,
   authorityIds:[first.id,second.id]
  });
 }
@@ -297,7 +290,7 @@ export function generateCP013F11(seed:number,difficulty:PunjabiDifficulty){
    `ਵਾਕ-ਵਰਗੀਕਰਨ ਅਤੇ ਵਾਕ-ਸ਼ੁੱਧੀ ਬਾਰੇ ਦੋਵੇਂ ਕਥਨਾਂ ਨੂੰ ਪਰਖੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`
   ],r),
   correctAnswer:VERDICTS[pattern]!,distractors:VERDICTS,
-  explanation:`ਪਹਿਲੇ ਵਾਕ ਦਾ ਸਹੀ ਵਰਗੀਕਰਨ ‘${classLabel(first)}’ ਹੈ। ਦੂਜੇ ਵਾਕ ਦਾ ਸ਼ੁੱਧ ਰੂਪ “${second.correctSentence}” ਹੈ। ਇਸ ਲਈ ${VERDICTS[pattern]}।`,
+  explanation:`ਕਥਨ 1 ${t1?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। ${structureReason(first)} ${functionReason(first)}\nਕਥਨ 2 ${t2?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। “${second.correctSentence}” ${second.explanationPa}`,
   authorityIds:[first.id,second.id]
  });
 }

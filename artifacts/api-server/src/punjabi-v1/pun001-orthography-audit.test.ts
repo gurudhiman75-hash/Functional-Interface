@@ -6,6 +6,7 @@
 import assert from "node:assert/strict";
 import { writeFileSync, mkdirSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
+import { addedFamilies } from "./packages/PUN-001/checkpoints/expansion";
 import { CP001_FAMILIES } from "./packages/PUN-001/checkpoints/CP001";
 import { CP002_FAMILIES } from "./packages/PUN-001/checkpoints/CP002";
 import { CP003_FAMILIES } from "./packages/PUN-001/checkpoints/CP003";
@@ -57,7 +58,7 @@ function screen(cp:string,family:string,seed:number,field:string,value:string, a
 }
 for (let cpIdx=0;cpIdx<cpFamilies.length;cpIdx++){
  const cp="CP"+String(cpIdx+1).padStart(3,"0");
- const families=cpFamilies[cpIdx];
+ const families=[...cpFamilies[cpIdx]!,...addedFamilies(cp)];
  for(const family of families) {
    report.checkedFamilies++;
    for(const difficulty of family.targetDifficulties) {
@@ -78,7 +79,7 @@ for (let cpIdx=0;cpIdx<cpFamilies.length;cpIdx++){
    }
  }
 }
-assert.equal(report.checkedFamilies,133,"All 133 PUN-001 families must be scanned");
+assert.equal(report.checkedFamilies,153,"All 153 PUN-001 families must be scanned");
 for(const a of CP001_WORD_AUTHORITIES) {
  report.checkedCp001Words++;
  if(a.kind!=="LAGA" || a.targetNamePa!=="ਮੁਕਤਾ")
@@ -116,6 +117,7 @@ for(let i=1;i<=14;i++){
  const cp="CP"+String(i).padStart(3,"0");
  scanSourceDir(join("src/punjabi-v1/packages/PUN-001/checkpoints",cp),cp);
 }
+scanSourceDir("src/punjabi-v1/packages/PUN-001/checkpoints/expansion","EXPANSION");
 mkdirSync("dist/punjabi-v1",{recursive:true});
 writeFileSync("dist/punjabi-v1/pun001-orthography-audit.json",JSON.stringify(report,null,2)+"\n");
 console.log(JSON.stringify({families:report.checkedFamilies,generatedQuestions:report.checkedGeneratedQuestions,cp001Words:report.checkedCp001Words,cp002CanonicalWords:report.checkedCp002CanonicalWords,sourceFiles:report.scannedSourceFiles,sourceBytes:report.scannedSourceBytes,warningCount:report.warnings.length},null,2));

@@ -145,6 +145,32 @@ function directNumberStem(word: string, target: "ਇਕਵਚਨ" | "ਬਹੁ�
   ], selector);
 }
 
+// Direct plural in a complete clause distinguishes the oblique form.
+const pluralPractice: Record<string, [string, string, string, string]> = {
+  "ਪੁਸਤਕ": ["ਮੇਜ਼ ਉੱਤੇ ਤਿੰਨ ___ ਪਈਆਂ ਹਨ।", "ਪੁਸਤਕ", "ਪੁਸਤਕਾਂ ਦੀ", "ਪੁਸਤਕਾਂ ਨੂੰ"],
+  "ਕਿਤਾਬ": ["ਮੇਰੇ ਕੋਲ ਦੋ ___ ਹਨ।", "ਕਿਤਾਬ", "ਕਿਤਾਬਾਂ ਨੂੰ", "ਕਿਤਾਬਾਂ ਦਾ"],
+  "ਮੁੰਡਾ": ["ਤਿੰਨ ___ ਖੇਡ ਰਹੇ ਹਨ।", "ਮੁੰਡਾ", "ਮੁੰਡਿਆਂ", "ਮੁੰਡੀਆਂ"],
+  "ਕਮਰਾ": ["ਮਕਾਨ ਵਿੱਚ ਚਾਰ ___ ਹਨ।", "ਕਮਰਾ", "ਕਮਰਿਆਂ", "ਕਮਰਾਂ"],
+  "ਘੋੜਾ": ["ਮੈਦਾਨ ਵਿੱਚ ਦੋ ___ ਦੌੜ ਰਹੇ ਹਨ।", "ਘੋੜਾ", "ਘੋੜਿਆਂ", "ਘੋੜਿਆਂ ਨੂੰ"],
+  "ਬੱਚਾ": ["ਦੋ ___ ਕਹਾਣੀ ਸੁਣ ਰਹੇ ਹਨ।", "ਬੱਚਾ", "ਬੱਚਿਆਂ", "ਬੱਚਿਆਂ ਨੂੰ"],
+  "ਦਰਵਾਜ਼ਾ": ["ਹਾਲ ਦੇ ਦੋ ___ ਖੁੱਲ੍ਹੇ ਹਨ।", "ਦਰਵਾਜ਼ਾ", "ਦਰਵਾਜ਼ਿਆਂ", "ਦਰਵਾਜ਼ਿਆਂ ਦੇ"],
+  "ਕੁੜੀ": ["ਚਾਰ ___ ਗੀਤ ਗਾ ਰਹੀਆਂ ਹਨ।", "ਕੁੜੀ", "ਕੁੜੀਆਂ ਨੇ", "ਕੁੜੀਏ"],
+  "ਕੁਰਸੀ": ["ਕਮਰੇ ਵਿੱਚ ਛੇ ___ ਪਈਆਂ ਹਨ।", "ਕੁਰਸੀ", "ਕੁਰਸੀਆਂ ਨੂੰ", "ਕੁਰਸੀਏ"],
+  "ਨਦੀ": ["ਇੱਥੇ ਦੋ ___ ਮਿਲਦੀਆਂ ਹਨ।", "ਨਦੀ", "ਨਦੀਆਂ ਨੂੰ", "ਨਦੀਏ"],
+  "ਗਾਂ": ["ਦੋ ___ ਘਾਹ ਚਰ ਰਹੀਆਂ ਹਨ।", "ਗਾਂ", "ਗਾਵਾਂ ਨੂੰ", "ਗਾਵਾਂ ਨੇ"],
+  "ਥਾਂ": ["ਹਾਲ ਵਿੱਚ ਦੋ ___ ਖ਼ਾਲੀ ਹਨ।", "ਥਾਂ", "ਥਾਵਾਂ ਨੂੰ", "ਥਾਵਾਂ ਦੀ"],
+};
+function numberNote(pair: (typeof CP004_NUMBER_PAIRS)[number]) {
+  const {singular:s, plural:p} = pair;
+  const example = `ਇੱਕ ${s} — ਦੋ ${p}।`;
+  if (s === p) return `${example} ਗਿਣਤੀ ਬਦਲੀ ਹੈ ਪਰ ਨਾਂਵ ਦਾ ਰੂਪ ਉਹੀ ਹੈ।`;
+  if (p === s + "ਾਂ") return `${example} ‘${s}’ ਦੇ ਅੰਤ ਵਿੱਚ ਕੰਨਾ ਤੇ ਬਿੰਦੀ ਲੱਗਦੇ ਹਨ।`;
+  if (p === s + "ਆਂ") return `${example} ‘${s}’ ਨਾਲ ‘ਆਂ’ ਜੋੜ ਕੇ ‘${p}’ ਬਣਦਾ ਹੈ।`;
+  if (s.endsWith("ਾ") && p === s.slice(0,-1) + "ੇ") return `${example} ਅੰਤਲੇ ਕੰਨੇ ਦੀ ਥਾਂ ਲਾਂ ਲੱਗਦੀ ਹੈ।`;
+  if (p.endsWith("ਵਾਂ")) return `${example} ਬਹੁਵਚਨ ਵਿੱਚ ਅੰਤਲਾ ਹਿੱਸਾ ‘ਵਾਂ’ ਹੈ।`;
+  return `${example} ਵਚਨ ਬਦਲਣ ਵੇਲੇ ਸ਼ਬਦ ਦੇ ਵਿਚਕਾਰਲੀ ਬਿੰਦੀ ਹਟ ਜਾਂਦੀ ਹੈ।`;
+}
+
 export function generateCP004F01(seed: number, difficulty: PunjabiDifficulty): PunjabiGeneratedQuestion {
   requireDifficulty(difficulty, "Easy", "F01");
   const rank = ordinal(seed, CP004_TRANSFORM_SAFE_GENDER_PAIRS.length * 2);
@@ -166,7 +192,8 @@ export function generateCP004F02(seed: number, difficulty: PunjabiDifficulty): P
   requireDifficulty(difficulty, "Easy", "F02");
   const index = ordinal(seed, CP004_GENDER_PAIRS.length);
   const pair = CP004_GENDER_PAIRS[index]!;
-  const distractors = sameDomainGenderPairs(pair).map((other) => `${pair.masculine} — ${other.feminine}`);
+  const peers = sameDomainGenderPairs(pair);
+  const distractors = peers.map((other,i) => `${other.masculine} — ${peers[(i+1)%peers.length]!.feminine}`);
   const stem = variant([
     "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਸਹੀ ਲਿੰਗ-ਜੋੜਾ ਚੁਣੋ।",
     "ਕਿਹੜਾ ਲਿੰਗ-ਜੋੜਾ ਸਹੀ ਹੈ?",
@@ -204,7 +231,7 @@ export function generateCP004F03(seed: number, difficulty: PunjabiDifficulty): P
     stem,
     correctAnswer: `${masculinePair.masculine} — ${wrongFeminine.feminine}`,
     distractors,
-    explanation: `‘${masculinePair.masculine}’ ਦਾ ਸਹੀ ਇਸਤਰੀ ਲਿੰਗ ‘${masculinePair.feminine}’ ਹੈ।`,
+    explanation: `‘${masculinePair.masculine}’ ਇਸਤਰੀ ਲਿੰਗ ਵਿੱਚ ‘${masculinePair.feminine}’ ਬਣਦਾ ਹੈ। ‘${wrongFeminine.feminine}’ ਦਾ ਪੁਲਿੰਗ ‘${wrongFeminine.masculine}’ ਹੈ।`,
     authorityIds: [masculinePair.id, wrongFeminine.id],
   });
 }
@@ -215,10 +242,10 @@ export function generateCP004F04(seed: number, difficulty: PunjabiDifficulty): P
   const pair = CP004_DIRECT_NUMBER_PAIRS[index]!;
   return assemble({
     seed, difficulty, familyId: "F04", subtype: "SINGULAR_TO_PLURAL",
-    stem: directNumberStem(pair.singular, "ਬਹੁਵਚਨ", index),
+    stem: pluralPractice[pair.singular] ? `‘${pair.singular}’ ਦਾ ਢੁਕਵਾਂ ਬਹੁਵਚਨ ਚੁਣ ਕੇ ਵਾਕ ਪੂਰਾ ਕਰੋ।\n${pluralPractice[pair.singular]![0]}` : directNumberStem(pair.singular, "ਬਹੁਵਚਨ", index),
     correctAnswer: pair.plural,
-    distractors: numberDistractors(pair, "plural"),
-    explanation: `‘${pair.singular}’ ਦਾ ਬਹੁਵਚਨ ‘${pair.plural}’ ਹੈ।`,
+    distractors: pluralPractice[pair.singular]?.slice(1) ?? numberDistractors(pair, "plural"),
+    explanation: numberNote(pair),
     authorityIds: [pair.id],
   });
 }
@@ -232,7 +259,7 @@ export function generateCP004F05(seed: number, difficulty: PunjabiDifficulty): P
     stem: directNumberStem(pair.plural, "ਇਕਵਚਨ", index + 2),
     correctAnswer: pair.singular,
     distractors: numberDistractors(pair, "singular"),
-    explanation: `‘${pair.plural}’ ਦਾ ਇਕਵਚਨ ‘${pair.singular}’ ਹੈ।`,
+    explanation: numberNote(pair),
     authorityIds: [pair.id],
   });
 }
@@ -241,7 +268,8 @@ export function generateCP004F06(seed: number, difficulty: PunjabiDifficulty): P
   requireDifficulty(difficulty, "Medium", "F06");
   const index = ordinal(seed, CP004_NUMBER_PAIRS.length);
   const pair = CP004_NUMBER_PAIRS[index]!;
-  const distractors = sameRuleNumberPairs(pair).map((other) => `${pair.singular} — ${other.plural}`);
+  const peers = sameRuleNumberPairs(pair);
+  const distractors = peers.map((other,i) => `${other.singular} — ${peers[(i+1)%peers.length]!.plural}`);
   const stem = variant([
     "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਸਹੀ ਇਕਵਚਨ-ਬਹੁਵਚਨ ਜੋੜਾ ਚੁਣੋ।",
     "ਕਿਹੜਾ ਇਕਵਚਨ-ਬਹੁਵਚਨ ਜੋੜਾ ਸਹੀ ਹੈ?",
@@ -253,7 +281,7 @@ export function generateCP004F06(seed: number, difficulty: PunjabiDifficulty): P
     stem,
     correctAnswer: `${pair.singular} — ${pair.plural}`,
     distractors,
-    explanation: `‘${pair.singular}’ ਦਾ ਬਹੁਵਚਨ ‘${pair.plural}’ ਹੈ।`,
+    explanation: numberNote(pair),
     authorityIds: [pair.id],
   });
 }
@@ -284,11 +312,13 @@ export function generateCP004F08(seed: number, difficulty: PunjabiDifficulty): P
   const context = CP004_AGREEMENT_CONTEXTS[Math.floor(rank / 4)]!;
   const wrongIndex = rank % 4;
   const wrong = context.incorrect[wrongIndex]!;
+  // Some error sentences are shared by singular and plural exercises.
+  const subject = context.correct.split(/\s+/u).slice(0,context.correct.startsWith("ਮੇ")?2:1).join(" ");
   const stem = variant([
-    `ਹੇਠਲੇ ਵਾਕ ਦਾ ਸਹੀ ਰੂਪ ਚੁਣੋ:\n‘${wrong}’`,
-    `ਦਿੱਤੇ ਵਾਕ ਨੂੰ ਠੀਕ ਕਰਕੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ:\n‘${wrong}’`,
-    `ਹੇਠ ਦਿੱਤੇ ਵਾਕ ਦਾ ਸਹੀ ਰੂਪ ਕਿਹੜਾ ਹੈ?\n‘${wrong}’`,
-    `ਇਸ ਵਾਕ ਵਿੱਚ ਲਿੰਗ-ਵਚਨ ਦਾ ਮਿਲਾਪ ਠੀਕ ਕਰਕੇ ਸਹੀ ਰੂਪ ਚੁਣੋ:\n‘${wrong}’`,
+    `‘${wrong}’\nਵਾਕ ਦਾ ਕਰਤਾ ‘${subject}’ ਰੱਖ ਕੇ ਸਹੀ ਵਾਕ ਚੁਣੋ।`,
+    `ਕਰਤਾ ‘${subject}’ ਹੋਵੇ ਤਾਂ ਇਸ ਵਾਕ ਦਾ ਸ਼ੁੱਧ ਰੂਪ ਕਿਹੜਾ ਹੈ?\n‘${wrong}’`,
+    `‘${wrong}’\n‘${subject}’ ਅਨੁਸਾਰ ਵਾਕ ਵਿੱਚ ਲਿੰਗ ਤੇ ਵਚਨ ਦਾ ਮੇਲ ਠੀਕ ਕਰੋ।`,
+    `ਹੇਠਲੇ ਵਾਕ ਨੂੰ ‘${subject}’ ਨਾਲ ਸ਼ੁਰੂ ਕਰ ਕੇ ਸ਼ੁੱਧ ਰੂਪ ਚੁਣੋ।\n‘${wrong}’`,
   ], rank);
   return assemble({
     seed, difficulty, familyId: "F08", subtype: "AGREEMENT_ERROR_CORRECTION",
@@ -323,17 +353,13 @@ export function generateCP004F09(seed: number, difficulty: PunjabiDifficulty): P
   const firstStatement = firstTrue ? first.correct : first.incorrect[ordinal(seed + firstIndex, 4)]!;
   const secondStatement = secondTrue ? second.correct : second.incorrect[ordinal(seed + secondIndex + 7, 4)]!;
   const correctIndex = truthMode === 0 ? 0 : truthMode === 1 ? 1 : truthMode === 2 ? 2 : 3;
-  const explanation = firstTrue && secondTrue
-    ? "ਦੋਵੇਂ ਕਥਨਾਂ ਵਿੱਚ ਲਿੰਗ ਅਤੇ ਵਚਨ ਦਾ ਮਿਲਾਪ ਸਹੀ ਹੈ।"
-    : firstTrue
-      ? "ਪਹਿਲੇ ਕਥਨ ਵਿੱਚ ਮਿਲਾਪ ਸਹੀ ਹੈ, ਪਰ ਦੂਜੇ ਵਿੱਚ ਲਿੰਗ ਜਾਂ ਵਚਨ ਦਾ ਮਿਲਾਪ ਗਲਤ ਹੈ।"
-      : secondTrue
-        ? "ਦੂਜੇ ਕਥਨ ਵਿੱਚ ਮਿਲਾਪ ਸਹੀ ਹੈ, ਪਰ ਪਹਿਲੇ ਵਿੱਚ ਲਿੰਗ ਜਾਂ ਵਚਨ ਦਾ ਮਿਲਾਪ ਗਲਤ ਹੈ।"
-        : "ਦੋਵੇਂ ਕਥਨਾਂ ਵਿੱਚ ਲਿੰਗ ਜਾਂ ਵਚਨ ਦੇ ਮਿਲਾਪ ਦੀ ਗਲਤੀ ਹੈ।";
+  const feedback = (n: number, ok: boolean, row: typeof first) =>
+    `ਕਥਨ ${n} ${ok ? "ਸਹੀ" : "ਗ਼ਲਤ"} ਹੈ। ${ok ? "" : `ਸਹੀ ਵਾਕ ਹੈ “${row.correct}” `}${row.principlePa}`;
+  const explanation = `${feedback(1,firstTrue,first)}\n${feedback(2,secondTrue,second)}`;
   const instruction = variant([
-    "ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।",
+    "ਕਿਹੜੇ ਕਥਨ ਵਿੱਚ ਲਿੰਗ ਤੇ ਵਚਨ ਦਾ ਮੇਲ ਸਹੀ ਹੈ?",
     "ਦੋਵੇਂ ਕਥਨਾਂ ਨੂੰ ਪੜ੍ਹ ਕੇ ਠੀਕ ਵਿਕਲਪ ਚੁਣੋ।",
-    "ਕਥਨਾਂ ਦੀ ਸਹੀਤਾ ਅਨੁਸਾਰ ਜਵਾਬ ਚੁਣੋ।",
+    "ਦੋਵਾਂ ਵਾਕਾਂ ਵਿੱਚ ਨਾਂਵ ਅਤੇ ਕਿਰਿਆ ਦਾ ਮੇਲ ਪਰਖੋ।",
   ], rank);
   return assemble({
     seed, difficulty, familyId: "F09", subtype: "STATEMENT_PAIR_CORRECTNESS",
