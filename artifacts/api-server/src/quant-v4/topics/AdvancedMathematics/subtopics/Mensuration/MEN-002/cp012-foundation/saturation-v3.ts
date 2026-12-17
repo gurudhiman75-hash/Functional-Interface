@@ -60,7 +60,7 @@ function hash(text:string) {
   return h>>>0;
 }
 function pick<T>(seed:string, values:readonly T[]):T { return values[hash(seed)%values.length]!; }
-function scale(seed:string){ return 1+(hash(`${seed}:scale`)%4); }
+function scale(seed:string){ return 1+(hash(`${seed}:scale`)%7); }
 function correctIndex(seed:string,id:MenCp012SaturationV3Id){const m=/(\d+)$/.exec(seed);return m?Number(m[1])%4:hash(`${id}:${seed}:pos`)%4;}
 function tidy(n:number,digits=4){return n.toFixed(digits).replace(/0+$/,'').replace(/\.$/,'');}
 function gcd(a:number,b:number){a=Math.abs(a);b=Math.abs(b);while(b){[a,b]=[b,a%b];}return a||1;}

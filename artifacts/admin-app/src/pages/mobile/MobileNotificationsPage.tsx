@@ -1,3 +1,5 @@
+import { emptyAlert, type StoryAlert } from "../../../../api-server/src/shared/notification-copy";
+import { StoryNotificationEditor } from "./StoryNotificationEditor";
 import { useEffect, useMemo, useState } from 'react';
 import { Bell, CalendarClock, Copy, Plus, RefreshCw, Save, Send, Smartphone, XCircle } from 'lucide-react';
 
@@ -14,7 +16,7 @@ import { Textarea } from '@/components/ui/textarea';
 import { getFirebaseAuth } from '@/integrations/firebase';
 
 const apiBase=((import.meta.env.VITE_API_URL as string|undefined)?.trim()||'/api').replace(/\/$/,'');
-type Audience={languageCodes:string[];examIds:string[]};
+type Audience={languageCodes:string[];examIds:string[];storyAlert?:StoryAlert};
 type Campaign={id:string;title:string;body:string;imageUrl:string;destinationType:string;destinationValue:string;audience:Partial<Audience>;status:string;scheduledAt:string|null;sentAt:string|null;deliveryCount:number;sentCount:number;failedCount:number;openedCount:number;deliveredUsers:number;createdAt:string;updatedAt:string};
 type ManagedPage={id:string;slug:string;title:string;isActive:boolean};
 type Exam={id:string;code:string;name:string;familyName:string};
@@ -23,13 +25,16 @@ type Data={campaigns:Campaign[];deviceSummary:{activeDevices:number;reachableUse
 type Draft={id?:string;title:string;body:string;imageUrl:string;destinationType:string;destinationValue:string;status:string;scheduledAt:string;audience:Audience};
 const LANGUAGES=[{code:'en',label:'English'},{code:'hi',label:'Hindi'},{code:'pa',label:'Punjabi'}];
 function blank():Draft{return{title:'',body:'',imageUrl:'',destinationType:'none',destinationValue:'',status:'draft',scheduledAt:'',audience:{languageCodes:[],examIds:[]}};}
-function audienceOf(value:Partial<Audience>|undefined):Audience{return{languageCodes:Array.isArray(value?.languageCodes)?value!.languageCodes!:[],examIds:Array.isArray(value?.examIds)?value!.examIds!:[]};}
+function audienceOf(value:Partial<Audience>|undefined):Audience{return{...(value?.storyAlert ? {storyAlert:value.storyAlert} : {}),languageCodes:Array.isArray(value?.languageCodes)?value!.languageCodes!:[],examIds:Array.isArray(value?.examIds)?value!.examIds!:[]};}
 function openRate(c:Campaign){return c.deliveredUsers>0?((c.openedCount/c.deliveredUsers)*100).toFixed(1)+'%':'—';}
 function statusClass(status:string){if(status==='sent')return'bg-success/10 text-success';if(status==='scheduled')return'bg-blue-500/10 text-blue-700';if(status==='failed')return'bg-destructive/10 text-destructive';if(status==='sending')return'bg-amber-500/10 text-amber-700';return'bg-muted text-muted-foreground';}
 function audienceLabel(audience:Partial<Audience>|undefined){const a=audienceOf(audience);const parts:string[]=[];if(a.languageCodes.length)parts.push(a.languageCodes.map(code=>code.toUpperCase()).join('/'));if(a.examIds.length)parts.push(a.examIds.length+' exam'+(a.examIds.length===1?'':'s'));return parts.length?parts.join(' · '):'All learners';}
 function scheduleError(draft:Draft){if(draft.status!=='scheduled')return'';if(!draft.scheduledAt)return'Select a future date and time.';const at=new Date(draft.scheduledAt).getTime();if(!Number.isFinite(at)||at<=Date.now())return'Scheduled time must be in the future. Use Send now for immediate delivery.';return'';}
 function local(value:string|null){if(!value)return '';const d=new Date(value);if(Number.isNaN(d.getTime()))return '';const p=(n:number)=>String(n).padStart(2,'0');return `${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}T${p(d.getHours())}:${p(d.getMinutes())}`;}
 async function call<T>(path:string,init?:RequestInit):Promise<T>{const user=getFirebaseAuth()?.currentUser;if(!user)throw new Error('Your administrator session has expired.');const response=await fetch(`${apiBase}${path}`,{...init,headers:{'Content-Type':'application/json',Authorization:`Bearer ${await user.getIdToken()}`,...init?.headers}});const body=await response.json().catch(()=>null) as (T&{error?:string})|null;if(!response.ok)throw new Error(body?.error||`Request failed (${response.status}).`);if(!body)throw new Error('Notifications API returned an empty response.');return body;}
+function loadPublishedStories(date:string) {
+ return call<{stories:{id:string;title:string}[]}>('/admin/mobile/notifications/published-stories?date='+encodeURIComponent(date));
+}
 export function MobileNotificationsPage(){
  const[data,setData]=useState<Data|null>(null);const[loading,setLoading]=useState(true);const[editing,setEditing]=useState<Draft|null>(null);const[saving,setSaving]=useState(false);const[managedPages,setManagedPages]=useState<ManagedPage[]>([]);const[exams,setExams]=useState<Exam[]>([]);const[testSeries,setTestSeries]=useState<TestSeries[]>([]);const[examQuery,setExamQuery]=useState('');
  const refresh=async()=>{setLoading(true);try{const[result,pagesResult]=await Promise.all([call<Data>('/admin/mobile/notifications'),call<{pages:ManagedPage[]}>('/admin/mobile/pages')]);setData({...result,campaigns:result.campaigns.map(campaign=>({...campaign,audience:audienceOf(campaign.audience)}))});setManagedPages(pagesResult.pages.filter(page=>page.isActive));setExams(result.catalog?.exams||[]);setTestSeries(result.catalog?.testSeries||[]);}catch(error){showToast.error('Unable to load notifications',error instanceof Error?error.message:'Request failed.');}finally{setLoading(false);}};
@@ -70,17 +75,20 @@ export function MobileNotificationsPage(){
     </div>)}
   </CardContent></Card>
   {editing&&<Card><CardHeader><CardTitle className="text-base">{editing.id?'Edit campaign':'Create campaign'}</CardTitle></CardHeader><CardContent className="grid gap-4 md:grid-cols-2">
-    <Field label="Title"><Input value={editing.title} onChange={e=>setEditing({...editing,title:e.target.value})} placeholder="New mock test available"/></Field>
+    <label className="md:col-span-2 flex gap-2"><input type="checkbox" checked={Boolean(editing.audience.storyAlert)}
+      onChange={e=>setAudience({storyAlert:e.target.checked ? emptyAlert(local(new Date().toISOString()).slice(0,10)) : undefined})}/>Personalized Current Affairs story</label>
+    {editing.audience.storyAlert && <StoryNotificationEditor alert={editing.audience.storyAlert} load={loadPublishedStories} onChange={storyAlert=>setAudience({storyAlert})}/>}
+    {!editing.audience.storyAlert && <Field label="Title"><Input value={editing.title} onChange={e=>setEditing({...editing,title:e.target.value})} placeholder="New mock test available"/></Field>}
     <Field label="Status"><Select value={editing.status} onValueChange={value=>setEditing({...editing,status:value})}><SelectTrigger><SelectValue/></SelectTrigger><SelectContent><SelectItem value="draft">Draft</SelectItem><SelectItem value="scheduled">Scheduled</SelectItem><SelectItem value="cancelled">Cancelled</SelectItem></SelectContent></Select></Field>
-    <div className="md:col-span-2"><Field label="Message"><Textarea rows={3} value={editing.body} onChange={e=>setEditing({...editing,body:e.target.value})} placeholder="Your Punjab Govt Exams test series has a new mock test."/></Field></div>
+    {!editing.audience.storyAlert && <div className="md:col-span-2"><Field label="Message"><Textarea rows={3} value={editing.body} onChange={e=>setEditing({...editing,body:e.target.value})} placeholder="Your Punjab Govt Exams test series has a new mock test."/></Field></div>}
     <div className="md:col-span-2"><Field label="Notification image (optional)"><MediaAssetPicker value={editing.imageUrl} onChange={url=>setEditing({...editing,imageUrl:url})} preferredType="Notification Image" label="Choose / Upload"/></Field></div>
-    <Field label="Destination"><Select value={editing.destinationType} onValueChange={value=>setEditing({...editing,destinationType:value,destinationValue:''})}><SelectTrigger><SelectValue/></SelectTrigger><SelectContent><SelectItem value="none">No action</SelectItem><SelectItem value="exam">Exam</SelectItem><SelectItem value="test_series">Test series</SelectItem><SelectItem value="learn">Learn</SelectItem><SelectItem value="page">Managed page</SelectItem><SelectItem value="url">URL</SelectItem></SelectContent></Select></Field>
-    {editing.destinationType==='exam'&&<Field label="Select exam"><Select value={editing.destinationValue} onValueChange={value=>setEditing({...editing,destinationValue:value})}><SelectTrigger><SelectValue placeholder="Choose exam"/></SelectTrigger><SelectContent>{exams.map(exam=><SelectItem key={exam.id} value={exam.id}>{exam.name} · {exam.familyName}</SelectItem>)}</SelectContent></Select></Field>}
-    {editing.destinationType==='test_series'&&<Field label="Select test series"><Select value={editing.destinationValue} onValueChange={value=>setEditing({...editing,destinationValue:value})}><SelectTrigger><SelectValue placeholder="Choose test series"/></SelectTrigger><SelectContent>{testSeries.map(series=><SelectItem key={series.id} value={series.id}>{series.name} · {series.examName}</SelectItem>)}</SelectContent></Select></Field>}
-    {editing.destinationType==='page'&&<Field label="Select managed page"><Select value={editing.destinationValue} onValueChange={value=>setEditing({...editing,destinationValue:value})}><SelectTrigger><SelectValue placeholder="Choose a Layout Composer page"/></SelectTrigger><SelectContent>{managedPages.map(page=><SelectItem key={page.id} value={page.slug}>{page.title} · /{page.slug}</SelectItem>)}</SelectContent></Select></Field>}
-    {editing.destinationType==='learn'&&<Field label="Native route"><Input value={editing.destinationValue} onChange={e=>setEditing({...editing,destinationValue:e.target.value})} placeholder="/learn"/></Field>}
-    {editing.destinationType==='url'&&<Field label="Destination URL"><Input value={editing.destinationValue} onChange={e=>setEditing({...editing,destinationValue:e.target.value})} placeholder="https://…"/></Field>}
-    {editing.destinationType==='none'&&<div/>}
+    {!editing.audience.storyAlert && <Field label="Destination"><Select value={editing.destinationType} onValueChange={value=>setEditing({...editing,destinationType:value,destinationValue:''})}><SelectTrigger><SelectValue/></SelectTrigger><SelectContent><SelectItem value="none">No action</SelectItem><SelectItem value="exam">Exam</SelectItem><SelectItem value="test_series">Test series</SelectItem><SelectItem value="learn">Learn</SelectItem><SelectItem value="page">Managed page</SelectItem><SelectItem value="url">URL</SelectItem></SelectContent></Select></Field>}
+    {!editing.audience.storyAlert && editing.destinationType==='exam'&&<Field label="Select exam"><Select value={editing.destinationValue} onValueChange={value=>setEditing({...editing,destinationValue:value})}><SelectTrigger><SelectValue placeholder="Choose exam"/></SelectTrigger><SelectContent>{exams.map(exam=><SelectItem key={exam.id} value={exam.id}>{exam.name} · {exam.familyName}</SelectItem>)}</SelectContent></Select></Field>}
+    {!editing.audience.storyAlert && editing.destinationType==='test_series'&&<Field label="Select test series"><Select value={editing.destinationValue} onValueChange={value=>setEditing({...editing,destinationValue:value})}><SelectTrigger><SelectValue placeholder="Choose test series"/></SelectTrigger><SelectContent>{testSeries.map(series=><SelectItem key={series.id} value={series.id}>{series.name} · {series.examName}</SelectItem>)}</SelectContent></Select></Field>}
+    {!editing.audience.storyAlert && editing.destinationType==='page'&&<Field label="Select managed page"><Select value={editing.destinationValue} onValueChange={value=>setEditing({...editing,destinationValue:value})}><SelectTrigger><SelectValue placeholder="Choose a Layout Composer page"/></SelectTrigger><SelectContent>{managedPages.map(page=><SelectItem key={page.id} value={page.slug}>{page.title} · /{page.slug}</SelectItem>)}</SelectContent></Select></Field>}
+    {!editing.audience.storyAlert && editing.destinationType==='learn'&&<Field label="Native route"><Input value={editing.destinationValue} onChange={e=>setEditing({...editing,destinationValue:e.target.value})} placeholder="/learn"/></Field>}
+    {!editing.audience.storyAlert && editing.destinationType==='url'&&<Field label="Destination URL"><Input value={editing.destinationValue} onChange={e=>setEditing({...editing,destinationValue:e.target.value})} placeholder="https://…"/></Field>}
+    {!editing.audience.storyAlert && editing.destinationType==='none'&&<div/>}
     <Field label="Schedule"><Input type="datetime-local" value={editing.scheduledAt} onChange={e=>setEditing({...editing,scheduledAt:e.target.value})}/></Field>
     {scheduleError(editing)&&<div className="rounded-lg border border-destructive/30 bg-destructive/5 px-3 py-2 text-sm text-destructive">{scheduleError(editing)}</div>}
     <div className="md:col-span-2 rounded-xl border p-4">
@@ -91,13 +99,13 @@ export function MobileNotificationsPage(){
         <div><Label className="mb-2 block">My Exams</Label><Input value={examQuery} onChange={e=>setExamQuery(e.target.value)} placeholder="Search exams…" className="mb-2"/><div className="max-h-56 space-y-2 overflow-y-auto pr-1">{visibleExams.map(exam=><label key={exam.id} className="flex cursor-pointer items-start gap-3 rounded-lg border p-3"><Checkbox checked={editing.audience.examIds.includes(exam.id)} onCheckedChange={()=>setAudience({examIds:editing.audience.examIds.includes(exam.id)?editing.audience.examIds.filter(id=>id!==exam.id):[...editing.audience.examIds,exam.id]})}/><span><span className="block text-sm font-medium">{exam.name}</span><span className="block text-xs text-muted-foreground">{exam.familyName} · {exam.code}</span></span></label>)}</div></div>
       </div>
     </div>
-    <div className="md:col-span-2 rounded-xl border p-4">
+    {!editing.audience.storyAlert && <div className="md:col-span-2 rounded-xl border p-4">
       <p className="text-sm font-semibold">Push preview</p>
       <div className="mx-auto mt-3 max-w-md rounded-2xl border bg-slate-50 p-4 shadow-sm">
         <div className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-wide text-slate-500"><Bell className="h-3.5 w-3.5"/>ExamTree · now</div>
         <div className="mt-2 flex gap-3"><div className="min-w-0 flex-1"><p className="font-semibold text-slate-900">{editing.title||'Notification title'}</p><p className="mt-1 text-sm leading-5 text-slate-600">{editing.body||'Notification message appears here.'}</p></div>{editing.imageUrl&&<img src={editing.imageUrl} alt="" className="h-16 w-16 rounded-xl object-cover"/>}</div>
       </div>
-    </div>
+    </div>}
     <div className="md:col-span-2 rounded-lg border bg-muted/20 p-3 text-xs text-muted-foreground"><CalendarClock className="mr-1 inline h-3.5 w-3.5"/>Scheduled campaigns must use a future time. Use Send now for immediate delivery. Test pushes are isolated from learner inboxes and campaign metrics.</div>
     <div className="md:col-span-2 flex justify-end gap-2"><Button variant="outline" onClick={()=>setEditing(null)}>Cancel</Button><Button onClick={()=>void save()} disabled={saving}><Save className="mr-1.5 h-4 w-4"/>{saving?'Saving…':'Save campaign'}</Button></div>
   </CardContent></Card>}

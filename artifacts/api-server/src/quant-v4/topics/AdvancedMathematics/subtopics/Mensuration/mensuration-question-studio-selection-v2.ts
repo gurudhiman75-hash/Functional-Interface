@@ -215,7 +215,7 @@ function innerCircularPathPool(question: MensurationQuestionStudioQuestionV2, se
 }
 
 function uniformAreaIncreasePool(question: MensurationQuestionStudioQuestionV2, seed: string) {
-  const values = [10, 20, 30, 40, 50] as const;
+  const values = [10, 20, 30, 40, 50, 60, 70, 80, 90] as const;
   const percent = values[variantIndex(seed, values.length)]!;
   const answer = 2 * percent + (percent ** 2) / 100;
   return applyPoolSpec(question, {
@@ -240,7 +240,7 @@ function uniformAreaIncreasePool(question: MensurationQuestionStudioQuestionV2, 
 }
 
 function uniformAreaDecreasePool(question: MensurationQuestionStudioQuestionV2, seed: string) {
-  const values = [10, 20, 30, 40, 50] as const;
+  const values = [10, 20, 30, 40, 50, 60, 70, 80, 90] as const;
   const percent = values[variantIndex(seed, values.length)]!;
   const answer = 2 * percent - (percent ** 2) / 100;
   return applyPoolSpec(question, {
@@ -265,7 +265,7 @@ function uniformAreaDecreasePool(question: MensurationQuestionStudioQuestionV2, 
 }
 
 function independentDimensionChangePool(question: MensurationQuestionStudioQuestionV2, seed: string) {
-  const states = [[50, 20], [40, 20], [60, 25], [30, 10], [50, 10], [20, 10]] as const;
+  const states = [[50, 20], [40, 20], [60, 25], [30, 10], [50, 10], [20, 10], [40, 10], [60, 10], [70, 10], [80, 10], [30, 20], [60, 20], [70, 20], [80, 20], [40, 25], [80, 25]] as const;
   const [increase, decrease] = states[variantIndex(seed, states.length)]!;
   const answer = increase - decrease - (increase * decrease) / 100;
   const objects = ["rectangular display panel", "rectangular plot", "rectangular metal sheet", "rectangular floor panel"] as const;
@@ -292,10 +292,10 @@ function independentDimensionChangePool(question: MensurationQuestionStudioQuest
 }
 
 function changedAreaPool(question: MensurationQuestionStudioQuestionV2, seed: string) {
-  const states = [[200, 50, 20], [500, 40, 20], [400, 50, 10], [300, 20, 10], [800, 30, 10]] as const;
+  const states = [[200, 50, 20], [500, 40, 20], [400, 50, 10], [300, 20, 10], [800, 30, 10], [600, 40, 10], [900, 50, 20], [1200, 60, 25], [750, 20, 10], [1500, 30, 20], [1000, 40, 25], [700, 60, 20], [450, 50, 20], [650, 20, 10], [850, 50, 20], [1800, 30, 10]] as const;
   const [area, increase, decrease] = states[variantIndex(seed, states.length)]!;
   const answer = area * (100 + increase) * (100 - decrease) / 10000;
-  const objects = ["rectangular plot", "rectangular floor panel", "rectangular sheet", "rectangular display board"] as const;
+  const objects = ["rectangular plot", "rectangular field", "rectangular garden", "rectangular park"] as const;
   const object = objects[variantIndex(`${seed}:object`, objects.length)]!;
   return applyPoolSpec(question, {
     stem: `A ${object} has area ${area} m². Its length is increased by ${increase}% and its breadth is decreased by ${decrease}%. Find its new area.`,
@@ -324,7 +324,7 @@ function changedAreaPool(question: MensurationQuestionStudioQuestionV2, seed: st
 }
 
 function circleSquareAreaDifferencePool(question: MensurationQuestionStudioQuestionV2, seed: string) {
-  const perimeters = [88, 176, 264, 352, 440] as const;
+  const perimeters = [88, 176, 264, 352, 440, 44, 132, 220, 308, 396, 484, 528, 572, 616, 660, 704] as const;
   const perimeter = perimeters[variantIndex(seed, perimeters.length)]!;
   const radius = 7 * perimeter / 44;
   const side = perimeter / 4;
@@ -353,20 +353,20 @@ function circleSquareAreaDifferencePool(question: MensurationQuestionStudioQuest
 }
 
 function circularWireRectanglePool(question: MensurationQuestionStudioQuestionV2, seed: string) {
-  const states = [[14, 30], [21, 40], [28, 50], [35, 60], [42, 75]] as const;
+  const states = [[14, 30], [21, 40], [28, 50], [35, 60], [42, 75], [7, 13], [14, 26], [21, 38], [28, 54], [35, 65], [42, 80], [49, 90], [56, 100], [63, 110], [70, 120], [77, 135]] as const;
   const [radius, length] = states[variantIndex(seed, states.length)]!;
   const wireLength = 2 * PI * radius;
   const semiPerimeter = wireLength / 2;
   const breadth = semiPerimeter - length;
   return applyPoolSpec(question, {
-    stem: `A metallic wire is bent into a circular frame of radius ${radius} m. It is then straightened and rebent into a rectangular frame of length ${length} m. Find the rectangle's breadth. Take π = 22/7.`,
+    stem: `A metallic wire is bent into a circular frame of radius ${radius} cm. It is then straightened and rebent into a rectangular frame of length ${length} cm. Find the rectangle's breadth. Take π = 22/7.`,
     answer: breadth,
-    unit: "m",
+    unit: "cm",
     wrongCandidates: [wireLength - length, semiPerimeter, radius, length],
     steps: [
-      `Wire length = circle circumference = 2 × (22/7) × ${radius} = ${displayNumber(wireLength)} m.`,
-      `For the rectangle, 2(l + b) = ${displayNumber(wireLength)}, so l + b = ${displayNumber(semiPerimeter)} m.`,
-      `Breadth = ${displayNumber(semiPerimeter)} − ${length} = ${displayNumber(breadth)} m.`,
+      `Wire length = circle circumference = 2 × (22/7) × ${radius} = ${displayNumber(wireLength)} cm.`,
+      `For the rectangle, 2(l + b) = ${displayNumber(wireLength)}, so l + b = ${displayNumber(semiPerimeter)} cm.`,
+      `Breadth = ${displayNumber(semiPerimeter)} − ${length} = ${displayNumber(breadth)} cm.`,
     ],
     shortcut: "The wire preserves perimeter: first halve the circular wire length to get l + b.",
     traps: [
@@ -413,26 +413,38 @@ function finalizePresentation(question: MensurationQuestionStudioQuestionV2): Me
   };
 }
 
-function targetAnswerPosition(seed: string) {
-  const trailing = trailingIndex(seed);
-  return trailing === null ? mixedHash(`${seed}:answer-position`) % 4 : trailing % 4;
+function targetAnswerPosition(patternId: string, seed: string) {
+  const index = trailingIndex(seed);
+  if (index === null || !Number.isSafeInteger(index)) {
+    return mixedHash(`${patternId}:${seed}:answer-position`) % 4;
+  }
+
+  // Shuffle four copies of each position per numbered block. The same seed
+  // must give the same option order in every language, independent of call order.
+  const positions = Array.from({ length: 16 }, (_, i) => i % 4);
+  const prefix = seed.slice(0, seed.lastIndexOf(":") + 1);
+  const key = `${patternId}:${prefix}${Math.floor(index / positions.length)}:positions`;
+  for (let i = positions.length - 1; i > 0; i--) {
+    const j = mixedHash(`${key}:${i}`) % (i + 1);
+    [positions[i], positions[j]] = [positions[j]!, positions[i]!];
+  }
+  return positions[index % positions.length]!;
 }
 
 function balanceAnswerPosition(
   question: MensurationQuestionStudioQuestionV2,
   seed: string,
 ): MensurationQuestionStudioQuestionV2 {
-  const target = targetAnswerPosition(seed);
-  const current = question.correctIndex;
-  if (current === target) return question;
-
-  const options = [...question.options];
-  [options[current], options[target]] = [options[target]!, options[current]!];
-
-  const details = question.optionDetails.map((detail) => ({ ...detail }));
-  [details[current], details[target]] = [details[target]!, details[current]!];
-  const relabelled = details.map((detail, index) => ({
-    ...detail,
+  const target = targetAnswerPosition(question.patternId, seed);
+  const order = [0, 1, 2, 3].filter(i => i !== question.correctIndex);
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = mixedHash(`${question.patternId}:${seed}:distractors:${i}`) % (i + 1);
+    [order[i], order[j]] = [order[j]!, order[i]!];
+  }
+  order.splice(target, 0, question.correctIndex);
+  const options = order.map(i => question.options[i]!);
+  const relabelled = order.map((i, index) => ({
+    ...question.optionDetails[i]!,
     label: LABELS[index]!,
   }));
 

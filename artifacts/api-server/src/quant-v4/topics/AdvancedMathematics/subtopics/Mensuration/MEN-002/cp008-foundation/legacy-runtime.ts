@@ -44,6 +44,16 @@ const CYLINDER_STATES = [
   { radius: 5n, height: 12n },
   { radius: 6n, height: 10n },
   { radius: 7n, height: 15n },
+  { radius: 16n, height: 22n },
+  { radius: 8n, height: 18n },
+  { radius: 10n, height: 24n },
+  { radius: 12n, height: 20n },
+  { radius: 14n, height: 30n },
+  { radius: 24n, height: 33n },
+  { radius: 12n, height: 27n },
+  { radius: 15n, height: 36n },
+  { radius: 18n, height: 30n },
+  { radius: 21n, height: 45n },
 ] as const;
 
 const CYLINDER_TSA_STATES = [
@@ -52,6 +62,16 @@ const CYLINDER_TSA_STATES = [
   { radius: 5n, height: 10n },
   { radius: 6n, height: 11n },
   { radius: 7n, height: 14n },
+  { radius: 6n, height: 14n },
+  { radius: 8n, height: 16n },
+  { radius: 10n, height: 20n },
+  { radius: 12n, height: 22n },
+  { radius: 14n, height: 28n },
+  { radius: 9n, height: 21n },
+  { radius: 12n, height: 24n },
+  { radius: 15n, height: 30n },
+  { radius: 18n, height: 33n },
+  { radius: 21n, height: 42n },
 ] as const;
 
 const CAPACITY_STATES = [
@@ -63,11 +83,22 @@ const CAPACITY_STATES = [
 ] as const;
 
 const ROLLER_STATES = [
-  { radius: 7n, length: 4n, revolutions: 15n },
-  { radius: 7n, length: 5n, revolutions: 20n },
-  { radius: 14n, length: 3n, revolutions: 25n },
-  { radius: 14n, length: 6n, revolutions: 12n },
-  { radius: 21n, length: 4n, revolutions: 18n },
+  { radius: 35n, length: 120n, revolutions: 10n },
+  { radius: 42n, length: 140n, revolutions: 12n },
+  { radius: 49n, length: 150n, revolutions: 15n },
+  { radius: 56n, length: 165n, revolutions: 16n },
+  { radius: 63n, length: 180n, revolutions: 20n },
+  { radius: 70n, length: 200n, revolutions: 24n },
+  { radius: 35n, length: 150n, revolutions: 25n },
+  { radius: 42n, length: 160n, revolutions: 30n },
+  { radius: 49n, length: 175n, revolutions: 32n },
+  { radius: 56n, length: 180n, revolutions: 36n },
+  { radius: 63n, length: 200n, revolutions: 40n },
+  { radius: 70n, length: 220n, revolutions: 45n },
+  { radius: 35n, length: 140n, revolutions: 48n },
+  { radius: 42n, length: 150n, revolutions: 50n },
+  { radius: 49n, length: 160n, revolutions: 60n },
+  { radius: 56n, length: 200n, revolutions: 75n },
 ] as const;
 
 const CONE_VOLUME_STATES = [
@@ -76,6 +107,16 @@ const CONE_VOLUME_STATES = [
   { radius: 5n, height: 18n },
   { radius: 6n, height: 21n },
   { radius: 7n, height: 24n },
+  { radius: 6n, height: 24n },
+  { radius: 8n, height: 30n },
+  { radius: 10n, height: 36n },
+  { radius: 12n, height: 42n },
+  { radius: 14n, height: 48n },
+  { radius: 9n, height: 36n },
+  { radius: 12n, height: 45n },
+  { radius: 15n, height: 54n },
+  { radius: 18n, height: 63n },
+  { radius: 21n, height: 72n },
 ] as const;
 
 const CONE_SURD_STATES = [
@@ -92,6 +133,16 @@ const CONE_TRIPLE_STATES = [
   { radius: 8n, height: 15n, slant: 17n },
   { radius: 7n, height: 24n, slant: 25n },
   { radius: 20n, height: 21n, slant: 29n },
+  { radius: 6n, height: 8n, slant: 10n },
+  { radius: 10n, height: 24n, slant: 26n },
+  { radius: 16n, height: 30n, slant: 34n },
+  { radius: 14n, height: 48n, slant: 50n },
+  { radius: 40n, height: 42n, slant: 58n },
+  { radius: 9n, height: 12n, slant: 15n },
+  { radius: 15n, height: 36n, slant: 39n },
+  { radius: 24n, height: 45n, slant: 51n },
+  { radius: 21n, height: 72n, slant: 75n },
+  { radius: 60n, height: 63n, slant: 87n },
 ] as const;
 
 const CANVAS_STATES = [
@@ -402,7 +453,7 @@ function rollerRevolutionsDraft(prototypeId: MenCp008PrototypeId, seed: string, 
   const answer = q(revolutions);
   return {
     state: makeState(prototypeId, seed, "PI_22_OVER_7", "revolutions", "UNIT", { radius, length, revolutions }, { oneRevolutionArea, sweptArea, answer }),
-    stem: `A cylindrical road roller has radius ${dimension(radius, "m")} and length ${dimension(length, "m")}. It covers ${formatWithUnit(sweptArea, "m²")} without overlap. How many revolutions does it make? Use $\\pi=\\frac{22}{7}$.`,
+    stem: `A cylindrical road roller has radius ${dimension(radius, "cm")} and length ${dimension(length, "cm")}. It covers ${formatWithUnit(sweptArea, "cm²")} without overlap. How many revolutions does it make? Use $\\pi=\\frac{22}{7}$.`,
     answer,
     wrongAnswers: [
       { value: q(revolutions * 2n), misconceptionId: "USED_HALF_CIRCUMFERENCE", explanation: "using half the roller circumference for one revolution" },
@@ -411,7 +462,7 @@ function rollerRevolutionsDraft(prototypeId: MenCp008PrototypeId, seed: string, 
     ],
     keyRule: "One revolution covers a rectangle whose length is the roller circumference $2\\pi r$ and whose width is the roller length. Revolutions equal total swept area divided by one-revolution area.",
     steps: [
-      { title: "Find the Area Covered in One Revolution", body: "Multiply circumference by roller length.", equation: `$$A_1=2\\times\\frac{22}{7}\\times${radius}\\times${length}=${formatExactMath(oneRevolutionArea)}\\text{ m}^{2}$$` },
+      { title: "Find the Area Covered in One Revolution", body: "Multiply circumference by roller length.", equation: `$$A_1=2\\times\\frac{22}{7}\\times${radius}\\times${length}=${formatExactMath(oneRevolutionArea)}\\text{ cm}^{2}$$` },
       { title: "Divide the Total Swept Area", body: "No overlap means each revolution contributes the same area once.", equation: `$$N=\\frac{${formatExactMath(sweptArea)}}{${formatExactMath(oneRevolutionArea)}}=${revolutions}$$` },
     ],
     shortcut: `Revolutions equal swept area divided by circumference × roller length.`,

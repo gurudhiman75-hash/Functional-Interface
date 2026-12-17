@@ -137,19 +137,30 @@ router.get("/learning-resources/current-affairs/monthly", async (req, res) => {
   const codePattern = `^${prefix}(0[1-9]|[12][0-9]|3[01])${suffix}$`;
   try {
     const editions = await sqlClient`
-      SELECT id::text AS id, content_date::text AS date, body_markdown AS "bodyMarkdown"
-      FROM content.learning_resources
-      WHERE category = 'current_affairs'
-        AND format = 'article'
-        AND lower(language_code) = ${language}
-        AND content_date >= ${month + "-01"}::date
-        AND content_date < (${month + "-01"}::date + interval '1 month')
-        AND starts_with(public_code, ${prefix})
-        AND public_code ~ ${codePattern}
-        AND status = 'published'
-        AND published_at IS NOT NULL AND published_at <= now()
-        AND (expires_at IS NULL OR expires_at > now())
-      ORDER BY content_date ASC, public_code ASC
+      SELECT edition.id::text AS id, edition.content_date::text AS date,
+        edition.body_markdown AS "bodyMarkdown", quiz.body_markdown AS "quizMarkdown"
+      FROM content.learning_resources edition
+      LEFT JOIN content.learning_resources quiz
+        ON quiz.public_code = edition.public_code || '-QUIZ'
+        AND quiz.content_date = edition.content_date
+        AND quiz.category = 'current_affairs'
+        AND quiz.format = 'article'
+        AND lower(quiz.language_code) = ${language}
+        AND quiz.status = 'published'
+        AND quiz.published_at IS NOT NULL AND quiz.published_at <= now()
+        AND (quiz.expires_at IS NULL OR quiz.expires_at > now())
+      WHERE edition.category = 'current_affairs'
+        AND edition.format = 'article'
+        AND lower(edition.language_code) = ${language}
+        AND edition.content_date >= ${month + "-01"}::date
+        AND edition.content_date < (${month + "-01"}::date + interval '1 month')
+        AND starts_with(edition.public_code, ${prefix})
+        AND edition.public_code ~ ${codePattern}
+        AND edition.public_code = 'CA-QUICK-' || to_char(edition.content_date, 'YYYYMMDD') || ${suffix}
+        AND edition.status = 'published'
+        AND edition.published_at IS NOT NULL AND edition.published_at <= now()
+        AND (edition.expires_at IS NULL OR edition.expires_at > now())
+      ORDER BY edition.content_date ASC, edition.public_code ASC
     `;
     res.json({ month, language, editions });
   } catch (error) {

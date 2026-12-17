@@ -1,8 +1,14 @@
-import { randomUUID } from "node:crypto";
+import { createHash, randomUUID } from "node:crypto";
 
 import { sqlClient } from "../lib/db";
 import { loadDailyMasterPackApprovalCandidate } from "./daily-master-pack-approval-runtime";
 import { evaluateMasterPackPublication } from "./daily-master-pack-publication-policy";
+
+import { dailyEditionAlert } from "./daily-edition-alert";
+
+function alertCampaignId(date: string) {
+  return createHash("sha256").update("examtree:ca-edition:" + date).digest("hex").slice(0, 32);
+}
 
 async function loadState(contentDate: string, client: typeof sqlClient) {
   const candidate = await loadDailyMasterPackApprovalCandidate(contentDate, client);
@@ -32,6 +38,7 @@ async function loadState(contentDate: string, client: typeof sqlClient) {
     approvalId,
     publication,
     readiness,
+    editionResources: Object.fromEntries(approved.map(row => [String(row.language), String(row.learningResourceId)])),
     resourceIds: approved.map((row) => String(row.learningResourceId)),
   };
 }
@@ -81,6 +88,18 @@ export async function publishDailyMasterPack(args: { contentDate: string; actorU
       RETURNING id::text AS id
     `;
     if (published.length !== 3) throw new Error("Publication could not release all three language packs together");
+    const alert = dailyEditionAlert(args.contentDate, "en");
+    const audience = { editionDate: args.contentDate, editionResources: state.editionResources };
+    await client`
+      INSERT INTO platform.mobile_notification_campaigns
+        (id,title,body,image_url,destination_type,destination_value,audience,status,scheduled_at,created_by,updated_by)
+      VALUES (${alertCampaignId(args.contentDate)}::uuid,${alert.title},${alert.body},'','learn',
+        ${"/learn-resource?id=" + state.editionResources.en},${JSON.stringify(audience)}::jsonb,
+        'scheduled',now(),${args.actorUserId}::uuid,${args.actorUserId}::uuid)
+      ON CONFLICT (id) DO UPDATE SET status='scheduled', scheduled_at=now(), updated_at=now(),
+        audience=EXCLUDED.audience, destination_value=EXCLUDED.destination_value
+      WHERE platform.mobile_notification_campaigns.status='cancelled'
+    `;
     await audit(client, {
       actorUserId: args.actorUserId, action: "current_affairs.master_pack.published", publicationId,
       reason: "Published approved daily pack to learners", contentDate: args.contentDate, resourceIds: state.resourceIds,
@@ -111,6 +130,8 @@ export async function withdrawDailyMasterPack(args: { contentDate: string; actor
       actorUserId: args.actorUserId, action: "current_affairs.master_pack.withdrawn",
       publicationId: state.publication.id, reason, contentDate: args.contentDate, resourceIds: state.resourceIds,
     });
+    await client`UPDATE platform.mobile_notification_campaigns SET status='cancelled',updated_at=now()
+      WHERE id=${alertCampaignId(args.contentDate)}::uuid AND status='scheduled'`;
     return { contentDate: args.contentDate, withdrawn: true as const };
   });
 }

@@ -1,3 +1,4 @@
+import { symbolicRecast } from "./symbolic-recast";
 import { LABELS, answerValue, numbersIn, renderSteps, unitsFromStem, type Lang } from "./native-steps-core";
 import { NATIVE_MODES, NATIVE_STEMS } from "./registry";
 import { objectIn } from "./stem-core";
@@ -16,6 +17,10 @@ export interface NativeInput {
 // against the frozen answer fails (caller then keeps the old text).
 export function buildNativeSteps(raw: NativeInput): { steps: string[] | null; stem: string | null } | null {
   const input = { ...raw, stemEn: normalizeStem(raw.stemEn) };
+  if (input.solveMode.startsWith("MEN-CP012-")) {
+    const symbolic = symbolicRecast(input.stemEn, input.answerEn, input.answerShown, input.language);
+    if (symbolic) return symbolic;
+  }
   const key = input.solveMode === "mensuration" && input.patternId ? input.patternId : input.solveMode;
   const mode = NATIVE_MODES[key];
   if (!mode) return null;

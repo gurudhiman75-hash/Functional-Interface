@@ -34,7 +34,7 @@ for (const language of ["en", "hi", "pa"] as const) {
     await page.setViewportSize({ width: 320, height: 740 });
     await mockEditions(page, language);
     await page.goto(`/daily-reader.html?lang=${language}&date=2026-12-12`);
-    await page.getByRole("button", { name: entry.tab, exact: true }).click();
+    await page.getByLabel("Current affairs views").getByRole("button", { name: entry.tab, exact: true }).click();
     await expect(page).toHaveURL(/date=2026-12-12&tab=revision/);
     await page.reload();
     const revision = page.getByRole("main");

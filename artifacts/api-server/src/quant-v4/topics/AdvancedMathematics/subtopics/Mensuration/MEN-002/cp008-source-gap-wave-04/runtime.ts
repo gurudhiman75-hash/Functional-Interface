@@ -40,9 +40,30 @@ const SIMILAR_CONE_STATES = [
   { numerator: 3n, denominator: 4n },
   { numerator: 2n, denominator: 5n },
   { numerator: 4n, denominator: 5n },
+  { numerator: 1n, denominator: 4n },
+  { numerator: 1n, denominator: 5n },
+  { numerator: 3n, denominator: 5n },
+  { numerator: 1n, denominator: 6n },
+  { numerator: 5n, denominator: 6n },
+  { numerator: 1n, denominator: 7n },
+  { numerator: 2n, denominator: 7n },
+  { numerator: 3n, denominator: 7n },
+  { numerator: 4n, denominator: 7n },
+  { numerator: 5n, denominator: 7n },
+  { numerator: 6n, denominator: 7n },
+  { numerator: 1n, denominator: 8n },
+  { numerator: 3n, denominator: 8n },
+  { numerator: 5n, denominator: 8n },
+  { numerator: 7n, denominator: 8n },
+  { numerator: 1n, denominator: 9n },
+  { numerator: 2n, denominator: 9n },
+  { numerator: 4n, denominator: 9n },
+  { numerator: 5n, denominator: 9n },
+  { numerator: 7n, denominator: 9n },
+  { numerator: 8n, denominator: 9n },
 ] as const;
 
-const SEMICIRCLE_STATES = [10n, 14n, 18n, 22n, 26n, 30n] as const;
+const SEMICIRCLE_STATES = [6n, 8n, 10n, 12n, 14n, 16n, 18n, 20n, 22n, 24n, 26n, 28n, 30n, 32n, 34n, 36n, 38n, 40n, 42n, 44n, 46n, 48n, 50n, 52n, 54n] as const;
 
 const RECTANGLE_STATES = [
   { length: 30n, breadth: 18n },
@@ -51,9 +72,28 @@ const RECTANGLE_STATES = [
   { length: 32n, breadth: 24n },
   { length: 40n, breadth: 16n },
   { length: 48n, breadth: 30n },
+  { length: 15n, breadth: 10n },
+  { length: 20n, breadth: 15n },
+  { length: 25n, breadth: 10n },
+  { length: 25n, breadth: 15n },
+  { length: 25n, breadth: 20n },
+  { length: 30n, breadth: 25n },
+  { length: 35n, breadth: 10n },
+  { length: 35n, breadth: 15n },
+  { length: 35n, breadth: 20n },
+  { length: 35n, breadth: 25n },
+  { length: 35n, breadth: 30n },
+  { length: 40n, breadth: 15n },
+  { length: 40n, breadth: 25n },
+  { length: 40n, breadth: 35n },
+  { length: 45n, breadth: 10n },
+  { length: 45n, breadth: 20n },
+  { length: 45n, breadth: 25n },
+  { length: 45n, breadth: 35n },
+  { length: 45n, breadth: 40n },
 ] as const;
 
-const MINIMUM_SURFACE_STATES = [3n, 4n, 5n, 6n, 7n, 8n] as const;
+const MINIMUM_SURFACE_STATES = [3n, 4n, 5n, 6n, 7n, 8n, 9n, 10n, 11n, 12n, 13n, 14n, 15n, 16n, 17n, 18n, 19n, 20n, 21n, 22n, 23n, 24n] as const;
 
 function q(numerator: bigint | number, denominator: bigint | number = 1) {
   return rational(numerator, denominator);
@@ -131,9 +171,9 @@ function similarConeDraft(
       difficultyFlag,
     ),
     stem: stemVariant(rng, [
-      `A cone is filled to $\\frac{${numerator}}{${denominator}}$ of its height. The liquid forms a smaller cone similar to the whole cone. Find the ratio of the liquid volume to the cone's full volume.`,
-      `Water occupies the top-similar portion of a cone up to $\\frac{${numerator}}{${denominator}}$ of its full height. What fraction of the complete cone's volume is filled?`,
-      `The linear scale of a smaller cone inside a right circular cone is $${numerator}:${denominator}$. Find the smaller cone's volume as a ratio of the original volume.`,
+      `A conical vessel stands with its tip pointing down. It is filled to $\\frac{${numerator}}{${denominator}}$ of its height. The liquid forms a smaller cone similar to the whole cone. Find the ratio of the liquid volume to the cone's full volume.`,
+      `An inverted conical vessel contains water up to $\\frac{${numerator}}{${denominator}}$ of its full height. Find the ratio of the volume of water to the capacity of the vessel.`,
+      `The heights of two similar cones are in the ratio $${numerator}:${denominator}$. Find the ratio of their volumes in the same order.`,
       `A plane parallel to the base cuts off a smaller similar cone whose height is $\\frac{${numerator}}{${denominator}}$ of the original height. Find $V_{small}:V_{original}$.`,
     ]),
     answer,
@@ -261,9 +301,9 @@ function rectangleRollingDraft(
     ),
     stem: stemVariant(rng, [
       `A rectangular sheet measures ${dimension(length)} by ${dimension(breadth)}. One cylinder is formed with the length as circumference, and another with the breadth as circumference. Find the ratio of their volumes in that order.`,
-      `Two cylinders are made from a ${dimension(length)} by ${dimension(breadth)} sheet. In the first, ${dimension(length)} becomes the base circumference; in the second, ${dimension(breadth)} becomes the base circumference. Find $V_1:V_2$.`,
+      `Two cylinders are made from a ${dimension(length)} by ${dimension(breadth)} sheet. The longer side forms the circumference of the first cylinder and the shorter side forms the circumference of the second. Find the ratio of their volumes in that order.`,
       `The same rectangular paper is rolled in its two possible orientations. Its sides are ${dimension(length)} and ${dimension(breadth)}. What is the ratio of the volume when the longer side forms the circumference to the volume when the shorter side forms it?`,
-      `A ${length} cm by ${breadth} cm sheet is rolled first along its breadth and then along its length to make two cylinders. Compare the resulting cylinder volumes, taking the first volume to the second.`,
+      `A ${length} cm by ${breadth} cm sheet is rolled into a cylinder in two ways. The longer side forms the circumference first and the shorter side forms it next. Find the first volume as a ratio of the second.`,
     ]),
     answer,
     wrongAnswers: [
