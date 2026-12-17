@@ -61,6 +61,6 @@ test("all 48 selectors stay in review mode",async()=>{
  for(const [i,fs] of [words,idioms,proverbs,sentences,reading].entries())for(const f of fs){
   const result=await adapter.generate({packageId:"PUN-001",language:"pa",canonicalProblemId:`PUN-001-CP0${10+i}-${f.familyId}`,count:4,runtimeMode:"review-only",difficulty:f.targetDifficulties[0]!,seed:"editorial"});
   assert.equal(result.questions.length,4);
-  assert(result.questions.every(q=>q.humanReviewApproved===false && q.manualApprovalRequired===true && q.questionBankAcceptanceMode==="BANK_ONLY"));
+  assert(result.questions.every(q=>q.humanReviewApproved===false && q.manualApprovalRequired===true && q.questionBankAcceptanceMode==="FULL_RELEASE"));
  }
 });

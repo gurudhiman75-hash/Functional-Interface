@@ -7,15 +7,15 @@ import { getPublicationIssues } from "./admin-question-management";
 
 const context = { itemId: "item", generationRunCode: "run" };
 const batch = () => adapter.generate({
-  packageId: "PUN-001", language: "pa", count: 14, seed: "bank-only",
+  packageId: "PUN-001", language: "pa", count: 14, seed: "punjabi-approval",
 });
 
-test("only manually approved Punjabi candidates can enter the private bank across all checkpoints", async () => {
+test("manual approval permits Punjabi tests, mocks and publication across all checkpoints", async () => {
   const { questions, generationContext } = await batch();
   assert.equal(new Set(questions.map(q => q.cpId)).size, 14);
   for (const q of questions) {
     const payload = { ...q, generationContext };
-    assert.equal(q.questionBankAcceptanceMode, "BANK_ONLY");
+    assert.equal(q.questionBankAcceptanceMode, "FULL_RELEASE");
     assert.equal(q.manualApprovalRequired, true);
     assert.equal(q.humanReviewApproved, false);
     assert.ok(supportsBankHandoffSource(payload));
@@ -28,17 +28,19 @@ test("only manually approved Punjabi candidates can enter the private bank acros
     assert.equal(saved.correctIndex, q.correctIndex);
     const g = saved.answerModel.generation;
     assert.equal(g.language, "pa");
-    assert.equal(g.questionBankAcceptanceMode, "BANK_ONLY");
-    assert.equal(g.testEligibility, "INELIGIBLE");
-    for (const key of ["testEligible","mockTestEligible","publiclyPublishable","automaticStudentPublication","productionReleaseAuthorized"]) {
-      assert.equal(g[key], false, key);
+    assert.equal(g.questionBankAcceptanceMode, "FULL_RELEASE");
+    assert.equal(g.testEligibility, "ELIGIBLE");
+    for (const key of ["testEligible","mockTestEligible","publiclyPublishable","productionReleaseAuthorized"]) {
+      assert.equal(g[key], true, key);
     }
-    assert.ok(getPublicationIssues({
+    assert.equal(g.automaticStudentPublication, false);
+    assert.deepEqual(getPublicationIssues({
       status: "approved", approvedVersionId: "v", examVersionId: null,
       primaryTaxonomyNodeId: "topic", taxonomyNodeIds: ["topic"],
       stem: saved.stem, explanation: saved.explanation, optionCount: 4, correctOptionCount: 1,
       questionBankAcceptanceMode: g.questionBankAcceptanceMode,
-    }).some(issue => issue.includes("BANK_ONLY")));
+      generationTestEligible: g.testEligible === true, generationPubliclyPublishable: g.publiclyPublishable === true,
+    }), []);
   }
 });
 
@@ -56,7 +58,7 @@ test("Punjabi source exception does not admit translations or change other chapt
   }
 });
 
-test("conversion checks persisted review status before writing and stores a private answer model", async () => {
+test("conversion checks persisted review status before writing and indexes the approved original", async () => {
   const payload = (await batch()).questions[0]!;
   let status = "unreviewed";
   const writes: string[] = [];
@@ -64,10 +66,16 @@ test("conversion checks persisted review status before writing and stores a priv
     const query = parts.join("?");
     if (query.includes("FOR UPDATE OF i")) return [{status, payload, generationRunCode:"run"}];
     writes.push(query);
+    if (query.includes("INSERT INTO content.question_translations")) {
+      assert.match(query, /INSERT INTO content.question_translation_options/);
+      assert.match(query, /FROM content.question_versions/);
+      assert.match(query, /JOIN content.question_options/);
+      return Array(4).fill({});
+    }
     if (query.includes("INSERT INTO content.question_versions")) {
       const model = JSON.parse(String(values[5]));
-      assert.equal(model.generation.questionBankAcceptanceMode, "BANK_ONLY");
-      assert.equal(model.generation.publiclyPublishable, false);
+      assert.equal(model.generation.questionBankAcceptanceMode, "FULL_RELEASE");
+      assert.equal(model.generation.publiclyPublishable, true);
     }
     return [];
   }) as unknown as QuestionSqlExecutor;
@@ -80,4 +88,6 @@ test("conversion checks persisted review status before writing and stores a priv
   assert.ok(await convertApprovedGenerationItem(sql, "item", "admin", { manualBankOnly: true }));
   assert.equal(writes.filter(q => q.includes("INSERT INTO content.question_versions")).length, 1);
   assert.equal(writes.filter(q => q.includes("INSERT INTO content.question_options")).length, 4);
+  assert.equal(writes.filter(q => q.includes("INSERT INTO content.question_translations")).length, 1);
+  assert.ok(writes.every(q => !q.includes("'published'")));
 });

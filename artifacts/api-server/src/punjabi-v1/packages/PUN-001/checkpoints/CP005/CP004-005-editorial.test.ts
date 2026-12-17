@@ -48,7 +48,7 @@ test("review controls cover CP004 and CP005",async()=>{
     for(const f of families){
       const result=await adapter.generate({packageId:"PUN-001",language:"pa",canonicalProblemId:`PUN-001-${cp}-${f.familyId}`,count:4,runtimeMode:"review-only",difficulty:f.targetDifficulties[0]!,seed:"editorial-check"});
       assert.equal(result.questions.length,4);
-      assert(result.questions.every(q=>q.humanReviewApproved===false && q.manualApprovalRequired===true && q.questionBankAcceptanceMode==="BANK_ONLY"));
+      assert(result.questions.every(q=>q.humanReviewApproved===false && q.manualApprovalRequired===true && q.questionBankAcceptanceMode==="FULL_RELEASE"));
     }
   }
 });

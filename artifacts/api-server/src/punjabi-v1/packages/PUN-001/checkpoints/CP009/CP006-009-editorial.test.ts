@@ -57,10 +57,10 @@ test("each relation occurs equally often and the key matches both printed pairs"
  assert.notEqual(vocab[6]!.generate(10877,"Hard").metadata.fingerprint,vocab[7]!.generate(28786,"Hard").metadata.fingerprint);
 });
 
-test("all CP006–009 selectors require approval for private bank storage",async()=>{
+test("all CP006–009 selectors require approval for release",async()=>{
  for(const [i,fs] of [verbs,grammar,affixes,vocab].entries())for(const f of fs){
   const result=await adapter.generate({packageId:"PUN-001",language:"pa",canonicalProblemId:`PUN-001-CP00${6+i}-${f.familyId}`,count:4,runtimeMode:"review-only",difficulty:f.targetDifficulties[0]!,seed:"editorial"});
   assert.equal(result.questions.length,4);
-  assert(result.questions.every(q=>q.humanReviewApproved===false && q.manualApprovalRequired===true && q.questionBankAcceptanceMode==="BANK_ONLY"));
+  assert(result.questions.every(q=>q.humanReviewApproved===false && q.manualApprovalRequired===true && q.questionBankAcceptanceMode==="FULL_RELEASE"));
  }
 });
