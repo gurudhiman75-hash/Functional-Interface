@@ -103,7 +103,7 @@ export async function generateInterestAlgebraEngineBatch(request: QuestionStudio
     const result = generateAlgebraStudioBatchV5({language, seed, count, cpId: request.canonicalProblemId,
       qlId: request.questionLanguageId as any, patternId: request.patternId,
       difficulty: request.difficulty === "Mixed" ? undefined : request.difficulty as any, examProfile: algebraProfile(request)});
-    return {questions: result.questions.map(question => { const payload = buildAlgebraBankOnlyReviewPayload(question); return {...payload, packageId: "ALGEBRA", sourcePackageId: question.packageId, options: [...question.options], generationContext: {...payload.generationContext, packageId: "ALGEBRA", sourcePackageId: question.packageId}}; }),
+    return {questions: result.questions.map(question => { const payload = buildAlgebraBankOnlyReviewPayload(question); return {...payload, packageId: "ALGEBRA", sourcePackageId: question.packageId, options: [...payload.options], generationContext: {...payload.generationContext, packageId: "ALGEBRA", sourcePackageId: question.packageId}}; }),
       generationContext: {engineId: "quant-v4", packageId, language, seed, count, examProfile: result.filters.examProfile,
         lifecycleStage: algebra.lifecycleStage, questionBankWritable: algebra.questionBankWritable,
         questionBankAcceptanceMode: algebra.questionBankAcceptanceMode, testEligible: false, mockTestEligible: false,
