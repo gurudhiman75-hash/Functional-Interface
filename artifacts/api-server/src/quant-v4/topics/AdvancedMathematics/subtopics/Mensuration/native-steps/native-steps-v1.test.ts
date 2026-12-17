@@ -6,9 +6,6 @@ import { NATIVE_MODES, NATIVE_STEMS } from "./registry";
 const LATIN = /[A-Za-z]{3,}/;
 // CP-009 patterns share one solve mode, so they are registered by pattern id.
 const keyOf = (solveMode: string, patternId: string) => (solveMode === "mensuration" ? patternId : solveMode);
-// The frozen answers of these two patterns with pi = 3.14 do not follow from their own stems
-// (reported in the audit); the self-check refuses them and the old steps stay.
-const FROZEN_ANSWER_MISMATCH = (patternId: string, stem: string) => (patternId === "MEN-002-QL-111" || patternId === "MEN-002-QL-112") && /3\.14/.test(stem);
 const stripMath = (text: string) =>
   text
     .replace(/\\text\{(?:cm|m|km|mm)\}/g, "")
@@ -22,7 +19,6 @@ test("native steps cover every covered mode and keep hi/pa free of English", () 
       for (const language of ["en", "hi", "pa"] as const) {
         const q = generateMensurationDeliveredQuestionV3({ patternId: pattern.patternId, seed: `${pattern.patternId}:${seed}`, language });
         if (!NATIVE_MODES[keyOf(q.solveMode, pattern.patternId)]) continue;
-        if (FROZEN_ANSWER_MISMATCH(pattern.patternId, q.stem)) continue;
         const text = q.explanation.steps.join("\n");
         assert.match(text, /\\\(/, `${pattern.patternId}:${seed}:${language} should use native steps`);
         assert.ok(q.explanation.steps.length >= 4);

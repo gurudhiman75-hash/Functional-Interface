@@ -399,7 +399,7 @@ function createStem(
     "machine sleeve",
     "hollow metal bush",
   ] as const;
-  const context = choose(
+  const context = state.radialUnit === "m" ? "hollow cylinder" : choose(
     contexts,
     `${MEN_CP011_SURFACE_AREA_AUTHORITY}|CONTEXT|${definition.prototypeId}|${state.seed}`,
   );

@@ -47,6 +47,14 @@ const JOINED_CUBE_FIXTURES: readonly JoinedCubeFixture[] = [
   { id: "JC-06", xCount: 2n, yCount: 2n, zCount: 2n, side: 2n },
   { id: "JC-07", xCount: 3n, yCount: 2n, zCount: 2n, side: 2n },
   { id: "JC-08", xCount: 4n, yCount: 3n, zCount: 2n, side: 1n },
+  { id: "JC-09", xCount: 2n, yCount: 1n, zCount: 1n, side: 7n },
+  { id: "JC-10", xCount: 3n, yCount: 1n, zCount: 1n, side: 8n },
+  { id: "JC-11", xCount: 4n, yCount: 1n, zCount: 1n, side: 9n },
+  { id: "JC-12", xCount: 2n, yCount: 2n, zCount: 1n, side: 7n },
+  { id: "JC-13", xCount: 3n, yCount: 2n, zCount: 1n, side: 6n },
+  { id: "JC-14", xCount: 2n, yCount: 2n, zCount: 2n, side: 6n },
+  { id: "JC-15", xCount: 3n, yCount: 2n, zCount: 2n, side: 6n },
+  { id: "JC-16", xCount: 4n, yCount: 3n, zCount: 2n, side: 5n },
 ] as const;
 
 const FLOOR_CUBOID_FIXTURES: readonly FloorCuboidFixture[] = [
@@ -58,6 +66,14 @@ const FLOOR_CUBOID_FIXTURES: readonly FloorCuboidFixture[] = [
   { id: "FC-06", length: 24n, breadth: 16n, height: 11n },
   { id: "FC-07", length: 30n, breadth: 20n, height: 14n },
   { id: "FC-08", length: 16n, breadth: 11n, height: 7n },
+  { id: "FC-09", length: 24n, breadth: 20n, height: 18n },
+  { id: "FC-10", length: 26n, breadth: 22n, height: 19n },
+  { id: "FC-11", length: 29n, breadth: 24n, height: 20n },
+  { id: "FC-12", length: 32n, breadth: 26n, height: 22n },
+  { id: "FC-13", length: 36n, breadth: 28n, height: 23n },
+  { id: "FC-14", length: 38n, breadth: 30n, height: 25n },
+  { id: "FC-15", length: 44n, breadth: 34n, height: 28n },
+  { id: "FC-16", length: 30n, breadth: 25n, height: 21n },
 ] as const;
 
 export interface MenCp011HiddenFaceDefinition {

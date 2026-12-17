@@ -180,7 +180,7 @@ function shell(coef: number, hemi: boolean): ModeFn {
 }
 const joined: ModeFn = (_n, _u, s) => {
   const a = nums(s)[0]; if (a === undefined) return null;
-  const m3 = /in (\d+), (\d+) and (\d+) cubes/.exec(s); const m2 = /(\d+) by (\d+)(?: by (\d+))?/.exec(s); const m1 = /row of (\d+) cubes/.exec(s);
+  const m3 = /in (\d+), (\d+) and (\d+) cubes/.exec(s) ?? /arranged as (\d+) × (\d+) × (\d+)/.exec(s); const m2 = /(\d+) by (\d+)(?: by (\d+))?/.exec(s); const m1 = /row of (\d+) cubes/.exec(s);
   const d = m3 ? [Number(m3[1]), Number(m3[2]), Number(m3[3])] : m2 ? [Number(m2[1]), Number(m2[2]), Number(m2[3] ?? 1)] : m1 ? [Number(m1[1]), 1, 1] : null;
   if (!d) return null;
   const [l, w, h] = d as [number, number, number]; const un = unitOfStem(s);

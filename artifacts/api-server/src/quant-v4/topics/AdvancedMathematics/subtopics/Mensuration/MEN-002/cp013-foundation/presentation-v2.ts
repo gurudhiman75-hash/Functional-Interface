@@ -57,10 +57,10 @@ function polishStem(id:string,stem:string){
   if(id==='CP013-W3-SSC-CYL-HEMI-TOY-VOLUME'){
     return polished.replace(
       /^A toy is a cylinder surmounted by a hemisphere/,
-      'A decorative metal toy consists of a cylinder surmounted by a hemisphere',
+      'A decorative metal toy has a cylindrical base topped by a hemisphere',
     );
   }
-  return polished;
+  return polished.replace("A toy is a cylinder surmounted by a hemisphere", "A toy has a cylindrical base topped by a hemisphere");
 }
 
 export type MenCp013PresentationV2Question = MenCp013Question & {

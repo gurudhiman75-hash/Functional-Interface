@@ -108,6 +108,7 @@ export const WORDS: Record<string, L3> = {
   door: { en: "door", hi: "दरवाज़ा", pa: "ਦਰਵਾਜ਼ਾ" },
   wire: { en: "wire", hi: "तार", pa: "ਤਾਰ" },
   length: { en: "fencing", hi: "बाड़", pa: "ਵਾੜ" },
+  clothLength: { en: "cloth length", hi: "कपड़े की लंबाई", pa: "ਕੱਪੜੇ ਦੀ ਲੰਬਾਈ" },
   road: { en: "roads", hi: "सड़कें", pa: "ਸੜਕਾਂ" },
   left: { en: "left", hi: "बचा", pa: "ਬਚਿਆ" },
   rect: { en: "rectangle", hi: "आयत", pa: "ਆਇਤ" },

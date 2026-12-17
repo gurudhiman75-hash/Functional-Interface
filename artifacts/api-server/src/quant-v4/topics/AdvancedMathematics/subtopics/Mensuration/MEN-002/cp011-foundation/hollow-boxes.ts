@@ -83,6 +83,14 @@ const CUBE_FIXTURES: readonly HollowBoxFixture[] = [
   { id: "HC-06", outerLength: 16n, outerBreadth: 16n, outerHeight: 16n, thickness: 3n },
   { id: "HC-07", outerLength: 18n, outerBreadth: 18n, outerHeight: 18n, thickness: 3n },
   { id: "HC-08", outerLength: 20n, outerBreadth: 20n, outerHeight: 20n, thickness: 4n },
+  { id: "HC-09", outerLength: 22n, outerBreadth: 22n, outerHeight: 22n, thickness: 1n },
+  { id: "HC-10", outerLength: 24n, outerBreadth: 24n, outerHeight: 24n, thickness: 1n },
+  { id: "HC-11", outerLength: 26n, outerBreadth: 26n, outerHeight: 26n, thickness: 2n },
+  { id: "HC-12", outerLength: 28n, outerBreadth: 28n, outerHeight: 28n, thickness: 2n },
+  { id: "HC-13", outerLength: 29n, outerBreadth: 29n, outerHeight: 29n, thickness: 2n },
+  { id: "HC-14", outerLength: 30n, outerBreadth: 30n, outerHeight: 30n, thickness: 3n },
+  { id: "HC-15", outerLength: 32n, outerBreadth: 32n, outerHeight: 32n, thickness: 3n },
+  { id: "HC-16", outerLength: 34n, outerBreadth: 34n, outerHeight: 34n, thickness: 4n },
 ] as const;
 
 const CUBOID_FIXTURES: readonly HollowBoxFixture[] = [
@@ -94,6 +102,14 @@ const CUBOID_FIXTURES: readonly HollowBoxFixture[] = [
   { id: "HB-06", outerLength: 22n, outerBreadth: 17n, outerHeight: 13n, thickness: 3n },
   { id: "HB-07", outerLength: 26n, outerBreadth: 20n, outerHeight: 16n, thickness: 3n },
   { id: "HB-08", outerLength: 30n, outerBreadth: 24n, outerHeight: 18n, thickness: 4n },
+  { id: "HB-09", outerLength: 27n, outerBreadth: 24n, outerHeight: 22n, thickness: 1n },
+  { id: "HB-10", outerLength: 29n, outerBreadth: 26n, outerHeight: 23n, thickness: 1n },
+  { id: "HB-11", outerLength: 32n, outerBreadth: 28n, outerHeight: 24n, thickness: 2n },
+  { id: "HB-12", outerLength: 34n, outerBreadth: 30n, outerHeight: 26n, thickness: 2n },
+  { id: "HB-13", outerLength: 38n, outerBreadth: 32n, outerHeight: 28n, thickness: 2n },
+  { id: "HB-14", outerLength: 36n, outerBreadth: 31n, outerHeight: 27n, thickness: 3n },
+  { id: "HB-15", outerLength: 40n, outerBreadth: 34n, outerHeight: 30n, thickness: 3n },
+  { id: "HB-16", outerLength: 44n, outerBreadth: 38n, outerHeight: 32n, thickness: 4n },
 ] as const;
 
 export interface MenCp011HollowBoxState {

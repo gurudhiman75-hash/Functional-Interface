@@ -7,7 +7,7 @@ const LABELS = ["A", "B", "C", "D"] as const;
 const RADII = [3n, 4n, 5n, 6n, 7n, 8n, 9n, 10n, 12n, 14n, 15n, 18n, 21n] as const;
 const OTHER = [2n, 3n, 4n, 5n, 6n, 7n, 9n] as const;
 const RATES = [2n, 3n, 4n, 5n, 6n, 8n, 10n, 12n] as const;
-const CHANGES = [10n, 20n, 25n, 50n] as const;
+const CHANGES = [10n, 20n, 25n, 50n, 5n, 15n, 30n, 35n, 40n, 45n, 60n, 70n, 75n, 80n, 90n] as const;
 
 function hash(text: string) { let h = 2166136261 >>> 0; for (const c of text) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619) >>> 0; } return h; }
 function pick<T>(items: readonly T[], key: string) { return items[hash(key) % items.length]!; }

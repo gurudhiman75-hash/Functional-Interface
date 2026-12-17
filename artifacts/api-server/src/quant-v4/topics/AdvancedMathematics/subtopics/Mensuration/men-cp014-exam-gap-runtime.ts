@@ -138,17 +138,30 @@ function bricks(r: () => number, d: Diff): Built {
 }
 
 // ---------- 4. inradius / circumradius ----------
-const TRI: Array<[number, number, number, boolean]> = [[6, 8, 10, true], [5, 12, 13, true], [9, 12, 15, true], [8, 15, 17, true], [7, 24, 25, true], [20, 21, 29, true], [13, 14, 15, false]];
+const TRI: Array<[number, number, number, boolean]> = [[6, 8, 10, true], [5, 12, 13, true], [9, 12, 15, true], [8, 15, 17, true], [7, 24, 25, true], [20, 21, 29, true], [12, 16, 20, true], [10, 24, 26, true], [15, 20, 25, true], [16, 30, 34, true], [18, 24, 30, true], [12, 35, 37, true], [9, 40, 41, true], [21, 28, 35, true], [24, 32, 40, true], [13, 14, 15, false], [26, 28, 30, false]];
 function triRadius(r: () => number, d: Diff): Built {
-  const pool = d === "Easy" ? TRI.slice(0, 3) : d === "Medium" ? TRI.slice(0, 6) : TRI;
+  const pool = d === "Easy" ? TRI.slice(0, 9) : d === "Medium" ? TRI.slice(0, 15) : TRI;
   const [a, b, c, right] = pick(r, pool);
   const circ = right && d !== "Easy" && r() > 0.5;
   const s = (a + b + c) / 2;
   const area = right ? (a * b) / 2 : Math.sqrt(s * (s - a) * (s - b) * (s - c));
   const inr = area / s;
-  const q = (l: "en" | "hi" | "pa") => l === "en" ? `The sides of a ${right ? "right-angled " : ""}triangle are ${a} cm, ${b} cm and ${c} cm. Find the radius of its ${circ ? "circumscribed" : "inscribed"} circle.`
-    : l === "hi" ? `एक ${right ? "समकोण " : ""}त्रिभुज की भुजाएँ ${a} cm, ${b} cm और ${c} cm हैं। उसके ${circ ? "परिवृत्त (बाहर से स्पर्श करने वाले)" : "अंतःवृत्त (अंदर बने)"} वृत्त की त्रिज्या ज्ञात कीजिए।`
-      : `ਇੱਕ ${right ? "ਸਮਕੋਣ " : ""}ਤਿਕੋਣ ਦੀਆਂ ਭੁਜਾਵਾਂ ${a} cm, ${b} cm ਅਤੇ ${c} cm ਹਨ। ਇਸ ਦੇ ${circ ? "ਪਰਿਵ੍ਰਿੱਤ (ਬਾਹਰੋਂ ਛੂੰਹਦੇ)" : "ਅੰਤਰ-ਚੱਕਰ (ਅੰਦਰ ਬਣੇ)"} ਚੱਕਰ ਦਾ ਅਰਧ-ਵਿਆਸ ਪਤਾ ਕਰੋ।`;
+  const sides = T(`${a} cm, ${b} cm and ${c} cm`, `${a} cm, ${b} cm और ${c} cm`, `${a} cm, ${b} cm ਅਤੇ ${c} cm`);
+  const circle = circ
+    ? T("passes through all three vertices", "तीनों शीर्षों से होकर गुजरता है", "ਤਿੰਨਾਂ ਸਿਖਰਾਂ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ")
+    : T("touches all three sides from inside", "तीनों भुजाओं को अंदर से छूता है", "ਤਿੰਨਾਂ ਭੁਜਾਵਾਂ ਨੂੰ ਅੰਦਰੋਂ ਛੂੰਹਦਾ ਹੈ");
+  const stem = d === "Easy" ? T(
+    `A right triangle has sides ${sides.en}. Find the radius of its inscribed circle.`,
+    `एक समकोण त्रिभुज की भुजाएँ ${sides.hi} हैं। उसके अंतःवृत्त की त्रिज्या ज्ञात कीजिए।`,
+    `ਇੱਕ ਸਮਕੋਣ ਤਿਕੋਣ ਦੀਆਂ ਭੁਜਾਵਾਂ ${sides.pa} ਹਨ। ਇਸ ਦੇ ਅੰਦਰ ਬਣੇ ਅਤੇ ਤਿੰਨਾਂ ਭੁਜਾਵਾਂ ਨੂੰ ਛੂਹਣ ਵਾਲੇ ਚੱਕਰ ਦਾ ਅਰਧ-ਵਿਆਸ ਪਤਾ ਕਰੋ।`)
+    : d === "Medium" ? T(
+    `A right triangle has sides ${sides.en}. A circle ${circle.en} of the triangle. What is its radius?`,
+    `एक समकोण त्रिभुज की भुजाएँ ${sides.hi} हैं। एक वृत्त त्रिभुज ${circ ? "के" : "की"} ${circle.hi}। उसकी त्रिज्या कितनी है?`,
+    `ਇੱਕ ਸਮਕੋਣ ਤਿਕੋਣ ਦੀਆਂ ਭੁਜਾਵਾਂ ${sides.pa} ਹਨ। ਇੱਕ ਚੱਕਰ ਤਿਕੋਣ ${circ ? "ਦੇ" : "ਦੀਆਂ"} ${circle.pa}। ਇਸ ਦਾ ਅਰਧ-ਵਿਆਸ ਕਿੰਨਾ ਹੈ?`)
+    : T(
+    `A triangular plate has sides ${sides.en}. A circle drawn on the same plane ${circle.en} of the plate. Find its radius.`,
+    `एक त्रिभुजाकार प्लेट की भुजाएँ ${sides.hi} हैं। एक वृत्त प्लेट ${circ ? "के" : "की"} ${circle.hi}। वृत्त की त्रिज्या ज्ञात कीजिए।`,
+    `ਇੱਕ ਤਿਕੋਣੀ ਪਲੇਟ ਦੀਆਂ ਭੁਜਾਵਾਂ ${sides.pa} ਹਨ। ਇੱਕ ਚੱਕਰ ਪਲੇਟ ${circ ? "ਦੇ" : "ਦੀਆਂ"} ${circle.pa}। ਚੱਕਰ ਦਾ ਅਰਧ-ਵਿਆਸ ਪਤਾ ਕਰੋ।`);
   const value = circ ? c / 2 : inr;
   const lines = circ
     ? [`\\text{§hyp§} = ${c}\\,\\text{cm}`, `R = \\frac{c}{2} = \\frac{${c}}{2} = ${sh(c / 2)}\\,\\text{cm}`]
@@ -158,31 +171,40 @@ function triRadius(r: () => number, d: Diff): Built {
   const spec: Spec = {
     given: [g("a", a, "cm"), g("b", b, "cm"), g("c", c, "cm")],
     asked: circ ? T("circumradius", "परिवृत्त की त्रिज्या", "ਪਰਿਵ੍ਰਿੱਤ ਦਾ ਅਰਧ-ਵਿਆਸ") : T("inradius", "अंतःवृत्त की त्रिज्या", "ਅੰਤਰ-ਚੱਕਰ ਦਾ ਅਰਧ-ਵਿਆਸ"),
-    why: circ ? T("In a right-angled triangle the hypotenuse is a diameter of the circumscribed circle, so R = hypotenuse ÷ 2.", "समकोण त्रिभुज में कर्ण परिवृत्त का व्यास होता है, इसलिए R = कर्ण ÷ 2।", "ਸਮਕੋਣ ਤਿਕੋਣ ਵਿੱਚ ਕਰਣ ਪਰਿਵ੍ਰਿੱਤ ਦਾ ਵਿਆਸ ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ R = ਕਰਣ ÷ 2।")
+    why: circ ? T("The squares of the two shorter sides add up to the square of the longest side. The triangle is right-angled, so its longest side is the circle’s diameter. Halve it to find the radius.", "समकोण त्रिभुज में कर्ण परिवृत्त का व्यास होता है, इसलिए R = कर्ण ÷ 2।", "ਸਮਕੋਣ ਤਿਕੋਣ ਵਿੱਚ ਕਰਣ ਪਰਿਵ੍ਰਿੱਤ ਦਾ ਵਿਆਸ ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ R = ਕਰਣ ÷ 2।")
       : T("Area of a triangle = r × s, where s is half the perimeter. So r = area ÷ s.", "त्रिभुज का क्षेत्रफल = r × s, जहाँ s परिमाप का आधा है। इसलिए r = क्षेत्रफल ÷ s।", "ਤਿਕੋਣ ਦਾ ਖੇਤਰਫਲ = r × s, ਜਿੱਥੇ s ਘੇਰੇ ਦਾ ਅੱਧਾ ਹੈ। ਇਸ ਲਈ r = ਖੇਤਰਫਲ ÷ s।"),
-    tip: circ ? undefined : T("For a right triangle, r = (a + b − c) ÷ 2 gives the answer straight away.", "समकोण त्रिभुज के लिए r = (a + b − c) ÷ 2 से सीधे उत्तर मिल जाता है।", "ਸਮਕੋਣ ਤਿਕੋਣ ਲਈ r = (a + b − c) ÷ 2 ਨਾਲ ਸਿੱਧਾ ਉੱਤਰ ਮਿਲ ਜਾਂਦਾ ਹੈ।"),
+    tip: circ || !right ? undefined : T("For a right triangle, r = (a + b − c) ÷ 2 gives the answer straight away.", "समकोण त्रिभुज के लिए r = (a + b − c) ÷ 2 से सीधे उत्तर मिल जाता है।", "ਸਮਕੋਣ ਤਿਕੋਣ ਲਈ r = (a + b − c) ÷ 2 ਨਾਲ ਸਿੱਧਾ ਉੱਤਰ ਮਿਲ ਜਾਂਦਾ ਹੈ।"),
     lines, value,
   };
-  return { stem: T(q("en"), q("hi"), q("pa")), spec, unit: "cm", distractors: [circ ? inr : (right ? c / 2 : area / 2), value * 2, value + 1, value - 1, s / 2, area / c] };
+  return { stem, spec, unit: "cm", distractors: [circ ? inr : (right ? c / 2 : area / 2), value * 2, value + 1, value - 1, s / 2, area / c] };
 }
 
 // ---------- 5. segment of a circle ----------
 function segment(r: () => number, d: Diff): Built {
-  const rad = pick(r, d === "Easy" ? [7, 14] : d === "Medium" ? [7, 14, 21] : [14, 21, 28, 35]);
+  const rad = pick(r, d === "Easy" ? [7, 14, 21, 28, 35, 42, 49, 56] : [14, 21, 28, 35, 42, 49, 56, 63, 70, 77, 84, 91, 98, 105, 112]);
   const A = (2 * rad * rad) / 7;
-  const q = (l: "en" | "hi" | "pa") => l === "en" ? `A chord of a circle of radius ${rad} cm subtends a right angle at the centre. Find the area of the minor segment. Use $\\pi = ${PI}$.`
-    : l === "hi" ? `${rad} cm त्रिज्या वाले एक वृत्त की एक जीवा केंद्र पर समकोण बनाती है। लघु वृत्तखंड का क्षेत्रफल ज्ञात कीजिए। $\\pi = ${PI}$ लीजिए।`
-      : `${rad} cm ਅਰਧ-ਵਿਆਸ ਵਾਲੇ ਇੱਕ ਚੱਕਰ ਦੀ ਇੱਕ ਜੀਵਾ ਕੇਂਦਰ ਉੱਤੇ ਸਮਕੋਣ ਬਣਾਉਂਦੀ ਹੈ। ਛੋਟੇ ਚੱਕਰ-ਖੰਡ ਦਾ ਖੇਤਰਫਲ ਪਤਾ ਕਰੋ। $\\pi = ${PI}$ ਲਓ।`;
+  const stem = d === "Easy" ? T(
+    `A chord of a circle of radius ${rad} cm subtends a right angle at the centre. Find the area of the minor segment. Use $\\pi = ${PI}$.`,
+    `${rad} cm त्रिज्या वाले वृत्त की एक जीवा केंद्र पर समकोण बनाती है। लघु वृत्तखंड का क्षेत्रफल ज्ञात कीजिए। $\\pi = ${PI}$ लीजिए।`,
+    `${rad} cm ਅਰਧ-ਵਿਆਸ ਵਾਲੇ ਚੱਕਰ ਦੀ ਇੱਕ ਜੀਵਾ ਕੇਂਦਰ ਉੱਤੇ ਸਮਕੋਣ ਬਣਾਉਂਦੀ ਹੈ। ਛੋਟੇ ਚੱਕਰ-ਖੰਡ ਦਾ ਖੇਤਰਫਲ ਪਤਾ ਕਰੋ। $\\pi = ${PI}$ ਲਓ।`)
+    : d === "Medium" ? T(
+    `Two perpendicular radii of a circle of radius ${rad} cm meet the circle at A and B. Find the area between chord AB and the shorter arc AB. Use $\\pi = ${PI}$.`,
+    `${rad} cm त्रिज्या वाले वृत्त की दो परस्पर लंब त्रिज्याएँ वृत्त को A और B पर मिलती हैं। जीवा AB और छोटे चाप AB के बीच का क्षेत्रफल ज्ञात कीजिए। $\\pi = ${PI}$ लीजिए।`,
+    `${rad} cm ਅਰਧ-ਵਿਆਸ ਵਾਲੇ ਚੱਕਰ ਦੇ ਦੋ ਆਪਸ ਵਿੱਚ ਲੰਬ ਅਰਧ-ਵਿਆਸ ਚੱਕਰ ਨੂੰ A ਤੇ B ਉੱਤੇ ਮਿਲਦੇ ਹਨ। ਜੀਵਾ AB ਤੇ ਛੋਟੀ ਚਾਪ AB ਵਿਚਕਾਰਲਾ ਖੇਤਰਫਲ ਪਤਾ ਕਰੋ। $\\pi = ${PI}$ ਲਓ।`)
+    : T(
+    `A circular sheet of radius ${rad} cm is cut along a chord that makes a right angle at the centre. What is the area of the smaller piece? Use $\\pi = ${PI}$.`,
+    `${rad} cm त्रिज्या की गोल चादर को एक जीवा के अनुदिश काटा गया। यह जीवा केंद्र पर समकोण बनाती है। छोटे टुकड़े का क्षेत्रफल कितना है? $\\pi = ${PI}$ लीजिए।`,
+    `${rad} cm ਅਰਧ-ਵਿਆਸ ਵਾਲੀ ਗੋਲ ਚਾਦਰ ਨੂੰ ਇੱਕ ਜੀਵਾ ਦੇ ਨਾਲ ਕੱਟਿਆ ਗਿਆ। ਇਹ ਜੀਵਾ ਕੇਂਦਰ ਉੱਤੇ ਸਮਕੋਣ ਬਣਾਉਂਦੀ ਹੈ। ਛੋਟੇ ਟੁਕੜੇ ਦਾ ਖੇਤਰਫਲ ਕਿੰਨਾ ਹੈ? $\\pi = ${PI}$ ਲਓ।`);
   const sector = (22 / 7) * rad * rad / 4; const tri = (rad * rad) / 2;
   const spec: Spec = {
     given: [g("r", rad, "cm"), `\\theta = 90^{\\circ}`, `\\pi = ${PI}`],
     asked: T("area of the minor segment", "लघु वृत्तखंड का क्षेत्रफल", "ਛੋਟੇ ਚੱਕਰ-ਖੰਡ ਦਾ ਖੇਤਰਫਲ"),
-    why: T("Segment = sector − triangle. The sector has angle 90°, so it is a quarter circle. The triangle formed by the two radii and the chord has legs r and r.", "वृत्तखंड = त्रिज्यखंड − त्रिभुज। त्रिज्यखंड का कोण 90° है, यानी चौथाई वृत्त। दो त्रिज्याओं और जीवा से बने त्रिभुज की दोनों भुजाएँ r हैं।", "ਚੱਕਰ-ਖੰਡ = ਚੱਕਰ-ਟੁਕੜਾ − ਤਿਕੋਣ। ਚੱਕਰ-ਟੁਕੜੇ ਦਾ ਕੋਣ 90° ਹੈ, ਯਾਨੀ ਚੌਥਾਈ ਚੱਕਰ। ਦੋ ਅਰਧ-ਵਿਆਸਾਂ ਅਤੇ ਜੀਵਾ ਨਾਲ ਬਣੇ ਤਿਕੋਣ ਦੀਆਂ ਦੋਵੇਂ ਭੁਜਾਵਾਂ r ਹਨ।"),
+    why: T("The two radii enclose a quarter of the circle. Subtract the right triangle between them to leave the area between the chord and the shorter arc.", "दोनों त्रिज्याएँ वृत्त का चौथाई हिस्सा घेरती हैं। इस हिस्से के क्षेत्रफल से समकोण त्रिभुज का क्षेत्रफल घटाएँ। बचा हुआ भाग जीवा और छोटे चाप के बीच है।", "ਦੋਵੇਂ ਅਰਧ-ਵਿਆਸ ਚੱਕਰ ਦਾ ਚੌਥਾ ਹਿੱਸਾ ਬਣਾਉਂਦੇ ਹਨ। ਇਸ ਹਿੱਸੇ ਦੇ ਖੇਤਰਫਲ ਵਿੱਚੋਂ ਸਮਕੋਣ ਤਿਕੋਣ ਦਾ ਖੇਤਰਫਲ ਘਟਾਓ। ਬਾਕੀ ਖੇਤਰਫਲ ਜੀਵਾ ਤੇ ਛੋਟੀ ਚਾਪ ਦੇ ਵਿਚਕਾਰ ਹੈ।"),
     tip: T("For 90°: segment = r² × 2 ÷ 7 when π = 22/7.", "90° के लिए: π = 22/7 पर वृत्तखंड = r² × 2 ÷ 7।", "90° ਲਈ: π = 22/7 ਉੱਤੇ ਚੱਕਰ-ਖੰਡ = r² × 2 ÷ 7।"),
     lines: [`\\text{§sector§} = \\frac{90}{360} \\times \\pi r^{2} = \\frac{1}{4} \\times ${PI} \\times ${rad * rad} = ${sh(sector)}\\,\\text{cm}^{2}`, `\\text{§tri§} = \\frac{1}{2} r^{2} = \\frac{1}{2} \\times ${rad * rad} = ${sh(tri)}\\,\\text{cm}^{2}`, `\\text{§seg§} = ${sh(sector)} - ${sh(tri)} = ${sh(A)}\\,\\text{cm}^{2}`],
     value: A,
   };
-  return { stem: T(q("en"), q("hi"), q("pa")), spec, unit: "cm²", distractors: [sector, tri, sector + tri, A * 2, (22 / 7) * rad * rad / 2 - tri] };
+  return { stem, spec, unit: "cm²", distractors: [sector, tri, sector + tri, A * 2, (22 / 7) * rad * rad / 2 - tri] };
 }
 
 // ---------- 6. rain on a roof ----------

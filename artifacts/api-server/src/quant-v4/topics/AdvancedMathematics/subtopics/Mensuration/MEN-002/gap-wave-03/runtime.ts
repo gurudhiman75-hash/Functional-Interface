@@ -48,6 +48,13 @@ const HEIGHT_DIAGONAL_STATES = [
   { length: 9n, breadth: 12n, height: 20n, diagonal: 25n },
   { length: 12n, breadth: 16n, height: 15n, diagonal: 25n },
   { length: 9n, breadth: 12n, height: 36n, diagonal: 39n },
+  { length: 12n, breadth: 16n, height: 48n, diagonal: 52n },
+  { length: 18n, breadth: 24n, height: 40n, diagonal: 50n },
+  { length: 24n, breadth: 32n, height: 30n, diagonal: 50n },
+  { length: 18n, breadth: 24n, height: 72n, diagonal: 78n },
+  { length: 27n, breadth: 36n, height: 60n, diagonal: 75n },
+  { length: 36n, breadth: 48n, height: 45n, diagonal: 75n },
+  { length: 27n, breadth: 36n, height: 108n, diagonal: 117n },
 ] as const;
 
 const BASE_AREA_PERIMETER_STATES = [
@@ -56,6 +63,16 @@ const BASE_AREA_PERIMETER_STATES = [
   { longer: 18n, shorter: 10n },
   { longer: 20n, shorter: 12n },
   { longer: 24n, shorter: 14n },
+  { longer: 24n, shorter: 16n },
+  { longer: 30n, shorter: 18n },
+  { longer: 36n, shorter: 20n },
+  { longer: 40n, shorter: 24n },
+  { longer: 48n, shorter: 28n },
+  { longer: 36n, shorter: 24n },
+  { longer: 45n, shorter: 27n },
+  { longer: 54n, shorter: 30n },
+  { longer: 60n, shorter: 36n },
+  { longer: 72n, shorter: 42n },
 ] as const;
 
 const VOLUME_RATIO_STATES = [
@@ -64,6 +81,16 @@ const VOLUME_RATIO_STATES = [
   { ratioL: 5n, ratioB: 3n, scale: 4n, height: 7n },
   { ratioL: 5n, ratioB: 4n, scale: 6n, height: 8n },
   { ratioL: 7n, ratioB: 5n, scale: 4n, height: 9n },
+  { ratioL: 3n, ratioB: 2n, scale: 8n, height: 10n },
+  { ratioL: 4n, ratioB: 3n, scale: 10n, height: 12n },
+  { ratioL: 5n, ratioB: 3n, scale: 8n, height: 14n },
+  { ratioL: 5n, ratioB: 4n, scale: 12n, height: 16n },
+  { ratioL: 7n, ratioB: 5n, scale: 8n, height: 18n },
+  { ratioL: 3n, ratioB: 2n, scale: 12n, height: 15n },
+  { ratioL: 4n, ratioB: 3n, scale: 15n, height: 18n },
+  { ratioL: 5n, ratioB: 3n, scale: 12n, height: 21n },
+  { ratioL: 5n, ratioB: 4n, scale: 18n, height: 24n },
+  { ratioL: 7n, ratioB: 5n, scale: 12n, height: 27n },
 ] as const;
 
 const CUBE_SIDES = [4n, 5n, 7n, 8n, 9n, 11n] as const;
@@ -74,6 +101,14 @@ const EQUAL_VOLUME_STATES = [
   { side: 10n, length: 5n, breadth: 10n, height: 20n },
   { side: 12n, length: 6n, breadth: 12n, height: 24n },
   { side: 14n, length: 7n, breadth: 14n, height: 28n },
+  { side: 16n, length: 8n, breadth: 16n, height: 32n },
+  { side: 20n, length: 10n, breadth: 20n, height: 40n },
+  { side: 24n, length: 12n, breadth: 24n, height: 48n },
+  { side: 28n, length: 14n, breadth: 28n, height: 56n },
+  { side: 18n, length: 9n, breadth: 18n, height: 36n },
+  { side: 30n, length: 15n, breadth: 30n, height: 60n },
+  { side: 36n, length: 18n, breadth: 36n, height: 72n },
+  { side: 42n, length: 21n, breadth: 42n, height: 84n },
 ] as const;
 
 const VOLUME_COMPARISON_STATES = [
@@ -82,6 +117,16 @@ const VOLUME_COMPARISON_STATES = [
   { cubeSide: 14n, length: 12n, breadth: 9n, height: 8n },
   { cubeSide: 16n, length: 14n, breadth: 10n, height: 9n },
   { cubeSide: 18n, length: 15n, breadth: 12n, height: 10n },
+  { cubeSide: 20n, length: 16n, breadth: 14n, height: 12n },
+  { cubeSide: 24n, length: 20n, breadth: 16n, height: 14n },
+  { cubeSide: 28n, length: 24n, breadth: 18n, height: 16n },
+  { cubeSide: 32n, length: 28n, breadth: 20n, height: 18n },
+  { cubeSide: 36n, length: 30n, breadth: 24n, height: 20n },
+  { cubeSide: 30n, length: 24n, breadth: 21n, height: 18n },
+  { cubeSide: 36n, length: 30n, breadth: 24n, height: 21n },
+  { cubeSide: 42n, length: 36n, breadth: 27n, height: 24n },
+  { cubeSide: 48n, length: 42n, breadth: 30n, height: 27n },
+  { cubeSide: 54n, length: 45n, breadth: 36n, height: 30n },
 ] as const;
 
 const ROTATION_STATES = [
@@ -90,6 +135,16 @@ const ROTATION_STATES = [
   { box: [18n, 15n, 13n], block: [4n, 3n, 2n] },
   { box: [20n, 17n, 14n], block: [6n, 5n, 4n] },
   { box: [24n, 19n, 16n], block: [5n, 4n, 2n] },
+  { box: [24n, 22n, 22n], block: [10n, 6n, 4n] },
+  { box: [30n, 26n, 22n], block: [8n, 6n, 4n] },
+  { box: [36n, 30n, 26n], block: [8n, 6n, 4n] },
+  { box: [40n, 34n, 28n], block: [12n, 10n, 8n] },
+  { box: [48n, 38n, 32n], block: [10n, 8n, 4n] },
+  { box: [36n, 33n, 33n], block: [15n, 9n, 6n] },
+  { box: [45n, 39n, 33n], block: [12n, 9n, 6n] },
+  { box: [54n, 45n, 39n], block: [12n, 9n, 6n] },
+  { box: [60n, 51n, 42n], block: [18n, 15n, 12n] },
+  { box: [72n, 57n, 48n], block: [15n, 12n, 6n] },
 ] as const;
 
 const WASTE_STATES = [
@@ -98,6 +153,16 @@ const WASTE_STATES = [
   { length: 22n, breadth: 15n, height: 11n, cubeSide: 4n },
   { length: 19n, breadth: 14n, height: 10n, cubeSide: 3n },
   { length: 27n, breadth: 16n, height: 13n, cubeSide: 5n },
+  { length: 26n, breadth: 20n, height: 16n, cubeSide: 6n },
+  { length: 34n, breadth: 22n, height: 18n, cubeSide: 8n },
+  { length: 44n, breadth: 30n, height: 22n, cubeSide: 8n },
+  { length: 38n, breadth: 28n, height: 20n, cubeSide: 6n },
+  { length: 54n, breadth: 32n, height: 26n, cubeSide: 10n },
+  { length: 39n, breadth: 30n, height: 24n, cubeSide: 9n },
+  { length: 51n, breadth: 33n, height: 27n, cubeSide: 12n },
+  { length: 66n, breadth: 45n, height: 33n, cubeSide: 12n },
+  { length: 57n, breadth: 42n, height: 30n, cubeSide: 9n },
+  { length: 81n, breadth: 48n, height: 39n, cubeSide: 15n },
 ] as const;
 
 const GRID_CUT_STATES = [
@@ -106,6 +171,16 @@ const GRID_CUT_STATES = [
   { alongLength: 6n, alongBreadth: 5n, alongHeight: 4n, side: 2n },
   { alongLength: 7n, alongBreadth: 4n, alongHeight: 3n, side: 3n },
   { alongLength: 8n, alongBreadth: 5n, alongHeight: 3n, side: 2n },
+  { alongLength: 4n, alongBreadth: 3n, alongHeight: 2n, side: 6n },
+  { alongLength: 5n, alongBreadth: 4n, alongHeight: 3n, side: 4n },
+  { alongLength: 6n, alongBreadth: 5n, alongHeight: 4n, side: 4n },
+  { alongLength: 7n, alongBreadth: 4n, alongHeight: 3n, side: 6n },
+  { alongLength: 8n, alongBreadth: 5n, alongHeight: 3n, side: 4n },
+  { alongLength: 4n, alongBreadth: 3n, alongHeight: 2n, side: 9n },
+  { alongLength: 5n, alongBreadth: 4n, alongHeight: 3n, side: 6n },
+  { alongLength: 6n, alongBreadth: 5n, alongHeight: 4n, side: 6n },
+  { alongLength: 7n, alongBreadth: 4n, alongHeight: 3n, side: 9n },
+  { alongLength: 8n, alongBreadth: 5n, alongHeight: 3n, side: 6n },
 ] as const;
 
 const WIRE_COST_STATES = [
@@ -114,6 +189,16 @@ const WIRE_COST_STATES = [
   { length: 10n, breadth: 6n, height: 5n, rate: 9n },
   { length: 12n, breadth: 7n, height: 6n, rate: 11n },
   { length: 14n, breadth: 8n, height: 7n, rate: 13n },
+  { length: 12n, breadth: 8n, height: 6n, rate: 5n },
+  { length: 16n, breadth: 10n, height: 8n, rate: 7n },
+  { length: 20n, breadth: 12n, height: 10n, rate: 9n },
+  { length: 24n, breadth: 14n, height: 12n, rate: 11n },
+  { length: 28n, breadth: 16n, height: 14n, rate: 13n },
+  { length: 18n, breadth: 12n, height: 9n, rate: 5n },
+  { length: 24n, breadth: 15n, height: 12n, rate: 7n },
+  { length: 30n, breadth: 18n, height: 15n, rate: 9n },
+  { length: 36n, breadth: 21n, height: 18n, rate: 11n },
+  { length: 42n, breadth: 24n, height: 21n, rate: 13n },
 ] as const;
 
 const WIRE_RATE_STATES = [
@@ -122,6 +207,16 @@ const WIRE_RATE_STATES = [
   { side: 8n, rate: 7n },
   { side: 10n, rate: 9n },
   { side: 12n, rate: 11n },
+  { side: 8n, rate: 3n },
+  { side: 12n, rate: 5n },
+  { side: 16n, rate: 7n },
+  { side: 20n, rate: 9n },
+  { side: 24n, rate: 11n },
+  { side: 12n, rate: 3n },
+  { side: 18n, rate: 5n },
+  { side: 24n, rate: 7n },
+  { side: 30n, rate: 9n },
+  { side: 36n, rate: 11n },
 ] as const;
 
 const PAINT_STATES = [
@@ -130,6 +225,16 @@ const PAINT_STATES = [
   { length: 16n, breadth: 10n, height: 7n },
   { length: 18n, breadth: 12n, height: 8n },
   { length: 20n, breadth: 11n, height: 9n },
+  { length: 24n, breadth: 16n, height: 10n },
+  { length: 28n, breadth: 18n, height: 12n },
+  { length: 32n, breadth: 20n, height: 14n },
+  { length: 36n, breadth: 24n, height: 16n },
+  { length: 40n, breadth: 22n, height: 18n },
+  { length: 36n, breadth: 24n, height: 15n },
+  { length: 42n, breadth: 27n, height: 18n },
+  { length: 48n, breadth: 30n, height: 21n },
+  { length: 54n, breadth: 36n, height: 24n },
+  { length: 60n, breadth: 33n, height: 27n },
 ] as const;
 
 const PRISM_STATES = [
@@ -138,6 +243,16 @@ const PRISM_STATES = [
   { baseArea: 42n, basePerimeter: 26n, height: 11n },
   { baseArea: 54n, basePerimeter: 30n, height: 13n },
   { baseArea: 70n, basePerimeter: 34n, height: 15n },
+  { baseArea: 96n, basePerimeter: 40n, height: 14n },
+  { baseArea: 120n, basePerimeter: 44n, height: 18n },
+  { baseArea: 168n, basePerimeter: 52n, height: 22n },
+  { baseArea: 216n, basePerimeter: 60n, height: 26n },
+  { baseArea: 280n, basePerimeter: 68n, height: 30n },
+  { baseArea: 216n, basePerimeter: 60n, height: 21n },
+  { baseArea: 270n, basePerimeter: 66n, height: 27n },
+  { baseArea: 378n, basePerimeter: 78n, height: 33n },
+  { baseArea: 486n, basePerimeter: 90n, height: 39n },
+  { baseArea: 630n, basePerimeter: 102n, height: 45n },
 ] as const;
 
 const L_SHAPE_STATES = [
@@ -146,6 +261,16 @@ const L_SHAPE_STATES = [
   { outerLength: 18n, outerBreadth: 14n, cutLength: 6n, cutBreadth: 5n, prismHeight: 10n },
   { outerLength: 20n, outerBreadth: 16n, cutLength: 7n, cutBreadth: 6n, prismHeight: 12n },
   { outerLength: 24n, outerBreadth: 18n, cutLength: 8n, cutBreadth: 7n, prismHeight: 15n },
+  { outerLength: 24n, outerBreadth: 20n, cutLength: 8n, cutBreadth: 6n, prismHeight: 12n },
+  { outerLength: 30n, outerBreadth: 24n, cutLength: 10n, cutBreadth: 8n, prismHeight: 16n },
+  { outerLength: 36n, outerBreadth: 28n, cutLength: 12n, cutBreadth: 10n, prismHeight: 20n },
+  { outerLength: 40n, outerBreadth: 32n, cutLength: 14n, cutBreadth: 12n, prismHeight: 24n },
+  { outerLength: 48n, outerBreadth: 36n, cutLength: 16n, cutBreadth: 14n, prismHeight: 30n },
+  { outerLength: 36n, outerBreadth: 30n, cutLength: 12n, cutBreadth: 9n, prismHeight: 18n },
+  { outerLength: 45n, outerBreadth: 36n, cutLength: 15n, cutBreadth: 12n, prismHeight: 24n },
+  { outerLength: 54n, outerBreadth: 42n, cutLength: 18n, cutBreadth: 15n, prismHeight: 30n },
+  { outerLength: 60n, outerBreadth: 48n, cutLength: 21n, cutBreadth: 18n, prismHeight: 36n },
+  { outerLength: 72n, outerBreadth: 54n, cutLength: 24n, cutBreadth: 21n, prismHeight: 45n },
 ] as const;
 
 const MIXED_BRICK_STATES = [

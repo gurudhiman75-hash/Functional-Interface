@@ -217,7 +217,7 @@
       "qlId": "MEN-001-QL-350",
       "solveMode": "findInscribedSquareAreaInCircle",
       "difficulty": "Hard",
-      "template": "The largest square is cut from a circular metal disc of radius {radius} m. What is the area of that square? Use π = 22/7.",
+      "template": "A circular park has a radius of {radius} m. What is the area of the largest square lawn that can fit inside it? Use π = 22/7.",
       "requiredVariables": ["radius"],
       "answerDimension": "AREA",
       "unitPolicy": "SQUARE_METRES",

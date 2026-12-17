@@ -32,10 +32,21 @@ export function polishMensurationQuestionV1(
     answerShown: question.answer,
   });
   if (!built) return question;
+  // Keep the original parser input for checking the stored answer.
+  let stem = built.stem ?? question.stem;
+  if (question.language === "en" && question.patternId === "MEN-002-QL-050"
+      && /\b2 times\b.*\b1 times\b/.test(stem) && /increase/i.test(stem)) {
+    const solid = /\bcone\b/i.test(stem) ? "cone" : "cylinder";
+    stem = `The radius of a ${solid} is multiplied by 2 while its height stays the same. By what percentage does its volume increase?`;
+  }
+  if (question.language === "en" && question.patternId === "MEN-CP011-PROT-JOINED-CUBES-EXPOSED-AREA") {
+    stem = stem.replace(/^A block is formed by joining (\d+) cubes of edge (.+?) in (\d+), (\d+) and (\d+) cubes along its three directions\. Calculate its external area\.$/,
+      "A rectangular block is made from $1 identical cubes, each with edge length $2. The cubes are arranged in a $3 × $4 × $5 array. What is the total surface area of the block?");
+  }
   const lu = (t: string) => (question.language === "en" ? t : localizeUnitWords(t, question.language));
   return {
     ...question,
-    stem: texifyStem(built.stem ?? question.stem),
+    stem: texifyStem(stem),
     answer: lu(question.answer),
     options: question.options.map(lu),
     explanation: built.steps ? { ...question.explanation, steps: built.steps.map(lu) } : question.explanation,

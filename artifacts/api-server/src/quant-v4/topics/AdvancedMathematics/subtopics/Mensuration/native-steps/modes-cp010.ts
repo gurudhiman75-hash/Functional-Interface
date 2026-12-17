@@ -354,10 +354,12 @@ function simRatio(s: string, pow: 2 | 3): Spec | null {
   const [a, b] = [Number(m[1]), Number(m[2])];
   const [x, y] = simp(a ** pow, b ** pow);
   return sp({
-    given: [`l_{1} : l_{2} = ${a} : ${b}`],
+    given: [`h_{1} : h_{2} = ${a} : ${b}`],
     asked: askRatio,
-    why: T(`For similar solids, ${pow === 3 ? "volumes" : "surface areas"} go as the ${pow === 3 ? "cube" : "square"} of the linear ratio.`, `समरूप ठोसों में ${pow === 3 ? "आयतन" : "पृष्ठीय क्षेत्रफल"} रैखिक अनुपात के ${pow === 3 ? "घन" : "वर्ग"} के अनुपात में होते हैं।`, `ਸਮਰੂਪ ਠੋਸਾਂ ਵਿੱਚ ${pow === 3 ? "ਆਇਤਨ" : "ਸਤ੍ਹਾ ਦੇ ਖੇਤਰਫਲ"} ਰੇਖਿਕ ਅਨੁਪਾਤ ਦੇ ${pow === 3 ? "ਘਣ" : "ਵਰਗ"} ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਹੁੰਦੇ ਹਨ।`),
-    lines: [`${pow === 3 ? "V_{1} : V_{2}" : "S_{1} : S_{2}"} = ${a}^{${pow}} : ${b}^{${pow}} = ${sh(a ** pow)} : ${sh(b ** pow)} = ${sh(x)} : ${sh(y)}`],
+    why: pow === 3
+      ? T("The pyramids are similar. Cube each number in the height ratio to get the volume ratio.", "दोनों पिरामिड समरूप हैं। आयतनों का अनुपात निकालने के लिए ऊँचाइयों के अनुपात की दोनों संख्याओं का घन लें।", "ਦੋਵੇਂ ਪਿਰਾਮਿਡ ਸਮਰੂਪ ਹਨ। ਆਇਤਨਾਂ ਦਾ ਅਨੁਪਾਤ ਪਤਾ ਕਰਨ ਲਈ ਉਚਾਈਆਂ ਦੇ ਅਨੁਪਾਤ ਦੀਆਂ ਦੋਵੇਂ ਸੰਖਿਆਵਾਂ ਦਾ ਘਣ ਕੱਢੋ।")
+      : T("The pyramids are similar. Square each number in the height ratio to get the surface area ratio.", "दोनों पिरामिड समरूप हैं। पृष्ठीय क्षेत्रफलों का अनुपात निकालने के लिए ऊँचाइयों के अनुपात की दोनों संख्याओं का वर्ग लें।", "ਦੋਵੇਂ ਪਿਰਾਮਿਡ ਸਮਰੂਪ ਹਨ। ਸਤ੍ਹਾ ਦੇ ਖੇਤਰਫਲਾਂ ਦਾ ਅਨੁਪਾਤ ਪਤਾ ਕਰਨ ਲਈ ਉਚਾਈਆਂ ਦੇ ਅਨੁਪਾਤ ਦੀਆਂ ਦੋਵੇਂ ਸੰਖਿਆਵਾਂ ਦਾ ਵਰਗ ਕੱਢੋ।"),
+    lines: [`${pow === 3 ? "V_{1} : V_{2}" : "S_{1} : S_{2}"} = ${a}^{${pow}} : ${b}^{${pow}} = ${sh(x)} : ${sh(y)}`],
     value: x,
   });
 }

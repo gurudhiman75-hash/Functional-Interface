@@ -46,6 +46,18 @@ const ADJACENT_FACE_STATES = [
   { length: 35n, breadth: 25n, height: 15n },
   { length: 32n, breadth: 18n, height: 12n },
   { length: 28n, breadth: 22n, height: 16n },
+  { length: 60n, breadth: 48n, height: 36n },
+  { length: 54n, breadth: 42n, height: 30n },
+  { length: 52n, breadth: 40n, height: 28n },
+  { length: 70n, breadth: 50n, height: 30n },
+  { length: 64n, breadth: 36n, height: 24n },
+  { length: 56n, breadth: 44n, height: 32n },
+  { length: 90n, breadth: 72n, height: 54n },
+  { length: 81n, breadth: 63n, height: 45n },
+  { length: 78n, breadth: 60n, height: 42n },
+  { length: 105n, breadth: 75n, height: 45n },
+  { length: 96n, breadth: 54n, height: 36n },
+  { length: 84n, breadth: 66n, height: 48n },
 ] as const;
 
 const FACE_RATIO_STATES = [
