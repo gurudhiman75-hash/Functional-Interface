@@ -72,7 +72,7 @@ export function auditPgk001Cp026ReviewBatchV1() {
     if (!q.reviewOnly || q.runtimeRegistered) errors.push(`${q.id}: invalid lifecycle flags`);
     const learner = `${q.stem}\n${q.explanation}`.toLowerCase();
     for (const term of BANNED) if (learner.includes(term)) errors.push(`${q.id}: banned wording '${term}'`);
-    const sentenceCount = q.explanation.split(/[.!?]+/).map((s) => s.trim()).filter(Boolean).length;
+    const sentenceCount = q.explanation.replace(/\b(?:[A-Z]\.){2,}/g, abbr => abbr.replace(/\./g, "")).split(/[.!?]+(?:\s+|$)/).map((s) => s.trim()).filter(Boolean).length;
     if (sentenceCount < 1 || sentenceCount > 3) errors.push(`${q.id}: explanation should contain 1-3 short sentences`);
   }
   return Object.freeze({ ok: errors.length === 0, errors: Object.freeze(errors) });

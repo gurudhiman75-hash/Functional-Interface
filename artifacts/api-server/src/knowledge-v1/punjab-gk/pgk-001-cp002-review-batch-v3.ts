@@ -41,11 +41,11 @@ export const PGK_001_CP002_EXPLANATIONS_V3 = Object.freeze([
   "Shaheed Bhagat Singh Nagar is headquartered at Nawanshahr and belongs to Rupnagar Division.",
   "Moga became a district in 1995 after being separated from Faridkot. It now falls under Ferozepur Division.",
   "In the 2022 administrative structure, Punjab had 23 districts and five divisions. Malerkotla had already become the 23rd district in 2021.",
-  "The three parent-district relations are Malerkotla–Sangrur, Pathankot–Gurdaspur and Tarn Taran–Amritsar.",
+  "Tarn Taran was carved out of Amritsar. Gurdaspur was the parent district of Pathankot, while Malerkotla was formed from Sangrur.",
   "Mohali is the headquarters of SAS Nagar, Nawanshahr is the headquarters of SBS Nagar, and Ropar is another name for Rupnagar.",
-  "Bathinda belongs to Faridkot Division, Ludhiana to Patiala Division and Moga to Ferozepur Division.",
+  "Bathinda falls in Faridkot Division. Ludhiana belongs to Patiala Division, while Moga belongs to Ferozepur Division.",
   "The order is Moga (1995), Tarn Taran (2006), Pathankot (2011) and Malerkotla (2021).",
-  "Sahibzada Ajit Singh Nagar was formed in 2006. Its headquarters is Mohali, and the district is part of Rupnagar Division.",
+  "Sahibzada Ajit Singh Nagar was formed in 2006 and falls in Rupnagar Division. Its headquarters is Mohali, while Nawanshahr is the headquarters of Shaheed Bhagat Singh Nagar.",
 ] as const);
 
 if (PGK_001_CP002_EXPLANATIONS_V3.length !== PGK_001_CP002_REVIEW_BATCH_V2.length) {

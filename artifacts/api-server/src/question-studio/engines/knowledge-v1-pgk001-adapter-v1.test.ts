@@ -613,11 +613,11 @@ await assert.rejects(
 // Authored options stay in source order. Studio presents the same permutation
 // across locales, including when only one language is requested.
 const studio = PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1;
-const historyCulture = studio.en.filter((q) => /^PGK-001-CP-0(1[0-8]|2[1-4])$/.test(q.cpId));
-assert.equal(historyCulture.length, 546);
+const allRows = studio.en;
+assert.equal(allRows.length, 1092);
 for (const field of ["cpId", "qlId"] as const) {
-  for (const id of new Set(historyCulture.map((q) => q[field]))) {
-    const rows = historyCulture.filter((q) => q[field] === id);
+  for (const id of new Set(allRows.map((q) => q[field]))) {
+    const rows = allRows.filter((q) => q[field] === id);
     const counts = [0, 1, 2, 3].map((i) => rows.filter((q) => q.correctIndex === i).length);
     assert.ok(Math.max(...counts) - Math.min(...counts) <= 1, id);
   }
@@ -629,7 +629,7 @@ for (const [lang, source] of [
 ] as const) {
   const byId = new Map(source.map((row) => [row.questionId, row] as const));
   const localized = new Map(studio[lang].map((q) => [q.englishQuestionId, q] as const));
-  for (const en of historyCulture) {
+  for (const en of allRows) {
     const row = localized.get(en.questionId)!;
     const original = byId.get(row.questionId)!;
     const english = englishById.get(en.questionId)!;
@@ -643,13 +643,8 @@ for (const [lang, source] of [
     { en: "Malerkotla", hi: "मलेरकोटला", pa: "ਮਾਲੇਰਕੋਟਲਾ" }[lang]);
 }
 
-// Every history/culture matching question should require two independent
-// matches. Frequency alone must not give away the correct code.
-const matchingHistory = mtfFirst.questions.filter((q) =>
-  historyCulture.some((core) => core.cpId === q.cpId),
-);
-assert.equal(matchingHistory.length, 14);
-for (const question of matchingHistory) {
+// Frequency alone must not give away any matching code.
+for (const question of mtfFirst.questions) {
   for (const letter of "ABCD") {
     const counts = new Map<string, number>();
     for (const option of question.options ?? []) {
@@ -661,6 +656,6 @@ for (const question of matchingHistory) {
   }
 }
 
-const numberedItems = historyCulture.filter((q) => q.stem.includes("\nI."));
+const numberedItems = allRows.filter((q) => q.stem.includes("\nI."));
 assert.ok(numberedItems.some((q) => q.canonicalAnswer.endsWith(" only")));
 assert.ok(numberedItems.some((q) => !q.canonicalAnswer.endsWith(" only")));

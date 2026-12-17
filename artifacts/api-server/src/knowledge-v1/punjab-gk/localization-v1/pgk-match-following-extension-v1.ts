@@ -169,9 +169,6 @@ function swap(mapping: Mapping4,a:number,b:number): Mapping4 {
   const x=[...mapping] as number[]; [x[a],x[b]]=[x[b]!,x[a]!];
   return [x[0]!,x[1]!,x[2]!,x[3]!] as Mapping4;
 }
-function rotate(mapping: Mapping4): Mapping4 {
-  return [mapping[1],mapping[2],mapping[3],mapping[0]] as Mapping4;
-}
 function code(mapping: Mapping4) {
   return mapping.map((v,i)=>`${String.fromCharCode(65+i)}-${v}`).join(", ");
 }
@@ -180,13 +177,10 @@ function balancedCodes(mapping: Mapping4, number: number): Mapping4[] {
   const first = swap(mapping, a, b);
   return [mapping, first, swap(mapping, c, d), swap(first, c, d)];
 }
-function optionsFor(id:string,mapping:Mapping4,cpId:string){
-  // In history and culture each possible pairing occurs twice. One known
-  // match eliminates two codes, and the other pair resolves the choice.
-  const historyCulture = /^PGK-001-CP-0(1[0-8]|2[1-4])$/.test(cpId);
-  const raw = historyCulture
-    ? balancedCodes(mapping, Number(id.slice(-3)))
-    : [mapping,swap(mapping,0,1),swap(mapping,2,3),rotate(mapping)];
+function optionsFor(id:string,mapping:Mapping4){
+  // Knowing one pair eliminates two codes. A second independent match
+  // resolves the choice without a frequency clue.
+  const raw = balancedCodes(mapping, Number(id.slice(-3)));
   const unique=[...new Map(raw.map(m=>[code(m),m])).values()];
   if(unique.length!==4) throw new Error(`${id}: could not generate four unique answer codes`);
   const n=Number(id.slice(-3));
@@ -211,7 +205,7 @@ function stemFor(c:PgkMatchingConceptV1,l:PgkMatchingLocaleV1){
 
 export function generatePgkMatchFollowingReviewV1(locale: PgkMatchingLocaleV1): readonly PgkMatchingQuestionV1[] {
   return Object.freeze(PGK_001_MATCH_FOLLOWING_CONCEPTS_V1.map((c)=>{
-    const x=contentFor(c,locale),o=optionsFor(c.id,c.correctMapping,c.cpId);
+    const x=contentFor(c,locale),o=optionsFor(c.id,c.correctMapping);
     return Object.freeze({
       questionId:`${c.id}-${locale.toUpperCase()}`,
       cpId:c.cpId,

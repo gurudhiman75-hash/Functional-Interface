@@ -296,10 +296,10 @@ const rowsByQl: Record<keyof typeof PGK_001_CP005_QL_NAMES, readonly Row[]> = {
     },
     {
       difficulty: "Hard",
-      stem: "Consider the following pairs:\nI. Nangal Hydel Channel — Sutlej system\nII. Upper Bari Doab Canal — Ravi system\nIII. Sirhind Canal — Sutlej system\nWhich of the pairs given above are correctly matched?",
-      canonical: "I, II and III",
-      options: ["I only", "I and II only", "II and III only", "I, II and III"],
-      explanation: "All three are correct. Nangal Hydel Channel and Sirhind Canal belong to the Sutlej system, while UBDC takes off from the Ravi at Madhopur.",
+      stem: "Consider the following pairs:\nI. Nangal Hydel Channel — Sutlej system\nII. Upper Bari Doab Canal — Ravi system\nIII. Sirhind Canal — Beas system\nWhich of the pairs given above are correctly matched?",
+      canonical: "I and II only",
+      options: ["II and III only", "I and III only", "I, II and III", "I and II only"],
+      explanation: "The Sirhind Canal starts at Ropar on the Sutlej. The Nangal Hydel Channel also draws on the Sutlej, whereas the Upper Bari Doab Canal starts at Madhopur on the Ravi.",
       factIds: ["nangal-hydel-channel", "ubdc-madhopur", "sirhind-canal-ropar"],
       sourceIds: [...nangalSource, ...madhopurSource, ...roparSource],
     },
@@ -357,10 +357,10 @@ const rowsByQl: Record<keyof typeof PGK_001_CP005_QL_NAMES, readonly Row[]> = {
   "PGK-001-QL-034": [
     {
       difficulty: "Hard",
-      stem: "Consider the following pairs:\nI. Bhakra Dam — Sutlej\nII. Pong Dam — Beas\nIII. Ranjit Sagar Dam — Ravi\nWhich of the pairs given above are correctly matched?",
-      canonical: "I, II and III",
-      options: ["I only", "I and II only", "II and III only", "I, II and III"],
-      explanation: "All three are correctly matched: Bhakra is on the Sutlej, Pong on the Beas and Ranjit Sagar on the Ravi.",
+      stem: "Consider the following pairs:\nI. Bhakra Dam — Sutlej\nII. Pong Dam — Ravi\nIII. Ranjit Sagar Dam — Ravi\nWhich of the pairs given above are correctly matched?",
+      canonical: "I and III only",
+      options: ["I, II and III", "II and III only", "I and II only", "I and III only"],
+      explanation: "Pong Dam impounds the Beas. Ranjit Sagar is the dam on the Ravi, while Bhakra is on the Sutlej.",
       factIds: ["bhakra-dam", "pong-dam", "ranjit-sagar-dam"], sourceIds: [...bhakraSource, ...pongSource, ...rsdSource],
     },
     {
@@ -368,7 +368,7 @@ const rowsByQl: Record<keyof typeof PGK_001_CP005_QL_NAMES, readonly Row[]> = {
       stem: "Consider the following pairs:\nI. Sirhind Canal — Ropar Headworks\nII. Upper Bari Doab Canal — Madhopur Headworks\nIII. Ferozepur Feeder — Harike Headworks\nWhich of the pairs given above are correctly matched?",
       canonical: "I, II and III",
       options: ["I only", "I and II only", "II and III only", "I, II and III"],
-      explanation: "All three pairs are correct and represent three important canal-headworks relations in Punjab.",
+      explanation: "Start at each headworks and trace the canal that leaves it. The Sirhind Canal starts at Ropar, the Upper Bari Doab Canal at Madhopur and the Ferozepur Feeder at Harike.",
       factIds: ["sirhind-canal-ropar", "ubdc-madhopur", "ferozepur-feeder-harike"], sourceIds: [...roparSource, ...madhopurSource, ...harikeSource],
     },
     {
@@ -397,10 +397,10 @@ const rowsByQl: Record<keyof typeof PGK_001_CP005_QL_NAMES, readonly Row[]> = {
     },
     {
       difficulty: "Hard",
-      stem: "Consider the following statements:\nI. Ropar Headworks is on the Sutlej.\nII. Madhopur Headworks is on the Ravi.\nIII. Harike Headworks is at the Beas-Sutlej confluence.\nIV. Ranjit Sagar and Shahpurkandi are both on the Ravi.\nWhich of the statements given above are correct?",
-      canonical: "I, II, III and IV",
-      options: ["I and II only", "I, II and III only", "II, III and IV only", "I, II, III and IV"],
-      explanation: "All four statements are correct. Together they connect Punjab's major headworks with the Sutlej, Ravi and Beas-Sutlej systems.",
+      stem: "Consider the following statements:\nI. Ropar Headworks is on the Beas.\nII. Madhopur Headworks is on the Ravi.\nIII. Harike Headworks is at the Beas-Sutlej confluence.\nIV. Ranjit Sagar and Shahpurkandi are both on the Ravi.\nWhich of the statements given above are correct?",
+      canonical: "II, III and IV only",
+      options: ["I, III and IV only", "I, II and IV only", "I, II and III only", "II, III and IV only"],
+      explanation: "Ropar Headworks is on the Sutlej, which meets the Beas at Harike. Madhopur Headworks and the Ranjit Sagar and Shahpurkandi dams are on the Ravi.",
       factIds: ["ropar-headworks", "madhopur-headworks", "harike-headworks", "ranjit-sagar-dam", "shahpurkandi-dam"],
       sourceIds: [...roparSource, ...madhopurSource, ...harikeSource, ...rsdSource, ...spkSource],
     },
