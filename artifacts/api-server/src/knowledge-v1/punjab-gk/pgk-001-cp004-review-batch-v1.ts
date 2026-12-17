@@ -77,10 +77,10 @@ const rowsByQl: Record<keyof typeof PGK_001_CP004_QL_NAMES, readonly Row[]> = {
     },
     {
       difficulty: "Medium",
-      stem: "Which pair from the traditional five does not flow through present-day Indian Punjab?",
+      stem: "Which two rivers complete the traditional list of Punjab’s five rivers along with the Ravi, Beas and Sutlej?",
       canonical: "Chenab and Jhelum",
-      options: ["Chenab and Jhelum", "Ravi and Beas", "Sutlej and Ravi", "Beas and Sutlej"],
-      explanation: "Chenab and Jhelum are the two traditional Punjab rivers that do not flow through present-day Indian Punjab.",
+      options: ["Chenab and Jhelum", "Chenab and Ghaggar", "Yamuna and Jhelum", "Yamuna and Ghaggar"],
+      explanation: "The five rivers of historical Punjab were the Ravi, Beas, Sutlej, Chenab and Jhelum. Cross out the three named in the question to find the missing pair.",
       factIds: ["historical-five-rivers", "present-punjab-three-from-five"],
       sourceIds: fiveRiverSource,
     },
@@ -386,10 +386,10 @@ const rowsByQl: Record<keyof typeof PGK_001_CP004_QL_NAMES, readonly Row[]> = {
   "PGK-001-QL-027": [
     {
       difficulty: "Hard",
-      stem: "Consider the following pairs:\nI. Bist Doab — Sutlej and Beas\nII. Bari Doab — Beas and Ravi\nIII. Rachna Doab — Ravi and Chenab\nWhich of the pairs given above are correctly matched?",
-      canonical: "I, II and III",
-      options: ["I only", "I and II only", "II and III only", "I, II and III"],
-      explanation: "All three pairs are correct and form a continuous sequence of adjoining river tracts.",
+      stem: "Consider the following pairs:\nI. Bist Doab — Ravi and Beas\nII. Bari Doab — Beas and Ravi\nIII. Rachna Doab — Ravi and Chenab\nWhich of the pairs given above are correctly matched?",
+      canonical: "II and III only",
+      options: ["I and III only", "I and II only", "I, II and III", "II and III only"],
+      explanation: "Read the rivers from east to west. The Sutlej and Beas enclose Bist, the Beas and Ravi enclose Bari, and the Ravi and Chenab enclose Rachna.",
       factIds: ["bist-doab", "bari-doab", "rachna-doab"],
       sourceIds: doabSource,
     },

@@ -41,11 +41,11 @@ export const PGK_001_CP002_STEMS_V2 = Object.freeze([
   "Which district has Nawanshahr as its headquarters and falls under Rupnagar Division?",
   "Which district was created in 1995 from Faridkot and now falls under Ferozepur Division?",
   "Consider the following statements about Punjab's administrative structure (Punjab at a Glance 2022):\nI. Punjab had 23 districts.\nII. Punjab had 5 administrative divisions.\nIII. Malerkotla was included among the 23 districts.\nWhich of the statements given above are correct?",
-  "Consider the following pairs:\nI. Malerkotla — Sangrur\nII. Pathankot — Gurdaspur\nIII. Tarn Taran — Amritsar\nWhich of the above are correctly matched?",
+  "Consider the following pairs:\nI. Malerkotla — Sangrur\nII. Pathankot — Gurdaspur\nIII. Tarn Taran — Gurdaspur\nWhich of the above are correctly matched?",
   "Consider the following pairs:\nI. Sahibzada Ajit Singh Nagar — Mohali\nII. Shaheed Bhagat Singh Nagar — Nawanshahr\nIII. Rupnagar — Ropar\nWhich of the above are correctly matched?",
-  "Consider the following pairs:\nI. Bathinda — Faridkot Division\nII. Ludhiana — Patiala Division\nIII. Moga — Ferozepur Division\nWhich of the above are correctly matched?",
+  "Consider the following pairs:\nI. Bathinda — Patiala Division\nII. Ludhiana — Patiala Division\nIII. Moga — Ferozepur Division\nWhich of the above are correctly matched?",
   "Arrange the following districts in chronological order of their creation, earliest first: Moga, Tarn Taran, Pathankot and Malerkotla.",
-  "Consider the following statements about Sahibzada Ajit Singh Nagar district:\nI. It was formed in 2006.\nII. Its headquarters is Mohali.\nIII. It is part of Rupnagar Division.\nWhich of the above are correct?",
+  "Consider the following statements about Sahibzada Ajit Singh Nagar district:\nI. It was formed in 2006.\nII. Its headquarters is Nawanshahr.\nIII. It is part of Rupnagar Division.\nWhich of the above are correct?",
 ] as const);
 
 if (PGK_001_CP002_STEMS_V2.length !== PGK_001_CP002_REVIEW_BATCH_V1.length) {

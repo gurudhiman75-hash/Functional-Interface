@@ -85,7 +85,7 @@ export function auditPgk001Cp020ReviewBatchV1() {
     const learner = `${q.stem}\n${q.explanation}`.toLowerCase();
     for (const term of BANNED) if (learner.includes(term)) errors.push(`${q.id}: banned wording '${term}'`);
 
-    const sentenceCount = q.explanation.split(/[.!?]+/).map((s) => s.trim()).filter(Boolean).length;
+    const sentenceCount = q.explanation.replace(/\b(?:[A-Z]\.){2,}/g, abbr => abbr.replace(/\./g, "")).split(/[.!?]+(?:\s+|$)/).map((s) => s.trim()).filter(Boolean).length;
     if (sentenceCount < 2 || sentenceCount > 3) errors.push(`${q.id}: explanation should contain 2-3 short sentences`);
 
     const stemLooksNumeric = /\b(population|density|ratio|literacy|share|percentage|percent|growth)\b/i.test(q.stem);

@@ -290,22 +290,37 @@ const englishRegisteredCorpus: readonly RegisteredPgkQuestion[] = Object.freeze(
 
 // Plan once against the full English lanes. A filtered request or a separate
 // translation request must never change the option order for the same ID.
-function historyCultureOrders(rows: readonly RegisteredPgkQuestion[]) {
+function studioOptionOrders(rows: readonly RegisteredPgkQuestion[]) {
   const lanes = new Map<string, RegisteredPgkQuestion[]>();
   for (const row of rows) {
-    if (!/^PGK-001-CP-0(1[0-8]|2[1-4])$/.test(row.cpId)) continue;
     const lane = lanes.get(row.qlId) ?? [];
     lane.push(row);
     lanes.set(row.qlId, lane);
   }
 
   const orders = new Map<string, readonly number[]>();
+  const laneCounts = new Map<string, number>();
+  for (const lane of lanes.values()) {
+    const cp = lane[0]!.cpId;
+    laneCounts.set(cp, (laneCounts.get(cp) ?? 0) + 1);
+  }
+  const seen = new Map<string, number>();
+  let unpaired = 0;
   for (const [qlId, lane] of lanes) {
-    // Each six-question lane uses all four slots. Consecutive lanes
-    // take complementary extra slots, keeping each 42-question CP balanced.
-    const number = Number(qlId.slice(-3));
-    const offset = ((number - 1) % 2) * 2;
-    const extra = deterministicShuffle([0, 1, 2, 3], `pgk-pair-${Math.ceil(number / 2)}`);
+    // Each lane uses all four slots plus two extras. Pair lanes within
+    // a checkpoint, then pair the remaining odd lanes across checkpoints.
+    const cp = lane[0]!.cpId;
+    const legacy = /^PGK-001-CP-0(1[0-8]|2[1-4])$/.test(cp);
+    const index = seen.get(cp) ?? 0;
+    seen.set(cp, index + 1);
+    const lastOdd = !legacy && index % 2 === 0 && index + 1 === laneCounts.get(cp);
+    const position = legacy ? Number(qlId.slice(-3)) - 1 : lastOdd ? unpaired++ : index;
+    const group = lastOdd ? "remainder" : cp;
+    const seed = legacy
+      ? `pgk-pair-${Math.floor(position / 2) + 1}`
+      : `pgk-${group}-${Math.floor(position / 2)}`;
+    const offset = (position % 2) * 2;
+    const extra = deterministicShuffle([0, 1, 2, 3], seed);
     const slots = [0, 1, 2, 3, ...extra.slice(offset, offset + 2)];
     // Rank by ID to avoid mirroring the Easy-to-Hard authoring order.
     const rank = (row: RegisteredPgkQuestion) => hashKnowledgeSeed(row.englishQuestionId + "target");
@@ -319,7 +334,7 @@ function historyCultureOrders(rows: readonly RegisteredPgkQuestion[]) {
   return orders;
 }
 
-const optionOrders = historyCultureOrders(englishRegisteredCorpus);
+const optionOrders = studioOptionOrders(englishRegisteredCorpus);
 
 function orderForStudio(rows: readonly RegisteredPgkQuestion[]) {
   return Object.freeze(rows.map((row) => {
