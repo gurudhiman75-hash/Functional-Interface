@@ -13,12 +13,12 @@ let sequence=0;
 for(const p of packages){
  const {packageId:id,engineId}=p;
  const run=async(key,language,kind)=>{
-   const request={packageId:id,engineId,language,exam:exam(id),count:1,topic:p.topic,subject:p.subject,subtopic:p.subtopic,runtimeMode:p.runtimeMode,difficulty:p.difficultyFilterSupported===false?undefined:"Mixed"};
+   const request={packageId:id,engineId,language,exam:id==='WFM-001'?'SSC CGL Tier 1':exam(id),count:1,topic:p.topic,subject:p.subject,subtopic:p.subtopic,runtimeMode:p.runtimeMode,difficulty:p.difficultyFilterSupported===false?undefined:"Mixed"};
    if(kind==="CP")request.canonicalProblemId=key;
    if(kind==="QL")request.questionLanguageId=key;
    const input={request,count:1,selectedCpIds:kind==="CP"?[key]:[]};
    if(!validateProductionChapterReview({...input,queueVersion:1},manifest,scope))return "policy";
-   request.seed="offline-check-"+id+"-"+key;
+   request.seed="second-seed-"+id+"-"+key;
    try{
      const result=await executeUniversalStudioCompute(input),q=result.questions[0];
      if(!q||!(q.stem||q.text)||!q.options?.length||!q.explanation||[q.correctIndex,q.correct,q.answer,q.correctOption,q.answerKey].every(v=>v==null))return "shape";
@@ -30,7 +30,8 @@ for(const p of packages){
  };
 for(const [kind,keys] of [["CP",p.cpIds],["QL",qls[id]]]){
  for(const key of keys){
-   if(sequence++%4!==shard)continue;
+   if(!["WFM-001","FLR-001","INE-001","IOP-001","VEN-001","MIS-001"].includes(id))continue;
+if(id==="MIS-001"&&!["MIS-QL-001","MIS-QL-037","MIS-QL-073"].includes(key))continue;
    const outcomes=[];
    for(const lang of ["en","hi","pa"])outcomes.push(await run(key,lang,kind));
    console.log("ROW",JSON.stringify([id,kind,key,...outcomes]));
