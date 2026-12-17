@@ -1,3 +1,4 @@
+import { articleHref } from "@/lib/current-affairs-link";
 import { useEffect, useMemo, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { Link } from "wouter";
@@ -86,7 +87,7 @@ function Quiz({ questions }: { questions: QuizQuestion[] }) {
   );
 }
 
-export default function CurrentAffairsPage() {
+export default function CurrentAffairsPage({ publicReader = false }: { publicReader?: boolean } = {}) {
   const start = useMemo(initial, []);
   const [language, setLanguage] = useState(start.language);
   const [date, setDate] = useState(start.date);
@@ -143,11 +144,11 @@ export default function CurrentAffairsPage() {
   useEffect(() => {
     const params = new URLSearchParams();
     if (language !== "en") params.set("lang", language);
-    if (selected && selected !== available[0]) params.set("date", selected);
+    if (selected && (publicReader || selected !== available[0])) params.set("date", selected);
     if (tab !== "stories") params.set("tab", tab);
     const query = params.toString();
     window.history.replaceState(null, "", `${window.location.pathname}${query ? `?${query}` : ""}`);
-  }, [language, selected, tab, available]);
+  }, [language, selected, tab, available, publicReader]);
 
   function toggleSaved(story: DayStory) {
     const id = storyId(language, selected, story.title);
@@ -254,7 +255,7 @@ export default function CurrentAffairsPage() {
             ) : shownStories.length > 0 ? (
               <div className="ca-list">
                 {shownStories.map((story) => (
-                  <StoryCard key={story.title} story={story} date={selected} language={language}
+                  <StoryCard key={story.title} href={publicReader && current?.article ? articleHref(current.article.id, story.title) : undefined} story={story} date={selected} language={language}
                     saved={saved.some((item) => item.id === storyId(language, selected, story.title))} onSave={() => toggleSaved(story)} />
                 ))}
               </div>
@@ -276,7 +277,7 @@ export default function CurrentAffairsPage() {
                 <h2>Earlier briefings</h2>
                 <ul>
                   {earlier.map((item) => (
-                    <li key={item.id}><Link href={learningResourceHref(item)} data-testid={`open-learning-resource-${item.id}`}><span>{item.title}</span><small>{formatLearningResourceDate(item)}</small></Link></li>
+                    <li key={item.id}>{publicReader ? <a href={articleHref(item.id)}><span>{item.title}</span><small>{formatLearningResourceDate(item)}</small></a> : <Link href={learningResourceHref(item)} data-testid={`open-learning-resource-${item.id}`}><span>{item.title}</span><small>{formatLearningResourceDate(item)}</small></Link>}</li>
                   ))}
                 </ul>
               </section>

@@ -24,7 +24,11 @@ export async function onRequest({ request, env, next }) {
     }
   }
   if (!["GET","HEAD"].includes(request.method)) return next();
-  const page = await env.ASSETS.fetch(new URL("/launch", url.origin).href);
+  if (/^\/resources\/current-affairs\/?$/.test(path)) {
+    return Response.redirect(url.origin + "/current-affairs" + url.search, 302);
+  }
+  const reader = /^\/current-affairs(?:\/article\/[A-Za-z0-9_-]{1,128}(?:\/[a-f0-9]{8})?)?\/?$/.test(path);
+  const page = await env.ASSETS.fetch(new URL(reader ? "/daily-reader" : "/launch", url.origin).href);
   return new Response(request.method === "HEAD" ? null : page.body, {
     status: page.status,
     headers: {"Content-Type":"text/html; charset=utf-8","Cache-Control":"no-store"}

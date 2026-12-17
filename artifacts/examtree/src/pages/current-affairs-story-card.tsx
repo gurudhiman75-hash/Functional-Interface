@@ -13,7 +13,7 @@ function FactText({ text, auto = true }: { text: string; auto?: boolean }) {
   return factHighlights(text, auto).map((part, index) => part.bold ? <strong key={index}>{part.text}</strong> : part.text);
 }
 
-export function StoryCard({ story, date, language, saved, onSave }: { story: DayStory; date: string; language: string; saved: boolean; onSave: () => void }) {
+export function StoryCard({ story, date, language, saved, onSave, href }: { story: DayStory; date: string; language: string; saved: boolean; onSave?: () => void; href?: string }) {
   const locale = language === "hi" || language === "pa" ? language : "en";
   const labels = LABELS[locale];
   const profileId = useId();
@@ -24,7 +24,7 @@ export function StoryCard({ story, date, language, saved, onSave }: { story: Day
       {story.topics.length > 0 && (
         <p className="ca-topics">{story.topics.map((key) => <span key={key}>{story.topicLabels[key] ?? key}</span>)}</p>
       )}
-      <h3>{story.title}</h3>
+      <h3>{href ? <a href={href} className="hover:underline">{story.title}</a> : story.title}</h3>
       {story.image && (
         <figure className="ca-figure">
           <img src={story.image.url} alt={story.image.caption || story.title} loading="lazy" decoding="async" />
@@ -63,12 +63,13 @@ export function StoryCard({ story, date, language, saved, onSave }: { story: Day
           </dl>
         </section>
       )}
-      <div className="ca-story-footer">
+      {onSave && <div className="ca-story-footer">
+        {href && <a className="ca-link" href={href}>Open story →</a>}
         {/* Keep the existing source-visibility policy; the saved data still retains the source. */}
         <button type="button" className="ca-save" aria-pressed={saved} onClick={onSave} aria-label={`${saved ? labels.remove : labels.save}: ${story.title}`} data-date={date} data-lang={language}>
           <Bookmark size={19} fill={saved ? "currentColor" : "none"} aria-hidden="true" /> {saved ? labels.saved : labels.save}
         </button>
-      </div>
+      </div>}
     </article>
   );
 }
