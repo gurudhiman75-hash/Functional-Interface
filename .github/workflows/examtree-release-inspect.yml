@@ -37,7 +37,7 @@ jobs:
 
       - name: Release inspect
         run: |
-          set -eu
+          set -euo pipefail
           for service in examtree-api examtree-qs-receiver-prod examtree-universal-prod; do
             gcloud run services describe "$service" --region=asia-south1 --project=sarbedutech --format=json | jq -c '{service:.metadata.name,traffic:[.status.traffic[]|{tag,revisionName,percent}],image:.spec.template.spec.containers[0].image,latest:.status.latestReadyRevisionName}'
           done
