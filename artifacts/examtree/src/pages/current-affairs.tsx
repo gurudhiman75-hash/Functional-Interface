@@ -1,10 +1,10 @@
+import { type CurrentAffairsPrint } from "./current-affairs-print";
 import { StudyTools } from "./current-affairs-tools";
-import { flushSync } from "react-dom";
 import { articleHref } from "@/lib/current-affairs-link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { Link } from "wouter";
-import { Bookmark, CalendarDays, Check, FileText, Link2, Newspaper, Printer, RotateCcw } from "lucide-react";
+import { Bookmark, CalendarDays, Check, FileText, Link2, Newspaper, RotateCcw } from "lucide-react";
 import {
   formatLearningResourceDate,
   getLearningResource,
@@ -97,11 +97,28 @@ function Quiz({ questions }: { questions: QuizQuestion[] }) {
 
 export default function CurrentAffairsPage({ publicReader = false }: { publicReader?: boolean } = {}) {
   const start = useMemo(initial, []);
-  const [printing, setPrinting] = useState(false);
-  function printEdition() {
-    flushSync(() => setPrinting(true));
-    try { window.print(); } finally { setPrinting(false); }
+  const [download, setDownload] = useState<"idle" | "working" | "failed">("idle");
+  const inProgress = useRef(false);
+
+  async function downloadPack(pack: CurrentAffairsPrint) {
+    if (inProgress.current) return;
+    inProgress.current = true;
+    setDownload("working");
+    try {
+      const { saveCurrentAffairsPdf } = await import("./current-affairs-pdf-download");
+      await saveCurrentAffairsPdf(pack, locale);
+      setDownload("idle");
+    } catch {
+      setDownload("failed");
+    } finally {
+      inProgress.current = false;
+    }
   }
+
+  function downloadEdition() {
+    if (selected && stories.length && !quiz.isLoading) void downloadPack({ kind: "daily", period: selected, editions: [{ date: selected, stories, questions }], practiceUnavailable: quiz.isError });
+  }
+
   const [language, setLanguage] = useState(start.language);
   const [date, setDate] = useState(start.date);
   const [tab, setTab] = useState<Tab>(start.tab);
@@ -267,7 +284,7 @@ export default function CurrentAffairsPage({ publicReader = false }: { publicRea
                 <h2>{dayFormat(selected, { weekday: "long", day: "numeric", month: "long", year: "numeric" })}</h2>
                 <div className="ca-day-actions">
                   <button type="button" className="ca-chip" onClick={() => void share()}><Link2 size={15} aria-hidden="true" /> Share</button>
-                  <button type="button" className="ca-chip" onClick={printEdition}><Printer size={15} aria-hidden="true" /> Save as PDF</button>
+                  <button type="button" className="ca-chip" disabled={!stories.length || quiz.isLoading || download === "working"} onClick={downloadEdition}><FileText size={15} aria-hidden="true" /> Download PDF</button>
                 </div>
               </div>
             )}
@@ -406,16 +423,17 @@ export default function CurrentAffairsPage({ publicReader = false }: { publicRea
         editions={days.flatMap(([key, entry]) => entry.article ? [{date:key, id:entry.article.id}] : [])}
         selected={selected} count={questions.length} revisionLabel={revisionCopy.title}
         quizState={feed.isLoading || quiz.isLoading ? "Loading quiz…" : quiz.isError || feed.isError ? "Quiz unavailable." : "No quiz published for this edition."}
-        readable={stories.length > 0} onPrint={printEdition}
+        readable={stories.length > 0} downloadReady={!quiz.isLoading && download !== "working"} onDailyDownload={downloadEdition} language={locale} onMonthlyDownload={downloadPack}
         onQuiz={() => tab === "quiz" ? quizHeading.current?.focus() : takeQuiz()}
         onRevision={() => { setTab("revision"); window.scrollTo({top:0}); }}
         onDate={(key) => { setDate(key); setTab("stories"); setTopic("all"); window.scrollTo({top:0}); }}
       />
       </div>
-      {printing && <div className="ca-print-edition">
-        <h1>ExamTree · Current Affairs · {selected}</h1>
-        {stories.map((story,index) => <StoryCard key={index} story={story} date={selected} language={language} saved={false} />)}
-      </div>}
+      {download !== "idle" && <p className="ca-pdf-status" role={download === "failed" ? "alert" : "status"}>
+        {download === "working"
+          ? ({ en: "Preparing your PDF…", hi: "PDF तैयार हो रहा है…", pa: "PDF ਤਿਆਰ ਹੋ ਰਹੀ ਹੈ…" })[locale]
+          : ({ en: "Could not download the PDF. Try again.", hi: "PDF डाउनलोड नहीं हो सका। फिर कोशिश करें।", pa: "PDF ਡਾਊਨਲੋਡ ਨਹੀਂ ਹੋ ਸਕੀ। ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ।" })[locale]}
+      </p>}
     </div>
   );
 }

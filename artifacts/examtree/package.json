@@ -94,6 +94,7 @@
     "zod": "catalog:"
   },
   "dependencies": {
+    "@react-pdf/renderer": "4.9.2",
     "@workspace/api-zod": "workspace:*",
     "better-react-mathjax": "^3.0.0",
     "dompurify": "^3.3.3",

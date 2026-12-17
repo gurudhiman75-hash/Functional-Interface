@@ -123,6 +123,52 @@ router.get("/learning-resources", async (req, res) => {
   }
 });
 
+// A complete published month does not depend on the recent feed's 100-row cap.
+router.get("/learning-resources/current-affairs/monthly", async (req, res) => {
+  const month = req.query.month;
+  const language = req.query.language;
+  if (typeof month !== "string" || !/^[1-9]\d{3}-(?:0[1-9]|1[0-2])$/.test(month) ||
+      (language !== "en" && language !== "hi" && language !== "pa")) {
+    res.status(400).json({ error: "Provide a month and a supported language.", code: "INVALID_CURRENT_AFFAIRS_MONTH" });
+    return;
+  }
+  const suffix = language === "en" ? "" : `-${language.toUpperCase()}`;
+  const prefix = `CA-QUICK-${month.replace("-", "")}`;
+  const codePattern = `^${prefix}(0[1-9]|[12][0-9]|3[01])${suffix}$`;
+  try {
+    const editions = await sqlClient`
+      SELECT edition.id::text AS id, edition.content_date::text AS date,
+        edition.body_markdown AS "bodyMarkdown", quiz.body_markdown AS "quizMarkdown"
+      FROM content.learning_resources edition
+      LEFT JOIN content.learning_resources quiz
+        ON quiz.public_code = edition.public_code || '-QUIZ'
+        AND quiz.content_date = edition.content_date
+        AND quiz.category = 'current_affairs'
+        AND quiz.format = 'article'
+        AND lower(quiz.language_code) = ${language}
+        AND quiz.status = 'published'
+        AND quiz.published_at IS NOT NULL AND quiz.published_at <= now()
+        AND (quiz.expires_at IS NULL OR quiz.expires_at > now())
+      WHERE edition.category = 'current_affairs'
+        AND edition.format = 'article'
+        AND lower(edition.language_code) = ${language}
+        AND edition.content_date >= ${month + "-01"}::date
+        AND edition.content_date < (${month + "-01"}::date + interval '1 month')
+        AND starts_with(edition.public_code, ${prefix})
+        AND edition.public_code ~ ${codePattern}
+        AND edition.public_code = 'CA-QUICK-' || to_char(edition.content_date, 'YYYYMMDD') || ${suffix}
+        AND edition.status = 'published'
+        AND edition.published_at IS NOT NULL AND edition.published_at <= now()
+        AND (edition.expires_at IS NULL OR edition.expires_at > now())
+      ORDER BY edition.content_date ASC, edition.public_code ASC
+    `;
+    res.json({ month, language, editions });
+  } catch (error) {
+    console.error("Unable to load published Current Affairs month", error);
+    res.status(500).json({ error: "Unable to load the published month.", code: "CURRENT_AFFAIRS_MONTH_LOAD_FAILED" });
+  }
+});
+
 router.get("/learning-resources/:id", async (req, res) => {
   const identifier = resourceIdentifier(req.params.id);
   if (!identifier) {

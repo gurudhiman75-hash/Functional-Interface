@@ -1,3 +1,4 @@
+import { MonthlyPdf, type CurrentAffairsPrint } from "./current-affairs-print";
 import { useState, useRef } from "react";
 import { useQueries } from "@tanstack/react-query";
 import { Archive, BookOpen, CalendarDays, ChevronRight, FileText, X } from "lucide-react";
@@ -15,7 +16,10 @@ type Props = {
   readable: boolean;
   onQuiz: () => void;
   onRevision: () => void;
-  onPrint: () => void;
+  onDailyDownload: () => void;
+  downloadReady: boolean;
+  language: "en" | "hi" | "pa";
+  onMonthlyDownload: (pack: CurrentAffairsPrint) => void;
   onDate: (date: string) => void;
 };
 
@@ -54,7 +58,7 @@ function Roundup({ editions, selected, onDate }: Pick<Props, "editions" | "selec
 
 export function StudyTools(props: Props) {
   const { count, editions, readable, selected } = props;
-  const [panel, setPanel] = useState<"Weekly roundup" | "Monthly archive" | null>(null);
+  const [panel, setPanel] = useState<"Weekly roundup" | "Monthly archive" | "Monthly PDF" | null>(null);
   const dialog = useRef<HTMLDialogElement>(null);
   function open(title: NonNullable<typeof panel>) {
     setPanel(title);
@@ -79,12 +83,17 @@ export function StudyTools(props: Props) {
     <section className="ca-tools">
       <h2>Study tools</h2>
       <button type="button" disabled={!readable} onClick={props.onRevision}><BookOpen />{props.revisionLabel}<ChevronRight /></button>
-      <button type="button" disabled={!readable} onClick={props.onPrint}><FileText />Daily PDF<ChevronRight /></button>
+      <button type="button" disabled={!readable || !props.downloadReady} onClick={props.onDailyDownload}><FileText />Daily PDF<ChevronRight /></button>
       <button type="button" disabled={!selected} onClick={() => open("Weekly roundup")}><CalendarDays />Weekly roundup<ChevronRight /></button>
       <button type="button" disabled={!editions.length} onClick={() => open("Monthly archive")}><Archive />Monthly archive<ChevronRight /></button>
+      <button type="button" onClick={() => open("Monthly PDF")}><FileText />Monthly PDF<ChevronRight /></button>
     </section>
     <dialog className="ca-library" ref={dialog} aria-label={panel ?? "Study tools"} onClose={() => setPanel(null)}>
       <header><h2>{panel}</h2><button type="button" aria-label="Close" onClick={() => dialog.current?.close()}><X /></button></header>
+      {panel === "Monthly PDF" && <MonthlyPdf selected={selected} language={props.language} busy={!props.downloadReady} onDownload={(pack) => {
+        dialog.current?.close();
+        props.onMonthlyDownload(pack);
+      }} />}
       {panel === "Weekly roundup" && <Roundup editions={editions} selected={selected} onDate={choose} />}
       {panel === "Monthly archive" && editions.map(({date}, index) => <div key={date}>
         {date.slice(0,7) !== editions[index-1]?.date.slice(0,7) && <h3>{format(date,true)}</h3>}

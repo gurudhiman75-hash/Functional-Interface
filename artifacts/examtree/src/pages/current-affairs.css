@@ -269,7 +269,6 @@
 .ca-library section, .ca-library h3 { margin: 18px 0 10px; border-top: 1px solid var(--ca-line); padding-top: 16px; }
 .ca-library p { margin: 12px 0; line-height: 1.65; }
 .ca-library .ca-chip { width: 100%; justify-content: space-between; margin-top: 6px; }
-.ca-print-edition { display: none; }
 @media screen and (min-width: 1024px) {
   .ca-workspace { display: grid; grid-template-columns: minmax(0,1fr) minmax(315px,31%); align-items: start; gap: 22px; }
   .ca-workspace > .ca-container { max-width: none; }
@@ -286,14 +285,16 @@
   .ca-story { padding: 16px 12px; }
   .ca-reader > header a:last-child { font-size: 13px; }
 }
-@media print {
-  .ca-rail, .ca-page:has(.ca-print-edition) .ca-workspace { display: none; }
-  .ca-print-edition { display: block; }
-  .ca-print-edition .ca-story { break-inside: auto; }
-  .ca-print-edition h3, .ca-print-edition h4 { break-after: avoid; }
-  .ca-print-edition li { break-inside: avoid; }
-  .ca-print-edition figure { display: none; }
-}
+@media print { .ca-rail { display: none; } }
 .ca-workspace .ca-jump { position:relative; width:44px; flex:none; justify-content:center; }
 .ca-workspace .ca-jump select { position:absolute; inset:0; width:100%; opacity:0; cursor:pointer; }
 .ca-workspace .ca-jump:focus-within {outline:2px solid var(--ca-accent);}
+
+.ca-pdf-builder form { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; }
+.ca-pdf-builder label { display: grid; gap: 4px; font-weight: 700; max-width: 100%; }
+.ca-pdf-builder input { min-height: 44px; max-width: 100%; padding: 6px 10px; border: 1px solid var(--ca-line); border-radius: 8px; font: inherit; }
+.ca-pdf-builder form .ca-chip { width: auto; }
+@media screen and (max-width: 1023px) { .ca-rail .ca-tools { grid-template-columns: repeat(5, minmax(0,1fr)); } }
+@media screen and (max-width: 440px) { .ca-rail .ca-tools { grid-template-columns: repeat(3, minmax(0,1fr)); } }
+
+.ca-pdf-status { position: fixed; bottom: 14px; inset-inline-end: 14px; z-index: 40; max-width: calc(100vw - 28px); padding: 8px 12px; border-radius: 8px; background: #111c3b; color: #fff; box-shadow: 0 3px 12px #111c3b30; }
