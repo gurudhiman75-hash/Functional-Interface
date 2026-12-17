@@ -403,7 +403,8 @@ function basePartitionVariables(seed: string, difficulty: Rap002DifficultyBand, 
   const branchPart = qlId === "RAP-QL-502" || qlId === "RAP-QL-504" || qlId === "RAP-QL-506" ? "B" : "A";
   const targetSubPart = qlId === "RAP-QL-502" || qlId === "RAP-QL-504" ? "D" : "C";
   const branchShare = branchPart === "A" ? ratioA * mainUnit : ratioB * mainUnit;
-  const thresholdValue = Math.max(1, branchShare - scaledPick([5, 10, 12, 15, 20], `${seed}:thresholdGap`));
+  const step = branchShare >= 1000 ? 100 : branchShare >= 100 ? 10 : 5;
+  const thresholdValue = Math.max(1, Math.floor((branchShare - 1) / step) * step);
   const weightC = scaledPick([2, 3, 4, 5, 6], `${seed}:weightC`, 6);
   const weightD = scaledPick([3, 4, 5, 6, 8], `${seed}:weightD`, 6);
 
@@ -820,8 +821,8 @@ function phase2FixedVariables(qlId: string): Rap002Variables | undefined {
     return {
       personA: "Group A",
       personB: "Group B",
-      personC: "Part C",
-      personD: "Part D",
+      personC: chainNumber === 512 || chainNumber === 509 ? "team C" : "Part C",
+      personD: chainNumber === 512 || chainNumber === 509 ? "team D" : "Part D",
       ratioA: 3,
       ratioB: 2,
       subRatioC: 4,

@@ -98,3 +98,24 @@ test("replacement arithmetic, stock counts, and literacy questions work from the
 function numbersInOrder(s:string) {
   return (s.match(/\d+/g)??[]).map(Number);
 }
+
+test("percentage precision, exact working and real amounts survive translation", () => {
+  for(const language of languages){
+    const run=(packageId:string,qlId:string,i=0)=>{
+      const slot=ratioDeck.find(s=>s.packageId===packageId&&s.qlId===qlId)!;
+      return generate(slot,language,"review:rap-v4:"+i);
+    };
+    const acid=run("RAP-001","RAP-QL-032");
+    assert.match(acid.stem,/four decimal places|चार स्थानों|ਚਾਰ ਅੰਕਾਂ/);
+    for(let i=0;i<12;i++){
+      for(const id of [958,959,960,961,965,967,968,969,970,971,972,973,1109,1110,1305,1306,1313,1513,1514,1518,1524]){
+        const q=run("RAP-003","RAP-QL-"+id,i);
+        assert.ok("answerValue" in q.solver);
+        const text=q.explanation.lines.join(" ");
+        assert.doesNotMatch(q.stem,/income unit|expenditure unit|common unit/i);
+        assert.doesNotMatch(text,/\d+\.\d{6,}|NaN|undefined|Infinity|saving coefficient/);
+        assert.ok(text.replace(/\s/g,"").includes(String(q.solver.answerValue).replace(/\s/g,"")),q.stem);
+      }
+    }
+  }
+});
