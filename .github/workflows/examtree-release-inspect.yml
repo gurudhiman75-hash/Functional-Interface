@@ -1,0 +1,44 @@
+name: Examtree Release inspect
+
+on:
+  push:
+    branches: [codex/examtree-inspect-1b519e2e]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: examtree-codex-readonly-preflight
+  cancel-in-progress: false
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    timeout-minutes: 60
+    steps:
+      - name: Checkout deployment configuration
+        uses: actions/checkout@v4
+        with:
+          ref: 1b519e2e8a9ee487057e926af4ecf4ac0d52e7ac
+          persist-credentials: false
+
+      - name: Authenticate through GitHub OIDC
+        uses: google-github-actions/auth@v3
+        with:
+          project_id: sarbedutech
+          workload_identity_provider: projects/1083299267005/locations/global/workloadIdentityPools/examtree-codex-pool/providers/github-actions
+          service_account: examtree-codex-deploy@sarbedutech.iam.gserviceaccount.com
+
+      - name: Set up Google Cloud SDK
+        uses: google-github-actions/setup-gcloud@v2
+
+      - name: Release inspect
+        run: |
+          set -eu
+          for service in examtree-api examtree-qs-receiver-prod examtree-universal-prod; do
+            gcloud run services describe "$service" --region=asia-south1 --project=sarbedutech --format=json | jq -c '{service:.metadata.name,traffic:[.status.traffic[]|{tag,revisionName,percent}],image:.spec.template.spec.containers[0].image,latest:.status.latestReadyRevisionName}'
+          done
+          gcloud builds list --project=sarbedutech --limit=3 --format='table(id,status,results.images[0].name)'
