@@ -3,7 +3,7 @@ import test from "node:test";
 import {addedFamilies,practiceSets,extraCapacity} from "./index";
 import {CP002_ACTIVE_AUTHORITIES} from "../CP002/CP002-authority-pool";
 import {spellingContexts} from "./spelling";
-import {languageV1Pun001QuestionStudioAdapterV1 as adapter,PUN_001_STANDARD_BANK_ONLY_PACKAGE_V1 as pkg} from "../../../../../question-studio/engines/language-v1-pun001-adapter-v1";
+import {languageV1Pun001QuestionStudioAdapterV1 as adapter,PUN_001_PACKAGE_V1 as pkg} from "../../../../../question-studio/engines/language-v1-pun001-adapter-v1";
 
 test("practice IDs, prompts, options and positions are consistent",()=>{
  const stems=new Set<string>(),ids=new Set<string>(),sources=new Set<string>();

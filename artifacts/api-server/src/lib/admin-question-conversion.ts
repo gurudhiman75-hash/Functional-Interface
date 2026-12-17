@@ -306,9 +306,15 @@ export function normalizeGeneratedQuestionPayload(
     payload, generationContext, approvalOptions.manualBankOnly === true,
   );
   assertGeneratedQuestionBankEligible(payload, { manualBankOnly });
-  // An editorial release switch must never promote PUN-001 during approval.
-  const editorialRelease = manualBankOnly && !isPunjabiBankPackage(payload) &&
-    approvalOptions.editorialRelease === true;
+  // Native Punjabi approvals cover the source text itself. Never promote a
+  // translation belonging to another package, or an unapproved candidate.
+  const punjabiRelease = manualBankOnly &&
+    asText(lifecycleValue(payload, generationContext, "packageId")) === "PUN-001" &&
+    asText(lifecycleValue(payload, generationContext, "language")) === "pa" &&
+    /\p{Script=Gurmukhi}/u.test(asText(payload.text) || asText(payload.stem)) &&
+    !!asText(payload.explanation);
+  const editorialRelease = punjabiRelease || (manualBankOnly &&
+    !isPunjabiBankPackage(payload) && approvalOptions.editorialRelease === true);
   const baseStem = asText(payload.text) || asText(payload.stem);
   const baseExplanation =
     asText(payload.explanation) || "Explanation pending editorial review.";
@@ -375,7 +381,7 @@ export function normalizeGeneratedQuestionPayload(
         generationItemId: context.itemId,
         generationRunCode: context.generationRunCode,
         providerQuestionId: payload.questionId ?? null,
-        packageId: payload.packageId ?? null,
+        packageId: punjabiRelease ? "PUN-001" : payload.packageId ?? null,
         patternId: payload.patternId ?? null,
         qlId: payload.qlId ?? generationContext.qlId ?? null,
         ...(trig ? {
@@ -389,7 +395,7 @@ export function normalizeGeneratedQuestionPayload(
         examFamily: payload.examFamily ?? generationContext.examFamily ?? null,
         topic: payload.topic ?? null,
         subtopic: payload.subtopic ?? null,
-        language: payload.language ?? "en",
+        language: punjabiRelease ? "pa" : payload.language ?? "en",
         locale: payload.locale ?? generationContext.locale ?? null,
         visualContent: visualContent?.kind ?? null,
         explanationVisualContent: explanationIllustrationSvg ? "spatial_svg_data_image_v1" : null,
@@ -401,16 +407,16 @@ export function normalizeGeneratedQuestionPayload(
         questionBankWritable: manualBankOnly ? true : lifecycleValue(payload, generationContext, "questionBankWritable") ?? null,
         questionBankAcceptanceMode: editorialRelease ? "FULL_RELEASE"
           : manualBankOnly ? "BANK_ONLY" : getGeneratedQuestionBankAcceptanceMode(payload),
-        questionBankAcceptanceAuthority: editorialRelease ? EDITORIAL_RELEASE_AUTHORITY : manualBankOnly
+        questionBankAcceptanceAuthority: punjabiRelease ? "PUN_001_MANUAL_APPROVAL_V1" : editorialRelease ? EDITORIAL_RELEASE_AUTHORITY : manualBankOnly
           ? "ADMIN_MANUAL_QUESTION_BANK_ACCEPTANCE_V1"
           : lifecycleValue(payload, generationContext, "questionBankAcceptanceAuthority") ?? null,
         testEligibility: editorialRelease ? "ELIGIBLE" : manualBankOnly ? "INELIGIBLE" : lifecycleValue(payload, generationContext, "testEligibility") ?? null,
         testEligible: editorialRelease ? true : manualBankOnly ? false : lifecycleValue(payload, generationContext, "testEligible") ?? null,
-        mockTestEligible: manualBankOnly ? false : lifecycleValue(payload, generationContext, "mockTestEligible") ?? null,
+        mockTestEligible: punjabiRelease ? true : manualBankOnly ? false : lifecycleValue(payload, generationContext, "mockTestEligible") ?? null,
         publiclyPublishable: editorialRelease ? true : manualBankOnly ? false : lifecycleValue(payload, generationContext, "publiclyPublishable") ?? null,
         automaticStudentPublication: manualBankOnly ? false
           : lifecycleValue(payload, generationContext, "automaticStudentPublication") ?? null,
-        productionReleaseAuthorized: manualBankOnly ? false
+        productionReleaseAuthorized: punjabiRelease ? true : manualBankOnly ? false
           : lifecycleValue(payload, generationContext, "productionReleaseAuthorized") ?? null,
         integrationAuthority: payload.integrationAuthority ?? generationContext.integrationAuthority ?? null,
         deliveryProfileAuthority:
@@ -537,6 +543,36 @@ export async function convertApprovedGenerationItem(
     `;
   }
 
+  // The multilingual picker, blueprint and player read pa from the locale
+  // tables. Index the exact reviewed source and its options in this transaction.
+  if (normalized.answerModel.generation.questionBankAcceptanceAuthority === "PUN_001_MANUAL_APPROVAL_V1" &&
+      acceptanceMode === "FULL_RELEASE" && options.manualBankOnly === true &&
+      normalized.answerModel.generation.packageId === "PUN-001" &&
+      normalized.answerModel.generation.language === "pa") {
+    const indexed = await client`
+      WITH native_source AS (
+        INSERT INTO content.question_translations
+          (question_version_id, language_id, stem, explanation, status,
+           reviewer_user_id, reviewed_at, quality_snapshot)
+        SELECT v.id, l.id, v.stem, v.explanation, 'approved',
+               ${actorUserId}::uuid, now(), '{"source":"approved_native_original","packageId":"PUN-001"}'::jsonb
+        FROM content.question_versions v
+        JOIN catalog.languages l ON lower(l.code) = 'pa' AND l.is_active
+        WHERE v.id = ${questionVersionId}::uuid
+        RETURNING id, question_version_id
+      )
+      INSERT INTO content.question_translation_options
+        (question_translation_id, option_key, text, sort_order)
+      SELECT s.id, o.option_key, o.text, o.sort_order
+      FROM native_source s
+      JOIN content.question_options o ON o.question_version_id = s.question_version_id
+      RETURNING option_key
+    `;
+    if (indexed.length !== normalized.options.length) {
+      throw new Error("Could not index the approved Punjabi source and all answer options");
+    }
+  }
+
   await client`
     UPDATE content.questions
     SET
@@ -586,6 +622,7 @@ export async function convertApprovedGenerationItem(
         questionBankAcceptanceMode: acceptanceMode,
         editorialPublicationAuthority: normalized.answerModel.generation.questionBankAcceptanceAuthority === EDITORIAL_RELEASE_AUTHORITY
           ? EDITORIAL_RELEASE_AUTHORITY : null,
+        punjabiSourceApproved: normalized.answerModel.generation.questionBankAcceptanceAuthority === "PUN_001_MANUAL_APPROVAL_V1",
         downstreamLifecycleLocked: acceptanceMode === "BANK_ONLY",
         manualBankOnlyAcceptance: normalized.answerModel.generation.questionBankAcceptanceAuthority
           === "ADMIN_MANUAL_QUESTION_BANK_ACCEPTANCE_V1",

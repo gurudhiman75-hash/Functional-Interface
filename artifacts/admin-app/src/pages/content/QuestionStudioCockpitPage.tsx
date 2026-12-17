@@ -1424,7 +1424,7 @@ export function QuestionStudioCockpitPage() {
     if (!canReview || batchReviewBusy || updating || !batchSelection.length) return;
     const punjabiBatch = batchSelection.every(item => firstText(item.payload, ['packageId'], '') === 'PUN-001');
     const includeLocales = !punjabiBatch && batchApprovalLanguages === 'all' && batchLocales.length > 0;
-    const languageLabel = punjabiBatch ? 'Punjabi version (private bank only)' : includeLocales ? ["English", ...batchLocales.map(locale => locale === 'hi' ? 'Hindi' : 'Punjabi')].join(', ') + ' versions' : 'English version';
+    const languageLabel = punjabiBatch ? 'Punjabi version' : includeLocales ? ["English", ...batchLocales.map(locale => locale === 'hi' ? 'Hindi' : 'Punjabi')].join(', ') + ' versions' : 'English version';
     if (!window.confirm(`Approve the ${languageLabel} of ${batchSelection.length} selected questions and add them to Question Bank?`)) return;
     setBatchReviewBusy(true);
     const failed: Array<{ itemId: string; message?: string }> = [];

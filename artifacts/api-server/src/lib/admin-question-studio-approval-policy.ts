@@ -15,7 +15,7 @@ function asText(value: unknown): string {
   return typeof value === "string" ? value.trim() : "";
 }
 
-// Applies to existing review runs as well as new bank-only candidates.
+// Applies to existing review runs as well as new Punjabi candidates.
 export function isPunjabiBankPackage(value: unknown): boolean {
   const payload = asRecord(value);
   return [payload, asRecord(payload.generationContext)].some(

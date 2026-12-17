@@ -23,7 +23,6 @@ import type {
   QuestionStudioGenerationResult,
   QuestionStudioPackageDefinition,
 } from "../engine-types";
-import { QUESTION_STUDIO_STANDARD_BANK_ONLY_LIFECYCLE_V1 } from "../standard-lifecycle";
 
 export const PUN_001_QUESTION_STUDIO_PACKAGE_ID_V1 = "PUN-001" as const;
 export const PUN_001_QUESTION_STUDIO_RUNTIME_MODE_V1 = "review-only" as const;
@@ -69,7 +68,24 @@ export const PUN_001_QUESTION_STUDIO_CP_IDS_V1 = Object.freeze(
 );
 
 const cp001Capacity: Record<string, number> = getCP001BreadthReport().capacities;
-const lifecycle = QUESTION_STUDIO_STANDARD_BANK_ONLY_LIFECYCLE_V1;
+// The chapter runtime generates review candidates. Only an approved version
+// receives the release permissions in admin-question-conversion.
+const lifecycle = Object.freeze({
+  reviewSurfaceRequired: true,
+  reviewRunPersistenceAllowed: true,
+  canonicalQuestionPersistenceAllowed: true,
+  manualApprovalRequired: true,
+  questionBankStatus: "READY_FOR_STORAGE",
+  questionBankWritable: true,
+  questionBankAcceptanceMode: "FULL_RELEASE",
+  questionBankAcceptanceAuthority: "PUN_001_MANUAL_APPROVAL_V1",
+  testEligibility: "PENDING_APPROVAL",
+  testEligible: false,
+  mockTestEligible: false,
+  publiclyPublishable: false,
+  automaticStudentPublication: false,
+  productionReleaseAuthorized: false,
+} as const);
 const difficulties: readonly PunjabiDifficulty[] = ["Easy", "Medium", "Hard"];
 
 function normalizedText(value: unknown) {
@@ -211,7 +227,7 @@ function chooseFamily(
   return at(eligible, seed - 1);
 }
 
-export const PUN_001_STANDARD_BANK_ONLY_PACKAGE_V1: QuestionStudioPackageDefinition = {
+export const PUN_001_PACKAGE_V1: QuestionStudioPackageDefinition = {
   engineId: "language-v1",
   packageId: PUN_001_QUESTION_STUDIO_PACKAGE_ID_V1,
   subject: "Punjabi",
@@ -225,8 +241,6 @@ export const PUN_001_STANDARD_BANK_ONLY_PACKAGE_V1: QuestionStudioPackageDefinit
   difficultyFilterSupported: true,
   runtimeMode: PUN_001_QUESTION_STUDIO_RUNTIME_MODE_V1,
   supportedRuntimeModes: [PUN_001_QUESTION_STUDIO_RUNTIME_MODE_V1],
-  lifecycleId: lifecycle.lifecycleId,
-  lifecycleStage: lifecycle.stage,
   reviewSurfaceRequired: lifecycle.reviewSurfaceRequired,
   manualApprovalRequired: lifecycle.manualApprovalRequired,
   questionBankStatus: lifecycle.questionBankStatus,
@@ -288,7 +302,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
   engineId: "language-v1",
 
   listPackages() {
-    return [PUN_001_STANDARD_BANK_ONLY_PACKAGE_V1];
+    return [PUN_001_PACKAGE_V1];
   },
 
   async generate(
@@ -402,7 +416,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
         fingerprint: question.metadata.fingerprint,
         sourceLifecycle: question.metadata.lifecycle,
         generationSeed,
-        registrationStatus: "REGISTERED_BANK_ONLY_INTERNAL",
+        registrationStatus: "REGISTERED_MANUAL_APPROVAL",
         registrationAuthorityId: PUN_001_QUESTION_STUDIO_REGISTRATION_AUTHORITY_V1,
         humanReviewApproved: false,
         reviewOnly: false,
@@ -427,7 +441,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
         engineId: "language-v1",
         packageId: PUN_001_QUESTION_STUDIO_PACKAGE_ID_V1,
         runtimeMode: PUN_001_QUESTION_STUDIO_RUNTIME_MODE_V1,
-        registrationStatus: "REGISTERED_BANK_ONLY_INTERNAL",
+        registrationStatus: "REGISTERED_MANUAL_APPROVAL",
         registrationAuthorityId: PUN_001_QUESTION_STUDIO_REGISTRATION_AUTHORITY_V1,
         humanReviewApproved: questions.every(q => q.humanReviewApproved === true),
         reviewOnly: false,
