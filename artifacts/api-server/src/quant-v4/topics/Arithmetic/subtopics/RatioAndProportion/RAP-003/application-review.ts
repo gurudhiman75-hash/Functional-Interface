@@ -1,3 +1,4 @@
+import { replacementSteps, wholeStock } from "./replacement-review";
 import { scaleSteps } from "./scale-review";
 import type { Rap003Parameters, Rap003SolverResult } from "./types";
 
@@ -19,6 +20,10 @@ function replacement(p: Rap003Parameters) {
   const [hi, pa] = labels[name] ?? ["द्रव", "ਤਰਲ"];
   const liquid = name === "solution" ? "the original solution" : name;
   const ratio = `${v.finalRatioA}:${v.finalRatioB}`;
+  if (p.taskKind === "replacementInventoryAnalogy" && !wholeStock(p)) return t(
+    `A store has ${v.initialStock} kg of rice. Each time, the owner mixes it thoroughly, sells ${v.soldEachRound} kg and adds the same weight of fresh rice. After ${n} such sales, how many kilograms of the original rice remain?`,
+    `एक दुकान में ${v.initialStock} किलो चावल है। हर बार दुकानदार चावल को अच्छी तरह मिलाकर ${v.soldEachRound} किलो बेचता है और उतना ही नया चावल डालता है। ${n} बार ऐसा करने के बाद शुरू के कितने किलो चावल बचेंगे?`,
+    `ਇੱਕ ਦੁਕਾਨ ਵਿੱਚ ${v.initialStock} ਕਿਲੋ ਚੌਲ ਹਨ। ਹਰ ਵਾਰ ਦੁਕਾਨਦਾਰ ਚੌਲ ਚੰਗੀ ਤਰ੍ਹਾਂ ਮਿਲਾ ਕੇ ${v.soldEachRound} ਕਿਲੋ ਵੇਚਦਾ ਹੈ ਤੇ ਓਨੇ ਹੀ ਨਵੇਂ ਚੌਲ ਪਾ ਦਿੰਦਾ ਹੈ। ${n} ਵਾਰ ਅਜਿਹਾ ਕਰਨ ਤੋਂ ਬਾਅਦ ਪਹਿਲੇ ਚੌਲਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਿਲੋ ਬਚਣਗੇ?`);
   if (p.taskKind === "replacementInventoryAnalogy") return t(
     `A warehouse starts with ${v.initialStock} items. In each round it sells ${v.soldEachRound} items in the same proportions as the old and new stock on hand, then replaces them with new items. How many original items remain after ${n} rounds?`,
     `गोदाम में शुरू में ${v.initialStock} वस्तुएँ हैं। हर बार ${v.soldEachRound} वस्तुएँ बेची जाती हैं और उतनी ही नई वस्तुएँ आती हैं। बिक्री में पुरानी और नई वस्तुओं का अनुपात वही है जो उस समय गोदाम में है। ${n} बार बिक्री के बाद शुरू की कितनी वस्तुएँ बचेंगी?`,
@@ -46,7 +51,7 @@ function replacement(p: Rap003Parameters) {
   let ask: string;
   switch (p.taskKind) {
     case "replacementIterationsFromFinalRatio":
-      ask = t(`How many rounds give a milk-to-water ratio of ${ratio}?`, `कितनी बार ऐसा करने पर दूध और पानी का अनुपात ${ratio} होगा?`, `ਕਿੰਨੀ ਵਾਰ ਅਜਿਹਾ ਕਰਨ ਨਾਲ ਦੁੱਧ ਅਤੇ ਪਾਣੀ ਦਾ ਅਨੁਪਾਤ ${ratio} ਹੋਵੇਗਾ?`); break;
+      ask = t(`How many rounds are needed for the ratio of ${liquid} to water to become ${ratio}?`, `कितनी बार ऐसा करने पर ${hi} और पानी का अनुपात ${ratio} होगा?`, `ਕਿੰਨੀ ਵਾਰ ਅਜਿਹਾ ਕਰਨ ਨਾਲ ${pa} ਅਤੇ ਪਾਣੀ ਦਾ ਅਨੁਪਾਤ ${ratio} ਹੋਵੇਗਾ?`); break;
     case "replacementRemovedVolumeFromFinalRatio":
       ask = t(`After ${n} rounds the milk-to-water ratio is ${ratio}. How many litres were removed each time?`, `${n} बार के बाद दूध और पानी का अनुपात ${ratio} है। हर बार कितने लीटर निकाले गए?`, `${n} ਵਾਰ ਮਗਰੋਂ ਦੁੱਧ ਅਤੇ ਪਾਣੀ ਦਾ ਅਨੁਪਾਤ ${ratio} ਹੈ। ਹਰ ਵਾਰ ਕਿੰਨੇ ਲੀਟਰ ਕੱਢੇ ਗਏ?`); break;
     case "replacementInitialFromFinalQuantity":
@@ -71,6 +76,52 @@ function replacement(p: Rap003Parameters) {
 export function reviewStem(p: Rap003Parameters, source: string) {
   const t = local(p), v = p.variables, id = Number(p.questionLanguageId.slice(7));
   if (p.canonicalProblemId === "RAP-CP-013") return source;
+  if (id===1610) return t(
+    `Two circular gardens have areas in the ratio ${v.areaRatioA}:${v.areaRatioB}. What is the ratio of their radii?`,
+    `दो गोल बगीचों के क्षेत्रफलों का अनुपात ${v.areaRatioA}:${v.areaRatioB} है। उनकी त्रिज्याओं का अनुपात क्या है?`,
+    `ਦੋ ਗੋਲ ਬਾਗਾਂ ਦੇ ਖੇਤਰਫਲਾਂ ਦਾ ਅਨੁਪਾਤ ${v.areaRatioA}:${v.areaRatioB} ਹੈ। ਉਨ੍ਹਾਂ ਦੇ ਅਰਧ ਵਿਆਸਾਂ ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ?`);
+  if (id===1613) return t(
+    `Two spheres have volumes in the ratio ${v.volumeRatioA}:${v.volumeRatioB}. Find the ratio of their surface areas.`,
+    `दो गोलों के आयतनों का अनुपात ${v.volumeRatioA}:${v.volumeRatioB} है। उनके पृष्ठीय क्षेत्रफलों का अनुपात क्या है?`,
+    `ਦੋ ਗੋਲਿਆਂ ਦੇ ਆਇਤਨਾਂ ਦਾ ਅਨੁਪਾਤ ${v.volumeRatioA}:${v.volumeRatioB} ਹੈ। ਉਨ੍ਹਾਂ ਦੀਆਂ ਸਤ੍ਹਾਵਾਂ ਦੇ ਖੇਤਰਫਲਾਂ ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ?`);
+  if (id===1416) return t(
+    `A school divides ${v.totalPopulation} students into three groups in the ratio ${v.ratioA}:${v.ratioB}:${v.ratioC}. In the first group, the ratio of students who passed to those who failed is ${v.passRatioA}:${v.failRatioA}. How many students in the first group passed?`,
+    `एक स्कूल में ${v.totalPopulation} विद्यार्थियों को ${v.ratioA}:${v.ratioB}:${v.ratioC} के अनुपात में तीन समूहों में बाँटा गया। पहले समूह में पास और फेल होने वाले विद्यार्थियों का अनुपात ${v.passRatioA}:${v.failRatioA} है। पहले समूह में कितने विद्यार्थी पास हुए?`,
+    `ਇੱਕ ਸਕੂਲ ਵਿੱਚ ${v.totalPopulation} ਵਿਦਿਆਰਥੀਆਂ ਨੂੰ ${v.ratioA}:${v.ratioB}:${v.ratioC} ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਤਿੰਨ ਗਰੁੱਪਾਂ ਵਿੱਚ ਵੰਡਿਆ ਗਿਆ। ਪਹਿਲੇ ਗਰੁੱਪ ਵਿੱਚ ਪਾਸ ਤੇ ਫੇਲ੍ਹ ਹੋਣ ਵਾਲੇ ਵਿਦਿਆਰਥੀਆਂ ਦਾ ਅਨੁਪਾਤ ${v.passRatioA}:${v.failRatioA} ਹੈ। ਪਹਿਲੇ ਗਰੁੱਪ ਵਿੱਚ ਕਿੰਨੇ ਵਿਦਿਆਰਥੀ ਪਾਸ ਹੋਏ?`);
+  if (id===1419 || id===1420) {
+    const men=id===1419, ratio=`${v.maleRatio}:${v.femaleRatio}`;
+    const unit=Number(v.totalPopulation)/(Number(v.maleRatio)+Number(v.femaleRatio));
+    const count=men ? unit*Number(v.maleRatio)*Number(v.maleLiterateRatio)/(Number(v.maleLiterateRatio)+Number(v.maleIlliterateRatio))
+      : unit*Number(v.femaleRatio)*Number(v.femaleIlliterateRatio)/(Number(v.femaleLiterateRatio)+Number(v.femaleIlliterateRatio));
+    return men ? t(
+      `A town has ${v.totalPopulation} residents. The ratio of men to women is ${ratio}. If ${count} men are literate, what is the ratio of literate men to illiterate men?`,
+      `एक कस्बे में ${v.totalPopulation} लोग हैं। पुरुषों और महिलाओं की संख्या का अनुपात ${ratio} है। अगर ${count} पुरुष साक्षर हैं तो साक्षर और निरक्षर पुरुषों की संख्या का अनुपात क्या है?`,
+      `ਇੱਕ ਕਸਬੇ ਵਿੱਚ ${v.totalPopulation} ਲੋਕ ਹਨ। ਮਰਦਾਂ ਤੇ ਔਰਤਾਂ ਦੀ ਗਿਣਤੀ ਦਾ ਅਨੁਪਾਤ ${ratio} ਹੈ। ਜੇ ${count} ਮਰਦ ਪੜ੍ਹੇ-ਲਿਖੇ ਹਨ ਤਾਂ ਪੜ੍ਹੇ-ਲਿਖੇ ਤੇ ਅਨਪੜ੍ਹ ਮਰਦਾਂ ਦੀ ਗਿਣਤੀ ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ?`)
+      : t(`A survey counts ${v.totalPopulation} people. The ratio of men to women is ${ratio}. If ${count} women are illiterate, what is the ratio of literate women to illiterate women?`,
+      `एक सर्वेक्षण में ${v.totalPopulation} लोगों में पुरुषों और महिलाओं की संख्या का अनुपात ${ratio} है। अगर ${count} महिलाएँ निरक्षर हैं तो साक्षर और निरक्षर महिलाओं की संख्या का अनुपात क्या है?`,
+      `ਇੱਕ ਸਰਵੇਖਣ ਵਿੱਚ ${v.totalPopulation} ਲੋਕਾਂ ਵਿੱਚ ਮਰਦਾਂ ਤੇ ਔਰਤਾਂ ਦੀ ਗਿਣਤੀ ਦਾ ਅਨੁਪਾਤ ${ratio} ਹੈ। ਜੇ ${count} ਔਰਤਾਂ ਅਨਪੜ੍ਹ ਹਨ ਤਾਂ ਪੜ੍ਹੀਆਂ-ਲਿਖੀਆਂ ਤੇ ਅਨਪੜ੍ਹ ਔਰਤਾਂ ਦੀ ਗਿਣਤੀ ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ?`);
+  }
+  if (id===1417 || id===1418) {
+    const info=t(
+      `A village has ${v.totalPopulation} residents. The ratio of men to women is ${v.maleRatio}:${v.femaleRatio}. The ratio of literate to illiterate people is ${v.maleLiterateRatio}:${v.maleIlliterateRatio} among men and ${v.femaleLiterateRatio}:${v.femaleIlliterateRatio} among women.`,
+      `एक गाँव में ${v.totalPopulation} लोग हैं। पुरुषों और महिलाओं की संख्या का अनुपात ${v.maleRatio}:${v.femaleRatio} है। साक्षर और निरक्षर लोगों का अनुपात पुरुषों में ${v.maleLiterateRatio}:${v.maleIlliterateRatio} और महिलाओं में ${v.femaleLiterateRatio}:${v.femaleIlliterateRatio} है।`,
+      `ਇੱਕ ਪਿੰਡ ਵਿੱਚ ${v.totalPopulation} ਲੋਕ ਹਨ। ਮਰਦਾਂ ਤੇ ਔਰਤਾਂ ਦੀ ਗਿਣਤੀ ਦਾ ਅਨੁਪਾਤ ${v.maleRatio}:${v.femaleRatio} ਹੈ। ਪੜ੍ਹੇ-ਲਿਖੇ ਤੇ ਅਨਪੜ੍ਹ ਲੋਕਾਂ ਦਾ ਅਨੁਪਾਤ ਮਰਦਾਂ ਵਿੱਚ ${v.maleLiterateRatio}:${v.maleIlliterateRatio} ਅਤੇ ਔਰਤਾਂ ਵਿੱਚ ${v.femaleLiterateRatio}:${v.femaleIlliterateRatio} ਹੈ।`);
+    return info+" "+(id===1417 ? t("What is the difference between the numbers of literate men and literate women?","साक्षर पुरुषों और साक्षर महिलाओं की संख्या में कितना अंतर है?","ਪੜ੍ਹੇ-ਲਿਖੇ ਮਰਦਾਂ ਤੇ ਪੜ੍ਹੀਆਂ-ਲਿਖੀਆਂ ਔਰਤਾਂ ਦੀ ਗਿਣਤੀ ਵਿੱਚ ਕਿੰਨਾ ਫ਼ਰਕ ਹੈ?")
+      : t("What is the ratio of illiterate men to illiterate women?","निरक्षर पुरुषों और निरक्षर महिलाओं की संख्या का अनुपात क्या है?","ਅਨਪੜ੍ਹ ਮਰਦਾਂ ਤੇ ਅਨਪੜ੍ਹ ਔਰਤਾਂ ਦੀ ਗਿਣਤੀ ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ?"));
+  }
+  if (id===1324) return t(
+    `Factory A makes ${v.outputA} items. For factories A and B, the hourly outputs per machine are in the ratio ${v.rateRatioA}:${v.rateRatioB}, hours per machine in the ratio ${v.timeRatioA}:${v.timeRatioB} and machine counts in the ratio ${v.unitRatioA}:${v.unitRatioB}. How many items does B make?`,
+    `कारखाना A कुल ${v.outputA} वस्तुएँ बनाता है। A और B में एक मशीन के प्रति घंटे उत्पादन का अनुपात ${v.rateRatioA}:${v.rateRatioB}, हर मशीन के काम करने के घंटों का अनुपात ${v.timeRatioA}:${v.timeRatioB} और मशीनों की संख्या का अनुपात ${v.unitRatioA}:${v.unitRatioB} है। B कितनी वस्तुएँ बनाता है?`,
+    `ਫੈਕਟਰੀ A ਕੁੱਲ ${v.outputA} ਚੀਜ਼ਾਂ ਬਣਾਉਂਦੀ ਹੈ। A ਅਤੇ B ਵਿੱਚ ਇੱਕ ਮਸ਼ੀਨ ਦੇ ਪ੍ਰਤੀ ਘੰਟਾ ਉਤਪਾਦਨ ਦਾ ਅਨੁਪਾਤ ${v.rateRatioA}:${v.rateRatioB}, ਹਰ ਮਸ਼ੀਨ ਦੇ ਕੰਮ ਕਰਨ ਦੇ ਘੰਟਿਆਂ ਦਾ ਅਨੁਪਾਤ ${v.timeRatioA}:${v.timeRatioB} ਅਤੇ ਮਸ਼ੀਨਾਂ ਦੀ ਗਿਣਤੀ ਦਾ ਅਨੁਪਾਤ ${v.unitRatioA}:${v.unitRatioB} ਹੈ। B ਕਿੰਨੀਆਂ ਚੀਜ਼ਾਂ ਬਣਾਉਂਦੀ ਹੈ?`);
+  if (id===1028) return t(
+    `A tank holds ${v.totalQuantity} litres of a solution containing ${v.initialPercent}% acid. How many litres must be removed and replaced with the same volume of a solution containing ${v.addPercent}% acid to bring the acid content to ${v.targetPercent}%?`,
+    `एक टंकी में ${v.totalQuantity} लीटर घोल है जिसमें ${v.initialPercent}% अम्ल है। इसमें से कितने लीटर निकालकर उतना ही ${v.addPercent}% अम्ल वाला घोल डालें कि अम्ल ${v.targetPercent}% हो जाए?`,
+    `ਇੱਕ ਟੈਂਕੀ ਵਿੱਚ ${v.totalQuantity} ਲੀਟਰ ਘੋਲ ਹੈ ਜਿਸ ਵਿੱਚ ${v.initialPercent}% ਤੇਜ਼ਾਬ ਹੈ। ਇਸ ਵਿੱਚੋਂ ਕਿੰਨੇ ਲੀਟਰ ਕੱਢ ਕੇ ਓਨਾ ਹੀ ${v.addPercent}% ਤੇਜ਼ਾਬ ਵਾਲਾ ਘੋਲ ਪਾਈਏ ਤਾਂ ਜੋ ਤੇਜ਼ਾਬ ${v.targetPercent}% ਹੋ ਜਾਵੇ?`);
+
+  if (id === 1304) return t(
+    `A and B start a ${v.trackDistance}-metre race together. Their speeds are in the ratio ${v.speedRatioA}:${v.speedRatioB}. How many metres does B still have to run when A finishes?`,
+    `A और B एक साथ ${v.trackDistance} मीटर की दौड़ शुरू करते हैं। उनकी चाल का अनुपात ${v.speedRatioA}:${v.speedRatioB} है। जब A दौड़ पूरी करता है, तब B को कितने मीटर और दौड़ना है?`,
+    `A ਅਤੇ B ਇਕੱਠੇ ${v.trackDistance} ਮੀਟਰ ਦੀ ਦੌੜ ਸ਼ੁਰੂ ਕਰਦੇ ਹਨ। ਉਨ੍ਹਾਂ ਦੀਆਂ ਚਾਲਾਂ ਦਾ ਅਨੁਪਾਤ ${v.speedRatioA}:${v.speedRatioB} ਹੈ। ਜਦੋਂ A ਦੌੜ ਪੂਰੀ ਕਰਦਾ ਹੈ ਤਾਂ B ਨੇ ਕਿੰਨੇ ਮੀਟਰ ਹੋਰ ਦੌੜਨਾ ਹੈ?`);
   if (p.canonicalProblemId === "RAP-CP-017") return replacement(p);
   const target = v.targetPerson===v.personA ? "A" : v.targetPerson===v.personB ? "B" : "C";
   const ages=`${v.ratioA}:${v.ratioB}`, years=v.shiftYears;
@@ -262,6 +313,133 @@ export function reviewSteps(p: Rap003Parameters, solver: Rap003SolverResult, lin
   const t = local(p), v = p.variables, id = Number(p.questionLanguageId.slice(7));
   const answer = String(solver.answerValue).replaceAll("$$","");
   const step = (why: string, calculation: string) => `${why}\n\n$$\\Rightarrow ${calculation}$$`;
+  if (p.canonicalProblemId==="RAP-CP-017") return replacementSteps(p,answer);
+  if (id===1416) {
+    const parts=Number(v.ratioA)+Number(v.ratioB)+Number(v.ratioC), group=Number(v.totalPopulation)*Number(v.ratioA)/parts;
+    return [
+      step(t("Find the number of students in the first group.","पहले समूह के विद्यार्थियों की संख्या निकालें।","ਪਹਿਲੇ ਗਰੁੱਪ ਵਿੱਚ ਵਿਦਿਆਰਥੀਆਂ ਦੀ ਗਿਣਤੀ ਕੱਢੋ।"),
+        `${v.totalPopulation}\\div ${parts}\\times ${v.ratioA}=${group}`),
+      step(t("Use the pass-to-fail ratio within this group to count the students who passed.","पहले समूह में पास और फेल का अनुपात लेकर पास होने वाले विद्यार्थियों की संख्या निकालें।","ਪਹਿਲੇ ਗਰੁੱਪ ਵਿੱਚ ਪਾਸ ਤੇ ਫੇਲ੍ਹ ਦਾ ਅਨੁਪਾਤ ਵਰਤ ਕੇ ਪਾਸ ਹੋਏ ਵਿਦਿਆਰਥੀਆਂ ਦੀ ਗਿਣਤੀ ਕੱਢੋ।"),
+        `${group}\\times\\frac{${v.passRatioA}}{${v.passRatioA}+${v.failRatioA}}=${answer}`)
+    ];
+  }
+  if (id===1003 || id===1015) {
+    const amounts=["A","B","C"].map(key=>Number(v["ratio"+key+"Component"]));
+    const totals=["A","B","C"].map((key,i)=>amounts[i]!+Number(v["ratio"+key+"Other"]));
+    const gcd=(a:number,b:number):number=>b?gcd(b,a%b):a;
+    const size=totals.reduce((a,b)=>a/gcd(a,b)*b);
+    const parts=amounts.map((n,i)=>size*n/totals[i]!);
+    const sum=parts.reduce((a,b)=>a+b);
+    const ingredient=String(v.component), names=labels[ingredient]!;
+    const what=t(ingredient,...names);
+    return [
+      step(t("Take equal amounts of all three mixtures. Choose a size that divides evenly by the total parts in each ratio.",
+        "तीनों मिश्रण बराबर मात्रा में लें। ऐसी मात्रा चुनें जो हर अनुपात के कुल हिस्सों में पूरी बँट जाए।",
+        "ਤਿੰਨੇ ਮਿਸ਼ਰਣ ਬਰਾਬਰ ਮਾਤਰਾ ਵਿੱਚ ਲਓ। ਅਜਿਹੀ ਮਾਤਰਾ ਚੁਣੋ ਜੋ ਹਰ ਅਨੁਪਾਤ ਦੇ ਕੁੱਲ ਹਿੱਸਿਆਂ ਵਿੱਚ ਪੂਰੀ ਵੰਡੀ ਜਾਵੇ।"),
+        `${size}+${size}+${size}=${3*size}`),
+      step(t(`Find the amount of ${what} in each mixture.`,`हर मिश्रण में ${what} की मात्रा निकालें।`,`ਹਰ ਮਿਸ਼ਰਣ ਵਿੱਚ ${what} ਦੀ ਮਾਤਰਾ ਕੱਢੋ।`),
+        amounts.map((n,i)=>`${size}\\times\\frac{${n}}{${totals[i]}}=${parts[i]}`).join(",\\quad ")),
+      step(t("Add those amounts. Subtract the sum from the total to find how much of everything else is present.",
+        "इन मात्राओं को जोड़ें। बाकी पदार्थों की मात्रा के लिए कुल में से यह योग घटाएँ।",
+        "ਇਹ ਮਾਤਰਾਵਾਂ ਜੋੜੋ। ਬਾਕੀ ਪਦਾਰਥਾਂ ਦੀ ਮਾਤਰਾ ਲਈ ਕੁੱਲ ਵਿੱਚੋਂ ਇਹ ਜੋੜ ਘਟਾਓ।"),
+        `${parts.join("+")}=${sum},\\quad ${3*size}-${sum}=${3*size-sum}`),
+      step(t(`Write the amount of ${what} first and simplify the ratio.`,`पहले ${what} की मात्रा लिखकर अनुपात सरल करें।`,`ਪਹਿਲਾਂ ${what} ਦੀ ਮਾਤਰਾ ਲਿਖ ਕੇ ਅਨੁਪਾਤ ਸਰਲ ਕਰੋ।`),
+        `${sum}:${3*size-sum}=${answer}`),
+    ];
+  }
+  if (id===1516 || id===1519) {
+    const a=Number(v.candidateRatioA), b=Number(v.candidateRatioB);
+    const share=id===1516 ? Math.max(a,b) : Math.abs(a-b);
+    return [
+      step(t("Add both candidates’ parts to count all valid votes in the ratio.",
+        "कुल वैध मतों के हिस्से निकालने के लिए दोनों उम्मीदवारों के हिस्से जोड़ें।",
+        "ਕੁੱਲ ਜਾਇਜ਼ ਵੋਟਾਂ ਦੇ ਹਿੱਸੇ ਕੱਢਣ ਲਈ ਦੋਵਾਂ ਉਮੀਦਵਾਰਾਂ ਦੇ ਹਿੱਸੇ ਜੋੜੋ।"),
+        `${a}+${b}=${a+b}`),
+      ...(id===1519?[step(t("Subtract the smaller share from the larger to find the winning margin in parts.",
+        "जीत का अंतर निकालने के लिए बड़े हिस्से से छोटा हिस्सा घटाएँ।","ਜਿੱਤ ਦਾ ਫ਼ਰਕ ਕੱਢਣ ਲਈ ਵੱਡੇ ਹਿੱਸੇ ਵਿੱਚੋਂ ਛੋਟਾ ਹਿੱਸਾ ਘਟਾਓ।"),
+        `${Math.max(a,b)}-${Math.min(a,b)}=${share}`)]:[]),
+      step(id===1516?t("Divide the winner’s parts by all the parts and multiply by 100.",
+        "विजेता के हिस्सों को कुल हिस्सों से भाग देकर 100 से गुणा करें।","ਜੇਤੂ ਦੇ ਹਿੱਸਿਆਂ ਨੂੰ ਕੁੱਲ ਹਿੱਸਿਆਂ ਨਾਲ ਭਾਗ ਦੇ ਕੇ 100 ਨਾਲ ਗੁਣਾ ਕਰੋ।")
+        :t("Divide the margin by all the parts and multiply by 100.",
+        "अंतर को कुल हिस्सों से भाग देकर 100 से गुणा करें।","ਫ਼ਰਕ ਨੂੰ ਕੁੱਲ ਹਿੱਸਿਆਂ ਨਾਲ ਭਾਗ ਦੇ ਕੇ 100 ਨਾਲ ਗੁਣਾ ਕਰੋ।"),
+        `\\frac{${share}}{${a+b}}\\times100${share*100/(a+b)===Number(answer)?"=":"\\approx "}${answer}\\%`),
+    ];
+  }
+  if (id===1014) {
+    const q=[Number(v.quantityA),Number(v.quantityB),Number(v.quantityC)];
+    const rates=[Number(v.percentA),Number(v.percentB),Number(v.percentC)];
+    const total=q.reduce((a,b)=>a+b), acid=q.map((n,i)=>n*rates[i]!/100);
+    const sum=Number(acid.reduce((a,b)=>a+b).toFixed(6));
+    return [
+      step(t("Find the litres of acid in each solution.","हर घोल में अम्ल की मात्रा लीटर में निकालें।","ਹਰ ਘੋਲ ਵਿੱਚ ਤੇਜ਼ਾਬ ਦੀ ਮਾਤਰਾ ਲੀਟਰਾਂ ਵਿੱਚ ਕੱਢੋ।"),
+        q.map((n,i)=>`${n}\\times\\frac{${rates[i]}}{100}=${acid[i]}`).join(",\\quad ")),
+      step(t("Add the acid amounts and the solution volumes separately.","अम्ल की मात्राएँ और घोल की मात्राएँ अलग-अलग जोड़ें।","ਤੇਜ਼ਾਬ ਦੀਆਂ ਮਾਤਰਾਵਾਂ ਤੇ ਘੋਲ ਦੀਆਂ ਮਾਤਰਾਵਾਂ ਵੱਖ-ਵੱਖ ਜੋੜੋ।"),
+        `${acid.join("+")}=${sum},\\quad ${q.join("+")}=${total}`),
+      step(t("Divide the acid volume by the total volume and multiply by 100.","अम्ल की मात्रा को कुल मात्रा से भाग देकर 100 से गुणा करें।","ਤੇਜ਼ਾਬ ਦੀ ਮਾਤਰਾ ਨੂੰ ਕੁੱਲ ਮਾਤਰਾ ਨਾਲ ਭਾਗ ਦੇ ਕੇ 100 ਨਾਲ ਗੁਣਾ ਕਰੋ।"),
+        `\\frac{${sum}}{${total}}\\times100${Math.abs(sum*100/total-Number(answer))<1e-8?"=":"\\approx "}${answer}\\%`)
+    ];
+  }
+  if (id===1403 || id===1406) {
+    const total=Number(v.totalPopulation);
+    const literate=Math.round(total*(Number(v.maleRatio)*Number(v.maleLiterateRatio)/(Number(v.maleLiterateRatio)+Number(v.maleIlliterateRatio))
+      +Number(v.femaleRatio)*Number(v.femaleLiterateRatio)/(Number(v.femaleLiterateRatio)+Number(v.femaleIlliterateRatio)))/(Number(v.maleRatio)+Number(v.femaleRatio)));
+    if (literate*100/total!==Number(answer)) lines=lines.map(line=>line.replace("="+answer+"%", "\\approx "+answer+"\\%"));
+  }
+
+  if (id===1419 || id===1420) {
+    const men=id===1419, parts=Number(men?v.maleRatio:v.femaleRatio);
+    const all=Number(v.maleRatio)+Number(v.femaleRatio), total=Number(v.totalPopulation)*parts/all;
+    const x=Number(men?v.maleLiterateRatio:v.femaleLiterateRatio), y=Number(men?v.maleIlliterateRatio:v.femaleIlliterateRatio);
+    const read=total*x/(x+y), other=total-read;
+    return [
+      step(men?t("Find the number of men.","पुरुषों की कुल संख्या निकालें।","ਮਰਦਾਂ ਦੀ ਕੁੱਲ ਗਿਣਤੀ ਕੱਢੋ।"):t("Find the number of women.","महिलाओं की कुल संख्या निकालें।","ਔਰਤਾਂ ਦੀ ਕੁੱਲ ਗਿਣਤੀ ਕੱਢੋ।"),
+        `${v.totalPopulation}\\times\\frac{${parts}}{${all}}=${total}`),
+      step(men?t("Subtract the literate men to find how many men are illiterate.","निरक्षर पुरुषों की संख्या के लिए कुल पुरुषों में से साक्षर पुरुष घटाएँ।","ਅਨਪੜ੍ਹ ਮਰਦਾਂ ਦੀ ਗਿਣਤੀ ਲਈ ਕੁੱਲ ਮਰਦਾਂ ਵਿੱਚੋਂ ਪੜ੍ਹੇ-ਲਿਖੇ ਮਰਦ ਘਟਾਓ।")
+        :t("Subtract the illiterate women to find how many women are literate.","साक्षर महिलाओं की संख्या के लिए कुल महिलाओं में से निरक्षर महिलाएँ घटाएँ।","ਪੜ੍ਹੀਆਂ-ਲਿਖੀਆਂ ਔਰਤਾਂ ਦੀ ਗਿਣਤੀ ਲਈ ਕੁੱਲ ਔਰਤਾਂ ਵਿੱਚੋਂ ਅਨਪੜ੍ਹ ਔਰਤਾਂ ਘਟਾਓ।"),
+        `${total}-${men?read:other}=${men?other:read}`),
+      step(t("Put the literate group first and simplify.","पहले साक्षर लोगों की संख्या लिखकर अनुपात सरल करें।","ਪਹਿਲਾਂ ਪੜ੍ਹੇ-ਲਿਖੇ ਲੋਕਾਂ ਦੀ ਗਿਣਤੀ ਲਿਖ ਕੇ ਅਨੁਪਾਤ ਸਰਲ ਕਰੋ।"),`${read}:${other}=${answer}`),
+    ];
+  }
+  if ([1009,1010,1011,1023].includes(id)) {
+    const a=Number(v.quantityA), b=Number(v.quantityB), x=Number(v.averageA), y=Number(v.averageB);
+    const rice=id===1009, pay=id===1011;
+    return [
+      step(rice?t("Multiply each weight by its price per kilogram to find both costs.","दोनों तरह के चावल का खर्च निकालने के लिए वज़न को प्रति किलो भाव से गुणा करें।","ਚੌਲਾਂ ਦੀਆਂ ਦੋਵਾਂ ਕਿਸਮਾਂ ਦਾ ਖ਼ਰਚਾ ਕੱਢਣ ਲਈ ਭਾਰ ਨੂੰ ਪ੍ਰਤੀ ਕਿਲੋ ਭਾਅ ਨਾਲ ਗੁਣਾ ਕਰੋ।")
+        :pay?t("Multiply each department’s average salary by its number of employees.","हर विभाग का कुल वेतन निकालने के लिए औसत वेतन को कर्मचारियों की संख्या से गुणा करें।","ਹਰ ਵਿਭਾਗ ਦੀ ਕੁੱਲ ਤਨਖ਼ਾਹ ਲਈ ਔਸਤ ਤਨਖ਼ਾਹ ਨੂੰ ਮੁਲਾਜ਼ਮਾਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਗੁਣਾ ਕਰੋ।")
+        :t("Multiply the average marks by the number of students in each section to get their total marks.","हर सेक्शन के कुल अंक निकालने के लिए औसत अंकों को विद्यार्थियों की संख्या से गुणा करें।","ਹਰ ਸੈਕਸ਼ਨ ਦੇ ਕੁੱਲ ਅੰਕ ਕੱਢਣ ਲਈ ਔਸਤ ਅੰਕਾਂ ਨੂੰ ਵਿਦਿਆਰਥੀਆਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਗੁਣਾ ਕਰੋ।"),
+        `${a}\\times ${x}=${a*x},\\quad ${b}\\times ${y}=${b*y}`),
+      step(rice?t("Divide the total cost by the total weight in kilograms.","कुल खर्च को कुल वज़न से भाग दें।","ਕੁੱਲ ਖ਼ਰਚੇ ਨੂੰ ਕੁੱਲ ਭਾਰ ਨਾਲ ਭਾਗ ਦਿਓ।")
+        :pay?t("Divide the combined salary by the total number of employees.","कुल वेतन को कर्मचारियों की कुल संख्या से भाग दें।","ਕੁੱਲ ਤਨਖ਼ਾਹ ਨੂੰ ਮੁਲਾਜ਼ਮਾਂ ਦੀ ਕੁੱਲ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।")
+        :t("Add both sections’ marks and divide by the total number of students.","दोनों सेक्शन के अंक जोड़कर विद्यार्थियों की कुल संख्या से भाग दें।","ਦੋਵਾਂ ਸੈਕਸ਼ਨਾਂ ਦੇ ਅੰਕ ਜੋੜ ਕੇ ਵਿਦਿਆਰਥੀਆਂ ਦੀ ਕੁੱਲ ਗਿਣਤੀ ਨਾਲ ਭਾਗ ਦਿਓ।"),
+        `\\frac{${a*x}+${b*y}}{${a}+${b}}=\\frac{${a*x+b*y}}{${a+b}}=${answer}`)
+    ];
+  }
+  if (id===1324) {
+    const a=Number(v.rateRatioA)*Number(v.timeRatioA)*Number(v.unitRatioA);
+    const b=Number(v.rateRatioB)*Number(v.timeRatioB)*Number(v.unitRatioB);
+    return [
+      step(t("Multiply the hourly output by hours and machine count for each factory to compare total production.",
+        "दोनों कारखानों के उत्पादन की तुलना करने के लिए एक मशीन के प्रति घंटे उत्पादन को घंटों और मशीनों की संख्या से गुणा करें।",
+        "ਦੋਵਾਂ ਫੈਕਟਰੀਆਂ ਦੇ ਉਤਪਾਦਨ ਦੀ ਤੁਲਨਾ ਲਈ ਇੱਕ ਮਸ਼ੀਨ ਦੇ ਪ੍ਰਤੀ ਘੰਟਾ ਉਤਪਾਦਨ ਨੂੰ ਘੰਟਿਆਂ ਅਤੇ ਮਸ਼ੀਨਾਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਗੁਣਾ ਕਰੋ।"),
+        `(${v.rateRatioA}\\times ${v.timeRatioA}\\times ${v.unitRatioA}):(${v.rateRatioB}\\times ${v.timeRatioB}\\times ${v.unitRatioB})=${a}:${b}`),
+      step(t("Divide A’s output by its parts, then multiply by B’s parts.","A के उत्पादन को A के हिस्सों से भाग दें और B के हिस्सों से गुणा करें।","A ਦੇ ਉਤਪਾਦਨ ਨੂੰ A ਦੇ ਹਿੱਸਿਆਂ ਨਾਲ ਭਾਗ ਦਿਓ ਤੇ B ਦੇ ਹਿੱਸਿਆਂ ਨਾਲ ਗੁਣਾ ਕਰੋ।"),
+        `${v.outputA}\\div ${a}\\times ${b}=${answer}`)
+    ];
+  }
+
+  if (id===1304) {
+    const distance=Number(v.trackDistance), a=Number(v.speedRatioA), b=Number(v.speedRatioB);
+    return [
+      step(t(`Both run for the same time. For every ${a} metres A runs, B runs ${b} metres.`,
+        `दोनों उतनी ही देर दौड़ते हैं। जब A ${a} मीटर दौड़ता है तो B ${b} मीटर दौड़ता है।`,
+        `ਦੋਵੇਂ ਇੱਕੋ ਜਿੰਨਾ ਸਮਾਂ ਦੌੜਦੇ ਹਨ। ਜਦੋਂ A ${a} ਮੀਟਰ ਦੌੜਦਾ ਹੈ ਤਾਂ B ${b} ਮੀਟਰ ਦੌੜਦਾ ਹੈ।`),
+        `${distance}\\times\\frac{${b}}{${a}}=\\frac{${distance*b}}{${a}}`),
+      step(t("Subtract the distance B has covered from the full race distance.",
+        "दौड़ की कुल दूरी में से B की तय की गई दूरी घटाएँ।",
+        "ਦੌੜ ਦੀ ਕੁੱਲ ਦੂਰੀ ਵਿੱਚੋਂ B ਵੱਲੋਂ ਤੈਅ ਕੀਤੀ ਦੂਰੀ ਘਟਾਓ।"),
+        `${distance}-\\frac{${distance*b}}{${a}}${Number(answer)*a===distance*(a-b)?"=":"\\approx "}${answer}`),
+    ];
+  }
   if(p.canonicalProblemId==="RAP-CP-022")return scaleSteps(p,answer) ?? [...lines];
   if (id === 1218) {
     const counts = [v.ratioA,v.ratioB,v.ratioC].map(part => Number(part)*Number(v.commonUnit));

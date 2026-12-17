@@ -92,6 +92,10 @@ export function applicationStem(p: Rap002Parameters) {
       `टीम A और B में मज़दूरों की संख्या का अनुपात ${workers} है। प्रति मज़दूर प्रति घंटे उत्पादन का अनुपात ${rates} है। बराबर उत्पादन के लिए दोनों टीमों को लगने वाले समय का अनुपात क्या है?`,
       `ਟੀਮ A ਅਤੇ B ਵਿੱਚ ਮਜ਼ਦੂਰਾਂ ਦੀ ਗਿਣਤੀ ਦਾ ਅਨੁਪਾਤ ${workers} ਹੈ। ਦੋਵਾਂ ਟੀਮਾਂ ਦੇ ਇੱਕ-ਇੱਕ ਮਜ਼ਦੂਰ ਵੱਲੋਂ ਇੱਕ ਘੰਟੇ ਵਿੱਚ ਕੀਤੇ ਕੰਮ ਦਾ ਅਨੁਪਾਤ ${rates} ਹੈ। ਬਰਾਬਰ ਕੰਮ ਕਰਨ ਲਈ ਦੋਵਾਂ ਟੀਮਾਂ ਨੂੰ ਲੱਗਣ ਵਾਲੇ ਸਮੇਂ ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ?`);
   }
+  if (id === 624) return t(
+    `${v.menA} workers can finish a job in ${v.daysA} days. How many days would ${v.menB} workers take if each worked at the same rate?`,
+    `${v.menA} मज़दूर एक काम ${v.daysA} दिनों में पूरा करते हैं। अगर सभी मज़दूर एक ही गति से काम करें तो ${v.menB} मज़दूर वही काम कितने दिनों में पूरा करेंगे?`,
+    `${v.menA} ਮਜ਼ਦੂਰ ਇੱਕ ਕੰਮ ${v.daysA} ਦਿਨਾਂ ਵਿੱਚ ਪੂਰਾ ਕਰਦੇ ਹਨ। ਜੇ ਸਾਰੇ ਮਜ਼ਦੂਰ ਇੱਕੋ ਰਫ਼ਤਾਰ ਨਾਲ ਕੰਮ ਕਰਨ ਤਾਂ ${v.menB} ਮਜ਼ਦੂਰ ਉਹੀ ਕੰਮ ਕਿੰਨੇ ਦਿਨਾਂ ਵਿੱਚ ਪੂਰਾ ਕਰਨਗੇ?`);
   if (id === 629) return t(`Teams A and B complete identical jobs. Their worker counts are in the ratio ${v.workerRatioA}:${v.workerRatioB} and the days taken are in the ratio ${v.daysRatioA}:${v.daysRatioB}. Which team does more work per worker per day?`,
     `टीम A और B बराबर काम करती हैं। मज़दूरों की संख्या का अनुपात ${v.workerRatioA}:${v.workerRatioB} और दिनों का अनुपात ${v.daysRatioA}:${v.daysRatioB} है। किस टीम में एक मज़दूर रोज़ अधिक काम करता है?`,
     `ਟੀਮ A ਅਤੇ B ਬਰਾਬਰ ਕੰਮ ਕਰਦੀਆਂ ਹਨ। ਮਜ਼ਦੂਰਾਂ ਦੀ ਗਿਣਤੀ ਦਾ ਅਨੁਪਾਤ ${v.workerRatioA}:${v.workerRatioB} ਅਤੇ ਦਿਨਾਂ ਦਾ ਅਨੁਪਾਤ ${v.daysRatioA}:${v.daysRatioB} ਹੈ। ਕਿਸ ਟੀਮ ਦਾ ਇੱਕ ਮਜ਼ਦੂਰ ਰੋਜ਼ ਵੱਧ ਕੰਮ ਕਰਦਾ ਹੈ?`);

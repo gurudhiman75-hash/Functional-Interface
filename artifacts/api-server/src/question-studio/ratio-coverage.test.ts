@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import {ratioDeck,ratioWindow} from "./ratio-coverage";
+import {ratioDeck,ratioWindow,ratioDrawSeed} from "./ratio-coverage";
 
 const key = (s: typeof ratioDeck[number]) => s.coverageId;
 test("Ratio inventory keeps overlapping labels and excludes historical Partnership",()=>{
@@ -25,4 +25,18 @@ test("each batch remains distinct across rollover and can be restored after pack
   assert.deepEqual(ratioWindow(375,25).progress,{start:375,end:400,total:396,covered:4,cycle:2});
   assert.throws(()=>ratioWindow(0,51));
   assert.throws(()=>ratioWindow(-1,25));
+});
+
+test("the seed follows each slot through a partial cycle and replays older batches unchanged", () => {
+  const last = ratioDeck.at(-1)!;
+  const first = ratioDeck[0]!;
+  assert.equal(ratioDrawSeed("old", first), "old:" + first.packageId + ":" + first.qlId);
+  const serial = (start:number,slot:typeof first) =>
+    Number(ratioDrawSeed("fresh:rap-v4:cursor-" + start,slot).split(":").at(-1));
+  assert.equal(serial(395,last),serial(0,last));
+  assert.equal(serial(395,first),serial(396,first));
+  assert.equal(serial(395,first),(serial(0,first)+1)%12);
+  for (const slot of ratioDeck) {
+    assert.equal(new Set(Array.from({length:12},(_,i)=>serial(i*396,slot))).size,12);
+  }
 });

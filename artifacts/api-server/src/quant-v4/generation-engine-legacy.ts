@@ -715,8 +715,8 @@ export async function generateQuestion(request: QuantV4GenerationRequest = {}) {
   // Version fresh batches before English and localized generation diverge.
   // Replaying an existing seed must never change its numbers or answer.
   const cp = request.canonicalProblemId ?? request.cpId;
-  if (request.seed == null && (rapPackage?.packageId === "RAP-001" || /^RAP-CP-00[1-6]$/.test(cp ?? ""))) {
-    const seed = ["quant-v4", "RAP-001", cp ?? "mixed", Date.now(), Math.random().toString(36).slice(2), RAP001_VARIANT].join(":");
+  if (request.seed == null && (rapPackage || /^RAP-CP-0(0[1-9]|1[0-9]|2[0-2])$/.test(cp ?? ""))) {
+    const seed = ["quant-v4", rapPackage?.packageId ?? "RAP-001", cp ?? "mixed", Date.now(), Math.random().toString(36).slice(2), RAP001_VARIANT, Math.floor(Math.random()*12)].join(":");
     request = { ...request, seed };
   }
   if (!rapPackage || language === "en") {

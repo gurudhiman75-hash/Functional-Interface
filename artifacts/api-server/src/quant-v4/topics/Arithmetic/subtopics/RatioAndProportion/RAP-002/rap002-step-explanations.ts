@@ -703,9 +703,9 @@ function combined(c: Ctx): string[] | null {
   if (v.workerRatioA !== undefined && v.daysRatioA !== undefined) {
     const [wA, wB] = R(c, "workerRatioA", "workerRatioB"), [dA, dB] = R(c, "daysRatioA", "daysRatioB");
     return formula(c, [
-      `The work is the same, so efficiency is inverse to workers × days. Efficiency ratio A:B = ${wB}×${dB} : ${wA}×${dA}.`,
-      `काम समान है, इसलिए कार्यक्षमता, कामगार × दिन के उल्टे अनुपात में होती है। कार्यक्षमता का अनुपात A:B = ${wB}×${dB} : ${wA}×${dA}।`,
-      `ਕੰਮ ਇੱਕੋ ਜਿਹਾ ਹੈ, ਇਸ ਲਈ ਕਾਰਗੁਜ਼ਾਰੀ, ਮਜ਼ਦੂਰ × ਦਿਨ ਦੇ ਉਲਟ ਅਨੁਪਾਤ ਵਿੱਚ ਹੁੰਦੀ ਹੈ। ਕਾਰਗੁਜ਼ਾਰੀ ਦਾ ਅਨੁਪਾਤ A:B = ${wB}×${dB} : ${wA}×${dA}।`,
+      `Multiply workers by days for each team. The team that needs fewer worker-days for the same job does more per worker each day. Reverse the two products to compare A with B. The ratio is ${wB}×${dB} : ${wA}×${dA}.`,
+      `हर टीम के मज़दूरों की संख्या को दिनों से गुणा करें। समान काम के लिए जिसका गुणनफल छोटा है, उसका हर मज़दूर रोज़ ज़्यादा काम करता है। इसलिए दोनों गुणनफल उल्टे क्रम में लिखें। A:B = ${wB}×${dB} : ${wA}×${dA}।`,
+      `ਹਰ ਟੀਮ ਦੇ ਮਜ਼ਦੂਰਾਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਦਿਨਾਂ ਨਾਲ ਗੁਣਾ ਕਰੋ। ਇੱਕੋ ਕੰਮ ਲਈ ਜਿਸ ਦਾ ਗੁਣਨਫਲ ਛੋਟਾ ਹੈ, ਉਸ ਦਾ ਹਰੇਕ ਮਜ਼ਦੂਰ ਰੋਜ਼ ਵੱਧ ਕੰਮ ਕਰਦਾ ਹੈ। ਇਸ ਲਈ ਦੋਵੇਂ ਗੁਣਨਫਲ ਉਲਟੇ ਕ੍ਰਮ ਵਿੱਚ ਲਿਖੋ। A:B = ${wB}×${dB} : ${wA}×${dA}।`,
     ], [wB, dB], [wA, dA], ["the efficiency ratio", "कार्यक्षमता का अनुपात", "ਕਾਰਗੁਜ਼ਾਰੀ ਦਾ ਅਨੁਪਾਤ"]);
   }
   if (v.workerRatioA !== undefined && v.hoursRatioA !== undefined && v.efficiencyRatioA !== undefined) {
@@ -792,7 +792,9 @@ function inverseExtra(c: Ctx): string[] | null {
     const expected = String(c.s.answerValue);
     if (better && letterKey(better) !== letterKey(expected.replace(/^.*?([A-D])$/, "$1"))) return null;
     return [
-      c.t(`The work is the same, so efficiency is inverse to workers × days. Efficiency is compared as A:B.`, `काम समान है, इसलिए कार्यक्षमता, कामगार × दिन के उल्टे अनुपात में होती है। कार्यक्षमता की तुलना A:B से करें।`, `ਕੰਮ ਇੱਕੋ ਹੈ, ਇਸ ਲਈ ਕਾਰਗੁਜ਼ਾਰੀ, ਮਜ਼ਦੂਰ × ਦਿਨ ਦੇ ਉਲਟ ਅਨੁਪਾਤ ਵਿੱਚ ਹੁੰਦੀ ਹੈ। ਕਾਰਗੁਜ਼ਾਰੀ ਦੀ ਤੁਲਨਾ A:B ਨਾਲ ਕਰੋ।`),
+      c.t("Multiply the worker count by the number of days for each team. For the same job, a smaller product means each worker does more per day. Reverse the products to compare daily output per worker.",
+        "हर टीम के मज़दूरों की संख्या को दिनों से गुणा करें। एक ही काम के लिए छोटा गुणनफल बताता है कि हर मज़दूर रोज़ ज़्यादा काम करता है। रोज़ के काम की तुलना के लिए गुणनफल उल्टे क्रम में लिखें।",
+        "ਹਰ ਟੀਮ ਦੇ ਮਜ਼ਦੂਰਾਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਦਿਨਾਂ ਨਾਲ ਗੁਣਾ ਕਰੋ। ਇੱਕੋ ਕੰਮ ਲਈ ਛੋਟਾ ਗੁਣਨਫਲ ਦੱਸਦਾ ਹੈ ਕਿ ਹਰ ਮਜ਼ਦੂਰ ਰੋਜ਼ ਵੱਧ ਕੰਮ ਕਰਦਾ ਹੈ। ਰੋਜ਼ ਦੇ ਕੰਮ ਦੀ ਤੁਲਨਾ ਲਈ ਗੁਣਨਫਲ ਉਲਟੇ ਕ੍ਰਮ ਵਿੱਚ ਲਿਖੋ।"),
       M(`${wB}\\times${dB}:${wA}\\times${dA}=${effA}:${effB}`),
       better
         ? c.t(`${better} has the larger value, so ${better} is more efficient.`, `${better} का मान बड़ा है, इसलिए ${better} अधिक कुशल है।`, `${better} ਦਾ ਮੁੱਲ ਵੱਡਾ ਹੈ, ਇਸ ਲਈ ${better} ਵੱਧ ਕੁਸ਼ਲ ਹੈ।`)

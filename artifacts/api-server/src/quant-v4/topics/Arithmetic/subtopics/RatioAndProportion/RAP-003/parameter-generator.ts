@@ -1,3 +1,5 @@
+import { practiceValues } from "./practice-values";
+import { usesRatioV4 } from "../RAP-001/varied-values";
 import { pick, stableBucket } from "./math";
 import { getRap003QuestionLanguageIds, getRap003RegistryEntry } from "./library";
 import {
@@ -342,6 +344,21 @@ function gcd(left: number, right: number): number {
 
 function diversifyVariables(qlId: string, seed: string, variables: Rap003Variables): Rap003Variables {
   const serial = seedSerialOffset(seed, 12);
+  if (usesRatioV4(seed)) {
+    const practice = practiceValues(Number(qlId.slice(7)), serial, variables);
+    if (practice) return practice;
+  }
+  if (usesRatioV4(seed) && qlId === "RAP-QL-1214") {
+    // Ten tickets per group give an exact whole-rupee mean.
+    const a = 1 + serial % 4, c = 1 + Math.floor(serial / 4);
+    return { ...variables, ratioA: a, ratioB: 10 - a - c, ratioC: c,
+      denominationC: 40 + 10 * Math.floor(serial / 4) };
+  }
+  if (usesRatioV4(seed) && qlId === "RAP-QL-1412") {
+    // Six female parts equal three town parts. Five of the six are literate.
+    const unit = 50 + 10 * serial;
+    return { ...variables, knownCellValue: 5 * unit, totalPopulation: 16 * unit };
+  }
   const scale = 1 + serial;
   const smallScale = 1 + serial;
   const ratioOffset = serial;
@@ -642,6 +659,12 @@ function diversifyVariables(qlId: string, seed: string, variables: Rap003Variabl
 
   if (qlId.startsWith("RAP-QL-11")) {
     const replacementQlNumber = Number(qlId.replace("RAP-QL-", ""));
+    if (qlId === "RAP-QL-1116" && usesRatioV4(seed)) {
+      // A multiple of denominator^rounds keeps every sale integral.
+      const denominator = 4 + serial % 3, replacementCount = 2 + serial % 2;
+      const initialStock = denominator ** replacementCount * (5 + serial);
+      return { ...variables, initialStock, soldEachRound: initialStock / denominator, replacementCount };
+    }
     if (qlId === "RAP-QL-1116") {
       return {
         ...variables,

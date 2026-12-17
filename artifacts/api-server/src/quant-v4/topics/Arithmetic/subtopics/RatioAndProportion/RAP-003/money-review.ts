@@ -26,6 +26,10 @@ export function moneyReview(p: Rap003Parameters) {
     `A cashier sorts ${en} worth ${priceList} into three piles. The numbers in the piles are in the ratio ${ratio}, respectively.`,
     `एक कैशियर ने ${priceList} के ${hi} अलग-अलग रखे। तीनों ढेरों में इनकी संख्या का अनुपात इसी क्रम में ${ratio} है।`,
     `ਇੱਕ ਕੈਸ਼ੀਅਰ ਨੇ ${priceList} ਦੇ ${pa} ਵੱਖ-ਵੱਖ ਰੱਖੇ। ਤਿੰਨਾਂ ਢੇਰੀਆਂ ਵਿੱਚ ਇਨ੍ਹਾਂ ਦੀ ਗਿਣਤੀ ਦਾ ਅਨੁਪਾਤ ਇਸੇ ਕ੍ਰਮ ਵਿੱਚ ${ratio} ਹੈ।`)
+    : id===1213 ? t(
+    `A bank teller counts ${priceList} notes. The numbers of notes are in the ratio ${ratio}, respectively.`,
+    `बैंक में ${priceList} के नोटों की संख्या का अनुपात क्रमशः ${ratio} है।`,
+    `ਬੈਂਕ ਵਿੱਚ ${priceList} ਦੇ ਨੋਟਾਂ ਦੀ ਗਿਣਤੀ ਦਾ ਅਨੁਪਾਤ ਕ੍ਰਮਵਾਰ ${ratio} ਹੈ।`)
     : id===1208 ? t(
     `A cash box holds ₹10, ₹20 and ₹50 notes. Their counts are in the ratio ${ratio}, respectively.`,
     `एक गल्ले में ₹10, ₹20 और ₹50 के नोटों की संख्या का अनुपात क्रमशः ${ratio} है।`,

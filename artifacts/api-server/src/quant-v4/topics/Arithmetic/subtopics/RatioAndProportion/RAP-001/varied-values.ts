@@ -2,9 +2,12 @@ import { gcdMany, stableHash } from "./math";
 import type { Rap001Variables } from "./types";
 
 // Keep historical batches (including coin-v2) on their original arithmetic.
-export const RAP001_VARIANT = "rap-v3";
-export function usesVariedValues(seed?: string) {
+export const RAP001_VARIANT = "rap-v4";
+export function usesRatioV4(seed?: string) {
   return seed?.split(":").includes(RAP001_VARIANT) ?? false;
+}
+export function usesVariedValues(seed?: string) {
+  return usesRatioV4(seed) || (seed?.split(":").includes("rap-v3") ?? false);
 }
 
 // Mix the whole seed before taking a small remainder. Consecutive field
@@ -39,7 +42,8 @@ export function fractionPair(seed: string): Rap001Variables {
 // For mean and third proportionals, a common scale keeps the result
 // integral even when the inputs are not perfect squares.
 export function proportionValues(seed: string, third: boolean) {
-  const scale = 1 + draw(seed, "scale", 5);
-  const [a,b] = distinctParts(seed, Math.floor(Math.sqrt(144 / scale)), 2);
+  const scale = 1 + draw(seed, "scale", usesRatioV4(seed) ? 9 : 5);
+  const limit = usesRatioV4(seed) ? 324 : 144;
+  const [a,b] = distinctParts(seed, Math.floor(Math.sqrt(limit / scale)), 2);
   return { numA: scale * a! * a!, numB: scale * (third ? a! : b!) * b! };
 }
