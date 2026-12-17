@@ -26,12 +26,12 @@ const ratioLine = (a: number, b: number) => {
 const WHY_VOL_CYL = T(
   "Volume of a cylinder = base area × height = πr²h.",
   "बेलन का आयतन = आधार का क्षेत्रफल × ऊँचाई = πr²h।",
-  "ਬੇਲਨ ਦਾ ਆਇਤਨ = ਅਧਾਰ ਦਾ ਖੇਤਰਫਲ × ਉਚਾਈ = πr²h।",
+  "ਬੇਲਣ ਦਾ ਆਇਤਨ = ਅਧਾਰ ਦਾ ਖੇਤਰਫਲ × ਉਚਾਈ = πr²h।",
 );
 const WHY_VOL_CONE = T(
   "A cone holds one third of the cylinder with the same base and height: V = ⅓πr²h.",
   "शंकु में उसी आधार और ऊँचाई वाले बेलन का एक-तिहाई समाता है: V = ⅓πr²h।",
-  "ਸ਼ੰਕੂ ਵਿੱਚ ਉਸੇ ਅਧਾਰ ਅਤੇ ਉਚਾਈ ਵਾਲੇ ਬੇਲਨ ਦਾ ਇੱਕ-ਤਿਹਾਈ ਸਮਾਉਂਦਾ ਹੈ: V = ⅓πr²h।",
+  "ਸ਼ੰਕੂ ਵਿੱਚ ਉਸੇ ਅਧਾਰ ਅਤੇ ਉਚਾਈ ਵਾਲੇ ਬੇਲਣ ਦਾ ਇੱਕ-ਤਿਹਾਈ ਸਮਾਉਂਦਾ ਹੈ: V = ⅓πr²h।",
 );
 const WHY_SLANT = T(
   "Radius, height and slant height form a right triangle, so l² = r² + h².",
@@ -105,7 +105,7 @@ export const CP008_MODES: Record<string, ModeFn> = {
       why: T(
         "A closed cylinder = curved part 2πrh + two circular ends 2πr², so total = 2πr(r + h).",
         "बंद बेलन = वक्र भाग 2πrh + दो गोल सिरे 2πr², इसलिए कुल = 2πr(r + h)।",
-        "ਬੰਦ ਬੇਲਨ = ਵਕਰ ਹਿੱਸਾ 2πrh + ਦੋ ਗੋਲ ਸਿਰੇ 2πr², ਇਸ ਲਈ ਕੁੱਲ = 2πr(r + h)।",
+        "ਬੰਦ ਬੇਲਣ = ਵਕਰ ਹਿੱਸਾ 2πrh + ਦੋ ਗੋਲ ਸਿਰੇ 2πr², ਇਸ ਲਈ ਕੁੱਲ = 2πr(r + h)।",
       ),
       lines: [`S_{t} = 2\\pi r(r + h) = 2\\pi \\times ${f(d.r)} \\times ${f(d.r + d.h)} = ${kpi(2 * d.r * (d.r + d.h))}\\,${au(u.len)}`],
       value: 2 * d.r * (d.r + d.h) * P,
@@ -326,7 +326,7 @@ export const CP008_MODES: Record<string, ModeFn> = {
     const h = (R * R * H) / (3 * r * r);
     return sp({
       given: [`\\text{§cone§}:\\ R = ${f(R)},\\ H = ${f(H)}`, `\\text{§cyl§}:\\ r = ${f(r)}`],
-      asked: T("height of the cylinder", "बेलन की ऊँचाई", "ਬੇਲਨ ਦੀ ਉਚਾਈ"),
+      asked: T("height of the cylinder", "बेलन की ऊँचाई", "ਬੇਲਣ ਦੀ ਉਚਾਈ"),
       why: T("Equal volumes: ⅓πR²H = πr²h. π cancels, so h = R²H ÷ 3r².", "आयतन बराबर: ⅓πR²H = πr²h। π कट जाता है, इसलिए h = R²H ÷ 3r²।", "ਆਇਤਨ ਬਰਾਬਰ: ⅓πR²H = πr²h। π ਕੱਟ ਜਾਂਦਾ ਹੈ, ਇਸ ਲਈ h = R²H ÷ 3r²।"),
       lines: [`h = \\frac{R^{2}H}{3r^{2}} = \\frac{${f(R * R)} \\times ${f(H)}}{3 \\times ${f(r * r)}} = ${f(h)}\\,${ln(u.len)}`],
       value: h,
@@ -389,7 +389,7 @@ export const CP008_MODES: Record<string, ModeFn> = {
     return sp({
       given: [g("A", A, `${u.len}²`), g("r", r, u.len), g("L", L, u.len)],
       asked: T("number of revolutions", "चक्करों की संख्या", "ਚੱਕਰਾਂ ਦੀ ਗਿਣਤੀ"),
-      why: T("One revolution covers 2πrL. Divide the total area by that.", "एक चक्कर में 2πrL क्षेत्रफल ढकता है। कुल क्षेत्रफल को इससे भाग दीजिए।", "ਇੱਕ ਚੱਕਰ ਵਿੱਚ 2πrL ਖੇਤਰਫਲ ਢਕਦਾ ਹੈ। ਕੁੱਲ ਖੇਤਰਫਲ ਨੂੰ ਇਸ ਨਾਲ ਭਾਗ ਕਰੋ।"),
+      why: T("In one turn, the roller covers a strip as long as its circumference and as wide as its length. Divide the total area by the area of this strip, 2πrL.", "एक चक्कर में रोलर जितनी पट्टी ढकता है, उसकी लंबाई रोलर की परिधि और चौड़ाई रोलर की लंबाई के बराबर होती है। कुल क्षेत्रफल को इस पट्टी के क्षेत्रफल 2πrL से भाग दें।", "ਇੱਕ ਚੱਕਰ ਵਿੱਚ ਰੋਲਰ ਜਿੰਨੀ ਪੱਟੀ ਢੱਕਦਾ ਹੈ, ਉਸ ਦੀ ਲੰਬਾਈ ਰੋਲਰ ਦੇ ਘੇਰੇ ਦੇ ਬਰਾਬਰ ਅਤੇ ਚੌੜਾਈ ਰੋਲਰ ਦੀ ਲੰਬਾਈ ਦੇ ਬਰਾਬਰ ਹੁੰਦੀ ਹੈ। ਕੁੱਲ ਖੇਤਰਫਲ ਨੂੰ ਇਸ ਪੱਟੀ ਦੇ ਖੇਤਰਫਲ 2πrL ਨਾਲ ਭਾਗ ਦਿਓ।"),
       lines: [`n = \\frac{A}{2\\pi r L} = \\frac{${f(A)}}{2 \\times \\frac{22}{7} \\times ${f(r)} \\times ${f(L)}} = ${f(n)}`],
       value: n,
     });
@@ -403,7 +403,7 @@ export const CP008_MODES: Record<string, ModeFn> = {
     return sp({
       given: [`\\text{§cyl§}:\\ ${f(r1)},\\ ${f(h1)}`, `\\text{§cone§}:\\ ${f(r2)},\\ ${f(h2)}`],
       asked: askRatio,
-      why: T("Cylinder πr²h, cone ⅓πR²H. π cancels; multiply by 3 to avoid the fraction.", "बेलन πr²h, शंकु ⅓πR²H। π कट जाता है; भिन्न हटाने के लिए 3 से गुणा कीजिए।", "ਬੇਲਨ πr²h, ਸ਼ੰਕੂ ⅓πR²H। π ਕੱਟ ਜਾਂਦਾ ਹੈ; ਭਿੰਨ ਹਟਾਉਣ ਲਈ 3 ਨਾਲ ਗੁਣਾ ਕਰੋ।"),
+      why: T("Cylinder πr²h, cone ⅓πR²H. π cancels; multiply by 3 to avoid the fraction.", "बेलन πr²h, शंकु ⅓πR²H। π कट जाता है; भिन्न हटाने के लिए 3 से गुणा कीजिए।", "ਬੇਲਣ πr²h, ਸ਼ੰਕੂ ⅓πR²H। π ਕੱਟ ਜਾਂਦਾ ਹੈ; ਭਿੰਨ ਹਟਾਉਣ ਲਈ 3 ਨਾਲ ਗੁਣਾ ਕਰੋ।"),
       lines: [`V_{1} : V_{2} = 3r^{2}h : R^{2}H = ${f(3 * r1 * r1 * h1)} : ${f(r2 * r2 * h2)}`, x.tex],
       value: x.x,
     });
@@ -666,7 +666,7 @@ export const CP008_MODES: Record<string, ModeFn> = {
     return sp({
       given: [`V = ${kpi(V)}\\,${vu(u.len)}`],
       asked: askH,
-      why: T("For a fixed volume, a closed cylinder uses the least material when h = 2r. Put that in V = πr²h.", "तय आयतन में बंद बेलन कम से कम सामग्री तब लेता है जब h = 2r हो। इसे V = πr²h में रखिए।", "ਤੈਅ ਆਇਤਨ ਵਿੱਚ ਬੰਦ ਬੇਲਨ ਸਭ ਤੋਂ ਘੱਟ ਸਮੱਗਰੀ ਉਦੋਂ ਲੈਂਦਾ ਹੈ ਜਦੋਂ h = 2r ਹੋਵੇ। ਇਸ ਨੂੰ V = πr²h ਵਿੱਚ ਰੱਖੋ।"),
+      why: T("For a fixed volume, a closed cylinder uses the least material when h = 2r. Put that in V = πr²h.", "तय आयतन में बंद बेलन कम से कम सामग्री तब लेता है जब h = 2r हो। इसे V = πr²h में रखिए।", "ਤੈਅ ਆਇਤਨ ਵਿੱਚ ਬੰਦ ਬੇਲਣ ਸਭ ਤੋਂ ਘੱਟ ਸਮੱਗਰੀ ਉਦੋਂ ਲੈਂਦਾ ਹੈ ਜਦੋਂ h = 2r ਹੋਵੇ। ਇਸ ਨੂੰ V = πr²h ਵਿੱਚ ਰੱਖੋ।"),
       lines: [`\\pi r^{2}(2r) = ${kpi(V)} \\Rightarrow r^{3} = ${f(V / 2)} \\Rightarrow r = ${f(r)}`, `h = 2r = ${f(2 * r)}\\,${ln(u.len)}`],
       value: 2 * r,
     });
@@ -680,8 +680,8 @@ export const CP008_MODES: Record<string, ModeFn> = {
     return sp({
       given: [g("r", r, u.len), g("h", h, u.len), g("w", w, u.len)],
       asked: T("length of the cloth", "कपड़े की लंबाई", "ਕੱਪੜੇ ਦੀ ਲੰਬਾਈ"),
-      why: T("Find the slant height, then the curved area πrl. Cloth length × width = that area.", "तिर्यक ऊँचाई निकालिए, फिर वक्र क्षेत्रफल πrl। कपड़े की लंबाई × चौड़ाई = यही क्षेत्रफल।", "ਤਿਰਛੀ ਉਚਾਈ ਕੱਢੋ, ਫਿਰ ਵਕਰ ਖੇਤਰਫਲ πrl। ਕੱਪੜੇ ਦੀ ਲੰਬਾਈ × ਚੌੜਾਈ = ਇਹੀ ਖੇਤਰਫਲ।"),
-      lines: [`l = \\sqrt{${f(sq(r))} + ${f(sq(h))}} = ${f(l)}`, `A = \\pi r l = \\frac{22}{7} \\times ${f(r)} \\times ${f(l)} = ${f(A)}\\,${au(u.len)}`, `\\text{§length§} = \\frac{A}{w} = \\frac{${f(A)}}{${f(w)}} = ${f(len)}\\,${ln(u.len)}`],
+      why: T("Only the curved surface needs cloth. Find the slant height and use πrl to get the cloth area. Divide this area by the width of the roll to find its length.", "तंबू के लिए केवल वक्र सतह को ढकना है। पहले तिरछी ऊँचाई निकालें और फिर πrl से कपड़े का क्षेत्रफल निकालें। इस क्षेत्रफल को कपड़े की चौड़ाई से भाग देने पर उसकी लंबाई मिलेगी।", "ਤੰਬੂ ਦੀ ਸਿਰਫ਼ ਵਕਰ ਸਤ੍ਹਾ ਢੱਕਣੀ ਹੈ। ਪਹਿਲਾਂ ਤਿਰਛੀ ਉਚਾਈ ਕੱਢੋ ਤੇ ਫਿਰ πrl ਨਾਲ ਕੱਪੜੇ ਦਾ ਖੇਤਰਫਲ ਕੱਢੋ। ਇਸ ਖੇਤਰਫਲ ਨੂੰ ਕੱਪੜੇ ਦੀ ਚੌੜਾਈ ਨਾਲ ਭਾਗ ਦੇਣ ਤੋਂ ਲੰਬਾਈ ਮਿਲੇਗੀ।"),
+      lines: [`l = \\sqrt{${f(sq(r))} + ${f(sq(h))}} = ${f(l)}`, `A = \\pi r l = \\frac{22}{7} \\times ${f(r)} \\times ${f(l)} = ${f(A)}\\,${au(u.len)}`, `\\text{§clothLength§} = \\frac{A}{w} = \\frac{${f(A)}}{${f(w)}} = ${f(len)}\\,${ln(u.len)}`],
       value: len,
     });
   },
@@ -693,7 +693,7 @@ export const CP008_MODES: Record<string, ModeFn> = {
     return sp({
       given: [`\\text{§floor§} = ${f(A)}\\,${au("m")}`, `\\text{§air§} = ${f(V)}\\,${vu("m")}`],
       asked: T("height of the tent", "तंबू की ऊँचाई", "ਤੰਬੂ ਦੀ ਉਚਾਈ"),
-      why: T("For all people together, floor = base area and air = ⅓ × base area × h. The number of people cancels, so h = 3 × air ÷ floor (per person).", "सब लोगों के लिए फर्श = आधार का क्षेत्रफल और हवा = ⅓ × आधार × h। लोगों की संख्या कट जाती है, इसलिए h = 3 × हवा ÷ फर्श (प्रति व्यक्ति)।", "ਸਾਰੇ ਲੋਕਾਂ ਲਈ ਫਰਸ਼ = ਅਧਾਰ ਦਾ ਖੇਤਰਫਲ ਅਤੇ ਹਵਾ = ⅓ × ਅਧਾਰ × h। ਲੋਕਾਂ ਦੀ ਗਿਣਤੀ ਕੱਟ ਜਾਂਦੀ ਹੈ, ਇਸ ਲਈ h = 3 × ਹਵਾ ÷ ਫਰਸ਼ (ਪ੍ਰਤੀ ਵਿਅਕਤੀ)।"),
+      why: T("The volume of a cone is one third of its base area times its height. Both the air volume and the floor area are given per person, so use those values directly. Multiply the air volume by 3 and divide by the floor area.", "शंकु का आयतन आधार के क्षेत्रफल और ऊँचाई के गुणनफल का एक तिहाई है। हवा और फर्श की जगह दोनों प्रति व्यक्ति दी गई हैं। इसलिए एक व्यक्ति के लिए हवा के आयतन को 3 से गुणा करके उसके हिस्से के फर्श के क्षेत्रफल से भाग दें।", "ਸ਼ੰਕੂ ਦਾ ਆਇਤਨ ਆਧਾਰ ਦੇ ਖੇਤਰਫਲ ਅਤੇ ਉਚਾਈ ਦੇ ਗੁਣਨਫਲ ਦਾ ਤੀਜਾ ਹਿੱਸਾ ਹੁੰਦਾ ਹੈ। ਹਵਾ ਅਤੇ ਫਰਸ਼ ਦੀ ਥਾਂ ਦੋਵੇਂ ਪ੍ਰਤੀ ਵਿਅਕਤੀ ਦਿੱਤੀਆਂ ਹਨ। ਇਸ ਲਈ ਇੱਕ ਵਿਅਕਤੀ ਲਈ ਹਵਾ ਦੇ ਆਇਤਨ ਨੂੰ 3 ਨਾਲ ਗੁਣਾ ਕਰ ਕੇ ਉਸ ਦੇ ਹਿੱਸੇ ਦੇ ਫਰਸ਼ ਦੇ ਖੇਤਰਫਲ ਨਾਲ ਭਾਗ ਦਿਓ।"),
       lines: [`\\frac{1}{3} \\times \\text{§base§} \\times h = \\text{§air§} \\Rightarrow h = \\frac{3 \\times ${f(V)}}{${f(A)}} = ${f(h)}\\,${ln(u.len)}`],
       value: h,
     });
@@ -731,8 +731,11 @@ export const CP008_MODES: Record<string, ModeFn> = {
     return sp({
       given: [`${f(a)} \\times ${f(b)}`],
       asked: askRatio,
-      why: T("Rolled with circumference c and height k, V = c²k ÷ 4π. For the two ways, V₁ : V₂ = a²b : b²a = a : b.", "परिधि c और ऊँचाई k से बने बेलन का आयतन V = c²k ÷ 4π। दोनों तरीकों में V₁ : V₂ = a²b : b²a = a : b।", "ਘੇਰਾ c ਅਤੇ ਉਚਾਈ k ਨਾਲ ਬਣੇ ਬੇਲਨ ਦਾ ਆਇਤਨ V = c²k ÷ 4π। ਦੋਵਾਂ ਤਰੀਕਿਆਂ ਵਿੱਚ V₁ : V₂ = a²b : b²a = a : b।"),
-      lines: [`V_{1} : V_{2} = \\frac{a^{2}b}{4\\pi} : \\frac{b^{2}a}{4\\pi} = a : b = ${x.tex}`],
+      why: T("The side that wraps around the base becomes its circumference. The other side becomes the height. Since the radius is the circumference divided by 2π, compare the square of each circumference multiplied by its height.", "कागज़ की एक भुजा आधार की परिधि बनती है और दूसरी बेलन की ऊँचाई। आयतन πr²h में त्रिज्या का वर्ग आता है। इसलिए दोनों आयतनों की तुलना करते समय परिधि का वर्ग लेकर उसे ऊँचाई से गुणा करें।", "ਕਾਗਜ਼ ਦੀ ਇੱਕ ਭੁਜਾ ਆਧਾਰ ਦਾ ਘੇਰਾ ਬਣਦੀ ਹੈ ਤੇ ਦੂਜੀ ਬੇਲਣ ਦੀ ਉਚਾਈ। ਆਇਤਨ πr²h ਵਿੱਚ ਅਰਧ-ਵਿਆਸ ਦਾ ਵਰਗ ਆਉਂਦਾ ਹੈ। ਇਸ ਲਈ ਦੋਵੇਂ ਆਇਤਨਾਂ ਦੀ ਤੁਲਨਾ ਕਰਨ ਲਈ ਘੇਰੇ ਦੇ ਵਰਗ ਨੂੰ ਉਚਾਈ ਨਾਲ ਗੁਣਾ ਕਰੋ।"),
+      lines: [
+        `r = \\frac{C}{2\\pi} \\Rightarrow V = \\frac{C^{2}h}{4\\pi}`,
+        `V_{1} : V_{2} = ${f(a)}^{2} \\times ${f(b)} : ${f(b)}^{2} \\times ${f(a)} = ${x.tex}`,
+      ],
       value: x.x,
     });
   },
@@ -744,7 +747,7 @@ export const CP008_MODES: Record<string, ModeFn> = {
     return sp({
       given: [g("r", r, u.len), g("h", h, u.len)],
       asked: askRatio,
-      why: T("Cylinder: 2πr(r + h). Cone: πr(r + l), with l from the right triangle. Cancel πr.", "बेलन: 2πr(r + h)। शंकु: πr(r + l), जहाँ l समकोण त्रिभुज से। πr काट दीजिए।", "ਬੇਲਨ: 2πr(r + h)। ਸ਼ੰਕੂ: πr(r + l), ਜਿੱਥੇ l ਸਮਕੋਣ ਤਿਕੋਣ ਤੋਂ। πr ਕੱਟ ਦਿਓ।"),
+      why: T("Cylinder: 2πr(r + h). Cone: πr(r + l), with l from the right triangle. Cancel πr.", "बेलन: 2πr(r + h)। शंकु: πr(r + l), जहाँ l समकोण त्रिभुज से। πr काट दीजिए।", "ਬੇਲਣ: 2πr(r + h)। ਸ਼ੰਕੂ: πr(r + l), ਜਿੱਥੇ l ਸਮਕੋਣ ਤਿਕੋਣ ਤੋਂ। πr ਕੱਟ ਦਿਓ।"),
       lines: [`l = \\sqrt{${f(sq(r))} + ${f(sq(h))}} = ${f(l)}`, `S_{t}_{1} : S_{t}_{2} = 2(r + h) : (r + l) = ${x.tex}`],
       value: x.x,
     });
@@ -838,7 +841,9 @@ function volumeScaling(stem: string): Spec | null {
   return sp({
     given: [`r \\to ${tx[0]} \\times r`, `h \\to ${tx[1]} \\times h`],
     asked: T("percentage change in volume", "आयतन में प्रतिशत परिवर्तन", "ਆਇਤਨ ਵਿੱਚ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ"),
-    why: T("V depends on r² and h, so the new volume is (factor of r)² × (factor of h) times the old one.", "V, r² और h पर निर्भर है, इसलिए नया आयतन पुराने का (r का गुणक)² × (h का गुणक) गुना होता है।", "V, r² ਅਤੇ h ਉੱਤੇ ਨਿਰਭਰ ਹੈ, ਇਸ ਲਈ ਨਵਾਂ ਆਇਤਨ ਪੁਰਾਣੇ ਦਾ (r ਦਾ ਗੁਣਕ)² × (h ਦਾ ਗੁਣਕ) ਗੁਣਾ ਹੁੰਦਾ ਹੈ।"),
+    why: T("The base area changes with the square of the radius. Square the radius multiplier, then multiply by the height multiplier. Compare this result with 1 to find the percentage change.",
+      "आधार का क्षेत्रफल त्रिज्या के वर्ग के अनुसार बदलता है। त्रिज्या जितनी गुना हुई है, उसका वर्ग लेकर ऊँचाई के गुणक से गुणा करें। अब 1 से अंतर निकालकर 100 से गुणा करें।",
+      "ਆਧਾਰ ਦਾ ਖੇਤਰਫਲ ਅਰਧ-ਵਿਆਸ ਦੇ ਵਰਗ ਅਨੁਸਾਰ ਬਦਲਦਾ ਹੈ। ਅਰਧ-ਵਿਆਸ ਜਿੰਨੇ ਗੁਣਾ ਹੋਇਆ ਹੈ, ਉਸ ਦਾ ਵਰਗ ਕੱਢ ਕੇ ਉਚਾਈ ਦੇ ਗੁਣਕ ਨਾਲ ਗੁਣਾ ਕਰੋ। ਫਿਰ 1 ਨਾਲੋਂ ਫ਼ਰਕ ਕੱਢ ਕੇ 100 ਨਾਲ ਗੁਣਾ ਕਰੋ।"),
     lines: [`\\frac{V'}{V} = (${tx[0]})^{2} \\times ${tx[1]} = ${f(Math.round(ratio * 1e6) / 1e6)}`, `\\text{§change§} = |${f(Math.round(ratio * 1e6) / 1e6)} - 1| \\times 100 = ${f(Math.round(pct * 1e4) / 1e4)}\\%`],
     value: pct,
   });

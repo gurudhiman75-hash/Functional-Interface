@@ -199,7 +199,7 @@ function polishProbeStem(raw: string) {
     .replace(/^Regular-polygon frustum:/, "For a regular-polygon frustum,")
     .replace(/^Similar-base frustum:/, "For a frustum with similar parallel bases,")
     .replace(/^Right square pyramid:/, "For a right square pyramid,")
-    .replace(/^Two similar pyramids\/frustums/, "Two similar pyramids or frustums")
+    .replace(/^Two similar pyramids\/frustums have corresponding linear ratio/, "The heights of two similar pyramids are in the ratio")
     .replace(/^Similar solids/, "Two similar solids")
     .replace(/^A pyramid and prism/, "A pyramid and a prism")
     .replace(/^Bucket frustum:/, "A bucket is shaped like a conical frustum with")

@@ -19,9 +19,9 @@ export const CP007_MODES: Record<string, ModeFn> = {
     given: [g("a", a, u.len)],
     asked: askVol,
     why: T(
-      "A cube has three equal edges, so volume is just the side multiplied three times.",
-      "घन की तीनों कोरें बराबर होती हैं, इसलिए आयतन = भुजा को तीन बार गुणा करना।",
-      "ਘਣ ਦੀਆਂ ਤਿੰਨੇ ਕੋਰਾਂ ਬਰਾਬਰ ਹੁੰਦੀਆਂ ਹਨ, ਇਸ ਲਈ ਆਇਤਨ = ਭੁਜਾ ਨੂੰ ਤਿੰਨ ਵਾਰ ਗੁਣਾ ਕਰਨਾ।",
+      "A cube has equal length, breadth and height. Multiply the edge length by itself twice to get the volume, a × a × a.",
+      "घन की लंबाई, चौड़ाई और ऊँचाई बराबर होती हैं। इसलिए उसका आयतन भुजा × भुजा × भुजा होता है।",
+      "ਘਣ ਦੀ ਲੰਬਾਈ, ਚੌੜਾਈ ਅਤੇ ਉਚਾਈ ਬਰਾਬਰ ਹੁੰਦੀਆਂ ਹਨ। ਇਸ ਲਈ ਇਸ ਦਾ ਆਇਤਨ ਭੁਜਾ × ਭੁਜਾ × ਭੁਜਾ ਹੁੰਦਾ ਹੈ।",
     ),
     lines: [`V = a^{3} = ${f(a)} \\times ${f(a)} \\times ${f(a)} = ${f(a ** 3)}\\,${vu(u.len)}`],
     value: a ** 3,

@@ -124,14 +124,37 @@ function explanation(
   return [first, formula, substitution, evaluation, answer];
 }
 
-const RADII = [14, 28, 42, 56, 70] as const;
-const ARC_STATES = [[7, 90], [14, 45], [21, 60], [28, 135], [35, 72], [14, 180]] as const;
-const SECTOR_STATES = [[14, 90], [21, 120], [28, 45], [14, 180], [35, 72], [28, 135]] as const;
-const ANNULUS_STATES = [[14, 7], [21, 14], [28, 21], [35, 14], [42, 28]] as const;
-const WHEEL_STATES = [[7, 5], [14, 8], [21, 6], [28, 10], [35, 12]] as const;
+const RADII = [14, 28, 42, 56, 70, 84, 98, 112, 126, 140, 154, 168, 182, 196, 210, 224] as const;
+const ARC_STATES = [
+  [7, 90], [14, 45], [21, 60], [28, 135],
+  [35, 72], [14, 180], [21, 120], [21, 180],
+  [28, 90], [28, 45], [28, 180], [42, 90],
+  [42, 120], [42, 60], [42, 45], [42, 135],
+] as const;
+const SECTOR_STATES = [
+  [14, 90], [21, 120], [28, 45], [14, 180],
+  [35, 72], [28, 135], [21, 60], [21, 180],
+  [28, 90], [28, 180], [42, 90], [42, 120],
+  [42, 60], [42, 45], [42, 135], [42, 180],
+] as const;
+const ANNULUS_STATES = [
+  [14, 7], [21, 14], [28, 21], [35, 14],
+  [42, 28], [21, 7], [28, 7], [28, 14],
+  [35, 7], [35, 21], [42, 7], [42, 14],
+  [42, 21], [49, 7], [49, 14], [49, 21],
+] as const;
+const WHEEL_STATES = [
+  [7, 5], [14, 8], [21, 6], [28, 10],
+  [35, 12], [7, 7], [21, 9], [35, 11],
+  [7, 12], [14, 13], [21, 14], [28, 15],
+  [35, 16], [7, 17], [14, 18], [21, 19],
+] as const;
 
 function circle(seed: string, salt: string) {
-  const radius = pick(RADII, seed, salt);
+  // Plates, wheels and tiles need smaller radii than fields. Multiples of
+  // seven keep full-circle areas and circumferences exact with π = 22/7.
+  const compact = ["circumference-radius", "circumference-diameter", "radius-area"].includes(salt);
+  const radius = compact ? pick([7, 14, 21, 28, 35, 42, 49, 56], seed, salt) : pick(RADII, seed, salt);
   return {
     radius,
     diameter: 2 * radius,

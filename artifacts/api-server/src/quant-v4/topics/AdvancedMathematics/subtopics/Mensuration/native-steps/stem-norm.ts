@@ -14,7 +14,7 @@ export function normalizeStem(stem: string): string {
     .replace(/\\times/g, "×")
     .replace(/\\%/g, "%")
     .replace(/\$/g, "")
-    .replace(/(\d),(?=\d{3}(?!\d))/g, "$1")
+    .replace(/(\d),(?=(?:\d{2},)*\d{3}(?!\d))/g, "$1")
     .replace(/\s+/g, " ")
     .trim();
 }
