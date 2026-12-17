@@ -168,6 +168,12 @@ type OpsExamProfile = "SSC_MODERN" | "BANKING" | "PUNJAB_STATE" | "GENERIC";
 // solely because the Quant dispatcher imported their source modules. Preserve
 // all eight package IDs and original runtime modes under their native Reasoning
 // owner; never make their review candidates student-publishable.
+const coaReviewLocks = {
+  ...QUESTION_STUDIO_STANDARD_REVIEW_ONLY_LIFECYCLE_V1, lifecycleStage: 'REVIEW_ONLY', lifecycleStatus: 'REVIEW_ONLY',
+  questionBankAcceptanceMode: undefined, reviewOnly: true, persistenceAllowed: false,
+  manualEditorialApproval: "PENDING", internalQuestionBankEligibility: false,
+  internalTestEligibility: false, internalMockEligibility: false,
+} as const;
 const nativeBlrSourceCards = listBlr001StandardQuestionStudioPackages();
 const nativeReasoningSourceCards = [
   ...nativeBlrSourceCards,
@@ -576,7 +582,9 @@ export const reasoningV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
       MIS_001_QUESTION_STUDIO_PACKAGE,
       WFM001_STANDARD_REVIEW_ONLY_PACKAGE_V1,
       WFM_002_QUESTION_STUDIO_PACKAGE,
-      COA_CP012_APPROVED_QUESTION_STUDIO_PACKAGE,
+      // The universal chapter queue requires a manual review boundary.
+      // Keep the standalone approved internal generator and its grants separate.
+      { ...COA_CP012_APPROVED_QUESTION_STUDIO_PACKAGE, ...coaReviewLocks },
       ARG_001_STANDARD_QUESTION_STUDIO_PACKAGE,
       SIF_001_QUESTION_STUDIO_PACKAGE,
       STC_001_QUESTION_STUDIO_PACKAGE,
@@ -696,7 +704,13 @@ export const reasoningV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
         request as Readonly<Record<string, unknown>>,
       )
     ) {
-      return generateCoaCp012ApprovedQuestionStudioBatch(request);
+      const cpId = request.canonicalProblemId?.startsWith("COA-CP-") ? request.canonicalProblemId : undefined;
+      const batch = await generateCoaCp012ApprovedQuestionStudioBatch({ ...request, cpId });
+      return {
+        ...batch, ...coaReviewLocks,
+        questions: batch.questions.map(q => ({ ...q, ...coaReviewLocks })),
+        generationContext: { ...batch.generationContext, ...coaReviewLocks },
+      };
     }
     if (!isOps001Request(request))
       throw new Error(

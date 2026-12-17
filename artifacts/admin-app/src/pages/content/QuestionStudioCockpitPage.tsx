@@ -696,11 +696,15 @@ export function QuestionStudioCockpitPage() {
     const source = chapterPackages.find(entry => entry.packageId === packageId);
     return source && { ...source, numberSystemCoverage: coveringNumbers, mixtureCoverage: coveringMixture, ratioCoverage: coveringRatio };
   }, [chapterPackages, packageId, coveringNumbers, coveringMixture, coveringRatio]);
-  const availableCpIds = useMemo(
-    () => activePackage && !activePackage.numberSystemCoverage && !activePackage.mixtureCoverage && !activePackage.ratioCoverage ? (CHAPTER_ASYNC_ENABLED && stagingAsyncSelected
-      ? productionChapterCpIds(activePackage) : packageCpIds(activePackage)) : [],
-    [activePackage, stagingAsyncSelected],
-  );
+  const availableCpIds = useMemo(() => {
+    if (!activePackage || activePackage.numberSystemCoverage || activePackage.mixtureCoverage || activePackage.ratioCoverage) return [];
+    const ids = CHAPTER_ASYNC_ENABLED && stagingAsyncSelected
+      ? productionChapterCpIds(activePackage) : packageCpIds(activePackage);
+    if (activePackage.packageId !== 'WFM-001') return ids;
+    const banking = /bank|ibps|sbi|rrb officer|po\b/i.test(EXAMS.find(e => e.code === exam)?.name ?? exam);
+    return ids.filter(id => banking ? ['WFM-CP-002','WFM-CP-004','WFM-CP-005'].includes(id)
+      : ['WFM-CP-001','WFM-CP-002','WFM-CP-003'].includes(id));
+  }, [activePackage, stagingAsyncSelected, exam]);
   useEffect(() => {
     setSelectedCpIds(current => {
       const next = new Set([...current].filter(cp => availableCpIds.includes(cp)));

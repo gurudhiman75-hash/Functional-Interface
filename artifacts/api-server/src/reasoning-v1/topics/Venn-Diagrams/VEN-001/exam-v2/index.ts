@@ -1,3 +1,4 @@
+import { VEN_001_PERMANENT_QLS } from "../ql-registry.ts";
 // One entry point for every VEN-001 question in the exam standard (exam-v2).
 // The Question Studio adapter sends all VEN-001 requests here.
 import type { QuestionStudioGenerationRequest, QuestionStudioGenerationResult } from "../../../../../question-studio/engine-types.ts";
@@ -30,7 +31,7 @@ const selectorsOf = (r: QuestionStudioGenerationRequest) =>
 export function isVen001ExamRequest(r: QuestionStudioGenerationRequest): boolean {
   const pkg = text(r.packageId).toUpperCase();
   if (pkg) return pkg === "VEN-001" || pkg === "VEN-001-SHAPE-REGIONS";
-  if (selectorsOf(r).some((s) => s === "VEN-001" || s.startsWith("VEN-CP") || s.startsWith("VEN-AUTH-") || s === "VEN-001-SHAPE-REGIONS")) return true;
+  if (selectorsOf(r).some((s) => s === "VEN-001" || s.startsWith("VEN-CP") || s.startsWith("VEN-QL-") || s.startsWith("VEN-AUTH-") || s === "VEN-001-SHAPE-REGIONS")) return true;
   const topic = text(r.topic).toLowerCase();
   const subtopic = text(r.subtopic).toLowerCase();
   return topic.includes("logical venn") || subtopic.includes("logical venn") || topic.includes("venn diagrams");
@@ -40,6 +41,18 @@ export function isVen001ExamRequest(r: QuestionStudioGenerationRequest): boolean
 export function generateVen001ExamBatch(r: QuestionStudioGenerationRequest): QuestionStudioGenerationResult {
   const pkg = text(r.packageId).toUpperCase();
   const sel = selectorsOf(r);
+  const qls = [...new Set(sel.filter(s=>s.startsWith("VEN-QL-")))];
+  if (qls.length) {
+    const entry = VEN_001_PERMANENT_QLS.find(e=>e.qlId===qls[0]);
+    if (!entry || qls.length!==1) throw new Error("Unknown or conflicting VEN QL");
+    const cps = sel.filter(s=>s.startsWith("VEN-CP"));
+    const cp = cps[0]?.slice(0,9) ?? entry.checkpoints.at(-1)!;
+    const form = entry.qlId==="VEN-QL-002" ? "-DIRECT" : entry.qlId==="VEN-QL-003" ? "-REVERSE" : "";
+    if (!(entry.checkpoints as readonly string[]).includes(cp) ||
+        cps.some(s=>s!==cp && s!==cp+form) ||
+        (pkg==="VEN-001-SHAPE-REGIONS" && cp!==EXAM_SHAPE_CP_ID)) throw new Error("Conflicting VEN checkpoint and QL");
+    return generateVen001ExamBatch({...r, patternId:cp+form, canonicalProblemId:undefined, questionLanguageId:undefined});
+  }
   const base = { ...r, packageId: "VEN-001" };
   if (pkg === "VEN-001-SHAPE-REGIONS" || sel.some((s) => s === EXAM_SHAPE_CP_ID || s === "VEN-001-SHAPE-REGIONS")) {
     return generateVen001ExamShapeBatch({ ...base, patternId: EXAM_SHAPE_CP_ID });

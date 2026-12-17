@@ -150,7 +150,11 @@ function normalizeDifficulty(value: unknown): Blr001StandardDifficulty | undefin
 }
 
 function requestedQlId(spec: PackageSpec, request: Blr001StandardQuestionStudioRequest) {
-  const explicit = String(request.canonicalProblemId ?? request.cpId ?? "").trim().toUpperCase();
+  const ids = [request.canonicalProblemId, request.cpId,
+    ...[request.questionLanguageId, request.patternId].filter(v=>String(v??"").trim().toUpperCase().startsWith("BLR-QL-"))]
+    .map(v=>String(v??"").trim().toUpperCase()).filter(Boolean);
+  if (new Set(ids).size>1) throw new Error("Conflicting BLR QL selectors");
+  const explicit = ids[0];
   if (!explicit) return undefined;
   if (!(spec.qlIds as readonly string[]).includes(explicit)) {
     throw new Error(`${explicit} does not belong to ${spec.checkpointId}.`);
@@ -171,7 +175,7 @@ function sourcePreview(
     language,
     qlId: requestedQlId(spec, request),
     difficulty: normalizeDifficulty(request.difficulty),
-    questionLanguageId: request.questionLanguageId,
+    questionLanguageId: /^BLR-QL-\d+$/i.test(request.questionLanguageId?.trim() ?? "") ? undefined : request.questionLanguageId,
     seed: request.seed,
     count: request.count,
   }) as SourcePreview;

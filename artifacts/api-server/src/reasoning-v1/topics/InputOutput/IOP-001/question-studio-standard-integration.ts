@@ -181,7 +181,11 @@ function requestedSourceMode(request: Iop001QuestionStudioRequest): string | und
 }
 
 function requestedQl(request: Iop001QuestionStudioRequest): IopPermanentQlId | undefined {
-  const explicit = String(request.qlId ?? request.canonicalProblemId ?? request.cpId ?? "").trim().toUpperCase();
+  const ids = [request.qlId, request.canonicalProblemId, request.cpId,
+    ...[request.questionLanguageId, request.patternId].filter(v=>String(v??"").trim().toUpperCase().startsWith("IOP-QL-"))]
+    .map(v=>String(v??"").trim().toUpperCase()).filter(Boolean);
+  if (new Set(ids).size>1) throw new Error("Conflicting IOP QL selectors");
+  const explicit = ids[0];
   if (explicit) {
     if (!(QL_IDS as readonly string[]).includes(explicit)) throw new Error(`Unknown IOP Question Studio QL '${explicit}'.`);
     return explicit as IopPermanentQlId;
