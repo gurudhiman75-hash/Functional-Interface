@@ -1,8 +1,8 @@
+import { canonicalWorkedExplanation } from "./question-studio-worked-explanation";
 import {
   buildAllWave03MultilingualEditorialLibraries,
 } from "./foundation/editorial-v2-multilingual-reconstruction-wave03";
 import {
-  renderLocalizedFriendlyExplanationMarkdown,
   renderLocalizedStructuredStemMarkdown,
 } from "./foundation/editorial-v2-localized-renderer";
 import type { EditorialRenderContext } from "./foundation/editorial-content";
@@ -49,10 +49,6 @@ const nativeLibraryByKey = new Map<string, EditorialLibraryFile>(
     library,
   ]),
 );
-
-function nativeFinalAnswerLabel(language: Pnl001NativeReviewLanguage): string {
-  return language === "hi" ? "अंतिम उत्तर" : "ਅੰਤਿਮ ਉੱਤਰ";
-}
 
 function nativeScriptPattern(language: Pnl001NativeReviewLanguage): RegExp {
   return language === "hi" ? /[\u0900-\u097F]/u : /[\u0A00-\u0A7F]/u;
@@ -170,11 +166,6 @@ export function buildPnl001LocalizedReviewSurface(
     language,
     localizedContext,
   );
-  const structuredExplanation = renderLocalizedFriendlyExplanationMarkdown(
-    nativeEntry.explanation,
-    language,
-    localizedContext,
-  );
   const options = canonical.options.map((option) =>
     localizePnl001CanonicalChoiceV3(option, language),
   ) as [string, string, string, string];
@@ -182,7 +173,9 @@ export function buildPnl001LocalizedReviewSurface(
     canonical.answer,
     language,
   );
-  const explanation = `${structuredExplanation}\n\n**${nativeFinalAnswerLabel(language)}:** ${answer}`;
+  const explanation = canonicalWorkedExplanation({
+    qlId, language, variables: recovery.context, answer,
+  }, canonical.solveMode, canonical.explanation);
   const unresolved = unresolvedPnl001ProsePlaceholders(
     `${stem}\n${explanation}`,
   );
@@ -192,7 +185,7 @@ export function buildPnl001LocalizedReviewSurface(
       name: "wave03-native-authority",
       passed:
         nativeLibrary?.entryCount === Object.keys(nativeLibrary.entries).length,
-      message: "Stem and explanation are sourced from the merged Wave 03 native library.",
+      message: "The native stem comes from the reviewed language library.",
     },
     {
       name: "canonical-context-binding",

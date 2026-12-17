@@ -68,9 +68,9 @@ const effectiveToSelling: Composer = (i) => {
   const sp = (eff * (isProfit ? 100 + r : 100 - r)) / 100;
   if (!hasNum(i.answer, sp)) return null;
   return fin([
-    T(l, `The expenses add to the cost, so the effective cost is:`, `खर्च लागत में जुड़ते हैं, इसलिए प्रभावी लागत:`, `ਖ਼ਰਚ ਲਾਗਤ ਵਿੱਚ ਜੁੜਦੇ ਹਨ, ਇਸ ਲਈ ਪ੍ਰਭਾਵੀ ਲਾਗਤ:`),
+    T(l, `Add the purchase price and the extra expense to find the total cost.`, `खरीद मूल्य में अतिरिक्त खर्च जोड़कर कुल लागत निकालें।`, `ਖਰੀਦ ਮੁੱਲ ਵਿੱਚ ਵਾਧੂ ਖ਼ਰਚ ਜੋੜ ਕੇ ਕੁੱਲ ਲਾਗਤ ਕੱਢੋ।`),
     math(`${m(P)}+${m(e)}=${m(eff)}`),
-    T(l, `The ${pc(r)} ${word(l, isProfit)} is taken on this effective cost.`, `${pc(r)} ${word(l, isProfit)} इसी प्रभावी लागत पर लगता है।`, `${pc(r)} ${word(l, isProfit)} ਇਸੇ ਪ੍ਰਭਾਵੀ ਲਾਗਤ 'ਤੇ ਲੱਗਦਾ ਹੈ।`),
+    T(l, `With a ${pc(r)} ${word(l, isProfit)}, the selling price is ${pc(isProfit ? 100 + r : 100 - r)} of the total cost.`, `${pc(r)} ${word(l, isProfit)} पर विक्रय मूल्य कुल लागत का ${pc(isProfit ? 100 + r : 100 - r)} होता है।`, `ਵਿਕਰੀ ਵੇਲੇ ${pc(r)} ${word(l, isProfit)} ਹੋਣ ’ਤੇ ਕੁੱਲ ਲਾਗਤ ਦਾ ${pc(isProfit ? 100 + r : 100 - r)} ਮਿਲਦਾ ਹੈ।`),
     math(`${m(eff)}\\times\\frac{${m(isProfit ? 100 + r : 100 - r)}}{100}=${m(sp)}`),
   ], i);
 };
