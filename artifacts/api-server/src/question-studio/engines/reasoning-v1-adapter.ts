@@ -1,3 +1,4 @@
+import { matchesGames, generateGames, gamesPackage } from "../../reasoning-v1/topics/Games-and-Tournament/GAM-001/studio";
 import { matchesMatrix, generateMatrix, matrixPackage } from "../../reasoning-v1/topics/Matrix/MAT-001/studio";
 import {
   generateVen001ExamBatch,
@@ -550,6 +551,7 @@ export const reasoningV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
 
   listPackages() {
     return [
+      gamesPackage,
       matrixPackage,
       OPS001_STANDARD_REVIEW_ONLY_PACKAGE_V1,
       ALP_001_STANDARD_QUESTION_STUDIO_PACKAGE,
@@ -586,6 +588,7 @@ export const reasoningV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
   async generate(
     request: QuestionStudioGenerationRequest,
   ): Promise<QuestionStudioGenerationResult> {
+    if (matchesGames(request)) return generateGames(request);
     if (matchesMatrix(request)) return generateMatrix(request);
     if (request.packageId === IOP_001_QUESTION_STUDIO_PACKAGE.packageId) {
       const source = generateIop001StandardQuestionStudioBatch(request);
