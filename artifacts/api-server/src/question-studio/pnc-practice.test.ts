@@ -56,6 +56,14 @@ const def=pncPracticePackage();
 assert.deepEqual(def.cpIds,["PNC-CP-014","PNC-CP-015","PNC-CP-016","PNC-CP-017","PNC-CP-018"]);
 const expectedSizes=[75,65,53,63,66,66,66,66,126,108];
 const generate=(request:QuestionStudioGenerationRequest)=>generatePermutationEngineBatch({packageId:"PNC-004",...request})!.questions;
+// A standard package run needs neither a CP filter nor individual QL IDs.
+assert.equal(def.enabled,true);
+for(const language of ["en","hi","pa"] as const){
+  const batch=generate({language,count:10,seed:"standard-package-run"});
+  assert.deepEqual(batch.map(q=>q.qlId).sort(),Array.from({length:10},(_,i)=>"PNC-QL-"+(303+i)));
+  assert.deepEqual([...new Set(batch.map(q=>q.canonicalProblemId))].sort(),def.cpIds);
+  assert.ok(batch.every(q=>q.language===language && q.packageId===def.packageId));
+}
 const digits=(x:unknown)=>String(x).match(/\d+/g)?.sort()??[];
 const owners=new Map<string,number>();
 let checked=0;

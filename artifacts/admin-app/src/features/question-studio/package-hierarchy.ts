@@ -23,6 +23,7 @@ const ADVANCED_MATH_PACKAGE_IDS = new Set([
   'PNC-001',
   'PNC-002',
   'PNC-003',
+  'PNC-004',
   'PNC-SOURCE-REVIEW',
   'PRB-001',
   'PRB-002',

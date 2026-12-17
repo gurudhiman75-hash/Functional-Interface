@@ -44,6 +44,15 @@ describe('Question Studio hierarchy: 64 package Quant catalog', () => {
       .toEqual(['Arithmetic', 'Advanced Mathematics', 'Data Interpretation', 'Statistics']);
   });
 
+  it('lists PNC practice alongside the existing packages without changing the API topic', () => {
+    for (const id of ['PNC-001', 'PNC-002', 'PNC-003', 'PNC-004']) {
+      const entry = pkg(id, 'Permutation & Combination', 'Quantitative Aptitude', 'Arithmetic');
+      expect(packageMainTopic(entry)).toBe('Advanced Mathematics');
+      expect(generationChapter(entry)).toBe('Permutation & Combination');
+      expect(entry.topic).toBe('Arithmetic');
+    }
+  });
+
   it('keeps unknown registered Quant packages discoverable', () => {
     expect(packageMainTopic(pkg('NEW-900', 'Pilot', 'Quantitative Aptitude', 'New Math Topic'))).toBe('New Math Topic');
     expect(packageMainTopic(pkg('NEW-900', 'Pilot'))).toBe('Other Quantitative Aptitude');
