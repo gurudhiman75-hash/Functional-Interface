@@ -1,4 +1,5 @@
-import objectPoolsSource from "../object-pools.library.json" assert { type: "json" };
+import { drawPartners } from "./partner-draw";
+import objectPoolsSource from "../object-pools.library.json" with { type: "json" };
 import { normalizeRatio, rational, subtractRational } from "./math";
 import {
   formatPrt001Duration,
@@ -93,11 +94,12 @@ export function isPrt001E2SolveMode(solveMode: string): boolean {
 export function generatePrt001E2Parameters(input: {
   questionLanguageId: string;
   seed: string;
+  legacy?: boolean;
   entry: Prt001TaskRegistryEntry;
   language: Prt001Language;
 }): Prt001PilotParameters {
   const random = createPrt001Random(input.seed);
-  const names = random.shuffle([...new Set(objectPools.partnerPairs.flat())]);
+  const names = drawPartners(input, random.shuffle([...new Set(objectPools.partnerPairs.flat())]));
   const [partnerA, partnerB, partnerC, partnerD] = names;
   if (!partnerA || !partnerB || !partnerC || !partnerD)
     throw new Error("E2 requires four partner names");

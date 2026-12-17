@@ -1,5 +1,6 @@
-import objectPoolsSource from "../object-pools.library.json" assert { type: "json" };
-import variableRangesSource from "../variable-ranges.library.json" assert { type: "json" };
+import { drawPartners } from "./partner-draw";
+import objectPoolsSource from "../object-pools.library.json" with { type: "json" };
+import variableRangesSource from "../variable-ranges.library.json" with { type: "json" };
 import { formatRatio, normalizeRatio, rational } from "./math";
 import { createPrt001Random } from "./random";
 import { solvePrt001State } from "./solver";
@@ -139,12 +140,14 @@ function stateFromScenario(
 export function generatePrt001PilotParameters(input: {
   questionLanguageId: string;
   seed: string;
+  legacy?: boolean;
   entry: Prt001TaskRegistryEntry;
   language?: Prt001Language;
 }): Prt001PilotParameters {
   const language = input.language ?? "en";
   const random = createPrt001Random(input.seed);
-  const [partnerA, partnerB] = random.pick(objectPools.partnerPairs);
+  const pair = drawPartners(input, random.pick(objectPools.partnerPairs));
+  const partnerA = pair[0]!, partnerB = pair[1]!;
   const business = random.pick(objectPools.businesses);
   let scenario: Scenario;
   if (input.entry.cpId === "PRT-CP-001") {

@@ -1,3 +1,4 @@
+import { businessStem } from "./business-context";
 import { examWording } from "./exam-wording";
 import { generatePrt001AdvancedParameters } from "./advanced-parameter-generator";
 import { generatePrt001E1Parameters, isPrt001E1SolveMode } from "./e1-parameter-generator";
@@ -60,7 +61,7 @@ import {
 // The bundled JSON registry is static. Each generated question is still verified below.
 let registryValidated = false;
 
-export function runPrt001PilotPipeline(input: { questionLanguageId?: string; seed?: string; language?: Prt001Language } = {}): Prt001QuestionPackage {
+export function runPrt001PilotPipeline(input: { legacy?: boolean; questionLanguageId?: string; seed?: string; language?: Prt001Language } = {}): Prt001QuestionPackage {
   if (!registryValidated) {
     const libraryFailures = validatePrt001PilotLibraries();
     if (libraryFailures.length > 0) throw new Error(libraryFailures.join("\n"));
@@ -80,24 +81,24 @@ export function runPrt001PilotPipeline(input: { questionLanguageId?: string; see
   const isE2 = !isE13 && !isE8 && !isE5 && !isE4 && !isE3 && isPrt001E2SolveMode(entry.solveMode);
   const isE1 = !isE13 && !isE8 && !isE5 && !isE4 && !isE3 && !isE2 && isPrt001E1SolveMode(entry.solveMode);
   const generatedParameters = isE13
-    ? generatePrt001E13Parameters({ questionLanguageId, seed, entry, language })
+    ? generatePrt001E13Parameters({ questionLanguageId, seed, entry, language, legacy: input.legacy })
     : isE8
-      ? generatePrt001E8Parameters({ questionLanguageId, seed, entry, language })
+      ? generatePrt001E8Parameters({ questionLanguageId, seed, entry, language, legacy: input.legacy })
       : isE5
-        ? generatePrt001E5Parameters({ questionLanguageId, seed, entry, language })
+        ? generatePrt001E5Parameters({ questionLanguageId, seed, entry, language, legacy: input.legacy })
         : isE4
-          ? generatePrt001E4Parameters({ questionLanguageId, seed, entry, language })
+          ? generatePrt001E4Parameters({ questionLanguageId, seed, entry, language, legacy: input.legacy })
           : isE3A
-            ? generatePrt001E3AParameters({ questionLanguageId, seed, entry, language })
+            ? generatePrt001E3AParameters({ questionLanguageId, seed, entry, language, legacy: input.legacy })
             : isE3B
-              ? generatePrt001E3BParameters({ questionLanguageId, seed, entry, language })
+              ? generatePrt001E3BParameters({ questionLanguageId, seed, entry, language, legacy: input.legacy })
               : isE2
-                ? generatePrt001E2Parameters({ questionLanguageId, seed, entry, language })
+                ? generatePrt001E2Parameters({ questionLanguageId, seed, entry, language, legacy: input.legacy })
                 : isE1
-                  ? generatePrt001E1Parameters({ questionLanguageId, seed, entry, language })
+                  ? generatePrt001E1Parameters({ questionLanguageId, seed, entry, language, legacy: input.legacy })
                   : entry.cpId === "PRT-CP-001" || entry.cpId === "PRT-CP-002"
-                    ? generatePrt001PilotParameters({ questionLanguageId, seed, entry, language })
-                    : generatePrt001AdvancedParameters({ questionLanguageId, seed, entry, language });
+                    ? generatePrt001PilotParameters({ questionLanguageId, seed, entry, language, legacy: input.legacy })
+                    : generatePrt001AdvancedParameters({ questionLanguageId, seed, entry, language, legacy: input.legacy });
   const e4RefinedParameters = isE4 ? refinePrt001E4ProductionState(generatedParameters) : generatedParameters;
   const parameters = isE2 ? normalizePrt001E2ProductionMoney(e4RefinedParameters) : e4RefinedParameters;
   const solution = solvePrt001State(parameters.state);
@@ -136,8 +137,12 @@ export function runPrt001PilotPipeline(input: { questionLanguageId?: string; see
                 : isE1
                   ? independentlySolvePrt001E1Task(parameters, verification)
                   : independentlySolvePrt001Task(parameters, verification);
-  const wording = examWording(questionLanguageId, language);
-  const stem = renderPrt001Template(getPrt001QuestionTemplate(questionLanguageId, language, seed), parameters.renderVariables);
+  const wording = examWording(questionLanguageId, language, input.legacy);
+  const template = getPrt001QuestionTemplate(questionLanguageId, language, seed);
+  const contextual = input.legacy ? template : businessStem(template,
+    (["en", "hi", "pa"] as const).map(lang => getPrt001QuestionTemplate(questionLanguageId, lang, seed)),
+    language, seed + ":" + questionLanguageId);
+  const stem = renderPrt001Template(contextual, parameters.renderVariables);
   const reason = renderPrt001Template(wording.reason, parameters.renderVariables);
   const rawExplanationLines = isE13
     ? renderPrt001E13Explanation({ parameters, solution, answer: taskAnswer })
@@ -156,7 +161,7 @@ export function runPrt001PilotPipeline(input: { questionLanguageId?: string; see
                 : isE1
                   ? renderPrt001E1Explanation({ parameters, solution, answer: taskAnswer })
                   : renderPrt001Explanation({ parameters, solution, answer: taskAnswer });
-  const nativeLines = renderPrt001NativeExplanation({ parameters, solution, answer: taskAnswer, stem, reason });
+  const nativeLines = renderPrt001NativeExplanation({ parameters, solution, answer: taskAnswer, stem, reason, legacy: input.legacy });
   const explanationLines = (
     nativeLines ??
     polishPrt001LocalizedExplanation({ parameters, solution, answer: taskAnswer, lines: rawExplanationLines })
@@ -218,9 +223,9 @@ export function getPrt001ActiveCanonicalProblemIds(): readonly Prt001PilotCanoni
 /** Legacy selector list. Chapter Mix also includes CP008. */
 export const PRT_001_EXPLICIT_REQUEST_CP_IDS = [PRT_CP008_ID] as const;
 
-export function runPrt001Pipeline(cpId: Prt001PilotCanonicalProblemId | typeof PRT_CP008_ID, input: { difficultyBand?: Prt001Difficulty; language?: Prt001Language; questionLanguageId?: string; seed?: string } = {}): Prt001QuestionPackage | PrtCp008Package {
+export function runPrt001Pipeline(cpId: Prt001PilotCanonicalProblemId | typeof PRT_CP008_ID, input: { legacy?: boolean; difficultyBand?: Prt001Difficulty; language?: Prt001Language; questionLanguageId?: string; seed?: string } = {}): Prt001QuestionPackage | PrtCp008Package {
   if (cpId === PRT_CP008_ID || isPrtCp008QuestionLanguageId(input.questionLanguageId)) {
-    return runPrtCp008Pipeline({ questionLanguageId: input.questionLanguageId, seed: input.seed, language: input.language, difficultyBand: input.difficultyBand });
+    return runPrtCp008Pipeline({ legacy: input.legacy, questionLanguageId: input.questionLanguageId, seed: input.seed, language: input.language, difficultyBand: input.difficultyBand });
   }
   const candidates = getPrt001TaskEntries().filter(({ entry }) => entry.cpId === cpId && (!input.difficultyBand || entry.difficulty === input.difficultyBand));
   if (candidates.length === 0) throw new Error(`No active PRT-001 QLs match ${cpId}${input.difficultyBand ? ` / ${input.difficultyBand}` : ""}`);
@@ -231,5 +236,5 @@ export function runPrt001Pipeline(cpId: Prt001PilotCanonicalProblemId | typeof P
     const seed = input.seed ?? `prt-001:${cpId}:default`;
     questionLanguageId = createPrt001Random(`${seed}:ql`).pick(candidates).questionLanguageId;
   }
-  return runPrt001PilotPipeline({ questionLanguageId, seed: input.seed, language: input.language });
+  return runPrt001PilotPipeline({ legacy: input.legacy, questionLanguageId, seed: input.seed, language: input.language });
 }

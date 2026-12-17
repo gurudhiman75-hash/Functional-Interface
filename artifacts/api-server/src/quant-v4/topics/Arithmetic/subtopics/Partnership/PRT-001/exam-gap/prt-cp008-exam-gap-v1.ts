@@ -9,6 +9,8 @@
  * breaks the explanation rules, that seed is dropped and the next one is tried.
  */
 import { createPrt001Random, type Prt001Random } from "../foundation/random";
+import { teachingNote } from "../foundation/exam-wording";
+import { drawPartners } from "../foundation/partner-draw";
 import { PRT_001_PERSON_NAMES, prt001PersonName } from "../foundation/localized-names-v1";
 import type { Prt001Difficulty, Prt001Language } from "../foundation/types";
 
@@ -111,6 +113,7 @@ function reduced(values: readonly number[]): { parts: number[]; g: number } {
 }
 
 interface Built {
+  readonly firstCalculation?: Tri;
   readonly stem: Tri;
   readonly lines: readonly Tri[];
   readonly answer: number;
@@ -125,8 +128,11 @@ interface Built {
   readonly parameters: Record<string, string | number>;
 }
 
-function names(r: Prt001Random, count: number): Tri[] {
-  return r.shuffle(PRT_001_PERSON_NAMES).slice(0, count).map(person);
+type PartnerRandom = Prt001Random & { roster?: string[] };
+function names(r: PartnerRandom, count: number): Tri[] {
+  // Preserve the original twenty-name draw for saved questions.
+  const original = r.shuffle(PRT_001_PERSON_NAMES.slice(0, 20));
+  return (r.roster ?? original).slice(0, count).map(person);
 }
 
 /* ------------------------------------------------------------------ */
@@ -174,6 +180,7 @@ function pastureRentShare(r: Prt001Random): Built | null {
     tri(`${who[t]!.en}'s rent = ${calc}.`, `${who[t]!.hi} का किराया = ${calc}।`, `${who[t]!.pa} ਦਾ ਕਿਰਾਇਆ = ${calc}।`),
   ];
   return {
+    firstCalculation: tri(usage("en"), usage("hi"), usage("pa")),
     stem, lines, answer,
     slips: [
       (n.rent * o[t]!) / sum(o), // oxen only
@@ -496,6 +503,7 @@ function percentOfProfit(r: Prt001Random): Built | null {
     ),
   ];
   return {
+    firstCalculation: tri(prod("en"), prod("hi"), prod("pa")),
     stem, lines, answer,
     slips: [
       (cap[t]! * 100) / sum(cap), // ignored months
@@ -845,6 +853,7 @@ export interface PrtCp008Package {
 export function runPrtCp008Pipeline(input: {
   questionLanguageId?: string;
   seed?: string;
+  legacy?: boolean;
   language?: Prt001Language;
   difficultyBand?: Prt001Difficulty;
 } = {}): PrtCp008Package {
@@ -861,7 +870,8 @@ export function runPrtCp008Pipeline(input: {
     entry = createPrt001Random(`${seed}:ql`).pick(pool);
   }
   for (let attempt = 0; attempt < 400; attempt += 1) {
-    const random = createPrt001Random(`${seed}:${entry.qlId}:${attempt}`);
+    const random: PartnerRandom = createPrt001Random(`${seed}:${entry.qlId}:${attempt}`);
+    if (!input.legacy) random.roster = drawPartners({ seed, questionLanguageId: entry.qlId }, []);
     const built = BUILDERS[entry.mode](random);
     if (!built || !built.crossCheck || !whole(built.answer)) continue;
     const values = optionValues(built, random);
@@ -870,6 +880,13 @@ export function runPrtCp008Pipeline(input: {
     const answer = display(entry.answerType, built.answer, language);
     const stem = built.stem[language];
     const lines = linesFor(built, entry, language);
+    if (!input.legacy) {
+      const note = teachingNote(entry.qlId, language);
+      if (built.firstCalculation) lines[0] = built.firstCalculation[language];
+      if (lines.length < 5) lines.unshift(note);
+      else lines[0] = note + "\n" + lines[0];
+      for (let j = 0; j < lines.length; j++) lines[j] = lines[j]!.replace(/; /g, "\n");
+    }
     const results = checks(built, entry, language, options, lines, stem);
     if (results.some((check) => !check.passed)) continue;
     return {

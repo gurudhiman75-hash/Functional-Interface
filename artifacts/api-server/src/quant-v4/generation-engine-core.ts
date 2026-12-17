@@ -1031,7 +1031,12 @@ export function toQuestionStudioPreview(
     correct,
     correctIndex: correct,
     explanation: polishGeneratedEnglishText(
-      formatExplanationForQuestionStudio(pkg.explanation),
+      pkg.packageId === "PRT-001" && pkg.seed?.endsWith(":prt2")
+        ? formatExplanationForQuestionStudio(pkg.explanation).replace(
+            /(?<![\d.,/])(\d+)\/(\d+)(?![\d/,])/g,
+            "\\(\\frac{$1}{$2}\\)",
+          )
+        : formatExplanationForQuestionStudio(pkg.explanation),
     ),
     packageExplanation: pkg.explanation,
     difficulty: pkg.difficultyBand,
@@ -1182,6 +1187,7 @@ export async function generateQuestion(request: QuantV4GenerationRequest = {}) {
         const canonicalProblemId =
           explicitCp ?? cpOrder[(packageUsage + attempt) % cpOrder.length]!;
         seed = `${batchSeed}:${pkg.packageId}:${canonicalProblemId}:${packageUsage}:${i}`;
+        if (pkg.packageId === "PRT-001") seed += ":prt2";
         const diversityKey = `${pkg.packageId}::${canonicalProblemId}`;
         const diversityOrdinal = diversityUsageByPackageCp.get(diversityKey) ?? 0;
         try {
@@ -1256,6 +1262,7 @@ export async function generateQuestion(request: QuantV4GenerationRequest = {}) {
     for (let attempt = 0; attempt < attempts; attempt++) {
       const currentCanonicalProblemId = cpOrder[(i + attempt) % cpOrder.length]!;
       seed = `${batchSeed}:${currentCanonicalProblemId}:${i}`;
+      if (pkg.packageId === "PRT-001") seed += ":prt2";
       const carriedOrdinalRaw = Number(
         request.auditDiversityOrdinalByCanonicalProblemId?.[currentCanonicalProblemId] ?? 0,
       );
