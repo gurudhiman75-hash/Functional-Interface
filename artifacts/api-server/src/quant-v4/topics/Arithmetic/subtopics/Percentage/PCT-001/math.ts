@@ -54,7 +54,12 @@ export function stableHash(input: string): number {
   for (let index = 0; index < input.length; index += 1) {
     hash = (hash * 31 + input.charCodeAt(index)) >>> 0;
   }
-  return hash;
+  // Mix the high bits into the low bits before taking a small modulus.
+  // Otherwise related seeds for QL and rate selection lock together for
+  // pools of size 4 or 8. This is the MurmurHash3 32-bit finalizer.
+  hash = Math.imul(hash ^ (hash >>> 16), 0x85ebca6b);
+  hash = Math.imul(hash ^ (hash >>> 13), 0xc2b2ae35);
+  return (hash ^ (hash >>> 16)) >>> 0;
 }
 
 export function stableBucket(seed: string, size: number): number {

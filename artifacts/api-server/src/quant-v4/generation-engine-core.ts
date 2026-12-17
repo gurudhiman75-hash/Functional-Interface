@@ -1003,7 +1003,7 @@ export function toQuestionStudioPreview(
     : [];
   if (packageOptions.length === 0 && /^PCT-00[1-7]$/u.test(String(pkg.archetypeId ?? "")) && typeof pkg.answer === "string") {
     const plainAnswer = pkg.answer.replaceAll("$$", "").replaceAll("\\%", "%").trim();
-    packageOptions = buildPctMistakeOptions(plainAnswer, String(pkg.stem ?? ""), `${pkg.questionId ?? pkg.stem}:distractors`);
+    packageOptions = buildPctMistakeOptions(plainAnswer, String(pkg.stem ?? ""), `${pkg.archetypeId}:${pkg.canonicalProblemId}:${pkg.questionLanguageId}:${context.seed ?? parameters.seed}:distractors`);
   }
   const optionResult = buildQuantV4AnswerOptions(pkg.answer, {
     existingOptions: packageOptions,

@@ -1,3 +1,4 @@
+import { subgroupTotal, compatibleCount } from "../../discrete-counts";
 import {
   getAnswerType,
   getQuestionLanguageIds,
@@ -65,6 +66,16 @@ function constrainDiscreteCountVariables(
   answerType: string,
   seed: string,
 ) {
+  if (typeof variables.totalValue === "number" && typeof variables.partRate === "number") {
+    const totalValue = subgroupTotal(variables.totalValue, variables.partRate,
+      -Number(variables.partDecreaseRate), -Number(variables.otherDecreaseRate));
+    return { ...variables, totalValue };
+  }
+  if (answerType === "COUNT" && typeof variables.currentValue === "number" && typeof variables.periodCount === "number") {
+    const factor = 1 - Number(variables.decreaseRate) / 100;
+    return { ...variables, currentValue: compatibleCount(variables.currentValue,
+      Array.from({length: variables.periodCount}, (_, i) => factor ** (i + 1))) };
+  }
   if (answerType !== "ABSOLUTE" || !isDiscreteCountLabel(String(variables.wholeLabel ?? ""))) {
     return variables;
   }
@@ -236,9 +247,9 @@ const SCENARIO_BUILDERS: Record<string, ScenarioFactory> = {
   "PCT-QL-018": (_difficulty, seed) => {
     const pairs = [
       { currentValue: 800, targetValue: 600 },
-      { currentValue: 1000, targetValue: 750 },
-      { currentValue: 1200, targetValue: 900 },
-      { currentValue: 600, targetValue: 450 },
+      { currentValue: 1000, targetValue: 800 },
+      { currentValue: 1200, targetValue: 840 },
+      { currentValue: 600, targetValue: 510 },
     ] as const;
     const pair = pick(pairs, `${seed}:productionTargetPair`);
     return { currentValue: pair.currentValue, targetValue: pair.targetValue, wholeLabel: "production" };
@@ -590,11 +601,17 @@ export function generatePct004Parameters(cpId: Pct004CanonicalProblemId, input: 
   const taskKind = getTaskKind(cpId, questionLanguageId);
   const answerType = getAnswerType(cpId, questionLanguageId);
   const requiredVariables = getRequiredVariables(cpId, questionLanguageId);
-  const variables = constrainDiscreteCountVariables(
-    createVariables(questionLanguageId, resolvedDifficulty, seed, language),
+  const variables = localizePercentageLabelFields(constrainDiscreteCountVariables(
+    createVariables(questionLanguageId, resolvedDifficulty, seed, "en"),
     answerType,
     seed,
-  );
+  ), language, LABEL_FIELDS);
+
+  if (answerType === "COUNT" && typeof variables.originalValue === "number"
+      && typeof variables.rate1 === "number" && typeof variables.rate2 === "number") {
+    const first = 1 - variables.rate1 / 100;
+    variables.originalValue = compatibleCount(variables.originalValue, [first, first * (1 - variables.rate2 / 100)]);
+  }
 
   for (const requiredVariable of requiredVariables) {
     if (!Object.hasOwn(variables, requiredVariable)) {

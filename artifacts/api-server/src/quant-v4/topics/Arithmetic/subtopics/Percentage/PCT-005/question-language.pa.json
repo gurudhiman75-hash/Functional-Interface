@@ -2,63 +2,63 @@
   "PCT-CP-001": {
     "families": {
       "PCT-QL-001": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Easy"
       },
       "PCT-QL-002": {
-        "template": "ਜੇ {wholeLabel} {valuePrefix}{originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {valuePrefix}{originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Easy"
       },
       "PCT-QL-021": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Easy"
       },
       "PCT-QL-022": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Easy"
       },
       "PCT-QL-023": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-051": {
-        "template": "ਜੇ {wholeLabel} {valuePrefix}{originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {valuePrefix}{originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Easy"
       },
       "PCT-QL-052": {
-        "template": "ਜੇ {wholeLabel} {valuePrefix}{originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {valuePrefix}{originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Easy"
       },
       "PCT-QL-053": {
-        "template": "ਜੇ {wholeLabel} {valuePrefix}{originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {valuePrefix}{originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Easy"
       },
       "PCT-QL-054": {
-        "template": "ਜੇ {wholeLabel} {valuePrefix}{originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {valuePrefix}{originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-055": {
-        "template": "ਜੇ {wholeLabel} {valuePrefix}{originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {valuePrefix}{originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-056": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} ਦੀ ਗਿਣਤੀ {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Easy"
       },
       "PCT-QL-057": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} ਦੀ ਗਿਣਤੀ {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Easy"
       },
       "PCT-QL-058": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} ਦੀ ਗਿਣਤੀ {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-059": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ ਰੇਲ {wholeLabel} ਦੀ ਗਿਣਤੀ {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-060": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} ਦੀ ਗਿਣਤੀ {originalValue} ਇਕਾਈਆਂ ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       }
     }
@@ -66,63 +66,63 @@
   "PCT-CP-002": {
     "families": {
       "PCT-QL-003": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Easy"
       },
       "PCT-QL-004": {
-        "template": "ਜੇ {wholeLabel} {valuePrefix}{originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {valuePrefix}{originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Easy"
       },
       "PCT-QL-024": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Easy"
       },
       "PCT-QL-025": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {valuePrefix}{originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-026": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} ਦੀ ਗਿਣਤੀ {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-061": {
-        "template": "ਜੇ {wholeLabel} {valuePrefix}{originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ ਮੁੱਢਲੀ {wholeLabel} {valuePrefix}{originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Easy"
       },
       "PCT-QL-062": {
-        "template": "ਜੇ {wholeLabel} {valuePrefix}{originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {valuePrefix}{originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Easy"
       },
       "PCT-QL-063": {
-        "template": "ਜੇ {wholeLabel} {valuePrefix}{originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {valuePrefix}{originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Easy"
       },
       "PCT-QL-064": {
-        "template": "ਜੇ {wholeLabel} {valuePrefix}{originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {valuePrefix}{originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-065": {
-        "template": "ਜੇ {wholeLabel} {valuePrefix}{originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {valuePrefix}{originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-066": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} ਦੀ ਗਿਣਤੀ {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Easy"
       },
       "PCT-QL-067": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} ਦੀ ਗਿਣਤੀ {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Easy"
       },
       "PCT-QL-068": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} ਦੀ ਗਿਣਤੀ {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-069": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} ਦੀ ਗਿਣਤੀ {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-070": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} ਦੀ ਗਿਣਤੀ {originalValue} ਇਕਾਈਆਂ ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       }
     }
@@ -130,63 +130,63 @@
   "PCT-CP-003": {
     "families": {
       "PCT-QL-005": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-006": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-027": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-028": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ ਰੋਜ਼ਾਨਾ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-029": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} ਦੀ ਗਿਣਤੀ {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-071": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-072": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-073": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-074": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-075": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-076": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} ਦੀ ਗਿਣਤੀ {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-077": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} ਦੀ ਗਿਣਤੀ {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-078": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} ਦੀ ਗਿਣਤੀ {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-079": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} ਦੀ ਗਿਣਤੀ {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-080": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} ਦੀ ਗਿਣਤੀ {originalValue} ਇਕਾਈਆਂ ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       }
     }
@@ -194,63 +194,63 @@
   "PCT-CP-004": {
     "families": {
       "PCT-QL-007": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-008": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-030": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-031": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-032": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ ਔਸਤ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-081": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-082": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-083": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-084": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-085": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-086": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} ਦੀ ਗਿਣਤੀ {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-087": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} ਦੀ ਗਿਣਤੀ {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-088": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} ਦੀ ਗਿਣਤੀ {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-089": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} ਦੀ ਗਿਣਤੀ {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-090": {
-        "template": "ਜੇ {wholeLabel} {originalValue} ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} ਦੀ ਗਿਣਤੀ {originalValue} ਇਕਾਈਆਂ ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Medium"
       }
     }
@@ -258,63 +258,63 @@
   "PCT-CP-005": {
     "families": {
       "PCT-QL-009": {
-        "template": "ਜੇ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਕ੍ਰਮਿਕ ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਮੁੱਢਲੇ ਮਾਨ ਦੇ ਮੁਕਾਬਲੇ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਤਬਦੀਲੀ ਕਿੰਨੀ ਹੈ?",
         "difficulty": "Easy"
       },
       "PCT-QL-010": {
-        "template": "ਜੇ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਕ੍ਰਮਿਕ ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਮੁੱਢਲੇ ਮਾਨ ਦੇ ਮੁਕਾਬਲੇ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਤਬਦੀਲੀ ਕਿੰਨੀ ਹੈ?",
         "difficulty": "Easy"
       },
       "PCT-QL-033": {
-        "template": "ਜੇ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਕ੍ਰਮਿਕ ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਮੁੱਢਲੇ ਮਾਨ ਦੇ ਮੁਕਾਬਲੇ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਤਬਦੀਲੀ ਕਿੰਨੀ ਹੈ?",
         "difficulty": "Medium"
       },
       "PCT-QL-034": {
-        "template": "ਜੇ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਕ੍ਰਮਿਕ ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਮੁੱਢਲੇ ਮਾਨ ਦੇ ਮੁਕਾਬਲੇ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਤਬਦੀਲੀ ਕਿੰਨੀ ਹੈ?",
         "difficulty": "Medium"
       },
       "PCT-QL-035": {
-        "template": "ਜੇ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਕ੍ਰਮਿਕ ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਮੁੱਢਲੇ ਮਾਨ ਦੇ ਮੁਕਾਬਲੇ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਤਬਦੀਲੀ ਕਿੰਨੀ ਹੈ?",
         "difficulty": "Hard"
       },
       "PCT-QL-091": {
-        "template": "ਜੇ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਕ੍ਰਮਿਕ ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਮੁੱਢਲੇ ਮਾਨ ਦੇ ਮੁਕਾਬਲੇ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਤਬਦੀਲੀ ਕਿੰਨੀ ਹੈ?",
         "difficulty": "Easy"
       },
       "PCT-QL-092": {
-        "template": "ਜੇ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਕ੍ਰਮਿਕ ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਮੁੱਢਲੇ ਮਾਨ ਦੇ ਮੁਕਾਬਲੇ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਤਬਦੀਲੀ ਕਿੰਨੀ ਹੈ?",
         "difficulty": "Easy"
       },
       "PCT-QL-093": {
-        "template": "ਜੇ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਕ੍ਰਮਿਕ ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਮੁੱਢਲੇ ਮਾਨ ਦੇ ਮੁਕਾਬਲੇ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਤਬਦੀਲੀ ਕਿੰਨੀ ਹੈ?",
         "difficulty": "Medium"
       },
       "PCT-QL-094": {
-        "template": "ਜੇ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਕ੍ਰਮਿਕ ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਮੁੱਢਲੇ ਮਾਨ ਦੇ ਮੁਕਾਬਲੇ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਤਬਦੀਲੀ ਕਿੰਨੀ ਹੈ?",
         "difficulty": "Medium"
       },
       "PCT-QL-095": {
-        "template": "ਜੇ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਕ੍ਰਮਿਕ ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਮੁੱਢਲੇ ਮਾਨ ਦੇ ਮੁਕਾਬਲੇ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਤਬਦੀਲੀ ਕਿੰਨੀ ਹੈ?",
         "difficulty": "Hard"
       },
       "PCT-QL-096": {
-        "template": "ਜੇ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਕ੍ਰਮਿਕ ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਮੁੱਢਲੇ ਮਾਨ ਦੇ ਮੁਕਾਬਲੇ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਤਬਦੀਲੀ ਕਿੰਨੀ ਹੈ?",
         "difficulty": "Easy"
       },
       "PCT-QL-097": {
-        "template": "ਜੇ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਕ੍ਰਮਿਕ ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
+        "template": "ਬਰਾਮਦ ਤੋਂ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਮੁੱਢਲੇ ਮਾਨ ਦੇ ਮੁਕਾਬਲੇ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਤਬਦੀਲੀ ਕਿੰਨੀ ਹੈ?",
         "difficulty": "Easy"
       },
       "PCT-QL-098": {
-        "template": "ਜੇ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਕ੍ਰਮਿਕ ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਮੁੱਢਲੇ ਮਾਨ ਦੇ ਮੁਕਾਬਲੇ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਤਬਦੀਲੀ ਕਿੰਨੀ ਹੈ?",
         "difficulty": "Medium"
       },
       "PCT-QL-099": {
-        "template": "ਜੇ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਕ੍ਰਮਿਕ ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਮੁੱਢਲੇ ਮਾਨ ਦੇ ਮੁਕਾਬਲੇ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਤਬਦੀਲੀ ਕਿੰਨੀ ਹੈ?",
         "difficulty": "Medium"
       },
       "PCT-QL-100": {
-        "template": "ਜੇ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਕ੍ਰਮਿਕ ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਮੁੱਢਲੇ ਮਾਨ ਦੇ ਮੁਕਾਬਲੇ ਕੁੱਲ ਪ੍ਰਤੀਸ਼ਤ ਤਬਦੀਲੀ ਕਿੰਨੀ ਹੈ?",
         "difficulty": "Hard"
       }
     }
@@ -322,63 +322,63 @@
   "PCT-CP-006": {
     "families": {
       "PCT-QL-011": {
-        "template": "ਜੇ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਕ੍ਰਮਿਕ ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਸਮਤੁੱਲ ਇਕੱਲਾ ਗੁਣਕ ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਅੰਤਿਮ ਮਾਨ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਮੁੱਢਲੇ ਮਾਨ ਨੂੰ ਕਿਸ ਸੰਖਿਆ ਨਾਲ ਗੁਣਾ ਕਰਨਾ ਪਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-012": {
-        "template": "ਜੇ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਕ੍ਰਮਿਕ ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਸਮਤੁੱਲ ਇਕੱਲਾ ਗੁਣਕ ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਅੰਤਿਮ ਮਾਨ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਮੁੱਢਲੇ ਮਾਨ ਨੂੰ ਕਿਸ ਸੰਖਿਆ ਨਾਲ ਗੁਣਾ ਕਰਨਾ ਪਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-036": {
-        "template": "ਜੇ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਕ੍ਰਮਿਕ ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਸਮਤੁੱਲ ਇਕੱਲਾ ਗੁਣਕ ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਅੰਤਿਮ ਮਾਨ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਮੁੱਢਲੇ ਮਾਨ ਨੂੰ ਕਿਸ ਸੰਖਿਆ ਨਾਲ ਗੁਣਾ ਕਰਨਾ ਪਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-037": {
-        "template": "ਜੇ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਕ੍ਰਮਿਕ ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਸਮਤੁੱਲ ਇਕੱਲਾ ਗੁਣਕ ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਅੰਤਿਮ ਮਾਨ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਮੁੱਢਲੇ ਮਾਨ ਨੂੰ ਕਿਸ ਸੰਖਿਆ ਨਾਲ ਗੁਣਾ ਕਰਨਾ ਪਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-038": {
-        "template": "ਜੇ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਕ੍ਰਮਿਕ ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਸਮਤੁੱਲ ਇਕੱਲਾ ਗੁਣਕ ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਅੰਤਿਮ ਮਾਨ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਮੁੱਢਲੇ ਮਾਨ ਨੂੰ ਕਿਸ ਸੰਖਿਆ ਨਾਲ ਗੁਣਾ ਕਰਨਾ ਪਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-101": {
-        "template": "ਜੇ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਕ੍ਰਮਿਕ ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਸਮਤੁੱਲ ਇਕੱਲਾ ਗੁਣਕ ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਅੰਤਿਮ ਮਾਨ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਮੁੱਢਲੇ ਮਾਨ ਨੂੰ ਕਿਸ ਸੰਖਿਆ ਨਾਲ ਗੁਣਾ ਕਰਨਾ ਪਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-102": {
-        "template": "ਜੇ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਕ੍ਰਮਿਕ ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਸਮਤੁੱਲ ਇਕੱਲਾ ਗੁਣਕ ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਅੰਤਿਮ ਮਾਨ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਮੁੱਢਲੇ ਮਾਨ ਨੂੰ ਕਿਸ ਸੰਖਿਆ ਨਾਲ ਗੁਣਾ ਕਰਨਾ ਪਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-103": {
-        "template": "ਜੇ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਕ੍ਰਮਿਕ ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਸਮਤੁੱਲ ਇਕੱਲਾ ਗੁਣਕ ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਅੰਤਿਮ ਮਾਨ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਮੁੱਢਲੇ ਮਾਨ ਨੂੰ ਕਿਸ ਸੰਖਿਆ ਨਾਲ ਗੁਣਾ ਕਰਨਾ ਪਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-104": {
-        "template": "ਜੇ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਕ੍ਰਮਿਕ ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਸਮਤੁੱਲ ਇਕੱਲਾ ਗੁਣਕ ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਅੰਤਿਮ ਮਾਨ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਮੁੱਢਲੇ ਮਾਨ ਨੂੰ ਕਿਸ ਸੰਖਿਆ ਨਾਲ ਗੁਣਾ ਕਰਨਾ ਪਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-105": {
-        "template": "ਜੇ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਕ੍ਰਮਿਕ ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਸਮਤੁੱਲ ਇਕੱਲਾ ਗੁਣਕ ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਅੰਤਿਮ ਮਾਨ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਮੁੱਢਲੇ ਮਾਨ ਨੂੰ ਕਿਸ ਸੰਖਿਆ ਨਾਲ ਗੁਣਾ ਕਰਨਾ ਪਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-106": {
-        "template": "ਜੇ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਕ੍ਰਮਿਕ ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਸਮਤੁੱਲ ਇਕੱਲਾ ਗੁਣਕ ਪਤਾ ਕਰੋ।",
+        "template": "ਪ੍ਰਚੂਨ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਅੰਤਿਮ ਮਾਨ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਮੁੱਢਲੇ ਮਾਨ ਨੂੰ ਕਿਸ ਸੰਖਿਆ ਨਾਲ ਗੁਣਾ ਕਰਨਾ ਪਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-107": {
-        "template": "ਜੇ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਕ੍ਰਮਿਕ ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਸਮਤੁੱਲ ਇਕੱਲਾ ਗੁਣਕ ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਅੰਤਿਮ ਮਾਨ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਮੁੱਢਲੇ ਮਾਨ ਨੂੰ ਕਿਸ ਸੰਖਿਆ ਨਾਲ ਗੁਣਾ ਕਰਨਾ ਪਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-108": {
-        "template": "ਜੇ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਕ੍ਰਮਿਕ ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਸਮਤੁੱਲ ਇਕੱਲਾ ਗੁਣਕ ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਅੰਤਿਮ ਮਾਨ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਮੁੱਢਲੇ ਮਾਨ ਨੂੰ ਕਿਸ ਸੰਖਿਆ ਨਾਲ ਗੁਣਾ ਕਰਨਾ ਪਵੇਗਾ?",
         "difficulty": "Medium"
       },
       "PCT-QL-109": {
-        "template": "ਜੇ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਕ੍ਰਮਿਕ ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਸਮਤੁੱਲ ਇਕੱਲਾ ਗੁਣਕ ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਅੰਤਿਮ ਮਾਨ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਮੁੱਢਲੇ ਮਾਨ ਨੂੰ ਕਿਸ ਸੰਖਿਆ ਨਾਲ ਗੁਣਾ ਕਰਨਾ ਪਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-110": {
-        "template": "ਜੇ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਕ੍ਰਮਿਕ ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਸਮਤੁੱਲ ਇਕੱਲਾ ਗੁਣਕ ਪਤਾ ਕਰੋ।",
+        "template": "ਇਸ਼ਤਿਹਾਰਾਂ ਤੋਂ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਅੰਤਿਮ ਮਾਨ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਮੁੱਢਲੇ ਮਾਨ ਨੂੰ ਕਿਸ ਸੰਖਿਆ ਨਾਲ ਗੁਣਾ ਕਰਨਾ ਪਵੇਗਾ?",
         "difficulty": "Hard"
       }
     }
@@ -386,63 +386,63 @@
   "PCT-CP-007": {
     "families": {
       "PCT-QL-013": {
-        "template": "ਜੇ ਕ੍ਰਮਿਕ ਬਦਲਾਵਾਂ {rate1}% ਅਤੇ {rate2}% ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ {wholeLabel} {finalValue} ਹੋ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਮੂਲ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ {finalValue} ਹੈ। ਮੁੱਢਲਾ ਮਾਨ ਕੀ ਸੀ?",
         "difficulty": "Medium"
       },
       "PCT-QL-014": {
-        "template": "ਜੇ ਕ੍ਰਮਿਕ ਬਦਲਾਵਾਂ {rate1}% ਅਤੇ {rate2}% ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ {wholeLabel} {finalValue} ਹੋ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਮੂਲ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ {finalValue} ਹੈ। ਮੁੱਢਲਾ ਮਾਨ ਕੀ ਸੀ?",
         "difficulty": "Medium"
       },
       "PCT-QL-039": {
-        "template": "ਜੇ ਕ੍ਰਮਿਕ ਬਦਲਾਵਾਂ {rate1}% ਅਤੇ {rate2}% ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ {wholeLabel} {finalValue} ਹੋ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਮੂਲ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ {finalValue} ਹੈ। ਮੁੱਢਲਾ ਮਾਨ ਕੀ ਸੀ?",
         "difficulty": "Medium"
       },
       "PCT-QL-040": {
-        "template": "ਜੇ ਕ੍ਰਮਿਕ ਬਦਲਾਵਾਂ {rate1}% ਅਤੇ {rate2}% ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ {wholeLabel} {finalValue} ਹੋ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਮੂਲ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ {finalValue} ਹੈ। ਮੁੱਢਲਾ ਮਾਨ ਕੀ ਸੀ?",
         "difficulty": "Hard"
       },
       "PCT-QL-041": {
-        "template": "ਜੇ ਕ੍ਰਮਿਕ ਬਦਲਾਵਾਂ {rate1}% ਅਤੇ {rate2}% ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ {wholeLabel} {finalValue} ਹੋ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਮੂਲ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਦੀ ਗਿਣਤੀ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ {finalValue} ਹੈ। ਮੁੱਢਲਾ ਮਾਨ ਕੀ ਸੀ?",
         "difficulty": "Hard"
       },
       "PCT-QL-111": {
-        "template": "ਜੇ ਕ੍ਰਮਿਕ ਬਦਲਾਵਾਂ {rate1}% ਅਤੇ {rate2}% ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ {wholeLabel} {finalValue} ਹੋ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਮੂਲ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ {finalValue} ਹੈ। ਮੁੱਢਲਾ ਮਾਨ ਕੀ ਸੀ?",
         "difficulty": "Medium"
       },
       "PCT-QL-112": {
-        "template": "ਜੇ ਕ੍ਰਮਿਕ ਬਦਲਾਵਾਂ {rate1}% ਅਤੇ {rate2}% ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ {wholeLabel} {finalValue} ਹੋ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਮੂਲ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ {finalValue} ਹੈ। ਮੁੱਢਲਾ ਮਾਨ ਕੀ ਸੀ?",
         "difficulty": "Medium"
       },
       "PCT-QL-113": {
-        "template": "ਜੇ ਕ੍ਰਮਿਕ ਬਦਲਾਵਾਂ {rate1}% ਅਤੇ {rate2}% ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ {wholeLabel} {finalValue} ਹੋ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਮੂਲ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ {finalValue} ਹੈ। ਮੁੱਢਲਾ ਮਾਨ ਕੀ ਸੀ?",
         "difficulty": "Medium"
       },
       "PCT-QL-114": {
-        "template": "ਜੇ ਕ੍ਰਮਿਕ ਬਦਲਾਵਾਂ {rate1}% ਅਤੇ {rate2}% ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ {wholeLabel} {finalValue} ਹੋ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਮੂਲ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ {finalValue} ਹੈ। ਮੁੱਢਲਾ ਮਾਨ ਕੀ ਸੀ?",
         "difficulty": "Hard"
       },
       "PCT-QL-115": {
-        "template": "ਜੇ ਕ੍ਰਮਿਕ ਬਦਲਾਵਾਂ {rate1}% ਅਤੇ {rate2}% ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ {wholeLabel} {finalValue} ਹੋ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਮੂਲ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ {finalValue} ਹੈ। ਮੁੱਢਲਾ ਮਾਨ ਕੀ ਸੀ?",
         "difficulty": "Hard"
       },
       "PCT-QL-116": {
-        "template": "ਜੇ ਕ੍ਰਮਿਕ ਬਦਲਾਵਾਂ {rate1}% ਅਤੇ {rate2}% ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ {wholeLabel} {finalValue} ਹੋ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਮੂਲ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ {finalValue} ਹੈ। ਮੁੱਢਲਾ ਮਾਨ ਕੀ ਸੀ?",
         "difficulty": "Medium"
       },
       "PCT-QL-117": {
-        "template": "ਜੇ ਕ੍ਰਮਿਕ ਬਦਲਾਵਾਂ {rate1}% ਅਤੇ {rate2}% ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ {wholeLabel} {finalValue} ਹੋ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਮੂਲ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਮੁੱਢਲਾ {wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ {finalValue} ਹੈ। ਮੁੱਢਲਾ ਮਾਨ ਕੀ ਸੀ?",
         "difficulty": "Medium"
       },
       "PCT-QL-118": {
-        "template": "ਜੇ ਕ੍ਰਮਿਕ ਬਦਲਾਵਾਂ {rate1}% ਅਤੇ {rate2}% ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ {wholeLabel} {finalValue} ਹੋ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਮੂਲ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ {finalValue} ਹੈ। ਮੁੱਢਲਾ ਮਾਨ ਕੀ ਸੀ?",
         "difficulty": "Medium"
       },
       "PCT-QL-119": {
-        "template": "ਜੇ ਕ੍ਰਮਿਕ ਬਦਲਾਵਾਂ {rate1}% ਅਤੇ {rate2}% ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ {wholeLabel} {finalValue} ਹੋ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਮੂਲ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ {finalValue} ਹੈ। ਮੁੱਢਲਾ ਮਾਨ ਕੀ ਸੀ?",
         "difficulty": "Hard"
       },
       "PCT-QL-120": {
-        "template": "ਜੇ ਕ੍ਰਮਿਕ ਬਦਲਾਵਾਂ {rate1}% ਅਤੇ {rate2}% ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ {wholeLabel} {finalValue} ਹੋ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਮੂਲ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ {finalValue} ਹੈ। ਮੁੱਢਲਾ ਮਾਨ ਕੀ ਸੀ?",
         "difficulty": "Hard"
       }
     }
@@ -450,63 +450,63 @@
   "PCT-CP-008": {
     "families": {
       "PCT-QL-015": {
-        "template": "{labelA} {originalA} ਸੀ ਅਤੇ ਇਸ ਵਿੱਚ ਕ੍ਰਮਵਾਰ {rateA1}% ਅਤੇ {rateA2}% ਬਦਲਾਅ ਹੋਇਆ। {labelB} {originalB} ਸੀ ਅਤੇ ਇਸ ਵਿੱਚ ਕ੍ਰਮਵਾਰ {rateB1}% ਅਤੇ {rateB2}% ਬਦਲਾਅ ਹੋਇਆ। ਉਨ੍ਹਾਂ ਦੇ ਅੰਤਿਮ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {labelA} ਅਤੇ {labelB} ਦੇ ਮਾਨ ਕ੍ਰਮਵਾਰ {originalA} ਅਤੇ {originalB} ਹਨ। {labelA} ਵਿੱਚ ਪਹਿਲਾਂ {rateA1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rateA2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। {labelB} ਵਿੱਚ ਪਹਿਲਾਂ {rateB1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rateB2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਦੋਵਾਂ ਦੇ ਅੰਤਿਮ ਮਾਨਾਂ ਵਿੱਚ ਕਿੰਨਾ ਫ਼ਰਕ ਹੈ?",
         "difficulty": "Hard"
       },
       "PCT-QL-016": {
-        "template": "{labelA} {valuePrefix}{originalA} ਸੀ ਅਤੇ ਇਸ ਵਿੱਚ ਕ੍ਰਮਵਾਰ {rateA1}% ਅਤੇ {rateA2}% ਬਦਲਾਅ ਹੋਇਆ। {labelB} {valuePrefix}{originalB} ਸੀ ਅਤੇ ਇਸ ਵਿੱਚ ਕ੍ਰਮਵਾਰ {rateB1}% ਅਤੇ {rateB2}% ਬਦਲਾਅ ਹੋਇਆ। ਉਨ੍ਹਾਂ ਦੇ ਅੰਤਿਮ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {labelA} ਅਤੇ {labelB} ਦੇ ਮਾਨ ਕ੍ਰਮਵਾਰ {valuePrefix}{originalA} ਅਤੇ {valuePrefix}{originalB} ਹਨ। {labelA} ਵਿੱਚ ਪਹਿਲਾਂ {rateA1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rateA2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। {labelB} ਵਿੱਚ ਪਹਿਲਾਂ {rateB1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rateB2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਦੋਵਾਂ ਦੇ ਅੰਤਿਮ ਮਾਨਾਂ ਵਿੱਚ ਕਿੰਨਾ ਫ਼ਰਕ ਹੈ?",
         "difficulty": "Hard"
       },
       "PCT-QL-042": {
-        "template": "{labelA} {originalA} ਸੀ ਅਤੇ ਇਸ ਵਿੱਚ ਕ੍ਰਮਵਾਰ {rateA1}% ਅਤੇ {rateA2}% ਬਦਲਾਅ ਹੋਇਆ। {labelB} {originalB} ਸੀ ਅਤੇ ਇਸ ਵਿੱਚ ਕ੍ਰਮਵਾਰ {rateB1}% ਅਤੇ {rateB2}% ਬਦਲਾਅ ਹੋਇਆ। ਉਨ੍ਹਾਂ ਦੇ ਅੰਤਿਮ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {labelA} ਅਤੇ {labelB} ਦੇ ਮਾਨ ਕ੍ਰਮਵਾਰ {originalA} ਅਤੇ {originalB} ਹਨ। {labelA} ਵਿੱਚ ਪਹਿਲਾਂ {rateA1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rateA2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। {labelB} ਵਿੱਚ ਪਹਿਲਾਂ {rateB1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rateB2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਦੋਵਾਂ ਦੇ ਅੰਤਿਮ ਮਾਨਾਂ ਵਿੱਚ ਕਿੰਨਾ ਫ਼ਰਕ ਹੈ?",
         "difficulty": "Hard"
       },
       "PCT-QL-043": {
-        "template": "{labelA} {originalA} ਸੀ ਅਤੇ ਇਸ ਵਿੱਚ ਕ੍ਰਮਵਾਰ {rateA1}% ਅਤੇ {rateA2}% ਬਦਲਾਅ ਹੋਇਆ। {labelB} {originalB} ਸੀ ਅਤੇ ਇਸ ਵਿੱਚ ਕ੍ਰਮਵਾਰ {rateB1}% ਅਤੇ {rateB2}% ਬਦਲਾਅ ਹੋਇਆ। ਉਨ੍ਹਾਂ ਦੇ ਅੰਤਿਮ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {labelA} ਅਤੇ {labelB} ਦੇ ਮਾਨ ਕ੍ਰਮਵਾਰ {valuePrefix}{originalA} ਅਤੇ {valuePrefix}{originalB} ਹਨ। {labelA} ਵਿੱਚ ਪਹਿਲਾਂ {rateA1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rateA2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। {labelB} ਵਿੱਚ ਪਹਿਲਾਂ {rateB1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rateB2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਦੋਵਾਂ ਦੇ ਅੰਤਿਮ ਮਾਨਾਂ ਵਿੱਚ ਕਿੰਨਾ ਫ਼ਰਕ ਹੈ?",
         "difficulty": "Hard"
       },
       "PCT-QL-044": {
-        "template": "{labelA} {originalA} ਸੀ ਅਤੇ ਇਸ ਵਿੱਚ ਕ੍ਰਮਵਾਰ {rateA1}% ਅਤੇ {rateA2}% ਬਦਲਾਅ ਹੋਇਆ। {labelB} {originalB} ਸੀ ਅਤੇ ਇਸ ਵਿੱਚ ਕ੍ਰਮਵਾਰ {rateB1}% ਅਤੇ {rateB2}% ਬਦਲਾਅ ਹੋਇਆ। ਉਨ੍ਹਾਂ ਦੇ ਅੰਤਿਮ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {labelA} ਅਤੇ {labelB} ਦੇ ਮਾਨ ਕ੍ਰਮਵਾਰ {valuePrefix}{originalA} ਅਤੇ {valuePrefix}{originalB} ਹਨ। {labelA} ਵਿੱਚ ਪਹਿਲਾਂ {rateA1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rateA2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। {labelB} ਵਿੱਚ ਪਹਿਲਾਂ {rateB1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rateB2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਦੋਵਾਂ ਦੇ ਅੰਤਿਮ ਮਾਨਾਂ ਵਿੱਚ ਕਿੰਨਾ ਫ਼ਰਕ ਹੈ?",
         "difficulty": "Hard"
       },
       "PCT-QL-121": {
-        "template": "{labelA} {originalA} ਸੀ ਅਤੇ ਇਸ ਵਿੱਚ ਕ੍ਰਮਵਾਰ {rateA1}% ਅਤੇ {rateA2}% ਬਦਲਾਅ ਹੋਇਆ। {labelB} {originalB} ਸੀ ਅਤੇ ਇਸ ਵਿੱਚ ਕ੍ਰਮਵਾਰ {rateB1}% ਅਤੇ {rateB2}% ਬਦਲਾਅ ਹੋਇਆ। ਉਨ੍ਹਾਂ ਦੇ ਅੰਤਿਮ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {labelA} ਅਤੇ {labelB} ਦੇ ਮਾਨ ਕ੍ਰਮਵਾਰ {originalA} ਅਤੇ {originalB} ਹਨ। {labelA} ਵਿੱਚ ਪਹਿਲਾਂ {rateA1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rateA2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। {labelB} ਵਿੱਚ ਪਹਿਲਾਂ {rateB1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rateB2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਦੋਵਾਂ ਦੇ ਅੰਤਿਮ ਮਾਨਾਂ ਵਿੱਚ ਕਿੰਨਾ ਫ਼ਰਕ ਹੈ?",
         "difficulty": "Hard"
       },
       "PCT-QL-122": {
-        "template": "{labelA} {originalA} ਸੀ ਅਤੇ ਇਸ ਵਿੱਚ ਕ੍ਰਮਵਾਰ {rateA1}% ਅਤੇ {rateA2}% ਬਦਲਾਅ ਹੋਇਆ। {labelB} {originalB} ਸੀ ਅਤੇ ਇਸ ਵਿੱਚ ਕ੍ਰਮਵਾਰ {rateB1}% ਅਤੇ {rateB2}% ਬਦਲਾਅ ਹੋਇਆ। ਉਨ੍ਹਾਂ ਦੇ ਅੰਤਿਮ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {labelA} ਅਤੇ {labelB} ਦੇ ਮਾਨ ਕ੍ਰਮਵਾਰ {originalA} ਅਤੇ {originalB} ਹਨ। {labelA} ਵਿੱਚ ਪਹਿਲਾਂ {rateA1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rateA2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। {labelB} ਵਿੱਚ ਪਹਿਲਾਂ {rateB1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rateB2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਦੋਵਾਂ ਦੇ ਅੰਤਿਮ ਮਾਨਾਂ ਵਿੱਚ ਕਿੰਨਾ ਫ਼ਰਕ ਹੈ?",
         "difficulty": "Hard"
       },
       "PCT-QL-123": {
-        "template": "{labelA} {originalA} ਸੀ ਅਤੇ ਇਸ ਵਿੱਚ ਕ੍ਰਮਵਾਰ {rateA1}% ਅਤੇ {rateA2}% ਬਦਲਾਅ ਹੋਇਆ। {labelB} {originalB} ਸੀ ਅਤੇ ਇਸ ਵਿੱਚ ਕ੍ਰਮਵਾਰ {rateB1}% ਅਤੇ {rateB2}% ਬਦਲਾਅ ਹੋਇਆ। ਉਨ੍ਹਾਂ ਦੇ ਅੰਤਿਮ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {labelA} ਅਤੇ {labelB} ਦੇ ਮਾਨ ਕ੍ਰਮਵਾਰ {originalA} ਅਤੇ {originalB} ਹਨ। {labelA} ਵਿੱਚ ਪਹਿਲਾਂ {rateA1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rateA2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। {labelB} ਵਿੱਚ ਪਹਿਲਾਂ {rateB1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rateB2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਦੋਵਾਂ ਦੇ ਅੰਤਿਮ ਮਾਨਾਂ ਵਿੱਚ ਕਿੰਨਾ ਫ਼ਰਕ ਹੈ?",
         "difficulty": "Hard"
       },
       "PCT-QL-124": {
-        "template": "{labelA} {originalA} ਸੀ ਅਤੇ ਇਸ ਵਿੱਚ ਕ੍ਰਮਵਾਰ {rateA1}% ਅਤੇ {rateA2}% ਬਦਲਾਅ ਹੋਇਆ। {labelB} {originalB} ਸੀ ਅਤੇ ਇਸ ਵਿੱਚ ਕ੍ਰਮਵਾਰ {rateB1}% ਅਤੇ {rateB2}% ਬਦਲਾਅ ਹੋਇਆ। ਉਨ੍ਹਾਂ ਦੇ ਅੰਤਿਮ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {labelA} ਅਤੇ {labelB} ਦੇ ਮਾਨ ਕ੍ਰਮਵਾਰ {originalA} ਅਤੇ {originalB} ਹਨ। {labelA} ਵਿੱਚ ਪਹਿਲਾਂ {rateA1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rateA2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। {labelB} ਵਿੱਚ ਪਹਿਲਾਂ {rateB1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rateB2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਦੋਵਾਂ ਦੇ ਅੰਤਿਮ ਮਾਨਾਂ ਵਿੱਚ ਕਿੰਨਾ ਫ਼ਰਕ ਹੈ?",
         "difficulty": "Hard"
       },
       "PCT-QL-125": {
-        "template": "{labelA} {originalA} ਸੀ ਅਤੇ ਇਸ ਵਿੱਚ ਕ੍ਰਮਵਾਰ {rateA1}% ਅਤੇ {rateA2}% ਬਦਲਾਅ ਹੋਇਆ। {labelB} {originalB} ਸੀ ਅਤੇ ਇਸ ਵਿੱਚ ਕ੍ਰਮਵਾਰ {rateB1}% ਅਤੇ {rateB2}% ਬਦਲਾਅ ਹੋਇਆ। ਉਨ੍ਹਾਂ ਦੇ ਅੰਤਿਮ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {labelA} ਅਤੇ {labelB} ਦੇ ਮਾਨ ਕ੍ਰਮਵਾਰ {originalA} ਅਤੇ {originalB} ਹਨ। {labelA} ਵਿੱਚ ਪਹਿਲਾਂ {rateA1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rateA2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। {labelB} ਵਿੱਚ ਪਹਿਲਾਂ {rateB1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rateB2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਦੋਵਾਂ ਦੇ ਅੰਤਿਮ ਮਾਨਾਂ ਵਿੱਚ ਕਿੰਨਾ ਫ਼ਰਕ ਹੈ?",
         "difficulty": "Hard"
       },
       "PCT-QL-126": {
-        "template": "{labelA} {valuePrefix}{originalA} ਸੀ ਅਤੇ ਇਸ ਵਿੱਚ ਕ੍ਰਮਵਾਰ {rateA1}% ਅਤੇ {rateA2}% ਬਦਲਾਅ ਹੋਇਆ। {labelB} {valuePrefix}{originalB} ਸੀ ਅਤੇ ਇਸ ਵਿੱਚ ਕ੍ਰਮਵਾਰ {rateB1}% ਅਤੇ {rateB2}% ਬਦਲਾਅ ਹੋਇਆ। ਉਨ੍ਹਾਂ ਦੇ ਅੰਤਿਮ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਸਾਫਟਵੇਅਰ ਕੰਪਨੀ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ {labelA} ਅਤੇ {labelB} ਦੇ ਮਾਨ ਕ੍ਰਮਵਾਰ {valuePrefix}{originalA} ਅਤੇ {valuePrefix}{originalB} ਹਨ। {labelA} ਵਿੱਚ ਪਹਿਲਾਂ {rateA1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rateA2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। {labelB} ਵਿੱਚ ਪਹਿਲਾਂ {rateB1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rateB2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਦੋਵਾਂ ਦੇ ਅੰਤਿਮ ਮਾਨਾਂ ਵਿੱਚ ਕਿੰਨਾ ਫ਼ਰਕ ਹੈ?",
         "difficulty": "Hard"
       },
       "PCT-QL-127": {
-        "template": "{labelA} {valuePrefix}{originalA} ਸੀ ਅਤੇ ਇਸ ਵਿੱਚ ਕ੍ਰਮਵਾਰ {rateA1}% ਅਤੇ {rateA2}% ਬਦਲਾਅ ਹੋਇਆ। {labelB} {valuePrefix}{originalB} ਸੀ ਅਤੇ ਇਸ ਵਿੱਚ ਕ੍ਰਮਵਾਰ {rateB1}% ਅਤੇ {rateB2}% ਬਦਲਾਅ ਹੋਇਆ। ਉਨ੍ਹਾਂ ਦੇ ਅੰਤਿਮ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਵਪਾਰ ਮੇਲੇ ਵਿੱਚ ਸ਼ੁਰੂ ਵਿੱਚ {labelA} ਅਤੇ {labelB} ਦੇ ਮਾਨ ਕ੍ਰਮਵਾਰ {valuePrefix}{originalA} ਅਤੇ {valuePrefix}{originalB} ਹਨ। {labelA} ਵਿੱਚ ਪਹਿਲਾਂ {rateA1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rateA2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। {labelB} ਵਿੱਚ ਪਹਿਲਾਂ {rateB1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rateB2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਦੋਵਾਂ ਦੇ ਅੰਤਿਮ ਮਾਨਾਂ ਵਿੱਚ ਕਿੰਨਾ ਫ਼ਰਕ ਹੈ?",
         "difficulty": "Hard"
       },
       "PCT-QL-128": {
-        "template": "{labelA} {valuePrefix}{originalA} ਸੀ ਅਤੇ ਇਸ ਵਿੱਚ ਕ੍ਰਮਵਾਰ {rateA1}% ਅਤੇ {rateA2}% ਬਦਲਾਅ ਹੋਇਆ। {labelB} {valuePrefix}{originalB} ਸੀ ਅਤੇ ਇਸ ਵਿੱਚ ਕ੍ਰਮਵਾਰ {rateB1}% ਅਤੇ {rateB2}% ਬਦਲਾਅ ਹੋਇਆ। ਉਨ੍ਹਾਂ ਦੇ ਅੰਤਿਮ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {labelA} ਅਤੇ {labelB} ਦੇ ਮਾਨ ਕ੍ਰਮਵਾਰ {valuePrefix}{originalA} ਅਤੇ {valuePrefix}{originalB} ਹਨ। {labelA} ਵਿੱਚ ਪਹਿਲਾਂ {rateA1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rateA2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। {labelB} ਵਿੱਚ ਪਹਿਲਾਂ {rateB1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rateB2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਦੋਵਾਂ ਦੇ ਅੰਤਿਮ ਮਾਨਾਂ ਵਿੱਚ ਕਿੰਨਾ ਫ਼ਰਕ ਹੈ?",
         "difficulty": "Hard"
       },
       "PCT-QL-129": {
-        "template": "{labelA} {valuePrefix}{originalA} ਸੀ ਅਤੇ ਇਸ ਵਿੱਚ ਕ੍ਰਮਵਾਰ {rateA1}% ਅਤੇ {rateA2}% ਬਦਲਾਅ ਹੋਇਆ। {labelB} {valuePrefix}{originalB} ਸੀ ਅਤੇ ਇਸ ਵਿੱਚ ਕ੍ਰਮਵਾਰ {rateB1}% ਅਤੇ {rateB2}% ਬਦਲਾਅ ਹੋਇਆ। ਉਨ੍ਹਾਂ ਦੇ ਅੰਤਿਮ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {labelA} ਅਤੇ {labelB} ਦੇ ਮਾਨ ਕ੍ਰਮਵਾਰ {valuePrefix}{originalA} ਅਤੇ {valuePrefix}{originalB} ਹਨ। {labelA} ਵਿੱਚ ਪਹਿਲਾਂ {rateA1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rateA2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। {labelB} ਵਿੱਚ ਪਹਿਲਾਂ {rateB1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rateB2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਦੋਵਾਂ ਦੇ ਅੰਤਿਮ ਮਾਨਾਂ ਵਿੱਚ ਕਿੰਨਾ ਫ਼ਰਕ ਹੈ?",
         "difficulty": "Hard"
       },
       "PCT-QL-130": {
-        "template": "{labelA} {valuePrefix}{originalA} ਸੀ ਅਤੇ ਇਸ ਵਿੱਚ ਕ੍ਰਮਵਾਰ {rateA1}% ਅਤੇ {rateA2}% ਬਦਲਾਅ ਹੋਇਆ। {labelB} {valuePrefix}{originalB} ਸੀ ਅਤੇ ਇਸ ਵਿੱਚ ਕ੍ਰਮਵਾਰ {rateB1}% ਅਤੇ {rateB2}% ਬਦਲਾਅ ਹੋਇਆ। ਉਨ੍ਹਾਂ ਦੇ ਅੰਤਿਮ ਮਾਨਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {labelA} ਅਤੇ {labelB} ਦੇ ਮਾਨ ਕ੍ਰਮਵਾਰ {valuePrefix}{originalA} ਅਤੇ {valuePrefix}{originalB} ਹਨ। {labelA} ਵਿੱਚ ਪਹਿਲਾਂ {rateA1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rateA2}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। {labelB} ਵਿੱਚ ਪਹਿਲਾਂ {rateB1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rateB2}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਦੋਵਾਂ ਦੇ ਅੰਤਿਮ ਮਾਨਾਂ ਵਿੱਚ ਕਿੰਨਾ ਫ਼ਰਕ ਹੈ?",
         "difficulty": "Hard"
       }
     }
@@ -514,63 +514,63 @@
   "PCT-CP-009": {
     "families": {
       "PCT-QL-017": {
-        "template": "ਇੱਕ {wholeLabel} {originalValue} ਸੀ। ਇਹ {rate1}% ਵਧਿਆ, ਫਿਰ {rate2}% ਵਧਿਆ, ਅਤੇ ਅੰਤ ਵਿੱਚ {rate3}% ਘਟਿਆ। ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate3}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-018": {
-        "template": "ਇੱਕ {wholeLabel} {originalValue} ਸੀ। ਇਹ {rate1}% ਵਧਿਆ, ਫਿਰ {rate2}% ਵਧਿਆ, ਫਿਰ {rate3}% ਘਟਿਆ, ਅਤੇ ਅੰਤ ਵਿੱਚ {rate4}% ਵਧਿਆ। ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate3}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate4}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-045": {
-        "template": "ਇੱਕ {wholeLabel} {originalValue} ਸੀ। ਇਹ {rate1}% ਵਧਿਆ, ਫਿਰ {rate2}% ਵਧਿਆ, ਅਤੇ ਅੰਤ ਵਿੱਚ {rate3}% ਘਟਿਆ। ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate3}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-046": {
-        "template": "ਇੱਕ {wholeLabel} {originalValue} ਸੀ। ਇਹ {rate1}% ਵਧਿਆ, ਫਿਰ {rate2}% ਵਧਿਆ, ਫਿਰ {rate3}% ਘਟਿਆ, ਅਤੇ ਅੰਤ ਵਿੱਚ {rate4}% ਵਧਿਆ। ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate3}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate4}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-047": {
-        "template": "ਇੱਕ {wholeLabel} {originalValue} ਸੀ। ਇਹ {rate1}% ਵਧਿਆ, ਫਿਰ {rate2}% ਵਧਿਆ, ਫਿਰ {rate3}% ਘਟਿਆ, ਅਤੇ ਅੰਤ ਵਿੱਚ {rate4}% ਵਧਿਆ। ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate3}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate4}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-131": {
-        "template": "ਇੱਕ {wholeLabel} {originalValue} ਸੀ। ਇਹ {rate1}% ਵਧਿਆ, ਫਿਰ {rate2}% ਵਧਿਆ, ਅਤੇ ਅੰਤ ਵਿੱਚ {rate3}% ਘਟਿਆ। ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ ਮਹੀਨਾਵਾਰ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate3}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-132": {
-        "template": "ਇੱਕ {wholeLabel} {originalValue} ਸੀ। ਇਹ {rate1}% ਵਧਿਆ, ਫਿਰ {rate2}% ਵਧਿਆ, ਅਤੇ ਅੰਤ ਵਿੱਚ {rate3}% ਘਟਿਆ। ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate3}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-133": {
-        "template": "ਇੱਕ {wholeLabel} {originalValue} ਸੀ। ਇਹ {rate1}% ਵਧਿਆ, ਫਿਰ {rate2}% ਵਧਿਆ, ਅਤੇ ਅੰਤ ਵਿੱਚ {rate3}% ਘਟਿਆ। ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate3}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-134": {
-        "template": "ਇੱਕ {wholeLabel} {originalValue} ਸੀ। ਇਹ {rate1}% ਵਧਿਆ, ਫਿਰ {rate2}% ਵਧਿਆ, ਅਤੇ ਅੰਤ ਵਿੱਚ {rate3}% ਘਟਿਆ। ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate3}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-135": {
-        "template": "ਇੱਕ {wholeLabel} {originalValue} ਸੀ। ਇਹ {rate1}% ਵਧਿਆ, ਫਿਰ {rate2}% ਵਧਿਆ, ਅਤੇ ਅੰਤ ਵਿੱਚ {rate3}% ਘਟਿਆ। ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate3}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-136": {
-        "template": "ਇੱਕ {wholeLabel} {originalValue} ਸੀ। ਇਹ {rate1}% ਵਧਿਆ, ਫਿਰ {rate2}% ਵਧਿਆ, ਫਿਰ {rate3}% ਘਟਿਆ, ਅਤੇ ਅੰਤ ਵਿੱਚ {rate4}% ਵਧਿਆ। ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate3}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate4}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-137": {
-        "template": "ਇੱਕ {wholeLabel} {originalValue} ਸੀ। ਇਹ {rate1}% ਵਧਿਆ, ਫਿਰ {rate2}% ਵਧਿਆ, ਫਿਰ {rate3}% ਘਟਿਆ, ਅਤੇ ਅੰਤ ਵਿੱਚ {rate4}% ਵਧਿਆ। ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ ਗੋਦਾਮ ਦਾ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate3}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate4}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-138": {
-        "template": "ਇੱਕ {wholeLabel} {originalValue} ਸੀ। ਇਹ {rate1}% ਵਧਿਆ, ਫਿਰ {rate2}% ਵਧਿਆ, ਫਿਰ {rate3}% ਘਟਿਆ, ਅਤੇ ਅੰਤ ਵਿੱਚ {rate4}% ਵਧਿਆ। ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ ਥੋਕ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate3}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate4}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-139": {
-        "template": "ਇੱਕ {wholeLabel} {originalValue} ਸੀ। ਇਹ {rate1}% ਵਧਿਆ, ਫਿਰ {rate2}% ਵਧਿਆ, ਫਿਰ {rate3}% ਘਟਿਆ, ਅਤੇ ਅੰਤ ਵਿੱਚ {rate4}% ਵਧਿਆ। ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate3}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate4}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-140": {
-        "template": "ਇੱਕ {wholeLabel} {originalValue} ਸੀ। ਇਹ {rate1}% ਵਧਿਆ, ਫਿਰ {rate2}% ਵਧਿਆ, ਫਿਰ {rate3}% ਘਟਿਆ, ਅਤੇ ਅੰਤ ਵਿੱਚ {rate4}% ਵਧਿਆ। ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate3}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate4}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       }
     }
@@ -578,63 +578,63 @@
   "PCT-CP-010": {
     "families": {
       "PCT-QL-019": {
-        "template": "ਇੱਕ {wholeLabel} {originalValue} ਸੀ। ਇਹ {rate1}% ਵਧਿਆ, ਫਿਰ {rate2}% ਘਟਿਆ, ਅਤੇ ਫਿਰ {rate3}% ਵਧਿਆ। ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate3}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-020": {
-        "template": "ਇੱਕ {wholeLabel} {valuePrefix}{originalValue} ਸੀ। ਇਹ {rate1}% ਵਧਿਆ, ਫਿਰ {rate2}% ਵਧਿਆ, ਅਤੇ ਅੰਤ ਵਿੱਚ {rate3}% ਘਟਿਆ। ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {valuePrefix}{originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate3}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-048": {
-        "template": "ਇੱਕ {wholeLabel} {originalValue} ਸੀ। ਇਹ {rate1}% ਵਧਿਆ, ਫਿਰ {rate2}% ਘਟਿਆ, ਅਤੇ ਫਿਰ {rate3}% ਵਧਿਆ। ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate3}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-049": {
-        "template": "ਇੱਕ {wholeLabel} {originalValue} ਸੀ। ਇਹ {rate1}% ਵਧਿਆ, ਫਿਰ {rate2}% ਘਟਿਆ, ਅਤੇ ਫਿਰ {rate3}% ਵਧਿਆ। ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate3}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-050": {
-        "template": "ਇੱਕ {wholeLabel} {originalValue} ਸੀ। ਇਹ {rate1}% ਵਧਿਆ, ਫਿਰ {rate2}% ਘਟਿਆ, ਅਤੇ ਫਿਰ {rate3}% ਵਧਿਆ। ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {valuePrefix}{originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate3}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-141": {
-        "template": "ਇੱਕ ਕਸਬੇ ਵਿੱਚ {originalValue} {wholeLabel} ਸਨ। ਜੇ ਗਿਣਤੀ {rate1}% ਵਧਦੀ ਹੈ, {rate2}% ਘਟਦੀ ਹੈ, ਅਤੇ ਫਿਰ {rate3}% ਵਧਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} ਦੀ ਗਿਣਤੀ {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate3}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-142": {
-        "template": "ਇੱਕ ਸਕੂਲ ਵਿੱਚ {originalValue} {wholeLabel} ਸਨ। {rate1}% ਵਾਧੇ, {rate2}% ਘਟਾਓ ਅਤੇ ਫਿਰ {rate3}% ਵਾਧੇ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} ਦੀ ਗਿਣਤੀ {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate3}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-143": {
-        "template": "ਇੱਕ ਗੋਦਾਮ ਵਿੱਚ {originalValue} {wholeLabel} ਸਟੋਰ ਸਨ। ਜੇ ਸਟਾਕ {rate1}% ਵਧਦਾ ਹੈ, {rate2}% ਘਟਦਾ ਹੈ, ਅਤੇ ਫਿਰ {rate3}% ਵਧਦਾ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} ਦੀ ਗਿਣਤੀ {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate3}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-144": {
-        "template": "ਇੱਕ ਰੂਟ ਨੇ {originalValue} {wholeLabel} ਸੇਵਾ ਕੀਤੇ। ਜੇ ਗਿਣਤੀ {rate1}% ਵਧਦੀ ਹੈ, {rate2}% ਘਟਦੀ ਹੈ, ਅਤੇ ਫਿਰ {rate3}% ਵਧਦੀ ਹੈ, ਤਾਂ ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} ਦੀ ਗਿਣਤੀ {originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate3}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-145": {
-        "template": "ਇੱਕ ਪਲਾਂਟ ਨੇ {originalValue} {wholeLabel} ਬਣਾਏ। ਉਤਪਾਦਨ {rate1}% ਵਧਦਾ ਹੈ, {rate2}% ਘਟਦਾ ਹੈ, ਅਤੇ ਫਿਰ {rate3}% ਵਧਦਾ ਹੈ। ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} ਦੀ ਗਿਣਤੀ {originalValue} ਇਕਾਈਆਂ ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦੀ ਕਮੀ ਅਤੇ ਫਿਰ {rate3}% ਦਾ ਵਾਧਾ ਹੁੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-146": {
-        "template": "ਇੱਕ {wholeLabel} {valuePrefix}{originalValue} ਸੀ। ਇਹ {rate1}% ਵਧਿਆ, ਫਿਰ {rate2}% ਵਧਿਆ, ਅਤੇ ਅੰਤ ਵਿੱਚ {rate3}% ਘਟਿਆ। ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ ਤਿਮਾਹੀ {wholeLabel} {valuePrefix}{originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate3}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-147": {
-        "template": "ਇੱਕ {wholeLabel} {valuePrefix}{originalValue} ਸੀ। ਇਹ {rate1}% ਵਧਿਆ, ਫਿਰ {rate2}% ਵਧਿਆ, ਅਤੇ ਅੰਤ ਵਿੱਚ {rate3}% ਘਟਿਆ। ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {valuePrefix}{originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate3}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-148": {
-        "template": "ਇੱਕ {wholeLabel} {valuePrefix}{originalValue} ਸੀ। ਇਹ {rate1}% ਵਧਿਆ, ਫਿਰ {rate2}% ਵਧਿਆ, ਅਤੇ ਅੰਤ ਵਿੱਚ {rate3}% ਘਟਿਆ। ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {valuePrefix}{originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate3}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-149": {
-        "template": "ਇੱਕ {wholeLabel} {valuePrefix}{originalValue} ਸੀ। ਇਹ {rate1}% ਵਧਿਆ, ਫਿਰ {rate2}% ਵਧਿਆ, ਅਤੇ ਅੰਤ ਵਿੱਚ {rate3}% ਘਟਿਆ। ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ {wholeLabel} {valuePrefix}{originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate3}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-150": {
-        "template": "ਇੱਕ {wholeLabel} {valuePrefix}{originalValue} ਸੀ। ਇਹ {rate1}% ਵਧਿਆ, ਫਿਰ {rate2}% ਵਧਿਆ, ਅਤੇ ਅੰਤ ਵਿੱਚ {rate3}% ਘਟਿਆ। ਅੰਤਿਮ {wholeLabel} ਪਤਾ ਕਰੋ।",
+        "template": "ਸ਼ੁਰੂ ਵਿੱਚ ਟਿਕਟਾਂ ਤੋਂ {wholeLabel} {valuePrefix}{originalValue} ਹੈ। ਇਸ ਵਿੱਚ ਪਹਿਲਾਂ {rate1}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate2}% ਦਾ ਵਾਧਾ ਅਤੇ ਫਿਰ {rate3}% ਦੀ ਕਮੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਮਾਨ ਕੀ ਹੋਵੇਗਾ?",
         "difficulty": "Hard"
       }
     }

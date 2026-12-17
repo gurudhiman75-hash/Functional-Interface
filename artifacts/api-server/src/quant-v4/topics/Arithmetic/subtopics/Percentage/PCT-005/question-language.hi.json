@@ -2,63 +2,63 @@
   "PCT-CP-001": {
     "families": {
       "PCT-QL-001": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की वृद्धि होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-002": {
-        "template": "यदि {wholeLabel} {valuePrefix}{originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की वृद्धि होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {valuePrefix}{originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-021": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की वृद्धि होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-022": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की वृद्धि होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-023": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की वृद्धि होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-051": {
-        "template": "यदि {wholeLabel} {valuePrefix}{originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की वृद्धि होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {valuePrefix}{originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-052": {
-        "template": "यदि {wholeLabel} {valuePrefix}{originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की वृद्धि होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {valuePrefix}{originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-053": {
-        "template": "यदि {wholeLabel} {valuePrefix}{originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की वृद्धि होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {valuePrefix}{originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-054": {
-        "template": "यदि {wholeLabel} {valuePrefix}{originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की वृद्धि होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {valuePrefix}{originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-055": {
-        "template": "यदि {wholeLabel} {valuePrefix}{originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की वृद्धि होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {valuePrefix}{originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-056": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की वृद्धि होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-057": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की वृद्धि होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-058": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की वृद्धि होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-059": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की वृद्धि होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में रेल {wholeLabel} की संख्या {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-060": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की वृद्धि होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} इकाइयाँ है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       }
     }
@@ -66,63 +66,63 @@
   "PCT-CP-002": {
     "families": {
       "PCT-QL-003": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की कमी और फिर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-004": {
-        "template": "यदि {wholeLabel} {valuePrefix}{originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {valuePrefix}{originalValue} है। इसमें पहले {rate1}% की कमी और फिर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-024": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की कमी और फिर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-025": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {valuePrefix}{originalValue} है। इसमें पहले {rate1}% की कमी और फिर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-026": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} है। इसमें पहले {rate1}% की कमी और फिर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-061": {
-        "template": "यदि {wholeLabel} {valuePrefix}{originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में मूल {wholeLabel} {valuePrefix}{originalValue} है। इसमें पहले {rate1}% की कमी और फिर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-062": {
-        "template": "यदि {wholeLabel} {valuePrefix}{originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {valuePrefix}{originalValue} है। इसमें पहले {rate1}% की कमी और फिर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-063": {
-        "template": "यदि {wholeLabel} {valuePrefix}{originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {valuePrefix}{originalValue} है। इसमें पहले {rate1}% की कमी और फिर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-064": {
-        "template": "यदि {wholeLabel} {valuePrefix}{originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {valuePrefix}{originalValue} है। इसमें पहले {rate1}% की कमी और फिर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-065": {
-        "template": "यदि {wholeLabel} {valuePrefix}{originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {valuePrefix}{originalValue} है। इसमें पहले {rate1}% की कमी और फिर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-066": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} है। इसमें पहले {rate1}% की कमी और फिर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-067": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} है। इसमें पहले {rate1}% की कमी और फिर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Easy"
       },
       "PCT-QL-068": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} है। इसमें पहले {rate1}% की कमी और फिर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-069": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} है। इसमें पहले {rate1}% की कमी और फिर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-070": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} इकाइयाँ है। इसमें पहले {rate1}% की कमी और फिर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       }
     }
@@ -130,63 +130,63 @@
   "PCT-CP-003": {
     "families": {
       "PCT-QL-005": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% की वृद्धि तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-006": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% की वृद्धि तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-027": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% की वृद्धि तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-028": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% की वृद्धि तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में दैनिक {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-029": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% की वृद्धि तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-071": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% की वृद्धि तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-072": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% की वृद्धि तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-073": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% की वृद्धि तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-074": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% की वृद्धि तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-075": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% की वृद्धि तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-076": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% की वृद्धि तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-077": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% की वृद्धि तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-078": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% की वृद्धि तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-079": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% की वृद्धि तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-080": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% की वृद्धि तथा फिर {rate2}% की कमी होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} इकाइयाँ है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       }
     }
@@ -194,63 +194,63 @@
   "PCT-CP-004": {
     "families": {
       "PCT-QL-007": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% की कमी तथा फिर {rate2}% की वृद्धि होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की कमी और फिर {rate2}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-008": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% की कमी तथा फिर {rate2}% की वृद्धि होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की कमी और फिर {rate2}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-030": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% की कमी तथा फिर {rate2}% की वृद्धि होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की कमी और फिर {rate2}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-031": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% की कमी तथा फिर {rate2}% की वृद्धि होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की कमी और फिर {rate2}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-032": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% की कमी तथा फिर {rate2}% की वृद्धि होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में औसत {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की कमी और फिर {rate2}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-081": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% की कमी तथा फिर {rate2}% की वृद्धि होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की कमी और फिर {rate2}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-082": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% की कमी तथा फिर {rate2}% की वृद्धि होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की कमी और फिर {rate2}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-083": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% की कमी तथा फिर {rate2}% की वृद्धि होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की कमी और फिर {rate2}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-084": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% की कमी तथा फिर {rate2}% की वृद्धि होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की कमी और फिर {rate2}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-085": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% की कमी तथा फिर {rate2}% की वृद्धि होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की कमी और फिर {rate2}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-086": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% की कमी तथा फिर {rate2}% की वृद्धि होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} है। इसमें पहले {rate1}% की कमी और फिर {rate2}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-087": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% की कमी तथा फिर {rate2}% की वृद्धि होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} है। इसमें पहले {rate1}% की कमी और फिर {rate2}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-088": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% की कमी तथा फिर {rate2}% की वृद्धि होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} है। इसमें पहले {rate1}% की कमी और फिर {rate2}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-089": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% की कमी तथा फिर {rate2}% की वृद्धि होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} है। इसमें पहले {rate1}% की कमी और फिर {rate2}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-090": {
-        "template": "यदि {wholeLabel} {originalValue} है और इसमें पहले {rate1}% की कमी तथा फिर {rate2}% की वृद्धि होती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} इकाइयाँ है। इसमें पहले {rate1}% की कमी और फिर {rate2}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Medium"
       }
     }
@@ -258,63 +258,63 @@
   "PCT-CP-005": {
     "families": {
       "PCT-QL-009": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% का क्रमिक परिवर्तन होता है, तो कुल प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि होती है। मूल मान की तुलना में कुल प्रतिशत परिवर्तन कितना है?",
         "difficulty": "Easy"
       },
       "PCT-QL-010": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% का क्रमिक परिवर्तन होता है, तो कुल प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी होती है। मूल मान की तुलना में कुल प्रतिशत परिवर्तन कितना है?",
         "difficulty": "Easy"
       },
       "PCT-QL-033": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% का क्रमिक परिवर्तन होता है, तो कुल प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि होती है। मूल मान की तुलना में कुल प्रतिशत परिवर्तन कितना है?",
         "difficulty": "Medium"
       },
       "PCT-QL-034": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% का क्रमिक परिवर्तन होता है, तो कुल प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी होती है। मूल मान की तुलना में कुल प्रतिशत परिवर्तन कितना है?",
         "difficulty": "Medium"
       },
       "PCT-QL-035": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% का क्रमिक परिवर्तन होता है, तो कुल प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी होती है। मूल मान की तुलना में कुल प्रतिशत परिवर्तन कितना है?",
         "difficulty": "Hard"
       },
       "PCT-QL-091": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% का क्रमिक परिवर्तन होता है, तो कुल प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि होती है। मूल मान की तुलना में कुल प्रतिशत परिवर्तन कितना है?",
         "difficulty": "Easy"
       },
       "PCT-QL-092": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% का क्रमिक परिवर्तन होता है, तो कुल प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि होती है। मूल मान की तुलना में कुल प्रतिशत परिवर्तन कितना है?",
         "difficulty": "Easy"
       },
       "PCT-QL-093": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% का क्रमिक परिवर्तन होता है, तो कुल प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि होती है। मूल मान की तुलना में कुल प्रतिशत परिवर्तन कितना है?",
         "difficulty": "Medium"
       },
       "PCT-QL-094": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% का क्रमिक परिवर्तन होता है, तो कुल प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि होती है। मूल मान की तुलना में कुल प्रतिशत परिवर्तन कितना है?",
         "difficulty": "Medium"
       },
       "PCT-QL-095": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% का क्रमिक परिवर्तन होता है, तो कुल प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि होती है। मूल मान की तुलना में कुल प्रतिशत परिवर्तन कितना है?",
         "difficulty": "Hard"
       },
       "PCT-QL-096": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% का क्रमिक परिवर्तन होता है, तो कुल प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी होती है। मूल मान की तुलना में कुल प्रतिशत परिवर्तन कितना है?",
         "difficulty": "Easy"
       },
       "PCT-QL-097": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% का क्रमिक परिवर्तन होता है, तो कुल प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "निर्यात से {wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी होती है। मूल मान की तुलना में कुल प्रतिशत परिवर्तन कितना है?",
         "difficulty": "Easy"
       },
       "PCT-QL-098": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% का क्रमिक परिवर्तन होता है, तो कुल प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी होती है। मूल मान की तुलना में कुल प्रतिशत परिवर्तन कितना है?",
         "difficulty": "Medium"
       },
       "PCT-QL-099": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% का क्रमिक परिवर्तन होता है, तो कुल प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी होती है। मूल मान की तुलना में कुल प्रतिशत परिवर्तन कितना है?",
         "difficulty": "Medium"
       },
       "PCT-QL-100": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% का क्रमिक परिवर्तन होता है, तो कुल प्रतिशत परिवर्तन ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी होती है। मूल मान की तुलना में कुल प्रतिशत परिवर्तन कितना है?",
         "difficulty": "Hard"
       }
     }
@@ -322,63 +322,63 @@
   "PCT-CP-006": {
     "families": {
       "PCT-QL-011": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% का क्रमिक परिवर्तन होता है, तो समतुल्य एकल गुणक ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि होती है। अंतिम मान पाने के लिए मूल मान को किस संख्या से गुणा करना होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-012": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% का क्रमिक परिवर्तन होता है, तो समतुल्य एकल गुणक ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी होती है। अंतिम मान पाने के लिए मूल मान को किस संख्या से गुणा करना होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-036": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% का क्रमिक परिवर्तन होता है, तो समतुल्य एकल गुणक ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि होती है। अंतिम मान पाने के लिए मूल मान को किस संख्या से गुणा करना होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-037": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% का क्रमिक परिवर्तन होता है, तो समतुल्य एकल गुणक ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी होती है। अंतिम मान पाने के लिए मूल मान को किस संख्या से गुणा करना होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-038": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% का क्रमिक परिवर्तन होता है, तो समतुल्य एकल गुणक ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी होती है। अंतिम मान पाने के लिए मूल मान को किस संख्या से गुणा करना होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-101": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% का क्रमिक परिवर्तन होता है, तो समतुल्य एकल गुणक ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि होती है। अंतिम मान पाने के लिए मूल मान को किस संख्या से गुणा करना होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-102": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% का क्रमिक परिवर्तन होता है, तो समतुल्य एकल गुणक ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि होती है। अंतिम मान पाने के लिए मूल मान को किस संख्या से गुणा करना होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-103": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% का क्रमिक परिवर्तन होता है, तो समतुल्य एकल गुणक ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि होती है। अंतिम मान पाने के लिए मूल मान को किस संख्या से गुणा करना होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-104": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% का क्रमिक परिवर्तन होता है, तो समतुल्य एकल गुणक ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि होती है। अंतिम मान पाने के लिए मूल मान को किस संख्या से गुणा करना होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-105": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% का क्रमिक परिवर्तन होता है, तो समतुल्य एकल गुणक ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि होती है। अंतिम मान पाने के लिए मूल मान को किस संख्या से गुणा करना होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-106": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% का क्रमिक परिवर्तन होता है, तो समतुल्य एकल गुणक ज्ञात कीजिए।",
+        "template": "खुदरा {wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी होती है। अंतिम मान पाने के लिए मूल मान को किस संख्या से गुणा करना होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-107": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% का क्रमिक परिवर्तन होता है, तो समतुल्य एकल गुणक ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी होती है। अंतिम मान पाने के लिए मूल मान को किस संख्या से गुणा करना होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-108": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% का क्रमिक परिवर्तन होता है, तो समतुल्य एकल गुणक ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी होती है। अंतिम मान पाने के लिए मूल मान को किस संख्या से गुणा करना होगा?",
         "difficulty": "Medium"
       },
       "PCT-QL-109": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% का क्रमिक परिवर्तन होता है, तो समतुल्य एकल गुणक ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी होती है। अंतिम मान पाने के लिए मूल मान को किस संख्या से गुणा करना होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-110": {
-        "template": "यदि {wholeLabel} में पहले {rate1}% और फिर {rate2}% का क्रमिक परिवर्तन होता है, तो समतुल्य एकल गुणक ज्ञात कीजिए।",
+        "template": "विज्ञापन से {wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी होती है। अंतिम मान पाने के लिए मूल मान को किस संख्या से गुणा करना होगा?",
         "difficulty": "Hard"
       }
     }
@@ -386,63 +386,63 @@
   "PCT-CP-007": {
     "families": {
       "PCT-QL-013": {
-        "template": "यदि क्रमिक परिवर्तनों {rate1}% और {rate2}% के बाद अंतिम {wholeLabel} {finalValue} हो जाता है, तो मूल {wholeLabel} ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि के बाद अंतिम मान {finalValue} है। प्रारंभिक मान क्या था?",
         "difficulty": "Medium"
       },
       "PCT-QL-014": {
-        "template": "यदि क्रमिक परिवर्तनों {rate1}% और {rate2}% के बाद अंतिम {wholeLabel} {finalValue} हो जाता है, तो मूल {wholeLabel} ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी के बाद अंतिम मान {finalValue} है। प्रारंभिक मान क्या था?",
         "difficulty": "Medium"
       },
       "PCT-QL-039": {
-        "template": "यदि क्रमिक परिवर्तनों {rate1}% और {rate2}% के बाद अंतिम {wholeLabel} {finalValue} हो जाता है, तो मूल {wholeLabel} ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि के बाद अंतिम मान {finalValue} है। प्रारंभिक मान क्या था?",
         "difficulty": "Medium"
       },
       "PCT-QL-040": {
-        "template": "यदि क्रमिक परिवर्तनों {rate1}% और {rate2}% के बाद अंतिम {wholeLabel} {finalValue} हो जाता है, तो मूल {wholeLabel} ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी के बाद अंतिम मान {finalValue} है। प्रारंभिक मान क्या था?",
         "difficulty": "Hard"
       },
       "PCT-QL-041": {
-        "template": "यदि क्रमिक परिवर्तनों {rate1}% और {rate2}% के बाद अंतिम {wholeLabel} {finalValue} हो जाता है, तो मूल {wholeLabel} ज्ञात कीजिए।",
+        "template": "{wholeLabel} की संख्या में पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी के बाद अंतिम मान {finalValue} है। प्रारंभिक मान क्या था?",
         "difficulty": "Hard"
       },
       "PCT-QL-111": {
-        "template": "यदि क्रमिक परिवर्तनों {rate1}% और {rate2}% के बाद अंतिम {wholeLabel} {finalValue} हो जाता है, तो मूल {wholeLabel} ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि के बाद अंतिम मान {finalValue} है। प्रारंभिक मान क्या था?",
         "difficulty": "Medium"
       },
       "PCT-QL-112": {
-        "template": "यदि क्रमिक परिवर्तनों {rate1}% और {rate2}% के बाद अंतिम {wholeLabel} {finalValue} हो जाता है, तो मूल {wholeLabel} ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि के बाद अंतिम मान {finalValue} है। प्रारंभिक मान क्या था?",
         "difficulty": "Medium"
       },
       "PCT-QL-113": {
-        "template": "यदि क्रमिक परिवर्तनों {rate1}% और {rate2}% के बाद अंतिम {wholeLabel} {finalValue} हो जाता है, तो मूल {wholeLabel} ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि के बाद अंतिम मान {finalValue} है। प्रारंभिक मान क्या था?",
         "difficulty": "Medium"
       },
       "PCT-QL-114": {
-        "template": "यदि क्रमिक परिवर्तनों {rate1}% और {rate2}% के बाद अंतिम {wholeLabel} {finalValue} हो जाता है, तो मूल {wholeLabel} ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि के बाद अंतिम मान {finalValue} है। प्रारंभिक मान क्या था?",
         "difficulty": "Hard"
       },
       "PCT-QL-115": {
-        "template": "यदि क्रमिक परिवर्तनों {rate1}% और {rate2}% के बाद अंतिम {wholeLabel} {finalValue} हो जाता है, तो मूल {wholeLabel} ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि के बाद अंतिम मान {finalValue} है। प्रारंभिक मान क्या था?",
         "difficulty": "Hard"
       },
       "PCT-QL-116": {
-        "template": "यदि क्रमिक परिवर्तनों {rate1}% और {rate2}% के बाद अंतिम {wholeLabel} {finalValue} हो जाता है, तो मूल {wholeLabel} ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी के बाद अंतिम मान {finalValue} है। प्रारंभिक मान क्या था?",
         "difficulty": "Medium"
       },
       "PCT-QL-117": {
-        "template": "यदि क्रमिक परिवर्तनों {rate1}% और {rate2}% के बाद अंतिम {wholeLabel} {finalValue} हो जाता है, तो मूल {wholeLabel} ज्ञात कीजिए।",
+        "template": "आरंभिक {wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी के बाद अंतिम मान {finalValue} है। प्रारंभिक मान क्या था?",
         "difficulty": "Medium"
       },
       "PCT-QL-118": {
-        "template": "यदि क्रमिक परिवर्तनों {rate1}% और {rate2}% के बाद अंतिम {wholeLabel} {finalValue} हो जाता है, तो मूल {wholeLabel} ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी के बाद अंतिम मान {finalValue} है। प्रारंभिक मान क्या था?",
         "difficulty": "Medium"
       },
       "PCT-QL-119": {
-        "template": "यदि क्रमिक परिवर्तनों {rate1}% और {rate2}% के बाद अंतिम {wholeLabel} {finalValue} हो जाता है, तो मूल {wholeLabel} ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी के बाद अंतिम मान {finalValue} है। प्रारंभिक मान क्या था?",
         "difficulty": "Hard"
       },
       "PCT-QL-120": {
-        "template": "यदि क्रमिक परिवर्तनों {rate1}% और {rate2}% के बाद अंतिम {wholeLabel} {finalValue} हो जाता है, तो मूल {wholeLabel} ज्ञात कीजिए।",
+        "template": "{wholeLabel} में पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी के बाद अंतिम मान {finalValue} है। प्रारंभिक मान क्या था?",
         "difficulty": "Hard"
       }
     }
@@ -450,63 +450,63 @@
   "PCT-CP-008": {
     "families": {
       "PCT-QL-015": {
-        "template": "{labelA} {originalA} था और उसमें क्रमशः {rateA1}% तथा {rateA2}% परिवर्तन हुआ। {labelB} {originalB} था और उसमें क्रमशः {rateB1}% तथा {rateB2}% परिवर्तन हुआ। उनके अंतिम मानों का अंतर ज्ञात कीजिए।",
+        "template": "आरंभ में {labelA} और {labelB} के मान क्रमशः {originalA} और {originalB} हैं। {labelA} में पहले {rateA1}% की वृद्धि और फिर {rateA2}% की वृद्धि होती है। {labelB} में पहले {rateB1}% की वृद्धि और फिर {rateB2}% की वृद्धि होती है। दोनों के अंतिम मानों में कितना अंतर है?",
         "difficulty": "Hard"
       },
       "PCT-QL-016": {
-        "template": "{labelA} {valuePrefix}{originalA} था और उसमें क्रमशः {rateA1}% तथा {rateA2}% परिवर्तन हुआ। {labelB} {valuePrefix}{originalB} था और उसमें क्रमशः {rateB1}% तथा {rateB2}% परिवर्तन हुआ। उनके अंतिम मानों का अंतर ज्ञात कीजिए।",
+        "template": "आरंभ में {labelA} और {labelB} के मान क्रमशः {valuePrefix}{originalA} और {valuePrefix}{originalB} हैं। {labelA} में पहले {rateA1}% की वृद्धि और फिर {rateA2}% की कमी होती है। {labelB} में पहले {rateB1}% की वृद्धि और फिर {rateB2}% की वृद्धि होती है। दोनों के अंतिम मानों में कितना अंतर है?",
         "difficulty": "Hard"
       },
       "PCT-QL-042": {
-        "template": "{labelA} {originalA} था और उसमें क्रमशः {rateA1}% तथा {rateA2}% परिवर्तन हुआ। {labelB} {originalB} था और उसमें क्रमशः {rateB1}% तथा {rateB2}% परिवर्तन हुआ। उनके अंतिम मानों का अंतर ज्ञात कीजिए।",
+        "template": "आरंभ में {labelA} और {labelB} के मान क्रमशः {originalA} और {originalB} हैं। {labelA} में पहले {rateA1}% की वृद्धि और फिर {rateA2}% की वृद्धि होती है। {labelB} में पहले {rateB1}% की वृद्धि और फिर {rateB2}% की वृद्धि होती है। दोनों के अंतिम मानों में कितना अंतर है?",
         "difficulty": "Hard"
       },
       "PCT-QL-043": {
-        "template": "{labelA} {originalA} था और उसमें क्रमशः {rateA1}% तथा {rateA2}% परिवर्तन हुआ। {labelB} {originalB} था और उसमें क्रमशः {rateB1}% तथा {rateB2}% परिवर्तन हुआ। उनके अंतिम मानों का अंतर ज्ञात कीजिए।",
+        "template": "आरंभ में {labelA} और {labelB} के मान क्रमशः {valuePrefix}{originalA} और {valuePrefix}{originalB} हैं। {labelA} में पहले {rateA1}% की वृद्धि और फिर {rateA2}% की कमी होती है। {labelB} में पहले {rateB1}% की वृद्धि और फिर {rateB2}% की वृद्धि होती है। दोनों के अंतिम मानों में कितना अंतर है?",
         "difficulty": "Hard"
       },
       "PCT-QL-044": {
-        "template": "{labelA} {originalA} था और उसमें क्रमशः {rateA1}% तथा {rateA2}% परिवर्तन हुआ। {labelB} {originalB} था और उसमें क्रमशः {rateB1}% तथा {rateB2}% परिवर्तन हुआ। उनके अंतिम मानों का अंतर ज्ञात कीजिए।",
+        "template": "आरंभ में {labelA} और {labelB} के मान क्रमशः {valuePrefix}{originalA} और {valuePrefix}{originalB} हैं। {labelA} में पहले {rateA1}% की वृद्धि और फिर {rateA2}% की कमी होती है। {labelB} में पहले {rateB1}% की वृद्धि और फिर {rateB2}% की वृद्धि होती है। दोनों के अंतिम मानों में कितना अंतर है?",
         "difficulty": "Hard"
       },
       "PCT-QL-121": {
-        "template": "{labelA} {originalA} था और उसमें क्रमशः {rateA1}% तथा {rateA2}% परिवर्तन हुआ। {labelB} {originalB} था और उसमें क्रमशः {rateB1}% तथा {rateB2}% परिवर्तन हुआ। उनके अंतिम मानों का अंतर ज्ञात कीजिए।",
+        "template": "आरंभ में {labelA} और {labelB} के मान क्रमशः {originalA} और {originalB} हैं। {labelA} में पहले {rateA1}% की वृद्धि और फिर {rateA2}% की वृद्धि होती है। {labelB} में पहले {rateB1}% की वृद्धि और फिर {rateB2}% की वृद्धि होती है। दोनों के अंतिम मानों में कितना अंतर है?",
         "difficulty": "Hard"
       },
       "PCT-QL-122": {
-        "template": "{labelA} {originalA} था और उसमें क्रमशः {rateA1}% तथा {rateA2}% परिवर्तन हुआ। {labelB} {originalB} था और उसमें क्रमशः {rateB1}% तथा {rateB2}% परिवर्तन हुआ। उनके अंतिम मानों का अंतर ज्ञात कीजिए।",
+        "template": "आरंभ में {labelA} और {labelB} के मान क्रमशः {originalA} और {originalB} हैं। {labelA} में पहले {rateA1}% की वृद्धि और फिर {rateA2}% की वृद्धि होती है। {labelB} में पहले {rateB1}% की वृद्धि और फिर {rateB2}% की वृद्धि होती है। दोनों के अंतिम मानों में कितना अंतर है?",
         "difficulty": "Hard"
       },
       "PCT-QL-123": {
-        "template": "{labelA} {originalA} था और उसमें क्रमशः {rateA1}% तथा {rateA2}% परिवर्तन हुआ। {labelB} {originalB} था और उसमें क्रमशः {rateB1}% तथा {rateB2}% परिवर्तन हुआ। उनके अंतिम मानों का अंतर ज्ञात कीजिए।",
+        "template": "आरंभ में {labelA} और {labelB} के मान क्रमशः {originalA} और {originalB} हैं। {labelA} में पहले {rateA1}% की वृद्धि और फिर {rateA2}% की वृद्धि होती है। {labelB} में पहले {rateB1}% की वृद्धि और फिर {rateB2}% की वृद्धि होती है। दोनों के अंतिम मानों में कितना अंतर है?",
         "difficulty": "Hard"
       },
       "PCT-QL-124": {
-        "template": "{labelA} {originalA} था और उसमें क्रमशः {rateA1}% तथा {rateA2}% परिवर्तन हुआ। {labelB} {originalB} था और उसमें क्रमशः {rateB1}% तथा {rateB2}% परिवर्तन हुआ। उनके अंतिम मानों का अंतर ज्ञात कीजिए।",
+        "template": "आरंभ में {labelA} और {labelB} के मान क्रमशः {originalA} और {originalB} हैं। {labelA} में पहले {rateA1}% की वृद्धि और फिर {rateA2}% की वृद्धि होती है। {labelB} में पहले {rateB1}% की वृद्धि और फिर {rateB2}% की वृद्धि होती है। दोनों के अंतिम मानों में कितना अंतर है?",
         "difficulty": "Hard"
       },
       "PCT-QL-125": {
-        "template": "{labelA} {originalA} था और उसमें क्रमशः {rateA1}% तथा {rateA2}% परिवर्तन हुआ। {labelB} {originalB} था और उसमें क्रमशः {rateB1}% तथा {rateB2}% परिवर्तन हुआ। उनके अंतिम मानों का अंतर ज्ञात कीजिए।",
+        "template": "आरंभ में {labelA} और {labelB} के मान क्रमशः {originalA} और {originalB} हैं। {labelA} में पहले {rateA1}% की वृद्धि और फिर {rateA2}% की वृद्धि होती है। {labelB} में पहले {rateB1}% की वृद्धि और फिर {rateB2}% की वृद्धि होती है। दोनों के अंतिम मानों में कितना अंतर है?",
         "difficulty": "Hard"
       },
       "PCT-QL-126": {
-        "template": "{labelA} {valuePrefix}{originalA} था और उसमें क्रमशः {rateA1}% तथा {rateA2}% परिवर्तन हुआ। {labelB} {valuePrefix}{originalB} था और उसमें क्रमशः {rateB1}% तथा {rateB2}% परिवर्तन हुआ। उनके अंतिम मानों का अंतर ज्ञात कीजिए।",
+        "template": "एक सॉफ्टवेयर कंपनी में आरंभ में {labelA} और {labelB} के मान क्रमशः {valuePrefix}{originalA} और {valuePrefix}{originalB} हैं। {labelA} में पहले {rateA1}% की वृद्धि और फिर {rateA2}% की कमी होती है। {labelB} में पहले {rateB1}% की वृद्धि और फिर {rateB2}% की वृद्धि होती है। दोनों के अंतिम मानों में कितना अंतर है?",
         "difficulty": "Hard"
       },
       "PCT-QL-127": {
-        "template": "{labelA} {valuePrefix}{originalA} था और उसमें क्रमशः {rateA1}% तथा {rateA2}% परिवर्तन हुआ। {labelB} {valuePrefix}{originalB} था और उसमें क्रमशः {rateB1}% तथा {rateB2}% परिवर्तन हुआ। उनके अंतिम मानों का अंतर ज्ञात कीजिए।",
+        "template": "एक व्यापार मेले में आरंभ में {labelA} और {labelB} के मान क्रमशः {valuePrefix}{originalA} और {valuePrefix}{originalB} हैं। {labelA} में पहले {rateA1}% की वृद्धि और फिर {rateA2}% की कमी होती है। {labelB} में पहले {rateB1}% की वृद्धि और फिर {rateB2}% की वृद्धि होती है। दोनों के अंतिम मानों में कितना अंतर है?",
         "difficulty": "Hard"
       },
       "PCT-QL-128": {
-        "template": "{labelA} {valuePrefix}{originalA} था और उसमें क्रमशः {rateA1}% तथा {rateA2}% परिवर्तन हुआ। {labelB} {valuePrefix}{originalB} था और उसमें क्रमशः {rateB1}% तथा {rateB2}% परिवर्तन हुआ। उनके अंतिम मानों का अंतर ज्ञात कीजिए।",
+        "template": "आरंभ में {labelA} और {labelB} के मान क्रमशः {valuePrefix}{originalA} और {valuePrefix}{originalB} हैं। {labelA} में पहले {rateA1}% की वृद्धि और फिर {rateA2}% की कमी होती है। {labelB} में पहले {rateB1}% की वृद्धि और फिर {rateB2}% की वृद्धि होती है। दोनों के अंतिम मानों में कितना अंतर है?",
         "difficulty": "Hard"
       },
       "PCT-QL-129": {
-        "template": "{labelA} {valuePrefix}{originalA} था और उसमें क्रमशः {rateA1}% तथा {rateA2}% परिवर्तन हुआ। {labelB} {valuePrefix}{originalB} था और उसमें क्रमशः {rateB1}% तथा {rateB2}% परिवर्तन हुआ। उनके अंतिम मानों का अंतर ज्ञात कीजिए।",
+        "template": "आरंभ में {labelA} और {labelB} के मान क्रमशः {valuePrefix}{originalA} और {valuePrefix}{originalB} हैं। {labelA} में पहले {rateA1}% की वृद्धि और फिर {rateA2}% की कमी होती है। {labelB} में पहले {rateB1}% की वृद्धि और फिर {rateB2}% की वृद्धि होती है। दोनों के अंतिम मानों में कितना अंतर है?",
         "difficulty": "Hard"
       },
       "PCT-QL-130": {
-        "template": "{labelA} {valuePrefix}{originalA} था और उसमें क्रमशः {rateA1}% तथा {rateA2}% परिवर्तन हुआ। {labelB} {valuePrefix}{originalB} था और उसमें क्रमशः {rateB1}% तथा {rateB2}% परिवर्तन हुआ। उनके अंतिम मानों का अंतर ज्ञात कीजिए।",
+        "template": "आरंभ में {labelA} और {labelB} के मान क्रमशः {valuePrefix}{originalA} और {valuePrefix}{originalB} हैं। {labelA} में पहले {rateA1}% की वृद्धि और फिर {rateA2}% की कमी होती है। {labelB} में पहले {rateB1}% की वृद्धि और फिर {rateB2}% की वृद्धि होती है। दोनों के अंतिम मानों में कितना अंतर है?",
         "difficulty": "Hard"
       }
     }
@@ -514,63 +514,63 @@
   "PCT-CP-009": {
     "families": {
       "PCT-QL-017": {
-        "template": "एक {wholeLabel} {originalValue} था। यह {rate1}% बढ़ा, फिर {rate2}% बढ़ा, और अंत में {rate3}% घटा। अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि और फिर {rate3}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-018": {
-        "template": "एक {wholeLabel} {originalValue} था। यह {rate1}% बढ़ा, फिर {rate2}% बढ़ा, फिर {rate3}% घटा, और अंत में {rate4}% बढ़ा। अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि और फिर {rate3}% की कमी और फिर {rate4}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-045": {
-        "template": "एक {wholeLabel} {originalValue} था। यह {rate1}% बढ़ा, फिर {rate2}% बढ़ा, और अंत में {rate3}% घटा। अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि और फिर {rate3}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-046": {
-        "template": "एक {wholeLabel} {originalValue} था। यह {rate1}% बढ़ा, फिर {rate2}% बढ़ा, फिर {rate3}% घटा, और अंत में {rate4}% बढ़ा। अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि और फिर {rate3}% की कमी और फिर {rate4}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-047": {
-        "template": "एक {wholeLabel} {originalValue} था। यह {rate1}% बढ़ा, फिर {rate2}% बढ़ा, फिर {rate3}% घटा, और अंत में {rate4}% बढ़ा। अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि और फिर {rate3}% की कमी और फिर {rate4}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-131": {
-        "template": "एक {wholeLabel} {originalValue} था। यह {rate1}% बढ़ा, फिर {rate2}% बढ़ा, और अंत में {rate3}% घटा। अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में मासिक {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि और फिर {rate3}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-132": {
-        "template": "एक {wholeLabel} {originalValue} था। यह {rate1}% बढ़ा, फिर {rate2}% बढ़ा, और अंत में {rate3}% घटा। अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि और फिर {rate3}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-133": {
-        "template": "एक {wholeLabel} {originalValue} था। यह {rate1}% बढ़ा, फिर {rate2}% बढ़ा, और अंत में {rate3}% घटा। अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि और फिर {rate3}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-134": {
-        "template": "एक {wholeLabel} {originalValue} था। यह {rate1}% बढ़ा, फिर {rate2}% बढ़ा, और अंत में {rate3}% घटा। अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि और फिर {rate3}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-135": {
-        "template": "एक {wholeLabel} {originalValue} था। यह {rate1}% बढ़ा, फिर {rate2}% बढ़ा, और अंत में {rate3}% घटा। अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि और फिर {rate3}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-136": {
-        "template": "एक {wholeLabel} {originalValue} था। यह {rate1}% बढ़ा, फिर {rate2}% बढ़ा, फिर {rate3}% घटा, और अंत में {rate4}% बढ़ा। अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि और फिर {rate3}% की कमी और फिर {rate4}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-137": {
-        "template": "एक {wholeLabel} {originalValue} था। यह {rate1}% बढ़ा, फिर {rate2}% बढ़ा, फिर {rate3}% घटा, और अंत में {rate4}% बढ़ा। अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में गोदाम का {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि और फिर {rate3}% की कमी और फिर {rate4}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-138": {
-        "template": "एक {wholeLabel} {originalValue} था। यह {rate1}% बढ़ा, फिर {rate2}% बढ़ा, फिर {rate3}% घटा, और अंत में {rate4}% बढ़ा। अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में थोक {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि और फिर {rate3}% की कमी और फिर {rate4}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-139": {
-        "template": "एक {wholeLabel} {originalValue} था। यह {rate1}% बढ़ा, फिर {rate2}% बढ़ा, फिर {rate3}% घटा, और अंत में {rate4}% बढ़ा। अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि और फिर {rate3}% की कमी और फिर {rate4}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-140": {
-        "template": "एक {wholeLabel} {originalValue} था। यह {rate1}% बढ़ा, फिर {rate2}% बढ़ा, फिर {rate3}% घटा, और अंत में {rate4}% बढ़ा। अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि और फिर {rate3}% की कमी और फिर {rate4}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       }
     }
@@ -578,63 +578,63 @@
   "PCT-CP-010": {
     "families": {
       "PCT-QL-019": {
-        "template": "एक {wholeLabel} {originalValue} था। यह {rate1}% बढ़ा, फिर {rate2}% घटा, और फिर {rate3}% बढ़ा। अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी और फिर {rate3}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-020": {
-        "template": "एक {wholeLabel} {valuePrefix}{originalValue} था। यह {rate1}% बढ़ा, फिर {rate2}% बढ़ा, और अंत में {rate3}% घटा। अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {valuePrefix}{originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि और फिर {rate3}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-048": {
-        "template": "एक {wholeLabel} {originalValue} था। यह {rate1}% बढ़ा, फिर {rate2}% घटा, और फिर {rate3}% बढ़ा। अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी और फिर {rate3}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-049": {
-        "template": "एक {wholeLabel} {originalValue} था। यह {rate1}% बढ़ा, फिर {rate2}% घटा, और फिर {rate3}% बढ़ा। अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी और फिर {rate3}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-050": {
-        "template": "एक {wholeLabel} {originalValue} था। यह {rate1}% बढ़ा, फिर {rate2}% घटा, और फिर {rate3}% बढ़ा। अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {valuePrefix}{originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि और फिर {rate3}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-141": {
-        "template": "एक नगर में {originalValue} {wholeLabel} थे। यदि संख्या {rate1}% बढ़ती है, {rate2}% घटती है, और फिर {rate3}% बढ़ती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी और फिर {rate3}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-142": {
-        "template": "एक विद्यालय में {originalValue} {wholeLabel} थे। {rate1}% वृद्धि, {rate2}% कमी और फिर {rate3}% वृद्धि के बाद अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी और फिर {rate3}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-143": {
-        "template": "एक गोदाम में {originalValue} {wholeLabel} रखे थे। यदि भंडार {rate1}% बढ़ता है, {rate2}% घटता है, और फिर {rate3}% बढ़ता है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी और फिर {rate3}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-144": {
-        "template": "एक मार्ग पर {originalValue} {wholeLabel} थे। यदि संख्या {rate1}% बढ़ती है, {rate2}% घटती है, और फिर {rate3}% बढ़ती है, तो अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी और फिर {rate3}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-145": {
-        "template": "एक संयंत्र ने {originalValue} {wholeLabel} बनाए। उत्पादन {rate1}% बढ़ता है, {rate2}% घटता है, और फिर {rate3}% बढ़ता है। अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} की संख्या {originalValue} इकाइयाँ है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की कमी और फिर {rate3}% की वृद्धि होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-146": {
-        "template": "एक {wholeLabel} {valuePrefix}{originalValue} था। यह {rate1}% बढ़ा, फिर {rate2}% बढ़ा, और अंत में {rate3}% घटा। अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में तिमाही {wholeLabel} {valuePrefix}{originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि और फिर {rate3}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-147": {
-        "template": "एक {wholeLabel} {valuePrefix}{originalValue} था। यह {rate1}% बढ़ा, फिर {rate2}% बढ़ा, और अंत में {rate3}% घटा। अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {valuePrefix}{originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि और फिर {rate3}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-148": {
-        "template": "एक {wholeLabel} {valuePrefix}{originalValue} था। यह {rate1}% बढ़ा, फिर {rate2}% बढ़ा, और अंत में {rate3}% घटा। अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {valuePrefix}{originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि और फिर {rate3}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-149": {
-        "template": "एक {wholeLabel} {valuePrefix}{originalValue} था। यह {rate1}% बढ़ा, फिर {rate2}% बढ़ा, और अंत में {rate3}% घटा। अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में {wholeLabel} {valuePrefix}{originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि और फिर {rate3}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       },
       "PCT-QL-150": {
-        "template": "एक {wholeLabel} {valuePrefix}{originalValue} था। यह {rate1}% बढ़ा, फिर {rate2}% बढ़ा, और अंत में {rate3}% घटा। अंतिम {wholeLabel} ज्ञात कीजिए।",
+        "template": "शुरू में टिकटों से {wholeLabel} {valuePrefix}{originalValue} है। इसमें पहले {rate1}% की वृद्धि और फिर {rate2}% की वृद्धि और फिर {rate3}% की कमी होती है। अंतिम मान क्या होगा?",
         "difficulty": "Hard"
       }
     }

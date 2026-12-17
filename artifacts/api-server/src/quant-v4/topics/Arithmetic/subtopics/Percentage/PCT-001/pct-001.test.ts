@@ -131,7 +131,7 @@ for (const difficulty of ["Easy", "Medium", "Hard"]) assert.equal(seenDifficulty
 
 const duplicateCount = [...seenQuestions.values()].reduce((sum, count) => sum + Math.max(0, count - 1), 0);
 const duplicateRate = duplicateCount / 1000;
-assert.ok(duplicateRate < 0.75, `Duplicate rate too high: ${duplicateRate}`);
+assert.ok(duplicateRate < 0.10, `Duplicate rate too high: ${duplicateRate}`);
 
 const localizedCpIds = cpIds.filter(
   (cpId) =>
@@ -177,5 +177,47 @@ assert.equal(audit.validationFailures, 0);
 assert.equal(audit.renderFailures, 0);
 assert.equal(audit.solverFailures, 0);
 assert.equal(audit.unusedEsIds.length, 0);
+
+// A narrow set of outputs can pass the chapter-wide duplication check.
+const winnerRates = new Set<number>();
+for (let i = 0; i < 48; i++) {
+  const seed = `pct-realism:${i}`;
+  const sample = (cp: Pct001CanonicalProblemId, id: string) =>
+    runPct001Pipeline(cp, { seed, questionLanguageId: "PCT-QL-" + id });
+  const election = sample("PCT-CP-005", "038");
+  const rate = Number(election.parameters.variables.percentageRate);
+  const votes = Number(election.solver.numericAnswer);
+  winnerRates.add(rate);
+  assert(rate > 50 && rate < 100);
+  assert.equal(votes * (2 * rate - 100), Number(election.parameters.variables.voteDifference) * 100);
+  const invalid = sample("PCT-CP-005", "039");
+  const { rate1, rate2, voteDifference } = invalid.parameters.variables;
+  const validVotes = Number(invalid.solver.numericAnswer) * (100 - Number(rate1)) / 100;
+  const winningVotes = validVotes * Number(rate2) / 100;
+  assert(Number.isInteger(validVotes) && Number.isInteger(winningVotes));
+  assert.equal(2 * winningVotes - validVotes, Number(voteDifference));
+  for (const id of ["241", "441"]) {
+    const group = sample("PCT-CP-005", id);
+    const size = Number(group.solver.numericAnswer);
+    assert(Number.isInteger(size) && size >= 20 && size <= 60);
+    assert.equal(size * (100 - Number(group.parameters.variables.rate1)), 100 * Number(group.parameters.variables.value));
+  }
+  for (const id of ["024", "124", "224", "424"]) {
+    const growth = sample("PCT-CP-003", id);
+    const { initialValue, percentageRate } = growth.parameters.variables;
+    const firstYear = Number(initialValue) * (100 + Number(percentageRate)) / 100;
+    assert(Number.isInteger(firstYear));
+    assert.equal(firstYear * (100 + Number(percentageRate)), 100 * Number(growth.solver.numericAnswer));
+  }
+  const days = sample("PCT-CP-001", "1704").parameters.variables;
+  assert(Number(days.baseValue) <= 250 && Number(days.value) <= Number(days.baseValue));
+  const students = sample("PCT-CP-001", "602");
+  assert(Number(students.parameters.variables.baseValue) <= 60);
+  assert(Number.isInteger(students.solver.numericAnswer));
+  const marks = sample("PCT-CP-002", "117");
+  assert.notEqual(marks.parameters.variables.rate1, marks.parameters.variables.rate2);
+  assert(Number.isInteger(marks.solver.numericAnswer));
+}
+assert(winnerRates.size >= 6, "Too few distinct winning shares");
 
 console.log(`PCT-001 multilingual completion test passed. Duplicate rate: ${(duplicateRate * 100).toFixed(2)}%.`);

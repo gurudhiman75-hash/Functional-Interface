@@ -1,3 +1,4 @@
+import { subgroupTotal, compatibleCount } from "../../discrete-counts";
 import {
   getAnswerType,
   getQuestionLanguageIds,
@@ -81,6 +82,11 @@ function constrainDiscreteCountVariables(
   variables: Pct003Variables,
   seed: string,
 ): Pct003Variables {
+  if (typeof variables.totalValue === "number" && typeof variables.partRate === "number") {
+    const totalValue = subgroupTotal(variables.totalValue, variables.partRate,
+      Number(variables.partIncreaseRate), Number(variables.otherIncreaseRate));
+    return { ...variables, totalValue };
+  }
   const wholeLabel = String(variables.wholeLabel ?? "");
   if (!isDiscreteCountLabel(wholeLabel)) {
     return variables;
@@ -617,6 +623,12 @@ export function generatePct003Parameters(cpId: Pct003CanonicalProblemId, input: 
   const answerType = getAnswerType(cpId, questionLanguageId);
   const requiredVariables = getRequiredVariables(cpId, questionLanguageId);
   const variables = createVariables(questionLanguageId, resolvedDifficulty, seed, language);
+
+  if (answerType === "COUNT" && typeof variables.originalValue === "number"
+      && typeof variables.rate1 === "number" && typeof variables.rate2 === "number") {
+    const first = 1 + variables.rate1 / 100;
+    variables.originalValue = compatibleCount(variables.originalValue, [first, first * (1 + variables.rate2 / 100)]);
+  }
 
   for (const requiredVariable of requiredVariables) {
     if (!Object.hasOwn(variables, requiredVariable)) {

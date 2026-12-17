@@ -109,6 +109,13 @@ function normalizeMathLiteral(value: string) {
 }
 
 function contextText(context?: QuantV4OptionGenerationContext) {
+  // Percentage labels and stems are localized. Use the shared mathematical
+  // task to classify options so every translation gets the same choices.
+  if (context?.packageId?.startsWith("PCT-")) {
+    const task = context.taskKind ?? "";
+    const bounded = /^(percentageIncreaseInParts|componentWiseDecrease|percentageFromPartAndWhole|differenceBetweenPercentageParts|ratioToPercentage|complementaryPercentage|missingPercentage|alloyComplement|dilutedPercent)$/i.test(task);
+    return [task, context.answerType, bounded ? "share" : ""].join(" ").toLowerCase();
+  }
   return [
     context?.packageId,
     context?.archetypeId,
@@ -793,6 +800,29 @@ function symbolicDistractors(
   const value = answer.display ?? answer.value;
   if (!value) return ["0", "1", "2"];
 
+  // Preserve the order of the comparison distractors in all three languages.
+  if (context?.packageId === "PCT-006" || context?.packageId === "PCT-007") {
+    const points = value.match(/(प्रतिशत-बिंदु|ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ)/u);
+    if (points && value.includes("%")) {
+      const join = points[0] === "प्रतिशत-बिंदु" ? "और" : "ਅਤੇ";
+      const english = value.replace(points[0], "percentage points").replace(join, "and");
+      return percentagePointDistractors(english).map(choice =>
+        choice.replace("percentage points", points[0]).replace("and", join));
+    }
+    const native = value.match(/(अधिक|कम|ਵੱਧ|ਘੱਟ) (?:है|ਹੈ)/u);
+    const amount = value.match(/[\d,]+(?:\.\d+)?(?=%)|\d[\d,]*(?:\.\d+)?/u);
+    if (native && amount && /अंतर|ਅੰਤਰ|%/u.test(value)) {
+      const opposite: Record<string, string> = { अधिक: "कम", कम: "अधिक", ਵੱਧ: "ਘੱਟ", ਘੱਟ: "ਵੱਧ" };
+      const number = Number(amount[0].replace(/,/g, ""));
+      const step = !value.includes("%") && number >= 100 ? (number >= 1000 ? 500 : 50) : number >= 10 ? 5 : 1;
+      const alternative = (n: number) => value.replace(amount[0], formatNumber(n, inferOptionPrecision(amount[0])));
+      return [
+        value.replace(native[1]!, opposite[native[1]!]!),
+        alternative(number + step),
+        alternative(Math.max(0, number - step)),
+      ];
+    }
+  }
   const percentagePointOptions = percentagePointDistractors(value);
   if (percentagePointOptions.length) {
     return percentagePointOptions;
@@ -868,6 +898,25 @@ function distractorsFor(
   answer: QuantV4CanonicalAnswer,
   context?: QuantV4OptionGenerationContext,
 ) {
+  if (context?.packageId === "PCT-006" || context?.packageId === "PCT-007") {
+    const display = answer.display ?? renderQuantV4Answer(answer);
+    const points = display.match(/^(\d+) (percentage points|प्रतिशत-बिंदु|ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ)$/u);
+    if (points) {
+      const current = Number(points[1]);
+      return [current + 1, current - 1, current + 2].map(n => n + " " + points[2]);
+    }
+    // An equality answer must not compete with a translated "Both are equal".
+    const equal = display.replace(/^(?:परिवर्तन के बाद |ਬਦਲਾਅ ਤੋਂ ਬਾਅਦ )/u, "").replace("are equal after the change.", "are equal.").match(/^(.+?) (and|और|ਅਤੇ) (.+?) (?:are equal\.|बराबर हैं।|ਬਰਾਬਰ ਹਨ।)$/u);
+    if (equal) {
+      const [, left, join, right] = equal;
+      return [10, -10, 5].map(rate => {
+        const n = Math.abs(rate);
+        if (join === "और") return `${left}, ${right} से ${n}% ${rate > 0 ? "अधिक" : "कम"} है।`;
+        if (join === "ਅਤੇ") return `${left}, ${right} ਨਾਲੋਂ ${n}% ${rate > 0 ? "ਵੱਧ" : "ਘੱਟ"} ਹੈ।`;
+        return `${left} is ${n}% ${rate > 0 ? "more" : "less"} than ${right}.`;
+      });
+    }
+  }
   switch (answer.kind) {
     case "integer":
     case "decimal":
@@ -1005,6 +1054,14 @@ export function buildQuantV4AnswerOptions(
   // A distractor must never be an alternative rendering of the correct answer.
   // Compare canonical answer identity before the existing display deduplication.
   const addWrongOption = (option: string) => {
+    if (input.context?.packageId === "PCT-001" && input.context.taskKind === "percentToFraction") {
+      const fraction = inferSimpleCanonicalDistractorBase(normalizeQuantV4Answer(option));
+      if (fraction?.kind === "fraction" && generated.some(existing => {
+        const previous = inferSimpleCanonicalDistractorBase(normalizeQuantV4Answer(existing));
+        return previous?.kind === "fraction" &&
+          previous.numerator * fraction.denominator === fraction.numerator * previous.denominator;
+      })) return;
+    }
     if (correctIndexFromCanonical([option], canonicalAnswer) !== 0) addUnique(generated, option);
   };
   for (const option of filteredExistingOptions) addWrongOption(option);
@@ -1025,6 +1082,19 @@ export function buildQuantV4AnswerOptions(
     }
     fallbackOffset++;
     fallbackGuard++;
+  }
+
+  // A zero net change already means that the starting and final values
+  // are equal. Keep the remaining choices numeric for small signed changes.
+  if (generated.length < desiredCount && /^PCT-00[15]$/.test(input.context?.packageId ?? "")) {
+    const base = inferSimpleCanonicalDistractorBase(canonicalAnswer);
+    if (base?.kind === "percentage") {
+      for (const offset of [2, 3, 4, 5]) {
+        if (generated.length >= desiredCount) break;
+        const option = formatLike(base, base.value + offset);
+        if (!isWeakGeneratedOption(option, canonicalAnswer, input.context)) addWrongOption(option);
+      }
+    }
   }
 
   for (const option of [

@@ -34,7 +34,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-054": {
-        "template": "ਇੱਕ ਰੇਲ ਡੱਬੇ ਵਿੱਚ {wholeLabel} ਦਾ {knownRate}% {partLabel} ਵਿੱਚ ਯਾਤਰਾ ਕਰ ਰਿਹਾ ਸੀ। ਜੇ ਉਨ੍ਹਾਂ ਦੀ ਗਿਣਤੀ {knownValue} ਸੀ, ਤਾਂ ਕੁੱਲ {wholeLabel} ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਰੇਲਗੱਡੀ ਵਿੱਚ {knownValue} {wholeLabel} {partLabel} ਵਿੱਚ ਸਫ਼ਰ ਕਰ ਰਹੇ ਸਨ। ਇਹ ਕੁੱਲ ਯਾਤਰੀਆਂ ਦਾ {knownRate}% ਸਨ। ਗੱਡੀ ਵਿੱਚ ਕੁੱਲ ਕਿੰਨੇ ਯਾਤਰੀ ਸਨ?",
         "difficulty": "Medium"
       },
       "PCT-QL-055": {
@@ -74,11 +74,11 @@
         "difficulty": "Medium"
       },
       "PCT-QL-024": {
-        "template": "{wholeLabel} ਦਾ {knownRate}% {knownValue} ਹੈ। ਉਸੇ {wholeLabel} ਦੇ {targetRate}% ਨਾਲ ਸੰਬੰਧਤ ਰਕਮ ਪਤਾ ਕਰੋ।",
+        "template": "{wholeLabel} ਦਾ {knownRate}% ₹{knownValue} ਹੈ। ਉਸੇ {wholeLabel} ਦੇ {targetRate}% ਨਾਲ ਸੰਬੰਧਤ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-025": {
-        "template": "ਇੱਕ ਸਕੂਲ ਵਿੱਚ ਕੁੱਲ {wholeLabel} ਦਾ {knownRate}% {knownValue} ਹੈ। ਉਸੇ ਕੁੱਲ ਦਾ {targetRate}% ਕਿੰਨਾ ਹੋਵੇਗਾ?",
+        "template": "ਇੱਕ ਸਕੂਲ ਵਿੱਚ ਵੱਡੀਆਂ ਜਮਾਤਾਂ ਦੇ {knownValue} ਵਿਦਿਆਰਥੀ ਕੁੱਲ {wholeLabel} ਦਾ {knownRate}% ਹਨ। ਕੁੱਲ ਗਿਣਤੀ ਦੇ {targetRate}% ਵਿੱਚ ਕਿੰਨੇ ਵਿਦਿਆਰਥੀ ਹੋਣਗੇ?",
         "difficulty": "Medium"
       },
       "PCT-QL-026": {
@@ -118,7 +118,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-069": {
-        "template": "ਜੇ ਕੁੱਲ {wholeLabel} ਦਾ {knownRate}% {knownValue} ਹੈ, ਤਾਂ ਉਸੇ ਕੁੱਲ ਦੇ {targetRate}% ਦੇ ਬਰਾਬਰ ਕਿੰਨੇ {wholeLabel} ਹੋਣਗੇ?",
+        "template": "ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ {knownValue} ਵੋਟਾਂ ਮਿਲੀਆਂ ਜੋ ਕੁੱਲ {wholeLabel} ਦਾ {knownRate}% ਹਨ। ਕੁੱਲ ਵੋਟਾਂ ਦੇ {targetRate}% ਦੇ ਬਰਾਬਰ ਕਿੰਨੀਆਂ ਵੋਟਾਂ ਹੋਣਗੀਆਂ?",
         "difficulty": "Medium"
       },
       "PCT-QL-070": {
@@ -142,7 +142,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-028": {
-        "template": "{wholeValue} {wholeLabel} ਵਾਲੀ ਇੱਕ ਕਲਾਸ ਵਿੱਚ {partValue} {partLabel} ਹਨ। ਹਾਜ਼ਰੀ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਸਕੂਲ ਵਿੱਚ {wholeValue} {wholeLabel} ਹਨ। ਅੱਜ {partValue} {partLabel} ਹਨ। ਅੱਜ ਹਾਜ਼ਰੀ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਹੈ?",
         "difficulty": "Easy"
       },
       "PCT-QL-029": {
@@ -166,11 +166,11 @@
         "difficulty": "Easy"
       },
       "PCT-QL-075": {
-        "template": "ਇੱਕ ਭੰਡਾਰ ਸਥਾਨ 'ਤੇ {wholeValue} {wholeLabel} ਸਨ, ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ {partValue} {partLabel} ਮਿਲੇ। {partLabel} ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਗੋਦਾਮ ਵਿੱਚ {wholeValue} {wholeLabel} ਸਨ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ {partValue} {partLabel} ਨਿਕਲੀਆਂ। ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਬੋਰੀਆਂ ਖ਼ਰਾਬ ਸਨ?",
         "difficulty": "Medium"
       },
       "PCT-QL-076": {
-        "template": "ਇੱਕ ਹਸਪਤਾਲ ਨੇ {wholeValue} {wholeLabel} ਦਾ ਇਲਾਜ ਕੀਤਾ, ਅਤੇ ਉਨ੍ਹਾਂ ਵਿੱਚੋਂ {partValue} {partLabel}। {partLabel} ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਹਸਪਤਾਲ ਵਿੱਚ {wholeValue} {wholeLabel} ਦਾਖ਼ਲ ਸਨ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ {partValue} {partLabel}। ਠੀਕ ਹੋਣ ਵਾਲੇ ਮਰੀਜ਼ਾਂ ਦੀ ਪ੍ਰਤੀਸ਼ਤਤਾ ਕਿੰਨੀ ਸੀ?",
         "difficulty": "Easy"
       },
       "PCT-QL-077": {
@@ -202,11 +202,11 @@
         "difficulty": "Medium"
       },
       "PCT-QL-030": {
-        "template": "ਜੇ {knownValue}, {wholeLabel} ਦਾ {knownRate}% ਹੈ, ਤਾਂ ਉਸੇ ਕੁੱਲ ਦਾ {targetValue} ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਹੈ?",
+        "template": "ਜੇ ₹{knownValue}, {wholeLabel} ਦਾ {knownRate}% ਹੈ, ਤਾਂ ਉਸੇ ਕੁੱਲ ਦਾ ₹{targetValue} ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਹੈ?",
         "difficulty": "Medium"
       },
       "PCT-QL-031": {
-        "template": "ਜੇ {wholeLabel} ਦਾ {knownRate}% {knownValue} ਹੈ, ਤਾਂ {targetValue} ਉਸੇ ਕੁੱਲ ਦਾ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਹੈ?",
+        "template": "ਇੱਕ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚੋਂ ਜਾਰੀ ਕੀਤੀਆਂ {knownValue} {wholeLabel} ਕੁੱਲ ਸੰਗ੍ਰਹਿ ਦਾ {knownRate}% ਹਨ। ਇਸੇ ਸੰਗ੍ਰਹਿ ਦੀਆਂ {targetValue} {wholeLabel} ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਹੋਣਗੀਆਂ?",
         "difficulty": "Medium"
       },
       "PCT-QL-032": {
@@ -258,11 +258,11 @@
   "PCT-CP-005": {
     "families": {
       "PCT-QL-009": {
-        "template": "ਕਿਸੇ ਮਾਤਰਾ ਨੂੰ {partA}:{partB} ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਵੰਡਿਆ ਗਿਆ ਹੈ। {targetPartLabel} ਨਾਲ ਸੰਬੰਧਿਤ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਰੱਖ ਵਿੱਚ ਰਹਿੰਦੇ ਜਾਨਵਰਾਂ ਨੂੰ {partA}:{partB} ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਦੋ ਸਮੂਹਾਂ ਵਿੱਚ ਵੰਡਿਆ ਗਿਆ ਹੈ। ਕੁੱਲ ਗਿਣਤੀ ਵਿੱਚ {targetPartLabel} ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਹੈ?",
         "difficulty": "Easy"
       },
       "PCT-QL-010": {
-        "template": "ਦੋ ਭਾਗਾਂ ਦਾ ਅਨੁਪਾਤ {partA}:{partB} ਹੈ। {targetPartLabel} ਨੂੰ ਪੂਰੇ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਵਜੋਂ ਦਰਸਾਓ।",
+        "template": "ਅਜਾਇਬ ਘਰ ਦੀਆਂ ਵਸਤਾਂ ਨੂੰ {partA}:{partB} ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਦੋ ਸਮੂਹਾਂ ਵਿੱਚ ਵੰਡਿਆ ਗਿਆ ਹੈ। ਕੁੱਲ ਗਿਣਤੀ ਵਿੱਚ {targetPartLabel} ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਹੈ?",
         "difficulty": "Easy"
       },
       "PCT-QL-033": {
@@ -326,7 +326,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-012": {
-        "template": "ਇੱਕ ਵਿਅਕਤੀ ਆਪਣੀ ਆਮਦਨ ਦਾ {knownRate}% {partLabel} ਵਜੋਂ ਰੱਖਦਾ ਹੈ। {complementLabel} ਉੱਤੇ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਖਰਚ ਹੁੰਦੇ ਹਨ?",
+        "template": "ਇੱਕ ਪਰਿਵਾਰ ਦੀ ਆਮਦਨ ਦੇ ਦੋ ਹਿੱਸੇ ਹਨ, {partLabel} ਅਤੇ {complementLabel}। ਜੇ ਪਰਿਵਾਰ ਆਮਦਨ ਦਾ {knownRate}% ਬਚਾਉਂਦਾ ਹੈ ਤਾਂ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਖਰਚ ਕਰਦਾ ਹੈ?",
         "difficulty": "Easy"
       },
       "PCT-QL-036": {
@@ -334,11 +334,11 @@
         "difficulty": "Easy"
       },
       "PCT-QL-037": {
-        "template": "ਜੇ ਬੈਟਰੀ ਚਾਰਜ ਦਾ {knownRate}% {partLabel} ਹੈ, ਤਾਂ {complementLabel} ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਫ਼ੋਨ ਦੀ ਬੈਟਰੀ ਪੂਰੀ ਭਰੀ ਸੀ। ਇਸ ਦਾ {knownRate}% ਚਾਰਜ {partLabel} ਹੈ। {complementLabel} ਚਾਰਜ ਮੁੱਢਲੇ ਚਾਰਜ ਦਾ ਕਿੰਨਾ ਪ੍ਰਤੀਸ਼ਤ ਹੈ?",
         "difficulty": "Easy"
       },
       "PCT-QL-038": {
-        "template": "ਜੇ ਸਟਾਕ ਦਾ {knownRate}% {partLabel} ਹੈ, ਤਾਂ {complementLabel} ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਦੁਕਾਨ ਵਿੱਚ ਕੁੱਲ ਸਟਾਕ ਦਾ {knownRate}% ਹਿੱਸਾ {partLabel} ਹੈ। {complementLabel} ਹਿੱਸਾ ਕੁੱਲ ਸਟਾਕ ਦਾ ਕਿੰਨਾ ਪ੍ਰਤੀਸ਼ਤ ਹੈ?",
         "difficulty": "Medium"
       },
       "PCT-QL-101": {
@@ -350,35 +350,35 @@
         "difficulty": "Easy"
       },
       "PCT-QL-103": {
-        "template": "ਜੇ {knownRate}% {partLabel} ਹਨ, ਤਾਂ {complementLabel} ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਪਿਛਲੇ ਹਫ਼ਤੇ ਦਾਖ਼ਲ ਹੋਏ ਮਰੀਜ਼ਾਂ ਵਿੱਚੋਂ {knownRate}% {partLabel} ਹਨ। ਹੁਣ ਤੱਕ {complementLabel} ਮਰੀਜ਼ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਹਨ?",
         "difficulty": "Easy"
       },
       "PCT-QL-104": {
-        "template": "ਜੇ ਪਾਣੀ ਸਪਲਾਈ ਦਾ {knownRate}% {partLabel} ਹੈ, ਤਾਂ {complementLabel} ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਪਿੰਡ ਵਿੱਚ ਦਿਨ ਲਈ ਮਿਲੇ ਪਾਣੀ ਦਾ {knownRate}% {partLabel} ਹੈ। {complementLabel} ਪਾਣੀ ਕੁੱਲ ਮਾਤਰਾ ਦਾ ਕਿੰਨਾ ਪ੍ਰਤੀਸ਼ਤ ਹੈ?",
         "difficulty": "Medium"
       },
       "PCT-QL-105": {
-        "template": "ਜੇ ਅਭਿਆਰਥੀਆਂ ਵਿੱਚੋਂ {knownRate}% {partLabel} ਹਨ, ਤਾਂ {complementLabel} ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਪ੍ਰੀਖਿਆ ਦੇਣ ਵਾਲੇ ਉਮੀਦਵਾਰਾਂ ਵਿੱਚੋਂ {knownRate}% {partLabel} ਹਨ। ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਉਮੀਦਵਾਰ {complementLabel} ਹਨ?",
         "difficulty": "Easy"
       },
       "PCT-QL-106": {
-        "template": "ਜੇ {knownRate}% {partLabel} ਹੈ, ਤਾਂ {complementLabel} ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਜੇ {knownRate}% ਸੀਟਾਂ {partLabel} ਹਨ, ਤਾਂ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਸੀਟਾਂ {complementLabel} ਹਨ?",
         "difficulty": "Easy"
       },
       "PCT-QL-107": {
-        "template": "ਜੇ {knownRate}% {partLabel} ਹੈ, ਤਾਂ {complementLabel} ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਜੇ {knownRate}% ਵੋਟਾਂ {partLabel} ਹਨ, ਤਾਂ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਵੋਟਾਂ {complementLabel} ਹਨ?",
         "difficulty": "Medium"
       },
       "PCT-QL-108": {
-        "template": "ਜੇ {knownRate}% {partLabel} ਹੈ, ਤਾਂ {complementLabel} ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਜੇ {knownRate}% ਫਾਰਮ {partLabel} ਹਨ, ਤਾਂ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਫਾਰਮ {complementLabel} ਹਨ?",
         "difficulty": "Medium"
       },
       "PCT-QL-109": {
-        "template": "ਜੇ {knownRate}% {partLabel} ਹਨ, ਤਾਂ {complementLabel} ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਜੇ {knownRate}% ਬਿਨੈਕਾਰ {partLabel} ਹਨ, ਤਾਂ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਬਿਨੈਕਾਰ {complementLabel} ਹਨ?",
         "difficulty": "Easy"
       },
       "PCT-QL-110": {
-        "template": "ਜੇ {knownRate}% {partLabel} ਹੈ, ਤਾਂ {complementLabel} ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਜੇ {knownRate}% ਪਾਰਸਲ {partLabel} ਹਨ, ਤਾਂ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਪਾਰਸਲ {complementLabel} ਹਨ?",
         "difficulty": "Medium"
       }
     }
@@ -386,7 +386,7 @@
   "PCT-CP-007": {
     "families": {
       "PCT-QL-013": {
-        "template": "{rate1}% ਵਿਦਿਆਰਥੀ {partLabel} ਹਨ ਅਤੇ {rate2}% {otherLabel} ਹਨ। ਇਨ੍ਹਾਂ ਪ੍ਰਤੀਸ਼ਤਾਂ ਦਾ ਅੰਤਰ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਸਕੂਲ ਵਿੱਚ {rate1}% {partLabel} ਅਤੇ {rate2}% {otherLabel} ਸ਼ਤਰੰਜ ਖੇਡਦੇ ਹਨ। ਭਾਗੀਦਾਰੀ ਦੀਆਂ ਦੋਵਾਂ ਦਰਾਂ ਵਿੱਚ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਅੰਕਾਂ ਦਾ ਫ਼ਰਕ ਹੈ?",
         "difficulty": "Easy"
       },
       "PCT-QL-014": {
@@ -426,7 +426,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-116": {
-        "template": "ਇੱਕ ਸਕੂਲੀ ਨਤੀਜੇ ਵਿੱਚ {rate1}% ਵਿਦਿਆਰਥੀ {partLabel} ਹਨ ਅਤੇ {rate2}% {otherLabel} ਹਨ। ਦੋਨਾਂ ਹਿੱਸਿਆਂ ਦਾ ਫਰਕ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਸਕੂਲ ਵਿੱਚ ਦਰਜ ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ {rate1}% {partLabel} ਅਤੇ {rate2}% {otherLabel} ਹੋਏ। ਬਾਕੀ ਗ਼ੈਰਹਾਜ਼ਰ ਸਨ। ਦੋਵਾਂ ਦਰਾਂ ਵਿੱਚ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਅੰਕਾਂ ਦਾ ਫ਼ਰਕ ਹੈ?",
         "difficulty": "Easy"
       },
       "PCT-QL-117": {
@@ -450,7 +450,7 @@
   "PCT-CP-008": {
     "families": {
       "PCT-QL-015": {
-        "template": "{totalValue} {wholeLabel} ਦੇ ਇੱਕ ਸਮੂਹ ਵਿੱਚ {targetRate}% {targetLabel}, {otherRate}% {otherLabel} ਅਤੇ {thirdRate}% {thirdLabel} ਹਨ। {targetLabel} ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਫੈਕਟਰੀ ਵਿੱਚ {totalValue} {wholeLabel} ਬਣੀਆਂ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ {targetRate}% {targetLabel}, {otherRate}% {otherLabel} ਅਤੇ {thirdRate}% {thirdLabel} ਹਨ। ਪਹਿਲੀ ਸ਼੍ਰੇਣੀ ਵਿੱਚ ਕਿੰਨੀਆਂ ਇਕਾਈਆਂ ਹਨ?",
         "difficulty": "Medium"
       },
       "PCT-QL-016": {
@@ -462,7 +462,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-043": {
-        "template": "ਕੁੱਲ {totalValue} {wholeLabel} ਦੇ ਸਟਾਕ ਵਿੱਚ {targetRate}% {targetLabel}, {otherRate}% {otherLabel} ਅਤੇ {thirdRate}% {thirdLabel} ਹਨ। {targetLabel} ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਗੋਦਾਮ ਦੇ {wholeLabel} ਵਿੱਚ {totalValue} ਇਕਾਈਆਂ ਹਨ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ {targetRate}% {targetLabel}, {otherRate}% {otherLabel} ਅਤੇ {thirdRate}% {thirdLabel} ਹਨ। ਕਿੰਨੀਆਂ ਇਕਾਈਆਂ ਭੇਜਣ ਲਈ ਤਿਆਰ ਹਨ?",
         "difficulty": "Medium"
       },
       "PCT-QL-044": {
@@ -474,7 +474,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-122": {
-        "template": "ਕੁੱਲ {totalValue} {wholeLabel} ਵਾਲੇ ਇੱਕ ਸਕੂਲ ਵਿੱਚ {targetRate}% {targetLabel}, {otherRate}% {otherLabel} ਅਤੇ {thirdRate}% {thirdLabel} ਹਨ। {targetLabel} ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਸਕੂਲ ਵਿੱਚ ਕੁੱਲ {totalValue} {wholeLabel} ਹਨ। ਕੁੱਲ ਗਿਣਤੀ ਵਿੱਚੋਂ {targetRate}% ਵੱਡੀਆਂ ਜਮਾਤਾਂ ਦੀਆਂ {targetLabel}, {otherRate}% ਵੱਡੀਆਂ ਜਮਾਤਾਂ ਦੇ {otherLabel} ਅਤੇ {thirdRate}% {thirdLabel} ਹਨ। ਵੱਡੀਆਂ ਜਮਾਤਾਂ ਵਿੱਚ ਕਿੰਨੀਆਂ ਕੁੜੀਆਂ ਹਨ?",
         "difficulty": "Easy"
       },
       "PCT-QL-123": {
@@ -578,7 +578,7 @@
   "PCT-CP-010": {
     "families": {
       "PCT-QL-019": {
-        "template": "{totalValue} ਦੀ {wholeLabel} ਵਿੱਚ {rate1}% {otherLabel}, {rate2}% {thirdLabel} ਅਤੇ {targetRate}% {targetLabel} ਹਨ। {targetLabel} ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਸ਼ਹਿਰ ਦੀ {wholeLabel} {totalValue} ਹੈ। ਇਸ ਵਿੱਚ {rate1}% ਬਾਲਗ {otherLabel}, {rate2}% ਬਾਲਗ {thirdLabel} ਅਤੇ {targetRate}% {targetLabel} ਹਨ। ਸ਼ਹਿਰ ਵਿੱਚ ਕਿੰਨੇ {targetLabel} ਹਨ?",
         "difficulty": "Medium"
       },
       "PCT-QL-020": {
@@ -590,7 +590,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-049": {
-        "template": "ਇੱਕ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ {totalValue} {wholeLabel} ਹਨ। ਜੇ {rate1}% {otherLabel}, {rate2}% {thirdLabel} ਅਤੇ {targetRate}% {targetLabel} ਹਨ, ਤਾਂ {targetLabel} ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਜ਼ਿਲ੍ਹੇ ਦੀ {wholeLabel} {totalValue} ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ {rate1}% ਬਾਲਗ {otherLabel}, {rate2}% ਬਾਲਗ {thirdLabel} ਅਤੇ {targetRate}% {targetLabel} ਹਨ। ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਕਿੰਨੇ ਬੱਚੇ ਹਨ?",
         "difficulty": "Medium"
       },
       "PCT-QL-050": {
@@ -610,7 +610,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-144": {
-        "template": "ਇੱਕ ਸਕੂਲ ਵਿੱਚ {totalValue} {wholeLabel} ਹਨ। ਜੇ {rate1}% {otherLabel}, {rate2}% {thirdLabel} ਅਤੇ {targetRate}% {targetLabel} ਹਨ, ਤਾਂ {targetLabel} ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਸਕੂਲ ਵਿੱਚ {totalValue} {wholeLabel} ਹਨ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ {rate1}% ਘਰੋਂ ਆਉਣ ਵਾਲੇ {otherLabel}, {rate2}% ਘਰੋਂ ਆਉਣ ਵਾਲੀਆਂ {thirdLabel} ਅਤੇ {targetRate}% {targetLabel} ਹਨ। ਹੋਸਟਲ ਵਿੱਚ ਕਿੰਨੇ ਵਿਦਿਆਰਥੀ ਰਹਿੰਦੇ ਹਨ?",
         "difficulty": "Medium"
       },
       "PCT-QL-145": {

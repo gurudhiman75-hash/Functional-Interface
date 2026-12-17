@@ -2,63 +2,63 @@
   "PCT-CP-001": {
     "families": {
       "PCT-QL-001": {
-        "template": "{knownRate}% of the {wholeLabel} are {partLabel}. If the number of {partLabel} is {knownValue}, find the total number of {wholeLabel}.",
+        "template": "A group includes {knownValue} {partLabel}, who account for {knownRate}% of all the {wholeLabel}. How many {wholeLabel} are in the group?",
         "difficulty": "Easy"
       },
       "PCT-QL-002": {
-        "template": "{knownRate}% of the {wholeLabel} is kept as {partLabel}. If this part is {valuePrefix}{knownValue}, find the total {wholeLabel}.",
+        "template": "A household sets aside {knownRate}% of its {wholeLabel} as {partLabel}. If it saves {valuePrefix}{knownValue}, what is its {wholeLabel}?",
         "difficulty": "Easy"
       },
       "PCT-QL-021": {
-        "template": "In a school, {knownRate}% of the {wholeLabel} are {partLabel}. If their number is {knownValue}, find the total number of {wholeLabel}.",
+        "template": "At a school, {knownValue} {partLabel} account for {knownRate}% of the {wholeLabel}. How many {wholeLabel} attend the school?",
         "difficulty": "Easy"
       },
       "PCT-QL-022": {
-        "template": "In an election, {knownRate}% of the {wholeLabel} are {partLabel}. If this number is {knownValue}, find the total {wholeLabel}.",
+        "template": "In an election, {knownValue} {wholeLabel} were {partLabel}. This was {knownRate}% of all votes cast. How many votes were cast?",
         "difficulty": "Easy"
       },
       "PCT-QL-023": {
-        "template": "If {knownValue} {partLabel} make up {knownRate}% of the {wholeLabel}, find the total number of {wholeLabel}.",
+        "template": "A group of {knownValue} {partLabel} represents {knownRate}% of all {wholeLabel} at a school. How many students are enrolled there?",
         "difficulty": "Medium"
       },
       "PCT-QL-051": {
-        "template": "In a survey, {knownRate}% of the {wholeLabel} selected {partLabel}. If {knownValue} respondents selected it, find the total number of {wholeLabel}.",
+        "template": "In a survey, {knownValue} people chose {partLabel}. If they account for {knownRate}% of all {wholeLabel}, how many people took part?",
         "difficulty": "Easy"
       },
       "PCT-QL-052": {
-        "template": "A warehouse report shows that {knownRate}% of the {wholeLabel} are {partLabel}. If {knownValue} items fall in this group, find the total number of {wholeLabel}.",
+        "template": "An inspection finds {knownValue} {partLabel} {wholeLabel} in a warehouse. These represent {knownRate}% of all {wholeLabel} inspected. How many were inspected?",
         "difficulty": "Easy"
       },
       "PCT-QL-053": {
-        "template": "On a particular day, {knownRate}% of the enrolled {wholeLabel} were {partLabel}. If {knownValue} students were {partLabel}, find the total number of {wholeLabel}.",
+        "template": "A school had {knownValue} {wholeLabel} {partLabel} on Monday, representing {knownRate}% of enrolment. How many {wholeLabel} were enrolled?",
         "difficulty": "Easy"
       },
       "PCT-QL-054": {
-        "template": "In a train coach, {knownRate}% of the {wholeLabel} travelled in {partLabel}. If their number was {knownValue}, find the total number of {wholeLabel}.",
+        "template": "On a train, {knownValue} {wholeLabel} travelled in {partLabel}. They made up {knownRate}% of all passengers on the train. How many passengers were on board?",
         "difficulty": "Medium"
       },
       "PCT-QL-055": {
-        "template": "In a beneficiary list, {knownRate}% of the {wholeLabel} were {partLabel}. If {knownValue} applicants were {partLabel}, find the total number of {wholeLabel}.",
+        "template": "Of all the {wholeLabel} for a scheme, {knownRate}% were {partLabel}. If {knownValue} applications were approved, how many people applied?",
         "difficulty": "Medium"
       },
       "PCT-QL-056": {
-        "template": "At a hospital, {knownRate}% of the {wholeLabel} had {partLabel}. If {knownValue} patients had {partLabel}, find the total number of {wholeLabel}.",
+        "template": "At a hospital, {knownValue} {wholeLabel} have {partLabel}. They represent {knownRate}% of all those treated. How many {wholeLabel} were treated?",
         "difficulty": "Easy"
       },
       "PCT-QL-057": {
-        "template": "A candidate received {knownRate}% of the {wholeLabel}. If that share equals {knownValue} {partLabel}, find the total number of {wholeLabel}.",
+        "template": "A candidate won {knownValue} {partLabel}, accounting for {knownRate}% of the {wholeLabel}. How many valid votes were cast?",
         "difficulty": "Medium"
       },
       "PCT-QL-058": {
-        "template": "A farmer sold {knownRate}% of the {wholeLabel}. If {knownValue} {partLabel} were sold, find the total number of {wholeLabel}.",
+        "template": "A farmer sold {knownValue} {partLabel}, or {knownRate}% of the {wholeLabel}. How many sacks were there before the sale?",
         "difficulty": "Easy"
       },
       "PCT-QL-059": {
-        "template": "In a company, {knownRate}% of the {wholeLabel} work in {partLabel}. If {knownValue} employees work there, find the total number of {wholeLabel}.",
+        "template": "A company employs {knownValue} people in {partLabel}. They make up {knownRate}% of its {wholeLabel}. How many people does the company employ?",
         "difficulty": "Medium"
       },
       "PCT-QL-060": {
-        "template": "An office record shows that {knownRate}% of the {wholeLabel} are {partLabel}. If {knownValue} invoices are {partLabel}, find the total number of {wholeLabel}.",
+        "template": "A firm has {knownValue} {partLabel} {wholeLabel}. If these account for {knownRate}% of all its invoices, how many invoices are there?",
         "difficulty": "Medium"
       }
     }
@@ -66,63 +66,63 @@
   "PCT-CP-002": {
     "families": {
       "PCT-QL-003": {
-        "template": "If {knownRate}% of the {wholeLabel} is {valuePrefix}{knownValue}, find the value of {targetRate}% of the same {wholeLabel}.",
+        "template": "A family spends {valuePrefix}{knownValue} on rent, which is {knownRate}% of its {wholeLabel}. How much is {targetRate}% of that {wholeLabel}?",
         "difficulty": "Easy"
       },
       "PCT-QL-004": {
-        "template": "If {knownRate}% of the {wholeLabel} is {knownValue}, what is {targetRate}% of the same {wholeLabel}?",
+        "template": "A school has {knownValue} athletes, representing {knownRate}% of its {wholeLabel}. How many {wholeLabel} would make up {targetRate}% of the school?",
         "difficulty": "Medium"
       },
       "PCT-QL-024": {
-        "template": "{knownRate}% of the {wholeLabel} is {knownValue}. Find the amount corresponding to {targetRate}% of the same {wholeLabel}.",
+        "template": "{knownRate}% of the {wholeLabel} is ₹{knownValue}. Find the amount corresponding to {targetRate}% of the same {wholeLabel}.",
         "difficulty": "Easy"
       },
       "PCT-QL-025": {
-        "template": "In a school, {knownRate}% of the {wholeLabel} is {knownValue}. Find the number represented by {targetRate}% of the same total.",
+        "template": "A school has {knownValue} pupils in its senior section, accounting for {knownRate}% of all {wholeLabel}. How many pupils make up {targetRate}% of the school enrolment?",
         "difficulty": "Medium"
       },
       "PCT-QL-026": {
-        "template": "If {knownRate}% of the yearly {wholeLabel} is {knownValue}, find the amount represented by {targetRate}% of the same total.",
+        "template": "A factory produces {knownValue} units in a quarter, accounting for {knownRate}% of its annual {wholeLabel}. How many units represent {targetRate}% of annual production?",
         "difficulty": "Medium"
       },
       "PCT-QL-061": {
-        "template": "If {knownRate}% of the monthly {wholeLabel} is {valuePrefix}{knownValue}, find the value of {targetRate}% of the same {wholeLabel}.",
+        "template": "A department accounts for {knownRate}% of the monthly {wholeLabel}, or {valuePrefix}{knownValue}. How much is {targetRate}% of the payroll?",
         "difficulty": "Easy"
       },
       "PCT-QL-062": {
-        "template": "In a school, {knownRate}% of the total {wholeLabel} is {knownValue}. Find the number represented by {targetRate}% of the same total.",
+        "template": "A school has {knownValue} day scholars, making up {knownRate}% of its {wholeLabel}. How many students would account for {targetRate}% of enrolment?",
         "difficulty": "Easy"
       },
       "PCT-QL-063": {
-        "template": "If {knownRate}% of the warehouse {wholeLabel} is {knownValue}, find the quantity corresponding to {targetRate}% of the same stock.",
+        "template": "A warehouse dispatches {knownValue} items, or {knownRate}% of its {wholeLabel}. How many items would account for {targetRate}% of the original stock?",
         "difficulty": "Medium"
       },
       "PCT-QL-064": {
-        "template": "If {knownRate}% of the monthly {wholeLabel} is {knownValue}, find the amount corresponding to {targetRate}% of the same total.",
+        "template": "In a month, {knownValue} units represent {knownRate}% of a household's electricity {wholeLabel}. How many units represent {targetRate}%?",
         "difficulty": "Medium"
       },
       "PCT-QL-065": {
-        "template": "If {knownRate}% of the season's {wholeLabel} is {knownValue}, find the amount corresponding to {targetRate}% of the same total.",
+        "template": "A tank receives {knownValue} litres in July, or {knownRate}% of the season's {wholeLabel}. How many litres represent {targetRate}% of the seasonal total?",
         "difficulty": "Medium"
       },
       "PCT-QL-066": {
-        "template": "In a budget plan, {knownRate}% of the total {wholeLabel} is {valuePrefix}{knownValue}. Find {targetRate}% of the same {wholeLabel}.",
+        "template": "A department spends {valuePrefix}{knownValue}, or {knownRate}% of its {wholeLabel}. How much would it spend if it used {targetRate}% of the budget?",
         "difficulty": "Easy"
       },
       "PCT-QL-067": {
-        "template": "If {knownRate}% of the production {wholeLabel} is {knownValue}, find the quantity represented by {targetRate}% of the same target.",
+        "template": "A factory has produced {knownValue} units, meeting {knownRate}% of its {wholeLabel}. How many units in all would meet {targetRate}% of the target?",
         "difficulty": "Medium"
       },
       "PCT-QL-068": {
-        "template": "If {knownRate}% of the route's {wholeLabel} is {knownValue}, find the number represented by {targetRate}% of the same total.",
+        "template": "A bus carries {knownValue} passengers in the morning, accounting for {knownRate}% of its daily {wholeLabel}. How many passengers represent {targetRate}% of the daily total?",
         "difficulty": "Medium"
       },
       "PCT-QL-069": {
-        "template": "If {knownRate}% of the total {wholeLabel} is {knownValue}, how many {wholeLabel} correspond to {targetRate}% of the same total?",
+        "template": "A candidate receives {knownValue} votes, or {knownRate}% of the total {wholeLabel}. How many votes would represent {targetRate}% of the total?",
         "difficulty": "Medium"
       },
       "PCT-QL-070": {
-        "template": "If {knownRate}% of the hospital {wholeLabel} is {knownValue}, find the number represented by {targetRate}% of the same total.",
+        "template": "A hospital has {knownValue} occupied beds, or {knownRate}% of its {wholeLabel}. How many beds would be occupied at {targetRate}% occupancy?",
         "difficulty": "Medium"
       }
     }
@@ -130,63 +130,63 @@
   "PCT-CP-003": {
     "families": {
       "PCT-QL-005": {
-        "template": "Out of {wholeValue} {wholeLabel}, {partValue} are {partLabel}. What percent of the {wholeLabel} are {partLabel}?",
+        "template": "A school has {wholeValue} {wholeLabel}, including {partValue} {partLabel}. What percentage of the enrolment do {partLabel} account for?",
         "difficulty": "Easy"
       },
       "PCT-QL-006": {
-        "template": "Out of a total {wholeLabel} of {valuePrefix}{wholeValue}, {valuePrefix}{partValue} is kept as {partLabel}. Find the percentage of {partLabel}.",
+        "template": "A family sets aside {valuePrefix}{partValue} as {partLabel} from an {wholeLabel} of {valuePrefix}{wholeValue}. What percentage of its {wholeLabel} does it save?",
         "difficulty": "Medium"
       },
       "PCT-QL-027": {
-        "template": "Out of {wholeValue} {wholeLabel}, {partValue} are {partLabel}. Find the percentage of the {wholeLabel} that are {partLabel}.",
+        "template": "A competition has {wholeValue} {wholeLabel} taking part. If {partValue} are {partLabel}, what percentage of the participants are {partLabel}?",
         "difficulty": "Easy"
       },
       "PCT-QL-028": {
-        "template": "In a class of {wholeValue} {wholeLabel}, {partValue} are {partLabel}. Find the attendance percentage.",
+        "template": "A school has {wholeValue} {wholeLabel}. If {partValue} are {partLabel} today, what is the attendance percentage?",
         "difficulty": "Easy"
       },
       "PCT-QL-029": {
-        "template": "At a venue with {wholeValue} {wholeLabel}, {partValue} are {partLabel}. Find the percentage of the {wholeLabel} that are {partLabel}.",
+        "template": "A hall has {wholeValue} {wholeLabel}. If {partValue} are already {partLabel}, what percentage of its capacity has been booked?",
         "difficulty": "Medium"
       },
       "PCT-QL-071": {
-        "template": "A factory made {wholeValue} {wholeLabel}, of which {partValue} were {partLabel}. Find the percentage of the {wholeLabel} that were {partLabel}.",
+        "template": "Inspectors examine {wholeValue} {wholeLabel} from a factory and find {partValue} {partLabel}. What is the defect rate?",
         "difficulty": "Easy"
       },
       "PCT-QL-072": {
-        "template": "Out of {wholeValue} registered {wholeLabel}, {partValue} were {partLabel}. Find the attendance percentage.",
+        "template": "Of the {wholeValue} {wholeLabel} registered for an exam, {partValue} were {partLabel}. What was the attendance percentage?",
         "difficulty": "Easy"
       },
       "PCT-QL-073": {
-        "template": "Out of {wholeValue} total {wholeLabel}, {partValue} were {partLabel}. Find the percentage of the {wholeLabel} that were {partLabel}.",
+        "template": "A theatre has {wholeValue} {wholeLabel}, of which {partValue} are {partLabel}. What percentage of the seats have been booked?",
         "difficulty": "Easy"
       },
       "PCT-QL-074": {
-        "template": "Out of {wholeValue} {wholeLabel}, {partValue} were {partLabel}. Find the percentage of the {wholeLabel} that were {partLabel}.",
+        "template": "A firm issues {wholeValue} {wholeLabel}. By the end of the month, {partValue} have been {partLabel}. What percentage have been paid?",
         "difficulty": "Easy"
       },
       "PCT-QL-075": {
-        "template": "A storage yard had {wholeValue} {wholeLabel}, and {partValue} were found {partLabel}. Find the percentage of {partLabel}.",
+        "template": "Of the {wholeValue} {wholeLabel} in a warehouse, {partValue} were {partLabel}. What percentage of the sacks were spoiled?",
         "difficulty": "Medium"
       },
       "PCT-QL-076": {
-        "template": "A hospital treated {wholeValue} {wholeLabel}, and {partValue} of them {partLabel}. Find the percentage of {partLabel}.",
+        "template": "Of the {wholeValue} {wholeLabel} treated at a hospital, {partValue} {partLabel}. What was the recovery percentage?",
         "difficulty": "Easy"
       },
       "PCT-QL-077": {
-        "template": "Out of {wholeValue} total {wholeLabel}, {partValue} were {partLabel}. Find the percentage of the {wholeLabel} that were {partLabel}.",
+        "template": "Of the {wholeValue} {wholeLabel} cast in an election, {partValue} are {partLabel}. What is the percentage of valid votes?",
         "difficulty": "Medium"
       },
       "PCT-QL-078": {
-        "template": "Out of {wholeValue} {wholeLabel}, {partValue} were {partLabel}. Find the selection percentage.",
+        "template": "A recruitment drive attracts {wholeValue} {wholeLabel}. If {partValue} are {partLabel}, what is the selection rate?",
         "difficulty": "Medium"
       },
       "PCT-QL-079": {
-        "template": "A warehouse had {wholeValue} {wholeLabel}, and {partValue} were {partLabel}. Find the percentage of the {wholeLabel} that were {partLabel}.",
+        "template": "A warehouse holds {wholeValue} {wholeLabel} before shipment. If {partValue} are {partLabel}, what percentage of the original stock leaves the warehouse?",
         "difficulty": "Medium"
       },
       "PCT-QL-080": {
-        "template": "Out of {wholeValue} submitted {wholeLabel}, {partValue} were {partLabel}. Find the percentage of the {wholeLabel} that were {partLabel}.",
+        "template": "Of the {wholeValue} {wholeLabel} received, {partValue} were fully {partLabel}. What was the completion rate?",
         "difficulty": "Medium"
       }
     }
@@ -194,63 +194,63 @@
   "PCT-CP-004": {
     "families": {
       "PCT-QL-007": {
-        "template": "If {knownRate}% of the {wholeLabel} is {valuePrefix}{knownValue}, then {valuePrefix}{targetValue} is what percent of the same {wholeLabel}?",
+        "template": "An employee pays {valuePrefix}{knownValue} in rent, equal to {knownRate}% of the monthly {wholeLabel}. What percentage of that {wholeLabel} is {valuePrefix}{targetValue}?",
         "difficulty": "Medium"
       },
       "PCT-QL-008": {
-        "template": "If {knownRate}% of the {wholeLabel} is {knownValue}, what percent of the same {wholeLabel} is {targetValue}?",
+        "template": "A library has {knownValue} reference books, which make up {knownRate}% of its {wholeLabel}. What percentage of the collection do {targetValue} {wholeLabel} represent?",
         "difficulty": "Medium"
       },
       "PCT-QL-030": {
-        "template": "If {knownValue} is {knownRate}% of the {wholeLabel}, what percent of the same total is {targetValue}?",
+        "template": "If ₹{knownValue} is {knownRate}% of the {wholeLabel}, what percent of the same total is ₹{targetValue}?",
         "difficulty": "Medium"
       },
       "PCT-QL-031": {
-        "template": "If {knownRate}% of the {wholeLabel} is {knownValue}, find the percentage represented by {targetValue}.",
+        "template": "A library lends out {knownValue} {wholeLabel}, which account for {knownRate}% of its collection. What percentage of the collection would {targetValue} {wholeLabel} represent?",
         "difficulty": "Medium"
       },
       "PCT-QL-032": {
-        "template": "If {knownValue} {wholeLabel} are {knownRate}% of the total, what percent of the total is {targetValue} {wholeLabel}?",
+        "template": "A shelf holds {knownValue} {wholeLabel}, accounting for {knownRate}% of a library collection. What percentage of that collection do {targetValue} books represent?",
         "difficulty": "Hard"
       },
       "PCT-QL-081": {
-        "template": "If {valuePrefix}{knownValue} is {knownRate}% of the total {wholeLabel}, what percent of the same {wholeLabel} is {valuePrefix}{targetValue}?",
+        "template": "A payment of {valuePrefix}{knownValue} covers {knownRate}% of an {wholeLabel}. What percentage of the bill would a payment of {valuePrefix}{targetValue} cover?",
         "difficulty": "Medium"
       },
       "PCT-QL-082": {
-        "template": "If {knownRate}% of the warehouse {wholeLabel} is {knownValue}, what percent of the same total is {targetValue}?",
+        "template": "A consignment of {knownValue} items accounts for {knownRate}% of a warehouse's {wholeLabel}. What percentage of the same stock would {targetValue} items represent?",
         "difficulty": "Medium"
       },
       "PCT-QL-083": {
-        "template": "If {knownRate}% of the hospital {wholeLabel} is {knownValue}, what percent of the same total is {targetValue}?",
+        "template": "On Monday, {knownValue} admissions accounted for {knownRate}% of a hospital's weekly {wholeLabel}. What percentage of the week's admissions would {targetValue} represent?",
         "difficulty": "Medium"
       },
       "PCT-QL-084": {
-        "template": "If {knownRate}% of the total {wholeLabel} is {knownValue}, find what percent of the same total is {targetValue} {wholeLabel}.",
+        "template": "In an election, {knownValue} votes account for {knownRate}% of all {wholeLabel}. What percentage of the votes would {targetValue} votes represent?",
         "difficulty": "Hard"
       },
       "PCT-QL-085": {
-        "template": "If {knownRate}% of the {wholeLabel} is {valuePrefix}{knownValue}, find the percentage represented by {valuePrefix}{targetValue}.",
+        "template": "If {valuePrefix}{knownValue} accounts for {knownRate}% of a school's {wholeLabel}, what share of the collection does {valuePrefix}{targetValue} represent in percentage terms?",
         "difficulty": "Medium"
       },
       "PCT-QL-086": {
-        "template": "If {knownRate}% of the {wholeLabel} is {valuePrefix}{knownValue}, then {valuePrefix}{targetValue} is what percent of the same total?",
+        "template": "A farmer receives {valuePrefix}{knownValue}, or {knownRate}% of the {wholeLabel}. What percentage of the bill would a payment of {valuePrefix}{targetValue} cover?",
         "difficulty": "Medium"
       },
       "PCT-QL-087": {
-        "template": "If {knownRate}% of the production {wholeLabel} is {knownValue}, what percent of the same total is {targetValue}?",
+        "template": "In a {wholeLabel}, {knownValue} units represent {knownRate}% of the batch. What percentage of the batch do {targetValue} units represent?",
         "difficulty": "Medium"
       },
       "PCT-QL-088": {
-        "template": "If {knownRate}% of the booking {wholeLabel} is {knownValue}, find the percentage represented by {targetValue}.",
+        "template": "A travel agency receives {knownValue} bookings on Monday, accounting for {knownRate}% of its weekly {wholeLabel}. What percentage of the weekly total would {targetValue} bookings represent?",
         "difficulty": "Hard"
       },
       "PCT-QL-089": {
-        "template": "If {knownRate}% of the monthly {wholeLabel} is {valuePrefix}{knownValue}, what percent of the same {wholeLabel} is {valuePrefix}{targetValue}?",
+        "template": "A family spends {valuePrefix}{knownValue} on rent, equal to {knownRate}% of its {wholeLabel}. What percentage of the budget is {valuePrefix}{targetValue}?",
         "difficulty": "Hard"
       },
       "PCT-QL-090": {
-        "template": "If {knownRate}% of the total {wholeLabel} is {knownValue}, find the percentage represented by {targetValue}.",
+        "template": "At an event, {knownValue} students account for {knownRate}% of total {wholeLabel}. What percentage of those attending would a group of {targetValue} represent?",
         "difficulty": "Medium"
       }
     }
@@ -258,63 +258,63 @@
   "PCT-CP-005": {
     "families": {
       "PCT-QL-009": {
-        "template": "A wildlife reserve divides its recorded animals in the ratio {partA}:{partB}. Find the percentage of the {targetPartLabel}.",
+        "template": "The animals in a reserve are divided into two groups in the ratio {partA}:{partB}. What percentage of the total does the {targetPartLabel} represent?",
         "difficulty": "Easy"
       },
       "PCT-QL-010": {
-        "template": "A museum collection record splits exhibits in the ratio {partA}:{partB}. Express the {targetPartLabel} as a percentage of the whole.",
+        "template": "The exhibits in a museum are divided into two groups in the ratio {partA}:{partB}. What percentage of the total does the {targetPartLabel} represent?",
         "difficulty": "Easy"
       },
       "PCT-QL-033": {
-        "template": "Students are divided in the ratio {partA}:{partB}. Find the percentage of the {targetPartLabel}.",
+        "template": "A school divides its students into two groups in the ratio {partA}:{partB}. What percentage of all students belong to the {targetPartLabel}?",
         "difficulty": "Easy"
       },
       "PCT-QL-034": {
-        "template": "A piece of land is divided in the ratio {partA}:{partB}. Find what percent belongs to the {targetPartLabel}.",
+        "template": "A plot is split into two parts whose areas are in the ratio {partA}:{partB}. What percentage of the plot does the {targetPartLabel} occupy?",
         "difficulty": "Easy"
       },
       "PCT-QL-035": {
-        "template": "Two candidates got votes in the ratio {partA}:{partB}. Find the vote percentage of the {targetPartLabel}.",
+        "template": "Two candidates share all valid votes in the ratio {partA}:{partB}. What percentage of the valid votes does the {targetPartLabel} receive?",
         "difficulty": "Medium"
       },
       "PCT-QL-091": {
-        "template": "In a class, the ratio of boys to girls is {partA}:{partB}. Find the percentage of the {targetPartLabel} in the class.",
+        "template": "A class has boys and girls in the ratio {partA}:{partB}. What percentage of the class do the {targetPartLabel} make up?",
         "difficulty": "Easy"
       },
       "PCT-QL-092": {
-        "template": "The ratio of passed to failed candidates is {partA}:{partB}. Express the {targetPartLabel} as a percentage of the total candidates.",
+        "template": "In an exam, the ratio of candidates who passed to those who failed was {partA}:{partB}. What percentage of those who took the exam were {targetPartLabel}?",
         "difficulty": "Easy"
       },
       "PCT-QL-093": {
-        "template": "In a godown, the ratio of wheat to rice bags is {partA}:{partB}. Find what percent of the stock is the {targetPartLabel}.",
+        "template": "A warehouse stores only wheat and rice in bags. The numbers of wheat and rice bags are in the ratio {partA}:{partB}. What percentage of all bags are {targetPartLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-094": {
-        "template": "The ratio of rural to urban population is {partA}:{partB}. Find the percentage share of the {targetPartLabel}.",
+        "template": "A district's rural and urban populations are in the ratio {partA}:{partB}. What percentage of its residents belong to the {targetPartLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-095": {
-        "template": "The ratio of online to offline applicants is {partA}:{partB}. Find the percentage of the {targetPartLabel}.",
+        "template": "Applications arrive online and offline in the ratio {partA}:{partB}. What percentage of all applicants are {targetPartLabel}?",
         "difficulty": "Easy"
       },
       "PCT-QL-096": {
-        "template": "Two candidates received votes in the ratio {partA}:{partB}. What percent of the total votes went to the {targetPartLabel}?",
+        "template": "The votes cast for two candidates are in the ratio {partA}:{partB}. What share of their combined votes did the {targetPartLabel} receive, as a percentage?",
         "difficulty": "Medium"
       },
       "PCT-QL-097": {
-        "template": "Land under wheat and paddy is in the ratio {partA}:{partB}. Find the percentage of area under the {targetPartLabel}.",
+        "template": "A farmer divides a field between wheat and paddy in the ratio {partA}:{partB}. What percentage of the field is under the {targetPartLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-098": {
-        "template": "The budget split between food and transport is {partA}:{partB}. Find the percentage share of the {targetPartLabel}.",
+        "template": "A household divides a sum between food and transport in the ratio {partA}:{partB}. What percentage of that sum is the {targetPartLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-099": {
-        "template": "The ratio of male to female employees is {partA}:{partB}. Find what percent of the staff is the {targetPartLabel}.",
+        "template": "The ratio of men to women in a company is {partA}:{partB}. What percentage of the workforce are {targetPartLabel}?",
         "difficulty": "Easy"
       },
       "PCT-QL-100": {
-        "template": "Booked and vacant seats are in the ratio {partA}:{partB}. Find the percentage of the {targetPartLabel}.",
+        "template": "A hall has booked and vacant seats in the ratio {partA}:{partB}. What percentage of the total capacity do the {targetPartLabel} represent?",
         "difficulty": "Medium"
       }
     }
@@ -322,63 +322,63 @@
   "PCT-CP-006": {
     "families": {
       "PCT-QL-011": {
-        "template": "If {knownRate}% of the class are {partLabel}, find the percentage of {complementLabel}.",
+        "template": "A class consists of {partLabel} and {complementLabel}. If {knownRate}% are {partLabel}, what percentage are {complementLabel}?",
         "difficulty": "Easy"
       },
       "PCT-QL-012": {
-        "template": "If {knownRate}% of the income is kept as {partLabel}, what percent is spent on {complementLabel}?",
+        "template": "A family divides its income between {partLabel} and {complementLabel}. If it saves {knownRate}%, what percentage does it spend?",
         "difficulty": "Easy"
       },
       "PCT-QL-036": {
-        "template": "If {knownRate}% of the students are {partLabel}, find the percentage of {complementLabel}.",
+        "template": "A school has only two groups of students, {partLabel} and {complementLabel}. If {partLabel} account for {knownRate}% of the enrolment, what percentage are {complementLabel}?",
         "difficulty": "Easy"
       },
       "PCT-QL-037": {
-        "template": "If {knownRate}% of the battery charge is {partLabel}, find the percentage of {complementLabel}.",
+        "template": "A phone starts with a full battery. If {knownRate}% of the charge is {partLabel}, what percentage of the original charge is {complementLabel}?",
         "difficulty": "Easy"
       },
       "PCT-QL-038": {
-        "template": "If {knownRate}% of the stock is {partLabel}, find the percentage of {complementLabel}.",
+        "template": "A shop has {partLabel} {knownRate}% of its stock. What percentage of the stock is still {complementLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-101": {
-        "template": "If {knownRate}% of the students are {partLabel}, what percentage of the students are {complementLabel}?",
+        "template": "On a school day, {knownRate}% of the students are {partLabel}. What percentage are {complementLabel} that day?",
         "difficulty": "Easy"
       },
       "PCT-QL-102": {
-        "template": "If {knownRate}% of the stock is {partLabel}, what percentage of the stock is {complementLabel}?",
+        "template": "A shop has {partLabel} {knownRate}% of its original stock. What percentage remains {complementLabel}?",
         "difficulty": "Easy"
       },
       "PCT-QL-103": {
-        "template": "If {knownRate}% of the patients have {partLabel}, find the percentage of {complementLabel}.",
+        "template": "Of the patients admitted last week, {knownRate}% have {partLabel}. What percentage have {complementLabel}?",
         "difficulty": "Easy"
       },
       "PCT-QL-104": {
-        "template": "If {knownRate}% of the water supply is {partLabel}, find the percentage of {complementLabel}.",
+        "template": "A village has {partLabel} {knownRate}% of its daily water supply. What percentage of the supply is {complementLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-105": {
-        "template": "If {knownRate}% of the candidates have {partLabel}, find the percentage of {complementLabel}.",
+        "template": "All candidates took the examination. If {knownRate}% {partLabel}, what percentage {complementLabel}?",
         "difficulty": "Easy"
       },
       "PCT-QL-106": {
-        "template": "If {knownRate}% of the seats are {partLabel}, find the percentage of {complementLabel}.",
+        "template": "Of the seats on a train, {knownRate}% are {partLabel}. What percentage are {complementLabel}?",
         "difficulty": "Easy"
       },
       "PCT-QL-107": {
-        "template": "If {knownRate}% of the votes are {partLabel}, find the percentage of {complementLabel}.",
+        "template": "Of the votes cast in an election, {knownRate}% are {partLabel}. What percentage are {complementLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-108": {
-        "template": "If {knownRate}% of the forms are {partLabel}, find the percentage of {complementLabel}.",
+        "template": "Of the forms received by an office, {knownRate}% are {partLabel}. What percentage are {complementLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-109": {
-        "template": "If {knownRate}% of the applicants are {partLabel}, find the percentage of {complementLabel}.",
+        "template": "Of the applicants for a post, {knownRate}% are {partLabel}. What percentage are {complementLabel}?",
         "difficulty": "Easy"
       },
       "PCT-QL-110": {
-        "template": "If {knownRate}% of the parcels are {partLabel}, find the percentage of {complementLabel}.",
+        "template": "Of the parcels sent by a shop, {knownRate}% are {partLabel}. What percentage are {complementLabel}?",
         "difficulty": "Medium"
       }
     }
@@ -386,63 +386,63 @@
   "PCT-CP-007": {
     "families": {
       "PCT-QL-013": {
-        "template": "{rate1}% of the students are {partLabel} and {rate2}% are {otherLabel}. Find the difference between the two percentages.",
+        "template": "In a school, {rate1}% of the {partLabel} and {rate2}% of the {otherLabel} play chess. How many percentage points separate the two participation rates?",
         "difficulty": "Easy"
       },
       "PCT-QL-014": {
-        "template": "{rate1}% of the monthly budget goes to {partLabel} and {rate2}% goes to {otherLabel}. Find the difference in percentage points between the two shares.",
+        "template": "A family allocates {rate1}% of its budget to {partLabel} and {rate2}% to {otherLabel}. How many percentage points separate these allocations?",
         "difficulty": "Medium"
       },
       "PCT-QL-039": {
-        "template": "A poll shows {rate1}% support for {partLabel} and {rate2}% support for {otherLabel}. Find the difference between the two percentages.",
+        "template": "In a poll, {rate1}% of respondents support {partLabel} and {rate2}% support {otherLabel}. How many percentage points separate the two candidates?",
         "difficulty": "Easy"
       },
       "PCT-QL-040": {
-        "template": "In a hospital, {rate1}% of the beds are in {partLabel} and {rate2}% are in {otherLabel}. Find the difference between the two shares.",
+        "template": "A hospital assigns {rate1}% of its beds to {partLabel} and {rate2}% to {otherLabel}. What is the difference in percentage points between these allocations?",
         "difficulty": "Medium"
       },
       "PCT-QL-041": {
-        "template": "On a farm, {rate1}% of the area is under {partLabel} and {rate2}% is under {otherLabel}. Find the difference in percentage points between the two shares.",
+        "template": "A farmer grows {partLabel} on {rate1}% of a farm and {otherLabel} on {rate2}%. How many percentage points separate the two land shares?",
         "difficulty": "Medium"
       },
       "PCT-QL-111": {
-        "template": "A poll gives {rate1}% support to {partLabel} and {rate2}% to {otherLabel}. Find the difference in percentage points between the two shares.",
+        "template": "In a voter survey, {partLabel} receives {rate1}% support and {otherLabel} receives {rate2}%. What is the lead in percentage points?",
         "difficulty": "Easy"
       },
       "PCT-QL-112": {
-        "template": "In a budget, {rate1}% goes to {partLabel} while {rate2}% goes to {otherLabel}. Find the difference between the two shares.",
+        "template": "A family spends {rate1}% of its income on {partLabel} and {rate2}% on {otherLabel}. Find the gap between these shares in percentage points.",
         "difficulty": "Medium"
       },
       "PCT-QL-113": {
-        "template": "Of the cultivated area, {rate1}% is under {partLabel} and {rate2}% is under {otherLabel}. Find the difference in percentage points.",
+        "template": "A farmer devotes {rate1}% of the cultivated land to {partLabel} and {rate2}% to {otherLabel}. How many percentage points apart are these shares?",
         "difficulty": "Medium"
       },
       "PCT-QL-114": {
-        "template": "In a hospital bed chart, {rate1}% of the beds are in {partLabel} and {rate2}% are in {otherLabel}. Find the difference in percentage points.",
+        "template": "Of the beds in a hospital, {rate1}% are in {partLabel} and {rate2}% in {otherLabel}. How many percentage points separate the two shares?",
         "difficulty": "Medium"
       },
       "PCT-QL-115": {
-        "template": "A production report shows {rate1}% in {partLabel} and {rate2}% in {otherLabel}. Find the difference in percentage points between these categories.",
+        "template": "A factory grades its output. If {partLabel} account for {rate1}% and {otherLabel} for {rate2}%, how many percentage points separate the two shares?",
         "difficulty": "Medium"
       },
       "PCT-QL-116": {
-        "template": "In a school result, {rate1}% of the students are {partLabel} and {rate2}% are {otherLabel}. Find the difference between the two shares.",
+        "template": "At a school, {rate1}% of registered students {partLabel} the examination, {rate2}% {otherLabel} and the rest were absent. How many percentage points separate the pass and fail rates?",
         "difficulty": "Easy"
       },
       "PCT-QL-117": {
-        "template": "On a bus route, {rate1}% of the passengers are {partLabel} and {rate2}% are {otherLabel}. Find the difference in percentage points.",
+        "template": "On a bus route, {partLabel} account for {rate1}% of all passengers and {otherLabel} for {rate2}%. What is the difference in percentage points?",
         "difficulty": "Medium"
       },
       "PCT-QL-118": {
-        "template": "A survey records {rate1}% responses for {partLabel} and {rate2}% for {otherLabel}. Find the difference between the two shares.",
+        "template": "In a survey, {rate1}% answered “{partLabel}” and {rate2}% answered “{otherLabel}”. How many percentage points separate the two responses?",
         "difficulty": "Easy"
       },
       "PCT-QL-119": {
-        "template": "In a warehouse, {rate1}% of the stock is {partLabel} and {rate2}% is {otherLabel}. Find the difference in percentage points between the two shares.",
+        "template": "A warehouse classifies {rate1}% of its inventory as {partLabel} and {rate2}% as {otherLabel}. What is the gap in percentage points?",
         "difficulty": "Medium"
       },
       "PCT-QL-120": {
-        "template": "A company has {rate1}% employees in {partLabel} and {rate2}% in {otherLabel}. Find the difference between the two shares.",
+        "template": "Of a company's employees, {rate1}% work in {partLabel} and {rate2}% in {otherLabel}. What is the difference in percentage points?",
         "difficulty": "Medium"
       }
     }
@@ -450,63 +450,63 @@
   "PCT-CP-008": {
     "families": {
       "PCT-QL-015": {
-        "template": "Out of {totalValue} {wholeLabel}, {targetRate}% are {targetLabel}, {otherRate}% are {otherLabel}, and {thirdRate}% are {thirdLabel}. Find the number of {targetLabel}.",
+        "template": "A factory sorts {totalValue} {wholeLabel} into three grades. Of these, {targetRate}% are {targetLabel}, {otherRate}% are {otherLabel} and {thirdRate}% are {thirdLabel}. How many units are in the first grade?",
         "difficulty": "Medium"
       },
       "PCT-QL-016": {
-        "template": "Out of a total {wholeLabel} of {valuePrefix}{totalValue}, {targetRate}% is spent on {targetLabel}, {otherRate}% on {otherLabel}, and {thirdRate}% on {thirdLabel}. Find the amount spent on {targetLabel}.",
+        "template": "Out of {wholeLabel} totalling {valuePrefix}{totalValue}, {targetRate}% is spent on {targetLabel}, {otherRate}% on {otherLabel}, and {thirdRate}% on {thirdLabel}. Find the amount spent on {targetLabel}.",
         "difficulty": "Medium"
       },
       "PCT-QL-042": {
-        "template": "A survey roster lists {totalValue} {wholeLabel}. It has {targetRate}% {targetLabel}, {otherRate}% {otherLabel}, and {thirdRate}% {thirdLabel}. Find the number of {targetLabel}.",
+        "template": "A survey divides {totalValue} {wholeLabel} into three categories, with {targetRate}% classified as {targetLabel}, {otherRate}% as {otherLabel} and {thirdRate}% as {thirdLabel}. How many people were satisfied?",
         "difficulty": "Medium"
       },
       "PCT-QL-043": {
-        "template": "A lot of {totalValue} {wholeLabel} is divided into {targetRate}% {targetLabel}, {otherRate}% {otherLabel}, and {thirdRate}% {thirdLabel}. Find the number of {targetLabel}.",
+        "template": "A warehouse has {totalValue} units in {wholeLabel}. Of these, {targetRate}% are classified as {targetLabel}, {otherRate}% as {otherLabel} and {thirdRate}% as {thirdLabel}. How many units are ready for dispatch?",
         "difficulty": "Medium"
       },
       "PCT-QL-044": {
-        "template": "A train has {totalValue} {wholeLabel}. If {targetRate}% are {targetLabel}, {otherRate}% are {otherLabel}, and {thirdRate}% are {thirdLabel}, find the number of {targetLabel}.",
+        "template": "A railway classifies {totalValue} {wholeLabel} by ticket type. Of these, {targetRate}% travel as {targetLabel}, {otherRate}% as {otherLabel} and {thirdRate}% as {thirdLabel}. How many use a daily pass?",
         "difficulty": "Hard"
       },
       "PCT-QL-121": {
-        "template": "Out of a total {wholeLabel} of {valuePrefix}{totalValue}, {targetRate}% goes to {targetLabel}, {otherRate}% to {otherLabel}, and {thirdRate}% to {thirdLabel}. Find the amount allotted to {targetLabel}.",
+        "template": "A {wholeLabel} of {valuePrefix}{totalValue} is split between {targetLabel} ({targetRate}%), {otherLabel} ({otherRate}%) and {thirdLabel} ({thirdRate}%). How much goes to {targetLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-122": {
-        "template": "In a school of {totalValue} {wholeLabel}, {targetRate}% are {targetLabel}, {otherRate}% are {otherLabel}, and {thirdRate}% are {thirdLabel}. Find the number of {targetLabel}.",
+        "template": "A school has {totalValue} {wholeLabel}. Of the whole school, {targetRate}% are senior-section {targetLabel}, {otherRate}% are senior-section {otherLabel} and {thirdRate}% are {thirdLabel}. How many girls are in the senior section?",
         "difficulty": "Easy"
       },
       "PCT-QL-123": {
-        "template": "In a warehouse lot of {totalValue} {wholeLabel}, {targetRate}% are {targetLabel}, {otherRate}% are {otherLabel}, and {thirdRate}% are {thirdLabel}. Find the number of {targetLabel}.",
+        "template": "A warehouse holds {totalValue} {wholeLabel}. Of these, {targetRate}% are {targetLabel}, {otherRate}% are {otherLabel} and {thirdRate}% are {thirdLabel}. How many are {targetLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-124": {
-        "template": "A bus service carries {totalValue} {wholeLabel}. If {targetRate}% are {targetLabel}, {otherRate}% are {otherLabel}, and {thirdRate}% are {thirdLabel}, find the number of {targetLabel}.",
+        "template": "A bus service carries {totalValue} {wholeLabel}. Of these, {targetRate}% are {targetLabel}, {otherRate}% are {otherLabel} and {thirdRate}% are {thirdLabel}. How many are {targetLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-125": {
-        "template": "Out of {totalValue} {wholeLabel}, {targetRate}% go to {targetLabel}, {otherRate}% to {otherLabel}, and {thirdRate}% to {thirdLabel}. Find the number of votes received by {targetLabel}.",
+        "template": "Three candidates share {totalValue} valid {wholeLabel}. If {targetLabel} receives {targetRate}%, {otherLabel} receives {otherRate}% and {thirdLabel} receives {thirdRate}%, how many votes does {targetLabel} receive?",
         "difficulty": "Medium"
       },
       "PCT-QL-126": {
-        "template": "A factory produced {totalValue} {wholeLabel}. If {targetRate}% are {targetLabel}, {otherRate}% are {otherLabel}, and {thirdRate}% are {thirdLabel}, find the number of {targetLabel}.",
+        "template": "A factory produces {totalValue} {wholeLabel}. Of these, {targetRate}% are {targetLabel}, {otherRate}% are {otherLabel} and {thirdRate}% are {thirdLabel}. How many are {targetLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-127": {
-        "template": "In a hospital register of {totalValue} {wholeLabel}, {targetRate}% are {targetLabel}, {otherRate}% are {otherLabel}, and {thirdRate}% are {thirdLabel}. Find the number of {targetLabel}.",
+        "template": "A hospital treats {totalValue} {wholeLabel}. Of these, {targetRate}% are {targetLabel}, {otherRate}% are {otherLabel} and {thirdRate}% are {thirdLabel}. How many are {targetLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-128": {
-        "template": "Out of {totalValue} acres of {wholeLabel}, {targetRate}% are under {targetLabel}, {otherRate}% under {otherLabel}, and {thirdRate}% under {thirdLabel}. Find the area under {targetLabel}.",
+        "template": "A farmer cultivates {totalValue} acres of {wholeLabel}, using {targetRate}% for {targetLabel}, {otherRate}% for {otherLabel} and {thirdRate}% for {thirdLabel}. How many acres are under {targetLabel}?",
         "difficulty": "Hard"
       },
       "PCT-QL-129": {
-        "template": "A {wholeLabel} totals {valuePrefix}{totalValue}. If {targetRate}% is spent on {targetLabel}, {otherRate}% on {otherLabel}, and {thirdRate}% on {thirdLabel}, find the amount spent on {targetLabel}.",
+        "template": "A family's {wholeLabel} is {valuePrefix}{totalValue}. It allocates {targetRate}% to {targetLabel}, {otherRate}% to {otherLabel} and {thirdRate}% to {thirdLabel}. How much does it set aside for {targetLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-130": {
-        "template": "A survey covers {totalValue} {wholeLabel}. If {targetRate}% are {targetLabel}, {otherRate}% are {otherLabel}, and {thirdRate}% are {thirdLabel}, find the number of {targetLabel}.",
+        "template": "A poll covers {totalValue} {wholeLabel}. Of these, {targetRate}% are {targetLabel}, {otherRate}% are {otherLabel} and {thirdRate}% are {thirdLabel}. How many are {targetLabel}?",
         "difficulty": "Medium"
       }
     }
@@ -514,63 +514,63 @@
   "PCT-CP-009": {
     "families": {
       "PCT-QL-017": {
-        "template": "{rate1}% is spent on {partLabel}, {rate2}% on {otherLabel}, and {rate3}% on {thirdLabel}. Find the remaining percentage for {complementLabel}.",
+        "template": "A household spends {rate1}% of its income on {partLabel}, {rate2}% on {otherLabel} and {rate3}% on {thirdLabel}. After these expenses, what percentage of the income is {complementLabel} for savings?",
         "difficulty": "Easy"
       },
       "PCT-QL-018": {
-        "template": "In a budget, {rate1}% goes to {partLabel}, {rate2}% to {otherLabel}, and {rate3}% to {thirdLabel}. Find the missing percentage for {complementLabel}.",
+        "template": "A company allocates {rate1}% of its budget to {partLabel}, {rate2}% to {otherLabel} and {rate3}% to {thirdLabel}. What percentage is left for {complementLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-045": {
-        "template": "In a survey, {rate1}% prefer {partLabel}, {rate2}% prefer {otherLabel}, and {rate3}% prefer {thirdLabel}. Find the remaining percentage for {complementLabel}.",
+        "template": "Each person in a survey chooses one option. If {rate1}% prefer {partLabel}, {rate2}% prefer {otherLabel} and {rate3}% prefer {thirdLabel}, what percentage give {complementLabel}?",
         "difficulty": "Easy"
       },
       "PCT-QL-046": {
-        "template": "In an election, {rate1}% of the votes go to {partLabel}, {rate2}% go to {otherLabel}, and {rate3}% go to {thirdLabel}. Find the remaining percentage for {complementLabel}.",
+        "template": "Of all valid votes, {partLabel} receives {rate1}%, {otherLabel} receives {rate2}% and {thirdLabel} receives {rate3}%. What percentage goes to {complementLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-047": {
-        "template": "In an exam result, {rate1}% of the students are {partLabel}, {rate2}% are {otherLabel}, and {rate3}% are {thirdLabel}. Find the remaining percentage of {complementLabel}.",
+        "template": "Of the registered candidates, {rate1}% {partLabel}, {rate2}% {otherLabel} outright and {rate3}% were {thirdLabel}. The rest are {complementLabel}. What percentage must retake a subject?",
         "difficulty": "Medium"
       },
       "PCT-QL-131": {
-        "template": "In a survey, {rate1}% chose {partLabel}, {rate2}% chose {otherLabel}, and {rate3}% chose {thirdLabel}. Find the remaining percentage for {complementLabel}.",
+        "template": "Each respondent selects one answer. If {rate1}% choose {partLabel}, {rate2}% choose {otherLabel} and {rate3}% choose {thirdLabel}, what percentage of the answers are {complementLabel}?",
         "difficulty": "Easy"
       },
       "PCT-QL-132": {
-        "template": "In an election, {rate1}% of the votes went to {partLabel}, {rate2}% to {otherLabel}, and {rate3}% to {thirdLabel}. Find the remaining percentage for {complementLabel}.",
+        "template": "Three candidates, {partLabel}, {otherLabel} and {thirdLabel}, poll {rate1}%, {rate2}% and {rate3}% of valid votes respectively. What percentage do the {complementLabel} receive together?",
         "difficulty": "Easy"
       },
       "PCT-QL-133": {
-        "template": "In a result list, {rate1}% are {partLabel}, {rate2}% are {otherLabel}, and {rate3}% are {thirdLabel}. Find the remaining percentage of {complementLabel}.",
+        "template": "Of all candidates, {rate1}% {partLabel}, {rate2}% {otherLabel} outright and {rate3}% were {thirdLabel}. The rest were {complementLabel}. What percentage fell in this last group?",
         "difficulty": "Medium"
       },
       "PCT-QL-134": {
-        "template": "Of the cultivated land, {rate1}% is under {partLabel}, {rate2}% under {otherLabel}, and {rate3}% under {thirdLabel}. Find the remaining percentage for {complementLabel}.",
+        "template": "A farm grows {partLabel}, {otherLabel} and {thirdLabel} on {rate1}%, {rate2}% and {rate3}% of its land respectively. What percentage remains for {complementLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-135": {
-        "template": "In a hospital outcome record, {rate1}% are {partLabel}, {rate2}% are {otherLabel}, and {rate3}% are {thirdLabel}. Find the missing percentage of {complementLabel}.",
+        "template": "A hospital classifies each patient in one group only. Of all patients, {rate1}% have {partLabel}, {rate2}% were {otherLabel} elsewhere and {rate3}% are {thirdLabel}. What percentage are left as {complementLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-136": {
-        "template": "In a budget, {rate1}% goes to {partLabel}, {rate2}% to {otherLabel}, and {rate3}% to {thirdLabel}. Find the remaining percentage for {complementLabel}.",
+        "template": "A family spends {rate1}% of its income on {partLabel}, {rate2}% on {otherLabel} and {rate3}% on {thirdLabel}. If the rest goes towards {complementLabel}, what percentage does the family save?",
         "difficulty": "Easy"
       },
       "PCT-QL-137": {
-        "template": "A production split shows {rate1}% as {partLabel}, {rate2}% as {otherLabel}, and {rate3}% as {thirdLabel}. Find the missing percentage of {complementLabel}.",
+        "template": "A factory classifies {rate1}% of its output as {partLabel}, {rate2}% as {otherLabel} and {rate3}% as {thirdLabel}. The rest are {complementLabel}. What percentage of output is rejected?",
         "difficulty": "Medium"
       },
       "PCT-QL-138": {
-        "template": "On a bus route, {rate1}% of passengers are {partLabel}, {rate2}% are {otherLabel}, and {rate3}% are {thirdLabel}. Find the remaining percentage for {complementLabel}.",
+        "template": "A bus operator assigns each passenger to one fare category. If {rate1}% are {partLabel}, {rate2}% are {otherLabel} and {rate3}% are {thirdLabel}, what percentage are {complementLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-139": {
-        "template": "A stock summary shows {rate1}% as {partLabel}, {rate2}% as {otherLabel}, and {rate3}% as {thirdLabel}. Find the percentage of {complementLabel}.",
+        "template": "A warehouse classifies {rate1}% of its inventory as {partLabel}, {rate2}% as {otherLabel} and {rate3}% as {thirdLabel}. What percentage remains as {complementLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-140": {
-        "template": "Among applicants, {rate1}% are {partLabel}, {rate2}% are {otherLabel}, and {rate3}% are {thirdLabel}. Find the remaining percentage for {complementLabel}.",
+        "template": "Applications are assigned one status each. Of the applications, {rate1}% are {partLabel}, {rate2}% are {otherLabel} and {rate3}% are {thirdLabel}. What percentage have the status “{complementLabel}”?",
         "difficulty": "Easy"
       }
     }
@@ -578,63 +578,63 @@
   "PCT-CP-010": {
     "families": {
       "PCT-QL-019": {
-        "template": "Out of {totalValue} {wholeLabel}, {rate1}% are {otherLabel}, {rate2}% are {thirdLabel}, and {targetRate}% are {targetLabel}. Find the number of {targetLabel}.",
+        "template": "A town has a {wholeLabel} of {totalValue}. Adult {otherLabel} account for {rate1}%, adult {thirdLabel} for {rate2}% and {targetLabel} for {targetRate}%. How many {targetLabel} live in the town?",
         "difficulty": "Medium"
       },
       "PCT-QL-020": {
-        "template": "Out of a total {wholeLabel} of {valuePrefix}{totalValue}, {rate1}% is spent on {otherLabel}, {rate2}% on {thirdLabel}, {rate3}% on {fourthLabel}, and the remaining {targetRate}% on {targetLabel}. Find the amount spent on {targetLabel}.",
+        "template": "Out of {wholeLabel} totalling {valuePrefix}{totalValue}, {rate1}% is spent on {otherLabel}, {rate2}% on {thirdLabel}, {rate3}% on {fourthLabel}, and the remaining {targetRate}% on {targetLabel}. Find the amount spent on {targetLabel}.",
         "difficulty": "Hard"
       },
       "PCT-QL-048": {
-        "template": "Out of a total of {totalValue} {wholeLabel}, {rate1}% are {otherLabel}, {rate2}% are {thirdLabel}, and {targetRate}% are {targetLabel}. Find the number of {targetLabel}.",
+        "template": "A village has {totalValue} {wholeLabel}. Adult {otherLabel} account for {rate1}% of the population and adult {thirdLabel} for {rate2}%. How many {targetLabel} make up the remaining {targetRate}%?",
         "difficulty": "Medium"
       },
       "PCT-QL-049": {
-        "template": "In a district, there are {totalValue} {wholeLabel}. If {rate1}% are {otherLabel}, {rate2}% are {thirdLabel}, and {targetRate}% are {targetLabel}, find the number of {targetLabel}.",
+        "template": "A district has a {wholeLabel} of {totalValue}. Adult {otherLabel} and adult {thirdLabel} account for {rate1}% and {rate2}% respectively. If {targetRate}% are {targetLabel}, how many children live there?",
         "difficulty": "Medium"
       },
       "PCT-QL-050": {
-        "template": "A group has {totalValue} {wholeLabel}. If {rate1}% are {otherLabel}, {rate2}% are {thirdLabel}, {rate3}% are {fourthLabel}, and the remaining {targetRate}% are {targetLabel}, find the number of {targetLabel}.",
+        "template": "A railway station classifies {totalValue} {wholeLabel} by ticket category. If {rate1}% are {otherLabel}, {rate2}% are {thirdLabel}, {rate3}% are {fourthLabel}, and the remaining {targetRate}% are {targetLabel}, find the number of {targetLabel}.",
         "difficulty": "Hard"
       },
       "PCT-QL-141": {
-        "template": "A district has {totalValue} {wholeLabel}. If {rate1}% are {otherLabel}, {rate2}% are {thirdLabel}, and {targetRate}% are {targetLabel}, find the number of {targetLabel}.",
+        "template": "A district has {totalValue} {wholeLabel}. Of these, {rate1}% are {otherLabel}, {rate2}% are {thirdLabel} and {targetRate}% are {targetLabel}. How many are {targetLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-142": {
-        "template": "An inventory ledger records {totalValue} {wholeLabel}. If {rate1}% are {otherLabel}, {rate2}% are {thirdLabel}, and {targetRate}% are {targetLabel}, find the number of {targetLabel}.",
+        "template": "A warehouse stores {totalValue} {wholeLabel}. Of these, {rate1}% are {otherLabel}, {rate2}% are {thirdLabel} and {targetRate}% are {targetLabel}. How many are {targetLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-143": {
-        "template": "A route carries {totalValue} {wholeLabel}. If {rate1}% are {otherLabel}, {rate2}% are {thirdLabel}, and {targetRate}% are {targetLabel}, find the number of {targetLabel}.",
+        "template": "A transport service carries {totalValue} {wholeLabel}. Of these, {rate1}% are {otherLabel}, {rate2}% are {thirdLabel} and {targetRate}% are {targetLabel}. How many are {targetLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-144": {
-        "template": "A school has {totalValue} {wholeLabel}. If {rate1}% are {otherLabel}, {rate2}% are {thirdLabel}, and {targetRate}% are {targetLabel}, find the number of {targetLabel}.",
+        "template": "A school has {totalValue} {wholeLabel}. Of the total, {rate1}% are {otherLabel} who live at home, {rate2}% are {thirdLabel} who live at home and {targetRate}% are {targetLabel}. How many students live in the hostel?",
         "difficulty": "Medium"
       },
       "PCT-QL-145": {
-        "template": "A family's {wholeLabel} is {valuePrefix}{totalValue}. If {rate1}% is spent on {otherLabel}, {rate2}% on {thirdLabel}, {rate3}% on {fourthLabel}, and the remaining {targetRate}% on {targetLabel}, find the amount spent on {targetLabel}.",
+        "template": "A family divides its {wholeLabel} of {valuePrefix}{totalValue} among {otherLabel} ({rate1}%), {thirdLabel} ({rate2}%), {fourthLabel} ({rate3}%) and {targetLabel} ({targetRate}%). How much is allocated to {targetLabel}?",
         "difficulty": "Hard"
       },
       "PCT-QL-146": {
-        "template": "A production batch has {totalValue} {wholeLabel}. If {rate1}% are {otherLabel}, {rate2}% are {thirdLabel}, and {targetRate}% are {targetLabel}, find the number of {targetLabel}.",
+        "template": "A production line turns out {totalValue} {wholeLabel}. Of these, {rate1}% are {otherLabel}, {rate2}% are {thirdLabel} and {targetRate}% are {targetLabel}. How many are {targetLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-147": {
-        "template": "In a hospital register of {totalValue} {wholeLabel}, {rate1}% are {otherLabel}, {rate2}% are {thirdLabel}, and {targetRate}% are {targetLabel}. Find the number of {targetLabel}.",
+        "template": "A hospital admits {totalValue} {wholeLabel}. Of these, {rate1}% are {otherLabel}, {rate2}% are {thirdLabel} and {targetRate}% are {targetLabel}. How many are {targetLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-148": {
-        "template": "A depot stores {totalValue} {wholeLabel}. If {rate1}% are {otherLabel}, {rate2}% are {thirdLabel}, and {targetRate}% are {targetLabel}, find the number of {targetLabel}.",
+        "template": "A depot stores {totalValue} {wholeLabel}. Of these, {rate1}% are {otherLabel}, {rate2}% are {thirdLabel} and {targetRate}% are {targetLabel}. How many are {targetLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-149": {
-        "template": "A survey has {totalValue} {wholeLabel}. If {rate1}% are {otherLabel}, {rate2}% are {thirdLabel}, and {targetRate}% are {targetLabel}, find the number of {targetLabel}.",
+        "template": "A survey covers {totalValue} {wholeLabel}. Of these, {rate1}% are {otherLabel}, {rate2}% are {thirdLabel} and {targetRate}% are {targetLabel}. How many are {targetLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-150": {
-        "template": "A warehouse dispatch record has {totalValue} {wholeLabel}. If {rate1}% are {otherLabel}, {rate2}% are {thirdLabel}, {rate3}% are {fourthLabel}, and the remaining {targetRate}% are {targetLabel}, find the number of {targetLabel}.",
+        "template": "A courier sorts {totalValue} {wholeLabel} into four delivery categories. If {rate1}% are {otherLabel}, {rate2}% are {thirdLabel}, {rate3}% are {fourthLabel}, and the remaining {targetRate}% are {targetLabel}, find the number of {targetLabel}.",
         "difficulty": "Hard"
       }
     }

@@ -2,11 +2,11 @@
   "PCT-CP-001": {
     "families": {
       "PCT-QL-001": {
-        "template": "A {wholeLabel} is {valuePrefix}{originalValue}. If it decreases by {decreaseRate}%, find the new {wholeLabel}.",
+        "template": "The {wholeLabel} falls by {decreaseRate}% from {valuePrefix}{originalValue}. What is the new {wholeLabel}?",
         "difficulty": "Easy"
       },
       "PCT-QL-002": {
-        "template": "A {wholeLabel} is {originalValue}. If it decreases by {decreaseRate}%, find the new {wholeLabel}.",
+        "template": "The {wholeLabel} falls by {decreaseRate}% from {originalValue}. What is the new {wholeLabel}?",
         "difficulty": "Easy"
       },
       "PCT-QL-021": {
@@ -18,7 +18,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-023": {
-        "template": "The {wholeLabel} was {originalValue}. After a decrease of {decreaseRate}%, find its present value.",
+        "template": "The {wholeLabel} falls by {decreaseRate}% from {valuePrefix}{originalValue}. What is the new {wholeLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-051": {
@@ -66,15 +66,15 @@
   "PCT-CP-002": {
     "families": {
       "PCT-QL-003": {
-        "template": "A {wholeLabel} of {valuePrefix}{originalValue} decreases by {decreaseRate}%. Find the decrease amount only.",
+        "template": "The {wholeLabel} falls by {decreaseRate}% from {valuePrefix}{originalValue}. How much does it decrease?",
         "difficulty": "Easy"
       },
       "PCT-QL-004": {
-        "template": "The {wholeLabel} was {originalValue} and it decreased by {decreaseRate}%. Find the decrease only.",
+        "template": "The {wholeLabel} falls by {decreaseRate}% from {originalValue}. How much does it decrease?",
         "difficulty": "Easy"
       },
       "PCT-QL-024": {
-        "template": "A shop offers a discount of {decreaseRate}% on the {wholeLabel} of {originalValue}. Find the discount amount only.",
+        "template": "The {wholeLabel} falls by {decreaseRate}% from {valuePrefix}{originalValue}. How much does it decrease?",
         "difficulty": "Easy"
       },
       "PCT-QL-025": {
@@ -130,15 +130,15 @@
   "PCT-CP-003": {
     "families": {
       "PCT-QL-005": {
-        "template": "After a {decreaseRate}% decrease, the {wholeLabel} became {decreasedValue}. Find the starting {wholeLabel}.",
+        "template": "After a {decreaseRate}% decrease, the {wholeLabel} stands at {valuePrefix}{decreasedValue}. What was it before the decrease?",
         "difficulty": "Medium"
       },
       "PCT-QL-006": {
-        "template": "After a {decreaseRate}% decrease, the {wholeLabel} became {decreasedValue}. Find the original {wholeLabel}.",
+        "template": "After a {decreaseRate}% decrease, the {wholeLabel} stands at {decreasedValue}. What was it before the decrease?",
         "difficulty": "Medium"
       },
       "PCT-QL-027": {
-        "template": "After a {decreaseRate}% discount, the {wholeLabel} became {decreasedValue}. Find the marked price.",
+        "template": "After a {decreaseRate}% decrease, the {wholeLabel} stands at {valuePrefix}{decreasedValue}. What was it before the decrease?",
         "difficulty": "Medium"
       },
       "PCT-QL-028": {
@@ -146,7 +146,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-029": {
-        "template": "After a {decreaseRate}% decrease, the {wholeLabel} became {decreasedValue}. Find the original value.",
+        "template": "After a {decreaseRate}% decrease, the {wholeLabel} stands at {valuePrefix}{decreasedValue}. What was it before the decrease?",
         "difficulty": "Hard"
       },
       "PCT-QL-071": {
@@ -194,63 +194,63 @@
   "PCT-CP-004": {
     "families": {
       "PCT-QL-007": {
-        "template": "If a {wholeLabel} decreases by {decreaseRate}%, what multiplier represents the remaining value?",
+        "template": "The {wholeLabel} falls by {decreaseRate}%. By what factor must the original {wholeLabel} be multiplied to obtain the revised figure?",
         "difficulty": "Easy"
       },
       "PCT-QL-008": {
-        "template": "A {wholeLabel} decreases by {decreaseRate}%. Find the multiplier for the revised value.",
+        "template": "The {wholeLabel} falls by {decreaseRate}%. By what factor must the original {wholeLabel} be multiplied to obtain the revised figure?",
         "difficulty": "Easy"
       },
       "PCT-QL-030": {
-        "template": "If the {wholeLabel} is reduced by {decreaseRate}%, find the single multiplier for the remaining amount.",
+        "template": "The {wholeLabel} falls by {decreaseRate}%. By what factor must the original {wholeLabel} be multiplied to obtain the revised figure?",
         "difficulty": "Easy"
       },
       "PCT-QL-031": {
-        "template": "If the {wholeLabel} is cut by {decreaseRate}%, find the single multiplier for the revised value.",
+        "template": "The {wholeLabel} falls by {decreaseRate}%. By what factor must the original {wholeLabel} be multiplied to obtain the revised figure?",
         "difficulty": "Easy"
       },
       "PCT-QL-032": {
-        "template": "If the {wholeLabel} decreases by {decreaseRate}%, find the multiplier for the remaining {wholeLabel}.",
+        "template": "The {wholeLabel} falls by {decreaseRate}%. By what factor must the original {wholeLabel} be multiplied to obtain the revised figure?",
         "difficulty": "Medium"
       },
       "PCT-QL-081": {
-        "template": "If a {wholeLabel} falls by {decreaseRate}%, find the multiplying factor for the value left.",
+        "template": "The basic {wholeLabel} falls by {decreaseRate}%. By what factor must the original basic {wholeLabel} be multiplied to obtain the revised figure?",
         "difficulty": "Easy"
       },
       "PCT-QL-082": {
-        "template": "A {wholeLabel} is reduced by {decreaseRate}%. What multiplier should be used to get the new value?",
+        "template": "The {wholeLabel} falls by {decreaseRate}%. By what factor must the original {wholeLabel} be multiplied to obtain the revised figure?",
         "difficulty": "Easy"
       },
       "PCT-QL-083": {
-        "template": "What is the multiplication factor for a {decreaseRate}% decrease in a {wholeLabel}?",
+        "template": "The {wholeLabel} falls by {decreaseRate}%. By what factor must the original {wholeLabel} be multiplied to obtain the revised figure?",
         "difficulty": "Easy"
       },
       "PCT-QL-084": {
-        "template": "For a {wholeLabel}, a decrease of {decreaseRate}% is equivalent to what multiplier?",
+        "template": "The annual {wholeLabel} falls by {decreaseRate}%. By what factor must the original annual {wholeLabel} be multiplied to obtain the revised figure?",
         "difficulty": "Easy"
       },
       "PCT-QL-085": {
-        "template": "If the {wholeLabel} goes down by {decreaseRate}%, find the factor for the remaining value.",
+        "template": "The {wholeLabel} falls by {decreaseRate}%. By what factor must the original {wholeLabel} be multiplied to obtain the revised figure?",
         "difficulty": "Medium"
       },
       "PCT-QL-086": {
-        "template": "A {wholeLabel} is revised downward by {decreaseRate}%. Find the corresponding multiplier.",
+        "template": "The {wholeLabel} falls by {decreaseRate}%. By what factor must the original {wholeLabel} be multiplied to obtain the revised figure?",
         "difficulty": "Medium"
       },
       "PCT-QL-087": {
-        "template": "Find the multiplier that represents a {decreaseRate}% decrease in the {wholeLabel}.",
+        "template": "The {wholeLabel} figure falls by {decreaseRate}%. By what factor must the original {wholeLabel} be multiplied to obtain the revised figure?",
         "difficulty": "Medium"
       },
       "PCT-QL-088": {
-        "template": "By what multiplying factor does a {wholeLabel} change when it decreases by {decreaseRate}%?",
+        "template": "The closing {wholeLabel} falls by {decreaseRate}%. By what factor must the original closing {wholeLabel} be multiplied to obtain the revised figure?",
         "difficulty": "Medium"
       },
       "PCT-QL-089": {
-        "template": "When the {wholeLabel} decreases by {decreaseRate}%, what is the new-value factor?",
+        "template": "The {wholeLabel} falls by {decreaseRate}%. By what factor must the original {wholeLabel} be multiplied to obtain the revised figure?",
         "difficulty": "Medium"
       },
       "PCT-QL-090": {
-        "template": "Express a {decreaseRate}% cut in the {wholeLabel} as a multiplier.",
+        "template": "The hourly {wholeLabel} falls by {decreaseRate}%. By what factor must the original hourly {wholeLabel} be multiplied to obtain the revised figure?",
         "difficulty": "Medium"
       }
     }
@@ -258,11 +258,11 @@
   "PCT-CP-005": {
     "families": {
       "PCT-QL-009": {
-        "template": "A {wholeLabel} of {valuePrefix}{originalValue} first decreased by {rate1}% and then by {rate2}%. Find the final {wholeLabel}.",
+        "template": "The initial {wholeLabel} is {valuePrefix}{originalValue}. It falls by {rate1}% and then by {rate2}% of the revised figure. What is the final {wholeLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-010": {
-        "template": "The {wholeLabel} was {originalValue}. It decreased by {rate1}% and then by {rate2}%. Find the new {wholeLabel}.",
+        "template": "The initial {wholeLabel} is {originalValue}. It falls by {rate1}% and then by {rate2}% of the revised figure. What is the final {wholeLabel}?",
         "difficulty": "Medium"
       },
       "PCT-QL-033": {
@@ -286,7 +286,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-093": {
-        "template": "A {wholeLabel} worth {valuePrefix}{originalValue} goes down first by {rate1}% and then by {rate2}%. Find the final {wholeLabel}.",
+        "template": "Under a revised pay agreement, a {wholeLabel} of {valuePrefix}{originalValue} goes down first by {rate1}% and then by {rate2}%. Find the final {wholeLabel}.",
         "difficulty": "Medium"
       },
       "PCT-QL-094": {
@@ -322,63 +322,63 @@
   "PCT-CP-006": {
     "families": {
       "PCT-QL-011": {
-        "template": "A {wholeLabel} decreased first by {rate1}% and then by {rate2}%. Find the overall percentage decrease.",
+        "template": "The {wholeLabel} falls by {rate1}% and then by {rate2}% of the revised figure. What single percentage decrease would give the same result?",
         "difficulty": "Medium"
       },
       "PCT-QL-012": {
-        "template": "The {wholeLabel} decreased by {rate1}% and then again by {rate2}%. Find the net percentage decrease.",
+        "template": "The {wholeLabel} falls by {rate1}% and then by {rate2}% of the revised figure. What single percentage decrease would give the same result?",
         "difficulty": "Medium"
       },
       "PCT-QL-036": {
-        "template": "The {wholeLabel} fell by {rate1}% and then by {rate2}%. Find the net percentage decrease.",
+        "template": "The {wholeLabel} figure falls by {rate1}% and then by {rate2}% of the revised figure. What single percentage decrease would give the same result?",
         "difficulty": "Medium"
       },
       "PCT-QL-037": {
-        "template": "The {wholeLabel} decreased by {rate1}% and then by {rate2}%. Find the actual overall percentage decrease.",
+        "template": "The {wholeLabel} falls by {rate1}% and then by {rate2}% of the revised figure. What single percentage decrease would give the same result?",
         "difficulty": "Hard"
       },
       "PCT-QL-038": {
-        "template": "For a {wholeLabel}, two successive decreases are {rate1}% and {rate2}%. Find the equivalent one-step percentage decrease.",
+        "template": "The {wholeLabel} falls by {rate1}% and then by {rate2}% of the revised figure. What single percentage decrease would give the same result?",
         "difficulty": "Hard"
       },
       "PCT-QL-101": {
-        "template": "A {wholeLabel} decreases by {rate1}% and then by {rate2}%. Find the net percentage decrease.",
+        "template": "The wholesale {wholeLabel} falls by {rate1}% and then by {rate2}% of the revised figure. What single percentage decrease would give the same result?",
         "difficulty": "Medium"
       },
       "PCT-QL-102": {
-        "template": "Successive decreases of {rate1}% and {rate2}% are applied to a {wholeLabel}. What is the overall percentage decrease?",
+        "template": "The {wholeLabel} falls by {rate1}% and then by {rate2}% of the revised figure. What single percentage decrease would give the same result?",
         "difficulty": "Medium"
       },
       "PCT-QL-103": {
-        "template": "The {wholeLabel} falls first by {rate1}% and then by {rate2}%. Find the equivalent single percentage decrease.",
+        "template": "The monthly {wholeLabel} revenue falls by {rate1}% and then by {rate2}% of the revised figure. What single percentage decrease would give the same result?",
         "difficulty": "Medium"
       },
       "PCT-QL-104": {
-        "template": "A {wholeLabel} is decreased successively by {rate1}% and {rate2}%. Find the equivalent single percentage decrease.",
+        "template": "The {wholeLabel} falls by {rate1}% and then by {rate2}% of the revised figure. What single percentage decrease would give the same result?",
         "difficulty": "Medium"
       },
       "PCT-QL-105": {
-        "template": "A {wholeLabel} decreases by {rate1}% and then by {rate2}%. By what percentage has it decreased overall?",
+        "template": "The {wholeLabel} falls by {rate1}% and then by {rate2}% of the revised figure. What single percentage decrease would give the same result?",
         "difficulty": "Medium"
       },
       "PCT-QL-106": {
-        "template": "A {wholeLabel} decreases by {rate1}% and then by {rate2}%. Find the net percentage decrease.",
+        "template": "The {wholeLabel} falls by {rate1}% and then by {rate2}% of the revised figure. What single percentage decrease would give the same result?",
         "difficulty": "Hard"
       },
       "PCT-QL-107": {
-        "template": "Two successive falls of {rate1}% and {rate2}% are recorded in a {wholeLabel}. Find the final percentage decrease.",
+        "template": "The daily {wholeLabel} falls by {rate1}% and then by {rate2}% of the revised figure. What single percentage decrease would give the same result?",
         "difficulty": "Hard"
       },
       "PCT-QL-108": {
-        "template": "The value of a {wholeLabel} is reduced by {rate1}% and then by {rate2}%. What is the overall percent fall?",
+        "template": "The {wholeLabel} falls by {rate1}% and then by {rate2}% of the revised figure. What single percentage decrease would give the same result?",
         "difficulty": "Hard"
       },
       "PCT-QL-109": {
-        "template": "A {wholeLabel} decreases by {rate1}% and then by {rate2}%. Find the combined percentage decrease.",
+        "template": "The {wholeLabel} falls by {rate1}% and then by {rate2}% of the revised figure. What single percentage decrease would give the same result?",
         "difficulty": "Hard"
       },
       "PCT-QL-110": {
-        "template": "If the {wholeLabel} decreases by {rate1}% in one stage and {rate2}% in the next stage, find the net percentage decrease.",
+        "template": "The daily {wholeLabel} falls by {rate1}% and then by {rate2}% of the revised figure. What single percentage decrease would give the same result?",
         "difficulty": "Hard"
       }
     }
@@ -386,63 +386,63 @@
   "PCT-CP-007": {
     "families": {
       "PCT-QL-013": {
-        "template": "{labelA} was {valuePrefix}{originalA} and decreased by {rateA}%. {labelB} was {valuePrefix}{originalB} and decreased by {rateB}%. Find the difference between their new values.",
+        "template": "Initially, {labelA} and {labelB} are {valuePrefix}{originalA} and {valuePrefix}{originalB}, respectively. They decrease by {rateA}% and {rateB}%, respectively. What is the difference between the revised figures?",
         "difficulty": "Hard"
       },
       "PCT-QL-014": {
-        "template": "{labelA} was {originalA} and decreased by {rateA}%. {labelB} was {originalB} and decreased by {rateB}%. Find the difference between their new values.",
+        "template": "Initially, {labelA} and {labelB} are {originalA} and {originalB}, respectively. They decrease by {rateA}% and {rateB}%, respectively. What is the difference between the revised figures?",
         "difficulty": "Hard"
       },
       "PCT-QL-039": {
-        "template": "The {labelA} was {originalA} and the {labelB} was {originalB}. They decreased by {rateA}% and {rateB}% respectively. Find the difference between the remaining values.",
+        "template": "Initially, {labelA} and {labelB} are {originalA} and {originalB}, respectively. They decrease by {rateA}% and {rateB}%, respectively. What is the difference between the revised figures?",
         "difficulty": "Hard"
       },
       "PCT-QL-040": {
-        "template": "The {labelA} was {originalA} and the {labelB} was {originalB}. They decreased by {rateA}% and {rateB}% respectively. Find the difference between the new values.",
+        "template": "Initially, {labelA} and {labelB} are {valuePrefix}{originalA} and {valuePrefix}{originalB}, respectively. They decrease by {rateA}% and {rateB}%, respectively. What is the difference between the revised figures?",
         "difficulty": "Hard"
       },
       "PCT-QL-041": {
-        "template": "The {labelA} was {originalA} and the {labelB} was {originalB}. They decreased by {rateA}% and {rateB}% respectively. Find the difference between the final values.",
+        "template": "Initially, {labelA} and {labelB} are {originalA} and {originalB}, respectively. They decrease by {rateA}% and {rateB}%, respectively. What is the difference between the revised figures?",
         "difficulty": "Hard"
       },
       "PCT-QL-111": {
-        "template": "{labelA} was {valuePrefix}{originalA} and fell by {rateA}%, while {labelB} was {valuePrefix}{originalB} and fell by {rateB}%. Find the difference between their final values.",
+        "template": "Initially, {labelA} and {labelB} are {valuePrefix}{originalA} and {valuePrefix}{originalB}, respectively. They decrease by {rateA}% and {rateB}%, respectively. What is the difference between the revised figures?",
         "difficulty": "Hard"
       },
       "PCT-QL-112": {
-        "template": "The initial {labelA} was {valuePrefix}{originalA} and the initial {labelB} was {valuePrefix}{originalB}. After decreases of {rateA}% and {rateB}% respectively, find the difference between the new values.",
+        "template": "At a logistics firm, initially, {labelA} and {labelB} are {valuePrefix}{originalA} and {valuePrefix}{originalB}, respectively. They decrease by {rateA}% and {rateB}%, respectively. What is the difference between the revised figures?",
         "difficulty": "Hard"
       },
       "PCT-QL-113": {
-        "template": "A {labelA} of {valuePrefix}{originalA} and a {labelB} of {valuePrefix}{originalB} are reduced by {rateA}% and {rateB}% respectively. Find the difference between the resulting amounts.",
+        "template": "Initially, {labelA} and {labelB} are {valuePrefix}{originalA} and {valuePrefix}{originalB}, respectively. They decrease by {rateA}% and {rateB}%, respectively. What is the difference between the revised figures?",
         "difficulty": "Hard"
       },
       "PCT-QL-114": {
-        "template": "{labelA} starts at {valuePrefix}{originalA} and {labelB} starts at {valuePrefix}{originalB}. If they decrease by {rateA}% and {rateB}%, find the gap between their final values.",
+        "template": "Initially, {labelA} and {labelB} are {valuePrefix}{originalA} and {valuePrefix}{originalB}, respectively. They decrease by {rateA}% and {rateB}%, respectively. What is the difference between the revised figures?",
         "difficulty": "Hard"
       },
       "PCT-QL-115": {
-        "template": "The {labelA} is {valuePrefix}{originalA}, while the {labelB} is {valuePrefix}{originalB}. After percentage decreases of {rateA}% and {rateB}%, find the difference between the two updated values.",
+        "template": "Initially, {labelA} and {labelB} are {valuePrefix}{originalA} and {valuePrefix}{originalB}, respectively. They decrease by {rateA}% and {rateB}%, respectively. What is the difference between the revised figures?",
         "difficulty": "Hard"
       },
       "PCT-QL-116": {
-        "template": "{labelA} was {originalA} and fell by {rateA}%, while {labelB} was {originalB} and fell by {rateB}%. Find the difference between their new totals.",
+        "template": "Initially, {labelA} and {labelB} are {originalA} and {originalB}, respectively. They decrease by {rateA}% and {rateB}%, respectively. What is the difference between the revised figures?",
         "difficulty": "Hard"
       },
       "PCT-QL-117": {
-        "template": "The initial {labelA} was {originalA} and the initial {labelB} was {originalB}. After decreases of {rateA}% and {rateB}% respectively, find the difference between the final numbers.",
+        "template": "Initially, {labelA} and {labelB} are {originalA} and {originalB}, respectively. They decrease by {rateA}% and {rateB}%, respectively. What is the difference between the revised figures?",
         "difficulty": "Hard"
       },
       "PCT-QL-118": {
-        "template": "A {labelA} of {originalA} and a {labelB} of {originalB} are reduced by {rateA}% and {rateB}% respectively. Find the difference between the resulting counts.",
+        "template": "Initially, {labelA} and {labelB} are {originalA} and {originalB}, respectively. They decrease by {rateA}% and {rateB}%, respectively. What is the difference between the revised figures?",
         "difficulty": "Hard"
       },
       "PCT-QL-119": {
-        "template": "{labelA} begins at {originalA} and {labelB} begins at {originalB}. If they fall by {rateA}% and {rateB}%, find the difference between the final values.",
+        "template": "Initially, {labelA} and {labelB} are {originalA} and {originalB}, respectively. They decrease by {rateA}% and {rateB}%, respectively. What is the difference between the revised figures?",
         "difficulty": "Hard"
       },
       "PCT-QL-120": {
-        "template": "The {labelA} was {originalA}, while the {labelB} was {originalB}. After percentage decreases of {rateA}% and {rateB}%, find the difference between the updated figures.",
+        "template": "Initially, {labelA} and {labelB} are {originalA} and {originalB}, respectively. They decrease by {rateA}% and {rateB}%, respectively. What is the difference between the revised figures?",
         "difficulty": "Hard"
       }
     }
@@ -450,63 +450,63 @@
   "PCT-CP-008": {
     "families": {
       "PCT-QL-015": {
-        "template": "Out of {totalValue} {wholeLabel}, {partRate}% were {partLabel} and the rest were {otherLabel}. If {partLabel} decreased by {partDecreaseRate}% and {otherLabel} decreased by {otherDecreaseRate}%, find the new percentage of {partLabel}.",
+        "template": "Of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. The two groups shrink by {partDecreaseRate}% and {otherDecreaseRate}%, respectively. What percentage of the new total are {partLabel}?",
         "difficulty": "Hard"
       },
       "PCT-QL-016": {
-        "template": "Out of {totalValue} {wholeLabel}, {partRate}% were {partLabel}. After {partLabel} decreased by {partDecreaseRate}% and {otherLabel} by {otherDecreaseRate}%, find the new percentage of {partLabel}.",
+        "template": "Of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. The two groups shrink by {partDecreaseRate}% and {otherDecreaseRate}%, respectively. What percentage of the new total are {partLabel}?",
         "difficulty": "Hard"
       },
       "PCT-QL-042": {
-        "template": "A company has {totalValue} {wholeLabel}. {partRate}% are {partLabel}, and the rest are {otherLabel}. The two groups decrease by {partDecreaseRate}% and {otherDecreaseRate}%. Find the new share of {partLabel}.",
+        "template": "Of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. The two groups shrink by {partDecreaseRate}% and {otherDecreaseRate}%, respectively. What percentage of the new total are {partLabel}?",
         "difficulty": "Hard"
       },
       "PCT-QL-043": {
-        "template": "Out of {totalValue} {wholeLabel}, {partRate}% were {partLabel}, and the rest were {otherLabel}. After the two groups decrease by {partDecreaseRate}% and {otherDecreaseRate}%, find the new percentage of {partLabel}.",
+        "template": "Of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. The two groups shrink by {partDecreaseRate}% and {otherDecreaseRate}%, respectively. What percentage of the new total are {partLabel}?",
         "difficulty": "Hard"
       },
       "PCT-QL-044": {
-        "template": "An inventory of {totalValue} {wholeLabel} is divided into {partRate}% {partLabel} and the rest {otherLabel}. If the two groups decrease by {partDecreaseRate}% and {otherDecreaseRate}%, find the revised percentage of {partLabel}.",
+        "template": "Of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. The two groups shrink by {partDecreaseRate}% and {otherDecreaseRate}%, respectively. What percentage of the new total are {partLabel}?",
         "difficulty": "Hard"
       },
       "PCT-QL-121": {
-        "template": "Out of {totalValue} {wholeLabel}, {partRate}% were {partLabel} and the rest were {otherLabel}. If {partLabel} decrease by {partDecreaseRate}% and {otherLabel} decrease by {otherDecreaseRate}%, find the new percentage of {partLabel}.",
+        "template": "Of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. The two groups shrink by {partDecreaseRate}% and {otherDecreaseRate}%, respectively. What percentage of the new total are {partLabel}?",
         "difficulty": "Hard"
       },
       "PCT-QL-122": {
-        "template": "A group has {totalValue} {wholeLabel}. {partRate}% of them are {partLabel}, and the remaining are {otherLabel}. If the numbers of {partLabel} and {otherLabel} fall by {partDecreaseRate}% and {otherDecreaseRate}% respectively, find the revised percentage of {partLabel}.",
+        "template": "At a textile mill, of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. The two groups shrink by {partDecreaseRate}% and {otherDecreaseRate}%, respectively. What percentage of the new total are {partLabel}?",
         "difficulty": "Hard"
       },
       "PCT-QL-123": {
-        "template": "In a set of {totalValue} {wholeLabel}, {partRate}% are {partLabel}. The remaining are {otherLabel}. If {partLabel} decrease by {partDecreaseRate}% and {otherLabel} by {otherDecreaseRate}%, what percent of the new total are {partLabel}?",
+        "template": "Of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. The two groups shrink by {partDecreaseRate}% and {otherDecreaseRate}%, respectively. What percentage of the new total are {partLabel}?",
         "difficulty": "Hard"
       },
       "PCT-QL-124": {
-        "template": "A survey covers {totalValue} {wholeLabel}, of which {partRate}% are {partLabel}. If {partLabel} decrease by {partDecreaseRate}% and {otherLabel} decrease by {otherDecreaseRate}%, find the new share of {partLabel}.",
+        "template": "Of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. The two groups shrink by {partDecreaseRate}% and {otherDecreaseRate}%, respectively. What percentage of the new total are {partLabel}?",
         "difficulty": "Hard"
       },
       "PCT-QL-125": {
-        "template": "Among {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. After decreases of {partDecreaseRate}% for {partLabel} and {otherDecreaseRate}% for {otherLabel}, find the updated percentage of {partLabel}.",
+        "template": "Of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. The two groups shrink by {partDecreaseRate}% and {otherDecreaseRate}%, respectively. What percentage of the new total are {partLabel}?",
         "difficulty": "Hard"
       },
       "PCT-QL-126": {
-        "template": "A batch contains {totalValue} {wholeLabel}. {partRate}% are {partLabel}, while the remainder are {otherLabel}. If the counts of {partLabel} and {otherLabel} decrease by {partDecreaseRate}% and {otherDecreaseRate}% respectively, find the new percentage of {partLabel}.",
+        "template": "Of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. The two groups shrink by {partDecreaseRate}% and {otherDecreaseRate}%, respectively. What percentage of the new total are {partLabel}?",
         "difficulty": "Hard"
       },
       "PCT-QL-127": {
-        "template": "Out of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. If the numbers of {partLabel} and {otherLabel} decrease by {partDecreaseRate}% and {otherDecreaseRate}% respectively, what is the revised percentage of {partLabel}?",
+        "template": "Of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. The two groups shrink by {partDecreaseRate}% and {otherDecreaseRate}%, respectively. What percentage of the new total are {partLabel}?",
         "difficulty": "Hard"
       },
       "PCT-QL-128": {
-        "template": "There are {totalValue} {wholeLabel} in all, with {partRate}% as {partLabel} and the rest as {otherLabel}. After percentage decreases of {partDecreaseRate}% and {otherDecreaseRate}% in the two groups, find the new percentage of {partLabel}.",
+        "template": "Of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. The two groups shrink by {partDecreaseRate}% and {otherDecreaseRate}%, respectively. What percentage of the new total are {partLabel}?",
         "difficulty": "Hard"
       },
       "PCT-QL-129": {
-        "template": "A total of {totalValue} {wholeLabel} includes {partRate}% {partLabel} and the rest {otherLabel}. If the two groups decrease by {partDecreaseRate}% and {otherDecreaseRate}% respectively, find the new percentage of {partLabel}.",
+        "template": "Of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. The two groups shrink by {partDecreaseRate}% and {otherDecreaseRate}%, respectively. What percentage of the new total are {partLabel}?",
         "difficulty": "Hard"
       },
       "PCT-QL-130": {
-        "template": "In a total of {totalValue} {wholeLabel}, {partRate}% are {partLabel}. The rest are {otherLabel}. After the numbers of {partLabel} and {otherLabel} fall by {partDecreaseRate}% and {otherDecreaseRate}% respectively, find the percentage of {partLabel} in the new total.",
+        "template": "Of {totalValue} {wholeLabel}, {partRate}% are {partLabel} and the rest are {otherLabel}. The two groups shrink by {partDecreaseRate}% and {otherDecreaseRate}%, respectively. What percentage of the new total are {partLabel}?",
         "difficulty": "Hard"
       }
     }
@@ -514,15 +514,15 @@
   "PCT-CP-009": {
     "families": {
       "PCT-QL-017": {
-        "template": "The current {wholeLabel} is {valuePrefix}{currentValue}. Find the required percentage decrease to make it {valuePrefix}{targetValue}.",
+        "template": "What percentage decrease in the {wholeLabel} is needed to go from {valuePrefix}{currentValue} to {valuePrefix}{targetValue}?",
         "difficulty": "Easy"
       },
       "PCT-QL-018": {
-        "template": "The current {wholeLabel} is {currentValue} and the target is {targetValue}. Find the required percentage decrease.",
+        "template": "What percentage decrease in the {wholeLabel} is needed to go from {currentValue} to {targetValue}?",
         "difficulty": "Easy"
       },
       "PCT-QL-045": {
-        "template": "The current {wholeLabel} is {currentValue} and the target is {targetValue}. What percentage decrease is required?",
+        "template": "What percentage decrease in the {wholeLabel} is needed to go from {valuePrefix}{currentValue} to {valuePrefix}{targetValue}?",
         "difficulty": "Easy"
       },
       "PCT-QL-046": {
@@ -534,7 +534,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-131": {
-        "template": "The current {wholeLabel} is {valuePrefix}{currentValue}. Find the percentage decrease needed to make it {valuePrefix}{targetValue}.",
+        "template": "The current basic {wholeLabel} is {valuePrefix}{currentValue}. Find the percentage decrease needed to make it {valuePrefix}{targetValue}.",
         "difficulty": "Easy"
       },
       "PCT-QL-132": {
@@ -550,7 +550,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-135": {
-        "template": "A {wholeLabel} is {valuePrefix}{currentValue} at present. By what percent should it decrease to become {valuePrefix}{targetValue}?",
+        "template": "What percentage decrease in the {wholeLabel} is needed to go from {valuePrefix}{currentValue} to {valuePrefix}{targetValue}?",
         "difficulty": "Medium"
       },
       "PCT-QL-136": {
@@ -578,15 +578,15 @@
   "PCT-CP-010": {
     "families": {
       "PCT-QL-019": {
-        "template": "A {wholeLabel} is {currentValue} at present and decreases by {decreaseRate}% every month. Find the {wholeLabel} after {periodCount} months.",
+        "template": "The current {wholeLabel} is {currentValue}. It falls by {decreaseRate}% each month. What will the {wholeLabel} be after {periodCount} months?",
         "difficulty": "Medium"
       },
       "PCT-QL-020": {
-        "template": "A {wholeLabel} is {valuePrefix}{currentValue} at present and decreases by {decreaseRate}% every year. Find the {wholeLabel} after {periodCount} years.",
+        "template": "The current {wholeLabel} is {valuePrefix}{currentValue}. It falls by {decreaseRate}% each year. What will the {wholeLabel} be after {periodCount} years?",
         "difficulty": "Medium"
       },
       "PCT-QL-048": {
-        "template": "The {wholeLabel} is {currentValue} and it decreases by {decreaseRate}% every year. Find the {wholeLabel} after {periodCount} years.",
+        "template": "The current {wholeLabel} is {valuePrefix}{currentValue}. It falls by {decreaseRate}% each year. What will the {wholeLabel} be after {periodCount} years?",
         "difficulty": "Medium"
       },
       "PCT-QL-049": {
@@ -618,7 +618,7 @@
         "difficulty": "Hard"
       },
       "PCT-QL-146": {
-        "template": "A {wholeLabel} is {valuePrefix}{currentValue} at present and decreases by {decreaseRate}% per year. Find the {wholeLabel} after {periodCount} years.",
+        "template": "The current {wholeLabel} is {valuePrefix}{currentValue}. It falls by {decreaseRate}% each year. What will the {wholeLabel} be after {periodCount} years?",
         "difficulty": "Medium"
       },
       "PCT-QL-147": {
@@ -626,7 +626,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-148": {
-        "template": "An asset has a {wholeLabel} of {valuePrefix}{currentValue}. If it depreciates by {decreaseRate}% annually, find its value after {periodCount} years.",
+        "template": "An asset has a current {wholeLabel} of {valuePrefix}{currentValue}. If it depreciates by {decreaseRate}% annually, find its value after {periodCount} years.",
         "difficulty": "Medium"
       },
       "PCT-QL-149": {

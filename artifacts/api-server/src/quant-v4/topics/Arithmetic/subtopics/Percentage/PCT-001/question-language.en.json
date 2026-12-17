@@ -2,483 +2,483 @@
   "PCT-CP-001": {
     "families": {
       "PCT-QL-001": {
-        "template": "In an election, {percentageRate}% of the {baseValue} registered voters cast their votes. How many votes were cast?",
+        "template": "A constituency has {baseValue} registered voters. If the turnout is {percentageRate}%, how many people vote?",
         "difficulty": "Easy"
       },
       "PCT-QL-101": {
-        "template": "A candidate scored {percentageRate}% of the total {baseValue} marks in an examination. How many marks did he score?",
+        "template": "An examination carries {baseValue} marks. How many marks does a candidate need to score {percentageRate}%?",
         "difficulty": "Easy"
       },
       "PCT-QL-201": {
-        "template": "Out of a population of {baseValue} in a village, {percentageRate}% are literate. How many people are literate?",
+        "template": "A village has {baseValue} residents and a literacy rate of {percentageRate}%. How many residents are literate?",
         "difficulty": "Easy"
       },
       "PCT-QL-301": {
-        "template": "A clinic has a monthly operating grant of Rs. {baseValue}. It spends {percentageRate}% on medicines. Find the medicine expenditure.",
+        "template": "A clinic receives ₹{baseValue} a month for operating expenses. If it uses {percentageRate}% of this grant for medicines, how much does it spend on medicines?",
         "difficulty": "Easy"
       },
       "PCT-QL-401": {
-        "template": "The marked price of an article is Rs. {baseValue}. If the discount is {percentageRate}%, find the discount amount.",
+        "template": "A shop offers {percentageRate}% off an article marked at ₹{baseValue}. What amount is deducted from the marked price?",
         "difficulty": "Easy"
       },
       "PCT-QL-501": {
-        "template": "If a factory produces {baseValue} units per day, and {percentageRate}% of them are defective, how many defective units are produced daily?",
+        "template": "A factory turns out {baseValue} units each day. At a defect rate of {percentageRate}%, how many defective units does it produce daily?",
         "difficulty": "Easy"
       },
       "PCT-QL-601": {
-        "template": "In a school, {percentageRate}% of the {baseValue} students are girls. How many girls are there?",
+        "template": "Girls account for {percentageRate}% of a school's {baseValue} students. How many girls attend the school?",
         "difficulty": "Easy"
       },
       "PCT-QL-701": {
-        "template": "A mixture contains {baseValue} liters of liquid, of which {percentageRate}% is water. How much water is there?",
+        "template": "Water makes up {percentageRate}% of a {baseValue} litre mixture by volume. How many litres of water are in the mixture?",
         "difficulty": "Easy"
       },
       "PCT-QL-801": {
-        "template": "Rahul has Rs. {baseValue} with him. He gives {percentageRate}% of it to his friend. How much money did he give?",
+        "template": "Rahul gives a friend {percentageRate}% of the ₹{baseValue} he has. How much does his friend receive?",
         "difficulty": "Easy"
       },
       "PCT-QL-901": {
-        "template": "The marked price of a book is Rs. {baseValue}. The shopkeeper gives a {percentageRate}% discount. What is the discount given?",
+        "template": "A book is marked at ₹{baseValue}. What is the value of a {percentageRate}% discount on the book?",
         "difficulty": "Easy"
       },
       "PCT-QL-1001": {
-        "template": "An attendance register lists {baseValue} students, and {percentageRate}% were present on Monday. How many students attended the class?",
+        "template": "Of the {baseValue} students enrolled in a school, {percentageRate}% attended on Monday. How many were present?",
         "difficulty": "Easy"
       },
       "PCT-QL-1101": {
-        "template": "A fruit seller had {baseValue} apples. He sold {percentageRate}% of them. Find the number of apples sold.",
+        "template": "A vendor sells {percentageRate}% of a consignment of {baseValue} apples. How many apples does the vendor sell?",
         "difficulty": "Easy"
       },
       "PCT-QL-1201": {
-        "template": "Out of {baseValue} candidates who appeared for an exam, {percentageRate}% passed. How many passed?",
+        "template": "An examination has a pass rate of {percentageRate}%. If {baseValue} candidates take it, how many pass?",
         "difficulty": "Easy"
       },
       "PCT-QL-1301": {
-        "template": "The total weight of an alloy is {baseValue} kg. If {percentageRate}% of it is copper, find the weight of copper.",
+        "template": "Copper makes up {percentageRate}% by weight of a {baseValue} kg alloy. How many kilograms of copper does it contain?",
         "difficulty": "Easy"
       },
       "PCT-QL-1401": {
-        "template": "If {percentageRate}% of {baseValue} is equal to x, then what is the value of x?",
+        "template": "If x represents {percentageRate}% of {baseValue}, find x.",
         "difficulty": "Easy"
       },
       "PCT-QL-1501": {
-        "template": "A library has {baseValue} books, and {percentageRate}% of them are fiction. How many fiction books are there?",
+        "template": "Fiction accounts for {percentageRate}% of the {baseValue} books in a library. How many books are works of fiction?",
         "difficulty": "Easy"
       },
       "PCT-QL-1601": {
-        "template": "A person saves {percentageRate}% of a salary of Rs. {baseValue}. Find the savings.",
+        "template": "A salaried employee earns ₹{baseValue} and saves {percentageRate}% of the salary. How much does the employee save?",
         "difficulty": "Easy"
       },
       "PCT-QL-1701": {
-        "template": "In a garden of {baseValue} trees, {percentageRate}% are mango trees. How many mango trees are there?",
+        "template": "Mango trees account for {percentageRate}% of a garden's {baseValue} trees. How many mango trees are there?",
         "difficulty": "Easy"
       },
       "PCT-QL-1801": {
-        "template": "A water tank holds {baseValue} liters. {percentageRate}% of the water was consumed. How much water was used?",
+        "template": "A full tank contains {baseValue} litres of water. How many litres are used if {percentageRate}% of the water is consumed?",
         "difficulty": "Easy"
       },
       "PCT-QL-1901": {
-        "template": "An investor earns a profit of {percentageRate}% on Rs. {baseValue}. Find the profit amount.",
+        "template": "An investor earns a return of {percentageRate}% on ₹{baseValue}. How much profit does the investor make?",
         "difficulty": "Easy"
       },
       "PCT-QL-002": {
-        "template": "A polling booth had {baseValue} registered voters, and {percentageRate}% of them voted. How many votes were cast?",
+        "template": "Of the {baseValue} voters assigned to a polling station, {percentageRate}% cast a ballot. How many votes were cast there?",
         "difficulty": "Easy"
       },
       "PCT-QL-102": {
-        "template": "A result sheet lists {baseValue} as the maximum marks. If a candidate scored {percentageRate}%, how many marks did he score?",
+        "template": "An examination has {baseValue} as the maximum marks. If a candidate scored {percentageRate}%, how many marks did he score?",
         "difficulty": "Easy"
       },
       "PCT-QL-202": {
-        "template": "A village literacy survey covers {baseValue} people. If {percentageRate}% are literate, how many people are literate?",
+        "template": "In a survey of {baseValue} villagers, {percentageRate}% could read and write. How many of those surveyed were literate?",
         "difficulty": "Easy"
       },
       "PCT-QL-302": {
-        "template": "A district museum has an annual maintenance fund of Rs. {baseValue}. It spends {percentageRate}% on restoration work. Find the restoration expenditure.",
+        "template": "A museum sets aside {percentageRate}% of its annual maintenance fund of ₹{baseValue} for restoration. What sum is set aside?",
         "difficulty": "Easy"
       },
       "PCT-QL-402": {
-        "template": "A book is marked at Rs. {baseValue}. If a discount of {percentageRate}% is given, find the discount.",
+        "template": "A book carries a price tag of ₹{baseValue}. How much does a customer save with a discount of {percentageRate}%?",
         "difficulty": "Easy"
       },
       "PCT-QL-502": {
-        "template": "A daily inspection sheet lists {baseValue} produced units, of which {percentageRate}% are defective. How many defective units were found?",
+        "template": "A factory produces {baseValue} units, of which {percentageRate}% are defective. How many defective units were found?",
         "difficulty": "Easy"
       },
       "PCT-QL-602": {
-        "template": "In a class of {baseValue} students, {percentageRate}% are girls. Find the number of girls.",
+        "template": "A class has {baseValue} students. If girls make up {percentageRate}% of the class, how many girls are there?",
         "difficulty": "Easy"
       },
       "PCT-QL-702": {
-        "template": "A lab note records {baseValue} liters of solution, with {percentageRate}% water. How many liters of water are in it?",
+        "template": "A tank holds {baseValue} liters of solution, with {percentageRate}% water. How many liters of water are in it?",
         "difficulty": "Easy"
       },
       "PCT-QL-802": {
-        "template": "A cash-book shows Rs. {baseValue} available. If {percentageRate}% of it is paid out, how much money is paid?",
+        "template": "A cashier has ₹{baseValue} and pays out {percentageRate}% of this amount. How much does the cashier pay out?",
         "difficulty": "Easy"
       },
       "PCT-QL-902": {
-        "template": "A sale bill shows a book marked at Rs. {baseValue} with a {percentageRate}% discount. What is the discount amount?",
+        "template": "A bookseller offers {percentageRate}% off a book marked at ₹{baseValue}. How much does the buyer save?",
         "difficulty": "Easy"
       },
       "PCT-QL-1002": {
-        "template": "A class attendance sheet has {baseValue} names, and {percentageRate}% were present. How many students attended?",
+        "template": "Of {baseValue} students registered for a lecture, {percentageRate}% attended. How many attended the lecture?",
         "difficulty": "Easy"
       },
       "PCT-QL-1102": {
-        "template": "A fruit stock register lists {baseValue} apples. If {percentageRate}% were sold, find the number of apples sold.",
+        "template": "A fruit stall starts the day with {baseValue} apples. If {percentageRate}% are sold by noon, how many apples have been sold?",
         "difficulty": "Easy"
       },
       "PCT-QL-1202": {
-        "template": "A result summary has {baseValue} candidates, and {percentageRate}% passed. How many candidates passed?",
+        "template": "Of the {baseValue} candidates who took an exam, {percentageRate}% passed. How many candidates passed?",
         "difficulty": "Easy"
       },
       "PCT-QL-1302": {
-        "template": "A workshop material record shows an alloy weighing {baseValue} kg. If {percentageRate}% is copper, find the weight of copper.",
+        "template": "An alloy weighs {baseValue} kg. If {percentageRate}% is copper, find the weight of copper.",
         "difficulty": "Easy"
       },
       "PCT-QL-1402": {
-        "template": "A worksheet asks for {percentageRate}% of {baseValue}. If that value is x, find x.",
+        "template": "What is {percentageRate}% of {baseValue}?",
         "difficulty": "Easy"
       },
       "PCT-QL-1502": {
-        "template": "A shelf register lists {baseValue} books, and {percentageRate}% are fiction. How many fiction books are there?",
+        "template": "A library holds {baseValue} books, and {percentageRate}% are fiction. How many fiction books are there?",
         "difficulty": "Easy"
       },
       "PCT-QL-1602": {
-        "template": "From a monthly income of Rs. {baseValue}, {percentageRate}% is saved. Find the savings.",
+        "template": "A family sets aside {percentageRate}% of its monthly income of ₹{baseValue}. What are its monthly savings?",
         "difficulty": "Easy"
       },
       "PCT-QL-1702": {
-        "template": "A plantation record lists {baseValue} trees, with {percentageRate}% marked as mango trees. How many mango trees are there?",
+        "template": "An orchard has {baseValue} trees, with {percentageRate}% being mango trees. How many mango trees are there?",
         "difficulty": "Easy"
       },
       "PCT-QL-1802": {
-        "template": "A supply log shows a tank holding {baseValue} liters of water. If {percentageRate}% was used, how much water was consumed?",
+        "template": "A tank initially holds {baseValue} litres of water. If {percentageRate}% is drawn from it, how many litres are drawn?",
         "difficulty": "Easy"
       },
       "PCT-QL-1902": {
-        "template": "A business earns {percentageRate}% profit on an investment of Rs. {baseValue}. Find the profit.",
+        "template": "A business invests ₹{baseValue} and earns a profit of {percentageRate}% on that sum. What is the amount of profit?",
         "difficulty": "Easy"
       },
       "PCT-QL-003": {
-        "template": "Convert {percentageRate}% into its simplest fractional form.",
-        "difficulty": "Easy"
-      },
-      "PCT-QL-103": {
         "template": "Express {percentageRate}% as a fraction in lowest terms.",
         "difficulty": "Easy"
       },
+      "PCT-QL-103": {
+        "template": "A farmer uses {percentageRate}% of a field to grow wheat. What fraction of the field is under wheat?",
+        "difficulty": "Easy"
+      },
       "PCT-QL-203": {
-        "template": "What is the equivalent fraction of {percentageRate}%?",
+        "template": "A train has covered {percentageRate}% of its route. Express the distance covered as a fraction of the entire route.",
         "difficulty": "Easy"
       },
       "PCT-QL-303": {
-        "template": "Write {percentageRate}% in the form of a simple fraction.",
+        "template": "A library lends out {percentageRate}% of its books. What fraction of its books are on loan?",
         "difficulty": "Easy"
       },
       "PCT-QL-403": {
-        "template": "Write {percentageRate}% as a fraction.",
+        "template": "A shop offers a discount of {percentageRate}%. What fraction of the marked price is the discount?",
         "difficulty": "Easy"
       },
       "PCT-QL-503": {
-        "template": "Reduce {percentageRate}% to its simplest fraction.",
+        "template": "A project is {percentageRate}% complete. Express the completed part as a fraction in lowest terms.",
         "difficulty": "Easy"
       },
       "PCT-QL-603": {
-        "template": "Which fraction corresponds exactly to {percentageRate}%?",
+        "template": "A candidate wins {percentageRate}% of the valid votes. What fraction of the valid votes does the candidate receive?",
         "difficulty": "Easy"
       },
       "PCT-QL-703": {
-        "template": "Convert the percentage {percentageRate}% into fractional form.",
+        "template": "A sample of ore contains {percentageRate}% iron by mass. Express the mass of iron as a fraction of the sample mass.",
         "difficulty": "Easy"
       },
       "PCT-QL-803": {
-        "template": "Write {percentageRate}% as a simple fraction.",
+        "template": "What fraction of a full turn is {percentageRate}% of a turn? Give the answer in lowest terms.",
         "difficulty": "Easy"
       },
       "PCT-QL-903": {
-        "template": "Find the fraction represented by {percentageRate}%.",
+        "template": "A stadium has sold {percentageRate}% of its tickets. What fraction of the tickets have been sold?",
         "difficulty": "Easy"
       },
       "PCT-QL-1003": {
-        "template": "Write {percentageRate}% in lowest terms.",
+        "template": "A tank is {percentageRate}% full. What fraction of its capacity is filled?",
         "difficulty": "Easy"
       },
       "PCT-QL-1103": {
-        "template": "What fraction is equal to {percentageRate}%?",
+        "template": "A student scores {percentageRate}% in a test. Express the marks obtained as a fraction of the maximum marks.",
         "difficulty": "Easy"
       },
       "PCT-QL-1203": {
-        "template": "Give the simplest fraction for {percentageRate}%.",
+        "template": "A tank has lost {percentageRate}% of its water through a leak. What fraction of the original water has leaked out?",
         "difficulty": "Easy"
       },
       "PCT-QL-1303": {
-        "template": "Change {percentageRate}% into an equivalent fraction.",
+        "template": "A deposit earns {percentageRate}% simple interest in a year. What fraction of the principal is the interest for that year?",
         "difficulty": "Easy"
       },
       "PCT-QL-1403": {
-        "template": "Convert {percentageRate}% into a fraction.",
+        "template": "A builder reserves {percentageRate}% of a plot for a garden. What fraction of the plot is reserved for the garden?",
         "difficulty": "Easy"
       },
       "PCT-QL-1503": {
-        "template": "Write the fraction for {percentageRate}%.",
+        "template": "In a survey, {percentageRate}% of respondents prefer the bus. What fraction of respondents prefer the bus?",
         "difficulty": "Easy"
       },
       "PCT-QL-1603": {
-        "template": "If a value is {percentageRate}%, what part of the whole is it as a fraction?",
+        "template": "A family saves {percentageRate}% of its income. Express the savings as a fraction of the income.",
         "difficulty": "Easy"
       },
       "PCT-QL-1703": {
-        "template": "Find the simplified fraction that equals {percentageRate}%.",
+        "template": "A printer has used {percentageRate}% of a roll of paper. What fraction of the roll has been used?",
         "difficulty": "Easy"
       },
       "PCT-QL-1803": {
-        "template": "Write down the fraction equivalent to {percentageRate}%.",
+        "template": "A merchant exports {percentageRate}% of the goods purchased. What fraction of the purchase is exported?",
         "difficulty": "Easy"
       },
       "PCT-QL-1903": {
-        "template": "Represent {percentageRate}% as a fraction.",
+        "template": "A reader has finished {percentageRate}% of a book. What fraction of the book has been read?",
         "difficulty": "Easy"
       },
       "PCT-QL-004": {
-        "template": "What percentage of {baseValue} is {value}?",
+        "template": "Express {value} as a percentage of {baseValue}.",
         "difficulty": "Easy"
       },
       "PCT-QL-104": {
-        "template": "A student scored {value} marks out of a total of {baseValue} marks. What is his percentage score?",
+        "template": "A candidate earns {value} out of {baseValue} marks. What is the percentage score?",
         "difficulty": "Easy"
       },
       "PCT-QL-204": {
-        "template": "Out of {baseValue} total apples, {value} were rotten. Find the percentage of rotten apples.",
+        "template": "A fruit seller finds {value} rotten apples in a shipment of {baseValue} apples. What percentage of the shipment is rotten?",
         "difficulty": "Easy"
       },
       "PCT-QL-304": {
-        "template": "A man saves Rs. {value} from his total monthly income of Rs. {baseValue}. Calculate his savings percentage.",
+        "template": "An employee earns ₹{baseValue} per month and saves ₹{value}. What percentage of the monthly income is saved?",
         "difficulty": "Easy"
       },
       "PCT-QL-404": {
-        "template": "If {value} items in a batch of {baseValue} are defective, what is the defect rate in percent?",
+        "template": "An inspector rejects {value} defective items from a batch of {baseValue}. What percentage of the batch is defective?",
         "difficulty": "Easy"
       },
       "PCT-QL-504": {
-        "template": "In an election, a candidate received {value} votes out of a total of {baseValue} valid votes. What percent of votes did he secure?",
+        "template": "A candidate polls {value} of the {baseValue} valid votes cast. What percentage of the valid votes does the candidate receive?",
         "difficulty": "Easy"
       },
       "PCT-QL-604": {
-        "template": "The cost price of an article is Rs. {baseValue} and the profit earned is Rs. {value}. Find the profit percentage.",
+        "template": "An article bought for ₹{baseValue} is sold at a profit of ₹{value}. What is the profit as a percentage of the cost price?",
         "difficulty": "Easy"
       },
       "PCT-QL-704": {
-        "template": "A mixture of {baseValue} liters contains {value} liters of milk. What is the percentage of milk in the mixture?",
+        "template": "A vessel holds {baseValue} litres of a mixture, including {value} litres of milk. What percentage of the mixture is milk?",
         "difficulty": "Easy"
       },
       "PCT-QL-804": {
-        "template": "In a class of {baseValue} students, {value} are girls. What is the percentage of girls?",
+        "template": "There are {value} girls in a class of {baseValue} students. What percentage of the class do the girls represent?",
         "difficulty": "Easy"
       },
       "PCT-QL-904": {
-        "template": "If a distance of {value} km is covered out of a total journey of {baseValue} km, what percent of the journey is completed?",
+        "template": "A traveller has covered {value} km of a {baseValue} km journey. What percentage of the journey is complete?",
         "difficulty": "Easy"
       },
       "PCT-QL-1004": {
-        "template": "A shopkeeper gives a discount of Rs. {value} on a marked price of Rs. {baseValue}. Find the discount percentage.",
+        "template": "A retailer deducts ₹{value} from an item's marked price of ₹{baseValue}. What discount rate does this represent?",
         "difficulty": "Easy"
       },
       "PCT-QL-1104": {
-        "template": "Out of a population of {baseValue}, {value} people are literate. What is the literacy rate?",
+        "template": "A town has {baseValue} residents, of whom {value} are literate. What percentage of the population is literate?",
         "difficulty": "Easy"
       },
       "PCT-QL-1204": {
-        "template": "A person spends Rs. {value} out of his Rs. {baseValue} salary on rent. What percent of his salary goes to rent?",
+        "template": "An employee pays ₹{value} in rent from a salary of ₹{baseValue}. What percentage of the salary goes towards rent?",
         "difficulty": "Easy"
       },
       "PCT-QL-1304": {
-        "template": "If a factory target was {baseValue} units and it produced {value} units, what percentage of the target was achieved?",
+        "template": "A factory produces {value} units against a target of {baseValue}. What percentage of its target does it meet?",
         "difficulty": "Easy"
       },
       "PCT-QL-1404": {
-        "template": "A book has {baseValue} pages, and {value} pages have pictures. What percent of the book is illustrated?",
+        "template": "Of the {baseValue} pages in a book, {value} contain illustrations. What percentage of the pages are illustrated?",
         "difficulty": "Easy"
       },
       "PCT-QL-1504": {
-        "template": "The marked price is Rs. {baseValue} and the selling price is less by Rs. {value} (discount). What is the discount percent?",
+        "template": "An article marked at ₹{baseValue} sells for ₹{value} less than its marked price. What percentage discount was given?",
         "difficulty": "Easy"
       },
       "PCT-QL-1604": {
-        "template": "{value} kg of copper is mixed with other metals to form a {baseValue} kg alloy. Find the copper percentage.",
+        "template": "An alloy weighing {baseValue} kg contains {value} kg of copper. Find its copper content as a percentage by weight.",
         "difficulty": "Easy"
       },
       "PCT-QL-1704": {
-        "template": "If a student attends school for {value} days out of a total of {baseValue} working days, calculate his attendance percentage.",
+        "template": "A school is open for {baseValue} days in a year. A student attends on {value} days. What is the student's attendance percentage?",
         "difficulty": "Easy"
       },
       "PCT-QL-1804": {
-        "template": "A water tank of capacity {baseValue} liters currently holds {value} liters. What percent of the tank is full?",
+        "template": "A tank can hold {baseValue} litres and currently contains {value} litres of water. What percentage of its capacity is in use?",
         "difficulty": "Easy"
       },
       "PCT-QL-1904": {
-        "template": "Out of Rs. {baseValue} allocated for a project, Rs. {value} was spent. What percentage was spent?",
+        "template": "A project has a budget of ₹{baseValue}, of which ₹{value} has been spent. What percentage of the budget has been used?",
         "difficulty": "Easy"
       },
       "PCT-QL-005": {
-        "template": "A is {percentageRate}% of B. If B is {baseValue}, find A.",
+        "template": "If B has a value of {baseValue} and A is {percentageRate}% of B, what is A?",
         "difficulty": "Easy"
       },
       "PCT-QL-105": {
-        "template": "If B = {baseValue} and A is {percentageRate}% of B, find A.",
+        "template": "A is {percentageRate}% of B, where B equals {baseValue}. What is the value of A?",
         "difficulty": "Easy"
       },
       "PCT-QL-205": {
-        "template": "B is {baseValue}. A is {percentageRate}% of B. What is A?",
+        "template": "If A represents {percentageRate}% of a total B of {baseValue}, find A.",
         "difficulty": "Easy"
       },
       "PCT-QL-305": {
-        "template": "{percentageRate}% of B is A. If B = {baseValue}, find A.",
+        "template": "Given B = {baseValue}, calculate A if the ratio A to B expressed as a percentage is {percentageRate}%.",
         "difficulty": "Easy"
       },
       "PCT-QL-405": {
-        "template": "A is {percentageRate}% of B. If B = {baseValue}, what is the value of A?",
+        "template": "What value of A makes A equal to {percentageRate}% of B when B is {baseValue}?",
         "difficulty": "Easy"
       },
       "PCT-QL-006": {
-        "template": "A is {percentageRate}% more than B. By what percent is B less than A?",
+        "template": "A exceeds B by {percentageRate}% of B. By what percentage is B smaller than A?",
         "difficulty": "Medium"
       },
       "PCT-QL-106": {
-        "template": "If A is {percentageRate}% more than B, by what percent is B less than A?",
+        "template": "A's salary is {percentageRate}% more than B's. By what percentage is B's salary lower than A's?",
         "difficulty": "Medium"
       },
       "PCT-QL-206": {
-        "template": "A is {percentageRate}% more than B. Find how much percent B is less than A.",
+        "template": "The value of A is {percentageRate}% higher than that of B. Express the difference as a percentage of A.",
         "difficulty": "Medium"
       },
       "PCT-QL-306": {
-        "template": "A exceeds B by {percentageRate}%. By what percent is B less than A?",
+        "template": "A's rent is {percentageRate}% more than B's. By what percentage is B's rent lower than A's?",
         "difficulty": "Medium"
       },
       "PCT-QL-406": {
-        "template": "If A is {percentageRate}% above B, by what percent is B below A?",
+        "template": "A's fee is {percentageRate}% more than B's. By what percentage is B's fee lower than A's?",
         "difficulty": "Medium"
       },
       "PCT-QL-007": {
-        "template": "A is {percentageRate}% less than B. By what percent is B more than A?",
+        "template": "A is {percentageRate}% below B. By what percentage does B exceed A?",
         "difficulty": "Medium"
       },
       "PCT-QL-107": {
-        "template": "If A is {percentageRate}% less than B, by what percent is B more than A?",
+        "template": "A's salary is {percentageRate}% less than B's. By what percentage is B's salary higher than A's?",
         "difficulty": "Medium"
       },
       "PCT-QL-207": {
-        "template": "A is {percentageRate}% less than B. Find how much percent B is more than A.",
+        "template": "The value of A is {percentageRate}% lower than that of B. Express the difference as a percentage of A.",
         "difficulty": "Medium"
       },
       "PCT-QL-307": {
-        "template": "A is lower than B by {percentageRate}%. By what percent is B greater than A?",
+        "template": "A's rent is {percentageRate}% less than B's. By what percentage is B's rent higher than A's?",
         "difficulty": "Medium"
       },
       "PCT-QL-407": {
-        "template": "If A is {percentageRate}% below B, by what percent is B above A?",
+        "template": "A's fee is {percentageRate}% less than B's. By what percentage is B's fee higher than A's?",
         "difficulty": "Medium"
       },
       "PCT-QL-008": {
-        "template": "If {rate1}% of A is equal to {rate2}% of B, find the ratio A:B.",
+        "template": "For two positive numbers A and B, {rate1}% of A equals {rate2}% of B. What is A:B in lowest terms?",
         "difficulty": "Medium"
       },
       "PCT-QL-108": {
-        "template": "If {rate1}% of A equals {rate2}% of B, find A:B.",
+        "template": "Two funds A and B contribute equal amounts to a project. The contributions are {rate1}% of A and {rate2}% of B. What is the ratio A:B?",
         "difficulty": "Medium"
       },
       "PCT-QL-208": {
-        "template": "{rate1}% of A is equal to {rate2}% of B. Find the ratio A:B.",
+        "template": "Two sums A and B satisfy the condition that {rate1}% of A equals {rate2}% of B. Find the ratio of A to B.",
         "difficulty": "Medium"
       },
       "PCT-QL-308": {
-        "template": "If {rate1}% of A and {rate2}% of B are equal, what is A:B?",
+        "template": "A and B are positive quantities. If {rate1}% of A and {rate2}% of B have the same value, express A:B in simplest form.",
         "difficulty": "Medium"
       },
       "PCT-QL-408": {
-        "template": "When {rate1}% of A equals {rate2}% of B, find the ratio A:B.",
+        "template": "If taking {rate1}% of A gives the same result as taking {rate2}% of B, what is the ratio of A to B?",
         "difficulty": "Medium"
       },
       "PCT-QL-009": {
-        "template": "If {percentageRate}% of a number is {value}, then what is the number?",
+        "template": "A positive number has {percentageRate}% of its value equal to {value}. Find the number.",
         "difficulty": "Easy"
       },
       "PCT-QL-109": {
-        "template": "A student secured {value} marks, which is {percentageRate}% of the maximum marks. Find the maximum marks.",
+        "template": "A score of {value} marks represents {percentageRate}% of the maximum marks. How many marks is the exam worth?",
         "difficulty": "Easy"
       },
       "PCT-QL-209": {
-        "template": "{percentageRate}% of a person's monthly income is Rs. {value}. What is his total monthly income?",
+        "template": "A household spends ₹{value} on rent each month. This is {percentageRate}% of its monthly income. What is the monthly income?",
         "difficulty": "Easy"
       },
       "PCT-QL-309": {
-        "template": "In a school, {value} students play cricket, representing {percentageRate}% of the total strength. Find the total number of students.",
+        "template": "Of the students in a school, {value} play cricket. They account for {percentageRate}% of the enrolment. How many students attend the school?",
         "difficulty": "Easy"
       },
       "PCT-QL-409": {
-        "template": "After spending {percentageRate}% of his money, a man has Rs. {value} left as his expenditure. Find his initial total amount.",
+        "template": "A person spends ₹{value}, which is {percentageRate}% of the money available. How much money did the person have initially?",
         "difficulty": "Easy"
       },
       "PCT-QL-509": {
-        "template": "A shopkeeper sold {value} items, which is {percentageRate}% of his total stock. What was his total stock?",
+        "template": "A retailer sells {value} items, or {percentageRate}% of the original stock. How many items were in stock before the sale?",
         "difficulty": "Easy"
       },
       "PCT-QL-609": {
-        "template": "If a discount of {percentageRate}% amounts to Rs. {value}, what is the marked price?",
+        "template": "A buyer saves ₹{value} with a discount of {percentageRate}%. What was the marked price of the article?",
         "difficulty": "Easy"
       },
       "PCT-QL-709": {
-        "template": "The profit earned on selling an article is Rs. {value}, which is {percentageRate}% of the cost price. Find the cost price.",
+        "template": "An article is sold at a profit of ₹{value}, equal to {percentageRate}% of its cost price. How much did the seller pay for it?",
         "difficulty": "Easy"
       },
       "PCT-QL-809": {
-        "template": "If {percentageRate}% of the population of a town is {value}, calculate the total population.",
+        "template": "A group of {value} residents accounts for {percentageRate}% of a town's population. How many people live in the town?",
         "difficulty": "Easy"
       },
       "PCT-QL-909": {
-        "template": "A car depreciates in value by {percentageRate}%, which equals Rs. {value}. Find the original value.",
+        "template": "A car loses ₹{value} in value. If this represents depreciation of {percentageRate}%, what was the car worth before the loss?",
         "difficulty": "Easy"
       },
       "PCT-QL-1009": {
-        "template": "{value} liters of water leaked from a tank, making up {percentageRate}% of its total capacity. What is the total capacity?",
+        "template": "A tank loses {value} litres of water through a leak. If the loss equals {percentageRate}% of the tank's capacity, how many litres can the tank hold?",
         "difficulty": "Easy"
       },
       "PCT-QL-1109": {
-        "template": "A man pays Rs. {value} as income tax, which is {percentageRate}% of his gross salary. Find his gross salary.",
+        "template": "An employee pays ₹{value} in income tax, equal to {percentageRate}% of the gross salary. What is the gross salary?",
         "difficulty": "Easy"
       },
       "PCT-QL-1209": {
-        "template": "If {percentageRate}% of a journey is {value} km, what is the total distance?",
+        "template": "A traveller covers {value} km, completing {percentageRate}% of a journey. How long is the entire journey?",
         "difficulty": "Easy"
       },
       "PCT-QL-1309": {
-        "template": "The number of absent students in a class is {value}, which is {percentageRate}% of the total. Find the total students.",
+        "template": "On a school day, {value} students are absent. They account for {percentageRate}% of the school enrolment. How many students are enrolled?",
         "difficulty": "Easy"
       },
       "PCT-QL-1409": {
-        "template": "If an alloy contains {value} kg of zinc, representing {percentageRate}% of the total weight, what is the total weight?",
+        "template": "The {value} kg of zinc in an alloy accounts for {percentageRate}% of its weight. How much does the alloy weigh?",
         "difficulty": "Easy"
       },
       "PCT-QL-1509": {
-        "template": "A businessman lost Rs. {value}, which is {percentageRate}% of his investment. Find his total investment.",
+        "template": "An investor loses ₹{value}, or {percentageRate}% of the amount invested. How much was invested originally?",
         "difficulty": "Easy"
       },
       "PCT-QL-1609": {
-        "template": "If {percentageRate}% of a book contains {value} pages with illustrations, how many pages are in the book?",
+        "template": "A book has {value} illustrated pages. These account for {percentageRate}% of all its pages. How many pages does the book have?",
         "difficulty": "Easy"
       },
       "PCT-QL-1709": {
-        "template": "The interest earned on a sum is Rs. {value}, which is {percentageRate}% of the principal. Calculate the principal.",
+        "template": "A deposit earns ₹{value} in interest. If the interest amounts to {percentageRate}% of the principal, how much was deposited?",
         "difficulty": "Easy"
       },
       "PCT-QL-1809": {
-        "template": "{value} defective items constitute {percentageRate}% of a daily production batch. Find the batch size.",
+        "template": "An inspection finds {value} defective items, accounting for {percentageRate}% of a day's output. How many items were produced that day?",
         "difficulty": "Easy"
       },
       "PCT-QL-1909": {
-        "template": "If {percentageRate}% of the votes polled in an election were {value}, find the total votes polled.",
+        "template": "A candidate receives {value} votes, representing {percentageRate}% of all votes cast. How many votes were cast in total?",
         "difficulty": "Easy"
       }
     }
@@ -486,203 +486,203 @@
   "PCT-CP-002": {
     "families": {
       "PCT-QL-010": {
-        "template": "If {baseValue} is increased by {percentageRate}%, find the new number.",
+        "template": "What is the result of increasing {baseValue} by {percentageRate}%?",
         "difficulty": "Easy"
       },
       "PCT-QL-110": {
-        "template": "A stock ledger shows {baseValue} units before a {percentageRate}% revision. Find the revised stock count after the increase.",
+        "template": "A shop holds {baseValue} units before a {percentageRate}% increase in stock. How many units are there now?",
         "difficulty": "Easy"
       },
       "PCT-QL-210": {
-        "template": "A value starts at {baseValue} and is increased by {percentageRate}%. Find the revised value.",
+        "template": "A quantity rises by {percentageRate}% from its original value of {baseValue}. What is the resulting value?",
         "difficulty": "Easy"
       },
       "PCT-QL-310": {
-        "template": "A department had {baseValue} sanctioned posts. After a {percentageRate}% increase, find the revised number of posts.",
+        "template": "A department has {baseValue} sanctioned posts. If the number of posts rises by {percentageRate}%, how many posts will it have?",
         "difficulty": "Easy"
       },
       "PCT-QL-410": {
-        "template": "A school club had {baseValue} members. After a {percentageRate}% increase, find the revised membership.",
+        "template": "Membership of a school club increases by {percentageRate}% from {baseValue} students. How many members does the club now have?",
         "difficulty": "Easy"
       },
       "PCT-QL-011": {
-        "template": "If {baseValue} is decreased by {percentageRate}%, find the new number.",
+        "template": "What number remains when {baseValue} is reduced by {percentageRate}%?",
         "difficulty": "Easy"
       },
       "PCT-QL-111": {
-        "template": "A register shows {baseValue} before a {percentageRate}% reduction. Find the revised number.",
+        "template": "A quantity initially equal to {baseValue} falls by {percentageRate}%. What is its new value?",
         "difficulty": "Easy"
       },
       "PCT-QL-211": {
-        "template": "A rainfall record shows {baseValue} mm last year. This year it fell by {percentageRate}%. Find this year's rainfall.",
+        "template": "A town received {baseValue} mm of rain last year. This year rainfall fell by {percentageRate}%. Find this year's rainfall.",
         "difficulty": "Easy"
       },
       "PCT-QL-311": {
-        "template": "A bus depot listed {baseValue} active passes before a {percentageRate}% change downward. Find the revised pass count.",
+        "template": "A bus depot has {baseValue} active passes. If {percentageRate}% expire and none are renewed, how many remain active?",
         "difficulty": "Easy"
       },
       "PCT-QL-411": {
-        "template": "A library listed {baseValue} active cards before a {percentageRate}% reduction. Find the revised number of active cards.",
+        "template": "A library has {baseValue} active cards. If {percentageRate}% of them are cancelled, how many cards remain active?",
         "difficulty": "Easy"
       },
       "PCT-QL-012": {
-        "template": "If {percentageRate}% is added to a number, it becomes {finalValue}. Find the number.",
+        "template": "A number increases by {percentageRate}% of its original value to {finalValue}. What was the original number?",
         "difficulty": "Medium"
       },
       "PCT-QL-112": {
-        "template": "A revised bill becomes {finalValue} after adding {percentageRate}% to the earlier amount. Find the earlier amount.",
+        "template": "A bill comes to ₹{finalValue} after a surcharge of {percentageRate}%. How much was the bill before the surcharge?",
         "difficulty": "Medium"
       },
       "PCT-QL-212": {
-        "template": "A shop bill became {finalValue} after a {percentageRate}% surcharge. Find the bill before the surcharge.",
+        "template": "A shop adds a surcharge of {percentageRate}% to a purchase. The customer pays ₹{finalValue} in all. What was the price before the surcharge?",
         "difficulty": "Medium"
       },
       "PCT-QL-312": {
-        "template": "An electricity bill became {finalValue} after a {percentageRate}% hike. Find the earlier bill amount.",
+        "template": "After a rise of {percentageRate}%, a household's electricity bill is ₹{finalValue}. What was the previous bill?",
         "difficulty": "Medium"
       },
       "PCT-QL-412": {
-        "template": "A library count became {finalValue} after a {percentageRate}% increase. Find the earlier count.",
+        "template": "After a {percentageRate}% increase, a library holds {finalValue} books. How many books did it have before the increase?",
         "difficulty": "Medium"
       },
       "PCT-QL-013": {
-        "template": "If {percentageRate}% is subtracted from a number, it becomes {finalValue}. Find the number.",
+        "template": "A number is reduced by {percentageRate}% to {finalValue}. What was the original number?",
         "difficulty": "Medium"
       },
       "PCT-QL-113": {
-        "template": "A revised grant becomes {finalValue} after a {percentageRate}% reduction. Find the earlier grant.",
+        "template": "A grant is cut by {percentageRate}%, leaving ₹{finalValue}. What was the original grant?",
         "difficulty": "Medium"
       },
       "PCT-QL-213": {
-        "template": "A stock balance becomes {finalValue} after a {percentageRate}% reduction. Find the earlier balance.",
+        "template": "After a shop sells {percentageRate}% of its stock, {finalValue} items remain. How many items did the shop have before the sale?",
         "difficulty": "Medium"
       },
       "PCT-QL-313": {
-        "template": "A water-supply reading becomes {finalValue} after a {percentageRate}% reduction. Find the earlier reading.",
+        "template": "A household reduces its water use by {percentageRate}% to {finalValue} litres a day. How many litres did it use per day earlier?",
         "difficulty": "Medium"
       },
       "PCT-QL-413": {
-        "template": "A passenger count becomes {finalValue} after a {percentageRate}% reduction. Find the earlier passenger count.",
+        "template": "A route carries {finalValue} passengers a day after a decline of {percentageRate}%. How many passengers did it carry per day before the decline?",
         "difficulty": "Medium"
       },
       "PCT-QL-014": {
-        "template": "After increasing a number by {percentageRate}%, it becomes {finalValue}. Find the old number.",
+        "template": "After increasing a number by {percentageRate}%, it becomes {finalValue}. What was the original number?",
         "difficulty": "Medium"
       },
       "PCT-QL-114": {
-        "template": "A revision note shows {finalValue} after a {percentageRate}% rise. Find the earlier value.",
+        "template": "A number increases by {percentageRate}% to {finalValue}. What was the number before the increase?",
         "difficulty": "Medium"
       },
       "PCT-QL-214": {
-        "template": "A stock register shows {finalValue} units after a {percentageRate}% rise. Find the earlier stock.",
+        "template": "A delivery increases the stock in a shop by {percentageRate}% to {finalValue} units. How many units were there before delivery?",
         "difficulty": "Medium"
       },
       "PCT-QL-314": {
-        "template": "A library register reaches {finalValue} entries after a {percentageRate}% rise. Find the earlier count.",
+        "template": "After a {percentageRate}% increase in membership, a library has {finalValue} members. How many members did it have earlier?",
         "difficulty": "Medium"
       },
       "PCT-QL-414": {
-        "template": "A pass count becomes {finalValue} after a {percentageRate}% rise. Find the earlier count.",
+        "template": "The number of candidates who passed rose by {percentageRate}% to {finalValue}. How many passed in the previous examination?",
         "difficulty": "Medium"
       },
       "PCT-QL-015": {
-        "template": "A man's salary is increased by {percentageRate}% and becomes Rs. {finalValue}. Find his original salary.",
+        "template": "After a {percentageRate}% raise, an employee earns ₹{finalValue} per month. What was the monthly salary before the raise?",
         "difficulty": "Medium"
       },
       "PCT-QL-115": {
-        "template": "A payroll revision memo shows the revised salary as Rs. {finalValue} after a {percentageRate}% increase. Find the earlier salary.",
+        "template": "After a {percentageRate}% raise, a teacher earns ₹{finalValue} per month. What was the monthly salary before the raise?",
         "difficulty": "Medium"
       },
       "PCT-QL-215": {
-        "template": "A pay-slip note shows Rs. {finalValue} after a {percentageRate}% raise. Find the earlier salary.",
+        "template": "After a {percentageRate}% raise, a technician earns ₹{finalValue} per month. What was the monthly salary before the raise?",
         "difficulty": "Medium"
       },
       "PCT-QL-315": {
-        "template": "A staff revision list gives the new salary as Rs. {finalValue} after a {percentageRate}% increase. Find the earlier salary.",
+        "template": "After a {percentageRate}% raise, an accountant earns ₹{finalValue} per month. What was the monthly salary before the raise?",
         "difficulty": "Medium"
       },
       "PCT-QL-415": {
-        "template": "A pay register shows Rs. {finalValue} after a {percentageRate}% increase. Find the earlier pay.",
+        "template": "After a {percentageRate}% raise, a manager earns ₹{finalValue} per month. What was the monthly salary before the raise?",
         "difficulty": "Medium"
       },
       "PCT-QL-016": {
-        "template": "Adding {value} to a number is the same as increasing it by {percentageRate}%. Find the number.",
+        "template": "A number increases by {value} when raised by {percentageRate}%. What was the original number?",
         "difficulty": "Medium"
       },
       "PCT-QL-116": {
-        "template": "A stock entry says adding {value} units gives the same effect as a {percentageRate}% increase. Find the starting stock.",
+        "template": "A shop receives {value} more units of an item, increasing its stock by {percentageRate}%. How many units did it have before the delivery?",
         "difficulty": "Medium"
       },
       "PCT-QL-216": {
-        "template": "A fee addition of {value} equals {percentageRate}% of the base amount. Find the base amount.",
+        "template": "A fee rises by ₹{value}, an increase of {percentageRate}%. What was the fee before the increase?",
         "difficulty": "Medium"
       },
       "PCT-QL-316": {
-        "template": "A stock addition of {value} units equals {percentageRate}% of the starting stock. Find the starting stock.",
+        "template": "An extra {value} units increase a warehouse's stock by {percentageRate}%. How many units did the warehouse hold originally?",
         "difficulty": "Medium"
       },
       "PCT-QL-416": {
-        "template": "A surcharge of {value} is equal to {percentageRate}% of the original bill. Find the original bill.",
+        "template": "A surcharge of ₹{value} is calculated at {percentageRate}% of a bill. What was the amount before the surcharge?",
         "difficulty": "Medium"
       },
       "PCT-QL-017": {
-        "template": "If {rate1}% of a number is {value1}, find {rate2}% of that number.",
+        "template": "Given that {rate1}% of a number equals {value1}, what is {rate2}% of the same number?",
         "difficulty": "Easy"
       },
       "PCT-QL-117": {
-        "template": "A marks record says {rate1}% of the total marks is {value1}. Find the marks corresponding to {rate2}% of the same total.",
+        "template": "A student needs {value1} marks to score {rate1}%. How many marks would give a score of {rate2}% on the same paper?",
         "difficulty": "Easy"
       },
       "PCT-QL-217": {
-        "template": "A budget sheet says {rate1}% of the total fund is {value1}. Find the amount for {rate2}% of the same fund.",
+        "template": "A grant of ₹{value1} accounts for {rate1}% of a fund. How much would a grant of {rate2}% of the fund be?",
         "difficulty": "Easy"
       },
       "PCT-QL-317": {
-        "template": "A marks record says {rate1}% of the total marks is {value1}. Find the marks equal to {rate2}% of the total.",
+        "template": "In an examination, {rate1}% of the total marks is {value1}. Find the marks equal to {rate2}% of the total.",
         "difficulty": "Easy"
       },
       "PCT-QL-417": {
-        "template": "A production report says {rate1}% of the total output is {value1}. Find the output corresponding to {rate2}% of the total.",
+        "template": "A factory produces {value1} units, meeting {rate1}% of its target. How many units would meet {rate2}% of the same target?",
         "difficulty": "Easy"
       },
       "PCT-QL-018": {
-        "template": "The difference between {rate1}% and {rate2}% of a number is {value}. Find the number.",
+        "template": "The difference between {rate1}% and {rate2}% of the same positive number is {value}. What is the number?",
         "difficulty": "Medium"
       },
       "PCT-QL-118": {
-        "template": "A grant sheet says {rate1}% and {rate2}% shares differ by {value}. Find the total grant.",
+        "template": "Two departments receive {rate1}% and {rate2}% of the same grant. Their allocations differ by ₹{value}. What is the total grant?",
         "difficulty": "Medium"
       },
       "PCT-QL-218": {
-        "template": "A vote record shows the difference between {rate1}% and {rate2}% shares is {value}. Find the total votes.",
+        "template": "Two candidates receive {rate1}% and {rate2}% of the votes cast in an election. Their vote totals differ by {value}. How many votes were cast?",
         "difficulty": "Medium"
       },
       "PCT-QL-318": {
-        "template": "A stock sheet shows the difference between {rate1}% and {rate2}% portions is {value}. Find the total stock.",
+        "template": "Two departments receive {rate1}% and {rate2}% of the same stock. Their allocations differ by {value} units. What is the total stock?",
         "difficulty": "Medium"
       },
       "PCT-QL-418": {
-        "template": "A budget note shows the difference between {rate1}% and {rate2}% allocations is {value}. Find the total budget.",
+        "template": "Two departments receive {rate1}% and {rate2}% of the same budget. Their allocations differ by ₹{value}. What is the total budget?",
         "difficulty": "Medium"
       },
       "PCT-QL-019": {
-        "template": "By what percent should a number be increased to bring it back to its original value after a {percentageRate}% decrease?",
+        "template": "A number is reduced by {percentageRate}%. By what percentage must the reduced number increase to restore the original value?",
         "difficulty": "Hard"
       },
       "PCT-QL-119": {
-        "template": "A recovery note says a value fell by {percentageRate}%. What percent rise restores the earlier value?",
+        "template": "A quantity falls by {percentageRate}%. What percentage increase in the reduced quantity would reverse the fall?",
         "difficulty": "Hard"
       },
       "PCT-QL-219": {
-        "template": "A price fell by {percentageRate}%. What percent increase is needed to restore the earlier price?",
+        "template": "A retailer reduces a price by {percentageRate}%. By what percentage must the discounted price rise to restore the original price?",
         "difficulty": "Hard"
       },
       "PCT-QL-319": {
-        "template": "A stock count dropped by {percentageRate}%. What percent rise will restore the earlier stock count?",
+        "template": "A store's stock falls by {percentageRate}%. By what percentage must the remaining stock increase to regain its previous level?",
         "difficulty": "Hard"
       },
       "PCT-QL-419": {
-        "template": "A turnout figure decreased by {percentageRate}%. What percent rise is needed to return to the earlier turnout?",
+        "template": "Voter turnout falls by {percentageRate}% of its earlier level. What percentage rise from the reduced level would restore the earlier turnout?",
         "difficulty": "Hard"
       }
     }
@@ -690,163 +690,163 @@
   "PCT-CP-003": {
     "families": {
       "PCT-QL-020": {
-        "template": "Two successive increases of {rate1}% and {rate2}% are equal to a single increase of how much?",
+        "template": "What single percentage increase is equivalent to successive increases of {rate1}% and {rate2}%?",
         "difficulty": "Medium"
       },
       "PCT-QL-120": {
-        "template": "A subscriber count rises by {rate1}% in one quarter and by {rate2}% in the next. Find the equivalent single percentage increase.",
+        "template": "A service gains {rate1}% more subscribers in one quarter and {rate2}% more in the next. By what percentage has its subscriber base grown over both quarters?",
         "difficulty": "Medium"
       },
       "PCT-QL-220": {
-        "template": "A branch count rose by {rate1}% after one review and by {rate2}% after the next review. Find the equivalent single percentage increase.",
+        "template": "A bank expands its branch network by {rate1}% in one year and by {rate2}% the next year. What is the combined percentage increase in the number of branches?",
         "difficulty": "Medium"
       },
       "PCT-QL-320": {
-        "template": "A school enrolment record increased by {rate1}% in one term and by {rate2}% in the next term. Find the single equivalent increase percent.",
+        "template": "School enrolment rises by {rate1}% in one term and by {rate2}% in the next. By what percentage has enrolment increased over both terms?",
         "difficulty": "Medium"
       },
       "PCT-QL-420": {
-        "template": "A passenger record shows a {rate1}% rise in one month and a {rate2}% rise in the next month. Find the equivalent single increase percent.",
+        "template": "Passenger numbers rise by {rate1}% in one month and by {rate2}% the next month. What is the overall percentage increase?",
         "difficulty": "Medium"
       },
       "PCT-QL-021": {
-        "template": "The population of a town increases by {rate1}% in the first year and by {rate2}% in the second year. Find the total percentage increase.",
+        "template": "A town's population grows by {rate1}% in the first year and {rate2}% in the next. By what percentage does the population grow over the two years?",
         "difficulty": "Medium"
       },
       "PCT-QL-121": {
-        "template": "A district population note records a {rate1}% rise in the first year and a {rate2}% rise in the second year. Find the total percentage increase.",
+        "template": "The population of a district grows by {rate1}% in the first year and by {rate2}% in the second. Find the overall percentage increase.",
         "difficulty": "Medium"
       },
       "PCT-QL-221": {
-        "template": "A district survey records a {rate1}% rise in households in the first year and a {rate2}% rise in the second year. Find the total percentage increase.",
+        "template": "The number of households in a district grows by {rate1}% in one year and by {rate2}% the following year. What is the overall percentage increase?",
         "difficulty": "Medium"
       },
       "PCT-QL-321": {
-        "template": "A cattle census increased by {rate1}% in the first year and by {rate2}% in the second year. Find the total percentage increase.",
+        "template": "The number of cattle on a farm rises by {rate1}% in the first year and by {rate2}% in the second. What is the percentage increase over both years?",
         "difficulty": "Medium"
       },
       "PCT-QL-421": {
-        "template": "A library membership record rose by {rate1}% in one year and by {rate2}% in the next year. Find the total percentage increase.",
+        "template": "Library membership grew by {rate1}% in one year and by {rate2}% in the next year. Find the total percentage increase.",
         "difficulty": "Medium"
       },
       "PCT-QL-022": {
-        "template": "A number is increased by {rate1}% and then decreased by {rate2}%. Find the total change percent.",
+        "template": "A number is increased by {rate1}% and then decreased by {rate2}%. What is the net percentage change from the original number?",
         "difficulty": "Medium"
       },
       "PCT-QL-122": {
-        "template": "A ticket price rose by {rate1}% after revision and then fell by {rate2}% after a concession. Find the total change percent.",
+        "template": "A ticket price rose by {rate1}% after revision and then fell by {rate2}% after a concession. What is the net percentage change from the original number?",
         "difficulty": "Medium"
       },
       "PCT-QL-222": {
-        "template": "A ticket count rose by {rate1}% after advance booking and then fell by {rate2}% after cancellations. Find the total change percent.",
+        "template": "A ticket count rose by {rate1}% after advance booking and then fell by {rate2}% after cancellations. What is the net percentage change from the original number?",
         "difficulty": "Medium"
       },
       "PCT-QL-322": {
-        "template": "A stock register first rose by {rate1}% after fresh supply and later fell by {rate2}% after sales. Find the total change percent.",
+        "template": "Stock at a warehouse rose by {rate1}% after fresh supply and later fell by {rate2}% after sales. What is the net percentage change from the original number?",
         "difficulty": "Medium"
       },
       "PCT-QL-422": {
-        "template": "A website traffic note shows a {rate1}% rise during a campaign and a {rate2}% fall after it ended. Find the total change percent.",
+        "template": "A website saw a {rate1}% rise during a campaign and a {rate2}% fall after it ended. What is the net percentage change from the original number?",
         "difficulty": "Medium"
       },
       "PCT-QL-023": {
-        "template": "The price of an item is increased by {rate1}% and then decreased by {rate2}%. Find the net change in price percent.",
+        "template": "The price of an item is increased by {rate1}% and then decreased by {rate2}%. What is the net percentage change in the price?",
         "difficulty": "Medium"
       },
       "PCT-QL-123": {
-        "template": "A sale notice first raises the marked price by {rate1}% and later gives a {rate2}% reduction. Find the net change in price percent.",
+        "template": "A sale notice first raises the marked price by {rate1}% and later gives a {rate2}% reduction. What is the net percentage change in the price?",
         "difficulty": "Medium"
       },
       "PCT-QL-223": {
-        "template": "A bill revision first raised the price by {rate1}% and later reduced it by {rate2}%. Find the net change in price percent.",
+        "template": "A bill revision first raised the price by {rate1}% and later reduced it by {rate2}%. What is the net percentage change in the price?",
         "difficulty": "Medium"
       },
       "PCT-QL-323": {
-        "template": "A sale circular first increased the marked price by {rate1}% and later allowed a {rate2}% concession. Find the net change in price percent.",
+        "template": "A sale circular first increased the marked price by {rate1}% and later allowed a {rate2}% concession. What is the net percentage change in the price?",
         "difficulty": "Medium"
       },
       "PCT-QL-423": {
-        "template": "A tax note first raised the item price by {rate1}% and then lowered it by {rate2}%. Find the net change in price percent.",
+        "template": "A tax note first raised the item price by {rate1}% and then lowered it by {rate2}%. What is the net percentage change in the price?",
         "difficulty": "Medium"
       },
       "PCT-QL-024": {
-        "template": "The population of a town is {initialValue}. If it grows at {percentageRate}% every year, what will it be after 2 years?",
+        "template": "A town has {initialValue} residents. If its population grows by {percentageRate}% each year, what will its population be after 2 years?",
         "difficulty": "Medium"
       },
       "PCT-QL-124": {
-        "template": "A cattle census starts at {initialValue}. If it grows at {percentageRate}% every year, what will it be after 2 years?",
+        "template": "A cattle farm has {initialValue} animals. If the herd grows by {percentageRate}% each year, how many animals will it have after 2 years?",
         "difficulty": "Medium"
       },
       "PCT-QL-224": {
-        "template": "A subscriber record starts at {initialValue}. If it grows by {percentageRate}% every year, what will it be after 2 years?",
+        "template": "A service has {initialValue} subscribers. If the subscriber count rises by {percentageRate}% each year, how many subscribers will it have after 2 years?",
         "difficulty": "Medium"
       },
       "PCT-QL-324": {
-        "template": "An electricity-use record starts at {initialValue}. If it grows by {percentageRate}% each year, what will it be after 2 years?",
+        "template": "A factory consumes {initialValue} units of electricity per year. If consumption grows by {percentageRate}% annually, how many units will it consume annually after 2 years?",
         "difficulty": "Medium"
       },
       "PCT-QL-424": {
-        "template": "A vehicle-count record starts at {initialValue}. If it grows by {percentageRate}% every year, what will it be after 2 years?",
+        "template": "A fleet has {initialValue} vehicles. If the number of vehicles grows by {percentageRate}% each year, how many vehicles will there be after 2 years?",
         "difficulty": "Medium"
       },
       "PCT-QL-025": {
-        "template": "A machine's value falls by {percentageRate}% every year. If it is Rs. {initialValue} now, find its value after 2 years.",
+        "template": "A machine is worth ₹{initialValue} today. It depreciates by {percentageRate}% of its value each year. What will it be worth after 2 years?",
         "difficulty": "Medium"
       },
       "PCT-QL-125": {
-        "template": "A depreciation register lists a machine at Rs. {initialValue}. Its value falls by {percentageRate}% every year. Find its value after 2 years.",
+        "template": "A machine valued at ₹{initialValue} depreciates by {percentageRate}% each year. Find its value at the end of 2 years.",
         "difficulty": "Medium"
       },
       "PCT-QL-225": {
-        "template": "A vehicle value is Rs. {initialValue} now. If it falls by {percentageRate}% every year, find its value after 2 years.",
+        "template": "A vehicle is worth ₹{initialValue} today and loses {percentageRate}% of its value each year. What will it be worth in 2 years?",
         "difficulty": "Medium"
       },
       "PCT-QL-325": {
-        "template": "A warehouse asset is valued at Rs. {initialValue}. If it falls by {percentageRate}% every year, find its value after 2 years.",
+        "template": "Equipment in a warehouse is valued at ₹{initialValue}. Its value decreases by {percentageRate}% a year. What will the equipment be worth after 2 years?",
         "difficulty": "Medium"
       },
       "PCT-QL-425": {
-        "template": "A machine insurance record lists Rs. {initialValue} as the current value. If it falls by {percentageRate}% every year, find its value after 2 years.",
+        "template": "A machine is currently valued at ₹{initialValue}. Its value falls by {percentageRate}% annually. What will its value be after 2 years?",
         "difficulty": "Medium"
       },
       "PCT-QL-026": {
-        "template": "The length and breadth of a rectangle are increased by {rate1}% and {rate2}% respectively. Find the percentage increase in area.",
+        "template": "A rectangle is made {rate1}% longer and {rate2}% wider. By what percentage does its area increase?",
         "difficulty": "Medium"
       },
       "PCT-QL-126": {
-        "template": "A rectangular plot record shows the length and breadth increased by {rate1}% and {rate2}% respectively. Find the percentage increase in area.",
+        "template": "The length of a rectangular plot increases by {rate1}% and its breadth by {rate2}%. What is the percentage increase in the area of the plot?",
         "difficulty": "Medium"
       },
       "PCT-QL-226": {
-        "template": "A farm plot record shows length rising by {rate1}% and breadth by {rate2}%. Find the percentage increase in area.",
+        "template": "A farmer increases the length of a rectangular plot by {rate1}% and its breadth by {rate2}%. What is the percentage increase in the cultivated area?",
         "difficulty": "Medium"
       },
       "PCT-QL-326": {
-        "template": "A warehouse floor plan increases length by {rate1}% and breadth by {rate2}%. Find the percentage increase in area.",
+        "template": "A warehouse is extended by {rate1}% in length and {rate2}% in width. Find the percentage increase in its rectangular floor area.",
         "difficulty": "Medium"
       },
       "PCT-QL-426": {
-        "template": "A sports ground layout has its length increased by {rate1}% and breadth by {rate2}%. Find the percentage increase in area.",
+        "template": "A rectangular playing field is extended by {rate1}% in length and {rate2}% in breadth. By what percentage does its area increase?",
         "difficulty": "Medium"
       },
       "PCT-QL-027": {
-        "template": "If the side of a square is increased by {percentageRate}%, find the percentage increase in its area.",
+        "template": "Each side of a square is lengthened by {percentageRate}%. By what percentage does the area increase?",
         "difficulty": "Easy"
       },
       "PCT-QL-127": {
-        "template": "A square park layout has its side increased by {percentageRate}%. Find the percentage increase in its area.",
+        "template": "A square park is enlarged by increasing each side by {percentageRate}%. By what percentage does the park's area increase?",
         "difficulty": "Easy"
       },
       "PCT-QL-227": {
-        "template": "A square garden has each side increased by {percentageRate}%. Find the percentage increase in its area.",
+        "template": "A gardener increases the length of each side of a square garden by {percentageRate}%. What is the percentage gain in area?",
         "difficulty": "Easy"
       },
       "PCT-QL-327": {
-        "template": "A square tile design increases each side by {percentageRate}%. Find the percentage increase in its area.",
+        "template": "A square tile is redesigned with sides {percentageRate}% longer than before. What is the percentage increase in the area of each tile?",
         "difficulty": "Easy"
       },
       "PCT-QL-427": {
-        "template": "A square floor plan has its side increased by {percentageRate}%. Find the percentage increase in its area.",
+        "template": "Each side of a square floor is increased by {percentageRate}%. By what percentage does the floor area increase?",
         "difficulty": "Easy"
       }
     }
@@ -854,163 +854,163 @@
   "PCT-CP-004": {
     "families": {
       "PCT-QL-028": {
-        "template": "If the price of sugar increases by {percentageRate}%, by how much percent should a family reduce its consumption to keep the expenditure same?",
+        "template": "If the price of sugar increases by {percentageRate}%, by what percentage should a family reduce its consumption to keep its spending on sugar unchanged?",
         "difficulty": "Medium"
       },
       "PCT-QL-128": {
-        "template": "A ration bill shows sugar price rising by {percentageRate}%. By what percent should consumption be reduced to keep expenditure the same?",
+        "template": "Sugar now costs {percentageRate}% more per kilogram. How much less sugar, in percentage terms, can a family buy with the same amount?",
         "difficulty": "Medium"
       },
       "PCT-QL-228": {
-        "template": "A household expense note shows a {percentageRate}% rise in sugar price. By what percent should quantity be reduced to keep expenditure the same?",
+        "template": "A family spends a fixed amount on sugar every month. After a price rise of {percentageRate}%, by what percentage must it cut its monthly purchase?",
         "difficulty": "Medium"
       },
       "PCT-QL-328": {
-        "template": "A ration-card calculation says sugar price rises by {percentageRate}%. By what percent should purchase quantity fall to keep the bill unchanged?",
+        "template": "A customer buys sugar with a fixed sum. If the price per kilogram rises by {percentageRate}%, what percentage of the usual quantity must the customer forgo?",
         "difficulty": "Medium"
       },
       "PCT-QL-428": {
-        "template": "A kitchen budget note records a {percentageRate}% rise in sugar price. By what percent should consumption reduce to keep the sugar expense the same?",
+        "template": "A household wants to keep its spending on sugar unchanged. If sugar becomes {percentageRate}% dearer, by what percentage should consumption fall?",
         "difficulty": "Medium"
       },
       "PCT-QL-029": {
-        "template": "The price of petrol falls by {percentageRate}%. By what percent can a person increase his consumption so that the total cost remains same?",
+        "template": "Petrol becomes {percentageRate}% cheaper. By what percentage can a motorist buy more petrol for the same amount of money?",
         "difficulty": "Medium"
       },
       "PCT-QL-129": {
-        "template": "A fuel log shows petrol price falling by {percentageRate}%. By what percent can consumption increase while total cost stays the same?",
+        "template": "A motorist spends the same amount on petrol each week. If petrol prices fall by {percentageRate}%, by what percentage can the motorist buy more petrol?",
         "difficulty": "Medium"
       },
       "PCT-QL-229": {
-        "template": "A fuel budget shows petrol price falling by {percentageRate}%. By what percent can usage rise while the total fuel cost stays the same?",
+        "template": "Petrol prices fall by {percentageRate}%. If a family keeps its monthly petrol budget unchanged, by what percentage can it increase its petrol consumption?",
         "difficulty": "Medium"
       },
       "PCT-QL-329": {
-        "template": "A travel allowance note says fuel price fell by {percentageRate}%. By what percent can fuel quantity rise without changing total spending?",
+        "template": "A driver pays {percentageRate}% less per litre of fuel. By what percentage can the driver increase the quantity bought without spending more?",
         "difficulty": "Medium"
       },
       "PCT-QL-429": {
-        "template": "A route-cost record shows fuel price falling by {percentageRate}%. By what percent can fuel use increase while total cost remains the same?",
+        "template": "Fuel costs {percentageRate}% less per litre than last month. What percentage increase in consumption will leave the fuel bill unchanged?",
         "difficulty": "Medium"
       },
       "PCT-QL-030": {
-        "template": "The length of a rectangle increases by {percentageRate}%. By what percent should the breadth be decreased to keep the area same?",
+        "template": "The length of a rectangle is increased by {percentageRate}%. By what percentage must its breadth be reduced to keep the area unchanged?",
         "difficulty": "Medium"
       },
       "PCT-QL-130": {
-        "template": "A rectangular layout has its length increased by {percentageRate}%. By what percent should the breadth be reduced to keep the area the same?",
+        "template": "The length of a rectangular plot is increased by {percentageRate}%. What percentage reduction in breadth would leave the area unchanged?",
         "difficulty": "Medium"
       },
       "PCT-QL-230": {
-        "template": "A field layout has its length increased by {percentageRate}%. By what percent should the breadth be reduced to keep the area the same?",
+        "template": "A farmer wants to make a rectangular field {percentageRate}% longer without changing its area. By what percentage must the width decrease?",
         "difficulty": "Medium"
       },
       "PCT-QL-330": {
-        "template": "A warehouse layout increases its length by {percentageRate}%. By what percent should breadth fall to keep the floor area unchanged?",
+        "template": "A rectangular warehouse is to be made {percentageRate}% longer. To retain the original floor area, by what percentage should its width be reduced?",
         "difficulty": "Medium"
       },
       "PCT-QL-430": {
-        "template": "A sports ground plan extends length by {percentageRate}%. By what percent should breadth reduce so that area remains the same?",
+        "template": "The length of a rectangular sports ground is increased by {percentageRate}%. What percentage reduction in width will keep the area unchanged?",
         "difficulty": "Medium"
       },
       "PCT-QL-031": {
-        "template": "If a car's speed increases by {percentageRate}%, by what percent will the time taken decrease for the same distance?",
+        "template": "A car covers a fixed distance at a speed {percentageRate}% higher than usual. By what percentage does the journey time decrease?",
         "difficulty": "Hard"
       },
       "PCT-QL-131": {
-        "template": "A route schedule shows speed increasing by {percentageRate}% for the same distance. By what percent will the travel time reduce?",
+        "template": "A driver increases the average speed on a fixed route by {percentageRate}%. What percentage of the usual travel time is saved?",
         "difficulty": "Hard"
       },
       "PCT-QL-231": {
-        "template": "A train schedule raises speed by {percentageRate}% for the same route. By what percent will the travel time decrease?",
+        "template": "A train runs {percentageRate}% faster over the same distance. By what percentage is its running time reduced?",
         "difficulty": "Hard"
       },
       "PCT-QL-331": {
-        "template": "A delivery route note shows speed increasing by {percentageRate}% for the same distance. By what percent will delivery time decrease?",
+        "template": "A delivery van travels {percentageRate}% faster on its usual route. What is the percentage saving in travel time?",
         "difficulty": "Hard"
       },
       "PCT-QL-431": {
-        "template": "A bus timetable increases average speed by {percentageRate}% on the same route. By what percent will journey time decrease?",
+        "template": "A bus increases its average speed by {percentageRate}% on the same route. By what percent will journey time decrease?",
         "difficulty": "Hard"
       },
       "PCT-QL-032": {
-        "template": "The price of an item is increased by {rate1}%. By what percent should the new price be reduced to bring it back to the original?",
+        "template": "A retailer raises the price of an item by {rate1}%. What discount on the revised price would bring it back to the original price?",
         "difficulty": "Medium"
       },
       "PCT-QL-132": {
-        "template": "A revised-price memo raises an item price by {rate1}%. By what percent should the revised price be reduced to restore the earlier price?",
+        "template": "A seller marks up an item by {rate1}% over its previous price. What percentage reduction would restore the previous price?",
         "difficulty": "Medium"
       },
       "PCT-QL-232": {
-        "template": "A shop notice raises an item price by {rate1}%. By what percent should the revised price be reduced to restore the earlier price?",
+        "template": "A shop raises its selling price by {rate1}%. What discount on the new price would allow customers to pay the old price?",
         "difficulty": "Medium"
       },
       "PCT-QL-332": {
-        "template": "A tariff memo increases a price by {rate1}%. By what percent should it be lowered to return to the earlier tariff?",
+        "template": "A tariff increases by {rate1}%. By what percentage must the new tariff be cut to restore the old rate?",
         "difficulty": "Medium"
       },
       "PCT-QL-432": {
-        "template": "A fee schedule raises a charge by {rate1}%. By what percent should the new charge be reduced to restore the old charge?",
+        "template": "A fee is raised by {rate1}%. By what percentage should the revised fee be reduced to restore the original fee?",
         "difficulty": "Medium"
       },
       "PCT-QL-033": {
-        "template": "If the tax on an item is reduced by {rate1}% and its sale increases by {rate2}%, find the total change in revenue percent.",
+        "template": "The tax per item falls by {rate1}%, while the number sold rises by {rate2}%. What is the net percentage change in tax collected?",
         "difficulty": "Hard"
       },
       "PCT-QL-133": {
-        "template": "A fee circular reduces tax by {rate1}% while sales increase by {rate2}%. Find the total percentage change in revenue.",
+        "template": "The tax per cinema ticket falls by {rate1}%, while the number sold rises by {rate2}%. What is the net percentage change in tax collected?",
         "difficulty": "Hard"
       },
       "PCT-QL-233": {
-        "template": "A ticketing notice reduces tax by {rate1}% and records a {rate2}% rise in sales. Find the total percentage change in revenue.",
+        "template": "The tax per bus ticket falls by {rate1}%, while the number sold rises by {rate2}%. What is the net percentage change in tax collected?",
         "difficulty": "Hard"
       },
       "PCT-QL-333": {
-        "template": "A market report shows tax reduced by {rate1}% and sales volume rising by {rate2}%. Find the total percentage change in revenue.",
+        "template": "The tax per appliance falls by {rate1}%, while the number sold rises by {rate2}%. What is the net percentage change in tax collected?",
         "difficulty": "Hard"
       },
       "PCT-QL-433": {
-        "template": "A shop revenue note says tax fell by {rate1}% while sales increased by {rate2}%. Find the total percentage change in revenue.",
+        "template": "The tax per product falls by {rate1}%, while the number sold rises by {rate2}%. What is the net percentage change in tax collected?",
         "difficulty": "Hard"
       },
       "PCT-QL-034": {
-        "template": "Working hours of a factory increased by {percentageRate}%. By what percent should the hourly wage be decreased to keep the total bill same?",
+        "template": "A factory increases its total labour hours by {percentageRate}%. By what percentage must the hourly wage fall if the total wage bill is to remain unchanged?",
         "difficulty": "Hard"
       },
       "PCT-QL-134": {
-        "template": "A contractor bill shows working hours increased by {percentageRate}%. By what percent should the hourly wage be reduced to keep the total bill the same?",
+        "template": "A contractor hires workers for {percentageRate}% more hours than planned. By what percentage must the hourly rate fall to keep the wage bill unchanged?",
         "difficulty": "Hard"
       },
       "PCT-QL-234": {
-        "template": "A payroll sheet shows working hours increased by {percentageRate}%. By what percent should hourly wage be reduced to keep the total bill the same?",
+        "template": "An employee’s working hours increase by {percentageRate}%. By what percent should hourly wage be reduced to keep the total bill the same?",
         "difficulty": "Hard"
       },
       "PCT-QL-334": {
-        "template": "A labour notice records a {percentageRate}% increase in working hours. By what percent should hourly wage fall to keep total pay unchanged?",
+        "template": "A worker agrees to a {percentageRate}% increase in working hours. By what percent should hourly wage fall to keep total pay unchanged?",
         "difficulty": "Hard"
       },
       "PCT-QL-434": {
-        "template": "A contractor bill shows work hours rising by {percentageRate}%. By what percent should the hourly rate reduce to keep the bill unchanged?",
+        "template": "A contractor is paid a fixed sum for a job. If the job takes {percentageRate}% more hours than expected, by what percentage does the pay per hour fall?",
         "difficulty": "Hard"
       },
       "PCT-QL-035": {
-        "template": "If the radius of a circle is decreased by {percentageRate}%, find the percentage decrease in its area.",
+        "template": "A circle's radius is reduced by {percentageRate}%. What is the percentage decrease in its area?",
         "difficulty": "Easy"
       },
       "PCT-QL-135": {
-        "template": "A circular garden layout has its radius reduced by {percentageRate}%. Find the percentage decrease in its area.",
+        "template": "A circular garden is redesigned with a radius {percentageRate}% smaller than before. By what percentage does its area shrink?",
         "difficulty": "Easy"
       },
       "PCT-QL-235": {
-        "template": "A circular pond layout has its radius reduced by {percentageRate}%. Find the percentage decrease in its area.",
+        "template": "A circular pond is to have its radius reduced by {percentageRate}%. What percentage of its original surface area will be lost?",
         "difficulty": "Easy"
       },
       "PCT-QL-335": {
-        "template": "A circular park record reduces radius by {percentageRate}%. Find the percentage decrease in its area.",
+        "template": "The radius of a circular park is reduced by {percentageRate}%. Find the percentage decrease in its area.",
         "difficulty": "Easy"
       },
       "PCT-QL-435": {
-        "template": "A circular field plan has radius reduced by {percentageRate}%. Find the percentage decrease in its area.",
+        "template": "A circular field has its radius shortened by {percentageRate}%. By what percentage is the area reduced?",
         "difficulty": "Easy"
       }
     }
@@ -1018,243 +1018,243 @@
   "PCT-CP-005": {
     "families": {
       "PCT-QL-036": {
-        "template": "A man spends {rate1}% of his income on food, {rate2}% on rent and {rate3}% on other things. If he saves Rs. {value}, find his total income.",
+        "template": "A family spends {rate1}% of its income on food, {rate2}% on rent and {rate3}% on other expenses. If it saves ₹{value}, what is its income?",
         "difficulty": "Medium"
       },
       "PCT-QL-136": {
-        "template": "A household ledger shows {rate1}% of income for food, {rate2}% for rent and {rate3}% for other expenses. If savings are Rs. {value}, find the total income.",
+        "template": "A household spends {rate1}% of income for food, {rate2}% for rent and {rate3}% for other expenses. If savings are Rs. {value}, find the total income.",
         "difficulty": "Medium"
       },
       "PCT-QL-236": {
-        "template": "An office budget uses {rate1}% for supplies, {rate2}% for rent and {rate3}% for travel. If Rs. {value} remains unspent, find the total budget.",
+        "template": "An office allocates {rate1}% of its budget to supplies, {rate2}% to rent and {rate3}% to travel. If ₹{value} remains unallocated, what is the total budget?",
         "difficulty": "Medium"
       },
       "PCT-QL-336": {
-        "template": "A coaching-centre account spends {rate1}% on salaries, {rate2}% on rent and {rate3}% on advertising. If Rs. {value} is left, find the total account amount.",
+        "template": "A coaching centre spends {rate1}% of its budget on salaries, {rate2}% on rent and {rate3}% on advertising. The balance is ₹{value}. What is its total budget?",
         "difficulty": "Medium"
       },
       "PCT-QL-436": {
-        "template": "A family account assigns {rate1}% to groceries, {rate2}% to house rent and {rate3}% to bills. If Rs. {value} is saved, find the total income.",
+        "template": "A household uses {rate1}% of its income for groceries, {rate2}% for rent and {rate3}% for bills. If it saves the remaining ₹{value}, what is its total income?",
         "difficulty": "Medium"
       },
       "PCT-QL-037": {
-        "template": "A person spends {rate1}% of his salary on food and {rate2}% of the remaining on rent. If he still has Rs. {value} left, find his salary.",
+        "template": "An employee spends {rate1}% of her salary on food and {rate2}% of the balance on rent. If she has ₹{value} left, what is her salary?",
         "difficulty": "Hard"
       },
       "PCT-QL-137": {
-        "template": "A salary ledger sets aside {rate1}% for food and {rate2}% of the remaining amount for rent. If Rs. {value} is left, find the salary.",
+        "template": "An employee sets aside {rate1}% for food and {rate2}% of the remaining amount for rent. If Rs. {value} is left, find the salary.",
         "difficulty": "Hard"
       },
       "PCT-QL-237": {
-        "template": "An employee spends {rate1}% of his salary on family expenses and {rate2}% of the remainder on rent. If Rs. {value} remains, find his salary.",
+        "template": "An employee spends {rate1}% of a salary on family expenses, then pays {rate2}% of the remaining amount as rent. If ₹{value} is left, what is the salary?",
         "difficulty": "Hard"
       },
       "PCT-QL-337": {
-        "template": "A monthly pay account first uses {rate1}% for food, then {rate2}% of the balance for rent. If Rs. {value} is still left, find the salary.",
+        "template": "A worker spends {rate1}% of the monthly pay on food and {rate2}% of what is left on rent. After both payments, ₹{value} remains. What is the monthly pay?",
         "difficulty": "Hard"
       },
       "PCT-QL-437": {
-        "template": "A worker spends {rate1}% of his salary on household needs and {rate2}% of what remains on rent. If Rs. {value} is left, find the salary.",
+        "template": "A worker pays {rate1}% of the monthly wage towards household expenses and then spends {rate2}% of the balance on rent. The remaining ₹{value} is saved. Find the monthly wage.",
         "difficulty": "Hard"
       },
       "PCT-QL-038": {
-        "template": "In an election between two candidates, the winner got {percentageRate}% votes and won by {voteDifference} votes. Find the total votes polled.",
+        "template": "In a municipal election, two candidates shared all the valid votes. The winner secured {percentageRate}% of them and won by {voteDifference} votes. How many valid votes were cast?",
         "difficulty": "Medium"
       },
       "PCT-QL-138": {
-        "template": "A booth-wise result shows the winner got {percentageRate}% votes and won by {voteDifference} votes. Find the total votes polled.",
+        "template": "In a union election, two candidates shared all the valid votes. The winner secured {percentageRate}% of them and won by {voteDifference} votes. How many valid votes were cast?",
         "difficulty": "Medium"
       },
       "PCT-QL-238": {
-        "template": "In a two-candidate ward election, the winner received {percentageRate}% of the votes and won by {voteDifference} votes. Find the total votes polled.",
+        "template": "In a ward election, two candidates shared all the valid votes. The winner secured {percentageRate}% of them and won by {voteDifference} votes. How many valid votes were cast?",
         "difficulty": "Medium"
       },
       "PCT-QL-338": {
-        "template": "A polling summary shows the leading candidate secured {percentageRate}% votes and the winning margin was {voteDifference}. Find the total votes polled.",
+        "template": "In a village election, two candidates shared all the valid votes. The winner secured {percentageRate}% of them and won by {voteDifference} votes. How many valid votes were cast?",
         "difficulty": "Medium"
       },
       "PCT-QL-438": {
-        "template": "In a college election with two candidates, the winner got {percentageRate}% of the votes and won by {voteDifference} votes. Find the total votes polled.",
+        "template": "In a college election, two candidates shared all the valid votes. The winner secured {percentageRate}% of them and won by {voteDifference} votes. How many valid votes were cast?",
         "difficulty": "Medium"
       },
       "PCT-QL-039": {
-        "template": "In an election, {rate1}% votes were cancelled. The winner got {rate2}% of the valid votes and won by {voteDifference} votes. Find the total votes.",
+        "template": "In a municipal election between two candidates, {rate1}% of the votes cast were invalid. The winner received {rate2}% of the valid votes and won by {voteDifference} votes. How many votes were cast in all?",
         "difficulty": "Hard"
       },
       "PCT-QL-139": {
-        "template": "A valid-votes report says {rate1}% votes were cancelled and the winner got {rate2}% of the valid votes, winning by {voteDifference} votes. Find the total votes.",
+        "template": "In a union election between two candidates, {rate1}% of the votes cast were invalid. The winner received {rate2}% of the valid votes and won by {voteDifference} votes. How many votes were cast in all?",
         "difficulty": "Hard"
       },
       "PCT-QL-239": {
-        "template": "In a local poll, {rate1}% votes were rejected. The winner secured {rate2}% of the valid votes and won by {voteDifference} votes. Find the total votes.",
+        "template": "In a ward election between two candidates, {rate1}% of the votes cast were invalid. The winner received {rate2}% of the valid votes and won by {voteDifference} votes. How many votes were cast in all?",
         "difficulty": "Hard"
       },
       "PCT-QL-339": {
-        "template": "A counting report marks {rate1}% votes as cancelled. The winner got {rate2}% of the valid votes and led by {voteDifference} votes. Find the total votes.",
+        "template": "In a village election between two candidates, {rate1}% of the votes cast were invalid. The winner received {rate2}% of the valid votes and won by {voteDifference} votes. How many votes were cast in all?",
         "difficulty": "Hard"
       },
       "PCT-QL-439": {
-        "template": "In a student-council election, {rate1}% ballots were invalid. The winner received {rate2}% of valid votes and won by {voteDifference} votes. Find the total votes.",
+        "template": "In a college election between two candidates, {rate1}% of the votes cast were invalid. The winner received {rate2}% of the valid votes and won by {voteDifference} votes. How many votes were cast in all?",
         "difficulty": "Hard"
       },
       "PCT-QL-040": {
-        "template": "A student needs {passRate}% marks to pass. He gets {marksObtained} marks and fails by {failMargin} marks. Find the maximum marks.",
+        "template": "A candidate scores {marksObtained} marks and falls {failMargin} marks short of passing. If the pass mark is {passRate}%, what are the maximum marks?",
         "difficulty": "Medium"
       },
       "PCT-QL-140": {
-        "template": "A result sheet says the pass mark is {passRate}% of the maximum marks. A student gets {marksObtained} marks and fails by {failMargin} marks. Find the maximum marks.",
+        "template": "A student scores {marksObtained} marks and falls {failMargin} marks short of passing. If the pass mark is {passRate}% of the maximum, what are the maximum marks?",
         "difficulty": "Medium"
       },
       "PCT-QL-240": {
-        "template": "A test requires {passRate}% marks to pass. A student scores {marksObtained} marks and falls short by {failMargin} marks. Find the maximum marks.",
+        "template": "A candidate needs {passRate}% to pass a test. A score of {marksObtained} marks falls short by {failMargin} marks. How many marks does the test carry?",
         "difficulty": "Medium"
       },
       "PCT-QL-340": {
-        "template": "An exam pass mark is {passRate}% of the maximum marks. A student gets {marksObtained} marks and misses passing by {failMargin} marks. Find the maximum marks.",
+        "template": "A student scores {marksObtained} marks, which is {failMargin} marks below the pass mark. If the pass mark is {passRate}% of the maximum, find the maximum marks.",
         "difficulty": "Medium"
       },
       "PCT-QL-440": {
-        "template": "A board exam sets the passing score at {passRate}% of maximum marks. A student obtains {marksObtained} marks and is short by {failMargin} marks. Find the maximum marks.",
+        "template": "A board examination requires {passRate}% to pass. A candidate with {marksObtained} marks needs {failMargin} more marks to pass. Find the maximum possible score.",
         "difficulty": "Medium"
       },
       "PCT-QL-041": {
-        "template": "In a school, {rate1}% students are boys. If there are {value} girls, find the total number of students.",
+        "template": "Boys account for {rate1}% of a school's enrolment. The remaining {value} students are girls. How many students attend the school?",
         "difficulty": "Easy"
       },
       "PCT-QL-141": {
-        "template": "An enrolment register shows {rate1}% students are boys. If there are {value} girls, find the total number of students.",
+        "template": "At a school, {rate1}% students are boys. If there are {value} girls, find the total number of students.",
         "difficulty": "Easy"
       },
       "PCT-QL-241": {
-        "template": "In a class register, {rate1}% of students are boys. If the number of girls is {value}, find the total number of students.",
+        "template": "In a class, {rate1}% of the students are boys and the remaining {value} are girls. How many students are in the class?",
         "difficulty": "Easy"
       },
       "PCT-QL-341": {
-        "template": "A school enrolment sheet shows {rate1}% boys. If girls number {value}, find the total number of students.",
+        "template": "A school has {rate1}% boys. If girls number {value}, find the total number of students.",
         "difficulty": "Easy"
       },
       "PCT-QL-441": {
-        "template": "A coaching batch has {rate1}% boys. If it has {value} girls, find the total number of students.",
+        "template": "Of the students in a coaching batch, {rate1}% are boys. If the other {value} students are girls, how many students are in the batch?",
         "difficulty": "Easy"
       },
       "PCT-QL-042": {
-        "template": "Out of {totalPopulation} people, {percentageRate}% are men. Find the number of women.",
+        "template": "Of the {totalPopulation} adults in a survey, {percentageRate}% are men and the rest are women. How many women took part?",
         "difficulty": "Easy"
       },
       "PCT-QL-142": {
-        "template": "A census sheet lists {totalPopulation} people, of whom {percentageRate}% are men. Find the number of women.",
+        "template": "Among {totalPopulation} adults surveyed in a district, {percentageRate}% were men and the rest were women. How many women took part?",
         "difficulty": "Easy"
       },
       "PCT-QL-242": {
-        "template": "A census list has {totalPopulation} people, and {percentageRate}% are men. Find the number of women.",
+        "template": "A village has {totalPopulation} adult residents. If {percentageRate}% are men and the rest are women, how many women live there?",
         "difficulty": "Easy"
       },
       "PCT-QL-342": {
-        "template": "In a town record of {totalPopulation} residents, {percentageRate}% are men. Find the number of women.",
+        "template": "Among {totalPopulation} adults surveyed in a town, {percentageRate}% were men and the rest were women. How many women took part?",
         "difficulty": "Easy"
       },
       "PCT-QL-442": {
-        "template": "A survey covers {totalPopulation} people, with {percentageRate}% men. Find the number of women.",
+        "template": "A survey of {totalPopulation} adults includes {percentageRate}% men and the rest women. How many of the respondents are women?",
         "difficulty": "Easy"
       },
       "PCT-QL-043": {
-        "template": "In an exam, A gets {rate1}% more marks than B. If A gets {marks}, find the marks of B.",
+        "template": "A scores {marks} marks in an exam, which is {rate1}% more than B's score. How many marks does B score?",
         "difficulty": "Medium"
       },
       "PCT-QL-143": {
-        "template": "A scorecard shows A got {rate1}% more marks than B. If A got {marks} marks, find B's marks.",
+        "template": "A scores {rate1}% more marks than B. If A earns {marks} marks, how many marks does B earn?",
         "difficulty": "Medium"
       },
       "PCT-QL-243": {
-        "template": "In a test, A scores {rate1}% more marks than B. If A scores {marks}, find B's marks.",
+        "template": "In a test, A earns {marks} marks, exceeding B's score by {rate1}% of B's marks. What is B's score?",
         "difficulty": "Medium"
       },
       "PCT-QL-343": {
-        "template": "A score comparison says A obtained {rate1}% more marks than B. If A obtained {marks} marks, find B's marks.",
+        "template": "A obtains {marks} marks in an examination. This is {rate1}% higher than B's score. Find B's marks.",
         "difficulty": "Medium"
       },
       "PCT-QL-443": {
-        "template": "In an assessment, A has {rate1}% more marks than B. If A has {marks} marks, find the marks of B.",
+        "template": "A and B take the same assessment. A scores {marks} marks, {rate1}% more than B. How many marks does B score?",
         "difficulty": "Medium"
       },
       "PCT-QL-044": {
-        "template": "If {rate1}% people in a village are literate and {value} people are illiterate, find the total population.",
+        "template": "In a village, {rate1}% of the residents are literate. If the remaining {value} residents are illiterate, what is the population of the village?",
         "difficulty": "Medium"
       },
       "PCT-QL-144": {
-        "template": "A village literacy survey records {rate1}% literate people and {value} illiterate people. Find the total population.",
+        "template": "A village has a literacy rate of {rate1}%. The number of residents who cannot read or write is {value}. How many people live in the village?",
         "difficulty": "Medium"
       },
       "PCT-QL-244": {
-        "template": "In a village survey, {rate1}% people are literate and {value} people are illiterate. Find the total population.",
+        "template": "In a village survey, {rate1}% of respondents are literate and the other {value} are illiterate. How many villagers were surveyed?",
         "difficulty": "Medium"
       },
       "PCT-QL-344": {
-        "template": "A literacy record shows {rate1}% of villagers are literate. If {value} villagers are illiterate, find the total population.",
+        "template": "In a village, {value} residents cannot read or write. If {rate1}% of the residents are literate, how many people live in the village?",
         "difficulty": "Medium"
       },
       "PCT-QL-444": {
-        "template": "A panchayat data sheet says {rate1}% people are literate and {value} are illiterate. Find the total population.",
+        "template": "A village has {value} illiterate residents. If the literacy rate is {rate1}%, find the total population.",
         "difficulty": "Medium"
       },
       "PCT-QL-045": {
-        "template": "A man gave {rate1}% of his money to his wife, {rate2}% to his son and the remaining Rs. {value} to his daughter. How much did he have at first?",
+        "template": "A man gives {rate1}% of his savings to his wife and {rate2}% of the original savings to his son. His daughter receives the remaining ₹{value}. How much had he saved?",
         "difficulty": "Medium"
       },
       "PCT-QL-145": {
-        "template": "A family ledger allocates {rate1}% of money to one member, {rate2}% to another, and the remaining Rs. {value} to a third member. Find the starting amount.",
+        "template": "Two members of a family receive {rate1}% and {rate2}% of an inheritance respectively. If ₹{value} remains to be distributed, what was the value of the inheritance?",
         "difficulty": "Medium"
       },
       "PCT-QL-245": {
-        "template": "A person gave {rate1}% of his money to one relative, {rate2}% to another and the remaining Rs. {value} to a third. How much did he have at first?",
+        "template": "A person gives two relatives {rate1}% and {rate2}% of the original savings respectively. A third relative receives the balance of ₹{value}. What were the original savings?",
         "difficulty": "Medium"
       },
       "PCT-QL-345": {
-        "template": "A donation plan gives {rate1}% of a fund to one group, {rate2}% to another group and Rs. {value} as the balance. Find the original fund.",
+        "template": "Two charities receive {rate1}% and {rate2}% of a fund respectively. If ₹{value} remains, what was the original amount in the fund?",
         "difficulty": "Medium"
       },
       "PCT-QL-445": {
-        "template": "A family settlement gives {rate1}% of the money to one member and {rate2}% to another, leaving Rs. {value}. Find the starting amount.",
+        "template": "Two family members receive {rate1}% and {rate2}% of the same estate. The share left for the rest of the family is ₹{value}. What was the total value of the estate?",
         "difficulty": "Medium"
       },
       "PCT-QL-046": {
-        "template": "An alloy contains {rate1}% copper and the rest is zinc. If there is {value} kg zinc, find the total weight of the alloy.",
+        "template": "Copper accounts for {rate1}% of an alloy by weight. The remaining {value} kg is zinc. What is the total weight of the alloy?",
         "difficulty": "Medium"
       },
       "PCT-QL-146": {
-        "template": "A metals record has {rate1}% copper and the rest zinc. If zinc weighs {value} kg, find the total weight.",
+        "template": "An alloy contains {rate1}% copper and the rest zinc. If zinc weighs {value} kg, find the total weight.",
         "difficulty": "Medium"
       },
       "PCT-QL-246": {
-        "template": "A metal sample contains {rate1}% copper and the remaining part is zinc. If zinc weighs {value} kg, find the total weight of the alloy.",
+        "template": "A copper and zinc sample contains {value} kg of zinc. If copper makes up {rate1}% of its mass, what is the total mass of the sample?",
         "difficulty": "Medium"
       },
       "PCT-QL-346": {
-        "template": "A brass-mix record says {rate1}% of the alloy is copper and the rest is zinc. If zinc is {value} kg, find the alloy's total weight.",
+        "template": "In a sample of brass, {rate1}% of the alloy is copper and the rest is zinc. If zinc is {value} kg, find the alloy's total weight.",
         "difficulty": "Medium"
       },
       "PCT-QL-446": {
-        "template": "An alloy batch is {rate1}% copper, with zinc making up the balance. If the zinc weighs {value} kg, find the total batch weight.",
+        "template": "Zinc accounts for {value} kg of an alloy consisting of copper and zinc. If the alloy is {rate1}% copper by weight, find its weight.",
         "difficulty": "Medium"
       },
       "PCT-QL-047": {
-        "template": "Two candidates contested an election. One got {rate1}% votes and lost by {voteDifference} votes. Find the total number of votes.",
+        "template": "Two candidates contested a municipal election. The runner-up received {rate1}% of the valid votes and lost by {voteDifference} votes. Find the total number of valid votes.",
         "difficulty": "Medium"
       },
       "PCT-QL-147": {
-        "template": "A polling summary says one candidate got {rate1}% votes and lost by {voteDifference} votes. Find the total number of votes.",
+        "template": "Two candidates contested a union election. The runner-up received {rate1}% of the valid votes and lost by {voteDifference} votes. Find the total number of valid votes.",
         "difficulty": "Medium"
       },
       "PCT-QL-247": {
-        "template": "In a two-candidate election, one candidate got {rate1}% votes and lost by {voteDifference} votes. Find the total number of votes.",
+        "template": "Two candidates contested a ward election. The runner-up received {rate1}% of the valid votes and lost by {voteDifference} votes. Find the total number of valid votes.",
         "difficulty": "Medium"
       },
       "PCT-QL-347": {
-        "template": "A ward result says the losing candidate received {rate1}% votes and lost by {voteDifference} votes. Find the total number of votes.",
+        "template": "Two candidates contested a village election. The runner-up received {rate1}% of the valid votes and lost by {voteDifference} votes. Find the total number of valid votes.",
         "difficulty": "Medium"
       },
       "PCT-QL-447": {
-        "template": "In a society election, one candidate polled {rate1}% votes and lost by {voteDifference} votes. Find the total number of votes.",
+        "template": "Two candidates contested a college election. The runner-up received {rate1}% of the valid votes and lost by {voteDifference} votes. Find the total number of valid votes.",
         "difficulty": "Medium"
       }
     }
@@ -1262,163 +1262,163 @@
   "PCT-CP-006": {
     "families": {
       "PCT-QL-048": {
-        "template": "A mixture of {totalMixture} litres has {percentageRate}% acid. How much water should be added to make it {newRate}% acid?",
+        "template": "A vessel holds {totalMixture} litres of a solution containing {percentageRate}% acid. How much water must be added to reduce the concentration to {newRate}%?",
         "difficulty": "Hard"
       },
       "PCT-QL-148": {
-        "template": "A lab mixture note has {totalMixture} litres at {percentageRate}% acid. How much water should be added to make it {newRate}% acid?",
+        "template": "A container holds {totalMixture} litres at {percentageRate}% acid. How much water should be added to make it {newRate}% acid?",
         "difficulty": "Hard"
       },
       "PCT-QL-248": {
-        "template": "A chemical tank holds {totalMixture} litres of {percentageRate}% acid mixture. How much water should be added to make it {newRate}% acid?",
+        "template": "A tank holds {totalMixture} litres of an acid solution of strength {percentageRate}%. How much water must be added to obtain a {newRate}% solution?",
         "difficulty": "Hard"
       },
       "PCT-QL-348": {
-        "template": "A laboratory beaker contains {totalMixture} litres of solution with {percentageRate}% acid. How much water should be added to make it {newRate}% acid?",
+        "template": "A tank holds {totalMixture} litres of a solution containing {percentageRate}% acid by volume. How many litres of water must be added to reduce the acid concentration to {newRate}%?",
         "difficulty": "Hard"
       },
       "PCT-QL-448": {
-        "template": "An acid solution measures {totalMixture} litres and is {percentageRate}% acid. How much water should be added to bring it to {newRate}% acid?",
+        "template": "A vessel contains {totalMixture} litres of an acid solution. How many litres of water must be mixed in to lower the acid content from {percentageRate}% to {newRate}%?",
         "difficulty": "Hard"
       },
       "PCT-QL-049": {
-        "template": "{totalQuantity} kg of fresh fruit has {waterRate}% water, and dry fruit has {dryWaterRate}% water. How many kg of dry fruit can be made from {totalQuantity} kg of fresh fruit?",
+        "template": "A batch of fresh fruit weighs {totalQuantity} kg and contains {waterRate}% water by weight. After drying, water accounts for {dryWaterRate}% of its weight. What is the weight of the dried fruit?",
         "difficulty": "Hard"
       },
       "PCT-QL-149": {
-        "template": "A drying batch starts with {totalQuantity} kg of fruit containing {waterRate}% water. If the dried fruit contains {dryWaterRate}% water, how many kg of dry fruit are produced?",
+        "template": "A fruit grower dries {totalQuantity} kg of fruit. Its water content falls from {waterRate}% to {dryWaterRate}% by weight. How many kilograms of dried fruit remain?",
         "difficulty": "Hard"
       },
       "PCT-QL-249": {
-        "template": "{totalQuantity} kg of fresh mangoes contain {waterRate}% water. After drying, the mangoes contain {dryWaterRate}% water. How many kg of dried mangoes will remain?",
+        "template": "A batch of fresh mangoes weighs {totalQuantity} kg and contains {waterRate}% water. Drying reduces the water content to {dryWaterRate}% by weight. Find the weight of the dried mangoes.",
         "difficulty": "Hard"
       },
       "PCT-QL-349": {
-        "template": "A processor dries {totalQuantity} kg of fruit with {waterRate}% water until the dry fruit has {dryWaterRate}% water. Find the weight of dry fruit produced.",
+        "template": "A processor dries {totalQuantity} kg of fruit containing {waterRate}% water by weight. If water makes up {dryWaterRate}% of the final weight, how much dried fruit is obtained?",
         "difficulty": "Hard"
       },
       "PCT-QL-449": {
-        "template": "From {totalQuantity} kg of fresh fruit with {waterRate}% water, dry fruit is prepared with {dryWaterRate}% water. How many kg of dry fruit can be made?",
+        "template": "Fresh fruit weighing {totalQuantity} kg contains {waterRate}% water by weight. What will it weigh when its water content falls to {dryWaterRate}% after drying?",
         "difficulty": "Hard"
       },
       "PCT-QL-050": {
-        "template": "In {totalMixture} litres of salt solution, there is {percentageRate}% salt. How much salt should be added to make it a {newRate}% solution?",
+        "template": "A tank contains {totalMixture} kg of brine with {percentageRate}% salt by mass. How much pure salt must be added to make the mixture {newRate}% salt?",
         "difficulty": "Hard"
       },
       "PCT-QL-150": {
-        "template": "A solution-strength note has {totalMixture} litres of salt solution with {percentageRate}% salt. How much salt should be added to make it a {newRate}% solution?",
+        "template": "A container contains {totalMixture} kg of brine with {percentageRate}% salt by mass. How much pure salt must be added to make the mixture {newRate}% salt?",
         "difficulty": "Hard"
       },
       "PCT-QL-250": {
-        "template": "A tank has {totalMixture} litres of salt solution containing {percentageRate}% salt. How much salt should be added to make it a {newRate}% solution?",
+        "template": "A food processor has {totalMixture} kg of brine with {percentageRate}% salt by mass. How much pure salt must be added to make the mixture {newRate}% salt?",
         "difficulty": "Hard"
       },
       "PCT-QL-350": {
-        "template": "A brine container holds {totalMixture} litres at {percentageRate}% salt. How much salt must be added to make it a {newRate}% solution?",
+        "template": "A barrel contains {totalMixture} kg of brine with {percentageRate}% salt by mass. How much pure salt must be added to make the mixture {newRate}% salt?",
         "difficulty": "Hard"
       },
       "PCT-QL-450": {
-        "template": "A salt-water mix measures {totalMixture} litres and has {percentageRate}% salt. How much salt should be added so that it becomes a {newRate}% solution?",
+        "template": "A pickle factory prepares {totalMixture} kg of brine with {percentageRate}% salt by mass. How much pure salt must be added to make the mixture {newRate}% salt?",
         "difficulty": "Hard"
       },
       "PCT-QL-051": {
-        "template": "If {value} litres of water is added to {totalMixture} litres of {percentageRate}% alcohol solution, what will be the percentage of alcohol now?",
+        "template": "A solution of {totalMixture} litres contains {percentageRate}% alcohol by volume. If {value} litres of water are added, what percentage of the new solution is alcohol?",
         "difficulty": "Hard"
       },
       "PCT-QL-151": {
-        "template": "A dilution sheet adds {value} litres of water to {totalMixture} litres of {percentageRate}% alcohol solution. What will be the percentage of alcohol now?",
+        "template": "A laboratory has {totalMixture} litres of a solution containing {percentageRate}% alcohol. If {value} litres of water are added, what percentage of the new mixture is alcohol?",
         "difficulty": "Hard"
       },
       "PCT-QL-251": {
-        "template": "A chemist adds {value} litres of water to {totalMixture} litres of {percentageRate}% alcohol solution. What will be the percentage of alcohol now?",
+        "template": "A chemist adds {value} litres of water to {totalMixture} litres of a solution containing {percentageRate}% alcohol by volume. What percentage of the diluted solution is alcohol?",
         "difficulty": "Hard"
       },
       "PCT-QL-351": {
-        "template": "A dilution record adds {value} litres of water to {totalMixture} litres of {percentageRate}% alcohol solution. Find the new alcohol percentage.",
+        "template": "A student adds {value} litres of water to {totalMixture} litres of {percentageRate}% alcohol solution. Find the new alcohol percentage.",
         "difficulty": "Hard"
       },
       "PCT-QL-451": {
-        "template": "To {totalMixture} litres of {percentageRate}% alcohol solution, {value} litres of water is added. What is the alcohol percentage now?",
+        "template": "A tank holds {totalMixture} litres of a solution containing {percentageRate}% alcohol. After {value} litres of water are poured in, what is the new percentage of alcohol by volume?",
         "difficulty": "Hard"
       },
       "PCT-QL-052": {
-        "template": "Fresh grapes have {rate1}% water and dry grapes have {rate2}% water. If the dry grapes weigh {value} kg, what was their weight when fresh?",
+        "template": "Fresh grapes contain {rate1}% water by weight. After drying, the grapes weigh {value} kg and contain {rate2}% water. How much did they weigh before drying?",
         "difficulty": "Hard"
       },
       "PCT-QL-152": {
-        "template": "A crop-drying note says fresh grapes have {rate1}% water and dry grapes have {rate2}% water. If the dry grapes weigh {value} kg, what was their weight when fresh?",
+        "template": "Drying grapes reduces their water content from {rate1}% to {rate2}% by weight. If the dried grapes weigh {value} kg, what was the weight of the fresh grapes?",
         "difficulty": "Hard"
       },
       "PCT-QL-252": {
-        "template": "A batch of fresh grapes has {rate1}% water, while the dried grapes have {rate2}% water. If the dried grapes weigh {value} kg, find their fresh weight.",
+        "template": "A grower obtains {value} kg of dried grapes containing {rate2}% water. The grapes originally contained {rate1}% water by weight. What was their original weight?",
         "difficulty": "Hard"
       },
       "PCT-QL-352": {
-        "template": "A drying register says fresh grapes contain {rate1}% water and dry grapes contain {rate2}% water. If dry grapes weigh {value} kg, find the fresh grape weight.",
+        "template": "Fresh grapes contain {rate1}% water and dry grapes contain {rate2}% water. If dry grapes weigh {value} kg, find the fresh grape weight.",
         "difficulty": "Hard"
       },
       "PCT-QL-452": {
-        "template": "Dry grapes contain {rate2}% water after drying from fresh grapes that had {rate1}% water. If the dry grapes weigh {value} kg, find the original fresh weight.",
+        "template": "Fresh grapes containing {rate1}% water are dried until water makes up {rate2}% of their weight. If the dried grapes weigh {value} kg, how many kilograms of fresh grapes were used?",
         "difficulty": "Hard"
       },
       "PCT-QL-053": {
-        "template": "How much pure alcohol should be added to {totalMixture} mL of {percentageRate}% solution to make it {newRate}% strong?",
+        "template": "A {totalMixture} mL solution contains {percentageRate}% alcohol by volume. How many millilitres of pure alcohol must be added to raise the concentration to {newRate}%?",
         "difficulty": "Hard"
       },
       "PCT-QL-153": {
-        "template": "A lab solution record has {totalMixture} mL of {percentageRate}% solution. How much pure alcohol should be added to make it {newRate}% strong?",
+        "template": "A {totalMixture} mL solution contains {percentageRate}% alcohol by volume. How much pure alcohol must be added to make the concentration {newRate}%? Assume volumes add.",
         "difficulty": "Hard"
       },
       "PCT-QL-253": {
-        "template": "A lab has {totalMixture} mL of {percentageRate}% solution. How much pure alcohol should be added to make it {newRate}% strong?",
+        "template": "A laboratory has {totalMixture} mL of a solution containing {percentageRate}% alcohol by volume. How much pure alcohol should be added to obtain a {newRate}% solution?",
         "difficulty": "Hard"
       },
       "PCT-QL-353": {
-        "template": "A bottle contains {totalMixture} mL of {percentageRate}% solution. Find the pure alcohol needed to make it {newRate}% strong.",
+        "template": "A container holds {totalMixture} mL of an alcohol solution of strength {percentageRate}%. What volume of pure alcohol must be added to raise its strength to {newRate}%?",
         "difficulty": "Hard"
       },
       "PCT-QL-453": {
-        "template": "A solution sample is {totalMixture} mL at {percentageRate}% strength. How much pure alcohol should be added to make it {newRate}% strong?",
+        "template": "How many millilitres of pure alcohol must be mixed with {totalMixture} mL of a solution containing {percentageRate}% alcohol to obtain a {newRate}% solution?",
         "difficulty": "Hard"
       },
       "PCT-QL-054": {
-        "template": "A solution has {percentageRate}% sugar. If {value} kg water evaporates, the sugar becomes {newRate}%. Find the original weight.",
+        "template": "A syrup contains {percentageRate}% sugar by weight. After {value} kg of water evaporates, sugar accounts for {newRate}% of its weight. How much did the syrup weigh initially?",
         "difficulty": "Hard"
       },
       "PCT-QL-154": {
-        "template": "A sugar-solution note starts at {percentageRate}% sugar. After {value} kg water evaporates, the sugar becomes {newRate}%. Find the original weight.",
+        "template": "A sugar solution contains {percentageRate}% sugar by mass. After {value} kg of water evaporates, the sugar content rises to {newRate}%. What was the initial mass of the solution?",
         "difficulty": "Hard"
       },
       "PCT-QL-254": {
-        "template": "A sugar solution initially has {percentageRate}% sugar. After {value} kg water evaporates, the concentration becomes {newRate}%. Find the original weight.",
+        "template": "A sugar solution contains {percentageRate}% sugar by weight. Evaporation removes {value} kg of water and raises the sugar content to {newRate}%. How much did the solution weigh before evaporation?",
         "difficulty": "Hard"
       },
       "PCT-QL-354": {
-        "template": "A syrup mixture is {percentageRate}% sugar. When {value} kg of water evaporates, it becomes {newRate}% sugar. Find the original weight.",
+        "template": "A syrup is {percentageRate}% sugar by weight. After {value} kg of water boils off, its sugar content rises to {newRate}%. What was the syrup's initial weight?",
         "difficulty": "Hard"
       },
       "PCT-QL-454": {
-        "template": "A sugar-water batch has {percentageRate}% sugar. After {value} kg water evaporates, the sugar percentage is {newRate}%. Find the original weight.",
+        "template": "A batch of syrup contains {percentageRate}% sugar by weight. Its concentration rises to {newRate}% when {value} kg of water evaporates. Find the weight of the batch before heating.",
         "difficulty": "Hard"
       },
       "PCT-QL-055": {
-        "template": "An alloy of copper and zinc has {percentageRate}% copper. Find the weight of zinc in {totalWeight} kg of the alloy.",
+        "template": "A copper and zinc alloy weighs {totalWeight} kg. If copper makes up {percentageRate}% of its weight, how many kilograms of zinc does it contain?",
         "difficulty": "Easy"
       },
       "PCT-QL-155": {
-        "template": "A metals batch has {percentageRate}% copper. Find the weight of zinc in {totalWeight} kg of the batch.",
+        "template": "A sample of brass weighs {totalWeight} kg and contains only copper and zinc. If {percentageRate}% of its weight is copper, how much zinc does it contain?",
         "difficulty": "Easy"
       },
       "PCT-QL-255": {
-        "template": "A materials batch has {percentageRate}% copper. Find the weight of zinc in {totalWeight} kg of the batch.",
+        "template": "A {totalWeight} kg alloy contains only copper and zinc. Copper accounts for {percentageRate}% of the mass. Find the mass of zinc in the alloy.",
         "difficulty": "Easy"
       },
       "PCT-QL-355": {
-        "template": "A copper-zinc batch contains {percentageRate}% copper. Find the zinc weight in {totalWeight} kg of the batch.",
+        "template": "A foundry uses {totalWeight} kg of an alloy made of copper and zinc. If the copper content is {percentageRate}% by weight, how many kilograms of zinc are used?",
         "difficulty": "Easy"
       },
       "PCT-QL-455": {
-        "template": "A materials batch is {percentageRate}% copper. Find the weight of the remaining metal in {totalWeight} kg of the batch.",
+        "template": "A {totalWeight} kg sample consists of copper and zinc. If {percentageRate}% is copper, what is the weight of the zinc?",
         "difficulty": "Easy"
       }
     }

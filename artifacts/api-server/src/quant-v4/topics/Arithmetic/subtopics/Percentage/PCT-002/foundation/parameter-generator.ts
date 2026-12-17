@@ -119,13 +119,13 @@ const SCENARIO_BUILDERS: Record<string, ScenarioFactory> = {
   "PCT-QL-007": (_difficulty, seed) => {
     const knownRate = pick([25, 30, 40, 45, 50], `${seed}:knownRate`);
     const totalValue = pick([4000, 5000, 6000, 8000, 10000], `${seed}:total`);
-    const targetRate = pick([15, 20, 25, 30, 35], `${seed}:targetRate`);
+    const targetRate = pick([15, 20, 25, 30, 35].filter(rate => rate !== knownRate), `${seed}:targetRate`);
     return { knownRate, totalValue, knownValue: (totalValue * knownRate) / 100, targetValue: (totalValue * targetRate) / 100, wholeLabel: entityRef("financial-concept", "salary"), partLabel: entityRef("financial-concept", "rent"), targetLabel: entityRef("object", "books"), valuePrefix: "Rs. " };
   },
   "PCT-QL-008": (_difficulty, seed) => {
     const knownRate = pick([20, 25, 30, 40], `${seed}:knownRate`);
     const totalValue = pick([300, 400, 500, 600, 800], `${seed}:total`);
-    const targetRate = pick([10, 15, 20, 35, 50], `${seed}:targetRate`);
+    const targetRate = pick([10, 15, 20, 35, 50].filter(rate => rate !== knownRate), `${seed}:targetRate`);
     return { knownRate, totalValue, knownValue: (totalValue * knownRate) / 100, targetValue: (totalValue * targetRate) / 100, wholeLabel: entityRef("object", "books"), partLabel: entityRef("object", "reference_books"), targetLabel: entityRef("object", "story_books") };
   },
   "PCT-QL-009": (_difficulty, seed) => {
@@ -167,13 +167,13 @@ const SCENARIO_BUILDERS: Record<string, ScenarioFactory> = {
   "PCT-QL-017": (_difficulty, seed) => {
     const rate1 = pick([25, 30, 35], `${seed}:rate1`);
     const rate2 = pick([15, 20, 25], `${seed}:rate2`);
-    const rate3 = pick([10, 15, 20], `${seed}:rate3`);
+    const rate3 = pick([5, 10, 15, 20], `${seed}:rate3`);
     return { rate1, rate2, rate3, partLabel: entityRef("financial-concept", "food"), otherLabel: entityRef("financial-concept", "rent"), thirdLabel: entityRef("financial-concept", "transport"), complementLabel: entityRef("financial-concept", "remaining") };
   },
   "PCT-QL-018": (_difficulty, seed) => {
     const rate1 = pick([20, 25, 30], `${seed}:rate1`);
     const rate2 = pick([15, 20, 25], `${seed}:rate2`);
-    const rate3 = pick([10, 15, 20], `${seed}:rate3`);
+    const rate3 = pick([5, 10, 15, 20], `${seed}:rate3`);
     return { rate1, rate2, rate3, partLabel: entityRef("financial-concept", "marketing"), otherLabel: entityRef("financial-concept", "salaries"), thirdLabel: entityRef("financial-concept", "rent"), complementLabel: entityRef("financial-concept", "other_expenses") };
   },
   "PCT-QL-019": (_difficulty, seed) => {
@@ -214,6 +214,7 @@ const SCENARIO_ALIASES: Record<string, string> = Object.fromEntries(
 );
 
 const SCENARIO_VARIABLE_OVERRIDES: Record<string, Partial<Pct002Variables>> = {
+  "PCT-QL-015": { wholeLabel: "units", targetLabel: "Grade A units", otherLabel: "Grade B units", thirdLabel: "Grade C units" },
   "PCT-QL-022": { wholeLabel: "votes", partLabel: "valid" },
   "PCT-QL-028": { partLabel: "present" },
   "PCT-QL-029": { wholeLabel: "seats", partLabel: "booked" },
@@ -230,7 +231,7 @@ const SCENARIO_VARIABLE_OVERRIDES: Record<string, Partial<Pct002Variables>> = {
   "PCT-QL-046": { partLabel: "Candidate A", otherLabel: "Candidate B", thirdLabel: "Candidate C", complementLabel: "other candidates" },
   "PCT-QL-047": { partLabel: "passed", otherLabel: "failed", thirdLabel: "absent", complementLabel: "compartment cases" },
   "PCT-QL-048": { wholeLabel: "people", targetLabel: "children", otherLabel: "men", thirdLabel: "women" },
-  "PCT-QL-050": { wholeLabel: "passengers", targetLabel: "other passengers", otherLabel: "daily commuters", thirdLabel: "students", fourthLabel: "senior citizens" },
+  "PCT-QL-050": { valuePrefix: "", wholeLabel: "passengers", targetLabel: "other passengers", otherLabel: "daily commuters", thirdLabel: "students", fourthLabel: "senior citizens" },
   "PCT-QL-051": { wholeLabel: "respondents", partLabel: "Option A" },
   "PCT-QL-052": { wholeLabel: "items", partLabel: "damaged" },
   "PCT-QL-053": { wholeLabel: "students", partLabel: "present" },
@@ -331,7 +332,7 @@ const SCENARIO_VARIABLE_OVERRIDES: Record<string, Partial<Pct002Variables>> = {
   "PCT-QL-147": { wholeLabel: "patients", targetLabel: "maternity cases", otherLabel: "general-ward patients", thirdLabel: "ICU patients" },
   "PCT-QL-148": { wholeLabel: "bags", targetLabel: "maize bags", otherLabel: "wheat bags", thirdLabel: "rice bags" },
   "PCT-QL-149": { wholeLabel: "respondents", targetLabel: "neutral respondents", otherLabel: "satisfied respondents", thirdLabel: "dissatisfied respondents" },
-  "PCT-QL-150": { wholeLabel: "parcels", targetLabel: "national parcels", otherLabel: "local parcels", thirdLabel: "regional parcels", fourthLabel: "express parcels" },
+  "PCT-QL-150": { valuePrefix: "", wholeLabel: "parcels", targetLabel: "national parcels", otherLabel: "local parcels", thirdLabel: "regional parcels", fourthLabel: "express parcels" },
 };
 
 const NON_ENGLISH_LABEL_ENTITY_MAP: Record<
