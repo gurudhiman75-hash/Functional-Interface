@@ -1,3 +1,4 @@
+import { participantLabelRenderer } from "./participant-names";
 import { applicationLesson } from "./application-lessons";
 import { ageLesson } from "./age-lesson";
 import { literacyLesson } from "./literacy-lesson";
@@ -93,6 +94,7 @@ export function runRap003Pipeline(cpId: Rap003CanonicalProblemId = "RAP-CP-014",
     renderStemWithNumericDisplayPolicy(lesson?.stem ?? reviewStem(parameters, renderedStem), solver.answer, solver.answerType, parameters.language),
     parameters.language,
   );
+  const renderLabel = participantLabelRenderer(parameters);
   const basePackage = {
     archetypeId: RAP_003_ARCHETYPE_ID,
     canonicalProblemId: cpId,
@@ -101,15 +103,15 @@ export function runRap003Pipeline(cpId: Rap003CanonicalProblemId = "RAP-CP-014",
     explanationId: parameters.explanationId,
     language: parameters.language,
     difficultyBand: parameters.difficultyBand,
-    stem,
+    stem: renderLabel(stem),
     answer: solver.answer,
     parameters,
     solver,
-    explanation,
+    explanation: { ...explanation, lines: explanation.lines.map(renderLabel) },
     mathJax: solver.mathJax,
   };
   const rawValidation = validateRap003QuestionPackage({ ...basePackage, validation: { valid: false, checks: [] } });
-  const validation = addValidationContext(parameters, solver, stem, explanation, rawValidation);
+  const validation = addValidationContext(parameters, solver, basePackage.stem, basePackage.explanation, rawValidation);
   return { ...basePackage, validation };
 }
 
