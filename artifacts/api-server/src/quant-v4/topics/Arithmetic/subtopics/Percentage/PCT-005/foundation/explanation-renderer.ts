@@ -36,7 +36,7 @@ export function renderPct005Explanation(
     }
     const a = evidence("finalA"), b = evidence("finalB");
     step("Subtract the smaller final value from the larger one.",
-      "बड़े अंतिम मान में से छोटा अंतिम मान घटाएँ।", "ਵੱਡੇ ਅੰਤਿਮ ਮਾਨ ਵਿੱਚੋਂ ਛੋਟਾ ਅੰਤਿਮ ਮਾਨ ਘਟਾਓ।",
+      `अब दोनों मान ${show(a)} और ${show(b)} हैं। अंतर के लिए बड़े मान से छोटा मान घटाएँ।`, `ਹੁਣ ਦੋਵੇਂ ਮਾਨ ${show(a)} ਅਤੇ ${show(b)} ਹਨ। ਫ਼ਰਕ ਲਈ ਵੱਡੇ ਮਾਨ ਵਿੱਚੋਂ ਛੋਟਾ ਮਾਨ ਘਟਾਓ।`,
       `${f(Math.max(a,b))}-${f(Math.min(a,b))}=${f(result)}`);
     return { explanationId, lines };
   }
@@ -49,8 +49,8 @@ export function renderPct005Explanation(
     step(`Work backwards. The final ${show(end)} represents ${f(b)}% of the value just before the second change.`,
       `अंतिम मान ${show(end)} दूसरे बदलाव से ठीक पहले के मान का ${f(b)}% है।`,
       `ਅੰਤਿਮ ਮਾਨ ${show(end)} ਦੂਜੀ ਤਬਦੀਲੀ ਤੋਂ ਠੀਕ ਪਹਿਲਾਂ ਦੇ ਮਾਨ ਦਾ ${f(b)}% ਹੈ।`, change(b));
-    step("Divide by the second multiplier to undo that change.", "दूसरे गुणक से भाग देकर पहले बदलाव के बाद का मान निकालें।",
-      "ਦੂਜੇ ਗੁਣਕ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਪਹਿਲੀ ਤਬਦੀਲੀ ਤੋਂ ਬਾਅਦ ਦਾ ਮਾਨ ਕੱਢੋ।",
+    step("Divide by the second multiplier to undo that change.", `${show(end)} को ${f(b)} से भाग देने पर 1% मिलेगा। इसे 100 से गुणा करने पर दूसरे बदलाव से ठीक पहले का मान मिलेगा।`,
+      `${show(end)} ਨੂੰ ${f(b)} ਨਾਲ ਭਾਗ ਦੇਣ ਉੱਤੇ 1% ਮਿਲੇਗਾ। ਇਸ ਨੂੰ 100 ਨਾਲ ਗੁਣਾ ਕਰਨ ਉੱਤੇ ਦੂਜੀ ਤਬਦੀਲੀ ਤੋਂ ਠੀਕ ਪਹਿਲਾਂ ਦਾ ਮਾਨ ਮਿਲੇਗਾ।`,
       String.raw`${f(end)}\times\frac{100}{${f(b)}}=${f(middle)}`);
     step(`Since ${show(middle)} is ${f(a)}% of the original, scale it back to 100%.`,
       `${show(middle)} मूल मान का ${f(a)}% है। इससे पूरा मान निकालें।`,
@@ -72,8 +72,8 @@ export function renderPct005Explanation(
         String.raw`${f(end)}\%-100\%=${f(result)}\%`);
     } else {
       step("Divide the final value by the starting value to get the single multiplier.",
-        "एकल गुणक के लिए अंतिम मान को मूल मान से भाग दें।",
-        "ਇੱਕੋ ਗੁਣਕ ਲਈ ਅੰਤਿਮ ਮਾਨ ਨੂੰ ਮੁੱਢਲੇ ਮਾਨ ਨਾਲ ਭਾਗ ਦਿਓ।",
+        `पहले 100 थे और अब ${f(end)} हैं। ${f(end)} को 100 से भाग देने पर पता चलेगा कि नया मान मूल का कितने गुना है।`,
+        `ਪਹਿਲਾਂ 100 ਸਨ ਤੇ ਹੁਣ ${f(end)} ਹਨ। ${f(end)} ਨੂੰ 100 ਨਾਲ ਭਾਗ ਦੇਣ ਉੱਤੇ ਪਤਾ ਲੱਗੇਗਾ ਕਿ ਨਵਾਂ ਮਾਨ ਮੁੱਢਲੇ ਮਾਨ ਦਾ ਕਿੰਨਾ ਗੁਣਾ ਹੈ।`,
         String.raw`\frac{${f(end)}}{100}=${f(result)}`);
     }
   } else {

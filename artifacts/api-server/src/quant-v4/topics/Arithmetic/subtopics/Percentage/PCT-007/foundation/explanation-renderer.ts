@@ -34,245 +34,194 @@ function cleanRenderedAnswer(answer: string) {
   return answer.replaceAll("$$", "").trim().replace(/\.+$/, "");
 }
 
-function localizedText(parameters: Pct007Parameters, en: string, hi: string, pa: string) {
-  if (parameters.language === "hi") return hi;
-  if (parameters.language === "pa") return pa;
-  return en;
-}
-
-function renderLocalizedPct007Explanation(
-  parameters: Pct007Parameters,
-  solver: Pct007SolverResult,
-): string[] | null {
-  if (parameters.language === "en") return null;
-
+function renderLocalizedPct007Explanation(p: Pct007Parameters, solver: Pct007SolverResult): string[] | null {
+  if (p.language === "en") return null;
   const lines: string[] = [];
-  const renderedAnswer = cleanRenderedAnswer(solver.answer);
+  const step = (hi: string, pa: string, formula: string) =>
+    lines.push(...pair(p.language === "hi" ? hi : pa, formula));
+  const v = (key: string) => asNumber(p, key);
+  const f = formatNumber;
+  const mode = p.solveMode;
+  const total = v("totalValue");
+  const base = v("baseValue");
+  const known = v("value1");
+  const r = v("percentageRate");
+  const core = String(solver.mathJax["core"]);
+  const result = f(Number(solver.numericAnswer));
+  const part = (amount: number, share: number) =>
+    `${f(amount)}\\times\\frac{${f(share)}}{100}=${f(amount * share / 100)}`;
+  const onePercent = (amount: number) => step(
+    `${f(amount)} का 1% जानने के लिए इसे 100 से भाग दें।`,
+    `${f(amount)} ਦਾ 1% ਕੱਢਣ ਲਈ ਇਸ ਨੂੰ 100 ਨਾਲ ਭਾਗ ਦਿਓ।`,
+    `${f(amount)}\\div100=${f(amount / 100)}`);
 
-  switch (parameters.solveMode) {
+  switch (mode) {
     case "findRevisedValueAfterIncrease":
     case "findOriginalValueBeforeIncrease":
     case "findRevisedValueAfterDecrease":
+    case "findRemainingQuantityFromPercent":
+    case "findRemainingAfterOneRemoval": {
+      const reverse = mode === "findOriginalValueBeforeIncrease";
+      const rise = reverse || mode === "findRevisedValueAfterIncrease";
+      const share = rise ? 100 + r : 100 - r;
+      step(rise ? `हर 100 में ${r} जुड़ते हैं। इसलिए नया मान मूल मान का ${share}% है।`
+        : `हर 100 में से ${r} कम होने पर ${share} बचते हैं।`,
+        rise ? `ਹਰ 100 ਵਿੱਚ ${r} ਹੋਰ ਜੁੜਦੇ ਹਨ। ਇਸ ਲਈ ਨਵਾਂ ਮਾਨ ਮੂਲ ਮਾਨ ਦਾ ${share}% ਹੈ।`
+        : `ਹਰ 100 ਵਿੱਚੋਂ ${r} ਘਟਣ ਮਗਰੋਂ ${share} ਬਚਦੇ ਹਨ।`,
+        `100${rise ? "+" : "-"}${r}=${share}`);
+      if (reverse) {
+        step(`${known} बढ़ने के बाद का मान है। यह ${share}% है, इसलिए 100% निकालने के लिए इसे ${share} से भाग देकर 100 से गुणा करें।`,
+          `ਵਾਧੇ ਤੋਂ ਬਾਅਦ ਦਾ ਮਾਨ ${known} ਹੈ। ਇਹ ${share}% ਹੈ। 100% ਕੱਢਣ ਲਈ ਇਸ ਨੂੰ ${share} ਨਾਲ ਭਾਗ ਦੇ ਕੇ 100 ਨਾਲ ਗੁਣਾ ਕਰੋ।`, core);
+      } else {
+        step(`शुरुआती मान ${total} था। इसका ${share}% निकालने पर ${result} मिलता है।`,
+          `ਸ਼ੁਰੂ ਵਿੱਚ ਮਾਨ ${total} ਸੀ। ਇਸ ਦਾ ${share}% ਕੱਢਣ ਨਾਲ ${result} ਮਿਲਦਾ ਹੈ।`, core);
+      }
+      break;
+    }
     case "findUsedQuantityFromPercent":
-    case "findRemainingQuantityFromPercent": {
-      lines.push(
-        ...pair(
-          localizedText(
-            parameters,
-            "Keep the stated quantity as the base and apply the percentage change shown in the question.",
-            "दिए गए परिमाण को आधार मानकर प्रश्न में दिया गया प्रतिशत परिवर्तन लागू कीजिए।",
-            "ਦਿੱਤੀ ਮਾਤਰਾ ਨੂੰ ਆਧਾਰ ਮੰਨ ਕੇ ਪ੍ਰਸ਼ਨ ਵਿੱਚ ਦਿੱਤਾ ਗਿਆ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ਲਾਗੂ ਕਰੋ।",
-          ),
-          String(solver.mathJax["core"] ?? ""),
-        ),
-        ...pair(
-          localizedText(
-            parameters,
-            `So the required quantity is ${renderedAnswer}.`,
-            `अतः आवश्यक मात्रा ${renderedAnswer} है।`,
-            `ਇਸ ਲਈ ਲੋੜੀਂਦੀ ਮਾਤਰਾ ${renderedAnswer} ਹੈ।`,
-          ),
-          parameters.language === "hi" ? `\\text{मात्रा}=${renderedAnswer}` : `\\text{ਮਾਤਰਾ}=${renderedAnswer}`,
-        ),
-      );
+    case "findComponentFromTotalAndRate": {
+      const rate = mode === "findUsedQuantityFromPercent" ? r : v("componentRate");
+      onePercent(total);
+      step(`हमें ${total} का ${rate}% चाहिए। एक प्रतिशत के मान को ${rate} से गुणा करें।`,
+        `ਸਾਨੂੰ ${total} ਦਾ ${rate}% ਚਾਹੀਦਾ ਹੈ। ਇੱਕ ਪ੍ਰਤੀਸ਼ਤ ਦੇ ਮਾਨ ਨੂੰ ${rate} ਨਾਲ ਗੁਣਾ ਕਰੋ।`,
+        `${f(total / 100)}\\times${rate}=${result}`);
       break;
     }
-    case "findComponentFromTotalAndRate":
     case "findOtherComponentFromTotalAndRate":
-    case "findTotalFromComponentAndRate":
-    case "findRateFromComponentAndTotal":
     case "findTotalFromOtherComponentAndRate": {
-      lines.push(
-        ...pair(
-          localizedText(
-            parameters,
-            "Direct mixture questions depend on the component share of the total mixture.",
-            "प्रत्यक्ष मिश्रण वाले प्रश्न कुल मिश्रण में घटक के हिस्से पर आधारित होते हैं।",
-            "ਸਿੱਧੇ ਮਿਸ਼ਰਣ ਵਾਲੇ ਪ੍ਰਸ਼ਨ ਕੁੱਲ ਮਿਸ਼ਰਣ ਵਿੱਚ ਘਟਕ ਦੇ ਹਿੱਸੇ ਤੇ ਆਧਾਰਿਤ ਹੁੰਦੇ ਹਨ।",
-          ),
-          String(solver.mathJax["core"] ?? ""),
-        ),
-        ...pair(
-          localizedText(
-            parameters,
-            `So the required result is ${renderedAnswer}.`,
-            `अतः आवश्यक परिणाम ${renderedAnswer} है।`,
-            `ਇਸ ਲਈ ਲੋੜੀਂਦਾ ਨਤੀਜਾ ${renderedAnswer} ਹੈ।`,
-          ),
-          parameters.language === "hi" ? `\\text{परिणाम}=${renderedAnswer}` : `\\text{ਨਤੀਜਾ}=${renderedAnswer}`,
-        ),
-      );
+      const rate = v("componentRate");
+      const share = 100 - rate;
+      step(`पहले पदार्थ का हिस्सा ${rate}% है। बाकी पदार्थ का हिस्सा 100% में से ${rate}% घटाकर मिलेगा।`,
+        `ਪਹਿਲੇ ਪਦਾਰਥ ਦਾ ਹਿੱਸਾ ${rate}% ਹੈ। ਬਾਕੀ ਪਦਾਰਥ ਦਾ ਹਿੱਸਾ 100% ਵਿੱਚੋਂ ${rate}% ਘਟਾ ਕੇ ਮਿਲੇਗਾ।`,
+        `100-${rate}=${share}`);
+      if (mode === "findOtherComponentFromTotalAndRate") {
+        step(`कुल मात्रा ${total} है। दूसरे पदार्थ की मात्रा के लिए इसका ${share}% निकालें।`,
+          `ਕੁੱਲ ਮਾਤਰਾ ${total} ਹੈ। ਦੂਜੇ ਪਦਾਰਥ ਦੀ ਮਾਤਰਾ ਲਈ ਇਸ ਦਾ ${share}% ਕੱਢੋ।`, part(total, share));
+      } else {
+        step(`दूसरे पदार्थ की मात्रा ${known} है। यह ${share}% है, इसलिए पूरे मिश्रण के लिए 100% का मान निकालें।`,
+          `ਦੂਜੇ ਪਦਾਰਥ ਦੀ ਮਾਤਰਾ ${known} ਹੈ। ਇਹ ${share}% ਹੈ, ਇਸ ਲਈ ਪੂਰੇ ਮਿਸ਼ਰਣ ਲਈ 100% ਦਾ ਮਾਨ ਕੱਢੋ।`, core);
+      }
       break;
     }
+    case "findTotalFromComponentAndRate": {
+      const rate = v("componentRate");
+      step(`मिश्रण का ${rate}% भाग ${known} है। इसे ${rate} से भाग देकर 1% का मान निकालें।`,
+        `ਮਿਸ਼ਰਣ ਦਾ ${rate}% ਹਿੱਸਾ ${known} ਹੈ। ਇਸ ਨੂੰ ${rate} ਨਾਲ ਭਾਗ ਦੇ ਕੇ 1% ਦਾ ਮਾਨ ਕੱਢੋ।`,
+        `1\\%\\longrightarrow\\frac{${known}}{${rate}}`);
+      step(`ऐसे 100 हिस्से मिलाकर पूरे मिश्रण की मात्रा ${result} होगी।`,
+        `ਅਜਿਹੇ 100 ਹਿੱਸੇ ਮਿਲਾ ਕੇ ਪੂਰੇ ਮਿਸ਼ਰਣ ਦੀ ਮਾਤਰਾ ${result} ਹੋਵੇਗੀ।`, core);
+      break;
+    }
+    case "findRateFromComponentAndTotal":
+      step(`कुल ${total} में से ${known} एक पदार्थ की मात्रा है। इसका हिस्सा भिन्न में लिखें।`,
+        `ਕੁੱਲ ${total} ਵਿੱਚੋਂ ${known} ਇੱਕ ਪਦਾਰਥ ਦੀ ਮਾਤਰਾ ਹੈ। ਇਸ ਦਾ ਹਿੱਸਾ ਭਿੰਨ ਵਿੱਚ ਲਿਖੋ।`,
+        `\\frac{${known}}{${total}}`);
+      step(`हर 100 में इस पदार्थ की मात्रा जानने के लिए ${known} को ${total} से भाग देकर 100 से गुणा करें।`,
+        `ਹਰ 100 ਵਿੱਚ ਇਸ ਪਦਾਰਥ ਦੀ ਮਾਤਰਾ ਜਾਣਨ ਲਈ ${known} ਨੂੰ ${total} ਨਾਲ ਭਾਗ ਦੇ ਕੇ 100 ਨਾਲ ਗੁਣਾ ਕਰੋ।`, core);
+      break;
     case "findFinalDryWeight":
     case "findWaterLostAfterDrying":
     case "findFinalVolumeAfterEvaporation":
     case "findEvaporatedAmount":
     case "findInitialWeightFromFinalDryWeight": {
-      lines.push(
-        ...pair(
-          localizedText(
-            parameters,
-            "In drying and evaporation, the solid or solute remains unchanged; only the water part changes.",
-            "सूखने और वाष्पीकरण में ठोस या विलेय भाग समान रहता है; केवल पानी वाला भाग बदलता है।",
-            "ਸੁਕਾਉਣ ਅਤੇ ਬਾਫ਼ ਬਣਨ ਵਿੱਚ ਠੋਸ ਜਾਂ ਵਿੱਲੀਨ ਹਿੱਸਾ ਇੱਕੋ ਜਿਹਾ ਰਹਿੰਦਾ ਹੈ; ਸਿਰਫ਼ ਪਾਣੀ ਵਾਲਾ ਹਿੱਸਾ ਬਦਲਦਾ ਹੈ।",
-          ),
-          parameters.language === "hi" ? `\\text{स्थिर भाग}=${formatNumber(stableDryingPart(parameters, solver))}` : `\\text{ਸਥਿਰ ਭਾਗ}=${formatNumber(stableDryingPart(parameters, solver))}`,
-        ),
-        ...pair(
-          localizedText(
-            parameters,
-            "Now use the new percentage composition to obtain the required quantity.",
-            "अब नई प्रतिशत संरचना का उपयोग करके आवश्यक मात्रा ज्ञात कीजिए।",
-            "ਹੁਣ ਨਵੀਂ ਪ੍ਰਤੀਸ਼ਤ ਬਣਤਰ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਲੋੜੀਂਦੀ ਮਾਤਰਾ ਕੱਢੋ।",
-          ),
-          String(solver.mathJax["core"] ?? ""),
-        ),
-        ...pair(
-          localizedText(
-            parameters,
-            `So the required answer is ${renderedAnswer}.`,
-            `अतः आवश्यक उत्तर ${renderedAnswer} है।`,
-            `ਇਸ ਲਈ ਲੋੜੀਂਦਾ ਜਵਾਬ ${renderedAnswer} ਹੈ।`,
-          ),
-          parameters.language === "hi" ? `\\text{उत्तर}=${renderedAnswer}` : `\\text{ਜਵਾਬ}=${renderedAnswer}`,
-        ),
-      );
+      const reverse = mode === "findInitialWeightFromFinalDryWeight";
+      const volume = mode === "findFinalVolumeAfterEvaporation" || mode === "findEvaporatedAmount";
+      const start = reverse ? known : base;
+      const oldShare = volume ? v("oldRate") : 100 - v(reverse ? "dryWaterRate" : "waterRate");
+      const newShare = volume ? v("newRate") : 100 - v(reverse ? "waterRate" : "dryWaterRate");
+      const fixed = start * oldShare / 100;
+      const other = fixed * 100 / newShare;
+      if (volume) {
+        step(`केवल पानी भाप बनकर निकलता है। इसलिए ${start} लीटर में घुले पदार्थ की मात्रा पहले की तरह ही रहेगी।`,
+          `ਸਿਰਫ਼ ਪਾਣੀ ਭਾਫ਼ ਬਣ ਕੇ ਨਿਕਲਦਾ ਹੈ। ਇਸ ਲਈ ${start} ਲੀਟਰ ਵਿੱਚ ਘੁਲੇ ਪਦਾਰਥ ਦੀ ਮਾਤਰਾ ਉਹੀ ਰਹੇਗੀ।`, part(start, oldShare));
+        step(`अब यही ${f(fixed)} लीटर बचे हुए घोल का ${newShare}% है। इससे बचे घोल का आयतन निकालें।`,
+          `ਹੁਣ ਇਹੀ ${f(fixed)} ਲੀਟਰ ਬਚੇ ਘੋਲ ਦਾ ${newShare}% ਹੈ। ਇਸ ਤੋਂ ਬਚੇ ਘੋਲ ਦਾ ਆਇਤਨ ਕੱਢੋ।`,
+          `${f(fixed)}\\times\\frac{100}{${newShare}}=${f(other)}`);
+      } else {
+        step(`${start} किलोग्राम में ${100-oldShare}% पानी है। बाकी ${oldShare}% ठोस हिस्सा है, जिसका भार सूखने पर भी वही रहता है।`,
+          `${start} ਕਿਲੋਗ੍ਰਾਮ ਵਿੱਚ ${100-oldShare}% ਪਾਣੀ ਹੈ। ਬਾਕੀ ${oldShare}% ਠੋਸ ਹਿੱਸਾ ਹੈ ਜਿਸ ਦਾ ਭਾਰ ਸੁੱਕਣ ਮਗਰੋਂ ਵੀ ਉਹੀ ਰਹਿੰਦਾ ਹੈ।`, part(start, oldShare));
+        step(`यही ${f(fixed)} किलोग्राम ${reverse ? "शुरुआती" : "अंतिम"} भार का ${newShare}% है। इससे पूरा भार निकालें।`,
+          `ਇਹੀ ${f(fixed)} ਕਿਲੋਗ੍ਰਾਮ ${reverse ? "ਸ਼ੁਰੂਆਤੀ" : "ਅੰਤਿਮ"} ਭਾਰ ਦਾ ${newShare}% ਹੈ। ਇਸ ਤੋਂ ਪੂਰਾ ਭਾਰ ਕੱਢੋ।`,
+          `${f(fixed)}\\times\\frac{100}{${newShare}}=${f(other)}`);
+      }
+      if (mode === "findWaterLostAfterDrying" || mode === "findEvaporatedAmount") {
+        step(`शुरू में ${start} था और अब ${f(other)} बचा है। दोनों का अंतर निकले हुए पानी की मात्रा है।`,
+          `ਸ਼ੁਰੂ ਵਿੱਚ ${start} ਸੀ ਤੇ ਹੁਣ ${f(other)} ਬਚਿਆ ਹੈ। ਦੋਵਾਂ ਦਾ ਫ਼ਰਕ ਨਿਕਲੇ ਪਾਣੀ ਦੀ ਮਾਤਰਾ ਹੈ।`, core);
+      }
+      break;
+    }
+    case "findFinalBillAfterDiscountAndTax": {
+      const price = f(Number(solver.evidence["afterDiscount"]));
+      step(`${v("rate1")}% छूट के बाद ₹${base} का ${100-v("rate1")}% देना है।`,
+        `${v("rate1")}% ਛੋਟ ਤੋਂ ਬਾਅਦ ₹${base} ਦਾ ${100-v("rate1")}% ਦੇਣਾ ਹੈ।`, part(base,100-v("rate1")));
+      step(`${v("rate2")}% कर अब ₹${price} पर लगेगा। बिल में यह कर जोड़ें।`,
+        `${v("rate2")}% ਟੈਕਸ ਹੁਣ ₹${price} ਉੱਤੇ ਲੱਗੇਗਾ। ਬਿੱਲ ਵਿੱਚ ਇਹ ਟੈਕਸ ਜੋੜੋ।`, core);
+      break;
+    }
+    case "findBillAfterDiscount": {
+      const rate = v("discountRate");
+      step(`${rate}% छूट का अर्थ है कि कीमत का ${100-rate}% देना होगा।`,
+        `${rate}% ਛੋਟ ਮਿਲਣ ਉੱਤੇ ਕੀਮਤ ਦਾ ${100-rate}% ਦੇਣਾ ਪਵੇਗਾ।`, `100-${rate}=${100-rate}`);
+      step(`₹${base} का ${100-rate}% ही भुगतान की राशि है।`,
+        `₹${base} ਦਾ ${100-rate}% ਹੀ ਭੁਗਤਾਨ ਦੀ ਰਕਮ ਹੈ।`, core);
       break;
     }
     case "findDiscountAmount":
-    case "findBillAfterDiscount":
     case "findTaxOrChargeAmount":
-    case "findFinalBillAfterDiscountAndTax":
     case "findCommissionAmount": {
-      lines.push(
-        ...pair(
-          localizedText(
-            parameters,
-            "Apply each billing percentage to the correct amount in the stated order.",
-            "बिल से जुड़े प्रत्येक प्रतिशत को दिए गए क्रम में सही राशि पर लागू कीजिए।",
-            "ਬਿਲ ਨਾਲ ਸੰਬੰਧਿਤ ਹਰ ਪ੍ਰਤੀਸ਼ਤ ਨੂੰ ਦਿੱਤੇ ਕ੍ਰਮ ਵਿੱਚ ਠੀਕ ਰਕਮ ਤੇ ਲਾਗੂ ਕਰੋ।",
-          ),
-          String(solver.mathJax["core"] ?? ""),
-        ),
-        ...pair(
-          localizedText(
-            parameters,
-            `So the required bill amount or charge is ${renderedAnswer}.`,
-            `अतः आवश्यक बिल राशि या शुल्क ${renderedAnswer} है।`,
-            `ਇਸ ਲਈ ਲੋੜੀਂਦੀ ਬਿਲ ਰਕਮ ਜਾਂ ਸ਼ੁਲਕ ${renderedAnswer} ਹੈ।`,
-          ),
-          parameters.language === "hi" ? `\\text{राशि}=${renderedAnswer}` : `\\text{ਰਕਮ}=${renderedAnswer}`,
-        ),
-      );
+      const tax = mode === "findTaxOrChargeAmount";
+      const discount = mode === "findDiscountAmount";
+      const rate = tax ? r : v(discount ? "discountRate" : "commissionRate");
+      onePercent(base);
+      step(`${tax ? "कर" : discount ? "छूट" : "कमीशन"} की दर ${rate}% है। इसलिए ₹${base} का ${rate}% निकालें।`,
+        `${tax ? "ਟੈਕਸ" : discount ? "ਛੋਟ" : "ਕਮਿਸ਼ਨ"} ਦੀ ਦਰ ${rate}% ਹੈ। ਇਸ ਲਈ ₹${base} ਦਾ ${rate}% ਕੱਢੋ।`, core);
       break;
     }
     case "findPercentageErrorFromWrongAndCorrect":
-    case "findCorrectValueFromOverstatement":
-    case "findCorrectValueFromUnderstatement":
-    case "findPercentageErrorOnBill":
-    case "findActualValueFromMeasuredError": {
-      const isDirectError =
-        parameters.solveMode === "findPercentageErrorFromWrongAndCorrect" ||
-        parameters.solveMode === "findPercentageErrorOnBill";
-      lines.push(
-        ...pair(
-          localizedText(
-            parameters,
-            isDirectError
-              ? "First find the absolute error, then compare it with the correct value."
-              : "Use the stated percentage error to reverse the recorded value.",
-            isDirectError
-              ? "पहले निरपेक्ष त्रुटि ज्ञात कीजिए, फिर उसकी तुलना सही मान से कीजिए।"
-              : "दिए गए प्रतिशत त्रुटि का उपयोग करके दर्ज मान को उलटिए।",
-            isDirectError
-              ? "ਪਹਿਲਾਂ ਪਰਮ ਗਲਤੀ ਕੱਢੋ, ਫਿਰ ਇਸ ਦੀ ਤੁਲਨਾ ਸਹੀ ਮਾਨ ਨਾਲ ਕਰੋ।"
-              : "ਦਿੱਤੀ ਗਈ ਪ੍ਰਤੀਸ਼ਤ ਗਲਤੀ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਦਰਜ ਮਾਨ ਨੂੰ ਉਲਟੋ।",
-          ),
-          String(solver.mathJax["core"] ?? ""),
-        ),
-        ...pair(
-          localizedText(
-            parameters,
-            `So the required result is ${renderedAnswer}.`,
-            `अतः आवश्यक परिणाम ${renderedAnswer} है।`,
-            `ਇਸ ਲਈ ਲੋੜੀਂਦਾ ਨਤੀਜਾ ${renderedAnswer} ਹੈ।`,
-          ),
-          parameters.language === "hi" ? `\\text{परिणाम}=${renderedAnswer}` : `\\text{ਨਤੀਜਾ}=${renderedAnswer}`,
-        ),
-      );
+    case "findPercentageErrorOnBill": {
+      const correct = v("correctValue"), wrong = v("wrongValue");
+      step(`सही मान ${correct} और दर्ज मान ${wrong} के बीच का अंतर ही गलती की मात्रा है।`,
+        `ਸਹੀ ਮਾਨ ${correct} ਤੇ ਦਰਜ ਮਾਨ ${wrong} ਦਾ ਫ਼ਰਕ ਹੀ ਗ਼ਲਤੀ ਦੀ ਮਾਤਰਾ ਹੈ।`,
+        `${Math.max(correct,wrong)}-${Math.min(correct,wrong)}=${f(Math.abs(wrong-correct))}`);
+      step(`गलती का प्रतिशत हमेशा सही मान ${correct} के आधार पर निकालें।`,
+        `ਗ਼ਲਤੀ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਸਹੀ ਮਾਨ ${correct} ਦੇ ਆਧਾਰ ਉੱਤੇ ਕੱਢੋ।`, core);
       break;
     }
-    case "findRemainingAfterOneRemoval":
+    case "findCorrectValueFromOverstatement":
+    case "findActualValueFromMeasuredError":
+    case "findCorrectValueFromUnderstatement": {
+      const less = mode === "findCorrectValueFromUnderstatement";
+      const rate = less ? 100-r : 100+r;
+      step(`सही मान 100 मानें। ${r}% ${less ? "कम" : "अधिक"} दर्ज होने पर यह ${rate} दिखेगा।`,
+        `ਸਹੀ ਮਾਨ 100 ਮੰਨੋ। ${r}% ${less ? "ਘੱਟ" : "ਵੱਧ"} ਦਰਜ ਹੋਣ ਉੱਤੇ ਇਹ ${rate} ਦਿਸੇਗਾ।`,
+        `100${less ? "-" : "+"}${r}=${rate}`);
+      step(`दर्ज मान ${v("wrongValue")} सही मान का ${rate}% है। सही मान पाने के लिए 100% निकालें।`,
+        `ਦਰਜ ਮਾਨ ${v("wrongValue")} ਸਹੀ ਮਾਨ ਦਾ ${rate}% ਹੈ। ਸਹੀ ਮਾਨ ਲਈ 100% ਕੱਢੋ।`, core);
+      break;
+    }
     case "findRemainingAfterTwoSameRemovals":
     case "findRemainingAfterThreeSameRemovals":
     case "findRemainingAfterTwoDifferentRemovals":
     case "findTotalRemovedAfterTwoDifferentRemovals": {
-      const afterFirst = Number(solver.evidence["afterFirst"] ?? NaN);
-      const afterSecond = Number(solver.evidence["afterSecond"] ?? NaN);
-      const remaining = Number(solver.evidence["remaining"] ?? NaN);
-      lines.push(
-        ...pair(
-          localizedText(
-            parameters,
-            "Repeated reduction always acts on the current remainder, not on the original quantity again.",
-            "बार-बार की गई कमी हमेशा वर्तमान शेष भाग पर लगती है, मूल मात्रा पर नहीं।",
-            "ਦੁਹਰਾਈ ਗਈ ਘਟਾਉ ਹਮੇਸ਼ਾਂ ਮੌਜੂਦਾ ਬਚੀ ਮਾਤਰਾ ਤੇ ਲੱਗਦੀ ਹੈ, ਮੂਲ ਮਾਤਰਾ ਤੇ ਨਹੀਂ।",
-          ),
-          `\\frac{100-\\text{Rate}}{100}`,
-        ),
-      );
-      if (Number.isFinite(afterFirst)) {
-        lines.push(...pair(localizedText(parameters, "After the first reduction, we get the new remainder.", "पहली कमी के बाद नया शेष भाग मिलता है।", "ਪਹਿਲੀ ਘਟਾਉ ਤੋਂ ਬਾਅਦ ਨਵੀਂ ਬਚੀ ਮਾਤਰਾ ਮਿਲਦੀ ਹੈ।"), `${formatNumber(afterFirst)}`));
+      const first = v("rate1") || r, second = v("rate2") || r;
+      const once = Number(solver.evidence["afterFirst"]);
+      step(`पहली बार ${first}% निकालने पर ${total} का ${100-first}% बचता है।`,
+        `ਪਹਿਲੀ ਵਾਰ ${first}% ਕੱਢਣ ਮਗਰੋਂ ${total} ਦਾ ${100-first}% ਬਚਦਾ ਹੈ।`, part(total,100-first));
+      step(`दूसरी बार ${second}% बचे हुए ${f(once)} में से निकलता है। इसलिए अब ${f(once)} का ${100-second}% बचता है।`,
+        `ਦੂਜੀ ਵਾਰ ${second}% ਬਚੇ ਹੋਏ ${f(once)} ਵਿੱਚੋਂ ਨਿਕਲਦਾ ਹੈ। ਇਸ ਲਈ ਹੁਣ ${f(once)} ਦਾ ${100-second}% ਬਚਦਾ ਹੈ।`, part(once,100-second));
+      if (mode === "findRemainingAfterThreeSameRemovals") {
+        const twice = f(Number(solver.evidence["afterSecond"]));
+        step(`तीसरी बार ${twice} में से ${r}% निकालें। शेष ${100-r}% ही अंतिम मात्रा है।`,
+          `ਤੀਜੀ ਵਾਰ ${twice} ਵਿੱਚੋਂ ${r}% ਕੱਢੋ। ਬਾਕੀ ${100-r}% ਹੀ ਅੰਤਿਮ ਮਾਤਰਾ ਹੈ।`, core);
+      } else if (mode === "findTotalRemovedAfterTwoDifferentRemovals") {
+        step(`कुल निकाली गई मात्रा के लिए ${total} में से बचे हुए ${solver.evidence["remaining"]} घटाएँ।`,
+          `ਕੁੱਲ ਕੱਢੀ ਮਾਤਰਾ ਲਈ ${total} ਵਿੱਚੋਂ ਬਚੇ ਹੋਏ ${solver.evidence["remaining"]} ਘਟਾਓ।`, core);
       }
-      if (Number.isFinite(afterSecond)) {
-        lines.push(...pair(localizedText(parameters, "After the second reduction, use the new remainder again.", "दूसरी कमी के बाद फिर से नया शेष भाग उपयोग कीजिए।", "ਦੂਜੀ ਘਟਾਉ ਤੋਂ ਬਾਅਦ ਨਵੀਂ ਬਚੀ ਮਾਤਰਾ ਨੂੰ ਫਿਰ ਵਰਤੋ।"), `${formatNumber(afterSecond)}`));
-      } else if (
-        parameters.solveMode !== "findRemainingAfterOneRemoval" &&
-        Number.isFinite(remaining) &&
-        parameters.solveMode !== "findTotalRemovedAfterTwoDifferentRemovals"
-      ) {
-        lines.push(...pair(localizedText(parameters, "After the repeated reduction, we get the final remainder.", "दोहराई गई कमी के बाद अंतिम शेष भाग मिलता है।", "ਦੁਹਰਾਈ ਘਟਾਉ ਤੋਂ ਬਾਅਦ ਅੰਤਿਮ ਬਚੀ ਮਾਤਰਾ ਮਿਲਦੀ ਹੈ।"), `${formatNumber(remaining)}`));
-      }
-
-      if (parameters.solveMode === "findTotalRemovedAfterTwoDifferentRemovals") {
-        if (Number.isFinite(remaining)) {
-          lines.push(...pair(localizedText(parameters, "After the second reduction, identify the quantity left.", "दूसरी कमी के बाद बची हुई मात्रा ज्ञात कीजिए।", "ਦੂਜੀ ਘਟਾਉ ਤੋਂ ਬਾਅਦ ਬਚੀ ਮਾਤਰਾ ਲੱਭੋ।"), `${formatNumber(remaining)}`));
-        }
-        lines.push(...pair(localizedText(parameters, "Now subtract the final remainder from the original quantity to get the total removed.", "अब कुल हटाई गई मात्रा पाने के लिए अंतिम शेष को मूल मात्रा से घटाइए।", "ਹੁਣ ਕੁੱਲ ਹਟਾਈ ਮਾਤਰਾ ਲੱਭਣ ਲਈ ਅੰਤਿਮ ਬਚੀ ਮਾਤਰਾ ਨੂੰ ਮੂਲ ਮਾਤਰਾ ਵਿੱਚੋਂ ਘਟਾਓ।"), String(solver.mathJax["core"] ?? "")));
-      } else {
-        lines.push(...pair(localizedText(parameters, "Now apply the final reduction step required in the question.", "अब प्रश्नानुसार अंतिम कमी वाला चरण लागू कीजिए।", "ਹੁਣ ਪ੍ਰਸ਼ਨ ਅਨੁਸਾਰ ਅੰਤਿਮ ਘਟਾਉ ਵਾਲਾ ਕਦਮ ਲਾਗੂ ਕਰੋ।"), String(solver.mathJax["core"] ?? "")));
-      }
-
-      lines.push(...pair(localizedText(parameters, `So the required remaining or used quantity is ${renderedAnswer}.`, `अतः आवश्यक शेष या प्रयुक्त मात्रा ${renderedAnswer} है।`, `ਇਸ ਲਈ ਲੋੜੀਂਦੀ ਬਚੀ ਜਾਂ ਵਰਤੀ ਮਾਤਰਾ ${renderedAnswer} ਹੈ।`), parameters.language === "hi" ? `\\text{मात्रा}=${renderedAnswer}` : `\\text{ਮਾਤਰਾ}=${renderedAnswer}`));
       break;
     }
+    default: return null;
   }
-
-  const labels: Record<string, readonly [string, string]> = {
-    "Savings rate": ["बचत प्रतिशत", "ਬਚਤ ਪ੍ਰਤੀਸ਼ਤ"],
-    "Expenditure rate": ["व्यय प्रतिशत", "ਖਰਚ ਪ੍ਰਤੀਸ਼ਤ"],
-    "Turnout rate": ["मतदान प्रतिशत", "ਮਤਦਾਨ ਪ੍ਰਤੀਸ਼ਤ"],
-    "Total voters": ["कुल मतदाता", "ਕੁੱਲ ਮਤਦਾਤਾ"],
-    "Votes polled": ["पड़े हुए वोट", "ਪਏ ਹੋਏ ਵੋਟ"],
-    "Valid votes": ["वैध वोट", "ਵੈਧ ਵੋਟ"],
-    "Stable part": ["स्थिर भाग", "ਸਥਿਰ ਭਾਗ"],
-    "Unchanged solid or solute": ["अपरिवर्तित ठोस या विलेय", "ਅਣਬਦਲਿਆ ਠੋਸ ਜਾਂ ਘੁਲਿਆ ਪਦਾਰਥ"],
-    "same before and after": ["पहले और बाद में समान", "ਪਹਿਲਾਂ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਬਰਾਬਰ"],
-    "Current quantity": ["वर्तमान मात्रा", "ਮੌਜੂਦਾ ਮਾਤਰਾ"],
-    "Rate": ["प्रतिशत", "ਪ੍ਰਤੀਸ਼ਤ"],
-    "Remainder after one step": ["एक चरण के बाद शेष", "ਇੱਕ ਪੜਾਅ ਤੋਂ ਬਾਅਦ ਬਾਕੀ"],
-    "After first reduction": ["पहली कमी के बाद", "ਪਹਿਲੀ ਕਮੀ ਤੋਂ ਬਾਅਦ"],
-    "After second reduction": ["दूसरी कमी के बाद", "ਦੂਜੀ ਕਮੀ ਤੋਂ ਬਾਅਦ"],
-    "Final remainder": ["अंतिम शेष", "ਅੰਤਿਮ ਬਾਕੀ"],
-    "Comparison": ["तुलना", "ਤੁਲਨਾ"],
-    "Result": ["परिणाम", "ਨਤੀਜਾ"],
-    "Answer": ["उत्तर", "ਜਵਾਬ"],
-  };
-  return lines.map(line => line.replace(/\\text\{([^}]+)\}/g, (match, label: string) => {
-    const translated = labels[label]?.[parameters.language === "hi" ? 0 : 1];
-    return translated ? `\\text{${translated}}` : match;
-  }));
+  return lines;
 }
 
 export function renderPct007Explanation(

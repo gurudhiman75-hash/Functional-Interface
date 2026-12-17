@@ -252,7 +252,7 @@ function buildLocalizedSteps(
   const hints = percentageHints(parameters);
   return rawSteps.map((step, index) => ({
     ...step,
-    narrative: hints?.[index] ?? interpolateExplanationNarrative(localizedNarratives[index]!, evidence),
+    narrative: interpolateExplanationNarrative(hints?.[index] ?? localizedNarratives[index]!, evidence),
   }));
 }
 
@@ -350,6 +350,56 @@ function percentageHints(p: Pct001Parameters): string[] | undefined {
   const b = Number(v["rate2"]);
   const margin = v["voteDifference"];
   const line = (en: string, hi: string, pa: string) => ({ en, hi, pa })[p.language];
+
+  if (p.language !== "en") {
+    const hi = p.language === "hi";
+    const fmt = (x: number) => Number(x.toFixed(8));
+    switch (p.taskKind) {
+      case "valueAsPercent": {
+        const base = v["baseValue"], part = v["value"];
+        return hi ? [
+          `कुल ${base} में से ${part} का हिस्सा निकालना है। इसलिए ${base} को आधार मानें।`,
+          `हर 100 में कितने होंगे? ${part} को ${base} से भाग देकर 100 से गुणा करें।`,
+        ] : [
+          `ਕੁੱਲ ${base} ਵਿੱਚੋਂ ${part} ਦਾ ਹਿੱਸਾ ਕੱਢਣਾ ਹੈ। ਇਸ ਲਈ ${base} ਨੂੰ ਆਧਾਰ ਮੰਨੋ।`,
+          `ਹਰ 100 ਵਿੱਚ ਕਿੰਨੇ ਹੋਣਗੇ? ${part} ਨੂੰ ${base} ਨਾਲ ਭਾਗ ਦੇ ਕੇ 100 ਨਾਲ ਗੁਣਾ ਕਰੋ।`,
+        ];
+      }
+      case "successiveIncrease":
+        return hi ? [
+          `100 से शुरू करें। ${a}% बढ़ने पर मान ${fmt(100+a)} होगा। अब इसी पर ${b}% बढ़ेगा।`,
+          `दोनों दरों का जोड़ ${fmt(a+b)}% है। पहली वृद्धि ${a} पर भी ${b}% बढ़ेगा।`,
+          `इसलिए ${fmt(a+b)} में ${fmt(a*b/100)} और जोड़ें।`,
+        ] : [
+          `100 ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ। ${a}% ਵਧਣ ਮਗਰੋਂ ਮਾਨ ${fmt(100+a)} ਹੋਵੇਗਾ। ਹੁਣ ਇਸੇ ਉੱਤੇ ${b}% ਵਧੇਗਾ।`,
+          `ਦੋਵਾਂ ਦਰਾਂ ਦਾ ਜੋੜ ${fmt(a+b)}% ਹੈ। ਪਹਿਲੇ ਵਾਧੇ ${a} ਉੱਤੇ ਵੀ ${b}% ਵਧੇਗਾ।`,
+          `ਇਸ ਲਈ ${fmt(a+b)} ਵਿੱਚ ${fmt(a*b/100)} ਹੋਰ ਜੋੜੋ।`,
+        ];
+      case "invarianceDecrease": {
+        // The same product rule is used for four different quantities.
+        const family = Number(p.questionLanguageId.split("-").pop()) % 100;
+        const [rule, target] = hi
+          ? family === 30 ? ["क्षेत्रफल = लंबाई × चौड़ाई", "चौड़ाई"]
+          : family === 31 ? ["दूरी = चाल × समय", "यात्रा के समय"]
+          : family === 34 ? ["कुल मज़दूरी = काम के घंटे × प्रति घंटे की मज़दूरी", "प्रति घंटे की मज़दूरी"]
+          : ["खर्च = प्रति किग्रा दाम × खरीदी गई मात्रा", "खरीदी गई मात्रा"]
+          : family === 30 ? ["ਖੇਤਰਫਲ = ਲੰਬਾਈ × ਚੌੜਾਈ", "ਚੌੜਾਈ"]
+          : family === 31 ? ["ਦੂਰੀ = ਰਫ਼ਤਾਰ × ਸਮਾਂ", "ਸਫ਼ਰ ਦੇ ਸਮੇਂ"]
+          : family === 34 ? ["ਕੁੱਲ ਮਜ਼ਦੂਰੀ = ਕੰਮ ਦੇ ਘੰਟੇ × ਪ੍ਰਤੀ ਘੰਟਾ ਮਜ਼ਦੂਰੀ", "ਪ੍ਰਤੀ ਘੰਟਾ ਮਜ਼ਦੂਰੀ"]
+          : ["ਖ਼ਰਚਾ = ਪ੍ਰਤੀ ਕਿਲੋ ਕੀਮਤ × ਖ਼ਰੀਦੀ ਮਾਤਰਾ", "ਖ਼ਰੀਦੀ ਮਾਤਰਾ"];
+        const next = fmt(100+r);
+        return hi ? [
+          `${rule}। पहली राशि 100 से बढ़कर ${next} हुई।`,
+          `गुणनफल वही रखने के लिए दूसरी राशि का 100/${next} हिस्सा चाहिए। कमी का हिस्सा ${r}/${next} है।`,
+          "", "", `इसलिए ${target} में {answer} की कमी होगी।`,
+        ] : [
+          `${rule}। ਪਹਿਲੀ ਰਾਸ਼ੀ 100 ਤੋਂ ਵਧ ਕੇ ${next} ਹੋਈ।`,
+          `ਗੁਣਨਫਲ ਉਹੀ ਰੱਖਣ ਲਈ ਦੂਜੀ ਰਾਸ਼ੀ ਦਾ 100/${next} ਹਿੱਸਾ ਚਾਹੀਦਾ ਹੈ। ਕਮੀ ਦਾ ਹਿੱਸਾ ${r}/${next} ਹੈ।`,
+          "", "", `ਇਸ ਲਈ ${target} ਵਿੱਚ {answer} ਦੀ ਕਮੀ ਹੋਵੇਗੀ।`,
+        ];
+      }
+    }
+  }
 
   switch (p.taskKind) {
     case "percentOf": {

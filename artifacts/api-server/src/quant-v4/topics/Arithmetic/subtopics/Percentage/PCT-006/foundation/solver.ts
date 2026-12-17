@@ -111,6 +111,7 @@ export function solvePct006(parameters: Pct006Parameters): Pct006SolverResult {
             : parameters.solveMode === "largerMoreThanSmaller"
               ? smaller
               : larger;
+      evidence.selectedBase = selectedBase;
       evidence.value1 = value1;
       evidence.value2 = value2;
       evidence.difference = difference;

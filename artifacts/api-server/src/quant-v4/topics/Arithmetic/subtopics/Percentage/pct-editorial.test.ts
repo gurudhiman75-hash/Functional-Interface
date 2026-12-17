@@ -61,4 +61,25 @@ for (const data of cricket.cases) {
   assert(Number.isInteger(fours) && Number.isInteger(sixes));
   assert.equal(cricket.run(data).value, score - 4 * fours - 6 * sixes);
 }
+
+for (const language of ["hi", "pa"] as const) {
+  for (const [id, topic] of [["030", /चौड़ाई|ਚੌੜਾਈ/], ["031", /समय|ਸਮੇਂ/], ["034", /मज़दूरी|ਮਜ਼ਦੂਰੀ/]] as const) {
+    const p = runPct001Pipeline("PCT-CP-004", { language, seed: "topic", questionLanguageId: "PCT-QL-" + id });
+    const text = p.explanation.lines.join(" ");
+    assert.match(text, topic);
+    assert.doesNotMatch(text, /खपत|ਖਪਤ|अब गणना करें|ਹੁਣ ਗਣਨਾ ਕਰੋ|\{answer\}/);
+  }
+
+  const change = runPct006Pipeline("PCT-CP-009", {
+    language, seed: "pct-reaudit:PCT-006:PCT-QL-442:0", questionLanguageId: "PCT-QL-442",
+  });
+  assert.match(change.stem, /प्रतिशत अंकों|ਪ੍ਰਤੀਸ਼ਤ ਅੰਕਾਂ/);
+  assert.match(change.explanation.lines.join(" "), /50-40=10.*10.*40.*25/);
+
+  const drying = runPct007Pipeline("PCT-CP-006", {
+    language, seed: "pct-reaudit:PCT-007:PCT-QL-251:0", questionLanguageId: "PCT-QL-251",
+  });
+  assert.match(drying.explanation.lines.join(" "), /70.*30.*75.*40/);
+  assert.equal(drying.solver.numericAnswer, 40);
+}
 console.log("Percentage editorial regressions passed in all three languages.");

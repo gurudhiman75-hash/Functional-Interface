@@ -18,303 +18,121 @@ function cleanRenderedAnswer(answer: string) {
   return answer.replaceAll("$$", "").trim().replace(/\.+$/, "");
 }
 
-function localizedText(parameters: Pct006Parameters, en: string, hi: string, pa: string) {
-  if (parameters.language === "hi") return hi;
-  if (parameters.language === "pa") return pa;
-  return en;
-}
-
-function renderLocalizedPct006Explanation(
-  parameters: Pct006Parameters,
-  solver: Pct006SolverResult,
-): string[] | null {
-  if (parameters.language === "en") return null;
+function renderLocalizedPct006Explanation(p: Pct006Parameters, solver: Pct006SolverResult): string[] | null {
+  if (p.language === "en") return null;
 
   const lines: string[] = [];
-  const wholeLabel = asString(parameters, "wholeLabel", "value");
-  const renderedAnswer = cleanRenderedAnswer(solver.answer);
+  const step = (hi: string, pa: string, formula: string) =>
+    lines.push(...sentenceWithMath(p.language === "hi" ? hi : pa, formula));
+  const v = (key: string) => asNumber(p, key);
+  const f = formatNumber;
+  const mode = p.solveMode;
+  const core = String(solver.mathJax["core"]);
+  const r = v("percentageRate");
+  const answer = cleanRenderedAnswer(solver.answer);
 
-  switch (parameters.taskKind) {
-    case "directMoreThanComparison": {
-      const rate = asNumber(parameters, "percentageRate");
-      const given = asNumber(parameters, "baseValue");
-      const multiplier = percentMultiplier("more", rate);
-      const base = Number(solver.evidence["base"] ?? given);
-      const greater = Number(solver.evidence["greater"] ?? 0);
-      lines.push(
-        ...sentenceWithMath(
-          localizedText(
-            parameters,
-            `${formatNumber(rate)}% more means the new ${wholeLabel} is ${formatNumber(100 + rate)}% of the base ${wholeLabel}.`,
-            `${formatNumber(rate)}% अधिक का अर्थ है कि नया ${wholeLabel}, आधार ${wholeLabel} का ${formatNumber(100 + rate)}% है।`,
-            `${formatNumber(rate)}% ਵੱਧ ਦਾ ਅਰਥ ਹੈ ਕਿ ਨਵਾਂ ${wholeLabel}, ਆਧਾਰ ${wholeLabel} ਦਾ ${formatNumber(100 + rate)}% ਹੈ।`,
-          ),
-          `${formatNumber(100 + rate)}\\%=\\frac{${formatNumber(100 + rate)}}{100}`,
-        ),
-      );
-      if (parameters.solveMode === "moreFindBase") {
-        lines.push(
-          ...sentenceWithMath(
-            localizedText(
-              parameters,
-              `The given figure is the higher ${wholeLabel}, so divide it by the multiplier to recover the base.`,
-              `दिया गया मान बड़ा ${wholeLabel} है, इसलिए आधार मान प्राप्त करने के लिए इसे गुणक से भाग दें।`,
-              `ਦਿੱਤਾ ਗਿਆ ਮਾਨ ਵੱਡਾ ${wholeLabel} ਹੈ, ਇਸ ਲਈ ਆਧਾਰ ਮਾਨ ਲੱਭਣ ਲਈ ਇਸ ਨੂੰ ਗੁਣਕ ਨਾਲ ਭਾਗ ਦਿਓ।`,
-            ),
-            `${formatNumber(given)}\\div${formatNumber(multiplier)}=${formatNumber(base)}`,
-          ),
-        );
-      } else {
-        lines.push(
-          ...sentenceWithMath(
-            localizedText(
-              parameters,
-              `Multiply the base ${wholeLabel} by the comparison multiplier.`,
-              `आधार ${wholeLabel} को तुलना गुणक से गुणा कीजिए।`,
-              `ਆਧਾਰ ${wholeLabel} ਨੂੰ ਤੁਲਨਾ ਗੁਣਕ ਨਾਲ ਗੁਣਾ ਕਰੋ।`,
-            ),
-            `${formatNumber(base)}\\times${formatNumber(multiplier)}=${formatNumber(greater)}`,
-          ),
-        );
-      }
-      lines.push(
-        ...sentenceWithMath(
-          localizedText(
-            parameters,
-            `So the required answer is ${renderedAnswer}.`,
-            `अतः आवश्यक उत्तर ${renderedAnswer} है।`,
-            `ਇਸ ਲਈ ਲੋੜੀਂਦਾ ਜਵਾਬ ${renderedAnswer} ਹੈ।`,
-          ),
-          parameters.language === "hi" ? `\\text{उत्तर}=${renderedAnswer}` : `\\text{ਜਵਾਬ}=${renderedAnswer}`,
-        ),
-      );
-      break;
-    }
+  switch (p.taskKind) {
+    case "directMoreThanComparison":
     case "directLessThanComparison": {
-      const rate = asNumber(parameters, "percentageRate");
-      const given = asNumber(parameters, "baseValue");
-      const multiplier = percentMultiplier("less", rate);
-      const higher = Number(solver.evidence["higher"] ?? 0);
-      const lower = Number(solver.evidence["lower"] ?? 0);
-      lines.push(
-        ...sentenceWithMath(
-          localizedText(
-            parameters,
-            `${formatNumber(rate)}% less means the reduced ${wholeLabel} is ${formatNumber(100 - rate)}% of the higher value.`,
-            `${formatNumber(rate)}% कम का अर्थ है कि घटा हुआ ${wholeLabel}, बड़े मान का ${formatNumber(100 - rate)}% है।`,
-            `${formatNumber(rate)}% ਘੱਟ ਦਾ ਅਰਥ ਹੈ ਕਿ ਘਟਿਆ ਹੋਇਆ ${wholeLabel}, ਵੱਡੇ ਮਾਨ ਦਾ ${formatNumber(100 - rate)}% ਹੈ।`,
-          ),
-          `${formatNumber(100 - rate)}\\%=\\frac{${formatNumber(100 - rate)}}{100}`,
-        ),
-      );
-      if (parameters.solveMode === "lessFindBase") {
-        lines.push(
-          ...sentenceWithMath(
-            localizedText(
-              parameters,
-              `The given figure is the lower ${wholeLabel}, so divide it by the multiplier to recover the higher value.`,
-              `दिया गया मान छोटा ${wholeLabel} है, इसलिए बड़ा मान प्राप्त करने के लिए इसे गुणक से भाग दें।`,
-              `ਦਿੱਤਾ ਗਿਆ ਮਾਨ ਛੋਟਾ ${wholeLabel} ਹੈ, ਇਸ ਲਈ ਵੱਡਾ ਮਾਨ ਲੱਭਣ ਲਈ ਇਸ ਨੂੰ ਗੁਣਕ ਨਾਲ ਭਾਗ ਦਿਓ।`,
-            ),
-            `${formatNumber(given)}\\div${formatNumber(multiplier)}=${formatNumber(higher)}`,
-          ),
-        );
-      } else {
-        lines.push(
-          ...sentenceWithMath(
-            localizedText(
-              parameters,
-              `Multiply the higher ${wholeLabel} by the reduction multiplier.`,
-              `बड़े ${wholeLabel} को कमी वाले गुणक से गुणा कीजिए।`,
-              `ਵੱਡੇ ${wholeLabel} ਨੂੰ ਘਟਾਓ ਗੁਣਕ ਨਾਲ ਗੁਣਾ ਕਰੋ।`,
-            ),
-            `${formatNumber(higher)}\\times${formatNumber(multiplier)}=${formatNumber(lower)}`,
-          ),
-        );
+      const more = p.taskKind === "directMoreThanComparison";
+      const given = v("baseValue");
+      const reverse = mode === "moreFindBase" || mode === "lessFindBase";
+      const difference = mode === "moreFindDifference" || mode === "lessFindDifference";
+      const share = more ? 100 + r : 100 - r;
+      const result = f(Number(solver.numericAnswer));
+      if (difference) {
+        step(`दोनों का अंतर ${given} का ${r}% है। पहले इसका 1% निकालें।`,
+          `ਦੋਵਾਂ ਦਾ ਫ਼ਰਕ ${given} ਦਾ ${r}% ਹੈ। ਪਹਿਲਾਂ ਇਸ ਦਾ 1% ਕੱਢੋ।`,
+          `${given}\\div100=${f(given / 100)}`);
+        step(`अंतर के लिए 1% के मान को ${r} से गुणा करें।`,
+          `ਫ਼ਰਕ ਲਈ 1% ਦੇ ਮਾਨ ਨੂੰ ${r} ਨਾਲ ਗੁਣਾ ਕਰੋ।`,
+          `${f(given / 100)}\\times${r}=${result}`);
+        break;
       }
-      lines.push(
-        ...sentenceWithMath(
-          localizedText(
-            parameters,
-            `So the required answer is ${renderedAnswer}.`,
-            `अतः आवश्यक उत्तर ${renderedAnswer} है।`,
-            `ਇਸ ਲਈ ਲੋੜੀਂਦਾ ਜਵਾਬ ${renderedAnswer} ਹੈ।`,
-          ),
-          parameters.language === "hi" ? `\\text{उत्तर}=${renderedAnswer}` : `\\text{ਜਵਾਬ}=${renderedAnswer}`,
-        ),
-      );
+      step(`जिससे तुलना की गई है उसे 100 मानें। ${r}% ${more ? "अधिक" : "कम"} होने पर दूसरा मान ${share} होगा।`,
+        `ਜਿਸ ਨਾਲ ਤੁਲਨਾ ਕੀਤੀ ਹੈ ਉਸ ਨੂੰ 100 ਮੰਨੋ। ${r}% ${more ? "ਵੱਧ" : "ਘੱਟ"} ਹੋਣ ਉੱਤੇ ਦੂਜਾ ਮਾਨ ${share} ਹੋਵੇਗਾ।`,
+        `100${more ? "+" : "-"}${r}=${share}`);
+      if (reverse) {
+        step(`यहाँ ${share}% का मान ${given} है। इसे ${share} से भाग देकर 100 से गुणा करें।`,
+          `ਇੱਥੇ ${share}% ਦਾ ਮਾਨ ${given} ਹੈ। ਇਸ ਨੂੰ ${share} ਨਾਲ ਭਾਗ ਦੇ ਕੇ 100 ਨਾਲ ਗੁਣਾ ਕਰੋ।`,
+          `${given}\\times\\frac{100}{${share}}=${result}`);
+      } else {
+        step(`अब 100 की जगह ${given} है। इसलिए ${given} का ${share}% निकालें।`,
+          `ਹੁਣ 100 ਦੀ ਥਾਂ ${given} ਹੈ। ਇਸ ਲਈ ${given} ਦਾ ${share}% ਕੱਢੋ।`,
+          `${given}\\times\\frac{${share}}{100}=${result}`);
+      }
       break;
     }
-    case "reverseBaseSwitchingComparison":
-      lines.push(
-        ...sentenceWithMath(
-          localizedText(
-            parameters,
-            `Reverse comparison needs a new base, so we divide the original percentage gap by the new base percentage.`,
-            `उलटी तुलना के लिए नया आधार चाहिए, इसलिए मूल प्रतिशत अंतर को नए आधार प्रतिशत से भाग देते हैं।`,
-            `ਉਲਟੀ ਤੁਲਨਾ ਲਈ ਨਵਾਂ ਆਧਾਰ ਲੈਣਾ ਪੈਂਦਾ ਹੈ, ਇਸ ਲਈ ਮੂਲ ਪ੍ਰਤੀਸ਼ਤ ਅੰਤਰ ਨੂੰ ਨਵੇਂ ਆਧਾਰ ਪ੍ਰਤੀਸ਼ਤ ਨਾਲ ਭਾਗ ਦਿੰਦੇ ਹਾਂ।`,
-          ),
-          String(solver.mathJax["core"] ?? ""),
-        ),
-        ...sentenceWithMath(
-          localizedText(
-            parameters,
-            `That gives the reverse comparison directly.`,
-            `इससे उलटी तुलना सीधे मिल जाती है।`,
-            `ਇਸ ਨਾਲ ਉਲਟੀ ਤੁਲਨਾ ਸਿੱਧੀ ਮਿਲ ਜਾਂਦੀ ਹੈ।`,
-          ),
-          parameters.language === "hi" ? `\\text{उलटी तुलना}=${renderedAnswer}` : `\\text{ਉਲਟੀ ਤੁਲਨਾ}=${renderedAnswer}`,
-        ),
-      );
+    case "reverseBaseSwitchingComparison": {
+      const more = mode === "reverseLessFromMore";
+      const base = more ? 100 + r : 100 - r;
+      step(`पहले 100 मानने पर ${r}% ${more ? "अधिक" : "कम"} मान ${base} होगा।`,
+        `ਜੇ ਪਹਿਲਾ ਮਾਨ 100 ਲਵਾਂਗੇ ਤਾਂ ${r}% ${more ? "ਵੱਧ" : "ਘੱਟ"} ਮਾਨ ${base} ਹੋਵੇਗਾ।`,
+        `100${more ? "+" : "-"}${r}=${base}`);
+      step(`अब 100 की तुलना ${base} से करनी है। अंतर ${r} ही है, पर इसे ${base} से भाग देंगे।`,
+        `ਹੁਣ 100 ਦੀ ਤੁਲਨਾ ${base} ਨਾਲ ਕਰਨੀ ਹੈ। ਫ਼ਰਕ ${r} ਹੀ ਹੈ ਪਰ ਇਸ ਨੂੰ ${base} ਨਾਲ ਭਾਗ ਦੇਵਾਂਗੇ।`, core);
       break;
+    }
     case "differenceAsPercentageOfSelectedBase":
-      lines.push(
-        ...sentenceWithMath(
-          localizedText(
-            parameters,
-            `First take the absolute difference between the two values.`,
-            `पहले दोनों मानों का निरपेक्ष अंतर ज्ञात कीजिए।`,
-            `ਪਹਿਲਾਂ ਦੋਵੇਂ ਮਾਨਾਂ ਦਾ ਪਰਮ ਅੰਤਰ ਕੱਢੋ।`,
-          ),
-          `${formatNumber(Number(solver.evidence["difference"] ?? 0))}`,
-        ),
-        ...sentenceWithMath(
-          localizedText(
-            parameters,
-            `Now divide by the stated base and multiply by 100.`,
-            `अब दिए गए आधार से भाग देकर 100 से गुणा कीजिए।`,
-            `ਹੁਣ ਦਿੱਤੇ ਆਧਾਰ ਨਾਲ ਭਾਗ ਦੇ ਕੇ 100 ਨਾਲ ਗੁਣਾ ਕਰੋ।`,
-          ),
-          String(solver.mathJax["core"] ?? ""),
-        ),
-        ...sentenceWithMath(
-          localizedText(
-            parameters,
-            `So the required percentage is ${renderedAnswer}.`,
-            `अतः आवश्यक प्रतिशत ${renderedAnswer} है।`,
-            `ਇਸ ਲਈ ਲੋੜੀਂਦਾ ਪ੍ਰਤੀਸ਼ਤ ${renderedAnswer} ਹੈ।`,
-          ),
-          parameters.language === "hi" ? `\\text{प्रतिशत}=${renderedAnswer}` : `\\text{ਪ੍ਰਤੀਸ਼ਤ}=${renderedAnswer}`,
-        ),
-      );
+    case "requiredPercentageChangeToMatchTarget": {
+      const first = v("value1"), second = v("value2");
+      const high = Math.max(first, second), low = Math.min(first, second);
+      const target = p.taskKind === "requiredPercentageChangeToMatchTarget";
+      const base = Number(solver.evidence["selectedBase"] ?? first);
+      step(`${high} और ${low} में कितना अंतर है, यह जानने के लिए छोटी संख्या घटाएँ।`,
+        `${high} ਅਤੇ ${low} ਦਾ ਫ਼ਰਕ ਕੱਢਣ ਲਈ ਵੱਡੀ ਸੰਖਿਆ ਵਿੱਚੋਂ ਛੋਟੀ ਘਟਾਓ।`,
+        `${high}-${low}=${f(high - low)}`);
+      if (target) {
+        step(`${first} से ${second} तक के बदलाव को शुरुआती मान ${first} के प्रतिशत में लिखें।`,
+          `${first} ਤੋਂ ${second} ਤੱਕ ਦੀ ਤਬਦੀਲੀ ਨੂੰ ਸ਼ੁਰੂਆਤੀ ਮਾਨ ${first} ਦੇ ਪ੍ਰਤੀਸ਼ਤ ਵਜੋਂ ਲਿਖੋ।`, core);
+      } else {
+        step(`प्रश्न में अंतर की तुलना ${base} से की गई है। इसलिए ${f(high - low)} को ${base} से भाग देकर 100 से गुणा करें।`,
+          `ਸਵਾਲ ਵਿੱਚ ਫ਼ਰਕ ਦੀ ਤੁਲਨਾ ${base} ਨਾਲ ਕੀਤੀ ਹੈ। ਇਸ ਲਈ ${f(high - low)} ਨੂੰ ${base} ਨਾਲ ਭਾਗ ਦੇ ਕੇ 100 ਨਾਲ ਗੁਣਾ ਕਰੋ।`, core);
+      }
       break;
-    case "ratioBasedPercentageComparison":
-      lines.push(
-        ...sentenceWithMath(
-          localizedText(
-            parameters,
-            `Use the ratio difference and divide by the selected base part of the ratio.`,
-            `अनुपात के अंतर को चुने गए आधार भाग से भाग दीजिए।`,
-            `ਅਨੁਪਾਤ ਦੇ ਅੰਤਰ ਨੂੰ ਚੁਣੇ ਹੋਏ ਆਧਾਰ ਹਿੱਸੇ ਨਾਲ ਭਾਗ ਦਿਓ।`,
-          ),
-          String(solver.mathJax["core"] ?? ""),
-        ),
-        ...sentenceWithMath(
-          localizedText(
-            parameters,
-            `So the comparison percentage is ${renderedAnswer}.`,
-            `अतः तुलना प्रतिशत ${renderedAnswer} है।`,
-            `ਇਸ ਲਈ ਤੁਲਨਾ ਪ੍ਰਤੀਸ਼ਤ ${renderedAnswer} ਹੈ।`,
-          ),
-          parameters.language === "hi" ? `\\text{तुलना प्रतिशत}=${renderedAnswer}` : `\\text{ਤੁਲਨਾ ਪ੍ਰਤੀਸ਼ਤ}=${renderedAnswer}`,
-        ),
-      );
+    }
+    case "ratioBasedPercentageComparison": {
+      const a = v("ratioA"), b = v("ratioB");
+      const base = mode === "ratioMoreThan" ? b : a;
+      step(`अनुपात ${a} और ${b} हिस्सों का है। पहले दोनों हिस्सों का अंतर निकालें।`,
+        `ਅਨੁਪਾਤ ਵਿੱਚ ਇੱਕ ਪਾਸੇ ${a} ਹਿੱਸੇ ਤੇ ਦੂਜੇ ਪਾਸੇ ${b} ਹਨ। ਪਹਿਲਾਂ ਇਨ੍ਹਾਂ ਦਾ ਫ਼ਰਕ ਕੱਢੋ।`,
+        `${a}-${b}=${a-b}`);
+      step(`यहाँ ${mode === "ratioMoreThan" ? "बढ़त" : "कमी"} ${base} के मुकाबले पूछी गई है। इसलिए अंतर को ${base} से भाग दें।`,
+        `ਇੱਥੇ ${base} ਦੇ ਮੁਕਾਬਲੇ ਫ਼ਰਕ ਪੁੱਛਿਆ ਹੈ। ਇਸ ਲਈ ਫ਼ਰਕ ਨੂੰ ${base} ਨਾਲ ਭਾਗ ਦਿਓ।`, core);
       break;
-    case "requiredPercentageChangeToMatchTarget":
-      lines.push(
-        ...sentenceWithMath(
-          localizedText(
-            parameters,
-            `Required change is always measured on the value that must be revised.`,
-            `आवश्यक परिवर्तन हमेशा उसी मान पर निकाला जाता है जिसे बदलना है।`,
-            `ਲੋੜੀਂਦਾ ਬਦਲਾਅ ਹਮੇਸ਼ਾਂ ਉਸੇ ਮਾਨ ਤੇ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ ਜਿਸ ਨੂੰ ਬਦਲਣਾ ਹੈ।`,
-          ),
-          `${formatNumber(asNumber(parameters, "value1"))}`,
-        ),
-        ...sentenceWithMath(
-          localizedText(
-            parameters,
-            `Take the gap from target and divide by the present value.`,
-            `लक्ष्य तक का अंतर लेकर वर्तमान मान से भाग दीजिए।`,
-            `ਨਿਸ਼ਾਨੇ ਤੱਕ ਦਾ ਅੰਤਰ ਲੈ ਕੇ ਮੌਜੂਦਾ ਮਾਨ ਨਾਲ ਭਾਗ ਦਿਓ।`,
-          ),
-          String(solver.mathJax["core"] ?? ""),
-        ),
-        ...sentenceWithMath(
-          localizedText(
-            parameters,
-            `So the required percentage change is ${renderedAnswer}.`,
-            `अतः आवश्यक प्रतिशत परिवर्तन ${renderedAnswer} है।`,
-            `ਇਸ ਲਈ ਲੋੜੀਂਦਾ ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ ${renderedAnswer} ਹੈ।`,
-          ),
-          parameters.language === "hi" ? `\\text{प्रतिशत परिवर्तन}=${renderedAnswer}` : `\\text{ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ}=${renderedAnswer}`,
-        ),
-      );
+    }
+    case "chainPercentageComparison": {
+      const a = asString(p, "subjectA"), b = asString(p, "subjectB"), c = asString(p, "subjectC");
+      const middle = f(100 * Number(solver.evidence["factorBC"]));
+      const end = f(100 * Number(solver.evidence["factorAC"]));
+      const share = f(100 * Number(solver.evidence["factorAB"]));
+      step(`${c} के लिए 100 मानें। उससे ${v("rate2")}% ${Number(middle) > 100 ? "अधिक" : "कम"} होने पर ${b} के लिए ${middle} मिलता है।`,
+        `${c} ਲਈ 100 ਮੰਨੋ। ਉਸ ਨਾਲੋਂ ${v("rate2")}% ${Number(middle) > 100 ? "ਵੱਧ" : "ਘੱਟ"} ਹੋਣ ਕਰਕੇ ${b} ਲਈ ${middle} ਮਿਲਦਾ ਹੈ।`,
+        `100${Number(middle) > 100 ? "+" : "-"}${v("rate2")}=${middle}`);
+      step(`${a} की तुलना ${b} से है। इसलिए ${middle} का ${share}% निकालें।`,
+        `${a} ਦੀ ਤੁਲਨਾ ${b} ਨਾਲ ਹੈ। ਇਸ ਲਈ ${middle} ਦਾ ${share}% ਕੱਢੋ।`,
+        `${middle}\\times\\frac{${share}}{100}=${end}`);
+      step(`अब ${end} की तुलना 100 से करें। ${answer}`, `ਹੁਣ ${end} ਦੀ ਤੁਲਨਾ 100 ਨਾਲ ਕਰੋ। ${answer}`,
+        `${Math.max(100,Number(end))}-${Math.min(100,Number(end))}=${f(Number(solver.evidence["percent"]))}`);
       break;
-    case "chainPercentageComparison":
-      lines.push(
-        ...sentenceWithMath(
-          localizedText(
-            parameters,
-            `Convert both comparison statements into multipliers and combine them.`,
-            `दोनों तुलना कथनों को गुणकों में बदलकर उन्हें मिलाइए।`,
-            `ਦੋਵੇਂ ਤੁਲਨਾ ਵਾਲੇ ਵਾਕਾਂ ਨੂੰ ਗੁਣਕਾਂ ਵਿੱਚ ਬਦਲ ਕੇ ਇਕੱਠੇ ਕਰੋ।`,
-          ),
-          String(solver.mathJax["core"] ?? ""),
-        ),
-        ...sentenceWithMath(
-          localizedText(
-            parameters,
-            `The combined multiplier tells us how ${asString(parameters, "subjectA", "A")} compares with ${asString(parameters, "subjectC", "C")}.`,
-            `संयुक्त गुणक बताता है कि ${asString(parameters, "subjectA", "A")} की तुलना ${asString(parameters, "subjectC", "C")} से कैसी है।`,
-            `ਸੰਯੁਕਤ ਗੁਣਕ ਦੱਸਦਾ ਹੈ ਕਿ ${asString(parameters, "subjectA", "A")} ਦੀ ${asString(parameters, "subjectC", "C")} ਨਾਲ ਤੁਲਨਾ ਕਿਵੇਂ ਹੈ।`,
-          ),
-          `${formatNumber(Number(solver.evidence["factorAC"] ?? 0))}`,
-        ),
-        ...sentenceWithMath(
-          localizedText(
-            parameters,
-            `So the final relation is ${renderedAnswer}.`,
-            `अतः अंतिम संबंध ${renderedAnswer} है।`,
-            `ਇਸ ਲਈ ਅੰਤਿਮ ਸੰਬੰਧ ${renderedAnswer} ਹੈ।`,
-          ),
-          parameters.language === "hi" ? `\\text{अंतिम संबंध}=${renderedAnswer}` : `\\text{ਅੰਤਿਮ ਸੰਬੰਧ}=${renderedAnswer}`,
-        ),
-      );
+    }
+    case "percentagePointsVsPercentageChange": {
+      const old = v("oldRate"), current = v("newRate"), gap = f(current - old);
+      step(`दर ${old}% से ${current}% हुई। नई दर से पुरानी दर घटाने पर अंतर प्रतिशत अंकों में मिलता है।`,
+        `ਦਰ ${old}% ਤੋਂ ${current}% ਹੋਈ। ਨਵੀਂ ਦਰ ਵਿੱਚੋਂ ਪੁਰਾਣੀ ਦਰ ਘਟਾ ਕੇ ਫ਼ਰਕ ਪ੍ਰਤੀਸ਼ਤ ਅੰਕਾਂ ਵਿੱਚ ਮਿਲਦਾ ਹੈ।`,
+        `${current}-${old}=${gap}`);
+      if (mode === "percentagePointDifferenceOnly") {
+        step(`यहाँ केवल दोनों दरों का अंतर पूछा है। वृद्धि ${gap} प्रतिशत अंक है।`,
+          `ਇੱਥੇ ਸਿਰਫ਼ ਦੋਵਾਂ ਦਰਾਂ ਦਾ ਫ਼ਰਕ ਪੁੱਛਿਆ ਹੈ। ਵਾਧਾ ${gap} ਪ੍ਰਤੀਸ਼ਤ ਅੰਕ ਹੈ।`,
+          `${old}+${gap}=${current}`);
+      } else {
+        step(`प्रतिशत वृद्धि के लिए ${gap} की तुलना पुरानी दर ${old} से करें।`,
+          `ਪ੍ਰਤੀਸ਼ਤ ਵਾਧੇ ਲਈ ${gap} ਦੀ ਤੁਲਨਾ ਪੁਰਾਣੀ ਦਰ ${old} ਨਾਲ ਕਰੋ।`, core);
+      }
       break;
-    case "percentagePointsVsPercentageChange":
-      lines.push(
-        ...sentenceWithMath(
-          localizedText(
-            parameters,
-            `Percentage-point change is the simple difference between the two rates.`,
-            `प्रतिशत-बिंदु परिवर्तन दोनों दरों का साधारण अंतर होता है।`,
-            `ਪ੍ਰਤੀਸ਼ਤ-ਬਿੰਦੂ ਬਦਲਾਅ ਦੋਵੇਂ ਦਰਾਂ ਦਾ ਸਧਾਰਣ ਅੰਤਰ ਹੁੰਦਾ ਹੈ।`,
-          ),
-          `${formatNumber(Number(solver.evidence["pointDifference"] ?? 0))}`,
-        ),
-        ...sentenceWithMath(
-          localizedText(
-            parameters,
-            `Relative change compares that difference with the old rate.`,
-            `सापेक्ष परिवर्तन उस अंतर की तुलना पुरानी दर से करता है।`,
-            `ਸਾਪੇਖ ਬਦਲਾਅ ਉਸ ਅੰਤਰ ਦੀ ਪੁਰਾਣੀ ਦਰ ਨਾਲ ਤੁਲਨਾ ਕਰਦਾ ਹੈ।`,
-          ),
-          String(solver.mathJax["core"] ?? ""),
-        ),
-        ...sentenceWithMath(
-          localizedText(
-            parameters,
-            `So the required result is ${renderedAnswer}.`,
-            `अतः आवश्यक परिणाम ${renderedAnswer} है।`,
-            `ਇਸ ਲਈ ਲੋੜੀਂਦਾ ਨਤੀਜਾ ${renderedAnswer} ਹੈ।`,
-          ),
-          parameters.language === "hi" ? `\\text{परिणाम}=${renderedAnswer}` : `\\text{ਨਤੀਜਾ}=${renderedAnswer}`,
-        ),
-      );
-      break;
+    }
+    default: return null;
   }
-
   return lines;
 }
 

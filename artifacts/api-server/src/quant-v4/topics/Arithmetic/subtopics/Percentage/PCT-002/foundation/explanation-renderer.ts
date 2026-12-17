@@ -254,15 +254,15 @@ function renderLocalizedRatioToPercentageExplanation(
   if (parameters.language === "hi") {
     return [
       ...sentenceWithMath(
-        `पहले अनुपात के दोनों भागों को जोड़कर कुल भागों की संख्या ज्ञात करें।`,
+        `अनुपात ${partA} : ${partB} है। दोनों हिस्सों को मिलाकर ${totalParts} बराबर भाग बनते हैं।`,
         `\\text{कुल भाग}=${formatNumber(partA)}+${formatNumber(partB)}=${formatNumber(totalParts)}`,
       ),
       ...sentenceWithMath(
-        `${targetPartLabel}, इन ${formatNumber(totalParts)} भागों में से ${formatNumber(targetPartValue)} भाग है।`,
+        `${targetPartLabel} के हिस्से में ${totalParts} में से ${targetPartValue} भाग आते हैं।`,
         `\\text{हिस्से का भिन्न}=\\frac{${formatNumber(targetPartValue)}}{${formatNumber(totalParts)}}`,
       ),
       ...sentenceWithMath(
-        `अब इस भिन्न को प्रतिशत में बदलें।`,
+        `हर 100 में यह हिस्सा कितना होगा? ${targetPartValue} को ${totalParts} से भाग देकर 100 से गुणा करें।`,
         `\\text{आवश्यक प्रतिशत}=\\frac{${formatNumber(targetPartValue)}}{${formatNumber(totalParts)}}\\times100=${percent(solver.numericAnswer ?? 0)}`,
       ),
       ...sentenceWithMath(
@@ -275,15 +275,15 @@ function renderLocalizedRatioToPercentageExplanation(
   if (parameters.language === "pa") {
     return [
       ...sentenceWithMath(
-        `ਪਹਿਲਾਂ ਅਨੁਪਾਤ ਦੇ ਦੋਵੇਂ ਭਾਗ ਜੋੜ ਕੇ ਕੁੱਲ ਭਾਗਾਂ ਦੀ ਗਿਣਤੀ ਕੱਢੋ।`,
+        `ਅਨੁਪਾਤ ${partA} : ${partB} ਹੈ। ਦੋਵੇਂ ਹਿੱਸੇ ਜੋੜ ਕੇ ${totalParts} ਬਰਾਬਰ ਭਾਗ ਬਣਦੇ ਹਨ।`,
         `\\text{ਕੁੱਲ ਭਾਗ}=${formatNumber(partA)}+${formatNumber(partB)}=${formatNumber(totalParts)}`,
       ),
       ...sentenceWithMath(
-        `${targetPartLabel}, ਇਨ੍ਹਾਂ ${formatNumber(totalParts)} ਭਾਗਾਂ ਵਿੱਚੋਂ ${formatNumber(targetPartValue)} ਭਾਗ ਹੈ।`,
+        `${targetPartLabel} ਦੇ ਹਿੱਸੇ ${totalParts} ਵਿੱਚੋਂ ${targetPartValue} ਭਾਗ ਆਉਂਦੇ ਹਨ।`,
         `\\text{ਹਿੱਸੇ ਦਾ ਭਿੰਨ}=\\frac{${formatNumber(targetPartValue)}}{${formatNumber(totalParts)}}`,
       ),
       ...sentenceWithMath(
-        `ਹੁਣ ਇਸ ਭਿੰਨ ਨੂੰ ਪ੍ਰਤੀਸ਼ਤ ਵਿੱਚ ਬਦਲੋ।`,
+        `ਹਰ 100 ਵਿੱਚ ਇਹ ਹਿੱਸਾ ਕਿੰਨਾ ਹੋਵੇਗਾ? ${targetPartValue} ਨੂੰ ${totalParts} ਨਾਲ ਭਾਗ ਦੇ ਕੇ 100 ਨਾਲ ਗੁਣਾ ਕਰੋ।`,
         `\\text{ਲੋੜੀਂਦਾ ਪ੍ਰਤੀਸ਼ਤ}=\\frac{${formatNumber(targetPartValue)}}{${formatNumber(totalParts)}}\\times100=${percent(solver.numericAnswer ?? 0)}`,
       ),
       ...sentenceWithMath(
@@ -459,15 +459,15 @@ function renderLocalizedMissingPercentageExplanation(
   if (parameters.language === "hi") {
     return [
       ...sentenceWithMath(
-        `पूरा वितरण 100% होता है।`,
+        `चारों हिस्से मिलकर 100% बनाते हैं।`,
         `${partLabel}+${otherLabel}+${thirdLabel}+${complementLabel}=100\\%`,
       ),
       ...sentenceWithMath(
-        `पहले दिए गए प्रतिशतों को जोड़िए।`,
+        `तीन हिस्से ${rate1}%, ${rate2}% और ${rate3}% हैं। इनका योग निकालें।`,
         `${percent(rate1)}+${percent(rate2)}+${percent(rate3)}=${percent(knownTotal)}`,
       ),
       ...sentenceWithMath(
-        `अब इस योग को 100% में से घटाकर शेष प्रतिशत ज्ञात कीजिए।`,
+        `इन तीनों का हिस्सा ${knownTotal}% है। बाकी हिस्सा पाने के लिए इसे 100% से घटाएँ।`,
         `${complementLabel}=100\\%-${percent(knownTotal)}=${percent(solver.numericAnswer ?? 0)}`,
       ),
       ...sentenceWithMath(
@@ -480,15 +480,15 @@ function renderLocalizedMissingPercentageExplanation(
   if (parameters.language === "pa") {
     return [
       ...sentenceWithMath(
-        `ਪੂਰਾ ਵੰਡ 100% ਹੁੰਦਾ ਹੈ।`,
+        `ਚਾਰੇ ਹਿੱਸੇ ਮਿਲ ਕੇ 100% ਬਣਦੇ ਹਨ।`,
         `${partLabel}+${otherLabel}+${thirdLabel}+${complementLabel}=100\\%`,
       ),
       ...sentenceWithMath(
-        `ਪਹਿਲਾਂ ਦਿੱਤੇ ਹੋਏ ਪ੍ਰਤੀਸ਼ਤ ਜੋੜੋ।`,
+        `ਤਿੰਨ ਹਿੱਸੇ ${rate1}%, ${rate2}% ਅਤੇ ${rate3}% ਹਨ। ਇਨ੍ਹਾਂ ਦਾ ਜੋੜ ਕੱਢੋ।`,
         `${percent(rate1)}+${percent(rate2)}+${percent(rate3)}=${percent(knownTotal)}`,
       ),
       ...sentenceWithMath(
-        `ਹੁਣ ਇਸ ਜੋੜ ਨੂੰ 100% ਵਿੱਚੋਂ ਘਟਾਕੇ ਬਚਿਆ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।`,
+        `ਇਨ੍ਹਾਂ ਤਿੰਨਾਂ ਦਾ ਹਿੱਸਾ ${knownTotal}% ਹੈ। ਬਾਕੀ ਹਿੱਸੇ ਲਈ ਇਸ ਨੂੰ 100% ਵਿੱਚੋਂ ਘਟਾਓ।`,
         `${complementLabel}=100\\%-${percent(knownTotal)}=${percent(solver.numericAnswer ?? 0)}`,
       ),
       ...sentenceWithMath(
