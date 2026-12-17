@@ -3,6 +3,8 @@ import { randomUUID } from "node:crypto";
 import { sqlClient } from "./db";
 import { messaging } from "./firebase-admin";
 
+import { dailyEditionAlert } from "../current-affairs/daily-edition-alert";
+
 const POLL_MS=60_000;
 let started=false;
 let running=false;
@@ -49,8 +51,11 @@ async function deliver(campaign:Campaign){
     ? campaign.audience.examIds.map(value=>String(value).trim()).filter(value=>/^[0-9a-f-]{36}$/i.test(value))
     : [];
   const devices=await sqlClient`
-    SELECT d.id::text AS id,d.user_id::text AS "userId",d.token
+    SELECT d.id::text AS id,d.user_id::text AS "userId",d.token, u.display_name AS "displayName",
+      coalesce(nullif(p.preferred_language_code,''), d.locale, 'en') AS language
     FROM platform.mobile_push_devices d
+    LEFT JOIN identity.users u ON u.id=d.user_id
+    LEFT JOIN identity.student_profiles p ON p.user_id=d.user_id
     WHERE d.is_active=true
       AND (
         ${languageCodes.length===0}
@@ -74,7 +79,17 @@ async function deliver(campaign:Campaign){
   let sent=0;let failed=0;
   for(let offset=0;offset<devices.length;offset+=500){
     const batch=devices.slice(offset,offset+500);
-    const response=await messaging.sendEachForMulticast({
+    const date = campaign.audience.editionDate;
+    const resources = campaign.audience.editionResources;
+    const response = typeof date === "string" && resources && typeof resources === "object"
+      ? await messaging.sendEach(batch.map(device => {
+          const alert = dailyEditionAlert(date, String(device.language), String(device.displayName ?? ""));
+          const resource = (resources as Record<string, string>)[alert.lang];
+          return { token: String(device.token), notification: { title: alert.title, body: alert.body },
+            data: { campaignId: campaign.id, destinationType: "learn", destinationValue: "/learn-resource?id=" + resource },
+            android: { priority: "high" as const } };
+        }))
+      : await messaging.sendEachForMulticast({
       tokens:batch.map(d=>String(d.token)),
       notification:{title:campaign.title,body:campaign.body,...(campaign.imageUrl?{imageUrl:campaign.imageUrl}:{})},
       data:{campaignId:campaign.id,destinationType:campaign.destinationType,destinationValue:campaign.destinationValue,imageUrl:campaign.imageUrl},
