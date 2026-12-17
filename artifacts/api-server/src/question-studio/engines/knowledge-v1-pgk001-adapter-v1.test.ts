@@ -610,7 +610,6 @@ await assert.rejects(
   }),
   /only supports CANONICAL_REVIEW runtime/i,
 );
-
 // Authored options stay in source order. Studio presents the same permutation
 // across locales, including when only one language is requested.
 const studio = PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1;
@@ -643,3 +642,25 @@ for (const [lang, source] of [
   assert.equal(localized.get("PGK-001-CP010-Q003")!.canonicalAnswer,
     { en: "Malerkotla", hi: "मलेरकोटला", pa: "ਮਾਲੇਰਕੋਟਲਾ" }[lang]);
 }
+
+// Every history/culture matching question should require two independent
+// matches. Frequency alone must not give away the correct code.
+const matchingHistory = mtfFirst.questions.filter((q) =>
+  historyCulture.some((core) => core.cpId === q.cpId),
+);
+assert.equal(matchingHistory.length, 14);
+for (const question of matchingHistory) {
+  for (const letter of "ABCD") {
+    const counts = new Map<string, number>();
+    for (const option of question.options ?? []) {
+      const pair = String(option).split(", ").find((part) => part.startsWith(letter + "-"));
+      assert.ok(pair);
+      counts.set(pair, (counts.get(pair) ?? 0) + 1);
+    }
+    assert.deepEqual([...counts.values()], [2, 2], question.questionId);
+  }
+}
+
+const numberedItems = historyCulture.filter((q) => q.stem.includes("\nI."));
+assert.ok(numberedItems.some((q) => q.canonicalAnswer.endsWith(" only")));
+assert.ok(numberedItems.some((q) => !q.canonicalAnswer.endsWith(" only")));
