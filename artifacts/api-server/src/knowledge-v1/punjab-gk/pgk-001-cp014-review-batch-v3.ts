@@ -30,7 +30,7 @@ const revisions: readonly Revision[] = Object.freeze([
 
   { stem: "Who founded the Faizalpuria Misl?", explanation: "Nawab Kapur Singh founded the Faizalpuria Misl. The same misl was also called the Singhpuria Misl." },
   { stem: "Who founded the Ahluwalia Misl?", explanation: "Jassa Singh Ahluwalia founded the Ahluwalia Misl. He also became a major commander of Dal Khalsa." },
-  { stem: "Who founded the Ramgarhia Misl?", explanation: "Jassa Singh Ramgarhia founded the Ramgarhia Misl. The name Ramgarhia developed from Ramgarh at Amritsar." },
+  { stem: "Which leader headed the Ramgarhia Misl?", explanation: "Jassa Singh Ramgarhia led the Ramgarhia Misl. The name Ramgarhia developed from Ramgarh at Amritsar." },
   { stem: "Who founded the Sukerchakia Misl?", explanation: "Charat Singh founded the Sukerchakia Misl. This misl later became important in the rise of Ranjit Singh." },
   { stem: "Who founded the Kanhaiya Misl?", explanation: "Jai Singh Kanhaiya founded the Kanhaiya Misl. It became one of the important Sikh misls of eighteenth-century Punjab." },
   { stem: "Who founded the Bhangi Misl?", explanation: "Chhajja Singh is given as the founder of the Bhangi Misl. The Bhangi chiefs later controlled important territory, including parts of Amritsar." },
