@@ -1,4 +1,5 @@
-import objectPoolsSource from "../object-pools.library.json" assert { type: "json" };
+import { drawPartners } from "./partner-draw";
+import objectPoolsSource from "../object-pools.library.json" with { type: "json" };
 import { addRational, divideRational, multiplyRational, normalizeRatio, rational, subtractRational } from "./math";
 import { formatPrt001Duration, formatPrt001Money, localizePrt001Business } from "./parameter-generator";
 import { createPrt001Random } from "./random";
@@ -31,10 +32,10 @@ export function isPrt001E13QuestionLanguageId(questionLanguageId: string): boole
   return Number.isInteger(value) && value >= 106 && value <= 112;
 }
 
-export function generatePrt001E13Parameters(input: { questionLanguageId: string; seed: string; entry: Prt001TaskRegistryEntry; language: Prt001Language }): Prt001PilotParameters {
+export function generatePrt001E13Parameters(input: { questionLanguageId: string; seed: string; legacy?: boolean; entry: Prt001TaskRegistryEntry; language: Prt001Language }): Prt001PilotParameters {
   if (!isPrt001E13QuestionLanguageId(input.questionLanguageId)) throw new Error(`E13 generator does not own ${input.questionLanguageId}`);
   const random = createPrt001Random(input.seed);
-  const names = random.shuffle([...new Set(objectPools.partnerPairs.flat())]);
+  const names = drawPartners(input, random.shuffle([...new Set(objectPools.partnerPairs.flat())]));
   const [partnerA, partnerB, partnerC] = names;
   if (!partnerA || !partnerB || !partnerC) throw new Error("E13 requires three partner names");
   const business = localizePrt001Business(random.pick(objectPools.businesses), input.language);

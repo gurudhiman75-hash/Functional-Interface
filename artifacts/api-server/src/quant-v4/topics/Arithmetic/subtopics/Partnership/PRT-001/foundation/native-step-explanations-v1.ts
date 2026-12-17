@@ -64,6 +64,7 @@ const frac = (n: bigint, d: bigint) => {
 };
 
 interface Ctx {
+  readonly legacy?: boolean;
   readonly lang: Lang;
   readonly t: (en: string, hi: string, pa: string) => string;
   readonly p: Prt001PilotParameters;
@@ -123,6 +124,7 @@ function partnerExpr(c: Ctx, i: number, timeline: boolean): string {
 
 function weightsLine(c: Ctx, timeline: boolean, only?: readonly number[]): string {
   const idx = only ?? c.P.map((_, i) => i);
+  if (!c.legacy) return idx.map(i => partnerExpr(c, i, timeline)).join("\n");
   const body = idx.map((i) => partnerExpr(c, i, timeline)).join("; ");
   return c.t(`Capital × months for each partner = ${body}.`, `हर साझेदार की पूंजी × महीने = ${body}।`, `ਹਰ ਭਾਈਵਾਲ ਦੀ ਪੂੰਜੀ × ਮਹੀਨੇ = ${body}।`);
 }
@@ -136,9 +138,9 @@ function ratioText(values: readonly Rational[]): { text: string; ratio: bigint[]
 
 function ratioLine(c: Ctx, label: "profit" | "loss" = "profit"): string {
   const { text, g } = ratioText(c.W);
-  const gEn = g ? ` (dividing by ${fmtInt(g)})` : "";
-  const gHi = g ? ` (${fmtInt(g)} से भाग देने पर)` : "";
-  const gPa = g ? ` (${fmtInt(g)} ਨਾਲ ਭਾਗ ਦੇਣ ਤੇ)` : "";
+  const gEn = g && c.legacy ? ` (dividing by ${fmtInt(g)})` : "";
+  const gHi = g && c.legacy ? ` (${fmtInt(g)} से भाग देने पर)` : "";
+  const gPa = g && c.legacy ? ` (${fmtInt(g)} ਨਾਲ ਭਾਗ ਦੇਣ ਤੇ)` : "";
   if (label === "loss") {
     return c.t(`Loss-sharing ratio = ${text}${gEn}.`, `हानि अनुपात = ${text}${gHi}।`, `ਘਾਟਾ ਅਨੁਪਾਤ = ${text}${gPa}।`);
   }
@@ -188,6 +190,14 @@ function shareLine(c: Ctx, i: number, pool: Rational, label: "profit" | "loss" =
   const body = `${frac(c.ratio[i]!, c.sum)} × ${money(abs(pool))} = ${money(abs(s))}`;
   if (label === "loss") {
     return c.t(`${c.ids[i]}'s loss = ${body}.`, `${c.ids[i]} की हानि = ${body}।`, `${c.ids[i]} ਦਾ ਘਾਟਾ = ${body}।`);
+  }
+  if (!c.legacy) {
+    const name = c.ids[i], parts = c.ratio[i]!;
+    return c.t(
+      `${name} gets ${parts} of the ${c.sum} equal parts.\n${name}'s share = ${body}.`,
+      `कुल ${c.sum} बराबर भागों में से ${parts} भाग ${name} को मिलते हैं।\n${name} का हिस्सा = ${body}।`,
+      `ਕੁੱਲ ${c.sum} ਬਰਾਬਰ ਭਾਗਾਂ ਵਿੱਚੋਂ ${parts} ਭਾਗ ${name} ਨੂੰ ਮਿਲਦੇ ਹਨ।\n${name} ਦਾ ਹਿੱਸਾ = ${body}।`,
+    );
   }
   return c.t(`${c.ids[i]}'s share = ${body}.`, `${c.ids[i]} का हिस्सा = ${body}।`, `${c.ids[i]} ਦਾ ਹਿੱਸਾ = ${body}।`);
 }
@@ -1419,6 +1429,7 @@ export function renderPrt001NativeExplanation(input: {
   answer: Prt001TaskAnswer;
   stem: string;
   reason?: string;
+  legacy?: boolean;
 }): string[] | null {
   const { parameters: p, solution: sol, answer: ans } = input;
   if (PRT_NATIVE_SKIP.has(p.questionLanguageId)) return null;
@@ -1435,7 +1446,7 @@ export function renderPrt001NativeExplanation(input: {
   const ids = P.map((x) => x.partnerId);
   const target = p.targetPartnerId ? ids.indexOf(p.targetPartnerId) : -1;
   const c: Ctx = {
-    lang, t, p, sol, ans, rv: p.renderVariables, P, ids, T: p.state.totalDuration, G: p.state.grossProfitOrLoss,
+    legacy: input.legacy, lang, t, p, sol, ans, rv: p.renderVariables, P, ids, T: p.state.totalDuration, G: p.state.grossProfitOrLoss,
     W, ratio, sum: ratio.reduce((a, b) => a + b, 0n), target, stem: input.stem, needs: [],
   };
   let result: Result | null;
@@ -1460,10 +1471,17 @@ export function renderPrt001NativeExplanation(input: {
     lines.unshift(input.reason);
     if (lines.length > 5) {
       const i = lines.findIndex((line, j) => j > 0 && line.length + lines[j - 1]!.length + 1 <= max);
-      if (i > 0) lines.splice(i - 1, 2, lines[i - 1] + " " + lines[i]);
+      if (i > 0) lines.splice(i - 1, 2, lines[i - 1] + (input.legacy ? " " : "\n") + lines[i]);
     }
   }
   if (lines.length < 2 || lines.length > 5 || lines.some((l) => l.length > max || /[{}]/.test(l))) return null;
   if (!lines.join(" ").includes(ans.display)) return null;
-  return lines;
+  if (input.legacy) return lines;
+  return lines.map(line => line
+    .replace(/; /g, "\n")
+    .replace(/([.।]) (?=[^\n]*?=)/gu, "$1\n")
+    .replace("first gets salary", "receives a salary of")
+    .replace("total receipt =", "total payment =")
+    .replace("the money worked for", "the money was invested for")
+    .replace("Equal profit means equal capital × months", "Equal shares require the same product of investment and time"));
 }

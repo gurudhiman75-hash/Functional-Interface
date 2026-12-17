@@ -1,4 +1,5 @@
-import objectPoolsSource from "../object-pools.library.json" assert { type: "json" };
+import { drawPartners } from "./partner-draw";
+import objectPoolsSource from "../object-pools.library.json" with { type: "json" };
 import { normalizeRatio, rational, subtractRational } from "./math";
 import {
   formatPrt001Duration,
@@ -84,11 +85,12 @@ export function isPrt001E1SolveMode(solveMode: string): boolean {
 export function generatePrt001E1Parameters(input: {
   questionLanguageId: string;
   seed: string;
+  legacy?: boolean;
   entry: Prt001TaskRegistryEntry;
   language: Prt001Language;
 }): Prt001PilotParameters {
   const random = createPrt001Random(input.seed);
-  const names = random.shuffle([...new Set(objectPools.partnerPairs.flat())]);
+  const names = drawPartners(input, random.shuffle([...new Set(objectPools.partnerPairs.flat())]));
   const [partnerA, partnerB, partnerC] = names;
   if (!partnerA || !partnerB || !partnerC) throw new Error("E1 requires three partner names");
   const business = localizePrt001Business(random.pick(objectPools.businesses), input.language);

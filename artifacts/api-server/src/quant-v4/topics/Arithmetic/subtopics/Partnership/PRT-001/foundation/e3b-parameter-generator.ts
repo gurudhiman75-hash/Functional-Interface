@@ -1,4 +1,5 @@
-import objectPoolsSource from "../object-pools.library.json" assert { type: "json" };
+import { drawPartners } from "./partner-draw";
+import objectPoolsSource from "../object-pools.library.json" with { type: "json" };
 import { rational, subtractRational } from "./math";
 import { formatPrt001Duration, formatPrt001Money, localizePrt001Business } from "./parameter-generator";
 import { createPrt001Random } from "./random";
@@ -30,9 +31,9 @@ export function isPrt001E3BSolveMode(solveMode: string): boolean {
   ]).has(solveMode);
 }
 
-export function generatePrt001E3BParameters(input: { questionLanguageId: string; seed: string; entry: Prt001TaskRegistryEntry; language: Prt001Language; }): Prt001PilotParameters {
+export function generatePrt001E3BParameters(input: { questionLanguageId: string; seed: string; legacy?: boolean; entry: Prt001TaskRegistryEntry; language: Prt001Language; }): Prt001PilotParameters {
   const random = createPrt001Random(input.seed);
-  const names = random.shuffle([...new Set(objectPools.partnerPairs.flat())]);
+  const names = drawPartners(input, random.shuffle([...new Set(objectPools.partnerPairs.flat())]));
   const [partnerA, partnerB, partnerC] = names;
   if (!partnerA || !partnerB || !partnerC) throw new Error("E3B requires three partner names");
   const business = localizePrt001Business(random.pick(objectPools.businesses), input.language);

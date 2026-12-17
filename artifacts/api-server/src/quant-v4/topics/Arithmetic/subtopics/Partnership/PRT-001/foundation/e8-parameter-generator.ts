@@ -1,4 +1,5 @@
-import objectPoolsSource from "../object-pools.library.json" assert { type: "json" };
+import { drawPartners } from "./partner-draw";
+import objectPoolsSource from "../object-pools.library.json" with { type: "json" };
 import { rational, subtractRational } from "./math";
 import { formatPrt001Money, localizePrt001Business } from "./parameter-generator";
 import { createPrt001Random } from "./random";
@@ -56,6 +57,7 @@ export function isPrt001E8QuestionLanguageId(questionLanguageId: string): boolea
 export function generatePrt001E8Parameters(input: {
   questionLanguageId: string;
   seed: string;
+  legacy?: boolean;
   entry: Prt001TaskRegistryEntry;
   language: Prt001Language;
 }): Prt001PilotParameters {
@@ -64,7 +66,7 @@ export function generatePrt001E8Parameters(input: {
   }
 
   const random = createPrt001Random(input.seed);
-  const names = random.shuffle([...new Set(objectPools.partnerPairs.flat())]);
+  const names = drawPartners(input, random.shuffle([...new Set(objectPools.partnerPairs.flat())]));
   const [partnerA, partnerB, partnerC] = names;
   if (!partnerA || !partnerB || !partnerC) throw new Error("E8 requires three partner names");
   const business = localizePrt001Business(random.pick(objectPools.businesses), input.language);

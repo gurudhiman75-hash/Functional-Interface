@@ -1,5 +1,6 @@
-import objectPoolsSource from "../object-pools.library.json" assert { type: "json" };
-import advancedScenariosSource from "../advanced-scenarios.library.json" assert { type: "json" };
+import { drawPartners } from "./partner-draw";
+import objectPoolsSource from "../object-pools.library.json" with { type: "json" };
+import advancedScenariosSource from "../advanced-scenarios.library.json" with { type: "json" };
 import { normalizeRatio, rational, subtractRational } from "./math";
 import {
   formatPrt001Duration,
@@ -76,11 +77,12 @@ function abs(value: Rational): Rational {
 export function generatePrt001AdvancedParameters(input: {
   questionLanguageId: string;
   seed: string;
+  legacy?: boolean;
   entry: Prt001TaskRegistryEntry;
   language: Prt001Language;
 }): Prt001PilotParameters {
   const random = createPrt001Random(input.seed);
-  const names = random.shuffle([...new Set(objectPools.partnerPairs.flat())]);
+  const names = drawPartners(input, random.shuffle([...new Set(objectPools.partnerPairs.flat())]));
   const [partnerA, partnerB, partnerC] = names;
   if (!partnerA || !partnerB || !partnerC) throw new Error("advanced PRT-001 requires three names");
   const scale = random.pick([1, 2, 3]);

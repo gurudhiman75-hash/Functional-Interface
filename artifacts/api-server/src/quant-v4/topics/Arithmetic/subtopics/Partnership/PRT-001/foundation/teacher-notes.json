@@ -1,0 +1,308 @@
+[
+  {
+    "ids": [1, 2, 3, 4, 72],
+    "en": "Both amounts stayed invested for the same time, so the profit is shared in the ratio of the investments.",
+    "hi": "दोनों की रकम बराबर समय तक लगी रही, इसलिए मुनाफ़ा उनकी रकम के अनुपात में बँटेगा।",
+    "pa": "ਦੋਵਾਂ ਦੀ ਰਕਮ ਬਰਾਬਰ ਸਮੇਂ ਲਈ ਲੱਗੀ ਰਹੀ, ਇਸ ਲਈ ਮੁਨਾਫ਼ਾ ਉਨ੍ਹਾਂ ਦੀਆਂ ਰਕਮਾਂ ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਵੰਡਿਆ ਜਾਵੇਗਾ।"
+  },
+  {
+    "ids": [5, 24, 67, 81],
+    "en": "We know one partner’s share. Dividing it by that partner’s number of parts tells us what one part is worth.",
+    "hi": "एक साझेदार का हिस्सा पता है। इसे उसके हिस्से के भागों की संख्या से बाँटने पर एक भाग की कीमत मिलेगी।",
+    "pa": "ਇੱਕ ਭਾਈਵਾਲ ਦਾ ਹਿੱਸਾ ਪਤਾ ਹੈ। ਇਸ ਰਕਮ ਨੂੰ ਉਸ ਦੇ ਹਿੱਸੇ ਦੇ ਭਾਗਾਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਵੰਡ ਕੇ ਇੱਕ ਭਾਗ ਦੀ ਕੀਮਤ ਪਤਾ ਲੱਗਦੀ ਹੈ।"
+  },
+  {
+    "ids": [6, 43, 57, 70, 77, 90],
+    "en": "Each part is worth the same amount. The difference between the two shares is the value of the extra parts one partner gets.",
+    "hi": "दोनों हिस्सों में अंतर उतने ही भागों का है जितने एक साझेदार को दूसरे से ज़्यादा मिले।",
+    "pa": "ਦੋਵਾਂ ਹਿੱਸਿਆਂ ਵਿਚਲਾ ਫ਼ਰਕ ਉਨ੍ਹਾਂ ਵਾਧੂ ਭਾਗਾਂ ਦਾ ਹੈ ਜੋ ਇੱਕ ਭਾਈਵਾਲ ਨੂੰ ਦੂਜੇ ਨਾਲੋਂ ਵੱਧ ਮਿਲੇ।"
+  },
+  {
+    "ids": [7, 8, 9, 10, 21, 22, 48, 86],
+    "en": "Profit depends on both the amount invested and the time it stayed in the business. We multiply each amount by its number of months.",
+    "hi": "मुनाफ़ा रकम और समय दोनों पर निर्भर करता है। इसलिए हर रकम को उतने महीनों से गुणा करते हैं जितने समय तक वह लगी रही।",
+    "pa": "ਮੁਨਾਫ਼ਾ ਰਕਮ ਅਤੇ ਸਮੇਂ ਦੋਵਾਂ ਉੱਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ। ਇਸ ਲਈ ਹਰ ਰਕਮ ਨੂੰ ਉਨ੍ਹਾਂ ਮਹੀਨਿਆਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਗੁਣਾ ਕਰਦੇ ਹਾਂ ਜਿੰਨਾ ਸਮਾਂ ਉਹ ਲੱਗੀ ਰਹੀ।"
+  },
+  {
+    "ids": [11, 12, 23, 35, 42, 49, 80],
+    "en": "We multiply the known investment by its number of months. The other partner’s result must be in the same ratio as their profit shares.",
+    "hi": "रकम और महीनों के गुणनफलों का अनुपात ही मुनाफ़े का अनुपात है। इसलिए एक गुणनफल से दूसरा निकाल सकते हैं।",
+    "pa": "ਰਕਮ ਅਤੇ ਮਹੀਨਿਆਂ ਦੇ ਗੁਣਨਫਲਾਂ ਦਾ ਅਨੁਪਾਤ ਹੀ ਮੁਨਾਫ਼ੇ ਦਾ ਅਨੁਪਾਤ ਹੈ। ਇਸ ਲਈ ਇੱਕ ਗੁਣਨਫਲ ਤੋਂ ਦੂਜਾ ਕੱਢ ਸਕਦੇ ਹਾਂ।"
+  },
+  {
+    "ids": [13, 16, 31, 79],
+    "en": "A partner who joined later earns a share only for the months left in the year.",
+    "hi": "बाद में जुड़ने वाले साझेदार का पैसा साल के बचे हुए महीनों में ही लगा रहा।",
+    "pa": "ਬਾਅਦ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਣ ਵਾਲੇ ਭਾਈਵਾਲ ਦੀ ਰਕਮ ਸਾਲ ਦੇ ਬਾਕੀ ਮਹੀਨਿਆਂ ਲਈ ਹੀ ਲੱਗੀ ਰਹੀ।"
+  },
+  {
+    "ids": [14, 33, 34, 78, 87, 89],
+    "en": "For a partner who left early, we count only the months up to the withdrawal.",
+    "hi": "बीच में कारोबार छोड़ने वाले साझेदार के लिए सिर्फ़ रकम निकालने तक के महीने गिनते हैं।",
+    "pa": "ਵਿਚਾਲੇ ਕਾਰੋਬਾਰ ਛੱਡਣ ਵਾਲੇ ਭਾਈਵਾਲ ਲਈ ਸਿਰਫ਼ ਰਕਮ ਕਢਵਾਉਣ ਤੱਕ ਦੇ ਮਹੀਨੇ ਗਿਣਦੇ ਹਾਂ।"
+  },
+  {
+    "ids": [15, 54, 88],
+    "en": "The months before joining and the months in the business together make a full year.",
+    "hi": "जुड़ने से पहले और कारोबार में रहने के महीनों को जोड़ने पर पूरा साल बनता है।",
+    "pa": "ਸ਼ਾਮਲ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਦੇ ਮਹੀਨੇ ਅਤੇ ਕਾਰੋਬਾਰ ਵਿੱਚ ਰਹਿਣ ਦੇ ਮਹੀਨੇ ਮਿਲਾ ਕੇ ਪੂਰਾ ਸਾਲ ਬਣਦਾ ਹੈ।"
+  },
+  {
+    "ids": [17, 29, 36, 41, 59, 92],
+    "en": "The extra money earns a share only from the day it was added. The original amount was invested for longer.",
+    "hi": "बढ़ाई गई रकम का हिस्सा उसी दिन से बनता है जब वह लगाई गई। पहली रकम ज़्यादा समय तक लगी रही।",
+    "pa": "ਵਾਧੂ ਰਕਮ ਦਾ ਹਿੱਸਾ ਉਸੇ ਦਿਨ ਤੋਂ ਬਣਦਾ ਹੈ ਜਦੋਂ ਉਹ ਲਾਈ ਗਈ। ਪਹਿਲੀ ਰਕਮ ਵੱਧ ਸਮੇਂ ਲਈ ਲੱਗੀ ਰਹੀ।"
+  },
+  {
+    "ids": [18, 82, 83, 91],
+    "en": "After the withdrawal, only the amount left in the business earns a share.",
+    "hi": "पैसे निकालने के बाद सिर्फ़ बची हुई रकम पर मुनाफ़ा मिलता है।",
+    "pa": "ਪੈਸੇ ਕਢਵਾਉਣ ਤੋਂ ਬਾਅਦ ਸਿਰਫ਼ ਬਚੀ ਹੋਈ ਰਕਮ ਉੱਤੇ ਮੁਨਾਫ਼ਾ ਮਿਲਦਾ ਹੈ।"
+  },
+  {
+    "ids": [19, 58, 69, 93],
+    "en": "The profit ratio covers the whole year. Subtracting the amount times the months for the first period leaves the contribution for the second period.",
+    "hi": "मुनाफ़े का अनुपात पूरे साल का है। पहले समय का हिसाब अलग करने पर बाद में लगी रकम पता चलती है।",
+    "pa": "ਮੁਨਾਫ਼ੇ ਦਾ ਅਨੁਪਾਤ ਪੂਰੇ ਸਾਲ ਦਾ ਹੈ। ਪਹਿਲੇ ਸਮੇਂ ਦਾ ਹਿਸਾਬ ਵੱਖ ਕਰਨ ਨਾਲ ਬਾਅਦ ਵਿੱਚ ਲੱਗੀ ਰਕਮ ਪਤਾ ਲੱਗਦੀ ਹੈ।"
+  },
+  {
+    "ids": [25, 56, 99, 100],
+    "en": "One partner receives a fixed payment as well as a share of the profit. Only the balance is divided in the investment ratio.",
+    "hi": "एक साझेदार को तय रकम के साथ मुनाफ़े का हिस्सा भी मिलता है। सिर्फ़ बची रकम निवेश के अनुपात में बँटती है।",
+    "pa": "ਇੱਕ ਭਾਈਵਾਲ ਨੂੰ ਤੈਅ ਰਕਮ ਦੇ ਨਾਲ ਮੁਨਾਫ਼ੇ ਦਾ ਹਿੱਸਾ ਵੀ ਮਿਲਦਾ ਹੈ। ਸਿਰਫ਼ ਬਚੀ ਰਕਮ ਹੀ ਨਿਵੇਸ਼ ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਵੰਡੀ ਜਾਂਦੀ ਹੈ।"
+  },
+  {
+    "ids": [26, 53, 101],
+    "en": "The commission is based on the full profit. The partners share what remains after the commission is paid.",
+    "hi": "कमीशन पूरे मुनाफ़े पर मिलता है। कमीशन देने के बाद बची रकम साझेदारों में बँटती है।",
+    "pa": "ਕਮਿਸ਼ਨ ਪੂਰੇ ਮੁਨਾਫ਼ੇ ਉੱਤੇ ਮਿਲਦਾ ਹੈ। ਕਮਿਸ਼ਨ ਦੇਣ ਤੋਂ ਬਾਅਦ ਬਚੀ ਰਕਮ ਭਾਈਵਾਲਾਂ ਵਿੱਚ ਵੰਡੀ ਜਾਂਦੀ ਹੈ।"
+  },
+  {
+    "ids": [27],
+    "en": "The donation comes out of the total profit before either partner receives a share.",
+    "hi": "दोनों साझेदारों में मुनाफ़ा बाँटने से पहले दान की रकम अलग रखी जाती है।",
+    "pa": "ਦੋਵਾਂ ਭਾਈਵਾਲਾਂ ਵਿੱਚ ਮੁਨਾਫ਼ਾ ਵੰਡਣ ਤੋਂ ਪਹਿਲਾਂ ਦਾਨ ਦੀ ਰਕਮ ਵੱਖ ਰੱਖੀ ਜਾਂਦੀ ਹੈ।"
+  },
+  {
+    "ids": [28, 39, 51, 55, 63, 65],
+    "en": "Salary goes to one partner alone. The profit ratio applies only to the amounts received as profit.",
+    "hi": "वेतन सिर्फ़ एक साझेदार को मिलता है। मुनाफ़े का अनुपात केवल मुनाफ़े के हिस्सों पर लागू होता है।",
+    "pa": "ਤਨਖ਼ਾਹ ਸਿਰਫ਼ ਇੱਕ ਭਾਈਵਾਲ ਨੂੰ ਮਿਲਦੀ ਹੈ। ਮੁਨਾਫ਼ੇ ਦਾ ਅਨੁਪਾਤ ਸਿਰਫ਼ ਮੁਨਾਫ਼ੇ ਦੇ ਹਿੱਸਿਆਂ ਉੱਤੇ ਲਾਗੂ ਹੁੰਦਾ ਹੈ।"
+  },
+  {
+    "ids": [30],
+    "en": "The salary reduces the amount to be shared. The extra investment changes the sharing ratio.",
+    "hi": "वेतन देने पर बाँटने की रकम घटती है। अतिरिक्त निवेश से बँटवारे का अनुपात बदलता है।",
+    "pa": "ਤਨਖ਼ਾਹ ਦੇਣ ਨਾਲ ਵੰਡਣ ਵਾਲੀ ਰਕਮ ਘਟਦੀ ਹੈ। ਵਾਧੂ ਨਿਵੇਸ਼ ਨਾਲ ਵੰਡ ਦਾ ਅਨੁਪਾਤ ਬਦਲਦਾ ਹੈ।"
+  },
+  {
+    "ids": [32, 62, 102],
+    "en": "The firm keeps the reserve. Only the rest of the profit goes to the partners.",
+    "hi": "आरक्षित रकम कारोबार में ही रहती है। बाकी मुनाफ़ा साझेदारों को मिलता है।",
+    "pa": "ਰਾਖਵੀਂ ਰਕਮ ਕਾਰੋਬਾਰ ਵਿੱਚ ਹੀ ਰਹਿੰਦੀ ਹੈ। ਬਾਕੀ ਮੁਨਾਫ਼ਾ ਭਾਈਵਾਲਾਂ ਨੂੰ ਮਿਲਦਾ ਹੈ।"
+  },
+  {
+    "ids": [37, 46, 94, 105],
+    "en": "Each time an investment changes, a new period begins. We count the months for each amount separately.",
+    "hi": "रकम बदलते ही अगली अवधि शुरू होती है। हर रकम जितने महीने लगी रही, वे अलग गिनते हैं।",
+    "pa": "ਰਕਮ ਬਦਲਦੇ ਹੀ ਅਗਲਾ ਸਮਾਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ। ਹਰ ਰਕਮ ਜਿੰਨੇ ਮਹੀਨੇ ਲੱਗੀ ਰਹੀ, ਉਹ ਵੱਖਰੇ ਗਿਣਦੇ ਹਾਂ।"
+  },
+  {
+    "ids": [38, 95],
+    "en": "We need each partner’s amount and time before we can compare their shares.",
+    "hi": "हिस्सों की तुलना के लिए हर साझेदार की रकम और समय दोनों चाहिए।",
+    "pa": "ਹਿੱਸਿਆਂ ਦੀ ਤੁਲਨਾ ਲਈ ਹਰ ਭਾਈਵਾਲ ਦੀ ਰਕਮ ਅਤੇ ਸਮਾਂ ਦੋਵੇਂ ਚਾਹੀਦੇ ਹਨ।"
+  },
+  {
+    "ids": [40],
+    "en": "The commission is calculated on the balance after setting aside the reserve.",
+    "hi": "आरक्षित रकम अलग रखने के बाद बचे मुनाफ़े पर कमीशन मिलता है।",
+    "pa": "ਰਾਖਵੀਂ ਰਕਮ ਵੱਖ ਰੱਖਣ ਤੋਂ ਬਾਅਦ ਬਚੇ ਮੁਨਾਫ਼ੇ ਉੱਤੇ ਕਮਿਸ਼ਨ ਮਿਲਦਾ ਹੈ।"
+  },
+  {
+    "ids": [44, 50],
+    "en": "Dividing each profit share by the time invested gives the profit per month. This lets us compare the investments.",
+    "hi": "हर हिस्से को उसके महीनों से बाँटने पर एक महीने का मुनाफ़ा मिलता है। इसी से रकमों का अनुपात पता चलता है।",
+    "pa": "ਹਰ ਹਿੱਸੇ ਨੂੰ ਉਸ ਦੇ ਮਹੀਨਿਆਂ ਨਾਲ ਵੰਡਣ ਉੱਤੇ ਇੱਕ ਮਹੀਨੇ ਦਾ ਮੁਨਾਫ਼ਾ ਮਿਲਦਾ ਹੈ। ਇਸ ਤੋਂ ਰਕਮਾਂ ਦਾ ਅਨੁਪਾਤ ਪਤਾ ਲੱਗਦਾ ਹੈ।"
+  },
+  {
+    "ids": [45, 60],
+    "en": "For each partner, the profit earned per rupee tells us how long the money stayed invested relative to the others.",
+    "hi": "हर साझेदार का प्रति रुपया मुनाफ़ा निकालने पर समय का अनुपात मिलता है।",
+    "pa": "ਹਰ ਭਾਈਵਾਲ ਦਾ ਪ੍ਰਤੀ ਰੁਪਿਆ ਮੁਨਾਫ਼ਾ ਕੱਢਣ ਨਾਲ ਸਮੇਂ ਦਾ ਅਨੁਪਾਤ ਮਿਲਦਾ ਹੈ।"
+  },
+  {
+    "ids": [52, 103],
+    "en": "The partners share only the amount left after the deductions.",
+    "hi": "कटौती के बाद बची रकम ही साझेदारों में बँटती है।",
+    "pa": "ਕਟੌਤੀ ਤੋਂ ਬਾਅਦ ਬਚੀ ਰਕਮ ਹੀ ਭਾਈਵਾਲਾਂ ਵਿੱਚ ਵੰਡੀ ਜਾਂਦੀ ਹੈ।"
+  },
+  {
+    "ids": [20, 47, 84],
+    "en": "If the first amount stayed invested for x months, the new amount stayed invested for the remaining 12 − x months.",
+    "hi": "अगर पहली रकम x महीने लगी रही, तो बदली हुई रकम बाकी 12 − x महीने लगी रही।",
+    "pa": "ਜੇ ਪਹਿਲੀ ਰਕਮ x ਮਹੀਨੇ ਲੱਗੀ ਰਹੀ, ਤਾਂ ਬਦਲੀ ਹੋਈ ਰਕਮ ਬਾਕੀ 12 − x ਮਹੀਨੇ ਲੱਗੀ ਰਹੀ।"
+  },
+  {
+    "ids": [61],
+    "en": "Only one partner gets commission. The other partner’s payment comes entirely from the remaining profit.",
+    "hi": "कमीशन सिर्फ़ एक साझेदार को मिला। दूसरे का पूरा हिस्सा बचे हुए मुनाफ़े से आया।",
+    "pa": "ਕਮਿਸ਼ਨ ਸਿਰਫ਼ ਇੱਕ ਭਾਈਵਾਲ ਨੂੰ ਮਿਲਿਆ। ਦੂਜੇ ਦਾ ਸਾਰਾ ਹਿੱਸਾ ਬਚੇ ਮੁਨਾਫ਼ੇ ਵਿੱਚੋਂ ਆਇਆ।"
+  },
+  {
+    "ids": [64],
+    "en": "If the final payments are equal, each partner receives half the total. One payment includes the salary.",
+    "hi": "कुल भुगतान बराबर है, इसलिए दोनों को आधी-आधी रकम मिलेगी। एक के हिस्से में वेतन भी शामिल है।",
+    "pa": "ਕੁੱਲ ਭੁਗਤਾਨ ਬਰਾਬਰ ਹੈ, ਇਸ ਲਈ ਦੋਵਾਂ ਨੂੰ ਅੱਧੀ-ਅੱਧੀ ਰਕਮ ਮਿਲੇਗੀ। ਇੱਕ ਦੇ ਹਿੱਸੇ ਵਿੱਚ ਤਨਖ਼ਾਹ ਵੀ ਸ਼ਾਮਲ ਹੈ।"
+  },
+  {
+    "ids": [66, 71, 74, 85],
+    "en": "Since the money was invested for the same time, the investments and the profit shares have the same ratio.",
+    "hi": "दोनों की रकम बराबर समय तक लगी रही। इसलिए रकमों और मुनाफ़े के हिस्सों का अनुपात एक ही है।",
+    "pa": "ਦੋਵਾਂ ਦੀ ਰਕਮ ਬਰਾਬਰ ਸਮੇਂ ਲਈ ਲੱਗੀ ਰਹੀ। ਇਸ ਲਈ ਰਕਮਾਂ ਅਤੇ ਮੁਨਾਫ਼ੇ ਦੇ ਹਿੱਸਿਆਂ ਦਾ ਅਨੁਪਾਤ ਇੱਕੋ ਹੈ।"
+  },
+  {
+    "ids": [68],
+    "en": "Taking one share away from the total gives the other share. We can now compare the two profits.",
+    "hi": "कुल मुनाफ़े में से एक का हिस्सा घटाने पर दूसरे का हिस्सा मिल जाएगा। अब दोनों की तुलना कर सकते हैं।",
+    "pa": "ਕੁੱਲ ਮੁਨਾਫ਼ੇ ਵਿੱਚੋਂ ਇੱਕ ਦਾ ਹਿੱਸਾ ਘਟਾ ਕੇ ਦੂਜੇ ਦਾ ਹਿੱਸਾ ਮਿਲ ਜਾਂਦਾ ਹੈ। ਹੁਣ ਦੋਵਾਂ ਦੀ ਤੁਲਨਾ ਕਰ ਸਕਦੇ ਹਾਂ।"
+  },
+  {
+    "ids": [73],
+    "en": "Each partner bears the same fraction of the loss as their fraction of the total investment.",
+    "hi": "कुल रकम में जिसका जितना हिस्सा है, घाटे का उतना ही हिस्सा उसे उठाना होगा।",
+    "pa": "ਕੁੱਲ ਰਕਮ ਵਿੱਚ ਜਿਸ ਦਾ ਜਿੰਨਾ ਹਿੱਸਾ ਹੈ, ਘਾਟੇ ਦਾ ਓਨਾ ਹੀ ਹਿੱਸਾ ਉਸ ਨੂੰ ਝੱਲਣਾ ਪਵੇਗਾ।"
+  },
+  {
+    "ids": [75, 76, 97, 98],
+    "en": "For the shares to be equal, a smaller investment must stay in the business for longer. The amount times the number of months must be the same for each partner.",
+    "hi": "बराबर मुनाफ़े के लिए छोटी रकम ज़्यादा समय तक लगानी होगी। हर साझेदार के लिए रकम और महीनों का गुणनफल बराबर होगा।",
+    "pa": "ਬਰਾਬਰ ਮੁਨਾਫ਼ੇ ਲਈ ਛੋਟੀ ਰਕਮ ਵੱਧ ਸਮੇਂ ਲਈ ਲਾਉਣੀ ਪਵੇਗੀ। ਹਰ ਭਾਈਵਾਲ ਲਈ ਰਕਮ ਅਤੇ ਮਹੀਨਿਆਂ ਦਾ ਗੁਣਨਫਲ ਬਰਾਬਰ ਹੋਵੇਗਾ।"
+  },
+  {
+    "ids": [96],
+    "en": "We can compare the third partner’s investment over time with the first two taken together.",
+    "hi": "तीसरे साझेदार की रकम और समय का हिसाब पहले दोनों के कुल हिसाब से मिला सकते हैं।",
+    "pa": "ਤੀਜੇ ਭਾਈਵਾਲ ਦੀ ਰਕਮ ਅਤੇ ਸਮੇਂ ਦਾ ਹਿਸਾਬ ਪਹਿਲੇ ਦੋਵਾਂ ਦੇ ਕੁੱਲ ਹਿਸਾਬ ਨਾਲ ਮਿਲਾ ਸਕਦੇ ਹਾਂ।"
+  },
+  {
+    "ids": [104],
+    "en": "The equal portion gives both partners the same amount. Only the portion divided by investment can make their shares differ.",
+    "hi": "बराबर बँटने वाली रकम से कोई अंतर नहीं पड़ता। अंतर सिर्फ़ निवेश के अनुपात में बँटी रकम से आएगा।",
+    "pa": "ਬਰਾਬਰ ਵੰਡੀ ਰਕਮ ਨਾਲ ਕੋਈ ਫ਼ਰਕ ਨਹੀਂ ਪੈਂਦਾ। ਫ਼ਰਕ ਸਿਰਫ਼ ਨਿਵੇਸ਼ ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਵੰਡੀ ਰਕਮ ਤੋਂ ਆਵੇਗਾ।"
+  },
+  {
+    "ids": [106],
+    "en": "By agreement, only part of the third partner’s money counts when dividing the profit.",
+    "hi": "समझौते के अनुसार मुनाफ़ा बाँटते समय तीसरे साझेदार की रकम का तय हिस्सा ही गिना जाएगा।",
+    "pa": "ਸਮਝੌਤੇ ਅਨੁਸਾਰ ਮੁਨਾਫ਼ਾ ਵੰਡਣ ਵੇਲੇ ਤੀਜੇ ਭਾਈਵਾਲ ਦੀ ਰਕਮ ਦਾ ਤੈਅ ਹਿੱਸਾ ਹੀ ਗਿਣਿਆ ਜਾਵੇਗਾ।"
+  },
+  {
+    "ids": [107],
+    "en": "The part of the first year’s profit put back into the business becomes part of the second year’s investment.",
+    "hi": "पहले साल के मुनाफ़े में से दोबारा लगाई गई रकम दूसरे साल की पूँजी में जुड़ती है।",
+    "pa": "ਪਹਿਲੇ ਸਾਲ ਦੇ ਮੁਨਾਫ਼ੇ ਵਿੱਚੋਂ ਦੁਬਾਰਾ ਲਾਈ ਰਕਮ ਦੂਜੇ ਸਾਲ ਦੀ ਪੂੰਜੀ ਵਿੱਚ ਜੁੜਦੀ ਹੈ।"
+  },
+  {
+    "ids": [108],
+    "en": "Both percentages refer to the original profit. We subtract the two payments together before dividing the balance.",
+    "hi": "दोनों प्रतिशत पूरे मुनाफ़े पर हैं। दोनों रकम घटाने के बाद बाकी मुनाफ़ा बँटेगा।",
+    "pa": "ਦੋਵੇਂ ਪ੍ਰਤੀਸ਼ਤ ਪੂਰੇ ਮੁਨਾਫ਼ੇ ਉੱਤੇ ਹਨ। ਦੋਵੇਂ ਰਕਮਾਂ ਘਟਾਉਣ ਤੋਂ ਬਾਅਦ ਬਾਕੀ ਮੁਨਾਫ਼ਾ ਵੰਡਿਆ ਜਾਵੇਗਾ।"
+  },
+  {
+    "ids": [109],
+    "en": "A fraction of the capital tells us how much was invested. A fraction of the year tells us for how long.",
+    "hi": "पूँजी के अंश से रकम का पता चलता है और साल के अंश से समय का।",
+    "pa": "ਪੂੰਜੀ ਦੇ ਹਿੱਸੇ ਤੋਂ ਰਕਮ ਦਾ ਪਤਾ ਲੱਗਦਾ ਹੈ ਅਤੇ ਸਾਲ ਦੇ ਹਿੱਸੇ ਤੋਂ ਸਮੇਂ ਦਾ।"
+  },
+  {
+    "ids": [110],
+    "en": "Since the time is the same, the first two partners together earn in proportion to their combined investment.",
+    "hi": "समय बराबर है, इसलिए पहले दोनों का कुल मुनाफ़ा उनकी मिली-जुली रकम के अनुपात में होगा।",
+    "pa": "ਸਮਾਂ ਬਰਾਬਰ ਹੈ, ਇਸ ਲਈ ਪਹਿਲੇ ਦੋਵਾਂ ਦਾ ਕੁੱਲ ਮੁਨਾਫ਼ਾ ਉਨ੍ਹਾਂ ਦੀ ਸਾਂਝੀ ਰਕਮ ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਹੋਵੇਗਾ।"
+  },
+  {
+    "ids": [111],
+    "en": "Each partner earns interest on their own investment. Only the profit left after paying both amounts of interest is shared.",
+    "hi": "हर साझेदार को अपनी रकम पर ब्याज मिलता है। दोनों का ब्याज देने के बाद बचा मुनाफ़ा बँटता है।",
+    "pa": "ਹਰ ਭਾਈਵਾਲ ਨੂੰ ਆਪਣੀ ਰਕਮ ਉੱਤੇ ਵਿਆਜ ਮਿਲਦਾ ਹੈ। ਦੋਵਾਂ ਦਾ ਵਿਆਜ ਦੇਣ ਤੋਂ ਬਾਅਦ ਬਚਿਆ ਮੁਨਾਫ਼ਾ ਵੰਡਿਆ ਜਾਂਦਾ ਹੈ।"
+  },
+  {
+    "ids": [112],
+    "en": "The new partner’s share comes from the two original partners. Each gives up a different part of their old share.",
+    "hi": "नए साझेदार का हिस्सा पहले दोनों के हिस्सों से आता है। दोनों अपने पुराने हिस्से में से तय अनुपात में देते हैं।",
+    "pa": "ਨਵੇਂ ਭਾਈਵਾਲ ਦਾ ਹਿੱਸਾ ਪਹਿਲੇ ਦੋਵਾਂ ਦੇ ਹਿੱਸਿਆਂ ਵਿੱਚੋਂ ਆਉਂਦਾ ਹੈ। ਦੋਵੇਂ ਆਪਣੇ ਪੁਰਾਣੇ ਹਿੱਸੇ ਵਿੱਚੋਂ ਤੈਅ ਅਨੁਪਾਤ ਵਿੱਚ ਦਿੰਦੇ ਹਨ।"
+  },
+  {
+    "ids": [113],
+    "en": "More oxen or a longer grazing period means a larger share of the rent.",
+    "hi": "ज़्यादा बैल या ज़्यादा महीने होने पर किराए का हिस्सा बढ़ता है।",
+    "pa": "ਵੱਧ ਬਲਦ ਜਾਂ ਵੱਧ ਮਹੀਨੇ ਹੋਣ ਨਾਲ ਕਿਰਾਏ ਦਾ ਹਿੱਸਾ ਵਧਦਾ ਹੈ।"
+  },
+  {
+    "ids": [114],
+    "en": "The three products are equal. A larger multiplier therefore goes with a smaller investment.",
+    "hi": "तीनों गुणनफल बराबर हैं। इसलिए बड़ी संख्या से गुणा की गई रकम छोटी होगी।",
+    "pa": "ਤਿੰਨੇ ਗੁਣਨਫਲ ਬਰਾਬਰ ਹਨ। ਇਸ ਲਈ ਵੱਡੀ ਗਿਣਤੀ ਨਾਲ ਗੁਣਾ ਕੀਤੀ ਰਕਮ ਛੋਟੀ ਹੋਵੇਗੀ।"
+  },
+  {
+    "ids": [115],
+    "en": "The same partner must have the same number of parts in both ratios before we combine them.",
+    "hi": "दोनों अनुपात जोड़ने से पहले साझा साझेदार के भाग बराबर होने चाहिए।",
+    "pa": "ਦੋਵੇਂ ਅਨੁਪਾਤ ਮਿਲਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਸਾਂਝੇ ਭਾਈਵਾਲ ਦੇ ਭਾਗ ਬਰਾਬਰ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ।"
+  },
+  {
+    "ids": [116],
+    "en": "A partner’s share depends on how much was invested and for how long.",
+    "hi": "हिस्सा इस पर निर्भर है कि कुल रकम का कितना भाग कितने समय के लिए लगाया गया।",
+    "pa": "ਹਿੱਸਾ ਇਸ ਗੱਲ ਉੱਤੇ ਨਿਰਭਰ ਹੈ ਕਿ ਕੁੱਲ ਰਕਮ ਦਾ ਕਿੰਨਾ ਭਾਗ ਕਿੰਨੇ ਸਮੇਂ ਲਈ ਲਾਇਆ ਗਿਆ।"
+  },
+  {
+    "ids": [117],
+    "en": "The investments cover different numbers of years, so comparing the amounts alone would give the wrong ratio.",
+    "hi": "रकम अलग-अलग सालों तक लगी रही, इसलिए सिर्फ़ रकमों की तुलना काफ़ी नहीं है।",
+    "pa": "ਰਕਮ ਵੱਖ-ਵੱਖ ਸਾਲਾਂ ਲਈ ਲੱਗੀ ਰਹੀ, ਇਸ ਲਈ ਸਿਰਫ਼ ਰਕਮਾਂ ਦੀ ਤੁਲਨਾ ਕਾਫ਼ੀ ਨਹੀਂ।"
+  },
+  {
+    "ids": [118],
+    "en": "Each amount counts for the months it was invested. The resulting ratio tells us what fraction of the profit each partner gets.",
+    "hi": "हर रकम को उसके महीनों से गुणा करने पर मिलने वाले अनुपात से हर साझेदार का हिस्सा पता चलता है।",
+    "pa": "ਹਰ ਰਕਮ ਨੂੰ ਉਸ ਦੇ ਮਹੀਨਿਆਂ ਨਾਲ ਗੁਣਾ ਕਰਨ ਉੱਤੇ ਮਿਲੇ ਅਨੁਪਾਤ ਤੋਂ ਹਰ ਭਾਈਵਾਲ ਦਾ ਹਿੱਸਾ ਪਤਾ ਲੱਗਦਾ ਹੈ।"
+  },
+  {
+    "ids": [119],
+    "en": "The three fractions of the investment must add up to one.",
+    "hi": "तीनों की पूँजी के अंशों का जोड़ एक होना चाहिए।",
+    "pa": "ਤਿੰਨਾਂ ਦੀ ਪੂੰਜੀ ਦੇ ਹਿੱਸਿਆਂ ਦਾ ਜੋੜ ਇੱਕ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ।"
+  },
+  {
+    "ids": [120],
+    "en": "The cost of grazing one ox for one month is the same for all three farmers.",
+    "hi": "तीनों किसानों के लिए एक बैल का एक महीने का किराया बराबर है।",
+    "pa": "ਤਿੰਨਾਂ ਕਿਸਾਨਾਂ ਲਈ ਇੱਕ ਬਲਦ ਦਾ ਇੱਕ ਮਹੀਨੇ ਦਾ ਕਿਰਾਇਆ ਬਰਾਬਰ ਹੈ।"
+  },
+  {
+    "ids": [121],
+    "en": "The managing partner receives two payments, a fee and a share of the remaining profit.",
+    "hi": "कारोबार सँभालने वाले साझेदार को मेहनताना और बचे मुनाफ़े में हिस्सा दोनों मिलते हैं।",
+    "pa": "ਕਾਰੋਬਾਰ ਸੰਭਾਲਣ ਵਾਲੇ ਭਾਈਵਾਲ ਨੂੰ ਮਿਹਨਤਾਨਾ ਅਤੇ ਬਚੇ ਮੁਨਾਫ਼ੇ ਵਿੱਚੋਂ ਹਿੱਸਾ ਦੋਵੇਂ ਮਿਲਦੇ ਹਨ।"
+  },
+  {
+    "ids": [122],
+    "en": "Each percentage refers to a different investment. We can choose a convenient starting amount because only the ratio matters.",
+    "hi": "दोनों प्रतिशत अलग-अलग रकमों पर हैं। सिर्फ़ अनुपात चाहिए, इसलिए शुरुआत किसी सुविधाजनक रकम से कर सकते हैं।",
+    "pa": "ਦੋਵੇਂ ਪ੍ਰਤੀਸ਼ਤ ਵੱਖ-ਵੱਖ ਰਕਮਾਂ ਉੱਤੇ ਹਨ। ਸਿਰਫ਼ ਅਨੁਪਾਤ ਚਾਹੀਦਾ ਹੈ, ਇਸ ਲਈ ਕਿਸੇ ਸੁਖਾਲੀ ਰਕਮ ਤੋਂ ਸ਼ੁਰੂ ਕਰ ਸਕਦੇ ਹਾਂ।"
+  },
+  {
+    "ids": [123],
+    "en": "The revised amount replaces the original investment for the remaining months.",
+    "hi": "बाकी महीनों के लिए पहली रकम की जगह बदली हुई रकम गिनी जाएगी।",
+    "pa": "ਬਾਕੀ ਮਹੀਨਿਆਂ ਲਈ ਪਹਿਲੀ ਰਕਮ ਦੀ ਥਾਂ ਬਦਲੀ ਹੋਈ ਰਕਮ ਗਿਣੀ ਜਾਵੇਗੀ।"
+  },
+  {
+    "ids": [124],
+    "en": "The difference in profit depends on both the investments and the months before each partner left.",
+    "hi": "मुनाफ़े का अंतर रकम और कारोबार छोड़ने तक के महीनों दोनों पर निर्भर करता है।",
+    "pa": "ਮੁਨਾਫ਼ੇ ਦਾ ਫ਼ਰਕ ਰਕਮ ਅਤੇ ਕਾਰੋਬਾਰ ਛੱਡਣ ਤੱਕ ਦੇ ਮਹੀਨਿਆਂ ਦੋਵਾਂ ਉੱਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ।"
+  }
+]

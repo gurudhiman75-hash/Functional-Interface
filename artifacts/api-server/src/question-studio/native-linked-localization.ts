@@ -194,6 +194,7 @@ export async function nativeLocalizedQuestion(
       throw new Error("NATIVE_LOCALIZATION_PRT_SELECTOR_INVALID");
     }
     const pkg = runPrt001Pipeline(cpId as Parameters<typeof runPrt001Pipeline>[0], {
+      legacy: !seed.endsWith(":prt2"),
       questionLanguageId: qlId, seed, language,
     });
     if (!pkg.validation.valid || pkg.canonicalProblemId !== cpId || pkg.questionLanguageId !== qlId || pkg.seed !== seed) {
