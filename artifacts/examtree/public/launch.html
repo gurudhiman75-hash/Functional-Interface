@@ -37,6 +37,9 @@ footer{justify-content:center;font-size:14px}
 small{width:100%;text-align:center}
 input,button{padding:13px 9px}
 }
+.daily{display:inline-flex;align-items:center;justify-content:center;gap:12px;text-decoration:none;color:white;background:#006961;border-radius:12px;font-weight:700;padding:15px 20px;margin-bottom:28px;font-size:clamp(15px,1.5vw,19px)}
+.daily:hover{background:#004b48}
+form button{background:#142137}
 </style>
 <header><img src="/favicon.svg" alt="">ExamTree</header>
 <main>
@@ -44,6 +47,7 @@ input,button{padding:13px 9px}
 <strong>Coming soon</strong>
 <h1>Meet your new<br><span>study partner.</span></h1>
 <p>Practise with timed mock tests, track your progress and revise daily current affairs.</p>
+<a class="daily" href="/current-affairs">Explore Daily Current Affairs →</a>
 <form method="post" action="/launch-list">
 <input type="email" aria-label="Email address" autocomplete="email" placeholder="Enter your email" required maxlength="254" pattern=".+@.+\..+">
 <button>Notify me →</button>

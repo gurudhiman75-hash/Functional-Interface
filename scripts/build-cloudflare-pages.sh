@@ -22,6 +22,7 @@ test -f "$DIST/index.html"
 test -f "$DIST/admin/index.html"
 test -f "$DIST/_redirects"
 test -f "$DIST/_routes.json"
-node --test tests/cloudflare-pages-proxy.test.mjs tests/cloudflare-pages-admin-router.test.mjs tests/qs-existing-pages-admin-bridge.test.mjs
+test -f "$DIST/daily-reader.html"
+node --test tests/coming-soon.test.mjs tests/cloudflare-pages-proxy.test.mjs tests/cloudflare-pages-admin-router.test.mjs tests/qs-existing-pages-admin-bridge.test.mjs
 node tests/cloudflare-pages-output.test.mjs
 echo "[cloudflare-pages] Build complete: $DIST"

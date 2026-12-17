@@ -8,7 +8,7 @@ function visit(path, host="examtree.in", settings=env, options={}) {
 }
 test("production documents only",async()=>{
   for (const host of ["www.examtree.in","examtree.in"]) {
-    for (const path of ["/","/store","/test/1","/login/student","/index.html","/current-affairs"]) {
+    for (const path of ["/","/store","/test/1","/login/student","/index.html","/resources/item/123","/current-affairs/store","/current-affairs/article/abc/other","/resources/notes","/daily-reader"]) {
       assert.equal(await (await visit(path,host)).text(),"https://"+host+"/launch");
     }
   }
@@ -29,4 +29,13 @@ test("store only valid same-origin signups, report failures",async()=>{
   assert.equal(await signup("A@example.com"),204);
   assert.equal(await signup("a@example.com"),204);
   assert.equal(list.size,1);
+});
+
+test("public reader and dated links use the isolated entry",async()=>{
+  for (const path of ["/current-affairs","/current-affairs/?lang=pa","/current-affairs/article/abc-123","/current-affairs/article/abc/0123abcf"]) {
+    assert.equal(await (await visit(path)).text(),"https://examtree.in/daily-reader");
+  }
+  const redirect = await visit("/resources/current-affairs?lang=hi");
+  assert.equal(redirect.headers.get("location"),"https://examtree.in/current-affairs?lang=hi");
+  assert.equal(await visit("/current-affairs",undefined,{COMING_SOON_MODE:"false"}),"pass");
 });

@@ -176,6 +176,12 @@ export default defineConfig({
   build: {
     outDir: path.resolve(import.meta.dirname, "dist/public"),
     emptyOutDir: true,
+    rollupOptions: {
+      input: {
+        index: path.resolve(import.meta.dirname, "index.html"),
+        reader: path.resolve(import.meta.dirname, "daily-reader.html"),
+      },
+    },
     // Keep charting libraries in the routes that request them. Forcing a
     // shared Recharts chunk can make an otherwise lazy chart dependency
     // reachable from the static application entry graph.

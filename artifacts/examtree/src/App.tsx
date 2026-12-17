@@ -36,6 +36,7 @@ const PurchasedPackage = lazy(() => import("@/pages/purchased-package"));
 const OrderStatus = lazy(() => import("@/pages/order-status"));
 const StoreProduct = lazy(() => import("@/pages/store-product"));
 const MyPurchases = lazy(() => import("@/pages/my-purchases"));
+const PublicArticle = lazy(() => import("@/pages/public-article"));
 const Resources = lazy(() => import("@/pages/resources"));
 const ResourceDetail = lazy(() => import("@/pages/resource-detail"));
 const About = lazy(() => import("@/pages/about"));
@@ -186,6 +187,8 @@ function Router() {
           <Route path="/resources/vocabulary" component={() => renderPublicRoute(Resources)} />
           <Route path="/resources/updates" component={() => renderPublicRoute(Resources)} />
           <Route path="/resources" component={() => renderPublicRoute(Resources)} />
+          <Route path="/current-affairs/article/:id/:story">{(params) => <PublicArticle id={params.id} storyKey={params.story} />}</Route>
+          <Route path="/current-affairs/article/:id">{(params) => <PublicArticle id={params.id} />}</Route>
           <Route path="/current-affairs" component={() => renderPublicRoute(Resources)} />
 
           <Route path="/checkout/:id" component={() => <ProtectedRoute component={StoreProduct} layout="none" />} />
