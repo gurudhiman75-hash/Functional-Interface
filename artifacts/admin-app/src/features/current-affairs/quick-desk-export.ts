@@ -8,6 +8,9 @@ export type BriefOptions = { title: string; subtitle: string; accent: string; la
 export type ExportStory = RangeDay['stories'][number] & { date: string };
 export type Block = { kind: 'cover' | 'subtitle' | 'day' | 'group' | 'heading' | 'text' | 'label' | 'bullet' | 'source' | 'pagebreak'; text: string };
 
+// Paired emphasis is for the student web cards; do not print literal markup in a brief.
+const plainFactText = (fact: string) => fact.replace(/(?<![\\*])\*\*([^*\n]+)\*\*(?!\*)/g, "$1");
+
 const LABELS: Record<Language, { news: string; background: string; why: string; facts: string; revision: string; question: string; practice: string; answers: string; source: string }> = {
   en: { news: 'Why in news', background: 'Background', why: 'Why it matters', facts: 'Key facts', revision: 'Revision note', question: 'Question', practice: 'Practice questions', answers: 'Answers', source: 'Source' },
   hi: { news: 'चर्चा में क्यों', background: 'पृष्ठभूमि', why: 'यह क्यों महत्वपूर्ण है', facts: 'मुख्य तथ्य', revision: 'पुनरावृत्ति नोट', question: 'प्रश्न', practice: 'अभ्यास प्रश्न', answers: 'उत्तर', source: 'स्रोत' },
@@ -50,7 +53,7 @@ export function buildBlocks(stories: ExportStory[], options: BriefOptions): Bloc
       blocks.push({ kind: 'text', text: text.note });
     }
     if (options.layout !== 'compact') {
-      if (text.keyFacts.length) blocks.push({ kind: 'label', text: label.facts }, ...text.keyFacts.map((fact): Block => ({ kind: 'bullet', text: fact })));
+      if (text.keyFacts.length) blocks.push({ kind: 'label', text: label.facts }, ...text.keyFacts.map((fact): Block => ({ kind: 'bullet', text: plainFactText(fact) })));
       if (text.background) blocks.push({ kind: 'label', text: label.background }, { kind: 'text', text: text.background });
       if (text.why) blocks.push({ kind: 'label', text: label.why }, { kind: 'text', text: text.why });
       if (text.revision) blocks.push({ kind: 'label', text: label.revision }, { kind: 'text', text: text.revision });

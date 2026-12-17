@@ -49,9 +49,9 @@ Below are the chosen news items, one JSON object per line, with the article text
 
 RULES
 1. Facts about the event come ONLY from the given text. Never invent names, dates, figures or reasons. If the text does not say something, leave it out.
-2. "background" may add one or two sentences of well-known STATIC context (what the body, law, ratio, place or scheme is). It must not add new facts about this event. Use "" when nothing is needed.
-3. Make every bullet add something. Do not write bullets such as "Issued by X" or "Titled Y" that repeat the headline.
-4. "whyItMatters" must say something specific to this story, not a generic line about exams.
+2. "background" is optional, separate from the description. Add one or two short sentences of reliable STATIC context only if it helps explain the story. Do not repeat the description or add new event facts. Use "" when it adds nothing.
+3. Give 2–4 short "keyPoints" when the source supports them. Use fewer when the source is thin. Each point should add an exam-worthy detail, not repeat the headline or description. Use **paired asterisks** around at most one or two short terms per bullet (such as the scheme name, state, figure, date or provision), not whole sentences. Do not add list markers or any other Markdown.
+4. Leave "whyItMatters" empty ("") in every language. "revision" is the student’s What to remember line: state the single most exam-worthy verified takeaway, such as which state launched a named scheme or which body issued a report. Use one short sentence, no generic advice. Use "" only if there is no useful verified takeaway.
 5. Practice questions (0-2 per story) are for exam revision after students have read the news. Test facts worth recalling, such as which state launched a scheme, which body released a report, who received an award, or an important figure, date, place, provision or concept. A fact is eligible even if it appears in the headline. Make the question stand alone: name the scheme, report or event without giving the answer away in the question itself.
    Example: keep "Which state launched the [scheme name]?" even when the headline names the state. Rewrite "Punjab launched the [scheme name]. Which state launched it?" because the question itself gives away the answer.
    Verify the correct answer against the supplied source. Give four distinct, plausible options of the same kind, with exactly one correct answer and a short explanation. Never use options from unrelated stories. Skip the question if there is no worthwhile, verified fact to test. Vary the correct answer position: "answer" is 0, 1, 2 or 3 and should not always be 0.
@@ -62,15 +62,15 @@ ${glossaryLines()}
 7. Write Indian figures the Indian way: crore and lakh instead of million where natural.
 `}8. "pictureIdea": the exact proper name of the ONE real, photographable subject of the story: an institution or building ("Reserve Bank of India headquarters Mumbai"), a named place ("Kovalam Vizhinjam port"), a named person who holds office, a named ship, aircraft, satellite or monument. 2-5 words. Do NOT use events, topics, agreements, reports or concepts ("rate cut", "trade deal", "inflation"), and do not describe a scene. If the story has no such subject, use "". An empty idea is better than a loose one.
 8b. "pictureUrl": a direct https link to ONE image file of the subject in rule 8. Do NOT use Wikimedia, Wikimedia Commons or Wikipedia, and no address containing "wikimedia.org" or "wikipedia.org". Take the picture from another relevant source: PIB or the ministry for government events and officials, the institution's or organisation's own website, a news agency or a newspaper or magazine photo, or any other site with a good photo. Search the web and give the best real image you actually found for EVERY story that has a picture idea. Prefer a large, recent, clear photo of exactly that subject. The link must open the image file itself (usually ending .jpg, .jpeg, .png or .webp), not a web page. Never invent or guess a link; the panel checks every link and drops any that do not load.
-9. "quickFacts": only when the story is mainly about ONE institution, organisation, body or country, give a small fact box about it: {"name":"","rows":[{"label":"","value":""}]} with 3-6 rows. Institutions: Headquarters, Established, Type, Head. Countries: Capital, Currency, Head of state or government. Other rows: well-established facts (headquarters, capital, currency, year founded). Always include the CURRENT head (Governor, Chairman, President, Director-General, Chief, Lieutenant Governor, Prime Minister), because exams ask who heads an institution. Take the name from the article if it gives one; otherwise find the present holder with Google Search, because appointments change and an out-of-date head is a serious error. If you are not sure who holds the post today, leave that one row out instead of guessing. Use {"name":"","rows":[]} when no single entity fits. Never guess.
+9. "quickFacts" is the separate box at the bottom of the student story. Include it only for the main institution or country when a few verified reference facts are useful. Institutions: headquarters, current head, year established or type. Countries: capital, currency and current head of state or government, as relevant. Use short label/value rows, not event bullets. Verify any current officeholder against an official source; leave out uncertain rows rather than guessing or filling a quota. Use {"name":"","rows":[]} if there is no useful box.
 
-STORY FORMAT (plain text, no markdown):
+STORY FORMAT (plain text in JSON, except paired asterisks inside "keyPoints"):
 - "headline": short, clear headline
-- "summary": 2-3 sentences explaining the event
-- "keyPoints": 3-5 short bullets with the examinable facts
+- "summary": 1-2 short sentences telling the student what happened; distinguish an announcement from an action already completed
+- "keyPoints": an array of short, selectively emphasized exam facts (see rule 3)
 - "background": see rule 2
-- "whyItMatters": one specific sentence, or ""
-- "revision": one short revision line, or ""
+- "whyItMatters": "" (kept for compatibility)
+- "revision": the one-line What to remember takeaway (see rule 4)
 - "categories": up to 3 keys from: ${TAGS.map((tag) => tag.key).join(', ')}
 - "pictureIdea": see rule 8
 - "pictureUrl": see rule 8b

@@ -73,3 +73,26 @@ console.log("quick desk document: ok");
   assert.equal(contentHash(translated, "en"), contentHash(normalizeStories([{ ...translated[0], profile: { name: "", rows: [] } }]), "en"));
   assert.doesNotMatch(renderDeskMarkdown(translated, "en"), /Quick facts/);
 }
+
+
+{
+  const marked = normalizeStories([{
+    ...stories[0],
+    keyFacts: [
+      "The **River Renewal Scheme** provides **₹100 crore** in **aid**.",
+      "An *unmatched marker and a [bracket].",
+      "A " + "x".repeat(392) + " **truncated span**",
+    ],
+    translations: {
+      hi: { title: "शीर्षक", note: "सार।", keyFacts: ["**पंजाब** ने योजना शुरू की।"] },
+      pa: { title: "ਸਿਰਲੇਖ", note: "ਸਾਰ।", keyFacts: ["**ਪੰਜਾਬ** ਨੇ ਯੋਜਨਾ ਸ਼ੁਰੂ ਕੀਤੀ।"] },
+    },
+  }]);
+  assert.deepEqual(normalizeStories(marked), marked, "paired fact emphasis is idempotent through saves");
+  assert.equal(marked[0]!.keyFacts[0], "The **River Renewal Scheme** provides **₹100 crore** in aid.");
+  assert.equal(marked[0]!.keyFacts[1], "An unmatched marker and a (bracket).");
+  assert.doesNotMatch(marked[0]!.keyFacts[2]!, /\*/);
+  assert.match(renderDeskMarkdown(marked, "en"), /- The \*\*River Renewal Scheme\*\*/);
+  assert.match(renderDeskMarkdown(marked, "hi"), /- \*\*पंजाब\*\*/);
+  assert.match(renderDeskMarkdown(marked, "pa"), /- \*\*ਪੰਜਾਬ\*\*/);
+}

@@ -66,11 +66,24 @@ const MAX_PROFILE_ROWS = 8;
 const record = (value: unknown) => (value && typeof value === "object" && !Array.isArray(value) ? value : {}) as Record<string, unknown>;
 const list = (value: unknown, max: number) => (Array.isArray(value) ? value.slice(0, max) : []);
 
-// The student renderer treats these characters as formatting, so they are
-// neutralised in typed, fetched or generated text.
-const clean = (value: unknown, max: number) => String(value ?? "")
-  .replace(/\[/g, "(").replace(/\]/g, ")").replace(/[`*|]/g, "")
+// The student renderer treats these characters as formatting. Only key facts
+// admit a narrow, paired emphasis format; all other fields keep the original cleaning.
+const clean = (value: unknown, max: number, allowFactEmphasis = false) => String(value ?? "")
+  .replace(/\[/g, "(").replace(/\]/g, ")").replace(allowFactEmphasis ? /[`|]/g : /[`*|]/g, "")
   .replace(/\s+/g, " ").trim().replace(/^[#>\s-]+/, "").slice(0, max).trim();
+
+function cleanFact(value: unknown) {
+  const chunks = clean(value, 400, true).split(/((?<![\\*])\*\*[^*\n]+\*\*(?!\*))/g);
+  let emphasized = 0;
+  return chunks.map((chunk, index) => {
+    const text = chunk.replace(/\*/g, "");
+    if (index % 2 === 1 && text.trim() && emphasized < 2) {
+      emphasized += 1;
+      return text.replace(/^(\s*)(\S(?:.*\S)?)(\s*)$/, "$1**$2**$3");
+    }
+    return text;
+  }).join("").replace(/\s+/g, " ").trim().replace(/^[#>\s-]+/, "");
+}
 
 function cleanUrl(value: unknown) {
   const text = String(value ?? "").trim();
@@ -120,7 +133,7 @@ function cleanProfile(value: unknown, positional: boolean): Profile | undefined 
 /** Translations stay positional so each line lines up with its English original. */
 export function cleanStoryText(value: unknown, positional = false): StoryText {
   const item = record(value);
-  const facts = list(item.keyFacts, MAX_FACTS).map((fact) => clean(fact, 400));
+  const facts = list(item.keyFacts, MAX_FACTS).map(cleanFact);
   const questions = list(item.mcqs, MAX_MCQS).map(cleanMcq);
   const filled = (mcq: Mcq) => Boolean(mcq.question || mcq.options.some(Boolean));
   const trim = <T,>(values: T[], keep: (value: T) => boolean) => values.slice(0, values.reduce((end, value, i) => (keep(value) ? i + 1 : end), 0));

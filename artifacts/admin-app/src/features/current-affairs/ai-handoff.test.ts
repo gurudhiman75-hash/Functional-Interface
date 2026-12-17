@@ -44,6 +44,22 @@ describe('step 2: writing request', () => {
   });
 });
 
+describe('student story format in future writing downloads', () => {
+  it('imports selectively emphasized facts and keeps the revision and Quick Facts separate', () => {
+    const { stories } = readHandoff(JSON.stringify({ stories: [{
+      id: 'h1', headline: 'Scheme announced', summary: 'The Cabinet announced it.',
+      keyPoints: ['The **River Renewal Scheme** targets polluted waterways.'], background: 'Earlier work.',
+      whyItMatters: '', revision: 'The Cabinet announced the River Renewal Scheme.',
+      quickFacts: { name: 'Planning body', rows: [{ label: 'Headquarters', value: 'New Delhi' }] },
+    }] }), headlines);
+    expect(stories[0]).toMatchObject({
+      keyFacts: ['The **River Renewal Scheme** targets polluted waterways.'], background: 'Earlier work.', why: '',
+      revision: 'The Cabinet announced the River Renewal Scheme.',
+      profile: { name: 'Planning body', rows: [{ label: 'Headquarters', value: 'New Delhi' }] },
+    });
+  });
+});
+
 describe('step 3: reading the stories', () => {
   it('finds JSON in files, code blocks and chat text', () => {
     const json = JSON.stringify(reply);

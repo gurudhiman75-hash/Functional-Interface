@@ -35,6 +35,15 @@ describe('quick desk export', () => {
     expect(buildBlocks([story], { ...options, language: 'hi' }).some((block) => block.kind === 'heading')).toBe(false);
   });
 
+  it('prints a regular bullet without the web emphasis markers', () => {
+    const emphasized = { ...story, keyFacts: ['The **River Renewal Scheme** was announced.'] };
+    const blocks = buildBlocks([emphasized], options);
+    const expected = 'The River Renewal Scheme was announced.';
+    expect(blocks.find((block) => block.kind === 'bullet')?.text).toBe(expected);
+    expect(briefHtml(blocks, options)).toContain(expected);
+    expect(new TextDecoder().decode(briefDocx(blocks, options))).toContain(expected);
+  });
+
   it('escapes text and writes a zip container', () => {
     const blocks = buildBlocks([story], options);
     expect(briefHtml(blocks, options)).toContain('Brief &lt;1&gt;');

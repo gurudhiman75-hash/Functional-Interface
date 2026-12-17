@@ -19,7 +19,7 @@ const readBlob = (blob: Blob) => new Promise<string>((resolve, reject) => {
   reader.readAsText(blob);
 });
 
-it.each([true, false])('includes the recall rule in the Stories download (translations=%s)', async (withTranslations) => {
+it.each([true, false])('includes the student format and recall rules in the Stories download (translations=%s)', async (withTranslations) => {
   const createObjectURL = vi.fn((_blob: Blob) => 'blob:stories');
   vi.stubGlobal('URL', Object.assign(class extends URL {}, { createObjectURL, revokeObjectURL: vi.fn() }));
   let filename: string | undefined;
@@ -42,6 +42,12 @@ it.each([true, false])('includes the recall rule in the Stories download (transl
   await waitFor(() => expect(click).toHaveBeenCalledOnce());
   expect(filename).toBe('stories-for-ai-2026-12-14.txt');
   const download = await readBlob(createObjectURL.mock.calls[0]![0]);
+  expect(download).toContain('Leave "whyItMatters" empty ("") in every language');
+  expect(download).toContain('single most exam-worthy verified takeaway');
+  expect(download).toContain('**paired asterisks**');
+  expect(download).toContain('separate box at the bottom');
+  expect(download).toContain('capital, currency');
+  expect(download).not.toContain('one specific sentence, or ""');
   expect(download).toContain('A fact is eligible even if it appears in the headline.');
   expect(download).toContain('without giving the answer away in the question itself');
   expect(download).toContain('Punjab launched the Water Renewal scheme.');
