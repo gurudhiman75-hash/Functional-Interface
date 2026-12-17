@@ -1395,7 +1395,9 @@ export function QuestionStudioCockpitPage() {
   const allLanguageBusy = batchReviewBusy || updating || loadingReviewPage || Boolean(revisingItemId);
 
   function canSelectForBatchHandoff(item: QuestionStudioItem) {
-    if (firstText(item.payload, ['language', 'languageCode'], 'en') !== 'en') return false;
+    const sourceLanguage = firstText(item.payload, ['language', 'languageCode'], 'en');
+    const isPunjabi = firstText(item.payload, ['packageId'], '') === 'PUN-001';
+    if (sourceLanguage !== (isPunjabi ? 'pa' : 'en')) return false;
     if (batchApprovalLanguages === 'all' && item.status === 'approved' && item.acceptedQuestionId) return true;
     return item.status === 'unreviewed' && !item.acceptedQuestionId && analyzeItemQuality(item.payload).readyForApproval;
   }
@@ -1420,8 +1422,9 @@ export function QuestionStudioCockpitPage() {
 
   async function approveSelectedBatch() {
     if (!canReview || batchReviewBusy || updating || !batchSelection.length) return;
-    const includeLocales = batchApprovalLanguages === 'all' && batchLocales.length > 0;
-    const languageLabel = includeLocales ? ["English", ...batchLocales.map(locale => locale === 'hi' ? 'Hindi' : 'Punjabi')].join(', ') + ' versions' : 'English version';
+    const punjabiBatch = batchSelection.every(item => firstText(item.payload, ['packageId'], '') === 'PUN-001');
+    const includeLocales = !punjabiBatch && batchApprovalLanguages === 'all' && batchLocales.length > 0;
+    const languageLabel = punjabiBatch ? 'Punjabi version (private bank only)' : includeLocales ? ["English", ...batchLocales.map(locale => locale === 'hi' ? 'Hindi' : 'Punjabi')].join(', ') + ' versions' : 'English version';
     if (!window.confirm(`Approve the ${languageLabel} of ${batchSelection.length} selected questions and add them to Question Bank?`)) return;
     setBatchReviewBusy(true);
     const failed: Array<{ itemId: string; message?: string }> = [];

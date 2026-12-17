@@ -23,7 +23,7 @@ import type {
   QuestionStudioGenerationResult,
   QuestionStudioPackageDefinition,
 } from "../engine-types";
-import { QUESTION_STUDIO_STANDARD_REVIEW_ONLY_LIFECYCLE_V1 } from "../standard-lifecycle";
+import { QUESTION_STUDIO_STANDARD_BANK_ONLY_LIFECYCLE_V1 } from "../standard-lifecycle";
 
 export const PUN_001_QUESTION_STUDIO_PACKAGE_ID_V1 = "PUN-001" as const;
 export const PUN_001_QUESTION_STUDIO_RUNTIME_MODE_V1 = "review-only" as const;
@@ -69,7 +69,7 @@ export const PUN_001_QUESTION_STUDIO_CP_IDS_V1 = Object.freeze(
 );
 
 const cp001Capacity: Record<string, number> = getCP001BreadthReport().capacities;
-const lifecycle = QUESTION_STUDIO_STANDARD_REVIEW_ONLY_LIFECYCLE_V1;
+const lifecycle = QUESTION_STUDIO_STANDARD_BANK_ONLY_LIFECYCLE_V1;
 const difficulties: readonly PunjabiDifficulty[] = ["Easy", "Medium", "Hard"];
 
 function normalizedText(value: unknown) {
@@ -211,7 +211,7 @@ function chooseFamily(
   return at(eligible, seed - 1);
 }
 
-export const PUN_001_STANDARD_REVIEW_ONLY_PACKAGE_V1: QuestionStudioPackageDefinition = {
+export const PUN_001_STANDARD_BANK_ONLY_PACKAGE_V1: QuestionStudioPackageDefinition = {
   engineId: "language-v1",
   packageId: PUN_001_QUESTION_STUDIO_PACKAGE_ID_V1,
   subject: "Punjabi",
@@ -230,7 +230,9 @@ export const PUN_001_STANDARD_REVIEW_ONLY_PACKAGE_V1: QuestionStudioPackageDefin
   reviewSurfaceRequired: lifecycle.reviewSurfaceRequired,
   manualApprovalRequired: lifecycle.manualApprovalRequired,
   questionBankStatus: lifecycle.questionBankStatus,
-  questionBankWritable: false,
+  questionBankWritable: lifecycle.questionBankWritable,
+  questionBankAcceptanceMode: lifecycle.questionBankAcceptanceMode,
+  questionBankAcceptanceAuthority: lifecycle.questionBankAcceptanceAuthority,
   testEligibility: lifecycle.testEligibility,
   testEligible: false,
   mockTestEligible: false,
@@ -251,7 +253,7 @@ export const PUN_001_STANDARD_REVIEW_ONLY_PACKAGE_V1: QuestionStudioPackageDefin
     aggregateSemanticCapacity: 9755590464 + CP001_ADDED_CAPACITY + extraCapacity,
     humanReviewApproved: false,
     chapterContentComplete: true,
-    reviewOnly: true,
+    reviewOnly: false,
     deterministicGeneration: true,
     sourceGeneratorOnly: true,
     revisionPolicy: PUN_001_REVISION_POLICY_V1,
@@ -286,7 +288,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
   engineId: "language-v1",
 
   listPackages() {
-    return [PUN_001_STANDARD_REVIEW_ONLY_PACKAGE_V1];
+    return [PUN_001_STANDARD_BANK_ONLY_PACKAGE_V1];
   },
 
   async generate(
@@ -400,17 +402,17 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
         fingerprint: question.metadata.fingerprint,
         sourceLifecycle: question.metadata.lifecycle,
         generationSeed,
-        registrationStatus: "REGISTERED_REVIEW_ONLY",
+        registrationStatus: "REGISTERED_BANK_ONLY_INTERNAL",
         registrationAuthorityId: PUN_001_QUESTION_STUDIO_REGISTRATION_AUTHORITY_V1,
         humanReviewApproved: false,
-        reviewOnly: true,
+        reviewOnly: false,
         questionStudioDiscoverable: true,
         questionStudioGenerationEnabled: true,
         runtimeRegistered: true,
         readOnly: true,
         revisionPolicy: PUN_001_REVISION_POLICY_V1,
         permanentQlAllocation: "NOT_ALLOCATED",
-        questionBankWritable: false,
+        questionBankWritable: lifecycle.questionBankWritable,
         testEligible: false,
         mockTestEligible: false,
         publiclyPublishable: false,
@@ -425,10 +427,10 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
         engineId: "language-v1",
         packageId: PUN_001_QUESTION_STUDIO_PACKAGE_ID_V1,
         runtimeMode: PUN_001_QUESTION_STUDIO_RUNTIME_MODE_V1,
-        registrationStatus: "REGISTERED_REVIEW_ONLY",
+        registrationStatus: "REGISTERED_BANK_ONLY_INTERNAL",
         registrationAuthorityId: PUN_001_QUESTION_STUDIO_REGISTRATION_AUTHORITY_V1,
         humanReviewApproved: questions.every(q => q.humanReviewApproved === true),
-        reviewOnly: true,
+        reviewOnly: false,
         revisionPolicy: PUN_001_REVISION_POLICY_V1,
         permanentQlAllocation: "NOT_ALLOCATED",
         language,
