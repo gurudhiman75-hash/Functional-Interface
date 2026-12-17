@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { algebraToLatex } from "../quant-v4/topics/AdvancedMathematics/subtopics/Algebra/algebra-cp016-latex";
 import { quantV4QuestionStudioAdapter as adapter } from "./engines/quant-v4-adapter";
 import { NUMBER_SYSTEM_FINAL_CHECKPOINT_ALLOCATIONS as allocations, formatNumberSystemQlId } from "../quant-v4/topics/Arithmetic/subtopics/NumberSystem/design/number-system-final-allocation-authority";
 import { INT_001_CHAPTER_ADMIN_QUESTION_STUDIO_PACKAGE as interest, generateInt001ChapterAdminQuestionStudioBatch } from "../quant-v4/topics/Arithmetic/subtopics/Interest/INT-001/int-001-chapter-question-studio-admin-adapter-v1";
@@ -65,8 +66,11 @@ for (const qlId of [...new Set(ALGEBRA_QUESTION_STUDIO_PATTERNS.map(entry => ent
   const original = generateAlgebraStudioBatchV5({...request, qlId});
   const q = result.questions[0];
   verify(q, qlId, language, true);
-  assert.deepEqual(q.options, original.questions[0].options);
-  assert.equal(q.stem, original.questions[0].stem);
+  const raw = original.questions[0];
+  assert.deepEqual(q.options, raw.options.map(algebraToLatex));
+  assert.equal(q.stem, algebraToLatex(raw.stem));
+  assert.equal(q.correctIndex, raw.correctIndex);
+  assert.equal(q.explanation, raw.explanation.steps.map(algebraToLatex).join("\n"));
   assert.equal(q.options!.length, examProfile === "BANKING_MAINS" ? 5 : 4);
   assert.equal(q.questionBankAcceptanceMode, "BANK_ONLY");
   assert.deepEqual((await adapter.generate(request)).questions, result.questions);
