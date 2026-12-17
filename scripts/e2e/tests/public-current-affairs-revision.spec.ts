@@ -15,7 +15,7 @@ async function mockEditions(page: Page, language: keyof typeof editions) {
       publicCode: `CA-QUICK-${date.replaceAll("-", "")}${entry.suffix}${quiz ? "-QUIZ" : ""}`,
       category: "current_affairs", languageCode: language, title: date, publishedAt: date, format: "article",
     })));
-  await page.route("**/api/learning-resources**", (route) => {
+  await page.route(/\/api\/learning-resources(?:[/?]|$)/, (route) => {
     const url = new URL(route.request().url());
     const id = url.pathname.split("/").at(-1);
     if (id === "learning-resources") return route.fulfill({ json: { resources } });
@@ -50,8 +50,8 @@ for (const language of ["en", "hi", "pa"] as const) {
     await revision.getByRole("button", { name: entry.cta }).last().click();
     await expect(page).toHaveURL(/date=2026-12-12&tab=quiz/);
     await expect(page.getByRole("heading", { name: "Daily quiz, 12 December" })).toBeFocused();
-    await expect(page.getByText(`${entry.question} 2026-12-12`, { exact: true })).toBeVisible();
-    await expect(page.getByText(`${entry.question} 2026-12-15`, { exact: true })).toHaveCount(0);
+    await expect(page.getByRole("region", { name: "Question 1", exact: true })).toContainText(`${entry.question} 2026-12-12`);
+    await expect(page.getByRole("main")).not.toContainText(`${entry.question} 2026-12-15`);
   });
 }
 
