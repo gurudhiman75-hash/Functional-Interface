@@ -334,7 +334,7 @@ function classChange(c: Ctx): string[] | null {
   }
   lines.push(
     c.local(
-      `The boys' share changed from ${before} to ${after} parts. Find the difference.`,
+      `The boys' share changed from ${before} to ${after} ${after===1?"part":"parts"}. Find the difference.`,
       `लड़कों के भाग पहले ${before} थे और अब ${after} हैं। इनका अंतर निकालें।`,
       `ਲੜਕਿਆਂ ਦੇ ਹਿੱਸੇ ਪਹਿਲਾਂ ${before} ਸਨ ਤੇ ਹੁਣ ${after} ਹਨ। ਇਨ੍ਹਾਂ ਦਾ ਫ਼ਰਕ ਕੱਢੋ।`,
     ),
@@ -346,7 +346,7 @@ function classChange(c: Ctx): string[] | null {
     ),
     M(`${change}\\div${gap}=${unit}`),
     joining ? c.local(
-      `Originally, the boys accounted for ${before} parts.`,
+      `Originally, the boys accounted for ${before} ${before===1?"part":"parts"}.`,
       `शुरू में लड़कों के लिए ${before} भाग थे।`,
       `ਸ਼ੁਰੂ ਵਿੱਚ ਲੜਕਿਆਂ ਲਈ ${before} ਹਿੱਸੇ ਸਨ।`,
     ) : c.local(
@@ -811,7 +811,7 @@ function mixtureComponent(c: Ctx): string[] | null {
     M(`${total}\\div(${r}+${s})=${unit}`),
     c.local(`Find the original amounts of ${A} and ${B}, in litres.`, `शुरू में ${A} और ${B} की मात्रा लीटर में निकालें।`, `ਸ਼ੁਰੂ ਵਿੱਚ ${A} ਅਤੇ ${B} ਦੀ ਮਾਤਰਾ ਲੀਟਰਾਂ ਵਿੱਚ ਕੱਢੋ।`),
     M(`${r}\\times ${unit}=${a},\\quad ${s}\\times ${unit}=${b}`),
-    c.local(`The ${a} litres of ${A} now represent ${f} parts. Find the volume of the ${g} parts of ${B}.`,
+    c.local(`The ${a} litres of ${A} now represent ${f} ${f===1?"part":"parts"}. Find the volume of the ${g} ${g===1?"part":"parts"} of ${B}.`,
       `${A} की मात्रा ${a} लीटर ही रहेगी। नए अनुपात में ये ${f} भाग हैं। इसी आधार पर ${B} के ${g} भागों की मात्रा निकालें।`,
       `${A} ਦੀ ਮਾਤਰਾ ${a} ਲੀਟਰ ਹੀ ਰਹੇਗੀ। ਨਵੇਂ ਅਨੁਪਾਤ ਵਿੱਚ ਇਹ ${f} ਹਿੱਸੇ ਹਨ। ਇਸੇ ਹਿਸਾਬ ਨਾਲ ${B} ਦੇ ${g} ਹਿੱਸਿਆਂ ਦੀ ਮਾਤਰਾ ਕੱਢੋ।`),
     M(`${a}\\div ${f}\\times ${g}=${target}`),

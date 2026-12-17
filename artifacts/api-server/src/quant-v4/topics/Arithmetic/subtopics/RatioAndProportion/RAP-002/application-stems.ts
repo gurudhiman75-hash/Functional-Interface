@@ -18,7 +18,7 @@ export function applicationStem(p: Rap002Parameters) {
           `ਜੇ ${branch} ਨੂੰ ${id === 503 ? "₹" + v.thresholdValue + " ਤੋਂ ਵੱਧ" : "ਘੱਟੋ-ਘੱਟ ₹" + v.thresholdValue} ਮਿਲਦੇ ਹਨ, ਤਾਂ ਉਹ`)
       : String(branch);
     if (id === 509 || id === 512) return t(
-      `A school distributes ${v.totalValue} books between groups A and B in the ratio ${r}. Group ${branch} divides its books into two lots, Part C and Part D, in the ratio ${sub}. How many books go to Part ${target}?`,
+      `A school distributes ${v.totalValue} books between groups A and B in the ratio ${r}. Group ${branch} divides its books between teams C and D in the ratio ${sub}. How many books go to team ${target}?`,
       `एक स्कूल ने ${v.totalValue} पुस्तकें समूह A और B में ${r} के अनुपात में बाँटीं। समूह ${branch} ने अपनी पुस्तकें टीम C और D में ${sub} के अनुपात में बाँटीं। टीम ${target} को कितनी पुस्तकें मिलीं?`,
       `ਇੱਕ ਸਕੂਲ ਨੇ ${v.totalValue} ਕਿਤਾਬਾਂ ਗਰੁੱਪ A ਅਤੇ B ਵਿੱਚ ${r} ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਵੰਡੀਆਂ। ਗਰੁੱਪ ${branch} ਨੇ ਆਪਣੀਆਂ ਕਿਤਾਬਾਂ ਟੀਮ C ਅਤੇ D ਵਿੱਚ ${sub} ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਵੰਡੀਆਂ। ਟੀਮ ${target} ਨੂੰ ਕਿੰਨੀਆਂ ਕਿਤਾਬਾਂ ਮਿਲੀਆਂ?`);
     return t(

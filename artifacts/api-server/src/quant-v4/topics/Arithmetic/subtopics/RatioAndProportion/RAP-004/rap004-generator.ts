@@ -37,13 +37,13 @@ export type Rap004Case = Readonly<{
   numericKind: "RATIO" | "COUNT" | "FRACTION" | "MONEY" | "CHOICE";
 }>;
 
-export const RAP004_QL_IDS = Array.from({ length: 21 }, (_, i) => `RAP4-QL-${String(i + 1).padStart(3, "0")}`);
+export const RAP004_QL_IDS = Array.from({ length: 26 }, (_, i) => `RAP4-QL-${String(i + 1).padStart(3, "0")}`);
 export const RAP004_CP_QLS: Readonly<Record<Rap004CpId, readonly string[]>> = {
-  "RAP4-CP-001": RAP004_QL_IDS.slice(0, 4),
+  "RAP4-CP-001": [...RAP004_QL_IDS.slice(0, 4), RAP004_QL_IDS[21]!, RAP004_QL_IDS[24]!],
   "RAP4-CP-002": RAP004_QL_IDS.slice(4, 7),
   "RAP4-CP-003": [...RAP004_QL_IDS.slice(7, 10), RAP004_QL_IDS[19]!],
-  "RAP4-CP-004": [...RAP004_QL_IDS.slice(10, 13), RAP004_QL_IDS[18]!],
-  "RAP4-CP-005": [...RAP004_QL_IDS.slice(13, 16), RAP004_QL_IDS[20]!],
+  "RAP4-CP-004": [...RAP004_QL_IDS.slice(10, 13), RAP004_QL_IDS[18]!, RAP004_QL_IDS[23]!],
+  "RAP4-CP-005": [...RAP004_QL_IDS.slice(13, 16), RAP004_QL_IDS[20]!, RAP004_QL_IDS[22]!, RAP004_QL_IDS[25]!],
   "RAP4-CP-006": RAP004_QL_IDS.slice(16, 18),
 };
 
@@ -744,6 +744,256 @@ function ql021(rng: Rng): Rap004Case {
 }
 
 
+// Exam applications. Each draw is solved using the givens shared by all languages.
+function examCase(
+  id: number,
+  cpId: Rap004CpId,
+  taskKind: string,
+  variables: Rap004Case["variables"],
+  stem: Tri,
+  numeric: number | string,
+  wrong: string[],
+  steps: (Tri | string)[],
+): Rap004Case {
+  const answer = String(numeric);
+  return {
+    qlId: `RAP4-QL-0${id}`,
+    cpId,
+    taskKind,
+    variables,
+    stem,
+    numericKind: typeof numeric === "number" ? "COUNT" : "RATIO",
+    numeric,
+    answer: T3(answer, answer, answer),
+    distractors: textWrongs(answer, wrong),
+    explanation: perLang((l) =>
+      steps.map((step) => (typeof step === "string" ? math(step) : step[l])),
+    ),
+  };
+}
+const simplified = (...terms: number[]) => colon(reduce(terms));
+
+function ql022(rng: Rng) {
+  const a = int(rng, 2, 5),
+    b = a + 1,
+    c = b + int(rng, 1, 3);
+  const p = 5 * int(rng, 4, 7),
+    q = 5 * int(rng, 2, 3),
+    r = 5 * int(rng, 1, 2);
+  const x = a * (100 + p),
+    y = b * (100 + q),
+    z = c * (100 + r);
+  const answer = simplified(x, y, z);
+  return examCase(
+    22,
+    "RAP4-CP-001",
+    "SALARY_REVISIONS",
+    { a, b, c, p, q, r },
+    T3(
+      `The monthly salaries of A, B and C are in the ratio ${a}:${b}:${c}. Their salaries rise by ${p}%, ${q}% and ${r}%, respectively. What is the new ratio of their salaries?`,
+      `A, B और C के मासिक वेतन का अनुपात ${a}:${b}:${c} है। उनके वेतन में क्रमशः ${p}%, ${q}% और ${r}% की वृद्धि होती है। अब उनके वेतन का अनुपात क्या है?`,
+      `A, B ਅਤੇ C ਦੀਆਂ ਮਹੀਨਾਵਾਰ ਤਨਖ਼ਾਹਾਂ ਦਾ ਅਨੁਪਾਤ ${a}:${b}:${c} ਹੈ। ਉਨ੍ਹਾਂ ਦੀਆਂ ਤਨਖ਼ਾਹਾਂ ਕ੍ਰਮਵਾਰ ${p}%, ${q}% ਅਤੇ ${r}% ਵਧਦੀਆਂ ਹਨ। ਹੁਣ ਤਨਖ਼ਾਹਾਂ ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ?`,
+    ),
+    answer,
+    [
+      simplified(a, b, c),
+      simplified(a * p, b * q, c * r),
+      simplified(z, y, x),
+      simplified(x, z, y),
+    ],
+    [
+      T3(
+        "Take each part as 100 so that the percentage increases are easy to calculate.",
+        "प्रतिशत आसानी से निकालने के लिए एक हिस्सा 100 मान लें।",
+        "ਫ਼ੀਸਦੀ ਵਾਧਾ ਸੌਖਾ ਕੱਢਣ ਲਈ ਇੱਕ ਹਿੱਸਾ 100 ਮੰਨ ਲਓ।",
+      ),
+      `A=${a}\\times(100+${p})=${x},\\quad B=${b}\\times(100+${q})=${y},\\quad C=${c}\\times(100+${r})=${z}`,
+      T3(
+        "Divide the three new amounts by their common factor.",
+        "तीनों नए वेतनों को उनके महत्तम समापवर्तक से भाग दें।",
+        "ਤਿੰਨਾਂ ਨਵੀਆਂ ਰਕਮਾਂ ਨੂੰ ਉਨ੍ਹਾਂ ਦੇ ਸਭ ਤੋਂ ਵੱਡੇ ਸਾਂਝੇ ਭਾਜਕ ਨਾਲ ਵੰਡੋ।",
+      ),
+      `${x}:${y}:${z}=${answer}`,
+    ],
+  );
+}
+
+function ql023(rng: Rng) {
+  // Choose an equivalent second ratio small enough for hand calculation.
+  const [a,b] = pick(rng, [[5,2],[7,3],[8,3],[9,4],[11,3],[7,2],[5,3]] as const);
+  const k = int(rng, 6, 24);
+  const changes: [number,number,number,number][]=[];
+  for(let m=3;m<=18;m++)for(let f=2;f<=9;f++){
+    const [p,q]=reduce([a*k+m+f,b*k-f]);
+    if(p!<=25&&q!>=2)changes.push([m,f,p!,q!]);
+  }
+  const [more,fewer,c,d]=pick(rng,changes);
+  const total = (a + b) * k,
+    extra = more + fewer;
+  return examCase(
+    23,
+    "RAP4-CP-005",
+    "PASS_FAIL_RECONSTRUCTION",
+    { a, b, c, d, more, fewer },
+    T3(
+      `The ratio of students who passed an exam to those who failed was ${a}:${b}. Had ${more} more students taken the exam and ${fewer} fewer failed, the ratio would have been ${c}:${d}. How many students actually took the exam?`,
+      `एक परीक्षा में पास और फेल होने वाले विद्यार्थियों का अनुपात ${a}:${b} था। यदि ${more} विद्यार्थी और परीक्षा देते और फेल होने वालों की संख्या ${fewer} कम होती, तो यह अनुपात ${c}:${d} होता। वास्तव में कितने विद्यार्थियों ने परीक्षा दी थी?`,
+      `ਇੱਕ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਪਾਸ ਅਤੇ ਫੇਲ੍ਹ ਹੋਏ ਵਿਦਿਆਰਥੀਆਂ ਦਾ ਅਨੁਪਾਤ ${a}:${b} ਸੀ। ਜੇ ${more} ਹੋਰ ਵਿਦਿਆਰਥੀ ਪ੍ਰੀਖਿਆ ਦਿੰਦੇ ਅਤੇ ਫੇਲ੍ਹ ਹੋਣ ਵਾਲਿਆਂ ਦੀ ਗਿਣਤੀ ${fewer} ਘੱਟ ਹੁੰਦੀ ਤਾਂ ਇਹ ਅਨੁਪਾਤ ${c}:${d} ਹੁੰਦਾ। ਅਸਲ ਵਿੱਚ ਕਿੰਨੇ ਵਿਦਿਆਰਥੀਆਂ ਨੇ ਪ੍ਰੀਖਿਆ ਦਿੱਤੀ ਸੀ?`,
+    ),
+    total,
+    [total + more, total - fewer, a * k, total + extra].map(String),
+    [
+      T3(
+        `Let one part be x. Originally ${a}x passed and ${b}x failed. The extra students and the fall in failures both increase the pass count.`,
+        `एक हिस्सा x मानें। पहले ${a}x पास और ${b}x फेल हुए। अधिक विद्यार्थियों के परीक्षा देने और कम विद्यार्थियों के फेल होने से पास होने वालों की संख्या दोनों तरह से बढ़ेगी।`,
+        `ਇੱਕ ਹਿੱਸਾ x ਮੰਨੋ। ਪਹਿਲਾਂ ${a}x ਪਾਸ ਅਤੇ ${b}x ਫੇਲ੍ਹ ਹੋਏ। ਵੱਧ ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਪ੍ਰੀਖਿਆ ਦੇਣ ਅਤੇ ਘੱਟ ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਫੇਲ੍ਹ ਹੋਣ ਨਾਲ ਪਾਸ ਹੋਣ ਵਾਲਿਆਂ ਦੀ ਗਿਣਤੀ ਦੋਵਾਂ ਕਾਰਨਾਂ ਕਰਕੇ ਵਧੇਗੀ।`,
+      ),
+      `${more}+${fewer}=${extra},\\quad \\frac{${a}x+${extra}}{${b}x-${fewer}}=\\frac{${c}}{${d}}`,
+      `${d}(${a}x+${extra})=${c}(${b}x-${fewer})`,
+      `${c * b - d * a}x=${d * extra}+${c * fewer}=${(c * b - d * a) * k}\\quad\\Rightarrow x=${k}`,
+      T3(
+        "Use the original ratio to count everyone who took the exam.",
+        "कुल संख्या के लिए मूल अनुपात के दोनों हिस्से जोड़ें।",
+        "ਕੁੱਲ ਗਿਣਤੀ ਲਈ ਮੁੱਢਲੇ ਅਨੁਪਾਤ ਦੇ ਦੋਵੇਂ ਹਿੱਸੇ ਜੋੜੋ।",
+      ),
+      `(${a}+${b})\\times ${k}=${total}`,
+    ],
+  );
+}
+
+function ql024(rng: Rng) {
+  const b = 10,
+    a = int(rng, 6, 9),
+    c = int(rng, 11, 15),
+    q = 10 * int(rng, 2, 4);
+  const e = (100 - q) / 10,
+    d = int(rng, 2, a - 1),
+    f = int(rng, 6, c - 1);
+  const answer = simplified(a - d, b - e, c - f);
+  return examCase(
+    24,
+    "RAP4-CP-004",
+    "THREE_SAVINGS",
+    { a, b, c, d, e, f, q },
+    T3(
+      `A, B and C earn monthly incomes in the ratio ${a}:${b}:${c}. Their monthly expenses are in the ratio ${d}:${e}:${f}, in that order. B saves ${q}% of their own income. What is the ratio of their monthly savings?`,
+      `A, B और C की मासिक आय का अनुपात ${a}:${b}:${c} है और उनके मासिक खर्च का अनुपात इसी क्रम में ${d}:${e}:${f} है। B अपनी आय का ${q}% बचाता है। तीनों की मासिक बचत का अनुपात क्या है?`,
+      `A, B ਅਤੇ C ਦੀ ਮਹੀਨਾਵਾਰ ਆਮਦਨ ਦਾ ਅਨੁਪਾਤ ${a}:${b}:${c} ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਮਹੀਨਾਵਾਰ ਖ਼ਰਚ ਦਾ ਅਨੁਪਾਤ ਇਸੇ ਕ੍ਰਮ ਵਿੱਚ ${d}:${e}:${f} ਹੈ। B ਆਪਣੀ ਆਮਦਨ ਦਾ ${q}% ਬਚਾਉਂਦਾ ਹੈ। ਤਿੰਨਾਂ ਦੀ ਮਹੀਨਾਵਾਰ ਬੱਚਤ ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ?`,
+    ),
+    answer,
+    [
+      colon([a, b, c]),
+      simplified(d, e, f),
+      simplified(c - f, b - e, a - d),
+      simplified(a + d, b + e, c + f),
+    ],
+    [
+      T3(
+        "Take B’s income as 10. Subtract the savings to find B’s expenses.",
+        "B की आय 10 मानें। बचत घटाकर B का खर्च निकालें।",
+        "B ਦੀ ਆਮਦਨ 10 ਮੰਨੋ। ਬੱਚਤ ਘਟਾ ਕੇ B ਦਾ ਖ਼ਰਚ ਕੱਢੋ।",
+      ),
+      `10-10\\times\\frac{${q}}{100}=${e}`,
+      T3(
+        `B spends ${e}, matching the middle term of the expense ratio. Each part is therefore worth 1 in both ratios. Subtract each person's expenses from their income.`,
+        `B का खर्च ${e} है और खर्च के अनुपात में भी B के ${e} हिस्से हैं। इसलिए दोनों अनुपातों में एक हिस्से का मान 1 है। हर व्यक्ति की आय से उसका खर्च घटाएँ।`,
+        `B ਦਾ ਖ਼ਰਚ ${e} ਹੈ ਅਤੇ ਖ਼ਰਚ ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਵੀ B ਦੇ ${e} ਹਿੱਸੇ ਹਨ। ਇਸ ਲਈ ਦੋਵਾਂ ਅਨੁਪਾਤਾਂ ਵਿੱਚ ਇੱਕ ਹਿੱਸੇ ਦਾ ਮੁੱਲ 1 ਹੈ। ਹਰੇਕ ਦੀ ਆਮਦਨ ਵਿੱਚੋਂ ਉਸ ਦਾ ਖ਼ਰਚ ਘਟਾਓ।`,
+      ),
+      `(${a}-${d}):(${b}-${e}):(${c}-${f})=${answer}`,
+    ],
+  );
+}
+
+function ql025(rng: Rng) {
+  const p = 5 * int(rng, 2, 8),
+    q = 5 * int(rng, 1, 6),
+    after = (100 + p) * (100 - q);
+  const answer = simplified(10000, after);
+  return examCase(
+    25,
+    "RAP4-CP-001",
+    "PRICE_AND_USAGE",
+    { p, q },
+    T3(
+      `The price of cooking oil rises by ${p}%. A family reduces its monthly oil consumption by ${q}%. What is the ratio of its earlier monthly expenditure on oil to its new expenditure?`,
+      `खाने के तेल का दाम ${p}% बढ़ गया। एक परिवार ने तेल की मासिक खपत ${q}% घटा दी। तेल पर परिवार के पहले और अब के मासिक खर्च का अनुपात क्या है?`,
+      `ਖਾਣ ਵਾਲੇ ਤੇਲ ਦਾ ਭਾਅ ${p}% ਵਧ ਗਿਆ। ਇੱਕ ਪਰਿਵਾਰ ਨੇ ਤੇਲ ਦੀ ਮਹੀਨਾਵਾਰ ਖਪਤ ${q}% ਘਟਾ ਦਿੱਤੀ। ਤੇਲ ਉੱਤੇ ਪਰਿਵਾਰ ਦੇ ਪਹਿਲਾਂ ਅਤੇ ਹੁਣ ਦੇ ਮਹੀਨਾਵਾਰ ਖ਼ਰਚ ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ?`,
+    ),
+    answer,
+    [
+      simplified(100, 100 + p),
+      simplified(100, 100 - q),
+      simplified(100, 100 + p - q),
+      simplified(after, 10000),
+    ],
+    [
+      T3(
+        "Compare the old and new prices first, then the quantities. A rise increases the second term and a cut reduces it.",
+        "पहले पुराने और नए दाम की तुलना करें, फिर खपत की। दाम बढ़ा है और खपत घटी है।",
+        "ਪਹਿਲਾਂ ਪੁਰਾਣੇ ਅਤੇ ਨਵੇਂ ਭਾਅ ਦੀ ਤੁਲਨਾ ਕਰੋ, ਫਿਰ ਖਪਤ ਦੀ। ਭਾਅ ਵਧਿਆ ਹੈ ਅਤੇ ਖਪਤ ਘਟੀ ਹੈ।",
+      ),
+      `100:(100+${p})=100:${100 + p},\\quad 100:(100-${q})=100:${100 - q}`,
+      T3(
+        "Monthly spending is price per litre times litres bought. Multiply the corresponding terms.",
+        "एक लीटर के दाम को खरीदे गए लीटर से गुणा करने पर खर्च मिलता है। दोनों अनुपातों के पहले पद आपस में और दूसरे पद आपस में गुणा करें।",
+        "ਇੱਕ ਲੀਟਰ ਦੇ ਭਾਅ ਨੂੰ ਖ਼ਰੀਦੇ ਲੀਟਰਾਂ ਨਾਲ ਗੁਣਾ ਕਰਕੇ ਖ਼ਰਚ ਮਿਲਦਾ ਹੈ। ਦੋਵਾਂ ਅਨੁਪਾਤਾਂ ਦੇ ਪਹਿਲੇ ਅੰਕ ਆਪਸ ਵਿੱਚ ਤੇ ਦੂਜੇ ਅੰਕ ਆਪਸ ਵਿੱਚ ਗੁਣਾ ਕਰੋ।",
+      ),
+      `(100\\times100):(${100 + p}\\times${100 - q})=10000:${after}=${answer}`,
+    ],
+  );
+}
+
+function ql026(rng: Rng) {
+  const a = int(rng, 2, 4),
+    b = a + 1,
+    c = b + int(rng, 1, 3);
+  const [x, y, z] = reduce([b * c, a * c, a * b]) as [number, number, number];
+  const whole = x + y + z,
+    sum = a + b + c,
+    total = lcm(whole, sum) * int(rng, 4, 14) * 10;
+  const due = (total * x) / whole,
+    paid = (total * a) / sum;
+  return examCase(
+    26,
+    "RAP4-CP-005",
+    "WRONG_DISTRIBUTION",
+    { a, b, c, total },
+    T3(
+      `A prize of ₹${total} was to be divided among A, B and C in the ratio 1/${a} : 1/${b} : 1/${c}. By mistake it was divided in the ratio ${a}:${b}:${c}. How many rupees less than the correct share did A receive?`,
+      `₹${total} का इनाम A, B और C में 1/${a} : 1/${b} : 1/${c} के अनुपात में बाँटना था। गलती से रकम ${a}:${b}:${c} के अनुपात में बाँट दी गई। A को अपने सही हिस्से से कितने रुपये कम मिले?`,
+      `₹${total} ਦਾ ਇਨਾਮ A, B ਅਤੇ C ਵਿੱਚ 1/${a} : 1/${b} : 1/${c} ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਵੰਡਣਾ ਸੀ। ਗ਼ਲਤੀ ਨਾਲ ਰਕਮ ${a}:${b}:${c} ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਵੰਡ ਦਿੱਤੀ ਗਈ। A ਨੂੰ ਆਪਣੇ ਸਹੀ ਹਿੱਸੇ ਨਾਲੋਂ ਕਿੰਨੇ ਰੁਪਏ ਘੱਟ ਮਿਲੇ?`,
+    ),
+    due - paid,
+    [
+      due,
+      paid,
+      (total * c) / sum - (total * z) / whole,
+      total / whole,
+      total / sum,
+    ].map(String),
+    [
+      T3(
+        `Multiply all three fractions by ${lcm(lcm(a, b), c)} to get the intended shares in whole parts.`,
+        `तीनों भिन्नों को ${lcm(lcm(a, b), c)} से गुणा करके सही अनुपात पूर्ण संख्याओं में लिखें।`,
+        `ਤਿੰਨਾਂ ਭਿੰਨਾਂ ਨੂੰ ${lcm(lcm(a, b), c)} ਨਾਲ ਗੁਣਾ ਕਰਕੇ ਸਹੀ ਅਨੁਪਾਤ ਪੂਰੇ ਅੰਕਾਂ ਵਿੱਚ ਲਿਖੋ।`,
+      ),
+      `\\frac{1}{${a}}:\\frac{1}{${b}}:\\frac{1}{${c}}=${x}:${y}:${z}`,
+      T3(
+        "Calculate A’s correct share and the amount actually paid, in that order.",
+        "पहले A का सही हिस्सा और फिर मिली हुई रकम निकालें।",
+        "ਪਹਿਲਾਂ A ਦਾ ਸਹੀ ਹਿੱਸਾ ਤੇ ਫਿਰ ਮਿਲੀ ਰਕਮ ਕੱਢੋ।",
+      ),
+      `${total}\\times\\frac{${x}}{${whole}}=${due},\\quad ${total}\\times\\frac{${a}}{${sum}}=${paid}`,
+      T3(
+        "Subtract what A received from what A was owed.",
+        "सही हिस्से में से मिली रकम घटाएँ।",
+        "ਸਹੀ ਹਿੱਸੇ ਵਿੱਚੋਂ ਮਿਲੀ ਰਕਮ ਘਟਾਓ।",
+      ),
+      `${due}-${paid}=${due - paid}`,
+    ],
+  );
+}
+
 /* ---------------- public API ---------------- */
 
 const BUILDERS: Readonly<Record<string, (rng: Rng) => Rap004Case>> = {
@@ -752,6 +1002,8 @@ const BUILDERS: Readonly<Record<string, (rng: Rng) => Rap004Case>> = {
   "RAP4-QL-009": ql009, "RAP4-QL-010": ql010, "RAP4-QL-011": ql011, "RAP4-QL-012": ql012,
   "RAP4-QL-013": ql013, "RAP4-QL-014": ql014, "RAP4-QL-015": ql015, "RAP4-QL-016": ql016,
   "RAP4-QL-017": ql017, "RAP4-QL-018": ql018,
+  "RAP4-QL-022": ql022, "RAP4-QL-023": ql023, "RAP4-QL-024": ql024,
+  "RAP4-QL-025": ql025, "RAP4-QL-026": ql026,
   "RAP4-QL-019": ql019, "RAP4-QL-020": ql020, "RAP4-QL-021": ql021,
 };
 

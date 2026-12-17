@@ -11,6 +11,12 @@ export function wholeStock({ variables: v }: Rap003Parameters) {
 }
 
 const frac = (a:number,b:number) => `\\frac{${a}}{${b}}`;
+function exact(a:number,b:number):string{
+  const gcd=(x:number,y:number):number=>y?gcd(y,x%y):x;
+  if(a%b===0)return String(a/b);
+  const d=gcd(a,b);
+  return frac(a/d,b/d);
+}
 const rounded = (n:number) => Number(n.toFixed(8));
 
 export function replacementSteps(p:Rap003Parameters, answer:string) {
@@ -26,12 +32,12 @@ export function replacementSteps(p:Rap003Parameters, answer:string) {
   if (p.taskKind==="replacementRemovedVolumeFromFinalRatio") {
     step(t("Use the final ratio to find the fraction of the tank filled with milk.",
       "अंतिम अनुपात से पता करें कि टंकी का कितना भाग दूध है।","ਅੰਤਿਮ ਅਨੁਪਾਤ ਤੋਂ ਪਤਾ ਕਰੋ ਕਿ ਟੈਂਕੀ ਦਾ ਕਿੰਨਾ ਹਿੱਸਾ ਦੁੱਧ ਹੈ।"),
-      `\\frac{${a}}{${a}+${b}}=${a/(a+b)}`);
+      `\\frac{${a}}{${a}+${b}}=${exact(a,a+b)}`);
     const keep=rounded((a/(a+b))**(1/n));
     step(t("The same fraction of milk remains each time. Find the number that gives this fraction when multiplied by itself.",
       "हर बार दूध का एक ही अंश बचता है। वह संख्या ढूँढें जिसे उसी से गुणा करने पर ऊपर वाला अंश मिलता है।",
       "ਹਰ ਵਾਰ ਦੁੱਧ ਦਾ ਓਨਾ ਹੀ ਹਿੱਸਾ ਬਚਦਾ ਹੈ। ਉਹ ਸੰਖਿਆ ਲੱਭੋ ਜਿਸ ਨੂੰ ਆਪਣੇ ਆਪ ਨਾਲ ਗੁਣਾ ਕਰਨ ’ਤੇ ਉੱਪਰ ਵਾਲਾ ਹਿੱਸਾ ਮਿਲਦਾ ਹੈ।"),
-      `${keep}\\times ${keep}=${a/(a+b)}`);
+      `${keep}\\times ${keep}=${exact(a,a+b)}`);
     step(t("Subtract the fraction kept from 1 and multiply by the full volume.",
       "बचे हुए अंश को 1 से घटाकर कुल मात्रा से गुणा करें।","ਬਚੇ ਹਿੱਸੇ ਨੂੰ 1 ਵਿੱਚੋਂ ਘਟਾ ਕੇ ਕੁੱਲ ਮਾਤਰਾ ਨਾਲ ਗੁਣਾ ਕਰੋ।"),
       `${total}\\times(1-${keep})=${answer}`);
@@ -65,12 +71,12 @@ export function replacementSteps(p:Rap003Parameters, answer:string) {
     step(t("The first number in the final ratio counts the original liquid. Divide it by all the parts.",
       "अंतिम अनुपात में पहली संख्या मूल तरल के हिस्से बताती है। इसे कुल हिस्सों से भाग दें।",
       "ਅੰਤਿਮ ਅਨੁਪਾਤ ਵਿੱਚ ਪਹਿਲੀ ਸੰਖਿਆ ਪਹਿਲੇ ਤਰਲ ਦੇ ਹਿੱਸੇ ਦੱਸਦੀ ਹੈ। ਇਸ ਨੂੰ ਕੁੱਲ ਹਿੱਸਿਆਂ ਨਾਲ ਭਾਗ ਦਿਓ।"),
-      `\\frac{${a}}{${a}+${b}}=${a/(a+b)}`);
+      `\\frac{${a}}{${a}+${b}}=${exact(a,a+b)}`);
     for(let i=1;i<=n;i++){
       step(t(`After round ${i}, multiply the previous fraction by the fraction kept.`,
         `चरण ${i} में पहले वाले अंश को एक बार में बचने वाले अंश से गुणा करें।`,
         `ਵਾਰ ${i} ਵਿੱਚ ਪਹਿਲਾਂ ਵਾਲੇ ਹਿੱਸੇ ਨੂੰ ਇੱਕ ਵਾਰ ਵਿੱਚ ਬਚਣ ਵਾਲੇ ਹਿੱਸੇ ਨਾਲ ਗੁਣਾ ਕਰੋ।`),
-        `${rounded((left/total)**(i-1))}\\times ${frac(left,total)}=${rounded((left/total)**i)}`);
+        `${exact(left**(i-1),total**(i-1))}\\times ${frac(left,total)}=${exact(left**i,total**i)}`);
     }
     lines.push(t(`This matches the required fraction after ${answer} rounds.`,`दिया गया अंश ${answer} बार में मिलता है।`,`ਦਿੱਤਾ ਹੋਇਆ ਹਿੱਸਾ ${answer} ਵਾਰ ਵਿੱਚ ਮਿਲਦਾ ਹੈ।`));
   } else if (p.taskKind==="replacementFinalRatio" || p.taskKind==="replacementFinalAfterFractionRemoval") {
@@ -86,15 +92,18 @@ export function replacementSteps(p:Rap003Parameters, answer:string) {
   } else {
     const percent=p.taskKind==="replacementOriginalPercentRemaining";
     const water=p.taskKind==="replacementAddedLiquidQuantity";
-    let amount=percent?100:total;
+    let amount=percent?100:total, numerator=amount, denominator=1;
     for(let i=1;i<=n;i++){
       const keep=i===2 && v.removedVolumeB!==undefined ? total-Number(v.removedVolumeB) : left;
-      const next=rounded(amount*keep/total);
+      const previous=exact(numerator,denominator);
+      numerator*=keep;
+      denominator*=total;
+      const next=numerator/denominator;
       const final=i===n && !water;
       step(t(`Round ${i}. Multiply the original ${stock?"stock":"amount"} still present by the fraction kept this time.`,
         `चरण ${i}। अब तक बची मूल मात्रा को इस बार बचने वाले अंश से गुणा करें।`,
         `ਵਾਰ ${i}। ਹੁਣ ਤੱਕ ਬਚੀ ਪਹਿਲੀ ਮਾਤਰਾ ਨੂੰ ਇਸ ਵਾਰ ਬਚਣ ਵਾਲੇ ਹਿੱਸੇ ਨਾਲ ਗੁਣਾ ਕਰੋ।`),
-        `${amount}\\times ${frac(keep,total)}${final && next!==Number(answer)?"\\approx ":"="}${final?answer:next}${percent?"\\%":""}`);
+        `${previous}\\times ${frac(keep,total)}${final && next!==Number(answer)?"\\approx ":"="}${final?answer:exact(numerator,denominator)}${percent?"\\%":""}`);
       amount=next;
     }
     if (water) step(t("Subtract the milk left from the full volume to find the water.",

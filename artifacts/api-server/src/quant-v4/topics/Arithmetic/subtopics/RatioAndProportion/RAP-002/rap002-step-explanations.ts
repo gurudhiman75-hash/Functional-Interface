@@ -136,7 +136,7 @@ function joinRatios(c: Ctx, links: [string, number, number][]) {
   for (const [next, x, y] of links.slice(1)) {
     const shared = next[0]!, last = values.at(-1)!, common = lcm(last, x);
     lines.push(last === x
-      ? c.t(`${shared} already has ${last} parts in both ratios. Write it only once when joining them.`,
+      ? c.t(`${shared} already has ${last} ${last===1?"part":"parts"} in both ratios. Write it only once when joining them.`,
           `दोनों अनुपातों में ${shared} के ${last} भाग हैं। इन्हें मिलाते समय ${shared} को एक ही बार लिखें।`,
           `ਦੋਵਾਂ ਅਨੁਪਾਤਾਂ ਵਿੱਚ ${shared} ਦੇ ${last} ਹਿੱਸੇ ਹਨ। ਇਨ੍ਹਾਂ ਨੂੰ ਮਿਲਾਉਣ ਵੇਲੇ ${shared} ਨੂੰ ਇੱਕੋ ਵਾਰ ਲਿਖੋ।`)
       : c.t(`${shared} represents the same amount in ${names} and ${next}. The smallest multiple of both ${last} and ${x} is ${common}, so use ${common} parts for ${shared} in both ratios.`,
@@ -439,9 +439,9 @@ function partition(c: Ctx): string[] | null {
   if (kind === "conditionalDistribution" && (qlNumber === 503 || qlNumber === 504) && c.has("thresholdValue")) {
     lines.push(M(`${branchShare}${qlNumber === 503 ? ">" : "\\ge "}${c.num("thresholdValue")}`));
     lines.push(c.t(
-      `The share of ${branchName} is ${fmt(branchShare)}, which meets the condition about ${fmt(c.num("thresholdValue"))}, so it is divided further.`,
-      `${branchName} का हिस्सा ${fmt(branchShare)} है, जो ${fmt(c.num("thresholdValue"))} वाली शर्त को पूरा करता है, इसलिए इसे आगे बांटा जाता है।`,
-      `${branchName} ਦਾ ਹਿੱਸਾ ${fmt(branchShare)} ਹੈ, ਜੋ ${fmt(c.num("thresholdValue"))} ਵਾਲੀ ਸ਼ਰਤ ਪੂਰੀ ਕਰਦਾ ਹੈ, ਇਸ ਲਈ ਇਸਨੂੰ ਅੱਗੇ ਵੰਡਿਆ ਜਾਂਦਾ ਹੈ।`,
+      `The grant for ${branchName} meets the condition, so divide it between C and D.`,
+      `${branchName} को मिली राशि शर्त पूरी करती है। इसे C और D में बाँटें।`,
+      `${branchName} ਨੂੰ ਮਿਲੀ ਰਕਮ ਸ਼ਰਤ ਪੂਰੀ ਕਰਦੀ ਹੈ। ਇਸ ਨੂੰ C ਅਤੇ D ਵਿੱਚ ਵੰਡੋ।`,
     ));
   }
   lines.push(
@@ -496,7 +496,7 @@ function inverse(c: Ctx): string[] | null {
     return [
       c.t(`Whole work = ${bw} × ${bd} = ${whole} worker-days.`, `पूरा काम = ${bw} × ${bd} = ${whole} कामगार-दिन।`, `ਪੂਰਾ ਕੰਮ = ${bw} × ${bd} = ${whole} ਮਜ਼ਦੂਰ-ਦਿਨ।`),
       c.t(`Work to be done = ${wn}/${wdn} of ${whole} = ${fmt(part)} worker-days.`, `करने वाला काम = ${whole} का ${wn}/${wdn} = ${fmt(part)} कामगार-दिन।`, `ਕਰਨ ਵਾਲਾ ਕੰਮ = ${whole} ਦਾ ${wn}/${wdn} = ${fmt(part)} ਮਜ਼ਦੂਰ-ਦਿਨ।`),
-      c.t(`Workers needed = ${fmt(part)} ÷ ${td} days.`, `आवश्यक कामगार = ${fmt(part)} ÷ ${td} दिन।`, `ਲੋੜੀਂਦੇ ਮਜ਼ਦੂਰ = ${fmt(part)} ÷ ${td} ਦਿਨ।`),
+      c.t(`Each worker can put in ${td} days. Divide the required worker-days by ${td}.`, `हर कामगार ${td} दिन काम करेगा। इसलिए कुल श्रम-दिवसों को ${td} से भाग दें।`, `ਹਰ ਮਜ਼ਦੂਰ ${td} ਦਿਨ ਕੰਮ ਕਰੇਗਾ। ਇਸ ਲਈ ਕੁੱਲ ਦਿਹਾੜੀਆਂ ਨੂੰ ${td} ਨਾਲ ਭਾਗ ਦਿਓ।`),
       M(`${fmt(part)}\\div${td}=${fmt(result)}`),
       c.t(`So ${fmt(result)} workers are needed.`, `इसलिए ${fmt(result)} कामगार चाहिए।`, `ਇਸ ਲਈ ${fmt(result)} ਮਜ਼ਦੂਰ ਚਾਹੀਦੇ ਹਨ।`),
     ];

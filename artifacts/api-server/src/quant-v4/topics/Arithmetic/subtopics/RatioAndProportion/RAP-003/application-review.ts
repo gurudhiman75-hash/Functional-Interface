@@ -75,6 +75,12 @@ function replacement(p: Rap003Parameters) {
 
 export function reviewStem(p: Rap003Parameters, source: string) {
   const t = local(p), v = p.variables, id = Number(p.questionLanguageId.slice(7));
+  if(id>=911&&id<=914&&p.language==="en")return `The present ages of ${v.personA} and ${v.personB} are in the ratio ${v.ratioA}:${v.ratioB}. ${id<913?`In ${v.shiftYears} years, the ratio will be ${v.futureRatioA}:${v.futureRatioB}.`:`${v.shiftYears} years ago, the ratio was ${v.pastRatioA}:${v.pastRatioB}.`} How old is ${v.targetPerson} now?`;
+  if(id===915&&p.language==="en")return source.replace(/^Father is/,"A father is").replace(" and son is"," and his son is");
+  if(id===1602&&v.solidName==="spheres"||id===1605&&v.shapeName==="spheres"){
+    const ratio=`${v.sideRatioA??v.radiusRatioA}:${v.sideRatioB??v.radiusRatioB}`;
+    return t(`The radii of two spheres are in the ratio ${ratio}. What is the ratio of their ${id===1602?"volumes":"surface areas"}?`,`दो गोलों की त्रिज्याओं का अनुपात ${ratio} है। उनके ${id===1602?"आयतनों":"पृष्ठीय क्षेत्रफलों"} का अनुपात क्या है?`,`ਦੋ ਗੋਲਿਆਂ ਦੇ ਅਰਧ ਵਿਆਸਾਂ ਦਾ ਅਨੁਪਾਤ ${ratio} ਹੈ। ਉਨ੍ਹਾਂ ਦੇ ${id===1602?"ਆਇਤਨਾਂ":"ਸਤ੍ਹਾ ਖੇਤਰਫਲਾਂ"} ਦਾ ਅਨੁਪਾਤ ਕੀ ਹੈ?`);
+  }
   if (p.canonicalProblemId === "RAP-CP-013") return source;
   if (id===1610) return t(
     `Two circular gardens have areas in the ratio ${v.areaRatioA}:${v.areaRatioB}. What is the ratio of their radii?`,
@@ -313,6 +319,45 @@ export function reviewSteps(p: Rap003Parameters, solver: Rap003SolverResult, lin
   const t = local(p), v = p.variables, id = Number(p.questionLanguageId.slice(7));
   const answer = String(solver.answerValue).replaceAll("$$","");
   const step = (why: string, calculation: string) => `${why}\n\n$$\\Rightarrow ${calculation}$$`;
+  if(id===1524){
+    const n=Number(v.totalVoters),valid=Number(v.totalValidVotes),percent=Number(v.validPercent);
+    const cast=valid*100/percent;
+    return [
+      step(t("The valid votes are a percentage of all votes cast. Work back to the number cast.","वैध मत डाले गए मतों का एक प्रतिशत हैं। पहले कुल डाले गए मत निकालें।","ਜਾਇਜ਼ ਵੋਟਾਂ ਪਈਆਂ ਵੋਟਾਂ ਦਾ ਇੱਕ ਪ੍ਰਤੀਸ਼ਤ ਹਨ। ਪਹਿਲਾਂ ਕੁੱਲ ਪਈਆਂ ਵੋਟਾਂ ਕੱਢੋ।"),`${valid}\\times\\frac{100}{${percent}}=${cast}`),
+      step(t("For turnout, compare the votes cast with all registered voters.","मतदान प्रतिशत के लिए डाले गए मतों की तुलना सभी पंजीकृत मतदाताओं से करें।","ਮਤਦਾਨ ਦੀ ਪ੍ਰਤੀਸ਼ਤਤਾ ਲਈ ਪਈਆਂ ਵੋਟਾਂ ਦੀ ਤੁਲਨਾ ਸਾਰੇ ਦਰਜ ਵੋਟਰਾਂ ਨਾਲ ਕਰੋ।"),`\\frac{${cast}}{${n}}\\times 100=${answer}\\%`)
+    ];
+  }
+  if ([1513,1514].includes(id)) {
+    const n=Number(v.totalValidVotes),margin=Number(v.winningMargin),lower=(n-margin)/2;
+    return [
+      step(t("Set aside the winning margin. Both candidates now have the same number of votes.","जीत का अंतर हटा दें। अब दोनों उम्मीदवारों के मत बराबर हैं।","ਜਿੱਤ ਦਾ ਫ਼ਰਕ ਕੱਢ ਦਿਓ। ਹੁਣ ਦੋਵਾਂ ਉਮੀਦਵਾਰਾਂ ਦੀਆਂ ਵੋਟਾਂ ਬਰਾਬਰ ਹਨ।"),`${n}-${margin}=${n-margin}`),
+      step(t("Half the remaining votes belong to the runner-up.","बचे हुए मतों में से आधे हारने वाले उम्मीदवार के हैं।","ਬਾਕੀ ਵੋਟਾਂ ਵਿੱਚੋਂ ਅੱਧੀਆਂ ਹਾਰਨ ਵਾਲੇ ਉਮੀਦਵਾਰ ਦੀਆਂ ਹਨ।"),`${n-margin}\\div 2=${lower}`),
+      ...(id===1513?[step(t("Add the margin back to get the winner’s votes.","विजेता के मत निकालने के लिए जीत का अंतर वापस जोड़ें।","ਜੇਤੂ ਦੀਆਂ ਵੋਟਾਂ ਪਤਾ ਕਰਨ ਲਈ ਜਿੱਤ ਦਾ ਫ਼ਰਕ ਮੁੜ ਜੋੜੋ।"),`${lower}+${margin}=${lower+margin}`)]:[])
+    ];
+  }
+  if (id===1518){
+    const n=Number(v.totalValidVotes),a=100+Number(v.morePercent);
+    return [
+      step(t(`For every 100 votes for ${v.candidateB}, how many went to ${v.candidateA}?`,"B को मिले हर 100 मतों पर A को कितने मत मिले?","B ਨੂੰ ਮਿਲੀਆਂ ਹਰ 100 ਵੋਟਾਂ ਪਿੱਛੇ A ਨੂੰ ਕਿੰਨੀਆਂ ਵੋਟਾਂ ਮਿਲੀਆਂ?"),`100+${v.morePercent}=${a}`),
+      step(t("Add both shares to find the total number of parts.","कुल भाग निकालने के लिए दोनों हिस्से जोड़ें।","ਕੁੱਲ ਹਿੱਸੇ ਕੱਢਣ ਲਈ ਦੋਵੇਂ ਹਿੱਸੇ ਜੋੜੋ।"),`${a}+100=${a+100}`),
+      step(t(`${v.candidateA} received ${a} of these parts.`,`A को इनमें से ${a} भाग मिले।`,`A ਨੂੰ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ${a} ਹਿੱਸੇ ਮਿਲੇ।`),`${n}\\times\\frac{${a}}{${a+100}}=${answer}`)
+    ];
+  }
+  if([1305,1306,1313].includes(id)){
+    const a=Number(v.speedA),b=Number(v.speedB),gap=Number(v.leadDistance);
+    const gcd=(x:number,y:number):number=>y?gcd(y,x%y):x;
+    const factor=gcd((a-b)*5,18);
+    const speed=factor===18?String((a-b)*5/18):`\\frac{${(a-b)*5/factor}}{${18/factor}}`;
+    if(a>b&&Number(answer)*(a-b)*5===gap*18)return [
+      step(t("Both travel in the same direction. Subtract the speeds to find how fast A closes the gap.","दोनों एक ही दिशा में चल रहे हैं। चालों का अंतर बताता है कि A कितनी तेज़ी से दूरी कम करता है।","ਦੋਵੇਂ ਇੱਕੋ ਦਿਸ਼ਾ ਵਿੱਚ ਜਾ ਰਹੇ ਹਨ। ਚਾਲਾਂ ਦਾ ਫ਼ਰਕ ਦੱਸਦਾ ਹੈ ਕਿ A ਕਿੰਨੀ ਤੇਜ਼ੀ ਨਾਲ ਦੂਰੀ ਘਟਾਉਂਦਾ ਹੈ।"),`${a}-${b}=${a-b}`),
+      step(t("The gap is in metres, so convert kilometres per hour to metres per second.","दूरी मीटर में है। इसलिए चाल को किमी प्रति घंटे से मीटर प्रति सेकंड में बदलें।","ਦੂਰੀ ਮੀਟਰਾਂ ਵਿੱਚ ਹੈ। ਇਸ ਲਈ ਚਾਲ ਨੂੰ ਕਿਲੋਮੀਟਰ ਪ੍ਰਤੀ ਘੰਟਾ ਤੋਂ ਮੀਟਰ ਪ੍ਰਤੀ ਸਕਿੰਟ ਵਿੱਚ ਬਦਲੋ।"),`${a-b}\\times\\frac{5}{18}=${speed}`),
+      step(t("Divide the gap by the distance A gains each second to get the time in seconds.","दूरी को हर सेकंड कम होने वाली दूरी से भाग देने पर समय सेकंड में मिलेगा।","ਦੂਰੀ ਨੂੰ ਹਰ ਸਕਿੰਟ ਘਟਦੀ ਦੂਰੀ ਨਾਲ ਭਾਗ ਦੇਣ ’ਤੇ ਸਮਾਂ ਸਕਿੰਟਾਂ ਵਿੱਚ ਮਿਲੇਗਾ।"),`${gap}\\div ${speed}=${answer}`)
+    ];
+  }
+  if((id===1602&&v.solidName==="spheres")||(id===1605&&v.shapeName==="spheres")){
+    const a=Number(v.sideRatioA??v.radiusRatioA),b=Number(v.sideRatioB??v.radiusRatioB),power=id===1602?3:2;
+    return [step(power===3?t("The volume of a sphere is proportional to the cube of its radius.","गोले का आयतन उसकी त्रिज्या के घन के समानुपाती होता है।","ਗੋਲੇ ਦਾ ਆਇਤਨ ਉਸ ਦੇ ਅਰਧ ਵਿਆਸ ਦੇ ਘਣ ਦੇ ਸਿੱਧੇ ਅਨੁਪਾਤ ਵਿੱਚ ਹੁੰਦਾ ਹੈ।"):t("A sphere’s surface area is proportional to the square of its radius.","गोले का पृष्ठीय क्षेत्रफल उसकी त्रिज्या के वर्ग के समानुपाती होता है।","ਗੋਲੇ ਦਾ ਸਤ੍ਹਾ ਖੇਤਰਫਲ ਉਸ ਦੇ ਅਰਧ ਵਿਆਸ ਦੇ ਵਰਗ ਦੇ ਸਿੱਧੇ ਅਨੁਪਾਤ ਵਿੱਚ ਹੁੰਦਾ ਹੈ।"),`${a}^${power}:${b}^${power}=${answer}`)];
+  }
   if (p.canonicalProblemId==="RAP-CP-017") return replacementSteps(p,answer);
   if (id===1416) {
     const parts=Number(v.ratioA)+Number(v.ratioB)+Number(v.ratioC), group=Number(v.totalPopulation)*Number(v.ratioA)/parts;
