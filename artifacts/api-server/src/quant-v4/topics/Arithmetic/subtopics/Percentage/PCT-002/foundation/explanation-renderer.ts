@@ -839,11 +839,11 @@ export function renderPct002Explanation(parameters: Pct002Parameters, solver: Pc
         lines.push(
           ...(localizedLines ?? [
         ...sentenceWithMath(
-          `The full ${quantityName(wholeLabel)} represents 100%.`,
+          `The total of ${displayValue(parameters, totalValue)} represents 100%.`,
           `100\\%\\rightarrow ${displayValue(parameters, totalValue)}`,
         ),
         ...sentenceWithMath(
-          `So the value corresponding to 1% is obtained by dividing ${displayValue(parameters, totalValue)} by 100.`,
+          `Divide ${displayValue(parameters, totalValue)} by 100 to find the value of one percent.`,
           `1\\%\\longrightarrow \\frac{${formatNumber(totalValue)}}{100}=${formatNumber(onePercentValue)}`,
         ),
         ...sentenceWithMath(
@@ -912,11 +912,11 @@ export function renderPct002Explanation(parameters: Pct002Parameters, solver: Pc
         lines.push(
           ...(localizedLines ?? [
         ...sentenceWithMath(
-          `The full ${quantityName(wholeLabel)} represents 100%.`,
+          `Start with the full amount, ${displayValue(parameters, totalValue)}. It represents 100%.`,
           `100\\%\\rightarrow ${displayValue(parameters, totalValue)}`,
         ),
         ...sentenceWithMath(
-          `So the value corresponding to 1% is obtained by dividing ${displayValue(parameters, totalValue)} by 100.`,
+          `Each of the 100 equal parts is worth ${formatNumber(onePercentValue)}.`,
           `1\\%\\longrightarrow \\frac{${formatNumber(totalValue)}}{100}=${formatNumber(onePercentValue)}`,
         ),
         ...sentenceWithMath(

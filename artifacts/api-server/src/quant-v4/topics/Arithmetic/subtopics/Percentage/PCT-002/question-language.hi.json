@@ -450,7 +450,7 @@
   "PCT-CP-008": {
     "families": {
       "PCT-QL-015": {
-        "template": "{totalValue} {wholeLabel} के एक समूह में {targetRate}% {targetLabel}, {otherRate}% {otherLabel} और {thirdRate}% {thirdLabel} हैं। {targetLabel} की संख्या ज्ञात कीजिए।",
+        "template": "एक कारखाने में {totalValue} {wholeLabel} बनीं। इनमें {targetRate}% {targetLabel}, {otherRate}% {otherLabel} और {thirdRate}% {thirdLabel} हैं। पहली श्रेणी में कितनी इकाइयाँ हैं?",
         "difficulty": "Medium"
       },
       "PCT-QL-016": {
@@ -590,7 +590,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-049": {
-        "template": "एक जिले में {totalValue} {wholeLabel} हैं। यदि {rate1}% {otherLabel}, {rate2}% {thirdLabel} और {targetRate}% {targetLabel} हैं, तो {targetLabel} की संख्या ज्ञात कीजिए।",
+        "template": "एक जिले की {wholeLabel} {totalValue} है। इनमें {rate1}% वयस्क {otherLabel}, {rate2}% वयस्क {thirdLabel} और {targetRate}% {targetLabel} हैं। जिले में कितने बच्चे हैं?",
         "difficulty": "Medium"
       },
       "PCT-QL-050": {

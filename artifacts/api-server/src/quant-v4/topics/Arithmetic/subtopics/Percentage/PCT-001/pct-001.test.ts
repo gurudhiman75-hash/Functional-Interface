@@ -131,7 +131,7 @@ for (const difficulty of ["Easy", "Medium", "Hard"]) assert.equal(seenDifficulty
 
 const duplicateCount = [...seenQuestions.values()].reduce((sum, count) => sum + Math.max(0, count - 1), 0);
 const duplicateRate = duplicateCount / 1000;
-assert.ok(duplicateRate < 0.15, `Duplicate rate too high: ${duplicateRate}`);
+assert.ok(duplicateRate < 0.10, `Duplicate rate too high: ${duplicateRate}`);
 
 const localizedCpIds = cpIds.filter(
   (cpId) =>
@@ -178,8 +178,6 @@ assert.equal(audit.renderFailures, 0);
 assert.equal(audit.solverFailures, 0);
 assert.equal(audit.unusedEsIds.length, 0);
 
-console.log(`PCT-001 multilingual completion test passed. Duplicate rate: ${(duplicateRate * 100).toFixed(2)}%.`);
-
 // A narrow set of outputs can pass the chapter-wide duplication check.
 const winnerRates = new Set<number>();
 for (let i = 0; i < 48; i++) {
@@ -198,6 +196,19 @@ for (let i = 0; i < 48; i++) {
   const winningVotes = validVotes * Number(rate2) / 100;
   assert(Number.isInteger(validVotes) && Number.isInteger(winningVotes));
   assert.equal(2 * winningVotes - validVotes, Number(voteDifference));
+  for (const id of ["241", "441"]) {
+    const group = sample("PCT-CP-005", id);
+    const size = Number(group.solver.numericAnswer);
+    assert(Number.isInteger(size) && size >= 20 && size <= 60);
+    assert.equal(size * (100 - Number(group.parameters.variables.rate1)), 100 * Number(group.parameters.variables.value));
+  }
+  for (const id of ["024", "124", "224", "424"]) {
+    const growth = sample("PCT-CP-003", id);
+    const { initialValue, percentageRate } = growth.parameters.variables;
+    const firstYear = Number(initialValue) * (100 + Number(percentageRate)) / 100;
+    assert(Number.isInteger(firstYear));
+    assert.equal(firstYear * (100 + Number(percentageRate)), 100 * Number(growth.solver.numericAnswer));
+  }
   const days = sample("PCT-CP-001", "1704").parameters.variables;
   assert(Number(days.baseValue) <= 250 && Number(days.value) <= Number(days.baseValue));
   const students = sample("PCT-CP-001", "602");
@@ -208,3 +219,5 @@ for (let i = 0; i < 48; i++) {
   assert(Number.isInteger(marks.solver.numericAnswer));
 }
 assert(winnerRates.size >= 6, "Too few distinct winning shares");
+
+console.log(`PCT-001 multilingual completion test passed. Duplicate rate: ${(duplicateRate * 100).toFixed(2)}%.`);

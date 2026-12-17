@@ -1882,7 +1882,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-462": {
-        "template": "{subjectA} ਦੇ ਅੰਕ {baseValue1} ਅੰਕਾਂ ਦੇ {rate1}% ਹਨ, ਜਦਕਿ {subjectB} ਦੇ ਅੰਕ {baseValue2} ਅੰਕਾਂ ਦੇ {rate2}% ਹਨ। ਕਿਸ ਦੇ ਅਸਲ ਅੰਕ ਵੱਧ ਹਨ, ਅਤੇ ਕਿੰਨੀ ਵੱਧ?",
+        "template": "{subjectA} ਦੇ ਅੰਕ {baseValue1} ਅੰਕਾਂ ਦੇ {rate1}% ਹਨ, ਜਦਕਿ {subjectB} ਦੇ ਅੰਕ {baseValue2} ਅੰਕਾਂ ਦੇ {rate2}% ਹਨ। ਦੋਵਾਂ ਦੇ ਪ੍ਰਾਪਤ ਅੰਕਾਂ ਵਿੱਚ ਕਿੰਨਾ ਫ਼ਰਕ ਹੈ?",
         "difficulty": "Medium"
       },
       "PCT-QL-463": {
@@ -1890,7 +1890,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-464": {
-        "template": "{subjectA} ਦਾ ਉਤਪਾਦਨ {baseValue1} ਇਕਾਈਆਂ ਦਾ {rate1}% ਹੈ, ਜਦਕਿ {subjectB} ਦਾ ਉਤਪਾਦਨ {baseValue2} ਇਕਾਈਆਂ ਦਾ {rate2}% ਹੈ। ਕਿਸ ਦਾ ਅਸਲ ਉਤਪਾਦਨ ਵੱਧ ਹੈ, ਅਤੇ ਕਿੰਨੀ ਵੱਧ?",
+        "template": "{subjectA} ਦਾ ਉਤਪਾਦਨ {baseValue1} ਇਕਾਈਆਂ ਦਾ {rate1}% ਹੈ, ਜਦਕਿ {subjectB} ਦਾ ਉਤਪਾਦਨ {baseValue2} ਇਕਾਈਆਂ ਦਾ {rate2}% ਹੈ। ਦੋਵਾਂ ਦੇ ਉਤਪਾਦਨ ਵਿੱਚ ਕਿੰਨੀਆਂ ਇਕਾਈਆਂ ਦਾ ਫ਼ਰਕ ਹੈ?",
         "difficulty": "Medium"
       },
       "PCT-QL-465": {
@@ -1898,7 +1898,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-466": {
-        "template": "{subjectA} ਦੀ ਵਿਕਰੀ ₹{baseValue1} ਦਾ {rate1}% ਹੈ, ਜਦਕਿ {subjectB} ਦੀ ਵਿਕਰੀ ₹{baseValue2} ਦਾ {rate2}% ਹੈ। ਕਿਸ ਦੀ ਅਸਲ ਵਿਕਰੀ ਵੱਧ ਹੈ, ਅਤੇ ਕਿੰਨੀ ਵੱਧ?",
+        "template": "{subjectA} ਦੀ ਵਿਕਰੀ ₹{baseValue1} ਦਾ {rate1}% ਹੈ, ਜਦਕਿ {subjectB} ਦੀ ਵਿਕਰੀ ₹{baseValue2} ਦਾ {rate2}% ਹੈ। ਦੋਵਾਂ ਦੁਕਾਨਾਂ ਦੀ ਵਿਕਰੀ ਵਿੱਚ ਕਿੰਨੇ ਰੁਪਏ ਦਾ ਫ਼ਰਕ ਹੈ?",
         "difficulty": "Medium"
       },
       "PCT-QL-467": {
@@ -1906,7 +1906,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-468": {
-        "template": "{subjectA} ਦੀ ਵਿਕਰੀ {baseValue1} ਵਸਤਾਂ ਦਾ {rate1}% ਹੈ, ਜਦਕਿ {subjectB} ਦੀ ਵਿਕਰੀ {baseValue2} ਵਸਤਾਂ ਦਾ {rate2}% ਹੈ। ਕਿਸ ਦੀ ਅਸਲ ਵਿਕੀਆਂ ਵਸਤਾਂ ਦੀ ਗਿਣਤੀ ਵੱਧ ਹੈ, ਅਤੇ ਕਿੰਨੀ ਵੱਧ?",
+        "template": "{subjectA} ਦੀ ਵਿਕਰੀ {baseValue1} ਵਸਤਾਂ ਦਾ {rate1}% ਹੈ, ਜਦਕਿ {subjectB} ਦੀ ਵਿਕਰੀ {baseValue2} ਵਸਤਾਂ ਦਾ {rate2}% ਹੈ। ਦੋਵਾਂ ਗੋਦਾਮਾਂ ਤੋਂ ਵੇਚੀਆਂ ਵਸਤਾਂ ਦੀ ਗਿਣਤੀ ਵਿੱਚ ਕਿੰਨਾ ਫ਼ਰਕ ਹੈ?",
         "difficulty": "Medium"
       },
       "PCT-QL-469": {

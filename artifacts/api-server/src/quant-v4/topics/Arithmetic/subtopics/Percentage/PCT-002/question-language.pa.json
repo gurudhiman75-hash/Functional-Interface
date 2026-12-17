@@ -450,7 +450,7 @@
   "PCT-CP-008": {
     "families": {
       "PCT-QL-015": {
-        "template": "{totalValue} {wholeLabel} ਦੇ ਇੱਕ ਸਮੂਹ ਵਿੱਚ {targetRate}% {targetLabel}, {otherRate}% {otherLabel} ਅਤੇ {thirdRate}% {thirdLabel} ਹਨ। {targetLabel} ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਫੈਕਟਰੀ ਵਿੱਚ {totalValue} {wholeLabel} ਬਣੀਆਂ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ {targetRate}% {targetLabel}, {otherRate}% {otherLabel} ਅਤੇ {thirdRate}% {thirdLabel} ਹਨ। ਪਹਿਲੀ ਸ਼੍ਰੇਣੀ ਵਿੱਚ ਕਿੰਨੀਆਂ ਇਕਾਈਆਂ ਹਨ?",
         "difficulty": "Medium"
       },
       "PCT-QL-016": {
@@ -590,7 +590,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-049": {
-        "template": "ਇੱਕ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ {totalValue} {wholeLabel} ਹਨ। ਜੇ {rate1}% {otherLabel}, {rate2}% {thirdLabel} ਅਤੇ {targetRate}% {targetLabel} ਹਨ, ਤਾਂ {targetLabel} ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਜ਼ਿਲ੍ਹੇ ਦੀ {wholeLabel} {totalValue} ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ {rate1}% ਬਾਲਗ {otherLabel}, {rate2}% ਬਾਲਗ {thirdLabel} ਅਤੇ {targetRate}% {targetLabel} ਹਨ। ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਕਿੰਨੇ ਬੱਚੇ ਹਨ?",
         "difficulty": "Medium"
       },
       "PCT-QL-050": {

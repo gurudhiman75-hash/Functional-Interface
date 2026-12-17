@@ -126,7 +126,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-1102": {
-        "template": "ਫਲ ਸਟਾਕ ਰਜਿਸਟਰ ਵਿੱਚ {baseValue} ਸੇਬ ਦਰਜ ਹਨ। ਜੇ {percentageRate}% ਵੇਚੇ ਗਏ, ਤਾਂ ਵੇਚੇ ਗਏ ਸੇਬਾਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਫਲ ਵਿਕਰੇਤਾ ਕੋਲ ਸਵੇਰੇ {baseValue} ਸੇਬ ਸਨ। ਦੁਪਹਿਰ ਤੱਕ ਉਸ ਨੇ {percentageRate}% ਸੇਬ ਵੇਚ ਦਿੱਤੇ। ਉਸ ਨੇ ਕਿੰਨੇ ਸੇਬ ਵੇਚੇ?",
         "difficulty": "Easy"
       },
       "PCT-QL-1202": {
@@ -410,7 +410,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-209": {
-        "template": "ਕਿਸੇ ਵਿਅਕਤੀ ਦੀ ਮਾਸਿਕ ਆਮਦਨ ਦਾ {percentageRate}% = Rs. {value} ਹੈ। ਉਸਦੀ ਕੁੱਲ ਮਾਸਿਕ ਆਮਦਨ ਕੀ ਹੈ?",
+        "template": "ਇੱਕ ਪਰਿਵਾਰ ਹਰ ਮਹੀਨੇ ਕਿਰਾਏ ਉੱਤੇ ₹{value} ਖ਼ਰਚਦਾ ਹੈ। ਇਹ ਉਸ ਦੀ ਮਹੀਨਾਵਾਰ ਆਮਦਨ ਦਾ {percentageRate}% ਹੈ। ਮਹੀਨਾਵਾਰ ਆਮਦਨ ਕਿੰਨੀ ਹੈ?",
         "difficulty": "Easy"
       },
       "PCT-QL-309": {
@@ -542,7 +542,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-111": {
-        "template": "ਇੱਕ ਰਜਿਸਟਰ ਵਿੱਚ {baseValue} ਦੀ ਗਿਣਤੀ {percentageRate}% ਕਮੀ ਤੋਂ ਪਹਿਲਾਂ ਦਰਜ ਹੈ। ਸੋਧੀ ਹੋਈ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
+        "template": "{baseValue} ਵਿੱਚ {percentageRate}% ਦੀ ਕਮੀ ਕਰਨ ਨਾਲ ਕਿਹੜੀ ਸੰਖਿਆ ਮਿਲੇਗੀ?",
         "difficulty": "Easy"
       },
       "PCT-QL-211": {
@@ -558,7 +558,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-112": {
-        "template": "ਪਹਿਲੀ ਰਕਮ ਵਿੱਚ {percentageRate}% ਜੋੜਨ ਤੋਂ ਬਾਅਦ ਸੋਧਿਆ ਬਿੱਲ {finalValue} ਹੋ ਜਾਂਦਾ ਹੈ। ਪਹਿਲੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
+        "template": "ਬਿੱਲ ਉੱਤੇ {percentageRate}% ਵਾਧੂ ਚਾਰਜ ਲਾਉਣ ਤੋਂ ਬਾਅਦ ਕੁੱਲ ਰਕਮ ₹{finalValue} ਹੋ ਗਈ। ਪਹਿਲਾਂ ਬਿੱਲ ਕਿੰਨਾ ਸੀ?",
         "difficulty": "Medium"
       },
       "PCT-QL-212": {
@@ -574,7 +574,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-113": {
-        "template": "{percentageRate}% ਘਟਾਓ ਤੋਂ ਬਾਅਦ ਸੋਧਿਆ ਅਨੁਦਾਨ {finalValue} ਰਹਿ ਜਾਂਦਾ ਹੈ। ਪਹਿਲਾਂ ਦਾ ਅਨੁਦਾਨ ਪਤਾ ਕਰੋ।",
+        "template": "ਗ੍ਰਾਂਟ ਵਿੱਚ {percentageRate}% ਦੀ ਕਟੌਤੀ ਤੋਂ ਬਾਅਦ ₹{finalValue} ਬਚੇ। ਪਹਿਲਾਂ ਗ੍ਰਾਂਟ ਕਿੰਨੀ ਸੀ?",
         "difficulty": "Medium"
       },
       "PCT-QL-213": {
@@ -582,7 +582,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-313": {
-        "template": "{percentageRate}% ਘਟਾਓ ਤੋਂ ਬਾਅਦ ਪਾਣੀ-ਸਪਲਾਈ ਦੀ ਰੀਡਿੰਗ {finalValue} ਰਹਿ ਜਾਂਦੀ ਹੈ। ਪਹਿਲਾਂ ਦੀ ਰੀਡਿੰਗ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਪਰਿਵਾਰ ਦੀ ਪਾਣੀ ਦੀ ਰੋਜ਼ਾਨਾ ਖਪਤ {percentageRate}% ਘਟ ਕੇ {finalValue} ਲੀਟਰ ਹੋ ਗਈ। ਪਹਿਲਾਂ ਰੋਜ਼ ਕਿੰਨੇ ਲੀਟਰ ਪਾਣੀ ਵਰਤਿਆ ਜਾਂਦਾ ਸੀ?",
         "difficulty": "Medium"
       },
       "PCT-QL-413": {
@@ -622,7 +622,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-116": {
-        "template": "ਇੱਕ ਸਟਾਕ ਐਂਟਰੀ ਕਹਿੰਦੀ ਹੈ ਕਿ {value} ਇਕਾਈਆਂ ਜੋੜਨਾ {percentageRate}% ਵਾਧੇ ਦੇ ਬਰਾਬਰ ਹੈ। ਸ਼ੁਰੂਆਤੀ ਸਟਾਕ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਦੁਕਾਨ ਵਿੱਚ {value} ਹੋਰ ਇਕਾਈਆਂ ਆਉਣ ਨਾਲ ਮਾਲ ਦੀ ਮਾਤਰਾ {percentageRate}% ਵਧ ਗਈ। ਪਹਿਲਾਂ ਕਿੰਨੀਆਂ ਇਕਾਈਆਂ ਸਨ?",
         "difficulty": "Medium"
       },
       "PCT-QL-216": {
@@ -638,7 +638,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-117": {
-        "template": "ਇੱਕ ਅੰਕ-ਰਿਕਾਰਡ ਵਿੱਚ ਕੁੱਲ ਅੰਕਾਂ ਦਾ {rate1}% = {value1} ਦਿੱਤਾ ਹੈ। ਉਸੇ ਕੁੱਲ ਦੇ {rate2}% ਦੇ ਬਰਾਬਰ ਅੰਕ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਪ੍ਰੀਖਿਆ ਵਿੱਚ {rate1}% ਲਈ {value1} ਅੰਕ ਚਾਹੀਦੇ ਹਨ। ਉਸੇ ਪ੍ਰੀਖਿਆ ਵਿੱਚ {rate2}% ਲਈ ਕਿੰਨੇ ਅੰਕ ਚਾਹੀਦੇ ਹਨ?",
         "difficulty": "Easy"
       },
       "PCT-QL-217": {
@@ -650,7 +650,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-417": {
-        "template": "ਇੱਕ ਉਤਪਾਦਨ ਰਿਪੋਰਟ ਵਿੱਚ ਕੁੱਲ ਉਤਪਾਦਨ ਦਾ {rate1}% = {value1} ਦਿੱਤਾ ਹੈ। ਕੁੱਲ ਦੇ {rate2}% ਦੇ ਅਨੁਸਾਰ ਉਤਪਾਦਨ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਫੈਕਟਰੀ ਵਿੱਚ {value1} ਇਕਾਈਆਂ ਬਣੀਆਂ ਜੋ ਟੀਚੇ ਦਾ {rate1}% ਹਨ। ਟੀਚੇ ਦਾ {rate2}% ਪੂਰਾ ਕਰਨ ਲਈ ਕੁੱਲ ਕਿੰਨੀਆਂ ਇਕਾਈਆਂ ਬਣਾਉਣੀਆਂ ਪੈਣਗੀਆਂ?",
         "difficulty": "Easy"
       },
       "PCT-QL-118": {
@@ -670,7 +670,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-119": {
-        "template": "ਇੱਕ ਮੁੜ-ਪ੍ਰਾਪਤੀ ਨੋਟ ਅਨੁਸਾਰ ਕੋਈ ਮੁੱਲ {percentageRate}% ਘਟ ਗਿਆ। ਪਹਿਲੇ ਮੁੱਲ 'ਤੇ ਵਾਪਸ ਆਉਣ ਲਈ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਵਾਧੇ ਦੀ ਲੋੜ ਹੈ?",
+        "template": "ਇੱਕ ਰਕਮ {percentageRate}% ਘਟ ਗਈ। ਇਸ ਨੂੰ ਮੂਲ ਰਕਮ ਦੇ ਬਰਾਬਰ ਕਰਨ ਲਈ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਵਧਾਉਣਾ ਪਵੇਗਾ?",
         "difficulty": "Hard"
       },
       "PCT-QL-219": {
@@ -734,7 +734,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-420": {
-        "template": "ਇੱਕ ਯਾਤਰੀ ਰਿਕਾਰਡ ਵਿੱਚ ਇੱਕ ਮਹੀਨੇ {rate1}% ਅਤੇ ਅਗਲੇ ਮਹੀਨੇ {rate2}% ਵਾਧਾ ਹੋਇਆ। ਇਸ ਦੇ ਬਰਾਬਰ ਇੱਕੋ ਵਾਧਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਯਾਤਰੀਆਂ ਦੀ ਗਿਣਤੀ ਇੱਕ ਮਹੀਨੇ ਵਿੱਚ {rate1}% ਅਤੇ ਅਗਲੇ ਮਹੀਨੇ ਵਿੱਚ {rate2}% ਵਧੀ। ਦੋਵਾਂ ਮਹੀਨਿਆਂ ਵਿੱਚ ਕੁੱਲ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਵਾਧਾ ਹੋਇਆ?",
         "difficulty": "Medium"
       },
       "PCT-QL-121": {
@@ -786,7 +786,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-124": {
-        "template": "ਇੱਕ ਪਸ਼ੂ-ਗਿਣਤੀ {initialValue} ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ। ਜੇ ਇਹ ਹਰ ਸਾਲ {percentageRate}% ਦੀ ਦਰ ਨਾਲ ਵਧੇ, ਤਾਂ 2 ਸਾਲ ਬਾਅਦ ਇਹ ਕਿੰਨੀ ਹੋਵੇਗੀ?",
+        "template": "ਇੱਕ ਪਸ਼ੂ ਪਾਲਕ ਕੋਲ {initialValue} ਪਸ਼ੂ ਹਨ। ਜੇ ਇਨ੍ਹਾਂ ਦੀ ਗਿਣਤੀ ਹਰ ਸਾਲ {percentageRate}% ਵਧਦੀ ਹੈ ਤਾਂ 2 ਸਾਲ ਬਾਅਦ ਕਿੰਨੇ ਪਸ਼ੂ ਹੋਣਗੇ?",
         "difficulty": "Medium"
       },
       "PCT-QL-224": {
@@ -798,7 +798,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-424": {
-        "template": "ਇੱਕ ਵਾਹਨ-ਗਿਣਤੀ ਰਿਕਾਰਡ {initialValue} ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ। ਜੇ ਇਹ ਹਰ ਸਾਲ {percentageRate}% ਵਧੇ, ਤਾਂ 2 ਸਾਲ ਬਾਅਦ ਇਹ ਕਿੰਨਾ ਹੋਵੇਗਾ?",
+        "template": "ਇੱਕ ਟਰਾਂਸਪੋਰਟ ਕੰਪਨੀ ਕੋਲ {initialValue} ਵਾਹਨ ਹਨ। ਜੇ ਹਰ ਸਾਲ ਵਾਹਨਾਂ ਦੀ ਗਿਣਤੀ {percentageRate}% ਵਧਦੀ ਹੈ ਤਾਂ 2 ਸਾਲ ਬਾਅਦ ਕਿੰਨੇ ਵਾਹਨ ਹੋਣਗੇ?",
         "difficulty": "Medium"
       },
       "PCT-QL-125": {
@@ -1126,7 +1126,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-241": {
-        "template": "ਇੱਕ ਕਲਾਸ-ਰਜਿਸਟਰ ਵਿੱਚ {rate1}% ਵਿਦਿਆਰਥੀ ਮੁੰਡੇ ਹਨ। ਜੇ ਕੁੜੀਆਂ ਦੀ ਗਿਣਤੀ {value} ਹੈ, ਤਾਂ ਕੁੱਲ ਵਿਦਿਆਰਥੀਆਂ ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਜਮਾਤ ਵਿੱਚ {rate1}% ਵਿਦਿਆਰਥੀ ਮੁੰਡੇ ਹਨ ਅਤੇ ਬਾਕੀ {value} ਕੁੜੀਆਂ ਹਨ। ਜਮਾਤ ਵਿੱਚ ਕੁੱਲ ਕਿੰਨੇ ਵਿਦਿਆਰਥੀ ਹਨ?",
         "difficulty": "Easy"
       },
       "PCT-QL-341": {
@@ -1346,7 +1346,7 @@
         "difficulty": "Hard"
       },
       "PCT-QL-152": {
-        "template": "ਇੱਕ ਫਸਲ-ਸੁਕਾਉਣ ਵਾਲੇ ਨੋਟ ਅਨੁਸਾਰ ਤਾਜ਼ੇ ਅੰਗੂਰਾਂ ਵਿੱਚ {rate1}% ਪਾਣੀ ਹੁੰਦਾ ਹੈ। ਜੇ ਸੁੱਕੇ ਅੰਗੂਰਾਂ ਵਿੱਚ {rate2}% ਪਾਣੀ ਹੋਵੇ ਅਤੇ ਉਨ੍ਹਾਂ ਦਾ ਭਾਰ {value} ਕਿਲੋਗ੍ਰਾਮ ਹੋਵੇ, ਤਾਂ ਤਾਜ਼ੇ ਅੰਗੂਰਾਂ ਦਾ ਭਾਰ ਕਿੰਨਾ ਸੀ?",
+        "template": "ਅੰਗੂਰ ਸੁਕਾਉਣ ਨਾਲ ਉਨ੍ਹਾਂ ਵਿੱਚ ਪਾਣੀ ਦੀ ਮਾਤਰਾ ਭਾਰ ਅਨੁਸਾਰ {rate1}% ਤੋਂ ਘਟ ਕੇ {rate2}% ਹੋ ਜਾਂਦੀ ਹੈ। ਜੇ ਸੁੱਕੇ ਅੰਗੂਰਾਂ ਦਾ ਭਾਰ {value} ਕਿਲੋਗ੍ਰਾਮ ਹੈ ਤਾਂ ਤਾਜ਼ੇ ਅੰਗੂਰਾਂ ਦਾ ਭਾਰ ਕਿੰਨਾ ਸੀ?",
         "difficulty": "Hard"
       },
       "PCT-QL-252": {

@@ -94,7 +94,7 @@ function getDivisors(num: number): number[] {
 }
 
 function isCountLikeTemplate(template: string) {
-  return /\b(population|votes?|residents?|students?|passengers?|employees?|workers?|applicants?|voters?|items?|cartons?|boxes?|bags?|books?|accounts?|users?|subscribers?|vehicles?|inventory)\b/i.test(template);
+  return /\b(population|votes?|residents?|students?|passengers?|employees?|workers?|applicants?|voters?|items?|cartons?|boxes?|bags?|books?|accounts?|users?|cattle|herd|subscribers?|vehicles?|inventory)\b/i.test(template);
 }
 
 function isWholeNumber(value: number) {
@@ -106,6 +106,7 @@ function chooseCompoundFriendlyInitialValue(taskKind: Pct001TaskKind, percentage
     100, 120, 125, 150, 160, 180, 200, 240, 250, 300, 320, 400, 480, 500, 600, 625, 640,
     720, 750, 800, 900, 960, 1000, 1200, 1250, 1500, 1600, 1800, 2000, 2400, 2500, 3000,
     3125, 3200, 4000, 5000, 6250, 7500, 8000, 10000, 12000, 12500, 15000, 20000,
+    22500, 25000, 30000, 35000, 37500, 40000, 45000, 50000, 60000, 75000, 80000, 100000,
   ];
   const factor =
     taskKind === "compoundGrowth"
@@ -143,6 +144,24 @@ function constrainVariables(
   if (Object.keys(variables).length === 1 && variables.percentageRate != null) {
     output.percentageRate = pick(singleRatePools[difficulty], `${seed}:single-rate`);
   }
+  if (taskKind === "percentToFraction") {
+    // Include percentages that reduce to fifths, quarters and halves, as
+    // well as examples where the denominator remains 100.
+    output.percentageRate = 1 + stableBucket(seed + ":fraction", 99);
+  }
+  if (taskKind === "squareAreaChange" || taskKind === "circleAreaDecrease") {
+    output.percentageRate = 2 + stableBucket(seed + ":dimension", 74);
+  }
+  if (taskKind === "alloyComplement") {
+    output.totalWeight = pick([20, 30, 40, 50, 60, 70, 80, 90, 100, 120, 140, 150, 160, 180, 200, 240, 250, 300], seed + ":alloy");
+    output.percentageRate = pick([10, 20, 30, 40, 50, 60, 70, 80, 90], seed + ":copper");
+  }
+  if (taskKind === "directRelation" || taskKind === "increaseNewValue" || taskKind === "decreaseNewValue") {
+    const bases = ql === "PCT-QL-410"
+      ? [20, 40, 60, 80, 100, 120, 140, 160, 180, 200]
+      : [100, 200, 240, 300, 360, 400, 480, 500, 600, 720, 800, 900, 1000, 1200, 1500, 2000];
+    output.baseValue = pick(bases.filter(value => value * Number(output.percentageRate) % 100 === 0), seed + ":base");
+  }
   if (taskKind === "restoreAfterIncrease") {
     output.rate1 = pick(singleRatePools[difficulty], seed + ":restore");
   }
@@ -155,7 +174,8 @@ function constrainVariables(
     }
     const eligible = bases.filter(base => isWholeNumber(base * Number(output.percentageRate) / 100));
     if (eligible.length) output.baseValue = pick(eligible, seed + ":whole");
-    if (ql === "PCT-QL-302") output.baseValue = Number(output.baseValue) * 1000;
+    if (ql === "PCT-QL-301" || ql === "PCT-QL-302") output.baseValue = Number(output.baseValue) * 1000;
+    if (ql === "PCT-QL-101") output.baseValue = pick([100, 200, 300, 400, 500, 600, 800, 1000], seed + ":exam");
     if (ql === "PCT-QL-602") {
       output.baseValue = pick([20, 25, 30, 32, 36, 40, 45, 48, 50, 60], seed + ":class");
       const rates = [25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75];
@@ -241,6 +261,10 @@ function constrainVariables(
     const originalValue = pick([100, 200, 300, 400, 500, 600, 800, 1000, 1200, 1500, 2000, 2500, 3000, 4000, 5000, 10000], `${seed}:orig`);
     output.finalValue = Math.round(originalValue * (100 - percentageRate) / 100);
   }
+  if (ql === "PCT-QL-313") {
+    const litres = pick([200, 300, 400, 500, 600, 700, 800], seed + ":litres");
+    output.finalValue = litres * (100 - Number(output.percentageRate)) / 100;
+  }
   if (taskKind === "increaseByAmount") {
     const percentageRate = variableDomain("percentageRate", difficulty, `${seed}:rate`);
     output.percentageRate = percentageRate;
@@ -296,10 +320,16 @@ function constrainVariables(
     const total = pick([100, 200, 300, 400, 500, 600, 800, 1000, 1200, 1500, 2000, 2500, 3000, 4000, 5000], `${seed}:total`);
     output.value = Math.round(total * (100 - rate1) / 100);
   }
+  if (ql === "PCT-QL-241" || ql === "PCT-QL-441") {
+    const size = pick([20, 30, 40, 50, 60], seed + ":class-size");
+    const rate = pick([30, 40, 50, 60, 70], seed + ":boys");
+    output.rate1 = rate;
+    output.value = size * (100 - rate) / 100;
+  }
   if (taskKind === "moreMarksBase") {
     const rate1 = variableDomain("rate1", difficulty, `${seed}:rate`);
     output.rate1 = rate1;
-    const baseMarks = pick([100, 120, 150, 180, 200, 240, 300, 400, 500], `${seed}:base`);
+    const baseMarks = pick([100, 120, 140, 180, 200, 240, 300, 400, 500], `${seed}:base`);
     output.marks = Math.round(baseMarks * (100 + rate1) / 100);
   }
   if (taskKind === "dryFromFresh") {
@@ -371,11 +401,26 @@ function constrainVariables(
     const div = pick(divs.length ? divs : [totalMixture * 1.5], `${seed}:div`);
     output.value = div - totalMixture;
   }
+  if (taskKind === "compoundGrowth") {
+    output.percentageRate = pick([2, 3, 4, 5, 6, 8, 10, 12, 15, 20, 25], seed + ":growth");
+  }
+  if (taskKind === "compoundDecay") {
+    output.initialValue = pick([5000, 7500, 10000, 12000, 15000, 18000, 20000, 24000, 25000, 30000, 40000, 50000, 60000, 75000, 80000, 100000], seed + ":asset");
+  }
   if ((taskKind === "compoundGrowth" || taskKind === "compoundDecay") && isCountLikeTemplate(template)) {
     const percentageRate = Number(output.percentageRate ?? 0);
     if (Number.isFinite(percentageRate) && percentageRate > 0) {
       output.initialValue = chooseCompoundFriendlyInitialValue(taskKind, percentageRate, `${seed}:count-compound`);
     }
+  }
+  if (ql === "PCT-QL-124" || ql === "PCT-QL-424") {
+    // Start with whole herds and fleets small enough for a single operator.
+    // Multiples of 400 keep both annual counts integral at these rates.
+    output.initialValue = pick([400, 800, 1200, 1600, 2000], seed + ":operator");
+    output.percentageRate = pick([5, 10, 15, 20, 25], seed + ":operator-rate");
+  }
+  if (ql === "PCT-QL-225") {
+    output.initialValue = pick([120000, 180000, 250000, 320000, 400000, 500000], seed + ":vehicle");
   }
   if (taskKind === "valueAsPercent") {
     if (ql === "PCT-QL-804") {

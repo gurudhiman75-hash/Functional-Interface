@@ -1,3 +1,4 @@
+import { PCT_007_EXTRA_DEFINITIONS } from "./PCT-007/foundation/exam-extras";
 import assert from "node:assert/strict";
 import { runPct001Pipeline } from "./PCT-001";
 import { runPct002Pipeline } from "./PCT-002";
@@ -49,5 +50,15 @@ for (const id of ["007", "008", "081", "086"]) {
     const { knownValue, targetValue } = question.parameters.variables;
     assert.notEqual(knownValue, targetValue, question.stem);
   }
+}
+
+const cricket = PCT_007_EXTRA_DEFINITIONS.find(def => def.questionLanguageId === "PCT-QL-510")!;
+assert(cricket.cases.length >= 10);
+for (const data of cricket.cases) {
+  const score = Number(data.baseValue);
+  const fours = score * Number(data.rate1) / 400;
+  const sixes = score * Number(data.rate2) / 600;
+  assert(Number.isInteger(fours) && Number.isInteger(sixes));
+  assert.equal(cricket.run(data).value, score - 4 * fours - 6 * sixes);
 }
 console.log("Percentage editorial regressions passed in all three languages.");

@@ -1882,7 +1882,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-462": {
-        "template": "{subjectA} के अंक {baseValue1} अंकों के {rate1}% हैं, जबकि {subjectB} के अंक {baseValue2} अंकों के {rate2}% हैं। किसके वास्तविक अंक अधिक हैं, और कितना अधिक?",
+        "template": "{subjectA} के अंक {baseValue1} अंकों के {rate1}% हैं, जबकि {subjectB} के अंक {baseValue2} अंकों के {rate2}% हैं। दोनों के प्राप्त अंकों में कितना अंतर है?",
         "difficulty": "Medium"
       },
       "PCT-QL-463": {
@@ -1890,7 +1890,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-464": {
-        "template": "{subjectA} का उत्पादन {baseValue1} इकाइयों का {rate1}% है, जबकि {subjectB} का उत्पादन {baseValue2} इकाइयों का {rate2}% है। किसका वास्तविक उत्पादन अधिक है, और कितना अधिक?",
+        "template": "{subjectA} का उत्पादन {baseValue1} इकाइयों का {rate1}% है, जबकि {subjectB} का उत्पादन {baseValue2} इकाइयों का {rate2}% है। दोनों इकाइयों के उत्पादन में कितनी इकाइयों का अंतर है?",
         "difficulty": "Medium"
       },
       "PCT-QL-465": {
@@ -1898,7 +1898,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-466": {
-        "template": "{subjectA} की बिक्री ₹{baseValue1} का {rate1}% है, जबकि {subjectB} की बिक्री ₹{baseValue2} का {rate2}% है। किसकी वास्तविक बिक्री अधिक है, और कितना अधिक?",
+        "template": "{subjectA} की बिक्री ₹{baseValue1} का {rate1}% है, जबकि {subjectB} की बिक्री ₹{baseValue2} का {rate2}% है। दोनों दुकानों की बिक्री में कितने रुपये का अंतर है?",
         "difficulty": "Medium"
       },
       "PCT-QL-467": {
@@ -1906,7 +1906,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-468": {
-        "template": "{subjectA} की बिक्री {baseValue1} वस्तुओं का {rate1}% है, जबकि {subjectB} की बिक्री {baseValue2} वस्तुओं का {rate2}% है। किसकी वास्तविक बिकी वस्तुओं की संख्या अधिक है, और कितना अधिक?",
+        "template": "{subjectA} की बिक्री {baseValue1} वस्तुओं का {rate1}% है, जबकि {subjectB} की बिक्री {baseValue2} वस्तुओं का {rate2}% है। दोनों गोदामों से बेची गई वस्तुओं की संख्या में कितना अंतर है?",
         "difficulty": "Medium"
       },
       "PCT-QL-469": {

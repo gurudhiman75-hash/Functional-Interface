@@ -214,6 +214,7 @@ const SCENARIO_ALIASES: Record<string, string> = Object.fromEntries(
 );
 
 const SCENARIO_VARIABLE_OVERRIDES: Record<string, Partial<Pct002Variables>> = {
+  "PCT-QL-015": { wholeLabel: "units", targetLabel: "Grade A units", otherLabel: "Grade B units", thirdLabel: "Grade C units" },
   "PCT-QL-022": { wholeLabel: "votes", partLabel: "valid" },
   "PCT-QL-028": { partLabel: "present" },
   "PCT-QL-029": { wholeLabel: "seats", partLabel: "booked" },

@@ -231,7 +231,7 @@ function assignDifficulty(cpId: Pct007CanonicalProblemId, language: Pct007Langua
 
 function buildSavingsVariables(questionLanguageId: string, solveMode: string, contextTag: string, seed: string, language: Pct007Language): Pct007Variables {
   const meta = localizedBaseMeta(questionLanguageId, contextTag, language);
-  const income = pick(AMOUNT_BASES, `${seed}:income`);
+  const income = pick(AMOUNT_BASES, `${seed}:income`) * (questionLanguageId.match(/^PCT-QL-45[1-9]$|^PCT-QL-460$/) ? 4 : 1);
   const savingsRate = pick(SAVINGS_RATE_CASES, `${seed}:savingsRate`);
   const spendRate = pick(PERCENT_CASES, `${seed}:spendRate`);
 

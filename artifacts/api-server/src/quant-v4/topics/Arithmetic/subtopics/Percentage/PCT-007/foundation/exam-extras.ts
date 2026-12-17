@@ -64,20 +64,23 @@ const populationFlowCases: Case[] = cross([10000, 20000, 25000, 50000, 80000], [
   .filter((c) => n(c, "rate1") > n(c, "rate2"));
 
 const yearsAgoCases: Case[] = [
-  [10, 12100], [10, 24200], [20, 14400], [20, 7200], [25, 15625], [25, 31250], [50, 9000], [50, 22500],
+  [10, 12100], [10, 24200], [20, 14400], [20, 7200], [25, 15625], [25, 31250], [5, 11025], [5, 22050],
 ].map(([r, p]) => ({ rate1: r!, baseValue: p! }));
 
 const neitherCases: Case[] = cross([40, 45, 50, 55, 60, 65, 70], [35, 40, 45, 50, 55, 60], [10, 15, 20, 25, 30])
   .map(([a, b, both]) => ({ rate1: a!, rate2: b!, rate3: both! }))
   .filter((c) => n(c, "rate1") + n(c, "rate2") - n(c, "rate3") < 95 && n(c, "rate3") < Math.min(n(c, "rate1"), n(c, "rate2")));
 
-const breadthCases: Case[] = [25, 100, 150, 300, 400].map((p) => ({ rate1: p }));
+const breadthCases: Case[] = [20, 25, 40, 50, 60, 100].map((p) => ({ rate1: p }));
 const radiusCases: Case[] = [10, 20, 30, 40, 50, 60].map((p) => ({ rate1: p }));
 const edgeCases: Case[] = [10, 20, 30, 50, 100].map((p) => ({ rate1: p }));
 
-const runsCases: Case[] = cross([100, 120, 150, 200, 250, 300], [30, 40, 50], [10, 20, 30])
+const runsCases: Case[] = cross([60, 80, 90, 100, 120, 140, 150, 160, 180, 200], [20, 25, 30, 40, 50], [10, 15, 20, 25, 30])
   .map(([t, a, b]) => ({ baseValue: t!, rate1: a!, rate2: b! }))
-  .filter((c) => (n(c, "baseValue") * (100 - n(c, "rate1") - n(c, "rate2"))) % 100 === 0 && n(c, "rate1") + n(c, "rate2") < 90);
+  .filter(({ baseValue, rate1, rate2 }) =>
+    (Number(baseValue) * Number(rate1)) % 400 === 0 &&
+    (Number(baseValue) * Number(rate2)) % 600 === 0 &&
+    Number(rate1) + Number(rate2) < 100);
 
 const fractionCases: Case[] = [[3, 8], [5, 8], [7, 8], [7, 20], [9, 25], [3, 16], [11, 40], [13, 50], [17, 20], [5, 16]]
   .map(([a, b]) => ({ value1: a!, value2: b! }));
@@ -116,7 +119,7 @@ export const PCT_007_EXTRA_DEFINITIONS: Pct007ExtraDefinition[] = [
     mode: "findSavingsChangeFromRises", cpId: "PCT-CP-001", questionLanguageId: "PCT-QL-501", answerType: "PERCENT", difficulty: "Hard",
     scenarioFamily: "savings_change_after_rises", requiredVariables: ["percentageRate", "rate1", "rate2"], cases: savingsCases,
     templates: {
-      en: "A family spends {percentageRate}% of its income. If its income increases by {rate1}% and its expenditure increases by {rate2}%, find the percentage increase in its savings.",
+      en: "A household spends {percentageRate}% of its income and saves the rest. Its income rises by {rate1}% and its expenses rise by {rate2}%. By what percentage do its savings increase?",
       hi: "एक परिवार अपनी आय का {percentageRate}% खर्च करता है। यदि उसकी आय में {rate1}% और खर्च में {rate2}% की वृद्धि हो जाए, तो उसकी बचत में कितने प्रतिशत की वृद्धि होगी?",
       pa: "ਇੱਕ ਪਰਿਵਾਰ ਆਪਣੀ ਆਮਦਨ ਦਾ {percentageRate}% ਖਰਚ ਕਰਦਾ ਹੈ। ਜੇ ਉਸਦੀ ਆਮਦਨ ਵਿੱਚ {rate1}% ਅਤੇ ਖਰਚ ਵਿੱਚ {rate2}% ਦਾ ਵਾਧਾ ਹੋ ਜਾਵੇ, ਤਾਂ ਉਸਦੀ ਬਚਤ ਵਿੱਚ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਦਾ ਵਾਧਾ ਹੋਵੇਗਾ?",
     },
@@ -138,7 +141,7 @@ export const PCT_007_EXTRA_DEFINITIONS: Pct007ExtraDefinition[] = [
     mode: "findTotalFromTwoMarkScenarios", cpId: "PCT-CP-002", questionLanguageId: "PCT-QL-502", answerType: "AMOUNT", difficulty: "Hard",
     scenarioFamily: "two_scenario_pass_fail", requiredVariables: ["rate1", "rate2", "value1", "value2"], cases: twoScenarioCases,
     templates: {
-      en: "A student who scores {rate1}% marks in an exam fails by {value1} marks, while another student who scores {rate2}% marks passes by {value2} marks. Find the total marks of the exam.",
+      en: "In the same exam, one student scores {rate1}% and falls {value1} marks short of passing. Another scores {rate2}% and exceeds the pass mark by {value2} marks. How many marks is the exam worth?",
       hi: "एक परीक्षा में {rate1}% अंक पाने वाला विद्यार्थी {value1} अंक से अनुत्तीर्ण हो जाता है, जबकि {rate2}% अंक पाने वाला दूसरा विद्यार्थी {value2} अंक से उत्तीर्ण होता है। परीक्षा के कुल अंक ज्ञात कीजिए।",
       pa: "ਇੱਕ ਪ੍ਰੀਖਿਆ ਵਿੱਚ {rate1}% ਅੰਕ ਲੈਣ ਵਾਲਾ ਵਿਦਿਆਰਥੀ {value1} ਅੰਕਾਂ ਨਾਲ ਫੇਲ੍ਹ ਹੋ ਜਾਂਦਾ ਹੈ, ਜਦਕਿ {rate2}% ਅੰਕ ਲੈਣ ਵਾਲਾ ਦੂਜਾ ਵਿਦਿਆਰਥੀ {value2} ਅੰਕਾਂ ਨਾਲ ਪਾਸ ਹੁੰਦਾ ਹੈ। ਪ੍ਰੀਖਿਆ ਦੇ ਕੁੱਲ ਅੰਕ ਪਤਾ ਕਰੋ।",
     },
@@ -158,9 +161,9 @@ export const PCT_007_EXTRA_DEFINITIONS: Pct007ExtraDefinition[] = [
     mode: "findScoreWithNegativeMarking", cpId: "PCT-CP-002", questionLanguageId: "PCT-QL-503", answerType: "AMOUNT", difficulty: "Hard",
     scenarioFamily: "negative_marking_score", requiredVariables: ["totalValue", "rate1", "rate2"], cases: negativeCases,
     templates: {
-      en: "In an exam of {totalValue} questions, a student attempts {rate1}% of the questions and gets {rate2}% of the attempted questions right. Each correct answer gives 1 mark and each wrong answer deducts 1/4 mark. Find the student's score.",
-      hi: "{totalValue} प्रश्नों की एक परीक्षा में एक विद्यार्थी {rate1}% प्रश्न हल करता है और हल किए गए प्रश्नों में से {rate2}% सही निकलते हैं। प्रत्येक सही उत्तर पर 1 अंक मिलता है और प्रत्येक गलत उत्तर पर 1/4 अंक कटता है। विद्यार्थी का प्राप्तांक ज्ञात कीजिए।",
-      pa: "{totalValue} ਪ੍ਰਸ਼ਨਾਂ ਦੀ ਇੱਕ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਇੱਕ ਵਿਦਿਆਰਥੀ {rate1}% ਪ੍ਰਸ਼ਨ ਹੱਲ ਕਰਦਾ ਹੈ ਅਤੇ ਹੱਲ ਕੀਤੇ ਪ੍ਰਸ਼ਨਾਂ ਵਿੱਚੋਂ {rate2}% ਸਹੀ ਨਿਕਲਦੇ ਹਨ। ਹਰ ਸਹੀ ਉੱਤਰ ਲਈ 1 ਅੰਕ ਮਿਲਦਾ ਹੈ ਅਤੇ ਹਰ ਗਲਤ ਉੱਤਰ ਲਈ 1/4 ਅੰਕ ਕੱਟਿਆ ਜਾਂਦਾ ਹੈ। ਵਿਦਿਆਰਥੀ ਦੇ ਪ੍ਰਾਪਤ ਅੰਕ ਪਤਾ ਕਰੋ।",
+      en: "A candidate attempts {rate1}% of the {totalValue} questions in a test and answers {rate2}% of those attempted correctly. Each correct answer earns 1 mark and each wrong answer costs 1/4 mark. Unattempted questions carry no penalty. What is the score?",
+      hi: "एक परीक्षार्थी ने {totalValue} प्रश्नों में से {rate1}% हल किए। हल किए गए प्रश्नों में से {rate2}% के उत्तर सही थे। हर सही उत्तर पर 1 अंक मिलता है और हर गलत उत्तर पर 1/4 अंक कटता है। छोड़े गए प्रश्नों पर कोई अंक नहीं कटता। परीक्षार्थी को कितने अंक मिले?",
+      pa: "ਇੱਕ ਪ੍ਰੀਖਿਆਰਥੀ ਨੇ {totalValue} ਪ੍ਰਸ਼ਨਾਂ ਵਿੱਚੋਂ {rate1}% ਹੱਲ ਕੀਤੇ। ਹੱਲ ਕੀਤੇ ਪ੍ਰਸ਼ਨਾਂ ਵਿੱਚੋਂ {rate2}% ਦੇ ਉੱਤਰ ਸਹੀ ਸਨ। ਹਰ ਸਹੀ ਉੱਤਰ ਲਈ 1 ਅੰਕ ਮਿਲਦਾ ਹੈ ਅਤੇ ਹਰ ਗ਼ਲਤ ਉੱਤਰ ਲਈ 1/4 ਅੰਕ ਕੱਟਿਆ ਜਾਂਦਾ ਹੈ। ਛੱਡੇ ਪ੍ਰਸ਼ਨਾਂ ਲਈ ਕੋਈ ਅੰਕ ਨਹੀਂ ਕੱਟਿਆ ਜਾਂਦਾ। ਪ੍ਰੀਖਿਆਰਥੀ ਨੂੰ ਕਿੰਨੇ ਅੰਕ ਮਿਲੇ?",
     },
     run: (v) => {
       const q = n(v, "totalValue"), att = (q * n(v, "rate1")) / 100, right = (att * n(v, "rate2")) / 100, wrong = att - right;
@@ -179,9 +182,9 @@ export const PCT_007_EXTRA_DEFINITIONS: Pct007ExtraDefinition[] = [
     mode: "findPopulationAfterBirthsAndDeaths", cpId: "PCT-CP-004", questionLanguageId: "PCT-QL-504", answerType: "COUNT", difficulty: "Medium",
     scenarioFamily: "population_births_deaths", requiredVariables: ["baseValue", "rate1", "rate2"], cases: populationFlowCases,
     templates: {
-      en: "The population of a town is {baseValue}. In one year, the number of births is {rate1}% of the population and the number of deaths is {rate2}% of the population. Find the population at the end of the year.",
-      hi: "एक कस्बे की जनसंख्या {baseValue} है। एक वर्ष में जन्म की संख्या जनसंख्या का {rate1}% तथा मृत्यु की संख्या जनसंख्या का {rate2}% है। वर्ष के अंत में जनसंख्या ज्ञात कीजिए।",
-      pa: "ਇੱਕ ਕਸਬੇ ਦੀ ਆਬਾਦੀ {baseValue} ਹੈ। ਇੱਕ ਸਾਲ ਵਿੱਚ ਜਨਮਾਂ ਦੀ ਗਿਣਤੀ ਆਬਾਦੀ ਦਾ {rate1}% ਅਤੇ ਮੌਤਾਂ ਦੀ ਗਿਣਤੀ ਆਬਾਦੀ ਦਾ {rate2}% ਹੈ। ਸਾਲ ਦੇ ਅੰਤ ਵਿੱਚ ਆਬਾਦੀ ਪਤਾ ਕਰੋ।",
+      en: "A town starts the year with {baseValue} residents. Births and deaths during the year amount to {rate1}% and {rate2}% of the starting population respectively. Assuming no migration, how many residents are there at year-end?",
+      hi: "वर्ष के आरंभ में एक नगर की जनसंख्या {baseValue} थी। वर्ष के दौरान जन्म और मृत्यु की संख्या आरंभिक जनसंख्या की क्रमशः {rate1}% और {rate2}% थी। यदि कोई नगर में रहने नहीं आया और न ही नगर छोड़कर गया, तो वर्ष के अंत में जनसंख्या कितनी थी?",
+      pa: "ਸਾਲ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਇੱਕ ਸ਼ਹਿਰ ਦੀ ਆਬਾਦੀ {baseValue} ਸੀ। ਸਾਲ ਦੌਰਾਨ ਜਨਮਾਂ ਅਤੇ ਮੌਤਾਂ ਦੀ ਗਿਣਤੀ ਸ਼ੁਰੂਆਤੀ ਆਬਾਦੀ ਦਾ ਕ੍ਰਮਵਾਰ {rate1}% ਅਤੇ {rate2}% ਸੀ। ਜੇ ਕੋਈ ਸ਼ਹਿਰ ਵਿੱਚ ਰਹਿਣ ਨਹੀਂ ਆਇਆ ਤੇ ਨਾ ਹੀ ਸ਼ਹਿਰ ਛੱਡ ਕੇ ਗਿਆ ਤਾਂ ਸਾਲ ਦੇ ਅੰਤ ਵਿੱਚ ਆਬਾਦੀ ਕਿੰਨੀ ਸੀ?",
     },
     run: (v) => {
       const p = n(v, "baseValue"), b = n(v, "rate1"), d = n(v, "rate2"), net = b - d, value = roundTo((p * (100 + net)) / 100, 4);
@@ -198,7 +201,7 @@ export const PCT_007_EXTRA_DEFINITIONS: Pct007ExtraDefinition[] = [
     mode: "findPopulationTwoYearsAgo", cpId: "PCT-CP-004", questionLanguageId: "PCT-QL-505", answerType: "COUNT", difficulty: "Hard",
     scenarioFamily: "population_years_ago", requiredVariables: ["baseValue", "rate1"], cases: yearsAgoCases,
     templates: {
-      en: "The present population of a town is {baseValue}. If the population grows by {rate1}% every year, what was the population 2 years ago?",
+      en: "A town now has {baseValue} residents. Its population grew by {rate1}% in each of the past 2 years. What was the population at the start of that period?",
       hi: "एक कस्बे की वर्तमान जनसंख्या {baseValue} है। यदि जनसंख्या प्रति वर्ष {rate1}% बढ़ती है, तो 2 वर्ष पहले जनसंख्या कितनी थी?",
       pa: "ਇੱਕ ਕਸਬੇ ਦੀ ਮੌਜੂਦਾ ਆਬਾਦੀ {baseValue} ਹੈ। ਜੇ ਆਬਾਦੀ ਹਰ ਸਾਲ {rate1}% ਵਧਦੀ ਹੈ, ਤਾਂ 2 ਸਾਲ ਪਹਿਲਾਂ ਆਬਾਦੀ ਕਿੰਨੀ ਸੀ?",
     },
@@ -217,7 +220,7 @@ export const PCT_007_EXTRA_DEFINITIONS: Pct007ExtraDefinition[] = [
     mode: "findNeitherFromTwoSets", cpId: "PCT-CP-010", questionLanguageId: "PCT-QL-506", answerType: "PERCENT", difficulty: "Medium",
     scenarioFamily: "neither_of_two_sets", requiredVariables: ["rate1", "rate2", "rate3"], cases: neitherCases,
     templates: {
-      en: "In a survey, {rate1}% of the people like tea, {rate2}% like coffee and {rate3}% like both. What percent of the people like neither?",
+      en: "Among those surveyed, {rate1}% like tea, {rate2}% like coffee and {rate3}% like both. What percentage like neither tea nor coffee?",
       hi: "एक सर्वेक्षण में {rate1}% लोगों को चाय पसंद है, {rate2}% को कॉफी पसंद है और {rate3}% को दोनों पसंद हैं। कितने प्रतिशत लोगों को दोनों में से कोई भी पसंद नहीं है?",
       pa: "ਇੱਕ ਸਰਵੇਖਣ ਵਿੱਚ {rate1}% ਲੋਕਾਂ ਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ, {rate2}% ਨੂੰ ਕੌਫ਼ੀ ਪਸੰਦ ਹੈ ਅਤੇ {rate3}% ਨੂੰ ਦੋਵੇਂ ਪਸੰਦ ਹਨ। ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਲੋਕਾਂ ਨੂੰ ਦੋਵਾਂ ਵਿੱਚੋਂ ਕੋਈ ਵੀ ਪਸੰਦ ਨਹੀਂ?",
     },
@@ -236,7 +239,7 @@ export const PCT_007_EXTRA_DEFINITIONS: Pct007ExtraDefinition[] = [
     mode: "findBreadthDecreaseForSameArea", cpId: "PCT-CP-008", questionLanguageId: "PCT-QL-507", answerType: "PERCENT", difficulty: "Medium",
     scenarioFamily: "same_area_breadth_change", requiredVariables: ["rate1"], cases: breadthCases,
     templates: {
-      en: "The length of a rectangle is increased by {rate1}%. By what percent must its breadth be decreased so that the area remains unchanged?",
+      en: "A rectangular plot is made {rate1}% longer without changing its area. By what percentage must its width decrease?",
       hi: "एक आयत की लंबाई में {rate1}% की वृद्धि की जाती है। क्षेत्रफल को अपरिवर्तित रखने के लिए उसकी चौड़ाई में कितने प्रतिशत की कमी करनी होगी?",
       pa: "ਇੱਕ ਆਇਤ ਦੀ ਲੰਬਾਈ ਵਿੱਚ {rate1}% ਦਾ ਵਾਧਾ ਕੀਤਾ ਜਾਂਦਾ ਹੈ। ਖੇਤਰਫਲ ਨੂੰ ਬਦਲਿਆ ਬਿਨਾਂ ਰੱਖਣ ਲਈ ਉਸਦੀ ਚੌੜਾਈ ਵਿੱਚ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਦੀ ਕਮੀ ਕਰਨੀ ਪਵੇਗੀ?",
     },
@@ -256,7 +259,7 @@ export const PCT_007_EXTRA_DEFINITIONS: Pct007ExtraDefinition[] = [
     mode: "findAreaIncreaseFromRadius", cpId: "PCT-CP-008", questionLanguageId: "PCT-QL-508", answerType: "PERCENT", difficulty: "Medium",
     scenarioFamily: "circle_radius_area_change", requiredVariables: ["rate1"], cases: radiusCases,
     templates: {
-      en: "The radius of a circle is increased by {rate1}%. Find the percentage increase in its area.",
+      en: "A circle's radius grows by {rate1}%. By what percentage does its area grow?",
       hi: "एक वृत्त की त्रिज्या में {rate1}% की वृद्धि की जाती है। उसके क्षेत्रफल में कितने प्रतिशत की वृद्धि होगी?",
       pa: "ਇੱਕ ਚੱਕਰ ਦੇ ਅਰਧ-ਵਿਆਸ ਵਿੱਚ {rate1}% ਦਾ ਵਾਧਾ ਕੀਤਾ ਜਾਂਦਾ ਹੈ। ਉਸਦੇ ਖੇਤਰਫਲ ਵਿੱਚ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਦਾ ਵਾਧਾ ਹੋਵੇਗਾ?",
     },
@@ -275,7 +278,7 @@ export const PCT_007_EXTRA_DEFINITIONS: Pct007ExtraDefinition[] = [
     mode: "findVolumeIncreaseFromEdge", cpId: "PCT-CP-008", questionLanguageId: "PCT-QL-509", answerType: "PERCENT", difficulty: "Medium",
     scenarioFamily: "cube_edge_volume_change", requiredVariables: ["rate1"], cases: edgeCases,
     templates: {
-      en: "The edge of a cube is increased by {rate1}%. Find the percentage increase in its volume.",
+      en: "Each edge of a cube is lengthened by {rate1}%. By what percentage does its volume increase?",
       hi: "एक घन की भुजा में {rate1}% की वृद्धि की जाती है। उसके आयतन में कितने प्रतिशत की वृद्धि होगी?",
       pa: "ਇੱਕ ਘਣ ਦੀ ਭੁਜਾ ਵਿੱਚ {rate1}% ਦਾ ਵਾਧਾ ਕੀਤਾ ਜਾਂਦਾ ਹੈ। ਉਸਦੇ ਆਇਤਨ ਵਿੱਚ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਦਾ ਵਾਧਾ ਹੋਵੇਗਾ?",
     },
@@ -294,9 +297,9 @@ export const PCT_007_EXTRA_DEFINITIONS: Pct007ExtraDefinition[] = [
     mode: "findRunsByRunning", cpId: "PCT-CP-004", questionLanguageId: "PCT-QL-510", answerType: "COUNT", difficulty: "Easy",
     scenarioFamily: "cricket_runs_by_running", requiredVariables: ["baseValue", "rate1", "rate2"], cases: runsCases,
     templates: {
-      en: "A batsman scored {baseValue} runs in a match. {rate1}% of his runs came from fours and {rate2}% from sixes. How many runs did he score by running between the wickets?",
-      hi: "एक बल्लेबाज़ ने एक मैच में {baseValue} रन बनाए। उसके {rate1}% रन चौकों से और {rate2}% रन छक्कों से आए। उसने विकेटों के बीच दौड़कर कितने रन बनाए?",
-      pa: "ਇੱਕ ਬੱਲੇਬਾਜ਼ ਨੇ ਇੱਕ ਮੈਚ ਵਿੱਚ {baseValue} ਦੌੜਾਂ ਬਣਾਈਆਂ। ਉਸਦੀਆਂ {rate1}% ਦੌੜਾਂ ਚੌਕਿਆਂ ਨਾਲ ਅਤੇ {rate2}% ਦੌੜਾਂ ਛੱਕਿਆਂ ਨਾਲ ਆਈਆਂ। ਉਸਨੇ ਵਿਕਟਾਂ ਵਿਚਕਾਰ ਦੌੜ ਕੇ ਕਿੰਨੀਆਂ ਦੌੜਾਂ ਬਣਾਈਆਂ?",
+      en: "A batter scores {baseValue} runs in an innings. Fours account for {rate1}% of the runs and sixes for {rate2}%. If all other runs are scored by running between the wickets, how many runs is that?",
+      hi: "एक बल्लेबाज़ ने एक पारी में {baseValue} रन बनाए। इनमें से {rate1}% रन चौकों से और {rate2}% छक्कों से बने। बाकी रन उसने विकेटों के बीच दौड़कर बनाए। उसने कितने रन दौड़कर बनाए?",
+      pa: "ਇੱਕ ਬੱਲੇਬਾਜ਼ ਨੇ ਇੱਕ ਪਾਰੀ ਵਿੱਚ {baseValue} ਦੌੜਾਂ ਬਣਾਈਆਂ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ {rate1}% ਦੌੜਾਂ ਚੌਕਿਆਂ ਨਾਲ ਅਤੇ {rate2}% ਛੱਕਿਆਂ ਨਾਲ ਬਣੀਆਂ। ਬਾਕੀ ਦੌੜਾਂ ਉਸ ਨੇ ਵਿਕਟਾਂ ਵਿਚਕਾਰ ਦੌੜ ਕੇ ਬਣਾਈਆਂ। ਉਸ ਨੇ ਕਿੰਨੀਆਂ ਦੌੜਾਂ ਦੌੜ ਕੇ ਬਣਾਈਆਂ?",
     },
     run: (v) => {
       const t = n(v, "baseValue"), a = n(v, "rate1"), b = n(v, "rate2"), rest = 100 - a - b, value = roundTo((t * rest) / 100, 4);
@@ -313,7 +316,7 @@ export const PCT_007_EXTRA_DEFINITIONS: Pct007ExtraDefinition[] = [
     mode: "findPercentFromFraction", cpId: "PCT-CP-004", questionLanguageId: "PCT-QL-511", answerType: "PERCENT", difficulty: "Easy",
     scenarioFamily: "fraction_to_percent", requiredVariables: ["value1", "value2"], cases: fractionCases,
     templates: {
-      en: "Express the fraction {value1}/{value2} as a percentage.",
+      en: "What percentage of {value2} is {value1}?",
       hi: "भिन्न {value1}/{value2} को प्रतिशत में व्यक्त कीजिए।",
       pa: "ਭਿੰਨ {value1}/{value2} ਨੂੰ ਪ੍ਰਤੀਸ਼ਤ ਵਿੱਚ ਪ੍ਰਗਟ ਕਰੋ।",
     },
@@ -331,7 +334,7 @@ export const PCT_007_EXTRA_DEFINITIONS: Pct007ExtraDefinition[] = [
     mode: "findValueFromFractionalRate", cpId: "PCT-CP-004", questionLanguageId: "PCT-QL-512", answerType: "AMOUNT", difficulty: "Easy",
     scenarioFamily: "fractional_rate_value", requiredVariables: ["baseValue", "rateText"], cases: fractionalCases,
     templates: {
-      en: "Find {rateText}% of {baseValue}.",
+      en: "What is the value of {rateText}% of {baseValue}?",
       hi: "{baseValue} का {rateText}% ज्ञात कीजिए।",
       pa: "{baseValue} ਦਾ {rateText}% ਪਤਾ ਕਰੋ।",
     },
@@ -350,7 +353,7 @@ export const PCT_007_EXTRA_DEFINITIONS: Pct007ExtraDefinition[] = [
     mode: "findPercentOfPercentValue", cpId: "PCT-CP-009", questionLanguageId: "PCT-QL-513", answerType: "AMOUNT", difficulty: "Easy",
     scenarioFamily: "percent_of_percent", requiredVariables: ["baseValue", "rate1", "rate2"], cases: percentOfPercentCases,
     templates: {
-      en: "Find {rate1}% of {rate2}% of {baseValue}.",
+      en: "A quantity is {rate2}% of {baseValue}. What is {rate1}% of this quantity?",
       hi: "{baseValue} के {rate2}% का {rate1}% ज्ञात कीजिए।",
       pa: "{baseValue} ਦੇ {rate2}% ਦਾ {rate1}% ਪਤਾ ਕਰੋ।",
     },
@@ -369,7 +372,7 @@ export const PCT_007_EXTRA_DEFINITIONS: Pct007ExtraDefinition[] = [
     mode: "findSmallerNumberFromSum", cpId: "PCT-CP-010", questionLanguageId: "PCT-QL-514", answerType: "AMOUNT", difficulty: "Medium",
     scenarioFamily: "two_numbers_sum_percent", requiredVariables: ["rate1", "value1"], cases: sumCases,
     templates: {
-      en: "The sum of two numbers is {value1}. If one number is {rate1}% of the other, find the smaller number.",
+      en: "Two positive numbers add up to {value1}. The smaller is {rate1}% of the larger. What is the smaller number?",
       hi: "दो संख्याओं का योग {value1} है। यदि एक संख्या दूसरी संख्या का {rate1}% है, तो छोटी संख्या ज्ञात कीजिए।",
       pa: "ਦੋ ਸੰਖਿਆਵਾਂ ਦਾ ਜੋੜ {value1} ਹੈ। ਜੇ ਇੱਕ ਸੰਖਿਆ ਦੂਜੀ ਸੰਖਿਆ ਦਾ {rate1}% ਹੈ, ਤਾਂ ਛੋਟੀ ਸੰਖਿਆ ਪਤਾ ਕਰੋ।",
     },

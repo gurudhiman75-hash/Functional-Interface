@@ -1430,163 +1430,163 @@
   "PCT-CP-008": {
     "families": {
       "PCT-QL-351": {
-        "template": "{subjectA}'s salary is {rate1}% more than {subjectB}'s salary, and {subjectB}'s salary is {rate2}% less than {subjectC}'s salary. By what percent is {subjectA}'s salary more or less than {subjectC}'s salary?",
+        "template": "{subjectB} earns {rate2}% less than {subjectC}. {subjectA} earns {rate1}% more than {subjectB}. Compare {subjectA}'s salary with {subjectC}'s in percentage terms.",
         "difficulty": "Hard"
       },
       "PCT-QL-352": {
-        "template": "{subjectA}'s score is {rate1}% more than {subjectB}'s score, and {subjectB}'s score is {rate2}% less than {subjectC}'s score. By what percent is {subjectA}'s score more or less than {subjectC}'s score?",
+        "template": "{subjectA} scores {rate1}% more than {subjectB}. {subjectB} scores {rate2}% less than {subjectC}. Compare {subjectA}'s score with {subjectC}'s in percentage terms.",
         "difficulty": "Hard"
       },
       "PCT-QL-353": {
-        "template": "{subjectA}'s population is {rate1}% more than {subjectB}'s population, and {subjectB}'s population is {rate2}% less than {subjectC}'s population. By what percent is {subjectA}'s population more or less than {subjectC}'s population?",
+        "template": "{subjectB} has {rate2}% fewer residents than {subjectC}. {subjectA} has {rate1}% more residents than {subjectB}. Compare {subjectA}'s population with {subjectC}'s in percentage terms.",
         "difficulty": "Hard"
       },
       "PCT-QL-354": {
-        "template": "{subjectA}'s production is {rate1}% more than {subjectB}'s production, and {subjectB}'s production is {rate2}% less than {subjectC}'s production. By what percent is {subjectA}'s production more or less than {subjectC}'s production?",
+        "template": "{subjectA} produces {rate1}% more units than {subjectB}. {subjectB} produces {rate2}% fewer units than {subjectC}. Compare {subjectA}'s output with {subjectC}'s in percentage terms.",
         "difficulty": "Hard"
       },
       "PCT-QL-355": {
-        "template": "{subjectA}'s price is {rate1}% more than {subjectB}'s price, and {subjectB}'s price is {rate2}% less than {subjectC}'s price. By what percent is {subjectA}'s price more or less than {subjectC}'s price?",
+        "template": "{subjectB} costs {rate2}% less than {subjectC}. {subjectA} costs {rate1}% more than {subjectB}. Compare {subjectA}'s price with {subjectC}'s in percentage terms.",
         "difficulty": "Hard"
       },
       "PCT-QL-356": {
-        "template": "{subjectA}'s sales figure is {rate1}% more than {subjectB}'s sales figure, and {subjectB}'s sales figure is {rate2}% less than {subjectC}'s sales figure. By what percent is {subjectA}'s sales figure more or less than {subjectC}'s sales figure?",
+        "template": "{subjectA} generates {rate1}% more sales revenue than {subjectB}. {subjectB} generates {rate2}% less sales revenue than {subjectC}. Compare {subjectA}'s sales revenue with {subjectC}'s in percentage terms.",
         "difficulty": "Hard"
       },
       "PCT-QL-357": {
-        "template": "{subjectA}'s attendance is {rate1}% more than {subjectB}'s attendance, and {subjectB}'s attendance is {rate2}% less than {subjectC}'s attendance. By what percent is {subjectA}'s attendance more or less than {subjectC}'s attendance?",
+        "template": "{subjectB} has {rate2}% fewer students present than {subjectC}. {subjectA} has {rate1}% more students present than {subjectB}. Compare {subjectA}'s attendance with {subjectC}'s in percentage terms.",
         "difficulty": "Hard"
       },
       "PCT-QL-358": {
-        "template": "{subjectA}'s stock is {rate1}% more than {subjectB}'s stock, and {subjectB}'s stock is {rate2}% less than {subjectC}'s stock. By what percent is {subjectA}'s stock more or less than {subjectC}'s stock?",
+        "template": "{subjectA} holds {rate1}% more items than {subjectB}. {subjectB} holds {rate2}% fewer items than {subjectC}. Compare {subjectA}'s stock with {subjectC}'s in percentage terms.",
         "difficulty": "Hard"
       },
       "PCT-QL-359": {
-        "template": "{subjectA}'s passenger count is {rate1}% more than {subjectB}'s passenger count, and {subjectB}'s passenger count is {rate2}% less than {subjectC}'s passenger count. By what percent is {subjectA}'s passenger count more or less than {subjectC}'s passenger count?",
+        "template": "{subjectB} carries {rate2}% fewer passengers than {subjectC}. {subjectA} carries {rate1}% more passengers than {subjectB}. Compare {subjectA}'s passenger count with {subjectC}'s in percentage terms.",
         "difficulty": "Hard"
       },
       "PCT-QL-360": {
-        "template": "{subjectA}'s electricity usage is {rate1}% more than {subjectB}'s electricity usage, and {subjectB}'s electricity usage is {rate2}% less than {subjectC}'s electricity usage. By what percent is {subjectA}'s electricity usage more or less than {subjectC}'s electricity usage?",
+        "template": "{subjectA} uses {rate1}% more electricity than {subjectB}. {subjectB} uses {rate2}% less electricity than {subjectC}. Compare {subjectA}'s electricity consumption with {subjectC}'s in percentage terms.",
         "difficulty": "Hard"
       },
       "PCT-QL-361": {
-        "template": "{subjectA}'s salary is {rate1}% less than {subjectB}'s salary, and {subjectB}'s salary is {rate2}% more than {subjectC}'s salary. By what percent is {subjectA}'s salary more or less than {subjectC}'s salary?",
+        "template": "{subjectB} earns {rate2}% more than {subjectC}. {subjectA} earns {rate1}% less than {subjectB}. Taking {subjectC}'s salary as the base, how does {subjectA}'s salary compare in percentage terms?",
         "difficulty": "Hard"
       },
       "PCT-QL-362": {
-        "template": "{subjectA}'s score is {rate1}% less than {subjectB}'s score, and {subjectB}'s score is {rate2}% more than {subjectC}'s score. By what percent is {subjectA}'s score more or less than {subjectC}'s score?",
+        "template": "{subjectA} scores {rate1}% less than {subjectB}. {subjectB} scores {rate2}% more than {subjectC}. Taking {subjectC}'s score as the base, how does {subjectA}'s score compare in percentage terms?",
         "difficulty": "Hard"
       },
       "PCT-QL-363": {
-        "template": "{subjectA}'s population is {rate1}% less than {subjectB}'s population, and {subjectB}'s population is {rate2}% more than {subjectC}'s population. By what percent is {subjectA}'s population more or less than {subjectC}'s population?",
+        "template": "{subjectB} has {rate2}% more residents than {subjectC}. {subjectA} has {rate1}% fewer residents than {subjectB}. Taking {subjectC}'s population as the base, how does {subjectA}'s population compare in percentage terms?",
         "difficulty": "Hard"
       },
       "PCT-QL-364": {
-        "template": "{subjectA}'s production is {rate1}% less than {subjectB}'s production, and {subjectB}'s production is {rate2}% more than {subjectC}'s production. By what percent is {subjectA}'s production more or less than {subjectC}'s production?",
+        "template": "{subjectA} produces {rate1}% fewer units than {subjectB}. {subjectB} produces {rate2}% more units than {subjectC}. Taking {subjectC}'s output as the base, how does {subjectA}'s output compare in percentage terms?",
         "difficulty": "Hard"
       },
       "PCT-QL-365": {
-        "template": "{subjectA}'s price is {rate1}% less than {subjectB}'s price, and {subjectB}'s price is {rate2}% more than {subjectC}'s price. By what percent is {subjectA}'s price more or less than {subjectC}'s price?",
+        "template": "{subjectB} costs {rate2}% more than {subjectC}. {subjectA} costs {rate1}% less than {subjectB}. Taking {subjectC}'s price as the base, how does {subjectA}'s price compare in percentage terms?",
         "difficulty": "Hard"
       },
       "PCT-QL-366": {
-        "template": "{subjectA}'s sales figure is {rate1}% less than {subjectB}'s sales figure, and {subjectB}'s sales figure is {rate2}% more than {subjectC}'s sales figure. By what percent is {subjectA}'s sales figure more or less than {subjectC}'s sales figure?",
+        "template": "{subjectA} generates {rate1}% less sales revenue than {subjectB}. {subjectB} generates {rate2}% more sales revenue than {subjectC}. Taking {subjectC}'s sales revenue as the base, how does {subjectA}'s sales revenue compare in percentage terms?",
         "difficulty": "Hard"
       },
       "PCT-QL-367": {
-        "template": "{subjectA}'s attendance is {rate1}% less than {subjectB}'s attendance, and {subjectB}'s attendance is {rate2}% more than {subjectC}'s attendance. By what percent is {subjectA}'s attendance more or less than {subjectC}'s attendance?",
+        "template": "{subjectB} has {rate2}% more students present than {subjectC}. {subjectA} has {rate1}% fewer students present than {subjectB}. Taking {subjectC}'s attendance as the base, how does {subjectA}'s attendance compare in percentage terms?",
         "difficulty": "Hard"
       },
       "PCT-QL-368": {
-        "template": "{subjectA}'s stock is {rate1}% less than {subjectB}'s stock, and {subjectB}'s stock is {rate2}% more than {subjectC}'s stock. By what percent is {subjectA}'s stock more or less than {subjectC}'s stock?",
+        "template": "{subjectA} holds {rate1}% fewer items than {subjectB}. {subjectB} holds {rate2}% more items than {subjectC}. Taking {subjectC}'s stock as the base, how does {subjectA}'s stock compare in percentage terms?",
         "difficulty": "Hard"
       },
       "PCT-QL-369": {
-        "template": "{subjectA}'s passenger count is {rate1}% less than {subjectB}'s passenger count, and {subjectB}'s passenger count is {rate2}% more than {subjectC}'s passenger count. By what percent is {subjectA}'s passenger count more or less than {subjectC}'s passenger count?",
+        "template": "{subjectB} carries {rate2}% more passengers than {subjectC}. {subjectA} carries {rate1}% fewer passengers than {subjectB}. Taking {subjectC}'s passenger count as the base, how does {subjectA}'s passenger count compare in percentage terms?",
         "difficulty": "Hard"
       },
       "PCT-QL-370": {
-        "template": "{subjectA}'s electricity usage is {rate1}% less than {subjectB}'s electricity usage, and {subjectB}'s electricity usage is {rate2}% more than {subjectC}'s electricity usage. By what percent is {subjectA}'s electricity usage more or less than {subjectC}'s electricity usage?",
+        "template": "{subjectA} uses {rate1}% less electricity than {subjectB}. {subjectB} uses {rate2}% more electricity than {subjectC}. Taking {subjectC}'s electricity consumption as the base, how does {subjectA}'s electricity consumption compare in percentage terms?",
         "difficulty": "Hard"
       },
       "PCT-QL-371": {
-        "template": "{subjectA}'s salary is {rate1}% more than {subjectB}'s salary, and {subjectB}'s salary is {rate2}% more than {subjectC}'s salary. By what percent is {subjectA}'s salary more or less than {subjectC}'s salary?",
+        "template": "{subjectB} earns {rate2}% more than {subjectC}. {subjectA} earns {rate1}% more than {subjectB}. By what percentage does {subjectA}'s salary exceed {subjectC}'s?",
         "difficulty": "Hard"
       },
       "PCT-QL-372": {
-        "template": "{subjectA}'s score is {rate1}% more than {subjectB}'s score, and {subjectB}'s score is {rate2}% more than {subjectC}'s score. By what percent is {subjectA}'s score more or less than {subjectC}'s score?",
+        "template": "{subjectA} scores {rate1}% more than {subjectB}. {subjectB} scores {rate2}% more than {subjectC}. By what percentage does {subjectA}'s score exceed {subjectC}'s?",
         "difficulty": "Hard"
       },
       "PCT-QL-373": {
-        "template": "{subjectA}'s population is {rate1}% more than {subjectB}'s population, and {subjectB}'s population is {rate2}% more than {subjectC}'s population. By what percent is {subjectA}'s population more or less than {subjectC}'s population?",
+        "template": "{subjectB} has {rate2}% more residents than {subjectC}. {subjectA} has {rate1}% more residents than {subjectB}. By what percentage does {subjectA}'s population exceed {subjectC}'s?",
         "difficulty": "Hard"
       },
       "PCT-QL-374": {
-        "template": "{subjectA}'s production is {rate1}% more than {subjectB}'s production, and {subjectB}'s production is {rate2}% more than {subjectC}'s production. By what percent is {subjectA}'s production more or less than {subjectC}'s production?",
+        "template": "{subjectA} produces {rate1}% more units than {subjectB}. {subjectB} produces {rate2}% more units than {subjectC}. By what percentage does {subjectA}'s output exceed {subjectC}'s?",
         "difficulty": "Hard"
       },
       "PCT-QL-375": {
-        "template": "{subjectA}'s price is {rate1}% more than {subjectB}'s price, and {subjectB}'s price is {rate2}% more than {subjectC}'s price. By what percent is {subjectA}'s price more or less than {subjectC}'s price?",
+        "template": "{subjectB} costs {rate2}% more than {subjectC}. {subjectA} costs {rate1}% more than {subjectB}. By what percentage does {subjectA}'s price exceed {subjectC}'s?",
         "difficulty": "Hard"
       },
       "PCT-QL-376": {
-        "template": "{subjectA}'s sales figure is {rate1}% more than {subjectB}'s sales figure, and {subjectB}'s sales figure is {rate2}% more than {subjectC}'s sales figure. By what percent is {subjectA}'s sales figure more or less than {subjectC}'s sales figure?",
+        "template": "{subjectA} generates {rate1}% more sales revenue than {subjectB}. {subjectB} generates {rate2}% more sales revenue than {subjectC}. By what percentage does {subjectA}'s sales revenue exceed {subjectC}'s?",
         "difficulty": "Hard"
       },
       "PCT-QL-377": {
-        "template": "{subjectA}'s attendance is {rate1}% more than {subjectB}'s attendance, and {subjectB}'s attendance is {rate2}% more than {subjectC}'s attendance. By what percent is {subjectA}'s attendance more or less than {subjectC}'s attendance?",
+        "template": "{subjectB} has {rate2}% more students present than {subjectC}. {subjectA} has {rate1}% more students present than {subjectB}. By what percentage does {subjectA}'s attendance exceed {subjectC}'s?",
         "difficulty": "Hard"
       },
       "PCT-QL-378": {
-        "template": "{subjectA}'s stock is {rate1}% more than {subjectB}'s stock, and {subjectB}'s stock is {rate2}% more than {subjectC}'s stock. By what percent is {subjectA}'s stock more or less than {subjectC}'s stock?",
+        "template": "{subjectA} holds {rate1}% more items than {subjectB}. {subjectB} holds {rate2}% more items than {subjectC}. By what percentage does {subjectA}'s stock exceed {subjectC}'s?",
         "difficulty": "Hard"
       },
       "PCT-QL-379": {
-        "template": "{subjectA}'s passenger count is {rate1}% more than {subjectB}'s passenger count, and {subjectB}'s passenger count is {rate2}% more than {subjectC}'s passenger count. By what percent is {subjectA}'s passenger count more or less than {subjectC}'s passenger count?",
+        "template": "{subjectB} carries {rate2}% more passengers than {subjectC}. {subjectA} carries {rate1}% more passengers than {subjectB}. By what percentage does {subjectA}'s passenger count exceed {subjectC}'s?",
         "difficulty": "Hard"
       },
       "PCT-QL-380": {
-        "template": "{subjectA}'s electricity usage is {rate1}% more than {subjectB}'s electricity usage, and {subjectB}'s electricity usage is {rate2}% more than {subjectC}'s electricity usage. By what percent is {subjectA}'s electricity usage more or less than {subjectC}'s electricity usage?",
+        "template": "{subjectA} uses {rate1}% more electricity than {subjectB}. {subjectB} uses {rate2}% more electricity than {subjectC}. By what percentage does {subjectA}'s electricity consumption exceed {subjectC}'s?",
         "difficulty": "Hard"
       },
       "PCT-QL-381": {
-        "template": "{subjectA}'s salary is {rate1}% less than {subjectB}'s salary, and {subjectB}'s salary is {rate2}% less than {subjectC}'s salary. By what percent is {subjectA}'s salary more or less than {subjectC}'s salary?",
+        "template": "{subjectB} earns {rate2}% less than {subjectC}. {subjectA} earns {rate1}% less than {subjectB}. By what percentage is {subjectA}'s salary below {subjectC}'s?",
         "difficulty": "Hard"
       },
       "PCT-QL-382": {
-        "template": "{subjectA}'s score is {rate1}% less than {subjectB}'s score, and {subjectB}'s score is {rate2}% less than {subjectC}'s score. By what percent is {subjectA}'s score more or less than {subjectC}'s score?",
+        "template": "{subjectA} scores {rate1}% less than {subjectB}. {subjectB} scores {rate2}% less than {subjectC}. By what percentage is {subjectA}'s score below {subjectC}'s?",
         "difficulty": "Hard"
       },
       "PCT-QL-383": {
-        "template": "{subjectA}'s population is {rate1}% less than {subjectB}'s population, and {subjectB}'s population is {rate2}% less than {subjectC}'s population. By what percent is {subjectA}'s population more or less than {subjectC}'s population?",
+        "template": "{subjectB} has {rate2}% fewer residents than {subjectC}. {subjectA} has {rate1}% fewer residents than {subjectB}. By what percentage is {subjectA}'s population below {subjectC}'s?",
         "difficulty": "Hard"
       },
       "PCT-QL-384": {
-        "template": "{subjectA}'s production is {rate1}% less than {subjectB}'s production, and {subjectB}'s production is {rate2}% less than {subjectC}'s production. By what percent is {subjectA}'s production more or less than {subjectC}'s production?",
+        "template": "{subjectA} produces {rate1}% fewer units than {subjectB}. {subjectB} produces {rate2}% fewer units than {subjectC}. By what percentage is {subjectA}'s output below {subjectC}'s?",
         "difficulty": "Hard"
       },
       "PCT-QL-385": {
-        "template": "{subjectA}'s price is {rate1}% less than {subjectB}'s price, and {subjectB}'s price is {rate2}% less than {subjectC}'s price. By what percent is {subjectA}'s price more or less than {subjectC}'s price?",
+        "template": "{subjectB} costs {rate2}% less than {subjectC}. {subjectA} costs {rate1}% less than {subjectB}. By what percentage is {subjectA}'s price below {subjectC}'s?",
         "difficulty": "Hard"
       },
       "PCT-QL-386": {
-        "template": "{subjectA}'s sales figure is {rate1}% less than {subjectB}'s sales figure, and {subjectB}'s sales figure is {rate2}% less than {subjectC}'s sales figure. By what percent is {subjectA}'s sales figure more or less than {subjectC}'s sales figure?",
+        "template": "{subjectA} generates {rate1}% less sales revenue than {subjectB}. {subjectB} generates {rate2}% less sales revenue than {subjectC}. By what percentage is {subjectA}'s sales revenue below {subjectC}'s?",
         "difficulty": "Hard"
       },
       "PCT-QL-387": {
-        "template": "{subjectA}'s attendance is {rate1}% less than {subjectB}'s attendance, and {subjectB}'s attendance is {rate2}% less than {subjectC}'s attendance. By what percent is {subjectA}'s attendance more or less than {subjectC}'s attendance?",
+        "template": "{subjectB} has {rate2}% fewer students present than {subjectC}. {subjectA} has {rate1}% fewer students present than {subjectB}. By what percentage is {subjectA}'s attendance below {subjectC}'s?",
         "difficulty": "Hard"
       },
       "PCT-QL-388": {
-        "template": "{subjectA}'s stock is {rate1}% less than {subjectB}'s stock, and {subjectB}'s stock is {rate2}% less than {subjectC}'s stock. By what percent is {subjectA}'s stock more or less than {subjectC}'s stock?",
+        "template": "{subjectA} holds {rate1}% fewer items than {subjectB}. {subjectB} holds {rate2}% fewer items than {subjectC}. By what percentage is {subjectA}'s stock below {subjectC}'s?",
         "difficulty": "Hard"
       },
       "PCT-QL-389": {
-        "template": "{subjectA}'s passenger count is {rate1}% less than {subjectB}'s passenger count, and {subjectB}'s passenger count is {rate2}% less than {subjectC}'s passenger count. By what percent is {subjectA}'s passenger count more or less than {subjectC}'s passenger count?",
+        "template": "{subjectB} carries {rate2}% fewer passengers than {subjectC}. {subjectA} carries {rate1}% fewer passengers than {subjectB}. By what percentage is {subjectA}'s passenger count below {subjectC}'s?",
         "difficulty": "Hard"
       },
       "PCT-QL-390": {
-        "template": "{subjectA}'s electricity usage is {rate1}% less than {subjectB}'s electricity usage, and {subjectB}'s electricity usage is {rate2}% less than {subjectC}'s electricity usage. By what percent is {subjectA}'s electricity usage more or less than {subjectC}'s electricity usage?",
+        "template": "{subjectA} uses {rate1}% less electricity than {subjectB}. {subjectB} uses {rate2}% less electricity than {subjectC}. By what percentage is {subjectA}'s electricity consumption below {subjectC}'s?",
         "difficulty": "Hard"
       },
       "PCT-QL-391": {
@@ -1634,163 +1634,163 @@
   "PCT-CP-009": {
     "families": {
       "PCT-QL-401": {
-        "template": "The pass percentage rises from {oldRate}% to {newRate}%. Find the increase in percentage points.",
+        "template": "The pass rate for a school rose from {oldRate}% to {newRate}%. By how many percentage points did the pass rate rise?",
         "difficulty": "Medium"
       },
       "PCT-QL-402": {
-        "template": "The attendance percentage rises from {oldRate}% to {newRate}%. Find the increase in percentage points.",
+        "template": "The attendance rate for a college rose from {oldRate}% to {newRate}%. By how many percentage points did the attendance rate rise?",
         "difficulty": "Medium"
       },
       "PCT-QL-403": {
-        "template": "The literacy rate rises from {oldRate}% to {newRate}%. Find the increase in percentage points.",
+        "template": "The literacy rate for a district rose from {oldRate}% to {newRate}%. By how many percentage points did the literacy rate rise?",
         "difficulty": "Medium"
       },
       "PCT-QL-404": {
-        "template": "The selection rate rises from {oldRate}% to {newRate}%. Find the increase in percentage points.",
+        "template": "The selection rate for a recruitment drive rose from {oldRate}% to {newRate}%. By how many percentage points did the selection rate rise?",
         "difficulty": "Medium"
       },
       "PCT-QL-405": {
-        "template": "The success rate rises from {oldRate}% to {newRate}%. Find the increase in percentage points.",
+        "template": "The success rate for a training programme rose from {oldRate}% to {newRate}%. By how many percentage points did the success rate rise?",
         "difficulty": "Medium"
       },
       "PCT-QL-406": {
-        "template": "The defect percentage rises from {oldRate}% to {newRate}%. Find the increase in percentage points.",
+        "template": "The defect rate for a factory rose from {oldRate}% to {newRate}%. By how many percentage points did the defect rate rise?",
         "difficulty": "Medium"
       },
       "PCT-QL-407": {
-        "template": "A company's market share rises from {oldRate}% to {newRate}%. Find the increase in percentage points.",
+        "template": "The market share for a company rose from {oldRate}% to {newRate}%. By how many percentage points did the market share rise?",
         "difficulty": "Medium"
       },
       "PCT-QL-408": {
-        "template": "The occupancy rate rises from {oldRate}% to {newRate}%. Find the increase in percentage points.",
+        "template": "The occupancy rate for a hotel rose from {oldRate}% to {newRate}%. By how many percentage points did the occupancy rate rise?",
         "difficulty": "Medium"
       },
       "PCT-QL-409": {
-        "template": "The polling percentage rises from {oldRate}% to {newRate}%. Find the increase in percentage points.",
+        "template": "The voter turnout for a constituency rose from {oldRate}% to {newRate}%. By how many percentage points did the voter turnout rise?",
         "difficulty": "Medium"
       },
       "PCT-QL-410": {
-        "template": "The approval rate rises from {oldRate}% to {newRate}%. Find the increase in percentage points.",
+        "template": "The approval rate for a lending scheme rose from {oldRate}% to {newRate}%. By how many percentage points did the approval rate rise?",
         "difficulty": "Medium"
       },
       "PCT-QL-411": {
-        "template": "The pass percentage rises from {oldRate}% to {newRate}%. Find the relative percentage increase.",
+        "template": "The pass rate for a school rose from {oldRate}% to {newRate}%. What was the percentage increase relative to the original pass rate?",
         "difficulty": "Medium"
       },
       "PCT-QL-412": {
-        "template": "The attendance percentage rises from {oldRate}% to {newRate}%. Find the relative percentage increase.",
+        "template": "The attendance rate for a college rose from {oldRate}% to {newRate}%. What was the percentage increase relative to the original attendance rate?",
         "difficulty": "Medium"
       },
       "PCT-QL-413": {
-        "template": "The literacy rate rises from {oldRate}% to {newRate}%. Find the relative percentage increase.",
+        "template": "The literacy rate for a district rose from {oldRate}% to {newRate}%. What was the percentage increase relative to the original literacy rate?",
         "difficulty": "Medium"
       },
       "PCT-QL-414": {
-        "template": "The selection rate rises from {oldRate}% to {newRate}%. Find the relative percentage increase.",
+        "template": "The selection rate for a recruitment drive rose from {oldRate}% to {newRate}%. What was the percentage increase relative to the original selection rate?",
         "difficulty": "Medium"
       },
       "PCT-QL-415": {
-        "template": "The success rate rises from {oldRate}% to {newRate}%. Find the relative percentage increase.",
+        "template": "The success rate for a training programme rose from {oldRate}% to {newRate}%. What was the percentage increase relative to the original success rate?",
         "difficulty": "Medium"
       },
       "PCT-QL-416": {
-        "template": "The defect percentage rises from {oldRate}% to {newRate}%. Find the relative percentage increase.",
+        "template": "The defect rate for a factory rose from {oldRate}% to {newRate}%. What was the percentage increase relative to the original defect rate?",
         "difficulty": "Medium"
       },
       "PCT-QL-417": {
-        "template": "A company's market share rises from {oldRate}% to {newRate}%. Find the relative percentage increase.",
+        "template": "The market share for a company rose from {oldRate}% to {newRate}%. What was the percentage increase relative to the original market share?",
         "difficulty": "Medium"
       },
       "PCT-QL-418": {
-        "template": "The occupancy rate rises from {oldRate}% to {newRate}%. Find the relative percentage increase.",
+        "template": "The occupancy rate for a hotel rose from {oldRate}% to {newRate}%. What was the percentage increase relative to the original occupancy rate?",
         "difficulty": "Medium"
       },
       "PCT-QL-419": {
-        "template": "The polling percentage rises from {oldRate}% to {newRate}%. Find the relative percentage increase.",
+        "template": "The voter turnout for a constituency rose from {oldRate}% to {newRate}%. What was the percentage increase relative to the original voter turnout?",
         "difficulty": "Medium"
       },
       "PCT-QL-420": {
-        "template": "The approval rate rises from {oldRate}% to {newRate}%. Find the relative percentage increase.",
+        "template": "The approval rate for a lending scheme rose from {oldRate}% to {newRate}%. What was the percentage increase relative to the original approval rate?",
         "difficulty": "Medium"
       },
       "PCT-QL-421": {
-        "template": "A school's pass percentage rises from {oldRate}% to {newRate}%. State both the increase in percentage points and the relative percentage increase.",
+        "template": "The pass rate for a school rose from {oldRate}% to {newRate}%. Express the rise in percentage points and as a percentage of the original rate, in that order.",
         "difficulty": "Hard"
       },
       "PCT-QL-422": {
-        "template": "A class attendance percentage rises from {oldRate}% to {newRate}%. State both the increase in percentage points and the relative percentage increase.",
+        "template": "The attendance rate for a college rose from {oldRate}% to {newRate}%. Express the rise in percentage points and as a percentage of the original rate, in that order.",
         "difficulty": "Hard"
       },
       "PCT-QL-423": {
-        "template": "The literacy rate of a town rises from {oldRate}% to {newRate}%. State both the increase in percentage points and the relative percentage increase.",
+        "template": "The literacy rate for a district rose from {oldRate}% to {newRate}%. Express the rise in percentage points and as a percentage of the original rate, in that order.",
         "difficulty": "Hard"
       },
       "PCT-QL-424": {
-        "template": "A recruitment board raises the selection rate from {oldRate}% to {newRate}%. State both the increase in percentage points and the relative percentage increase.",
+        "template": "The selection rate for a recruitment drive rose from {oldRate}% to {newRate}%. Express the rise in percentage points and as a percentage of the original rate, in that order.",
         "difficulty": "Hard"
       },
       "PCT-QL-425": {
-        "template": "The success rate of a training batch rises from {oldRate}% to {newRate}%. State both the increase in percentage points and the relative percentage increase.",
+        "template": "The success rate for a training programme rose from {oldRate}% to {newRate}%. Express the rise in percentage points and as a percentage of the original rate, in that order.",
         "difficulty": "Hard"
       },
       "PCT-QL-426": {
-        "template": "A factory reports that the defect percentage rises from {oldRate}% to {newRate}%. State both the increase in percentage points and the relative percentage increase.",
+        "template": "The defect rate for a factory rose from {oldRate}% to {newRate}%. Express the rise in percentage points and as a percentage of the original rate, in that order.",
         "difficulty": "Hard"
       },
       "PCT-QL-427": {
-        "template": "A company's market share rises from {oldRate}% to {newRate}%. State both the increase in percentage points and the relative percentage increase.",
+        "template": "The market share for a company rose from {oldRate}% to {newRate}%. Express the rise in percentage points and as a percentage of the original rate, in that order.",
         "difficulty": "Hard"
       },
       "PCT-QL-428": {
-        "template": "The occupancy rate of a hotel rises from {oldRate}% to {newRate}%. State both the increase in percentage points and the relative percentage increase.",
+        "template": "The occupancy rate for a hotel rose from {oldRate}% to {newRate}%. Express the rise in percentage points and as a percentage of the original rate, in that order.",
         "difficulty": "Hard"
       },
       "PCT-QL-429": {
-        "template": "The polling percentage rises from {oldRate}% to {newRate}%. State both the increase in percentage points and the relative percentage increase.",
+        "template": "The voter turnout for a constituency rose from {oldRate}% to {newRate}%. Express the rise in percentage points and as a percentage of the original rate, in that order.",
         "difficulty": "Hard"
       },
       "PCT-QL-430": {
-        "template": "The approval rate rises from {oldRate}% to {newRate}%. State both the increase in percentage points and the relative percentage increase.",
+        "template": "The approval rate for a lending scheme rose from {oldRate}% to {newRate}%. Express the rise in percentage points and as a percentage of the original rate, in that order.",
         "difficulty": "Hard"
       },
       "PCT-QL-431": {
-        "template": "In a school result, the pass percentage goes up from {oldRate}% to {newRate}%. How many percentage points has it increased?",
+        "template": "The pass rate for a school is now {newRate}%, up from {oldRate}%. What is the difference between the two rates in percentage points?",
         "difficulty": "Hard"
       },
       "PCT-QL-432": {
-        "template": "In a class report, the attendance percentage goes up from {oldRate}% to {newRate}%. How many percentage points has it increased?",
+        "template": "The attendance rate for a college is now {newRate}%, up from {oldRate}%. What is the difference between the two rates in percentage points?",
         "difficulty": "Hard"
       },
       "PCT-QL-433": {
-        "template": "In a district report, the literacy rate goes up from {oldRate}% to {newRate}%. How many percentage points has it increased?",
+        "template": "The literacy rate for a district is now {newRate}%, up from {oldRate}%. What is the difference between the two rates in percentage points?",
         "difficulty": "Hard"
       },
       "PCT-QL-434": {
-        "template": "In a recruitment report, the selection rate goes up from {oldRate}% to {newRate}%. How many percentage points has it increased?",
+        "template": "The selection rate for a recruitment drive is now {newRate}%, up from {oldRate}%. What is the difference between the two rates in percentage points?",
         "difficulty": "Hard"
       },
       "PCT-QL-435": {
-        "template": "In a training review, the success rate goes up from {oldRate}% to {newRate}%. How many percentage points has it increased?",
+        "template": "The success rate for a training programme is now {newRate}%, up from {oldRate}%. What is the difference between the two rates in percentage points?",
         "difficulty": "Hard"
       },
       "PCT-QL-436": {
-        "template": "In a factory report, the defect percentage goes up from {oldRate}% to {newRate}%. How many percentage points has it increased?",
+        "template": "The defect rate for a factory is now {newRate}%, up from {oldRate}%. What is the difference between the two rates in percentage points?",
         "difficulty": "Hard"
       },
       "PCT-QL-437": {
-        "template": "In a business review, the company's market share goes up from {oldRate}% to {newRate}%. How many percentage points has it increased?",
+        "template": "The market share for a company is now {newRate}%, up from {oldRate}%. What is the difference between the two rates in percentage points?",
         "difficulty": "Hard"
       },
       "PCT-QL-438": {
-        "template": "In a hotel report, the occupancy rate goes up from {oldRate}% to {newRate}%. How many percentage points has it increased?",
+        "template": "The occupancy rate for a hotel is now {newRate}%, up from {oldRate}%. What is the difference between the two rates in percentage points?",
         "difficulty": "Hard"
       },
       "PCT-QL-439": {
-        "template": "In an election report, the polling percentage goes up from {oldRate}% to {newRate}%. How many percentage points has it increased?",
+        "template": "The voter turnout for a constituency is now {newRate}%, up from {oldRate}%. What is the difference between the two rates in percentage points?",
         "difficulty": "Hard"
       },
       "PCT-QL-440": {
-        "template": "In a survey report, the approval rate goes up from {oldRate}% to {newRate}%. How many percentage points has it increased?",
+        "template": "The approval rate for a lending scheme is now {newRate}%, up from {oldRate}%. What is the difference between the two rates in percentage points?",
         "difficulty": "Hard"
       },
       "PCT-QL-441": {
@@ -1878,43 +1878,43 @@
         "difficulty": "Medium"
       },
       "PCT-QL-461": {
-        "template": "{subjectA} earns {rate1}% of Rs. {baseValue1}, while {subjectB} earns {rate2}% of Rs. {baseValue2}. Find the difference between their actual earnings.",
+        "template": "{subjectA} earns {rate1}% of a potential bonus of ₹{baseValue1}. {subjectB} earns {rate2}% of a potential bonus of ₹{baseValue2}. Find the difference between the two bonuses.",
         "difficulty": "Medium"
       },
       "PCT-QL-462": {
-        "template": "{subjectA} scores {rate1}% of {baseValue1} marks, while {subjectB} scores {rate2}% of {baseValue2} marks. Who scores more in actual marks, and by how many?",
+        "template": "{subjectA} scores {rate1}% in a test worth {baseValue1} marks. {subjectB} scores {rate2}% in a test worth {baseValue2} marks. Find the difference between the two scores.",
         "difficulty": "Medium"
       },
       "PCT-QL-463": {
-        "template": "In {subjectA}, {rate1}% of {baseValue1} people are literate, while in {subjectB}, {rate2}% of {baseValue2} people are literate. Find the difference in the actual number of literate people.",
+        "template": "{subjectA} has {baseValue1} residents, of whom {rate1}% are literate. {subjectB} has {baseValue2} residents, of whom {rate2}% are literate. Find the difference between the two numbers of literate residents.",
         "difficulty": "Medium"
       },
       "PCT-QL-464": {
-        "template": "{subjectA} produces {rate1}% of {baseValue1} units, while {subjectB} produces {rate2}% of {baseValue2} units. Which unit has the higher actual output, and by how many units?",
+        "template": "{subjectA} meets {rate1}% of a target of {baseValue1} units. {subjectB} meets {rate2}% of a target of {baseValue2} units. Find the difference between the two production totals.",
         "difficulty": "Medium"
       },
       "PCT-QL-465": {
-        "template": "{subjectA} is sold at {rate1}% of Rs. {baseValue1}, while {subjectB} is sold at {rate2}% of Rs. {baseValue2}. Find the difference between their actual selling values.",
+        "template": "{subjectA} sells for {rate1}% of its marked price of ₹{baseValue1}. {subjectB} sells for {rate2}% of its marked price of ₹{baseValue2}. Find the difference between the two selling prices.",
         "difficulty": "Medium"
       },
       "PCT-QL-466": {
-        "template": "{subjectA} records sales equal to {rate1}% of Rs. {baseValue1}, while {subjectB} records sales equal to {rate2}% of Rs. {baseValue2}. Which store has higher actual sales, and by how much?",
+        "template": "{subjectA} achieves {rate1}% of a sales target of ₹{baseValue1}. {subjectB} achieves {rate2}% of a sales target of ₹{baseValue2}. Find the difference between the two sales figures.",
         "difficulty": "Medium"
       },
       "PCT-QL-467": {
-        "template": "In {subjectA}, {rate1}% of {baseValue1} students were present, while in {subjectB}, {rate2}% of {baseValue2} students were present. Find the difference in the actual number present.",
+        "template": "{subjectA} has {baseValue1} students, of whom {rate1}% are present. {subjectB} has {baseValue2} students, of whom {rate2}% are present. Find the difference between the two numbers of students present.",
         "difficulty": "Medium"
       },
       "PCT-QL-468": {
-        "template": "{subjectA} sold {rate1}% of {baseValue1} items, while {subjectB} sold {rate2}% of {baseValue2} items. Which warehouse sold more items in actual number, and by how many?",
+        "template": "{subjectA} sells {rate1}% of its {baseValue1} items. {subjectB} sells {rate2}% of its {baseValue2} items. Find the difference between the two numbers of items sold.",
         "difficulty": "Medium"
       },
       "PCT-QL-469": {
-        "template": "{subjectA} carried {rate1}% of {baseValue1} passengers, while {subjectB} carried {rate2}% of {baseValue2} passengers. Find the difference in the actual number of passengers carried.",
+        "template": "{subjectA} operates at {rate1}% of its capacity of {baseValue1} passengers. {subjectB} operates at {rate2}% of its capacity of {baseValue2} passengers. Find the difference between the two passenger counts.",
         "difficulty": "Medium"
       },
       "PCT-QL-470": {
-        "template": "{subjectA} consumed {rate1}% of {baseValue1} units, while {subjectB} consumed {rate2}% of {baseValue2} units. Find the difference in the actual number of units used.",
+        "template": "{subjectA} uses {rate1}% of an allocation of {baseValue1} units of electricity. {subjectB} uses {rate2}% of an allocation of {baseValue2} units of electricity. Find the difference between the two amounts of electricity used.",
         "difficulty": "Medium"
       },
       "PCT-QL-471": {
@@ -1958,43 +1958,43 @@
         "difficulty": "Hard"
       },
       "PCT-QL-481": {
-        "template": "{subjectA} earns {rate1}% of Rs. {baseValue1}, while {subjectB} earns {rate2}% of Rs. {baseValue2}. By what percent is the higher actual earning more than the lower one?",
+        "template": "{subjectA} earns {rate1}% of a potential bonus of ₹{baseValue1}. {subjectB} earns {rate2}% of a potential bonus of ₹{baseValue2}. Compare the two bonuses. By what percentage does the larger exceed the smaller?",
         "difficulty": "Hard"
       },
       "PCT-QL-482": {
-        "template": "{subjectA} scores {rate1}% of {baseValue1} marks, while {subjectB} scores {rate2}% of {baseValue2} marks. By what percent is the higher actual score more than the lower one?",
+        "template": "{subjectA} scores {rate1}% in a test worth {baseValue1} marks. {subjectB} scores {rate2}% in a test worth {baseValue2} marks. Compare the two scores. By what percentage does the larger exceed the smaller?",
         "difficulty": "Hard"
       },
       "PCT-QL-483": {
-        "template": "In {subjectA}, {rate1}% of {baseValue1} people are literate, while in {subjectB}, {rate2}% of {baseValue2} people are literate. By what percent is the higher actual count more than the lower one?",
+        "template": "{subjectA} has {baseValue1} residents, of whom {rate1}% are literate. {subjectB} has {baseValue2} residents, of whom {rate2}% are literate. Compare the two numbers of literate residents. By what percentage does the larger exceed the smaller?",
         "difficulty": "Hard"
       },
       "PCT-QL-484": {
-        "template": "{subjectA} produces {rate1}% of {baseValue1} units, while {subjectB} produces {rate2}% of {baseValue2} units. By what percent is the higher actual output more than the lower one?",
+        "template": "{subjectA} meets {rate1}% of a target of {baseValue1} units. {subjectB} meets {rate2}% of a target of {baseValue2} units. Compare the two production totals. By what percentage does the larger exceed the smaller?",
         "difficulty": "Hard"
       },
       "PCT-QL-485": {
-        "template": "{subjectA} is sold at {rate1}% of Rs. {baseValue1}, while {subjectB} is sold at {rate2}% of Rs. {baseValue2}. By what percent is the higher actual selling value more than the lower one?",
+        "template": "{subjectA} sells for {rate1}% of its marked price of ₹{baseValue1}. {subjectB} sells for {rate2}% of its marked price of ₹{baseValue2}. Compare the two selling prices. By what percentage does the larger exceed the smaller?",
         "difficulty": "Hard"
       },
       "PCT-QL-486": {
-        "template": "{subjectA} records sales equal to {rate1}% of Rs. {baseValue1}, while {subjectB} records sales equal to {rate2}% of Rs. {baseValue2}. By what percent are the higher actual sales more than the lower sales?",
+        "template": "{subjectA} achieves {rate1}% of a sales target of ₹{baseValue1}. {subjectB} achieves {rate2}% of a sales target of ₹{baseValue2}. Compare the two sales figures. By what percentage does the larger exceed the smaller?",
         "difficulty": "Hard"
       },
       "PCT-QL-487": {
-        "template": "In {subjectA}, {rate1}% of {baseValue1} students were present, while in {subjectB}, {rate2}% of {baseValue2} students were present. By what percent is the higher actual attendance more than the lower one?",
+        "template": "{subjectA} has {baseValue1} students, of whom {rate1}% are present. {subjectB} has {baseValue2} students, of whom {rate2}% are present. Compare the two numbers of students present. By what percentage does the larger exceed the smaller?",
         "difficulty": "Hard"
       },
       "PCT-QL-488": {
-        "template": "{subjectA} sold {rate1}% of {baseValue1} items, while {subjectB} sold {rate2}% of {baseValue2} items. By what percent is the higher actual number of items sold more than the lower one?",
+        "template": "{subjectA} sells {rate1}% of its {baseValue1} items. {subjectB} sells {rate2}% of its {baseValue2} items. Compare the two numbers of items sold. By what percentage does the larger exceed the smaller?",
         "difficulty": "Hard"
       },
       "PCT-QL-489": {
-        "template": "{subjectA} carried {rate1}% of {baseValue1} passengers, while {subjectB} carried {rate2}% of {baseValue2} passengers. By what percent is the higher actual passenger count more than the lower one?",
+        "template": "{subjectA} operates at {rate1}% of its capacity of {baseValue1} passengers. {subjectB} operates at {rate2}% of its capacity of {baseValue2} passengers. Compare the two passenger counts. By what percentage does the larger exceed the smaller?",
         "difficulty": "Hard"
       },
       "PCT-QL-490": {
-        "template": "{subjectA} consumed {rate1}% of {baseValue1} units, while {subjectB} consumed {rate2}% of {baseValue2} units. By what percent is the higher actual usage more than the lower one?",
+        "template": "{subjectA} uses {rate1}% of an allocation of {baseValue1} units of electricity. {subjectB} uses {rate2}% of an allocation of {baseValue2} units of electricity. Compare the two amounts of electricity used. By what percentage does the larger exceed the smaller?",
         "difficulty": "Hard"
       },
       "PCT-QL-491": {
