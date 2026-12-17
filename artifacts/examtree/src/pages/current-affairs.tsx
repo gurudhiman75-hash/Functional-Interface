@@ -1,3 +1,4 @@
+import { PrintEdition, type CurrentAffairsPrint } from "./current-affairs-print";
 import { StudyTools } from "./current-affairs-tools";
 import { flushSync } from "react-dom";
 import { articleHref } from "@/lib/current-affairs-link";
@@ -97,11 +98,32 @@ function Quiz({ questions }: { questions: QuizQuestion[] }) {
 
 export default function CurrentAffairsPage({ publicReader = false }: { publicReader?: boolean } = {}) {
   const start = useMemo(initial, []);
-  const [printing, setPrinting] = useState(false);
-  function printEdition() {
-    flushSync(() => setPrinting(true));
-    try { window.print(); } finally { setPrinting(false); }
+  const [printing, setPrinting] = useState<CurrentAffairsPrint | null>(null);
+  const previousTitle = useRef<string | null>(null);
+  useEffect(() => {
+    function endPrint() {
+      if (previousTitle.current !== null) document.title = previousTitle.current;
+      previousTitle.current = null;
+      setPrinting(null);
+    }
+    window.addEventListener("afterprint", endPrint);
+    return () => {
+      window.removeEventListener("afterprint", endPrint);
+      if (previousTitle.current !== null) document.title = previousTitle.current;
+    };
+  }, []);
+
+  function printPack(pack: CurrentAffairsPrint) {
+    previousTitle.current ??= document.title;
+    document.title = `ExamTree-Current-Affairs-${pack.kind}-${pack.period}-${language}`;
+    flushSync(() => setPrinting(pack));
+    window.print();
   }
+
+  function printEdition() {
+    if (selected && stories.length) printPack({ kind: "daily", period: selected, editions: [{ date: selected, stories }] });
+  }
+
   const [language, setLanguage] = useState(start.language);
   const [date, setDate] = useState(start.date);
   const [tab, setTab] = useState<Tab>(start.tab);
@@ -267,7 +289,7 @@ export default function CurrentAffairsPage({ publicReader = false }: { publicRea
                 <h2>{dayFormat(selected, { weekday: "long", day: "numeric", month: "long", year: "numeric" })}</h2>
                 <div className="ca-day-actions">
                   <button type="button" className="ca-chip" onClick={() => void share()}><Link2 size={15} aria-hidden="true" /> Share</button>
-                  <button type="button" className="ca-chip" onClick={printEdition}><Printer size={15} aria-hidden="true" /> Save as PDF</button>
+                  <button type="button" className="ca-chip" disabled={!stories.length} onClick={printEdition}><Printer size={15} aria-hidden="true" /> Save as PDF</button>
                 </div>
               </div>
             )}
@@ -406,16 +428,13 @@ export default function CurrentAffairsPage({ publicReader = false }: { publicRea
         editions={days.flatMap(([key, entry]) => entry.article ? [{date:key, id:entry.article.id}] : [])}
         selected={selected} count={questions.length} revisionLabel={revisionCopy.title}
         quizState={feed.isLoading || quiz.isLoading ? "Loading quiz…" : quiz.isError || feed.isError ? "Quiz unavailable." : "No quiz published for this edition."}
-        readable={stories.length > 0} onPrint={printEdition}
+        readable={stories.length > 0} onPrint={printEdition} language={locale} onMonthlyPrint={printPack}
         onQuiz={() => tab === "quiz" ? quizHeading.current?.focus() : takeQuiz()}
         onRevision={() => { setTab("revision"); window.scrollTo({top:0}); }}
         onDate={(key) => { setDate(key); setTab("stories"); setTopic("all"); window.scrollTo({top:0}); }}
       />
       </div>
-      {printing && <div className="ca-print-edition">
-        <h1>ExamTree · Current Affairs · {selected}</h1>
-        {stories.map((story,index) => <StoryCard key={index} story={story} date={selected} language={language} saved={false} />)}
-      </div>}
+      {printing && <PrintEdition pack={printing} language={locale} />}
     </div>
   );
 }

@@ -297,3 +297,41 @@
 .ca-workspace .ca-jump { position:relative; width:44px; flex:none; justify-content:center; }
 .ca-workspace .ca-jump select { position:absolute; inset:0; width:100%; opacity:0; cursor:pointer; }
 .ca-workspace .ca-jump:focus-within {outline:2px solid var(--ca-accent);}
+
+.ca-pdf-builder form { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; }
+.ca-pdf-builder label { display: grid; gap: 4px; font-weight: 700; max-width: 100%; }
+.ca-pdf-builder input { min-height: 44px; max-width: 100%; padding: 6px 10px; border: 1px solid var(--ca-line); border-radius: 8px; font: inherit; }
+.ca-pdf-builder form .ca-chip { width: auto; }
+@media screen and (max-width: 1023px) { .ca-rail .ca-tools { grid-template-columns: repeat(5, minmax(0,1fr)); } }
+@media screen and (max-width: 440px) { .ca-rail .ca-tools { grid-template-columns: repeat(3, minmax(0,1fr)); } }
+
+@page ca-brief { size: A4; margin: 17mm 16mm 18mm; }
+@media print {
+  .ca-page:has(.ca-print-edition) { min-height: 0; }
+  .ca-print-edition {
+    page: ca-brief;
+    color: #141b36;
+    background: #fff;
+    font: 11pt/1.55 "Noto Sans Gurmukhi", "Noto Sans Devanagari", system-ui, sans-serif;
+    overflow-wrap: anywhere;
+    font-synthesis: weight;
+  }
+  .ca-print-edition :is(h1,h2,h3,h4) { font-family: inherit; line-height: 1.4; color: inherit; }
+  .ca-print-cover { padding-bottom: 12pt; margin-bottom: 14pt; border-bottom: 2pt solid #4f41cf; break-inside: avoid; }
+  .ca-print-brand { font-size: 12pt; font-weight: 800; color: #4f41cf; }
+  .ca-print-cover h1 { font-size: 25pt; margin: 3pt 0; }
+  .ca-print-cover p { margin: 0; }
+  .ca-print-index ol { columns: 2; padding-inline-start: 16pt; margin: 0 0 16pt; }
+  .ca-print-day > h2 { font-size: 15pt; margin: 14pt 0 7pt; break-after: avoid; border-bottom: 1px solid #dadddf; }
+  .ca-print-edition .ca-story { background: transparent; border: 0; color: inherit; padding: 0; }
+  .ca-print-edition .ca-topics span { color: #353052; background: transparent; border: 1px solid #ddd; }
+  .ca-print-full-story { padding: 9pt 0; border-bottom: 1px solid #dadddf; }
+  .ca-print-edition :is(.ca-story h3,.ca-print-takeaway h3) { font-size: 13pt; margin: 0 0 4pt; }
+  .ca-print-edition .ca-story :is(.ca-summary,.ca-points,.ca-more p,.ca-story-label) { font-size: 11pt; }
+  .ca-print-edition :is(.ca-revision,.ca-profile,.ca-more) { break-inside: auto; }
+  .ca-print-edition a { color: #32299a; text-decoration: underline; }
+  .ca-print-source { font-size: 9pt; margin-top: 4pt; }
+  .ca-print-takeaway { margin-bottom: 8pt; }
+  .ca-print-takeaway p { margin: 0; }
+  .ca-print-edition p { orphans: 2; widows: 2; }
+}
