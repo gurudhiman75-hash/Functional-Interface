@@ -139,6 +139,50 @@ function packageChapter(entry: GenerationPackage) {
   return label || entry.packageId || 'Other';
 }
 
+// Canonical QL ranges for chapters whose CP list does not already contain QL IDs.
+const reasoningRanges: Record<string, readonly [number,number]> = {
+  'ALP-001': [1, 156],
+  'ASM-001': [1, 1],
+  'BLR-001': [1, 40],
+  'CAE-001': [1, 9],
+  'COA-001-REVIEW': [1, 9],
+  'COD-001': [1, 203],
+  'COD-002': [204, 210],
+  'DIR-001': [1, 44],
+  'DIR-002': [45, 47],
+  'DM-001': [1, 60],
+  'FLR-001': [1, 8],
+  'GAM-001': [1, 18],
+  'INE-001': [1, 10],
+  'MAT-001': [1, 24],
+  'MIS-001': [1, 73],
+  'OPS-001': [1, 31],
+  'RNK-001': [1, 42],
+  'RNK-002': [43, 45],
+  'SEA-002': [21, 42],
+  'SEA-003': [43, 51],
+  'SEA-004': [52, 60],
+  'SYL-001': [1, 20],
+  'VEN-001': [1, 11],
+  'WFM-001': [1, 6],
+  'WFM-002': [7, 10],
+};
+function reasoningTypes(entry: GenerationPackage | undefined, exam: string) {
+  if (!entry || entry.engineId !== 'reasoning-v1') return [];
+  const range = reasoningRanges[entry.packageId];
+  if (!range) return [];
+  const [first,last] = range;
+  const prefix = entry.packageId.split('-')[0];
+  return Array.from({length:last-first+1}, (_,i)=>first+i).filter(n=>{
+    if (prefix==='COA' && n===7) return false;
+    if (entry.packageId!=='WFM-001') return true;
+    return bankingWordFormation(exam) ? [3,5,6].includes(n) : n<=4;
+  }).map(n=>prefix+'-QL-'+String(n).padStart(3,'0'));
+}
+function bankingWordFormation(exam:string) {
+  return /bank|ibps|sbi|rrb officer|po\b/i.test(EXAMS.find(e => e.code === exam)?.name ?? exam);
+}
+
 function packageCpIds(entry: GenerationPackage) {
   return [...new Set([...(entry.cpIds ?? []), ...(entry.dynamicCandidateCpIds ?? [])])];
 }
@@ -696,11 +740,19 @@ export function QuestionStudioCockpitPage() {
     const source = chapterPackages.find(entry => entry.packageId === packageId);
     return source && { ...source, numberSystemCoverage: coveringNumbers, mixtureCoverage: coveringMixture, ratioCoverage: coveringRatio };
   }, [chapterPackages, packageId, coveringNumbers, coveringMixture, coveringRatio]);
-  const availableCpIds = useMemo(
-    () => activePackage && !activePackage.numberSystemCoverage && !activePackage.mixtureCoverage && !activePackage.ratioCoverage ? (CHAPTER_ASYNC_ENABLED && stagingAsyncSelected
-      ? productionChapterCpIds(activePackage) : packageCpIds(activePackage)) : [],
-    [activePackage, stagingAsyncSelected],
-  );
+  const [selectedQl, setSelectedQl] = useState('');
+  const qlChoices = useMemo(() => reasoningTypes(activePackage ?? undefined, exam), [activePackage, exam]);
+  const exactQl = qlChoices.includes(selectedQl) ? selectedQl : '';
+  useEffect(() => { setSelectedQl(''); }, [packageId, exam]);
+  const availableCpIds = useMemo(() => {
+    if (!activePackage || activePackage.numberSystemCoverage || activePackage.mixtureCoverage || activePackage.ratioCoverage) return [];
+    const ids = CHAPTER_ASYNC_ENABLED && stagingAsyncSelected
+      ? productionChapterCpIds(activePackage) : packageCpIds(activePackage);
+    if (activePackage.packageId !== 'WFM-001') return ids;
+    const banking = bankingWordFormation(exam);
+    return ids.filter(id => banking ? ['WFM-CP-002','WFM-CP-004','WFM-CP-005'].includes(id)
+      : ['WFM-CP-001','WFM-CP-002','WFM-CP-003'].includes(id));
+  }, [activePackage, stagingAsyncSelected, exam]);
   useEffect(() => {
     setSelectedCpIds(current => {
       const next = new Set([...current].filter(cp => availableCpIds.includes(cp)));
@@ -999,6 +1051,7 @@ export function QuestionStudioCockpitPage() {
         count: bulkAsyncMode ? count : Math.min(asyncMode ? limit : capabilities.maxBatchSize, count),
         packageId: activePackage.packageId,
         cpIds: cpIds.length > 0 ? cpIds : undefined,
+        ...(activePackage.engineId === 'reasoning-v1' && exactQl && !cpIds.length ? {questionLanguageId: exactQl} : {}),
         topic: activePackage.topic,
         subtopic: activePackage.subtopic,
         language: nativeGroupedReview ? 'en' : languages[0],
@@ -1742,7 +1795,21 @@ export function QuestionStudioCockpitPage() {
             {coverageError && <p>Coverage could not be refreshed.</p>}
             <p className="text-xs text-muted-foreground">Shared across editors. Each template appears once per cycle. Exam ranking and difficulty filters are off. Batches save directly to review.</p>
           </div>}
-          {activePackage && availableCpIds.length > 0 && (
+          {qlChoices.length > 0 && (
+            <Field label="Question type (QL)">
+              <Select value={exactQl || 'mix'} onValueChange={value => {
+                setSelectedQl(value === 'mix' ? '' : value);
+                setSelectedCpIds(new Set());
+              }}>
+                <SelectTrigger><SelectValue /></SelectTrigger>
+                <SelectContent>
+                  <SelectItem value="mix">Choose CPs or use chapter mix</SelectItem>
+                  {qlChoices.map(id => <SelectItem key={id} value={id}>{id}</SelectItem>)}
+                </SelectContent>
+              </Select>
+            </Field>
+          )}
+          {!exactQl && activePackage && availableCpIds.length > 0 && (
             <div className="rounded-xl border bg-muted/10">
               <div className="flex flex-col gap-3 border-b px-4 py-3 sm:flex-row sm:items-center sm:justify-between">
                 <div>

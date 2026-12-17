@@ -161,8 +161,8 @@ export async function generateAlp001QuestionStudioBatch(
   const scope = resolveScope(request);
   const baseSeed = String(request.seed ?? "alp001-question-studio-v1");
   const questions = Array.from({ length: count }, (_, index) => {
-    const seed = hashSeed(baseSeed + ":" + index);
-    const generated = ALP_001_QUESTION_STUDIO_REGISTRY.generateControlled({
+    let seed = hashSeed(baseSeed + ":" + index);
+    const generate = () => ALP_001_QUESTION_STUDIO_REGISTRY.generateControlled({
       seed,
       locale,
       examProfile,
@@ -170,6 +170,21 @@ export async function generateAlp001QuestionStudioBatch(
       checkpointId: scope.checkpointId,
       qlId: scope.qlId,
     });
+    // Some completed states leave fewer than three distinct distractors.
+    // Retry only that case, keeping the requested selector and locale fixed.
+    const generated = (() => {
+      for (let attempt = 0; ; attempt++) {
+        try {
+          return generate();
+        } catch (error) {
+          if (attempt >= 7 || !(error instanceof Error) ||
+              !/^ALP-QL-\d{3} seed \d+ cannot produce three completed-state distractors\.$/.test(error.message)) {
+            throw error;
+          }
+          seed = hashSeed(baseSeed + ":" + index + ":distractors:" + (attempt + 1));
+        }
+      }
+    })();
     const options = generated.options.map((option) => option.value);
     const difficultyBand = difficultyLabel(generated.difficulty);
     const questionId = `ALP-001:${generated.qlId}:${seed}:${language}`;

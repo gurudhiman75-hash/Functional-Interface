@@ -77,8 +77,12 @@ function requestedQl(request: QuestionStudioGenerationRequest): FlrQlId | undefi
 }
 
 function requestedCheckpoint(request: QuestionStudioGenerationRequest): string | undefined {
-  const pattern = String(request.patternId ?? "").trim().toUpperCase();
-  if (!pattern.startsWith("FLR-CP-")) return undefined;
+  const ids = [request.patternId, request.canonicalProblemId, request.questionLanguageId]
+    .map(value => String(value ?? "").trim().toUpperCase())
+    .filter(value => value.startsWith("FLR-CP-"));
+  if (new Set(ids).size > 1) throw new Error("Conflicting FLR checkpoints");
+  const pattern = ids[0];
+  if (!pattern) return undefined;
   if (!(FLR_001_CHECKPOINT_IDS as readonly string[]).includes(pattern)) {
     throw new Error("Unknown FLR-001 checkpoint: " + pattern);
   }
@@ -87,7 +91,11 @@ function requestedCheckpoint(request: QuestionStudioGenerationRequest): string |
 
 function qlPool(request: QuestionStudioGenerationRequest, difficulty?: FlrDifficulty): FlrQlId[] {
   const selected = requestedQl(request);
-  if (selected) return [selected];
+  if (selected) {
+    const owner = requestedCheckpoint(request);
+    if (owner && flr001AuthorityForQl(selected).checkpointId !== owner) throw new Error("Conflicting FLR checkpoint and QL");
+    return [selected];
+  }
 
   const cp = requestedCheckpoint(request);
   let pool = cp

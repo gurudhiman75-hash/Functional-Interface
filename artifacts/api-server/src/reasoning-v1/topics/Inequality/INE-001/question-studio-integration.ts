@@ -71,8 +71,12 @@ function requestedQl(request: QuestionStudioGenerationRequest): IneQlId | undefi
 }
 
 function requestedCheckpoint(request: QuestionStudioGenerationRequest): string | undefined {
-  const pattern = String(request.patternId ?? "").trim().toUpperCase();
-  if (!pattern.startsWith("INE-CP-")) return undefined;
+  const ids = [request.patternId, request.canonicalProblemId, request.questionLanguageId]
+    .map(value => String(value ?? "").trim().toUpperCase())
+    .filter(value => value.startsWith("INE-CP-"));
+  if (new Set(ids).size > 1) throw new Error("Conflicting INE checkpoints");
+  const pattern = ids[0];
+  if (!pattern) return undefined;
   if (!(INE_001_CHECKPOINT_IDS as readonly string[]).includes(pattern)) {
     throw new Error("Unknown INE-001 checkpoint: " + pattern);
   }
@@ -81,7 +85,11 @@ function requestedCheckpoint(request: QuestionStudioGenerationRequest): string |
 
 function qlPool(request: QuestionStudioGenerationRequest): IneQlId[] {
   const ql = requestedQl(request);
-  if (ql) return [ql];
+  if (ql) {
+    const owner = requestedCheckpoint(request);
+    if (owner && ine001AuthorityForQl(ql).checkpointId !== owner) throw new Error("Conflicting INE checkpoint and QL");
+    return [ql];
+  }
   const cp = requestedCheckpoint(request);
   if (cp) {
     return INE_001_QL_AUTHORITIES

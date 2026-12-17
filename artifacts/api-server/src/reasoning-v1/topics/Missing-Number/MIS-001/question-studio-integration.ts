@@ -405,6 +405,12 @@ function resolveCandidatePool(
     ? candidates
     : [...ALL_CANDIDATES];
 
+  const qls = [...new Set(selectors.filter(value => value.startsWith('MIS-QL-')))];
+  if (qls.length > 1) throw new Error('Conflicting MIS QLs');
+  if (qls.length) {
+    pool = pool.filter(id => permanentQlForMisCandidate(id) === qls[0]);
+    if (!pool.length) throw new Error('No allocated Missing Number candidate matches ' + qls[0]);
+  }
   if (checkpoints.length > 0) {
     const checkpoint = checkpoints[0]!;
     if (candidates.length > 0 && candidateCheckpoint(candidates[0]!) !== checkpoint) {
