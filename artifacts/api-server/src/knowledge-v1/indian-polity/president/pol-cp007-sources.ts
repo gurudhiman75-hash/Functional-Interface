@@ -1,3 +1,4 @@
+import { POL_107TH_AMENDMENT_SOURCE } from "../pol-107th-amendment-source";
 export type PolCp007Source = {
   sourceId: string;
   sourceType: "official";
@@ -7,6 +8,7 @@ export type PolCp007Source = {
 };
 
 export const POL_CP007_SOURCES_V1: readonly PolCp007Source[] = Object.freeze([
+  POL_107TH_AMENDMENT_SOURCE,
   {
     sourceId: "LEGISLATIVE-DEPT-CONSTITUTION-2025",
     sourceType: "official",

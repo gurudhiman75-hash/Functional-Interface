@@ -1,6 +1,7 @@
+import { POL_107TH_AMENDMENT_SOURCE } from "../pol-107th-amendment-source";
 import type { PolCp016Seed } from "./pol-cp016-review-seed-types";
 const C = "LEGISLATIVE-DEPT-CONSTITUTION-2026";
-const q=(ql:number,stem:string,canonicalAnswer:string,distractors:[string,string,string],explanation:string,fact:string):PolCp016Seed=>({qlId:`POL-016-QL-${String(ql).padStart(3,"0")}`,difficulty:"Easy",stem,canonicalAnswer,distractors,explanation,sourceIds:[C],sourceFactIds:[fact]});
+const q=(ql:number,stem:string,canonicalAnswer:string,distractors:[string,string,string],explanation:string,fact:string, amendmentSource?:string):PolCp016Seed=>({qlId:`POL-016-QL-${String(ql).padStart(3,"0")}`,difficulty:"Easy",stem,canonicalAnswer,distractors,explanation,sourceIds:amendmentSource?[C,amendmentSource]:[C],sourceFactIds:[fact]});
 
 export const POL_CP016_SEEDS_A: readonly PolCp016Seed[] = Object.freeze([
 // QL-001 — Article map
@@ -16,7 +17,7 @@ q(2,"What majority is required in the State Assembly resolution under Article 16
 q(2,"Is a law made under Article 169 treated as a constitutional amendment under Article 368?","No",["Yes","Only when a Council is created","Only when a Council is abolished"],"Article 169 expressly says such a law is not deemed a constitutional amendment for the purposes of Article 368.","pol-cp016-art169"),
 
 // QL-003 — Assembly composition
-q(3,"What is the general constitutional maximum strength of a State Legislative Assembly under Article 170?","500 members",["400 members","550 members","600 members"],"Article 170 generally fixes the Assembly between sixty and five hundred members, subject to constitutional exceptions and special provisions.","pol-cp016-art170"),
+q(3,"What is the general constitutional maximum strength of a State Legislative Assembly under amended Article 170?","650 members",["500 members","550 members","600 members"],"The 107th Amendment raised the general ceiling under Article 170 from 500 to 650 with effect from 12 December 2026. This is not an Assembly’s current strength.","pol-cp016-art170",POL_107TH_AMENDMENT_SOURCE.sourceId),
 q(3,"What is the general constitutional minimum strength of a State Legislative Assembly under Article 170?","60 members",["40 members","50 members","75 members"],"Article 170 generally provides a minimum Assembly strength of sixty members, though separate constitutional provisions create specific exceptions.","pol-cp016-art170"),
 q(3,"How are members of a State Legislative Assembly generally chosen under Article 170?","Direct election from territorial constituencies",["Election by local authorities","Nomination by the Governor","Election by Parliament"],"Article 170 generally provides for direct election of Assembly members from territorial constituencies within the State.","pol-cp016-art170"),
 q(3,"What principle does Article 170 apply to constituency population and seat allocation within a State?","The ratio should be as nearly equal as practicable",["Every district must have equal seats","Population is irrelevant","Only area determines seat allocation"],"Article 170 seeks, so far as practicable, a similar population-to-seat ratio across territorial constituencies within the State.","pol-cp016-art170"),

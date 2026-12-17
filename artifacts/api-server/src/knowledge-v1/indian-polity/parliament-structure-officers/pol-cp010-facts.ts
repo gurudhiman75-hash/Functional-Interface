@@ -1,3 +1,4 @@
+import { POL_107TH_AMENDMENT_SOURCE } from "../pol-107th-amendment-source";
 const C = "LEGISLATIVE-DEPT-CONSTITUTION-2025";
 const src = (id: string) => ({ sourceIds: [C] as const, sourceFactIds: [id] as const });
 
@@ -32,14 +33,15 @@ export const POL_CP010_PARLIAMENT_V1 = Object.freeze({
   rajyaSabhaNominationFields: ["Literature", "Science", "Art", "Social service"],
   rajyaSabhaStateElection: "Elected members of the State Legislative Assembly elect State representatives by proportional representation through the single transferable vote.",
   rajyaSabhaSeatSchedule: "Fourth Schedule",
-  lokSabhaStatesMax: 530,
-  lokSabhaUTMax: 20,
+  lokSabhaStatesMax: 815,
+  lokSabhaUTMax: 35,
   lokSabhaStateMethod: "Direct election from territorial constituencies in the States",
   rajyaSabhaDissolution: false,
   rajyaSabhaRetirement: "As nearly as possible one-third retire every second year",
   lokSabhaNormalTermYears: 5,
   emergencyExtension: "During a Proclamation of Emergency, Parliament may extend Lok Sabha by law for not more than one year at a time and not beyond six months after the Emergency ends.",
   ...src("pol-cp010-parliament-structure"),
+  sourceIds: [C, POL_107TH_AMENDMENT_SOURCE.sourceId] as const,
 });
 
 export const POL_CP010_MEMBERSHIP_V1 = Object.freeze({
