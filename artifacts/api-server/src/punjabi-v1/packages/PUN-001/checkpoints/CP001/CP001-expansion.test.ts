@@ -20,7 +20,8 @@ for (const family of CP001_FAMILIES) {
     for (const q of batch.questions) {
       assert.equal(q.familyId,id);
       assert.equal(q.humanReviewApproved,false);
-      assert.equal(q.reviewOnly,true);
+      assert.equal(q.questionBankAcceptanceMode,"BANK_ONLY");
+      assert.equal(q.manualApprovalRequired,true);
       assert.equal(q.publiclyPublishable,false);
       assert.equal(q.testEligible,false);
       const replay = family.generate(Number(q.generationSeed),req.difficulty);

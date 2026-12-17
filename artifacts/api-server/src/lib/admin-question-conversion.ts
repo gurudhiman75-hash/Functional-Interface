@@ -1,7 +1,8 @@
 import { randomUUID } from "node:crypto";
 
 import { readCanonicalChapterManifest } from "../question-studio/prod-chapter-review-policy.mjs";
-import { sqlClient } from "./db";
+import { isPunjabiBankPackage } from "./admin-question-studio-approval-policy";
+import type { sqlClient } from "./db";
 
 export type QuestionSqlExecutor = typeof sqlClient;
 
@@ -61,6 +62,7 @@ export function getGeneratedQuestionBankEligibilityIssue(
   // Manual approval is an explicit, audited bank-storage authority. Old chapter
   // release flags cannot veto storage; normal payload/answer validation still runs.
   if (options.manualBankOnly) return null;
+  if (isPunjabiBankPackage(value)) return "Punjabi questions require manual approval";
   const payload = asRecord(value);
   const generationContext = asRecord(payload.generationContext);
   const runtimeMode = asText(
@@ -284,6 +286,7 @@ function canReleaseApprovedChapterQuestion(value: unknown): boolean {
   const engineId = asText(lifecycleValue(payload, context, "engineId"));
   if (!packageId || !asText(payload.explanation)) return false;
 
+  if (isPunjabiBankPackage(payload)) return false;
   const manifest = readCanonicalChapterManifest();
   const matches = (manifest.packages as unknown[]).map(asRecord).filter((entry) =>
     entry.enabled === true && entry.packageId === packageId &&
@@ -303,7 +306,9 @@ export function normalizeGeneratedQuestionPayload(
     payload, generationContext, approvalOptions.manualBankOnly === true,
   );
   assertGeneratedQuestionBankEligible(payload, { manualBankOnly });
-  const editorialRelease = manualBankOnly && approvalOptions.editorialRelease === true;
+  // An editorial release switch must never promote PUN-001 during approval.
+  const editorialRelease = manualBankOnly && !isPunjabiBankPackage(payload) &&
+    approvalOptions.editorialRelease === true;
   const baseStem = asText(payload.text) || asText(payload.stem);
   const baseExplanation =
     asText(payload.explanation) || "Explanation pending editorial review.";

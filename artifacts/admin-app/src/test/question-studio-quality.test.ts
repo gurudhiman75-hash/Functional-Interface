@@ -133,3 +133,17 @@ describe('Question Studio quality analysis', () => {
     expect(report.warningCount).toBeGreaterThan(0);
   });
 });
+
+describe('Punjabi punctuation review', () => {
+  it('keeps different punctuation choices while blocking repeated options', () => {
+    const payload = {
+      packageId: 'PUN-001', patternId: 'PUN-001-CP013-F12',
+      stem: 'ਵੱਡੇ ਭਰਾ ਨੂੰ ਸਿੱਧਾ ਸੰਬੋਧਨ ਕਰਦਿਆਂ ਵਿਰਾਮ ਚਿੰਨ੍ਹਾਂ ਦੀ ਸਹੀ ਵਰਤੋਂ ਚੁਣੋ।',
+      options: ['ਵੀਰੇ, ਤੂੰ ਕਦੋਂ ਆਵੇਂਗਾ?', 'ਵੀਰੇ ਤੂੰ, ਕਦੋਂ ਆਵੇਂਗਾ?', 'ਵੀਰੇ, ਤੂੰ ਕਦੋਂ ਆਵੇਂਗਾ।', 'ਵੀਰੇ ਤੂੰ ਕਦੋਂ, ਆਵੇਂਗਾ?'],
+      correctIndex: 0, explanation: 'ਸੰਬੋਧਨ ਤੋਂ ਬਾਅਦ ਕਾਮਾ ਤੇ ਸਵਾਲ ਦੇ ਅੰਤ ਵਿੱਚ ਪ੍ਰਸ਼ਨ ਚਿੰਨ੍ਹ ਲੱਗਦਾ ਹੈ।',
+    };
+    expect(analyzeItemQuality(payload).readyForApproval).toBe(true);
+    payload.options[1] = 'ਵੀਰੇ,  ਤੂੰ ਕਦੋਂ ਆਵੇਂਗਾ?';
+    expect(analyzeItemQuality(payload).readyForApproval).toBe(false);
+  });
+});

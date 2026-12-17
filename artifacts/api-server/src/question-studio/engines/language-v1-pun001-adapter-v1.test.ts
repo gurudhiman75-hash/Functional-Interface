@@ -4,16 +4,18 @@ import { languageV1QuestionStudioAdapter } from "./language-v1-adapter";
 import {
   PUN_001_QUESTION_STUDIO_CP_IDS_V1,
   PUN_001_QUESTION_STUDIO_PACKAGE_ID_V1,
-  PUN_001_STANDARD_REVIEW_ONLY_PACKAGE_V1,
+  PUN_001_STANDARD_BANK_ONLY_PACKAGE_V1,
   isPun001QuestionStudioRequestV1,
   languageV1Pun001QuestionStudioAdapterV1,
 } from "./language-v1-pun001-adapter-v1";
 
-const pkg = PUN_001_STANDARD_REVIEW_ONLY_PACKAGE_V1;
+const pkg = PUN_001_STANDARD_BANK_ONLY_PACKAGE_V1;
 assert.equal(pkg.engineId, "language-v1");
 assert.equal(pkg.packageId, "PUN-001");
-assert.equal(pkg.lifecycleStage, "REVIEW_ONLY");
-assert.equal(pkg.questionBankWritable, false);
+assert.equal(pkg.lifecycleStage, "BANK_ONLY");
+assert.equal(pkg.questionBankWritable, true);
+assert.equal(pkg.manualApprovalRequired, true);
+assert.equal(pkg.questionBankAcceptanceMode, "BANK_ONLY");
 assert.equal(pkg.testEligible, false);
 assert.equal(pkg.mockTestEligible, false);
 assert.equal(pkg.publiclyPublishable, false);
@@ -87,9 +89,9 @@ for (const question of explicitA.questions) {
   assert.equal(question.locale, "pa-IN");
   assert.equal(question.script, "Guru");
   assert.equal(question.difficulty, "Easy");
-  assert.equal(question.registrationStatus, "REGISTERED_REVIEW_ONLY");
-  assert.equal(question.reviewOnly, true);
-  assert.equal(question.questionBankWritable, false);
+  assert.equal(question.registrationStatus, "REGISTERED_BANK_ONLY_INTERNAL");
+  assert.equal(question.reviewOnly, false);
+  assert.equal(question.questionBankWritable, true);
   assert.equal(question.testEligible, false);
   assert.equal(question.mockTestEligible, false);
   assert.equal(question.publiclyPublishable, false);
@@ -126,8 +128,8 @@ assert.deepEqual(
   ["Easy", "Hard", "Medium"],
 );
 for (const question of chapter.questions) {
-  assert.equal(question.reviewOnly, true);
-  assert.equal(question.questionBankWritable, false);
+  assert.equal(question.reviewOnly, false);
+  assert.equal(question.questionBankWritable, true);
   assert.equal(question.testEligible, false);
   assert.equal(question.mockTestEligible, false);
   assert.equal(question.publiclyPublishable, false);
@@ -192,4 +194,4 @@ await assert.rejects(
   /Unknown PUN-001 selector/,
 );
 
-console.log("PUN-001 Question Studio review-only integration V1 passed");
+console.log("PUN-001 Question Studio bank-only integration V1 passed");

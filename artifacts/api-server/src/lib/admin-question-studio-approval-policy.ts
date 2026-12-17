@@ -15,6 +15,20 @@ function asText(value: unknown): string {
   return typeof value === "string" ? value.trim() : "";
 }
 
+// Applies to existing review runs as well as new bank-only candidates.
+export function isPunjabiBankPackage(value: unknown): boolean {
+  const payload = asRecord(value);
+  return [payload, asRecord(payload.generationContext)].some(
+    source => asText(source.packageId).toUpperCase() === "PUN-001",
+  );
+}
+
+export function supportsBankHandoffSource(value: unknown): boolean {
+  const payload = asRecord(value);
+  const language = asText(payload.language || payload.languageCode || "en");
+  return isPunjabiBankPackage(payload) ? language === "pa" : language === "en";
+}
+
 /**
  * Review-only approval is intentionally narrow. Both lifecycle flags must be
  * explicitly present so incomplete or legacy payloads continue through the
@@ -31,6 +45,9 @@ export function getGeneratedItemApprovalDisposition(
   }
   const payload = asRecord(value);
   const generationContext = asRecord(payload.generationContext);
+  if (isPunjabiBankPackage(payload)) {
+    return Object.freeze({ mode: "review_only" as const, reason: "Punjabi questions require manual approval" });
+  }
   const questionBankStatus = asText(
     payload.questionBankStatus ?? generationContext.questionBankStatus,
   ).toUpperCase();

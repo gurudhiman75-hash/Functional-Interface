@@ -152,9 +152,13 @@ export function analyzeItemQuality(payloadValue: unknown): ItemQualityReport {
   if (effectiveOptions.length < 2) add('OPTIONS_MISSING', 'blocker', 'options', 'At least two answer options are required.');
   else {
     if (effectiveOptions.some((option) => !option)) add('OPTION_EMPTY', 'blocker', 'options', 'One or more answer options are empty.');
+    // Punctuation can be the entire distinction between Punjabi answer choices.
+    const compareOption = payload.packageId === 'PUN-001' && payload.patternId === 'PUN-001-CP013-F12'
+      ? (value: string) => value.normalize('NFC').trim().replace(/\s+/g, ' ')
+      : normalized;
     const normalizedOptions = spatialOptions.length > 0
       ? effectiveOptions
-      : effectiveOptions.filter(Boolean).map(normalized);
+      : effectiveOptions.filter(Boolean).map(compareOption);
     if (new Set(normalizedOptions).size !== normalizedOptions.length) add('OPTION_DUPLICATE', 'blocker', 'options', 'Two or more answer options are duplicates.');
     if (spatialOptions.length === 0 && effectiveOptions.some(containsUnresolvedPlaceholder)) add('OPTION_PLACEHOLDER', 'blocker', 'options', 'An answer option contains an unresolved placeholder.');
     if (spatialOptions.some((svg) => !svg.includes('<svg') || !svg.includes('</svg>'))) {

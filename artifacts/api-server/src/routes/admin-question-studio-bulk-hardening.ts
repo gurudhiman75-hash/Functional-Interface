@@ -9,6 +9,7 @@ import {
 } from "../lib/admin-question-conversion";
 import {
   getGeneratedItemApprovalDisposition,
+  supportsBankHandoffSource,
   type GeneratedItemApprovalMode,
 } from "../lib/admin-question-studio-approval-policy";
 import { requireAdminPermission } from "../lib/admin-rbac";
@@ -189,8 +190,8 @@ async function reviewItem(tx: TransactionSql, {
   const item = rows[0];
   if (!item) throw Object.assign(new Error("Generated item not found"), { code: "ITEM_NOT_FOUND" });
 
-  if (bankHandoff && text(item.payload?.language || item.payload?.languageCode || "en") !== "en") {
-    throw Object.assign(new Error("Batch bank handoff requires an English source question"), { code: "ENGLISH_SOURCE_REQUIRED" });
+  if (bankHandoff && !supportsBankHandoffSource(item.payload)) {
+    throw Object.assign(new Error("Bank handoff requires an English source or a Punjabi PUN-001 question"), { code: "ENGLISH_SOURCE_REQUIRED" });
   }
   if (expectedVersion !== undefined && Number(item.currentVersionNumber) !== expectedVersion) {
     throw Object.assign(new Error("Question was revised. Review the latest version before approving it."), { code: "GENERATION_ITEM_VERSION_CONFLICT" });
