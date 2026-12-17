@@ -1,3 +1,4 @@
+import { storyMessage, type StoryAlert } from "../shared/notification-copy";
 import { randomUUID } from "node:crypto";
 
 import { sqlClient } from "./db";
@@ -50,6 +51,7 @@ async function deliver(campaign:Campaign){
   const examIds=Array.isArray(campaign.audience.examIds)
     ? campaign.audience.examIds.map(value=>String(value).trim()).filter(value=>/^[0-9a-f-]{36}$/i.test(value))
     : [];
+  const alert = campaign.audience.storyAlert as StoryAlert | undefined;
   const devices=await sqlClient`
     SELECT d.id::text AS id,d.user_id::text AS "userId",d.token, u.display_name AS "displayName",
       coalesce(nullif(p.preferred_language_code,''), d.locale, 'en') AS language
@@ -59,7 +61,7 @@ async function deliver(campaign:Campaign){
     WHERE d.is_active=true
       AND (
         ${languageCodes.length===0}
-        OR lower(split_part(replace(d.locale,'_','-'),'-',1)) = ANY(${languageCodes}::text[])
+        OR lower(split_part(replace(CASE WHEN ${Boolean(alert)} THEN coalesce(nullif(p.preferred_language_code,''), d.locale, 'en') ELSE d.locale END,'_','-'),'-',1)) = ANY(${languageCodes}::text[])
       )
       AND (
         ${examIds.length===0}
@@ -81,7 +83,15 @@ async function deliver(campaign:Campaign){
     const batch=devices.slice(offset,offset+500);
     const date = campaign.audience.editionDate;
     const resources = campaign.audience.editionResources;
-    const response = typeof date === "string" && resources && typeof resources === "object"
+    const response = alert ? await messaging.sendEach(batch.map(device => {
+      const {title, body, destinationType, destinationValue} = storyMessage(alert, String(device.language), String(device.displayName ?? ""));
+      return {
+        token: String(device.token),
+        notification: {title, body, ...(campaign.imageUrl ? {imageUrl:campaign.imageUrl} : {})},
+        data: {campaignId:campaign.id, destinationType, destinationValue, imageUrl:campaign.imageUrl},
+        android: {priority:"high" as const},
+      };
+    })) : typeof date === "string" && resources && typeof resources === "object"
       ? await messaging.sendEach(batch.map(device => {
           const alert = dailyEditionAlert(date, String(device.language), String(device.displayName ?? ""));
           const resource = (resources as Record<string, string>)[alert.lang];

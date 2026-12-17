@@ -1,3 +1,4 @@
+import { storyMessage, type StoryAlert } from "../shared/notification-copy";
 import { randomUUID } from "node:crypto";
 import { Router } from "express";
 
@@ -61,7 +62,8 @@ router.get("/mobile/notifications",async(req,res)=>{
     if(!userId)return void res.status(404).json({error:"Student profile not found.",code:"MOBILE_PUSH_PROFILE_NOT_FOUND"});
     const rows=await sqlClient`
       SELECT
-        c.id::text AS "campaignId",
+        c.id::text AS "campaignId", c.audience, MAX(u.display_name) AS "displayName",
+        (array_agg(coalesce(nullif(p.preferred_language_code,''),dev.locale,'en') ORDER BY d.sent_at DESC,d.id))[1] AS language,
         c.title,
         c.body,
         c.image_url AS "imageUrl",
@@ -73,6 +75,9 @@ router.get("/mobile/notifications",async(req,res)=>{
         MAX(COALESCE(d.read_at,d.opened_at)) AS "readAt"
       FROM platform.mobile_notification_deliveries d
       JOIN platform.mobile_notification_campaigns c ON c.id=d.campaign_id
+      LEFT JOIN identity.users u ON u.id=d.user_id
+      LEFT JOIN identity.student_profiles p ON p.user_id=d.user_id
+      LEFT JOIN platform.mobile_push_devices dev ON dev.id=d.device_id
       WHERE d.user_id=${userId}::uuid
         AND COALESCE(d.is_test,false)=false
         AND d.status IN ('sent','opened')
@@ -80,7 +85,10 @@ router.get("/mobile/notifications",async(req,res)=>{
       ORDER BY MAX(d.sent_at) DESC NULLS LAST
       LIMIT 100
     `;
-    res.json({notifications:rows});
+    res.json({notifications:rows.map(({audience,displayName,language,...row}) => {
+      const alert = (audience as {storyAlert?:StoryAlert})?.storyAlert;
+      return alert ? {...row,...storyMessage(alert,String(language),String(displayName ?? ""))} : row;
+    })});
   }catch(error){
     console.error("Unable to list mobile notifications",error);
     res.status(500).json({error:"Unable to load notifications",code:"MOBILE_NOTIFICATION_LIST_FAILED"});

@@ -1,3 +1,5 @@
+import { storyMessage, type StoryAlert } from "../shared/notification-copy";
+import { prepareStoryAlert, publishedStories } from "../current-affairs/notification-stories";
 import { randomUUID } from "node:crypto";
 import { Router } from "express";
 
@@ -20,23 +22,26 @@ function normalizeAudience(value:unknown){
   return{languageCodes,examIds};
 }
 function isHttpUrl(value:string){try{const parsed=new URL(value);return parsed.protocol==="https:"||parsed.protocol==="http:";}catch{return false;}}
-function normalize(input:unknown){
+async function normalize(input:unknown){
   const raw=input&&typeof input==="object"?input as Record<string,unknown>:{};
   const destinationType=text(raw.destinationType,40)||"none";
   const status=text(raw.status,40)||"draft";
   const audience=normalizeAudience(raw.audience);
+  const requested = (raw.audience as {storyAlert?: unknown} | null)?.storyAlert;
+  const storyAlert = requested == null ? undefined : await prepareStoryAlert(requested);
+  const fallback = storyAlert && storyMessage(storyAlert, "en", "");
   return {
-    title:text(raw.title,120),
-    body:text(raw.body,500),
+    title:fallback?.title ?? text(raw.title,120),
+    body:fallback?.body ?? text(raw.body,500),
     imageUrl:text(raw.imageUrl,1000),
-    destinationType:DESTINATIONS.has(destinationType)?destinationType:"none",
-    destinationValue:text(raw.destinationValue,1000),
-    audience,
+    destinationType:fallback?.destinationType ?? (DESTINATIONS.has(destinationType)?destinationType:"none"),
+    destinationValue:fallback?.destinationValue ?? text(raw.destinationValue,1000),
+    audience: storyAlert ? {...audience, storyAlert} : audience,
     status:STATUSES.has(status)?status:"draft",
     scheduledAt:dateOrNull(raw.scheduledAt),
   };
 }
-function validate(input:ReturnType<typeof normalize>){
+function validate(input:Awaited<ReturnType<typeof normalize>>){
   if(input.title.length<2)throw Object.assign(new Error("Notification title must contain at least 2 characters."),{statusCode:400,code:"MOBILE_NOTIFICATION_TITLE_INVALID"});
   if(input.body.length<2)throw Object.assign(new Error("Notification body must contain at least 2 characters."),{statusCode:400,code:"MOBILE_NOTIFICATION_BODY_INVALID"});
   if(input.status==="scheduled"&&!input.scheduledAt)throw Object.assign(new Error("Scheduled notifications require a date and time."),{statusCode:400,code:"MOBILE_NOTIFICATION_SCHEDULE_REQUIRED"});
@@ -46,6 +51,16 @@ function validate(input:ReturnType<typeof normalize>){
 }
 
 router.use(authenticate);
+
+router.get("/published-stories", requireAdminPermission("content.taxonomy.read"), async (req,res) => {
+  try {
+    const stories = await publishedStories(String(req.query.date ?? ""));
+    res.json({stories: stories.map(({id,title}) => ({id,title}))});
+  } catch (error) {
+    const problem = error as {statusCode?:number;message:string};
+    res.status(problem.statusCode ?? 500).json({error:problem.statusCode ? problem.message : "Unable to load published stories."});
+  }
+});
 
 router.get("/",requireAdminPermission("content.taxonomy.read"),async(_req,res)=>{
   try{
@@ -101,7 +116,7 @@ router.get("/",requireAdminPermission("content.taxonomy.read"),async(_req,res)=>
 
 router.post("/",requireAdminPermission("content.taxonomy.manage"),async(req,res)=>{
   try{
-    const input=normalize(req.body);validate(input);const id=randomUUID();const actor=req.adminSession!.user.id;
+    const input=await normalize(req.body);validate(input);const id=randomUUID();const actor=req.adminSession!.user.id;
     await sqlClient.begin(async tx=>{
       await tx`
         INSERT INTO platform.mobile_notification_campaigns (
@@ -121,7 +136,7 @@ router.post("/",requireAdminPermission("content.taxonomy.manage"),async(req,res)
 router.put("/:id",requireAdminPermission("content.taxonomy.manage"),async(req,res)=>{
   try{
     const id=text(req.params.id,80);if(!/^[0-9a-f-]{36}$/i.test(id))return void res.status(400).json({error:"Invalid notification identifier",code:"MOBILE_NOTIFICATION_ID_INVALID"});
-    const input=normalize(req.body);validate(input);const actor=req.adminSession!.user.id;
+    const input=await normalize(req.body);validate(input);const actor=req.adminSession!.user.id;
     const rows=await sqlClient`
       UPDATE platform.mobile_notification_campaigns SET
         title=${input.title},body=${input.body},image_url=${input.imageUrl},
@@ -145,7 +160,7 @@ router.post("/:id/send-test-to-my-device",requireAdminPermission("content.taxono
     const firebaseUid=req.user?.id??"";
     const actor=req.adminSession!.user.id;
     const campaigns=await sqlClient`
-      SELECT id::text AS id,title,body,image_url AS "imageUrl",destination_type AS "destinationType",destination_value AS "destinationValue"
+      SELECT id::text AS id,title,body,audience,image_url AS "imageUrl",destination_type AS "destinationType",destination_value AS "destinationValue"
       FROM platform.mobile_notification_campaigns
       WHERE id=${id}::uuid
       LIMIT 1
@@ -153,26 +168,31 @@ router.post("/:id/send-test-to-my-device",requireAdminPermission("content.taxono
     const campaign=campaigns[0];
     if(!campaign)return void res.status(404).json({error:"Notification campaign not found.",code:"MOBILE_NOTIFICATION_NOT_FOUND"});
     const devices=await sqlClient`
-      SELECT id::text AS id,user_id::text AS "userId",token
-      FROM platform.mobile_push_devices
-      WHERE is_active=true AND firebase_uid=${firebaseUid}
-      ORDER BY updated_at DESC
+      SELECT d.id::text AS id,d.user_id::text AS "userId",d.token,u.display_name AS name,
+        coalesce(nullif(p.preferred_language_code,''),d.locale,'en') AS language
+      FROM platform.mobile_push_devices d
+      LEFT JOIN identity.users u ON u.id=d.user_id
+      LEFT JOIN identity.student_profiles p ON p.user_id=d.user_id
+      WHERE d.is_active=true AND d.firebase_uid=${firebaseUid}
+      ORDER BY d.updated_at DESC
       LIMIT 1
     `;
     const device=devices[0];
     if(!device)return void res.status(404).json({error:"No active mobile device is registered to this administrator account. Open the mobile app while signed in with the same account and try again.",code:"MOBILE_NOTIFICATION_TEST_DEVICE_NOT_FOUND"});
     try{
+      const alert = (campaign.audience as {storyAlert?:StoryAlert})?.storyAlert;
+      const message = alert ? storyMessage(alert, String(device.language), String(device.name ?? "")) : campaign;
       const messageId=await messaging.send({
         token:String(device.token),
         notification:{
-          title:String(campaign.title),
-          body:String(campaign.body),
+          title:String(message.title),
+          body:String(message.body),
           ...(campaign.imageUrl?{imageUrl:String(campaign.imageUrl)}:{}),
         },
         data:{
           campaignId:id,
-          destinationType:String(campaign.destinationType??"none"),
-          destinationValue:String(campaign.destinationValue??""),
+          destinationType:String(message.destinationType??"none"),
+          destinationValue:String(message.destinationValue??""),
           imageUrl:String(campaign.imageUrl??""),
           isTest:"true",
         },

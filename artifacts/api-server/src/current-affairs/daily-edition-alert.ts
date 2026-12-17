@@ -1,3 +1,5 @@
+import { firstName } from "../shared/notification-copy";
+
 const copy = {
   en: {
     titles: ["One step closer to exam day 🎯", "Time for your daily brief ☕", "Give tomorrow a head start 🌱", "A little practice goes a long way 📚", "Ready for a study break? ☀️"],
@@ -24,9 +26,8 @@ export function dailyEditionAlert(date: string, locale: string, displayName = ""
   const dateLabel = new Intl.DateTimeFormat(lang + "-IN", {
     day: "numeric", month: "long", timeZone: "UTC",
   }).format(new Date(day * 86400000));
-  const name = displayName.trim().split(/\s+/)[0] ?? "";
-  const personal = day % 3 === 0 && /^\p{L}[\p{L}\p{M}'’-]{0,23}$/u.test(name)
-    && !/^(student|user)$/i.test(name) && !displayName.includes("@");
+  const name = firstName(displayName);
+  const personal = day % 3 === 0 && Boolean(name);
   const title = words.titles[day % words.titles.length]!;
   return {
     lang,
