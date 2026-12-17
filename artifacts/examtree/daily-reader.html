@@ -7,11 +7,13 @@
   <meta name="description" content="Read published daily current affairs, exam facts and revision quizzes in English, Hindi and Punjabi.">
   <meta name="robots" content="index,follow">
   <link rel="icon" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Manrope:wght@700;800&amp;family=Noto+Sans+Devanagari:wght@400;600;700;800&amp;family=Noto+Sans+Gurmukhi:wght@400;600;700;800&amp;display=swap">
 </head>
-<body>
+<body class="ca-reader">
   <header class="flex items-center justify-between px-4 py-3 bg-white text-slate-900 print:hidden">
     <a class="flex items-center gap-2 font-bold text-xl" href="/"><img width="36" height="36" src="/favicon.svg" alt="">ExamTree</a>
-    <a class="text-sm font-semibold text-teal-800" href="/current-affairs">Daily Current Affairs</a>
+    <a class="text-sm font-semibold text-slate-900" href="/current-affairs">Daily Current Affairs</a>
   </header>
   <div id="root">Loading current affairs…</div>
   <script type="module" src="/src/daily-reader.tsx"></script>

@@ -1,5 +1,5 @@
 import { useId } from "react";
-import { Bookmark, ChevronDown } from "lucide-react";
+import { Bookmark } from "lucide-react";
 import type { DayStory } from "../lib/current-affairs-day";
 import { factHighlights, storySectionKind, studentStoryDetails } from "../lib/current-affairs-story-format";
 
@@ -21,6 +21,11 @@ export function StoryCard({ story, date, language, saved, onSave, href }: { stor
   const onlyBackground = background.length === 1 && storySectionKind(background[0]!.label) === "background";
   return (
     <article className="ca-story" lang={locale}>
+      {onSave && (
+        <button type="button" className="ca-save" aria-pressed={saved} onClick={onSave} aria-label={`${saved ? labels.remove : labels.save}: ${story.title}`} data-date={date} data-lang={language}>
+          <Bookmark size={19} fill={saved ? "currentColor" : "none"} aria-hidden="true" />
+        </button>
+      )}
       {story.topics.length > 0 && (
         <p className="ca-topics">{story.topics.map((key) => <span key={key}>{story.topicLabels[key] ?? key}</span>)}</p>
       )}
@@ -47,12 +52,12 @@ export function StoryCard({ story, date, language, saved, onSave, href }: { stor
         </div>
       )}
       {background.length > 0 && (
-        <details className="ca-more">
-          <summary>{onlyBackground ? labels.background : labels.more} <ChevronDown size={16} aria-hidden="true" /></summary>
+        <section className="ca-more">
+          {onlyBackground && <h4 className="ca-story-label">{labels.background}</h4>}
           {background.map((item, index) => (
             <p key={index}>{!onlyBackground && <strong>{item.label}: </strong>}<FactText text={item.text} auto={false} /></p>
           ))}
-        </details>
+        </section>
       )}
       {story.profile && story.profile.rows.length > 0 && (
         <section className="ca-profile" aria-labelledby={profileId}>
@@ -63,13 +68,6 @@ export function StoryCard({ story, date, language, saved, onSave, href }: { stor
           </dl>
         </section>
       )}
-      {onSave && <div className="ca-story-footer">
-        {href && <a className="ca-link" href={href}>Open story →</a>}
-        {/* Keep the existing source-visibility policy; the saved data still retains the source. */}
-        <button type="button" className="ca-save" aria-pressed={saved} onClick={onSave} aria-label={`${saved ? labels.remove : labels.save}: ${story.title}`} data-date={date} data-lang={language}>
-          <Bookmark size={19} fill={saved ? "currentColor" : "none"} aria-hidden="true" /> {saved ? labels.saved : labels.save}
-        </button>
-      </div>}
     </article>
   );
 }

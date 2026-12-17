@@ -1,3 +1,5 @@
+import { StudyTools } from "./current-affairs-tools";
+import { flushSync } from "react-dom";
 import { articleHref } from "@/lib/current-affairs-link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
@@ -95,6 +97,11 @@ function Quiz({ questions }: { questions: QuizQuestion[] }) {
 
 export default function CurrentAffairsPage({ publicReader = false }: { publicReader?: boolean } = {}) {
   const start = useMemo(initial, []);
+  const [printing, setPrinting] = useState(false);
+  function printEdition() {
+    flushSync(() => setPrinting(true));
+    try { window.print(); } finally { setPrinting(false); }
+  }
   const [language, setLanguage] = useState(start.language);
   const [date, setDate] = useState(start.date);
   const [tab, setTab] = useState<Tab>(start.tab);
@@ -208,6 +215,7 @@ export default function CurrentAffairsPage({ publicReader = false }: { publicRea
 
   return (
     <div className="ca-page">
+      <div className="ca-workspace">
       <div className="ca-container">
         <header className="ca-header">
           <div>
@@ -232,7 +240,7 @@ export default function CurrentAffairsPage({ publicReader = false }: { publicRea
                 </button>
               ))}
             </div>
-            {available.length > 14 && (
+            {available.length > 0 && (
               <label className="ca-jump"><CalendarDays size={18} aria-hidden="true" /><span className="sr-only">Jump to a day</span>
                 <select value={selected} onChange={(event) => setDate(event.target.value)}>
                   {available.map((key) => <option key={key} value={key}>{dayFormat(key, { day: "numeric", month: "long", year: "numeric" })}</option>)}
@@ -259,7 +267,7 @@ export default function CurrentAffairsPage({ publicReader = false }: { publicRea
                 <h2>{dayFormat(selected, { weekday: "long", day: "numeric", month: "long", year: "numeric" })}</h2>
                 <div className="ca-day-actions">
                   <button type="button" className="ca-chip" onClick={() => void share()}><Link2 size={15} aria-hidden="true" /> Share</button>
-                  <button type="button" className="ca-chip" onClick={() => window.print()}><Printer size={15} aria-hidden="true" /> Save as PDF</button>
+                  <button type="button" className="ca-chip" onClick={printEdition}><Printer size={15} aria-hidden="true" /> Save as PDF</button>
                 </div>
               </div>
             )}
@@ -394,6 +402,20 @@ export default function CurrentAffairsPage({ publicReader = false }: { publicRea
 
         <p className="ca-footnote"><Check size={16} aria-hidden="true" /> Published ExamTree material for focused preparation. Always confirm important facts with the official source.</p>
       </div>
+      <StudyTools
+        editions={days.flatMap(([key, entry]) => entry.article ? [{date:key, id:entry.article.id}] : [])}
+        selected={selected} count={questions.length} revisionLabel={revisionCopy.title}
+        quizState={feed.isLoading || quiz.isLoading ? "Loading quiz…" : quiz.isError || feed.isError ? "Quiz unavailable." : "No quiz published for this edition."}
+        readable={stories.length > 0} onPrint={printEdition}
+        onQuiz={() => tab === "quiz" ? quizHeading.current?.focus() : takeQuiz()}
+        onRevision={() => { setTab("revision"); window.scrollTo({top:0}); }}
+        onDate={(key) => { setDate(key); setTab("stories"); setTopic("all"); window.scrollTo({top:0}); }}
+      />
+      </div>
+      {printing && <div className="ca-print-edition">
+        <h1>ExamTree · Current Affairs · {selected}</h1>
+        {stories.map((story,index) => <StoryCard key={index} story={story} date={selected} language={language} saved={false} />)}
+      </div>}
     </div>
   );
 }
