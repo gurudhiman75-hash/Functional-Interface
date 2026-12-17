@@ -1,0 +1,29 @@
+name: Reasoning offline selector audit
+on:
+  push:
+    branches: [codex/check-routing-bcea6266]
+permissions:
+  contents: read
+jobs:
+  audit:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5]
+    env:
+      PART: ${{ matrix.part }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: corepack enable
+      - run: pnpm install --frozen-lockfile
+      - working-directory: artifacts/api-server
+        run: |
+          pnpm exec esbuild reasoning-selector-audit.mjs --bundle --platform=node --format=esm --outfile=dist/selector-check.mjs --external:*.node --external:sharp --external:better-sqlite3 --external:sqlite3 --external:canvas --external:bcrypt --external:argon2 --external:fsevents --external:postgres
+          node --max-old-space-size=8192 dist/selector-check.mjs
