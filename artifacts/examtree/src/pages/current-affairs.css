@@ -79,9 +79,18 @@
 .ca-story { background: var(--ca-card); border: 1px solid var(--ca-line); border-radius: 18px; padding: 18px 16px; box-shadow: 0 6px 20px rgba(42, 45, 80, 0.04); }
 .ca-topics { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
 .ca-topics span { padding: 3px 10px; border-radius: 999px; background: var(--ca-soft); color: var(--ca-accent-dark); font-size: 12px; font-weight: 800; }
-.ca-story h3 { margin: 0; font-size: 20px; line-height: 1.3; font-weight: 800; letter-spacing: -0.02em; }
+.ca-story h3 { margin: 0; font-size: 20px; line-height: 1.38; font-weight: 800; overflow-wrap: anywhere; }
+.ca-story:lang(hi), .ca-story:lang(pa) { line-height: 1.65; }
+.ca-story:lang(hi) h3, .ca-story:lang(pa) h3 { line-height: 1.5; }
 .ca-summary { margin: 10px 0 0; font-size: 16px; line-height: 1.65; color: var(--ca-ink); }
-.ca-points { list-style: disc; margin: 12px 0 0; padding-left: 20px; display: grid; gap: 8px; font-size: 15px; line-height: 1.6; }
+.ca-story-label { margin: 0; color: var(--ca-ink); font-size: 14px; line-height: 1.55; font-weight: 750; }
+.ca-facts-heading { margin-top: 14px; }
+.ca-points { list-style: disc; margin: 5px 0 0; padding-inline-start: 20px; display: grid; gap: 6px; font-size: 15px; line-height: 1.7; }
+.ca-points li, .ca-revision p { overflow-wrap: anywhere; }
+.ca-points strong, .ca-revision strong { color: var(--ca-ink); font-weight: 750; }
+.ca-revision { margin-top: 14px; padding: 10px 12px; border-radius: 10px; border-inline-start: 3px solid var(--ca-accent); background: var(--ca-soft); }
+.ca-revision .ca-story-label { color: var(--ca-accent-dark); }
+.ca-revision p { margin: 3px 0 0; font-size: 15px; line-height: 1.7; }
 .ca-points li::marker { color: var(--ca-accent); }
 .ca-more { margin-top: 12px; border-top: 1px dashed var(--ca-line); padding-top: 4px; }
 .ca-more summary { min-height: 44px; display: flex; align-items: center; gap: 6px; cursor: pointer; font-weight: 800; color: var(--ca-accent-dark); list-style: none; }
@@ -89,7 +98,7 @@
 .ca-more[open] summary svg { transform: rotate(180deg); }
 .ca-more p { margin: 8px 0 0; font-size: 15px; line-height: 1.65; color: var(--ca-muted); }
 .ca-more p strong { color: var(--ca-ink); }
-.ca-story-footer { margin-top: 12px; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.ca-story-footer { margin-top: 12px; display: flex; align-items: center; justify-content: flex-end; gap: 10px; }
 .ca-source { min-height: 44px; display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 700; color: var(--ca-muted); text-decoration: none; }
 .ca-source:hover { color: var(--ca-accent-dark); text-decoration: underline; }
 .ca-save { min-height: 44px; padding: 0 14px; border-radius: 12px; border: 1px solid var(--ca-line); background: transparent; color: var(--ca-ink); display: inline-flex; align-items: center; gap: 6px; font-weight: 700; font-size: 14px; }
@@ -162,8 +171,14 @@
 .ca-figure img { display: block; width: 100%; max-height: 18rem; object-fit: cover; border-radius: 0.75rem; background: rgba(127, 127, 127, 0.12); }
 .ca-figure figcaption { margin-top: 0.35rem; font-size: 0.8rem; color: inherit; opacity: 0.7; }
 @media print { .ca-figure img { max-height: 10rem; break-inside: avoid; } }
-.ca-profile { margin: 0.5rem 0 0.75rem; padding: 0.6rem 0.8rem; border-radius: 0.75rem; border: 1px solid rgba(127, 127, 127, 0.3); background: rgba(127, 127, 127, 0.08); font-size: 0.9rem; }
-.ca-profile .ca-profile-name { font-weight: 700; margin-bottom: 0.3rem; }
-.ca-profile div { display: flex; gap: 0.5rem; padding: 0.15rem 0; }
-.ca-profile div dt { flex: 0 0 38%; opacity: 0.7; }
-.ca-profile dd { margin: 0; flex: 1; }
+.ca-profile { margin-top: 14px; padding: 10px 12px; border: 1px solid var(--ca-line); border-radius: 10px; font-size: 14px; line-height: 1.65; }
+.ca-profile .ca-story-label { color: var(--ca-accent-dark); }
+.ca-profile-name { margin: 2px 0 6px; font-weight: 700; overflow-wrap: anywhere; }
+.ca-profile dl { margin: 0; }
+.ca-profile dl div { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 8px; padding: 2px 0; overflow-wrap: anywhere; }
+.ca-profile dt { color: var(--ca-muted); }
+.ca-profile dd { margin: 0; font-weight: 600; }
+@media print {
+  .ca-revision, .ca-profile { background: transparent; border-color: #aaa; }
+  .ca-story-label, .ca-profile dt, .ca-profile .ca-story-label, .ca-revision .ca-story-label { color: #222; }
+}

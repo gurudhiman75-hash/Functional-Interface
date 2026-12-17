@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 
 import { parseDay, parseQuiz, quickDay } from './current-affairs-day';
+import { factHighlights, studentStoryDetails } from './current-affairs-story-format';
 
 assert.deepEqual(quickDay('CA-QUICK-20261203'), { date: '2026-12-03', quiz: false });
 assert.deepEqual(quickDay('CA-QUICK-20261203-HI-QUIZ'), { date: '2026-12-03', quiz: true });
@@ -117,7 +118,6 @@ assert.deepEqual(pictured[0]!.image, { url: 'https://res.cloudinary.com/x/a%20b.
 assert.equal(pictured[0]!.summary, 'Summary text.');
 assert.deepEqual(pictured[1]!.image, { url: 'https://example.org/b.png', caption: '', credit: '' });
 assert.equal(parseDay('## 1. Plain\n\nText.')[0]!.image, null);
-console.log('current affairs day parsing: ok');
 
 const boxed = parseDay(`## 1. RBI cuts rate
 
@@ -135,3 +135,47 @@ assert.deepEqual(boxed[0]!.profile, { name: 'Reserve Bank of India', rows: [{ la
 assert.equal(boxed[0]!.summary, 'The RBI cut the rate.');
 assert.deepEqual(boxed[0]!.points, ['Repo at 5.25%']);
 assert.equal(parseDay('## 1. X\n\n> **Quick facts:** भारत\n> राजधानी: नई दिल्ली')[0]!.profile!.rows[0]!.value, 'नई दिल्ली');
+
+const localizedDetails = [
+  ["Background", "Why it matters", "Revision note", "Why in news"],
+  ["पृष्ठभूमि", "यह क्यों महत्वपूर्ण है", "पुनरावृत्ति नोट", "चर्चा में क्यों"],
+  ["ਪਿਛੋਕੜ", "ਇਹ ਕਿਉਂ ਮਹੱਤਵਪੂਰਨ ਹੈ", "ਦੁਹਰਾਈ ਨੋਟ", "ਚਰਚਾ ਵਿੱਚ ਕਿਉਂ"],
+];
+for (const [background, why, revision, news] of localizedDetails) {
+  const [article] = parseDay(`## 1. Story
+
+**${news}:** Description.
+
+**${background}:** Useful context.
+
+**${why}:** Not student-facing.
+
+> **${revision}:** One testable takeaway.`);
+  assert.equal(article!.summary, "Description.");
+  assert.deepEqual(studentStoryDetails(article!.more), {
+    revision: "One testable takeaway.",
+    background: [{ label: background, text: "Useful context." }],
+  });
+  assert.equal(article!.more.length, 3, "stored content is unchanged");
+  const [legacy] = parseDay(`## 1. Story
+
+**${why}:** Should never become a description.`);
+  assert.equal(legacy!.summary, "");
+  assert.deepEqual(studentStoryDetails(legacy!.more), { revision: "", background: [] });
+}
+
+// Older saved story cards can keep unknown extras without treating them as revision notes.
+assert.deepEqual(studentStoryDetails([{ label: "Reader notes", text: "Old context" }]), {
+  revision: "", background: [{ label: "Reader notes", text: "Old context" }],
+});
+
+const bold = (line: string) => factHighlights(line).filter((part) => part.bold).map((part) => part.text);
+assert.deepEqual(bold("The **River Renewal Scheme** was launched on 16 December 2026."), ["River Renewal Scheme"]);
+assert.deepEqual(bold("It cost ₹993.25 crore and reached 6.17% on 16 December 2026."), ["₹993.25 crore", "6.17%"]);
+assert.deepEqual(bold("१६ दिसंबर २०२६ को लागत ₹९० करोड़ थी।"), ["१६ दिसंबर २०२६", "₹९० करोड़"]);
+assert.deepEqual(bold("੧੬ ਦਸੰਬਰ ਨੂੰ ਦਰ ੬.੧੭ ਫ਼ੀਸਦੀ ਸੀ।"), ["੧੬ ਦਸੰਬਰ", "੬.੧੭ ਫ਼ੀਸਦੀ"]);
+assert.deepEqual(bold("The period was 2025–26."), ["2025–26"]);
+assert.deepEqual(bold("Unmatched ** marker and product A100."), []);
+assert.equal(factHighlights("Use **<img src=x>** as text.").map((part) => part.text).join(""), "Use <img src=x> as text.");
+
+console.log('current affairs day parsing and student story format: ok');

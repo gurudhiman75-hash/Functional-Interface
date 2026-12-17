@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { Link } from "wouter";
-import { Bookmark, CalendarDays, Check, ChevronDown, FileText, Link2, Newspaper, Printer, RotateCcw } from "lucide-react";
+import { Bookmark, CalendarDays, Check, FileText, Link2, Newspaper, Printer, RotateCcw } from "lucide-react";
 import {
   formatLearningResourceDate,
   getLearningResource,
@@ -10,6 +10,7 @@ import {
   type LearningResourceSummary,
 } from "@/lib/learning-resources";
 import { parseDay, parseQuiz, quickDay, type DayStory, type QuizQuestion } from "@/lib/current-affairs-day";
+import { StoryCard } from "./current-affairs-story-card";
 import "./current-affairs.css";
 
 const LANGUAGES = [
@@ -43,46 +44,6 @@ function initial() {
   const tab = TABS.some(([id]) => id === params.get("tab")) ? (params.get("tab") as Tab) : "stories";
   const date = /^\d{4}-\d{2}-\d{2}$/.test(params.get("date") ?? "") ? params.get("date")! : "";
   return { language, tab, date };
-}
-
-function StoryCard({ story, date, language, saved, onSave }: { story: DayStory; date: string; language: string; saved: boolean; onSave: () => void }) {
-  return (
-    <article className="ca-story">
-      {story.topics.length > 0 && (
-        <p className="ca-topics">{story.topics.map((key) => <span key={key}>{story.topicLabels[key] ?? key}</span>)}</p>
-      )}
-      <h3>{story.title}</h3>
-      {story.image && (
-        <figure className="ca-figure">
-          <img src={story.image.url} alt={story.image.caption || story.title} loading="lazy" decoding="async" />
-          {(story.image.caption || story.image.credit) && (
-            <figcaption>{story.image.caption}{story.image.caption && story.image.credit ? " · " : ""}{story.image.credit}</figcaption>
-          )}
-        </figure>
-      )}
-      {story.profile && (
-        <dl className="ca-profile" aria-label={story.profile.name}>
-          <dt className="ca-profile-name">{story.profile.name}</dt>
-          {story.profile.rows.map((row) => <div key={row.label}><dt>{row.label}</dt><dd>{row.value}</dd></div>)}
-        </dl>
-      )}
-      {story.summary && <p className="ca-summary">{story.summary}</p>}
-      {story.points.length > 0 && <ul className="ca-points">{story.points.map((point, index) => <li key={index}>{point}</li>)}</ul>}
-      {story.more.length > 0 && (
-        <details className="ca-more">
-          <summary>Read more <ChevronDown size={16} aria-hidden="true" /></summary>
-          {story.more.map((item) => <p key={item.label}><strong>{item.label}:</strong> {item.text}</p>)}
-        </details>
-      )}
-      <div className="ca-story-footer">
-        {/* The source link is hidden for now; the saved story still keeps it. */}
-        <span />
-        <button type="button" className="ca-save" aria-pressed={saved} onClick={onSave} aria-label={`${saved ? "Remove from saved" : "Save"}: ${story.title}`} data-date={date} data-lang={language}>
-          <Bookmark size={19} fill={saved ? "currentColor" : "none"} aria-hidden="true" /> {saved ? "Saved" : "Save"}
-        </button>
-      </div>
-    </article>
-  );
 }
 
 function Quiz({ questions }: { questions: QuizQuestion[] }) {
