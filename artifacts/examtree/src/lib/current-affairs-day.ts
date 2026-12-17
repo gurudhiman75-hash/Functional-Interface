@@ -1,3 +1,5 @@
+import { storySectionKind } from "./current-affairs-story-format";
+
 // Reads the markdown that the Quick Desk publishes for one day: the stories, and the day's quiz.
 export type DayStory = {
   title: string;
@@ -66,8 +68,8 @@ export function parseDay(markdown: string): DayStory[] {
       if (labelled) {
         const label = labelled[1]!.trim();
         if (TAG_LABELS.has(label)) continue;
-        // A labelled paragraph before the bullets is the summary ("Why in news"); after them it is extra reading.
-        if (story.points.length === 0 && story.more.length === 0 && summary.length === 0) summary.push(labelled[2]!.trim());
+        // Recognized extras must never become the summary, even on short legacy stories. Otherwise preserve the original labelled-summary convention.
+        if (storySectionKind(label) === "other" && story.points.length === 0 && story.more.length === 0 && summary.length === 0) summary.push(labelled[2]!.trim());
         else story.more.push({ label, text: labelled[2]!.replace(/\s*\n\s*/g, " ").trim() });
         continue;
       }
