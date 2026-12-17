@@ -652,7 +652,7 @@ router.post(
       // dedicated compute process does not own Neon, user permissions or
       // publication. Any remote error fails closed without local fallback.
       if (window) {
-        generationRequest.seed = seed || runId;
+        generationRequest.seed = seed || (ratio ? runId + ":rap-v4:cursor-" + window.progress.start : runId);
         if (mixture || ratio) generationRequest.difficulty = "Mixed";
         const batches = await Promise.all([...new Set(window.slots.map(s => s.packageId))].map(async owner => {
           const ids = window.slots.filter(s => s.packageId === owner).map(s => s.qlId);

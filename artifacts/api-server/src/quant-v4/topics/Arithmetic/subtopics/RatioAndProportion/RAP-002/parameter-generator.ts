@@ -1,3 +1,4 @@
+import { distinctParts, draw, usesRatioV4 } from "../RAP-001/varied-values";
 import ranges from "./variable-ranges.library.json";
 import { alignChainRatios, alignThreeChainRatios, pick, simplifyRatio, stableBucket } from "./math";
 import { getRap002QuestionLanguageIds, getRap002RegistryEntry } from "./library";
@@ -58,12 +59,24 @@ function seedSerialOffset(seed: string, modulo: number) {
 }
 
 function seedIndexParity(seed: string, fallbackSalt: string) {
+  if (usesRatioV4(seed)) return seedSerialOffset(seed, 2);
   const match = seed.match(/:(\d+)$/);
   if (match) return Number(match[1]) % 2;
   return stableBucket(`${seed}:${fallbackSalt}`, 2);
 }
 
-function diversifyFixedVariables(seed: string, variables: Rap002Variables) {
+function diversifyFixedVariables(seed: string, variables: Rap002Variables, id:string) {
+  const i = seedSerialOffset(seed, 12);
+  if (usesRatioV4(seed)) {
+    if (variables.equivalentA !== undefined) {
+      return { ...variables, ratioA: 3+i, ratioB: 5+i, equivalentA: 4*(3+i), equivalentB: 4*(5+i)+i%2 };
+    }
+    if ([213,214,217,218,219,707,709].includes(Number(id.slice(7)))) {
+      const [a,b,c,d] = distinctParts(seed, 12, 4);
+      const chain = { ...variables, ratioA1:a!,ratioB1:b!,ratioB2:b!*2,ratioC2:c!*2,ratioC3:c!,ratioD3:d! };
+      return id==="RAP-QL-217" ? addMissingChainVariables(chain) : chain;
+    }
+  }
   const factor = 1 + (seedSerialOffset(seed, 997) % 97);
   if (factor === 1) return variables;
   return Object.fromEntries(Object.entries(variables).map(([key, value]) => [
@@ -412,6 +425,44 @@ function basePartitionVariables(seed: string, difficulty: Rap002DifficultyBand, 
 }
 
 function baseInverseVariables(seed: string, difficulty: Rap002DifficultyBand, qlId: string): Rap002Variables {
+  if (usesRatioV4(seed)) {
+    const index=seedSerialOffset(seed,12);
+    const unit = 3 + index;
+    if (qlId==="RAP-QL-621") {
+      const daysWorked=2+draw(seed,"elapsed",6);
+      return { initialWorkers:3*unit,remainingWorkers:2*unit,daysWorked,
+        originalDays:daysWorked+2*(3+index),workerChangeDirection:"LEAVE" };
+    }
+    if (qlId==="RAP-QL-625") {
+      return { baseWorkers:12+6*index,baseDays:15,workNumerator:1+index%3,workDenominator:6,targetDays:5 };
+    }
+    if (qlId==="RAP-QL-613") return {personA:"Pipe A",personB:"Pipe B",ratioA:unit,ratioB:unit+1+index%3};
+    if (["RAP-QL-615","RAP-QL-623","RAP-QL-626","RAP-QL-628"].includes(qlId)) {
+      const [a,b,c,d,e,f]=distinctParts(seed,9,6);
+      if(qlId==="RAP-QL-615") return { personA:"Team A",personB:"Team B",workerRatioA:unit,workerRatioB:unit+1,
+        hoursRatioA:a!,hoursRatioB:b!,efficiencyRatioA:c!,efficiencyRatioB:d! };
+      if(qlId==="RAP-QL-623") return { personA:"Machine group A",personB:"Machine group B",machineRatioA:unit,machineRatioB:unit+1,
+        hoursRatioA:a!,hoursRatioB:b!,outputRatioA:e!,outputRatioB:f! };
+      if(qlId==="RAP-QL-626") return {personA:"Worker A",personB:"Worker B",efficiencyRatioA:unit,efficiencyRatioB:unit+1,timeRatioA:c!,timeRatioB:d!};
+      return {personA:"Machine A",personB:"Machine B",quantityRatioA:unit,quantityRatioB:unit+1,timeRatioA:e!,timeRatioB:f!};
+    }
+    const blocks = 2 + draw(seed, "blocks", 7);
+    if (qlId === "RAP-QL-614" || qlId === "RAP-QL-620") {
+      const daysWorked = 2 + draw(seed, "elapsed", 9);
+      // Increasing the crew from 2 to 3 parts turns each 3 days left into 2.
+      return { initialWorkers: 2 * unit, daysWorked, originalDays: daysWorked + 3 * blocks,
+        addedWorkers: unit, workerChangeDirection: "JOIN" };
+    }
+    if (qlId === "RAP-QL-624") {
+      const [a,b] = distinctParts(seed, 5, 2);
+      return { menA: unit * a!, menB: unit * b!, daysA: blocks * b! };
+    }
+    if (qlId === "RAP-QL-622" || qlId === "RAP-QL-629") {
+      const [a,b,c,d] = distinctParts(seed, 8, 4);
+      return { personA: "Team A", personB: "Team B", workerRatioA: a!, workerRatioB: b!,
+        daysRatioA: c!, daysRatioB: a! * c! === b! * d! ? 9 : d! };
+    }
+  }
   if (qlId === "RAP-QL-607") {
     const offset = seedSerialOffset(seed, 251);
     let speedRatioA = pick([3, 4, 5, 6, 7], `${seed}:speedA`) + offset;
@@ -550,6 +601,10 @@ function baseInverseVariables(seed: string, difficulty: Rap002DifficultyBand, ql
     };
   }
 
+  if (qlId === "RAP-QL-627" && usesRatioV4(seed)) {
+    const [a,b,c] = distinctParts(seed, 12, 3);
+    return { personA:"Car A",personB:"Car B",personC:"Car C",speedRatioA:a!,speedRatioB:b!,speedRatioC:c! };
+  }
   if (qlId === "RAP-QL-627") {
     const speedRatioA = pick([3, 4, 5], `${seed}:speedA`) + serial;
     const speedRatioB = speedRatioA + pick([1, 2], `${seed}:speedB`);
@@ -808,7 +863,7 @@ export function generateRap002Parameters(input: Rap002ParameterInput = {}): Rap0
   const registry = getRap002RegistryEntry(qlId);
   const difficulty = input.difficultyBand ?? registry.difficulty ?? pickDifficulty(seed);
   const fixedVariables = phase2FixedVariables(qlId);
-  let variables = fixedVariables ? diversifyFixedVariables(seed, fixedVariables) : baseChainVariables(seed, difficulty);
+  let variables = fixedVariables ? diversifyFixedVariables(seed, fixedVariables, qlId) : baseChainVariables(seed, difficulty);
   // The fixed endpoint check always has the same true answer, so half the seeds get a ratio that is off by one.
   if (fixedVariables && registry.taskKind === "chainEquivalence" && variables.endpointC !== undefined && seedIndexParity(seed, "fixedEndpointEquivalence") === 1) {
     variables = { ...variables, endpointC: Number(variables.endpointC) + 1 };

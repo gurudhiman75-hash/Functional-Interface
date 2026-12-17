@@ -1,4 +1,4 @@
-import { distinctParts, draw, fractionPair, proportionValues, usesVariedValues } from "./varied-values";
+import { usesRatioV4, distinctParts, draw, fractionPair, proportionValues, usesVariedValues } from "./varied-values";
 import distributionTargets from "./distribution-targets.library.json" assert { type: "json" };
 import variableRanges from "./variable-ranges.library.json" assert { type: "json" };
 import type { EntityReference } from "../../../../../common/entity-types";
@@ -324,6 +324,19 @@ function ratioUnits(seed: string, count: number, maxValue = 8) {
 function constrainVariables(taskKind: Rap001TaskKind, variables: Rap001Variables, seed: string, scenario = "family"): Rap001Variables {
   const output = { ...variables };
   const varied = usesVariedValues(seed);
+  if (usesRatioV4(seed) && taskKind === "inverseVariation") {
+    // Build both pairs from the same product so the unknown is integral.
+    const [x1, x2] = distinctParts(seed, 24, 2);
+    const unit = 2 + draw(seed, "inverse", 14);
+    return { ...output, varX: "x", varY: "y", varX1: x1!, varY1: x2! * unit, varX2: x2! };
+  }
+  if (usesRatioV4(seed) && taskKind === "variableReplacementRatio") {
+    const initialVolume = 60 + 5 * draw(seed, "tank", 29);
+    const rounds = Math.floor(initialVolume / 15);
+    [output.liquidA, output.liquidB] = uniqueIdsForVariables(["liquidA", "liquidB"], seed + ":liquids", scenario);
+    return { ...output, initialVolume, removedVolume1: 5 * (1 + draw(seed, "first", rounds)),
+      removedVolume2: 5 * (1 + draw(seed, "second", rounds)) };
+  }
   if (varied && taskKind === "ratioNormalization") return { ...output, ...fractionPair(seed) };
   if (varied && (taskKind === "meanProportional" || taskKind === "thirdProportional")) {
     return { ...output, ...proportionValues(seed, taskKind === "thirdProportional") };
@@ -440,9 +453,9 @@ function constrainVariables(taskKind: Rap001TaskKind, variables: Rap001Variables
   }
 
   if (taskKind === "salaryDistribution") {
-    const ratioExp = pickInt(2, 8, `${seed}:ratioExp`);
-    const ratioSav = pickInt(1, 5, `${seed}:ratioSav`);
-    const unit = pickInt(1000, 5000, `${seed}:unit`, 100);
+    const ratioExp = usesRatioV4(seed) ? 2 + draw(seed, "ratioExp", 7) : pickInt(2, 8, `${seed}:ratioExp`);
+    const ratioSav = usesRatioV4(seed) ? 1 + draw(seed, "ratioSav", 5) : pickInt(1, 5, `${seed}:ratioSav`);
+    const unit = usesRatioV4(seed) ? 1000 + 100 * draw(seed, "salary", 41) : pickInt(1000, 5000, `${seed}:unit`, 100);
     output.ratioExp = ratioExp;
     output.ratioSav = ratioSav;
     output.totalSalary = (ratioExp + ratioSav) * unit;
@@ -472,7 +485,7 @@ function constrainVariables(taskKind: Rap001TaskKind, variables: Rap001Variables
     const ratioB = pickInt(2, 7, `${seed}:ratioB`);
     const unit = pickInt(3, 12, `${seed}:unit`);
     const maxRemoved = ratioA * unit - 1;
-    const removedCount = pickInt(2, Math.max(2, Math.min(20, maxRemoved)), `${seed}:removedCount`);
+    const removedCount = usesRatioV4(seed) ? 2 + draw(seed, "removed", Math.min(20, maxRemoved) - 1) : pickInt(2, Math.max(2, Math.min(20, maxRemoved)), `${seed}:removedCount`);
     const finalRatio = simplifyRatio([ratioA * unit - removedCount, ratioB * unit]);
     output.contextName = "class";
     output.groupA = "boys";
@@ -552,9 +565,9 @@ function constrainVariables(taskKind: Rap001TaskKind, variables: Rap001Variables
   }
 
   if (taskKind === "directVariation") {
-    const varX1 = pickInt(1, 20, `${seed}:varX1`);
-    const multiplier = pickInt(2, 10, `${seed}:multiplier`);
-    const varX2 = pickInt(1, 20, `${seed}:varX2`);
+    const varX1 = usesRatioV4(seed) ? 1 + draw(seed, "varX1", 20) : pickInt(1, 20, `${seed}:varX1`);
+    const multiplier = usesRatioV4(seed) ? 2 + draw(seed, "multiplier", 9) : pickInt(2, 10, `${seed}:multiplier`);
+    const varX2 = usesRatioV4(seed) ? 1 + draw(seed, "varX2", 20) : pickInt(1, 20, `${seed}:varX2`);
     output.varX = "x";
     output.varY = "y";
     // Keep the same rate and target even if the two generated inputs coincide.
@@ -790,7 +803,7 @@ export function generateRap001Parameters(cpId: Rap001CanonicalProblemId, input: 
   const semanticContext = selectSemanticContext(cpId, seed);
   const requiredVariables = getRequiredVariables(cpId, questionLanguageId);
   const baseVariables = buildBaseVariables(requiredVariables, seed, semanticContext.scenario);
-  const variables = constrainVariables(taskKind, baseVariables, seed, semanticContext.scenario);
+  const variables = constrainVariables(taskKind, baseVariables, usesRatioV4(seed) ? seed + ":" + questionLanguageId : seed, semanticContext.scenario);
   const entityReferences = buildEntityReferences(variables);
   const enrichedSemanticContext = attachVariableEntities(semanticContext, variables);
 

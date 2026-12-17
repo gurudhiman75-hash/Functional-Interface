@@ -134,13 +134,13 @@ export async function executeUniversalStudioCompute(
         new Set(ids).size !== ids.length || input.selectedCpIds.length || input.numberSystemQlIds ||
         input.mixtureQlIds || request.questionLanguageId || request.patternId || request.difficulty !== "Mixed")
       fail("INVALID_RATIO_SELECTION", "Invalid ratio coverage request");
-    const {ratioDeck} = await import("./ratio-coverage");
+    const {ratioDeck, ratioDrawSeed} = await import("./ratio-coverage");
     const {generateQuestion} = await import("../quant-v4/generation-engine");
     for (const id of ids) {
       const slot = ratioDeck.find(s => s.packageId === pkg.packageId && s.qlId === id);
       if (!slot || !pkg.cpIds.includes(slot.cpId)) fail("INVALID_RATIO_QL", "Unknown ratio template");
       const draw = {packageId:slot.packageId, language:request.language, count:1,
-        canonicalProblemId:slot.cpId, questionLanguageId:id, seed:request.seed + ":" + slot.packageId + ":" + id};
+        canonicalProblemId:slot.cpId, questionLanguageId:id, seed:ratioDrawSeed(String(request.seed), slot)};
       const batch = await generateQuestion(draw);
       const q = batch.questions[0] as Record<string, unknown> | undefined;
       if (!q || q.questionLanguageId !== id || q.packageId !== slot.packageId || q.canonicalProblemId !== slot.cpId)

@@ -45,7 +45,7 @@ test("new RAP-001 batches vary the arithmetic for the same 1,000 template select
     }
   }
   assert.ok(coinCounts.size >= 8, "the requested coin count should vary across batches");
-  assert.ok(after.size >= 970, "too many repeated questions in the new sample");
+  assert.ok(after.size >= 985, "too many repeated questions in the new sample");
   assert.ok(after.size > before.size);
 });
 

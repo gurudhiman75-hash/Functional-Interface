@@ -1,4 +1,4 @@
-import { usesVariedValues } from "./varied-values";
+import { draw, usesRatioV4, usesVariedValues } from "./varied-values";
 import type { Rap001Parameters } from "./types";
 import { stableHash } from "./math";
 
@@ -47,7 +47,7 @@ function normalizeFractionRatio(parameters: Rap001Parameters): Rap001Parameters 
   };
 }
 
-function normalizeIncomeExpenditure(parameters: Rap001Parameters): Rap001Parameters {
+function normalizeIncomeExpenditure(parameters: Rap001Parameters, seed?: string): Rap001Parameters {
   if (parameters.taskKind !== "incomeExpenditureSystem") return parameters;
 
   const incomeRatioA = Number(parameters.variables.incomeRatioA);
@@ -63,7 +63,7 @@ function normalizeIncomeExpenditure(parameters: Rap001Parameters): Rap001Paramet
   let expRatioA = incomeRatioA + 1;
   while (gcd(expRatioA, expRatioB) !== 1) expRatioA += 1;
 
-  const baseUnit = 1000;
+  const baseUnit = seed && usesRatioV4(seed) ? 500 + 100 * draw(seed, "savings", 16) : 1000;
   const savingsAmount = (expRatioA * incomeRatioB - incomeRatioA * expRatioB) * baseUnit;
 
   return {
@@ -83,5 +83,5 @@ function normalizeIncomeExpenditure(parameters: Rap001Parameters): Rap001Paramet
  */
 export function normalizeRap001EditorialParameters(parameters: Rap001Parameters, seed?: string): Rap001Parameters {
   if (usesVariedValues(seed) && parameters.taskKind === "ratioNormalization") return parameters;
-  return normalizeIncomeExpenditure(normalizeFractionRatio(parameters));
+  return normalizeIncomeExpenditure(normalizeFractionRatio(parameters), seed);
 }

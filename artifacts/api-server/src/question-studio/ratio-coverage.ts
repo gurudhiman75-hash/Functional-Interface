@@ -34,3 +34,15 @@ export function ratioWindow(start:number,count:number) {
     progress:{start,end,total,covered:end?(end-1)%total+1:0,cycle:Math.max(1,Math.ceil(end/total))}
   };
 }
+
+/** Use the actual slot to count cycles even when a batch straddles a rollover.
+ * Unversioned saved requests must keep the exact former seed. */
+export function ratioDrawSeed(seed: string, slot: typeof ratioDeck[number]) {
+  const key = seed + ":" + slot.packageId + ":" + slot.qlId;
+  const cursor = seed.match(/:rap-v4:cursor-(\d+)$/);
+  if (!cursor) return key;
+  const index = ratioDeck.indexOf(slot);
+  if (index < 0) throw new Error("Unknown Ratio coverage slot");
+  const cycle = Math.ceil((Number(cursor[1]) - index) / ratioDeck.length);
+  return key + ":" + ((cycle + Number(slot.qlId.split("-").at(-1))) % 12);
+}
