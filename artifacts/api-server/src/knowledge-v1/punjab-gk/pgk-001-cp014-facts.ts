@@ -100,7 +100,7 @@ export const PGK_001_CP014_FACTS = Object.freeze({
   ramgarhia: {
     id: "ramgarhia-jassa-singh-ramgarhia",
     misl: "Ramgarhia Misl",
-    founder: "Jassa Singh Ramgarhia",
+    leader: "Jassa Singh Ramgarhia",
   },
   sukerchakia: {
     id: "sukerchakia-charat-singh",
