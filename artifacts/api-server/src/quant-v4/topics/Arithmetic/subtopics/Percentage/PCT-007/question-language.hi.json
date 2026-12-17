@@ -754,7 +754,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-183": {
-        "template": "किसी ब्लॉक की बिजली खपत {totalValue} यूनिट है। यदि इसका {percentageRate}% उपयोग हो जाता है, तो उपयोग की गई मात्रा ज्ञात कीजिए।",
+        "template": "एक आवासीय ब्लॉक के लिए महीने में {totalValue} यूनिट बिजली तय है। इसमें से {percentageRate}% खर्च हो चुकी है। कितनी यूनिट खर्च हुईं?",
         "difficulty": "Easy"
       },
       "PCT-QL-184": {
@@ -794,7 +794,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-193": {
-        "template": "किसी ब्लॉक की बिजली खपत {totalValue} यूनिट है। यदि इसका {percentageRate}% उपयोग हो जाता है, तो शेष मात्रा ज्ञात कीजिए।",
+        "template": "एक आवासीय ब्लॉक के लिए महीने में {totalValue} यूनिट बिजली तय है। इसमें से {percentageRate}% खर्च हो चुकी है। कितनी यूनिट बची हैं?",
         "difficulty": "Easy"
       },
       "PCT-QL-194": {
@@ -1338,43 +1338,43 @@
         "difficulty": "Easy"
       },
       "PCT-QL-321": {
-        "template": "होटल का बिल ₹{baseValue} का है और उस पर {percentageRate}% कर या शुल्क लगता है। कर या शुल्क की राशि ज्ञात कीजिए।",
+        "template": "होटल का बिल ₹{baseValue} का है और उस पर {percentageRate}% कर लगता है। कर की राशि ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-322": {
-        "template": "रेस्तरां का बिल ₹{baseValue} का है और उस पर {percentageRate}% कर या शुल्क लगता है। कर या शुल्क की राशि ज्ञात कीजिए।",
+        "template": "रेस्तरां का बिल ₹{baseValue} का है और उस पर {percentageRate}% कर लगता है। कर की राशि ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-323": {
-        "template": "बिजली का बिल ₹{baseValue} का है और उस पर {percentageRate}% कर या शुल्क लगता है। कर या शुल्क की राशि ज्ञात कीजिए।",
+        "template": "बिजली का बिल ₹{baseValue} का है और उस पर {percentageRate}% कर लगता है। कर की राशि ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-324": {
-        "template": "सेवा का बिल ₹{baseValue} का है और उस पर {percentageRate}% कर या शुल्क लगता है। कर या शुल्क की राशि ज्ञात कीजिए।",
+        "template": "सेवा का बिल ₹{baseValue} का है और उस पर {percentageRate}% कर लगता है। कर की राशि ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-325": {
-        "template": "रखरखाव का बिल ₹{baseValue} का है और उस पर {percentageRate}% कर या शुल्क लगता है। कर या शुल्क की राशि ज्ञात कीजिए।",
+        "template": "रखरखाव का बिल ₹{baseValue} का है और उस पर {percentageRate}% कर लगता है। कर की राशि ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-326": {
-        "template": "उपयोगिता बिल ₹{baseValue} का है और उस पर {percentageRate}% कर या शुल्क लगता है। कर या शुल्क की राशि ज्ञात कीजिए।",
+        "template": "उपयोगिता बिल ₹{baseValue} का है और उस पर {percentageRate}% कर लगता है। कर की राशि ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-327": {
-        "template": "सिनेमा बुकिंग का बिल ₹{baseValue} का है और उस पर {percentageRate}% कर या शुल्क लगता है। कर या शुल्क की राशि ज्ञात कीजिए।",
+        "template": "सिनेमा बुकिंग का बिल ₹{baseValue} का है और उस पर {percentageRate}% कर लगता है। कर की राशि ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-328": {
-        "template": "कूरियर का बिल ₹{baseValue} का है और उस पर {percentageRate}% कर या शुल्क लगता है। कर या शुल्क की राशि ज्ञात कीजिए।",
+        "template": "कूरियर का बिल ₹{baseValue} का है और उस पर {percentageRate}% कर लगता है। कर की राशि ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-329": {
-        "template": "मरम्मत का बिल ₹{baseValue} का है और उस पर {percentageRate}% कर या शुल्क लगता है। कर या शुल्क की राशि ज्ञात कीजिए।",
+        "template": "मरम्मत का बिल ₹{baseValue} का है और उस पर {percentageRate}% कर लगता है। कर की राशि ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-330": {
-        "template": "क्लब का बिल ₹{baseValue} का है और उस पर {percentageRate}% कर या शुल्क लगता है। कर या शुल्क की राशि ज्ञात कीजिए।",
+        "template": "क्लब का बिल ₹{baseValue} का है और उस पर {percentageRate}% कर लगता है। कर की राशि ज्ञात कीजिए।",
         "difficulty": "Easy"
       },
       "PCT-QL-331": {

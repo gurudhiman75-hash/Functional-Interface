@@ -34,7 +34,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-054": {
-        "template": "एक रेल डिब्बे में {wholeLabel} का {knownRate}% {partLabel} में यात्रा कर रहा था। यदि उनकी संख्या {knownValue} थी, तो कुल {wholeLabel} की संख्या ज्ञात कीजिए।",
+        "template": "एक रेलगाड़ी में {knownValue} {wholeLabel} {partLabel} में सफर कर रहे थे। ये कुल यात्रियों का {knownRate}% थे। रेलगाड़ी में कुल कितने यात्री थे?",
         "difficulty": "Medium"
       },
       "PCT-QL-055": {
@@ -118,7 +118,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-069": {
-        "template": "यदि कुल {wholeLabel} का {knownRate}% {knownValue} है, तो उसी कुल के {targetRate}% में कितने {wholeLabel} होंगे?",
+        "template": "एक उम्मीदवार को {knownValue} वोट मिले, जो कुल {wholeLabel} का {knownRate}% हैं। कुल वोटों के {targetRate}% के बराबर कितने वोट होंगे?",
         "difficulty": "Medium"
       },
       "PCT-QL-070": {
@@ -142,7 +142,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-028": {
-        "template": "{wholeValue} {wholeLabel} वाली एक कक्षा में {partValue} {partLabel} हैं। उपस्थिति प्रतिशत ज्ञात कीजिए।",
+        "template": "एक विद्यालय में {wholeValue} {wholeLabel} हैं। आज {partValue} {partLabel} हैं। आज उपस्थिति कितने प्रतिशत है?",
         "difficulty": "Easy"
       },
       "PCT-QL-029": {
@@ -166,11 +166,11 @@
         "difficulty": "Easy"
       },
       "PCT-QL-075": {
-        "template": "एक भंडारण स्थल पर {wholeValue} {wholeLabel} थे, जिनमें से {partValue} {partLabel} पाए गए। {partLabel} का प्रतिशत ज्ञात कीजिए।",
+        "template": "एक गोदाम में {wholeValue} {wholeLabel} थीं। इनमें से {partValue} {partLabel} निकलीं। कितने प्रतिशत बोरियाँ खराब थीं?",
         "difficulty": "Medium"
       },
       "PCT-QL-076": {
-        "template": "एक अस्पताल ने {wholeValue} {wholeLabel} का उपचार किया, और उनमें से {partValue} {partLabel}। {partLabel} का प्रतिशत ज्ञात कीजिए।",
+        "template": "एक अस्पताल में {wholeValue} {wholeLabel} भर्ती थे। इनमें से {partValue} {partLabel}। ठीक होने वाले मरीज़ों का प्रतिशत कितना था?",
         "difficulty": "Easy"
       },
       "PCT-QL-077": {
@@ -326,7 +326,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-012": {
-        "template": "एक व्यक्ति अपनी आय का {knownRate}% {partLabel} के रूप में रखता है। {complementLabel} पर कितने प्रतिशत खर्च होते हैं?",
+        "template": "एक परिवार की आय दो हिस्सों में बँटती है, {partLabel} और {complementLabel}। यदि परिवार आय का {knownRate}% बचाता है, तो कितना प्रतिशत खर्च करता है?",
         "difficulty": "Easy"
       },
       "PCT-QL-036": {

@@ -34,7 +34,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-054": {
-        "template": "ਇੱਕ ਰੇਲ ਡੱਬੇ ਵਿੱਚ {wholeLabel} ਦਾ {knownRate}% {partLabel} ਵਿੱਚ ਯਾਤਰਾ ਕਰ ਰਿਹਾ ਸੀ। ਜੇ ਉਨ੍ਹਾਂ ਦੀ ਗਿਣਤੀ {knownValue} ਸੀ, ਤਾਂ ਕੁੱਲ {wholeLabel} ਦੀ ਗਿਣਤੀ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਰੇਲਗੱਡੀ ਵਿੱਚ {knownValue} {wholeLabel} {partLabel} ਵਿੱਚ ਸਫ਼ਰ ਕਰ ਰਹੇ ਸਨ। ਇਹ ਕੁੱਲ ਯਾਤਰੀਆਂ ਦਾ {knownRate}% ਸਨ। ਗੱਡੀ ਵਿੱਚ ਕੁੱਲ ਕਿੰਨੇ ਯਾਤਰੀ ਸਨ?",
         "difficulty": "Medium"
       },
       "PCT-QL-055": {
@@ -118,7 +118,7 @@
         "difficulty": "Medium"
       },
       "PCT-QL-069": {
-        "template": "ਜੇ ਕੁੱਲ {wholeLabel} ਦਾ {knownRate}% {knownValue} ਹੈ, ਤਾਂ ਉਸੇ ਕੁੱਲ ਦੇ {targetRate}% ਦੇ ਬਰਾਬਰ ਕਿੰਨੇ {wholeLabel} ਹੋਣਗੇ?",
+        "template": "ਇੱਕ ਉਮੀਦਵਾਰ ਨੂੰ {knownValue} ਵੋਟਾਂ ਮਿਲੀਆਂ ਜੋ ਕੁੱਲ {wholeLabel} ਦਾ {knownRate}% ਹਨ। ਕੁੱਲ ਵੋਟਾਂ ਦੇ {targetRate}% ਦੇ ਬਰਾਬਰ ਕਿੰਨੀਆਂ ਵੋਟਾਂ ਹੋਣਗੀਆਂ?",
         "difficulty": "Medium"
       },
       "PCT-QL-070": {
@@ -142,7 +142,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-028": {
-        "template": "{wholeValue} {wholeLabel} ਵਾਲੀ ਇੱਕ ਕਲਾਸ ਵਿੱਚ {partValue} {partLabel} ਹਨ। ਹਾਜ਼ਰੀ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਸਕੂਲ ਵਿੱਚ {wholeValue} {wholeLabel} ਹਨ। ਅੱਜ {partValue} {partLabel} ਹਨ। ਅੱਜ ਹਾਜ਼ਰੀ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਹੈ?",
         "difficulty": "Easy"
       },
       "PCT-QL-029": {
@@ -166,11 +166,11 @@
         "difficulty": "Easy"
       },
       "PCT-QL-075": {
-        "template": "ਇੱਕ ਭੰਡਾਰ ਸਥਾਨ 'ਤੇ {wholeValue} {wholeLabel} ਸਨ, ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ {partValue} {partLabel} ਮਿਲੇ। {partLabel} ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਗੋਦਾਮ ਵਿੱਚ {wholeValue} {wholeLabel} ਸਨ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ {partValue} {partLabel} ਨਿਕਲੀਆਂ। ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਬੋਰੀਆਂ ਖ਼ਰਾਬ ਸਨ?",
         "difficulty": "Medium"
       },
       "PCT-QL-076": {
-        "template": "ਇੱਕ ਹਸਪਤਾਲ ਨੇ {wholeValue} {wholeLabel} ਦਾ ਇਲਾਜ ਕੀਤਾ, ਅਤੇ ਉਨ੍ਹਾਂ ਵਿੱਚੋਂ {partValue} {partLabel}। {partLabel} ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਹਸਪਤਾਲ ਵਿੱਚ {wholeValue} {wholeLabel} ਦਾਖ਼ਲ ਸਨ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ {partValue} {partLabel}। ਠੀਕ ਹੋਣ ਵਾਲੇ ਮਰੀਜ਼ਾਂ ਦੀ ਪ੍ਰਤੀਸ਼ਤਤਾ ਕਿੰਨੀ ਸੀ?",
         "difficulty": "Easy"
       },
       "PCT-QL-077": {
@@ -326,7 +326,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-012": {
-        "template": "ਇੱਕ ਵਿਅਕਤੀ ਆਪਣੀ ਆਮਦਨ ਦਾ {knownRate}% {partLabel} ਵਜੋਂ ਰੱਖਦਾ ਹੈ। {complementLabel} ਉੱਤੇ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਖਰਚ ਹੁੰਦੇ ਹਨ?",
+        "template": "ਇੱਕ ਪਰਿਵਾਰ ਦੀ ਆਮਦਨ ਦੇ ਦੋ ਹਿੱਸੇ ਹਨ, {partLabel} ਅਤੇ {complementLabel}। ਜੇ ਪਰਿਵਾਰ ਆਮਦਨ ਦਾ {knownRate}% ਬਚਾਉਂਦਾ ਹੈ ਤਾਂ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਖਰਚ ਕਰਦਾ ਹੈ?",
         "difficulty": "Easy"
       },
       "PCT-QL-036": {

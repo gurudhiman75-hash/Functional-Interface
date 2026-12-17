@@ -41,4 +41,13 @@ for (const language of ["en", "hi", "pa"] as const) {
   assert.doesNotMatch(preview.explanation, /35\\%=70/);
   assert.match(preview.explanation, /20\+50=70/);
 }
+for (const id of ["007", "008", "081", "086"]) {
+  for (let i = 0; i < 32; i++) {
+    const question = runPct002Pipeline("PCT-CP-004", {
+      seed: `different-amounts:${i}`, questionLanguageId: "PCT-QL-" + id,
+    });
+    const { knownValue, targetValue } = question.parameters.variables;
+    assert.notEqual(knownValue, targetValue, question.stem);
+  }
+}
 console.log("Percentage editorial regressions passed in all three languages.");

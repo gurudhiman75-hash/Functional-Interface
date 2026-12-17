@@ -361,7 +361,11 @@ function buildElectionVariables(questionLanguageId: string, solveMode: string, c
 
 function buildApplicationVariables(questionLanguageId: string, solveMode: string, contextTag: string, seed: string, language: Pct007Language): Pct007Variables {
   const meta = localizedBaseMeta(questionLanguageId, contextTag, language);
-  const totalPool = getMagnitudePool(parseContextTag(contextTag).unitLabel, String(meta.valuePrefix ?? ""));
+  // Daily village supply is measured in litres, as is the much smaller milk delivery.
+  const villageSupply = ["155", "165", "175", "185", "195"].includes(questionLanguageId.slice(-3));
+  const totalPool = villageSupply
+    ? [20000, 30000, 40000, 50000, 60000, 75000, 80000, 100000, 125000]
+    : getMagnitudePool(parseContextTag(contextTag).unitLabel, String(meta.valuePrefix ?? ""));
   const countSafeContext = isDiscreteCountUnit(parseContextTag(contextTag).unitLabel);
   const candidates = countSafeContext
     ? totalPool.flatMap((totalValue) =>
@@ -456,7 +460,15 @@ function buildBillingVariables(questionLanguageId: string, solveMode: string, co
     };
   }
 
-  return { ...meta, baseValue, commissionRate: pick(COMMISSION_CASES, `${seed}:commissionRate`) };
+  if (questionLanguageId === "PCT-QL-343" || questionLanguageId === "PCT-QL-347") {
+    const property = questionLanguageId === "PCT-QL-343";
+    return {
+      ...meta,
+      baseValue: baseValue * (property ? 2500 : 500),
+      commissionRate: pick([1, 2, 3, 4], `${seed}:commissionRate`),
+    };
+  }
+  return { ...meta, baseValue: baseValue * 10, commissionRate: pick(COMMISSION_CASES, `${seed}:commissionRate`) };
 }
 
 function buildErrorVariables(questionLanguageId: string, solveMode: string, contextTag: string, seed: string, language: Pct007Language): Pct007Variables {

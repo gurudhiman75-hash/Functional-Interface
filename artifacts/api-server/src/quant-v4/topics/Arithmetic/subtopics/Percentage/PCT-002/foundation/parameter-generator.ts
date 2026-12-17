@@ -119,13 +119,13 @@ const SCENARIO_BUILDERS: Record<string, ScenarioFactory> = {
   "PCT-QL-007": (_difficulty, seed) => {
     const knownRate = pick([25, 30, 40, 45, 50], `${seed}:knownRate`);
     const totalValue = pick([4000, 5000, 6000, 8000, 10000], `${seed}:total`);
-    const targetRate = pick([15, 20, 25, 30, 35], `${seed}:targetRate`);
+    const targetRate = pick([15, 20, 25, 30, 35].filter(rate => rate !== knownRate), `${seed}:targetRate`);
     return { knownRate, totalValue, knownValue: (totalValue * knownRate) / 100, targetValue: (totalValue * targetRate) / 100, wholeLabel: entityRef("financial-concept", "salary"), partLabel: entityRef("financial-concept", "rent"), targetLabel: entityRef("object", "books"), valuePrefix: "Rs. " };
   },
   "PCT-QL-008": (_difficulty, seed) => {
     const knownRate = pick([20, 25, 30, 40], `${seed}:knownRate`);
     const totalValue = pick([300, 400, 500, 600, 800], `${seed}:total`);
-    const targetRate = pick([10, 15, 20, 35, 50], `${seed}:targetRate`);
+    const targetRate = pick([10, 15, 20, 35, 50].filter(rate => rate !== knownRate), `${seed}:targetRate`);
     return { knownRate, totalValue, knownValue: (totalValue * knownRate) / 100, targetValue: (totalValue * targetRate) / 100, wholeLabel: entityRef("object", "books"), partLabel: entityRef("object", "reference_books"), targetLabel: entityRef("object", "story_books") };
   },
   "PCT-QL-009": (_difficulty, seed) => {

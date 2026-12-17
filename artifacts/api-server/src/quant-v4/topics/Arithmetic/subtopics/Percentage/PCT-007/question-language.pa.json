@@ -754,7 +754,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-183": {
-        "template": "ਕਿਸੇ ਬਲਾਕ ਦੀ ਬਿਜਲੀ ਦੀ ਖਪਤ {totalValue} ਯੂਨਿਟ ਹੈ। ਜੇ ਇਸ ਦਾ {percentageRate}% ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਵਰਤੀ ਗਈ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਰਿਹਾਇਸ਼ੀ ਬਲਾਕ ਲਈ ਮਹੀਨੇ ਦੀਆਂ {totalValue} ਯੂਨਿਟਾਂ ਬਿਜਲੀ ਨਿਰਧਾਰਤ ਹਨ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ {percentageRate}% ਵਰਤੀਆਂ ਜਾ ਚੁੱਕੀਆਂ ਹਨ। ਕਿੰਨੀਆਂ ਯੂਨਿਟਾਂ ਵਰਤੀਆਂ ਗਈਆਂ?",
         "difficulty": "Easy"
       },
       "PCT-QL-184": {
@@ -794,7 +794,7 @@
         "difficulty": "Easy"
       },
       "PCT-QL-193": {
-        "template": "ਕਿਸੇ ਬਲਾਕ ਦੀ ਬਿਜਲੀ ਦੀ ਖਪਤ {totalValue} ਯੂਨਿਟ ਹੈ। ਜੇ ਇਸ ਦਾ {percentageRate}% ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਬਾਕੀ ਮਾਤਰਾ ਪਤਾ ਕਰੋ।",
+        "template": "ਇੱਕ ਰਿਹਾਇਸ਼ੀ ਬਲਾਕ ਲਈ ਮਹੀਨੇ ਦੀਆਂ {totalValue} ਯੂਨਿਟਾਂ ਬਿਜਲੀ ਨਿਰਧਾਰਤ ਹਨ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ {percentageRate}% ਵਰਤੀਆਂ ਜਾ ਚੁੱਕੀਆਂ ਹਨ। ਕਿੰਨੀਆਂ ਯੂਨਿਟਾਂ ਬਚੀਆਂ ਹਨ?",
         "difficulty": "Easy"
       },
       "PCT-QL-194": {
@@ -1338,43 +1338,43 @@
         "difficulty": "Easy"
       },
       "PCT-QL-321": {
-        "template": "ਹੋਟਲ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {percentageRate}% ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ। ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
+        "template": "ਹੋਟਲ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {percentageRate}% ਟੈਕਸ ਲੱਗਦਾ ਹੈ। ਟੈਕਸ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-322": {
-        "template": "ਰੈਸਟੋਰੈਂਟ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {percentageRate}% ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ। ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
+        "template": "ਰੈਸਟੋਰੈਂਟ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {percentageRate}% ਟੈਕਸ ਲੱਗਦਾ ਹੈ। ਟੈਕਸ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-323": {
-        "template": "ਬਿਜਲੀ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {percentageRate}% ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ। ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
+        "template": "ਬਿਜਲੀ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {percentageRate}% ਟੈਕਸ ਲੱਗਦਾ ਹੈ। ਟੈਕਸ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-324": {
-        "template": "ਸੇਵਾ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {percentageRate}% ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ। ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
+        "template": "ਸੇਵਾ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {percentageRate}% ਟੈਕਸ ਲੱਗਦਾ ਹੈ। ਟੈਕਸ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-325": {
-        "template": "ਰੱਖ-ਰਖਾਅ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {percentageRate}% ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ। ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
+        "template": "ਰੱਖ-ਰਖਾਅ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {percentageRate}% ਟੈਕਸ ਲੱਗਦਾ ਹੈ। ਟੈਕਸ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-326": {
-        "template": "ਸਹੂਲਤ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {percentageRate}% ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ। ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
+        "template": "ਸਹੂਲਤ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {percentageRate}% ਟੈਕਸ ਲੱਗਦਾ ਹੈ। ਟੈਕਸ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-327": {
-        "template": "ਸਿਨੇਮਾ ਬੁਕਿੰਗ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {percentageRate}% ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ। ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
+        "template": "ਸਿਨੇਮਾ ਬੁਕਿੰਗ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {percentageRate}% ਟੈਕਸ ਲੱਗਦਾ ਹੈ। ਟੈਕਸ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-328": {
-        "template": "ਕੋਰੀਅਰ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {percentageRate}% ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ। ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
+        "template": "ਕੋਰੀਅਰ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {percentageRate}% ਟੈਕਸ ਲੱਗਦਾ ਹੈ। ਟੈਕਸ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-329": {
-        "template": "ਮੁਰੰਮਤ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {percentageRate}% ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ। ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
+        "template": "ਮੁਰੰਮਤ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {percentageRate}% ਟੈਕਸ ਲੱਗਦਾ ਹੈ। ਟੈਕਸ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-330": {
-        "template": "ਕਲੱਬ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {percentageRate}% ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਲੱਗਦਾ ਹੈ। ਟੈਕਸ ਜਾਂ ਸ਼ੁਲਕ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
+        "template": "ਕਲੱਬ ਦਾ ਬਿੱਲ ₹{baseValue} ਦਾ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ {percentageRate}% ਟੈਕਸ ਲੱਗਦਾ ਹੈ। ਟੈਕਸ ਦੀ ਰਕਮ ਪਤਾ ਕਰੋ।",
         "difficulty": "Easy"
       },
       "PCT-QL-331": {

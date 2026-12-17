@@ -1,3 +1,4 @@
+import { gcd } from "./math";
 import { formatExplanationSteps, validateExplanationPipeline, type ExplanationEvidence, type ExplanationRenderer } from "../../../../../common/explanation-engine";
 import { TaskKindTeacherRenderer } from "../../../../../common/teacher-renderer";
 import { isQlLocalized } from "../../../../../common/language-coverage";
@@ -248,9 +249,10 @@ function buildLocalizedSteps(
     );
   }
 
+  const hints = percentageHints(parameters);
   return rawSteps.map((step, index) => ({
     ...step,
-    narrative: interpolateExplanationNarrative(localizedNarratives[index]!, evidence),
+    narrative: hints?.[index] ?? interpolateExplanationNarrative(localizedNarratives[index]!, evidence),
   }));
 }
 
@@ -284,7 +286,7 @@ export function renderPct001Explanation(parameters: Pct001Parameters, solver: Pc
     };
   }
 
-  const hints = englishPercentageSteps(parameters);
+  const hints = percentageHints(parameters) ?? englishPercentageSteps(parameters);
   const validatedSteps = validateExplanationPipeline(evidence, hints ? {
     render: (facts) => renderer.render(facts).map((step, index) =>
       index < hints.length ? { ...step, narrative: hints[index]! } : step),
@@ -337,5 +339,69 @@ function englishPercentageSteps(p: Pct001Parameters): string[] | undefined {
     case "restoreAfterDecrease":
       return [`Start with 100. A fall of ${r}% leaves ${100-r}.`,
         `To return to 100, the amount must rise by ${r}. Measure that rise against the reduced value of ${100-r}.`];
+  }
+}
+
+// Keep the explanation tied to the quantities in this version of the question.
+function percentageHints(p: Pct001Parameters): string[] | undefined {
+  const v = p.variables;
+  const r = Number(v["percentageRate"]);
+  const a = Number(v["rate1"]);
+  const b = Number(v["rate2"]);
+  const margin = v["voteDifference"];
+  const line = (en: string, hi: string, pa: string) => ({ en, hi, pa })[p.language];
+
+  switch (p.taskKind) {
+    case "percentOf": {
+      const base = Number(v["baseValue"]);
+      return [
+        line(`The whole is ${base}. We want ${r} out of every 100 equal parts.`,
+          `कुल मात्रा ${base} है। हर 100 बराबर हिस्सों में से हमें ${r} हिस्से चाहिए।`,
+          `ਕੁੱਲ ਮਾਤਰਾ ${base} ਹੈ। ਹਰ 100 ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚੋਂ ਸਾਨੂੰ ${r} ਹਿੱਸੇ ਚਾਹੀਦੇ ਹਨ।`),
+        line(`One percent is ${base / 100}. Multiply this by ${r} to get ${r}%.`,
+          `एक प्रतिशत ${base / 100} है। ${r}% निकालने के लिए इसे ${r} से गुणा करें।`,
+          `ਇੱਕ ਪ੍ਰਤੀਸ਼ਤ ${base / 100} ਹੈ। ${r}% ਕੱਢਣ ਲਈ ਇਸ ਨੂੰ ${r} ਨਾਲ ਗੁਣਾ ਕਰੋ।`),
+        "",
+        "",
+      ];
+    }
+    case "percentToFraction": {
+      const divisor = gcd(r, 100);
+      return [
+        line(`${r}% means ${r} out of 100. Write ${r} as the numerator and 100 as the denominator.`,
+          `${r}% का अर्थ है 100 में से ${r}। अंश में ${r} और हर में 100 लिखें।`,
+          `${r}% ਦਾ ਅਰਥ ਹੈ 100 ਵਿੱਚੋਂ ${r}। ਅੰਸ਼ ਵਿੱਚ ${r} ਅਤੇ ਹਰ ਵਿੱਚ 100 ਲਿਖੋ।`),
+        divisor > 1 ? line(`Divide both numbers by ${divisor}, their greatest common factor.`,
+          `दोनों संख्याओं का महत्तम समापवर्तक ${divisor} है। दोनों को ${divisor} से भाग दें।`,
+          `ਦੋਵਾਂ ਸੰਖਿਆਵਾਂ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਸਾਂਝਾ ਗੁਣਨਖੰਡ ${divisor} ਹੈ। ਦੋਵਾਂ ਨੂੰ ${divisor} ਨਾਲ ਭਾਗ ਦਿਓ।`)
+          : line("The numerator and denominator have no common factor greater than 1.",
+            "अंश और हर में 1 से बड़ा कोई उभयनिष्ठ गुणनखंड नहीं है।",
+            "ਅੰਸ਼ ਅਤੇ ਹਰ ਦਾ 1 ਤੋਂ ਵੱਡਾ ਕੋਈ ਸਾਂਝਾ ਗੁਣਨਖੰਡ ਨਹੀਂ ਹੈ।"),
+        "",
+        "",
+      ];
+    }
+    case "winnerVotes":
+    case "loserVotes":
+    case "cancelledVotes": {
+      const invalid = p.taskKind === "cancelledVotes" ? a : 0;
+      const winner = p.taskKind === "winnerVotes" ? r : p.taskKind === "loserVotes" ? 100 - a : b;
+      const loser = 100 - winner;
+      const gap = winner - loser;
+      const share = (100 - invalid) * gap / 100;
+      return [
+        line(`For every 100 valid votes, the winner gets ${winner} and the other candidate gets ${loser}. The lead is ${gap} votes.`,
+          `हर 100 वैध मतों में विजेता को ${winner} और दूसरे उम्मीदवार को ${loser} मत मिले। अंतर ${gap} मतों का है।`,
+          `ਹਰ 100 ਜਾਇਜ਼ ਵੋਟਾਂ ਵਿੱਚੋਂ ਜੇਤੂ ਨੂੰ ${winner} ਅਤੇ ਦੂਜੇ ਉਮੀਦਵਾਰ ਨੂੰ ${loser} ਵੋਟਾਂ ਮਿਲੀਆਂ। ਫ਼ਰਕ ${gap} ਵੋਟਾਂ ਦਾ ਹੈ।`),
+        invalid ? line(`Only ${100 - invalid}% of all votes were valid. The lead of ${margin} votes is therefore ${share}% of all votes cast.`,
+          `कुल मतों में से ${100 - invalid}% वैध थे। इसलिए ${margin} मतों का अंतर कुल मतों का ${share}% है।`,
+          `ਕੁੱਲ ਵੋਟਾਂ ਵਿੱਚੋਂ ${100 - invalid}% ਜਾਇਜ਼ ਸਨ। ਇਸ ਲਈ ${margin} ਵੋਟਾਂ ਦਾ ਫ਼ਰਕ ਕੁੱਲ ਵੋਟਾਂ ਦਾ ${share}% ਹੈ।`)
+          : line(`The margin of ${margin} votes represents ${gap}% of the valid votes. Divide by ${gap} to find 1%, then multiply by 100.`,
+            `${margin} मतों का अंतर वैध मतों का ${gap}% है। पहले ${gap} से भाग देकर 1% निकालें, फिर 100 से गुणा करें।`,
+            `${margin} ਵੋਟਾਂ ਦਾ ਫ਼ਰਕ ਜਾਇਜ਼ ਵੋਟਾਂ ਦਾ ${gap}% ਹੈ। ਪਹਿਲਾਂ ${gap} ਨਾਲ ਭਾਗ ਦੇ ਕੇ 1% ਕੱਢੋ, ਫਿਰ 100 ਨਾਲ ਗੁਣਾ ਕਰੋ।`),
+        "",
+        "",
+      ];
+    }
   }
 }
