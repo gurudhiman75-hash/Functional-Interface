@@ -21,7 +21,11 @@ function assemble(input:{seed:number;difficulty:PunjabiDifficulty;familyId:strin
  if(ds.length<3)throw new Error(`CP009 ${input.familyId}: fewer than three distractors`);
  const selected=rng.pickDistinct(ds,3);
  const options=rng.shuffle([correct,...selected]);
- const fingerprint=`CP009-${semanticHash([input.familyId,input.subtype,input.difficulty,norm(input.stem),correct,[...selected].sort().join("|"),[...input.authorityIds].sort().join(",")])}`;
+ const parts=[input.familyId,input.subtype,input.difficulty,norm(input.stem),correct,[...selected].sort().join("|"),[...input.authorityIds].sort().join(",")];
+ // The expanded ordered-pair set collided with a statement item under a single hash.
+ // Limit the ID migration to the changed family.
+ const extra=input.familyId==="F07"?semanticHash(["SECONDARY",...parts].reverse()):"";
+ const fingerprint=`CP009-${semanticHash(parts)}${extra}`;
  return {id:`PUN-001-CP009-${input.familyId}-${fingerprint}`,stem:norm(input.stem),options,correctIndex:options.indexOf(correct),explanation:norm(input.explanation),difficulty:input.difficulty,metadata:{engine:"punjabi-v1",packageId:"PUN-001",cpId:"PUN-001-CP009",familyId:input.familyId,subtype:input.subtype,difficulty:input.difficulty,language:"pa-Guru",seed:input.seed,authorityIds:input.authorityIds,generatorRevision:"2.1.0-context-breadth",fingerprint,lifecycle:"REVIEW_ONLY"}};
 }
 
@@ -31,16 +35,34 @@ const DEEP_SYNONYM_AUTHORITIES=CP009_SYNONYM_AUTHORITIES.filter(a=>a.synonyms.le
 const OUTSIDER_CASES=DEEP_SYNONYM_AUTHORITIES.flatMap(authority=>authority.outsiders.map(outsider=>({authority,outsider})));
 const COMPLETION_CASES=DEEP_SYNONYM_AUTHORITIES.flatMap(authority=>authority.synonyms.map(correct=>({authority,correct})));
 
+const examples:Readonly<Record<string,string>>={
+ "ਉਸਤਤ":"ਚੰਗੇ ਕੰਮ ਦੀ ਉਸਤਤ ਹੁੰਦੀ ਹੈ ਤੇ ਮਾੜੇ ਕੰਮ ਦੀ ਨਿੰਦਿਆ।",
+ "ਆਮਦਨ":"ਤਨਖ਼ਾਹ ਆਮਦਨ ਹੈ ਤੇ ਕਿਰਾਇਆ ਦੇਣਾ ਖ਼ਰਚ ਹੈ।",
+ "ਖ਼ੁਸ਼ਬੂ":"ਫੁੱਲਾਂ ਵਿੱਚੋਂ ਖ਼ੁਸ਼ਬੂ ਆਉਂਦੀ ਹੈ ਤੇ ਸੜੇ ਫਲਾਂ ਵਿੱਚੋਂ ਬਦਬੂ।",
+ "ਨੇਕੀ":"ਨੇਕੀ ਦਾ ਅਰਥ ਭਲਾਈ ਹੈ ਤੇ ਬਦੀ ਦਾ ਅਰਥ ਬੁਰਾਈ ਹੈ।",
+ "ਉੱਚਾ":"ਇੱਕ ਪਾਸੇ ਕੰਧ ਉੱਚੀ ਹੈ ਤੇ ਦੂਜੇ ਪਾਸੇ ਨੀਵੀਂ।",
+ "ਸੱਚ":"ਜੋ ਹੋਇਆ ਉਹੀ ਦੱਸਣਾ ਸੱਚ ਹੈ। ਜਾਣਬੁੱਝ ਕੇ ਗ਼ਲਤ ਗੱਲ ਦੱਸਣਾ ਝੂਠ ਹੈ।",
+ "ਅਸਲੀ":"ਅਸਲੀ ਨੋਟ ਦੀ ਨਕਲ ਕਰ ਕੇ ਬਣਾਇਆ ਨੋਟ ਨਕਲੀ ਹੁੰਦਾ ਹੈ।",
+ "ਜਿੱਤ":"ਫ਼ੈਸਲਾਕੁਨ ਮੈਚ ਵਿੱਚ ਇੱਕ ਟੀਮ ਦੀ ਜਿੱਤ ਤੇ ਦੂਜੀ ਦੀ ਹਾਰ ਹੁੰਦੀ ਹੈ।",
+ "ਆਰੰਭ":"ਕਹਾਣੀ ਦੀ ਸ਼ੁਰੂਆਤ ਨੂੰ ਆਰੰਭ ਤੇ ਸਮਾਪਤੀ ਨੂੰ ਅੰਤ ਕਹਿੰਦੇ ਹਨ।",
+ "ਔਖਾ":"ਜਿਹੜਾ ਕੰਮ ਪਹਿਲਾਂ ਔਖਾ ਲੱਗਦਾ ਸੀ, ਅਭਿਆਸ ਨਾਲ ਸੌਖਾ ਹੋ ਗਿਆ।",
+ "ਧੁੱਪ":"ਸੜਕ ਉੱਤੇ ਧੁੱਪ ਸੀ ਤੇ ਰੁੱਖ ਹੇਠਾਂ ਛਾਂ ਸੀ।",
+ "ਮਿੱਠਾ":"ਸ਼ਹਿਦ ਮਿੱਠਾ ਹੁੰਦਾ ਹੈ ਤੇ ਕਰੇਲਾ ਕੌੜਾ।",
+};
+function synonymNote(a:CP009SynonymAuthority,word:string){
+ const extra=a.synonyms.find(x=>x!==word);
+ return extra?`‘${a.headword}’, ‘${word}’ ਤੇ ‘${extra}’ ਦੇ ਅਰਥ ਆਪਸ ਵਿੱਚ ਮਿਲਦੇ ਹਨ।`:a.explanationPa;
+}
 export function generateCP009F01(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Easy"],"F01");
  const i=ord(seed,DIRECT_SYNONYM_CASES.length),{authority:a,synonym}=DIRECT_SYNONYM_CASES[i]!;
- return assemble({seed,difficulty,familyId:"F01",subtype:"DIRECT_SYNONYM",stem:pickVariant([`‘${a.headword}’ ਦਾ ਸਮਾਨਾਰਥਕ ਸ਼ਬਦ ਕਿਹੜਾ ਹੈ?`,`ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ‘${a.headword}’ ਦੇ ਸਮਾਨ ਅਰਥ ਵਾਲਾ ਸ਼ਬਦ ਚੁਣੋ।`,`‘${a.headword}’ ਲਈ ਢੁਕਵਾਂ ਸਮਾਨਾਰਥਕ ਸ਼ਬਦ ਚੁਣੋ।`],i),correctAnswer:synonym,distractors:a.outsiders,explanation:`‘${a.headword}’ ਅਤੇ ‘${synonym}’ ਸਮਾਨ ਜਾਂ ਬਹੁਤ ਨੇੜਲਾ ਅਰਥ ਪ੍ਰਗਟ ਕਰਦੇ ਹਨ।`,authorityIds:[a.id]});
+ return assemble({seed,difficulty,familyId:"F01",subtype:"DIRECT_SYNONYM",stem:pickVariant([`‘${a.headword}’ ਦਾ ਸਮਾਨਾਰਥਕ ਸ਼ਬਦ ਕਿਹੜਾ ਹੈ?`,`ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ‘${a.headword}’ ਦੇ ਸਮਾਨ ਅਰਥ ਵਾਲਾ ਸ਼ਬਦ ਚੁਣੋ।`,`‘${a.headword}’ ਲਈ ਢੁਕਵਾਂ ਸਮਾਨਾਰਥਕ ਸ਼ਬਦ ਚੁਣੋ।`],i),correctAnswer:synonym,distractors:a.outsiders,explanation:synonymNote(a,synonym),authorityIds:[a.id]});
 }
 
 export function generateCP009F02(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Easy"],"F02");
  const i=ord(seed,CP009_ANTONYM_AUTHORITIES.length),a=CP009_ANTONYM_AUTHORITIES[i]!;
- return assemble({seed,difficulty,familyId:"F02",subtype:"DIRECT_ANTONYM",stem:pickVariant([`‘${a.word}’ ਦਾ ਵਿਰੋਧੀ ਸ਼ਬਦ ਕਿਹੜਾ ਹੈ?`,`ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ‘${a.word}’ ਦੇ ਉਲਟ ਅਰਥ ਵਾਲਾ ਸ਼ਬਦ ਚੁਣੋ।`,`‘${a.word}’ ਦਾ ਸਹੀ ਵਿਰੋਧੀ ਸ਼ਬਦ ਦੱਸੋ।`],i),correctAnswer:a.antonym,distractors:a.sourceConfusables,explanation:a.explanationPa,authorityIds:[a.id]});
+ return assemble({seed,difficulty,familyId:"F02",subtype:"DIRECT_ANTONYM",stem:pickVariant([`‘${a.word}’ ਦਾ ਵਿਰੋਧੀ ਸ਼ਬਦ ਕਿਹੜਾ ਹੈ?`,`ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ‘${a.word}’ ਦੇ ਉਲਟ ਅਰਥ ਵਾਲਾ ਸ਼ਬਦ ਚੁਣੋ।`,`‘${a.word}’ ਦਾ ਸਹੀ ਵਿਰੋਧੀ ਸ਼ਬਦ ਦੱਸੋ।`],i),correctAnswer:a.antonym,distractors:a.sourceConfusables,explanation:examples[a.word]??a.explanationPa,authorityIds:[a.id]});
 }
 
 export function generateCP009F03(seed:number,difficulty:PunjabiDifficulty){
@@ -58,7 +80,7 @@ export function generateCP009F03(seed:number,difficulty:PunjabiDifficulty){
     "ਕਿਹੜੇ ਸ਼ਬਦ-ਜੋੜੇ ਦੇ ਦੋਵੇਂ ਸ਼ਬਦ ਇੱਕੋ ਜਾਂ ਨੇੜਲਾ ਅਰਥ ਦਿੰਦੇ ਹਨ?"
    ],i),
    correctAnswer:correct,distractors,
-   explanation:`‘${a.headword}’ ਅਤੇ ‘${synonym}’ ਸਮਾਨ ਜਾਂ ਨੇੜਲਾ ਅਰਥ ਪ੍ਰਗਟ ਕਰਦੇ ਹਨ।`,
+   explanation:synonymNote(a,synonym),
    authorityIds:[a.id]
   });
  }
@@ -96,7 +118,7 @@ export function generateCP009F06(seed:number,difficulty:PunjabiDifficulty){
  const others=a.synonyms.filter(v=>v!==correct);
  const shown=others.slice(0,2);
  if(shown.length<2)throw new Error(`CP009 ${a.id}: insufficient strong synonyms for completion`);
- return assemble({seed,difficulty,familyId:"F06",subtype:"SYNONYM_SET_COMPLETION",stem:pickVariant([`‘${a.headword}’ ਦੇ ਸਮਾਨਾਰਥਕ ਸ਼ਬਦਾਂ ਦੀ ਲੜੀ ਪੂਰੀ ਕਰੋ: ${shown[0]}, ${shown[1]}, ____`,`ਖਾਲੀ ਥਾਂ ਵਿੱਚ ‘${a.headword}’ ਦਾ ਹੋਰ ਸਮਾਨਾਰਥਕ ਸ਼ਬਦ ਭਰੋ: ${shown[0]}, ${shown[1]}, ____`,`‘${a.headword}’ ਨਾਲ ਇੱਕੋ ਅਰਥ-ਸਮੂਹ ਪੂਰਾ ਕਰਨ ਵਾਲਾ ਸ਼ਬਦ ਚੁਣੋ: ${shown[0]}, ${shown[1]}, ____`],i),correctAnswer:correct,distractors:a.outsiders,explanation:`‘${correct}’ ਵੀ ‘${a.headword}’ ਦਾ ਸਮਾਨਾਰਥਕ ਸ਼ਬਦ ਹੈ।`,authorityIds:[a.id]});
+ return assemble({seed,difficulty,familyId:"F06",subtype:"SYNONYM_SET_COMPLETION",stem:pickVariant([`‘${a.headword}’ ਦੇ ਸਮਾਨਾਰਥਕ ਸ਼ਬਦਾਂ ਦੀ ਲੜੀ ਪੂਰੀ ਕਰੋ: ${shown[0]}, ${shown[1]}, ____`,`ਖਾਲੀ ਥਾਂ ਵਿੱਚ ‘${a.headword}’ ਦਾ ਹੋਰ ਸਮਾਨਾਰਥਕ ਸ਼ਬਦ ਭਰੋ: ${shown[0]}, ${shown[1]}, ____`,`‘${a.headword}’ ਨਾਲ ਇੱਕੋ ਅਰਥ-ਸਮੂਹ ਪੂਰਾ ਕਰਨ ਵਾਲਾ ਸ਼ਬਦ ਚੁਣੋ: ${shown[0]}, ${shown[1]}, ____`],i),correctAnswer:correct,distractors:a.outsiders,explanation:synonymNote(a,correct),authorityIds:[a.id]});
 }
 
 const RELATION_COMBOS=["ਸਮਾਨਾਰਥਕ — ਸਮਾਨਾਰਥਕ","ਸਮਾਨਾਰਥਕ — ਵਿਰੋਧੀ","ਵਿਰੋਧੀ — ਸਮਾਨਾਰਥਕ","ਵਿਰੋਧੀ — ਵਿਰੋਧੀ"] as const;
@@ -104,9 +126,20 @@ function synPair(a:CP009SynonymAuthority){return `‘${a.headword} — ${a.synon
 function antPair(a:CP009AntonymAuthority){return `‘${a.word} — ${a.antonym}’`;}
 export function generateCP009F07(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Hard"],"F07");
- const cap=CP009_SYNONYM_AUTHORITIES.length*CP009_ANTONYM_AUTHORITIES.length*2,r=ord(seed,cap),order=r%2,p=Math.floor(r/2),s=CP009_SYNONYM_AUTHORITIES[Math.floor(p/CP009_ANTONYM_AUTHORITIES.length)]!,a=CP009_ANTONYM_AUTHORITIES[p%CP009_ANTONYM_AUTHORITIES.length]!;
- const first=order===0?synPair(s):antPair(a),second=order===0?antPair(a):synPair(s),correct=order===0?"ਸਮਾਨਾਰਥਕ — ਵਿਰੋਧੀ":"ਵਿਰੋਧੀ — ਸਮਾਨਾਰਥਕ";
- return assemble({seed,difficulty,familyId:"F07",subtype:"DUAL_RELATION_DIAGNOSIS",stem:pickVariant([`ਦੋਵੇਂ ਸ਼ਬਦ-ਜੋੜਿਆਂ ਦਾ ਸਹੀ ਅਰਥ-ਸੰਬੰਧ ਚੁਣੋ।\n1. ${first}\n2. ${second}`,`ਪਹਿਲੇ ਅਤੇ ਦੂਜੇ ਸ਼ਬਦ-ਜੋੜੇ ਨੂੰ ਕ੍ਰਮਵਾਰ ਵਰਗਬੱਧ ਕਰੋ।\n1. ${first}\n2. ${second}`,`ਹੇਠਲੇ ਦੋ ਜੋੜਿਆਂ ਲਈ ਸਹੀ ਸੰਬੰਧ-ਜੋੜਾ ਕਿਹੜਾ ਹੈ?\n1. ${first}\n2. ${second}`],r),correctAnswer:correct,distractors:RELATION_COMBOS,explanation:order===0?"ਪਹਿਲਾ ਜੋੜਾ ਸਮਾਨਾਰਥਕ ਹੈ ਅਤੇ ਦੂਜਾ ਜੋੜਾ ਵਿਰੋਧੀ ਹੈ।":"ਪਹਿਲਾ ਜੋੜਾ ਵਿਰੋਧੀ ਹੈ ਅਤੇ ਦੂਜਾ ਜੋੜਾ ਸਮਾਨਾਰਥਕ ਹੈ।",authorityIds:[s.id,a.id]});
+ const synonyms=CP009_SYNONYM_AUTHORITIES,antonyms=CP009_ANTONYM_AUTHORITIES;
+ const r=ord(seed,synonyms.length*antonyms.length*2),i=Math.floor(r/4);
+ const mode=(r+Math.floor(i/3)+i)%4;
+ const si=i%synonyms.length,ai=i%antonyms.length;
+ const s=synonyms[si]!,a=antonyms[ai]!;
+ const otherS=synonyms[(si+1+Math.floor(i/synonyms.length))%synonyms.length]!;
+ const otherA=antonyms[(ai+1+Math.floor(i/antonyms.length))%antonyms.length]!;
+ const first=mode<2?s:a,second=mode===0?otherS:mode===1?a:mode===2?s:otherA;
+ const pair=(x:typeof s|typeof a)=>"headword" in x?synPair(x):antPair(x);
+ const note=(x:typeof s|typeof a)=>"headword" in x?synonymNote(x,x.synonyms[0]!):examples[x.word]??x.explanationPa;
+ return assemble({seed,difficulty,familyId:"F07",subtype:"DUAL_RELATION_DIAGNOSIS",
+  stem:`ਦੋਵਾਂ ਜੋੜਿਆਂ ਦੇ ਸ਼ਬਦਾਂ ਦਾ ਆਪਸੀ ਸੰਬੰਧ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।\n1. ${pair(first)}\n2. ${pair(second)}`,
+  correctAnswer:RELATION_COMBOS[mode]!,distractors:RELATION_COMBOS,
+  explanation:`1. ${note(first)}\n2. ${note(second)}`,authorityIds:[first.id,second.id]});
 }
 
 const VERDICTS=["ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ","ਕੇਵਲ ਕਥਨ 1 ਸਹੀ ਹੈ","ਕੇਵਲ ਕਥਨ 2 ਸਹੀ ਹੈ","ਦੋਵੇਂ ਕਥਨ ਗਲਤ ਹਨ"] as const;
@@ -117,7 +150,7 @@ export function generateCP009F08(seed:number,difficulty:PunjabiDifficulty){
  const claim1=`‘${s.headword}’ ਦਾ ਸਮਾਨਾਰਥਕ ‘${t1?s.synonyms[0]:s.outsiders[(p+pattern)%s.outsiders.length]}’ ਹੈ।`;
  const claim2=`‘${a.word}’ ਦਾ ਵਿਰੋਧੀ ‘${t2?a.antonym:a.sourceConfusables[(p+pattern)%a.sourceConfusables.length]}’ ਹੈ।`;
  const correct=VERDICTS[pattern]!;
- return assemble({seed,difficulty,familyId:"F08",subtype:"DUAL_STATEMENT_VERIFICATION",stem:pickVariant([`ਕਥਨਾਂ ਦੀ ਸਹੀ ਸਥਿਤੀ ਚੁਣੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,`ਹੇਠਲੇ ਦੋ ਕਥਨਾਂ ਨੂੰ ਅਰਥ ਅਨੁਸਾਰ ਪਰਖੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,`ਕਿਹੜਾ ਵਿਕਲਪ ਦੋਵੇਂ ਕਥਨਾਂ ਬਾਰੇ ਸਹੀ ਹੈ?\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`],r),correctAnswer:correct,distractors:VERDICTS,explanation:`‘${s.headword}’ ਦਾ ਸਮਾਨਾਰਥਕ ‘${s.synonyms[0]}’ ਹੈ ਅਤੇ ‘${a.word}’ ਦਾ ਵਿਰੋਧੀ ‘${a.antonym}’ ਹੈ। ਇਸ ਲਈ ${correct}।`,authorityIds:[s.id,a.id]});
+ return assemble({seed,difficulty,familyId:"F08",subtype:"DUAL_STATEMENT_VERIFICATION",stem:pickVariant([`ਕਥਨਾਂ ਦੀ ਸਹੀ ਸਥਿਤੀ ਚੁਣੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,`ਹੇਠਲੇ ਦੋ ਕਥਨਾਂ ਨੂੰ ਅਰਥ ਅਨੁਸਾਰ ਪਰਖੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,`ਕਿਹੜਾ ਵਿਕਲਪ ਦੋਵੇਂ ਕਥਨਾਂ ਬਾਰੇ ਸਹੀ ਹੈ?\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`],r),correctAnswer:correct,distractors:VERDICTS,explanation:`ਕਥਨ 1 ${t1?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। ${synonymNote(s,s.synonyms[0]!)}\nਕਥਨ 2 ${t2?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। ${examples[a.word]??a.explanationPa}`,authorityIds:[s.id,a.id]});
 }
 
 export const CP009_FAMILIES=[

@@ -78,7 +78,7 @@ export function generateCP012F06(seed:number,difficulty:PunjabiDifficulty){
   mapping(ps[4]!,ps[5]!),
   mapping(ps[6]!,ps[7]!),
  ];
- return assemble({seed,difficulty,familyId:"F06",subtype:"CORRECT_PROVERB_MEANING_PAIR",stem:"ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਅਖਾਣ ਅਤੇ ਭਾਵ ਦਾ ਸਹੀ ਮੇਲ ਕਿਹੜਾ ਹੈ?",correctAnswer:mapping(target),distractors:falsePairs,explanation:`‘${target.proverbPa}’ ਦਾ ਸਹੀ ਭਾਵ ‘${target.meaningPa}’ ਹੈ।`,authorityIds:[target.id,...ps.map(x=>x.id)]});
+ return assemble({seed,difficulty,familyId:"F06",subtype:"CORRECT_PROVERB_MEANING_PAIR",stem:pickVariant(["ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਅਖਾਣ ਅਤੇ ਭਾਵ ਦਾ ਸਹੀ ਮੇਲ ਕਿਹੜਾ ਹੈ?", "ਕਿਹੜੇ ਅਖਾਣ ਦਾ ਭਾਵ ਠੀਕ ਦਿੱਤਾ ਹੈ?", "ਅਖਾਣ ਤੇ ਉਸ ਦਾ ਅਰਥ ਮਿਲਾ ਕੇ ਸਹੀ ਜੋੜਾ ਚੁਣੋ।"],i),correctAnswer:mapping(target),distractors:falsePairs,explanation:`‘${target.proverbPa}’ ਦਾ ਸਹੀ ਭਾਵ ‘${target.meaningPa}’ ਹੈ।`,authorityIds:[target.id,...ps.map(x=>x.id)]});
 }
 
 function orderedPair(seed:number){
@@ -89,8 +89,9 @@ export function generateCP012F07(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Hard"],"F07");
  const {r,first,second,ps}=orderedPair(seed),others=ps.filter(x=>x.id!==second.id);
  const correct=`${first.proverbPa} — ${second.proverbPa}`;
- const distractors=uniq([`${second.proverbPa} — ${first.proverbPa}`,`${first.proverbPa} — ${others[0]!.proverbPa}`,`${others[1]!.proverbPa} — ${second.proverbPa}`,`${others[2]!.proverbPa} — ${others[3]!.proverbPa}`]);
- return assemble({seed,difficulty,familyId:"F07",subtype:"ORDERED_DUAL_MEANING_TO_PROVERB",stem:pickVariant([`ਦੋਵੇਂ ਭਾਵਾਂ ਲਈ ਕ੍ਰਮਵਾਰ ਸਹੀ ਅਖਾਣ ਚੁਣੋ।\n1. ${first.meaningPa}\n2. ${second.meaningPa}`,`ਪਹਿਲੇ ਅਤੇ ਦੂਜੇ ਭਾਵ ਲਈ ਸਹੀ ਅਖਾਣ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਹਨ?\n1. ${first.meaningPa}\n2. ${second.meaningPa}`,`ਹੇਠਲੇ ਦੋ ਭਾਵਾਂ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਸਹੀ ਅਖਾਣ-ਜੋੜਾ ਚੁਣੋ।\n1. ${first.meaningPa}\n2. ${second.meaningPa}`],r),correctAnswer:correct,distractors,explanation:`ਪਹਿਲੇ ਭਾਵ ਲਈ ‘${first.proverbPa}’ ਅਤੇ ਦੂਜੇ ਲਈ ‘${second.proverbPa}’ ਸਹੀ ਅਖਾਣ ਹੈ।`,authorityIds:[first.id,second.id,...others.slice(0,4).map(x=>x.id)]});
+ const x=others[0]!,y=contrastPeers(second).find(a=>a.id!==first.id&&a.id!==x.id)!;
+ const distractors=[`${first.proverbPa} — ${y.proverbPa}`,`${x.proverbPa} — ${second.proverbPa}`,`${x.proverbPa} — ${y.proverbPa}`];
+ return assemble({seed,difficulty,familyId:"F07",subtype:"ORDERED_DUAL_MEANING_TO_PROVERB",stem:pickVariant([`ਦੋਵੇਂ ਭਾਵਾਂ ਲਈ ਕ੍ਰਮਵਾਰ ਸਹੀ ਅਖਾਣ ਚੁਣੋ।\n1. ${first.meaningPa}\n2. ${second.meaningPa}`,`ਪਹਿਲੇ ਅਤੇ ਦੂਜੇ ਭਾਵ ਲਈ ਸਹੀ ਅਖਾਣ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਹਨ?\n1. ${first.meaningPa}\n2. ${second.meaningPa}`,`ਹੇਠਲੇ ਦੋ ਭਾਵਾਂ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਸਹੀ ਅਖਾਣ-ਜੋੜਾ ਚੁਣੋ।\n1. ${first.meaningPa}\n2. ${second.meaningPa}`],r),correctAnswer:correct,distractors,explanation:`1. ${first.proverbPa} — ${first.meaningPa}।\n2. ${second.proverbPa} — ${second.meaningPa}।`,authorityIds:[first.id,second.id,x.id,y.id]});
 }
 
 const VERDICTS=["ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ","ਕੇਵਲ ਕਥਨ 1 ਸਹੀ ਹੈ","ਕੇਵਲ ਕਥਨ 2 ਸਹੀ ਹੈ","ਦੋਵੇਂ ਕਥਨ ਗਲਤ ਹਨ"] as const;
@@ -103,7 +104,7 @@ export function generateCP012F08(seed:number,difficulty:PunjabiDifficulty){
  const claim1=`‘${first.proverbPa}’ ਦਾ ਭਾਵ ‘${t1?first.meaningPa:otherForFirst.meaningPa}’ ਹੈ।`;
  const claim2=`‘${second.proverbPa}’ ਦਾ ਭਾਵ ‘${t2?second.meaningPa:otherForSecond.meaningPa}’ ਹੈ।`;
  const correct=VERDICTS[pattern]!;
- return assemble({seed,difficulty,familyId:"F08",subtype:"DUAL_STATEMENT_VERIFICATION",stem:pickVariant([`ਕਥਨਾਂ ਦੀ ਸਹੀ ਸਥਿਤੀ ਚੁਣੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,`ਹੇਠਲੇ ਦੋ ਅਖਾਣ–ਭਾਵ ਕਥਨਾਂ ਨੂੰ ਪਰਖੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,`ਕਿਹੜਾ ਵਿਕਲਪ ਦੋਵੇਂ ਕਥਨਾਂ ਬਾਰੇ ਸਹੀ ਹੈ?\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`],r),correctAnswer:correct,distractors:VERDICTS,explanation:`‘${first.proverbPa}’ ਦਾ ਸਹੀ ਭਾਵ ‘${first.meaningPa}’ ਅਤੇ ‘${second.proverbPa}’ ਦਾ ਸਹੀ ਭਾਵ ‘${second.meaningPa}’ ਹੈ। ਇਸ ਲਈ ${correct}।`,authorityIds:[first.id,second.id,otherForFirst.id,otherForSecond.id]});
+ return assemble({seed,difficulty,familyId:"F08",subtype:"DUAL_STATEMENT_VERIFICATION",stem:pickVariant([`ਕਥਨਾਂ ਦੀ ਸਹੀ ਸਥਿਤੀ ਚੁਣੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,`ਹੇਠਲੇ ਦੋ ਅਖਾਣ–ਭਾਵ ਕਥਨਾਂ ਨੂੰ ਪਰਖੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,`ਕਿਹੜਾ ਵਿਕਲਪ ਦੋਵੇਂ ਕਥਨਾਂ ਬਾਰੇ ਸਹੀ ਹੈ?\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`],r),correctAnswer:correct,distractors:VERDICTS,explanation:`ਕਥਨ 1 ${t1?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। ${first.explanationPa}\nਕਥਨ 2 ${t2?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। ${second.explanationPa}`,authorityIds:[first.id,second.id,otherForFirst.id,otherForSecond.id]});
 }
 
 export const CP012_FAMILIES=[

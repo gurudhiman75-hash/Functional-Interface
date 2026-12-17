@@ -174,7 +174,7 @@ export function generateCP014F06(seed:number,difficulty:PunjabiDifficulty){
  const i=ord(seed,CP014_ADMIN_TERMS.length),item=CP014_ADMIN_TERMS[i]!,peers=adminPeers(item,8);
  return assemble({
   seed,difficulty,familyId:"F06",subtype:"CORRECT_ADMIN_TERMINOLOGY_PAIR",
-  stem:"ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਅੰਗਰੇਜ਼ੀ ਅਤੇ ਪੰਜਾਬੀ ਪ੍ਰਬੰਧਕੀ ਸ਼ਬਦ ਦਾ ਸਹੀ ਮੇਲ ਕਿਹੜਾ ਹੈ?",
+  stem:pickVariant(["ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਅੰਗਰੇਜ਼ੀ ਅਤੇ ਪੰਜਾਬੀ ਪ੍ਰਬੰਧਕੀ ਸ਼ਬਦ ਦਾ ਸਹੀ ਮੇਲ ਕਿਹੜਾ ਹੈ?", "ਕਿਸ ਅੰਗਰੇਜ਼ੀ ਪ੍ਰਬੰਧਕੀ ਸ਼ਬਦ ਦਾ ਪੰਜਾਬੀ ਰੂਪ ਸਹੀ ਹੈ?", "ਪ੍ਰਬੰਧਕੀ ਸ਼ਬਦਾਂ ਦੇ ਦਿੱਤੇ ਅਨੁਵਾਦਾਂ ਵਿੱਚੋਂ ਸਹੀ ਜੋੜਾ ਚੁਣੋ।"],i),
   correctAnswer:pair(item),
   distractors:[
    `${peers[0]!.englishTerm} — ${wrongPunjabiFor(peers[0]!,seed)}`,
@@ -195,15 +195,15 @@ export function generateCP014F07(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Hard"],"F07");
  const i=ord(seed,PASSAGE_PAIRS.length),item=PASSAGE_PAIRS[i]!;
  const correct=`${item.q1.correctAnswer} — ${item.q2.correctAnswer}`;
- const d1=`${item.q2.correctAnswer} — ${item.q1.correctAnswer}`;
- const d2=`${item.q1.distractors[0]??item.q2.correctAnswer} — ${item.q2.correctAnswer}`;
- const d3=`${item.q1.correctAnswer} — ${item.q2.distractors[0]??item.q1.correctAnswer}`;
- const d4=`${item.q1.distractors[1]??item.q2.correctAnswer} — ${item.q2.distractors[1]??item.q1.correctAnswer}`;
+ const wrong1=item.q1.distractors[0]!,wrong2=item.q2.distractors[0]!;
+ const d1=`${wrong1} — ${item.q2.correctAnswer}`;
+ const d2=`${item.q1.correctAnswer} — ${wrong2}`;
+ const d3=`${wrong1} — ${wrong2}`;
  return assemble({
   seed,difficulty,familyId:"F07",subtype:"DUAL_PASSAGE_RESOLUTION",
   stem:`ਹੇਠਾਂ ਦਿੱਤਾ ਪੈਰਾ ਪੜ੍ਹੋ। ਦੋਵੇਂ ਪ੍ਰਸ਼ਨਾਂ ਦੇ ਉੱਤਰ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।\n\n${item.passage.textPa}\n\n1. ${item.q1.questionStem}\n2. ${item.q2.questionStem}`,
-  correctAnswer:correct,distractors:[d1,d2,d3,d4],
-  explanation:`ਪਹਿਲੇ ਪ੍ਰਸ਼ਨ ਦਾ ਉੱਤਰ ‘${item.q1.correctAnswer}’ ਅਤੇ ਦੂਜੇ ਦਾ ‘${item.q2.correctAnswer}’ ਹੈ।`,
+  correctAnswer:correct,distractors:[d1,d2,d3],
+  explanation:`1. ${item.q1.explanationPa}\n2. ${item.q2.explanationPa}`,
   authorityIds:[item.passage.id,item.q1.qId,item.q2.qId]
  });
 }
@@ -268,9 +268,54 @@ export function generateCP014F11(seed:number,difficulty:PunjabiDifficulty){
  });
 }
 
+// Vary one meaning-bearing part of the English answer. Keep the rest fixed.
+const contrasts:Readonly<Record<string,readonly [string,string,string,string]>>={
+ "TRN-001": ["before Friday", "on Friday", "after Friday", "before Monday"],
+ "TRN-002": ["extended by three days", "extended by two days", "brought forward by three days", "extended by three weeks"],
+ "TRN-003": ["must be sent by email", "must be sent by post", "may be sent by email", "has been sent by email"],
+ "TRN-004": ["two photographs", "one photograph", "three photographs", "two certificates"],
+ "TRN-005": ["postponed until Monday", "postponed until Friday", "cancelled for Monday", "brought forward to Monday"],
+ "TRN-006": ["remain closed tomorrow", "remain open tomorrow", "remain closed today", "close early tomorrow"],
+ "TRN-007": ["was displayed", "will be displayed", "was not displayed", "must be displayed"],
+ "TRN-008": ["is under review", "has been approved", "is awaiting review", "has been returned"],
+ "TRN-009": ["must bring original documents", "must bring copies", "may bring original documents", "must send original documents"],
+ "TRN-010": ["was rejected because it was incomplete", "was accepted despite being incomplete", "was rejected because it was late", "was returned for completion"],
+ "TRN-011": ["must be signed by the applicant", "must be signed by the officer", "has been signed by the applicant", "may be signed by the applicant"],
+ "TRN-012": ["No fee is required", "A fee is required", "A reduced fee is required", "A deposit is required"],
+ "TRN-013": ["should read the instructions carefully", "should write the instructions carefully", "have read the instructions carefully", "should read the instructions aloud"],
+ "TRN-014": ["opens at nine in the morning", "closes at nine in the morning", "opens at nine in the evening", "opens at ten in the morning"],
+ "TRN-015": ["has changed the examination date", "has changed the examination venue", "will change the examination date", "has confirmed the examination date"],
+ "TRN-016": ["compulsory for all trainees", "optional for all trainees", "compulsory for some trainees", "compulsory for all trainers"],
+ "TRN-017": ["ten minutes late", "ten minutes early", "twenty minutes late", "ten hours late"],
+ "TRN-018": ["leaves at six in the evening", "arrives at six in the evening", "leaves at six in the morning", "leaves at seven in the evening"],
+ "TRN-019": ["is closed due to repair work", "is open despite repair work", "was closed due to repair work", "is closed due to flooding"],
+ "TRN-020": ["was delivered yesterday", "was dispatched yesterday", "will be delivered tomorrow", "was delivered today"],
+ "TRN-021": ["were advised to save water", "were ordered to save water", "were advised to save seeds", "were advised to use more water"],
+ "TRN-022": ["planted fifty trees", "planted fifteen trees", "cut down fifty trees", "will plant fifty trees"],
+ "TRN-023": ["completed the work on time", "started the work on time", "completed the work late", "will complete the work on time"],
+ "TRN-024": ["will be announced next week", "were announced last week", "will be announced next month", "will be announced this week"],
+ "TRN-025": ["has already been made", "has yet to be made", "has been cancelled", "will be made tomorrow"],
+ "TRN-026": ["requested a refund", "received a refund", "requested a receipt", "refused a refund"],
+ "TRN-027": ["has been updated", "has been closed", "will be updated", "has been opened"],
+ "TRN-028": ["was resolved within two days", "was filed within two days", "was resolved after three days", "will be resolved within two days"],
+ "TRN-029": ["do not share your password with anyone", "share your password with everyone", "do not share your username with anyone", "share your password only with colleagues"],
+ "TRN-030": ["only for registered users", "for all users", "only for new users", "only for unregistered users"],
+ "TRN-031": ["from next month", "from this month", "from next week", "from next year"],
+ "TRN-032": ["will open after lunch", "will close after lunch", "will open before lunch", "opened after lunch"],
+ "TRN-033": ["advised the patient to rest", "advised the patient to exercise", "ordered the patient to leave", "asked the patient to return"],
+ "TRN-034": ["switched off before cleaning", "switched on before cleaning", "switched off after cleaning", "switched off before use"],
+ "TRN-035": ["keep a copy of the receipt", "return a copy of the receipt", "keep the original receipt", "keep a copy of the invoice"],
+ "TRN-036": ["approved the proposal unanimously", "rejected the proposal unanimously", "approved the proposal by a narrow majority", "postponed the vote on the proposal"],
+};
+function reverseChoices(item:CP014TranslationAuthority){
+ const row=contrasts[item.id];
+ if(!row||!item.english.includes(row[0]))throw new Error(`Missing translation contrast for ${item.id}`);
+ return row.slice(1).map(text=>item.english.replace(row[0],text));
+}
+
 export function generateCP014F12(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Medium"],"F12");
- const i=ord(seed,CP014_TRANSLATION_AUTHORITIES.length),a=CP014_TRANSLATION_AUTHORITIES[i]!,peers=translationPeers(a);
+ const i=ord(seed,CP014_TRANSLATION_AUTHORITIES.length),a=CP014_TRANSLATION_AUTHORITIES[i]!;
  return assemble({
   seed,difficulty,familyId:"F12",subtype:"CONTROLLED_PUNJABI_TO_ENGLISH_SENTENCE",
   stem:pickVariant([
@@ -278,7 +323,7 @@ export function generateCP014F12(seed:number,difficulty:PunjabiDifficulty){
    `ਹੇਠਲੇ ਪੰਜਾਬੀ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਸਮਕੱਖ ਕਿਹੜਾ ਹੈ?\n${a.punjabi}`,
    `ਦਿੱਤੇ ਪੰਜਾਬੀ ਵਾਕ ਨਾਲ ਅਰਥਕ ਤੌਰ ਤੇ ਮੇਲ ਖਾਂਦਾ ਅੰਗਰੇਜ਼ੀ ਵਾਕ ਚੁਣੋ।\n${a.punjabi}`
   ],i),
-  correctAnswer:a.english,distractors:peers.map(x=>x.english),explanation:a.explanationPa,authorityIds:[a.id,...peers.map(x=>x.id)]
+  correctAnswer:a.english,distractors:reverseChoices(a),explanation:a.explanationPa,authorityIds:[a.id]
  });
 }
 
@@ -297,7 +342,7 @@ export function generateCP014F13(seed:number,difficulty:PunjabiDifficulty){
   ],r),
   correctAnswer:translationPair(a.english,wrong),
   distractors:peers.map(x=>translationPair(x.english,x.punjabi)),
-  explanation:`“${a.english}” ਦਾ ਸਹੀ ਪੰਜਾਬੀ ਰੂਪ “${a.punjabi}” ਹੈ। ਦਿੱਤੇ ਗਲਤ ਜੋੜੇ ਵਿੱਚ ਅਰਥ ਬਦਲ ਗਿਆ ਹੈ। ${a.explanationPa}`,
+  explanation:`“${wrong}” ਨਾਲ ਮੂਲ ਭਾਵ ਬਦਲ ਜਾਂਦਾ ਹੈ। “${a.english}” ਦਾ ਸਹੀ ਪੰਜਾਬੀ ਰੂਪ “${a.punjabi}” ਹੈ। ${a.explanationPa}`,
   authorityIds:[a.id,...peers.map(x=>x.id)]
  });
 }

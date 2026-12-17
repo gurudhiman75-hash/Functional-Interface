@@ -8,6 +8,7 @@ export interface SentenceClassificationItem {
   readonly id: string;
   readonly sentencePa: string;
   readonly structureType: "ਸਧਾਰਨ ਵਾਕ" | "ਸੰਯੁਕਤ ਵਾਕ" | "ਮਿਸ਼ਰਤ ਵਾਕ";
+  readonly functionReasonPa: string;
   readonly functionType: "ਹਾਂ-ਵਾਚਕ ਵਾਕ" | "ਨਾਂਹ-ਵਾਚਕ ਵਾਕ" | "ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ" | "ਹੁਕਮੀ ਵਾਕ" | "ਵਿਸਮਈ ਵਾਕ";
   readonly explanationPa: string;
 }
@@ -34,9 +35,10 @@ export interface SentenceCorrectionItem {
 export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] = [
   {
     id: "CLS-001",
-    sentencePa: "ਅਧਿਆਪਕ ਜਮਾਤ ਵਿੱਚ ਵਿਦਿਆਰਥੀਆਂ ਨੂੰ ਗੰਭੀਰਤਾ ਨਾਲ ਪੜ੍ਹਾ ਰਹੇ ਹਨ।",
+    sentencePa: "ਅਧਿਆਪਕ ਜਮਾਤ ਵਿੱਚ ਬੱਚਿਆਂ ਨੂੰ ਪੜ੍ਹਾ ਰਹੇ ਹਨ।",
     structureType: "ਸਧਾਰਨ ਵਾਕ",
     functionType: "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "‘ਪੜ੍ਹਾ ਰਹੇ ਹਨ’ ਤੋਂ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਅਧਿਆਪਕ ਇਸ ਵੇਲੇ ਕੀ ਕਰ ਰਹੇ ਹਨ।",
     explanationPa: "ਇਸ ਵਾਕ ਵਿੱਚ ਇੱਕ ਹੀ ਮੁੱਖ ਕਿਰਿਆ (ਪੜ੍ਹਾ ਰਹੇ ਹਨ) ਅਤੇ ਇੱਕ ਸੁਤੰਤਰ ਉਪਵਾਕ ਹੈ, ਇਸ ਲਈ ਇਹ ਸਧਾਰਨ ਵਾਕ ਹੈ।",
   },
   {
@@ -44,6 +46,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਸੂਰਜ ਚੜ੍ਹਿਆ ਅਤੇ ਪੰਛੀ ਆਕਾਸ਼ ਵਿੱਚ ਚਹਿਚਹਾਉਣ ਲੱਗੇ।",
     structureType: "ਸੰਯੁਕਤ ਵਾਕ",
     functionType: "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "ਸੂਰਜ ਚੜ੍ਹਨ ਤੇ ਪੰਛੀਆਂ ਦੇ ਚਹਿਚਹਾਉਣ ਦੀਆਂ ਦੋਵੇਂ ਗੱਲਾਂ ਦੱਸੀਆਂ ਗਈਆਂ ਹਨ।",
     explanationPa: "ਇਸ ਵਿੱਚ ਦੋ ਸੁਤੰਤਰ ਉਪਵਾਕ ਸਮਾਨ ਯੋਜਕ 'ਅਤੇ' ਨਾਲ ਜੁੜੇ ਹਨ, ਇਸ ਲਈ ਇਹ ਸੰਯੁਕਤ ਵਾਕ ਹੈ।",
   },
   {
@@ -51,6 +54,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਜਦੋਂ ਘੰਟੀ ਵੱਜੀ ਤਾਂ ਸਾਰੇ ਬੱਚੇ ਕਮਰਿਆਂ ਵਿੱਚੋਂ ਬਾਹਰ ਆ ਗਏ।",
     structureType: "ਮਿਸ਼ਰਤ ਵਾਕ",
     functionType: "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "ਘੰਟੀ ਵੱਜਣ ਮਗਰੋਂ ਬੱਚਿਆਂ ਦੇ ਬਾਹਰ ਆਉਣ ਦੀ ਗੱਲ ਕਹੀ ਗਈ ਹੈ।",
     explanationPa: "ਇਸ ਵਿੱਚ ਇੱਕ ਮੁੱਖ ਉਪਵਾਕ ਅਤੇ ਇੱਕ ਅਧੀਨ ਉਪਵਾਕ ਯੋਜਕ 'ਜਦੋਂ...ਤਾਂ' ਨਾਲ ਜੁੜੇ ਹਨ, ਇਸ ਲਈ ਇਹ ਮਿਸ਼ਰਤ ਵਾਕ ਹੈ।",
   },
   {
@@ -58,6 +62,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਕੀ ਤੁਸੀਂ ਕੱਲ੍ਹ ਸ਼ਹਿਰ ਦੇ ਇਤਿਹਾਸਕ ਸਮਾਰਕ ਦੇਖਣ ਜਾ ਰਹੇ ਹੋ?",
     structureType: "ਸਧਾਰਨ ਵਾਕ",
     functionType: "ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "‘ਕੀ ਤੁਸੀਂ’ ਨਾਲ ਬੋਲਣ ਵਾਲਾ ਸਮਾਰਕ ਵੇਖਣ ਜਾਣ ਬਾਰੇ ਜਵਾਬ ਮੰਗਦਾ ਹੈ।",
     explanationPa: "ਇਸ ਵਾਕ ਵਿੱਚ ਜਾਣਕਾਰੀ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਪ੍ਰਸ਼ਨ ਪੁੱਛਿਆ ਗਿਆ ਹੈ, ਇਸ ਲਈ ਇਹ ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ ਹੈ।",
   },
   {
@@ -65,6 +70,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਸਦਾ ਸੱਚ ਬੋਲੋ ਅਤੇ ਦੂਜਿਆਂ ਦਾ ਆਦਰ-ਸਤਿਕਾਰ ਕਰੋ।",
     structureType: "ਸੰਯੁਕਤ ਵਾਕ",
     functionType: "ਹੁਕਮੀ ਵਾਕ",
+    functionReasonPa: "‘ਬੋਲੋ’ ਤੇ ‘ਕਰੋ’ ਰਾਹੀਂ ਦੋ ਹਦਾਇਤਾਂ ਦਿੱਤੀਆਂ ਹਨ।",
     explanationPa: "ਇਸ ਵਾਕ ਵਿੱਚ ਉਪਦੇਸ਼ ਜਾਂ ਆਗਿਆ ਦਿੱਤੀ ਗਈ ਹੈ, ਇਸ ਲਈ ਇਹ ਕਾਰਜ ਪੱਖੋਂ ਹੁਕਮੀ ਵਾਕ ਹੈ।",
   },
   {
@@ -72,6 +78,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਵਾਹ! ਕਿੰਨਾ ਮਨਮੋਹਕ ਅਤੇ ਰਮਣੀਕ ਕੁਦਰਤੀ ਦ੍ਰਿਸ਼ ਹੈ।",
     structureType: "ਸਧਾਰਨ ਵਾਕ",
     functionType: "ਵਿਸਮਈ ਵਾਕ",
+    functionReasonPa: "‘ਵਾਹ!’ ਤੇ ‘ਕਿੰਨਾ ਮਨਮੋਹਕ’ ਕੁਦਰਤ ਨੂੰ ਵੇਖ ਕੇ ਹੋਈ ਖ਼ੁਸ਼ੀ ਦੱਸਦੇ ਹਨ।",
     explanationPa: "ਇਸ ਵਾਕ ਵਿੱਚ ਹੈਰਾਨੀ ਅਤੇ ਖ਼ੁਸ਼ੀ ਦੀ ਭਾਵਨਾ ਪ੍ਰਗਟ ਕੀਤੀ ਗਈ ਹੈ, ਇਸ ਲਈ ਇਹ ਵਿਸਮਈ ਵਾਕ ਹੈ।",
   },
   {
@@ -79,6 +86,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਕਿਸਾਨ ਦਿਨ-ਰਾਤ ਖੇਤਾਂ ਵਿੱਚ ਸਖ਼ਤ ਮਿਹਨਤ ਕਰਦਾ ਹੈ।",
     structureType: "ਸਧਾਰਨ ਵਾਕ",
     functionType: "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "‘ਮਿਹਨਤ ਕਰਦਾ ਹੈ’ ਕਿਸਾਨ ਦੀ ਰੋਜ਼ ਦੀ ਕਿਰਤ ਬਾਰੇ ਦੱਸਦਾ ਹੈ।",
     explanationPa: "ਇਸ ਵਿੱਚ ਇੱਕ ਹੀ ਕਰਤਾ ਅਤੇ ਇੱਕ ਹੀ ਮੁੱਖ ਕਿਰਿਆ ਹੈ, ਇਸ ਲਈ ਇਹ ਸਧਾਰਨ ਵਾਕ ਹੈ।",
   },
   {
@@ -86,6 +94,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਉਹ ਬਹੁਤ ਬਿਮਾਰ ਸੀ, ਇਸ ਲਈ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਹਾਜ਼ਰ ਨਾ ਹੋ ਸਕਿਆ।",
     structureType: "ਸੰਯੁਕਤ ਵਾਕ",
     functionType: "ਨਾਂਹ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "ਪਹਿਲਾ ਹਿੱਸਾ ਕਾਰਨ ਦੱਸਦਾ ਹੈ। ‘ਹਾਜ਼ਰ ਨਾ ਹੋ ਸਕਿਆ’ ਵਿੱਚ ਨਤੀਜਾ ਨਾਂਹ ਵਿੱਚ ਹੈ।",
     explanationPa: "ਇਸ ਵਿੱਚ ਦੋ ਸੁਤੰਤਰ ਵਾਕ ਕਾਰਨ-ਸੂਚਕ ਸਮਾਨ ਯੋਜਕ 'ਇਸ ਲਈ' ਨਾਲ ਜੁੜੇ ਹੋਏ ਹਨ।",
   },
   {
@@ -93,6 +102,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਜਿਸ ਮਨੁੱਖ ਨੇ ਸੱਚੀ ਲਗਨ ਨਾਲ ਮਿਹਨਤ ਕੀਤੀ, ਉਸ ਨੇ ਹੀ ਸਫ਼ਲਤਾ ਦਾ ਮਿੱਠਾ ਫਲ ਚੱਖਿਆ।",
     structureType: "ਮਿਸ਼ਰਤ ਵਾਕ",
     functionType: "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "‘ਉਸ ਨੇ ਹੀ’ ਨਾਲ ਮਿਹਨਤ ਕਰਨ ਵਾਲੇ ਦੀ ਸਫ਼ਲਤਾ ਦੀ ਪੁਸ਼ਟੀ ਹੁੰਦੀ ਹੈ।",
     explanationPa: "ਇਸ ਵਿੱਚ ਮੁੱਖ ਉਪਵਾਕ ਦੇ ਨਾਲ ਅਧੀਨ ਉਪਵਾਕ 'ਜਿਸ...ਉਸ' ਨਾਲ ਸੰਬੰਧਿਤ ਹੈ, ਇਸ ਲਈ ਇਹ ਮਿਸ਼ਰਤ ਵਾਕ ਹੈ।",
   },
   {
@@ -100,6 +110,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਉਸ ਨੇ ਕਦੇ ਕਿਸੇ ਨਿਤਾਣੇ ਦਾ ਦਿਲ ਨਹੀਂ ਦੁਖਾਇਆ।",
     structureType: "ਸਧਾਰਨ ਵਾਕ",
     functionType: "ਨਾਂਹ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "‘ਕਦੇ’ ਨਾਲ ‘ਨਹੀਂ ਦੁਖਾਇਆ’ ਦੱਸਦਾ ਹੈ ਕਿ ਉਸ ਨੇ ਇਹ ਕੰਮ ਕਿਸੇ ਵੇਲੇ ਵੀ ਨਹੀਂ ਕੀਤਾ।",
     explanationPa: "ਵਾਕ ਵਿੱਚ ਕੰਮ ਦੇ ਨਾ ਹੋਣ ਦਾ ਭਾਵ 'ਨਹੀਂ' ਰਾਹੀਂ ਦਰਸਾਇਆ ਗਿਆ ਹੈ, ਇਸ ਲਈ ਇਹ ਨਾਂਹ-ਵਾਚਕ ਵਾਕ ਹੈ।",
   },
   {
@@ -107,6 +118,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਡਾਕਟਰ ਨੇ ਮਰੀਜ਼ ਨੂੰ ਬਹੁਤ ਦਵਾਈ ਦਿੱਤੀ ਪਰ ਉਹ ਤੰਦਰੁਸਤ ਨਾ ਹੋਇਆ।",
     structureType: "ਸੰਯੁਕਤ ਵਾਕ",
     functionType: "ਨਾਂਹ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "ਦਵਾਈ ਦਿੱਤੀ ਗਈ ਸੀ ਪਰ ‘ਤੰਦਰੁਸਤ ਨਾ ਹੋਇਆ’ ਠੀਕ ਹੋਣ ਦੀ ਗੱਲ ਨੂੰ ਨਕਾਰਦਾ ਹੈ।",
     explanationPa: "ਇਹ ਦੋ ਸੁਤੰਤਰ ਉਪਵਾਕ ਵਿਰੋਧ-ਵਾਚੀ ਸਮਾਨ ਯੋਜਕ 'ਪਰ' ਨਾਲ ਜੁੜੇ ਹੋਏ ਹਨ।",
   },
   {
@@ -114,6 +126,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਜੇਕਰ ਸਮੇਂ ਸਿਰ ਵਰਖਾ ਹੁੰਦੀ ਤਾਂ ਫ਼ਸਲਾਂ ਸੁੱਕਣ ਤੋਂ ਬਚ ਜਾਂਦੀਆਂ।",
     structureType: "ਮਿਸ਼ਰਤ ਵਾਕ",
     functionType: "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "‘ਜੇਕਰ’ ਸ਼ਰਤ ਦੱਸਦਾ ਹੈ। ‘ਬਚ ਜਾਂਦੀਆਂ’ ਉਸ ਸ਼ਰਤ ਦਾ ਨਤੀਜਾ ਹਾਂ ਵਿੱਚ ਦੱਸਦਾ ਹੈ।",
     explanationPa: "ਇਸ ਵਿੱਚ ਸ਼ਰਤ-ਵਾਚੀ ਅਧੀਨ ਉਪਵਾਕ 'ਜੇਕਰ...ਤਾਂ' ਦੀ ਵਰਤੋਂ ਹੋਈ ਹੈ, ਇਸ ਲਈ ਇਹ ਮਿਸ਼ਰਤ ਵਾਕ ਹੈ।",
   },
   {
@@ -121,6 +134,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਤੁਸੀਂ ਗਰਮ ਦੁੱਧ ਪੀਓਗੇ ਜਾਂ ਤਾਜ਼ਾ ਫਲਾਂ ਦਾ ਰਸ?",
     structureType: "ਸੰਯੁਕਤ ਵਾਕ",
     functionType: "ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "ਦੁੱਧ ਤੇ ਰਸ ਵਿੱਚੋਂ ਇੱਕ ਚੁਣਨ ਲਈ ਪੁੱਛਿਆ ਗਿਆ ਹੈ। ਸਵਾਲ ‘ਕੀ’ ਤੋਂ ਬਿਨਾਂ ਵੀ ਪੁੱਛਿਆ ਜਾ ਸਕਦਾ ਹੈ।",
     explanationPa: "ਵਿਕਲਪ-ਸੂਚਕ ਯੋਜਕ 'ਜਾਂ' ਰਾਹੀਂ ਦੋ ਸੁਤੰਤਰ ਕਥਨਾਂ ਨੂੰ ਜੋੜ ਕੇ ਪ੍ਰਸ਼ਨ ਪੁੱਛਿਆ ਗਿਆ ਹੈ।",
   },
   {
@@ -128,6 +142,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਉਹ ਚੰਗੀ ਤਰ੍ਹਾਂ ਜਾਣਦਾ ਸੀ ਕਿ ਝੂਠ ਦੇ ਪੈਰ ਨਹੀਂ ਹੁੰਦੇ।",
     structureType: "ਮਿਸ਼ਰਤ ਵਾਕ",
     functionType: "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "ਮੁੱਖ ਗੱਲ ‘ਉਹ ਚੰਗੀ ਤਰ੍ਹਾਂ ਜਾਣਦਾ ਸੀ’ ਹੈ। ‘ਨਹੀਂ’ ਸਿਰਫ਼ ਅਗਲੇ ਅਖਾਣ ਵਿੱਚ ਆਇਆ ਹੈ।",
     explanationPa: "ਇਸ ਵਿੱਚ 'ਕਿ ਝੂਠ ਦੇ ਪੈਰ ਨਹੀਂ ਹੁੰਦੇ' ਇੱਕ ਅਧੀਨ ਕਰਮ-ਉਪਵਾਕ ਹੈ, ਇਸ ਲਈ ਇਹ ਮਿਸ਼ਰਤ ਵਾਕ ਹੈ।",
   },
   {
@@ -135,6 +150,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਜੇਕਰ ਤੁਸੀਂ ਸਮੇਂ ਦੀ ਕਦਰ ਕਰੋਗੇ ਤਾਂ ਸਮਾਂ ਤੁਹਾਡੀ ਕਦਰ ਕਰੇਗਾ।",
     structureType: "ਮਿਸ਼ਰਤ ਵਾਕ",
     functionType: "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "‘ਸਮਾਂ ਤੁਹਾਡੀ ਕਦਰ ਕਰੇਗਾ’ ਵਿੱਚ ਸ਼ਰਤ ਪੂਰੀ ਹੋਣ ਦਾ ਨਤੀਜਾ ਦੱਸਿਆ ਹੈ।",
     explanationPa: "ਇਸ ਵਿੱਚ ਸ਼ਰਤ-ਵਾਚੀ ਅਧੀਨ ਉਪਵਾਕ ਮੁੱਖ ਉਪਵਾਕ ਨਾਲ 'ਜੇਕਰ...ਤਾਂ' ਰਾਹੀਂ ਜੁੜਿਆ ਹੈ, ਇਸ ਲਈ ਇਹ ਮਿਸ਼ਰਤ ਵਾਕ ਹੈ।",
   },
   {
@@ -142,6 +158,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਗੁਰਜੀਤ ਨੇ ਪੁਸਤਕ ਪੜ੍ਹੀ ਅਤੇ ਆਪਣੀ ਕਾਪੀ ਵਿੱਚ ਨੋਟ ਲਿਖੇ।",
     structureType: "ਸੰਯੁਕਤ ਵਾਕ",
     functionType: "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "ਗੁਰਜੀਤ ਨੇ ਪੁਸਤਕ ਪੜ੍ਹੀ ਤੇ ਨੋਟ ਲਿਖੇ। ਦੋਵੇਂ ਕੰਮ ਹੋਏ ਹਨ।",
     explanationPa: "ਇਸ ਵਿੱਚ ਦੋ ਸਮਾਨ ਉਪਵਾਕ ਸਮਾਨ ਯੋਜਕ 'ਅਤੇ' ਨਾਲ ਜੁੜੇ ਹੋਏ ਹਨ, ਇਸ ਲਈ ਇਹ ਸੰਯੁਕਤ ਵਾਕ ਹੈ।",
   },
   {
@@ -149,6 +166,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਬੱਚਿਓ! ਕਦੇ ਕਿਸੇ ਨਾਲ ਝੂਠ ਨਾ ਬੋਲੋ।",
     structureType: "ਸਧਾਰਨ ਵਾਕ",
     functionType: "ਹੁਕਮੀ ਵਾਕ",
+    functionReasonPa: "‘ਨਾ ਬੋਲੋ’ ਨਾਲ ਬੱਚਿਆਂ ਨੂੰ ਝੂਠ ਬੋਲਣ ਤੋਂ ਰੋਕਿਆ ਹੈ। ਮਨਾਹੀ ਵੀ ਹੁਕਮ ਦਾ ਇੱਕ ਰੂਪ ਹੈ।",
     explanationPa: "ਇਸ ਵਾਕ ਵਿੱਚ ਆਗਿਆ ਜਾਂ ਨਸੀਹਤ ਦਿੱਤੀ ਗਈ ਹੈ, ਇਸ ਲਈ ਇਹ ਕਾਰਜ ਪੱਖੋਂ ਹੁਕਮੀ ਵਾਕ ਹੈ।",
   },
   {
@@ -156,6 +174,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਹਾਏ ਰੱਬਾ! ਇਹ ਕੀ ਭਾਣਾ ਵਰਤ ਗਿਆ।",
     structureType: "ਸਧਾਰਨ ਵਾਕ",
     functionType: "ਵਿਸਮਈ ਵਾਕ",
+    functionReasonPa: "‘ਹਾਏ ਰੱਬਾ!’ ਸੁਣ ਕੇ ਦੁੱਖ ਦਾ ਪਤਾ ਲੱਗਦਾ ਹੈ। ਇੱਥੇ ‘ਕੀ’ ਨਾਲ ਕਿਸੇ ਤੋਂ ਜਵਾਬ ਨਹੀਂ ਮੰਗਿਆ ਗਿਆ।",
     explanationPa: "ਇਸ ਵਾਕ ਵਿੱਚ ਦੁੱਖ ਅਤੇ ਹੈਰਾਨੀ ਦਾ ਮਨੋਭਾਵ ਪ੍ਰਗਟ ਕੀਤਾ ਗਿਆ ਹੈ, ਇਸ ਲਈ ਇਹ ਵਿਸਮਈ ਵਾਕ ਹੈ।",
   },
   {
@@ -163,6 +182,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਕੀ ਤੁਸੀਂ ਜਾਣਦੇ ਹੋ ਕਿ ਪੰਜਾਬੀ ਸੂਬਾ ਕਦੋਂ ਹੋਂਦ ਵਿੱਚ ਆਇਆ ਸੀ?",
     structureType: "ਮਿਸ਼ਰਤ ਵਾਕ",
     functionType: "ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "‘ਕੀ ਤੁਸੀਂ ਜਾਣਦੇ ਹੋ’ ਸੁਣਨ ਵਾਲੇ ਤੋਂ ਪੰਜਾਬੀ ਸੂਬੇ ਬਾਰੇ ਜਵਾਬ ਮੰਗਦਾ ਹੈ।",
     explanationPa: "ਇਸ ਵਿੱਚ 'ਕਿ...' ਅਧੀਨ ਉਪਵਾਕ ਹੈ ਅਤੇ ਮੁੱਖ ਵਾਕ ਰਾਹੀਂ ਪ੍ਰਸ਼ਨ ਪੁੱਛਿਆ ਗਿਆ ਹੈ।",
   },
   {
@@ -170,6 +190,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਉਹ ਨਾ ਕੇਵਲ ਹੁਸ਼ਿਆਰ ਹੈ ਸਗੋਂ ਬਹੁਤ ਮਿਹਨਤੀ ਵੀ ਹੈ।",
     structureType: "ਸੰਯੁਕਤ ਵਾਕ",
     functionType: "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "‘ਨਾ ਕੇਵਲ’ ਤੇ ‘ਸਗੋਂ’ ਦੋਵੇਂ ਗੁਣ ਜੋੜਦੇ ਹਨ। ਹੁਸ਼ਿਆਰੀ ਜਾਂ ਮਿਹਨਤ ਵਿੱਚੋਂ ਕਿਸੇ ਨੂੰ ਨਕਾਰਿਆ ਨਹੀਂ ਗਿਆ।",
     explanationPa: "ਇਹ ਦੋ ਸੁਤੰਤਰ ਕਥਨ ਸਮਾਨ ਯੋਜਕ 'ਨਾ ਕੇਵਲ...ਸਗੋਂ' ਨਾਲ ਜੁੜੇ ਹਨ, ਇਸ ਲਈ ਇਹ ਸੰਯੁਕਤ ਵਾਕ ਹੈ।",
   },
   {
@@ -177,6 +198,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਜਿਹੜੇ ਮਨੁੱਖ ਪਰਉਪਕਾਰੀ ਹੁੰਦੇ ਹਨ, ਉਹ ਸਭ ਦਾ ਭਲਾ ਲੋਚਦੇ ਹਨ।",
     structureType: "ਮਿਸ਼ਰਤ ਵਾਕ",
     functionType: "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "‘ਸਭ ਦਾ ਭਲਾ ਲੋਚਦੇ ਹਨ’ ਪਰਉਪਕਾਰੀ ਲੋਕਾਂ ਦੇ ਸੁਭਾਅ ਬਾਰੇ ਦੱਸਦਾ ਹੈ।",
     explanationPa: "ਇਸ ਵਿੱਚ ਵਿਸ਼ੇਸ਼ਣ-ਅਧੀਨ ਉਪਵਾਕ 'ਜਿਹੜੇ...ਉਹ' ਰਾਹੀਂ ਜੁੜਿਆ ਹੋਣ ਕਾਰਨ ਇਹ ਮਿਸ਼ਰਤ ਵਾਕ ਹੈ।",
   },
   {
@@ -184,6 +206,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਮਜ਼ਦੂਰਾਂ ਨੇ ਸਾਰਾ ਦਿਨ ਸਖ਼ਤ ਮਿਹਨਤ ਕੀਤੀ ਪਰ ਉਨ੍ਹਾਂ ਨੂੰ ਵਾਜਬ ਮਜ਼ਦੂਰੀ ਨਾ ਮਿਲੀ।",
     structureType: "ਸੰਯੁਕਤ ਵਾਕ",
     functionType: "ਨਾਂਹ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "ਮਿਹਨਤ ਹੋਈ ਸੀ ਪਰ ‘ਮਜ਼ਦੂਰੀ ਨਾ ਮਿਲੀ’ ਵਿੱਚ ਮਿਹਨਤਾਨਾ ਮਿਲਣ ਦੀ ਗੱਲ ਨਕਾਰੀ ਹੈ।",
     explanationPa: "ਵਿਰੋਧ-ਵਾਚੀ ਯੋਜਕ 'ਪਰ' ਨਾਲ ਜੁੜੇ ਹੋਣ ਅਤੇ 'ਨਾ' ਦੀ ਵਰਤੋਂ ਕਾਰਨ ਇਹ ਸੰਯੁਕਤ ਅਤੇ ਨਾਂਹ-ਵਾਚਕ ਵਾਕ ਹੈ।",
   },
   {
@@ -191,6 +214,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਤੁਹਾਡੇ ਸਕੂਲ ਦਾ ਮੁੱਖ ਅਧਿਆਪਕ ਕੌਣ ਹੈ?",
     structureType: "ਸਧਾਰਨ ਵਾਕ",
     functionType: "ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "‘ਕੌਣ’ ਨਾਲ ਮੁੱਖ ਅਧਿਆਪਕ ਦੀ ਪਛਾਣ ਪੁੱਛੀ ਗਈ ਹੈ।",
     explanationPa: "ਇੱਕੋ ਮੁੱਖ ਕਿਰਿਆ ਵਾਲਾ ਵਾਕ ਜਿਸ ਵਿੱਚ ਜਾਣਕਾਰੀ ਹਾਸਲ ਕਰਨ ਲਈ ਪ੍ਰਸ਼ਨ ਪੁੱਛਿਆ ਗਿਆ ਹੈ।",
   },
   {
@@ -198,13 +222,15 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਸਾਰੇ ਵਿਦਿਆਰਥੀ ਸ਼ਾਂਤ ਹੋ ਕੇ ਆਪਣਾ ਕੰਮ ਕਰੋ।",
     structureType: "ਸਧਾਰਨ ਵਾਕ",
     functionType: "ਹੁਕਮੀ ਵਾਕ",
+    functionReasonPa: "‘ਆਪਣਾ ਕੰਮ ਕਰੋ’ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਸਿੱਧੀ ਹਦਾਇਤ ਹੈ।",
     explanationPa: "ਇਸ ਵਾਕ ਵਿੱਚ ਹੁਕਮ ਜਾਂ ਹਦਾਇਤ ਦਿੱਤੀ ਗਈ ਹੈ, ਇਸ ਲਈ ਇਹ ਹੁਕਮੀ ਵਾਕ ਹੈ।",
   },
   {
     id: "CLS-025",
-    sentencePa: "ਧੰਨ ਭਾਗ! ਤੁਹਾਡੇ ਸ਼ੁਭ ਚਰਨ ਸਾਡੇ ਗ੍ਰਹਿ ਵਿਖੇ ਪਏ।",
+    sentencePa: "ਧੰਨ ਭਾਗ! ਤੁਸੀਂ ਸਾਡੇ ਘਰ ਆਏ।",
     structureType: "ਸਧਾਰਨ ਵਾਕ",
     functionType: "ਵਿਸਮਈ ਵਾਕ",
+    functionReasonPa: "‘ਧੰਨ ਭਾਗ!’ ਮਹਿਮਾਨ ਦੇ ਆਉਣ ਉੱਤੇ ਖ਼ੁਸ਼ੀ ਤੇ ਸਤਿਕਾਰ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ।",
     explanationPa: "ਇਸ ਵਾਕ ਵਿੱਚ ਖ਼ੁਸ਼ੀ ਅਤੇ ਆਦਰ ਦਾ ਪ੍ਰਗਟਾਵਾ ਹੈ, ਇਸ ਲਈ ਇਹ ਵਿਸਮਈ ਵਾਕ ਹੈ।",
   },
   {
@@ -212,6 +238,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਭਾਵੇਂ ਉਸ ਨੇ ਬਹੁਤ ਯਤਨ ਕੀਤਾ, ਫਿਰ ਵੀ ਉਹ ਪਹਿਲਾ ਸਥਾਨ ਪ੍ਰਾਪਤ ਨਾ ਕਰ ਸਕਿਆ।",
     structureType: "ਮਿਸ਼ਰਤ ਵਾਕ",
     functionType: "ਨਾਂਹ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "ਯਤਨ ਦੇ ਬਾਵਜੂਦ ‘ਪ੍ਰਾਪਤ ਨਾ ਕਰ ਸਕਿਆ’ ਵਿੱਚ ਪਹਿਲਾ ਸਥਾਨ ਮਿਲਣ ਦੀ ਗੱਲ ਨਕਾਰੀ ਹੈ।",
     explanationPa: "ਵਿਰੋਧ-ਸੂਚਕ ਅਧੀਨ ਯੋਜਕ 'ਭਾਵੇਂ...ਫਿਰ ਵੀ' ਦੀ ਵਰਤੋਂ ਕਾਰਨ ਇਹ ਮਿਸ਼ਰਤ ਵਾਕ ਹੈ।",
   },
   {
@@ -219,6 +246,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਸੰਧਿਆ ਸਮੇਂ ਪੰਛੀ ਆਪਣੇ ਆਲ੍ਹਣਿਆਂ ਵੱਲ ਪਰਤ ਰਹੇ ਹਨ।",
     structureType: "ਸਧਾਰਨ ਵਾਕ",
     functionType: "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "‘ਪਰਤ ਰਹੇ ਹਨ’ ਸ਼ਾਮ ਵੇਲੇ ਪੰਛੀਆਂ ਦੀ ਹਰਕਤ ਦੱਸਦਾ ਹੈ।",
     explanationPa: "ਇਸ ਵਿੱਚ ਇੱਕ ਹੀ ਉਦੇਸ਼ ਅਤੇ ਇੱਕ ਹੀ ਵਿਧੇਯ (ਮੁੱਖ ਕਿਰਿਆ) ਹੈ, ਇਸ ਲਈ ਇਹ ਸਧਾਰਨ ਵਾਕ ਹੈ।",
   },
   {
@@ -226,6 +254,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਕੀ ਉਸ ਨੇ ਅੱਜ ਦਾ ਜ਼ਰੂਰੀ ਕੰਮ ਮੁਕੰਮਲ ਕਰ ਲਿਆ ਹੈ?",
     structureType: "ਸਧਾਰਨ ਵਾਕ",
     functionType: "ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "‘ਕੀ’ ਨਾਲ ਪੁੱਛਿਆ ਹੈ ਕਿ ਕੰਮ ਮੁੱਕ ਗਿਆ ਹੈ ਜਾਂ ਅਜੇ ਬਾਕੀ ਹੈ।",
     explanationPa: "ਇਸ ਸਧਾਰਨ ਵਾਕ ਵਿੱਚ ਜਾਣਕਾਰੀ ਲਈ ਪ੍ਰਸ਼ਨ ਪੁੱਛਿਆ ਗਿਆ ਹੈ।",
   },
   {
@@ -233,6 +262,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਜਿਉਂ ਹੀ ਅਧਿਆਪਕ ਜਮਾਤ ਵਿੱਚ ਆਏ, ਤਿਉਂ ਹੀ ਸਾਰੇ ਵਿਦਿਆਰਥੀ ਸਤਿਕਾਰ ਨਾਲ ਖੜ੍ਹੇ ਹੋ ਗਏ।",
     structureType: "ਮਿਸ਼ਰਤ ਵਾਕ",
     functionType: "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "ਅਧਿਆਪਕ ਦੇ ਆਉਂਦਿਆਂ ਹੀ ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਖੜ੍ਹੇ ਹੋਣ ਦੀ ਘਟਨਾ ਦੱਸੀ ਹੈ।",
     explanationPa: "ਸਮਾਂ-ਵਾਚੀ ਅਧੀਨ ਯੋਜਕ 'ਜਿਉਂ ਹੀ...ਤਿਉਂ ਹੀ' ਵਾਲਾ ਵਾਕ ਮਿਸ਼ਰਤ ਵਾਕ ਹੁੰਦਾ ਹੈ।",
   },
   {
@@ -240,6 +270,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਉਹ ਗ਼ਰੀਬ ਜ਼ਰੂਰ ਹੈ ਪ੍ਰੰਤੂ ਬੇਈਮਾਨ ਬਿਲਕੁਲ ਨਹੀਂ ਹੈ।",
     structureType: "ਸੰਯੁਕਤ ਵਾਕ",
     functionType: "ਨਾਂਹ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "ਗ਼ਰੀਬੀ ਮੰਨੀ ਹੈ ਪਰ ‘ਬੇਈਮਾਨ ਬਿਲਕੁਲ ਨਹੀਂ ਹੈ’ ਬੇਈਮਾਨੀ ਤੋਂ ਸਾਫ਼ ਇਨਕਾਰ ਹੈ।",
     explanationPa: "ਦੋ ਸੁਤੰਤਰ ਉਪਵਾਕ 'ਪ੍ਰੰਤੂ' ਨਾਲ ਜੁੜੇ ਹਨ ਅਤੇ ਨਾਂਹ-ਪੱਖੀ ਭਾਵ ਦਰਸਾਉਂਦੇ ਹਨ।",
   },
   {
@@ -247,13 +278,15 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਆਪਣੇ ਬਜ਼ੁਰਗਾਂ ਅਤੇ ਅਧਿਆਪਕਾਂ ਦਾ ਸਤਿਕਾਰ ਕਰੋ।",
     structureType: "ਸਧਾਰਨ ਵਾਕ",
     functionType: "ਹੁਕਮੀ ਵਾਕ",
+    functionReasonPa: "‘ਸਤਿਕਾਰ ਕਰੋ’ ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਬਜ਼ੁਰਗਾਂ ਤੇ ਅਧਿਆਪਕਾਂ ਦਾ ਆਦਰ ਕਰਨ ਲਈ ਕਹਿੰਦਾ ਹੈ।",
     explanationPa: "ਆਗਿਆ ਜਾਂ ਨੈਤਿਕ ਸਿੱਖਿਆ ਪ੍ਰਦਾਨ ਕਰਨ ਵਾਲਾ ਵਾਕ ਹੁਕਮੀ ਵਾਕ ਹੁੰਦਾ ਹੈ।",
   },
   {
     id: "CLS-032",
-    sentencePa: "ਓਹੋ! ਅੱਜ ਦੀ ਮਹੱਤਵਪੂਰਨ ਰੇਲਗੱਡੀ ਵੀ ਖੁੰਝ ਗਈ।",
+    sentencePa: "ਓਹੋ! ਅੱਜ ਤਾਂ ਆਖ਼ਰੀ ਰੇਲਗੱਡੀ ਵੀ ਖੁੰਝ ਗਈ!",
     structureType: "ਸਧਾਰਨ ਵਾਕ",
     functionType: "ਵਿਸਮਈ ਵਾਕ",
+    functionReasonPa: "‘ਓਹੋ!’ ਰੇਲਗੱਡੀ ਖੁੰਝਣ ਦਾ ਅਫ਼ਸੋਸ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ।",
     explanationPa: "ਅਫ਼ਸੋਸ ਜਾਂ ਪਛਤਾਵੇ ਦੀ ਭਾਵਨਾ ਪ੍ਰਗਟਾਉਣ ਵਾਲਾ ਵਾਕ ਵਿਸਮਈ ਵਾਕ ਹੁੰਦਾ ਹੈ।",
   },
   {
@@ -261,6 +294,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਜਿਹੜੇ ਬੱਦਲ ਗਰਜਦੇ ਹਨ, ਉਹ ਵਰ੍ਹਦੇ ਨਹੀਂ।",
     structureType: "ਮਿਸ਼ਰਤ ਵਾਕ",
     functionType: "ਨਾਂਹ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "ਮੁੱਖ ਹਿੱਸੇ ਵਿੱਚ ‘ਵਰ੍ਹਦੇ ਨਹੀਂ’ ਨਾਲ ਮੀਂਹ ਪੈਣ ਦੀ ਗੱਲ ਨਕਾਰੀ ਹੈ।",
     explanationPa: "ਮੁੱਖ ਅਤੇ ਅਧੀਨ ਉਪਵਾਕ ਦਾ ਸੁਮੇਲ ਹੋਣ ਕਾਰਨ ਇਹ ਮਿਸ਼ਰਤ ਵਾਕ ਹੈ।",
   },
   {
@@ -268,6 +302,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਹਰਜੀਤ ਲਾਇਬ੍ਰੇਰੀ ਗਿਆ ਅਤੇ ਉਸ ਨੇ ਨਵੀਆਂ ਕਿਤਾਬਾਂ ਪੜ੍ਹੀਆਂ।",
     structureType: "ਸੰਯੁਕਤ ਵਾਕ",
     functionType: "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "ਹਰਜੀਤ ਦੇ ਲਾਇਬ੍ਰੇਰੀ ਜਾਣ ਤੇ ਕਿਤਾਬਾਂ ਪੜ੍ਹਨ ਬਾਰੇ ਦੱਸਿਆ ਹੈ।",
     explanationPa: "ਦੋ ਸਮਾਨ ਉਪਵਾਕਾਂ ਨੂੰ 'ਅਤੇ' ਯੋਜਕ ਨਾਲ ਜੋੜ ਕੇ ਸੰਯੁਕਤ ਵਾਕ ਬਣਾਇਆ ਗਿਆ ਹੈ।",
   },
   {
@@ -275,6 +310,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਇਮਾਨਦਾਰੀ ਸਭ ਤੋਂ ਉੱਤਮ ਅਤੇ ਸੱਚੀ ਨੀਤੀ ਹੈ।",
     structureType: "ਸਧਾਰਨ ਵਾਕ",
     functionType: "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "ਇਮਾਨਦਾਰੀ ਨੂੰ ਚੰਗੀ ਨੀਤੀ ਮੰਨਿਆ ਗਿਆ ਹੈ।",
     explanationPa: "ਇਸ ਵਿੱਚ ਇੱਕ ਹੀ ਮੁੱਖ ਸਮਾਪਿਕਾ ਕਿਰਿਆ ਹੈ, ਇਸ ਲਈ ਇਹ ਸਧਾਰਨ ਵਾਕ ਹੈ।",
   },
   {
@@ -282,6 +318,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਜਦੋਂ ਵਰਖਾ ਸ਼ੁਰੂ ਹੋਈ ਤਾਂ ਕਿਸਾਨ ਖ਼ੁਸ਼ੀ ਨਾਲ ਝੂਮ ਉੱਠੇ।",
     structureType: "ਮਿਸ਼ਰਤ ਵਾਕ",
     functionType: "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "‘ਝੂਮ ਉੱਠੇ’ ਕਿਸਾਨਾਂ ਦੀ ਪ੍ਰਤੀਕਿਰਿਆ ਦੱਸਦਾ ਹੈ। ਬੋਲਣ ਵਾਲਾ ਘਟਨਾ ਦਾ ਵੇਰਵਾ ਦੇ ਰਿਹਾ ਹੈ।",
     explanationPa: "ਮੁੱਖ ਅਤੇ ਅਧੀਨ ਉਪਵਾਕ ਯੋਜਕ 'ਜਦੋਂ...ਤਾਂ' ਨਾਲ ਜੁੜੇ ਹਨ, ਇਸ ਲਈ ਇਹ ਮਿਸ਼ਰਤ ਵਾਕ ਹੈ।",
   },
   {
@@ -289,6 +326,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਕੀ ਤੁਸੀਂ ਅੱਜ ਸ਼ਾਮ ਨੂੰ ਖੇਡ ਦੇ ਮੈਦਾਨ ਵਿੱਚ ਆਵੋਗੇ?",
     structureType: "ਸਧਾਰਨ ਵਾਕ",
     functionType: "ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "ਬੋਲਣ ਵਾਲਾ ਜਾਣਨਾ ਚਾਹੁੰਦਾ ਹੈ ਕਿ ਸੁਣਨ ਵਾਲਾ ਸ਼ਾਮ ਨੂੰ ਮੈਦਾਨ ਵਿੱਚ ਆਵੇਗਾ ਜਾਂ ਨਹੀਂ।",
     explanationPa: "ਪ੍ਰਸ਼ਨ ਪੁੱਛਣ ਵਾਲਾ ਇਕਹਿਰੀ ਕਿਰਿਆ ਦਾ ਵਾਕ ਹੈ, ਇਸ ਲਈ ਇਹ ਸਧਾਰਨ ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ ਹੈ।",
   },
   {
@@ -296,6 +334,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਵਾਹ! ਪੰਜਾਬ ਦੇ ਖੇਤ ਕਿੰਨੇ ਸੁੰਦਰ ਅਤੇ ਹਰੇ-ਭਰੇ ਲੱਗ ਰਹੇ ਹਨ।",
     structureType: "ਸਧਾਰਨ ਵਾਕ",
     functionType: "ਵਿਸਮਈ ਵਾਕ",
+    functionReasonPa: "‘ਵਾਹ!’ ਨਾਲ ਖੇਤਾਂ ਦੀ ਸੁੰਦਰਤਾ ਦੀ ਪ੍ਰਸ਼ੰਸਾ ਕੀਤੀ ਹੈ।",
     explanationPa: "ਅਚੰਭੇ ਅਤੇ ਪ੍ਰਸੰਸਾ ਦਾ ਭਾਵ ਪ੍ਰਗਟਾਉਣ ਵਾਲਾ ਵਾਕ ਵਿਸਮਈ ਵਾਕ ਹੈ।",
   },
   {
@@ -303,6 +342,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੀ ਕਿਤਾਬ ਖੋਲ੍ਹੋ ਅਤੇ ਪਾਠ ਧਿਆਨ ਨਾਲ ਪੜ੍ਹੋ।",
     structureType: "ਸੰਯੁਕਤ ਵਾਕ",
     functionType: "ਹੁਕਮੀ ਵਾਕ",
+    functionReasonPa: "‘ਕਿਰਪਾ ਕਰਕੇ’ ਬੇਨਤੀ ਦੱਸਦਾ ਹੈ। ‘ਖੋਲ੍ਹੋ’ ਤੇ ‘ਪੜ੍ਹੋ’ ਦੱਸਦੇ ਹਨ ਕਿ ਕੀ ਕਰਨਾ ਹੈ।",
     explanationPa: "ਦੋ ਸੁਤੰਤਰ ਹੁਕਮੀ ਉਪਵਾਕ 'ਅਤੇ' ਨਾਲ ਜੁੜੇ ਹੋਣ ਕਰਕੇ ਸੰਯੁਕਤ ਵਾਕ ਹੈ।",
   },
   {
@@ -310,6 +350,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਉਹ ਇੰਨਾ ਕਮਜ਼ੋਰ ਹੈ ਕਿ ਤੇਜ਼ ਚੱਲ ਵੀ ਨਹੀਂ ਸਕਦਾ।",
     structureType: "ਮਿਸ਼ਰਤ ਵਾਕ",
     functionType: "ਨਾਂਹ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "‘ਨਹੀਂ ਸਕਦਾ’ ਤੇਜ਼ ਚੱਲਣ ਦੀ ਸਮਰੱਥਾ ਨੂੰ ਨਕਾਰਦਾ ਹੈ।",
     explanationPa: "ਕਾਰਨ-ਕਾਰਜ ਸੰਬੰਧ ਵਾਲਾ ਅਧੀਨ ਉਪਵਾਕ ਹੋਣ ਕਾਰਨ ਇਹ ਮਿਸ਼ਰਤ ਵਾਕ ਹੈ।",
   },
   {
@@ -317,6 +358,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਸੂਰਜ ਡੁੱਬ ਗਿਆ ਅਤੇ ਆਕਾਸ਼ ਵਿੱਚ ਤਾਰੇ ਚਮਕਣ ਲੱਗੇ।",
     structureType: "ਸੰਯੁਕਤ ਵਾਕ",
     functionType: "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "ਸੂਰਜ ਡੁੱਬਣ ਤੇ ਤਾਰੇ ਚਮਕਣ ਦਾ ਵੇਰਵਾ ਹੈ।",
     explanationPa: "ਦੋ ਬਰਾਬਰ ਦੇ ਸੁਤੰਤਰ ਉਪਵਾਕਾਂ ਦਾ ਸੰਯੋਜਨ ਹੋਣ ਕਰਕੇ ਇਹ ਸੰਯੁਕਤ ਵਾਕ ਹੈ।",
   },
   {
@@ -324,6 +366,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਬੱਚਿਓ! ਕਦੇ ਵੀ ਕਿਸੇ ਕਮਜ਼ੋਰ ਜਾਂ ਬੇਸਹਾਰਾ ਦਾ ਮਜ਼ਾਕ ਨਾ ਉਡਾਓ।",
     structureType: "ਸਧਾਰਨ ਵਾਕ",
     functionType: "ਹੁਕਮੀ ਵਾਕ",
+    functionReasonPa: "‘ਮਜ਼ਾਕ ਨਾ ਉਡਾਓ’ ਬੱਚਿਆਂ ਨੂੰ ਦਿੱਤੀ ਸਿੱਧੀ ਮਨਾਹੀ ਹੈ।",
     explanationPa: "ਨਸੀਹਤ ਜਾਂ ਆਦੇਸ਼ ਦੇਣ ਵਾਲਾ ਇਕਹਿਰੀ ਕਿਰਿਆ ਦਾ ਵਾਕ ਹੁਕਮੀ ਵਾਕ ਹੈ।",
   },
   {
@@ -331,6 +374,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਜਿਹੜੇ ਮਿਹਨਤ ਕਰਦੇ ਹਨ, ਸਫ਼ਲਤਾ ਉਹਨਾਂ ਦੇ ਕਦਮ ਚੁੰਮਦੀ ਹੈ।",
     structureType: "ਮਿਸ਼ਰਤ ਵਾਕ",
     functionType: "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "‘ਕਦਮ ਚੁੰਮਦੀ ਹੈ’ ਦਾ ਭਾਵ ਹੈ ਕਿ ਮਿਹਨਤੀ ਲੋਕਾਂ ਨੂੰ ਸਫ਼ਲਤਾ ਮਿਲਦੀ ਹੈ।",
     explanationPa: "ਅਧੀਨ ਵਿਸ਼ੇਸ਼ਣ-ਉਪਵਾਕ ਵਾਲਾ ਵਾਕ ਮਿਸ਼ਰਤ ਵਾਕ ਹੁੰਦਾ ਹੈ।",
   },
   {
@@ -338,6 +382,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਅਸੀਂ ਸਾਰਾ ਦਿਨ ਸਫ਼ਰ ਕੀਤਾ ਪਰ ਮੰਜ਼ਿਲ 'ਤੇ ਨਾ ਪਹੁੰਚ ਸਕੇ।",
     structureType: "ਸੰਯੁਕਤ ਵਾਕ",
     functionType: "ਨਾਂਹ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "‘ਨਾ ਪਹੁੰਚ ਸਕੇ’ ਦੱਸਦਾ ਹੈ ਕਿ ਸਫ਼ਰ ਦੇ ਬਾਵਜੂਦ ਮੰਜ਼ਿਲ ਨਹੀਂ ਆਈ।",
     explanationPa: "ਵਿਰੋਧੀ ਸਮਾਨ ਯੋਜਕ 'ਪਰ' ਨਾਲ ਦੋ ਉਪਵਾਕ ਜੁੜੇ ਹਨ, ਇਸ ਲਈ ਇਹ ਸੰਯੁਕਤ ਵਾਕ ਹੈ।",
   },
   {
@@ -345,6 +390,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਹਰੇਕ ਵਿਅਕਤੀ ਨੂੰ ਵਾਤਾਵਰਨ ਦੀ ਸੁਰੱਖਿਆ ਲਈ ਰੁੱਖ ਲਗਾਉਣੇ ਚਾਹੀਦੇ ਹਨ।",
     structureType: "ਸਧਾਰਨ ਵਾਕ",
     functionType: "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "‘ਰੁੱਖ ਲਗਾਉਣੇ ਚਾਹੀਦੇ ਹਨ’ ਰੁੱਖ ਲਾਉਣ ਦੀ ਲੋੜ ਬਾਰੇ ਰਾਇ ਹੈ। ਇੱਥੇ ਸਿੱਧਾ ਹੁਕਮ ‘ਰੁੱਖ ਲਗਾਓ’ ਨਹੀਂ ਦਿੱਤਾ।",
     explanationPa: "ਇੱਕ ਹੀ ਮੁੱਖ ਸਮਾਪਿਕਾ ਕਿਰਿਆ ਵਾਲਾ ਇਕਹਿਰਾ ਵਾਕ ਸਧਾਰਨ ਵਾਕ ਹੈ।",
   },
   {
@@ -352,6 +398,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਕੀ ਕੋਈ ਅਜਿਹਾ ਮਨੁੱਖ ਹੈ ਜੋ ਕਦੇ ਵੀ ਦੁਖੀ ਨਾ ਹੋਇਆ ਹੋਵੇ?",
     structureType: "ਮਿਸ਼ਰਤ ਵਾਕ",
     functionType: "ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "ਮੁੱਖ ਸਵਾਲ ‘ਕੀ ਕੋਈ ਅਜਿਹਾ ਮਨੁੱਖ ਹੈ’ ਹੈ। ਅਗਲੇ ਹਿੱਸੇ ਦਾ ‘ਨਾ’ ਇਸ ਨੂੰ ਨਾਂਹ ਵਾਲਾ ਬਿਆਨ ਨਹੀਂ ਬਣਾਉਂਦਾ।",
     explanationPa: "ਸਵਾਲੀਆ ਮੁੱਖ ਉਪਵਾਕ ਨਾਲ ਅਧੀਨ ਉਪਵਾਕ ਜੁੜਿਆ ਹੋਣ ਕਰਕੇ ਇਹ ਮਿਸ਼ਰਤ ਵਾਕ ਹੈ।",
   },
   {
@@ -359,6 +406,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਹਾਏ! ਹੜ੍ਹ ਨੇ ਗ਼ਰੀਬ ਕਿਸਾਨਾਂ ਦੇ ਘਰ-ਬਾਰ ਤਬਾਹ ਕਰ ਦਿੱਤੇ।",
     structureType: "ਸਧਾਰਨ ਵਾਕ",
     functionType: "ਵਿਸਮਈ ਵਾਕ",
+    functionReasonPa: "‘ਹਾਏ!’ ਨਾਲ ਹੜ੍ਹ ਕਾਰਨ ਹੋਈ ਤਬਾਹੀ ਉੱਤੇ ਦੁੱਖ ਪ੍ਰਗਟ ਕੀਤਾ ਹੈ।",
     explanationPa: "ਸ਼ੋਕ ਅਤੇ ਦੁੱਖ ਦੇ ਮਨੋਭਾਵ ਨੂੰ ਪ੍ਰਗਟਾਉਣ ਵਾਲਾ ਵਾਕ ਵਿਸਮਈ ਵਾਕ ਹੈ।",
   },
   {
@@ -366,27 +414,31 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     sentencePa: "ਉਹ ਨਾ ਸਿਰਫ਼ ਪੜ੍ਹਾਈ ਵਿੱਚ ਹੁਸ਼ਿਆਰ ਹੈ ਸਗੋਂ ਖੇਡਾਂ ਵਿੱਚ ਵੀ ਮੋਹਰੀ ਹੈ।",
     structureType: "ਸੰਯੁਕਤ ਵਾਕ",
     functionType: "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "‘ਨਾ ਸਿਰਫ਼’ ਨਾਲ ਪੜ੍ਹਾਈ ਦਾ ਗੁਣ ਨਕਾਰਿਆ ਨਹੀਂ ਗਿਆ। ਖੇਡਾਂ ਦੀ ਪ੍ਰਾਪਤੀ ਵੀ ਉਸ ਨਾਲ ਜੋੜੀ ਹੈ।",
     explanationPa: "ਦੋ ਸੁਤੰਤਰ ਗੁਣਾਂ ਨੂੰ ਸੰਯੁਕਤ ਯੋਜਕ ਨਾਲ ਜੋੜਿਆ ਗਿਆ ਹੈ, ਇਸ ਲਈ ਇਹ ਸੰਯੁਕਤ ਵਾਕ ਹੈ।",
   },
   {
     id: "CLS-049",
-    sentencePa: "ਜੇਕਰ ਸਮੇਂ ਸਿਰ ਇਲਾਜ ਨਾ ਮਿਲਦਾ ਤਾਂ ਮਰੀਜ਼ ਦੀ ਜਾਨ ਜਾ ਸਕਦੀ ਸੀ।",
+    sentencePa: "ਜੇਕਰ ਸਮੇਂ ਸਿਰ ਇਲਾਜ ਮਿਲਦਾ ਤਾਂ ਮਰੀਜ਼ ਛੇਤੀ ਠੀਕ ਹੋ ਜਾਂਦਾ।",
     structureType: "ਮਿਸ਼ਰਤ ਵਾਕ",
     functionType: "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "‘ਜੇਕਰ’ ਨਾਲ ਸ਼ਰਤ ਰੱਖੀ ਗਈ ਹੈ। ‘ਛੇਤੀ ਠੀਕ ਹੋ ਜਾਂਦਾ’ ਵਿੱਚ ਉਸ ਦਾ ਨਤੀਜਾ ਹਾਂ ਵਿੱਚ ਦੱਸਿਆ ਗਿਆ ਹੈ।",
     explanationPa: "ਸ਼ਰਤ-ਵਾਚਕ ਅਧੀਨ ਉਪਵਾਕ ਵਾਲਾ ਵਾਕ ਮਿਸ਼ਰਤ ਵਾਕ ਹੁੰਦਾ ਹੈ।",
   },
   {
     id: "CLS-050",
-    sentencePa: "ਸੱਚਾਈ ਦੇ ਮਾਰਗ 'ਤੇ ਚੱਲਣ ਵਾਲੇ ਕਦੇ ਭਟਕਦੇ ਨਹੀਂ ਹਨ।",
+    sentencePa: "ਸੱਚ ਦੇ ਰਾਹ ਉੱਤੇ ਚੱਲਣ ਵਾਲੇ ਕਦੇ ਭਟਕਦੇ ਨਹੀਂ ਹਨ।",
     structureType: "ਸਧਾਰਨ ਵਾਕ",
     functionType: "ਨਾਂਹ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "‘ਕਦੇ ਭਟਕਦੇ ਨਹੀਂ’ ਵਿੱਚ ਭਟਕਣ ਦੀ ਗੱਲ ਸਾਫ਼ ਤੌਰ ’ਤੇ ਨਕਾਰੀ ਹੈ।",
     explanationPa: "ਨਾਂਹ-ਸੂਚਕ ਸ਼ਬਦ 'ਨਹੀਂ' ਸਹਿਤ ਇੱਕੋ ਸਮਾਪਿਕਾ ਕਿਰਿਆ ਵਾਲਾ ਵਾਕ ਸਧਾਰਨ ਨਾਂਹ-ਵਾਚਕ ਵਾਕ ਹੈ।",
   },
   {
   "id": "CLS-051",
   "sentencePa": "ਜੇ ਤੁਸੀਂ ਸਮੇਂ ਸਿਰ ਸਟੇਸ਼ਨ ਪਹੁੰਚਦੇ ਤਾਂ ਗੱਡੀ ਨਾ ਖੁੰਝਦੀ।",
   "structureType": "ਮਿਸ਼ਰਤ ਵਾਕ",
-  "functionType": "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+  "functionType": "ਨਾਂਹ-ਵਾਚਕ ਵਾਕ",
+  functionReasonPa: "‘ਜੇ’ ਵਾਲਾ ਹਿੱਸਾ ਸ਼ਰਤ ਦੱਸਦਾ ਹੈ। ਮੁੱਖ ਹਿੱਸੇ ਵਿੱਚ ‘ਨਾ’ ਗੱਡੀ ਖੁੰਝਣ ਦੀ ਗੱਲ ਨੂੰ ਨਕਾਰਦਾ ਹੈ।",
   "explanationPa": "ਸ਼ਰਤ-ਸੂਚਕ ਅਧੀਨ ਉਪਵਾਕ (ਜੇ...) ਮੁੱਖ ਉਪਵਾਕ ਨਾਲ ਜੁੜਿਆ ਹੈ, ਇਸ ਲਈ ਇਹ ਮਿਸ਼ਰਤ ਵਾਕ ਹੈ।"
 },
   {
@@ -394,6 +446,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
   "sentencePa": "ਵਾਹ! ਪੰਜਾਬ ਦੇ ਖੇਤਾਂ ਦੀ ਹਰਿਆਵਲ ਕਿੰਨੀ ਮਨਮੋਹਕ ਹੈ!",
   "structureType": "ਸਧਾਰਨ ਵਾਕ",
   "functionType": "ਵਿਸਮਈ ਵਾਕ",
+  functionReasonPa: "‘ਵਾਹ!’ ਤੇ ‘ਕਿੰਨੀ ਮਨਮੋਹਕ’ ਹਰਿਆਵਲ ਵੇਖ ਕੇ ਹੋਈ ਖ਼ੁਸ਼ੀ ਦੱਸਦੇ ਹਨ।",
   "explanationPa": "ਹੈਰਾਨੀ ਅਤੇ ਖ਼ੁਸ਼ੀ ਪ੍ਰਗਟਾਉਣ ਵਾਲਾ ਵਿਸਮਿਕ ਵਾਕ ਹੈ ਜਿਸ ਵਿੱਚ ਇੱਕੋ ਸੁਤੰਤਰ ਉਪਵਾਕ ਹੈ।"
 },
   {
@@ -401,6 +454,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
   "sentencePa": "ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੇ ਜੁੱਤੇ ਦਫ਼ਤਰ ਤੋਂ ਬਾਹਰ ਉਤਾਰੋ।",
   "structureType": "ਸਧਾਰਨ ਵਾਕ",
   "functionType": "ਹੁਕਮੀ ਵਾਕ",
+  functionReasonPa: "‘ਕਿਰਪਾ ਕਰਕੇ’ ਨਾਲ ਜੁੱਤੇ ਉਤਾਰਨ ਦੀ ਬੇਨਤੀ ਕੀਤੀ ਹੈ। ‘ਉਤਾਰੋ’ ਇਸ ਦਾ ਕਿਰਿਆ ਰੂਪ ਹੈ।",
   "explanationPa": "ਇਸ ਵਾਕ ਵਿੱਚ ਬੇਨਤੀ/ਹੁਕਮ ਪ੍ਰਗਟਾਇਆ ਗਿਆ ਹੈ, ਇਸ ਲਈ ਇਹ ਹੁਕਮੀ ਵਾਕ ਹੈ।"
 },
   {
@@ -408,6 +462,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
   "sentencePa": "ਨਾ ਤਾਂ ਉਸ ਨੇ ਖ਼ੁਦ ਪੜ੍ਹਾਈ ਕੀਤੀ ਅਤੇ ਨਾ ਹੀ ਦੂਜਿਆਂ ਨੂੰ ਪੜ੍ਹਨ ਦਿੱਤਾ।",
   "structureType": "ਸੰਯੁਕਤ ਵਾਕ",
   "functionType": "ਨਾਂਹ-ਵਾਚਕ ਵਾਕ",
+  functionReasonPa: "‘ਨਾ ਤਾਂ’ ਅਤੇ ‘ਨਾ ਹੀ’ ਨਾਲ ਆਪਣੇ ਪੜ੍ਹਨ ਤੇ ਹੋਰਨਾਂ ਨੂੰ ਪੜ੍ਹਨ ਦੇਣ ਦੀਆਂ ਦੋਵੇਂ ਗੱਲਾਂ ਨਕਾਰੀਆਂ ਹਨ।",
   "explanationPa": "ਦੋ ਸਮਾਨ ਉਪਵਾਕ ਸਮਾਨ ਯੋਜਕ 'ਅਤੇ' ਨਾਲ ਜੁੜੇ ਹਨ ਅਤੇ ਨਾਂਹ-ਪੱਖੀ ਭਾਵ ਪ੍ਰਗਟ ਕਰਦੇ ਹਨ।"
 },
   {
@@ -415,6 +470,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
   "sentencePa": "ਉਸ ਨੇ ਸਖ਼ਤ ਮਿਹਨਤ ਕੀਤੀ ਪਰ ਉਹ ਪਹਿਲਾ ਦਰਜਾ ਪ੍ਰਾਪਤ ਨਾ ਕਰ ਸਕਿਆ।",
   "structureType": "ਸੰਯੁਕਤ ਵਾਕ",
   "functionType": "ਨਾਂਹ-ਵਾਚਕ ਵਾਕ",
+  functionReasonPa: "‘ਪਹਿਲਾ ਦਰਜਾ ਪ੍ਰਾਪਤ ਨਾ ਕਰ ਸਕਿਆ’ ਤੋਂ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਚਾਹਿਆ ਨਤੀਜਾ ਨਹੀਂ ਮਿਲਿਆ।",
   "explanationPa": "ਵਿਰੋਧ-ਸੂਚਕ ਸਮਾਨ ਯੋਜਕ 'ਪਰ' ਨਾਲ ਜੁੜੇ ਹੋਣ ਕਰਕੇ ਇਹ ਸੰਯੁਕਤ ਵਾਕ ਹੈ।"
 },
   {
@@ -422,6 +478,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
   "sentencePa": "ਜੋ ਮਨੁੱਖ ਸੱਚ ਬੋਲਦਾ ਹੈ, ਉਸ ਦਾ ਸਾਰੇ ਆਦਰ ਕਰਦੇ ਹਨ।",
   "structureType": "ਮਿਸ਼ਰਤ ਵਾਕ",
   "functionType": "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+  functionReasonPa: "‘ਸਾਰੇ ਆਦਰ ਕਰਦੇ ਹਨ’ ਵਿੱਚ ਸੱਚ ਬੋਲਣ ਵਾਲੇ ਨੂੰ ਮਿਲਦੇ ਸਤਿਕਾਰ ਦੀ ਗੱਲ ਹੈ।",
   "explanationPa": "ਸੰਬੰਧਵਾਚਕ ਅਧੀਨ ਉਪਵਾਕ (ਜੋ...) ਮੁੱਖ ਉਪਵਾਕ ਉੱਤੇ ਨਿਰਭਰ ਹੈ, ਇਸ ਲਈ ਇਹ ਮਿਸ਼ਰਤ ਵਾਕ ਹੈ।"
 },
   {
@@ -429,6 +486,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
   "sentencePa": "ਕੀ ਅੱਜ ਸ਼ਾਮ ਨੂੰ ਮੀਂਹ ਪੈਣ ਦੀ ਕੋਈ ਸੰਭਾਵਨਾ ਹੈ?",
   "structureType": "ਸਧਾਰਨ ਵਾਕ",
   "functionType": "ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ",
+  functionReasonPa: "ਅੱਜ ਸ਼ਾਮ ਨੂੰ ਮੀਂਹ ਪੈਣ ਦੀ ਸੰਭਾਵਨਾ ਬਾਰੇ ਪੁੱਛਿਆ ਗਿਆ ਹੈ।",
   "explanationPa": "ਇਸ ਵਾਕ ਵਿੱਚ ਪੁੱਛ-ਗਿੱਛ ਕੀਤੀ ਗਈ ਹੈ, ਇਸ ਲਈ ਇਹ ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਸਧਾਰਨ ਵਾਕ ਹੈ।"
 },
   {
@@ -436,6 +494,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
   "sentencePa": "ਸਦਾ ਆਪਣੇ ਮਾਤਾ-ਪਿਤਾ ਅਤੇ ਅਧਿਆਪਕਾਂ ਦਾ ਸਤਿਕਾਰ ਕਰੋ।",
   "structureType": "ਸਧਾਰਨ ਵਾਕ",
   "functionType": "ਹੁਕਮੀ ਵਾਕ",
+  functionReasonPa: "‘ਸਤਿਕਾਰ ਕਰੋ’ ਮਾਤਾ-ਪਿਤਾ ਤੇ ਅਧਿਆਪਕਾਂ ਦਾ ਆਦਰ ਕਰਨ ਦੀ ਸਿੱਖਿਆ ਦਿੰਦਾ ਹੈ।",
   "explanationPa": "ਨੈਤਿਕ ਸਿੱਖਿਆ ਅਤੇ ਆਦੇਸ਼ ਪ੍ਰਗਟਾਉਣ ਵਾਲਾ ਹੁਕਮੀ ਵਾਕ ਹੈ।"
 },
   {
@@ -443,6 +502,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
   "sentencePa": "ਹਾਏ! ਗ਼ਰੀਬ ਮਜ਼ਦੂਰ ਦਾ ਸਾਰਾ ਆਲ੍ਹਣਾ ਹੀ ਉੱਜੜ ਗਿਆ!",
   "structureType": "ਸਧਾਰਨ ਵਾਕ",
   "functionType": "ਵਿਸਮਈ ਵਾਕ",
+  functionReasonPa: "‘ਹਾਏ!’ ਮਜ਼ਦੂਰ ਦਾ ਘਰ ਉੱਜੜਨ ਉੱਤੇ ਅਫ਼ਸੋਸ ਦੱਸਦਾ ਹੈ।",
   "explanationPa": "ਸ਼ੋਕ ਅਤੇ ਅਫ਼ਸੋਸ ਦਾ ਭਾਵ ਪ੍ਰਗਟ ਕਰਨ ਕਰਕੇ ਇਹ ਵਿਸਮਈ ਵਾਕ ਹੈ।"
 },
   {
@@ -450,6 +510,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
   "sentencePa": "ਜਿਉਂ ਹੀ ਅਧਿਆਪਕ ਜਮਾਤ ਵਿੱਚ ਆਏ, ਸਾਰੇ ਵਿਦਿਆਰਥੀ ਖੜ੍ਹੇ ਹੋ ਗਏ।",
   "structureType": "ਮਿਸ਼ਰਤ ਵਾਕ",
   "functionType": "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+  functionReasonPa: "‘ਖੜ੍ਹੇ ਹੋ ਗਏ’ ਨਾਲ ਦੱਸਿਆ ਹੈ ਕਿ ਅਧਿਆਪਕ ਦੇ ਆਉਣ ਉੱਤੇ ਵਿਦਿਆਰਥੀਆਂ ਨੇ ਕੀ ਕੀਤਾ।",
   "explanationPa": "ਕਾਰਜ-ਸੂਚਕ ਅਧੀਨ ਯੋਜਕ 'ਜਿਉਂ ਹੀ...ਤਿਉਂ ਹੀ' ਨਾਲ ਜੁੜਿਆ ਮਿਸ਼ਰਤ ਵਾਕ ਹੈ।"
 }
 ,
@@ -458,6 +519,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     "sentencePa": "ਬੱਦਲ ਗਰਜੇ ਅਤੇ ਮੋਹਲੇਧਾਰ ਮੀਂਹ ਪੈਣ ਲੱਗਾ।",
     "structureType": "ਸੰਯੁਕਤ ਵਾਕ",
     "functionType": "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "ਬੱਦਲਾਂ ਦੇ ਗਰਜਣ ਤੇ ਮੀਂਹ ਸ਼ੁਰੂ ਹੋਣ ਦੀਆਂ ਘਟਨਾਵਾਂ ਦੱਸੀਆਂ ਹਨ।",
     "explanationPa": "ਦੋ ਸੁਤੰਤਰ ਉਪਵਾਕ ਸਮਾਨ ਯੋਜਕ 'ਅਤੇ' ਨਾਲ ਜੁੜੇ ਹਨ, ਇਸ ਲਈ ਇਹ ਸੰਯੁਕਤ ਵਾਕ ਹੈ।"
   },
   {
@@ -465,6 +527,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     "sentencePa": "ਜੇਕਰ ਤੁਸੀਂ ਸਮੇਂ ਸਿਰ ਮਿਹਨਤ ਕਰਦੇ ਤਾਂ ਅੱਜ ਪਛਤਾਉਣਾ ਨਾ ਪੈਂਦਾ।",
     "structureType": "ਮਿਸ਼ਰਤ ਵਾਕ",
     "functionType": "ਨਾਂਹ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "‘ਪਛਤਾਉਣਾ ਨਾ ਪੈਂਦਾ’ ਵਿੱਚ ਪਛਤਾਉਣ ਦੀ ਲੋੜ ਨਕਾਰੀ ਹੈ। ‘ਜੇਕਰ’ ਸ਼ਰਤ ਦੱਸਦਾ ਹੈ।",
     "explanationPa": "ਸ਼ਰਤ-ਸੂਚਕ ਅਧੀਨ ਯੋਜਕ 'ਜੇਕਰ...ਤਾਂ' ਨਾਲ ਜੁੜਿਆ ਮਿਸ਼ਰਤ ਵਾਕ ਹੈ।"
   },
   {
@@ -472,6 +535,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     "sentencePa": "ਕੀ ਕਿਸੇ ਨੇ ਮੇਰੀ ਗੁਆਚੀ ਹੋਈ ਕਲਮ ਦੇਖੀ ਹੈ?",
     "structureType": "ਸਧਾਰਨ ਵਾਕ",
     "functionType": "ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "ਬੋਲਣ ਵਾਲਾ ਪੁੱਛਦਾ ਹੈ ਕਿ ਕਿਸੇ ਨੇ ਉਸ ਦੀ ਕਲਮ ਵੇਖੀ ਹੈ ਜਾਂ ਨਹੀਂ।",
     "explanationPa": "ਇਸ ਵਾਕ ਵਿੱਚ ਪੁੱਛ-ਗਿੱਛ ਕੀਤੀ ਗਈ ਹੈ, ਇਸ ਲਈ ਇਹ ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ ਹੈ।"
   },
   {
@@ -479,6 +543,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     "sentencePa": "ਆਪਣੇ ਤੋਂ ਵੱਡਿਆਂ ਦੀ ਗੱਲ ਹਮੇਸ਼ਾ ਧਿਆਨ ਨਾਲ ਸੁਣੋ।",
     "structureType": "ਸਧਾਰਨ ਵਾਕ",
     "functionType": "ਹੁਕਮੀ ਵਾਕ",
+    functionReasonPa: "‘ਧਿਆਨ ਨਾਲ ਸੁਣੋ’ ਵੱਡਿਆਂ ਦੀ ਗੱਲ ਸੁਣਨ ਦੀ ਸਲਾਹ ਹੈ।",
     "explanationPa": "ਆਦਰ ਅਤੇ ਉਪਦੇਸ਼ ਦਾ ਪ੍ਰਗਟਾਵਾ ਹੋਣ ਕਰਕੇ ਇਹ ਹੁਕਮੀ ਵਾਕ ਹੈ।"
   },
   {
@@ -486,6 +551,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     "sentencePa": "ਸ਼ਾਬਾਸ਼! ਤੁਸੀਂ ਖੇਡਾਂ ਵਿੱਚ ਸਕੂਲ ਦਾ ਨਾਂ ਰੌਸ਼ਨ ਕੀਤਾ ਹੈ।",
     "structureType": "ਸਧਾਰਨ ਵਾਕ",
     "functionType": "ਵਿਸਮਈ ਵਾਕ",
+    functionReasonPa: "‘ਸ਼ਾਬਾਸ਼!’ ਨਾਲ ਖਿਡਾਰੀਆਂ ਦੀ ਪ੍ਰਾਪਤੀ ਦੀ ਪ੍ਰਸ਼ੰਸਾ ਹੋਈ ਹੈ।",
     "explanationPa": "ਪ੍ਰਸੰਨਤਾ ਅਤੇ ਉਤਸ਼ਾਹ ਦਾ ਪ੍ਰਗਟਾਵਾ ਹੋਣ ਕਰਕੇ ਇਹ ਵਿਸਮਈ ਵਾਕ ਹੈ।"
   },
   {
@@ -493,6 +559,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     "sentencePa": "ਡਾਕਟਰ ਨੇ ਮਰੀਜ਼ ਦੀ ਜਾਂਚ ਕੀਤੀ ਅਤੇ ਉਸ ਨੂੰ ਲੋੜੀਂਦੀ ਦਵਾਈ ਦਿੱਤੀ।",
     "structureType": "ਸੰਯੁਕਤ ਵਾਕ",
     "functionType": "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "ਜਾਂਚ ਕਰਨ ਅਤੇ ਦਵਾਈ ਦੇਣ ਦੇ ਦੋਵੇਂ ਕੰਮ ਡਾਕਟਰ ਨੇ ਕੀਤੇ ਹਨ।",
     "explanationPa": "ਸਮਾਨ ਯੋਜਕ 'ਅਤੇ' ਨਾਲ ਜੁੜੇ ਦੋ ਕਾਰਜ ਹੋਣ ਕਾਰਨ ਇਹ ਸੰਯੁਕਤ ਵਾਕ ਹੈ।"
   },
   {
@@ -500,6 +567,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     "sentencePa": "ਜਿਹੜਾ ਵਿਅਕਤੀ ਸੱਚ ਬੋਲਦਾ ਹੈ, ਉਹ ਕਦੇ ਕਿਸੇ ਤੋਂ ਨਹੀਂ ਡਰਦਾ।",
     "structureType": "ਮਿਸ਼ਰਤ ਵਾਕ",
     "functionType": "ਨਾਂਹ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "‘ਕਦੇ ਕਿਸੇ ਤੋਂ ਨਹੀਂ ਡਰਦਾ’ ਡਰਨ ਦੀ ਗੱਲ ਤੋਂ ਇਨਕਾਰ ਹੈ।",
     "explanationPa": "ਸੰਬੰਧਵਾਚੀ ਅਧੀਨ ਉਪਵਾਕ 'ਜਿਹੜਾ...ਉਹ' ਵਾਲਾ ਮਿਸ਼ਰਤ ਵਾਕ ਹੈ।"
   },
   {
@@ -507,6 +575,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     "sentencePa": "ਉਹ ਪੜ੍ਹਾਈ ਵਿੱਚ ਹੁਸ਼ਿਆਰ ਹੈ ਪਰ ਖੇਡਾਂ ਵਿੱਚ ਰੁਚੀ ਨਹੀਂ ਲੈਂਦਾ।",
     "structureType": "ਸੰਯੁਕਤ ਵਾਕ",
     "functionType": "ਨਾਂਹ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "ਹੁਸ਼ਿਆਰੀ ਬਾਰੇ ਗੱਲ ਹਾਂ ਵਿੱਚ ਹੈ ਪਰ ‘ਰੁਚੀ ਨਹੀਂ ਲੈਂਦਾ’ ਖੇਡਾਂ ਵਿੱਚ ਦਿਲਚਸਪੀ ਨੂੰ ਨਕਾਰਦਾ ਹੈ।",
     "explanationPa": "ਵਿਰੋਧ-ਸੂਚਕ ਸਮਾਨ ਯੋਜਕ 'ਪਰ' ਨਾਲ ਜੁੜਿਆ ਸੰਯੁਕਤ ਵਾਕ ਹੈ।"
   },
   {
@@ -514,6 +583,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     "sentencePa": "ਜਦੋਂ ਹੀ ਮਾਲੀ ਨੇ ਪੌਦਿਆਂ ਨੂੰ ਪਾਣੀ ਦਿੱਤਾ, ਫੁੱਲ ਖਿੜ ਉੱਠੇ।",
     "structureType": "ਮਿਸ਼ਰਤ ਵਾਕ",
     "functionType": "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "ਪਾਣੀ ਦੇਣ ਮਗਰੋਂ ਫੁੱਲ ਖਿੜਨ ਦਾ ਨਤੀਜਾ ਦੱਸਿਆ ਹੈ।",
     "explanationPa": "ਕਾਲ-ਸੂਚਕ ਅਧੀਨ ਯੋਜਕ ਨਾਲ ਜੁੜਿਆ ਮਿਸ਼ਰਤ ਵਾਕ ਹੈ।"
   },
   {
@@ -521,6 +591,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     "sentencePa": "ਕੀ ਤੁਸੀਂ ਸ਼ਾਮ ਦੀ ਵਿਸ਼ੇਸ਼ ਸਭਾ ਵਿੱਚ ਭਾਗ ਲੈਣ ਆ ਰਹੇ ਹੋ?",
     "structureType": "ਸਧਾਰਨ ਵਾਕ",
     "functionType": "ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "ਸੁਣਨ ਵਾਲੇ ਤੋਂ ਸਭਾ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਣ ਬਾਰੇ ਪੁੱਛਿਆ ਗਿਆ ਹੈ।",
     "explanationPa": "ਸਿੱਧਾ ਸਵਾਲ ਪੁੱਛਣ ਵਾਲਾ ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ ਹੈ।"
   },
   {
@@ -528,13 +599,15 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     "sentencePa": "ਬੱਚਿਓ! ਕਦੇ ਕਿਸੇ ਬੇਜ਼ੁਬਾਨ ਜੀਵ ਨੂੰ ਤੰਗ ਨਾ ਕਰੋ।",
     "structureType": "ਸਧਾਰਨ ਵਾਕ",
     "functionType": "ਹੁਕਮੀ ਵਾਕ",
+    functionReasonPa: "‘ਤੰਗ ਨਾ ਕਰੋ’ ਨਾਲ ਬੱਚਿਆਂ ਨੂੰ ਜੀਵਾਂ ਨੂੰ ਤੰਗ ਕਰਨ ਤੋਂ ਰੋਕਿਆ ਹੈ। ਇਹ ਸਿੱਧੀ ਹਦਾਇਤ ਹੈ।",
     "explanationPa": "ਮਨਾਹੀ ਅਤੇ ਨਸੀਹਤ ਵਾਲਾ ਹੁਕਮੀ ਵਾਕ ਹੈ।"
   },
   {
     "id": "CLS-072",
-    "sentencePa": "ਓਹੋ! ਸਾਡੀ ਰੇਲਗੱਡੀ ਸਮੇਂ ਸਿਰ ਨਾ ਪਹੁੰਚਣ ਕਾਰਨ ਛੁੱਟ ਗਈ।",
+    "sentencePa": "ਓਹੋ! ਸਾਡੇ ਦੇਰ ਨਾਲ ਪਹੁੰਚਣ ਕਰਕੇ ਰੇਲਗੱਡੀ ਛੁੱਟ ਗਈ!",
     "structureType": "ਸਧਾਰਨ ਵਾਕ",
     "functionType": "ਵਿਸਮਈ ਵਾਕ",
+    functionReasonPa: "‘ਓਹੋ!’ ਬੋਲਣ ਵਾਲੇ ਦਾ ਅਫ਼ਸੋਸ ਦੱਸਦਾ ਹੈ। ਦੇਰ ਨਾਲ ਪਹੁੰਚਣਾ ਉਸ ਦਾ ਕਾਰਨ ਹੈ।",
     "explanationPa": "ਅਫ਼ਸੋਸ ਅਤੇ ਖੇਦ ਪ੍ਰਗਟ ਕਰਨ ਵਾਲਾ ਵਿਸਮਈ ਵਾਕ ਹੈ।"
   },
   {
@@ -542,6 +615,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     "sentencePa": "ਮਜ਼ਦੂਰਾਂ ਨੇ ਦਿਨ ਭਰ ਕੰਮ ਕੀਤਾ ਪਰ ਉਨ੍ਹਾਂ ਨੂੰ ਪੂਰੀ ਮਜ਼ਦੂਰੀ ਨਾ ਮਿਲੀ।",
     "structureType": "ਸੰਯੁਕਤ ਵਾਕ",
     "functionType": "ਨਾਂਹ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "‘ਪੂਰੀ ਮਜ਼ਦੂਰੀ ਨਾ ਮਿਲੀ’ ਕੰਮ ਦੇ ਬਦਲੇ ਪੂਰਾ ਮਿਹਨਤਾਨਾ ਮਿਲਣ ਦੀ ਗੱਲ ਨਕਾਰਦਾ ਹੈ।",
     "explanationPa": "ਸਮਾਨ ਯੋਜਕ 'ਪਰ' ਨਾਲ ਦੋ ਸੁਤੰਤਰ ਵਾਕ ਜੁੜੇ ਹਨ।"
   },
   {
@@ -549,6 +623,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     "sentencePa": "ਅਧਿਆਪਕ ਨੇ ਕਿਹਾ ਕਿ ਇਮਾਨਦਾਰੀ ਸਭ ਤੋਂ ਉੱਤਮ ਗੁਣ ਹੈ।",
     "structureType": "ਮਿਸ਼ਰਤ ਵਾਕ",
     "functionType": "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "‘ਅਧਿਆਪਕ ਨੇ ਕਿਹਾ’ ਰਾਹੀਂ ਅਧਿਆਪਕ ਦੀ ਰਾਇ ਦੱਸੀ ਹੈ।",
     "explanationPa": "'ਕਿ' ਯੋਜਕ ਨਾਲ ਕਰਮ-ਅਧੀਨ ਉਪਵਾਕ ਜੁੜਿਆ ਹੋਣ ਕਰਕੇ ਮਿਸ਼ਰਤ ਵਾਕ ਹੈ।"
   },
   {
@@ -556,6 +631,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     "sentencePa": "ਰਾਤ ਦੇ ਹਨੇਰੇ ਵਿੱਚ ਅਣਗਿਣਤ ਤਾਰੇ ਚਮਕ ਰਹੇ ਸਨ।",
     "structureType": "ਸਧਾਰਨ ਵਾਕ",
     "functionType": "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "‘ਚਮਕ ਰਹੇ ਸਨ’ ਰਾਤ ਵੇਲੇ ਤਾਰਿਆਂ ਦੀ ਹਾਲਤ ਦੱਸਦਾ ਹੈ।",
     "explanationPa": "ਇੱਕੋ ਮੁੱਖ ਕਿਰਿਆ ਵਾਲਾ ਇਕਹਿਰਾ ਸਧਾਰਨ ਵਾਕ ਹੈ।"
   },
   {
@@ -563,6 +639,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     "sentencePa": "ਨਾ ਤਾਂ ਉਸ ਨੇ ਖ਼ੁਦ ਚਾਹ ਪੀਤੀ ਅਤੇ ਨਾ ਹੀ ਮਹਿਮਾਨਾਂ ਨੂੰ ਪੁੱਛਿਆ।",
     "structureType": "ਸੰਯੁਕਤ ਵਾਕ",
     "functionType": "ਨਾਂਹ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "‘ਨਾ ਤਾਂ’ ਤੇ ‘ਨਾ ਹੀ’ ਦੱਸਦੇ ਹਨ ਕਿ ਉਸ ਨੇ ਚਾਹ ਪੀਤੀ ਵੀ ਨਹੀਂ ਤੇ ਮਹਿਮਾਨਾਂ ਨੂੰ ਪੁੱਛਿਆ ਵੀ ਨਹੀਂ।",
     "explanationPa": "ਵਿਕਲਪੀ ਸਮਾਨ ਯੋਜਕ ਨਾਲ ਜੁੜਿਆ ਸੰਯੁਕਤ ਵਾਕ ਹੈ।"
   },
   {
@@ -570,6 +647,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     "sentencePa": "ਜਿੱਥੇ ਚਾਹ ਹੁੰਦੀ ਹੈ, ਉੱਥੇ ਹੀ ਸਫ਼ਲਤਾ ਦਾ ਰਾਹ ਨਿਕਲਦਾ ਹੈ।",
     "structureType": "ਮਿਸ਼ਰਤ ਵਾਕ",
     "functionType": "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "‘ਰਾਹ ਨਿਕਲਦਾ ਹੈ’ ਨਾਲ ਸਫ਼ਲਤਾ ਦਾ ਰਸਤਾ ਮਿਲਣ ਦੀ ਗੱਲ ਕਹੀ ਹੈ।",
     "explanationPa": "ਸਥਾਨ-ਸੂਚਕ ਅਧੀਨ ਉਪਵਾਕ ਵਾਲਾ ਮਿਸ਼ਰਤ ਵਾਕ ਹੈ।"
   },
   {
@@ -577,6 +655,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     "sentencePa": "ਕੀ ਤੁਸੀਂ ਅੱਜ ਦੀ ਮੁੱਖ ਖ਼ਬਰ ਅਖ਼ਬਾਰ ਵਿੱਚ ਪੜ੍ਹੀ ਹੈ?",
     "structureType": "ਸਧਾਰਨ ਵਾਕ",
     "functionType": "ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "ਅਖ਼ਬਾਰ ਵਿੱਚ ਖ਼ਬਰ ਪੜ੍ਹੀ ਹੈ ਜਾਂ ਨਹੀਂ, ਇਸ ਦਾ ਜਵਾਬ ਮੰਗਿਆ ਹੈ।",
     "explanationPa": "ਪੜਤਾਲੀਆ ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ ਹੈ।"
   },
   {
@@ -584,6 +663,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     "sentencePa": "ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੀ ਵਾਰੀ ਦੀ ਉਡੀਕ ਕਰੋ।",
     "structureType": "ਸਧਾਰਨ ਵਾਕ",
     "functionType": "ਹੁਕਮੀ ਵਾਕ",
+    functionReasonPa: "‘ਉਡੀਕ ਕਰੋ’ ਨਾਲ ਆਪਣੀ ਵਾਰੀ ਦੀ ਉਡੀਕ ਕਰਨ ਦੀ ਬੇਨਤੀ ਕੀਤੀ ਹੈ।",
     "explanationPa": "ਨਿਮਰਤਾ ਸਹਿਤ ਬੇਨਤੀ ਕਰਨ ਵਾਲਾ ਹੁਕਮੀ ਵਾਕ ਹੈ।"
   },
   {
@@ -591,6 +671,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     "sentencePa": "ਵਾਹ-ਵਾਹ! ਕਵੀ ਦਰਬਾਰ ਵਿੱਚ ਕਿੰਨਾ ਰੰਗ ਬੱਝਿਆ ਹੈ!",
     "structureType": "ਸਧਾਰਨ ਵਾਕ",
     "functionType": "ਵਿਸਮਈ ਵਾਕ",
+    functionReasonPa: "‘ਵਾਹ-ਵਾਹ!’ ਕਵੀ ਦਰਬਾਰ ਦਾ ਆਨੰਦ ਮਾਣਨ ਵਾਲੇ ਦੀ ਖ਼ੁਸ਼ੀ ਦੱਸਦਾ ਹੈ।",
     "explanationPa": "ਅਨੰਦ ਅਤੇ ਹੈਰਾਨੀ ਪ੍ਰਗਟਾਉਣ ਵਾਲਾ ਵਿਸਮਈ ਵਾਕ ਹੈ।"
   },
   {
@@ -598,6 +679,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     "sentencePa": "ਸਵੇਰ ਵੇਲੇ ਠੰਢੀ ਹਵਾ ਚੱਲ ਰਹੀ ਸੀ ਅਤੇ ਪੰਛੀ ਗਾ ਰਹੇ ਸਨ।",
     "structureType": "ਸੰਯੁਕਤ ਵਾਕ",
     "functionType": "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "ਠੰਢੀ ਹਵਾ ਚੱਲਣ ਤੇ ਪੰਛੀਆਂ ਦੇ ਗਾਉਣ ਦਾ ਵੇਰਵਾ ਹੈ।",
     "explanationPa": "ਸਮਾਨ ਯੋਜਕ 'ਅਤੇ' ਨਾਲ ਜੁੜਿਆ ਸੰਯੁਕਤ ਵਾਕ ਹੈ।"
   },
   {
@@ -605,6 +687,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     "sentencePa": "ਜਿਉਂ ਹੀ ਮੁੱਖ ਮਹਿਮਾਨ ਪਹੁੰਚੇ, ਸਾਰਿਆਂ ਨੇ ਤਾਲੀਆਂ ਵਜਾਈਆਂ।",
     "structureType": "ਮਿਸ਼ਰਤ ਵਾਕ",
     "functionType": "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "ਮੁੱਖ ਮਹਿਮਾਨ ਦੇ ਪਹੁੰਚਣ ਉੱਤੇ ਸਾਰਿਆਂ ਵੱਲੋਂ ਤਾਲੀਆਂ ਵਜਾਉਣ ਦੀ ਘਟਨਾ ਦੱਸੀ ਹੈ।",
     "explanationPa": "ਅਧੀਨ ਯੋਜਕ ਨਾਲ ਜੁੜਿਆ ਮਿਸ਼ਰਤ ਵਾਕ ਹੈ।"
   },
   {
@@ -612,6 +695,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     "sentencePa": "ਕਦੇ ਕਿਸੇ ਲੋੜਵੰਦ ਦਾ ਹੱਕ ਨਾ ਮਾਰੋ।",
     "structureType": "ਸਧਾਰਨ ਵਾਕ",
     "functionType": "ਹੁਕਮੀ ਵਾਕ",
+    functionReasonPa: "‘ਹੱਕ ਨਾ ਮਾਰੋ’ ਨਾਲ ਹੋਰਨਾਂ ਦਾ ਹੱਕ ਖੋਹਣ ਤੋਂ ਰੋਕਿਆ ਹੈ। ਇਹ ਨਸੀਹਤ ਹੈ।",
     "explanationPa": "ਸਦਾਚਾਰਕ ਨਸੀਹਤ ਵਾਲਾ ਹੁਕਮੀ ਵਾਕ ਹੈ।"
   },
   {
@@ -619,6 +703,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     "sentencePa": "ਹਾਏ! ਹਾਦਸੇ ਵਿੱਚ ਗ਼ਰੀਬ ਦਾ ਬਹੁਤ ਨੁਕਸਾਨ ਹੋ ਗਿਆ।",
     "structureType": "ਸਧਾਰਨ ਵਾਕ",
     "functionType": "ਵਿਸਮਈ ਵਾਕ",
+    functionReasonPa: "‘ਹਾਏ!’ ਨੁਕਸਾਨ ਸੁਣ ਕੇ ਹੋਏ ਦੁੱਖ ਅਤੇ ਹਮਦਰਦੀ ਦਾ ਪ੍ਰਗਟਾਵਾ ਹੈ।",
     "explanationPa": "ਦੁੱਖ ਅਤੇ ਹਮਦਰਦੀ ਦਰਸਾਉਂਦਾ ਵਿਸਮਈ ਵਾਕ ਹੈ।"
   },
   {
@@ -626,6 +711,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     "sentencePa": "ਉਸ ਨੇ ਸਖ਼ਤ ਕੋਸ਼ਿਸ਼ ਕੀਤੀ ਪਰ ਸਫ਼ਲਤਾ ਹੱਥ ਨਾ ਲੱਗੀ।",
     "structureType": "ਸੰਯੁਕਤ ਵਾਕ",
     "functionType": "ਨਾਂਹ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "‘ਹੱਥ ਨਾ ਲੱਗੀ’ ਦਾ ਭਾਵ ਹੈ ਕਿ ਕੋਸ਼ਿਸ਼ ਦੇ ਬਾਵਜੂਦ ਸਫ਼ਲਤਾ ਨਹੀਂ ਮਿਲੀ।",
     "explanationPa": "ਸਮਾਨ ਯੋਜਕ 'ਪਰ' ਨਾਲ ਦੋ ਉਪਵਾਕ ਜੁੜੇ ਹਨ।"
   },
   {
@@ -633,6 +719,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     "sentencePa": "ਜਿਹੜੇ ਮਨੁੱਖ ਸੰਤੋਖੀ ਹੁੰਦੇ ਹਨ, ਉਹ ਹਮੇਸ਼ਾ ਖ਼ੁਸ਼ ਰਹਿੰਦੇ ਹਨ।",
     "structureType": "ਮਿਸ਼ਰਤ ਵਾਕ",
     "functionType": "ਹਾਂ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "‘ਖ਼ੁਸ਼ ਰਹਿੰਦੇ ਹਨ’ ਸੰਤੋਖੀ ਲੋਕਾਂ ਦੇ ਸੁਭਾਅ ਬਾਰੇ ਦੱਸਦਾ ਹੈ।",
     "explanationPa": "ਵਿਸ਼ੇਸ਼ਣੀ ਅਧੀਨ ਉਪਵਾਕ ਵਾਲਾ ਮਿਸ਼ਰਤ ਵਾਕ ਹੈ।"
   },
   {
@@ -640,6 +727,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     "sentencePa": "ਤੁਹਾਡੇ ਪਿਤਾ ਜੀ ਕਿਸ ਸਰਕਾਰੀ ਮਹਿਕਮੇ ਵਿੱਚ ਕੰਮ ਕਰਦੇ ਹਨ?",
     "structureType": "ਸਧਾਰਨ ਵਾਕ",
     "functionType": "ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ",
+    functionReasonPa: "‘ਕਿਸ ਸਰਕਾਰੀ ਮਹਿਕਮੇ’ ਨਾਲ ਵਿਭਾਗ ਦਾ ਨਾਂ ਪੁੱਛਿਆ ਗਿਆ ਹੈ।",
     "explanationPa": "ਜਾਣਕਾਰੀ ਹਾਸਲ ਕਰਨ ਵਾਲਾ ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ ਹੈ।"
   },
   {
@@ -647,6 +735,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     "sentencePa": "ਸਵੇਰੇ ਜਲਦੀ ਉੱਠੋ ਅਤੇ ਕਸਰਤ ਕਰੋ।",
     "structureType": "ਸੰਯੁਕਤ ਵਾਕ",
     "functionType": "ਹੁਕਮੀ ਵਾਕ",
+    functionReasonPa: "‘ਉੱਠੋ’ ਤੇ ‘ਕਸਰਤ ਕਰੋ’ ਸਵੇਰ ਦੀਆਂ ਦੋ ਹਦਾਇਤਾਂ ਹਨ।",
     "explanationPa": "ਸਿਹਤ ਸੰਬੰਧੀ ਉਪਦੇਸ਼ ਵਾਲਾ ਹੁਕਮੀ ਸੰਯੁਕਤ ਵਾਕ ਹੈ।"
   },
   {
@@ -654,6 +743,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     "sentencePa": "ਬੱਲੇ! ਸਾਡੇ ਵਿਦਿਆਰਥੀਆਂ ਨੇ ਸੂਬਾ ਪੱਧਰੀ ਮੁਕਾਬਲਾ ਜਿੱਤ ਲਿਆ!",
     "structureType": "ਸਧਾਰਨ ਵਾਕ",
     "functionType": "ਵਿਸਮਈ ਵਾਕ",
+    functionReasonPa: "‘ਬੱਲੇ!’ ਨਾਲ ਵਿਦਿਆਰਥੀਆਂ ਦੀ ਜਿੱਤ ਦੀ ਖ਼ੁਸ਼ੀ ਜ਼ਾਹਰ ਕੀਤੀ ਹੈ।",
     "explanationPa": "ਉਤਸ਼ਾਹ ਅਤੇ ਜਿੱਤ ਦੀ ਖ਼ੁਸ਼ੀ ਪ੍ਰਗਟਾਉਣ ਵਾਲਾ ਵਿਸਮਈ ਵਾਕ ਹੈ।"
   }
 ];
@@ -1557,14 +1647,14 @@ export const CP013_CORRECTION_ITEMS: readonly SentenceCorrectionItem[] = [
   {
     id: "COR-008",
     incorrectSentence: "ਮਰੀਜ਼ ਨੇ ਇੱਕ ਗਰਮ ਕੱਪ ਦੁੱਧ ਦਾ ਪੀਤਾ।",
-    correctSentence: "ਮਰੀਜ਼ ਨੇ ਦੁੱਧ ਦਾ ਇੱਕ ਗਰਮ ਕੱਪ ਪੀਤਾ।",
+    correctSentence: "ਮਰੀਜ਼ ਨੇ ਇੱਕ ਕੱਪ ਗਰਮ ਦੁੱਧ ਪੀਤਾ।",
     errorType: "ਸ਼ਬਦ-ਤਰਤੀਬ ਦੀ ਅਸ਼ੁੱਧੀ",
     distractors: [
       "ਮਰੀਜ਼ ਨੇ ਕੱਪ ਗਰਮ ਦੁੱਧ ਦਾ ਇੱਕ ਪੀਤਾ।",
-      "ਮਰੀਜ਼ ਨੇ ਇੱਕ ਕੱਪ ਦੁੱਧ ਗਰਮ ਪੀਤਾ।",
+      "ਮਰੀਜ਼ ਨੇ ਗਰਮ ਦਾ ਇੱਕ ਦੁੱਧ ਕੱਪ ਪੀਤਾ।",
       "ਮਰੀਜ਼ ਨੇ ਗਰਮ ਦੁੱਧ ਕੱਪ ਦਾ ਪੀਤਾ।",
     ],
-    explanationPa: "ਗਰਮ ਦੁੱਧ ਦਾ ਕੱਪ ਹੈ, ਨਾ ਕਿ ਖ਼ਾਲੀ ਕੱਪ ਗਰਮ ਹੈ। ਸ਼ੁੱਧ ਤਰਤੀਬ 'ਦੁੱਧ ਦਾ ਇੱਕ ਗਰਮ ਕੱਪ' ਹੈ।",
+    explanationPa: "‘ਇੱਕ ਕੱਪ’ ਮਾਤਰਾ ਦੱਸਦਾ ਹੈ। ‘ਗਰਮ’ ਦੁੱਧ ਦਾ ਗੁਣ ਹੈ, ਇਸ ਲਈ ‘ਇੱਕ ਕੱਪ ਗਰਮ ਦੁੱਧ’ ਲਿਖਦੇ ਹਾਂ।",
   },
   {
     id: "COR-009",
@@ -1837,7 +1927,7 @@ export const CP013_CORRECTION_ITEMS: readonly SentenceCorrectionItem[] = [
     errorType: "ਵਿਸ਼ੇਸ਼ਣ ਪਦ-ਕ੍ਰਮ ਦੀ ਅਸ਼ੁੱਧੀ",
     distractors: [
       "ਮੈਨੂੰ ਗਰਮ ਇੱਕ ਕੱਪ ਚਾਹ ਦਿਓ।",
-      "ਮੈਨੂੰ ਇੱਕ ਕੱਪ ਚਾਹ ਗਰਮ ਦਿਓ।",
+      "ਮੈਨੂੰ ਇੱਕ ਚਾਹ ਕੱਪ ਦਾ ਗਰਮ ਦਿਓ।",
       "ਇੱਕ ਗਰਮ ਕੱਪ ਮੈਨੂੰ ਚਾਹ ਦਿਓ।",
     ],
     explanationPa: "'ਗਰਮ' ਵਿਸ਼ੇਸ਼ਣ ਚਾਹ ਦਾ ਗੁਣ ਹੈ, ਕੱਪ ਦਾ ਨਹੀਂ, ਇਸ ਲਈ 'ਗਰਮ ਚਾਹ' ਸ਼ੁੱਧ ਹੈ।",

@@ -112,7 +112,8 @@ for(const family of CP009_FAMILIES){
  if(family.familyId==="F03")assert.equal(firstCoverage.size,208,"F03 must reach all synonym and antonym authorities");
  if(family.familyId==="F04")assert.equal(firstCoverage.size,60,"F04 must reach all authored contexts");
  if(family.familyId==="F05"||family.familyId==="F06")assert.equal(firstCoverage.size,86,family.familyId+": must reach all deep synonym authorities");
- if(family.familyId==="F07"||family.familyId==="F08"){
+ if(family.familyId==="F07"){assert.equal(firstCoverage.size,208);assert.equal(secondCoverage.size,208);}
+ if(family.familyId==="F08"){
   assert.equal(firstCoverage.size,98,family.familyId+": must reach all synonym authorities");
   assert.equal(secondCoverage.size,110,family.familyId+": must reach all antonym authorities");
  }
