@@ -47,6 +47,43 @@ for (const [topicId, language] of [
 
 console.log("POL-001 Learn practice mapping: 67 topics and multilingual frozen draws verified.");
 
+const amendedPracticeAnswers = new Map([
+  ["POL-CP010-V1-021", /^815$/],
+  ["POL-CP010-V1-022", /^35$/],
+  ["POL-CP010-V1-028", /^2051$/],
+  ["POL-CP016-V2-009", /^650 /],
+  ["POL-CP007-V7-079", /Jammu and Kashmir|जम्मू-कश्मीर|ਜੰਮੂ-ਕਸ਼ਮੀਰ/u],
+]);
+
+for (const language of ["en", "hi", "pa"] as const) {
+  const seen = new Set<string>();
+  for (const topicId of ["POL-LRN-019", "POL-LRN-021", "POL-LRN-058", "POL-LRN-015", "POL-LRN-057"]) {
+    const questions = await loadFrozenPolityQuestions({ topicId, language, limit: 50, fresh: false });
+    assert.ok(questions);
+    for (const question of questions) {
+      const expected = amendedPracticeAnswers.get(question.id);
+      if (!expected) continue;
+      assert.match(question.options[question.correctOptionIndex]!, expected, `${language}: ${question.id}`);
+      seen.add(question.id);
+    }
+  }
+  // Fix the fresh shuffle window to one that contains the amended Assembly item.
+  const originalNow = Date.now;
+  try {
+    Date.now = () => Date.parse("2026-12-17T00:01:40Z");
+    const questions = await loadFrozenPolityQuestions({ topicId: "POL-LRN-034", language, limit: 50, fresh: true });
+    const assembly = questions?.find(q => q.id === "POL-CP016-V2-009");
+    assert.ok(assembly, language);
+    assert.match(assembly.options[assembly.correctOptionIndex]!, /^650 /, language);
+    seen.add(assembly.id);
+  } finally {
+    Date.now = originalNow;
+  }
+  assert.deepEqual([...seen].sort(), [...amendedPracticeAnswers.keys()].sort(), language);
+}
+console.log("POL-001 Learn practice: five amended answers verified in English, Hindi and Punjabi.");
+
+
 
 assert.equal(Object.keys(ENGLISH_VOCABULARY_LEARN_TOPICS).length, 4);
 for (const topicId of [

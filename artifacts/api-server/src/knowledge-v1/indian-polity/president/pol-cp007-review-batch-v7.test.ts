@@ -6,16 +6,20 @@ describe("POL-CP-007 final-audit qualification backfill V7", () => {
   const before = generatePolCp007ReviewBatchV6();
   const after = generatePolCp007ReviewBatchV7();
 
-  it("preserves approved question semantics", () => {
+  const amendmentRows = new Set(["POL-CP007-V7-012", "POL-CP007-V7-078", "POL-CP007-V7-079", "POL-CP007-V7-080"]);
+
+  it("preserves unrelated question semantics and every answer position", () => {
     expect(after).toHaveLength(before.length);
     after.forEach((q, i) => {
-      expect(q.stem).toBe(before[i].stem);
-      expect(q.options).toEqual(before[i].options);
+      if (!amendmentRows.has(q.questionId)) {
+        expect(q.stem).toBe(before[i].stem);
+        expect(q.options).toEqual(before[i].options);
+        expect(q.canonicalAnswer).toBe(before[i].canonicalAnswer);
+        expect(q.sourceIds).toEqual(before[i].sourceIds);
+      }
       expect(q.correctIndex).toBe(before[i].correctIndex);
-      expect(q.canonicalAnswer).toBe(before[i].canonicalAnswer);
       expect(q.qlId).toBe(before[i].qlId);
       expect(q.difficulty).toBe(before[i].difficulty);
-      expect(q.sourceIds).toEqual(before[i].sourceIds);
       expect(q.sourceFactIds).toEqual(before[i].sourceFactIds);
     });
   });
@@ -33,7 +37,7 @@ describe("POL-CP-007 final-audit qualification backfill V7", () => {
 
   it("does not rewrite unrelated explanations", () => {
     after.forEach((q, i) => {
-      if (q.qlId !== "POL-007-QL-007") expect(q.explanation).toBe(before[i].explanation);
+      if (q.qlId !== "POL-007-QL-007" && !amendmentRows.has(q.questionId)) expect(q.explanation).toBe(before[i].explanation);
     });
   });
 });

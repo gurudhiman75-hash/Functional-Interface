@@ -7,7 +7,7 @@ const src = (id: string) => ({ sourceIds: [C] as const, sourceFactIds: [id] as c
 export const POL_CP007_ARTICLES_V1: readonly PolCp007ArticleRow[] = Object.freeze([
   { article: "52", subject: "President of India", rule: "Article 52 provides that there shall be a President of India.", ...src("pol-cp007-a52") },
   { article: "53", subject: "Executive power of the Union", rule: "Article 53 vests the executive power of the Union in the President and also vests the supreme command of the Defence Forces in the President, subject to the Constitution and law.", ...src("pol-cp007-a53") },
-  { article: "54", subject: "Election of the President", rule: "Article 54 creates the presidential electoral college: elected members of both Houses of Parliament and elected members of the Legislative Assemblies of the States. For Articles 54 and 55, State includes Delhi and Puducherry.", ...src("pol-cp007-a54") },
+  { article: "54", subject: "Election of the President", rule: "Article 54 creates the presidential electoral college: elected members of both Houses of Parliament and elected members of the Legislative Assemblies of the States. For Articles 54 and 55, State includes Delhi, Puducherry and Jammu and Kashmir.", ...src("pol-cp007-a54") },
   { article: "55", subject: "Manner of election of the President", rule: "Article 55 provides proportional representation by means of the single transferable vote and secret ballot, while seeking uniformity among States and parity between States as a whole and the Union.", ...src("pol-cp007-a55") },
   { article: "56", subject: "Term of office of President", rule: "The President normally holds office for five years, may resign by writing to the Vice-President, and continues until the successor enters office.", ...src("pol-cp007-a56") },
   { article: "57", subject: "Eligibility for re-election", rule: "A person who holds or has held office as President is eligible for re-election, subject to the Constitution.", ...src("pol-cp007-a57") },
@@ -29,7 +29,7 @@ export const POL_CP007_ELECTORAL_COLLEGE_V1 = Object.freeze({
     "Elected members of the Lok Sabha",
     "Elected members of the Rajya Sabha",
     "Elected members of State Legislative Assemblies",
-    "Elected members of the Legislative Assemblies of Delhi and Puducherry",
+    "Elected members of the Legislative Assemblies of Delhi, Puducherry and Jammu and Kashmir",
   ],
   excluded: [
     "Nominated members of Parliament",

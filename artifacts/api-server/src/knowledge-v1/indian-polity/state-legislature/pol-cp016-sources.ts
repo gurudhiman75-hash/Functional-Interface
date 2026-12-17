@@ -1,4 +1,6 @@
+import { POL_107TH_AMENDMENT_SOURCE } from "../pol-107th-amendment-source";
 export const POL_CP016_SOURCES = Object.freeze({
+  amendment107: POL_107TH_AMENDMENT_SOURCE,
   constitution2026: {
     sourceId: "LEGISLATIVE-DEPT-CONSTITUTION-2026",
     title: "The Constitution of India — as on 1 May 2026",
