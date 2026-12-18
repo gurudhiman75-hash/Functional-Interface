@@ -68,7 +68,7 @@ export const CP002_EDITORIAL_VOWELS: readonly EditorialSpellingAuthority[] = [
   editorialAuthority("W2-065", "ਮਹਿਸੂਸ", ["ਮੈਹਸੂਸ", "ਮਹਸੂਸ", "ਮੇਹਿਸੂਸ"], "HA_PAIRIN_SOUND", "ਉਸ ਨੇ ਹਲਕਾ ਝਟਕਾ ਮਹਿਸੂਸ ਕੀਤਾ।"),
   editorialAuthority("W2-066", "ਵਹਿਮ", ["ਵੈਹਮ", "ਵਹਮ", "ਵੇਹਿਮ"], "HA_PAIRIN_SOUND", "ਬਿਨਾਂ ਸਬੂਤ ਵਹਿਮ ਨਹੀਂ ਕਰਨਾ ਚਾਹੀਦਾ।"),
   editorialAuthority("W2-067", "ਬਹਿਸ", ["ਬੈਹਸ", "ਬਹਸ", "ਬੇਹਿਸ"], "HA_PAIRIN_SOUND", "ਮੁੱਦੇ ਉੱਤੇ ਲੰਬੀ ਬਹਿਸ ਹੋਈ।"),
-  editorialAuthority("W2-068", "ਤਹਿ", ["ਤੈਹ", "ਤਹ", "ਤੇਹਿ"], "HA_PAIRIN_SOUND", "ਮੀਟਿੰਗ ਦੀ ਤਾਰੀਖ਼ ਪਹਿਲਾਂ ਹੀ ਤਹਿ ਹੈ।"),
+  editorialAuthority("W2-068", "ਤੈਅ", ["ਤੈਯ", "ਤੈਏ", "ਤੇਅ"], "HA_PAIRIN_SOUND", "ਮੀਟਿੰਗ ਦੀ ਤਾਰੀਖ਼ ਪਹਿਲਾਂ ਹੀ ਤੈਅ ਹੈ।"),
   editorialAuthority("W2-069", "ਕਹਾਵਤ", ["ਕੈਹਾਵਤ", "ਕਹਵਤ", "ਕੇਹਾਵਤ"], "HA_PAIRIN_SOUND", "ਇਹ ਪੰਜਾਬੀ ਦੀ ਮਸ਼ਹੂਰ ਕਹਾਵਤ ਹੈ।"),
   editorialAuthority("W2-070", "ਮਹਿਮਾਨ", ["ਮੈਹਮਾਨ", "ਮਹਮਾਨ", "ਮੇਹਿਮਾਨ"], "HA_PAIRIN_SOUND", "ਘਰ ਆਏ ਮਹਿਮਾਨ ਦਾ ਸਵਾਗਤ ਕੀਤਾ ਗਿਆ।"),
   editorialAuthority("W2-071", "ਪਹਿਰਾ", ["ਪੈਹਰਾ", "ਪਹਰਾ", "ਪੇਹਿਰਾ"], "HA_PAIRIN_SOUND", "ਰਾਤ ਨੂੰ ਦਰਵਾਜ਼ੇ ਉੱਤੇ ਪਹਿਰਾ ਲਾਇਆ ਗਿਆ।"),
