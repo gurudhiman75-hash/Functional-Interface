@@ -70,7 +70,7 @@ const nounExamples: Readonly<Record<string, string>> = {
 const nounReason = {
   NIJJ: "ਕਿਸੇ ਖ਼ਾਸ ਵਿਅਕਤੀ, ਥਾਂ ਜਾਂ ਸੰਸਥਾ ਦਾ ਨਾਂ ਹੈ",
   JATI: "ਆਪਣੀ ਕਿਸਮ ਦੇ ਕਿਸੇ ਵੀ ਜੀਵ ਜਾਂ ਚੀਜ਼ ਲਈ ਵਰਤਿਆ ਜਾ ਸਕਦਾ ਹੈ",
-  IKATH: "ਕਈ ਜੀਆਂ ਜਾਂ ਚੀਜ਼ਾਂ ਦੇ ਸਮੂਹ ਦਾ ਨਾਂ ਹੈ",
+  IKATH: "ਕਈ ਜੀਵਾਂ ਜਾਂ ਚੀਜ਼ਾਂ ਦੇ ਸਮੂਹ ਦਾ ਨਾਂ ਹੈ",
   VASTU: "ਕਿਸੇ ਪਦਾਰਥ ਦਾ ਨਾਂ ਹੈ",
   BHAV: "ਕਿਸੇ ਭਾਵ, ਗੁਣ ਜਾਂ ਅਵਸਥਾ ਦਾ ਨਾਂ ਹੈ",
 };
@@ -123,7 +123,7 @@ export function generateCP003F01(seed: number, difficulty: PunjabiDifficulty): P
   if (difficulty !== "Easy") throw new Error("CP003 F01 supports Easy only");
   const t = CP003_NOUN_AUTHORITIES[ordinal(seed, 225)]!;
   const example = nounExamples[t.word];
-  return assemble({ seed, difficulty, familyId: "F01", subtype: "NOUN_CATEGORY_RECOGNITION", stem: example ? `“${example}”\n\nਇਸ ਵਾਕ ਵਿੱਚ ‘${t.word}’ ਕਿਹੜੀ ਕਿਸਮ ਦਾ ਨਾਂਵ ਹੈ?` : `‘${t.word}’ ਕਿਹੜੀ ਕਿਸਮ ਦਾ ਨਾਂਵ ਹੈ?`, correctAnswer: t.categoryNamePa, distractors: NOUN_CATEGORY_LABELS.filter((x) => x !== t.categoryNamePa), explanation: nounNote(t), authorityIds: [t.id] });
+  return assemble({ seed, difficulty, familyId: "F01", subtype: "NOUN_CATEGORY_RECOGNITION", stem: example ? `“${example}”\n\nਇਸ ਵਾਕ ਵਿੱਚ ‘${t.word}’ ਕਿਸ ਕਿਸਮ ਦਾ ਨਾਂਵ ਹੈ?` : `‘${t.word}’ ਕਿਸ ਕਿਸਮ ਦਾ ਨਾਂਵ ਹੈ?`, correctAnswer: t.categoryNamePa, distractors: NOUN_CATEGORY_LABELS.filter((x) => x !== t.categoryNamePa), explanation: nounNote(t), authorityIds: [t.id] });
 }
 export function generateCP003F02(seed: number, difficulty: PunjabiDifficulty): PunjabiGeneratedQuestion {
   if (difficulty !== "Easy") throw new Error("CP003 F02 supports Easy only");
@@ -154,7 +154,7 @@ export function generateCP003F06(seed: number, difficulty: PunjabiDifficulty): P
   if (difficulty !== "Medium") throw new Error("CP003 F06 supports Medium only");
   const t = CP003_PRONOUN_CONTEXTS[ordinal(seed, 60)]!;
   const distractors = PRONOUN_CATEGORIES.filter((x) => x !== t.category).map((c, i) => pronounsByCategory.get(c)![ordinal(seed + i * 7, 10)]!).map(marked);
-  return assemble({ seed, difficulty, familyId: "F06", subtype: "PRONOUN_CATEGORY_SENTENCE_SELECTION", stem: `ਹੇਠਾਂ ਦਿੱਤੇ ਕਿਹੜੇ ਵਾਕ ਵਿੱਚ ਹਵਾਲਾ ਚਿੰਨ੍ਹਾਂ ਅੰਦਰ ਦਿੱਤਾ ਸ਼ਬਦ ${t.categoryNamePa} ਹੈ?`, correctAnswer: marked(t), distractors, explanation: pronounNote(t), authorityIds: [t.id] });
+  return assemble({ seed, difficulty, familyId: "F06", subtype: "PRONOUN_CATEGORY_SENTENCE_SELECTION", stem: `ਹੇਠਾਂ ਦਿੱਤੇ ਕਿਹੜੇ ਵਾਕ ਵਿੱਚ ਹਵਾਲਾ ਚਿੰਨ੍ਹਾਂ ਵਿੱਚ ਦਿੱਤਾ ਸ਼ਬਦ ${t.categoryNamePa} ਹੈ?`, correctAnswer: marked(t), distractors, explanation: pronounNote(t), authorityIds: [t.id] });
 }
 export function generateCP003F07(seed: number, difficulty: PunjabiDifficulty): PunjabiGeneratedQuestion {
   if (difficulty !== "Medium") throw new Error("CP003 F07 supports Medium only");
