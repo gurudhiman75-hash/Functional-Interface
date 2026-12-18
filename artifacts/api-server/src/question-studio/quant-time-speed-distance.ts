@@ -1,3 +1,4 @@
+import { studentSteps } from "../quant-v4/topics/Arithmetic/subtopics/TimeSpeedDistance/student-steps";
 import {reviewTsd} from "../quant-v4/topics/Arithmetic/subtopics/TimeSpeedDistance/editorial";
 import {application,applicationOwners} from "../quant-v4/topics/Arithmetic/subtopics/TimeSpeedDistance/exam-applications";
 import { previewTsdCp010StudioCandidate } from "../quant-v4/topics/Arithmetic/subtopics/TimeSpeedDistance/TSD-002/cp010/question-studio-candidate-adapter-exam-real";
@@ -255,6 +256,7 @@ function withReviewLifecycle(
   source: Readonly<Record<string, unknown>>,
   checkpointId: string,
   packageId: "TSD-001" | "TSD-002",
+  previousEdition = false,
 ): QuestionStudioGeneratedQuestion {
   const options = Array.isArray(source.options) ? [...source.options] : [];
   const correctIndex = Number(source.correctIndex ?? source.correct ?? -1);
@@ -294,10 +296,14 @@ function withReviewLifecycle(
     flatExplanation: flattenExplanation(source.explanation),
   });
   const reviewed=reviewTsd(Number(qlId.slice(-3)),language,String(source.stem??source.text??""),[...(workedLines??flattenExplanation(source.explanation).split(/\n\n/u))],source.input??source.proceduralLogic);
-  const polishedLines = polishTsdExplanationLines(
+  const priorLines = polishTsdExplanationLines(
     reviewed.lines,
     language,
     String(answer ?? ""),
+  );
+  const polishedLines = previousEdition ? priorLines : studentSteps(
+    Number(qlId.slice(-3)), language, priorLines,
+    source.proceduralLogic ?? source.logic ?? source.input ?? source.parameters, String(answer ?? ""),
   );
   const explanation = polishedLines.join("\n\n");
   const rawPackageExplanation = source.packageExplanation
@@ -460,6 +466,7 @@ export function replayTsd002Question(
     throw new Error("TSD-002 review source is missing an exact item identity");
   }
   const difficulty = normalizeDifficulty(payload.difficulty);
+  let previousEdition = false;
   const preview = (seed: string, locale: QuestionStudioLanguage, pinned=true, band:typeof difficulty|null=difficulty) => {
     const batch = cp === "TSD-CP-009" && locale !== "en"
       ? previewTsdCp009QuestionStudioReview({
@@ -467,7 +474,7 @@ export function replayTsd002Question(
         })
       : previewTsd002Checkpoint(cp, { language: locale, difficulty:band??undefined,questionLanguageId:pinned?ql:undefined }, seed);
     const raw = Array.isArray(batch.questions) ? batch.questions[0] as Record<string, unknown> : undefined;
-    return raw ? withReviewLifecycle(raw, cp, "TSD-002") : undefined;
+    return raw ? withReviewLifecycle(raw, cp, "TSD-002", previousEdition) : undefined;
   };
   const exactSeed = typeof payload.seed === "string" ? payload.seed
     : cp === "TSD-CP-007" && typeof parameters?.seed === "string" ? parameters.seed
@@ -485,7 +492,12 @@ export function replayTsd002Question(
   const reconstruct=(seed:string)=>{
     for(const fixed of [true,false])for(const filter of [difficulty,null]){
       try {
-        const candidate=preview(seed,"en",fixed,filter);
+        previousEdition = false;
+        let candidate=preview(seed,"en",fixed,filter);
+        if(candidate && candidate.questionId === payload.questionId && candidate.explanation !== payload.explanation) {
+          previousEdition = true;
+          candidate=preview(seed,"en",fixed,filter);
+        }
         if(matchesSource(candidate)){pinned=fixed;band=filter;return candidate;}
       } catch { /* A saved row can have no candidates under a different filter. */ }
     }
@@ -646,10 +658,12 @@ export function replayTsd001Question(payload:Record<string,unknown>,language:Que
  const variants=replayTsdCoreRows(cp,ql,String(payload.seed),language);
  for(const {english,localized} of variants){
    if(payload.questionId && payload.questionId!==english.questionId)continue;
-   const original=withReviewLifecycle(english,cp,"TSD-001");
+   let original=withReviewLifecycle(english,cp,"TSD-001");
+   const previousEdition = original.explanation !== payload.explanation;
+   if(previousEdition) original=withReviewLifecycle(english,cp,"TSD-001",true);
    if(original.stem!==(payload.stem??payload.text)||original.explanation!==payload.explanation||
       JSON.stringify(original.options)!==JSON.stringify(payload.options)||original.correctIndex!==(payload.correctIndex??payload.correct))continue;
-   const result=withReviewLifecycle(localized,cp,"TSD-001");
+   const result=withReviewLifecycle(localized,cp,"TSD-001",previousEdition);
    if(result.correctIndex!==original.correctIndex)throw Error("TSD-001 answer position mismatch");
    return result;
  }
