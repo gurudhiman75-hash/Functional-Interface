@@ -1,7 +1,7 @@
 import { editorialAuthority, type EditorialSpellingAuthority } from "./CP002-extended-types";
 
 export const CP002_EDITORIAL_LOAN_A: readonly EditorialSpellingAuthority[] = [
-  editorialAuthority("W2-146", "ਫ਼ਰਕ", ["ਫਰਕ", "ਫ਼ੜਕ", "ਫਰੱਕ"], "LOANWORD_PHONETICS", "ਦੋਨਾਂ ਉੱਤਰਾਂ ਵਿੱਚ ਸਪਸ਼ਟ ਫ਼ਰਕ ਹੈ।"),
+  editorialAuthority("W2-146", "ਫ਼ਰਕ", ["ਫਰਕ", "ਫ਼ੜਕ", "ਫਰੱਕ"], "LOANWORD_PHONETICS", "ਦੋਵਾਂ ਉੱਤਰਾਂ ਵਿੱਚ ਸਪਸ਼ਟ ਫ਼ਰਕ ਹੈ।"),
   editorialAuthority("W2-147", "ਫ਼ੌਜ", ["ਫੌਜ", "ਫ਼ੌਜ਼", "ਫੌਜ਼"], "LOANWORD_PHONETICS", "ਦੇਸ਼ ਦੀ ਫ਼ੌਜ ਸਰਹੱਦ ਦੀ ਰੱਖਿਆ ਕਰਦੀ ਹੈ।"),
   editorialAuthority("W2-148", "ਫ਼ਾਇਦਾ", ["ਫਾਇਦਾ", "ਫ਼ਾਈਦਾ", "ਫਾਇਦਾਂ"], "LOANWORD_PHONETICS", "ਇਸ ਯੋਜਨਾ ਦਾ ਲੋਕਾਂ ਨੂੰ ਫ਼ਾਇਦਾ ਮਿਲੇਗਾ।"),
   editorialAuthority("W2-149", "ਫ਼ੀਸ", ["ਫੀਸ", "ਫ਼ਿਸ", "ਫੀਸ਼"], "LOANWORD_PHONETICS", "ਵਿਦਿਆਰਥੀ ਨੇ ਪ੍ਰੀਖਿਆ ਦੀ ਫ਼ੀਸ ਭਰੀ।"),

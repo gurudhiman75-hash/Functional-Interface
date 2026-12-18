@@ -175,7 +175,7 @@ export function generateCP003F09(seed: number, difficulty: PunjabiDifficulty): P
   const pair = combinationAt(nounsByCategory.get(category)!, 2, rank % pairCount); const others = NOUN_CATEGORIES.filter((x) => x !== category);
   const pick = (c: CP003NounCategory, offset: number) => nounsByCategory.get(c)![ordinal(seed + offset, 45)]!.word;
   const distractors = [`${pick(others[0]!, 3)} — ${pick(others[1]!, 9)}`, `${pair[0]!.word} — ${pick(others[2]!, 15)}`, `${pick(others[3]!, 21)} — ${pair[1]!.word}`];
-  return assemble({ seed, difficulty, familyId: "F09", subtype: "NOUN_SAME_CATEGORY_PAIR", stem: `ਕਿਹੜੇ ਜੋੜੇ ਦੇ ਦੋਵੇਂ ਸ਼ਬਦ ${CP003_NOUN_CATEGORY_NAMES[category]} ਹਨ?`, correctAnswer: `${pair[0]!.word} — ${pair[1]!.word}`, distractors, explanation: `‘${pair[0]!.word}’ ਅਤੇ ‘${pair[1]!.word}’ ਦੋਵੇਂ ${CP003_NOUN_CATEGORY_NAMES[category]} ਹਨ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਹਰ ਸ਼ਬਦ ${nounReason[category]}।`, authorityIds: pair.map((x) => x.id) });
+  return assemble({ seed, difficulty, familyId: "F09", subtype: "NOUN_SAME_CATEGORY_PAIR", stem: `ਕਿਹੜੇ ਜੋੜੇ ਦੇ ਦੋਵੇਂ ਸ਼ਬਦ ${CP003_NOUN_CATEGORY_NAMES[category]} ਹਨ?`, correctAnswer: `${pair[0]!.word} — ${pair[1]!.word}`, distractors, explanation: `‘${pair[0]!.word}’ ਅਤੇ ‘${pair[1]!.word}’ ਦੋਵੇਂ ${CP003_NOUN_CATEGORY_NAMES[category]} ਹਨ। ਇਹਨਾਂ ਵਿੱਚੋਂ ਹਰ ਸ਼ਬਦ ${nounReason[category]}।`, authorityIds: pair.map((x) => x.id) });
 }
 export function generateCP003F10(seed: number, difficulty: PunjabiDifficulty): PunjabiGeneratedQuestion {
   if (difficulty !== "Hard") throw new Error("CP003 F10 supports Hard only");
