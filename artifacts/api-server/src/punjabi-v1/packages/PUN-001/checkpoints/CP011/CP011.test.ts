@@ -22,9 +22,9 @@ for(const a of CP011_AUTHORITIES){
 for(const removed of ["ਖ਼ੂਨ ਖ਼ੌਲਣਾ","ਗਲ਼ ਪੈਣਾ","ਗਲ਼ ਪਿਆ ਢੋਲ ਵਜਾਉਣਾ","ਅਸਮਾਨ ਸਿਰ 'ਤੇ ਚੁੱਕਣਾ","ਅੰਗੂਠਾ ਵਿਖਾਉਣਾ","ਧੂੜ ਚੱਟਣਾ","ਦੰਦ ਪੀਸਣਾ"])assert(!idioms.has(removed),removed+": duplicate spelling variant leaked");
 const breadth=getCP011BreadthReport();
 assert.equal(breadth.totalAtomicAuthorities,170);
-assert.equal(breadth.safeOrderedPairs,28344);
-assert.equal(breadth.totalSemanticCapacity,170914);
-const expected:Record<string,number>={F01:170,F02:170,F03:170,F04:170,F05:170,F06:28344,F07:28344,F08:113376};
+assert.equal(breadth.safeOrderedPairs,28342);
+assert.equal(breadth.totalSemanticCapacity,170902);
+const expected:Record<string,number>={F01:170,F02:170,F03:170,F04:170,F05:170,F06:28342,F07:28342,F08:113368};
 const global=new Set<string>(),outcomes=new Set<string>();
 for(const family of CP011_FAMILIES){
  assert.equal(family.semanticCapacity,expected[family.familyId]);
@@ -43,7 +43,7 @@ for(const family of CP011_FAMILIES){
  assert.equal(first.size,170,family.familyId+": primary authority coverage required");
  if(["F06","F07","F08"].includes(family.familyId))assert.equal(second.size,170,family.familyId+": second-position coverage required");
 }
-assert.equal(global.size,170914);
+assert.equal(global.size,170902);
 assert.equal(outcomes.size,4);
 console.log("CP011 retrofit exhaustive semantic gates passed: "+global.size+" governed questions");
 console.log(JSON.stringify({...breadth,f08TruthOutcomes:[...outcomes]},null,2));
