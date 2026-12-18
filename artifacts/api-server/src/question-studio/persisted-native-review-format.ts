@@ -32,7 +32,7 @@ export function nativeSourceHash(source:NativeReviewQuestion):string {
   ])).digest("hex");
 }
 const EXACT_NATIVE_REPLAY_PACKAGES = new Set([
-  "NUM-001", "NUM-002", "TRG-001", "DIR-001", "CAE-001", "CAL-001", "OPS-001", "TSD-AUDIT-REVIEW", "TSD-002",
+  "PGK-001", "NUM-001", "NUM-002", "TRG-001", "DIR-001", "CAE-001", "CAL-001", "OPS-001", "TSD-AUDIT-REVIEW", "TSD-002",
   "ARG-001", "reasoning-v1:sif-001:review-v1",
   "STC-001-V2-2-SATURATED-REVIEW", "STA-001",
 ]);
@@ -45,6 +45,11 @@ export function supportsExactNativeReplay(packageId: unknown): boolean {
 
 export function hasNativeReplaySeed(payload: Record<string, unknown>): boolean {
   if (payload.provenance === "CONTROLLED_NOVEL") return false;
+  if (payload.packageId === "PGK-001") {
+    return /^PGK-001-(?:CP\d{3}-Q\d{3}|QL-\d{3}-R\d{2})$/.test(text(payload.questionId)) &&
+      payload.canonicalProblemId === payload.questionId && payload.questionLanguageId === payload.questionId &&
+      Boolean(text(payload.cpId) && text(payload.qlId));
+  }
   const context = payload.generationContext as Record<string, unknown> | undefined;
   const parameters = payload.parameters as Record<string, unknown> | undefined;
   const tsd002Identity = payload.packageId === "TSD-002" && text(payload.canonicalItemId) &&
