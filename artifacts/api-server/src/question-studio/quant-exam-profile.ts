@@ -513,6 +513,11 @@ export async function generateProfiledQuantBatch(input: {
   const automaticMix = mixIds.length > 1 && !input.selectedCpIds.length
     && !input.request.canonicalProblemId && !input.request.questionLanguageId
     && (!input.request.patternId || input.request.patternId === packageId);
+  if (!sourceBands && packageId === "TSD-002") {
+    // Applied motion only has Easy and Medium rows. Constrain mixed profiles
+    // before assigning slots so the engine is never asked to invent Hard rows.
+    sourceBands = Object.fromEntries([...mixIds,...input.selectedCpIds].map(cp=>[cp,["Easy","Medium"] as const]));
+  }
   if (!sourceBands && packageId === "PRT-001" && (automaticMix || input.selectedCpIds.length)) {
     const { getPrt001TaskEntries } = await import("../quant-v4/topics/Arithmetic/subtopics/Partnership/PRT-001/foundation/library");
     const { PRT_CP008_ID, PRT_CP008_QLS } = await import("../quant-v4/topics/Arithmetic/subtopics/Partnership/PRT-001/exam-gap/prt-cp008-exam-gap-v1");
@@ -538,6 +543,7 @@ export async function generateProfiledQuantBatch(input: {
     count: input.count,
     seed: input.request.seed,
     selectedCpIds: input.selectedCpIds,
+    chapterMixCpIds: packageId==="TSD-002" && automaticMix ? mixIds : undefined,
     supportedDifficultiesByCp: sourceBands,
   });
 

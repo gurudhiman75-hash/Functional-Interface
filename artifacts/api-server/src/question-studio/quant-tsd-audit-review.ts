@@ -130,7 +130,7 @@ function renderAuditRow(original: Record<string, unknown>, index: number, option
     stem = String(row.stem ?? row.text ?? ""),
     explanation = flatten(row.explanation);
   const qlId = String(
-      row.qlId ?? row.permanentQlId ?? source.permanentQlId ?? "",
+      row.qlId ?? row.permanentQlId ?? source.permanentQlId ?? (group==="motionExtensions" || Object.hasOwn(supplemental,group) ? row.familyId : ""),
     ),
     band = String(
       row.difficultyBand ?? row.difficulty ?? "Medium",
@@ -207,7 +207,7 @@ function exactAuditKey(original: Record<string, unknown>, row: QuestionStudioGen
   const isCp004 = row.canonicalProblemId === "TSD-CP-004";
   const identity = isCp004
     ? source.input
-    : source.canonicalItemId ?? source.caseId ?? source.mathematicalFingerprint ?? source.seed ?? source.input;
+    : source.canonicalItemId ?? source.caseId ?? source.mathematicalFingerprint ?? source.seed ?? source.input ?? (original.reviewGroup==="motionExtensions"?source.model:undefined);
   if (!identity) return null;
   return JSON.stringify([
     row.canonicalProblemId, row.qlId,
@@ -230,6 +230,9 @@ for (const [index, row] of rows.entries()) {
   else localeGroups.set(key, [index]);
 }
 
+function originalSupplement(row:Record<string,unknown>){
+  return ["motionExtensions","headstarts","slowdown","twoWalker","signedCycle"].includes(String(row.reviewGroup));
+}
 export function replayTsdAuditReviewQuestion(
   questionId: string, cp: string, ql: string, language: "en" | "hi" | "pa",
 ): QuestionStudioGeneratedQuestion {
@@ -244,6 +247,15 @@ export function replayTsdAuditReviewQuestion(
   if (candidates.length !== 1) throw new Error("TSD audit source has no uniquely identified native counterpart");
 
   const variant = renderAuditRow(corpus[candidates[0]!]!, candidates[0]!, index);
+  // Supplemental banks shuffle their own choices per locale. Match complete
+  // numerical expressions, retaining the authored native unit and wording.
+  if(originalSupplement(corpus[index]!)){
+    const keyOf=(s:unknown)=>String(s).match(/[-−]?\d+(?:\.\d+)?|[√π²³%]/gu)?.join("|");
+    const keys=variant.options!.map(keyOf);
+    const order=english.options!.map(o=>keys.indexOf(keyOf(o)));
+    if(keys.includes(undefined)||new Set(keys).size!==4||new Set(order).size!==4||order.includes(-1)||order[english.correctIndex!]!==variant.correctIndex)throw Error("TSD audit native options cannot be matched uniquely");
+    return {...variant,options:order.map(i=>variant.options![i]!),correct:english.correctIndex,correctIndex:english.correctIndex};
+  }
   if (variant.correctIndex !== english.correctIndex) throw new Error("TSD audit native answer position differs");
   return variant;
 }

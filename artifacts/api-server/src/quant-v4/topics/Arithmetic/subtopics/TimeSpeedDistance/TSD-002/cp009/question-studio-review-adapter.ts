@@ -399,7 +399,7 @@ export function previewTsdCp009QuestionStudioReview(request: TsdCp009QuestionStu
   const language = request.language ?? "en";
   const count = Math.max(1, Math.floor(request.count ?? 5));
   const seed = request.seed ?? "cp009-question-studio-review";
-  const compatible = allCompatible(language, seed, Boolean(request.canonicalItemId)).filter((question) =>
+  const compatible = allCompatible(language, seed, true).filter((question) =>
     (!request.canonicalItemId || question.canonicalItemId === request.canonicalItemId) &&
     (!request.qlId || question.qlId === request.qlId) &&
     (!request.familyId || question.familyId === request.familyId) &&

@@ -139,14 +139,14 @@ if (CP006_QL_IDS.length !== 13 || CP006_QL_IDS[0] !== "TSD-QL-071" || CP006_QL_I
 
 const CP003_QL_IDS = QL_IDS_BY_CP.get("TSD-CP-003")!;
 const CP004_QL_IDS = QL_IDS_BY_CP.get("TSD-CP-004")!;
-// 18 frozen CP-003 QLs plus the TSD-QL-143 source extension (usual time from a fractional speed).
-if (CP003_QL_IDS.length !== 19 || !CP003_QL_IDS.includes("TSD-QL-143") || CP004_QL_IDS.length !== 10) {
+// CP003 includes usual time, stoppages per hour and delayed slowdown.
+if (CP003_QL_IDS.length !== 21 || !CP003_QL_IDS.includes("TSD-QL-143") || CP004_QL_IDS.length !== 12) {
   throw new Error("TSD-001 Question Studio adapter lost frozen CP003/CP004 QL coverage.");
 }
 
 const CP001_QL_IDS = QL_IDS_BY_CP.get("TSD-CP-001")!;
 const CP002_QL_IDS = QL_IDS_BY_CP.get("TSD-CP-002")!;
-if (CP001_QL_IDS.length !== 21 || CP002_QL_IDS.length !== 8) {
+if (CP001_QL_IDS.length !== 21 || CP002_QL_IDS.length !== 9) {
   throw new Error("TSD-001 Question Studio adapter lost frozen CP001/CP002 QL coverage.");
 }
 
@@ -176,9 +176,10 @@ export const TSD_001_QUESTION_STUDIO_PACKAGE = Object.freeze({
   publiclyPublishable: false,
   questionStudioReviewOnly: true,
   frozenQlRange: "TSD-QL-001..TSD-QL-083",
+  reviewExtensions: ["TSD-QL-143","TSD-QL-144","TSD-QL-145","TSD-QL-146","TSD-QL-147","TSD-QL-148"],
   frozenQlRangesByCheckpoint: Object.freeze({
-    "TSD-CP-001": "TSD-QL-001..TSD-QL-023 except carried QL-008, 023 (English only)",
-    "TSD-CP-002": "TSD-QL-024..TSD-QL-037 except carried QL-024, 026, 027, 029, 034, 036 (English only)",
+    "TSD-CP-001": "TSD-QL-001..TSD-QL-023 except carried QL-008, 023",
+    "TSD-CP-002": "TSD-QL-024..TSD-QL-037 except carried QL-024, 026, 027, 029, 034, 036",
     "TSD-CP-003": "TSD-QL-038..TSD-QL-047 plus carried QL-008, 023, 024, 026, 027, 029, 034, 036",
     "TSD-CP-004": "TSD-QL-048..TSD-QL-057",
     "TSD-CP-005": "TSD-QL-058..TSD-QL-070",
@@ -457,8 +458,14 @@ export function generateTsd001QuestionStudioBatch(request: Tsd001QuestionStudioR
   const count = Math.min(1000, Math.max(1, Math.floor(Number(request.count ?? 1) || 1)));
   const batchSeed = request.seed ?? `tsd-001-studio:${Date.now()}`;
   const results: Array<{ questionPackage: any; question: any }> = [];
-  for (let index = 0; index < count; index += 1) {
-    const candidate = candidates[hash(`${batchSeed}:candidate:${index}`) % candidates.length]!;
+  // Visit each eligible checkpoint before repeating one. Within a checkpoint
+  // vary the question type before selecting a second variant of a type.
+  const pools = eligibleCpIds.map(cp=>candidates.filter(c=>c.cpId===cp)).filter(pool=>pool.length);
+  const offset=hash(batchSeed)%pools.length;
+  const seen = new Set<string>();
+  for (let index = 0; index < count; index++) {
+    const pool=pools[(index+offset)%pools.length]!;
+    const candidate=pool[(hash(batchSeed+pool[0]!.cpId)+Math.floor(index/pools.length))%pool.length]!;
     const allVariants = rowsFor(candidate.cpId, language, candidate.qlId);
     const expectedVariants = candidate.cpId === "TSD-CP-001" || candidate.cpId === "TSD-CP-002"
       ? rowsFor(candidate.cpId, "en", candidate.qlId).length
@@ -472,7 +479,13 @@ export function generateTsd001QuestionStudioBatch(request: Tsd001QuestionStudioR
       : allVariants;
     if (!variants.length) throw new Error(`${candidate.qlId}/${language}: no frozen ${difficulty} variants available.`);
     const itemSeed = `${batchSeed}:${candidate.cpId}:${candidate.qlId}:${index}`;
-    const row = variants[hash(`${itemSeed}:variant`) % variants.length]!;
+    const start=hash(`${itemSeed}:variant`) % variants.length;
+    let row=variants[start]!;
+    for(let j=0;j<variants.length;j++){
+      const alternative=variants[(start+j)%variants.length]!;
+      const key=candidate.qlId+":"+(alternative.source??alternative).mathematicalFingerprint;
+      if(!seen.has(key)){row=alternative;seen.add(key);break;}
+    }
     results.push(normalizeRow(row, language, candidate.cpId, itemSeed));
   }
 
@@ -497,4 +510,18 @@ export function generateTsd001QuestionStudioBatch(request: Tsd001QuestionStudioR
     questionPackages: Object.freeze(results.map((item) => item.questionPackage)),
     questions: Object.freeze(results.map((item) => item.question)),
   });
+}
+
+// Saved item seeds include the CP, type and slot. Reuse them verbatim instead
+// of selecting again from a deck whose order or size may have changed.
+export function replayTsdCoreRows(cp:string,ql:string,itemSeed:string,language:Tsd001QuestionStudioLanguage){
+ const checkpoint=TSD_001_QUESTION_STUDIO_CP_IDS.find(c=>c===cp);
+ const match=/:(TSD-CP-\d{3}):(TSD-QL-\d{3}):\d+$/.exec(itemSeed);
+ if(!checkpoint||match?.[1]!==cp||match[2]!==ql)throw Error("TSD-001 invalid item identity");
+ const en=rowsFor(checkpoint,"en",ql),native=rowsFor(checkpoint,language,ql);
+ if(!en.length||en.length!==native.length)throw Error("TSD-001 unmatched locale");
+ return en.map((row,i)=>({
+  english:normalizeRow(row,"en",checkpoint,itemSeed).question,
+  localized:normalizeRow(native[i],language,checkpoint,itemSeed).question,
+ }));
 }

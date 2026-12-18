@@ -9,7 +9,7 @@ import { tsd001BasicQlIds, tsd001BasicRowsFor } from "../question-studio-adapter
 
 test("TSD-QL-143 is the next chapter QL and is review-only", () => {
   assert.equal(TSD_USUAL_TIME_FRACTIONAL_SPEED_QL.permanentQlId, "TSD-QL-143");
-  assert.equal(TSD_CHAPTER_NEXT_PERMANENT_QL, "TSD-QL-144");
+  assert.equal(TSD_CHAPTER_NEXT_PERMANENT_QL, "TSD-QL-150");
   assert.equal(TSD_USUAL_TIME_FRACTIONAL_SPEED_QL.testEligibility, "INELIGIBLE");
   assert.equal(TSD_USUAL_TIME_FRACTIONAL_SPEED_QL.publiclyPublishable, false);
 });

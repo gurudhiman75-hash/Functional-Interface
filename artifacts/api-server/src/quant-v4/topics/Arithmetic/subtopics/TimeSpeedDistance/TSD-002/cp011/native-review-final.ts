@@ -82,7 +82,7 @@ function hiStem(input: TsdCp011ExecutableInput, i: number): string {
         : `एक चलती पट्टी किसी खड़े व्यक्ति को एक छोर से दूसरे छोर तक ${hiSeconds(input.carriedStandingTime)} में ले जाती है। वही व्यक्ति रुकी हुई पट्टी को पैदल ${hiSeconds(input.stoppedWalkingTime)} में पार करता है। पट्टी की दिशा में चलते हुए उसे कितना समय लगेगा?`;
       if (input.target === "STOPPED_WALKING_TIME") return `चलती सीढ़ी पर चलते हुए एक व्यक्ति को ${hiSeconds(input.combinedTime)} लगते हैं। यदि केवल खड़े रहने पर वही सीढ़ी उसे ${hiSeconds(input.carriedStandingTime)} में ऊपर पहुँचाती है, तो रुकी हुई सीढ़ी पर पैदल चढ़ने का समय ज्ञात कीजिए।`;
       if (input.target === "CARRIED_STANDING_TIME") return `एक व्यक्ति रुकी हुई चलती पट्टी को ${hiSeconds(input.stoppedWalkingTime)} में पैदल पार करता है और उसी दिशा में चलती पट्टी पर चलते हुए ${hiSeconds(input.combinedTime)} लेता है। केवल खड़े रहने पर पट्टी उसे कितने समय में पार कराएगी?`;
-      return `एक व्यक्ति रुकी हुई पट्टी को ${hiSeconds(input.stoppedWalkingTime)} में पैदल पार करता है। पट्टी अकेले किसी खड़े व्यक्ति को ${hiSeconds(input.carriedStandingTime)} में पार कराती है। पट्टी की दिशा में चलते हुए व्यक्ति का कितना समय बचता है?`;
+      return `एक व्यक्ति रुकी हुई पट्टी को ${hiSeconds(input.stoppedWalkingTime)} में पैदल पार करता है। पट्टी अकेले किसी खड़े व्यक्ति को ${hiSeconds(input.carriedStandingTime)} में पार कराती है। रुकी पट्टी पर पैदल चलने की तुलना में चलती पट्टी की दिशा में पैदल चलने पर कितना समय बचता है?`;
     }
     case "wheelRollState": {
       if (input.target === "DISTANCE") return `एक पहिए की परिधि ${hiMetres(input.circumference)} है। बिना फिसले ${hiRevs(input.revolutions)} चक्कर लगाने पर वह कितनी दूरी तय करेगा?`;
@@ -140,7 +140,7 @@ function paStem(input: TsdCp011ExecutableInput, i: number): string {
         : `ਇੱਕ ਚੱਲਦੀ ਪੱਟੀ ਖੜ੍ਹੇ ਵਿਅਕਤੀ ਨੂੰ ਇੱਕ ਸਿਰੇ ਤੋਂ ਦੂਜੇ ਤੱਕ ${paSeconds(input.carriedStandingTime)} ਵਿੱਚ ਲੈ ਜਾਂਦੀ ਹੈ। ਉਹੀ ਵਿਅਕਤੀ ਰੁਕੀ ਪੱਟੀ ਨੂੰ ਪੈਦਲ ${paSeconds(input.stoppedWalkingTime)} ਵਿੱਚ ਪਾਰ ਕਰਦਾ ਹੈ। ਪੱਟੀ ਦੀ ਦਿਸ਼ਾ ਵਿੱਚ ਤੁਰਦਿਆਂ ਕਿੰਨਾ ਸਮਾਂ ਲੱਗੇਗਾ?`;
       if (input.target === "STOPPED_WALKING_TIME") return `ਚੱਲਦੀ ਸੀੜ੍ਹੀ ਉੱਤੇ ਤੁਰਦਿਆਂ ਇੱਕ ਵਿਅਕਤੀ ਨੂੰ ${paSeconds(input.combinedTime)} ਲੱਗਦੇ ਹਨ। ਜੇ ਸਿਰਫ਼ ਖੜ੍ਹੇ ਰਹਿਣ ਨਾਲ ਉਹੀ ਸੀੜ੍ਹੀ ਉਸ ਨੂੰ ${paSeconds(input.carriedStandingTime)} ਵਿੱਚ ਉੱਪਰ ਪਹੁੰਚਾਉਂਦੀ ਹੈ, ਤਾਂ ਰੁਕੀ ਸੀੜ੍ਹੀ ਉੱਤੇ ਪੈਦਲ ਚੜ੍ਹਨ ਦਾ ਸਮਾਂ ਕੱਢੋ।`;
       if (input.target === "CARRIED_STANDING_TIME") return `ਇੱਕ ਵਿਅਕਤੀ ਰੁਕੀ ਚੱਲਦੀ ਪੱਟੀ ਨੂੰ ${paSeconds(input.stoppedWalkingTime)} ਵਿੱਚ ਪੈਦਲ ਪਾਰ ਕਰਦਾ ਹੈ ਅਤੇ ਉਸੇ ਦਿਸ਼ਾ ਵਿੱਚ ਚੱਲਦੀ ਪੱਟੀ ਉੱਤੇ ਤੁਰਦਿਆਂ ${paSeconds(input.combinedTime)} ਲੈਂਦਾ ਹੈ। ਸਿਰਫ਼ ਖੜ੍ਹੇ ਰਹਿਣ ਨਾਲ ਪੱਟੀ ਉਸ ਨੂੰ ਕਿੰਨੇ ਸਮੇਂ ਵਿੱਚ ਪਾਰ ਕਰਾਏਗੀ?`;
-      return `ਇੱਕ ਵਿਅਕਤੀ ਰੁਕੀ ਪੱਟੀ ਨੂੰ ${paSeconds(input.stoppedWalkingTime)} ਵਿੱਚ ਪੈਦਲ ਪਾਰ ਕਰਦਾ ਹੈ। ਪੱਟੀ ਇਕੱਲੀ ਖੜ੍ਹੇ ਵਿਅਕਤੀ ਨੂੰ ${paSeconds(input.carriedStandingTime)} ਵਿੱਚ ਪਾਰ ਕਰਾਉਂਦੀ ਹੈ। ਪੱਟੀ ਦੀ ਦਿਸ਼ਾ ਵਿੱਚ ਤੁਰਦਿਆਂ ਵਿਅਕਤੀ ਦਾ ਕਿੰਨਾ ਸਮਾਂ ਬਚਦਾ ਹੈ?`;
+      return `ਇੱਕ ਵਿਅਕਤੀ ਰੁਕੀ ਪੱਟੀ ਨੂੰ ${paSeconds(input.stoppedWalkingTime)} ਵਿੱਚ ਪੈਦਲ ਪਾਰ ਕਰਦਾ ਹੈ। ਪੱਟੀ ਇਕੱਲੀ ਖੜ੍ਹੇ ਵਿਅਕਤੀ ਨੂੰ ${paSeconds(input.carriedStandingTime)} ਵਿੱਚ ਪਾਰ ਕਰਾਉਂਦੀ ਹੈ। ਰੁਕੀ ਪੱਟੀ ਉੱਤੇ ਤੁਰਨ ਦੇ ਮੁਕਾਬਲੇ ਚੱਲਦੀ ਪੱਟੀ ਦੀ ਦਿਸ਼ਾ ਵਿੱਚ ਤੁਰ ਕੇ ਕਿੰਨਾ ਸਮਾਂ ਬਚਦਾ ਹੈ?`;
     }
     case "wheelRollState": {
       if (input.target === "DISTANCE") return `ਇੱਕ ਪਹੀਏ ਦਾ ਘੇਰਾ ${paMetres(input.circumference)} ਹੈ। ਬਿਨਾਂ ਫਿਸਲੇ ${paRevs(input.revolutions)} ਚੱਕਰ ਲਗਾਉਣ ਉੱਤੇ ਉਹ ਕਿੰਨੀ ਦੂਰੀ ਤੈਅ ਕਰੇਗਾ?`;

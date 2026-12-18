@@ -31,7 +31,7 @@ export const TSD_USUAL_TIME_FRACTIONAL_SPEED_QL = Object.freeze({
   publiclyPublishable: false as const,
 });
 /** The next free chapter QL after this extension. */
-export const TSD_CHAPTER_NEXT_PERMANENT_QL = "TSD-QL-144" as const;
+export const TSD_CHAPTER_NEXT_PERMANENT_QL = "TSD-QL-150" as const;
 
 export type UsualTimeLang = "en" | "hi" | "pa";
 export type UsualTimeTarget = "USUAL_TIME" | "CHANGED_TIME";

@@ -1,8 +1,11 @@
+import {reviewTsd} from "../quant-v4/topics/Arithmetic/subtopics/TimeSpeedDistance/editorial";
+import {application,applicationOwners} from "../quant-v4/topics/Arithmetic/subtopics/TimeSpeedDistance/exam-applications";
 import { previewTsdCp010StudioCandidate } from "../quant-v4/topics/Arithmetic/subtopics/TimeSpeedDistance/TSD-002/cp010/question-studio-candidate-adapter-exam-real";
 import { previewTsdCp011StudioCandidate } from "../quant-v4/topics/Arithmetic/subtopics/TimeSpeedDistance/TSD-002/cp011/question-studio-candidate";
 import { previewTsdCp012StudioCandidate } from "../quant-v4/topics/Arithmetic/subtopics/TimeSpeedDistance/TSD-002/cp012/question-studio-candidate";
 import {
   TSD_001_QUESTION_STUDIO_CP_IDS,
+  replayTsdCoreRows,
   TSD_001_QUESTION_STUDIO_LANGUAGES,
   generateTsd001QuestionStudioBatch,
 } from "../quant-v4/topics/Arithmetic/subtopics/TimeSpeedDistance/TSD-001/question-studio-adapter";
@@ -87,6 +90,8 @@ function inferCheckpointFromQl(value: unknown): string | undefined {
   const match = String(value ?? "").trim().toUpperCase().match(/^TSD-QL-(\d{3})$/u);
   if (!match) return undefined;
   const ordinal = Number(match[1]);
+  if(ordinal===143)return "TSD-CP-003";
+  if(applicationOwners[match[0]])return applicationOwners[match[0]];
   if ([8, 23, 24, 26, 27, 29, 34, 36].includes(ordinal) || (ordinal >= 38 && ordinal <= 47)) return "TSD-CP-003";
   if (ordinal >= 1 && ordinal <= 23) return "TSD-CP-001";
   if (ordinal >= 24 && ordinal <= 37) return "TSD-CP-002";
@@ -169,8 +174,8 @@ export function tsd001EnginePackage(): QuestionStudioPackageDefinition {
       canonicalLifecycle: "FROZEN",
       studioCheckpointIds: [...TSD_001_QUESTION_STUDIO_CP_IDS],
       frozenButNotStudioCheckpointIds: [],
-      permanentQlRange: "TSD-QL-001..TSD-QL-083",
-      sourceAuthority: "TSD-001 frozen CP001-CP002 (English) and multilingual CP003-CP006 authorities",
+      permanentQlRange: "TSD-QL-001..TSD-QL-083, TSD-QL-143..TSD-QL-148",
+      sourceAuthority: "TSD-001 CP001-CP006 multilingual review and exam applications",
     },
   };
 }
@@ -197,6 +202,7 @@ export function tsd002EnginePackage(): QuestionStudioPackageDefinition {
       frozenStudioLockedCheckpointIds: [...TSD_STUDIO_LOCKED_CP_IDS],
       cp007CompatibleCombinationsPerLocale:
         TSD_CP007_QUESTION_STUDIO_COMPATIBLE_COMBINATIONS_PER_LOCALE,
+      reviewExtensions: ["TSD-QL-149"],
       cp008CompatibleCombinationsPerLocale:
         TSD_CP008_QUESTION_STUDIO_COMPATIBLE_COMBINATIONS_PER_LOCALE,
       cp009CompatibleCombinationsPerLocale:
@@ -287,8 +293,9 @@ function withReviewLifecycle(
     answer: String(answer ?? ""),
     flatExplanation: flattenExplanation(source.explanation),
   });
+  const reviewed=reviewTsd(Number(qlId.slice(-3)),language,String(source.stem??source.text??""),[...(workedLines??flattenExplanation(source.explanation).split(/\n\n/u))],source.input??source.proceduralLogic);
   const polishedLines = polishTsdExplanationLines(
-    workedLines ?? flattenExplanation(source.explanation).split(/\n\n/u),
+    reviewed.lines,
     language,
     String(answer ?? ""),
   );
@@ -311,8 +318,8 @@ function withReviewLifecycle(
     routeMounted: true,
     productionSelectorVisible: true,
     persistenceAllowed: false,
-    text: String(source.text ?? source.stem ?? ""),
-    stem: String(source.stem ?? source.text ?? ""),
+    text: reviewed.stem,
+    stem: reviewed.stem,
     options,
     correct: correctIndex,
     correctIndex,
@@ -406,6 +413,13 @@ function previewTsd002Checkpoint(
     count: 1,
   };
 
+  if(checkpointId==="TSD-CP-008" && qlId==="TSD-QL-149"){
+    if(difficulty==="EASY")throw new Error("TSD-QL-149 requires Medium difficulty.");
+    const index=Array.from(seed).reduce((h,c)=>(h*31+c.charCodeAt(0))>>>0,0)%6;
+    const r=application(149,index,language);
+    return {questions:[{...r,canonicalItemId:r.seed,questionId:r.seed+"-"+language,answer:r.answerText,
+      explanation:r.explanationLines.join("\n\n"),canonicalProblemId:checkpointId,validation:{valid:true}}]};
+  }
   if (checkpointId === "TSD-CP-007") {
     return previewTsdCp007QuestionStudioReview(common as never) as unknown as Readonly<Record<string, unknown>>;
   }
@@ -446,12 +460,12 @@ export function replayTsd002Question(
     throw new Error("TSD-002 review source is missing an exact item identity");
   }
   const difficulty = normalizeDifficulty(payload.difficulty);
-  const preview = (seed: string, locale: QuestionStudioLanguage) => {
+  const preview = (seed: string, locale: QuestionStudioLanguage, pinned=true, band:typeof difficulty|null=difficulty) => {
     const batch = cp === "TSD-CP-009" && locale !== "en"
       ? previewTsdCp009QuestionStudioReview({
           language: locale, seed, count: 1, canonicalItemId: String(payload.canonicalItemId),
         })
-      : previewTsd002Checkpoint(cp, { language: locale, difficulty }, seed);
+      : previewTsd002Checkpoint(cp, { language: locale, difficulty:band??undefined,questionLanguageId:pinned?ql:undefined }, seed);
     const raw = Array.isArray(batch.questions) ? batch.questions[0] as Record<string, unknown> : undefined;
     return raw ? withReviewLifecycle(raw, cp, "TSD-002") : undefined;
   };
@@ -465,8 +479,20 @@ export function replayTsd002Question(
     item?.correctIndex === (payload.correctIndex ?? payload.correct) &&
     JSON.stringify(item?.options) === JSON.stringify(payload.options);
 
+  // Saved batches can have either a fixed type or a randomly selected one.
+  // Use precisely the filters that reconstruct the stored English item.
+  let pinned=true, band:typeof difficulty|null=difficulty;
+  const reconstruct=(seed:string)=>{
+    for(const fixed of [true,false])for(const filter of [difficulty,null]){
+      try {
+        const candidate=preview(seed,"en",fixed,filter);
+        if(matchesSource(candidate)){pinned=fixed;band=filter;return candidate;}
+      } catch { /* A saved row can have no candidates under a different filter. */ }
+    }
+    return undefined;
+  };
   let sourceSeed = exactSeed;
-  let english = sourceSeed ? preview(sourceSeed, "en") : undefined;
+  let english = sourceSeed ? reconstruct(sourceSeed) : undefined;
   if (!sourceSeed && typeof assignmentSeed === "string") {
     const checkpointScope = context?.checkpointId;
     const start = checkpointScope === "MIXED" ? TSD_002_REGISTERED_CP_IDS.indexOf(cp) : 0;
@@ -478,7 +504,7 @@ export function replayTsd002Question(
     // Match the original attempt within the generator's original search bound.
     for (let attempt = start; attempt < 50 * 24; attempt += stride) {
       const candidateSeed = `${assignmentSeed}:${cp}:${attempt}`;
-      const candidate = preview(candidateSeed, "en");
+      const candidate = reconstruct(candidateSeed);
       if (!matchesSource(candidate)) continue;
       english = candidate;
       sourceSeed = candidateSeed;
@@ -489,7 +515,7 @@ export function replayTsd002Question(
     throw new Error("TSD-002 saved English source could not be replayed exactly");
   }
   if (language === "en") return english;
-  const variant = preview(sourceSeed, language);
+  const variant = preview(sourceSeed, language,pinned,band);
   if (!variant || variant.canonicalItemId !== english.canonicalItemId ||
       variant.qlId !== english.qlId || variant.correctIndex !== english.correctIndex) {
     throw new Error("TSD-002 localized item or answer position differs from its English source");
@@ -515,7 +541,9 @@ async function generateTsd002Batch(
   for (let attempt = 0; attempt < maxAttempts && questions.length < count; attempt += 1) {
     const checkpointId = checkpoints[attempt % checkpoints.length]!;
     const itemSeed = `${batchSeed}:${checkpointId}:${attempt}`;
-    const preview = previewTsd002Checkpoint(checkpointId, request, itemSeed);
+    const includeWalkers=checkpointId==="TSD-CP-008" && !request.questionLanguageId && normalizeDifficulty(request.difficulty)!=="Easy" &&
+      (Array.from(batchSeed).reduce((n,c)=>n+c.charCodeAt(0),0)+Math.floor(attempt/checkpoints.length))%10===0;
+    const preview = previewTsd002Checkpoint(checkpointId, includeWalkers?{...request,questionLanguageId:"TSD-QL-149"}:request, itemSeed);
     const raw = Array.isArray(preview.questions)
       ? preview.questions[0] as Readonly<Record<string, unknown>> | undefined
       : undefined;
@@ -526,7 +554,7 @@ async function generateTsd002Batch(
       checkpointId,
       String(normalized.qlId ?? normalized.questionLanguageId ?? ""),
       String(normalized.stem ?? normalized.text ?? ""),
-      JSON.stringify(normalized.options ?? []),
+
     ].join("|");
     if (fingerprints.has(fingerprint)) continue;
     fingerprints.add(fingerprint);
@@ -612,3 +640,18 @@ export const TSD_CURRENT_STUDIO_AUTHORITY = Object.freeze({
   reviewOnlyLifecycleId:
     QUESTION_STUDIO_STANDARD_REVIEW_ONLY_LIFECYCLE_V1.lifecycleId,
 });
+
+export function replayTsd001Question(payload:Record<string,unknown>,language:QuestionStudioLanguage) {
+ const cp=String(payload.canonicalProblemId??payload.cpId),ql=String(payload.questionLanguageId??payload.qlId);
+ const variants=replayTsdCoreRows(cp,ql,String(payload.seed),language);
+ for(const {english,localized} of variants){
+   if(payload.questionId && payload.questionId!==english.questionId)continue;
+   const original=withReviewLifecycle(english,cp,"TSD-001");
+   if(original.stem!==(payload.stem??payload.text)||original.explanation!==payload.explanation||
+      JSON.stringify(original.options)!==JSON.stringify(payload.options)||original.correctIndex!==(payload.correctIndex??payload.correct))continue;
+   const result=withReviewLifecycle(localized,cp,"TSD-001");
+   if(result.correctIndex!==original.correctIndex)throw Error("TSD-001 answer position mismatch");
+   return result;
+ }
+ throw Error("TSD-001 source could not be replayed exactly");
+}

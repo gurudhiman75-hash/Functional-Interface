@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { TSD_001_BASIC_STUDIO_ROWS } from "./question-studio-adapter-cp003-cp004";
 const rows = TSD_001_BASIC_STUDIO_ROWS.filter((r) => r.language === "en" && (r.cpId === "TSD-CP-001" || r.cpId === "TSD-CP-002"));
-assert.equal(rows.length, 111);
+assert.equal(rows.filter(r=>r.qlId!=="TSD-QL-144").length,111);assert.equal(rows.length,117);
 const WORKED = new Set(["referenceTripDistanceAtChangedConditions","referenceTripTimeAtChangedConditions","speedByProportion","unknownSegmentDistanceFromAverage","unknownRoundTripLegSpeedFromAverage","oneWayDistanceFromRoundTripData","distanceRatioFromAverageAndSpeeds"]);
 let worked = 0;
 for (const r of rows) {
