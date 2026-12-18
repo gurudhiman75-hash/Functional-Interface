@@ -428,7 +428,6 @@ export function QuestionStudioCockpitPage() {
   const isPercentage = /^PCT-00[1-7]$/.test(packageId);
   const coveringPercentage = fullPercentage && isPercentage;
   const fullCoverage = coveringPercentage || coveringNumbers || coveringMixture || coveringRatio;
-  const stagingAsyncSelected = !fullCoverage && asyncPreference;
   const [coverage, setCoverage] = useState<NumberCoverage | null>(null);
   const [coverageError, setCoverageError] = useState(false);
   useEffect(() => {
@@ -492,9 +491,8 @@ export function QuestionStudioCockpitPage() {
   ), [enabledPackages]);
 
   const subjects = useMemo(
-    () => sortSubjects([...new Set(enabledPackages.filter(entry =>
-      !CHAPTER_ASYNC_ENABLED || !stagingAsyncSelected || isProductionChapterPackage(entry)).map(packageSubject))]),
-    [enabledPackages, stagingAsyncSelected],
+    () => sortSubjects([...new Set(enabledPackages.map(packageSubject))]),
+    [enabledPackages],
   );
 
   const reviewSubjects = useMemo(() => sortSubjects([...new Set(enabledPackages.map(packageSubject))]), [enabledPackages]);
@@ -679,9 +677,8 @@ export function QuestionStudioCockpitPage() {
   }, [subject, subjects]);
 
   const subjectPackages = useMemo(
-    () => enabledPackages.filter((entry) => packageSubject(entry) === subject
-      && (!CHAPTER_ASYNC_ENABLED || !stagingAsyncSelected || isProductionChapterPackage(entry))),
-    [enabledPackages, subject, stagingAsyncSelected],
+    () => enabledPackages.filter((entry) => packageSubject(entry) === subject),
+    [enabledPackages, subject],
   );
 
   const mainTopics = useMemo(
@@ -744,6 +741,10 @@ export function QuestionStudioCockpitPage() {
     const source = chapterPackages.find(entry => entry.packageId === packageId);
     return source && { ...source, numberSystemCoverage: coveringNumbers, mixtureCoverage: coveringMixture, ratioCoverage: coveringRatio, percentageCoverage: coveringPercentage };
   }, [chapterPackages, packageId, coveringNumbers, coveringMixture, coveringRatio, coveringPercentage]);
+  // Queue eligibility affects submission only. Keep the editor's preference across package changes.
+  const queueAvailable = !fullCoverage && !!activePackage &&
+    (!CHAPTER_ASYNC_ENABLED || isProductionChapterPackage(activePackage));
+  const stagingAsyncSelected = queueAvailable && asyncPreference;
   const [selectedQl, setSelectedQl] = useState('');
   const qlChoices = useMemo(() => reasoningTypes(activePackage ?? undefined, exam), [activePackage, exam]);
   const exactQl = qlChoices.includes(selectedQl) ? selectedQl : '';
@@ -2082,7 +2083,12 @@ export function QuestionStudioCockpitPage() {
             <Field label={CHAPTER_ASYNC_ENABLED && stagingAsyncSelected ? "Server-assigned production seed" : "Optional deterministic seed"}><Input value={seed} onChange={(event) => setSeed(event.target.value)} disabled={CHAPTER_ASYNC_ENABLED && stagingAsyncSelected} placeholder={CHAPTER_ASYNC_ENABLED && stagingAsyncSelected ? "Assigned after enqueue" : "Leave blank for a fresh generated seed"} /></Field>
 
             <div className="space-y-2">
-              {ASYNC_ENABLED && !fullCoverage && (
+              {CHAPTER_ASYNC_ENABLED && activePackage && !fullCoverage && !queueAvailable && (
+                <p className="max-w-80 text-xs text-muted-foreground" role="status">
+                  This package uses standard generation. The production queue is unavailable for it.
+                </p>
+              )}
+              {ASYNC_ENABLED && queueAvailable && (
                 <label className="flex max-w-80 items-start gap-2 text-xs text-muted-foreground">
                   <Checkbox checked={stagingAsyncSelected}
                     onCheckedChange={(value) => setStagingAsyncSelected(value === true)}
