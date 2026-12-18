@@ -208,7 +208,7 @@ export function generateCP014F07(seed:number,difficulty:PunjabiDifficulty){
  });
 }
 
-const VERDICTS=["ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ","ਕੇਵਲ ਕਥਨ 1 ਸਹੀ ਹੈ","ਕੇਵਲ ਕਥਨ 2 ਸਹੀ ਹੈ","ਦੋਵੇਂ ਕਥਨ ਗਲਤ ਹਨ"] as const;
+const VERDICTS=["ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ","ਕੇਵਲ ਕਥਨ 1 ਸਹੀ ਹੈ","ਕੇਵਲ ਕਥਨ 2 ਸਹੀ ਹੈ","ਦੋਵੇਂ ਕਥਨ ਗ਼ਲਤ ਹਨ"] as const;
 export function generateCP014F08(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Hard"],"F08");
  const n=CP014_ADMIN_TERMS.length,cap=n*4,r=ord(seed,cap),pattern=r%4,firstIndex=Math.floor(r/4);
@@ -337,7 +337,7 @@ export function generateCP014F13(seed:number,difficulty:PunjabiDifficulty){
   seed,difficulty,familyId:"F13",subtype:"MEANING_CHANGING_TRANSLATION_ERROR",
   stem:pickVariant([
    "ਹੇਠ ਲਿਖੇ ਅੰਗਰੇਜ਼ੀ–ਪੰਜਾਬੀ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਜੋੜੇ ਵਿੱਚ ਮੂਲ ਅਰਥ ਬਦਲ ਗਿਆ ਹੈ?",
-   "ਕਿਹੜਾ ਅਨੁਵਾਦ-ਜੋੜਾ ਅਰਥਕ ਤੌਰ ’ਤੇ ਗਲਤ ਹੈ?",
+   "ਕਿਹੜਾ ਅਨੁਵਾਦ-ਜੋੜਾ ਅਰਥਕ ਤੌਰ ’ਤੇ ਗ਼ਲਤ ਹੈ?",
    "ਉਹ ਜੋੜਾ ਚੁਣੋ ਜਿਸ ਵਿੱਚ ਪੰਜਾਬੀ ਅਨੁਵਾਦ ਅੰਗਰੇਜ਼ੀ ਵਾਕ ਦਾ ਭਾਵ ਸਹੀ ਨਹੀਂ ਰੱਖਦਾ।"
   ],r),
   correctAnswer:translationPair(a.english,wrong),

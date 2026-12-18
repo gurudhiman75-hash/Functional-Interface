@@ -71,7 +71,7 @@ export const CP014_PASSAGES: readonly ReadingPassageItem[] = [
     id: "PSG-002",
     title: "ਪੰਜਾਬ ਦੇ ਦਰਿਆ ਅਤੇ ਜੀਵਨ-ਧਾਰਾ",
     textPa:
-      "'ਪੰਜਾਬ' ਸ਼ਬਦ ਫ਼ਾਰਸੀ ਭਾਸ਼ਾ ਦੇ ਦੋ ਸ਼ਬਦਾਂ 'ਪੰਜ' (ਪੰਜ) ਅਤੇ 'ਆਬ' (ਪਾਣੀ/ਦਰਿਆ) ਦੇ ਸੁਮੇਲ ਤੋਂ ਬਣਿਆ ਹੈ, ਜਿਸ ਦਾ ਅਰਥ ਹੈ ਪੰਜ ਦਰਿਆਵਾਂ ਦੀ ਧਰਤੀ। ਇਹ ਪੰਜ ਦਰਿਆ ਸਤਲੁਜ, ਬਿਆਸ, ਰਾਵੀ, ਝਨਾਅ ਅਤੇ ਜੇਹਲਮ ਹਨ। ਇਹਨਾਂ ਦਰਿਆਵਾਂ ਨੇ ਸਦੀਆਂ ਤੋਂ ਪੰਜਾਬ ਦੀ ਮਿੱਟੀ ਨੂੰ ਬਹੁਤ ਜ਼ਰਖ਼ੇਜ਼ ਬਣਾਇਆ ਹੈ, ਜਿਸ ਸਦਕਾ ਪੰਜਾਬ ਭਾਰਤ ਦਾ 'ਅੰਨ-ਭੰਡਾਰ' ਅਖਵਾਉਂਦਾ ਹੈ। ਭਾਖੜਾ ਡੈਮ ਵਰਗੇ ਵਿਸ਼ਾਲ ਪ੍ਰੋਜੈਕਟਾਂ ਨੇ ਨਹਿਰੀ ਪ੍ਰਣਾਲੀ ਰਾਹੀਂ ਖੇਤੀਬਾੜੀ ਅਤੇ ਬਿਜਲੀ ਉਤਪਾਦਨ ਵਿੱਚ ਇਨਕਲਾਬ ਲਿਆਂਦਾ ਹੈ। ਦਰਿਆਵਾਂ ਦਾ ਇਹ ਨਿਰੰਤਰ ਵਹਾਅ ਪੰਜਾਬ ਦੇ ਆਰਥਿਕ ਅਤੇ ਸੱਭਿਆਚਾਰਕ ਜੀਵਨ ਦੀ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਹੈ।",
+      "'ਪੰਜਾਬ' ਸ਼ਬਦ ਫ਼ਾਰਸੀ ਭਾਸ਼ਾ ਦੇ ਦੋ ਸ਼ਬਦਾਂ 'ਪੰਜ' (ਪੰਜ) ਅਤੇ 'ਆਬ' (ਪਾਣੀ/ਦਰਿਆ) ਦੇ ਸੁਮੇਲ ਤੋਂ ਬਣਿਆ ਹੈ, ਜਿਸ ਦਾ ਅਰਥ ਹੈ ਪੰਜ ਦਰਿਆਵਾਂ ਦੀ ਧਰਤੀ। ਇਹ ਪੰਜ ਦਰਿਆ ਸਤਲੁਜ, ਬਿਆਸ, ਰਾਵੀ, ਝਨਾਅ ਅਤੇ ਜੇਹਲਮ ਹਨ। ਇਨ੍ਹਾਂ ਦਰਿਆਵਾਂ ਨੇ ਸਦੀਆਂ ਤੋਂ ਪੰਜਾਬ ਦੀ ਮਿੱਟੀ ਨੂੰ ਬਹੁਤ ਜ਼ਰਖ਼ੇਜ਼ ਬਣਾਇਆ ਹੈ, ਜਿਸ ਸਦਕਾ ਪੰਜਾਬ ਭਾਰਤ ਦਾ 'ਅੰਨ-ਭੰਡਾਰ' ਅਖਵਾਉਂਦਾ ਹੈ। ਭਾਖੜਾ ਡੈਮ ਵਰਗੇ ਵਿਸ਼ਾਲ ਪ੍ਰੋਜੈਕਟਾਂ ਨੇ ਨਹਿਰੀ ਪ੍ਰਣਾਲੀ ਰਾਹੀਂ ਖੇਤੀਬਾੜੀ ਅਤੇ ਬਿਜਲੀ ਉਤਪਾਦਨ ਵਿੱਚ ਇਨਕਲਾਬ ਲਿਆਂਦਾ ਹੈ। ਦਰਿਆਵਾਂ ਦਾ ਇਹ ਨਿਰੰਤਰ ਵਹਾਅ ਪੰਜਾਬ ਦੇ ਆਰਥਿਕ ਅਤੇ ਸੱਭਿਆਚਾਰਕ ਜੀਵਨ ਦੀ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਹੈ।",
     questions: [
       {
         qId: "PSG-002-Q1",
@@ -261,7 +261,7 @@ export const CP014_PASSAGES: readonly ReadingPassageItem[] = [
   {
   "id": "PSG-007",
   "title": "ਪੰਜਾਬ ਦੇ ਦਰਿਆ ਅਤੇ ਖੇਤੀਬਾੜੀ",
-  "textPa": "ਪੰਜਾਬ ਦਾ ਨਾਮਕਰਨ ਫ਼ਾਰਸੀ ਦੇ ਦੋ ਸ਼ਬਦਾਂ 'ਪੰਜ' ਅਤੇ 'ਆਬ' (ਪਾਣੀ) ਦੇ ਸੁਮੇਲ ਤੋਂ ਹੋਇਆ ਹੈ, ਜਿਸ ਦਾ ਅਰਥ ਹੈ 'ਪੰਜ ਪਾਣੀਆਂ ਦੀ ਧਰਤੀ'। ਇਹ ਪੰਜ ਦਰਿਆ ਸਤਲੁਜ, ਬਿਆਸ, ਰਾਵੀ, ਚਨਾਬ ਅਤੇ ਜਿਹਲਮ ਹਨ। ਇਹਨਾਂ ਦਰਿਆਵਾਂ ਦੁਆਰਾ ਲਿਆਂਦੀ ਗਈ ਉਪਜਾਊ ਜਲੋਢੀ ਮਿੱਟੀ  ਨੇ ਪੰਜਾਬ ਨੂੰ ਹਮੇਸ਼ਾ ਭਾਰਤ ਦਾ ਅੰਨ-ਭੰਡਾਰ ਬਣਾਈ ਰੱਖਿਆ। 1947 ਦੀ ਵੰਡ ਮਗਰੋਂ ਚੜ੍ਹਦੇ ਪੰਜਾਬ (ਭਾਰਤੀ ਪੰਜਾਬ) ਦੇ ਹਿੱਸੇ ਮੁੱਖ ਤੌਰ 'ਤੇ ਸਤਲੁਜ, ਬਿਆਸ ਅਤੇ ਕੁਝ ਹਿੱਸਾ ਰਾਵੀ ਦਾ ਆਇਆ। ਨਹਿਰੀ ਸਿੰਜਾਈ ਪ੍ਰਣਾਲੀ ਅਤੇ ਟਿਊਬਵੈੱਲਾਂ ਦੇ ਵਿਸਥਾਰ ਨੇ ਹਰੀ ਕ੍ਰਾਂਤੀ ਵਿੱਚ ਇਤਿਹਾਸਕ ਭੂਮਿਕਾ ਨਿਭਾਈ।",
+  "textPa": "ਪੰਜਾਬ ਦਾ ਨਾਮਕਰਨ ਫ਼ਾਰਸੀ ਦੇ ਦੋ ਸ਼ਬਦਾਂ 'ਪੰਜ' ਅਤੇ 'ਆਬ' (ਪਾਣੀ) ਦੇ ਸੁਮੇਲ ਤੋਂ ਹੋਇਆ ਹੈ, ਜਿਸ ਦਾ ਅਰਥ ਹੈ 'ਪੰਜ ਪਾਣੀਆਂ ਦੀ ਧਰਤੀ'। ਇਹ ਪੰਜ ਦਰਿਆ ਸਤਲੁਜ, ਬਿਆਸ, ਰਾਵੀ, ਚਨਾਬ ਅਤੇ ਜਿਹਲਮ ਹਨ। ਇਨ੍ਹਾਂ ਦਰਿਆਵਾਂ ਦੁਆਰਾ ਲਿਆਂਦੀ ਗਈ ਉਪਜਾਊ ਜਲੋਢੀ ਮਿੱਟੀ  ਨੇ ਪੰਜਾਬ ਨੂੰ ਹਮੇਸ਼ਾ ਭਾਰਤ ਦਾ ਅੰਨ-ਭੰਡਾਰ ਬਣਾਈ ਰੱਖਿਆ। 1947 ਦੀ ਵੰਡ ਮਗਰੋਂ ਚੜ੍ਹਦੇ ਪੰਜਾਬ (ਭਾਰਤੀ ਪੰਜਾਬ) ਦੇ ਹਿੱਸੇ ਮੁੱਖ ਤੌਰ 'ਤੇ ਸਤਲੁਜ, ਬਿਆਸ ਅਤੇ ਕੁਝ ਹਿੱਸਾ ਰਾਵੀ ਦਾ ਆਇਆ। ਨਹਿਰੀ ਸਿੰਜਾਈ ਪ੍ਰਣਾਲੀ ਅਤੇ ਟਿਊਬਵੈੱਲਾਂ ਦੇ ਵਿਸਥਾਰ ਨੇ ਹਰੀ ਕ੍ਰਾਂਤੀ ਵਿੱਚ ਇਤਿਹਾਸਕ ਭੂਮਿਕਾ ਨਿਭਾਈ।",
   "questions": [
     {
       "qId": "PSG-007-Q1",
@@ -671,7 +671,7 @@ export const CP014_ADMIN_TERMS: readonly CP014AdministrativeAuthority[] = [
   {id:"ADM-A071",donorIds:["ADM-071"],englishTerm:"Reimbursement",punjabiTerm:"ਪ੍ਰਤੀਪੂਰਤੀ",distractors:["ਅਗਾਊਂ ਕਰਜ਼ਾ","ਕਟੌਤੀ","ਜੁਰਮਾਨਾ"],explanationPa:"‘Reimbursement’ ਦਾ ਪੰਜਾਬੀ ਪ੍ਰਬੰਧਕੀ ਰੂਪ ‘ਪ੍ਰਤੀਪੂਰਤੀ’ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
   {id:"ADM-A072",donorIds:["ADM-072","ADM-119","ADM-265"],englishTerm:"Lien",punjabiTerm:"ਸੇਵਾ-ਹੱਕ",distractors:["ਪੈਨਸ਼ਨ","ਗ੍ਰੈਚੁਟੀ","ਤਨਜ਼ਲੀ"],explanationPa:"‘Lien’ ਦਾ ਪੰਜਾਬੀ ਪ੍ਰਬੰਧਕੀ ਰੂਪ ‘ਸੇਵਾ-ਹੱਕ’ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
   {id:"ADM-A073",donorIds:["ADM-073"],englishTerm:"Commutation",punjabiTerm:"ਰੂਪਾਂਤਰਨ",distractors:["ਸੇਵਾ-ਮੁਕਤੀ","ਵਾਧਾ","ਜੁਰਮਾਨਾ"],explanationPa:"‘Commutation’ ਦਾ ਪੰਜਾਬੀ ਪ੍ਰਬੰਧਕੀ ਰੂਪ ‘ਰੂਪਾਂਤਰਨ’ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
-  {id:"ADM-A074",donorIds:["ADM-074"],englishTerm:"Exemption",punjabiTerm:"ਛੋਟ",distractors:["ਜ਼ੁਰਮਾਨਾ","ਸ਼ਰਤ","ਨਿਰੀਖਣ"],explanationPa:"‘Exemption’ ਦਾ ਪੰਜਾਬੀ ਪ੍ਰਬੰਧਕੀ ਰੂਪ ‘ਛੋਟ’ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
+  {id:"ADM-A074",donorIds:["ADM-074"],englishTerm:"Exemption",punjabiTerm:"ਛੋਟ",distractors:["ਜੁਰਮਾਨਾ","ਸ਼ਰਤ","ਨਿਰੀਖਣ"],explanationPa:"‘Exemption’ ਦਾ ਪੰਜਾਬੀ ਪ੍ਰਬੰਧਕੀ ਰੂਪ ‘ਛੋਟ’ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
   {id:"ADM-A075",donorIds:["ADM-075"],englishTerm:"Concurrence",punjabiTerm:"ਸਹਿਮਤੀ",distractors:["ਵਿਰੋਧ","ਇਤਰਾਜ਼","ਮੁਅੱਤਲੀ"],explanationPa:"‘Concurrence’ ਦਾ ਪੰਜਾਬੀ ਪ੍ਰਬੰਧਕੀ ਰੂਪ ‘ਸਹਿਮਤੀ’ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
   {id:"ADM-A076",donorIds:["ADM-076","ADM-248"],englishTerm:"Demotion",punjabiTerm:"ਪਦ-ਘਟੌਤੀ",distractors:["ਪਦ-ਉੱਨਤੀ","ਤਬਾਦਲਾ","ਸੇਵਾ-ਮੁਕਤੀ"],explanationPa:"‘Demotion’ ਦਾ ਪੰਜਾਬੀ ਪ੍ਰਬੰਧਕੀ ਰੂਪ ‘ਪਦ-ਘਟੌਤੀ’ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
   {id:"ADM-A077",donorIds:["ADM-077","ADM-220"],englishTerm:"Suspension",punjabiTerm:"ਮੁਅੱਤਲੀ",distractors:["ਬਰਖ਼ਾਸਤਗੀ","ਬਹਾਲੀ","ਤਰੱਕੀ"],explanationPa:"‘Suspension’ ਦਾ ਪੰਜਾਬੀ ਪ੍ਰਬੰਧਕੀ ਰੂਪ ‘ਮੁਅੱਤਲੀ’ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
@@ -735,7 +735,7 @@ export const CP014_ADMIN_TERMS: readonly CP014AdministrativeAuthority[] = [
   {id:"ADM-A135",donorIds:["ADM-172"],englishTerm:"Overtime",punjabiTerm:"ਓਵਰਟਾਈਮ",distractors:["ਹਾਜ਼ਰੀ ਭੱਤਾ","ਸਾਲਾਨਾ ਬੋਨਸ","ਪੈਨਸ਼ਨ"],explanationPa:"‘Overtime’ ਦਾ ਪੰਜਾਬੀ ਪ੍ਰਬੰਧਕੀ ਰੂਪ ‘ਓਵਰਟਾਈਮ’ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
   {id:"ADM-A136",donorIds:["ADM-175"],englishTerm:"Ledger",punjabiTerm:"ਖਾਤਾ-ਵਹੀ",distractors:["ਡਾਇਰੀ","ਹਾਜ਼ਰੀ ਕਿਤਾਬ","ਰਸੀਦ ਕਾਪੀ"],explanationPa:"‘Ledger’ ਦਾ ਪੰਜਾਬੀ ਪ੍ਰਬੰਧਕੀ ਰੂਪ ‘ਖਾਤਾ-ਵਹੀ’ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
   {id:"ADM-A137",donorIds:["ADM-176"],englishTerm:"Balance Sheet",punjabiTerm:"ਸੰਤੁਲਨ ਪੱਤਰ",distractors:["ਲਾਭ-ਹਾਨੀ ਖਾਤਾ","ਨਕਦ ਵਹੀ","ਸਟਾਕ ਰਜਿਸਟਰ"],explanationPa:"‘Balance Sheet’ ਦਾ ਪੰਜਾਬੀ ਪ੍ਰਬੰਧਕੀ ਰੂਪ ‘ਸੰਤੁਲਨ ਪੱਤਰ’ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
-  {id:"ADM-A138",donorIds:["ADM-177"],englishTerm:"Voucher",punjabiTerm:"ਵਾਊਚਰ",distractors:["ਡਰਾਫਟ","ਚੈੱਕਬੁੱਕ","ਪਾਸਬੁੱਕ"],explanationPa:"‘Voucher’ ਦਾ ਪੰਜਾਬੀ ਪ੍ਰਬੰਧਕੀ ਰੂਪ ‘ਵਾਊਚਰ’ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
+  {id:"ADM-A138",donorIds:["ADM-177"],englishTerm:"Voucher",punjabiTerm:"ਵਾਊਚਰ",distractors:["ਡਰਾਫ਼ਟ","ਚੈੱਕਬੁੱਕ","ਪਾਸਬੁੱਕ"],explanationPa:"‘Voucher’ ਦਾ ਪੰਜਾਬੀ ਪ੍ਰਬੰਧਕੀ ਰੂਪ ‘ਵਾਊਚਰ’ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
   {id:"ADM-A139",donorIds:["ADM-178"],englishTerm:"Deficit",punjabiTerm:"ਘਾਟਾ",distractors:["ਵਾਧਾ","ਬੱਚਤ","ਮੁਨਾਫ਼ਾ"],explanationPa:"‘Deficit’ ਦਾ ਪੰਜਾਬੀ ਪ੍ਰਬੰਧਕੀ ਰੂਪ ‘ਘਾਟਾ’ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
   {id:"ADM-A140",donorIds:["ADM-179"],englishTerm:"Surplus",punjabiTerm:"ਵਾਧੂ",distractors:["ਘਾਟਾ","ਕਰਜ਼ਾ","ਨੁਕਸਾਨ"],explanationPa:"‘Surplus’ ਦਾ ਪੰਜਾਬੀ ਪ੍ਰਬੰਧਕੀ ਰੂਪ ‘ਵਾਧੂ’ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
   {id:"ADM-A141",donorIds:["ADM-180"],englishTerm:"Inflation",punjabiTerm:"ਮੁਦਰਾਸਫੀਤੀ",distractors:["ਮੰਦੀ","ਕਰੰਸੀ ਮੁੱਲ ਵਾਧਾ","ਸਸਤਾਪਣ"],explanationPa:"‘Inflation’ ਦਾ ਪੰਜਾਬੀ ਪ੍ਰਬੰਧਕੀ ਰੂਪ ‘ਮੁਦਰਾਸਫੀਤੀ’ ਹੈ।",sourceStatus:"REVIEW_PENDING"},

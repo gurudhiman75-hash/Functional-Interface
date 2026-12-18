@@ -295,7 +295,7 @@ export const CP006_TRANSITIVITY_CONVERSIONS:readonly CP006TransitivityConversion
  {id:"TRN-R035",donorId:"TRN-D035",intransitive:"ਜਾਗਣਾ",transitive:"ਜਗਾਉਣਾ",explanationPa:"ਅਕਰਮਕ ‘ਜਾਗਣਾ’ ਦਾ ਸਕਰਮਕ ਰੂਪ ‘ਜਗਾਉਣਾ’ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
  {id:"TRN-R036",donorId:"TRN-D036",intransitive:"ਘੁੰਮਣਾ",transitive:"ਘੁਮਾਉਣਾ",explanationPa:"ਅਕਰਮਕ ‘ਘੁੰਮਣਾ’ ਦਾ ਸਕਰਮਕ ਰੂਪ ‘ਘੁਮਾਉਣਾ’ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
  {id:"TRN-R037",donorId:"TRN-D037",intransitive:"ਕੰਬਣਾ",transitive:"ਕੰਬਾਉਣਾ",explanationPa:"ਅਕਰਮਕ ‘ਕੰਬਣਾ’ ਦਾ ਸਕਰਮਕ ਰੂਪ ‘ਕੰਬਾਉਣਾ’ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
- {id:"TRN-R038",donorId:"TRN-D038",intransitive:"ਵੱਧਣਾ",transitive:"ਵਧਾਉਣਾ",explanationPa:"ਅਕਰਮਕ ‘ਵੱਧਣਾ’ ਦਾ ਸਕਰਮਕ ਰੂਪ ‘ਵਧਾਉਣਾ’ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
+ {id:"TRN-R038",donorId:"TRN-D038",intransitive:"ਵਧਣਾ",transitive:"ਵਧਾਉਣਾ",explanationPa:"ਅਕਰਮਕ ‘ਵਧਣਾ’ ਦਾ ਸਕਰਮਕ ਰੂਪ ‘ਵਧਾਉਣਾ’ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
  {id:"TRN-R039",donorId:"TRN-D039",intransitive:"ਘਟਣਾ",transitive:"ਘਟਾਉਣਾ",explanationPa:"ਅਕਰਮਕ ‘ਘਟਣਾ’ ਦਾ ਸਕਰਮਕ ਰੂਪ ‘ਘਟਾਉਣਾ’ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
 ] as const;
 

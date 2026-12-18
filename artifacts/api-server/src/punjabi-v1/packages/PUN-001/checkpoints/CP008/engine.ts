@@ -78,7 +78,7 @@ export function generateCP008F07(seed:number,difficulty:PunjabiDifficulty){
   explanation:`${affixNote(p,affixById(p.affixId))}\n${affixNote(s,affixById(s.affixId))}`,
   authorityIds:[p.affixId,p.id,s.affixId,s.id]});
 }
-const VERDICTS=["ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ","ਕੇਵਲ ਕਥਨ 1 ਸਹੀ ਹੈ","ਕੇਵਲ ਕਥਨ 2 ਸਹੀ ਹੈ","ਦੋਵੇਂ ਕਥਨ ਗਲਤ ਹਨ"] as const;
+const VERDICTS=["ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ","ਕੇਵਲ ਕਥਨ 1 ਸਹੀ ਹੈ","ਕੇਵਲ ਕਥਨ 2 ਸਹੀ ਹੈ","ਦੋਵੇਂ ਕਥਨ ਗ਼ਲਤ ਹਨ"] as const;
 function wrongAffix(a:CP008AffixAuthority){const pool=a.type==="PREFIX"?CP008_PREFIX_AFFIXES:CP008_SUFFIX_AFFIXES;return pool.find(x=>x.id!==a.id)!.affix;}
 export function generateCP008F08(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Hard"],"F08");const pairCap=CP008_PREFIX_DERIVATIONS.length*CP008_SUFFIX_DERIVATIONS.length,cap=pairCap*4,r=ord(seed,cap),pattern=r%4,pair=Math.floor(r/4),p=CP008_PREFIX_DERIVATIONS[Math.floor(pair/CP008_SUFFIX_DERIVATIONS.length)]!,s=CP008_SUFFIX_DERIVATIONS[pair%CP008_SUFFIX_DERIVATIONS.length]!;

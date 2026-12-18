@@ -91,7 +91,7 @@ function buildBlankSurface(item:SentenceCorrectionItem):CP013BlankSurface|null{
 }
 export const CP013_BLANK_SURFACES=CP013_CORRECTION_ITEMS.map(buildBlankSurface).filter((x):x is CP013BlankSurface=>Boolean(x));
 
-const VERDICTS=["ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ","ਕੇਵਲ ਕਥਨ 1 ਸਹੀ ਹੈ","ਕੇਵਲ ਕਥਨ 2 ਸਹੀ ਹੈ","ਦੋਵੇਂ ਕਥਨ ਗਲਤ ਹਨ"] as const;
+const VERDICTS=["ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ","ਕੇਵਲ ਕਥਨ 1 ਸਹੀ ਹੈ","ਕੇਵਲ ਕਥਨ 2 ਸਹੀ ਹੈ","ਦੋਵੇਂ ਕਥਨ ਗ਼ਲਤ ਹਨ"] as const;
 function wrongClassLabel(item:SentenceClassificationItem,seed:number){
  const correct=classLabel(item),candidates:string[]=[];
  for(const structure of STRUCTURES)for(const fn of FUNCTIONS){const v=`${structure} — ${fn}`;if(v!==correct)candidates.push(v);}
@@ -189,7 +189,7 @@ export function generateCP013F06(seed:number,difficulty:PunjabiDifficulty){
  return assemble({
   seed,difficulty,familyId:"F06",subtype:"GRAMMATICAL_ERROR_DIAGNOSIS",
   stem:pickVariant([
-   `ਵਾਕ “${a.incorrectSentence}” ਵਿੱਚ ਮੁੱਖ ਵਿਆਕਰਨਕ ਗਲਤੀ ਕਿਸ ਕਿਸਮ ਦੀ ਹੈ?`,
+   `ਵਾਕ “${a.incorrectSentence}” ਵਿੱਚ ਮੁੱਖ ਵਿਆਕਰਨਕ ਗ਼ਲਤੀ ਕਿਸ ਕਿਸਮ ਦੀ ਹੈ?`,
    `“${a.incorrectSentence}” ਦੀ ਅਸ਼ੁੱਧੀ ਨੂੰ ਸਹੀ ਤਰ੍ਹਾਂ ਪਛਾਣੋ।`,
    `ਦਿੱਤੇ ਵਾਕ ਵਿੱਚ ਕਿਹੜੀ ਵਿਆਕਰਨਕ ਅਸ਼ੁੱਧੀ ਹੈ?\n${a.incorrectSentence}`
   ],i),
@@ -262,9 +262,9 @@ export function generateCP013F10(seed:number,difficulty:PunjabiDifficulty){
  return assemble({
   seed,difficulty,familyId:"F10",subtype:"GRAMMATICAL_BLANK_COMPLETION",
   stem:pickVariant([
-   `ਖਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਰੂਪ ਚੁਣੋ।\n${a.template}`,
-   `ਵਾਕ ਨੂੰ ਵਿਆਕਰਨ ਪੱਖੋਂ ਸ਼ੁੱਧ ਕਰਨ ਲਈ ਖਾਲੀ ਥਾਂ ਭਰੋ।\n${a.template}`,
-   `ਦਿੱਤੇ ਵਾਕ ਵਿੱਚ ਖਾਲੀ ਥਾਂ ਉੱਤੇ ਕਿਹੜਾ ਰੂਪ ਢੁਕਵਾਂ ਹੈ?\n${a.template}`
+   `ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਰੂਪ ਚੁਣੋ।\n${a.template}`,
+   `ਵਾਕ ਨੂੰ ਵਿਆਕਰਨ ਪੱਖੋਂ ਸ਼ੁੱਧ ਕਰਨ ਲਈ ਖ਼ਾਲੀ ਥਾਂ ਭਰੋ।\n${a.template}`,
+   `ਦਿੱਤੇ ਵਾਕ ਵਿੱਚ ਖ਼ਾਲੀ ਥਾਂ ਉੱਤੇ ਕਿਹੜਾ ਰੂਪ ਢੁਕਵਾਂ ਹੈ?\n${a.template}`
   ],i),
   correctAnswer:a.correct,distractors:a.distractors,
   explanation:a.explanation,authorityIds:[a.authorityId]
