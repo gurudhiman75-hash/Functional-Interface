@@ -1,3 +1,4 @@
+import { workedSteps } from "../worked-steps";
 import { applicationStem } from "./application-stems";
 import { transformationStem } from "./transformation-stem";
 import { reverseText } from "./reverse-chain";
@@ -53,7 +54,7 @@ export function runRap002Pipeline(cpId: Rap002CanonicalProblemId = "RAP-CP-007",
     answer: solver.answer,
     parameters,
     solver,
-    explanation,
+    explanation: { ...explanation, lines: workedSteps(explanation.lines, parameters.language) },
     mathJax: solver.mathJax,
   };
   const validation = validateRap002QuestionPackage({ ...basePackage, validation: { valid: false, checks: [] } });

@@ -100,23 +100,9 @@ export function compactEnglishRapExplanation<T extends CompactRapExplanationLike
     return !SUPPORT_ONLY_PROSE.test(prosePart(line));
   });
 
-  const selected = new Set<string>();
-  const intro = proseLines[0];
-  if (intro) selected.add(intro);
-
-  const mathBudget = maxMeaningful - (final ? 1 : 0) - selected.size;
-  for (const line of mathLines.slice(0, Math.max(1, mathBudget))) selected.add(line);
-
-  if (selected.size + (final ? 1 : 0) < 3) {
-    for (const line of candidates) {
-      selected.add(line);
-      if (selected.size + (final ? 1 : 0) >= 3) break;
-    }
-  }
-
-  const meaningful = candidates.filter((line) => selected.has(line));
-  if (final) meaningful.push(final);
-  const compacted = meaningful.slice(0, maxMeaningful);
+  const kept = new Set([...proseLines, ...mathLines]);
+  const compacted = candidates.filter(line => kept.has(line));
+  if (final) compacted.push(final);
 
   while (compacted.length < padToLength) compacted.push("");
   return { ...explanation, lines: compacted };

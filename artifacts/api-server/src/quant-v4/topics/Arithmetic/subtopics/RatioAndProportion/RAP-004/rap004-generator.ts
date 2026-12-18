@@ -148,9 +148,9 @@ function ql001(rng: Rng): Rap004Case {
     answer: { en: `${A} : ${B}`, hi: `${A} : ${B}`, pa: `${A} : ${B}` },
     distractors: textWrongs(`${A} : ${B}`, [`${a * a} : ${b}`, `${a} : ${b * b}`, `${a * a * a} : ${b * b * b}`, `${a * 2} : ${b + a}`]),
     explanation: {
-      en: [`The duplicate ratio means the ratio of the squares of the two terms.`, math(`${a}^2 : ${b}^2 = ${A} : ${B}`)],
-      hi: [`द्विगुणित अनुपात का अर्थ है दोनों पदों के वर्गों का अनुपात।`, math(`${a}^2 : ${b}^2 = ${A} : ${B}`)],
-      pa: [`ਦੁਗੁਣਿਤ ਅਨੁਪਾਤ ਦਾ ਮਤਲਬ ਹੈ ਦੋਵਾਂ ਪਦਾਂ ਦੇ ਵਰਗਾਂ ਦਾ ਅਨੁਪਾਤ।`, math(`${a}^2 : ${b}^2 = ${A} : ${B}`)],
+      en: [`Square each number and keep them in the same order.`, math(`(${a}\\times ${a}):(${b}\\times ${b})=${A}:${B}`)],
+      hi: [`दोनों संख्याओं का वर्ग करें और उन्हें उसी क्रम में लिखें।`, math(`(${a}\\times ${a}):(${b}\\times ${b})=${A}:${B}`)],
+      pa: [`ਦੋਵਾਂ ਸੰਖਿਆਵਾਂ ਦਾ ਵਰਗ ਕਰੋ ਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਉਸੇ ਕ੍ਰਮ ਵਿੱਚ ਲਿਖੋ।`, math(`(${a}\\times ${a}):(${b}\\times ${b})=${A}:${B}`)],
     },
     variables: { a, b },
     numeric: `${A}:${B}`, numericKind: "RATIO",
@@ -170,9 +170,9 @@ function ql002(rng: Rng): Rap004Case {
     answer: { en: `${A} : ${B}`, hi: `${A} : ${B}`, pa: `${A} : ${B}` },
     distractors: textWrongs(`${A} : ${B}`, [`${a * a} : ${b * b}`, `${a * 3} : ${b * 3 + 1}`, `${a ** 3} : ${b * b}`, `${a * a} : ${b ** 3}`]),
     explanation: {
-      en: [`The triplicate ratio means the ratio of the cubes of the two terms.`, math(`${a}^3 : ${b}^3 = ${A} : ${B}`)],
-      hi: [`त्रिगुणित अनुपात का अर्थ है दोनों पदों के घनों का अनुपात।`, math(`${a}^3 : ${b}^3 = ${A} : ${B}`)],
-      pa: [`ਤਿਗੁਣਿਤ ਅਨੁਪਾਤ ਦਾ ਮਤਲਬ ਹੈ ਦੋਵਾਂ ਪਦਾਂ ਦੇ ਘਣਾਂ ਦਾ ਅਨੁਪਾਤ।`, math(`${a}^3 : ${b}^3 = ${A} : ${B}`)],
+      en: [`Cube each number and keep them in the same order.`, math(`(${a}\\times ${a}\\times ${a}):(${b}\\times ${b}\\times ${b})=${A}:${B}`)],
+      hi: [`दोनों संख्याओं का घन करें और उन्हें उसी क्रम में लिखें।`, math(`(${a}\\times ${a}\\times ${a}):(${b}\\times ${b}\\times ${b})=${A}:${B}`)],
+      pa: [`ਦੋਵਾਂ ਸੰਖਿਆਵਾਂ ਦਾ ਘਣ ਕਰੋ ਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਉਸੇ ਕ੍ਰਮ ਵਿੱਚ ਲਿਖੋ।`, math(`(${a}\\times ${a}\\times ${a}):(${b}\\times ${b}\\times ${b})=${A}:${B}`)],
     },
     variables: { a, b },
     numeric: `${A}:${B}`, numericKind: "RATIO",
@@ -192,9 +192,9 @@ function ql003(rng: Rng): Rap004Case {
     answer: { en: `${p} : ${q}`, hi: `${p} : ${q}`, pa: `${p} : ${q}` },
     distractors: textWrongs(`${p} : ${q}`, [`${A} : ${q}`, `${p} : ${B}`, `${p + 1} : ${q}`, `${p} : ${q + 1}`]),
     explanation: {
-      en: [`The sub-duplicate ratio means the ratio of the square roots of the two terms.`, math(`\\sqrt{${A}} : \\sqrt{${B}} = ${p} : ${q}`)],
-      hi: [`उपद्विगुणित अनुपात का अर्थ है दोनों पदों के वर्गमूलों का अनुपात।`, math(`\\sqrt{${A}} : \\sqrt{${B}} = ${p} : ${q}`)],
-      pa: [`ਉਪ-ਦੁਗੁਣਿਤ ਅਨੁਪਾਤ ਦਾ ਮਤਲਬ ਹੈ ਦੋਵਾਂ ਪਦਾਂ ਦੇ ਵਰਗਮੂਲਾਂ ਦਾ ਅਨੁਪਾਤ।`, math(`\\sqrt{${A}} : \\sqrt{${B}} = ${p} : ${q}`)],
+      en: [`${p} × ${p} = ${A} and ${q} × ${q} = ${B}. Take one square root from each side of the ratio.`, math(`\\sqrt{${A}} : \\sqrt{${B}} = ${p} : ${q}`)],
+      hi: [`${p} × ${p} = ${A} और ${q} × ${q} = ${B}। दोनों संख्याओं के वर्गमूल उसी क्रम में लिखें।`, math(`\\sqrt{${A}} : \\sqrt{${B}} = ${p} : ${q}`)],
+      pa: [`${p} × ${p} = ${A} ਅਤੇ ${q} × ${q} = ${B}। ਦੋਵਾਂ ਸੰਖਿਆਵਾਂ ਦੇ ਵਰਗਮੂਲ ਉਸੇ ਕ੍ਰਮ ਵਿੱਚ ਲਿਖੋ।`, math(`\\sqrt{${A}} : \\sqrt{${B}} = ${p} : ${q}`)],
     },
     variables: { first: A, second: B },
     numeric: `${p}:${q}`, numericKind: "RATIO",
@@ -310,9 +310,9 @@ function ql007(rng: Rng): Rap004Case {
     answer: { en: String(h), hi: String(h), pa: String(h) },
     distractors: numberWrongs(h, [h * h, a * b * h, P / (a * b) === h ? 0 : P / (a * b), h + a]),
     explanation: {
-      en: [`Because ${a} and ${b} have no common factor greater than 1, the numbers are ${cf(a, "h")} and ${cf(b, "h")}, where h is the HCF.`, math(`${cf(a, "h")}\\times${cf(b, "h")}=${P}\\ \\Rightarrow\\ h^2=\\frac{${P}}{${a * b}}=${h * h}`), `So the HCF is the square root.`, math(`h=${h}`)],
-      hi: [`${a} और ${b} में 1 से बड़ा कोई उभयनिष्ठ गुणनखंड नहीं है, इसलिए संख्याएँ ${cf(a, "h")} और ${cf(b, "h")} हैं, जहाँ h उनका ${HCF_EN} है।`, math(`${cf(a, "h")}\\times${cf(b, "h")}=${P}\\ \\Rightarrow\\ h^2=\\frac{${P}}{${a * b}}=${h * h}`), `अतः ${HCF_EN} इसका वर्गमूल है।`, math(`h=${h}`)],
-      pa: [`${a} ਅਤੇ ${b} ਵਿੱਚ 1 ਤੋਂ ਵੱਡਾ ਕੋਈ ਸਾਂਝਾ ਗੁਣਨਖੰਡ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਸੰਖਿਆਵਾਂ ${cf(a, "h")} ਅਤੇ ${cf(b, "h")} ਹਨ, ਜਿੱਥੇ h ਉਨ੍ਹਾਂ ਦਾ ${HCF_EN} ਹੈ।`, math(`${cf(a, "h")}\\times${cf(b, "h")}=${P}\\ \\Rightarrow\\ h^2=\\frac{${P}}{${a * b}}=${h * h}`), `ਇਸ ਲਈ ${HCF_EN} ਇਸਦਾ ਵਰਗਮੂਲ ਹੈ।`, math(`h=${h}`)],
+      en: [`Because ${a} and ${b} have no common factor greater than 1, the numbers are ${cf(a, "h")} and ${cf(b, "h")}, where h is the HCF.`, math(`${cf(a, "h")}\\times${cf(b, "h")}=${P}\\ \\Rightarrow\\ h^2=\\frac{${P}}{${a * b}}=${h * h}`), `So the HCF is the square root.`, math(`h=\\sqrt{${h*h}}=${h}`)],
+      hi: [`${a} और ${b} में 1 से बड़ा कोई उभयनिष्ठ गुणनखंड नहीं है, इसलिए संख्याएँ ${cf(a, "h")} और ${cf(b, "h")} हैं, जहाँ h उनका ${HCF_EN} है।`, math(`${cf(a, "h")}\\times${cf(b, "h")}=${P}\\ \\Rightarrow\\ h^2=\\frac{${P}}{${a * b}}=${h * h}`), `अतः ${HCF_EN} इसका वर्गमूल है।`, math(`h=\\sqrt{${h*h}}=${h}`)],
+      pa: [`${a} ਅਤੇ ${b} ਵਿੱਚ 1 ਤੋਂ ਵੱਡਾ ਕੋਈ ਸਾਂਝਾ ਗੁਣਨਖੰਡ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਸੰਖਿਆਵਾਂ ${cf(a, "h")} ਅਤੇ ${cf(b, "h")} ਹਨ, ਜਿੱਥੇ h ਉਨ੍ਹਾਂ ਦਾ ${HCF_EN} ਹੈ।`, math(`${cf(a, "h")}\\times${cf(b, "h")}=${P}\\ \\Rightarrow\\ h^2=\\frac{${P}}{${a * b}}=${h * h}`), `ਇਸ ਲਈ ${HCF_EN} ਇਸਦਾ ਵਰਗਮੂਲ ਹੈ।`, math(`h=\\sqrt{${h*h}}=${h}`)],
     },
     variables: { a, b, product: P },
     numeric: h, numericKind: "COUNT",
@@ -336,9 +336,9 @@ function ql008(rng: Rng): Rap004Case {
     answer: { en: String(big), hi: String(big), pa: String(big) },
     distractors: numberWrongs(big, [a * k, (a + b) * k, k * k, Math.round(Math.sqrt(S))]),
     explanation: {
-      en: [`Let the numbers be ${cf(a, "k")} and ${cf(b, "k")}.`, math(`(${cf(a, "k")})^2+(${cf(b, "k")})^2=${S}\\ \\Rightarrow\\ ${a * a + b * b}k^2=${S}`), math(`k^2=${k * k}\\ \\Rightarrow\\ k=${k}`), `The larger number is ${cf(b, "k")}.`, math(`${b}\\times${k}=${big}`)],
-      hi: [`मान लें संख्याएँ ${cf(a, "k")} और ${cf(b, "k")} हैं।`, math(`(${cf(a, "k")})^2+(${cf(b, "k")})^2=${S}\\ \\Rightarrow\\ ${a * a + b * b}k^2=${S}`), math(`k^2=${k * k}\\ \\Rightarrow\\ k=${k}`), `बड़ी संख्या ${cf(b, "k")} है।`, math(`${b}\\times${k}=${big}`)],
-      pa: [`ਮੰਨ ਲਓ ਸੰਖਿਆਵਾਂ ${cf(a, "k")} ਅਤੇ ${cf(b, "k")} ਹਨ।`, math(`(${cf(a, "k")})^2+(${cf(b, "k")})^2=${S}\\ \\Rightarrow\\ ${a * a + b * b}k^2=${S}`), math(`k^2=${k * k}\\ \\Rightarrow\\ k=${k}`), `ਵੱਡੀ ਸੰਖਿਆ ${cf(b, "k")} ਹੈ।`, math(`${b}\\times${k}=${big}`)],
+      en: [`Let the numbers be ${cf(a, "k")} and ${cf(b, "k")}.`, math(`(${cf(a, "k")})^2+(${cf(b, "k")})^2=${S}\\ \\Rightarrow\\ ${a * a + b * b}k^2=${S}`), math(`k^2=\\frac{${S}}{${a*a+b*b}}=${k*k}\\ \\Rightarrow\\ k=\\sqrt{${k*k}}=${k}`), `The larger number is ${cf(b, "k")}.`, math(`${b}\\times${k}=${big}`)],
+      hi: [`मान लें संख्याएँ ${cf(a, "k")} और ${cf(b, "k")} हैं।`, math(`(${cf(a, "k")})^2+(${cf(b, "k")})^2=${S}\\ \\Rightarrow\\ ${a * a + b * b}k^2=${S}`), math(`k^2=\\frac{${S}}{${a*a+b*b}}=${k*k}\\ \\Rightarrow\\ k=\\sqrt{${k*k}}=${k}`), `बड़ी संख्या ${cf(b, "k")} है।`, math(`${b}\\times${k}=${big}`)],
+      pa: [`ਮੰਨ ਲਓ ਸੰਖਿਆਵਾਂ ${cf(a, "k")} ਅਤੇ ${cf(b, "k")} ਹਨ।`, math(`(${cf(a, "k")})^2+(${cf(b, "k")})^2=${S}\\ \\Rightarrow\\ ${a * a + b * b}k^2=${S}`), math(`k^2=\\frac{${S}}{${a*a+b*b}}=${k*k}\\ \\Rightarrow\\ k=\\sqrt{${k*k}}=${k}`), `ਵੱਡੀ ਸੰਖਿਆ ${cf(b, "k")} ਹੈ।`, math(`${b}\\times${k}=${big}`)],
     },
     variables: { a, b, sumOfSquares: S },
     numeric: big, numericKind: "COUNT",
@@ -524,9 +524,9 @@ function ql014(rng: Rng): Rap004Case {
     answer: { en: String(ans), hi: String(ans), pa: String(ans) },
     distractors: numberWrongs(ans, [known, c * t + d * t, xFirst ? d * m + 1 : c * m + 1, known + c]),
     explanation: {
-      en: [`The two ratios are equal. Multiply the first term by the fourth and the second by the third. Divide both sides by ${xFirst ? d*t : c*t} to find x.`, math(eq), math(solve)],
-      hi: [`दोनों अनुपात बराबर हैं। पहले पद को चौथे से और दूसरे को तीसरे से गुणा करें। फिर दोनों ओर ${xFirst ? d*t : c*t} से भाग दें।`, math(eq), math(solve)],
-      pa: [`ਦੋਵੇਂ ਅਨੁਪਾਤ ਬਰਾਬਰ ਹਨ। ਪਹਿਲੇ ਪਦ ਨੂੰ ਚੌਥੇ ਨਾਲ ਅਤੇ ਦੂਜੇ ਨੂੰ ਤੀਜੇ ਨਾਲ ਗੁਣਾ ਕਰੋ। ਫਿਰ ਦੋਵੇਂ ਪਾਸੇ ${xFirst ? d*t : c*t} ਨਾਲ ਭਾਗ ਦਿਓ।`, math(eq), math(solve)],
+      en: [`The two ratios are equal. Multiply the first term by the fourth and the second by the third.`, math(eq), `Divide both sides by ${xFirst ? d*t : c*t} to find x.`, math(solve)],
+      hi: [`दोनों अनुपात बराबर हैं। पहले पद को चौथे से और दूसरे को तीसरे से गुणा करें।`, math(eq), `फिर दोनों ओर ${xFirst ? d*t : c*t} से भाग दें।`, math(solve)],
+      pa: [`ਦੋਵੇਂ ਅਨੁਪਾਤ ਬਰਾਬਰ ਹਨ। ਪਹਿਲੇ ਪਦ ਨੂੰ ਚੌਥੇ ਨਾਲ ਅਤੇ ਦੂਜੇ ਨੂੰ ਤੀਜੇ ਨਾਲ ਗੁਣਾ ਕਰੋ।`, math(eq), `ਫਿਰ ਦੋਵੇਂ ਪਾਸੇ ${xFirst ? d*t : c*t} ਨਾਲ ਭਾਗ ਦਿਓ।`, math(solve)],
     },
     variables: { known, ratioFirst: c * t, ratioSecond: d * t, xFirst: xFirst ? 1 : 0 },
     numeric: ans, numericKind: "COUNT",
@@ -637,7 +637,7 @@ function compareCase(rng: Rng, qlId: string, greatest: boolean): Rap004Case {
     void list;
     const common = picks.reduce((den, [,y]) => lcm(den,y), 1);
     const tops = picks.map(([x,y]) => x * (common/y));
-    const fractions = picks.map(([x,y],i) => `\\frac{${x}}{${y}}=\\frac{${tops[i]}}{${common}}`);
+    const fractions = picks.map(([x,y],i) => `\\frac{${x}}{${y}}=\\frac{${x}\\times ${common/y}}{${y}\\times ${common/y}}=\\frac{${tops[i]}}{${common}}`);
     return {
       qlId, cpId: "RAP4-CP-006", taskKind: greatest ? "GREATEST_RATIO" : "SMALLEST_RATIO",
       stem: greatest
