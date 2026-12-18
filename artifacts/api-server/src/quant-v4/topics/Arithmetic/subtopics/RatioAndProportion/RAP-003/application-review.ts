@@ -315,10 +315,68 @@ export function reviewStem(p: Rap003Parameters, source: string) {
 
 const mixIds = new Set([1001,1004,1006,1007,1016,1017,1026,1027]);
 
+// 953 asks for income, 954 for spend. In both cases savings = income minus spend.
+function savingsEquationSteps(p: Rap003Parameters, solver: Rap003SolverResult) {
+  const v = p.variables, t = local(p);
+  const findIncome = p.taskKind === "incomeFromSavingsRatio";
+  const ia = Number(v.incomeRatioA), ib = Number(v.incomeRatioB);
+  const ea = Number(v.expenditureRatioA), eb = Number(v.expenditureRatioB);
+  const sa = Number(v.savingsRatioA), sb = Number(v.savingsRatioB);
+  const first = p.language === "en" ? String(v.personA) : "A";
+  const second = p.language === "en" ? String(v.personB) : "B";
+  const given = Number(findIncome ? v.givenExpenditureB : v.givenIncomeA);
+  const givenParts = findIncome ? eb : ia;
+  const unit = given / givenParts;
+  const knownA = unit * (findIncome ? ea : ia), knownB = unit * (findIncome ? eb : ib);
+  const a = findIncome ? ia : ea, b = findIncome ? ib : eb;
+  const left = findIncome ? `${a}x-${knownA}` : `${knownA}-${a}x`;
+  const right = findIncome ? `${b}x-${knownB}` : `${knownB}-${b}x`;
+  const expandedLeft = findIncome ? `${sb*a}x-${sb*knownA}` : `${sb*knownA}-${sb*a}x`;
+  const expandedRight = findIncome ? `${sa*b}x-${sa*knownB}` : `${sa*knownB}-${sa*b}x`;
+  const coefficient = Math.abs(sb*a - sa*b);
+  const amount = Math.abs(sb*knownA - sa*knownB);
+  const x = amount / coefficient;
+  const targetA = v.targetPerson === v.personA;
+  const target = targetA ? first : second;
+  const parts = targetA ? a : b;
+  const step = (words: string, math: string) => {
+    const grouped = math.replace(/\d{4,}/g, digits =>
+      Number(digits).toLocaleString("en-IN").replaceAll(",", "{,}"));
+    return `${words}\n\n$$${grouped}$$`;
+  };
+  return [
+    step(findIncome
+      ? t(`${second} spends ₹${given.toLocaleString("en-IN")}, which represents ${eb} parts. Use that to find what ${first} spends.`,
+          `${second} का खर्च ₹${given.toLocaleString("en-IN")} है, जो ${eb} हिस्सों के बराबर है। इससे ${first} का खर्च निकालें।`,
+          `${second} ਦਾ ਖ਼ਰਚ ₹${given.toLocaleString("en-IN")} ਹੈ, ਜੋ ${eb} ਹਿੱਸਿਆਂ ਦੇ ਬਰਾਬਰ ਹੈ। ਇਸ ਤੋਂ ${first} ਦਾ ਖ਼ਰਚ ਕੱਢੋ।`)
+      : t(`${first} earns ₹${given.toLocaleString("en-IN")}, which represents ${ia} parts. Use that to find what ${second} earns.`,
+          `${first} की आय ₹${given.toLocaleString("en-IN")} है, जो ${ia} हिस्सों के बराबर है। इससे ${second} की आय निकालें।`,
+          `${first} ਦੀ ਆਮਦਨ ₹${given.toLocaleString("en-IN")} ਹੈ, ਜੋ ${ia} ਹਿੱਸਿਆਂ ਦੇ ਬਰਾਬਰ ਹੈ। ਇਸ ਤੋਂ ${second} ਦੀ ਆਮਦਨ ਕੱਢੋ।`),
+      `${given}\\div${givenParts}=${unit},\\qquad ${findIncome ? ea : ib}\\times${unit}=${findIncome ? knownA : knownB}`),
+    step(findIncome
+      ? t(`Let x be one income part. Their incomes are ${a}x and ${b}x. Subtract each person's spending to get their savings, in the ratio ${sa}:${sb}.`,
+          `आय का एक हिस्सा x मानें। दोनों की आय क्रमशः ${a}x और ${b}x है। अपनी-अपनी आय में से खर्च घटाने पर बचत का अनुपात ${sa}:${sb} है।`,
+          `ਆਮਦਨ ਦਾ ਇੱਕ ਹਿੱਸਾ x ਮੰਨੋ। ਦੋਵਾਂ ਦੀ ਆਮਦਨ ਕ੍ਰਮਵਾਰ ${a}x ਅਤੇ ${b}x ਹੈ। ਹਰੇਕ ਦੀ ਆਮਦਨ ਵਿੱਚੋਂ ਉਸ ਦਾ ਖ਼ਰਚ ਘਟਾਉਣ ਨਾਲ ਬੱਚਤ ਮਿਲਦੀ ਹੈ। ਬੱਚਤਾਂ ਦਾ ਅਨੁਪਾਤ ${sa}:${sb} ਹੈ।`)
+      : t(`Let x be one spending part. Their expenses are ${a}x and ${b}x. Subtract these from their incomes to get their savings, in the ratio ${sa}:${sb}.`,
+          `खर्च का एक हिस्सा x मानें। दोनों के खर्च क्रमशः ${a}x और ${b}x हैं। इन्हें उनकी आय में से घटाने पर बचत का अनुपात ${sa}:${sb} है।`,
+          `ਖ਼ਰਚ ਦਾ ਇੱਕ ਹਿੱਸਾ x ਮੰਨੋ। ਦੋਵਾਂ ਦੇ ਖ਼ਰਚੇ ਕ੍ਰਮਵਾਰ ${a}x ਅਤੇ ${b}x ਹਨ। ਆਪਣੀ-ਆਪਣੀ ਆਮਦਨ ਵਿੱਚੋਂ ਖ਼ਰਚ ਘਟਾਉਣ ਨਾਲ ਬੱਚਤਾਂ ਦਾ ਅਨੁਪਾਤ ${sa}:${sb} ਬਣਦਾ ਹੈ।`),
+      `\\frac{${left}}{${right}}=\\frac{${sa}}{${sb}}`),
+    step(t("Cross-multiply and expand both brackets.", "तिरछा गुणा करें और दोनों कोष्ठक खोलें।", "ਤਿਰਛਾ ਗੁਣਾ ਕਰੋ ਅਤੇ ਦੋਵੇਂ ਬਰੈਕਟ ਖੋਲ੍ਹੋ।"),
+      `\\begin{aligned}${sb}(${left})&=${sa}(${right})\\\\ ${expandedLeft}&=${expandedRight}\\end{aligned}`),
+    step(t("Collect the x terms on one side and the amounts on the other.", "x वाले पद एक ओर और रकम दूसरी ओर रखें।", "x ਵਾਲੇ ਪਦ ਇੱਕ ਪਾਸੇ ਅਤੇ ਰਕਮਾਂ ਦੂਜੇ ਪਾਸੇ ਲਿਆਓ।"),
+      `(${Math.max(sb*a,sa*b)}-${Math.min(sb*a,sa*b)})x=${Math.max(sb*knownA,sa*knownB)}-${Math.min(sb*knownA,sa*knownB)},\\quad x=${coefficient === 1 ? amount : `\\frac{${amount}}{${coefficient}}=${x}`}`),
+    step(findIncome
+      ? t(`${target}'s income is ${parts} parts.`, `${target} की आय ${parts} हिस्सों के बराबर है।`, `${target} ਦੀ ਆਮਦਨ ${parts} ਹਿੱਸਿਆਂ ਦੇ ਬਰਾਬਰ ਹੈ।`)
+      : t(`${target}'s spending is ${parts} parts.`, `${target} का खर्च ${parts} हिस्सों के बराबर है।`, `${target} ਦਾ ਖ਼ਰਚ ${parts} ਹਿੱਸਿਆਂ ਦੇ ਬਰਾਬਰ ਹੈ।`),
+      `${parts}\\times${x}=\\text{₹}${solver.answerValue}`),
+  ];
+}
+
 export function reviewSteps(p: Rap003Parameters, solver: Rap003SolverResult, lines: readonly string[]) {
   const t = local(p), v = p.variables, id = Number(p.questionLanguageId.slice(7));
   const answer = String(solver.answerValue).replaceAll("$$","");
   const step = (why: string, calculation: string) => `${why}\n\n$$\\Rightarrow ${calculation}$$`;
+  if (id === 953 || id === 954) return savingsEquationSteps(p, solver);
   if(id===1524){
     const n=Number(v.totalVoters),valid=Number(v.totalValidVotes),percent=Number(v.validPercent);
     const cast=valid*100/percent;
