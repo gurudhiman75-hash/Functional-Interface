@@ -39,3 +39,17 @@ test("public reader and dated links use the isolated entry",async()=>{
   assert.equal(redirect.headers.get("location"),"https://examtree.in/current-affairs?lang=hi");
   assert.equal(await visit("/current-affairs",undefined,{COMING_SOON_MODE:"false"}),"pass");
 });
+
+test("public PDF fonts pass through without reopening paused pages",async()=>{
+  const filenames = ["inter-400","inter-700","noto-hi-400","noto-hi-700","noto-pa-400","noto-pa-700","oswald-bold"];
+  for (const host of ["www.examtree.in","examtree.in"]) {
+    for (const font of filenames) {
+      const path = "/fonts/examtree-pdf-" + font + ".woff";
+      assert.equal(await visit(path, host), "pass");
+      assert.equal(await visit(path, host, env, {method:"HEAD"}), "pass");
+    }
+    for (const path of ["/fonts/examtree-pdf-other.woff","/fonts/examtree-pdf-inter-400.woff/subpage","/store","/login/student"]) {
+      assert.equal(await (await visit(path,host)).text(),"https://"+host+"/launch");
+    }
+  }
+});

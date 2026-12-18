@@ -1,9 +1,21 @@
 const hosts = new Set(["examtree.in", "www.examtree.in"]);
 
+// These reader-only assets are needed to generate public Current Affairs PDFs.
+const pdfFonts = new Set([
+  "/fonts/examtree-pdf-inter-400.woff",
+  "/fonts/examtree-pdf-inter-700.woff",
+  "/fonts/examtree-pdf-noto-hi-400.woff",
+  "/fonts/examtree-pdf-noto-hi-700.woff",
+  "/fonts/examtree-pdf-noto-pa-400.woff",
+  "/fonts/examtree-pdf-noto-pa-700.woff",
+  "/fonts/examtree-pdf-oswald-bold.woff",
+]);
+
 export async function onRequest({ request, env, next }) {
   const url = new URL(request.url);
   if (env.COMING_SOON_MODE !== "true" || !hosts.has(url.hostname)) return next();
   const path = url.pathname;
+  if ((request.method === "GET" || request.method === "HEAD") && pdfFonts.has(path)) return next();
   if (/^\/(?:admin|api|assets|login\/admin|__)(?:\/|$)/.test(path)
       || ["/favicon.svg", "/launch-books.webp", "/robots.txt"].includes(path)) return next();
 
