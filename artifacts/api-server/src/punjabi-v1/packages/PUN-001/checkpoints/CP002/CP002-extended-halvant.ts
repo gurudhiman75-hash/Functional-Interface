@@ -8,7 +8,7 @@ export const CP002_EXTENDED_HALVANT: readonly ExtendedSpellingAuthority[] = [
   extendedAuthority("HALVANT_PAIRIN", "SPL-139", "ਪ੍ਰਧਾਨ", ["ਪਰਧਾਨ", "ਪ੍ਰਥਾਨ", "ਪਰਥਾਨ"], "HALVANT_PAIRIN"),
   extendedAuthority("HALVANT_PAIRIN", "SPL-144", "ਦ੍ਰਿਸ਼ਟੀ", ["ਦਿਰਸ਼ਟੀ", "ਦ੍ਰਿਸ਼ਟਿ", "ਦਿਰਸਟੀ"], "HALVANT_PAIRIN"),
   extendedAuthority("HALVANT_PAIRIN", "SPL-145", "ਗ੍ਰੰਥ", ["ਗਰੰਥ", "ਗ੍ਰਿੰਥ", "ਗਰਿੰਥ"], "HALVANT_PAIRIN"),
-  extendedAuthority("HALVANT_PAIRIN", "SPL-146", "ਗ੍ਰਹਿ", ["ਗਰਹਿ", "ਗ੍ਰਿਹ", "ਗ੍ਰਹ"], "HALVANT_PAIRIN"),
+  extendedAuthority("HALVANT_PAIRIN", "SPL-146", "ਗ੍ਰਹਿ", ["ਗਰਹਿ", "ਗ੍ਰਿਹ", "ਗ੍ਰਹੀ"], "HALVANT_PAIRIN"),
   extendedAuthority("HALVANT_PAIRIN", "SPL-147", "ਪ੍ਰਤੀਕ", ["ਪਰਤੀਕ", "ਪ੍ਰਤਿਕ", "ਪਰਤਿਕ"], "HALVANT_PAIRIN"),
   extendedAuthority("HALVANT_PAIRIN", "SPL-148", "ਪ੍ਰਸੰਗ", ["ਪਰਸੰਗ", "ਪ੍ਰਸਂਗ", "ਪਰਸਂਗ"], "HALVANT_PAIRIN"),
   extendedAuthority("HALVANT_PAIRIN", "SPL-149", "ਪ੍ਰਭਾਵ", ["ਪਰਭਾਵ", "ਪ੍ਰਭਾਉ", "ਪਰਭਾਉ"], "HALVANT_PAIRIN"),
@@ -21,5 +21,5 @@ export const CP002_EXTENDED_HALVANT: readonly ExtendedSpellingAuthority[] = [
   extendedAuthority("HALVANT_PAIRIN", "SPL-158", "ਨਿਮਰਤਾ", ["ਨਮਰਤਾ", "ਨਿੰਮਰਤਾ", "ਨਿਮ੍ਰਤਾ"], "HALVANT_PAIRIN"),
   extendedAuthority("HALVANT_PAIRIN", "SPL-163", "ਸ਼੍ਰੋਮਣੀ", ["ਸਰੋਮਣੀ", "ਸ਼੍ਰੋਮਨੀ", "ਸਰੋਮਨੀ"], "HALVANT_PAIRIN"),
   extendedAuthority("HALVANT_PAIRIN", "SPL-164", "ਦ੍ਰਿਸ਼", ["ਦਰਿਸ਼", "ਦ੍ਰਿਸ", "ਦਰਿਸ"], "HALVANT_PAIRIN"),
-  extendedAuthority("HALVANT_PAIRIN", "SPL-167", "ਆਗਿਆ", ["ਆਗ੍ਯਾ", "ਆਗਿਯਾ", "ਅਗਿਆ"], "HALVANT_PAIRIN"),
+  extendedAuthority("HALVANT_PAIRIN", "SPL-167", "ਆਗਿਆ", ["ਆਗ੍ਯਾ", "ਆਗਿਯਾ", "ਆਗਇਆ"], "HALVANT_PAIRIN"),
 ] as const;

@@ -1,7 +1,7 @@
 import { extendedAuthority, type ExtendedSpellingAuthority } from "./CP002-extended-types";
 
 export const CP002_EXTENDED_CORE: readonly ExtendedSpellingAuthority[] = [
-  extendedAuthority("CORE", "SPL-032", "ਜਿਊਣਾ", ["ਜੀਊਣਾ", "ਜੀਵਣਾ", "ਜਿਓਣਾ"], "SIHARI_BIHARI"),
+  extendedAuthority("CORE", "SPL-032", "ਜਿਊਣਾ", ["ਜੀਊਣਾ", "ਜਿਊਂਣਾ", "ਜਿਊਨਾ"], "SIHARI_BIHARI"),
   extendedAuthority("CORE", "SPL-051", "ਗਿਆਨ", ["ਗ੍ਯਾਨ", "ਗਿਆਣ", "ਗਿਆਨੁ"], "LOANWORD_PHONETICS"),
   extendedAuthority("CORE", "SPL-053", "ਵਿਗਿਆਨ", ["ਵਿਗ੍ਯਾਨ", "ਵਿਗਿਆਣ", "ਬਿਗਿਆਨ"], "LOANWORD_PHONETICS"),
   extendedAuthority("CORE", "SPL-054", "ਸ਼ਰਧਾਂਜਲੀ", ["ਸਰਧਾਂਜਲੀ", "ਸ਼ਰਧਾਂਜਲਿ", "ਸ਼੍ਰਧਾਂਜਲੀ"], "SIHARI_BIHARI"),

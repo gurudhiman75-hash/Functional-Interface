@@ -25,7 +25,7 @@ export const CP002_EXTENDED_VARG: readonly ExtendedSpellingAuthority[] = [
   extendedAuthority("VARG_CONFUSION", "SPL-127", "ਘੰਟੀ", ["ਖੰਟੀ", "ਘਂਟੀ", "ਘੰਟਿ"], "VARG_CONFUSION"),
   extendedAuthority("VARG_CONFUSION", "SPL-128", "ਭੋਜਨ", ["ਫੋਜਨ", "ਭੌਜਨ", "ਭੋਜਣ"], "VARG_CONFUSION"),
   extendedAuthority("VARG_CONFUSION", "SPL-129", "ਮਧਾਣੀ", ["ਮਧਾਨੀ", "ਮਥਾਣੀ", "ਮਥਾਨੀ"], "VARG_CONFUSION"),
-  extendedAuthority("VARG_CONFUSION", "SPL-130", "ਟਿਕਾਣਾ", ["ਟਿਕਾਨਾ", "ਠਿਕਾਣਾ", "ਠਿਕਾਨਾ"], "VARG_CONFUSION"),
+  extendedAuthority("VARG_CONFUSION", "SPL-130", "ਟਿਕਾਣਾ", ["ਟਿਕਾਨਾ", "ਟਕਾਣਾ", "ਠਿਕਾਨਾ"], "VARG_CONFUSION"),
   extendedAuthority("VARG_CONFUSION", "SPL-131", "ਸੋਹਣਾ", ["ਸੋਹਨਾ", "ਸੌਹਣਾ", "ਸੌਹਨਾ"], "VARG_CONFUSION"),
   extendedAuthority("VARG_CONFUSION", "SPL-132", "ਪਹਿਨਣਾ", ["ਪਹਿਨਨਾ", "ਪੈਹਨਣਾ", "ਪਹਿਣਨਾ"], "VARG_CONFUSION"),
   extendedAuthority("VARG_CONFUSION", "SPL-133", "ਠਾਣੇਦਾਰ", ["ਥਾਣੇਦਾਰ", "ਥਾਨੇਦਾਰ", "ਠਾਨੇਦਾਰ"], "VARG_CONFUSION"),
