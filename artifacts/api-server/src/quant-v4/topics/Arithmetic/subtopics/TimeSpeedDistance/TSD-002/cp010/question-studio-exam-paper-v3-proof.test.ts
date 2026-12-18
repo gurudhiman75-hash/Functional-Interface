@@ -43,3 +43,14 @@ console.log(JSON.stringify({
   earlyQlPaperStyleShareFloor: 0.6,
   rejectedPhrasing: "ABSENT",
 }, null, 2));
+
+// The same race case must refer to the same runners in all three previews.
+for (const [language, first, second] of [
+  ["en", "Arun", "Bharat"], ["hi", "अरुण", "भरत"], ["pa", "ਅਰੁਣ", "ਭਰਤ"],
+] as const) {
+  const preview = previewTsdCp010StudioCandidate({ language, count: 471, seed: "participant-parity" });
+  for (const family of ["116-C", "118-C"]) {
+    const race = preview.questions.find(question => question.familyId === family);
+    assert(race && race.stem.includes(first) && race.stem.includes(second), language + "/" + family + ": runner identity");
+  }
+}
