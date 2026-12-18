@@ -12,7 +12,7 @@ export interface CP010Authority {
 }
 
 export const CP010_AUTHORITIES:readonly CP010Authority[]=[
-  {id:"OW-R001",donorIds:["OWS-006","OWS-077"],priorApprovedIds:["OW-A004"],phrasePa:"ਜੋ ਕੀਤੇ ਉਪਕਾਰ ਨੂੰ ਨਾ ਮੰਨੇ",wordPa:"ਅਕ੍ਰਿਤਘਣ",domain:"CHARACTER" as CP010Domain,explanationPa:"‘ਜੋ ਕੀਤੇ ਉਪਕਾਰ ਨੂੰ ਨਾ ਮੰਨੇ’ ਲਈ ‘ਅਕ੍ਰਿਤਘਣ’ ਢੁਕਵਾਂ ਇੱਕ-ਸ਼ਬਦੀ ਰੂਪ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
+  {id:"OW-R001",donorIds:["OWS-006","OWS-077"],priorApprovedIds:["OW-A004"],phrasePa:"ਜੋ ਕੀਤੇ ਉਪਕਾਰ ਨੂੰ ਨਾ ਮੰਨੇ",wordPa:"ਕ੍ਰਿਤਘਣ",domain:"CHARACTER" as CP010Domain,explanationPa:"‘ਜੋ ਕੀਤੇ ਉਪਕਾਰ ਨੂੰ ਨਾ ਮੰਨੇ’ ਲਈ ‘ਕ੍ਰਿਤਘਣ’ ਢੁਕਵਾਂ ਇੱਕ-ਸ਼ਬਦੀ ਰੂਪ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
   {id:"OW-R002",donorIds:["OWS-109"],priorApprovedIds:[],phrasePa:"ਜੋ ਨਵੇਂ ਅਤੇ ਉੱਨਤੀਸ਼ੀਲ ਵਿਚਾਰਾਂ ਦਾ ਧਾਰਨੀ ਹੋਵੇ",wordPa:"ਅਗਾਂਹਵਧੂ",domain:"CHARACTER" as CP010Domain,explanationPa:"‘ਜੋ ਨਵੇਂ ਅਤੇ ਉੱਨਤੀਸ਼ੀਲ ਵਿਚਾਰਾਂ ਦਾ ਧਾਰਨੀ ਹੋਵੇ’ ਲਈ ‘ਅਗਾਂਹਵਧੂ’ ਢੁਕਵਾਂ ਇੱਕ-ਸ਼ਬਦੀ ਰੂਪ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
   {id:"OW-R003",donorIds:["OWS-127"],priorApprovedIds:[],phrasePa:"ਜੋ ਆਪਣੀ ਗੱਲ ਤੋਂ ਕਦੇ ਨਾ ਟਲੇ",wordPa:"ਅਟੱਲ",domain:"CHARACTER" as CP010Domain,explanationPa:"‘ਜੋ ਆਪਣੀ ਗੱਲ ਤੋਂ ਕਦੇ ਨਾ ਟਲੇ’ ਲਈ ‘ਅਟੱਲ’ ਢੁਕਵਾਂ ਇੱਕ-ਸ਼ਬਦੀ ਰੂਪ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
   {id:"OW-R004",donorIds:["OWS-125"],priorApprovedIds:[],phrasePa:"ਜੋ ਕਦੇ ਨਸ਼ਟ ਨਾ ਹੋਵੇ",wordPa:"ਅਬਿਨਾਸੀ",domain:"CHARACTER" as CP010Domain,explanationPa:"‘ਜੋ ਕਦੇ ਨਸ਼ਟ ਨਾ ਹੋਵੇ’ ਲਈ ‘ਅਬਿਨਾਸੀ’ ਢੁਕਵਾਂ ਇੱਕ-ਸ਼ਬਦੀ ਰੂਪ ਹੈ।",sourceStatus:"REVIEW_PENDING"},

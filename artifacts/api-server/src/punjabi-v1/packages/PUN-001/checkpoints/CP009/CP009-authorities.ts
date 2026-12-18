@@ -147,7 +147,7 @@ export const CP009_ANTONYM_AUTHORITIES:readonly CP009AntonymAuthority[]=[
   {id:"ANT-R015",donorIds:["ANT-015","ANT-048","ANT-101"],word:"ਆਸਤਿਕ",antonym:"ਨਾਸਤਿਕ",sourceConfusables:["ਧਰਮੀ","ਸਾਧੂ","ਭਗਤ","ਪੂਜਾਰੀ","ਸੰਤ","ਸ਼ਰਧਾਲੂ"],explanationPa:"‘ਆਸਤਿਕ’ ਦਾ ਵਿਰੋਧੀ ਸ਼ਬਦ ‘ਨਾਸਤਿਕ’ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
   {id:"ANT-R016",donorIds:["ANT-016"],word:"ਅੰਦਰਲਾ",antonym:"ਬਾਹਰਲਾ",sourceConfusables:["ਵਿਚਕਾਰਲਾ","ਉੱਪਰਲਾ","ਹੇਠਲਾ","ਸਾਹਮਣੇ"],explanationPa:"‘ਅੰਦਰਲਾ’ ਦਾ ਵਿਰੋਧੀ ਸ਼ਬਦ ‘ਬਾਹਰਲਾ’ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
   {id:"ANT-R017",donorIds:["ANT-017"],word:"ਆਰੰਭ",antonym:"ਅੰਤ",sourceConfusables:["ਸ਼ੁਰੂ","ਮੁੱਢ","ਪਹਿਲ","ਵਿਚਕਾਰ"],explanationPa:"‘ਆਰੰਭ’ ਦਾ ਵਿਰੋਧੀ ਸ਼ਬਦ ‘ਅੰਤ’ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
-  {id:"ANT-R018",donorIds:["ANT-018"],word:"ਅਕ੍ਰਿਤਘਣ",antonym:"ਕ੍ਰਿਤੱਗ",sourceConfusables:["ਕ੍ਰਿਤਾਰਥ","ਕੁਪੁੱਤਰ","ਬੇਈਮਾਨ","ਪਾਪੀ"],explanationPa:"‘ਅਕ੍ਰਿਤਘਣ’ ਦਾ ਵਿਰੋਧੀ ਸ਼ਬਦ ‘ਕ੍ਰਿਤੱਗ’ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
+  {id:"ANT-R018",donorIds:["ANT-018"],word:"ਕ੍ਰਿਤਘਣ",antonym:"ਕ੍ਰਿਤੱਗ",sourceConfusables:["ਕ੍ਰਿਤਾਰਥ","ਕੁਪੁੱਤਰ","ਬੇਈਮਾਨ","ਪਾਪੀ"],explanationPa:"‘ਕ੍ਰਿਤਘਣ’ ਦਾ ਵਿਰੋਧੀ ਸ਼ਬਦ ‘ਕ੍ਰਿਤੱਗ’ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
   {id:"ANT-R019",donorIds:["ANT-019"],word:"ਈਮਾਨਦਾਰ",antonym:"ਬੇਈਮਾਨ",sourceConfusables:["ਧਰਮੀ","ਸੱਚਾ","ਨੇਕ","ਸਾਊ"],explanationPa:"‘ਈਮਾਨਦਾਰ’ ਦਾ ਵਿਰੋਧੀ ਸ਼ਬਦ ‘ਬੇਈਮਾਨ’ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
   {id:"ANT-R020",donorIds:["ANT-020"],word:"ਉਧਾਰ",antonym:"ਨਕਦ",sourceConfusables:["ਕਰਜ਼ਾ","ਕਿਸ਼ਤ","ਵਿਆਜ","ਰਕਮ"],explanationPa:"‘ਉਧਾਰ’ ਦਾ ਵਿਰੋਧੀ ਸ਼ਬਦ ‘ਨਕਦ’ ਹੈ।",sourceStatus:"REVIEW_PENDING"},
   {id:"ANT-R021",donorIds:["ANT-021"],word:"ਉਜਾੜਨਾ",antonym:"ਵਸਾਉਣਾ",sourceConfusables:["ਤੋੜਨਾ","ਬਰਬਾਦ ਕਰਨਾ","ਲੁੱਟਣਾ","ਸਾੜਨਾ"],explanationPa:"‘ਉਜਾੜਨਾ’ ਦਾ ਵਿਰੋਧੀ ਸ਼ਬਦ ‘ਵਸਾਉਣਾ’ ਹੈ।",sourceStatus:"REVIEW_PENDING"},

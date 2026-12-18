@@ -14,9 +14,9 @@ After duplicate affix rows are collapsed:
 - 69 total audited affix concepts
 
 ## Final authority layers
-- 374 high-confidence word↔affix memberships
+- 371 high-confidence word↔affix memberships
   - 205 prefix memberships
-  - 169 suffix memberships
+  - 166 suffix memberships
 - 63 explicit root derivations
   - 33 prefix-root derivations
   - 30 suffix-root derivations

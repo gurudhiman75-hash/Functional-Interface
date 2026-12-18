@@ -144,7 +144,7 @@ export function generateCP014F04(seed:number,difficulty:PunjabiDifficulty){
   stem:pickVariant([
    `ਅੰਗਰੇਜ਼ੀ ਪ੍ਰਬੰਧਕੀ ਸ਼ਬਦ ‘${item.englishTerm}’ ਦਾ ਪੰਜਾਬੀ ਰੂਪ ਕਿਹੜਾ ਹੈ?`,
    `‘${item.englishTerm}’ ਲਈ ਢੁਕਵਾਂ ਪੰਜਾਬੀ ਪ੍ਰਬੰਧਕੀ ਪਦ ਚੁਣੋ।`,
-   `ਦਫ਼ਤਰੀ ਵਰਤੋਂ ਵਿੱਚ ‘${item.englishTerm}’ ਦਾ ਪੰਜਾਬੀ ਸਮਕੱਖ ਕਿਹੜਾ ਹੈ?`
+   `ਦਫ਼ਤਰੀ ਵਰਤੋਂ ਵਿੱਚ ‘${item.englishTerm}’ ਦਾ ਪੰਜਾਬੀ ਬਰਾਬਰ ਸ਼ਬਦ ਕਿਹੜਾ ਹੈ?`
   ],i),
   correctAnswer:item.punjabiTerm,
   distractors:uniq([...item.distractors,...peers.map(x=>x.punjabiTerm)]),
@@ -160,7 +160,7 @@ export function generateCP014F05(seed:number,difficulty:PunjabiDifficulty){
   seed,difficulty,familyId:"F05",subtype:"PUNJABI_TO_ENGLISH_ADMIN_TERM",
   stem:pickVariant([
    `ਪੰਜਾਬੀ ਪ੍ਰਬੰਧਕੀ ਪਦ ‘${item.punjabiTerm}’ ਲਈ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਸ਼ਬਦ ਕਿਹੜਾ ਹੈ?`,
-   `‘${item.punjabiTerm}’ ਦਾ ਅੰਗਰੇਜ਼ੀ ਦਫ਼ਤਰੀ ਸਮਕੱਖ ਚੁਣੋ।`,
+   `‘${item.punjabiTerm}’ ਦਾ ਅੰਗਰੇਜ਼ੀ ਦਫ਼ਤਰੀ ਬਰਾਬਰ ਸ਼ਬਦ ਚੁਣੋ।`,
    `ਦਫ਼ਤਰੀ ਸ਼ਬਦਾਵਲੀ ਵਿੱਚ ‘${item.punjabiTerm}’ ਨੂੰ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਕੀ ਕਹਿੰਦੇ ਹਨ?`
   ],i),
   correctAnswer:item.englishTerm,distractors:reverseEnglishDistractors(item,3),
@@ -320,7 +320,7 @@ export function generateCP014F12(seed:number,difficulty:PunjabiDifficulty){
   seed,difficulty,familyId:"F12",subtype:"CONTROLLED_PUNJABI_TO_ENGLISH_SENTENCE",
   stem:pickVariant([
    `ਪੰਜਾਬੀ ਵਾਕ ਦਾ ਭਾਵ ਸਹੀ ਰੱਖਣ ਵਾਲਾ ਅੰਗਰੇਜ਼ੀ ਵਾਕ ਚੁਣੋ।\n${a.punjabi}`,
-   `ਹੇਠਲੇ ਪੰਜਾਬੀ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਸਮਕੱਖ ਕਿਹੜਾ ਹੈ?\n${a.punjabi}`,
+   `ਹੇਠਲੇ ਪੰਜਾਬੀ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਕਿਹੜਾ ਹੈ?\n${a.punjabi}`,
    `ਦਿੱਤੇ ਪੰਜਾਬੀ ਵਾਕ ਨਾਲ ਅਰਥਕ ਤੌਰ ’ਤੇ ਮੇਲ ਖਾਂਦਾ ਅੰਗਰੇਜ਼ੀ ਵਾਕ ਚੁਣੋ।\n${a.punjabi}`
   ],i),
   correctAnswer:a.english,distractors:reverseChoices(a),explanation:a.explanationPa,authorityIds:[a.id]
@@ -337,7 +337,7 @@ export function generateCP014F13(seed:number,difficulty:PunjabiDifficulty){
   seed,difficulty,familyId:"F13",subtype:"MEANING_CHANGING_TRANSLATION_ERROR",
   stem:pickVariant([
    "ਹੇਠ ਲਿਖੇ ਅੰਗਰੇਜ਼ੀ–ਪੰਜਾਬੀ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਜੋੜੇ ਵਿੱਚ ਮੂਲ ਅਰਥ ਬਦਲ ਗਿਆ ਹੈ?",
-   "ਕਿਹੜਾ ਅਨੁਵਾਦ-ਜੋੜਾ ਅਰਥਕ ਤੌਰ ’ਤੇ ਗ਼ਲਤ ਹੈ?",
+   "ਕਿਹੜਾ ਅਨੁਵਾਦ-ਜੋੜਾ ਅਰਥ ਦੇ ਪੱਖੋਂ ਗ਼ਲਤ ਹੈ?",
    "ਉਹ ਜੋੜਾ ਚੁਣੋ ਜਿਸ ਵਿੱਚ ਪੰਜਾਬੀ ਅਨੁਵਾਦ ਅੰਗਰੇਜ਼ੀ ਵਾਕ ਦਾ ਭਾਵ ਸਹੀ ਨਹੀਂ ਰੱਖਦਾ।"
   ],r),
   correctAnswer:translationPair(a.english,wrong),

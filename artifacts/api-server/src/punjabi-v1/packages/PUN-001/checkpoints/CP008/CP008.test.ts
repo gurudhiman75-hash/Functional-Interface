@@ -7,12 +7,12 @@ import { CP008_FAMILIES,getCP008BreadthReport } from "./engine";
 
 const banned=/(ਟਕਸਾਲੀ|ਸਿੱਧੇ ਅਰਥ|ਪ੍ਰਮਾਣਿਤ|ਬਾਕੀ ਤਿੰਨ|ਬਾਕੀ ਤਿੰਨੇ|ਬਾਕੀ ਵਿਕਲਪ|ਟ੍ਰਿਕ|ਸ਼ਾਰਟਕੱਟ)/u;
 assert.equal(CP008_AFFIX_AUTHORITIES.length,69);
-assert.equal(CP008_WORD_AUTHORITIES.length,374);
+assert.equal(CP008_WORD_AUTHORITIES.length,371);
 assert.equal(CP008_DERIVATION_AUTHORITIES.length,63);
 assert.equal(CP008_PREFIX_AFFIXES.length,36);
 assert.equal(CP008_SUFFIX_AFFIXES.length,33);
 assert.equal(CP008_PREFIX_WORDS.length,205);
-assert.equal(CP008_SUFFIX_WORDS.length,169);
+assert.equal(CP008_SUFFIX_WORDS.length,166);
 assert.equal(CP008_PREFIX_DERIVATIONS.length,33);
 assert.equal(CP008_SUFFIX_DERIVATIONS.length,30);
 assert.equal(CP008_FAMILIES.length,8);
@@ -43,7 +43,7 @@ for(const d of CP008_DERIVATION_AUTHORITIES){
  assert(CP008_WORD_AUTHORITIES.some(w=>w.type===d.type&&w.affix===d.affix&&w.derived===d.derived),d.id+": explicit root derivation must also be a valid affix membership");
  for(const v of [d.affix,d.root,d.derived,d.explanationPa]){assert.equal(v,v.normalize("NFC"));assert(!/[A-Za-z]/.test(v),d.id+": English leakage");assert(!banned.test(v),d.id+": clutter");}
 }
-assert.equal(allIds.size,506);
+assert.equal(allIds.size,503);
 for(const bad of ["ਗ਼ੈਰਕਾਨੂੰਨੀ","ਲਿਖਾਵਟ"]){
  const root=CP008_DERIVATION_AUTHORITIES.find(x=>x.derived===bad);
  assert(!root||root.priorApprovedIds.length>0,bad+": excluded donor multi-step root record leaked");
@@ -51,11 +51,11 @@ for(const bad of ["ਗ਼ੈਰਕਾਨੂੰਨੀ","ਲਿਖਾਵਟ"]){
 
 const breadth=getCP008BreadthReport();
 assert.equal(breadth.affixConcepts,69);
-assert.equal(breadth.wordMembershipAuthorities,374);
+assert.equal(breadth.wordMembershipAuthorities,371);
 assert.equal(breadth.rootDerivationAuthorities,63);
-assert.equal(breadth.totalAtomicAuthorities,506);
-assert.deepEqual(breadth.capacities,{F01:205,F02:169,F03:63,F04:69,F05:374,F06:63,F07:34645,F08:3960});
-assert.equal(breadth.totalSemanticCapacity,39548);
+assert.equal(breadth.totalAtomicAuthorities,503);
+assert.deepEqual(breadth.capacities,{F01:205,F02:166,F03:63,F04:69,F05:371,F06:63,F07:34030,F08:3960});
+assert.equal(breadth.totalSemanticCapacity,38927);
 
 const global=new Set<string>(),verdicts=new Set<string>();
 for(const family of CP008_FAMILIES){
@@ -74,14 +74,14 @@ for(const family of CP008_FAMILIES){
  }
  assert.equal(local.size,cap,family.familyId+": capacity mismatch");
  if(family.familyId==="F01")assert.equal(first.size,205);
- if(family.familyId==="F02")assert.equal(first.size,169);
+ if(family.familyId==="F02")assert.equal(first.size,166);
  if(family.familyId==="F03"||family.familyId==="F06")assert.equal(first.size,63);
  if(family.familyId==="F04")assert.equal(new Set(Array.from({length:cap},(_,i)=>family.generate(i+1,"Medium").metadata.authorityIds[0])).size,69);
- if(family.familyId==="F05")assert.equal(first.size,374);
- if(family.familyId==="F07"){assert.equal(first.size,205);assert.equal(second.size,169);}
+ if(family.familyId==="F05")assert.equal(first.size,371);
+ if(family.familyId==="F07"){assert.equal(first.size,205);assert.equal(second.size,166);}
  if(family.familyId==="F08"){assert.equal(first.size,33);assert.equal(second.size,30);}
 }
-assert.equal(global.size,39548);
+assert.equal(global.size,38927);
 assert.equal(verdicts.size,4);
 console.log("CP008 retrofit exhaustive semantic gates passed: "+global.size+" governed questions");
 console.log(JSON.stringify({...breadth,f08TruthOutcomes:[...verdicts]},null,2));
