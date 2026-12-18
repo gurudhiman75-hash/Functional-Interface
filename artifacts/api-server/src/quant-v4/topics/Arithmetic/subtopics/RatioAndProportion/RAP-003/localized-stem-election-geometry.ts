@@ -7,14 +7,14 @@ function election(p: Rap003Parameters, language: Language) {
   const hi = language === "hi";
   const task = p.taskKind;
   if (task === "electionWinnerVotes") return hi
-    ? `दो उम्मीदवारों के वैध मतों का अनुपात ${v(p, "candidateRatioA")}:${v(p, "candidateRatioB")} और कुल वैध मत ${v(p, "totalValidVotes")} हैं। विजेता के मत ज्ञात करें।`
-    : `ਦੋ ਉਮੀਦਵਾਰਾਂ ਦੀਆਂ ਵੈਧ ਵੋਟਾਂ ਦਾ ਅਨੁਪਾਤ ${v(p, "candidateRatioA")}:${v(p, "candidateRatioB")} ਅਤੇ ਕੁੱਲ ਵੈਧ ਵੋਟਾਂ ${v(p, "totalValidVotes")} ਹਨ। ਜੇਤੂ ਦੀਆਂ ਵੋਟਾਂ ਲੱਭੋ।`;
+    ? `A और B के वैध मतों का अनुपात ${v(p, "candidateRatioA")}:${v(p, "candidateRatioB")} और कुल वैध मत ${v(p, "totalValidVotes")} हैं। विजेता के मत ज्ञात करें।`
+    : `A ਅਤੇ B ਦੀਆਂ ਵੈਧ ਵੋਟਾਂ ਦਾ ਅਨੁਪਾਤ ${v(p, "candidateRatioA")}:${v(p, "candidateRatioB")} ਅਤੇ ਕੁੱਲ ਵੈਧ ਵੋਟਾਂ ${v(p, "totalValidVotes")} ਹਨ। ਜੇਤੂ ਦੀਆਂ ਵੋਟਾਂ ਲੱਭੋ।`;
   if (task === "electionWinningMargin" || task === "electionLoserVotes") return hi
-    ? `कुल मतदाता ${v(p, "totalVoters")} हैं। ${v(p, "turnoutPercent")}% ने मतदान किया और डाले गए मतों में ${v(p, "validPercent")}% वैध हैं। दो उम्मीदवारों के वैध मतों का अनुपात ${v(p, "candidateRatioA")}:${v(p, "candidateRatioB")} है। ${task === "electionWinningMargin" ? "जीत का अंतर" : "हारने वाले के मत"} ज्ञात करें।`
-    : `ਕੁੱਲ ਵੋਟਰ ${v(p, "totalVoters")} ਹਨ। ${v(p, "turnoutPercent")}% ਨੇ ਵੋਟ ਪਾਈ ਅਤੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚ ${v(p, "validPercent")}% ਵੈਧ ਹਨ। ਦੋ ਉਮੀਦਵਾਰਾਂ ਦੀਆਂ ਵੈਧ ਵੋਟਾਂ ਦਾ ਅਨੁਪਾਤ ${v(p, "candidateRatioA")}:${v(p, "candidateRatioB")} ਹੈ। ${task === "electionWinningMargin" ? "ਜਿੱਤ ਦਾ ਅੰਤਰ" : "ਹਾਰਨ ਵਾਲੇ ਦੀਆਂ ਵੋਟਾਂ"} ਲੱਭੋ।`;
+    ? `कुल मतदाता ${v(p, "totalVoters")} हैं। ${v(p, "turnoutPercent")}% ने मतदान किया और डाले गए मतों में ${v(p, "validPercent")}% वैध हैं। A और B के वैध मतों का अनुपात ${v(p, "candidateRatioA")}:${v(p, "candidateRatioB")} है। ${task === "electionWinningMargin" ? "जीत का अंतर" : "हारने वाले के मत"} ज्ञात करें।`
+    : `ਕੁੱਲ ਵੋਟਰ ${v(p, "totalVoters")} ਹਨ। ${v(p, "turnoutPercent")}% ਨੇ ਵੋਟ ਪਾਈ ਅਤੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚ ${v(p, "validPercent")}% ਵੈਧ ਹਨ। A ਅਤੇ B ਦੀਆਂ ਵੈਧ ਵੋਟਾਂ ਦਾ ਅਨੁਪਾਤ ${v(p, "candidateRatioA")}:${v(p, "candidateRatioB")} ਹੈ। ${task === "electionWinningMargin" ? "ਜਿੱਤ ਦਾ ਅੰਤਰ" : "ਹਾਰਨ ਵਾਲੇ ਦੀਆਂ ਵੋਟਾਂ"} ਲੱਭੋ।`;
   if (task === "electionTotalVotersFromMargin" || task === "electionMarginDifferenceChain") return hi
-    ? `जीत का अंतर ${v(p, "winningMargin")} मत है। उम्मीदवारों के वैध मतों का अनुपात ${v(p, "candidateRatioA")}:${v(p, "candidateRatioB")}, मतदान ${v(p, "turnoutPercent")}% और ${v(p, "validPercent") !== undefined ? `वैध मत ${v(p, "validPercent")}%` : `अवैध मत ${v(p, "invalidPercent")}%`} हैं। कुल मतदाता ज्ञात करें।`
-    : `ਜਿੱਤ ਦਾ ਅੰਤਰ ${v(p, "winningMargin")} ਵੋਟਾਂ ਹੈ। ਉਮੀਦਵਾਰਾਂ ਦੀਆਂ ਵੈਧ ਵੋਟਾਂ ਦਾ ਅਨੁਪਾਤ ${v(p, "candidateRatioA")}:${v(p, "candidateRatioB")}, ਵੋਟਿੰਗ ${v(p, "turnoutPercent")}% ਅਤੇ ${v(p, "validPercent") !== undefined ? `ਵੈਧ ਵੋਟਾਂ ${v(p, "validPercent")}%` : `ਅਵੈਧ ਵੋਟਾਂ ${v(p, "invalidPercent")}%`} ਹਨ। ਕੁੱਲ ਵੋਟਰ ਲੱਭੋ।`;
+    ? `जीत का अंतर ${v(p, "winningMargin")} मत है। A और B के वैध मतों का अनुपात ${v(p, "candidateRatioA")}:${v(p, "candidateRatioB")}, मतदान ${v(p, "turnoutPercent")}% और ${v(p, "validPercent") !== undefined ? `वैध मत ${v(p, "validPercent")}%` : `अवैध मत ${v(p, "invalidPercent")}%`} हैं। कुल मतदाता ज्ञात करें।`
+    : `ਜਿੱਤ ਦਾ ਅੰਤਰ ${v(p, "winningMargin")} ਵੋਟਾਂ ਹੈ। A ਅਤੇ B ਦੀਆਂ ਵੈਧ ਵੋਟਾਂ ਦਾ ਅਨੁਪਾਤ ${v(p, "candidateRatioA")}:${v(p, "candidateRatioB")}, ਵੋਟਿੰਗ ${v(p, "turnoutPercent")}% ਅਤੇ ${v(p, "validPercent") !== undefined ? `ਵੈਧ ਵੋਟਾਂ ${v(p, "validPercent")}%` : `ਅਵੈਧ ਵੋਟਾਂ ${v(p, "invalidPercent")}%`} ਹਨ। ਕੁੱਲ ਵੋਟਰ ਲੱਭੋ।`;
   if (task === "electionInvalidVotes") return hi
     ? `कुल मतदाता ${v(p, "totalVoters")} हैं। ${v(p, "turnoutPercent")}% ने मतदान किया और डाले गए मतों में ${v(p, "invalidPercent")}% अवैध हैं। अवैध मतों की संख्या ज्ञात करें।`
     : `ਕੁੱਲ ਵੋਟਰ ${v(p, "totalVoters")} ਹਨ। ${v(p, "turnoutPercent")}% ਨੇ ਵੋਟ ਪਾਈ ਅਤੇ ਪਈਆਂ ਵੋਟਾਂ ਵਿੱਚ ${v(p, "invalidPercent")}% ਅਵੈਧ ਹਨ। ਅਵੈਧ ਵੋਟਾਂ ਦੀ ਗਿਣਤੀ ਲੱਭੋ।`;
@@ -28,20 +28,20 @@ function election(p: Rap003Parameters, language: Language) {
     ? `कुल वैध मत ${v(p, "totalValidVotes")} और जीत का अंतर ${v(p, "winningMargin")} मत है। ${task.includes("Winner") ? "विजेता" : "हारने वाले"} के मत ज्ञात करें।`
     : `ਕੁੱਲ ਵੈਧ ਵੋਟਾਂ ${v(p, "totalValidVotes")} ਅਤੇ ਜਿੱਤ ਦਾ ਅੰਤਰ ${v(p, "winningMargin")} ਵੋਟਾਂ ਹੈ। ${task.includes("Winner") ? "ਜੇਤੂ" : "ਹਾਰਨ ਵਾਲੇ"} ਦੀਆਂ ਵੋਟਾਂ ਲੱਭੋ।`;
   if (task === "electionThreeCandidateSplit") return hi
-    ? `तीन उम्मीदवार ${v(p, "totalValidVotes")} वैध मतों को ${v(p, "candidateRatioA")}:${v(p, "candidateRatioB")}:${v(p, "candidateRatioC")} के अनुपात में बांटते हैं। विजेता के मत ज्ञात करें।`
-    : `ਤਿੰਨ ਉਮੀਦਵਾਰ ${v(p, "totalValidVotes")} ਵੈਧ ਵੋਟਾਂ ਨੂੰ ${v(p, "candidateRatioA")}:${v(p, "candidateRatioB")}:${v(p, "candidateRatioC")} ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਵੰਡਦੇ ਹਨ। ਜੇਤੂ ਦੀਆਂ ਵੋਟਾਂ ਲੱਭੋ।`;
+    ? `A, B और C कुल ${v(p, "totalValidVotes")} वैध मतों को ${v(p, "candidateRatioA")}:${v(p, "candidateRatioB")}:${v(p, "candidateRatioC")} के अनुपात में बांटते हैं। विजेता के मत ज्ञात करें।`
+    : `A, B ਅਤੇ C ਕੁੱਲ ${v(p, "totalValidVotes")} ਵੈਧ ਵੋਟਾਂ ਨੂੰ ${v(p, "candidateRatioA")}:${v(p, "candidateRatioB")}:${v(p, "candidateRatioC")} ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਵੰਡਦੇ ਹਨ। ਜੇਤੂ ਦੀਆਂ ਵੋਟਾਂ ਲੱਭੋ।`;
   if (task === "electionCandidateSharePercent") return hi
-    ? `दो उम्मीदवारों के वैध मतों का अनुपात ${v(p, "candidateRatioA")}:${v(p, "candidateRatioB")} है। विजेता का मत प्रतिशत ज्ञात करें।`
-    : `ਦੋ ਉਮੀਦਵਾਰਾਂ ਦੀਆਂ ਵੈਧ ਵੋਟਾਂ ਦਾ ਅਨੁਪਾਤ ${v(p, "candidateRatioA")}:${v(p, "candidateRatioB")} ਹੈ। ਜੇਤੂ ਦਾ ਵੋਟ ਪ੍ਰਤੀਸ਼ਤ ਲੱਭੋ।`;
+    ? `A और B के वैध मतों का अनुपात ${v(p, "candidateRatioA")}:${v(p, "candidateRatioB")} है। विजेता का मत प्रतिशत ज्ञात करें।`
+    : `A ਅਤੇ B ਦੀਆਂ ਵੈਧ ਵੋਟਾਂ ਦਾ ਅਨੁਪਾਤ ${v(p, "candidateRatioA")}:${v(p, "candidateRatioB")} ਹੈ। ਜੇਤੂ ਦਾ ਵੋਟ ਪ੍ਰਤੀਸ਼ਤ ਲੱਭੋ।`;
   if (task === "electionRatioFromVoteSharePercent") return hi
-    ? `दो उम्मीदवारों को ${v(p, "percentA")}% और ${v(p, "percentB")}% मत मिलते हैं। उनके मतों का अनुपात ज्ञात करें।`
-    : `ਦੋ ਉਮੀਦਵਾਰਾਂ ਨੂੰ ${v(p, "percentA")}% ਅਤੇ ${v(p, "percentB")}% ਵੋਟਾਂ ਮਿਲਦੀਆਂ ਹਨ। ਉਨ੍ਹਾਂ ਦੀਆਂ ਵੋਟਾਂ ਦਾ ਅਨੁਪਾਤ ਲੱਭੋ।`;
+    ? `A और B को क्रमशः ${v(p, "percentA")}% और ${v(p, "percentB")}% मत मिलते हैं। उनके मतों का अनुपात ज्ञात करें।`
+    : `A ਅਤੇ B ਨੂੰ ਕ੍ਰਮਵਾਰ ${v(p, "percentA")}% ਅਤੇ ${v(p, "percentB")}% ਵੋਟਾਂ ਮਿਲਦੀਆਂ ਹਨ। ਉਨ੍ਹਾਂ ਦੀਆਂ ਵੋਟਾਂ ਦਾ ਅਨੁਪਾਤ ਲੱਭੋ।`;
   if (task === "electionOneCandidateMorePercent") return hi
     ? `A को B से ${v(p, "morePercent")}% अधिक मत मिलते हैं। कुल वैध मत ${v(p, "totalValidVotes")} हैं। A के मत ज्ञात करें।`
     : `A ਨੂੰ B ਤੋਂ ${v(p, "morePercent")}% ਵੱਧ ਵੋਟਾਂ ਮਿਲਦੀਆਂ ਹਨ। ਕੁੱਲ ਵੈਧ ਵੋਟਾਂ ${v(p, "totalValidVotes")} ਹਨ। A ਦੀਆਂ ਵੋਟਾਂ ਲੱਭੋ।`;
   if (task === "electionMarginAsPercentOfValid") return hi
-    ? `दो उम्मीदवारों के वैध मतों का अनुपात ${v(p, "candidateRatioA")}:${v(p, "candidateRatioB")} है। जीत का अंतर, कुल वैध मतों का कितने प्रतिशत है?`
-    : `ਦੋ ਉਮੀਦਵਾਰਾਂ ਦੀਆਂ ਵੈਧ ਵੋਟਾਂ ਦਾ ਅਨੁਪਾਤ ${v(p, "candidateRatioA")}:${v(p, "candidateRatioB")} ਹੈ। ਜਿੱਤ ਦਾ ਅੰਤਰ, ਕੁੱਲ ਵੈਧ ਵੋਟਾਂ ਦਾ ਕਿੰਨਾ ਪ੍ਰਤੀਸ਼ਤ ਹੈ?`;
+    ? `A और B के वैध मतों का अनुपात ${v(p, "candidateRatioA")}:${v(p, "candidateRatioB")} है। जीत का अंतर, कुल वैध मतों का कितने प्रतिशत है?`
+    : `A ਅਤੇ B ਦੀਆਂ ਵੈਧ ਵੋਟਾਂ ਦਾ ਅਨੁਪਾਤ ${v(p, "candidateRatioA")}:${v(p, "candidateRatioB")} ਹੈ। ਜਿੱਤ ਦਾ ਅੰਤਰ, ਕੁੱਲ ਵੈਧ ਵੋਟਾਂ ਦਾ ਕਿੰਨਾ ਪ੍ਰਤੀਸ਼ਤ ਹੈ?`;
   if (task === "electionTotalElectorateFromCandidateVotes") return hi
     ? `A को ${v(p, "candidateVotes")} मत मिले। वैध मतों का अनुपात ${v(p, "candidateRatioA")}:${v(p, "candidateRatioB")}, मतदान ${v(p, "turnoutPercent")}% और वैधता ${v(p, "validPercent")}% है। कुल मतदाता ज्ञात करें।`
     : `A ਨੂੰ ${v(p, "candidateVotes")} ਵੋਟਾਂ ਮਿਲੀਆਂ। ਵੈਧ ਵੋਟਾਂ ਦਾ ਅਨੁਪਾਤ ${v(p, "candidateRatioA")}:${v(p, "candidateRatioB")}, ਵੋਟਿੰਗ ${v(p, "turnoutPercent")}% ਅਤੇ ਵੈਧਤਾ ${v(p, "validPercent")}% ਹੈ। ਕੁੱਲ ਵੋਟਰ ਲੱਭੋ।`;
