@@ -552,7 +552,8 @@ router.post(
       : selectedEngineId === "quant-v4"
         ? (asString(req.body?.difficulty) || "Medium")
         : difficultyForRequest(req.body?.difficulty, packageId);
-    const seed = asString(req.body?.seed) || undefined;
+    const runId = randomUUID();
+    const seed = asString(req.body?.seed) || (packageId === "PGK-001" ? runId : undefined);
     const runtimeMode = selectedPackage
       ? validatePackageRuntimeMode(selectedPackage, req.body?.runtimeMode)
       : asString(req.body?.runtimeMode) || undefined;
@@ -638,7 +639,6 @@ router.post(
       questionLanguageId,
     };
 
-    const runId = randomUUID();
     const code = publicRunCode();
     const timestamp = new Date().toISOString();
 
@@ -747,6 +747,13 @@ router.post(
           })),
         );
       } else {
+        // A blank seed requests fresh material. Explicit seeds retain deterministic replay.
+        const pgkExcludedQuestionIds = packageId === "PGK-001" && seed === runId
+          ? new Set((await sqlClient`
+              SELECT DISTINCT provider_item_id FROM content.generation_item_versions
+              WHERE provider_item_id LIKE 'PGK-001-%' AND version_number = 1
+            `).map(row => String(row.provider_item_id)))
+          : undefined;
         const generationRequests = selectedCpIds.length > 0
           ? selectedCpIds.map((cpId, index) => {
               const baseCount = Math.floor(count / selectedCpIds.length);
@@ -768,6 +775,7 @@ router.post(
             ...generationRequest,
             count: request.count,
             seed: cpSeed,
+            pgkExcludedQuestionIds,
             canonicalProblemId: request.cpId,
           });
 
@@ -792,6 +800,7 @@ router.post(
           });
 
           for (const question of questions) {
+            pgkExcludedQuestionIds?.add(String(question.questionId));
             generatedQuestions.push({
               ...question,
               canonicalProblemId:
@@ -866,9 +875,25 @@ router.post(
         requestedByFirebaseUid: req.user?.id,
       };
 
+      const pgkConflictIds = packageId === "PGK-001" && seed === runId
+        ? (await import("../question-studio/engines/knowledge-v1-pgk001-adapter-v1")).pgkConflictingIds(
+            new Set(generatedQuestions.map(q => String(q.questionId))), generationRequest.language!)
+        : undefined;
       const model = quantPlan ? "quant-v4-exam-profile" : selectedEngineId;
 
       await sqlClient.begin(async (tx) => {
+        if (packageId === "PGK-001") {
+          // Serialize the short write window only. A concurrent draw must not save overlapping items.
+          await tx`select pg_advisory_xact_lock(91827, 1092)`;
+          if (pgkConflictIds) {
+            const conflicts = await tx`
+              SELECT 1 FROM content.generation_item_versions
+              WHERE version_number = 1 AND provider_item_id IN ${tx(pgkConflictIds)} LIMIT 1`;
+            if (conflicts.length) throw Object.assign(
+              new Error("Another Punjab GK batch just used these questions. Generate again."),
+              { statusCode: 409 });
+          }
+        }
         if (percentage && window) {
           await tx`select pg_advisory_xact_lock(91827, 1964)`;
           const rows = await tx`select coalesce(max((metadata->'requestSnapshot'->'percentageCoverage'->>'end')::bigint), 0) as cursor from platform.audit_events where action_key = 'question_studio.generation_run.created' and metadata->'requestSnapshot' ? 'percentageCoverage'`;
