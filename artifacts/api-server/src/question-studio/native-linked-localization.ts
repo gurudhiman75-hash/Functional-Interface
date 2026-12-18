@@ -74,6 +74,11 @@ export async function nativeLocalizedQuestion(
     throw new Error("NATIVE_LOCALIZATION_SOURCE_IDENTITY_MISSING");
   }
 
+  if (packageId === "PGK-001") {
+    const { replayPgk001Question } = await import("./engines/knowledge-v1-pgk001-adapter-v1");
+    return replayPgk001Question(payload, language);
+  }
+
   // Statement & Inference, Statement & Arguments, Cause & Effect, Statement &
   // Conclusion and Statement & Assumption (exam-v2):
   // the question id fixes the whole question in every language.
