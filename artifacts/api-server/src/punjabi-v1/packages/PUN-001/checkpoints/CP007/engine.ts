@@ -23,7 +23,7 @@ function conjunctionChoices(sentence:string,token:string) {
   "ਤਾਂ ਕਿ":["ਮਿਹਨਤ ਕਰਦਾ","ਕਰਦਾ ਹੈ","ਹੋ ਸਕੇ"],
   "ਜੇ ਤਾਂ":["ਤੂੰ ਮਿਹਨਤ","ਮਿਹਨਤ ਕਰੇਂਗਾ","ਸਫਲ ਹੋਵੇਂਗਾ"],
   "ਜਦ ਤਦ":["ਮੀਂਹ ਰੁਕੇਗਾ","ਅਸੀਂ ਨਿਕਲਾਂਗੇ","ਰੁਕੇਗਾ ਅਸੀਂ"],
-  "ਭਾਵੇਂ ਫਿਰ ਵੀ":["ਉਹ ਗਰੀਬ ਹੈ","ਗਰੀਬ ਹੈ ਇਮਾਨਦਾਰ","ਉਹ ਇਮਾਨਦਾਰ ਹੈ"],
+  "ਭਾਵੇਂ ਫਿਰ ਵੀ":["ਉਹ ਗ਼ਰੀਬ ਹੈ","ਗ਼ਰੀਬ ਹੈ ਇਮਾਨਦਾਰ","ਉਹ ਇਮਾਨਦਾਰ ਹੈ"],
   "ਜਿੱਥੇ ਉੱਥੇ":["ਉਹ ਗਿਆ","ਲੋਕ ਇਕੱਠੇ","ਹੋ ਗਏ"],
   "ਜੋ ਉਹ":["ਮਿਹਨਤ ਕਰਦਾ","ਕਰਦਾ ਹੈ","ਅੱਗੇ ਵਧਦਾ"],
   "ਇਸ ਲਈ":["ਟੁੱਟੀ ਹੋਈ","ਹੋਈ ਸੀ","ਹੌਲੀ ਚਲਾਈ"],
@@ -45,7 +45,7 @@ export function generateCP007F05(seed:number,difficulty:PunjabiDifficulty){requi
 
 export function generateCP007F06(seed:number,difficulty:PunjabiDifficulty){requireDiff(difficulty,["Medium"],"F06");const i=ord(seed,CP007_YOJAK_AUTHORITIES.length),a=CP007_YOJAK_AUTHORITIES[i]!;return assemble({seed,difficulty,familyId:"F06",subtype:"YOJAK_CLASSIFICATION",stem:pickVariant([`ਵਾਕ ਵਿੱਚ ‘${a.token}’ ਦੀ ਵਿਆਕਰਨਕ ਪਛਾਣ ਕੀ ਹੈ?\n${a.sentence}`,`ਇਸ ਵਾਕ ਵਿੱਚ ‘${a.token}’ ਕਿਸ ਸ਼੍ਰੇਣੀ ਵਿੱਚ ਆਉਂਦਾ ਹੈ?\n${a.sentence}`,`ਹੇਠਲੇ ਵਾਕ ਵਿੱਚ ‘${a.token}’ ਦਾ ਕੀ ਕੰਮ ਹੈ?\n${a.sentence}`],i),correctAnswer:CP007_YOJAK_LABELS[a.kind],distractors:[a.kind==="SAMAN"?"ਅਧੀਨ ਯੋਜਕ":"ਸਮਾਨ ਯੋਜਕ","ਸੰਬੰਧਕ","ਵਿਸਮਿਕ"],explanation:a.explanationPa,authorityIds:[a.id]});}
 
-export function generateCP007F07(seed:number,difficulty:PunjabiDifficulty){requireDiff(difficulty,["Medium"],"F07");const i=ord(seed,CP007_VISMIK_AUTHORITIES.length),a=CP007_VISMIK_AUTHORITIES[i]!,blank=a.sentence.replace(a.token,"____");return assemble({seed,difficulty,familyId:"F07",subtype:"VISMIK_CONTEXTUAL_CHOICE",stem:pickVariant([`ਖਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਵਿਸਮਿਕ ਚੁਣੋ।\n${blank}`,`${a.context} ਦਾ ਭਾਵ ਪ੍ਰਗਟ ਕਰਨ ਲਈ ਸਹੀ ਵਿਸਮਿਕ ਚੁਣੋ।\n${blank}`,`ਵਾਕ ਦੇ ਭਾਵ ਅਨੁਸਾਰ ਖਾਲੀ ਥਾਂ ਭਰੋ।\n${blank}`],i),correctAnswer:a.token,distractors:a.distractors,explanation:a.explanationPa,authorityIds:[a.id]});}
+export function generateCP007F07(seed:number,difficulty:PunjabiDifficulty){requireDiff(difficulty,["Medium"],"F07");const i=ord(seed,CP007_VISMIK_AUTHORITIES.length),a=CP007_VISMIK_AUTHORITIES[i]!,blank=a.sentence.replace(a.token,"____");return assemble({seed,difficulty,familyId:"F07",subtype:"VISMIK_CONTEXTUAL_CHOICE",stem:pickVariant([`ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਵਿਸਮਿਕ ਚੁਣੋ।\n${blank}`,`${a.context} ਦਾ ਭਾਵ ਪ੍ਰਗਟ ਕਰਨ ਲਈ ਸਹੀ ਵਿਸਮਿਕ ਚੁਣੋ।\n${blank}`,`ਵਾਕ ਦੇ ਭਾਵ ਅਨੁਸਾਰ ਖ਼ਾਲੀ ਥਾਂ ਭਰੋ।\n${blank}`],i),correctAnswer:a.token,distractors:a.distractors,explanation:a.explanationPa,authorityIds:[a.id]});}
 
 const KARAK_KINDS=Object.keys(CP007_KARAK_LABELS) as CP007KarakKind[];
 const YOJAK_KINDS=Object.keys(CP007_YOJAK_LABELS) as CP007YojakKind[];
@@ -56,7 +56,7 @@ export function generateCP007F08(seed:number,difficulty:PunjabiDifficulty){requi
   stem:`1. ${ka.sentence}\n2. ${ya.sentence}\n\nਪਹਿਲੇ ਵਾਕ ਵਿੱਚ ‘${ka.target}’ ਦਾ ਕਾਰਕ ਤੇ ਦੂਜੇ ਵਿੱਚ ‘${ya.token}’ ਦੀ ਯੋਜਕ ਵਜੋਂ ਕਿਸਮ ਚੁਣੋ।`,
   correctAnswer:correct,distractors:combos,explanation:`${ka.explanationPa} ਇਸ ਲਈ ਇਹ ${CP007_KARAK_LABELS[ka.kind]} ਹੈ।\n${ya.explanationPa}`,authorityIds:[ka.id,ya.id]});}
 
-const VERDICTS=["ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ","ਕੇਵਲ ਕਥਨ 1 ਸਹੀ ਹੈ","ਕੇਵਲ ਕਥਨ 2 ਸਹੀ ਹੈ","ਦੋਵੇਂ ਕਥਨ ਗਲਤ ਹਨ"] as const;
+const VERDICTS=["ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ","ਕੇਵਲ ਕਥਨ 1 ਸਹੀ ਹੈ","ਕੇਵਲ ਕਥਨ 2 ਸਹੀ ਹੈ","ਦੋਵੇਂ ਕਥਨ ਗ਼ਲਤ ਹਨ"] as const;
 const SK=Object.keys(CP007_SAMBANDHAK_LABELS) as CP007SambandhakKind[];
 function wrongS(k:CP007SambandhakKind){return SK.find(x=>x!==k)!;}
 function wrongY(k:CP007YojakKind){return YOJAK_KINDS.find(x=>x!==k)!;}

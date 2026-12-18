@@ -222,9 +222,9 @@ export function generateCP004F03(seed: number, difficulty: PunjabiDifficulty): P
     .filter((x) => x.domain === masculinePair.domain)
     .map((x) => `${x.masculine} — ${x.feminine}`);
   const stem = variant([
-    "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਗਲਤ ਲਿੰਗ-ਜੋੜਾ ਚੁਣੋ।",
-    "ਕਿਹੜਾ ਲਿੰਗ-ਜੋੜਾ ਗਲਤ ਹੈ?",
-    "ਹੇਠ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਗਲਤ ਪੁਲਿੰਗ-ਇਸਤਰੀ ਲਿੰਗ ਜੋੜਾ ਪਛਾਣੋ।",
+    "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਗ਼ਲਤ ਲਿੰਗ-ਜੋੜਾ ਚੁਣੋ।",
+    "ਕਿਹੜਾ ਲਿੰਗ-ਜੋੜਾ ਗ਼ਲਤ ਹੈ?",
+    "ਹੇਠ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਗ਼ਲਤ ਪੁਲਿੰਗ-ਇਸਤਰੀ ਲਿੰਗ ਜੋੜਾ ਪਛਾਣੋ।",
     "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਲਿੰਗ-ਜੋੜਾ ਠੀਕ ਨਹੀਂ ਹੈ?",
   ], caseIndex);
   return assemble({
@@ -335,7 +335,7 @@ const STATEMENT_ANSWERS = [
   "ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ।",
   "ਕੇਵਲ ਕਥਨ 1 ਸਹੀ ਹੈ।",
   "ਕੇਵਲ ਕਥਨ 2 ਸਹੀ ਹੈ।",
-  "ਦੋਵੇਂ ਕਥਨ ਗਲਤ ਹਨ।",
+  "ਦੋਵੇਂ ਕਥਨ ਗ਼ਲਤ ਹਨ।",
 ] as const;
 
 export function generateCP004F09(seed: number, difficulty: PunjabiDifficulty): PunjabiGeneratedQuestion {
@@ -403,11 +403,11 @@ export function getCP004BreadthReport() {
 export const CP004_FAMILIES: readonly PunjabiQuestionFamilyDefinition[] = [
   { familyId: "F01", subtype: "GENDER_CHANGE", name: "ਲਿੰਗ ਬਦਲੋ", targetDifficulties: ["Easy"], generate: generateCP004F01 },
   { familyId: "F02", subtype: "CORRECT_GENDER_PAIR", name: "ਸਹੀ ਲਿੰਗ-ਜੋੜਾ", targetDifficulties: ["Easy"], generate: generateCP004F02 },
-  { familyId: "F03", subtype: "MISMATCHED_GENDER_PAIR", name: "ਗਲਤ ਲਿੰਗ-ਜੋੜਾ", targetDifficulties: ["Medium"], generate: generateCP004F03 },
+  { familyId: "F03", subtype: "MISMATCHED_GENDER_PAIR", name: "ਗ਼ਲਤ ਲਿੰਗ-ਜੋੜਾ", targetDifficulties: ["Medium"], generate: generateCP004F03 },
   { familyId: "F04", subtype: "SINGULAR_TO_PLURAL", name: "ਇਕਵਚਨ ਤੋਂ ਬਹੁਵਚਨ", targetDifficulties: ["Easy"], generate: generateCP004F04 },
   { familyId: "F05", subtype: "PLURAL_TO_SINGULAR", name: "ਬਹੁਵਚਨ ਤੋਂ ਇਕਵਚਨ", targetDifficulties: ["Easy"], generate: generateCP004F05 },
   { familyId: "F06", subtype: "CORRECT_NUMBER_PAIR", name: "ਸਹੀ ਵਚਨ-ਜੋੜਾ", targetDifficulties: ["Medium"], generate: generateCP004F06 },
   { familyId: "F07", subtype: "CONTEXTUAL_GENDER_NUMBER_USAGE", name: "ਸੰਦਰਭ ਵਿੱਚ ਲਿੰਗ-ਵਚਨ", targetDifficulties: ["Medium"], generate: generateCP004F07 },
-  { familyId: "F08", subtype: "AGREEMENT_ERROR_CORRECTION", name: "ਲਿੰਗ-ਵਚਨ ਗਲਤੀ ਸੁਧਾਰ", targetDifficulties: ["Hard"], generate: generateCP004F08 },
+  { familyId: "F08", subtype: "AGREEMENT_ERROR_CORRECTION", name: "ਲਿੰਗ-ਵਚਨ ਗ਼ਲਤੀ ਸੁਧਾਰ", targetDifficulties: ["Hard"], generate: generateCP004F08 },
   { familyId: "F09", subtype: "STATEMENT_PAIR_CORRECTNESS", name: "ਕਥਨਾਂ ਦੀ ਸਹੀ ਜਾਂ ਗ਼ਲਤ ਪਛਾਣ", targetDifficulties: ["Hard"], generate: generateCP004F09 },
 ];

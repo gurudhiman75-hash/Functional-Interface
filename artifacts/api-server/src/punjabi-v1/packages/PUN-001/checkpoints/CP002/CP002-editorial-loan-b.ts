@@ -2,7 +2,7 @@ import { editorialAuthority, type EditorialSpellingAuthority } from "./CP002-ext
 
 export const CP002_EDITORIAL_LOAN_B: readonly EditorialSpellingAuthority[] = [
   editorialAuthority("W2-161", "ਜ਼ਮੀਨ", ["ਜਮੀਨ", "ਜ਼ਮਿਨ", "ਜਮਿਨ"], "LOANWORD_PHONETICS", "ਕਿਸਾਨ ਨੇ ਜ਼ਮੀਨ ਵਿੱਚ ਬੀਜ ਬੀਜਿਆ।"),
-  editorialAuthority("W2-162", "ਜ਼ਿਲ੍ਹਾ", ["ਜਿਲ੍ਹਾ", "ਜ਼ਿਲਾ", "ਜਿਲਾ"], "LOANWORD_PHONETICS", "ਇਹ ਪਿੰਡ ਮਾਨਸਾ ਜ਼ਿਲ੍ਹਾ ਵਿੱਚ ਪੈਂਦਾ ਹੈ।"),
+  editorialAuthority("W2-162", "ਜ਼ਿਲ੍ਹਾ", ["ਜਿਲ੍ਹਾ", "ਜ਼ਿਲਾ", "ਜਿਲਾ"], "LOANWORD_PHONETICS", "ਇਹ ਪਿੰਡ ਜ਼ਿਲ੍ਹਾ ਮਾਨਸਾ ਵਿੱਚ ਪੈਂਦਾ ਹੈ।"),
   editorialAuthority("W2-163", "ਜ਼ਮਾਨਾ", ["ਜਮਾਨਾ", "ਜ਼ਮਾਣਾ", "ਜਮਾਣਾ"], "LOANWORD_PHONETICS", "ਸਮੇਂ ਨਾਲ ਜ਼ਮਾਨਾ ਬਦਲਦਾ ਰਹਿੰਦਾ ਹੈ।"),
   editorialAuthority("W2-164", "ਜ਼ਬਾਨ", ["ਜਬਾਨ", "ਜ਼ਬਾਣ", "ਜਬਾਣ"], "LOANWORD_PHONETICS", "ਮਿੱਠੀ ਜ਼ਬਾਨ ਸਭ ਨੂੰ ਚੰਗੀ ਲੱਗਦੀ ਹੈ।"),
   editorialAuthority("W2-165", "ਜ਼ੋਰ", ["ਜੋਰ", "ਜ਼ੌਰ", "ਜੌਰ"], "LOANWORD_PHONETICS", "ਉਸ ਨੇ ਪੜ੍ਹਾਈ ਉੱਤੇ ਪੂਰਾ ਜ਼ੋਰ ਦਿੱਤਾ।"),

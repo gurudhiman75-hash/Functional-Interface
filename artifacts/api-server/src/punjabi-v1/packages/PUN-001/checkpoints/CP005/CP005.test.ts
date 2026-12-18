@@ -70,7 +70,7 @@ for(const family of CP005_FAMILIES){
  if(["F07","F08"].includes(family.familyId)){assert.equal(first.size,151);assert.equal(second.size,110);}
 }
 assert.equal(global.size,100333);
-assert.deepEqual(outcomes,new Set(["ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ","ਕੇਵਲ ਕਥਨ 1 ਸਹੀ ਹੈ","ਕੇਵਲ ਕਥਨ 2 ਸਹੀ ਹੈ","ਦੋਵੇਂ ਕਥਨ ਗਲਤ ਹਨ"]));
+assert.deepEqual(outcomes,new Set(["ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ","ਕੇਵਲ ਕਥਨ 1 ਸਹੀ ਹੈ","ਕੇਵਲ ਕਥਨ 2 ਸਹੀ ਹੈ","ਦੋਵੇਂ ਕਥਨ ਗ਼ਲਤ ਹਨ"]));
 
 const f03=CP005_FAMILIES.find(x=>x.familyId==="F03")!;
 for(let seed=1;seed<=151;seed++){const q=f03.generate(seed,"Medium");assert(q.options.every(o=>o.includes(" — ")),q.id+": F03 must test type + function");}

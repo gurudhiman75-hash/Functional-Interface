@@ -477,7 +477,7 @@ function wordChoice(seed: number): Prompt {
   return prompt([feature,...words],stem,words.map(w=>w.word),reason);
 }
 
-const orderedWords = ["ਅਮਨ","ਸੇਬ","ਹੱਥ","ਕਲਮ","ਖੇਤ","ਗਾਂ","ਘਰ","ਚੋਰ","ਛਾਂ","ਜੀਵਨ","ਝੰਡਾ","ਦਾਲ","ਪਾਣੀ","ਬਾਗ","ਮੋਰ","ਰੇਲ"]
+const orderedWords = ["ਅਮਨ","ਸੇਬ","ਹੱਥ","ਕਲਮ","ਖੇਤ","ਗਾਂ","ਘਰ","ਚੋਰ","ਛਾਂ","ਜੀਵਨ","ਝੰਡਾ","ਦਾਲ","ਪਾਣੀ","ਬਾਗ਼","ਮੋਰ","ਰੇਲ"]
   .map(word => CP001_WORD_AUTHORITIES.find(x => x.word === word)!);
 const intervalPairs = BASIC_35.flatMap((a,i) => BASIC_35.slice(i+2).map(b => [a,b] as const));
 const countWords = [...CP001_LAGA_WORDS,...CP001_LAGAKHAR_WORDS];

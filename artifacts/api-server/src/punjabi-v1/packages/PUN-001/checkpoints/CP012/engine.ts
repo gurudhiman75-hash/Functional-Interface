@@ -94,7 +94,7 @@ export function generateCP012F07(seed:number,difficulty:PunjabiDifficulty){
  return assemble({seed,difficulty,familyId:"F07",subtype:"ORDERED_DUAL_MEANING_TO_PROVERB",stem:pickVariant([`ਦੋਵੇਂ ਭਾਵਾਂ ਲਈ ਕ੍ਰਮਵਾਰ ਸਹੀ ਅਖਾਣ ਚੁਣੋ।\n1. ${first.meaningPa}\n2. ${second.meaningPa}`,`ਪਹਿਲੇ ਅਤੇ ਦੂਜੇ ਭਾਵ ਲਈ ਸਹੀ ਅਖਾਣ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਹਨ?\n1. ${first.meaningPa}\n2. ${second.meaningPa}`,`ਹੇਠਲੇ ਦੋ ਭਾਵਾਂ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਸਹੀ ਅਖਾਣ-ਜੋੜਾ ਚੁਣੋ।\n1. ${first.meaningPa}\n2. ${second.meaningPa}`],r),correctAnswer:correct,distractors,explanation:`1. ${first.proverbPa} — ${first.meaningPa}।\n2. ${second.proverbPa} — ${second.meaningPa}।`,authorityIds:[first.id,second.id,x.id,y.id]});
 }
 
-const VERDICTS=["ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ","ਕੇਵਲ ਕਥਨ 1 ਸਹੀ ਹੈ","ਕੇਵਲ ਕਥਨ 2 ਸਹੀ ਹੈ","ਦੋਵੇਂ ਕਥਨ ਗਲਤ ਹਨ"] as const;
+const VERDICTS=["ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ","ਕੇਵਲ ਕਥਨ 1 ਸਹੀ ਹੈ","ਕੇਵਲ ਕਥਨ 2 ਸਹੀ ਹੈ","ਦੋਵੇਂ ਕਥਨ ਗ਼ਲਤ ਹਨ"] as const;
 export function generateCP012F08(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Hard"],"F08");
  const pairCap=CP012_AUTHORITIES.length*8,cap=pairCap*4,r=ord(seed,cap),pattern=r%4,pairSeed=Math.floor(r/4)+1,{first,second,ps}=orderedPair(pairSeed);

@@ -13,7 +13,7 @@ export const CP003_NOUN_DEFINITIONS: readonly CP003CategoryDefinition<CP003NounC
   { id: "ND-01", category: "NIJJ", namePa: "ਨਿੱਜਵਾਚਕ ਨਾਂਵ", definitionPa: "ਕਿਸੇ ਖ਼ਾਸ ਵਿਅਕਤੀ, ਥਾਂ, ਵਸਤੂ ਜਾਂ ਵਿਸ਼ੇਸ਼ ਨਾਮ ਲਈ ਵਰਤਿਆ ਨਾਂਵ।", sourceStatus: "REVIEW_PENDING" },
   { id: "ND-02", category: "JATI", namePa: "ਜਾਤੀਵਾਚਕ ਨਾਂਵ", definitionPa: "ਇੱਕੋ ਜਾਤੀ ਜਾਂ ਕਿਸਮ ਦੇ ਸਾਰੇ ਜੀਵਾਂ ਜਾਂ ਵਸਤੂਆਂ ਲਈ ਵਰਤਿਆ ਸਾਂਝਾ ਨਾਂਵ।", sourceStatus: "REVIEW_PENDING" },
   { id: "ND-03", category: "IKATH", namePa: "ਇਕੱਠਵਾਚਕ ਨਾਂਵ", definitionPa: "ਜੀਵਾਂ ਜਾਂ ਵਸਤੂਆਂ ਦੇ ਸਮੂਹ ਜਾਂ ਇਕੱਠ ਦਾ ਬੋਧ ਕਰਾਉਣ ਵਾਲਾ ਨਾਂਵ।", sourceStatus: "REVIEW_PENDING" },
-  { id: "ND-04", category: "VASTU", namePa: "ਵਸਤੂ-ਵਾਚਕ ਨਾਂਵ", definitionPa: "ਤੋਲੀ, ਮਾਪੀ ਜਾਂ ਮਿਣੀ ਜਾਣ ਵਾਲੀ ਪਰ ਆਮ ਤੌਰ ਤੇ ਇਕਾਈਆਂ ਵਜੋਂ ਨਾ ਗਿਣੀ ਜਾਣ ਵਾਲੀ ਵਸਤੂ ਜਾਂ ਪਦਾਰਥ ਦਾ ਨਾਂਵ।", sourceStatus: "REVIEW_PENDING" },
+  { id: "ND-04", category: "VASTU", namePa: "ਵਸਤੂ-ਵਾਚਕ ਨਾਂਵ", definitionPa: "ਤੋਲੀ, ਮਾਪੀ ਜਾਂ ਮਿਣੀ ਜਾਣ ਵਾਲੀ ਪਰ ਆਮ ਤੌਰ ’ਤੇ ਇਕਾਈਆਂ ਵਜੋਂ ਨਾ ਗਿਣੀ ਜਾਣ ਵਾਲੀ ਵਸਤੂ ਜਾਂ ਪਦਾਰਥ ਦਾ ਨਾਂਵ।", sourceStatus: "REVIEW_PENDING" },
   { id: "ND-05", category: "BHAV", namePa: "ਭਾਵਵਾਚਕ ਨਾਂਵ", definitionPa: "ਗੁਣ, ਅਵਸਥਾ, ਭਾਵ ਜਾਂ ਵਿਚਾਰ ਦਾ ਬੋਧ ਕਰਾਉਣ ਵਾਲਾ ਨਾਂਵ ਜਿਸ ਨੂੰ ਸਿੱਧਾ ਛੂਹਿਆ ਜਾਂ ਵੇਖਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ।", sourceStatus: "REVIEW_PENDING" },
 ] as const;
 

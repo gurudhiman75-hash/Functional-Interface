@@ -97,7 +97,7 @@ export function generateCP010F07(seed:number,difficulty:PunjabiDifficulty){
  return assemble({seed,difficulty,familyId:"F07",subtype:"ORDERED_DUAL_MAPPING",stem:pickVariant([`ਦੋਵੇਂ ਵਾਕੰਸ਼ਾਂ ਲਈ ਕ੍ਰਮਵਾਰ ਸਹੀ ਸ਼ਬਦ ਚੁਣੋ।\n1. ${first.phrasePa}\n2. ${second.phrasePa}`,`ਪਹਿਲੇ ਅਤੇ ਦੂਜੇ ਵਾਕੰਸ਼ ਲਈ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਸ਼ਬਦ ਢੁਕਵੇਂ ਹਨ?\n1. ${first.phrasePa}\n2. ${second.phrasePa}`,`ਹੇਠਲੇ ਦੋ ਵਾਕੰਸ਼ਾਂ ਲਈ ਸਹੀ ਸ਼ਬਦ-ਜੋੜਾ ਚੁਣੋ।\n1. ${first.phrasePa}\n2. ${second.phrasePa}`],i),correctAnswer:correct,distractors,explanation:`${first.explanationPa}\n${second.explanationPa}`,authorityIds:[first.id,second.id]});
 }
 
-const VERDICTS=["ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ","ਕੇਵਲ ਕਥਨ 1 ਸਹੀ ਹੈ","ਕੇਵਲ ਕਥਨ 2 ਸਹੀ ਹੈ","ਦੋਵੇਂ ਕਥਨ ਗਲਤ ਹਨ"] as const;
+const VERDICTS=["ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ","ਕੇਵਲ ਕਥਨ 1 ਸਹੀ ਹੈ","ਕੇਵਲ ਕਥਨ 2 ਸਹੀ ਹੈ","ਦੋਵੇਂ ਕਥਨ ਗ਼ਲਤ ਹਨ"] as const;
 export function generateCP010F08(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Hard"],"F08");
  const pairCap=ORDERED_DOMAIN_PAIRS.length,cap=pairCap*4,r=ord(seed,cap),pattern=r%4,pairIndex=Math.floor(r/4),{first,second}=ORDERED_DOMAIN_PAIRS[pairIndex]!;
