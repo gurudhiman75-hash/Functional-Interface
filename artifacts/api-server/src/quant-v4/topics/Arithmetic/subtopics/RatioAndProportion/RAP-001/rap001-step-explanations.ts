@@ -58,18 +58,22 @@ function simpleLinkage(c: Ctx): string[] | null {
       )]
     : [
         c.local(
-          `Make the parts for ${B} equal. The smallest common multiple of ${b1} and ${b2} is ${common}.`,
-          `${B} के हिस्से बराबर करने के लिए ${b1} और ${b2} का लघुत्तम समापवर्त्य ${common} लें।`,
-          `${B} ਦੇ ਹਿੱਸੇ ਬਰਾਬਰ ਕਰਨ ਲਈ ${b1} ਅਤੇ ${b2} ਦਾ ਸਭ ਤੋਂ ਛੋਟਾ ਸਾਂਝਾ ਗੁਣਜ ${common} ਲਓ।`,
+          `${B} has ${b1} parts in the first ratio and ${b2} in the second. Scale each ratio so that ${B} has ${common} parts in both.`,
+          `पहले अनुपात में ${B} के ${b1} हिस्से हैं और दूसरे में ${b2}। दोनों अनुपातों में ${B} के ${common} हिस्से बनाएँ।`,
+          `ਪਹਿਲੇ ਅਨੁਪਾਤ ਵਿੱਚ ${B} ਦੇ ${b1} ਹਿੱਸੇ ਹਨ ਤੇ ਦੂਜੇ ਵਿੱਚ ${b2}। ਦੋਵਾਂ ਅਨੁਪਾਤਾਂ ਵਿੱਚ ${B} ਦੇ ${common} ਹਿੱਸੇ ਬਣਾਓ।`,
         ),
         M(`(${a1}\\times${m1}):(${b1}\\times${m1})=${raw[0]}:${common}`),
         M(`(${b2}\\times${m2}):(${c2}\\times${m2})=${common}:${raw[2]}`),
       ];
   const result = chain.join(":");
   return [
-    M(`${a1}:${b1}\\quad ${b2}:${c2}`),
+    M(`${a1}:${b1}`),
+    M(`${b2}:${c2}`),
     ...lines,
-    M(raw.join(":") === result ? result : `${raw.join(":")}=${result}`),
+    ...(raw.join(":") === result ? [] : [
+      c.local(`Divide all three numbers by ${gcdAll(raw)}.`, `तीनों संख्याओं को ${gcdAll(raw)} से भाग दें।`, `ਤਿੰਨੇ ਸੰਖਿਆਵਾਂ ਨੂੰ ${gcdAll(raw)} ਨਾਲ ਵੰਡੋ।`),
+      M(`${raw.join(":")}=${result}`),
+    ]),
     `${A}:${B}:${C} = $$${result}$$`,
   ];
 }
@@ -98,9 +102,9 @@ function ratioNormalization(c: Ctx): string[] | null {
   const left = n1 * (factor / d1), right = n2 * (factor / d2);
   return simplifyPair(c, left, right, [
     c.local(
-      `Multiplying both quantities by the same number keeps the ratio unchanged. Use ${factor} because both ${d1} and ${d2} divide it exactly.`,
-      `दोनों मात्राओं को एक ही संख्या से गुणा करने पर अनुपात नहीं बदलता। ${factor} से गुणा करें क्योंकि यह ${d1} और ${d2} दोनों से पूरी तरह विभाजित होता है।`,
-      `ਦੋਵੇਂ ਮਾਤਰਾਵਾਂ ਨੂੰ ਇੱਕੋ ਸੰਖਿਆ ਨਾਲ ਗੁਣਾ ਕਰਨ ਨਾਲ ਅਨੁਪਾਤ ਨਹੀਂ ਬਦਲਦਾ। ${factor} ਨਾਲ ਗੁਣਾ ਕਰੋ ਕਿਉਂਕਿ ਇਹ ${d1} ਅਤੇ ${d2} ਦੋਵਾਂ ਨਾਲ ਪੂਰਾ ਵੰਡਿਆ ਜਾਂਦਾ ਹੈ।`,
+      `Multiply both fractions by ${factor}. This clears both denominators and keeps the ratio the same.`,
+      `दोनों भिन्नों को ${factor} से गुणा करें। दोनों हर कट जाएँगे और अनुपात वही रहेगा।`,
+      `ਦੋਵਾਂ ਭਿੰਨਾਂ ਨੂੰ ${factor} ਨਾਲ ਗੁਣਾ ਕਰੋ। ਦੋਵੇਂ ਹਰ ਕੱਟ ਜਾਣਗੇ ਤੇ ਅਨੁਪਾਤ ਉਹੀ ਰਹੇਗਾ।`,
     ),
     M(`\\frac{${n1}}{${d1}}:\\frac{${n2}}{${d2}}`),
     M(`(\\frac{${n1}}{${d1}}\\times${factor}):(\\frac{${n2}}{${d2}}\\times${factor})=${left}:${right}`),

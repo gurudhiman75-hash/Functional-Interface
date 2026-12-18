@@ -59,9 +59,9 @@ function threeChain(c: Ctx, a1: number, b1: number, b2: number, c2: number): Cha
         `${B} ਦੋਵਾਂ ਅਨੁਪਾਤਾਂ ਵਿੱਚ ${b1} ਹੈ: ${A}:${B} = ${a1}:${b1} ਅਤੇ ${B}:${C} = ${b2}:${c2}, ਇਸ ਲਈ ਇਨ੍ਹਾਂ ਨੂੰ ਸਿੱਧਾ ਜੋੜ ਸਕਦੇ ਹਾਂ।`,
       )
     : c.t(
-        `${B} appears in both ratios, ${A}:${B} = ${a1}:${b1} and ${B}:${C} = ${b2}:${c2}. To join them, make ${B} the same in both. The LCM of ${b1} and ${b2} is ${common}.`,
-        `${B} दोनों अनुपातों में है: ${A}:${B} = ${a1}:${b1} और ${B}:${C} = ${b2}:${c2}। इन्हें जोड़ने के लिए ${B} को दोनों में बराबर करते हैं। ${b1} और ${b2} का ल.स. ${common} है।`,
-        `${B} ਦੋਵਾਂ ਅਨੁਪਾਤਾਂ ਵਿੱਚ ਹੈ: ${A}:${B} = ${a1}:${b1} ਅਤੇ ${B}:${C} = ${b2}:${c2}। ਇਨ੍ਹਾਂ ਨੂੰ ਜੋੜਨ ਲਈ ${B} ਨੂੰ ਦੋਵਾਂ ਵਿੱਚ ਬਰਾਬਰ ਕਰਦੇ ਹਾਂ। ${b1} ਅਤੇ ${b2} ਦਾ ਲ.ਸ.ਵ. ${common} ਹੈ।`,
+        `${B} has ${b1} parts in the first ratio and ${b2} in the second. Use ${common} parts for ${B} in both. Multiply each side of each ratio by the same number.`,
+        `पहले अनुपात में ${B} के ${b1} भाग हैं और दूसरे में ${b2}। दोनों में ${B} के ${common} भाग बनाएँ। हर अनुपात के दोनों पदों को एक ही संख्या से गुणा करें।`,
+        `ਪਹਿਲੇ ਅਨੁਪਾਤ ਵਿੱਚ ${B} ਦੇ ${b1} ਹਿੱਸੇ ਹਨ ਤੇ ਦੂਜੇ ਵਿੱਚ ${b2}। ਦੋਵਾਂ ਵਿੱਚ ${B} ਦੇ ${common} ਹਿੱਸੇ ਬਣਾਓ। ਹਰੇਕ ਅਨੁਪਾਤ ਦੇ ਦੋਵੇਂ ਪਦਾਂ ਨੂੰ ਇੱਕੋ ਸੰਖਿਆ ਨਾਲ ਗੁਣਾ ਕਰੋ।`,
       );
   const lines = [intro];
   if (!same) {
@@ -126,7 +126,7 @@ function joinRatios(c: Ctx, links: [string, number, number][]) {
     for (const link of links) {
       const [label, x, y] = link, g = gcd(x, y);
       if (g === 1) continue;
-      lines.push(M(`${label}=${x}:${y}=${x/g}:${y/g}`));
+      lines.push(M(`${label}=(${x}\\div ${g}):(${y}\\div ${g})=${x/g}:${y/g}`));
       link[1] /= g;
       link[2] /= g;
     }
@@ -139,9 +139,9 @@ function joinRatios(c: Ctx, links: [string, number, number][]) {
       ? c.t(`${shared} already has ${last} ${last===1?"part":"parts"} in both ratios. Write it only once when joining them.`,
           `दोनों अनुपातों में ${shared} के ${last} भाग हैं। इन्हें मिलाते समय ${shared} को एक ही बार लिखें।`,
           `ਦੋਵਾਂ ਅਨੁਪਾਤਾਂ ਵਿੱਚ ${shared} ਦੇ ${last} ਹਿੱਸੇ ਹਨ। ਇਨ੍ਹਾਂ ਨੂੰ ਮਿਲਾਉਣ ਵੇਲੇ ${shared} ਨੂੰ ਇੱਕੋ ਵਾਰ ਲਿਖੋ।`)
-      : c.t(`${shared} represents the same amount in ${names} and ${next}. The smallest multiple of both ${last} and ${x} is ${common}, so use ${common} parts for ${shared} in both ratios.`,
-          `${names} और ${next} में ${shared} की मात्रा एक ही है। ${last} और ${x} दोनों से पूरी तरह विभाजित होने वाली सबसे छोटी संख्या ${common} है। इसलिए दोनों अनुपातों में ${shared} के ${common} भाग रखें।`,
-          `${names} ਅਤੇ ${next} ਵਿੱਚ ${shared} ਦੀ ਮਾਤਰਾ ਇੱਕੋ ਹੈ। ${common} ਸਭ ਤੋਂ ਛੋਟੀ ਗਿਣਤੀ ਹੈ ਜੋ ${last} ਅਤੇ ${x} ਦੋਵਾਂ ਨਾਲ ਪੂਰੀ ਵੰਡੀ ਜਾਂਦੀ ਹੈ। ਇਸ ਲਈ ਦੋਵਾਂ ਅਨੁਪਾਤਾਂ ਵਿੱਚ ${shared} ਦੇ ${common} ਹਿੱਸੇ ਰੱਖੋ।`));
+      : c.t(`${shared} has ${last} parts in the first ratio and ${x} in the next. Make both counts ${common} before joining the ratios.`,
+          `पहले अनुपात में ${shared} के ${last} भाग हैं और अगले में ${x}। अनुपात मिलाने से पहले दोनों में ${shared} के ${common} भाग बनाएँ।`,
+          `ਪਹਿਲੇ ਅਨੁਪਾਤ ਵਿੱਚ ${shared} ਦੇ ${last} ਹਿੱਸੇ ਹਨ ਤੇ ਅਗਲੇ ਵਿੱਚ ${x}। ਅਨੁਪਾਤ ਜੋੜਨ ਤੋਂ ਪਹਿਲਾਂ ਦੋਵਾਂ ਵਿੱਚ ${shared} ਦੇ ${common} ਹਿੱਸੇ ਬਣਾਓ।`));
     const scale = (key: string, terms: number[], factor: number) => {
       const scaled = terms.map(n => n * factor);
       if (factor > 1) lines.push(M(`${key}=${ratio(terms)}=${terms.map(n => n + "\\times " + factor).join(":")}=${ratio(scaled)}`));
@@ -278,7 +278,7 @@ function changeSplit(c: Ctx, total: number, final = false) {
       : c.t(`Divide the starting total of ${total} by the sum of the ratio terms to find one part.`,
         `एक भाग का मान निकालने के लिए शुरुआती कुल ${total} को अनुपात के दोनों पदों के योग से भाग दें।`,
         `ਇੱਕ ਹਿੱਸੇ ਦਾ ਮੁੱਲ ਕੱਢਣ ਲਈ ਸ਼ੁਰੂ ਦੀ ਕੁੱਲ ਮਾਤਰਾ ${total} ਨੂੰ ਅਨੁਪਾਤ ਦੇ ਦੋਵਾਂ ਪਦਾਂ ਦੇ ਜੋੜ ਨਾਲ ਵੰਡੋ।`),
-    M(`${total}\\div(${a}+${b})=${unit}`),
+    M(`${a}+${b}=${a+b},\\quad ${total}\\div ${a+b}=${unit}`),
     M(`A=${a}\\times ${unit}=${a * unit},\\quad B=${b}\\times ${unit}=${b * unit}`),
   ];
   if (c.p.questionLanguageId === "RAP-QL-424") lines.unshift(c.t("Let A stand for boys and B for girls.",
@@ -547,9 +547,9 @@ function inverse(c: Ctx): string[] | null {
     if (fmt(result) !== answer) return null;
     return [
       c.t(
-        `The rate ratio ${A}:${B} is ${a}:${b}. Time is in the inverse ratio, so the time ratio ${A}:${B} = ${b}:${a}.`,
-        `दर का अनुपात ${A}:${B} = ${a}:${b} है। समय उल्टे अनुपात में होता है, इसलिए समय का अनुपात ${A}:${B} = ${b}:${a}।`,
-        `ਦਰ ਦਾ ਅਨੁਪਾਤ ${A}:${B} = ${a}:${b} ਹੈ। ਸਮਾਂ ਉਲਟ ਅਨੁਪਾਤ ਵਿੱਚ ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ ਸਮੇਂ ਦਾ ਅਨੁਪਾਤ ${A}:${B} = ${b}:${a}।`,
+        `The rate ratio ${A}:${B} is ${a}:${b}. For the same job, the faster team takes less time. Reverse the rate ratio to get the time ratio ${A}:${B} = ${b}:${a}.`,
+        `दर का अनुपात ${A}:${B} = ${a}:${b} है। एक ही काम करने में तेज़ टीम कम समय लेती है। इसलिए दर का अनुपात उलटकर समय का अनुपात लिखें, ${A}:${B} = ${b}:${a}।`,
+        `ਦਰ ਦਾ ਅਨੁਪਾਤ ${A}:${B} = ${a}:${b} ਹੈ। ਇੱਕੋ ਕੰਮ ਕਰਨ ਲਈ ਤੇਜ਼ ਟੀਮ ਘੱਟ ਸਮਾਂ ਲੈਂਦੀ ਹੈ। ਇਸ ਲਈ ਦਰ ਦਾ ਅਨੁਪਾਤ ਉਲਟਾ ਲਿਖ ਕੇ ਸਮੇਂ ਦਾ ਅਨੁਪਾਤ ਕੱਢੋ, ${A}:${B} = ${b}:${a}।`,
       ),
       c.t(
         `${kName} takes ${fmt(known)}, so ${tName} takes ${fmt(known)} × ${kRate} ÷ ${tRate}.`,
@@ -585,7 +585,7 @@ function comparison(c: Ctx): string[] | null {
     const expected = same ? "Equivalent" : "Not equivalent";
     if (String(c.s.answerValue).toLowerCase() !== expected.toLowerCase()) return null;
     return [
-      c.t(`Reduce both ratios to lowest terms and compare.`, `दोनों अनुपातों को सबसे सरल रूप में लिखकर तुलना करें।`, `ਦੋਵੇਂ ਅਨੁਪਾਤ ਸਭ ਤੋਂ ਸਰਲ ਰੂਪ ਵਿੱਚ ਲਿਖ ਕੇ ਤੁਲਨਾ ਕਰੋ।`),
+      c.t(`Simplify each ratio. If the two pairs of numbers match in the same order, the ratios are equal.`, `दोनों अनुपात सरल करें। यदि दोनों में संख्याएँ उसी क्रम में समान हैं, तो अनुपात बराबर हैं।`, `ਦੋਵੇਂ ਅਨੁਪਾਤ ਸਰਲ ਕਰੋ। ਜੇ ਦੋਵਾਂ ਵਿੱਚ ਸੰਖਿਆਵਾਂ ਉਸੇ ਕ੍ਰਮ ਵਿੱਚ ਇੱਕੋ ਹਨ, ਤਾਂ ਅਨੁਪਾਤ ਬਰਾਬਰ ਹਨ।`),
       lowest(c, a, b, r1),
       lowest(c, ea, eb, r2),
       c.t(`Check by cross-multiplying: ${a}×${eb} and ${b}×${ea}.`, `तिरछा गुणा करके जांचें: ${a}×${eb} और ${b}×${ea}।`, `ਤਿਰਛਾ ਗੁਣਾ ਕਰਕੇ ਜਾਂਚੋ: ${a}×${eb} ਅਤੇ ${b}×${ea}।`),
@@ -660,7 +660,11 @@ function formula(c: Ctx, why: Triple, left: readonly number[], right: readonly n
   const mul = (xs: readonly number[]) => xs.join("\\times");
   return [
     pick(c.lang, why),
-    M(`${mul(left)}:${mul(right)}=${a}:${b}${gcd(a, b) > 1 ? `=${answer}` : ""}`),
+    M(`${mul(left)}:${mul(right)}=${a}:${b}`),
+    ...(gcd(a, b) > 1 ? [
+      c.t(`Divide both numbers by ${gcd(a, b)}.`, `दोनों संख्याओं को ${gcd(a, b)} से भाग दें।`, `ਦੋਵਾਂ ਸੰਖਿਆਵਾਂ ਨੂੰ ${gcd(a, b)} ਨਾਲ ਵੰਡੋ।`),
+      M(`${a}:${b}=${answer}`),
+    ] : []),
     c.t(`So ${pick("en", answerLabel)} is ${answer}.`, `इसलिए ${pick("hi", answerLabel)} ${answer} है।`, `ਇਸ ਲਈ ${pick("pa", answerLabel)} ${answer} ਹੈ।`),
   ];
 }
@@ -676,9 +680,9 @@ function combined(c: Ctx): string[] | null {
     if (fmt(result) !== String(c.s.answerValue)) return null;
     return [
       c.t(
-        `Output is proportional to workers × hours × efficiency. So efficiency of B = (output B ÷ output A) × (workers A ÷ workers B) × (hours A ÷ hours B) × efficiency of A.`,
-        `उत्पादन ∝ कामगार × घंटे × कार्यक्षमता। इसलिए B की कार्यक्षमता = (B का उत्पादन ÷ A का उत्पादन) × (A के कामगार ÷ B के कामगार) × (A के घंटे ÷ B के घंटे) × A की कार्यक्षमता।`,
-        `ਉਤਪਾਦਨ ∝ ਮਜ਼ਦੂਰ × ਘੰਟੇ × ਕਾਰਗੁਜ਼ਾਰੀ। ਇਸ ਲਈ B ਦੀ ਕਾਰਗੁਜ਼ਾਰੀ = (B ਦਾ ਉਤਪਾਦਨ ÷ A ਦਾ ਉਤਪਾਦਨ) × (A ਦੇ ਮਜ਼ਦੂਰ ÷ B ਦੇ ਮਜ਼ਦੂਰ) × (A ਦੇ ਘੰਟੇ ÷ B ਦੇ ਘੰਟੇ) × A ਦੀ ਕਾਰਗੁਜ਼ਾਰੀ।`,
+        `Efficiency is the output of one worker in one hour. Divide each output by its workers and hours, then compare B with A.`,
+        `कार्यक्षमता एक मज़दूर का एक घंटे का काम है। हर टीम के उत्पादन को उसके मज़दूरों और घंटों की संख्या से भाग दें। फिर B की तुलना A से करें।`,
+        `ਕੁਸ਼ਲਤਾ ਇੱਕ ਮਜ਼ਦੂਰ ਦਾ ਇੱਕ ਘੰਟੇ ਦਾ ਕੰਮ ਹੈ। ਹਰੇਕ ਟੀਮ ਦੇ ਉਤਪਾਦਨ ਨੂੰ ਉਸ ਦੇ ਮਜ਼ਦੂਰਾਂ ਤੇ ਘੰਟਿਆਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਵੰਡੋ। ਫਿਰ B ਦੀ ਤੁਲਨਾ A ਨਾਲ ਕਰੋ।`,
       ),
       M(`\\frac{${oB}\\times${wA}\\times${hA}\\times${eA}}{${oA}\\times${wB}\\times${hB}}=${fmt(result)}`),
       c.t(`So the efficiency of B is ${fmt(result)}.`, `इसलिए B की कार्यक्षमता ${fmt(result)} है।`, `ਇਸ ਲਈ B ਦੀ ਕਾਰਗੁਜ਼ਾਰੀ ${fmt(result)} ਹੈ।`),
@@ -758,7 +762,7 @@ function inverseExtra(c: Ctx): string[] | null {
     const order = sp.map((value, i) => ({ i, value })).sort((x, y) => x.value - y.value).map((e) => names[e.i]).join(" > ");
     if (letterKey(order) !== letterKey(String(c.s.answerValue))) return null;
     return [
-      c.t(`For the same distance, time is inverse to speed: the lower the speed, the more the time.`, `समान दूरी के लिए समय, चाल के उल्टे अनुपात में होता है: चाल जितनी कम, समय उतना ज्यादा।`, `ਇੱਕੋ ਦੂਰੀ ਲਈ ਸਮਾਂ, ਚਾਲ ਦੇ ਉਲਟ ਅਨੁਪਾਤ ਵਿੱਚ ਹੁੰਦਾ ਹੈ: ਚਾਲ ਜਿੰਨੀ ਘੱਟ, ਸਮਾਂ ਓਨਾ ਵੱਧ।`),
+      c.t(`All three cover the same distance. Start with the lowest speed to find who takes the longest.`, `तीनों बराबर दूरी तय करते हैं। सबसे कम चाल वाले को सबसे ज़्यादा समय लगेगा।`, `ਤਿੰਨੇ ਬਰਾਬਰ ਦੂਰੀ ਤੈਅ ਕਰਦੇ ਹਨ। ਸਭ ਤੋਂ ਘੱਟ ਚਾਲ ਵਾਲੇ ਨੂੰ ਸਭ ਤੋਂ ਵੱਧ ਸਮਾਂ ਲੱਗੇਗਾ।`),
       M(`${names[0]}=${sp[0]},\\ ${names[1]}=${sp[1]},\\ ${names[2]}=${sp[2]}`),
       c.t(`Arranging from the lowest speed to the highest speed gives the time order from the most to the least: ${order}.`, `सबसे कम चाल से सबसे अधिक चाल के क्रम में रखने पर समय का क्रम (ज्यादा से कम) ${order} होता है।`, `ਸਭ ਤੋਂ ਘੱਟ ਚਾਲ ਤੋਂ ਸਭ ਤੋਂ ਵੱਧ ਚਾਲ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖਣ ਨਾਲ ਸਮੇਂ ਦਾ ਕ੍ਰਮ (ਵੱਧ ਤੋਂ ਘੱਟ) ${order} ਬਣਦਾ ਹੈ।`),
     ];
@@ -771,8 +775,8 @@ function inverseExtra(c: Ctx): string[] | null {
     if (answer !== String(c.s.answerValue)) return null;
     return [
       fixedTime
-        ? c.t(`The time is the same, so the distances are in the same ratio as the speeds: ${a}:${b}.`, `समय समान है, इसलिए दूरियों का अनुपात चालों के अनुपात जैसा ही ${a}:${b} है।`, `ਸਮਾਂ ਇੱਕੋ ਹੈ, ਇਸ ਲਈ ਦੂਰੀਆਂ ਦਾ ਅਨੁਪਾਤ ਚਾਲਾਂ ਦੇ ਅਨੁਪਾਤ ਵਾਂਗ ${a}:${b} ਹੈ।`)
-        : c.t(`The distance is the same, so the times are in the inverse ratio of the speeds. Speed ${a}:${b} gives time ${b}:${a}.`, `दूरी समान है, इसलिए समय चालों के उल्टे अनुपात में होता है। चाल ${a}:${b} हो तो समय ${b}:${a} होगा।`, `ਦੂਰੀ ਇੱਕੋ ਹੈ, ਇਸ ਲਈ ਸਮਾਂ ਚਾਲਾਂ ਦੇ ਉਲਟ ਅਨੁਪਾਤ ਵਿੱਚ ਹੁੰਦਾ ਹੈ। ਚਾਲ ${a}:${b} ਹੋਵੇ ਤਾਂ ਸਮਾਂ ${b}:${a} ਹੋਵੇਗਾ।`),
+        ? c.t(`Distance equals speed times time. Both speeds are multiplied by the same time, so the distance ratio is ${a}:${b}.`, `दूरी = चाल × समय। दोनों चालों को बराबर समय से गुणा करते हैं, इसलिए दूरियों का अनुपात ${a}:${b} है।`, `ਦੂਰੀ = ਚਾਲ × ਸਮਾਂ। ਦੋਵਾਂ ਚਾਲਾਂ ਨੂੰ ਇੱਕੋ ਸਮੇਂ ਨਾਲ ਗੁਣਾ ਕਰਦੇ ਹਾਂ, ਇਸ ਲਈ ਦੂਰੀਆਂ ਦਾ ਅਨੁਪਾਤ ${a}:${b} ਹੈ।`)
+        : c.t(`Over the same distance, the faster traveller takes less time. Reverse the speed ratio. Speed ${a}:${b} gives time ${b}:${a}.`, `एक ही दूरी तय करने में तेज़ चलने वाले को कम समय लगता है। चालों का अनुपात उलटें। चाल ${a}:${b} हो तो समय ${b}:${a} होगा।`, `ਇੱਕੋ ਦੂਰੀ ਤੈਅ ਕਰਨ ਲਈ ਤੇਜ਼ ਚੱਲਣ ਵਾਲੇ ਨੂੰ ਘੱਟ ਸਮਾਂ ਲੱਗਦਾ ਹੈ। ਚਾਲਾਂ ਦਾ ਅਨੁਪਾਤ ਉਲਟਾਓ। ਚਾਲ ${a}:${b} ਹੋਵੇ ਤਾਂ ਸਮਾਂ ${b}:${a} ਹੋਵੇਗਾ।`),
       M(gcd(pair[0]!, pair[1]!) > 1 ? `${pair[0]}:${pair[1]}=${answer}` : `${pair[0]}:${pair[1]}`),
       c.t(`So the ratio is ${answer}.`, `इसलिए अनुपात ${answer} है।`, `ਇਸ ਲਈ ਅਨੁਪਾਤ ${answer} ਹੈ।`),
     ];
@@ -792,6 +796,7 @@ function inverseExtra(c: Ctx): string[] | null {
     const expected = String(c.s.answerValue);
     if (better && letterKey(better) !== letterKey(expected.replace(/^.*?([A-D])$/, "$1"))) return null;
     return [
+      M(`${wA}\\times ${dA}=${wA*dA},\\quad ${wB}\\times ${dB}=${wB*dB}`),
       c.t("Multiply the worker count by the number of days for each team. For the same job, a smaller product means each worker does more per day. Reverse the products to compare daily output per worker.",
         "हर टीम के मज़दूरों की संख्या को दिनों से गुणा करें। एक ही काम के लिए छोटा गुणनफल बताता है कि हर मज़दूर रोज़ ज़्यादा काम करता है। रोज़ के काम की तुलना के लिए गुणनफल उल्टे क्रम में लिखें।",
         "ਹਰ ਟੀਮ ਦੇ ਮਜ਼ਦੂਰਾਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਦਿਨਾਂ ਨਾਲ ਗੁਣਾ ਕਰੋ। ਇੱਕੋ ਕੰਮ ਲਈ ਛੋਟਾ ਗੁਣਨਫਲ ਦੱਸਦਾ ਹੈ ਕਿ ਹਰ ਮਜ਼ਦੂਰ ਰੋਜ਼ ਵੱਧ ਕੰਮ ਕਰਦਾ ਹੈ। ਰੋਜ਼ ਦੇ ਕੰਮ ਦੀ ਤੁਲਨਾ ਲਈ ਗੁਣਨਫਲ ਉਲਟੇ ਕ੍ਰਮ ਵਿੱਚ ਲਿਖੋ।"),
@@ -806,7 +811,7 @@ function inverseExtra(c: Ctx): string[] | null {
     const answer = ratio(simplifyRatio([b, a]));
     if (answer !== String(c.s.answerValue)) return null;
     return [
-      c.t(`Time is in the inverse ratio of the rate. Rate ${a}:${b} gives time ${b}:${a}.`, `समय, दर के उल्टे अनुपात में होता है। दर ${a}:${b} हो तो समय ${b}:${a} होगा।`, `ਸਮਾਂ, ਦਰ ਦੇ ਉਲਟ ਅਨੁਪਾਤ ਵਿੱਚ ਹੁੰਦਾ ਹੈ। ਦਰ ${a}:${b} ਹੋਵੇ ਤਾਂ ਸਮਾਂ ${b}:${a} ਹੋਵੇਗਾ।`),
+      c.t(`For the same job, the faster team needs less time. Reverse the rate ratio. Rate ${a}:${b} gives time ${b}:${a}.`, `एक ही काम करने में तेज़ टीम कम समय लेती है। दर का अनुपात उलटें। दर ${a}:${b} हो तो समय ${b}:${a} होगा।`, `ਇੱਕੋ ਕੰਮ ਕਰਨ ਲਈ ਤੇਜ਼ ਟੀਮ ਘੱਟ ਸਮਾਂ ਲੈਂਦੀ ਹੈ। ਦਰ ਦਾ ਅਨੁਪਾਤ ਉਲਟਾਓ। ਦਰ ${a}:${b} ਹੋਵੇ ਤਾਂ ਸਮਾਂ ${b}:${a} ਹੋਵੇਗਾ।`),
       M(gcd(a, b) > 1 ? `${b}:${a}=${answer}` : `${b}:${a}`),
       c.t(`So the time ratio is ${answer}.`, `इसलिए समय का अनुपात ${answer} है।`, `ਇਸ ਲਈ ਸਮੇਂ ਦਾ ਅਨੁਪਾਤ ${answer} ਹੈ।`),
     ];

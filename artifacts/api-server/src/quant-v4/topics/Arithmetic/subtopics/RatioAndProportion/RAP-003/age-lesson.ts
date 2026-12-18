@@ -144,7 +144,7 @@ export function ageLesson(p: Rap003Parameters, solver: Rap003SolverResult) {
         "तिरछा गुणा करके x वाले पद एक तरफ लाएँ।",
         "ਤਿਰਛਾ ਗੁਣਾ ਕਰਕੇ x ਵਾਲੇ ਪਦ ਇੱਕ ਪਾਸੇ ਲਿਆਓ।",
       ),
-      `${d === 1 ? "" : d}(${ax(a)}${sign}${years})=${c}(${ax(b)}${sign}${years})\\quad\\Rightarrow\\quad ${ax(factor)}=${value}`,
+      `\\begin{aligned}${d === 1 ? "" : d}(${ax(a)}${sign}${years})&=${c}(${ax(b)}${sign}${years})\\\\${ax(d*a)}${sign}${d*years}&=${ax(c*b)}${sign}${c*years}\\\\${ax(factor)}&=${value}\\end{aligned}`,
     );
     if (factor !== 1)
       step(

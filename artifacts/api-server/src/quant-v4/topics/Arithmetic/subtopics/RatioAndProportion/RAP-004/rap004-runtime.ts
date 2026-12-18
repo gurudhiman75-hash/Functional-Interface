@@ -1,3 +1,4 @@
+import { workedSteps } from "../worked-steps";
 import {
   RAP004_CP_IDS,
   RAP004_LANGUAGES,
@@ -80,7 +81,7 @@ export function runRap004Pipeline(input: Rap004RuntimeInput = {}) {
       ...meta,
     },
     solver: { answer, numericAnswer: c.numeric, answerType: c.numericKind, evidence: { solveMode: c.taskKind, exactRecomputation: "PASS" }, mathJax: {} },
-    explanation: { explanationId, lines: explanationText.split(/\n{2,}/) },
+    explanation: { explanationId, lines: workedSteps(explanationText.split(/\n{2,}/), language) },
     traceability: {
       questionId,
       archetypeId: "RAP-004",

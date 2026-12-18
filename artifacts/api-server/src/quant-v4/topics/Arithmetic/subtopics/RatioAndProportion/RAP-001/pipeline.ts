@@ -1,3 +1,4 @@
+import { workedSteps } from "../worked-steps";
 import { contextStem } from "./context-stems";
 import { renderRap001Explanation } from "./explanation-renderer";
 import {
@@ -153,7 +154,7 @@ export function runRap001Pipeline(
     parameters,
     solver,
     reasoningGraph,
-    explanation,
+    explanation: { ...explanation, lines: workedSteps(explanation.lines, parameters.language) },
     traceability: {
       questionId: parameters.questionId,
       canonicalProblemId: cpId,

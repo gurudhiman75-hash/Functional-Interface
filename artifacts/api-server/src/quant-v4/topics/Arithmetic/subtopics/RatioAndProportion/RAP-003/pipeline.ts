@@ -1,3 +1,4 @@
+import { workedSteps } from "../worked-steps";
 import { participantLabelRenderer } from "./participant-names";
 import { applicationLesson } from "./application-lessons";
 import { ageLesson } from "./age-lesson";
@@ -107,7 +108,7 @@ export function runRap003Pipeline(cpId: Rap003CanonicalProblemId = "RAP-CP-014",
     answer: solver.answer,
     parameters,
     solver,
-    explanation: { ...explanation, lines: explanation.lines.map(renderLabel) },
+    explanation: { ...explanation, lines: workedSteps(explanation.lines.map(renderLabel), parameters.language) },
     mathJax: solver.mathJax,
   };
   const rawValidation = validateRap003QuestionPackage({ ...basePackage, validation: { valid: false, checks: [] } });
