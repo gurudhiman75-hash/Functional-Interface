@@ -1,16 +1,9 @@
+import { raceParticipants } from "./race-participants";
 import { add, divide, multiply, rational, toMixedString, type Rational } from "../../TSD-001/foundation/rational";
 import type { TsdCp010ExecutableInput } from "./executable-types";
 
 export type TsdCp010NativeV3Language = "hi" | "pa";
 
-const HI = Object.freeze([
-  ["अजय", "विजय", "संजय"], ["रवि", "मोहन", "सोहन"], ["अमन", "करण", "वरुण"],
-  ["दीपक", "रोहित", "सुमित"], ["नीरज", "मनीष", "दिनेश"], ["कबीर", "साहिल", "नवीन"],
-] as const);
-const PA = Object.freeze([
-  ["ਅਜੈ", "ਵਿਜੈ", "ਸੰਜੈ"], ["ਰਵੀ", "ਮੋਹਨ", "ਸੋਹਨ"], ["ਅਮਨ", "ਕਰਨ", "ਵਰੁਣ"],
-  ["ਦੀਪਕ", "ਰੋਹਿਤ", "ਸੁਮਿਤ"], ["ਨੀਰਜ", "ਮਨੀਸ਼", "ਦਿਨੇਸ਼"], ["ਕਬੀਰ", "ਸਾਹਿਲ", "ਨਵੀਨ"],
-] as const);
 
 function familyIndex(familyId: string) {
   const i = familyId.charCodeAt(familyId.length - 1) - 65;
@@ -31,7 +24,7 @@ function capability(aSpeed: Rational, bSpeed: Rational) {
 }
 
 function hindi(familyId: string, input: TsdCp010ExecutableInput): string {
-  const i = familyIndex(familyId); const [a, b, c] = HI[i]!;
+  const i = familyIndex(familyId); const [a, b, c] = raceParticipants.hi[i]!;
   switch (input.authorityKey) {
     case "finishDistanceLeadState": {
       const cap = capability(input.winnerSpeed, input.loserSpeed);
@@ -187,7 +180,7 @@ function hindi(familyId: string, input: TsdCp010ExecutableInput): string {
 }
 
 function punjabi(familyId: string, input: TsdCp010ExecutableInput): string {
-  const i = familyIndex(familyId); const [a, b, c] = PA[i]!;
+  const i = familyIndex(familyId); const [a, b, c] = raceParticipants.pa[i]!;
   switch (input.authorityKey) {
     case "finishDistanceLeadState": {
       const cap = capability(input.winnerSpeed, input.loserSpeed);

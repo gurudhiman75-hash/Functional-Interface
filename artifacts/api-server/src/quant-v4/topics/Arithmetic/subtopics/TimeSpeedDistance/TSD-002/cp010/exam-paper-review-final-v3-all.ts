@@ -1,3 +1,4 @@
+import { raceParticipants } from "./race-participants";
 import { divide, multiply, rational, toMixedString, type Rational } from "../../TSD-001/foundation/rational";
 import type { TsdCp010ExecutableInput } from "./executable-types";
 import type { TsdCp010ExamRealLanguage } from "./exam-real-review-final";
@@ -11,15 +12,6 @@ import {
 } from "./exam-real-review-final-v2";
 import { renderTsdCp010NativeExamPaperStemV3 } from "./native-exam-paper-v3";
 
-const EN_NAMES = Object.freeze([
-  ["A", "B"], ["P", "Q"], ["Arun", "Bharat"], ["Ravi", "Sahil"], ["Karan", "Mohan"], ["Rohit", "Deepak"],
-] as const);
-const HI_NAMES = Object.freeze([
-  ["अजय", "विजय"], ["रवि", "मोहन"], ["अमन", "करण"], ["दीपक", "रोहित"], ["नीरज", "मनीष"], ["कबीर", "साहिल"],
-] as const);
-const PA_NAMES = Object.freeze([
-  ["ਅਜੈ", "ਵਿਜੈ"], ["ਰਵੀ", "ਮੋਹਨ"], ["ਅਮਨ", "ਕਰਨ"], ["ਦੀਪਕ", "ਰੋਹਿਤ"], ["ਨੀਰਜ", "ਮਨੀਸ਼"], ["ਕਬੀਰ", "ਸਾਹਿਲ"],
-] as const);
 
 function familyIndex(familyId: string) {
   const index = familyId.charCodeAt(familyId.length - 1) - 65;
@@ -35,7 +27,7 @@ function ql118TimeEvidenceStem(language: TsdCp010ExamRealLanguage, familyId: str
   const i = familyIndex(familyId);
   const cap = capability(input.winnerSpeed, input.loserSpeed);
   if (language === "en") {
-    const [a, b] = EN_NAMES[i]!;
+    const [a, b] = raceParticipants.en[i]!;
     const d = `${value(cap.distance)} m`, ta = `${value(cap.aTime)} seconds`, tb = `${value(cap.bTime)} seconds`, lead = `${value(input.timeLead)} seconds`;
     return [
       `${a} can run ${d} in ${ta}, while ${b} takes ${tb}. If ${a} beats ${b} by ${lead} in a race, find the race distance.`,
@@ -47,7 +39,7 @@ function ql118TimeEvidenceStem(language: TsdCp010ExamRealLanguage, familyId: str
     ][i]!;
   }
   if (language === "hi") {
-    const [a, b] = HI_NAMES[i]!;
+    const [a, b] = raceParticipants.hi[i]!;
     const d = `${value(cap.distance)} मीटर`, ta = `${value(cap.aTime)} सेकंड`, tb = `${value(cap.bTime)} सेकंड`, lead = `${value(input.timeLead)} सेकंड`;
     return [
       `${a} ${d} को ${ta} में दौड़ता है, जबकि ${b} को ${tb} लगते हैं। यदि किसी दौड़ में ${a}, ${b} से ${lead} पहले पहुँचे, तो दौड़ की लंबाई ज्ञात कीजिए।`,
@@ -58,7 +50,7 @@ function ql118TimeEvidenceStem(language: TsdCp010ExamRealLanguage, familyId: str
       `${a} ${d} को ${ta} में और ${b} ${tb} में दौड़ता है। यदि ${a}, ${b} को ${lead} से हराता है, तो दौड़ की दूरी ज्ञात कीजिए।`,
     ][i]!;
   }
-  const [a, b] = PA_NAMES[i]!;
+  const [a, b] = raceParticipants.pa[i]!;
   const d = `${value(cap.distance)} ਮੀਟਰ`, ta = `${value(cap.aTime)} ਸਕਿੰਟ`, tb = `${value(cap.bTime)} ਸਕਿੰਟ`, lead = `${value(input.timeLead)} ਸਕਿੰਟ`;
   return [
     `${a} ${d} ਨੂੰ ${ta} ਵਿੱਚ ਦੌੜਦਾ ਹੈ, ਜਦਕਿ ${b} ਨੂੰ ${tb} ਲੱਗਦੇ ਹਨ। ਜੇ ਕਿਸੇ ਦੌੜ ਵਿੱਚ ${a}, ${b} ਤੋਂ ${lead} ਪਹਿਲਾਂ ਪਹੁੰਚੇ, ਤਾਂ ਦੌੜ ਦੀ ਲੰਬਾਈ ਕੱਢੋ।`,

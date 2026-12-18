@@ -1,3 +1,4 @@
+import { raceParticipants } from "./race-participants";
 import { divide, multiply, rational, toMixedString, type Rational } from "../../TSD-001/foundation/rational";
 import type { TsdCp010ExecutableInput } from "./executable-types";
 import {
@@ -8,10 +9,6 @@ import {
   type TsdCp010ExamRealLanguage,
 } from "./exam-real-review-final-v2";
 
-const NAMES = Object.freeze([
-  ["A", "B", "C"], ["P", "Q", "R"], ["Arun", "Bharat", "Chetan"],
-  ["Ravi", "Sahil", "Vikas"], ["Karan", "Mohan", "Nitin"], ["Rohit", "Deepak", "Sumit"],
-] as const);
 
 function indexOfFamily(familyId: string) {
   const index = familyId.charCodeAt(familyId.length - 1) - 65;
@@ -35,7 +32,7 @@ function capability(aSpeed: Rational, bSpeed: Rational) {
 
 function englishPaperStem(familyId: string, input: TsdCp010ExecutableInput): string {
   const i = indexOfFamily(familyId);
-  const [a, b, c] = NAMES[i]!;
+  const [a, b, c] = raceParticipants.en[i]!;
   switch (input.authorityKey) {
     case "finishDistanceLeadState": {
       const cap = capability(input.winnerSpeed, input.loserSpeed);
