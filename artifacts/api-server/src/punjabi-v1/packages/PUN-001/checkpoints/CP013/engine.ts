@@ -119,7 +119,7 @@ export function generateCP013F01(seed:number,difficulty:PunjabiDifficulty){
   stem:pickVariant([
    `ਵਾਕ “${a.sentencePa}” ਦਾ ਬਣਤਰ ਅਤੇ ਕਾਰਜ ਪੱਖੋਂ ਸਹੀ ਵਰਗੀਕਰਨ ਕਿਹੜਾ ਹੈ?`,
    `“${a.sentencePa}” ਨੂੰ ਬਣਤਰ ਅਤੇ ਕਾਰਜ ਦੋਵਾਂ ਪੱਖਾਂ ਤੋਂ ਪਛਾਣੋ।`,
-   `ਦਿੱਤੇ ਵਾਕ ਦਾ ਸਹੀ ਬਣਤਰ–ਕਾਰਜ ਜੋੜਾ ਚੁਣੋ।\n${a.sentencePa}`
+   `ਦਿੱਤੇ ਵਾਕ ਦੀ ਬਣਤਰ ਅਤੇ ਕਾਰਜ ਪੱਖੋਂ ਸਹੀ ਕਿਸਮ ਚੁਣੋ।\n${a.sentencePa}`
   ],i),
   correctAnswer:correct,distractors:candidates,explanation:structureReason(a)+" "+functionReason(a),authorityIds:[a.id]
  });
@@ -177,7 +177,7 @@ export function generateCP013F05(seed:number,difficulty:PunjabiDifficulty){
   stem:pickVariant([
    `ਅਸ਼ੁੱਧ ਵਾਕ “${a.incorrectSentence}” ਦਾ ਸ਼ੁੱਧ ਰੂਪ ਕਿਹੜਾ ਹੈ?`,
    `“${a.incorrectSentence}” ਨੂੰ ਠੀਕ ਕਰਕੇ ਸਹੀ ਵਾਕ ਚੁਣੋ।`,
-   `ਹੇਠ ਦਿੱਤੇ ਅਸ਼ੁੱਧ ਵਾਕ ਦੀ ਸਹੀ ਸ਼ੁੱਧੀ ਕਿਹੜੀ ਹੈ?\n${a.incorrectSentence}`
+   `ਹੇਠ ਦਿੱਤੇ ਅਸ਼ੁੱਧ ਵਾਕ ਦਾ ਸ਼ੁੱਧ ਰੂਪ ਕਿਹੜਾ ਹੈ?\n${a.incorrectSentence}`
   ],i),
   correctAnswer:a.correctSentence,distractors:a.distractors,explanation:a.explanationPa,authorityIds:[a.id]
  });
@@ -205,7 +205,7 @@ export function generateCP013F07(seed:number,difficulty:PunjabiDifficulty){
  return assemble({
   seed,difficulty,familyId:"F07",subtype:"VALID_TRANSFORMATION_PAIR",
   stem:pickVariant([
-   "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਵਾਕ-ਰੂਪਾਂਤਰਣ ਮੂਲ ਭਾਵ ਨੂੰ ਬਿਨਾਂ ਬਦਲੇ ਸਹੀ ਕੀਤਾ ਗਿਆ ਹੈ?",
+   "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਵਾਕ-ਰੂਪਾਂਤਰਣ ਸਹੀ ਹੈ ਅਤੇ ਮੂਲ ਭਾਵ ਵੀ ਕਾਇਮ ਰੱਖਦਾ ਹੈ?",
    "ਮੂਲ ਭਾਵ ਕਾਇਮ ਰੱਖਣ ਵਾਲਾ ਸਹੀ ਵਾਕ-ਜੋੜਾ ਚੁਣੋ।",
    "ਕਿਹੜੇ ਵਿਕਲਪ ਵਿੱਚ ਵਾਕ ਦਾ ਰੂਪ ਬਦਲਿਆ ਹੈ ਪਰ ਭਾਵ ਨਹੀਂ?"
   ],i),
@@ -286,7 +286,7 @@ export function generateCP013F11(seed:number,difficulty:PunjabiDifficulty){
   seed,difficulty,familyId:"F11",subtype:"MIXED_RULE_VERIFICATION",
   stem:pickVariant([
    `ਹੇਠਲੇ ਦੋ ਕਥਨਾਂ ਨੂੰ ਵਿਆਕਰਨ ਅਨੁਸਾਰ ਪਰਖੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,
-   `ਦੋਵੇਂ ਕਥਨਾਂ ਦੀ ਸਹੀ ਸਥਿਤੀ ਚੁਣੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,
+   `ਦੋਵਾਂ ਕਥਨਾਂ ਦੀ ਜਾਂਚ ਕਰਕੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,
    `ਵਾਕ-ਵਰਗੀਕਰਨ ਅਤੇ ਵਾਕ-ਸ਼ੁੱਧੀ ਬਾਰੇ ਦੋਵੇਂ ਕਥਨਾਂ ਨੂੰ ਪਰਖੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`
   ],r),
   correctAnswer:VERDICTS[pattern]!,distractors:VERDICTS,
