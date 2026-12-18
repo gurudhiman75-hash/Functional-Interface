@@ -354,6 +354,31 @@ export const PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1 = Object.freeze({
   pa: orderForStudio(PGK_001_QUESTION_STUDIO_PUNJABI_CORPUS_V1),
 });
 
+// Match the review screen's exact stem comparison, including punctuation variants.
+function pgkStemKey(stem: string) {
+  return stem.toLowerCase().replace(/[^a-z0-9\u0900-\u097f\u0a00-\u0a7f]+/g, " ").trim();
+}
+
+export function pgkConflictingIds(ids: ReadonlySet<string>, language: "en" | "hi" | "pa") {
+  const corpus = PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1[language];
+  const stems = new Set(corpus.filter(q => ids.has(q.questionId)).map(q => pgkStemKey(q.stem)));
+  return corpus.filter(q => stems.has(pgkStemKey(q.stem))).map(q => q.questionId);
+}
+
+/** Frozen translations are indexed by English question ID, not by the batch draw seed. */
+export function replayPgk001Question(payload: Record<string, unknown>, language: "en" | "hi" | "pa") {
+  const id = payload.questionId;
+  const row = PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1[language]
+    .find(q => q.englishQuestionId === id);
+  if (!row || payload.packageId !== "PGK-001" || payload.language !== "en" ||
+      payload.canonicalProblemId !== id || payload.questionLanguageId !== id ||
+      row.cpId !== payload.cpId || row.qlId !== payload.qlId ||
+      (payload.selectedCpId && payload.selectedCpId !== row.cpId)) {
+    throw new Error("NATIVE_LOCALIZATION_REGENERATED_IDENTITY_DRIFT");
+  }
+  return { stem: row.stem, explanation: row.explanation, options: [...row.options], correctIndex: row.correctIndex };
+}
+
 const lifecycle = PGK_001_FULL_RELEASE_LIFECYCLE_V1;
 const supportedLanguages: QuestionStudioLanguage[] = ["en", "hi", "pa"];
 const supportedDifficulties = ["Easy", "Medium", "Hard"] as const;
@@ -530,13 +555,29 @@ export const knowledgeV1Pgk001QuestionStudioAdapterV1: QuestionStudioEngineAdapt
     const languageCorpus =
       PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1[language as "en" | "hi" | "pa"];
 
+    const excluded = request.pgkExcludedQuestionIds;
+    const blocked = new Set(excluded ? pgkConflictingIds(excluded, language) : []);
+    const stems = new Set<string>();
     const candidates = languageCorpus.filter(
       (question) =>
+        !blocked.has(question.questionId) &&
         (!cpId || question.cpId === cpId) &&
         (!qlId || question.qlId === qlId) &&
         (difficulty === "Mixed" || question.difficulty === difficulty),
     );
 
+    // Apply CP, QL and difficulty filters before choosing one representative per stem.
+    const distinct = excluded ? candidates.filter(q => {
+      const key = pgkStemKey(q.stem);
+      if (stems.has(key)) return false;
+      stems.add(key);
+      return true;
+    }) : candidates;
+    if (excluded && count > distinct.length) {
+      throw Object.assign(new Error(
+        `Only ${distinct.length} unused Punjab GK questions remain for ${cpId ?? "this chapter"} (${difficulty}). Reduce the count or change the filters.`,
+      ), { statusCode: 422, code: "PGK_UNUSED_POOL_EXHAUSTED" });
+    }
     if (!candidates.length) throw new Error(`PGK-001 selectors produced no ${difficulty} frozen questions`);
     if (count > candidates.length) {
       throw new Error(
@@ -545,7 +586,7 @@ export const knowledgeV1Pgk001QuestionStudioAdapterV1: QuestionStudioEngineAdapt
     }
 
     const selected = deterministicShuffle(
-      candidates,
+      distinct,
       `${seed}:${cpId ?? "ALL_CPS"}:${qlId ?? "ALL_QLS"}:${difficulty}`,
     ).slice(0, count);
 

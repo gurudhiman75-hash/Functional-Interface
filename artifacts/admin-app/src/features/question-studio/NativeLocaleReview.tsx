@@ -40,6 +40,10 @@ export function hasRegisteredNativeLocales(item: QuestionStudioItem, supportedLa
 }
 export function hasVerifiedNativeLocaleEngine(item: QuestionStudioItem, supportedLanguages: readonly string[]): boolean {
   const payload = item.payload;
+  const hasPgkSource = payload?.packageId === 'PGK-001' &&
+    typeof payload.questionId === 'string' && /^PGK-001-(?:CP\d{3}-Q\d{3}|QL-\d{3}-R\d{2})$/.test(payload.questionId) &&
+    payload.questionId === payload.canonicalProblemId && payload.questionId === payload.questionLanguageId &&
+    Boolean(payload.cpId && payload.qlId);
   const hasAuditSource = payload?.packageId === 'TSD-AUDIT-REVIEW' &&
     typeof payload.questionId === 'string' && /^tsd-audit-\d+-en$/.test(payload.questionId);
   const context = payload?.generationContext as Record<string, unknown> | undefined;
@@ -51,7 +55,7 @@ export function hasVerifiedNativeLocaleEngine(item: QuestionStudioItem, supporte
         (payload.canonicalProblemId === 'TSD-CP-007' && typeof parameters?.seed === 'string')))
   );
   return hasRegisteredNativeLocales(item, supportedLanguages) &&
-    (hasAuditSource || hasRegisteredTsdSource || (typeof payload?.seed === 'string' && Boolean(payload.seed))) &&
+    (hasPgkSource || hasAuditSource || hasRegisteredTsdSource || (typeof payload?.seed === 'string' && Boolean(payload.seed))) &&
     Boolean(item.payload?.questionLanguageId || item.payload?.qlId) &&
     Boolean(item.payload?.canonicalProblemId || item.payload?.selectedCpId || item.payload?.cpId);
 }

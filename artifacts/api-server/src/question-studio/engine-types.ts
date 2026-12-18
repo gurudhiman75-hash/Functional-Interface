@@ -55,6 +55,8 @@ export type QuestionStudioGenerationRequest = {
   language?: QuestionStudioLanguage;
   nativeGroupedReview?: boolean;
   seed?: string;
+  /** Internal only. Never populated from the HTTP request body. */
+  pgkExcludedQuestionIds?: ReadonlySet<string>;
   runtimeMode?: string;
   canonicalProblemId?: string;
   questionLanguageId?: string;
