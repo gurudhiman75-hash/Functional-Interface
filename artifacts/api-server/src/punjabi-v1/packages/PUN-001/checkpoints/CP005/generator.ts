@@ -141,7 +141,7 @@ export function generateCP005F08(seed:number,difficulty:PunjabiDifficulty):Punja
   const label1=statement1True?a.typePa:wrongAdj; const label2=statement2True?v.typePa:wrongAdv;
   const verdicts=["ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ","ਕੇਵਲ ਕਥਨ 1 ਸਹੀ ਹੈ","ਕੇਵਲ ਕਥਨ 2 ਸਹੀ ਹੈ","ਦੋਵੇਂ ਕਥਨ ਗਲਤ ਹਨ"] as const;
   const correctAnswer=verdicts[pattern]!;
-  const stem=variant([`ਵਾਕ 1: ${mark(a.sentence,a.target)}\nਕਥਨ 1: ਇਸ ਵਾਕ ਵਿੱਚ ‘${a.target}’ ${label1} ਹੈ।\nਵਾਕ 2: ${mark(v.sentence,v.target)}\nਕਥਨ 2: ਇਸ ਵਾਕ ਵਿੱਚ ‘${v.target}’ ${label2} ਹੈ।\nਦੋਵੇਂ ਕਥਨਾਂ ਬਾਰੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।`,`ਹੇਠਲੇ ਦੋ ਵਾਕਾਂ ਦੇ ਆਧਾਰ ਤੇ ਕਥਨਾਂ ਦੀ ਜਾਂਚ ਕਰੋ।\nਵਾਕ 1: ${mark(a.sentence,a.target)}\nਕਥਨ 1: ‘${a.target}’ ${label1} ਹੈ।\nਵਾਕ 2: ${mark(v.sentence,v.target)}\nਕਥਨ 2: ‘${v.target}’ ${label2} ਹੈ।`],pairRank);
+  const stem=variant([`ਵਾਕ 1: ${mark(a.sentence,a.target)}\nਕਥਨ 1: ਇਸ ਵਾਕ ਵਿੱਚ ‘${a.target}’ ${label1} ਹੈ।\nਵਾਕ 2: ${mark(v.sentence,v.target)}\nਕਥਨ 2: ਇਸ ਵਾਕ ਵਿੱਚ ‘${v.target}’ ${label2} ਹੈ।\nਦੋਵੇਂ ਕਥਨਾਂ ਬਾਰੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।`,`ਹੇਠਲੇ ਦੋ ਵਾਕਾਂ ਦੇ ਆਧਾਰ ’ਤੇ ਕਥਨਾਂ ਦੀ ਜਾਂਚ ਕਰੋ।\nਵਾਕ 1: ${mark(a.sentence,a.target)}\nਕਥਨ 1: ‘${a.target}’ ${label1} ਹੈ।\nਵਾਕ 2: ${mark(v.sentence,v.target)}\nਕਥਨ 2: ‘${v.target}’ ${label2} ਹੈ।`],pairRank);
   const explanation=`ਕਥਨ 1 ${statement1True?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। ${describe(a)}\nਕਥਨ 2 ${statement2True?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। ${describe(v)}`;
   return assemble({seed,difficulty,familyId:"F08",subtype:"CONTEXTUAL_STATEMENT_VERIFICATION",stem,correctAnswer,distractors:verdicts,explanation,authorityIds:[a.id,v.id]});
 }
