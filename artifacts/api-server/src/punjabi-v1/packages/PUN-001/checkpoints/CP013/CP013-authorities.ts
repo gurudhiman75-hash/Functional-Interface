@@ -203,7 +203,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
   },
   {
     id: "CLS-022",
-    sentencePa: "ਮਜ਼ਦੂਰਾਂ ਨੇ ਸਾਰਾ ਦਿਨ ਸਖ਼ਤ ਮਿਹਨਤ ਕੀਤੀ ਪਰ ਉਨ੍ਹਾਂ ਨੂੰ ਵਾਜਬ ਮਜ਼ਦੂਰੀ ਨਾ ਮਿਲੀ।",
+    sentencePa: "ਮਜ਼ਦੂਰਾਂ ਨੇ ਸਾਰਾ ਦਿਨ ਸਖ਼ਤ ਮਿਹਨਤ ਕੀਤੀ ਪਰ ਉਹਨਾਂ ਨੂੰ ਵਾਜਬ ਮਜ਼ਦੂਰੀ ਨਾ ਮਿਲੀ।",
     structureType: "ਸੰਯੁਕਤ ਵਾਕ",
     functionType: "ਨਾਂਹ-ਵਾਚਕ ਵਾਕ",
     functionReasonPa: "ਮਿਹਨਤ ਹੋਈ ਸੀ ਪਰ ‘ਮਜ਼ਦੂਰੀ ਨਾ ਮਿਲੀ’ ਵਿੱਚ ਮਿਹਨਤਾਨਾ ਮਿਲਣ ਦੀ ਗੱਲ ਨਕਾਰੀ ਹੈ।",
@@ -612,7 +612,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
   },
   {
     "id": "CLS-073",
-    "sentencePa": "ਮਜ਼ਦੂਰਾਂ ਨੇ ਦਿਨ ਭਰ ਕੰਮ ਕੀਤਾ ਪਰ ਉਨ੍ਹਾਂ ਨੂੰ ਪੂਰੀ ਮਜ਼ਦੂਰੀ ਨਾ ਮਿਲੀ।",
+    "sentencePa": "ਮਜ਼ਦੂਰਾਂ ਨੇ ਦਿਨ ਭਰ ਕੰਮ ਕੀਤਾ ਪਰ ਉਹਨਾਂ ਨੂੰ ਪੂਰੀ ਮਜ਼ਦੂਰੀ ਨਾ ਮਿਲੀ।",
     "structureType": "ਸੰਯੁਕਤ ਵਾਕ",
     "functionType": "ਨਾਂਹ-ਵਾਚਕ ਵਾਕ",
     functionReasonPa: "‘ਪੂਰੀ ਮਜ਼ਦੂਰੀ ਨਾ ਮਿਲੀ’ ਕੰਮ ਦੇ ਬਦਲੇ ਪੂਰਾ ਮਿਹਨਤਾਨਾ ਮਿਲਣ ਦੀ ਗੱਲ ਨਕਾਰਦਾ ਹੈ।",
@@ -1467,14 +1467,14 @@ export const CP013_TRANSFORMATION_ITEMS: readonly SentenceTransformationItem[] =
   },
   {
     "id": "TRF-065",
-    "originalSentence": "ਉਸ ਦੀ ਅਵਾਜ਼ ਕਿੰਨੀ ਸੁਰੀਲੀ ਹੈ!",
+    "originalSentence": "ਉਸ ਦੀ ਆਵਾਜ਼ ਕਿੰਨੀ ਸੁਰੀਲੀ ਹੈ!",
     "originalCategory": "ਵਿਸਮਈ ਵਾਕ",
     "targetCategory": "ਸਧਾਰਨ ਵਾਕ",
-    "correctSentence": "ਉਸ ਦੀ ਅਵਾਜ਼ ਬਹੁਤ ਹੀ ਸੁਰੀਲੀ ਹੈ।",
+    "correctSentence": "ਉਸ ਦੀ ਆਵਾਜ਼ ਬਹੁਤ ਹੀ ਸੁਰੀਲੀ ਹੈ।",
     "distractors": [
-      "ਕੀ ਉਸ ਦੀ ਅਵਾਜ਼ ਸੁਰੀਲੀ ਹੈ?",
-      "ਉਸ ਦੀ ਅਵਾਜ਼ ਸੁਰੀਲੀ ਨਹੀਂ ਹੈ।",
-      "ਕਾਸ਼! ਉਸ ਦੀ ਅਵਾਜ਼ ਸੁਰੀਲੀ ਹੁੰਦੀ।"
+      "ਕੀ ਉਸ ਦੀ ਆਵਾਜ਼ ਸੁਰੀਲੀ ਹੈ?",
+      "ਉਸ ਦੀ ਆਵਾਜ਼ ਸੁਰੀਲੀ ਨਹੀਂ ਹੈ।",
+      "ਕਾਸ਼! ਉਸ ਦੀ ਆਵਾਜ਼ ਸੁਰੀਲੀ ਹੁੰਦੀ।"
     ],
     "explanationPa": "ਵਿਸਮਈ ਭਾਵਨਾ ਨੂੰ ਸਧਾਰਨ ਵਿਸ਼ੇਸ਼ਣੀ ਬਿਆਨ ਵਿੱਚ ਬਦਲਿਆ ਗਿਆ ਹੈ।"
   },

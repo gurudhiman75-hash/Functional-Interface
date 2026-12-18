@@ -29,7 +29,7 @@ export const CP002_EDITORIAL_MARKS: readonly EditorialSpellingAuthority[] = [
   editorialAuthority("W2-101", "ਚਿੰਨ੍ਹ", ["ਚਿਂਨ੍ਹ", "ਚਿਨ੍ਹ", "ਚਿੰਹ"], "TIPPI_BINDI", "ਨਕਸ਼ੇ ਉੱਤੇ ਇਹ ਚਿੰਨ੍ਹ ਸੜਕ ਦਰਸਾਉਂਦਾ ਹੈ।"),
   editorialAuthority("W2-102", "ਜ਼ਿੰਦਾ", ["ਜਿੰਦਾ", "ਜ਼ਿਂਦਾ", "ਜ਼ਿਨਦਾ"], "TIPPI_BINDI", "ਦਰੱਖ਼ਤ ਅਜੇ ਵੀ ਜ਼ਿੰਦਾ ਹੈ।"),
   editorialAuthority("W2-103", "ਇੰਤਜ਼ਾਮ", ["ਇਂਤਜ਼ਾਮ", "ਇਨਤਜ਼ਾਮ", "ਇੰਤਜਾਮ"], "TIPPI_BINDI", "ਕਾਰਜਕ੍ਰਮ ਲਈ ਚੰਗਾ ਇੰਤਜ਼ਾਮ ਕੀਤਾ ਗਿਆ।"),
-  editorialAuthority("W2-104", "ਅੰਤਰ", ["ਅਂਤਰ", "ਅਨਤਰ", "ਅੰਤੜ"], "TIPPI_BINDI", "ਦੋਨਾਂ ਅੰਕਾਂ ਵਿੱਚ ਵੱਡਾ ਅੰਤਰ ਹੈ।"),
+  editorialAuthority("W2-104", "ਅੰਤਰ", ["ਅਂਤਰ", "ਅਨਤਰ", "ਅੰਤੜ"], "TIPPI_BINDI", "ਦੋਵਾਂ ਅੰਕਾਂ ਵਿੱਚ ਵੱਡਾ ਅੰਤਰ ਹੈ।"),
   editorialAuthority("W2-105", "ਅੰਤ", ["ਅਂਤ", "ਅਨਤ", "ਅੰਤਂ"], "TIPPI_BINDI", "ਕਹਾਣੀ ਦਾ ਅੰਤ ਦਿਲਚਸਪ ਹੈ।"),
   editorialAuthority("W2-106", "ਅੰਕ", ["ਅਂਕ", "ਅਨਕ", "ਅੰਕਂ"], "TIPPI_BINDI", "ਉਸ ਨੇ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਚੰਗੇ ਅੰਕ ਲਏ।"),
   editorialAuthority("W2-107", "ਅੰਗੂਠਾ", ["ਅਂਗੂਠਾ", "ਅਨਗੂਠਾ", "ਅੰਗੁਠਾ"], "TIPPI_BINDI", "ਫਾਰਮ ਉੱਤੇ ਅੰਗੂਠਾ ਲਗਾਇਆ ਗਿਆ।"),

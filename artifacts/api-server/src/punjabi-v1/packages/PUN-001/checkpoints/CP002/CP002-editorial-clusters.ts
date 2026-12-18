@@ -29,7 +29,7 @@ export const CP002_EDITORIAL_CLUSTERS: readonly EditorialSpellingAuthority[] = [
   editorialAuthority("W2-201", "ਪ੍ਰਮੁੱਖ", ["ਪਰਮੁੱਖ", "ਪ੍ਰਮੁਖ", "ਪਰਮੁਖ"], "HALVANT_PAIRIN", "ਇਹ ਯੋਜਨਾ ਦਾ ਪ੍ਰਮੁੱਖ ਉਦੇਸ਼ ਹੈ।"),
   editorialAuthority("W2-202", "ਪ੍ਰੋਗਰਾਮ", ["ਪਰੋਗਰਾਮ", "ਪ੍ਰੌਗਰਾਮ", "ਪਰੌਗਰਾਮ"], "HALVANT_PAIRIN", "ਸਕੂਲ ਵਿੱਚ ਸੱਭਿਆਚਾਰਕ ਪ੍ਰੋਗਰਾਮ ਹੋਇਆ।"),
   editorialAuthority("W2-203", "ਕ੍ਰਾਂਤੀ", ["ਕਰਾਂਤੀ", "ਕ੍ਰਾਂਤਿ", "ਕਰਾਂਤਿ"], "HALVANT_PAIRIN", "ਇਤਿਹਾਸ ਵਿੱਚ ਇਸ ਕ੍ਰਾਂਤੀ ਦਾ ਵੱਡਾ ਪ੍ਰਭਾਵ ਪਿਆ।"),
-  editorialAuthority("W2-204", "ਕ੍ਰਿਆ", ["ਕਰਿਆ", "ਕ੍ਰਿਯਾ", "ਕਰੀਆ"], "HALVANT_PAIRIN", "ਵਾਕ ਵਿੱਚ ਕ੍ਰਿਆ ਦੀ ਪਛਾਣ ਕਰੋ।"),
+  editorialAuthority("W2-204", "ਕਿਰਿਆ", ["ਕਰਿਆ", "ਕ੍ਰਿਯਾ", "ਕਰੀਆ"], "HALVANT_PAIRIN", "ਵਾਕ ਵਿੱਚ ਕਿਰਿਆ ਦੀ ਪਛਾਣ ਕਰੋ।"),
   editorialAuthority("W2-205", "ਤ੍ਰਿਕੋਣ", ["ਤਰਿਕੋਣ", "ਤ੍ਰੀਕੋਣ", "ਤਰਿਕੋਨ"], "HALVANT_PAIRIN", "ਤ੍ਰਿਕੋਣ ਦੀਆਂ ਤਿੰਨ ਭੁਜਾਵਾਂ ਹੁੰਦੀਆਂ ਹਨ।"),
   editorialAuthority("W2-206", "ਤ੍ਰਿਭੁਜ", ["ਤਰਿਭੁਜ", "ਤ੍ਰੀਭੁਜ", "ਤਰਿਭੂਜ"], "HALVANT_PAIRIN", "ਤ੍ਰਿਭੁਜ ਦੇ ਤਿੰਨ ਕੋਣ ਹੁੰਦੇ ਹਨ।"),
   editorialAuthority("W2-207", "ਬ੍ਰਹਿਮੰਡ", ["ਬਰਹਿਮੰਡ", "ਬ੍ਰਹਮੰਡ", "ਬਰਹਮੰਡ"], "HALVANT_PAIRIN", "ਬ੍ਰਹਿਮੰਡ ਬਾਰੇ ਵਿਗਿਆਨ ਲਗਾਤਾਰ ਨਵੀਂ ਜਾਣਕਾਰੀ ਦਿੰਦਾ ਹੈ।"),

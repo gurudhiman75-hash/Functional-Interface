@@ -105,7 +105,7 @@ const overrides: Readonly<Record<string, Partial<HardenableSpellingAuthority>>> 
   "ED-W2-201": { incorrect: ["ਪ੍ਰਮੁਖ਼", "ਪ੍ਰਮੁੱਖਿ", "ਪ੍ਰਮੂੱਖ"] },
   "ED-W2-202": { incorrect: ["ਪ੍ਰੌਗਰਾਮ", "ਪ੍ਰੋਗਰਾਂਮ", "ਪ੍ਰੋਗਰਮ"] },
   "ED-W2-203": { incorrect: ["ਕ੍ਰਾਂਤਿ", "ਕ੍ਰਾਂਥੀ", "ਕ੍ਰਾਂਟੀ"] },
-  // Standard Punjabi grammar headword is ਕਿਰਿਆ, so do not make ਕ੍ਰਿਆ the target.
+  // Standard Punjabi grammar headword is ਕਿਰਿਆ, so do not make ਕਿਰਿਆ the target.
   "ED-W2-204": {
     correct: "ਪ੍ਰਸ਼ਾਸਕੀ",
     incorrect: ["ਪ੍ਰਸਾਸਕੀ", "ਪ੍ਰਸ਼ਾਸਕਿ", "ਪ੍ਰਸ਼ਾਸ਼ਕੀ"],

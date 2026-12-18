@@ -180,7 +180,7 @@ export const CP002_AUTHORITIES: readonly SpellingAuthority[] = [
     incorrect: ["ਕਂਘੀ", "ਕੰਘਿ", "ਕਘੀ"],
     category: "TIPPI_BINDI",
     explanationPa: "‘ਕੰਘੀ’ ਵਿੱਚ ਕ ਉੱਤੇ ਟਿੱਪੀ (ੰ) ਲੱਗਦੀ ਹੈ।",
-    contextPa: "ਉਸ ਨੇ ਵਾਲ ਸਵਾਰਨ ਲਈ ਕੰਘੀ ਵਰਤੀ।",
+    contextPa: "ਉਸ ਨੇ ਵਾਲ਼ ਸਵਾਰਨ ਲਈ ਕੰਘੀ ਵਰਤੀ।",
     provenance: "DONOR_CP002",
     sourceStatus: "REVIEW_PENDING",
   },
