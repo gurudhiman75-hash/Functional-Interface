@@ -168,7 +168,8 @@ function numberNote(pair: (typeof CP004_NUMBER_PAIRS)[number]) {
   if (p === s + "ਆਂ") return `${example} ‘${s}’ ਨਾਲ ‘ਆਂ’ ਜੋੜ ਕੇ ‘${p}’ ਬਣਦਾ ਹੈ।`;
   if (s.endsWith("ਾ") && p === s.slice(0,-1) + "ੇ") return `${example} ਅੰਤਲੇ ਕੰਨੇ ਦੀ ਥਾਂ ਲਾਂ ਲੱਗਦੀ ਹੈ।`;
   if (p.endsWith("ਵਾਂ")) return `${example} ਬਹੁਵਚਨ ਵਿੱਚ ਅੰਤਲਾ ਹਿੱਸਾ ‘ਵਾਂ’ ਹੈ।`;
-  return `${example} ਬਹੁਵਚਨ ਬਣਾਉਣ ਵੇਲੇ ਸ਼ਬਦ ਵਿਚਲੀ ਬਿੰਦੀ ਦਾ ਸਥਾਨ ਬਦਲਦਾ ਹੈ।`;
+  if (s === "ਬਾਂਹ" && p === "ਬਾਹਾਂ") return `${example} ‘ਬਾਂਹ’ ਵਿੱਚ ਪਹਿਲੀ ਬਿੰਦੀ ਹਟਾ ਕੇ ਅੰਤ ਵਿੱਚ ਕੰਨਾ ਤੇ ਬਿੰਦੀ ਲਾਈ ਜਾਂਦੀ ਹੈ।`;
+  return `${example} ਇਹ ਬਹੁਵਚਨ ਦਾ ਵਿਸ਼ੇਸ਼ ਰੂਪ ਹੈ।`;
 }
 
 export function generateCP004F01(seed: number, difficulty: PunjabiDifficulty): PunjabiGeneratedQuestion {
