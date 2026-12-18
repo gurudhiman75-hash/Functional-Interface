@@ -14,7 +14,6 @@ test("sync Generate remains default unless production chapter review is explicit
   assert.equal(flags?.length,3,"both independent flags and their combined availability must be declared");
   const initial=page.match(/asyncPreference, setStagingAsyncSelected\] = useState\(([^)]+)\)/)?.[1];
   assert.ok(initial,"missing initial async selection");
-  assert.match(page,/const stagingAsyncSelected = !fullCoverage && asyncPreference;/);
   for(const [staging,chapter,available,selected] of [
     [undefined,undefined,false,false],
     ['true',undefined,true,false],
@@ -73,3 +72,31 @@ test("server Review filtering accepts legacy flat and async nested snapshots",()
   assert.match(server,/router\.get\("\/review-page"/);
 });
 
+
+test("Punjab GK stays selectable and uses standard generation without resetting the queue preference", () => {
+  const selectors = page.slice(page.indexOf("const subjects ="), page.indexOf("const reviewSubjects ="))
+    + page.slice(page.indexOf("const subjectPackages ="), page.indexOf("const mainTopics ="));
+  const mode = page.slice(page.indexOf("const queueAvailable ="), page.indexOf("const [selectedQl,"));
+  const pgk = { packageId: "PGK-001", subject: "Static GK", productionReleaseAuthorized: true };
+  const queued = { packageId: "example", subject: "English", productionReleaseAuthorized: false };
+  const context = {
+    enabledPackages: [pgk, queued], subject: pgk.subject,
+    useMemo: fn => fn(), sortSubjects: list => list, packageSubject: entry => entry.subject,
+    isProductionChapterPackage: entry => !entry.productionReleaseAuthorized,
+    CHAPTER_ASYNC_ENABLED: true, asyncPreference: true, fullCoverage: false,
+  };
+  const result = runInNewContext(selectors + "\n({ subjects, subjectPackages })", context);
+  assert.ok(result.subjects.includes("Static GK"));
+  assert.equal(result.subjectPackages[0], pgk);
+  function selected(activePackage, overrides = {}) {
+    return runInNewContext(mode + "\nstagingAsyncSelected", { ...context, activePackage, ...overrides });
+  }
+  assert.equal(selected(queued), true);
+  assert.equal(selected(pgk), false);
+  assert.equal(selected(queued), true);
+  assert.equal(selected(queued, { asyncPreference: false }), false);
+  assert.equal(selected(queued, { fullCoverage: true }), false);
+  assert.equal(selected(undefined), false);
+  assert.equal(selected(pgk, { CHAPTER_ASYNC_ENABLED: false }), true);
+  assert.match(page, /ASYNC_ENABLED && queueAvailable &&/);
+});
