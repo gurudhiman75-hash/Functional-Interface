@@ -5,7 +5,7 @@ import { sqlClient } from "../lib/db";
 import { requireAdminPermission } from "../lib/admin-rbac";
 
 import { evaluateTranslationQuality, type TranslationOptionInput } from "../lib/admin-translation-operations";
-import { supportsExactNativeReplay, readPersistedNativeSnapshot, readRevisedNativeSnapshot, nativeSourceQuestion } from "../question-studio/persisted-native-review-format";
+import { hasNativeReplaySeed, supportsExactNativeReplay, readPersistedNativeSnapshot, readRevisedNativeSnapshot, nativeSourceQuestion } from "../question-studio/persisted-native-review-format";
 
 /** Two-person rule exception for small teams. Empty by default: nobody may approve or
  * promote their own manual Hindi/Punjabi edit. Set EXAMTREE_NATIVE_SELF_REVIEW_USER_IDS
@@ -60,7 +60,7 @@ async function sourceFor(itemId: string, expectedVersion: number) {
   const payload=row.payload as Record<string,unknown>;
   const source=nativeSourceQuestion(payload);
   if (payload.language!=="en" || !validQuestion(source) ||
-    !text(payload.seed) || !text(payload.packageId) ||
+    !hasNativeReplaySeed(payload) || !text(payload.packageId) ||
     !text(payload.canonicalProblemId||payload.selectedCpId||payload.cpId) ||
     !text(payload.questionLanguageId||payload.qlId))
       return {code:"NATIVE_EDITORIAL_SOURCE_NOT_ELIGIBLE",http:422} as const;
