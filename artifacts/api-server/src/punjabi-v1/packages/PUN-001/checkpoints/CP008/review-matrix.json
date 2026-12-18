@@ -4,11 +4,11 @@
   "status": "HUMAN_APPROVED",
   "authorityInventory": {
     "affixConcepts": 69,
-    "wordMemberships": 374,
+    "wordMemberships": 371,
     "rootDerivations": 63,
-    "totalAtomic": 506
+    "totalAtomic": 503
   },
-  "semanticCapacity": 39548,
+  "semanticCapacity": 38927,
   "totalReviewQuestions": 120,
   "difficulty": {
     "Easy": 40,

@@ -4,11 +4,11 @@ Status: **REVIEW_ONLY / HUMAN_APPROVED**
 
 ## Final audited surface
 - **69 affix concepts**
-- **374 high-confidence word↔affix membership authorities**
+- **371 high-confidence word↔affix membership authorities**
 - **63 explicit root-derivation authorities**
-- **506 total atomic authorities**
+- **503 total atomic authorities**
 - **8 operation families**
-- **39,548 governed semantic combinations**
+- **38,927 governed semantic combinations**
 
 ## Audit model
 The historical donor mixed three different evidence levels:

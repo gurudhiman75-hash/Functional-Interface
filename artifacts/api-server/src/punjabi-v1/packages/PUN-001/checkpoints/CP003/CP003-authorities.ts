@@ -42,10 +42,10 @@ export const CP003_PRONOUN_PARADIGMS: readonly CP003PronounParadigm[] = [
   { id: "PAR-02", labelPa: "ਅਸੀਂ", personPa: "ਉੱਤਮ ਪੁਰਖ", numberPa: "ਬਹੁ-ਵਚਨ", forms: { KARTA: "ਅਸੀਂ", KARAM: "ਸਾਨੂੰ", SAMBANDH: "ਸਾਡਾ / ਸਾਡੀ / ਸਾਡੇ", APADAN: "ਸਾਡੇ ਤੋਂ", SAATH: "ਸਾਡੇ ਨਾਲ" }, sourceStatus: "REVIEW_PENDING" },
   { id: "PAR-03", labelPa: "ਤੂੰ", personPa: "ਮੱਧਮ ਪੁਰਖ", numberPa: "ਇਕ-ਵਚਨ", forms: { KARTA: "ਤੂੰ", KARAM: "ਤੈਨੂੰ", SAMBANDH: "ਤੇਰਾ / ਤੇਰੀ / ਤੇਰੇ", APADAN: "ਤੈਥੋਂ / ਤੇਰੇ ਤੋਂ", SAATH: "ਤੇਰੇ ਨਾਲ" }, sourceStatus: "REVIEW_PENDING" },
   { id: "PAR-04", labelPa: "ਤੁਸੀਂ", personPa: "ਮੱਧਮ ਪੁਰਖ", numberPa: "ਬਹੁ-ਵਚਨ", forms: { KARTA: "ਤੁਸੀਂ", KARAM: "ਤੁਹਾਨੂੰ", SAMBANDH: "ਤੁਹਾਡਾ / ਤੁਹਾਡੀ / ਤੁਹਾਡੇ", APADAN: "ਤੁਹਾਡੇ ਤੋਂ", SAATH: "ਤੁਹਾਡੇ ਨਾਲ" }, sourceStatus: "REVIEW_PENDING" },
-  { id: "PAR-05", labelPa: "ਇਹ (ਇਕ-ਵਚਨ)", personPa: "ਅੰਨਯ ਪੁਰਖ — ਨੇੜਲਾ", numberPa: "ਇਕ-ਵਚਨ", forms: { KARTA: "ਇਹ", KARAM: "ਇਸ ਨੂੰ", SAMBANDH: "ਇਸ ਦਾ / ਇਸ ਦੀ / ਇਸ ਦੇ", APADAN: "ਇਸ ਤੋਂ", SAATH: "ਇਸ ਨਾਲ" }, sourceStatus: "REVIEW_PENDING" },
-  { id: "PAR-06", labelPa: "ਉਹ (ਇਕ-ਵਚਨ)", personPa: "ਅੰਨਯ ਪੁਰਖ — ਦੂਰਲਾ", numberPa: "ਇਕ-ਵਚਨ", forms: { KARTA: "ਉਹ", KARAM: "ਉਸ ਨੂੰ", SAMBANDH: "ਉਸ ਦਾ / ਉਸ ਦੀ / ਉਸ ਦੇ", APADAN: "ਉਸ ਤੋਂ", SAATH: "ਉਸ ਨਾਲ" }, sourceStatus: "REVIEW_PENDING" },
-  { id: "PAR-07", labelPa: "ਇਹ (ਬਹੁ-ਵਚਨ)", personPa: "ਅੰਨਯ ਪੁਰਖ — ਨੇੜਲਾ", numberPa: "ਬਹੁ-ਵਚਨ", forms: { KARTA: "ਇਹ", KARAM: "ਇਹਨਾਂ ਨੂੰ", SAMBANDH: "ਇਹਨਾਂ ਦਾ / ਇਹਨਾਂ ਦੀ / ਇਹਨਾਂ ਦੇ", APADAN: "ਇਹਨਾਂ ਤੋਂ", SAATH: "ਇਹਨਾਂ ਨਾਲ" }, sourceStatus: "REVIEW_PENDING" },
-  { id: "PAR-08", labelPa: "ਉਹ (ਬਹੁ-ਵਚਨ)", personPa: "ਅੰਨਯ ਪੁਰਖ — ਦੂਰਲਾ", numberPa: "ਬਹੁ-ਵਚਨ", forms: { KARTA: "ਉਹ", KARAM: "ਉਹਨਾਂ ਨੂੰ", SAMBANDH: "ਉਹਨਾਂ ਦਾ / ਉਹਨਾਂ ਦੀ / ਉਹਨਾਂ ਦੇ", APADAN: "ਉਹਨਾਂ ਤੋਂ", SAATH: "ਉਹਨਾਂ ਨਾਲ" }, sourceStatus: "REVIEW_PENDING" },
+  { id: "PAR-05", labelPa: "ਇਹ (ਇਕ-ਵਚਨ)", personPa: "ਅਨਯ ਪੁਰਖ — ਨੇੜਲਾ", numberPa: "ਇਕ-ਵਚਨ", forms: { KARTA: "ਇਹ", KARAM: "ਇਸ ਨੂੰ", SAMBANDH: "ਇਸ ਦਾ / ਇਸ ਦੀ / ਇਸ ਦੇ", APADAN: "ਇਸ ਤੋਂ", SAATH: "ਇਸ ਨਾਲ" }, sourceStatus: "REVIEW_PENDING" },
+  { id: "PAR-06", labelPa: "ਉਹ (ਇਕ-ਵਚਨ)", personPa: "ਅਨਯ ਪੁਰਖ — ਦੂਰਲਾ", numberPa: "ਇਕ-ਵਚਨ", forms: { KARTA: "ਉਹ", KARAM: "ਉਸ ਨੂੰ", SAMBANDH: "ਉਸ ਦਾ / ਉਸ ਦੀ / ਉਸ ਦੇ", APADAN: "ਉਸ ਤੋਂ", SAATH: "ਉਸ ਨਾਲ" }, sourceStatus: "REVIEW_PENDING" },
+  { id: "PAR-07", labelPa: "ਇਹ (ਬਹੁ-ਵਚਨ)", personPa: "ਅਨਯ ਪੁਰਖ — ਨੇੜਲਾ", numberPa: "ਬਹੁ-ਵਚਨ", forms: { KARTA: "ਇਹ", KARAM: "ਇਹਨਾਂ ਨੂੰ", SAMBANDH: "ਇਹਨਾਂ ਦਾ / ਇਹਨਾਂ ਦੀ / ਇਹਨਾਂ ਦੇ", APADAN: "ਇਹਨਾਂ ਤੋਂ", SAATH: "ਇਹਨਾਂ ਨਾਲ" }, sourceStatus: "REVIEW_PENDING" },
+  { id: "PAR-08", labelPa: "ਉਹ (ਬਹੁ-ਵਚਨ)", personPa: "ਅਨਯ ਪੁਰਖ — ਦੂਰਲਾ", numberPa: "ਬਹੁ-ਵਚਨ", forms: { KARTA: "ਉਹ", KARAM: "ਉਹਨਾਂ ਨੂੰ", SAMBANDH: "ਉਹਨਾਂ ਦਾ / ਉਹਨਾਂ ਦੀ / ਉਹਨਾਂ ਦੇ", APADAN: "ਉਹਨਾਂ ਤੋਂ", SAATH: "ਉਹਨਾਂ ਨਾਲ" }, sourceStatus: "REVIEW_PENDING" },
 ] as const;
 
 export const CP003_PRONOUN_RELATION_NAMES: Readonly<Record<CP003PronounRelation, string>> = {

@@ -1,6 +1,6 @@
 # CP008 Retrofit Approval Gate
 
-CP008 has materially changed from 60 atomic authorities to 506 layered morphology authorities.
+CP008 has materially changed from 60 atomic authorities to 503 layered morphology authorities.
 
 Fresh owner approval is required on the exact reviewed SHA.
 

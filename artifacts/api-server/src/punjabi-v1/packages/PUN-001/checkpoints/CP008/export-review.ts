@@ -12,8 +12,8 @@ const stride:Record<string,number>={F01:13,F02:11,F03:8,F04:5,F05:29,F06:11,F07:
 const out:string[]=[
  "# PUN-001 CP008 Retrofit Review — ਅਗੇਤਰ, ਪਿਛੇਤਰ ਅਤੇ ਸ਼ਬਦ-ਰਚਨਾ","",
  "Status: HUMAN APPROVED","",
- "Authority inventory: 69 affix concepts + 374 word↔affix memberships + 63 explicit root derivations = 506 atomic authorities.","",
- "Governed semantic breadth: 39,548 combinations before option-order permutations.","",
+ "Authority inventory: 69 affix concepts + 371 word↔affix memberships + 63 explicit root derivations = 503 atomic authorities.","",
+ "Governed semantic breadth: 38,927 combinations before option-order permutations.","",
  "Root-recovery families use only explicit audited roots; membership-only words are never given invented roots.",""
 ];
 const seen=new Set<string>(),families=new Set<string>(),verdicts=new Set<string>(),affixCoverage=new Set<string>();
