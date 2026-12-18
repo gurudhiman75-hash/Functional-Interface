@@ -185,7 +185,7 @@ export function generateCP002F03(seed: number, difficulty: PunjabiDifficulty): P
     difficulty,
     familyId: "F03",
     subtype: "CONTEXTUAL_COMPLETION",
-    stem: `ਖਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸ਼ਬਦ-ਜੋੜ ਚੁਣੋ।\n\n“${blanked}”`,
+    stem: `ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸ਼ਬਦ-ਜੋੜ ਚੁਣੋ।\n\n“${blanked}”`,
     correctAnswer: target.correct,
     distractors: target.incorrect,
     explanation: `“${target.contextPa}” ${guide(target)}`,
