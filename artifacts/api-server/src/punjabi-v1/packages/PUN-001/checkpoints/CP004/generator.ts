@@ -168,7 +168,8 @@ function numberNote(pair: (typeof CP004_NUMBER_PAIRS)[number]) {
   if (p === s + "ਆਂ") return `${example} ‘${s}’ ਨਾਲ ‘ਆਂ’ ਜੋੜ ਕੇ ‘${p}’ ਬਣਦਾ ਹੈ।`;
   if (s.endsWith("ਾ") && p === s.slice(0,-1) + "ੇ") return `${example} ਅੰਤਲੇ ਕੰਨੇ ਦੀ ਥਾਂ ਲਾਂ ਲੱਗਦੀ ਹੈ।`;
   if (p.endsWith("ਵਾਂ")) return `${example} ਬਹੁਵਚਨ ਵਿੱਚ ਅੰਤਲਾ ਹਿੱਸਾ ‘ਵਾਂ’ ਹੈ।`;
-  return `${example} ਵਚਨ ਬਦਲਣ ਵੇਲੇ ਸ਼ਬਦ ਦੇ ਵਿਚਕਾਰਲੀ ਬਿੰਦੀ ਹਟ ਜਾਂਦੀ ਹੈ।`;
+  if (s === "ਬਾਂਹ" && p === "ਬਾਹਾਂ") return `${example} ‘ਬਾਂਹ’ ਵਿੱਚ ਪਹਿਲੀ ਬਿੰਦੀ ਹਟਾ ਕੇ ਅੰਤ ਵਿੱਚ ਕੰਨਾ ਤੇ ਬਿੰਦੀ ਲਾਈ ਜਾਂਦੀ ਹੈ।`;
+  return `${example} ਇਹ ਬਹੁਵਚਨ ਦਾ ਵਿਸ਼ੇਸ਼ ਰੂਪ ਹੈ।`;
 }
 
 export function generateCP004F01(seed: number, difficulty: PunjabiDifficulty): PunjabiGeneratedQuestion {
@@ -408,5 +409,5 @@ export const CP004_FAMILIES: readonly PunjabiQuestionFamilyDefinition[] = [
   { familyId: "F06", subtype: "CORRECT_NUMBER_PAIR", name: "ਸਹੀ ਵਚਨ-ਜੋੜਾ", targetDifficulties: ["Medium"], generate: generateCP004F06 },
   { familyId: "F07", subtype: "CONTEXTUAL_GENDER_NUMBER_USAGE", name: "ਸੰਦਰਭ ਵਿੱਚ ਲਿੰਗ-ਵਚਨ", targetDifficulties: ["Medium"], generate: generateCP004F07 },
   { familyId: "F08", subtype: "AGREEMENT_ERROR_CORRECTION", name: "ਲਿੰਗ-ਵਚਨ ਗਲਤੀ ਸੁਧਾਰ", targetDifficulties: ["Hard"], generate: generateCP004F08 },
-  { familyId: "F09", subtype: "STATEMENT_PAIR_CORRECTNESS", name: "ਕਥਨ-ਜੋੜਾ ਸਹੀਤਾ", targetDifficulties: ["Hard"], generate: generateCP004F09 },
+  { familyId: "F09", subtype: "STATEMENT_PAIR_CORRECTNESS", name: "ਕਥਨਾਂ ਦੀ ਸਹੀ ਜਾਂ ਗ਼ਲਤ ਪਛਾਣ", targetDifficulties: ["Hard"], generate: generateCP004F09 },
 ];

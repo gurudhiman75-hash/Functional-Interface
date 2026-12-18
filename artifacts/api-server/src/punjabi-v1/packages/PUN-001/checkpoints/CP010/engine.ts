@@ -51,7 +51,7 @@ function meaning(a:CP010Authority){
 export function generateCP010F01(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Easy"],"F01");
  const i=ord(seed,CP010_AUTHORITIES.length),a=CP010_AUTHORITIES[i]!;
- return assemble({seed,difficulty,familyId:"F01",subtype:"DIRECT_PHRASE_TO_WORD",stem:pickVariant([`‘${a.phrasePa}’ ਲਈ ਢੁਕਵਾਂ ਇੱਕ ਸ਼ਬਦ ਕਿਹੜਾ ਹੈ?`,`ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ‘${a.phrasePa}’ ਦਾ ਭਾਵ ਇੱਕ ਸ਼ਬਦ ਵਿੱਚ ਕਿਹੜਾ ਹੈ?`,`‘${a.phrasePa}’ ਦੀ ਥਾਂ ਵਰਤਿਆ ਜਾਣ ਵਾਲਾ ਸਹੀ ਸ਼ਬਦ ਚੁਣੋ।`],i),correctAnswer:a.wordPa,distractors:easyWordDistractors(a,seed),explanation:meaning(a),authorityIds:[a.id]});
+ return assemble({seed,difficulty,familyId:"F01",subtype:"DIRECT_PHRASE_TO_WORD",stem:pickVariant([`‘${a.phrasePa}’ ਲਈ ਢੁਕਵਾਂ ਇੱਕ ਸ਼ਬਦ ਕਿਹੜਾ ਹੈ?`,`ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਸ਼ਬਦ ‘${a.phrasePa}’ ਦਾ ਭਾਵ ਦੱਸਦਾ ਹੈ?`,`‘${a.phrasePa}’ ਦੀ ਥਾਂ ਵਰਤਿਆ ਜਾਣ ਵਾਲਾ ਸਹੀ ਸ਼ਬਦ ਚੁਣੋ।`],i),correctAnswer:a.wordPa,distractors:easyWordDistractors(a,seed),explanation:meaning(a),authorityIds:[a.id]});
 }
 
 export function generateCP010F02(seed:number,difficulty:PunjabiDifficulty){
@@ -94,7 +94,7 @@ export function generateCP010F07(seed:number,difficulty:PunjabiDifficulty){
  const [x,y]=createRng(`CP010:pair:${i}`).pickDistinct(ps,2);
  const correct=`${first.wordPa} — ${second.wordPa}`;
  const distractors=[`${x!.wordPa} — ${second.wordPa}`,`${first.wordPa} — ${y!.wordPa}`,`${x!.wordPa} — ${y!.wordPa}`];
- return assemble({seed,difficulty,familyId:"F07",subtype:"ORDERED_DUAL_MAPPING",stem:pickVariant([`ਦੋਵੇਂ ਵਾਕੰਸ਼ਾਂ ਲਈ ਕ੍ਰਮਵਾਰ ਸਹੀ ਸ਼ਬਦ ਚੁਣੋ।\n1. ${first.phrasePa}\n2. ${second.phrasePa}`,`ਪਹਿਲੇ ਅਤੇ ਦੂਜੇ ਵਾਕੰਸ਼ ਦਾ ਇੱਕ-ਸ਼ਬਦੀ ਰੂਪ ਕ੍ਰਮਵਾਰ ਕਿਹੜਾ ਹੈ?\n1. ${first.phrasePa}\n2. ${second.phrasePa}`,`ਹੇਠਲੇ ਦੋ ਵਾਕੰਸ਼ਾਂ ਲਈ ਸਹੀ ਸ਼ਬਦ-ਜੋੜਾ ਚੁਣੋ।\n1. ${first.phrasePa}\n2. ${second.phrasePa}`],i),correctAnswer:correct,distractors,explanation:`${first.explanationPa}\n${second.explanationPa}`,authorityIds:[first.id,second.id]});
+ return assemble({seed,difficulty,familyId:"F07",subtype:"ORDERED_DUAL_MAPPING",stem:pickVariant([`ਦੋਵੇਂ ਵਾਕੰਸ਼ਾਂ ਲਈ ਕ੍ਰਮਵਾਰ ਸਹੀ ਸ਼ਬਦ ਚੁਣੋ।\n1. ${first.phrasePa}\n2. ${second.phrasePa}`,`ਪਹਿਲੇ ਅਤੇ ਦੂਜੇ ਵਾਕੰਸ਼ ਲਈ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਸ਼ਬਦ ਢੁਕਵੇਂ ਹਨ?\n1. ${first.phrasePa}\n2. ${second.phrasePa}`,`ਹੇਠਲੇ ਦੋ ਵਾਕੰਸ਼ਾਂ ਲਈ ਸਹੀ ਸ਼ਬਦ-ਜੋੜਾ ਚੁਣੋ।\n1. ${first.phrasePa}\n2. ${second.phrasePa}`],i),correctAnswer:correct,distractors,explanation:`${first.explanationPa}\n${second.explanationPa}`,authorityIds:[first.id,second.id]});
 }
 
 const VERDICTS=["ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ","ਕੇਵਲ ਕਥਨ 1 ਸਹੀ ਹੈ","ਕੇਵਲ ਕਥਨ 2 ਸਹੀ ਹੈ","ਦੋਵੇਂ ਕਥਨ ਗਲਤ ਹਨ"] as const;
@@ -107,7 +107,7 @@ export function generateCP010F08(seed:number,difficulty:PunjabiDifficulty){
  const claim1=`‘${first.phrasePa}’ ਲਈ ਇੱਕ ਸ਼ਬਦ ‘${t1?first.wordPa:firstWrong.wordPa}’ ਹੈ।`;
  const claim2=`‘${second.phrasePa}’ ਲਈ ਇੱਕ ਸ਼ਬਦ ‘${t2?second.wordPa:secondWrong.wordPa}’ ਹੈ।`;
  const correct=VERDICTS[pattern]!;
- return assemble({seed,difficulty,familyId:"F08",subtype:"DUAL_STATEMENT_VERIFICATION",stem:pickVariant([`ਕਥਨਾਂ ਦੀ ਸਹੀ ਸਥਿਤੀ ਚੁਣੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,`ਹੇਠਲੇ ਦੋ ਇੱਕ-ਸ਼ਬਦੀ ਮੇਲਾਂ ਨੂੰ ਪਰਖੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,`ਕਿਹੜਾ ਵਿਕਲਪ ਦੋਵੇਂ ਕਥਨਾਂ ਬਾਰੇ ਸਹੀ ਹੈ?\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`],r),correctAnswer:correct,distractors:VERDICTS,explanation:`ਕਥਨ 1 ${t1?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। ${first.explanationPa}\nਕਥਨ 2 ${t2?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। ${second.explanationPa}`,authorityIds:[first.id,second.id,firstWrong.id,secondWrong.id]});
+ return assemble({seed,difficulty,familyId:"F08",subtype:"DUAL_STATEMENT_VERIFICATION",stem:pickVariant([`ਕਥਨਾਂ ਦੀ ਜਾਂਚ ਕਰਕੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,`ਹੇਠਲੇ ਦੋ ਇੱਕ-ਸ਼ਬਦੀ ਮੇਲਾਂ ਨੂੰ ਪਰਖੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,`ਕਿਹੜਾ ਵਿਕਲਪ ਦੋਵੇਂ ਕਥਨਾਂ ਬਾਰੇ ਸਹੀ ਹੈ?\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`],r),correctAnswer:correct,distractors:VERDICTS,explanation:`ਕਥਨ 1 ${t1?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। ${first.explanationPa}\nਕਥਨ 2 ${t2?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। ${second.explanationPa}`,authorityIds:[first.id,second.id,firstWrong.id,secondWrong.id]});
 }
 
 export const CP010_FAMILIES=[

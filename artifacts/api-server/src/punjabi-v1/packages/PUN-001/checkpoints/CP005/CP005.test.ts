@@ -25,7 +25,8 @@ for(const a of [...CP005_ADJECTIVES,...CP005_ADVERBS]){
 }
 for(const a of CP005_ADJECTIVES)adjCounts.set(a.type,(adjCounts.get(a.type)??0)+1);
 for(const a of CP005_ADVERBS)advCounts.set(a.type,(advCounts.get(a.type)??0)+1);
-assert.deepEqual(Object.fromEntries(adjCounts),{GUN:50,SANKHYA:40,PARIMAN:31,NISHCHAY:12,PADNAVI:18});
+assert.deepEqual(Object.fromEntries(adjCounts),{GUN:50,SANKHYA:36,PARIMAN:35,NISHCHAY:12,PADNAVI:18});
+for(const id of ["ADJ-R093","ADJ-R094","ADJ-R095","ADJ-R096"]){const row=CP005_ADJECTIVES.find(x=>x.id===id)!;assert.equal(row.type,"PARIMAN");assert(row.target.endsWith(" ਕਿਲੋ"));}
 assert.deepEqual(Object.fromEntries(advCounts),{KAAL:25,ASTHAN:26,DHANG:27,PARIMAN:16,SANKHYA:16});
 
 assert.equal(CP005_ADJECTIVES.filter(x=>x.priorApprovedIds.length>0).length,25,"all approved adjective authorities must survive");

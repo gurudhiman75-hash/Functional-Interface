@@ -127,7 +127,7 @@ function promptWord(item: CP001WordAuthority) {
 function evidence(item: CP001WordAuthority) {
   const base = focus(item);
   if (item.kind === "DUTT") {
-    return `‘${item.word}’ ਦੇ ‘${base}${item.targetSymbol}’ ਵਿੱਚ ‘${base}’ ਦੇ ਪੈਰਾਂ ਵਿੱਚ ‘${item.targetSymbol.slice(1)}’ ਹੈ। ਇਸ ਨੂੰ ${item.targetNamePa} ਕਹਿੰਦੇ ਹਨ।`;
+    return `‘${item.word}’ ਦੇ ‘${base}${item.targetSymbol}’ ਵਿੱਚ ‘${base}’ ਦੇ ਪੈਰ ਵਿੱਚ ‘${item.targetSymbol.slice(1)}’ ਹੈ। ਇਸ ਨੂੰ ${item.targetNamePa} ਕਹਿੰਦੇ ਹਨ।`;
   }
   if (item.kind === "LAGAKHAR") {
     const mark = item.targetNamePa === "ਅੱਧਕ"
@@ -198,10 +198,10 @@ export function generateCP001F03(seed: number, difficulty: PunjabiDifficulty): P
   const target = CP001_ARTICULATION[ordinal(seed, CP001_ARTICULATION.length)]!;
   return assemble({
     seed, difficulty, familyId: "F03", subtype: "ARTICULATION_PLACE",
-    stem: `ਉਚਾਰਨ ਸਥਾਨ ਅਨੁਸਾਰ ‘${target.letter}’ ਕਿਹੜੀ ਸ਼੍ਰੇਣੀ ਵਿੱਚ ਆਉਂਦਾ ਹੈ?`,
+    stem: `ਉਚਾਰਨ ਦੇ ਸਥਾਨ ਅਨੁਸਾਰ ‘${target.letter}’ ਕਿਹੜੀ ਸ਼੍ਰੇਣੀ ਵਿੱਚ ਆਉਂਦਾ ਹੈ?`,
     correctAnswer: target.placePa,
     distractors: PLACE_NAMES.filter((x) => x !== target.placePa),
-    explanation: `‘${target.letter}’ ${target.vargPa} ਵਿੱਚ ਆਉਂਦਾ ਹੈ। ਇਸ ਵਰਗ ਦੇ ਅੱਖਰਾਂ ਨੂੰ ਉਚਾਰਨ ਸਥਾਨ ਅਨੁਸਾਰ ${target.placePa} ਕਿਹਾ ਜਾਂਦਾ ਹੈ।`,
+    explanation: `‘${target.letter}’ ${target.vargPa} ਵਿੱਚ ਆਉਂਦਾ ਹੈ। ਇਸ ਵਰਗ ਦੇ ਅੱਖਰਾਂ ਨੂੰ ਉਚਾਰਨ ਦੇ ਸਥਾਨ ਅਨੁਸਾਰ ${target.placePa} ਕਿਹਾ ਜਾਂਦਾ ਹੈ।`,
     authorityIds: [target.id],
   });
 }

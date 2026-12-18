@@ -221,7 +221,7 @@ export function generateCP014F08(seed:number,difficulty:PunjabiDifficulty){
   seed,difficulty,familyId:"F08",subtype:"DUAL_TERMINOLOGY_VERIFICATION",
   stem:pickVariant([
    `ਦੋਵੇਂ ਪ੍ਰਬੰਧਕੀ ਸ਼ਬਦ-ਜੋੜਿਆਂ ਨੂੰ ਪਰਖ ਕੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,
-   `ਹੇਠਲੇ ਦੋ ਅਨੁਵਾਦਾਂ ਦੀ ਸਹੀ ਸਥਿਤੀ ਦੱਸੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,
+   `ਹੇਠਲੇ ਦੋ ਅਨੁਵਾਦਾਂ ਦੀ ਜਾਂਚ ਕਰਕੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,
    `ਕਿਹੜਾ ਵਿਕਲਪ ਦੋਵੇਂ ਕਥਨਾਂ ਬਾਰੇ ਸਹੀ ਹੈ?\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`
   ],r),
   correctAnswer:VERDICTS[pattern]!,distractors:VERDICTS,
@@ -246,7 +246,7 @@ export function generateCP014F10(seed:number,difficulty:PunjabiDifficulty){
  return assemble({
   seed,difficulty,familyId:"F10",subtype:"PASSAGE_SUPPORTED_STATEMENT",
   stem:pickVariant([
-   `ਪੈਰਾ ਪੜ੍ਹ ਕੇ ਉਹ ਕਥਨ ਚੁਣੋ ਜਿਸ ਨੂੰ ਪੈਰਾ ਸਮਰਥਨ ਦਿੰਦਾ ਹੈ।\n\n${p.textPa}`,
+   `ਪੈਰਾ ਪੜ੍ਹ ਕੇ ਪੈਰੇ ਵਿੱਚ ਦਿੱਤੀ ਜਾਣਕਾਰੀ ਅਨੁਸਾਰ ਸਹੀ ਕਥਨ ਚੁਣੋ।\n\n${p.textPa}`,
    `ਹੇਠ ਦਿੱਤੇ ਪੈਰੇ ਅਨੁਸਾਰ ਕਿਹੜਾ ਕਥਨ ਸਹੀ ਹੈ?\n\n${p.textPa}`,
    `ਪੈਰੇ ਦੀ ਜਾਣਕਾਰੀ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਕਥਨ ਚੁਣੋ।\n\n${p.textPa}`
   ],i),
@@ -262,7 +262,7 @@ export function generateCP014F11(seed:number,difficulty:PunjabiDifficulty){
   stem:pickVariant([
    `ਅੰਗਰੇਜ਼ੀ ਵਾਕ ਦਾ ਭਾਵ ਸਹੀ ਰੱਖਣ ਵਾਲਾ ਪੰਜਾਬੀ ਅਨੁਵਾਦ ਚੁਣੋ।\n${a.english}`,
    `ਹੇਠਲੇ ਅੰਗਰੇਜ਼ੀ ਵਾਕ ਦਾ ਸਹੀ ਪੰਜਾਬੀ ਅਨੁਵਾਦ ਕਿਹੜਾ ਹੈ?\n${a.english}`,
-   `ਮੂਲ ਅਰਥ ਬਿਨਾਂ ਬਦਲੇ ਪੰਜਾਬੀ ਰੂਪ ਚੁਣੋ।\n${a.english}`
+   `ਮੂਲ ਅਰਥ ਬਦਲੇ ਬਿਨਾਂ ਸਹੀ ਪੰਜਾਬੀ ਰੂਪ ਚੁਣੋ।\n${a.english}`
   ],i),
   correctAnswer:a.punjabi,distractors:a.wrongPunjabi,explanation:a.explanationPa,authorityIds:[a.id]
  });
@@ -321,7 +321,7 @@ export function generateCP014F12(seed:number,difficulty:PunjabiDifficulty){
   stem:pickVariant([
    `ਪੰਜਾਬੀ ਵਾਕ ਦਾ ਭਾਵ ਸਹੀ ਰੱਖਣ ਵਾਲਾ ਅੰਗਰੇਜ਼ੀ ਵਾਕ ਚੁਣੋ।\n${a.punjabi}`,
    `ਹੇਠਲੇ ਪੰਜਾਬੀ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਸਮਕੱਖ ਕਿਹੜਾ ਹੈ?\n${a.punjabi}`,
-   `ਦਿੱਤੇ ਪੰਜਾਬੀ ਵਾਕ ਨਾਲ ਅਰਥਕ ਤੌਰ ਤੇ ਮੇਲ ਖਾਂਦਾ ਅੰਗਰੇਜ਼ੀ ਵਾਕ ਚੁਣੋ।\n${a.punjabi}`
+   `ਦਿੱਤੇ ਪੰਜਾਬੀ ਵਾਕ ਨਾਲ ਅਰਥਕ ਤੌਰ ’ਤੇ ਮੇਲ ਖਾਂਦਾ ਅੰਗਰੇਜ਼ੀ ਵਾਕ ਚੁਣੋ।\n${a.punjabi}`
   ],i),
   correctAnswer:a.english,distractors:reverseChoices(a),explanation:a.explanationPa,authorityIds:[a.id]
  });
@@ -337,7 +337,7 @@ export function generateCP014F13(seed:number,difficulty:PunjabiDifficulty){
   seed,difficulty,familyId:"F13",subtype:"MEANING_CHANGING_TRANSLATION_ERROR",
   stem:pickVariant([
    "ਹੇਠ ਲਿਖੇ ਅੰਗਰੇਜ਼ੀ–ਪੰਜਾਬੀ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਜੋੜੇ ਵਿੱਚ ਮੂਲ ਅਰਥ ਬਦਲ ਗਿਆ ਹੈ?",
-   "ਕਿਹੜਾ ਅਨੁਵਾਦ-ਜੋੜਾ ਅਰਥਕ ਤੌਰ ਤੇ ਗਲਤ ਹੈ?",
+   "ਕਿਹੜਾ ਅਨੁਵਾਦ-ਜੋੜਾ ਅਰਥਕ ਤੌਰ ’ਤੇ ਗਲਤ ਹੈ?",
    "ਉਹ ਜੋੜਾ ਚੁਣੋ ਜਿਸ ਵਿੱਚ ਪੰਜਾਬੀ ਅਨੁਵਾਦ ਅੰਗਰੇਜ਼ੀ ਵਾਕ ਦਾ ਭਾਵ ਸਹੀ ਨਹੀਂ ਰੱਖਦਾ।"
   ],r),
   correctAnswer:translationPair(a.english,wrong),
