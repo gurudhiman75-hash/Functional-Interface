@@ -110,7 +110,7 @@ export async function nativeLocalizedQuestion(
   }
   if (packageId === "TSD-AUDIT-REVIEW") {
     const { replayTsdAuditReviewQuestion } = await import("./quant-tsd-audit-review");
-    return nativeSourceQuestion(replayTsdAuditReviewQuestion(string(payload.questionId), cpId, qlId, language));
+    return nativeSourceQuestion(replayTsdAuditReviewQuestion(string(payload.questionId), cpId, qlId, language, string(payload.explanation) || undefined));
   }
   if (packageId === "TSD-001") {
     const {replayTsd001Question}=await import("./quant-time-speed-distance");

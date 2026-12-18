@@ -1,3 +1,5 @@
+import { buildTsdStepExplanation } from "../quant-v4/topics/Arithmetic/subtopics/TimeSpeedDistance/TSD-001/tsd-step-explanations";
+import { studentSteps } from "../quant-v4/topics/Arithmetic/subtopics/TimeSpeedDistance/student-steps";
 import { optionSet as cp008Options } from "../quant-v4/topics/Arithmetic/subtopics/TimeSpeedDistance/TSD-002/cp008/question-studio-review-adapter";
 import { optionTexts as cp009Options } from "../quant-v4/topics/Arithmetic/subtopics/TimeSpeedDistance/TSD-002/cp009/question-studio-review-adapter";
 import { optionsFor as cp010Options } from "../quant-v4/topics/Arithmetic/subtopics/TimeSpeedDistance/TSD-002/cp010/question-studio-candidate-adapter-final";
@@ -108,7 +110,37 @@ function sourceOf(original: Record<string, unknown>) {
   return { ...record(original.source), ...original, ...record(original.presentation) };
 }
 
-function renderAuditRow(original: Record<string, unknown>, index: number, optionIndex = index): QuestionStudioGeneratedQuestion {
+// Archived track and meeting rows lack taskKind. Reuse the same checked
+// solution as Studio when the builder can reproduce the stored answer.
+const taskByQl: Record<string,string> = {
+  "TSD-QL-058": "findSpeedRatioFromPostMeetingArrivalTimes",
+  "TSD-QL-059": "findPostMeetingArrivalTimeFromSpeedRatio",
+  "TSD-QL-060": "findTotalDistanceFromPostMeetingTimes",
+  "TSD-QL-061": "findSpeedsFromPostMeetingTimesAndDistance",
+  "TSD-QL-062": "findMeetingPointFromPostMeetingTimes",
+  "TSD-QL-063": "findTimeBetweenFirstAndSecondMeetings",
+  "TSD-QL-064": "findSecondMeetingPointAfterEndpointTurnaround",
+  "TSD-QL-065": "findRepeatedMeetingCountInTimeWindow",
+  "TSD-QL-066": "findPassThenCatchAfterTurnaround",
+  "TSD-QL-067": "findShuttleDistanceCovered",
+  "TSD-QL-068": "findReturnJourneyMeetingPoint",
+  "TSD-QL-069": "findRouteReversalScheduleParameter",
+  "TSD-QL-070": "findDistanceBetweenEndpointsFromRepeatedMeetings",
+  "TSD-QL-071": "findCircularFirstMeetingTimeOppositeDirections",
+  "TSD-QL-072": "findLapDifferenceAfterTime",
+  "TSD-QL-073": "findOvertakeCountInTimeWindow",
+  "TSD-QL-074": "findDistinctMeetingPointCount",
+  "TSD-QL-075": "findMeetingPointLocation",
+  "TSD-QL-076": "findTrackLengthFromMeetingTime",
+  "TSD-QL-077": "findRunnerSpeedFromMeetingCount",
+  "TSD-QL-078": "findThreeRunnerSimultaneousReturn",
+  "TSD-QL-079": "findThreeRunnerFirstCommonMeeting",
+  "TSD-QL-080": "findPairwiseMeetingScheduleForThreeRunners",
+  "TSD-QL-081": "findMeetingWithInitialArcGap",
+  "TSD-QL-082": "findMeetingWithStaggeredStarts",
+  "TSD-QL-083": "findNumberOfCompletedLaps",
+};
+function renderAuditRow(original: Record<string, unknown>, index: number, optionIndex = index, previousEdition = false): QuestionStudioGeneratedQuestion {
   const source = record(original.source),
     raw = sourceOf(original),
     group = String(original.reviewGroup ?? "");
@@ -164,7 +196,13 @@ function renderAuditRow(original: Record<string, unknown>, index: number, option
     correctIndex,
     answer: options[correctIndex],
     answerText: options[correctIndex],
-    explanation,
+    explanation: previousEdition ? explanation : studentSteps(
+      /^TSD-QL-\d{3}$/.test(qlId) ? Number(qlId.slice(-3)) : 0,
+      language as "en" | "hi" | "pa",
+      buildTsdStepExplanation(taskByQl[qlId] ?? "", row.input, language as "en" | "hi" | "pa", options[correctIndex]!) ??
+      explanation.split(/\n+/).map(line => line.replace(/^(?:📌 Main Rule: |\d+\. )/u, "")),
+      row.input, options[correctIndex]!,
+    ).join("\n\n"),
     difficulty,
     difficultyLabel: difficulty,
     language,
@@ -234,19 +272,20 @@ function originalSupplement(row:Record<string,unknown>){
   return ["motionExtensions","headstarts","slowdown","twoWalker","signedCycle"].includes(String(row.reviewGroup));
 }
 export function replayTsdAuditReviewQuestion(
-  questionId: string, cp: string, ql: string, language: "en" | "hi" | "pa",
+  questionId: string, cp: string, ql: string, language: "en" | "hi" | "pa", savedExplanation?: string,
 ): QuestionStudioGeneratedQuestion {
   const index = Number(/^tsd-audit-(\d+)-en$/.exec(questionId)?.[1]);
   const english = rows[index];
   if (!english || english.questionId !== questionId || english.canonicalProblemId !== cp || english.qlId !== ql) {
     throw new Error("TSD audit source item does not match the saved checkpoint and question language");
   }
-  if (language === "en") return english;
+  const previousEdition = savedExplanation !== undefined && savedExplanation !== english.explanation;
+  if (language === "en") return previousEdition ? renderAuditRow(corpus[index]!, index, index, true) : english;
   const key = exactAuditKey(corpus[index]!, english);
   const candidates = (key ? localeGroups.get(key) ?? [] : []).filter(i => rows[i]?.language === language);
   if (candidates.length !== 1) throw new Error("TSD audit source has no uniquely identified native counterpart");
 
-  const variant = renderAuditRow(corpus[candidates[0]!]!, candidates[0]!, index);
+  const variant = renderAuditRow(corpus[candidates[0]!]!, candidates[0]!, index, previousEdition);
   // Supplemental banks shuffle their own choices per locale. Match complete
   // numerical expressions, retaining the authored native unit and wording.
   if(originalSupplement(corpus[index]!)){
