@@ -1,0 +1,150 @@
+template,checkpoint,focus,samples,distinctEnglishStems,stemChanges,solutionChanges,optionChanges,disposition
+TSD-QL-001,TSD-CP-001,"units, elapsed time and proportional reasoning",36,3,9,12,0,both
+TSD-QL-002,TSD-CP-001,"units, elapsed time and proportional reasoning",36,4,3,12,0,both
+TSD-QL-003,TSD-CP-001,"units, elapsed time and proportional reasoning",36,3,0,36,0,solution
+TSD-QL-004,TSD-CP-001,"units, elapsed time and proportional reasoning",36,3,0,12,0,solution
+TSD-QL-005,TSD-CP-001,"units, elapsed time and proportional reasoning",36,3,0,12,0,solution
+TSD-QL-006,TSD-CP-001,"units, elapsed time and proportional reasoning",36,3,0,36,0,solution
+TSD-QL-007,TSD-CP-001,"units, elapsed time and proportional reasoning",36,3,0,12,0,solution
+TSD-QL-008,TSD-CP-003,"time shifts, stops and delays",36,3,12,0,0,stem
+TSD-QL-009,TSD-CP-001,"units, elapsed time and proportional reasoning",36,3,0,0,0,retained
+TSD-QL-010,TSD-CP-001,"units, elapsed time and proportional reasoning",36,3,0,24,0,solution
+TSD-QL-011,TSD-CP-001,"units, elapsed time and proportional reasoning",36,2,0,0,0,retained
+TSD-QL-012,TSD-CP-001,"units, elapsed time and proportional reasoning",36,3,0,0,0,retained
+TSD-QL-013,TSD-CP-001,"units, elapsed time and proportional reasoning",36,3,0,0,0,retained
+TSD-QL-014,TSD-CP-001,"units, elapsed time and proportional reasoning",36,3,0,0,0,retained
+TSD-QL-015,TSD-CP-001,"units, elapsed time and proportional reasoning",36,3,0,0,0,retained
+TSD-QL-016,TSD-CP-001,"units, elapsed time and proportional reasoning",36,3,0,0,0,retained
+TSD-QL-017,TSD-CP-001,"units, elapsed time and proportional reasoning",36,5,0,12,0,solution
+TSD-QL-018,TSD-CP-001,"units, elapsed time and proportional reasoning",36,5,2,36,0,both
+TSD-QL-019,TSD-CP-001,"units, elapsed time and proportional reasoning",36,3,7,0,0,stem
+TSD-QL-020,TSD-CP-001,"units, elapsed time and proportional reasoning",36,3,0,0,0,retained
+TSD-QL-021,TSD-CP-001,"units, elapsed time and proportional reasoning",36,3,0,24,0,solution
+TSD-QL-022,TSD-CP-001,"units, elapsed time and proportional reasoning",36,3,0,12,0,solution
+TSD-QL-023,TSD-CP-003,"time shifts, stops and delays",36,3,5,0,0,stem
+TSD-QL-024,TSD-CP-003,"time shifts, stops and delays",36,3,8,0,0,stem
+TSD-QL-025,TSD-CP-002,average speed and pace,36,3,0,24,0,solution
+TSD-QL-026,TSD-CP-003,"time shifts, stops and delays",36,3,12,0,0,stem
+TSD-QL-027,TSD-CP-003,"time shifts, stops and delays",36,3,12,0,0,stem
+TSD-QL-028,TSD-CP-002,average speed and pace,36,4,0,0,0,retained
+TSD-QL-029,TSD-CP-003,"time shifts, stops and delays",36,3,5,0,0,stem
+TSD-QL-030,TSD-CP-002,average speed and pace,36,6,3,0,0,stem
+TSD-QL-031,TSD-CP-002,average speed and pace,36,4,0,0,0,retained
+TSD-QL-032,TSD-CP-002,average speed and pace,36,6,3,24,0,both
+TSD-QL-033,TSD-CP-002,average speed and pace,36,3,0,0,0,retained
+TSD-QL-034,TSD-CP-003,"time shifts, stops and delays",36,6,1,0,0,stem
+TSD-QL-035,TSD-CP-002,average speed and pace,36,7,0,0,0,retained
+TSD-QL-036,TSD-CP-003,"time shifts, stops and delays",36,3,12,12,0,both
+TSD-QL-037,TSD-CP-002,average speed and pace,36,4,0,24,0,solution
+TSD-QL-038,TSD-CP-003,"time shifts, stops and delays",36,6,8,0,0,stem
+TSD-QL-039,TSD-CP-003,"time shifts, stops and delays",36,6,5,0,0,stem
+TSD-QL-040,TSD-CP-003,"time shifts, stops and delays",36,3,4,0,0,stem
+TSD-QL-041,TSD-CP-003,"time shifts, stops and delays",36,3,9,0,0,stem
+TSD-QL-042,TSD-CP-003,"time shifts, stops and delays",36,3,10,0,0,stem
+TSD-QL-043,TSD-CP-003,"time shifts, stops and delays",36,3,10,0,0,stem
+TSD-QL-044,TSD-CP-003,"time shifts, stops and delays",36,3,0,0,0,retained
+TSD-QL-045,TSD-CP-003,"time shifts, stops and delays",36,3,3,0,0,stem
+TSD-QL-046,TSD-CP-003,"time shifts, stops and delays",36,3,11,0,0,stem
+TSD-QL-047,TSD-CP-003,"time shifts, stops and delays",36,3,10,0,0,stem
+TSD-QL-048,TSD-CP-004,relative speed and pursuit,36,5,3,36,0,both
+TSD-QL-049,TSD-CP-004,relative speed and pursuit,36,5,0,4,0,solution
+TSD-QL-050,TSD-CP-004,relative speed and pursuit,36,6,0,12,0,solution
+TSD-QL-051,TSD-CP-004,relative speed and pursuit,36,6,0,12,0,solution
+TSD-QL-052,TSD-CP-004,relative speed and pursuit,36,6,2,36,0,both
+TSD-QL-053,TSD-CP-004,relative speed and pursuit,36,6,0,36,0,solution
+TSD-QL-054,TSD-CP-004,relative speed and pursuit,36,6,3,36,0,both
+TSD-QL-055,TSD-CP-004,relative speed and pursuit,36,5,0,36,0,solution
+TSD-QL-056,TSD-CP-004,relative speed and pursuit,36,6,0,36,0,solution
+TSD-QL-057,TSD-CP-004,relative speed and pursuit,36,6,5,36,0,both
+TSD-QL-058,TSD-CP-005,meeting points and return legs,36,5,7,0,0,stem
+TSD-QL-059,TSD-CP-005,meeting points and return legs,36,6,7,0,0,stem
+TSD-QL-060,TSD-CP-005,meeting points and return legs,36,5,8,0,0,stem
+TSD-QL-061,TSD-CP-005,meeting points and return legs,36,6,7,0,0,stem
+TSD-QL-062,TSD-CP-005,meeting points and return legs,36,5,8,0,0,stem
+TSD-QL-063,TSD-CP-005,meeting points and return legs,36,6,13,0,0,stem
+TSD-QL-064,TSD-CP-005,meeting points and return legs,36,4,25,0,0,stem
+TSD-QL-065,TSD-CP-005,meeting points and return legs,36,6,12,0,0,stem
+TSD-QL-066,TSD-CP-005,meeting points and return legs,36,5,10,0,0,stem
+TSD-QL-067,TSD-CP-005,meeting points and return legs,36,5,9,0,0,stem
+TSD-QL-068,TSD-CP-005,meeting points and return legs,36,5,7,0,0,stem
+TSD-QL-069,TSD-CP-005,meeting points and return legs,36,6,12,0,0,stem
+TSD-QL-070,TSD-CP-005,meeting points and return legs,36,6,9,0,0,stem
+TSD-QL-071,TSD-CP-006,lap count and common start,36,4,4,0,0,stem
+TSD-QL-072,TSD-CP-006,lap count and common start,36,6,0,0,0,retained
+TSD-QL-073,TSD-CP-006,lap count and common start,36,3,6,0,0,stem
+TSD-QL-074,TSD-CP-006,lap count and common start,36,6,0,0,0,retained
+TSD-QL-075,TSD-CP-006,lap count and common start,36,4,0,0,0,retained
+TSD-QL-076,TSD-CP-006,lap count and common start,36,4,0,0,0,retained
+TSD-QL-077,TSD-CP-006,lap count and common start,36,5,0,0,0,retained
+TSD-QL-078,TSD-CP-006,lap count and common start,36,6,0,0,0,retained
+TSD-QL-079,TSD-CP-006,lap count and common start,36,5,0,0,0,retained
+TSD-QL-080,TSD-CP-006,lap count and common start,36,6,0,0,0,retained
+TSD-QL-081,TSD-CP-006,lap count and common start,36,6,0,0,0,retained
+TSD-QL-082,TSD-CP-006,lap count and common start,36,6,0,0,0,retained
+TSD-QL-083,TSD-CP-006,lap count and common start,36,5,0,0,0,retained
+TSD-QL-084,TSD-CP-007,train clearance distances,36,10,0,32,0,solution
+TSD-QL-085,TSD-CP-007,train clearance distances,36,11,0,32,0,solution
+TSD-QL-086,TSD-CP-007,train clearance distances,36,12,0,30,0,solution
+TSD-QL-087,TSD-CP-007,train clearance distances,36,10,0,26,0,solution
+TSD-QL-088,TSD-CP-007,train clearance distances,36,11,0,30,0,solution
+TSD-QL-089,TSD-CP-007,train clearance distances,36,10,0,36,0,solution
+TSD-QL-090,TSD-CP-007,train clearance distances,36,12,0,34,0,solution
+TSD-QL-091,TSD-CP-007,train clearance distances,36,10,0,28,0,solution
+TSD-QL-092,TSD-CP-007,train clearance distances,36,7,0,36,0,solution
+TSD-QL-093,TSD-CP-007,train clearance distances,36,9,0,36,0,solution
+TSD-QL-094,TSD-CP-007,train clearance distances,36,10,0,24,0,solution
+TSD-QL-095,TSD-CP-008,moving observers and passing trains,36,10,0,36,0,solution
+TSD-QL-096,TSD-CP-008,moving observers and passing trains,36,12,0,36,0,solution
+TSD-QL-097,TSD-CP-008,moving observers and passing trains,36,10,0,0,0,retained
+TSD-QL-098,TSD-CP-008,moving observers and passing trains,36,9,0,0,0,retained
+TSD-QL-099,TSD-CP-008,moving observers and passing trains,36,10,0,0,0,retained
+TSD-QL-100,TSD-CP-008,moving observers and passing trains,36,12,0,0,0,retained
+TSD-QL-101,TSD-CP-008,moving observers and passing trains,36,10,0,0,0,retained
+TSD-QL-102,TSD-CP-008,moving observers and passing trains,36,12,0,34,0,solution
+TSD-QL-103,TSD-CP-008,moving observers and passing trains,36,9,0,0,0,retained
+TSD-QL-104,TSD-CP-009,flow direction and still-water speed,36,10,11,36,22,both
+TSD-QL-105,TSD-CP-009,flow direction and still-water speed,36,5,11,36,22,both
+TSD-QL-106,TSD-CP-009,flow direction and still-water speed,36,8,12,26,23,both
+TSD-QL-107,TSD-CP-009,flow direction and still-water speed,36,6,8,36,24,both
+TSD-QL-108,TSD-CP-009,flow direction and still-water speed,36,8,8,0,24,stem
+TSD-QL-109,TSD-CP-009,flow direction and still-water speed,36,8,11,36,23,both
+TSD-QL-110,TSD-CP-009,flow direction and still-water speed,36,11,0,12,23,solution
+TSD-QL-111,TSD-CP-009,flow direction and still-water speed,36,10,0,33,24,solution
+TSD-QL-112,TSD-CP-009,flow direction and still-water speed,36,9,0,12,23,solution
+TSD-QL-113,TSD-CP-009,flow direction and still-water speed,36,8,5,0,23,stem
+TSD-QL-114,TSD-CP-009,flow direction and still-water speed,36,10,12,0,24,stem
+TSD-QL-115,TSD-CP-010,sufficient evidence for race margins,36,11,3,0,0,stem
+TSD-QL-116,TSD-CP-010,sufficient evidence for race margins,36,11,10,36,0,both
+TSD-QL-117,TSD-CP-010,sufficient evidence for race margins,36,11,0,0,0,retained
+TSD-QL-118,TSD-CP-010,sufficient evidence for race margins,36,11,0,0,0,retained
+TSD-QL-119,TSD-CP-010,sufficient evidence for race margins,36,11,7,36,0,both
+TSD-QL-120,TSD-CP-010,sufficient evidence for race margins,36,11,0,0,0,retained
+TSD-QL-121,TSD-CP-010,sufficient evidence for race margins,36,9,0,36,0,solution
+TSD-QL-122,TSD-CP-010,sufficient evidence for race margins,36,11,0,0,0,retained
+TSD-QL-123,TSD-CP-010,sufficient evidence for race margins,36,9,5,36,0,both
+TSD-QL-124,TSD-CP-010,sufficient evidence for race margins,36,11,0,0,0,retained
+TSD-QL-125,TSD-CP-011,rates and realistic step counts,36,8,36,36,36,both
+TSD-QL-126,TSD-CP-011,rates and realistic step counts,36,8,36,36,36,both
+TSD-QL-127,TSD-CP-011,rates and realistic step counts,36,8,36,36,33,both
+TSD-QL-128,TSD-CP-011,rates and realistic step counts,36,8,36,36,36,both
+TSD-QL-129,TSD-CP-011,rates and realistic step counts,36,8,0,0,0,retained
+TSD-QL-130,TSD-CP-011,rates and realistic step counts,36,8,0,0,0,retained
+TSD-QL-131,TSD-CP-011,rates and realistic step counts,36,8,0,0,0,retained
+TSD-QL-132,TSD-CP-012,combined-motion timeline and units,36,8,0,0,0,retained
+TSD-QL-133,TSD-CP-012,combined-motion timeline and units,36,10,0,0,0,retained
+TSD-QL-134,TSD-CP-012,combined-motion timeline and units,36,8,0,0,0,retained
+TSD-QL-135,TSD-CP-012,combined-motion timeline and units,36,8,0,0,0,retained
+TSD-QL-136,TSD-CP-012,combined-motion timeline and units,36,10,0,0,0,retained
+TSD-QL-137,TSD-CP-012,combined-motion timeline and units,36,10,0,0,0,retained
+TSD-QL-138,TSD-CP-012,combined-motion timeline and units,36,10,0,0,0,retained
+TSD-QL-139,TSD-CP-012,combined-motion timeline and units,36,10,2,0,0,stem
+TSD-QL-140,TSD-CP-012,combined-motion timeline and units,36,10,0,0,0,retained
+TSD-QL-141,TSD-CP-012,combined-motion timeline and units,36,10,7,0,0,stem
+TSD-QL-142,TSD-CP-012,combined-motion timeline and units,36,10,0,0,0,retained
+TSD-QL-143,TSD-CP-003,"time shifts, stops and delays",36,12,0,0,0,retained
+TSD-QL-144,TSD-CP-002,average speed and pace,36,5,0,0,0,new
+TSD-QL-145,TSD-CP-003,"time shifts, stops and delays",36,6,0,0,0,new
+TSD-QL-146,TSD-CP-003,"time shifts, stops and delays",36,5,0,0,0,new
+TSD-QL-147,TSD-CP-004,relative speed and pursuit,36,4,0,0,0,new
+TSD-QL-148,TSD-CP-004,relative speed and pursuit,36,5,0,0,0,new
+TSD-QL-149,TSD-CP-008,moving observers and passing trains,36,6,0,0,0,new

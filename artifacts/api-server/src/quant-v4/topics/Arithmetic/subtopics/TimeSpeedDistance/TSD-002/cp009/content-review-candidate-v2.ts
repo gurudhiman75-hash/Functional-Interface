@@ -1,8 +1,8 @@
 import { add, divide, equals, multiply, rational, subtract, type Rational } from "../../TSD-001/foundation/rational";
 import { calculationWriter, display, EDITORIAL_REVIEW_LOCK, type ReviewLocale } from "../../quality-audit/worked-calculation";
-import { TSD_CP009_ENGLISH_REVIEW_CASES } from "./english-review-cases";
+
 import { TSD_CP009_LOCALIZED_REVIEW_CASES } from "./localized-review-cases";
-import { TSD_CP009_RENDERED_ENGLISH_QUESTIONS } from "./english-rendered-review";
+import { renderEnglishCases } from "./english-rendered-review";
 import { TSD_CP009_RENDERED_LOCALIZED_QUESTIONS } from "./localized-rendered-review";
 import { TSD_CP009_MEETING_CONTENT_REVIEW_V2 } from "./meeting-content-review-v2";
 import type { TsdCp009ExecutableInput } from "./executable-types";
@@ -184,14 +184,14 @@ export function cp009WorkedCalculations(input: TsdCp009ExecutableInput, locale: 
   return Object.freeze({ result, notes: Object.freeze(notes), steps: Object.freeze(w.steps) });
 }
 
-const english = new Map(TSD_CP009_ENGLISH_REVIEW_CASES.map(row => [row.familyId, row]));
+// Render every locale from the same language-independent input as the live CP009 adapter.
 const native = new Map(TSD_CP009_LOCALIZED_REVIEW_CASES.map(row => [row.familyId, row]));
 const meeting = new Map(TSD_CP009_MEETING_CONTENT_REVIEW_V2.map(row => [`${row.locale}:${row.familyId}`, row]));
 export const TSD_CP009_CONTENT_REVIEW_V2 = Object.freeze([
-  ...TSD_CP009_RENDERED_ENGLISH_QUESTIONS.map(row => ({ ...row, locale: "en-IN" as const })),
+  ...renderEnglishCases(TSD_CP009_LOCALIZED_REVIEW_CASES).map(row => ({ ...row, locale: "en-IN" as const })),
   ...TSD_CP009_RENDERED_LOCALIZED_QUESTIONS,
 ].map(row => {
-  const source = (row.locale === "en-IN" ? english : native).get(row.familyId);
+  const source = native.get(row.familyId);
   if (!source) throw new Error(`${row.familyId}: CP009 source missing`);
   const worked = cp009WorkedCalculations(source.input, row.locale, row.familyId);
   const expected = source.solution.unit === "METRE" ? D(source.solution.value) : source.solution.unit === "SECOND" ? H(source.solution.value) : K(source.solution.value);

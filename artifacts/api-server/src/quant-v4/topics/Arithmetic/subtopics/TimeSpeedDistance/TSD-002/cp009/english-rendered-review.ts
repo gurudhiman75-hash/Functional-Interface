@@ -103,7 +103,8 @@ function answer(value: Rational, unit: string): string {
   return hours(value);
 }
 
-const cases = new Map(TSD_CP009_ENGLISH_REVIEW_CASES.map((entry) => [entry.familyId, entry] as const));
+export function renderEnglishCases(reviewCases:typeof TSD_CP009_ENGLISH_REVIEW_CASES){
+const cases = new Map(reviewCases.map((entry) => [entry.familyId, entry] as const));
 const rendered: TsdCp009RenderedEnglishQuestion[] = [];
 
 for (const ql of TSD_CP009_FINAL_ENGLISH_AUTHORING_REGISTRY) {
@@ -126,4 +127,6 @@ for (const ql of TSD_CP009_FINAL_ENGLISH_AUTHORING_REGISTRY) {
 }
 
 if (rendered.length !== 66) throw new Error(`Expected 66 CP009 rendered English questions, got ${rendered.length}`);
-export const TSD_CP009_RENDERED_ENGLISH_QUESTIONS: readonly TsdCp009RenderedEnglishQuestion[] = Object.freeze(rendered);
+return Object.freeze(rendered);
+}
+export const TSD_CP009_RENDERED_ENGLISH_QUESTIONS=renderEnglishCases(TSD_CP009_ENGLISH_REVIEW_CASES);

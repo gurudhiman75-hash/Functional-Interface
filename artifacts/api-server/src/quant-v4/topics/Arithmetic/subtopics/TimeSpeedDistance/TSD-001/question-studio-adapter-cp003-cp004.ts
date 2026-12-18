@@ -1,3 +1,4 @@
+import {coreApplications} from "../exam-applications";
 import { generateTsdEnglishFrozenRecords } from "./english-frozen";
 import { tidyCp001Cp002Stem } from "./cp001-cp002-stem-tidy";
 import { localiseCp12Option, localiseCp12Stem } from "./cp001-cp002-native-stems";
@@ -160,12 +161,14 @@ for (const english of rows.filter((row) => (row.cpId === "TSD-CP-001" || row.cpI
     rows.push({
       ...english, language,
       stem: localiseCp12Stem(english.stem, english.qlId, language),
+      answerText: localiseCp12Option(english.answerText, language),
       options: english.options.map((option) => localiseCp12Option(option, language)),
       explanationLines: nativeCp12Explanation({ lang: language, qlId: english.qlId, stem: english.stem, answer: english.answerText, input: english.input }),
     });
   }
 }
 
+rows.push(...coreApplications);
 export const TSD_001_BASIC_STUDIO_ROWS: readonly Tsd001BasicRow[] = Object.freeze(rows);
 
 export function tsd001BasicQlIds(cpId: Tsd001BasicStudioCpId): readonly string[] {

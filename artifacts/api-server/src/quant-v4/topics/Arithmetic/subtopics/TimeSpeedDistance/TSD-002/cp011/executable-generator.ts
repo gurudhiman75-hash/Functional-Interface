@@ -4,8 +4,8 @@ import type { TsdCp011Direction, TsdCp011ExecutableCase, TsdCp011ExecutableInput
 import { TSD_CP011_LEARNER_AUTHORITIES, type TsdCp011AuthorityKey } from "./source-saturation";
 
 function movingSurfaceInput(index: number): TsdCp011ExecutableInput {
-  const personRate = rational(4 + (index % 4));
-  const surfaceRate = rational(1 + (index % 2));
+  const personRate = rational(index % 2 ? 2 + (Math.floor(index / 4) % 2) : 2);
+  const surfaceRate = rational(1);
   const direction: TsdCp011Direction = index % 3 === 2 ? "OPPOSITE" : "SAME";
   const time = rational(12 + index);
   const ground = direction === "SAME" ? add(personRate, surfaceRate) : subtract(personRate, surfaceRate);
@@ -20,8 +20,8 @@ function movingSurfaceInput(index: number): TsdCp011ExecutableInput {
 }
 
 function stationaryStepsInput(index: number): TsdCp011ExecutableInput {
-  const personStepRate = rational(5 + (index % 4));
-  const escalatorStepRate = rational(1 + (index % 2));
+  const personStepRate = rational(2 + (Math.floor(index / 4) % 2));
+  const escalatorStepRate = rational(1);
   const direction: TsdCp011Direction = index % 3 === 1 ? "OPPOSITE" : "SAME";
   const time = rational(9 + index);
   const ground = direction === "SAME" ? add(personStepRate, escalatorStepRate) : subtract(personStepRate, escalatorStepRate);
@@ -36,9 +36,9 @@ function stationaryStepsInput(index: number): TsdCp011ExecutableInput {
 }
 
 function dualObservationInput(index: number): TsdCp011ExecutableInput {
-  const personRate = rational(5 + (index % 4));
-  const escalatorRate = rational(1 + (index % 2));
-  const k = rational(3 + index);
+  const personRate = rational(2 + (Math.floor(index / 4) % 2));
+  const escalatorRate = rational(1);
+  const k = multiply(personRate, rational(3 + index));
   const upTime = multiply(subtract(personRate, escalatorRate), k);
   const downTime = multiply(add(personRate, escalatorRate), k);
   return index % 2 === 0
@@ -47,8 +47,11 @@ function dualObservationInput(index: number): TsdCp011ExecutableInput {
 }
 
 function stateComparisonInput(index: number): TsdCp011ExecutableInput {
-  const stoppedWalkingTime = rational(40 + index * 4);
-  const carriedStandingTime = rational(70 + index * 5);
+  // If the two times are a(a+b)k and b(a+b)k, working together takes abk seconds.
+  const [a,b]=([[2,3],[3,4],[2,5],[3,5],[4,5],[1,2]] as const)[Math.floor(index/4)]!;
+  const k=Math.ceil(36/(a*(a+b)))+index%4;
+  const stoppedWalkingTime = rational(a*(a+b)*k);
+  const carriedStandingTime = rational(b*(a+b)*k);
   const combinedTime = { numerator: stoppedWalkingTime.numerator * carriedStandingTime.numerator, denominator: stoppedWalkingTime.numerator + carriedStandingTime.numerator };
   switch (index % 4) {
     case 0: return { authorityKey: "movingSurfaceStateComparison", target: "COMBINED_TIME", stoppedWalkingTime, carriedStandingTime };
