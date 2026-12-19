@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom';
+import { UploadCloud } from 'lucide-react';
 import { useState, type ReactNode } from 'react';
 
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -76,6 +78,7 @@ export function QuestionStudioOperationsPage() {
       <div className="sticky top-0 z-20 -mx-1 overflow-x-auto bg-background/95 px-1 pb-1 pt-1 backdrop-blur">
         <TabsList className="h-auto w-max min-w-full justify-start gap-1 p-1 sm:min-w-0">
           <TabsTrigger value="workspace">Generate & review</TabsTrigger>
+          <Link className="inline-flex items-center gap-2 rounded-md px-3 py-1.5 text-sm font-medium hover:bg-background" to="/content/question-uploads"><UploadCloud size={16}/> Upload questions</Link>
           <TabsTrigger value="advanced">Advanced controls</TabsTrigger>
           <TabsTrigger value="calibration">Profiles & calibration</TabsTrigger>
           <TabsTrigger value="recovery">Recovery</TabsTrigger>

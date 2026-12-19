@@ -1,3 +1,4 @@
+import { missingUploadLanguages } from "../lib/upload-languages";
 import { randomUUID } from "node:crypto";
 import { Router, type Response } from "express";
 
@@ -108,6 +109,9 @@ async function validateQuestionSelections(
     }
   }
 
+  for (const missing of await missingUploadLanguages(client, input.settings, questionVersionIds)) {
+    issues.push({ code: "QUESTION_TRANSLATION_MISSING", message: `Uploaded version ${missing.id} is unavailable in ${missing.language}` });
+  }
   const languageCode = languageCodeFromSettings(input.settings);
   if (languageCode !== "en") {
     const translationRows = await client`
