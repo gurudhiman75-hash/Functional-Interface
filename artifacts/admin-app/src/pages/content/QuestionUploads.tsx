@@ -1,9 +1,11 @@
 import { useState, useEffect, type ReactNode } from "react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { Download, UploadCloud } from "lucide-react";
 import { adminRequest } from "@/lib/admin-request";
 import { useAdminPermissions } from "@/integrations/AdminPermissionContext";
 import { labels, keys, parseFile, exportCsv, type Row } from "./upload-file";
+import { getQuestionStudioReviewPage } from "@/features/question-studio/api";
+import { readReview } from "@/features/question-studio/review-exchange";
 import "./uploads.css";
 
 type Path = {
@@ -181,6 +183,7 @@ function report(items: Item[]) {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 export default function QuestionUploads() {
+  const [params] = useSearchParams();
   const { hasPermission } = useAdminPermissions(),
     canEdit = hasPermission("content.questions.update"),
     canApprove = hasPermission("content.questions.approve"),
@@ -247,7 +250,7 @@ export default function QuestionUploads() {
     setCatalog(c);
     const target = id || c.batches[0]?.id;
     focus(target ? await adminRequest<Detail>(api + "/" + target) : undefined);
-    setShow(!target);
+    setShow(!target || (!id && params.get("review") === "1"));
   }
   useEffect(() => {
     void run(() => load());
@@ -255,7 +258,12 @@ export default function QuestionUploads() {
   function upload() {
     void run(async () => {
       if (!file) throw Error("Select a file");
-      const rows = await parseFile(file);
+      const review = /\.json$/i.test(file.name);
+      if (review && file.size > 8 * 1024 * 1024)
+        throw Error("Choose a JSON file up to 8 MB.");
+      const rows = review
+        ? await readReview(await file.text(), getQuestionStudioReviewPage)
+        : await parseFile(file);
       const body = JSON.stringify({ filename: file.name, defaults, rows });
       if (new Blob([body]).size > 24000000)
         throw Error("Split the workbook into smaller files");
@@ -263,7 +271,18 @@ export default function QuestionUploads() {
       focus(d);
       setShow(false);
       setFile(undefined);
-      setNote("Imported " + d.items.length + " rows for review.");
+      const flagged = review
+        ? d.items.filter((i) => i.data.reference.startsWith("AI review ·"))
+            .length
+        : 0;
+      setNote(
+        "Imported " +
+          d.items.length +
+          " rows for review." +
+          (flagged
+            ? " " + flagged + " AI notes need attention under Needs fixes."
+            : ""),
+      );
       setCatalog(await adminRequest<typeof catalog>(api));
     });
   }
@@ -367,6 +386,14 @@ export default function QuestionUploads() {
                 ))}
               </div>
             </div>
+            {file && /\.json$/i.test(file.name) && (
+              <div role="status" className="rounded-lg border p-3">
+                Select the taxonomy for this batch. Languages come from the
+                file. AI review notes appear under Reference and hold approval
+                until you supply a checked explanation. Originals stay in
+                Question Studio.
+              </div>
+            )}
             <Fields paths={paths} value={defaults} onChange={setDefaults} />
             <p>
               File values override these defaults. For translations, use the
@@ -376,12 +403,12 @@ export default function QuestionUploads() {
             <div className="rounded-xl border border-dashed bg-muted/30 p-5">
               <input
                 type="file"
-                accept=".xlsx,.csv"
+                accept=".xlsx,.csv,.json"
                 onChange={(e) => setFile(e.target.files?.[0])}
               />
               <p>
-                UTF-8 CSV or XLSX · First worksheet · 2,000 rows · 8 MB. Paste
-                formulas as values. Use HTTPS links for images.
+                Review JSON, UTF-8 CSV or XLSX · First worksheet · 2,000 rows ·
+                8 MB. Paste formulas as values. Use HTTPS links for images.
               </p>
             </div>
             <button className="primary" disabled={!file} onClick={upload}>
@@ -648,6 +675,15 @@ export default function QuestionUploads() {
                           <span className={"badge " + i.status}>
                             {states[i.status]}
                           </span>
+                          {i.data.reference?.startsWith("AI review ·") && (
+                            <p className="font-semibold">
+                              {
+                                i.data.reference.split(
+                                  "\nProposed explanation",
+                                )[0]
+                              }
+                            </p>
+                          )}
                           {i.issues.map((t) => (
                             <p key={t}>{t}</p>
                           ))}
