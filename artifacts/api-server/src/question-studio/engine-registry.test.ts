@@ -68,7 +68,7 @@ for (const packageId of ["BLR-001", "CAE-001"]) {
   assert.equal(pkg.testEligible, false);
   assert.equal(pkg.publiclyPublishable, false);
 }
-for (const packageId of ["PGK-001", "PGK-001-MTF-V1", "COA-001"]) {
+for (const packageId of ["PGK-001", "COA-001"]) {
   const pkg = packages.find((entry) => entry.packageId === packageId);
   assert.ok(pkg);
   assert.equal(pkg.lifecycleStage, undefined, `${packageId}: conflicting inherited stage`);

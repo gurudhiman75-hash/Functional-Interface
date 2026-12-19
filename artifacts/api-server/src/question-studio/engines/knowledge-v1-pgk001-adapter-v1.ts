@@ -1,3 +1,9 @@
+import {
+  isPgkExtensionQuestionId,
+  pgkExtensionCandidates,
+  pgkExtensionPayload,
+  replayPgkExtensionQuestion,
+} from "./knowledge-v1-pgk001-extensions-v1";
 import { deterministicShuffle, hashKnowledgeSeed } from "../../knowledge-v1/deterministic";
 import {
   generatePgk001LocalizedOverlayCorpusV1,
@@ -368,6 +374,7 @@ export function pgkConflictingIds(ids: ReadonlySet<string>, language: "en" | "hi
 /** Frozen translations are indexed by English question ID, not by the batch draw seed. */
 export function replayPgk001Question(payload: Record<string, unknown>, language: "en" | "hi" | "pa") {
   const id = payload.questionId;
+  if (isPgkExtensionQuestionId(id)) return replayPgkExtensionQuestion(payload, language);
   const row = PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1[language]
     .find(q => q.englishQuestionId === id);
   if (!row || payload.packageId !== "PGK-001" || payload.language !== "en" ||
@@ -573,24 +580,58 @@ export const knowledgeV1Pgk001QuestionStudioAdapterV1: QuestionStudioEngineAdapt
       stems.add(key);
       return true;
     }) : candidates;
-    if (excluded && count > distinct.length) {
+    // Additive extension questions (match-the-following and syllabus gaps) share the pool, unless a
+    // specific question-line is requested. They are drawn per slot with probability equal to their
+    // share of the pool, so the core selection order for a seed is unchanged.
+    const extPool = qlId
+      ? []
+      : pgkExtensionCandidates(language as "en" | "hi" | "pa").filter(
+          (q) =>
+            !(excluded?.has(q.questionId)) &&
+            (!cpId || q.cpId === cpId) &&
+            (difficulty === "Mixed" || q.difficulty === difficulty),
+        );
+    if (excluded && count > distinct.length + extPool.length) {
       throw Object.assign(new Error(
-        `Only ${distinct.length} unused Punjab GK questions remain for ${cpId ?? "this chapter"} (${difficulty}). Reduce the count or change the filters.`,
+        `Only ${distinct.length + extPool.length} unused Punjab GK questions remain for ${cpId ?? "this chapter"} (${difficulty}). Reduce the count or change the filters.`,
       ), { statusCode: 422, code: "PGK_UNUSED_POOL_EXHAUSTED" });
     }
-    if (!candidates.length) throw new Error(`PGK-001 selectors produced no ${difficulty} frozen questions`);
-    if (count > candidates.length) {
+    if (!candidates.length && !extPool.length) throw new Error(`PGK-001 selectors produced no ${difficulty} frozen questions`);
+    if (count > candidates.length + extPool.length) {
       throw new Error(
-        `PGK-001 cannot fill ${count} questions from a ${candidates.length}-question frozen pool without repeats`,
+        `PGK-001 cannot fill ${count} questions from a ${candidates.length + extPool.length}-question pool without repeats`,
       );
     }
 
-    const selected = deterministicShuffle(
+    const share = extPool.length / (distinct.length + extPool.length || 1);
+    const slots = Array.from({ length: 1000 }, (_, j) => j);
+    const flagged: number[] = [];
+    for (let i = 0; i < count; i += 1) {
+      if (deterministicShuffle(slots, `${seed}:ext-slot:${i}`)[0]! / 1000 < share) flagged.push(i);
+    }
+    let extCount = Math.min(flagged.length, extPool.length);
+    extCount = Math.max(extCount, count - distinct.length);
+    const extSlots = new Set(flagged.slice(0, extCount));
+    for (let i = count - 1; extSlots.size < extCount && i >= 0; i -= 1) extSlots.add(i);
+
+    const coreSelected = deterministicShuffle(
       distinct,
       `${seed}:${cpId ?? "ALL_CPS"}:${qlId ?? "ALL_QLS"}:${difficulty}`,
-    ).slice(0, count);
+    ).slice(0, count - extCount);
+    const extSelected = deterministicShuffle(
+      extPool,
+      `${seed}:ext:${cpId ?? "ALL_CPS"}:${difficulty}`,
+    ).slice(0, extCount);
+    let coreAt = 0;
+    let extAt = 0;
+    const selected: Array<(typeof coreSelected)[number] | (typeof extSelected)[number]> = [];
+    for (let i = 0; i < count; i += 1) {
+      selected.push(extSlots.has(i) ? extSelected[extAt++]! : coreSelected[coreAt++]!);
+    }
 
-    const questions = selected.map((question) => ({
+    const questions = selected.map((question) => "kind" in question
+      ? pgkExtensionPayload(question.questionId, language as "en" | "hi" | "pa")
+      : ({
       ...lifecycle,
       id: question.questionId,
       questionId: question.questionId,
@@ -657,7 +698,10 @@ export const knowledgeV1Pgk001QuestionStudioAdapterV1: QuestionStudioEngineAdapt
         qlId: qlId ?? null,
         seed,
         requestedCount: count,
-        candidateCount: candidates.length,
+        candidateCount: candidates.length + extPool.length,
+        extensionCandidateCount: extPool.length,
+        extensionQuestionCount: extCount,
+        frozenCoreModified: false,
         corpusQuestionCount: languageCorpus.length,
         englishFrozenQuestionCount: PGK_001_QUESTION_STUDIO_CORPUS_V1.length,
         multilingualReviewSurfaceCount:

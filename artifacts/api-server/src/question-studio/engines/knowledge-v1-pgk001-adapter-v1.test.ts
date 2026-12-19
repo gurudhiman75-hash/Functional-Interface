@@ -474,9 +474,11 @@ assert.equal(
 );
 
 const packagesWithMatching = knowledgeV1QuestionStudioAdapter.listPackages();
+// PGK-001 is a single package: the match-the-following questions are drawn from it, and the
+// legacy PGK-001-MTF-V1 id is accepted for generation but no longer listed.
 assert.equal(
   packagesWithMatching.some((p) => p.packageId === PGK_001_MATCH_FOLLOWING_PACKAGE_ID_V1),
-  true,
+  false,
 );
 assert.equal(
   new Set(packagesWithMatching.map((p) => p.packageId)).size,

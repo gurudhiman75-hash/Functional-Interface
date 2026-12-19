@@ -6,6 +6,7 @@ import {
   PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1 as pools,
   pgkConflictingIds, replayPgk001Question,
 } from "./knowledge-v1-pgk001-adapter-v1";
+import { pgkExtensionCandidates } from "./knowledge-v1-pgk001-extensions-v1";
 
 const request = { packageId: "PGK-001", count: 10, difficulty: "Medium" };
 test("fresh Punjab GK draws exclude saved IDs and identical stems even with the same shuffle", async () => {
@@ -19,7 +20,7 @@ test("fresh Punjab GK draws exclude saved IDs and identical stems even with the 
   const repeated = pools.en.find(q => pools.en.some(r => r.questionId !== q.questionId && r.stem === q.stem))!;
   assert.ok(pgkConflictingIds(new Set([repeated.questionId]), "en").length > 1);
   await assert.rejects(adapter.generate({ ...request,
-    pgkExcludedQuestionIds: new Set(pools.en.map(q => q.questionId)) }),
+    pgkExcludedQuestionIds: new Set([...pools.en.map(q => q.questionId), ...pgkExtensionCandidates("en").map(q => q.questionId)]) }),
     { code: "PGK_UNUSED_POOL_EXHAUSTED", statusCode: 422 });
 });
 

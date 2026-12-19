@@ -182,7 +182,8 @@ export const knowledgeV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
       ...knowledgeV1GeoLak001QuestionStudioAdapterV1.listPackages(),
       ...knowledgeV1GeoMtp001QuestionStudioAdapterV1.listPackages(),
       ...knowledgeV1Pgk001QuestionStudioAdapterV1.listPackages(),
-      ...knowledgeV1Pgk001MatchFollowingQuestionStudioAdapterV1.listPackages(),
+      // PGK-001 is a single package: match-the-following and syllabus-gap questions are drawn from it.
+      // The legacy PGK-001-MTF-V1 id is still accepted for generation but is no longer listed.
       ...knowledgeV1His001QuestionStudioAdapterV1.listPackages(),
       ...knowledgeV1Whi001QuestionStudioAdapterV1.listPackages(),
       ...knowledgeV1Whi002QuestionStudioAdapterV1.listPackages(),
