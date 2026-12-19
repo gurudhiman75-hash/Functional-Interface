@@ -324,10 +324,10 @@ const rowsByQl: Record<keyof typeof PGK_001_CP003_QL_NAMES, readonly Row[]> = {
   "PGK-001-QL-019": [
     {
       difficulty: "Medium",
-      stem: "Which of the following is NOT one of the landform classes shown in the Greater Mohali regional physiographic map?",
+      stem: "Which of the following is NOT one of the landform classes of the Greater Mohali region?",
       canonical: "Upland Plain",
       options: ["Upland Plain", "Shivalik Hills", "Piedmont Plain", "Old Alluvial Plain"],
-      explanation: "The Greater Mohali map shows Shivalik Hills, Piedmont Plain, Old Alluvial Plain and Recent Alluvial Plain. Upland Plain is used in the Patiala-Rajpura physiographic scheme.",
+      explanation: "The Greater Mohali region has Shivalik Hills, Piedmont Plain, Old Alluvial Plain and Recent Alluvial Plain. Upland Plain is used in the Patiala-Rajpura physiographic scheme.",
       factIds: ["gmr-landform-set", "rajpura-three-landforms"],
       sourceIds: [PGK_001_CP003_SOURCE_IDS.gmrRegionalPlan, PGK_001_CP003_SOURCE_IDS.rajpuraPlan],
     },
@@ -351,7 +351,7 @@ const rowsByQl: Record<keyof typeof PGK_001_CP003_QL_NAMES, readonly Row[]> = {
     },
     {
       difficulty: "Medium",
-      stem: "Among the Rajpura physiographic tracts, which lies lowest in the stated relief sequence?",
+      stem: "Among the Rajpura physiographic tracts, which lies lowest?",
       canonical: "Floodplain",
       options: ["Floodplain", "Upland Plain", "Choe-Infested Foothill Plain", "Shivalik crest"],
       explanation: "The floodplain is the lower surface in this sequence. The upland plain lies above it, while the choe-infested foothill plain is higher still.",
@@ -425,7 +425,7 @@ const rowsByQl: Record<keyof typeof PGK_001_CP003_QL_NAMES, readonly Row[]> = {
     },
     {
       difficulty: "Hard",
-      stem: "Which statement best summarizes Punjab's physical relief?",
+      stem: "Which statement best summarises Punjab's physical relief?",
       canonical: "Shivalik and foothill relief in the northeast grades into extensive alluvial plains toward lower elevations.",
       options: ["Shivalik and foothill relief in the northeast grades into extensive alluvial plains toward lower elevations.", "The entire state is a uniformly high plateau.", "Punjab is dominated by a coastal plain rising toward the southwest.", "The central plains are higher than the Shivalik foothills."],
       explanation: "Punjab rises toward the Shivalik side in the northeast and opens into broad alluvial plains. Elevation generally decreases toward the southwest.",
