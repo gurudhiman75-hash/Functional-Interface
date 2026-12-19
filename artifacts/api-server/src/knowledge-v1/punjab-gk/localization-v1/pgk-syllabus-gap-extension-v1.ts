@@ -17,7 +17,7 @@ export type PgkGapConceptV1 = Readonly<{
 export type PgkGapQuestionV1 = Readonly<{
   questionId: string;
   topic: PgkGapTopicV1;
-  topicId: string;
+  cpId: string;
   difficulty: PgkGapDifficultyV1;
   questionType: "Multiple Choice";
   locale: PgkGapLocaleV1;
@@ -39,16 +39,16 @@ const G = (
   pa: GapLocalizedV1,
 ): PgkGapConceptV1 => Object.freeze({ id, topic, difficulty, correctIndex, en, hi, pa });
 
-export const PGK_001_SYLLABUS_GAP_TOPIC_IDS_V1 = Object.freeze({
-  granth: "PGK-001-GAP-GRANTH",
-  sufi: "PGK-001-GAP-SUFI",
-  water: "PGK-001-GAP-WATER",
-  dialect: "PGK-001-GAP-DIALECT",
-  movements: "PGK-001-GAP-MOVEMENTS",
+/** Each gap topic belongs to an existing PGK-001 checkpoint, so CP selectors include it. */
+export const PGK_001_SYLLABUS_GAP_CP_BY_TOPIC_V1 = Object.freeze({
+  granth: "PGK-001-CP-012",
+  sufi: "PGK-001-CP-022",
+  water: "PGK-001-CP-004",
+  dialect: "PGK-001-CP-021",
+  movements: "PGK-001-CP-017",
 } as const satisfies Record<PgkGapTopicV1, string>);
 
-// Additive syllabus-gap extension for PGK-001, registered in Question Studio as package
-// PGK-001-GAP-V1. It does not touch the frozen 1,092-question core or the match-the-following
+// Additive syllabus-gap extension for PGK-001, part of the single PGK-001 Question Studio package. It does not touch the frozen 1,092-question core or the match-the-following
 // extension.
 export const PGK_001_SYLLABUS_GAP_CONCEPTS_V1: readonly PgkGapConceptV1[] = Object.freeze([
   G("PGK-001-GAP-001","granth","Medium",0,
@@ -151,7 +151,7 @@ export function generatePgkSyllabusGapReviewV1(locale: PgkGapLocaleV1): readonly
     return Object.freeze({
       questionId: `${c.id}-${locale.toUpperCase()}`,
       topic: c.topic,
-      topicId: PGK_001_SYLLABUS_GAP_TOPIC_IDS_V1[c.topic],
+      cpId: PGK_001_SYLLABUS_GAP_CP_BY_TOPIC_V1[c.topic],
       difficulty: c.difficulty,
       questionType: "Multiple Choice" as const,
       locale,

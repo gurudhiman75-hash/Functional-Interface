@@ -191,6 +191,64 @@ export function isPgk001MatchFollowingQuestionStudioRequestV1(
   );
 }
 
+export function pgk001MatchFollowingPayloadV1(
+  question: ReturnType<typeof generatePgkMatchFollowingReviewV1>[number],
+  language: PgkMatchingLocaleV1,
+  packageId: string = PGK_001_MATCH_FOLLOWING_PACKAGE_ID_V1,
+) {
+    const canonicalProblemId = question.questionId.replace(/-(EN|HI|PA)$/, "");
+    return {
+      ...lifecycle,
+      id: question.questionId,
+      questionId: question.questionId,
+      questionLanguageId: question.questionId,
+      packageId,
+      canonicalProblemId,
+      patternId: canonicalProblemId,
+      cpId: question.cpId,
+      sourceQlIds: [...question.sourceQlIds],
+      subject: "Static GK",
+      topic: "Punjab GK",
+      subtopic: "Match the Following",
+      questionType: "Match the Following",
+      language,
+      locale: localeFor(language),
+      stem: question.stem,
+      text: question.stem,
+      listI: [...question.listI],
+      listII: [...question.listII],
+      options: [...question.options],
+      correctIndex: question.correctIndex,
+      correct: question.correctIndex,
+      canonicalAnswer: question.canonicalAnswer,
+      answer: question.canonicalAnswer,
+      explanation: question.explanation,
+      difficulty: question.difficulty,
+      difficultyLabel: question.difficulty,
+      renderer: {
+        kind: "MATCH_LISTS",
+        listI: [...question.listI],
+        listII: [...question.listII],
+        answerCodeOptions: [...question.options],
+        textFallbackAvailable: true,
+      },
+      registrationStatus: "REGISTERED_PRODUCTION_READY",
+      registrationAuthorityId: PGK_001_MATCH_FOLLOWING_REGISTRATION_AUTHORITY_V1,
+      authoringReviewApproved: true,
+      formatReviewApproved: true,
+      questionStudioDiscoverable: true,
+      questionStudioGenerationEnabled: true,
+      reviewOnly: false,
+      runtimeRegistered: true,
+      readOnly: false,
+      additiveExtension: true,
+      frozenCoreQuestionCount: 1092,
+      frozenCoreModified: false,
+      revisionPolicy: PGK_001_MATCH_FOLLOWING_REVISION_POLICY_V1,
+      productionReleased: true,
+    };
+}
+
 export const knowledgeV1Pgk001MatchFollowingQuestionStudioAdapterV1:
   QuestionStudioEngineAdapter = {
     engineId: "knowledge-v1",
@@ -246,59 +304,7 @@ export const knowledgeV1Pgk001MatchFollowingQuestionStudioAdapterV1:
         `${seed}:en:${cpId ?? "ALL_CPS"}:${conceptId ?? "ALL_CONCEPTS"}:${difficulty}`,
       ).slice(0, count);
 
-      const questions = selected.map((question) => {
-        const canonicalProblemId = question.questionId.replace(/-(EN|HI|PA)$/, "");
-        return {
-          ...lifecycle,
-          id: question.questionId,
-          questionId: question.questionId,
-          questionLanguageId: question.questionId,
-          packageId: PGK_001_MATCH_FOLLOWING_PACKAGE_ID_V1,
-          canonicalProblemId,
-          patternId: canonicalProblemId,
-          cpId: question.cpId,
-          sourceQlIds: [...question.sourceQlIds],
-          subject: "Static GK",
-          topic: "Punjab GK",
-          subtopic: "Match the Following",
-          questionType: "Match the Following",
-          language,
-          locale: localeFor(language),
-          stem: question.stem,
-          text: question.stem,
-          listI: [...question.listI],
-          listII: [...question.listII],
-          options: [...question.options],
-          correctIndex: question.correctIndex,
-          correct: question.correctIndex,
-          canonicalAnswer: question.canonicalAnswer,
-          answer: question.canonicalAnswer,
-          explanation: question.explanation,
-          difficulty: question.difficulty,
-          difficultyLabel: question.difficulty,
-          renderer: {
-            kind: "MATCH_LISTS",
-            listI: [...question.listI],
-            listII: [...question.listII],
-            answerCodeOptions: [...question.options],
-            textFallbackAvailable: true,
-          },
-          registrationStatus: "REGISTERED_PRODUCTION_READY",
-          registrationAuthorityId: PGK_001_MATCH_FOLLOWING_REGISTRATION_AUTHORITY_V1,
-          authoringReviewApproved: true,
-          formatReviewApproved: true,
-          questionStudioDiscoverable: true,
-          questionStudioGenerationEnabled: true,
-          reviewOnly: false,
-          runtimeRegistered: true,
-          readOnly: false,
-          additiveExtension: true,
-          frozenCoreQuestionCount: 1092,
-          frozenCoreModified: false,
-          revisionPolicy: PGK_001_MATCH_FOLLOWING_REVISION_POLICY_V1,
-          productionReleased: true,
-        };
-      });
+      const questions = selected.map((question) => pgk001MatchFollowingPayloadV1(question, language));
 
       return {
         questions,

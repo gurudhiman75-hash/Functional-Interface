@@ -124,10 +124,6 @@ import {
   knowledgeV1Pgk001MatchFollowingQuestionStudioAdapterV1,
 } from "./knowledge-v1-pgk001-match-following-adapter-v1";
 import {
-  isPgk001SyllabusGapQuestionStudioRequestV1,
-  knowledgeV1Pgk001SyllabusGapQuestionStudioAdapterV1,
-} from "./knowledge-v1-pgk001-syllabus-gap-adapter-v1";
-import {
   isHis001QuestionStudioRequestV1,
   knowledgeV1His001QuestionStudioAdapterV1,
 } from "./knowledge-v1-his001-adapter-v1";
@@ -186,8 +182,8 @@ export const knowledgeV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
       ...knowledgeV1GeoLak001QuestionStudioAdapterV1.listPackages(),
       ...knowledgeV1GeoMtp001QuestionStudioAdapterV1.listPackages(),
       ...knowledgeV1Pgk001QuestionStudioAdapterV1.listPackages(),
-      ...knowledgeV1Pgk001MatchFollowingQuestionStudioAdapterV1.listPackages(),
-      ...knowledgeV1Pgk001SyllabusGapQuestionStudioAdapterV1.listPackages(),
+      // PGK-001 is a single package: match-the-following and syllabus-gap questions are drawn from it.
+      // The legacy PGK-001-MTF-V1 id is still accepted for generation but is no longer listed.
       ...knowledgeV1His001QuestionStudioAdapterV1.listPackages(),
       ...knowledgeV1Whi001QuestionStudioAdapterV1.listPackages(),
       ...knowledgeV1Whi002QuestionStudioAdapterV1.listPackages(),
@@ -267,9 +263,6 @@ export const knowledgeV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
     }
     if (isGeoMtp001QuestionStudioRequestV1(request)) {
       return knowledgeV1GeoMtp001QuestionStudioAdapterV1.generate(request);
-    }
-    if (isPgk001SyllabusGapQuestionStudioRequestV1(request)) {
-      return knowledgeV1Pgk001SyllabusGapQuestionStudioAdapterV1.generate(request);
     }
     if (isPgk001MatchFollowingQuestionStudioRequestV1(request)) {
       return knowledgeV1Pgk001MatchFollowingQuestionStudioAdapterV1.generate(request);
