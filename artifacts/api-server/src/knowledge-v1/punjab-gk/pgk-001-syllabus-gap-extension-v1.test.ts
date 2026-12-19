@@ -19,8 +19,8 @@ for (const rows of all) {
     assert.equal(new Set(q.options).size, 4, `${q.questionId} duplicate options`);
     assert.ok(q.correctIndex >= 0 && q.correctIndex < 4);
     assert.ok(q.stem.trim().length > 10 && q.explanation.trim().length > 10);
-    assert.equal(q.reviewOnly, true);
-    assert.equal(q.runtimeRegistered, false);
+    assert.equal(q.reviewOnly, false);
+    assert.equal(q.runtimeRegistered, true);
     if (q.locale !== "en") {
       assert.ok(!/[A-Za-z]/.test(`${q.stem} ${q.options.join(" ")} ${q.explanation}`), `${q.questionId} Latin leakage`);
     }

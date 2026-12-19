@@ -1,6 +1,8 @@
 # PGK-001 Syllabus Gap Extension V1
 
-Status: review-only, additive. Not registered at runtime. The frozen 1,092-question core and the match-the-following extension are untouched.
+Status: additive and registered in Question Studio as package `PGK-001-GAP-V1`, eligible for normal generation. The frozen 1,092-question core and the match-the-following extension are untouched.
+
+Generation: English, Hindi and Punjabi; Easy, Medium, Hard or Mixed; count 1 to 23 without repeats; deterministic per seed. Selectors: a concept id (`PGK-001-GAP-001`) or a topic id (`PGK-001-GAP-GRANTH`, `-SUFI`, `-WATER`, `-DIALECT`, `-MOVEMENTS`). Adapter: `question-studio/engines/knowledge-v1-pgk001-syllabus-gap-adapter-v1.ts`.
 
 Package: 23 multiple-choice concepts x 3 locales (en, hi, pa) = 69 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Test: `pgk-001-syllabus-gap-extension-v1.test.ts`.
 
@@ -24,7 +26,7 @@ Punjabi follows the PUN-001 policy (nuktas, ਉਹਨਾਂ forms, ’ਤੇ, �
 
 ## Facts to confirm before promotion
 
-Facts were checked against web sources, not the official PSSSB/PPSC syllabus PDFs, which could not be fetched. Needs a human reviewer before promotion: the Bhagat count (15), the Ahmadiyya first-gathering date (December 1891), and the Nirankari founder's name form (Baba Dyal Das).
+Facts were checked against web sources, not the official PSSSB/PPSC syllabus PDFs, which could not be fetched. Enabled for generation on the owner's instruction without a separate human review. Still worth a reviewer's check: the Bhagat count (15), the Ahmadiyya first-gathering date (December 1891), and the Nirankari founder's name form (Baba Dyal Das).
 
 ## Not covered
 

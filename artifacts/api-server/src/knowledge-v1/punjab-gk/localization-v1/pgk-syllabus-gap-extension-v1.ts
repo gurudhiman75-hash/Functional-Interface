@@ -17,6 +17,7 @@ export type PgkGapConceptV1 = Readonly<{
 export type PgkGapQuestionV1 = Readonly<{
   questionId: string;
   topic: PgkGapTopicV1;
+  topicId: string;
   difficulty: PgkGapDifficultyV1;
   questionType: "Multiple Choice";
   locale: PgkGapLocaleV1;
@@ -24,8 +25,8 @@ export type PgkGapQuestionV1 = Readonly<{
   options: readonly string[];
   correctIndex: number;
   explanation: string;
-  reviewOnly: true;
-  runtimeRegistered: false;
+  reviewOnly: false;
+  runtimeRegistered: true;
 }>;
 
 const G = (
@@ -38,8 +39,17 @@ const G = (
   pa: GapLocalizedV1,
 ): PgkGapConceptV1 => Object.freeze({ id, topic, difficulty, correctIndex, en, hi, pa });
 
-// Additive, review-only syllabus-gap extension for PGK-001. It does not touch the frozen
-// 1,092-question core or the match-the-following extension, and is not registered at runtime.
+export const PGK_001_SYLLABUS_GAP_TOPIC_IDS_V1 = Object.freeze({
+  granth: "PGK-001-GAP-GRANTH",
+  sufi: "PGK-001-GAP-SUFI",
+  water: "PGK-001-GAP-WATER",
+  dialect: "PGK-001-GAP-DIALECT",
+  movements: "PGK-001-GAP-MOVEMENTS",
+} as const satisfies Record<PgkGapTopicV1, string>);
+
+// Additive syllabus-gap extension for PGK-001, registered in Question Studio as package
+// PGK-001-GAP-V1. It does not touch the frozen 1,092-question core or the match-the-following
+// extension.
 export const PGK_001_SYLLABUS_GAP_CONCEPTS_V1: readonly PgkGapConceptV1[] = Object.freeze([
   G("PGK-001-GAP-001","granth","Medium",0,
     {stem:"Who acted as the scribe of the Adi Granth compiled under Guru Arjan Dev?",options:["Bhai Gurdas", "Baba Buddha", "Bhai Mani Singh", "Bhai Mardana"],explanation:"Guru Arjan Dev compiled the Adi Granth and Bhai Gurdas wrote it down as scribe. Baba Buddha became its first Granthi at Harmandir Sahib."},
@@ -141,6 +151,7 @@ export function generatePgkSyllabusGapReviewV1(locale: PgkGapLocaleV1): readonly
     return Object.freeze({
       questionId: `${c.id}-${locale.toUpperCase()}`,
       topic: c.topic,
+      topicId: PGK_001_SYLLABUS_GAP_TOPIC_IDS_V1[c.topic],
       difficulty: c.difficulty,
       questionType: "Multiple Choice" as const,
       locale,
@@ -148,8 +159,8 @@ export function generatePgkSyllabusGapReviewV1(locale: PgkGapLocaleV1): readonly
       options: Object.freeze([...x.options]),
       correctIndex: c.correctIndex,
       explanation: x.explanation,
-      reviewOnly: true as const,
-      runtimeRegistered: false as const,
+      reviewOnly: false as const,
+      runtimeRegistered: true as const,
     });
   }));
 }
