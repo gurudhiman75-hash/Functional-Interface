@@ -1,0 +1,54 @@
+import assert from "node:assert/strict";
+import {
+  PGK_001_SYLLABUS_GAP_CONCEPTS_V1,
+  generatePgkSyllabusGapReviewV1,
+} from "./localization-v1/pgk-syllabus-gap-extension-v1";
+
+const locales = ["en", "hi", "pa"] as const;
+const all = locales.map((l) => generatePgkSyllabusGapReviewV1(l));
+
+assert.equal(PGK_001_SYLLABUS_GAP_CONCEPTS_V1.length, 23);
+for (const rows of all) assert.equal(rows.length, 23);
+
+const ids = new Set<string>();
+for (const rows of all) {
+  for (const q of rows) {
+    assert.ok(!ids.has(q.questionId), `duplicate ${q.questionId}`);
+    ids.add(q.questionId);
+    assert.equal(q.options.length, 4);
+    assert.equal(new Set(q.options).size, 4, `${q.questionId} duplicate options`);
+    assert.ok(q.correctIndex >= 0 && q.correctIndex < 4);
+    assert.ok(q.stem.trim().length > 10 && q.explanation.trim().length > 10);
+    assert.equal(q.reviewOnly, true);
+    assert.equal(q.runtimeRegistered, false);
+    if (q.locale !== "en") {
+      assert.ok(!/[A-Za-z]/.test(`${q.stem} ${q.options.join(" ")} ${q.explanation}`), `${q.questionId} Latin leakage`);
+    }
+    if (q.locale === "pa") {
+      const t = `${q.stem} ${q.explanation}`;
+      assert.ok(!/ਬਿਆਨ|ਤੌਰ ਤੇ|ਹੇਠਾਂ ਦਿੱਤ/.test(t), `${q.questionId} Punjabi standard`);
+      assert.ok(!/[\u0A3C]\u0A3C/.test(t), `${q.questionId} double nukta`);
+      assert.ok(/[\u0A3E-\u0A4D]/.test(q.stem) && /\u0964$/.test(q.explanation.trim()), `${q.questionId} danda`);
+    }
+    if (q.locale === "hi") assert.ok(/\u0964$/.test(q.explanation.trim()), `${q.questionId} danda`);
+  }
+}
+
+// Cross-locale parity.
+for (let i = 0; i < 23; i += 1) {
+  const [e, h, p] = [all[0][i], all[1][i], all[2][i]];
+  assert.equal(h.correctIndex, e.correctIndex);
+  assert.equal(p.correctIndex, e.correctIndex);
+  assert.equal(h.difficulty, e.difficulty);
+  assert.equal(p.difficulty, e.difficulty);
+  const digits = (s: string) => (s.match(/\d+(?:,\d{3})*/g) ?? []).join("|");
+  assert.equal(digits(`${h.stem} ${h.options.join(" ")}`), digits(`${e.stem} ${e.options.join(" ")}`), `${e.questionId} digits hi`);
+  assert.equal(digits(`${p.stem} ${p.options.join(" ")}`), digits(`${e.stem} ${e.options.join(" ")}`), `${e.questionId} digits pa`);
+}
+
+// Correct-answer position is spread, not stuck on one slot.
+const pos = [0, 0, 0, 0];
+for (const q of all[0]) pos[q.correctIndex] += 1;
+assert.ok(Math.max(...pos) <= 10, `answer position skew ${pos.join(",")}`);
+
+console.log("PGK-001 syllabus gap extension: 23 concepts x 3 locales OK", pos.join(","));
