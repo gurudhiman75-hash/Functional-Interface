@@ -20,12 +20,12 @@ it("rejects ambiguous headers and malformed CSV", async () => {
 it("keeps incomplete rows and multilingual references", async () => {
   const rows = await parseFile(
     new File(
-      ["\uFEFFQuestion,Reference ID,Language,Answer\nQ,1,pa,C\n,1,hi,"],
+      ["\uFEFFQuestion,Reference ID,Language,Answer\nQ,1,pa,C\n\n,1,hi,"],
       "x.csv",
     ),
   );
   expect(rows).toEqual([
-    { question: "Q", ref: "1", language: "pa", answer: "C" },
-    { question: "", ref: "1", language: "hi", answer: "" },
+    { rowNo: 2, question: "Q", ref: "1", language: "pa", answer: "C" },
+    { rowNo: 4, question: "", ref: "1", language: "hi", answer: "" },
   ]);
 });

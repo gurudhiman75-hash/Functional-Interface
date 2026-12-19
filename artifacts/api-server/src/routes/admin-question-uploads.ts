@@ -30,11 +30,9 @@ function endpoint(run: RequestHandler): RequestHandler {
         return;
       }
       console.error("Question upload failed", e);
-      res
-        .status(500)
-        .json({
-          error: "Question upload failed. Refresh the queue before retrying.",
-        });
+      res.status(500).json({
+        error: "Question upload failed. Refresh the queue before retrying.",
+      });
     }
   };
 }
@@ -161,9 +159,16 @@ router.post(
         JSON.stringify(defaults ?? {}).length <= 4000,
         "Batch defaults are too long",
       );
-      const items = rows.map((r, i) =>
-        makeItem(normalize(r ?? {}, paths, defaults ?? {}), i + 2),
-      );
+      let last = 1;
+      const items = rows.map((r, i) => {
+        const rowNo = r?.rowNo ?? i + 2;
+        check(
+          Number.isInteger(rowNo) && rowNo > last && rowNo <= 2001,
+          "Invalid file row order",
+        );
+        last = rowNo;
+        return makeItem(normalize(r ?? {}, paths, defaults ?? {}), rowNo);
+      });
       validate(items, paths, await matches(tx, items));
       await persist(tx, b.id, items, actor);
       return { items, id: b.id, revision: 1 };

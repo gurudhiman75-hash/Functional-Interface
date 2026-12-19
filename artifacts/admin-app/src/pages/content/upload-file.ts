@@ -163,7 +163,11 @@ async function excel(buf: ArrayBuffer) {
               ? rich(cell)
               : v;
     }
-    if (row.some((v) => v.trim())) rows.push(row);
+    if (row.some((v) => v.trim())) {
+      const number = Number(r.getAttribute("r")) || rows.length + 1;
+      if (number > 2001) throw Error("Move the data to the first 2,001 rows");
+      rows[number - 1] = row;
+    }
     if (rows.length > 2001) throw Error("Split files larger than 2,000 rows");
   }
   return rows;
@@ -171,7 +175,15 @@ async function excel(buf: ArrayBuffer) {
 export async function parseFile(file: File) {
   if (!/\.(csv|xlsx)$/i.test(file.name) || file.size > 8 * 1024 * 1024)
     throw Error("Choose a CSV or XLSX up to 8 MB");
-  const buf = await file.arrayBuffer();
+  const buf =
+    typeof file.arrayBuffer === "function"
+      ? await file.arrayBuffer()
+      : await new Promise<ArrayBuffer>((resolve, reject) => {
+          const reader = new FileReader();
+          reader.onerror = () => reject(reader.error);
+          reader.onload = () => resolve(reader.result as ArrayBuffer);
+          reader.readAsArrayBuffer(file);
+        });
   const [header, ...rows] = /\.csv$/i.test(file.name)
     ? csv(decoder.decode(buf))
     : await excel(buf);
@@ -183,11 +195,18 @@ export async function parseFile(file: File) {
   const known = cols.filter(Boolean);
   if (!known.length || new Set(known).size !== known.length)
     throw Error("Use the template headers once each in the first row");
-  const result = rows
-    .filter((r) => r.some((v) => v.trim()))
-    .map((r) =>
-      Object.fromEntries(cols.flatMap((k, i) => (k ? [[k, r[i] ?? ""]] : []))),
-    );
+  const result = rows.flatMap((r, index) =>
+    r?.some((v) => v.trim())
+      ? [
+          {
+            ...Object.fromEntries(
+              cols.flatMap((k, i) => (k ? [[k, r[i] ?? ""]] : [])),
+            ),
+            rowNo: index + 2,
+          },
+        ]
+      : [],
+  );
   if (!result.length || result.length > 2000)
     throw Error("Choose a file containing 1–2,000 data rows");
   return result;
