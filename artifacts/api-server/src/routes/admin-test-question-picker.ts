@@ -17,6 +17,7 @@ router.use(authenticate);
  */
 router.get("/question-picker", requireAdminPermission("tests.read"), async (req, res) => {
   const f = normalizePickerQuery(req.query as Record<string, unknown>);
+  const requested = [req.query.languages].flat().join(",").toLowerCase().split(",").map(s => s.trim());
   const sql = sqlClient;
   try {
     const rows = await sql`
@@ -54,10 +55,13 @@ router.get("/question-picker", requireAdminPermission("tests.read"), async (req,
         FROM eligible e
         LEFT JOIN usage u ON u.question_version_id = e.id
         WHERE TRUE
+          ${requested.includes("en") ? sql`AND (e.answer_model->>'sourceType' IS DISTINCT FROM 'IMPORTED'
+            OR e.answer_model->>'sourceLanguage' = 'en')` : sql``}
           ${f.search ? sql`AND (e.stem ILIKE ${likePattern(f.search)} OR e.public_code ILIKE ${likePattern(f.search)})` : sql``}
           ${f.difficulties.length ? sql`AND lower(e.difficulty) = ANY(${f.difficulties}::text[])` : sql``}
           ${f.questionTypes.length ? sql`AND e.question_type = ANY(${f.questionTypes}::text[])` : sql``}
-          ${f.examVersionId ? sql`AND e.exam_version_id = ${f.examVersionId}::uuid` : sql``}
+          ${f.examVersionId ? sql`AND (e.exam_version_id = ${f.examVersionId}::uuid OR
+            (e.exam_version_id IS NULL AND e.answer_model->>'sourceType' = 'IMPORTED'))` : sql``}
           ${f.excludeVersionIds.length ? sql`AND NOT (e.id = ANY(${f.excludeVersionIds}::uuid[]))` : sql``}
           ${f.usage === "unused" ? sql`AND u.question_version_id IS NULL` : sql``}
           ${f.taxonomyNodeIds.length ? sql`AND EXISTS (
@@ -101,7 +105,7 @@ router.get("/question-picker", requireAdminPermission("tests.read"), async (req,
           WHERE l.question_version_id = f.id
         ), '[]'::json) AS taxonomy,
         ARRAY(
-          SELECT 'en' UNION
+          SELECT 'en' WHERE f.answer_model->>'sourceType' IS DISTINCT FROM 'IMPORTED' OR f.answer_model->>'sourceLanguage'='en' UNION
           SELECT DISTINCT lower(l.code)
           FROM content.question_translations qt
           JOIN catalog.languages l ON l.id = qt.language_id
@@ -180,7 +184,7 @@ router.get("/question-picker/info", requireAdminPermission("tests.read"), async 
             AND t.status <> 'archived'::test_status
             AND (${excludeTestId}::uuid IS NULL OR t.id <> ${excludeTestId}::uuid)) AS "usedInTests",
         ARRAY(
-          SELECT 'en' UNION
+          SELECT 'en' WHERE v.answer_model->>'sourceType' IS DISTINCT FROM 'IMPORTED' OR v.answer_model->>'sourceLanguage'='en' UNION
           SELECT DISTINCT lower(l.code)
           FROM content.question_translations qt
           JOIN catalog.languages l ON l.id = qt.language_id

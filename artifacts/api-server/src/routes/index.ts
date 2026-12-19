@@ -108,6 +108,7 @@ const adminQuestionBulkWorkflowRouter = lazyRouter(() => import("./admin-questio
 const adminQuestionLifecycleHardeningRouter = lazyRouter(() => import("./admin-question-lifecycle-hardening"));
 const adminQuestionTaxonomyHardeningRouter = lazyRouter(() => import("./admin-question-taxonomy-hardening"));
 const adminQuestionTaxonomyStudioSyncRouter = lazyRouter(() => import("./admin-question-taxonomy-studio-sync"));
+const adminUploadsRouter = lazyRouter(() => import("./admin-question-uploads"));
 const adminQuestionsRouter = lazyRouter(() => import("./admin-questions"));
 const adminStudentDirectoryResilientRouter = lazyRouter(() => import("./admin-student-directory-resilient"));
 const adminStudentDirectoryHardeningRouter = lazyRouter(() => import("./admin-student-directory-hardening"));
@@ -263,6 +264,7 @@ router.use("/admin/content-review", adminContentReviewRouter);
 router.use("/admin/question-studio", adminQuestionStudioCapabilitiesRouter);
 router.use("/admin/question-studio", adminQuestionStudioReviewPageRouter);
 router.use("/admin/question-studio", adminQuestionStudioRegistryRouter);
+router.use("/admin/question-uploads", adminUploadsRouter);
 router.use("/admin/questions", adminQuestionBulkWorkflowRouter);
 router.use("/admin/questions", adminQuestionLifecycleHardeningRouter);
 router.use("/admin/questions", adminQuestionTaxonomyHardeningRouter);

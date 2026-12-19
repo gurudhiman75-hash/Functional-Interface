@@ -24,6 +24,7 @@ export const NAV_GROUPS: NavGroup[] = [
   ] },
   { id: 'content', label: 'Content', items: [
     { label: 'Question Studio', path: '/content/questions/generate', icon: Sparkles, status: 'live', permission: 'content.generation.read', summary: 'Generate, inspect, revise, regenerate, approve and convert questions through immutable review workflows.' },
+    { label: 'Upload Queue', path: '/content/question-uploads', icon: FileJson, status: 'live', permission: 'content.questions.read', summary: 'Import spreadsheets, review issues and approve questions into the bank.' },
     { label: 'Notes Studio', path: '/content/notes-studio', icon: BookOpen, status: 'in_progress', permission: 'content.questions.read', summary: 'Author exam notes against the canonical learning-resource lifecycle while source ingestion, evidence synthesis and automated QA are added behind the same draft contract.', milestone: 'Source pack ingestion, evidence map, model synthesis, quality gates and localization.' },
     { label: 'Notes Studio v2', path: '/content/notes-studio-v2', icon: FileText, status: 'live', permission: 'content.questions.read', summary: 'Generate, reconcile, quality-check and publish independent English, Hindi and Punjabi study notes from the source-agnostic notes-gen-v1 fact graph.' },
     { label: 'Question Bank', path: '/content/questions', icon: FileQuestion, status: 'live', summary: 'Canonical question search, editing, lifecycle management and test-usage workspace.' },

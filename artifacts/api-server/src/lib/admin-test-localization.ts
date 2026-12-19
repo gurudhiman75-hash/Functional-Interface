@@ -54,7 +54,11 @@ export async function evaluateTestLocalizationReadiness(input: {
       (SELECT COUNT(*)::int FROM assessment.test_sections
         WHERE test_version_id = ${input.testVersionId}::uuid) AS "sectionCount",
       (SELECT COUNT(*)::int FROM assessment.test_questions
-        WHERE test_version_id = ${input.testVersionId}::uuid) AS "questionCount"
+        WHERE test_version_id = ${input.testVersionId}::uuid) AS "questionCount",
+      (SELECT COUNT(*)::int FROM assessment.test_questions tq
+        JOIN content.question_versions v ON v.id=tq.question_version_id
+        WHERE tq.test_version_id=${input.testVersionId}::uuid AND v.answer_model->>'sourceType'='IMPORTED'
+          AND v.answer_model->>'sourceLanguage' IS DISTINCT FROM 'en') AS "missingEnglish"
   `;
   const sectionCount = Number(countRows[0]?.sectionCount ?? 0);
   const questionCount = Number(countRows[0]?.questionCount ?? 0);
@@ -72,6 +76,8 @@ export async function evaluateTestLocalizationReadiness(input: {
     }
 
     if (sourceLanguage) {
+      const missing = Number(countRows[0]?.missingEnglish ?? 0);
+      if (missing) issues.push({ code: "QUESTION_TRANSLATION_MISSING", languageCode, message: `${missing} uploaded questions lack English text.` });
       languages.push({
         languageCode,
         sourceLanguage,
@@ -80,8 +86,8 @@ export async function evaluateTestLocalizationReadiness(input: {
         sectionCount,
         translatedSectionCount: sectionCount,
         questionCount,
-        approvedQuestionCount: questionCount,
-        complete: allowedForExam,
+        approvedQuestionCount: questionCount - missing,
+        complete: allowedForExam && !missing,
       });
       continue;
     }

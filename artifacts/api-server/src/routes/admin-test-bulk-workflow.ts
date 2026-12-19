@@ -1,3 +1,4 @@
+import { missingUploadLanguages } from "../lib/upload-languages";
 import { randomUUID } from "node:crypto";
 import { Router } from "express";
 
@@ -81,6 +82,8 @@ async function validateStoredTest(
 ): Promise<void> {
   const rows = await tx`
     SELECT
+      v.settings,
+      ARRAY(SELECT tq.question_version_id::text FROM assessment.test_questions tq WHERE tq.test_version_id=v.id) AS "questionIds",
       length(trim(v.title)) > 0 AS "hasTitle",
       v.duration_seconds > 0 AS "hasDuration",
       v.total_marks > 0 AS "hasMarks",
@@ -122,6 +125,9 @@ async function validateStoredTest(
   }
 
   const issues: string[] = [];
+  for (const missing of await missingUploadLanguages(tx, row.settings, row.questionIds)) {
+    issues.push(`Uploaded version ${missing.id} is unavailable in ${missing.language}`);
+  }
   if (!row.hasTitle) issues.push("title is missing");
   if (!row.hasDuration) issues.push("duration must be greater than zero");
   if (!row.hasMarks) issues.push("total marks must be greater than zero");

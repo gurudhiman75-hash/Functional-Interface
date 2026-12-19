@@ -1,0 +1,88 @@
+.qupload {
+  font-size: 14px;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.qupload section,
+.qupload button,
+.qupload select,
+.qupload textarea,
+.qupload input:not([type="checkbox"]) {
+  background: hsl(var(--card));
+  border: 1px solid hsl(var(--border));
+  border-radius: 9px;
+  padding: 9px 12px;
+  color: inherit;
+  max-width: 100%;
+}
+.qupload section {
+  padding: 18px;
+  border-radius: 14px;
+}
+.qupload h2 {
+  font-size: 17px;
+  font-weight: 600;
+}
+.qupload p:not([role]) {
+  color: hsl(var(--muted-foreground));
+  font-size: 12px;
+  margin: 4px 0;
+}
+.qupload button,
+.qupload a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 550;
+}
+.qupload a {
+  color: #0d9488;
+}
+.qupload button:hover,
+.qupload button[aria-pressed="true"] {
+  border-color: #0d9488;
+  box-shadow: 0 0 0 1px #0d9488;
+}
+.qupload button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.qupload .primary {
+  background: #0f766e;
+  color: white;
+  border-color: #0f766e;
+}
+.qupload .stat {
+  flex-direction: column;
+  align-items: start;
+  padding: 14px;
+}
+.qupload b {
+  font-size: 23px;
+}
+.qupload th,
+.qupload td {
+  padding: 12px 8px;
+  vertical-align: top;
+  border-bottom: 1px solid hsl(var(--border));
+}
+.qupload .badge {
+  border-radius: 20px;
+  padding: 3px 9px;
+  font-size: 12px;
+  background: #dbeafe;
+  color: #1e40af;
+}
+.qupload .ready {
+  background: #d1fae5;
+  color: #065f46;
+}
+.qupload .invalid {
+  background: #fee2e2;
+  color: #991b1b;
+}
+.qupload .duplicate {
+  background: #fef3c7;
+  color: #92400e;
+}
