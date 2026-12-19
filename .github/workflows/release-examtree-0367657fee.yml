@@ -1,0 +1,76 @@
+name: Release ExamTree API 0367657fee
+on:
+  push:
+    branches: ['release/examtree-api-0367657fee']
+permissions:
+  contents: read
+  id-token: write
+concurrency: examtree-api-production
+jobs:
+  release:
+    if: github.event.before == '0367657fee93bd3d4b189fda707f2bb2f3f9cf93' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      SHA: 0367657fee93bd3d4b189fda707f2bb2f3f9cf93
+      SERVICE: examtree-api
+      CLOUDSDK_CORE_PROJECT: sarbedutech
+      CLOUDSDK_RUN_REGION: asia-south1
+      TAG: release-0367657fee
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: New-main
+          path: source
+          persist-credentials: false
+      - working-directory: source
+        run: test "$(git rev-parse HEAD)" = "$SHA"
+      - uses: google-github-actions/auth@v3
+        with:
+          project_id: sarbedutech
+          workload_identity_provider: projects/1083299267005/locations/global/workloadIdentityPools/examtree-codex-pool/providers/github-actions
+          service_account: examtree-codex-deploy@sarbedutech.iam.gserviceaccount.com
+      - uses: google-github-actions/setup-gcloud@v2
+      - name: Check service and build reviewed source
+        working-directory: source
+        run: |
+          set -euo pipefail
+          gcloud run services describe "$SERVICE" --format='json(status.traffic,status.latestCreatedRevisionName,metadata.generation)' > "$RUNNER_TEMP/before"
+          jq -e '([.status.traffic[]|select(.percent==100)]|length)==1 and ([.status.traffic[]|select(.tag=="admin-candidate")]|length)==1' "$RUNNER_TEMP/before"
+          IMAGE="asia-south1-docker.pkg.dev/sarbedutech/examtree-workers/examtree-api:$SHA"
+          gcloud builds submit . --region=asia-south1 --config=cloudbuild.examtree-cloudrun-api.yaml --ignore-file=Dockerfile.question-studio-worker.dockerignore --substitutions="_IMAGE=$IMAGE"
+          echo "IMAGE=$IMAGE" >> "$GITHUB_ENV"
+      - uses: google-github-actions/auth@v3
+        with:
+          project_id: sarbedutech
+          workload_identity_provider: projects/1083299267005/locations/global/workloadIdentityPools/examtree-codex-pool/providers/github-actions
+          service_account: examtree-codex-deploy@sarbedutech.iam.gserviceaccount.com
+      - name: Check new revision and promote
+        run: |
+          set -euo pipefail
+          snapshot() { gcloud run services describe "$SERVICE" --format='json(status.traffic,status.latestCreatedRevisionName,metadata.generation)'; }
+          snapshot > current.json
+          cmp "$RUNNER_TEMP/before" current.json
+          old=$(jq -er '.status.traffic[]|select(.percent==100)|.revisionName' current.json)
+          admin=$(jq -er '.status.traffic[]|select(.tag=="admin-candidate")|.revisionName' current.json)
+          gcloud run deploy "$SERVICE" --image="$IMAGE" --no-traffic --tag="$TAG" --revision-suffix="$TAG" --quiet
+          snapshot > candidate.json
+          url=$(jq -er --arg tag "$TAG" '.status.traffic[]|select(.tag==$tag)|.url' candidate.json)
+          rev="$SERVICE-$TAG"
+          test "$(jq -r '.status.latestCreatedRevisionName' candidate.json)" = "$rev"
+          check() {
+            curl --fail --retry 3 --max-time 60 -sS "$1/health" >/dev/null || return 1
+            curl --fail --retry 2 --max-time 60 -sS "$1/api/commerce/products" | jq -e 'type=="array" or type=="object"' >/dev/null || return 1
+            code=$(curl -sS --max-time 45 -o /dev/null -w "%{http_code}" "$1/api/admin/question-uploads") || return 1
+            [[ "$code" = 401 || "$code" = 403 ]]
+          }
+          check "$url"
+          snapshot > unchanged.json
+          cmp candidate.json unchanged.json
+          gcloud run services update-traffic "$SERVICE" --to-revisions="$rev=100" --update-tags="admin-candidate=$rev" --quiet
+          snapshot > final.json
+          if ! jq -e --arg r "$rev" 'any(.status.traffic[];.revisionName==$r and .percent==100) and any(.status.traffic[];.revisionName==$r and .tag=="admin-candidate")' final.json || ! check https://examtree-api-ttnfjefqka-el.a.run.app || ! check https://admin-candidate---examtree-api-ttnfjefqka-el.a.run.app; then
+            gcloud run services update-traffic "$SERVICE" --to-revisions="$old=100" --update-tags="admin-candidate=$admin" --quiet
+            exit 1
+          fi
+          jq '.status.traffic[]|select(.percent==100 or .tag=="admin-candidate")' final.json
