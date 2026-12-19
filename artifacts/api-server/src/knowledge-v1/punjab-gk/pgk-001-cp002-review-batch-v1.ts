@@ -387,7 +387,7 @@ const rowsByQl: Record<keyof typeof PGK_001_CP002_QL_NAMES, readonly Row[]> = {
   "PGK-001-QL-013": [
     {
       difficulty: "Hard",
-      stem: "Consider the statements: I. Punjab at a Glance 2022 records 23 districts. II. The same snapshot records 5 administrative divisions. III. Malerkotla is included in Punjab's 23-district roster. Which are correct?",
+      stem: "Consider the following statements: I. Punjab at a Glance 2022 records 23 districts. II. The same snapshot records 5 administrative divisions. III. Malerkotla is included in Punjab's 23-district roster. Which of the statements given above are correct?",
       canonical: "All three",
       options: ["I and II only", "II and III only", "I and III only", "All three"],
       factIds: ["admin-snapshot-2022", "malerkotla"],
@@ -396,7 +396,7 @@ const rowsByQl: Record<keyof typeof PGK_001_CP002_QL_NAMES, readonly Row[]> = {
     },
     {
       difficulty: "Hard",
-      stem: "Consider the following pairs:\nI. Malerkotla — Sangrur\nII. Pathankot — Gurdaspur\nIII. Tarn Taran — Gurdaspur\nWhich of the above are correctly matched?",
+      stem: "Consider the following pairs:\nI. Malerkotla — Sangrur\nII. Pathankot — Gurdaspur\nIII. Tarn Taran — Gurdaspur\nWhich of the pairs given above are correctly matched?",
       canonical: "I and II only",
       options: ["II and III only", "All three", "I and III only", "I and II only"],
       factIds: ["malerkotla-2021", "pathankot-2011", "tarn-taran-2006"],
@@ -405,7 +405,7 @@ const rowsByQl: Record<keyof typeof PGK_001_CP002_QL_NAMES, readonly Row[]> = {
     },
     {
       difficulty: "Hard",
-      stem: "Consider the statements: I. Mohali is the headquarters of Sahibzada Ajit Singh Nagar. II. Nawanshahr is the headquarters of Shaheed Bhagat Singh Nagar. III. Ropar is another name used for Rupnagar. Which are correct?",
+      stem: "Consider the following statements: I. Mohali is the headquarters of Sahibzada Ajit Singh Nagar. II. Nawanshahr is the headquarters of Shaheed Bhagat Singh Nagar. III. Ropar is another name used for Rupnagar. Which of the statements given above are correct?",
       canonical: "All three",
       options: ["I only", "I and II only", "II and III only", "All three"],
       factIds: ["sas-nagar", "sbs-nagar", "rupnagar"],
@@ -414,7 +414,7 @@ const rowsByQl: Record<keyof typeof PGK_001_CP002_QL_NAMES, readonly Row[]> = {
     },
     {
       difficulty: "Hard",
-      stem: "Consider the following pairs:\nI. Bathinda — Patiala Division\nII. Ludhiana — Patiala Division\nIII. Moga — Ferozepur Division\nWhich of the above are correctly matched?",
+      stem: "Consider the following pairs:\nI. Bathinda — Patiala Division\nII. Ludhiana — Patiala Division\nIII. Moga — Ferozepur Division\nWhich of the pairs given above are correctly matched?",
       canonical: "II and III only",
       options: ["All three", "I and III only", "I and II only", "II and III only"],
       factIds: ["bathinda", "ludhiana", "moga"],
@@ -432,7 +432,7 @@ const rowsByQl: Record<keyof typeof PGK_001_CP002_QL_NAMES, readonly Row[]> = {
     },
     {
       difficulty: "Hard",
-      stem: "Consider the following statements about Sahibzada Ajit Singh Nagar district:\nI. It was formed in 2006.\nII. Its headquarters is Nawanshahr.\nIII. It is part of Rupnagar Division.\nWhich of the above are correct?",
+      stem: "Consider the following statements about Sahibzada Ajit Singh Nagar district:\nI. It was formed in 2006.\nII. Its headquarters is Nawanshahr.\nIII. It is part of Rupnagar Division.\nWhich of the statements given above are correct?",
       canonical: "I and III only",
       options: ["II and III only", "I and II only", "All three", "I and III only"],
       factIds: ["sas-nagar-2006", "sas-nagar"],

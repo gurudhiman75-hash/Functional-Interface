@@ -77,7 +77,7 @@ const rowsByQl: Record<keyof typeof PGK_001_CP004_QL_NAMES, readonly Row[]> = {
     },
     {
       difficulty: "Medium",
-      stem: "Which two rivers complete the traditional list of Punjab’s five rivers along with the Ravi, Beas and Sutlej?",
+      stem: "Which two rivers complete the traditional list of Punjab's five rivers along with the Ravi, Beas and Sutlej?",
       canonical: "Chenab and Jhelum",
       options: ["Chenab and Jhelum", "Chenab and Ghaggar", "Yamuna and Jhelum", "Yamuna and Ghaggar"],
       explanation: "The five rivers of historical Punjab were the Ravi, Beas, Sutlej, Chenab and Jhelum. Cross out the three named in the question to find the missing pair.",
