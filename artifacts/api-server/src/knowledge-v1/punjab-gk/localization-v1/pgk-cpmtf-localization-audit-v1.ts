@@ -72,7 +72,7 @@ function auditNative(locale: "hi"|"pa", q: ReturnType<typeof generatePgkMatchFol
     assert(!/[\u0A00-\u0A7F]/u.test(text), `${q.questionId}: Gurmukhi leakage`);
   } else {
     assert(/[\u0A00-\u0A7F]/u.test(text), `${q.questionId}: Gurmukhi missing`);
-    assert(!/[\u0900-\u097F]/u.test(text), `${q.questionId}: Devanagari leakage`);
+    assert(!/[\u0900-\u097F]/u.test(text.replace(/[।॥]/g, "")), `${q.questionId}: Devanagari leakage`);
   }
 }
 
