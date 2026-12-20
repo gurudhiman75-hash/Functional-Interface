@@ -1,10 +1,10 @@
 # PGK-001 Syllabus Gap Extension V1
 
-Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 935 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
+Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 983 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
 
 How they are drawn: for a chapter-wide or CP-level request, each slot is filled from the extension pool with probability equal to its share of the pool, and the core selection for a given seed is unchanged. A question-line (QL) selector stays core-only. Gap questions belong to real checkpoints (Adi Granth CP-012, Sufi CP-022, water CP-004, dialects CP-021, movements CP-017, press CP-022, Gurus CP-012, Banda Singh CP-013, treaties and Anglo-Sikh wars CP-016, British Punjab CP-017, Partition and post-independence history CP-018, patronage and Sikh Empire CP-015, crops and Green Revolution CP-008, district history CP-002, chief ministers and governors CP-019, frontier history CP-017, memorials CP-026, crafts CP-023, wetlands CP-007, energy CP-009, eighteenth-century Sikh history CP-014, literature CP-022, life events, social customs and mixed review CP-023, festivals and fairs CP-024, ancient history CP-010, medieval history and Bhakti CP-011, Sikh teachings CP-012), so CP selectors include them. The legacy `PGK-001-MTF-V1` id is still accepted for generation but is no longer listed.
 
-Package: 935 multiple-choice concepts x 3 locales (en, hi, pa) = 2,805 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
+Package: 983 multiple-choice concepts x 3 locales (en, hi, pa) = 2,949 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
 
 ## Why
 
@@ -269,3 +269,18 @@ These 48 CP-011 questions bring PGK-001 to 2,051 concepts per language (1,092 co
 | 930–935 | 6 | Statements, branches, chronology, succession and matching |
 
 Punjabi terminology was standardized in GAP-007, 008, 854, 862, 863, 864, 866, 867, 868 and 874. The order is ਸੁਹਰਾਵਰਦੀ and the Baghdad teacher is ਸ਼ਹਾਬੁੱਦੀਨ ਉਮਰ ਸੁਹਰਾਵਰਦੀ. No earlier answer position or ID changed.
+
+## GAP-936 through GAP-983
+
+The 48 additions bring the chapter to 2,099 concepts per language. Each row has four choices and a localized explanation. The earlier IDs and answer keys are unchanged.
+
+| IDs | CP | Coverage and references |
+| --- | --- | --- |
+| 936–941 | 023 | [Jhumar and its rhythms](https://punjabipedia.org/topic.aspx?txt=ਝੁੰਮਰ), [Sammi](https://punjabipedia.org/topic.aspx?txt=ਲੋਕ+ਨਾਚ), [Luddi](https://punjabipedia.org/topic.aspx?txt=ਲੁੱਡੀ), [Malwai Giddha](https://sifa.in/our-courses/), [Dhamal](https://punjabipedia.org/topic.aspx?txt=ਧਮਾਲ) |
+| 942–948 | 023 | [A. Biswas, Indian Costumes, Kunran inventory](https://www.cuttersguide.com/pdf/References/Indian%20Costumes%20by%20Biswas%2C%20A%20%28Arabinda%29%2C%201925.pdf#page=116), [ornaments in folk songs](https://punjabipedia.org/topic.aspx?txt=ਸੁਹਾਗ) |
+| 949–955 | 023 | [CEPT University, Punjabi household objects](https://artsandculture.google.com/story/cQWh2Xik0ZEXKw), [chhaj](https://artsandculture.google.com/asset/chhaj-winnower/5AHVwkGz-Md0ag), [innu](https://punjabipedia.org/topic.aspx?txt=ਇੰਨੂੰ), [chati](https://punjabipedia.org/topic.aspx?txt=ਚਾਟੀ) |
+| 956–958 | 023 | [Jhagga](https://punjabipedia.org/topic.aspx?txt=ਝੱਗਾ), [sutthan](https://punjabipedia.org/topic.aspx?txt=ਸਲਵਾਰ), [ghagra](https://punjabipedia.org/topic.aspx?txt=ਘਗਰਾ) |
+| 959–963 | 023 | [Phulkari of Punjab, techniques and types](https://www.jvwu.ac.in/Phulakari%20of%20Punjab.pdf), [Darshan Dwar](https://artsandculture.google.com/asset/phulkari-chaddar-shawl/SgG2y32QY0Ob_Q) |
+| 964–967 | 003 | [Hoshiarpur district](https://hoshiarpur.nic.in/about-district/), [Pathankot regional setting](https://www.puda.punjab.gov.in/sites/default/files/pathankot_report.pdf#page=10), [Sandal Bar](https://punjabipedia.org/topic.aspx?txt=ਝੁੰਮਰ) |
+| 968–973 | 007 | Ramsar profiles for [Keshopur-Miani](https://rsis.ramsar.org/RISapp/files/RISrep/IN2414RIS_2002_en.pdf) and [Beas Conservation Reserve](https://rsis.ramsar.org/ris/2408) |
+| 974–983 | 022 | [Sahitya Akademi, Punjabi award list](https://sahitya-akademi.gov.in/awards/akademi%20samman_suchi.jsp), genres, authors, works and award chronology |
