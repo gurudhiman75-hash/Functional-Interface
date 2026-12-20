@@ -465,11 +465,12 @@
 .ca-rail .ca-quiz-panel::before, .ca-rail .ca-quiz-panel::after { content: ""; position: absolute; z-index: -1; border-radius: 50%; pointer-events: none; }
 .ca-rail .ca-quiz-panel::before { width: 220px; height: 220px; right: -80px; top: -100px; background: radial-gradient(circle, rgba(255, 255, 255, .24), transparent 68%); }
 .ca-rail .ca-quiz-panel::after { width: 170px; height: 170px; left: -50px; bottom: -90px; background: radial-gradient(circle, rgba(255, 190, 90, .30), transparent 70%); }
-.ca-quiz-copy { gap: 18px; }
-.ca-rail .ca-quiz-panel h2 { margin: 0; color: #fff; font-size: 24px; letter-spacing: -.02em; }
-.ca-rail .ca-quiz-panel .ca-quiz-copy p { margin: 6px 0 12px; color: rgba(255, 255, 255, .88); font-size: 15px; }
-.ca-rail .ca-quiz-panel .ca-quiz-copy strong { display: inline-block; padding: 5px 12px; border-radius: 999px; background: rgba(255, 255, 255, .18); color: #fff; font-size: 13px; font-weight: 700; }
-.ca-rail .ca-quiz-panel .ca-paper { flex-basis: 64px; margin-inline-end: 14px; filter: drop-shadow(0 10px 14px rgba(20, 10, 90, .35)); }
+.ca-rail .ca-quiz-panel .ca-quiz-copy { display: flex; flex-direction: column; align-items: flex-start; gap: 0; padding-inline-end: 84px; min-height: 96px; }
+.ca-rail .ca-quiz-panel .ca-quiz-copy > div:not(.ca-paper) { display: flex; flex-direction: column; align-items: flex-start; }
+.ca-rail .ca-quiz-panel h2 { order: 1; margin: 0; padding: 5px 11px; border-radius: 999px; background: rgba(255, 255, 255, .18); color: #fff; font-size: 12px; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; }
+.ca-rail .ca-quiz-panel .ca-quiz-copy strong { order: 2; display: block; margin-top: 14px; padding: 0; background: none; color: #fff; font-size: 24px; line-height: 1.2; font-weight: 800; letter-spacing: -.02em; }
+.ca-rail .ca-quiz-panel .ca-quiz-copy p { order: 3; margin: 6px 0 0; color: rgba(255, 255, 255, .86); font-size: 14.5px; line-height: 1.45; }
+.ca-rail .ca-quiz-panel .ca-paper { position: absolute; inset-inline-end: 22px; top: 22px; flex: none; width: 62px; transform: rotate(10deg) scale(1.1); transform-origin: top right; filter: drop-shadow(0 10px 14px rgba(20, 10, 90, .35)); }
 .ca-rail .ca-quiz-panel .ca-primary {
   margin-top: 20px; min-height: 50px; border-radius: 14px; background: #fff; color: #3b2fc4; font-weight: 800;
   box-shadow: 0 8px 18px rgba(20, 10, 90, .25);
