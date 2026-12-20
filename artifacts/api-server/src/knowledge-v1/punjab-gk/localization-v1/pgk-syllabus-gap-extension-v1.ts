@@ -1889,6 +1889,306 @@ export const PGK_001_SYLLABUS_GAP_CONCEPTS_V1: readonly PgkGapConceptV1[] = Obje
     {"stem":"In which year did Bhai Santokh Singh complete Gur Pratap Suraj Granth?","options":["1843","1823","1833","1853"],"explanation":"The work, a verse history in Braj, was completed in 1843."},
     {"stem":"भाई संतोख सिंह ने गुर प्रताप सूरज ग्रंथ किस वर्ष पूरा किया?","options":["1843","1823","1833","1853"],"explanation":"ब्रजभाषा में लिखा गया यह ऐतिहासिक काव्य 1843 में पूरा हुआ।"},
     {"stem":"ਭਾਈ ਸੰਤੋਖ ਸਿੰਘ ਨੇ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰੰਥ ਕਿਹੜੇ ਸਾਲ ਪੂਰਾ ਕੀਤਾ?","options":["1843","1823","1833","1853"],"explanation":"ਬ੍ਰਜ ਭਾਸ਼ਾ ਵਿੱਚ ਲਿਖਿਆ ਇਹ ਇਤਿਹਾਸਕ ਕਾਵਿ 1843 ਵਿੱਚ ਪੂਰਾ ਹੋਇਆ।"}),
+  // https://www.thesikhencyclopedia.com/muslims-rulers-and-sufi-saints/rai-bular/
+  G("PGK-001-GAP-368","gurus","Medium",0,
+    {"stem":"Who was the local chief of Rai Bhoi di Talwandi when Guru Nanak was born?","options":["Rai Bular","Daulat Khan Lodi","Malik Bhago","Bhai Jai Ram"],"explanation":"Rai Bular of the Bhatti clan was the chief of Talwandi in 1469."},
+    {"stem":"गुरु नानक देव जी के जन्म के समय राय भोए दी तलवंडी का मुखिया कौन था?","options":["राय बुलार","दौलत ख़ान लोदी","मलिक भागो","भाई जय राम जी"],"explanation":"1469 में भट्टी वंश के राय बुलार तलवंडी के मुखिया थे।"},
+    {"stem":"ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੇ ਜਨਮ ਵੇਲੇ ਰਾਇ ਭੋਇ ਦੀ ਤਲਵੰਡੀ ਦਾ ਮੁਖੀ ਕੌਣ ਸੀ?","options":["ਰਾਇ ਬੁਲਾਰ","ਦੌਲਤ ਖ਼ਾਨ ਲੋਧੀ","ਮਲਿਕ ਭਾਗੋ","ਭਾਈ ਜੈ ਰਾਮ ਜੀ"],"explanation":"1469 ਵਿੱਚ ਭੱਟੀ ਖ਼ਾਨਦਾਨ ਦੇ ਰਾਇ ਬੁਲਾਰ ਤਲਵੰਡੀ ਦੇ ਮੁਖੀ ਸਨ।"}),
+  // https://www.thesikhencyclopedia.com/famous-sikh-personalities/lalo-bhai/
+  G("PGK-001-GAP-369","gurus","Easy",1,
+    {"stem":"According to the Janamsakhis, what was the occupation of Bhai Lalo, who hosted Guru Nanak at Saidpur?","options":["Weaver","Carpenter","Potter","Blacksmith"],"explanation":"Bhai Lalo earned his living by working with wood."},
+    {"stem":"जनमसाखियों के अनुसार सैदपुर में गुरु नानक देव जी को अपने घर ठहराने वाले भाई लालो जी का पेशा क्या था?","options":["बुनकर","बढ़ई","कुम्हार","लोहार"],"explanation":"भाई लालो जी लकड़ी का काम करके आजीविका कमाते थे।"},
+    {"stem":"ਜਨਮਸਾਖੀਆਂ ਅਨੁਸਾਰ ਸੈਦਪੁਰ ਵਿੱਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਨੂੰ ਆਪਣੇ ਘਰ ਠਹਿਰਾਉਣ ਵਾਲੇ ਭਾਈ ਲਾਲੋ ਜੀ ਕੀ ਕੰਮ ਕਰਦੇ ਸਨ?","options":["ਜੁਲਾਹਾ","ਤਰਖਾਣ","ਘੁਮਿਆਰ","ਲੁਹਾਰ"],"explanation":"ਭਾਈ ਲਾਲੋ ਜੀ ਲੱਕੜ ਦਾ ਕੰਮ ਕਰ ਕੇ ਰੋਜ਼ੀ ਕਮਾਉਂਦੇ ਸਨ।"}),
+  // https://www.thesikhencyclopedia.com/hindu-bhagats-and-poets-and-punjabi-officials/bhago-malik/
+  G("PGK-001-GAP-370","gurus","Easy",3,
+    {"stem":"In the sakhi about honest earnings, whose feast did Guru Nanak decline while staying with Bhai Lalo?","options":["Rai Bular","Daulat Khan Lodi","Bhai Mool Chand","Malik Bhago"],"explanation":"The sakhi contrasts Malik Bhago’s feast with the bread Bhai Lalo earned through his own labour."},
+    {"stem":"ईमानदारी की कमाई वाली साखी में गुरु नानक देव जी ने भाई लालो जी के घर ठहरते समय किसका भोज अस्वीकार किया था?","options":["राय बुलार","दौलत ख़ान लोदी","भाई मूल चंद जी","मलिक भागो"],"explanation":"इस साखी में मलिक भागो के भोज की तुलना भाई लालो जी की मेहनत की रोटी से की गई है।"},
+    {"stem":"ਹੱਕ ਦੀ ਕਮਾਈ ਵਾਲੀ ਸਾਖੀ ਵਿੱਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਨੇ ਭਾਈ ਲਾਲੋ ਜੀ ਦੇ ਘਰ ਠਹਿਰਿਆਂ ਕਿਸ ਦਾ ਭੋਜਨ ਛਕਣ ਤੋਂ ਇਨਕਾਰ ਕੀਤਾ ਸੀ?","options":["ਰਾਇ ਬੁਲਾਰ","ਦੌਲਤ ਖ਼ਾਨ ਲੋਧੀ","ਭਾਈ ਮੂਲ ਚੰਦ ਜੀ","ਮਲਿਕ ਭਾਗੋ"],"explanation":"ਇਸ ਸਾਖੀ ਵਿੱਚ ਮਲਿਕ ਭਾਗੋ ਦੇ ਪਕਵਾਨਾਂ ਤੇ ਭਾਈ ਲਾਲੋ ਜੀ ਦੀ ਕਿਰਤ ਦੀ ਰੋਟੀ ਦਾ ਫ਼ਰਕ ਸਮਝਾਇਆ ਗਿਆ ਹੈ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/sri-guru-granth-sahib-and-guru-gobind-singhs-bani/oankaru/
+  G("PGK-001-GAP-371","gurus","Medium",1,
+    {"stem":"In which raga is Guru Nanak’s Dakhani Oankar composed?","options":["Gauri","Ramkali","Asa","Bilaval"],"explanation":"Dakhani Oankar appears in the Ramkali section of Sri Guru Granth Sahib."},
+    {"stem":"गुरु नानक देव जी की बाणी दखणी ओअंकार किस राग में है?","options":["गौड़ी","रामकली","आसा","बिलावल"],"explanation":"श्री गुरु ग्रंथ साहिब में दखणी ओअंकार राग रामकली के अंतर्गत है।"},
+    {"stem":"ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੀ ਬਾਣੀ ਦਖਣੀ ਓਅੰਕਾਰ ਕਿਹੜੇ ਰਾਗ ਵਿੱਚ ਹੈ?","options":["ਗਉੜੀ","ਰਾਮਕਲੀ","ਆਸਾ","ਬਿਲਾਵਲ"],"explanation":"ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਦਖਣੀ ਓਅੰਕਾਰ ਰਾਗ ਰਾਮਕਲੀ ਅਧੀਨ ਦਰਜ ਹੈ।"}),
+  // https://www.thesikhencyclopedia.com/sri-guru-granth-sahib-and-guru-gobind-singhs-bani/thiti/
+  G("PGK-001-GAP-372","gurus","Hard",2,
+    {"stem":"In which ragas are the Thiti compositions of Guru Nanak and Guru Arjan respectively?","options":["Gauri — Bilaval","Ramkali — Suhi","Bilaval — Gauri","Suhi — Ramkali"],"explanation":"Guru Nanak’s Thiti is in Bilaval and Guru Arjan’s in Gauri."},
+    {"stem":"गुरु नानक देव जी और गुरु अर्जन देव जी की थिति बाणियाँ क्रमशः किन रागों में हैं?","options":["गौड़ी — बिलावल","रामकली — सूही","बिलावल — गौड़ी","सूही — रामकली"],"explanation":"गुरु नानक देव जी की थिति बिलावल में और गुरु अर्जन देव जी की गौड़ी में है।"},
+    {"stem":"ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਅਤੇ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੀ ਥਿਤੀ ਬਾਣੀ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਰਾਗਾਂ ਵਿੱਚ ਹੈ?","options":["ਗਉੜੀ — ਬਿਲਾਵਲ","ਰਾਮਕਲੀ — ਸੂਹੀ","ਬਿਲਾਵਲ — ਗਉੜੀ","ਸੂਹੀ — ਰਾਮਕਲੀ"],"explanation":"ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੀ ਥਿਤੀ ਬਿਲਾਵਲ ਵਿੱਚ ਅਤੇ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੀ ਗਉੜੀ ਵਿੱਚ ਹੈ।"}),
+  // https://www.thesikhencyclopedia.com/famous-sikh-personalities/mardana-bhai/
+  G("PGK-001-GAP-373","gurus","Hard",1,
+    {"stem":"According to the traditional account, where did Mehta Kalu send Bhai Mardana to enquire about Guru Nanak’s well-being?","options":["Kartarpur","Sultanpur Lodhi","Eminabad","Goindwal Sahib"],"explanation":"Bhai Mardana went from Talwandi to Sultanpur Lodhi, where Guru Nanak was then living."},
+    {"stem":"परंपरागत विवरण के अनुसार मेहता कालू जी ने गुरु नानक देव जी की कुशलता जानने के लिए भाई मरदाना जी को कहाँ भेजा?","options":["करतारपुर","सुल्तानपुर लोधी","एमनाबाद","गोइंदवाल साहिब"],"explanation":"भाई मरदाना जी तलवंडी से सुल्तानपुर लोधी गए, जहाँ तब गुरु नानक देव जी रहते थे।"},
+    {"stem":"ਸਾਖੀ ਅਨੁਸਾਰ ਮਹਿਤਾ ਕਾਲੂ ਜੀ ਨੇ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੀ ਸੁੱਖ-ਸਾਂਦ ਪੁੱਛਣ ਲਈ ਭਾਈ ਮਰਦਾਨਾ ਜੀ ਨੂੰ ਕਿੱਥੇ ਭੇਜਿਆ?","options":["ਕਰਤਾਰਪੁਰ","ਸੁਲਤਾਨਪੁਰ ਲੋਧੀ","ਐਮਨਾਬਾਦ","ਗੋਇੰਦਵਾਲ ਸਾਹਿਬ"],"explanation":"ਭਾਈ ਮਰਦਾਨਾ ਜੀ ਤਲਵੰਡੀ ਤੋਂ ਸੁਲਤਾਨਪੁਰ ਲੋਧੀ ਗਏ ਜਿੱਥੇ ਉਸ ਵੇਲੇ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਰਹਿੰਦੇ ਸਨ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-angad-sahib/
+  G("PGK-001-GAP-374","gurus","Medium",3,
+    {"stem":"In which year was Guru Angad born?","options":["1479","1534","1539","1504"],"explanation":"Guru Angad was born at Matte Di Sarai in 1504."},
+    {"stem":"गुरु अंगद देव जी का जन्म किस वर्ष हुआ था?","options":["1479","1534","1539","1504"],"explanation":"गुरु अंगद देव जी का जन्म 1504 में मत्ते दी सराय में हुआ था।"},
+    {"stem":"ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਦਾ ਜਨਮ ਕਿਹੜੇ ਸਾਲ ਹੋਇਆ ਸੀ?","options":["1479","1534","1539","1504"],"explanation":"ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਦਾ ਜਨਮ 1504 ਵਿੱਚ ਮੱਤੇ ਦੀ ਸਰਾਂ ਵਿਖੇ ਹੋਇਆ ਸੀ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-angad-sahib/
+  G("PGK-001-GAP-375","gurus","Medium",0,
+    {"stem":"Who was Guru Angad’s father?","options":["Bhai Pheru Mal","Baba Tej Bhan","Baba Hari Das","Mehta Kalu"],"explanation":"His father, Bhai Pheru Mal, was a trader from Matte Di Sarai."},
+    {"stem":"गुरु अंगद देव जी के पिता कौन थे?","options":["भाई फेरू मल जी","बाबा तेज भान जी","बाबा हरि दास जी","मेहता कालू जी"],"explanation":"उनके पिता भाई फेरू मल जी मत्ते दी सराय के व्यापारी थे।"},
+    {"stem":"ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਦੇ ਪਿਤਾ ਕੌਣ ਸਨ?","options":["ਭਾਈ ਫੇਰੂ ਮੱਲ ਜੀ","ਬਾਬਾ ਤੇਜ ਭਾਨ ਜੀ","ਬਾਬਾ ਹਰੀ ਦਾਸ ਜੀ","ਮਹਿਤਾ ਕਾਲੂ ਜੀ"],"explanation":"ਉਨ੍ਹਾਂ ਦੇ ਪਿਤਾ ਭਾਈ ਫੇਰੂ ਮੱਲ ਜੀ ਮੱਤੇ ਦੀ ਸਰਾਂ ਦੇ ਵਪਾਰੀ ਸਨ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-angad-sahib/
+  G("PGK-001-GAP-376","gurus","Medium",1,
+    {"stem":"Before meeting Guru Nanak, where did Bhai Lehna lead a group of pilgrims each year?","options":["Haridwar","Jwalamukhi","Kurukshetra","Mathura"],"explanation":"On one such journey to Jwalamukhi, Bhai Lehna stopped at Kartarpur to meet Guru Nanak."},
+    {"stem":"गुरु नानक देव जी से मिलने से पहले भाई लहणा जी हर साल तीर्थयात्रियों का जत्था कहाँ ले जाते थे?","options":["हरिद्वार","ज्वालामुखी","कुरुक्षेत्र","मथुरा"],"explanation":"ज्वालामुखी की एक ऐसी ही यात्रा के दौरान भाई लहणा जी गुरु नानक देव जी से मिलने करतारपुर रुके।"},
+    {"stem":"ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਨੂੰ ਮਿਲਣ ਤੋਂ ਪਹਿਲਾਂ ਭਾਈ ਲਹਿਣਾ ਜੀ ਹਰ ਸਾਲ ਸ਼ਰਧਾਲੂਆਂ ਦਾ ਜਥਾ ਕਿੱਥੇ ਲੈ ਕੇ ਜਾਂਦੇ ਸਨ?","options":["ਹਰਿਦੁਆਰ","ਜਵਾਲਾਮੁਖੀ","ਕੁਰੂਕਸ਼ੇਤਰ","ਮਥੁਰਾ"],"explanation":"ਜਵਾਲਾਮੁਖੀ ਦੀ ਅਜਿਹੀ ਹੀ ਇੱਕ ਯਾਤਰਾ ਵੇਲੇ ਭਾਈ ਲਹਿਣਾ ਜੀ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਨੂੰ ਮਿਲਣ ਲਈ ਕਰਤਾਰਪੁਰ ਰੁਕੇ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-angad-sahib/
+  G("PGK-001-GAP-377","gurus","Medium",2,
+    {"stem":"Which pair names the daughters of Guru Angad and Mata Khivi?","options":["Bibi Dani — Bibi Bhani","Bibi Amro — Bibi Dani","Bibi Amro — Bibi Anokhi","Bibi Bhani — Bibi Anokhi"],"explanation":"Their daughters were Bibi Amro and Bibi Anokhi. Their sons were Dasu and Datu."},
+    {"stem":"गुरु अंगद देव जी और माता खीवी जी की बेटियाँ कौन थीं?","options":["बीबी दानी जी — बीबी भानी जी","बीबी अमरो जी — बीबी दानी जी","बीबी अमरो जी — बीबी अनोखी जी","बीबी भानी जी — बीबी अनोखी जी"],"explanation":"बीबी अमरो जी और बीबी अनोखी जी उनकी बेटियाँ थीं। दासू और दातू उनके पुत्र थे।"},
+    {"stem":"ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਤੇ ਮਾਤਾ ਖੀਵੀ ਜੀ ਦੀਆਂ ਧੀਆਂ ਕੌਣ ਸਨ?","options":["ਬੀਬੀ ਦਾਨੀ ਜੀ — ਬੀਬੀ ਭਾਨੀ ਜੀ","ਬੀਬੀ ਅਮਰੋ ਜੀ — ਬੀਬੀ ਦਾਨੀ ਜੀ","ਬੀਬੀ ਅਮਰੋ ਜੀ — ਬੀਬੀ ਅਨੋਖੀ ਜੀ","ਬੀਬੀ ਭਾਨੀ ਜੀ — ਬੀਬੀ ਅਨੋਖੀ ਜੀ"],"explanation":"ਬੀਬੀ ਅਮਰੋ ਜੀ ਤੇ ਬੀਬੀ ਅਨੋਖੀ ਜੀ ਉਨ੍ਹਾਂ ਦੀਆਂ ਧੀਆਂ ਸਨ। ਦਾਸੂ ਤੇ ਦਾਤੂ ਉਨ੍ਹਾਂ ਦੇ ਪੁੱਤਰ ਸਨ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/sikh-gurus/angad-dev-guru/
+  G("PGK-001-GAP-378","gurus","Medium",1,
+    {"stem":"According to Sikh tradition, which Mughal ruler visited Guru Angad at Khadur Sahib?","options":["Babur","Humayun","Akbar","Jahangir"],"explanation":"The account describes Humayun seeking Guru Angad’s blessing at Khadur Sahib."},
+    {"stem":"सिख परंपरा के अनुसार कौन-सा मुग़ल शासक खडूर साहिब में गुरु अंगद देव जी से मिलने आया था?","options":["बाबर","हुमायूँ","अकबर","जहाँगीर"],"explanation":"इस प्रसंग में हुमायूँ के खडूर साहिब आकर गुरु अंगद देव जी से आशीर्वाद लेने का वर्णन है।"},
+    {"stem":"ਸਿੱਖ ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਕਿਹੜਾ ਮੁਗ਼ਲ ਬਾਦਸ਼ਾਹ ਖਡੂਰ ਸਾਹਿਬ ਵਿਖੇ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਨੂੰ ਮਿਲਣ ਆਇਆ ਸੀ?","options":["ਬਾਬਰ","ਹਮਾਯੂੰ","ਅਕਬਰ","ਜਹਾਂਗੀਰ"],"explanation":"ਇਸ ਸਾਖੀ ਵਿੱਚ ਹਮਾਯੂੰ ਦੇ ਖਡੂਰ ਸਾਹਿਬ ਆ ਕੇ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਤੋਂ ਅਸ਼ੀਰਵਾਦ ਲੈਣ ਦਾ ਜ਼ਿਕਰ ਹੈ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/sikh-gurus/angad-dev-guru/
+  G("PGK-001-GAP-379","gurus","Medium",1,
+    {"stem":"How many saloks of Guru Angad are included in Sri Guru Granth Sahib?","options":["57","63","40","38"],"explanation":"His 63 saloks appear in several Vars rather than in a single collection."},
+    {"stem":"श्री गुरु ग्रंथ साहिब में गुरु अंगद देव जी के कितने सलोक हैं?","options":["57","63","40","38"],"explanation":"उनके 63 सलोक अलग-अलग वारों में दर्ज हैं।"},
+    {"stem":"ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਦੇ ਕਿੰਨੇ ਸਲੋਕ ਦਰਜ ਹਨ?","options":["57","63","40","38"],"explanation":"ਉਨ੍ਹਾਂ ਦੇ 63 ਸਲੋਕ ਵੱਖ-ਵੱਖ ਵਾਰਾਂ ਵਿੱਚ ਦਰਜ ਹਨ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-amardas-sahib/
+  G("PGK-001-GAP-380","gurus","Medium",0,
+    {"stem":"In which year was Guru Amar Das born?","options":["1479","1469","1504","1534"],"explanation":"Guru Amar Das was born at Basarke Gillan in 1479."},
+    {"stem":"गुरु अमर दास जी का जन्म किस वर्ष हुआ था?","options":["1479","1469","1504","1534"],"explanation":"गुरु अमर दास जी का जन्म 1479 में बासरके गिल्लां में हुआ था।"},
+    {"stem":"ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਦਾ ਜਨਮ ਕਿਹੜੇ ਸਾਲ ਹੋਇਆ ਸੀ?","options":["1479","1469","1504","1534"],"explanation":"ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਦਾ ਜਨਮ 1479 ਵਿੱਚ ਬਾਸਰਕੇ ਗਿੱਲਾਂ ਵਿਖੇ ਹੋਇਆ ਸੀ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-amardas-sahib/
+  G("PGK-001-GAP-381","gurus","Medium",2,
+    {"stem":"Who was the father of Guru Amar Das?","options":["Bhai Pheru Mal","Baba Hari Das","Baba Tej Bhan","Bhai Mool Chand"],"explanation":"Baba Tej Bhan belonged to the Bhalla family of Basarke Gillan."},
+    {"stem":"गुरु अमर दास जी के पिता कौन थे?","options":["भाई फेरू मल जी","बाबा हरि दास जी","बाबा तेज भान जी","भाई मूल चंद जी"],"explanation":"बाबा तेज भान जी बासरके गिल्लां के भल्ला परिवार से थे।"},
+    {"stem":"ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਦੇ ਪਿਤਾ ਕੌਣ ਸਨ?","options":["ਭਾਈ ਫੇਰੂ ਮੱਲ ਜੀ","ਬਾਬਾ ਹਰੀ ਦਾਸ ਜੀ","ਬਾਬਾ ਤੇਜ ਭਾਨ ਜੀ","ਭਾਈ ਮੂਲ ਚੰਦ ਜੀ"],"explanation":"ਬਾਬਾ ਤੇਜ ਭਾਨ ਜੀ ਬਾਸਰਕੇ ਗਿੱਲਾਂ ਦੇ ਭੱਲਾ ਪਰਿਵਾਰ ਵਿੱਚੋਂ ਸਨ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-amardas-sahib/
+  G("PGK-001-GAP-382","gurus","Medium",3,
+    {"stem":"Who was the wife of Guru Amar Das?","options":["Mata Khivi","Mata Ganga","Mata Gujri","Mata Mansa Devi"],"explanation":"Guru Amar Das and Mata Mansa Devi were the parents of Bibi Bhani."},
+    {"stem":"गुरु अमर दास जी की पत्नी कौन थीं?","options":["माता खीवी जी","माता गंगा जी","माता गुजरी जी","माता मनसा देवी जी"],"explanation":"बीबी भानी जी गुरु अमर दास जी और माता मनसा देवी जी की पुत्री थीं।"},
+    {"stem":"ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਦੀ ਪਤਨੀ ਕੌਣ ਸਨ?","options":["ਮਾਤਾ ਖੀਵੀ ਜੀ","ਮਾਤਾ ਗੰਗਾ ਜੀ","ਮਾਤਾ ਗੁਜਰੀ ਜੀ","ਮਾਤਾ ਮਨਸਾ ਦੇਵੀ ਜੀ"],"explanation":"ਬੀਬੀ ਭਾਨੀ ਜੀ ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਤੇ ਮਾਤਾ ਮਨਸਾ ਦੇਵੀ ਜੀ ਦੀ ਧੀ ਸਨ।"}),
+  // https://www.thesikhencyclopedia.com/mohan-baba/
+  G("PGK-001-GAP-383","gurus","Hard",3,
+    {"stem":"Which son of Guru Amar Das is remembered as the custodian of the Goindwal Pothis?","options":["Baba Mohri","Prithi Chand","Mahadev","Baba Mohan"],"explanation":"Baba Mohan, the elder son, preserved these early collections of Gurbani."},
+    {"stem":"गोइंदवाल की पोथियों की देखभाल गुरु अमर दास जी के किस पुत्र ने की थी?","options":["बाबा मोहरी जी","पृथी चंद","महादेव","बाबा मोहन जी"],"explanation":"उनके बड़े पुत्र बाबा मोहन जी ने गुरबाणी के इन शुरुआती संग्रहों को सँभाला।"},
+    {"stem":"ਗੋਇੰਦਵਾਲ ਦੀਆਂ ਪੋਥੀਆਂ ਦੀ ਸੰਭਾਲ ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਦੇ ਕਿਹੜੇ ਪੁੱਤਰ ਨੇ ਕੀਤੀ ਸੀ?","options":["ਬਾਬਾ ਮੋਹਰੀ ਜੀ","ਪ੍ਰਿਥੀ ਚੰਦ","ਮਹਾਦੇਵ","ਬਾਬਾ ਮੋਹਨ ਜੀ"],"explanation":"ਉਨ੍ਹਾਂ ਦੇ ਵੱਡੇ ਪੁੱਤਰ ਬਾਬਾ ਮੋਹਨ ਜੀ ਨੇ ਗੁਰਬਾਣੀ ਦੇ ਇਨ੍ਹਾਂ ਮੁੱਢਲੇ ਸੰਗ੍ਰਹਿਆਂ ਦੀ ਸੰਭਾਲ ਕੀਤੀ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-amardas-sahib/
+  G("PGK-001-GAP-384","gurus","Easy",3,
+    {"stem":"What did Guru Amar Das require visitors to do before meeting him at Goindwal?","options":["Offering a tithe","Copying hymns","Completing a pilgrimage","Eating together"],"explanation":"The rule of pangat before sangat required everyone to share a meal as equals."},
+    {"stem":"गोइंदवाल में गुरु अमर दास जी से मिलने से पहले आगंतुकों को क्या करना होता था?","options":["दसवंध भेंट करना","बाणी की नकल लिखना","तीर्थयात्रा पूरी करना","साथ बैठकर लंगर छकना"],"explanation":"‘पहले पंगत, फिर संगत’ के अनुसार सभी लोग बराबरी से बैठकर लंगर छकते थे।"},
+    {"stem":"ਗੋਇੰਦਵਾਲ ਵਿੱਚ ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਨੂੰ ਮਿਲਣ ਤੋਂ ਪਹਿਲਾਂ ਸੰਗਤਾਂ ਲਈ ਕੀ ਕਰਨਾ ਜ਼ਰੂਰੀ ਸੀ?","options":["ਦਸਵੰਧ ਭੇਟ ਕਰਨਾ","ਬਾਣੀ ਦਾ ਉਤਾਰਾ ਕਰਨਾ","ਤੀਰਥ ਯਾਤਰਾ ਪੂਰੀ ਕਰਨੀ","ਇਕੱਠੇ ਬੈਠ ਕੇ ਲੰਗਰ ਛਕਣਾ"],"explanation":"‘ਪਹਿਲਾਂ ਪੰਗਤ, ਫਿਰ ਸੰਗਤ’ ਅਨੁਸਾਰ ਸਾਰੇ ਲੋਕ ਬਰਾਬਰ ਬੈਠ ਕੇ ਲੰਗਰ ਛਕਦੇ ਸਨ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-amardas-sahib/
+  G("PGK-001-GAP-385","gurus","Medium",3,
+    {"stem":"Where did Guru Amar Das pass away in 1574?","options":["Khadur Sahib","Kartarpur","Amritsar","Goindwal Sahib"],"explanation":"He passed away at Goindwal after entrusting the Guruship to Guru Ram Das."},
+    {"stem":"गुरु अमर दास जी 1574 में कहाँ ज्योति जोत समाए?","options":["खडूर साहिब","करतारपुर","अमृतसर","गोइंदवाल साहिब"],"explanation":"गुरु राम दास जी को गुरु गद्दी सौंपने के बाद वे गोइंदवाल साहिब में ज्योति जोत समाए।"},
+    {"stem":"ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ 1574 ਵਿੱਚ ਕਿੱਥੇ ਜੋਤੀ ਜੋਤ ਸਮਾਏ?","options":["ਖਡੂਰ ਸਾਹਿਬ","ਕਰਤਾਰਪੁਰ","ਅੰਮ੍ਰਿਤਸਰ","ਗੋਇੰਦਵਾਲ ਸਾਹਿਬ"],"explanation":"ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ ਨੂੰ ਗੁਰਗੱਦੀ ਸੌਂਪਣ ਪਿੱਛੋਂ ਉਹ ਗੋਇੰਦਵਾਲ ਸਾਹਿਬ ਵਿਖੇ ਜੋਤੀ ਜੋਤ ਸਮਾਏ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-ramdas-sahib/
+  G("PGK-001-GAP-386","gurus","Medium",2,
+    {"stem":"In which year was Guru Ram Das born?","options":["1504","1539","1534","1552"],"explanation":"Guru Ram Das was born at Chuna Mandi in Lahore in 1534."},
+    {"stem":"गुरु राम दास जी का जन्म किस वर्ष हुआ था?","options":["1504","1539","1534","1552"],"explanation":"गुरु राम दास जी का जन्म 1534 में लाहौर के चूना मंडी इलाके में हुआ था।"},
+    {"stem":"ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ ਦਾ ਜਨਮ ਕਿਹੜੇ ਸਾਲ ਹੋਇਆ ਸੀ?","options":["1504","1539","1534","1552"],"explanation":"ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ ਦਾ ਜਨਮ 1534 ਵਿੱਚ ਲਾਹੌਰ ਦੀ ਚੂਨਾ ਮੰਡੀ ਵਿਖੇ ਹੋਇਆ ਸੀ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-ramdas-sahib/
+  G("PGK-001-GAP-387","gurus","Medium",3,
+    {"stem":"Who was the father of Guru Ram Das?","options":["Baba Tej Bhan","Bhai Pheru Mal","Bhai Jai Ram","Baba Hari Das"],"explanation":"Baba Hari Das belonged to the Sodhi family of Lahore."},
+    {"stem":"गुरु राम दास जी के पिता कौन थे?","options":["बाबा तेज भान जी","भाई फेरू मल जी","भाई जय राम जी","बाबा हरि दास जी"],"explanation":"बाबा हरि दास जी लाहौर के सोढी परिवार से थे।"},
+    {"stem":"ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ ਦੇ ਪਿਤਾ ਕੌਣ ਸਨ?","options":["ਬਾਬਾ ਤੇਜ ਭਾਨ ਜੀ","ਭਾਈ ਫੇਰੂ ਮੱਲ ਜੀ","ਭਾਈ ਜੈ ਰਾਮ ਜੀ","ਬਾਬਾ ਹਰੀ ਦਾਸ ਜੀ"],"explanation":"ਬਾਬਾ ਹਰੀ ਦਾਸ ਜੀ ਲਾਹੌਰ ਦੇ ਸੋਢੀ ਪਰਿਵਾਰ ਵਿੱਚੋਂ ਸਨ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-ramdas-sahib/
+  G("PGK-001-GAP-388","gurus","Easy",2,
+    {"stem":"Which daughter of Guru Amar Das married Bhai Jetha, later known as Guru Ram Das?","options":["Bibi Dani","Bibi Amro","Bibi Bhani","Bibi Anokhi"],"explanation":"Bibi Bhani married Bhai Jetha. Their youngest son was Guru Arjan."},
+    {"stem":"गुरु अमर दास जी की किस बेटी का विवाह भाई जेठा जी से हुआ, जो आगे चलकर गुरु राम दास जी कहलाए?","options":["बीबी दानी जी","बीबी अमरो जी","बीबी भानी जी","बीबी अनोखी जी"],"explanation":"बीबी भानी जी का विवाह भाई जेठा जी से हुआ। गुरु अर्जन देव जी उनके सबसे छोटे पुत्र थे।"},
+    {"stem":"ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਦੀ ਕਿਹੜੀ ਧੀ ਦਾ ਵਿਆਹ ਭਾਈ ਜੇਠਾ ਜੀ ਨਾਲ ਹੋਇਆ ਜੋ ਬਾਅਦ ਵਿੱਚ ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ ਅਖਵਾਏ?","options":["ਬੀਬੀ ਦਾਨੀ ਜੀ","ਬੀਬੀ ਅਮਰੋ ਜੀ","ਬੀਬੀ ਭਾਨੀ ਜੀ","ਬੀਬੀ ਅਨੋਖੀ ਜੀ"],"explanation":"ਬੀਬੀ ਭਾਨੀ ਜੀ ਦਾ ਵਿਆਹ ਭਾਈ ਜੇਠਾ ਜੀ ਨਾਲ ਹੋਇਆ। ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਉਨ੍ਹਾਂ ਦੇ ਸਭ ਤੋਂ ਛੋਟੇ ਪੁੱਤਰ ਸਨ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-ramdas-sahib/
+  G("PGK-001-GAP-389","gurus","Hard",2,
+    {"stem":"Besides Tung and Gilwali, from which village did Guru Ram Das obtain land for Ramdaspur, according to the SGPC?","options":["Basarke","Wadali","Gumtala","Khadur"],"explanation":"The account names the landholders of Tung, Gilwali and Gumtala."},
+    {"stem":"शिरोमणि गुरुद्वारा प्रबंधक कमेटी के अनुसार गुरु राम दास जी ने तुंग और गिलवाली के अलावा किस गाँव से रामदासपुर के लिए भूमि खरीदी?","options":["बासरके","वडाली","गुमटाला","खडूर"],"explanation":"इस विवरण में तुंग, गिलवाली और गुमटाला के ज़मींदारों का ज़िक्र है।"},
+    {"stem":"ਸ਼੍ਰੋਮਣੀ ਗੁਰਦੁਆਰਾ ਪ੍ਰਬੰਧਕ ਕਮੇਟੀ ਅਨੁਸਾਰ ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ ਨੇ ਤੁੰਗ ਤੇ ਗਿੱਲਵਾਲੀ ਤੋਂ ਇਲਾਵਾ ਕਿਹੜੇ ਪਿੰਡ ਤੋਂ ਰਾਮਦਾਸਪੁਰ ਲਈ ਜ਼ਮੀਨ ਖ਼ਰੀਦੀ?","options":["ਬਾਸਰਕੇ","ਵਡਾਲੀ","ਗੁੰਮਟਾਲਾ","ਖਡੂਰ"],"explanation":"ਇਸ ਵੇਰਵੇ ਵਿੱਚ ਤੁੰਗ, ਗਿੱਲਵਾਲੀ ਤੇ ਗੁੰਮਟਾਲਾ ਦੇ ਜ਼ਮੀਨ ਮਾਲਕਾਂ ਦਾ ਜ਼ਿਕਰ ਹੈ।"}),
+  // https://www.thesikhencyclopedia.com/sri-guru-granth-sahib-and-guru-gobind-singhs-bani/ghorian/
+  G("PGK-001-GAP-390","gurus","Medium",2,
+    {"stem":"In which raga are the Ghorian of Guru Ram Das composed?","options":["Suhi","Gauri","Vadhans","Ramkali"],"explanation":"These hymns in Vadhans draw on the Punjabi wedding songs known as Ghorian."},
+    {"stem":"गुरु राम दास जी की घोड़ियाँ किस राग में रची गई हैं?","options":["सूही","गौड़ी","वडहंस","रामकली"],"explanation":"राग वडहंस की इस बाणी में पंजाबी विवाह गीतों की शैली अपनाई गई है।"},
+    {"stem":"ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ ਦੀਆਂ ਘੋੜੀਆਂ ਕਿਹੜੇ ਰਾਗ ਵਿੱਚ ਹਨ?","options":["ਸੂਹੀ","ਗਉੜੀ","ਵਡਹੰਸ","ਰਾਮਕਲੀ"],"explanation":"ਰਾਗ ਵਡਹੰਸ ਦੀ ਇਸ ਬਾਣੀ ਵਿੱਚ ਵਿਆਹ ਵੇਲੇ ਗਾਈਆਂ ਜਾਂਦੀਆਂ ਘੋੜੀਆਂ ਦੀ ਸ਼ੈਲੀ ਵਰਤੀ ਗਈ ਹੈ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-ramdas-sahib/
+  G("PGK-001-GAP-391","gurus","Medium",1,
+    {"stem":"Which period corresponds to the Guruship of Guru Ram Das?","options":["1552–1574","1574–1581","1581–1606","1539–1552"],"explanation":"Guru Ram Das succeeded Guru Amar Das in 1574. Guru Arjan succeeded him in 1581."},
+    {"stem":"गुरु राम दास जी किस अवधि में गुरु गद्दी पर रहे?","options":["1552–1574","1574–1581","1581–1606","1539–1552"],"explanation":"1574 में गुरु अमर दास जी के बाद गुरु राम दास जी को गुरु गद्दी मिली। 1581 में गुरु अर्जन देव जी उनके उत्तराधिकारी बने।"},
+    {"stem":"ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ ਕਿਹੜੇ ਸਮੇਂ ਦੌਰਾਨ ਗੁਰਗੱਦੀ ’ਤੇ ਰਹੇ?","options":["1552–1574","1574–1581","1581–1606","1539–1552"],"explanation":"1574 ਵਿੱਚ ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਤੋਂ ਬਾਅਦ ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ ਨੂੰ ਗੁਰਗੱਦੀ ਮਿਲੀ। 1581 ਵਿੱਚ ਉਨ੍ਹਾਂ ਤੋਂ ਬਾਅਦ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੂੰ ਗੁਰਗੱਦੀ ਮਿਲੀ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-arjan-sahib/
+  G("PGK-001-GAP-392","gurus","Medium",1,
+    {"stem":"In which year was Guru Arjan born?","options":["1534","1563","1552","1574"],"explanation":"Guru Arjan was born at Goindwal Sahib in 1563."},
+    {"stem":"गुरु अर्जन देव जी का जन्म किस वर्ष हुआ था?","options":["1534","1563","1552","1574"],"explanation":"गुरु अर्जन देव जी का जन्म 1563 में गोइंदवाल साहिब में हुआ था।"},
+    {"stem":"ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦਾ ਜਨਮ ਕਿਹੜੇ ਸਾਲ ਹੋਇਆ ਸੀ?","options":["1534","1563","1552","1574"],"explanation":"ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦਾ ਜਨਮ 1563 ਵਿੱਚ ਗੋਇੰਦਵਾਲ ਸਾਹਿਬ ਵਿਖੇ ਹੋਇਆ ਸੀ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-arjan-sahib/
+  G("PGK-001-GAP-393","gurus","Medium",2,
+    {"stem":"Which town near Goindwal did Guru Arjan found and develop around a large sarovar?","options":["Amritsar","Kiratpur Sahib","Tarn Taran","Anandpur Sahib"],"explanation":"Guru Arjan founded Tarn Taran and had a sarovar excavated there."},
+    {"stem":"गुरु अर्जन देव जी ने गोइंदवाल के पास कौन-सा नगर बसाकर वहाँ एक बड़ा सरोवर बनवाया?","options":["अमृतसर","कीरतपुर साहिब","तरन तारन","आनंदपुर साहिब"],"explanation":"गुरु अर्जन देव जी ने तरन तारन बसाया और वहाँ सरोवर खुदवाया।"},
+    {"stem":"ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਗੋਇੰਦਵਾਲ ਨੇੜੇ ਕਿਹੜਾ ਨਗਰ ਵਸਾ ਕੇ ਉੱਥੇ ਵੱਡਾ ਸਰੋਵਰ ਬਣਵਾਇਆ?","options":["ਅੰਮ੍ਰਿਤਸਰ","ਕੀਰਤਪੁਰ ਸਾਹਿਬ","ਤਰਨ ਤਾਰਨ","ਅਨੰਦਪੁਰ ਸਾਹਿਬ"],"explanation":"ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਤਰਨ ਤਾਰਨ ਵਸਾਇਆ ਤੇ ਉੱਥੇ ਸਰੋਵਰ ਦੀ ਖੁਦਾਈ ਕਰਵਾਈ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-arjan-sahib/
+  G("PGK-001-GAP-394","gurus","Medium",3,
+    {"stem":"Which two sarovars begun by Guru Ram Das were completed under Guru Arjan?","options":["Ramsar — Kaulsar","Santokhsar — Bibeksar","Kaulsar — Bibeksar","Santokhsar — Amrit Sarovar"],"explanation":"The work on Santokhsar and the Amrit Sarovar continued across the two Guruships."},
+    {"stem":"गुरु राम दास जी के समय शुरू हुए किन दो सरोवरों का काम गुरु अर्जन देव जी ने पूरा करवाया?","options":["रामसर — कौलसर","संतोखसर — बिबेकसर","कौलसर — बिबेकसर","संतोखसर — अमृत सरोवर"],"explanation":"संतोखसर और अमृत सरोवर का काम दोनों गुरुओं के समय चला।"},
+    {"stem":"ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ ਦੇ ਸਮੇਂ ਸ਼ੁਰੂ ਹੋਏ ਕਿਹੜੇ ਦੋ ਸਰੋਵਰਾਂ ਦਾ ਕੰਮ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਪੂਰਾ ਕਰਵਾਇਆ?","options":["ਰਾਮਸਰ — ਕੌਲਸਰ","ਸੰਤੋਖਸਰ — ਬਿਬੇਕਸਰ","ਕੌਲਸਰ — ਬਿਬੇਕਸਰ","ਸੰਤੋਖਸਰ — ਅੰਮ੍ਰਿਤ ਸਰੋਵਰ"],"explanation":"ਸੰਤੋਖਸਰ ਤੇ ਅੰਮ੍ਰਿਤ ਸਰੋਵਰ ਦਾ ਕੰਮ ਦੋਵਾਂ ਗੁਰੂ ਸਾਹਿਬਾਨ ਦੇ ਸਮੇਂ ਚੱਲਿਆ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/musicology-and-musicians/phunhk/
+  G("PGK-001-GAP-395","gurus","Hard",2,
+    {"stem":"Which composition immediately precedes Guru Arjan’s Phunhe in Sri Guru Granth Sahib?","options":["Sukhmani","Bavan Akhri","Gatha","Barah Maha"],"explanation":"Gatha is followed by Phunhe, in which the word Harihan recurs."},
+    {"stem":"श्री गुरु ग्रंथ साहिब में गुरु अर्जन देव जी की बाणी फुनहे से ठीक पहले कौन-सी बाणी है?","options":["सुखमनी","बावन अखरी","गाथा","बारह माहा"],"explanation":"गाथा के बाद फुनहे हैं, जिनमें ‘हरिहाँ’ शब्द बार-बार आता है।"},
+    {"stem":"ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੀ ਬਾਣੀ ਫੁਨਹੇ ਤੋਂ ਐਨ ਪਹਿਲਾਂ ਕਿਹੜੀ ਬਾਣੀ ਦਰਜ ਹੈ?","options":["ਸੁਖਮਨੀ","ਬਾਵਨ ਅਖਰੀ","ਗਾਥਾ","ਬਾਰਹ ਮਾਹਾ"],"explanation":"ਗਾਥਾ ਤੋਂ ਪਿੱਛੋਂ ਫੁਨਹੇ ਦਰਜ ਹਨ ਜਿਨ੍ਹਾਂ ਵਿੱਚ ‘ਹਰਿਹਾਂ’ ਸ਼ਬਦ ਵਾਰ-ਵਾਰ ਆਉਂਦਾ ਹੈ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-arjan-sahib/
+  G("PGK-001-GAP-396","gurus","Medium",3,
+    {"stem":"Under Guru Arjan, when did the masands gather in Amritsar each year to deposit offerings?","options":["Maghi","Lohri","Basant","Vaisakhi"],"explanation":"At Vaisakhi the masands brought offerings collected from distant congregations to the Guru’s treasury."},
+    {"stem":"गुरु अर्जन देव जी के समय मसंद हर साल किस अवसर पर भेंट जमा कराने अमृतसर आते थे?","options":["माघी","लोहड़ी","बसंत","बैसाखी"],"explanation":"बैसाखी पर मसंद दूर-दूर की संगतों से मिली भेंटें गुरु जी के कोष में जमा कराते थे।"},
+    {"stem":"ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੇ ਸਮੇਂ ਮਸੰਦ ਹਰ ਸਾਲ ਕਿਹੜੇ ਮੌਕੇ ਭੇਟਾਂ ਜਮ੍ਹਾਂ ਕਰਵਾਉਣ ਲਈ ਅੰਮ੍ਰਿਤਸਰ ਆਉਂਦੇ ਸਨ?","options":["ਮਾਘੀ","ਲੋਹੜੀ","ਬਸੰਤ","ਵਿਸਾਖੀ"],"explanation":"ਵਿਸਾਖੀ ਵੇਲੇ ਮਸੰਦ ਦੂਰ-ਦੁਰਾਡੇ ਦੀਆਂ ਸੰਗਤਾਂ ਤੋਂ ਇਕੱਠੀਆਂ ਕੀਤੀਆਂ ਭੇਟਾਂ ਗੁਰੂ ਜੀ ਦੇ ਖ਼ਜ਼ਾਨੇ ਵਿੱਚ ਜਮ੍ਹਾਂ ਕਰਵਾਉਂਦੇ ਸਨ।"}),
+  // https://www.thesikhencyclopedia.com/sri-guru-granth-sahib-and-guru-gobind-singhs-bani/thiti/
+  G("PGK-001-GAP-397","gurus","Hard",1,
+    {"stem":"How many pauris are in Guru Arjan’s Thiti in Raga Gauri?","options":["24","17","12","40"],"explanation":"Each of the 17 pauris is accompanied by a salok."},
+    {"stem":"राग गौड़ी में गुरु अर्जन देव जी की थिति में कितनी पउड़ियाँ हैं?","options":["24","17","12","40"],"explanation":"इस बाणी की 17 पउड़ियों में से प्रत्येक के साथ एक सलोक है।"},
+    {"stem":"ਰਾਗ ਗਉੜੀ ਵਿੱਚ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੀ ਥਿਤੀ ਦੀਆਂ ਕਿੰਨੀਆਂ ਪਉੜੀਆਂ ਹਨ?","options":["24","17","12","40"],"explanation":"ਇਸ ਬਾਣੀ ਦੀਆਂ 17 ਪਉੜੀਆਂ ਵਿੱਚੋਂ ਹਰੇਕ ਨਾਲ ਇੱਕ ਸਲੋਕ ਹੈ।"}),
+  // https://sgpc.net/ten-guru-sahibs/guru-hargobind-sahib/
+  G("PGK-001-GAP-398","gurus","Medium",3,
+    {"stem":"In which year was Guru Hargobind born?","options":["1563","1581","1606","1595"],"explanation":"Guru Hargobind was born at Guru Ki Wadali in 1595."},
+    {"stem":"गुरु हरगोबिंद साहिब जी का जन्म किस वर्ष हुआ था?","options":["1563","1581","1606","1595"],"explanation":"गुरु हरगोबिंद साहिब जी का जन्म 1595 में गुरु की वडाली में हुआ था।"},
+    {"stem":"ਗੁਰੂ ਹਰਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ ਦਾ ਜਨਮ ਕਿਹੜੇ ਸਾਲ ਹੋਇਆ ਸੀ?","options":["1563","1581","1606","1595"],"explanation":"ਗੁਰੂ ਹਰਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ ਦਾ ਜਨਮ 1595 ਵਿੱਚ ਗੁਰੂ ਕੀ ਵਡਾਲੀ ਵਿਖੇ ਹੋਇਆ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-gurus/hargobind-guru/
+  G("PGK-001-GAP-399","gurus","Medium",3,
+    {"stem":"Who performed the ceremony marking Guru Hargobind’s succession to the Guruship?","options":["Bhai Gurdas","Baba Gurditta","Bhai Mani Singh","Baba Buddha"],"explanation":"Baba Buddha performed the ceremony at Amritsar in 1606."},
+    {"stem":"गुरु हरगोबिंद साहिब जी को गुरु गद्दी सौंपने की रस्म किसने निभाई?","options":["भाई गुरदास जी","बाबा गुरदित्ता जी","भाई मनी सिंह जी","बाबा बुड्ढा जी"],"explanation":"बाबा बुड्ढा जी ने 1606 में अमृतसर में यह रस्म निभाई।"},
+    {"stem":"ਗੁਰੂ ਹਰਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ ਨੂੰ ਗੁਰਗੱਦੀ ਸੌਂਪਣ ਦੀ ਰਸਮ ਕਿਸ ਨੇ ਨਿਭਾਈ?","options":["ਭਾਈ ਗੁਰਦਾਸ ਜੀ","ਬਾਬਾ ਗੁਰਦਿੱਤਾ ਜੀ","ਭਾਈ ਮਨੀ ਸਿੰਘ ਜੀ","ਬਾਬਾ ਬੁੱਢਾ ਜੀ"],"explanation":"ਬਾਬਾ ਬੁੱਢਾ ਜੀ ਨੇ 1606 ਵਿੱਚ ਅੰਮ੍ਰਿਤਸਰ ਵਿਖੇ ਇਹ ਰਸਮ ਨਿਭਾਈ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/famous-sikh-personalities/buddha-baba/
+  G("PGK-001-GAP-400","gurus","Hard",2,
+    {"stem":"Whom did Guru Hargobind entrust with building the original platform of the Akal Takht?","options":["Bhai Gurdas — Bhai Mani Singh","Baba Gurditta — Baba Atal Rai","Baba Buddha — Bhai Gurdas","Bhai Mani Singh — Bhai Nand Lal"],"explanation":"Baba Buddha and Bhai Gurdas built the platform facing Sri Harmandir Sahib."},
+    {"stem":"गुरु हरगोबिंद साहिब जी ने अकाल तख़्त का मूल चबूतरा बनाने की ज़िम्मेदारी किस जोड़ी को सौंपी?","options":["भाई गुरदास जी — भाई मनी सिंह जी","बाबा गुरदित्ता जी — बाबा अटल राय जी","बाबा बुड्ढा जी — भाई गुरदास जी","भाई मनी सिंह जी — भाई नंद लाल जी"],"explanation":"बाबा बुड्ढा जी और भाई गुरदास जी ने श्री हरिमंदिर साहिब के सामने चबूतरा बनाया।"},
+    {"stem":"ਗੁਰੂ ਹਰਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ ਨੇ ਅਕਾਲ ਤਖ਼ਤ ਦਾ ਪਹਿਲਾ ਥੜ੍ਹਾ ਬਣਾਉਣ ਦੀ ਸੇਵਾ ਕਿਹੜੀ ਜੋੜੀ ਨੂੰ ਸੌਂਪੀ?","options":["ਭਾਈ ਗੁਰਦਾਸ ਜੀ — ਭਾਈ ਮਨੀ ਸਿੰਘ ਜੀ","ਬਾਬਾ ਗੁਰਦਿੱਤਾ ਜੀ — ਬਾਬਾ ਅਟੱਲ ਰਾਇ ਜੀ","ਬਾਬਾ ਬੁੱਢਾ ਜੀ — ਭਾਈ ਗੁਰਦਾਸ ਜੀ","ਭਾਈ ਮਨੀ ਸਿੰਘ ਜੀ — ਭਾਈ ਨੰਦ ਲਾਲ ਜੀ"],"explanation":"ਬਾਬਾ ਬੁੱਢਾ ਜੀ ਤੇ ਭਾਈ ਗੁਰਦਾਸ ਜੀ ਨੇ ਸ੍ਰੀ ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਦੇ ਸਾਹਮਣੇ ਥੜ੍ਹਾ ਬਣਾਇਆ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/musicology-and-musicians/dhadi/
+  G("PGK-001-GAP-401","gurus","Medium",2,
+    {"stem":"In what capacity did Abdullah and Nattha of Sursingh serve at Guru Hargobind’s assemblies?","options":["Masands","Granthis","Dhadis","Scribes"],"explanation":"The two dhadis sang heroic ballads before the congregation."},
+    {"stem":"सूरसिंह के अब्दुल्ला और नत्था गुरु हरगोबिंद साहिब जी के दरबार में किस रूप में सेवा करते थे?","options":["मसंद","ग्रंथी","ढाडी","लिखारी"],"explanation":"दोनों ढाडी संगत के सामने वीरता की वारें गाते थे।"},
+    {"stem":"ਸੁਰਸਿੰਘ ਦੇ ਅਬਦੁੱਲਾ ਤੇ ਨੱਥਾ ਗੁਰੂ ਹਰਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ ਦੇ ਦਰਬਾਰ ਵਿੱਚ ਕਿਸ ਰੂਪ ਵਿੱਚ ਸੇਵਾ ਕਰਦੇ ਸਨ?","options":["ਮਸੰਦ","ਗ੍ਰੰਥੀ","ਢਾਡੀ","ਲਿਖਾਰੀ"],"explanation":"ਦੋਵੇਂ ਢਾਡੀ ਸੰਗਤ ਨੂੰ ਸੂਰਮਿਆਂ ਦੀਆਂ ਵਾਰਾਂ ਸੁਣਾਉਂਦੇ ਸਨ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-gurus/hargobind-guru/
+  G("PGK-001-GAP-402","gurus","Medium",3,
+    {"stem":"Who was the daughter of Guru Hargobind?","options":["Bibi Bhani","Bibi Amro","Bibi Dani","Bibi Viro"],"explanation":"Bibi Viro was the sister of Baba Gurditta and Guru Tegh Bahadur."},
+    {"stem":"गुरु हरगोबिंद साहिब जी की पुत्री कौन थीं?","options":["बीबी भानी जी","बीबी अमरो जी","बीबी दानी जी","बीबी वीरो जी"],"explanation":"बीबी वीरो जी बाबा गुरदित्ता जी और गुरु तेग बहादुर जी की बहन थीं।"},
+    {"stem":"ਗੁਰੂ ਹਰਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ ਦੀ ਧੀ ਕੌਣ ਸਨ?","options":["ਬੀਬੀ ਭਾਨੀ ਜੀ","ਬੀਬੀ ਅਮਰੋ ਜੀ","ਬੀਬੀ ਦਾਨੀ ਜੀ","ਬੀਬੀ ਵੀਰੋ ਜੀ"],"explanation":"ਬੀਬੀ ਵੀਰੋ ਜੀ ਬਾਬਾ ਗੁਰਦਿੱਤਾ ਜੀ ਤੇ ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਦੀ ਭੈਣ ਸਨ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/https/wwwthesikhencyclopediacom/gurudwara-mata-kaulsar-sahib-amritsar/
+  G("PGK-001-GAP-403","gurus","Medium",0,
+    {"stem":"Which son of Guru Hargobind is commemorated by the shrine immediately east of Kaulsar in Amritsar?","options":["Baba Atal Rai","Baba Gurditta","Ram Rai","Dhir Mal"],"explanation":"Gurdwara Baba Atal Sahib stands beside Kaulsar in memory of Baba Atal Rai."},
+    {"stem":"अमृतसर में कौलसर के ठीक पूर्व में बना गुरुद्वारा गुरु हरगोबिंद साहिब जी के किस पुत्र की याद में है?","options":["बाबा अटल राय जी","बाबा गुरदित्ता जी","राम राय","धीर मल"],"explanation":"कौलसर के पास गुरुद्वारा बाबा अटल साहिब बाबा अटल राय जी की याद में बना है।"},
+    {"stem":"ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਕੌਲਸਰ ਦੇ ਚੜ੍ਹਦੇ ਪਾਸੇ ਬਣਿਆ ਗੁਰਦੁਆਰਾ ਗੁਰੂ ਹਰਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ ਦੇ ਕਿਹੜੇ ਪੁੱਤਰ ਦੀ ਯਾਦ ਵਿੱਚ ਹੈ?","options":["ਬਾਬਾ ਅਟੱਲ ਰਾਇ ਜੀ","ਬਾਬਾ ਗੁਰਦਿੱਤਾ ਜੀ","ਰਾਮ ਰਾਇ","ਧੀਰ ਮੱਲ"],"explanation":"ਕੌਲਸਰ ਕੋਲ ਗੁਰਦੁਆਰਾ ਬਾਬਾ ਅਟੱਲ ਸਾਹਿਬ ਬਾਬਾ ਅਟੱਲ ਰਾਇ ਜੀ ਦੀ ਯਾਦ ਵਿੱਚ ਬਣਿਆ ਹੈ।"}),
+  // https://utsav.gov.in/public/view-event/jyoti-jot-shri-guru-har-rai-ji
+  G("PGK-001-GAP-404","gurus","Medium",2,
+    {"stem":"In which year was Guru Har Rai born?","options":["1621","1644","1630","1656"],"explanation":"Guru Har Rai was born at Kiratpur Sahib in 1630."},
+    {"stem":"गुरु हरि राय जी का जन्म किस वर्ष हुआ था?","options":["1621","1644","1630","1656"],"explanation":"गुरु हरि राय जी का जन्म 1630 में कीरतपुर साहिब में हुआ था।"},
+    {"stem":"ਗੁਰੂ ਹਰਿ ਰਾਇ ਜੀ ਦਾ ਜਨਮ ਕਿਹੜੇ ਸਾਲ ਹੋਇਆ ਸੀ?","options":["1621","1644","1630","1656"],"explanation":"ਗੁਰੂ ਹਰਿ ਰਾਇ ਜੀ ਦਾ ਜਨਮ 1630 ਵਿੱਚ ਕੀਰਤਪੁਰ ਸਾਹਿਬ ਵਿਖੇ ਹੋਇਆ ਸੀ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-har-rai-sahib/
+  G("PGK-001-GAP-405","gurus","Medium",0,
+    {"stem":"Who was the mother of Guru Har Rai?","options":["Mata Nihal Kaur","Mata Nanaki","Mata Krishan Kaur","Mata Ganga"],"explanation":"Guru Har Rai was the son of Baba Gurditta and Mata Nihal Kaur, also known as Mata Ananti."},
+    {"stem":"गुरु हरि राय जी की माता कौन थीं?","options":["माता निहाल कौर जी","माता नानकी जी","माता कृष्ण कौर जी","माता गंगा जी"],"explanation":"गुरु हरि राय जी के पिता बाबा गुरदित्ता जी और माता निहाल कौर जी थीं। माता जी को अनंती जी भी कहा जाता था।"},
+    {"stem":"ਗੁਰੂ ਹਰਿ ਰਾਇ ਜੀ ਦੇ ਮਾਤਾ ਜੀ ਕੌਣ ਸਨ?","options":["ਮਾਤਾ ਨਿਹਾਲ ਕੌਰ ਜੀ","ਮਾਤਾ ਨਾਨਕੀ ਜੀ","ਮਾਤਾ ਕ੍ਰਿਸ਼ਨ ਕੌਰ ਜੀ","ਮਾਤਾ ਗੰਗਾ ਜੀ"],"explanation":"ਗੁਰੂ ਹਰਿ ਰਾਇ ਜੀ ਦੇ ਪਿਤਾ ਬਾਬਾ ਗੁਰਦਿੱਤਾ ਜੀ ਤੇ ਮਾਤਾ ਨਿਹਾਲ ਕੌਰ ਜੀ ਸਨ। ਮਾਤਾ ਜੀ ਨੂੰ ਅਨੰਤੀ ਜੀ ਵੀ ਕਹਿੰਦੇ ਸਨ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/hindu-bhagats-and-poets-and-punjabi-officials/dhir-mall/
+  G("PGK-001-GAP-406","gurus","Medium",0,
+    {"stem":"Which elder brother of Guru Har Rai established a rival centre at Kartarpur?","options":["Dhir Mal","Ram Rai","Mahadev","Prithi Chand"],"explanation":"Dhir Mal set up his own centre at Kartarpur and appointed his own masands."},
+    {"stem":"गुरु हरि राय जी के किस बड़े भाई ने करतारपुर में अलग गद्दी स्थापित की थी?","options":["धीर मल","राम राय","महादेव","पृथी चंद"],"explanation":"धीर मल ने करतारपुर में अलग गद्दी स्थापित कर अपने मसंद नियुक्त किए।"},
+    {"stem":"ਗੁਰੂ ਹਰਿ ਰਾਇ ਜੀ ਦੇ ਕਿਹੜੇ ਵੱਡੇ ਭਰਾ ਨੇ ਕਰਤਾਰਪੁਰ ਵਿੱਚ ਵੱਖਰੀ ਗੱਦੀ ਕਾਇਮ ਕੀਤੀ ਸੀ?","options":["ਧੀਰ ਮੱਲ","ਰਾਮ ਰਾਇ","ਮਹਾਦੇਵ","ਪ੍ਰਿਥੀ ਚੰਦ"],"explanation":"ਧੀਰ ਮੱਲ ਨੇ ਕਰਤਾਰਪੁਰ ਵਿੱਚ ਵੱਖਰੀ ਗੱਦੀ ਕਾਇਮ ਕਰ ਕੇ ਆਪਣੇ ਮਸੰਦ ਥਾਪੇ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-har-rai-sahib/
+  G("PGK-001-GAP-407","gurus","Easy",0,
+    {"stem":"Which pair names the two sons of Guru Har Rai?","options":["Ram Rai — Har Krishan","Dhir Mal — Ram Rai","Prithi Chand — Mahadev","Dhir Mal — Har Krishan"],"explanation":"Ram Rai was the elder son. The younger son became Guru Har Krishan."},
+    {"stem":"गुरु हरि राय जी के दोनों पुत्र कौन थे?","options":["राम राय — हरिकृष्ण","धीर मल — राम राय","पृथी चंद — महादेव","धीर मल — हरिकृष्ण"],"explanation":"राम राय बड़े पुत्र थे। छोटे पुत्र आगे चलकर गुरु हरिकृष्ण जी बने।"},
+    {"stem":"ਗੁਰੂ ਹਰਿ ਰਾਇ ਜੀ ਦੇ ਦੋਵੇਂ ਪੁੱਤਰ ਕੌਣ ਸਨ?","options":["ਰਾਮ ਰਾਇ — ਹਰਿਕ੍ਰਿਸ਼ਨ","ਧੀਰ ਮੱਲ — ਰਾਮ ਰਾਇ","ਪ੍ਰਿਥੀ ਚੰਦ — ਮਹਾਦੇਵ","ਧੀਰ ਮੱਲ — ਹਰਿਕ੍ਰਿਸ਼ਨ"],"explanation":"ਰਾਮ ਰਾਇ ਵੱਡੇ ਪੁੱਤਰ ਸਨ। ਛੋਟੇ ਪੁੱਤਰ ਅੱਗੇ ਚੱਲ ਕੇ ਗੁਰੂ ਹਰਿਕ੍ਰਿਸ਼ਨ ਜੀ ਬਣੇ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-har-rai-sahib/
+  G("PGK-001-GAP-408","gurus","Hard",0,
+    {"stem":"According to the SGPC, which regions had Guru Har Rai visited before Yar Beg Khan attacked his party?","options":["Malwa — Doaba","Majha — Malwa","Doaba — Pothohar","Majha — Pothohar"],"explanation":"The attack occurred as the Guru returned from Malwa and Doaba. His guards repelled it."},
+    {"stem":"शिरोमणि गुरुद्वारा प्रबंधक कमेटी के अनुसार यार बेग ख़ान के हमले से पहले गुरु हरि राय जी किन इलाकों की यात्रा करके लौट रहे थे?","options":["मालवा — दोआबा","माझा — मालवा","दोआबा — पोठोहार","माझा — पोठोहार"],"explanation":"गुरु जी मालवा और दोआबा से लौट रहे थे। उनके साथ चल रहे सैनिकों ने हमला विफल कर दिया।"},
+    {"stem":"ਸ਼੍ਰੋਮਣੀ ਗੁਰਦੁਆਰਾ ਪ੍ਰਬੰਧਕ ਕਮੇਟੀ ਅਨੁਸਾਰ ਯਾਰ ਬੇਗ ਖ਼ਾਨ ਦੇ ਹਮਲੇ ਵੇਲੇ ਗੁਰੂ ਹਰਿ ਰਾਇ ਜੀ ਕਿਹੜੇ ਇਲਾਕਿਆਂ ਦੀ ਯਾਤਰਾ ਤੋਂ ਪਰਤ ਰਹੇ ਸਨ?","options":["ਮਾਲਵਾ — ਦੋਆਬਾ","ਮਾਝਾ — ਮਾਲਵਾ","ਦੋਆਬਾ — ਪੋਠੋਹਾਰ","ਮਾਝਾ — ਪੋਠੋਹਾਰ"],"explanation":"ਗੁਰੂ ਜੀ ਮਾਲਵੇ ਤੇ ਦੁਆਬੇ ਤੋਂ ਪਰਤ ਰਹੇ ਸਨ। ਉਨ੍ਹਾਂ ਦੇ ਨਾਲ ਚੱਲ ਰਹੇ ਸਿਪਾਹੀਆਂ ਨੇ ਹਮਲਾ ਪਛਾੜ ਦਿੱਤਾ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-har-rai-sahib/
+  G("PGK-001-GAP-409","gurus","Medium",0,
+    {"stem":"Which act of Ram Rai at the Mughal court led Guru Har Rai to break ties with him?","options":["Changing a word of Gurbani","Accepting a jagir","Refusing to visit Delhi","Supporting Dara Shikoh"],"explanation":"Ram Rai altered a word to please Aurangzeb. The Guru insisted that the original wording of Gurbani be preserved."},
+    {"stem":"मुग़ल दरबार में राम राय के किस काम के कारण गुरु हरि राय जी ने उनसे नाता तोड़ लिया?","options":["गुरबाणी का एक शब्द बदलना","जागीर स्वीकार करना","दिल्ली जाने से इनकार करना","दारा शिकोह का साथ देना"],"explanation":"राम राय ने औरंगज़ेब को प्रसन्न करने के लिए गुरबाणी का एक शब्द बदल दिया। गुरु जी ने गुरबाणी के मूल पाठ में बदलाव स्वीकार नहीं किया।"},
+    {"stem":"ਮੁਗ਼ਲ ਦਰਬਾਰ ਵਿੱਚ ਰਾਮ ਰਾਇ ਦੇ ਕਿਹੜੇ ਕੰਮ ਕਾਰਨ ਗੁਰੂ ਹਰਿ ਰਾਇ ਜੀ ਨੇ ਉਨ੍ਹਾਂ ਨਾਲੋਂ ਨਾਤਾ ਤੋੜ ਲਿਆ?","options":["ਗੁਰਬਾਣੀ ਦਾ ਇੱਕ ਲਫ਼ਜ਼ ਬਦਲਣਾ","ਜਾਗੀਰ ਲੈਣਾ","ਦਿੱਲੀ ਜਾਣ ਤੋਂ ਇਨਕਾਰ ਕਰਨਾ","ਦਾਰਾ ਸ਼ਿਕੋਹ ਦਾ ਸਾਥ ਦੇਣਾ"],"explanation":"ਰਾਮ ਰਾਇ ਨੇ ਔਰੰਗਜ਼ੇਬ ਨੂੰ ਖ਼ੁਸ਼ ਕਰਨ ਲਈ ਗੁਰਬਾਣੀ ਦਾ ਇੱਕ ਲਫ਼ਜ਼ ਬਦਲ ਦਿੱਤਾ। ਗੁਰੂ ਜੀ ਨੇ ਗੁਰਬਾਣੀ ਦੇ ਮੂਲ ਪਾਠ ਵਿੱਚ ਤਬਦੀਲੀ ਪ੍ਰਵਾਨ ਨਾ ਕੀਤੀ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-har-krishan-sahib/
+  G("PGK-001-GAP-410","gurus","Medium",0,
+    {"stem":"In which year was Guru Har Krishan born?","options":["1656","1644","1661","1664"],"explanation":"Guru Har Krishan was born at Kiratpur Sahib in 1656."},
+    {"stem":"गुरु हरिकृष्ण जी का जन्म किस वर्ष हुआ था?","options":["1656","1644","1661","1664"],"explanation":"गुरु हरिकृष्ण जी का जन्म 1656 में कीरतपुर साहिब में हुआ था।"},
+    {"stem":"ਗੁਰੂ ਹਰਿਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਜਨਮ ਕਿਹੜੇ ਸਾਲ ਹੋਇਆ ਸੀ?","options":["1656","1644","1661","1664"],"explanation":"ਗੁਰੂ ਹਰਿਕ੍ਰਿਸ਼ਨ ਜੀ ਦਾ ਜਨਮ 1656 ਵਿੱਚ ਕੀਰਤਪੁਰ ਸਾਹਿਬ ਵਿਖੇ ਹੋਇਆ ਸੀ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-har-krishan-sahib/
+  G("PGK-001-GAP-411","gurus","Medium",3,
+    {"stem":"Who was the mother of Guru Har Krishan?","options":["Mata Nihal Kaur","Mata Gujri","Mata Ganga","Mata Krishan Kaur"],"explanation":"Mata Krishan Kaur is also known as Mata Sulakhni in accounts of Guru Har Krishan’s life."},
+    {"stem":"गुरु हरिकृष्ण जी की माता कौन थीं?","options":["माता निहाल कौर जी","माता गुजरी जी","माता गंगा जी","माता कृष्ण कौर जी"],"explanation":"गुरु हरिकृष्ण जी की जीवनियों में माता कृष्ण कौर जी का नाम माता सुलखनी जी भी मिलता है।"},
+    {"stem":"ਗੁਰੂ ਹਰਿਕ੍ਰਿਸ਼ਨ ਜੀ ਦੇ ਮਾਤਾ ਜੀ ਕੌਣ ਸਨ?","options":["ਮਾਤਾ ਨਿਹਾਲ ਕੌਰ ਜੀ","ਮਾਤਾ ਗੁਜਰੀ ਜੀ","ਮਾਤਾ ਗੰਗਾ ਜੀ","ਮਾਤਾ ਕ੍ਰਿਸ਼ਨ ਕੌਰ ਜੀ"],"explanation":"ਗੁਰੂ ਹਰਿਕ੍ਰਿਸ਼ਨ ਜੀ ਦੀਆਂ ਜੀਵਨੀਆਂ ਵਿੱਚ ਮਾਤਾ ਕ੍ਰਿਸ਼ਨ ਕੌਰ ਜੀ ਦਾ ਨਾਂ ਮਾਤਾ ਸੁਲੱਖਣੀ ਜੀ ਵੀ ਮਿਲਦਾ ਹੈ।"}),
+  // https://www.thesikhencyclopedia.com/har-krishan-guru/
+  G("PGK-001-GAP-412","gurus","Hard",1,
+    {"stem":"After passing through Ropar on the way to Delhi, in which order did Guru Har Krishan visit these towns?","options":["Rajpura → Banur → Ambala","Banur → Rajpura → Ambala","Ambala → Banur → Rajpura","Banur → Ambala → Rajpura"],"explanation":"From Ropar, the route led through Banur and Rajpura to Ambala."},
+    {"stem":"दिल्ली जाते समय रोपड़ से आगे गुरु हरिकृष्ण जी इन नगरों से किस क्रम में गुज़रे?","options":["राजपुरा → बनूड़ → अंबाला","बनूड़ → राजपुरा → अंबाला","अंबाला → बनूड़ → राजपुरा","बनूड़ → अंबाला → राजपुरा"],"explanation":"रोपड़ से गुरु जी बनूड़ और फिर राजपुरा होते हुए अंबाला पहुँचे।"},
+    {"stem":"ਦਿੱਲੀ ਜਾਂਦਿਆਂ ਰੋਪੜ ਤੋਂ ਅੱਗੇ ਗੁਰੂ ਹਰਿਕ੍ਰਿਸ਼ਨ ਜੀ ਇਨ੍ਹਾਂ ਸ਼ਹਿਰਾਂ ਵਿੱਚੋਂ ਕਿਸ ਕ੍ਰਮ ਵਿੱਚ ਲੰਘੇ?","options":["ਰਾਜਪੁਰਾ → ਬਨੂੜ → ਅੰਬਾਲਾ","ਬਨੂੜ → ਰਾਜਪੁਰਾ → ਅੰਬਾਲਾ","ਅੰਬਾਲਾ → ਬਨੂੜ → ਰਾਜਪੁਰਾ","ਬਨੂੜ → ਅੰਬਾਲਾ → ਰਾਜਪੁਰਾ"],"explanation":"ਰੋਪੜ ਤੋਂ ਗੁਰੂ ਜੀ ਪਹਿਲਾਂ ਬਨੂੜ ਤੇ ਫਿਰ ਰਾਜਪੁਰਾ ਹੁੰਦੇ ਹੋਏ ਅੰਬਾਲੇ ਪਹੁੰਚੇ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-har-krishan-sahib/
+  G("PGK-001-GAP-413","gurus","Medium",1,
+    {"stem":"According to Sikh tradition, which pandit questioned Guru Har Krishan about the Gita at Panjokhra?","options":["Kirpa Ram","Lal Chand","Shiv Datt","Gopal Das"],"explanation":"The account names Pandit Lal Chand, who heard Chhaju explain the Gita."},
+    {"stem":"सिख परंपरा के अनुसार पंजोखरा में किस पंडित ने गुरु हरिकृष्ण जी से गीता के अर्थ पूछे थे?","options":["कृपा राम","लाल चंद","शिव दत्त","गोपाल दास"],"explanation":"साखी के अनुसार पंडित लाल चंद ने छज्जू से गीता के अर्थ सुने।"},
+    {"stem":"ਸਿੱਖ ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਪੰਜੋਖਰੇ ਵਿੱਚ ਕਿਹੜੇ ਪੰਡਿਤ ਨੇ ਗੁਰੂ ਹਰਿਕ੍ਰਿਸ਼ਨ ਜੀ ਤੋਂ ਗੀਤਾ ਦੇ ਅਰਥ ਪੁੱਛੇ ਸਨ?","options":["ਕਿਰਪਾ ਰਾਮ","ਲਾਲ ਚੰਦ","ਸ਼ਿਵ ਦੱਤ","ਗੋਪਾਲ ਦਾਸ"],"explanation":"ਸਾਖੀ ਅਨੁਸਾਰ ਪੰਡਿਤ ਲਾਲ ਚੰਦ ਨੇ ਛੱਜੂ ਤੋਂ ਗੀਤਾ ਦੇ ਅਰਥ ਸੁਣੇ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-har-krishan-sahib/
+  G("PGK-001-GAP-414","gurus","Easy",0,
+    {"stem":"Which disease did Guru Har Krishan contract while caring for the sick in Delhi?","options":["Smallpox","Cholera","Malaria","Plague"],"explanation":"Guru Har Krishan contracted smallpox shortly before his passing in 1664."},
+    {"stem":"दिल्ली में बीमारों की सेवा करते हुए गुरु हरिकृष्ण जी को कौन-सा रोग हुआ था?","options":["चेचक","हैजा","मलेरिया","प्लेग"],"explanation":"1664 में ज्योति जोत समाने से कुछ समय पहले गुरु जी को चेचक हुई थी।"},
+    {"stem":"ਦਿੱਲੀ ਵਿੱਚ ਬਿਮਾਰਾਂ ਦੀ ਸੇਵਾ ਕਰਦਿਆਂ ਗੁਰੂ ਹਰਿਕ੍ਰਿਸ਼ਨ ਜੀ ਨੂੰ ਕਿਹੜੀ ਬਿਮਾਰੀ ਹੋ ਗਈ ਸੀ?","options":["ਚੇਚਕ","ਹੈਜ਼ਾ","ਮਲੇਰੀਆ","ਪਲੇਗ"],"explanation":"1664 ਵਿੱਚ ਜੋਤੀ ਜੋਤ ਸਮਾਉਣ ਤੋਂ ਕੁਝ ਸਮਾਂ ਪਹਿਲਾਂ ਗੁਰੂ ਜੀ ਨੂੰ ਚੇਚਕ ਹੋ ਗਈ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/har-krishan-guru/
+  G("PGK-001-GAP-415","gurus","Hard",1,
+    {"stem":"According to The Encyclopaedia of Sikhism, which sangats were on their way when Guru Har Krishan was asked to halt at Panjokhra?","options":["Patna — Dhaka — Assam","Peshawar — Kabul — Kashmir","Multan — Lahore — Delhi","Ajmer — Agra — Mathura"],"explanation":"A Sikh requested the halt so visitors from Peshawar, Kabul and Kashmir could meet the Guru."},
+    {"stem":"सिख धर्म के विश्वकोश के अनुसार किन स्थानों की संगतों के आने की सूचना देकर गुरु हरिकृष्ण जी से पंजोखरा में रुकने की विनती की गई?","options":["पटना — ढाका — असम","पेशावर — काबुल — कश्मीर","मुल्तान — लाहौर — दिल्ली","अजमेर — आगरा — मथुरा"],"explanation":"एक सिख ने विनती की कि पेशावर, काबुल और कश्मीर से आ रही संगतों को भी गुरु जी के दर्शन मिल सकें।"},
+    {"stem":"ਸਿੱਖ ਧਰਮ ਦੇ ਵਿਸ਼ਵਕੋਸ਼ ਅਨੁਸਾਰ ਕਿਹੜੀਆਂ ਥਾਵਾਂ ਤੋਂ ਸੰਗਤਾਂ ਆਉਣ ਦੀ ਖ਼ਬਰ ਦੇ ਕੇ ਗੁਰੂ ਹਰਿਕ੍ਰਿਸ਼ਨ ਜੀ ਨੂੰ ਪੰਜੋਖਰੇ ਰੁਕਣ ਦੀ ਬੇਨਤੀ ਕੀਤੀ ਗਈ?","options":["ਪਟਨਾ — ਢਾਕਾ — ਅਸਾਮ","ਪੇਸ਼ਾਵਰ — ਕਾਬੁਲ — ਕਸ਼ਮੀਰ","ਮੁਲਤਾਨ — ਲਾਹੌਰ — ਦਿੱਲੀ","ਅਜਮੇਰ — ਆਗਰਾ — ਮਥੁਰਾ"],"explanation":"ਇੱਕ ਸਿੱਖ ਨੇ ਬੇਨਤੀ ਕੀਤੀ ਕਿ ਪੇਸ਼ਾਵਰ, ਕਾਬੁਲ ਤੇ ਕਸ਼ਮੀਰ ਤੋਂ ਆ ਰਹੀਆਂ ਸੰਗਤਾਂ ਵੀ ਗੁਰੂ ਜੀ ਦੇ ਦਰਸ਼ਨ ਕਰ ਸਕਣ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-tegh-bahadur-sahib/
+  G("PGK-001-GAP-416","gurus","Medium",2,
+    {"stem":"In which year was Guru Tegh Bahadur born?","options":["1595","1606","1621","1630"],"explanation":"Guru Tegh Bahadur was born at Amritsar in 1621."},
+    {"stem":"गुरु तेग बहादुर जी का जन्म किस वर्ष हुआ था?","options":["1595","1606","1621","1630"],"explanation":"गुरु तेग बहादुर जी का जन्म 1621 में अमृतसर में हुआ था।"},
+    {"stem":"ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਦਾ ਜਨਮ ਕਿਹੜੇ ਸਾਲ ਹੋਇਆ ਸੀ?","options":["1595","1606","1621","1630"],"explanation":"ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਦਾ ਜਨਮ 1621 ਵਿੱਚ ਅੰਮ੍ਰਿਤਸਰ ਵਿਖੇ ਹੋਇਆ ਸੀ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-tegh-bahadur-sahib/
+  G("PGK-001-GAP-417","gurus","Easy",1,
+    {"stem":"What was Guru Tegh Bahadur’s childhood name?","options":["Suraj Mal","Tyag Mal","Ani Rai","Atal Rai"],"explanation":"He was called Tyag Mal in childhood. Suraj Mal and Atal Rai were his brothers."},
+    {"stem":"गुरु तेग बहादुर जी का बचपन का नाम क्या था?","options":["सूरज मल","त्याग मल","अणी राय","अटल राय"],"explanation":"बचपन में उनका नाम त्याग मल था। सूरज मल और अटल राय उनके भाई थे।"},
+    {"stem":"ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਦਾ ਬਚਪਨ ਦਾ ਨਾਂ ਕੀ ਸੀ?","options":["ਸੂਰਜ ਮੱਲ","ਤਿਆਗ ਮੱਲ","ਅਣੀ ਰਾਇ","ਅਟੱਲ ਰਾਇ"],"explanation":"ਉਨ੍ਹਾਂ ਦਾ ਬਚਪਨ ਦਾ ਨਾਂ ਤਿਆਗ ਮੱਲ ਸੀ। ਸੂਰਜ ਮੱਲ ਤੇ ਅਟੱਲ ਰਾਇ ਉਨ੍ਹਾਂ ਦੇ ਭਰਾ ਸਨ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-tegh-bahadur-sahib/
+  G("PGK-001-GAP-418","gurus","Medium",0,
+    {"stem":"In whose memory did Guru Tegh Bahadur name Chakk Nanaki?","options":["Mata Nanaki","Mata Gujri","Mata Ganga","Mata Nihal Kaur"],"explanation":"He named the settlement after his mother, Mata Nanaki."},
+    {"stem":"गुरु तेग बहादुर जी ने चक्क नानकी का नाम किसकी याद में रखा था?","options":["माता नानकी जी","माता गुजरी जी","माता गंगा जी","माता निहाल कौर जी"],"explanation":"गुरु जी ने इस बस्ती का नाम अपनी माता नानकी जी के नाम पर रखा था।"},
+    {"stem":"ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਨੇ ਚੱਕ ਨਾਨਕੀ ਦਾ ਨਾਂ ਕਿਸ ਦੀ ਯਾਦ ਵਿੱਚ ਰੱਖਿਆ ਸੀ?","options":["ਮਾਤਾ ਨਾਨਕੀ ਜੀ","ਮਾਤਾ ਗੁਜਰੀ ਜੀ","ਮਾਤਾ ਗੰਗਾ ਜੀ","ਮਾਤਾ ਨਿਹਾਲ ਕੌਰ ਜੀ"],"explanation":"ਗੁਰੂ ਜੀ ਨੇ ਇਸ ਨਗਰ ਦਾ ਨਾਂ ਆਪਣੇ ਮਾਤਾ ਜੀ ਦੀ ਯਾਦ ਵਿੱਚ ਚੱਕ ਨਾਨਕੀ ਰੱਖਿਆ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-gurus/tegh-bahadur-guru
+  G("PGK-001-GAP-419","gurus","Hard",1,
+    {"stem":"Which raga in Sri Guru Granth Sahib contains hymns by Guru Tegh Bahadur alone?","options":["Tilang","Jaijavanti","Gauri","Bilaval"],"explanation":"All the hymns under Raga Jaijavanti are by the ninth Guru."},
+    {"stem":"श्री गुरु ग्रंथ साहिब के किस राग में केवल गुरु तेग बहादुर जी की बाणी है?","options":["तिलंग","जैजावंती","गौड़ी","बिलावल"],"explanation":"राग जैजावंती के सभी शबद नौवें गुरु की रचना हैं।"},
+    {"stem":"ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦੇ ਕਿਹੜੇ ਰਾਗ ਵਿੱਚ ਸਿਰਫ਼ ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਦੀ ਬਾਣੀ ਦਰਜ ਹੈ?","options":["ਤਿਲੰਗ","ਜੈਜਾਵੰਤੀ","ਗਉੜੀ","ਬਿਲਾਵਲ"],"explanation":"ਰਾਗ ਜੈਜਾਵੰਤੀ ਦੇ ਸਾਰੇ ਸ਼ਬਦ ਨੌਵੇਂ ਪਾਤਸ਼ਾਹ ਦੇ ਹਨ।"}),
+  // https://www.thesikhencyclopedia.com/historical-gurdwaras-in-punjab/bhora-sahib-gurudwara-anandpur/
+  G("PGK-001-GAP-420","gurus","Medium",2,
+    {"stem":"In which town is the Bhora Sahib at Guru Ka Mahal where Guru Tegh Bahadur meditated and composed hymns?","options":["Bakala","Amritsar","Anandpur Sahib","Kiratpur Sahib"],"explanation":"This Bhora Sahib is part of the Guru Ka Mahal complex at Anandpur Sahib."},
+    {"stem":"गुरु का महल परिसर में वह भोरा साहिब किस नगर में है जहाँ गुरु तेग बहादुर जी ने सिमरन किया और बाणी रची?","options":["बकाला","अमृतसर","आनंदपुर साहिब","कीरतपुर साहिब"],"explanation":"यह भोरा साहिब आनंदपुर साहिब के गुरु का महल परिसर में है।"},
+    {"stem":"ਗੁਰੂ ਕਾ ਮਹਿਲ ਵਿਖੇ ਉਹ ਭੋਰਾ ਸਾਹਿਬ ਕਿਹੜੇ ਨਗਰ ਵਿੱਚ ਹੈ ਜਿੱਥੇ ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਨੇ ਸਿਮਰਨ ਕੀਤਾ ਤੇ ਬਾਣੀ ਰਚੀ?","options":["ਬਕਾਲਾ","ਅੰਮ੍ਰਿਤਸਰ","ਅਨੰਦਪੁਰ ਸਾਹਿਬ","ਕੀਰਤਪੁਰ ਸਾਹਿਬ"],"explanation":"ਇਹ ਭੋਰਾ ਸਾਹਿਬ ਅਨੰਦਪੁਰ ਸਾਹਿਬ ਵਿਖੇ ਗੁਰੂ ਕਾ ਮਹਿਲ ਦਾ ਹਿੱਸਾ ਹੈ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-tegh-bahadur-sahib/
+  G("PGK-001-GAP-421","gurus","Hard",0,
+    {"stem":"According to the SGPC, where was Guru Tegh Bahadur held after his arrest near Malikpur Ranghran in 1675?","options":["Bassi Pathana","Sirhind","Lahore","Patna"],"explanation":"The SGPC account places the Guru and his companions in the prison at Bassi Pathana."},
+    {"stem":"शिरोमणि गुरुद्वारा प्रबंधक कमेटी के अनुसार 1675 में मलिकपुर रंगड़ां के पास गिरफ़्तारी के बाद गुरु तेग बहादुर जी को कहाँ बंदी रखा गया?","options":["बस्सी पठाना","सरहिंद","लाहौर","पटना"],"explanation":"कमेटी के अनुसार गुरु जी और उनके साथियों को बस्सी पठाना की जेल में रखा गया।"},
+    {"stem":"ਸ਼੍ਰੋਮਣੀ ਗੁਰਦੁਆਰਾ ਪ੍ਰਬੰਧਕ ਕਮੇਟੀ ਅਨੁਸਾਰ 1675 ਵਿੱਚ ਮਲਿਕਪੁਰ ਰੰਘੜਾਂ ਨੇੜੇ ਗ੍ਰਿਫ਼ਤਾਰੀ ਮਗਰੋਂ ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਨੂੰ ਕਿੱਥੇ ਬੰਦੀ ਰੱਖਿਆ ਗਿਆ?","options":["ਬੱਸੀ ਪਠਾਣਾਂ","ਸਰਹਿੰਦ","ਲਾਹੌਰ","ਪਟਨਾ"],"explanation":"ਕਮੇਟੀ ਅਨੁਸਾਰ ਗੁਰੂ ਜੀ ਤੇ ਉਨ੍ਹਾਂ ਦੇ ਸਾਥੀਆਂ ਨੂੰ ਬੱਸੀ ਪਠਾਣਾਂ ਦੀ ਜੇਲ੍ਹ ਵਿੱਚ ਰੱਖਿਆ ਗਿਆ ਸੀ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-gobind-singh-sahib/
+  G("PGK-001-GAP-422","gurus","Easy",1,
+    {"stem":"By what name was Guru Gobind Singh known before the creation of the Khalsa?","options":["Tyag Mal","Gobind Rai","Ram Rai","Gobind Das"],"explanation":"Gobind Rai took the name Gobind Singh after receiving Amrit from the Panj Pyare."},
+    {"stem":"खालसा पंथ की स्थापना से पहले गुरु गोबिंद सिंह जी किस नाम से जाने जाते थे?","options":["त्याग मल","गोबिंद राय","राम राय","गोबिंद दास"],"explanation":"पंज प्यारों से अमृत छकने के बाद गोबिंद राय जी का नाम गोबिंद सिंह हुआ।"},
+    {"stem":"ਖ਼ਾਲਸਾ ਪੰਥ ਦੀ ਸਾਜਨਾ ਤੋਂ ਪਹਿਲਾਂ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੂੰ ਕਿਸ ਨਾਂ ਨਾਲ ਜਾਣਿਆ ਜਾਂਦਾ ਸੀ?","options":["ਤਿਆਗ ਮੱਲ","ਗੋਬਿੰਦ ਰਾਇ","ਰਾਮ ਰਾਇ","ਗੋਬਿੰਦ ਦਾਸ"],"explanation":"ਪੰਜ ਪਿਆਰਿਆਂ ਤੋਂ ਅੰਮ੍ਰਿਤ ਛਕਣ ਮਗਰੋਂ ਗੋਬਿੰਦ ਰਾਇ ਜੀ ਦਾ ਨਾਂ ਗੋਬਿੰਦ ਸਿੰਘ ਹੋਇਆ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-gobind-singh-sahib/
+  G("PGK-001-GAP-423","gurus","Medium",3,
+    {"stem":"Where did Guru Gobind Singh carry out much of his literary work during his stay on the Yamuna?","options":["Patna","Nanded","Muktsar","Paonta Sahib"],"explanation":"The Guru moved to Paonta Sahib in 1685 and devoted much of his time there to poetry."},
+    {"stem":"यमुना के किनारे अपने प्रवास के दौरान गुरु गोबिंद सिंह जी ने अपनी अनेक साहित्यिक रचनाएँ कहाँ लिखीं?","options":["पटना","नांदेड़","मुक्तसर","पांवटा साहिब"],"explanation":"1685 में गुरु जी पांवटा साहिब पहुँचे। वहाँ उन्होंने काव्य रचना में काफ़ी समय लगाया।"},
+    {"stem":"ਯਮੁਨਾ ਕੰਢੇ ਠਹਿਰਨ ਵੇਲੇ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੇ ਆਪਣੀਆਂ ਕਈ ਸਾਹਿਤਕ ਰਚਨਾਵਾਂ ਕਿੱਥੇ ਲਿਖੀਆਂ?","options":["ਪਟਨਾ","ਨਾਂਦੇੜ","ਮੁਕਤਸਰ","ਪਾਉਂਟਾ ਸਾਹਿਬ"],"explanation":"1685 ਵਿੱਚ ਗੁਰੂ ਜੀ ਪਾਉਂਟਾ ਸਾਹਿਬ ਪਹੁੰਚੇ। ਉੱਥੇ ਉਨ੍ਹਾਂ ਨੇ ਕਾਵਿ ਰਚਨਾ ਵਿੱਚ ਕਾਫ਼ੀ ਸਮਾਂ ਲਾਇਆ।"}),
+  // https://www.thesikhencyclopedia.com/sri-guru-granth-sahib-and-guru-gobind-singhs-bani/bachitra-natak/
+  G("PGK-001-GAP-424","gurus","Medium",3,
+    {"stem":"Which text in the Dasam Granth contains an autobiographical account traditionally attributed to Guru Gobind Singh?","options":["Sri Gur Sobha","Prachin Panth Prakash","Nanak Prakash","Bachittar Natak"],"explanation":"Bachittar Natak contains a first-person narrative of events in the Guru’s life."},
+    {"stem":"दसम ग्रंथ की किस रचना में गुरु गोबिंद सिंह जी के जीवन का आत्मकथात्मक वर्णन मिलता है?","options":["श्री गुर सोभा","प्राचीन पंथ प्रकाश","नानक प्रकाश","बचित्तर नाटक"],"explanation":"बचित्तर नाटक में गुरु जी के जीवन की घटनाओं का वर्णन गुरु जी के अपने शब्दों में मिलता है।"},
+    {"stem":"ਦਸਮ ਗ੍ਰੰਥ ਦੀ ਕਿਹੜੀ ਰਚਨਾ ਵਿੱਚ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦੇ ਜੀਵਨ ਦਾ ਵਰਣਨ ਸਵੈਜੀਵਨੀ ਦੇ ਰੂਪ ਵਿੱਚ ਮਿਲਦਾ ਹੈ?","options":["ਸ੍ਰੀ ਗੁਰ ਸੋਭਾ","ਪ੍ਰਾਚੀਨ ਪੰਥ ਪ੍ਰਕਾਸ਼","ਨਾਨਕ ਪ੍ਰਕਾਸ਼","ਬਚਿੱਤਰ ਨਾਟਕ"],"explanation":"ਬਚਿੱਤਰ ਨਾਟਕ ਵਿੱਚ ਗੁਰੂ ਜੀ ਦੇ ਜੀਵਨ ਦੀਆਂ ਘਟਨਾਵਾਂ ਉਨ੍ਹਾਂ ਦੀ ਆਪਣੀ ਜ਼ੁਬਾਨੀ ਦਰਜ ਹਨ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-gobind-singh-sahib/
+  G("PGK-001-GAP-425","gurus","Easy",2,
+    {"stem":"Which place became known as Guru Ki Kashi because scholars gathered there during Guru Gobind Singh’s stay?","options":["Anandpur Sahib","Paonta Sahib","Talwandi Sabo","Nanded"],"explanation":"The work of scholars and scribes at Talwandi Sabo earned it this name."},
+    {"stem":"गुरु गोबिंद सिंह जी के प्रवास के दौरान विद्वानों के एकत्र होने से कौन-सा स्थान गुरु की काशी कहलाया?","options":["आनंदपुर साहिब","पांवटा साहिब","तलवंडी साबो","नांदेड़"],"explanation":"तलवंडी साबो में विद्वानों और लिखारियों के काम के कारण इसे गुरु की काशी कहा गया।"},
+    {"stem":"ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦੇ ਠਹਿਰਾਅ ਵੇਲੇ ਵਿਦਵਾਨਾਂ ਦੇ ਇਕੱਠ ਕਾਰਨ ਕਿਹੜੀ ਥਾਂ ਗੁਰੂ ਕੀ ਕਾਸ਼ੀ ਅਖਵਾਈ?","options":["ਅਨੰਦਪੁਰ ਸਾਹਿਬ","ਪਾਉਂਟਾ ਸਾਹਿਬ","ਤਲਵੰਡੀ ਸਾਬੋ","ਨਾਂਦੇੜ"],"explanation":"ਤਲਵੰਡੀ ਸਾਬੋ ਵਿੱਚ ਵਿਦਵਾਨਾਂ ਤੇ ਲਿਖਾਰੀਆਂ ਦੇ ਕੰਮ ਕਾਰਨ ਇਸ ਨੂੰ ਗੁਰੂ ਕੀ ਕਾਸ਼ੀ ਕਿਹਾ ਗਿਆ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-gobind-singh-sahib/
+  G("PGK-001-GAP-426","gurus","Medium",0,
+    {"stem":"How many arrows from his own quiver did Guru Gobind Singh give Banda Singh Bahadur before sending him to Punjab?","options":["5","3","7","10"],"explanation":"At Nanded the Guru gave him five arrows and sent a group of Sikhs with him."},
+    {"stem":"बंदा सिंह बहादुर को पंजाब भेजने से पहले गुरु गोबिंद सिंह जी ने अपने तरकश से कितने तीर दिए थे?","options":["5","3","7","10"],"explanation":"नांदेड़ में गुरु जी ने उन्हें पाँच तीर दिए और सिखों का एक जत्था उनके साथ भेजा।"},
+    {"stem":"ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੂੰ ਪੰਜਾਬ ਭੇਜਣ ਤੋਂ ਪਹਿਲਾਂ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੇ ਆਪਣੇ ਭੱਥੇ ਵਿੱਚੋਂ ਕਿੰਨੇ ਤੀਰ ਦਿੱਤੇ ਸਨ?","options":["5","3","7","10"],"explanation":"ਨਾਂਦੇੜ ਵਿਖੇ ਗੁਰੂ ਜੀ ਨੇ ਉਨ੍ਹਾਂ ਨੂੰ ਪੰਜ ਤੀਰ ਦਿੱਤੇ ਤੇ ਸਿੱਖਾਂ ਦਾ ਇੱਕ ਜਥਾ ਉਨ੍ਹਾਂ ਨਾਲ ਭੇਜਿਆ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-gobind-singh-sahib/
+  G("PGK-001-GAP-427","gurus","Medium",0,
+    {"stem":"On which river is Nanded, where Guru Gobind Singh passed away in 1708?","options":["Godavari","Krishna","Narmada","Tapi"],"explanation":"Nanded stands on the Godavari in Maharashtra."},
+    {"stem":"जिस नांदेड़ नगर में गुरु गोबिंद सिंह जी 1708 में ज्योति जोत समाए, वह किस नदी के किनारे है?","options":["गोदावरी","कृष्णा","नर्मदा","ताप्ती"],"explanation":"नांदेड़ महाराष्ट्र में गोदावरी नदी के किनारे है।"},
+    {"stem":"ਜਿਸ ਨਾਂਦੇੜ ਸ਼ਹਿਰ ਵਿੱਚ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ 1708 ਵਿੱਚ ਜੋਤੀ ਜੋਤ ਸਮਾਏ, ਉਹ ਕਿਹੜੀ ਨਦੀ ਦੇ ਕੰਢੇ ਹੈ?","options":["ਗੋਦਾਵਰੀ","ਕ੍ਰਿਸ਼ਨਾ","ਨਰਮਦਾ","ਤਾਪਤੀ"],"explanation":"ਨਾਂਦੇੜ ਮਹਾਰਾਸ਼ਟਰ ਵਿੱਚ ਗੋਦਾਵਰੀ ਨਦੀ ਦੇ ਕੰਢੇ ਹੈ।"}),
 ]);
 
 export function generatePgkSyllabusGapReviewV1(locale: PgkGapLocaleV1): readonly PgkGapQuestionV1[] {
