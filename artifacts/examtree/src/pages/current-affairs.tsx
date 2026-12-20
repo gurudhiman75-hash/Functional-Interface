@@ -290,9 +290,9 @@ export default function CurrentAffairsPage({ publicReader = false }: { publicRea
             )}
             {topics.length > 1 && (
               <div className="ca-topic-chips" role="group" aria-label="Filter by topic">
-                <button type="button" aria-pressed={topic === "all"} className={topic === "all" ? "is-active" : ""} onClick={() => setTopic("all")}>All ({stories.length})</button>
+                <button type="button" data-topic="all" aria-pressed={topic === "all"} className={topic === "all" ? "is-active" : ""} onClick={() => setTopic("all")}>All ({stories.length})</button>
                 {topics.map(([key, info]) => (
-                  <button key={key} type="button" aria-pressed={topic === key} className={topic === key ? "is-active" : ""} onClick={() => setTopic(key)}>{info.label} ({info.count})</button>
+                  <button key={key} type="button" data-topic={key} aria-pressed={topic === key} className={topic === key ? "is-active" : ""} onClick={() => setTopic(key)}>{info.label} ({info.count})</button>
                 ))}
               </div>
             )}

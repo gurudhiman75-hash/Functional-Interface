@@ -20,14 +20,14 @@ export function StoryCard({ story, date, language, saved, onSave, href }: { stor
   const { revision, background } = studentStoryDetails(story.more ?? []);
   const onlyBackground = background.length === 1 && storySectionKind(background[0]!.label) === "background";
   return (
-    <article className="ca-story" lang={locale}>
+    <article className="ca-story" lang={locale} data-topic={story.topics[0]}>
       {onSave && (
         <button type="button" className="ca-save" aria-pressed={saved} onClick={onSave} aria-label={`${saved ? labels.remove : labels.save}: ${story.title}`} data-date={date} data-lang={language}>
           <Bookmark size={19} fill={saved ? "currentColor" : "none"} aria-hidden="true" />
         </button>
       )}
       {story.topics.length > 0 && (
-        <p className="ca-topics">{story.topics.map((key) => <span key={key}>{story.topicLabels[key] ?? key}</span>)}</p>
+        <p className="ca-topics">{story.topics.map((key) => <span key={key} data-topic={key}>{story.topicLabels[key] ?? key}</span>)}</p>
       )}
       <h3>{href ? <a href={href} className="hover:underline">{story.title}</a> : story.title}</h3>
       {story.image && (
