@@ -1,6 +1,6 @@
 export type PgkGapLocaleV1 = "en" | "hi" | "pa";
 export type PgkGapDifficultyV1 = "Easy" | "Medium" | "Hard";
-export type PgkGapTopicV1 = "granth" | "sufi" | "water" | "dialect" | "movements" | "press" | "gurus" | "banda" | "treaties" | "patronage" | "crops" | "frontier" | "memorials" | "crafts" | "wetlands" | "energy" | "sikhHistory" | "literature" | "birthCustoms" | "weddingCustoms" | "mourning" | "festivals" | "regionalFairs" | "socialCustoms" | "customsReview" | "bhakti" | "sikhTeachings" | "udasis" | "gurbani" | "sikhInstitutions";
+export type PgkGapTopicV1 = "granth" | "sufi" | "water" | "dialect" | "movements" | "press" | "gurus" | "banda" | "treaties" | "patronage" | "sikhEmpire" | "crops" | "frontier" | "memorials" | "crafts" | "wetlands" | "energy" | "sikhHistory" | "literature" | "birthCustoms" | "weddingCustoms" | "mourning" | "festivals" | "regionalFairs" | "socialCustoms" | "customsReview" | "bhakti" | "sikhTeachings" | "udasis" | "gurbani" | "sikhInstitutions";
 
 type GapLocalizedV1 = Readonly<{ stem: string; options: readonly [string, string, string, string]; explanation: string }>;
 
@@ -51,6 +51,7 @@ export const PGK_001_SYLLABUS_GAP_CP_BY_TOPIC_V1 = Object.freeze({
   banda: "PGK-001-CP-013",
   treaties: "PGK-001-CP-016",
   patronage: "PGK-001-CP-015",
+  sikhEmpire: "PGK-001-CP-015",
   crops: "PGK-001-CP-008",
   frontier: "PGK-001-CP-017",
   memorials: "PGK-001-CP-026",
@@ -2589,6 +2590,346 @@ export const PGK_001_SYLLABUS_GAP_CONCEPTS_V1: readonly PgkGapConceptV1[] = Obje
     {"stem":"Which two of Guru Tegh Bahadur’s companions martyred in Delhi were brothers?","options":["Bhai Mati Das and Bhai Sati Das","Bhai Jaita and Bhai Dayala","Bhai Dayala and Bhai Mati Das","Bhai Sati Das and Bhai Dayala"],"explanation":"Bhai Sati Das was the younger brother of Bhai Mati Das. Both served the ninth Guru."},
     {"stem":"दिल्ली में शहीद हुए गुरु तेग बहादुर जी के साथियों में कौन से दो सगे भाई थे?","options":["भाई मती दास और भाई सती दास","भाई जैता और भाई दयाला","भाई दयाला और भाई मती दास","भाई सती दास और भाई दयाला"],"explanation":"भाई सती दास, भाई मती दास के छोटे भाई थे। दोनों ने नौवें गुरु जी की सेवा की।"},
     {"stem":"ਦਿੱਲੀ ਵਿੱਚ ਸ਼ਹੀਦ ਹੋਏ ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਦੇ ਸਾਥੀਆਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਦੋ ਸਕੇ ਭਰਾ ਸਨ?","options":["ਭਾਈ ਮਤੀ ਦਾਸ ਤੇ ਭਾਈ ਸਤੀ ਦਾਸ","ਭਾਈ ਜੈਤਾ ਤੇ ਭਾਈ ਦਿਆਲਾ","ਭਾਈ ਦਿਆਲਾ ਤੇ ਭਾਈ ਮਤੀ ਦਾਸ","ਭਾਈ ਸਤੀ ਦਾਸ ਤੇ ਭਾਈ ਦਿਆਲਾ"],"explanation":"ਭਾਈ ਸਤੀ ਦਾਸ ਭਾਈ ਮਤੀ ਦਾਸ ਦੇ ਛੋਟੇ ਭਰਾ ਸਨ। ਦੋਵਾਂ ਨੇ ਨੌਵੇਂ ਗੁਰੂ ਜੀ ਦੀ ਸੇਵਾ ਕੀਤੀ।"}),
+  // https://sgpc.net/gazette/2018/October/October-English.pdf#page=2
+  G("PGK-001-GAP-508","banda","Easy",2,
+    {"stem":"Where was Banda Singh Bahadur born?","options":["Poonch","Jammu","Rajouri","Reasi"],"explanation":"He was born at Rajouri in 1670, long before his move to the Deccan."},
+    {"stem":"बंदा सिंह बहादुर का जन्म कहाँ हुआ था?","options":["पुंछ","जम्मू","राजौरी","रियासी"],"explanation":"उनका जन्म 1670 में राजौरी में हुआ था। वे बाद में दक्कन गए।"},
+    {"stem":"ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦਾ ਜਨਮ ਕਿੱਥੇ ਹੋਇਆ ਸੀ?","options":["ਪੁਣਛ","ਜੰਮੂ","ਰਾਜੌਰੀ","ਰਿਆਸੀ"],"explanation":"ਉਨ੍ਹਾਂ ਦਾ ਜਨਮ 1670 ਵਿੱਚ ਰਾਜੌਰੀ ਵਿਖੇ ਹੋਇਆ ਸੀ। ਉਹ ਬਾਅਦ ਵਿੱਚ ਦੱਖਣ ਵੱਲ ਗਏ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/https/wwwthesikhencyclopediacom/gurudwara-banda-ghat-nanded/
+  G("PGK-001-GAP-509","banda","Medium",0,
+    {"stem":"Which gurdwara in Nanded marks the site of Madho Das’s ashram?","options":["Banda Ghat","Hira Ghat","Shikar Ghat","Sangat Sahib"],"explanation":"Banda Ghat stands by the Godavari where Madho Das met Guru Gobind Singh."},
+    {"stem":"नांदेड़ में माधो दास के आश्रम की जगह कौन सा गुरुद्वारा है?","options":["बंदा घाट","हीरा घाट","शिकार घाट","संगत साहिब"],"explanation":"गोदावरी के किनारे बंदा घाट में माधो दास की भेंट गुरु गोबिंद सिंह जी से हुई थी।"},
+    {"stem":"ਨਾਂਦੇੜ ਵਿੱਚ ਮਾਧੋ ਦਾਸ ਦੇ ਡੇਰੇ ਵਾਲੀ ਥਾਂ ਕਿਹੜਾ ਗੁਰਦੁਆਰਾ ਹੈ?","options":["ਬੰਦਾ ਘਾਟ","ਹੀਰਾ ਘਾਟ","ਸ਼ਿਕਾਰ ਘਾਟ","ਸੰਗਤ ਸਾਹਿਬ"],"explanation":"ਗੋਦਾਵਰੀ ਕੰਢੇ ਬੰਦਾ ਘਾਟ ਵਿਖੇ ਮਾਧੋ ਦਾਸ ਦੀ ਮੁਲਾਕਾਤ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨਾਲ ਹੋਈ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-martyrs/baj-singh/
+  G("PGK-001-GAP-510","banda","Medium",2,
+    {"stem":"Who was among the five Sikhs sent from the Deccan with Banda Singh Bahadur in 1708?","options":["Baghel Singh","Kapur Singh","Baj Singh","Charat Singh"],"explanation":"Baj Singh accompanied Banda Singh to Punjab and later fought at Chappar Chiri."},
+    {"stem":"1708 में बंदा सिंह बहादुर के साथ दक्कन से भेजे गए पाँच सिखों में कौन शामिल थे?","options":["बघेल सिंह","कपूर सिंह","बाज सिंह","चढ़त सिंह"],"explanation":"बाज सिंह बंदा सिंह के साथ पंजाब आए और बाद में चप्पड़चिड़ी में लड़े।"},
+    {"stem":"1708 ਵਿੱਚ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨਾਲ ਦੱਖਣ ਤੋਂ ਭੇਜੇ ਗਏ ਪੰਜ ਸਿੱਖਾਂ ਵਿੱਚ ਕੌਣ ਸ਼ਾਮਲ ਸਨ?","options":["ਬਘੇਲ ਸਿੰਘ","ਕਪੂਰ ਸਿੰਘ","ਬਾਜ ਸਿੰਘ","ਚੜ੍ਹਤ ਸਿੰਘ"],"explanation":"ਬਾਜ ਸਿੰਘ ਬੰਦਾ ਸਿੰਘ ਨਾਲ ਪੰਜਾਬ ਆਏ ਤੇ ਬਾਅਦ ਵਿੱਚ ਚੱਪੜਚਿੜੀ ਵਿਖੇ ਲੜੇ।"}),
+  // https://www.thesikhencyclopedia.com/samana/
+  G("PGK-001-GAP-511","banda","Medium",3,
+    {"stem":"Which town attacked by Banda Singh in 1709 was the home of the executioners of Guru Tegh Bahadur and the younger Sahibzadas?","options":["Sirhind","Sadhaura","Kapuri","Samana"],"explanation":"The executioners came from Samana. The executions took place in Delhi and Sirhind respectively."},
+    {"stem":"1709 में बंदा सिंह ने किस नगर पर हमला किया जहाँ से गुरु तेग बहादुर जी और छोटे साहिबज़ादों के जल्लाद आए थे?","options":["सरहिंद","सढ़ौरा","कपूरी","समाना"],"explanation":"जल्लाद समाना के थे। शहादतें क्रमशः दिल्ली और सरहिंद में हुईं।"},
+    {"stem":"1709 ਵਿੱਚ ਬੰਦਾ ਸਿੰਘ ਨੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਉੱਤੇ ਹਮਲਾ ਕੀਤਾ ਜਿੱਥੋਂ ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਤੇ ਛੋਟੇ ਸਾਹਿਬਜ਼ਾਦਿਆਂ ਦੇ ਜੱਲਾਦ ਆਏ ਸਨ?","options":["ਸਰਹਿੰਦ","ਸਢੌਰਾ","ਕਪੂਰੀ","ਸਮਾਣਾ"],"explanation":"ਜੱਲਾਦ ਸਮਾਣੇ ਦੇ ਸਨ। ਸ਼ਹੀਦੀਆਂ ਕ੍ਰਮਵਾਰ ਦਿੱਲੀ ਤੇ ਸਰਹਿੰਦ ਵਿੱਚ ਹੋਈਆਂ।"}),
+  // https://www.thesikhencyclopedia.com/muslims-rulers-and-sufi-saints/sher-muhammad-khan-nawab/
+  G("PGK-001-GAP-512","banda","Hard",0,
+    {"stem":"Who led the Malerkotla contingent in Wazir Khan’s army at Chappar Chiri?","options":["Sher Muhammad Khan","Zakariya Khan","Abdus Samad Khan","Usman Khan"],"explanation":"Nawab Sher Muhammad Khan of Malerkotla was killed in this battle in 1710."},
+    {"stem":"चप्पड़चिड़ी में वज़ीर ख़ान की सेना में मलेरकोटला की टुकड़ी का नेतृत्व किसने किया?","options":["शेर मुहम्मद ख़ान","ज़करिया ख़ान","अब्दुस समद ख़ान","उसमान ख़ान"],"explanation":"मलेरकोटला के नवाब शेर मुहम्मद ख़ान 1710 की इस लड़ाई में मारे गए।"},
+    {"stem":"ਚੱਪੜਚਿੜੀ ਵਿੱਚ ਵਜ਼ੀਰ ਖ਼ਾਨ ਦੀ ਫ਼ੌਜ ਵਿੱਚ ਮਲੇਰਕੋਟਲੇ ਦੀ ਟੁਕੜੀ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?","options":["ਸ਼ੇਰ ਮੁਹੰਮਦ ਖ਼ਾਨ","ਜ਼ਕਰੀਆ ਖ਼ਾਨ","ਅਬਦੁਸ ਸਮਦ ਖ਼ਾਨ","ਉਸਮਾਨ ਖ਼ਾਨ"],"explanation":"ਮਲੇਰਕੋਟਲੇ ਦੇ ਨਵਾਬ ਸ਼ੇਰ ਮੁਹੰਮਦ ਖ਼ਾਨ 1710 ਦੀ ਇਸ ਲੜਾਈ ਵਿੱਚ ਮਾਰੇ ਗਏ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-martyrs/ali-singh/
+  G("PGK-001-GAP-513","banda","Medium",2,
+    {"stem":"Who became governor and deputy governor of Sirhind respectively after its capture by Banda Singh Bahadur?","options":["Baj Singh and Fateh Singh","Fateh Singh and Binod Singh","Baj Singh and Ali Singh","Ali Singh and Baj Singh"],"explanation":"Baj Singh took charge of Sirhind with Ali Singh as his deputy. Fateh Singh administered Samana."},
+    {"stem":"बंदा सिंह बहादुर की सरहिंद विजय के बाद वहाँ के सूबेदार और नायब सूबेदार क्रमशः कौन बने?","options":["बाज सिंह और फ़तेह सिंह","फ़तेह सिंह और बिनोद सिंह","बाज सिंह और अली सिंह","अली सिंह और बाज सिंह"],"explanation":"सरहिंद का प्रबंध बाज सिंह को मिला और अली सिंह उनके नायब बने। फ़तेह सिंह ने समाना सँभाला।"},
+    {"stem":"ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦੀ ਸਰਹਿੰਦ ਜਿੱਤ ਮਗਰੋਂ ਉੱਥੇ ਸੂਬੇਦਾਰ ਤੇ ਨਾਇਬ ਸੂਬੇਦਾਰ ਕ੍ਰਮਵਾਰ ਕੌਣ ਬਣੇ?","options":["ਬਾਜ ਸਿੰਘ ਤੇ ਫ਼ਤਿਹ ਸਿੰਘ","ਫ਼ਤਿਹ ਸਿੰਘ ਤੇ ਬਿਨੋਦ ਸਿੰਘ","ਬਾਜ ਸਿੰਘ ਤੇ ਅਲੀ ਸਿੰਘ","ਅਲੀ ਸਿੰਘ ਤੇ ਬਾਜ ਸਿੰਘ"],"explanation":"ਸਰਹਿੰਦ ਦਾ ਪ੍ਰਬੰਧ ਬਾਜ ਸਿੰਘ ਨੂੰ ਮਿਲਿਆ ਤੇ ਅਲੀ ਸਿੰਘ ਉਨ੍ਹਾਂ ਦੇ ਨਾਇਬ ਬਣੇ। ਫ਼ਤਿਹ ਸਿੰਘ ਨੇ ਸਮਾਣਾ ਸੰਭਾਲਿਆ।"}),
+  // https://www.thesikhencyclopedia.com/architecture/mukhlisgarh-fort/
+  G("PGK-001-GAP-514","banda","Medium",3,
+    {"stem":"After the victories at Sadhaura and Sirhind, Banda Singh controlled much of the tract between which two rivers?","options":["Ravi and Chenab","Beas and Ravi","Sutlej and Beas","Yamuna and Sutlej"],"explanation":"The victories of 1710 extended his power across much of the plain between the Yamuna and the Sutlej."},
+    {"stem":"सढ़ौरा और सरहिंद की जीत के बाद किन दो नदियों के बीच के बड़े हिस्से पर बंदा सिंह का अधिकार हुआ?","options":["रावी और चिनाब","ब्यास और रावी","सतलुज और ब्यास","यमुना और सतलुज"],"explanation":"1710 की इन जीतों से यमुना और सतलुज के बीच के बड़े मैदानी क्षेत्र में उनका राज फैल गया।"},
+    {"stem":"ਸਢੌਰੇ ਤੇ ਸਰਹਿੰਦ ਦੀ ਜਿੱਤ ਮਗਰੋਂ ਕਿਹੜੇ ਦੋ ਦਰਿਆਵਾਂ ਵਿਚਲੇ ਵੱਡੇ ਇਲਾਕੇ ਉੱਤੇ ਬੰਦਾ ਸਿੰਘ ਦਾ ਕਬਜ਼ਾ ਹੋਇਆ?","options":["ਰਾਵੀ ਤੇ ਝਨਾਂ","ਬਿਆਸ ਤੇ ਰਾਵੀ","ਸਤਲੁਜ ਤੇ ਬਿਆਸ","ਯਮੁਨਾ ਤੇ ਸਤਲੁਜ"],"explanation":"1710 ਦੀਆਂ ਇਨ੍ਹਾਂ ਜਿੱਤਾਂ ਨਾਲ ਯਮੁਨਾ ਤੇ ਸਤਲੁਜ ਵਿਚਲੇ ਵੱਡੇ ਮੈਦਾਨੀ ਇਲਾਕੇ ਵਿੱਚ ਉਨ੍ਹਾਂ ਦਾ ਰਾਜ ਫੈਲ ਗਿਆ।"}),
+  // https://www.thesikhencyclopedia.com/architecture/mukhlisgarh-fort/
+  G("PGK-001-GAP-515","banda","Hard",1,
+    {"stem":"During whose reign was the fort later called Lohgarh by Banda Singh originally built by Mukhlis Khan?","options":["Bahadur Shah I","Shah Jahan","Aurangzeb","Akbar"],"explanation":"Mukhlis Khan built the fort in the Shivalik foothills during Shah Jahan’s reign. Banda Singh later made it his headquarters."},
+    {"stem":"मुखलिस ख़ान ने किसके शासन में वह किला बनवाया था जिसे बाद में बंदा सिंह ने लोहगढ़ नाम दिया?","options":["बहादुर शाह प्रथम","शाहजहाँ","औरंगज़ेब","अकबर"],"explanation":"मुखलिस ख़ान ने शाहजहाँ के समय शिवालिक की तलहटी में यह किला बनवाया। बाद में बंदा सिंह ने इसे अपना मुख्य केंद्र बनाया।"},
+    {"stem":"ਮੁਖ਼ਲਿਸ ਖ਼ਾਨ ਨੇ ਕਿਸ ਦੇ ਰਾਜ ਵੇਲੇ ਉਹ ਕਿਲ੍ਹਾ ਬਣਵਾਇਆ ਸੀ ਜਿਸ ਦਾ ਨਾਂ ਬਾਅਦ ਵਿੱਚ ਬੰਦਾ ਸਿੰਘ ਨੇ ਲੋਹਗੜ੍ਹ ਰੱਖਿਆ?","options":["ਬਹਾਦਰ ਸ਼ਾਹ ਪਹਿਲਾ","ਸ਼ਾਹ ਜਹਾਨ","ਔਰੰਗਜ਼ੇਬ","ਅਕਬਰ"],"explanation":"ਮੁਖ਼ਲਿਸ ਖ਼ਾਨ ਨੇ ਸ਼ਾਹ ਜਹਾਨ ਵੇਲੇ ਸ਼ਿਵਾਲਿਕ ਦੇ ਪੈਰਾਂ ਵਿੱਚ ਇਹ ਕਿਲ੍ਹਾ ਬਣਵਾਇਆ। ਬਾਅਦ ਵਿੱਚ ਬੰਦਾ ਸਿੰਘ ਨੇ ਇਸ ਨੂੰ ਆਪਣਾ ਮੁੱਖ ਕੇਂਦਰ ਬਣਾਇਆ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/philosophy/degh-tegh-fateh/
+  G("PGK-001-GAP-516","banda","Medium",1,
+    {"stem":"In the inscription on Banda Singh’s seal, what did Degh and Tegh symbolise respectively?","options":["Trade and agriculture","Providing food and defending justice","Collecting revenue and minting coins","Defending justice and providing food"],"explanation":"Degh is the cauldron used to feed people. Tegh is the sword, a symbol of the defence of justice."},
+    {"stem":"बंदा सिंह की मुहर पर देग और तेग क्रमशः किसके प्रतीक थे?","options":["व्यापार और खेती के","भोजन बाँटने और न्याय की रक्षा के","कर वसूलने और सिक्के ढालने के","न्याय की रक्षा और भोजन बाँटने के"],"explanation":"देग भोजन पकाने का बड़ा बर्तन है। तेग यानी तलवार न्याय की रक्षा की प्रतीक है।"},
+    {"stem":"ਬੰਦਾ ਸਿੰਘ ਦੀ ਮੋਹਰ ਉੱਤੇ ਦੇਗ ਤੇ ਤੇਗ ਕ੍ਰਮਵਾਰ ਕਾਹਦੇ ਪ੍ਰਤੀਕ ਸਨ?","options":["ਵਪਾਰ ਤੇ ਖੇਤੀ ਦੇ","ਭੋਜਨ ਵੰਡਣ ਤੇ ਨਿਆਂ ਦੀ ਰਾਖੀ ਦੇ","ਕਰ ਵਸੂਲਣ ਤੇ ਸਿੱਕੇ ਢਾਲਣ ਦੇ","ਨਿਆਂ ਦੀ ਰਾਖੀ ਤੇ ਭੋਜਨ ਵੰਡਣ ਦੇ"],"explanation":"ਦੇਗ ਭੋਜਨ ਪਕਾਉਣ ਵਾਲਾ ਵੱਡਾ ਭਾਂਡਾ ਹੈ। ਤੇਗ ਭਾਵ ਤਲਵਾਰ ਨਿਆਂ ਦੀ ਰਾਖੀ ਦਾ ਪ੍ਰਤੀਕ ਹੈ।"}),
+  // https://www.thesikhencyclopedia.com/gulab-singh-bakhshi/
+  G("PGK-001-GAP-517","banda","Medium",0,
+    {"stem":"Whom did Mughal troops mistake for Banda Singh when they entered Lohgarh in 1710?","options":["Gulab Singh Bakhshi","Binod Singh","Fateh Singh","Baj Singh"],"explanation":"They captured Gulab Singh Bakhshi while Banda Singh escaped towards the hills."},
+    {"stem":"1710 में लोहगढ़ में दाखिल हुई मुग़ल सेना ने किसे बंदा सिंह समझकर पकड़ लिया?","options":["गुलाब सिंह बख़्शी","बिनोद सिंह","फ़तेह सिंह","बाज सिंह"],"explanation":"मुग़ल सेना ने गुलाब सिंह बख़्शी को पकड़ लिया जबकि बंदा सिंह पहाड़ियों की ओर निकल गए।"},
+    {"stem":"1710 ਵਿੱਚ ਲੋਹਗੜ੍ਹ ਅੰਦਰ ਦਾਖ਼ਲ ਹੋਈ ਮੁਗ਼ਲ ਫ਼ੌਜ ਨੇ ਕਿਸ ਨੂੰ ਬੰਦਾ ਸਿੰਘ ਸਮਝ ਕੇ ਫੜ ਲਿਆ?","options":["ਗੁਲਾਬ ਸਿੰਘ ਬਖ਼ਸ਼ੀ","ਬਿਨੋਦ ਸਿੰਘ","ਫ਼ਤਿਹ ਸਿੰਘ","ਬਾਜ ਸਿੰਘ"],"explanation":"ਮੁਗ਼ਲ ਫ਼ੌਜ ਨੇ ਗੁਲਾਬ ਸਿੰਘ ਬਖ਼ਸ਼ੀ ਨੂੰ ਫੜ ਲਿਆ ਜਦਕਿ ਬੰਦਾ ਸਿੰਘ ਪਹਾੜਾਂ ਵੱਲ ਨਿਕਲ ਗਏ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-struggle-against-mughal-empire-1708-1799/fatuhat-namah-i-samadi/
+  G("PGK-001-GAP-518","banda","Hard",3,
+    {"stem":"Which pair of towns did Banda Singh capture in the Punjab plains before his last stand at Gurdas Nangal, according to Fatuhat Nama-i-Samadi?","options":["Sirhind and Sadhaura","Lahore and Kasur","Samana and Kapuri","Pathankot and Gurdaspur"],"explanation":"The account describes his return to the plains and capture of Pathankot and Gurdaspur before the siege."},
+    {"stem":"फ़ुतूहातनामा-ए-समदी के अनुसार गुरदास नंगल के अंतिम मोर्चे से पहले बंदा सिंह ने मैदानों में लौटकर किन दो नगरों पर अधिकार किया?","options":["सरहिंद और सढ़ौरा","लाहौर और कसूर","समाना और कपूरी","पठानकोट और गुरदासपुर"],"explanation":"इस विवरण के अनुसार घेराबंदी से पहले बंदा सिंह ने मैदानों में लौटकर पठानकोट और गुरदासपुर जीत लिए थे।"},
+    {"stem":"ਫ਼ਤੂਹਾਤਨਾਮਾ-ਏ-ਸਮਦੀ ਅਨੁਸਾਰ ਗੁਰਦਾਸ ਨੰਗਲ ਦੇ ਆਖ਼ਰੀ ਮੋਰਚੇ ਤੋਂ ਪਹਿਲਾਂ ਬੰਦਾ ਸਿੰਘ ਨੇ ਮੈਦਾਨਾਂ ਵਿੱਚ ਪਰਤ ਕੇ ਕਿਹੜੇ ਦੋ ਸ਼ਹਿਰ ਜਿੱਤੇ?","options":["ਸਰਹਿੰਦ ਤੇ ਸਢੌਰਾ","ਲਾਹੌਰ ਤੇ ਕਸੂਰ","ਸਮਾਣਾ ਤੇ ਕਪੂਰੀ","ਪਠਾਨਕੋਟ ਤੇ ਗੁਰਦਾਸਪੁਰ"],"explanation":"ਇਸ ਵੇਰਵੇ ਅਨੁਸਾਰ ਘੇਰਾਬੰਦੀ ਤੋਂ ਪਹਿਲਾਂ ਬੰਦਾ ਸਿੰਘ ਨੇ ਮੈਦਾਨਾਂ ਵਿੱਚ ਪਰਤ ਕੇ ਪਠਾਨਕੋਟ ਤੇ ਗੁਰਦਾਸਪੁਰ ਜਿੱਤੇ ਸਨ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-struggle-against-mughal-empire-1708-1799/fatuhat-namah-i-samadi/
+  G("PGK-001-GAP-519","banda","Medium",1,
+    {"stem":"How long did the Mughal siege of Gurdas Nangal last in 1715?","options":["About twelve months","About eight months","About five months","About three months"],"explanation":"The siege began in April and ended in early December, after the supply routes had been cut."},
+    {"stem":"1715 में गुरदास नंगल की मुग़ल घेराबंदी कितने समय तक चली?","options":["लगभग बारह महीने","लगभग आठ महीने","लगभग पाँच महीने","लगभग तीन महीने"],"explanation":"घेरा अप्रैल से दिसंबर के शुरू तक रहा। रसद पहुँचने के रास्ते बंद कर दिए गए थे।"},
+    {"stem":"1715 ਵਿੱਚ ਗੁਰਦਾਸ ਨੰਗਲ ਦੀ ਮੁਗ਼ਲ ਘੇਰਾਬੰਦੀ ਕਿੰਨਾ ਸਮਾਂ ਚੱਲੀ?","options":["ਲਗਭਗ ਬਾਰਾਂ ਮਹੀਨੇ","ਲਗਭਗ ਅੱਠ ਮਹੀਨੇ","ਲਗਭਗ ਪੰਜ ਮਹੀਨੇ","ਲਗਭਗ ਤਿੰਨ ਮਹੀਨੇ"],"explanation":"ਘੇਰਾ ਅਪਰੈਲ ਤੋਂ ਦਸੰਬਰ ਦੇ ਸ਼ੁਰੂ ਤੱਕ ਰਿਹਾ। ਰਸਦ ਪਹੁੰਚਣ ਦੇ ਰਾਹ ਬੰਦ ਕਰ ਦਿੱਤੇ ਗਏ ਸਨ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-struggle-against-mughal-empire-1708-1799/fatuhat-namah-i-samadi/
+  G("PGK-001-GAP-520","banda","Hard",0,
+    {"stem":"Which fortified place was Banda Singh unable to reach before taking shelter at Gurdas Nangal?","options":["Gurdaspur","Samana","Sirhind","Rahon"],"explanation":"He had stocked the fort at Gurdaspur but had to defend a walled compound at nearby Gurdas Nangal."},
+    {"stem":"गुरदास नंगल में शरण लेने से पहले बंदा सिंह किस किले तक नहीं पहुँच पाए?","options":["गुरदासपुर","समाना","सरहिंद","राहों"],"explanation":"उन्होंने गुरदासपुर के किले में रसद जमा की थी लेकिन पास के गुरदास नंगल की हवेली में मोर्चा लेना पड़ा।"},
+    {"stem":"ਗੁਰਦਾਸ ਨੰਗਲ ਵਿੱਚ ਪਨਾਹ ਲੈਣ ਤੋਂ ਪਹਿਲਾਂ ਬੰਦਾ ਸਿੰਘ ਕਿਹੜੇ ਕਿਲ੍ਹੇ ਤੱਕ ਨਹੀਂ ਪਹੁੰਚ ਸਕੇ?","options":["ਗੁਰਦਾਸਪੁਰ","ਸਮਾਣਾ","ਸਰਹਿੰਦ","ਰਾਹੋਂ"],"explanation":"ਉਨ੍ਹਾਂ ਨੇ ਗੁਰਦਾਸਪੁਰ ਦੇ ਕਿਲ੍ਹੇ ਵਿੱਚ ਰਸਦ ਇਕੱਠੀ ਕੀਤੀ ਸੀ ਪਰ ਨੇੜੇ ਹੀ ਗੁਰਦਾਸ ਨੰਗਲ ਦੀ ਹਵੇਲੀ ਵਿੱਚ ਮੋਰਚਾ ਲਾਉਣਾ ਪਿਆ।"}),
+  // https://indianexpress.com/article/cities/delhi/mehrauli-home-to-the-qutub-complex-and-the-capitals-layered-past-7857833/
+  G("PGK-001-GAP-521","banda","Easy",3,
+    {"stem":"In which part of Delhi is Gurdwara Shahidi Asthan Baba Banda Singh Bahadur located?","options":["Majnu ka Tila","Chandni Chowk","Raisina","Mehrauli"],"explanation":"The gurdwara in Mehrauli commemorates Banda Singh’s martyrdom in 1716."},
+    {"stem":"दिल्ली के किस इलाके में गुरुद्वारा शहीदी अस्थान बाबा बंदा सिंह बहादुर है?","options":["मजनूँ का टीला","चाँदनी चौक","रायसीना","महरौली"],"explanation":"महरौली का यह गुरुद्वारा 1716 में बंदा सिंह की शहादत की याद में बना है।"},
+    {"stem":"ਦਿੱਲੀ ਦੇ ਕਿਹੜੇ ਇਲਾਕੇ ਵਿੱਚ ਗੁਰਦੁਆਰਾ ਸ਼ਹੀਦੀ ਅਸਥਾਨ ਬਾਬਾ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਹੈ?","options":["ਮਜਨੂੰ ਦਾ ਟਿੱਲਾ","ਚਾਂਦਨੀ ਚੌਕ","ਰਾਇਸੀਨਾ","ਮਹਿਰੌਲੀ"],"explanation":"ਮਹਿਰੌਲੀ ਦਾ ਇਹ ਗੁਰਦੁਆਰਾ 1716 ਵਿੱਚ ਬੰਦਾ ਸਿੰਘ ਦੀ ਸ਼ਹੀਦੀ ਦੀ ਯਾਦ ਵਿੱਚ ਬਣਿਆ ਹੈ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-political-figures/bandai/
+  G("PGK-001-GAP-522","banda","Medium",3,
+    {"stem":"Which group opposed the Bandai Sikhs in the dispute that followed Banda Singh’s death?","options":["Taruna Dal","Budha Dal","Nishanwalia Misl","Tat Khalsa"],"explanation":"The dispute concerned religious authority. Budha Dal and Taruna Dal were later military divisions."},
+    {"stem":"बंदा सिंह की मृत्यु के बाद हुए विवाद में बंदई सिखों का विरोध किसने किया?","options":["तरुणा दल","बुड्ढा दल","निशानवालिया मिसल","तत खालसा"],"explanation":"विवाद धार्मिक नेतृत्व को लेकर था। बुड्ढा दल और तरुणा दल बाद के सैनिक संगठन थे।"},
+    {"stem":"ਬੰਦਾ ਸਿੰਘ ਦੀ ਮੌਤ ਮਗਰੋਂ ਹੋਏ ਵਿਵਾਦ ਵਿੱਚ ਬੰਦਈ ਸਿੱਖਾਂ ਦਾ ਵਿਰੋਧ ਕਿਸ ਨੇ ਕੀਤਾ?","options":["ਤਰੁਣਾ ਦਲ","ਬੁੱਢਾ ਦਲ","ਨਿਸ਼ਾਨਵਾਲੀਆ ਮਿਸਲ","ਤੱਤ ਖ਼ਾਲਸਾ"],"explanation":"ਵਿਵਾਦ ਧਾਰਮਿਕ ਅਗਵਾਈ ਬਾਰੇ ਸੀ। ਬੁੱਢਾ ਦਲ ਤੇ ਤਰੁਣਾ ਦਲ ਬਾਅਦ ਦੇ ਫ਼ੌਜੀ ਜਥੇ ਸਨ।"}),
+  // https://www.thesikhencyclopedia.com/gurmat/
+  G("PGK-001-GAP-523","sikhHistory","Medium",3,
+    {"stem":"What honour did the Sikhs choose Kapur Singh to receive in 1733 from the Mughal governor of Lahore?","options":["The title of Maharaja","Governorship of Sirhind","Command of Lahore Fort","The title of Nawab and a jagir"],"explanation":"The offer included a land grant. The Sikhs chose Kapur Singh to accept it on their behalf."},
+    {"stem":"1733 में सिखों ने लाहौर के मुग़ल सूबेदार से कौन सा सम्मान लेने के लिए कपूर सिंह को चुना?","options":["महाराजा की उपाधि","सरहिंद की सूबेदारी","लाहौर किले की कमान","नवाब की उपाधि और जागीर"],"explanation":"नवाब की उपाधि के साथ जागीर भी दी गई। सिखों ने अपनी ओर से इसे स्वीकार करने के लिए कपूर सिंह को चुना।"},
+    {"stem":"1733 ਵਿੱਚ ਸਿੱਖਾਂ ਨੇ ਲਾਹੌਰ ਦੇ ਮੁਗ਼ਲ ਸੂਬੇਦਾਰ ਤੋਂ ਕਿਹੜਾ ਸਨਮਾਨ ਲੈਣ ਲਈ ਕਪੂਰ ਸਿੰਘ ਨੂੰ ਚੁਣਿਆ?","options":["ਮਹਾਰਾਜੇ ਦਾ ਖ਼ਿਤਾਬ","ਸਰਹਿੰਦ ਦੀ ਸੂਬੇਦਾਰੀ","ਲਾਹੌਰ ਦੇ ਕਿਲ੍ਹੇ ਦੀ ਕਮਾਨ","ਨਵਾਬ ਦਾ ਖ਼ਿਤਾਬ ਤੇ ਜਾਗੀਰ"],"explanation":"ਨਵਾਬ ਦੇ ਖ਼ਿਤਾਬ ਨਾਲ ਜਾਗੀਰ ਵੀ ਦਿੱਤੀ ਗਈ। ਸਿੱਖਾਂ ਨੇ ਆਪਣੇ ਵੱਲੋਂ ਇਹ ਪੇਸ਼ਕਸ਼ ਕਬੂਲ ਕਰਨ ਲਈ ਕਪੂਰ ਸਿੰਘ ਨੂੰ ਚੁਣਿਆ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-struggle-against-mughal-empire-1708-1799/chhota-ghallughara/
+  G("PGK-001-GAP-524","sikhHistory","Medium",1,
+    {"stem":"Whose death at Eminabad prompted Lakhpat Rai to launch the campaign that led to the Chhota Ghallughara?","options":["Yahya Khan","Jaspat Rai","Adina Beg","Zakariya Khan"],"explanation":"Jaspat Rai was Lakhpat Rai’s brother and the faujdar of Eminabad. His death preceded the campaign of 1746."},
+    {"stem":"एमनाबाद में किसकी मृत्यु के बाद लखपत राय ने वह मुहिम शुरू की जिसका परिणाम छोटा घल्लूघारा था?","options":["याहिया ख़ान","जसपत राय","अदीना बेग","ज़करिया ख़ान"],"explanation":"जसपत राय लखपत राय का भाई और एमनाबाद का फ़ौजदार था। उसकी मृत्यु के बाद 1746 की मुहिम शुरू हुई।"},
+    {"stem":"ਐਮਨਾਬਾਦ ਵਿੱਚ ਕਿਸ ਦੀ ਮੌਤ ਮਗਰੋਂ ਲਖਪਤ ਰਾਏ ਨੇ ਉਹ ਮੁਹਿੰਮ ਸ਼ੁਰੂ ਕੀਤੀ ਜਿਸ ਦਾ ਨਤੀਜਾ ਛੋਟਾ ਘੱਲੂਘਾਰਾ ਸੀ?","options":["ਯਾਹੀਆ ਖ਼ਾਨ","ਜਸਪਤ ਰਾਏ","ਅਦੀਨਾ ਬੇਗ","ਜ਼ਕਰੀਆ ਖ਼ਾਨ"],"explanation":"ਜਸਪਤ ਰਾਏ ਲਖਪਤ ਰਾਏ ਦਾ ਭਰਾ ਤੇ ਐਮਨਾਬਾਦ ਦਾ ਫ਼ੌਜਦਾਰ ਸੀ। ਉਸ ਦੀ ਮੌਤ ਮਗਰੋਂ 1746 ਦੀ ਮੁਹਿੰਮ ਸ਼ੁਰੂ ਹੋਈ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/https/wwwthesikhencyclopediacom/philosophy/diwali/
+  G("PGK-001-GAP-525","sikhHistory","Easy",0,
+    {"stem":"On which two occasions did the Sarbat Khalsa traditionally meet at Amritsar in the eighteenth century?","options":["Vaisakhi and Diwali","Diwali and Lohri","Basant and Vaisakhi","Maghi and Holi"],"explanation":"These two annual gatherings brought scattered Sikh groups together to decide common issues."},
+    {"stem":"अठारहवीं सदी में सरबत खालसा का अमृतसर में किन दो अवसरों पर परंपरागत रूप से आयोजन होता था?","options":["बैसाखी और दीवाली","दीवाली और लोहड़ी","बसंत और बैसाखी","माघी और होली"],"explanation":"इन दोनों अवसरों पर अलग-अलग इलाकों के सिख मिलकर साझा मामलों पर फ़ैसले लेते थे।"},
+    {"stem":"ਅਠਾਰ੍ਹਵੀਂ ਸਦੀ ਵਿੱਚ ਅੰਮ੍ਰਿਤਸਰ ਵਿਖੇ ਸਰਬੱਤ ਖ਼ਾਲਸਾ ਰਵਾਇਤੀ ਤੌਰ ’ਤੇ ਕਿਹੜੇ ਦੋ ਮੌਕਿਆਂ ਉੱਤੇ ਜੁੜਦਾ ਸੀ?","options":["ਵਿਸਾਖੀ ਤੇ ਦੀਵਾਲੀ","ਦੀਵਾਲੀ ਤੇ ਲੋਹੜੀ","ਬਸੰਤ ਤੇ ਵਿਸਾਖੀ","ਮਾਘੀ ਤੇ ਹੋਲੀ"],"explanation":"ਇਨ੍ਹਾਂ ਦੋਵਾਂ ਮੌਕਿਆਂ ਉੱਤੇ ਵੱਖ-ਵੱਖ ਇਲਾਕਿਆਂ ਦੇ ਸਿੱਖ ਇਕੱਠੇ ਹੋ ਕੇ ਸਾਂਝੇ ਮਸਲਿਆਂ ਬਾਰੇ ਫ਼ੈਸਲੇ ਲੈਂਦੇ ਸਨ।"}),
+  // https://www.thesikhencyclopedia.com/dip-singh-shahid/
+  G("PGK-001-GAP-526","sikhHistory","Medium",1,
+    {"stem":"Which Takht stands beside the tower known as Burj Baba Deep Singh Shaheed?","options":["Keshgarh Sahib","Damdama Sahib","Akal Takht","Hazur Sahib"],"explanation":"The tower at Talwandi Sabo preserves the memory of Baba Deep Singh’s residence there."},
+    {"stem":"बुर्ज बाबा दीप सिंह शहीद किस तख़्त के पास है?","options":["केसगढ़ साहिब","दमदमा साहिब","अकाल तख़्त","हज़ूर साहिब"],"explanation":"तलवंडी साबो का यह बुर्ज बाबा दीप सिंह जी के वहाँ रहने की याद दिलाता है।"},
+    {"stem":"ਬੁਰਜ ਬਾਬਾ ਦੀਪ ਸਿੰਘ ਸ਼ਹੀਦ ਕਿਹੜੇ ਤਖ਼ਤ ਦੇ ਕੋਲ ਹੈ?","options":["ਕੇਸਗੜ੍ਹ ਸਾਹਿਬ","ਦਮਦਮਾ ਸਾਹਿਬ","ਅਕਾਲ ਤਖ਼ਤ","ਹਜ਼ੂਰ ਸਾਹਿਬ"],"explanation":"ਤਲਵੰਡੀ ਸਾਬੋ ਦਾ ਇਹ ਬੁਰਜ ਬਾਬਾ ਦੀਪ ਸਿੰਘ ਜੀ ਦੀ ਰਿਹਾਇਸ਼ ਦੀ ਯਾਦ ਦਿਵਾਉਂਦਾ ਹੈ।"}),
+  // https://www.thesikhencyclopedia.com/rahira/
+  G("PGK-001-GAP-527","sikhHistory","Easy",1,
+    {"stem":"Who led the Afghan forces that attacked the Sikhs at Kup and Rahira in 1762?","options":["Zaman Shah","Ahmad Shah Abdali","Nadir Shah","Shah Shuja"],"explanation":"The attack near Malerkotla is remembered as the Vadda Ghallughara. Abdali is also known as Ahmad Shah Durrani."},
+    {"stem":"1762 में कुप्प और रहीड़ा में सिखों पर हमला करने वाली अफ़ग़ान सेना का नेतृत्व किसने किया?","options":["ज़मान शाह","अहमद शाह अब्दाली","नादिर शाह","शाह शुजा"],"explanation":"मलेरकोटला के पास हुआ यह हमला वड्डा घल्लूघारा कहलाता है। अब्दाली को अहमद शाह दुर्रानी भी कहते हैं।"},
+    {"stem":"1762 ਵਿੱਚ ਕੁੱਪ ਤੇ ਰਹੀੜੇ ਵਿਖੇ ਸਿੱਖਾਂ ਉੱਤੇ ਹਮਲਾ ਕਰਨ ਵਾਲੀ ਅਫ਼ਗਾਨ ਫ਼ੌਜ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?","options":["ਜ਼ਮਾਨ ਸ਼ਾਹ","ਅਹਿਮਦ ਸ਼ਾਹ ਅਬਦਾਲੀ","ਨਾਦਰ ਸ਼ਾਹ","ਸ਼ਾਹ ਸ਼ੁਜਾ"],"explanation":"ਮਲੇਰਕੋਟਲੇ ਨੇੜੇ ਇਹ ਹਮਲਾ ਵੱਡੇ ਘੱਲੂਘਾਰੇ ਵਜੋਂ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ। ਅਬਦਾਲੀ ਨੂੰ ਅਹਿਮਦ ਸ਼ਾਹ ਦੁਰਾਨੀ ਵੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/muslims-rulers-and-sufi-saints/zain-khan/
+  G("PGK-001-GAP-528","sikhHistory","Medium",3,
+    {"stem":"Which Afghan governor defended Sirhind against the Sikhs in January 1764?","options":["Adina Beg","Mir Mannu","Wazir Khan","Zain Khan"],"explanation":"Zain Khan fought near Pir Jain in 1764. Wazir Khan had faced Banda Singh in 1710."},
+    {"stem":"जनवरी 1764 में किस अफ़ग़ान सूबेदार ने सरहिंद की रक्षा के लिए सिखों का सामना किया?","options":["अदीना बेग","मीर मन्नू","वज़ीर ख़ान","ज़ैन ख़ान"],"explanation":"1764 में ज़ैन ख़ान पीर जैन के पास लड़ा था। वज़ीर ख़ान का सामना 1710 में बंदा सिंह से हुआ था।"},
+    {"stem":"ਜਨਵਰੀ 1764 ਵਿੱਚ ਕਿਹੜੇ ਅਫ਼ਗਾਨ ਸੂਬੇਦਾਰ ਨੇ ਸਰਹਿੰਦ ਦੀ ਰਾਖੀ ਲਈ ਸਿੱਖਾਂ ਦਾ ਮੁਕਾਬਲਾ ਕੀਤਾ?","options":["ਅਦੀਨਾ ਬੇਗ","ਮੀਰ ਮੰਨੂ","ਵਜ਼ੀਰ ਖ਼ਾਨ","ਜ਼ੈਨ ਖ਼ਾਨ"],"explanation":"1764 ਵਿੱਚ ਜ਼ੈਨ ਖ਼ਾਨ ਪੀਰ ਜੈਨ ਨੇੜੇ ਲੜਿਆ ਸੀ। ਵਜ਼ੀਰ ਖ਼ਾਨ ਦਾ ਮੁਕਾਬਲਾ 1710 ਵਿੱਚ ਬੰਦਾ ਸਿੰਘ ਨਾਲ ਹੋਇਆ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/arts-and-artists/sikh-coins-or-numismatics/
+  G("PGK-001-GAP-529","sikhHistory","Hard",3,
+    {"stem":"What name was given to the coin struck by the Sikhs after their conquest of Sirhind in 1764?","options":["Nanakshahi","Alamgiri","Sicca rupee","Gobindshahi"],"explanation":"The coin was called Gobindshahi after Guru Gobind Singh. Its inscription drew on the wording of Banda Singh’s seal."},
+    {"stem":"1764 में सरहिंद जीतने के बाद सिखों ने जो सिक्का चलाया, वह किस नाम से जाना गया?","options":["नानकशाही","आलमगीरी","सिक्का रुपया","गोबिंदशाही"],"explanation":"इसका नाम गुरु गोबिंद सिंह जी के नाम पर गोबिंदशाही पड़ा। इस पर बंदा सिंह की मुहर की इबारत अंकित थी।"},
+    {"stem":"1764 ਵਿੱਚ ਸਰਹਿੰਦ ਜਿੱਤਣ ਮਗਰੋਂ ਸਿੱਖਾਂ ਨੇ ਜੋ ਸਿੱਕਾ ਚਲਾਇਆ ਉਹ ਕਿਸ ਨਾਂ ਨਾਲ ਜਾਣਿਆ ਗਿਆ?","options":["ਨਾਨਕਸ਼ਾਹੀ","ਆਲਮਗੀਰੀ","ਸਿੱਕਾ ਰੁਪਿਆ","ਗੋਬਿੰਦਸ਼ਾਹੀ"],"explanation":"ਇਸ ਦਾ ਨਾਂ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦੇ ਨਾਂ ਉੱਤੇ ਗੋਬਿੰਦਸ਼ਾਹੀ ਪਿਆ। ਇਸ ਉੱਤੇ ਬੰਦਾ ਸਿੰਘ ਦੀ ਮੋਹਰ ਵਾਲੀ ਲਿਖਤ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/architecture/qila-gujjar-singh/
+  G("PGK-001-GAP-530","sikhHistory","Medium",2,
+    {"stem":"In which city did the area allotted to the Bhangi chief Gujjar Singh in 1765 become known as Qila Gujjar Singh?","options":["Gujranwala","Sialkot","Lahore","Amritsar"],"explanation":"Gujjar Singh received a share of Lahore when the Sikh chiefs divided the city in 1765."},
+    {"stem":"1765 में भंगी सरदार गुज्जर सिंह को मिले किस शहर के हिस्से का नाम किला गुज्जर सिंह पड़ा?","options":["गुजरांवाला","सियालकोट","लाहौर","अमृतसर"],"explanation":"1765 में सिख सरदारों ने लाहौर का बँटवारा किया तो शहर का एक हिस्सा गुज्जर सिंह को मिला।"},
+    {"stem":"1765 ਵਿੱਚ ਭੰਗੀ ਸਰਦਾਰ ਗੁੱਜਰ ਸਿੰਘ ਨੂੰ ਮਿਲੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਦੇ ਹਿੱਸੇ ਦਾ ਨਾਂ ਕਿਲ੍ਹਾ ਗੁੱਜਰ ਸਿੰਘ ਪਿਆ?","options":["ਗੁਜਰਾਂਵਾਲਾ","ਸਿਆਲਕੋਟ","ਲਾਹੌਰ","ਅੰਮ੍ਰਿਤਸਰ"],"explanation":"1765 ਵਿੱਚ ਸਿੱਖ ਸਰਦਾਰਾਂ ਨੇ ਲਾਹੌਰ ਦੀ ਵੰਡ ਕੀਤੀ ਤਾਂ ਸ਼ਹਿਰ ਦਾ ਇੱਕ ਹਿੱਸਾ ਗੁੱਜਰ ਸਿੰਘ ਨੂੰ ਮਿਲਿਆ।"}),
+  // https://www.thesikhencyclopedia.com/architecture/qila-gujjar-singh/
+  G("PGK-001-GAP-531","sikhHistory","Hard",0,
+    {"stem":"Which event occurred after the Vadda Ghallughara but before the Sikh chiefs divided Lahore in 1765?","options":["Defeat of Zain Khan at Sirhind","Formation of the Dal Khalsa","Entry of the Sikhs into the Red Fort","Grant of the title of Nawab to Kapur Singh"],"explanation":"The Vadda Ghallughara took place in 1762. The Sikhs defeated Zain Khan in 1764 and divided Lahore the next year."},
+    {"stem":"वड्डे घल्लूघारे के बाद और 1765 में सिख सरदारों के बीच लाहौर के बँटवारे से पहले कौन सी घटना हुई?","options":["सरहिंद में ज़ैन ख़ान की हार","दल खालसा का गठन","लाल किले में सिखों का प्रवेश","कपूर सिंह को नवाब की उपाधि मिलना"],"explanation":"वड्डा घल्लूघारा 1762 में हुआ। सिखों ने 1764 में ज़ैन ख़ान को हराया और अगले वर्ष लाहौर का बँटवारा हुआ।"},
+    {"stem":"ਵੱਡੇ ਘੱਲੂਘਾਰੇ ਮਗਰੋਂ ਤੇ 1765 ਵਿੱਚ ਸਿੱਖ ਸਰਦਾਰਾਂ ਵਿਚਕਾਰ ਲਾਹੌਰ ਦੀ ਵੰਡ ਤੋਂ ਪਹਿਲਾਂ ਕਿਹੜੀ ਘਟਨਾ ਵਾਪਰੀ?","options":["ਸਰਹਿੰਦ ਵਿੱਚ ਜ਼ੈਨ ਖ਼ਾਨ ਦੀ ਹਾਰ","ਦਲ ਖ਼ਾਲਸੇ ਦੀ ਸਥਾਪਨਾ","ਲਾਲ ਕਿਲ੍ਹੇ ਵਿੱਚ ਸਿੱਖਾਂ ਦਾ ਪ੍ਰਵੇਸ਼","ਕਪੂਰ ਸਿੰਘ ਨੂੰ ਨਵਾਬ ਦਾ ਖ਼ਿਤਾਬ ਮਿਲਣਾ"],"explanation":"ਵੱਡਾ ਘੱਲੂਘਾਰਾ 1762 ਵਿੱਚ ਹੋਇਆ। ਸਿੱਖਾਂ ਨੇ 1764 ਵਿੱਚ ਜ਼ੈਨ ਖ਼ਾਨ ਨੂੰ ਹਰਾਇਆ ਤੇ ਅਗਲੇ ਸਾਲ ਲਾਹੌਰ ਦੀ ਵੰਡ ਹੋਈ।"}),
+  // https://www.thesikhencyclopedia.com/martial-heritage/bhangian-dl-top/
+  G("PGK-001-GAP-532","sikhHistory","Easy",0,
+    {"stem":"Which cannon became famous as Bhangian di Top?","options":["Zamzama","Jaivana","Malik-i-Maidan","Dalmadal"],"explanation":"Zamzama was cast in Lahore. Its later ownership by the Bhangi Misl gave it the Punjabi name."},
+    {"stem":"कौन सी तोप ‘भंगियों की तोप’ के नाम से प्रसिद्ध हुई?","options":["ज़मज़मा","जयवाण","मलिक-ए-मैदान","दलमदल"],"explanation":"ज़मज़मा लाहौर में ढाली गई थी। बाद में यह भंगी मिसल के पास आई, इसलिए इसका यह नाम पड़ा।"},
+    {"stem":"ਕਿਹੜੀ ਤੋਪ ‘ਭੰਗੀਆਂ ਦੀ ਤੋਪ’ ਵਜੋਂ ਮਸ਼ਹੂਰ ਹੋਈ?","options":["ਜ਼ਮਜ਼ਮਾ","ਜੈਵਾਣ","ਮਲਿਕ-ਏ-ਮੈਦਾਨ","ਦਲਮਦਲ"],"explanation":"ਜ਼ਮਜ਼ਮਾ ਲਾਹੌਰ ਵਿੱਚ ਢਾਲੀ ਗਈ ਸੀ। ਬਾਅਦ ਵਿੱਚ ਇਹ ਭੰਗੀ ਮਿਸਲ ਕੋਲ ਆ ਗਈ ਜਿਸ ਕਰਕੇ ਇਸ ਦਾ ਇਹ ਨਾਂ ਪਿਆ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/sikh-confederacies-1708-1769/nakai-misl/
+  G("PGK-001-GAP-533","sikhHistory","Medium",1,
+    {"stem":"Which Misl took its name from the Nakka region around Baherwal and Kasur?","options":["Kanhaiya","Nakai","Singhpuria","Ahluwalia"],"explanation":"Hira Singh established his power around Baherwal. The territory gave the Nakai Misl its name."},
+    {"stem":"बहेड़वाल और कसूर के आसपास के नक्का क्षेत्र के नाम पर किस मिसल का नाम पड़ा?","options":["कन्हैया","नकई","सिंहपुरिया","अहलूवालिया"],"explanation":"हीरा सिंह ने बहेड़वाल के आसपास अपना अधिकार स्थापित किया। इसी क्षेत्र से नकई मिसल को नाम मिला।"},
+    {"stem":"ਬਹਿੜਵਾਲ ਤੇ ਕਸੂਰ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਨੱਕੇ ਦੇ ਇਲਾਕੇ ਤੋਂ ਕਿਹੜੀ ਮਿਸਲ ਦਾ ਨਾਂ ਪਿਆ?","options":["ਕਨ੍ਹੱਈਆ","ਨਕਈ","ਸਿੰਘਪੁਰੀਆ","ਆਹਲੂਵਾਲੀਆ"],"explanation":"ਹੀਰਾ ਸਿੰਘ ਨੇ ਬਹਿੜਵਾਲ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਆਪਣਾ ਰਾਜ ਕਾਇਮ ਕੀਤਾ। ਇਸ ਇਲਾਕੇ ਤੋਂ ਨਕਈ ਮਿਸਲ ਦਾ ਨਾਂ ਪਿਆ।"}),
+  // https://www.thesikhencyclopedia.com/dasaundha-singh/
+  G("PGK-001-GAP-534","sikhHistory","Easy",2,
+    {"stem":"Which Misl took its name from the duty of carrying the Sikh battle standard?","options":["Dallewalia","Karorsinghia","Nishanwalia","Ramgarhia"],"explanation":"The word nishan means a flag. The bearers of the standard came to be known as Nishanwale."},
+    {"stem":"युद्ध में सिखों का ध्वज उठाने की ज़िम्मेदारी के कारण किस मिसल का नाम पड़ा?","options":["डल्लेवालिया","करोड़सिंघिया","निशानवालिया","रामगढ़िया"],"explanation":"निशान का अर्थ ध्वज है। इसे लेकर चलने वाले निशानवाले कहलाए।"},
+    {"stem":"ਜੰਗ ਵਿੱਚ ਸਿੱਖਾਂ ਦਾ ਝੰਡਾ ਚੁੱਕਣ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਕਾਰਨ ਕਿਹੜੀ ਮਿਸਲ ਦਾ ਨਾਂ ਪਿਆ?","options":["ਡੱਲੇਵਾਲੀਆ","ਕਰੋੜਸਿੰਘੀਆ","ਨਿਸ਼ਾਨਵਾਲੀਆ","ਰਾਮਗੜ੍ਹੀਆ"],"explanation":"ਨਿਸ਼ਾਨ ਦਾ ਅਰਥ ਝੰਡਾ ਹੈ। ਇਸ ਨੂੰ ਚੁੱਕ ਕੇ ਚੱਲਣ ਵਾਲੇ ਨਿਸ਼ਾਨਵਾਲੇ ਅਖਵਾਏ।"}),
+  // https://www.thesikhencyclopedia.com/dasaundha-singh/
+  G("PGK-001-GAP-535","sikhHistory","Hard",3,
+    {"stem":"Where did Dasaundha Singh establish the headquarters of the Nishanwalia Misl?","options":["Amloh","Doraha","Zira","Ambala"],"explanation":"Dasaundha Singh controlled several towns south of the Sutlej and chose Ambala as his centre."},
+    {"stem":"दसौंधा सिंह ने निशानवालिया मिसल का मुख्यालय कहाँ बनाया?","options":["अमलोह","दोराहा","ज़ीरा","अंबाला"],"explanation":"दसौंधा सिंह के अधिकार में सतलुज के दक्षिण में कई नगर थे। उन्होंने अंबाला को अपना केंद्र बनाया।"},
+    {"stem":"ਦਸੌਂਧਾ ਸਿੰਘ ਨੇ ਨਿਸ਼ਾਨਵਾਲੀਆ ਮਿਸਲ ਦਾ ਮੁੱਖ ਕੇਂਦਰ ਕਿੱਥੇ ਬਣਾਇਆ?","options":["ਅਮਲੋਹ","ਦੋਰਾਹਾ","ਜ਼ੀਰਾ","ਅੰਬਾਲਾ"],"explanation":"ਦਸੌਂਧਾ ਸਿੰਘ ਦੇ ਕਬਜ਼ੇ ਵਿੱਚ ਸਤਲੁਜ ਦੇ ਦੱਖਣ ਵੱਲ ਕਈ ਸ਼ਹਿਰ ਸਨ। ਉਨ੍ਹਾਂ ਨੇ ਅੰਬਾਲੇ ਨੂੰ ਆਪਣਾ ਕੇਂਦਰ ਬਣਾਇਆ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-confederacies-1708-1769/ahluvalia-misl/
+  G("PGK-001-GAP-536","sikhHistory","Easy",2,
+    {"stem":"Which princely state grew out of the Ahluwalia Misl?","options":["Jind","Patiala","Kapurthala","Nabha"],"explanation":"The Ahluwalia chiefs ruled Kapurthala. The other three states belonged to the Phulkian family."},
+    {"stem":"किस रियासत का विकास अहलूवालिया मिसल से हुआ?","options":["जींद","पटियाला","कपूरथला","नाभा"],"explanation":"कपूरथला पर अहलूवालिया सरदारों ने राज किया। बाकी तीन रियासतें फूलकियाँ घराने की थीं।"},
+    {"stem":"ਕਿਹੜੀ ਰਿਆਸਤ ਆਹਲੂਵਾਲੀਆ ਮਿਸਲ ਤੋਂ ਹੋਂਦ ਵਿੱਚ ਆਈ?","options":["ਜੀਂਦ","ਪਟਿਆਲਾ","ਕਪੂਰਥਲਾ","ਨਾਭਾ"],"explanation":"ਕਪੂਰਥਲੇ ਉੱਤੇ ਆਹਲੂਵਾਲੀਆ ਸਰਦਾਰਾਂ ਨੇ ਰਾਜ ਕੀਤਾ। ਬਾਕੀ ਤਿੰਨ ਰਿਆਸਤਾਂ ਫੂਲਕੀਆ ਘਰਾਣੇ ਦੀਆਂ ਸਨ।"}),
+  // https://www.thesikhencyclopedia.com/patiala-2/
+  G("PGK-001-GAP-537","sikhHistory","Medium",2,
+    {"stem":"The ruling families of Patiala, Nabha and Jind traced their common ancestry to whom?","options":["Baba Ala Singh","Charat Singh","Chaudhary Phul","Jai Singh Kanhaiya"],"explanation":"The three houses descended from Phul. Ala Singh founded the Patiala branch."},
+    {"stem":"पटियाला, नाभा और जींद के शासक घरानों का साझा पूर्वज कौन था?","options":["बाबा आला सिंह","चढ़त सिंह","चौधरी फूल","जय सिंह कन्हैया"],"explanation":"तीनों घराने चौधरी फूल के वंशज थे। बाबा आला सिंह ने पटियाला रियासत की नींव रखी।"},
+    {"stem":"ਪਟਿਆਲਾ, ਨਾਭਾ ਤੇ ਜੀਂਦ ਦੇ ਸ਼ਾਹੀ ਘਰਾਣਿਆਂ ਦਾ ਸਾਂਝਾ ਵਡੇਰਾ ਕੌਣ ਸੀ?","options":["ਬਾਬਾ ਆਲਾ ਸਿੰਘ","ਚੜ੍ਹਤ ਸਿੰਘ","ਚੌਧਰੀ ਫੂਲ","ਜੈ ਸਿੰਘ ਕਨ੍ਹੱਈਆ"],"explanation":"ਤਿੰਨੇ ਘਰਾਣੇ ਚੌਧਰੀ ਫੂਲ ਦੇ ਵੰਸ਼ ਵਿੱਚੋਂ ਸਨ। ਬਾਬਾ ਆਲਾ ਸਿੰਘ ਨੇ ਪਟਿਆਲਾ ਰਿਆਸਤ ਦੀ ਨੀਂਹ ਰੱਖੀ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-political-figures/khushal-singh/
+  G("PGK-001-GAP-538","sikhHistory","Hard",3,
+    {"stem":"Which town became the capital of Khushal Singh of the Singhpuria Misl?","options":["Rahon","Kapurthala","Batala","Jalandhar"],"explanation":"Khushal Singh made Jalandhar his capital as the Singhpurias expanded their power in the Doaba."},
+    {"stem":"सिंहपुरिया मिसल के खुशहाल सिंह ने किस नगर को अपनी राजधानी बनाया?","options":["राहों","कपूरथला","बटाला","जालंधर"],"explanation":"दोआबा में सिंहपुरिया मिसल का प्रभाव बढ़ने पर खुशहाल सिंह ने जालंधर को अपनी राजधानी बनाया।"},
+    {"stem":"ਸਿੰਘਪੁਰੀਆ ਮਿਸਲ ਦੇ ਖ਼ੁਸ਼ਹਾਲ ਸਿੰਘ ਨੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਨੂੰ ਆਪਣੀ ਰਾਜਧਾਨੀ ਬਣਾਇਆ?","options":["ਰਾਹੋਂ","ਕਪੂਰਥਲਾ","ਬਟਾਲਾ","ਜਲੰਧਰ"],"explanation":"ਦੋਆਬੇ ਵਿੱਚ ਸਿੰਘਪੁਰੀਆ ਮਿਸਲ ਦਾ ਪ੍ਰਭਾਵ ਵਧਣ ਨਾਲ ਖ਼ੁਸ਼ਹਾਲ ਸਿੰਘ ਨੇ ਜਲੰਧਰ ਨੂੰ ਆਪਣੀ ਰਾਜਧਾਨੀ ਬਣਾਇਆ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-political-figures/jassa-singh-ramgarhia/
+  G("PGK-001-GAP-539","sikhHistory","Medium",2,
+    {"stem":"Which former Kanhaiya stronghold did Jassa Singh Ramgarhia fortify with a thick wall after regaining his territory?","options":["Kapurthala","Amritsar","Batala","Jalandhar"],"explanation":"After defeating the Kanhaiyas with his allies, Jassa Singh established himself at Batala in the Bari Doab."},
+    {"stem":"अपना इलाका वापस पाने के बाद जस्सा सिंह रामगढ़िया ने कन्हैया मिसल के किस पुराने गढ़ के चारों ओर मोटी दीवार बनवाई?","options":["कपूरथला","अमृतसर","बटाला","जालंधर"],"explanation":"सहयोगियों के साथ कन्हैया मिसल को हराकर जस्सा सिंह ने बारी दोआब के बटाला को अपना केंद्र बनाया।"},
+    {"stem":"ਆਪਣਾ ਇਲਾਕਾ ਵਾਪਸ ਲੈਣ ਮਗਰੋਂ ਜੱਸਾ ਸਿੰਘ ਰਾਮਗੜ੍ਹੀਆ ਨੇ ਕਨ੍ਹੱਈਆ ਮਿਸਲ ਦੇ ਕਿਹੜੇ ਪੁਰਾਣੇ ਗੜ੍ਹ ਦੁਆਲੇ ਮੋਟੀ ਕੰਧ ਬਣਵਾਈ?","options":["ਕਪੂਰਥਲਾ","ਅੰਮ੍ਰਿਤਸਰ","ਬਟਾਲਾ","ਜਲੰਧਰ"],"explanation":"ਸਾਥੀਆਂ ਨਾਲ ਮਿਲ ਕੇ ਕਨ੍ਹੱਈਆ ਮਿਸਲ ਨੂੰ ਹਰਾਉਣ ਮਗਰੋਂ ਜੱਸਾ ਸਿੰਘ ਨੇ ਬਾਰੀ ਦੁਆਬ ਦੇ ਬਟਾਲੇ ਨੂੰ ਆਪਣਾ ਕੇਂਦਰ ਬਣਾਇਆ।"}),
+  // https://www.thesikhencyclopedia.com/desan-mai/
+  G("PGK-001-GAP-540","sikhHistory","Hard",3,
+    {"stem":"Who rebuilt the fort at Gujranwala after its destruction by Ahmad Shah Durrani and named it Mahan Singh ki Garhi?","options":["Sahib Kaur","Sada Kaur","Datar Kaur","Mai Desan"],"explanation":"Mai Desan, widow of Charat Singh, strengthened the Sukerchakia base at Gujranwala."},
+    {"stem":"अहमद शाह दुर्रानी के हमले में नष्ट हुए गुजरांवाला के किले को किसने दोबारा बनवाकर महान सिंह की गढ़ी नाम दिया?","options":["साहिब कौर","सदा कौर","दातार कौर","माई देसां"],"explanation":"चढ़त सिंह की पत्नी माई देसां ने गुजरांवाला में सुकरचकिया मिसल का गढ़ मज़बूत किया।"},
+    {"stem":"ਅਹਿਮਦ ਸ਼ਾਹ ਦੁਰਾਨੀ ਦੇ ਹਮਲੇ ਵਿੱਚ ਢਹਿ ਗਿਆ ਗੁਜਰਾਂਵਾਲੇ ਦਾ ਕਿਲ੍ਹਾ ਕਿਸ ਨੇ ਮੁੜ ਬਣਵਾ ਕੇ ਉਸ ਦਾ ਨਾਂ ਮਹਾਂ ਸਿੰਘ ਦੀ ਗੜ੍ਹੀ ਰੱਖਿਆ?","options":["ਸਾਹਿਬ ਕੌਰ","ਸਦਾ ਕੌਰ","ਦਾਤਾਰ ਕੌਰ","ਮਾਈ ਦੇਸਾਂ"],"explanation":"ਚੜ੍ਹਤ ਸਿੰਘ ਦੀ ਪਤਨੀ ਮਾਈ ਦੇਸਾਂ ਨੇ ਗੁਜਰਾਂਵਾਲੇ ਵਿੱਚ ਸ਼ੁਕਰਚੱਕੀਆ ਮਿਸਲ ਦਾ ਗੜ੍ਹ ਮਜ਼ਬੂਤ ਕੀਤਾ।"}),
+  // https://www.thesikhencyclopedia.com/mahan-singh-2/
+  G("PGK-001-GAP-541","sikhHistory","Medium",0,
+    {"stem":"What did Mahan Singh rename Rasulnagar after defeating the Chattha chief Pir Muhammad?","options":["Ramnagar","Ramgarh","Ramnagar Kalan","Raipur"],"explanation":"The Sukerchakia chief renamed the captured town Ramnagar. Ramgarh was the fort at Amritsar."},
+    {"stem":"चट्ठा सरदार पीर मुहम्मद को हराकर महान सिंह ने रसूलनगर का क्या नाम रखा?","options":["रामनगर","रामगढ़","रामनगर कलाँ","रायपुर"],"explanation":"सुकरचकिया सरदार ने जीते हुए नगर का नाम रामनगर रखा। रामगढ़ अमृतसर का किला था।"},
+    {"stem":"ਚੱਠਾ ਸਰਦਾਰ ਪੀਰ ਮੁਹੰਮਦ ਨੂੰ ਹਰਾ ਕੇ ਮਹਾਂ ਸਿੰਘ ਨੇ ਰਸੂਲਨਗਰ ਦਾ ਕੀ ਨਾਂ ਰੱਖਿਆ?","options":["ਰਾਮਨਗਰ","ਰਾਮਗੜ੍ਹ","ਰਾਮਨਗਰ ਕਲਾਂ","ਰਾਇਪੁਰ"],"explanation":"ਸ਼ੁਕਰਚੱਕੀਆ ਸਰਦਾਰ ਨੇ ਜਿੱਤੇ ਹੋਏ ਸ਼ਹਿਰ ਦਾ ਨਾਂ ਰਾਮਨਗਰ ਰੱਖਿਆ। ਰਾਮਗੜ੍ਹ ਅੰਮ੍ਰਿਤਸਰ ਦਾ ਕਿਲ੍ਹਾ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-political-figures/tara-singh-ghaiba/
+  G("PGK-001-GAP-542","sikhHistory","Hard",1,
+    {"stem":"Which two towns did Tara Singh Gheba of the Dallewalia Misl capture after crossing the Sutlej in 1760?","options":["Gujranwala and Sialkot","Dharamkot and Fatehgarh","Batala and Kalanaur","Kasur and Chunian"],"explanation":"Tara Singh took Dharamkot and Fatehgarh on this expedition before returning to the Doaba."},
+    {"stem":"1760 में सतलुज पार करके डल्लेवालिया मिसल के तारा सिंह ग़ेबा ने कौन से दो नगर जीते?","options":["गुजरांवाला और सियालकोट","धरमकोट और फ़तेहगढ़","बटाला और कलानौर","कसूर और चूनियाँ"],"explanation":"इस मुहिम में तारा सिंह धरमकोट और फ़तेहगढ़ जीतकर दोआबा लौटे।"},
+    {"stem":"1760 ਵਿੱਚ ਸਤਲੁਜ ਪਾਰ ਕਰ ਕੇ ਡੱਲੇਵਾਲੀਆ ਮਿਸਲ ਦੇ ਤਾਰਾ ਸਿੰਘ ਘੇਬਾ ਨੇ ਕਿਹੜੇ ਦੋ ਸ਼ਹਿਰ ਜਿੱਤੇ?","options":["ਗੁਜਰਾਂਵਾਲਾ ਤੇ ਸਿਆਲਕੋਟ","ਧਰਮਕੋਟ ਤੇ ਫ਼ਤਿਹਗੜ੍ਹ","ਬਟਾਲਾ ਤੇ ਕਲਾਨੌਰ","ਕਸੂਰ ਤੇ ਚੂਨੀਆਂ"],"explanation":"ਇਸ ਮੁਹਿੰਮ ਵਿੱਚ ਤਾਰਾ ਸਿੰਘ ਧਰਮਕੋਟ ਤੇ ਫ਼ਤਿਹਗੜ੍ਹ ਜਿੱਤ ਕੇ ਦੋਆਬੇ ਵਿੱਚ ਪਰਤੇ।"}),
+  // https://www.thesikhencyclopedia.com/india/delhi/
+  G("PGK-001-GAP-543","sikhHistory","Easy",1,
+    {"stem":"In which year did the combined Sikh forces enter the Red Fort in Delhi on 11 March?","options":["1772","1783","1799","1765"],"explanation":"The entry into the Red Fort in March 1783 led to negotiations with Shah Alam II."},
+    {"stem":"सिखों की संयुक्त सेना ने किस वर्ष 11 मार्च को दिल्ली के लाल किले में प्रवेश किया?","options":["1772","1783","1799","1765"],"explanation":"मार्च 1783 में लाल किले में प्रवेश के बाद शाह आलम द्वितीय से बातचीत हुई।"},
+    {"stem":"ਸਿੱਖਾਂ ਦੀ ਸਾਂਝੀ ਫ਼ੌਜ ਨੇ ਕਿਹੜੇ ਸਾਲ 11 ਮਾਰਚ ਨੂੰ ਦਿੱਲੀ ਦੇ ਲਾਲ ਕਿਲ੍ਹੇ ਵਿੱਚ ਪ੍ਰਵੇਸ਼ ਕੀਤਾ?","options":["1772","1783","1799","1765"],"explanation":"ਮਾਰਚ 1783 ਵਿੱਚ ਲਾਲ ਕਿਲ੍ਹੇ ਅੰਦਰ ਦਾਖ਼ਲ ਹੋਣ ਮਗਰੋਂ ਸ਼ਾਹ ਆਲਮ ਦੂਜੇ ਨਾਲ ਗੱਲਬਾਤ ਹੋਈ।"}),
+  // https://www.thesikhencyclopedia.com/india/delhi/
+  G("PGK-001-GAP-544","sikhHistory","Hard",3,
+    {"stem":"Whose mediation did Shah Alam II seek in the negotiations with the Sikhs at Delhi in 1783?","options":["Begum Hazrat Mahal","Sada Kaur","Mai Desan","Begum Samru"],"explanation":"Begum Samru helped arrange terms for the main Sikh force to return to Punjab."},
+    {"stem":"1783 में दिल्ली में सिखों से बातचीत के लिए शाह आलम द्वितीय ने किसकी मध्यस्थता माँगी?","options":["बेगम हज़रत महल","सदा कौर","माई देसां","बेगम समरू"],"explanation":"बेगम समरू ने उस समझौते में मदद की जिसके तहत मुख्य सिख सेना पंजाब लौट गई।"},
+    {"stem":"1783 ਵਿੱਚ ਦਿੱਲੀ ਵਿਖੇ ਸਿੱਖਾਂ ਨਾਲ ਗੱਲਬਾਤ ਲਈ ਸ਼ਾਹ ਆਲਮ ਦੂਜੇ ਨੇ ਕਿਸ ਨੂੰ ਵਿਚੋਲਗੀ ਕਰਨ ਲਈ ਕਿਹਾ?","options":["ਬੇਗਮ ਹਜ਼ਰਤ ਮਹਿਲ","ਸਦਾ ਕੌਰ","ਮਾਈ ਦੇਸਾਂ","ਬੇਗਮ ਸਮਰੂ"],"explanation":"ਬੇਗਮ ਸਮਰੂ ਨੇ ਸਮਝੌਤਾ ਕਰਵਾਉਣ ਵਿੱਚ ਮਦਦ ਕੀਤੀ ਜਿਸ ਤਹਿਤ ਸਿੱਖਾਂ ਦੀ ਮੁੱਖ ਫ਼ੌਜ ਪੰਜਾਬ ਪਰਤ ਗਈ।"}),
+  // https://www.thesikhencyclopedia.com/india/delhi/
+  G("PGK-001-GAP-545","sikhHistory","Medium",3,
+    {"stem":"Which chief of the Karorsinghia Misl stayed in Delhi to supervise the construction of historic gurdwaras in 1783?","options":["Tara Singh Gheba","Jassa Singh Ramgarhia","Jassa Singh Ahluwalia","Baghel Singh"],"explanation":"Baghel Singh remained with a contingent after the main force withdrew. The work included Sis Ganj and Rakab Ganj."},
+    {"stem":"1783 में दिल्ली में ऐतिहासिक गुरुद्वारों के निर्माण की देखरेख के लिए करोड़सिंघिया मिसल के कौन से सरदार रुके?","options":["तारा सिंह ग़ेबा","जस्सा सिंह रामगढ़िया","जस्सा सिंह अहलूवालिया","बघेल सिंह"],"explanation":"मुख्य सेना के लौटने पर बघेल सिंह एक टुकड़ी के साथ रुके। इनमें सीस गंज और रकाब गंज के निर्माण का काम भी शामिल था।"},
+    {"stem":"1783 ਵਿੱਚ ਦਿੱਲੀ ਵਿਖੇ ਇਤਿਹਾਸਕ ਗੁਰਦੁਆਰਿਆਂ ਦੀ ਉਸਾਰੀ ਦੀ ਦੇਖ-ਰੇਖ ਲਈ ਕਰੋੜਸਿੰਘੀਆ ਮਿਸਲ ਦੇ ਕਿਹੜੇ ਸਰਦਾਰ ਰੁਕੇ?","options":["ਤਾਰਾ ਸਿੰਘ ਘੇਬਾ","ਜੱਸਾ ਸਿੰਘ ਰਾਮਗੜ੍ਹੀਆ","ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ","ਬਘੇਲ ਸਿੰਘ"],"explanation":"ਮੁੱਖ ਫ਼ੌਜ ਦੇ ਮੁੜਨ ਮਗਰੋਂ ਬਘੇਲ ਸਿੰਘ ਇੱਕ ਟੁਕੜੀ ਨਾਲ ਰੁਕੇ। ਉਨ੍ਹਾਂ ਨੇ ਸੀਸ ਗੰਜ ਤੇ ਰਕਾਬ ਗੰਜ ਦੀ ਉਸਾਰੀ ਵੀ ਕਰਵਾਈ।"}),
+  // https://www.thesikhencyclopedia.com/mahitab-kaur/
+  G("PGK-001-GAP-546","sikhEmpire","Easy",3,
+    {"stem":"Ranjit Singh’s marriage to Mehtab Kaur united the Sukerchakias with which Misl?","options":["Nakai","Ahluwalia","Bhangi","Kanhaiya"],"explanation":"Mehtab Kaur was the daughter of Gurbakhsh Singh Kanhaiya and Sada Kaur."},
+    {"stem":"रणजीत सिंह के मेहताब कौर से विवाह के कारण सुकरचकिया मिसल का किस मिसल से रिश्ता बना?","options":["नकई","अहलूवालिया","भंगी","कन्हैया"],"explanation":"मेहताब कौर गुरबख़्श सिंह कन्हैया और सदा कौर की बेटी थीं।"},
+    {"stem":"ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਮਹਿਤਾਬ ਕੌਰ ਨਾਲ ਵਿਆਹ ਕਾਰਨ ਸ਼ੁਕਰਚੱਕੀਆ ਮਿਸਲ ਦੀ ਕਿਹੜੀ ਮਿਸਲ ਨਾਲ ਰਿਸ਼ਤੇਦਾਰੀ ਬਣੀ?","options":["ਨਕਈ","ਆਹਲੂਵਾਲੀਆ","ਭੰਗੀ","ਕਨ੍ਹੱਈਆ"],"explanation":"ਮਹਿਤਾਬ ਕੌਰ ਗੁਰਬਖ਼ਸ਼ ਸਿੰਘ ਕਨ੍ਹੱਈਆ ਤੇ ਸਦਾ ਕੌਰ ਦੀ ਧੀ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/raj-kaur/
+  G("PGK-001-GAP-547","sikhEmpire","Medium",3,
+    {"stem":"Which queen of Ranjit Singh was known as Mai Nakain and was the mother of Kharak Singh?","options":["Chand Kaur","Mehtab Kaur","Jind Kaur","Datar Kaur"],"explanation":"Datar Kaur was the daughter of Ran Singh Nakai. Her father’s Misl explains the name Mai Nakain."},
+    {"stem":"रणजीत सिंह की कौन सी रानी माई नकैं के नाम से जानी जाती थीं और खड़क सिंह की माता थीं?","options":["चाँद कौर","मेहताब कौर","जिंद कौर","दातार कौर"],"explanation":"दातार कौर रण सिंह नकई की बेटी थीं। पिता की मिसल के कारण उन्हें माई नकैं कहा गया।"},
+    {"stem":"ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਕਿਹੜੀ ਰਾਣੀ ਮਾਈ ਨਕੈਣ ਵਜੋਂ ਮਸ਼ਹੂਰ ਸੀ ਤੇ ਖੜਕ ਸਿੰਘ ਦੀ ਮਾਤਾ ਸੀ?","options":["ਚੰਦ ਕੌਰ","ਮਹਿਤਾਬ ਕੌਰ","ਜਿੰਦ ਕੌਰ","ਦਾਤਾਰ ਕੌਰ"],"explanation":"ਦਾਤਾਰ ਕੌਰ ਰਣ ਸਿੰਘ ਨਕਈ ਦੀ ਧੀ ਸੀ। ਪਿਤਾ ਦੀ ਮਿਸਲ ਕਰਕੇ ਉਨ੍ਹਾਂ ਨੂੰ ਮਾਈ ਨਕੈਣ ਕਿਹਾ ਜਾਂਦਾ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/architecture/anarkali/
+  G("PGK-001-GAP-548","sikhEmpire","Hard",0,
+    {"stem":"Where did Ranjit Singh establish his headquarters during the siege of Lahore in 1799?","options":["Anarkali","Hazuri Bagh","Shahdara","Shalimar Gardens"],"explanation":"Ranjit Singh used the Anarkali complex as his base while laying siege to Lahore."},
+    {"stem":"1799 में लाहौर की घेराबंदी के समय रणजीत सिंह ने अपना मुख्य पड़ाव कहाँ बनाया?","options":["अनारकली","हज़ूरी बाग़","शाहदरा","शालीमार बाग़"],"explanation":"लाहौर की घेराबंदी के दौरान रणजीत सिंह ने अनारकली में अपना पड़ाव डाला।"},
+    {"stem":"1799 ਵਿੱਚ ਲਾਹੌਰ ਦੀ ਘੇਰਾਬੰਦੀ ਵੇਲੇ ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਆਪਣਾ ਮੁੱਖ ਪੜਾਅ ਕਿੱਥੇ ਕੀਤਾ?","options":["ਅਨਾਰਕਲੀ","ਹਜ਼ੂਰੀ ਬਾਗ਼","ਸ਼ਾਹਦਰਾ","ਸ਼ਾਲੀਮਾਰ ਬਾਗ਼"],"explanation":"ਲਾਹੌਰ ਨੂੰ ਘੇਰਾ ਪਾਉਣ ਵੇਲੇ ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਅਨਾਰਕਲੀ ਵਿੱਚ ਡੇਰਾ ਲਾਇਆ।"}),
+  // https://www.thesikhencyclopedia.com/muslims-rulers-and-sufi-saints/nizam-ud-din/
+  G("PGK-001-GAP-549","sikhEmpire","Medium",2,
+    {"stem":"Where near Lahore did Ranjit Singh face a coalition that included Nizamuddin of Kasur?","options":["Shopian","Attock","Bhasin","Naushera"],"explanation":"The coalition was repulsed at Bhasin. Ranjit Singh then sent a force against Kasur."},
+    {"stem":"लाहौर के पास रणजीत सिंह ने कसूर के निज़ामुद्दीन और उसके सहयोगियों का सामना कहाँ किया?","options":["शोपियाँ","अटक","भसीन","नौशहरा"],"explanation":"भसीन में विरोधी दल पीछे हट गया। इसके बाद रणजीत सिंह ने कसूर के विरुद्ध सेना भेजी।"},
+    {"stem":"ਲਾਹੌਰ ਨੇੜੇ ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਕਸੂਰ ਦੇ ਨਿਜ਼ਾਮੁੱਦੀਨ ਤੇ ਉਸ ਦੇ ਸਾਥੀਆਂ ਦਾ ਮੁਕਾਬਲਾ ਕਿੱਥੇ ਕੀਤਾ?","options":["ਸ਼ੋਪੀਆਂ","ਅਟਕ","ਭਸੀਨ","ਨੌਸ਼ਹਿਰਾ"],"explanation":"ਭਸੀਨ ਵਿੱਚ ਵਿਰੋਧੀ ਧਿਰ ਪਿੱਛੇ ਹਟ ਗਈ। ਇਸ ਮਗਰੋਂ ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਕਸੂਰ ਵੱਲ ਫ਼ੌਜ ਭੇਜੀ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-political-figures/ranjit-singh/
+  G("PGK-001-GAP-550","sikhEmpire","Medium",0,
+    {"stem":"On which festival did Sahib Singh Bedi proclaim Ranjit Singh Maharaja at Lahore in 1801?","options":["Vaisakhi","Maghi","Diwali","Hola Mohalla"],"explanation":"The coronation took place on Vaisakhi, 12 April 1801, nearly two years after the capture of Lahore."},
+    {"stem":"1801 में किस त्योहार पर साहिब सिंह बेदी ने लाहौर में रणजीत सिंह को महाराजा घोषित किया?","options":["बैसाखी","माघी","दीवाली","होला मोहल्ला"],"explanation":"लाहौर विजय के लगभग दो वर्ष बाद 12 अप्रैल 1801 को बैसाखी के दिन राज्याभिषेक हुआ।"},
+    {"stem":"1801 ਵਿੱਚ ਕਿਹੜੇ ਤਿਉਹਾਰ ਮੌਕੇ ਸਾਹਿਬ ਸਿੰਘ ਬੇਦੀ ਨੇ ਲਾਹੌਰ ਵਿੱਚ ਰਣਜੀਤ ਸਿੰਘ ਨੂੰ ਮਹਾਰਾਜਾ ਐਲਾਨਿਆ?","options":["ਵਿਸਾਖੀ","ਮਾਘੀ","ਦੀਵਾਲੀ","ਹੋਲਾ ਮਹੱਲਾ"],"explanation":"ਲਾਹੌਰ ਦੀ ਜਿੱਤ ਤੋਂ ਲਗਭਗ ਦੋ ਸਾਲ ਬਾਅਦ 12 ਅਪਰੈਲ 1801 ਨੂੰ ਵਿਸਾਖੀ ਵਾਲੇ ਦਿਨ ਤਾਜਪੋਸ਼ੀ ਹੋਈ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-political-figures/ranjit-singh/
+  G("PGK-001-GAP-551","sikhEmpire","Medium",0,
+    {"stem":"Which statement describes the coinage issued by Ranjit Singh on assuming sovereignty?","options":["It invoked the Gurus","It named the British monarch","It bore the title of the Afghan ruler","It bore the Maharaja’s portrait"],"explanation":"Ranjit Singh chose to honour the Gurus on his coins and omitted his own royal title."},
+    {"stem":"राजसत्ता सँभालते समय रणजीत सिंह ने जो सिक्के चलाए उनकी क्या विशेषता थी?","options":["उन पर गुरु साहिबान का नाम था","उन पर ब्रिटिश राजा का नाम था","उन पर अफ़ग़ान शासक की उपाधि थी","उन पर महाराजा का चित्र था"],"explanation":"रणजीत सिंह ने सिक्कों पर गुरु साहिबान का नाम अंकित करवाया और अपनी राजकीय उपाधि नहीं लिखवाई।"},
+    {"stem":"ਰਾਜ ਸੰਭਾਲਣ ਵੇਲੇ ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਜਿਹੜੇ ਸਿੱਕੇ ਚਲਾਏ ਉਨ੍ਹਾਂ ਦੀ ਕੀ ਖ਼ਾਸੀਅਤ ਸੀ?","options":["ਉਨ੍ਹਾਂ ਉੱਤੇ ਗੁਰੂ ਸਾਹਿਬਾਨ ਦਾ ਨਾਂ ਸੀ","ਉਨ੍ਹਾਂ ਉੱਤੇ ਅੰਗਰੇਜ਼ ਬਾਦਸ਼ਾਹ ਦਾ ਨਾਂ ਸੀ","ਉਨ੍ਹਾਂ ਉੱਤੇ ਅਫ਼ਗਾਨ ਹਾਕਮ ਦਾ ਖ਼ਿਤਾਬ ਸੀ","ਉਨ੍ਹਾਂ ਉੱਤੇ ਮਹਾਰਾਜੇ ਦੀ ਤਸਵੀਰ ਸੀ"],"explanation":"ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਸਿੱਕਿਆਂ ਉੱਤੇ ਗੁਰੂ ਸਾਹਿਬਾਨ ਦਾ ਨਾਂ ਲਿਖਵਾਇਆ ਤੇ ਆਪਣਾ ਸ਼ਾਹੀ ਖ਼ਿਤਾਬ ਨਹੀਂ ਲਿਖਵਾਇਆ।"}),
+  // https://www.thesikhencyclopedia.com/fateh-singh-ahluvalia/
+  G("PGK-001-GAP-552","sikhEmpire","Medium",1,
+    {"stem":"Which Maratha chief’s arrival in Punjab led to negotiations between Ranjit Singh and Lord Lake in 1805–06?","options":["Daulat Rao Scindia","Jaswant Rao Holkar","Baji Rao II","Raghuji Bhonsle II"],"explanation":"Holkar sought refuge in Punjab while the British pursued him. An agreement followed in 1806."},
+    {"stem":"1805–06 में किस मराठा सरदार के पंजाब आने से रणजीत सिंह और लॉर्ड लेक के बीच बातचीत हुई?","options":["दौलत राव सिंधिया","जसवंत राव होलकर","बाजीराव द्वितीय","रघुजी भोंसले द्वितीय"],"explanation":"अंग्रेज़ों के पीछा करने पर होलकर ने पंजाब में शरण माँगी। इसके बाद 1806 में समझौता हुआ।"},
+    {"stem":"1805–06 ਵਿੱਚ ਕਿਹੜੇ ਮਰਾਠਾ ਸਰਦਾਰ ਦੇ ਪੰਜਾਬ ਆਉਣ ਕਾਰਨ ਰਣਜੀਤ ਸਿੰਘ ਤੇ ਲਾਰਡ ਲੇਕ ਵਿਚਕਾਰ ਗੱਲਬਾਤ ਹੋਈ?","options":["ਦੌਲਤ ਰਾਓ ਸਿੰਧੀਆ","ਜਸਵੰਤ ਰਾਓ ਹੋਲਕਰ","ਬਾਜੀ ਰਾਓ ਦੂਜਾ","ਰਘੂਜੀ ਭੌਂਸਲੇ ਦੂਜਾ"],"explanation":"ਅੰਗਰੇਜ਼ਾਂ ਵੱਲੋਂ ਪਿੱਛਾ ਕੀਤੇ ਜਾਣ ਉੱਤੇ ਹੋਲਕਰ ਨੇ ਪੰਜਾਬ ਵਿੱਚ ਪਨਾਹ ਮੰਗੀ। ਇਸ ਮਗਰੋਂ 1806 ਵਿੱਚ ਸਮਝੌਤਾ ਹੋਇਆ।"}),
+  // https://www.thesikhencyclopedia.com/fateh-singh-ahluvalia/
+  G("PGK-001-GAP-553","sikhEmpire","Hard",0,
+    {"stem":"Who represented Ranjit Singh in the agreement with Lord Lake in 1806?","options":["Fateh Singh Ahluwalia","Diwan Mokham Chand","Dhian Singh","Fakir Azizuddin"],"explanation":"Fateh Singh Ahluwalia acted for Ranjit Singh in the negotiations following Holkar’s arrival."},
+    {"stem":"1806 में लॉर्ड लेक के साथ समझौते में रणजीत सिंह का प्रतिनिधित्व किसने किया?","options":["फ़तेह सिंह अहलूवालिया","दीवान मोहकम चंद","ध्यान सिंह","फ़कीर अज़ीज़ुद्दीन"],"explanation":"होलकर के पंजाब आने के बाद हुई बातचीत में फ़तेह सिंह अहलूवालिया ने रणजीत सिंह का पक्ष रखा।"},
+    {"stem":"1806 ਵਿੱਚ ਲਾਰਡ ਲੇਕ ਨਾਲ ਸਮਝੌਤੇ ਵੇਲੇ ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਨੁਮਾਇੰਦਗੀ ਕਿਸ ਨੇ ਕੀਤੀ?","options":["ਫ਼ਤਿਹ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ","ਦੀਵਾਨ ਮੋਹਕਮ ਚੰਦ","ਧਿਆਨ ਸਿੰਘ","ਫ਼ਕੀਰ ਅਜ਼ੀਜ਼ੁੱਦੀਨ"],"explanation":"ਹੋਲਕਰ ਦੇ ਪੰਜਾਬ ਆਉਣ ਮਗਰੋਂ ਹੋਈ ਗੱਲਬਾਤ ਵਿੱਚ ਫ਼ਤਿਹ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ ਨੇ ਰਣਜੀਤ ਸਿੰਘ ਦਾ ਪੱਖ ਰੱਖਿਆ।"}),
+  // https://www.thesikhencyclopedia.com/sansar-chand/
+  G("PGK-001-GAP-554","sikhEmpire","Medium",0,
+    {"stem":"Which ruler asked Ranjit Singh for help against the Gurkhas besieging Kangra Fort?","options":["Sansar Chand","Amar Singh Thapa","Gulab Singh","Anirudh Chand"],"explanation":"Sansar Chand of the Katoch dynasty sought help after a prolonged siege. Ranjit Singh defeated the Gurkhas and took the fort."},
+    {"stem":"कांगड़ा किले को घेरने वाले गोरखों के विरुद्ध किस शासक ने रणजीत सिंह से सहायता माँगी?","options":["संसार चंद","अमर सिंह थापा","गुलाब सिंह","अनिरुद्ध चंद"],"explanation":"लंबी घेराबंदी के बाद कटोच वंश के संसार चंद ने सहायता माँगी। रणजीत सिंह ने गोरखों को हराकर किला अपने अधिकार में ले लिया।"},
+    {"stem":"ਕਾਂਗੜੇ ਦੇ ਕਿਲ੍ਹੇ ਨੂੰ ਘੇਰਾ ਪਾਉਣ ਵਾਲੇ ਗੋਰਖਿਆਂ ਵਿਰੁੱਧ ਕਿਹੜੇ ਹਾਕਮ ਨੇ ਰਣਜੀਤ ਸਿੰਘ ਤੋਂ ਮਦਦ ਮੰਗੀ?","options":["ਸੰਸਾਰ ਚੰਦ","ਅਮਰ ਸਿੰਘ ਥਾਪਾ","ਗੁਲਾਬ ਸਿੰਘ","ਅਨਿਰੁੱਧ ਚੰਦ"],"explanation":"ਲੰਮੀ ਘੇਰਾਬੰਦੀ ਮਗਰੋਂ ਕਟੋਚ ਘਰਾਣੇ ਦੇ ਸੰਸਾਰ ਚੰਦ ਨੇ ਮਦਦ ਮੰਗੀ। ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਗੋਰਖਿਆਂ ਨੂੰ ਹਰਾ ਕੇ ਕਿਲ੍ਹਾ ਆਪਣੇ ਕਬਜ਼ੇ ਵਿੱਚ ਲੈ ਲਿਆ।"}),
+  // https://www.thesikhencyclopedia.com/muhkam-chand-diwan/
+  G("PGK-001-GAP-555","sikhEmpire","Medium",0,
+    {"stem":"Which commander defeated the Afghan wazir Fateh Khan near Attock in 1813?","options":["Diwan Mokham Chand","Zorawar Singh","Misr Diwan Chand","Jean-Baptiste Ventura"],"explanation":"Mokham Chand relieved Attock when Fateh Khan laid siege to it. Misr Diwan Chand later led the Multan campaign."},
+    {"stem":"1813 में अटक के पास अफ़ग़ान वज़ीर फ़तेह ख़ान को किस सेनापति ने हराया?","options":["दीवान मोहकम चंद","ज़ोरावर सिंह","मिसर दीवान चंद","जाँ बपतिस्त वेंचुरा"],"explanation":"मोहकम चंद ने अटक से फ़तेह ख़ान का घेरा हटवाया। मिसर दीवान चंद ने बाद में मुल्तान की मुहिम का नेतृत्व किया।"},
+    {"stem":"1813 ਵਿੱਚ ਅਟਕ ਨੇੜੇ ਅਫ਼ਗਾਨ ਵਜ਼ੀਰ ਫ਼ਤਿਹ ਖ਼ਾਨ ਨੂੰ ਕਿਹੜੇ ਸੈਨਾਪਤੀ ਨੇ ਹਰਾਇਆ?","options":["ਦੀਵਾਨ ਮੋਹਕਮ ਚੰਦ","ਜ਼ੋਰਾਵਰ ਸਿੰਘ","ਮਿਸਰ ਦੀਵਾਨ ਚੰਦ","ਜਾਂ ਬਪਤਿਸਤ ਵੈਂਚੂਰਾ"],"explanation":"ਮੋਹਕਮ ਚੰਦ ਨੇ ਅਟਕ ਤੋਂ ਫ਼ਤਿਹ ਖ਼ਾਨ ਦਾ ਘੇਰਾ ਚੁਕਵਾਇਆ। ਮਿਸਰ ਦੀਵਾਨ ਚੰਦ ਨੇ ਬਾਅਦ ਵਿੱਚ ਮੁਲਤਾਨ ਦੀ ਮੁਹਿੰਮ ਦੀ ਅਗਵਾਈ ਕੀਤੀ।"}),
+  // https://www.thesikhencyclopedia.com/sadhu-singh-akali/
+  G("PGK-001-GAP-556","sikhEmpire","Medium",3,
+    {"stem":"Which Nawab died defending Multan Fort against the Lahore army in 1818?","options":["Jabbar Khan","Yar Muhammad Khan","Azim Khan","Muzaffar Khan"],"explanation":"Nawab Muzaffar Khan and two of his sons died during the final assault on the fort."},
+    {"stem":"1818 में लाहौर की सेना के विरुद्ध मुल्तान किले की रक्षा करते हुए कौन सा नवाब मारा गया?","options":["जब्बार ख़ान","यार मुहम्मद ख़ान","अज़ीम ख़ान","मुज़फ़्फ़र ख़ान"],"explanation":"किले पर अंतिम हमले में नवाब मुज़फ़्फ़र ख़ान और उसके दो बेटे मारे गए।"},
+    {"stem":"1818 ਵਿੱਚ ਲਾਹੌਰ ਦੀ ਫ਼ੌਜ ਵਿਰੁੱਧ ਮੁਲਤਾਨ ਦੇ ਕਿਲ੍ਹੇ ਦੀ ਰਾਖੀ ਕਰਦਿਆਂ ਕਿਹੜਾ ਨਵਾਬ ਮਾਰਿਆ ਗਿਆ?","options":["ਜੱਬਾਰ ਖ਼ਾਨ","ਯਾਰ ਮੁਹੰਮਦ ਖ਼ਾਨ","ਅਜ਼ੀਮ ਖ਼ਾਨ","ਮੁਜ਼ੱਫ਼ਰ ਖ਼ਾਨ"],"explanation":"ਕਿਲ੍ਹੇ ਉੱਤੇ ਆਖ਼ਰੀ ਹਮਲੇ ਵਿੱਚ ਨਵਾਬ ਮੁਜ਼ੱਫ਼ਰ ਖ਼ਾਨ ਤੇ ਉਸ ਦੇ ਦੋ ਪੁੱਤਰ ਮਾਰੇ ਗਏ।"}),
+  // https://www.thesikhencyclopedia.com/divan-chand-misr/
+  G("PGK-001-GAP-557","sikhEmpire","Hard",2,
+    {"stem":"Which Afghan governor opposed Misr Diwan Chand during the conquest of Kashmir in 1819?","options":["Dost Muhammad Khan","Fateh Khan","Jabbar Khan","Muzaffar Khan"],"explanation":"Jabbar Khan defended the approaches to Kashmir. Prince Kharak Singh commanded a supporting column of the Lahore army."},
+    {"stem":"1819 में कश्मीर विजय के दौरान किस अफ़ग़ान सूबेदार ने मिसर दीवान चंद का सामना किया?","options":["दोस्त मुहम्मद ख़ान","फ़तेह ख़ान","जब्बार ख़ान","मुज़फ़्फ़र ख़ान"],"explanation":"जब्बार ख़ान ने कश्मीर में प्रवेश के रास्तों की रक्षा की। कँवर खड़क सिंह लाहौर की सहायक टुकड़ी के सेनापति थे।"},
+    {"stem":"1819 ਵਿੱਚ ਕਸ਼ਮੀਰ ਦੀ ਜਿੱਤ ਵੇਲੇ ਕਿਹੜੇ ਅਫ਼ਗਾਨ ਸੂਬੇਦਾਰ ਨੇ ਮਿਸਰ ਦੀਵਾਨ ਚੰਦ ਦਾ ਮੁਕਾਬਲਾ ਕੀਤਾ?","options":["ਦੋਸਤ ਮੁਹੰਮਦ ਖ਼ਾਨ","ਫ਼ਤਿਹ ਖ਼ਾਨ","ਜੱਬਾਰ ਖ਼ਾਨ","ਮੁਜ਼ੱਫ਼ਰ ਖ਼ਾਨ"],"explanation":"ਜੱਬਾਰ ਖ਼ਾਨ ਨੇ ਕਸ਼ਮੀਰ ਨੂੰ ਜਾਂਦੇ ਰਾਹਾਂ ਦੀ ਰਾਖੀ ਕੀਤੀ। ਕੰਵਰ ਖੜਕ ਸਿੰਘ ਲਾਹੌਰ ਦੀ ਸਹਾਇਕ ਟੁਕੜੀ ਦੇ ਸੈਨਾਪਤੀ ਸਨ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-political-figures/phula-singh-akali/
+  G("PGK-001-GAP-558","sikhEmpire","Medium",1,
+    {"stem":"In which battle was Akali Phula Singh martyred in 1823?","options":["Multan","Naushera","Jamrud","Attock"],"explanation":"Akali Phula Singh led the Akali contingent in the fighting at Pir Sabak near Naushera."},
+    {"stem":"1823 में अकाली फूला सिंह किस लड़ाई में शहीद हुए?","options":["मुल्तान","नौशहरा","जमरूद","अटक"],"explanation":"अकाली फूला सिंह ने नौशहरा के पास पीर सबक में अकाली जथ्थे का नेतृत्व किया।"},
+    {"stem":"1823 ਵਿੱਚ ਅਕਾਲੀ ਫੂਲਾ ਸਿੰਘ ਕਿਹੜੀ ਲੜਾਈ ਵਿੱਚ ਸ਼ਹੀਦ ਹੋਏ?","options":["ਮੁਲਤਾਨ","ਨੌਸ਼ਹਿਰਾ","ਜਮਰੌਦ","ਅਟਕ"],"explanation":"ਅਕਾਲੀ ਫੂਲਾ ਸਿੰਘ ਨੇ ਨੌਸ਼ਹਿਰੇ ਨੇੜੇ ਪੀਰ ਸਬਕ ਵਿੱਚ ਅਕਾਲੀ ਜਥੇ ਦੀ ਅਗਵਾਈ ਕੀਤੀ।"}),
+  // https://www.thesikhencyclopedia.com/azim-khan-muhammad/
+  G("PGK-001-GAP-559","sikhEmpire","Hard",2,
+    {"stem":"On the banks of which river did the Afghan army take up positions at Naushera in 1823?","options":["Chenab","Indus","Kabul","Jhelum"],"explanation":"Azim Khan’s army occupied positions on both banks of the Kabul River near Naushera."},
+    {"stem":"1823 में नौशहरा में अफ़ग़ान सेना ने किस नदी के किनारों पर मोर्चे बनाए?","options":["चिनाब","सिंधु","काबुल","झेलम"],"explanation":"अज़ीम ख़ान की सेना ने नौशहरा के पास काबुल नदी के दोनों किनारों पर मोर्चे बनाए।"},
+    {"stem":"1823 ਵਿੱਚ ਨੌਸ਼ਹਿਰੇ ਵਿਖੇ ਅਫ਼ਗਾਨ ਫ਼ੌਜ ਨੇ ਕਿਹੜੇ ਦਰਿਆ ਦੇ ਕੰਢਿਆਂ ਉੱਤੇ ਮੋਰਚੇ ਲਾਏ?","options":["ਝਨਾਂ","ਸਿੰਧ","ਕਾਬੁਲ","ਜਿਹਲਮ"],"explanation":"ਅਜ਼ੀਮ ਖ਼ਾਨ ਦੀ ਫ਼ੌਜ ਨੇ ਨੌਸ਼ਹਿਰੇ ਨੇੜੇ ਕਾਬੁਲ ਦਰਿਆ ਦੇ ਦੋਵਾਂ ਕੰਢਿਆਂ ਉੱਤੇ ਮੋਰਚੇ ਲਾਏ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-political-figures/hari-singh-nalva/
+  G("PGK-001-GAP-560","sikhEmpire","Medium",2,
+    {"stem":"Which town did Hari Singh Nalwa found while administering Hazara?","options":["Attock","Peshawar","Haripur","Wazirabad"],"explanation":"Haripur developed into a trading centre in Hazara during Sikh rule."},
+    {"stem":"हज़ारा का प्रबंध सँभालते समय हरि सिंह नलवा ने कौन सा नगर बसाया?","options":["अटक","पेशावर","हरिपुर","वज़ीराबाद"],"explanation":"सिख शासन में हरिपुर हज़ारा का एक व्यापारिक केंद्र बना।"},
+    {"stem":"ਹਜ਼ਾਰੇ ਦਾ ਪ੍ਰਬੰਧ ਸੰਭਾਲਦਿਆਂ ਹਰੀ ਸਿੰਘ ਨਲੂਆ ਨੇ ਕਿਹੜਾ ਸ਼ਹਿਰ ਵਸਾਇਆ?","options":["ਅਟਕ","ਪਿਸ਼ਾਵਰ","ਹਰੀਪੁਰ","ਵਜ਼ੀਰਾਬਾਦ"],"explanation":"ਸਿੱਖ ਰਾਜ ਵੇਲੇ ਹਰੀਪੁਰ ਹਜ਼ਾਰੇ ਵਿੱਚ ਵਪਾਰ ਦਾ ਇੱਕ ਕੇਂਦਰ ਬਣ ਗਿਆ।"}),
+  // https://www.thesikhencyclopedia.com/general-zorawar-singh/
+  G("PGK-001-GAP-561","sikhEmpire","Medium",2,
+    {"stem":"Who led the Dogra expedition into Ladakh in 1834 under Gulab Singh of Jammu?","options":["Diwan Mokham Chand","Akali Phula Singh","Zorawar Singh","Hari Singh Nalwa"],"explanation":"Zorawar Singh launched the expedition from Kishtwar while Jammu was under the authority of the Lahore Darbar."},
+    {"stem":"1834 में जम्मू के गुलाब सिंह के अधीन लद्दाख की ओर डोगरा मुहिम का नेतृत्व किसने किया?","options":["दीवान मोहकम चंद","अकाली फूला सिंह","ज़ोरावर सिंह","हरि सिंह नलवा"],"explanation":"ज़ोरावर सिंह ने किश्तवाड़ से मुहिम शुरू की। उस समय जम्मू लाहौर दरबार के अधीन था।"},
+    {"stem":"1834 ਵਿੱਚ ਜੰਮੂ ਦੇ ਗੁਲਾਬ ਸਿੰਘ ਅਧੀਨ ਲੱਦਾਖ ਵੱਲ ਡੋਗਰਾ ਮੁਹਿੰਮ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?","options":["ਦੀਵਾਨ ਮੋਹਕਮ ਚੰਦ","ਅਕਾਲੀ ਫੂਲਾ ਸਿੰਘ","ਜ਼ੋਰਾਵਰ ਸਿੰਘ","ਹਰੀ ਸਿੰਘ ਨਲੂਆ"],"explanation":"ਜ਼ੋਰਾਵਰ ਸਿੰਘ ਨੇ ਕਿਸ਼ਤਵਾੜ ਤੋਂ ਮੁਹਿੰਮ ਸ਼ੁਰੂ ਕੀਤੀ। ਉਸ ਵੇਲੇ ਜੰਮੂ ਲਾਹੌਰ ਦਰਬਾਰ ਦੇ ਅਧੀਨ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-political-figures/hari-singh-nalva/
+  G("PGK-001-GAP-562","sikhEmpire","Easy",1,
+    {"stem":"The fort built by Hari Singh Nalwa at Jamrud guarded the entrance to which pass?","options":["Bolan","Khyber","Zoji La","Shipki La"],"explanation":"Jamrud stood at the eastern entrance to the Khyber Pass on the route from Peshawar towards Kabul."},
+    {"stem":"हरि सिंह नलवा ने जमरूद का किला किस दर्रे के प्रवेश मार्ग की रक्षा के लिए बनवाया?","options":["बोलन","खैबर","ज़ोजी ला","शिपकी ला"],"explanation":"जमरूद पेशावर से काबुल जाने वाले रास्ते पर खैबर दर्रे के पूर्वी छोर पर था।"},
+    {"stem":"ਹਰੀ ਸਿੰਘ ਨਲੂਆ ਨੇ ਜਮਰੌਦ ਦਾ ਕਿਲ੍ਹਾ ਕਿਹੜੇ ਦੱਰੇ ਦੇ ਲਾਂਘੇ ਦੀ ਰਾਖੀ ਲਈ ਬਣਵਾਇਆ?","options":["ਬੋਲਾਨ","ਖ਼ੈਬਰ","ਜ਼ੋਜੀ ਲਾ","ਸ਼ਿਪਕੀ ਲਾ"],"explanation":"ਜਮਰੌਦ ਪਿਸ਼ਾਵਰ ਤੋਂ ਕਾਬੁਲ ਜਾਂਦੇ ਰਾਹ ਉੱਤੇ ਖ਼ੈਬਰ ਦੱਰੇ ਦੇ ਪੂਰਬੀ ਸਿਰੇ ’ਤੇ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-political-figures/hari-singh-nalva/
+  G("PGK-001-GAP-563","sikhEmpire","Medium",1,
+    {"stem":"Which commander of the Lahore Darbar died fighting the Afghans at Jamrud in April 1837?","options":["Zorawar Singh","Hari Singh Nalwa","Akali Phula Singh","Misr Diwan Chand"],"explanation":"Hari Singh Nalwa died on 30 April 1837. Akali Phula Singh had fallen at Naushera in 1823."},
+    {"stem":"अप्रैल 1837 में जमरूद में अफ़ग़ानों से लड़ते हुए लाहौर दरबार के कौन से सेनापति शहीद हुए?","options":["ज़ोरावर सिंह","हरि सिंह नलवा","अकाली फूला सिंह","मिसर दीवान चंद"],"explanation":"हरि सिंह नलवा 30 अप्रैल 1837 को शहीद हुए। अकाली फूला सिंह 1823 में नौशहरा में शहीद हुए थे।"},
+    {"stem":"ਅਪਰੈਲ 1837 ਵਿੱਚ ਜਮਰੌਦ ਵਿਖੇ ਅਫ਼ਗਾਨਾਂ ਨਾਲ ਲੜਦਿਆਂ ਲਾਹੌਰ ਦਰਬਾਰ ਦੇ ਕਿਹੜੇ ਸੈਨਾਪਤੀ ਸ਼ਹੀਦ ਹੋਏ?","options":["ਜ਼ੋਰਾਵਰ ਸਿੰਘ","ਹਰੀ ਸਿੰਘ ਨਲੂਆ","ਅਕਾਲੀ ਫੂਲਾ ਸਿੰਘ","ਮਿਸਰ ਦੀਵਾਨ ਚੰਦ"],"explanation":"ਹਰੀ ਸਿੰਘ ਨਲੂਆ 30 ਅਪਰੈਲ 1837 ਨੂੰ ਸ਼ਹੀਦ ਹੋਏ। ਅਕਾਲੀ ਫੂਲਾ ਸਿੰਘ 1823 ਵਿੱਚ ਨੌਸ਼ਹਿਰੇ ਵਿਖੇ ਸ਼ਹੀਦ ਹੋਏ ਸਨ।"}),
+  // https://www.thesikhencyclopedia.com/european-adventurers-scholars-and-officials/bentinck-lord-william-cavendish/
+  G("PGK-001-GAP-564","sikhEmpire","Easy",1,
+    {"stem":"Which Governor-General met Ranjit Singh at Ropar in October 1831?","options":["Lord Auckland","Lord William Bentinck","Lord Amherst","Lord Hastings"],"explanation":"Bentinck met the Maharaja at Ropar as the British sought to expand trade along the Indus."},
+    {"stem":"अक्टूबर 1831 में रोपड़ में रणजीत सिंह से किस गवर्नर जनरल ने मुलाकात की?","options":["लॉर्ड ऑकलैंड","लॉर्ड विलियम बेंटिंक","लॉर्ड एमहर्स्ट","लॉर्ड हेस्टिंग्स"],"explanation":"बेंटिंक की रोपड़ में महाराजा से भेंट उस समय हुई जब अंग्रेज़ सिंधु नदी के रास्ते व्यापार बढ़ाना चाहते थे।"},
+    {"stem":"ਅਕਤੂਬਰ 1831 ਵਿੱਚ ਰੋਪੜ ਵਿਖੇ ਰਣਜੀਤ ਸਿੰਘ ਨਾਲ ਕਿਹੜੇ ਗਵਰਨਰ ਜਨਰਲ ਨੇ ਮੁਲਾਕਾਤ ਕੀਤੀ?","options":["ਲਾਰਡ ਆਕਲੈਂਡ","ਲਾਰਡ ਵਿਲੀਅਮ ਬੈਂਟਿੰਕ","ਲਾਰਡ ਐਮਹਰਸਟ","ਲਾਰਡ ਹੇਸਟਿੰਗਜ਼"],"explanation":"ਬੈਂਟਿੰਕ ਦੀ ਰੋਪੜ ਵਿੱਚ ਮਹਾਰਾਜੇ ਨਾਲ ਮੁਲਾਕਾਤ ਉਸ ਵੇਲੇ ਹੋਈ ਜਦੋਂ ਅੰਗਰੇਜ਼ ਸਿੰਧ ਦਰਿਆ ਰਾਹੀਂ ਵਪਾਰ ਵਧਾਉਣਾ ਚਾਹੁੰਦੇ ਸਨ।"}),
+  // https://www.thesikhencyclopedia.com/broughton-papers/
+  G("PGK-001-GAP-565","sikhEmpire","Medium",2,
+    {"stem":"Who was the Afghan party to the Tripartite Treaty of 1838 with Ranjit Singh and the British?","options":["Mahmud Shah","Zaman Shah","Shah Shuja","Dost Muhammad Khan"],"explanation":"The treaty supported Shah Shuja’s restoration to the throne of Kabul."},
+    {"stem":"1838 में रणजीत सिंह और अंग्रेज़ों के साथ त्रिपक्षीय संधि में अफ़ग़ान पक्ष कौन था?","options":["महमूद शाह","ज़मान शाह","शाह शुजा","दोस्त मुहम्मद ख़ान"],"explanation":"संधि का उद्देश्य शाह शुजा को फिर से काबुल की गद्दी पर बैठाना था।"},
+    {"stem":"1838 ਵਿੱਚ ਰਣਜੀਤ ਸਿੰਘ ਤੇ ਅੰਗਰੇਜ਼ਾਂ ਨਾਲ ਤਿੰਨ ਧਿਰੀ ਸੰਧੀ ਵਿੱਚ ਅਫ਼ਗਾਨ ਧਿਰ ਕੌਣ ਸੀ?","options":["ਮਹਿਮੂਦ ਸ਼ਾਹ","ਜ਼ਮਾਨ ਸ਼ਾਹ","ਸ਼ਾਹ ਸ਼ੁਜਾ","ਦੋਸਤ ਮੁਹੰਮਦ ਖ਼ਾਨ"],"explanation":"ਸੰਧੀ ਦਾ ਮਕਸਦ ਸ਼ਾਹ ਸ਼ੁਜਾ ਨੂੰ ਮੁੜ ਕਾਬੁਲ ਦੀ ਗੱਦੀ ਉੱਤੇ ਬਿਠਾਉਣਾ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/broughton-papers/
+  G("PGK-001-GAP-566","sikhEmpire","Hard",2,
+    {"stem":"Which event fell between the Ropar meeting and the Tripartite Treaty?","options":["Death of Ranjit Singh","Battle of Naushera","Battle of Jamrud","Conquest of Kashmir"],"explanation":"The Ropar meeting was in 1831, the Battle of Jamrud in 1837 and the Tripartite Treaty in 1838."},
+    {"stem":"रोपड़ की मुलाकात और त्रिपक्षीय संधि के बीच कौन सी घटना हुई?","options":["रणजीत सिंह की मृत्यु","नौशहरा की लड़ाई","जमरूद की लड़ाई","कश्मीर विजय"],"explanation":"रोपड़ की मुलाकात 1831 में, जमरूद की लड़ाई 1837 में और त्रिपक्षीय संधि 1838 में हुई।"},
+    {"stem":"ਰੋਪੜ ਦੀ ਮੁਲਾਕਾਤ ਤੇ ਤਿੰਨ ਧਿਰੀ ਸੰਧੀ ਵਿਚਕਾਰ ਕਿਹੜੀ ਘਟਨਾ ਵਾਪਰੀ?","options":["ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਮੌਤ","ਨੌਸ਼ਹਿਰੇ ਦੀ ਲੜਾਈ","ਜਮਰੌਦ ਦੀ ਲੜਾਈ","ਕਸ਼ਮੀਰ ਦੀ ਜਿੱਤ"],"explanation":"ਰੋਪੜ ਦੀ ਮੁਲਾਕਾਤ 1831 ਵਿੱਚ, ਜਮਰੌਦ ਦੀ ਲੜਾਈ 1837 ਵਿੱਚ ਤੇ ਤਿੰਨ ਧਿਰੀ ਸੰਧੀ 1838 ਵਿੱਚ ਹੋਈ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/sikh-political-figures/ranjit-singh/
+  G("PGK-001-GAP-567","sikhEmpire","Medium",1,
+    {"stem":"Which official kept land revenue records under Ranjit Singh?","options":["Deorhiwala","Qanungo","Kotwal","Nazim"],"explanation":"The qanungo maintained revenue records. The village muqaddam helped collect revenue."},
+    {"stem":"रणजीत सिंह के शासन में भू-राजस्व का रिकॉर्ड कौन रखता था?","options":["ड्योढ़ीवाला","कानूनगो","कोतवाल","नाज़िम"],"explanation":"कानूनगो लगान का रिकॉर्ड रखता था। गाँव का मुकद्दम लगान वसूलने में मदद करता था।"},
+    {"stem":"ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਰਾਜ ਵੇਲੇ ਜ਼ਮੀਨੀ ਮਾਲੀਏ ਦਾ ਰਿਕਾਰਡ ਕੌਣ ਰੱਖਦਾ ਸੀ?","options":["ਡਿਓਢੀਵਾਲਾ","ਕਾਨੂੰਨਗੋ","ਕੋਤਵਾਲ","ਨਾਜ਼ਿਮ"],"explanation":"ਕਾਨੂੰਨਗੋ ਮਾਲੀਏ ਦਾ ਰਿਕਾਰਡ ਰੱਖਦਾ ਸੀ। ਪਿੰਡ ਦਾ ਮੁਕੱਦਮ ਮਾਲੀਆ ਵਸੂਲਣ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/sikh-political-figures/ranjit-singh/
+  G("PGK-001-GAP-568","sikhEmpire","Hard",0,
+    {"stem":"Who was in charge of a group of villages called a tappa or taluqa in Ranjit Singh’s revenue administration?","options":["Chaudhri","Granthi","Muqaddam","Kotwal"],"explanation":"A muqaddam worked at village level. A chaudhri looked after a group of villages."},
+    {"stem":"रणजीत सिंह की राजस्व व्यवस्था में टप्पा या तालुका कहलाने वाले गाँवों के समूह का प्रभारी कौन था?","options":["चौधरी","ग्रंथी","मुकद्दम","कोतवाल"],"explanation":"मुकद्दम एक गाँव का काम देखता था। चौधरी कई गाँवों का काम सँभालता था।"},
+    {"stem":"ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਮਾਲ ਪ੍ਰਬੰਧ ਵਿੱਚ ਟੱਪਾ ਜਾਂ ਤਾਲੁਕਾ ਕਹੇ ਜਾਂਦੇ ਪਿੰਡਾਂ ਦੇ ਸਮੂਹ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਕਿਸ ਕੋਲ ਸੀ?","options":["ਚੌਧਰੀ","ਗ੍ਰੰਥੀ","ਮੁਕੱਦਮ","ਕੋਤਵਾਲ"],"explanation":"ਮੁਕੱਦਮ ਇੱਕ ਪਿੰਡ ਦਾ ਕੰਮ ਵੇਖਦਾ ਸੀ। ਚੌਧਰੀ ਕਈ ਪਿੰਡਾਂ ਦਾ ਕੰਮ ਸੰਭਾਲਦਾ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/court-claude-auguste/
+  G("PGK-001-GAP-569","sikhEmpire","Medium",1,
+    {"stem":"In which branch of the Lahore army did the French officer Claude Auguste Court serve?","options":["Infantry","Artillery","Camel corps","Cavalry"],"explanation":"Ranjit Singh employed Court in the artillery because of his technical training."},
+    {"stem":"फ्रांसीसी अधिकारी क्लोद ऑगुस्त कोर्ट ने लाहौर की सेना की किस शाखा में सेवा की?","options":["पैदल सेना","तोपख़ाना","ऊँट सवार दस्ता","घुड़सवार सेना"],"explanation":"कोर्ट के तकनीकी प्रशिक्षण को देखते हुए रणजीत सिंह ने उन्हें तोपख़ाने में नियुक्त किया।"},
+    {"stem":"ਫ਼ਰਾਂਸੀਸੀ ਅਫ਼ਸਰ ਕਲੋਦ ਔਗੁਸਤ ਕੋਰਟ ਨੇ ਲਾਹੌਰ ਦੀ ਫ਼ੌਜ ਦੀ ਕਿਹੜੀ ਸ਼ਾਖਾ ਵਿੱਚ ਸੇਵਾ ਕੀਤੀ?","options":["ਪੈਦਲ ਫ਼ੌਜ","ਤੋਪਖ਼ਾਨਾ","ਊਠ ਸਵਾਰ ਦਸਤਾ","ਘੋੜਸਵਾਰ ਫ਼ੌਜ"],"explanation":"ਕੋਰਟ ਦੀ ਤਕਨੀਕੀ ਸਿਖਲਾਈ ਨੂੰ ਵੇਖਦਿਆਂ ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਉਨ੍ਹਾਂ ਨੂੰ ਤੋਪਖ਼ਾਨੇ ਵਿੱਚ ਨਿਯੁਕਤ ਕੀਤਾ।"}),
+  // https://www.thesikhencyclopedia.com/european-adventurers-scholars-and-officials/avitabile-paolo-crescenzo-martino/
+  G("PGK-001-GAP-570","sikhEmpire","Medium",0,
+    {"stem":"Which European officer administered Wazirabad and later became governor of Peshawar after Hari Singh Nalwa’s death?","options":["Paolo Avitabile","Jean-François Allard","Jean-Baptiste Ventura","Claude Auguste Court"],"explanation":"Avitabile took charge of Wazirabad in 1829 and became governor of Peshawar in 1837."},
+    {"stem":"कौन सा यूरोपीय अधिकारी वज़ीराबाद का प्रबंध सँभालने के बाद हरि सिंह नलवा की मृत्यु पर पेशावर का गवर्नर बना?","options":["पाओलो एविटाबिले","जाँ फ़्रांस्वा अलार्ड","जाँ बपतिस्त वेंचुरा","क्लोद ऑगुस्त कोर्ट"],"explanation":"एविटाबिले ने 1829 में वज़ीराबाद का प्रबंध सँभाला और 1837 में पेशावर के गवर्नर बने।"},
+    {"stem":"ਕਿਹੜਾ ਯੂਰਪੀ ਅਫ਼ਸਰ ਵਜ਼ੀਰਾਬਾਦ ਦਾ ਪ੍ਰਬੰਧ ਸੰਭਾਲਣ ਤੋਂ ਬਾਅਦ ਹਰੀ ਸਿੰਘ ਨਲੂਆ ਦੀ ਸ਼ਹੀਦੀ ਮਗਰੋਂ ਪਿਸ਼ਾਵਰ ਦਾ ਗਵਰਨਰ ਬਣਿਆ?","options":["ਪਾਓਲੋ ਐਵਿਟਾਬਿਲੇ","ਜਾਂ ਫ਼ਰਾਂਸਵਾ ਅਲਾਰਡ","ਜਾਂ ਬਪਤਿਸਤ ਵੈਂਚੂਰਾ","ਕਲੋਦ ਔਗੁਸਤ ਕੋਰਟ"],"explanation":"ਐਵਿਟਾਬਿਲੇ ਨੇ 1829 ਵਿੱਚ ਵਜ਼ੀਰਾਬਾਦ ਦਾ ਪ੍ਰਬੰਧ ਸੰਭਾਲਿਆ ਤੇ 1837 ਵਿੱਚ ਪਿਸ਼ਾਵਰ ਦੇ ਗਵਰਨਰ ਬਣੇ।"}),
+  // https://www.thesikhencyclopedia.com/nur-ud-din-faqir/
+  G("PGK-001-GAP-571","sikhEmpire","Hard",2,
+    {"stem":"Which member of the Fakir family was put in charge of Lahore’s dispensaries when Ranjit Singh became Maharaja in 1801?","options":["Fakir Imamuddin","Fakir Azizuddin","Fakir Nuruddin","Fakir Wahiduddin"],"explanation":"Nuruddin served as court physician and supervised the city’s dispensaries. Azizuddin was known for diplomacy."},
+    {"stem":"1801 में रणजीत सिंह के महाराजा बनने पर फ़कीर परिवार के किस सदस्य को लाहौर के दवाखानों की ज़िम्मेदारी मिली?","options":["फ़कीर इमामुद्दीन","फ़कीर अज़ीज़ुद्दीन","फ़कीर नूरुद्दीन","फ़कीर वहीदुद्दीन"],"explanation":"नूरुद्दीन दरबारी हकीम थे और शहर के दवाखानों का प्रबंध देखते थे। अज़ीज़ुद्दीन कूटनीति के लिए जाने जाते थे।"},
+    {"stem":"1801 ਵਿੱਚ ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਮਹਾਰਾਜਾ ਬਣਨ ਵੇਲੇ ਫ਼ਕੀਰ ਪਰਿਵਾਰ ਦੇ ਕਿਸ ਜੀਅ ਨੂੰ ਲਾਹੌਰ ਦੇ ਦਵਾਖ਼ਾਨਿਆਂ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਮਿਲੀ?","options":["ਫ਼ਕੀਰ ਇਮਾਮੁੱਦੀਨ","ਫ਼ਕੀਰ ਅਜ਼ੀਜ਼ੁੱਦੀਨ","ਫ਼ਕੀਰ ਨੂਰੁੱਦੀਨ","ਫ਼ਕੀਰ ਵਹੀਦੁੱਦੀਨ"],"explanation":"ਨੂਰੁੱਦੀਨ ਦਰਬਾਰੀ ਹਕੀਮ ਸਨ ਤੇ ਸ਼ਹਿਰ ਦੇ ਦਵਾਖ਼ਾਨਿਆਂ ਦਾ ਪ੍ਰਬੰਧ ਵੇਖਦੇ ਸਨ। ਅਜ਼ੀਜ਼ੁੱਦੀਨ ਕੂਟਨੀਤੀ ਲਈ ਜਾਣੇ ਜਾਂਦੇ ਸਨ।"}),
+  // https://www.thesikhencyclopedia.com/writings-by-non-sikhs-on-sikhs-and-punjab/umdat-ut-twarikh/
+  G("PGK-001-GAP-572","sikhEmpire","Medium",1,
+    {"stem":"Who wrote Umdat-ut-Tawarikh, the Persian chronicle of the Lahore Darbar?","options":["Khafi Khan","Sohan Lal Suri","Ganesh Das Wadhera","Ratan Singh Bhangu"],"explanation":"Sohan Lal Suri recorded the reign of Ranjit Singh and the events under his successors."},
+    {"stem":"लाहौर दरबार का फ़ारसी इतिहास उमदत-उत-तवारीख किसने लिखा?","options":["ख़ाफ़ी ख़ान","सोहन लाल सूरी","गणेश दास वढेरा","रतन सिंह भंगू"],"explanation":"सोहन लाल सूरी ने रणजीत सिंह और उनके उत्तराधिकारियों के शासन की घटनाएँ दर्ज कीं।"},
+    {"stem":"ਲਾਹੌਰ ਦਰਬਾਰ ਦਾ ਫ਼ਾਰਸੀ ਇਤਿਹਾਸ ਉਮਦਤ-ਉਤ-ਤਵਾਰੀਖ਼ ਕਿਸ ਨੇ ਲਿਖਿਆ?","options":["ਖ਼ਾਫ਼ੀ ਖ਼ਾਨ","ਸੋਹਣ ਲਾਲ ਸੂਰੀ","ਗਣੇਸ਼ ਦਾਸ ਵਢੇਰਾ","ਰਤਨ ਸਿੰਘ ਭੰਗੂ"],"explanation":"ਸੋਹਣ ਲਾਲ ਸੂਰੀ ਨੇ ਰਣਜੀਤ ਸਿੰਘ ਤੇ ਉਨ੍ਹਾਂ ਦੇ ਵਾਰਸਾਂ ਦੇ ਰਾਜ ਦੀਆਂ ਘਟਨਾਵਾਂ ਦਰਜ ਕੀਤੀਆਂ।"}),
+  // https://www.thesikhencyclopedia.com/amritsar-district/
+  G("PGK-001-GAP-573","sikhEmpire","Easy",0,
+    {"stem":"Which garden built by Ranjit Singh in Amritsar was later called Company Bagh by the British?","options":["Ram Bagh","Hazuri Bagh","Baradari Bagh","Shalimar Bagh"],"explanation":"Ram Bagh in Amritsar also housed the Maharaja’s palace. The name Company Bagh came into use under British rule."},
+    {"stem":"अमृतसर में रणजीत सिंह के बनवाए किस बाग़ को अंग्रेज़ों ने बाद में कंपनी बाग़ कहा?","options":["राम बाग़","हज़ूरी बाग़","बारादरी बाग़","शालीमार बाग़"],"explanation":"अमृतसर के राम बाग़ में महाराजा का महल भी था। कंपनी बाग़ नाम अंग्रेज़ी राज में प्रचलित हुआ।"},
+    {"stem":"ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਬਣਵਾਏ ਕਿਹੜੇ ਬਾਗ਼ ਨੂੰ ਬਾਅਦ ਵਿੱਚ ਅੰਗਰੇਜ਼ਾਂ ਨੇ ਕੰਪਨੀ ਬਾਗ਼ ਕਿਹਾ?","options":["ਰਾਮ ਬਾਗ਼","ਹਜ਼ੂਰੀ ਬਾਗ਼","ਬਾਰਾਂਦਰੀ ਬਾਗ਼","ਸ਼ਾਲੀਮਾਰ ਬਾਗ਼"],"explanation":"ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਰਾਮ ਬਾਗ਼ ਵਿੱਚ ਮਹਾਰਾਜੇ ਦਾ ਮਹਿਲ ਵੀ ਸੀ। ਕੰਪਨੀ ਬਾਗ਼ ਨਾਂ ਅੰਗਰੇਜ਼ੀ ਰਾਜ ਵੇਲੇ ਪ੍ਰਚਲਿਤ ਹੋਇਆ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/gurudwara-sri-harimandir-sahib-amritsar/
+  G("PGK-001-GAP-574","sikhEmpire","Medium",3,
+    {"stem":"During Ranjit Singh’s reign, which metal plates were covered with gold leaf on the upper storeys of Harmandir Sahib?","options":["Silver","Brass","Iron","Copper"],"explanation":"The craftsmen applied a thin layer of gold over copper plates to gild the upper storeys."},
+    {"stem":"रणजीत सिंह के शासन में हरिमंदिर साहिब की ऊपरी मंज़िलों पर किस धातु की चादरों पर सोने का वर्क चढ़ाया गया?","options":["चाँदी","पीतल","लोहा","ताँबा"],"explanation":"कारीगरों ने ऊपरी मंज़िलों पर लगी ताँबे की चादरों पर सोने की पतली परत चढ़ाई।"},
+    {"stem":"ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਰਾਜ ਵੇਲੇ ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਦੀਆਂ ਉੱਪਰਲੀਆਂ ਮੰਜ਼ਿਲਾਂ ਉੱਤੇ ਕਿਹੜੀ ਧਾਤ ਦੀਆਂ ਚਾਦਰਾਂ ਉੱਤੇ ਸੋਨੇ ਦਾ ਵਰਕ ਚੜ੍ਹਾਇਆ ਗਿਆ?","options":["ਚਾਂਦੀ","ਪਿੱਤਲ","ਲੋਹਾ","ਤਾਂਬਾ"],"explanation":"ਕਾਰੀਗਰਾਂ ਨੇ ਉੱਪਰਲੀਆਂ ਮੰਜ਼ਿਲਾਂ ਉੱਤੇ ਲੱਗੀਆਂ ਤਾਂਬੇ ਦੀਆਂ ਚਾਦਰਾਂ ਉੱਤੇ ਸੋਨੇ ਦੀ ਪਤਲੀ ਪਰਤ ਚੜ੍ਹਾਈ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-political-figures/kharak-singh-maharaja/
+  G("PGK-001-GAP-575","sikhEmpire","Easy",2,
+    {"stem":"Who succeeded Maharaja Ranjit Singh on the throne of Lahore in 1839?","options":["Duleep Singh","Sher Singh","Kharak Singh","Nau Nihal Singh"],"explanation":"Ranjit Singh’s eldest son Kharak Singh succeeded him. Nau Nihal Singh was Kharak Singh’s son."},
+    {"stem":"1839 में महाराजा रणजीत सिंह के बाद लाहौर की गद्दी पर कौन बैठा?","options":["दलीप सिंह","शेर सिंह","खड़क सिंह","नौ निहाल सिंह"],"explanation":"रणजीत सिंह के बड़े पुत्र खड़क सिंह उनके उत्तराधिकारी बने। नौ निहाल सिंह खड़क सिंह के पुत्र थे।"},
+    {"stem":"1839 ਵਿੱਚ ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਤੋਂ ਬਾਅਦ ਲਾਹੌਰ ਦੀ ਗੱਦੀ ਉੱਤੇ ਕੌਣ ਬੈਠਾ?","options":["ਦਲੀਪ ਸਿੰਘ","ਸ਼ੇਰ ਸਿੰਘ","ਖੜਕ ਸਿੰਘ","ਨੌਨਿਹਾਲ ਸਿੰਘ"],"explanation":"ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਵੱਡੇ ਪੁੱਤਰ ਖੜਕ ਸਿੰਘ ਉਨ੍ਹਾਂ ਦੇ ਵਾਰਸ ਬਣੇ। ਨੌਨਿਹਾਲ ਸਿੰਘ ਖੜਕ ਸਿੰਘ ਦੇ ਪੁੱਤਰ ਸਨ।"}),
 ]);
 
 export function generatePgkSyllabusGapReviewV1(locale: PgkGapLocaleV1): readonly PgkGapQuestionV1[] {
