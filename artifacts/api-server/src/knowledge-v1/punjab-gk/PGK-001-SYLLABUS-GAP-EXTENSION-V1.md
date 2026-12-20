@@ -1,10 +1,10 @@
 # PGK-001 Syllabus Gap Extension V1
 
-Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 23 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
+Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 39 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
 
-How they are drawn: for a chapter-wide or CP-level request, each slot is filled from the extension pool with probability equal to its share of the pool, and the core selection for a given seed is unchanged. A question-line (QL) selector stays core-only. Gap questions belong to real checkpoints (Adi Granth CP-012, Sufi CP-022, water CP-004, dialects CP-021, movements CP-017), so CP selectors include them. The legacy `PGK-001-MTF-V1` id is still accepted for generation but is no longer listed.
+How they are drawn: for a chapter-wide or CP-level request, each slot is filled from the extension pool with probability equal to its share of the pool, and the core selection for a given seed is unchanged. A question-line (QL) selector stays core-only. Gap questions belong to real checkpoints (Adi Granth CP-012, Sufi CP-022, water CP-004, dialects CP-021, movements CP-017, press CP-022, Gurus CP-012, Banda Singh CP-013, treaties CP-016, patronage CP-015, crops CP-008), so CP selectors include them. The legacy `PGK-001-MTF-V1` id is still accepted for generation but is no longer listed.
 
-Package: 23 multiple-choice concepts x 3 locales (en, hi, pa) = 69 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
+Package: 39 multiple-choice concepts x 3 locales (en, hi, pa) = 117 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
 
 ## Why
 
@@ -16,9 +16,19 @@ A keyword sweep of the 1,092 core questions against the PSSSB and PPSC Punjab sy
 |---|---|
 | Adi Granth and Guru Granth Sahib | 6 |
 | Sufi orders and poets | 5 |
-| River water (Indus Waters Treaty, SYL) | 4 |
+| River water and Kasowal bridge | 6 |
 | Punjabi dialects | 2 |
-| Socio-religious movements | 6 |
+| Social and political movements | 11 |
+| Press | 2 |
+| Sikh Gurus | 3 |
+| Banda Singh Bahadur | 1 |
+| Treaties | 1 |
+| Patronage | 1 |
+| Crops | 1 |
+
+## Paper comparison for GAP-024 through GAP-039
+
+These 16 additions draw on topics in the [October 2024 Clerk paper, questions 79–82, 87–88 and 91](https://www.careerpower.in/blog/wp-content/uploads/2026/02/14132344/PSSSB-Clerk-5-October-2024-Question-Paper.pdf#page=19) and [2021 PCS General Studies, questions 29, 80 and 81](https://launchpadeducation.in/wp-content/uploads/2024/06/Punjab-PCS-Prelims-2021-Paper-1-GS.pdf#page=1). The stems and distractors are original. Source links sit beside each entry. The 1,155 IDs include related facts and do not represent 1,155 independent topics.
 
 ## Language standard
 

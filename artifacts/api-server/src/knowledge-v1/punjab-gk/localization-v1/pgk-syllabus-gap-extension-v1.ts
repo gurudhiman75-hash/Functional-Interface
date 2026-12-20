@@ -1,6 +1,6 @@
 export type PgkGapLocaleV1 = "en" | "hi" | "pa";
 export type PgkGapDifficultyV1 = "Easy" | "Medium" | "Hard";
-export type PgkGapTopicV1 = "granth" | "sufi" | "water" | "dialect" | "movements";
+export type PgkGapTopicV1 = "granth" | "sufi" | "water" | "dialect" | "movements" | "press" | "gurus" | "banda" | "treaties" | "patronage" | "crops";
 
 type GapLocalizedV1 = Readonly<{ stem: string; options: readonly [string, string, string, string]; explanation: string }>;
 
@@ -46,6 +46,12 @@ export const PGK_001_SYLLABUS_GAP_CP_BY_TOPIC_V1 = Object.freeze({
   water: "PGK-001-CP-004",
   dialect: "PGK-001-CP-021",
   movements: "PGK-001-CP-017",
+  press: "PGK-001-CP-022",
+  gurus: "PGK-001-CP-012",
+  banda: "PGK-001-CP-013",
+  treaties: "PGK-001-CP-016",
+  patronage: "PGK-001-CP-015",
+  crops: "PGK-001-CP-008",
 } as const satisfies Record<PgkGapTopicV1, string>);
 
 // Additive syllabus-gap extension for PGK-001, part of the single PGK-001 Question Studio package. It does not touch the frozen 1,092-question core or the match-the-following
@@ -143,6 +149,86 @@ export const PGK_001_SYLLABUS_GAP_CONCEPTS_V1: readonly PgkGapConceptV1[] = Obje
     {stem:"Qadian in Punjab is associated with which movement founded by Mirza Ghulam Ahmad in 1889?",options:["Arya Samaj", "Ahmadiyya", "Nirankari", "Namdhari"],explanation:"Mirza Ghulam Ahmad founded the Ahmadiyya movement in Punjab in 1889. Qadian became its centre, and its first general gathering was held there in December 1891."},
     {stem:"पंजाब का क़ादियाँ 1889 में मिर्ज़ा ग़ुलाम अहमद द्वारा स्थापित किस आंदोलन से जुड़ा है?",options:["आर्य समाज", "अहमदिया", "निरंकारी", "नामधारी"],explanation:"मिर्ज़ा ग़ुलाम अहमद ने 1889 में पंजाब में अहमदिया आंदोलन की स्थापना की। क़ादियाँ इसका केंद्र बना और दिसंबर 1891 में वहीं इसकी पहली आम सभा हुई।"},
     {stem:"ਮਿਰਜ਼ਾ ਗ਼ੁਲਾਮ ਅਹਿਮਦ ਨੇ 1889 ਵਿੱਚ ਕਿਹੜੀ ਲਹਿਰ ਸ਼ੁਰੂ ਕੀਤੀ, ਜਿਸ ਦਾ ਕੇਂਦਰ ਕਾਦੀਆਂ ਬਣਿਆ?",options:["ਆਰੀਆ ਸਮਾਜ", "ਅਹਿਮਦੀਆ", "ਨਿਰੰਕਾਰੀ", "ਨਾਮਧਾਰੀ"],explanation:"ਮਿਰਜ਼ਾ ਗ਼ੁਲਾਮ ਅਹਿਮਦ ਨੇ 1889 ਵਿੱਚ ਅਹਿਮਦੀਆ ਲਹਿਰ ਸ਼ੁਰੂ ਕੀਤੀ। ਇਸ ਦਾ ਪਹਿਲਾ ਸਾਲਾਨਾ ਇਕੱਠ ਦਸੰਬਰ 1891 ਵਿੱਚ ਕਾਦੀਆਂ ਵਿਖੇ ਹੋਇਆ।"}),
+  // https://new.sgpc.net/about-sgpc/
+  G("PGK-001-GAP-024","movements","Medium",3,
+    {"stem": "The Keys Morcha concerned the keys to which part of Sri Darbar Sahib, Amritsar?", "options": ["Langar hall", "Central library", "Guest house", "Treasury"], "explanation": "The dispute was over control of the treasury at Sri Darbar Sahib. The SGPC wanted its president to hold the keys."},
+    {"stem": "चाबियाँ मोर्चा श्री दरबार साहिब, अमृतसर के किस हिस्से की चाबियों को लेकर शुरू हुआ था?", "options": ["लंगर घर", "केंद्रीय पुस्तकालय", "सराय", "तोशाखाना"], "explanation": "विवाद दरबार साहिब के तोशाखाने की चाबियों को लेकर था। शिरोमणि गुरुद्वारा प्रबंधक कमेटी चाहती थी कि चाबियाँ उसके अध्यक्ष के पास रहें।"},
+    {"stem": "ਚਾਬੀਆਂ ਦਾ ਮੋਰਚਾ ਸ੍ਰੀ ਦਰਬਾਰ ਸਾਹਿਬ, ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਕਿਹੜੇ ਹਿੱਸੇ ਦੀਆਂ ਚਾਬੀਆਂ ਲੈਣ ਲਈ ਲਾਇਆ ਗਿਆ ਸੀ?", "options": ["ਲੰਗਰ ਘਰ", "ਕੇਂਦਰੀ ਲਾਇਬ੍ਰੇਰੀ", "ਸਰਾਂ", "ਤੋਸ਼ਾਖਾਨਾ"], "explanation": "ਵਿਵਾਦ ਸ੍ਰੀ ਦਰਬਾਰ ਸਾਹਿਬ ਦੇ ਤੋਸ਼ਾਖਾਨੇ ਦੀਆਂ ਚਾਬੀਆਂ ਨੂੰ ਲੈ ਕੇ ਸੀ। ਸ਼੍ਰੋਮਣੀ ਗੁਰਦੁਆਰਾ ਪ੍ਰਬੰਧਕ ਕਮੇਟੀ ਦੀ ਮੰਗ ਸੀ ਕਿ ਚਾਬੀਆਂ ਕਮੇਟੀ ਦੇ ਪ੍ਰਧਾਨ ਕੋਲ ਹੋਣ।"}),
+  // https://new.sgpc.net/about-sgpc/
+  G("PGK-001-GAP-025","movements","Medium",0,
+    {"stem": "In which year did the British authorities return the keys of Sri Darbar Sahib to Baba Kharak Singh?", "options": ["1922", "1921", "1923", "1925"], "explanation": "The agitation began in November 1921. Baba Kharak Singh received the keys at Sri Akal Takht Sahib on 19 January 1922."},
+    {"stem": "अंग्रेज़ सरकार ने श्री दरबार साहिब की चाबियाँ बाबा खड़क सिंह को किस वर्ष लौटाईं?", "options": ["1922", "1921", "1923", "1925"], "explanation": "मोर्चा नवंबर 1921 में शुरू हुआ था। 19 जनवरी 1922 को श्री अकाल तख्त साहिब में बाबा खड़क सिंह को चाबियाँ सौंपी गईं।"},
+    {"stem": "ਅੰਗਰੇਜ਼ ਸਰਕਾਰ ਨੇ ਸ੍ਰੀ ਦਰਬਾਰ ਸਾਹਿਬ ਦੀਆਂ ਚਾਬੀਆਂ ਬਾਬਾ ਖੜਕ ਸਿੰਘ ਨੂੰ ਕਿਹੜੇ ਸਾਲ ਵਾਪਸ ਕੀਤੀਆਂ ਸਨ?", "options": ["1922", "1921", "1923", "1925"], "explanation": "ਚਾਬੀਆਂ ਦਾ ਮੋਰਚਾ ਨਵੰਬਰ 1921 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ ਸੀ। 19 ਜਨਵਰੀ 1922 ਨੂੰ ਸ੍ਰੀ ਅਕਾਲ ਤਖ਼ਤ ਸਾਹਿਬ ਵਿਖੇ ਬਾਬਾ ਖੜਕ ਸਿੰਘ ਨੂੰ ਚਾਬੀਆਂ ਸੌਂਪੀਆਂ ਗਈਆਂ।"}),
+  // https://www.canada.ca/en/parks-canada/news/2016/08/the-komagata-maru-incident-of-1914.html
+  G("PGK-001-GAP-026","movements","Medium",2,
+    {"stem": "Who chartered the Komagata Maru for its voyage to Canada in 1914?", "options": ["Sohan Singh Bhakna", "Kartar Singh Sarabha", "Gurdit Singh", "Lala Har Dayal"], "explanation": "Gurdit Singh chartered the ship in Hong Kong to challenge Canada’s restrictions on immigration from South Asia."},
+    {"stem": "1914 में कनाडा की यात्रा के लिए कामागाटा मारू जहाज़ किसने किराए पर लिया था?", "options": ["सोहन सिंह भकना", "करतार सिंह सराभा", "गुरदित सिंह", "लाला हरदयाल"], "explanation": "गुरदित सिंह ने हांगकांग में यह जहाज़ किराए पर लिया था। उनका उद्देश्य कनाडा में दक्षिण एशिया से आने वालों पर लगी पाबंदियों को चुनौती देना था।"},
+    {"stem": "1914 ਵਿੱਚ ਕੈਨੇਡਾ ਜਾਣ ਲਈ ਕਾਮਾਗਾਟਾ ਮਾਰੂ ਜਹਾਜ਼ ਕਿਸ ਨੇ ਕਿਰਾਏ ’ਤੇ ਲਿਆ ਸੀ?", "options": ["ਸੋਹਣ ਸਿੰਘ ਭਕਨਾ", "ਕਰਤਾਰ ਸਿੰਘ ਸਰਾਭਾ", "ਗੁਰਦਿੱਤ ਸਿੰਘ", "ਲਾਲਾ ਹਰਦਿਆਲ"], "explanation": "ਗੁਰਦਿੱਤ ਸਿੰਘ ਨੇ ਇਹ ਜਹਾਜ਼ ਹਾਂਗਕਾਂਗ ਤੋਂ ਕਿਰਾਏ ’ਤੇ ਲਿਆ ਸੀ। ਉਨ੍ਹਾਂ ਦਾ ਮਕਸਦ ਕੈਨੇਡਾ ਵੱਲੋਂ ਦੱਖਣੀ ਏਸ਼ੀਆ ਦੇ ਲੋਕਾਂ ਦੇ ਦਾਖ਼ਲੇ ’ਤੇ ਲਾਈਆਂ ਪਾਬੰਦੀਆਂ ਨੂੰ ਚੁਣੌਤੀ ਦੇਣਾ ਸੀ।"}),
+  // https://parks.canada.ca/culture/~/link.aspx?_id=2BD417C19474481DB85572425EA71CB3&_z=z
+  G("PGK-001-GAP-027","movements","Easy",3,
+    {"stem": "At which Canadian port was the Komagata Maru barred from docking in 1914?", "options": ["Halifax", "Quebec City", "Montreal", "Vancouver"], "explanation": "The ship reached Vancouver in May 1914. Canadian officials refused to let most passengers go ashore."},
+    {"stem": "1914 में कामागाटा मारू जहाज़ को कनाडा के किस बंदरगाह पर रोका गया था?", "options": ["हैलिफ़ैक्स", "क्यूबेक सिटी", "मॉन्ट्रियल", "वैंकूवर"], "explanation": "जहाज़ मई 1914 में वैंकूवर पहुँचा था। कनाडा के अधिकारियों ने अधिकांश यात्रियों को तट पर उतरने की अनुमति नहीं दी।"},
+    {"stem": "1914 ਵਿੱਚ ਕਾਮਾਗਾਟਾ ਮਾਰੂ ਜਹਾਜ਼ ਨੂੰ ਕੈਨੇਡਾ ਦੀ ਕਿਹੜੀ ਬੰਦਰਗਾਹ ’ਤੇ ਰੋਕਿਆ ਗਿਆ ਸੀ?", "options": ["ਹੈਲੀਫੈਕਸ", "ਕਿਊਬੈਕ ਸਿਟੀ", "ਮਾਂਟਰੀਅਲ", "ਵੈਨਕੂਵਰ"], "explanation": "ਜਹਾਜ਼ ਮਈ 1914 ਵਿੱਚ ਵੈਨਕੂਵਰ ਪੁੱਜਾ ਸੀ। ਕੈਨੇਡਾ ਦੇ ਅਧਿਕਾਰੀਆਂ ਨੇ ਬਹੁਤੇ ਮੁਸਾਫ਼ਰਾਂ ਨੂੰ ਕੰਢੇ ਉੱਤੇ ਉਤਰਨ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ ਦਿੱਤੀ।"}),
+  // https://www.canada.ca/en/parks-canada/news/2016/08/the-komagata-maru-incident-of-1914.html
+  G("PGK-001-GAP-028","movements","Hard",1,
+    {"stem": "What did Canada’s continuous journey regulation require of immigrants in 1914?", "options": ["Travel on a Canadian ship", "Travel directly from their country of origin", "Enter Canada through Vancouver", "Travel via a British port"], "explanation": "The rule required a direct journey from the country of origin. Direct sailings from India to Canada were rarely available."},
+    {"stem": "1914 में कनाडा के ‘निरंतर यात्रा’ नियम के तहत प्रवासियों के लिए कौन-सी शर्त अनिवार्य थी?", "options": ["कनाडा के जहाज़ से यात्रा करना", "अपने मूल देश से सीधे कनाडा आना", "वैंकूवर के रास्ते कनाडा में प्रवेश करना", "ब्रिटेन के किसी बंदरगाह से होकर आना"], "explanation": "नियम के अनुसार प्रवासियों को अपने मूल देश से सीधे कनाडा पहुँचना था। उस समय भारत से कनाडा के लिए सीधी जहाज़ सेवा प्रायः उपलब्ध नहीं थी।"},
+    {"stem": "1914 ਵਿੱਚ ਕੈਨੇਡਾ ਦੇ ‘ਲਗਾਤਾਰ ਸਫ਼ਰ’ ਦੇ ਨਿਯਮ ਅਨੁਸਾਰ ਪਰਵਾਸੀਆਂ ਲਈ ਕਿਹੜੀ ਸ਼ਰਤ ਲਾਜ਼ਮੀ ਸੀ?", "options": ["ਕੈਨੇਡਾ ਦੇ ਜਹਾਜ਼ ਵਿੱਚ ਸਫ਼ਰ ਕਰਨਾ", "ਆਪਣੇ ਮੁਲਕ ਤੋਂ ਸਿੱਧੇ ਕੈਨੇਡਾ ਆਉਣਾ", "ਵੈਨਕੂਵਰ ਰਾਹੀਂ ਕੈਨੇਡਾ ਵਿੱਚ ਦਾਖ਼ਲ ਹੋਣਾ", "ਬਰਤਾਨੀਆ ਦੀ ਕਿਸੇ ਬੰਦਰਗਾਹ ਰਾਹੀਂ ਆਉਣਾ"], "explanation": "ਇਸ ਨਿਯਮ ਅਨੁਸਾਰ ਪਰਵਾਸੀਆਂ ਨੂੰ ਆਪਣੇ ਮੁਲਕ ਤੋਂ ਸਿੱਧੇ ਕੈਨੇਡਾ ਪੁੱਜਣਾ ਪੈਂਦਾ ਸੀ। ਉਸ ਵੇਲੇ ਭਾਰਤ ਤੋਂ ਕੈਨੇਡਾ ਲਈ ਸਿੱਧੀ ਜਹਾਜ਼ ਸੇਵਾ ਵਿਰਲੀ ਹੀ ਮਿਲਦੀ ਸੀ।"}),
+  // https://www.tribuneindia.com/aboutus
+  G("PGK-001-GAP-029","press","Easy",3,
+    {"stem": "Who founded the English newspaper The Tribune?", "options": ["Lala Lajpat Rai", "Bhai Vir Singh", "Lala Hardayal", "Sardar Dyal Singh Majithia"], "explanation": "Sardar Dyal Singh Majithia founded The Tribune in Lahore. Its first issue appeared in 1881."},
+    {"stem": "अंग्रेज़ी अख़बार ‘द ट्रिब्यून’ के संस्थापक कौन थे?", "options": ["लाला लाजपत राय", "भाई वीर सिंह", "लाला हरदयाल", "सरदार दयाल सिंह मजीठिया"], "explanation": "सरदार दयाल सिंह मजीठिया ने लाहौर में ‘द ट्रिब्यून’ की स्थापना की थी। इसका पहला अंक 1881 में छपा था।"},
+    {"stem": "ਅੰਗਰੇਜ਼ੀ ਅਖ਼ਬਾਰ ‘ਦਿ ਟ੍ਰਿਬਿਊਨ’ ਦੇ ਸੰਸਥਾਪਕ ਕੌਣ ਸਨ?", "options": ["ਲਾਲਾ ਲਾਜਪਤ ਰਾਏ", "ਭਾਈ ਵੀਰ ਸਿੰਘ", "ਲਾਲਾ ਹਰਦਿਆਲ", "ਸਰਦਾਰ ਦਿਆਲ ਸਿੰਘ ਮਜੀਠੀਆ"], "explanation": "ਸਰਦਾਰ ਦਿਆਲ ਸਿੰਘ ਮਜੀਠੀਆ ਨੇ ਲਾਹੌਰ ਤੋਂ ‘ਦਿ ਟ੍ਰਿਬਿਊਨ’ ਸ਼ੁਰੂ ਕੀਤਾ ਸੀ। ਇਸ ਦਾ ਪਹਿਲਾ ਅੰਕ 1881 ਵਿੱਚ ਛਪਿਆ ਸੀ।"}),
+  // https://www.tribuneindia.com/aboutus
+  G("PGK-001-GAP-030","press","Medium",0,
+    {"stem": "In which city and year was The Tribune first published?", "options": ["Lahore — 1881", "Amritsar — 1881", "Lahore — 1875", "Amritsar — 1875"], "explanation": "The first issue of The Tribune was published in Lahore on 2 February 1881."},
+    {"stem": "‘द ट्रिब्यून’ का पहला अंक किस शहर में और किस वर्ष छपा था?", "options": ["लाहौर — 1881", "अमृतसर — 1881", "लाहौर — 1875", "अमृतसर — 1875"], "explanation": "‘द ट्रिब्यून’ का पहला अंक 2 फ़रवरी 1881 को लाहौर से प्रकाशित हुआ था।"},
+    {"stem": "‘ਦਿ ਟ੍ਰਿਬਿਊਨ’ ਦਾ ਪਹਿਲਾ ਅੰਕ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਅਤੇ ਕਿਹੜੇ ਸਾਲ ਛਪਿਆ ਸੀ?", "options": ["ਲਾਹੌਰ — 1881", "ਅੰਮ੍ਰਿਤਸਰ — 1881", "ਲਾਹੌਰ — 1875", "ਅੰਮ੍ਰਿਤਸਰ — 1875"], "explanation": "‘ਦਿ ਟ੍ਰਿਬਿਊਨ’ ਦਾ ਪਹਿਲਾ ਅੰਕ 2 ਫ਼ਰਵਰੀ 1881 ਨੂੰ ਲਾਹੌਰ ਤੋਂ ਛਪਿਆ ਸੀ।"}),
+  // https://sgpc.net/ten-guru-sahibs/guru-ramdas-sahib/
+  G("PGK-001-GAP-031","gurus","Easy",2,
+    {"stem": "Which Sikh Guru was formerly known as Bhai Jetha Ji?", "options": ["Guru Angad Dev Ji", "Guru Amar Das Ji", "Guru Ram Das Ji", "Guru Arjan Dev Ji"], "explanation": "Bhai Jetha Ji became the fourth Sikh Guru, Guru Ram Das Ji. He was born in Chuna Mandi in Lahore."},
+    {"stem": "गुरुगद्दी सँभालने से पहले किस सिख गुरु को भाई जेठा जी कहा जाता था?", "options": ["गुरु अंगद देव जी", "गुरु अमर दास जी", "गुरु राम दास जी", "गुरु अर्जन देव जी"], "explanation": "भाई जेठा जी सिखों के चौथे गुरु, गुरु राम दास जी बने। उनका जन्म लाहौर की चूना मंडी में हुआ था।"},
+    {"stem": "ਗੁਰਗੱਦੀ ਮਿਲਣ ਤੋਂ ਪਹਿਲਾਂ ਕਿਹੜੇ ਸਿੱਖ ਗੁਰੂ ਨੂੰ ਭਾਈ ਜੇਠਾ ਜੀ ਕਿਹਾ ਜਾਂਦਾ ਸੀ?", "options": ["ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ", "ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ", "ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ", "ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ"], "explanation": "ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ ਨੂੰ ਗੁਰਗੱਦੀ ਮਿਲਣ ਤੋਂ ਪਹਿਲਾਂ ਭਾਈ ਜੇਠਾ ਜੀ ਕਿਹਾ ਜਾਂਦਾ ਸੀ। ਉਹ ਸਿੱਖਾਂ ਦੇ ਚੌਥੇ ਗੁਰੂ ਸਨ।"}),
+  // https://sgpc.net/gazette/2020/April-May/English%20April-May%202020.pdf#page=7
+  G("PGK-001-GAP-032","gurus","Medium",2,
+    {"stem": "Who brought the head of Guru Tegh Bahadur Ji from Delhi to Kiratpur Sahib after his martyrdom?", "options": ["Bhai Lakhi Shah Vanjara Ji", "Bhai Mani Singh Ji", "Bhai Jaita Ji", "Bhai Ghanaiya Ji"], "explanation": "Bhai Jaita Ji brought the Guru’s head to Kiratpur Sahib. It was then taken to Anandpur Sahib for cremation."},
+    {"stem": "गुरु तेग बहादुर जी की शहादत के बाद उनका शीश दिल्ली से कीरतपुर साहिब कौन लाए थे?", "options": ["भाई लखी शाह बंजारा जी", "भाई मनी सिंह जी", "भाई जैता जी", "भाई कन्हैया जी"], "explanation": "भाई जैता जी गुरु साहिब का शीश कीरतपुर साहिब लाए थे। वहाँ से शीश अंतिम संस्कार के लिए आनंदपुर साहिब ले जाया गया।"},
+    {"stem": "ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਦੀ ਸ਼ਹੀਦੀ ਮਗਰੋਂ ਉਨ੍ਹਾਂ ਦਾ ਸੀਸ ਦਿੱਲੀ ਤੋਂ ਕੀਰਤਪੁਰ ਸਾਹਿਬ ਕੌਣ ਲੈ ਕੇ ਆਇਆ ਸੀ?", "options": ["ਭਾਈ ਲੱਖੀ ਸ਼ਾਹ ਵਣਜਾਰਾ ਜੀ", "ਭਾਈ ਮਨੀ ਸਿੰਘ ਜੀ", "ਭਾਈ ਜੈਤਾ ਜੀ", "ਭਾਈ ਘਨੱਈਆ ਜੀ"], "explanation": "ਭਾਈ ਜੈਤਾ ਜੀ ਗੁਰੂ ਸਾਹਿਬ ਦਾ ਸੀਸ ਕੀਰਤਪੁਰ ਸਾਹਿਬ ਲੈ ਕੇ ਆਏ ਸਨ। ਉੱਥੋਂ ਸੀਸ ਸਸਕਾਰ ਲਈ ਅਨੰਦਪੁਰ ਸਾਹਿਬ ਲਿਜਾਇਆ ਗਿਆ।"}),
+  // https://sgpc.net/gurdwara-gaz/2020/October/Oct%20-English.pdf#page=3
+  G("PGK-001-GAP-033","gurus","Medium",3,
+    {"stem": "Which gurdwara in Delhi stands where the body of Guru Tegh Bahadur Ji was cremated?", "options": ["Sis Ganj Sahib", "Bangla Sahib", "Majnu Ka Tilla Sahib", "Rakab Ganj Sahib"], "explanation": "Bhai Lakhi Shah Vanjara cremated the Guru’s body by setting his house on fire. Gurdwara Rakab Ganj Sahib now stands at that site."},
+    {"stem": "दिल्ली में गुरु तेग बहादुर जी के धड़ का अंतिम संस्कार जहाँ हुआ था, वहाँ आज कौन-सा गुरुद्वारा है?", "options": ["गुरुद्वारा सीस गंज साहिब", "गुरुद्वारा बंगला साहिब", "गुरुद्वारा मजनूँ का टीला साहिब", "गुरुद्वारा रकाब गंज साहिब"], "explanation": "भाई लखी शाह बंजारा जी ने अपने घर को आग लगाकर गुरु साहिब के धड़ का अंतिम संस्कार किया था। वहाँ आज गुरुद्वारा रकाब गंज साहिब है।"},
+    {"stem": "ਦਿੱਲੀ ਵਿੱਚ ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਦੇ ਧੜ ਦੇ ਸਸਕਾਰ ਵਾਲੀ ਥਾਂ ’ਤੇ ਕਿਹੜਾ ਗੁਰਦੁਆਰਾ ਸਥਿਤ ਹੈ?", "options": ["ਗੁਰਦੁਆਰਾ ਸੀਸ ਗੰਜ ਸਾਹਿਬ", "ਗੁਰਦੁਆਰਾ ਬੰਗਲਾ ਸਾਹਿਬ", "ਗੁਰਦੁਆਰਾ ਮਜਨੂੰ ਕਾ ਟਿੱਲਾ ਸਾਹਿਬ", "ਗੁਰਦੁਆਰਾ ਰਕਾਬ ਗੰਜ ਸਾਹਿਬ"], "explanation": "ਭਾਈ ਲੱਖੀ ਸ਼ਾਹ ਵਣਜਾਰਾ ਜੀ ਨੇ ਆਪਣੇ ਘਰ ਨੂੰ ਅੱਗ ਲਾ ਕੇ ਗੁਰੂ ਸਾਹਿਬ ਦੇ ਧੜ ਦਾ ਸਸਕਾਰ ਕੀਤਾ ਸੀ। ਉਸ ਥਾਂ ਅੱਜ ਗੁਰਦੁਆਰਾ ਰਕਾਬ ਗੰਜ ਸਾਹਿਬ ਹੈ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/82874/1/Unit-5.pdf#page=8
+  G("PGK-001-GAP-034","banda","Medium",1,
+    {"stem": "During whose reign was Banda Singh Bahadur captured at Gurdas Nangal?", "options": ["Bahadur Shah I", "Farrukhsiyar", "Muhammad Shah", "Jahandar Shah"], "explanation": "Farrukhsiyar was the Mughal emperor in 1715. Abdus Samad Khan, the governor of Lahore, commanded the forces that besieged Gurdas Nangal."},
+    {"stem": "गुरदास नंगल में बंदा सिंह बहादुर को किस मुग़ल बादशाह के शासनकाल में बंदी बनाया गया था?", "options": ["बहादुर शाह प्रथम", "फ़र्रुख़सियर", "मुहम्मद शाह", "जहाँदार शाह"], "explanation": "1715 में फ़र्रुख़सियर मुग़ल बादशाह था। गुरदास नंगल की घेराबंदी करने वाली सेना की कमान लाहौर के सूबेदार अब्दुस समद ख़ान के हाथ में थी।"},
+    {"stem": "ਕਿਸ ਮੁਗ਼ਲ ਬਾਦਸ਼ਾਹ ਦੇ ਰਾਜ ਵੇਲੇ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੂੰ ਗੁਰਦਾਸ ਨੰਗਲ ਵਿਖੇ ਕੈਦ ਕੀਤਾ ਗਿਆ ਸੀ?", "options": ["ਬਹਾਦਰ ਸ਼ਾਹ ਪਹਿਲਾ", "ਫ਼ਰੁਖ਼ਸੀਅਰ", "ਮੁਹੰਮਦ ਸ਼ਾਹ", "ਜਹਾਂਦਾਰ ਸ਼ਾਹ"], "explanation": "1715 ਵਿੱਚ ਮੁਗ਼ਲ ਬਾਦਸ਼ਾਹ ਫ਼ਰੁਖ਼ਸੀਅਰ ਸੀ। ਗੁਰਦਾਸ ਨੰਗਲ ਨੂੰ ਘੇਰਾ ਪਾਉਣ ਵਾਲੀ ਫ਼ੌਜ ਦੀ ਅਗਵਾਈ ਲਾਹੌਰ ਦੇ ਸੂਬੇਦਾਰ ਅਬਦੁਸ ਸਮਦ ਖ਼ਾਨ ਨੇ ਕੀਤੀ ਸੀ।"}),
+  // https://ignca.gov.in/Asi_data/63964.pdf#page=190
+  G("PGK-001-GAP-035","treaties","Medium",3,
+    {"stem": "How many Nanakshahi rupees was Gulab Singh to pay the British under the Treaty of Amritsar of 1846?", "options": ["100 lakh", "50 lakh", "25 lakh", "75 lakh"], "explanation": "Article 3 fixed the total at 75 lakh Nanakshahi rupees. Of this, 50 lakh was due on ratification and 25 lakh by 1 October 1846."},
+    {"stem": "1846 की अमृतसर संधि के अनुसार अंग्रेज़ों को गुलाब सिंह से कुल कितने नानकशाही रुपये मिलने थे?", "options": ["100 लाख", "50 लाख", "25 लाख", "75 लाख"], "explanation": "संधि के अनुच्छेद 3 के अनुसार कुल 75 लाख नानकशाही रुपये देने थे। इनमें से 50 लाख संधि की पुष्टि के समय और शेष 25 लाख 1 अक्तूबर 1846 तक देने थे।"},
+    {"stem": "1846 ਦੀ ਅੰਮ੍ਰਿਤਸਰ ਸੰਧੀ ਅਨੁਸਾਰ ਗੁਲਾਬ ਸਿੰਘ ਨੇ ਅੰਗਰੇਜ਼ਾਂ ਨੂੰ ਕੁੱਲ ਕਿੰਨੇ ਨਾਨਕਸ਼ਾਹੀ ਰੁਪਏ ਦੇਣੇ ਸਨ?", "options": ["100 ਲੱਖ", "50 ਲੱਖ", "25 ਲੱਖ", "75 ਲੱਖ"], "explanation": "ਸੰਧੀ ਦੀ ਧਾਰਾ 3 ਅਨੁਸਾਰ ਕੁੱਲ ਰਕਮ 75 ਲੱਖ ਨਾਨਕਸ਼ਾਹੀ ਰੁਪਏ ਸੀ। ਇਸ ਵਿੱਚੋਂ 50 ਲੱਖ ਸੰਧੀ ਦੀ ਪੁਸ਼ਟੀ ਵੇਲੇ ਤੇ ਬਾਕੀ 25 ਲੱਖ 1 ਅਕਤੂਬਰ 1846 ਤੱਕ ਦੇਣੇ ਸਨ।"}),
+  // https://www.pib.gov.in/PressReleasePage.aspx?PRID=1780987&lang=2&reg=48
+  G("PGK-001-GAP-036","patronage","Medium",0,
+    {"stem": "Maharaja Ranjit Singh donated gold for the dome of which temple in Varanasi?", "options": ["Kashi Vishwanath Temple", "Durga Temple", "Annapurna Temple", "Sankat Mochan Temple"], "explanation": "Ahilyabai Holkar rebuilt the Kashi Vishwanath Temple. Maharaja Ranjit Singh later donated gold for its dome."},
+    {"stem": "महाराजा रणजीत सिंह ने वाराणसी के किस मंदिर के गुंबद के लिए सोना दान किया था?", "options": ["काशी विश्वनाथ मंदिर", "दुर्गा मंदिर", "अन्नपूर्णा मंदिर", "संकट मोचन मंदिर"], "explanation": "अहिल्याबाई होलकर ने काशी विश्वनाथ मंदिर का पुनर्निर्माण कराया था। बाद में महाराजा रणजीत सिंह ने इसके गुंबद के लिए सोना दान किया।"},
+    {"stem": "ਵਾਰਾਣਸੀ ਦੇ ਕਿਸ ਮੰਦਰ ਦੇ ਗੁੰਬਦ ਲਈ ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਸੋਨਾ ਦਾਨ ਕੀਤਾ ਸੀ?", "options": ["ਕਾਸ਼ੀ ਵਿਸ਼ਵਨਾਥ ਮੰਦਰ", "ਦੁਰਗਾ ਮੰਦਰ", "ਅੰਨਪੂਰਨਾ ਮੰਦਰ", "ਸੰਕਟ ਮੋਚਨ ਮੰਦਰ"], "explanation": "ਅਹਿਲਿਆਬਾਈ ਹੋਲਕਰ ਨੇ ਕਾਸ਼ੀ ਵਿਸ਼ਵਨਾਥ ਮੰਦਰ ਮੁੜ ਬਣਵਾਇਆ ਸੀ। ਬਾਅਦ ਵਿੱਚ ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਇਸ ਦੇ ਗੁੰਬਦ ਲਈ ਸੋਨਾ ਦਾਨ ਕੀਤਾ ਸੀ।"}),
+  // https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=202490
+  G("PGK-001-GAP-037","water","Medium",3,
+    {"stem": "Which river does the Kasowal bridge in Punjab cross?", "options": ["Beas", "Sutlej", "Ghaggar", "Ravi"], "explanation": "The permanent bridge across the Ravi opened in 2020. The earlier pontoon bridge had to be removed before each monsoon."},
+    {"stem": "पंजाब में कसोवाल का पुल किस नदी पर बना है?", "options": ["ब्यास", "सतलुज", "घग्गर", "रावी"], "explanation": "रावी पर बना यह पक्का पुल 2020 में खुला था। तब तक हर साल बरसात से पहले पीपों का पुल हटाना पड़ता था।"},
+    {"stem": "ਪੰਜਾਬ ਵਿੱਚ ਕੱਸੋਵਾਲ ਦਾ ਪੁਲ ਕਿਸ ਦਰਿਆ ਉੱਤੇ ਬਣਿਆ ਹੈ?", "options": ["ਬਿਆਸ", "ਸਤਲੁਜ", "ਘੱਗਰ", "ਰਾਵੀ"], "explanation": "ਰਾਵੀ ਉੱਤੇ ਬਣਿਆ ਇਹ ਪੱਕਾ ਪੁਲ 2020 ਵਿੱਚ ਖੋਲ੍ਹਿਆ ਗਿਆ ਸੀ। ਉਦੋਂ ਤੱਕ ਹਰ ਸਾਲ ਬਰਸਾਤ ਤੋਂ ਪਹਿਲਾਂ ਪੀਪਿਆਂ ਵਾਲਾ ਪੁਲ ਹਟਾਉਣਾ ਪੈਂਦਾ ਸੀ।"}),
+  // https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=202490
+  G("PGK-001-GAP-038","water","Hard",3,
+    {"stem": "Under which Border Roads Organisation project was the Kasowal bridge built?", "options": ["Himank", "Beacon", "Deepak", "Chetak"], "explanation": "The Border Roads Organisation built the 484-metre bridge under Project Chetak. It links Kasowal with the rest of Punjab across the Ravi."},
+    {"stem": "सीमा सड़क संगठन ने कसोवाल का पुल किस परियोजना के अंतर्गत बनाया था?", "options": ["हिमांक", "बीकन", "दीपक", "चेतक"], "explanation": "सीमा सड़क संगठन ने रावी पर 484 मीटर लंबा यह पुल परियोजना चेतक के अंतर्गत बनाया था। यह कसोवाल को पंजाब के बाकी हिस्से से जोड़ता है।"},
+    {"stem": "ਸੀਮਾ ਸੜਕ ਸੰਗਠਨ ਨੇ ਕੱਸੋਵਾਲ ਦਾ ਪੁਲ ਕਿਸ ਪ੍ਰਾਜੈਕਟ ਅਧੀਨ ਬਣਾਇਆ ਸੀ?", "options": ["ਹਿਮਾਂਕ", "ਬੀਕਨ", "ਦੀਪਕ", "ਚੇਤਕ"], "explanation": "ਰਾਵੀ ਉੱਤੇ 484 ਮੀਟਰ ਲੰਮਾ ਇਹ ਪੁਲ ਪ੍ਰਾਜੈਕਟ ਚੇਤਕ ਅਧੀਨ ਬਣਾਇਆ ਗਿਆ ਸੀ। ਇਸ ਪੁਲ ਰਾਹੀਂ ਕੱਸੋਵਾਲ ਦਾ ਪੰਜਾਬ ਦੇ ਬਾਕੀ ਹਿੱਸੇ ਨਾਲ ਸੜਕੀ ਸੰਪਰਕ ਬਣਿਆ ਰਹਿੰਦਾ ਹੈ।"}),
+  // https://icar-iirr.org/AICRIP/Final%20POS%202019-2020.pdf#page=107
+  G("PGK-001-GAP-039","crops","Medium",2,
+    {"stem": "Which pair of rice varieties belongs to the basmati group?", "options": ["Pusa 44 and Pusa 1509", "PR 121 and PR 126", "Pusa 1121 and Pusa 1509", "Pusa 1121 and PR 121"], "explanation": "Pusa 1121 and Pusa 1509 are basmati varieties. Pusa 44, PR 121 and PR 126 are non-basmati varieties."},
+    {"stem": "किस जोड़ी में दोनों किस्में बासमती की हैं?", "options": ["पूसा 44 और पूसा 1509", "पीआर 121 और पीआर 126", "पूसा 1121 और पूसा 1509", "पूसा 1121 और पीआर 121"], "explanation": "पूसा 1121 और पूसा 1509 बासमती की किस्में हैं। पूसा 44, पीआर 121 और पीआर 126 गैर-बासमती किस्में हैं।"},
+    {"stem": "ਕਿਹੜੀ ਜੋੜੀ ਵਿੱਚ ਦੋਵੇਂ ਕਿਸਮਾਂ ਬਾਸਮਤੀ ਦੀਆਂ ਹਨ?", "options": ["ਪੂਸਾ 44 ਅਤੇ ਪੂਸਾ 1509", "ਪੀਆਰ 121 ਅਤੇ ਪੀਆਰ 126", "ਪੂਸਾ 1121 ਅਤੇ ਪੂਸਾ 1509", "ਪੂਸਾ 1121 ਅਤੇ ਪੀਆਰ 121"], "explanation": "ਪੂਸਾ 1121 ਅਤੇ ਪੂਸਾ 1509 ਬਾਸਮਤੀ ਦੀਆਂ ਕਿਸਮਾਂ ਹਨ। ਪੂਸਾ 44, ਪੀਆਰ 121 ਅਤੇ ਪੀਆਰ 126 ਗ਼ੈਰ-ਬਾਸਮਤੀ ਕਿਸਮਾਂ ਹਨ।"}),
 ]);
 
 export function generatePgkSyllabusGapReviewV1(locale: PgkGapLocaleV1): readonly PgkGapQuestionV1[] {
