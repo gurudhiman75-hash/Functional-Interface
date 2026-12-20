@@ -1489,6 +1489,106 @@ export const PGK_001_SYLLABUS_GAP_CONCEPTS_V1: readonly PgkGapConceptV1[] = Obje
     {"stem": "Who wrote down the text of Sri Guru Granth Sahib under the direction of Guru Gobind Singh at Talwandi Sabo?", "options": ["Bhai Daya Singh", "Bhai Dharam Singh", "Bhai Nand Lal", "Bhai Mani Singh"], "explanation": "Bhai Mani Singh wrote the manuscript under the Guru’s direction at Damdama Sahib."},
     {"stem": "तलवंडी साबो में गुरु गोबिंद सिंह जी ने श्री गुरु ग्रंथ साहिब की बीड़ किससे लिखवाई थी?", "options": ["भाई दया सिंह जी", "भाई धर्म सिंह जी", "भाई नंद लाल जी", "भाई मनी सिंह जी"], "explanation": "भाई मनी सिंह जी ने दमदमा साहिब में गुरु जी की देखरेख में बीड़ लिखी थी।"},
     {"stem": "ਤਲਵੰਡੀ ਸਾਬੋ ਵਿਖੇ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੇ ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦੀ ਬੀੜ ਕਿਸ ਤੋਂ ਲਿਖਵਾਈ ਸੀ?", "options": ["ਭਾਈ ਦਇਆ ਸਿੰਘ ਜੀ", "ਭਾਈ ਧਰਮ ਸਿੰਘ ਜੀ", "ਭਾਈ ਨੰਦ ਲਾਲ ਜੀ", "ਭਾਈ ਮਨੀ ਸਿੰਘ ਜੀ"], "explanation": "ਭਾਈ ਮਨੀ ਸਿੰਘ ਜੀ ਨੇ ਦਮਦਮਾ ਸਾਹਿਬ ਵਿਖੇ ਗੁਰੂ ਜੀ ਦੀ ਦੇਖਰੇਖ ਹੇਠ ਬੀੜ ਲਿਖੀ ਸੀ।"}),
+  // https://utsav.gov.in/view-event/babe-da-viah-batala
+  G("PGK-001-GAP-288","gurus","Medium",1,
+    {"stem":"Where did Guru Nanak marry Mata Sulakhni?","options":["Sultanpur Lodhi","Batala","Kartarpur","Pakpattan"],"explanation":"Batala commemorates their marriage each year at the festival known as Babe Da Viah."},
+    {"stem":"गुरु नानक देव जी का विवाह माता सुलखनी जी से कहाँ हुआ था?","options":["सुल्तानपुर लोधी","बटाला","करतारपुर","पाकपत्तन"],"explanation":"बटाला में हर साल इस विवाह की याद में ‘बाबे दा वियाह’ मनाया जाता है।"},
+    {"stem":"ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦਾ ਵਿਆਹ ਮਾਤਾ ਸੁਲੱਖਣੀ ਜੀ ਨਾਲ ਕਿੱਥੇ ਹੋਇਆ ਸੀ?","options":["ਸੁਲਤਾਨਪੁਰ ਲੋਧੀ","ਬਟਾਲਾ","ਕਰਤਾਰਪੁਰ","ਪਾਕਪਟਨ"],"explanation":"ਬਟਾਲੇ ਵਿੱਚ ਹਰ ਸਾਲ ਇਸ ਵਿਆਹ ਦੀ ਯਾਦ ਵਿੱਚ ‘ਬਾਬੇ ਦਾ ਵਿਆਹ’ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/sri-guru-granth-sahib-and-guru-gobind-singhs-bani/babar-vani/
+  G("PGK-001-GAP-289","gurus","Medium",3,
+    {"stem":"How many hymns of Guru Nanak are traditionally grouped under the name Babar Vani?","options":["Two","Three","Five","Four"],"explanation":"Four hymns describing the suffering caused by Babur’s invasions are collectively known as Babar Vani."},
+    {"stem":"गुरु नानक देव जी के कितने शबदों को सामूहिक रूप से ‘बाबरवाणी’ कहा जाता है?","options":["दो","तीन","पाँच","चार"],"explanation":"इन चार शबदों में बाबर के हमलों के दौरान लोगों की पीड़ा का वर्णन है।"},
+    {"stem":"ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੇ ਕਿੰਨੇ ਸ਼ਬਦਾਂ ਨੂੰ ਇਕੱਠਿਆਂ ‘ਬਾਬਰਵਾਣੀ’ ਕਿਹਾ ਜਾਂਦਾ ਹੈ?","options":["ਦੋ","ਤਿੰਨ","ਪੰਜ","ਚਾਰ"],"explanation":"ਇਨ੍ਹਾਂ ਚਾਰ ਸ਼ਬਦਾਂ ਵਿੱਚ ਬਾਬਰ ਦੇ ਹਮਲਿਆਂ ਵੇਲੇ ਲੋਕਾਂ ਉੱਤੇ ਬੀਤੀ ਦਾ ਵਰਣਨ ਹੈ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-angad-sahib/
+  G("PGK-001-GAP-290","gurus","Medium",0,
+    {"stem":"After leaving Kartarpur, where did Guru Angad establish his principal centre?","options":["Khadur Sahib","Goindwal Sahib","Kiratpur Sahib","Tarn Taran Sahib"],"explanation":"After Guru Nanak’s passing, Guru Angad moved to Khadur Sahib, where he guided the Sikh community."},
+    {"stem":"करतारपुर छोड़ने के बाद गुरु अंगद देव जी ने किस स्थान को अपना मुख्य केंद्र बनाया?","options":["खडूर साहिब","गोइंदवाल साहिब","कीरतपुर साहिब","तरन तारन साहिब"],"explanation":"गुरु नानक देव जी के ज्योति जोत समाने के बाद गुरु अंगद देव जी खडूर साहिब आ गए। यहीं से उन्होंने संगत का मार्गदर्शन किया।"},
+    {"stem":"ਕਰਤਾਰਪੁਰ ਛੱਡਣ ਮਗਰੋਂ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਨੇ ਕਿਹੜੇ ਸਥਾਨ ਨੂੰ ਆਪਣਾ ਮੁੱਖ ਕੇਂਦਰ ਬਣਾਇਆ?","options":["ਖਡੂਰ ਸਾਹਿਬ","ਗੋਇੰਦਵਾਲ ਸਾਹਿਬ","ਕੀਰਤਪੁਰ ਸਾਹਿਬ","ਤਰਨ ਤਾਰਨ ਸਾਹਿਬ"],"explanation":"ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੇ ਜੋਤੀ ਜੋਤ ਸਮਾਉਣ ਪਿੱਛੋਂ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਖਡੂਰ ਸਾਹਿਬ ਆ ਗਏ। ਇੱਥੇ ਹੀ ਉਹ ਸੰਗਤਾਂ ਨੂੰ ਉਪਦੇਸ਼ ਦਿੰਦੇ ਸਨ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-angad-sahib/
+  G("PGK-001-GAP-291","gurus","Medium",2,
+    {"stem":"Which pair names the sons of Guru Angad?","options":["Mohan and Mohri","Sri Chand and Lakhmi Das","Dasu and Datu","Prithi Chand and Mahadev"],"explanation":"Dasu and Datu were the sons of Guru Angad and Mata Khivi. Mohan and Mohri were the sons of Guru Amar Das."},
+    {"stem":"गुरु अंगद देव जी के दोनों पुत्र कौन थे?","options":["मोहन और मोहरी","श्री चंद और लखमी दास","दासू और दातू","पृथी चंद और महादेव"],"explanation":"दासू और दातू गुरु अंगद देव जी और माता खीवी जी के पुत्र थे। मोहन और मोहरी गुरु अमर दास जी के पुत्र थे।"},
+    {"stem":"ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਦੇ ਦੋਵੇਂ ਪੁੱਤਰ ਕੌਣ ਸਨ?","options":["ਮੋਹਨ ਤੇ ਮੋਹਰੀ","ਸ੍ਰੀ ਚੰਦ ਤੇ ਲਖਮੀ ਦਾਸ","ਦਾਸੂ ਤੇ ਦਾਤੂ","ਪ੍ਰਿਥੀ ਚੰਦ ਤੇ ਮਹਾਦੇਵ"],"explanation":"ਦਾਸੂ ਤੇ ਦਾਤੂ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਅਤੇ ਮਾਤਾ ਖੀਵੀ ਜੀ ਦੇ ਪੁੱਤਰ ਸਨ। ਮੋਹਨ ਤੇ ਮੋਹਰੀ ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਦੇ ਪੁੱਤਰ ਸਨ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-amardas-sahib/
+  G("PGK-001-GAP-292","gurus","Medium",2,
+    {"stem":"According to Sikh tradition, from which river did Guru Amar Das fetch water for Guru Angad’s bath?","options":["Ravi","Sutlej","Beas","Chenab"],"explanation":"During his years of service at Khadur Sahib, Guru Amar Das would bring water from the Beas before dawn."},
+    {"stem":"सिख परंपरा के अनुसार गुरु अमर दास जी किस नदी से गुरु अंगद देव जी के स्नान के लिए जल लाते थे?","options":["रावी","सतलुज","ब्यास","चिनाब"],"explanation":"खडूर साहिब में सेवा के दौरान गुरु अमर दास जी तड़के ब्यास नदी से जल लाते थे।"},
+    {"stem":"ਸਿੱਖ ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਦੇ ਇਸ਼ਨਾਨ ਲਈ ਕਿਹੜੇ ਦਰਿਆ ਤੋਂ ਜਲ ਲਿਆਉਂਦੇ ਸਨ?","options":["ਰਾਵੀ","ਸਤਲੁਜ","ਬਿਆਸ","ਚਨਾਬ"],"explanation":"ਖਡੂਰ ਸਾਹਿਬ ਵਿਖੇ ਸੇਵਾ ਕਰਦਿਆਂ ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਤੜਕੇ ਬਿਆਸ ਦਰਿਆ ਤੋਂ ਜਲ ਲਿਆਉਂਦੇ ਸਨ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-amardas-sahib/
+  G("PGK-001-GAP-293","gurus","Medium",0,
+    {"stem":"Besides opposing sati, which reform did Guru Amar Das advocate for widows?","options":["Remarriage","Compulsory seclusion","Withdrawal from family life","Renunciation of property"],"explanation":"Guru Amar Das opposed the practice of sati and supported a widow’s right to marry again."},
+    {"stem":"सती प्रथा का विरोध करने के साथ ही गुरु अमर दास जी ने विधवाओं के लिए किस बात का समर्थन किया?","options":["पुनर्विवाह","अनिवार्य पर्दा","परिवार से अलग रहना","संपत्ति का त्याग"],"explanation":"गुरु अमर दास जी ने सती प्रथा का विरोध किया और विधवाओं के दोबारा विवाह करने का समर्थन किया।"},
+    {"stem":"ਸਤੀ ਪ੍ਰਥਾ ਦਾ ਵਿਰੋਧ ਕਰਨ ਦੇ ਨਾਲ ਹੀ ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਨੇ ਵਿਧਵਾ ਔਰਤਾਂ ਲਈ ਕਿਸ ਗੱਲ ਦੀ ਹਮਾਇਤ ਕੀਤੀ?","options":["ਦੁਬਾਰਾ ਵਿਆਹ ਕਰਾਉਣ ਦੀ","ਲਾਜ਼ਮੀ ਪਰਦਾ ਕਰਨ ਦੀ","ਪਰਿਵਾਰ ਤੋਂ ਵੱਖ ਰਹਿਣ ਦੀ","ਜਾਇਦਾਦ ਛੱਡਣ ਦੀ"],"explanation":"ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਨੇ ਸਤੀ ਪ੍ਰਥਾ ਦਾ ਵਿਰੋਧ ਕੀਤਾ ਅਤੇ ਵਿਧਵਾ ਔਰਤਾਂ ਦੇ ਮੁੜ ਵਿਆਹ ਦੀ ਹਮਾਇਤ ਕੀਤੀ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-ramdas-sahib/
+  G("PGK-001-GAP-294","gurus","Medium",3,
+    {"stem":"In which village did Guru Ram Das live with his maternal grandmother as a child?","options":["Matte Di Sarai","Wadala","Chabba","Basarke"],"explanation":"His grandmother took him from Lahore to her village, Basarke, where he earned a living selling boiled gram."},
+    {"stem":"बचपन में गुरु राम दास जी अपनी नानी के साथ किस गाँव में रहे थे?","options":["मत्ते दी सराय","वडाला","चब्बा","बासरके"],"explanation":"उनकी नानी उन्हें लाहौर से अपने गाँव बासरके ले गईं। वहाँ वे उबले चने बेचकर गुज़ारा करते थे।"},
+    {"stem":"ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ ਬਚਪਨ ਵਿੱਚ ਆਪਣੀ ਨਾਨੀ ਨਾਲ ਕਿਹੜੇ ਪਿੰਡ ਵਿੱਚ ਰਹੇ ਸਨ?","options":["ਮੱਤੇ ਦੀ ਸਰਾਂ","ਵਡਾਲਾ","ਚੱਬਾ","ਬਾਸਰਕੇ"],"explanation":"ਨਾਨੀ ਜੀ ਉਨ੍ਹਾਂ ਨੂੰ ਲਾਹੌਰ ਤੋਂ ਆਪਣੇ ਪਿੰਡ ਬਾਸਰਕੇ ਲੈ ਆਏ ਸਨ। ਉੱਥੇ ਉਹ ਉੱਬਲੇ ਛੋਲੇ ਵੇਚ ਕੇ ਗੁਜ਼ਾਰਾ ਕਰਦੇ ਸਨ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-ramdas-sahib/
+  G("PGK-001-GAP-295","gurus","Medium",1,
+    {"stem":"Which settlement did Guru Ram Das develop by inviting merchants and artisans to settle there?","options":["Chakk Nanaki","Ramdaspur","Kiratpur","Sri Hargobindpur"],"explanation":"The arrival of traders and craftspeople helped Ramdaspur, now Amritsar, grow into a centre of trade."},
+    {"stem":"गुरु राम दास जी ने व्यापारियों और कारीगरों को बसने का न्योता देकर किस नगर का विकास किया?","options":["चक्क नानकी","रामदासपुर","कीरतपुर","श्री हरगोबिंदपुर"],"explanation":"व्यापारियों और कारीगरों के आने से रामदासपुर व्यापार का केंद्र बन गया। आज इस नगर का नाम अमृतसर है।"},
+    {"stem":"ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ ਨੇ ਵਪਾਰੀਆਂ ਤੇ ਕਾਰੀਗਰਾਂ ਨੂੰ ਵੱਸਣ ਦਾ ਸੱਦਾ ਦੇ ਕੇ ਕਿਹੜੇ ਨਗਰ ਦਾ ਵਿਕਾਸ ਕੀਤਾ?","options":["ਚੱਕ ਨਾਨਕੀ","ਰਾਮਦਾਸਪੁਰ","ਕੀਰਤਪੁਰ","ਸ੍ਰੀ ਹਰਗੋਬਿੰਦਪੁਰ"],"explanation":"ਵਪਾਰੀਆਂ ਤੇ ਕਾਰੀਗਰਾਂ ਦੇ ਆਉਣ ਨਾਲ ਰਾਮਦਾਸਪੁਰ ਵਪਾਰ ਦਾ ਕੇਂਦਰ ਬਣ ਗਿਆ। ਅੱਜ ਇਸ ਸ਼ਹਿਰ ਦਾ ਨਾਂ ਅੰਮ੍ਰਿਤਸਰ ਹੈ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-arjan-sahib/
+  G("PGK-001-GAP-296","gurus","Medium",0,
+    {"stem":"Where near Amritsar did Guru Arjan have a large well dug for irrigation?","options":["Chheharta","Verka","Attari","Raja Sansi"],"explanation":"Guru Arjan had the well dug at Chheharta to supply water to nearby fields."},
+    {"stem":"गुरु अर्जन देव जी ने अमृतसर के पास किस स्थान पर सिंचाई के लिए एक बड़ा कुआँ खुदवाया था?","options":["छेहरटा","वेरका","अटारी","राजा सांसी"],"explanation":"गुरु अर्जन देव जी ने आसपास के खेतों की सिंचाई के लिए छेहरटा में यह कुआँ खुदवाया था।"},
+    {"stem":"ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਅੰਮ੍ਰਿਤਸਰ ਨੇੜੇ ਕਿਹੜੀ ਥਾਂ ਸਿੰਚਾਈ ਲਈ ਵੱਡਾ ਖੂਹ ਲਗਵਾਇਆ ਸੀ?","options":["ਛੇਹਰਟਾ","ਵੇਰਕਾ","ਅਟਾਰੀ","ਰਾਜਾ ਸਾਂਸੀ"],"explanation":"ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਆਲੇ-ਦੁਆਲੇ ਦੇ ਖੇਤਾਂ ਨੂੰ ਪਾਣੀ ਦੇਣ ਲਈ ਛੇਹਰਟਾ ਵਿਖੇ ਇਹ ਖੂਹ ਲਗਵਾਇਆ ਸੀ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-arjan-sahib/
+  G("PGK-001-GAP-297","gurus","Medium",3,
+    {"stem":"On the bank of which river did Guru Arjan establish the settlement now known as Sri Hargobindpur?","options":["Sutlej","Ravi","Chenab","Beas"],"explanation":"Sri Hargobindpur stands on the Beas. Guru Arjan established the settlement there."},
+    {"stem":"गुरु अर्जन देव जी ने आज के श्री हरगोबिंदपुर नगर को किस नदी के किनारे बसाया था?","options":["सतलुज","रावी","चिनाब","ब्यास"],"explanation":"श्री हरगोबिंदपुर ब्यास नदी के किनारे है। यहाँ गुरु अर्जन देव जी ने बस्ती बसाई थी।"},
+    {"stem":"ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਅੱਜ ਦਾ ਸ੍ਰੀ ਹਰਗੋਬਿੰਦਪੁਰ ਕਿਹੜੇ ਦਰਿਆ ਦੇ ਕੰਢੇ ਵਸਾਇਆ ਸੀ?","options":["ਸਤਲੁਜ","ਰਾਵੀ","ਚਨਾਬ","ਬਿਆਸ"],"explanation":"ਸ੍ਰੀ ਹਰਗੋਬਿੰਦਪੁਰ ਬਿਆਸ ਦਰਿਆ ਦੇ ਕੰਢੇ ਹੈ। ਇੱਥੇ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਵਸੋਂ ਸ਼ੁਰੂ ਕੀਤੀ ਸੀ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-hargobind-sahib/
+  G("PGK-001-GAP-298","gurus","Medium",1,
+    {"stem":"Which fort did Guru Hargobind build on the outskirts of Amritsar?","options":["Anandgarh","Lohgarh","Kesgarh","Fatehgarh"],"explanation":"Guru Hargobind strengthened Amritsar’s defences by building a city wall and the fort of Lohgarh."},
+    {"stem":"गुरु हरगोबिंद साहिब जी ने अमृतसर के बाहरी हिस्से में कौन-सा किला बनवाया था?","options":["आनंदगढ़","लोहगढ़","केसगढ़","फतेहगढ़"],"explanation":"अमृतसर की सुरक्षा के लिए गुरु हरगोबिंद साहिब जी ने शहर के चारों ओर दीवार और लोहगढ़ का किला बनवाया।"},
+    {"stem":"ਗੁਰੂ ਹਰਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ ਨੇ ਅੰਮ੍ਰਿਤਸਰ ਸ਼ਹਿਰ ਦੇ ਬਾਹਰਵਾਰ ਕਿਹੜਾ ਕਿਲ੍ਹਾ ਬਣਵਾਇਆ ਸੀ?","options":["ਅਨੰਦਗੜ੍ਹ","ਲੋਹਗੜ੍ਹ","ਕੇਸਗੜ੍ਹ","ਫ਼ਤਹਿਗੜ੍ਹ"],"explanation":"ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਰਾਖੀ ਲਈ ਗੁਰੂ ਹਰਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ ਨੇ ਸ਼ਹਿਰ ਦੁਆਲੇ ਕੰਧ ਅਤੇ ਲੋਹਗੜ੍ਹ ਦਾ ਕਿਲ੍ਹਾ ਬਣਵਾਇਆ ਸੀ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-hargobind-sahib/
+  G("PGK-001-GAP-299","gurus","Medium",2,
+    {"stem":"Where did Guru Hargobind spend the last decade of his life?","options":["Amritsar","Kartarpur in Jalandhar","Kiratpur Sahib","Goindwal Sahib"],"explanation":"Guru Hargobind settled at Kiratpur Sahib in 1635 and remained there until his passing in 1644."},
+    {"stem":"गुरु हरगोबिंद साहिब जी ने अपने जीवन का अंतिम दशक कहाँ बिताया?","options":["अमृतसर","करतारपुर (जालंधर)","कीरतपुर साहिब","गोइंदवाल साहिब"],"explanation":"गुरु जी 1635 में कीरतपुर साहिब आकर बस गए। 1644 में वे यहीं ज्योति जोत समाए।"},
+    {"stem":"ਗੁਰੂ ਹਰਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ ਨੇ ਆਪਣੇ ਜੀਵਨ ਦਾ ਆਖ਼ਰੀ ਦਹਾਕਾ ਕਿੱਥੇ ਬਿਤਾਇਆ?","options":["ਅੰਮ੍ਰਿਤਸਰ","ਕਰਤਾਰਪੁਰ (ਜਲੰਧਰ)","ਕੀਰਤਪੁਰ ਸਾਹਿਬ","ਗੋਇੰਦਵਾਲ ਸਾਹਿਬ"],"explanation":"ਗੁਰੂ ਜੀ 1635 ਵਿੱਚ ਕੀਰਤਪੁਰ ਸਾਹਿਬ ਆ ਕੇ ਵੱਸ ਗਏ। 1644 ਵਿੱਚ ਉਹ ਇੱਥੇ ਹੀ ਜੋਤੀ ਜੋਤ ਸਮਾਏ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-har-rai-sahib/
+  G("PGK-001-GAP-300","gurus","Medium",0,
+    {"stem":"Which Sikh Guru was the paternal grandfather of Guru Har Rai?","options":["Guru Hargobind","Guru Arjan","Guru Ram Das","Guru Tegh Bahadur"],"explanation":"Guru Har Rai’s father, Baba Gurditta, was a son of Guru Hargobind."},
+    {"stem":"गुरु हरि राय जी के दादा कौन थे?","options":["गुरु हरगोबिंद साहिब जी","गुरु अर्जन देव जी","गुरु राम दास जी","गुरु तेग बहादुर जी"],"explanation":"गुरु हरि राय जी के पिता बाबा गुरदित्ता जी गुरु हरगोबिंद साहिब जी के पुत्र थे।"},
+    {"stem":"ਗੁਰੂ ਹਰਿ ਰਾਇ ਜੀ ਦੇ ਦਾਦਾ ਜੀ ਕੌਣ ਸਨ?","options":["ਗੁਰੂ ਹਰਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ","ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ","ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ","ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ"],"explanation":"ਗੁਰੂ ਹਰਿ ਰਾਇ ਜੀ ਦੇ ਪਿਤਾ ਬਾਬਾ ਗੁਰਦਿੱਤਾ ਜੀ ਗੁਰੂ ਹਰਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ ਦੇ ਪੁੱਤਰ ਸਨ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-har-rai-sahib/
+  G("PGK-001-GAP-301","gurus","Medium",3,
+    {"stem":"According to the SGPC account, what did Shah Jahan offer Guru Har Rai after Dara Shikoh recovered?","options":["A royal title","A command in the army","A seat at court","A jagir"],"explanation":"Shah Jahan offered a jagir in gratitude for the medicines sent for Dara Shikoh. Guru Har Rai declined it."},
+    {"stem":"शिरोमणि गुरुद्वारा प्रबंधक कमेटी के अनुसार दारा शिकोह के स्वस्थ होने पर शाहजहाँ ने गुरु हरि राय जी को क्या देने की पेशकश की?","options":["शाही उपाधि","सेना की कमान","दरबार में पद","जागीर"],"explanation":"दारा शिकोह के लिए दवाएँ भेजने पर शाहजहाँ ने आभार जताते हुए जागीर देने की पेशकश की। गुरु जी ने इसे स्वीकार नहीं किया।"},
+    {"stem":"ਸ਼੍ਰੋਮਣੀ ਗੁਰਦੁਆਰਾ ਪ੍ਰਬੰਧਕ ਕਮੇਟੀ ਅਨੁਸਾਰ ਦਾਰਾ ਸ਼ਿਕੋਹ ਦੇ ਠੀਕ ਹੋਣ ’ਤੇ ਸ਼ਾਹ ਜਹਾਨ ਨੇ ਗੁਰੂ ਹਰਿ ਰਾਇ ਜੀ ਨੂੰ ਕੀ ਦੇਣ ਦੀ ਪੇਸ਼ਕਸ਼ ਕੀਤੀ?","options":["ਸ਼ਾਹੀ ਖ਼ਿਤਾਬ","ਫ਼ੌਜ ਦੀ ਕਮਾਨ","ਦਰਬਾਰ ਵਿੱਚ ਅਹੁਦਾ","ਜਾਗੀਰ"],"explanation":"ਦਾਰਾ ਸ਼ਿਕੋਹ ਲਈ ਦਵਾਈਆਂ ਭੇਜਣ ਬਦਲੇ ਸ਼ਾਹ ਜਹਾਨ ਨੇ ਧੰਨਵਾਦ ਵਜੋਂ ਜਾਗੀਰ ਦੇਣ ਦੀ ਪੇਸ਼ਕਸ਼ ਕੀਤੀ। ਗੁਰੂ ਜੀ ਨੇ ਇਹ ਪੇਸ਼ਕਸ਼ ਪ੍ਰਵਾਨ ਨਾ ਕੀਤੀ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-har-krishan-sahib/
+  G("PGK-001-GAP-302","gurus","Medium",2,
+    {"stem":"By what name did many Muslims in Delhi affectionately call Guru Har Krishan?","options":["Pir-e-Hind","Hind di Chadar","Bala Pir","Sachcha Padshah"],"explanation":"Moved by his care for the sick, many in Delhi called the young Guru Bala Pir."},
+    {"stem":"दिल्ली में अनेक मुसलमान गुरु हरिकृष्ण जी को स्नेह से क्या कहते थे?","options":["पीर-ए-हिंद","हिंद दी चादर","बाला पीर","सच्चा पातशाह"],"explanation":"बीमारों की सेवा से प्रभावित होकर दिल्ली के अनेक मुसलमान बाल गुरु को ‘बाला पीर’ कहने लगे।"},
+    {"stem":"ਦਿੱਲੀ ਦੇ ਕਈ ਮੁਸਲਮਾਨ ਗੁਰੂ ਹਰਿਕ੍ਰਿਸ਼ਨ ਜੀ ਨੂੰ ਪਿਆਰ ਨਾਲ ਕੀ ਕਹਿੰਦੇ ਸਨ?","options":["ਪੀਰ-ਏ-ਹਿੰਦ","ਹਿੰਦ ਦੀ ਚਾਦਰ","ਬਾਲਾ ਪੀਰ","ਸੱਚਾ ਪਾਤਸ਼ਾਹ"],"explanation":"ਬਿਮਾਰਾਂ ਦੀ ਸੇਵਾ ਤੋਂ ਪ੍ਰਭਾਵਿਤ ਹੋ ਕੇ ਦਿੱਲੀ ਦੇ ਕਈ ਮੁਸਲਮਾਨ ਛੋਟੀ ਉਮਰ ਦੇ ਗੁਰੂ ਜੀ ਨੂੰ ‘ਬਾਲਾ ਪੀਰ’ ਕਹਿਣ ਲੱਗੇ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-har-krishan-sahib/
+  G("PGK-001-GAP-303","gurus","Medium",1,
+    {"stem":"Which period corresponds to the Guruship of Guru Har Krishan?","options":["1644–1661","1661–1664","1664–1675","1675–1708"],"explanation":"Guru Har Krishan succeeded Guru Har Rai in 1661. Guru Tegh Bahadur succeeded him in 1664."},
+    {"stem":"गुरु हरिकृष्ण जी किस अवधि में गुरु गद्दी पर रहे?","options":["1644–1661","1661–1664","1664–1675","1675–1708"],"explanation":"गुरु हरि राय जी के बाद 1661 में गुरु हरिकृष्ण जी को गुरु गद्दी मिली। उनके बाद 1664 में गुरु तेग बहादुर जी गुरु बने।"},
+    {"stem":"ਗੁਰੂ ਹਰਿਕ੍ਰਿਸ਼ਨ ਜੀ ਕਿਹੜੇ ਸਮੇਂ ਦੌਰਾਨ ਗੁਰਗੱਦੀ ’ਤੇ ਰਹੇ?","options":["1644–1661","1661–1664","1664–1675","1675–1708"],"explanation":"ਗੁਰੂ ਹਰਿ ਰਾਇ ਜੀ ਤੋਂ ਬਾਅਦ 1661 ਵਿੱਚ ਗੁਰੂ ਹਰਿਕ੍ਰਿਸ਼ਨ ਜੀ ਨੂੰ ਗੁਰਗੱਦੀ ਮਿਲੀ। ਉਨ੍ਹਾਂ ਤੋਂ ਬਾਅਦ 1664 ਵਿੱਚ ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਨੂੰ ਗੁਰਗੱਦੀ ਮਿਲੀ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-tegh-bahadur-sahib/
+  G("PGK-001-GAP-304","gurus","Medium",3,
+    {"stem":"Which Rajput commander asked Guru Tegh Bahadur to accompany him on the Assam expedition?","options":["Raja Man Singh","Mirza Raja Jai Singh","Raja Jaswant Singh","Raja Ram Singh"],"explanation":"Raja Ram Singh of Amber, son of Mirza Raja Jai Singh, sought the Guru’s company on the expedition."},
+    {"stem":"असम अभियान में किस राजपूत सेनापति ने गुरु तेग बहादुर जी से अपने साथ चलने का अनुरोध किया था?","options":["राजा मान सिंह","मिर्ज़ा राजा जय सिंह","राजा जसवंत सिंह","राजा राम सिंह"],"explanation":"आमेर के राजा राम सिंह ने गुरु जी से साथ चलने का अनुरोध किया था। वे मिर्ज़ा राजा जय सिंह के पुत्र थे।"},
+    {"stem":"ਅਸਾਮ ਦੀ ਮੁਹਿੰਮ ਵੇਲੇ ਕਿਹੜੇ ਰਾਜਪੂਤ ਸੈਨਾਪਤੀ ਨੇ ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਨੂੰ ਆਪਣੇ ਨਾਲ ਚੱਲਣ ਦੀ ਬੇਨਤੀ ਕੀਤੀ ਸੀ?","options":["ਰਾਜਾ ਮਾਨ ਸਿੰਘ","ਮਿਰਜ਼ਾ ਰਾਜਾ ਜੈ ਸਿੰਘ","ਰਾਜਾ ਜਸਵੰਤ ਸਿੰਘ","ਰਾਜਾ ਰਾਮ ਸਿੰਘ"],"explanation":"ਆਮੇਰ ਦੇ ਰਾਜਾ ਰਾਮ ਸਿੰਘ ਨੇ ਗੁਰੂ ਜੀ ਨੂੰ ਨਾਲ ਚੱਲਣ ਦੀ ਬੇਨਤੀ ਕੀਤੀ ਸੀ। ਉਹ ਮਿਰਜ਼ਾ ਰਾਜਾ ਜੈ ਸਿੰਘ ਦੇ ਪੁੱਤਰ ਸਨ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-tegh-bahadur-sahib/
+  G("PGK-001-GAP-305","gurus","Medium",0,
+    {"stem":"According to Sikh tradition, how many gold coins had Makhan Shah Lubana vowed to offer the Guru?","options":["500","100","250","1000"],"explanation":"At Bakala, Makhan Shah offered two coins. Guru Tegh Bahadur reminded him of his vow to offer 500."},
+    {"stem":"सिख परंपरा के अनुसार मक्खन शाह लुबाणा ने गुरु जी को कितनी सोने की मोहरें भेंट करने की मन्नत मानी थी?","options":["500","100","250","1000"],"explanation":"बकाला में मक्खन शाह ने दो मोहरें भेंट कीं। गुरु तेग बहादुर जी ने उन्हें 500 मोहरों की मन्नत याद दिलाई।"},
+    {"stem":"ਸਿੱਖ ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਮੱਖਣ ਸ਼ਾਹ ਲੁਬਾਣਾ ਨੇ ਗੁਰੂ ਜੀ ਨੂੰ ਸੋਨੇ ਦੀਆਂ ਕਿੰਨੀਆਂ ਮੋਹਰਾਂ ਭੇਟ ਕਰਨ ਦੀ ਸੁੱਖਣਾ ਸੁੱਖੀ ਸੀ?","options":["500","100","250","1000"],"explanation":"ਬਕਾਲੇ ਵਿੱਚ ਮੱਖਣ ਸ਼ਾਹ ਨੇ ਦੋ ਮੋਹਰਾਂ ਭੇਟ ਕੀਤੀਆਂ। ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਨੇ ਉਸ ਨੂੰ 500 ਮੋਹਰਾਂ ਦੀ ਸੁੱਖਣਾ ਚੇਤੇ ਕਰਵਾਈ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-gobind-singh-sahib/
+  G("PGK-001-GAP-306","gurus","Medium",2,
+    {"stem":"In which battle did Guru Gobind Singh face the Mughal commander Alif Khan in 1691?","options":["Bhangani","Chamkaur","Nadaun","Khidrana"],"explanation":"The battle against Alif Khan took place at Nadaun on the bank of the Beas."},
+    {"stem":"1691 में किस युद्ध में गुरु गोबिंद सिंह जी का सामना मुग़ल सेनापति अलिफ़ ख़ान से हुआ था?","options":["भंगाणी","चमकौर","नादौन","खिदराणा"],"explanation":"अलिफ़ ख़ान के विरुद्ध यह युद्ध ब्यास नदी के किनारे नादौन में हुआ था।"},
+    {"stem":"1691 ਵਿੱਚ ਕਿਹੜੀ ਲੜਾਈ ਦੌਰਾਨ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦਾ ਸਾਹਮਣਾ ਮੁਗ਼ਲ ਸੈਨਾਪਤੀ ਅਲਿਫ਼ ਖ਼ਾਨ ਨਾਲ ਹੋਇਆ ਸੀ?","options":["ਭੰਗਾਣੀ","ਚਮਕੌਰ","ਨਦੌਣ","ਖਿਦਰਾਣਾ"],"explanation":"ਅਲਿਫ਼ ਖ਼ਾਨ ਵਿਰੁੱਧ ਇਹ ਲੜਾਈ ਬਿਆਸ ਦਰਿਆ ਦੇ ਕੰਢੇ ਨਦੌਣ ਵਿਖੇ ਹੋਈ ਸੀ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-gobind-singh-sahib/
+  G("PGK-001-GAP-307","gurus","Medium",1,
+    {"stem":"Where did Guru Gobind Singh meet Bahadur Shah after the Battle of Jajau in 1707?","options":["Delhi","Agra","Ajmer","Lahore"],"explanation":"After his victory at Jajau, Bahadur Shah invited Guru Gobind Singh to Agra. They met there in July 1707."},
+    {"stem":"1707 में जाजऊ के युद्ध के बाद गुरु गोबिंद सिंह जी की मुलाकात बहादुर शाह से कहाँ हुई थी?","options":["दिल्ली","आगरा","अजमेर","लाहौर"],"explanation":"जाजऊ में जीत के बाद बहादुर शाह ने गुरु जी को आगरा बुलाया। दोनों की मुलाकात जुलाई 1707 में वहीं हुई।"},
+    {"stem":"1707 ਵਿੱਚ ਜਾਜਊ ਦੀ ਲੜਾਈ ਤੋਂ ਬਾਅਦ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦੀ ਮੁਲਾਕਾਤ ਬਹਾਦਰ ਸ਼ਾਹ ਨਾਲ ਕਿੱਥੇ ਹੋਈ ਸੀ?","options":["ਦਿੱਲੀ","ਆਗਰਾ","ਅਜਮੇਰ","ਲਾਹੌਰ"],"explanation":"ਜਾਜਊ ਦੀ ਜਿੱਤ ਤੋਂ ਬਾਅਦ ਬਹਾਦਰ ਸ਼ਾਹ ਨੇ ਗੁਰੂ ਜੀ ਨੂੰ ਆਗਰੇ ਸੱਦਿਆ। ਦੋਵਾਂ ਦੀ ਮੁਲਾਕਾਤ ਜੁਲਾਈ 1707 ਵਿੱਚ ਉੱਥੇ ਹੀ ਹੋਈ ਸੀ।"}),
 ]);
 
 export function generatePgkSyllabusGapReviewV1(locale: PgkGapLocaleV1): readonly PgkGapQuestionV1[] {
