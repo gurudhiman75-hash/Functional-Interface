@@ -1,6 +1,6 @@
 export type PgkGapLocaleV1 = "en" | "hi" | "pa";
 export type PgkGapDifficultyV1 = "Easy" | "Medium" | "Hard";
-export type PgkGapTopicV1 = "granth" | "sufi" | "water" | "dialect" | "movements" | "press" | "gurus" | "banda" | "treaties" | "patronage" | "crops" | "frontier" | "memorials" | "crafts" | "wetlands" | "energy" | "sikhHistory" | "literature" | "birthCustoms";
+export type PgkGapTopicV1 = "granth" | "sufi" | "water" | "dialect" | "movements" | "press" | "gurus" | "banda" | "treaties" | "patronage" | "crops" | "frontier" | "memorials" | "crafts" | "wetlands" | "energy" | "sikhHistory" | "literature" | "birthCustoms" | "weddingCustoms";
 
 type GapLocalizedV1 = Readonly<{ stem: string; options: readonly [string, string, string, string]; explanation: string }>;
 
@@ -60,6 +60,7 @@ export const PGK_001_SYLLABUS_GAP_CP_BY_TOPIC_V1 = Object.freeze({
   sikhHistory: "PGK-001-CP-014",
   literature: "PGK-001-CP-022",
   birthCustoms: "PGK-001-CP-023",
+  weddingCustoms: "PGK-001-CP-023",
 } as const satisfies Record<PgkGapTopicV1, string>);
 
 // Additive syllabus-gap extension for PGK-001, part of the single PGK-001 Question Studio package. It does not touch the frozen 1,092-question core or the match-the-following
@@ -397,6 +398,131 @@ export const PGK_001_SYLLABUS_GAP_CONCEPTS_V1: readonly PgkGapConceptV1[] = Obje
     {"stem":"Under the Sikh Rehat Maryada, which sequence follows the announcement of a child’s name to the congregation?","options":["Ardas, Anand Sahib, distribution of karah prashad","Anand Sahib, distribution of karah prashad, Ardas","Ardas, distribution of karah prashad, Anand Sahib","Anand Sahib, Ardas, distribution of karah prashad"],"explanation":"Six stanzas of Anand Sahib are recited after the announcement. Ardas follows, and karah prashad is then distributed."},
     {"stem":"सिख रहित मर्यादा के अनुसार संगत में बच्चे का नाम सुनाने के बाद कौन-सा क्रम सही है?","options":["अरदास, आनंद साहिब का पाठ, कड़ाह प्रसाद का वितरण","आनंद साहिब का पाठ, कड़ाह प्रसाद का वितरण, अरदास","अरदास, कड़ाह प्रसाद का वितरण, आनंद साहिब का पाठ","आनंद साहिब का पाठ, अरदास, कड़ाह प्रसाद का वितरण"],"explanation":"नाम सुनाने के बाद आनंद साहिब की छह पौड़ियों का पाठ होता है। फिर अरदास करके कड़ाह प्रसाद बाँटा जाता है।"},
     {"stem":"ਸਿੱਖ ਰਹਿਤ ਮਰਯਾਦਾ ਅਨੁਸਾਰ ਬੱਚੇ ਦਾ ਨਾਂ ਸੰਗਤ ਵਿੱਚ ਸੁਣਾਉਣ ਮਗਰੋਂ ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਕ੍ਰਮ ਸਹੀ ਹੈ?","options":["ਅਰਦਾਸ, ਅਨੰਦ ਸਾਹਿਬ ਦਾ ਪਾਠ, ਕੜਾਹ ਪ੍ਰਸ਼ਾਦ ਦੀ ਵੰਡ","ਅਨੰਦ ਸਾਹਿਬ ਦਾ ਪਾਠ, ਕੜਾਹ ਪ੍ਰਸ਼ਾਦ ਦੀ ਵੰਡ, ਅਰਦਾਸ","ਅਰਦਾਸ, ਕੜਾਹ ਪ੍ਰਸ਼ਾਦ ਦੀ ਵੰਡ, ਅਨੰਦ ਸਾਹਿਬ ਦਾ ਪਾਠ","ਅਨੰਦ ਸਾਹਿਬ ਦਾ ਪਾਠ, ਅਰਦਾਸ, ਕੜਾਹ ਪ੍ਰਸ਼ਾਦ ਦੀ ਵੰਡ"],"explanation":"ਨਾਂ ਸੁਣਾਉਣ ਮਗਰੋਂ ਅਨੰਦ ਸਾਹਿਬ ਦੀਆਂ ਛੇ ਪਉੜੀਆਂ ਦਾ ਪਾਠ ਕੀਤਾ ਜਾਂਦਾ ਹੈ। ਫਿਰ ਅਰਦਾਸ ਕਰ ਕੇ ਕੜਾਹ ਪ੍ਰਸ਼ਾਦ ਵਰਤਾਇਆ ਜਾਂਦਾ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%B5%E0%A8%BF%E0%A8%86%E0%A8%B9
+  G("PGK-001-GAP-072","weddingCustoms","Medium",3,
+    {"stem":"Where thaka and kurmai were separate ceremonies, which sequence was customary?","options":["Kurmai, thaka, vatna","Thaka, vatna, kurmai","Vatna, kurmai, thaka","Thaka, kurmai, vatna"],"explanation":"Thaka marked the initial agreement between families. The formal engagement followed, and vatna was applied shortly before the wedding."},
+    {"stem":"जहाँ ठाका और कुड़माई अलग-अलग होते थे, वहाँ विवाह की रस्मों का सामान्य क्रम क्या था?","options":["कुड़माई, ठाका, उबटन","ठाका, उबटन, कुड़माई","उबटन, कुड़माई, ठाका","ठाका, कुड़माई, उबटन"],"explanation":"ठाके से रिश्ते की बात पक्की होती थी। इसके बाद सगाई होती थी और विवाह से कुछ दिन पहले उबटन लगाया जाता था।"},
+    {"stem":"ਪੰਜਾਬੀ ਵਿਆਹ ਦੀਆਂ ਹੇਠ ਲਿਖੀਆਂ ਰਸਮਾਂ ਦਾ ਰਵਾਇਤੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?","options":["ਕੁੜਮਾਈ, ਠਾਕਾ, ਵਟਣਾ","ਠਾਕਾ, ਵਟਣਾ, ਕੁੜਮਾਈ","ਵਟਣਾ, ਕੁੜਮਾਈ, ਠਾਕਾ","ਠਾਕਾ, ਕੁੜਮਾਈ, ਵਟਣਾ"],"explanation":"ਠਾਕੇ ਨਾਲ ਰਿਸ਼ਤੇ ਦਾ ਮੁੱਢ ਬੱਝਦਾ ਸੀ। ਇਸ ਮਗਰੋਂ ਕੁੜਮਾਈ ਹੁੰਦੀ ਸੀ ਤੇ ਵਿਆਹ ਤੋਂ ਕੁਝ ਦਿਨ ਪਹਿਲਾਂ ਵਟਣਾ ਮਲਿਆ ਜਾਂਦਾ ਸੀ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A8%BE%E0%A8%B9%E0%A9%87-%E0%A8%9A%E0%A8%BF%E0%A9%B1%E0%A8%A0%E0%A9%80
+  G("PGK-001-GAP-073","weddingCustoms","Medium",1,
+    {"stem":"What was the purpose of the sahe di chitthi?","options":["To invite guests to the engagement","To confirm the wedding date","To give the size of the wedding party","To fix the date of the muklawa"],"explanation":"The bride’s family sent this letter to the groom’s family to confirm the date and time of the wedding."},
+    {"stem":"साहे की चिट्ठी किसलिए भेजी जाती थी?","options":["सगाई का निमंत्रण देने के लिए","विवाह की तिथि पक्की करने के लिए","बारातियों की संख्या बताने के लिए","गौने का दिन तय करने के लिए"],"explanation":"लड़की वाले विवाह का दिन और समय पक्का करने के लिए लड़के वालों को साहे की चिट्ठी भेजते थे।"},
+    {"stem":"ਸਾਹੇ ਦੀ ਚਿੱਠੀ ਕਿਸ ਲਈ ਭੇਜੀ ਜਾਂਦੀ ਸੀ?","options":["ਕੁੜਮਾਈ ਦਾ ਸੱਦਾ ਦੇਣ ਲਈ","ਵਿਆਹ ਦੀ ਤਾਰੀਖ਼ ਪੱਕੀ ਕਰਨ ਲਈ","ਬਰਾਤੀਆਂ ਦੀ ਗਿਣਤੀ ਦੱਸਣ ਲਈ","ਮੁਕਲਾਵੇ ਦਾ ਦਿਨ ਰੱਖਣ ਲਈ"],"explanation":"ਕੁੜੀ ਵਾਲੇ ਵਿਆਹ ਦਾ ਦਿਨ ਤੇ ਸਮਾਂ ਪੱਕਾ ਕਰਨ ਲਈ ਮੁੰਡੇ ਵਾਲਿਆਂ ਨੂੰ ਸਾਹੇ ਦੀ ਚਿੱਠੀ ਭੇਜਦੇ ਸਨ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%B5%E0%A8%BF%E0%A8%86%E0%A8%B9
+  G("PGK-001-GAP-074","weddingCustoms","Hard",2,
+    {"stem":"In an older Punjabi custom, what did a mother take to her parents’ home to announce her child’s wedding date?","options":["Mathris","Pinnis","Gulgule","Batashas"],"explanation":"Once the wedding cooking began, the mother took gulgule to her parents. Her family then prepared the wedding gifts known as nanki chhakk."},
+    {"stem":"पुरानी पंजाबी रीति के अनुसार माँ अपने बेटे या बेटी के विवाह की तारीख बताने मायके क्या ले जाती थी?","options":["मठरियाँ","पिन्नियाँ","गुलगुले","बताशे"],"explanation":"विवाह की कड़ाही चढ़ने के बाद माँ गुलगुले लेकर मायके जाती थी। फिर ननिहाल वाले नानकी छक्क की तैयारी करते थे।"},
+    {"stem":"ਪੁਰਾਣੇ ਰਿਵਾਜ ਅਨੁਸਾਰ ਮਾਂ ਆਪਣੀ ਧੀ ਜਾਂ ਪੁੱਤ ਦੇ ਵਿਆਹ ਦਾ ਦਿਨ ਦੱਸਣ ਲਈ ਪੇਕੇ ਕੀ ਲੈ ਕੇ ਜਾਂਦੀ ਸੀ?","options":["ਮੱਠੀਆਂ","ਪਿੰਨੀਆਂ","ਗੁਲਗੁਲੇ","ਪਤਾਸੇ"],"explanation":"ਵਿਆਹ ਲਈ ਕੜਾਹੀ ਧਰਨ ਮਗਰੋਂ ਮਾਂ ਗੁਲਗੁਲੇ ਲੈ ਕੇ ਪੇਕੇ ਜਾਂਦੀ ਸੀ। ਫਿਰ ਨਾਨਕੇ ਨਾਨਕੀ ਛੱਕ ਦੀ ਤਿਆਰੀ ਕਰਦੇ ਸਨ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%AE%E0%A8%BE%E0%A8%88%E0%A8%82%E0%A8%8F+%E0%A8%AA%E0%A8%BE%E0%A8%89%E0%A8%A3%E0%A8%BE
+  G("PGK-001-GAP-075","weddingCustoms","Easy",0,
+    {"stem":"What is rubbed on the bride or groom during the maiyan ceremony?","options":["Vatna","Henna","Vermilion","Kohl"],"explanation":"Vatna is a ceremonial paste applied before the bride or groom bathes."},
+    {"stem":"माइयाँ की रस्म में दूल्हे या दुल्हन के शरीर पर क्या मला जाता है?","options":["उबटन","मेहंदी","सिंदूर","काजल"],"explanation":"माइयाँ की रस्म में स्नान से पहले दूल्हे या दुल्हन को उबटन लगाया जाता है।"},
+    {"stem":"ਮਾਈਆਂ ਪਾਉਣ ਵੇਲੇ ਲਾੜੇ ਜਾਂ ਲਾੜੀ ਨੂੰ ਕੀ ਮਲਿਆ ਜਾਂਦਾ ਹੈ?","options":["ਵਟਣਾ","ਮਹਿੰਦੀ","ਸੰਦੂਰ","ਕਾਜਲ"],"explanation":"ਮਾਈਆਂ ਦੀ ਰਸਮ ਵੇਲੇ ਲਾੜੇ ਜਾਂ ਲਾੜੀ ਨੂੰ ਨਹਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਵਟਣਾ ਮਲਿਆ ਜਾਂਦਾ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%97%E0%A8%BE%E0%A8%A8%E0%A8%BE
+  G("PGK-001-GAP-076","weddingCustoms","Medium",2,
+    {"stem":"What is the Punjabi term for the ceremonial thread tied around the bride’s or groom’s wrist?","options":["Kalira","Sehra","Gana","Taragi"],"explanation":"A gana is a thread of mauli tied around the wrist as a sign of good fortune."},
+    {"stem":"विवाह में दूल्हे या दुल्हन की कलाई पर शगुन के तौर पर बाँधी गई मौली को पंजाबी में क्या कहते हैं?","options":["कलीरा","सेहरा","गाना","तड़ागी"],"explanation":"पंजाबी में गाना उस मौली को कहते हैं जो विवाह की रस्मों में कलाई पर बाँधी जाती है।"},
+    {"stem":"ਵਿਆਹ ਵੇਲੇ ਲਾੜੇ ਜਾਂ ਲਾੜੀ ਦੇ ਗੁੱਟ ’ਤੇ ਸ਼ਗਨ ਵਜੋਂ ਬੰਨ੍ਹੀ ਮੌਲੀ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?","options":["ਕਲੀਰਾ","ਸਿਹਰਾ","ਗਾਨਾ","ਤੜਾਗੀ"],"explanation":"ਗਾਨਾ ਮੌਲੀ ਦਾ ਧਾਗਾ ਹੁੰਦਾ ਹੈ ਜੋ ਸ਼ਗਨ ਵਜੋਂ ਗੁੱਟ ’ਤੇ ਬੰਨ੍ਹਿਆ ਜਾਂਦਾ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%9A%E0%A9%B0%E0%A8%A6%E0%A9%8B%E0%A8%86
+  G("PGK-001-GAP-077","weddingCustoms","Medium",3,
+    {"stem":"What is the canopy of red cloth or phulkari held over the bride or groom during maiyan called?","options":["Ghund","Palla","Sehra","Chandoa"],"explanation":"Chandoa refers to the cloth held overhead as a canopy. A red sheet or a phulkari was traditionally used."},
+    {"stem":"माइयाँ में दूल्हे या दुल्हन के सिर के ऊपर तानी गई लाल चादर या फुलकारी को क्या कहते हैं?","options":["घूँघट","पल्ला","सेहरा","चंदोआ"],"explanation":"सिर के ऊपर छतरी की तरह ताने गए कपड़े को चंदोआ कहते हैं। इसके लिए लाल चादर या फुलकारी का प्रयोग होता था।"},
+    {"stem":"ਮਾਈਆਂ ਵੇਲੇ ਲਾੜੇ ਜਾਂ ਲਾੜੀ ਦੇ ਸਿਰ ਉੱਤੇ ਤਾਣੀ ਸੂਹੀ ਚਾਦਰ ਜਾਂ ਫੁਲਕਾਰੀ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?","options":["ਘੁੰਡ","ਪੱਲਾ","ਸਿਹਰਾ","ਚੰਦੋਆ"],"explanation":"ਸਿਰ ਉੱਤੇ ਛਾਂ ਵਾਂਗ ਤਾਣੇ ਕੱਪੜੇ ਨੂੰ ਚੰਦੋਆ ਕਹਿੰਦੇ ਹਨ। ਇਸ ਲਈ ਸੂਹੀ ਚਾਦਰ ਜਾਂ ਫੁਲਕਾਰੀ ਵਰਤੀ ਜਾਂਦੀ ਸੀ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%B5%E0%A8%BF%E0%A8%86%E0%A8%B9
+  G("PGK-001-GAP-078","weddingCustoms","Easy",1,
+    {"stem":"What are the wedding gifts brought by the maternal family called?","options":["Vari","Nanki chhakk","Chhuchhak","Vaag pharai"],"explanation":"Nanki chhakk includes clothes and other wedding gifts brought by maternal relatives. Chhuchhak marks a birth."},
+    {"stem":"विवाह में ननिहाल की ओर से लाए गए उपहारों को क्या कहते हैं?","options":["वरी","नानकी छक्क","छूछक","वाग फड़ाई"],"explanation":"ननिहाल वाले विवाह में जो कपड़े और दूसरे उपहार लाते हैं, उन्हें नानकी छक्क कहते हैं। छूछक बच्चे के जन्म से जुड़ा है।"},
+    {"stem":"ਵਿਆਹ ਵੇਲੇ ਨਾਨਕਿਆਂ ਵੱਲੋਂ ਲਿਆਂਦੇ ਤੋਹਫ਼ਿਆਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?","options":["ਵਰੀ","ਨਾਨਕੀ ਛੱਕ","ਛੂਛਕ","ਵਾਗ ਫੜਾਈ"],"explanation":"ਵਿਆਹ ਵਿੱਚ ਨਾਨਕਿਆਂ ਵੱਲੋਂ ਲਿਆਂਦੇ ਕੱਪੜੇ ਤੇ ਹੋਰ ਤੋਹਫ਼ੇ ਨਾਨਕੀ ਛੱਕ ਅਖਵਾਉਂਦੇ ਹਨ। ਛੂਛਕ ਬੱਚੇ ਦੇ ਜਨਮ ਨਾਲ ਸਬੰਧਤ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%9A%E0%A9%8B%E0%A8%AA
+  G("PGK-001-GAP-079","weddingCustoms","Hard",0,
+    {"stem":"Which type of phulkari did the bride’s maternal family traditionally bring in the nanki chhakk?","options":["Chope","Sainchi","Til Patra","Neelak"],"explanation":"A chope is larger than an ordinary phulkari. It formed part of the maternal family’s gifts to the bride."},
+    {"stem":"नानकी छक्क में वधू के लिए परंपरागत रूप से कौन-सी फुलकारी लाई जाती थी?","options":["चोप","सैंची","तिल पत्तरा","नीलक"],"explanation":"चोप सामान्य फुलकारी से बड़ी होती है। विवाह में ननिहाल वाले वधू के लिए चोप लाते थे।"},
+    {"stem":"ਨਾਨਕੀ ਛੱਕ ਵਿੱਚ ਕੁੜੀ ਲਈ ਰਵਾਇਤੀ ਤੌਰ ’ਤੇ ਕਿਹੜੀ ਫੁਲਕਾਰੀ ਲਿਆਂਦੀ ਜਾਂਦੀ ਸੀ?","options":["ਚੋਪ","ਸੈਂਚੀ","ਤਿਲ ਪੱਤਰਾ","ਨੀਲਕ"],"explanation":"ਚੋਪ ਆਮ ਫੁਲਕਾਰੀ ਨਾਲੋਂ ਵੱਡੀ ਹੁੰਦੀ ਹੈ। ਵਿਆਹ ਵੇਲੇ ਨਾਨਕੇ ਕੁੜੀ ਲਈ ਚੋਪ ਲਿਆਉਂਦੇ ਸਨ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%9C%E0%A8%BE%E0%A8%97%E0%A9%8B
+  G("PGK-001-GAP-080","weddingCustoms","Easy",1,
+    {"stem":"Before a Punjabi wedding, women go through the streets at night carrying a pitcher topped with lit lamps. Which custom is this?","options":["Gharoli","Jaggo","Pani varna","Maiyan"],"explanation":"During jaggo, one woman balances the lighted pitcher on her head while the others sing boliyan."},
+    {"stem":"विवाह से पहले रात को महिलाएँ जलते दीयों वाली गागर सिर पर रखकर गलियों में घूमती हैं। इस रस्म को क्या कहते हैं?","options":["घड़ोली भरना","जागो निकालना","पानी वारना","माइयाँ करना"],"explanation":"जागो में एक महिला जलते दीयों वाली गागर सिर पर उठाती है और बाकी महिलाएँ बोलियाँ गाती हैं।"},
+    {"stem":"ਵਿਆਹ ਤੋਂ ਪਹਿਲਾਂ ਰਾਤ ਨੂੰ ਔਰਤਾਂ ਸਿਰ ’ਤੇ ਦੀਵਿਆਂ ਵਾਲੀ ਗਾਗਰ ਚੁੱਕ ਕੇ ਗਲੀਆਂ ਵਿੱਚ ਫਿਰਦੀਆਂ ਹਨ। ਇਸ ਰਸਮ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?","options":["ਘੜੋਲੀ ਭਰਨੀ","ਜਾਗੋ ਕੱਢਣੀ","ਪਾਣੀ ਵਾਰਨਾ","ਮਾਈਆਂ ਪਾਉਣਾ"],"explanation":"ਜਾਗੋ ਕੱਢਣ ਵੇਲੇ ਇੱਕ ਔਰਤ ਸਿਰ ਉੱਤੇ ਜਗਦੇ ਦੀਵਿਆਂ ਵਾਲੀ ਗਾਗਰ ਚੁੱਕਦੀ ਹੈ ਤੇ ਬਾਕੀ ਔਰਤਾਂ ਬੋਲੀਆਂ ਪਾਉਂਦੀਆਂ ਹਨ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%97%E0%A8%BF%E0%A9%B1%E0%A8%A7%E0%A8%BE
+  G("PGK-001-GAP-081","weddingCustoms","Hard",3,
+    {"stem":"In wedding giddha, whom did the dancers traditionally challenge by beating a winnowing basket?","options":["The wedding procession","The groom’s attendant","The two fathers-in-law","The visiting maternal relatives"],"explanation":"Beating the basket invited the women from the maternal family to compete in giddha."},
+    {"stem":"विवाह के गिद्धे में सूप पीटकर परंपरागत रूप से किसे नाचने की चुनौती दी जाती थी?","options":["बारात को","दूल्हे के सरबाले को","दोनों समधियों को","ननिहाल से आई टोली को"],"explanation":"सूप पीटकर ननिहाल से आई महिलाओं को गिद्धे में मुकाबले के लिए बुलाया जाता था।"},
+    {"stem":"ਵਿਆਹ ਦੇ ਗਿੱਧੇ ਵਿੱਚ ਛੱਜ ਕੁੱਟ ਕੇ ਰਵਾਇਤੀ ਤੌਰ ’ਤੇ ਕਿਸ ਨੂੰ ਗਿੱਧਾ ਪਾਉਣ ਦੀ ਵੰਗਾਰ ਪਾਈ ਜਾਂਦੀ ਸੀ?","options":["ਬਰਾਤ ਨੂੰ","ਲਾੜੇ ਦੇ ਸਰਬਾਲੇ ਨੂੰ","ਦੋਹਾਂ ਕੁੜਮਾਂ ਨੂੰ","ਨਾਨਕਾ ਮੇਲ ਨੂੰ"],"explanation":"ਛੱਜ ਕੁੱਟ ਕੇ ਨਾਨਕਿਆਂ ਵੱਲੋਂ ਆਈਆਂ ਮੇਲਣਾਂ ਨੂੰ ਗਿੱਧੇ ਵਿੱਚ ਮੁਕਾਬਲਾ ਕਰਨ ਦਾ ਸੱਦਾ ਦਿੱਤਾ ਜਾਂਦਾ ਸੀ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A9%81%E0%A8%B9%E0%A8%BE%E0%A8%97
+  G("PGK-001-GAP-082","weddingCustoms","Medium",0,
+    {"stem":"Which songs of celebration are traditionally sung at the bride’s and groom’s homes, respectively?","options":["Suhag and ghorhian","Ghorhian and suhag","Sitthnian and ghorhian","Suhag and sitthnian"],"explanation":"Suhag songs are sung at the bride’s home. Ghorhian express good wishes for the groom at his home."},
+    {"stem":"दुल्हन के मायके और दूल्हे के घर गाए जाने वाले शगुन के गीतों को क्रमशः क्या कहते हैं?","options":["सुहाग और घोड़ियाँ","घोड़ियाँ और सुहाग","सिठणियाँ और घोड़ियाँ","सुहाग और सिठणियाँ"],"explanation":"दुल्हन के मायके में सुहाग गाए जाते हैं। दूल्हे के घर उसके सुखी भविष्य की कामना करते हुए घोड़ियाँ गाई जाती हैं।"},
+    {"stem":"ਲਾੜੀ ਦੇ ਪੇਕੇ ਘਰ ਤੇ ਲਾੜੇ ਦੇ ਘਰ ਗਾਏ ਜਾਂਦੇ ਸ਼ਗਨਾਂ ਦੇ ਗੀਤਾਂ ਨੂੰ ਕ੍ਰਮਵਾਰ ਕੀ ਕਹਿੰਦੇ ਹਨ?","options":["ਸੁਹਾਗ ਤੇ ਘੋੜੀਆਂ","ਘੋੜੀਆਂ ਤੇ ਸੁਹਾਗ","ਸਿੱਠਣੀਆਂ ਤੇ ਘੋੜੀਆਂ","ਸੁਹਾਗ ਤੇ ਸਿੱਠਣੀਆਂ"],"explanation":"ਕੁੜੀ ਦੇ ਪੇਕੇ ਘਰ ਸੁਹਾਗ ਗਾਏ ਜਾਂਦੇ ਹਨ। ਮੁੰਡੇ ਦੇ ਘਰ ਉਸ ਦੀਆਂ ਖ਼ੁਸ਼ੀਆਂ ਤੇ ਚੰਗੇ ਭਵਿੱਖ ਦੀ ਕਾਮਨਾ ਕਰਦਿਆਂ ਘੋੜੀਆਂ ਗਾਈਆਂ ਜਾਂਦੀਆਂ ਹਨ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A8%BF%E0%A9%B1%E0%A8%A0%E0%A8%A3%E0%A9%80
+  G("PGK-001-GAP-083","weddingCustoms","Easy",2,
+    {"stem":"Which Punjabi folk songs are sung to tease the visiting wedding party?","options":["Suhag","Ghorhian","Sitthnian","Lorian"],"explanation":"Sitthnian use humour and satire to poke fun at wedding guests and relatives."},
+    {"stem":"विवाह में बारातियों से हँसी-मज़ाक करने के लिए कौन-से पंजाबी लोकगीत गाए जाते हैं?","options":["सुहाग","घोड़ियाँ","सिठणियाँ","लोरियाँ"],"explanation":"सिठणियों में हास्य और व्यंग्य के ज़रिए बारातियों या दूसरे रिश्तेदारों की चुटकी ली जाती है।"},
+    {"stem":"ਵਿਆਹ ਵੇਲੇ ਬਰਾਤੀਆਂ ਨੂੰ ਟਿੱਚਰਾਂ ਕਰਨ ਲਈ ਕਿਹੜੇ ਲੋਕ ਗੀਤ ਗਾਏ ਜਾਂਦੇ ਹਨ?","options":["ਸੁਹਾਗ","ਘੋੜੀਆਂ","ਸਿੱਠਣੀਆਂ","ਲੋਰੀਆਂ"],"explanation":"ਸਿੱਠਣੀਆਂ ਵਿੱਚ ਹਾਸੇ ਤੇ ਵਿਅੰਗ ਰਾਹੀਂ ਬਰਾਤੀਆਂ ਜਾਂ ਹੋਰ ਰਿਸ਼ਤੇਦਾਰਾਂ ਨਾਲ ਠਿੱਠੋਲੀ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A8%B0%E0%A8%AC%E0%A8%BE%E0%A8%B2%E0%A8%BE
+  G("PGK-001-GAP-084","weddingCustoms","Easy",3,
+    {"stem":"Which term denotes the groom’s personal companion during the wedding rites?","options":["Vichola","Kurm","Janeti","Sarbala"],"explanation":"The sarbala stays with the groom during the ceremonies. Janeti is a general term for a member of the wedding party."},
+    {"stem":"विवाह की रस्मों के दौरान दूल्हे के साथ रहने वाले साथी को क्या कहते हैं?","options":["बिचौलिया","समधी","बाराती","सरबाला"],"explanation":"सरबाला विवाह की रस्मों में दूल्हे के साथ रहता है। बाराती शब्द बारात में शामिल किसी भी व्यक्ति के लिए इस्तेमाल होता है।"},
+    {"stem":"ਵਿਆਹ ਦੀਆਂ ਰਸਮਾਂ ਵੇਲੇ ਲਾੜੇ ਦੇ ਨਾਲ ਰਹਿਣ ਵਾਲੇ ਸਾਥੀ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?","options":["ਵਿਚੋਲਾ","ਕੁੜਮ","ਜਨੇਤੀ","ਸਰਬਾਲਾ"],"explanation":"ਸਰਬਾਲਾ ਸ਼ਗਨਾਂ ਤੇ ਵਿਆਹ ਦੀਆਂ ਰਸਮਾਂ ਸਮੇਂ ਲਾੜੇ ਦਾ ਸਾਥ ਦਿੰਦਾ ਹੈ। ਜਨੇਤੀ ਬਰਾਤ ਵਿੱਚ ਸ਼ਾਮਲ ਕਿਸੇ ਵੀ ਵਿਅਕਤੀ ਨੂੰ ਕਿਹਾ ਜਾ ਸਕਦਾ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%A8%E0%A9%B0%E0%A8%A6+%E0%A8%95%E0%A8%BE%E0%A8%B0%E0%A8%9C
+  G("PGK-001-GAP-085","weddingCustoms","Medium",2,
+    {"stem":"Which pairing correctly describes the traditional roles of the groom’s brother’s wife and his sister at the ghurchari?","options":["Brother’s wife — hold the reins, sister — apply kohl","Brother’s wife — apply kohl, sister — fit the bridal bangles","Brother’s wife — apply kohl, sister — hold the reins","Brother’s wife — fit the bridal bangles, sister — hold the reins"],"explanation":"The groom’s brother’s wife applied kohl to his eyes. His sister held the mare’s reins and received a gift from him."},
+    {"stem":"घुड़चढ़ी के समय दूल्हे की भाभी और बहन की पारंपरिक रस्मों का सही मेल कौन-सा है?","options":["भाभी — लगाम पकड़ना, बहन — सुरमा लगाना","भाभी — सुरमा लगाना, बहन — चूड़ा पहनाना","भाभी — सुरमा लगाना, बहन — लगाम पकड़ना","भाभी — चूड़ा पहनाना, बहन — लगाम पकड़ना"],"explanation":"भाभी दूल्हे की आँखों में सुरमा लगाती थी। बहन घोड़ी की लगाम पकड़कर भाई से शगुन लेती थी।"},
+    {"stem":"ਘੋੜੀ ਚੜ੍ਹਨ ਵੇਲੇ ਲਾੜੇ ਦੀ ਭਰਜਾਈ ਤੇ ਭੈਣ ਦੀਆਂ ਰਵਾਇਤੀ ਰਸਮਾਂ ਦਾ ਸਹੀ ਜੋੜਾ ਕਿਹੜਾ ਹੈ?","options":["ਭਰਜਾਈ — ਵਾਗ ਫੜਨਾ, ਭੈਣ — ਸੁਰਮਾ ਪਾਉਣਾ","ਭਰਜਾਈ — ਸੁਰਮਾ ਪਾਉਣਾ, ਭੈਣ — ਚੂੜਾ ਪਾਉਣਾ","ਭਰਜਾਈ — ਸੁਰਮਾ ਪਾਉਣਾ, ਭੈਣ — ਵਾਗ ਫੜਨਾ","ਭਰਜਾਈ — ਚੂੜਾ ਪਾਉਣਾ, ਭੈਣ — ਵਾਗ ਫੜਨਾ"],"explanation":"ਭਰਜਾਈ ਲਾੜੇ ਦੀਆਂ ਅੱਖਾਂ ਵਿੱਚ ਸੁਰਮਾ ਪਾਉਂਦੀ ਸੀ। ਭੈਣ ਘੋੜੀ ਦੀ ਵਾਗ ਫੜ ਕੇ ਭਰਾ ਤੋਂ ਸ਼ਗਨ ਲੈਂਦੀ ਸੀ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%B5%E0%A8%BF%E0%A8%86%E0%A8%B9
+  G("PGK-001-GAP-086","weddingCustoms","Medium",1,
+    {"stem":"In what order did these preparations for the groom traditionally take place?","options":["Tie the sehra, apply vatna, mount the mare","Apply vatna, tie the sehra, mount the mare","Apply vatna, mount the mare, tie the sehra","Mount the mare, tie the sehra, apply vatna"],"explanation":"After the last application of vatna, the groom bathed and dressed. The sehra was then tied before he mounted the mare."},
+    {"stem":"दूल्हे की तैयारी में इन रस्मों का पारंपरिक क्रम क्या था?","options":["सेहरा बाँधना, उबटन लगाना, घोड़ी चढ़ना","उबटन लगाना, सेहरा बाँधना, घोड़ी चढ़ना","उबटन लगाना, घोड़ी चढ़ना, सेहरा बाँधना","घोड़ी चढ़ना, सेहरा बाँधना, उबटन लगाना"],"explanation":"अंतिम बार उबटन लगाने के बाद दूल्हा नहाकर विवाह के कपड़े पहनता था। फिर सेहरा बाँधा जाता था और दूल्हा घोड़ी चढ़ता था।"},
+    {"stem":"ਲਾੜੇ ਦੀ ਤਿਆਰੀ ਵੇਲੇ ਇਨ੍ਹਾਂ ਰਸਮਾਂ ਦਾ ਰਵਾਇਤੀ ਕ੍ਰਮ ਕਿਹੜਾ ਸੀ?","options":["ਸਿਹਰਾ ਬੰਨ੍ਹਣਾ, ਵਟਣਾ ਮਲਣਾ, ਘੋੜੀ ਚੜ੍ਹਨਾ","ਵਟਣਾ ਮਲਣਾ, ਸਿਹਰਾ ਬੰਨ੍ਹਣਾ, ਘੋੜੀ ਚੜ੍ਹਨਾ","ਵਟਣਾ ਮਲਣਾ, ਘੋੜੀ ਚੜ੍ਹਨਾ, ਸਿਹਰਾ ਬੰਨ੍ਹਣਾ","ਘੋੜੀ ਚੜ੍ਹਨਾ, ਸਿਹਰਾ ਬੰਨ੍ਹਣਾ, ਵਟਣਾ ਮਲਣਾ"],"explanation":"ਆਖ਼ਰੀ ਵਟਣਾ ਮਲਣ ਮਗਰੋਂ ਲਾੜਾ ਨਹਾ ਕੇ ਵਿਆਹ ਵਾਲੇ ਕੱਪੜੇ ਪਾਉਂਦਾ ਸੀ। ਫਿਰ ਸਿਹਰਾ ਬੰਨ੍ਹਿਆ ਜਾਂਦਾ ਸੀ ਤੇ ਲਾੜਾ ਘੋੜੀ ਚੜ੍ਹਦਾ ਸੀ।"}),
+  // https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%9C%E0%A9%B0%E0%A8%9E
+  G("PGK-001-GAP-087","weddingCustoms","Easy",0,
+    {"stem":"At a Punjabi wedding, who makes up the janj?","options":["The party accompanying the groom","The bride’s friends","The visiting maternal relatives","The fathers greeting each other at the milni"],"explanation":"Janj, also called barat, is the group of relatives and friends who accompany the groom."},
+    {"stem":"पंजाबी विवाह में ‘जंज’ शब्द किसके लिए प्रयोग होता है?","options":["दूल्हे के साथ जाने वाले बारातियों के लिए","दुल्हन की सहेलियों के लिए","ननिहाल से आए रिश्तेदारों के लिए","मिलनी में शामिल समधियों के लिए"],"explanation":"दूल्हे के साथ जाने वाले रिश्तेदारों और मित्रों के समूह को जंज या बारात कहते हैं।"},
+    {"stem":"ਵਿਆਹ ਦੇ ਸੰਦਰਭ ਵਿੱਚ ‘ਜੰਞ’ ਸ਼ਬਦ ਕਿਸ ਲਈ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?","options":["ਲਾੜੇ ਨਾਲ ਜਾਣ ਵਾਲੇ ਬਰਾਤੀਆਂ ਲਈ","ਲਾੜੀ ਦੀਆਂ ਸਹੇਲੀਆਂ ਲਈ","ਨਾਨਕਿਆਂ ਵੱਲੋਂ ਆਏ ਮੇਲ ਲਈ","ਮਿਲਣੀ ਕਰਨ ਵਾਲੇ ਕੁੜਮਾਂ ਲਈ"],"explanation":"ਲਾੜੇ ਨਾਲ ਜਾਣ ਵਾਲੇ ਰਿਸ਼ਤੇਦਾਰਾਂ ਤੇ ਮਿੱਤਰਾਂ ਦੇ ਇਕੱਠ ਨੂੰ ਜੰਞ ਜਾਂ ਬਰਾਤ ਕਹਿੰਦੇ ਹਨ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%B5%E0%A8%BF%E0%A8%86%E0%A8%B9
+  G("PGK-001-GAP-088","weddingCustoms","Easy",2,
+    {"stem":"Which ceremony marks the formal exchange of greetings between relatives of the two families when the wedding party arrives?","options":["Kurmai","Thaka","Milni","Muklawa"],"explanation":"Milni forms part of the welcome extended to the groom’s party. Relatives from the two families greet one another."},
+    {"stem":"बारात के पहुँचने पर दोनों परिवारों के रिश्तेदारों के औपचारिक रूप से गले मिलने की रस्म क्या कहलाती है?","options":["कुड़माई","ठाका","मिलनी","मुकलावा"],"explanation":"बारात के स्वागत के समय दोनों पक्षों के रिश्तेदार एक-दूसरे का अभिवादन करते हैं। इसे मिलनी कहते हैं।"},
+    {"stem":"ਬਰਾਤ ਦੇ ਪਹੁੰਚਣ ’ਤੇ ਦੋਹਾਂ ਪਰਿਵਾਰਾਂ ਦੇ ਰਿਸ਼ਤੇਦਾਰਾਂ ਦੇ ਰਸਮੀ ਤੌਰ ’ਤੇ ਗਲ ਮਿਲਣ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?","options":["ਕੁੜਮਾਈ","ਠਾਕਾ","ਮਿਲਣੀ","ਮੁਕਲਾਵਾ"],"explanation":"ਬਰਾਤ ਦੇ ਸੁਆਗਤ ਵੇਲੇ ਦੋਹਾਂ ਧਿਰਾਂ ਦੇ ਰਿਸ਼ਤੇਦਾਰ ਇੱਕ ਦੂਜੇ ਨੂੰ ਮਿਲਦੇ ਹਨ। ਇਸ ਰਸਮ ਨੂੰ ਮਿਲਣੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A9%B1%E0%A8%A4%E0%A8%B2
+  G("PGK-001-GAP-089","weddingCustoms","Hard",0,
+    {"stem":"At traditional weddings in Malwa, what did pattal bannhna mean?","options":["Playfully stopping the wedding party from eating through song","Making leaf plates for the wedding guests","Tying up parcels of sweets at the farewell","Asking the groom to recite a verse"],"explanation":"Women sang to place a playful ban on eating. A guest from the groom’s party lifted it by replying in verse."},
+    {"stem":"मालवा के पारंपरिक विवाहों में ‘पत्तल बाँधने’ का क्या अर्थ था?","options":["गीत गाकर बारातियों को भोजन करने से रोकना","बारातियों के लिए पत्तों की थालियाँ बनाना","विदाई पर मिठाई की पोटलियाँ बाँधना","दूल्हे से छंद सुनाने को कहना"],"explanation":"महिलाएँ गीत गाकर पत्तल बाँधती थीं। फिर कोई बाराती गीत में ही उत्तर देकर पत्तल छुड़ाता था।"},
+    {"stem":"ਮਾਲਵੇ ਦੇ ਰਵਾਇਤੀ ਵਿਆਹਾਂ ਵਿੱਚ ‘ਪੱਤਲ ਬੰਨ੍ਹਣ’ ਤੋਂ ਕੀ ਭਾਵ ਸੀ?","options":["ਗੀਤਾਂ ਰਾਹੀਂ ਬਰਾਤੀਆਂ ਨੂੰ ਰੋਟੀ ਖਾਣ ਤੋਂ ਰੋਕਣਾ","ਬਰਾਤੀਆਂ ਲਈ ਪੱਤਿਆਂ ਦੀਆਂ ਥਾਲੀਆਂ ਬਣਾਉਣਾ","ਵਿਦਾਈ ਵੇਲੇ ਮਠਿਆਈ ਦੀਆਂ ਪੋਟਲੀਆਂ ਬੰਨ੍ਹਣਾ","ਲਾੜੇ ਨੂੰ ਛੰਦ ਸੁਣਾਉਣ ਲਈ ਕਹਿਣਾ"],"explanation":"ਔਰਤਾਂ ਗੀਤਾਂ ਰਾਹੀਂ ਪੱਤਲ ਬੰਨ੍ਹਦੀਆਂ ਸਨ। ਫਿਰ ਕੋਈ ਜਨੇਤੀ ਗੀਤ ਵਿੱਚ ਹੀ ਜਵਾਬ ਦੇ ਕੇ ਪੱਤਲ ਛੁਡਾਉਂਦਾ ਸੀ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%B5%E0%A8%B0%E0%A9%80
+  G("PGK-001-GAP-090","weddingCustoms","Medium",3,
+    {"stem":"What are the clothes and jewellery given to the bride by the groom’s family called?","options":["Nanki chhakk","Chhuchhak","Vaag pharai","Vari"],"explanation":"Vari consists of gifts that the groom’s family brings for the bride, including clothes and jewellery."},
+    {"stem":"दूल्हे के परिवार की ओर से दुल्हन को दिए गए कपड़े और गहने क्या कहलाते हैं?","options":["नानकी छक्क","छूछक","वाग फड़ाई","वरी"],"explanation":"वरी दूल्हे के घर से दुल्हन के लिए आती है। इसमें कपड़े और गहने शामिल होते हैं।"},
+    {"stem":"ਲਾੜੇ ਦੇ ਪਰਿਵਾਰ ਵੱਲੋਂ ਲਾੜੀ ਨੂੰ ਦਿੱਤੇ ਕੱਪੜਿਆਂ ਅਤੇ ਗਹਿਣਿਆਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?","options":["ਨਾਨਕੀ ਛੱਕ","ਛੂਛਕ","ਵਾਗ ਫੜਾਈ","ਵਰੀ"],"explanation":"ਵਰੀ ਮੁੰਡੇ ਵਾਲਿਆਂ ਵੱਲੋਂ ਵਹੁਟੀ ਲਈ ਲਿਆਂਦੀ ਜਾਂਦੀ ਹੈ। ਇਸ ਵਿੱਚ ਕੱਪੜੇ ਤੇ ਗਹਿਣੇ ਸ਼ਾਮਲ ਹੁੰਦੇ ਹਨ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%96%E0%A9%B1%E0%A8%9F
+  G("PGK-001-GAP-091","weddingCustoms","Hard",1,
+    {"stem":"What was displayed during the older Punjabi wedding custom of khatt vikhaun?","options":["The trappings of the groom’s mare","Items the bride received from her parents","Garlands brought for the milni","The groom’s outfit from his maternal uncle"],"explanation":"The bride’s family laid out the items they had given their daughter for relatives and wedding guests to see."},
+    {"stem":"पुराने पंजाबी विवाहों में ‘खट्ट विखाउण’ की रस्म में क्या दिखाया जाता था?","options":["दूल्हे की घोड़ी का साज","माता-पिता की ओर से बेटी को दी गई वस्तुएँ","मिलनी के लिए लाई गई मालाएँ","मामा की ओर से दूल्हे को दी गई पोशाक"],"explanation":"इस रस्म में माता-पिता की ओर से बेटी को दिया गया सामान रिश्तेदारों और बारातियों के सामने रखा जाता था।"},
+    {"stem":"ਪੁਰਾਣੇ ਪੰਜਾਬੀ ਵਿਆਹਾਂ ਵਿੱਚ ‘ਖੱਟ ਵਿਖਾਉਣ’ ਵੇਲੇ ਕਿਹੜੀਆਂ ਵਸਤਾਂ ਵਿਖਾਈਆਂ ਜਾਂਦੀਆਂ ਸਨ?","options":["ਲਾੜੇ ਦੀ ਘੋੜੀ ਦਾ ਸਾਜ਼","ਮਾਪਿਆਂ ਵੱਲੋਂ ਧੀ ਨੂੰ ਦਿੱਤੀਆਂ ਵਸਤਾਂ","ਮਿਲਣੀ ਲਈ ਲਿਆਂਦੇ ਹਾਰ","ਲਾੜੇ ਨੂੰ ਮਾਮੇ ਵੱਲੋਂ ਦਿੱਤੀ ਪੁਸ਼ਾਕ"],"explanation":"ਖੱਟ ਵਿਖਾਉਣ ਦੀ ਰਸਮ ਵੇਲੇ ਮਾਪਿਆਂ ਵੱਲੋਂ ਧੀ ਨੂੰ ਦਿੱਤਾ ਸਾਮਾਨ ਰਿਸ਼ਤੇਦਾਰਾਂ ਤੇ ਬਰਾਤੀਆਂ ਅੱਗੇ ਰੱਖਿਆ ਜਾਂਦਾ ਸੀ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%B5%E0%A8%BF%E0%A8%86%E0%A8%B9
+  G("PGK-001-GAP-092","weddingCustoms","Medium",0,
+    {"stem":"At a Punjabi wedding, whom did the young women traditionally tease by asking for a verse called a chhand?","options":["The groom","The groom’s attendant","The matchmaker","The groom’s maternal uncle"],"explanation":"The young women asked the groom to recite a chhand and exchanged jokes about his reply."},
+    {"stem":"पंजाबी विवाह में लड़कियाँ परंपरागत रूप से किसे ‘छंद सुनाओ’ कहकर छेड़ती थीं?","options":["दूल्हे को","सरबाले को","बिचौलिए को","दूल्हे के मामा को"],"explanation":"लड़कियाँ दूल्हे से छंद सुनाने को कहती थीं और उसके उत्तर पर हँसी-मज़ाक करती थीं।"},
+    {"stem":"ਵਿਆਹ ਵੇਲੇ ਕੁੜੀਆਂ ‘ਛੰਦ ਸੁਣਾਓ’ ਕਹਿ ਕੇ ਰਵਾਇਤੀ ਤੌਰ ’ਤੇ ਕਿਸ ਨੂੰ ਛੇੜਦੀਆਂ ਸਨ?","options":["ਲਾੜੇ ਨੂੰ","ਸਰਬਾਲੇ ਨੂੰ","ਵਿਚੋਲੇ ਨੂੰ","ਲਾੜੇ ਦੇ ਮਾਮੇ ਨੂੰ"],"explanation":"ਕੁੜੀਆਂ ਲਾੜੇ ਨੂੰ ਛੰਦ ਸੁਣਾਉਣ ਲਈ ਕਹਿੰਦੀਆਂ ਸਨ ਤੇ ਉਸ ਦੇ ਜਵਾਬ ’ਤੇ ਹਾਸਾ-ਠੱਠਾ ਕਰਦੀਆਂ ਸਨ।"}),
+  // https://sgpc.net/storage/2025/06/Sikh-Rehat-Maryada-English-n.pdf#page=44
+  G("PGK-001-GAP-093","weddingCustoms","Hard",2,
+    {"stem":"Which pair correctly identifies the composer and the raga of the Lavan recited at Anand Karaj?","options":["Guru Amar Das — Raga Suhi","Guru Ram Das — Raga Asa","Guru Ram Das — Raga Suhi","Guru Arjan — Raga Asa"],"explanation":"Guru Ram Das, the fourth Sikh Guru, composed the Lavan. They appear under Raga Suhi in Sri Guru Granth Sahib."},
+    {"stem":"आनंद कारज में पढ़ी जाने वाली लावाँ के रचयिता और राग का सही मेल कौन-सा है?","options":["गुरु अमरदास जी — राग सूही","गुरु रामदास जी — राग आसा","गुरु रामदास जी — राग सूही","गुरु अर्जन देव जी — राग आसा"],"explanation":"लावाँ की रचना चौथे गुरु, गुरु रामदास जी ने की। यह बाणी श्री गुरु ग्रंथ साहिब जी में राग सूही के अंतर्गत दर्ज है।"},
+    {"stem":"ਅਨੰਦ ਕਾਰਜ ਵੇਲੇ ਪੜ੍ਹੀਆਂ ਜਾਂਦੀਆਂ ਲਾਵਾਂ ਦੇ ਰਚਨਹਾਰ ਅਤੇ ਰਾਗ ਦਾ ਸਹੀ ਜੋੜਾ ਕਿਹੜਾ ਹੈ?","options":["ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ — ਰਾਗ ਸੂਹੀ","ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ — ਰਾਗ ਆਸਾ","ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ — ਰਾਗ ਸੂਹੀ","ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ — ਰਾਗ ਆਸਾ"],"explanation":"ਲਾਵਾਂ ਦੀ ਰਚਨਾ ਚੌਥੇ ਪਾਤਸ਼ਾਹ ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ ਨੇ ਕੀਤੀ। ਇਹ ਬਾਣੀ ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਵਿੱਚ ਰਾਗ ਸੂਹੀ ਅਧੀਨ ਦਰਜ ਹੈ।"}),
+  // https://sgpc.net/storage/2025/06/Sikh-Rehat-Maryada-English-n.pdf#page=44
+  G("PGK-001-GAP-094","weddingCustoms","Easy",1,
+    {"stem":"Under the Sikh Rehat Maryada, how many times does the couple walk around Sri Guru Granth Sahib during Anand Karaj?","options":["Three","Four","Five","Seven"],"explanation":"The couple makes one circuit for each of the four stanzas of the Lavan."},
+    {"stem":"सिख रहित मर्यादा के अनुसार आनंद कारज में वर और वधू श्री गुरु ग्रंथ साहिब जी की कितनी परिक्रमाएँ करते हैं?","options":["तीन","चार","पाँच","सात"],"explanation":"हर लाव के साथ एक परिक्रमा की जाती है। चार लावाँ के लिए कुल चार परिक्रमाएँ होती हैं।"},
+    {"stem":"ਸਿੱਖ ਰਹਿਤ ਮਰਯਾਦਾ ਅਨੁਸਾਰ ਅਨੰਦ ਕਾਰਜ ਵੇਲੇ ਲਾੜਾ ਤੇ ਲਾੜੀ ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਦੀਆਂ ਕਿੰਨੀਆਂ ਪਰਿਕਰਮਾਵਾਂ ਕਰਦੇ ਹਨ?","options":["ਤਿੰਨ","ਚਾਰ","ਪੰਜ","ਸੱਤ"],"explanation":"ਹਰ ਲਾਵ ਨਾਲ ਇੱਕ ਪਰਿਕਰਮਾ ਕੀਤੀ ਜਾਂਦੀ ਹੈ। ਚਾਰ ਲਾਵਾਂ ਹੋਣ ਕਰਕੇ ਕੁੱਲ ਚਾਰ ਪਰਿਕਰਮਾਵਾਂ ਹੁੰਦੀਆਂ ਹਨ।"}),
+  // https://sgpc.net/storage/2025/06/Sikh-Rehat-Maryada-English-n.pdf#page=44
+  G("PGK-001-GAP-095","weddingCustoms","Hard",3,
+    {"stem":"Under the Sikh Rehat Maryada, who places one end of the groom’s sash in the bride’s hand during Anand Karaj?","options":["The groom’s father or a principal relative of his","The musician leading the kirtan","The groom’s attendant","The bride’s father or a principal relative of hers"],"explanation":"Before the Lavan are recited, the bride’s father or a principal relative helps her take hold of the end of the groom’s sash."},
+    {"stem":"सिख रहित मर्यादा के अनुसार आनंद कारज में दुल्हन को दूल्हे का पल्ला कौन पकड़ाता है?","options":["दूल्हे के पिता या उसके कोई प्रमुख रिश्तेदार","कीर्तन करने वाले रागी","दूल्हे के सरबाले","दुल्हन के पिता या उसके कोई प्रमुख रिश्तेदार"],"explanation":"लावाँ का पाठ शुरू होने से पहले दुल्हन के पिता या उसके कोई प्रमुख रिश्तेदार उसे दूल्हे के पल्ले का एक सिरा पकड़ाते हैं।"},
+    {"stem":"ਸਿੱਖ ਰਹਿਤ ਮਰਯਾਦਾ ਅਨੁਸਾਰ ਅਨੰਦ ਕਾਰਜ ਵੇਲੇ ਲਾੜੇ ਦਾ ਪੱਲਾ ਲਾੜੀ ਨੂੰ ਕੌਣ ਫੜਾਉਂਦਾ ਹੈ?","options":["ਲਾੜੇ ਦਾ ਪਿਤਾ ਜਾਂ ਉਸ ਦਾ ਕੋਈ ਮੁੱਖ ਰਿਸ਼ਤੇਦਾਰ","ਕੀਰਤਨ ਕਰਨ ਵਾਲਾ ਰਾਗੀ","ਲਾੜੇ ਦਾ ਸਰਬਾਲਾ","ਲਾੜੀ ਦਾ ਪਿਤਾ ਜਾਂ ਉਸ ਦਾ ਕੋਈ ਮੁੱਖ ਰਿਸ਼ਤੇਦਾਰ"],"explanation":"ਲਾਵਾਂ ਦਾ ਪਾਠ ਸ਼ੁਰੂ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਲਾੜੀ ਦਾ ਪਿਤਾ ਜਾਂ ਉਸ ਦਾ ਕੋਈ ਮੁੱਖ ਰਿਸ਼ਤੇਦਾਰ ਲਾੜੇ ਦੇ ਪੱਲੇ ਦਾ ਇੱਕ ਸਿਰਾ ਲਾੜੀ ਨੂੰ ਫੜਾਉਂਦਾ ਹੈ।"}),
+  // https://punjabi.com/dictionary/wordmeaning?script=roman&search=%E0%A8%AE%E0%A9%81%E0%A8%95%E0%A8%B2%E0%A8%BE%E0%A8%B5%E0%A8%BE
+  G("PGK-001-GAP-096","weddingCustoms","Medium",3,
+    {"stem":"Which Punjabi term described the historical custom of a bride moving to her in-laws’ home long after the wedding?","options":["Milni","Kurmai","Thaka","Muklawa"],"explanation":"Girls married at a young age sometimes continued living with their parents. The later ceremony marking the move to the marital home was called muklawa."},
+    {"stem":"पुराने समय में विवाह के काफ़ी समय बाद बेटी को ससुराल भेजने की रस्म को पंजाबी में क्या कहते थे?","options":["मिलनी","कुड़माई","ठाका","मुकलावा"],"explanation":"कम उम्र में विवाह होने पर लड़की कई बार मायके में ही रहती थी। बाद में उसे ससुराल भेजने की रस्म मुकलावा कहलाती थी।"},
+    {"stem":"ਪਹਿਲਾਂ ਜਦੋਂ ਵਿਆਹ ਤੋਂ ਕਾਫ਼ੀ ਸਮਾਂ ਬਾਅਦ ਧੀ ਨੂੰ ਸਹੁਰੇ ਘਰ ਤੋਰਿਆ ਜਾਂਦਾ ਸੀ ਤਾਂ ਇਸ ਰਸਮ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਸਨ?","options":["ਮਿਲਣੀ","ਕੁੜਮਾਈ","ਠਾਕਾ","ਮੁਕਲਾਵਾ"],"explanation":"ਛੋਟੀ ਉਮਰ ਵਿੱਚ ਵਿਆਹ ਹੋਣ ਕਾਰਨ ਕਈ ਵਾਰ ਕੁੜੀ ਪੇਕੇ ਹੀ ਰਹਿੰਦੀ ਸੀ। ਬਾਅਦ ਵਿੱਚ ਉਸ ਨੂੰ ਸਹੁਰੇ ਘਰ ਤੋਰਨ ਦੀ ਰਸਮ ਮੁਕਲਾਵਾ ਅਖਵਾਉਂਦੀ ਸੀ।"}),
 ]);
 
 export function generatePgkSyllabusGapReviewV1(locale: PgkGapLocaleV1): readonly PgkGapQuestionV1[] {
