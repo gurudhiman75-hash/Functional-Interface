@@ -1,10 +1,10 @@
 # PGK-001 Syllabus Gap Extension V1
 
-Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 427 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
+Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 467 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
 
 How they are drawn: for a chapter-wide or CP-level request, each slot is filled from the extension pool with probability equal to its share of the pool, and the core selection for a given seed is unchanged. A question-line (QL) selector stays core-only. Gap questions belong to real checkpoints (Adi Granth CP-012, Sufi CP-022, water CP-004, dialects CP-021, movements CP-017, press CP-022, Gurus CP-012, Banda Singh CP-013, treaties CP-016, patronage CP-015, crops CP-008, frontier history CP-017, memorials CP-026, crafts CP-023, wetlands CP-007, energy CP-009, eighteenth-century Sikh history CP-014, literature CP-022, life events, social customs and mixed review CP-023, festivals and fairs CP-024, Bhakti CP-011, Sikh teachings CP-012), so CP selectors include them. The legacy `PGK-001-MTF-V1` id is still accepted for generation but is no longer listed.
 
-Package: 427 multiple-choice concepts x 3 locales (en, hi, pa) = 1,281 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
+Package: 467 multiple-choice concepts x 3 locales (en, hi, pa) = 1,401 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
 
 ## Why
 
@@ -122,7 +122,7 @@ CP-013 covers 315–319, 342–343, 355 and 362–363. CP-022 covers 364–367. 
 
 ## GAP-368 through GAP-427
 
-Six questions per Guru, in chronological order, all in CP-012. This brings the chapter to 1,543 concepts per language (1,092 core, 24 matching and 427 gap questions).
+Six questions per Guru, in chronological order, all in CP-012. This brought the chapter to 1,543 concepts per language (1,092 core, 24 matching and 427 gap questions).
 
 | Guru | GAP IDs |
 |---|---|
@@ -136,3 +136,21 @@ Six questions per Guru, in chronological order, all in CP-012. This brings the c
 | Har Krishan | 410–415 |
 | Tegh Bahadur | 416–421 |
 | Gobind Singh | 422–427 |
+
+## GAP-428 through GAP-467
+
+These 40 CP-012 questions follow events in Guru Gobind Singh’s life. The chapter now has 1,583 concepts per language (1,092 core, 24 matching, 467 gap). Each question has a source above its entry. Group future additions by distinct events and tested facts. Check other topics for overlap before drafting.
+
+| IDs | Subject |
+|---|---|
+| 428–429 | Poetry at court |
+| 430–433 | Bhangani and Nadaun |
+| 434–436 | Anandpur forts |
+| 437–443 | Initiation and the five Kakkars |
+| 444–447 | Evacuation and separation |
+| 448–451 | Chamkaur |
+| 452–454 | Machhiwara and the onward journey |
+| 455–458 | Sirhind |
+| 459–461 | Zafarnama and Khidrana |
+| 462–463 | Talwandi Sabo |
+| 464–467 | Nanded and Hazur Sahib |

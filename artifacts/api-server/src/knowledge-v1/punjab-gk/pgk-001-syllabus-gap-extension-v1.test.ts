@@ -7,8 +7,8 @@ import {
 const locales = ["en", "hi", "pa"] as const;
 const all = locales.map((l) => generatePgkSyllabusGapReviewV1(l));
 
-assert.equal(PGK_001_SYLLABUS_GAP_CONCEPTS_V1.length, 427);
-for (const rows of all) assert.equal(rows.length, 427);
+assert.equal(PGK_001_SYLLABUS_GAP_CONCEPTS_V1.length, 467);
+for (const rows of all) assert.equal(rows.length, 467);
 
 const ids = new Set<string>();
 for (const rows of all) {
@@ -117,8 +117,23 @@ for (const rows of all) {
   assert.deepEqual(positions, [15, 15, 15, 15]);
 }
 
+// Guru Gobind Singh event coverage.
+for (const rows of all) {
+  const batch = rows.slice(427, 467);
+  assert.equal(batch.length, 40);
+  const positions = [0, 0, 0, 0];
+  for (const [i, q] of batch.entries()) {
+    assert.equal(q.questionId, "PGK-001-GAP-" + (428 + i) + "-" + q.locale.toUpperCase());
+    assert.equal(q.cpId, "PGK-001-CP-012");
+    assert.equal(q.topic, "gurus");
+    assert.equal(rows.filter(row => row.stem === q.stem).length, 1);
+    positions[q.correctIndex]++;
+  }
+  assert.deepEqual(positions, [10, 10, 10, 10]);
+}
+
 // Cross-locale parity.
-for (let i = 0; i < 427; i += 1) {
+for (let i = 0; i < 467; i += 1) {
   const [e, h, p] = [all[0][i], all[1][i], all[2][i]];
   assert.equal(h.correctIndex, e.correctIndex);
   assert.equal(p.correctIndex, e.correctIndex);
@@ -134,4 +149,4 @@ const pos = [0, 0, 0, 0];
 for (const q of all[0]) pos[q.correctIndex] += 1;
 assert.ok(Math.max(...pos) - Math.min(...pos) <= 1, `answer position skew ${pos.join(",")}`);
 
-console.log("PGK-001 syllabus gap extension: 427 concepts x 3 locales OK", pos.join(","));
+console.log("PGK-001 syllabus gap extension: 467 concepts x 3 locales OK", pos.join(","));
