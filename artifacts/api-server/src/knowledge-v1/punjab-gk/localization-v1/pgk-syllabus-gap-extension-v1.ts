@@ -1,6 +1,6 @@
 export type PgkGapLocaleV1 = "en" | "hi" | "pa";
 export type PgkGapDifficultyV1 = "Easy" | "Medium" | "Hard";
-export type PgkGapTopicV1 = "granth" | "sufi" | "water" | "dialect" | "movements" | "press" | "gurus" | "banda" | "treaties" | "patronage" | "sikhEmpire" | "angloSikhWars" | "britishPunjab" | "partition" | "pepsu" | "chandigarh" | "punjabiSuba" | "reorganisation" | "postIndependence" | "crops" | "frontier" | "memorials" | "crafts" | "wetlands" | "energy" | "sikhHistory" | "literature" | "birthCustoms" | "weddingCustoms" | "mourning" | "festivals" | "regionalFairs" | "socialCustoms" | "customsReview" | "bhakti" | "sikhTeachings" | "udasis" | "gurbani" | "sikhInstitutions";
+export type PgkGapTopicV1 = "granth" | "sufi" | "water" | "dialect" | "movements" | "press" | "gurus" | "banda" | "treaties" | "patronage" | "sikhEmpire" | "angloSikhWars" | "britishPunjab" | "partition" | "chiefMinisters" | "governors" | "politicalHistory" | "districtHistory" | "greenRevolution" | "pepsu" | "chandigarh" | "punjabiSuba" | "reorganisation" | "postIndependence" | "crops" | "frontier" | "memorials" | "crafts" | "wetlands" | "energy" | "sikhHistory" | "literature" | "birthCustoms" | "weddingCustoms" | "mourning" | "festivals" | "regionalFairs" | "socialCustoms" | "customsReview" | "bhakti" | "sikhTeachings" | "udasis" | "gurbani" | "sikhInstitutions";
 
 type GapLocalizedV1 = Readonly<{ stem: string; options: readonly [string, string, string, string]; explanation: string }>;
 
@@ -55,6 +55,11 @@ export const PGK_001_SYLLABUS_GAP_CP_BY_TOPIC_V1 = Object.freeze({
   angloSikhWars: "PGK-001-CP-016",
   britishPunjab: "PGK-001-CP-017",
   partition: "PGK-001-CP-018",
+  chiefMinisters: "PGK-001-CP-019",
+  governors: "PGK-001-CP-019",
+  politicalHistory: "PGK-001-CP-018",
+  districtHistory: "PGK-001-CP-002",
+  greenRevolution: "PGK-001-CP-008",
   pepsu: "PGK-001-CP-018",
   chandigarh: "PGK-001-CP-018",
   punjabiSuba: "PGK-001-CP-018",
@@ -3458,6 +3463,246 @@ export const PGK_001_SYLLABUS_GAP_CONCEPTS_V1: readonly PgkGapConceptV1[] = Obje
     {"stem":"Which canal did the 1985 Punjab Accord say should be completed by August 1986?","options":["Bist Doab Canal","Sutlej–Yamuna Link","Sirhind Canal","Upper Bari Doab Canal"],"explanation":"The accord set 15 August 1986 as the target for the link canal. The date records the proposed deadline only."},
     {"stem":"1985 के पंजाब समझौते में कौन सी नहर अगस्त 1986 तक पूरी करने का लक्ष्य रखा गया था?","options":["बिस्त दोआब नहर","सतलुज–यमुना लिंक","सरहिंद नहर","अपर बारी दोआब नहर"],"explanation":"समझौते में लिंक नहर के लिए 15 अगस्त 1986 की समय सीमा रखी गई थी। यह काम पूरा होने की तारीख नहीं थी।"},
     {"stem":"1985 ਦੇ ਪੰਜਾਬ ਸਮਝੌਤੇ ਵਿੱਚ ਕਿਹੜੀ ਨਹਿਰ ਅਗਸਤ 1986 ਤੱਕ ਪੂਰੀ ਕਰਨ ਦਾ ਟੀਚਾ ਰੱਖਿਆ ਗਿਆ ਸੀ?","options":["ਬਿਸਤ ਦੁਆਬ ਨਹਿਰ","ਸਤਲੁਜ–ਯਮੁਨਾ ਲਿੰਕ","ਸਰਹਿੰਦ ਨਹਿਰ","ਅੱਪਰ ਬਾਰੀ ਦੁਆਬ ਨਹਿਰ"],"explanation":"ਸਮਝੌਤੇ ਵਿੱਚ ਲਿੰਕ ਨਹਿਰ ਲਈ 15 ਅਗਸਤ 1986 ਦੀ ਮਿਆਦ ਰੱਖੀ ਗਈ ਸੀ। ਇਹ ਕੰਮ ਮੁਕੰਮਲ ਹੋਣ ਦੀ ਤਾਰੀਖ਼ ਨਹੀਂ ਸੀ।"}),
+  // https://cms.neva.gov.in/NeVA/PB/FileStructures/Notices/abe54cbd-3d10-408a-bf29-121d8913c189.pdf#page=9
+  G("PGK-001-GAP-680","chiefMinisters","Easy",1,
+    {"stem":"Who became the first Chief Minister of East Punjab after Partition?","options":["Ram Kishan","Gopi Chand Bhargava","Partap Singh Kairon","Bhim Sen Sachar"],"explanation":"Bhargava took office on 15 August 1947 and served until April 1949."},
+    {"stem":"बँटवारे के बाद पूर्वी पंजाब के पहले मुख्यमंत्री कौन बने?","options":["राम किशन","गोपी चंद भार्गव","प्रताप सिंह कैरों","भीम सेन सच्चर"],"explanation":"भार्गव ने 15 अगस्त 1947 को पद सँभाला और अप्रैल 1949 तक मुख्यमंत्री रहे।"},
+    {"stem":"ਵੰਡ ਮਗਰੋਂ ਪੂਰਬੀ ਪੰਜਾਬ ਦੇ ਪਹਿਲੇ ਮੁੱਖ ਮੰਤਰੀ ਕੌਣ ਬਣੇ?","options":["ਰਾਮ ਕਿਸ਼ਨ","ਗੋਪੀ ਚੰਦ ਭਾਰਗਵ","ਪ੍ਰਤਾਪ ਸਿੰਘ ਕੈਰੋਂ","ਭੀਮ ਸੈਨ ਸੱਚਰ"],"explanation":"ਭਾਰਗਵ ਨੇ 15 ਅਗਸਤ 1947 ਨੂੰ ਅਹੁਦਾ ਸੰਭਾਲਿਆ ਤੇ ਅਪਰੈਲ 1949 ਤੱਕ ਮੁੱਖ ਮੰਤਰੀ ਰਹੇ।"}),
+  // https://indianexpress.com/article/political-pulse/punjab-assembly-elections-a-short-political-history-of-punjab-7716790/
+  G("PGK-001-GAP-681","chiefMinisters","Medium",3,
+    {"stem":"Who headed the Punjab government after the first Assembly elections of 1952?","options":["Partap Singh Kairon","Ram Kishan","Gopi Chand Bhargava","Bhim Sen Sachar"],"explanation":"Congress won the election and Sachar returned for a second term."},
+    {"stem":"1952 के पहले विधानसभा चुनाव के बाद पंजाब की सरकार किसने सँभाली?","options":["प्रताप सिंह कैरों","राम किशन","गोपी चंद भार्गव","भीम सेन सच्चर"],"explanation":"कांग्रेस की जीत के बाद सच्चर दूसरी बार मुख्यमंत्री बने।"},
+    {"stem":"1952 ਦੀਆਂ ਪਹਿਲੀਆਂ ਵਿਧਾਨ ਸਭਾ ਚੋਣਾਂ ਮਗਰੋਂ ਪੰਜਾਬ ਦੀ ਸਰਕਾਰ ਕਿਸ ਨੇ ਸੰਭਾਲੀ?","options":["ਪ੍ਰਤਾਪ ਸਿੰਘ ਕੈਰੋਂ","ਰਾਮ ਕਿਸ਼ਨ","ਗੋਪੀ ਚੰਦ ਭਾਰਗਵ","ਭੀਮ ਸੈਨ ਸੱਚਰ"],"explanation":"ਕਾਂਗਰਸ ਦੀ ਜਿੱਤ ਮਗਰੋਂ ਸੱਚਰ ਦੂਜੀ ਵਾਰ ਮੁੱਖ ਮੰਤਰੀ ਬਣੇ।"}),
+  // https://cms.neva.gov.in/NeVA/PB/FileStructures/Notices/abe54cbd-3d10-408a-bf29-121d8913c189.pdf#page=9
+  G("PGK-001-GAP-682","chiefMinisters","Medium",2,
+    {"stem":"Who was Punjab’s Chief Minister when PEPSU merged with the state in November 1956?","options":["Ram Kishan","Bhim Sen Sachar","Partap Singh Kairon","Gopi Chand Bhargava"],"explanation":"Kairon succeeded Sachar in January 1956 and remained in office until June 1964."},
+    {"stem":"नवंबर 1956 में पेप्सू के पंजाब में विलय के समय मुख्यमंत्री कौन थे?","options":["राम किशन","भीम सेन सच्चर","प्रताप सिंह कैरों","गोपी चंद भार्गव"],"explanation":"जनवरी 1956 में सच्चर की जगह कैरों मुख्यमंत्री बने और जून 1964 तक पद पर रहे।"},
+    {"stem":"ਨਵੰਬਰ 1956 ਵਿੱਚ ਪੈਪਸੂ ਦੇ ਪੰਜਾਬ ਨਾਲ ਰਲੇਵੇਂ ਵੇਲੇ ਮੁੱਖ ਮੰਤਰੀ ਕੌਣ ਸਨ?","options":["ਰਾਮ ਕਿਸ਼ਨ","ਭੀਮ ਸੈਨ ਸੱਚਰ","ਪ੍ਰਤਾਪ ਸਿੰਘ ਕੈਰੋਂ","ਗੋਪੀ ਚੰਦ ਭਾਰਗਵ"],"explanation":"ਜਨਵਰੀ 1956 ਵਿੱਚ ਸੱਚਰ ਦੀ ਥਾਂ ਕੈਰੋਂ ਮੁੱਖ ਮੰਤਰੀ ਬਣੇ ਤੇ ਜੂਨ 1964 ਤੱਕ ਅਹੁਦੇ ’ਤੇ ਰਹੇ।"}),
+  // https://cms.neva.gov.in/NeVA/PB/FileStructures/Notices/abe54cbd-3d10-408a-bf29-121d8913c189.pdf#page=9
+  G("PGK-001-GAP-683","chiefMinisters","Hard",3,
+    {"stem":"When was President’s Rule first imposed in Punjab after Independence?","options":["1966","1956","1949","1951"],"explanation":"It began in June 1951 after Bhargava’s second term and ended in April 1952."},
+    {"stem":"आज़ादी के बाद पंजाब में पहली बार राष्ट्रपति शासन किस वर्ष लगा?","options":["1966","1956","1949","1951"],"explanation":"भार्गव के दूसरे कार्यकाल के बाद जून 1951 में राष्ट्रपति शासन लगा। यह अप्रैल 1952 में समाप्त हुआ।"},
+    {"stem":"ਆਜ਼ਾਦੀ ਤੋਂ ਬਾਅਦ ਪੰਜਾਬ ਵਿੱਚ ਪਹਿਲੀ ਵਾਰ ਰਾਸ਼ਟਰਪਤੀ ਰਾਜ ਕਿਹੜੇ ਸਾਲ ਲੱਗਿਆ?","options":["1966","1956","1949","1951"],"explanation":"ਭਾਰਗਵ ਦੀ ਦੂਜੀ ਪਾਰੀ ਮਗਰੋਂ ਜੂਨ 1951 ਵਿੱਚ ਰਾਸ਼ਟਰਪਤੀ ਰਾਜ ਲੱਗਿਆ। ਇਹ ਅਪਰੈਲ 1952 ਵਿੱਚ ਖ਼ਤਮ ਹੋਇਆ।"}),
+  // https://cms.neva.gov.in/NeVA/PB/FileStructures/Notices/abe54cbd-3d10-408a-bf29-121d8913c189.pdf#page=9
+  G("PGK-001-GAP-684","chiefMinisters","Hard",1,
+    {"stem":"Whose term as Chief Minister ended when President’s Rule began in Punjab in July 1966?","options":["Bhim Sen Sachar","Ram Kishan","Partap Singh Kairon","Gopi Chand Bhargava"],"explanation":"Ram Kishan left office in July. Central rule continued until reorganisation in November."},
+    {"stem":"जुलाई 1966 में पंजाब में राष्ट्रपति शासन लगने से किस मुख्यमंत्री का कार्यकाल समाप्त हुआ?","options":["भीम सेन सच्चर","राम किशन","प्रताप सिंह कैरों","गोपी चंद भार्गव"],"explanation":"राम किशन ने जुलाई में पद छोड़ा। नवंबर में पुनर्गठन तक राष्ट्रपति शासन रहा।"},
+    {"stem":"ਜੁਲਾਈ 1966 ਵਿੱਚ ਪੰਜਾਬ ’ਚ ਰਾਸ਼ਟਰਪਤੀ ਰਾਜ ਲੱਗਣ ਨਾਲ ਕਿਸ ਮੁੱਖ ਮੰਤਰੀ ਦਾ ਕਾਰਜਕਾਲ ਮੁੱਕਿਆ?","options":["ਭੀਮ ਸੈਨ ਸੱਚਰ","ਰਾਮ ਕਿਸ਼ਨ","ਪ੍ਰਤਾਪ ਸਿੰਘ ਕੈਰੋਂ","ਗੋਪੀ ਚੰਦ ਭਾਰਗਵ"],"explanation":"ਰਾਮ ਕਿਸ਼ਨ ਨੇ ਜੁਲਾਈ ਵਿੱਚ ਅਹੁਦਾ ਛੱਡਿਆ। ਨਵੰਬਰ ਵਿੱਚ ਪੁਨਰਗਠਨ ਤੱਕ ਰਾਸ਼ਟਰਪਤੀ ਰਾਜ ਰਿਹਾ।"}),
+  // https://cms.neva.gov.in/NeVA/PB/FileStructures/Notices/abe54cbd-3d10-408a-bf29-121d8913c189.pdf#page=9
+  G("PGK-001-GAP-685","chiefMinisters","Easy",2,
+    {"stem":"Who took oath as Chief Minister of reorganised Punjab on 1 November 1966?","options":["Parkash Singh Badal","Lachhman Singh Gill","Giani Gurmukh Singh Musafir","Gurnam Singh"],"explanation":"Musafir led the government until the change of ministry in March 1967."},
+    {"stem":"1 नवंबर 1966 को पुनर्गठित पंजाब के मुख्यमंत्री के रूप में किसने शपथ ली?","options":["प्रकाश सिंह बादल","लछमन सिंह गिल","ज्ञानी गुरमुख सिंह मुसाफिर","गुरनाम सिंह"],"explanation":"मुसाफिर मार्च 1967 में सरकार बदलने तक मुख्यमंत्री रहे।"},
+    {"stem":"1 ਨਵੰਬਰ 1966 ਨੂੰ ਪੁਨਰਗਠਿਤ ਪੰਜਾਬ ਦੇ ਮੁੱਖ ਮੰਤਰੀ ਵਜੋਂ ਕਿਸ ਨੇ ਸਹੁੰ ਚੁੱਕੀ?","options":["ਪ੍ਰਕਾਸ਼ ਸਿੰਘ ਬਾਦਲ","ਲਛਮਣ ਸਿੰਘ ਗਿੱਲ","ਗਿਆਨੀ ਗੁਰਮੁਖ ਸਿੰਘ ਮੁਸਾਫ਼ਿਰ","ਗੁਰਨਾਮ ਸਿੰਘ"],"explanation":"ਮੁਸਾਫ਼ਿਰ ਮਾਰਚ 1967 ਵਿੱਚ ਸਰਕਾਰ ਬਦਲਣ ਤੱਕ ਮੁੱਖ ਮੰਤਰੀ ਰਹੇ।"}),
+  // https://indianexpress.com/article/political-pulse/punjab-assembly-elections-a-short-political-history-of-punjab-7716790/
+  G("PGK-001-GAP-686","chiefMinisters","Medium",2,
+    {"stem":"Who headed Punjab’s first non-Congress coalition government in 1967?","options":["Lachhman Singh Gill","Giani Gurmukh Singh Musafir","Gurnam Singh","Parkash Singh Badal"],"explanation":"Gurnam Singh led the coalition until a split among Akali legislators in November."},
+    {"stem":"1967 में पंजाब की पहली गैर-कांग्रेसी गठबंधन सरकार का नेतृत्व किसने किया?","options":["लछमन सिंह गिल","ज्ञानी गुरमुख सिंह मुसाफिर","गुरनाम सिंह","प्रकाश सिंह बादल"],"explanation":"नवंबर में अकाली विधायकों में फूट पड़ने तक गुरनाम सिंह गठबंधन सरकार के मुखिया रहे।"},
+    {"stem":"1967 ਵਿੱਚ ਪੰਜਾਬ ਦੀ ਪਹਿਲੀ ਗ਼ੈਰ-ਕਾਂਗਰਸੀ ਗੱਠਜੋੜ ਸਰਕਾਰ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?","options":["ਲਛਮਣ ਸਿੰਘ ਗਿੱਲ","ਗਿਆਨੀ ਗੁਰਮੁਖ ਸਿੰਘ ਮੁਸਾਫ਼ਿਰ","ਗੁਰਨਾਮ ਸਿੰਘ","ਪ੍ਰਕਾਸ਼ ਸਿੰਘ ਬਾਦਲ"],"explanation":"ਨਵੰਬਰ ਵਿੱਚ ਅਕਾਲੀ ਵਿਧਾਇਕਾਂ ਵਿੱਚ ਫੁੱਟ ਪੈਣ ਤੱਕ ਗੁਰਨਾਮ ਸਿੰਘ ਗੱਠਜੋੜ ਸਰਕਾਰ ਦੇ ਮੁਖੀ ਰਹੇ।"}),
+  // https://indianexpress.com/article/political-pulse/punjab-assembly-elections-a-short-political-history-of-punjab-7716790/
+  G("PGK-001-GAP-687","chiefMinisters","Hard",3,
+    {"stem":"Who formed a government with outside support from Congress after the Akali split in 1967?","options":["Parkash Singh Badal","Gurnam Singh","Giani Gurmukh Singh Musafir","Lachhman Singh Gill"],"explanation":"Gill replaced Gurnam Singh. His ministry lasted about nine months."},
+    {"stem":"1967 में अकाली दल में फूट के बाद कांग्रेस के बाहरी समर्थन से किसने सरकार बनाई?","options":["प्रकाश सिंह बादल","गुरनाम सिंह","ज्ञानी गुरमुख सिंह मुसाफिर","लछमन सिंह गिल"],"explanation":"गुरनाम सिंह की जगह गिल मुख्यमंत्री बने। उनकी सरकार लगभग नौ महीने चली।"},
+    {"stem":"1967 ਵਿੱਚ ਅਕਾਲੀ ਦਲ ’ਚ ਫੁੱਟ ਮਗਰੋਂ ਕਾਂਗਰਸ ਦੀ ਬਾਹਰੋਂ ਹਮਾਇਤ ਨਾਲ ਕਿਸ ਨੇ ਸਰਕਾਰ ਬਣਾਈ?","options":["ਪ੍ਰਕਾਸ਼ ਸਿੰਘ ਬਾਦਲ","ਗੁਰਨਾਮ ਸਿੰਘ","ਗਿਆਨੀ ਗੁਰਮੁਖ ਸਿੰਘ ਮੁਸਾਫ਼ਿਰ","ਲਛਮਣ ਸਿੰਘ ਗਿੱਲ"],"explanation":"ਗੁਰਨਾਮ ਸਿੰਘ ਦੀ ਥਾਂ ਗਿੱਲ ਮੁੱਖ ਮੰਤਰੀ ਬਣੇ। ਉਨ੍ਹਾਂ ਦੀ ਸਰਕਾਰ ਲਗਭਗ ਨੌਂ ਮਹੀਨੇ ਚੱਲੀ।"}),
+  // https://indianexpress.com/article/political-pulse/punjab-assembly-elections-a-short-political-history-of-punjab-7716790/
+  G("PGK-001-GAP-688","chiefMinisters","Medium",1,
+    {"stem":"Which party joined the Akali Dal in government after Punjab’s 1969 midterm elections?","options":["Indian National Congress","Bharatiya Jana Sangh","Swatantra Party","Republican Party of India"],"explanation":"Gurnam Singh returned as the head of the Akali–Jana Sangh coalition."},
+    {"stem":"1969 के मध्यावधि चुनाव के बाद पंजाब में किस दल ने अकाली दल के साथ मिलकर सरकार बनाई?","options":["भारतीय राष्ट्रीय कांग्रेस","भारतीय जनसंघ","स्वतंत्र पार्टी","रिपब्लिकन पार्टी ऑफ़ इंडिया"],"explanation":"अकाली दल और जनसंघ की गठबंधन सरकार के मुखिया गुरनाम सिंह बने।"},
+    {"stem":"1969 ਦੀਆਂ ਮੱਧਕਾਲੀ ਚੋਣਾਂ ਮਗਰੋਂ ਪੰਜਾਬ ਵਿੱਚ ਕਿਸ ਪਾਰਟੀ ਨੇ ਅਕਾਲੀ ਦਲ ਨਾਲ ਮਿਲ ਕੇ ਸਰਕਾਰ ਬਣਾਈ?","options":["ਭਾਰਤੀ ਰਾਸ਼ਟਰੀ ਕਾਂਗਰਸ","ਭਾਰਤੀ ਜਨਸੰਘ","ਸੁਤੰਤਰ ਪਾਰਟੀ","ਰਿਪਬਲਿਕਨ ਪਾਰਟੀ ਆਫ਼ ਇੰਡੀਆ"],"explanation":"ਅਕਾਲੀ ਦਲ ਤੇ ਜਨਸੰਘ ਦੀ ਗੱਠਜੋੜ ਸਰਕਾਰ ਦੇ ਮੁਖੀ ਗੁਰਨਾਮ ਸਿੰਘ ਬਣੇ।"}),
+  // https://cms.neva.gov.in/NeVA/PB/FileStructures/Notices/abe54cbd-3d10-408a-bf29-121d8913c189.pdf#page=9
+  G("PGK-001-GAP-689","chiefMinisters","Medium",0,
+    {"stem":"In which year did Parkash Singh Badal first become Chief Minister of Punjab?","options":["1970","1977","1967","1969"],"explanation":"Badal took over from Gurnam Singh in March 1970. His second term began in 1977."},
+    {"stem":"प्रकाश सिंह बादल पहली बार किस वर्ष पंजाब के मुख्यमंत्री बने?","options":["1970","1977","1967","1969"],"explanation":"मार्च 1970 में बादल ने गुरनाम सिंह की जगह ली। उनका दूसरा कार्यकाल 1977 में शुरू हुआ।"},
+    {"stem":"ਪ੍ਰਕਾਸ਼ ਸਿੰਘ ਬਾਦਲ ਪਹਿਲੀ ਵਾਰ ਕਿਹੜੇ ਸਾਲ ਪੰਜਾਬ ਦੇ ਮੁੱਖ ਮੰਤਰੀ ਬਣੇ?","options":["1970","1977","1967","1969"],"explanation":"ਮਾਰਚ 1970 ਵਿੱਚ ਬਾਦਲ ਨੇ ਗੁਰਨਾਮ ਸਿੰਘ ਦੀ ਥਾਂ ਲਈ। ਉਨ੍ਹਾਂ ਦੀ ਦੂਜੀ ਪਾਰੀ 1977 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਈ।"}),
+  // https://www.presidentofindia.gov.in/former-president/giani-zail-singh
+  G("PGK-001-GAP-690","chiefMinisters","Easy",2,
+    {"stem":"Which former Punjab Chief Minister became India’s seventh President?","options":["Beant Singh","Surjit Singh Barnala","Giani Zail Singh","Darbara Singh"],"explanation":"Giani Zail Singh served as President from 1982 to 1987."},
+    {"stem":"पंजाब के कौन से पूर्व मुख्यमंत्री भारत के सातवें राष्ट्रपति बने?","options":["बेअंत सिंह","सुरजीत सिंह बरनाला","ज्ञानी ज़ैल सिंह","दरबारा सिंह"],"explanation":"ज्ञानी ज़ैल सिंह 1982 से 1987 तक भारत के राष्ट्रपति रहे।"},
+    {"stem":"ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸਾਬਕਾ ਮੁੱਖ ਮੰਤਰੀ ਭਾਰਤ ਦੇ ਸੱਤਵੇਂ ਰਾਸ਼ਟਰਪਤੀ ਬਣੇ?","options":["ਬੇਅੰਤ ਸਿੰਘ","ਸੁਰਜੀਤ ਸਿੰਘ ਬਰਨਾਲਾ","ਗਿਆਨੀ ਜ਼ੈਲ ਸਿੰਘ","ਦਰਬਾਰਾ ਸਿੰਘ"],"explanation":"ਗਿਆਨੀ ਜ਼ੈਲ ਸਿੰਘ 1982 ਤੋਂ 1987 ਤੱਕ ਭਾਰਤ ਦੇ ਰਾਸ਼ਟਰਪਤੀ ਰਹੇ।"}),
+  // https://cms.neva.gov.in/NeVA/PB/FileStructures/Notices/abe54cbd-3d10-408a-bf29-121d8913c189.pdf#page=9
+  G("PGK-001-GAP-691","chiefMinisters","Medium",0,
+    {"stem":"Which Chief Minister led Punjab from June 1980 until President’s Rule in October 1983?","options":["Darbara Singh","Surjit Singh Barnala","Beant Singh","Giani Zail Singh"],"explanation":"Darbara Singh headed the Congress government between these two dates."},
+    {"stem":"जून 1980 से अक्तूबर 1983 में राष्ट्रपति शासन लगने तक पंजाब के मुख्यमंत्री कौन थे?","options":["दरबारा सिंह","सुरजीत सिंह बरनाला","बेअंत सिंह","ज्ञानी ज़ैल सिंह"],"explanation":"इस दौरान पंजाब में दरबारा सिंह के नेतृत्व में कांग्रेस की सरकार थी।"},
+    {"stem":"ਜੂਨ 1980 ਤੋਂ ਅਕਤੂਬਰ 1983 ਵਿੱਚ ਰਾਸ਼ਟਰਪਤੀ ਰਾਜ ਲੱਗਣ ਤੱਕ ਪੰਜਾਬ ਦੇ ਮੁੱਖ ਮੰਤਰੀ ਕੌਣ ਸਨ?","options":["ਦਰਬਾਰਾ ਸਿੰਘ","ਸੁਰਜੀਤ ਸਿੰਘ ਬਰਨਾਲਾ","ਬੇਅੰਤ ਸਿੰਘ","ਗਿਆਨੀ ਜ਼ੈਲ ਸਿੰਘ"],"explanation":"ਇਸ ਸਮੇਂ ਪੰਜਾਬ ਵਿੱਚ ਦਰਬਾਰਾ ਸਿੰਘ ਦੀ ਅਗਵਾਈ ਹੇਠ ਕਾਂਗਰਸ ਦੀ ਸਰਕਾਰ ਸੀ।"}),
+  // https://punjabrajbhavan.gov.in/home/formerGovernors
+  G("PGK-001-GAP-692","governors","Easy",3,
+    {"stem":"Who was the first Governor of East Punjab after Independence?","options":["N. V. Gadgil","C. P. N. Singh","Dharam Vira","C. M. Trivedi"],"explanation":"Trivedi assumed office on 15 August 1947 and served until March 1953."},
+    {"stem":"आज़ादी के बाद पूर्वी पंजाब के पहले राज्यपाल कौन थे?","options":["एन. वी. गाडगिल","सी. पी. एन. सिंह","धर्मवीर","सी. एम. त्रिवेदी"],"explanation":"त्रिवेदी ने 15 अगस्त 1947 को पद सँभाला और मार्च 1953 तक राज्यपाल रहे।"},
+    {"stem":"ਆਜ਼ਾਦੀ ਮਗਰੋਂ ਪੂਰਬੀ ਪੰਜਾਬ ਦੇ ਪਹਿਲੇ ਰਾਜਪਾਲ ਕੌਣ ਸਨ?","options":["ਐੱਨ. ਵੀ. ਗਾਡਗਿਲ","ਸੀ. ਪੀ. ਐੱਨ. ਸਿੰਘ","ਧਰਮਵੀਰ","ਸੀ. ਐੱਮ. ਤ੍ਰਿਵੇਦੀ"],"explanation":"ਤ੍ਰਿਵੇਦੀ ਨੇ 15 ਅਗਸਤ 1947 ਨੂੰ ਅਹੁਦਾ ਸੰਭਾਲਿਆ ਤੇ ਮਾਰਚ 1953 ਤੱਕ ਰਾਜਪਾਲ ਰਹੇ।"}),
+  // https://punjabrajbhavan.gov.in/home/formerGovernors
+  G("PGK-001-GAP-693","governors","Hard",2,
+    {"stem":"Who was Governor when PEPSU merged with Punjab in 1956?","options":["Dharam Vira","N. V. Gadgil","C. P. N. Singh","C. M. Trivedi"],"explanation":"C. P. N. Singh’s tenure ran from March 1953 to September 1958."},
+    {"stem":"1956 में पेप्सू के पंजाब में विलय के समय राज्यपाल कौन थे?","options":["धर्मवीर","एन. वी. गाडगिल","सी. पी. एन. सिंह","सी. एम. त्रिवेदी"],"explanation":"सी. पी. एन. सिंह मार्च 1953 से सितंबर 1958 तक राज्यपाल रहे।"},
+    {"stem":"1956 ਵਿੱਚ ਪੈਪਸੂ ਦੇ ਪੰਜਾਬ ਨਾਲ ਰਲੇਵੇਂ ਵੇਲੇ ਰਾਜਪਾਲ ਕੌਣ ਸਨ?","options":["ਧਰਮਵੀਰ","ਐੱਨ. ਵੀ. ਗਾਡਗਿਲ","ਸੀ. ਪੀ. ਐੱਨ. ਸਿੰਘ","ਸੀ. ਐੱਮ. ਤ੍ਰਿਵੇਦੀ"],"explanation":"ਸੀ. ਪੀ. ਐੱਨ. ਸਿੰਘ ਮਾਰਚ 1953 ਤੋਂ ਸਤੰਬਰ 1958 ਤੱਕ ਰਾਜਪਾਲ ਰਹੇ।"}),
+  // https://punjabrajbhavan.gov.in/home/formerGovernors
+  G("PGK-001-GAP-694","governors","Medium",2,
+    {"stem":"Who served as Governor of Punjab both before and immediately after the reorganisation of November 1966?","options":["N. V. Gadgil","C. M. Trivedi","Dharam Vira","C. P. N. Singh"],"explanation":"Dharam Vira took office in June 1966 and served until 1967."},
+    {"stem":"नवंबर 1966 के पुनर्गठन से ठीक पहले और उसके तुरंत बाद पंजाब के राज्यपाल कौन थे?","options":["एन. वी. गाडगिल","सी. एम. त्रिवेदी","धर्मवीर","सी. पी. एन. सिंह"],"explanation":"धर्मवीर ने जून 1966 में पद सँभाला और 1967 तक राज्यपाल रहे।"},
+    {"stem":"ਨਵੰਬਰ 1966 ਦੇ ਪੁਨਰਗਠਨ ਤੋਂ ਐਨ ਪਹਿਲਾਂ ਤੇ ਤੁਰੰਤ ਬਾਅਦ ਪੰਜਾਬ ਦੇ ਰਾਜਪਾਲ ਕੌਣ ਸਨ?","options":["ਐੱਨ. ਵੀ. ਗਾਡਗਿਲ","ਸੀ. ਐੱਮ. ਤ੍ਰਿਵੇਦੀ","ਧਰਮਵੀਰ","ਸੀ. ਪੀ. ਐੱਨ. ਸਿੰਘ"],"explanation":"ਧਰਮਵੀਰ ਨੇ ਜੂਨ 1966 ਵਿੱਚ ਅਹੁਦਾ ਸੰਭਾਲਿਆ ਤੇ 1967 ਤੱਕ ਰਾਜਪਾਲ ਰਹੇ।"}),
+  // https://chandigarh.gov.in/previous-administrators
+  G("PGK-001-GAP-695","governors","Hard",3,
+    {"stem":"Which Punjab Governor took charge as Administrator of Chandigarh on 1 June 1984?","options":["K. T. Satarwala","S. S. Ray","Arjun Singh","B. D. Pande"],"explanation":"B. D. Pande held this additional charge until early July, when K. T. Satarwala took over."},
+    {"stem":"1 जून 1984 को पंजाब के किस राज्यपाल ने चंडीगढ़ के प्रशासक का पद सँभाला?","options":["के. टी. सतरावाला","एस. एस. रे","अर्जुन सिंह","बी. डी. पांडे"],"explanation":"बी. डी. पांडे के पास जुलाई के शुरू तक यह अतिरिक्त ज़िम्मेदारी रही। फिर के. टी. सतरावाला ने पद सँभाला।"},
+    {"stem":"1 ਜੂਨ 1984 ਨੂੰ ਪੰਜਾਬ ਦੇ ਕਿਸ ਰਾਜਪਾਲ ਨੇ ਚੰਡੀਗੜ੍ਹ ਦੇ ਪ੍ਰਸ਼ਾਸਕ ਦਾ ਅਹੁਦਾ ਸੰਭਾਲਿਆ?","options":["ਕੇ. ਟੀ. ਸਤਰਾਵਾਲਾ","ਐੱਸ. ਐੱਸ. ਰੇਅ","ਅਰਜੁਨ ਸਿੰਘ","ਬੀ. ਡੀ. ਪਾਂਡੇ"],"explanation":"ਬੀ. ਡੀ. ਪਾਂਡੇ ਕੋਲ ਜੁਲਾਈ ਦੇ ਸ਼ੁਰੂ ਤੱਕ ਇਹ ਵਾਧੂ ਜ਼ਿੰਮੇਵਾਰੀ ਰਹੀ। ਫਿਰ ਕੇ. ਟੀ. ਸਤਰਾਵਾਲਾ ਨੇ ਅਹੁਦਾ ਸੰਭਾਲਿਆ।"}),
+  // https://punjabrajbhavan.gov.in/home/postIndependent
+  G("PGK-001-GAP-696","governors","Medium",2,
+    {"stem":"Who was Governor of Punjab when the Rajiv–Longowal Accord was signed in July 1985?","options":["S. S. Ray","B. D. Pande","Arjun Singh","K. T. Satarwala"],"explanation":"Arjun Singh’s term as Governor lasted from March to November 1985."},
+    {"stem":"जुलाई 1985 में राजीव–लोंगोवाल समझौते के समय पंजाब के राज्यपाल कौन थे?","options":["एस. एस. रे","बी. डी. पांडे","अर्जुन सिंह","के. टी. सतरावाला"],"explanation":"अर्जुन सिंह मार्च से नवंबर 1985 तक पंजाब के राज्यपाल रहे।"},
+    {"stem":"ਜੁਲਾਈ 1985 ਵਿੱਚ ਰਾਜੀਵ–ਲੌਂਗੋਵਾਲ ਸਮਝੌਤੇ ਵੇਲੇ ਪੰਜਾਬ ਦੇ ਰਾਜਪਾਲ ਕੌਣ ਸਨ?","options":["ਐੱਸ. ਐੱਸ. ਰੇਅ","ਬੀ. ਡੀ. ਪਾਂਡੇ","ਅਰਜੁਨ ਸਿੰਘ","ਕੇ. ਟੀ. ਸਤਰਾਵਾਲਾ"],"explanation":"ਅਰਜੁਨ ਸਿੰਘ ਮਾਰਚ ਤੋਂ ਨਵੰਬਰ 1985 ਤੱਕ ਪੰਜਾਬ ਦੇ ਰਾਜਪਾਲ ਰਹੇ।"}),
+  // https://punjabrajbhavan.gov.in/home/postIndependent
+  G("PGK-001-GAP-697","governors","Hard",0,
+    {"stem":"Who succeeded Shankar Dayal Sharma as Governor of Punjab in April 1986?","options":["S. S. Ray","K. T. Satarwala","Arjun Singh","B. D. Pande"],"explanation":"Siddhartha Shankar Ray took office in April 1986 and served until December 1989."},
+    {"stem":"अप्रैल 1986 में शंकर दयाल शर्मा के बाद पंजाब के राज्यपाल कौन बने?","options":["एस. एस. रे","के. टी. सतरावाला","अर्जुन सिंह","बी. डी. पांडे"],"explanation":"सिद्धार्थ शंकर रे अप्रैल 1986 से दिसंबर 1989 तक राज्यपाल रहे।"},
+    {"stem":"ਅਪਰੈਲ 1986 ਵਿੱਚ ਸ਼ੰਕਰ ਦਿਆਲ ਸ਼ਰਮਾ ਤੋਂ ਬਾਅਦ ਪੰਜਾਬ ਦੇ ਰਾਜਪਾਲ ਕੌਣ ਬਣੇ?","options":["ਐੱਸ. ਐੱਸ. ਰੇਅ","ਕੇ. ਟੀ. ਸਤਰਾਵਾਲਾ","ਅਰਜੁਨ ਸਿੰਘ","ਬੀ. ਡੀ. ਪਾਂਡੇ"],"explanation":"ਸਿਧਾਰਥ ਸ਼ੰਕਰ ਰੇਅ ਅਪਰੈਲ 1986 ਤੋਂ ਦਸੰਬਰ 1989 ਤੱਕ ਰਾਜਪਾਲ ਰਹੇ।"}),
+  // https://indianexpress.com/article/cities/chandigarh/military-digest-40-years-of-operation-black-thunder-i-in-golden-temple-10668642/?category=22
+  G("PGK-001-GAP-698","politicalHistory","Easy",1,
+    {"stem":"What was the name of the Indian Army operation at the Golden Temple complex in June 1984?","options":["Operation Meghdoot","Operation Blue Star","Operation Vijay","Operation Black Thunder"],"explanation":"Operation Blue Star took place in Amritsar in June 1984. The Black Thunder operations came later."},
+    {"stem":"जून 1984 में अमृतसर के स्वर्ण मंदिर परिसर में भारतीय सेना की कार्रवाई का नाम क्या था?","options":["ऑपरेशन मेघदूत","ऑपरेशन ब्लू स्टार","ऑपरेशन विजय","ऑपरेशन ब्लैक थंडर"],"explanation":"जून 1984 में अमृतसर में ऑपरेशन ब्लू स्टार हुआ। ब्लैक थंडर की कार्रवाइयाँ बाद में हुईं।"},
+    {"stem":"ਜੂਨ 1984 ਵਿੱਚ ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਸ੍ਰੀ ਦਰਬਾਰ ਸਾਹਿਬ ਕੰਪਲੈਕਸ ਵਿੱਚ ਭਾਰਤੀ ਫ਼ੌਜ ਦੀ ਕਾਰਵਾਈ ਦਾ ਨਾਂ ਕੀ ਸੀ?","options":["ਆਪਰੇਸ਼ਨ ਮੇਘਦੂਤ","ਆਪਰੇਸ਼ਨ ਬਲੂ ਸਟਾਰ","ਆਪਰੇਸ਼ਨ ਵਿਜੈ","ਆਪਰੇਸ਼ਨ ਬਲੈਕ ਥੰਡਰ"],"explanation":"ਜੂਨ 1984 ਵਿੱਚ ਅੰਮ੍ਰਿਤਸਰ ਵਿਖੇ ਆਪਰੇਸ਼ਨ ਬਲੂ ਸਟਾਰ ਹੋਇਆ। ਬਲੈਕ ਥੰਡਰ ਦੀਆਂ ਕਾਰਵਾਈਆਂ ਬਾਅਦ ਵਿੱਚ ਹੋਈਆਂ।"}),
+  // https://indianexpress.com/article/explained/a-history-of-lok-sabha-elections-indiras-triumph-tragedy-9314864/
+  G("PGK-001-GAP-699","politicalHistory","Easy",3,
+    {"stem":"Which event immediately preceded the anti-Sikh violence of late October and early November 1984?","options":["The signing of the Punjab Accord","The assassination of Harchand Singh Longowal","The dismissal of the Barnala government","The assassination of Indira Gandhi"],"explanation":"Indira Gandhi was assassinated on 31 October 1984. Attacks on Sikhs followed in Delhi and elsewhere."},
+    {"stem":"अक्तूबर के अंत और नवंबर 1984 के शुरू में हुई सिख विरोधी हिंसा से ठीक पहले कौन सी घटना हुई?","options":["पंजाब समझौते पर हस्ताक्षर","हरचंद सिंह लोंगोवाल की हत्या","बरनाला सरकार की बर्खास्तगी","इंदिरा गांधी की हत्या"],"explanation":"31 अक्तूबर 1984 को इंदिरा गांधी की हत्या हुई। इसके बाद दिल्ली और अन्य जगहों पर सिखों पर हमले हुए।"},
+    {"stem":"ਅਕਤੂਬਰ ਦੇ ਅਖੀਰ ਤੇ ਨਵੰਬਰ 1984 ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਹੋਈ ਸਿੱਖ ਵਿਰੋਧੀ ਹਿੰਸਾ ਤੋਂ ਐਨ ਪਹਿਲਾਂ ਕਿਹੜੀ ਘਟਨਾ ਵਾਪਰੀ?","options":["ਪੰਜਾਬ ਸਮਝੌਤੇ ’ਤੇ ਦਸਤਖ਼ਤ","ਹਰਚੰਦ ਸਿੰਘ ਲੌਂਗੋਵਾਲ ਦਾ ਕਤਲ","ਬਰਨਾਲਾ ਸਰਕਾਰ ਦੀ ਬਰਖ਼ਾਸਤਗੀ","ਇੰਦਰਾ ਗਾਂਧੀ ਦਾ ਕਤਲ"],"explanation":"31 ਅਕਤੂਬਰ 1984 ਨੂੰ ਇੰਦਰਾ ਗਾਂਧੀ ਦਾ ਕਤਲ ਹੋਇਆ। ਇਸ ਮਗਰੋਂ ਦਿੱਲੀ ਤੇ ਹੋਰ ਥਾਵਾਂ ’ਤੇ ਸਿੱਖਾਂ ਉੱਤੇ ਹਮਲੇ ਹੋਏ।"}),
+  // https://indianexpress.com/article/political-pulse/punjab-assembly-elections-a-short-political-history-of-punjab-7716790/
+  G("PGK-001-GAP-700","politicalHistory","Medium",1,
+    {"stem":"Who formed the Punjab government after the Assembly elections held shortly after the 1985 Punjab Accord?","options":["Darbara Singh","Surjit Singh Barnala","Giani Zail Singh","Beant Singh"],"explanation":"The Akali Dal won the election and Barnala became Chief Minister in September."},
+    {"stem":"1985 के पंजाब समझौते के बाद हुए विधानसभा चुनाव जीतकर किसने सरकार बनाई?","options":["दरबारा सिंह","सुरजीत सिंह बरनाला","ज्ञानी ज़ैल सिंह","बेअंत सिंह"],"explanation":"अकाली दल चुनाव जीता और सितंबर में बरनाला मुख्यमंत्री बने।"},
+    {"stem":"1985 ਦੇ ਪੰਜਾਬ ਸਮਝੌਤੇ ਤੋਂ ਕੁਝ ਸਮੇਂ ਬਾਅਦ ਹੋਈਆਂ ਵਿਧਾਨ ਸਭਾ ਚੋਣਾਂ ਜਿੱਤ ਕੇ ਕਿਸ ਨੇ ਸਰਕਾਰ ਬਣਾਈ?","options":["ਦਰਬਾਰਾ ਸਿੰਘ","ਸੁਰਜੀਤ ਸਿੰਘ ਬਰਨਾਲਾ","ਗਿਆਨੀ ਜ਼ੈਲ ਸਿੰਘ","ਬੇਅੰਤ ਸਿੰਘ"],"explanation":"ਅਕਾਲੀ ਦਲ ਨੇ ਚੋਣਾਂ ਜਿੱਤੀਆਂ ਤੇ ਸਤੰਬਰ ਵਿੱਚ ਬਰਨਾਲਾ ਮੁੱਖ ਮੰਤਰੀ ਬਣੇ।"}),
+  // https://indianexpress.com/article/cities/chandigarh/military-digest-40-years-of-operation-black-thunder-i-in-golden-temple-10668642/?category=22
+  G("PGK-001-GAP-701","politicalHistory","Medium",1,
+    {"stem":"In which year did Operation Black Thunder II take place in Amritsar?","options":["1986","1988","1984","1992"],"explanation":"The second operation took place in May 1988, two years after the first."},
+    {"stem":"अमृतसर में ऑपरेशन ब्लैक थंडर का दूसरा चरण किस वर्ष हुआ?","options":["1986","1988","1984","1992"],"explanation":"पहली कार्रवाई के दो साल बाद मई 1988 में दूसरी कार्रवाई हुई।"},
+    {"stem":"ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਆਪਰੇਸ਼ਨ ਬਲੈਕ ਥੰਡਰ ਦੀ ਦੂਜੀ ਕਾਰਵਾਈ ਕਿਹੜੇ ਸਾਲ ਹੋਈ?","options":["1986","1988","1984","1992"],"explanation":"ਪਹਿਲੀ ਕਾਰਵਾਈ ਤੋਂ ਦੋ ਸਾਲ ਬਾਅਦ ਮਈ 1988 ਵਿੱਚ ਦੂਜੀ ਕਾਰਵਾਈ ਹੋਈ।"}),
+  // https://indianexpress.com/article/political-pulse/punjab-assembly-elections-a-short-political-history-of-punjab-7716790/
+  G("PGK-001-GAP-702","politicalHistory","Medium",2,
+    {"stem":"Who became Punjab Chief Minister in 1992 after nearly five years of President’s Rule?","options":["Giani Zail Singh","Darbara Singh","Beant Singh","Surjit Singh Barnala"],"explanation":"The Akali Dal boycotted the election and Beant Singh headed the new Congress government."},
+    {"stem":"लगभग पाँच साल के राष्ट्रपति शासन के बाद 1992 में पंजाब के मुख्यमंत्री कौन बने?","options":["ज्ञानी ज़ैल सिंह","दरबारा सिंह","बेअंत सिंह","सुरजीत सिंह बरनाला"],"explanation":"अकाली दल ने चुनाव का बहिष्कार किया। कांग्रेस की नई सरकार के मुखिया बेअंत सिंह बने।"},
+    {"stem":"ਲਗਭਗ ਪੰਜ ਸਾਲ ਦੇ ਰਾਸ਼ਟਰਪਤੀ ਰਾਜ ਮਗਰੋਂ 1992 ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਮੁੱਖ ਮੰਤਰੀ ਕੌਣ ਬਣੇ?","options":["ਗਿਆਨੀ ਜ਼ੈਲ ਸਿੰਘ","ਦਰਬਾਰਾ ਸਿੰਘ","ਬੇਅੰਤ ਸਿੰਘ","ਸੁਰਜੀਤ ਸਿੰਘ ਬਰਨਾਲਾ"],"explanation":"ਅਕਾਲੀ ਦਲ ਨੇ ਚੋਣਾਂ ਦਾ ਬਾਈਕਾਟ ਕੀਤਾ। ਕਾਂਗਰਸ ਦੀ ਨਵੀਂ ਸਰਕਾਰ ਦੇ ਮੁਖੀ ਬੇਅੰਤ ਸਿੰਘ ਬਣੇ।"}),
+  // https://indianexpress.com/article/political-pulse/punjab-assembly-elections-a-short-political-history-of-punjab-7716790/
+  G("PGK-001-GAP-703","politicalHistory","Medium",1,
+    {"stem":"Who immediately succeeded Beant Singh after his assassination in 1995?","options":["Parkash Singh Badal","Harcharan Singh Brar","Amarinder Singh","Rajinder Kaur Bhattal"],"explanation":"Brar took office first. Bhattal succeeded him in November 1996."},
+    {"stem":"1995 में बेअंत सिंह की हत्या के तुरंत बाद पंजाब के मुख्यमंत्री कौन बने?","options":["प्रकाश सिंह बादल","हरचरण सिंह बराड़","अमरिंदर सिंह","राजिंदर कौर भट्ठल"],"explanation":"पहले बराड़ ने पद सँभाला। नवंबर 1996 में भट्ठल उनकी जगह मुख्यमंत्री बनीं।"},
+    {"stem":"1995 ਵਿੱਚ ਬੇਅੰਤ ਸਿੰਘ ਦੇ ਕਤਲ ਤੋਂ ਤੁਰੰਤ ਬਾਅਦ ਪੰਜਾਬ ਦੇ ਮੁੱਖ ਮੰਤਰੀ ਕੌਣ ਬਣੇ?","options":["ਪ੍ਰਕਾਸ਼ ਸਿੰਘ ਬਾਦਲ","ਹਰਚਰਨ ਸਿੰਘ ਬਰਾੜ","ਅਮਰਿੰਦਰ ਸਿੰਘ","ਰਾਜਿੰਦਰ ਕੌਰ ਭੱਠਲ"],"explanation":"ਪਹਿਲਾਂ ਬਰਾੜ ਨੇ ਅਹੁਦਾ ਸੰਭਾਲਿਆ। ਨਵੰਬਰ 1996 ਵਿੱਚ ਭੱਠਲ ਉਨ੍ਹਾਂ ਦੀ ਥਾਂ ਮੁੱਖ ਮੰਤਰੀ ਬਣੇ।"}),
+  // https://indianexpress.com/article/political-pulse/punjab-assembly-elections-a-short-political-history-of-punjab-7716790/
+  G("PGK-001-GAP-704","politicalHistory","Easy",2,
+    {"stem":"Who was the first woman to serve as Chief Minister of Punjab?","options":["Harsimrat Kaur Badal","Surjit Kaur Barnala","Rajinder Kaur Bhattal","Preneet Kaur"],"explanation":"Bhattal headed the Punjab government from November 1996 to February 1997."},
+    {"stem":"पंजाब की पहली महिला मुख्यमंत्री कौन थीं?","options":["हरसिमरत कौर बादल","सुरजीत कौर बरनाला","राजिंदर कौर भट्ठल","परनीत कौर"],"explanation":"भट्ठल नवंबर 1996 से फ़रवरी 1997 तक पंजाब की मुख्यमंत्री रहीं।"},
+    {"stem":"ਪੰਜਾਬ ਦੀ ਪਹਿਲੀ ਮਹਿਲਾ ਮੁੱਖ ਮੰਤਰੀ ਕੌਣ ਸੀ?","options":["ਹਰਸਿਮਰਤ ਕੌਰ ਬਾਦਲ","ਸੁਰਜੀਤ ਕੌਰ ਬਰਨਾਲਾ","ਰਾਜਿੰਦਰ ਕੌਰ ਭੱਠਲ","ਪ੍ਰਨੀਤ ਕੌਰ"],"explanation":"ਭੱਠਲ ਨਵੰਬਰ 1996 ਤੋਂ ਫ਼ਰਵਰੀ 1997 ਤੱਕ ਪੰਜਾਬ ਦੇ ਮੁੱਖ ਮੰਤਰੀ ਰਹੇ।"}),
+  // https://indianexpress.com/article/political-pulse/punjab-assembly-elections-a-short-political-history-of-punjab-7716790/
+  G("PGK-001-GAP-705","politicalHistory","Medium",0,
+    {"stem":"Which party partnered the Shiromani Akali Dal in the Punjab government formed in 1997?","options":["Bharatiya Janata Party","Janata Dal","Bahujan Samaj Party","Communist Party of India"],"explanation":"The Akali Dal and BJP formed the government under Parkash Singh Badal."},
+    {"stem":"1997 में पंजाब की सरकार में शिरोमणि अकाली दल की साझेदार कौन सी पार्टी थी?","options":["भारतीय जनता पार्टी","जनता दल","बहुजन समाज पार्टी","भारतीय कम्युनिस्ट पार्टी"],"explanation":"अकाली दल और भाजपा ने प्रकाश सिंह बादल के नेतृत्व में सरकार बनाई।"},
+    {"stem":"1997 ਵਿੱਚ ਪੰਜਾਬ ਸਰਕਾਰ ਵਿੱਚ ਸ਼੍ਰੋਮਣੀ ਅਕਾਲੀ ਦਲ ਦੀ ਭਾਈਵਾਲ ਕਿਹੜੀ ਪਾਰਟੀ ਸੀ?","options":["ਭਾਰਤੀ ਜਨਤਾ ਪਾਰਟੀ","ਜਨਤਾ ਦਲ","ਬਹੁਜਨ ਸਮਾਜ ਪਾਰਟੀ","ਭਾਰਤੀ ਕਮਿਊਨਿਸਟ ਪਾਰਟੀ"],"explanation":"ਅਕਾਲੀ ਦਲ ਤੇ ਭਾਜਪਾ ਨੇ ਪ੍ਰਕਾਸ਼ ਸਿੰਘ ਬਾਦਲ ਦੀ ਅਗਵਾਈ ਹੇਠ ਸਰਕਾਰ ਬਣਾਈ।"}),
+  // https://indianexpress.com/article/political-pulse/punjab-assembly-elections-a-short-political-history-of-punjab-7716790/
+  G("PGK-001-GAP-706","politicalHistory","Medium",3,
+    {"stem":"Which election returned Punjab’s ruling Akali Dal–BJP alliance for a second consecutive term?","options":["2007","2002","2017","2012"],"explanation":"The alliance took office in 2007 and retained power in 2012, governing until 2017."},
+    {"stem":"किस चुनाव में पंजाब का सत्तारूढ़ अकाली दल–भाजपा गठबंधन लगातार दूसरी बार जीता?","options":["2007","2002","2017","2012"],"explanation":"गठबंधन 2007 में सत्ता में आया और 2012 में फिर जीता। इसकी सरकार 2017 तक रही।"},
+    {"stem":"ਕਿਹੜੀਆਂ ਚੋਣਾਂ ਵਿੱਚ ਪੰਜਾਬ ਦਾ ਸੱਤਾਧਾਰੀ ਅਕਾਲੀ ਦਲ–ਭਾਜਪਾ ਗੱਠਜੋੜ ਲਗਾਤਾਰ ਦੂਜੀ ਵਾਰ ਜਿੱਤਿਆ?","options":["2007","2002","2017","2012"],"explanation":"ਗੱਠਜੋੜ 2007 ਵਿੱਚ ਸੱਤਾ ਵਿੱਚ ਆਇਆ ਤੇ 2012 ਵਿੱਚ ਮੁੜ ਜਿੱਤਿਆ। ਇਸ ਦੀ ਸਰਕਾਰ 2017 ਤੱਕ ਰਹੀ।"}),
+  // https://cms.neva.gov.in/NeVA/PB/FileStructures/Notices/abe54cbd-3d10-408a-bf29-121d8913c189.pdf#page=9
+  G("PGK-001-GAP-707","politicalHistory","Easy",0,
+    {"stem":"Who succeeded Captain Amarinder Singh as Punjab Chief Minister in September 2021?","options":["Charanjit Singh Channi","Sukhjinder Singh Randhawa","Bhagwant Mann","Navjot Singh Sidhu"],"explanation":"Channi served from September 2021 until Mann took office in March 2022."},
+    {"stem":"सितंबर 2021 में कैप्टन अमरिंदर सिंह के बाद पंजाब के मुख्यमंत्री कौन बने?","options":["चरणजीत सिंह चन्नी","सुखजिंदर सिंह रंधावा","भगवंत मान","नवजोत सिंह सिद्धू"],"explanation":"चन्नी सितंबर 2021 से मार्च 2022 में मान के पद सँभालने तक मुख्यमंत्री रहे।"},
+    {"stem":"ਸਤੰਬਰ 2021 ਵਿੱਚ ਕੈਪਟਨ ਅਮਰਿੰਦਰ ਸਿੰਘ ਤੋਂ ਬਾਅਦ ਪੰਜਾਬ ਦੇ ਮੁੱਖ ਮੰਤਰੀ ਕੌਣ ਬਣੇ?","options":["ਚਰਨਜੀਤ ਸਿੰਘ ਚੰਨੀ","ਸੁਖਜਿੰਦਰ ਸਿੰਘ ਰੰਧਾਵਾ","ਭਗਵੰਤ ਮਾਨ","ਨਵਜੋਤ ਸਿੰਘ ਸਿੱਧੂ"],"explanation":"ਚੰਨੀ ਸਤੰਬਰ 2021 ਤੋਂ ਮਾਰਚ 2022 ਵਿੱਚ ਮਾਨ ਦੇ ਅਹੁਦਾ ਸੰਭਾਲਣ ਤੱਕ ਮੁੱਖ ਮੰਤਰੀ ਰਹੇ।"}),
+  // https://indianexpress.com/article/political-pulse/aap-congress-separate-ways-punjab-assembly-poll-9157063/
+  G("PGK-001-GAP-708","politicalHistory","Easy",1,
+    {"stem":"How many seats did the Aam Aadmi Party win in the 2022 Punjab Assembly election?","options":["85","92","68","77"],"explanation":"The party won 92 of the 117 seats. Congress finished second with 18."},
+    {"stem":"2022 के पंजाब विधानसभा चुनाव में आम आदमी पार्टी ने कितनी सीटें जीतीं?","options":["85","92","68","77"],"explanation":"पार्टी ने 117 में से 92 सीटें जीतीं। कांग्रेस 18 सीटों के साथ दूसरे स्थान पर रही।"},
+    {"stem":"2022 ਦੀਆਂ ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ ਚੋਣਾਂ ਵਿੱਚ ਆਮ ਆਦਮੀ ਪਾਰਟੀ ਨੇ ਕਿੰਨੀਆਂ ਸੀਟਾਂ ਜਿੱਤੀਆਂ?","options":["85","92","68","77"],"explanation":"ਪਾਰਟੀ ਨੇ 117 ਵਿੱਚੋਂ 92 ਸੀਟਾਂ ਜਿੱਤੀਆਂ। ਕਾਂਗਰਸ 18 ਸੀਟਾਂ ਨਾਲ ਦੂਜੇ ਨੰਬਰ ’ਤੇ ਰਹੀ।"}),
+  // https://indianexpress.com/article/cities/chandigarh/bhagwant-mann-takes-oath-as-punjab-cm-7822664/
+  G("PGK-001-GAP-709","politicalHistory","Easy",3,
+    {"stem":"Where did Bhagwant Mann take oath as Punjab Chief Minister in March 2022?","options":["Sangrur","Chandigarh","Dhuri","Khatkar Kalan"],"explanation":"The ceremony took place at Khatkar Kalan, Bhagat Singh’s ancestral village."},
+    {"stem":"मार्च 2022 में भगवंत मान ने पंजाब के मुख्यमंत्री की शपथ कहाँ ली?","options":["संगरूर","चंडीगढ़","धूरी","खटकड़ कलाँ"],"explanation":"शपथ समारोह भगत सिंह के पैतृक गाँव खटकड़ कलाँ में हुआ।"},
+    {"stem":"ਮਾਰਚ 2022 ਵਿੱਚ ਭਗਵੰਤ ਮਾਨ ਨੇ ਪੰਜਾਬ ਦੇ ਮੁੱਖ ਮੰਤਰੀ ਵਜੋਂ ਕਿੱਥੇ ਸਹੁੰ ਚੁੱਕੀ?","options":["ਸੰਗਰੂਰ","ਚੰਡੀਗੜ੍ਹ","ਧੂਰੀ","ਖਟਕੜ ਕਲਾਂ"],"explanation":"ਸਹੁੰ ਚੁੱਕ ਸਮਾਗਮ ਭਗਤ ਸਿੰਘ ਦੇ ਜੱਦੀ ਪਿੰਡ ਖਟਕੜ ਕਲਾਂ ਵਿੱਚ ਹੋਇਆ।"}),
+  // https://mansa.nic.in/about-district/
+  G("PGK-001-GAP-710","districtHistory","Easy",1,
+    {"stem":"Mansa became a separate district in 1992. Which district had it belonged to?","options":["Faridkot","Bathinda","Patiala","Sangrur"],"explanation":"Mansa was carved out of Bathinda on 13 April 1992."},
+    {"stem":"1992 में अलग ज़िला बनने से पहले मानसा किस ज़िले का हिस्सा था?","options":["फरीदकोट","बठिंडा","पटियाला","संगरूर"],"explanation":"13 अप्रैल 1992 को बठिंडा से अलग करके मानसा ज़िला बनाया गया।"},
+    {"stem":"1992 ਵਿੱਚ ਵੱਖਰਾ ਜ਼ਿਲ੍ਹਾ ਬਣਨ ਤੋਂ ਪਹਿਲਾਂ ਮਾਨਸਾ ਕਿਸ ਜ਼ਿਲ੍ਹੇ ਦਾ ਹਿੱਸਾ ਸੀ?","options":["ਫ਼ਰੀਦਕੋਟ","ਬਠਿੰਡਾ","ਪਟਿਆਲਾ","ਸੰਗਰੂਰ"],"explanation":"13 ਅਪਰੈਲ 1992 ਨੂੰ ਬਠਿੰਡੇ ਤੋਂ ਵੱਖ ਕਰ ਕੇ ਮਾਨਸਾ ਜ਼ਿਲ੍ਹਾ ਬਣਾਇਆ ਗਿਆ।"}),
+  // https://mansa.nic.in/about-district/
+  G("PGK-001-GAP-711","districtHistory","Hard",2,
+    {"stem":"Which town became a subdivision in Mansa district in 1993 when the tehsil office moved from Jhunir?","options":["Budhlada","Bhikhi","Sardulgarh","Bareta"],"explanation":"Sardulgarh was a sub-tehsil before the transfer of the office from Jhunir."},
+    {"stem":"1993 में झुनीर से तहसील कार्यालय बदलने पर मानसा ज़िले का कौन सा कस्बा उपमंडल बना?","options":["बुढलाडा","भीखी","सरदूलगढ़","बरेटा"],"explanation":"झुनीर से तहसील कार्यालय आने से पहले सरदूलगढ़ उपतहसील था।"},
+    {"stem":"1993 ਵਿੱਚ ਝੁਨੀਰ ਤੋਂ ਤਹਿਸੀਲ ਦਫ਼ਤਰ ਤਬਦੀਲ ਹੋਣ ’ਤੇ ਮਾਨਸਾ ਜ਼ਿਲ੍ਹੇ ਦਾ ਕਿਹੜਾ ਕਸਬਾ ਸਬ-ਡਿਵੀਜ਼ਨ ਬਣਿਆ?","options":["ਬੁਢਲਾਡਾ","ਭੀਖੀ","ਸਰਦੂਲਗੜ੍ਹ","ਬਰੇਟਾ"],"explanation":"ਝੁਨੀਰ ਤੋਂ ਤਹਿਸੀਲ ਦਫ਼ਤਰ ਆਉਣ ਤੋਂ ਪਹਿਲਾਂ ਸਰਦੂਲਗੜ੍ਹ ਸਬ-ਤਹਿਸੀਲ ਸੀ।"}),
+  // https://fatehgarhsahib.nic.in/history/
+  G("PGK-001-GAP-712","districtHistory","Medium",3,
+    {"stem":"On which date was Fatehgarh Sahib district formed?","options":["7 November 1995","19 November 2006","1 November 1966","13 April 1992"],"explanation":"The district came into existence on Baisakhi in 1992."},
+    {"stem":"फतेहगढ़ साहिब ज़िला कब बना?","options":["7 नवंबर 1995","19 नवंबर 2006","1 नवंबर 1966","13 अप्रैल 1992"],"explanation":"यह ज़िला 1992 में बैसाखी के दिन बना था।"},
+    {"stem":"ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ ਜ਼ਿਲ੍ਹਾ ਕਦੋਂ ਬਣਿਆ?","options":["7 ਨਵੰਬਰ 1995","19 ਨਵੰਬਰ 2006","1 ਨਵੰਬਰ 1966","13 ਅਪਰੈਲ 1992"],"explanation":"ਇਹ ਜ਼ਿਲ੍ਹਾ 1992 ਵਿੱਚ ਵਿਸਾਖੀ ਵਾਲੇ ਦਿਨ ਬਣਿਆ ਸੀ।"}),
+  // https://nawanshahr.nic.in/history/
+  G("PGK-001-GAP-713","districtHistory","Medium",0,
+    {"stem":"Which two districts contributed territory to Nawanshahr district in 1995?","options":["Hoshiarpur and Jalandhar","Kapurthala and Jalandhar","Ludhiana and Rupnagar","Rupnagar and Hoshiarpur"],"explanation":"The new district combined parts of Hoshiarpur and Jalandhar on 7 November 1995."},
+    {"stem":"1995 में किन दो ज़िलों के हिस्से मिलाकर नवांशहर ज़िला बनाया गया?","options":["होशियारपुर और जालंधर","कपूरथला और जालंधर","लुधियाना और रूपनगर","रूपनगर और होशियारपुर"],"explanation":"7 नवंबर 1995 को होशियारपुर और जालंधर के कुछ क्षेत्रों से नया ज़िला बना।"},
+    {"stem":"1995 ਵਿੱਚ ਕਿਹੜੇ ਦੋ ਜ਼ਿਲ੍ਹਿਆਂ ਦੇ ਹਿੱਸੇ ਮਿਲਾ ਕੇ ਨਵਾਂਸ਼ਹਿਰ ਜ਼ਿਲ੍ਹਾ ਬਣਾਇਆ ਗਿਆ?","options":["ਹੁਸ਼ਿਆਰਪੁਰ ਤੇ ਜਲੰਧਰ","ਕਪੂਰਥਲਾ ਤੇ ਜਲੰਧਰ","ਲੁਧਿਆਣਾ ਤੇ ਰੂਪਨਗਰ","ਰੂਪਨਗਰ ਤੇ ਹੁਸ਼ਿਆਰਪੁਰ"],"explanation":"7 ਨਵੰਬਰ 1995 ਨੂੰ ਹੁਸ਼ਿਆਰਪੁਰ ਤੇ ਜਲੰਧਰ ਦੇ ਕੁਝ ਇਲਾਕੇ ਮਿਲਾ ਕੇ ਨਵਾਂ ਜ਼ਿਲ੍ਹਾ ਬਣਿਆ।"}),
+  // https://nawanshahr.nic.in/history/
+  G("PGK-001-GAP-714","districtHistory","Medium",2,
+    {"stem":"In which year was Nawanshahr district officially renamed Shaheed Bhagat Singh Nagar?","options":["1995","2011","2008","2006"],"explanation":"The state issued the notification on 29 September, two days after the announcement at Khatkar Kalan."},
+    {"stem":"नवांशहर ज़िले का नाम आधिकारिक रूप से शहीद भगत सिंह नगर किस साल रखा गया?","options":["1995","2011","2008","2006"],"explanation":"खटकड़ कलाँ में घोषणा के दो दिन बाद 29 सितंबर को सरकार ने अधिसूचना जारी की।"},
+    {"stem":"ਨਵਾਂਸ਼ਹਿਰ ਜ਼ਿਲ੍ਹੇ ਦਾ ਸਰਕਾਰੀ ਨਾਂ ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ ਕਿਹੜੇ ਸਾਲ ਰੱਖਿਆ ਗਿਆ?","options":["1995","2011","2008","2006"],"explanation":"ਖਟਕੜ ਕਲਾਂ ਵਿੱਚ ਐਲਾਨ ਤੋਂ ਦੋ ਦਿਨ ਬਾਅਦ 29 ਸਤੰਬਰ ਨੂੰ ਸਰਕਾਰ ਨੇ ਨੋਟੀਫ਼ਿਕੇਸ਼ਨ ਜਾਰੀ ਕੀਤਾ।"}),
+  // https://nawanshahr.nic.in/history/
+  G("PGK-001-GAP-715","districtHistory","Hard",3,
+    {"stem":"How many districts did Punjab have immediately after Nawanshahr was formed in November 1995?","options":["17","18","15","16"],"explanation":"The creation of Nawanshahr brought the district count in Punjab to sixteen."},
+    {"stem":"नवंबर 1995 में नवांशहर के गठन से पंजाब में ज़िलों की संख्या कितनी हो गई?","options":["17","18","15","16"],"explanation":"नवांशहर के गठन से पंजाब में ज़िलों की संख्या सोलह हो गई।"},
+    {"stem":"ਨਵੰਬਰ 1995 ਵਿੱਚ ਨਵਾਂਸ਼ਹਿਰ ਬਣਨ ਨਾਲ ਪੰਜਾਬ ਦੇ ਜ਼ਿਲ੍ਹਿਆਂ ਦੀ ਗਿਣਤੀ ਕਿੰਨੀ ਹੋ ਗਈ?","options":["17","18","15","16"],"explanation":"ਨਵਾਂਸ਼ਹਿਰ ਬਣਨ ਨਾਲ ਪੰਜਾਬ ਵਿੱਚ ਜ਼ਿਲ੍ਹਿਆਂ ਦੀ ਗਿਣਤੀ ਸੋਲਾਂ ਹੋ ਗਈ।"}),
+  // https://www.pau.edu/content/registrar/ssra_2019.pdf#page=7
+  G("PGK-001-GAP-716","greenRevolution","Easy",0,
+    {"stem":"In which year was Punjab Agricultural University established at Ludhiana?","options":["1962","1970","1957","1961"],"explanation":"The state legislature passed the university law in 1961. The university was established the following year."},
+    {"stem":"लुधियाना में पंजाब कृषि विश्वविद्यालय की स्थापना किस वर्ष हुई?","options":["1962","1970","1957","1961"],"explanation":"राज्य के विधानमंडल ने 1961 में कानून पारित किया। अगले साल विश्वविद्यालय की स्थापना हुई।"},
+    {"stem":"ਲੁਧਿਆਣਾ ਵਿੱਚ ਪੰਜਾਬ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ ਕਿਹੜੇ ਸਾਲ ਸਥਾਪਤ ਹੋਈ?","options":["1962","1970","1957","1961"],"explanation":"ਰਾਜ ਦੇ ਵਿਧਾਨ ਮੰਡਲ ਨੇ 1961 ਵਿੱਚ ਕਾਨੂੰਨ ਪਾਸ ਕੀਤਾ। ਅਗਲੇ ਸਾਲ ਯੂਨੀਵਰਸਿਟੀ ਬਣੀ।"}),
+  // https://www.pau.edu/content/registrar/ssra_2019.pdf#page=7
+  G("PGK-001-GAP-717","greenRevolution","Medium",3,
+    {"stem":"Punjab Agricultural University traces its origins to an agricultural college founded in 1906 in which city?","options":["Rawalpindi","Lahore","Multan","Lyallpur"],"explanation":"The college began in Lyallpur, now Faisalabad. It reopened in Amritsar after Partition."},
+    {"stem":"पंजाब कृषि विश्वविद्यालय की शुरुआत किस शहर में 1906 में बने कृषि कॉलेज से मानी जाती है?","options":["रावलपिंडी","लाहौर","मुल्तान","लायलपुर"],"explanation":"कॉलेज लायलपुर में खुला था, जिसे अब फ़ैसलाबाद कहते हैं। बँटवारे के बाद कॉलेज अमृतसर में फिर खुला।"},
+    {"stem":"ਪੰਜਾਬ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ ਦਾ ਮੁੱਢ 1906 ਵਿੱਚ ਕਿਹੜੇ ਸ਼ਹਿਰ ’ਚ ਖੁੱਲ੍ਹੇ ਖੇਤੀਬਾੜੀ ਕਾਲਜ ਤੋਂ ਬੱਝਿਆ?","options":["ਰਾਵਲਪਿੰਡੀ","ਲਾਹੌਰ","ਮੁਲਤਾਨ","ਲਾਇਲਪੁਰ"],"explanation":"ਕਾਲਜ ਲਾਇਲਪੁਰ ਵਿੱਚ ਖੁੱਲ੍ਹਿਆ ਸੀ, ਜਿਸ ਨੂੰ ਹੁਣ ਫ਼ੈਸਲਾਬਾਦ ਕਹਿੰਦੇ ਹਨ। ਵੰਡ ਮਗਰੋਂ ਕਾਲਜ ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਮੁੜ ਖੁੱਲ੍ਹਿਆ।"}),
+  // https://www.pau.edu/content/registrar/ssra_2019.pdf#page=7
+  G("PGK-001-GAP-718","greenRevolution","Medium",0,
+    {"stem":"Which country’s land-grant university system served as the model for Punjab Agricultural University?","options":["United States","Australia","Canada","United Kingdom"],"explanation":"The American model brings agricultural teaching, research and outreach to farmers together."},
+    {"stem":"पंजाब कृषि विश्वविद्यालय किस देश के लैंड ग्रांट विश्वविद्यालयों के ढाँचे पर बना?","options":["अमेरिका","ऑस्ट्रेलिया","कनाडा","ब्रिटेन"],"explanation":"अमेरिकी ढाँचे में कृषि की पढ़ाई, शोध और किसानों तक नई जानकारी पहुँचाने का काम साथ होता है।"},
+    {"stem":"ਪੰਜਾਬ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ ਕਿਸ ਦੇਸ਼ ਦੀਆਂ ਲੈਂਡ ਗ੍ਰਾਂਟ ਯੂਨੀਵਰਸਿਟੀਆਂ ਦੇ ਨਮੂਨੇ ’ਤੇ ਬਣੀ?","options":["ਅਮਰੀਕਾ","ਆਸਟਰੇਲੀਆ","ਕੈਨੇਡਾ","ਬਰਤਾਨੀਆ"],"explanation":"ਅਮਰੀਕੀ ਢੰਗ ਵਿੱਚ ਖੇਤੀ ਦੀ ਪੜ੍ਹਾਈ, ਖੋਜ ਤੇ ਕਿਸਾਨਾਂ ਤੱਕ ਨਵੀਂ ਜਾਣਕਾਰੀ ਪੁਚਾਉਣ ਦਾ ਕੰਮ ਇਕੱਠਾ ਹੁੰਦਾ ਹੈ।"}),
+  // https://www.pau.edu/content/registrar/ssra_2019.pdf#page=7
+  G("PGK-001-GAP-719","greenRevolution","Hard",1,
+    {"stem":"Besides Ludhiana, which two towns had campuses of Punjab Agricultural University when it was established?","options":["Hisar and Shimla","Hisar and Palampur","Ambala and Palampur","Karnal and Solan"],"explanation":"Hisar and Palampur were then in Punjab. The university originally had three campuses."},
+    {"stem":"स्थापना के समय लुधियाना के अलावा पंजाब कृषि विश्वविद्यालय के परिसर किन दो शहरों में थे?","options":["हिसार और शिमला","हिसार और पालमपुर","अंबाला और पालमपुर","करनाल और सोलन"],"explanation":"हिसार और पालमपुर तब पंजाब में थे। शुरू में विश्वविद्यालय के तीन परिसर थे।"},
+    {"stem":"ਸ਼ੁਰੂ ਵਿੱਚ ਲੁਧਿਆਣਾ ਤੋਂ ਇਲਾਵਾ ਪੰਜਾਬ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ ਦੇ ਕੈਂਪਸ ਕਿਹੜੇ ਦੋ ਸ਼ਹਿਰਾਂ ਵਿੱਚ ਸਨ?","options":["ਹਿਸਾਰ ਤੇ ਸ਼ਿਮਲਾ","ਹਿਸਾਰ ਤੇ ਪਾਲਮਪੁਰ","ਅੰਬਾਲਾ ਤੇ ਪਾਲਮਪੁਰ","ਕਰਨਾਲ ਤੇ ਸੋਲਨ"],"explanation":"ਹਿਸਾਰ ਤੇ ਪਾਲਮਪੁਰ ਉਸ ਵੇਲੇ ਪੰਜਾਬ ਵਿੱਚ ਸਨ। ਸ਼ੁਰੂ ਵਿੱਚ ਯੂਨੀਵਰਸਿਟੀ ਦੇ ਤਿੰਨ ਕੈਂਪਸ ਸਨ।"}),
+  // https://www.pau.edu/content/registrar/ssra_2019.pdf#page=7
+  G("PGK-001-GAP-720","greenRevolution","Medium",3,
+    {"stem":"In which year did the Hisar campus become part of a separate Haryana Agricultural University?","options":["1972","1966","1968","1970"],"explanation":"Punjab was reorganised in 1966. Parliament divided the agricultural university in February 1970."},
+    {"stem":"हिसार परिसर किस वर्ष अलग हरियाणा कृषि विश्वविद्यालय का हिस्सा बना?","options":["1972","1966","1968","1970"],"explanation":"पंजाब का पुनर्गठन 1966 में हुआ। संसद ने कृषि विश्वविद्यालय का विभाजन फ़रवरी 1970 में किया।"},
+    {"stem":"ਹਿਸਾਰ ਕੈਂਪਸ ਕਿਹੜੇ ਸਾਲ ਵੱਖਰੀ ਹਰਿਆਣਾ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ ਦਾ ਹਿੱਸਾ ਬਣਿਆ?","options":["1972","1966","1968","1970"],"explanation":"ਪੰਜਾਬ ਦਾ ਪੁਨਰਗਠਨ 1966 ਵਿੱਚ ਹੋਇਆ। ਸੰਸਦ ਨੇ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ ਦੀ ਵੰਡ ਫ਼ਰਵਰੀ 1970 ਵਿੱਚ ਕੀਤੀ।"}),
+  // https://ncert.nic.in/textbook/pdf/lesy204.pdf#page=8
+  G("PGK-001-GAP-721","greenRevolution","Easy",0,
+    {"stem":"Which condition helped Punjab join the first phase of the Green Revolution?","options":["Assured irrigation","Expansion of grazing land","A shift to rainfed millets","Dependence on seasonal rain"],"explanation":"The new seeds needed a reliable water supply to produce high yields."},
+    {"stem":"हरित क्रांति के पहले चरण में पंजाब को किस सुविधा का लाभ मिला?","options":["सिंचाई की पक्की व्यवस्था","चरागाहों का विस्तार","वर्षा पर आधारित बाजरे की खेती","मौसमी बारिश पर निर्भरता"],"explanation":"नए बीजों से अधिक उपज लेने के लिए समय पर पानी मिलना ज़रूरी था।"},
+    {"stem":"ਹਰੀ ਕ੍ਰਾਂਤੀ ਦੇ ਪਹਿਲੇ ਪੜਾਅ ਵਿੱਚ ਪੰਜਾਬ ਨੂੰ ਕਿਹੜੀ ਸਹੂਲਤ ਦਾ ਲਾਭ ਮਿਲਿਆ?","options":["ਸਿੰਜਾਈ ਦਾ ਪੱਕਾ ਪ੍ਰਬੰਧ","ਚਰਾਂਦਾਂ ਦਾ ਵਾਧਾ","ਮੀਂਹ ਆਸਰੇ ਬਾਜਰੇ ਦੀ ਖੇਤੀ","ਮੌਸਮੀ ਮੀਂਹ ’ਤੇ ਨਿਰਭਰਤਾ"],"explanation":"ਨਵੇਂ ਬੀਜਾਂ ਤੋਂ ਵੱਧ ਝਾੜ ਲੈਣ ਲਈ ਸਮੇਂ ਸਿਰ ਪਾਣੀ ਮਿਲਣਾ ਜ਼ਰੂਰੀ ਸੀ।"}),
+  // https://ncert.nic.in/textbook/pdf/lesy204.pdf#page=8
+  G("PGK-001-GAP-722","greenRevolution","Medium",0,
+    {"stem":"Why did larger Punjab farmers often benefit earlier from high-yielding seeds?","options":["They could afford the full set of inputs","They needed less irrigation per crop","They were exempt from fertiliser costs","They received a higher official price per quintal"],"explanation":"Fertiliser, pesticides and irrigation raised cultivation costs. Farmers with more capital could pay these costs earlier."},
+    {"stem":"पंजाब में बड़े किसानों को अधिक उपज देने वाले बीजों का लाभ अक्सर पहले क्यों मिला?","options":["वे खेती के सभी ज़रूरी खर्च उठा सकते थे","उन्हें फ़सल के लिए कम सिंचाई की ज़रूरत थी","उन्हें खाद मुफ़्त मिलती थी","उन्हें प्रति क्विंटल ज़्यादा सरकारी भाव मिलता था"],"explanation":"खाद, कीटनाशक और सिंचाई से लागत बढ़ी। अधिक पूँजी वाले किसान ये खर्च पहले उठा सके।"},
+    {"stem":"ਪੰਜਾਬ ਵਿੱਚ ਵੱਡੇ ਕਿਸਾਨਾਂ ਨੂੰ ਵੱਧ ਝਾੜ ਦੇਣ ਵਾਲੇ ਬੀਜਾਂ ਦਾ ਲਾਭ ਅਕਸਰ ਪਹਿਲਾਂ ਕਿਉਂ ਮਿਲਿਆ?","options":["ਉਹ ਖੇਤੀ ਦੇ ਸਾਰੇ ਲੋੜੀਂਦੇ ਖ਼ਰਚੇ ਚੁੱਕ ਸਕਦੇ ਸਨ","ਉਨ੍ਹਾਂ ਦੀ ਫ਼ਸਲ ਨੂੰ ਘੱਟ ਪਾਣੀ ਦੀ ਲੋੜ ਸੀ","ਉਨ੍ਹਾਂ ਨੂੰ ਖਾਦ ਮੁਫ਼ਤ ਮਿਲਦੀ ਸੀ","ਉਨ੍ਹਾਂ ਨੂੰ ਪ੍ਰਤੀ ਕੁਇੰਟਲ ਵੱਧ ਸਰਕਾਰੀ ਭਾਅ ਮਿਲਦਾ ਸੀ"],"explanation":"ਖਾਦਾਂ, ਕੀਟਨਾਸ਼ਕਾਂ ਤੇ ਸਿੰਜਾਈ ਨਾਲ ਲਾਗਤ ਵਧੀ। ਵੱਧ ਪੂੰਜੀ ਵਾਲੇ ਕਿਸਾਨ ਇਹ ਖ਼ਰਚੇ ਪਹਿਲਾਂ ਚੁੱਕ ਸਕੇ।"}),
+  // https://www.pau.edu/content/downloads/compendium.pdf#page=22
+  G("PGK-001-GAP-723","greenRevolution","Medium",1,
+    {"stem":"From which country did India obtain the semi-dwarf wheat varieties Sonora 64 and Lerma Rojo 64?","options":["Australia","Mexico","Japan","Philippines"],"explanation":"The Mexican wheats outyielded the Indian varieties used for comparison in early trials."},
+    {"stem":"भारत को सोनोरा 64 और लर्मा रोजो 64 नाम की कम कद वाली गेहूँ की किस्में किस देश से मिलीं?","options":["ऑस्ट्रेलिया","मेक्सिको","जापान","फ़िलीपींस"],"explanation":"शुरुआती परीक्षणों में इनकी उपज तुलना के लिए बोई गई भारतीय किस्मों से अधिक थी।"},
+    {"stem":"ਭਾਰਤ ਨੂੰ ਸੋਨੋਰਾ 64 ਤੇ ਲਰਮਾ ਰੋਜੋ 64 ਨਾਂ ਦੀਆਂ ਮਧਰੇ ਕੱਦ ਵਾਲੀਆਂ ਕਣਕ ਦੀਆਂ ਕਿਸਮਾਂ ਕਿਸ ਦੇਸ਼ ਤੋਂ ਮਿਲੀਆਂ?","options":["ਆਸਟਰੇਲੀਆ","ਮੈਕਸੀਕੋ","ਜਪਾਨ","ਫਿਲੀਪੀਨਜ਼"],"explanation":"ਮੁੱਢਲੇ ਤਜਰਬਿਆਂ ਵਿੱਚ ਇਨ੍ਹਾਂ ਦਾ ਝਾੜ ਤੁਲਨਾ ਲਈ ਬੀਜੀਆਂ ਭਾਰਤੀ ਕਿਸਮਾਂ ਨਾਲੋਂ ਵੱਧ ਸੀ।"}),
+  // https://www.pau.edu/content/downloads/compendium.pdf#page=22
+  G("PGK-001-GAP-724","greenRevolution","Hard",2,
+    {"stem":"Which disease limited the cultivation of Sonora 64 wheat in Punjab?","options":["Karnal bunt","Powdery mildew","Yellow rust","Loose smut"],"explanation":"Sonora 64 was susceptible to yellow rust. Lerma Rojo 64 gained wider acceptance in Punjab."},
+    {"stem":"पंजाब में सोनोरा 64 गेहूँ का प्रसार किस रोग के कारण सीमित रहा?","options":["करनाल बंट","चूर्णिल आसिता","पीला रतुआ","अनावृत कंडुआ"],"explanation":"सोनोरा 64 में पीला रतुआ आसानी से लग जाता था। पंजाब में लर्मा रोजो 64 अधिक अपनाई गई।"},
+    {"stem":"ਪੰਜਾਬ ਵਿੱਚ ਸੋਨੋਰਾ 64 ਕਣਕ ਦੀ ਕਾਸ਼ਤ ਕਿਸ ਬਿਮਾਰੀ ਕਾਰਨ ਸੀਮਤ ਰਹੀ?","options":["ਕਰਨਾਲ ਬੰਟ","ਚਿੱਟੋਂ","ਪੀਲੀ ਕੁੰਗੀ","ਕਾਂਗਿਆਰੀ"],"explanation":"ਸੋਨੋਰਾ 64 ਨੂੰ ਪੀਲੀ ਕੁੰਗੀ ਛੇਤੀ ਲੱਗ ਜਾਂਦੀ ਸੀ। ਪੰਜਾਬ ਵਿੱਚ ਲਰਮਾ ਰੋਜੋ 64 ਵੱਧ ਅਪਣਾਈ ਗਈ।"}),
+  // https://icar.gov.in/sites/default/files/2022-12/Indian-Agriculture-after-Independence.pdf#page=105
+  G("PGK-001-GAP-725","greenRevolution","Easy",0,
+    {"stem":"Kalyan Sona and Sonalika helped increase the yield of which crop during the Green Revolution?","options":["Wheat","Maize","Rice","Barley"],"explanation":"Both were semi-dwarf wheat varieties introduced during the late 1960s."},
+    {"stem":"हरित क्रांति में कल्याण सोना और सोनालिका से किस फ़सल की उपज बढ़ी?","options":["गेहूँ","मक्का","धान","जौ"],"explanation":"दोनों कम कद वाली गेहूँ की किस्में थीं जो 1960 के दशक के अंत में आईं।"},
+    {"stem":"ਹਰੀ ਕ੍ਰਾਂਤੀ ਵੇਲੇ ਕਲਿਆਣ ਸੋਨਾ ਤੇ ਸੋਨਾਲਿਕਾ ਨਾਲ ਕਿਹੜੀ ਫ਼ਸਲ ਦਾ ਝਾੜ ਵਧਿਆ?","options":["ਕਣਕ","ਮੱਕੀ","ਝੋਨਾ","ਜੌਂ"],"explanation":"ਦੋਵੇਂ ਮਧਰੇ ਕੱਦ ਵਾਲੀਆਂ ਕਣਕ ਦੀਆਂ ਕਿਸਮਾਂ ਸਨ ਜੋ 1960 ਦੇ ਦਹਾਕੇ ਦੇ ਅਖੀਰ ਵਿੱਚ ਆਈਆਂ।"}),
+  // https://www.pau.edu/content/downloads/compendium.pdf#page=29
+  G("PGK-001-GAP-726","greenRevolution","Medium",1,
+    {"stem":"Which rice variety became popular in Punjab in the late 1960s for its short stature and high yield?","options":["PR 120","IR 8","PR 114","PR 106"],"explanation":"Punjab Agricultural University lists IR 8 for 1968. The other varieties came later."},
+    {"stem":"1960 के दशक के अंत में धान की कौन सी किस्म कम ऊँचाई और अधिक उपज के कारण पंजाब में लोकप्रिय हुई?","options":["पीआर 120","आईआर 8","पीआर 114","पीआर 106"],"explanation":"पंजाब कृषि विश्वविद्यालय की सूची में आईआर 8 का वर्ष 1968 है। बाकी किस्में बाद में आईं।"},
+    {"stem":"1960 ਦੇ ਦਹਾਕੇ ਦੇ ਅਖੀਰ ਵਿੱਚ ਝੋਨੇ ਦੀ ਕਿਹੜੀ ਕਿਸਮ ਮਧਰੇ ਕੱਦ ਤੇ ਵੱਧ ਝਾੜ ਕਾਰਨ ਪੰਜਾਬ ਵਿੱਚ ਹਰਮਨਪਿਆਰੀ ਹੋਈ?","options":["ਪੀਆਰ 120","ਆਈਆਰ 8","ਪੀਆਰ 114","ਪੀਆਰ 106"],"explanation":"ਪੰਜਾਬ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ ਦੀ ਸੂਚੀ ਵਿੱਚ ਆਈਆਰ 8 ਦਾ ਸਾਲ 1968 ਹੈ। ਬਾਕੀ ਕਿਸਮਾਂ ਬਾਅਦ ਵਿੱਚ ਆਈਆਂ।"}),
+  // https://www.pau.edu/content/downloads/compendium.pdf#page=29
+  G("PGK-001-GAP-727","greenRevolution","Hard",0,
+    {"stem":"In 1976, Punjab released PR 106. What type of rice is it?","options":["Fine-grained non-basmati rice","Aromatic basmati rice","Short-grained aromatic rice","Coarse-grained rice"],"explanation":"PR 106 is a high-yielding non-basmati variety with long, slender grains."},
+    {"stem":"1976 में पंजाब में जारी पीआर 106 किस तरह के धान की किस्म है?","options":["महीन दाने वाला गैर-बासमती","सुगंधित बासमती","छोटे दाने वाला सुगंधित धान","मोटे दाने वाला धान"],"explanation":"पीआर 106 लंबे और पतले दानों वाली अधिक उपज देने वाली गैर-बासमती किस्म है।"},
+    {"stem":"1976 ਵਿੱਚ ਪੰਜਾਬ ਵਿੱਚ ਜਾਰੀ ਹੋਈ ਪੀਆਰ 106 ਝੋਨੇ ਦੀ ਕਿਸ ਤਰ੍ਹਾਂ ਦੀ ਕਿਸਮ ਹੈ?","options":["ਬਰੀਕ ਦਾਣੇ ਵਾਲੀ ਗ਼ੈਰ-ਬਾਸਮਤੀ","ਖ਼ੁਸ਼ਬੂਦਾਰ ਬਾਸਮਤੀ","ਛੋਟੇ ਦਾਣੇ ਵਾਲੀ ਖ਼ੁਸ਼ਬੂਦਾਰ ਕਿਸਮ","ਮੋਟੇ ਦਾਣੇ ਵਾਲੀ"],"explanation":"ਪੀਆਰ 106 ਲੰਮੇ ਤੇ ਪਤਲੇ ਦਾਣਿਆਂ ਵਾਲੀ ਵੱਧ ਝਾੜ ਦੇਣ ਵਾਲੀ ਗ਼ੈਰ-ਬਾਸਮਤੀ ਕਿਸਮ ਹੈ।"}),
 ]);
 
 export function generatePgkSyllabusGapReviewV1(locale: PgkGapLocaleV1): readonly PgkGapQuestionV1[] {
