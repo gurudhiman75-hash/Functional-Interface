@@ -4275,6 +4275,246 @@ export const PGK_001_SYLLABUS_GAP_CONCEPTS_V1: readonly PgkGapConceptV1[] = Obje
     {"stem":"Which sequence correctly orders the challenges to Mughal power in eighteenth-century Punjab?","options":["Nadir Shah → Abdali → Maratha advance","Nadir Shah → Maratha advance → first Abdali invasion","Abdali → Nadir Shah → Maratha advance","Maratha advance → Abdali → Nadir Shah"],"explanation":"The Persian invasion came first. Afghan incursions began before the Marathas advanced into Punjab."},
     {"stem":"अठारहवीं सदी में पंजाब की मुगल सत्ता के सामने आई चुनौतियों का सही क्रम क्या है?","options":["नादिर शाह → अब्दाली → मराठों की चढ़ाई","नादिर शाह → मराठों की चढ़ाई → अब्दाली का पहला हमला","अब्दाली → नादिर शाह → मराठों की चढ़ाई","मराठों की चढ़ाई → अब्दाली → नादिर शाह"],"explanation":"पहले फ़ारसी आक्रमण हुआ। मराठों के पंजाब पहुँचने से पहले अफ़गान हमले शुरू हो चुके थे।"},
     {"stem":"ਅਠਾਰ੍ਹਵੀਂ ਸਦੀ ਵਿੱਚ ਪੰਜਾਬ ਦੀ ਮੁਗ਼ਲ ਸੱਤਾ ਨੂੰ ਆਈਆਂ ਚੁਣੌਤੀਆਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕੀ ਹੈ?","options":["ਨਾਦਰ ਸ਼ਾਹ → ਅਬਦਾਲੀ → ਮਰਾਠਿਆਂ ਦੀ ਚੜ੍ਹਾਈ","ਨਾਦਰ ਸ਼ਾਹ → ਮਰਾਠਿਆਂ ਦੀ ਚੜ੍ਹਾਈ → ਅਬਦਾਲੀ ਦਾ ਪਹਿਲਾ ਹਮਲਾ","ਅਬਦਾਲੀ → ਨਾਦਰ ਸ਼ਾਹ → ਮਰਾਠਿਆਂ ਦੀ ਚੜ੍ਹਾਈ","ਮਰਾਠਿਆਂ ਦੀ ਚੜ੍ਹਾਈ → ਅਬਦਾਲੀ → ਨਾਦਰ ਸ਼ਾਹ"],"explanation":"ਪਹਿਲਾਂ ਫ਼ਾਰਸੀ ਹਮਲਾ ਹੋਇਆ। ਮਰਾਠਿਆਂ ਦੇ ਪੰਜਾਬ ਪੁੱਜਣ ਤੋਂ ਪਹਿਲਾਂ ਅਫ਼ਗਾਨ ਹਮਲੇ ਸ਼ੁਰੂ ਹੋ ਚੁੱਕੇ ਸਨ।"}),
+  // https://philoid.com/ncert/chapter/lehs202
+  G("PGK-001-GAP-840","sufiCentres","Easy",0,
+    {"stem":"Which word denotes a chain of Sufi teachers and disciples?","options":["Silsila","Khanqah","Dargah","Ziyarat"],"explanation":"A silsila traced how spiritual teaching passed from one master to the next."},
+    {"stem":"सूफ़ी गुरुओं और शिष्यों की परंपरा को क्या कहा जाता था?","options":["सिलसिला","ख़ानक़ाह","दरगाह","ज़ियारत"],"explanation":"सिलसिला बताता था कि एक पीढ़ी से दूसरी तक तालीम कैसे पहुँची।"},
+    {"stem":"ਸੂਫ਼ੀ ਪੀਰਾਂ ਤੇ ਉਨ੍ਹਾਂ ਦੇ ਮੁਰੀਦਾਂ ਦੀ ਲੜੀ ਨੂੰ ਕੀ ਕਿਹਾ ਜਾਂਦਾ ਸੀ?","options":["ਸਿਲਸਿਲਾ","ਖ਼ਾਨਕਾਹ","ਦਰਗਾਹ","ਜ਼ਿਆਰਤ"],"explanation":"ਸਿਲਸਿਲੇ ਤੋਂ ਪਤਾ ਲੱਗਦਾ ਸੀ ਕਿ ਸਿੱਖਿਆ ਇੱਕ ਪੀੜ੍ਹੀ ਤੋਂ ਅਗਲੀ ਤੱਕ ਕਿਵੇਂ ਪਹੁੰਚੀ।"}),
+  // https://philoid.com/ncert/chapter/lehs202
+  G("PGK-001-GAP-841","sufiCentres","Easy",0,
+    {"stem":"Where did disciples live and receive instruction from a Sufi shaikh?","options":["Khanqah","Silsila","Ziyarat","Dargah"],"explanation":"A khanqah was a centre for teaching and hospitality. Travellers could also stay there."},
+    {"stem":"सूफ़ी शेख़ के शिष्य कहाँ रहकर उनसे शिक्षा लेते थे?","options":["ख़ानक़ाह","सिलसिला","ज़ियारत","दरगाह"],"explanation":"ख़ानक़ाह में शिक्षा दी जाती थी और मुसाफ़िरों को भी ठहराया जाता था।"},
+    {"stem":"ਸੂਫ਼ੀ ਸ਼ੇਖ਼ ਦੇ ਮੁਰੀਦ ਕਿੱਥੇ ਰਹਿ ਕੇ ਉਨ੍ਹਾਂ ਤੋਂ ਸਿੱਖਿਆ ਲੈਂਦੇ ਸਨ?","options":["ਖ਼ਾਨਕਾਹ","ਸਿਲਸਿਲਾ","ਜ਼ਿਆਰਤ","ਦਰਗਾਹ"],"explanation":"ਖ਼ਾਨਕਾਹ ਵਿੱਚ ਮੁਰੀਦ ਸਿੱਖਿਆ ਲੈਂਦੇ ਸਨ ਤੇ ਮੁਸਾਫ਼ਰ ਵੀ ਠਹਿਰ ਸਕਦੇ ਸਨ।"}),
+  // https://philoid.com/ncert/chapter/lehs202
+  G("PGK-001-GAP-842","sufiCentres","Easy",2,
+    {"stem":"Which term did Sufis use for a disciple who accepted a pir’s guidance?","options":["Khalifa","Sajjada Nashin","Murid","Murshid"],"explanation":"The murid accepted guidance from a pir, also called a murshid."},
+    {"stem":"पीर से शिक्षा लेने वाले शिष्य को क्या कहा जाता था?","options":["ख़लीफ़ा","सज्जादानशीन","मुरीद","मुर्शिद"],"explanation":"मुरीद अपने पीर से मार्गदर्शन लेता था। पीर को मुर्शिद भी कहते थे।"},
+    {"stem":"ਪੀਰ ਤੋਂ ਸਿੱਖਿਆ ਲੈਣ ਵਾਲੇ ਚੇਲੇ ਨੂੰ ਕੀ ਕਿਹਾ ਜਾਂਦਾ ਸੀ?","options":["ਖ਼ਲੀਫ਼ਾ","ਸੱਜਾਦਾਨਸ਼ੀਨ","ਮੁਰੀਦ","ਮੁਰਸ਼ਦ"],"explanation":"ਮੁਰੀਦ ਆਪਣੇ ਪੀਰ ਤੋਂ ਸੇਧ ਲੈਂਦਾ ਸੀ। ਪੀਰ ਨੂੰ ਮੁਰਸ਼ਦ ਵੀ ਕਿਹਾ ਜਾਂਦਾ ਸੀ।"}),
+  // https://philoid.com/ncert/chapter/lehs202
+  G("PGK-001-GAP-843","sufiCentres","Medium",1,
+    {"stem":"Which title did a Sufi shaikh give a disciple authorised to represent him?","options":["Sajjada Nashin","Khalifa","Murshid","Murid"],"explanation":"A khalifa could carry the master's teachings to a new centre."},
+    {"stem":"सूफ़ी शेख़ अपनी ओर से काम करने का अधिकार पाने वाले शिष्य को क्या उपाधि देते थे?","options":["सज्जादानशीन","ख़लीफ़ा","मुर्शिद","मुरीद"],"explanation":"ख़लीफ़ा अपने गुरु की शिक्षा दूसरे केंद्र तक पहुँचा सकता था।"},
+    {"stem":"ਸੂਫ਼ੀ ਸ਼ੇਖ਼ ਆਪਣੇ ਵੱਲੋਂ ਨੁਮਾਇੰਦਗੀ ਕਰਨ ਦਾ ਹੱਕ ਕਿਸ ਖ਼ਿਤਾਬ ਨਾਲ ਦਿੰਦੇ ਸਨ?","options":["ਸੱਜਾਦਾਨਸ਼ੀਨ","ਖ਼ਲੀਫ਼ਾ","ਮੁਰਸ਼ਦ","ਮੁਰੀਦ"],"explanation":"ਖ਼ਲੀਫ਼ਾ ਆਪਣੇ ਪੀਰ ਦੀ ਸਿੱਖਿਆ ਕਿਸੇ ਹੋਰ ਥਾਂ ਵੀ ਫੈਲਾ ਸਕਦਾ ਸੀ।"}),
+  // https://philoid.com/ncert/chapter/lehs202
+  G("PGK-001-GAP-844","sufiCentres","Medium",3,
+    {"stem":"What was the Chishti practice of listening to devotional verse set to music called?","options":["Baiat","Zikr","Ziyarat","Sama"],"explanation":"Sama centred on listening. Qawwals performed verse at these gatherings."},
+    {"stem":"चिश्ती परंपरा में सुर में गाए गए भक्ति पद सुनने की प्रथा क्या कहलाती थी?","options":["बैअत","ज़िक्र","ज़ियारत","समा"],"explanation":"समा में क़व्वालों का गाया हुआ कलाम ध्यान से सुना जाता था।"},
+    {"stem":"ਚਿਸ਼ਤੀ ਪਰੰਪਰਾ ਵਿੱਚ ਸੁਰਾਂ ਨਾਲ ਗਾਇਆ ਕਲਾਮ ਸੁਣਨ ਦੀ ਰੀਤ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਸਨ?","options":["ਬੈਅਤ","ਜ਼ਿਕਰ","ਜ਼ਿਆਰਤ","ਸਮਾ"],"explanation":"ਸਮਾ ਦੀ ਮਹਿਫ਼ਲ ਵਿੱਚ ਕੱਵਾਲਾਂ ਦਾ ਗਾਇਆ ਕਲਾਮ ਧਿਆਨ ਨਾਲ ਸੁਣਿਆ ਜਾਂਦਾ ਸੀ।"}),
+  // https://philoid.com/ncert/chapter/lehs202
+  G("PGK-001-GAP-845","sufiCentres","Medium",2,
+    {"stem":"Which Sufi practice involves repeating the names of God, silently or aloud?","options":["Baiat","Ziyarat","Zikr","Sama"],"explanation":"Zikr means remembrance. Repetition helps keep the mind on God."},
+    {"stem":"ईश्वर के नाम मन में या बोलकर दोहराने की सूफ़ी साधना क्या कहलाती है?","options":["बैअत","ज़ियारत","ज़िक्र","समा"],"explanation":"ज़िक्र का अर्थ है याद करना। नाम दोहराकर मन ईश्वर में लगाया जाता है।"},
+    {"stem":"ਰੱਬ ਦੇ ਨਾਂ ਮਨ ਵਿੱਚ ਜਾਂ ਉੱਚੀ ਬੋਲ ਕੇ ਦੁਹਰਾਉਣ ਦੀ ਸੂਫ਼ੀ ਰੀਤ ਕੀ ਅਖਵਾਉਂਦੀ ਹੈ?","options":["ਬੈਅਤ","ਜ਼ਿਆਰਤ","ਜ਼ਿਕਰ","ਸਮਾ"],"explanation":"ਜ਼ਿਕਰ ਦਾ ਅਰਥ ਹੈ ਯਾਦ ਕਰਨਾ। ਨਾਂ ਦੁਹਰਾ ਕੇ ਮਨ ਰੱਬ ਨਾਲ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ।"}),
+  // https://philoid.com/ncert/chapter/lehs202
+  G("PGK-001-GAP-846","sufiCentres","Easy",0,
+    {"stem":"Which term describes a devotee's visit to a Sufi saint's shrine?","options":["Ziyarat","Zikr","Sama","Baiat"],"explanation":"Ziyarat is the visit itself. The shrine is called a dargah."},
+    {"stem":"सूफ़ी संत की दरगाह पर दर्शन के लिए जाने को क्या कहते हैं?","options":["ज़ियारत","ज़िक्र","समा","बैअत"],"explanation":"दरगाह उस स्थान को और ज़ियारत वहाँ दर्शन के लिए जाने को कहते हैं।"},
+    {"stem":"ਸੂਫ਼ੀ ਸੰਤ ਦੀ ਦਰਗਾਹ ਦੇ ਦਰਸ਼ਨਾਂ ਲਈ ਜਾਣ ਨੂੰ ਕੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ?","options":["ਜ਼ਿਆਰਤ","ਜ਼ਿਕਰ","ਸਮਾ","ਬੈਅਤ"],"explanation":"ਦਰਗਾਹ ਥਾਂ ਦਾ ਨਾਂ ਹੈ ਤੇ ਉੱਥੇ ਦਰਸ਼ਨਾਂ ਲਈ ਜਾਣ ਨੂੰ ਜ਼ਿਆਰਤ ਕਹਿੰਦੇ ਹਨ।"}),
+  // https://ncert.nic.in/textbook/pdf/lhhs202.pdf#page=26
+  G("PGK-001-GAP-847","sufiCentres","Medium",2,
+    {"stem":"A disciple records his master's conversations at a khanqah. What type of source does this produce?","options":["Diwan","Tazkira","Malfuzat","Maktubat"],"explanation":"Malfuzat preserve spoken conversations. Maktubat collect letters."},
+    {"stem":"कोई शिष्य ख़ानक़ाह में अपने गुरु की बातचीत लिखता है। यह किस प्रकार का स्रोत है?","options":["दीवान","तज़किरा","मलफ़ूज़ात","मकतूबात"],"explanation":"मलफ़ूज़ात में बातचीत और मकतूबात में चिट्ठियाँ संकलित होती हैं।"},
+    {"stem":"ਇੱਕ ਮੁਰੀਦ ਖ਼ਾਨਕਾਹ ਵਿੱਚ ਆਪਣੇ ਪੀਰ ਦੀਆਂ ਗੱਲਾਂ ਲਿਖਦਾ ਹੈ। ਅਜਿਹੇ ਸੰਗ੍ਰਹਿ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?","options":["ਦੀਵਾਨ","ਤਜ਼ਕਿਰਾ","ਮਲਫ਼ੂਜ਼ਾਤ","ਮਕਤੂਬਾਤ"],"explanation":"ਮਲਫ਼ੂਜ਼ਾਤ ਵਿੱਚ ਗੱਲਬਾਤ ਤੇ ਮਕਤੂਬਾਤ ਵਿੱਚ ਚਿੱਠੀਆਂ ਇਕੱਠੀਆਂ ਕੀਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।"}),
+  // https://ncert.nic.in/textbook/pdf/lhhs202.pdf#page=26
+  G("PGK-001-GAP-848","sufiCentres","Hard",0,
+    {"stem":"A Persian work gives short lives of several Sufi saints. To which genre does it belong?","options":["Tazkira","Malfuzat","Diwan","Maktubat"],"explanation":"A tazkira brings together biographical accounts, often arranged by spiritual lineage."},
+    {"stem":"एक फ़ारसी ग्रंथ में कई सूफ़ी संतों की संक्षिप्त जीवनियाँ हैं। वह किस विधा का है?","options":["तज़किरा","मलफ़ूज़ात","दीवान","मकतूबात"],"explanation":"तज़किरों में अक्सर एक सिलसिले के संतों की जीवनियाँ साथ दी जाती थीं।"},
+    {"stem":"ਫ਼ਾਰਸੀ ਦੀ ਇੱਕ ਕਿਤਾਬ ਵਿੱਚ ਕਈ ਸੂਫ਼ੀ ਸੰਤਾਂ ਦੇ ਸੰਖੇਪ ਜੀਵਨ ਬਿਰਤਾਂਤ ਹਨ। ਇਹ ਕਿਹੜੀ ਵੰਨਗੀ ਹੈ?","options":["ਤਜ਼ਕਿਰਾ","ਮਲਫ਼ੂਜ਼ਾਤ","ਦੀਵਾਨ","ਮਕਤੂਬਾਤ"],"explanation":"ਤਜ਼ਕਿਰੇ ਵਿੱਚ ਅਕਸਰ ਇੱਕੋ ਸਿਲਸਿਲੇ ਦੇ ਸੰਤਾਂ ਦੇ ਜੀਵਨ ਬਿਰਤਾਂਤ ਇਕੱਠੇ ਦਿੱਤੇ ਜਾਂਦੇ ਸਨ।"}),
+  // https://www.iranicaonline.org/articles/hojviri-abul-hasan-ali/
+  G("PGK-001-GAP-849","sufiCentres","Easy",2,
+    {"stem":"Which Sufi is popularly known as Data Ganj Bakhsh?","options":["Bahauddin Zakariya","Fariduddin Masud","Ali Hujwiri","Ahmad Sirhindi"],"explanation":"This is the popular title of Ali Hujwiri, whose shrine is in Lahore."},
+    {"stem":"किस सूफ़ी को दाता गंज बख़्श के नाम से जाना जाता है?","options":["बहाउद्दीन ज़करिया","फ़रीदुद्दीन मसऊद","अली हुजवेरी","अहमद सरहिंदी"],"explanation":"यह लाहौर में दफ़न अली हुजवेरी का प्रचलित ख़िताब है।"},
+    {"stem":"ਕਿਹੜੇ ਸੂਫ਼ੀ ਨੂੰ ਦਾਤਾ ਗੰਜ ਬਖ਼ਸ਼ ਦੇ ਨਾਂ ਨਾਲ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ?","options":["ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ","ਫ਼ਰੀਦੁੱਦੀਨ ਮਸਊਦ","ਅਲੀ ਹੁਜਵੇਰੀ","ਅਹਿਮਦ ਸਰਹਿੰਦੀ"],"explanation":"ਇਹ ਅਲੀ ਹੁਜਵੇਰੀ ਦਾ ਮਸ਼ਹੂਰ ਖ਼ਿਤਾਬ ਹੈ। ਉਨ੍ਹਾਂ ਦੀ ਦਰਗਾਹ ਲਾਹੌਰ ਵਿੱਚ ਹੈ।"}),
+  // https://www.iranicaonline.org/articles/kasf_al_mahjub_hojviri/
+  G("PGK-001-GAP-850","sufiCentres","Medium",3,
+    {"stem":"Which treatise on Sufism did Ali Hujwiri write?","options":["Safinat al-Auliya","Fawaid al-Fuad","Sakinat al-Auliya","Kashf al-Mahjub"],"explanation":"Kashf al-Mahjub explains Sufi teachings and describes earlier masters."},
+    {"stem":"अली हुजवेरी ने सूफ़ी मत पर कौन-सा ग्रंथ लिखा?","options":["सफ़ीनत-उल-औलिया","फ़वाइद-उल-फ़ुआद","सकीनत-उल-औलिया","कश्फ़-उल-महजूब"],"explanation":"कश्फ़-उल-महजूब में सूफ़ी विचारों और पहले के संतों का वर्णन है।"},
+    {"stem":"ਅਲੀ ਹੁਜਵੇਰੀ ਨੇ ਸੂਫ਼ੀ ਮਤ ਬਾਰੇ ਕਿਹੜੀ ਕਿਤਾਬ ਲਿਖੀ?","options":["ਸਫ਼ੀਨਤ-ਉਲ-ਔਲੀਆ","ਫ਼ਵਾਇਦ-ਉਲ-ਫ਼ੁਆਦ","ਸਕੀਨਤ-ਉਲ-ਔਲੀਆ","ਕਸ਼ਫ਼-ਉਲ-ਮਹਜੂਬ"],"explanation":"ਕਸ਼ਫ਼-ਉਲ-ਮਹਜੂਬ ਵਿੱਚ ਸੂਫ਼ੀ ਵਿਚਾਰਾਂ ਤੇ ਪਹਿਲਾਂ ਹੋਏ ਸੰਤਾਂ ਦਾ ਵੇਰਵਾ ਹੈ।"}),
+  // https://www.iranicaonline.org/articles/kasf_al_mahjub_hojviri/
+  G("PGK-001-GAP-851","sufiCentres","Medium",3,
+    {"stem":"In which language was Kashf al-Mahjub originally written?","options":["Punjabi","Turkish","Arabic","Persian"],"explanation":"Hujwiri’s work is one of the earliest surviving Persian studies of Sufism."},
+    {"stem":"कश्फ़-उल-महजूब मूल रूप से किस भाषा में लिखा गया था?","options":["पंजाबी","तुर्की","अरबी","फ़ारसी"],"explanation":"हुजवेरी का ग्रंथ सूफ़ी मत पर फ़ारसी में लिखे आरंभिक उपलब्ध ग्रंथों में गिना जाता है।"},
+    {"stem":"ਕਸ਼ਫ਼-ਉਲ-ਮਹਜੂਬ ਮੂਲ ਰੂਪ ਵਿੱਚ ਕਿਸ ਭਾਸ਼ਾ ਵਿੱਚ ਲਿਖੀ ਗਈ ਸੀ?","options":["ਪੰਜਾਬੀ","ਤੁਰਕੀ","ਅਰਬੀ","ਫ਼ਾਰਸੀ"],"explanation":"ਹੁਜਵੇਰੀ ਦੀ ਇਹ ਰਚਨਾ ਸੂਫ਼ੀ ਮਤ ਬਾਰੇ ਫ਼ਾਰਸੀ ਵਿੱਚ ਲਿਖੀਆਂ ਮੁੱਢਲੀਆਂ ਕਿਤਾਬਾਂ ਵਿੱਚੋਂ ਹੈ।"}),
+  // https://www.iranicaonline.org/articles/hojviri-abul-hasan-ali/
+  G("PGK-001-GAP-852","sufiCentres","Medium",1,
+    {"stem":"In which century was Ali Hujwiri active in Lahore?","options":["Fifteenth","Eleventh","Thirteenth","Seventeenth"],"explanation":"Hujwiri lived in the eleventh century, well before Baba Farid settled at Ajodhan."},
+    {"stem":"अली हुजवेरी लाहौर में किस शताब्दी में सक्रिय थे?","options":["पंद्रहवीं","ग्यारहवीं","तेरहवीं","सत्रहवीं"],"explanation":"हुजवेरी ग्यारहवीं शताब्दी में हुए। बाबा फ़रीद बहुत बाद में अजोधन में बसे।"},
+    {"stem":"ਅਲੀ ਹੁਜਵੇਰੀ ਲਾਹੌਰ ਵਿੱਚ ਕਿਹੜੀ ਸਦੀ ਦੌਰਾਨ ਸਰਗਰਮ ਸਨ?","options":["ਪੰਦਰ੍ਹਵੀਂ","ਗਿਆਰ੍ਹਵੀਂ","ਤੇਰ੍ਹਵੀਂ","ਸਤਾਰ੍ਹਵੀਂ"],"explanation":"ਹੁਜਵੇਰੀ ਗਿਆਰ੍ਹਵੀਂ ਸਦੀ ਵਿੱਚ ਹੋਏ। ਬਾਬਾ ਫ਼ਰੀਦ ਇਸ ਤੋਂ ਕਾਫ਼ੀ ਬਾਅਦ ਅਜੋਧਨ ਵਿੱਚ ਵਸੇ।"}),
+  // https://auqaf.punjab.gov.pk/shrine-baba-farid
+  G("PGK-001-GAP-853","sufiCentres","Easy",0,
+    {"stem":"Which name appears with the title Ganj Shakar in accounts of Baba Farid?","options":["Fariduddin Masud","Bahauddin Zakariya","Ali Hujwiri","Ahmad Sirhindi"],"explanation":"Fariduddin Masud was known as Ganj Shakar. Khwaja Ghulam Farid was a much later poet."},
+    {"stem":"बाबा फ़रीद के जीवन वृत्त में गंज शकर के साथ कौन-सा नाम मिलता है?","options":["फ़रीदुद्दीन मसऊद","बहाउद्दीन ज़करिया","अली हुजवेरी","अहमद सरहिंदी"],"explanation":"फ़रीदुद्दीन मसऊद को गंज शकर कहा गया। ख़्वाजा ग़ुलाम फ़रीद बहुत बाद के कवि थे।"},
+    {"stem":"ਬਾਬਾ ਫ਼ਰੀਦ ਦੇ ਜੀਵਨ ਬਿਰਤਾਂਤ ਵਿੱਚ ਗੰਜ ਸ਼ੱਕਰ ਦੇ ਨਾਲ ਕਿਹੜਾ ਨਾਂ ਮਿਲਦਾ ਹੈ?","options":["ਫ਼ਰੀਦੁੱਦੀਨ ਮਸਊਦ","ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ","ਅਲੀ ਹੁਜਵੇਰੀ","ਅਹਿਮਦ ਸਰਹਿੰਦੀ"],"explanation":"ਫ਼ਰੀਦੁੱਦੀਨ ਮਸਊਦ ਨੂੰ ਗੰਜ ਸ਼ੱਕਰ ਕਿਹਾ ਜਾਂਦਾ ਸੀ। ਖ਼ਵਾਜਾ ਗ਼ੁਲਾਮ ਫ਼ਰੀਦ ਬਹੁਤ ਬਾਅਦ ਦੇ ਕਵੀ ਸਨ।"}),
+  // https://www.iranicaonline.org/articles/ganj-e-sakar-farid-al-din-masud/
+  G("PGK-001-GAP-854","sufiCentres","Medium",0,
+    {"stem":"Who initiated Baba Farid into the Chishti path?","options":["Qutbuddin Bakhtiyar Kaki","Baqi Billah","Umar Suhrawardi","Mulla Shah"],"explanation":"Bakhtiyar Kaki met Farid when the latter was a student in Multan."},
+    {"stem":"बाबा फ़रीद को चिश्ती सिलसिले में किसने दीक्षा दी?","options":["क़ुतुबुद्दीन बख़्तियार काकी","बाक़ी बिल्लाह","उमर सुहरावर्दी","मुल्ला शाह"],"explanation":"बख़्तियार काकी से फ़रीद की मुलाक़ात मुल्तान में पढ़ाई के दौरान हुई।"},
+    {"stem":"ਬਾਬਾ ਫ਼ਰੀਦ ਨੂੰ ਚਿਸ਼ਤੀ ਸਿਲਸਿਲੇ ਵਿੱਚ ਕਿਸ ਨੇ ਸ਼ਾਮਲ ਕੀਤਾ?","options":["ਕੁਤਬੁੱਦੀਨ ਬਖ਼ਤਿਆਰ ਕਾਕੀ","ਬਾਕੀ ਬਿੱਲਾਹ","ਉਮਰ ਸੁਹਰਵਰਦੀ","ਮੁੱਲਾ ਸ਼ਾਹ"],"explanation":"ਫ਼ਰੀਦ ਦੀ ਮੁਲਾਕਾਤ ਬਖ਼ਤਿਆਰ ਕਾਕੀ ਨਾਲ ਮੁਲਤਾਨ ਵਿੱਚ ਪੜ੍ਹਾਈ ਵੇਲੇ ਹੋਈ।"}),
+  // https://www.iranicaonline.org/articles/ganj-e-sakar-farid-al-din-masud/
+  G("PGK-001-GAP-855","sufiCentres","Medium",3,
+    {"stem":"Baba Farid’s birthplace, Kothewal, was near which city?","options":["Sirhind","Pakpattan","Lahore","Multan"],"explanation":"Kothewal lay near Multan. Ajodhan became the centre of his later life."},
+    {"stem":"बाबा फ़रीद का जन्मस्थान कोठेवाल किस शहर के निकट था?","options":["सरहिंद","पाकपत्तन","लाहौर","मुल्तान"],"explanation":"कोठेवाल मुल्तान के पास था। बाद में अजोधन उनकी गतिविधियों का केंद्र बना।"},
+    {"stem":"ਬਾਬਾ ਫ਼ਰੀਦ ਦਾ ਜਨਮ ਅਸਥਾਨ ਕੋਠੇਵਾਲ ਕਿਹੜੇ ਸ਼ਹਿਰ ਨੇੜੇ ਸੀ?","options":["ਸਰਹਿੰਦ","ਪਾਕਪਟਨ","ਲਾਹੌਰ","ਮੁਲਤਾਨ"],"explanation":"ਕੋਠੇਵਾਲ ਮੁਲਤਾਨ ਨੇੜੇ ਸੀ। ਬਾਅਦ ਵਿੱਚ ਅਜੋਧਨ ਉਨ੍ਹਾਂ ਦੀਆਂ ਸਰਗਰਮੀਆਂ ਦਾ ਕੇਂਦਰ ਬਣਿਆ।"}),
+  // https://www.iranicaonline.org/articles/hansavi/
+  G("PGK-001-GAP-856","sufiCentres","Hard",1,
+    {"stem":"Which of the following was a senior khalifa of Baba Farid at Hansi?","options":["Jalaluddin Bukhari","Jamaluddin Hansavi","Shah Rukn-e-Alam","Shah Inayat"],"explanation":"Jamaluddin Hansavi was a poet and a trusted representative of Baba Farid."},
+    {"stem":"हांसी में बाबा फ़रीद के प्रमुख ख़लीफ़ा कौन थे?","options":["जलालुद्दीन बुख़ारी","जमालुद्दीन हांसवी","शाह रुक्न-ए-आलम","शाह इनायत"],"explanation":"जमालुद्दीन हांसवी कवि और बाबा फ़रीद के विश्वस्त प्रतिनिधि थे।"},
+    {"stem":"ਹਾਂਸੀ ਵਿੱਚ ਬਾਬਾ ਫ਼ਰੀਦ ਦੇ ਪ੍ਰਮੁੱਖ ਖ਼ਲੀਫ਼ਾ ਕੌਣ ਸਨ?","options":["ਜਲਾਲੁੱਦੀਨ ਬੁਖ਼ਾਰੀ","ਜਮਾਲੁੱਦੀਨ ਹਾਂਸਵੀ","ਸ਼ਾਹ ਰੁਕਨ-ਏ-ਆਲਮ","ਸ਼ਾਹ ਇਨਾਇਤ"],"explanation":"ਜਮਾਲੁੱਦੀਨ ਹਾਂਸਵੀ ਕਵੀ ਅਤੇ ਬਾਬਾ ਫ਼ਰੀਦ ਦੇ ਭਰੋਸੇਯੋਗ ਨੁਮਾਇੰਦੇ ਸਨ।"}),
+  // https://www.thesikhencyclopedia.com/sri-guru-granth-sahib-and-guru-gobind-singhs-bani/slokas-of-shaikh-farid/
+  G("PGK-001-GAP-857","sufiCentres","Easy",0,
+    {"stem":"Which form accounts for most of Sheikh Farid’s compositions in the Guru Granth Sahib?","options":["Saloks","Chhants","Savaiyye","Vars"],"explanation":"Most are saloks. A smaller number of hymns appear under musical ragas."},
+    {"stem":"गुरु ग्रंथ साहिब में शेख़ फ़रीद की अधिकतर रचनाएँ किस रूप में हैं?","options":["सलोक","छंत","सवैये","वारें"],"explanation":"अधिकतर रचनाएँ सलोक हैं। कुछ शबद रागों के अंतर्गत भी मिलते हैं।"},
+    {"stem":"ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਸ਼ੇਖ਼ ਫ਼ਰੀਦ ਦੀਆਂ ਬਹੁਤੀਆਂ ਰਚਨਾਵਾਂ ਕਿਸ ਰੂਪ ਵਿੱਚ ਹਨ?","options":["ਸਲੋਕ","ਛੰਤ","ਸਵੱਈਏ","ਵਾਰਾਂ"],"explanation":"ਬਹੁਤੀਆਂ ਰਚਨਾਵਾਂ ਸਲੋਕ ਹਨ। ਕੁਝ ਸ਼ਬਦ ਰਾਗਾਂ ਹੇਠ ਵੀ ਦਰਜ ਹਨ।"}),
+  // https://philoid.com/ncert/chapter/lehs202
+  G("PGK-001-GAP-858","sufiCentres","Medium",2,
+    {"stem":"Which sequence follows the Chishti line from teacher to disciple?","options":["Kaki → Nizamuddin → Farid","Nizamuddin → Farid → Kaki","Kaki → Farid → Nizamuddin","Farid → Kaki → Nizamuddin"],"explanation":"Baba Farid learnt from Bakhtiyar Kaki and later guided Nizamuddin Auliya."},
+    {"stem":"चिश्ती परंपरा में गुरु से शिष्य तक सही क्रम कौन-सा है?","options":["काकी → निज़ामुद्दीन → फ़रीद","निज़ामुद्दीन → फ़रीद → काकी","काकी → फ़रीद → निज़ामुद्दीन","फ़रीद → काकी → निज़ामुद्दीन"],"explanation":"बाबा फ़रीद ने बख़्तियार काकी से शिक्षा ली और आगे निज़ामुद्दीन औलिया का मार्गदर्शन किया।"},
+    {"stem":"ਚਿਸ਼ਤੀ ਪਰੰਪਰਾ ਵਿੱਚ ਪੀਰ ਤੋਂ ਮੁਰੀਦ ਤੱਕ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?","options":["ਕਾਕੀ → ਨਿਜ਼ਾਮੁੱਦੀਨ → ਫ਼ਰੀਦ","ਨਿਜ਼ਾਮੁੱਦੀਨ → ਫ਼ਰੀਦ → ਕਾਕੀ","ਕਾਕੀ → ਫ਼ਰੀਦ → ਨਿਜ਼ਾਮੁੱਦੀਨ","ਫ਼ਰੀਦ → ਕਾਕੀ → ਨਿਜ਼ਾਮੁੱਦੀਨ"],"explanation":"ਬਾਬਾ ਫ਼ਰੀਦ ਨੇ ਬਖ਼ਤਿਆਰ ਕਾਕੀ ਤੋਂ ਸਿੱਖਿਆ ਲਈ ਤੇ ਅੱਗੇ ਨਿਜ਼ਾਮੁੱਦੀਨ ਔਲੀਆ ਨੂੰ ਸੇਧ ਦਿੱਤੀ।"}),
+  // https://ncert.nic.in/textbook/pdf/lhhs202.pdf#page=26
+  G("PGK-001-GAP-859","sufiCentres","Medium",3,
+    {"stem":"Which collection records the conversations of Nizamuddin Auliya?","options":["Sakinat al-Auliya","Kashf al-Mahjub","Safinat al-Auliya","Fawaid al-Fuad"],"explanation":"Amir Hasan Sijzi compiled these conversations as Fawaid al-Fuad."},
+    {"stem":"निज़ामुद्दीन औलिया की बातचीत किस संग्रह में दर्ज है?","options":["सकीनत-उल-औलिया","कश्फ़-उल-महजूब","सफ़ीनत-उल-औलिया","फ़वाइद-उल-फ़ुआद"],"explanation":"अमीर हसन सिज्जी ने यह बातचीत फ़वाइद-उल-फ़ुआद में संकलित की।"},
+    {"stem":"ਨਿਜ਼ਾਮੁੱਦੀਨ ਔਲੀਆ ਦੀ ਗੱਲਬਾਤ ਕਿਹੜੇ ਸੰਗ੍ਰਹਿ ਵਿੱਚ ਦਰਜ ਹੈ?","options":["ਸਕੀਨਤ-ਉਲ-ਔਲੀਆ","ਕਸ਼ਫ਼-ਉਲ-ਮਹਜੂਬ","ਸਫ਼ੀਨਤ-ਉਲ-ਔਲੀਆ","ਫ਼ਵਾਇਦ-ਉਲ-ਫ਼ੁਆਦ"],"explanation":"ਅਮੀਰ ਹਸਨ ਸਿਜਜ਼ੀ ਨੇ ਇਹ ਗੱਲਬਾਤ ਫ਼ਵਾਇਦ-ਉਲ-ਫ਼ੁਆਦ ਵਿੱਚ ਇਕੱਠੀ ਕੀਤੀ।"}),
+  // https://philoid.com/ncert/chapter/lehs202
+  G("PGK-001-GAP-860","sufiCentres","Easy",1,
+    {"stem":"Which pilgrimage centre drew Mughal rulers to the shrine of Muinuddin Chishti?","options":["Delhi","Ajmer","Uch","Kasur"],"explanation":"Akbar made repeated visits to the Chishti shrine at Ajmer."},
+    {"stem":"मुईनुद्दीन चिश्ती की दरगाह पर जाने के लिए मुग़ल शासक किस तीर्थस्थल की यात्रा करते थे?","options":["दिल्ली","अजमेर","उच","कसूर"],"explanation":"अकबर ने अजमेर की चिश्ती दरगाह की कई बार यात्रा की।"},
+    {"stem":"ਮੁਈਨੁੱਦੀਨ ਚਿਸ਼ਤੀ ਦੀ ਦਰਗਾਹ ਦੇ ਦਰਸ਼ਨਾਂ ਲਈ ਮੁਗ਼ਲ ਬਾਦਸ਼ਾਹ ਕਿਹੜੇ ਸ਼ਹਿਰ ਜਾਂਦੇ ਸਨ?","options":["ਦਿੱਲੀ","ਅਜਮੇਰ","ਉੱਚ","ਕਸੂਰ"],"explanation":"ਅਕਬਰ ਕਈ ਵਾਰ ਅਜਮੇਰ ਦੀ ਚਿਸ਼ਤੀ ਦਰਗਾਹ ਉੱਤੇ ਗਿਆ।"}),
+  // https://philoid.com/ncert/chapter/lehs202
+  G("PGK-001-GAP-861","sufiCentres","Medium",3,
+    {"stem":"In which city did Nizamuddin Auliya run his khanqah at Ghiyaspur?","options":["Ajmer","Uch","Kasur","Delhi"],"explanation":"Ghiyaspur was on the outskirts of Delhi. People from many walks of life visited the khanqah."},
+    {"stem":"निज़ामुद्दीन औलिया की ग़ियासपुर वाली ख़ानक़ाह किस शहर में थी?","options":["अजमेर","उच","कसूर","दिल्ली"],"explanation":"ग़ियासपुर दिल्ली के बाहरी हिस्से में था। वहाँ अलग-अलग पेशों के लोग आते थे।"},
+    {"stem":"ਨਿਜ਼ਾਮੁੱਦੀਨ ਔਲੀਆ ਦੀ ਗਿਆਸਪੁਰ ਵਾਲੀ ਖ਼ਾਨਕਾਹ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਸੀ?","options":["ਅਜਮੇਰ","ਉੱਚ","ਕਸੂਰ","ਦਿੱਲੀ"],"explanation":"ਗਿਆਸਪੁਰ ਦਿੱਲੀ ਦੇ ਬਾਹਰਵਾਰ ਸੀ। ਉੱਥੇ ਵੱਖ-ਵੱਖ ਕਿੱਤਿਆਂ ਦੇ ਲੋਕ ਆਉਂਦੇ ਸਨ।"}),
+  // https://auqaf.punjab.gov.pk/baha-ud-din-azkariya
+  G("PGK-001-GAP-862","sufiCentres","Medium",1,
+    {"stem":"Who authorised Bahauddin Zakariya to teach the Suhrawardi path in Multan?","options":["Qutbuddin Bakhtiyar Kaki","Umar Suhrawardi","Baqi Billah","Mulla Shah"],"explanation":"Umar Suhrawardi named him a khalifa in Baghdad and sent him back to Multan."},
+    {"stem":"बहाउद्दीन ज़करिया को मुल्तान में सुहरावर्दी परंपरा की शिक्षा देने का अधिकार किसने दिया?","options":["क़ुतुबुद्दीन बख़्तियार काकी","उमर सुहरावर्दी","बाक़ी बिल्लाह","मुल्ला शाह"],"explanation":"उमर सुहरावर्दी ने बग़दाद में उन्हें ख़लीफ़ा बनाकर मुल्तान वापस भेजा।"},
+    {"stem":"ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ ਨੂੰ ਮੁਲਤਾਨ ਵਿੱਚ ਸੁਹਰਵਰਦੀ ਸਿਲਸਿਲੇ ਦੀ ਸਿੱਖਿਆ ਦੇਣ ਦਾ ਹੱਕ ਕਿਸ ਨੇ ਦਿੱਤਾ?","options":["ਕੁਤਬੁੱਦੀਨ ਬਖ਼ਤਿਆਰ ਕਾਕੀ","ਉਮਰ ਸੁਹਰਵਰਦੀ","ਬਾਕੀ ਬਿੱਲਾਹ","ਮੁੱਲਾ ਸ਼ਾਹ"],"explanation":"ਉਮਰ ਸੁਹਰਵਰਦੀ ਨੇ ਬਗ਼ਦਾਦ ਵਿੱਚ ਉਨ੍ਹਾਂ ਨੂੰ ਖ਼ਲੀਫ਼ਾ ਬਣਾ ਕੇ ਮੁਲਤਾਨ ਵਾਪਸ ਭੇਜਿਆ।"}),
+  // https://auqaf.punjab.gov.pk/baha-ud-din-azkariya
+  G("PGK-001-GAP-863","sufiCentres","Medium",2,
+    {"stem":"Which city was the seat of the Suhrawardi teacher who trained Bahauddin Zakariya?","options":["Herat","Bukhara","Baghdad","Ghazni"],"explanation":"Zakariya trained in Baghdad before making Multan a major Suhrawardi centre."},
+    {"stem":"बहाउद्दीन ज़करिया के सुहरावर्दी गुरु का केंद्र किस शहर में था?","options":["हेरात","बुख़ारा","बग़दाद","ग़ज़नी"],"explanation":"ज़करिया ने बग़दाद में शिक्षा ली और फिर मुल्तान को सुहरावर्दी परंपरा का प्रमुख केंद्र बनाया।"},
+    {"stem":"ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ ਦੇ ਸੁਹਰਵਰਦੀ ਪੀਰ ਦਾ ਕੇਂਦਰ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਸੀ?","options":["ਹਿਰਾਤ","ਬੁਖ਼ਾਰਾ","ਬਗ਼ਦਾਦ","ਗ਼ਜ਼ਨੀ"],"explanation":"ਜ਼ਕਰੀਆ ਨੇ ਬਗ਼ਦਾਦ ਵਿੱਚ ਸਿੱਖਿਆ ਲਈ ਤੇ ਫਿਰ ਮੁਲਤਾਨ ਨੂੰ ਸੁਹਰਵਰਦੀ ਸਿਲਸਿਲੇ ਦਾ ਵੱਡਾ ਕੇਂਦਰ ਬਣਾਇਆ।"}),
+  // https://auqaf.punjab.gov.pk/index.php/shrine_ruknuddin
+  G("PGK-001-GAP-864","sufiCentres","Medium",0,
+    {"stem":"Which saint of Multan was a grandson of Bahauddin Zakariya?","options":["Shah Rukn-e-Alam","Shah Inayat","Jalaluddin Bukhari","Jamaluddin Hansavi"],"explanation":"Shah Rukn-e-Alam continued his grandfather’s Suhrawardi tradition in Multan."},
+    {"stem":"मुल्तान के किस संत के दादा बहाउद्दीन ज़करिया थे?","options":["शाह रुक्न-ए-आलम","शाह इनायत","जलालुद्दीन बुख़ारी","जमालुद्दीन हांसवी"],"explanation":"शाह रुक्न-ए-आलम ने मुल्तान में अपने दादा की सुहरावर्दी परंपरा आगे बढ़ाई।"},
+    {"stem":"ਮੁਲਤਾਨ ਦੇ ਕਿਹੜੇ ਸੰਤ ਦੇ ਦਾਦਾ ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ ਸਨ?","options":["ਸ਼ਾਹ ਰੁਕਨ-ਏ-ਆਲਮ","ਸ਼ਾਹ ਇਨਾਇਤ","ਜਲਾਲੁੱਦੀਨ ਬੁਖ਼ਾਰੀ","ਜਮਾਲੁੱਦੀਨ ਹਾਂਸਵੀ"],"explanation":"ਸ਼ਾਹ ਰੁਕਨ-ਏ-ਆਲਮ ਨੇ ਮੁਲਤਾਨ ਵਿੱਚ ਆਪਣੇ ਦਾਦੇ ਦੀ ਸੁਹਰਵਰਦੀ ਪਰੰਪਰਾ ਅੱਗੇ ਤੋਰੀ।"}),
+  // https://www.iranicaonline.org/articles/bokari-shaikh-jalal-al-din/
+  G("PGK-001-GAP-865","sufiCentres","Hard",1,
+    {"stem":"Which town in southern Punjab was home to Makhdum Jahaniyan Jahangasht?","options":["Kasur","Uch","Ajmer","Delhi"],"explanation":"Jalaluddin Bukhari of Uch became known as Jahangasht for his extensive travels."},
+    {"stem":"दक्षिणी पंजाब में मख़दूम जहानियाँ जहाँगश्त का प्रमुख केंद्र कहाँ था?","options":["कसूर","उच","अजमेर","दिल्ली"],"explanation":"उच के जलालुद्दीन बुख़ारी लंबी यात्राओं के कारण जहाँगश्त कहलाए।"},
+    {"stem":"ਦੱਖਣੀ ਪੰਜਾਬ ਵਿੱਚ ਮਖ਼ਦੂਮ ਜਹਾਨੀਆਂ ਜਹਾਂਗਸ਼ਤ ਦਾ ਮੁੱਖ ਕੇਂਦਰ ਕਿੱਥੇ ਸੀ?","options":["ਕਸੂਰ","ਉੱਚ","ਅਜਮੇਰ","ਦਿੱਲੀ"],"explanation":"ਉੱਚ ਦੇ ਜਲਾਲੁੱਦੀਨ ਬੁਖ਼ਾਰੀ ਲੰਮੀਆਂ ਯਾਤਰਾਵਾਂ ਕਾਰਨ ਜਹਾਂਗਸ਼ਤ ਅਖਵਾਏ।"}),
+  // https://www.iranicaonline.org/articles/bokari-shaikh-jalal-al-din/
+  G("PGK-001-GAP-866","sufiCentres","Hard",0,
+    {"stem":"Which order linked Jalaluddin Surkh of Bukhara with Bahauddin Zakariya of Multan?","options":["Suhrawardi","Naqshbandi","Qadiri","Chishti"],"explanation":"Zakariya initiated Jalaluddin Surkh into the Suhrawardi order at Multan."},
+    {"stem":"बुख़ारा के जलालुद्दीन सुर्ख़ और मुल्तान के बहाउद्दीन ज़करिया किस सिलसिले से जुड़े थे?","options":["सुहरावर्दी","नक़्शबंदी","क़ादरी","चिश्ती"],"explanation":"ज़करिया ने मुल्तान में जलालुद्दीन सुर्ख़ को सुहरावर्दी सिलसिले में दीक्षा दी।"},
+    {"stem":"ਬੁਖ਼ਾਰੇ ਦੇ ਜਲਾਲੁੱਦੀਨ ਸੁਰਖ਼ ਅਤੇ ਮੁਲਤਾਨ ਦੇ ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ ਕਿਹੜੇ ਸਿਲਸਿਲੇ ਨਾਲ ਜੁੜੇ ਸਨ?","options":["ਸੁਹਰਵਰਦੀ","ਨਕਸ਼ਬੰਦੀ","ਕਾਦਰੀ","ਚਿਸ਼ਤੀ"],"explanation":"ਜ਼ਕਰੀਆ ਨੇ ਮੁਲਤਾਨ ਵਿੱਚ ਜਲਾਲੁੱਦੀਨ ਸੁਰਖ਼ ਨੂੰ ਸੁਹਰਵਰਦੀ ਸਿਲਸਿਲੇ ਵਿੱਚ ਸ਼ਾਮਲ ਕੀਤਾ।"}),
+  // https://www.iranicaonline.org/articles/serhendi-shaikh-ahmad/
+  G("PGK-001-GAP-867","sufiCentres","Easy",3,
+    {"stem":"Which Sufi order did Sheikh Ahmad promote from Sirhind?","options":["Suhrawardi","Qadiri","Chishti","Naqshbandi"],"explanation":"Sirhind became a major Naqshbandi centre under Sheikh Ahmad."},
+    {"stem":"शेख़ अहमद ने सरहिंद से किस सूफ़ी सिलसिले का प्रसार किया?","options":["सुहरावर्दी","क़ादरी","चिश्ती","नक़्शबंदी"],"explanation":"शेख़ अहमद के समय सरहिंद नक़्शबंदी सिलसिले का प्रमुख केंद्र बना।"},
+    {"stem":"ਸ਼ੇਖ਼ ਅਹਿਮਦ ਨੇ ਸਰਹਿੰਦ ਤੋਂ ਕਿਹੜੇ ਸੂਫ਼ੀ ਸਿਲਸਿਲੇ ਦਾ ਪ੍ਰਚਾਰ ਕੀਤਾ?","options":["ਸੁਹਰਵਰਦੀ","ਕਾਦਰੀ","ਚਿਸ਼ਤੀ","ਨਕਸ਼ਬੰਦੀ"],"explanation":"ਸ਼ੇਖ਼ ਅਹਿਮਦ ਦੇ ਸਮੇਂ ਸਰਹਿੰਦ ਨਕਸ਼ਬੰਦੀ ਸਿਲਸਿਲੇ ਦਾ ਵੱਡਾ ਕੇਂਦਰ ਬਣਿਆ।"}),
+  // https://www.iranicaonline.org/articles/serhendi-shaikh-ahmad/
+  G("PGK-001-GAP-868","sufiCentres","Medium",3,
+    {"stem":"Who initiated Ahmad Sirhindi into the Naqshbandi order in Delhi?","options":["Qutbuddin Bakhtiyar Kaki","Mulla Shah","Umar Suhrawardi","Baqi Billah"],"explanation":"Khwaja Baqi Billah later authorised Sirhindi to initiate disciples himself."},
+    {"stem":"दिल्ली में अहमद सरहिंदी को नक़्शबंदी सिलसिले में किसने दीक्षा दी?","options":["क़ुतुबुद्दीन बख़्तियार काकी","मुल्ला शाह","उमर सुहरावर्दी","बाक़ी बिल्लाह"],"explanation":"ख़्वाजा बाक़ी बिल्लाह ने बाद में सरहिंदी को स्वयं शिष्य बनाने का अधिकार दिया।"},
+    {"stem":"ਦਿੱਲੀ ਵਿੱਚ ਅਹਿਮਦ ਸਰਹਿੰਦੀ ਨੂੰ ਨਕਸ਼ਬੰਦੀ ਸਿਲਸਿਲੇ ਵਿੱਚ ਕਿਸ ਨੇ ਸ਼ਾਮਲ ਕੀਤਾ?","options":["ਕੁਤਬੁੱਦੀਨ ਬਖ਼ਤਿਆਰ ਕਾਕੀ","ਮੁੱਲਾ ਸ਼ਾਹ","ਉਮਰ ਸੁਹਰਵਰਦੀ","ਬਾਕੀ ਬਿੱਲਾਹ"],"explanation":"ਖ਼ਵਾਜਾ ਬਾਕੀ ਬਿੱਲਾਹ ਨੇ ਅੱਗੇ ਸਰਹਿੰਦੀ ਨੂੰ ਆਪਣੇ ਮੁਰੀਦ ਬਣਾਉਣ ਦਾ ਹੱਕ ਦਿੱਤਾ।"}),
+  // https://www.iranicaonline.org/articles/serhendi-shaikh-ahmad/
+  G("PGK-001-GAP-869","sufiCentres","Medium",1,
+    {"stem":"In which fort did Jahangir imprison Ahmad Sirhindi?","options":["Asirgarh","Gwalior","Rohtas","Ranthambore"],"explanation":"Jahangir ordered his confinement at Gwalior after summoning him to court."},
+    {"stem":"जहाँगीर ने अहमद सरहिंदी को किस क़िले में क़ैद किया था?","options":["असीरगढ़","ग्वालियर","रोहतास","रणथंभौर"],"explanation":"जहाँगीर ने सरहिंदी को दरबार में बुलाने के बाद ग्वालियर के क़िले में क़ैद करने का आदेश दिया।"},
+    {"stem":"ਜਹਾਂਗੀਰ ਨੇ ਅਹਿਮਦ ਸਰਹਿੰਦੀ ਨੂੰ ਕਿਹੜੇ ਕਿਲ੍ਹੇ ਵਿੱਚ ਕੈਦ ਕੀਤਾ ਸੀ?","options":["ਅਸੀਰਗੜ੍ਹ","ਗਵਾਲੀਅਰ","ਰੋਹਤਾਸ","ਰਣਥੰਭੌਰ"],"explanation":"ਜਹਾਂਗੀਰ ਨੇ ਸਰਹਿੰਦੀ ਨੂੰ ਦਰਬਾਰ ਵਿੱਚ ਸੱਦਣ ਮਗਰੋਂ ਗਵਾਲੀਅਰ ਦੇ ਕਿਲ੍ਹੇ ਵਿੱਚ ਕੈਦ ਕਰਨ ਦਾ ਹੁਕਮ ਦਿੱਤਾ।"}),
+  // https://www.iranicaonline.org/articles/serhendi-shaikh-ahmad/
+  G("PGK-001-GAP-870","sufiCentres","Medium",2,
+    {"stem":"Which collection would a historian consult for Ahmad Sirhindi’s correspondence?","options":["Diwan","Tazkira","Maktubat","Malfuzat"],"explanation":"The Maktubat preserve his letters in three volumes."},
+    {"stem":"अहमद सरहिंदी के पत्रों का अध्ययन करने के लिए इतिहासकार कौन-सा संग्रह देखेगा?","options":["दीवान","तज़किरा","मकतूबात","मलफ़ूज़ात"],"explanation":"सरहिंदी के पत्र मकतूबात के तीन खंडों में संकलित हैं।"},
+    {"stem":"ਅਹਿਮਦ ਸਰਹਿੰਦੀ ਦੀਆਂ ਚਿੱਠੀਆਂ ਪੜ੍ਹਨ ਲਈ ਇਤਿਹਾਸਕਾਰ ਕਿਹੜਾ ਸੰਗ੍ਰਹਿ ਵੇਖੇਗਾ?","options":["ਦੀਵਾਨ","ਤਜ਼ਕਿਰਾ","ਮਕਤੂਬਾਤ","ਮਲਫ਼ੂਜ਼ਾਤ"],"explanation":"ਸਰਹਿੰਦੀ ਦੀਆਂ ਚਿੱਠੀਆਂ ਮਕਤੂਬਾਤ ਦੀਆਂ ਤਿੰਨ ਜਿਲਦਾਂ ਵਿੱਚ ਇਕੱਠੀਆਂ ਕੀਤੀਆਂ ਗਈਆਂ ਹਨ।"}),
+  // https://www.iranicaonline.org/articles/dara-sokoh/
+  G("PGK-001-GAP-871","sufiCentres","Hard",0,
+    {"stem":"Which work by Dara Shikoh focuses on Mian Mir and his spiritual circle?","options":["Sakinat al-Auliya","Fawaid al-Fuad","Kashf al-Mahjub","Safinat al-Auliya"],"explanation":"Sakinat al-Auliya also describes Bibi Jamal Khatun and Mulla Shah."},
+    {"stem":"दारा शिकोह की किस कृति में मुख्य रूप से मियाँ मीर और उनके निकटवर्ती सूफ़ियों का वर्णन है?","options":["सकीनत-उल-औलिया","फ़वाइद-उल-फ़ुआद","कश्फ़-उल-महजूब","सफ़ीनत-उल-औलिया"],"explanation":"सकीनत-उल-औलिया में बीबी जमाल ख़ातून और मुल्ला शाह का भी वर्णन है।"},
+    {"stem":"ਦਾਰਾ ਸ਼ਿਕੋਹ ਦੀ ਕਿਹੜੀ ਰਚਨਾ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਮੀਆਂ ਮੀਰ ਤੇ ਉਨ੍ਹਾਂ ਦੇ ਸਾਥੀ ਸੂਫ਼ੀਆਂ ਬਾਰੇ ਹੈ?","options":["ਸਕੀਨਤ-ਉਲ-ਔਲੀਆ","ਫ਼ਵਾਇਦ-ਉਲ-ਫ਼ੁਆਦ","ਕਸ਼ਫ਼-ਉਲ-ਮਹਜੂਬ","ਸਫ਼ੀਨਤ-ਉਲ-ਔਲੀਆ"],"explanation":"ਸਕੀਨਤ-ਉਲ-ਔਲੀਆ ਵਿੱਚ ਬੀਬੀ ਜਮਾਲ ਖ਼ਾਤੂਨ ਅਤੇ ਮੁੱਲਾ ਸ਼ਾਹ ਦਾ ਵੀ ਜ਼ਿਕਰ ਹੈ।"}),
+  // https://www.iranicaonline.org/articles/dara-sokoh/
+  G("PGK-001-GAP-872","sufiCentres","Medium",3,
+    {"stem":"Which Mughal princess became a disciple of Mulla Shah alongside Dara Shikoh?","options":["Roshanara Begum","Zeb-un-Nissa","Gulbadan Begum","Jahanara Begum"],"explanation":"Jahanara and her brother Dara entered the Qadiri order under Mulla Shah."},
+    {"stem":"दारा शिकोह के साथ किस मुग़ल राजकुमारी ने मुल्ला शाह से दीक्षा ली?","options":["रोशनआरा बेगम","ज़ेबुन्निसा","गुलबदन बेगम","जहाँआरा बेगम"],"explanation":"जहाँआरा और उनके भाई दारा मुल्ला शाह के मार्गदर्शन में क़ादरी सिलसिले में शामिल हुए।"},
+    {"stem":"ਦਾਰਾ ਸ਼ਿਕੋਹ ਦੇ ਨਾਲ ਕਿਹੜੀ ਮੁਗ਼ਲ ਸ਼ਹਿਜ਼ਾਦੀ ਮੁੱਲਾ ਸ਼ਾਹ ਦੀ ਮੁਰੀਦ ਬਣੀ?","options":["ਰੌਸ਼ਨਆਰਾ ਬੇਗਮ","ਜ਼ੇਬੁਨਿਸਾ","ਗੁਲਬਦਨ ਬੇਗਮ","ਜਹਾਂਆਰਾ ਬੇਗਮ"],"explanation":"ਜਹਾਂਆਰਾ ਤੇ ਉਨ੍ਹਾਂ ਦਾ ਭਰਾ ਦਾਰਾ ਮੁੱਲਾ ਸ਼ਾਹ ਦੀ ਅਗਵਾਈ ਹੇਠ ਕਾਦਰੀ ਸਿਲਸਿਲੇ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਏ।"}),
+  // https://www.iranicaonline.org/articles/dara-sokoh/
+  G("PGK-001-GAP-873","sufiCentres","Hard",1,
+    {"stem":"Which woman saint described by Dara Shikoh was Mian Mir’s sister?","options":["Bibi Fatima Sam","Bibi Jamal Khatun","Bibi Zulaikha","Rabia Basri"],"explanation":"Dara included Bibi Jamal Khatun in his account of the spiritual circle of Mian Mir."},
+    {"stem":"दारा शिकोह ने किस महिला संत का उल्लेख मियाँ मीर की बहन के रूप में किया है?","options":["बीबी फ़ातिमा साम","बीबी जमाल ख़ातून","बीबी ज़ुलैख़ा","राबिया बसरी"],"explanation":"दारा ने मियाँ मीर के साथ बीबी जमाल ख़ातून के आध्यात्मिक जीवन का भी वर्णन किया।"},
+    {"stem":"ਦਾਰਾ ਸ਼ਿਕੋਹ ਨੇ ਕਿਹੜੀ ਸੰਤ ਇਸਤਰੀ ਦਾ ਜ਼ਿਕਰ ਮੀਆਂ ਮੀਰ ਦੀ ਭੈਣ ਵਜੋਂ ਕੀਤਾ ਹੈ?","options":["ਬੀਬੀ ਫ਼ਾਤਿਮਾ ਸਾਮ","ਬੀਬੀ ਜਮਾਲ ਖ਼ਾਤੂਨ","ਬੀਬੀ ਜ਼ੁਲੈਖ਼ਾ","ਰਾਬਿਆ ਬਸਰੀ"],"explanation":"ਦਾਰਾ ਨੇ ਮੀਆਂ ਮੀਰ ਦੇ ਨਾਲ ਬੀਬੀ ਜਮਾਲ ਖ਼ਾਤੂਨ ਦੇ ਰੂਹਾਨੀ ਜੀਵਨ ਬਾਰੇ ਵੀ ਲਿਖਿਆ।"}),
+  // https://www.iranicaonline.org/articles/serhendi-shaikh-ahmad/
+  G("PGK-001-GAP-874","sufiCentres","Medium",3,
+    {"stem":"Which saint is correctly paired with his Sufi order?","options":["Baba Farid – Qadiri","Mian Mir – Suhrawardi","Bahauddin Zakariya – Chishti","Ahmad Sirhindi – Naqshbandi"],"explanation":"Sirhindi was Naqshbandi. Farid was Chishti, Mian Mir was Qadiri and Zakariya was Suhrawardi."},
+    {"stem":"किस संत का उसके सूफ़ी सिलसिले से सही मिलान किया गया है?","options":["बाबा फ़रीद – क़ादरी","मियाँ मीर – सुहरावर्दी","बहाउद्दीन ज़करिया – चिश्ती","अहमद सरहिंदी – नक़्शबंदी"],"explanation":"सरहिंदी नक़्शबंदी थे। फ़रीद चिश्ती, मियाँ मीर क़ादरी और ज़करिया सुहरावर्दी थे।"},
+    {"stem":"ਕਿਹੜੇ ਸੰਤ ਦਾ ਆਪਣੇ ਸੂਫ਼ੀ ਸਿਲਸਿਲੇ ਨਾਲ ਸਹੀ ਮੇਲ ਹੈ?","options":["ਬਾਬਾ ਫ਼ਰੀਦ – ਕਾਦਰੀ","ਮੀਆਂ ਮੀਰ – ਸੁਹਰਵਰਦੀ","ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ – ਚਿਸ਼ਤੀ","ਅਹਿਮਦ ਸਰਹਿੰਦੀ – ਨਕਸ਼ਬੰਦੀ"],"explanation":"ਸਰਹਿੰਦੀ ਨਕਸ਼ਬੰਦੀ ਸਨ। ਫ਼ਰੀਦ ਚਿਸ਼ਤੀ, ਮੀਆਂ ਮੀਰ ਕਾਦਰੀ ਤੇ ਜ਼ਕਰੀਆ ਸੁਹਰਵਰਦੀ ਸਨ।"}),
+  // https://epd.punjab.gov.pk/system/files/2025%20295.pdf#page=65
+  G("PGK-001-GAP-875","sufi","Easy",1,
+    {"stem":"Which fair is held at the shrine of Madho Lal Hussain in Lahore?","options":["Mela Maghi","Mela Chiraghan","Chhapar Mela","Mela Roshni"],"explanation":"Mela Chiraghan is held in Lahore. The Roshni fair takes place at Jagraon."},
+    {"stem":"लाहौर में माधो लाल हुसैन की दरगाह पर कौन-सा मेला लगता है?","options":["मेला माघी","मेला चिराग़ाँ","छपार मेला","मेला रोशनी"],"explanation":"मेला चिराग़ाँ लाहौर में लगता है। रोशनी मेला जगराओं में लगता है।"},
+    {"stem":"ਲਾਹੌਰ ਵਿੱਚ ਮਾਧੋ ਲਾਲ ਹੁਸੈਨ ਦੀ ਦਰਗਾਹ ਉੱਤੇ ਕਿਹੜਾ ਮੇਲਾ ਲੱਗਦਾ ਹੈ?","options":["ਮੇਲਾ ਮਾਘੀ","ਮੇਲਾ ਚਿਰਾਗ਼ਾਂ","ਛਪਾਰ ਦਾ ਮੇਲਾ","ਮੇਲਾ ਰੋਸ਼ਨੀ"],"explanation":"ਮੇਲਾ ਚਿਰਾਗ਼ਾਂ ਲਾਹੌਰ ਵਿੱਚ ਲੱਗਦਾ ਹੈ। ਰੋਸ਼ਨੀ ਦਾ ਮੇਲਾ ਜਗਰਾਓਂ ਵਿੱਚ ਲੱਗਦਾ ਹੈ।"}),
+  // https://punjabi-kavita.com/Shah-Hussain.php
+  G("PGK-001-GAP-876","sufi","Medium",2,
+    {"stem":"Who composed the Punjabi kafi commonly known as ‘Mae Ni Main Kainu Aakhan’?","options":["Bulleh Shah","Sultan Bahu","Shah Hussain","Khwaja Ghulam Farid"],"explanation":"In this kafi Shah Hussain gives voice to the pain of separation through an appeal to a mother."},
+    {"stem":"‘माए नी मैं कैनूँ आखाँ’ के नाम से प्रसिद्ध पंजाबी काफ़ी किसकी है?","options":["बुल्ले शाह","सुल्तान बाहू","शाह हुसैन","ख़्वाजा ग़ुलाम फ़रीद"],"explanation":"इस काफ़ी में शाह हुसैन माँ को संबोधित करके विरह की पीड़ा व्यक्त करते हैं।"},
+    {"stem":"‘ਮਾਏ ਨੀ ਮੈਂ ਕੈਨੂੰ ਆਖਾਂ’ ਨਾਂ ਨਾਲ ਮਸ਼ਹੂਰ ਪੰਜਾਬੀ ਕਾਫ਼ੀ ਕਿਸ ਦੀ ਹੈ?","options":["ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ","ਸੁਲਤਾਨ ਬਾਹੂ","ਸ਼ਾਹ ਹੁਸੈਨ","ਖ਼ਵਾਜਾ ਗ਼ੁਲਾਮ ਫ਼ਰੀਦ"],"explanation":"ਇਸ ਕਾਫ਼ੀ ਵਿੱਚ ਸ਼ਾਹ ਹੁਸੈਨ ਮਾਂ ਨੂੰ ਸੰਬੋਧਨ ਕਰ ਕੇ ਵਿਛੋੜੇ ਦਾ ਦੁੱਖ ਪ੍ਰਗਟਾਉਂਦੇ ਹਨ।"}),
+  // https://auqaf.punjab.gov.pk/index.php/shrine-baba-bulleh-shah
+  G("PGK-001-GAP-877","sufi","Easy",0,
+    {"stem":"In which town is the shrine of Bulleh Shah?","options":["Kasur","Ajmer","Delhi","Uch"],"explanation":"Bulleh Shah’s shrine is in Kasur. His teacher Shah Inayat lived in Lahore."},
+    {"stem":"बुल्ले शाह की दरगाह किस शहर में है?","options":["कसूर","अजमेर","दिल्ली","उच"],"explanation":"बुल्ले शाह की दरगाह कसूर में है। उनके गुरु शाह इनायत लाहौर में रहते थे।"},
+    {"stem":"ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ ਦੀ ਦਰਗਾਹ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?","options":["ਕਸੂਰ","ਅਜਮੇਰ","ਦਿੱਲੀ","ਉੱਚ"],"explanation":"ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ ਦੀ ਦਰਗਾਹ ਕਸੂਰ ਵਿੱਚ ਹੈ। ਉਨ੍ਹਾਂ ਦੇ ਮੁਰਸ਼ਦ ਸ਼ਾਹ ਇਨਾਇਤ ਲਾਹੌਰ ਵਿੱਚ ਰਹਿੰਦੇ ਸਨ।"}),
+  // https://auqaf.punjab.gov.pk/index.php/shrine-baba-bulleh-shah
+  G("PGK-001-GAP-878","sufi","Medium",0,
+    {"stem":"Which Punjabi poet was also known as Syed Abdullah Shah Qadri?","options":["Bulleh Shah","Shah Hussain","Khwaja Ghulam Farid","Sultan Bahu"],"explanation":"His Punjabi kafis made Syed Abdullah Shah famous under the name Bulleh Shah."},
+    {"stem":"सैयद अब्दुल्ला शाह क़ादरी के नाम से भी किस पंजाबी कवि को जाना जाता था?","options":["बुल्ले शाह","शाह हुसैन","ख़्वाजा ग़ुलाम फ़रीद","सुल्तान बाहू"],"explanation":"सैयद अब्दुल्ला शाह अपनी पंजाबी काफ़ियों के कारण बुल्ले शाह नाम से प्रसिद्ध हुए।"},
+    {"stem":"ਸੱਯਦ ਅਬਦੁੱਲਾ ਸ਼ਾਹ ਕਾਦਰੀ ਕਿਹੜੇ ਪੰਜਾਬੀ ਕਵੀ ਦਾ ਨਾਂ ਸੀ?","options":["ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ","ਸ਼ਾਹ ਹੁਸੈਨ","ਖ਼ਵਾਜਾ ਗ਼ੁਲਾਮ ਫ਼ਰੀਦ","ਸੁਲਤਾਨ ਬਾਹੂ"],"explanation":"ਸੱਯਦ ਅਬਦੁੱਲਾ ਸ਼ਾਹ ਆਪਣੀਆਂ ਪੰਜਾਬੀ ਕਾਫ਼ੀਆਂ ਸਦਕਾ ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ ਦੇ ਨਾਂ ਨਾਲ ਮਸ਼ਹੂਰ ਹੋਏ।"}),
+  // https://punjabi-kavita.com/Biography-Baba-Bulleh-Shah.php
+  G("PGK-001-GAP-879","sufi","Medium",2,
+    {"stem":"In Bulleh Shah’s kafi about repeating Ranjha’s name, whose name does the speaker ask others to stop calling her by?","options":["Sassi","Sahiban","Heer","Sohni"],"explanation":"Heer asks to be called Ranjha. The image suggests that the lover has lost her separate identity."},
+    {"stem":"बुल्ले शाह की काफ़ी में राँझे का नाम जपने वाली नायिका किस नाम से पुकारे जाने से मना करती है?","options":["सस्सी","साहिबाँ","हीर","सोहनी"],"explanation":"हीर खुद को राँझा कहलाना चाहती है। यह प्रेम में अपना अलग अस्तित्व भूल जाने का प्रतीक है।"},
+    {"stem":"ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ ਦੀ ਕਾਫ਼ੀ ਵਿੱਚ ਰਾਂਝੇ ਦਾ ਨਾਂ ਜਪਦੀ ਨਾਇਕਾ ਆਪਣੇ ਆਪ ਨੂੰ ਕਿਹੜੇ ਨਾਂ ਨਾਲ ਸੱਦਣ ਤੋਂ ਰੋਕਦੀ ਹੈ?","options":["ਸੱਸੀ","ਸਾਹਿਬਾਂ","ਹੀਰ","ਸੋਹਣੀ"],"explanation":"ਹੀਰ ਆਪਣੇ ਆਪ ਨੂੰ ਰਾਂਝਾ ਅਖਵਾਉਣਾ ਚਾਹੁੰਦੀ ਹੈ। ਇਹ ਪ੍ਰੇਮ ਵਿੱਚ ਆਪਣੀ ਵੱਖਰੀ ਹਸਤੀ ਭੁੱਲ ਜਾਣ ਦਾ ਪ੍ਰਤੀਕ ਹੈ।"}),
+  // https://www.punjabi-kavita.com/PunjabiPoetrySultanBahu.php
+  G("PGK-001-GAP-880","sufi","Medium",2,
+    {"stem":"In Sultan Bahu’s verse beginning with Alif Allah, what does the murshid plant in the heart?","options":["Basil","Henna","Jasmine","Rose"],"explanation":"The spreading fragrance of jasmine represents the growth of divine love within."},
+    {"stem":"सुल्तान बाहू के ‘अलिफ़ अल्लाह’ से शुरू होने वाले पद में मुर्शिद मन में कौन-सा पौधा लगाता है?","options":["तुलसी","मेहँदी","चमेली","गुलाब"],"explanation":"चमेली की फैलती सुगंध मन में बढ़ते ईश्वरीय प्रेम का प्रतीक है।"},
+    {"stem":"ਸੁਲਤਾਨ ਬਾਹੂ ਦੇ ‘ਅਲਿਫ਼ ਅੱਲਾ’ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦੇ ਕਲਾਮ ਵਿੱਚ ਮੁਰਸ਼ਦ ਮਨ ਵਿੱਚ ਕਿਹੜੀ ਬੂਟੀ ਲਾਉਂਦਾ ਹੈ?","options":["ਤੁਲਸੀ","ਮਹਿੰਦੀ","ਚੰਬਾ","ਗੁਲਾਬ"],"explanation":"ਚੰਬੇ ਦੀ ਫੈਲਦੀ ਸੁਗੰਧ ਮਨ ਵਿੱਚ ਵਧਦੇ ਰੱਬੀ ਪਿਆਰ ਦਾ ਪ੍ਰਤੀਕ ਹੈ।"}),
+  // https://www.punjabi-kavita.com/PunjabiPoetrySultanBahu.php
+  G("PGK-001-GAP-881","sufi","Easy",2,
+    {"stem":"Which word repeatedly closes lines in Sultan Bahu’s Punjabi poetry?","options":["Sai","Ni","Hu","Mahi"],"explanation":"The repeated Hu gives many of Bahu’s verses a distinctive rhythm."},
+    {"stem":"सुल्तान बाहू के पंजाबी काव्य में पंक्तियों के अंत में कौन-सा शब्द बार-बार आता है?","options":["साईं","नी","हू","माही"],"explanation":"‘हू’ की टेक से बाहू की अनेक रचनाओं को खास लय मिलती है।"},
+    {"stem":"ਸੁਲਤਾਨ ਬਾਹੂ ਦੇ ਪੰਜਾਬੀ ਕਲਾਮ ਵਿੱਚ ਤੁਕਾਂ ਦੇ ਅੰਤ ਉੱਤੇ ਕਿਹੜਾ ਸ਼ਬਦ ਵਾਰ-ਵਾਰ ਆਉਂਦਾ ਹੈ?","options":["ਸਾਈਂ","ਨੀ","ਹੂ","ਮਾਹੀ"],"explanation":"‘ਹੂ’ ਦੀ ਟੇਕ ਬਾਹੂ ਦੀਆਂ ਕਈ ਰਚਨਾਵਾਂ ਨੂੰ ਖ਼ਾਸ ਲੈਅ ਦਿੰਦੀ ਹੈ।"}),
+  // https://jhang.punjab.gov.pk/
+  G("PGK-001-GAP-882","sufi","Hard",3,
+    {"stem":"Where in Jhang district is Sultan Bahu’s shrine located?","options":["Chishtian","Kot Mithan","Uch Sharif","Garh Maharaja"],"explanation":"The shrine is at Garh Maharaja. Kot Mithan is the burial place of Khwaja Ghulam Farid."},
+    {"stem":"झंग ज़िले में सुल्तान बाहू की दरगाह कहाँ है?","options":["चिश्तियाँ","कोट मिठन","उच शरीफ़","गढ़ महाराजा"],"explanation":"दरगाह गढ़ महाराजा में है। कोट मिठन में ख़्वाजा ग़ुलाम फ़रीद की मज़ार है।"},
+    {"stem":"ਝੰਗ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਸੁਲਤਾਨ ਬਾਹੂ ਦੀ ਦਰਗਾਹ ਕਿੱਥੇ ਹੈ?","options":["ਚਿਸ਼ਤੀਆਂ","ਕੋਟ ਮਿੱਠਣ","ਉੱਚ ਸ਼ਰੀਫ਼","ਗੜ੍ਹ ਮਹਾਰਾਜਾ"],"explanation":"ਦਰਗਾਹ ਗੜ੍ਹ ਮਹਾਰਾਜਾ ਵਿੱਚ ਹੈ। ਕੋਟ ਮਿੱਠਣ ਵਿੱਚ ਖ਼ਵਾਜਾ ਗ਼ੁਲਾਮ ਫ਼ਰੀਦ ਦੀ ਮਜ਼ਾਰ ਹੈ।"}),
+  // https://auqaf.punjab.gov.pk/shrine-ghulam-farid-korejo
+  G("PGK-001-GAP-883","sufi","Medium",1,
+    {"stem":"Which nineteenth-century Sufi poet spent many years in Rohi, the Cholistan desert?","options":["Sultan Bahu","Khwaja Ghulam Farid","Bulleh Shah","Shah Hussain"],"explanation":"Khwaja Ghulam Farid spent part of his life in Rohi. Baba Farid of Pakpattan lived centuries earlier."},
+    {"stem":"उन्नीसवीं शताब्दी के किस सूफ़ी कवि ने चोलिस्तान के रोही क्षेत्र में कई वर्ष बिताए?","options":["सुल्तान बाहू","ख़्वाजा ग़ुलाम फ़रीद","बुल्ले शाह","शाह हुसैन"],"explanation":"ख़्वाजा ग़ुलाम फ़रीद ने कई वर्ष रोही में बिताए। पाकपत्तन के बाबा फ़रीद उनसे कई सदियाँ पहले हुए थे।"},
+    {"stem":"ਉੱਨੀਵੀਂ ਸਦੀ ਦੇ ਕਿਹੜੇ ਸੂਫ਼ੀ ਕਵੀ ਨੇ ਚੋਲਿਸਤਾਨ ਦੀ ਰੋਹੀ ਵਿੱਚ ਕਈ ਸਾਲ ਬਿਤਾਏ?","options":["ਸੁਲਤਾਨ ਬਾਹੂ","ਖ਼ਵਾਜਾ ਗ਼ੁਲਾਮ ਫ਼ਰੀਦ","ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ","ਸ਼ਾਹ ਹੁਸੈਨ"],"explanation":"ਖ਼ਵਾਜਾ ਗ਼ੁਲਾਮ ਫ਼ਰੀਦ ਨੇ ਕਈ ਸਾਲ ਰੋਹੀ ਵਿੱਚ ਬਿਤਾਏ। ਪਾਕਪਟਨ ਵਾਲੇ ਬਾਬਾ ਫ਼ਰੀਦ ਉਨ੍ਹਾਂ ਤੋਂ ਕਈ ਸਦੀਆਂ ਪਹਿਲਾਂ ਹੋਏ ਸਨ।"}),
+  // https://www.punjabi-kavita.com/KhwajaGhulamFarid.php
+  G("PGK-001-GAP-884","sufi","Medium",3,
+    {"stem":"Which regional speech is especially prominent in the kafis of Khwaja Ghulam Farid’s Diwan-e-Farid?","options":["Pothohari","Majhi","Puadhi","Saraiki"],"explanation":"His Saraiki kafis draw on the speech of southern Punjab."},
+    {"stem":"ख़्वाजा ग़ुलाम फ़रीद के दीवान-ए-फ़रीद की काफ़ियों में किस क्षेत्रीय भाषा का प्रमुख स्थान है?","options":["पोठोहारी","माझी","पुआधी","सराइकी"],"explanation":"उनकी सराइकी काफ़ियों में दक्षिणी पंजाब की बोलचाल की झलक मिलती है।"},
+    {"stem":"ਖ਼ਵਾਜਾ ਗ਼ੁਲਾਮ ਫ਼ਰੀਦ ਦੇ ਦੀਵਾਨ-ਏ-ਫ਼ਰੀਦ ਦੀਆਂ ਕਾਫ਼ੀਆਂ ਵਿੱਚ ਕਿਹੜੀ ਬੋਲੀ ਪ੍ਰਮੁੱਖ ਹੈ?","options":["ਪੋਠੋਹਾਰੀ","ਮਾਝੀ","ਪੁਆਧੀ","ਸਰਾਇਕੀ"],"explanation":"ਉਨ੍ਹਾਂ ਦੀਆਂ ਸਰਾਇਕੀ ਕਾਫ਼ੀਆਂ ਵਿੱਚ ਦੱਖਣੀ ਪੰਜਾਬ ਦੀ ਬੋਲਚਾਲ ਦੀ ਝਲਕ ਮਿਲਦੀ ਹੈ।"}),
+  // https://auqaf.punjab.gov.pk/shrine-ghulam-farid-korejo
+  G("PGK-001-GAP-885","sufi","Hard",1,
+    {"stem":"To which branch of the Sufi tradition did Khwaja Ghulam Farid belong?","options":["Sarwari-Qadiri","Chishti-Nizami","Chishti-Sabiri","Naqshbandi-Mujaddidi"],"explanation":"He belonged to the Nizami branch of the Chishti order."},
+    {"stem":"ख़्वाजा ग़ुलाम फ़रीद सूफ़ी परंपरा की किस शाखा से थे?","options":["सरवरी-क़ादरी","चिश्ती-निज़ामी","चिश्ती-साबरी","नक़्शबंदी-मुजद्दिदी"],"explanation":"वे चिश्ती सिलसिले की निज़ामी शाखा से जुड़े थे।"},
+    {"stem":"ਖ਼ਵਾਜਾ ਗ਼ੁਲਾਮ ਫ਼ਰੀਦ ਸੂਫ਼ੀ ਪਰੰਪਰਾ ਦੀ ਕਿਹੜੀ ਸ਼ਾਖਾ ਨਾਲ ਜੁੜੇ ਸਨ?","options":["ਸਰਵਰੀ-ਕਾਦਰੀ","ਚਿਸ਼ਤੀ-ਨਿਜ਼ਾਮੀ","ਚਿਸ਼ਤੀ-ਸਾਬਰੀ","ਨਕਸ਼ਬੰਦੀ-ਮੁਜੱਦਿਦੀ"],"explanation":"ਉਹ ਚਿਸ਼ਤੀ ਸਿਲਸਿਲੇ ਦੀ ਨਿਜ਼ਾਮੀ ਸ਼ਾਖਾ ਨਾਲ ਜੁੜੇ ਸਨ।"}),
+  // https://auqaf.punjab.gov.pk/shrine-ghulam-farid-korejo
+  G("PGK-001-GAP-886","sufi","Medium",2,
+    {"stem":"Which poet is correctly paired with the location of his shrine?","options":["Sultan Bahu – Kasur","Bulleh Shah – Pakpattan","Khwaja Ghulam Farid – Kot Mithan","Shah Hussain – Garh Maharaja"],"explanation":"Khwaja Ghulam Farid was buried at Kot Mithan. Bahu’s shrine is at Garh Maharaja, Bulleh Shah’s at Kasur and Shah Hussain’s at Lahore."},
+    {"stem":"किस कवि का उसकी दरगाह के स्थान से सही मिलान किया गया है?","options":["सुल्तान बाहू – कसूर","बुल्ले शाह – पाकपत्तन","ख़्वाजा ग़ुलाम फ़रीद – कोट मिठन","शाह हुसैन – गढ़ महाराजा"],"explanation":"ख़्वाजा ग़ुलाम फ़रीद की मज़ार कोट मिठन में है। बाहू की दरगाह गढ़ महाराजा, बुल्ले शाह की कसूर और शाह हुसैन की लाहौर में है।"},
+    {"stem":"ਕਿਹੜੇ ਕਵੀ ਦਾ ਉਸ ਦੀ ਦਰਗਾਹ ਵਾਲੀ ਥਾਂ ਨਾਲ ਸਹੀ ਮੇਲ ਹੈ?","options":["ਸੁਲਤਾਨ ਬਾਹੂ – ਕਸੂਰ","ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ – ਪਾਕਪਟਨ","ਖ਼ਵਾਜਾ ਗ਼ੁਲਾਮ ਫ਼ਰੀਦ – ਕੋਟ ਮਿੱਠਣ","ਸ਼ਾਹ ਹੁਸੈਨ – ਗੜ੍ਹ ਮਹਾਰਾਜਾ"],"explanation":"ਖ਼ਵਾਜਾ ਗ਼ੁਲਾਮ ਫ਼ਰੀਦ ਦੀ ਮਜ਼ਾਰ ਕੋਟ ਮਿੱਠਣ ਵਿੱਚ ਹੈ। ਬਾਹੂ ਦੀ ਗੜ੍ਹ ਮਹਾਰਾਜਾ, ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ ਦੀ ਕਸੂਰ ਤੇ ਸ਼ਾਹ ਹੁਸੈਨ ਦੀ ਲਾਹੌਰ ਵਿੱਚ ਹੈ।"}),
+  // https://www.iranicaonline.org/articles/hojviri-abul-hasan-ali/
+  G("PGK-001-GAP-887","sufi","Medium",1,
+    {"stem":"Which sequence places these Sufis in chronological order, earliest first?","options":["Bulleh Shah → Baba Farid → Hujwiri","Hujwiri → Baba Farid → Bulleh Shah","Baba Farid → Hujwiri → Bulleh Shah","Hujwiri → Bulleh Shah → Baba Farid"],"explanation":"Hujwiri lived in the eleventh century, Baba Farid in the twelfth and thirteenth, and Bulleh Shah in the Mughal period."},
+    {"stem":"इन सूफ़ियों का सही कालक्रम कौन-सा है?","options":["बुल्ले शाह → बाबा फ़रीद → हुजवेरी","हुजवेरी → बाबा फ़रीद → बुल्ले शाह","बाबा फ़रीद → हुजवेरी → बुल्ले शाह","हुजवेरी → बुल्ले शाह → बाबा फ़रीद"],"explanation":"हुजवेरी ग्यारहवीं सदी में, बाबा फ़रीद बारहवीं और तेरहवीं सदी में और बुल्ले शाह मुग़ल काल में हुए।"},
+    {"stem":"ਇਨ੍ਹਾਂ ਸੂਫ਼ੀਆਂ ਦਾ ਸਮੇਂ ਅਨੁਸਾਰ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?","options":["ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ → ਬਾਬਾ ਫ਼ਰੀਦ → ਹੁਜਵੇਰੀ","ਹੁਜਵੇਰੀ → ਬਾਬਾ ਫ਼ਰੀਦ → ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ","ਬਾਬਾ ਫ਼ਰੀਦ → ਹੁਜਵੇਰੀ → ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ","ਹੁਜਵੇਰੀ → ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ → ਬਾਬਾ ਫ਼ਰੀਦ"],"explanation":"ਹੁਜਵੇਰੀ ਗਿਆਰ੍ਹਵੀਂ ਸਦੀ ਵਿੱਚ, ਬਾਬਾ ਫ਼ਰੀਦ ਬਾਰ੍ਹਵੀਂ ਤੇ ਤੇਰ੍ਹਵੀਂ ਸਦੀ ਵਿੱਚ ਅਤੇ ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ ਮੁਗ਼ਲ ਕਾਲ ਵਿੱਚ ਹੋਏ।"}),
 ]);
 
 export function generatePgkSyllabusGapReviewV1(locale: PgkGapLocaleV1): readonly PgkGapQuestionV1[] {
