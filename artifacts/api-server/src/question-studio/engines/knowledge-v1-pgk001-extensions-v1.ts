@@ -11,7 +11,7 @@ import { pgk001MatchFollowingPayloadV1 } from "./knowledge-v1-pgk001-match-follo
 
 /**
  * Additive PGK-001 questions that are drawn together with the frozen core inside the single
- * PGK-001 package: 24 match-the-following concepts and 163 syllabus-gap concepts, each in en/hi/pa.
+ * PGK-001 package: 24 match-the-following concepts and 177 syllabus-gap concepts, each in en/hi/pa.
  * The frozen 1,092-question core is never modified.
  */
 export type PgkExtensionLanguageV1 = "en" | "hi" | "pa";

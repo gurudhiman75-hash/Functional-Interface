@@ -1,6 +1,6 @@
 export type PgkGapLocaleV1 = "en" | "hi" | "pa";
 export type PgkGapDifficultyV1 = "Easy" | "Medium" | "Hard";
-export type PgkGapTopicV1 = "granth" | "sufi" | "water" | "dialect" | "movements" | "press" | "gurus" | "banda" | "treaties" | "patronage" | "crops" | "frontier" | "memorials" | "crafts" | "wetlands" | "energy" | "sikhHistory" | "literature" | "birthCustoms" | "weddingCustoms" | "mourning" | "festivals" | "regionalFairs" | "socialCustoms" | "customsReview";
+export type PgkGapTopicV1 = "granth" | "sufi" | "water" | "dialect" | "movements" | "press" | "gurus" | "banda" | "treaties" | "patronage" | "crops" | "frontier" | "memorials" | "crafts" | "wetlands" | "energy" | "sikhHistory" | "literature" | "birthCustoms" | "weddingCustoms" | "mourning" | "festivals" | "regionalFairs" | "socialCustoms" | "customsReview" | "bhakti" | "sikhTeachings";
 
 type GapLocalizedV1 = Readonly<{ stem: string; options: readonly [string, string, string, string]; explanation: string }>;
 
@@ -66,6 +66,8 @@ export const PGK_001_SYLLABUS_GAP_CP_BY_TOPIC_V1 = Object.freeze({
   regionalFairs: "PGK-001-CP-024",
   socialCustoms: "PGK-001-CP-023",
   customsReview: "PGK-001-CP-023",
+  bhakti: "PGK-001-CP-011",
+  sikhTeachings: "PGK-001-CP-012",
 } as const satisfies Record<PgkGapTopicV1, string>);
 
 // Additive syllabus-gap extension for PGK-001, part of the single PGK-001 Question Studio package. It does not touch the frozen 1,092-question core or the match-the-following
@@ -863,6 +865,76 @@ export const PGK_001_SYLLABUS_GAP_CONCEPTS_V1: readonly PgkGapConceptV1[] = Obje
     {"stem":"Which fair combines field demonstrations with an agro-industrial exhibition?","options":["Patiala Craft Fair","Bathinda Heritage Fair","Kila Raipur Sports Festival","Ludhiana Kisan Mela"],"explanation":"Punjab Agricultural University’s Kisan Mela lets farmers see techniques in the field and inspect equipment at the exhibition."},
     {"stem":"किस मेले में खेतों में फसल प्रदर्शन और कृषि उद्योग की प्रदर्शनी दोनों देखने को मिलते हैं?","options":["पटियाला का शिल्प मेला","बठिंडा का विरासत मेला","किला रायपुर का खेल मेला","लुधियाना का किसान मेला"],"explanation":"पंजाब कृषि विश्वविद्यालय के किसान मेले में खेतों में प्रदर्शन के साथ कृषि उपकरणों की प्रदर्शनी भी लगती है।"},
     {"stem":"ਕਿਹੜੇ ਮੇਲੇ ਵਿੱਚ ਕਿਸਾਨ ਖੇਤਾਂ ਵਿੱਚ ਖੇਤੀ ਦੇ ਨਵੇਂ ਤਰੀਕੇ ਵੇਖਣ ਦੇ ਨਾਲ ਖੇਤੀ ਸੰਦਾਂ ਦੀ ਪ੍ਰਦਰਸ਼ਨੀ ਵੀ ਵੇਖ ਸਕਦੇ ਹਨ?","options":["ਪਟਿਆਲੇ ਦਾ ਸ਼ਿਲਪ ਮੇਲਾ","ਬਠਿੰਡੇ ਦਾ ਵਿਰਾਸਤੀ ਮੇਲਾ","ਕਿਲ੍ਹਾ ਰਾਏਪੁਰ ਦਾ ਖੇਡ ਮੇਲਾ","ਲੁਧਿਆਣੇ ਦਾ ਕਿਸਾਨ ਮੇਲਾ"],"explanation":"ਪੰਜਾਬ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ ਦਾ ਕਿਸਾਨ ਮੇਲਾ ਕਿਸਾਨਾਂ ਨੂੰ ਖੇਤੀ ਤਕਨੀਕਾਂ ਤੇ ਸੰਦਾਂ ਦੀ ਵਰਤੋਂ ਬਾਰੇ ਜਾਣਕਾਰੀ ਦਿੰਦਾ ਹੈ।"}),
+  // https://www.ndl.iitkgp.ac.in/ch_document/sahapedia/sahapedia/900501
+  G("PGK-001-GAP-164","bhakti","Medium",3,
+    {"stem":"Which strand of the Bhakti movement regards the divine as formless?","options":["Saguna bhakti","Rama bhakti","Krishna bhakti","Nirguna bhakti"],"explanation":"Nirguna devotion does not confine the divine to a particular form. Saguna devotion focuses on the divine in a manifest form."},
+    {"stem":"भक्ति आंदोलन की किस धारा में ईश्वर को निराकार माना गया है?","options":["सगुण भक्ति","राम भक्ति","कृष्ण भक्ति","निर्गुण भक्ति"],"explanation":"निर्गुण भक्ति में ईश्वर को किसी रूप या आकार तक सीमित नहीं माना जाता। सगुण भक्ति में ईश्वर के साकार रूप की उपासना होती है।"},
+    {"stem":"ਭਗਤੀ ਲਹਿਰ ਦੀ ਕਿਹੜੀ ਧਾਰਾ ਵਿੱਚ ਪਰਮਾਤਮਾ ਨੂੰ ਨਿਰਾਕਾਰ ਮੰਨਿਆ ਗਿਆ ਹੈ?","options":["ਸਗੁਣ ਭਗਤੀ","ਰਾਮ ਭਗਤੀ","ਕ੍ਰਿਸ਼ਨ ਭਗਤੀ","ਨਿਰਗੁਣ ਭਗਤੀ"],"explanation":"ਨਿਰਗੁਣ ਭਗਤੀ ਵਿੱਚ ਪਰਮਾਤਮਾ ਨੂੰ ਕਿਸੇ ਖ਼ਾਸ ਰੂਪ ਜਾਂ ਆਕਾਰ ਤੱਕ ਸੀਮਤ ਨਹੀਂ ਮੰਨਿਆ ਜਾਂਦਾ। ਸਗੁਣ ਭਗਤੀ ਵਿੱਚ ਕਿਸੇ ਸਾਕਾਰ ਰੂਪ ਦੀ ਉਪਾਸਨਾ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।"}),
+  // https://ncert.nic.in/textbook/pdf/gess106.pdf#page=13
+  G("PGK-001-GAP-165","bhakti","Medium",1,
+    {"stem":"The Bijak preserves verses attributed to which saint?","options":["Namdev","Kabir","Ravidas","Dhanna"],"explanation":"The Bijak preserves a number of Kabir’s sakhis and padas. His verses also appear in Sri Guru Granth Sahib."},
+    {"stem":"‘बीजक’ में किस संत की रचनाएँ मिलती हैं?","options":["नामदेव","कबीर","रविदास","धन्ना"],"explanation":"कबीर की अनेक साखियाँ और पद ‘बीजक’ में संकलित हैं। उनकी वाणी श्री गुरु ग्रंथ साहिब जी में भी दर्ज है।"},
+    {"stem":"‘ਬੀਜਕ’ ਵਿੱਚ ਕਿਸ ਭਗਤ ਦੀਆਂ ਰਚਨਾਵਾਂ ਮਿਲਦੀਆਂ ਹਨ?","options":["ਭਗਤ ਨਾਮਦੇਵ ਜੀ","ਭਗਤ ਕਬੀਰ ਜੀ","ਭਗਤ ਰਵਿਦਾਸ ਜੀ","ਭਗਤ ਧੰਨਾ ਜੀ"],"explanation":"ਭਗਤ ਕਬੀਰ ਜੀ ਦੀਆਂ ਸਾਖੀਆਂ ਅਤੇ ਪਦਾਂ ਵਿੱਚੋਂ ਕਈ ‘ਬੀਜਕ’ ਵਿੱਚ ਸੰਭਾਲੇ ਗਏ ਹਨ। ਉਨ੍ਹਾਂ ਦੀ ਬਾਣੀ ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਵਿੱਚ ਵੀ ਦਰਜ ਹੈ।"}),
+  // https://www.ncert.nic.in/textbook/pdf/gess106.pdf#page=14
+  G("PGK-001-GAP-166","bhakti","Easy",0,
+    {"stem":"Alongside outward religious display, which social practice did Kabir criticise?","options":["Discrimination by caste","Collective farming","Village self-government","Training in family occupations"],"explanation":"Kabir rejected hierarchies based on caste and stressed devotion to God."},
+    {"stem":"संत कबीर ने धार्मिक आडंबर के साथ किस सामाजिक प्रथा का विरोध किया?","options":["जातिगत भेदभाव","साझी खेती","पंचायती व्यवस्था","पारिवारिक व्यवसाय का प्रशिक्षण"],"explanation":"कबीर ने जाति के आधार पर ऊँच-नीच को नकारा और ईश्वर की भक्ति पर बल दिया।"},
+    {"stem":"ਭਗਤ ਕਬੀਰ ਜੀ ਨੇ ਧਾਰਮਿਕ ਦਿਖਾਵੇ ਦੇ ਨਾਲ-ਨਾਲ ਕਿਸ ਸਮਾਜਿਕ ਪ੍ਰਥਾ ਦਾ ਵਿਰੋਧ ਕੀਤਾ?","options":["ਜਾਤ-ਪਾਤ","ਸਾਂਝੀ ਖੇਤੀ","ਪੰਚਾਇਤੀ ਪ੍ਰਬੰਧ","ਜੱਦੀ ਕਿੱਤਿਆਂ ਦੀ ਸਿਖਲਾਈ"],"explanation":"ਭਗਤ ਕਬੀਰ ਜੀ ਨੇ ਜਾਤ ਦੇ ਆਧਾਰ ’ਤੇ ਊਚ-ਨੀਚ ਨੂੰ ਨਕਾਰਿਆ ਤੇ ਪਰਮਾਤਮਾ ਦੀ ਭਗਤੀ ਨੂੰ ਮੁੱਖ ਰੱਖਿਆ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%B0%E0%A8%B5%E0%A8%BF%E0%A8%A6%E0%A8%BE%E0%A8%B8%2C+%E0%A8%AD%E0%A8%97%E0%A8%A4
+  G("PGK-001-GAP-167","bhakti","Medium",2,
+    {"stem":"Which saint envisioned a city called Begampura in his verse?","options":["Kabir","Pipa","Ravidas","Namdev"],"explanation":"Ravidas imagined Begampura as a city free from sorrow and fear."},
+    {"stem":"‘बेगमपुरा’ नगर की कल्पना किस संत की वाणी में मिलती है?","options":["कबीर","पीपा","रविदास","नामदेव"],"explanation":"संत रविदास ने बेगमपुरा की कल्पना ऐसे नगर के रूप में की जहाँ दुख और भय न हों।"},
+    {"stem":"‘ਬੇਗਮਪੁਰਾ’ ਸ਼ਹਿਰ ਦਾ ਸੰਕਲਪ ਕਿਸ ਭਗਤ ਦੀ ਬਾਣੀ ਵਿੱਚ ਮਿਲਦਾ ਹੈ?","options":["ਭਗਤ ਕਬੀਰ ਜੀ","ਭਗਤ ਪੀਪਾ ਜੀ","ਭਗਤ ਰਵਿਦਾਸ ਜੀ","ਭਗਤ ਨਾਮਦੇਵ ਜੀ"],"explanation":"ਭਗਤ ਰਵਿਦਾਸ ਜੀ ਨੇ ਬੇਗਮਪੁਰੇ ਨੂੰ ਅਜਿਹੇ ਸ਼ਹਿਰ ਵਜੋਂ ਚਿਤਵਿਆ ਜਿੱਥੇ ਕਿਸੇ ਨੂੰ ਦੁੱਖ ਜਾਂ ਡਰ ਨਾ ਹੋਵੇ।"}),
+  // https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%98%E0%A9%81%E0%A8%AE%E0%A8%BE%E0%A8%A3
+  G("PGK-001-GAP-168","bhakti","Medium",1,
+    {"stem":"Which saint from Maharashtra lived for an extended period in Ghuman village in Gurdaspur district?","options":["Tukaram","Namdev","Eknath","Dnyaneshwar"],"explanation":"Namdev lived in Ghuman for many years. His hymns are also included in Sri Guru Granth Sahib."},
+    {"stem":"महाराष्ट्र के किस संत ने गुरदासपुर ज़िले के घुमाण गाँव में लंबा समय बिताया?","options":["तुकाराम","नामदेव","एकनाथ","ज्ञानेश्वर"],"explanation":"संत नामदेव लंबे समय तक घुमाण में रहे। उनकी वाणी श्री गुरु ग्रंथ साहिब जी में दर्ज है।"},
+    {"stem":"ਮਹਾਰਾਸ਼ਟਰ ਦੇ ਕਿਹੜੇ ਭਗਤ ਨੇ ਗੁਰਦਾਸਪੁਰ ਜ਼ਿਲ੍ਹੇ ਦੇ ਪਿੰਡ ਘੁਮਾਣ ਵਿੱਚ ਲੰਮਾ ਸਮਾਂ ਬਿਤਾਇਆ?","options":["ਸੰਤ ਤੁਕਾਰਾਮ ਜੀ","ਭਗਤ ਨਾਮਦੇਵ ਜੀ","ਸੰਤ ਏਕਨਾਥ ਜੀ","ਸੰਤ ਗਿਆਨੇਸ਼ਵਰ ਜੀ"],"explanation":"ਭਗਤ ਨਾਮਦੇਵ ਜੀ ਪਿੰਡ ਘੁਮਾਣ ਵਿੱਚ ਕਾਫ਼ੀ ਸਮਾਂ ਰਹੇ। ਉਨ੍ਹਾਂ ਦੀ ਬਾਣੀ ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਵਿੱਚ ਦਰਜ ਹੈ।"}),
+  // https://www.ncert.nic.in/textbook/pdf/gess106.pdf#page=14
+  G("PGK-001-GAP-169","bhakti","Medium",3,
+    {"stem":"What helped make Kabir’s poetry accessible to ordinary people?","options":["Use of court Persian","Use of classical Sanskrit","Exclusive use of coded language","Use of everyday speech"],"explanation":"Kabir used a spoken idiom familiar to a wide audience, although some of his verses also contain riddling expressions."},
+    {"stem":"कबीर की वाणी आम लोगों तक आसानी से पहुँचने का एक प्रमुख कारण क्या था?","options":["दरबारी फ़ारसी का प्रयोग","शास्त्रीय संस्कृत का प्रयोग","केवल सांकेतिक भाषा का प्रयोग","बोलचाल की भाषा का प्रयोग"],"explanation":"कबीर ने जनसाधारण की बोलचाल के निकट की भाषा अपनाई। कुछ रचनाओं में उन्होंने गूढ़ संकेत भी दिए।"},
+    {"stem":"ਭਗਤ ਕਬੀਰ ਜੀ ਦੀ ਬਾਣੀ ਆਮ ਲੋਕਾਂ ਲਈ ਸਮਝਣੀ ਸੌਖੀ ਹੋਣ ਦਾ ਇੱਕ ਮੁੱਖ ਕਾਰਨ ਕੀ ਸੀ?","options":["ਦਰਬਾਰੀ ਫ਼ਾਰਸੀ ਦੀ ਵਰਤੋਂ","ਸ਼ਾਸਤਰੀ ਸੰਸਕ੍ਰਿਤ ਦੀ ਵਰਤੋਂ","ਸਿਰਫ਼ ਸੰਕੇਤਕ ਭਾਸ਼ਾ ਦੀ ਵਰਤੋਂ","ਲੋਕਾਂ ਦੀ ਬੋਲਚਾਲ ਦੀ ਭਾਸ਼ਾ ਦੀ ਵਰਤੋਂ"],"explanation":"ਭਗਤ ਕਬੀਰ ਜੀ ਨੇ ਲੋਕਾਂ ਦੀ ਬੋਲਚਾਲ ਦੇ ਨੇੜੇ ਦੀ ਭਾਸ਼ਾ ਵਰਤੀ। ਕੁਝ ਰਚਨਾਵਾਂ ਵਿੱਚ ਉਨ੍ਹਾਂ ਨੇ ਗੁੱਝੇ ਸੰਕੇਤ ਵੀ ਵਰਤੇ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-nanak-sahib/
+  G("PGK-001-GAP-170","sikhTeachings","Easy",0,
+    {"stem":"What are Guru Nanak’s journeys to spread his teachings called in Sikh history?","options":["Udasis","Vars","Sakhis","Goshtis"],"explanation":"During the Udasis, Guru Nanak travelled widely and discussed religious ideas with people in different places."},
+    {"stem":"सिख इतिहास में गुरु नानक देव जी की धर्म प्रचार यात्राओं को क्या कहा जाता है?","options":["उदासियाँ","वारें","साखियाँ","गोष्ठियाँ"],"explanation":"उदासियों के दौरान गुरु नानक देव जी ने अनेक स्थानों पर लोगों से धर्म के विषय में संवाद किया।"},
+    {"stem":"ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੀਆਂ ਧਰਮ ਪ੍ਰਚਾਰ ਯਾਤਰਾਵਾਂ ਨੂੰ ਸਿੱਖ ਇਤਿਹਾਸ ਵਿੱਚ ਕੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ?","options":["ਉਦਾਸੀਆਂ","ਵਾਰਾਂ","ਸਾਖੀਆਂ","ਗੋਸ਼ਟੀਆਂ"],"explanation":"ਉਦਾਸੀਆਂ ਦੌਰਾਨ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਨੇ ਵੱਖ-ਵੱਖ ਥਾਵਾਂ ’ਤੇ ਜਾ ਕੇ ਲੋਕਾਂ ਨਾਲ ਧਰਮ ਬਾਰੇ ਵਿਚਾਰ-ਵਟਾਂਦਰਾ ਕੀਤਾ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%A8%E0%A8%BE%E0%A8%A8%E0%A8%95+%E0%A8%A6%E0%A9%87%E0%A8%B5+%E0%A8%97%E0%A9%81%E0%A8%B0%E0%A9%82
+  G("PGK-001-GAP-171","sikhTeachings","Easy",2,
+    {"stem":"Which companion played the rabab during Guru Nanak’s travels?","options":["Bhai Gurdas","Bhai Buddha","Bhai Mardana","Bhai Lehna"],"explanation":"Bhai Mardana accompanied Guru Nanak and played the rabab as the Guru sang hymns."},
+    {"stem":"उदासियों के दौरान गुरु नानक देव जी के साथ रबाब कौन बजाते थे?","options":["भाई गुरदास जी","भाई बुड्ढा जी","भाई मरदाना जी","भाई लहणा जी"],"explanation":"भाई मरदाना जी गुरु नानक देव जी के साथी और रबाबी थे। गुरु जी के शबद गाते समय वे रबाब बजाते थे।"},
+    {"stem":"ਉਦਾਸੀਆਂ ਦੌਰਾਨ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੇ ਨਾਲ ਰਬਾਬ ਵਜਾਉਣ ਵਾਲੇ ਸਾਥੀ ਕੌਣ ਸਨ?","options":["ਭਾਈ ਗੁਰਦਾਸ ਜੀ","ਭਾਈ ਬੁੱਢਾ ਜੀ","ਭਾਈ ਮਰਦਾਨਾ ਜੀ","ਭਾਈ ਲਹਿਣਾ ਜੀ"],"explanation":"ਭਾਈ ਮਰਦਾਨਾ ਜੀ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੇ ਸਾਥੀ ਤੇ ਰਬਾਬੀ ਸਨ। ਗੁਰੂ ਜੀ ਦੇ ਸ਼ਬਦ ਗਾਉਣ ਵੇਲੇ ਉਹ ਰਬਾਬ ਵਜਾਉਂਦੇ ਸਨ।"}),
+  // https://www.ncert.nic.in/textbook/pdf/gess106.pdf#page=14
+  G("PGK-001-GAP-172","sikhTeachings","Hard",3,
+    {"stem":"In Guru Nanak’s time, what was the place where his followers gathered to sing hymns at Kartarpur called?","options":["Manji","Taksal","Sarai","Dharamsal"],"explanation":"The gathering place at Kartarpur was called a dharamsal. Gurdwara later became the usual term for such a place."},
+    {"stem":"गुरु नानक देव जी के समय करतारपुर में संगत के एकत्र होने और शबद गाने के स्थान को क्या कहते थे?","options":["मंजी","टकसाल","सराय","धरमसाल"],"explanation":"करतारपुर में संगत धरमसाल में जुटती थी। बाद में ऐसे स्थान के लिए ‘गुरुद्वारा’ शब्द प्रचलित हुआ।"},
+    {"stem":"ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੇ ਸਮੇਂ ਕਰਤਾਰਪੁਰ ਵਿੱਚ ਸੰਗਤ ਦੇ ਜੁੜਨ ਤੇ ਸ਼ਬਦ ਗਾਉਣ ਦੀ ਥਾਂ ਨੂੰ ਕੀ ਕਿਹਾ ਜਾਂਦਾ ਸੀ?","options":["ਮੰਜੀ","ਟਕਸਾਲ","ਸਰਾਂ","ਧਰਮਸਾਲ"],"explanation":"ਕਰਤਾਰਪੁਰ ਵਿੱਚ ਸੰਗਤ ਧਰਮਸਾਲ ਵਿੱਚ ਜੁੜਦੀ ਸੀ। ਅਜਿਹੀ ਥਾਂ ਲਈ ਬਾਅਦ ਵਿੱਚ ‘ਗੁਰਦੁਆਰਾ’ ਸ਼ਬਦ ਪ੍ਰਚਲਿਤ ਹੋਇਆ।"}),
+  // https://punjab.global.ucsb.edu/sites/secure.lsit.ucsb.edu.gisp.d7_sp/files/sitefiles/research/dissertations/gill_dissertation.pdf#page=94
+  G("PGK-001-GAP-173","sikhTeachings","Easy",1,
+    {"stem":"What is the Sikh term for the congregation gathered to hear Gurbani and sing hymns?","options":["Pangat","Sangat","Langar","Dharamsal"],"explanation":"Sangat refers to the congregation. Pangat is the row in which people sit to share langar."},
+    {"stem":"सिख परंपरा में गुरबाणी सुनने और कीर्तन करने के लिए जुटे श्रद्धालुओं के समूह को क्या कहते हैं?","options":["पंगत","संगत","लंगर","धरमसाल"],"explanation":"गुरबाणी सुनने और कीर्तन करने के लिए एकत्र श्रद्धालु संगत कहलाते हैं। लंगर छकने के लिए बैठी पंक्ति पंगत कहलाती है।"},
+    {"stem":"ਸਿੱਖ ਪਰੰਪਰਾ ਵਿੱਚ ਗੁਰਬਾਣੀ ਸੁਣਨ ਤੇ ਕੀਰਤਨ ਕਰਨ ਲਈ ਜੁੜੇ ਸ਼ਰਧਾਲੂਆਂ ਦੇ ਇਕੱਠ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?","options":["ਪੰਗਤ","ਸੰਗਤ","ਲੰਗਰ","ਧਰਮਸਾਲ"],"explanation":"ਗੁਰਬਾਣੀ ਸੁਣਨ ਤੇ ਕੀਰਤਨ ਕਰਨ ਲਈ ਜੁੜੇ ਲੋਕਾਂ ਦਾ ਇਕੱਠ ਸੰਗਤ ਅਖਵਾਉਂਦਾ ਹੈ। ਪੰਗਤ ਲੰਗਰ ਛਕਣ ਲਈ ਬੈਠੇ ਲੋਕਾਂ ਦੀ ਕਤਾਰ ਹੁੰਦੀ ਹੈ।"}),
+  // https://www.ncert.nic.in/textbook/pdf/gess106.pdf#page=16
+  G("PGK-001-GAP-174","sikhTeachings","Medium",2,
+    {"stem":"What does Guru Nanak’s teaching of kirat karni mean?","options":["Sharing one’s earnings","Remembering the divine name","Earning an honest living","Singing hymns in the congregation"],"explanation":"Kirat karni means supporting oneself through honest work. Sharing the fruits of that work is vand chhakna."},
+    {"stem":"गुरु नानक देव जी की शिक्षा ‘किरत करनी’ का क्या अर्थ है?","options":["अपनी कमाई दूसरों के साथ बाँटना","ईश्वर के नाम का स्मरण करना","ईमानदारी से आजीविका कमाना","संगत में शबद गाना"],"explanation":"किरत करनी का अर्थ अपने परिश्रम से ईमानदारी की रोज़ी कमाना है। कमाई दूसरों से बाँटने की शिक्षा को वंड छकना कहते हैं।"},
+    {"stem":"ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੀ ਸਿੱਖਿਆ ‘ਕਿਰਤ ਕਰਨੀ’ ਤੋਂ ਕੀ ਭਾਵ ਹੈ?","options":["ਆਪਣੀ ਕਮਾਈ ਵਿੱਚੋਂ ਦੂਜਿਆਂ ਨੂੰ ਹਿੱਸਾ ਦੇਣਾ","ਪਰਮਾਤਮਾ ਦਾ ਨਾਮ ਸਿਮਰਨਾ","ਇਮਾਨਦਾਰੀ ਨਾਲ ਰੋਜ਼ੀ ਕਮਾਉਣੀ","ਸੰਗਤ ਵਿੱਚ ਸ਼ਬਦ ਗਾਉਣੇ"],"explanation":"ਕਿਰਤ ਕਰਨੀ ਦਾ ਭਾਵ ਆਪਣੀ ਮਿਹਨਤ ਨਾਲ ਇਮਾਨਦਾਰੀ ਦੀ ਰੋਜ਼ੀ ਕਮਾਉਣਾ ਹੈ। ਆਪਣੀ ਕਮਾਈ ਦੂਜਿਆਂ ਨਾਲ ਸਾਂਝੀ ਕਰਨੀ ਵੰਡ ਛਕਣ ਦੀ ਸਿੱਖਿਆ ਹੈ।"}),
+  // https://punjabrajbhavan.gov.in/home/speechesDetails/MTA3
+  G("PGK-001-GAP-175","sikhTeachings","Medium",0,
+    {"stem":"A farmer shares part of the harvest with families in need. Which teaching of Guru Nanak does this illustrate?","options":["Vand chhakna","Naam japna","Kirtan","Sahaj Path"],"explanation":"Vand chhakna means sharing what one earns. The farmer puts this into practice by sharing the harvest."},
+    {"stem":"एक किसान अपनी उपज का कुछ भाग ज़रूरतमंद परिवारों को देता है। यह गुरु नानक देव जी की किस शिक्षा का उदाहरण है?","options":["वंड छकना","नाम जपना","कीर्तन करना","सहज पाठ करना"],"explanation":"वंड छकना का अर्थ अपनी कमाई दूसरों के साथ बाँटना है। किसान अपनी उपज बाँटकर इस शिक्षा का पालन करता है।"},
+    {"stem":"ਇੱਕ ਕਿਸਾਨ ਆਪਣੀ ਉਪਜ ਦਾ ਕੁਝ ਹਿੱਸਾ ਲੋੜਵੰਦ ਪਰਿਵਾਰਾਂ ਨਾਲ ਸਾਂਝਾ ਕਰਦਾ ਹੈ। ਇਹ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੀ ਕਿਹੜੀ ਸਿੱਖਿਆ ਦੀ ਮਿਸਾਲ ਹੈ?","options":["ਵੰਡ ਛਕਣਾ","ਨਾਮ ਜਪਣਾ","ਕੀਰਤਨ ਕਰਨਾ","ਸਹਿਜ ਪਾਠ ਕਰਨਾ"],"explanation":"ਵੰਡ ਛਕਣ ਦਾ ਭਾਵ ਆਪਣੀ ਕਮਾਈ ਵਿੱਚੋਂ ਦੂਜਿਆਂ ਨਾਲ ਸਾਂਝ ਪਾਉਣਾ ਹੈ। ਕਿਸਾਨ ਆਪਣੀ ਉਪਜ ਸਾਂਝੀ ਕਰ ਕੇ ਇਸ ਸਿੱਖਿਆ ’ਤੇ ਅਮਲ ਕਰਦਾ ਹੈ।"}),
+  // https://punjabrajbhavan.gov.in/home/speechesDetails/MTA3
+  G("PGK-001-GAP-176","sikhTeachings","Easy",3,
+    {"stem":"What is the Sikh practice of setting aside a tenth of one’s earnings for service called?","options":["Kar seva","Gurmata","Sangat","Dasvandh"],"explanation":"Dasvandh is the share of earnings set aside for service and community welfare."},
+    {"stem":"अपनी कमाई का दसवाँ भाग सेवा के लिए अलग रखने की परंपरा क्या कहलाती है?","options":["कार सेवा","गुरमता","संगत","दसवंध"],"explanation":"दसवंध कमाई का वह हिस्सा है जिसे सेवा और जनकल्याण के कार्यों के लिए रखा जाता है।"},
+    {"stem":"ਆਪਣੀ ਕਮਾਈ ਦਾ ਦਸਵਾਂ ਹਿੱਸਾ ਸੇਵਾ ਲਈ ਵੱਖਰਾ ਰੱਖਣ ਦੀ ਪਰੰਪਰਾ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?","options":["ਕਾਰ ਸੇਵਾ","ਗੁਰਮਤਾ","ਸੰਗਤ","ਦਸਵੰਧ"],"explanation":"ਦਸਵੰਧ ਕਮਾਈ ਦਾ ਉਹ ਹਿੱਸਾ ਹੈ ਜੋ ਸੇਵਾ ਤੇ ਭਲਾਈ ਦੇ ਕੰਮਾਂ ਲਈ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-amardas-sahib/
+  G("PGK-001-GAP-177","sikhTeachings","Medium",0,
+    {"stem":"Which Sikh Guru is known for campaigning against sati and advocating widow remarriage?","options":["Guru Amar Das","Guru Angad","Guru Ram Das","Guru Arjan"],"explanation":"Guru Amar Das favoured widow remarriage and opposed both sati and purdah."},
+    {"stem":"किस सिख गुरु ने सती प्रथा का विरोध किया और विधवा पुनर्विवाह का समर्थन किया?","options":["गुरु अमर दास जी","गुरु अंगद देव जी","गुरु राम दास जी","गुरु अर्जन देव जी"],"explanation":"गुरु अमर दास जी ने विधवा पुनर्विवाह का समर्थन किया और सती तथा पर्दा प्रथा का विरोध किया।"},
+    {"stem":"ਕਿਸ ਸਿੱਖ ਗੁਰੂ ਨੇ ਸਤੀ ਪ੍ਰਥਾ ਦਾ ਵਿਰੋਧ ਕੀਤਾ ਤੇ ਵਿਧਵਾ ਵਿਆਹ ਦੀ ਹਮਾਇਤ ਕੀਤੀ?","options":["ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ","ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ","ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ","ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ"],"explanation":"ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਨੇ ਵਿਧਵਾ ਵਿਆਹ ਦੀ ਹਮਾਇਤ ਕੀਤੀ। ਉਨ੍ਹਾਂ ਨੇ ਸਤੀ ਪ੍ਰਥਾ ਤੇ ਪਰਦਾ ਪ੍ਰਥਾ ਦਾ ਵਿਰੋਧ ਕੀਤਾ।"}),
 ]);
 
 export function generatePgkSyllabusGapReviewV1(locale: PgkGapLocaleV1): readonly PgkGapQuestionV1[] {
