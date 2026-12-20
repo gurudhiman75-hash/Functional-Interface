@@ -1,6 +1,6 @@
 export type PgkGapLocaleV1 = "en" | "hi" | "pa";
 export type PgkGapDifficultyV1 = "Easy" | "Medium" | "Hard";
-export type PgkGapTopicV1 = "granth" | "sufi" | "water" | "dialect" | "movements" | "press" | "gurus" | "banda" | "treaties" | "patronage" | "sikhEmpire" | "crops" | "frontier" | "memorials" | "crafts" | "wetlands" | "energy" | "sikhHistory" | "literature" | "birthCustoms" | "weddingCustoms" | "mourning" | "festivals" | "regionalFairs" | "socialCustoms" | "customsReview" | "bhakti" | "sikhTeachings" | "udasis" | "gurbani" | "sikhInstitutions";
+export type PgkGapTopicV1 = "granth" | "sufi" | "water" | "dialect" | "movements" | "press" | "gurus" | "banda" | "treaties" | "patronage" | "sikhEmpire" | "angloSikhWars" | "britishPunjab" | "partition" | "crops" | "frontier" | "memorials" | "crafts" | "wetlands" | "energy" | "sikhHistory" | "literature" | "birthCustoms" | "weddingCustoms" | "mourning" | "festivals" | "regionalFairs" | "socialCustoms" | "customsReview" | "bhakti" | "sikhTeachings" | "udasis" | "gurbani" | "sikhInstitutions";
 
 type GapLocalizedV1 = Readonly<{ stem: string; options: readonly [string, string, string, string]; explanation: string }>;
 
@@ -52,6 +52,9 @@ export const PGK_001_SYLLABUS_GAP_CP_BY_TOPIC_V1 = Object.freeze({
   treaties: "PGK-001-CP-016",
   patronage: "PGK-001-CP-015",
   sikhEmpire: "PGK-001-CP-015",
+  angloSikhWars: "PGK-001-CP-016",
+  britishPunjab: "PGK-001-CP-017",
+  partition: "PGK-001-CP-018",
   crops: "PGK-001-CP-008",
   frontier: "PGK-001-CP-017",
   memorials: "PGK-001-CP-026",
@@ -2930,6 +2933,326 @@ export const PGK_001_SYLLABUS_GAP_CONCEPTS_V1: readonly PgkGapConceptV1[] = Obje
     {"stem":"Who succeeded Maharaja Ranjit Singh on the throne of Lahore in 1839?","options":["Duleep Singh","Sher Singh","Kharak Singh","Nau Nihal Singh"],"explanation":"Ranjit Singh’s eldest son Kharak Singh succeeded him. Nau Nihal Singh was Kharak Singh’s son."},
     {"stem":"1839 में महाराजा रणजीत सिंह के बाद लाहौर की गद्दी पर कौन बैठा?","options":["दलीप सिंह","शेर सिंह","खड़क सिंह","नौ निहाल सिंह"],"explanation":"रणजीत सिंह के बड़े पुत्र खड़क सिंह उनके उत्तराधिकारी बने। नौ निहाल सिंह खड़क सिंह के पुत्र थे।"},
     {"stem":"1839 ਵਿੱਚ ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਤੋਂ ਬਾਅਦ ਲਾਹੌਰ ਦੀ ਗੱਦੀ ਉੱਤੇ ਕੌਣ ਬੈਠਾ?","options":["ਦਲੀਪ ਸਿੰਘ","ਸ਼ੇਰ ਸਿੰਘ","ਖੜਕ ਸਿੰਘ","ਨੌਨਿਹਾਲ ਸਿੰਘ"],"explanation":"ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਵੱਡੇ ਪੁੱਤਰ ਖੜਕ ਸਿੰਘ ਉਨ੍ਹਾਂ ਦੇ ਵਾਰਸ ਬਣੇ। ਨੌਨਿਹਾਲ ਸਿੰਘ ਖੜਕ ਸਿੰਘ ਦੇ ਪੁੱਤਰ ਸਨ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-political-figures/nau-nihal-singh-kanvar/
+  G("PGK-001-GAP-576","sikhEmpire","Medium",3,
+    {"stem":"Which prince was fatally injured at a gateway of Hazuri Bagh on returning from Maharaja Kharak Singh’s funeral?","options":["Partap Singh","Duleep Singh","Sher Singh","Nau Nihal Singh"],"explanation":"Nau Nihal Singh was Kharak Singh’s son. Their deaths in November 1840 left the succession unsettled."},
+    {"stem":"महाराजा खड़क सिंह के अंतिम संस्कार से लौटते समय हज़ूरी बाग़ के एक फाटक पर किस राजकुमार को घातक चोट लगी?","options":["प्रताप सिंह","दलीप सिंह","शेर सिंह","नौ निहाल सिंह"],"explanation":"नौ निहाल सिंह खड़क सिंह के पुत्र थे। नवंबर 1840 में दोनों की मृत्यु से उत्तराधिकार का संकट पैदा हुआ।"},
+    {"stem":"ਮਹਾਰਾਜਾ ਖੜਕ ਸਿੰਘ ਦੇ ਅੰਤਿਮ ਸੰਸਕਾਰ ਤੋਂ ਪਰਤਦਿਆਂ ਹਜ਼ੂਰੀ ਬਾਗ਼ ਦੇ ਇੱਕ ਦਰਵਾਜ਼ੇ ਕੋਲ ਕਿਹੜੇ ਕੰਵਰ ਨੂੰ ਜਾਨਲੇਵਾ ਸੱਟ ਲੱਗੀ?","options":["ਪ੍ਰਤਾਪ ਸਿੰਘ","ਦਲੀਪ ਸਿੰਘ","ਸ਼ੇਰ ਸਿੰਘ","ਨੌਨਿਹਾਲ ਸਿੰਘ"],"explanation":"ਨੌਨਿਹਾਲ ਸਿੰਘ ਖੜਕ ਸਿੰਘ ਦੇ ਪੁੱਤਰ ਸਨ। ਨਵੰਬਰ 1840 ਵਿੱਚ ਦੋਵਾਂ ਦੀ ਮੌਤ ਨਾਲ ਗੱਦੀ ਦੀ ਵਾਰਸਦਾਰੀ ਦਾ ਮਸਲਾ ਖੜ੍ਹਾ ਹੋ ਗਿਆ।"}),
+  // https://www.thesikhencyclopedia.com/chand-kaur-maharani/
+  G("PGK-001-GAP-577","sikhEmpire","Medium",2,
+    {"stem":"Which Maharani claimed the Lahore throne after the deaths of Kharak Singh and Nau Nihal Singh?","options":["Datar Kaur","Jind Kaur","Chand Kaur","Mehtab Kaur"],"explanation":"Chand Kaur was Nau Nihal Singh’s mother. Sher Singh was her rival for the throne."},
+    {"stem":"खड़क सिंह और नौ निहाल सिंह की मृत्यु के बाद किस महारानी ने लाहौर की गद्दी पर दावा किया?","options":["दातार कौर","जिंद कौर","चाँद कौर","मेहताब कौर"],"explanation":"चाँद कौर नौ निहाल सिंह की माता थीं। गद्दी के दूसरे दावेदार शेर सिंह थे।"},
+    {"stem":"ਖੜਕ ਸਿੰਘ ਤੇ ਨੌਨਿਹਾਲ ਸਿੰਘ ਦੀ ਮੌਤ ਮਗਰੋਂ ਕਿਹੜੀ ਮਹਾਰਾਣੀ ਨੇ ਲਾਹੌਰ ਦੀ ਗੱਦੀ ਉੱਤੇ ਦਾਅਵਾ ਕੀਤਾ?","options":["ਦਾਤਾਰ ਕੌਰ","ਜਿੰਦ ਕੌਰ","ਚੰਦ ਕੌਰ","ਮਹਿਤਾਬ ਕੌਰ"],"explanation":"ਚੰਦ ਕੌਰ ਨੌਨਿਹਾਲ ਸਿੰਘ ਦੀ ਮਾਤਾ ਸੀ। ਗੱਦੀ ਦੇ ਦੂਜੇ ਦਾਅਵੇਦਾਰ ਸ਼ੇਰ ਸਿੰਘ ਸਨ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-political-figures/lahina-singh-sandhanvalia/
+  G("PGK-001-GAP-578","sikhEmpire","Medium",3,
+    {"stem":"Who shot Maharaja Sher Singh at Lahore in September 1843?","options":["Tej Singh","Jawahar Singh","Hira Singh Dogra","Ajit Singh Sandhanwalia"],"explanation":"Ajit Singh Sandhanwalia shot the Maharaja at the Baradari of Shah Bilawal."},
+    {"stem":"सितंबर 1843 में लाहौर में महाराजा शेर सिंह को किसने गोली मारी?","options":["तेज सिंह","जवाहर सिंह","हीरा सिंह डोगरा","अजीत सिंह संधावालिया"],"explanation":"अजीत सिंह संधावालिया ने शाह बिलावल की बारादरी में महाराजा को गोली मारी थी।"},
+    {"stem":"ਸਤੰਬਰ 1843 ਵਿੱਚ ਲਾਹੌਰ ਵਿਖੇ ਮਹਾਰਾਜਾ ਸ਼ੇਰ ਸਿੰਘ ਨੂੰ ਕਿਸ ਨੇ ਗੋਲੀ ਮਾਰੀ?","options":["ਤੇਜ ਸਿੰਘ","ਜਵਾਹਰ ਸਿੰਘ","ਹੀਰਾ ਸਿੰਘ ਡੋਗਰਾ","ਅਜੀਤ ਸਿੰਘ ਸੰਧਾਵਾਲੀਆ"],"explanation":"ਅਜੀਤ ਸਿੰਘ ਸੰਧਾਵਾਲੀਆ ਨੇ ਸ਼ਾਹ ਬਿਲਾਵਲ ਦੀ ਬਾਰਾਂਦਰੀ ਵਿੱਚ ਮਹਾਰਾਜੇ ਨੂੰ ਗੋਲੀ ਮਾਰੀ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/sher-singh-namah/
+  G("PGK-001-GAP-579","sikhEmpire","Medium",3,
+    {"stem":"Which wazir of the Lahore Darbar was killed on the same day as Maharaja Sher Singh?","options":["Gulab Singh","Lal Singh","Hira Singh","Dhian Singh"],"explanation":"The Sandhanwalia chiefs killed Sher Singh, his son Partap Singh and Wazir Dhian Singh in September 1843."},
+    {"stem":"महाराजा शेर सिंह की हत्या वाले दिन लाहौर दरबार के किस वज़ीर की भी हत्या हुई?","options":["गुलाब सिंह","लाल सिंह","हीरा सिंह","ध्यान सिंह"],"explanation":"सितंबर 1843 में संधावालिया सरदारों ने शेर सिंह, उनके पुत्र प्रताप सिंह और वज़ीर ध्यान सिंह की हत्या की।"},
+    {"stem":"ਮਹਾਰਾਜਾ ਸ਼ੇਰ ਸਿੰਘ ਦੇ ਕਤਲ ਵਾਲੇ ਦਿਨ ਲਾਹੌਰ ਦਰਬਾਰ ਦੇ ਕਿਹੜੇ ਵਜ਼ੀਰ ਦਾ ਵੀ ਕਤਲ ਹੋਇਆ?","options":["ਗੁਲਾਬ ਸਿੰਘ","ਲਾਲ ਸਿੰਘ","ਹੀਰਾ ਸਿੰਘ","ਧਿਆਨ ਸਿੰਘ"],"explanation":"ਸਤੰਬਰ 1843 ਵਿੱਚ ਸੰਧਾਵਾਲੀਆ ਸਰਦਾਰਾਂ ਨੇ ਸ਼ੇਰ ਸਿੰਘ, ਉਨ੍ਹਾਂ ਦੇ ਪੁੱਤਰ ਪ੍ਰਤਾਪ ਸਿੰਘ ਤੇ ਵਜ਼ੀਰ ਧਿਆਨ ਸਿੰਘ ਦਾ ਕਤਲ ਕੀਤਾ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/writings-by-non-sikhs-on-sikhs-and-punjab/panjab-on-the-eve-of-first-sikh-war/
+  G("PGK-001-GAP-580","sikhEmpire","Medium",2,
+    {"stem":"Who became wazir when the young Duleep Singh came to the throne in 1843?","options":["Jawahar Singh","Lal Singh","Hira Singh","Tej Singh"],"explanation":"Hira Singh held office at the beginning of Duleep Singh’s reign. Jawahar Singh and Lal Singh served later."},
+    {"stem":"1843 में बालक दलीप सिंह के गद्दी पर बैठने पर कौन वज़ीर बना?","options":["जवाहर सिंह","लाल सिंह","हीरा सिंह","तेज सिंह"],"explanation":"दलीप सिंह के शासन के आरंभ में हीरा सिंह वज़ीर थे। जवाहर सिंह और लाल सिंह बाद में इस पद पर आए।"},
+    {"stem":"1843 ਵਿੱਚ ਬਾਲਕ ਦਲੀਪ ਸਿੰਘ ਦੇ ਗੱਦੀ ਉੱਤੇ ਬੈਠਣ ਵੇਲੇ ਕੌਣ ਵਜ਼ੀਰ ਬਣਿਆ?","options":["ਜਵਾਹਰ ਸਿੰਘ","ਲਾਲ ਸਿੰਘ","ਹੀਰਾ ਸਿੰਘ","ਤੇਜ ਸਿੰਘ"],"explanation":"ਦਲੀਪ ਸਿੰਘ ਦੇ ਰਾਜ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਹੀਰਾ ਸਿੰਘ ਵਜ਼ੀਰ ਸਨ। ਜਵਾਹਰ ਸਿੰਘ ਤੇ ਲਾਲ ਸਿੰਘ ਬਾਅਦ ਵਿੱਚ ਇਸ ਅਹੁਦੇ ਉੱਤੇ ਆਏ।"}),
+  // https://www.thesikhencyclopedia.com/sher-singh-namah/
+  G("PGK-001-GAP-581","sikhEmpire","Easy",3,
+    {"stem":"Which sequence places these rulers of Lahore in the order in which they first took the throne after Ranjit Singh?","options":["Duleep Singh → Sher Singh → Kharak Singh","Kharak Singh → Duleep Singh → Sher Singh","Sher Singh → Kharak Singh → Duleep Singh","Kharak Singh → Sher Singh → Duleep Singh"],"explanation":"Kharak Singh succeeded in 1839, Sher Singh took power in 1841 and Duleep Singh became Maharaja in 1843."},
+    {"stem":"रणजीत सिंह के बाद लाहौर की गद्दी पर बैठने वाले इन शासकों का सही कालक्रम कौन सा है?","options":["दलीप सिंह → शेर सिंह → खड़क सिंह","खड़क सिंह → दलीप सिंह → शेर सिंह","शेर सिंह → खड़क सिंह → दलीप सिंह","खड़क सिंह → शेर सिंह → दलीप सिंह"],"explanation":"खड़क सिंह 1839 में, शेर सिंह 1841 में और दलीप सिंह 1843 में गद्दी पर बैठे।"},
+    {"stem":"ਰਣਜੀਤ ਸਿੰਘ ਮਗਰੋਂ ਲਾਹੌਰ ਦੀ ਗੱਦੀ ਉੱਤੇ ਬੈਠਣ ਵਾਲੇ ਇਨ੍ਹਾਂ ਹਾਕਮਾਂ ਦਾ ਸਹੀ ਸਮਾਂ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?","options":["ਦਲੀਪ ਸਿੰਘ → ਸ਼ੇਰ ਸਿੰਘ → ਖੜਕ ਸਿੰਘ","ਖੜਕ ਸਿੰਘ → ਦਲੀਪ ਸਿੰਘ → ਸ਼ੇਰ ਸਿੰਘ","ਸ਼ੇਰ ਸਿੰਘ → ਖੜਕ ਸਿੰਘ → ਦਲੀਪ ਸਿੰਘ","ਖੜਕ ਸਿੰਘ → ਸ਼ੇਰ ਸਿੰਘ → ਦਲੀਪ ਸਿੰਘ"],"explanation":"ਖੜਕ ਸਿੰਘ 1839 ਵਿੱਚ, ਸ਼ੇਰ ਸਿੰਘ 1841 ਵਿੱਚ ਤੇ ਦਲੀਪ ਸਿੰਘ 1843 ਵਿੱਚ ਗੱਦੀ ਉੱਤੇ ਬੈਠੇ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/the-british-and-sikhs-1849-1947/anglo-sikh-war-1/
+  G("PGK-001-GAP-582","angloSikhWars","Medium",0,
+    {"stem":"Who led the Sikh attack at Mudki in December 1845?","options":["Lal Singh","Ranjodh Singh Majithia","Sher Singh Attariwala","Sham Singh Attariwala"],"explanation":"Lal Singh led the attack at Mudki. Ranjodh Singh Majithia later commanded the Sikh force at Aliwal."},
+    {"stem":"दिसंबर 1845 में मुदकी में सिखों के हमले का नेतृत्व किसने किया?","options":["लाल सिंह","रणजोध सिंह मजीठिया","शेर सिंह अटारीवाला","शाम सिंह अटारीवाला"],"explanation":"मुदकी में लाल सिंह ने हमले का नेतृत्व किया। बाद में अलीवाल में रणजोध सिंह मजीठिया ने सिख सेना की कमान सँभाली।"},
+    {"stem":"ਦਸੰਬਰ 1845 ਵਿੱਚ ਮੁੱਦਕੀ ਵਿਖੇ ਸਿੱਖਾਂ ਦੇ ਹਮਲੇ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?","options":["ਲਾਲ ਸਿੰਘ","ਰਣਜੋਧ ਸਿੰਘ ਮਜੀਠੀਆ","ਸ਼ੇਰ ਸਿੰਘ ਅਟਾਰੀਵਾਲਾ","ਸ਼ਾਮ ਸਿੰਘ ਅਟਾਰੀਵਾਲਾ"],"explanation":"ਮੁੱਦਕੀ ਵਿੱਚ ਲਾਲ ਸਿੰਘ ਨੇ ਹਮਲੇ ਦੀ ਅਗਵਾਈ ਕੀਤੀ। ਬਾਅਦ ਵਿੱਚ ਅਲੀਵਾਲ ਵਿਖੇ ਰਣਜੋਧ ਸਿੰਘ ਮਜੀਠੀਆ ਨੇ ਸਿੱਖ ਫ਼ੌਜ ਦੀ ਕਮਾਨ ਸੰਭਾਲੀ।"}),
+  // https://www.thesikhencyclopedia.com/smith-sir-harry-george-wakelyn/
+  G("PGK-001-GAP-583","angloSikhWars","Hard",3,
+    {"stem":"Where did Ranjodh Singh Majithia cross the Sutlej in January 1846 to threaten Ludhiana?","options":["Ropar","Hussainiwala","Harike","Phillaur"],"explanation":"The crossing at Phillaur put British communications near Ludhiana at risk. Harry Smith was sent to the area."},
+    {"stem":"जनवरी 1846 में लुधियाना की ओर बढ़ने के लिए रणजोध सिंह मजीठिया ने सतलुज कहाँ पार किया?","options":["रोपड़","हुसैनीवाला","हरिके","फिल्लौर"],"explanation":"फिल्लौर में सतलुज पार करने से लुधियाना के पास अंग्रेज़ों के संपर्क मार्ग खतरे में पड़ गए। हैरी स्मिथ को वहाँ भेजा गया।"},
+    {"stem":"ਜਨਵਰੀ 1846 ਵਿੱਚ ਲੁਧਿਆਣੇ ਵੱਲ ਵਧਣ ਲਈ ਰਣਜੋਧ ਸਿੰਘ ਮਜੀਠੀਆ ਨੇ ਸਤਲੁਜ ਕਿੱਥੇ ਪਾਰ ਕੀਤਾ?","options":["ਰੋਪੜ","ਹੁਸੈਨੀਵਾਲਾ","ਹਰੀਕੇ","ਫਿਲੌਰ"],"explanation":"ਫਿਲੌਰ ਵਿਖੇ ਸਤਲੁਜ ਪਾਰ ਕਰਨ ਨਾਲ ਲੁਧਿਆਣੇ ਨੇੜੇ ਅੰਗਰੇਜ਼ਾਂ ਦੇ ਸੰਪਰਕ ਰਾਹ ਖ਼ਤਰੇ ਵਿੱਚ ਪੈ ਗਏ। ਹੈਰੀ ਸਮਿੱਥ ਨੂੰ ਉੱਥੇ ਭੇਜਿਆ ਗਿਆ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/european-adventurers-scholars-and-officials/smith-sir-harry-george-wakelyn/
+  G("PGK-001-GAP-584","angloSikhWars","Medium",1,
+    {"stem":"Where did Ranjodh Singh intercept Harry Smith before the Battle of Aliwal?","options":["Sobraon","Baddowal","Mudki","Chillianwala"],"explanation":"The encounter at Baddowal on 21 January 1846 preceded Aliwal by one week."},
+    {"stem":"अलीवाल की लड़ाई से पहले रणजोध सिंह ने हैरी स्मिथ का रास्ता कहाँ रोका?","options":["सभरांव","बद्दोवाल","मुदकी","चिलियाँवाला"],"explanation":"बद्दोवाल की मुठभेड़ 21 जनवरी 1846 को हुई। इसके एक सप्ताह बाद अलीवाल की लड़ाई हुई।"},
+    {"stem":"ਅਲੀਵਾਲ ਦੀ ਲੜਾਈ ਤੋਂ ਪਹਿਲਾਂ ਰਣਜੋਧ ਸਿੰਘ ਨੇ ਹੈਰੀ ਸਮਿੱਥ ਦਾ ਰਾਹ ਕਿੱਥੇ ਰੋਕਿਆ?","options":["ਸਭਰਾਵਾਂ","ਬੱਦੋਵਾਲ","ਮੁੱਦਕੀ","ਚਿੱਲਿਆਂਵਾਲਾ"],"explanation":"ਬੱਦੋਵਾਲ ਦੀ ਝੜਪ 21 ਜਨਵਰੀ 1846 ਨੂੰ ਹੋਈ। ਇਕ ਹਫ਼ਤੇ ਬਾਅਦ ਅਲੀਵਾਲ ਦੀ ਲੜਾਈ ਹੋਈ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-political-figures/sham-singh-atarlvala/
+  G("PGK-001-GAP-585","angloSikhWars","Easy",3,
+    {"stem":"In which battle of the First Anglo-Sikh War did Sardar Sham Singh Attariwala fall fighting?","options":["Aliwal","Mudki","Ferozeshah","Sobraon"],"explanation":"Sham Singh Attariwala fought at Sobraon on 10 February 1846. Sikh accounts recall his white dress and white horse."},
+    {"stem":"पहले अंग्रेज़-सिख युद्ध की किस लड़ाई में सरदार शाम सिंह अटारीवाला शहीद हुए?","options":["अलीवाल","मुदकी","फिरोज़शाह","सभरांव"],"explanation":"शाम सिंह अटारीवाला 10 फ़रवरी 1846 को सभरांव में लड़े। उनके सफ़ेद कपड़ों और सफ़ेद घोड़े का भी वर्णन मिलता है।"},
+    {"stem":"ਪਹਿਲੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਦੀ ਕਿਹੜੀ ਲੜਾਈ ਵਿੱਚ ਸਰਦਾਰ ਸ਼ਾਮ ਸਿੰਘ ਅਟਾਰੀਵਾਲਾ ਸ਼ਹੀਦ ਹੋਏ?","options":["ਅਲੀਵਾਲ","ਮੁੱਦਕੀ","ਫ਼ਿਰੋਜ਼ਸ਼ਾਹ","ਸਭਰਾਵਾਂ"],"explanation":"ਸ਼ਾਮ ਸਿੰਘ ਅਟਾਰੀਵਾਲਾ 10 ਫ਼ਰਵਰੀ 1846 ਨੂੰ ਸਭਰਾਵਾਂ ਵਿਖੇ ਲੜੇ। ਉਨ੍ਹਾਂ ਦੇ ਚਿੱਟੇ ਬਾਣੇ ਤੇ ਚਿੱਟੇ ਘੋੜੇ ਦਾ ਵੀ ਜ਼ਿਕਰ ਮਿਲਦਾ ਹੈ।"}),
+  // https://www.nam.ac.uk/explore/first-sikh-war
+  G("PGK-001-GAP-586","angloSikhWars","Medium",1,
+    {"stem":"Why was the loss of the bridge at Sobraon so serious for the Sikh army?","options":["It isolated the garrison at Multan","It cut off the main retreat across the Sutlej","It prevented a crossing of the Jhelum","It blocked the road from Delhi to Agra"],"explanation":"The Sikh position depended on a bridge across the Sutlej. Its loss trapped many soldiers on the battlefield side."},
+    {"stem":"सभरांव में पुल टूटने से सिख सेना को इतना नुकसान क्यों हुआ?","options":["मुल्तान की छावनी का संपर्क टूट गया","सतलुज पार करके लौटने का मुख्य रास्ता कट गया","झेलम पार करना असंभव हो गया","दिल्ली से आगरा का रास्ता बंद हो गया"],"explanation":"सिख सेना की वापसी सतलुज के पुल पर निर्भर थी। पुल टूटने से बहुत से सैनिक युद्ध के मैदान की ओर ही फँस गए।"},
+    {"stem":"ਸਭਰਾਵਾਂ ਵਿੱਚ ਪੁਲ ਟੁੱਟਣ ਨਾਲ ਸਿੱਖ ਫ਼ੌਜ ਨੂੰ ਇੰਨਾ ਨੁਕਸਾਨ ਕਿਉਂ ਹੋਇਆ?","options":["ਮੁਲਤਾਨ ਦੀ ਛਾਉਣੀ ਨਾਲ ਸੰਪਰਕ ਟੁੱਟ ਗਿਆ","ਸਤਲੁਜ ਪਾਰ ਕਰ ਕੇ ਮੁੜਨ ਦਾ ਮੁੱਖ ਰਾਹ ਕੱਟਿਆ ਗਿਆ","ਜਿਹਲਮ ਪਾਰ ਕਰਨਾ ਅਸੰਭਵ ਹੋ ਗਿਆ","ਦਿੱਲੀ ਤੋਂ ਆਗਰੇ ਦਾ ਰਾਹ ਬੰਦ ਹੋ ਗਿਆ"],"explanation":"ਸਿੱਖ ਫ਼ੌਜ ਦੀ ਵਾਪਸੀ ਸਤਲੁਜ ਦੇ ਪੁਲ ਉੱਤੇ ਨਿਰਭਰ ਸੀ। ਪੁਲ ਟੁੱਟਣ ਨਾਲ ਕਈ ਸਿਪਾਹੀ ਜੰਗ ਦੇ ਮੈਦਾਨ ਵਾਲੇ ਪਾਸੇ ਹੀ ਫਸ ਗਏ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/https/wwwthesikhencyclopediacom/the-british-and-sikhs-1849-1947/anglo-sikh-treaties/
+  G("PGK-001-GAP-587","angloSikhWars","Medium",0,
+    {"stem":"What total war indemnity did the British demand from the Lahore Darbar under the Treaty of Lahore of March 1846?","options":["₹1.5 crore","₹75 lakh","₹2 crore","₹50 lakh"],"explanation":"The demand was ₹1.5 crore. The separate payment of ₹75 lakh by Gulab Singh belonged to the Treaty of Amritsar."},
+    {"stem":"मार्च 1846 की लाहौर संधि में अंग्रेज़ों ने लाहौर दरबार से युद्ध के हर्जाने के रूप में कुल कितनी राशि माँगी?","options":["₹1.5 करोड़","₹75 लाख","₹2 करोड़","₹50 लाख"],"explanation":"कुल माँग ₹1.5 करोड़ थी। गुलाब सिंह से ₹75 लाख लेने की शर्त अलग से अमृतसर की संधि में थी।"},
+    {"stem":"ਮਾਰਚ 1846 ਦੀ ਲਾਹੌਰ ਸੰਧੀ ਵਿੱਚ ਅੰਗਰੇਜ਼ਾਂ ਨੇ ਲਾਹੌਰ ਦਰਬਾਰ ਤੋਂ ਜੰਗ ਦੇ ਹਰਜਾਨੇ ਵਜੋਂ ਕੁੱਲ ਕਿੰਨੀ ਰਕਮ ਮੰਗੀ?","options":["₹1.5 ਕਰੋੜ","₹75 ਲੱਖ","₹2 ਕਰੋੜ","₹50 ਲੱਖ"],"explanation":"ਕੁੱਲ ਮੰਗ ₹1.5 ਕਰੋੜ ਸੀ। ਗੁਲਾਬ ਸਿੰਘ ਤੋਂ ₹75 ਲੱਖ ਲੈਣ ਦੀ ਸ਼ਰਤ ਵੱਖਰੀ ਅੰਮ੍ਰਿਤਸਰ ਸੰਧੀ ਵਿੱਚ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/hindu-bhagats-and-poets-and-punjabi-officials/lal-singh-raja
+  G("PGK-001-GAP-588","angloSikhWars","Hard",2,
+    {"stem":"Why was Raja Lal Singh tried after the Treaty of Amritsar of 1846?","options":["He occupied the Jalandhar Doab","He surrendered Multan without orders","He secretly opposed the transfer of Kashmir","He refused to recognise Duleep Singh"],"explanation":"Letters showed that Lal Singh had instructed Imamuddin to resist Gulab Singh’s takeover of Kashmir."},
+    {"stem":"1846 की अमृतसर संधि के बाद राजा लाल सिंह पर मुकदमा क्यों चला?","options":["उन्होंने जालंधर दोआब पर कब्ज़ा कर लिया","उन्होंने बिना आदेश मुल्तान सौंप दिया","उन्होंने कश्मीर के हस्तांतरण का गुप्त विरोध किया","उन्होंने दलीप सिंह को मान्यता नहीं दी"],"explanation":"पत्रों से पता चला कि लाल सिंह ने इमामुद्दीन को कश्मीर पर गुलाब सिंह का अधिकार रोकने के लिए कहा था।"},
+    {"stem":"1846 ਦੀ ਅੰਮ੍ਰਿਤਸਰ ਸੰਧੀ ਮਗਰੋਂ ਰਾਜਾ ਲਾਲ ਸਿੰਘ ਉੱਤੇ ਮੁਕੱਦਮਾ ਕਿਉਂ ਚੱਲਿਆ?","options":["ਉਨ੍ਹਾਂ ਨੇ ਜਲੰਧਰ ਦੁਆਬ ਉੱਤੇ ਕਬਜ਼ਾ ਕਰ ਲਿਆ","ਉਨ੍ਹਾਂ ਨੇ ਬਿਨਾਂ ਹੁਕਮ ਮੁਲਤਾਨ ਸੌਂਪ ਦਿੱਤਾ","ਉਨ੍ਹਾਂ ਨੇ ਕਸ਼ਮੀਰ ਸੌਂਪਣ ਦਾ ਗੁਪਤ ਵਿਰੋਧ ਕੀਤਾ","ਉਨ੍ਹਾਂ ਨੇ ਦਲੀਪ ਸਿੰਘ ਨੂੰ ਮਾਨਤਾ ਨਾ ਦਿੱਤੀ"],"explanation":"ਚਿੱਠੀਆਂ ਤੋਂ ਪਤਾ ਲੱਗਾ ਕਿ ਲਾਲ ਸਿੰਘ ਨੇ ਇਮਾਮੁੱਦੀਨ ਨੂੰ ਕਸ਼ਮੀਰ ਉੱਤੇ ਗੁਲਾਬ ਸਿੰਘ ਦਾ ਕਬਜ਼ਾ ਰੋਕਣ ਲਈ ਕਿਹਾ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/the-british-and-sikhs-1849-1947/anglo-sikh-treaty-4/
+  G("PGK-001-GAP-589","angloSikhWars","Medium",0,
+    {"stem":"How many members were on the Council of Regency set up under the Treaty of Bhairowal?","options":["8","10","7","5"],"explanation":"The eight members were to assist the British Resident in administering Lahore during Duleep Singh’s minority."},
+    {"stem":"भैरोवाल की संधि के तहत बनी शासन परिषद में कितने सदस्य थे?","options":["8","10","7","5"],"explanation":"दलीप सिंह के नाबालिग होने के कारण आठ सदस्यों की परिषद को लाहौर के शासन में ब्रिटिश रेज़िडेंट की सहायता करनी थी।"},
+    {"stem":"ਭੈਰੋਵਾਲ ਦੀ ਸੰਧੀ ਤਹਿਤ ਬਣੀ ਰਾਜ ਪ੍ਰਬੰਧਕ ਕੌਂਸਲ ਵਿੱਚ ਕਿੰਨੇ ਮੈਂਬਰ ਸਨ?","options":["8","10","7","5"],"explanation":"ਦਲੀਪ ਸਿੰਘ ਦੇ ਨਾਬਾਲਗ ਹੋਣ ਕਰਕੇ ਅੱਠ ਮੈਂਬਰਾਂ ਦੀ ਕੌਂਸਲ ਨੇ ਲਾਹੌਰ ਦੇ ਰਾਜ ਪ੍ਰਬੰਧ ਵਿੱਚ ਅੰਗਰੇਜ਼ ਰੈਜ਼ੀਡੈਂਟ ਦੀ ਮਦਦ ਕਰਨੀ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/the-british-and-sikhs-1849-1947/anglo-sikh-treaty-4/
+  G("PGK-001-GAP-590","angloSikhWars","Hard",0,
+    {"stem":"How much was the Lahore state required to pay each year for British troops under the Treaty of Bhairowal?","options":["₹22 lakh","₹25 lakh","₹50 lakh","₹12 lakh"],"explanation":"The annual military charge of ₹22 lakh was separate from the indemnity imposed in March 1846."},
+    {"stem":"भैरोवाल की संधि के अनुसार लाहौर राज्य को ब्रिटिश सेना के खर्च के लिए हर साल कितनी राशि देनी थी?","options":["₹22 लाख","₹25 लाख","₹50 लाख","₹12 लाख"],"explanation":"सेना का ₹22 लाख का सालाना खर्च मार्च 1846 में तय किए गए युद्ध के हर्जाने से अलग था।"},
+    {"stem":"ਭੈਰੋਵਾਲ ਦੀ ਸੰਧੀ ਅਨੁਸਾਰ ਲਾਹੌਰ ਰਾਜ ਨੇ ਅੰਗਰੇਜ਼ ਫ਼ੌਜ ਦੇ ਖ਼ਰਚੇ ਲਈ ਹਰ ਸਾਲ ਕਿੰਨੀ ਰਕਮ ਦੇਣੀ ਸੀ?","options":["₹22 ਲੱਖ","₹25 ਲੱਖ","₹50 ਲੱਖ","₹12 ਲੱਖ"],"explanation":"ਫ਼ੌਜ ਦਾ ₹22 ਲੱਖ ਦਾ ਸਾਲਾਨਾ ਖ਼ਰਚਾ ਮਾਰਚ 1846 ਵਿੱਚ ਤੈਅ ਹੋਏ ਜੰਗ ਦੇ ਹਰਜਾਨੇ ਤੋਂ ਵੱਖਰਾ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/european-adventurers-scholars-and-officials/agnew-patrick-alexander-vans/
+  G("PGK-001-GAP-591","angloSikhWars","Medium",2,
+    {"stem":"Which two British officers were killed at Multan in April 1848?","options":["Herbert Edwardes and John Nicholson","Henry Lawrence and James Abbott","Vans Agnew and William Anderson","Hugh Gough and Walter Gilbert"],"explanation":"Agnew and Anderson had gone to oversee the transfer of authority from Diwan Mulraj at Multan."},
+    {"stem":"अप्रैल 1848 में मुल्तान में किन दो ब्रिटिश अधिकारियों की हत्या हुई?","options":["हर्बर्ट एडवर्ड्स और जॉन निकलसन","हेनरी लॉरेंस और जेम्स एबट","वैंस एग्न्यू और विलियम एंडरसन","ह्यू गफ़ और वॉल्टर गिल्बर्ट"],"explanation":"एग्न्यू और एंडरसन मुल्तान में दीवान मूलराज से प्रभार लेने की प्रक्रिया की देखरेख के लिए गए थे।"},
+    {"stem":"ਅਪਰੈਲ 1848 ਵਿੱਚ ਮੁਲਤਾਨ ਵਿਖੇ ਕਿਹੜੇ ਦੋ ਅੰਗਰੇਜ਼ ਅਫ਼ਸਰਾਂ ਦਾ ਕਤਲ ਹੋਇਆ?","options":["ਹਰਬਰਟ ਐਡਵਰਡਜ਼ ਤੇ ਜੌਨ ਨਿਕਲਸਨ","ਹੈਨਰੀ ਲਾਰੈਂਸ ਤੇ ਜੇਮਜ਼ ਐਬਟ","ਵੈਨਸ ਐਗਨਿਊ ਤੇ ਵਿਲੀਅਮ ਐਂਡਰਸਨ","ਹਿਊ ਗਫ਼ ਤੇ ਵਾਲਟਰ ਗਿਲਬਰਟ"],"explanation":"ਐਗਨਿਊ ਤੇ ਐਂਡਰਸਨ ਮੁਲਤਾਨ ਵਿੱਚ ਦੀਵਾਨ ਮੂਲ ਰਾਜ ਤੋਂ ਚਾਰਜ ਲੈਣ ਦੀ ਕਾਰਵਾਈ ਦੀ ਨਿਗਰਾਨੀ ਲਈ ਗਏ ਸਨ।"}),
+  // https://www.thesikhencyclopedia.com/european-adventurers-scholars-and-officials/agnew-patrick-alexander-vans/
+  G("PGK-001-GAP-592","angloSikhWars","Hard",0,
+    {"stem":"Who was appointed to take charge of Multan after Diwan Mulraj resigned in 1848?","options":["Kahan Singh","Chattar Singh","Tej Singh","Sher Singh"],"explanation":"Kahan Singh went to Multan with Vans Agnew and William Anderson to take over the administration."},
+    {"stem":"1848 में दीवान मूलराज के इस्तीफ़े के बाद मुल्तान का प्रभार किसे सौंपने का निर्णय हुआ?","options":["काहन सिंह","चतर सिंह","तेज सिंह","शेर सिंह"],"explanation":"काहन सिंह प्रभार लेने के लिए वैंस एग्न्यू और विलियम एंडरसन के साथ मुल्तान गए थे।"},
+    {"stem":"1848 ਵਿੱਚ ਦੀਵਾਨ ਮੂਲ ਰਾਜ ਦੇ ਅਸਤੀਫ਼ੇ ਮਗਰੋਂ ਮੁਲਤਾਨ ਦਾ ਪ੍ਰਬੰਧ ਕਿਸ ਨੂੰ ਸੌਂਪਣ ਦਾ ਫ਼ੈਸਲਾ ਹੋਇਆ?","options":["ਕਾਹਨ ਸਿੰਘ","ਚਤਰ ਸਿੰਘ","ਤੇਜ ਸਿੰਘ","ਸ਼ੇਰ ਸਿੰਘ"],"explanation":"ਕਾਹਨ ਸਿੰਘ ਚਾਰਜ ਲੈਣ ਲਈ ਵੈਨਸ ਐਗਨਿਊ ਤੇ ਵਿਲੀਅਮ ਐਂਡਰਸਨ ਨਾਲ ਮੁਲਤਾਨ ਗਏ ਸਨ।"}),
+  // https://www.thesikhencyclopedia.com/european-adventurers-scholars-and-officials/abbott-sir-james/
+  G("PGK-001-GAP-593","angloSikhWars","Medium",0,
+    {"stem":"Which province was Chattar Singh Attariwala governing when he clashed with James Abbott in 1848?","options":["Hazara","Peshawar","Multan","Kashmir"],"explanation":"Abbott was the British Resident’s assistant in Hazara. His dispute with Chattar Singh widened the conflict."},
+    {"stem":"1848 में जेम्स एबट से विवाद के समय चतर सिंह अटारीवाला किस प्रांत के गवर्नर थे?","options":["हज़ारा","पेशावर","मुल्तान","कश्मीर"],"explanation":"एबट हज़ारा में ब्रिटिश रेज़िडेंट के सहायक थे। चतर सिंह से उनके विवाद के कारण संघर्ष और फैल गया।"},
+    {"stem":"1848 ਵਿੱਚ ਜੇਮਜ਼ ਐਬਟ ਨਾਲ ਵਿਵਾਦ ਵੇਲੇ ਚਤਰ ਸਿੰਘ ਅਟਾਰੀਵਾਲਾ ਕਿਹੜੇ ਸੂਬੇ ਦੇ ਗਵਰਨਰ ਸਨ?","options":["ਹਜ਼ਾਰਾ","ਪਿਸ਼ਾਵਰ","ਮੁਲਤਾਨ","ਕਸ਼ਮੀਰ"],"explanation":"ਐਬਟ ਹਜ਼ਾਰੇ ਵਿੱਚ ਅੰਗਰੇਜ਼ ਰੈਜ਼ੀਡੈਂਟ ਦੇ ਸਹਾਇਕ ਸਨ। ਚਤਰ ਸਿੰਘ ਨਾਲ ਉਨ੍ਹਾਂ ਦੇ ਵਿਵਾਦ ਕਾਰਨ ਟਕਰਾਅ ਹੋਰ ਵਧ ਗਿਆ।"}),
+  // https://www.thesikhencyclopedia.com/anglo-sikh-war-ii/
+  G("PGK-001-GAP-594","angloSikhWars","Easy",1,
+    {"stem":"On which river was the Battle of Ramnagar fought in November 1848?","options":["Ravi","Chenab","Beas","Sutlej"],"explanation":"The rival forces faced each other across the Chenab near Ramnagar during the Second Anglo-Sikh War."},
+    {"stem":"नवंबर 1848 में रामनगर की लड़ाई किस नदी के किनारे हुई?","options":["रावी","चिनाब","ब्यास","सतलुज"],"explanation":"दूसरे अंग्रेज़-सिख युद्ध में रामनगर के पास चिनाब के दोनों किनारों पर विरोधी सेनाएँ आमने-सामने थीं।"},
+    {"stem":"ਨਵੰਬਰ 1848 ਵਿੱਚ ਰਾਮਨਗਰ ਦੀ ਲੜਾਈ ਕਿਹੜੇ ਦਰਿਆ ਦੇ ਕੰਢੇ ਹੋਈ?","options":["ਰਾਵੀ","ਝਨਾਂ","ਬਿਆਸ","ਸਤਲੁਜ"],"explanation":"ਦੂਜੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਵਿੱਚ ਰਾਮਨਗਰ ਨੇੜੇ ਝਨਾਂ ਦੇ ਦੋਵਾਂ ਕੰਢਿਆਂ ਉੱਤੇ ਵਿਰੋਧੀ ਫ਼ੌਜਾਂ ਆਹਮੋ-ਸਾਹਮਣੇ ਸਨ।"}),
+  // https://www.nam.ac.uk/explore/second-sikh-war
+  G("PGK-001-GAP-595","angloSikhWars","Medium",0,
+    {"stem":"Which Sikh commander faced Hugh Gough at Chillianwala in January 1849?","options":["Sher Singh Attariwala","Ranjodh Singh Majithia","Lal Singh","Sham Singh Attariwala"],"explanation":"Gough attacked Sher Singh before Chattar Singh’s troops could join him. Sham Singh had died at Sobraon in 1846."},
+    {"stem":"जनवरी 1849 में चिलियाँवाला में ह्यू गफ़ का सामना किस सिख सेनापति ने किया?","options":["शेर सिंह अटारीवाला","रणजोध सिंह मजीठिया","लाल सिंह","शाम सिंह अटारीवाला"],"explanation":"चतर सिंह की सेना के पहुँचने से पहले गफ़ ने शेर सिंह पर हमला किया। शाम सिंह 1846 में सभरांव में शहीद हो चुके थे।"},
+    {"stem":"ਜਨਵਰੀ 1849 ਵਿੱਚ ਚਿੱਲਿਆਂਵਾਲਾ ਵਿਖੇ ਹਿਊ ਗਫ਼ ਦਾ ਮੁਕਾਬਲਾ ਕਿਹੜੇ ਸਿੱਖ ਸੈਨਾਪਤੀ ਨੇ ਕੀਤਾ?","options":["ਸ਼ੇਰ ਸਿੰਘ ਅਟਾਰੀਵਾਲਾ","ਰਣਜੋਧ ਸਿੰਘ ਮਜੀਠੀਆ","ਲਾਲ ਸਿੰਘ","ਸ਼ਾਮ ਸਿੰਘ ਅਟਾਰੀਵਾਲਾ"],"explanation":"ਚਤਰ ਸਿੰਘ ਦੀ ਫ਼ੌਜ ਪਹੁੰਚਣ ਤੋਂ ਪਹਿਲਾਂ ਗਫ਼ ਨੇ ਸ਼ੇਰ ਸਿੰਘ ਉੱਤੇ ਹਮਲਾ ਕੀਤਾ। ਸ਼ਾਮ ਸਿੰਘ 1846 ਵਿੱਚ ਸਭਰਾਵਾਂ ਵਿਖੇ ਸ਼ਹੀਦ ਹੋ ਚੁੱਕੇ ਸਨ।"}),
+  // https://collection.nam.ac.uk/detail.php?acc=1971-02-33-182-1
+  G("PGK-001-GAP-596","angloSikhWars","Medium",2,
+    {"stem":"At Gujrat in 1849, which arm of the British army fought a prolonged duel before Gough ordered the infantry forward?","options":["Infantry","Cavalry","Artillery","Engineers"],"explanation":"The exchange of cannon fire lasted about two and a half hours before the infantry advanced."},
+    {"stem":"1849 में गुजरात की लड़ाई में गफ़ के पैदल सेना को आगे बढ़ने का आदेश देने से पहले किस सैन्य शाखा ने लंबी गोलाबारी की?","options":["पैदल सेना","घुड़सवार सेना","तोपख़ाना","इंजीनियर दस्ता"],"explanation":"पैदल सेना के आगे बढ़ने से पहले लगभग ढाई घंटे तक दोनों ओर से तोपें चलीं।"},
+    {"stem":"1849 ਵਿੱਚ ਗੁਜਰਾਤ ਦੀ ਲੜਾਈ ਵੇਲੇ ਗਫ਼ ਦੇ ਪੈਦਲ ਫ਼ੌਜ ਨੂੰ ਅੱਗੇ ਵਧਣ ਦਾ ਹੁਕਮ ਦੇਣ ਤੋਂ ਪਹਿਲਾਂ ਕਿਹੜੀ ਫ਼ੌਜੀ ਸ਼ਾਖਾ ਨੇ ਲੰਮੀ ਗੋਲਾਬਾਰੀ ਕੀਤੀ?","options":["ਪੈਦਲ ਫ਼ੌਜ","ਘੋੜਸਵਾਰ ਫ਼ੌਜ","ਤੋਪਖ਼ਾਨਾ","ਇੰਜੀਨੀਅਰ ਦਸਤਾ"],"explanation":"ਪੈਦਲ ਫ਼ੌਜ ਦੇ ਅੱਗੇ ਵਧਣ ਤੋਂ ਪਹਿਲਾਂ ਕਰੀਬ ਢਾਈ ਘੰਟੇ ਦੋਵਾਂ ਪਾਸਿਆਂ ਤੋਂ ਤੋਪਾਂ ਚੱਲੀਆਂ।"}),
+  // https://www.thesikhencyclopedia.com/gilbert-sir-walter-raleigh/
+  G("PGK-001-GAP-597","angloSikhWars","Hard",1,
+    {"stem":"To whom did Sher Singh and Chattar Singh formally surrender their swords near Rawalpindi in March 1849?","options":["Henry Hardinge","Walter Gilbert","Harry Smith","Hugh Gough"],"explanation":"Gilbert pursued the retreating forces after Gujrat and accepted the surrender near Rawalpindi."},
+    {"stem":"मार्च 1849 में रावलपिंडी के पास शेर सिंह और चतर सिंह ने अपनी तलवारें किसे सौंपीं?","options":["हेनरी हार्डिंग","वॉल्टर गिल्बर्ट","हैरी स्मिथ","ह्यू गफ़"],"explanation":"गुजरात की लड़ाई के बाद गिल्बर्ट ने पीछे हट रही सेना का पीछा किया और रावलपिंडी के पास आत्मसमर्पण स्वीकार किया।"},
+    {"stem":"ਮਾਰਚ 1849 ਵਿੱਚ ਰਾਵਲਪਿੰਡੀ ਨੇੜੇ ਸ਼ੇਰ ਸਿੰਘ ਤੇ ਚਤਰ ਸਿੰਘ ਨੇ ਆਪਣੀਆਂ ਤਲਵਾਰਾਂ ਕਿਸ ਨੂੰ ਸੌਂਪੀਆਂ?","options":["ਹੈਨਰੀ ਹਾਰਡਿੰਗ","ਵਾਲਟਰ ਗਿਲਬਰਟ","ਹੈਰੀ ਸਮਿੱਥ","ਹਿਊ ਗਫ਼"],"explanation":"ਗੁਜਰਾਤ ਦੀ ਲੜਾਈ ਮਗਰੋਂ ਗਿਲਬਰਟ ਨੇ ਪਿੱਛੇ ਹਟ ਰਹੀ ਫ਼ੌਜ ਦਾ ਪਿੱਛਾ ਕੀਤਾ। ਰਾਵਲਪਿੰਡੀ ਨੇੜੇ ਦੋਵਾਂ ਸਰਦਾਰਾਂ ਨੇ ਉਸ ਅੱਗੇ ਹਥਿਆਰ ਸੁੱਟੇ।"}),
+  // https://www.thesikhencyclopedia.com/famous-women/jind-kaur-maharani/
+  G("PGK-001-GAP-598","angloSikhWars","Medium",1,
+    {"stem":"Which fort did Maharani Jind Kaur escape from before reaching Nepal in 1849?","options":["Gwalior","Chunar","Attock","Rohtas"],"explanation":"She escaped from Chunar Fort in disguise and reached Kathmandu in April 1849."},
+    {"stem":"1849 में नेपाल पहुँचने से पहले महारानी जिंद कौर किस किले से निकली थीं?","options":["ग्वालियर","चुनार","अटक","रोहतास"],"explanation":"महारानी भेष बदलकर चुनार किले से निकलीं और अप्रैल 1849 में काठमांडू पहुँचीं।"},
+    {"stem":"1849 ਵਿੱਚ ਨੇਪਾਲ ਪਹੁੰਚਣ ਤੋਂ ਪਹਿਲਾਂ ਮਹਾਰਾਣੀ ਜਿੰਦ ਕੌਰ ਕਿਹੜੇ ਕਿਲ੍ਹੇ ਵਿੱਚੋਂ ਨਿਕਲੀ ਸੀ?","options":["ਗਵਾਲੀਅਰ","ਚੁਨਾਰ","ਅਟਕ","ਰੋਹਤਾਸ"],"explanation":"ਮਹਾਰਾਣੀ ਭੇਸ ਬਦਲ ਕੇ ਚੁਨਾਰ ਦੇ ਕਿਲ੍ਹੇ ਵਿੱਚੋਂ ਨਿਕਲੀ ਤੇ ਅਪਰੈਲ 1849 ਵਿੱਚ ਕਾਠਮੰਡੂ ਪਹੁੰਚੀ।"}),
+  // https://www.thesikhencyclopedia.com/duleep-singh-maharaja/
+  G("PGK-001-GAP-599","angloSikhWars","Medium",2,
+    {"stem":"Where was Duleep Singh sent to live in the North-Western Provinces after the annexation of Punjab?","options":["Bareilly","Agra","Fatehgarh","Meerut"],"explanation":"He lived at Fatehgarh in Farrukhabad district before going to England."},
+    {"stem":"पंजाब के विलय के बाद दलीप सिंह को उत्तर-पश्चिमी प्रांत में कहाँ रहने के लिए भेजा गया?","options":["बरेली","आगरा","फ़तेहगढ़","मेरठ"],"explanation":"इंग्लैंड जाने से पहले वे फ़र्रुख़ाबाद ज़िले के फ़तेहगढ़ में रहे।"},
+    {"stem":"ਪੰਜਾਬ ਨੂੰ ਅੰਗਰੇਜ਼ੀ ਰਾਜ ਵਿੱਚ ਮਿਲਾਉਣ ਮਗਰੋਂ ਦਲੀਪ ਸਿੰਘ ਨੂੰ ਉੱਤਰ-ਪੱਛਮੀ ਸੂਬੇ ਵਿੱਚ ਕਿੱਥੇ ਰਹਿਣ ਲਈ ਭੇਜਿਆ ਗਿਆ?","options":["ਬਰੇਲੀ","ਆਗਰਾ","ਫ਼ਤਿਹਗੜ੍ਹ","ਮੇਰਠ"],"explanation":"ਇੰਗਲੈਂਡ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਉਹ ਫ਼ਰੁਖ਼ਾਬਾਦ ਜ਼ਿਲ੍ਹੇ ਦੇ ਫ਼ਤਿਹਗੜ੍ਹ ਵਿੱਚ ਰਹੇ।"}),
+  // https://www.thesikhencyclopedia.com/the-british-and-sikhs-1849-1947/board-of-administration/
+  G("PGK-001-GAP-600","britishPunjab","Easy",1,
+    {"stem":"Who headed the Board of Administration set up in Punjab immediately after annexation in 1849?","options":["Robert Montgomery","Henry Lawrence","Charles Mansel","John Lawrence"],"explanation":"Henry Lawrence presided over the three-member board. He handled defence and relations with the sardars."},
+    {"stem":"1849 में पंजाब के विलय के तुरंत बाद बने प्रशासन बोर्ड के अध्यक्ष कौन थे?","options":["रॉबर्ट मोंटगोमरी","हेनरी लॉरेंस","चार्ल्स मैनसेल","जॉन लॉरेंस"],"explanation":"तीन सदस्यों के बोर्ड की अध्यक्षता हेनरी लॉरेंस ने की। रक्षा और सरदारों से संबंध उनके ज़िम्मे थे।"},
+    {"stem":"1849 ਵਿੱਚ ਪੰਜਾਬ ਨੂੰ ਅੰਗਰੇਜ਼ੀ ਰਾਜ ਵਿੱਚ ਮਿਲਾਉਣ ਮਗਰੋਂ ਬਣੇ ਪ੍ਰਬੰਧਕੀ ਬੋਰਡ ਦਾ ਪ੍ਰਧਾਨ ਕੌਣ ਸੀ?","options":["ਰਾਬਰਟ ਮਾਂਟਗੁਮਰੀ","ਹੈਨਰੀ ਲਾਰੈਂਸ","ਚਾਰਲਸ ਮੈਨਸੈਲ","ਜੌਨ ਲਾਰੈਂਸ"],"explanation":"ਤਿੰਨ ਮੈਂਬਰੀ ਬੋਰਡ ਦੀ ਪ੍ਰਧਾਨਗੀ ਹੈਨਰੀ ਲਾਰੈਂਸ ਨੇ ਕੀਤੀ। ਰੱਖਿਆ ਤੇ ਸਰਦਾਰਾਂ ਨਾਲ ਸਬੰਧ ਉਨ੍ਹਾਂ ਦੇ ਜ਼ਿੰਮੇ ਸਨ।"}),
+  // https://www.thesikhencyclopedia.com/the-british-and-sikhs-1849-1947/board-of-administration/
+  G("PGK-001-GAP-601","britishPunjab","Medium",0,
+    {"stem":"Which member of Punjab’s original Board of Administration is correctly matched with his responsibility?","options":["Charles Mansel — justice","Charles Mansel — relations with the sardars","John Lawrence — defence","Henry Lawrence — land settlement"],"explanation":"Mansel handled justice, John Lawrence supervised land settlement and Henry Lawrence dealt with defence."},
+    {"stem":"पंजाब के पहले प्रशासन बोर्ड के किस सदस्य का काम सही दिया गया है?","options":["चार्ल्स मैनसेल — न्याय","चार्ल्स मैनसेल — सरदारों से संबंध","जॉन लॉरेंस — रक्षा","हेनरी लॉरेंस — भूमि बंदोबस्त"],"explanation":"मैनसेल न्याय, जॉन लॉरेंस भूमि बंदोबस्त और हेनरी लॉरेंस रक्षा का काम देखते थे।"},
+    {"stem":"ਪੰਜਾਬ ਦੇ ਪਹਿਲੇ ਪ੍ਰਬੰਧਕੀ ਬੋਰਡ ਦੇ ਕਿਹੜੇ ਮੈਂਬਰ ਦਾ ਕੰਮ ਸਹੀ ਦਿੱਤਾ ਗਿਆ ਹੈ?","options":["ਚਾਰਲਸ ਮੈਨਸੈਲ — ਨਿਆਂ","ਚਾਰਲਸ ਮੈਨਸੈਲ — ਸਰਦਾਰਾਂ ਨਾਲ ਸਬੰਧ","ਜੌਨ ਲਾਰੈਂਸ — ਰੱਖਿਆ","ਹੈਨਰੀ ਲਾਰੈਂਸ — ਜ਼ਮੀਨ ਦਾ ਬੰਦੋਬਸਤ"],"explanation":"ਮੈਨਸੈਲ ਨਿਆਂ, ਜੌਨ ਲਾਰੈਂਸ ਜ਼ਮੀਨ ਦੇ ਬੰਦੋਬਸਤ ਤੇ ਹੈਨਰੀ ਲਾਰੈਂਸ ਰੱਖਿਆ ਦਾ ਕੰਮ ਵੇਖਦੇ ਸਨ।"}),
+  // https://www.thesikhencyclopedia.com/lawrence-john-iaird-mair/
+  G("PGK-001-GAP-602","britishPunjab","Medium",1,
+    {"stem":"What office did John Lawrence assume when the Punjab Board of Administration was abolished in 1853?","options":["Chief Justice","Chief Commissioner","Lieutenant-Governor","Resident at Lahore"],"explanation":"In 1853 the board’s powers passed to a single Chief Commissioner, John Lawrence."},
+    {"stem":"1853 में पंजाब का प्रशासन बोर्ड भंग होने पर जॉन लॉरेंस ने कौन सा पद सँभाला?","options":["मुख्य न्यायाधीश","मुख्य आयुक्त","उपराज्यपाल","लाहौर के रेज़िडेंट"],"explanation":"1853 में बोर्ड की शक्तियाँ एक अधिकारी को मिलीं। जॉन लॉरेंस मुख्य आयुक्त बने।"},
+    {"stem":"1853 ਵਿੱਚ ਪੰਜਾਬ ਦਾ ਪ੍ਰਬੰਧਕੀ ਬੋਰਡ ਭੰਗ ਹੋਣ ਉੱਤੇ ਜੌਨ ਲਾਰੈਂਸ ਨੇ ਕਿਹੜਾ ਅਹੁਦਾ ਸੰਭਾਲਿਆ?","options":["ਮੁੱਖ ਜੱਜ","ਮੁੱਖ ਕਮਿਸ਼ਨਰ","ਲੈਫਟੀਨੈਂਟ ਗਵਰਨਰ","ਲਾਹੌਰ ਦਾ ਰੈਜ਼ੀਡੈਂਟ"],"explanation":"1853 ਵਿੱਚ ਬੋਰਡ ਦੇ ਅਧਿਕਾਰ ਇੱਕ ਅਫ਼ਸਰ ਨੂੰ ਮਿਲ ਗਏ। ਜੌਨ ਲਾਰੈਂਸ ਮੁੱਖ ਕਮਿਸ਼ਨਰ ਬਣੇ।"}),
+  // https://indianexpress.com/article/india/india-others/the-black-hole/
+  G("PGK-001-GAP-603","britishPunjab","Medium",2,
+    {"stem":"The soldiers remembered at Ajnala’s Kalianwala Khuh in connection with the uprising of 1857 had rebelled at which cantonment?","options":["Ferozepur","Jalandhar","Mian Mir","Ambala"],"explanation":"The soldiers of the 26th Native Infantry left Mian Mir near Lahore and crossed the Ravi."},
+    {"stem":"1857 के विद्रोह में अजनाला के कालियाँवाला खूह में याद किए जाने वाले सैनिकों ने किस छावनी में विद्रोह किया था?","options":["फ़िरोज़पुर","जालंधर","मियाँ मीर","अंबाला"],"explanation":"26वीं नेटिव इन्फैंट्री के सैनिक लाहौर के पास मियाँ मीर छावनी से निकले और रावी पार की।"},
+    {"stem":"1857 ਦੇ ਵਿਦਰੋਹ ਵੇਲੇ ਅਜਨਾਲੇ ਦੇ ਕਾਲਿਆਂਵਾਲੇ ਖੂਹ ਨਾਲ ਸਬੰਧਤ ਸਿਪਾਹੀਆਂ ਨੇ ਕਿਹੜੀ ਛਾਉਣੀ ਵਿੱਚ ਬਗ਼ਾਵਤ ਕੀਤੀ ਸੀ?","options":["ਫ਼ਿਰੋਜ਼ਪੁਰ","ਜਲੰਧਰ","ਮੀਆਂ ਮੀਰ","ਅੰਬਾਲਾ"],"explanation":"26ਵੀਂ ਨੇਟਿਵ ਇਨਫੈਂਟਰੀ ਦੇ ਸਿਪਾਹੀ ਲਾਹੌਰ ਨੇੜੇ ਮੀਆਂ ਮੀਰ ਛਾਉਣੀ ਤੋਂ ਨਿਕਲੇ ਤੇ ਰਾਵੀ ਪਾਰ ਕੀਤੀ।"}),
+  // https://www.pu.edu.pk/page/show/AboutUs.html
+  G("PGK-001-GAP-604","britishPunjab","Easy",1,
+    {"stem":"In which city was the University of the Punjab established in 1882?","options":["Amritsar","Lahore","Patiala","Chandigarh"],"explanation":"The university began in Lahore in undivided Punjab. Chandigarh was planned after Partition."},
+    {"stem":"1882 में पंजाब विश्वविद्यालय की स्थापना किस शहर में हुई थी?","options":["अमृतसर","लाहौर","पटियाला","चंडीगढ़"],"explanation":"विश्वविद्यालय अविभाजित पंजाब के लाहौर में शुरू हुआ था। चंडीगढ़ की योजना विभाजन के बाद बनी।"},
+    {"stem":"1882 ਵਿੱਚ ਪੰਜਾਬ ਯੂਨੀਵਰਸਿਟੀ ਦੀ ਸਥਾਪਨਾ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹੋਈ ਸੀ?","options":["ਅੰਮ੍ਰਿਤਸਰ","ਲਾਹੌਰ","ਪਟਿਆਲਾ","ਚੰਡੀਗੜ੍ਹ"],"explanation":"ਯੂਨੀਵਰਸਿਟੀ ਅਣਵੰਡੇ ਪੰਜਾਬ ਦੇ ਲਾਹੌਰ ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਈ ਸੀ। ਚੰਡੀਗੜ੍ਹ ਦੀ ਯੋਜਨਾ ਵੰਡ ਤੋਂ ਬਾਅਦ ਬਣੀ।"}),
+  // https://faisalabad.punjab.gov.pk/our-history
+  G("PGK-001-GAP-605","britishPunjab","Medium",2,
+    {"stem":"Which town, now called Faisalabad, developed as an agricultural market in the Lower Chenab canal colony?","options":["Campbellpur","Sargodha","Lyallpur","Montgomery"],"explanation":"Lyallpur was named after James Lyall. Canal irrigation helped the town grow into a market for farm produce."},
+    {"stem":"निचली चिनाब नहर की कॉलोनी में कौन सा नगर कृषि मंडी के रूप में विकसित हुआ जिसे आज फ़ैसलाबाद कहते हैं?","options":["कैंपबेलपुर","सरगोधा","लायलपुर","मोंटगोमरी"],"explanation":"लायलपुर का नाम जेम्स लायल के नाम पर पड़ा। नहरी सिंचाई से यहाँ फ़सलों की मंडी विकसित हुई।"},
+    {"stem":"ਹੇਠਲੀ ਝਨਾਂ ਨਹਿਰ ਦੀ ਕਾਲੋਨੀ ਵਿੱਚ ਕਿਹੜਾ ਸ਼ਹਿਰ ਖੇਤੀ ਉਪਜ ਦੀ ਮੰਡੀ ਵਜੋਂ ਵਿਕਸਿਤ ਹੋਇਆ ਜਿਸ ਨੂੰ ਅੱਜ ਫ਼ੈਸਲਾਬਾਦ ਕਹਿੰਦੇ ਹਨ?","options":["ਕੈਂਪਬੈਲਪੁਰ","ਸਰਗੋਧਾ","ਲਾਇਲਪੁਰ","ਮਾਂਟਗੁਮਰੀ"],"explanation":"ਲਾਇਲਪੁਰ ਦਾ ਨਾਂ ਜੇਮਜ਼ ਲਾਇਲ ਦੇ ਨਾਂ ਉੱਤੇ ਪਿਆ। ਨਹਿਰੀ ਸਿੰਚਾਈ ਨਾਲ ਇੱਥੇ ਫ਼ਸਲਾਂ ਦੀ ਮੰਡੀ ਵਿਕਸਿਤ ਹੋਈ।"}),
+  // https://www.thesikhencyclopedia.com/suddh-singh/
+  G("PGK-001-GAP-606","movements","Hard",1,
+    {"stem":"What title did Baba Ram Singh give the regional deputies appointed to organise the Namdhari movement?","options":["Granthis","Subas","Masands","Mahants"],"explanation":"Baba Ram Singh appointed twenty-two subas to look after the work of the movement in different areas."},
+    {"stem":"नामधारी आंदोलन को संगठित करने के लिए बाबा राम सिंह ने अलग-अलग क्षेत्रों में नियुक्त प्रतिनिधियों को क्या नाम दिया?","options":["ग्रंथी","सूबे","मसंद","महंत"],"explanation":"बाबा राम सिंह ने अलग-अलग क्षेत्रों में आंदोलन का काम सँभालने के लिए बाईस सूबे नियुक्त किए।"},
+    {"stem":"ਨਾਮਧਾਰੀ ਲਹਿਰ ਨੂੰ ਜਥੇਬੰਦ ਕਰਨ ਲਈ ਬਾਬਾ ਰਾਮ ਸਿੰਘ ਨੇ ਵੱਖ-ਵੱਖ ਇਲਾਕਿਆਂ ਵਿੱਚ ਥਾਪੇ ਨੁਮਾਇੰਦਿਆਂ ਨੂੰ ਕੀ ਨਾਂ ਦਿੱਤਾ?","options":["ਗ੍ਰੰਥੀ","ਸੂਬੇ","ਮਸੰਦ","ਮਹੰਤ"],"explanation":"ਬਾਬਾ ਰਾਮ ਸਿੰਘ ਨੇ ਵੱਖ-ਵੱਖ ਇਲਾਕਿਆਂ ਵਿੱਚ ਲਹਿਰ ਦਾ ਕੰਮ ਸੰਭਾਲਣ ਲਈ ਬਾਈ ਸੂਬੇ ਥਾਪੇ।"}),
+  // https://indianexpress.com/article/explained/explained-history/what-is-the-history-of-the-kuka-martyrs-day-9784916/lite/
+  G("PGK-001-GAP-607","movements","Medium",3,
+    {"stem":"Which Deputy Commissioner of Ludhiana ordered the execution of Kuka prisoners at Malerkotla on 17 January 1872?","options":["John Lawrence","Frederick Cooper","Michael O’Dwyer","Lambert Cowan"],"explanation":"Cowan ordered the execution of the first group of prisoners after the Malerkotla outbreak."},
+    {"stem":"17 जनवरी 1872 को मलेरकोटला में कूका बंदियों को मृत्युदंड देने का आदेश लुधियाना के किस डिप्टी कमिश्नर ने दिया?","options":["जॉन लॉरेंस","फ़्रेडरिक कूपर","माइकल ओड्वायर","लैम्बर्ट कोवन"],"explanation":"मलेरकोटला की घटना के बाद कोवन ने बंदियों के पहले जत्थे को मृत्युदंड देने का आदेश दिया।"},
+    {"stem":"17 ਜਨਵਰੀ 1872 ਨੂੰ ਮਲੇਰਕੋਟਲੇ ਵਿੱਚ ਕੂਕਾ ਕੈਦੀਆਂ ਨੂੰ ਮੌਤ ਦੀ ਸਜ਼ਾ ਦੇਣ ਦਾ ਹੁਕਮ ਲੁਧਿਆਣੇ ਦੇ ਕਿਹੜੇ ਡਿਪਟੀ ਕਮਿਸ਼ਨਰ ਨੇ ਦਿੱਤਾ?","options":["ਜੌਨ ਲਾਰੈਂਸ","ਫ਼ਰੈਡਰਿਕ ਕੂਪਰ","ਮਾਈਕਲ ਓਡਵਾਇਰ","ਲੈਂਬਰਟ ਕੋਵਨ"],"explanation":"ਮਲੇਰਕੋਟਲੇ ਦੀ ਘਟਨਾ ਮਗਰੋਂ ਕੋਵਨ ਨੇ ਕੈਦੀਆਂ ਦੇ ਪਹਿਲੇ ਜਥੇ ਨੂੰ ਮੌਤ ਦੀ ਸਜ਼ਾ ਦੇਣ ਦਾ ਹੁਕਮ ਦਿੱਤਾ।"}),
+  // https://www.thesikhencyclopedia.com/khalsa-diwan-lahore/
+  G("PGK-001-GAP-608","movements","Hard",2,
+    {"stem":"Which weekly did Giani Ditt Singh develop into a major voice of the Khalsa Diwan Lahore?","options":["Kirti","Ghadar","Khalsa Akhbar","Khalsa Samachar"],"explanation":"Khalsa Akhbar began publication in 1886. Ditt Singh used it to promote the Lahore Diwan’s reform programme."},
+    {"stem":"ज्ञानी दित्त सिंह ने किस साप्ताहिक को खालसा दीवान लाहौर के विचारों का प्रमुख माध्यम बनाया?","options":["किरती","ग़दर","खालसा अख़बार","खालसा समाचार"],"explanation":"खालसा अख़बार 1886 में शुरू हुआ। दित्त सिंह ने इसके ज़रिए लाहौर दीवान के सुधार कार्यक्रम का प्रचार किया।"},
+    {"stem":"ਗਿਆਨੀ ਦਿੱਤ ਸਿੰਘ ਨੇ ਕਿਹੜੇ ਹਫ਼ਤਾਵਾਰੀ ਅਖ਼ਬਾਰ ਨੂੰ ਖ਼ਾਲਸਾ ਦੀਵਾਨ ਲਾਹੌਰ ਦੇ ਵਿਚਾਰਾਂ ਦਾ ਮੁੱਖ ਬੁਲਾਰਾ ਬਣਾਇਆ?","options":["ਕਿਰਤੀ","ਗ਼ਦਰ","ਖ਼ਾਲਸਾ ਅਖ਼ਬਾਰ","ਖ਼ਾਲਸਾ ਸਮਾਚਾਰ"],"explanation":"ਖ਼ਾਲਸਾ ਅਖ਼ਬਾਰ 1886 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ। ਦਿੱਤ ਸਿੰਘ ਨੇ ਇਸ ਰਾਹੀਂ ਲਾਹੌਰ ਦੀਵਾਨ ਦੇ ਸੁਧਾਰ ਪ੍ਰੋਗਰਾਮ ਦਾ ਪ੍ਰਚਾਰ ਕੀਤਾ।"}),
+  // https://indianexpress.com/article/explained/explained-recalling-pagri-sambhal-jatta-movement-and-what-connects-two-farmer-movements-in-punjab-separated-by-over-a-100-years-7094916/
+  G("PGK-001-GAP-609","movements","Easy",0,
+    {"stem":"Who wrote the song Pagri Sambhal Jatta that became a rallying cry for Punjab’s peasants in 1907?","options":["Banke Dayal","Lala Lajpat Rai","Ajit Singh","Kartar Singh Sarabha"],"explanation":"Banke Dayal edited Jhang Sial. His song gave the agitation its popular name."},
+    {"stem":"1907 में पंजाब के किसानों की आवाज़ बने गीत ‘पगड़ी संभाल जट्टा’ को किसने लिखा?","options":["बाँके दयाल","लाला लाजपत राय","अजीत सिंह","करतार सिंह सराभा"],"explanation":"बाँके दयाल झंग सियाल के संपादक थे। उनके गीत से आंदोलन को इसका प्रचलित नाम मिला।"},
+    {"stem":"1907 ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਕਿਸਾਨਾਂ ਦੀ ਆਵਾਜ਼ ਬਣਿਆ ਗੀਤ ‘ਪੱਗੜੀ ਸੰਭਾਲ ਜੱਟਾ’ ਕਿਸ ਨੇ ਲਿਖਿਆ?","options":["ਬਾਂਕੇ ਦਿਆਲ","ਲਾਲਾ ਲਾਜਪਤ ਰਾਏ","ਅਜੀਤ ਸਿੰਘ","ਕਰਤਾਰ ਸਿੰਘ ਸਰਾਭਾ"],"explanation":"ਬਾਂਕੇ ਦਿਆਲ ਝੰਗ ਸਿਆਲ ਦੇ ਸੰਪਾਦਕ ਸਨ। ਉਨ੍ਹਾਂ ਦੇ ਗੀਤ ਤੋਂ ਹੀ ਲਹਿਰ ਦਾ ਨਾਂ ਪ੍ਰਚਲਿਤ ਹੋਇਆ।"}),
+  // https://indianexpress.com/article/explained/explained-recalling-pagri-sambhal-jatta-movement-and-what-connects-two-farmer-movements-in-punjab-separated-by-over-a-100-years-7094916/
+  G("PGK-001-GAP-610","movements","Medium",0,
+    {"stem":"At which town’s peasant rally did Banke Dayal present Pagri Sambhal Jatta in 1907?","options":["Lyallpur","Lahore","Amritsar","Rawalpindi"],"explanation":"The rally took place at Lyallpur, a major centre of the canal colonies affected by the proposed changes."},
+    {"stem":"1907 में बाँके दयाल ने किस शहर की किसान सभा में ‘पगड़ी संभाल जट्टा’ गीत पेश किया?","options":["लायलपुर","लाहौर","अमृतसर","रावलपिंडी"],"explanation":"सभा लायलपुर में हुई। यह प्रस्तावित बदलावों से प्रभावित नहरी कॉलोनियों का प्रमुख केंद्र था।"},
+    {"stem":"1907 ਵਿੱਚ ਬਾਂਕੇ ਦਿਆਲ ਨੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਦੀ ਕਿਸਾਨ ਰੈਲੀ ਵਿੱਚ ‘ਪੱਗੜੀ ਸੰਭਾਲ ਜੱਟਾ’ ਗੀਤ ਪੇਸ਼ ਕੀਤਾ?","options":["ਲਾਇਲਪੁਰ","ਲਾਹੌਰ","ਅੰਮ੍ਰਿਤਸਰ","ਰਾਵਲਪਿੰਡੀ"],"explanation":"ਰੈਲੀ ਲਾਇਲਪੁਰ ਵਿੱਚ ਹੋਈ। ਇਹ ਤਜਵੀਜ਼ ਕੀਤੀਆਂ ਤਬਦੀਲੀਆਂ ਤੋਂ ਪ੍ਰਭਾਵਿਤ ਨਹਿਰੀ ਕਾਲੋਨੀਆਂ ਦਾ ਮੁੱਖ ਕੇਂਦਰ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/ghadr-movement/
+  G("PGK-001-GAP-611","movements","Medium",0,
+    {"stem":"Who served as general secretary and treasurer respectively in the early Ghadar organisation?","options":["Har Dayal and Kanshi Ram","Kartar Singh Sarabha and Sohan Singh Bhakna","Sohan Singh Bhakna and Har Dayal","Kanshi Ram and Har Dayal"],"explanation":"Sohan Singh Bhakna was president. Har Dayal handled the secretariat and Kanshi Ram managed the funds."},
+    {"stem":"ग़दर संगठन के आरंभिक महासचिव और कोषाध्यक्ष क्रमशः कौन थे?","options":["हरदयाल और कांशी राम","करतार सिंह सराभा और सोहन सिंह भकना","सोहन सिंह भकना और हरदयाल","कांशी राम और हरदयाल"],"explanation":"सोहन सिंह भकना अध्यक्ष थे। हरदयाल महासचिव और कांशी राम कोषाध्यक्ष थे।"},
+    {"stem":"ਗ਼ਦਰ ਜਥੇਬੰਦੀ ਦੇ ਪਹਿਲੇ ਜਨਰਲ ਸਕੱਤਰ ਤੇ ਖ਼ਜ਼ਾਨਚੀ ਕ੍ਰਮਵਾਰ ਕੌਣ ਸਨ?","options":["ਹਰਦਿਆਲ ਤੇ ਕਾਂਸ਼ੀ ਰਾਮ","ਕਰਤਾਰ ਸਿੰਘ ਸਰਾਭਾ ਤੇ ਸੋਹਣ ਸਿੰਘ ਭਕਨਾ","ਸੋਹਣ ਸਿੰਘ ਭਕਨਾ ਤੇ ਹਰਦਿਆਲ","ਕਾਂਸ਼ੀ ਰਾਮ ਤੇ ਹਰਦਿਆਲ"],"explanation":"ਸੋਹਣ ਸਿੰਘ ਭਕਨਾ ਪ੍ਰਧਾਨ ਸਨ। ਹਰਦਿਆਲ ਜਨਰਲ ਸਕੱਤਰ ਤੇ ਕਾਂਸ਼ੀ ਰਾਮ ਖ਼ਜ਼ਾਨਚੀ ਸਨ।"}),
+  // https://www.thesikhencyclopedia.com/ghadr-movement/
+  G("PGK-001-GAP-612","movements","Medium",0,
+    {"stem":"In which order did the first Urdu and Punjabi editions of Ghadar appear?","options":["Urdu first, Punjabi a few weeks later","Punjabi first, then Urdu","Both on the same day","Urdu first, Punjabi after the Great War"],"explanation":"The first Urdu issue appeared in November 1913. The Punjabi edition followed a few weeks later."},
+    {"stem":"ग़दर के उर्दू और पंजाबी संस्करण पहली बार किस क्रम में निकले?","options":["पहले उर्दू, कुछ सप्ताह बाद पंजाबी","पहले पंजाबी, फिर उर्दू","दोनों एक ही दिन","पहले उर्दू, पंजाबी प्रथम विश्व युद्ध के बाद"],"explanation":"उर्दू का पहला अंक नवंबर 1913 में निकला। कुछ सप्ताह बाद पंजाबी संस्करण भी आने लगा।"},
+    {"stem":"ਗ਼ਦਰ ਦੇ ਉਰਦੂ ਤੇ ਪੰਜਾਬੀ ਅੰਕ ਪਹਿਲੀ ਵਾਰ ਕਿਸ ਕ੍ਰਮ ਵਿੱਚ ਛਪੇ?","options":["ਪਹਿਲਾਂ ਉਰਦੂ, ਕੁਝ ਹਫ਼ਤਿਆਂ ਬਾਅਦ ਪੰਜਾਬੀ","ਪਹਿਲਾਂ ਪੰਜਾਬੀ, ਫਿਰ ਉਰਦੂ","ਦੋਵੇਂ ਇੱਕੋ ਦਿਨ","ਪਹਿਲਾਂ ਉਰਦੂ, ਪੰਜਾਬੀ ਪਹਿਲੀ ਸੰਸਾਰ ਜੰਗ ਮਗਰੋਂ"],"explanation":"ਉਰਦੂ ਦਾ ਪਹਿਲਾ ਅੰਕ ਨਵੰਬਰ 1913 ਵਿੱਚ ਛਪਿਆ। ਕੁਝ ਹਫ਼ਤਿਆਂ ਮਗਰੋਂ ਪੰਜਾਬੀ ਅੰਕ ਵੀ ਛਪਣ ਲੱਗਾ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-political-figures/kartar-singh-sarabha/
+  G("PGK-001-GAP-613","movements","Medium",1,
+    {"stem":"Which task did Kartar Singh Sarabha undertake at the Ghadar press in San Francisco?","options":["Chartering the Komagata Maru","Printing the Gurmukhi edition","Managing the party treasury","Representing passengers in a Canadian court"],"explanation":"Sarabha helped print the Gurmukhi edition and also contributed patriotic poems and articles."},
+    {"stem":"सैन फ़्रांसिस्को के ग़दर प्रेस में करतार सिंह सराभा ने कौन सा काम सँभाला?","options":["कोमागाटा मारू जहाज़ किराए पर लेना","गुरमुखी संस्करण की छपाई","पार्टी के कोष का प्रबंध","कनाडा की अदालत में यात्रियों की पैरवी"],"explanation":"सराभा गुरमुखी संस्करण छापते थे और उसके लिए देशभक्ति की कविताएँ व लेख भी लिखते थे।"},
+    {"stem":"ਸੈਨ ਫ਼ਰਾਂਸਿਸਕੋ ਦੇ ਗ਼ਦਰ ਪ੍ਰੈੱਸ ਵਿੱਚ ਕਰਤਾਰ ਸਿੰਘ ਸਰਾਭਾ ਨੇ ਕਿਹੜਾ ਕੰਮ ਸੰਭਾਲਿਆ?","options":["ਕਾਮਾਗਾਟਾ ਮਾਰੂ ਜਹਾਜ਼ ਕਿਰਾਏ ਉੱਤੇ ਲੈਣਾ","ਗੁਰਮੁਖੀ ਅੰਕ ਦੀ ਛਪਾਈ","ਪਾਰਟੀ ਦੇ ਖ਼ਜ਼ਾਨੇ ਦਾ ਪ੍ਰਬੰਧ","ਕੈਨੇਡਾ ਦੀ ਅਦਾਲਤ ਵਿੱਚ ਮੁਸਾਫ਼ਰਾਂ ਦੀ ਪੈਰਵੀ"],"explanation":"ਸਰਾਭਾ ਗੁਰਮੁਖੀ ਅੰਕ ਛਾਪਦੇ ਸਨ ਤੇ ਉਸ ਲਈ ਦੇਸ਼ ਭਗਤੀ ਦੀਆਂ ਕਵਿਤਾਵਾਂ ਤੇ ਲੇਖ ਵੀ ਲਿਖਦੇ ਸਨ।"}),
+  // https://www.thesikhencyclopedia.com/the-british-and-sikhs-1849-1947/komagata-maru/
+  G("PGK-001-GAP-614","movements","Medium",1,
+    {"stem":"From which port did the Komagata Maru begin its voyage to Canada under Gurdit Singh in 1914?","options":["Singapore","Hong Kong","Shanghai","Yokohama"],"explanation":"The chartered ship sailed from Hong Kong and called at other Asian ports before reaching Vancouver."},
+    {"stem":"1914 में गुरदित सिंह के नेतृत्व में कोमागाटा मारू ने कनाडा की यात्रा किस बंदरगाह से शुरू की?","options":["सिंगापुर","हांगकांग","शंघाई","योकोहामा"],"explanation":"जहाज़ हांगकांग से चला और एशिया की अन्य बंदरगाहों पर रुकते हुए वैंकूवर पहुँचा।"},
+    {"stem":"1914 ਵਿੱਚ ਗੁਰਦਿੱਤ ਸਿੰਘ ਦੀ ਅਗਵਾਈ ਹੇਠ ਕਾਮਾਗਾਟਾ ਮਾਰੂ ਨੇ ਕੈਨੇਡਾ ਦਾ ਸਫ਼ਰ ਕਿਹੜੀ ਬੰਦਰਗਾਹ ਤੋਂ ਸ਼ੁਰੂ ਕੀਤਾ?","options":["ਸਿੰਗਾਪੁਰ","ਹਾਂਗਕਾਂਗ","ਸ਼ੰਘਾਈ","ਯੋਕੋਹਾਮਾ"],"explanation":"ਜਹਾਜ਼ ਹਾਂਗਕਾਂਗ ਤੋਂ ਚੱਲਿਆ ਤੇ ਏਸ਼ੀਆ ਦੀਆਂ ਹੋਰ ਬੰਦਰਗਾਹਾਂ ਉੱਤੇ ਰੁਕਦਾ ਹੋਇਆ ਵੈਨਕੂਵਰ ਪਹੁੰਚਿਆ।"}),
+  // https://www.canada.ca/en/parks-canada/news/2016/08/the-komagata-maru-incident-of-1914.html
+  G("PGK-001-GAP-615","movements","Easy",2,
+    {"stem":"How many passengers were aboard the Komagata Maru when it reached Vancouver in May 1914?","options":["426","326","376","396"],"explanation":"The ship arrived on 23 May with 376 passengers. Most were denied entry into Canada."},
+    {"stem":"मई 1914 में वैंकूवर पहुँचने पर कोमागाटा मारू में कितने यात्री थे?","options":["426","326","376","396"],"explanation":"जहाज़ 23 मई को 376 यात्रियों के साथ वैंकूवर पहुँचा। अधिकांश को कनाडा में प्रवेश नहीं मिला।"},
+    {"stem":"ਮਈ 1914 ਵਿੱਚ ਵੈਨਕੂਵਰ ਪਹੁੰਚਣ ਵੇਲੇ ਕਾਮਾਗਾਟਾ ਮਾਰੂ ਜਹਾਜ਼ ਵਿੱਚ ਕਿੰਨੇ ਮੁਸਾਫ਼ਰ ਸਨ?","options":["426","326","376","396"],"explanation":"ਜਹਾਜ਼ 23 ਮਈ ਨੂੰ 376 ਮੁਸਾਫ਼ਰਾਂ ਨਾਲ ਵੈਨਕੂਵਰ ਪਹੁੰਚਿਆ। ਬਹੁਤਿਆਂ ਨੂੰ ਕੈਨੇਡਾ ਵਿੱਚ ਦਾਖ਼ਲਾ ਨਾ ਮਿਲਿਆ।"}),
+  // https://indianexpress.com/article/cities/chandigarh/komagata-maru-ship-guru-nanak-jahaz-10145056/
+  G("PGK-001-GAP-616","movements","Easy",1,
+    {"stem":"Where did British forces fire on returning Komagata Maru passengers near Calcutta?","options":["Howrah","Budge Budge","Chandernagore","Barrackpore"],"explanation":"The confrontation took place at Budge Budge Ghat after the ship returned from Canada in 1914."},
+    {"stem":"कनाडा से लौटे कोमागाटा मारू के यात्रियों पर कलकत्ता के पास ब्रिटिश बलों ने कहाँ गोली चलाई?","options":["हावड़ा","बजबज","चंदननगर","बैरकपुर"],"explanation":"1914 में जहाज़ के भारत लौटने के बाद बजबज घाट पर यात्रियों और ब्रिटिश बलों के बीच टकराव हुआ।"},
+    {"stem":"ਕੈਨੇਡਾ ਤੋਂ ਪਰਤੇ ਕਾਮਾਗਾਟਾ ਮਾਰੂ ਦੇ ਮੁਸਾਫ਼ਰਾਂ ਉੱਤੇ ਕਲਕੱਤੇ ਨੇੜੇ ਅੰਗਰੇਜ਼ਾਂ ਨੇ ਕਿੱਥੇ ਗੋਲੀ ਚਲਾਈ?","options":["ਹਾਵੜਾ","ਬਜਬਜ","ਚੰਦਨਨਗਰ","ਬੈਰਕਪੁਰ"],"explanation":"1914 ਵਿੱਚ ਜਹਾਜ਼ ਦੇ ਭਾਰਤ ਪਰਤਣ ਮਗਰੋਂ ਬਜਬਜ ਘਾਟ ਵਿਖੇ ਮੁਸਾਫ਼ਰਾਂ ਤੇ ਅੰਗਰੇਜ਼ਾਂ ਵਿਚਕਾਰ ਟਕਰਾਅ ਹੋਇਆ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-political-institutions-and-movements/ghadr-movement/
+  G("PGK-001-GAP-617","movements","Hard",0,
+    {"stem":"Which informer passed the revised date of the planned Ghadar uprising to the police in February 1915?","options":["Kirpal Singh","Kartar Singh Sarabha","Vishnu Ganesh Pingle","Rash Behari Bose"],"explanation":"The organisers advanced the uprising to 19 February. Kirpal Singh informed the police of the change."},
+    {"stem":"फ़रवरी 1915 में ग़दर की योजना की बदली हुई तारीख़ पुलिस को किस मुखबिर ने बताई?","options":["किरपाल सिंह","करतार सिंह सराभा","विष्णु गणेश पिंगले","रासबिहारी बोस"],"explanation":"क्रांतिकारियों ने विद्रोह की तारीख़ बदलकर 19 फ़रवरी कर दी। किरपाल सिंह ने इसकी सूचना पुलिस को दे दी।"},
+    {"stem":"ਫ਼ਰਵਰੀ 1915 ਵਿੱਚ ਗ਼ਦਰ ਦੀ ਯੋਜਨਾ ਦੀ ਬਦਲੀ ਹੋਈ ਤਾਰੀਖ਼ ਪੁਲਿਸ ਨੂੰ ਕਿਹੜੇ ਮੁਖ਼ਬਰ ਨੇ ਦੱਸੀ?","options":["ਕਿਰਪਾਲ ਸਿੰਘ","ਕਰਤਾਰ ਸਿੰਘ ਸਰਾਭਾ","ਵਿਸ਼ਨੂੰ ਗਣੇਸ਼ ਪਿੰਗਲੇ","ਰਾਸ ਬਿਹਾਰੀ ਬੋਸ"],"explanation":"ਇਨਕਲਾਬੀਆਂ ਨੇ ਬਗ਼ਾਵਤ ਦੀ ਤਾਰੀਖ਼ ਬਦਲ ਕੇ 19 ਫ਼ਰਵਰੀ ਕਰ ਦਿੱਤੀ। ਕਿਰਪਾਲ ਸਿੰਘ ਨੇ ਇਸ ਦੀ ਖ਼ਬਰ ਪੁਲਿਸ ਨੂੰ ਦੇ ਦਿੱਤੀ।"}),
+  // https://indianexpress.com/article/cities/ludhiana/name-halwara-airport-after-kartar-singh-sarabha-punjab-minister-7625718/
+  G("PGK-001-GAP-618","movements","Medium",3,
+    {"stem":"In which case was Kartar Singh Sarabha sentenced to death in 1915?","options":["Meerut Conspiracy Case","Second Lahore Conspiracy Case","Kakori Conspiracy Case","First Lahore Conspiracy Case"],"explanation":"Sarabha was executed in Lahore on 16 November 1915. The later Lahore case involved Bhagat Singh and his comrades."},
+    {"stem":"1915 में करतार सिंह सराभा को किस मुकदमे में फाँसी की सज़ा मिली?","options":["मेरठ षड्यंत्र केस","दूसरा लाहौर षड्यंत्र केस","काकोरी षड्यंत्र केस","पहला लाहौर षड्यंत्र केस"],"explanation":"सराभा को 16 नवंबर 1915 को लाहौर में फाँसी दी गई। बाद वाला लाहौर मुकदमा भगत सिंह और उनके साथियों से संबंधित था।"},
+    {"stem":"1915 ਵਿੱਚ ਕਰਤਾਰ ਸਿੰਘ ਸਰਾਭਾ ਨੂੰ ਕਿਹੜੇ ਮੁਕੱਦਮੇ ਵਿੱਚ ਫਾਂਸੀ ਦੀ ਸਜ਼ਾ ਮਿਲੀ?","options":["ਮੇਰਠ ਸਾਜ਼ਿਸ਼ ਕੇਸ","ਦੂਜਾ ਲਾਹੌਰ ਸਾਜ਼ਿਸ਼ ਕੇਸ","ਕਾਕੋਰੀ ਸਾਜ਼ਿਸ਼ ਕੇਸ","ਪਹਿਲਾ ਲਾਹੌਰ ਸਾਜ਼ਿਸ਼ ਕੇਸ"],"explanation":"ਸਰਾਭਾ ਨੂੰ 16 ਨਵੰਬਰ 1915 ਨੂੰ ਲਾਹੌਰ ਵਿੱਚ ਫਾਂਸੀ ਦਿੱਤੀ ਗਈ। ਬਾਅਦ ਵਾਲਾ ਲਾਹੌਰ ਮੁਕੱਦਮਾ ਭਗਤ ਸਿੰਘ ਤੇ ਉਨ੍ਹਾਂ ਦੇ ਸਾਥੀਆਂ ਨਾਲ ਸਬੰਧਤ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/the-british-and-sikhs-1849-1947/jallianvala-bagh-massacre/
+  G("PGK-001-GAP-619","movements","Easy",3,
+    {"stem":"Which committee investigated the Jallianwala Bagh massacre as part of its inquiry into the disturbances of 1919?","options":["Butler Committee","Sadler Commission","Simon Commission","Hunter Committee"],"explanation":"The Disorders Inquiry Committee took its popular name from its chairman, Lord Hunter."},
+    {"stem":"1919 की अशांति की जाँच के दौरान जलियाँवाला बाग़ हत्याकांड की जाँच किस समिति ने की?","options":["बटलर समिति","सैडलर आयोग","साइमन आयोग","हंटर समिति"],"explanation":"अशांति की जाँच के लिए बनी समिति अपने अध्यक्ष लॉर्ड हंटर के नाम से प्रसिद्ध हुई।"},
+    {"stem":"1919 ਦੀ ਗੜਬੜ ਦੀ ਪੜਤਾਲ ਦੌਰਾਨ ਜਲ੍ਹਿਆਂਵਾਲਾ ਬਾਗ਼ ਦੇ ਸਾਕੇ ਦੀ ਜਾਂਚ ਕਿਸ ਕਮੇਟੀ ਨੇ ਕੀਤੀ?","options":["ਬਟਲਰ ਕਮੇਟੀ","ਸੈਡਲਰ ਕਮਿਸ਼ਨ","ਸਾਈਮਨ ਕਮਿਸ਼ਨ","ਹੰਟਰ ਕਮੇਟੀ"],"explanation":"ਗੜਬੜ ਦੀ ਪੜਤਾਲ ਲਈ ਬਣੀ ਕਮੇਟੀ ਆਪਣੇ ਪ੍ਰਧਾਨ ਲਾਰਡ ਹੰਟਰ ਦੇ ਨਾਂ ਨਾਲ ਮਸ਼ਹੂਰ ਹੋਈ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-political-figures/udham-singh/
+  G("PGK-001-GAP-620","movements","Medium",3,
+    {"stem":"Who was Lieutenant-Governor of Punjab when the Jallianwala Bagh massacre occurred?","options":["William Hunter","Reginald Dyer","John Simon","Michael O’Dwyer"],"explanation":"Michael O’Dwyer headed the provincial administration. Reginald Dyer commanded the troops who opened fire."},
+    {"stem":"जलियाँवाला बाग़ हत्याकांड के समय पंजाब का उपराज्यपाल कौन था?","options":["विलियम हंटर","रेजिनाल्ड डायर","जॉन साइमन","माइकल ओड्वायर"],"explanation":"माइकल ओड्वायर प्रांतीय प्रशासन का प्रमुख था। गोली चलाने वाले सैनिकों की कमान रेजिनाल्ड डायर के पास थी।"},
+    {"stem":"ਜਲ੍ਹਿਆਂਵਾਲਾ ਬਾਗ਼ ਦੇ ਸਾਕੇ ਵੇਲੇ ਪੰਜਾਬ ਦਾ ਲੈਫਟੀਨੈਂਟ ਗਵਰਨਰ ਕੌਣ ਸੀ?","options":["ਵਿਲੀਅਮ ਹੰਟਰ","ਰੈਜੀਨਾਲਡ ਡਾਇਰ","ਜੌਨ ਸਾਈਮਨ","ਮਾਈਕਲ ਓਡਵਾਇਰ"],"explanation":"ਮਾਈਕਲ ਓਡਵਾਇਰ ਸੂਬੇ ਦੇ ਪ੍ਰਬੰਧ ਦਾ ਮੁਖੀ ਸੀ। ਗੋਲੀ ਚਲਾਉਣ ਵਾਲੇ ਸਿਪਾਹੀਆਂ ਦੀ ਕਮਾਨ ਰੈਜੀਨਾਲਡ ਡਾਇਰ ਕੋਲ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/gurdwara-management-committees/shiromani-gurdwara-parbandhak-committee/
+  G("PGK-001-GAP-621","movements","Medium",1,
+    {"stem":"Whom did the SGPC elect as its president at the meeting of 12 December 1920?","options":["Master Tara Singh","Sundar Singh Majithia","Baba Kharak Singh","Harbans Singh Attari"],"explanation":"Harbans Singh Attari was elected vice-president. Baba Kharak Singh succeeded Sundar Singh in 1921."},
+    {"stem":"12 दिसंबर 1920 की बैठक में शिरोमणि गुरुद्वारा प्रबंधक कमेटी ने किसे अध्यक्ष चुना?","options":["मास्टर तारा सिंह","सुंदर सिंह मजीठिया","बाबा खड़क सिंह","हरबंस सिंह अटारी"],"explanation":"हरबंस सिंह अटारी उपाध्यक्ष चुने गए। 1921 में सुंदर सिंह के बाद बाबा खड़क सिंह अध्यक्ष बने।"},
+    {"stem":"12 ਦਸੰਬਰ 1920 ਦੀ ਇਕੱਤਰਤਾ ਵਿੱਚ ਸ਼੍ਰੋਮਣੀ ਗੁਰਦੁਆਰਾ ਪ੍ਰਬੰਧਕ ਕਮੇਟੀ ਨੇ ਕਿਸ ਨੂੰ ਪ੍ਰਧਾਨ ਚੁਣਿਆ?","options":["ਮਾਸਟਰ ਤਾਰਾ ਸਿੰਘ","ਸੁੰਦਰ ਸਿੰਘ ਮਜੀਠੀਆ","ਬਾਬਾ ਖੜਕ ਸਿੰਘ","ਹਰਬੰਸ ਸਿੰਘ ਅਟਾਰੀ"],"explanation":"ਹਰਬੰਸ ਸਿੰਘ ਅਟਾਰੀ ਮੀਤ ਪ੍ਰਧਾਨ ਚੁਣੇ ਗਏ। 1921 ਵਿੱਚ ਸੁੰਦਰ ਸਿੰਘ ਤੋਂ ਬਾਅਦ ਬਾਬਾ ਖੜਕ ਸਿੰਘ ਪ੍ਰਧਾਨ ਬਣੇ।"}),
+  // https://sgpc.net/gazette/2021/2.February/February%20-Pun%20%26%20Eng.pdf#page=77
+  G("PGK-001-GAP-622","movements","Medium",1,
+    {"stem":"Who controlled Gurdwara Janam Asthan at the time of the Nankana Sahib massacre in February 1921?","options":["Mahant Gopal Das","Mahant Narain Das","Mahant Kirpa Ram","Mahant Sundar Das"],"explanation":"The attack on the reformers at Nankana Sahib took place on 20 February while Narain Das controlled the shrine."},
+    {"stem":"फ़रवरी 1921 में ननकाना साहिब हत्याकांड के समय गुरुद्वारा जन्म अस्थान का प्रबंध किसके पास था?","options":["महंत गोपाल दास","महंत नारायण दास","महंत कृपा राम","महंत सुंदर दास"],"explanation":"20 फ़रवरी को सुधार समर्थकों पर हमले के समय गुरुद्वारे का प्रबंध नारायण दास के पास था।"},
+    {"stem":"ਫ਼ਰਵਰੀ 1921 ਵਿੱਚ ਨਨਕਾਣਾ ਸਾਹਿਬ ਦੇ ਸਾਕੇ ਵੇਲੇ ਗੁਰਦੁਆਰਾ ਜਨਮ ਅਸਥਾਨ ਦਾ ਪ੍ਰਬੰਧ ਕਿਸ ਕੋਲ ਸੀ?","options":["ਮਹੰਤ ਗੋਪਾਲ ਦਾਸ","ਮਹੰਤ ਨਰੈਣ ਦਾਸ","ਮਹੰਤ ਕਿਰਪਾ ਰਾਮ","ਮਹੰਤ ਸੁੰਦਰ ਦਾਸ"],"explanation":"20 ਫ਼ਰਵਰੀ ਨੂੰ ਸੁਧਾਰ ਲਹਿਰ ਦੇ ਜਥੇ ਉੱਤੇ ਹਮਲੇ ਵੇਲੇ ਗੁਰਦੁਆਰੇ ਦਾ ਪ੍ਰਬੰਧ ਨਰੈਣ ਦਾਸ ਕੋਲ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-reformist-movements/guru-ka-bagh-morcha/
+  G("PGK-001-GAP-623","movements","Medium",1,
+    {"stem":"What immediate dispute led to the arrests during the Guru Ka Bagh Morcha in 1922?","options":["Opening the treasury","Cutting firewood for the langar","Removing a princely ruler","Collecting canal water charges"],"explanation":"The mahant objected to Sikhs cutting wood on the land for the community kitchen. Volunteers continued to collect it peacefully."},
+    {"stem":"1922 में गुरु का बाग़ मोर्चे के दौरान किस बात पर विवाद के कारण गिरफ़्तारियाँ शुरू हुईं?","options":["ख़ज़ाना खोलना","लंगर के लिए लकड़ी काटना","रियासत के शासक को हटाना","नहर का पानी लेने का शुल्क वसूलना"],"explanation":"महंत ने लंगर के लिए ज़मीन से लकड़ी काटने पर आपत्ति की। स्वयंसेवक शांतिपूर्वक लकड़ी लेने जाते रहे।"},
+    {"stem":"1922 ਵਿੱਚ ਗੁਰੂ ਕਾ ਬਾਗ਼ ਮੋਰਚੇ ਵੇਲੇ ਕਿਹੜੇ ਝਗੜੇ ਕਾਰਨ ਗ੍ਰਿਫ਼ਤਾਰੀਆਂ ਸ਼ੁਰੂ ਹੋਈਆਂ?","options":["ਖ਼ਜ਼ਾਨਾ ਖੋਲ੍ਹਣਾ","ਲੰਗਰ ਲਈ ਬਾਲਣ ਕੱਟਣਾ","ਰਿਆਸਤ ਦੇ ਹਾਕਮ ਨੂੰ ਹਟਾਉਣਾ","ਨਹਿਰੀ ਪਾਣੀ ਦਾ ਮਾਲੀਆ ਵਸੂਲਣਾ"],"explanation":"ਮਹੰਤ ਨੇ ਲੰਗਰ ਲਈ ਜ਼ਮੀਨ ਵਿੱਚੋਂ ਬਾਲਣ ਕੱਟਣ ਉੱਤੇ ਇਤਰਾਜ਼ ਕੀਤਾ। ਵਲੰਟੀਅਰ ਸ਼ਾਂਤਮਈ ਢੰਗ ਨਾਲ ਬਾਲਣ ਲੈਣ ਜਾਂਦੇ ਰਹੇ।"}),
+  // https://www.thesikhencyclopedia.com/punjab/jaito/
+  G("PGK-001-GAP-624","movements","Medium",3,
+    {"stem":"The Akhand Path interrupted at Jaito in September 1923 was being held for which deposed ruler?","options":["Ranbir Singh of Jind","Jagatjit Singh of Kapurthala","Bhupinder Singh of Patiala","Ripudaman Singh of Nabha"],"explanation":"The interruption at Gurdwara Gangsar Sahib turned the protest over the Nabha ruler’s removal into the Jaito Morcha."},
+    {"stem":"सितंबर 1923 में जैतो में जिस अखंड पाठ को रोका गया वह गद्दी से हटाए गए किस शासक के लिए हो रहा था?","options":["जींद के रणबीर सिंह","कपूरथला के जगतजीत सिंह","पटियाला के भूपिंदर सिंह","नाभा के रिपुदमन सिंह"],"explanation":"गुरुद्वारा गंगसर साहिब में पाठ रोके जाने के बाद नाभा के शासक को हटाने के विरोध ने जैतो मोर्चे का रूप लिया।"},
+    {"stem":"ਸਤੰਬਰ 1923 ਵਿੱਚ ਜੈਤੋ ਵਿਖੇ ਜਿਹੜਾ ਅਖੰਡ ਪਾਠ ਰੋਕਿਆ ਗਿਆ ਉਹ ਗੱਦੀ ਤੋਂ ਹਟਾਏ ਗਏ ਕਿਹੜੇ ਹਾਕਮ ਲਈ ਹੋ ਰਿਹਾ ਸੀ?","options":["ਜੀਂਦ ਦੇ ਰਣਬੀਰ ਸਿੰਘ","ਕਪੂਰਥਲੇ ਦੇ ਜਗਤਜੀਤ ਸਿੰਘ","ਪਟਿਆਲੇ ਦੇ ਭੁਪਿੰਦਰ ਸਿੰਘ","ਨਾਭੇ ਦੇ ਰਿਪੁਦਮਨ ਸਿੰਘ"],"explanation":"ਗੁਰਦੁਆਰਾ ਗੰਗਸਰ ਸਾਹਿਬ ਵਿੱਚ ਪਾਠ ਰੋਕੇ ਜਾਣ ਮਗਰੋਂ ਨਾਭੇ ਦੇ ਹਾਕਮ ਨੂੰ ਹਟਾਉਣ ਦੇ ਵਿਰੋਧ ਨੇ ਜੈਤੋ ਦੇ ਮੋਰਚੇ ਦਾ ਰੂਪ ਧਾਰ ਲਿਆ।"}),
+  // https://indianexpress.com/article/cities/chandigarh/shaheed-diwas-bhagwant-mann-bhagat-singh-8515631/
+  G("PGK-001-GAP-625","movements","Easy",0,
+    {"stem":"Which youth organisation did Bhagat Singh help establish in 1926?","options":["Naujawan Bharat Sabha","Babbar Akali Jatha","Khalsa Diwan Lahore","Indian Independence League"],"explanation":"The Naujawan Bharat Sabha mobilised young people for the freedom struggle in Punjab."},
+    {"stem":"1926 में भगत सिंह ने किस युवा संगठन की स्थापना में भाग लिया?","options":["नौजवान भारत सभा","बब्बर अकाली जत्था","खालसा दीवान लाहौर","इंडियन इंडिपेंडेंस लीग"],"explanation":"नौजवान भारत सभा ने पंजाब के युवाओं को आज़ादी के आंदोलन में भाग लेने के लिए संगठित किया।"},
+    {"stem":"1926 ਵਿੱਚ ਭਗਤ ਸਿੰਘ ਨੇ ਕਿਹੜੀ ਨੌਜਵਾਨ ਜਥੇਬੰਦੀ ਬਣਾਉਣ ਵਿੱਚ ਹਿੱਸਾ ਲਿਆ?","options":["ਨੌਜਵਾਨ ਭਾਰਤ ਸਭਾ","ਬੱਬਰ ਅਕਾਲੀ ਜਥਾ","ਖ਼ਾਲਸਾ ਦੀਵਾਨ ਲਾਹੌਰ","ਇੰਡੀਅਨ ਇੰਡੀਪੈਂਡੈਂਸ ਲੀਗ"],"explanation":"ਨੌਜਵਾਨ ਭਾਰਤ ਸਭਾ ਨੇ ਪੰਜਾਬ ਦੇ ਨੌਜਵਾਨਾਂ ਨੂੰ ਆਜ਼ਾਦੀ ਦੇ ਸੰਘਰਸ਼ ਲਈ ਜਥੇਬੰਦ ਕੀਤਾ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-political-institutions-and-movements/naujavan-bharat-sabha/
+  G("PGK-001-GAP-626","movements","Hard",2,
+    {"stem":"Where did the Naujawan Bharat Sabha hold its first conference in April 1928?","options":["Bradlaugh Hall, Lahore","Minto Park, Lahore","Jallianwala Bagh, Amritsar","Khalsa College, Amritsar"],"explanation":"The Amritsar conference took place in April 1928. The organisation had already been active in Lahore."},
+    {"stem":"अप्रैल 1928 में नौजवान भारत सभा का पहला सम्मेलन कहाँ हुआ?","options":["ब्रैडलॉ हॉल, लाहौर","मिंटो पार्क, लाहौर","जलियाँवाला बाग़, अमृतसर","खालसा कॉलेज, अमृतसर"],"explanation":"पहला सम्मेलन अप्रैल 1928 में अमृतसर में हुआ। सभा पहले से लाहौर में सक्रिय थी।"},
+    {"stem":"ਅਪਰੈਲ 1928 ਵਿੱਚ ਨੌਜਵਾਨ ਭਾਰਤ ਸਭਾ ਦੀ ਪਹਿਲੀ ਕਾਨਫ਼ਰੰਸ ਕਿੱਥੇ ਹੋਈ?","options":["ਬ੍ਰੈਡਲਾਅ ਹਾਲ, ਲਾਹੌਰ","ਮਿੰਟੋ ਪਾਰਕ, ਲਾਹੌਰ","ਜਲ੍ਹਿਆਂਵਾਲਾ ਬਾਗ਼, ਅੰਮ੍ਰਿਤਸਰ","ਖ਼ਾਲਸਾ ਕਾਲਜ, ਅੰਮ੍ਰਿਤਸਰ"],"explanation":"ਪਹਿਲੀ ਕਾਨਫ਼ਰੰਸ ਅਪਰੈਲ 1928 ਵਿੱਚ ਅੰਮ੍ਰਿਤਸਰ ਵਿਖੇ ਹੋਈ। ਸਭਾ ਪਹਿਲਾਂ ਹੀ ਲਾਹੌਰ ਵਿੱਚ ਸਰਗਰਮ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/punjab-freedom-fighters/lala-lajpat-rai/
+  G("PGK-001-GAP-627","movements","Easy",2,
+    {"stem":"Which commission was Lala Lajpat Rai protesting against when he was injured in a police lathi charge in Lahore in 1928?","options":["Hunter Commission","Butler Committee","Simon Commission","Radcliffe Commission"],"explanation":"Lajpat Rai led the protest against the Simon Commission. He died a few weeks after the lathi charge."},
+    {"stem":"1928 में लाहौर में पुलिस के लाठीचार्ज में घायल होने के समय लाला लाजपत राय किस आयोग का विरोध कर रहे थे?","options":["हंटर आयोग","बटलर समिति","साइमन आयोग","रेडक्लिफ़ आयोग"],"explanation":"लाजपत राय साइमन आयोग के विरोध में जुलूस का नेतृत्व कर रहे थे। कुछ सप्ताह बाद उनका निधन हुआ।"},
+    {"stem":"1928 ਵਿੱਚ ਲਾਹੌਰ ਵਿਖੇ ਪੁਲਿਸ ਦੇ ਲਾਠੀਚਾਰਜ ਵਿੱਚ ਜ਼ਖ਼ਮੀ ਹੋਣ ਵੇਲੇ ਲਾਲਾ ਲਾਜਪਤ ਰਾਏ ਕਿਹੜੇ ਕਮਿਸ਼ਨ ਦਾ ਵਿਰੋਧ ਕਰ ਰਹੇ ਸਨ?","options":["ਹੰਟਰ ਕਮਿਸ਼ਨ","ਬਟਲਰ ਕਮੇਟੀ","ਸਾਈਮਨ ਕਮਿਸ਼ਨ","ਰੈਡਕਲਿਫ਼ ਕਮਿਸ਼ਨ"],"explanation":"ਲਾਜਪਤ ਰਾਏ ਸਾਈਮਨ ਕਮਿਸ਼ਨ ਵਿਰੁੱਧ ਜਲੂਸ ਦੀ ਅਗਵਾਈ ਕਰ ਰਹੇ ਸਨ। ਕੁਝ ਹਫ਼ਤਿਆਂ ਮਗਰੋਂ ਉਨ੍ਹਾਂ ਦੀ ਮੌਤ ਹੋ ਗਈ।"}),
+  // https://indianexpress.com/article/india/looking-for-bhagat-singh-9079616/lite/
+  G("PGK-001-GAP-628","movements","Medium",3,
+    {"stem":"Which police officer was shot dead in Lahore on 17 December 1928 in retaliation for Lala Lajpat Rai’s death?","options":["Michael O’Dwyer","Reginald Dyer","James A. Scott","J. P. Saunders"],"explanation":"Bhagat Singh and Rajguru shot Saunders in Lahore. The case was separate from the Assembly bombing in Delhi in 1929."},
+    {"stem":"लाला लाजपत राय की मृत्यु का बदला लेने के लिए 17 दिसंबर 1928 को लाहौर में किस पुलिस अधिकारी को गोली मारी गई?","options":["माइकल ओड्वायर","रेजिनाल्ड डायर","जेम्स ए. स्कॉट","जे. पी. सॉन्डर्स"],"explanation":"भगत सिंह और राजगुरु ने लाहौर में सॉन्डर्स को गोली मारी। 1929 में दिल्ली का असेंबली बम कांड इससे अलग था।"},
+    {"stem":"ਲਾਲਾ ਲਾਜਪਤ ਰਾਏ ਦੀ ਮੌਤ ਦਾ ਬਦਲਾ ਲੈਣ ਲਈ 17 ਦਸੰਬਰ 1928 ਨੂੰ ਲਾਹੌਰ ਵਿੱਚ ਕਿਹੜੇ ਪੁਲਿਸ ਅਫ਼ਸਰ ਨੂੰ ਗੋਲੀ ਮਾਰੀ ਗਈ?","options":["ਮਾਈਕਲ ਓਡਵਾਇਰ","ਰੈਜੀਨਾਲਡ ਡਾਇਰ","ਜੇਮਜ਼ ਏ. ਸਕਾਟ","ਜੇ. ਪੀ. ਸਾਂਡਰਸ"],"explanation":"ਭਗਤ ਸਿੰਘ ਤੇ ਰਾਜਗੁਰੂ ਨੇ ਲਾਹੌਰ ਵਿੱਚ ਸਾਂਡਰਸ ਨੂੰ ਗੋਲੀ ਮਾਰੀ। 1929 ਵਿੱਚ ਦਿੱਲੀ ਦਾ ਅਸੈਂਬਲੀ ਬੰਬ ਕਾਂਡ ਇਸ ਤੋਂ ਵੱਖਰਾ ਸੀ।"}),
+  // https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/upsc-prelims-daily-subject-quiz-history-mcqs-azad-khusrau-week-101-9878637/
+  G("PGK-001-GAP-629","movements","Medium",3,
+    {"stem":"Which word was added to the name of the Hindustan Republican Association in 1928 to express its new political goal?","options":["Hindustan","Republican","Association","Socialist"],"explanation":"The earlier organisation was the Hindustan Republican Association. Adding Socialist made the new political aim explicit."},
+    {"stem":"1928 में हिंदुस्तान रिपब्लिकन एसोसिएशन के नाम में कौन सा शब्द जोड़कर उसके वैचारिक बदलाव को स्पष्ट किया गया?","options":["हिंदुस्तान","रिपब्लिकन","एसोसिएशन","सोशलिस्ट"],"explanation":"नया नाम हिंदुस्तान सोशलिस्ट रिपब्लिकन एसोसिएशन रखा गया। इससे समाजवाद का लक्ष्य स्पष्ट हुआ।"},
+    {"stem":"1928 ਵਿੱਚ ਹਿੰਦੁਸਤਾਨ ਰਿਪਬਲਿਕਨ ਐਸੋਸੀਏਸ਼ਨ ਦੇ ਨਾਂ ਵਿੱਚ ਕਿਹੜਾ ਸ਼ਬਦ ਜੋੜ ਕੇ ਵਿਚਾਰਧਾਰਾ ਵਿੱਚ ਆਇਆ ਬਦਲਾਅ ਸਪਸ਼ਟ ਕੀਤਾ ਗਿਆ?","options":["ਹਿੰਦੁਸਤਾਨ","ਰਿਪਬਲਿਕਨ","ਐਸੋਸੀਏਸ਼ਨ","ਸੋਸ਼ਲਿਸਟ"],"explanation":"ਨਵਾਂ ਨਾਂ ਹਿੰਦੁਸਤਾਨ ਸੋਸ਼ਲਿਸਟ ਰਿਪਬਲਿਕਨ ਐਸੋਸੀਏਸ਼ਨ ਰੱਖਿਆ ਗਿਆ। ਇਸ ਨਾਲ ਸਮਾਜਵਾਦ ਦਾ ਟੀਚਾ ਸਪਸ਼ਟ ਹੋਇਆ।"}),
+  // https://indianexpress.com/article/explained/explained-politics/from-bhagat-singh-to-dallewal-6-famous-hunger-strikes-in-punjab-9734921/
+  G("PGK-001-GAP-630","movements","Medium",2,
+    {"stem":"In 1929, which revolutionary died on the 63rd day of the hunger strike by political prisoners in Lahore?","options":["Sukhdev","Batukeshwar Dutt","Jatindra Nath Das","Shiv Verma"],"explanation":"Jatindra Nath Das, also called Jatin Das, died on 13 September 1929 during the protest over prison conditions."},
+    {"stem":"1929 में लाहौर में राजनीतिक बंदियों की भूख हड़ताल के 63वें दिन किस क्रांतिकारी की मृत्यु हुई?","options":["सुखदेव","बटुकेश्वर दत्त","जतींद्र नाथ दास","शिव वर्मा"],"explanation":"जतींद्र नाथ दास को जतिन दास भी कहा जाता है। जेल की दशा के विरोध में 13 सितंबर 1929 को उनकी मृत्यु हुई।"},
+    {"stem":"1929 ਵਿੱਚ ਲਾਹੌਰ ਵਿਖੇ ਸਿਆਸੀ ਕੈਦੀਆਂ ਦੀ ਭੁੱਖ ਹੜਤਾਲ ਦੇ 63ਵੇਂ ਦਿਨ ਕਿਹੜੇ ਇਨਕਲਾਬੀ ਦੀ ਮੌਤ ਹੋਈ?","options":["ਸੁਖਦੇਵ","ਬਟੁਕੇਸ਼ਵਰ ਦੱਤ","ਜਤਿੰਦਰ ਨਾਥ ਦਾਸ","ਸ਼ਿਵ ਵਰਮਾ"],"explanation":"ਜਤਿੰਦਰ ਨਾਥ ਦਾਸ ਨੂੰ ਜਤਿਨ ਦਾਸ ਵੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ। ਜੇਲ੍ਹ ਦੇ ਹਾਲਾਤ ਵਿਰੁੱਧ ਚੱਲ ਰਹੀ ਭੁੱਖ ਹੜਤਾਲ ਦੌਰਾਨ 13 ਸਤੰਬਰ 1929 ਨੂੰ ਉਨ੍ਹਾਂ ਦੀ ਮੌਤ ਹੋਈ।"}),
+  // https://www.thesikhencyclopedia.com/sukhdev-3/
+  G("PGK-001-GAP-631","movements","Easy",2,
+    {"stem":"Who were executed with Bhagat Singh in Lahore Central Jail on 23 March 1931?","options":["Rajguru and Batukeshwar Dutt","Sukhdev and Jatin Das","Rajguru and Sukhdev","Chandrashekhar Azad and Rajguru"],"explanation":"Bhagat Singh, Rajguru and Sukhdev were sentenced to death in the Second Lahore Conspiracy Case."},
+    {"stem":"23 मार्च 1931 को लाहौर सेंट्रल जेल में भगत सिंह के साथ किन्हें फाँसी दी गई?","options":["राजगुरु और बटुकेश्वर दत्त","सुखदेव और जतिन दास","राजगुरु और सुखदेव","चंद्रशेखर आज़ाद और राजगुरु"],"explanation":"दूसरे लाहौर षड्यंत्र केस में भगत सिंह, राजगुरु और सुखदेव को फाँसी की सज़ा मिली थी।"},
+    {"stem":"23 ਮਾਰਚ 1931 ਨੂੰ ਲਾਹੌਰ ਸੈਂਟਰਲ ਜੇਲ੍ਹ ਵਿੱਚ ਭਗਤ ਸਿੰਘ ਨਾਲ ਕਿਨ੍ਹਾਂ ਨੂੰ ਫਾਂਸੀ ਦਿੱਤੀ ਗਈ?","options":["ਰਾਜਗੁਰੂ ਤੇ ਬਟੁਕੇਸ਼ਵਰ ਦੱਤ","ਸੁਖਦੇਵ ਤੇ ਜਤਿਨ ਦਾਸ","ਰਾਜਗੁਰੂ ਤੇ ਸੁਖਦੇਵ","ਚੰਦਰਸ਼ੇਖਰ ਆਜ਼ਾਦ ਤੇ ਰਾਜਗੁਰੂ"],"explanation":"ਦੂਜੇ ਲਾਹੌਰ ਸਾਜ਼ਿਸ਼ ਕੇਸ ਵਿੱਚ ਭਗਤ ਸਿੰਘ, ਰਾਜਗੁਰੂ ਤੇ ਸੁਖਦੇਵ ਨੂੰ ਫਾਂਸੀ ਦੀ ਸਜ਼ਾ ਹੋਈ ਸੀ।"}),
+  // https://inc.in/congress-sandesh/tribute/subhas-chandra-bose-as-congress-president
+  G("PGK-001-GAP-632","movements","Medium",1,
+    {"stem":"Which president and resolution are correctly paired for the Lahore session of the Indian National Congress in 1929?","options":["Subhas Chandra Bose — Non-Cooperation","Jawaharlal Nehru — Purna Swaraj","Jawaharlal Nehru — Quit India","Motilal Nehru — Purna Swaraj"],"explanation":"Jawaharlal Nehru presided at Lahore. The Congress adopted complete independence as its goal."},
+    {"stem":"1929 के लाहौर कांग्रेस अधिवेशन के लिए अध्यक्ष और प्रस्ताव की कौन सी जोड़ी सही है?","options":["सुभाष चंद्र बोस — असहयोग","जवाहरलाल नेहरू — पूर्ण स्वराज","जवाहरलाल नेहरू — भारत छोड़ो","मोतीलाल नेहरू — पूर्ण स्वराज"],"explanation":"लाहौर अधिवेशन की अध्यक्षता जवाहरलाल नेहरू ने की। कांग्रेस ने पूर्ण स्वतंत्रता को अपना लक्ष्य बनाया।"},
+    {"stem":"1929 ਦੇ ਲਾਹੌਰ ਕਾਂਗਰਸ ਇਜਲਾਸ ਲਈ ਪ੍ਰਧਾਨ ਤੇ ਮਤੇ ਦੀ ਕਿਹੜੀ ਜੋੜੀ ਸਹੀ ਹੈ?","options":["ਸੁਭਾਸ਼ ਚੰਦਰ ਬੋਸ — ਅਸਹਿਯੋਗ","ਜਵਾਹਰ ਲਾਲ ਨਹਿਰੂ — ਪੂਰਨ ਸਵਰਾਜ","ਜਵਾਹਰ ਲਾਲ ਨਹਿਰੂ — ਭਾਰਤ ਛੱਡੋ","ਮੋਤੀ ਲਾਲ ਨਹਿਰੂ — ਪੂਰਨ ਸਵਰਾਜ"],"explanation":"ਲਾਹੌਰ ਇਜਲਾਸ ਦੀ ਪ੍ਰਧਾਨਗੀ ਜਵਾਹਰ ਲਾਲ ਨਹਿਰੂ ਨੇ ਕੀਤੀ। ਕਾਂਗਰਸ ਨੇ ਪੂਰੀ ਆਜ਼ਾਦੀ ਨੂੰ ਆਪਣਾ ਟੀਚਾ ਬਣਾਇਆ।"}),
+  // https://indianexpress.com/article/explained/why-january-26-is-celebrated-as-republic-day-6230037/
+  G("PGK-001-GAP-633","movements","Easy",3,
+    {"stem":"On the bank of which river did Jawaharlal Nehru hoist the tricolour at Lahore on 31 December 1929?","options":["Chenab","Beas","Sutlej","Ravi"],"explanation":"The flag was hoisted on the Ravi. Congress called for Independence Day to be observed on 26 January 1930."},
+    {"stem":"31 दिसंबर 1929 को जवाहरलाल नेहरू ने लाहौर में किस नदी के किनारे तिरंगा फहराया?","options":["चिनाब","ब्यास","सतलुज","रावी"],"explanation":"रावी के किनारे तिरंगा फहराया गया। कांग्रेस ने 26 जनवरी 1930 को स्वतंत्रता दिवस मनाने का आह्वान किया।"},
+    {"stem":"31 ਦਸੰਬਰ 1929 ਨੂੰ ਜਵਾਹਰ ਲਾਲ ਨਹਿਰੂ ਨੇ ਲਾਹੌਰ ਵਿੱਚ ਕਿਹੜੇ ਦਰਿਆ ਦੇ ਕੰਢੇ ਤਿਰੰਗਾ ਲਹਿਰਾਇਆ?","options":["ਝਨਾਂ","ਬਿਆਸ","ਸਤਲੁਜ","ਰਾਵੀ"],"explanation":"ਰਾਵੀ ਦੇ ਕੰਢੇ ਤਿਰੰਗਾ ਲਹਿਰਾਇਆ ਗਿਆ। ਕਾਂਗਰਸ ਨੇ 26 ਜਨਵਰੀ 1930 ਨੂੰ ਆਜ਼ਾਦੀ ਦਿਵਸ ਮਨਾਉਣ ਦਾ ਸੱਦਾ ਦਿੱਤਾ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-political-figures/udham-singh/
+  G("PGK-001-GAP-634","movements","Medium",3,
+    {"stem":"At which venue in London did Udham Singh shoot Michael O’Dwyer on 13 March 1940?","options":["Albert Hall","Westminster Hall","India House","Caxton Hall"],"explanation":"O’Dwyer was attending a meeting at Caxton Hall. Pentonville was the prison where Udham Singh was later executed."},
+    {"stem":"13 मार्च 1940 को ऊधम सिंह ने लंदन में किस स्थान पर माइकल ओड्वायर को गोली मारी?","options":["अल्बर्ट हॉल","वेस्टमिंस्टर हॉल","इंडिया हाउस","कैक्सटन हॉल"],"explanation":"ओड्वायर कैक्सटन हॉल में एक बैठक में भाग ले रहा था। बाद में ऊधम सिंह को पेंटनविल जेल में फाँसी दी गई।"},
+    {"stem":"13 ਮਾਰਚ 1940 ਨੂੰ ਊਧਮ ਸਿੰਘ ਨੇ ਲੰਡਨ ਵਿੱਚ ਕਿਹੜੀ ਥਾਂ ਮਾਈਕਲ ਓਡਵਾਇਰ ਨੂੰ ਗੋਲੀ ਮਾਰੀ?","options":["ਐਲਬਰਟ ਹਾਲ","ਵੈਸਟਮਿੰਸਟਰ ਹਾਲ","ਇੰਡੀਆ ਹਾਊਸ","ਕੈਕਸਟਨ ਹਾਲ"],"explanation":"ਓਡਵਾਇਰ ਕੈਕਸਟਨ ਹਾਲ ਵਿੱਚ ਇੱਕ ਮੀਟਿੰਗ ਵਿੱਚ ਸ਼ਾਮਲ ਸੀ। ਬਾਅਦ ਵਿੱਚ ਊਧਮ ਸਿੰਘ ਨੂੰ ਪੈਂਟਨਵਿਲ ਜੇਲ੍ਹ ਵਿੱਚ ਫਾਂਸੀ ਦਿੱਤੀ ਗਈ।"}),
+  // https://www.thesikhencyclopedia.com/somprakash-shaida/
+  G("PGK-001-GAP-635","movements","Hard",0,
+    {"stem":"Which student leader of the Punjab Congress Socialist Party organised an underground network during the Quit India Movement?","options":["Somprakash Shaida","Gopi Chand Bhargava","Partap Singh Kairon","Ishar Singh Majhail"],"explanation":"Shaida became the party’s student secretary in 1941. He was arrested in December 1942 for his underground work."},
+    {"stem":"भारत छोड़ो आंदोलन के दौरान पंजाब कांग्रेस सोशलिस्ट पार्टी के किस छात्र नेता ने गुप्त संगठन खड़ा किया?","options":["सोमप्रकाश शैदा","गोपी चंद भार्गव","प्रताप सिंह कैरों","ईशर सिंह मझैल"],"explanation":"शैदा 1941 में पार्टी के छात्र सचिव बने। गुप्त गतिविधियों के कारण उन्हें दिसंबर 1942 में गिरफ़्तार किया गया।"},
+    {"stem":"ਭਾਰਤ ਛੱਡੋ ਲਹਿਰ ਦੌਰਾਨ ਪੰਜਾਬ ਕਾਂਗਰਸ ਸੋਸ਼ਲਿਸਟ ਪਾਰਟੀ ਦੇ ਕਿਹੜੇ ਵਿਦਿਆਰਥੀ ਆਗੂ ਨੇ ਗੁਪਤ ਜਥੇਬੰਦੀ ਬਣਾਈ?","options":["ਸੋਮ ਪ੍ਰਕਾਸ਼ ਸ਼ੈਦਾ","ਗੋਪੀ ਚੰਦ ਭਾਰਗਵ","ਪ੍ਰਤਾਪ ਸਿੰਘ ਕੈਰੋਂ","ਈਸ਼ਰ ਸਿੰਘ ਮਝੈਲ"],"explanation":"ਸ਼ੈਦਾ 1941 ਵਿੱਚ ਪਾਰਟੀ ਦੇ ਵਿਦਿਆਰਥੀ ਸਕੱਤਰ ਬਣੇ। ਗੁਪਤ ਸਰਗਰਮੀਆਂ ਕਾਰਨ ਉਨ੍ਹਾਂ ਨੂੰ ਦਸੰਬਰ 1942 ਵਿੱਚ ਗ੍ਰਿਫ਼ਤਾਰ ਕੀਤਾ ਗਿਆ।"}),
+  // https://indianexpress.com/article/research/ina-trials-from-the-lens-of-photojournalist-kulwant-roy-4819120/
+  G("PGK-001-GAP-636","movements","Medium",2,
+    {"stem":"Which INA officer stood trial alongside Shah Nawaz Khan and Prem Kumar Sehgal in the first Red Fort trial?","options":["Rash Behari Bose","Mohan Singh","Gurbaksh Singh Dhillon","Subhas Chandra Bose"],"explanation":"Dhillon, Sehgal and Shah Nawaz Khan were tried together at Delhi’s Red Fort in 1945."},
+    {"stem":"लाल किले के पहले मुकदमे में शाहनवाज़ ख़ान और प्रेम कुमार सहगल के साथ आज़ाद हिंद फ़ौज के किस अधिकारी पर मुकदमा चला?","options":["रासबिहारी बोस","मोहन सिंह","गुरबख़्श सिंह ढिल्लों","सुभाष चंद्र बोस"],"explanation":"1945 में दिल्ली के लाल किले में ढिल्लों, सहगल और शाहनवाज़ ख़ान पर एक साथ मुकदमा चला।"},
+    {"stem":"ਲਾਲ ਕਿਲ੍ਹੇ ਦੇ ਪਹਿਲੇ ਮੁਕੱਦਮੇ ਵਿੱਚ ਸ਼ਾਹਨਵਾਜ਼ ਖ਼ਾਨ ਤੇ ਪ੍ਰੇਮ ਕੁਮਾਰ ਸਹਿਗਲ ਨਾਲ ਆਜ਼ਾਦ ਹਿੰਦ ਫ਼ੌਜ ਦਾ ਕਿਹੜਾ ਅਫ਼ਸਰ ਪੇਸ਼ ਹੋਇਆ?","options":["ਰਾਸ ਬਿਹਾਰੀ ਬੋਸ","ਮੋਹਨ ਸਿੰਘ","ਗੁਰਬਖ਼ਸ਼ ਸਿੰਘ ਢਿੱਲੋਂ","ਸੁਭਾਸ਼ ਚੰਦਰ ਬੋਸ"],"explanation":"1945 ਵਿੱਚ ਦਿੱਲੀ ਦੇ ਲਾਲ ਕਿਲ੍ਹੇ ਵਿੱਚ ਢਿੱਲੋਂ, ਸਹਿਗਲ ਤੇ ਸ਼ਾਹਨਵਾਜ਼ ਖ਼ਾਨ ਉੱਤੇ ਇਕੱਠਿਆਂ ਮੁਕੱਦਮਾ ਚੱਲਿਆ।"}),
+  // https://indianexpress.com/article/cities/chandigarh/100th-foundation-day-of-shiromani-akali-dal-history-is-all-about-2-friends-turning-into-enemies-7103770/
+  G("PGK-001-GAP-637","movements","Medium",3,
+    {"stem":"After the 1946 Punjab elections, which party formed a coalition government with support from Congress and the Akali Dal?","options":["Communist Party of India","Hindu Mahasabha","Muslim League","Unionist Party"],"explanation":"The Unionist Party formed the provincial ministry with Congress and Akali support despite the Muslim League winning more seats than any other party."},
+    {"stem":"1946 के पंजाब चुनावों के बाद कांग्रेस और अकाली दल के समर्थन से किस दल ने गठबंधन सरकार बनाई?","options":["भारतीय कम्युनिस्ट पार्टी","हिंदू महासभा","मुस्लिम लीग","यूनियनिस्ट पार्टी"],"explanation":"मुस्लिम लीग को सबसे अधिक सीटें मिलीं, लेकिन कांग्रेस और अकाली दल के समर्थन से यूनियनिस्ट पार्टी ने सरकार बनाई।"},
+    {"stem":"1946 ਦੀਆਂ ਪੰਜਾਬ ਚੋਣਾਂ ਮਗਰੋਂ ਕਾਂਗਰਸ ਤੇ ਅਕਾਲੀ ਦਲ ਦੀ ਹਮਾਇਤ ਨਾਲ ਕਿਹੜੀ ਪਾਰਟੀ ਨੇ ਸਾਂਝੀ ਸਰਕਾਰ ਬਣਾਈ?","options":["ਭਾਰਤੀ ਕਮਿਊਨਿਸਟ ਪਾਰਟੀ","ਹਿੰਦੂ ਮਹਾਂਸਭਾ","ਮੁਸਲਿਮ ਲੀਗ","ਯੂਨੀਅਨਿਸਟ ਪਾਰਟੀ"],"explanation":"ਮੁਸਲਿਮ ਲੀਗ ਨੂੰ ਸਭ ਤੋਂ ਵੱਧ ਸੀਟਾਂ ਮਿਲੀਆਂ ਪਰ ਕਾਂਗਰਸ ਤੇ ਅਕਾਲੀ ਦਲ ਦੀ ਹਮਾਇਤ ਨਾਲ ਯੂਨੀਅਨਿਸਟ ਪਾਰਟੀ ਨੇ ਸਰਕਾਰ ਬਣਾਈ।"}),
+  // https://indianexpress.com/article/explained/1947-boundary-commission-awards-punjab-bengal-india-8086687/lite/
+  G("PGK-001-GAP-638","partition","Easy",0,
+    {"stem":"Who chaired both the Punjab and Bengal Boundary Commissions in 1947?","options":["Cyril Radcliffe","Clement Attlee","Lord Mountbatten","Stafford Cripps"],"explanation":"Radcliffe chaired two separate commissions. Their awards defined the new boundaries in Punjab and Bengal."},
+    {"stem":"1947 में पंजाब और बंगाल के दोनों सीमा आयोगों के अध्यक्ष कौन थे?","options":["सिरिल रेडक्लिफ़","क्लेमेंट एटली","लॉर्ड माउंटबेटन","स्टैफ़र्ड क्रिप्स"],"explanation":"रेडक्लिफ़ ने दो अलग-अलग आयोगों की अध्यक्षता की। उनके फ़ैसलों से पंजाब और बंगाल की नई सीमाएँ तय हुईं।"},
+    {"stem":"1947 ਵਿੱਚ ਪੰਜਾਬ ਤੇ ਬੰਗਾਲ ਦੇ ਦੋਵਾਂ ਹੱਦਬੰਦੀ ਕਮਿਸ਼ਨਾਂ ਦਾ ਪ੍ਰਧਾਨ ਕੌਣ ਸੀ?","options":["ਸਿਰਿਲ ਰੈਡਕਲਿਫ਼","ਕਲੈਮੈਂਟ ਐਟਲੀ","ਲਾਰਡ ਮਾਊਂਟਬੈਟਨ","ਸਟੈਫ਼ਰਡ ਕ੍ਰਿਪਸ"],"explanation":"ਰੈਡਕਲਿਫ਼ ਨੇ ਦੋ ਵੱਖਰੇ ਕਮਿਸ਼ਨਾਂ ਦੀ ਪ੍ਰਧਾਨਗੀ ਕੀਤੀ। ਉਨ੍ਹਾਂ ਦੇ ਫ਼ੈਸਲਿਆਂ ਨਾਲ ਪੰਜਾਬ ਤੇ ਬੰਗਾਲ ਦੀਆਂ ਨਵੀਆਂ ਹੱਦਾਂ ਤੈਅ ਹੋਈਆਂ।"}),
+  // https://indianexpress.com/article/explained/1947-boundary-commission-awards-punjab-bengal-india-8086687/lite/
+  G("PGK-001-GAP-639","partition","Medium",2,
+    {"stem":"When was the Radcliffe Award defining the boundary between East and West Punjab made public?","options":["15 August 1947","3 June 1947","17 August 1947","14 August 1947"],"explanation":"The boundary was announced on 17 August, two days after India became independent."},
+    {"stem":"पूर्वी और पश्चिमी पंजाब की सीमा तय करने वाला रेडक्लिफ़ फ़ैसला कब सार्वजनिक किया गया?","options":["15 अगस्त 1947","3 जून 1947","17 अगस्त 1947","14 अगस्त 1947"],"explanation":"सीमा की घोषणा भारत की स्वतंत्रता के दो दिन बाद 17 अगस्त को हुई।"},
+    {"stem":"ਪੂਰਬੀ ਤੇ ਪੱਛਮੀ ਪੰਜਾਬ ਦੀ ਹੱਦ ਤੈਅ ਕਰਨ ਵਾਲਾ ਰੈਡਕਲਿਫ਼ ਦਾ ਫ਼ੈਸਲਾ ਕਦੋਂ ਜਨਤਕ ਕੀਤਾ ਗਿਆ?","options":["15 ਅਗਸਤ 1947","3 ਜੂਨ 1947","17 ਅਗਸਤ 1947","14 ਅਗਸਤ 1947"],"explanation":"ਹੱਦ ਦਾ ਐਲਾਨ ਭਾਰਤ ਦੀ ਆਜ਼ਾਦੀ ਤੋਂ ਦੋ ਦਿਨ ਬਾਅਦ 17 ਅਗਸਤ ਨੂੰ ਹੋਇਆ।"}),
 ]);
 
 export function generatePgkSyllabusGapReviewV1(locale: PgkGapLocaleV1): readonly PgkGapQuestionV1[] {

@@ -1,10 +1,10 @@
 # PGK-001 Syllabus Gap Extension V1
 
-Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 575 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
+Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 639 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
 
-How they are drawn: for a chapter-wide or CP-level request, each slot is filled from the extension pool with probability equal to its share of the pool, and the core selection for a given seed is unchanged. A question-line (QL) selector stays core-only. Gap questions belong to real checkpoints (Adi Granth CP-012, Sufi CP-022, water CP-004, dialects CP-021, movements CP-017, press CP-022, Gurus CP-012, Banda Singh CP-013, treaties CP-016, patronage and Sikh Empire CP-015, crops CP-008, frontier history CP-017, memorials CP-026, crafts CP-023, wetlands CP-007, energy CP-009, eighteenth-century Sikh history CP-014, literature CP-022, life events, social customs and mixed review CP-023, festivals and fairs CP-024, Bhakti CP-011, Sikh teachings CP-012), so CP selectors include them. The legacy `PGK-001-MTF-V1` id is still accepted for generation but is no longer listed.
+How they are drawn: for a chapter-wide or CP-level request, each slot is filled from the extension pool with probability equal to its share of the pool, and the core selection for a given seed is unchanged. A question-line (QL) selector stays core-only. Gap questions belong to real checkpoints (Adi Granth CP-012, Sufi CP-022, water CP-004, dialects CP-021, movements CP-017, press CP-022, Gurus CP-012, Banda Singh CP-013, treaties and Anglo-Sikh wars CP-016, British Punjab CP-017, Partition CP-018, patronage and Sikh Empire CP-015, crops CP-008, frontier history CP-017, memorials CP-026, crafts CP-023, wetlands CP-007, energy CP-009, eighteenth-century Sikh history CP-014, literature CP-022, life events, social customs and mixed review CP-023, festivals and fairs CP-024, Bhakti CP-011, Sikh teachings CP-012), so CP selectors include them. The legacy `PGK-001-MTF-V1` id is still accepted for generation but is no longer listed.
 
-Package: 575 multiple-choice concepts x 3 locales (en, hi, pa) = 1,725 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
+Package: 639 multiple-choice concepts x 3 locales (en, hi, pa) = 1,917 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
 
 ## Why
 
@@ -173,7 +173,7 @@ This CP-012 batch adds 40 questions for the first nine Gurus. The chapter reache
 
 ## GAP-508 through GAP-575
 
-The chapter now contains 1,691 concepts per language (1,092 core, 24 matching and 575 gap). The 68 additions have parallel English, Hindi and Punjabi versions and a source comment per item. Counts follow the events covered across the three checkpoints.
+The chapter reached 1,691 concepts per language (1,092 core, 24 matching and 575 gap). The 68 additions have parallel English, Hindi and Punjabi versions and a source comment per item. Counts follow the events covered across the three checkpoints.
 
 | IDs | Checkpoint | Count | Coverage |
 |---|---|---:|---|
@@ -182,3 +182,15 @@ The chapter now contains 1,691 concepts per language (1,092 core, 24 matching an
 | 546–575 | CP-015 | 30 | Ranjit Singh, alliances, campaigns, frontier, diplomacy, administration, culture and succession |
 
 The new sikhEmpire topic routes to CP-015 alongside the existing patronage topic. The original question and topic IDs remain unchanged.
+
+## GAP-576 through GAP-639
+
+Punjab from the Lahore succession to the 1947 boundary award. These 64 additions bring PGK-001 to 1,755 concepts per language (1,092 core, 24 matching, 639 gap). The language versions share an answer index. Each entry has a source comment.
+
+| IDs | Checkpoint | Count | Coverage |
+|---|---|---:|---|
+| 576–581 | CP-015 | 6 | Succession and the Lahore Darbar |
+| 582–599 | CP-016 | 18 | Anglo-Sikh wars, treaties, regency and annexation |
+| 600–605 | CP-017 | 6 | Colonial administration, the 1857 uprising, education and canal colonies |
+| 606–637 | CP-017 | 32 | Reform, agrarian protest, Ghadar, Komagata Maru, Akali campaigns and the independence movement through 1946 |
+| 638–639 | CP-018 | 2 | Punjab Boundary Commission and publication of its award |

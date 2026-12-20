@@ -7,8 +7,8 @@ import {
 const locales = ["en", "hi", "pa"] as const;
 const all = locales.map((l) => generatePgkSyllabusGapReviewV1(l));
 
-assert.equal(PGK_001_SYLLABUS_GAP_CONCEPTS_V1.length, 575);
-for (const rows of all) assert.equal(rows.length, 575);
+assert.equal(PGK_001_SYLLABUS_GAP_CONCEPTS_V1.length, 639);
+for (const rows of all) assert.equal(rows.length, 639);
 
 const ids = new Set<string>();
 for (const rows of all) {
@@ -168,8 +168,34 @@ for (const rows of all) {
   assert.deepEqual(positions, [17, 17, 17, 17]);
 }
 
+// Punjab, 1839–1947. Verify each topic boundary and the full translated batch.
+for (const rows of all) {
+  const batch = rows.slice(575, 639);
+  assert.equal(batch.length, 64);
+  const positions = [0, 0, 0, 0];
+  const ranges = [
+    [6, "sikhEmpire", "015"],
+    [24, "angloSikhWars", "016"],
+    [30, "britishPunjab", "017"],
+    [62, "movements", "017"],
+    [64, "partition", "018"],
+  ] as const;
+  for (const [i, q] of batch.entries()) {
+    const [, topic, cp] = ranges.find(([end]) => i < end)!;
+    assert.equal(q.questionId, "PGK-001-GAP-" + (576 + i) + "-" + q.locale.toUpperCase());
+    assert.equal(q.cpId, "PGK-001-CP-" + cp);
+    assert.equal(q.topic, topic);
+    assert.equal(rows.filter(row => row.stem === q.stem).length, 1);
+    const text = [q.stem, ...q.options, q.explanation].join(" ");
+    if (q.locale === "hi") assert.doesNotMatch(text, /[\u0A00-\u0A7F]/u, q.questionId);
+    if (q.locale === "pa") assert.doesNotMatch(text, /[\u0900-\u0963\u0966-\u097F]/u, q.questionId);
+    positions[q.correctIndex]++;
+  }
+  assert.deepEqual(positions, [16, 16, 16, 16]);
+}
+
 // Cross-locale parity.
-for (let i = 0; i < 575; i += 1) {
+for (let i = 0; i < 639; i += 1) {
   const [e, h, p] = [all[0][i], all[1][i], all[2][i]];
   assert.equal(h.correctIndex, e.correctIndex);
   assert.equal(p.correctIndex, e.correctIndex);
@@ -185,4 +211,4 @@ const pos = [0, 0, 0, 0];
 for (const q of all[0]) pos[q.correctIndex] += 1;
 assert.ok(Math.max(...pos) - Math.min(...pos) <= 1, `answer position skew ${pos.join(",")}`);
 
-console.log("PGK-001 syllabus gap extension: 575 concepts x 3 locales OK", pos.join(","));
+console.log("PGK-001 syllabus gap extension: 639 concepts x 3 locales OK", pos.join(","));
