@@ -10,11 +10,8 @@ type Edition = { date: string; id: string };
 type Props = {
   editions: Edition[];
   selected: string;
-  count: number;
-  quizState: string;
   revisionLabel: string;
   readable: boolean;
-  onQuiz: () => void;
   onRevision: () => void;
   onDailyDownload: () => void;
   downloadReady: boolean;
@@ -57,7 +54,7 @@ function Roundup({ editions, selected, onDate }: Pick<Props, "editions" | "selec
 }
 
 export function StudyTools(props: Props) {
-  const { count, editions, readable, selected } = props;
+  const { editions, readable, selected } = props;
   const [panel, setPanel] = useState<"Weekly roundup" | "Monthly archive" | "Monthly PDF" | null>(null);
   const dialog = useRef<HTMLDialogElement>(null);
   function open(title: NonNullable<typeof panel>) {
@@ -69,17 +66,7 @@ export function StudyTools(props: Props) {
     dialog.current?.close();
     props.onDate(date);
   }
-  return <aside className="ca-rail" aria-label="Quiz and study tools">
-    <section className="ca-quiz-panel">
-      <div className="ca-quiz-copy">
-        <div className="ca-paper" aria-hidden="true"><i>✓</i><i>✓</i><i>✓</i><b /></div>
-        <div><h2>Daily quiz</h2>
-          <p>{count ? "Test yourself on this edition." : props.quizState}</p>
-          {count > 0 && <strong>{count} {count === 1 ? "question" : "questions"} · {Math.ceil(count / 2)} min</strong>}
-        </div>
-      </div>
-      {count > 0 && <button type="button" className="ca-primary" onClick={props.onQuiz}>Start quiz →</button>}
-    </section>
+  return <aside className="ca-rail" aria-label="Study tools">
     <section className="ca-tools">
       <h2>Study tools</h2>
       <button type="button" disabled={!readable} onClick={props.onRevision}><BookOpen />{props.revisionLabel}<ChevronRight /></button>
