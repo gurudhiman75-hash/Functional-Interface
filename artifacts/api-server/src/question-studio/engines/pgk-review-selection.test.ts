@@ -4,21 +4,19 @@ import { hasNativeReplaySeed, nativeSourceQuestion } from "../persisted-native-r
 import {
   knowledgeV1Pgk001QuestionStudioAdapterV1 as adapter,
   PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1 as pools,
-  pgkConflictingIds, replayPgk001Question,
+  pgkConflictingIds, pgkQuestionKey, replayPgk001Question,
 } from "./knowledge-v1-pgk001-adapter-v1";
 import { pgkExtensionCandidates } from "./knowledge-v1-pgk001-extensions-v1";
 
 const request = { packageId: "PGK-001", count: 10, difficulty: "Medium" };
-test("fresh Punjab GK draws exclude saved IDs and identical stems even with the same shuffle", async () => {
+test("fresh Punjab GK draws exclude saved IDs and identical questions even with the same shuffle", async () => {
   const original = (await adapter.generate(request)).questions;
   assert.equal(original[0]?.questionId, "PGK-001-CP005-Q020");
   const excluded = new Set(original.map(q => String(q.questionId)));
   const next = (await adapter.generate({ ...request, pgkExcludedQuestionIds: excluded })).questions;
   assert.equal(next.length, 10);
-  assert.equal(new Set([...original, ...next].map(q => q.stem)).size, 20);
+  assert.equal(new Set([...original, ...next].map(q => q.questionId)).size, 20);
   assert.deepEqual((await adapter.generate(request)).questions, original);
-  const repeated = pools.en.find(q => pools.en.some(r => r.questionId !== q.questionId && r.stem === q.stem))!;
-  assert.ok(pgkConflictingIds(new Set([repeated.questionId]), "en").length > 1);
   await assert.rejects(adapter.generate({ ...request,
     pgkExcludedQuestionIds: new Set([...pools.en.map(q => q.questionId), ...pgkExtensionCandidates("en").map(q => q.questionId)]) }),
     { code: "PGK_UNUSED_POOL_EXHAUSTED", statusCode: 422 });
@@ -41,4 +39,26 @@ test("every saved English PGK identity resolves its exact approved Hindi and Pun
   const [saved] = (await adapter.generate(request)).questions;
   assert.throws(() => replayPgk001Question({ ...saved, cpId: "wrong" }, "hi"), /IDENTITY_DRIFT/);
   assert.throws(() => replayPgk001Question({ ...saved, qlId: "wrong" }, "pa"), /IDENTITY_DRIFT/);
+});
+
+test("PGK matching prompts distinguish choices but ignore display order", () => {
+  const q = { stem: "Which pair is correctly matched?", options: ["A – B", "C – D", "E – F", "G – H"] };
+  assert.equal(pgkQuestionKey(q), pgkQuestionKey({ stem: q.stem.slice(0, -1), options: [...q.options].reverse() }));
+  assert.notEqual(pgkQuestionKey(q), pgkQuestionKey({ ...q, options: ["B – A", ...q.options.slice(1)] }));
+});
+
+test("PGK fresh draws retain distinct matches and protect extension IDs on save", async () => {
+  for (const language of ["en", "hi", "pa"] as const) {
+    const pool = pools[language];
+    const left = pool.find(q => pool.some(r => r.questionId !== q.questionId && r.stem === q.stem))!;
+    const right = pool.find(q => q.questionId !== left.questionId && q.stem === left.stem)!;
+    const extensions = pgkExtensionCandidates(language);
+    const keep = new Set([left.questionId, right.questionId, extensions[0]!.questionId, extensions.at(-1)!.questionId]);
+    assert.deepEqual(pgkConflictingIds(new Set([left.questionId]), language), [left.questionId]);
+    assert.deepEqual(new Set(pgkConflictingIds(keep, language)), keep);
+    const all = [...pool, ...extensions];
+    const excluded = new Set(all.map(q => q.questionId).filter(id => !keep.has(id)));
+    const result = await adapter.generate({ packageId: "PGK-001", count: keep.size, language, pgkExcludedQuestionIds: excluded });
+    assert.deepEqual(new Set(result.questions.map(q => q.questionId)), keep);
+  }
 });
