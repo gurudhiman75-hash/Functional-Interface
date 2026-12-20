@@ -1,6 +1,6 @@
 export type PgkGapLocaleV1 = "en" | "hi" | "pa";
 export type PgkGapDifficultyV1 = "Easy" | "Medium" | "Hard";
-export type PgkGapTopicV1 = "granth" | "sufi" | "water" | "dialect" | "movements" | "press" | "gurus" | "banda" | "treaties" | "patronage" | "crops" | "frontier" | "memorials" | "crafts" | "wetlands" | "energy" | "sikhHistory" | "literature" | "birthCustoms" | "weddingCustoms";
+export type PgkGapTopicV1 = "granth" | "sufi" | "water" | "dialect" | "movements" | "press" | "gurus" | "banda" | "treaties" | "patronage" | "crops" | "frontier" | "memorials" | "crafts" | "wetlands" | "energy" | "sikhHistory" | "literature" | "birthCustoms" | "weddingCustoms" | "mourning" | "festivals" | "regionalFairs" | "socialCustoms" | "customsReview";
 
 type GapLocalizedV1 = Readonly<{ stem: string; options: readonly [string, string, string, string]; explanation: string }>;
 
@@ -61,6 +61,11 @@ export const PGK_001_SYLLABUS_GAP_CP_BY_TOPIC_V1 = Object.freeze({
   literature: "PGK-001-CP-022",
   birthCustoms: "PGK-001-CP-023",
   weddingCustoms: "PGK-001-CP-023",
+  mourning: "PGK-001-CP-023",
+  festivals: "PGK-001-CP-024",
+  regionalFairs: "PGK-001-CP-024",
+  socialCustoms: "PGK-001-CP-023",
+  customsReview: "PGK-001-CP-023",
 } as const satisfies Record<PgkGapTopicV1, string>);
 
 // Additive syllabus-gap extension for PGK-001, part of the single PGK-001 Question Studio package. It does not touch the frozen 1,092-question core or the match-the-following
@@ -523,6 +528,341 @@ export const PGK_001_SYLLABUS_GAP_CONCEPTS_V1: readonly PgkGapConceptV1[] = Obje
     {"stem":"Which Punjabi term described the historical custom of a bride moving to her in-laws’ home long after the wedding?","options":["Milni","Kurmai","Thaka","Muklawa"],"explanation":"Girls married at a young age sometimes continued living with their parents. The later ceremony marking the move to the marital home was called muklawa."},
     {"stem":"पुराने समय में विवाह के काफ़ी समय बाद बेटी को ससुराल भेजने की रस्म को पंजाबी में क्या कहते थे?","options":["मिलनी","कुड़माई","ठाका","मुकलावा"],"explanation":"कम उम्र में विवाह होने पर लड़की कई बार मायके में ही रहती थी। बाद में उसे ससुराल भेजने की रस्म मुकलावा कहलाती थी।"},
     {"stem":"ਪਹਿਲਾਂ ਜਦੋਂ ਵਿਆਹ ਤੋਂ ਕਾਫ਼ੀ ਸਮਾਂ ਬਾਅਦ ਧੀ ਨੂੰ ਸਹੁਰੇ ਘਰ ਤੋਰਿਆ ਜਾਂਦਾ ਸੀ ਤਾਂ ਇਸ ਰਸਮ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਸਨ?","options":["ਮਿਲਣੀ","ਕੁੜਮਾਈ","ਠਾਕਾ","ਮੁਕਲਾਵਾ"],"explanation":"ਛੋਟੀ ਉਮਰ ਵਿੱਚ ਵਿਆਹ ਹੋਣ ਕਾਰਨ ਕਈ ਵਾਰ ਕੁੜੀ ਪੇਕੇ ਹੀ ਰਹਿੰਦੀ ਸੀ। ਬਾਅਦ ਵਿੱਚ ਉਸ ਨੂੰ ਸਹੁਰੇ ਘਰ ਤੋਰਨ ਦੀ ਰਸਮ ਮੁਕਲਾਵਾ ਅਖਵਾਉਂਦੀ ਸੀ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%B0%E0%A8%A5%E0%A9%80
+  G("PGK-001-GAP-097","mourning","Easy",1,
+    {"stem":"What is the Punjabi term for the wooden bier used to carry a body to the cremation ground?","options":["Chita","Arthi","Samadh","Marhi"],"explanation":"The arthi carries the body. The chita is the funeral pyre."},
+    {"stem":"शव को श्मशान तक ले जाने के लिए बने लकड़ी के ढाँचे को क्या कहते हैं?","options":["चिता","अर्थी","समाधि","मढ़ी"],"explanation":"शव को अर्थी पर ले जाते हैं। दाह संस्कार के लिए चिता तैयार की जाती है।"},
+    {"stem":"ਮ੍ਰਿਤਕ ਦੇਹ ਨੂੰ ਸ਼ਮਸ਼ਾਨ ਘਾਟ ਤੱਕ ਲਿਜਾਣ ਲਈ ਬਣਾਏ ਲੱਕੜ ਦੇ ਢਾਂਚੇ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?","options":["ਚਿਤਾ","ਅਰਥੀ","ਸਮਾਧ","ਮੜ੍ਹੀ"],"explanation":"ਮ੍ਰਿਤਕ ਦੇਹ ਅਰਥੀ ਉੱਤੇ ਰੱਖ ਕੇ ਲਿਜਾਈ ਜਾਂਦੀ ਹੈ। ਸਸਕਾਰ ਲਈ ਲੱਕੜਾਂ ਦੀ ਚਿਤਾ ਤਿਆਰ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%AB%E0%A9%81%E0%A9%B1%E0%A8%B2
+  G("PGK-001-GAP-098","mourning","Medium",3,
+    {"stem":"What does phull chugne mean after cremation?","options":["Removing garlands from the bier","Immersing the remains in water","Offering flowers at a memorial","Collecting bone fragments from the ashes"],"explanation":"In this expression, phull refers to bone fragments gathered from the ashes."},
+    {"stem":"दाह संस्कार के बाद ‘फुल्ल चुगणे’ का क्या अर्थ है?","options":["अर्थी से मालाएँ उतारना","अस्थियाँ विसर्जित करना","समाधि पर फूल चढ़ाना","राख से अस्थियाँ चुनना"],"explanation":"यहाँ ‘फुल्ल’ का अर्थ चिता की राख से चुनी गई अस्थियाँ है।"},
+    {"stem":"ਸਸਕਾਰ ਮਗਰੋਂ ‘ਫੁੱਲ ਚੁਗਣੇ’ ਤੋਂ ਕੀ ਭਾਵ ਹੈ?","options":["ਅਰਥੀ ਤੋਂ ਹਾਰ ਲਾਹੁਣਾ","ਅਸਥੀਆਂ ਜਲ ਪ੍ਰਵਾਹ ਕਰਨਾ","ਸਮਾਧ ਉੱਤੇ ਫੁੱਲ ਚੜ੍ਹਾਉਣਾ","ਰਾਖ ਵਿੱਚੋਂ ਅਸਥੀਆਂ ਇਕੱਠੀਆਂ ਕਰਨਾ"],"explanation":"ਇਸ ਰਸਮ ਵਿੱਚ ‘ਫੁੱਲ’ ਚਿਤਾ ਦੀ ਰਾਖ ਵਿੱਚੋਂ ਚੁਗੀਆਂ ਅਸਥੀਆਂ ਨੂੰ ਕਹਿੰਦੇ ਹਨ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%AB%E0%A9%81%E0%A9%B1%E0%A8%B2+%E0%A8%AA%E0%A8%BE%E0%A8%89%E0%A8%A3%E0%A8%BE
+  G("PGK-001-GAP-099","mourning","Medium",1,
+    {"stem":"Which act is called phull paune in Punjabi funeral customs?","options":["Lighting the pyre","Immersing the remains in water","Carrying the bier","Collecting bone fragments"],"explanation":"Phull paune refers to the immersion of the remains after cremation."},
+    {"stem":"अंतिम संस्कार के संदर्भ में ‘फुल्ल पाउणे’ का क्या अर्थ है?","options":["चिता को अग्नि देना","अस्थियों का जल में विसर्जन","अर्थी को कंधा देना","राख से अस्थियाँ चुनना"],"explanation":"पंजाबी में अस्थियों को जल में प्रवाहित करने की रस्म को फुल्ल पाउणे कहते हैं।"},
+    {"stem":"ਅੰਤਿਮ ਰਸਮਾਂ ਦੇ ਸੰਦਰਭ ਵਿੱਚ ‘ਫੁੱਲ ਪਾਉਣੇ’ ਕਿਸ ਕਿਰਿਆ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?","options":["ਚਿਤਾ ਨੂੰ ਅਗਨੀ ਦੇਣ ਨੂੰ","ਅਸਥੀਆਂ ਜਲ ਪ੍ਰਵਾਹ ਕਰਨ ਨੂੰ","ਅਰਥੀ ਨੂੰ ਮੋਢਾ ਦੇਣ ਨੂੰ","ਰਾਖ ਵਿੱਚੋਂ ਅਸਥੀਆਂ ਚੁਗਣ ਨੂੰ"],"explanation":"ਅਸਥੀਆਂ ਨੂੰ ਪਾਣੀ ਵਿੱਚ ਪ੍ਰਵਾਹ ਕਰਨ ਦੀ ਰਸਮ ਨੂੰ ਫੁੱਲ ਪਾਉਣੇ ਕਹਿੰਦੇ ਹਨ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%A6%E0%A8%B8%E0%A8%A4%E0%A8%BE%E0%A8%B0%E0%A8%AC%E0%A9%B0%E0%A8%A6%E0%A9%80
+  G("PGK-001-GAP-100","mourning","Medium",0,
+    {"stem":"Which ceremony involves tying a turban on a family elder’s successor after the elder’s death?","options":["Dastarbandi","Sehrabandi","Milni","Kurmai"],"explanation":"In this context, dastarbandi marks the recognition of the elder’s successor."},
+    {"stem":"परिवार के बुज़ुर्ग की मृत्यु के बाद उनके उत्तराधिकारी को पगड़ी बाँधने की रस्म क्या कहलाती है?","options":["दस्तारबंदी","सेहराबंदी","मिलनी","कुड़माई"],"explanation":"इस संदर्भ में दस्तारबंदी का अर्थ परिवार के उत्तराधिकारी को पगड़ी बाँधना है।"},
+    {"stem":"ਪਰਿਵਾਰ ਦੇ ਬਜ਼ੁਰਗ ਦੀ ਮੌਤ ਮਗਰੋਂ ਉਸ ਦੇ ਵਾਰਸ ਨੂੰ ਪੱਗ ਬੰਨ੍ਹਣ ਦੀ ਰਸਮ ਕੀ ਅਖਵਾਉਂਦੀ ਹੈ?","options":["ਦਸਤਾਰਬੰਦੀ","ਸਿਹਰਾਬੰਦੀ","ਮਿਲਣੀ","ਕੁੜਮਾਈ"],"explanation":"ਇਸ ਸੰਦਰਭ ਵਿੱਚ ਦਸਤਾਰਬੰਦੀ ਦਾ ਭਾਵ ਪਰਿਵਾਰ ਦੇ ਵਾਰਸ ਨੂੰ ਪੱਗ ਬੰਨ੍ਹਣਾ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%B2%E0%A8%BE%E0%A8%B9%E0%A9%81%E0%A8%A3%E0%A9%80%E0%A8%86%E0%A8%82
+  G("PGK-001-GAP-101","mourning","Easy",2,
+    {"stem":"Which pair of Punjabi folk forms consists of laments?","options":["Suhag and ghorhian","Tappe and mahie","Vain and kirne","Boliyan and sitthnian"],"explanation":"Vain and kirne express grief at the loss of a loved one."},
+    {"stem":"पंजाबी लोकगीतों का कौन-सा जोड़ा शोक से जुड़ा है?","options":["सुहाग और घोड़ियाँ","टप्पे और माहिए","वैण और कीरने","बोलियाँ और सिठणियाँ"],"explanation":"वैण और कीरने किसी अपने की मृत्यु पर दुख व्यक्त करने के गीत हैं।"},
+    {"stem":"ਪੰਜਾਬੀ ਲੋਕ ਗੀਤਾਂ ਦਾ ਕਿਹੜਾ ਜੋੜਾ ਸੋਗ ਨਾਲ ਸਬੰਧਤ ਹੈ?","options":["ਸੁਹਾਗ ਤੇ ਘੋੜੀਆਂ","ਟੱਪੇ ਤੇ ਮਾਹੀਏ","ਵੈਣ ਤੇ ਕੀਰਨੇ","ਬੋਲੀਆਂ ਤੇ ਸਿੱਠਣੀਆਂ"],"explanation":"ਵੈਣਾਂ ਤੇ ਕੀਰਨਿਆਂ ਰਾਹੀਂ ਕਿਸੇ ਆਪਣੇ ਦੇ ਵਿਛੋੜੇ ਦਾ ਦੁੱਖ ਪ੍ਰਗਟ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A9%80%E0%A8%B0%E0%A8%A8%E0%A8%BE
+  G("PGK-001-GAP-102","mourning","Hard",0,
+    {"stem":"How does Vanjara Bedi distinguish a kirna from an alahuni?","options":["Kirna is an individual lament and alahuni a collective one","Kirna is a collective lament and alahuni an individual one","Kirna is a wedding song and alahuni a lament","Kirna is a lament and alahuni a wedding song"],"explanation":"Bedi treats the kirna as an individual composition and the alahuni as a communal expression of grief."},
+    {"stem":"वणजारा बेदी के अनुसार कीरने और अलाहुणी में क्या अंतर है?","options":["कीरना व्यक्तिगत और अलाहुणी सामूहिक शोकगीत है","कीरना सामूहिक और अलाहुणी व्यक्तिगत शोकगीत है","कीरना विवाह का और अलाहुणी शोक का गीत है","कीरना शोक का और अलाहुणी विवाह का गीत है"],"explanation":"बेदी ने कीरने को व्यक्तिगत रचना और अलाहुणी को सामूहिक शोकगीत माना है।"},
+    {"stem":"ਵਣਜਾਰਾ ਬੇਦੀ ਅਨੁਸਾਰ ਕੀਰਨੇ ਤੇ ਅਲਾਹੁਣੀ ਵਿੱਚ ਕੀ ਅੰਤਰ ਹੈ?","options":["ਕੀਰਨਾ ਨਿੱਜੀ ਤੇ ਅਲਾਹੁਣੀ ਸਮੂਹਿਕ ਸੋਗ ਗੀਤ ਹੈ","ਕੀਰਨਾ ਸਮੂਹਿਕ ਤੇ ਅਲਾਹੁਣੀ ਨਿੱਜੀ ਸੋਗ ਗੀਤ ਹੈ","ਕੀਰਨਾ ਵਿਆਹ ਦਾ ਤੇ ਅਲਾਹੁਣੀ ਸੋਗ ਦਾ ਗੀਤ ਹੈ","ਕੀਰਨਾ ਸੋਗ ਦਾ ਤੇ ਅਲਾਹੁਣੀ ਵਿਆਹ ਦਾ ਗੀਤ ਹੈ"],"explanation":"ਵਣਜਾਰਾ ਬੇਦੀ ਨੇ ਕੀਰਨੇ ਨੂੰ ਇੱਕ ਵਿਅਕਤੀ ਦੀ ਰਚਨਾ ਤੇ ਅਲਾਹੁਣੀ ਨੂੰ ਸਮੂਹਿਕ ਸੋਗ ਗੀਤ ਮੰਨਿਆ ਹੈ।"}),
+  // https://sgpc.net/wp-content/uploads/2025/06/Sikh-Rehat-Maryada-English-n.pdf#page=47
+  G("PGK-001-GAP-103","mourning","Medium",2,
+    {"stem":"Under the Sikh Rehat Maryada, which prayer precedes Ardas once the funeral pyre is fully alight?","options":["Japji Sahib","Asa di Var","Kirtan Sohila","Sukhmani Sahib"],"explanation":"At this stage of the funeral, Kirtan Sohila is recited before Ardas."},
+    {"stem":"सिख रहित मर्यादा के अनुसार चिता पूरी तरह जल उठने पर अरदास से पहले किस बाणी का पाठ किया जाता है?","options":["जपुजी साहिब","आसा दी वार","कीर्तन सोहिला","सुखमनी साहिब"],"explanation":"इस चरण में कीर्तन सोहिला का पाठ करने के बाद अरदास की जाती है।"},
+    {"stem":"ਸਿੱਖ ਰਹਿਤ ਮਰਯਾਦਾ ਅਨੁਸਾਰ ਚਿਤਾ ਨੂੰ ਚੰਗੀ ਤਰ੍ਹਾਂ ਅੱਗ ਲੱਗ ਜਾਣ ਮਗਰੋਂ ਅਰਦਾਸ ਤੋਂ ਪਹਿਲਾਂ ਕਿਸ ਬਾਣੀ ਦਾ ਪਾਠ ਕੀਤਾ ਜਾਂਦਾ ਹੈ?","options":["ਜਪੁਜੀ ਸਾਹਿਬ","ਆਸਾ ਦੀ ਵਾਰ","ਕੀਰਤਨ ਸੋਹਿਲਾ","ਸੁਖਮਨੀ ਸਾਹਿਬ"],"explanation":"ਅੰਤਿਮ ਸੰਸਕਾਰ ਵੇਲੇ ਇਸ ਪੜਾਅ ’ਤੇ ਕੀਰਤਨ ਸੋਹਿਲੇ ਦਾ ਪਾਠ ਕਰ ਕੇ ਅਰਦਾਸ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%A4%E0%A8%BF%E0%A8%89%E0%A8%B9%E0%A8%BE%E0%A8%B0
+  G("PGK-001-GAP-104","festivals","Easy",0,
+    {"stem":"Lohri falls on the last day of which Punjabi month?","options":["Poh","Magh","Phagun","Kattak"],"explanation":"Lohri marks the last evening of Poh, just before Magh begins."},
+    {"stem":"लोहड़ी देसी कैलेंडर के किस महीने के अंतिम दिन मनाई जाती है?","options":["पोह","माघ","फागुन","कार्तिक"],"explanation":"लोहड़ी पोह की आख़िरी रात को मनाते हैं। अगले दिन माघ शुरू होता है।"},
+    {"stem":"ਲੋਹੜੀ ਦੇਸੀ ਕੈਲੰਡਰ ਦੇ ਕਿਹੜੇ ਮਹੀਨੇ ਦੇ ਅਖ਼ੀਰਲੇ ਦਿਨ ਮਨਾਈ ਜਾਂਦੀ ਹੈ?","options":["ਪੋਹ","ਮਾਘ","ਫੱਗਣ","ਕੱਤਕ"],"explanation":"ਲੋਹੜੀ ਪੋਹ ਦੀ ਆਖ਼ਰੀ ਰਾਤ ਨੂੰ ਮਨਾਈ ਜਾਂਦੀ ਹੈ। ਅਗਲੇ ਦਿਨ ਮਾਘ ਚੜ੍ਹਦਾ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%B2%E0%A9%8B%E0%A8%B9%E0%A9%9C%E0%A9%80
+  G("PGK-001-GAP-105","festivals","Easy",0,
+    {"stem":"Which festival follows Lohri the very next day in Punjab?","options":["Maghi","Basant Panchami","Vaisakhi","Teeyan"],"explanation":"Maghi is observed on the morning after Lohri."},
+    {"stem":"पंजाब में लोहड़ी के अगले दिन कौन-सा त्योहार मनाते हैं?","options":["माघी","बसंत पंचमी","बैसाखी","तीयाँ"],"explanation":"लोहड़ी के बाद अगली सुबह माघी होती है।"},
+    {"stem":"ਪੰਜਾਬ ਵਿੱਚ ਲੋਹੜੀ ਤੋਂ ਅਗਲੇ ਦਿਨ ਕਿਹੜਾ ਤਿਉਹਾਰ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ?","options":["ਮਾਘੀ","ਬਸੰਤ ਪੰਚਮੀ","ਵਿਸਾਖੀ","ਤੀਆਂ"],"explanation":"ਲੋਹੜੀ ਤੋਂ ਅਗਲੀ ਸਵੇਰ ਮਾਘੀ ਹੁੰਦੀ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%A4%E0%A8%BF%E0%A8%89%E0%A8%B9%E0%A8%BE%E0%A8%B0
+  G("PGK-001-GAP-106","festivals","Easy",0,
+    {"stem":"Children sing from door to door in groups and neighbours gather around a bonfire at night. Which Punjabi festival is this?","options":["Lohri","Basant Panchami","Teeyan","Diwali"],"explanation":"Children traditionally collect gifts before Lohri, and the community gathers around a fire in the evening."},
+    {"stem":"बच्चे टोलियों में घर-घर गीत गाते हैं और रात को लोग अलाव जलाते हैं। यह किस त्योहार का दृश्य है?","options":["लोहड़ी","बसंत पंचमी","तीयाँ","दीवाली"],"explanation":"लोहड़ी से पहले बच्चे घरों से लोहड़ी माँगते हैं। शाम को लोग अलाव के पास जुटते हैं।"},
+    {"stem":"ਬੱਚੇ ਟੋਲੀਆਂ ਬਣਾ ਕੇ ਘਰ-ਘਰ ਗੀਤ ਗਾਉਂਦੇ ਹਨ ਤੇ ਰਾਤ ਨੂੰ ਲੋਕ ਧੂਣੀ ਬਾਲਦੇ ਹਨ। ਇਹ ਕਿਹੜੇ ਤਿਉਹਾਰ ਦਾ ਦ੍ਰਿਸ਼ ਹੈ?","options":["ਲੋਹੜੀ","ਬਸੰਤ ਪੰਚਮੀ","ਤੀਆਂ","ਦੀਵਾਲੀ"],"explanation":"ਲੋਹੜੀ ਤੋਂ ਪਹਿਲਾਂ ਬੱਚੇ ਘਰਾਂ ਵਿੱਚੋਂ ਲੋਹੜੀ ਮੰਗਦੇ ਹਨ। ਸ਼ਾਮ ਨੂੰ ਲੋਕ ਅੱਗ ਦੁਆਲੇ ਇਕੱਠੇ ਹੁੰਦੇ ਹਨ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%A4%E0%A9%80%E0%A8%9C
+  G("PGK-001-GAP-107","festivals","Easy",0,
+    {"stem":"In which Punjabi month does Teeyan begin?","options":["Sawan","Phagun","Bhadon","Assu"],"explanation":"The festivities begin on Teej in Sawan. Another Punjabi name for the festival is Saaven."},
+    {"stem":"पंजाब में तीयाँ किस देसी महीने में मनाई जाती हैं?","options":["सावन","फागुन","भादों","अस्सू"],"explanation":"तीयाँ सावन की तीज से शुरू होती हैं। इन्हें सावें भी कहते हैं।"},
+    {"stem":"ਪੰਜਾਬ ਵਿੱਚ ਤੀਆਂ ਦਾ ਤਿਉਹਾਰ ਕਿਹੜੇ ਦੇਸੀ ਮਹੀਨੇ ਵਿੱਚ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ?","options":["ਸਾਉਣ","ਫੱਗਣ","ਭਾਦੋਂ","ਅੱਸੂ"],"explanation":"ਤੀਆਂ ਸਾਉਣ ਦੀ ਤੀਜ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀਆਂ ਹਨ। ਇਸੇ ਕਰਕੇ ਇਨ੍ਹਾਂ ਨੂੰ ਸਾਵੇਂ ਵੀ ਕਹਿੰਦੇ ਹਨ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%A4%E0%A9%80%E0%A8%86%E0%A8%82
+  G("PGK-001-GAP-108","festivals","Easy",1,
+    {"stem":"At which festival do women visiting their parental homes traditionally hang swings from trees?","options":["Lohri","Teeyan","Vaisakhi","Basant Panchami"],"explanation":"Swings and group performances of giddha are familiar features of Teeyan."},
+    {"stem":"मायके आई युवतियों का पेड़ों पर झूले डालना किस त्योहार की खास पहचान है?","options":["लोहड़ी","तीयाँ","बैसाखी","बसंत पंचमी"],"explanation":"तीयाँ पर युवतियाँ झूले झूलती हैं और मिलकर गिद्धा डालती हैं।"},
+    {"stem":"ਪੇਕੇ ਆਈਆਂ ਮੁਟਿਆਰਾਂ ਦਾ ਰੁੱਖਾਂ ਉੱਤੇ ਪੀਂਘਾਂ ਪਾਉਣਾ ਕਿਹੜੇ ਤਿਉਹਾਰ ਦੀ ਖ਼ਾਸ ਰੌਣਕ ਹੈ?","options":["ਲੋਹੜੀ","ਤੀਆਂ","ਵਿਸਾਖੀ","ਬਸੰਤ ਪੰਚਮੀ"],"explanation":"ਤੀਆਂ ਵੇਲੇ ਕੁੜੀਆਂ ਪੀਂਘਾਂ ਝੂਟਦੀਆਂ ਤੇ ਰਲ ਕੇ ਗਿੱਧਾ ਪਾਉਂਦੀਆਂ ਹਨ।"}),
+  // https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%B0%E0%A9%B1%E0%A8%96%E0%A9%9C%E0%A9%80
+  G("PGK-001-GAP-109","festivals","Medium",2,
+    {"stem":"Which festival falls on the full moon of Sawan?","options":["Bhai Dooj","Karva Chauth","Rakhri","Basant Panchami"],"explanation":"Rakhri is observed on this full moon, when sisters traditionally tie a thread on their brothers’ wrists."},
+    {"stem":"सावन की पूर्णिमा को कौन-सा त्योहार मनाते हैं?","options":["भाई दूज","करवा चौथ","राखी","बसंत पंचमी"],"explanation":"इस दिन बहनें भाइयों की कलाई पर राखी बाँधती हैं।"},
+    {"stem":"ਸਾਉਣ ਦੀ ਪੂਰਨਮਾਸ਼ੀ ਨੂੰ ਕਿਹੜਾ ਤਿਉਹਾਰ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ?","options":["ਭਾਈ ਦੂਜ","ਕਰਵਾ ਚੌਥ","ਰੱਖੜੀ","ਬਸੰਤ ਪੰਚਮੀ"],"explanation":"ਸਾਉਣ ਦੀ ਪੂਰਨਮਾਸ਼ੀ ਨੂੰ ਭੈਣਾਂ ਭਰਾਵਾਂ ਦੇ ਗੁੱਟਾਂ ਉੱਤੇ ਰੱਖੜੀਆਂ ਬੰਨ੍ਹਦੀਆਂ ਹਨ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%A4%E0%A8%BF%E0%A8%89%E0%A8%B9%E0%A8%BE%E0%A8%B0
+  G("PGK-001-GAP-110","festivals","Medium",0,
+    {"stem":"Which festival is also called Tikke da Tyohaar in Punjab?","options":["Bhai Dooj","Rakhri","Karva Chauth","Teeyan"],"explanation":"Bhai Dooj, celebrated after Diwali, takes this name from the ceremonial forehead mark."},
+    {"stem":"पंजाब में ‘टीके का त्योहार’ किसे कहते हैं?","options":["भाई दूज","राखी","करवा चौथ","तीयाँ"],"explanation":"दीवाली के बाद आने वाली भाई दूज को टीके का त्योहार भी कहते हैं।"},
+    {"stem":"ਪੰਜਾਬ ਵਿੱਚ ‘ਟਿੱਕੇ ਦਾ ਤਿਉਹਾਰ’ ਕਿਸ ਨੂੰ ਕਿਹਾ ਜਾਂਦਾ ਹੈ?","options":["ਭਾਈ ਦੂਜ","ਰੱਖੜੀ","ਕਰਵਾ ਚੌਥ","ਤੀਆਂ"],"explanation":"ਦੀਵਾਲੀ ਤੋਂ ਪਿੱਛੋਂ ਆਉਣ ਵਾਲੀ ਭਾਈ ਦੂਜ ਨੂੰ ਟਿੱਕੇ ਦਾ ਤਿਉਹਾਰ ਵੀ ਕਹਿੰਦੇ ਹਨ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%AC%E0%A8%B8%E0%A9%B0%E0%A8%A4-%E0%A8%AA%E0%A9%B0%E0%A8%9A%E0%A8%AE%E0%A9%80
+  G("PGK-001-GAP-111","festivals","Medium",2,
+    {"stem":"Basant Panchami falls on the fifth day of the waxing moon in which month?","options":["Phagun","Chet","Magh","Poh"],"explanation":"It falls on the fifth lunar day of the bright fortnight of Magh."},
+    {"stem":"बसंत पंचमी किस महीने के शुक्ल पक्ष की पंचमी को आती है?","options":["फागुन","चैत","माघ","पोह"],"explanation":"यह त्योहार माघ के शुक्ल पक्ष की पाँचवीं तिथि को आता है।"},
+    {"stem":"ਬਸੰਤ ਪੰਚਮੀ ਕਿਹੜੇ ਦੇਸੀ ਮਹੀਨੇ ਦੀ ਸੁਦੀ ਪੰਚਮੀ ਨੂੰ ਆਉਂਦੀ ਹੈ?","options":["ਫੱਗਣ","ਚੇਤ","ਮਾਘ","ਪੋਹ"],"explanation":"ਇਹ ਤਿਉਹਾਰ ਮਾਘ ਦੇ ਚਾਨਣ ਪੱਖ ਦੀ ਪੰਜਵੀਂ ਤਿੱਥ ਨੂੰ ਆਉਂਦਾ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%AC%E0%A8%B8%E0%A9%B0%E0%A8%A4
+  G("PGK-001-GAP-112","festivals","Easy",1,
+    {"stem":"Which Punjabi festival is known for kite flying at the arrival of spring?","options":["Maghi","Basant Panchami","Vaisakhi","Teeyan"],"explanation":"In several parts of Punjab, people fly kites to celebrate Basant Panchami."},
+    {"stem":"पंजाब में वसंत के आगमन पर पतंगबाज़ी के लिए कौन-सा त्योहार प्रसिद्ध है?","options":["माघी","बसंत पंचमी","बैसाखी","तीयाँ"],"explanation":"पंजाब के कई इलाकों में बसंत पंचमी पर पतंगें उड़ाई जाती हैं।"},
+    {"stem":"ਪੰਜਾਬ ਵਿੱਚ ਬਸੰਤ ਰੁੱਤ ਦੀ ਆਮਦ ’ਤੇ ਪਤੰਗਬਾਜ਼ੀ ਲਈ ਕਿਹੜਾ ਤਿਉਹਾਰ ਪ੍ਰਸਿੱਧ ਹੈ?","options":["ਮਾਘੀ","ਬਸੰਤ ਪੰਚਮੀ","ਵਿਸਾਖੀ","ਤੀਆਂ"],"explanation":"ਬਸੰਤ ਪੰਚਮੀ ਮੌਕੇ ਪੰਜਾਬ ਦੇ ਕਈ ਇਲਾਕਿਆਂ ਵਿੱਚ ਪਤੰਗ ਉਡਾਏ ਜਾਂਦੇ ਹਨ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%A6%E0%A8%BF%E0%A8%B5%E0%A8%BE%E0%A8%B2%E0%A9%80%2F%E0%A8%A6%E0%A9%80%E0%A8%B5%E0%A8%BE%E0%A8%B2%E0%A9%80
+  G("PGK-001-GAP-113","festivals","Medium",3,
+    {"stem":"Diwali falls on the new moon of which Punjabi month?","options":["Assu","Bhadon","Magh","Kattak"],"explanation":"Homes are lit with lamps on the new moon night of Kattak."},
+    {"stem":"दीवाली किस महीने की अमावस्या को मनाई जाती है?","options":["अस्सू","भादों","माघ","कार्तिक"],"explanation":"दीवाली कार्तिक की अमावस्या को आती है। उस रात घरों में दीप जलाते हैं।"},
+    {"stem":"ਦੀਵਾਲੀ ਕਿਹੜੇ ਮਹੀਨੇ ਦੀ ਮੱਸਿਆ ਨੂੰ ਮਨਾਈ ਜਾਂਦੀ ਹੈ?","options":["ਅੱਸੂ","ਭਾਦੋਂ","ਮਾਘ","ਕੱਤਕ"],"explanation":"ਦੀਵਾਲੀ ਕੱਤਕ ਦੀ ਮੱਸਿਆ ਨੂੰ ਆਉਂਦੀ ਹੈ। ਉਸ ਰਾਤ ਘਰਾਂ ਵਿੱਚ ਦੀਵੇ ਜਗਾਏ ਜਾਂਦੇ ਹਨ।"}),
+  // https://sgpc.net/ten-guru-sahibs/guru-hargobind-sahib/
+  G("PGK-001-GAP-114","festivals","Medium",2,
+    {"stem":"Which Sikh Guru earned the title Bandi Chhor?","options":["Guru Arjan","Guru Tegh Bahadur","Guru Hargobind","Guru Ram Das"],"explanation":"Guru Hargobind secured the freedom of fellow prisoners along with his own release."},
+    {"stem":"‘बंदी छोड़’ की उपाधि किस सिख गुरु को मिली?","options":["गुरु अर्जन देव जी","गुरु तेग बहादुर जी","गुरु हरगोबिंद साहिब जी","गुरु राम दास जी"],"explanation":"गुरु हरगोबिंद साहिब जी ने अपनी रिहाई के साथ अन्य बंदियों को भी मुक्त करवाया। इसी कारण उन्हें बंदी छोड़ कहा गया।"},
+    {"stem":"‘ਬੰਦੀ ਛੋੜ’ ਦਾ ਖ਼ਿਤਾਬ ਕਿਸ ਸਿੱਖ ਗੁਰੂ ਨੂੰ ਮਿਲਿਆ?","options":["ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ","ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ","ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ","ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ"],"explanation":"ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ ਨੇ ਆਪਣੀ ਰਿਹਾਈ ਵੇਲੇ ਹੋਰ ਕੈਦੀਆਂ ਦੀ ਰਿਹਾਈ ਵੀ ਕਰਵਾਈ। ਇਸੇ ਕਰਕੇ ਉਨ੍ਹਾਂ ਨੂੰ ਬੰਦੀ ਛੋੜ ਕਿਹਾ ਗਿਆ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%A6%E0%A8%B8%E0%A8%B9%E0%A8%BF%E0%A8%B0%E0%A8%BE
+  G("PGK-001-GAP-115","festivals","Easy",1,
+    {"stem":"Which festival falls on the tenth lunar day following the nine nights of Navratri?","options":["Diwali","Dussehra","Holi","Vaisakhi"],"explanation":"Dussehra follows Navratri. Burning an effigy of Ravana is a familiar observance."},
+    {"stem":"नौ नवरात्रों के बाद दशमी को कौन-सा त्योहार आता है?","options":["दीवाली","दशहरा","होली","बैसाखी"],"explanation":"नवरात्रों के बाद दशमी को दशहरा मनाते हैं। इस दिन रावण का पुतला जलाने की परंपरा है।"},
+    {"stem":"ਨੌਂ ਨਰਾਤਿਆਂ ਤੋਂ ਬਾਅਦ ਦਸਵੀਂ ਤਿੱਥ ਨੂੰ ਕਿਹੜਾ ਤਿਉਹਾਰ ਆਉਂਦਾ ਹੈ?","options":["ਦੀਵਾਲੀ","ਦੁਸਹਿਰਾ","ਹੋਲੀ","ਵਿਸਾਖੀ"],"explanation":"ਨਰਾਤਿਆਂ ਮਗਰੋਂ ਦਸਵੀਂ ਤਿੱਥ ਨੂੰ ਦੁਸਹਿਰਾ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ। ਇਸ ਦਿਨ ਰਾਵਣ ਦਾ ਪੁਤਲਾ ਸਾੜਨ ਦਾ ਰਿਵਾਜ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%B9%E0%A9%8B%E0%A8%B2%E0%A9%80
+  G("PGK-001-GAP-116","festivals","Medium",3,
+    {"stem":"Which festival is linked to the story of Prahlad and Holika?","options":["Lohri","Diwali","Dussehra","Holi"],"explanation":"The story is recalled during Holika Dahan on the eve of Holi."},
+    {"stem":"प्रह्लाद और होलिका की कथा किस त्योहार से जुड़ी है?","options":["लोहड़ी","दीवाली","दशहरा","होली"],"explanation":"होली से पहले की रात होलिका दहन की परंपरा इसी कथा से जुड़ी है।"},
+    {"stem":"ਪ੍ਰਹਿਲਾਦ ਤੇ ਹੋਲਿਕਾ ਦੀ ਲੋਕਪ੍ਰਚਲਿਤ ਕਥਾ ਕਿਹੜੇ ਤਿਉਹਾਰ ਨਾਲ ਸਬੰਧਤ ਹੈ?","options":["ਲੋਹੜੀ","ਦੀਵਾਲੀ","ਦੁਸਹਿਰਾ","ਹੋਲੀ"],"explanation":"ਹੋਲੀ ਤੋਂ ਪਹਿਲੀ ਰਾਤ ਹੋਲਿਕਾ ਦਹਿਨ ਦੀ ਰਸਮ ਇਸ ਕਥਾ ਨਾਲ ਜੁੜੀ ਹੈ।"}),
+  // https://www.utsav.gov.in/view-event/hola-mohalla-mela-2025
+  G("PGK-001-GAP-117","festivals","Medium",0,
+    {"stem":"Which Guru instituted Hola Mohalla?","options":["Guru Gobind Singh","Guru Tegh Bahadur","Guru Hargobind","Guru Arjan"],"explanation":"Guru Gobind Singh began the tradition, which includes displays of martial skill."},
+    {"stem":"होला मोहल्ला मनाने की परंपरा किस गुरु ने शुरू की?","options":["गुरु गोबिंद सिंह जी","गुरु तेग बहादुर जी","गुरु हरगोबिंद साहिब जी","गुरु अर्जन देव जी"],"explanation":"गुरु गोबिंद सिंह जी ने होला मोहल्ला शुरू किया। इसमें युद्धकला का प्रदर्शन होता है।"},
+    {"stem":"ਹੋਲਾ ਮਹੱਲਾ ਮਨਾਉਣ ਦੀ ਰੀਤ ਕਿਸ ਗੁਰੂ ਸਾਹਿਬ ਨੇ ਸ਼ੁਰੂ ਕੀਤੀ?","options":["ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ","ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ","ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ","ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ"],"explanation":"ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੇ ਹੋਲਾ ਮਹੱਲਾ ਸ਼ੁਰੂ ਕੀਤਾ। ਇਸ ਮੌਕੇ ਜੰਗੀ ਕਲਾ ਦੇ ਜੌਹਰ ਵਿਖਾਏ ਜਾਂਦੇ ਹਨ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%B2%E0%A9%8B%E0%A8%B9%E0%A9%9C%E0%A9%80
+  G("PGK-001-GAP-118","festivals","Easy",2,
+    {"stem":"Which folk hero appears in the Lohri song Sundar Mundariye?","options":["Jagga Jatt","Suchha Surma","Dulla Bhatti","Jeona Morh"],"explanation":"The song recalls Dulla Bhatti arranging a girl’s marriage."},
+    {"stem":"लोहड़ी के लोकगीत ‘सुंदर मुंदरिए’ में किस लोकनायक का उल्लेख है?","options":["जग्गा जट्ट","सुच्चा सूरमा","दुल्ला भट्टी","जिऊणा मौड़"],"explanation":"गीत में दुल्ला भट्टी के एक लड़की का विवाह करवाने का उल्लेख है।"},
+    {"stem":"ਲੋਹੜੀ ਦੇ ਲੋਕ ਗੀਤ ‘ਸੁੰਦਰ ਮੁੰਦਰੀਏ’ ਵਿੱਚ ਕਿਸ ਲੋਕ ਨਾਇਕ ਦਾ ਜ਼ਿਕਰ ਆਉਂਦਾ ਹੈ?","options":["ਜੱਗਾ ਜੱਟ","ਸੁੱਚਾ ਸੂਰਮਾ","ਦੁੱਲਾ ਭੱਟੀ","ਜਿਊਣਾ ਮੌੜ"],"explanation":"ਇਸ ਗੀਤ ਵਿੱਚ ਦੁੱਲਾ ਭੱਟੀ ਵੱਲੋਂ ਇੱਕ ਕੁੜੀ ਦਾ ਵਿਆਹ ਕਰਵਾਉਣ ਦਾ ਜ਼ਿਕਰ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%97%E0%A8%BF%E0%A9%B1%E0%A8%A7%E0%A8%BE
+  G("PGK-001-GAP-119","festivals","Hard",3,
+    {"stem":"In some Punjabi villages, which special form of giddha marked the last day of Teeyan?","options":["Jhummar","Luddi","Sammi","Ballho"],"explanation":"Ballho was performed when the women gathered for the close of Teeyan."},
+    {"stem":"पंजाब के कुछ गाँवों में तीयाँ के अंतिम दिन किए जाने वाले खास गिद्धे को क्या कहते हैं?","options":["झूमर","लुड्डी","सम्मी","बल्ल्हो"],"explanation":"बल्ल्हो गिद्धे का एक रूप है जिसे तीयाँ की समाप्ति पर किया जाता था।"},
+    {"stem":"ਪੰਜਾਬ ਦੇ ਕੁਝ ਪਿੰਡਾਂ ਵਿੱਚ ਤੀਆਂ ਦੇ ਆਖ਼ਰੀ ਦਿਨ ਪਾਏ ਜਾਂਦੇ ਖ਼ਾਸ ਗਿੱਧੇ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?","options":["ਝੂਮਰ","ਲੁੱਡੀ","ਸੰਮੀ","ਬੱਲ੍ਹੋ"],"explanation":"ਬੱਲ੍ਹੋ ਤੀਆਂ ਦੇ ਗਿੱਧੇ ਦਾ ਇੱਕ ਰੂਪ ਹੈ। ਇਹ ਤੀਆਂ ਵਿਛੜਨ ਵਾਲੇ ਦਿਨ ਪਾਇਆ ਜਾਂਦਾ ਸੀ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%A4%E0%A9%80%E0%A8%9C
+  G("PGK-001-GAP-120","festivals","Medium",3,
+    {"stem":"Saaven and Teeyan are Punjabi names for which festival?","options":["Rakhri","Lohri","Maghi","Teej"],"explanation":"Both names refer to Teej as celebrated in Sawan."},
+    {"stem":"पंजाब में ‘सावें’ और ‘तीयाँ’ किस त्योहार के अन्य नाम हैं?","options":["राखी","लोहड़ी","माघी","तीज"],"explanation":"सावन की तीज को पंजाब में तीयाँ या सावें भी कहते हैं।"},
+    {"stem":"ਪੰਜਾਬ ਵਿੱਚ ‘ਸਾਵੇਂ’ ਤੇ ‘ਤੀਆਂ’ ਕਿਸ ਤਿਉਹਾਰ ਦੇ ਹੋਰ ਨਾਂ ਹਨ?","options":["ਰੱਖੜੀ","ਲੋਹੜੀ","ਮਾਘੀ","ਤੀਜ"],"explanation":"ਸਾਉਣ ਦੀ ਤੀਜ ਨੂੰ ਪੰਜਾਬ ਵਿੱਚ ਤੀਆਂ ਜਾਂ ਸਾਵੇਂ ਵੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।"}),
+  // https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%B0%E0%A9%B1%E0%A8%96%E0%A9%9C%E0%A9%80
+  G("PGK-001-GAP-121","festivals","Easy",3,
+    {"stem":"Which relationship does the traditional tying of a rakhri celebrate?","options":["Maternal uncle and nephew","Paternal aunt and niece","Maternal aunt and niece","Sister and brother"],"explanation":"A sister traditionally ties a rakhri around her brother’s wrist."},
+    {"stem":"राखी बाँधने की परंपरा मुख्य रूप से किस रिश्ते से जुड़ी है?","options":["मामा और भानजा","बुआ और भतीजी","मौसी और भानजी","बहन और भाई"],"explanation":"रक्षाबंधन पर बहन अपने भाई की कलाई पर राखी बाँधती है।"},
+    {"stem":"ਰੱਖੜੀ ਬੰਨ੍ਹਣ ਦੀ ਰਵਾਇਤ ਮੁੱਖ ਤੌਰ ’ਤੇ ਕਿਹੜੇ ਰਿਸ਼ਤੇ ਨਾਲ ਸਬੰਧਤ ਹੈ?","options":["ਮਾਮਾ ਤੇ ਭਾਣਜਾ","ਭੂਆ ਤੇ ਭਤੀਜੀ","ਮਾਸੀ ਤੇ ਭਾਣਜੀ","ਭੈਣ ਤੇ ਭਰਾ"],"explanation":"ਰੱਖੜੀ ਵਾਲੇ ਦਿਨ ਭੈਣ ਆਪਣੇ ਭਰਾ ਦੇ ਗੁੱਟ ਉੱਤੇ ਰੱਖੜੀ ਬੰਨ੍ਹਦੀ ਹੈ।"}),
+  // https://sgpc.net/ten-guru-sahibs/guru-hargobind-sahib/
+  G("PGK-001-GAP-122","festivals","Medium",0,
+    {"stem":"According to Sikh tradition, how many rulers did Guru Hargobind have released with him from Gwalior Fort?","options":["Fifty-two","Forty","Twenty-two","Eighty-four"],"explanation":"Bandi Chhor Divas recalls the Guru securing the release of fifty-two rulers along with his own."},
+    {"stem":"सिख परंपरा के अनुसार गुरु हरगोबिंद साहिब जी ने ग्वालियर के किले से अपने साथ कितने राजाओं को रिहा करवाया?","options":["बावन","चालीस","बाईस","चौरासी"],"explanation":"गुरु साहिब ने अपने साथ बावन राजाओं को भी रिहा करवाया। बंदी छोड़ दिवस इसी घटना की याद में मनाया जाता है।"},
+    {"stem":"ਸਿੱਖ ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ ਨੇ ਗਵਾਲੀਅਰ ਦੇ ਕਿਲ੍ਹੇ ਵਿੱਚੋਂ ਆਪਣੇ ਨਾਲ ਕਿੰਨੇ ਰਾਜਿਆਂ ਨੂੰ ਰਿਹਾਅ ਕਰਵਾਇਆ?","options":["ਬਵੰਜਾ","ਚਾਲੀ","ਬਾਈ","ਚੌਰਾਸੀ"],"explanation":"ਗੁਰੂ ਸਾਹਿਬ ਨੇ ਆਪਣੀ ਰਿਹਾਈ ਦੇ ਨਾਲ ਬਵੰਜਾ ਰਾਜਿਆਂ ਦੀ ਰਿਹਾਈ ਵੀ ਕਰਵਾਈ। ਬੰਦੀ ਛੋੜ ਦਿਵਸ ਇਸੇ ਘਟਨਾ ਦੀ ਯਾਦ ਵਿੱਚ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%B0%E0%A8%BE%E0%A8%AE%E0%A8%B2%E0%A9%80%E0%A8%B2%E0%A9%8D%E0%A8%B9%E0%A8%BE
+  G("PGK-001-GAP-123","festivals","Easy",2,
+    {"stem":"What is the traditional staging of the story of Rama before Dussehra called?","options":["Raslila","Naqalan","Ramlila","Bhagat"],"explanation":"Ramlila presents episodes from the life of Rama as a play."},
+    {"stem":"दशहरे से पहले रामकथा के नाट्य मंचन को क्या कहते हैं?","options":["रासलीला","नकलें","रामलीला","भगत"],"explanation":"रामलीला में श्रीराम के जीवन की घटनाओं का मंचन होता है।"},
+    {"stem":"ਦੁਸਹਿਰੇ ਤੋਂ ਪਹਿਲਾਂ ਰਾਮ ਕਥਾ ਨੂੰ ਮੰਚ ਉੱਤੇ ਨਾਟਕ ਦੇ ਰੂਪ ਵਿੱਚ ਪੇਸ਼ ਕਰਨ ਦੀ ਰਵਾਇਤ ਕੀ ਅਖਵਾਉਂਦੀ ਹੈ?","options":["ਰਾਸਲੀਲ੍ਹਾ","ਨਕਲਾਂ","ਰਾਮਲੀਲ੍ਹਾ","ਭਗਤ"],"explanation":"ਰਾਮਲੀਲ੍ਹਾ ਵਿੱਚ ਸ੍ਰੀ ਰਾਮ ਦੇ ਜੀਵਨ ਦੀਆਂ ਘਟਨਾਵਾਂ ਮੰਚ ਉੱਤੇ ਵਿਖਾਈਆਂ ਜਾਂਦੀਆਂ ਹਨ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A8%B0%E0%A8%B5%E0%A8%BE+%E0%A8%9A%E0%A9%8C%E0%A8%A5
+  G("PGK-001-GAP-124","festivals","Easy",1,
+    {"stem":"To whom is water traditionally offered before breaking the Karva Chauth fast?","options":["The rising sun","The moon","The setting sun","The Pole Star"],"explanation":"After moonrise, water from a karva is offered to the moon before the fast ends."},
+    {"stem":"करवा चौथ का व्रत परंपरागत रूप से किसे अर्घ्य देकर खोला जाता है?","options":["उगते सूर्य को","चंद्रमा को","डूबते सूर्य को","ध्रुव तारे को"],"explanation":"चाँद निकलने पर करवे के जल से चंद्रमा को अर्घ्य दिया जाता है और फिर व्रत खोला जाता है।"},
+    {"stem":"ਕਰਵਾ ਚੌਥ ਦਾ ਵਰਤ ਰਵਾਇਤੀ ਤੌਰ ’ਤੇ ਕਿਸ ਨੂੰ ਅਰਘ ਦੇ ਕੇ ਖੋਲ੍ਹਿਆ ਜਾਂਦਾ ਹੈ?","options":["ਚੜ੍ਹਦੇ ਸੂਰਜ ਨੂੰ","ਚੰਦਰਮਾ ਨੂੰ","ਡੁੱਬਦੇ ਸੂਰਜ ਨੂੰ","ਧਰੂ ਤਾਰੇ ਨੂੰ"],"explanation":"ਚੰਦ ਚੜ੍ਹਨ ਮਗਰੋਂ ਕਰਵੇ ਦੇ ਪਾਣੀ ਨਾਲ ਚੰਦ ਨੂੰ ਅਰਘ ਦੇ ਕੇ ਵਰਤ ਖੋਲ੍ਹਿਆ ਜਾਂਦਾ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A9%B0%E0%A8%97%E0%A8%B0%E0%A8%BE%E0%A8%82%E0%A8%A6
+  G("PGK-001-GAP-125","festivals","Medium",0,
+    {"stem":"In the Bikrami calendar, what is the Punjabi name for the first day of a solar month?","options":["Sangrand","Massia","Punnia","Ikadashi"],"explanation":"Sangrand marks the sun’s entry into a new zodiac sign and the beginning of a solar month."},
+    {"stem":"बिक्रमीय कैलेंडर में सौर महीने का पहला दिन पंजाबी में क्या कहलाता है?","options":["संगरांद","अमावस्या","पूर्णिमा","एकादशी"],"explanation":"सूर्य के नई राशि में प्रवेश से सौर महीना शुरू होता है। इसे संगरांद कहते हैं।"},
+    {"stem":"ਬਿਕਰਮੀ ਕੈਲੰਡਰ ਅਨੁਸਾਰ ਦੇਸੀ ਸੂਰਜੀ ਮਹੀਨੇ ਦੇ ਪਹਿਲੇ ਦਿਨ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?","options":["ਸੰਗਰਾਂਦ","ਮੱਸਿਆ","ਪੁੰਨਿਆ","ਇਕਾਦਸ਼ੀ"],"explanation":"ਸੂਰਜ ਦੇ ਇੱਕ ਰਾਸ਼ੀ ਤੋਂ ਦੂਜੀ ਵਿੱਚ ਪ੍ਰਵੇਸ਼ ਕਰਨ ਨਾਲ ਨਵਾਂ ਸੂਰਜੀ ਮਹੀਨਾ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ। ਇਹ ਦਿਨ ਸੰਗਰਾਂਦ ਅਖਵਾਉਂਦਾ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%A4%E0%A8%BF%E0%A8%89%E0%A8%B9%E0%A8%BE%E0%A8%B0
+  G("PGK-001-GAP-126","festivals","Hard",2,
+    {"stem":"In which Punjabi months do the two main Navratri observances begin?","options":["Vaisakh and Kattak","Jeth and Maghar","Chet and Assu","Sawan and Magh"],"explanation":"The two observances begin on the first lunar day of Chet and Assu respectively."},
+    {"stem":"पंजाब में दो मुख्य नवरात्र किन देसी महीनों में शुरू होते हैं?","options":["बैसाख और कार्तिक","जेठ और मघहर","चैत और अस्सू","सावन और माघ"],"explanation":"एक नवरात्र चैत की प्रतिपदा से और दूसरा अस्सू की प्रतिपदा से शुरू होता है।"},
+    {"stem":"ਪੰਜਾਬ ਵਿੱਚ ਸਾਲ ਦੇ ਦੋ ਮੁੱਖ ਨਰਾਤੇ ਕਿਹੜੇ ਦੇਸੀ ਮਹੀਨਿਆਂ ਵਿੱਚ ਸ਼ੁਰੂ ਹੁੰਦੇ ਹਨ?","options":["ਵਿਸਾਖ ਤੇ ਕੱਤਕ","ਜੇਠ ਤੇ ਮੱਘਰ","ਚੇਤ ਤੇ ਅੱਸੂ","ਸਾਉਣ ਤੇ ਮਾਘ"],"explanation":"ਇੱਕ ਵਾਰ ਨਰਾਤੇ ਚੇਤ ਦੀ ਏਕਮ ਤੋਂ ਅਤੇ ਦੂਜੀ ਵਾਰ ਅੱਸੂ ਦੀ ਏਕਮ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੇ ਹਨ।"}),
+  // https://new.sgpc.net/gurpurbs/
+  G("PGK-001-GAP-127","festivals","Medium",1,
+    {"stem":"Who traditionally leads a Nagar Kirtan during a Gurpurab?","options":["A group of ragis","The Panj Pyare","A group of dhadis","A gatka team"],"explanation":"The Panj Pyare lead the procession. The congregation follows the palanquin bearing Sri Guru Granth Sahib."},
+    {"stem":"गुरपर्व पर नगर कीर्तन की अगुवाई परंपरागत रूप से कौन करता है?","options":["रागी जत्था","पंज प्यारे","ढाडी जत्था","गतका दल"],"explanation":"पंज प्यारे नगर कीर्तन की अगुवाई करते हैं। संगत श्री गुरु ग्रंथ साहिब जी की पालकी के पीछे चलती है।"},
+    {"stem":"ਗੁਰਪੁਰਬ ਮੌਕੇ ਸਜਾਏ ਜਾਂਦੇ ਨਗਰ ਕੀਰਤਨ ਦੀ ਅਗਵਾਈ ਰਵਾਇਤੀ ਤੌਰ ’ਤੇ ਕੌਣ ਕਰਦਾ ਹੈ?","options":["ਰਾਗੀ ਜਥਾ","ਪੰਜ ਪਿਆਰੇ","ਢਾਡੀ ਜਥਾ","ਗਤਕਾ ਦਲ"],"explanation":"ਪੰਜ ਪਿਆਰੇ ਨਗਰ ਕੀਰਤਨ ਦੀ ਅਗਵਾਈ ਕਰਦੇ ਹਨ। ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਦੀ ਪਾਲਕੀ ਪਿੱਛੇ ਸੰਗਤ ਚੱਲਦੀ ਹੈ।"}),
+  // https://new.sgpc.net/first-parkash-gurpurb-of-sri-guru-granth-sahib-celebrated-at-sachkhand-sri-harmandir-sahib/
+  G("PGK-001-GAP-128","festivals","Medium",0,
+    {"stem":"What is the uninterrupted reading of Sri Guru Granth Sahib from beginning to end, often held for a Gurpurab, called?","options":["Akhand Path","Sahaj Path","Kirtan","Katha"],"explanation":"Readers take turns so that the recitation continues without a break."},
+    {"stem":"गुरपर्व पर श्री गुरु ग्रंथ साहिब जी के आरंभ से अंत तक निरंतर किए गए पाठ को क्या कहते हैं?","options":["अखंड पाठ","सहज पाठ","कीर्तन","कथा"],"explanation":"अखंड पाठ में पाठ करने वाले बारी-बारी से पढ़ते हैं ताकि पाठ बिना रुके चलता रहे।"},
+    {"stem":"ਗੁਰਪੁਰਬ ਮੌਕੇ ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਦੇ ਆਰੰਭ ਤੋਂ ਅੰਤ ਤੱਕ ਬਿਨਾਂ ਰੁਕੇ ਕੀਤੇ ਪਾਠ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?","options":["ਅਖੰਡ ਪਾਠ","ਸਹਿਜ ਪਾਠ","ਕੀਰਤਨ","ਕਥਾ"],"explanation":"ਅਖੰਡ ਪਾਠ ਵਿੱਚ ਪਾਠੀ ਵਾਰੀ ਸਿਰ ਪਾਠ ਕਰਦੇ ਹਨ ਤੇ ਪਾਠ ਦੀ ਲੜੀ ਟੁੱਟਣ ਨਹੀਂ ਦਿੰਦੇ।"}),
+  // https://www.utsav.gov.in/public/view-event/chappar-mela-ludhiana-1
+  G("PGK-001-GAP-129","regionalFairs","Easy",2,
+    {"stem":"Which well-known fair in Ludhiana district honours Gugga Pir?","options":["Jarag Fair","Roshni Fair","Chhapar Fair","Baba Sodal Fair"],"explanation":"The village of Chhapar hosts the annual fair in honour of Gugga Pir."},
+    {"stem":"लुधियाना ज़िले में गुग्गा पीर की याद में कौन-सा प्रसिद्ध मेला लगता है?","options":["जरग का मेला","रोशनी का मेला","छपार का मेला","बाबा सोढल का मेला"],"explanation":"छपार गाँव में हर वर्ष गुग्गा पीर की याद में मेला लगता है।"},
+    {"stem":"ਲੁਧਿਆਣਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਗੁੱਗਾ ਪੀਰ ਦੀ ਯਾਦ ਵਿੱਚ ਕਿਹੜਾ ਪ੍ਰਸਿੱਧ ਮੇਲਾ ਲੱਗਦਾ ਹੈ?","options":["ਜਰਗ ਦਾ ਮੇਲਾ","ਰੌਸ਼ਨੀ ਦਾ ਮੇਲਾ","ਛਪਾਰ ਦਾ ਮੇਲਾ","ਬਾਬਾ ਸੋਢਲ ਦਾ ਮੇਲਾ"],"explanation":"ਛਪਾਰ ਪਿੰਡ ਵਿੱਚ ਗੁੱਗਾ ਪੀਰ ਦੀ ਯਾਦ ਵਿੱਚ ਹਰ ਸਾਲ ਮੇਲਾ ਲੱਗਦਾ ਹੈ।"}),
+  // https://www.utsav.gov.in/public/view-event/jarag-mela
+  G("PGK-001-GAP-130","regionalFairs","Medium",0,
+    {"stem":"Which fair in Ludhiana district is associated with the worship of Sheetala Mata?","options":["Jarag Fair","Chhapar Fair","Baba Sodal Fair","Roshni Fair"],"explanation":"Devotees honour Sheetala Mata at the Jarag fair."},
+    {"stem":"लुधियाना ज़िले का कौन-सा मेला माता शीतला की पूजा से जुड़ा है?","options":["जरग का मेला","छपार का मेला","बाबा सोढल का मेला","रोशनी का मेला"],"explanation":"जरग के मेले में श्रद्धालु माता शीतला की पूजा करते हैं।"},
+    {"stem":"ਮਾਤਾ ਸ਼ੀਤਲਾ ਦੀ ਪੂਜਾ ਨਾਲ ਲੁਧਿਆਣਾ ਜ਼ਿਲ੍ਹੇ ਦਾ ਕਿਹੜਾ ਮੇਲਾ ਸਬੰਧਤ ਹੈ?","options":["ਜਰਗ ਦਾ ਮੇਲਾ","ਛਪਾਰ ਦਾ ਮੇਲਾ","ਬਾਬਾ ਸੋਢਲ ਦਾ ਮੇਲਾ","ਰੌਸ਼ਨੀ ਦਾ ਮੇਲਾ"],"explanation":"ਜਰਗ ਦੇ ਮੇਲੇ ਵਿੱਚ ਸ਼ਰਧਾਲੂ ਮਾਤਾ ਸ਼ੀਤਲਾ ਦੀ ਪੂਜਾ ਕਰਦੇ ਹਨ।"}),
+  // https://www.utsav.gov.in/view-event/roshni-mela-1
+  G("PGK-001-GAP-131","regionalFairs","Medium",1,
+    {"stem":"Where is the Roshni fair held in honour of Pir Abdul Qadir?","options":["Faridkot","Jagraon","Kalanaur","Longowal"],"explanation":"Lamps are lit at the Pir’s shrine in Jagraon during the fair."},
+    {"stem":"पीर अब्दुल कादिर की याद में रोशनी का मेला कहाँ लगता है?","options":["फ़रीदकोट","जगराओं","कलानौर","लौंगोवाल"],"explanation":"जगराओं में इस मेले के अवसर पर पीर की दरगाह पर दीये जलाए जाते हैं।"},
+    {"stem":"ਪੀਰ ਅਬਦੁਲ ਕਾਦਰ ਦੀ ਯਾਦ ਵਿੱਚ ਰੌਸ਼ਨੀ ਦਾ ਮੇਲਾ ਕਿੱਥੇ ਲੱਗਦਾ ਹੈ?","options":["ਫ਼ਰੀਦਕੋਟ","ਜਗਰਾਉਂ","ਕਲਾਨੌਰ","ਲੌਂਗੋਵਾਲ"],"explanation":"ਜਗਰਾਉਂ ਵਿੱਚ ਇਸ ਮੇਲੇ ਵੇਲੇ ਪੀਰ ਦੀ ਦਰਗਾਹ ਉੱਤੇ ਦੀਵੇ ਜਗਾਏ ਜਾਂਦੇ ਹਨ।"}),
+  // https://www.utsav.gov.in/view-event/roshni-mela-1
+  G("PGK-001-GAP-132","regionalFairs","Hard",0,
+    {"stem":"In which Punjabi month is Jagraon’s Roshni fair held?","options":["Phagun","Bhadon","Kattak","Sawan"],"explanation":"The traditional dates run from the fourteenth to the sixteenth of Phagun."},
+    {"stem":"जगराओं का रोशनी मेला किस देसी महीने में लगता है?","options":["फागुन","भादों","कार्तिक","सावन"],"explanation":"यह मेला परंपरागत रूप से फागुन की चौदह से सोलह तारीख तक लगता है।"},
+    {"stem":"ਜਗਰਾਉਂ ਦਾ ਰੌਸ਼ਨੀ ਮੇਲਾ ਕਿਹੜੇ ਦੇਸੀ ਮਹੀਨੇ ਵਿੱਚ ਲੱਗਦਾ ਹੈ?","options":["ਫੱਗਣ","ਭਾਦੋਂ","ਕੱਤਕ","ਸਾਉਣ"],"explanation":"ਇਹ ਮੇਲਾ ਰਵਾਇਤੀ ਤੌਰ ’ਤੇ ਫੱਗਣ ਦੀ ਚੌਦਾਂ ਤੋਂ ਸੋਲਾਂ ਤਾਰੀਖ਼ ਤੱਕ ਲੱਗਦਾ ਹੈ।"}),
+  // https://www.incredibleindia.gov.in/en/festivals-and-events/punjab/baba-sheikh-farid-agman-diwas-faridkot
+  G("PGK-001-GAP-133","regionalFairs","Easy",1,
+    {"stem":"Which city celebrates the arrival of Baba Sheikh Farid with an annual festival?","options":["Jagraon","Faridkot","Bathinda","Patiala"],"explanation":"The Faridkot celebrations include prayers at Gurdwara Tilla Baba Farid."},
+    {"stem":"बाबा शेख़ फ़रीद का आगमन पर्व पंजाब के किस शहर में मनाया जाता है?","options":["जगराओं","फ़रीदकोट","बठिंडा","पटियाला"],"explanation":"फ़रीदकोट में इस अवसर पर गुरुद्वारा टिल्ला बाबा फ़रीद में पाठ और अरदास होती है।"},
+    {"stem":"ਬਾਬਾ ਸ਼ੇਖ਼ ਫ਼ਰੀਦ ਦਾ ਆਗਮਨ ਪੁਰਬ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ?","options":["ਜਗਰਾਉਂ","ਫ਼ਰੀਦਕੋਟ","ਬਠਿੰਡਾ","ਪਟਿਆਲਾ"],"explanation":"ਫ਼ਰੀਦਕੋਟ ਵਿੱਚ ਆਗਮਨ ਪੁਰਬ ਦੇ ਸਮਾਗਮਾਂ ਵਿੱਚ ਗੁਰਦੁਆਰਾ ਟਿੱਲਾ ਬਾਬਾ ਫ਼ਰੀਦ ਵਿਖੇ ਪਾਠ ਤੇ ਅਰਦਾਸ ਹੁੰਦੇ ਹਨ।"}),
+  // https://sangrur.nic.in/fairs-and-festivals/
+  G("PGK-001-GAP-134","regionalFairs","Hard",1,
+    {"stem":"Where in Sangrur district is the fair commemorating the martyrdom of Bhai Mani Singh held?","options":["Sunam","Longowal","Dhuri","Bhawanigarh"],"explanation":"The three-day gathering takes place at Gurdwara Bhai Mani Singh in Longowal."},
+    {"stem":"संगरूर ज़िले में भाई मनी सिंह जी की शहादत की याद में मेला कहाँ लगता है?","options":["सुनाम","लौंगोवाल","धूरी","भवानीगढ़"],"explanation":"लौंगोवाल के गुरुद्वारा भाई मनी सिंह में तीन दिन का शहीदी मेला लगता है।"},
+    {"stem":"ਸੰਗਰੂਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਭਾਈ ਮਨੀ ਸਿੰਘ ਜੀ ਦੀ ਸ਼ਹੀਦੀ ਦੀ ਯਾਦ ਵਿੱਚ ਮੇਲਾ ਕਿੱਥੇ ਲੱਗਦਾ ਹੈ?","options":["ਸੁਨਾਮ","ਲੌਂਗੋਵਾਲ","ਧੂਰੀ","ਭਵਾਨੀਗੜ੍ਹ"],"explanation":"ਲੌਂਗੋਵਾਲ ਵਿਖੇ ਗੁਰਦੁਆਰਾ ਭਾਈ ਮਨੀ ਸਿੰਘ ਵਿੱਚ ਤਿੰਨ ਦਿਨਾਂ ਦਾ ਸ਼ਹੀਦੀ ਮੇਲਾ ਲੱਗਦਾ ਹੈ।"}),
+  // https://gurdaspur.nic.in/fair-and-festivals/
+  G("PGK-001-GAP-135","regionalFairs","Hard",1,
+    {"stem":"Where in Gurdaspur district is the Shivratri fair at Mahakaleshwar Temple held?","options":["Batala","Kalanaur","Dinanagar","Qadian"],"explanation":"The temple in Kalanaur hosts this annual Shivratri gathering."},
+    {"stem":"गुरदासपुर ज़िले में महाकालेश्वर मंदिर का शिवरात्रि मेला कहाँ लगता है?","options":["बटाला","कलानौर","दीनानगर","कादियाँ"],"explanation":"कलानौर के महाकालेश्वर मंदिर में शिवरात्रि का वार्षिक मेला लगता है।"},
+    {"stem":"ਗੁਰਦਾਸਪੁਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਮਹਾਕਾਲੇਸ਼ਵਰ ਮੰਦਰ ਦਾ ਸ਼ਿਵਰਾਤਰੀ ਮੇਲਾ ਕਿੱਥੇ ਲੱਗਦਾ ਹੈ?","options":["ਬਟਾਲਾ","ਕਲਾਨੌਰ","ਦੀਨਾਨਗਰ","ਕਾਦੀਆਂ"],"explanation":"ਕਲਾਨੌਰ ਦੇ ਮਹਾਕਾਲੇਸ਼ਵਰ ਮੰਦਰ ਵਿੱਚ ਸ਼ਿਵਰਾਤਰੀ ਮੌਕੇ ਸਾਲਾਨਾ ਮੇਲਾ ਲੱਗਦਾ ਹੈ।"}),
+  // https://www.utsav.gov.in/view-event/shaheedi-jormela-sri-chamkaur-sahib
+  G("PGK-001-GAP-136","regionalFairs","Medium",3,
+    {"stem":"Which town hosts the Shaheedi Jor Mela at Gurdwara Sri Katalgarh Sahib?","options":["Fatehgarh Sahib","Anandpur Sahib","Muktsar Sahib","Chamkaur Sahib"],"explanation":"The gathering at Chamkaur Sahib commemorates those who died in the Battle of Chamkaur."},
+    {"stem":"गुरुद्वारा श्री कतलगढ़ साहिब का शहीदी जोड़ मेला किस नगर में लगता है?","options":["श्री फ़तेहगढ़ साहिब","श्री आनंदपुर साहिब","श्री मुक्तसर साहिब","श्री चमकौर साहिब"],"explanation":"यह गुरुद्वारा श्री चमकौर साहिब में है। यहाँ चमकौर की लड़ाई के शहीदों को याद किया जाता है।"},
+    {"stem":"ਗੁਰਦੁਆਰਾ ਸ੍ਰੀ ਕਤਲਗੜ੍ਹ ਸਾਹਿਬ ਵਿਖੇ ਲੱਗਣ ਵਾਲਾ ਸ਼ਹੀਦੀ ਜੋੜ ਮੇਲਾ ਕਿਹੜੇ ਸ਼ਹਿਰ ਨਾਲ ਸਬੰਧਤ ਹੈ?","options":["ਸ੍ਰੀ ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ","ਸ੍ਰੀ ਅਨੰਦਪੁਰ ਸਾਹਿਬ","ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ","ਸ੍ਰੀ ਚਮਕੌਰ ਸਾਹਿਬ"],"explanation":"ਇਹ ਗੁਰਦੁਆਰਾ ਸ੍ਰੀ ਚਮਕੌਰ ਸਾਹਿਬ ਵਿੱਚ ਹੈ। ਇੱਥੇ ਚਮਕੌਰ ਦੀ ਜੰਗ ਦੇ ਸ਼ਹੀਦਾਂ ਨੂੰ ਯਾਦ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।"}),
+  // https://www.utsav.gov.in/view-event/jor-mela-baba-bakala
+  G("PGK-001-GAP-137","regionalFairs","Medium",1,
+    {"stem":"Which town’s Jor Mela recalls Makhan Shah Lubana identifying the ninth Sikh Guru?","options":["Talwandi Sabo","Baba Bakala","Chamkaur Sahib","Jaito"],"explanation":"Makhan Shah Lubana recognised Guru Tegh Bahadur at Baba Bakala."},
+    {"stem":"मक्खन शाह लुबाणा द्वारा नौवें गुरु की पहचान करने की घटना किस स्थान के जोड़ मेले से जुड़ी है?","options":["तलवंडी साबो","बाबा बकाला","श्री चमकौर साहिब","जैतो"],"explanation":"बाबा बकाला में मक्खन शाह लुबाणा ने गुरु तेग बहादुर जी को पहचाना था।"},
+    {"stem":"ਮੱਖਣ ਸ਼ਾਹ ਲੁਬਾਣਾ ਵੱਲੋਂ ਨੌਵੇਂ ਗੁਰੂ ਦੀ ਪਛਾਣ ਕਰਨ ਦੀ ਘਟਨਾ ਕਿਸ ਥਾਂ ਦੇ ਜੋੜ ਮੇਲੇ ਨਾਲ ਜੁੜੀ ਹੈ?","options":["ਤਲਵੰਡੀ ਸਾਬੋ","ਬਾਬਾ ਬਕਾਲਾ","ਸ੍ਰੀ ਚਮਕੌਰ ਸਾਹਿਬ","ਜੈਤੋ"],"explanation":"ਇਹ ਘਟਨਾ ਬਾਬਾ ਬਕਾਲਾ ਨਾਲ ਸਬੰਧਤ ਹੈ। ਇੱਥੇ ਮੱਖਣ ਸ਼ਾਹ ਲੁਬਾਣਾ ਨੇ ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਨੂੰ ਪਛਾਣਿਆ ਸੀ।"}),
+  // https://www.incredibleindia.gov.in/en/festivals-and-events/punjab/vaisakhi-mela-bathinda-april
+  G("PGK-001-GAP-138","regionalFairs","Easy",3,
+    {"stem":"Where in Bathinda district is the Vaisakhi fair at Takht Sri Damdama Sahib held?","options":["Rampura Phul","Maur Mandi","Goniana Mandi","Talwandi Sabo"],"explanation":"The Takht in Talwandi Sabo draws a large gathering for Vaisakhi."},
+    {"stem":"बठिंडा ज़िले में तख़्त श्री दमदमा साहिब का बैसाखी मेला कहाँ लगता है?","options":["रामपुरा फूल","मौड़ मंडी","गोनियाना मंडी","तलवंडी साबो"],"explanation":"तख़्त श्री दमदमा साहिब तलवंडी साबो में है। बैसाखी पर यहाँ बड़ी संख्या में श्रद्धालु आते हैं।"},
+    {"stem":"ਬਠਿੰਡਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਤਖ਼ਤ ਸ੍ਰੀ ਦਮਦਮਾ ਸਾਹਿਬ ਦਾ ਵਿਸਾਖੀ ਮੇਲਾ ਕਿੱਥੇ ਲੱਗਦਾ ਹੈ?","options":["ਰਾਮਪੁਰਾ ਫੂਲ","ਮੌੜ ਮੰਡੀ","ਗੋਨਿਆਣਾ ਮੰਡੀ","ਤਲਵੰਡੀ ਸਾਬੋ"],"explanation":"ਤਖ਼ਤ ਸ੍ਰੀ ਦਮਦਮਾ ਸਾਹਿਬ ਤਲਵੰਡੀ ਸਾਬੋ ਵਿੱਚ ਹੈ। ਵਿਸਾਖੀ ਮੌਕੇ ਇੱਥੇ ਵੱਡਾ ਇਕੱਠ ਹੁੰਦਾ ਹੈ।"}),
+  // https://utsav.gov.in/view-event/bathinda-virasat-mela-1
+  G("PGK-001-GAP-139","regionalFairs","Hard",1,
+    {"stem":"Which city’s heritage fair uses a specially created village called Jaipalgarh?","options":["Patiala","Bathinda","Faridkot","Ludhiana"],"explanation":"Bathinda’s heritage fair recreates traditional village life and folk arts at Jaipalgarh."},
+    {"stem":"जयपालगढ़ गाँव में लगने वाला विरासती मेला किस शहर से जुड़ा है?","options":["पटियाला","बठिंडा","फ़रीदकोट","लुधियाना"],"explanation":"बठिंडा के विरासती मेले के लिए बनाए गए जयपालगढ़ गाँव में पुरानी लोककलाओं और रीति-रिवाजों की झलक मिलती है।"},
+    {"stem":"ਜੈਪਾਲਗੜ੍ਹ ਪਿੰਡ ਵਿੱਚ ਲੱਗਣ ਵਾਲਾ ਵਿਰਾਸਤੀ ਮੇਲਾ ਕਿਸ ਸ਼ਹਿਰ ਨਾਲ ਸਬੰਧਤ ਹੈ?","options":["ਪਟਿਆਲਾ","ਬਠਿੰਡਾ","ਫ਼ਰੀਦਕੋਟ","ਲੁਧਿਆਣਾ"],"explanation":"ਬਠਿੰਡੇ ਦੇ ਵਿਰਾਸਤੀ ਮੇਲੇ ਲਈ ਬਣਾਏ ਜੈਪਾਲਗੜ੍ਹ ਪਿੰਡ ਵਿੱਚ ਪੁਰਾਣੀਆਂ ਲੋਕ ਕਲਾਵਾਂ ਤੇ ਰਸਮਾਂ ਦੀ ਝਲਕ ਵਿਖਾਈ ਜਾਂਦੀ ਹੈ।"}),
+  // https://www.utsav.gov.in/public/view-event/chappar-mela-ludhiana-1
+  G("PGK-001-GAP-140","regionalFairs","Medium",2,
+    {"stem":"In which Punjabi month is the Chhapar fair traditionally held?","options":["Phagun","Kattak","Bhadon","Chet"],"explanation":"The fair in honour of Gugga Pir falls in Bhadon."},
+    {"stem":"छपार का मेला परंपरागत रूप से किस महीने में लगता है?","options":["फागुन","कार्तिक","भादों","चैत"],"explanation":"गुग्गा पीर की याद में छपार का मेला भादों में लगता है।"},
+    {"stem":"ਛਪਾਰ ਦਾ ਮੇਲਾ ਰਵਾਇਤੀ ਤੌਰ ’ਤੇ ਕਿਹੜੇ ਮਹੀਨੇ ਵਿੱਚ ਲੱਗਦਾ ਹੈ?","options":["ਫੱਗਣ","ਕੱਤਕ","ਭਾਦੋਂ","ਚੇਤ"],"explanation":"ਗੁੱਗਾ ਪੀਰ ਦੀ ਯਾਦ ਵਿੱਚ ਲੱਗਣ ਵਾਲਾ ਛਪਾਰ ਦਾ ਮੇਲਾ ਭਾਦੋਂ ਵਿੱਚ ਆਉਂਦਾ ਹੈ।"}),
+  // https://faridkot.dcourts.gov.in/about-department/history/
+  G("PGK-001-GAP-141","regionalFairs","Medium",2,
+    {"stem":"Where is the annual fair held on the tenth of Phagun at Gurdwara Tibbi Sahib in memory of the martyrs of a morcha?","options":["Chamkaur Sahib","Fatehgarh Sahib","Jaito","Muktsar Sahib"],"explanation":"The gathering at Jaito remembers those who died during the Jaito Morcha."},
+    {"stem":"दस फागुन को गुरुद्वारा टिब्बी साहिब में मोर्चे के शहीदों की याद में मेला कहाँ लगता है?","options":["श्री चमकौर साहिब","श्री फ़तेहगढ़ साहिब","जैतो","श्री मुक्तसर साहिब"],"explanation":"जैतो मोर्चे के शहीदों की याद में यहाँ हर साल दस फागुन को शहीदी जोड़ मेला लगता है।"},
+    {"stem":"ਮੋਰਚੇ ਦੇ ਸ਼ਹੀਦਾਂ ਦੀ ਯਾਦ ਵਿੱਚ ਦਸ ਫੱਗਣ ਨੂੰ ਕਿਸ ਕਸਬੇ ਦੇ ਗੁਰਦੁਆਰਾ ਟਿੱਬੀ ਸਾਹਿਬ ਵਿਖੇ ਮੇਲਾ ਲੱਗਦਾ ਹੈ?","options":["ਸ੍ਰੀ ਚਮਕੌਰ ਸਾਹਿਬ","ਸ੍ਰੀ ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ","ਜੈਤੋ","ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ"],"explanation":"ਜੈਤੋ ਦੇ ਮੋਰਚੇ ਦੇ ਸ਼ਹੀਦਾਂ ਦੀ ਯਾਦ ਵਿੱਚ ਹਰ ਸਾਲ ਦਸ ਫੱਗਣ ਨੂੰ ਇੱਥੇ ਸ਼ਹੀਦੀ ਜੋੜ ਮੇਲਾ ਲੱਗਦਾ ਹੈ।"}),
+  // https://adaamritsar.gov.in/sites/default/files/documents/FGS_report.pdf#page=111
+  G("PGK-001-GAP-142","regionalFairs","Hard",3,
+    {"stem":"Which Sufi saint is commemorated at the Urs of Rauza Sharif in Sirhind?","options":["Sheikh Farid","Shah Hussain","Bulleh Shah","Sheikh Ahmad Sirhindi"],"explanation":"Rauza Sharif is the shrine of Sheikh Ahmad Sirhindi, also known as Mujaddid Alf Sani."},
+    {"stem":"सरहिंद के रोज़ा शरीफ़ में किस सूफ़ी संत की याद में उर्स मनाया जाता है?","options":["शेख़ फ़रीद","शाह हुसैन","बुल्ले शाह","शेख़ अहमद सरहिंदी"],"explanation":"रोज़ा शरीफ़ शेख़ अहमद सरहिंदी की दरगाह है। उन्हें मुजद्दिद अल्फ़ सानी भी कहते हैं।"},
+    {"stem":"ਸਰਹਿੰਦ ਦੇ ਰੌਜ਼ਾ ਸ਼ਰੀਫ਼ ਵਿਖੇ ਕਿਸ ਸੂਫ਼ੀ ਸੰਤ ਦੀ ਯਾਦ ਵਿੱਚ ਉਰਸ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ?","options":["ਸ਼ੇਖ਼ ਫ਼ਰੀਦ","ਸ਼ਾਹ ਹੁਸੈਨ","ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ","ਸ਼ੇਖ਼ ਅਹਿਮਦ ਸਰਹਿੰਦੀ"],"explanation":"ਰੌਜ਼ਾ ਸ਼ਰੀਫ਼ ਸ਼ੇਖ਼ ਅਹਿਮਦ ਸਰਹਿੰਦੀ ਦੀ ਦਰਗਾਹ ਹੈ। ਉਨ੍ਹਾਂ ਨੂੰ ਮੁਜੱਦਦ ਅਲਫ਼ ਸਾਨੀ ਵੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।"}),
+  // https://www.incredibleindia.gov.in/en/festivals-and-events/punjab/harivallabh-sangeet-sammelan-jalandhar
+  G("PGK-001-GAP-143","regionalFairs","Medium",0,
+    {"stem":"What is the main aim of the Harivallabh Sangeet Sammelan in Jalandhar?","options":["Promoting classical music","Holding folk theatre contests","Selecting kavishari groups","Training folk dancers"],"explanation":"The gathering at Devi Talab promotes Indian classical music."},
+    {"stem":"जालंधर के हरिवल्लभ संगीत सम्मेलन का मुख्य उद्देश्य क्या है?","options":["शास्त्रीय संगीत को बढ़ावा देना","लोकनाट्य प्रतियोगिताएँ कराना","कवीशरी के जत्थे चुनना","लोकनृत्य का प्रशिक्षण देना"],"explanation":"देवी तालाब में होने वाला यह सम्मेलन भारतीय शास्त्रीय संगीत के प्रचार के लिए प्रसिद्ध है।"},
+    {"stem":"ਜਲੰਧਰ ਦੇ ਹਰਬੱਲਭ ਸੰਗੀਤ ਸੰਮੇਲਨ ਦਾ ਮੁੱਖ ਉਦੇਸ਼ ਕੀ ਹੈ?","options":["ਸ਼ਾਸਤਰੀ ਸੰਗੀਤ ਨੂੰ ਉਤਸ਼ਾਹ ਦੇਣਾ","ਲੋਕ ਨਾਟਕਾਂ ਦੇ ਮੁਕਾਬਲੇ ਕਰਵਾਉਣਾ","ਕਵੀਸ਼ਰੀ ਦੇ ਜਥਿਆਂ ਦੀ ਚੋਣ ਕਰਨੀ","ਲੋਕ ਨਾਚਾਂ ਦੀ ਸਿਖਲਾਈ ਦੇਣੀ"],"explanation":"ਦੇਵੀ ਤਲਾਬ ਵਿਖੇ ਹੋਣ ਵਾਲਾ ਇਹ ਸੰਮੇਲਨ ਭਾਰਤੀ ਸ਼ਾਸਤਰੀ ਸੰਗੀਤ ਦੇ ਪ੍ਰਚਾਰ ਲਈ ਪ੍ਰਸਿੱਧ ਹੈ।"}),
+  // https://newsonair.gov.in/punjabs-kila-raipur-rural-olympics-begins-in-ludhiana/
+  G("PGK-001-GAP-144","regionalFairs","Medium",2,
+    {"stem":"Which race featured at the 2026 Kila Raipur Rural Olympics?","options":["Camel cart race","Boat race","Bullock cart race","Horse carriage race"],"explanation":"The 2026 programme included bullock cart races alongside hockey, kabaddi and athletics."},
+    {"stem":"किला रायपुर के ग्रामीण ओलंपिक में वर्ष 2026 में कौन-सी दौड़ हुई?","options":["ऊँटगाड़ियों की","नावों की","बैलगाड़ियों की","ताँगों की"],"explanation":"वर्ष 2026 के खेल मेले में बैलगाड़ी दौड़ के साथ हॉकी, कबड्डी और एथलेटिक्स भी शामिल थे।"},
+    {"stem":"ਕਿਲ੍ਹਾ ਰਾਏਪੁਰ ਦੀਆਂ ਪੇਂਡੂ ਓਲੰਪਿਕ ਖੇਡਾਂ ਵਿੱਚ ਸਾਲ 2026 ਦੌਰਾਨ ਕਿਹੜੀਆਂ ਦੌੜਾਂ ਕਰਵਾਈਆਂ ਗਈਆਂ?","options":["ਊਠ ਗੱਡੀਆਂ ਦੀਆਂ","ਕਿਸ਼ਤੀਆਂ ਦੀਆਂ","ਬਲਦ ਗੱਡੀਆਂ ਦੀਆਂ","ਟਾਂਗਿਆਂ ਦੀਆਂ"],"explanation":"ਸਾਲ 2026 ਦੇ ਖੇਡ ਮੇਲੇ ਵਿੱਚ ਬਲਦ ਗੱਡੀਆਂ ਦੀਆਂ ਦੌੜਾਂ ਦੇ ਨਾਲ ਹਾਕੀ, ਕਬੱਡੀ ਤੇ ਅਥਲੈਟਿਕਸ ਦੇ ਮੁਕਾਬਲੇ ਵੀ ਹੋਏ।"}),
+  // https://www.utsav.gov.in/public/view-event/patiala-heritage-craft-festival
+  G("PGK-001-GAP-145","regionalFairs","Hard",0,
+    {"stem":"Which fair served as the model for the craft fair at the Patiala Heritage Festival?","options":["Surajkund Crafts Mela","Pushkar Fair","Sonepur Fair","Nauchandi Fair"],"explanation":"The Patiala craft fair was planned along the lines of the Surajkund Crafts Mela."},
+    {"stem":"पटियाला विरासत उत्सव के शिल्प मेले की रूपरेखा किस प्रसिद्ध मेले पर आधारित है?","options":["सूरजकुंड शिल्प मेला","पुष्कर मेला","सोनपुर मेला","नौचंदी मेला"],"explanation":"पटियाला का शिल्प मेला सूरजकुंड के शिल्प मेले की तर्ज़ पर बनाया गया।"},
+    {"stem":"ਪਟਿਆਲਾ ਵਿਰਾਸਤੀ ਮੇਲੇ ਦੇ ਸ਼ਿਲਪ ਮੇਲੇ ਦੀ ਰੂਪ-ਰੇਖਾ ਕਿਸ ਪ੍ਰਸਿੱਧ ਮੇਲੇ ਤੋਂ ਲਈ ਗਈ ਹੈ?","options":["ਸੂਰਜਕੁੰਡ ਸ਼ਿਲਪ ਮੇਲਾ","ਪੁਸ਼ਕਰ ਮੇਲਾ","ਸੋਨਪੁਰ ਮੇਲਾ","ਨੌਚੰਦੀ ਮੇਲਾ"],"explanation":"ਪਟਿਆਲੇ ਦੇ ਸ਼ਿਲਪ ਮੇਲੇ ਨੂੰ ਸੂਰਜਕੁੰਡ ਦੇ ਸ਼ਿਲਪ ਮੇਲੇ ਦੀ ਤਰਜ਼ ’ਤੇ ਉਲੀਕਿਆ ਗਿਆ।"}),
+  // https://www.utsav.gov.in/public/view-event/kisan-mela
+  G("PGK-001-GAP-146","regionalFairs","Hard",3,
+    {"stem":"When did Punjab Agricultural University begin organising Kisan Melas?","options":["1962","1972","1977","1967"],"explanation":"The university started these fairs in Ludhiana in 1967 to demonstrate agricultural practices in the field."},
+    {"stem":"पंजाब कृषि विश्वविद्यालय ने किसान मेलों की शुरुआत किस वर्ष की?","options":["1962","1972","1977","1967"],"explanation":"लुधियाना में विश्वविद्यालय ने 1967 में किसान मेले शुरू किए। इनमें खेतों में नई तकनीकों का प्रदर्शन होता है।"},
+    {"stem":"ਪੰਜਾਬ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ ਨੇ ਕਿਸਾਨ ਮੇਲੇ ਲਾਉਣ ਦੀ ਸ਼ੁਰੂਆਤ ਕਿਹੜੇ ਸਾਲ ਕੀਤੀ?","options":["1962","1972","1977","1967"],"explanation":"ਲੁਧਿਆਣਾ ਵਿਖੇ ਯੂਨੀਵਰਸਿਟੀ ਨੇ 1967 ਵਿੱਚ ਕਿਸਾਨ ਮੇਲਿਆਂ ਦੀ ਸ਼ੁਰੂਆਤ ਕੀਤੀ। ਇਨ੍ਹਾਂ ਵਿੱਚ ਖੇਤੀ ਦੇ ਨਵੇਂ ਤਰੀਕੇ ਖੇਤਾਂ ਵਿੱਚ ਵਿਖਾਏ ਜਾਂਦੇ ਹਨ।"}),
+  // https://www.utsav.gov.in/public/view-event/kisan-mela
+  G("PGK-001-GAP-147","regionalFairs","Medium",2,
+    {"stem":"In which months does Punjab Agricultural University usually hold its two main Kisan Melas in Ludhiana?","options":["January and July","April and October","March and September","June and December"],"explanation":"The March and September fairs combine field demonstrations with agricultural exhibitions."},
+    {"stem":"लुधियाना में पंजाब कृषि विश्वविद्यालय के दो प्रमुख किसान मेले सामान्यतः किन महीनों में लगते हैं?","options":["जनवरी और जुलाई","अप्रैल और अक्टूबर","मार्च और सितंबर","जून और दिसंबर"],"explanation":"लुधियाना में ये मेले आम तौर पर मार्च और सितंबर में लगते हैं। इनमें कृषि उपकरणों की प्रदर्शनी भी होती है।"},
+    {"stem":"ਲੁਧਿਆਣਾ ਵਿੱਚ ਪੰਜਾਬ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ ਦੇ ਦੋ ਮੁੱਖ ਕਿਸਾਨ ਮੇਲੇ ਆਮ ਤੌਰ ’ਤੇ ਕਿਹੜੇ ਮਹੀਨਿਆਂ ਵਿੱਚ ਲੱਗਦੇ ਹਨ?","options":["ਜਨਵਰੀ ਤੇ ਜੁਲਾਈ","ਅਪਰੈਲ ਤੇ ਅਕਤੂਬਰ","ਮਾਰਚ ਤੇ ਸਤੰਬਰ","ਜੂਨ ਤੇ ਦਸੰਬਰ"],"explanation":"ਲੁਧਿਆਣਾ ਦੇ ਕਿਸਾਨ ਮੇਲੇ ਆਮ ਤੌਰ ’ਤੇ ਮਾਰਚ ਤੇ ਸਤੰਬਰ ਵਿੱਚ ਲੱਗਦੇ ਹਨ। ਇੱਥੇ ਖੇਤੀ ਮਸ਼ੀਨਰੀ ਦੀ ਪ੍ਰਦਰਸ਼ਨੀ ਵੀ ਲਾਈ ਜਾਂਦੀ ਹੈ।"}),
+  // https://censusindia.gov.in/nada/index.php/catalog/990/download/2974/DH_2011_0306_PART_A_DCHB_FATEHGARH_SAHIB.pdf#page=103
+  G("PGK-001-GAP-148","regionalFairs","Medium",1,
+    {"stem":"What is the annual gathering on the death anniversary of the Sufi saint at Rauza Sharif in Sirhind called?","options":["Agman Purab","Urs","Jor Mela","Nagar Kirtan"],"explanation":"An Urs marks the death anniversary of a Sufi saint at the shrine."},
+    {"stem":"सरहिंद के रोज़ा शरीफ़ में सूफ़ी संत की बरसी पर लगने वाला वार्षिक मेला क्या कहलाता है?","options":["आगमन पर्व","उर्स","जोड़ मेला","नगर कीर्तन"],"explanation":"सूफ़ी संत की बरसी पर दरगाह में होने वाले सालाना आयोजन को उर्स कहते हैं।"},
+    {"stem":"ਸਰਹਿੰਦ ਦੇ ਰੌਜ਼ਾ ਸ਼ਰੀਫ਼ ਵਿਖੇ ਸੂਫ਼ੀ ਸੰਤ ਦੀ ਬਰਸੀ ਮੌਕੇ ਲੱਗਣ ਵਾਲੇ ਸਾਲਾਨਾ ਮੇਲੇ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?","options":["ਆਗਮਨ ਪੁਰਬ","ਉਰਸ","ਜੋੜ ਮੇਲਾ","ਨਗਰ ਕੀਰਤਨ"],"explanation":"ਸੂਫ਼ੀ ਸੰਤ ਦੀ ਬਰਸੀ ਮੌਕੇ ਦਰਗਾਹ ਉੱਤੇ ਹੋਣ ਵਾਲਾ ਸਾਲਾਨਾ ਇਕੱਠ ਉਰਸ ਅਖਵਾਉਂਦਾ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A9%B1%E0%A8%A5
+  G("PGK-001-GAP-149","socialCustoms","Easy",3,
+    {"stem":"What is the traditional Punjabi term for a village meeting place where people gather to talk in their leisure time?","options":["Trinjan","Milni","Pangat","Satth"],"explanation":"The satth is a common space where villagers share news and discuss local matters."},
+    {"stem":"पंजाब के गाँव में उस साझा जगह को क्या कहते हैं जहाँ लोग खाली समय में बैठकर बातचीत करते हैं?","options":["त्रिंजण","मिलनी","पंगत","सत्थ"],"explanation":"गाँव की सत्थ पर लोग मिलकर सुख-दुख और गाँव की बातें साझा करते हैं।"},
+    {"stem":"ਪਿੰਡ ਦੀ ਉਸ ਸਾਂਝੀ ਥਾਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ ਜਿੱਥੇ ਲੋਕ ਵਿਹਲੇ ਵੇਲੇ ਬੈਠ ਕੇ ਗੱਲਾਂ ਕਰਦੇ ਹਨ?","options":["ਤ੍ਰਿੰਞਣ","ਮਿਲਣੀ","ਪੰਗਤ","ਸੱਥ"],"explanation":"ਪਿੰਡ ਦੀ ਸੱਥ ਵਿੱਚ ਲੋਕ ਮਿਲ ਬੈਠ ਕੇ ਸੁੱਖ-ਦੁੱਖ ਤੇ ਪਿੰਡ ਦੀਆਂ ਗੱਲਾਂ ਸਾਂਝੀਆਂ ਕਰਦੇ ਹਨ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%A4%E0%A9%8D%E0%A8%B0%E0%A8%BF%E0%A9%B0%E0%A8%9E%E0%A8%A3
+  G("PGK-001-GAP-150","socialCustoms","Easy",2,
+    {"stem":"What is a gathering of women and girls who spin yarn together called in Punjabi?","options":["Satth","Pangat","Trinjan","Janj"],"explanation":"At a trinjan, women sat together and spun yarn on their spinning wheels."},
+    {"stem":"चरखे पर सूत कातने के लिए जुटी महिलाओं और लड़कियों की टोली को पंजाबी में क्या कहते हैं?","options":["सत्थ","पंगत","त्रिंजण","जंज"],"explanation":"त्रिंजण में महिलाएँ साथ बैठकर चरखे पर सूत कातती थीं।"},
+    {"stem":"ਰਲ ਕੇ ਚਰਖਾ ਕੱਤਣ ਬੈਠੀਆਂ ਕੁੜੀਆਂ ਤੇ ਔਰਤਾਂ ਦੇ ਇਕੱਠ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?","options":["ਸੱਥ","ਪੰਗਤ","ਤ੍ਰਿੰਞਣ","ਜੰਞ"],"explanation":"ਤ੍ਰਿੰਞਣ ਵਿੱਚ ਔਰਤਾਂ ਰਲ ਕੇ ਚਰਖੇ ਕੱਤਦੀਆਂ ਸਨ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A9%B0%E0%A8%A7%E0%A8%BE%E0%A8%B0%E0%A8%BE
+  G("PGK-001-GAP-151","socialCustoms","Medium",0,
+    {"stem":"What is the Punjabi term for a customary gift of clothes and sweets sent to a married daughter by her parents?","options":["Sandhara","Chhuchhak","Vari","Nanki chhakk"],"explanation":"A sandhara may contain clothing, jewellery or sweets. It can also come from the in-laws."},
+    {"stem":"मायके से विवाहित बेटी को कपड़े और मिठाई आदि की सौगात भेजने के लिए कौन-सा पंजाबी शब्द प्रचलित है?","options":["संधारा","छूछक","वरी","नानकी छक्क"],"explanation":"कपड़े, गहने या मिठाई की ऐसी सौगात को संधारा कहते हैं। यह ससुराल से भी आ सकती है।"},
+    {"stem":"ਪੇਕਿਆਂ ਵੱਲੋਂ ਵਿਆਹੀ ਧੀ ਨੂੰ ਭੇਜੀ ਕੱਪੜਿਆਂ ਤੇ ਮਠਿਆਈ ਦੀ ਸੁਗਾਤ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?","options":["ਸੰਧਾਰਾ","ਛੂਛਕ","ਵਰੀ","ਨਾਨਕੀ ਛੱਕ"],"explanation":"ਕੱਪੜੇ, ਗਹਿਣੇ ਜਾਂ ਮਠਿਆਈ ਦੀ ਅਜਿਹੀ ਸੁਗਾਤ ਨੂੰ ਸੰਧਾਰਾ ਕਹਿੰਦੇ ਹਨ। ਇਹ ਸਹੁਰਿਆਂ ਵੱਲੋਂ ਵੀ ਆ ਸਕਦਾ ਹੈ।"}),
+  // https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%B2%E0%A8%BE%E0%A8%97
+  G("PGK-001-GAP-152","socialCustoms","Hard",0,
+    {"stem":"In traditional Punjabi society, what was the customary payment for services at family ceremonies called?","options":["Laag","Bhaji","Niunda","Sandhara"],"explanation":"Laag was compensation for services rendered on occasions of celebration or mourning."},
+    {"stem":"पुराने पंजाबी समाज में पारिवारिक समारोहों में काम करने वालों का पारंपरिक मेहनताना क्या कहलाता था?","options":["लाग","भाजी","निउंदा","संधारा"],"explanation":"सुख-दुख के अवसरों पर किए काम के बदले लागी को मिलने वाले पारिश्रमिक को लाग कहते थे।"},
+    {"stem":"ਪੁਰਾਣੇ ਪੰਜਾਬੀ ਸਮਾਜ ਵਿੱਚ ਖ਼ੁਸ਼ੀ ਜਾਂ ਗ਼ਮੀ ਦੇ ਮੌਕੇ ਕੰਮ ਕਰਨ ਵਾਲਿਆਂ ਨੂੰ ਮਿਲਦਾ ਰਵਾਇਤੀ ਮਿਹਨਤਾਨਾ ਕੀ ਅਖਵਾਉਂਦਾ ਸੀ?","options":["ਲਾਗ","ਭਾਜੀ","ਨਿਉਂਦਾ","ਸੰਧਾਰਾ"],"explanation":"ਪਰਿਵਾਰਕ ਸਮਾਗਮ ਵਿੱਚ ਕੀਤੇ ਕੰਮ ਦੇ ਇਵਜ਼ ਵਿੱਚ ਲਾਗੀ ਨੂੰ ਦਿੱਤਾ ਮਿਹਨਤਾਨਾ ਲਾਗ ਅਖਵਾਉਂਦਾ ਸੀ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%A8%E0%A8%BF%E0%A8%89%E0%A8%82%E0%A8%A6%E0%A8%BE
+  G("PGK-001-GAP-153","socialCustoms","Medium",3,
+    {"stem":"What is the Punjabi term for a reciprocal monetary contribution from relatives at a wedding?","options":["Laag","Bhaji","Vari","Niunda"],"explanation":"Niunda is money contributed with the custom of returning the gesture at a future family celebration."},
+    {"stem":"विवाह में रिश्तेदारों की ओर से आपसी लेन-देन के रूप में दी गई आर्थिक सहायता क्या कहलाती है?","options":["लाग","भाजी","वरी","निउंदा"],"explanation":"निउंदा वह राशि है जो रिश्तेदार देते हैं और उनके घर खुशी के अवसर पर लौटाई जाती है।"},
+    {"stem":"ਵਿਆਹ ਵੇਲੇ ਅੰਗਾਂ-ਸਾਕਾਂ ਵੱਲੋਂ ਲੈਣ-ਦੇਣ ਦੇ ਰੂਪ ਵਿੱਚ ਦਿੱਤੀ ਮਾਲੀ ਸਹਾਇਤਾ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?","options":["ਲਾਗ","ਭਾਜੀ","ਵਰੀ","ਨਿਉਂਦਾ"],"explanation":"ਨਿਉਂਦਾ ਰਿਸ਼ਤੇਦਾਰਾਂ ਵੱਲੋਂ ਦਿੱਤੀ ਉਹ ਰਕਮ ਹੈ ਜੋ ਉਨ੍ਹਾਂ ਦੇ ਘਰ ਖ਼ੁਸ਼ੀ ਦੇ ਮੌਕੇ ਮੋੜੀ ਜਾਂਦੀ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%AD%E0%A8%BE%E0%A8%9C%E0%A9%80
+  G("PGK-001-GAP-154","socialCustoms","Medium",2,
+    {"stem":"What is the Punjabi term for sweets distributed among community households on a wedding occasion?","options":["Laag","Niunda","Bhaji","Nanki chhakk"],"explanation":"In the context of a wedding, bhaji refers to the sweets shared with the community."},
+    {"stem":"विवाह के अवसर पर बिरादरी में बाँटी जाने वाली मिठाई को पंजाबी में क्या कहते हैं?","options":["लाग","निउंदा","भाजी","नानकी छक्क"],"explanation":"विवाह के संदर्भ में भाजी का अर्थ घरों में बाँटी जाने वाली मिठाई है।"},
+    {"stem":"ਵਿਆਹ ਮੌਕੇ ਭਾਈਚਾਰੇ ਵਿੱਚ ਵੰਡੀ ਜਾਣ ਵਾਲੀ ਮਠਿਆਈ ਨੂੰ ਪੰਜਾਬੀ ਵਿੱਚ ਕੀ ਕਹਿੰਦੇ ਹਨ?","options":["ਲਾਗ","ਨਿਉਂਦਾ","ਭਾਜੀ","ਨਾਨਕੀ ਛੱਕ"],"explanation":"ਵਿਆਹ ਦੀਆਂ ਰਸਮਾਂ ਦੇ ਸੰਦਰਭ ਵਿੱਚ ਭਾਜੀ ਦਾ ਅਰਥ ਘਰਾਂ ਵਿੱਚ ਵੰਡੀ ਜਾਣ ਵਾਲੀ ਮਠਿਆਈ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%B2%E0%A9%B0%E0%A8%97%E0%A8%B0
+  G("PGK-001-GAP-155","socialCustoms","Easy",1,
+    {"stem":"What is the term for a row of people seated together to share langar?","options":["Sangat","Pangat","Satth","Trinjan"],"explanation":"In a pangat, people sit together for a common meal regardless of social standing."},
+    {"stem":"लंगर छकने के लिए पंक्ति में बैठे लोगों को क्या कहते हैं?","options":["संगत","पंगत","सत्थ","त्रिंजण"],"explanation":"पंगत में सभी लोग बिना भेदभाव के साथ बैठकर लंगर छकते हैं।"},
+    {"stem":"ਲੰਗਰ ਛਕਣ ਲਈ ਕਤਾਰ ਵਿੱਚ ਬੈਠੇ ਲੋਕਾਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?","options":["ਸੰਗਤ","ਪੰਗਤ","ਸੱਥ","ਤ੍ਰਿੰਞਣ"],"explanation":"ਪੰਗਤ ਵਿੱਚ ਸਾਰੇ ਬਿਨਾਂ ਕਿਸੇ ਭੇਦਭਾਵ ਦੇ ਇਕੱਠੇ ਬੈਠ ਕੇ ਲੰਗਰ ਛਕਦੇ ਹਨ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%B2%E0%A9%B0%E0%A8%97%E0%A8%B0
+  G("PGK-001-GAP-156","socialCustoms","Medium",2,
+    {"stem":"Which Guru particularly promoted the practice known as Pehle pangat, pachhe sangat?","options":["Guru Ram Das","Guru Arjan","Guru Amar Das","Guru Hargobind"],"explanation":"Under Guru Amar Das, visitors first shared a meal in the pangat before meeting the Guru."},
+    {"stem":"‘पहले पंगत, पीछे संगत’ की परंपरा को किस गुरु ने विशेष रूप से बढ़ावा दिया?","options":["गुरु राम दास जी","गुरु अर्जन देव जी","गुरु अमर दास जी","गुरु हरगोबिंद साहिब जी"],"explanation":"गुरु अमर दास जी के समय दर्शन के लिए आने वाले लोग पहले पंगत में बैठकर लंगर छकते थे।"},
+    {"stem":"‘ਪਹਿਲੇ ਪੰਗਤਿ ਪਾਛੇ ਸੰਗਤਿ’ ਦੀ ਰੀਤ ਨੂੰ ਕਿਸ ਗੁਰੂ ਸਾਹਿਬ ਨੇ ਵਿਸ਼ੇਸ਼ ਤੌਰ ’ਤੇ ਪ੍ਰਚਲਿਤ ਕੀਤਾ?","options":["ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ","ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ","ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ","ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ"],"explanation":"ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਦੇ ਸਮੇਂ ਦਰਸ਼ਨਾਂ ਲਈ ਆਉਣ ਵਾਲਾ ਹਰ ਵਿਅਕਤੀ ਪਹਿਲਾਂ ਪੰਗਤ ਵਿੱਚ ਬੈਠ ਕੇ ਲੰਗਰ ਛਕਦਾ ਸੀ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%B2%E0%A9%B0%E0%A8%97%E0%A8%B0
+  G("PGK-001-GAP-157","socialCustoms","Medium",3,
+    {"stem":"According to Sikh tradition, which Mughal emperor sat in the pangat before meeting Guru Amar Das?","options":["Humayun","Jahangir","Shah Jahan","Akbar"],"explanation":"The account of Akbar eating with other visitors illustrates equality in the pangat."},
+    {"stem":"सिख परंपरा के अनुसार गुरु अमर दास जी के दर्शन से पहले किस मुग़ल बादशाह ने पंगत में बैठकर लंगर छका था?","options":["हुमायूँ","जहाँगीर","शाहजहाँ","अकबर"],"explanation":"कथा के अनुसार अकबर ने भी सबके साथ बैठकर लंगर छका। यह पंगत में समानता का उदाहरण है।"},
+    {"stem":"ਸਿੱਖ ਸਾਖੀ ਅਨੁਸਾਰ ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਦੇ ਦਰਸ਼ਨਾਂ ਤੋਂ ਪਹਿਲਾਂ ਕਿਸ ਮੁਗ਼ਲ ਬਾਦਸ਼ਾਹ ਨੇ ਪੰਗਤ ਵਿੱਚ ਬੈਠ ਕੇ ਲੰਗਰ ਛਕਿਆ ਸੀ?","options":["ਹੁਮਾਯੂੰ","ਜਹਾਂਗੀਰ","ਸ਼ਾਹ ਜਹਾਨ","ਅਕਬਰ"],"explanation":"ਸਾਖੀ ਅਨੁਸਾਰ ਅਕਬਰ ਨੇ ਵੀ ਹੋਰ ਲੋਕਾਂ ਨਾਲ ਬੈਠ ਕੇ ਲੰਗਰ ਛਕਿਆ। ਇਹ ਪੰਗਤ ਵਿੱਚ ਬਰਾਬਰੀ ਦੀ ਮਿਸਾਲ ਹੈ।"}),
+  // https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%A4%E0%A9%B0%E0%A8%A6%E0%A9%82%E0%A8%B0
+  G("PGK-001-GAP-158","socialCustoms","Easy",3,
+    {"stem":"How were rotis baked in a shared village tandoor in Punjab?","options":["Placed directly on embers","Cooked on an iron griddle","Steamed in a clay pot","Pressed against the hot inner wall"],"explanation":"The oven was heated from within and the flattened dough pressed against its inner wall."},
+    {"stem":"पंजाब के गाँवों में साझा तंदूर पर रोटियाँ कैसे पकाई जाती थीं?","options":["सीधे अंगारों पर रखकर","लोहे के तवे पर डालकर","मिट्टी के बर्तन में भाप से","तंदूर की भीतरी दीवार पर चिपकाकर"],"explanation":"तंदूर गरम करने के बाद रोटियाँ उसकी भीतरी दीवार पर लगाई जाती थीं।"},
+    {"stem":"ਪੰਜਾਬ ਦੇ ਪਿੰਡਾਂ ਵਿੱਚ ਸਾਂਝੇ ਤੰਦੂਰ ’ਤੇ ਰੋਟੀਆਂ ਕਿਵੇਂ ਪਕਾਈਆਂ ਜਾਂਦੀਆਂ ਸਨ?","options":["ਅੰਗਾਰਿਆਂ ਉੱਤੇ ਸਿੱਧੀਆਂ ਰੱਖ ਕੇ","ਲੋਹੇ ਦੇ ਤਵੇ ਉੱਤੇ ਪਾ ਕੇ","ਮਿੱਟੀ ਦੇ ਭਾਂਡੇ ਵਿੱਚ ਭਾਫ਼ ਨਾਲ","ਤੰਦੂਰ ਦੀ ਅੰਦਰਲੀ ਕੰਧ ਨਾਲ ਲਾ ਕੇ"],"explanation":"ਤੰਦੂਰ ਨੂੰ ਅੰਦਰੋਂ ਗਰਮ ਕਰ ਕੇ ਰੋਟੀਆਂ ਉਸ ਦੀ ਅੰਦਰਲੀ ਕੰਧ ਨਾਲ ਲਾਈਆਂ ਜਾਂਦੀਆਂ ਸਨ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%97%E0%A8%BF%E0%A9%B1%E0%A8%A7%E0%A8%BE
+  G("PGK-001-GAP-159","customsReview","Medium",2,
+    {"stem":"Which terms describe giddha at Teeyan and at weddings, respectively?","options":["Melnan da giddha and sahelian da giddha","Malwai giddha and sahelian da giddha","Sahelian da giddha and melnan da giddha","Melnan da giddha and Malwai giddha"],"explanation":"Sahelian refers to friends celebrating Teeyan. Melnan refers to women gathered for a wedding."},
+    {"stem":"तीयाँ और विवाह के गिद्धे के लिए क्रमशः कौन-से नाम प्रचलित हैं?","options":["मेलणों का गिद्धा और सहेलियों का गिद्धा","मलवई गिद्धा और सहेलियों का गिद्धा","सहेलियों का गिद्धा और मेलणों का गिद्धा","मेलणों का गिद्धा और मलवई गिद्धा"],"explanation":"तीयाँ पर सहेलियाँ मिलकर गिद्धा डालती हैं। विवाह में आई महिलाओं को मेलणें कहते हैं और उनके नृत्य को मेलणों का गिद्धा।"},
+    {"stem":"ਤੀਆਂ ਅਤੇ ਵਿਆਹ ਦੇ ਗਿੱਧੇ ਲਈ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਨਾਂ ਵਰਤੇ ਜਾਂਦੇ ਹਨ?","options":["ਮੇਲਣਾਂ ਦਾ ਗਿੱਧਾ ਤੇ ਸਹੇਲੀਆਂ ਦਾ ਗਿੱਧਾ","ਮਲਵਈ ਗਿੱਧਾ ਤੇ ਸਹੇਲੀਆਂ ਦਾ ਗਿੱਧਾ","ਸਹੇਲੀਆਂ ਦਾ ਗਿੱਧਾ ਤੇ ਮੇਲਣਾਂ ਦਾ ਗਿੱਧਾ","ਮੇਲਣਾਂ ਦਾ ਗਿੱਧਾ ਤੇ ਮਲਵਈ ਗਿੱਧਾ"],"explanation":"ਤੀਆਂ ਵੇਲੇ ਸਹੇਲੀਆਂ ਰਲ ਕੇ ਗਿੱਧਾ ਪਾਉਂਦੀਆਂ ਹਨ। ਵਿਆਹ ’ਤੇ ਆਈਆਂ ਮੇਲਣਾਂ ਦੇ ਗਿੱਧੇ ਨੂੰ ਮੇਲਣਾਂ ਦਾ ਗਿੱਧਾ ਕਹਿੰਦੇ ਹਨ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%AB%E0%A9%81%E0%A8%B2%E0%A8%95%E0%A8%BE%E0%A8%B0%E0%A9%80
+  G("PGK-001-GAP-160","customsReview","Hard",3,
+    {"stem":"How was a subbhar phulkari traditionally used at a wedding?","options":["over the groom’s head as he mounts the mare","over the pitcher at jaggo","on the father-in-law’s shoulder at milni","over the bride’s head during the wedding rounds"],"explanation":"The bride’s maternal family brought the subbhar, worn over her head during the wedding rounds."},
+    {"stem":"विवाह की रस्मों में ‘सुब्भर’ फुलकारी का उपयोग कैसे होता था?","options":["घुड़चढ़ी में दूल्हे के सिर पर","जागो की गागर पर","मिलनी में समधी के कंधे पर","फेरों के समय दुल्हन के सिर पर"],"explanation":"ननिहाल से आई सुब्भर फुलकारी फेरों के समय दुल्हन के सिर पर ओढ़ाई जाती थी।"},
+    {"stem":"ਵਿਆਹ ਦੀਆਂ ਰਸਮਾਂ ਵੇਲੇ ‘ਸੁੱਭਰ’ ਨਾਂ ਦੀ ਫੁਲਕਾਰੀ ਦੀ ਵਰਤੋਂ ਕਿਵੇਂ ਕੀਤੀ ਜਾਂਦੀ ਸੀ?","options":["ਘੋੜੀ ਚੜ੍ਹਨ ਵੇਲੇ ਲਾੜੇ ਦੇ ਸਿਰ ਉੱਤੇ","ਜਾਗੋ ਦੀ ਗਾਗਰ ਉੱਤੇ","ਮਿਲਣੀ ਵੇਲੇ ਕੁੜਮ ਦੇ ਮੋਢੇ ਉੱਤੇ","ਫੇਰਿਆਂ ਵੇਲੇ ਲਾੜੀ ਦੇ ਸਿਰ ਉੱਤੇ"],"explanation":"ਨਾਨਕੇ ਦੋਹਤੀ ਲਈ ਸੁੱਭਰ ਲਿਆਉਂਦੇ ਸਨ। ਫੇਰਿਆਂ ਵੇਲੇ ਇਹ ਫੁਲਕਾਰੀ ਲਾੜੀ ਦੇ ਸਿਰ ਉੱਤੇ ਦਿੱਤੀ ਜਾਂਦੀ ਸੀ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%A4%E0%A8%BF%E0%A8%89%E0%A8%B9%E0%A8%BE%E0%A8%B0
+  G("PGK-001-GAP-161","customsReview","Medium",1,
+    {"stem":"Which practice traditionally marks the start of Navratri?","options":["Tying a gana on the wrist","Sowing barley in a pot of soil","Carrying a pitcher topped with lamps","Beating a winnowing basket at a wedding"],"explanation":"Barley is traditionally sown in a vessel of soil as the Navratri observance begins."},
+    {"stem":"नवरात्र के आरंभ से कौन-सी परंपरा जुड़ी है?","options":["कलाई पर गाना बाँधना","पात्र में मिट्टी डालकर जौ बोना","दीयों वाली गागर उठाना","ददिहाल और ननिहाल वालों का सूप पीटना"],"explanation":"नवरात्र के व्रत शुरू करने से पहले एक पात्र में मिट्टी भरकर जौ बोने की परंपरा है।"},
+    {"stem":"ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ਰਸਮ ਨਰਾਤਿਆਂ ਦੀ ਸ਼ੁਰੂਆਤ ਨਾਲ ਸਬੰਧਤ ਹੈ?","options":["ਗੁੱਟ ਉੱਤੇ ਗਾਨਾ ਬੰਨ੍ਹਣਾ","ਭਾਂਡੇ ਵਿੱਚ ਮਿੱਟੀ ਪਾ ਕੇ ਜੌਂ ਬੀਜਣਾ","ਦੀਵਿਆਂ ਵਾਲੀ ਗਾਗਰ ਚੁੱਕਣਾ","ਦਾਦਕੇ ਤੇ ਨਾਨਕੇ ਮੇਲ ਦਾ ਛੱਜ ਕੁੱਟਣਾ"],"explanation":"ਨਰਾਤਿਆਂ ਦੇ ਵਰਤ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਇੱਕ ਭਾਂਡੇ ਵਿੱਚ ਮਿੱਟੀ ਪਾ ਕੇ ਜੌਂ ਬੀਜਣ ਦੀ ਰੀਤ ਹੈ।"}),
+  // https://new.sgpc.net/gurpurbs/
+  G("PGK-001-GAP-162","customsReview","Medium",1,
+    {"stem":"Which pair of Sikh commemorations is correctly matched?","options":["Vaisakhi — Bandi Chhor Divas, Diwali — founding of the Khalsa","Vaisakhi — founding of the Khalsa, Diwali — Bandi Chhor Divas","Maghi — founding of the Khalsa, Vaisakhi — Bandi Chhor Divas","Diwali — founding of the Khalsa, Maghi — Bandi Chhor Divas"],"explanation":"Vaisakhi marks the founding of the Khalsa. Bandi Chhor Divas is observed on Diwali."},
+    {"stem":"सिख इतिहास से जुड़े पर्वों का कौन-सा मेल सही है?","options":["बैसाखी — बंदी छोड़ दिवस, दीवाली — खालसा साजना दिवस","बैसाखी — खालसा साजना दिवस, दीवाली — बंदी छोड़ दिवस","माघी — खालसा साजना दिवस, बैसाखी — बंदी छोड़ दिवस","दीवाली — खालसा साजना दिवस, माघी — बंदी छोड़ दिवस"],"explanation":"बैसाखी पर खालसा की स्थापना की याद मनाई जाती है। दीवाली के दिन बंदी छोड़ दिवस मनाते हैं।"},
+    {"stem":"ਸਿੱਖ ਇਤਿਹਾਸ ਨਾਲ ਸਬੰਧਤ ਦਿਹਾੜਿਆਂ ਦਾ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਹੈ?","options":["ਵਿਸਾਖੀ — ਬੰਦੀ ਛੋੜ ਦਿਵਸ, ਦੀਵਾਲੀ — ਖ਼ਾਲਸਾ ਸਾਜਨਾ ਦਿਵਸ","ਵਿਸਾਖੀ — ਖ਼ਾਲਸਾ ਸਾਜਨਾ ਦਿਵਸ, ਦੀਵਾਲੀ — ਬੰਦੀ ਛੋੜ ਦਿਵਸ","ਮਾਘੀ — ਖ਼ਾਲਸਾ ਸਾਜਨਾ ਦਿਵਸ, ਵਿਸਾਖੀ — ਬੰਦੀ ਛੋੜ ਦਿਵਸ","ਦੀਵਾਲੀ — ਖ਼ਾਲਸਾ ਸਾਜਨਾ ਦਿਵਸ, ਮਾਘੀ — ਬੰਦੀ ਛੋੜ ਦਿਵਸ"],"explanation":"ਵਿਸਾਖੀ ਨੂੰ ਖ਼ਾਲਸੇ ਦੀ ਸਾਜਨਾ ਦੀ ਯਾਦ ਮਨਾਈ ਜਾਂਦੀ ਹੈ। ਦੀਵਾਲੀ ਵਾਲੇ ਦਿਨ ਬੰਦੀ ਛੋੜ ਦਿਵਸ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ।"}),
+  // https://www.utsav.gov.in/public/view-event/kisan-mela
+  G("PGK-001-GAP-163","customsReview","Medium",3,
+    {"stem":"Which fair combines field demonstrations with an agro-industrial exhibition?","options":["Patiala Craft Fair","Bathinda Heritage Fair","Kila Raipur Sports Festival","Ludhiana Kisan Mela"],"explanation":"Punjab Agricultural University’s Kisan Mela lets farmers see techniques in the field and inspect equipment at the exhibition."},
+    {"stem":"किस मेले में खेतों में फसल प्रदर्शन और कृषि उद्योग की प्रदर्शनी दोनों देखने को मिलते हैं?","options":["पटियाला का शिल्प मेला","बठिंडा का विरासत मेला","किला रायपुर का खेल मेला","लुधियाना का किसान मेला"],"explanation":"पंजाब कृषि विश्वविद्यालय के किसान मेले में खेतों में प्रदर्शन के साथ कृषि उपकरणों की प्रदर्शनी भी लगती है।"},
+    {"stem":"ਕਿਹੜੇ ਮੇਲੇ ਵਿੱਚ ਕਿਸਾਨ ਖੇਤਾਂ ਵਿੱਚ ਖੇਤੀ ਦੇ ਨਵੇਂ ਤਰੀਕੇ ਵੇਖਣ ਦੇ ਨਾਲ ਖੇਤੀ ਸੰਦਾਂ ਦੀ ਪ੍ਰਦਰਸ਼ਨੀ ਵੀ ਵੇਖ ਸਕਦੇ ਹਨ?","options":["ਪਟਿਆਲੇ ਦਾ ਸ਼ਿਲਪ ਮੇਲਾ","ਬਠਿੰਡੇ ਦਾ ਵਿਰਾਸਤੀ ਮੇਲਾ","ਕਿਲ੍ਹਾ ਰਾਏਪੁਰ ਦਾ ਖੇਡ ਮੇਲਾ","ਲੁਧਿਆਣੇ ਦਾ ਕਿਸਾਨ ਮੇਲਾ"],"explanation":"ਪੰਜਾਬ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ ਦਾ ਕਿਸਾਨ ਮੇਲਾ ਕਿਸਾਨਾਂ ਨੂੰ ਖੇਤੀ ਤਕਨੀਕਾਂ ਤੇ ਸੰਦਾਂ ਦੀ ਵਰਤੋਂ ਬਾਰੇ ਜਾਣਕਾਰੀ ਦਿੰਦਾ ਹੈ।"}),
 ]);
 
 export function generatePgkSyllabusGapReviewV1(locale: PgkGapLocaleV1): readonly PgkGapQuestionV1[] {

@@ -1,10 +1,10 @@
 # PGK-001 Syllabus Gap Extension V1
 
-Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 96 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
+Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 163 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
 
-How they are drawn: for a chapter-wide or CP-level request, each slot is filled from the extension pool with probability equal to its share of the pool, and the core selection for a given seed is unchanged. A question-line (QL) selector stays core-only. Gap questions belong to real checkpoints (Adi Granth CP-012, Sufi CP-022, water CP-004, dialects CP-021, movements CP-017, press CP-022, Gurus CP-012, Banda Singh CP-013, treaties CP-016, patronage CP-015, crops CP-008, frontier history CP-017, memorials CP-026, crafts CP-023, wetlands CP-007, energy CP-009, eighteenth-century Sikh history CP-014, literature CP-022, birth and wedding customs CP-023), so CP selectors include them. The legacy `PGK-001-MTF-V1` id is still accepted for generation but is no longer listed.
+How they are drawn: for a chapter-wide or CP-level request, each slot is filled from the extension pool with probability equal to its share of the pool, and the core selection for a given seed is unchanged. A question-line (QL) selector stays core-only. Gap questions belong to real checkpoints (Adi Granth CP-012, Sufi CP-022, water CP-004, dialects CP-021, movements CP-017, press CP-022, Gurus CP-012, Banda Singh CP-013, treaties CP-016, patronage CP-015, crops CP-008, frontier history CP-017, memorials CP-026, crafts CP-023, wetlands CP-007, energy CP-009, eighteenth-century Sikh history CP-014, literature CP-022, life events, social customs and mixed review CP-023, festivals and fairs CP-024), so CP selectors include them. The legacy `PGK-001-MTF-V1` id is still accepted for generation but is no longer listed.
 
-Package: 96 multiple-choice concepts x 3 locales (en, hi, pa) = 288 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
+Package: 163 multiple-choice concepts x 3 locales (en, hi, pa) = 489 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
 
 ## Why
 
@@ -56,6 +56,20 @@ Eight questions on birth and infancy in CP-023. Each entry links to its referenc
 ## GAP-072 through GAP-096
 
 These 25 CP-023 questions cover engagement and preparations (072–079), songs and celebrations (080–083), the groom and wedding party (084–088), the feast and gifts (089–092), Anand Karaj (093–095) and muklawa (096). The comments above each concept link to the relevant dictionary, university encyclopedia or SGPC text. Historical customs describe practices that vary by family and region.
+
+## Customs, fairs and festivals • GAP-064 through GAP-163
+
+The 100-question set has 55 entries in CP-023 and 45 in CP-024. The final 67 entries follow the birth and wedding sections.
+
+| IDs | Subject | Count | Checkpoint |
+| --- | --- | ---: | --- |
+| 097–103 | Mourning and funeral traditions | 7 | CP-023 |
+| 104–128 | Festivals and the traditional calendar | 25 | CP-024 |
+| 129–148 | Fairs and public gatherings | 20 | CP-024 |
+| 149–158 | Social customs | 10 | CP-023 |
+| 159–163 | Mixed review | 5 | CP-023 |
+
+Each entry has a reference above it. Questions distinguish folk traditions from the Sikh Rehat Maryada. The Kila Raipur programme question is specific to 2026.
 
 ## Not covered
 
