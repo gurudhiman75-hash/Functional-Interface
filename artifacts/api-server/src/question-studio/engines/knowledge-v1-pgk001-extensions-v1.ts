@@ -1,3 +1,4 @@
+import { hasPgkExtensionSeed, pgkExtensionKind as kindOf } from "../pgk-extension-identity";
 import {
   generatePgkSyllabusGapReviewV1,
   type PgkGapLocaleV1,
@@ -11,7 +12,7 @@ import { pgk001MatchFollowingPayloadV1 } from "./knowledge-v1-pgk001-match-follo
 
 /**
  * Additive PGK-001 questions that are drawn together with the frozen core inside the single
- * PGK-001 package: 24 match-the-following concepts and 983 syllabus-gap concepts, each in en/hi/pa.
+ * PGK-001 package: 24 match-the-following concepts and 1,023 syllabus-gap concepts, each in en/hi/pa.
  * The frozen 1,092-question core is never modified.
  */
 export type PgkExtensionLanguageV1 = "en" | "hi" | "pa";
@@ -30,13 +31,6 @@ export type PgkExtensionCandidateV1 = Readonly<{
 const PGK_001_REGISTRATION_AUTHORITY = "PGK-001-MULTILINGUAL-26CP-QUESTION-STUDIO-2026-09-26" as const;
 export const PGK_001_EXTENSION_ENABLEMENT_AUTHORITY_V1 =
   "PGK-001-ADDITIVE-EXTENSIONS-V1-ENABLED-2026-12-19" as const;
-
-const kindOf = (questionId: string): PgkExtensionKindV1 | null =>
-  /^PGK-001-MTF-\d{3}-(EN|HI|PA)$/.test(questionId)
-    ? "MTF"
-    : /^PGK-001-GAP-\d{3}-(EN|HI|PA)$/.test(questionId)
-      ? "GAP"
-      : null;
 
 export const isPgkExtensionQuestionId = (questionId: unknown): questionId is string =>
   typeof questionId === "string" && kindOf(questionId) !== null;
@@ -121,7 +115,7 @@ export function pgkExtensionPayload(questionId: string, language: PgkExtensionLa
 /** Replay for native-linked localization: an English extension payload maps to its hi/pa twin by ID. */
 export function replayPgkExtensionQuestion(payload: Record<string, unknown>, language: PgkExtensionLanguageV1) {
   const id = String(payload.questionId ?? "");
-  if (!isPgkExtensionQuestionId(id) || payload.packageId !== "PGK-001" || payload.language !== "en") {
+  if (!hasPgkExtensionSeed(payload)) {
     throw new Error("NATIVE_LOCALIZATION_REGENERATED_IDENTITY_DRIFT");
   }
   const target = id.replace(/-EN$/, `-${language.toUpperCase()}`);

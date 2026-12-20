@@ -1,10 +1,10 @@
 # PGK-001 Syllabus Gap Extension V1
 
-Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 983 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
+Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 1,023 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
 
 How they are drawn: for a chapter-wide or CP-level request, each slot is filled from the extension pool with probability equal to its share of the pool, and the core selection for a given seed is unchanged. A question-line (QL) selector stays core-only. Gap questions belong to real checkpoints (Adi Granth CP-012, Sufi CP-022, water CP-004, dialects CP-021, movements CP-017, press CP-022, Gurus CP-012, Banda Singh CP-013, treaties and Anglo-Sikh wars CP-016, British Punjab CP-017, Partition and post-independence history CP-018, patronage and Sikh Empire CP-015, crops and Green Revolution CP-008, district history CP-002, chief ministers and governors CP-019, frontier history CP-017, memorials CP-026, crafts CP-023, wetlands CP-007, energy CP-009, eighteenth-century Sikh history CP-014, literature CP-022, life events, social customs and mixed review CP-023, festivals and fairs CP-024, ancient history CP-010, medieval history and Bhakti CP-011, Sikh teachings CP-012), so CP selectors include them. The legacy `PGK-001-MTF-V1` id is still accepted for generation but is no longer listed.
 
-Package: 983 multiple-choice concepts x 3 locales (en, hi, pa) = 2,949 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
+Package: 1,023 multiple-choice concepts x 3 locales (en, hi, pa) = 3,069 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
 
 ## Why
 
@@ -284,3 +284,18 @@ The 48 additions bring the chapter to 2,099 concepts per language. Each row has 
 | 964–967 | 003 | [Hoshiarpur district](https://hoshiarpur.nic.in/about-district/), [Pathankot regional setting](https://www.puda.punjab.gov.in/sites/default/files/pathankot_report.pdf#page=10), [Sandal Bar](https://punjabipedia.org/topic.aspx?txt=ਝੁੰਮਰ) |
 | 968–973 | 007 | Ramsar profiles for [Keshopur-Miani](https://rsis.ramsar.org/RISapp/files/RISrep/IN2414RIS_2002_en.pdf) and [Beas Conservation Reserve](https://rsis.ramsar.org/ris/2408) |
 | 974–983 | 022 | [Sahitya Akademi, Punjabi award list](https://sahitya-akademi.gov.in/awards/akademi%20samman_suchi.jsp), genres, authors, works and award chronology |
+
+## GAP-984 through GAP-1023
+
+This set adds 40 questions and brings PGK-001 to 2,139 concepts per language. The GAP identifier uses at least three digits. GAP-999 and GAP-1000 are consecutive, with existing identifiers unchanged.
+
+| IDs | CP | Topic and references |
+| --- | --- | --- |
+| 984–988 | 023 | [Folk songs](https://punjabipedia.org/topic.aspx?txt=ਲੋਕ+ਗੀਤ) including Mahiya, Dhola, Satwara, Sadd and long boliyan |
+| 989–993 | 023 | [Folk instruments](https://punjabipedia.org/topic.aspx?txt=ਲੋਕ+ਸਾਜ਼), construction, playing techniques and Dhadi accompaniment |
+| 994–998 | 008 | [Panjali](https://punjabipedia.org/topic.aspx?txt=ਪੰਜਾਲੀ), [Tangli](https://punjabipedia.org/topic.aspx?txt=ਤੰਗਲੀ), [Punjab Gazetteer, implements](https://dspace.gipe.ac.in/xmlui/bitstream/handle/10973/36641/GIPE-017923.pdf?isAllowed=y&sequence=3#page=175), [traditional tools](https://punjabipedia.org/topic.aspx?txt=ਜਟਕੇ+ਸੰਦ) |
+| 999–1003 | 023 | [Game songs](https://punjabipedia.org/topic.aspx?txt=ਖੇਡ+ਗੀਤ), [Pithu](https://punjabipedia.org/topic.aspx?txt=ਪਿੱਠੂ), [Shtapu](https://punjabipedia.org/topic.aspx?txt=ਸ਼ਟਾਪੂ), [Gulli](https://punjabipedia.org/topic.aspx?txt=ਗੁੱਲੀ) |
+| 1004–1008 | 023 | [Turban styles](https://www.tribuneindia.com/news/amritsar/turbaned-glory-363169/amp), [Patiala salwar](https://en.wikipedia.org/wiki/Patiala_salwar), [Sainchi](https://punjabipedia.org/topic.aspx?txt=ਕਸੀਦਾਕਾਰੀ), [Malwa embroidery](https://doczz.net/doc/3904890/embroidery---board-of-intermediate-education-ap) |
+| 1009–1013 | 023 | [Regional ornaments](https://punjabipedia.org/topic.aspx?txt=ਗਹਿਣੇ) including arsi, hath-phull, tagri and chhabba |
+| 1014–1018 | 022 | [Punjabi poetry and qissas](https://punjabipedia.org/topic.aspx?txt=ਪੰਜਾਬੀ+ਕਵਿਤਾ), [Puran](https://punjabipedia.org/topic.aspx?txt=ਪੂਰਨ), [Hashim](https://punjabipedia.org/topic.aspx?txt=ਹਾਸ਼ਮ) |
+| 1019–1023 | 026 | District portals for [Mansa](https://mansa.nic.in/about-district/), [Faridkot](https://faridkot.nic.in/about-district/), [Fazilka](https://fazilka.nic.in/tourist-place/sadqi-retreat-ceremony/), [Sangrur](https://sangrur.nic.in/tourist-place/banasar-bagh-sangrur/), [Bathinda](https://bathinda.nic.in/tourist-place/chetak-park/) |
