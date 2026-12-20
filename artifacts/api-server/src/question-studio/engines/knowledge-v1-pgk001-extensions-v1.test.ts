@@ -9,14 +9,16 @@ assert.deepEqual(ids, ["PGK-001"], `expected a single PGK-001 package, got ${ids
 
 for (const language of ["en", "hi", "pa"] as const) {
   const candidates = pgkExtensionCandidates(language);
-  assert.equal(candidates.length, 331);
-  assert.equal(new Set(candidates.map(q => q.questionId)).size, 331);
+  assert.equal(candidates.length, 391);
+  assert.equal(new Set(candidates.map(q => q.questionId)).size, 391);
   const cpNumbers = [17,17,17,17,17,22,22,12,12,12,13,16,15,4,4,8,
     17,17,17,26,23,23,23,7,7,7,7,9,9,9,14,14,14,16,17,26,22,22,22,22,
     23,23,23,23,23,23,23,23, ...Array(25).fill(23),
     ...Array(7).fill(23), ...Array(45).fill(24), ...Array(15).fill(23),
     ...Array(6).fill(11), ...Array(8).fill(12),
-    ...Array(52).fill(12), ...Array(8).fill(11), ...Array(70).fill(12)];
+    ...Array(52).fill(12), ...Array(8).fill(11), ...Array(70).fill(12),
+    ...Array(7).fill(12), ...Array(5).fill(13), ...Array(22).fill(12), 13, 13,
+    ...Array(11).fill(12), 13, ...Array(6).fill(12), 13, 13, ...Array(4).fill(22)];
   cpNumbers.forEach((cp, i) => {
     const id = `PGK-001-GAP-${String(24 + i).padStart(3, "0")}-${language.toUpperCase()}`;
     assert.equal(candidates.find(q => q.questionId === id)?.cpId, `PGK-001-CP-${String(cp).padStart(3,"0")}`);

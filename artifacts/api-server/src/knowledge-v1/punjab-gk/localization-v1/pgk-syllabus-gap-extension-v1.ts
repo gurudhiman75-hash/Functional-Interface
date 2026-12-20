@@ -1589,6 +1589,306 @@ export const PGK_001_SYLLABUS_GAP_CONCEPTS_V1: readonly PgkGapConceptV1[] = Obje
     {"stem":"Where did Guru Gobind Singh meet Bahadur Shah after the Battle of Jajau in 1707?","options":["Delhi","Agra","Ajmer","Lahore"],"explanation":"After his victory at Jajau, Bahadur Shah invited Guru Gobind Singh to Agra. They met there in July 1707."},
     {"stem":"1707 में जाजऊ के युद्ध के बाद गुरु गोबिंद सिंह जी की मुलाकात बहादुर शाह से कहाँ हुई थी?","options":["दिल्ली","आगरा","अजमेर","लाहौर"],"explanation":"जाजऊ में जीत के बाद बहादुर शाह ने गुरु जी को आगरा बुलाया। दोनों की मुलाकात जुलाई 1707 में वहीं हुई।"},
     {"stem":"1707 ਵਿੱਚ ਜਾਜਊ ਦੀ ਲੜਾਈ ਤੋਂ ਬਾਅਦ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦੀ ਮੁਲਾਕਾਤ ਬਹਾਦਰ ਸ਼ਾਹ ਨਾਲ ਕਿੱਥੇ ਹੋਈ ਸੀ?","options":["ਦਿੱਲੀ","ਆਗਰਾ","ਅਜਮੇਰ","ਲਾਹੌਰ"],"explanation":"ਜਾਜਊ ਦੀ ਜਿੱਤ ਤੋਂ ਬਾਅਦ ਬਹਾਦਰ ਸ਼ਾਹ ਨੇ ਗੁਰੂ ਜੀ ਨੂੰ ਆਗਰੇ ਸੱਦਿਆ। ਦੋਵਾਂ ਦੀ ਮੁਲਾਕਾਤ ਜੁਲਾਈ 1707 ਵਿੱਚ ਉੱਥੇ ਹੀ ਹੋਈ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/gurudwara-sri-sangraana-sahib-amritsar/
+  G("PGK-001-GAP-308","gurus","Medium",0,
+    {"stem":"Who led the Mughal force against Guru Hargobind at Amritsar?","options":["Mukhlis Khan","Painda Khan","Alif Khan","Wazir Khan"],"explanation":"Mukhlis Khan fell in combat against the Guru at Amritsar."},
+    {"stem":"अमृतसर की लड़ाई में गुरु हरगोबिंद साहिब जी के विरुद्ध मुग़ल सेना की कमान किसने संभाली?","options":["मुखलिस ख़ान","पैंदा ख़ान","अलिफ़ ख़ान","वज़ीर ख़ान"],"explanation":"मुखलिस ख़ान अमृतसर में गुरु जी से लड़ते हुए मारा गया।"},
+    {"stem":"ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਲੜਾਈ ਵਿੱਚ ਗੁਰੂ ਹਰਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ ਵਿਰੁੱਧ ਮੁਗ਼ਲ ਫ਼ੌਜ ਦੀ ਕਮਾਨ ਕਿਸ ਨੇ ਸੰਭਾਲੀ?","options":["ਮੁਖਲਿਸ ਖ਼ਾਨ","ਪੈਂਦੇ ਖ਼ਾਨ","ਅਲਿਫ਼ ਖ਼ਾਨ","ਵਜ਼ੀਰ ਖ਼ਾਨ"],"explanation":"ਮੁਖਲਿਸ ਖ਼ਾਨ ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਗੁਰੂ ਜੀ ਨਾਲ ਲੜਦਿਆਂ ਮਾਰਿਆ ਗਿਆ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-tegh-bahadur-sahib/
+  G("PGK-001-GAP-309","gurus","Medium",2,
+    {"stem":"In which battle against Painda Khan did the young Tegh Bahadur distinguish himself?","options":["Amritsar","Nadaun","Kartarpur","Bhangani"],"explanation":"Sikh tradition recalls his swordsmanship at Kartarpur."},
+    {"stem":"पैंदा ख़ान के विरुद्ध किस लड़ाई में युवा तेग बहादुर जी ने अपनी वीरता दिखाई?","options":["अमृतसर","नादौन","करतारपुर","भंगाणी"],"explanation":"सिख परंपरा में करतारपुर की लड़ाई में उनकी तलवारबाज़ी का ज़िक्र मिलता है।"},
+    {"stem":"ਪੈਂਦੇ ਖ਼ਾਨ ਵਿਰੁੱਧ ਕਿਹੜੀ ਲੜਾਈ ਵਿੱਚ ਤੇਗ ਬਹਾਦਰ ਜੀ ਨੇ ਛੋਟੀ ਉਮਰੇ ਬਹਾਦਰੀ ਦਿਖਾਈ?","options":["ਅੰਮ੍ਰਿਤਸਰ","ਨਦੌਣ","ਕਰਤਾਰਪੁਰ","ਭੰਗਾਣੀ"],"explanation":"ਸਿੱਖ ਪਰੰਪਰਾ ਵਿੱਚ ਕਰਤਾਰਪੁਰ ਦੀ ਲੜਾਈ ਵੇਲੇ ਉਨ੍ਹਾਂ ਦੀ ਤਲਵਾਰਬਾਜ਼ੀ ਦਾ ਜ਼ਿਕਰ ਮਿਲਦਾ ਹੈ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-gobind-singh-sahib/
+  G("PGK-001-GAP-310","gurus","Medium",3,
+    {"stem":"In which year was the Battle of Bhangani fought?","options":["1691","1699","1707","1688"],"explanation":"Guru Gobind Singh fought the hill chiefs near Paonta in 1688."},
+    {"stem":"भंगाणी की लड़ाई किस वर्ष हुई थी?","options":["1691","1699","1707","1688"],"explanation":"गुरु गोबिंद सिंह जी ने 1688 में पांवटा के पास पहाड़ी राजाओं से लड़ाई लड़ी।"},
+    {"stem":"ਭੰਗਾਣੀ ਦੀ ਲੜਾਈ ਕਿਹੜੇ ਸਾਲ ਹੋਈ ਸੀ?","options":["1691","1699","1707","1688"],"explanation":"ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੇ 1688 ਵਿੱਚ ਪਾਉਂਟਾ ਨੇੜੇ ਪਹਾੜੀ ਰਾਜਿਆਂ ਨਾਲ ਲੜਾਈ ਲੜੀ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-gobind-singh-sahib/
+  G("PGK-001-GAP-311","gurus","Medium",3,
+    {"stem":"On which river was the Battle of Nadaun fought?","options":["Yamuna","Sutlej","Ravi","Beas"],"explanation":"In 1691 the two armies met on the left bank of the Beas."},
+    {"stem":"नादौन की लड़ाई किस नदी के किनारे हुई थी?","options":["यमुना","सतलुज","रावी","ब्यास"],"explanation":"1691 में दोनों सेनाएँ ब्यास के बाएँ किनारे पर आमने-सामने आईं।"},
+    {"stem":"ਨਦੌਣ ਦੀ ਲੜਾਈ ਕਿਹੜੇ ਦਰਿਆ ਦੇ ਕੰਢੇ ਹੋਈ ਸੀ?","options":["ਯਮੁਨਾ","ਸਤਲੁਜ","ਰਾਵੀ","ਬਿਆਸ"],"explanation":"1691 ਵਿੱਚ ਦੋਵੇਂ ਫ਼ੌਜਾਂ ਬਿਆਸ ਦੇ ਖੱਬੇ ਕੰਢੇ ਆਹਮੋ-ਸਾਹਮਣੇ ਹੋਈਆਂ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-martyrs/bachittar-singh-bhai/
+  G("PGK-001-GAP-312","gurus","Medium",2,
+    {"stem":"At Anandpur, which fort’s gate did the besiegers try to break with an elephant?","options":["Fatehgarh","Anandgarh","Lohgarh","Kesgarh"],"explanation":"Bhai Bachittar Singh stopped the elephant at Lohgarh."},
+    {"stem":"आनंदपुर की घेराबंदी के दौरान हमलावरों ने हाथी से किस किले का फाटक तोड़ने की कोशिश की?","options":["फतेहगढ़","आनंदगढ़","लोहगढ़","केसगढ़"],"explanation":"भाई बचित्तर सिंह जी ने लोहगढ़ के फाटक पर हाथी को रोका।"},
+    {"stem":"ਅਨੰਦਪੁਰ ਦੀ ਘੇਰਾਬੰਦੀ ਵੇਲੇ ਹਮਲਾਵਰਾਂ ਨੇ ਹਾਥੀ ਨਾਲ ਕਿਹੜੇ ਕਿਲ੍ਹੇ ਦਾ ਬੂਹਾ ਤੋੜਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕੀਤੀ?","options":["ਫ਼ਤਹਿਗੜ੍ਹ","ਅਨੰਦਗੜ੍ਹ","ਲੋਹਗੜ੍ਹ","ਕੇਸਗੜ੍ਹ"],"explanation":"ਭਾਈ ਬਚਿੱਤਰ ਸਿੰਘ ਜੀ ਨੇ ਲੋਹਗੜ੍ਹ ਦੇ ਬੂਹੇ ’ਤੇ ਹਾਥੀ ਨੂੰ ਰੋਕਿਆ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-gobind-singh-sahib/
+  G("PGK-001-GAP-313","gurus","Hard",0,
+    {"stem":"Which sequence places the battles of Guru Gobind Singh in chronological order?","options":["Bhangani → Nadaun → Chamkaur","Nadaun → Bhangani → Chamkaur","Bhangani → Chamkaur → Nadaun","Chamkaur → Nadaun → Bhangani"],"explanation":"Bhangani was fought in 1688 and Nadaun in 1691. Chamkaur followed the evacuation of Anandpur."},
+    {"stem":"गुरु गोबिंद सिंह जी की लड़ाइयों का सही कालक्रम कौन-सा है?","options":["भंगाणी → नादौन → चमकौर","नादौन → भंगाणी → चमकौर","भंगाणी → चमकौर → नादौन","चमकौर → नादौन → भंगाणी"],"explanation":"भंगाणी की लड़ाई 1688 में और नादौन की 1691 में हुई। चमकौर की लड़ाई आनंदपुर छोड़ने के बाद हुई।"},
+    {"stem":"ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦੀਆਂ ਲੜਾਈਆਂ ਦਾ ਸਹੀ ਸਮਾਂ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?","options":["ਭੰਗਾਣੀ → ਨਦੌਣ → ਚਮਕੌਰ","ਨਦੌਣ → ਭੰਗਾਣੀ → ਚਮਕੌਰ","ਭੰਗਾਣੀ → ਚਮਕੌਰ → ਨਦੌਣ","ਚਮਕੌਰ → ਨਦੌਣ → ਭੰਗਾਣੀ"],"explanation":"ਭੰਗਾਣੀ ਦੀ ਲੜਾਈ 1688 ਵਿੱਚ ਤੇ ਨਦੌਣ ਦੀ 1691 ਵਿੱਚ ਹੋਈ। ਚਮਕੌਰ ਦੀ ਲੜਾਈ ਅਨੰਦਪੁਰ ਛੱਡਣ ਮਗਰੋਂ ਹੋਈ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-gobind-singh-sahib/
+  G("PGK-001-GAP-314","gurus","Medium",2,
+    {"stem":"At which battlefield did Guru Gobind Singh take up a position beside a water tank known as a dhab?","options":["Chamkaur","Bhangani","Khidrana","Nadaun"],"explanation":"The fighting took place beside the dhab at Khidrana, now Muktsar."},
+    {"stem":"किस युद्ध में गुरु गोबिंद सिंह जी ने ढाब नामक जलाशय के पास मोर्चा संभाला?","options":["चमकौर","भंगाणी","खिदराणा","नादौन"],"explanation":"लड़ाई खिदराणा की ढाब के पास हुई। आज यह स्थान मुक्तसर कहलाता है।"},
+    {"stem":"ਕਿਹੜੀ ਲੜਾਈ ਵੇਲੇ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੇ ਢਾਬ ਕੋਲ ਮੋਰਚਾ ਲਾਇਆ?","options":["ਚਮਕੌਰ","ਭੰਗਾਣੀ","ਖਿਦਰਾਣਾ","ਨਦੌਣ"],"explanation":"ਲੜਾਈ ਖਿਦਰਾਣੇ ਦੀ ਢਾਬ ਕੋਲ ਹੋਈ। ਅੱਜ ਇਸ ਥਾਂ ਨੂੰ ਮੁਕਤਸਰ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।"}),
+  // https://www.thesikhencyclopedia.com/fateh-singh/
+  G("PGK-001-GAP-315","banda","Medium",1,
+    {"stem":"Whom did Banda Singh Bahadur appoint to administer Samana after its capture?","options":["Baj Singh","Fateh Singh","Binod Singh","Kahan Singh"],"explanation":"Fateh Singh, a commander in Banda Singh’s army, took charge of Samana in 1709."},
+    {"stem":"समाना जीतने के बाद बंदा सिंह बहादुर ने वहाँ का प्रशासन किसे सौंपा?","options":["बाज सिंह","फतेह सिंह","बिनोद सिंह","काहन सिंह"],"explanation":"1709 में बंदा सिंह बहादुर के सेनापति फतेह सिंह ने समाना का प्रशासन सँभाला।"},
+    {"stem":"ਸਮਾਣਾ ਜਿੱਤਣ ਮਗਰੋਂ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੇ ਉੱਥੋਂ ਦਾ ਪ੍ਰਬੰਧ ਕਿਸ ਨੂੰ ਸੌਂਪਿਆ?","options":["ਬਾਜ ਸਿੰਘ","ਫ਼ਤਹਿ ਸਿੰਘ","ਬਿਨੋਦ ਸਿੰਘ","ਕਾਹਨ ਸਿੰਘ"],"explanation":"1709 ਵਿੱਚ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦੇ ਸੈਨਾਪਤੀ ਫ਼ਤਹਿ ਸਿੰਘ ਨੇ ਸਮਾਣੇ ਦਾ ਪ੍ਰਬੰਧ ਸੰਭਾਲਿਆ।"}),
+  // https://www.thesikhencyclopedia.com/india/sadhaura/
+  G("PGK-001-GAP-316","banda","Medium",3,
+    {"stem":"Where did Banda Singh Bahadur campaign to avenge the execution of Pir Buddhu Shah?","options":["Samana","Gurdas Nangal","Sirhind","Sadhaura"],"explanation":"Usman Khan, the faujdar of Sadhaura, had ordered the Pir’s execution."},
+    {"stem":"पीर बुद्धू शाह की हत्या का बदला लेने के लिए बंदा सिंह बहादुर ने कहाँ हमला किया?","options":["समाना","गुरदास नंगल","सरहिंद","सढौरा"],"explanation":"सढौरा के फ़ौजदार उस्मान ख़ान ने पीर साहिब की हत्या करवाई थी।"},
+    {"stem":"ਪੀਰ ਬੁੱਧੂ ਸ਼ਾਹ ਦੇ ਕਤਲ ਦਾ ਬਦਲਾ ਲੈਣ ਲਈ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੇ ਕਿੱਥੇ ਹਮਲਾ ਕੀਤਾ?","options":["ਸਮਾਣਾ","ਗੁਰਦਾਸ ਨੰਗਲ","ਸਰਹਿੰਦ","ਸਢੌਰਾ"],"explanation":"ਸਢੌਰੇ ਦੇ ਫ਼ੌਜਦਾਰ ਉਸਮਾਨ ਖ਼ਾਨ ਨੇ ਪੀਰ ਸਾਹਿਬ ਦਾ ਕਤਲ ਕਰਵਾਇਆ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/punjab/chappar-chiri/
+  G("PGK-001-GAP-317","banda","Medium",2,
+    {"stem":"On which date in 1710 was the Battle of Chappar Chiri fought?","options":["12 March","12 April","12 May","12 June"],"explanation":"The victory on 12 May 1710 opened the way to Sirhind."},
+    {"stem":"1710 में चप्पड़चिड़ी की लड़ाई किस तारीख़ को हुई थी?","options":["12 मार्च","12 अप्रैल","12 मई","12 जून"],"explanation":"12 मई 1710 की जीत से सरहिंद का रास्ता खुल गया।"},
+    {"stem":"1710 ਵਿੱਚ ਚੱਪੜਚਿੜੀ ਦੀ ਲੜਾਈ ਕਿਹੜੀ ਤਾਰੀਖ਼ ਨੂੰ ਹੋਈ ਸੀ?","options":["12 ਮਾਰਚ","12 ਅਪਰੈਲ","12 ਮਈ","12 ਜੂਨ"],"explanation":"12 ਮਈ 1710 ਦੀ ਜਿੱਤ ਨਾਲ ਸਰਹਿੰਦ ਦਾ ਰਾਹ ਖੁੱਲ੍ਹ ਗਿਆ।"}),
+  // https://www.thesikhencyclopedia.com/architecture/mukhlisgarh-fort/
+  G("PGK-001-GAP-318","banda","Medium",1,
+    {"stem":"What name did Banda Singh Bahadur give Mukhlisgarh Fort?","options":["Anandgarh","Lohgarh","Fatehgarh","Kesgarh"],"explanation":"He made the fort his headquarters and named it Lohgarh."},
+    {"stem":"बंदा सिंह बहादुर ने मुखलिसगढ़ किले का क्या नाम रखा?","options":["आनंदगढ़","लोहगढ़","फतेहगढ़","केसगढ़"],"explanation":"उन्होंने किले को अपना मुख्यालय बनाया और इसका नाम लोहगढ़ रखा।"},
+    {"stem":"ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੇ ਮੁਖਲਿਸਗੜ੍ਹ ਕਿਲ੍ਹੇ ਦਾ ਕੀ ਨਾਂ ਰੱਖਿਆ?","options":["ਅਨੰਦਗੜ੍ਹ","ਲੋਹਗੜ੍ਹ","ਫ਼ਤਹਿਗੜ੍ਹ","ਕੇਸਗੜ੍ਹ"],"explanation":"ਉਨ੍ਹਾਂ ਨੇ ਕਿਲ੍ਹੇ ਨੂੰ ਆਪਣਾ ਮੁੱਖ ਅੱਡਾ ਬਣਾਇਆ ਤੇ ਇਸ ਦਾ ਨਾਂ ਲੋਹਗੜ੍ਹ ਰੱਖਿਆ।"}),
+  // https://www.thesikhencyclopedia.com/muslims-rulers-and-sufi-saints/abd-us-samad-khan/
+  G("PGK-001-GAP-319","banda","Medium",3,
+    {"stem":"Whose fortified haveli did Banda Singh Bahadur defend at Gurdas Nangal?","options":["Todar Mal","Lakhi Shah Vanjara","Makhan Shah Lubana","Duni Chand"],"explanation":"Duni Chand’s haveli served as the Sikh stronghold during the siege of 1715."},
+    {"stem":"गुरदास नंगल में बंदा सिंह बहादुर ने किसकी किलेनुमा हवेली से मोर्चा संभाला?","options":["टोडर मल","लक्खी शाह वणजारा","मक्खन शाह लुबाणा","दुनी चंद"],"explanation":"1715 की घेराबंदी में दुनी चंद की हवेली सिखों का गढ़ बनी।"},
+    {"stem":"ਗੁਰਦਾਸ ਨੰਗਲ ਵਿੱਚ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੇ ਕਿਸ ਦੀ ਕਿਲ੍ਹੇ ਵਰਗੀ ਹਵੇਲੀ ਤੋਂ ਮੋਰਚਾ ਸੰਭਾਲਿਆ?","options":["ਟੋਡਰ ਮੱਲ","ਲੱਖੀ ਸ਼ਾਹ ਵਣਜਾਰਾ","ਮੱਖਣ ਸ਼ਾਹ ਲੁਬਾਣਾ","ਦੁਨੀ ਚੰਦ"],"explanation":"1715 ਦੀ ਘੇਰਾਬੰਦੀ ਵੇਲੇ ਦੁਨੀ ਚੰਦ ਦੀ ਹਵੇਲੀ ਸਿੱਖਾਂ ਦਾ ਗੜ੍ਹ ਬਣੀ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/historical-gurdwaras-in-pakistan/chakki-sahib-gurudwara-eminabad/
+  G("PGK-001-GAP-320","gurus","Medium",3,
+    {"stem":"Where does Gurdwara Chakki Sahib commemorate Guru Nanak’s imprisonment by Babur’s forces?","options":["Sultanpur Lodhi","Kartarpur","Goindwal Sahib","Eminabad"],"explanation":"The Janamsakhis place this episode at Saidpur, now Eminabad."},
+    {"stem":"बाबर की सेना द्वारा गुरु नानक देव जी को बंदी बनाए जाने की याद में गुरुद्वारा चक्की साहिब कहाँ है?","options":["सुल्तानपुर लोधी","करतारपुर","गोइंदवाल साहिब","एमनाबाद"],"explanation":"जनमसाखियों में यह घटना सैदपुर की है। आज इसे एमनाबाद कहते हैं।"},
+    {"stem":"ਬਾਬਰ ਦੀ ਫ਼ੌਜ ਵੱਲੋਂ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਨੂੰ ਬੰਦੀ ਬਣਾਏ ਜਾਣ ਦੀ ਯਾਦ ਵਿੱਚ ਗੁਰਦੁਆਰਾ ਚੱਕੀ ਸਾਹਿਬ ਕਿੱਥੇ ਹੈ?","options":["ਸੁਲਤਾਨਪੁਰ ਲੋਧੀ","ਕਰਤਾਰਪੁਰ","ਗੋਇੰਦਵਾਲ ਸਾਹਿਬ","ਐਮਨਾਬਾਦ"],"explanation":"ਜਨਮਸਾਖੀਆਂ ਵਿੱਚ ਇਹ ਘਟਨਾ ਸੈਦਪੁਰ ਦੀ ਹੈ। ਹੁਣ ਇਸ ਨੂੰ ਐਮਨਾਬਾਦ ਕਹਿੰਦੇ ਹਨ।"}),
+  // https://www.thesikhencyclopedia.com/historical-gurdwaras-in-punjab/gurudwara-sri-ramsar-sahib-amritsar/
+  G("PGK-001-GAP-321","gurus","Medium",1,
+    {"stem":"Beside which sarovar in Amritsar did Guru Arjan compile the Adi Granth?","options":["Santokhsar","Ramsar","Kaulsar","Bibeksar"],"explanation":"Bhai Gurdas served as scribe at Ramsar."},
+    {"stem":"अमृतसर में किस सरोवर के किनारे गुरु अर्जन देव जी ने आदि ग्रंथ का संकलन किया?","options":["संतोखसर","रामसर","कौलसर","बिबेकसर"],"explanation":"रामसर में भाई गुरदास जी ने बाणी लिखने की सेवा की।"},
+    {"stem":"ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਕਿਹੜੇ ਸਰੋਵਰ ਦੇ ਕੰਢੇ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਆਦਿ ਗ੍ਰੰਥ ਦੀ ਸੰਪਾਦਨਾ ਕੀਤੀ?","options":["ਸੰਤੋਖਸਰ","ਰਾਮਸਰ","ਕੌਲਸਰ","ਬਿਬੇਕਸਰ"],"explanation":"ਰਾਮਸਰ ਵਿਖੇ ਭਾਈ ਗੁਰਦਾਸ ਜੀ ਨੇ ਬਾਣੀ ਲਿਖਣ ਦੀ ਸੇਵਾ ਕੀਤੀ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-tegh-bahadur-sahib/
+  G("PGK-001-GAP-322","gurus","Medium",2,
+    {"stem":"In which city is Guru Ke Mahal, the birthplace of Guru Tegh Bahadur?","options":["Kartarpur","Goindwal Sahib","Amritsar","Kiratpur Sahib"],"explanation":"Guru Tegh Bahadur was born at Guru Ke Mahal in Amritsar in 1621."},
+    {"stem":"गुरु तेग बहादुर जी का जन्मस्थान गुरु के महल किस शहर में है?","options":["करतारपुर","गोइंदवाल साहिब","अमृतसर","कीरतपुर साहिब"],"explanation":"गुरु जी का जन्म 1621 में अमृतसर के गुरु के महल में हुआ था।"},
+    {"stem":"ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਦਾ ਜਨਮ ਅਸਥਾਨ ਗੁਰੂ ਕੇ ਮਹਿਲ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?","options":["ਕਰਤਾਰਪੁਰ","ਗੋਇੰਦਵਾਲ ਸਾਹਿਬ","ਅੰਮ੍ਰਿਤਸਰ","ਕੀਰਤਪੁਰ ਸਾਹਿਬ"],"explanation":"ਗੁਰੂ ਜੀ ਦਾ ਜਨਮ 1621 ਵਿੱਚ ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਗੁਰੂ ਕੇ ਮਹਿਲ ਵਿਖੇ ਹੋਇਆ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/historical-gurdwaras-in-punjab/gurudwara-bala-sahib-new-delhi/
+  G("PGK-001-GAP-323","gurus","Medium",3,
+    {"stem":"Which Delhi gurdwara marks the cremation site of Guru Har Krishan?","options":["Bangla Sahib","Sis Ganj Sahib","Rakab Ganj Sahib","Bala Sahib"],"explanation":"Bala Sahib also commemorates the cremations of Mata Sundari and Mata Sahib Kaur."},
+    {"stem":"दिल्ली का कौन-सा गुरुद्वारा गुरु हरिकृष्ण जी के अंतिम संस्कार के स्थान पर बना है?","options":["बंगला साहिब","सीस गंज साहिब","रकाब गंज साहिब","बाला साहिब"],"explanation":"बाला साहिब में माता सुंदरी जी और माता साहिब कौर जी के भी अंतिम संस्कार हुए।"},
+    {"stem":"ਦਿੱਲੀ ਦਾ ਕਿਹੜਾ ਗੁਰਦੁਆਰਾ ਗੁਰੂ ਹਰਿਕ੍ਰਿਸ਼ਨ ਜੀ ਦੇ ਸਸਕਾਰ ਵਾਲੀ ਥਾਂ ’ਤੇ ਬਣਿਆ ਹੈ?","options":["ਬੰਗਲਾ ਸਾਹਿਬ","ਸੀਸ ਗੰਜ ਸਾਹਿਬ","ਰਕਾਬ ਗੰਜ ਸਾਹਿਬ","ਬਾਲਾ ਸਾਹਿਬ"],"explanation":"ਬਾਲਾ ਸਾਹਿਬ ਵਿਖੇ ਮਾਤਾ ਸੁੰਦਰੀ ਜੀ ਅਤੇ ਮਾਤਾ ਸਾਹਿਬ ਕੌਰ ਜੀ ਦਾ ਵੀ ਸਸਕਾਰ ਹੋਇਆ ਸੀ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-tegh-bahadur-sahib/
+  G("PGK-001-GAP-324","gurus","Medium",0,
+    {"stem":"In which city does Gurdwara Sangat Tola mark the preaching site of Guru Tegh Bahadur?","options":["Dhaka","Dhubri","Patna","Delhi"],"explanation":"The Guru established the Hazuri Sangat in Dhaka."},
+    {"stem":"गुरुद्वारा संगत टोला किस शहर में उस स्थान पर है जहाँ गुरु तेग बहादुर जी ने उपदेश दिए थे?","options":["ढाका","धुबरी","पटना","दिल्ली"],"explanation":"गुरु जी ने ढाका में हज़ूरी संगत की स्थापना की थी।"},
+    {"stem":"ਗੁਰਦੁਆਰਾ ਸੰਗਤ ਟੋਲਾ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਉਸ ਥਾਂ ’ਤੇ ਹੈ ਜਿੱਥੇ ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਨੇ ਉਪਦੇਸ਼ ਦਿੱਤੇ ਸਨ?","options":["ਢਾਕਾ","ਧੁਬੜੀ","ਪਟਨਾ","ਦਿੱਲੀ"],"explanation":"ਗੁਰੂ ਜੀ ਨੇ ਢਾਕੇ ਵਿੱਚ ਹਜ਼ੂਰੀ ਸੰਗਤ ਕਾਇਮ ਕੀਤੀ ਸੀ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-gobind-singh-sahib/
+  G("PGK-001-GAP-325","gurus","Easy",0,
+    {"stem":"In which city is the Takht built at Guru Gobind Singh’s birthplace?","options":["Patna","Nanded","Talwandi Sabo","Anandpur Sahib"],"explanation":"Takht Sri Harimandir Ji Patna Sahib marks the house where he was born."},
+    {"stem":"गुरु गोबिंद सिंह जी के जन्मस्थान पर बना तख़्त किस नगर में है?","options":["पटना","नांदेड़","तलवंडी साबो","आनंदपुर साहिब"],"explanation":"तख़्त श्री हरिमंदिर जी पटना साहिब गुरु जी के जन्मस्थान पर है।"},
+    {"stem":"ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦੇ ਜਨਮ ਅਸਥਾਨ ’ਤੇ ਬਣਿਆ ਤਖ਼ਤ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?","options":["ਪਟਨਾ","ਨਾਂਦੇੜ","ਤਲਵੰਡੀ ਸਾਬੋ","ਅਨੰਦਪੁਰ ਸਾਹਿਬ"],"explanation":"ਤਖ਼ਤ ਸ੍ਰੀ ਹਰਿਮੰਦਰ ਜੀ ਪਟਨਾ ਸਾਹਿਬ ਗੁਰੂ ਜੀ ਦੇ ਜਨਮ ਅਸਥਾਨ ’ਤੇ ਹੈ।"}),
+  // https://rupnagar.nic.in/tourism/places-of-interest/
+  G("PGK-001-GAP-326","gurus","Easy",1,
+    {"stem":"Which site at Anandpur commemorates the creation of the Khalsa?","options":["Anandgarh","Kesgarh","Lohgarh","Fatehgarh"],"explanation":"Takht Sri Kesgarh Sahib marks the site of the Vaisakhi gathering of 1699."},
+    {"stem":"आनंदपुर का कौन-सा स्थान खालसा पंथ की स्थापना की याद दिलाता है?","options":["आनंदगढ़","केसगढ़","लोहगढ़","फतेहगढ़"],"explanation":"1699 की बैसाखी पर जहाँ संगत जुटी थी, वहाँ तख़्त श्री केसगढ़ साहिब है।"},
+    {"stem":"ਅਨੰਦਪੁਰ ਦਾ ਕਿਹੜਾ ਅਸਥਾਨ ਖ਼ਾਲਸਾ ਪੰਥ ਦੀ ਸਾਜਨਾ ਦੀ ਯਾਦ ਵਿੱਚ ਹੈ?","options":["ਅਨੰਦਗੜ੍ਹ","ਕੇਸਗੜ੍ਹ","ਲੋਹਗੜ੍ਹ","ਫ਼ਤਹਿਗੜ੍ਹ"],"explanation":"1699 ਦੀ ਵਿਸਾਖੀ ਨੂੰ ਜਿੱਥੇ ਸੰਗਤ ਜੁੜੀ ਸੀ, ਉੱਥੇ ਤਖ਼ਤ ਸ੍ਰੀ ਕੇਸਗੜ੍ਹ ਸਾਹਿਬ ਹੈ।"}),
+  // https://rupnagar.nic.in/tourism/places-of-interest/
+  G("PGK-001-GAP-327","gurus","Medium",1,
+    {"stem":"Which gurdwara near Nangal Sirsa commemorates the separation of Guru Gobind Singh’s family?","options":["Katalgarh Sahib","Parivar Vichhora Sahib","Jyoti Sarup Sahib","Tibbi Sahib"],"explanation":"Parivar Vichhora Sahib recalls the separation after the evacuation of Anandpur."},
+    {"stem":"नंगल सरसा के पास कौन-सा गुरुद्वारा गुरु गोबिंद सिंह जी के परिवार के बिछड़ने की याद में बना है?","options":["कतलगढ़ साहिब","परिवार विछोड़ा साहिब","ज्योति सरूप साहिब","टिब्बी साहिब"],"explanation":"आनंदपुर छोड़ने के बाद परिवार बिछड़ गया। इसी घटना की याद में परिवार विछोड़ा साहिब बना।"},
+    {"stem":"ਨੰਗਲ ਸਰਸਾ ਨੇੜੇ ਕਿਹੜਾ ਗੁਰਦੁਆਰਾ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦੇ ਪਰਿਵਾਰ ਦੇ ਵਿਛੋੜੇ ਦੀ ਯਾਦ ਵਿੱਚ ਬਣਿਆ ਹੈ?","options":["ਕਤਲਗੜ੍ਹ ਸਾਹਿਬ","ਪਰਿਵਾਰ ਵਿਛੋੜਾ ਸਾਹਿਬ","ਜੋਤੀ ਸਰੂਪ ਸਾਹਿਬ","ਟਿੱਬੀ ਸਾਹਿਬ"],"explanation":"ਅਨੰਦਪੁਰ ਛੱਡਣ ਮਗਰੋਂ ਪਰਿਵਾਰ ਵਿਛੜ ਗਿਆ ਸੀ। ਇਸੇ ਘਟਨਾ ਦੀ ਯਾਦ ਵਿੱਚ ਪਰਿਵਾਰ ਵਿਛੋੜਾ ਸਾਹਿਬ ਬਣਿਆ।"}),
+  // https://fatehgarhsahib.nic.in/tourist-place/gurudwara-jyoti-sarup/
+  G("PGK-001-GAP-328","gurus","Medium",2,
+    {"stem":"Which gurdwara marks the cremation site of Mata Gujri and the younger Sahibzadas?","options":["Katalgarh Sahib","Parivar Vichhora Sahib","Jyoti Sarup Sahib","Tibbi Sahib"],"explanation":"Todar Mal purchased the land where Jyoti Sarup Sahib now stands."},
+    {"stem":"माता गुजरी जी और छोटे साहिबज़ादों के अंतिम संस्कार के स्थान पर कौन-सा गुरुद्वारा है?","options":["कतलगढ़ साहिब","परिवार विछोड़ा साहिब","ज्योति सरूप साहिब","टिब्बी साहिब"],"explanation":"टोडर मल ने अंतिम संस्कार के लिए ज़मीन खरीदी थी। वहाँ आज ज्योति सरूप साहिब है।"},
+    {"stem":"ਮਾਤਾ ਗੁਜਰੀ ਜੀ ਅਤੇ ਛੋਟੇ ਸਾਹਿਬਜ਼ਾਦਿਆਂ ਦੇ ਸਸਕਾਰ ਵਾਲੀ ਥਾਂ ’ਤੇ ਕਿਹੜਾ ਗੁਰਦੁਆਰਾ ਹੈ?","options":["ਕਤਲਗੜ੍ਹ ਸਾਹਿਬ","ਪਰਿਵਾਰ ਵਿਛੋੜਾ ਸਾਹਿਬ","ਜੋਤੀ ਸਰੂਪ ਸਾਹਿਬ","ਟਿੱਬੀ ਸਾਹਿਬ"],"explanation":"ਟੋਡਰ ਮੱਲ ਨੇ ਸਸਕਾਰ ਲਈ ਜ਼ਮੀਨ ਖ਼ਰੀਦੀ ਸੀ। ਉੱਥੇ ਅੱਜ ਜੋਤੀ ਸਰੂਪ ਸਾਹਿਬ ਹੈ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/https/wwwthesikhencyclopediacom/gurudwara-sri-shaheed-ganj-sahib-muktsar/
+  G("PGK-001-GAP-329","gurus","Medium",3,
+    {"stem":"Which gurdwara in Muktsar marks the cremation site of the Forty Liberated Ones?","options":["Tibbi Sahib","Tutti Gandhi Sahib","Tambu Sahib","Shaheed Ganj Sahib"],"explanation":"At the site of Shaheed Ganj Sahib, Guru Gobind Singh performed their last rites."},
+    {"stem":"मुक्तसर में चालीस मुक्तों के अंतिम संस्कार के स्थान पर कौन-सा गुरुद्वारा है?","options":["टिब्बी साहिब","टूटी गंढी साहिब","तंबू साहिब","शहीद गंज साहिब"],"explanation":"जहाँ आज शहीद गंज साहिब है, वहाँ गुरु गोबिंद सिंह जी ने उनका अंतिम संस्कार किया था।"},
+    {"stem":"ਮੁਕਤਸਰ ਵਿੱਚ ਚਾਲੀ ਮੁਕਤਿਆਂ ਦੇ ਸਸਕਾਰ ਵਾਲੀ ਥਾਂ ’ਤੇ ਕਿਹੜਾ ਗੁਰਦੁਆਰਾ ਹੈ?","options":["ਟਿੱਬੀ ਸਾਹਿਬ","ਟੁੱਟੀ ਗੰਢੀ ਸਾਹਿਬ","ਤੰਬੂ ਸਾਹਿਬ","ਸ਼ਹੀਦ ਗੰਜ ਸਾਹਿਬ"],"explanation":"ਜਿੱਥੇ ਅੱਜ ਸ਼ਹੀਦ ਗੰਜ ਸਾਹਿਬ ਹੈ, ਉੱਥੇ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੇ ਉਨ੍ਹਾਂ ਦਾ ਸਸਕਾਰ ਕੀਤਾ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/historical-gurdwaras-in-punjab/gurudwara-sri-tibbi-sahib-muktsar/
+  G("PGK-001-GAP-330","gurus","Medium",3,
+    {"stem":"From which site in Muktsar did Guru Gobind Singh watch the fighting at Khidrana?","options":["Shaheed Ganj Sahib","Tutti Gandhi Sahib","Tambu Sahib","Tibbi Sahib"],"explanation":"The raised ground overlooking the battlefield is marked by Tibbi Sahib."},
+    {"stem":"मुक्तसर में किस स्थान से गुरु गोबिंद सिंह जी ने खिदराणा की लड़ाई पर नज़र रखी थी?","options":["शहीद गंज साहिब","टूटी गंढी साहिब","तंबू साहिब","टिब्बी साहिब"],"explanation":"मैदान के पास उस ऊँची जगह पर आज टिब्बी साहिब है।"},
+    {"stem":"ਮੁਕਤਸਰ ਵਿੱਚ ਕਿਹੜੀ ਥਾਂ ਤੋਂ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੇ ਖਿਦਰਾਣੇ ਦੀ ਲੜਾਈ ’ਤੇ ਨਜ਼ਰ ਰੱਖੀ ਸੀ?","options":["ਸ਼ਹੀਦ ਗੰਜ ਸਾਹਿਬ","ਟੁੱਟੀ ਗੰਢੀ ਸਾਹਿਬ","ਤੰਬੂ ਸਾਹਿਬ","ਟਿੱਬੀ ਸਾਹਿਬ"],"explanation":"ਮੈਦਾਨ ਕੋਲ ਉਸ ਉੱਚੀ ਥਾਂ ’ਤੇ ਅੱਜ ਟਿੱਬੀ ਸਾਹਿਬ ਹੈ।"}),
+  // https://dsgmc.in/DharmParchar/GurdwaraDamdamaSahib
+  G("PGK-001-GAP-331","gurus","Medium",3,
+    {"stem":"Which gurdwara near Nizamuddin in Delhi commemorates a meeting between Guru Gobind Singh and Bahadur Shah?","options":["Rakab Ganj Sahib","Bala Sahib","Bangla Sahib","Damdama Sahib"],"explanation":"This meeting took place at the site of Delhi’s Damdama Sahib."},
+    {"stem":"दिल्ली में निज़ामुद्दीन के पास कौन-सा गुरुद्वारा गुरु गोबिंद सिंह जी और बहादुर शाह की भेंट की याद में है?","options":["रकाब गंज साहिब","बाला साहिब","बंगला साहिब","दमदमा साहिब"],"explanation":"यह भेंट दिल्ली के दमदमा साहिब वाले स्थान पर हुई थी।"},
+    {"stem":"ਦਿੱਲੀ ਵਿੱਚ ਨਿਜ਼ਾਮੂਦੀਨ ਨੇੜੇ ਕਿਹੜਾ ਗੁਰਦੁਆਰਾ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਤੇ ਬਹਾਦਰ ਸ਼ਾਹ ਦੀ ਮੁਲਾਕਾਤ ਦੀ ਯਾਦ ਵਿੱਚ ਹੈ?","options":["ਰਕਾਬ ਗੰਜ ਸਾਹਿਬ","ਬਾਲਾ ਸਾਹਿਬ","ਬੰਗਲਾ ਸਾਹਿਬ","ਦਮਦਮਾ ਸਾਹਿਬ"],"explanation":"ਇਹ ਮੁਲਾਕਾਤ ਦਿੱਲੀ ਦੇ ਦਮਦਮਾ ਸਾਹਿਬ ਵਾਲੀ ਥਾਂ ’ਤੇ ਹੋਈ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/muslims-rulers-and-sufi-saints/daulat-khan-lodhi-nawab/
+  G("PGK-001-GAP-332","gurus","Medium",1,
+    {"stem":"Whose storehouse did Guru Nanak manage at Sultanpur Lodhi?","options":["Mukhlis Khan","Daulat Khan Lodi","Wazir Khan","Munim Khan"],"explanation":"Jai Ram helped him obtain the post in Nawab Daulat Khan Lodi’s service."},
+    {"stem":"सुल्तानपुर लोधी में गुरु नानक देव जी किसके मोदीखाने का काम सँभालते थे?","options":["मुखलिस ख़ान","दौलत ख़ान लोदी","वज़ीर ख़ान","मुनीम ख़ान"],"explanation":"जय राम जी की मदद से उन्हें नवाब दौलत ख़ान लोदी के मोदीखाने में काम मिला।"},
+    {"stem":"ਸੁਲਤਾਨਪੁਰ ਲੋਧੀ ਵਿੱਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਕਿਸ ਦੇ ਮੋਦੀਖ਼ਾਨੇ ਦਾ ਕੰਮ ਸੰਭਾਲਦੇ ਸਨ?","options":["ਮੁਖਲਿਸ ਖ਼ਾਨ","ਦੌਲਤ ਖ਼ਾਨ ਲੋਧੀ","ਵਜ਼ੀਰ ਖ਼ਾਨ","ਮੁਨੀਮ ਖ਼ਾਨ"],"explanation":"ਜੈ ਰਾਮ ਜੀ ਦੀ ਮਦਦ ਨਾਲ ਉਨ੍ਹਾਂ ਨੂੰ ਨਵਾਬ ਦੌਲਤ ਖ਼ਾਨ ਲੋਧੀ ਦੇ ਮੋਦੀਖ਼ਾਨੇ ਵਿੱਚ ਕੰਮ ਮਿਲਿਆ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-arjan-sahib/
+  G("PGK-001-GAP-333","gurus","Medium",0,
+    {"stem":"Which emperor examined complaints about the contents of the Adi Granth during Guru Arjan’s lifetime?","options":["Akbar","Jahangir","Shah Jahan","Aurangzeb"],"explanation":"According to the SGPC account, Akbar found no basis for the objections."},
+    {"stem":"गुरु अर्जन देव जी के समय किस बादशाह ने आदि ग्रंथ की विषयवस्तु के बारे में की गई शिकायतों की जाँच की?","options":["अकबर","जहाँगीर","शाहजहाँ","औरंगज़ेब"],"explanation":"शिरोमणि गुरुद्वारा प्रबंधक कमेटी के अनुसार अकबर को शिकायतें निराधार लगीं।"},
+    {"stem":"ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੇ ਸਮੇਂ ਕਿਹੜੇ ਬਾਦਸ਼ਾਹ ਨੇ ਆਦਿ ਗ੍ਰੰਥ ਦੀ ਬਾਣੀ ਬਾਰੇ ਕੀਤੀਆਂ ਸ਼ਿਕਾਇਤਾਂ ਦੀ ਪੜਤਾਲ ਕੀਤੀ?","options":["ਅਕਬਰ","ਜਹਾਂਗੀਰ","ਸ਼ਾਹ ਜਹਾਨ","ਔਰੰਗਜ਼ੇਬ"],"explanation":"ਸ਼੍ਰੋਮਣੀ ਗੁਰਦੁਆਰਾ ਪ੍ਰਬੰਧਕ ਕਮੇਟੀ ਅਨੁਸਾਰ ਅਕਬਰ ਨੂੰ ਸ਼ਿਕਾਇਤਾਂ ਬੇਬੁਨਿਆਦ ਲੱਗੀਆਂ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-arjan-sahib/
+  G("PGK-001-GAP-334","gurus","Medium",0,
+    {"stem":"Which rebel prince was Guru Arjan accused of helping in 1606?","options":["Khusrau","Dara Shikoh","Muazzam","Murad Bakhsh"],"explanation":"Khusrau had rebelled against his father Jahangir."},
+    {"stem":"1606 में गुरु अर्जन देव जी पर किस विद्रोही शहज़ादे की सहायता करने का आरोप लगाया गया था?","options":["ख़ुसरो","दारा शिकोह","मुअज़्ज़म","मुराद बख़्श"],"explanation":"ख़ुसरो ने अपने पिता जहाँगीर के विरुद्ध विद्रोह किया था।"},
+    {"stem":"1606 ਵਿੱਚ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਉੱਤੇ ਕਿਹੜੇ ਬਾਗ਼ੀ ਸ਼ਹਿਜ਼ਾਦੇ ਦੀ ਮਦਦ ਕਰਨ ਦਾ ਦੋਸ਼ ਲਾਇਆ ਗਿਆ ਸੀ?","options":["ਖ਼ੁਸਰੋ","ਦਾਰਾ ਸ਼ਿਕੋਹ","ਮੁਅੱਜ਼ਮ","ਮੁਰਾਦ ਬਖ਼ਸ਼"],"explanation":"ਖ਼ੁਸਰੋ ਨੇ ਆਪਣੇ ਪਿਤਾ ਜਹਾਂਗੀਰ ਵਿਰੁੱਧ ਬਗ਼ਾਵਤ ਕੀਤੀ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/sikh-struggle-against-mughal-empire-1708-1799/sikhs-relations-with-mughal-emperors/
+  G("PGK-001-GAP-335","gurus","Medium",0,
+    {"stem":"During whose reign was Guru Hargobind detained at Gwalior Fort?","options":["Jahangir","Akbar","Shah Jahan","Aurangzeb"],"explanation":"The detention took place under Jahangir, before Shah Jahan became emperor."},
+    {"stem":"गुरु हरगोबिंद साहिब जी को किसके शासनकाल में ग्वालियर के किले में बंदी बनाया गया था?","options":["जहाँगीर","अकबर","शाहजहाँ","औरंगज़ेब"],"explanation":"यह घटना शाहजहाँ के गद्दी पर बैठने से पहले जहाँगीर के शासनकाल में हुई।"},
+    {"stem":"ਗੁਰੂ ਹਰਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ ਨੂੰ ਕਿਸ ਦੇ ਰਾਜ ਵੇਲੇ ਗਵਾਲੀਅਰ ਦੇ ਕਿਲ੍ਹੇ ਵਿੱਚ ਬੰਦੀ ਬਣਾਇਆ ਗਿਆ ਸੀ?","options":["ਜਹਾਂਗੀਰ","ਅਕਬਰ","ਸ਼ਾਹ ਜਹਾਨ","ਔਰੰਗਜ਼ੇਬ"],"explanation":"ਇਹ ਘਟਨਾ ਸ਼ਾਹ ਜਹਾਨ ਦੇ ਬਾਦਸ਼ਾਹ ਬਣਨ ਤੋਂ ਪਹਿਲਾਂ ਜਹਾਂਗੀਰ ਦੇ ਰਾਜ ਵੇਲੇ ਵਾਪਰੀ।"}),
+  // https://www.thesikhencyclopedia.com/ram-rai/
+  G("PGK-001-GAP-336","gurus","Medium",2,
+    {"stem":"Where did Dara Shikoh meet Guru Har Rai during the Mughal succession struggle in 1658?","options":["Amritsar","Kartarpur","Goindwal Sahib","Sultanpur Lodhi"],"explanation":"After his defeat, Dara sought the Guru’s blessing at Goindwal."},
+    {"stem":"1658 में मुग़ल उत्तराधिकार के संघर्ष के दौरान दारा शिकोह गुरु हरि राय जी से कहाँ मिला था?","options":["अमृतसर","करतारपुर","गोइंदवाल साहिब","सुल्तानपुर लोधी"],"explanation":"हार के बाद दारा ने गोइंदवाल में गुरु जी से आशीर्वाद लिया।"},
+    {"stem":"1658 ਵਿੱਚ ਮੁਗ਼ਲ ਤਖ਼ਤ ਦੀ ਲੜਾਈ ਵੇਲੇ ਦਾਰਾ ਸ਼ਿਕੋਹ ਗੁਰੂ ਹਰਿ ਰਾਇ ਜੀ ਨੂੰ ਕਿੱਥੇ ਮਿਲਿਆ ਸੀ?","options":["ਅੰਮ੍ਰਿਤਸਰ","ਕਰਤਾਰਪੁਰ","ਗੋਇੰਦਵਾਲ ਸਾਹਿਬ","ਸੁਲਤਾਨਪੁਰ ਲੋਧੀ"],"explanation":"ਹਾਰ ਮਗਰੋਂ ਦਾਰਾ ਗੋਇੰਦਵਾਲ ਵਿਖੇ ਗੁਰੂ ਜੀ ਦਾ ਅਸ਼ੀਰਵਾਦ ਲੈਣ ਆਇਆ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/sikh-struggle-against-mughal-empire-1708-1799/sikhs-relations-with-mughal-emperors/
+  G("PGK-001-GAP-337","gurus","Medium",3,
+    {"stem":"Which emperor summoned Guru Har Rai to Delhi over his alleged support for Dara Shikoh?","options":["Shah Jahan","Jahangir","Bahadur Shah I","Aurangzeb"],"explanation":"Aurangzeb issued the summons. Ram Rai went to court on the Guru’s behalf."},
+    {"stem":"दारा शिकोह की सहायता करने के आरोप में किस बादशाह ने गुरु हरि राय जी को दिल्ली बुलाया था?","options":["शाहजहाँ","जहाँगीर","बहादुर शाह प्रथम","औरंगज़ेब"],"explanation":"औरंगज़ेब के बुलावे पर गुरु जी की ओर से राम राय दरबार में गए।"},
+    {"stem":"ਦਾਰਾ ਸ਼ਿਕੋਹ ਦੀ ਮਦਦ ਕਰਨ ਦੇ ਦੋਸ਼ ਹੇਠ ਕਿਹੜੇ ਬਾਦਸ਼ਾਹ ਨੇ ਗੁਰੂ ਹਰਿ ਰਾਇ ਜੀ ਨੂੰ ਦਿੱਲੀ ਸੱਦਿਆ ਸੀ?","options":["ਸ਼ਾਹ ਜਹਾਨ","ਜਹਾਂਗੀਰ","ਬਹਾਦਰ ਸ਼ਾਹ ਪਹਿਲਾ","ਔਰੰਗਜ਼ੇਬ"],"explanation":"ਔਰੰਗਜ਼ੇਬ ਦੇ ਸੱਦੇ ’ਤੇ ਗੁਰੂ ਜੀ ਵੱਲੋਂ ਰਾਮ ਰਾਇ ਦਰਬਾਰ ਵਿੱਚ ਗਏ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-tegh-bahadur-sahib/
+  G("PGK-001-GAP-338","gurus","Medium",0,
+    {"stem":"From which hill state’s ruling family did Guru Tegh Bahadur acquire the land for Chakk Nanaki?","options":["Bilaspur","Garhwal","Sirmaur","Kangra"],"explanation":"The land near Makhowal belonged to the ruling house of Bilaspur."},
+    {"stem":"गुरु तेग बहादुर जी ने चक्क नानकी के लिए किस पहाड़ी रियासत के राजपरिवार से भूमि खरीदी थी?","options":["बिलासपुर","गढ़वाल","सिरमौर","कांगड़ा"],"explanation":"माखोवाल के पास यह भूमि बिलासपुर के राजपरिवार की थी।"},
+    {"stem":"ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਨੇ ਚੱਕ ਨਾਨਕੀ ਲਈ ਕਿਹੜੀ ਪਹਾੜੀ ਰਿਆਸਤ ਦੇ ਸ਼ਾਹੀ ਪਰਿਵਾਰ ਤੋਂ ਜ਼ਮੀਨ ਖ਼ਰੀਦੀ ਸੀ?","options":["ਬਿਲਾਸਪੁਰ","ਗੜ੍ਹਵਾਲ","ਸਿਰਮੌਰ","ਕਾਂਗੜਾ"],"explanation":"ਮਾਖੋਵਾਲ ਨੇੜਲੀ ਇਹ ਜ਼ਮੀਨ ਬਿਲਾਸਪੁਰ ਦੇ ਸ਼ਾਹੀ ਪਰਿਵਾਰ ਦੀ ਸੀ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-gobind-singh-sahib/
+  G("PGK-001-GAP-339","gurus","Medium",1,
+    {"stem":"Who was the faujdar of Sirhind when the younger Sahibzadas were executed?","options":["Alif Khan","Wazir Khan","Mukhlis Khan","Abdus Samad Khan"],"explanation":"Wazir Khan held office at Sirhind when Zorawar Singh and Fateh Singh were martyred."},
+    {"stem":"छोटे साहिबज़ादों की शहादत के समय सरहिंद का फ़ौजदार कौन था?","options":["अलिफ़ ख़ान","वज़ीर ख़ान","मुखलिस ख़ान","अब्दुस समद ख़ान"],"explanation":"साहिबज़ादा ज़ोरावर सिंह जी और साहिबज़ादा फतेह सिंह जी की शहादत के समय सरहिंद का फ़ौजदार वज़ीर ख़ान था।"},
+    {"stem":"ਛੋਟੇ ਸਾਹਿਬਜ਼ਾਦਿਆਂ ਦੀ ਸ਼ਹੀਦੀ ਵੇਲੇ ਸਰਹਿੰਦ ਦਾ ਫ਼ੌਜਦਾਰ ਕੌਣ ਸੀ?","options":["ਅਲਿਫ਼ ਖ਼ਾਨ","ਵਜ਼ੀਰ ਖ਼ਾਨ","ਮੁਖਲਿਸ ਖ਼ਾਨ","ਅਬਦੁਸ ਸਮਦ ਖ਼ਾਨ"],"explanation":"ਸਾਹਿਬਜ਼ਾਦਾ ਜ਼ੋਰਾਵਰ ਸਿੰਘ ਜੀ ਤੇ ਸਾਹਿਬਜ਼ਾਦਾ ਫ਼ਤਹਿ ਸਿੰਘ ਜੀ ਦੀ ਸ਼ਹੀਦੀ ਵੇਲੇ ਵਜ਼ੀਰ ਖ਼ਾਨ ਸਰਹਿੰਦ ਦਾ ਫ਼ੌਜਦਾਰ ਸੀ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-gobind-singh-sahib/
+  G("PGK-001-GAP-340","gurus","Hard",3,
+    {"stem":"After receiving the Zafarnama, whom did Aurangzeb ask to arrange Guru Gobind Singh’s journey to the Deccan?","options":["Wazir Khan","Painda Khan","Usman Khan","Munim Khan"],"explanation":"The order went to Munim Khan, then deputy governor of Lahore."},
+    {"stem":"ज़फ़रनामा मिलने पर औरंगज़ेब ने गुरु गोबिंद सिंह जी की दक्कन यात्रा का प्रबंध किसे सौंपा?","options":["वज़ीर ख़ान","पैंदा ख़ान","उस्मान ख़ान","मुनीम ख़ान"],"explanation":"यह आदेश लाहौर के नायब सूबेदार मुनीम ख़ान को मिला।"},
+    {"stem":"ਜ਼ਫ਼ਰਨਾਮਾ ਮਿਲਣ ’ਤੇ ਔਰੰਗਜ਼ੇਬ ਨੇ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦੀ ਦੱਖਣ ਦੀ ਯਾਤਰਾ ਦਾ ਪ੍ਰਬੰਧ ਕਿਸ ਨੂੰ ਸੌਂਪਿਆ?","options":["ਵਜ਼ੀਰ ਖ਼ਾਨ","ਪੈਂਦੇ ਖ਼ਾਨ","ਉਸਮਾਨ ਖ਼ਾਨ","ਮੁਨੀਮ ਖ਼ਾਨ"],"explanation":"ਇਹ ਹੁਕਮ ਲਾਹੌਰ ਦੇ ਨਾਇਬ ਸੂਬੇਦਾਰ ਮੁਨੀਮ ਖ਼ਾਨ ਨੂੰ ਮਿਲਿਆ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-gobind-singh-sahib/
+  G("PGK-001-GAP-341","gurus","Medium",2,
+    {"stem":"Which prince received military support from Guru Gobind Singh at Jajau in 1707?","options":["Azam Shah","Kam Bakhsh","Muazzam","Dara Shikoh"],"explanation":"Muazzam won at Jajau and took the title Bahadur Shah."},
+    {"stem":"1707 में जाजऊ की लड़ाई में गुरु गोबिंद सिंह जी ने किस शहज़ादे की सैनिक सहायता की?","options":["आज़म शाह","काम बख़्श","मुअज़्ज़म","दारा शिकोह"],"explanation":"मुअज़्ज़म जाजऊ में जीतकर बहादुर शाह की उपाधि के साथ गद्दी पर बैठा।"},
+    {"stem":"1707 ਵਿੱਚ ਜਾਜਊ ਦੀ ਲੜਾਈ ਵੇਲੇ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੇ ਕਿਹੜੇ ਸ਼ਹਿਜ਼ਾਦੇ ਦੀ ਫ਼ੌਜੀ ਮਦਦ ਕੀਤੀ?","options":["ਆਜ਼ਮ ਸ਼ਾਹ","ਕਾਮ ਬਖ਼ਸ਼","ਮੁਅੱਜ਼ਮ","ਦਾਰਾ ਸ਼ਿਕੋਹ"],"explanation":"ਜਾਜਊ ਵਿੱਚ ਜਿੱਤ ਮਗਰੋਂ ਮੁਅੱਜ਼ਮ ਬਹਾਦਰ ਸ਼ਾਹ ਦਾ ਖ਼ਿਤਾਬ ਧਾਰ ਕੇ ਤਖ਼ਤ ਉੱਤੇ ਬੈਠਾ।"}),
+  // https://www.thesikhencyclopedia.com/muslims-rulers-and-sufi-saints/abd-us-samad-khan/
+  G("PGK-001-GAP-342","banda","Hard",1,
+    {"stem":"Where was Zakariya Khan posted as faujdar to assist his father Abdus Samad Khan against Banda Singh Bahadur?","options":["Sirhind","Jammu","Lahore","Samana"],"explanation":"The father became governor of Lahore and the son was posted to Jammu."},
+    {"stem":"बंदा सिंह बहादुर के विरुद्ध अपने पिता अब्दुस समद ख़ान की सहायता के लिए ज़करिया ख़ान को कहाँ का फ़ौजदार बनाया गया?","options":["सरहिंद","जम्मू","लाहौर","समाना"],"explanation":"पिता को लाहौर का सूबेदार और पुत्र को जम्मू का फ़ौजदार बनाया गया।"},
+    {"stem":"ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਵਿਰੁੱਧ ਆਪਣੇ ਪਿਤਾ ਅਬਦੁਸ ਸਮਦ ਖ਼ਾਨ ਦੀ ਮਦਦ ਲਈ ਜ਼ਕਰੀਆ ਖ਼ਾਨ ਨੂੰ ਕਿੱਥੋਂ ਦਾ ਫ਼ੌਜਦਾਰ ਬਣਾਇਆ ਗਿਆ?","options":["ਸਰਹਿੰਦ","ਜੰਮੂ","ਲਾਹੌਰ","ਸਮਾਣਾ"],"explanation":"ਪਿਤਾ ਨੂੰ ਲਾਹੌਰ ਦਾ ਸੂਬੇਦਾਰ ਤੇ ਪੁੱਤਰ ਨੂੰ ਜੰਮੂ ਦਾ ਫ਼ੌਜਦਾਰ ਬਣਾਇਆ ਗਿਆ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/writings-by-non-sikhs-on-sikhs-and-punjab/ibratnamah/
+  G("PGK-001-GAP-343","banda","Hard",1,
+    {"stem":"Which emperor sent Amin Khan and Rustam Dil Khan against Banda Singh Bahadur on returning from the Deccan?","options":["Aurangzeb","Bahadur Shah I","Jahandar Shah","Farrukhsiyar"],"explanation":"Bahadur Shah sent the two commanders to recover lost territory."},
+    {"stem":"दक्कन से लौटकर किस बादशाह ने अमीन ख़ान और रुस्तम दिल ख़ान को बंदा सिंह बहादुर के विरुद्ध भेजा?","options":["औरंगज़ेब","बहादुर शाह प्रथम","जहाँदार शाह","फ़र्रुख़सियर"],"explanation":"बहादुर शाह ने खोए हुए इलाकों पर फिर से कब्ज़ा करने के लिए दोनों को भेजा।"},
+    {"stem":"ਦੱਖਣ ਤੋਂ ਪਰਤ ਕੇ ਕਿਹੜੇ ਬਾਦਸ਼ਾਹ ਨੇ ਅਮੀਨ ਖ਼ਾਨ ਤੇ ਰੁਸਤਮ ਦਿਲ ਖ਼ਾਨ ਨੂੰ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਵਿਰੁੱਧ ਭੇਜਿਆ?","options":["ਔਰੰਗਜ਼ੇਬ","ਬਹਾਦਰ ਸ਼ਾਹ ਪਹਿਲਾ","ਜਹਾਂਦਾਰ ਸ਼ਾਹ","ਫ਼ਰੁਖ਼ਸੀਅਰ"],"explanation":"ਬਹਾਦਰ ਸ਼ਾਹ ਨੇ ਹੱਥੋਂ ਨਿਕਲੇ ਇਲਾਕੇ ਮੁੜ ਜਿੱਤਣ ਲਈ ਦੋਵਾਂ ਨੂੰ ਭੇਜਿਆ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-tegh-bahadur-sahib/
+  G("PGK-001-GAP-344","gurus","Medium",2,
+    {"stem":"Who cremated Guru Tegh Bahadur’s body by setting fire to his own house?","options":["Bhai Jaita","Makhan Shah Lubana","Lakhi Shah Vanjara","Todar Mal"],"explanation":"Lakhi Shah Vanjara brought the body home in Delhi and performed the last rites there."},
+    {"stem":"अपने घर को आग लगाकर गुरु तेग बहादुर जी के शरीर का अंतिम संस्कार किसने किया?","options":["भाई जैता जी","मक्खन शाह लुबाणा","लक्खी शाह वणजारा","टोडर मल"],"explanation":"लक्खी शाह वणजारा दिल्ली में गुरु जी का शरीर अपने घर ले गए और वहीं अंतिम संस्कार किया।"},
+    {"stem":"ਆਪਣੇ ਘਰ ਨੂੰ ਅੱਗ ਲਾ ਕੇ ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਦੇ ਧੜ ਦਾ ਸਸਕਾਰ ਕਿਸ ਨੇ ਕੀਤਾ?","options":["ਭਾਈ ਜੈਤਾ ਜੀ","ਮੱਖਣ ਸ਼ਾਹ ਲੁਬਾਣਾ","ਲੱਖੀ ਸ਼ਾਹ ਵਣਜਾਰਾ","ਟੋਡਰ ਮੱਲ"],"explanation":"ਲੱਖੀ ਸ਼ਾਹ ਵਣਜਾਰਾ ਦਿੱਲੀ ਵਿੱਚ ਗੁਰੂ ਜੀ ਦਾ ਧੜ ਆਪਣੇ ਘਰ ਲੈ ਗਏ ਤੇ ਉੱਥੇ ਹੀ ਸਸਕਾਰ ਕੀਤਾ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-tegh-bahadur-sahib/
+  G("PGK-001-GAP-345","gurus","Medium",0,
+    {"stem":"Who taught Gurbani to Guru Tegh Bahadur in his childhood?","options":["Bhai Gurdas","Baba Buddha","Bhai Mani Singh","Bhai Nand Lal"],"explanation":"Bhai Gurdas taught him Gurbani alongside his early schooling in Amritsar."},
+    {"stem":"गुरु तेग बहादुर जी को बचपन में गुरबाणी की शिक्षा किसने दी?","options":["भाई गुरदास जी","बाबा बुड्ढा जी","भाई मनी सिंह जी","भाई नंद लाल जी"],"explanation":"अमृतसर में आरंभिक पढ़ाई के दौरान भाई गुरदास जी ने उन्हें गुरबाणी सिखाई।"},
+    {"stem":"ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਨੂੰ ਬਚਪਨ ਵਿੱਚ ਗੁਰਬਾਣੀ ਦੀ ਸਿੱਖਿਆ ਕਿਸ ਨੇ ਦਿੱਤੀ?","options":["ਭਾਈ ਗੁਰਦਾਸ ਜੀ","ਬਾਬਾ ਬੁੱਢਾ ਜੀ","ਭਾਈ ਮਨੀ ਸਿੰਘ ਜੀ","ਭਾਈ ਨੰਦ ਲਾਲ ਜੀ"],"explanation":"ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਮੁੱਢਲੀ ਪੜ੍ਹਾਈ ਵੇਲੇ ਭਾਈ ਗੁਰਦਾਸ ਜੀ ਨੇ ਉਨ੍ਹਾਂ ਨੂੰ ਗੁਰਬਾਣੀ ਦੀ ਸਿੱਖਿਆ ਦਿੱਤੀ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-gobind-singh-sahib/
+  G("PGK-001-GAP-346","gurus","Easy",1,
+    {"stem":"Who was the first to answer Guru Gobind Singh’s call at Anandpur on Vaisakhi in 1699?","options":["Bhai Dharam Singh","Bhai Daya Singh","Bhai Mohkam Singh","Bhai Sahib Singh"],"explanation":"Daya Ram of Lahore became Bhai Daya Singh after initiation."},
+    {"stem":"1699 की बैसाखी पर आनंदपुर में गुरु गोबिंद सिंह जी के आह्वान पर सबसे पहले कौन आगे आया?","options":["भाई धरम सिंह जी","भाई दया सिंह जी","भाई मोहकम सिंह जी","भाई साहिब सिंह जी"],"explanation":"लाहौर के दया राम अमृत छकने के बाद भाई दया सिंह जी कहलाए।"},
+    {"stem":"1699 ਦੀ ਵਿਸਾਖੀ ਨੂੰ ਅਨੰਦਪੁਰ ਵਿਖੇ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦੇ ਸੱਦੇ ’ਤੇ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਕੌਣ ਅੱਗੇ ਆਇਆ?","options":["ਭਾਈ ਧਰਮ ਸਿੰਘ ਜੀ","ਭਾਈ ਦਇਆ ਸਿੰਘ ਜੀ","ਭਾਈ ਮੋਹਕਮ ਸਿੰਘ ਜੀ","ਭਾਈ ਸਾਹਿਬ ਸਿੰਘ ਜੀ"],"explanation":"ਲਾਹੌਰ ਦੇ ਦਇਆ ਰਾਮ ਅੰਮ੍ਰਿਤ ਛਕਣ ਪਿੱਛੋਂ ਭਾਈ ਦਇਆ ਸਿੰਘ ਜੀ ਅਖਵਾਏ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-gobind-singh-sahib/
+  G("PGK-001-GAP-347","gurus","Medium",1,
+    {"stem":"Which of the Panj Pyare came from Hastinapur?","options":["Bhai Himmat Singh","Bhai Dharam Singh","Bhai Sahib Singh","Bhai Mohkam Singh"],"explanation":"Dharam Das of Hastinapur was the second to step forward. After initiation he was named Dharam Singh."},
+    {"stem":"पंज प्यारों में से कौन हस्तिनापुर से थे?","options":["भाई हिम्मत सिंह जी","भाई धरम सिंह जी","भाई साहिब सिंह जी","भाई मोहकम सिंह जी"],"explanation":"हस्तिनापुर के धरम दास दूसरे स्थान पर आगे आए। अमृत छकने के बाद उनका नाम धरम सिंह रखा गया।"},
+    {"stem":"ਪੰਜ ਪਿਆਰਿਆਂ ਵਿੱਚੋਂ ਕੌਣ ਹਸਤਿਨਾਪੁਰ ਤੋਂ ਸਨ?","options":["ਭਾਈ ਹਿੰਮਤ ਸਿੰਘ ਜੀ","ਭਾਈ ਧਰਮ ਸਿੰਘ ਜੀ","ਭਾਈ ਸਾਹਿਬ ਸਿੰਘ ਜੀ","ਭਾਈ ਮੋਹਕਮ ਸਿੰਘ ਜੀ"],"explanation":"ਹਸਤਿਨਾਪੁਰ ਦੇ ਧਰਮ ਦਾਸ ਦੂਜੇ ਨੰਬਰ ’ਤੇ ਅੱਗੇ ਆਏ। ਅੰਮ੍ਰਿਤ ਛਕਣ ਮਗਰੋਂ ਉਨ੍ਹਾਂ ਦਾ ਨਾਂ ਧਰਮ ਸਿੰਘ ਰੱਖਿਆ ਗਿਆ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-gobind-singh-sahib/
+  G("PGK-001-GAP-348","gurus","Hard",3,
+    {"stem":"Which of the Panj Pyare is correctly matched with his hometown?","options":["Bhai Himmat Singh — Bidar","Bhai Sahib Singh — Lahore","Bhai Daya Singh — Puri","Bhai Mohkam Singh — Dwarka"],"explanation":"Bhai Mohkam Singh came from Dwarka. His earlier name was Mohkam Chand."},
+    {"stem":"पंज प्यारों में से किसका अपने मूल नगर से सही मिलान हुआ है?","options":["भाई हिम्मत सिंह जी — बीदर","भाई साहिब सिंह जी — लाहौर","भाई दया सिंह जी — पुरी","भाई मोहकम सिंह जी — द्वारका"],"explanation":"भाई मोहकम सिंह जी द्वारका से थे। उनका पहले का नाम मोहकम चंद था।"},
+    {"stem":"ਪੰਜ ਪਿਆਰਿਆਂ ਵਿੱਚੋਂ ਕਿਸ ਦਾ ਆਪਣੇ ਜੱਦੀ ਸ਼ਹਿਰ ਨਾਲ ਸਹੀ ਮੇਲ ਹੈ?","options":["ਭਾਈ ਹਿੰਮਤ ਸਿੰਘ ਜੀ — ਬਿਦਰ","ਭਾਈ ਸਾਹਿਬ ਸਿੰਘ ਜੀ — ਲਾਹੌਰ","ਭਾਈ ਦਇਆ ਸਿੰਘ ਜੀ — ਪੁਰੀ","ਭਾਈ ਮੋਹਕਮ ਸਿੰਘ ਜੀ — ਦੁਆਰਕਾ"],"explanation":"ਭਾਈ ਮੋਹਕਮ ਸਿੰਘ ਜੀ ਦੁਆਰਕਾ ਤੋਂ ਸਨ। ਉਨ੍ਹਾਂ ਦਾ ਪਹਿਲਾ ਨਾਂ ਮੋਹਕਮ ਚੰਦ ਸੀ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-gobind-singh-sahib/
+  G("PGK-001-GAP-349","gurus","Hard",2,
+    {"stem":"Which two of the Panj Pyare came from Jagannath Puri and Bidar, respectively?","options":["Bhai Sahib Singh — Bhai Himmat Singh","Bhai Mohkam Singh — Bhai Dharam Singh","Bhai Himmat Singh — Bhai Sahib Singh","Bhai Dharam Singh — Bhai Mohkam Singh"],"explanation":"Bhai Himmat Singh came from Puri in Odisha and Bhai Sahib Singh from Bidar in Karnataka."},
+    {"stem":"जगन्नाथ पुरी और बीदर से क्रमशः कौन-से दो पंज प्यारे आए थे?","options":["भाई साहिब सिंह जी — भाई हिम्मत सिंह जी","भाई मोहकम सिंह जी — भाई धरम सिंह जी","भाई हिम्मत सिंह जी — भाई साहिब सिंह जी","भाई धरम सिंह जी — भाई मोहकम सिंह जी"],"explanation":"भाई हिम्मत सिंह जी ओडिशा के पुरी से और भाई साहिब सिंह जी कर्नाटक के बीदर से थे।"},
+    {"stem":"ਜਗਨਨਾਥ ਪੁਰੀ ਤੇ ਬਿਦਰ ਤੋਂ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਦੋ ਪਿਆਰੇ ਆਏ ਸਨ?","options":["ਭਾਈ ਸਾਹਿਬ ਸਿੰਘ ਜੀ — ਭਾਈ ਹਿੰਮਤ ਸਿੰਘ ਜੀ","ਭਾਈ ਮੋਹਕਮ ਸਿੰਘ ਜੀ — ਭਾਈ ਧਰਮ ਸਿੰਘ ਜੀ","ਭਾਈ ਹਿੰਮਤ ਸਿੰਘ ਜੀ — ਭਾਈ ਸਾਹਿਬ ਸਿੰਘ ਜੀ","ਭਾਈ ਧਰਮ ਸਿੰਘ ਜੀ — ਭਾਈ ਮੋਹਕਮ ਸਿੰਘ ਜੀ"],"explanation":"ਭਾਈ ਹਿੰਮਤ ਸਿੰਘ ਜੀ ਓਡੀਸ਼ਾ ਦੇ ਪੁਰੀ ਤੋਂ ਤੇ ਭਾਈ ਸਾਹਿਬ ਸਿੰਘ ਜੀ ਕਰਨਾਟਕ ਦੇ ਬਿਦਰ ਤੋਂ ਸਨ।"}),
+  // https://www.thesikhencyclopedia.com/famous-sikh-personalities/kanhaiya-bhai/
+  G("PGK-001-GAP-350","gurus","Medium",2,
+    {"stem":"Who gave water to wounded soldiers on both sides during the fighting at Anandpur?","options":["Bhai Bachittar Singh","Bhai Mahan Singh","Bhai Kanhaiya","Bhai Mani Singh"],"explanation":"Bhai Kanhaiya served the wounded without asking which army they belonged to."},
+    {"stem":"आनंदपुर में लड़ाई के दौरान दोनों पक्षों के घायल सैनिकों को पानी किसने पिलाया?","options":["भाई बचित्तर सिंह जी","भाई महान सिंह जी","भाई कन्हैया जी","भाई मनी सिंह जी"],"explanation":"भाई कन्हैया जी ने घायलों की सेवा करते समय अपना और पराया नहीं देखा।"},
+    {"stem":"ਅਨੰਦਪੁਰ ਦੀ ਲੜਾਈ ਵੇਲੇ ਦੋਵਾਂ ਧਿਰਾਂ ਦੇ ਜ਼ਖ਼ਮੀ ਸਿਪਾਹੀਆਂ ਨੂੰ ਪਾਣੀ ਕਿਸ ਨੇ ਪਿਲਾਇਆ?","options":["ਭਾਈ ਬਚਿੱਤਰ ਸਿੰਘ ਜੀ","ਭਾਈ ਮਹਾਂ ਸਿੰਘ ਜੀ","ਭਾਈ ਘਨੱਈਆ ਜੀ","ਭਾਈ ਮਨੀ ਸਿੰਘ ਜੀ"],"explanation":"ਭਾਈ ਘਨੱਈਆ ਜੀ ਨੇ ਜ਼ਖ਼ਮੀਆਂ ਦੀ ਸੇਵਾ ਕਰਦਿਆਂ ਆਪਣੇ ਤੇ ਪਰਾਏ ਦਾ ਫ਼ਰਕ ਨਹੀਂ ਕੀਤਾ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-gobind-singh-sahib/
+  G("PGK-001-GAP-351","gurus","Medium",3,
+    {"stem":"Who helped Guru Gobind Singh escape pursuit after the Battle of Chamkaur?","options":["Rai Kalha — Todar Mal","Lakhi Shah Vanjara — Makhan Shah Lubana","Munim Khan — Usman Khan","Gani Khan — Nabi Khan"],"explanation":"Gani Khan and Nabi Khan helped the Guru travel safely towards Malwa."},
+    {"stem":"चमकौर की लड़ाई के बाद पीछा कर रही सेना से बचने में गुरु गोबिंद सिंह जी की मदद किस जोड़ी ने की?","options":["राय कल्हा — टोडर मल","लक्खी शाह वणजारा — मक्खन शाह लुबाणा","मुनीम ख़ान — उस्मान ख़ान","गनी ख़ान — नबी ख़ान"],"explanation":"गनी ख़ान और नबी ख़ान ने गुरु जी को सुरक्षित मालवा की ओर जाने में मदद दी।"},
+    {"stem":"ਚਮਕੌਰ ਦੀ ਲੜਾਈ ਮਗਰੋਂ ਪਿੱਛਾ ਕਰ ਰਹੀ ਫ਼ੌਜ ਤੋਂ ਬਚਣ ਵਿੱਚ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦੀ ਮਦਦ ਕਿਹੜੀ ਜੋੜੀ ਨੇ ਕੀਤੀ?","options":["ਰਾਇ ਕੱਲ੍ਹਾ — ਟੋਡਰ ਮੱਲ","ਲੱਖੀ ਸ਼ਾਹ ਵਣਜਾਰਾ — ਮੱਖਣ ਸ਼ਾਹ ਲੁਬਾਣਾ","ਮੁਨੀਮ ਖ਼ਾਨ — ਉਸਮਾਨ ਖ਼ਾਨ","ਗਨੀ ਖ਼ਾਨ — ਨਬੀ ਖ਼ਾਨ"],"explanation":"ਗਨੀ ਖ਼ਾਨ ਤੇ ਨਬੀ ਖ਼ਾਨ ਨੇ ਗੁਰੂ ਜੀ ਨੂੰ ਸੁਰੱਖਿਅਤ ਮਾਲਵੇ ਵੱਲ ਜਾਣ ਵਿੱਚ ਮਦਦ ਦਿੱਤੀ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-gobind-singh-sahib/
+  G("PGK-001-GAP-352","gurus","Medium",0,
+    {"stem":"Who assisted Guru Gobind Singh at Raikot on his way to Dina?","options":["Rai Kalha","Todar Mal","Makhan Shah Lubana","Lakhi Shah Vanjara"],"explanation":"Rai Kalha of Raikot helped the Guru on his journey through Malwa."},
+    {"stem":"दीना जाते समय रायकोट में गुरु गोबिंद सिंह जी की सहायता किसने की?","options":["राय कल्हा","टोडर मल","मक्खन शाह लुबाणा","लक्खी शाह वणजारा"],"explanation":"मालवा की यात्रा में रायकोट के राय कल्हा ने गुरु जी की सहायता की।"},
+    {"stem":"ਦੀਨੇ ਜਾਂਦਿਆਂ ਰਾਏਕੋਟ ਵਿੱਚ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦੀ ਮਦਦ ਕਿਸ ਨੇ ਕੀਤੀ?","options":["ਰਾਇ ਕੱਲ੍ਹਾ","ਟੋਡਰ ਮੱਲ","ਮੱਖਣ ਸ਼ਾਹ ਲੁਬਾਣਾ","ਲੱਖੀ ਸ਼ਾਹ ਵਣਜਾਰਾ"],"explanation":"ਮਾਲਵੇ ਦੇ ਸਫ਼ਰ ਦੌਰਾਨ ਰਾਏਕੋਟ ਦੇ ਰਾਇ ਕੱਲ੍ਹਾ ਨੇ ਗੁਰੂ ਜੀ ਦੀ ਮਦਦ ਕੀਤੀ।"}),
+  // https://www.thesikhencyclopedia.com/mahan-singh-bhai/
+  G("PGK-001-GAP-353","gurus","Medium",0,
+    {"stem":"According to Sikh tradition, who asked Guru Gobind Singh to tear up the bedava at Khidrana?","options":["Bhai Mahan Singh","Bhai Bachittar Singh","Bhai Daya Singh","Bhai Mani Singh"],"explanation":"The wounded Bhai Mahan Singh asked the Guru to cancel the written renunciation."},
+    {"stem":"सिख परंपरा के अनुसार खिदराणा में गुरु गोबिंद सिंह जी से बेदावा फाड़ने की विनती किसने की?","options":["भाई महान सिंह जी","भाई बचित्तर सिंह जी","भाई दया सिंह जी","भाई मनी सिंह जी"],"explanation":"घायल भाई महान सिंह जी ने गुरु जी से संबंध तोड़ने वाला पत्र फाड़ने की विनती की।"},
+    {"stem":"ਸਿੱਖ ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਖਿਦਰਾਣੇ ਵਿੱਚ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੂੰ ਬੇਦਾਵਾ ਪਾੜਨ ਦੀ ਬੇਨਤੀ ਕਿਸ ਨੇ ਕੀਤੀ?","options":["ਭਾਈ ਮਹਾਂ ਸਿੰਘ ਜੀ","ਭਾਈ ਬਚਿੱਤਰ ਸਿੰਘ ਜੀ","ਭਾਈ ਦਇਆ ਸਿੰਘ ਜੀ","ਭਾਈ ਮਨੀ ਸਿੰਘ ਜੀ"],"explanation":"ਜ਼ਖ਼ਮੀ ਭਾਈ ਮਹਾਂ ਸਿੰਘ ਜੀ ਨੇ ਗੁਰੂ ਜੀ ਨੂੰ ਉਹ ਕਾਗਜ਼ ਪਾੜਨ ਦੀ ਬੇਨਤੀ ਕੀਤੀ ਜਿਸ ਉੱਤੇ ਸਿੱਖਾਂ ਨੇ ਬੇਦਾਵਾ ਲਿਖਿਆ ਸੀ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-gobind-singh-sahib/
+  G("PGK-001-GAP-354","gurus","Easy",1,
+    {"stem":"Who led the Sikhs remembered as the Chali Mukte back into battle at Khidrana?","options":["Mata Sundari","Mai Bhago","Mata Sahib Kaur","Bibi Bhani"],"explanation":"Mai Bhago led the Sikhs who had earlier left Anandpur during the siege."},
+    {"stem":"खिदराणा में चालीस मुक्तों के नाम से याद किए जाने वाले सिखों की अगुआई किसने की?","options":["माता सुंदरी जी","माई भागो","माता साहिब कौर जी","बीबी भानी जी"],"explanation":"माई भागो ने उन सिखों की अगुआई की जो घेराबंदी के दौरान आनंदपुर छोड़ गए थे।"},
+    {"stem":"ਖਿਦਰਾਣੇ ਵਿੱਚ ਚਾਲੀ ਮੁਕਤਿਆਂ ਵਜੋਂ ਯਾਦ ਕੀਤੇ ਜਾਂਦੇ ਸਿੱਖਾਂ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?","options":["ਮਾਤਾ ਸੁੰਦਰੀ ਜੀ","ਮਾਈ ਭਾਗੋ","ਮਾਤਾ ਸਾਹਿਬ ਕੌਰ ਜੀ","ਬੀਬੀ ਭਾਨੀ ਜੀ"],"explanation":"ਮਾਈ ਭਾਗੋ ਨੇ ਉਨ੍ਹਾਂ ਸਿੱਖਾਂ ਦੀ ਅਗਵਾਈ ਕੀਤੀ ਜੋ ਘੇਰਾਬੰਦੀ ਵੇਲੇ ਅਨੰਦਪੁਰ ਛੱਡ ਗਏ ਸਨ।"}),
+  // https://www.thesikhencyclopedia.com/baj-singh/
+  G("PGK-001-GAP-355","banda","Hard",3,
+    {"stem":"Who commanded the right wing of Banda Singh Bahadur’s army at Chappar Chiri?","options":["Fateh Singh","Kahan Singh","Binod Singh","Baj Singh"],"explanation":"Baj Singh led the right wing and confronted Wazir Khan in battle."},
+    {"stem":"चप्पड़चिड़ी की लड़ाई में बंदा सिंह बहादुर की सेना के दाएँ हिस्से की कमान किसके पास थी?","options":["फतेह सिंह","काहन सिंह","बिनोद सिंह","बाज सिंह"],"explanation":"बाज सिंह ने दाएँ हिस्से की अगुआई की और युद्ध में वज़ीर ख़ान का सामना किया।"},
+    {"stem":"ਚੱਪੜਚਿੜੀ ਦੀ ਲੜਾਈ ਵਿੱਚ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦੀ ਫ਼ੌਜ ਦੇ ਸੱਜੇ ਪਾਸੇ ਦੀ ਕਮਾਨ ਕਿਸ ਕੋਲ ਸੀ?","options":["ਫ਼ਤਹਿ ਸਿੰਘ","ਕਾਹਨ ਸਿੰਘ","ਬਿਨੋਦ ਸਿੰਘ","ਬਾਜ ਸਿੰਘ"],"explanation":"ਬਾਜ ਸਿੰਘ ਨੇ ਸੱਜੇ ਪਾਸੇ ਦੀ ਅਗਵਾਈ ਕੀਤੀ ਤੇ ਲੜਾਈ ਵਿੱਚ ਵਜ਼ੀਰ ਖ਼ਾਨ ਦਾ ਸਾਹਮਣਾ ਕੀਤਾ।"}),
+  // https://www.thesikhencyclopedia.com/writings-by-non-sikhs-on-sikhs-and-punjab/tuzuk-i-jahanglri/
+  G("PGK-001-GAP-356","gurus","Medium",2,
+    {"stem":"Which Mughal memoir records the meeting of Prince Khusrau with Guru Arjan?","options":["Muntakhab-ul-Lubab","Dabistan-i-Mazahib","Tuzuk-i-Jahangiri","Ibratnama"],"explanation":"Jahangir described the episode in his Persian memoir, the Tuzuk-i-Jahangiri."},
+    {"stem":"शहज़ादे ख़ुसरो और गुरु अर्जन देव जी की भेंट का उल्लेख किस मुग़ल संस्मरण ग्रंथ में मिलता है?","options":["मुंतख़ब-उल-लुबाब","दबिस्तान-ए-मज़ाहिब","तुज़ुक-ए-जहाँगीरी","इबरतनामा"],"explanation":"जहाँगीर ने फ़ारसी में लिखे अपने संस्मरण तुज़ुक-ए-जहाँगीरी में इस घटना का ज़िक्र किया है।"},
+    {"stem":"ਸ਼ਹਿਜ਼ਾਦਾ ਖ਼ੁਸਰੋ ਤੇ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੀ ਮੁਲਾਕਾਤ ਦਾ ਜ਼ਿਕਰ ਕਿਹੜੀ ਮੁਗ਼ਲ ਸਵੈਜੀਵਨੀ ਵਿੱਚ ਮਿਲਦਾ ਹੈ?","options":["ਮੁੰਤਖ਼ਬ-ਉਲ-ਲੁਬਾਬ","ਦਬਿਸਤਾਨ-ਏ-ਮਜ਼ਾਹਿਬ","ਤੁਜ਼ਕ-ਏ-ਜਹਾਂਗੀਰੀ","ਇਬਰਤਨਾਮਾ"],"explanation":"ਜਹਾਂਗੀਰ ਨੇ ਫ਼ਾਰਸੀ ਵਿੱਚ ਲਿਖੀ ਆਪਣੀ ਸਵੈਜੀਵਨੀ ਤੁਜ਼ਕ-ਏ-ਜਹਾਂਗੀਰੀ ਵਿੱਚ ਇਸ ਘਟਨਾ ਦਾ ਜ਼ਿਕਰ ਕੀਤਾ ਹੈ।"}),
+  // https://www.thesikhencyclopedia.com/dabistan-i-mazahib/
+  G("PGK-001-GAP-357","gurus","Medium",2,
+    {"stem":"Which seventeenth-century Persian work surveys several religions, including early Sikhism?","options":["Ibratnama","Muntakhab-ul-Lubab","Dabistan-i-Mazahib","Tuzuk-i-Jahangiri"],"explanation":"The Dabistan-i-Mazahib describes the beliefs and practices of different religious communities."},
+    {"stem":"सत्रहवीं सदी के किस फ़ारसी ग्रंथ में सिख धर्म के शुरुआती दौर समेत कई धर्मों का वर्णन है?","options":["इबरतनामा","मुंतख़ब-उल-लुबाब","दबिस्तान-ए-मज़ाहिब","तुज़ुक-ए-जहाँगीरी"],"explanation":"दबिस्तान-ए-मज़ाहिब में अलग-अलग समुदायों की धार्मिक मान्यताओं और रीति-रिवाजों का वर्णन है।"},
+    {"stem":"ਸਤਾਰ੍ਹਵੀਂ ਸਦੀ ਦੇ ਕਿਹੜੇ ਫ਼ਾਰਸੀ ਗ੍ਰੰਥ ਵਿੱਚ ਸਿੱਖ ਧਰਮ ਦੇ ਮੁੱਢਲੇ ਦੌਰ ਸਮੇਤ ਕਈ ਧਰਮਾਂ ਦਾ ਵੇਰਵਾ ਹੈ?","options":["ਇਬਰਤਨਾਮਾ","ਮੁੰਤਖ਼ਬ-ਉਲ-ਲੁਬਾਬ","ਦਬਿਸਤਾਨ-ਏ-ਮਜ਼ਾਹਿਬ","ਤੁਜ਼ਕ-ਏ-ਜਹਾਂਗੀਰੀ"],"explanation":"ਦਬਿਸਤਾਨ-ਏ-ਮਜ਼ਾਹਿਬ ਵਿੱਚ ਵੱਖ-ਵੱਖ ਭਾਈਚਾਰਿਆਂ ਦੇ ਧਾਰਮਿਕ ਵਿਸ਼ਵਾਸਾਂ ਤੇ ਰੀਤਾਂ ਦਾ ਵੇਰਵਾ ਹੈ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-gobind-singh-sahib/
+  G("PGK-001-GAP-358","gurus","Easy",2,
+    {"stem":"In which language did Guru Gobind Singh compose the Zafarnama?","options":["Braj","Punjabi","Persian","Arabic"],"explanation":"The Zafarnama is a letter in Persian verse addressed to Aurangzeb."},
+    {"stem":"गुरु गोबिंद सिंह जी ने ज़फ़रनामा किस भाषा में लिखा था?","options":["ब्रजभाषा","पंजाबी","फ़ारसी","अरबी"],"explanation":"ज़फ़रनामा औरंगज़ेब को संबोधित फ़ारसी में लिखा काव्यात्मक पत्र है।"},
+    {"stem":"ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੇ ਜ਼ਫ਼ਰਨਾਮਾ ਕਿਹੜੀ ਭਾਸ਼ਾ ਵਿੱਚ ਲਿਖਿਆ ਸੀ?","options":["ਬ੍ਰਜ ਭਾਸ਼ਾ","ਪੰਜਾਬੀ","ਫ਼ਾਰਸੀ","ਅਰਬੀ"],"explanation":"ਜ਼ਫ਼ਰਨਾਮਾ ਔਰੰਗਜ਼ੇਬ ਨੂੰ ਫ਼ਾਰਸੀ ਵਿੱਚ ਕਵਿਤਾ ਦੇ ਰੂਪ ਵਿੱਚ ਲਿਖੀ ਚਿੱਠੀ ਹੈ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/sri-guru-granth-sahib-and-guru-gobind-singhs-bani/zafarnamah/
+  G("PGK-001-GAP-359","gurus","Medium",0,
+    {"stem":"Which two Sikhs carried the Zafarnama to Aurangzeb?","options":["Bhai Daya Singh — Bhai Dharam Singh","Bhai Himmat Singh — Bhai Mohkam Singh","Bhai Sahib Singh — Bhai Daya Singh","Bhai Dharam Singh — Bhai Himmat Singh"],"explanation":"Bhai Daya Singh and Bhai Dharam Singh carried the letter to the emperor’s camp at Ahmadnagar."},
+    {"stem":"ज़फ़रनामा औरंगज़ेब तक पहुँचाने के लिए किन दो सिखों को भेजा गया था?","options":["भाई दया सिंह जी — भाई धरम सिंह जी","भाई हिम्मत सिंह जी — भाई मोहकम सिंह जी","भाई साहिब सिंह जी — भाई दया सिंह जी","भाई धरम सिंह जी — भाई हिम्मत सिंह जी"],"explanation":"भाई दया सिंह जी और भाई धरम सिंह जी पत्र लेकर अहमदनगर में बादशाह की छावनी में गए।"},
+    {"stem":"ਜ਼ਫ਼ਰਨਾਮਾ ਔਰੰਗਜ਼ੇਬ ਤੱਕ ਪਹੁੰਚਾਉਣ ਲਈ ਕਿਹੜੇ ਦੋ ਸਿੱਖਾਂ ਨੂੰ ਭੇਜਿਆ ਗਿਆ ਸੀ?","options":["ਭਾਈ ਦਇਆ ਸਿੰਘ ਜੀ — ਭਾਈ ਧਰਮ ਸਿੰਘ ਜੀ","ਭਾਈ ਹਿੰਮਤ ਸਿੰਘ ਜੀ — ਭਾਈ ਮੋਹਕਮ ਸਿੰਘ ਜੀ","ਭਾਈ ਸਾਹਿਬ ਸਿੰਘ ਜੀ — ਭਾਈ ਦਇਆ ਸਿੰਘ ਜੀ","ਭਾਈ ਧਰਮ ਸਿੰਘ ਜੀ — ਭਾਈ ਹਿੰਮਤ ਸਿੰਘ ਜੀ"],"explanation":"ਭਾਈ ਦਇਆ ਸਿੰਘ ਜੀ ਤੇ ਭਾਈ ਧਰਮ ਸਿੰਘ ਜੀ ਚਿੱਠੀ ਲੈ ਕੇ ਅਹਿਮਦਨਗਰ ਵਿੱਚ ਬਾਦਸ਼ਾਹ ਦੀ ਛਾਉਣੀ ਵਿੱਚ ਗਏ।"}),
+  // https://www.thesikhencyclopedia.com/eighteenth-century-literature/sri-gur-sobha/
+  G("PGK-001-GAP-360","gurus","Medium",0,
+    {"stem":"Which poet at Guru Gobind Singh’s court wrote Sri Gur Sobha?","options":["Sainapati","Koer Singh","Ratan Singh Bhangu","Bhai Santokh Singh"],"explanation":"Sainapati’s poem recounts events in the Guru’s life and the rise of the Khalsa."},
+    {"stem":"गुरु गोबिंद सिंह जी के किस दरबारी कवि ने श्री गुर सोभा लिखी?","options":["सैनापति","कोइर सिंह","रतन सिंह भंगू","भाई संतोख सिंह"],"explanation":"सैनापति की इस रचना में गुरु जी के जीवन की घटनाओं और खालसा पंथ के उदय का वर्णन है।"},
+    {"stem":"ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦੇ ਕਿਹੜੇ ਦਰਬਾਰੀ ਕਵੀ ਨੇ ਸ੍ਰੀ ਗੁਰ ਸੋਭਾ ਲਿਖੀ?","options":["ਸੈਨਾਪਤੀ","ਕੋਇਰ ਸਿੰਘ","ਰਤਨ ਸਿੰਘ ਭੰਗੂ","ਭਾਈ ਸੰਤੋਖ ਸਿੰਘ"],"explanation":"ਸੈਨਾਪਤੀ ਦੀ ਇਸ ਰਚਨਾ ਵਿੱਚ ਗੁਰੂ ਜੀ ਦੇ ਜੀਵਨ ਦੀਆਂ ਘਟਨਾਵਾਂ ਅਤੇ ਖ਼ਾਲਸਾ ਪੰਥ ਦੇ ਉਭਾਰ ਦਾ ਵਰਣਨ ਹੈ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-gobind-singh-sahib/
+  G("PGK-001-GAP-361","gurus","Medium",0,
+    {"stem":"Who wrote Gurbilas Patshahi Dasvin?","options":["Koer Singh","Sainapati","Bhai Santokh Singh","Giani Gian Singh"],"explanation":"Koer Singh’s account includes the Vaisakhi gathering at Anandpur in 1699."},
+    {"stem":"गुरबिलास पातशाही दसवीं के लेखक कौन थे?","options":["कोइर सिंह","सैनापति","भाई संतोख सिंह","ज्ञानी ज्ञान सिंह"],"explanation":"कोइर सिंह ने इसमें 1699 की बैसाखी पर आनंदपुर में जुटी संगत का भी वर्णन किया है।"},
+    {"stem":"ਗੁਰਬਿਲਾਸ ਪਾਤਸ਼ਾਹੀ ਦਸਵੀਂ ਦੇ ਲੇਖਕ ਕੌਣ ਸਨ?","options":["ਕੋਇਰ ਸਿੰਘ","ਸੈਨਾਪਤੀ","ਭਾਈ ਸੰਤੋਖ ਸਿੰਘ","ਗਿਆਨੀ ਗਿਆਨ ਸਿੰਘ"],"explanation":"ਕੋਇਰ ਸਿੰਘ ਨੇ ਇਸ ਵਿੱਚ 1699 ਦੀ ਵਿਸਾਖੀ ਨੂੰ ਅਨੰਦਪੁਰ ਵਿੱਚ ਜੁੜੀ ਸੰਗਤ ਦਾ ਵੀ ਵਰਣਨ ਕੀਤਾ ਹੈ।"}),
+  // https://www.thesikhencyclopedia.com/muntakhab-ul-lubab/
+  G("PGK-001-GAP-362","banda","Hard",2,
+    {"stem":"Which Persian history by Khafi Khan describes both Guru Gobind Singh and Banda Singh Bahadur?","options":["Tuzuk-i-Jahangiri","Dabistan-i-Mazahib","Muntakhab-ul-Lubab","Ibratnama"],"explanation":"Khafi Khan wrote Muntakhab-ul-Lubab in Persian, though its title is Arabic."},
+    {"stem":"ख़ाफ़ी ख़ान के किस फ़ारसी इतिहास ग्रंथ में गुरु गोबिंद सिंह जी और बंदा सिंह बहादुर दोनों का वर्णन है?","options":["तुज़ुक-ए-जहाँगीरी","दबिस्तान-ए-मज़ाहिब","मुंतख़ब-उल-लुबाब","इबरतनामा"],"explanation":"मुंतख़ब-उल-लुबाब का शीर्षक अरबी में है, जबकि ख़ाफ़ी ख़ान ने यह ग्रंथ फ़ारसी में लिखा था।"},
+    {"stem":"ਖ਼ਾਫ਼ੀ ਖ਼ਾਨ ਦੇ ਕਿਹੜੇ ਫ਼ਾਰਸੀ ਇਤਿਹਾਸ ਗ੍ਰੰਥ ਵਿੱਚ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਅਤੇ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦੋਵਾਂ ਦਾ ਜ਼ਿਕਰ ਹੈ?","options":["ਤੁਜ਼ਕ-ਏ-ਜਹਾਂਗੀਰੀ","ਦਬਿਸਤਾਨ-ਏ-ਮਜ਼ਾਹਿਬ","ਮੁੰਤਖ਼ਬ-ਉਲ-ਲੁਬਾਬ","ਇਬਰਤਨਾਮਾ"],"explanation":"ਮੁੰਤਖ਼ਬ-ਉਲ-ਲੁਬਾਬ ਦਾ ਸਿਰਲੇਖ ਅਰਬੀ ਵਿੱਚ ਹੈ ਪਰ ਖ਼ਾਫ਼ੀ ਖ਼ਾਨ ਨੇ ਇਹ ਗ੍ਰੰਥ ਫ਼ਾਰਸੀ ਵਿੱਚ ਲਿਖਿਆ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/writings-by-non-sikhs-on-sikhs-and-punjab/ibratnamah/
+  G("PGK-001-GAP-363","banda","Hard",1,
+    {"stem":"Which work describes the procession of Banda Singh Bahadur through Delhi in an iron cage?","options":["Dabistan-i-Mazahib","Ibratnama","Tuzuk-i-Jahangiri","Muntakhab-ul-Lubab"],"explanation":"The eyewitness account in Ibratnama describes the cage mounted on an elephant."},
+    {"stem":"बंदा सिंह बहादुर को लोहे के पिंजरे में रखकर दिल्ली में घुमाने का वर्णन किस ग्रंथ में मिलता है?","options":["दबिस्तान-ए-मज़ाहिब","इबरतनामा","तुज़ुक-ए-जहाँगीरी","मुंतख़ब-उल-लुबाब"],"explanation":"इबरतनामा में दर्ज आँखों देखे विवरण के अनुसार पिंजरा हाथी पर रखा था।"},
+    {"stem":"ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੂੰ ਲੋਹੇ ਦੇ ਪਿੰਜਰੇ ਵਿੱਚ ਬਿਠਾ ਕੇ ਦਿੱਲੀ ਵਿੱਚ ਘੁਮਾਉਣ ਦਾ ਵੇਰਵਾ ਕਿਹੜੇ ਗ੍ਰੰਥ ਵਿੱਚ ਮਿਲਦਾ ਹੈ?","options":["ਦਬਿਸਤਾਨ-ਏ-ਮਜ਼ਾਹਿਬ","ਇਬਰਤਨਾਮਾ","ਤੁਜ਼ਕ-ਏ-ਜਹਾਂਗੀਰੀ","ਮੁੰਤਖ਼ਬ-ਉਲ-ਲੁਬਾਬ"],"explanation":"ਇਬਰਤਨਾਮਾ ਵਿੱਚ ਦਰਜ ਅੱਖੀਂ ਡਿੱਠੇ ਹਾਲ ਅਨੁਸਾਰ ਪਿੰਜਰਾ ਹਾਥੀ ਉੱਤੇ ਰੱਖਿਆ ਸੀ।"}),
+  // https://www.thesikhencyclopedia.com/nineteenth-century-literature/prachin-panth-prakash/
+  G("PGK-001-GAP-364","literature","Medium",3,
+    {"stem":"Who wrote Prachin Panth Prakash?","options":["Giani Gian Singh","Bhai Santokh Singh","Sainapati","Ratan Singh Bhangu"],"explanation":"Ratan Singh Bhangu narrated Sikh history in Punjabi verse in this work."},
+    {"stem":"प्राचीन पंथ प्रकाश किसने लिखा?","options":["ज्ञानी ज्ञान सिंह","भाई संतोख सिंह","सैनापति","रतन सिंह भंगू"],"explanation":"रतन सिंह भंगू ने इस ग्रंथ में पंजाबी कविता के माध्यम से सिख इतिहास लिखा।"},
+    {"stem":"ਪ੍ਰਾਚੀਨ ਪੰਥ ਪ੍ਰਕਾਸ਼ ਕਿਸ ਨੇ ਲਿਖਿਆ?","options":["ਗਿਆਨੀ ਗਿਆਨ ਸਿੰਘ","ਭਾਈ ਸੰਤੋਖ ਸਿੰਘ","ਸੈਨਾਪਤੀ","ਰਤਨ ਸਿੰਘ ਭੰਗੂ"],"explanation":"ਰਤਨ ਸਿੰਘ ਭੰਗੂ ਨੇ ਇਸ ਗ੍ਰੰਥ ਵਿੱਚ ਸਿੱਖ ਇਤਿਹਾਸ ਪੰਜਾਬੀ ਕਵਿਤਾ ਦੇ ਰੂਪ ਵਿੱਚ ਲਿਖਿਆ।"}),
+  // https://www.thesikhencyclopedia.com/literature-in-the-singh-sabha-movement/sri-guru-panth-prakash/
+  G("PGK-001-GAP-365","literature","Hard",1,
+    {"stem":"Who wrote the later Sri Guru Panth Prakash, distinct from Bhangu’s earlier chronicle?","options":["Ratan Singh Bhangu","Giani Gian Singh","Sainapati","Koer Singh"],"explanation":"Giani Gian Singh’s work covers the Sikh Gurus, Banda Singh Bahadur and the misls."},
+    {"stem":"भंगू की रचना के बाद श्री गुरु पंथ प्रकाश नामक ग्रंथ किसने लिखा?","options":["रतन सिंह भंगू","ज्ञानी ज्ञान सिंह","सैनापति","कोइर सिंह"],"explanation":"ज्ञानी ज्ञान सिंह की रचना में सिख गुरुओं, बंदा सिंह बहादुर और मिसलों का इतिहास है।"},
+    {"stem":"ਭੰਗੂ ਦੀ ਰਚਨਾ ਤੋਂ ਬਾਅਦ ਸ੍ਰੀ ਗੁਰੂ ਪੰਥ ਪ੍ਰਕਾਸ਼ ਨਾਂ ਦਾ ਗ੍ਰੰਥ ਕਿਸ ਨੇ ਲਿਖਿਆ?","options":["ਰਤਨ ਸਿੰਘ ਭੰਗੂ","ਗਿਆਨੀ ਗਿਆਨ ਸਿੰਘ","ਸੈਨਾਪਤੀ","ਕੋਇਰ ਸਿੰਘ"],"explanation":"ਗਿਆਨੀ ਗਿਆਨ ਸਿੰਘ ਦੀ ਰਚਨਾ ਵਿੱਚ ਸਿੱਖ ਗੁਰੂ ਸਾਹਿਬਾਨ, ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਤੇ ਮਿਸਲਾਂ ਦਾ ਇਤਿਹਾਸ ਹੈ।"}),
+  // https://www.thesikhencyclopedia.com/sikh-mystics-and-traditional-scholars/santokh-singh-bhai/
+  G("PGK-001-GAP-366","literature","Medium",1,
+    {"stem":"Which work on Guru Nanak’s life did Bhai Santokh Singh complete in 1823?","options":["Sri Gur Sobha","Nanak Prakash","Gur Pratap Suraj Granth","Prachin Panth Prakash"],"explanation":"Nanak Prakash presents Guru Nanak’s life and teachings in verse."},
+    {"stem":"भाई संतोख सिंह ने 1823 में गुरु नानक देव जी के जीवन पर कौन-सी रचना पूरी की?","options":["श्री गुर सोभा","नानक प्रकाश","गुर प्रताप सूरज ग्रंथ","प्राचीन पंथ प्रकाश"],"explanation":"नानक प्रकाश में गुरु नानक देव जी के जीवन और उपदेशों का वर्णन कविता में है।"},
+    {"stem":"ਭਾਈ ਸੰਤੋਖ ਸਿੰਘ ਨੇ 1823 ਵਿੱਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੇ ਜੀਵਨ ਬਾਰੇ ਕਿਹੜੀ ਰਚਨਾ ਪੂਰੀ ਕੀਤੀ?","options":["ਸ੍ਰੀ ਗੁਰ ਸੋਭਾ","ਨਾਨਕ ਪ੍ਰਕਾਸ਼","ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰੰਥ","ਪ੍ਰਾਚੀਨ ਪੰਥ ਪ੍ਰਕਾਸ਼"],"explanation":"ਨਾਨਕ ਪ੍ਰਕਾਸ਼ ਵਿੱਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੇ ਜੀਵਨ ਤੇ ਉਪਦੇਸ਼ਾਂ ਦਾ ਵਰਣਨ ਕਵਿਤਾ ਦੇ ਰੂਪ ਵਿੱਚ ਹੈ।"}),
+  // https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/philosophy/gur-partap-suraj-granth/
+  G("PGK-001-GAP-367","literature","Medium",0,
+    {"stem":"In which year did Bhai Santokh Singh complete Gur Pratap Suraj Granth?","options":["1843","1823","1833","1853"],"explanation":"The work, a verse history in Braj, was completed in 1843."},
+    {"stem":"भाई संतोख सिंह ने गुर प्रताप सूरज ग्रंथ किस वर्ष पूरा किया?","options":["1843","1823","1833","1853"],"explanation":"ब्रजभाषा में लिखा गया यह ऐतिहासिक काव्य 1843 में पूरा हुआ।"},
+    {"stem":"ਭਾਈ ਸੰਤੋਖ ਸਿੰਘ ਨੇ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰੰਥ ਕਿਹੜੇ ਸਾਲ ਪੂਰਾ ਕੀਤਾ?","options":["1843","1823","1833","1853"],"explanation":"ਬ੍ਰਜ ਭਾਸ਼ਾ ਵਿੱਚ ਲਿਖਿਆ ਇਹ ਇਤਿਹਾਸਕ ਕਾਵਿ 1843 ਵਿੱਚ ਪੂਰਾ ਹੋਇਆ।"}),
 ]);
 
 export function generatePgkSyllabusGapReviewV1(locale: PgkGapLocaleV1): readonly PgkGapQuestionV1[] {
