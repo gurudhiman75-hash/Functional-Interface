@@ -4,7 +4,7 @@ import { articleHref } from "@/lib/current-affairs-link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { Link } from "wouter";
-import { Bookmark, CalendarDays, Check, FileText, Link2, Newspaper, RotateCcw } from "lucide-react";
+import { ArrowLeft, ArrowRight, Bookmark, CalendarDays, Check, FileText, Link2, Newspaper, RotateCcw, SkipForward, X } from "lucide-react";
 import {
   formatLearningResourceDate,
   getLearningResource,
@@ -14,7 +14,7 @@ import {
 } from "@/lib/learning-resources";
 import { parseDay, parseQuiz, quickDay, type DayStory, type QuizQuestion } from "@/lib/current-affairs-day";
 import { factHighlights, studentStoryDetails } from "@/lib/current-affairs-story-format";
-import { StoryCard } from "./current-affairs-story-card";
+import { StoryCard, StoryPreview } from "./current-affairs-story-card";
 import "./current-affairs.css";
 
 const LANGUAGES = [
@@ -25,9 +25,9 @@ const LANGUAGES = [
 type Tab = "stories" | "revision" | "quiz" | "saved";
 const TABS: [Tab, string][] = [["stories", "Stories"], ["revision", "Quick revision"], ["quiz", "Daily quiz"], ["saved", "Saved"]];
 const REVISION_COPY = {
-  en: { title: "Quick revision", quiz: "Take the daily quiz", intro: "One takeaway per headline from this edition.", empty: "No headlines for this day", unavailable: "A short takeaway isn’t available for this headline." },
-  hi: { title: "झटपट दोहराएँ", quiz: "दैनिक क्विज़ दें", intro: "इस अंक की हर खबर की एक ज़रूरी बात।", empty: "इस दिन की कोई खबर नहीं है", unavailable: "इस खबर का संक्षिप्त सार उपलब्ध नहीं है।" },
-  pa: { title: "ਝਟਪਟ ਦੁਹਰਾਈ", quiz: "ਰੋਜ਼ਾਨਾ ਕੁਇਜ਼ ਦਿਓ", intro: "ਇਸ ਅੰਕ ਦੀ ਹਰ ਖ਼ਬਰ ਦੀ ਇੱਕ ਜ਼ਰੂਰੀ ਗੱਲ।", empty: "ਇਸ ਦਿਨ ਦੀ ਕੋਈ ਖ਼ਬਰ ਨਹੀਂ ਹੈ", unavailable: "ਇਸ ਖ਼ਬਰ ਦਾ ਛੋਟਾ ਸਾਰ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।" },
+  en: { title: "Quick revision", quiz: "Take the daily quiz", intro: "One takeaway per headline from this edition.", empty: "No headlines for this day", unavailable: "A short takeaway isn’t available for this headline.", back: "Back to stories" },
+  hi: { title: "झटपट दोहराएँ", quiz: "दैनिक क्विज़ दें", intro: "इस अंक की हर खबर की एक ज़रूरी बात।", empty: "इस दिन की कोई खबर नहीं है", unavailable: "इस खबर का संक्षिप्त सार उपलब्ध नहीं है।", back: "खबरों पर लौटें" },
+  pa: { title: "ਝਟਪਟ ਦੁਹਰਾਈ", quiz: "ਰੋਜ਼ਾਨਾ ਕੁਇਜ਼ ਦਿਓ", intro: "ਇਸ ਅੰਕ ਦੀ ਹਰ ਖ਼ਬਰ ਦੀ ਇੱਕ ਜ਼ਰੂਰੀ ਗੱਲ।", empty: "ਇਸ ਦਿਨ ਦੀ ਕੋਈ ਖ਼ਬਰ ਨਹੀਂ ਹੈ", unavailable: "ਇਸ ਖ਼ਬਰ ਦਾ ਛੋਟਾ ਸਾਰ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।", back: "ਖ਼ਬਰਾਂ ਵੱਲ ਵਾਪਸ" },
 } as const;
 
 const savedKey = "examtree-current-affairs-saved-v2";
@@ -55,42 +55,96 @@ function initial() {
   return { language, tab, date };
 }
 
-function Quiz({ questions }: { questions: QuizQuestion[] }) {
-  const [picked, setPicked] = useState<Record<number, number>>({});
-  const [shown, setShown] = useState<Record<number, boolean>>({});
+const SKIPPED = -1;
+
+/** One question at a time: answer, see why straight away, then move on. A review closes the set. */
+function Quiz({ questions, onStories }: { questions: QuizQuestion[]; onStories: () => void }) {
+  const [index, setIndex] = useState(0);
+  const [answers, setAnswers] = useState<Record<number, number>>({});
+  const [finished, setFinished] = useState(false);
+  const region = useRef<HTMLElement>(null);
+  const last = useRef({ index: 0, finished: false });
+  const total = questions.length;
+  const item = questions[Math.min(index, total - 1)]!;
+  const choice = answers[index];
+  const revealed = choice !== undefined;
+  const score = questions.reduce((count, question, i) => count + (answers[i] === question.answer ? 1 : 0), 0);
+  const stateOf = (i: number) => answers[i] === undefined ? (i === index && !finished ? "current" : "todo") : answers[i] === SKIPPED ? "skipped" : answers[i] === questions[i]!.answer ? "right" : "wrong";
+
+  useEffect(() => {
+    // Move focus to the new question or the results, but never on first render.
+    if (last.current.index !== index || last.current.finished !== finished) region.current?.focus({ preventScroll: true });
+    last.current = { index, finished };
+  }, [index, finished]);
+
+  const progress = (
+    <div className="ca-progress" aria-hidden="true">{questions.map((_, i) => <i key={i} className={`is-${stateOf(i)}`} />)}</div>
+  );
+  const answer = (value: number) => setAnswers((current) => ({ ...current, [index]: value }));
+  function restart() { setAnswers({}); setIndex(0); setFinished(false); }
+
+  if (finished) {
+    return (
+      <div className="ca-quiz">
+        {progress}
+        <section className="ca-results" aria-label="Quiz results" tabIndex={-1} ref={region}>
+          <h3>{score} of {total} correct</h3>
+          <p>Review each question, then reread the stories if needed. No score is kept.</p>
+          <ol className="ca-review">
+            {questions.map((question, i) => {
+              const state = stateOf(i);
+              return (
+                <li key={question.number} className={`is-${state}`}>
+                  <span className="ca-review-mark" aria-hidden="true">{state === "right" ? <Check size={16} /> : state === "wrong" ? <X size={16} /> : <SkipForward size={14} />}</span>
+                  <div>
+                    <p>{question.question}</p>
+                    <small><span className="sr-only">{state === "right" ? "Correct. " : state === "wrong" ? "Incorrect. " : "Skipped. "}</span>Answer: {"ABCD"[question.answer]}. {question.options[question.answer]}</small>
+                  </div>
+                </li>
+              );
+            })}
+          </ol>
+          <div className="ca-results-actions">
+            <button type="button" className="ca-primary" onClick={restart}><RotateCcw size={16} aria-hidden="true" /> Try again</button>
+            <button type="button" className="ca-chip" onClick={onStories}>Back to stories</button>
+          </div>
+        </section>
+      </div>
+    );
+  }
+
   return (
     <div className="ca-quiz">
-      <div className="ca-quiz-head">
-        <p>{questions.length} {questions.length === 1 ? "question" : "questions"} from today&rsquo;s stories. Tap an option to check it. No score is kept.</p>
-        <button type="button" className="ca-chip" onClick={() => { setPicked({}); setShown({}); }}><RotateCcw size={15} aria-hidden="true" /> Reset</button>
-      </div>
-      {questions.map((item) => {
-        const choice = picked[item.number];
-        const revealed = shown[item.number] || choice !== undefined;
-        return (
-          <section key={item.number} className="ca-question" aria-label={`Question ${item.number}`}>
-            <p className="ca-q"><span>{item.number}</span>{item.question}</p>
-            <div className="ca-options" role="group" aria-label={`Options for question ${item.number}`}>
-              {item.options.map((option, index) => {
-                const right = revealed && index === item.answer;
-                const wrong = choice === index && index !== item.answer;
-                return (
-                  <button key={index} type="button" aria-pressed={choice === index} disabled={revealed}
-                    className={`ca-option${right ? " is-right" : ""}${wrong ? " is-wrong" : ""}`}
-                    onClick={() => setPicked((current) => ({ ...current, [item.number]: index }))}>
-                    <b>{"ABCD"[index]}</b><span>{option}</span>{right && <Check size={18} aria-label="Correct answer" />}
-                  </button>
-                );
-              })}
-            </div>
-            {revealed ? (
-              <p className="ca-explain" role="status"><strong>Answer: {"ABCD"[item.answer]}.</strong> {item.explanation}{item.from ? <em> From: {item.from}</em> : null}</p>
-            ) : (
-              <button type="button" className="ca-link" onClick={() => setShown((current) => ({ ...current, [item.number]: true }))}>Show answer</button>
-            )}
-          </section>
-        );
-      })}
+      {progress}
+      <section key={index} className="ca-question" aria-label={`Question ${item.number}`} tabIndex={-1} ref={region}>
+        <p className="ca-q-count">Question {index + 1} of {total}</p>
+        {item.from ? <p className="ca-q-from">From: {item.from}</p> : null}
+        <p className="ca-q">{item.question}</p>
+        <div className="ca-options" role="group" aria-label={`Options for question ${item.number}`}>
+          {item.options.map((option, i) => {
+            const right = revealed && i === item.answer;
+            const wrong = choice === i && i !== item.answer;
+            return (
+              <button key={i} type="button" aria-pressed={choice === i} disabled={revealed}
+                className={`ca-option${right ? " is-right" : ""}${wrong ? " is-wrong" : ""}`} onClick={() => answer(i)}>
+                <b>{"ABCD"[i]}</b><span>{option}</span>{right && <Check size={18} aria-label="Correct answer" />}{wrong && <X size={18} aria-label="Your answer" />}
+              </button>
+            );
+          })}
+        </div>
+        {revealed ? (
+          <>
+            <p className={`ca-explain ${choice === item.answer ? "is-right" : choice === SKIPPED ? "is-skipped" : "is-wrong"}`} role="status">
+              <strong>{choice === item.answer ? "That’s right." : choice === SKIPPED ? "Skipped." : "Not quite."} Answer: {"ABCD"[item.answer]}.</strong> {item.explanation}
+            </p>
+            <button type="button" className="ca-primary ca-next" onClick={() => index + 1 >= total ? setFinished(true) : setIndex(index + 1)}>
+              {index + 1 >= total ? "See results" : "Next question"} <ArrowRight size={16} aria-hidden="true" />
+            </button>
+          </>
+        ) : (
+          <button type="button" className="ca-link" onClick={() => answer(SKIPPED)}>Not sure? Skip</button>
+        )}
+      </section>
     </div>
   );
 }
@@ -125,6 +179,8 @@ export default function CurrentAffairsPage({ publicReader = false }: { publicRea
   const [topic, setTopic] = useState("all");
   const [saved, setSaved] = useState(loadSaved);
   const [notice, setNotice] = useState("");
+  const [openTitle, setOpenTitle] = useState<string | null>(null);
+  const listScroll = useRef(0);
   const quizHeading = useRef<HTMLHeadingElement>(null);
   const focusQuiz = useRef(false);
   const locale = language === "hi" || language === "pa" ? language : "en";
@@ -187,7 +243,11 @@ export default function CurrentAffairsPage({ publicReader = false }: { publicRea
   }, [stories]);
   const shownStories = topic === "all" ? stories : stories.filter((story) => story.topics.includes(topic));
 
-  useEffect(() => { setTopic("all"); }, [selected, language]);
+  useEffect(() => { setTopic("all"); setOpenTitle(null); }, [selected, language]);
+  useEffect(() => { setOpenTitle(null); }, [tab]);
+  const openStoryItem = openTitle ? stories.find((story) => story.title === openTitle) : undefined;
+  function openStory(title: string) { listScroll.current = window.scrollY; setOpenTitle(title); window.scrollTo({ top: 0 }); }
+  function closeStory() { setOpenTitle(null); window.setTimeout(() => window.scrollTo({ top: listScroll.current }), 0); }
   useEffect(() => {
     const params = new URLSearchParams();
     if (language !== "en") params.set("lang", language);
@@ -277,7 +337,16 @@ export default function CurrentAffairsPage({ publicReader = false }: { publicRea
 
         {notice && <p className="ca-notice" role="status">{notice}</p>}
 
-        {tab === "stories" && (
+        {tab === "stories" && openStoryItem && (
+          <main className="ca-main ca-detail">
+            <button type="button" className="ca-back" onClick={closeStory}><ArrowLeft size={18} aria-hidden="true" /> {revisionCopy.back}</button>
+            <StoryCard story={openStoryItem} date={selected} language={language}
+              saved={saved.some((item) => item.id === storyId(language, selected, openStoryItem.title))} onSave={() => toggleSaved(openStoryItem)} />
+            <button type="button" className="ca-back ca-back-foot" onClick={closeStory}><ArrowLeft size={18} aria-hidden="true" /> {revisionCopy.back}</button>
+          </main>
+        )}
+
+        {tab === "stories" && !openStoryItem && (
           <main className="ca-main">
             {selected && (
               <div className="ca-day-head">
@@ -288,11 +357,18 @@ export default function CurrentAffairsPage({ publicReader = false }: { publicRea
                 </div>
               </div>
             )}
+            {!loading && !feed.isError && selected && quiz.data && questions.length > 0 && (
+              <button type="button" className="ca-quiz-row" onClick={takeQuiz}>
+                <span className="ca-quiz-row-icon" aria-hidden="true">?</span>
+                <span className="ca-quiz-row-text"><b>Today&rsquo;s quiz</b><small>{questions.length} {questions.length === 1 ? "question" : "questions"} · {Math.ceil(questions.length / 2)} min</small></span>
+                <ArrowRight size={18} aria-hidden="true" />
+              </button>
+            )}
             {topics.length > 1 && (
               <div className="ca-topic-chips" role="group" aria-label="Filter by topic">
-                <button type="button" aria-pressed={topic === "all"} className={topic === "all" ? "is-active" : ""} onClick={() => setTopic("all")}>All ({stories.length})</button>
+                <button type="button" data-topic="all" aria-pressed={topic === "all"} className={topic === "all" ? "is-active" : ""} onClick={() => setTopic("all")}>All ({stories.length})</button>
                 {topics.map(([key, info]) => (
-                  <button key={key} type="button" aria-pressed={topic === key} className={topic === key ? "is-active" : ""} onClick={() => setTopic(key)}>{info.label} ({info.count})</button>
+                  <button key={key} type="button" data-topic={key} aria-pressed={topic === key} className={topic === key ? "is-active" : ""} onClick={() => setTopic(key)}>{info.label} ({info.count})</button>
                 ))}
               </div>
             )}
@@ -308,8 +384,8 @@ export default function CurrentAffairsPage({ publicReader = false }: { publicRea
             ) : shownStories.length > 0 ? (
               <div className="ca-list">
                 {shownStories.map((story) => (
-                  <StoryCard key={story.title} href={publicReader && current?.article ? articleHref(current.article.id, story.title) : undefined} story={story} date={selected} language={language}
-                    saved={saved.some((item) => item.id === storyId(language, selected, story.title))} onSave={() => toggleSaved(story)} />
+                  <StoryPreview key={story.title} href={publicReader && current?.article ? articleHref(current.article.id, story.title) : undefined} story={story} date={selected} language={language}
+                    saved={saved.some((item) => item.id === storyId(language, selected, story.title))} onSave={() => toggleSaved(story)} onOpen={() => openStory(story.title)} />
                 ))}
               </div>
             ) : (
@@ -379,7 +455,7 @@ export default function CurrentAffairsPage({ publicReader = false }: { publicRea
             {quiz.isLoading ? (
               <div className="ca-list" role="status" aria-label="Loading quiz"><div className="skeleton-shimmer ca-skeleton" /></div>
             ) : questions.length > 0 ? (
-              <Quiz key={`${language}-${selected}`} questions={questions} />
+              <Quiz key={`${language}-${selected}`} questions={questions} onStories={() => { setTab("stories"); window.scrollTo({ top: 0 }); }} />
             ) : (
               <div className="ca-empty">
                 <FileText aria-hidden="true" />
@@ -421,10 +497,8 @@ export default function CurrentAffairsPage({ publicReader = false }: { publicRea
       </div>
       <StudyTools
         editions={days.flatMap(([key, entry]) => entry.article ? [{date:key, id:entry.article.id}] : [])}
-        selected={selected} count={questions.length} revisionLabel={revisionCopy.title}
-        quizState={feed.isLoading || quiz.isLoading ? "Loading quiz…" : quiz.isError || feed.isError ? "Quiz unavailable." : "No quiz published for this edition."}
+        selected={selected} revisionLabel={revisionCopy.title}
         readable={stories.length > 0} downloadReady={!quiz.isLoading && download !== "working"} onDailyDownload={downloadEdition} language={locale} onMonthlyDownload={downloadPack}
-        onQuiz={() => tab === "quiz" ? quizHeading.current?.focus() : takeQuiz()}
         onRevision={() => { setTab("revision"); window.scrollTo({top:0}); }}
         onDate={(key) => { setDate(key); setTab("stories"); setTopic("all"); window.scrollTo({top:0}); }}
       />
