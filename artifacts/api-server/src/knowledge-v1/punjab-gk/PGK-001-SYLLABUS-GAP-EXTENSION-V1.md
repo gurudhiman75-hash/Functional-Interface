@@ -1,10 +1,10 @@
 # PGK-001 Syllabus Gap Extension V1
 
-Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 63 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
+Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 71 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
 
-How they are drawn: for a chapter-wide or CP-level request, each slot is filled from the extension pool with probability equal to its share of the pool, and the core selection for a given seed is unchanged. A question-line (QL) selector stays core-only. Gap questions belong to real checkpoints (Adi Granth CP-012, Sufi CP-022, water CP-004, dialects CP-021, movements CP-017, press CP-022, Gurus CP-012, Banda Singh CP-013, treaties CP-016, patronage CP-015, crops CP-008, frontier history CP-017, memorials CP-026, crafts CP-023, wetlands CP-007, energy CP-009, eighteenth-century Sikh history CP-014, literature CP-022), so CP selectors include them. The legacy `PGK-001-MTF-V1` id is still accepted for generation but is no longer listed.
+How they are drawn: for a chapter-wide or CP-level request, each slot is filled from the extension pool with probability equal to its share of the pool, and the core selection for a given seed is unchanged. A question-line (QL) selector stays core-only. Gap questions belong to real checkpoints (Adi Granth CP-012, Sufi CP-022, water CP-004, dialects CP-021, movements CP-017, press CP-022, Gurus CP-012, Banda Singh CP-013, treaties CP-016, patronage CP-015, crops CP-008, frontier history CP-017, memorials CP-026, crafts CP-023, wetlands CP-007, energy CP-009, eighteenth-century Sikh history CP-014, literature CP-022, birth customs CP-023), so CP selectors include them. The legacy `PGK-001-MTF-V1` id is still accepted for generation but is no longer listed.
 
-Package: 63 multiple-choice concepts x 3 locales (en, hi, pa) = 189 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
+Package: 71 multiple-choice concepts x 3 locales (en, hi, pa) = 213 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
 
 ## Why
 
@@ -48,6 +48,10 @@ Punjabi follows the PUN-001 policy (nuktas, ਉਹਨਾਂ forms, ’ਤੇ, �
 ## Facts to confirm before promotion
 
 Facts were checked against web sources, not the official PSSSB/PPSC syllabus PDFs, which could not be fetched. Enabled for generation on the owner's instruction without a separate human review. Still worth a reviewer's check: the Bhagat count (15), the Ahmadiyya first-gathering date (December 1891), and the Nirankari founder's name form (Baba Dyal Das).
+
+## GAP-064 through GAP-071
+
+Eight questions on birth and infancy in CP-023. Each entry links to its reference. Punjabi University dictionaries and folklore texts document terminology and regional practice. The two naming questions follow Article XVII of the Sikh Rehat Maryada. The gurhti item tests a folk belief only.
 
 ## Not covered
 

@@ -1,6 +1,6 @@
 export type PgkGapLocaleV1 = "en" | "hi" | "pa";
 export type PgkGapDifficultyV1 = "Easy" | "Medium" | "Hard";
-export type PgkGapTopicV1 = "granth" | "sufi" | "water" | "dialect" | "movements" | "press" | "gurus" | "banda" | "treaties" | "patronage" | "crops" | "frontier" | "memorials" | "crafts" | "wetlands" | "energy" | "sikhHistory" | "literature";
+export type PgkGapTopicV1 = "granth" | "sufi" | "water" | "dialect" | "movements" | "press" | "gurus" | "banda" | "treaties" | "patronage" | "crops" | "frontier" | "memorials" | "crafts" | "wetlands" | "energy" | "sikhHistory" | "literature" | "birthCustoms";
 
 type GapLocalizedV1 = Readonly<{ stem: string; options: readonly [string, string, string, string]; explanation: string }>;
 
@@ -59,6 +59,7 @@ export const PGK_001_SYLLABUS_GAP_CP_BY_TOPIC_V1 = Object.freeze({
   energy: "PGK-001-CP-009",
   sikhHistory: "PGK-001-CP-014",
   literature: "PGK-001-CP-022",
+  birthCustoms: "PGK-001-CP-023",
 } as const satisfies Record<PgkGapTopicV1, string>);
 
 // Additive syllabus-gap extension for PGK-001, part of the single PGK-001 Question Studio package. It does not touch the frozen 1,092-question core or the match-the-following
@@ -356,6 +357,46 @@ export const PGK_001_SYLLABUS_GAP_CONCEPTS_V1: readonly PgkGapConceptV1[] = Obje
     {"stem": "Which Punjabi author is correctly matched with the work?", "options": ["Manmohan — Maat Lok", "Mitter Sain Meet — Sudhar Ghar", "Jaswinder Singh — Nirvaan", "Mohanjit — Agarbatti"], "explanation": "Mitter Sain Meet wrote Sudhar Ghar. The authors of Maat Lok, Nirvaan and Agarbatti are Jaswinder Singh, Manmohan and Jaswinder respectively."},
     {"stem": "इनमें से लेखक और कृति की कौन-सी जोड़ी सही है?", "options": ["मनमोहन — मात लोक", "मित्तर सैन मीत — सुधार घर", "जसविंदर सिंह — निर्वाण", "मोहनजीत — अगरबत्ती"], "explanation": "‘सुधार घर’ मित्तर सैन मीत का उपन्यास है। ‘मात लोक’ जसविंदर सिंह की, ‘निर्वाण’ मनमोहन की और ‘अगरबत्ती’ जसविंदर की रचना है।"},
     {"stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ਲੇਖਕ–ਰਚਨਾ ਜੋੜੀ ਸਹੀ ਹੈ?", "options": ["ਮਨਮੋਹਨ — ਮਾਤ ਲੋਕ", "ਮਿੱਤਰ ਸੈਨ ਮੀਤ — ਸੁਧਾਰ ਘਰ", "ਜਸਵਿੰਦਰ ਸਿੰਘ — ਨਿਰਵਾਣ", "ਮੋਹਨਜੀਤ — ਅਗਰਬੱਤੀ"], "explanation": "‘ਸੁਧਾਰ ਘਰ’ ਮਿੱਤਰ ਸੈਨ ਮੀਤ ਦਾ ਨਾਵਲ ਹੈ। ‘ਮਾਤ ਲੋਕ’ ਜਸਵਿੰਦਰ ਸਿੰਘ ਦੀ, ‘ਨਿਰਵਾਣ’ ਮਨਮੋਹਨ ਦੀ ਅਤੇ ‘ਅਗਰਬੱਤੀ’ ਜਸਵਿੰਦਰ ਦੀ ਰਚਨਾ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%A6%E0%A8%BE%E0%A8%88
+  G("PGK-001-GAP-064","birthCustoms","Easy",2,
+    {"stem":"In rural Punjab, which term traditionally denoted a midwife?","options":["Jachcha","Nain","Dai","Vicholan"],"explanation":"A dai assisted at childbirth. Jachcha referred to the mother who had just given birth."},
+    {"stem":"पंजाब के गाँवों में प्रसव कराने वाली महिला को क्या कहते थे?","options":["जच्चा","नाइन","दाई","बिचौलिन"],"explanation":"प्रसव कराने वाली महिला को दाई और बच्चे को जन्म देने वाली माँ को जच्चा कहते थे।"},
+    {"stem":"ਪੰਜਾਬ ਦੇ ਪਿੰਡਾਂ ਵਿੱਚ ਜਣੇਪਾ ਕਰਵਾਉਣ ਵਾਲੀ ਔਰਤ ਨੂੰ ਕੀ ਕਿਹਾ ਜਾਂਦਾ ਸੀ?","options":["ਜੱਚਾ","ਨੈਣ","ਦਾਈ","ਵਿਚੋਲਣ"],"explanation":"ਜਣੇਪਾ ਕਰਵਾਉਣ ਵਾਲੀ ਔਰਤ ਨੂੰ ਦਾਈ ਤੇ ਬੱਚੇ ਨੂੰ ਜਨਮ ਦੇਣ ਵਾਲੀ ਮਾਂ ਨੂੰ ਜੱਚਾ ਕਿਹਾ ਜਾਂਦਾ ਸੀ।"}),
+  // https://col.du.ac.in/v1/dirfolder/UG%20PROGRAMMES/B.A.%20Programme/Semester%201/Paper%20IV%20-%20GE/Punjabi%20%20-%20Punjab%20di%20Lokdhara/Unit%20I-IV.pdf#page=115
+  G("PGK-001-GAP-065","birthCustoms","Medium",0,
+    {"stem":"According to a Punjabi folk belief, whose qualities was a child expected to acquire?","options":["The person who gave the gurhti","The person who named the child","The person who sang the first lullaby","The person who gave the first ceremonial gift"],"explanation":"Parents often chose someone they hoped their child would resemble to give the gurhti."},
+    {"stem":"लोकमान्यता के अनुसार बच्चे में किस व्यक्ति के गुण आने की आशा की जाती थी?","options":["घुट्टी देने वाले के","नाम रखने वाले के","पहली लोरी सुनाने वाले के","पहला शगुन देने वाले के"],"explanation":"माता-पिता प्रायः उसी व्यक्ति से घुट्टी दिलवाते थे जिसके गुण वे अपने बच्चे में देखना चाहते थे।"},
+    {"stem":"ਲੋਕ ਵਿਸ਼ਵਾਸ ਅਨੁਸਾਰ ਬੱਚੇ ਵਿੱਚ ਕਿਸ ਵਿਅਕਤੀ ਦੇ ਗੁਣ ਆਉਣ ਦੀ ਆਸ ਰੱਖੀ ਜਾਂਦੀ ਸੀ?","options":["ਗੁੜ੍ਹਤੀ ਦੇਣ ਵਾਲੇ ਦੇ","ਨਾਂ ਰੱਖਣ ਵਾਲੇ ਦੇ","ਪਹਿਲੀ ਲੋਰੀ ਦੇਣ ਵਾਲੇ ਦੇ","ਪਹਿਲਾ ਸ਼ਗਨ ਦੇਣ ਵਾਲੇ ਦੇ"],"explanation":"ਮਾਪੇ ਅਕਸਰ ਉਸੇ ਵਿਅਕਤੀ ਤੋਂ ਗੁੜ੍ਹਤੀ ਦਿਵਾਉਂਦੇ ਸਨ ਜਿਸ ਵਰਗਾ ਉਹ ਆਪਣੇ ਬੱਚੇ ਨੂੰ ਬਣਦਾ ਵੇਖਣਾ ਚਾਹੁੰਦੇ ਸਨ।"}),
+  // https://apnaorg.com/books/gurmukhi/punjabi-lokdhara-vishav-kosh-vol-5/punjabi-lokdhara-vishav-kosh-vol-5.pdf#page=135
+  G("PGK-001-GAP-066","birthCustoms","Easy",3,
+    {"stem":"Which ceremony traditionally takes place on the sixth day after a child’s birth in Punjab?","options":["Chhuchhak","Gurhti","Namkaran","Chhatti"],"explanation":"Chhatti marks the sixth day after birth."},
+    {"stem":"बच्चे के जन्म के छठे दिन होने वाली रस्म को क्या कहते हैं?","options":["छूछक","घुट्टी","नामकरण","छठी"],"explanation":"छठी का नाम जन्म के छठे दिन पर पड़ा है।"},
+    {"stem":"ਬੱਚੇ ਦੇ ਜਨਮ ਤੋਂ ਛੇਵੇਂ ਦਿਨ ਕੀਤੀ ਜਾਣ ਵਾਲੀ ਰਸਮ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?","options":["ਛੂਛਕ","ਗੁੜ੍ਹਤੀ","ਨਾਮਕਰਨ","ਛੱਟੀ"],"explanation":"ਛੱਟੀ ਦੀ ਰਸਮ ਦਾ ਨਾਂ ਜਨਮ ਤੋਂ ਛੇਵੇਂ ਦਿਨ ਨਾਲ ਜੁੜਿਆ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%9B%E0%A9%82%E0%A8%9B%E0%A8%95
+  G("PGK-001-GAP-067","birthCustoms","Medium",1,
+    {"stem":"In Punjabi tradition, which family gives the chhuchhak?","options":["The child’s paternal family","The child’s maternal family","The paternal aunt’s in-laws","The maternal aunt’s in-laws"],"explanation":"Chhuchhak consists of gifts such as clothes and jewellery sent by the mother’s family after childbirth."},
+    {"stem":"पंजाबी रीति के अनुसार छूछक किसकी ओर से दिया जाता है?","options":["बच्चे के ददिहाल की ओर से","बच्चे के ननिहाल की ओर से","बच्चे की बुआ के ससुराल की ओर से","बच्चे की मौसी के ससुराल की ओर से"],"explanation":"बच्चे के जन्म के बाद माँ के मायके से भेजे गए कपड़ों, गहनों और अन्य उपहारों को छूछक कहते हैं।"},
+    {"stem":"ਪੰਜਾਬੀ ਰੀਤ ਅਨੁਸਾਰ ਛੂਛਕ ਕੌਣ ਦਿੰਦਾ ਹੈ?","options":["ਬੱਚੇ ਦੇ ਦਾਦਕੇ","ਬੱਚੇ ਦੇ ਨਾਨਕੇ","ਬੱਚੇ ਦੀ ਭੂਆ ਦੇ ਸਹੁਰੇ","ਬੱਚੇ ਦੀ ਮਾਸੀ ਦੇ ਸਹੁਰੇ"],"explanation":"ਬੱਚੇ ਦੇ ਜਨਮ ਮਗਰੋਂ ਜੱਚਾ ਦੇ ਪੇਕਿਆਂ ਵੱਲੋਂ ਭੇਜੇ ਕੱਪੜਿਆਂ, ਗਹਿਣਿਆਂ ਤੇ ਹੋਰ ਤੋਹਫ਼ਿਆਂ ਨੂੰ ਛੂਛਕ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।"}),
+  // https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%B9%E0%A8%B0%E0%A8%BF%E0%A8%86
+  G("PGK-001-GAP-068","birthCustoms","Medium",0,
+    {"stem":"Where were siris leaves traditionally tied in Punjab to announce the birth of a son?","options":["At the main entrance of the house","On the baby’s cradle","On a tree in the courtyard","On the roof of the house"],"explanation":"In some villages, families tied siris or mango leaves across the entrance with a ceremonial thread. This signalled the birth to passers-by."},
+    {"stem":"पंजाब में बेटे के जन्म की सूचना देने के लिए परंपरागत रूप से सिरस के पत्ते कहाँ बाँधे जाते थे?","options":["घर के मुख्य दरवाज़े पर","बच्चे के पालने पर","आँगन के पेड़ पर","घर की छत पर"],"explanation":"कई गाँवों में सिरस या आम के पत्ते मौली से मुख्य दरवाज़े पर बाँधते थे। इससे राहगीरों को बेटे के जन्म का पता चल जाता था।"},
+    {"stem":"ਪੰਜਾਬ ਵਿੱਚ ਮੁੰਡੇ ਦੇ ਜਨਮ ਦੀ ਖ਼ਬਰ ਦੇਣ ਲਈ ਸ਼ਰੀਂਹ ਦੇ ਪੱਤੇ ਰਵਾਇਤੀ ਤੌਰ ’ਤੇ ਕਿੱਥੇ ਬੰਨ੍ਹੇ ਜਾਂਦੇ ਸਨ?","options":["ਘਰ ਦੇ ਮੁੱਖ ਦਰਵਾਜ਼ੇ ਉੱਤੇ","ਬੱਚੇ ਦੇ ਪੰਘੂੜੇ ਉੱਤੇ","ਵਿਹੜੇ ਵਿਚਲੇ ਰੁੱਖ ਉੱਤੇ","ਘਰ ਦੀ ਛੱਤ ਉੱਤੇ"],"explanation":"ਕਈ ਪਿੰਡਾਂ ਵਿੱਚ ਸ਼ਰੀਂਹ ਜਾਂ ਅੰਬ ਦੇ ਪੱਤੇ ਮੌਲੀ ਨਾਲ ਮੁੱਖ ਦਰਵਾਜ਼ੇ ਉੱਤੇ ਬੰਨ੍ਹਦੇ ਸਨ। ਇਸ ਤਰ੍ਹਾਂ ਰਾਹਗੀਰਾਂ ਨੂੰ ਮੁੰਡੇ ਦੇ ਜਨਮ ਦਾ ਪਤਾ ਲੱਗ ਜਾਂਦਾ ਸੀ।"}),
+  // https://col.du.ac.in/v1/dirfolder/UG%20PROGRAMMES/B.A.%20Programme/Semester%201/Paper%20IV%20-%20GE/Punjabi%20%20-%20Punjab%20di%20Lokdhara/Unit%20I-IV.pdf#page=38
+  G("PGK-001-GAP-069","birthCustoms","Easy",2,
+    {"stem":"Which Punjabi folk song is sung to lull a child to sleep?","options":["Suhag","Ghorhi","Lori","Sitthani"],"explanation":"A lori soothes a child to sleep. Suhag, ghorhi and sitthani are wedding songs."},
+    {"stem":"पंजाब में बच्चे को सुलाने के लिए कौन-सा लोकगीत गाया जाता है?","options":["सुहाग","घोड़ी","लोरी","सिठणी"],"explanation":"बच्चे को बहलाने और सुलाने के लिए लोरी गाई जाती है। सुहाग, घोड़ी और सिठणी विवाह के गीत हैं।"},
+    {"stem":"ਪੰਜਾਬੀ ਲੋਕ ਗੀਤਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਗੀਤ ਬੱਚੇ ਨੂੰ ਸੁਲਾਉਣ ਲਈ ਗਾਇਆ ਜਾਂਦਾ ਹੈ?","options":["ਸੁਹਾਗ","ਘੋੜੀ","ਲੋਰੀ","ਸਿੱਠਣੀ"],"explanation":"ਬੱਚੇ ਨੂੰ ਵਰਾਉਣ ਤੇ ਸੁਲਾਉਣ ਲਈ ਲੋਰੀ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ। ਸੁਹਾਗ, ਘੋੜੀਆਂ ਤੇ ਸਿੱਠਣੀਆਂ ਵਿਆਹ ਦੇ ਗੀਤ ਹਨ।"}),
+  // https://sgpc.net/wp-content/uploads/2025/06/Sikh-Rehat-Maryada-English-n.pdf#page=40
+  G("PGK-001-GAP-070","birthCustoms","Medium",1,
+    {"stem":"Under the Sikh Rehat Maryada, what determines the first letter of a child’s name?","options":["The first letter of the mother’s name","The opening letter of the hymn read as the Hukam","The first letter of the father’s name","The first letter of the weekday of birth"],"explanation":"The granthi takes the Hukam from Sri Guru Granth Sahib and suggests a name beginning with the first letter of that hymn."},
+    {"stem":"सिख रहित मर्यादा के अनुसार बच्चे के नाम का पहला अक्षर कैसे चुना जाता है?","options":["माँ के नाम का पहला अक्षर लेकर","हुकमनामे के शबद का पहला अक्षर लेकर","पिता के नाम का पहला अक्षर लेकर","जन्म के वार का पहला अक्षर लेकर"],"explanation":"श्री गुरु ग्रंथ साहिब जी से हुकम लिया जाता है। ग्रंथी उस शबद के पहले अक्षर से बच्चे का नाम सुझाते हैं।"},
+    {"stem":"ਸਿੱਖ ਰਹਿਤ ਮਰਯਾਦਾ ਅਨੁਸਾਰ ਬੱਚੇ ਦੇ ਨਾਂ ਦਾ ਪਹਿਲਾ ਅੱਖਰ ਕਿਵੇਂ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ?","options":["ਮਾਂ ਦੇ ਨਾਂ ਦਾ ਪਹਿਲਾ ਅੱਖਰ ਲੈ ਕੇ","ਹੁਕਮਨਾਮੇ ਦੇ ਸ਼ਬਦ ਦਾ ਪਹਿਲਾ ਅੱਖਰ ਲੈ ਕੇ","ਪਿਤਾ ਦੇ ਨਾਂ ਦਾ ਪਹਿਲਾ ਅੱਖਰ ਲੈ ਕੇ","ਜਨਮ ਵਾਲੇ ਵਾਰ ਦਾ ਪਹਿਲਾ ਅੱਖਰ ਲੈ ਕੇ"],"explanation":"ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਤੋਂ ਹੁਕਮ ਲਿਆ ਜਾਂਦਾ ਹੈ। ਗ੍ਰੰਥੀ ਸਿੰਘ ਉਸ ਸ਼ਬਦ ਦੇ ਪਹਿਲੇ ਅੱਖਰ ਤੋਂ ਬੱਚੇ ਦਾ ਨਾਂ ਸੁਝਾਉਂਦਾ ਹੈ।"}),
+  // https://sgpc.net/wp-content/uploads/2025/06/Sikh-Rehat-Maryada-English-n.pdf#page=40
+  G("PGK-001-GAP-071","birthCustoms","Hard",3,
+    {"stem":"Under the Sikh Rehat Maryada, which sequence follows the announcement of a child’s name to the congregation?","options":["Ardas, Anand Sahib, distribution of karah prashad","Anand Sahib, distribution of karah prashad, Ardas","Ardas, distribution of karah prashad, Anand Sahib","Anand Sahib, Ardas, distribution of karah prashad"],"explanation":"Six stanzas of Anand Sahib are recited after the announcement. Ardas follows, and karah prashad is then distributed."},
+    {"stem":"सिख रहित मर्यादा के अनुसार संगत में बच्चे का नाम सुनाने के बाद कौन-सा क्रम सही है?","options":["अरदास, आनंद साहिब का पाठ, कड़ाह प्रसाद का वितरण","आनंद साहिब का पाठ, कड़ाह प्रसाद का वितरण, अरदास","अरदास, कड़ाह प्रसाद का वितरण, आनंद साहिब का पाठ","आनंद साहिब का पाठ, अरदास, कड़ाह प्रसाद का वितरण"],"explanation":"नाम सुनाने के बाद आनंद साहिब की छह पौड़ियों का पाठ होता है। फिर अरदास करके कड़ाह प्रसाद बाँटा जाता है।"},
+    {"stem":"ਸਿੱਖ ਰਹਿਤ ਮਰਯਾਦਾ ਅਨੁਸਾਰ ਬੱਚੇ ਦਾ ਨਾਂ ਸੰਗਤ ਵਿੱਚ ਸੁਣਾਉਣ ਮਗਰੋਂ ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਕ੍ਰਮ ਸਹੀ ਹੈ?","options":["ਅਰਦਾਸ, ਅਨੰਦ ਸਾਹਿਬ ਦਾ ਪਾਠ, ਕੜਾਹ ਪ੍ਰਸ਼ਾਦ ਦੀ ਵੰਡ","ਅਨੰਦ ਸਾਹਿਬ ਦਾ ਪਾਠ, ਕੜਾਹ ਪ੍ਰਸ਼ਾਦ ਦੀ ਵੰਡ, ਅਰਦਾਸ","ਅਰਦਾਸ, ਕੜਾਹ ਪ੍ਰਸ਼ਾਦ ਦੀ ਵੰਡ, ਅਨੰਦ ਸਾਹਿਬ ਦਾ ਪਾਠ","ਅਨੰਦ ਸਾਹਿਬ ਦਾ ਪਾਠ, ਅਰਦਾਸ, ਕੜਾਹ ਪ੍ਰਸ਼ਾਦ ਦੀ ਵੰਡ"],"explanation":"ਨਾਂ ਸੁਣਾਉਣ ਮਗਰੋਂ ਅਨੰਦ ਸਾਹਿਬ ਦੀਆਂ ਛੇ ਪਉੜੀਆਂ ਦਾ ਪਾਠ ਕੀਤਾ ਜਾਂਦਾ ਹੈ। ਫਿਰ ਅਰਦਾਸ ਕਰ ਕੇ ਕੜਾਹ ਪ੍ਰਸ਼ਾਦ ਵਰਤਾਇਆ ਜਾਂਦਾ ਹੈ।"}),
 ]);
 
 export function generatePgkSyllabusGapReviewV1(locale: PgkGapLocaleV1): readonly PgkGapQuestionV1[] {
