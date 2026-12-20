@@ -129,11 +129,11 @@ export const PGK_001_SYLLABUS_GAP_CONCEPTS_V1: readonly PgkGapConceptV1[] = Obje
   G("PGK-001-GAP-007","sufi","Easy",1,
     {stem:"Baba Farid, whose verses are included in the Guru Granth Sahib, belonged to which Sufi order?",options:["Suhrawardi", "Chishti", "Qadiri", "Naqshbandi"],explanation:"Baba Farid (Fariduddin Ganjshakar) was one of the founding figures of the Chishti order and settled at Ajodhan, now Pakpattan."},
     {stem:"बाबा फरीद, जिनकी वाणी गुरु ग्रंथ साहिब में शामिल है, किस सूफी सिलसिले से संबंधित थे?",options:["सुहरावर्दी", "चिश्ती", "कादिरी", "नक्शबंदी"],explanation:"बाबा फरीद (फरीदुद्दीन गंजशकर) चिश्ती सिलसिले के संस्थापक व्यक्तित्वों में से थे और उन्होंने अजोधन, आज के पाकपट्टन, में निवास किया।"},
-    {stem:"ਬਾਬਾ ਫ਼ਰੀਦ ਕਿਸ ਸੂਫ਼ੀ ਸਿਲਸਿਲੇ ਨਾਲ ਸਬੰਧ ਰੱਖਦੇ ਸਨ?",options:["ਸੁਹਰਵਰਦੀ", "ਚਿਸ਼ਤੀ", "ਕਾਦਰੀ", "ਨਕਸ਼ਬੰਦੀ"],explanation:"ਬਾਬਾ ਫ਼ਰੀਦ ਚਿਸ਼ਤੀ ਸਿਲਸਿਲੇ ਦੇ ਪ੍ਰਮੁੱਖ ਸੂਫ਼ੀ ਸੰਤ ਸਨ। ਉਹ ਅਜੋਧਨ ਵਿਖੇ ਰਹਿੰਦੇ ਸਨ, ਜਿਸ ਨੂੰ ਹੁਣ ਪਾਕਪਟਨ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।"}),
+    {stem:"ਬਾਬਾ ਫ਼ਰੀਦ ਕਿਸ ਸੂਫ਼ੀ ਸਿਲਸਿਲੇ ਨਾਲ ਸਬੰਧ ਰੱਖਦੇ ਸਨ?",options:["ਸੁਹਰਾਵਰਦੀ", "ਚਿਸ਼ਤੀ", "ਕਾਦਰੀ", "ਨਕਸ਼ਬੰਦੀ"],explanation:"ਬਾਬਾ ਫ਼ਰੀਦ ਚਿਸ਼ਤੀ ਸਿਲਸਿਲੇ ਦੇ ਪ੍ਰਮੁੱਖ ਸੂਫ਼ੀ ਸੰਤ ਸਨ। ਉਹ ਅਜੋਧਨ ਵਿਖੇ ਰਹਿੰਦੇ ਸਨ, ਜਿਸ ਨੂੰ ਹੁਣ ਪਾਕਪਟਨ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।"}),
   G("PGK-001-GAP-008","sufi","Medium",2,
     {stem:"Which Sufi saint established the Suhrawardi order at Multan?",options:["Baba Farid", "Shah Hussain", "Bahauddin Zakariya", "Bulleh Shah"],explanation:"Bahauddin Zakariya (about 1170 to 1262) is the saint who established the Suhrawardi order, with its centre at Multan."},
     {stem:"किस सूफी संत ने मुल्तान में सुहरावर्दी सिलसिले की स्थापना की?",options:["बाबा फरीद", "शाह हुसैन", "बहाउद्दीन ज़करिया", "बुल्ले शाह"],explanation:"बहाउद्दीन ज़करिया (लगभग 1170 से 1262) ने सुहरावर्दी सिलसिले की स्थापना की, जिसका केंद्र मुल्तान था।"},
-    {stem:"ਮੁਲਤਾਨ ਵਿੱਚ ਸੁਹਰਵਰਦੀ ਸਿਲਸਿਲੇ ਦਾ ਪ੍ਰਮੁੱਖ ਕੇਂਦਰ ਕਿਸ ਸੂਫ਼ੀ ਸੰਤ ਨੇ ਕਾਇਮ ਕੀਤਾ?",options:["ਬਾਬਾ ਫ਼ਰੀਦ", "ਸ਼ਾਹ ਹੁਸੈਨ", "ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ", "ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ"],explanation:"ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ ਨੇ ਮੁਲਤਾਨ ਵਿੱਚ ਸੁਹਰਵਰਦੀ ਸਿਲਸਿਲੇ ਦਾ ਕੇਂਦਰ ਕਾਇਮ ਕੀਤਾ।"}),
+    {stem:"ਮੁਲਤਾਨ ਵਿੱਚ ਸੁਹਰਾਵਰਦੀ ਸਿਲਸਿਲੇ ਦਾ ਪ੍ਰਮੁੱਖ ਕੇਂਦਰ ਕਿਸ ਸੂਫ਼ੀ ਸੰਤ ਨੇ ਕਾਇਮ ਕੀਤਾ?",options:["ਬਾਬਾ ਫ਼ਰੀਦ", "ਸ਼ਾਹ ਹੁਸੈਨ", "ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ", "ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ"],explanation:"ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ ਨੇ ਮੁਲਤਾਨ ਵਿੱਚ ਸੁਹਰਾਵਰਦੀ ਸਿਲਸਿਲੇ ਦਾ ਕੇਂਦਰ ਕਾਇਮ ਕੀਤਾ।"}),
   G("PGK-001-GAP-009","sufi","Medium",1,
     {stem:"Bulleh Shah studied under which Sufi master of Lahore?",options:["Sultan Bahu", "Shah Inayat Qadiri", "Shah Hussain", "Baba Farid"],explanation:"Bulleh Shah went to Lahore and studied with the Qadiri Sufi master Shah Inayat. He is buried at Kasur."},
     {stem:"बुल्ले शाह ने लाहौर के किस सूफी गुरु से शिक्षा ली?",options:["सुल्तान बाहू", "शाह इनायत कादिरी", "शाह हुसैन", "बाबा फरीद"],explanation:"बुल्ले शाह लाहौर गए और कादिरी सूफी गुरु शाह इनायत से शिक्षा ली। उनकी समाधि कसूर में है।"},
@@ -4349,7 +4349,7 @@ export const PGK_001_SYLLABUS_GAP_CONCEPTS_V1: readonly PgkGapConceptV1[] = Obje
   G("PGK-001-GAP-854","sufiCentres","Medium",0,
     {"stem":"Who initiated Baba Farid into the Chishti path?","options":["Qutbuddin Bakhtiyar Kaki","Baqi Billah","Umar Suhrawardi","Mulla Shah"],"explanation":"Bakhtiyar Kaki met Farid when the latter was a student in Multan."},
     {"stem":"बाबा फ़रीद को चिश्ती सिलसिले में किसने दीक्षा दी?","options":["क़ुतुबुद्दीन बख़्तियार काकी","बाक़ी बिल्लाह","उमर सुहरावर्दी","मुल्ला शाह"],"explanation":"बख़्तियार काकी से फ़रीद की मुलाक़ात मुल्तान में पढ़ाई के दौरान हुई।"},
-    {"stem":"ਬਾਬਾ ਫ਼ਰੀਦ ਨੂੰ ਚਿਸ਼ਤੀ ਸਿਲਸਿਲੇ ਵਿੱਚ ਕਿਸ ਨੇ ਸ਼ਾਮਲ ਕੀਤਾ?","options":["ਕੁਤਬੁੱਦੀਨ ਬਖ਼ਤਿਆਰ ਕਾਕੀ","ਬਾਕੀ ਬਿੱਲਾਹ","ਉਮਰ ਸੁਹਰਵਰਦੀ","ਮੁੱਲਾ ਸ਼ਾਹ"],"explanation":"ਫ਼ਰੀਦ ਦੀ ਮੁਲਾਕਾਤ ਬਖ਼ਤਿਆਰ ਕਾਕੀ ਨਾਲ ਮੁਲਤਾਨ ਵਿੱਚ ਪੜ੍ਹਾਈ ਵੇਲੇ ਹੋਈ।"}),
+    {"stem":"ਬਾਬਾ ਫ਼ਰੀਦ ਨੂੰ ਚਿਸ਼ਤੀ ਸਿਲਸਿਲੇ ਵਿੱਚ ਕਿਸ ਨੇ ਸ਼ਾਮਲ ਕੀਤਾ?","options":["ਕੁਤਬੁੱਦੀਨ ਬਖ਼ਤਿਆਰ ਕਾਕੀ","ਬਾਕੀ ਬਿੱਲਾਹ","ਸ਼ਹਾਬੁੱਦੀਨ ਉਮਰ ਸੁਹਰਾਵਰਦੀ","ਮੁੱਲਾ ਸ਼ਾਹ"],"explanation":"ਫ਼ਰੀਦ ਦੀ ਮੁਲਾਕਾਤ ਬਖ਼ਤਿਆਰ ਕਾਕੀ ਨਾਲ ਮੁਲਤਾਨ ਵਿੱਚ ਪੜ੍ਹਾਈ ਵੇਲੇ ਹੋਈ।"}),
   // https://www.iranicaonline.org/articles/ganj-e-sakar-farid-al-din-masud/
   G("PGK-001-GAP-855","sufiCentres","Medium",3,
     {"stem":"Baba Farid’s birthplace, Kothewal, was near which city?","options":["Sirhind","Pakpattan","Lahore","Multan"],"explanation":"Kothewal lay near Multan. Ajodhan became the centre of his later life."},
@@ -4389,17 +4389,17 @@ export const PGK_001_SYLLABUS_GAP_CONCEPTS_V1: readonly PgkGapConceptV1[] = Obje
   G("PGK-001-GAP-862","sufiCentres","Medium",1,
     {"stem":"Who authorised Bahauddin Zakariya to teach the Suhrawardi path in Multan?","options":["Qutbuddin Bakhtiyar Kaki","Umar Suhrawardi","Baqi Billah","Mulla Shah"],"explanation":"Umar Suhrawardi named him a khalifa in Baghdad and sent him back to Multan."},
     {"stem":"बहाउद्दीन ज़करिया को मुल्तान में सुहरावर्दी परंपरा की शिक्षा देने का अधिकार किसने दिया?","options":["क़ुतुबुद्दीन बख़्तियार काकी","उमर सुहरावर्दी","बाक़ी बिल्लाह","मुल्ला शाह"],"explanation":"उमर सुहरावर्दी ने बग़दाद में उन्हें ख़लीफ़ा बनाकर मुल्तान वापस भेजा।"},
-    {"stem":"ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ ਨੂੰ ਮੁਲਤਾਨ ਵਿੱਚ ਸੁਹਰਵਰਦੀ ਸਿਲਸਿਲੇ ਦੀ ਸਿੱਖਿਆ ਦੇਣ ਦਾ ਹੱਕ ਕਿਸ ਨੇ ਦਿੱਤਾ?","options":["ਕੁਤਬੁੱਦੀਨ ਬਖ਼ਤਿਆਰ ਕਾਕੀ","ਉਮਰ ਸੁਹਰਵਰਦੀ","ਬਾਕੀ ਬਿੱਲਾਹ","ਮੁੱਲਾ ਸ਼ਾਹ"],"explanation":"ਉਮਰ ਸੁਹਰਵਰਦੀ ਨੇ ਬਗ਼ਦਾਦ ਵਿੱਚ ਉਨ੍ਹਾਂ ਨੂੰ ਖ਼ਲੀਫ਼ਾ ਬਣਾ ਕੇ ਮੁਲਤਾਨ ਵਾਪਸ ਭੇਜਿਆ।"}),
+    {"stem":"ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ ਨੂੰ ਮੁਲਤਾਨ ਵਿੱਚ ਸੁਹਰਾਵਰਦੀ ਸਿਲਸਿਲੇ ਦੀ ਸਿੱਖਿਆ ਦੇਣ ਦਾ ਹੱਕ ਕਿਸ ਨੇ ਦਿੱਤਾ?","options":["ਕੁਤਬੁੱਦੀਨ ਬਖ਼ਤਿਆਰ ਕਾਕੀ","ਸ਼ਹਾਬੁੱਦੀਨ ਉਮਰ ਸੁਹਰਾਵਰਦੀ","ਬਾਕੀ ਬਿੱਲਾਹ","ਮੁੱਲਾ ਸ਼ਾਹ"],"explanation":"ਸ਼ਹਾਬੁੱਦੀਨ ਉਮਰ ਸੁਹਰਾਵਰਦੀ ਨੇ ਬਗ਼ਦਾਦ ਵਿੱਚ ਉਨ੍ਹਾਂ ਨੂੰ ਖ਼ਲੀਫ਼ਾ ਬਣਾ ਕੇ ਮੁਲਤਾਨ ਵਾਪਸ ਭੇਜਿਆ।"}),
   // https://auqaf.punjab.gov.pk/baha-ud-din-azkariya
   G("PGK-001-GAP-863","sufiCentres","Medium",2,
     {"stem":"Which city was the seat of the Suhrawardi teacher who trained Bahauddin Zakariya?","options":["Herat","Bukhara","Baghdad","Ghazni"],"explanation":"Zakariya trained in Baghdad before making Multan a major Suhrawardi centre."},
     {"stem":"बहाउद्दीन ज़करिया के सुहरावर्दी गुरु का केंद्र किस शहर में था?","options":["हेरात","बुख़ारा","बग़दाद","ग़ज़नी"],"explanation":"ज़करिया ने बग़दाद में शिक्षा ली और फिर मुल्तान को सुहरावर्दी परंपरा का प्रमुख केंद्र बनाया।"},
-    {"stem":"ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ ਦੇ ਸੁਹਰਵਰਦੀ ਪੀਰ ਦਾ ਕੇਂਦਰ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਸੀ?","options":["ਹਿਰਾਤ","ਬੁਖ਼ਾਰਾ","ਬਗ਼ਦਾਦ","ਗ਼ਜ਼ਨੀ"],"explanation":"ਜ਼ਕਰੀਆ ਨੇ ਬਗ਼ਦਾਦ ਵਿੱਚ ਸਿੱਖਿਆ ਲਈ ਤੇ ਫਿਰ ਮੁਲਤਾਨ ਨੂੰ ਸੁਹਰਵਰਦੀ ਸਿਲਸਿਲੇ ਦਾ ਵੱਡਾ ਕੇਂਦਰ ਬਣਾਇਆ।"}),
+    {"stem":"ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ ਦੇ ਸੁਹਰਾਵਰਦੀ ਪੀਰ ਦਾ ਕੇਂਦਰ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਸੀ?","options":["ਹਿਰਾਤ","ਬੁਖ਼ਾਰਾ","ਬਗ਼ਦਾਦ","ਗ਼ਜ਼ਨੀ"],"explanation":"ਜ਼ਕਰੀਆ ਨੇ ਬਗ਼ਦਾਦ ਵਿੱਚ ਸਿੱਖਿਆ ਲਈ ਤੇ ਫਿਰ ਮੁਲਤਾਨ ਨੂੰ ਸੁਹਰਾਵਰਦੀ ਸਿਲਸਿਲੇ ਦਾ ਵੱਡਾ ਕੇਂਦਰ ਬਣਾਇਆ।"}),
   // https://auqaf.punjab.gov.pk/index.php/shrine_ruknuddin
   G("PGK-001-GAP-864","sufiCentres","Medium",0,
     {"stem":"Which saint of Multan was a grandson of Bahauddin Zakariya?","options":["Shah Rukn-e-Alam","Shah Inayat","Jalaluddin Bukhari","Jamaluddin Hansavi"],"explanation":"Shah Rukn-e-Alam continued his grandfather’s Suhrawardi tradition in Multan."},
     {"stem":"मुल्तान के किस संत के दादा बहाउद्दीन ज़करिया थे?","options":["शाह रुक्न-ए-आलम","शाह इनायत","जलालुद्दीन बुख़ारी","जमालुद्दीन हांसवी"],"explanation":"शाह रुक्न-ए-आलम ने मुल्तान में अपने दादा की सुहरावर्दी परंपरा आगे बढ़ाई।"},
-    {"stem":"ਮੁਲਤਾਨ ਦੇ ਕਿਹੜੇ ਸੰਤ ਦੇ ਦਾਦਾ ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ ਸਨ?","options":["ਸ਼ਾਹ ਰੁਕਨ-ਏ-ਆਲਮ","ਸ਼ਾਹ ਇਨਾਇਤ","ਜਲਾਲੁੱਦੀਨ ਬੁਖ਼ਾਰੀ","ਜਮਾਲੁੱਦੀਨ ਹਾਂਸਵੀ"],"explanation":"ਸ਼ਾਹ ਰੁਕਨ-ਏ-ਆਲਮ ਨੇ ਮੁਲਤਾਨ ਵਿੱਚ ਆਪਣੇ ਦਾਦੇ ਦੀ ਸੁਹਰਵਰਦੀ ਪਰੰਪਰਾ ਅੱਗੇ ਤੋਰੀ।"}),
+    {"stem":"ਮੁਲਤਾਨ ਦੇ ਕਿਹੜੇ ਸੰਤ ਦੇ ਦਾਦਾ ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ ਸਨ?","options":["ਸ਼ਾਹ ਰੁਕਨ-ਏ-ਆਲਮ","ਸ਼ਾਹ ਇਨਾਇਤ","ਜਲਾਲੁੱਦੀਨ ਬੁਖ਼ਾਰੀ","ਜਮਾਲੁੱਦੀਨ ਹਾਂਸਵੀ"],"explanation":"ਸ਼ਾਹ ਰੁਕਨ-ਏ-ਆਲਮ ਨੇ ਮੁਲਤਾਨ ਵਿੱਚ ਆਪਣੇ ਦਾਦੇ ਦੀ ਸੁਹਰਾਵਰਦੀ ਪਰੰਪਰਾ ਅੱਗੇ ਤੋਰੀ।"}),
   // https://www.iranicaonline.org/articles/bokari-shaikh-jalal-al-din/
   G("PGK-001-GAP-865","sufiCentres","Hard",1,
     {"stem":"Which town in southern Punjab was home to Makhdum Jahaniyan Jahangasht?","options":["Kasur","Uch","Ajmer","Delhi"],"explanation":"Jalaluddin Bukhari of Uch became known as Jahangasht for his extensive travels."},
@@ -4409,17 +4409,17 @@ export const PGK_001_SYLLABUS_GAP_CONCEPTS_V1: readonly PgkGapConceptV1[] = Obje
   G("PGK-001-GAP-866","sufiCentres","Hard",0,
     {"stem":"Which order linked Jalaluddin Surkh of Bukhara with Bahauddin Zakariya of Multan?","options":["Suhrawardi","Naqshbandi","Qadiri","Chishti"],"explanation":"Zakariya initiated Jalaluddin Surkh into the Suhrawardi order at Multan."},
     {"stem":"बुख़ारा के जलालुद्दीन सुर्ख़ और मुल्तान के बहाउद्दीन ज़करिया किस सिलसिले से जुड़े थे?","options":["सुहरावर्दी","नक़्शबंदी","क़ादरी","चिश्ती"],"explanation":"ज़करिया ने मुल्तान में जलालुद्दीन सुर्ख़ को सुहरावर्दी सिलसिले में दीक्षा दी।"},
-    {"stem":"ਬੁਖ਼ਾਰੇ ਦੇ ਜਲਾਲੁੱਦੀਨ ਸੁਰਖ਼ ਅਤੇ ਮੁਲਤਾਨ ਦੇ ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ ਕਿਹੜੇ ਸਿਲਸਿਲੇ ਨਾਲ ਜੁੜੇ ਸਨ?","options":["ਸੁਹਰਵਰਦੀ","ਨਕਸ਼ਬੰਦੀ","ਕਾਦਰੀ","ਚਿਸ਼ਤੀ"],"explanation":"ਜ਼ਕਰੀਆ ਨੇ ਮੁਲਤਾਨ ਵਿੱਚ ਜਲਾਲੁੱਦੀਨ ਸੁਰਖ਼ ਨੂੰ ਸੁਹਰਵਰਦੀ ਸਿਲਸਿਲੇ ਵਿੱਚ ਸ਼ਾਮਲ ਕੀਤਾ।"}),
+    {"stem":"ਬੁਖ਼ਾਰੇ ਦੇ ਜਲਾਲੁੱਦੀਨ ਸੁਰਖ਼ ਅਤੇ ਮੁਲਤਾਨ ਦੇ ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ ਕਿਹੜੇ ਸਿਲਸਿਲੇ ਨਾਲ ਜੁੜੇ ਸਨ?","options":["ਸੁਹਰਾਵਰਦੀ","ਨਕਸ਼ਬੰਦੀ","ਕਾਦਰੀ","ਚਿਸ਼ਤੀ"],"explanation":"ਜ਼ਕਰੀਆ ਨੇ ਮੁਲਤਾਨ ਵਿੱਚ ਜਲਾਲੁੱਦੀਨ ਸੁਰਖ਼ ਨੂੰ ਸੁਹਰਾਵਰਦੀ ਸਿਲਸਿਲੇ ਵਿੱਚ ਸ਼ਾਮਲ ਕੀਤਾ।"}),
   // https://www.iranicaonline.org/articles/serhendi-shaikh-ahmad/
   G("PGK-001-GAP-867","sufiCentres","Easy",3,
     {"stem":"Which Sufi order did Sheikh Ahmad promote from Sirhind?","options":["Suhrawardi","Qadiri","Chishti","Naqshbandi"],"explanation":"Sirhind became a major Naqshbandi centre under Sheikh Ahmad."},
     {"stem":"शेख़ अहमद ने सरहिंद से किस सूफ़ी सिलसिले का प्रसार किया?","options":["सुहरावर्दी","क़ादरी","चिश्ती","नक़्शबंदी"],"explanation":"शेख़ अहमद के समय सरहिंद नक़्शबंदी सिलसिले का प्रमुख केंद्र बना।"},
-    {"stem":"ਸ਼ੇਖ਼ ਅਹਿਮਦ ਨੇ ਸਰਹਿੰਦ ਤੋਂ ਕਿਹੜੇ ਸੂਫ਼ੀ ਸਿਲਸਿਲੇ ਦਾ ਪ੍ਰਚਾਰ ਕੀਤਾ?","options":["ਸੁਹਰਵਰਦੀ","ਕਾਦਰੀ","ਚਿਸ਼ਤੀ","ਨਕਸ਼ਬੰਦੀ"],"explanation":"ਸ਼ੇਖ਼ ਅਹਿਮਦ ਦੇ ਸਮੇਂ ਸਰਹਿੰਦ ਨਕਸ਼ਬੰਦੀ ਸਿਲਸਿਲੇ ਦਾ ਵੱਡਾ ਕੇਂਦਰ ਬਣਿਆ।"}),
+    {"stem":"ਸ਼ੇਖ਼ ਅਹਿਮਦ ਨੇ ਸਰਹਿੰਦ ਤੋਂ ਕਿਹੜੇ ਸੂਫ਼ੀ ਸਿਲਸਿਲੇ ਦਾ ਪ੍ਰਚਾਰ ਕੀਤਾ?","options":["ਸੁਹਰਾਵਰਦੀ","ਕਾਦਰੀ","ਚਿਸ਼ਤੀ","ਨਕਸ਼ਬੰਦੀ"],"explanation":"ਸ਼ੇਖ਼ ਅਹਿਮਦ ਦੇ ਸਮੇਂ ਸਰਹਿੰਦ ਨਕਸ਼ਬੰਦੀ ਸਿਲਸਿਲੇ ਦਾ ਵੱਡਾ ਕੇਂਦਰ ਬਣਿਆ।"}),
   // https://www.iranicaonline.org/articles/serhendi-shaikh-ahmad/
   G("PGK-001-GAP-868","sufiCentres","Medium",3,
     {"stem":"Who initiated Ahmad Sirhindi into the Naqshbandi order in Delhi?","options":["Qutbuddin Bakhtiyar Kaki","Mulla Shah","Umar Suhrawardi","Baqi Billah"],"explanation":"Khwaja Baqi Billah later authorised Sirhindi to initiate disciples himself."},
     {"stem":"दिल्ली में अहमद सरहिंदी को नक़्शबंदी सिलसिले में किसने दीक्षा दी?","options":["क़ुतुबुद्दीन बख़्तियार काकी","मुल्ला शाह","उमर सुहरावर्दी","बाक़ी बिल्लाह"],"explanation":"ख़्वाजा बाक़ी बिल्लाह ने बाद में सरहिंदी को स्वयं शिष्य बनाने का अधिकार दिया।"},
-    {"stem":"ਦਿੱਲੀ ਵਿੱਚ ਅਹਿਮਦ ਸਰਹਿੰਦੀ ਨੂੰ ਨਕਸ਼ਬੰਦੀ ਸਿਲਸਿਲੇ ਵਿੱਚ ਕਿਸ ਨੇ ਸ਼ਾਮਲ ਕੀਤਾ?","options":["ਕੁਤਬੁੱਦੀਨ ਬਖ਼ਤਿਆਰ ਕਾਕੀ","ਮੁੱਲਾ ਸ਼ਾਹ","ਉਮਰ ਸੁਹਰਵਰਦੀ","ਬਾਕੀ ਬਿੱਲਾਹ"],"explanation":"ਖ਼ਵਾਜਾ ਬਾਕੀ ਬਿੱਲਾਹ ਨੇ ਅੱਗੇ ਸਰਹਿੰਦੀ ਨੂੰ ਆਪਣੇ ਮੁਰੀਦ ਬਣਾਉਣ ਦਾ ਹੱਕ ਦਿੱਤਾ।"}),
+    {"stem":"ਦਿੱਲੀ ਵਿੱਚ ਅਹਿਮਦ ਸਰਹਿੰਦੀ ਨੂੰ ਨਕਸ਼ਬੰਦੀ ਸਿਲਸਿਲੇ ਵਿੱਚ ਕਿਸ ਨੇ ਸ਼ਾਮਲ ਕੀਤਾ?","options":["ਕੁਤਬੁੱਦੀਨ ਬਖ਼ਤਿਆਰ ਕਾਕੀ","ਮੁੱਲਾ ਸ਼ਾਹ","ਸ਼ਹਾਬੁੱਦੀਨ ਉਮਰ ਸੁਹਰਾਵਰਦੀ","ਬਾਕੀ ਬਿੱਲਾਹ"],"explanation":"ਖ਼ਵਾਜਾ ਬਾਕੀ ਬਿੱਲਾਹ ਨੇ ਅੱਗੇ ਸਰਹਿੰਦੀ ਨੂੰ ਆਪਣੇ ਮੁਰੀਦ ਬਣਾਉਣ ਦਾ ਹੱਕ ਦਿੱਤਾ।"}),
   // https://www.iranicaonline.org/articles/serhendi-shaikh-ahmad/
   G("PGK-001-GAP-869","sufiCentres","Medium",1,
     {"stem":"In which fort did Jahangir imprison Ahmad Sirhindi?","options":["Asirgarh","Gwalior","Rohtas","Ranthambore"],"explanation":"Jahangir ordered his confinement at Gwalior after summoning him to court."},
@@ -4449,7 +4449,7 @@ export const PGK_001_SYLLABUS_GAP_CONCEPTS_V1: readonly PgkGapConceptV1[] = Obje
   G("PGK-001-GAP-874","sufiCentres","Medium",3,
     {"stem":"Which saint is correctly paired with his Sufi order?","options":["Baba Farid – Qadiri","Mian Mir – Suhrawardi","Bahauddin Zakariya – Chishti","Ahmad Sirhindi – Naqshbandi"],"explanation":"Sirhindi was Naqshbandi. Farid was Chishti, Mian Mir was Qadiri and Zakariya was Suhrawardi."},
     {"stem":"किस संत का उसके सूफ़ी सिलसिले से सही मिलान किया गया है?","options":["बाबा फ़रीद – क़ादरी","मियाँ मीर – सुहरावर्दी","बहाउद्दीन ज़करिया – चिश्ती","अहमद सरहिंदी – नक़्शबंदी"],"explanation":"सरहिंदी नक़्शबंदी थे। फ़रीद चिश्ती, मियाँ मीर क़ादरी और ज़करिया सुहरावर्दी थे।"},
-    {"stem":"ਕਿਹੜੇ ਸੰਤ ਦਾ ਆਪਣੇ ਸੂਫ਼ੀ ਸਿਲਸਿਲੇ ਨਾਲ ਸਹੀ ਮੇਲ ਹੈ?","options":["ਬਾਬਾ ਫ਼ਰੀਦ – ਕਾਦਰੀ","ਮੀਆਂ ਮੀਰ – ਸੁਹਰਵਰਦੀ","ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ – ਚਿਸ਼ਤੀ","ਅਹਿਮਦ ਸਰਹਿੰਦੀ – ਨਕਸ਼ਬੰਦੀ"],"explanation":"ਸਰਹਿੰਦੀ ਨਕਸ਼ਬੰਦੀ ਸਨ। ਫ਼ਰੀਦ ਚਿਸ਼ਤੀ, ਮੀਆਂ ਮੀਰ ਕਾਦਰੀ ਤੇ ਜ਼ਕਰੀਆ ਸੁਹਰਵਰਦੀ ਸਨ।"}),
+    {"stem":"ਕਿਹੜੇ ਸੰਤ ਦਾ ਆਪਣੇ ਸੂਫ਼ੀ ਸਿਲਸਿਲੇ ਨਾਲ ਸਹੀ ਮੇਲ ਹੈ?","options":["ਬਾਬਾ ਫ਼ਰੀਦ – ਕਾਦਰੀ","ਮੀਆਂ ਮੀਰ – ਸੁਹਰਾਵਰਦੀ","ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ – ਚਿਸ਼ਤੀ","ਅਹਿਮਦ ਸਰਹਿੰਦੀ – ਨਕਸ਼ਬੰਦੀ"],"explanation":"ਸਰਹਿੰਦੀ ਨਕਸ਼ਬੰਦੀ ਸਨ। ਫ਼ਰੀਦ ਚਿਸ਼ਤੀ, ਮੀਆਂ ਮੀਰ ਕਾਦਰੀ ਤੇ ਜ਼ਕਰੀਆ ਸੁਹਰਾਵਰਦੀ ਸਨ।"}),
   // https://epd.punjab.gov.pk/system/files/2025%20295.pdf#page=65
   G("PGK-001-GAP-875","sufi","Easy",1,
     {"stem":"Which fair is held at the shrine of Madho Lal Hussain in Lahore?","options":["Mela Maghi","Mela Chiraghan","Chhapar Mela","Mela Roshni"],"explanation":"Mela Chiraghan is held in Lahore. The Roshni fair takes place at Jagraon."},
@@ -4515,6 +4515,246 @@ export const PGK_001_SYLLABUS_GAP_CONCEPTS_V1: readonly PgkGapConceptV1[] = Obje
     {"stem":"Which sequence places these Sufis in chronological order, earliest first?","options":["Bulleh Shah → Baba Farid → Hujwiri","Hujwiri → Baba Farid → Bulleh Shah","Baba Farid → Hujwiri → Bulleh Shah","Hujwiri → Bulleh Shah → Baba Farid"],"explanation":"Hujwiri lived in the eleventh century, Baba Farid in the twelfth and thirteenth, and Bulleh Shah in the Mughal period."},
     {"stem":"इन सूफ़ियों का सही कालक्रम कौन-सा है?","options":["बुल्ले शाह → बाबा फ़रीद → हुजवेरी","हुजवेरी → बाबा फ़रीद → बुल्ले शाह","बाबा फ़रीद → हुजवेरी → बुल्ले शाह","हुजवेरी → बुल्ले शाह → बाबा फ़रीद"],"explanation":"हुजवेरी ग्यारहवीं सदी में, बाबा फ़रीद बारहवीं और तेरहवीं सदी में और बुल्ले शाह मुग़ल काल में हुए।"},
     {"stem":"ਇਨ੍ਹਾਂ ਸੂਫ਼ੀਆਂ ਦਾ ਸਮੇਂ ਅਨੁਸਾਰ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?","options":["ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ → ਬਾਬਾ ਫ਼ਰੀਦ → ਹੁਜਵੇਰੀ","ਹੁਜਵੇਰੀ → ਬਾਬਾ ਫ਼ਰੀਦ → ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ","ਬਾਬਾ ਫ਼ਰੀਦ → ਹੁਜਵੇਰੀ → ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ","ਹੁਜਵੇਰੀ → ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ → ਬਾਬਾ ਫ਼ਰੀਦ"],"explanation":"ਹੁਜਵੇਰੀ ਗਿਆਰ੍ਹਵੀਂ ਸਦੀ ਵਿੱਚ, ਬਾਬਾ ਫ਼ਰੀਦ ਬਾਰ੍ਹਵੀਂ ਤੇ ਤੇਰ੍ਹਵੀਂ ਸਦੀ ਵਿੱਚ ਅਤੇ ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ ਮੁਗ਼ਲ ਕਾਲ ਵਿੱਚ ਹੋਏ।"}),
+  // https://www.iranicaonline.org/articles/abu-eshaq-sami-kaja-founder-and-eminent-early-saint-of-the-cesti-selsela-3rd-4th-9th-10th-century/ | https://www.iranicaonline.org/articles/ajmer-amer-from-skt/
+  G("PGK-001-GAP-888","sufiCentres","Easy",0,
+    {"stem":"Which early Sufi master settled at Chisht and adopted the name Chishti?","options":["Abu Ishaq Shami","Abu Najib Suhrawardi","Bahauddin Naqshband","Abdul Qadir Jilani"],"explanation":"Abu Ishaq Shami laid the foundations of the order at Chisht. Muinuddin spread it in India much later."},
+    {"stem":"किस आरंभिक सूफ़ी संत ने चिश्त में बसकर चिश्ती नाम अपनाया?","options":["अबू इसहाक़ शामी","अबू नजीब सुहरावर्दी","बहाउद्दीन नक़्शबंद","अब्दुल क़ादिर जीलानी"],"explanation":"अबू इसहाक़ शामी ने चिश्त में सिलसिले की नींव रखी। भारत में इसका प्रसार बहुत बाद में मुईनुद्दीन ने किया।"},
+    {"stem":"ਕਿਹੜੇ ਸੂਫ਼ੀ ਸੰਤ ਨੇ ਚਿਸ਼ਤ ਵਿੱਚ ਵਸ ਕੇ ਆਪਣੇ ਨਾਂ ਨਾਲ ਚਿਸ਼ਤੀ ਲਾਉਣਾ ਸ਼ੁਰੂ ਕੀਤਾ?","options":["ਅਬੂ ਇਸਹਾਕ ਸ਼ਾਮੀ","ਅਬੂ ਨਜੀਬ ਸੁਹਰਾਵਰਦੀ","ਬਹਾਉੱਦੀਨ ਨਕਸ਼ਬੰਦ","ਅਬਦੁਲ ਕਾਦਰ ਜੀਲਾਨੀ"],"explanation":"ਅਬੂ ਇਸਹਾਕ ਸ਼ਾਮੀ ਨੇ ਚਿਸ਼ਤ ਵਿੱਚ ਸਿਲਸਿਲੇ ਦੀ ਨੀਂਹ ਰੱਖੀ। ਭਾਰਤ ਵਿੱਚ ਇਸ ਦਾ ਪ੍ਰਚਾਰ ਬਹੁਤ ਬਾਅਦ ਵਿੱਚ ਮੁਈਨੁੱਦੀਨ ਨੇ ਕੀਤਾ।"}),
+  // https://www.iranicaonline.org/articles/abu-eshaq-sami-kaja-founder-and-eminent-early-saint-of-the-cesti-selsela-3rd-4th-9th-10th-century/
+  G("PGK-001-GAP-889","sufiCentres","Medium",2,
+    {"stem":"The town of Chisht, which gave the Chishti order its name, was near which city?","options":["Bukhara","Baghdad","Herat","Ghazni"],"explanation":"Chisht lay near Herat. Ajmer later became a major Indian centre of the order."},
+    {"stem":"चिश्ती सिलसिले का नाम जिस चिश्त कस्बे पर पड़ा, वह किस शहर के पास था?","options":["बुख़ारा","बग़दाद","हेरात","ग़ज़नी"],"explanation":"चिश्त हेरात के पास था। बाद में अजमेर भारत में इस सिलसिले का प्रमुख केंद्र बना।"},
+    {"stem":"ਚਿਸ਼ਤੀ ਸਿਲਸਿਲੇ ਦਾ ਨਾਂ ਜਿਸ ਚਿਸ਼ਤ ਕਸਬੇ ਤੋਂ ਪਿਆ, ਉਹ ਕਿਹੜੇ ਸ਼ਹਿਰ ਨੇੜੇ ਸੀ?","options":["ਬੁਖ਼ਾਰਾ","ਬਗ਼ਦਾਦ","ਹਿਰਾਤ","ਗ਼ਜ਼ਨੀ"],"explanation":"ਚਿਸ਼ਤ ਹਿਰਾਤ ਨੇੜੇ ਸੀ। ਬਾਅਦ ਵਿੱਚ ਅਜਮੇਰ ਭਾਰਤ ਵਿੱਚ ਇਸ ਸਿਲਸਿਲੇ ਦਾ ਵੱਡਾ ਕੇਂਦਰ ਬਣਿਆ।"}),
+  // https://www.iranicaonline.org/articles/abu-eshaq-sami-kaja-founder-and-eminent-early-saint-of-the-cesti-selsela-3rd-4th-9th-10th-century/
+  G("PGK-001-GAP-890","sufiCentres","Hard",1,
+    {"stem":"Who directed Abu Ishaq Shami to leave Baghdad for Chisht?","options":["Abdal Chishti","Mimshad Dinawari","Usman Harwani","Bakhtiyar Kaki"],"explanation":"His teacher Mimshad Dinawari sent him to guide the people of Chisht."},
+    {"stem":"अबू इसहाक़ शामी को बग़दाद से चिश्त जाने का निर्देश किसने दिया?","options":["अब्दाल चिश्ती","मिमशाद दीनवरी","उस्मान हारूनी","बख़्तियार काकी"],"explanation":"उनके गुरु मिमशाद दीनवरी ने उन्हें चिश्त के लोगों को शिक्षा देने भेजा।"},
+    {"stem":"ਅਬੂ ਇਸਹਾਕ ਸ਼ਾਮੀ ਨੂੰ ਬਗ਼ਦਾਦ ਤੋਂ ਚਿਸ਼ਤ ਜਾਣ ਲਈ ਕਿਸ ਨੇ ਆਖਿਆ?","options":["ਅਬਦਾਲ ਚਿਸ਼ਤੀ","ਮਿਮਸ਼ਾਦ ਦੀਨਵਰੀ","ਉਸਮਾਨ ਹਾਰੂਨੀ","ਬਖ਼ਤਿਆਰ ਕਾਕੀ"],"explanation":"ਉਨ੍ਹਾਂ ਦੇ ਮੁਰਸ਼ਦ ਮਿਮਸ਼ਾਦ ਦੀਨਵਰੀ ਨੇ ਉਨ੍ਹਾਂ ਨੂੰ ਚਿਸ਼ਤ ਦੇ ਲੋਕਾਂ ਨੂੰ ਸਿੱਖਿਆ ਦੇਣ ਲਈ ਭੇਜਿਆ।"}),
+  // https://www.iranicaonline.org/articles/ajmer-amer-from-skt/
+  G("PGK-001-GAP-891","sufiCentres","Easy",0,
+    {"stem":"Which saint made Ajmer a centre for the spread of the Chishti order in India?","options":["Muinuddin Chishti","Bandagi Muhammad Ghaus","Baqi Billah","Bahauddin Zakariya"],"explanation":"Muinuddin Chishti taught at Ajmer. His shrine there became a major pilgrimage site."},
+    {"stem":"किस संत ने भारत में चिश्ती सिलसिले के प्रसार के लिए अजमेर को अपना केंद्र बनाया?","options":["मुईनुद्दीन चिश्ती","बंदगी मुहम्मद ग़ौस","बाक़ी बिल्लाह","बहाउद्दीन ज़करिया"],"explanation":"मुईनुद्दीन चिश्ती ने अजमेर में शिक्षा दी। वहाँ उनकी दरगाह एक प्रमुख तीर्थ बन गई।"},
+    {"stem":"ਕਿਸ ਸੰਤ ਨੇ ਭਾਰਤ ਵਿੱਚ ਚਿਸ਼ਤੀ ਸਿਲਸਿਲੇ ਦੇ ਪ੍ਰਚਾਰ ਲਈ ਅਜਮੇਰ ਨੂੰ ਆਪਣਾ ਕੇਂਦਰ ਬਣਾਇਆ?","options":["ਮੁਈਨੁੱਦੀਨ ਚਿਸ਼ਤੀ","ਬੰਦਗੀ ਮੁਹੰਮਦ ਗ਼ੌਸ","ਬਾਕੀ ਬਿੱਲਾਹ","ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ"],"explanation":"ਮੁਈਨੁੱਦੀਨ ਚਿਸ਼ਤੀ ਨੇ ਅਜਮੇਰ ਵਿੱਚ ਸਿੱਖਿਆ ਦਿੱਤੀ। ਉੱਥੇ ਉਨ੍ਹਾਂ ਦੀ ਦਰਗਾਹ ਉੱਤੇ ਵੱਡੀ ਗਿਣਤੀ ਵਿੱਚ ਸ਼ਰਧਾਲੂ ਆਉਣ ਲੱਗੇ।"}),
+  // https://www.iranicaonline.org/articles/cestiya/ | https://www.iranicaonline.org/articles/abd-al-rahman-cesti-17th-century-mughal-saint-and-biographer/
+  G("PGK-001-GAP-892","sufiCentres","Medium",0,
+    {"stem":"Which two branches both belong to the Chishti order?","options":["Nizami and Sabiri","Nizami and Mujaddidi","Mujaddidi and Sarwari","Sabiri and Sarwari"],"explanation":"The Nizami line takes its name from Nizamuddin Auliya and the Sabiri line from Alauddin Sabir."},
+    {"stem":"कौन-सी दोनों शाखाएँ चिश्ती सिलसिले की हैं?","options":["निज़ामी और साबरी","निज़ामी और मुजद्दिदी","मुजद्दिदी और सरवरी","साबरी और सरवरी"],"explanation":"निज़ामी शाखा का नाम निज़ामुद्दीन औलिया और साबरी का नाम अलाउद्दीन साबिर से पड़ा।"},
+    {"stem":"ਕਿਹੜੀਆਂ ਦੋਵੇਂ ਸ਼ਾਖਾਵਾਂ ਚਿਸ਼ਤੀ ਸਿਲਸਿਲੇ ਦੀਆਂ ਹਨ?","options":["ਨਿਜ਼ਾਮੀ ਤੇ ਸਾਬਰੀ","ਨਿਜ਼ਾਮੀ ਤੇ ਮੁਜੱਦਿਦੀ","ਮੁਜੱਦਿਦੀ ਤੇ ਸਰਵਰੀ","ਸਾਬਰੀ ਤੇ ਸਰਵਰੀ"],"explanation":"ਨਿਜ਼ਾਮੀ ਸ਼ਾਖਾ ਦਾ ਨਾਂ ਨਿਜ਼ਾਮੁੱਦੀਨ ਔਲੀਆ ਤੋਂ ਤੇ ਸਾਬਰੀ ਦਾ ਨਾਂ ਅਲਾਉੱਦੀਨ ਸਾਬਿਰ ਤੋਂ ਪਿਆ।"}),
+  // https://www.iranicaonline.org/articles/abd-al-rahman-cesti-17th-century-mughal-saint-and-biographer/
+  G("PGK-001-GAP-893","sufiCentres","Medium",2,
+    {"stem":"Where did the Sabiri branch of the Chishti order take root under Alauddin Sabir?","options":["Ghiyaspur","Taunsa","Kalyar","Hansi"],"explanation":"Kalyar was the seat of Alauddin Sabir, also known as Sabir Pak."},
+    {"stem":"अलाउद्दीन साबिर के समय चिश्ती सिलसिले की साबरी शाखा का आरंभ कहाँ हुआ?","options":["ग़ियासपुर","तौंसा","कलियर","हांसी"],"explanation":"कलियर अलाउद्दीन साबिर का केंद्र था। उन्हें साबिर पाक भी कहा जाता है।"},
+    {"stem":"ਅਲਾਉੱਦੀਨ ਸਾਬਿਰ ਵੇਲੇ ਚਿਸ਼ਤੀ ਸਿਲਸਿਲੇ ਦੀ ਸਾਬਰੀ ਸ਼ਾਖਾ ਕਿੱਥੋਂ ਸ਼ੁਰੂ ਹੋਈ?","options":["ਗਿਆਸਪੁਰ","ਤੌਂਸਾ","ਕਲਿਅਰ","ਹਾਂਸੀ"],"explanation":"ਕਲਿਅਰ ਅਲਾਉੱਦੀਨ ਸਾਬਿਰ ਦਾ ਕੇਂਦਰ ਸੀ। ਉਨ੍ਹਾਂ ਨੂੰ ਸਾਬਿਰ ਪਾਕ ਵੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।"}),
+  // https://www.iranicaonline.org/articles/amir-kosrow-poet/
+  G("PGK-001-GAP-894","sufiCentres","Easy",2,
+    {"stem":"Which Chishti saint of Delhi was the spiritual guide of the poet Amir Khusrau?","options":["Nasiruddin Mahmud","Alauddin Sabir","Nizamuddin Auliya","Salim Chishti"],"explanation":"Amir Khusrau attended Nizamuddin Auliya’s gatherings and dedicated poems to him."},
+    {"stem":"दिल्ली के कौन-से चिश्ती संत कवि अमीर ख़ुसरो के गुरु थे?","options":["नसीरुद्दीन महमूद","अलाउद्दीन साबिर","निज़ामुद्दीन औलिया","सलीम चिश्ती"],"explanation":"अमीर ख़ुसरो निज़ामुद्दीन औलिया की सभाओं में जाते थे और उन्होंने अपने गुरु को कई कविताएँ समर्पित कीं।"},
+    {"stem":"ਦਿੱਲੀ ਦੇ ਕਿਹੜੇ ਚਿਸ਼ਤੀ ਸੰਤ ਕਵੀ ਅਮੀਰ ਖ਼ੁਸਰੋ ਦੇ ਮੁਰਸ਼ਦ ਸਨ?","options":["ਨਸੀਰੁੱਦੀਨ ਮਹਿਮੂਦ","ਅਲਾਉੱਦੀਨ ਸਾਬਿਰ","ਨਿਜ਼ਾਮੁੱਦੀਨ ਔਲੀਆ","ਸਲੀਮ ਚਿਸ਼ਤੀ"],"explanation":"ਅਮੀਰ ਖ਼ੁਸਰੋ ਨਿਜ਼ਾਮੁੱਦੀਨ ਔਲੀਆ ਦੀਆਂ ਮਹਿਫ਼ਲਾਂ ਵਿੱਚ ਜਾਂਦੇ ਸਨ। ਉਨ੍ਹਾਂ ਨੇ ਕਈ ਕਵਿਤਾਵਾਂ ਆਪਣੇ ਮੁਰਸ਼ਦ ਨੂੰ ਸਮਰਪਿਤ ਕੀਤੀਆਂ।"}),
+  // https://www.iranicaonline.org/articles/cestiya/
+  G("PGK-001-GAP-895","sufiCentres","Medium",2,
+    {"stem":"Which disciple of Nizamuddin Auliya was known as Chiragh-e-Delhi?","options":["Nizamuddin Auliya","Salim Chishti","Nasiruddin Mahmud","Alauddin Sabir"],"explanation":"Nasiruddin Mahmud continued his teacher’s Chishti tradition in Delhi."},
+    {"stem":"निज़ामुद्दीन औलिया के किस शिष्य को चिराग़-ए-दिल्ली कहा जाता था?","options":["निज़ामुद्दीन औलिया","सलीम चिश्ती","नसीरुद्दीन महमूद","अलाउद्दीन साबिर"],"explanation":"नसीरुद्दीन महमूद ने दिल्ली में अपने गुरु की चिश्ती परंपरा आगे बढ़ाई।"},
+    {"stem":"ਨਿਜ਼ਾਮੁੱਦੀਨ ਔਲੀਆ ਦੇ ਕਿਹੜੇ ਮੁਰੀਦ ਨੂੰ ਚਿਰਾਗ਼-ਏ-ਦਿੱਲੀ ਕਿਹਾ ਜਾਂਦਾ ਸੀ?","options":["ਨਿਜ਼ਾਮੁੱਦੀਨ ਔਲੀਆ","ਸਲੀਮ ਚਿਸ਼ਤੀ","ਨਸੀਰੁੱਦੀਨ ਮਹਿਮੂਦ","ਅਲਾਉੱਦੀਨ ਸਾਬਿਰ"],"explanation":"ਨਸੀਰੁੱਦੀਨ ਮਹਿਮੂਦ ਨੇ ਦਿੱਲੀ ਵਿੱਚ ਆਪਣੇ ਮੁਰਸ਼ਦ ਦੀ ਚਿਸ਼ਤੀ ਪਰੰਪਰਾ ਅੱਗੇ ਤੋਰੀ।"}),
+  // https://www.iranicaonline.org/articles/cestiya/
+  G("PGK-001-GAP-896","sufiCentres","Hard",0,
+    {"stem":"At which town near Dera Ghazi Khan did Shah Muhammad Sulaiman spread the Chishti-Nizami tradition?","options":["Taunsa","Hansi","Ghiyaspur","Kalyar"],"explanation":"Taunsa became a centre of the Nizami branch as it spread westwards through Punjab."},
+    {"stem":"डेरा ग़ाज़ी ख़ान के पास किस कस्बे में शाह मुहम्मद सुलेमान ने चिश्ती-निज़ामी परंपरा का प्रसार किया?","options":["तौंसा","हांसी","ग़ियासपुर","कलियर"],"explanation":"पंजाब में पश्चिम की ओर फैलती निज़ामी शाखा का एक केंद्र तौंसा बना।"},
+    {"stem":"ਡੇਰਾ ਗ਼ਾਜ਼ੀ ਖ਼ਾਨ ਨੇੜੇ ਕਿਹੜੇ ਕਸਬੇ ਵਿੱਚ ਸ਼ਾਹ ਮੁਹੰਮਦ ਸੁਲੇਮਾਨ ਨੇ ਚਿਸ਼ਤੀ-ਨਿਜ਼ਾਮੀ ਪਰੰਪਰਾ ਦਾ ਪ੍ਰਚਾਰ ਕੀਤਾ?","options":["ਤੌਂਸਾ","ਹਾਂਸੀ","ਗਿਆਸਪੁਰ","ਕਲਿਅਰ"],"explanation":"ਪੰਜਾਬ ਵਿੱਚ ਪੱਛਮ ਵੱਲ ਫੈਲਦੀ ਨਿਜ਼ਾਮੀ ਸ਼ਾਖਾ ਦਾ ਇੱਕ ਕੇਂਦਰ ਤੌਂਸਾ ਬਣਿਆ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/116362/1/Unit-10.pdf#page=8
+  G("PGK-001-GAP-897","sufiCentres","Hard",1,
+    {"stem":"Which Delhi Sultan offered a land grant that Nizamuddin Auliya declined?","options":["Muhammad bin Tughlaq","Jalaluddin Khalji","Alauddin Khalji","Balban"],"explanation":"Nizamuddin declined Jalaluddin Khalji’s offer and kept his distance from the court."},
+    {"stem":"दिल्ली के किस सुल्तान ने निज़ामुद्दीन औलिया को भूमि देने की पेशकश की जिसे उन्होंने ठुकरा दिया?","options":["मुहम्मद बिन तुग़लक़","जलालुद्दीन ख़िलजी","अलाउद्दीन ख़िलजी","बलबन"],"explanation":"निज़ामुद्दीन ने जलालुद्दीन ख़िलजी का प्रस्ताव ठुकराया और दरबार से दूरी रखी।"},
+    {"stem":"ਦਿੱਲੀ ਦੇ ਕਿਹੜੇ ਸੁਲਤਾਨ ਵੱਲੋਂ ਜ਼ਮੀਨ ਦੇਣ ਦੀ ਪੇਸ਼ਕਸ਼ ਨਿਜ਼ਾਮੁੱਦੀਨ ਔਲੀਆ ਨੇ ਠੁਕਰਾ ਦਿੱਤੀ?","options":["ਮੁਹੰਮਦ ਬਿਨ ਤੁਗ਼ਲਕ","ਜਲਾਲੁੱਦੀਨ ਖ਼ਿਲਜੀ","ਅਲਾਉੱਦੀਨ ਖ਼ਿਲਜੀ","ਬਲਬਨ"],"explanation":"ਨਿਜ਼ਾਮੁੱਦੀਨ ਨੇ ਜਲਾਲੁੱਦੀਨ ਖ਼ਿਲਜੀ ਦੀ ਪੇਸ਼ਕਸ਼ ਠੁਕਰਾਈ ਤੇ ਦਰਬਾਰ ਤੋਂ ਦੂਰੀ ਰੱਖੀ।"}),
+  // https://asi.gov.in/pages/WorldHeritageFatehpurSikri
+  G("PGK-001-GAP-898","sufiCentres","Easy",3,
+    {"stem":"Which Sufi saint did Akbar honour by moving his court to Sikri?","options":["Nizamuddin Auliya","Alauddin Sabir","Nasiruddin Mahmud","Salim Chishti"],"explanation":"Sheikh Salim Chishti lived at Sikri. Akbar also named his son Salim after him."},
+    {"stem":"अकबर ने किस सूफ़ी संत के सम्मान में अपना दरबार सीकरी स्थानांतरित किया?","options":["निज़ामुद्दीन औलिया","अलाउद्दीन साबिर","नसीरुद्दीन महमूद","सलीम चिश्ती"],"explanation":"शेख़ सलीम चिश्ती सीकरी में रहते थे। अकबर ने उन्हीं के नाम पर अपने बेटे का नाम सलीम रखा।"},
+    {"stem":"ਅਕਬਰ ਨੇ ਕਿਹੜੇ ਸੂਫ਼ੀ ਸੰਤ ਦੇ ਸਤਿਕਾਰ ਵਜੋਂ ਆਪਣਾ ਦਰਬਾਰ ਸੀਕਰੀ ਲਿਆਂਦਾ?","options":["ਨਿਜ਼ਾਮੁੱਦੀਨ ਔਲੀਆ","ਅਲਾਉੱਦੀਨ ਸਾਬਿਰ","ਨਸੀਰੁੱਦੀਨ ਮਹਿਮੂਦ","ਸਲੀਮ ਚਿਸ਼ਤੀ"],"explanation":"ਸ਼ੇਖ਼ ਸਲੀਮ ਚਿਸ਼ਤੀ ਸੀਕਰੀ ਵਿੱਚ ਰਹਿੰਦੇ ਸਨ। ਅਕਬਰ ਨੇ ਉਨ੍ਹਾਂ ਦੇ ਨਾਂ ਉੱਤੇ ਆਪਣੇ ਪੁੱਤਰ ਦਾ ਨਾਂ ਸਲੀਮ ਰੱਖਿਆ।"}),
+  // https://www.iranicaonline.org/articles/cestiya/
+  G("PGK-001-GAP-899","sufiCentres","Hard",1,
+    {"stem":"Who reorganised the Nizami branch of the Chishti order in Delhi around the turn of the eighteenth century?","options":["Mian Mir","Shah Kalimullah","Shah Inayat","Baqi Billah"],"explanation":"Shah Kalimullah Jahanabadi brought the branch’s scattered centres under a common organisation."},
+    {"stem":"सत्रहवीं सदी के अंत और अठारहवीं सदी के आरंभ में दिल्ली में चिश्ती सिलसिले की निज़ामी शाखा को किसने फिर से संगठित किया?","options":["मियाँ मीर","शाह कलीमुल्लाह","शाह इनायत","बाक़ी बिल्लाह"],"explanation":"शाह कलीमुल्लाह जहाँनाबादी ने अलग-अलग केंद्रों को एक संगठन में जोड़ा।"},
+    {"stem":"ਸਤਾਰ੍ਹਵੀਂ ਸਦੀ ਦੇ ਅਖ਼ੀਰ ਤੇ ਅਠਾਰ੍ਹਵੀਂ ਸਦੀ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਦਿੱਲੀ ਵਿੱਚ ਚਿਸ਼ਤੀ ਸਿਲਸਿਲੇ ਦੀ ਨਿਜ਼ਾਮੀ ਸ਼ਾਖਾ ਨੂੰ ਕਿਸ ਨੇ ਮੁੜ ਜਥੇਬੰਦ ਕੀਤਾ?","options":["ਮੀਆਂ ਮੀਰ","ਸ਼ਾਹ ਕਲੀਮੁੱਲਾ","ਸ਼ਾਹ ਇਨਾਇਤ","ਬਾਕੀ ਬਿੱਲਾਹ"],"explanation":"ਸ਼ਾਹ ਕਲੀਮੁੱਲਾ ਜਹਾਨਾਬਾਦੀ ਨੇ ਵੱਖ-ਵੱਖ ਕੇਂਦਰਾਂ ਨੂੰ ਇੱਕ ਜਥੇਬੰਦੀ ਹੇਠ ਲਿਆਂਦਾ।"}),
+  // https://www.iranicaonline.org/articles/awaref-al-maaref-kind-gifts-of-mystic-knowledge-a-classic-work-on-sufism-by-sehab-al-din-abu-hafs-omar-b/
+  G("PGK-001-GAP-900","sufiCentres","Medium",1,
+    {"stem":"How was Abu Najib Suhrawardi related to Shihabuddin Umar Suhrawardi?","options":["Elder brother and disciple","Paternal uncle and teacher","Son and successor","Father and teacher"],"explanation":"Abu Najib was Umar’s paternal uncle and spiritual guide. Umar carried his teachings forward."},
+    {"stem":"अबू नजीब सुहरावर्दी का शिहाबुद्दीन उमर सुहरावर्दी से क्या रिश्ता था?","options":["बड़े भाई और शिष्य","चाचा और गुरु","पुत्र और उत्तराधिकारी","पिता और गुरु"],"explanation":"अबू नजीब उमर के चाचा और गुरु थे। उमर ने उनकी शिक्षा आगे बढ़ाई।"},
+    {"stem":"ਅਬੂ ਨਜੀਬ ਸੁਹਰਾਵਰਦੀ ਦਾ ਸ਼ਹਾਬੁੱਦੀਨ ਉਮਰ ਸੁਹਰਾਵਰਦੀ ਨਾਲ ਕੀ ਰਿਸ਼ਤਾ ਸੀ?","options":["ਵੱਡਾ ਭਰਾ ਤੇ ਮੁਰੀਦ","ਚਾਚਾ ਤੇ ਮੁਰਸ਼ਦ","ਪੁੱਤਰ ਤੇ ਉੱਤਰਾਧਿਕਾਰੀ","ਪਿਤਾ ਤੇ ਮੁਰਸ਼ਦ"],"explanation":"ਅਬੂ ਨਜੀਬ ਉਮਰ ਦੇ ਚਾਚਾ ਤੇ ਮੁਰਸ਼ਦ ਸਨ। ਉਮਰ ਨੇ ਉਨ੍ਹਾਂ ਦੀ ਸਿੱਖਿਆ ਅੱਗੇ ਤੋਰੀ।"}),
+  // https://www.iranicaonline.org/articles/awaref-al-maaref-kind-gifts-of-mystic-knowledge-a-classic-work-on-sufism-by-sehab-al-din-abu-hafs-omar-b/ | https://egyankosh.ac.in/bitstream/123456789/116362/1/Unit-10.pdf#page=8
+  G("PGK-001-GAP-901","sufiCentres","Medium",3,
+    {"stem":"Who laid the foundations of the Suhrawardi order before Shihabuddin Umar expanded it in Baghdad?","options":["Bahauddin Zakariya","Shihabuddin Umar Suhrawardi","Shah Rukn-e-Alam","Abu Najib Suhrawardi"],"explanation":"Abu Najib founded the order. Its later centre in Multan developed under Bahauddin Zakariya."},
+    {"stem":"बग़दाद में शिहाबुद्दीन उमर के नेतृत्व में सुहरावर्दी सिलसिले का विस्तार होने से पहले इसकी नींव किसने रखी थी?","options":["बहाउद्दीन ज़करिया","शिहाबुद्दीन उमर सुहरावर्दी","शाह रुक्न-ए-आलम","अबू नजीब सुहरावर्दी"],"explanation":"अबू नजीब ने सिलसिले की नींव रखी। बाद में मुल्तान का केंद्र बहाउद्दीन ज़करिया ने विकसित किया।"},
+    {"stem":"ਬਗ਼ਦਾਦ ਵਿੱਚ ਸੁਹਰਾਵਰਦੀ ਸਿਲਸਿਲੇ ਨੂੰ ਅੱਗੇ ਤੋਰਨ ਵਾਲੇ ਸ਼ਹਾਬੁੱਦੀਨ ਉਮਰ ਤੋਂ ਪਹਿਲਾਂ ਇਸ ਦੀ ਨੀਂਹ ਕਿਸ ਨੇ ਰੱਖੀ ਸੀ?","options":["ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ","ਸ਼ਹਾਬੁੱਦੀਨ ਉਮਰ ਸੁਹਰਾਵਰਦੀ","ਸ਼ਾਹ ਰੁਕਨ-ਏ-ਆਲਮ","ਅਬੂ ਨਜੀਬ ਸੁਹਰਾਵਰਦੀ"],"explanation":"ਅਬੂ ਨਜੀਬ ਨੇ ਸਿਲਸਿਲੇ ਦੀ ਨੀਂਹ ਰੱਖੀ। ਮਗਰੋਂ ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ ਨੇ ਮੁਲਤਾਨ ਨੂੰ ਇਸ ਦਾ ਕੇਂਦਰ ਬਣਾਇਆ।"}),
+  // https://www.iranicaonline.org/articles/awaref-al-maaref-kind-gifts-of-mystic-knowledge-a-classic-work-on-sufism-by-sehab-al-din-abu-hafs-omar-b/
+  G("PGK-001-GAP-902","sufiCentres","Medium",3,
+    {"stem":"Who wrote the Sufi manual Awarif al-Maarif?","options":["Shah Rukn-e-Alam","Abu Najib Suhrawardi","Bahauddin Zakariya","Shihabuddin Umar Suhrawardi"],"explanation":"Shihabuddin Umar Suhrawardi wrote this guide to Sufi life and practice."},
+    {"stem":"सूफ़ी साधना पर अवारिफ़-उल-मआरिफ़ किसने लिखा?","options":["शाह रुक्न-ए-आलम","अबू नजीब सुहरावर्दी","बहाउद्दीन ज़करिया","शिहाबुद्दीन उमर सुहरावर्दी"],"explanation":"शिहाबुद्दीन उमर सुहरावर्दी ने इसमें सूफ़ियों के जीवन और साधना की चर्चा की।"},
+    {"stem":"ਸੂਫ਼ੀ ਸਾਧਨਾ ਬਾਰੇ ਅਵਾਰਿਫ਼-ਉਲ-ਮਆਰਿਫ਼ ਕਿਸ ਨੇ ਲਿਖੀ?","options":["ਸ਼ਾਹ ਰੁਕਨ-ਏ-ਆਲਮ","ਅਬੂ ਨਜੀਬ ਸੁਹਰਾਵਰਦੀ","ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ","ਸ਼ਹਾਬੁੱਦੀਨ ਉਮਰ ਸੁਹਰਾਵਰਦੀ"],"explanation":"ਸ਼ਹਾਬੁੱਦੀਨ ਉਮਰ ਸੁਹਰਾਵਰਦੀ ਨੇ ਇਸ ਕਿਤਾਬ ਵਿੱਚ ਸੂਫ਼ੀਆਂ ਦੇ ਜੀਵਨ ਅਤੇ ਸਾਧਨਾ ਬਾਰੇ ਲਿਖਿਆ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/116362/1/Unit-10.pdf#page=8
+  G("PGK-001-GAP-903","sufiCentres","Medium",2,
+    {"stem":"Whom did Bahauddin Zakariya support against Nasiruddin Qubacha in the struggle for Multan?","options":["Balban","Qutbuddin Aibak","Iltutmish","Nasiruddin Mahmud"],"explanation":"Zakariya backed Iltutmish. The Sultan of Delhi defeated Qubacha in 1228."},
+    {"stem":"मुल्तान के संघर्ष में बहाउद्दीन ज़करिया ने नासिरुद्दीन क़ुबाचा के विरुद्ध किसका समर्थन किया?","options":["बलबन","क़ुतुबुद्दीन ऐबक","इल्तुतमिश","नासिरुद्दीन महमूद"],"explanation":"ज़करिया ने इल्तुतमिश का साथ दिया। दिल्ली के इस सुल्तान ने 1228 में क़ुबाचा को हराया।"},
+    {"stem":"ਮੁਲਤਾਨ ਉੱਤੇ ਕਬਜ਼ੇ ਦੀ ਲੜਾਈ ਵਿੱਚ ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ ਨੇ ਨਾਸਿਰੁੱਦੀਨ ਕੁਬਾਚਾ ਵਿਰੁੱਧ ਕਿਸ ਦਾ ਸਾਥ ਦਿੱਤਾ?","options":["ਬਲਬਨ","ਕੁਤਬੁੱਦੀਨ ਐਬਕ","ਇਲਤੁਤਮਿਸ਼","ਨਾਸਿਰੁੱਦੀਨ ਮਹਿਮੂਦ"],"explanation":"ਜ਼ਕਰੀਆ ਨੇ ਇਲਤੁਤਮਿਸ਼ ਦਾ ਸਾਥ ਦਿੱਤਾ। ਦਿੱਲੀ ਦੇ ਇਸ ਸੁਲਤਾਨ ਨੇ 1228 ਵਿੱਚ ਕੁਬਾਚਾ ਨੂੰ ਹਰਾਇਆ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/116362/1/Unit-10.pdf#page=8
+  G("PGK-001-GAP-904","sufiCentres","Hard",3,
+    {"stem":"Which title did Iltutmish confer on Bahauddin Zakariya after defeating Qubacha?","options":["Qazi-ul-Quzat","Amir-ul-Umara","Sadr-us-Sudur","Shaikh-ul-Islam"],"explanation":"The title Shaikh-ul-Islam acknowledged Zakariya’s support in Multan."},
+    {"stem":"क़ुबाचा पर विजय के बाद इल्तुतमिश ने बहाउद्दीन ज़करिया को कौन-सी उपाधि दी?","options":["क़ाज़ी-उल-क़ुज़ात","अमीर-उल-उमरा","सद्र-उस-सुदूर","शेख़-उल-इस्लाम"],"explanation":"मुल्तान में ज़करिया के समर्थन के लिए उन्हें शेख़-उल-इस्लाम की उपाधि मिली।"},
+    {"stem":"ਕੁਬਾਚਾ ਨੂੰ ਹਰਾਉਣ ਮਗਰੋਂ ਇਲਤੁਤਮਿਸ਼ ਨੇ ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ ਨੂੰ ਕਿਹੜਾ ਖ਼ਿਤਾਬ ਦਿੱਤਾ?","options":["ਕਾਜ਼ੀ-ਉਲ-ਕੁਜ਼ਾਤ","ਅਮੀਰ-ਉਲ-ਉਮਰਾ","ਸਦਰ-ਉਸ-ਸੁਦੂਰ","ਸ਼ੇਖ਼-ਉਲ-ਇਸਲਾਮ"],"explanation":"ਮੁਲਤਾਨ ਵਿੱਚ ਸਾਥ ਦੇਣ ਬਦਲੇ ਜ਼ਕਰੀਆ ਨੂੰ ਸ਼ੇਖ਼-ਉਲ-ਇਸਲਾਮ ਦਾ ਖ਼ਿਤਾਬ ਮਿਲਿਆ।"}),
+  // https://www.iranicaonline.org/articles/jalal-al-din-abul-qasem-tabrizi/
+  G("PGK-001-GAP-905","sufiCentres","Hard",1,
+    {"stem":"Which Suhrawardi saint travelled with Zakariya towards Multan and later settled in Bengal?","options":["Hamiduddin Nagauri","Jalaluddin Tabrizi","Fakhruddin Iraqi","Jamaluddin Hansavi"],"explanation":"Jalaluddin Tabrizi travelled east while Zakariya made Multan his centre."},
+    {"stem":"कौन-से सुहरावर्दी संत ज़करिया के साथ मुल्तान की ओर रवाना हुए और बाद में बंगाल में बसे?","options":["हमीदुद्दीन नागौरी","जलालुद्दीन तबरेज़ी","फ़ख़रुद्दीन इराक़ी","जमालुद्दीन हांसवी"],"explanation":"जलालुद्दीन तबरेज़ी पूर्व की ओर चले गए जबकि ज़करिया ने मुल्तान को केंद्र बनाया।"},
+    {"stem":"ਕਿਹੜੇ ਸੁਹਰਾਵਰਦੀ ਸੰਤ ਜ਼ਕਰੀਆ ਨਾਲ ਮੁਲਤਾਨ ਵੱਲ ਰਵਾਨਾ ਹੋਏ ਤੇ ਬਾਅਦ ਵਿੱਚ ਬੰਗਾਲ ਵਿੱਚ ਵਸੇ?","options":["ਹਮੀਦੁੱਦੀਨ ਨਾਗੌਰੀ","ਜਲਾਲੁੱਦੀਨ ਤਬਰੇਜ਼ੀ","ਫ਼ਖ਼ਰੁੱਦੀਨ ਇਰਾਕੀ","ਜਮਾਲੁੱਦੀਨ ਹਾਂਸਵੀ"],"explanation":"ਜਲਾਲੁੱਦੀਨ ਤਬਰੇਜ਼ੀ ਪੂਰਬ ਵੱਲ ਚਲੇ ਗਏ ਤੇ ਜ਼ਕਰੀਆ ਨੇ ਮੁਲਤਾਨ ਨੂੰ ਆਪਣਾ ਕੇਂਦਰ ਬਣਾਇਆ।"}),
+  // https://www.iranicaonline.org/articles/eraqi/
+  G("PGK-001-GAP-906","sufiCentres","Hard",1,
+    {"stem":"Which Persian poet became both a disciple and a son-in-law of Bahauddin Zakariya in Multan?","options":["Jamaluddin Hansavi","Fakhruddin Iraqi","Jalaluddin Tabrizi","Hamiduddin Nagauri"],"explanation":"Fakhruddin Iraqi spent about twenty-five years studying under Zakariya in Multan."},
+    {"stem":"मुल्तान में कौन-से फ़ारसी कवि बहाउद्दीन ज़करिया के शिष्य और दामाद दोनों बने?","options":["जमालुद्दीन हांसवी","फ़ख़रुद्दीन इराक़ी","जलालुद्दीन तबरेज़ी","हमीदुद्दीन नागौरी"],"explanation":"फ़ख़रुद्दीन इराक़ी ने लगभग पच्चीस वर्ष मुल्तान में ज़करिया से शिक्षा ली।"},
+    {"stem":"ਮੁਲਤਾਨ ਵਿੱਚ ਫ਼ਾਰਸੀ ਦਾ ਕਿਹੜਾ ਕਵੀ ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ ਦਾ ਮੁਰੀਦ ਅਤੇ ਜਵਾਈ ਦੋਵੇਂ ਬਣਿਆ?","options":["ਜਮਾਲੁੱਦੀਨ ਹਾਂਸਵੀ","ਫ਼ਖ਼ਰੁੱਦੀਨ ਇਰਾਕੀ","ਜਲਾਲੁੱਦੀਨ ਤਬਰੇਜ਼ੀ","ਹਮੀਦੁੱਦੀਨ ਨਾਗੌਰੀ"],"explanation":"ਫ਼ਖ਼ਰੁੱਦੀਨ ਇਰਾਕੀ ਨੇ ਲਗਭਗ ਪੱਚੀ ਸਾਲ ਮੁਲਤਾਨ ਵਿੱਚ ਜ਼ਕਰੀਆ ਤੋਂ ਸਿੱਖਿਆ ਲਈ।"}),
+  // https://www.iranicaonline.org/articles/bokari-shaikh-jalal-al-din/
+  G("PGK-001-GAP-907","sufiCentres","Medium",3,
+    {"stem":"Which Suhrawardi saint of Uch earned the title Jahangasht for his travels?","options":["Jalaluddin Tabrizi","Nasiruddin Chiragh","Jamaluddin Hansavi","Jalaluddin Bukhari"],"explanation":"Jalaluddin Bukhari, also called Makhdum Jahaniyan, travelled widely beyond Punjab."},
+    {"stem":"उच के किस सुहरावर्दी संत को यात्राओं के कारण जहाँगश्त कहा गया?","options":["जलालुद्दीन तबरेज़ी","नसीरुद्दीन चिराग़","जमालुद्दीन हांसवी","जलालुद्दीन बुख़ारी"],"explanation":"मख़दूम जहानियाँ के नाम से प्रसिद्ध जलालुद्दीन बुख़ारी ने पंजाब से बाहर भी अनेक यात्राएँ कीं।"},
+    {"stem":"ਉੱਚ ਦੇ ਕਿਹੜੇ ਸੁਹਰਾਵਰਦੀ ਸੰਤ ਨੂੰ ਲੰਮੀਆਂ ਯਾਤਰਾਵਾਂ ਕਾਰਨ ਜਹਾਂਗਸ਼ਤ ਕਿਹਾ ਗਿਆ?","options":["ਜਲਾਲੁੱਦੀਨ ਤਬਰੇਜ਼ੀ","ਨਸੀਰੁੱਦੀਨ ਚਿਰਾਗ਼","ਜਮਾਲੁੱਦੀਨ ਹਾਂਸਵੀ","ਜਲਾਲੁੱਦੀਨ ਬੁਖ਼ਾਰੀ"],"explanation":"ਮਖ਼ਦੂਮ ਜਹਾਨੀਆਂ ਵਜੋਂ ਮਸ਼ਹੂਰ ਜਲਾਲੁੱਦੀਨ ਬੁਖ਼ਾਰੀ ਨੇ ਪੰਜਾਬ ਤੋਂ ਬਾਹਰ ਵੀ ਕਈ ਯਾਤਰਾਵਾਂ ਕੀਤੀਆਂ।"}),
+  // https://www.iranicaonline.org/articles/bokari-shaikh-jalal-al-din/
+  G("PGK-001-GAP-908","sufiCentres","Hard",1,
+    {"stem":"After studying with his father, from which master of Multan did Makhdum Jahaniyan receive Suhrawardi initiation?","options":["Bahauddin Zakariya","Shah Rukn-e-Alam","Shihabuddin Umar Suhrawardi","Abu Najib Suhrawardi"],"explanation":"Shah Rukn-e-Alam guided him after his early training under his father Ahmad Kabir."},
+    {"stem":"पिता से शिक्षा लेने के बाद मख़दूम जहानियाँ ने मुल्तान के किस सुहरावर्दी गुरु से दीक्षा ली?","options":["बहाउद्दीन ज़करिया","शाह रुक्न-ए-आलम","शिहाबुद्दीन उमर सुहरावर्दी","अबू नजीब सुहरावर्दी"],"explanation":"पिता अहमद कबीर से आरंभिक शिक्षा के बाद उन्हें शाह रुक्न-ए-आलम का मार्गदर्शन मिला।"},
+    {"stem":"ਪਿਤਾ ਤੋਂ ਸਿੱਖਿਆ ਲੈਣ ਮਗਰੋਂ ਮਖ਼ਦੂਮ ਜਹਾਨੀਆਂ ਮੁਲਤਾਨ ਦੇ ਕਿਹੜੇ ਸੁਹਰਾਵਰਦੀ ਪੀਰ ਦੇ ਮੁਰੀਦ ਬਣੇ?","options":["ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ","ਸ਼ਾਹ ਰੁਕਨ-ਏ-ਆਲਮ","ਸ਼ਹਾਬੁੱਦੀਨ ਉਮਰ ਸੁਹਰਾਵਰਦੀ","ਅਬੂ ਨਜੀਬ ਸੁਹਰਾਵਰਦੀ"],"explanation":"ਪਿਤਾ ਅਹਿਮਦ ਕਬੀਰ ਤੋਂ ਮੁੱਢਲੀ ਸਿੱਖਿਆ ਮਗਰੋਂ ਉਨ੍ਹਾਂ ਨੂੰ ਸ਼ਾਹ ਰੁਕਨ-ਏ-ਆਲਮ ਤੋਂ ਸੇਧ ਮਿਲੀ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/116362/1/Unit-10.pdf#page=8
+  G("PGK-001-GAP-909","sufiCentres","Easy",0,
+    {"stem":"During which period did Zakariya’s Suhrawardi centre flourish at Multan?","options":["Early Delhi Sultanate","Lodi rule","Mughal Empire","Sur Empire"],"explanation":"Zakariya was active in the thirteenth century, when Iltutmish ruled Delhi."},
+    {"stem":"मुल्तान में ज़करिया का सुहरावर्दी केंद्र किस काल में फला-फूला?","options":["दिल्ली सल्तनत का आरंभिक काल","लोदी काल","मुग़ल काल","सूर काल"],"explanation":"ज़करिया तेरहवीं सदी में सक्रिय थे। उस समय दिल्ली पर इल्तुतमिश का शासन था।"},
+    {"stem":"ਮੁਲਤਾਨ ਵਿੱਚ ਜ਼ਕਰੀਆ ਦਾ ਸੁਹਰਾਵਰਦੀ ਕੇਂਦਰ ਕਿਹੜੇ ਦੌਰ ਵਿੱਚ ਵਧਿਆ-ਫੁੱਲਿਆ?","options":["ਦਿੱਲੀ ਸਲਤਨਤ ਦਾ ਮੁੱਢਲਾ ਦੌਰ","ਲੋਧੀ ਕਾਲ","ਮੁਗ਼ਲ ਕਾਲ","ਸੂਰ ਕਾਲ"],"explanation":"ਜ਼ਕਰੀਆ ਤੇਰ੍ਹਵੀਂ ਸਦੀ ਵਿੱਚ ਸਰਗਰਮ ਸਨ। ਉਸ ਵੇਲੇ ਦਿੱਲੀ ਉੱਤੇ ਇਲਤੁਤਮਿਸ਼ ਦਾ ਰਾਜ ਸੀ।"}),
+  // https://www.iranicaonline.org/articles/abd-al-qader-jilani/
+  G("PGK-001-GAP-910","sufiCentres","Easy",2,
+    {"stem":"From which Sufi master does the Qadiri order take its name?","options":["Bahauddin Naqshband","Abu Najib Suhrawardi","Abdul Qadir Jilani","Abu Ishaq Shami"],"explanation":"The order takes its name from Abdul Qadir Jilani, a preacher in Baghdad."},
+    {"stem":"किस सूफ़ी संत के नाम पर क़ादरी सिलसिले का नाम पड़ा?","options":["बहाउद्दीन नक़्शबंद","अबू नजीब सुहरावर्दी","अब्दुल क़ादिर जीलानी","अबू इसहाक़ शामी"],"explanation":"इस सिलसिले का नाम बग़दाद में उपदेश देने वाले अब्दुल क़ादिर जीलानी से पड़ा।"},
+    {"stem":"ਕਾਦਰੀ ਸਿਲਸਿਲੇ ਦਾ ਨਾਂ ਕਿਹੜੇ ਸੂਫ਼ੀ ਸੰਤ ਦੇ ਨਾਂ ਤੋਂ ਪਿਆ?","options":["ਬਹਾਉੱਦੀਨ ਨਕਸ਼ਬੰਦ","ਅਬੂ ਨਜੀਬ ਸੁਹਰਾਵਰਦੀ","ਅਬਦੁਲ ਕਾਦਰ ਜੀਲਾਨੀ","ਅਬੂ ਇਸਹਾਕ ਸ਼ਾਮੀ"],"explanation":"ਇਸ ਸਿਲਸਿਲੇ ਦਾ ਨਾਂ ਬਗ਼ਦਾਦ ਵਿੱਚ ਉਪਦੇਸ਼ ਦੇਣ ਵਾਲੇ ਅਬਦੁਲ ਕਾਦਰ ਜੀਲਾਨੀ ਤੋਂ ਪਿਆ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/20199/1/Unit-30.pdf#page=8
+  G("PGK-001-GAP-911","sufiCentres","Easy",3,
+    {"stem":"In which city did Abdul Qadir Jilani establish his teaching centre?","options":["Ghazni","Herat","Bukhara","Baghdad"],"explanation":"Jilani studied and later taught in Baghdad. The Qadiri tradition spread from there."},
+    {"stem":"अब्दुल क़ादिर जीलानी ने किस शहर में अपना शिक्षण केंद्र स्थापित किया?","options":["ग़ज़नी","हेरात","बुख़ारा","बग़दाद"],"explanation":"जीलानी ने बग़दाद में पढ़ाई की और फिर वहीं पढ़ाया। क़ादरी परंपरा वहाँ से फैली।"},
+    {"stem":"ਅਬਦੁਲ ਕਾਦਰ ਜੀਲਾਨੀ ਨੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਆਪਣਾ ਸਿੱਖਿਆ ਕੇਂਦਰ ਕਾਇਮ ਕੀਤਾ?","options":["ਗ਼ਜ਼ਨੀ","ਹਿਰਾਤ","ਬੁਖ਼ਾਰਾ","ਬਗ਼ਦਾਦ"],"explanation":"ਜੀਲਾਨੀ ਨੇ ਬਗ਼ਦਾਦ ਵਿੱਚ ਪੜ੍ਹਾਈ ਕੀਤੀ ਤੇ ਫਿਰ ਉੱਥੇ ਹੀ ਪੜ੍ਹਾਇਆ। ਕਾਦਰੀ ਪਰੰਪਰਾ ਉੱਥੋਂ ਅੱਗੇ ਫੈਲੀ।"}),
+  // https://www.iranicaonline.org/articles/abd-al-qader-jilani/
+  G("PGK-001-GAP-912","sufiCentres","Hard",0,
+    {"stem":"Which collection preserves sermons of Abdul Qadir Jilani?","options":["Futuh al-Ghaib","Fawaid al-Fuad","Kashf al-Mahjub","Awarif al-Maarif"],"explanation":"Futuh al-Ghaib preserves Jilani’s sermons. Awarif al-Maarif is Umar Suhrawardi’s work."},
+    {"stem":"किस संग्रह में अब्दुल क़ादिर जीलानी के उपदेश मिलते हैं?","options":["फ़ुतूह-उल-ग़ैब","फ़वाइद-उल-फ़ुआद","कश्फ़-उल-महजूब","अवारिफ़-उल-मआरिफ़"],"explanation":"फ़ुतूह-उल-ग़ैब में जीलानी के उपदेश हैं। अवारिफ़-उल-मआरिफ़ उमर सुहरावर्दी की रचना है।"},
+    {"stem":"ਅਬਦੁਲ ਕਾਦਰ ਜੀਲਾਨੀ ਦੇ ਉਪਦੇਸ਼ ਕਿਹੜੇ ਸੰਗ੍ਰਹਿ ਵਿੱਚ ਮਿਲਦੇ ਹਨ?","options":["ਫ਼ੁਤੂਹ-ਉਲ-ਗ਼ੈਬ","ਫ਼ਵਾਇਦ-ਉਲ-ਫ਼ੁਆਦ","ਕਸ਼ਫ਼-ਉਲ-ਮਹਜੂਬ","ਅਵਾਰਿਫ਼-ਉਲ-ਮਆਰਿਫ਼"],"explanation":"ਫ਼ੁਤੂਹ-ਉਲ-ਗ਼ੈਬ ਵਿੱਚ ਜੀਲਾਨੀ ਦੇ ਉਪਦੇਸ਼ ਹਨ। ਅਵਾਰਿਫ਼-ਉਲ-ਮਆਰਿਫ਼ ਉਮਰ ਸੁਹਰਾਵਰਦੀ ਦੀ ਰਚਨਾ ਹੈ।"}),
+  // https://ignca.gov.in/Asi_data/2090.pdf#page=74
+  G("PGK-001-GAP-913","sufiCentres","Medium",1,
+    {"stem":"Who helped establish the Qadiri order at Uch in the late fifteenth century?","options":["Bahauddin Zakariya","Bandagi Muhammad Ghaus","Baqi Billah","Muinuddin Chishti"],"explanation":"Bandagi Muhammad Ghaus settled at Uch in the Bahawalpur region and taught the Qadiri path there."},
+    {"stem":"पंद्रहवीं सदी के अंत में उच में क़ादरी सिलसिला स्थापित करने में किसकी प्रमुख भूमिका थी?","options":["बहाउद्दीन ज़करिया","बंदगी मुहम्मद ग़ौस","बाक़ी बिल्लाह","मुईनुद्दीन चिश्ती"],"explanation":"बंदगी मुहम्मद ग़ौस बहावलपुर क्षेत्र के उच में बसे और वहाँ क़ादरी मत की शिक्षा दी।"},
+    {"stem":"ਪੰਦਰ੍ਹਵੀਂ ਸਦੀ ਦੇ ਅਖ਼ੀਰ ਵਿੱਚ ਉੱਚ ਵਿਖੇ ਕਾਦਰੀ ਸਿਲਸਿਲਾ ਕਾਇਮ ਕਰਨ ਵਿੱਚ ਕਿਸ ਦੀ ਮੁੱਖ ਭੂਮਿਕਾ ਸੀ?","options":["ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ","ਬੰਦਗੀ ਮੁਹੰਮਦ ਗ਼ੌਸ","ਬਾਕੀ ਬਿੱਲਾਹ","ਮੁਈਨੁੱਦੀਨ ਚਿਸ਼ਤੀ"],"explanation":"ਬੰਦਗੀ ਮੁਹੰਮਦ ਗ਼ੌਸ ਬਹਾਵਲਪੁਰ ਇਲਾਕੇ ਦੇ ਉੱਚ ਵਿੱਚ ਵਸੇ ਤੇ ਉੱਥੇ ਕਾਦਰੀ ਮਤ ਦੀ ਸਿੱਖਿਆ ਦਿੱਤੀ।"}),
+  // https://ignca.gov.in/Asi_data/2090.pdf#page=74
+  G("PGK-001-GAP-914","sufiCentres","Medium",2,
+    {"stem":"In which century did Bandagi Muhammad Ghaus settle at Uch to spread the Qadiri tradition?","options":["Thirteenth century","Seventeenth century","Fifteenth century","Twelfth century"],"explanation":"His arrival at Uch is dated to 1482, well before Mian Mir’s time in Lahore."},
+    {"stem":"बंदगी मुहम्मद ग़ौस क़ादरी परंपरा के प्रसार के लिए किस सदी में उच में बसे?","options":["तेरहवीं सदी","सत्रहवीं सदी","पंद्रहवीं सदी","बारहवीं सदी"],"explanation":"उनके उच आने का वर्ष 1482 माना जाता है। मियाँ मीर इसके बहुत बाद लाहौर में हुए।"},
+    {"stem":"ਬੰਦਗੀ ਮੁਹੰਮਦ ਗ਼ੌਸ ਕਾਦਰੀ ਪਰੰਪਰਾ ਦੇ ਪ੍ਰਚਾਰ ਲਈ ਕਿਹੜੀ ਸਦੀ ਵਿੱਚ ਉੱਚ ਵਿਖੇ ਵਸੇ?","options":["ਤੇਰ੍ਹਵੀਂ ਸਦੀ","ਸਤਾਰ੍ਹਵੀਂ ਸਦੀ","ਪੰਦਰ੍ਹਵੀਂ ਸਦੀ","ਬਾਰ੍ਹਵੀਂ ਸਦੀ"],"explanation":"ਉਨ੍ਹਾਂ ਦੇ ਉੱਚ ਆਉਣ ਦਾ ਸਾਲ 1482 ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ। ਮੀਆਂ ਮੀਰ ਇਸ ਤੋਂ ਬਹੁਤ ਬਾਅਦ ਲਾਹੌਰ ਵਿੱਚ ਹੋਏ।"}),
+  // https://www.iranicaonline.org/articles/badaksi-molla-shah/ | https://www.iranicaonline.org/articles/dara-sokoh/
+  G("PGK-001-GAP-915","sufiCentres","Medium",0,
+    {"stem":"Whom did Mulla Shah Badakhshi accept as his Qadiri master in Lahore?","options":["Mian Mir","Shah Inayat","Sultan Bahu","Mulla Shah"],"explanation":"Mulla Shah became a disciple of Mian Mir and later guided Dara Shikoh and Jahanara."},
+    {"stem":"लाहौर में मुल्ला शाह बदख़्शी ने किसे अपना क़ादरी गुरु माना?","options":["मियाँ मीर","शाह इनायत","सुल्तान बाहू","मुल्ला शाह"],"explanation":"मुल्ला शाह मियाँ मीर के शिष्य बने। बाद में उन्होंने दारा शिकोह और जहाँआरा को शिक्षा दी।"},
+    {"stem":"ਲਾਹੌਰ ਵਿੱਚ ਮੁੱਲਾ ਸ਼ਾਹ ਬਦਖ਼ਸ਼ੀ ਨੇ ਕਿਸ ਨੂੰ ਆਪਣਾ ਕਾਦਰੀ ਮੁਰਸ਼ਦ ਮੰਨਿਆ?","options":["ਮੀਆਂ ਮੀਰ","ਸ਼ਾਹ ਇਨਾਇਤ","ਸੁਲਤਾਨ ਬਾਹੂ","ਮੁੱਲਾ ਸ਼ਾਹ"],"explanation":"ਮੁੱਲਾ ਸ਼ਾਹ ਮੀਆਂ ਮੀਰ ਦੇ ਮੁਰੀਦ ਬਣੇ। ਮਗਰੋਂ ਉਨ੍ਹਾਂ ਨੇ ਦਾਰਾ ਸ਼ਿਕੋਹ ਤੇ ਜਹਾਂਆਰਾ ਨੂੰ ਸਿੱਖਿਆ ਦਿੱਤੀ।"}),
+  // https://lahore.comsats.edu.pk/CIF/downloads/TourismDestinations.pdf#page=85
+  G("PGK-001-GAP-916","sufiCentres","Medium",0,
+    {"stem":"Which branch of Sufism is particularly identified with Sultan Bahu of Jhang?","options":["Sarwari-Qadiri","Chishti-Sabiri","Chishti-Nizami","Naqshbandi-Mujaddidi"],"explanation":"The Sarwari-Qadiri tradition honours Sultan Bahu as a leading teacher."},
+    {"stem":"झंग के सुल्तान बाहू का नाम विशेष रूप से किस शाखा से जुड़ा है?","options":["सरवरी-क़ादरी","चिश्ती-साबरी","चिश्ती-निज़ामी","नक़्शबंदी-मुजद्दिदी"],"explanation":"सरवरी-क़ादरी परंपरा में सुल्तान बाहू को प्रमुख गुरु माना जाता है।"},
+    {"stem":"ਝੰਗ ਦੇ ਸੁਲਤਾਨ ਬਾਹੂ ਦਾ ਨਾਂ ਖ਼ਾਸ ਕਰਕੇ ਕਿਹੜੀ ਸ਼ਾਖਾ ਨਾਲ ਜੁੜਿਆ ਹੈ?","options":["ਸਰਵਰੀ-ਕਾਦਰੀ","ਚਿਸ਼ਤੀ-ਸਾਬਰੀ","ਚਿਸ਼ਤੀ-ਨਿਜ਼ਾਮੀ","ਨਕਸ਼ਬੰਦੀ-ਮੁਜੱਦਿਦੀ"],"explanation":"ਸਰਵਰੀ-ਕਾਦਰੀ ਪਰੰਪਰਾ ਵਿੱਚ ਸੁਲਤਾਨ ਬਾਹੂ ਨੂੰ ਪ੍ਰਮੁੱਖ ਪੀਰ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।"}),
+  // https://www.iranicaonline.org/articles/jahanara-begum/ | https://www.iranicaonline.org/articles/badaksi-molla-shah/
+  G("PGK-001-GAP-917","sufiCentres","Hard",2,
+    {"stem":"Jahanara Begum wrote about a saint in Munis al-Arwah. Which pair gives her order first and the saint’s order second?","options":["Chishti and Qadiri","Qadiri and Naqshbandi","Qadiri and Chishti","Suhrawardi and Chishti"],"explanation":"Jahanara was a Qadiri disciple. Her book recounts the life of Muinuddin Chishti."},
+    {"stem":"जहाँआरा बेगम और मूनिस-उल-अरवाह में वर्णित संत के सिलसिले क्रमशः कौन-से थे?","options":["चिश्ती और क़ादरी","क़ादरी और नक़्शबंदी","क़ादरी और चिश्ती","सुहरावर्दी और चिश्ती"],"explanation":"जहाँआरा क़ादरी सिलसिले की शिष्या थीं। उनकी पुस्तक मुईनुद्दीन चिश्ती के जीवन पर है।"},
+    {"stem":"ਜਹਾਂਆਰਾ ਬੇਗਮ ਨੇ ਮੂਨਿਸ-ਉਲ-ਅਰਵਾਹ ਵਿੱਚ ਇੱਕ ਸੰਤ ਦੀ ਜੀਵਨੀ ਲਿਖੀ। ਜਹਾਂਆਰਾ ਅਤੇ ਉਸ ਸੰਤ ਦੇ ਸਿਲਸਿਲੇ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਸਨ?","options":["ਚਿਸ਼ਤੀ ਤੇ ਕਾਦਰੀ","ਕਾਦਰੀ ਤੇ ਨਕਸ਼ਬੰਦੀ","ਕਾਦਰੀ ਤੇ ਚਿਸ਼ਤੀ","ਸੁਹਰਾਵਰਦੀ ਤੇ ਚਿਸ਼ਤੀ"],"explanation":"ਜਹਾਂਆਰਾ ਕਾਦਰੀ ਸਿਲਸਿਲੇ ਦੀ ਮੁਰੀਦ ਸੀ। ਉਨ੍ਹਾਂ ਦੀ ਕਿਤਾਬ ਮੁਈਨੁੱਦੀਨ ਚਿਸ਼ਤੀ ਦੇ ਜੀਵਨ ਬਾਰੇ ਹੈ।"}),
+  // https://www.iranicaonline.org/articles/dara-sokoh/
+  G("PGK-001-GAP-918","sufiCentres","Medium",3,
+    {"stem":"Which collection of saints’ biographies did Dara Shikoh complete before writing Sakinat al-Auliya?","options":["Fawaid al-Fuad","Kashf al-Mahjub","Sakinat al-Auliya","Safinat al-Auliya"],"explanation":"Safinat al-Auliya covers many saints. Dara’s later work focuses on Mian Mir and his circle."},
+    {"stem":"सकीनत-उल-औलिया लिखने से पहले दारा शिकोह ने संतों की जीवनियों का कौन-सा संग्रह पूरा किया?","options":["फ़वाइद-उल-फ़ुआद","कश्फ़-उल-महजूब","सकीनत-उल-औलिया","सफ़ीनत-उल-औलिया"],"explanation":"सफ़ीनत-उल-औलिया में अनेक संतों की जीवनियाँ हैं। अगली पुस्तक मुख्य रूप से मियाँ मीर और उनके साथियों पर है।"},
+    {"stem":"ਸਕੀਨਤ-ਉਲ-ਔਲੀਆ ਲਿਖਣ ਤੋਂ ਪਹਿਲਾਂ ਦਾਰਾ ਸ਼ਿਕੋਹ ਨੇ ਸੰਤਾਂ ਦੀਆਂ ਜੀਵਨੀਆਂ ਦਾ ਕਿਹੜਾ ਸੰਗ੍ਰਹਿ ਪੂਰਾ ਕੀਤਾ?","options":["ਫ਼ਵਾਇਦ-ਉਲ-ਫ਼ੁਆਦ","ਕਸ਼ਫ਼-ਉਲ-ਮਹਜੂਬ","ਸਕੀਨਤ-ਉਲ-ਔਲੀਆ","ਸਫ਼ੀਨਤ-ਉਲ-ਔਲੀਆ"],"explanation":"ਸਫ਼ੀਨਤ-ਉਲ-ਔਲੀਆ ਵਿੱਚ ਕਈ ਸੰਤਾਂ ਦੀਆਂ ਜੀਵਨੀਆਂ ਹਨ। ਅਗਲੀ ਕਿਤਾਬ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਮੀਆਂ ਮੀਰ ਤੇ ਉਨ੍ਹਾਂ ਦੇ ਸਾਥੀਆਂ ਬਾਰੇ ਹੈ।"}),
+  // https://anahita.lcwu.edu.pk/ojs/index.php/7/article/view/193 | https://auqaf.punjab.gov.pk/index.php/shrine-baba-bulleh-shah | https://lahore.comsats.edu.pk/CIF/downloads/TourismDestinations.pdf#page=85
+  G("PGK-001-GAP-919","sufiCentres","Medium",0,
+    {"stem":"Which pair consists of two Punjabi poets of the Qadiri tradition?","options":["Bulleh Shah and Sultan Bahu","Baba Farid and Bulleh Shah","Baba Farid and Khwaja Ghulam Farid","Sultan Bahu and Baba Farid"],"explanation":"Bulleh Shah followed Shah Inayat Qadiri. Sultan Bahu taught the Sarwari-Qadiri path."},
+    {"stem":"किस जोड़ी के दोनों पंजाबी कवि क़ादरी परंपरा से हैं?","options":["बुल्ले शाह और सुल्तान बाहू","बाबा फ़रीद और बुल्ले शाह","बाबा फ़रीद और ख़्वाजा ग़ुलाम फ़रीद","सुल्तान बाहू और बाबा फ़रीद"],"explanation":"बुल्ले शाह शाह इनायत क़ादरी के शिष्य थे। सुल्तान बाहू ने सरवरी-क़ादरी मत की शिक्षा दी।"},
+    {"stem":"ਕਿਹੜੀ ਜੋੜੀ ਦੇ ਦੋਵੇਂ ਪੰਜਾਬੀ ਕਵੀ ਕਾਦਰੀ ਪਰੰਪਰਾ ਦੇ ਹਨ?","options":["ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ ਤੇ ਸੁਲਤਾਨ ਬਾਹੂ","ਬਾਬਾ ਫ਼ਰੀਦ ਤੇ ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ","ਬਾਬਾ ਫ਼ਰੀਦ ਤੇ ਖ਼ਵਾਜਾ ਗ਼ੁਲਾਮ ਫ਼ਰੀਦ","ਸੁਲਤਾਨ ਬਾਹੂ ਤੇ ਬਾਬਾ ਫ਼ਰੀਦ"],"explanation":"ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ ਦੇ ਮੁਰਸ਼ਦ ਸ਼ਾਹ ਇਨਾਇਤ ਕਾਦਰੀ ਸਨ। ਸੁਲਤਾਨ ਬਾਹੂ ਨੇ ਸਰਵਰੀ-ਕਾਦਰੀ ਮਤ ਦੀ ਸਿੱਖਿਆ ਦਿੱਤੀ।"}),
+  // https://www.iranicaonline.org/articles/baha-al-din-naqsband-kaja-mohammad-b/
+  G("PGK-001-GAP-920","sufiCentres","Easy",3,
+    {"stem":"Which master gave his name to the Naqshbandi order?","options":["Abdul Qadir Jilani","Abu Ishaq Shami","Abu Najib Suhrawardi","Bahauddin Naqshband"],"explanation":"Bahauddin Naqshband gave the order its name. Its teaching lineage predates him."},
+    {"stem":"नक़्शबंदी सिलसिले का नाम किस गुरु के नाम पर पड़ा?","options":["अब्दुल क़ादिर जीलानी","अबू इसहाक़ शामी","अबू नजीब सुहरावर्दी","बहाउद्दीन नक़्शबंद"],"explanation":"सिलसिले को बहाउद्दीन नक़्शबंद से नाम मिला। इसकी गुरु परंपरा उनसे पहले भी थी।"},
+    {"stem":"ਨਕਸ਼ਬੰਦੀ ਸਿਲਸਿਲੇ ਦਾ ਨਾਂ ਕਿਸ ਪੀਰ ਦੇ ਨਾਂ ਤੋਂ ਪਿਆ?","options":["ਅਬਦੁਲ ਕਾਦਰ ਜੀਲਾਨੀ","ਅਬੂ ਇਸਹਾਕ ਸ਼ਾਮੀ","ਅਬੂ ਨਜੀਬ ਸੁਹਰਾਵਰਦੀ","ਬਹਾਉੱਦੀਨ ਨਕਸ਼ਬੰਦ"],"explanation":"ਸਿਲਸਿਲੇ ਨੂੰ ਬਹਾਉੱਦੀਨ ਨਕਸ਼ਬੰਦ ਤੋਂ ਨਾਂ ਮਿਲਿਆ। ਇਸ ਦੀ ਪੀਰਾਂ ਦੀ ਲੜੀ ਉਨ੍ਹਾਂ ਤੋਂ ਪਹਿਲਾਂ ਵੀ ਚੱਲਦੀ ਸੀ।"}),
+  // https://www.iranicaonline.org/articles/baha-al-din-naqsband-kaja-mohammad-b/
+  G("PGK-001-GAP-921","sufiCentres","Easy",1,
+    {"stem":"Which Central Asian city became a major pilgrimage centre for followers of Bahauddin Naqshband?","options":["Baghdad","Bukhara","Herat","Ghazni"],"explanation":"Bahauddin Naqshband’s shrine lies near Bukhara. Sirhind became a centre of the order in Punjab."},
+    {"stem":"मध्य एशिया का कौन-सा शहर बहाउद्दीन नक़्शबंद के अनुयायियों का प्रमुख तीर्थ बना?","options":["बग़दाद","बुख़ारा","हेरात","ग़ज़नी"],"explanation":"बहाउद्दीन नक़्शबंद की दरगाह बुख़ारा के पास है। पंजाब में सरहिंद इस सिलसिले का केंद्र बना।"},
+    {"stem":"ਮੱਧ ਏਸ਼ੀਆ ਦਾ ਕਿਹੜਾ ਸ਼ਹਿਰ ਬਹਾਉੱਦੀਨ ਨਕਸ਼ਬੰਦ ਦੇ ਸ਼ਰਧਾਲੂਆਂ ਲਈ ਮੁੱਖ ਤੀਰਥ ਬਣਿਆ?","options":["ਬਗ਼ਦਾਦ","ਬੁਖ਼ਾਰਾ","ਹਿਰਾਤ","ਗ਼ਜ਼ਨੀ"],"explanation":"ਬਹਾਉੱਦੀਨ ਨਕਸ਼ਬੰਦ ਦੀ ਦਰਗਾਹ ਬੁਖ਼ਾਰੇ ਨੇੜੇ ਹੈ। ਪੰਜਾਬ ਵਿੱਚ ਸਰਹਿੰਦ ਇਸ ਸਿਲਸਿਲੇ ਦਾ ਕੇਂਦਰ ਬਣਿਆ।"}),
+  // https://www.iranicaonline.org/articles/baha-al-din-naqsband-kaja-mohammad-b/
+  G("PGK-001-GAP-922","sufiCentres","Hard",2,
+    {"stem":"What was the earlier name of the Naqshbandi teaching lineage?","options":["Chishtiyya","Qalandariyya","Khwajagan","Shattariyya"],"explanation":"The older name Khwajagan referred to the masters who bore the title Khwaja."},
+    {"stem":"बाद में नक़्शबंदी कहलाने वाली सूफ़ी गुरु परंपरा पहले किस नाम से जानी जाती थी?","options":["चिश्तिया","क़लंदरिया","ख़्वाजगान","शत्तारिया"],"explanation":"ख़्वाजगान नाम उन गुरुओं के लिए था जिनके नाम के साथ ख़्वाजा लगता था।"},
+    {"stem":"ਬਾਅਦ ਵਿੱਚ ਨਕਸ਼ਬੰਦੀ ਅਖਵਾਉਣ ਵਾਲੀ ਸੂਫ਼ੀ ਪੀਰਾਂ ਦੀ ਲੜੀ ਦਾ ਪਹਿਲਾ ਨਾਂ ਕੀ ਸੀ?","options":["ਚਿਸ਼ਤੀਆ","ਕਲੰਦਰੀਆ","ਖ਼ਵਾਜਗਾਨ","ਸ਼ੱਤਾਰੀਆ"],"explanation":"ਖ਼ਵਾਜਗਾਨ ਨਾਂ ਉਨ੍ਹਾਂ ਪੀਰਾਂ ਲਈ ਵਰਤਿਆ ਜਾਂਦਾ ਸੀ ਜਿਨ੍ਹਾਂ ਦੇ ਨਾਂ ਨਾਲ ਖ਼ਵਾਜਾ ਲੱਗਦਾ ਸੀ।"}),
+  // https://www.iranicaonline.org/articles/baha-al-din-naqsband-kaja-mohammad-b/
+  G("PGK-001-GAP-923","sufiCentres","Medium",2,
+    {"stem":"What does zikr-e-khafi mean in Naqshbandi practice?","options":["Pilgrimage to a shrine","A public sermon","Silent remembrance","Collective singing"],"explanation":"The devotee repeats the divine name inwardly without saying it aloud."},
+    {"stem":"नक़्शबंदी परंपरा में ज़िक्र-ए-ख़फ़ी का क्या अर्थ है?","options":["दरगाह की ज़ियारत करना","सभा में उपदेश देना","मन में ईश्वर का नाम जपना","मिलकर भजन गाना"],"explanation":"साधक बिना आवाज़ किए मन ही मन ईश्वर का नाम जपता है।"},
+    {"stem":"ਨਕਸ਼ਬੰਦੀ ਪਰੰਪਰਾ ਵਿੱਚ ਜ਼ਿਕਰ-ਏ-ਖ਼ਫ਼ੀ ਦਾ ਕੀ ਅਰਥ ਹੈ?","options":["ਦਰਗਾਹ ਦੀ ਜ਼ਿਆਰਤ ਕਰਨਾ","ਸਭਾ ਵਿੱਚ ਉਪਦੇਸ਼ ਦੇਣਾ","ਮਨ ਵਿੱਚ ਰੱਬ ਦਾ ਨਾਂ ਜਪਣਾ","ਰਲ ਕੇ ਕਲਾਮ ਗਾਉਣਾ"],"explanation":"ਸਾਧਕ ਬਿਨਾਂ ਉੱਚੀ ਬੋਲੇ ਮਨ ਹੀ ਮਨ ਰੱਬ ਦਾ ਨਾਂ ਜਪਦਾ ਹੈ।"}),
+  // https://www.iranicaonline.org/articles/abd-al-kaleq-gojdovani/
+  G("PGK-001-GAP-924","sufiCentres","Hard",1,
+    {"stem":"Which Naqshbandi principle describes inner solitude while living among people?","options":["Hosh dar dam","Khalwat dar anjuman","Nazar bar qadam","Safar dar watan"],"explanation":"Khalwat dar anjuman means remaining inwardly focused even in a gathering."},
+    {"stem":"लोगों के बीच रहते हुए मन का एकांत बनाए रखने का नक़्शबंदी सिद्धांत कौन-सा है?","options":["होश दर दम","ख़लवत दर अंजुमन","नज़र बर क़दम","सफ़र दर वतन"],"explanation":"ख़लवत दर अंजुमन का भाव है कि सभा में भी मन ईश्वर में लगा रहे।"},
+    {"stem":"ਲੋਕਾਂ ਵਿੱਚ ਰਹਿੰਦਿਆਂ ਵੀ ਮਨ ਦੀ ਇਕਾਂਤ ਅਵਸਥਾ ਕਾਇਮ ਰੱਖਣ ਵਾਲਾ ਨਕਸ਼ਬੰਦੀ ਸਿਧਾਂਤ ਕਿਹੜਾ ਹੈ?","options":["ਹੋਸ਼ ਦਰ ਦਮ","ਖ਼ਲਵਤ ਦਰ ਅੰਜੁਮਨ","ਨਜ਼ਰ ਬਰ ਕਦਮ","ਸਫ਼ਰ ਦਰ ਵਤਨ"],"explanation":"ਖ਼ਲਵਤ ਦਰ ਅੰਜੁਮਨ ਦਾ ਭਾਵ ਹੈ ਕਿ ਇਕੱਠ ਵਿੱਚ ਵੀ ਮਨ ਰੱਬ ਨਾਲ ਜੁੜਿਆ ਰਹੇ।"}),
+  // https://www.iranicaonline.org/articles/baqibellah-naqsbandi/
+  G("PGK-001-GAP-925","sufiCentres","Medium",3,
+    {"stem":"Which Naqshbandi teacher from Kabul established a khanqah in Delhi’s Firuzabad towards the end of Akbar’s reign?","options":["Bandagi Muhammad Ghaus","Bahauddin Zakariya","Muinuddin Chishti","Baqi Billah"],"explanation":"Baqi Billah settled there in 1598–99. Ahmad Sirhindi became one of his disciples."},
+    {"stem":"काबुल से आए किस नक़्शबंदी गुरु ने अकबर के शासन के अंतिम वर्षों में दिल्ली के फ़िरोज़ाबाद में ख़ानक़ाह स्थापित की?","options":["बंदगी मुहम्मद ग़ौस","बहाउद्दीन ज़करिया","मुईनुद्दीन चिश्ती","बाक़ी बिल्लाह"],"explanation":"बाक़ी बिल्लाह 1598–99 में वहाँ बसे। अहमद सरहिंदी उनके शिष्य बने।"},
+    {"stem":"ਕਾਬੁਲ ਤੋਂ ਆਏ ਕਿਹੜੇ ਨਕਸ਼ਬੰਦੀ ਪੀਰ ਨੇ ਅਕਬਰ ਦੇ ਰਾਜ ਦੇ ਅਖ਼ੀਰਲੇ ਸਾਲਾਂ ਵਿੱਚ ਦਿੱਲੀ ਦੇ ਫ਼ਿਰੋਜ਼ਾਬਾਦ ਵਿੱਚ ਖ਼ਾਨਕਾਹ ਕਾਇਮ ਕੀਤੀ?","options":["ਬੰਦਗੀ ਮੁਹੰਮਦ ਗ਼ੌਸ","ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ","ਮੁਈਨੁੱਦੀਨ ਚਿਸ਼ਤੀ","ਬਾਕੀ ਬਿੱਲਾਹ"],"explanation":"ਬਾਕੀ ਬਿੱਲਾਹ 1598–99 ਵਿੱਚ ਉੱਥੇ ਵਸੇ। ਅਹਿਮਦ ਸਰਹਿੰਦੀ ਉਨ੍ਹਾਂ ਦੇ ਮੁਰੀਦ ਬਣੇ।"}),
+  // https://www.iranicaonline.org/articles/baqibellah-naqsbandi/
+  G("PGK-001-GAP-926","sufiCentres","Medium",2,
+    {"stem":"After being sent to India as a Naqshbandi khalifa, where did Baqi Billah spend a year before settling in Delhi?","options":["Sirhind","Pakpattan","Lahore","Multan"],"explanation":"Baqi Billah stayed in Lahore before making Delhi his permanent base."},
+    {"stem":"नक़्शबंदी ख़लीफ़ा के रूप में भारत भेजे जाने पर बाक़ी बिल्लाह दिल्ली में बसने से पहले एक वर्ष कहाँ रहे?","options":["सरहिंद","पाकपत्तन","लाहौर","मुल्तान"],"explanation":"बाक़ी बिल्लाह पहले लाहौर में रहे और फिर स्थायी रूप से दिल्ली में बसे।"},
+    {"stem":"ਨਕਸ਼ਬੰਦੀ ਖ਼ਲੀਫ਼ੇ ਵਜੋਂ ਭਾਰਤ ਭੇਜੇ ਜਾਣ ਮਗਰੋਂ ਬਾਕੀ ਬਿੱਲਾਹ ਦਿੱਲੀ ਵੱਸਣ ਤੋਂ ਪਹਿਲਾਂ ਇੱਕ ਸਾਲ ਕਿੱਥੇ ਰਹੇ?","options":["ਸਰਹਿੰਦ","ਪਾਕਪਟਨ","ਲਾਹੌਰ","ਮੁਲਤਾਨ"],"explanation":"ਬਾਕੀ ਬਿੱਲਾਹ ਪਹਿਲਾਂ ਲਾਹੌਰ ਰਹੇ ਤੇ ਫਿਰ ਪੱਕੇ ਤੌਰ ਉੱਤੇ ਦਿੱਲੀ ਵਸ ਗਏ।"}),
+  // https://www.iranicaonline.org/articles/serhendi-shaikh-ahmad/
+  G("PGK-001-GAP-927","sufiCentres","Medium",2,
+    {"stem":"Which title recognised Ahmad Sirhindi as the renewer of the second Islamic millennium?","options":["Chiragh-e-Delhi","Makhdum Jahaniyan","Mujaddid-i-Alf-i-Sani","Ganj Shakar"],"explanation":"Mujaddid means renewer. The title also gave the Mujaddidi branch its name."},
+    {"stem":"इस्लामी कैलेंडर की दूसरी सहस्राब्दी के सुधारक के रूप में अहमद सरहिंदी को कौन-सी उपाधि मिली?","options":["चिराग़-ए-दिल्ली","मख़दूम जहानियाँ","मुजद्दिद-ए-अल्फ़-ए-सानी","गंज शकर"],"explanation":"मुजद्दिद का अर्थ है सुधारक। इसी उपाधि से मुजद्दिदी शाखा का नाम पड़ा।"},
+    {"stem":"ਹਿਜਰੀ ਕੈਲੰਡਰ ਦੀ ਦੂਜੀ ਹਜ਼ਾਰੀ ਦੇ ਸੁਧਾਰਕ ਵਜੋਂ ਅਹਿਮਦ ਸਰਹਿੰਦੀ ਨੂੰ ਕਿਹੜਾ ਖ਼ਿਤਾਬ ਮਿਲਿਆ?","options":["ਚਿਰਾਗ਼-ਏ-ਦਿੱਲੀ","ਮਖ਼ਦੂਮ ਜਹਾਨੀਆਂ","ਮੁਜੱਦਿਦ-ਏ-ਅਲਫ਼-ਏ-ਸਾਨੀ","ਗੰਜ ਸ਼ੱਕਰ"],"explanation":"ਮੁਜੱਦਿਦ ਦਾ ਅਰਥ ਹੈ ਸੁਧਾਰਕ। ਇਸੇ ਖ਼ਿਤਾਬ ਤੋਂ ਮੁਜੱਦਿਦੀ ਸ਼ਾਖਾ ਦਾ ਨਾਂ ਪਿਆ।"}),
+  // https://www.iranicaonline.org/articles/serhendi-shaikh-ahmad/
+  G("PGK-001-GAP-928","sufiCentres","Easy",3,
+    {"stem":"Which branch took its name from the title of Sheikh Ahmad of Sirhind?","options":["Chishti-Nizami","Chishti-Sabiri","Sarwari-Qadiri","Naqshbandi-Mujaddidi"],"explanation":"His followers carried forward the Mujaddidi branch of the Naqshbandi order."},
+    {"stem":"सरहिंद के शेख़ अहमद की उपाधि से किस शाखा का नाम पड़ा?","options":["चिश्ती-निज़ामी","चिश्ती-साबरी","सरवरी-क़ादरी","नक़्शबंदी-मुजद्दिदी"],"explanation":"उनके अनुयायियों ने नक़्शबंदी सिलसिले की मुजद्दिदी शाखा को आगे बढ़ाया।"},
+    {"stem":"ਸਰਹਿੰਦ ਦੇ ਸ਼ੇਖ਼ ਅਹਿਮਦ ਦੇ ਖ਼ਿਤਾਬ ਤੋਂ ਕਿਹੜੀ ਸ਼ਾਖਾ ਦਾ ਨਾਂ ਪਿਆ?","options":["ਚਿਸ਼ਤੀ-ਨਿਜ਼ਾਮੀ","ਚਿਸ਼ਤੀ-ਸਾਬਰੀ","ਸਰਵਰੀ-ਕਾਦਰੀ","ਨਕਸ਼ਬੰਦੀ-ਮੁਜੱਦਿਦੀ"],"explanation":"ਉਨ੍ਹਾਂ ਦੇ ਮੁਰੀਦਾਂ ਨੇ ਨਕਸ਼ਬੰਦੀ ਸਿਲਸਿਲੇ ਦੀ ਮੁਜੱਦਿਦੀ ਸ਼ਾਖਾ ਨੂੰ ਅੱਗੇ ਤੋਰਿਆ।"}),
+  // https://www.iranicaonline.org/articles/ahmad-serhendi-shaikh-outstanding-mughal-mystic-and-prolific-writer-on-sufi-themes/
+  G("PGK-001-GAP-929","sufiCentres","Hard",0,
+    {"stem":"Which term did Ahmad Sirhindi use for a spiritual experience in which the seeker perceives only the One?","options":["Wahdat al-Shuhud","Wahdat al-Wujud","Sama","Sulh-i-Kul"],"explanation":"Wahdat al-Shuhud concerns what the seeker perceives. Wahdat al-Wujud concerns the nature of existence."},
+    {"stem":"साधक को केवल एक ही सत्ता दिखाई देने के अनुभव के लिए अहमद सरहिंदी ने कौन-सा शब्द इस्तेमाल किया?","options":["वहदत-उश-शुहूद","वहदत-उल-वुजूद","समा","सुलह-ए-कुल"],"explanation":"वहदत-उश-शुहूद साधक के अनुभव से संबंधित है। वहदत-उल-वुजूद अस्तित्व की एकता का विचार है।"},
+    {"stem":"ਜਦੋਂ ਸਾਧਕ ਨੂੰ ਕੇਵਲ ਇੱਕੋ ਹਸਤੀ ਦਿਸਦੀ ਹੈ ਤਾਂ ਇਸ ਅਨੁਭਵ ਲਈ ਅਹਿਮਦ ਸਰਹਿੰਦੀ ਨੇ ਕਿਹੜਾ ਸ਼ਬਦ ਵਰਤਿਆ?","options":["ਵਹਦਤ-ਉਸ਼-ਸ਼ੁਹੂਦ","ਵਹਦਤ-ਉਲ-ਵੁਜੂਦ","ਸਮਾ","ਸੁਲਹ-ਏ-ਕੁਲ"],"explanation":"ਵਹਦਤ-ਉਸ਼-ਸ਼ੁਹੂਦ ਸਾਧਕ ਦੇ ਅਨੁਭਵ ਬਾਰੇ ਹੈ। ਵਹਦਤ-ਉਲ-ਵੁਜੂਦ ਹੋਂਦ ਦੀ ਏਕਤਾ ਦਾ ਵਿਚਾਰ ਹੈ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/116362/1/Unit-10.pdf#page=8
+  G("PGK-001-GAP-930","sufiCentres","Medium",0,
+    {"stem":"Which statements are correct? 1. Nizamuddin Auliya declined a royal land grant. 2. Bahauddin Zakariya supported Iltutmish against Qubacha.","options":["Both 1 and 2","Only 2","Neither 1 nor 2","Only 1"],"explanation":"Both are correct. The Chishti master kept away from court while the Suhrawardi leader intervened in Multan’s politics."},
+    {"stem":"कौन-से कथन सही हैं? 1. निज़ामुद्दीन औलिया ने सुल्तान का भूमि अनुदान ठुकराया। 2. बहाउद्दीन ज़करिया ने क़ुबाचा के विरुद्ध इल्तुतमिश का साथ दिया।","options":["1 और 2 दोनों","केवल 2","न 1 और न ही 2","केवल 1"],"explanation":"दोनों सही हैं। चिश्ती संत ने दरबार से दूरी रखी और सुहरावर्दी संत ने मुल्तान की राजनीति में भाग लिया।"},
+    {"stem":"ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ? 1. ਨਿਜ਼ਾਮੁੱਦੀਨ ਔਲੀਆ ਨੇ ਸੁਲਤਾਨ ਵੱਲੋਂ ਦਿੱਤੀ ਜਾਣ ਵਾਲੀ ਜ਼ਮੀਨ ਲੈਣ ਤੋਂ ਇਨਕਾਰ ਕੀਤਾ। 2. ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ ਨੇ ਕੁਬਾਚਾ ਵਿਰੁੱਧ ਇਲਤੁਤਮਿਸ਼ ਦਾ ਸਾਥ ਦਿੱਤਾ।","options":["1 ਅਤੇ 2 ਦੋਵੇਂ","ਕੇਵਲ 2","ਨਾ 1 ਤੇ ਨਾ ਹੀ 2","ਕੇਵਲ 1"],"explanation":"ਦੋਵੇਂ ਸਹੀ ਹਨ। ਚਿਸ਼ਤੀ ਸੰਤ ਨੇ ਦਰਬਾਰ ਤੋਂ ਦੂਰੀ ਰੱਖੀ ਤੇ ਸੁਹਰਾਵਰਦੀ ਸੰਤ ਨੇ ਮੁਲਤਾਨ ਦੀ ਸਿਆਸਤ ਵਿੱਚ ਹਿੱਸਾ ਲਿਆ।"}),
+  // https://www.iranicaonline.org/articles/jahanara-begum/ | https://www.iranicaonline.org/articles/badaksi-molla-shah/
+  G("PGK-001-GAP-931","sufiCentres","Medium",3,
+    {"stem":"Which statement about Jahanara Begum is correct? 1. She joined the Chishti order under Mulla Shah. 2. She wrote a life of Muinuddin Chishti.","options":["Neither 1 nor 2","Only 1","Both 1 and 2","Only 2"],"explanation":"Only 2 is correct. Her teacher Mulla Shah was Qadiri. She wrote about a Chishti saint."},
+    {"stem":"जहाँआरा बेगम के बारे में कौन-सा कथन सही है? 1. वे मुल्ला शाह से दीक्षा लेकर चिश्ती सिलसिले में शामिल हुईं। 2. उन्होंने मुईनुद्दीन चिश्ती की जीवनी लिखी।","options":["न 1 और न ही 2","केवल 1","1 और 2 दोनों","केवल 2"],"explanation":"केवल 2 सही है। उनके गुरु मुल्ला शाह क़ादरी थे। उन्होंने एक चिश्ती संत की जीवनी लिखी।"},
+    {"stem":"ਜਹਾਂਆਰਾ ਬੇਗਮ ਬਾਰੇ ਕਿਹੜਾ ਕਥਨ ਸਹੀ ਹੈ? 1. ਉਹ ਮੁੱਲਾ ਸ਼ਾਹ ਦੀ ਮੁਰੀਦ ਬਣ ਕੇ ਚਿਸ਼ਤੀ ਸਿਲਸਿਲੇ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਈ। 2. ਉਸ ਨੇ ਮੁਈਨੁੱਦੀਨ ਚਿਸ਼ਤੀ ਦੀ ਜੀਵਨੀ ਲਿਖੀ।","options":["ਨਾ 1 ਤੇ ਨਾ ਹੀ 2","ਕੇਵਲ 1","1 ਅਤੇ 2 ਦੋਵੇਂ","ਕੇਵਲ 2"],"explanation":"ਕੇਵਲ 2 ਸਹੀ ਹੈ। ਉਸ ਦੇ ਮੁਰਸ਼ਦ ਮੁੱਲਾ ਸ਼ਾਹ ਕਾਦਰੀ ਸਨ। ਉਸ ਨੇ ਚਿਸ਼ਤੀ ਸੰਤ ਦੀ ਜੀਵਨੀ ਲਿਖੀ।"}),
+  // https://www.iranicaonline.org/articles/abd-al-rahman-cesti-17th-century-mughal-saint-and-biographer/ | https://www.iranicaonline.org/articles/serhendi-shaikh-ahmad/ | https://lahore.comsats.edu.pk/CIF/downloads/TourismDestinations.pdf#page=85
+  G("PGK-001-GAP-932","sufiCentres","Medium",0,
+    {"stem":"Which branch is incorrectly paired with its parent order?","options":["Sabiri – Naqshbandi","Mujaddidi – Naqshbandi","Nizami – Chishti","Sarwari – Qadiri"],"explanation":"The Sabiri and Nizami branches both belong to the Chishti order."},
+    {"stem":"किस शाखा और उसके मूल सिलसिले का मिलान ग़लत है?","options":["साबरी – नक़्शबंदी","मुजद्दिदी – नक़्शबंदी","निज़ामी – चिश्ती","सरवरी – क़ादरी"],"explanation":"साबरी और निज़ामी दोनों चिश्ती सिलसिले की शाखाएँ हैं।"},
+    {"stem":"ਕਿਹੜੀ ਸ਼ਾਖਾ ਦਾ ਆਪਣੇ ਮੂਲ ਸਿਲਸਿਲੇ ਨਾਲ ਮੇਲ ਗ਼ਲਤ ਹੈ?","options":["ਸਾਬਰੀ – ਨਕਸ਼ਬੰਦੀ","ਮੁਜੱਦਿਦੀ – ਨਕਸ਼ਬੰਦੀ","ਨਿਜ਼ਾਮੀ – ਚਿਸ਼ਤੀ","ਸਰਵਰੀ – ਕਾਦਰੀ"],"explanation":"ਸਾਬਰੀ ਤੇ ਨਿਜ਼ਾਮੀ ਦੋਵੇਂ ਚਿਸ਼ਤੀ ਸਿਲਸਿਲੇ ਦੀਆਂ ਸ਼ਾਖਾਵਾਂ ਹਨ।"}),
+  // https://www.iranicaonline.org/articles/baqibellah-naqsbandi/ | https://ignca.gov.in/Asi_data/2090.pdf#page=74 | https://egyankosh.ac.in/bitstream/123456789/116362/1/Unit-10.pdf#page=8
+  G("PGK-001-GAP-933","sufiCentres","Hard",1,
+    {"stem":"Which sequence puts these events in chronological order? 1. Baqi Billah settles in Delhi. 2. Zakariya backs Iltutmish. 3. Bandagi Muhammad Ghaus settles at Uch.","options":["3 → 2 → 1","2 → 3 → 1","1 → 3 → 2","2 → 1 → 3"],"explanation":"The Multan conflict was in 1228. Ghaus settled at Uch in 1482 and Baqi Billah in Delhi in 1598–99."},
+    {"stem":"घटनाओं का सही कालक्रम क्या है? 1. बाक़ी बिल्लाह दिल्ली में बसे। 2. ज़करिया ने इल्तुतमिश का साथ दिया। 3. बंदगी मुहम्मद ग़ौस उच में बसे।","options":["3 → 2 → 1","2 → 3 → 1","1 → 3 → 2","2 → 1 → 3"],"explanation":"मुल्तान का संघर्ष 1228 में हुआ। ग़ौस 1482 में उच और बाक़ी बिल्लाह 1598–99 में दिल्ली में बसे।"},
+    {"stem":"ਘਟਨਾਵਾਂ ਦਾ ਸਹੀ ਸਮਾਂ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ? 1. ਬਾਕੀ ਬਿੱਲਾਹ ਦਿੱਲੀ ਵਸੇ। 2. ਜ਼ਕਰੀਆ ਨੇ ਇਲਤੁਤਮਿਸ਼ ਦਾ ਸਾਥ ਦਿੱਤਾ। 3. ਬੰਦਗੀ ਮੁਹੰਮਦ ਗ਼ੌਸ ਉੱਚ ਵਸੇ।","options":["3 → 2 → 1","2 → 3 → 1","1 → 3 → 2","2 → 1 → 3"],"explanation":"ਮੁਲਤਾਨ ਦੀ ਲੜਾਈ 1228 ਵਿੱਚ ਹੋਈ। ਗ਼ੌਸ 1482 ਵਿੱਚ ਉੱਚ ਤੇ ਬਾਕੀ ਬਿੱਲਾਹ 1598–99 ਵਿੱਚ ਦਿੱਲੀ ਵਸੇ।"}),
+  // https://www.iranicaonline.org/articles/badaksi-molla-shah/ | https://www.iranicaonline.org/articles/dara-sokoh/
+  G("PGK-001-GAP-934","sufiCentres","Medium",3,
+    {"stem":"Which sequence follows the Qadiri line from master to disciple?","options":["Mian Mir → Dara Shikoh → Mulla Shah","Dara Shikoh → Mulla Shah → Mian Mir","Mulla Shah → Mian Mir → Dara Shikoh","Mian Mir → Mulla Shah → Dara Shikoh"],"explanation":"Mulla Shah studied under Mian Mir in Lahore and later initiated Dara Shikoh."},
+    {"stem":"क़ादरी सिलसिले में गुरु से शिष्य तक सही क्रम क्या है?","options":["मियाँ मीर → दारा शिकोह → मुल्ला शाह","दारा शिकोह → मुल्ला शाह → मियाँ मीर","मुल्ला शाह → मियाँ मीर → दारा शिकोह","मियाँ मीर → मुल्ला शाह → दारा शिकोह"],"explanation":"मुल्ला शाह ने लाहौर में मियाँ मीर से शिक्षा ली और फिर दारा शिकोह को दीक्षा दी।"},
+    {"stem":"ਕਾਦਰੀ ਸਿਲਸਿਲੇ ਵਿੱਚ ਮੁਰਸ਼ਦ ਤੋਂ ਮੁਰੀਦ ਤੱਕ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?","options":["ਮੀਆਂ ਮੀਰ → ਦਾਰਾ ਸ਼ਿਕੋਹ → ਮੁੱਲਾ ਸ਼ਾਹ","ਦਾਰਾ ਸ਼ਿਕੋਹ → ਮੁੱਲਾ ਸ਼ਾਹ → ਮੀਆਂ ਮੀਰ","ਮੁੱਲਾ ਸ਼ਾਹ → ਮੀਆਂ ਮੀਰ → ਦਾਰਾ ਸ਼ਿਕੋਹ","ਮੀਆਂ ਮੀਰ → ਮੁੱਲਾ ਸ਼ਾਹ → ਦਾਰਾ ਸ਼ਿਕੋਹ"],"explanation":"ਮੁੱਲਾ ਸ਼ਾਹ ਨੇ ਲਾਹੌਰ ਵਿੱਚ ਮੀਆਂ ਮੀਰ ਤੋਂ ਸਿੱਖਿਆ ਲਈ ਤੇ ਅੱਗੇ ਦਾਰਾ ਸ਼ਿਕੋਹ ਨੂੰ ਆਪਣਾ ਮੁਰੀਦ ਬਣਾਇਆ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/116362/1/Unit-10.pdf#page=8 | https://www.iranicaonline.org/articles/ganj-e-sakar-farid-al-din-masud/ | https://www.iranicaonline.org/articles/dara-sokoh/ | https://www.iranicaonline.org/articles/serhendi-shaikh-ahmad/
+  G("PGK-001-GAP-935","sufiCentres","Hard",1,
+    {"stem":"Match Farid, Zakariya, Mian Mir and Ahmad Sirhindi, in that order, with their silsilas. 1. Qadiri  2. Naqshbandi  3. Chishti  4. Suhrawardi","options":["2, 4, 1, 3","3, 4, 1, 2","3, 1, 4, 2","4, 3, 2, 1"],"explanation":"Farid was Chishti, Zakariya Suhrawardi, Mian Mir Qadiri and Sirhindi Naqshbandi."},
+    {"stem":"फ़रीद, ज़करिया, मियाँ मीर और अहमद सरहिंदी के सिलसिले इसी क्रम में चुनें। 1. क़ादरी  2. नक़्शबंदी  3. चिश्ती  4. सुहरावर्दी","options":["2, 4, 1, 3","3, 4, 1, 2","3, 1, 4, 2","4, 3, 2, 1"],"explanation":"फ़रीद चिश्ती, ज़करिया सुहरावर्दी, मियाँ मीर क़ादरी और सरहिंदी नक़्शबंदी थे।"},
+    {"stem":"ਫ਼ਰੀਦ, ਜ਼ਕਰੀਆ, ਮੀਆਂ ਮੀਰ ਤੇ ਅਹਿਮਦ ਸਰਹਿੰਦੀ ਦੇ ਸਿਲਸਿਲਿਆਂ ਦਾ ਇਸੇ ਕ੍ਰਮ ਵਿੱਚ ਸਹੀ ਮੇਲ ਕਿਹੜਾ ਹੈ? 1. ਕਾਦਰੀ  2. ਨਕਸ਼ਬੰਦੀ  3. ਚਿਸ਼ਤੀ  4. ਸੁਹਰਾਵਰਦੀ","options":["2, 4, 1, 3","3, 4, 1, 2","3, 1, 4, 2","4, 3, 2, 1"],"explanation":"ਫ਼ਰੀਦ ਚਿਸ਼ਤੀ, ਜ਼ਕਰੀਆ ਸੁਹਰਾਵਰਦੀ, ਮੀਆਂ ਮੀਰ ਕਾਦਰੀ ਤੇ ਸਰਹਿੰਦੀ ਨਕਸ਼ਬੰਦੀ ਸਨ।"}),
 ]);
 
 export function generatePgkSyllabusGapReviewV1(locale: PgkGapLocaleV1): readonly PgkGapQuestionV1[] {

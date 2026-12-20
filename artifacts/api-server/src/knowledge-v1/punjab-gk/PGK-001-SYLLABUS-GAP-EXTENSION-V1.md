@@ -1,10 +1,10 @@
 # PGK-001 Syllabus Gap Extension V1
 
-Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 887 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
+Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 935 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
 
 How they are drawn: for a chapter-wide or CP-level request, each slot is filled from the extension pool with probability equal to its share of the pool, and the core selection for a given seed is unchanged. A question-line (QL) selector stays core-only. Gap questions belong to real checkpoints (Adi Granth CP-012, Sufi CP-022, water CP-004, dialects CP-021, movements CP-017, press CP-022, Gurus CP-012, Banda Singh CP-013, treaties and Anglo-Sikh wars CP-016, British Punjab CP-017, Partition and post-independence history CP-018, patronage and Sikh Empire CP-015, crops and Green Revolution CP-008, district history CP-002, chief ministers and governors CP-019, frontier history CP-017, memorials CP-026, crafts CP-023, wetlands CP-007, energy CP-009, eighteenth-century Sikh history CP-014, literature CP-022, life events, social customs and mixed review CP-023, festivals and fairs CP-024, ancient history CP-010, medieval history and Bhakti CP-011, Sikh teachings CP-012), so CP selectors include them. The legacy `PGK-001-MTF-V1` id is still accepted for generation but is no longer listed.
 
-Package: 887 multiple-choice concepts x 3 locales (en, hi, pa) = 2,661 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
+Package: 935 multiple-choice concepts x 3 locales (en, hi, pa) = 2,805 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
 
 ## Why
 
@@ -243,7 +243,7 @@ Historical Punjab includes areas now in Pakistan. Adjacent regions appear where 
 
 ## GAP-840 through GAP-887
 
-The 48 additions bring PGK-001 to 2,003 concepts per language (1,092 core, 24 matching, 887 gap). CP-011 includes historical orders and institutions. CP-022 covers the poets, their works and their shrines. Each correct-answer position occurs 12 times.
+The 48 additions brought PGK-001 to 2,003 concepts per language (1,092 core, 24 matching, 887 gap). CP-011 includes historical orders and institutions. CP-022 covers the poets, their works and their shrines. Each correct-answer position occurs 12 times.
 
 | IDs | CP | Count | Added coverage |
 | --- | --- | ---: | --- |
@@ -255,3 +255,17 @@ The 48 additions bring PGK-001 to 2,003 concepts per language (1,092 core, 24 ma
 | 871–874 | 011 | 4 | Mian Mir, women in the Qadiri circle and comparisons across orders |
 | 875–882 | 022 | 8 | Shah Hussain, Bulleh Shah and Sultan Bahu |
 | 883–887 | 022 | 5 | Khwaja Ghulam Farid, shrine locations and chronology |
+
+## GAP-888 through GAP-935
+
+These 48 CP-011 questions bring PGK-001 to 2,051 concepts per language (1,092 core, 24 matching, 935 gap). They distinguish early teachers from later Indian centres and use named cases for relations with rulers. Each answer position occurs 12 times.
+
+| IDs | Count | Focus |
+| --- | ---: | --- |
+| 888–899 | 12 | Chisht, Ajmer, Kalyar, Delhi and Taunsa, Nizami and Sabiri branches |
+| 900–909 | 10 | Abu Najib and Umar, Baghdad, Multan, Uch, the Delhi Sultanate and Persian writing |
+| 910–919 | 10 | Qadiri origins, Bandagi Muhammad Ghaus, Lahore, Sarwari-Qadiri teaching and Mughal authors |
+| 920–929 | 10 | Khwajagan, Bukhara, Baqi Billah, Sirhind, devotional practice and the Mujaddidi branch |
+| 930–935 | 6 | Statements, branches, chronology, succession and matching |
+
+Punjabi terminology was standardized in GAP-007, 008, 854, 862, 863, 864, 866, 867, 868 and 874. The order is ਸੁਹਰਾਵਰਦੀ and the Baghdad teacher is ਸ਼ਹਾਬੁੱਦੀਨ ਉਮਰ ਸੁਹਰਾਵਰਦੀ. No earlier answer position or ID changed.
