@@ -11,7 +11,7 @@ import { pgk001MatchFollowingPayloadV1 } from "./knowledge-v1-pgk001-match-follo
 
 /**
  * Additive PGK-001 questions that are drawn together with the frozen core inside the single
- * PGK-001 package: 24 match-the-following concepts and 177 syllabus-gap concepts, each in en/hi/pa.
+ * PGK-001 package: 24 match-the-following concepts and 935 syllabus-gap concepts, each in en/hi/pa.
  * The frozen 1,092-question core is never modified.
  */
 export type PgkExtensionLanguageV1 = "en" | "hi" | "pa";
@@ -23,6 +23,7 @@ export type PgkExtensionCandidateV1 = Readonly<{
   cpId: string;
   difficulty: string;
   stem: string;
+  options: readonly string[];
 }>;
 
 // Same registration as the core package: extensions are part of PGK-001, not a separate package.
@@ -43,10 +44,10 @@ export const isPgkExtensionQuestionId = (questionId: unknown): questionId is str
 export function pgkExtensionCandidates(language: PgkExtensionLanguageV1): readonly PgkExtensionCandidateV1[] {
   return [
     ...generatePgkMatchFollowingReviewV1(language as PgkMatchingLocaleV1).map((q) => ({
-      kind: "MTF" as const, questionId: q.questionId, cpId: q.cpId, difficulty: q.difficulty, stem: q.stem,
+      kind: "MTF" as const, questionId: q.questionId, cpId: q.cpId, difficulty: q.difficulty, stem: q.stem, options: q.options,
     })),
     ...generatePgkSyllabusGapReviewV1(language as PgkGapLocaleV1).map((q) => ({
-      kind: "GAP" as const, questionId: q.questionId, cpId: q.cpId, difficulty: q.difficulty, stem: q.stem,
+      kind: "GAP" as const, questionId: q.questionId, cpId: q.cpId, difficulty: q.difficulty, stem: q.stem, options: q.options,
     })),
   ];
 }
