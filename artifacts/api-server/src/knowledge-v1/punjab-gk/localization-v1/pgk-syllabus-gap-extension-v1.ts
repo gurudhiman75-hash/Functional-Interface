@@ -1,6 +1,6 @@
 export type PgkGapLocaleV1 = "en" | "hi" | "pa";
 export type PgkGapDifficultyV1 = "Easy" | "Medium" | "Hard";
-export type PgkGapTopicV1 = "granth" | "sufi" | "water" | "dialect" | "movements" | "press" | "gurus" | "banda" | "treaties" | "patronage" | "crops" | "frontier" | "memorials" | "crafts" | "wetlands" | "energy" | "sikhHistory" | "literature" | "birthCustoms" | "weddingCustoms" | "mourning" | "festivals" | "regionalFairs" | "socialCustoms" | "customsReview" | "bhakti" | "sikhTeachings";
+export type PgkGapTopicV1 = "granth" | "sufi" | "water" | "dialect" | "movements" | "press" | "gurus" | "banda" | "treaties" | "patronage" | "crops" | "frontier" | "memorials" | "crafts" | "wetlands" | "energy" | "sikhHistory" | "literature" | "birthCustoms" | "weddingCustoms" | "mourning" | "festivals" | "regionalFairs" | "socialCustoms" | "customsReview" | "bhakti" | "sikhTeachings" | "udasis" | "gurbani" | "sikhInstitutions";
 
 type GapLocalizedV1 = Readonly<{ stem: string; options: readonly [string, string, string, string]; explanation: string }>;
 
@@ -68,6 +68,9 @@ export const PGK_001_SYLLABUS_GAP_CP_BY_TOPIC_V1 = Object.freeze({
   customsReview: "PGK-001-CP-023",
   bhakti: "PGK-001-CP-011",
   sikhTeachings: "PGK-001-CP-012",
+  udasis: "PGK-001-CP-012",
+  gurbani: "PGK-001-CP-012",
+  sikhInstitutions: "PGK-001-CP-012",
 } as const satisfies Record<PgkGapTopicV1, string>);
 
 // Additive syllabus-gap extension for PGK-001, part of the single PGK-001 Question Studio package. It does not touch the frozen 1,092-question core or the match-the-following
@@ -113,7 +116,8 @@ export const PGK_001_SYLLABUS_GAP_CONCEPTS_V1: readonly PgkGapConceptV1[] = Obje
     {stem:"Which Punjabi Sufi poet is regarded as a pioneer of the kafi form?",options:["Shah Hussain", "Bulleh Shah", "Sultan Bahu", "Waris Shah"],explanation:"Shah Hussain of Lahore (1538 to 1599) is regarded as a pioneer of the kafi form of Punjabi poetry."},
     {stem:"किस पंजाबी सूफी कवि को काफ़ी काव्य-रूप का अग्रणी माना जाता है?",options:["शाह हुसैन", "बुल्ले शाह", "सुल्तान बाहू", "वारिस शाह"],explanation:"लाहौर के शाह हुसैन (1538 से 1599) को पंजाबी काव्य के काफ़ी रूप का अग्रणी माना जाता है।"},
     {stem:"ਪੰਜਾਬੀ ਕਾਫ਼ੀ ਦਾ ਮੋਢੀ ਕਿਸ ਸੂਫ਼ੀ ਕਵੀ ਨੂੰ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ?",options:["ਸ਼ਾਹ ਹੁਸੈਨ", "ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ", "ਸੁਲਤਾਨ ਬਾਹੂ", "ਵਾਰਿਸ ਸ਼ਾਹ"],explanation:"ਲਾਹੌਰ ਦੇ ਸੂਫ਼ੀ ਕਵੀ ਸ਼ਾਹ ਹੁਸੈਨ ਨੂੰ ਪੰਜਾਬੀ ਕਾਫ਼ੀ ਦਾ ਮੋਢੀ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।"}),
-  G("PGK-001-GAP-011","sufi","Medium",3,
+  // https://apnaorg.com/books/english/says-bahu/says-bahu.pdf#page=8
+  G("PGK-001-GAP-011","sufi","Medium",1,
     {stem:"Which work of Sultan Bahu is written in Punjabi verse, while most of his other works are in Persian?",options:["Heer", "Abyat-e-Bahu", "Jangnama", "Sukhmani"],explanation:"Most of Sultan Bahu's writings are in Persian, but Abyat-e-Bahu is composed in Punjabi verse."},
     {stem:"सुल्तान बाहू की कौन-सी रचना पंजाबी पद्य में है, जबकि उनकी अधिकांश अन्य रचनाएँ फ़ारसी में हैं?",options:["हीर", "अबयात-ए-बाहू", "जंगनामा", "सुखमनी"],explanation:"सुल्तान बाहू की अधिकांश रचनाएँ फ़ारसी में हैं, परंतु अबयात-ए-बाहू पंजाबी पद्य में रचित है।"},
     {stem:"ਸੁਲਤਾਨ ਬਾਹੂ ਦੀ ਪੰਜਾਬੀ ਕਾਵਿ-ਰਚਨਾ ਕਿਹੜੀ ਹੈ?",options:["ਹੀਰ", "ਅਬਿਆਤ-ਏ-ਬਾਹੂ", "ਜੰਗਨਾਮਾ", "ਸੁਖਮਨੀ"],explanation:"‘ਅਬਿਆਤ-ਏ-ਬਾਹੂ’ ਸੁਲਤਾਨ ਬਾਹੂ ਦੀ ਪੰਜਾਬੀ ਰਚਨਾ ਹੈ। ਉਨ੍ਹਾਂ ਦੀਆਂ ਬਹੁਤੀਆਂ ਹੋਰ ਰਚਨਾਵਾਂ ਫ਼ਾਰਸੀ ਵਿੱਚ ਹਨ।"}),
@@ -935,6 +939,306 @@ export const PGK_001_SYLLABUS_GAP_CONCEPTS_V1: readonly PgkGapConceptV1[] = Obje
     {"stem":"Which Sikh Guru is known for campaigning against sati and advocating widow remarriage?","options":["Guru Amar Das","Guru Angad","Guru Ram Das","Guru Arjan"],"explanation":"Guru Amar Das favoured widow remarriage and opposed both sati and purdah."},
     {"stem":"किस सिख गुरु ने सती प्रथा का विरोध किया और विधवा पुनर्विवाह का समर्थन किया?","options":["गुरु अमर दास जी","गुरु अंगद देव जी","गुरु राम दास जी","गुरु अर्जन देव जी"],"explanation":"गुरु अमर दास जी ने विधवा पुनर्विवाह का समर्थन किया और सती तथा पर्दा प्रथा का विरोध किया।"},
     {"stem":"ਕਿਸ ਸਿੱਖ ਗੁਰੂ ਨੇ ਸਤੀ ਪ੍ਰਥਾ ਦਾ ਵਿਰੋਧ ਕੀਤਾ ਤੇ ਵਿਧਵਾ ਵਿਆਹ ਦੀ ਹਮਾਇਤ ਕੀਤੀ?","options":["ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ","ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ","ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ","ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ"],"explanation":"ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਨੇ ਵਿਧਵਾ ਵਿਆਹ ਦੀ ਹਮਾਇਤ ਕੀਤੀ। ਉਨ੍ਹਾਂ ਨੇ ਸਤੀ ਪ੍ਰਥਾ ਤੇ ਪਰਦਾ ਪ੍ਰਥਾ ਦਾ ਵਿਰੋਧ ਕੀਤਾ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-nanak-sahib/
+  G("PGK-001-GAP-178","udasis","Easy",2,
+    {"stem": "How many major Udasis does the SGPC biography of Guru Nanak describe?", "options": ["3", "5", "4", "6"], "explanation": "It distinguishes four long journeys from earlier visits within Punjab."},
+    {"stem": "शिरोमणि गुरुद्वारा प्रबंधक कमेटी की जीवनी के अनुसार गुरु नानक देव जी ने कितनी प्रमुख उदासियाँ कीं?", "options": ["3", "5", "4", "6"], "explanation": "पंजाब की स्थानीय यात्राओं के बाद की लंबी यात्राओं को चार उदासियों में बाँटा गया है।"},
+    {"stem": "ਸ਼੍ਰੋਮਣੀ ਗੁਰਦੁਆਰਾ ਪ੍ਰਬੰਧਕ ਕਮੇਟੀ ਦੀ ਜੀਵਨੀ ਅਨੁਸਾਰ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਨੇ ਕਿੰਨੀਆਂ ਵੱਡੀਆਂ ਉਦਾਸੀਆਂ ਕੀਤੀਆਂ?", "options": ["3", "5", "4", "6"], "explanation": "ਇਸ ਜੀਵਨੀ ਵਿੱਚ ਪੰਜਾਬ ਦੀਆਂ ਸਥਾਨਕ ਫੇਰੀਆਂ ਤੋਂ ਬਾਅਦ ਦੀਆਂ ਲੰਮੀਆਂ ਯਾਤਰਾਵਾਂ ਨੂੰ ਚਾਰ ਉਦਾਸੀਆਂ ਵਿੱਚ ਵੰਡਿਆ ਗਿਆ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A9%81%E0%A8%B2%E0%A8%A4%E0%A8%BE%E0%A8%A8%E0%A8%AA%E0%A9%81%E0%A8%B0
+  G("PGK-001-GAP-179","udasis","Easy",1,
+    {"stem": "Whose storehouse did Guru Nanak work in at Sultanpur Lodhi before his journeys?", "options": ["Ibrahim Lodi", "Daulat Khan Lodi", "Sikandar Lodi", "Bahlul Lodi"], "explanation": "He weighed grain at Daulat Khan Lodi’s storehouse."},
+    {"stem": "उदासियों से पहले सुल्तानपुर लोधी में गुरु नानक देव जी ने किसके मोदीखाने में काम किया?", "options": ["इब्राहिम लोदी", "दौलत ख़ान लोदी", "सिकंदर लोदी", "बहलोल लोदी"], "explanation": "गुरु जी दौलत ख़ान लोदी के मोदीखाने में अनाज तौलते थे।"},
+    {"stem": "ਉਦਾਸੀਆਂ ਤੋਂ ਪਹਿਲਾਂ ਸੁਲਤਾਨਪੁਰ ਲੋਧੀ ਵਿਖੇ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਨੇ ਕਿਸ ਦੇ ਮੋਦੀਖ਼ਾਨੇ ਵਿੱਚ ਕੰਮ ਕੀਤਾ?", "options": ["ਇਬਰਾਹੀਮ ਲੋਦੀ", "ਦੌਲਤ ਖ਼ਾਨ ਲੋਦੀ", "ਸਿਕੰਦਰ ਲੋਦੀ", "ਬਹਿਲੋਲ ਲੋਦੀ"], "explanation": "ਗੁਰੂ ਜੀ ਦੌਲਤ ਖ਼ਾਨ ਲੋਦੀ ਦੇ ਮੋਦੀਖ਼ਾਨੇ ਵਿੱਚ ਅਨਾਜ ਤੋਲਦੇ ਸਨ।"}),
+  // https://kapurthala.gov.in/sultanpur-lodhi-places/
+  G("PGK-001-GAP-180","udasis","Easy",3,
+    {"stem": "On which stream does Gurdwara Ber Sahib at Sultanpur Lodhi stand?", "options": ["Chitti Bein", "Ghaggar", "Swan", "Kali Bein"], "explanation": "Tradition places Guru Nanak’s meditation beneath a ber tree beside the Kali Bein."},
+    {"stem": "सुल्तानपुर लोधी का गुरुद्वारा बेर साहिब किस नदी के किनारे है?", "options": ["चिट्टी बेईं", "घग्गर", "स्वां", "काली बेईं"], "explanation": "परंपरा के अनुसार गुरु जी काली बेईं के किनारे बेरी के नीचे सिमरन करते थे।"},
+    {"stem": "ਸੁਲਤਾਨਪੁਰ ਲੋਧੀ ਦਾ ਗੁਰਦੁਆਰਾ ਬੇਰ ਸਾਹਿਬ ਕਿਸ ਨਦੀ ਦੇ ਕੰਢੇ ਹੈ?", "options": ["ਚਿੱਟੀ ਵੇਈਂ", "ਘੱਗਰ", "ਸਵਾਂ", "ਕਾਲੀ ਵੇਈਂ"], "explanation": "ਰਵਾਇਤ ਅਨੁਸਾਰ ਗੁਰੂ ਜੀ ਕਾਲੀ ਵੇਈਂ ਦੇ ਕੰਢੇ ਬੇਰੀ ਹੇਠ ਸਿਮਰਨ ਕਰਦੇ ਸਨ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%A8%E0%A8%BE%E0%A8%A8%E0%A8%95+%E0%A8%A6%E0%A9%87%E0%A8%B5+%E0%A8%97%E0%A9%81%E0%A8%B0%E0%A9%82
+  G("PGK-001-GAP-181","udasis","Medium",0,
+    {"stem": "According to Punjab Kosh, where did Guru Nanak begin his first Udasi?", "options": ["Sultanpur Lodhi", "Kartarpur", "Saidpur", "Pakpattan"], "explanation": "The account traces the journey from Sultanpur Lodhi to its conclusion at Talwandi."},
+    {"stem": "‘पंजाब कोश’ के अनुसार गुरु नानक देव जी ने पहली उदासी कहाँ से शुरू की?", "options": ["सुल्तानपुर लोधी", "करतारपुर", "सैदपुर", "पाकपटन"], "explanation": "इस विवरण में यात्रा सुल्तानपुर लोधी से शुरू होकर तलवंडी में समाप्त होती है।"},
+    {"stem": "‘ਪੰਜਾਬ ਕੋਸ਼’ ਅਨੁਸਾਰ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਨੇ ਪਹਿਲੀ ਉਦਾਸੀ ਕਿੱਥੋਂ ਸ਼ੁਰੂ ਕੀਤੀ?", "options": ["ਸੁਲਤਾਨਪੁਰ ਲੋਧੀ", "ਕਰਤਾਰਪੁਰ", "ਸੈਦਪੁਰ", "ਪਾਕਪਟਨ"], "explanation": "ਕੋਸ਼ ਵਿੱਚ ਪਹਿਲੀ ਉਦਾਸੀ ਦਾ ਆਰੰਭ ਸੁਲਤਾਨਪੁਰ ਲੋਧੀ ਤੋਂ ਤੇ ਸਮਾਪਤੀ ਤਲਵੰਡੀ ਵਿਖੇ ਦੱਸੀ ਗਈ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%A8%E0%A8%BE%E0%A8%A8%E0%A8%95+%E0%A8%A6%E0%A9%87%E0%A8%B5+%E0%A8%97%E0%A9%81%E0%A8%B0%E0%A9%82
+  G("PGK-001-GAP-182","udasis","Medium",1,
+    {"stem": "Which city does Punjab Kosh place on the first Udasi?", "options": ["Ajmer", "Dhaka", "Kabul", "Srinagar"], "explanation": "The first journey extended towards Assam and Dhaka. Ajmer appears in the second."},
+    {"stem": "‘पंजाब कोश’ के अनुसार गुरु नानक देव जी पहली उदासी में किस शहर गए?", "options": ["अजमेर", "ढाका", "काबुल", "श्रीनगर"], "explanation": "पहली यात्रा असम और ढाका की ओर थी। अजमेर का उल्लेख दूसरी यात्रा में है।"},
+    {"stem": "‘ਪੰਜਾਬ ਕੋਸ਼’ ਅਨੁਸਾਰ ਪਹਿਲੀ ਉਦਾਸੀ ਦੌਰਾਨ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਸ਼ਹਿਰ ਗਏ ਸਨ?", "options": ["ਅਜਮੇਰ", "ਢਾਕਾ", "ਕਾਬਲ", "ਸ੍ਰੀਨਗਰ"], "explanation": "ਪਹਿਲੀ ਉਦਾਸੀ ਦੌਰਾਨ ਗੁਰੂ ਜੀ ਆਸਾਮ ਤੇ ਢਾਕੇ ਵੱਲ ਗਏ। ਅਜਮੇਰ ਦਾ ਜ਼ਿਕਰ ਦੂਜੀ ਉਦਾਸੀ ਵਿੱਚ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%A8%E0%A8%BE%E0%A8%A8%E0%A8%95+%E0%A8%A6%E0%A9%87%E0%A8%B5+%E0%A8%97%E0%A9%81%E0%A8%B0%E0%A9%82
+  G("PGK-001-GAP-183","udasis","Hard",1,
+    {"stem": "Which pair does Punjab Kosh place on the first Udasi?", "options": ["Ajmer — Pushkar", "Kurukshetra — Haridwar", "Mecca — Medina", "Herat — Kabul"], "explanation": "Kurukshetra and Haridwar appear in the first journey, Ajmer and Pushkar in the second."},
+    {"stem": "‘पंजाब कोश’ के अनुसार कौन-से दोनों स्थान पहली उदासी के पड़ाव थे?", "options": ["अजमेर — पुष्कर", "कुरुक्षेत्र — हरिद्वार", "मक्का — मदीना", "हेरात — काबुल"], "explanation": "कुरुक्षेत्र और हरिद्वार पहली यात्रा में आते हैं। अजमेर और पुष्कर दूसरी में हैं।"},
+    {"stem": "‘ਪੰਜਾਬ ਕੋਸ਼’ ਵਿੱਚ ਕਿਹੜੀਆਂ ਦੋ ਥਾਵਾਂ ਦਾ ਜ਼ਿਕਰ ਪਹਿਲੀ ਉਦਾਸੀ ਦੇ ਸਬੰਧ ਵਿੱਚ ਆਉਂਦਾ ਹੈ?", "options": ["ਅਜਮੇਰ — ਪੁਸ਼ਕਰ", "ਕੁਰੂਕਸ਼ੇਤਰ — ਹਰਿਦੁਆਰ", "ਮੱਕਾ — ਮਦੀਨਾ", "ਹੇਰਾਤ — ਕਾਬਲ"], "explanation": "ਕੁਰੂਕਸ਼ੇਤਰ ਤੇ ਹਰਿਦੁਆਰ ਪਹਿਲੀ ਉਦਾਸੀ ਦੇ ਪੜਾਅ ਸਨ। ਅਜਮੇਰ ਤੇ ਪੁਸ਼ਕਰ ਦੂਜੀ ਉਦਾਸੀ ਵਿੱਚ ਆਉਂਦੇ ਹਨ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%A8%E0%A8%BE%E0%A8%A8%E0%A8%95+%E0%A8%A6%E0%A9%87%E0%A8%B5+%E0%A8%97%E0%A9%81%E0%A8%B0%E0%A9%82
+  G("PGK-001-GAP-184","udasis","Medium",3,
+    {"stem": "Which city is associated with the Kamakhya temple in the account of the first Udasi?", "options": ["Varanasi", "Patna", "Jagannath Puri", "Guwahati"], "explanation": "Punjab Kosh places the temple in Guwahati in Assam."},
+    {"stem": "पहली उदासी के विवरण में कामाख्या मंदिर का उल्लेख किस शहर के संदर्भ में है?", "options": ["वाराणसी", "पटना", "जगन्नाथ पुरी", "गुवाहाटी"], "explanation": "‘पंजाब कोश’ में असम के गुवाहाटी के कामाख्या मंदिर का उल्लेख है।"},
+    {"stem": "ਪਹਿਲੀ ਉਦਾਸੀ ਦੇ ਵਰਣਨ ਵਿੱਚ ਜ਼ਿਕਰ ਕੀਤਾ ਗਿਆ ਕਾਮਾਖਿਆ ਮੰਦਰ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?", "options": ["ਵਾਰਾਣਸੀ", "ਪਟਨਾ", "ਜਗਨਨਾਥ ਪੁਰੀ", "ਗੁਹਾਟੀ"], "explanation": "‘ਪੰਜਾਬ ਕੋਸ਼’ ਵਿੱਚ ਆਸਾਮ ਦੇ ਗੁਹਾਟੀ ਸ਼ਹਿਰ ਦੇ ਕਾਮਾਖਿਆ ਮੰਦਰ ਦਾ ਜ਼ਿਕਰ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%9C%E0%A8%97%E0%A9%B0%E0%A8%A8%E0%A8%BE%E0%A8%A5+%E0%A8%AA%E0%A9%81%E0%A8%B0%E0%A9%80
+  G("PGK-001-GAP-185","udasis","Easy",3,
+    {"stem": "According to Janamsakhi tradition, where did Guru Nanak recite Gagan Mai Thaal?", "options": ["Haridwar", "Varanasi", "Gaya", "Jagannath Puri"], "explanation": "The account places the hymn at the aarti ceremony in Jagannath Puri."},
+    {"stem": "जन्मसाखी परंपरा के अनुसार गुरु नानक देव जी ने ‘गगन मै थालु’ शबद कहाँ उच्चारा?", "options": ["हरिद्वार", "वाराणसी", "गया", "जगन्नाथ पुरी"], "explanation": "जगन्नाथ पुरी में आरती की साखी में इस शबद का उल्लेख है।"},
+    {"stem": "ਜਨਮਸਾਖੀ ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਨੇ ‘ਗਗਨ ਮੈ ਥਾਲੁ’ ਸ਼ਬਦ ਕਿੱਥੇ ਉਚਾਰਿਆ?", "options": ["ਹਰਿਦੁਆਰ", "ਵਾਰਾਣਸੀ", "ਗਯਾ", "ਜਗਨਨਾਥ ਪੁਰੀ"], "explanation": "ਜਗਨਨਾਥ ਪੁਰੀ ਵਿਖੇ ਆਰਤੀ ਦੀ ਸਾਖੀ ਵਿੱਚ ਇਸ ਸ਼ਬਦ ਦਾ ਜ਼ਿਕਰ ਆਉਂਦਾ ਹੈ।"}),
+  // https://www.sikhiwiki.org/index.php/Gurudwara_Nanakwara_%28Hardwar%29
+  G("PGK-001-GAP-186","udasis","Easy",2,
+    {"stem": "Where does the traditional account place Guru Nanak’s example of watering distant fields?", "options": ["Kurukshetra", "Prayag", "Haridwar", "Varanasi"], "explanation": "At Haridwar, he is said to have cast water westwards towards his fields in Punjab."},
+    {"stem": "साखी के अनुसार गुरु नानक देव जी ने अपने खेतों को पानी देने का उदाहरण कहाँ दिया?", "options": ["कुरुक्षेत्र", "प्रयाग", "हरिद्वार", "वाराणसी"], "explanation": "हरिद्वार में गुरु जी ने पश्चिम की ओर पानी उछालकर पंजाब के अपने खेतों का उदाहरण दिया।"},
+    {"stem": "ਸਾਖੀ ਅਨੁਸਾਰ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਨੇ ਆਪਣੇ ਖੇਤਾਂ ਨੂੰ ਪਾਣੀ ਦੇਣ ਦੀ ਮਿਸਾਲ ਕਿੱਥੇ ਦਿੱਤੀ?", "options": ["ਕੁਰੂਕਸ਼ੇਤਰ", "ਪ੍ਰਯਾਗ", "ਹਰਿਦੁਆਰ", "ਵਾਰਾਣਸੀ"], "explanation": "ਹਰਿਦੁਆਰ ਵਿਖੇ ਗੁਰੂ ਜੀ ਨੇ ਪੱਛਮ ਵੱਲ ਪਾਣੀ ਸੁੱਟ ਕੇ ਪੰਜਾਬ ਵਿਚਲੇ ਆਪਣੇ ਖੇਤਾਂ ਦੀ ਮਿਸਾਲ ਦਿੱਤੀ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-nanak-sahib/
+  G("PGK-001-GAP-187","udasis","Medium",1,
+    {"stem": "Which two towns in the account of Guru Nanak’s journeys are both in Assam?", "options": ["Patna — Gaya", "Dhubri — Guwahati", "Jagannath Puri — Dhaka", "Varanasi — Prayag"], "explanation": "The SGPC biography lists Dhubri and Guwahati in Assam."},
+    {"stem": "गुरु नानक देव जी की यात्राओं में उल्लिखित कौन-से दोनों शहर असम में हैं?", "options": ["पटना — गया", "धुबरी — गुवाहाटी", "जगन्नाथ पुरी — ढाका", "वाराणसी — प्रयाग"], "explanation": "शिरोमणि कमेटी की जीवनी में धुबरी और गुवाहाटी को असम में बताया गया है।"},
+    {"stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਜੋੜੇ ਦੇ ਦੋਵੇਂ ਸ਼ਹਿਰ ਆਸਾਮ ਵਿੱਚ ਹਨ?", "options": ["ਪਟਨਾ — ਗਯਾ", "ਧੁਬਰੀ — ਗੁਹਾਟੀ", "ਜਗਨਨਾਥ ਪੁਰੀ — ਢਾਕਾ", "ਵਾਰਾਣਸੀ — ਪ੍ਰਯਾਗ"], "explanation": "ਸ਼੍ਰੋਮਣੀ ਕਮੇਟੀ ਦੀ ਜੀਵਨੀ ਵਿੱਚ ਧੁਬਰੀ ਤੇ ਗੁਹਾਟੀ ਦਾ ਜ਼ਿਕਰ ਆਸਾਮ ਦੇ ਸ਼ਹਿਰਾਂ ਵਜੋਂ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%A8%E0%A8%BE%E0%A8%A8%E0%A8%95+%E0%A8%A6%E0%A9%87%E0%A8%B5+%E0%A8%97%E0%A9%81%E0%A8%B0%E0%A9%82
+  G("PGK-001-GAP-188","udasis","Medium",0,
+    {"stem": "Which city lay on the second Udasi according to Punjab Kosh?", "options": ["Ajmer", "Dhaka", "Haridwar", "Kabul"], "explanation": "The route south passed through Bikaner, Pushkar and Ajmer."},
+    {"stem": "‘पंजाब कोश’ के अनुसार दूसरी उदासी में गुरु नानक देव जी किस शहर से गुज़रे?", "options": ["अजमेर", "ढाका", "हरिद्वार", "काबुल"], "explanation": "दक्षिण जाते समय वे बीकानेर, पुष्कर और अजमेर से गुज़रे।"},
+    {"stem": "‘ਪੰਜਾਬ ਕੋਸ਼’ ਅਨੁਸਾਰ ਦੂਜੀ ਉਦਾਸੀ ਵੇਲੇ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚੋਂ ਲੰਘੇ?", "options": ["ਅਜਮੇਰ", "ਢਾਕਾ", "ਹਰਿਦੁਆਰ", "ਕਾਬਲ"], "explanation": "ਦੱਖਣ ਵੱਲ ਜਾਂਦਿਆਂ ਗੁਰੂ ਜੀ ਬੀਕਾਨੇਰ, ਪੁਸ਼ਕਰ ਤੇ ਅਜਮੇਰ ਵਿੱਚੋਂ ਲੰਘੇ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%A8%E0%A8%BE%E0%A8%A8%E0%A8%95+%E0%A8%A6%E0%A9%87%E0%A8%B5+%E0%A8%97%E0%A9%81%E0%A8%B0%E0%A9%82
+  G("PGK-001-GAP-189","udasis","Easy",2,
+    {"stem": "Which Udasi extended to Sri Lanka according to Punjab Kosh?", "options": ["First Udasi", "Third Udasi", "Second Udasi", "Fourth Udasi"], "explanation": "The entry lists the southward journey to Lanka as the second Udasi."},
+    {"stem": "‘पंजाब कोश’ के अनुसार गुरु नानक देव जी की कौन-सी उदासी श्रीलंका तक गई?", "options": ["पहली उदासी", "तीसरी उदासी", "दूसरी उदासी", "चौथी उदासी"], "explanation": "दक्षिण की यात्रा दूसरी उदासी थी। यह लंका तक पहुँची।"},
+    {"stem": "‘ਪੰਜਾਬ ਕੋਸ਼’ ਅਨੁਸਾਰ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਕਿਹੜੀ ਉਦਾਸੀ ਦੌਰਾਨ ਸ੍ਰੀਲੰਕਾ ਗਏ?", "options": ["ਪਹਿਲੀ ਉਦਾਸੀ", "ਤੀਜੀ ਉਦਾਸੀ", "ਦੂਜੀ ਉਦਾਸੀ", "ਚੌਥੀ ਉਦਾਸੀ"], "explanation": "ਦੱਖਣ ਵੱਲ ਦੀ ਯਾਤਰਾ ਨੂੰ ਦੂਜੀ ਉਦਾਸੀ ਕਿਹਾ ਗਿਆ ਹੈ। ਇਹ ਲੰਕਾ ਤੱਕ ਗਈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%A8%E0%A8%BE%E0%A8%A8%E0%A8%95+%E0%A8%A6%E0%A9%87%E0%A8%B5+%E0%A8%97%E0%A9%81%E0%A8%B0%E0%A9%82
+  G("PGK-001-GAP-190","udasis","Hard",2,
+    {"stem": "Which pair does Punjab Kosh name on the return leg of the second Udasi?", "options": ["Kurukshetra — Haridwar", "Dhaka — Guwahati", "Multan — Pakpattan", "Mecca — Medina"], "explanation": "After Gujarat the route led through Multan and Pakpattan to Talwandi."},
+    {"stem": "‘पंजाब कोश’ के अनुसार दूसरी उदासी से लौटते समय गुरु जी किन दो स्थानों से गुज़रे?", "options": ["कुरुक्षेत्र — हरिद्वार", "ढाका — गुवाहाटी", "मुल्तान — पाकपटन", "मक्का — मदीना"], "explanation": "गुजरात के बाद वे मुल्तान और पाकपटन होते हुए तलवंडी पहुँचे।"},
+    {"stem": "‘ਪੰਜਾਬ ਕੋਸ਼’ ਮੁਤਾਬਕ ਦੂਜੀ ਉਦਾਸੀ ਤੋਂ ਵਾਪਸੀ ਵੇਲੇ ਗੁਰੂ ਜੀ ਕਿਹੜੀਆਂ ਦੋ ਥਾਵਾਂ ਵਿੱਚੋਂ ਲੰਘੇ?", "options": ["ਕੁਰੂਕਸ਼ੇਤਰ — ਹਰਿਦੁਆਰ", "ਢਾਕਾ — ਗੁਹਾਟੀ", "ਮੁਲਤਾਨ — ਪਾਕਪਟਨ", "ਮੱਕਾ — ਮਦੀਨਾ"], "explanation": "ਗੁਜਰਾਤ ਤੋਂ ਬਾਅਦ ਗੁਰੂ ਜੀ ਮੁਲਤਾਨ ਤੇ ਪਾਕਪਟਨ ਰਾਹੀਂ ਤਲਵੰਡੀ ਪਹੁੰਚੇ।"}),
+  // https://www.incredibleindia.gov.in/en/karnataka/bidar/guru-nanak-jhira
+  G("PGK-001-GAP-191","udasis","Medium",3,
+    {"stem": "Which city is home to Gurdwara Nanak Jhira Sahib, associated with Guru Nanak’s southern travels?", "options": ["Rameswaram", "Ujjain", "Dwarka", "Bidar"], "explanation": "The shrine stands in Bidar in Karnataka."},
+    {"stem": "दक्षिण यात्रा से जुड़ा गुरुद्वारा नानक झीरा साहिब किस शहर में है?", "options": ["रामेश्वरम", "उज्जैन", "द्वारका", "बीदर"], "explanation": "यह गुरुद्वारा कर्नाटक के बीदर में है।"},
+    {"stem": "ਦੱਖਣ ਦੀ ਯਾਤਰਾ ਨਾਲ ਸਬੰਧਤ ਗੁਰਦੁਆਰਾ ਨਾਨਕ ਝੀਰਾ ਸਾਹਿਬ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?", "options": ["ਰਾਮੇਸ਼ਵਰਮ", "ਉਜੈਨ", "ਦੁਆਰਕਾ", "ਬਿਦਰ"], "explanation": "ਗੁਰਦੁਆਰਾ ਨਾਨਕ ਝੀਰਾ ਸਾਹਿਬ ਕਰਨਾਟਕ ਦੇ ਬਿਦਰ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%A8%E0%A8%BE%E0%A8%A8%E0%A8%95+%E0%A8%A6%E0%A9%87%E0%A8%B5+%E0%A8%97%E0%A9%81%E0%A8%B0%E0%A9%82
+  G("PGK-001-GAP-192","udasis","Easy",2,
+    {"stem": "Which Udasi included Kashmir and Tibet according to Punjab Kosh?", "options": ["First Udasi", "Second Udasi", "Third Udasi", "Fourth Udasi"], "explanation": "The account places both regions on the third journey."},
+    {"stem": "‘पंजाब कोश’ के अनुसार गुरु नानक देव जी कश्मीर और तिब्बत किस उदासी में गए?", "options": ["पहली उदासी", "दूसरी उदासी", "तीसरी उदासी", "चौथी उदासी"], "explanation": "कश्मीर और तिब्बत तीसरी उदासी के विवरण में हैं।"},
+    {"stem": "‘ਪੰਜਾਬ ਕੋਸ਼’ ਅਨੁਸਾਰ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਕਸ਼ਮੀਰ ਤੇ ਤਿੱਬਤ ਕਿਹੜੀ ਉਦਾਸੀ ਦੌਰਾਨ ਗਏ?", "options": ["ਪਹਿਲੀ ਉਦਾਸੀ", "ਦੂਜੀ ਉਦਾਸੀ", "ਤੀਜੀ ਉਦਾਸੀ", "ਚੌਥੀ ਉਦਾਸੀ"], "explanation": "ਕਸ਼ਮੀਰ ਤੇ ਤਿੱਬਤ ਦਾ ਜ਼ਿਕਰ ਤੀਜੀ ਉਦਾਸੀ ਦੇ ਵਰਣਨ ਵਿੱਚ ਆਉਂਦਾ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%A8%E0%A8%BE%E0%A8%A8%E0%A8%95+%E0%A8%A6%E0%A9%87%E0%A8%B5+%E0%A8%97%E0%A9%81%E0%A8%B0%E0%A9%82
+  G("PGK-001-GAP-193","udasis","Hard",3,
+    {"stem": "Besides Kashmir and Tibet, which two regions does Punjab Kosh include in the third Udasi?", "options": ["Assam — Odisha", "Rajasthan — Gujarat", "Punjab — Assam", "Sikkim — Bhutan"], "explanation": "The entry also names Sikkim and Bhutan on this journey."},
+    {"stem": "‘पंजाब कोश’ के अनुसार तीसरी उदासी में कश्मीर और तिब्बत के अलावा गुरु जी किन दो क्षेत्रों में गए?", "options": ["असम — ओडिशा", "राजस्थान — गुजरात", "पंजाब — असम", "सिक्किम — भूटान"], "explanation": "इस यात्रा के विवरण में सिक्किम और भूटान भी हैं।"},
+    {"stem": "‘ਪੰਜਾਬ ਕੋਸ਼’ ਅਨੁਸਾਰ ਤੀਜੀ ਉਦਾਸੀ ਦੌਰਾਨ ਗੁਰੂ ਜੀ ਕਸ਼ਮੀਰ ਤੇ ਤਿੱਬਤ ਤੋਂ ਇਲਾਵਾ ਹੋਰ ਕਿਹੜੇ ਦੋ ਇਲਾਕਿਆਂ ਵਿੱਚ ਗਏ?", "options": ["ਆਸਾਮ — ਓਡੀਸ਼ਾ", "ਰਾਜਸਥਾਨ — ਗੁਜਰਾਤ", "ਪੰਜਾਬ — ਆਸਾਮ", "ਸਿੱਕਮ — ਭੂਟਾਨ"], "explanation": "ਤੀਜੀ ਉਦਾਸੀ ਦੇ ਵੇਰਵੇ ਵਿੱਚ ਸਿੱਕਮ ਤੇ ਭੂਟਾਨ ਵੀ ਸ਼ਾਮਲ ਹਨ।"}),
+  // https://www.incredibleindia.gov.in/en/ladakh/leh/gurudwara-pathar-sahib
+  G("PGK-001-GAP-194","udasis","Easy",0,
+    {"stem": "In which region is Gurdwara Pathar Sahib, a shrine commemorating Guru Nanak?", "options": ["Ladakh", "Himachal Pradesh", "Sikkim", "Punjab"], "explanation": "It stands on the Leh–Kargil road in Ladakh."},
+    {"stem": "गुरु नानक देव जी की स्मृति में बना गुरुद्वारा पत्थर साहिब किस क्षेत्र में है?", "options": ["लद्दाख", "हिमाचल प्रदेश", "सिक्किम", "पंजाब"], "explanation": "यह लद्दाख में लेह से कारगिल जाने वाली सड़क पर है।"},
+    {"stem": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੀ ਯਾਦ ਵਿੱਚ ਬਣਿਆ ਗੁਰਦੁਆਰਾ ਪੱਥਰ ਸਾਹਿਬ ਕਿਸ ਖੇਤਰ ਵਿੱਚ ਹੈ?", "options": ["ਲੱਦਾਖ", "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼", "ਸਿੱਕਮ", "ਪੰਜਾਬ"], "explanation": "ਇਹ ਗੁਰਦੁਆਰਾ ਲੱਦਾਖ ਵਿੱਚ ਲੇਹ ਤੋਂ ਕਾਰਗਿਲ ਜਾਣ ਵਾਲੀ ਸੜਕ ਉੱਤੇ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%A8%E0%A8%BE%E0%A8%A8%E0%A8%95+%E0%A8%A6%E0%A9%87%E0%A8%B5+%E0%A8%97%E0%A9%81%E0%A8%B0%E0%A9%82
+  G("PGK-001-GAP-195","udasis","Easy",1,
+    {"stem": "Which Udasi does Punjab Kosh associate with Mecca and Medina?", "options": ["First Udasi", "Fourth Udasi", "Second Udasi", "Third Udasi"], "explanation": "The fourth journey includes Mecca, Medina and Baghdad."},
+    {"stem": "‘पंजाब कोश’ में मक्का और मदीना की यात्रा किस उदासी में आती है?", "options": ["पहली उदासी", "चौथी उदासी", "दूसरी उदासी", "तीसरी उदासी"], "explanation": "चौथी उदासी के पड़ावों में मक्का, मदीना और बग़दाद हैं।"},
+    {"stem": "‘ਪੰਜਾਬ ਕੋਸ਼’ ਵਿੱਚ ਮੱਕੇ ਤੇ ਮਦੀਨੇ ਦੀ ਯਾਤਰਾ ਨੂੰ ਕਿਹੜੀ ਉਦਾਸੀ ਵਿੱਚ ਗਿਣਿਆ ਗਿਆ ਹੈ?", "options": ["ਪਹਿਲੀ ਉਦਾਸੀ", "ਚੌਥੀ ਉਦਾਸੀ", "ਦੂਜੀ ਉਦਾਸੀ", "ਤੀਜੀ ਉਦਾਸੀ"], "explanation": "ਚੌਥੀ ਉਦਾਸੀ ਦੇ ਪੜਾਵਾਂ ਵਿੱਚ ਮੱਕਾ, ਮਦੀਨਾ ਤੇ ਬਗ਼ਦਾਦ ਸ਼ਾਮਲ ਹਨ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%A8%E0%A8%BE%E0%A8%A8%E0%A8%95+%E0%A8%A6%E0%A9%87%E0%A8%B5+%E0%A8%97%E0%A9%81%E0%A8%B0%E0%A9%82
+  G("PGK-001-GAP-196","udasis","Hard",3,
+    {"stem": "Which pair of cities appears in the fourth Udasi in Punjab Kosh?", "options": ["Ajmer — Bikaner", "Gaya — Patna", "Somnath — Dwarka", "Herat — Kabul"], "explanation": "The entry names Herat and Kabul in Afghanistan among the stops."},
+    {"stem": "‘पंजाब कोश’ के अनुसार कौन-से दोनों शहर चौथी उदासी के पड़ाव थे?", "options": ["अजमेर — बीकानेर", "गया — पटना", "सोमनाथ — द्वारका", "हेरात — काबुल"], "explanation": "चौथी यात्रा के विवरण में अफ़ग़ानिस्तान के हेरात और काबुल आते हैं।"},
+    {"stem": "‘ਪੰਜਾਬ ਕੋਸ਼’ ਅਨੁਸਾਰ ਕਿਹੜੇ ਦੋ ਸ਼ਹਿਰ ਚੌਥੀ ਉਦਾਸੀ ਦੇ ਪੜਾਅ ਸਨ?", "options": ["ਅਜਮੇਰ — ਬੀਕਾਨੇਰ", "ਗਯਾ — ਪਟਨਾ", "ਸੋਮਨਾਥ — ਦੁਆਰਕਾ", "ਹੇਰਾਤ — ਕਾਬਲ"], "explanation": "ਕੋਸ਼ ਵਿੱਚ ਅਫ਼ਗਾਨਿਸਤਾਨ ਦੇ ਹੇਰਾਤ ਤੇ ਕਾਬਲ ਸ਼ਹਿਰਾਂ ਦਾ ਜ਼ਿਕਰ ਚੌਥੀ ਉਦਾਸੀ ਵਿੱਚ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%9C%E0%A9%80%E0%A8%B5%E0%A8%A8%2C+%E0%A8%95%E0%A8%BE%E0%A9%9B%E0%A9%80
+  G("PGK-001-GAP-197","udasis","Medium",0,
+    {"stem": "According to the sakhi, where did Qazi Jiwan meet Guru Nanak?", "options": ["Mecca", "Baghdad", "Kabul", "Herat"], "explanation": "The Mecca narrative describes Qazi Jiwan objecting to the direction of the Guru’s feet."},
+    {"stem": "साखी के अनुसार काज़ी जीवन की गुरु नानक देव जी से भेंट कहाँ हुई?", "options": ["मक्का", "बग़दाद", "काबुल", "हेरात"], "explanation": "मक्का की साखी में काज़ी जीवन ने गुरु जी के काबा की ओर पैर करने पर आपत्ति की थी।"},
+    {"stem": "ਸਾਖੀ ਅਨੁਸਾਰ ਕਾਜ਼ੀ ਜੀਵਨ ਦੀ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਨਾਲ ਮੁਲਾਕਾਤ ਕਿੱਥੇ ਹੋਈ?", "options": ["ਮੱਕਾ", "ਬਗ਼ਦਾਦ", "ਕਾਬਲ", "ਹੇਰਾਤ"], "explanation": "ਮੱਕੇ ਦੀ ਸਾਖੀ ਵਿੱਚ ਕਾਜ਼ੀ ਜੀਵਨ ਨੇ ਗੁਰੂ ਜੀ ਦੇ ਕਾਅਬੇ ਵੱਲ ਪੈਰ ਕਰਨ ’ਤੇ ਇਤਰਾਜ਼ ਕੀਤਾ ਸੀ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%AC%E0%A9%9A%E0%A8%A6%E0%A8%BE%E0%A8%A6
+  G("PGK-001-GAP-198","udasis","Medium",2,
+    {"stem": "In Bhai Gurdas’s account of the journey to Mecca, outside which city did Guru Nanak and Bhai Mardana camp?", "options": ["Medina", "Pakpattan", "Baghdad", "Ajmer"], "explanation": "Bhai Gurdas describes their stay outside Baghdad."},
+    {"stem": "भाई गुरदास जी की वार के अनुसार मक्का की यात्रा में गुरु नानक देव जी और भाई मरदाना जी किस शहर के बाहर ठहरे?", "options": ["मदीना", "पाकपटन", "बग़दाद", "अजमेर"], "explanation": "वार में बग़दाद के बाहर ठहरने का वर्णन है।"},
+    {"stem": "ਭਾਈ ਗੁਰਦਾਸ ਜੀ ਦੀ ਵਾਰ ਅਨੁਸਾਰ ਮੱਕੇ ਦੀ ਯਾਤਰਾ ਵੇਲੇ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਤੇ ਭਾਈ ਮਰਦਾਨਾ ਜੀ ਕਿਸ ਸ਼ਹਿਰ ਦੇ ਬਾਹਰ ਠਹਿਰੇ?", "options": ["ਮਦੀਨਾ", "ਪਾਕਪਟਨ", "ਬਗ਼ਦਾਦ", "ਅਜਮੇਰ"], "explanation": "ਭਾਈ ਗੁਰਦਾਸ ਜੀ ਨੇ ਬਗ਼ਦਾਦ ਪਹੁੰਚ ਕੇ ਸ਼ਹਿਰ ਤੋਂ ਬਾਹਰ ਡੇਰਾ ਲਾਉਣ ਦਾ ਜ਼ਿਕਰ ਕੀਤਾ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%A8%E0%A8%BE%E0%A8%A8%E0%A8%95+%E0%A8%A6%E0%A9%87%E0%A8%B5+%E0%A8%97%E0%A9%81%E0%A8%B0%E0%A9%82
+  G("PGK-001-GAP-199","udasis","Medium",0,
+    {"stem": "What is the present name of Saidpur in accounts of Guru Nanak’s travels?", "options": ["Eminabad", "Tulamba", "Hasan Abdal", "Pakpattan"], "explanation": "Saidpur, mentioned in accounts of Babur’s invasion, is now called Eminabad."},
+    {"stem": "गुरु नानक देव जी की यात्राओं में वर्णित सैदपुर का आज क्या नाम है?", "options": ["एमनाबाद", "तुलंभा", "हसन अब्दाल", "पाकपटन"], "explanation": "सैदपुर अब एमनाबाद कहलाता है। बाबर के आक्रमण के संदर्भ में यह नगर आता है।"},
+    {"stem": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੀਆਂ ਯਾਤਰਾਵਾਂ ਦੇ ਵਰਣਨ ਵਿੱਚ ਆਉਂਦਾ ਸੈਦਪੁਰ ਅੱਜ ਕਿਸ ਨਾਂ ਨਾਲ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ?", "options": ["ਏਮਨਾਬਾਦ", "ਤੁਲੰਭਾ", "ਹਸਨ ਅਬਦਾਲ", "ਪਾਕਪਟਨ"], "explanation": "ਸੈਦਪੁਰ ਦਾ ਅਜੋਕਾ ਨਾਂ ਏਮਨਾਬਾਦ ਹੈ। ਬਾਬਰ ਦੇ ਹਮਲੇ ਦੇ ਸਬੰਧ ਵਿੱਚ ਇਸ ਨਗਰ ਦਾ ਜ਼ਿਕਰ ਆਉਂਦਾ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%B2%E0%A8%BE%E0%A8%B2%E0%A9%8B
+  G("PGK-001-GAP-200","udasis","Easy",3,
+    {"stem": "Which town was home to Bhai Lalo?", "options": ["Lahore", "Tulamba", "Multan", "Saidpur"], "explanation": "Bhai Lalo was a carpenter from Saidpur."},
+    {"stem": "भाई लालो जी किस नगर के निवासी थे?", "options": ["लाहौर", "तुलंभा", "मुल्तान", "सैदपुर"], "explanation": "भाई लालो जी सैदपुर के निवासी थे और बढ़ई का काम करते थे।"},
+    {"stem": "ਭਾਈ ਲਾਲੋ ਜੀ ਕਿਸ ਨਗਰ ਦੇ ਵਸਨੀਕ ਸਨ?", "options": ["ਲਾਹੌਰ", "ਤੁਲੰਭਾ", "ਮੁਲਤਾਨ", "ਸੈਦਪੁਰ"], "explanation": "ਭਾਈ ਲਾਲੋ ਜੀ ਸੈਦਪੁਰ ਦੇ ਰਹਿਣ ਵਾਲੇ ਸਨ ਤੇ ਤਰਖਾਣ ਦਾ ਕੰਮ ਕਰਦੇ ਸਨ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A9%B1%E0%A8%9C%E0%A8%A3+%E0%A8%A0%E0%A9%B1%E0%A8%97
+  G("PGK-001-GAP-201","udasis","Medium",1,
+    {"stem": "Whom do the Janamsakhis associate with Guru Nanak’s visit to Tulamba?", "options": ["Wali Qandhari", "Sajjan Thagg", "Malik Bhago", "Qazi Jiwan"], "explanation": "The story describes how Sajjan’s life changed after hearing Guru Nanak."},
+    {"stem": "जन्मसाखियों के अनुसार तुलंभा में गुरु नानक देव जी किससे मिले?", "options": ["वली कंधारी", "सज्जन ठग", "मलिक भागो", "काज़ी जीवन"], "explanation": "तुलंभा की साखी में सज्जन ठग के जीवन में गुरु जी की शिक्षा से आए बदलाव का वर्णन है।"},
+    {"stem": "ਜਨਮਸਾਖੀਆਂ ਅਨੁਸਾਰ ਤੁਲੰਭੇ ਦੀ ਫੇਰੀ ਵੇਲੇ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਕਿਸ ਨੂੰ ਮਿਲੇ?", "options": ["ਵਲੀ ਕੰਧਾਰੀ", "ਸੱਜਣ ਠੱਗ", "ਮਲਿਕ ਭਾਗੋ", "ਕਾਜ਼ੀ ਜੀਵਨ"], "explanation": "ਤੁਲੰਭੇ ਨਾਲ ਸੱਜਣ ਠੱਗ ਦੀ ਸਾਖੀ ਜੁੜੀ ਹੈ। ਗੁਰੂ ਜੀ ਦੇ ਉਪਦੇਸ਼ ਨਾਲ ਉਸ ਦਾ ਜੀਵਨ ਬਦਲ ਗਿਆ।"}),
+  // https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%B5%E0%A8%B2%E0%A9%80+%E0%A8%95%E0%A9%B0%E0%A8%A7%E0%A8%BE%E0%A8%B0%E0%A9%80
+  G("PGK-001-GAP-202","udasis","Medium",2,
+    {"stem": "In the Hasan Abdal narrative, which faqir did Bhai Mardana approach for water?", "options": ["Qazi Jiwan", "Sajjan Thagg", "Wali Qandhari", "Malik Bhago"], "explanation": "The account names Wali Qandhari, who lived on a nearby hill."},
+    {"stem": "हसन अब्दाल की साखी में भाई मरदाना जी किस फ़कीर के पास पानी लेने गए थे?", "options": ["काज़ी जीवन", "सज्जन ठग", "वली कंधारी", "मलिक भागो"], "explanation": "साखी में पास की पहाड़ी पर रहने वाले फ़कीर का नाम वली कंधारी है।"},
+    {"stem": "ਹਸਨ ਅਬਦਾਲ ਦੀ ਸਾਖੀ ਵਿੱਚ ਭਾਈ ਮਰਦਾਨਾ ਜੀ ਕਿਸ ਫ਼ਕੀਰ ਕੋਲ ਪਾਣੀ ਲੈਣ ਗਏ ਸਨ?", "options": ["ਕਾਜ਼ੀ ਜੀਵਨ", "ਸੱਜਣ ਠੱਗ", "ਵਲੀ ਕੰਧਾਰੀ", "ਮਲਿਕ ਭਾਗੋ"], "explanation": "ਸਾਖੀ ਵਿੱਚ ਹਸਨ ਅਬਦਾਲ ਨੇੜੇ ਪਹਾੜੀ ਉੱਤੇ ਰਹਿਣ ਵਾਲੇ ਫ਼ਕੀਰ ਦਾ ਨਾਂ ਵਲੀ ਕੰਧਾਰੀ ਹੈ।"}),
+  // https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A9%B0%E0%A8%9C%E0%A8%BE+%E0%A8%B8%E0%A8%BE%E0%A8%B9%E0%A8%BF%E0%A8%AC
+  G("PGK-001-GAP-203","udasis","Easy",1,
+    {"stem": "Which town in Pakistan is home to Gurdwara Panja Sahib?", "options": ["Multan", "Hasan Abdal", "Pakpattan", "Lahore"], "explanation": "The shrine commemorating Guru Nanak stands in Hasan Abdal in Punjab, Pakistan."},
+    {"stem": "गुरु नानक देव जी से जुड़ा गुरुद्वारा पंजा साहिब पाकिस्तान के किस कस्बे में है?", "options": ["मुल्तान", "हसन अब्दाल", "पाकपटन", "लाहौर"], "explanation": "यह गुरुद्वारा पाकिस्तान के पंजाब प्रांत के हसन अब्दाल में है।"},
+    {"stem": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਨਾਲ ਸਬੰਧਤ ਗੁਰਦੁਆਰਾ ਪੰਜਾ ਸਾਹਿਬ ਪਾਕਿਸਤਾਨ ਦੇ ਕਿਸ ਕਸਬੇ ਵਿੱਚ ਹੈ?", "options": ["ਮੁਲਤਾਨ", "ਹਸਨ ਅਬਦਾਲ", "ਪਾਕਪਟਨ", "ਲਾਹੌਰ"], "explanation": "ਇਹ ਗੁਰਦੁਆਰਾ ਪਾਕਿਸਤਾਨੀ ਪੰਜਾਬ ਦੇ ਹਸਨ ਅਬਦਾਲ ਵਿੱਚ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%A8%E0%A8%BE%E0%A8%A8%E0%A8%95-%E0%A8%AE%E0%A8%A4%E0%A8%BE
+  G("PGK-001-GAP-204","udasis","Medium",0,
+    {"stem": "What is the former centre of the yogis at Gorakhmatta now called?", "options": ["Nanakmatta", "Achal Batala", "Kartarpur", "Sultanpur Lodhi"], "explanation": "Janamsakhi tradition associates the change of name to Nanakmatta with Guru Nanak’s visit."},
+    {"stem": "गोरखमता नामक पुराना योगी केंद्र आज किस नाम से जाना जाता है?", "options": ["नानकमत्ता", "अचल बटाला", "करतारपुर", "सुल्तानपुर लोधी"], "explanation": "जन्मसाखी परंपरा में गुरु जी की यात्रा के बाद गोरखमता का नाम नानकमत्ता पड़ने का उल्लेख है।"},
+    {"stem": "ਜੋਗੀਆਂ ਦਾ ਪੁਰਾਣਾ ਕੇਂਦਰ ਗੋਰਖਮਤਾ ਅੱਜ ਕਿਸ ਨਾਂ ਨਾਲ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ?", "options": ["ਨਾਨਕਮਤਾ", "ਅਚਲ ਬਟਾਲਾ", "ਕਰਤਾਰਪੁਰ", "ਸੁਲਤਾਨਪੁਰ ਲੋਧੀ"], "explanation": "ਜਨਮਸਾਖੀ ਪਰੰਪਰਾ ਵਿੱਚ ਗੁਰੂ ਜੀ ਦੀ ਫੇਰੀ ਮਗਰੋਂ ਗੋਰਖਮਤਾ ਦਾ ਨਾਂ ਨਾਨਕਮਤਾ ਪੈਣ ਦਾ ਜ਼ਿਕਰ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%9A%E0%A8%B2-%E0%A8%B5%E0%A8%9F%E0%A8%BE%E0%A8%B2%E0%A8%BE
+  G("PGK-001-GAP-205","udasis","Medium",3,
+    {"stem": "According to Bhai Gurdas’s first Var, where did Guru Nanak converse with the Siddhas at a Shivratri fair?", "options": ["Pakpattan", "Talwandi", "Saidpur", "Achal Batala"], "explanation": "The first Var describes this gathering at Achal Batala."},
+    {"stem": "भाई गुरदास जी की पहली वार के अनुसार शिवरात्रि मेले में गुरु नानक देव जी ने सिद्धों से कहाँ संवाद किया?", "options": ["पाकपटन", "तलवंडी", "सैदपुर", "अचल बटाला"], "explanation": "पहली वार में अचल बटाला के मेले में सिद्धों से संवाद का उल्लेख है।"},
+    {"stem": "ਭਾਈ ਗੁਰਦਾਸ ਜੀ ਦੀ ਪਹਿਲੀ ਵਾਰ ਅਨੁਸਾਰ ਸ਼ਿਵਰਾਤਰੀ ਦੇ ਮੇਲੇ ਵੇਲੇ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਨੇ ਸਿੱਧਾਂ ਨਾਲ ਗੋਸ਼ਟੀ ਕਿੱਥੇ ਕੀਤੀ?", "options": ["ਪਾਕਪਟਨ", "ਤਲਵੰਡੀ", "ਸੈਦਪੁਰ", "ਅਚਲ ਬਟਾਲਾ"], "explanation": "ਪਹਿਲੀ ਵਾਰ ਵਿੱਚ ਅਚਲ ਬਟਾਲੇ ਦੇ ਮੇਲੇ ਵੇਲੇ ਸਿੱਧਾਂ ਨਾਲ ਹੋਈ ਗੋਸ਼ਟੀ ਦਾ ਵਰਣਨ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%A8%E0%A8%BE%E0%A8%A8%E0%A8%95+%E0%A8%A6%E0%A9%87%E0%A8%B5+%E0%A8%97%E0%A9%81%E0%A8%B0%E0%A9%82
+  G("PGK-001-GAP-206","udasis","Hard",1,
+    {"stem": "Which ragas does Punjab Kosh mention in connection with Guru Nanak’s hymns about the attack on Saidpur?", "options": ["Gauri — Suhi", "Asa — Tilang", "Majh — Malar", "Ramkali — Dhanasari"], "explanation": "The entry names Asa and Tilang when describing the suffering at Saidpur."},
+    {"stem": "‘पंजाब कोश’ में सैदपुर पर बाबर के आक्रमण के संदर्भ में गुरु नानक देव जी की बाणी के किन दो रागों का उल्लेख है?", "options": ["गौड़ी — सूही", "आसा — तिलंग", "माझ — मलार", "रामकली — धनासरी"], "explanation": "इस प्रसंग में राग आसा और राग तिलंग का उल्लेख है।"},
+    {"stem": "‘ਪੰਜਾਬ ਕੋਸ਼’ ਵਿੱਚ ਸੈਦਪੁਰ ਉੱਤੇ ਬਾਬਰ ਦੇ ਹਮਲੇ ਦੇ ਪ੍ਰਸੰਗ ਵਿੱਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੀ ਬਾਣੀ ਦੇ ਕਿਹੜੇ ਦੋ ਰਾਗਾਂ ਦਾ ਜ਼ਿਕਰ ਹੈ?", "options": ["ਗਉੜੀ — ਸੂਹੀ", "ਆਸਾ — ਤਿਲੰਗ", "ਮਾਝ — ਮਲਾਰ", "ਰਾਮਕਲੀ — ਧਨਾਸਰੀ"], "explanation": "ਇਸ ਪ੍ਰਸੰਗ ਵਿੱਚ ਰਾਗ ਆਸਾ ਤੇ ਰਾਗ ਤਿਲੰਗ ਦਾ ਜ਼ਿਕਰ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%A8%E0%A8%BE%E0%A8%A8%E0%A8%95+%E0%A8%A6%E0%A9%87%E0%A8%B5+%E0%A8%97%E0%A9%81%E0%A8%B0%E0%A9%82
+  G("PGK-001-GAP-207","udasis","Easy",3,
+    {"stem": "On which river stood the Kartarpur where Guru Nanak settled after his travels?", "options": ["Beas", "Sutlej", "Chenab", "Ravi"], "explanation": "Guru Nanak settled at Kartarpur on the banks of the Ravi."},
+    {"stem": "उदासियों के बाद गुरु नानक देव जी जिस करतारपुर में बसे, वह किस नदी के किनारे था?", "options": ["ब्यास", "सतलुज", "चनाब", "रावी"], "explanation": "गुरु जी यात्राओं के बाद रावी के तट पर बसे करतारपुर में रहे।"},
+    {"stem": "ਉਦਾਸੀਆਂ ਮਗਰੋਂ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਜਿਸ ਕਰਤਾਰਪੁਰ ਵਿੱਚ ਵਸੇ, ਉਹ ਕਿਸ ਦਰਿਆ ਦੇ ਕੰਢੇ ਸੀ?", "options": ["ਬਿਆਸ", "ਸਤਲੁਜ", "ਚਨਾਬ", "ਰਾਵੀ"], "explanation": "ਗੁਰੂ ਜੀ ਨੇ ਯਾਤਰਾਵਾਂ ਮਗਰੋਂ ਰਾਵੀ ਦੇ ਕੰਢੇ ਵਸਾਏ ਕਰਤਾਰਪੁਰ ਵਿੱਚ ਨਿਵਾਸ ਕੀਤਾ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%9C%E0%A8%AA%E0%A9%81+%E0%A8%9C%E0%A9%80
+  G("PGK-001-GAP-208","gurbani","Easy",1,
+    {"stem": "How many pauris lie between the opening and closing saloks of Japji Sahib?", "options": ["24", "38", "40", "32"], "explanation": "Japji Sahib has 38 pauris framed by a salok at each end."},
+    {"stem": "जपुजी साहिब में आरंभ और अंत के सलोकों के बीच कितनी पौड़ियाँ हैं?", "options": ["24", "38", "40", "32"], "explanation": "जपुजी साहिब की 38 पौड़ियों के पहले और बाद में एक-एक सलोक है।"},
+    {"stem": "ਜਪੁਜੀ ਸਾਹਿਬ ਵਿੱਚ ਆਰੰਭ ਤੇ ਅੰਤ ਦੇ ਸਲੋਕਾਂ ਵਿਚਕਾਰ ਕਿੰਨੀਆਂ ਪਉੜੀਆਂ ਹਨ?", "options": ["24", "38", "40", "32"], "explanation": "ਜਪੁਜੀ ਸਾਹਿਬ ਵਿੱਚ 38 ਪਉੜੀਆਂ ਹਨ। ਇਨ੍ਹਾਂ ਤੋਂ ਪਹਿਲਾਂ ਤੇ ਪਿੱਛੋਂ ਇੱਕ-ਇੱਕ ਸਲੋਕ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A9%B0%E0%A8%9A+%E0%A8%96%E0%A9%B0%E0%A8%A1
+  G("PGK-001-GAP-209","gurbani","Medium",1,
+    {"stem": "Which of the five khands in Japji Sahib immediately follows Gian Khand?", "options": ["Dharam Khand", "Saram Khand", "Karam Khand", "Sach Khand"], "explanation": "The order is Dharam Khand, Gian Khand, Saram Khand, Karam Khand and Sach Khand."},
+    {"stem": "जपुजी साहिब के पाँच खंडों में ज्ञान खंड के ठीक बाद कौन-सा खंड आता है?", "options": ["धरम खंड", "सरम खंड", "करम खंड", "सच खंड"], "explanation": "क्रम है धरम खंड, ज्ञान खंड, सरम खंड, करम खंड और सच खंड।"},
+    {"stem": "ਜਪੁਜੀ ਸਾਹਿਬ ਦੇ ਪੰਜ ਖੰਡਾਂ ਵਿੱਚ ਗਿਆਨ ਖੰਡ ਤੋਂ ਤੁਰੰਤ ਬਾਅਦ ਕਿਹੜਾ ਖੰਡ ਆਉਂਦਾ ਹੈ?", "options": ["ਧਰਮ ਖੰਡ", "ਸਰਮ ਖੰਡ", "ਕਰਮ ਖੰਡ", "ਸਚ ਖੰਡ"], "explanation": "ਪੰਜ ਖੰਡਾਂ ਦਾ ਕ੍ਰਮ ਧਰਮ ਖੰਡ, ਗਿਆਨ ਖੰਡ, ਸਰਮ ਖੰਡ, ਕਰਮ ਖੰਡ ਤੇ ਸਚ ਖੰਡ ਹੈ।"}),
+  // https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A9%81%E0%A8%96%E0%A8%AE%E0%A8%A8%E0%A9%80
+  G("PGK-001-GAP-210","gurbani","Medium",2,
+    {"stem": "Which pair identifies the composer and raga of Sukhmani Sahib?", "options": ["Guru Nanak — Gauri", "Guru Arjan — Suhi", "Guru Arjan — Gauri", "Guru Ram Das — Majh"], "explanation": "Guru Arjan composed Sukhmani Sahib in Raga Gauri."},
+    {"stem": "सुखमनी साहिब के रचयिता और राग का सही मेल कौन-सा है?", "options": ["गुरु नानक देव जी — गौड़ी", "गुरु अर्जन देव जी — सूही", "गुरु अर्जन देव जी — गौड़ी", "गुरु राम दास जी — माझ"], "explanation": "गुरु अर्जन देव जी की रचना सुखमनी साहिब राग गौड़ी में दर्ज है।"},
+    {"stem": "ਸੁਖਮਨੀ ਸਾਹਿਬ ਦੇ ਰਚਨਹਾਰ ਤੇ ਰਾਗ ਦਾ ਸਹੀ ਜੋੜਾ ਕਿਹੜਾ ਹੈ?", "options": ["ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ — ਗਉੜੀ", "ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ — ਸੂਹੀ", "ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ — ਗਉੜੀ", "ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ — ਮਾਝ"], "explanation": "ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੀ ਰਚਨਾ ਸੁਖਮਨੀ ਸਾਹਿਬ ਰਾਗ ਗਉੜੀ ਵਿੱਚ ਦਰਜ ਹੈ।"}),
+  // https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A9%81%E0%A8%96%E0%A8%AE%E0%A8%A8%E0%A9%80
+  G("PGK-001-GAP-211","gurbani","Medium",1,
+    {"stem": "How many ashtapadis are there in Sukhmani Sahib?", "options": ["16", "24", "32", "40"], "explanation": "It contains 24 ashtapadis, each with eight padas."},
+    {"stem": "सुखमनी साहिब में कितनी अष्टपदियाँ हैं?", "options": ["16", "24", "32", "40"], "explanation": "इस बाणी में 24 अष्टपदियाँ हैं। हर अष्टपदी में आठ पद हैं।"},
+    {"stem": "ਸੁਖਮਨੀ ਸਾਹਿਬ ਵਿੱਚ ਕਿੰਨੀਆਂ ਅਸਟਪਦੀਆਂ ਹਨ?", "options": ["16", "24", "32", "40"], "explanation": "ਸੁਖਮਨੀ ਸਾਹਿਬ ਦੀਆਂ 24 ਅਸਟਪਦੀਆਂ ਹਨ। ਹਰ ਅਸਟਪਦੀ ਵਿੱਚ ਅੱਠ ਪਦੇ ਹਨ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%A8%E0%A9%B0%E0%A8%A6+%E0%A8%B8%E0%A8%BE%E0%A8%B9%E0%A8%BF%E0%A8%AC
+  G("PGK-001-GAP-212","gurbani","Medium",3,
+    {"stem": "Which pair gives the composer and raga of Anand Sahib?", "options": ["Guru Ram Das — Ramkali", "Guru Amar Das — Asa", "Guru Arjan — Gauri", "Guru Amar Das — Ramkali"], "explanation": "Guru Amar Das composed Anand Sahib in Raga Ramkali."},
+    {"stem": "आनंद साहिब के रचयिता और राग का सही मेल कौन-सा है?", "options": ["गुरु राम दास जी — रामकली", "गुरु अमर दास जी — आसा", "गुरु अर्जन देव जी — गौड़ी", "गुरु अमर दास जी — रामकली"], "explanation": "गुरु अमर दास जी की बाणी ‘अनंदु’ राग रामकली में दर्ज है।"},
+    {"stem": "ਅਨੰਦ ਸਾਹਿਬ ਦੇ ਰਚਨਹਾਰ ਤੇ ਰਾਗ ਦਾ ਸਹੀ ਮੇਲ ਕਿਹੜਾ ਹੈ?", "options": ["ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ — ਰਾਮਕਲੀ", "ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ — ਆਸਾ", "ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ — ਗਉੜੀ", "ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ — ਰਾਮਕਲੀ"], "explanation": "ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਦੀ ਬਾਣੀ ‘ਅਨੰਦੁ’ ਰਾਗ ਰਾਮਕਲੀ ਵਿੱਚ ਦਰਜ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%A8%E0%A9%B0%E0%A8%A6+%E0%A8%B8%E0%A8%BE%E0%A8%B9%E0%A8%BF%E0%A8%AC
+  G("PGK-001-GAP-213","gurbani","Easy",0,
+    {"stem": "How many pauris are in the complete Anand Sahib?", "options": ["40", "38", "24", "52"], "explanation": "The full composition has 40 pauris. The shorter reading includes the first five and the last."},
+    {"stem": "आनंद साहिब के संपूर्ण पाठ में कितनी पौड़ियाँ हैं?", "options": ["40", "38", "24", "52"], "explanation": "पूर्ण पाठ में 40 पौड़ियाँ हैं। संक्षिप्त पाठ में पहली पाँच और अंतिम पौड़ी पढ़ी जाती हैं।"},
+    {"stem": "ਅਨੰਦ ਸਾਹਿਬ ਦੇ ਸੰਪੂਰਨ ਪਾਠ ਵਿੱਚ ਕਿੰਨੀਆਂ ਪਉੜੀਆਂ ਹਨ?", "options": ["40", "38", "24", "52"], "explanation": "ਅਨੰਦ ਸਾਹਿਬ ਦੀਆਂ ਕੁੱਲ 40 ਪਉੜੀਆਂ ਹਨ। ਸੰਖੇਪ ਪਾਠ ਵਿੱਚ ਪਹਿਲੀਆਂ ਪੰਜ ਤੇ ਅੰਤਲੀ ਪਉੜੀ ਪੜ੍ਹੀ ਜਾਂਦੀ ਹੈ।"}),
+  // https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%86%E0%A8%B8%E0%A8%BE+%E0%A8%A6%E0%A9%80+%E0%A8%B5%E0%A8%BE%E0%A8%B0
+  G("PGK-001-GAP-214","gurbani","Medium",2,
+    {"stem": "Who composed the pauris of Asa di Var?", "options": ["Guru Arjan", "Guru Ram Das", "Guru Nanak", "Guru Amar Das"], "explanation": "Guru Nanak composed the 24 pauris of Asa di Var."},
+    {"stem": "आसा दी वार की पौड़ियाँ किस गुरु ने रचीं?", "options": ["गुरु अर्जन देव जी", "गुरु राम दास जी", "गुरु नानक देव जी", "गुरु अमर दास जी"], "explanation": "आसा दी वार की 24 पौड़ियाँ गुरु नानक देव जी की रचना हैं।"},
+    {"stem": "ਆਸਾ ਦੀ ਵਾਰ ਦੀਆਂ ਪਉੜੀਆਂ ਕਿਸ ਗੁਰੂ ਸਾਹਿਬ ਨੇ ਰਚੀਆਂ?", "options": ["ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ", "ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ", "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ", "ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ"], "explanation": "ਆਸਾ ਦੀ ਵਾਰ ਦੀਆਂ 24 ਪਉੜੀਆਂ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੀ ਰਚਨਾ ਹਨ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%AC%E0%A8%BE%E0%A8%B0%E0%A8%B9%E0%A8%AE%E0%A8%BE%E0%A8%B9%E0%A8%BE+%E0%A8%A4%E0%A9%81%E0%A8%96%E0%A8%BE%E0%A8%B0%E0%A9%80+%3A+%E0%A8%AE%E0%A8%A8%E0%A9%8B%E0%A8%B5%E0%A8%BF%E0%A8%97%E0%A8%BF%E0%A8%86%E0%A8%A8%E0%A8%95+%E0%A8%85%E0%A8%A7%E0%A8%BF%E0%A8%90%E0%A8%A8
+  G("PGK-001-GAP-215","gurbani","Hard",2,
+    {"stem": "In which ragas are the Barah Maha compositions of Guru Nanak and Guru Arjan respectively?", "options": ["Majh — Tukhari", "Asa — Gauri", "Tukhari — Majh", "Gauri — Asa"], "explanation": "Guru Nanak’s Barah Maha is in Tukhari and Guru Arjan’s in Majh."},
+    {"stem": "गुरु नानक देव जी और गुरु अर्जन देव जी के बारहमाहे क्रमशः किन रागों में हैं?", "options": ["माझ — तुखारी", "आसा — गौड़ी", "तुखारी — माझ", "गौड़ी — आसा"], "explanation": "गुरु नानक देव जी का बारहमाहा राग तुखारी में और गुरु अर्जन देव जी का राग माझ में है।"},
+    {"stem": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਤੇ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੇ ਬਾਰਹਮਾਹੇ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਰਾਗਾਂ ਵਿੱਚ ਹਨ?", "options": ["ਮਾਝ — ਤੁਖਾਰੀ", "ਆਸਾ — ਗਉੜੀ", "ਤੁਖਾਰੀ — ਮਾਝ", "ਗਉੜੀ — ਆਸਾ"], "explanation": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦਾ ਬਾਰਹਮਾਹਾ ਰਾਗ ਤੁਖਾਰੀ ਵਿੱਚ ਤੇ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦਾ ਰਾਗ ਮਾਝ ਵਿੱਚ ਹੈ।"}),
+  // https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%AC%E0%A8%BE%E0%A8%B5%E0%A8%A8+%E0%A8%85%E0%A9%B1%E0%A8%96%E0%A8%B0%E0%A9%80
+  G("PGK-001-GAP-216","gurbani","Hard",2,
+    {"stem": "Besides Guru Arjan, which Bhagat has a Bavan Akhri composition in Raga Gauri?", "options": ["Bhagat Ravidas", "Bhagat Namdev", "Bhagat Kabir", "Baba Farid"], "explanation": "The Bavan Akhri compositions of Bhagat Kabir and Guru Arjan both appear in Gauri."},
+    {"stem": "राग गौड़ी में गुरु अर्जन देव जी के अलावा किस भगत की ‘बावन अखरी’ दर्ज है?", "options": ["भगत रविदास जी", "भगत नामदेव जी", "भगत कबीर जी", "बाबा फ़रीद जी"], "explanation": "भगत कबीर जी और गुरु अर्जन देव जी की बावन अखरी रचनाएँ राग गौड़ी में हैं।"},
+    {"stem": "ਰਾਗ ਗਉੜੀ ਵਿੱਚ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਤੋਂ ਇਲਾਵਾ ਕਿਸ ਭਗਤ ਦੀ ‘ਬਾਵਨ ਅਖਰੀ’ ਵੀ ਦਰਜ ਹੈ?", "options": ["ਭਗਤ ਰਵਿਦਾਸ ਜੀ", "ਭਗਤ ਨਾਮਦੇਵ ਜੀ", "ਭਗਤ ਕਬੀਰ ਜੀ", "ਬਾਬਾ ਫ਼ਰੀਦ ਜੀ"], "explanation": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਵਿੱਚ ਭਗਤ ਕਬੀਰ ਜੀ ਤੇ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੀਆਂ ਬਾਵਨ ਅਖਰੀ ਰਚਨਾਵਾਂ ਰਾਗ ਗਉੜੀ ਵਿੱਚ ਹਨ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A8%B2%E0%A9%8B%E0%A8%95+%E0%A8%AE%E0%A8%B9%E0%A8%B2%E0%A8%BE+%E0%A9%AF
+  G("PGK-001-GAP-217","gurbani","Hard",3,
+    {"stem": "How many saloks appear under the heading Salok Mahalla Nauvan in Sri Guru Granth Sahib?", "options": ["52", "55", "59", "57"], "explanation": "This heading contains 57 saloks by Guru Tegh Bahadur."},
+    {"stem": "श्री गुरु ग्रंथ साहिब जी में ‘सलोक महला ९’ शीर्षक के अंतर्गत कितने सलोक हैं?", "options": ["52", "55", "59", "57"], "explanation": "इस शीर्षक के अंतर्गत गुरु तेग बहादुर जी के 57 सलोक हैं।"},
+    {"stem": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਵਿੱਚ ‘ਸਲੋਕ ਮਹਲਾ ੯’ ਸਿਰਲੇਖ ਹੇਠ ਕਿੰਨੇ ਸਲੋਕ ਹਨ?", "options": ["52", "55", "59", "57"], "explanation": "ਇਸ ਸਿਰਲੇਖ ਹੇਠ ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਦੇ 57 ਸਲੋਕ ਹਨ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%AC%E0%A8%BE%E0%A8%A3%E0%A9%80+%E0%A8%A6%E0%A8%BE+%E0%A8%B8%E0%A9%B0%E0%A8%AA%E0%A8%BE%E0%A8%A6%E0%A8%95%E0%A9%80+%E0%A8%B5%E0%A8%BF%E0%A8%A7%E0%A8%BE%E0%A8%A8
+  G("PGK-001-GAP-218","gurbani","Medium",0,
+    {"stem": "How many principal ragas are used to organise the raga sections of Sri Guru Granth Sahib?", "options": ["31", "30", "32", "36"], "explanation": "The hymns in these sections are arranged under 31 principal ragas."},
+    {"stem": "श्री गुरु ग्रंथ साहिब जी की बाणी के संगीतात्मक वर्गीकरण में कितने मुख्य राग हैं?", "options": ["31", "30", "32", "36"], "explanation": "रागों के अनुसार व्यवस्थित बाणी को 31 मुख्य रागों में बाँटा गया है।"},
+    {"stem": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਦੀ ਬਾਣੀ ਦੇ ਸੰਗੀਤਕ ਵਰਗੀਕਰਨ ਵਿੱਚ ਕਿੰਨੇ ਮੁੱਖ ਰਾਗ ਹਨ?", "options": ["31", "30", "32", "36"], "explanation": "ਰਾਗਾਂ ਅਨੁਸਾਰ ਦਰਜ ਬਾਣੀ ਨੂੰ 31 ਮੁੱਖ ਰਾਗਾਂ ਵਿੱਚ ਵੰਡਿਆ ਗਿਆ ਹੈ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%9F%E0%A8%BF%E0%A8%95%E0%A9%87+%E0%A8%A6%E0%A9%80+%E0%A8%B5%E0%A8%BE%E0%A8%B0
+  G("PGK-001-GAP-219","gurbani","Hard",3,
+    {"stem": "Which pair composed the Var known as Tikke di Var in Raga Ramkali?", "options": ["Bhai Gurdas — Baba Buddha", "Bhai Mardana — Bhai Lalo", "Satta — Bhai Gurdas", "Satta — Rai Balwand"], "explanation": "Satta and Rai Balwand composed this Var describing succession to the Guruship."},
+    {"stem": "राग रामकली में दर्ज ‘टिक्के दी वार’ के रचयिताओं का सही जोड़ा कौन-सा है?", "options": ["भाई गुरदास जी — बाबा बुड्ढा जी", "भाई मरदाना जी — भाई लालो जी", "सत्ता — भाई गुरदास जी", "सत्ता — राय बलवंड"], "explanation": "सत्ता और राय बलवंड की इस वार में गुरगद्दी सौंपने का वर्णन है।"},
+    {"stem": "ਰਾਗ ਰਾਮਕਲੀ ਵਿੱਚ ਦਰਜ ‘ਟਿੱਕੇ ਦੀ ਵਾਰ’ ਦੇ ਰਚਨਹਾਰਾਂ ਦਾ ਸਹੀ ਜੋੜਾ ਕਿਹੜਾ ਹੈ?", "options": ["ਭਾਈ ਗੁਰਦਾਸ ਜੀ — ਬਾਬਾ ਬੁੱਢਾ ਜੀ", "ਭਾਈ ਮਰਦਾਨਾ ਜੀ — ਭਾਈ ਲਾਲੋ ਜੀ", "ਸੱਤਾ — ਭਾਈ ਗੁਰਦਾਸ ਜੀ", "ਸੱਤਾ — ਰਾਇ ਬਲਵੰਡ"], "explanation": "ਇਹ ਵਾਰ ਰਬਾਬੀ ਸੱਤਾ ਤੇ ਰਾਇ ਬਲਵੰਡ ਦੀ ਰਚਨਾ ਹੈ। ਇਸ ਵਿੱਚ ਗੁਰਗੱਦੀ ਦੇਣ ਦਾ ਵਰਣਨ ਹੈ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-angad-sahib/
+  G("PGK-001-GAP-220","sikhInstitutions","Easy",3,
+    {"stem": "Which Sikh Guru introduced mall akharas for the physical training of young people?", "options": ["Guru Nanak", "Guru Amar Das", "Guru Ram Das", "Guru Angad"], "explanation": "Guru Angad encouraged exercise and wrestling through these training grounds."},
+    {"stem": "युवाओं के शारीरिक प्रशिक्षण के लिए मल्ल अखाड़ों की परंपरा किस सिख गुरु ने शुरू की?", "options": ["गुरु नानक देव जी", "गुरु अमर दास जी", "गुरु राम दास जी", "गुरु अंगद देव जी"], "explanation": "गुरु अंगद देव जी ने अखाड़ों में व्यायाम और कुश्ती को बढ़ावा दिया।"},
+    {"stem": "ਨੌਜਵਾਨਾਂ ਦੀ ਸਰੀਰਕ ਸਿਖਲਾਈ ਲਈ ਮੱਲ ਅਖਾੜਿਆਂ ਦੀ ਰੀਤ ਕਿਸ ਸਿੱਖ ਗੁਰੂ ਨੇ ਚਲਾਈ?", "options": ["ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ", "ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ", "ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ", "ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ"], "explanation": "ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਨੇ ਮੱਲ ਅਖਾੜਿਆਂ ਰਾਹੀਂ ਨੌਜਵਾਨਾਂ ਨੂੰ ਕਸਰਤ ਤੇ ਕੁਸ਼ਤੀ ਲਈ ਉਤਸ਼ਾਹਿਤ ਕੀਤਾ।"}),
+  // https://punjabipedia.org/topic.aspx?txt=%E0%A8%AD%E0%A8%97%E0%A8%A4-%E0%A8%AC%E0%A8%BE%E0%A8%A3%E0%A9%80+%E0%A8%B5%E0%A8%BF%E0%A8%9A+%E0%A8%A8%E0%A8%BE%E0%A8%AE-%E0%A8%9A%E0%A8%BF%E0%A9%B0%E0%A8%A4%E0%A8%A8
+  G("PGK-001-GAP-221","sikhInstitutions","Medium",0,
+    {"stem": "Whose service in the langar is praised in the Var of Satta and Balwand?", "options": ["Mata Khivi", "Mata Sulakhni", "Bibi Bhani", "Mata Gujri"], "explanation": "The Var honours Mata Khivi, the wife of Guru Angad, for her service in the community kitchen."},
+    {"stem": "सत्ता और बलवंड की वार में लंगर की सेवा के लिए किसका विशेष उल्लेख है?", "options": ["माता खीवी जी", "माता सुलखनी जी", "बीबी भानी जी", "माता गुजरी जी"], "explanation": "इस वार में गुरु अंगद देव जी की पत्नी माता खीवी जी की लंगर सेवा की प्रशंसा की गई है।"},
+    {"stem": "ਸੱਤਾ ਤੇ ਬਲਵੰਡ ਦੀ ਵਾਰ ਵਿੱਚ ਲੰਗਰ ਦੀ ਸੇਵਾ ਲਈ ਕਿਸ ਦਾ ਵਿਸ਼ੇਸ਼ ਜ਼ਿਕਰ ਹੈ?", "options": ["ਮਾਤਾ ਖੀਵੀ ਜੀ", "ਮਾਤਾ ਸੁਲੱਖਣੀ ਜੀ", "ਬੀਬੀ ਭਾਨੀ ਜੀ", "ਮਾਤਾ ਗੁਜਰੀ ਜੀ"], "explanation": "ਇਸ ਵਾਰ ਵਿੱਚ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਦੀ ਸੁਪਤਨੀ ਮਾਤਾ ਖੀਵੀ ਜੀ ਵੱਲੋਂ ਕੀਤੀ ਲੰਗਰ ਦੀ ਸੇਵਾ ਦੀ ਵਡਿਆਈ ਕੀਤੀ ਗਈ ਹੈ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-amardas-sahib/
+  G("PGK-001-GAP-222","sikhInstitutions","Medium",1,
+    {"stem": "How many manjis did Guru Amar Das establish to spread the Sikh teachings?", "options": ["12", "22", "18", "24"], "explanation": "He organised 22 centres and placed each under the care of a Sikh preacher."},
+    {"stem": "गुरु अमर दास जी ने सिख धर्म के प्रचार के लिए कितनी मंजियाँ स्थापित कीं?", "options": ["12", "22", "18", "24"], "explanation": "उन्होंने 22 केंद्र बनाए। हर मंजी का दायित्व एक प्रचारक को दिया गया।"},
+    {"stem": "ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਨੇ ਸਿੱਖੀ ਦੇ ਪ੍ਰਚਾਰ ਲਈ ਕਿੰਨੀਆਂ ਮੰਜੀਆਂ ਕਾਇਮ ਕੀਤੀਆਂ?", "options": ["12", "22", "18", "24"], "explanation": "ਗੁਰੂ ਜੀ ਨੇ ਪ੍ਰਚਾਰ ਲਈ 22 ਕੇਂਦਰ ਬਣਾਏ। ਹਰ ਮੰਜੀ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਇੱਕ ਪ੍ਰਚਾਰਕ ਨੂੰ ਸੌਂਪੀ ਗਈ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-amardas-sahib/
+  G("PGK-001-GAP-223","sikhInstitutions","Easy",2,
+    {"stem": "How many steps lead down to the famous baoli at Goindwal Sahib?", "options": ["64", "72", "84", "96"], "explanation": "Guru Amar Das had this stepwell built with 84 steps."},
+    {"stem": "गोइंदवाल साहिब की प्रसिद्ध बावली में कितनी सीढ़ियाँ हैं?", "options": ["64", "72", "84", "96"], "explanation": "गुरु अमर दास जी ने यहाँ 84 सीढ़ियों वाली बावली बनवाई।"},
+    {"stem": "ਗੋਇੰਦਵਾਲ ਸਾਹਿਬ ਦੀ ਪ੍ਰਸਿੱਧ ਬਾਉਲੀ ਦੀਆਂ ਕਿੰਨੀਆਂ ਪੌੜੀਆਂ ਹਨ?", "options": ["64", "72", "84", "96"], "explanation": "ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਨੇ ਗੋਇੰਦਵਾਲ ਸਾਹਿਬ ਵਿਖੇ 84 ਪੌੜੀਆਂ ਵਾਲੀ ਬਾਉਲੀ ਬਣਵਾਈ।"}),
+  // https://sgpc.net/ten-guru-sahibs/guru-hargobind-sahib/
+  G("PGK-001-GAP-224","sikhInstitutions","Medium",0,
+    {"stem": "Which principle did the two swords worn by Guru Hargobind represent?", "options": ["Miri and Piri", "Sangat and Pangat", "Deg and Teg", "Naam and Seva"], "explanation": "Miri signifies temporal authority and Piri spiritual leadership. The two swords represented these complementary roles."},
+    {"stem": "गुरु हरगोबिंद साहिब जी की दो कृपाणें किस सिद्धांत का प्रतीक थीं?", "options": ["मीरी और पीरी", "संगत और पंगत", "देग और तेग", "नाम और सेवा"], "explanation": "मीरी लौकिक सत्ता और पीरी आध्यात्मिक नेतृत्व की प्रतीक है। दोनों कृपाणें इन्हीं पक्षों को दर्शाती थीं।"},
+    {"stem": "ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ ਵੱਲੋਂ ਧਾਰਨ ਕੀਤੀਆਂ ਦੋ ਕਿਰਪਾਨਾਂ ਕਿਸ ਸਿਧਾਂਤ ਦਾ ਪ੍ਰਤੀਕ ਸਨ?", "options": ["ਮੀਰੀ ਤੇ ਪੀਰੀ", "ਸੰਗਤ ਤੇ ਪੰਗਤ", "ਦੇਗ ਤੇ ਤੇਗ", "ਨਾਮ ਤੇ ਸੇਵਾ"], "explanation": "ਮੀਰੀ ਦੁਨਿਆਵੀ ਅਧਿਕਾਰ ਅਤੇ ਪੀਰੀ ਅਧਿਆਤਮਿਕ ਅਗਵਾਈ ਦੀ ਪ੍ਰਤੀਕ ਹੈ। ਦੋ ਕਿਰਪਾਨਾਂ ਇਨ੍ਹਾਂ ਦੋਵਾਂ ਪੱਖਾਂ ਨੂੰ ਦਰਸਾਉਂਦੀਆਂ ਸਨ।"}),
+  // https://sgpc.net/ten-guru-sahibs/guru-har-rai-sahib/
+  G("PGK-001-GAP-225","sikhInstitutions","Medium",2,
+    {"stem": "Where did Guru Har Rai establish a hospital for herbal medicine?", "options": ["Anandpur Sahib", "Goindwal Sahib", "Kiratpur Sahib", "Khadur Sahib"], "explanation": "He established a hospital and a centre for studying medicinal plants at Kiratpur Sahib."},
+    {"stem": "गुरु हरि राय जी ने जड़ी-बूटियों से उपचार के लिए औषधालय कहाँ खोला?", "options": ["आनंदपुर साहिब", "गोइंदवाल साहिब", "कीरतपुर साहिब", "खडूर साहिब"], "explanation": "गुरु हरि राय जी ने कीरतपुर साहिब में औषधालय और औषधियों के अध्ययन के लिए केंद्र बनाया।"},
+    {"stem": "ਗੁਰੂ ਹਰਿ ਰਾਇ ਜੀ ਨੇ ਜੜ੍ਹੀ-ਬੂਟੀਆਂ ਨਾਲ ਇਲਾਜ ਲਈ ਦਵਾਖ਼ਾਨਾ ਕਿੱਥੇ ਖੋਲ੍ਹਿਆ?", "options": ["ਅਨੰਦਪੁਰ ਸਾਹਿਬ", "ਗੋਇੰਦਵਾਲ ਸਾਹਿਬ", "ਕੀਰਤਪੁਰ ਸਾਹਿਬ", "ਖਡੂਰ ਸਾਹਿਬ"], "explanation": "ਗੁਰੂ ਹਰਿ ਰਾਇ ਜੀ ਨੇ ਕੀਰਤਪੁਰ ਸਾਹਿਬ ਵਿਖੇ ਦਵਾਖ਼ਾਨਾ ਅਤੇ ਔਸ਼ਧੀਆਂ ਦੀ ਖੋਜ ਲਈ ਕੇਂਦਰ ਬਣਾਇਆ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-har-krishan-sahib/
+  G("PGK-001-GAP-226","sikhInstitutions","Medium",3,
+    {"stem": "Which Sikh Guru cared for people during outbreaks of cholera and smallpox in Delhi?", "options": ["Guru Har Rai", "Guru Hargobind", "Guru Tegh Bahadur", "Guru Har Krishan"], "explanation": "Guru Har Krishan tended the sick in Delhi regardless of their background."},
+    {"stem": "दिल्ली में हैजे और चेचक की महामारी के दौरान किस सिख गुरु ने रोगियों की सेवा की?", "options": ["गुरु हरि राय जी", "गुरु हरगोबिंद साहिब जी", "गुरु तेग बहादुर जी", "गुरु हरिकृष्ण जी"], "explanation": "गुरु हरिकृष्ण जी ने दिल्ली में बिना भेदभाव के बीमारों की सेवा की।"},
+    {"stem": "ਦਿੱਲੀ ਵਿੱਚ ਹੈਜ਼ੇ ਤੇ ਚੇਚਕ ਦੀ ਮਹਾਂਮਾਰੀ ਦੌਰਾਨ ਕਿਸ ਸਿੱਖ ਗੁਰੂ ਨੇ ਰੋਗੀਆਂ ਦੀ ਸੇਵਾ ਕੀਤੀ?", "options": ["ਗੁਰੂ ਹਰਿ ਰਾਇ ਜੀ", "ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ", "ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ", "ਗੁਰੂ ਹਰਿਕ੍ਰਿਸ਼ਨ ਜੀ"], "explanation": "ਦਿੱਲੀ ਵਿੱਚ ਗੁਰੂ ਹਰਿਕ੍ਰਿਸ਼ਨ ਜੀ ਨੇ ਬਿਨਾਂ ਕਿਸੇ ਭੇਦਭਾਵ ਦੇ ਬਿਮਾਰਾਂ ਦੀ ਸੇਵਾ ਕੀਤੀ।"}),
+  // https://punjabrajbhavan.gov.in/home/speechesDetails/NDA3
+  G("PGK-001-GAP-227","sikhInstitutions","Medium",2,
+    {"stem": "Which town founded by Guru Tegh Bahadur was originally called Chakk Nanaki?", "options": ["Kiratpur Sahib", "Goindwal Sahib", "Anandpur Sahib", "Khadur Sahib"], "explanation": "The Guru named it after his mother, Mata Nanaki. It later became known as Anandpur Sahib."},
+    {"stem": "गुरु तेग बहादुर जी द्वारा बसाया चक नानकी बाद में किस नाम से प्रसिद्ध हुआ?", "options": ["कीरतपुर साहिब", "गोइंदवाल साहिब", "आनंदपुर साहिब", "खडूर साहिब"], "explanation": "गुरु जी ने अपनी माता नानकी जी के नाम पर नगर का नाम रखा। आगे चलकर यह आनंदपुर साहिब कहलाया।"},
+    {"stem": "ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਵੱਲੋਂ ਵਸਾਇਆ ਚੱਕ ਨਾਨਕੀ ਬਾਅਦ ਵਿੱਚ ਕਿਸ ਨਾਂ ਨਾਲ ਪ੍ਰਸਿੱਧ ਹੋਇਆ?", "options": ["ਕੀਰਤਪੁਰ ਸਾਹਿਬ", "ਗੋਇੰਦਵਾਲ ਸਾਹਿਬ", "ਅਨੰਦਪੁਰ ਸਾਹਿਬ", "ਖਡੂਰ ਸਾਹਿਬ"], "explanation": "ਗੁਰੂ ਜੀ ਨੇ ਆਪਣੀ ਮਾਤਾ ਨਾਨਕੀ ਜੀ ਦੇ ਨਾਂ ’ਤੇ ਨਗਰ ਦਾ ਨਾਂ ਚੱਕ ਨਾਨਕੀ ਰੱਖਿਆ। ਬਾਅਦ ਵਿੱਚ ਇਹ ਅਨੰਦਪੁਰ ਸਾਹਿਬ ਅਖਵਾਇਆ।"}),
+  // https://sgpc.net/ten-guru-sahibs/guru-gobind-singh-sahib/
+  G("PGK-001-GAP-228","sikhInstitutions","Medium",0,
+    {"stem": "On which river did Guru Gobind Singh establish Paonta Sahib?", "options": ["Yamuna", "Sutlej", "Beas", "Ravi"], "explanation": "Paonta Sahib stands on the Yamuna. The Guru also composed literary works there."},
+    {"stem": "गुरु गोबिंद सिंह जी ने पांवटा साहिब किस नदी के किनारे बसाया?", "options": ["यमुना", "सतलुज", "ब्यास", "रावी"], "explanation": "पांवटा साहिब यमुना तट पर है। यहाँ गुरु जी ने साहित्य रचना भी की।"},
+    {"stem": "ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੇ ਪਾਉਂਟਾ ਸਾਹਿਬ ਕਿਸ ਨਦੀ ਦੇ ਕੰਢੇ ਵਸਾਇਆ?", "options": ["ਯਮੁਨਾ", "ਸਤਲੁਜ", "ਬਿਆਸ", "ਰਾਵੀ"], "explanation": "ਪਾਉਂਟਾ ਸਾਹਿਬ ਯਮੁਨਾ ਦੇ ਕੰਢੇ ਵਸਿਆ ਹੈ। ਇੱਥੇ ਗੁਰੂ ਜੀ ਨੇ ਸਾਹਿਤ ਰਚਨਾ ਵੀ ਕੀਤੀ।"}),
+  // https://new.sgpc.net/ten-guru-sahibs/guru-har-krishan-sahib/
+  G("PGK-001-GAP-229","sikhInstitutions","Medium",3,
+    {"stem": "Whom did Guru Har Krishan indicate as his successor with the words ‘Baba Bakala’?", "options": ["Guru Har Rai", "Guru Hargobind", "Guru Gobind Singh", "Guru Tegh Bahadur"], "explanation": "Guru Tegh Bahadur was then living at Bakala. He became the ninth Sikh Guru."},
+    {"stem": "गुरु हरिकृष्ण जी ने ‘बाबा बकाले’ कहकर किसकी ओर संकेत किया था?", "options": ["गुरु हरि राय जी", "गुरु हरगोबिंद साहिब जी", "गुरु गोबिंद सिंह जी", "गुरु तेग बहादुर जी"], "explanation": "गुरु तेग बहादुर जी उस समय बकाला में रह रहे थे। वे नौवें सिख गुरु बने।"},
+    {"stem": "ਗੁਰੂ ਹਰਿਕ੍ਰਿਸ਼ਨ ਜੀ ਨੇ ‘ਬਾਬਾ ਬਕਾਲੇ’ ਕਹਿ ਕੇ ਕਿਸ ਵੱਲ ਇਸ਼ਾਰਾ ਕੀਤਾ ਸੀ?", "options": ["ਗੁਰੂ ਹਰਿ ਰਾਇ ਜੀ", "ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ", "ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ", "ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ"], "explanation": "ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਉਸ ਵੇਲੇ ਬਕਾਲੇ ਵਿਖੇ ਰਹਿ ਰਹੇ ਸਨ। ਉਹ ਨੌਵੇਂ ਸਿੱਖ ਗੁਰੂ ਬਣੇ।"}),
+  // https://ncert.nic.in/textbook/pdf/gess106.pdf#page=2
+  G("PGK-001-GAP-230","bhakti","Medium",0,
+    {"stem": "Whom did the Alvars and the Nayanars of South India worship, respectively?", "options": ["Vishnu — Shiva", "Shiva — Vishnu", "Vishnu — Brahma", "Ganesha — Shiva"], "explanation": "The Alvars were devotees of Vishnu and the Nayanars of Shiva."},
+    {"stem": "दक्षिण भारत के आलवार और नायनार संत क्रमशः किनकी भक्ति करते थे?", "options": ["विष्णु — शिव", "शिव — विष्णु", "विष्णु — ब्रह्मा", "गणेश — शिव"], "explanation": "आलवार संत विष्णु के भक्त थे और नायनार संत शिव के।"},
+    {"stem": "ਦੱਖਣੀ ਭਾਰਤ ਦੇ ਆਲਵਾਰ ਅਤੇ ਨਾਇਨਾਰ ਸੰਤ ਕ੍ਰਮਵਾਰ ਕਿਨ੍ਹਾਂ ਦੀ ਭਗਤੀ ਕਰਦੇ ਸਨ?", "options": ["ਵਿਸ਼ਨੂੰ — ਸ਼ਿਵ", "ਸ਼ਿਵ — ਵਿਸ਼ਨੂੰ", "ਵਿਸ਼ਨੂੰ — ਬ੍ਰਹਮਾ", "ਗਣੇਸ਼ — ਸ਼ਿਵ"], "explanation": "ਆਲਵਾਰ ਸੰਤ ਵਿਸ਼ਨੂੰ ਦੇ ਭਗਤ ਸਨ ਤੇ ਨਾਇਨਾਰ ਸੰਤ ਸ਼ਿਵ ਦੇ।"}),
+  // https://ncert.nic.in/textbook/pdf/gess106.pdf#page=5
+  G("PGK-001-GAP-231","bhakti","Easy",0,
+    {"stem": "Which town in Maharashtra is the destination of the Warkari pilgrimage to the temple of Vithoba?", "options": ["Pandharpur", "Nashik", "Pune", "Kolhapur"], "explanation": "Warkari pilgrims travel to Pandharpur to worship Vithoba, also called Vitthala."},
+    {"stem": "महाराष्ट्र में वारकरी संप्रदाय का प्रमुख तीर्थ विठोबा मंदिर कहाँ है?", "options": ["पंढरपुर", "नासिक", "पुणे", "कोल्हापुर"], "explanation": "वारकरी श्रद्धालु विठोबा के दर्शन के लिए पंढरपुर की यात्रा करते हैं।"},
+    {"stem": "ਮਹਾਰਾਸ਼ਟਰ ਵਿੱਚ ਵਾਰਕਰੀ ਸੰਪਰਦਾ ਦਾ ਪ੍ਰਮੁੱਖ ਤੀਰਥ ਅਸਥਾਨ ਵਿਠੋਬਾ ਮੰਦਰ ਕਿੱਥੇ ਹੈ?", "options": ["ਪੰਢਰਪੁਰ", "ਨਾਸਿਕ", "ਪੁਣੇ", "ਕੋਲ੍ਹਾਪੁਰ"], "explanation": "ਵਾਰਕਰੀ ਸ਼ਰਧਾਲੂ ਵਿਠੋਬਾ ਦੇ ਦਰਸ਼ਨਾਂ ਲਈ ਪੰਢਰਪੁਰ ਦੀ ਯਾਤਰਾ ਕਰਦੇ ਹਨ।"}),
+  // https://www.ncert.nic.in/textbook/pdf/gess106.pdf#page=5
+  G("PGK-001-GAP-232","bhakti","Easy",1,
+    {"stem": "In which region did Namdev, Eknath and Tukaram all contribute to the Bhakti movement?", "options": ["Karnataka", "Maharashtra", "Bengal", "Gujarat"], "explanation": "All three composed devotional verse in Marathi and helped spread the Bhakti movement in Maharashtra."},
+    {"stem": "संत नामदेव, एकनाथ और तुकाराम ने किस क्षेत्र के भक्ति आंदोलन में योगदान दिया?", "options": ["कर्नाटक", "महाराष्ट्र", "बंगाल", "गुजरात"], "explanation": "इन तीनों संतों ने मराठी में रचनाएँ लिखकर महाराष्ट्र में भक्ति का प्रसार किया।"},
+    {"stem": "ਸੰਤ ਨਾਮਦੇਵ, ਏਕਨਾਥ ਅਤੇ ਤੁਕਾਰਾਮ ਨੇ ਕਿਸ ਖੇਤਰ ਦੀ ਭਗਤੀ ਲਹਿਰ ਵਿੱਚ ਯੋਗਦਾਨ ਪਾਇਆ?", "options": ["ਕਰਨਾਟਕ", "ਮਹਾਰਾਸ਼ਟਰ", "ਬੰਗਾਲ", "ਗੁਜਰਾਤ"], "explanation": "ਇਨ੍ਹਾਂ ਤਿੰਨਾਂ ਸੰਤਾਂ ਨੇ ਮਰਾਠੀ ਵਿੱਚ ਰਚਨਾਵਾਂ ਲਿਖ ਕੇ ਮਹਾਰਾਸ਼ਟਰ ਵਿੱਚ ਭਗਤੀ ਦਾ ਪ੍ਰਚਾਰ ਕੀਤਾ।"}),
+  // https://ncert.nic.in/textbook/pdf/gess106.pdf#page=4
+  G("PGK-001-GAP-233","bhakti","Hard",1,
+    {"stem": "Which doctrines did Shankara and Ramanuja teach, respectively?", "options": ["Vishishtadvaita — Advaita", "Advaita — Vishishtadvaita", "Dvaita — Vishishtadvaita", "Advaita — Dvaita"], "explanation": "Shankara taught Advaita or non-dualism. Ramanuja taught Vishishtadvaita or qualified non-dualism."},
+    {"stem": "शंकराचार्य और रामानुज ने क्रमशः किन सिद्धांतों का प्रचार किया?", "options": ["विशिष्टाद्वैत — अद्वैत", "अद्वैत — विशिष्टाद्वैत", "द्वैत — विशिष्टाद्वैत", "अद्वैत — द्वैत"], "explanation": "शंकराचार्य ने अद्वैत का और रामानुज ने विशिष्टाद्वैत का प्रचार किया।"},
+    {"stem": "ਸ਼ੰਕਰਾਚਾਰੀਆ ਅਤੇ ਰਾਮਾਨੁਜ ਨੇ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਸਿਧਾਂਤਾਂ ਦਾ ਪ੍ਰਚਾਰ ਕੀਤਾ?", "options": ["ਵਿਸ਼ਿਸ਼ਟਾਦਵੈਤ — ਅਦਵੈਤ", "ਅਦਵੈਤ — ਵਿਸ਼ਿਸ਼ਟਾਦਵੈਤ", "ਦਵੈਤ — ਵਿਸ਼ਿਸ਼ਟਾਦਵੈਤ", "ਅਦਵੈਤ — ਦਵੈਤ"], "explanation": "ਸ਼ੰਕਰਾਚਾਰੀਆ ਨੇ ਅਦਵੈਤ ਦਾ ਤੇ ਰਾਮਾਨੁਜ ਨੇ ਵਿਸ਼ਿਸ਼ਟਾਦਵੈਤ ਦਾ ਪ੍ਰਚਾਰ ਕੀਤਾ।"}),
+  // https://ncert.nic.in/textbook/pdf/gess106.pdf#page=4
+  G("PGK-001-GAP-234","bhakti","Medium",3,
+    {"stem": "Who started the Virashaiva movement in Karnataka with Allama Prabhu and Akkamahadevi?", "options": ["Ramanuja", "Madhvacharya", "Vallabhacharya", "Basavanna"], "explanation": "Basavanna and his companions opposed caste discrimination and advocated equality."},
+    {"stem": "कर्नाटक में अल्लम प्रभु और अक्का महादेवी के साथ मिलकर वीरशैव आंदोलन किसने शुरू किया?", "options": ["रामानुज", "मध्वाचार्य", "वल्लभाचार्य", "बसवन्ना"], "explanation": "बसवन्ना और उनके साथियों ने जातिगत भेदभाव का विरोध किया और समानता पर बल दिया।"},
+    {"stem": "ਕਰਨਾਟਕ ਵਿੱਚ ਅੱਲਮ ਪ੍ਰਭੂ ਅਤੇ ਅੱਕਾ ਮਹਾਦੇਵੀ ਨਾਲ ਮਿਲ ਕੇ ਵੀਰਸ਼ੈਵ ਲਹਿਰ ਕਿਸ ਨੇ ਸ਼ੁਰੂ ਕੀਤੀ?", "options": ["ਰਾਮਾਨੁਜ", "ਮਧਵਾਚਾਰੀਆ", "ਵੱਲਭਾਚਾਰੀਆ", "ਬਸਵੰਨਾ"], "explanation": "ਬਸਵੰਨਾ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਸਾਥੀਆਂ ਨੇ ਜਾਤ-ਪਾਤ ਦਾ ਵਿਰੋਧ ਕੀਤਾ ਤੇ ਮਨੁੱਖੀ ਬਰਾਬਰੀ ਦਾ ਸੱਦਾ ਦਿੱਤਾ।"}),
+  // https://ncert.nic.in/textbook/pdf/gess106.pdf#page=4
+  G("PGK-001-GAP-235","bhakti","Medium",0,
+    {"stem": "In which century did the Virashaiva movement begin in Karnataka?", "options": ["Twelfth", "Eleventh", "Thirteenth", "Fourteenth"], "explanation": "The movement began in the middle of the twelfth century under Basavanna and his companions."},
+    {"stem": "कर्नाटक में वीरशैव आंदोलन किस शताब्दी में शुरू हुआ?", "options": ["बारहवीं", "ग्यारहवीं", "तेरहवीं", "चौदहवीं"], "explanation": "यह आंदोलन बारहवीं शताब्दी के मध्य में शुरू हुआ। बसवन्ना इसके प्रमुख संस्थापकों में से थे।"},
+    {"stem": "ਕਰਨਾਟਕ ਵਿੱਚ ਵੀਰਸ਼ੈਵ ਲਹਿਰ ਕਿਸ ਸਦੀ ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਈ?", "options": ["ਬਾਰ੍ਹਵੀਂ", "ਗਿਆਰ੍ਹਵੀਂ", "ਤੇਰ੍ਹਵੀਂ", "ਚੌਦ੍ਹਵੀਂ"], "explanation": "ਇਹ ਲਹਿਰ ਬਾਰ੍ਹਵੀਂ ਸਦੀ ਦੇ ਅੱਧ ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਈ। ਬਸਵੰਨਾ ਇਸ ਦੇ ਮੋਢੀਆਂ ਵਿੱਚੋਂ ਸਨ।"}),
+  // https://ncert.nic.in/textbook/pdf/gess106.pdf#page=10
+  G("PGK-001-GAP-236","bhakti","Easy",0,
+    {"stem": "Whose worship did Chaitanya Mahaprabhu popularise through kirtan in Bengal?", "options": ["Radha and Krishna", "Sita and Rama", "Shiva and Parvati", "Lakshmi and Vishnu"], "explanation": "Chaitanya encouraged devotees to sing together in praise of Radha and Krishna."},
+    {"stem": "बंगाल में चैतन्य महाप्रभु ने कीर्तन के माध्यम से किनकी भक्ति का प्रचार किया?", "options": ["राधा और कृष्ण", "सीता और राम", "शिव और पार्वती", "लक्ष्मी और विष्णु"], "explanation": "चैतन्य महाप्रभु ने राधा और कृष्ण की भक्ति का संदेश जन-जन तक पहुँचाया।"},
+    {"stem": "ਬੰਗਾਲ ਵਿੱਚ ਚੈਤੰਨਯ ਮਹਾਪ੍ਰਭੂ ਨੇ ਕੀਰਤਨ ਰਾਹੀਂ ਕਿਨ੍ਹਾਂ ਦੀ ਭਗਤੀ ਦਾ ਪ੍ਰਚਾਰ ਕੀਤਾ?", "options": ["ਰਾਧਾ ਤੇ ਕ੍ਰਿਸ਼ਨ", "ਸੀਤਾ ਤੇ ਰਾਮ", "ਸ਼ਿਵ ਤੇ ਪਾਰਵਤੀ", "ਲਕਸ਼ਮੀ ਤੇ ਵਿਸ਼ਨੂੰ"], "explanation": "ਚੈਤੰਨਯ ਮਹਾਪ੍ਰਭੂ ਨੇ ਰਾਧਾ ਤੇ ਕ੍ਰਿਸ਼ਨ ਦੀ ਭਗਤੀ ਦਾ ਸੰਦੇਸ਼ ਲੋਕਾਂ ਤੱਕ ਪਹੁੰਚਾਇਆ।"}),
+  // https://ncert.nic.in/textbook/pdf/ihga109.pdf#page=1
+  G("PGK-001-GAP-237","bhakti","Hard",2,
+    {"stem": "In which languages did Tulsidas write the Ramcharitmanas and the Vinay Patrika, respectively?", "options": ["Braj — Awadhi", "Maithili — Braj", "Awadhi — Braj", "Awadhi — Maithili"], "explanation": "Tulsidas wrote the Ramcharitmanas in Awadhi and the Vinay Patrika in Braj."},
+    {"stem": "तुलसीदास ने ‘रामचरितमानस’ और ‘विनय पत्रिका’ क्रमशः किन भाषाओं में लिखीं?", "options": ["ब्रज — अवधी", "मैथिली — ब्रज", "अवधी — ब्रज", "अवधी — मैथिली"], "explanation": "‘रामचरितमानस’ अवधी में और ‘विनय पत्रिका’ ब्रजभाषा में लिखी गई।"},
+    {"stem": "ਤੁਲਸੀਦਾਸ ਨੇ ‘ਰਾਮਚਰਿਤਮਾਨਸ’ ਅਤੇ ‘ਵਿਨੈ ਪੱਤ੍ਰਿਕਾ’ ਕ੍ਰਮਵਾਰ ਕਿਹੜੀਆਂ ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ ਲਿਖੀਆਂ?", "options": ["ਬ੍ਰਜ — ਅਵਧੀ", "ਮੈਥਿਲੀ — ਬ੍ਰਜ", "ਅਵਧੀ — ਬ੍ਰਜ", "ਅਵਧੀ — ਮੈਥਿਲੀ"], "explanation": "‘ਰਾਮਚਰਿਤਮਾਨਸ’ ਅਵਧੀ ਵਿੱਚ ਅਤੇ ‘ਵਿਨੈ ਪੱਤ੍ਰਿਕਾ’ ਬ੍ਰਜ ਭਾਸ਼ਾ ਵਿੱਚ ਲਿਖੀ ਗਈ।"}),
 ]);
 
 export function generatePgkSyllabusGapReviewV1(locale: PgkGapLocaleV1): readonly PgkGapQuestionV1[] {
