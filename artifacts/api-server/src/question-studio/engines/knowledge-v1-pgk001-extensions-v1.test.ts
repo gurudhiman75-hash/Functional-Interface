@@ -8,7 +8,14 @@ const ids = knowledgeV1QuestionStudioAdapter.listPackages().map((p) => p.package
 assert.deepEqual(ids, ["PGK-001"], `expected a single PGK-001 package, got ${ids.join(", ")}`);
 
 for (const language of ["en", "hi", "pa"] as const) {
-  assert.equal(pgkExtensionCandidates(language).length, 47);
+  const candidates = pgkExtensionCandidates(language);
+  assert.equal(candidates.length, 63);
+  assert.equal(new Set(candidates.map(q => q.questionId)).size, 63);
+  const cpNumbers = [17,17,17,17,17,22,22,12,12,12,13,16,15,4,4,8];
+  cpNumbers.forEach((cp, i) => {
+    const id = `PGK-001-GAP-0${24 + i}-${language.toUpperCase()}`;
+    assert.equal(candidates.find(q => q.questionId === id)?.cpId, `PGK-001-CP-${String(cp).padStart(3,"0")}`);
+  });
 }
 
 // Extension questions are drawn by the normal PGK-001 generator, alongside the core.
