@@ -7,8 +7,8 @@ import {
 const locales = ["en", "hi", "pa"] as const;
 const all = locales.map((l) => generatePgkSyllabusGapReviewV1(l));
 
-assert.equal(PGK_001_SYLLABUS_GAP_CONCEPTS_V1.length, 467);
-for (const rows of all) assert.equal(rows.length, 467);
+assert.equal(PGK_001_SYLLABUS_GAP_CONCEPTS_V1.length, 507);
+for (const rows of all) assert.equal(rows.length, 507);
 
 const ids = new Set<string>();
 for (const rows of all) {
@@ -132,8 +132,26 @@ for (const rows of all) {
   assert.deepEqual(positions, [10, 10, 10, 10]);
 }
 
+// First nine Gurus, grouped by event.
+for (const rows of all) {
+  const batch = rows.slice(467, 507);
+  assert.equal(batch.length, 40);
+  const positions = [0, 0, 0, 0];
+  for (const [i, q] of batch.entries()) {
+    assert.equal(q.questionId, "PGK-001-GAP-" + (468 + i) + "-" + q.locale.toUpperCase());
+    assert.equal(q.cpId, "PGK-001-CP-012");
+    assert.equal(q.topic, "gurus");
+    assert.equal(rows.filter(row => row.stem === q.stem).length, 1);
+    const text = [q.stem, ...q.options, q.explanation].join(" ");
+    if (q.locale === "hi") assert.doesNotMatch(text, /[\u0A00-\u0A7F]/u, q.questionId);
+    if (q.locale === "pa") assert.doesNotMatch(text, /[\u0900-\u0963\u0966-\u097F]/u, q.questionId);
+    positions[q.correctIndex]++;
+  }
+  assert.deepEqual(positions, [10, 10, 10, 10]);
+}
+
 // Cross-locale parity.
-for (let i = 0; i < 467; i += 1) {
+for (let i = 0; i < 507; i += 1) {
   const [e, h, p] = [all[0][i], all[1][i], all[2][i]];
   assert.equal(h.correctIndex, e.correctIndex);
   assert.equal(p.correctIndex, e.correctIndex);
@@ -149,4 +167,4 @@ const pos = [0, 0, 0, 0];
 for (const q of all[0]) pos[q.correctIndex] += 1;
 assert.ok(Math.max(...pos) - Math.min(...pos) <= 1, `answer position skew ${pos.join(",")}`);
 
-console.log("PGK-001 syllabus gap extension: 467 concepts x 3 locales OK", pos.join(","));
+console.log("PGK-001 syllabus gap extension: 507 concepts x 3 locales OK", pos.join(","));
