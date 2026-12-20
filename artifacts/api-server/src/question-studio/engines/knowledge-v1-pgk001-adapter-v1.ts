@@ -360,15 +360,19 @@ export const PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1 = Object.freeze({
   pa: orderForStudio(PGK_001_QUESTION_STUDIO_PUNJABI_CORPUS_V1),
 });
 
-// Match the review screen's exact stem comparison, including punctuation variants.
-function pgkStemKey(stem: string) {
-  return stem.toLowerCase().replace(/[^a-z0-9\u0900-\u097f\u0a00-\u0a7f]+/g, " ").trim();
+// Generic matching prompts recur across checkpoints. Compare choices without
+// their display order, keeping punctuation inside dates, codes and sequences.
+export function pgkQuestionKey(q: { stem: string; options: readonly string[] }) {
+  const stem = q.stem.normalize("NFC").toLowerCase().replace(/[^a-z0-9\u0900-\u097f\u0a00-\u0a7f]+/g, " ").trim();
+  const choices = q.options.map(s => s.normalize("NFC").toLowerCase().replace(/\s+/g, " ").trim()).sort();
+  return JSON.stringify([stem, choices]);
 }
 
 export function pgkConflictingIds(ids: ReadonlySet<string>, language: "en" | "hi" | "pa") {
-  const corpus = PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1[language];
-  const stems = new Set(corpus.filter(q => ids.has(q.questionId)).map(q => pgkStemKey(q.stem)));
-  return corpus.filter(q => stems.has(pgkStemKey(q.stem))).map(q => q.questionId);
+  if (!ids.size) return [];
+  const corpus = [...PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1[language], ...pgkExtensionCandidates(language)];
+  const keys = new Set(corpus.filter(q => ids.has(q.questionId)).map(pgkQuestionKey));
+  return corpus.filter(q => keys.has(pgkQuestionKey(q))).map(q => q.questionId);
 }
 
 /** Frozen translations are indexed by English question ID, not by the batch draw seed. */
@@ -564,7 +568,13 @@ export const knowledgeV1Pgk001QuestionStudioAdapterV1: QuestionStudioEngineAdapt
 
     const excluded = request.pgkExcludedQuestionIds;
     const blocked = new Set(excluded ? pgkConflictingIds(excluded, language) : []);
-    const stems = new Set<string>();
+    const seen = new Set<string>();
+    const firstOccurrence = (q: { stem: string; options: readonly string[] }) => {
+      const key = pgkQuestionKey(q);
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    };
     const candidates = languageCorpus.filter(
       (question) =>
         !blocked.has(question.questionId) &&
@@ -573,13 +583,8 @@ export const knowledgeV1Pgk001QuestionStudioAdapterV1: QuestionStudioEngineAdapt
         (difficulty === "Mixed" || question.difficulty === difficulty),
     );
 
-    // Apply CP, QL and difficulty filters before choosing one representative per stem.
-    const distinct = excluded ? candidates.filter(q => {
-      const key = pgkStemKey(q.stem);
-      if (stems.has(key)) return false;
-      stems.add(key);
-      return true;
-    }) : candidates;
+    // Filter before grouping so a different checkpoint cannot hide a valid match.
+    const distinct = excluded ? candidates.filter(firstOccurrence) : candidates;
     // Additive extension questions (match-the-following and syllabus gaps) share the pool, unless a
     // specific question-line is requested. They are drawn per slot with probability equal to their
     // share of the pool, so the core selection order for a seed is unchanged.
@@ -587,9 +592,10 @@ export const knowledgeV1Pgk001QuestionStudioAdapterV1: QuestionStudioEngineAdapt
       ? []
       : pgkExtensionCandidates(language as "en" | "hi" | "pa").filter(
           (q) =>
-            !(excluded?.has(q.questionId)) &&
+            !blocked.has(q.questionId) &&
             (!cpId || q.cpId === cpId) &&
-            (difficulty === "Mixed" || q.difficulty === difficulty),
+            (difficulty === "Mixed" || q.difficulty === difficulty) &&
+            (!excluded || firstOccurrence(q)),
         );
     if (excluded && count > distinct.length + extPool.length) {
       throw Object.assign(new Error(
