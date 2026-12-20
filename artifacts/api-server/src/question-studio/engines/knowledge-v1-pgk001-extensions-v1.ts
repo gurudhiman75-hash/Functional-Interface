@@ -23,6 +23,7 @@ export type PgkExtensionCandidateV1 = Readonly<{
   cpId: string;
   difficulty: string;
   stem: string;
+  options: readonly string[];
 }>;
 
 // Same registration as the core package: extensions are part of PGK-001, not a separate package.
@@ -43,10 +44,10 @@ export const isPgkExtensionQuestionId = (questionId: unknown): questionId is str
 export function pgkExtensionCandidates(language: PgkExtensionLanguageV1): readonly PgkExtensionCandidateV1[] {
   return [
     ...generatePgkMatchFollowingReviewV1(language as PgkMatchingLocaleV1).map((q) => ({
-      kind: "MTF" as const, questionId: q.questionId, cpId: q.cpId, difficulty: q.difficulty, stem: q.stem,
+      kind: "MTF" as const, questionId: q.questionId, cpId: q.cpId, difficulty: q.difficulty, stem: q.stem, options: q.options,
     })),
     ...generatePgkSyllabusGapReviewV1(language as PgkGapLocaleV1).map((q) => ({
-      kind: "GAP" as const, questionId: q.questionId, cpId: q.cpId, difficulty: q.difficulty, stem: q.stem,
+      kind: "GAP" as const, questionId: q.questionId, cpId: q.cpId, difficulty: q.difficulty, stem: q.stem, options: q.options,
     })),
   ];
 }
