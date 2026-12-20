@@ -7,8 +7,8 @@ import {
 const locales = ["en", "hi", "pa"] as const;
 const all = locales.map((l) => generatePgkSyllabusGapReviewV1(l));
 
-assert.equal(PGK_001_SYLLABUS_GAP_CONCEPTS_V1.length, 163);
-for (const rows of all) assert.equal(rows.length, 163);
+assert.equal(PGK_001_SYLLABUS_GAP_CONCEPTS_V1.length, 935);
+for (const rows of all) assert.equal(rows.length, 935);
 
 const ids = new Set<string>();
 for (const rows of all) {
@@ -44,8 +44,281 @@ for (const rows of all) {
   }
 }
 
+for (const rows of all) {
+  const additions = rows.slice(163, 177);
+  assert.equal(additions.length, 14);
+  for (const [i, q] of additions.entries()) {
+    assert.equal(q.questionId, `PGK-001-GAP-${164+i}-${q.locale.toUpperCase()}`);
+    assert.equal(q.cpId, i < 6 ? "PGK-001-CP-011" : "PGK-001-CP-012");
+    assert.equal(rows.filter(row => row.stem === q.stem).length, 1);
+  }
+}
+
+for (const rows of all) {
+  const batch = rows.slice(177, 237);
+  assert.equal(batch.length, 60);
+  for (const [i, q] of batch.entries()) {
+    assert.equal(q.questionId, "PGK-001-GAP-" + (178 + i) + "-" + q.locale.toUpperCase());
+    assert.equal(q.cpId, i < 52 ? "PGK-001-CP-012" : "PGK-001-CP-011");
+    assert.equal(rows.filter(r => r.stem === q.stem).length, 1);
+  }
+}
+assert.deepEqual(all.map(rows => rows[10].options[rows[10].correctIndex]),
+  ["Abyat-e-Bahu", "अबयात-ए-बाहू", "ਅਬਿਆਤ-ਏ-ਬਾਹੂ"]);
+
+// Five consecutive entries per Sikh Guru, beginning with Guru Nanak.
+for (const rows of all) {
+  const batch = rows.slice(237, 287);
+  assert.equal(batch.length, 50);
+  for (const [i, q] of batch.entries()) {
+    assert.equal(q.questionId, "PGK-001-GAP-" + (238 + i) + "-" + q.locale.toUpperCase());
+    assert.equal(q.cpId, "PGK-001-CP-012");
+    assert.equal(q.topic, "gurus");
+    assert.equal(rows.filter(row => row.stem === q.stem).length, 1);
+  }
+}
+
+for (const rows of all) {
+  const batch = rows.slice(287, 307);
+  assert.equal(batch.length, 20);
+  for (const [i, q] of batch.entries()) {
+    assert.equal(q.questionId, "PGK-001-GAP-" + (288 + i) + "-" + q.locale.toUpperCase());
+    assert.equal(q.cpId, "PGK-001-CP-012");
+    assert.equal(q.topic, "gurus");
+    assert.equal(rows.filter(row => row.stem === q.stem).length, 1);
+  }
+}
+
+// Historical sources, sites and events.
+for (const rows of all) {
+  const history = rows.slice(307, 367);
+  assert.equal(history.length, 60);
+  for (const [i, q] of history.entries()) {
+    const id = 308 + i;
+    const cp = [315,316,317,318,319,342,343,355,362,363].includes(id) ? "013" : id >= 364 ? "022" : "012";
+    assert.equal(q.questionId, "PGK-001-GAP-" + id + "-" + q.locale.toUpperCase());
+    assert.equal(q.cpId, "PGK-001-CP-" + cp);
+    assert.equal(rows.filter(row => row.stem === q.stem).length, 1);
+  }
+}
+
+// Six questions per Guru in CP-012.
+for (const rows of all) {
+  const batch = rows.slice(367, 427);
+  assert.equal(batch.length, 60);
+  const positions = [0, 0, 0, 0];
+  for (const [i, q] of batch.entries()) {
+    assert.equal(q.questionId, "PGK-001-GAP-" + (368 + i) + "-" + q.locale.toUpperCase());
+    assert.equal(q.cpId, "PGK-001-CP-012");
+    assert.equal(q.topic, "gurus");
+    assert.equal(rows.filter(row => row.stem === q.stem).length, 1);
+    positions[q.correctIndex]++;
+  }
+  assert.deepEqual(positions, [15, 15, 15, 15]);
+}
+
+// Guru Gobind Singh event coverage.
+for (const rows of all) {
+  const batch = rows.slice(427, 467);
+  assert.equal(batch.length, 40);
+  const positions = [0, 0, 0, 0];
+  for (const [i, q] of batch.entries()) {
+    assert.equal(q.questionId, "PGK-001-GAP-" + (428 + i) + "-" + q.locale.toUpperCase());
+    assert.equal(q.cpId, "PGK-001-CP-012");
+    assert.equal(q.topic, "gurus");
+    assert.equal(rows.filter(row => row.stem === q.stem).length, 1);
+    positions[q.correctIndex]++;
+  }
+  assert.deepEqual(positions, [10, 10, 10, 10]);
+}
+
+// First nine Gurus, grouped by event.
+for (const rows of all) {
+  const batch = rows.slice(467, 507);
+  assert.equal(batch.length, 40);
+  const positions = [0, 0, 0, 0];
+  for (const [i, q] of batch.entries()) {
+    assert.equal(q.questionId, "PGK-001-GAP-" + (468 + i) + "-" + q.locale.toUpperCase());
+    assert.equal(q.cpId, "PGK-001-CP-012");
+    assert.equal(q.topic, "gurus");
+    assert.equal(rows.filter(row => row.stem === q.stem).length, 1);
+    const text = [q.stem, ...q.options, q.explanation].join(" ");
+    if (q.locale === "hi") assert.doesNotMatch(text, /[\u0A00-\u0A7F]/u, q.questionId);
+    if (q.locale === "pa") assert.doesNotMatch(text, /[\u0900-\u0963\u0966-\u097F]/u, q.questionId);
+    positions[q.correctIndex]++;
+  }
+  assert.deepEqual(positions, [10, 10, 10, 10]);
+}
+
+// Banda Singh Bahadur, the Misls and the Sikh Empire.
+for (const rows of all) {
+  const batch = rows.slice(507, 575);
+  assert.equal(batch.length, 68);
+  const positions = [0, 0, 0, 0];
+  for (const [i, q] of batch.entries()) {
+    assert.equal(q.questionId, "PGK-001-GAP-" + (508 + i) + "-" + q.locale.toUpperCase());
+    assert.equal(q.cpId, i < 15 ? "PGK-001-CP-013" : i < 38 ? "PGK-001-CP-014" : "PGK-001-CP-015");
+    assert.equal(q.topic, i < 15 ? "banda" : i < 38 ? "sikhHistory" : "sikhEmpire");
+    assert.equal(rows.filter(row => row.stem === q.stem).length, 1);
+    const text = [q.stem, ...q.options, q.explanation].join(" ");
+    if (q.locale === "hi") assert.doesNotMatch(text, /[\u0A00-\u0A7F]/u, q.questionId);
+    if (q.locale === "pa") assert.doesNotMatch(text, /[\u0900-\u0963\u0966-\u097F]/u, q.questionId);
+    positions[q.correctIndex]++;
+  }
+  assert.deepEqual(positions, [17, 17, 17, 17]);
+}
+
+// Punjab, 1839–1947. Verify each topic boundary and the full translated batch.
+for (const rows of all) {
+  const batch = rows.slice(575, 639);
+  assert.equal(batch.length, 64);
+  const positions = [0, 0, 0, 0];
+  const ranges = [
+    [6, "sikhEmpire", "015"],
+    [24, "angloSikhWars", "016"],
+    [30, "britishPunjab", "017"],
+    [62, "movements", "017"],
+    [64, "partition", "018"],
+  ] as const;
+  for (const [i, q] of batch.entries()) {
+    const [, topic, cp] = ranges.find(([end]) => i < end)!;
+    assert.equal(q.questionId, "PGK-001-GAP-" + (576 + i) + "-" + q.locale.toUpperCase());
+    assert.equal(q.cpId, "PGK-001-CP-" + cp);
+    assert.equal(q.topic, topic);
+    assert.equal(rows.filter(row => row.stem === q.stem).length, 1);
+    const text = [q.stem, ...q.options, q.explanation].join(" ");
+    if (q.locale === "hi") assert.doesNotMatch(text, /[\u0A00-\u0A7F]/u, q.questionId);
+    if (q.locale === "pa") assert.doesNotMatch(text, /[\u0900-\u0963\u0966-\u097F]/u, q.questionId);
+    positions[q.correctIndex]++;
+  }
+  assert.deepEqual(positions, [16, 16, 16, 16]);
+}
+
+// Post-Partition history, including the 1966 reorganisation.
+for (const rows of all) {
+  const batch = rows.slice(639, 679);
+  assert.equal(batch.length, 40);
+  const positions = [0, 0, 0, 0];
+  const ranges = [
+    [5, "partition", "018"],
+    [11, "pepsu", "018"],
+    [16, "chandigarh", "018"],
+    [23, "punjabiSuba", "018"],
+    [33, "reorganisation", "018"],
+    [40, "postIndependence", "018"],
+  ] as const;
+  for (const [i, q] of batch.entries()) {
+    const [, topic, cp] = ranges.find(([end]) => i < end)!;
+    assert.equal(q.questionId, "PGK-001-GAP-" + (640 + i) + "-" + q.locale.toUpperCase());
+    assert.equal(q.cpId, "PGK-001-CP-" + cp);
+    assert.equal(q.topic, topic);
+    assert.equal(rows.filter(row => row.stem === q.stem).length, 1);
+    const text = [q.stem, ...q.options, q.explanation].join(" ");
+    if (q.locale === "hi") assert.doesNotMatch(text, /[\u0A00-\u0A7F]/u, q.questionId);
+    if (q.locale === "pa") assert.doesNotMatch(text, /[\u0900-\u0963\u0966-\u097F]/u, q.questionId);
+    positions[q.correctIndex]++;
+  }
+  assert.deepEqual(positions, [10, 10, 10, 10]);
+}
+
+// Modern Punjab, district administration and agriculture.
+for (const rows of all) {
+  const batch = rows.slice(679, 727);
+  assert.equal(batch.length, 48);
+  const positions = [0, 0, 0, 0];
+  const ranges = [
+    [12, "chiefMinisters", "019"],
+    [18, "governors", "019"],
+    [30, "politicalHistory", "018"],
+    [36, "districtHistory", "002"],
+    [48, "greenRevolution", "008"],
+  ] as const;
+  for (const [i, q] of batch.entries()) {
+    const [, topic, cp] = ranges.find(([end]) => i < end)!;
+    assert.equal(q.questionId, "PGK-001-GAP-" + (680 + i) + "-" + q.locale.toUpperCase());
+    assert.equal(q.cpId, "PGK-001-CP-" + cp);
+    assert.equal(q.topic, topic);
+    assert.equal(rows.filter(row => row.stem === q.stem).length, 1);
+    const text = [q.stem, ...q.options, q.explanation].join(" ");
+    if (q.locale === "hi") assert.doesNotMatch(text, /[\u0A00-\u0A7F]/u, q.questionId);
+    if (q.locale === "pa") assert.doesNotMatch(text, /[\u0900-\u0963\u0966-\u097F]/u, q.questionId);
+    positions[q.correctIndex]++;
+  }
+  assert.deepEqual(positions, [12, 12, 12, 12]);
+}
+
+// Ancient and medieval Punjab. Check every new ID and topic in all locales.
+for (const rows of all) {
+  const batch = rows.slice(727, 839);
+  assert.equal(batch.length, 112);
+  const positions = [0, 0, 0, 0];
+  const ranges = [
+    [16, "earlyArchaeology", "010"],
+    [25, "vedicPunjab", "010"],
+    [35, "taxilaAndAlexander", "010"],
+    [44, "mauryanAndIndoGreek", "010"],
+    [57, "ancientDynasties", "010"],
+    [65, "shahisAndGhurids", "011"],
+    [77, "sultanateFrontier", "011"],
+    [83, "sufiCentres", "011"],
+    [92, "mughalTransition", "011"],
+    [100, "imperialRoutes", "011"],
+    [107, "mughalPunjab", "011"],
+    [112, "lateMughalPunjab", "011"],
+  ] as const;
+  for (const [i, q] of batch.entries()) {
+    const [, topic, cp] = ranges.find(([end]) => i < end)!;
+    assert.equal(q.questionId, "PGK-001-GAP-" + (728 + i) + "-" + q.locale.toUpperCase());
+    assert.equal(q.cpId, "PGK-001-CP-" + cp);
+    assert.equal(q.topic, topic);
+    assert.equal(rows.filter(row => row.stem === q.stem).length, 1);
+    const text = [q.stem, ...q.options, q.explanation].join(" ");
+    if (q.locale === "hi") assert.doesNotMatch(text, /[\u0A00-\u0A7F]/u, q.questionId);
+    if (q.locale === "pa") assert.doesNotMatch(text, /[\u0900-\u0963\u0966-\u097F]/u, q.questionId);
+    positions[q.correctIndex]++;
+  }
+  assert.deepEqual(positions, [28, 28, 28, 28]);
+}
+
+
+// Sufi traditions and saints, GAP-840 to GAP-887.
+for (const rows of all) {
+  const batch = rows.slice(839, 887);
+  assert.equal(batch.length, 48);
+  const keys = [0, 0, 0, 0];
+  for (const [i, q] of batch.entries()) {
+    assert.equal(q.questionId, `PGK-001-GAP-${840 + i}-${q.locale.toUpperCase()}`);
+    assert.equal(q.topic, i < 35 ? "sufiCentres" : "sufi");
+    assert.equal(q.cpId, i < 35 ? "PGK-001-CP-011" : "PGK-001-CP-022");
+    assert.equal(rows.filter(row => row.stem === q.stem).length, 1);
+    keys[q.correctIndex]++;
+  }
+  assert.deepEqual(keys, [12, 12, 12, 12]);
+}
+
+
+// Four Sufi orders, GAP-888 to GAP-935. Earlier Punjabi spellings are canonical too.
+for (const rows of all) {
+  const batch = rows.slice(887, 935);
+  assert.equal(batch.length, 48);
+  const keys = [0, 0, 0, 0];
+  for (const [i, q] of batch.entries()) {
+    assert.equal(q.questionId, `PGK-001-GAP-${888 + i}-${q.locale.toUpperCase()}`);
+    assert.equal(q.topic, "sufiCentres");
+    assert.equal(q.cpId, "PGK-001-CP-011");
+    assert.equal(rows.filter(row => row.stem === q.stem).length, 1);
+    keys[q.correctIndex]++;
+  }
+  assert.deepEqual(keys, [12, 12, 12, 12]);
+}
+for (const q of all[2]) {
+  const text = [q.stem, ...q.options, q.explanation].join(" ");
+  assert.doesNotMatch(text, /ਸੁਹਰਵਰਦੀ|ਸੁਹਰਾਵਾਦੀ/u, q.questionId);
+}
+assert.match(all[2][861].options.join(" "), /ਸ਼ਹਾਬੁੱਦੀਨ ਉਮਰ ਸੁਹਰਾਵਰਦੀ/u);
+
 // Cross-locale parity.
-for (let i = 0; i < 163; i += 1) {
+for (let i = 0; i < 935; i += 1) {
   const [e, h, p] = [all[0][i], all[1][i], all[2][i]];
   assert.equal(h.correctIndex, e.correctIndex);
   assert.equal(p.correctIndex, e.correctIndex);
@@ -61,4 +334,4 @@ const pos = [0, 0, 0, 0];
 for (const q of all[0]) pos[q.correctIndex] += 1;
 assert.ok(Math.max(...pos) - Math.min(...pos) <= 1, `answer position skew ${pos.join(",")}`);
 
-console.log("PGK-001 syllabus gap extension: 163 concepts x 3 locales OK", pos.join(","));
+console.log("PGK-001 syllabus gap extension: 935 concepts x 3 locales OK", pos.join(","));
