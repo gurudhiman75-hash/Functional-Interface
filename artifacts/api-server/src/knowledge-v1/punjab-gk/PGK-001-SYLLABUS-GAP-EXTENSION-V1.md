@@ -1,10 +1,10 @@
 # PGK-001 Syllabus Gap Extension V1
 
-Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 63 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
+Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 935 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
 
-How they are drawn: for a chapter-wide or CP-level request, each slot is filled from the extension pool with probability equal to its share of the pool, and the core selection for a given seed is unchanged. A question-line (QL) selector stays core-only. Gap questions belong to real checkpoints (Adi Granth CP-012, Sufi CP-022, water CP-004, dialects CP-021, movements CP-017, press CP-022, Gurus CP-012, Banda Singh CP-013, treaties CP-016, patronage CP-015, crops CP-008, frontier history CP-017, memorials CP-026, crafts CP-023, wetlands CP-007, energy CP-009, eighteenth-century Sikh history CP-014, literature CP-022), so CP selectors include them. The legacy `PGK-001-MTF-V1` id is still accepted for generation but is no longer listed.
+How they are drawn: for a chapter-wide or CP-level request, each slot is filled from the extension pool with probability equal to its share of the pool, and the core selection for a given seed is unchanged. A question-line (QL) selector stays core-only. Gap questions belong to real checkpoints (Adi Granth CP-012, Sufi CP-022, water CP-004, dialects CP-021, movements CP-017, press CP-022, Gurus CP-012, Banda Singh CP-013, treaties and Anglo-Sikh wars CP-016, British Punjab CP-017, Partition and post-independence history CP-018, patronage and Sikh Empire CP-015, crops and Green Revolution CP-008, district history CP-002, chief ministers and governors CP-019, frontier history CP-017, memorials CP-026, crafts CP-023, wetlands CP-007, energy CP-009, eighteenth-century Sikh history CP-014, literature CP-022, life events, social customs and mixed review CP-023, festivals and fairs CP-024, ancient history CP-010, medieval history and Bhakti CP-011, Sikh teachings CP-012), so CP selectors include them. The legacy `PGK-001-MTF-V1` id is still accepted for generation but is no longer listed.
 
-Package: 63 multiple-choice concepts x 3 locales (en, hi, pa) = 189 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
+Package: 935 multiple-choice concepts x 3 locales (en, hi, pa) = 2,805 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
 
 ## Why
 
@@ -49,6 +49,223 @@ Punjabi follows the PUN-001 policy (nuktas, ਉਹਨਾਂ forms, ’ਤੇ, �
 
 Facts were checked against web sources, not the official PSSSB/PPSC syllabus PDFs, which could not be fetched. Enabled for generation on the owner's instruction without a separate human review. Still worth a reviewer's check: the Bhagat count (15), the Ahmadiyya first-gathering date (December 1891), and the Nirankari founder's name form (Baba Dyal Das).
 
+## GAP-064 through GAP-071
+
+Eight questions on birth and infancy in CP-023. Each entry links to its reference. Punjabi University dictionaries and folklore texts document terminology and regional practice. The two naming questions follow Article XVII of the Sikh Rehat Maryada. The gurhti item tests a folk belief only.
+
+## GAP-072 through GAP-096
+
+These 25 CP-023 questions cover engagement and preparations (072–079), songs and celebrations (080–083), the groom and wedding party (084–088), the feast and gifts (089–092), Anand Karaj (093–095) and muklawa (096). The comments above each concept link to the relevant dictionary, university encyclopedia or SGPC text. Historical customs describe practices that vary by family and region.
+
+## Customs, fairs and festivals • GAP-064 through GAP-163
+
+The 100-question set has 55 entries in CP-023 and 45 in CP-024. The final 67 entries follow the birth and wedding sections.
+
+| IDs | Subject | Count | Checkpoint |
+| --- | --- | ---: | --- |
+| 097–103 | Mourning and funeral traditions | 7 | CP-023 |
+| 104–128 | Festivals and the traditional calendar | 25 | CP-024 |
+| 129–148 | Fairs and public gatherings | 20 | CP-024 |
+| 149–158 | Social customs | 10 | CP-023 |
+| 159–163 | Mixed review | 5 | CP-023 |
+
+Each entry has a reference above it. Questions distinguish folk traditions from the Sikh Rehat Maryada. The Kila Raipur programme question is specific to 2026.
+
+## GAP-164 through GAP-177
+
+Six CP-011 entries cover nirguna devotion, Kabir, Ravidas and Namdev. Eight CP-012 entries cover the Udasis, Bhai Mardana, the Kartarpur dharamsal, sangat, honest work, sharing, dasvandh and Guru Amar Das’s social reforms. Existing GAP-155–157 cover pangat and langar. Each addition links to its reference.
+
+## GAP-178 through GAP-237
+
+CP-012 covers Guru Nanak’s Udasis and related places (178–207), Gurbani (208–219) and Sikh institutions and history (220–229). CP-011 covers Bhakti traditions (230–237). Source URLs precede each question. Numbered itineraries follow Punjab Kosh. Traditional narratives are attributed in the questions.
+
+GAP-011 now keys Abyat-e-Bahu (B) in all three languages.
+
+## GAP-238 through GAP-287
+
+CP-012 contains five questions per Guru in chronological order, with a source above each entry.
+
+| Guru | GAP IDs |
+|---|---|
+| Nanak | 238–242 |
+| Angad | 243–247 |
+| Amar Das | 248–252 |
+| Ram Das | 253–257 |
+| Arjan | 258–262 |
+| Hargobind | 263–267 |
+| Har Rai | 268–272 |
+| Har Krishan | 273–277 |
+| Tegh Bahadur | 278–282 |
+| Gobind Singh | 283–287 |
+
 ## Not covered
 
 Animal husbandry and dairy, cooperatives and Markfed, and transport. These change often, so each needs a dated source. Politically sensitive 1980s items (Punjab Accord, Anandpur Sahib Resolution) and volatile ones (human development indices, budgets, schemes) were left out on purpose.
+
+## GAP-288 through GAP-307
+
+Two additional CP-012 questions per Guru in the same order as GAP-238–287. Each entry links to its source. The chapter reached 1,423 concepts per language with this batch.
+
+## GAP-308 through GAP-367
+
+The 60 additions brought PGK-001 to 1,483 concepts per language (1,092 core, 24 matching, 367 gap). Each entry has a source link in the corpus.
+
+| IDs | Review group |
+| --- | --- |
+| 308–319 | Battles and campaigns |
+| 320–331 | Historic gurdwaras |
+| 332–343 | Rulers and officials |
+| 344–355 | Sikh personalities |
+| 356–367 | Historical texts |
+
+CP-013 covers 315–319, 342–343, 355 and 362–363. CP-022 covers 364–367. The other 46 are in CP-012.
+
+## GAP-368 through GAP-427
+
+Six questions per Guru, in chronological order, all in CP-012. This brought the chapter to 1,543 concepts per language (1,092 core, 24 matching and 427 gap questions).
+
+| Guru | GAP IDs |
+|---|---|
+| Nanak | 368–373 |
+| Angad | 374–379 |
+| Amar Das | 380–385 |
+| Ram Das | 386–391 |
+| Arjan | 392–397 |
+| Hargobind | 398–403 |
+| Har Rai | 404–409 |
+| Har Krishan | 410–415 |
+| Tegh Bahadur | 416–421 |
+| Gobind Singh | 422–427 |
+
+## GAP-428 through GAP-467
+
+These 40 CP-012 questions follow events in Guru Gobind Singh’s life. The chapter reached 1,583 concepts per language (1,092 core, 24 matching, 467 gap). Each question has a source above its entry. Group future additions by distinct events and tested facts. Check other topics for overlap before drafting.
+
+| IDs | Subject |
+|---|---|
+| 428–429 | Poetry at court |
+| 430–433 | Bhangani and Nadaun |
+| 434–436 | Anandpur forts |
+| 437–443 | Initiation and the five Kakkars |
+| 444–447 | Evacuation and separation |
+| 448–451 | Chamkaur |
+| 452–454 | Machhiwara and the onward journey |
+| 455–458 | Sirhind |
+| 459–461 | Zafarnama and Khidrana |
+| 462–463 | Talwandi Sabo |
+| 464–467 | Nanded and Hazur Sahib |
+
+## GAP-468 through GAP-507
+
+This CP-012 batch adds 40 questions for the first nine Gurus. The chapter reached 1,623 concepts per language (1,092 core, 24 matching and 507 gap). The ranges reflect the events selected after checking coverage across topics.
+
+| IDs | Guru | Coverage |
+|---|---|---|
+| 468–474 | Nanak | Teachings, Kartarpur, compositions, kirtan |
+| 475–477 | Angad | Schools, training, Janamsakhi tradition |
+| 478–481 | Amar Das | Manjis, social reform, Goindwal, gatherings |
+| 482–485 | Ram Das | Settlement, Udasis, residence, wedding hymns |
+| 486–491 | Arjan | Scripture, Harmandir Sahib, Sukhmani, martyrdom |
+| 492–497 | Hargobind | Authority, warfare, Kiratpur, Kaulsar |
+| 498–500 | Har Rai | Defence, Dara Shikoh, regional preaching |
+| 501–502 | Har Krishan | Panjokhra and the journey to Delhi |
+| 503–507 | Tegh Bahadur | Bakala, eastern travels and companions |
+
+## GAP-508 through GAP-575
+
+The chapter reached 1,691 concepts per language (1,092 core, 24 matching and 575 gap). The 68 additions have parallel English, Hindi and Punjabi versions and a source comment per item. Counts follow the events covered across the three checkpoints.
+
+| IDs | Checkpoint | Count | Coverage |
+|---|---|---:|---|
+| 508–522 | CP-013 | 15 | Banda Singh Bahadur, campaigns, government, seal, siege and aftermath |
+| 523–545 | CP-014 | 23 | Dal Khalsa, conflicts, Misl territories, leaders, coinage and Delhi |
+| 546–575 | CP-015 | 30 | Ranjit Singh, alliances, campaigns, frontier, diplomacy, administration, culture and succession |
+
+The new sikhEmpire topic routes to CP-015 alongside the existing patronage topic. The original question and topic IDs remain unchanged.
+
+## GAP-576 through GAP-639
+
+Punjab from the Lahore succession to the 1947 boundary award. These 64 additions bring PGK-001 to 1,755 concepts per language (1,092 core, 24 matching, 639 gap). The language versions share an answer index. Each entry has a source comment.
+
+| IDs | Checkpoint | Count | Coverage |
+|---|---|---:|---|
+| 576–581 | CP-015 | 6 | Succession and the Lahore Darbar |
+| 582–599 | CP-016 | 18 | Anglo-Sikh wars, treaties, regency and annexation |
+| 600–605 | CP-017 | 6 | Colonial administration, the 1857 uprising, education and canal colonies |
+| 606–637 | CP-017 | 32 | Reform, agrarian protest, Ghadar, Komagata Maru, Akali campaigns and the independence movement through 1946 |
+| 638–639 | CP-018 | 2 | Punjab Boundary Commission and publication of its award |
+
+## GAP-640 through GAP-679
+
+PGK-001 reached 1,795 concepts per language (1,092 core, 24 matching, 679 gap). The 40 additions route to CP-018 in all three languages. Each answer position occurs ten times.
+
+| IDs | Count | Coverage |
+| --- | ---: | --- |
+| 640–644 | 5 | Rehabilitation, courts and Partition memory |
+| 645–650 | 6 | PEPSU covenant, inauguration and government |
+| 651–655 | 5 | Chandigarh planning and High Court relocation |
+| 656–662 | 7 | Punjabi Suba, Regional Formula and committees |
+| 663–672 | 10 | District boundaries and legislative transitions under the 1966 Act |
+| 673–679 | 7 | Language law, project management and 1985 Punjab Accord |
+
+## GAP-680 through GAP-727
+
+PGK-001 reached 1,843 concepts per language (1,092 core, 24 matching, 727 gap). All 48 new concepts include parallel English, Hindi and Punjabi versions. Each answer position occurs twelve times.
+
+| IDs | Checkpoint | Count | Coverage |
+| --- | --- | ---: | --- |
+| 680–691 | CP-019 | 12 | Chief ministers, coalitions and President’s Rule |
+| 692–697 | CP-019 | 6 | Governors and Chandigarh administration |
+| 698–709 | CP-018 | 12 | Events of the 1980s, subsequent governments and elections through 2022 |
+| 710–715 | CP-002 | 6 | District formation, subdivisions and renaming |
+| 716–727 | CP-008 | 12 | PAU history, Green Revolution inputs and crop varieties |
+
+## GAP-728 through GAP-839
+
+The audit used 1,843 existing English stems and examined the 14 core history lines QL-063 through QL-076 alongside related items in other checkpoints. CP-010 grows from 42 to 99 and CP-011 from 56 to 111 (including 14 earlier Bhakti concepts). PGK-001 reached 1,955 concepts per language (1,092 core, 24 matching, 839 gap). Each answer position occurs 28 times in this addition.
+
+| IDs | CP | Count | Added coverage |
+| --- | --- | ---: | --- |
+| 728–743 | 010 | 16 | Soan tools, Harappa, excavations, Ropar stratigraphy and Sanghol |
+| 744–752 | 010 | 9 | Vedic economy, Battle of Ten Kings and river names |
+| 753–762 | 010 | 10 | Taxila layers, Panini, Hydaspes and the return campaign |
+| 763–771 | 010 | 9 | Mauryan frontier, edicts, Indo-Greek and bilingual coinage |
+| 772–784 | 010 | 13 | Shakas, Indo-Parthians, Kushan evidence, Gupta inscriptions, Hunas and Trigarta |
+| 785–792 | 011 | 8 | Katas Raj, Hindu Shahis, Ghaznavids, Ghurids and Tarain |
+| 793–804 | 011 | 12 | Sultanate frontier, Bathinda, Mongols, Timur and Sirhind |
+| 805–810 | 011 | 6 | Pakpattan, Multan and Lahore Sufi centres |
+| 811–819 | 011 | 9 | Babur, Sher Shah, Humayun and Akbar |
+| 820–827 | 011 | 8 | Administration, trade, roads, inns and gardens |
+| 828–834 | 011 | 7 | Mughal princes, Lahore Fort, gardens and urban architecture |
+| 835–839 | 011 | 5 | Persian and Afghan interventions and provincial succession |
+
+Historical Punjab includes areas now in Pakistan. Adjacent regions appear where they explain campaigns or institutions of the north-west. Attribution is explicit for the proposed Achaemenid foundation at Bhir and Buddhist accounts of Ashoka. No item requires a precise location for Alexander’s wound or a proposed reading of the Indus signs. Existing core and Sikh-history IDs remain intact.
+
+## GAP-840 through GAP-887
+
+The 48 additions brought PGK-001 to 2,003 concepts per language (1,092 core, 24 matching, 887 gap). CP-011 includes historical orders and institutions. CP-022 covers the poets, their works and their shrines. Each correct-answer position occurs 12 times.
+
+| IDs | CP | Count | Added coverage |
+| --- | --- | ---: | --- |
+| 840–848 | 011 | 9 | Teaching, succession, devotional practices and historical sources |
+| 849–852 | 011 | 4 | Ali Hujwiri and Kashf al-Mahjub |
+| 853–861 | 011 | 9 | Baba Farid, his verse and the Chishti network |
+| 862–866 | 011 | 5 | Suhrawardi teaching in Multan and Uch |
+| 867–870 | 011 | 4 | Ahmad Sirhindi and the Naqshbandi order |
+| 871–874 | 011 | 4 | Mian Mir, women in the Qadiri circle and comparisons across orders |
+| 875–882 | 022 | 8 | Shah Hussain, Bulleh Shah and Sultan Bahu |
+| 883–887 | 022 | 5 | Khwaja Ghulam Farid, shrine locations and chronology |
+
+## GAP-888 through GAP-935
+
+These 48 CP-011 questions bring PGK-001 to 2,051 concepts per language (1,092 core, 24 matching, 935 gap). They distinguish early teachers from later Indian centres and use named cases for relations with rulers. Each answer position occurs 12 times.
+
+| IDs | Count | Focus |
+| --- | ---: | --- |
+| 888–899 | 12 | Chisht, Ajmer, Kalyar, Delhi and Taunsa, Nizami and Sabiri branches |
+| 900–909 | 10 | Abu Najib and Umar, Baghdad, Multan, Uch, the Delhi Sultanate and Persian writing |
+| 910–919 | 10 | Qadiri origins, Bandagi Muhammad Ghaus, Lahore, Sarwari-Qadiri teaching and Mughal authors |
+| 920–929 | 10 | Khwajagan, Bukhara, Baqi Billah, Sirhind, devotional practice and the Mujaddidi branch |
+| 930–935 | 6 | Statements, branches, chronology, succession and matching |
+
+Punjabi terminology was standardized in GAP-007, 008, 854, 862, 863, 864, 866, 867, 868 and 874. The order is ਸੁਹਰਾਵਰਦੀ and the Baghdad teacher is ਸ਼ਹਾਬੁੱਦੀਨ ਉਮਰ ਸੁਹਰਾਵਰਦੀ. No earlier answer position or ID changed.
