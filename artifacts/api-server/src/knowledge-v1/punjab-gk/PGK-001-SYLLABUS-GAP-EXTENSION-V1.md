@@ -1,10 +1,10 @@
 # PGK-001 Syllabus Gap Extension V1
 
-Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 39 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
+Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 63 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
 
-How they are drawn: for a chapter-wide or CP-level request, each slot is filled from the extension pool with probability equal to its share of the pool, and the core selection for a given seed is unchanged. A question-line (QL) selector stays core-only. Gap questions belong to real checkpoints (Adi Granth CP-012, Sufi CP-022, water CP-004, dialects CP-021, movements CP-017, press CP-022, Gurus CP-012, Banda Singh CP-013, treaties CP-016, patronage CP-015, crops CP-008), so CP selectors include them. The legacy `PGK-001-MTF-V1` id is still accepted for generation but is no longer listed.
+How they are drawn: for a chapter-wide or CP-level request, each slot is filled from the extension pool with probability equal to its share of the pool, and the core selection for a given seed is unchanged. A question-line (QL) selector stays core-only. Gap questions belong to real checkpoints (Adi Granth CP-012, Sufi CP-022, water CP-004, dialects CP-021, movements CP-017, press CP-022, Gurus CP-012, Banda Singh CP-013, treaties CP-016, patronage CP-015, crops CP-008, frontier history CP-017, memorials CP-026, crafts CP-023, wetlands CP-007, energy CP-009, eighteenth-century Sikh history CP-014, literature CP-022), so CP selectors include them. The legacy `PGK-001-MTF-V1` id is still accepted for generation but is no longer listed.
 
-Package: 39 multiple-choice concepts x 3 locales (en, hi, pa) = 117 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
+Package: 63 multiple-choice concepts x 3 locales (en, hi, pa) = 189 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
 
 ## Why
 
@@ -18,17 +18,28 @@ A keyword sweep of the 1,092 core questions against the PSSSB and PPSC Punjab sy
 | Sufi orders and poets | 5 |
 | River water and Kasowal bridge | 6 |
 | Punjabi dialects | 2 |
-| Social and political movements | 11 |
+| Social and political movements | 12 |
 | Press | 2 |
 | Sikh Gurus | 3 |
 | Banda Singh Bahadur | 1 |
-| Treaties | 1 |
+| Treaties | 2 |
 | Patronage | 1 |
 | Crops | 1 |
+| Frontier history | 3 |
+| Memorials | 2 |
+| Traditional crafts | 3 |
+| Wetlands | 4 |
+| Power generation | 3 |
+| Eighteenth-century Sikh history | 3 |
+| Punjabi literature | 4 |
+
+## GAP-040 through GAP-063
+
+These 24 questions add five easy, twelve medium and seven hard items. References appear beside each entry. The chapter now has 1,179 IDs including the core and matching questions. Date questions distinguish the construction of a barrage from the Ramsar designation of the wetland.
 
 ## Paper comparison for GAP-024 through GAP-039
 
-These 16 additions draw on topics in the [October 2024 Clerk paper, questions 79–82, 87–88 and 91](https://www.careerpower.in/blog/wp-content/uploads/2026/02/14132344/PSSSB-Clerk-5-October-2024-Question-Paper.pdf#page=19) and [2021 PCS General Studies, questions 29, 80 and 81](https://launchpadeducation.in/wp-content/uploads/2024/06/Punjab-PCS-Prelims-2021-Paper-1-GS.pdf#page=1). The stems and distractors are original. Source links sit beside each entry. The 1,155 IDs include related facts and do not represent 1,155 independent topics.
+These 16 additions draw on topics in the [October 2024 Clerk paper, questions 79–82, 87–88 and 91](https://www.careerpower.in/blog/wp-content/uploads/2026/02/14132344/PSSSB-Clerk-5-October-2024-Question-Paper.pdf#page=19) and [2021 PCS General Studies, questions 29, 80 and 81](https://launchpadeducation.in/wp-content/uploads/2024/06/Punjab-PCS-Prelims-2021-Paper-1-GS.pdf#page=1). The stems and distractors are original. Source links sit beside each entry. Several items test related facts.
 
 ## Language standard
 
@@ -40,4 +51,4 @@ Facts were checked against web sources, not the official PSSSB/PPSC syllabus PDF
 
 ## Not covered
 
-Animal husbandry and dairy, cooperatives and Markfed, and power and transport. These change often, so each needs a dated source. Politically sensitive 1980s items (Punjab Accord, Anandpur Sahib Resolution) and volatile ones (human development indices, budgets, schemes) were left out on purpose.
+Animal husbandry and dairy, cooperatives and Markfed, and transport. These change often, so each needs a dated source. Politically sensitive 1980s items (Punjab Accord, Anandpur Sahib Resolution) and volatile ones (human development indices, budgets, schemes) were left out on purpose.

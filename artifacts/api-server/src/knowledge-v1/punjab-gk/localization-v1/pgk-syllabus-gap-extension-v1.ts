@@ -1,6 +1,6 @@
 export type PgkGapLocaleV1 = "en" | "hi" | "pa";
 export type PgkGapDifficultyV1 = "Easy" | "Medium" | "Hard";
-export type PgkGapTopicV1 = "granth" | "sufi" | "water" | "dialect" | "movements" | "press" | "gurus" | "banda" | "treaties" | "patronage" | "crops";
+export type PgkGapTopicV1 = "granth" | "sufi" | "water" | "dialect" | "movements" | "press" | "gurus" | "banda" | "treaties" | "patronage" | "crops" | "frontier" | "memorials" | "crafts" | "wetlands" | "energy" | "sikhHistory" | "literature";
 
 type GapLocalizedV1 = Readonly<{ stem: string; options: readonly [string, string, string, string]; explanation: string }>;
 
@@ -52,6 +52,13 @@ export const PGK_001_SYLLABUS_GAP_CP_BY_TOPIC_V1 = Object.freeze({
   treaties: "PGK-001-CP-016",
   patronage: "PGK-001-CP-015",
   crops: "PGK-001-CP-008",
+  frontier: "PGK-001-CP-017",
+  memorials: "PGK-001-CP-026",
+  crafts: "PGK-001-CP-023",
+  wetlands: "PGK-001-CP-007",
+  energy: "PGK-001-CP-009",
+  sikhHistory: "PGK-001-CP-014",
+  literature: "PGK-001-CP-022",
 } as const satisfies Record<PgkGapTopicV1, string>);
 
 // Additive syllabus-gap extension for PGK-001, part of the single PGK-001 Question Studio package. It does not touch the frozen 1,092-question core or the match-the-following
@@ -229,6 +236,126 @@ export const PGK_001_SYLLABUS_GAP_CONCEPTS_V1: readonly PgkGapConceptV1[] = Obje
     {"stem": "Which pair of rice varieties belongs to the basmati group?", "options": ["Pusa 44 and Pusa 1509", "PR 121 and PR 126", "Pusa 1121 and Pusa 1509", "Pusa 1121 and PR 121"], "explanation": "Pusa 1121 and Pusa 1509 are basmati varieties. Pusa 44, PR 121 and PR 126 are non-basmati varieties."},
     {"stem": "किस जोड़ी में दोनों किस्में बासमती की हैं?", "options": ["पूसा 44 और पूसा 1509", "पीआर 121 और पीआर 126", "पूसा 1121 और पूसा 1509", "पूसा 1121 और पीआर 121"], "explanation": "पूसा 1121 और पूसा 1509 बासमती की किस्में हैं। पूसा 44, पीआर 121 और पीआर 126 गैर-बासमती किस्में हैं।"},
     {"stem": "ਕਿਹੜੀ ਜੋੜੀ ਵਿੱਚ ਦੋਵੇਂ ਕਿਸਮਾਂ ਬਾਸਮਤੀ ਦੀਆਂ ਹਨ?", "options": ["ਪੂਸਾ 44 ਅਤੇ ਪੂਸਾ 1509", "ਪੀਆਰ 121 ਅਤੇ ਪੀਆਰ 126", "ਪੂਸਾ 1121 ਅਤੇ ਪੂਸਾ 1509", "ਪੂਸਾ 1121 ਅਤੇ ਪੀਆਰ 121"], "explanation": "ਪੂਸਾ 1121 ਅਤੇ ਪੂਸਾ 1509 ਬਾਸਮਤੀ ਦੀਆਂ ਕਿਸਮਾਂ ਹਨ। ਪੂਸਾ 44, ਪੀਆਰ 121 ਅਤੇ ਪੀਆਰ 126 ਗ਼ੈਰ-ਬਾਸਮਤੀ ਕਿਸਮਾਂ ਹਨ।"}),
+  // https://indianexpress.com/article/explained/explained-history/september-12-saragarhi-day-9563646/
+  G("PGK-001-GAP-040","frontier","Easy",1,
+    {"stem": "In which year was the Battle of Saragarhi fought?", "options": ["1849", "1897", "1857", "1872"], "explanation": "The battle took place on 12 September 1897. Saragarhi Day is observed on 12 September each year."},
+    {"stem": "सारागढ़ी का युद्ध किस वर्ष हुआ था?", "options": ["1849", "1897", "1857", "1872"], "explanation": "सारागढ़ी का युद्ध 12 सितंबर 1897 को हुआ था। इसी कारण हर साल 12 सितंबर को सारागढ़ी दिवस मनाया जाता है।"},
+    {"stem": "ਸਾਰਾਗੜ੍ਹੀ ਦੀ ਲੜਾਈ ਕਿਹੜੇ ਸਾਲ ਹੋਈ ਸੀ?", "options": ["1849", "1897", "1857", "1872"], "explanation": "ਸਾਰਾਗੜ੍ਹੀ ਦੀ ਲੜਾਈ 12 ਸਤੰਬਰ 1897 ਨੂੰ ਹੋਈ ਸੀ। ਇਸੇ ਕਰਕੇ ਹਰ ਸਾਲ 12 ਸਤੰਬਰ ਨੂੰ ਸਾਰਾਗੜ੍ਹੀ ਦਿਵਸ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ।"}),
+  // https://indianexpress.com/article/explained/explained-history/september-12-saragarhi-day-9563646/
+  G("PGK-001-GAP-041","frontier","Medium",3,
+    {"stem": "Who led the 21 Sikh soldiers who defended the Saragarhi post?", "options": ["Naik Lal Singh", "Sepoy Gurmukh Singh", "Lance Naik Chanda Singh", "Havildar Ishar Singh"], "explanation": "Havildar Ishar Singh commanded the detachment of 21 men of the 36th Sikhs at Saragarhi."},
+    {"stem": "सारागढ़ी चौकी की रक्षा करने वाले 21 सिख सैनिकों का नेतृत्व किसने किया था?", "options": ["नायक लाल सिंह", "सिपाही गुरमुख सिंह", "लांस नायक चंदा सिंह", "हवलदार ईशर सिंह"], "explanation": "हवलदार ईशर सिंह के नेतृत्व में 36वीं सिख रेजिमेंट के 21 जवानों ने सारागढ़ी चौकी की रक्षा की थी।"},
+    {"stem": "ਸਾਰਾਗੜ੍ਹੀ ਦੀ ਚੌਕੀ ਦੀ ਰਾਖੀ ਕਰਨ ਵਾਲੇ 21 ਸਿੱਖ ਫ਼ੌਜੀਆਂ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ ਸੀ?", "options": ["ਨਾਇਕ ਲਾਲ ਸਿੰਘ", "ਸਿਪਾਹੀ ਗੁਰਮੁਖ ਸਿੰਘ", "ਲੈਂਸ ਨਾਇਕ ਚੰਦਾ ਸਿੰਘ", "ਹਵਾਲਦਾਰ ਈਸ਼ਰ ਸਿੰਘ"], "explanation": "ਹਵਾਲਦਾਰ ਈਸ਼ਰ ਸਿੰਘ ਦੀ ਅਗਵਾਈ ਹੇਠ 36ਵੀਂ ਸਿੱਖ ਰੈਜੀਮੈਂਟ ਦੇ 21 ਜਵਾਨਾਂ ਨੇ ਸਾਰਾਗੜ੍ਹੀ ਦੀ ਚੌਕੀ ਦੀ ਰਾਖੀ ਕੀਤੀ ਸੀ।"}),
+  // https://www.forcesnews.com/heritage/absolute-legends-major-charles-des-voeux-forgotten-hero-forgotten-frontier
+  G("PGK-001-GAP-042","frontier","Hard",0,
+    {"stem": "Which two forts exchanged messages through the Saragarhi post?", "options": ["Lockhart and Gulistan", "Jamrud and Attock", "Lockhart and Jamrud", "Gulistan and Attock"], "explanation": "Saragarhi relayed signals between Fort Lockhart and Fort Gulistan. A heliograph used a mirror to send flashes of sunlight."},
+    {"stem": "सारागढ़ी चौकी के ज़रिए किन दो किलों के बीच संदेश भेजे जाते थे?", "options": ["लॉकहार्ट और गुलिस्तान", "जमरूद और अटक", "लॉकहार्ट और जमरूद", "गुलिस्तान और अटक"], "explanation": "सारागढ़ी चौकी लॉकहार्ट और गुलिस्तान के बीच थी। यहाँ से दर्पण की मदद से सूर्य के प्रकाश के संकेत भेजे जाते थे।"},
+    {"stem": "ਸਾਰਾਗੜ੍ਹੀ ਦੀ ਚੌਕੀ ਰਾਹੀਂ ਕਿਹੜੇ ਦੋ ਕਿਲ੍ਹਿਆਂ ਵਿਚਕਾਰ ਸੁਨੇਹੇ ਭੇਜੇ ਜਾਂਦੇ ਸਨ?", "options": ["ਲਾਕਹਾਰਟ ਤੇ ਗੁਲਿਸਤਾਨ", "ਜਮਰੌਦ ਤੇ ਅਟਕ", "ਲਾਕਹਾਰਟ ਤੇ ਜਮਰੌਦ", "ਗੁਲਿਸਤਾਨ ਤੇ ਅਟਕ"], "explanation": "ਸਾਰਾਗੜ੍ਹੀ ਦੀ ਚੌਕੀ ਲਾਕਹਾਰਟ ਤੇ ਗੁਲਿਸਤਾਨ ਕਿਲ੍ਹਿਆਂ ਵਿਚਕਾਰ ਸੀ। ਇੱਥੋਂ ਸ਼ੀਸ਼ੇ ਰਾਹੀਂ ਸੂਰਜ ਦੀ ਰੌਸ਼ਨੀ ਦੇ ਸੰਕੇਤ ਦੇ ਕੇ ਸੁਨੇਹੇ ਭੇਜੇ ਜਾਂਦੇ ਸਨ।"}),
+  // https://bhuvan-app1.nrsc.gov.in/tourism/documents/HeritageWalk_Booklet.pdf#page=8
+  G("PGK-001-GAP-043","memorials","Hard",2,
+    {"stem": "Who designed the Saragarhi memorial in Amritsar?", "options": ["Sardar Bahadur Sobha Singh", "Le Corbusier", "Bhai Ram Singh", "Edwin Lutyens"], "explanation": "Bhai Ram Singh designed the Amritsar memorial. It was unveiled on 14 February 1902."},
+    {"stem": "अमृतसर में सारागढ़ी के शहीदों के स्मारक का नक्शा किसने बनाया था?", "options": ["सरदार बहादुर सोभा सिंह", "ली कोर्बुज़िए", "भाई राम सिंह", "एडविन लुटियंस"], "explanation": "इस स्मारक का नक्शा भाई राम सिंह ने बनाया था। इसका उद्घाटन 14 फ़रवरी 1902 को हुआ था।"},
+    {"stem": "ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਸਾਰਾਗੜ੍ਹੀ ਦੇ ਸ਼ਹੀਦਾਂ ਦੀ ਯਾਦਗਾਰ ਦਾ ਨਕਸ਼ਾ ਕਿਸ ਨੇ ਤਿਆਰ ਕੀਤਾ ਸੀ?", "options": ["ਸਰਦਾਰ ਬਹਾਦਰ ਸੋਭਾ ਸਿੰਘ", "ਲੀ ਕਾਰਬੂਜ਼ੀਏ", "ਭਾਈ ਰਾਮ ਸਿੰਘ", "ਐਡਵਿਨ ਲੁਟੀਅਨਜ਼"], "explanation": "ਇਸ ਯਾਦਗਾਰ ਦਾ ਨਕਸ਼ਾ ਭਾਈ ਰਾਮ ਸਿੰਘ ਨੇ ਤਿਆਰ ਕੀਤਾ ਸੀ। ਇਸ ਦਾ ਉਦਘਾਟਨ 14 ਫ਼ਰਵਰੀ 1902 ਨੂੰ ਹੋਇਆ ਸੀ।"}),
+  // https://ich.unesco.org/en/RL/traditional-brass-and-copper-craft-of-utensil-making-among-the-thatheras-of-jandiala-guru-punjab-india-00845
+  G("PGK-001-GAP-044","crafts","Easy",0,
+    {"stem": "UNESCO recognised the traditional craft of the Thatheras of which town in Punjab?", "options": ["Jandiala Guru", "Kartarpur", "Nakodar", "Nurmahal"], "explanation": "The Thatheras of Jandiala Guru make metal utensils by hand. UNESCO inscribed this craft on its list of intangible cultural heritage."},
+    {"stem": "पंजाब के किस कस्बे के ठठेरों की बर्तन बनाने की पारंपरिक कला को यूनेस्को ने मान्यता दी है?", "options": ["जंडियाला गुरु", "करतारपुर", "नकोदर", "नूरमहल"], "explanation": "जंडियाला गुरु के ठठेरे हाथ से धातु के बर्तन बनाते हैं। यूनेस्को ने उनकी इस पारंपरिक कला को मान्यता दी है।"},
+    {"stem": "ਯੂਨੈਸਕੋ ਨੇ ਪੰਜਾਬ ਦੇ ਕਿਸ ਕਸਬੇ ਦੇ ਠਠੇਰਿਆਂ ਦੀ ਕਲਾ ਨੂੰ ਮਾਨਤਾ ਦਿੱਤੀ ਹੈ?", "options": ["ਜੰਡਿਆਲਾ ਗੁਰੂ", "ਕਰਤਾਰਪੁਰ", "ਨਕੋਦਰ", "ਨੂਰਮਹਿਲ"], "explanation": "ਜੰਡਿਆਲਾ ਗੁਰੂ ਦੇ ਠਠੇਰੇ ਹੱਥੀਂ ਧਾਤ ਦੇ ਭਾਂਡੇ ਬਣਾਉਂਦੇ ਹਨ। ਯੂਨੈਸਕੋ ਨੇ ਉਨ੍ਹਾਂ ਦੀ ਇਸ ਕਲਾ ਨੂੰ ਮਾਨਤਾ ਦਿੱਤੀ ਹੈ।"}),
+  // https://ich.unesco.org/en/RL/traditional-brass-and-copper-craft-of-utensil-making-among-the-thatheras-of-jandiala-guru-punjab-india-00845
+  G("PGK-001-GAP-045","crafts","Medium",1,
+    {"stem": "Which two materials are traditionally used by the Thatheras of Jandiala Guru to make utensils?", "options": ["Copper and silver", "Brass and copper", "Brass and iron", "Iron and zinc"], "explanation": "The artisans hammer thin sheets of brass and copper into the shapes of bowls, plates and pots."},
+    {"stem": "जंडियाला गुरु के ठठेरे मुख्य रूप से किन दो धातुओं के बर्तन बनाते हैं?", "options": ["ताँबा और चाँदी", "पीतल और ताँबा", "पीतल और लोहा", "लोहा और जस्ता"], "explanation": "ठठेरे पीतल और ताँबे की पतली चादरों को हथौड़े से पीटकर बर्तनों का आकार देते हैं।"},
+    {"stem": "ਜੰਡਿਆਲਾ ਗੁਰੂ ਦੇ ਠਠੇਰੇ ਮੁੱਖ ਤੌਰ ’ਤੇ ਕਿਹੜੀਆਂ ਦੋ ਧਾਤਾਂ ਦੇ ਭਾਂਡੇ ਬਣਾਉਂਦੇ ਹਨ?", "options": ["ਤਾਂਬਾ ਤੇ ਚਾਂਦੀ", "ਪਿੱਤਲ ਤੇ ਤਾਂਬਾ", "ਪਿੱਤਲ ਤੇ ਲੋਹਾ", "ਲੋਹਾ ਤੇ ਜ਼ਿੰਕ"], "explanation": "ਠਠੇਰੇ ਪਿੱਤਲ ਤੇ ਤਾਂਬੇ ਦੀਆਂ ਪਤਲੀਆਂ ਚਾਦਰਾਂ ਨੂੰ ਹਥੌੜੇ ਨਾਲ ਕੁੱਟ ਕੇ ਭਾਂਡੇ ਬਣਾਉਂਦੇ ਹਨ।"}),
+  // https://ich.unesco.org/en/RL/traditional-brass-and-copper-craft-of-utensil-making-among-the-thatheras-of-jandiala-guru-punjab-india-00845
+  G("PGK-001-GAP-046","crafts","Medium",3,
+    {"stem": "In which year did UNESCO inscribe the craft of the Thatheras of Jandiala Guru on its intangible cultural heritage list?", "options": ["2010", "2012", "2016", "2014"], "explanation": "UNESCO inscribed the craft in 2014. The recognition covers the traditional skills involved in making utensils by hand."},
+    {"stem": "यूनेस्को ने जंडियाला गुरु के ठठेरों की कला को अमूर्त सांस्कृतिक विरासत की सूची में किस वर्ष शामिल किया था?", "options": ["2010", "2012", "2016", "2014"], "explanation": "यूनेस्को ने 2014 में इस कला को सूची में शामिल किया। यह मान्यता हाथ से बर्तन बनाने के पारंपरिक कौशल को मिली।"},
+    {"stem": "ਜੰਡਿਆਲਾ ਗੁਰੂ ਦੇ ਠਠੇਰਿਆਂ ਦੀ ਕਲਾ ਨੂੰ ਯੂਨੈਸਕੋ ਨੇ ਕਿਹੜੇ ਸਾਲ ਅਮੂਰਤ ਸੱਭਿਆਚਾਰਕ ਵਿਰਾਸਤ ਦੀ ਸੂਚੀ ਵਿੱਚ ਸ਼ਾਮਲ ਕੀਤਾ ਸੀ?", "options": ["2010", "2012", "2016", "2014"], "explanation": "ਯੂਨੈਸਕੋ ਨੇ 2014 ਵਿੱਚ ਇਸ ਕਲਾ ਨੂੰ ਸੂਚੀ ਵਿੱਚ ਸ਼ਾਮਲ ਕੀਤਾ ਸੀ। ਇਸ ਵਿੱਚ ਭਾਂਡੇ ਬਣਾਉਣ ਦੇ ਰਵਾਇਤੀ ਹੁਨਰ ਨੂੰ ਮਾਨਤਾ ਮਿਲੀ।"}),
+  // https://rsis.ramsar.org/sites/default/files/rsiswp_search/exports/Ramsar-Sites-annotated-summary-India.pdf
+  G("PGK-001-GAP-047","wetlands","Medium",2,
+    {"stem": "Which of these wetlands in Punjab was designated a Ramsar site first?", "options": ["Kanjli", "Ropar", "Harike", "Beas Conservation Reserve"], "explanation": "Harike was designated in 1990, Kanjli and Ropar in 2002, and Beas Conservation Reserve in 2019."},
+    {"stem": "पंजाब की इन आर्द्रभूमियों में से किसे सबसे पहले रामसर स्थल का दर्जा मिला था?", "options": ["कांजली", "रोपड़", "हरिके", "ब्यास कंज़र्वेशन रिज़र्व"], "explanation": "हरिके को 1990 में रामसर स्थल का दर्जा मिला। कांजली और रोपड़ को 2002 में तथा ब्यास कंज़र्वेशन रिज़र्व को 2019 में यह दर्जा मिला।"},
+    {"stem": "ਪੰਜਾਬ ਦੀਆਂ ਹੇਠ ਲਿਖੀਆਂ ਜਲਗਾਹਾਂ ਵਿੱਚੋਂ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਕਿਸ ਨੂੰ ਰਾਮਸਰ ਸਥਾਨ ਦਾ ਦਰਜਾ ਮਿਲਿਆ ਸੀ?", "options": ["ਕਾਂਜਲੀ", "ਰੋਪੜ", "ਹਰੀਕੇ", "ਬਿਆਸ ਕੰਜ਼ਰਵੇਸ਼ਨ ਰਿਜ਼ਰਵ"], "explanation": "ਹਰੀਕੇ ਨੂੰ 1990 ਵਿੱਚ ਰਾਮਸਰ ਸਥਾਨ ਦਾ ਦਰਜਾ ਮਿਲਿਆ ਸੀ। ਕਾਂਜਲੀ ਤੇ ਰੋਪੜ ਨੂੰ 2002 ਵਿੱਚ ਅਤੇ ਬਿਆਸ ਕੰਜ਼ਰਵੇਸ਼ਨ ਰਿਜ਼ਰਵ ਨੂੰ 2019 ਵਿੱਚ ਇਹ ਦਰਜਾ ਮਿਲਿਆ।"}),
+  // https://rsis.ramsar.org/sites/default/files/rsiswp_search/exports/Ramsar-Sites-annotated-summary-India.pdf
+  G("PGK-001-GAP-048","wetlands","Hard",1,
+    {"stem": "Why was a small barrage built on the Kali Bein in 1870?", "options": ["Power generation", "Irrigation", "Navigation", "Flood control"], "explanation": "The barrage stored water for irrigating fields. The resulting water body became the Kanjli wetland."},
+    {"stem": "1870 में काली बेईं पर बाँध बनाकर पानी इकट्ठा करने का मुख्य उद्देश्य क्या था?", "options": ["बिजली उत्पादन", "खेतों की सिंचाई", "नौका परिवहन", "बाढ़ नियंत्रण"], "explanation": "काली बेईं पर सिंचाई के लिए पानी इकट्ठा करने के उद्देश्य से एक छोटा बाँध बनाया गया था। इससे कांजली आर्द्रभूमि बनी।"},
+    {"stem": "1870 ਵਿੱਚ ਕਾਲੀ ਬੇਈਂ ਉੱਤੇ ਬੰਨ੍ਹ ਲਾ ਕੇ ਪਾਣੀ ਇਕੱਠਾ ਕਰਨ ਦਾ ਮੁੱਖ ਉਦੇਸ਼ ਕੀ ਸੀ?", "options": ["ਬਿਜਲੀ ਪੈਦਾ ਕਰਨਾ", "ਖੇਤਾਂ ਦੀ ਸਿੰਚਾਈ", "ਕਿਸ਼ਤੀਆਂ ਦੀ ਆਵਾਜਾਈ", "ਹੜ੍ਹਾਂ ਦੀ ਰੋਕਥਾਮ"], "explanation": "ਸਿੰਚਾਈ ਲਈ ਪਾਣੀ ਇਕੱਠਾ ਕਰਨ ਵਾਸਤੇ ਕਾਲੀ ਬੇਈਂ ਉੱਤੇ ਇੱਕ ਛੋਟਾ ਬੰਨ੍ਹ ਲਾਇਆ ਗਿਆ ਸੀ। ਇਸ ਤਰ੍ਹਾਂ ਕਾਂਜਲੀ ਜਲਗਾਹ ਬਣੀ।"}),
+  // https://rsis.ramsar.org/RISapp/files/RISrep/IN2408RIS_2002_en.pdf#page=2
+  G("PGK-001-GAP-049","wetlands","Hard",0,
+    {"stem": "Which animal was the focus of the reintroduction programme launched in the Beas in 2017?", "options": ["Gharial", "Indus river dolphin", "Otter", "Turtle"], "explanation": "The 2017 programme aimed to restore the gharial population in the Beas Conservation Reserve after decades of absence."},
+    {"stem": "2017 में ब्यास नदी में किस जीव को फिर से बसाने की योजना शुरू की गई थी?", "options": ["घड़ियाल", "सिंधु नदी की डॉल्फ़िन", "ऊदबिलाव", "कछुआ"], "explanation": "ब्यास कंज़र्वेशन रिज़र्व में 2017 में घड़ियालों को फिर से बसाने की योजना शुरू हुई। इस नदी से घड़ियाल कई दशक पहले लुप्त हो गए थे।"},
+    {"stem": "2017 ਵਿੱਚ ਬਿਆਸ ਦਰਿਆ ਵਿੱਚ ਕਿਸ ਜੀਵ ਨੂੰ ਮੁੜ ਵਸਾਉਣ ਦੀ ਯੋਜਨਾ ਸ਼ੁਰੂ ਕੀਤੀ ਗਈ ਸੀ?", "options": ["ਘੜਿਆਲ", "ਸਿੰਧੂ ਦਰਿਆ ਦੀ ਡੌਲਫਿਨ", "ਜਲ ਕੁੱਤਾ", "ਕੱਛੂਕੁੰਮਾ"], "explanation": "ਬਿਆਸ ਕੰਜ਼ਰਵੇਸ਼ਨ ਰਿਜ਼ਰਵ ਵਿੱਚ 2017 ਵਿੱਚ ਘੜਿਆਲਾਂ ਨੂੰ ਮੁੜ ਵਸਾਉਣ ਦੀ ਯੋਜਨਾ ਸ਼ੁਰੂ ਹੋਈ ਸੀ। ਇਸ ਦਰਿਆ ਵਿੱਚੋਂ ਘੜਿਆਲ ਕਈ ਦਹਾਕੇ ਪਹਿਲਾਂ ਲੋਪ ਹੋ ਗਏ ਸਨ।"}),
+  // https://rsis.ramsar.org/sites/default/files/rsiswp_search/exports/Ramsar-Sites-annotated-summary-India.pdf
+  G("PGK-001-GAP-050","wetlands","Medium",2,
+    {"stem": "Which wetland was formed by the construction of a barrage on the Sutlej in 1952?", "options": ["Kanjli", "Beas Conservation Reserve", "Ropar", "Keshopur-Miani"], "explanation": "The barrage that formed Ropar wetland diverted water from the Sutlej for drinking and irrigation."},
+    {"stem": "1952 में सतलुज पर बैराज बनने से कौन-सी आर्द्रभूमि बनी थी?", "options": ["कांजली", "ब्यास कंज़र्वेशन रिज़र्व", "रोपड़", "केशोपुर-मियानी"], "explanation": "रोपड़ आर्द्रभूमि सतलुज पर बैराज बनने से बनी। इस बैराज का उद्देश्य पेयजल और सिंचाई के लिए पानी उपलब्ध कराना था।"},
+    {"stem": "1952 ਵਿੱਚ ਸਤਲੁਜ ਉੱਤੇ ਬੈਰਾਜ ਬਣਨ ਨਾਲ ਕਿਹੜੀ ਜਲਗਾਹ ਹੋਂਦ ਵਿੱਚ ਆਈ?", "options": ["ਕਾਂਜਲੀ", "ਬਿਆਸ ਕੰਜ਼ਰਵੇਸ਼ਨ ਰਿਜ਼ਰਵ", "ਰੋਪੜ", "ਕੇਸ਼ੋਪੁਰ-ਮਿਆਣੀ"], "explanation": "ਰੋਪੜ ਜਲਗਾਹ ਸਤਲੁਜ ਉੱਤੇ ਬੈਰਾਜ ਬਣਨ ਨਾਲ ਹੋਂਦ ਵਿੱਚ ਆਈ। ਇਹ ਬੈਰਾਜ ਪੀਣ ਵਾਲੇ ਪਾਣੀ ਦੀ ਸਪਲਾਈ ਤੇ ਖੇਤਾਂ ਦੀ ਸਿੰਚਾਈ ਲਈ ਬਣਾਇਆ ਗਿਆ ਸੀ।"}),
+  // https://pspcl.in/Otherlinks/ghtp-lehra-mohabat.aspx
+  G("PGK-001-GAP-051","energy","Easy",3,
+    {"stem": "Where is the Guru Hargobind Thermal Plant located?", "options": ["Ghanauli", "Rajpura", "Goindwal Sahib", "Lehra Mohabbat"], "explanation": "The plant is at Lehra Mohabbat in Bathinda district. Its installed capacity is 920 MW."},
+    {"stem": "गुरु हरगोबिंद ताप विद्युत संयंत्र कहाँ स्थित है?", "options": ["घनौली", "राजपुरा", "गोइंदवाल साहिब", "लहरा मुहब्बत"], "explanation": "यह संयंत्र बठिंडा ज़िले के लहरा मुहब्बत में है। इसकी स्थापित क्षमता 920 मेगावाट है।"},
+    {"stem": "ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਥਰਮਲ ਪਲਾਂਟ ਕਿੱਥੇ ਸਥਿਤ ਹੈ?", "options": ["ਘਨੌਲੀ", "ਰਾਜਪੁਰਾ", "ਗੋਇੰਦਵਾਲ ਸਾਹਿਬ", "ਲਹਿਰਾ ਮੁਹੱਬਤ"], "explanation": "ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਥਰਮਲ ਪਲਾਂਟ ਬਠਿੰਡਾ ਜ਼ਿਲ੍ਹੇ ਦੇ ਲਹਿਰਾ ਮੁਹੱਬਤ ਵਿੱਚ ਹੈ। ਇਸ ਦੀ ਬਿਜਲੀ ਪੈਦਾ ਕਰਨ ਦੀ ਸਮਰੱਥਾ 920 ਮੈਗਾਵਾਟ ਹੈ।"}),
+  // https://pspcl.in/Otherlinks/guru-gobind-singh-super-thermal-plant-ropar.aspx
+  G("PGK-001-GAP-052","energy","Medium",2,
+    {"stem": "Which thermal power plant is near Ghanauli village in Rupnagar district?", "options": ["Guru Nanak Dev Thermal Plant", "Guru Hargobind Thermal Plant", "Guru Gobind Singh Super Thermal Plant", "Guru Amardas Thermal Plant"], "explanation": "Guru Gobind Singh Super Thermal Plant is near Ghanauli, about 12 kilometres from Ropar."},
+    {"stem": "रोपड़ के पास घनौली में कौन-सा ताप विद्युत संयंत्र है?", "options": ["गुरु नानक देव थर्मल प्लांट", "गुरु हरगोबिंद थर्मल प्लांट", "गुरु गोबिंद सिंह सुपर थर्मल प्लांट", "गुरु अमरदास थर्मल प्लांट"], "explanation": "गुरु गोबिंद सिंह सुपर थर्मल प्लांट रोपड़ से लगभग 12 किलोमीटर दूर घनौली गाँव के पास है।"},
+    {"stem": "ਰੋਪੜ ਨੇੜੇ ਘਨੌਲੀ ਵਿਖੇ ਕਿਹੜਾ ਥਰਮਲ ਪਲਾਂਟ ਹੈ?", "options": ["ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਥਰਮਲ ਪਲਾਂਟ", "ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਥਰਮਲ ਪਲਾਂਟ", "ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਸੁਪਰ ਥਰਮਲ ਪਲਾਂਟ", "ਗੁਰੂ ਅਮਰਦਾਸ ਥਰਮਲ ਪਲਾਂਟ"], "explanation": "ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਸੁਪਰ ਥਰਮਲ ਪਲਾਂਟ ਰੋਪੜ ਤੋਂ ਲਗਭਗ 12 ਕਿਲੋਮੀਟਰ ਦੂਰ ਘਨੌਲੀ ਪਿੰਡ ਨੇੜੇ ਹੈ।"}),
+  // https://bbmb.gov.in/dehar.htm
+  G("PGK-001-GAP-053","energy","Hard",1,
+    {"stem": "What is the installed capacity of the Dehar Power House on the Beas–Sutlej Link?", "options": ["660 MW", "990 MW", "825 MW", "920 MW"], "explanation": "The power house has six generating units of 165 MW each. Together they provide 990 MW of installed capacity."},
+    {"stem": "ब्यास–सतलुज लिंक परियोजना के देहर बिजलीघर की कुल स्थापित क्षमता कितनी है?", "options": ["660 मेगावाट", "990 मेगावाट", "825 मेगावाट", "920 मेगावाट"], "explanation": "देहर बिजलीघर में 165 मेगावाट की 6 इकाइयाँ हैं। इनकी कुल क्षमता 990 मेगावाट है।"},
+    {"stem": "ਦੇਹਰ ਪਣ-ਬਿਜਲੀ ਘਰ ਦੀ ਕੁੱਲ ਸਥਾਪਿਤ ਸਮਰੱਥਾ ਕਿੰਨੀ ਹੈ?", "options": ["660 ਮੈਗਾਵਾਟ", "990 ਮੈਗਾਵਾਟ", "825 ਮੈਗਾਵਾਟ", "920 ਮੈਗਾਵਾਟ"], "explanation": "ਬਿਆਸ–ਸਤਲੁਜ ਲਿੰਕ ਪ੍ਰਾਜੈਕਟ ਅਧੀਨ ਬਣੇ ਇਸ ਬਿਜਲੀ ਘਰ ਵਿੱਚ 165 ਮੈਗਾਵਾਟ ਦੇ 6 ਯੂਨਿਟ ਹਨ। ਇਨ੍ਹਾਂ ਦੀ ਕੁੱਲ ਸਮਰੱਥਾ 990 ਮੈਗਾਵਾਟ ਹੈ।"}),
+  // https://cdn.s3waas.gov.in/s330bb3825e8f631cc6075c0f87bb4978c/uploads/2021/02/2021020891.pdf#page=4
+  G("PGK-001-GAP-054","sikhHistory","Medium",0,
+    {"stem": "Where did the Chhota Ghallughara take place?", "options": ["The marshes of Kahnuwan", "Kup Rohira", "The plain of Chappar Chiri", "Gurdas Nangal"], "explanation": "The Chhota Ghallughara took place in the Kahnuwan area of Gurdaspur in 1746, when Yahya Khan was governor of Lahore."},
+    {"stem": "छोटा घल्लूघारा कहाँ हुआ था?", "options": ["काहनूवान के दलदली क्षेत्र में", "कुप्प रोहीड़ा में", "चप्पड़चिड़ी के मैदान में", "गुरदास नंगल में"], "explanation": "छोटा घल्लूघारा 1746 में गुरदासपुर के काहनूवान क्षेत्र में हुआ था। उस समय याहिया ख़ान लाहौर का सूबेदार था।"},
+    {"stem": "ਛੋਟਾ ਘੱਲੂਘਾਰਾ ਕਿੱਥੇ ਵਾਪਰਿਆ ਸੀ?", "options": ["ਕਾਹਨੂੰਵਾਨ ਦੇ ਛੰਭ ਵਿੱਚ", "ਕੁੱਪ ਰੋਹੀੜੇ ਵਿਖੇ", "ਚੱਪੜਚਿੜੀ ਦੇ ਮੈਦਾਨ ਵਿੱਚ", "ਗੁਰਦਾਸ ਨੰਗਲ ਵਿਖੇ"], "explanation": "ਛੋਟਾ ਘੱਲੂਘਾਰਾ 1746 ਵਿੱਚ ਗੁਰਦਾਸਪੁਰ ਦੇ ਕਾਹਨੂੰਵਾਨ ਇਲਾਕੇ ਵਿੱਚ ਵਾਪਰਿਆ ਸੀ। ਉਸ ਵੇਲੇ ਯਾਹੀਆ ਖ਼ਾਨ ਲਾਹੌਰ ਦਾ ਸੂਬੇਦਾਰ ਸੀ।"}),
+  // https://www.utsav.gov.in/view-event/wadda-ghallughara-kup-rohira-sangrur
+  G("PGK-001-GAP-055","sikhHistory","Medium",3,
+    {"stem": "In which year did the Vadda Ghallughara take place at Kup Rohira?", "options": ["1746", "1757", "1761", "1762"], "explanation": "The Vadda Ghallughara took place at Kup Rohira in 1762, sixteen years after the Chhota Ghallughara."},
+    {"stem": "कुप्प रोहीड़ा में बड़ा घल्लूघारा किस वर्ष हुआ था?", "options": ["1746", "1757", "1761", "1762"], "explanation": "बड़ा घल्लूघारा 1762 में कुप्प रोहीड़ा में हुआ था। यह छोटे घल्लूघारे के 16 वर्ष बाद की घटना थी।"},
+    {"stem": "ਕੁੱਪ ਰੋਹੀੜੇ ਵਿਖੇ ਵੱਡਾ ਘੱਲੂਘਾਰਾ ਕਿਹੜੇ ਸਾਲ ਵਾਪਰਿਆ ਸੀ?", "options": ["1746", "1757", "1761", "1762"], "explanation": "ਵੱਡਾ ਘੱਲੂਘਾਰਾ 1762 ਵਿੱਚ ਕੁੱਪ ਰੋਹੀੜੇ ਵਿਖੇ ਵਾਪਰਿਆ ਸੀ। ਇਹ ਛੋਟੇ ਘੱਲੂਘਾਰੇ ਤੋਂ 16 ਸਾਲ ਬਾਅਦ ਦੀ ਘਟਨਾ ਹੈ।"}),
+  // https://gurdaspur.nic.in/tourist-place/chhota-ghallughara/
+  G("PGK-001-GAP-056","sikhHistory","Hard",1,
+    {"stem": "Who was the diwan of Lahore governor Yahya Khan at the time of the Chhota Ghallughara?", "options": ["Jaspat Rai", "Lakhpat Rai", "Kaura Mal", "Dina Nath"], "explanation": "Lakhpat Rai was Yahya Khan’s diwan. His brother Jaspat Rai was the jagirdar of Eminabad."},
+    {"stem": "छोटे घल्लूघारे के समय लाहौर के सूबेदार याहिया ख़ान का दीवान कौन था?", "options": ["जसपत राय", "लखपत राय", "कौड़ा मल", "दीना नाथ"], "explanation": "लखपत राय याहिया ख़ान का दीवान था। उसका भाई जसपत राय ऐमनाबाद का जागीरदार था।"},
+    {"stem": "ਛੋਟੇ ਘੱਲੂਘਾਰੇ ਸਮੇਂ ਲਾਹੌਰ ਦੇ ਸੂਬੇਦਾਰ ਯਾਹੀਆ ਖ਼ਾਨ ਦਾ ਦੀਵਾਨ ਕੌਣ ਸੀ?", "options": ["ਜਸਪਤ ਰਾਏ", "ਲਖਪਤ ਰਾਏ", "ਕੌੜਾ ਮੱਲ", "ਦੀਨਾ ਨਾਥ"], "explanation": "ਲਖਪਤ ਰਾਏ ਯਾਹੀਆ ਖ਼ਾਨ ਦਾ ਦੀਵਾਨ ਸੀ। ਜਸਪਤ ਰਾਏ ਉਸ ਦਾ ਭਰਾ ਸੀ ਤੇ ਐਮਨਾਬਾਦ ਦਾ ਜਾਗੀਰਦਾਰ ਸੀ।"}),
+  // https://ignca.gov.in/Asi_data/7695.pdf#page=133
+  G("PGK-001-GAP-057","treaties","Medium",2,
+    {"stem": "Under the 1849 Treaty of Lahore, to whom was Maharaja Duleep Singh to surrender the Koh-i-Noor?", "options": ["The East India Company", "The British Resident at Lahore", "The Queen of England", "The Maharaja of Jammu"], "explanation": "Article III specified the Queen of England as the recipient of the diamond. A separate article dealt with other property of the Lahore state."},
+    {"stem": "1849 की लाहौर संधि के अनुसार महाराजा दलीप सिंह को कोहिनूर हीरा किसे सौंपना था?", "options": ["ईस्ट इंडिया कंपनी को", "लाहौर के रेज़िडेंट को", "इंग्लैंड की महारानी को", "जम्मू के महाराजा को"], "explanation": "संधि की तीसरी धारा में कोहिनूर हीरा इंग्लैंड की महारानी को सौंपने की शर्त थी। लाहौर राज्य की अन्य संपत्ति का उल्लेख अलग धारा में था।"},
+    {"stem": "1849 ਦੀ ਲਾਹੌਰ ਸੰਧੀ ਅਨੁਸਾਰ ਮਹਾਰਾਜਾ ਦਲੀਪ ਸਿੰਘ ਨੇ ਕੋਹਿਨੂਰ ਹੀਰਾ ਕਿਸ ਨੂੰ ਸੌਂਪਣਾ ਸੀ?", "options": ["ਈਸਟ ਇੰਡੀਆ ਕੰਪਨੀ ਨੂੰ", "ਲਾਹੌਰ ਦੇ ਰੈਜ਼ੀਡੈਂਟ ਨੂੰ", "ਇੰਗਲੈਂਡ ਦੀ ਮਹਾਰਾਣੀ ਨੂੰ", "ਜੰਮੂ ਦੇ ਮਹਾਰਾਜੇ ਨੂੰ"], "explanation": "ਸੰਧੀ ਦੀ ਤੀਜੀ ਧਾਰਾ ਵਿੱਚ ਕੋਹਿਨੂਰ ਹੀਰਾ ਇੰਗਲੈਂਡ ਦੀ ਮਹਾਰਾਣੀ ਨੂੰ ਸੌਂਪਣ ਦੀ ਸ਼ਰਤ ਸੀ। ਲਾਹੌਰ ਰਾਜ ਦੀ ਹੋਰ ਜਾਇਦਾਦ ਬਾਰੇ ਵੱਖਰੀ ਧਾਰਾ ਸੀ।"}),
+  // https://ferozepur.nic.in/tourist-place/the-national-martyrs-memorial-hussainiwala-border/
+  G("PGK-001-GAP-058","movements","Easy",3,
+    {"stem": "Who joined Bhagat Singh in throwing bombs in the Central Legislative Assembly on 8 April 1929?", "options": ["Sukhdev", "Rajguru", "Chandra Shekhar Azad", "Batukeshwar Dutt"], "explanation": "Bhagat Singh and Batukeshwar Dutt carried out the Assembly protest in Delhi. Sukhdev and Rajguru were executed with Bhagat Singh in the Lahore conspiracy case."},
+    {"stem": "8 अप्रैल 1929 को केंद्रीय विधान सभा में भगत सिंह के साथ बम फेंकने वाले क्रांतिकारी कौन थे?", "options": ["सुखदेव", "राजगुरु", "चंद्रशेखर आज़ाद", "बटुकेश्वर दत्त"], "explanation": "भगत सिंह और बटुकेश्वर दत्त ने दिल्ली की केंद्रीय विधान सभा में बम फेंके थे। सुखदेव और राजगुरु को भगत सिंह के साथ लाहौर षड्यंत्र मामले में फाँसी दी गई थी।"},
+    {"stem": "8 ਅਪਰੈਲ 1929 ਨੂੰ ਕੇਂਦਰੀ ਵਿਧਾਨ ਸਭਾ ਵਿੱਚ ਭਗਤ ਸਿੰਘ ਨਾਲ ਬੰਬ ਸੁੱਟਣ ਵਾਲਾ ਕ੍ਰਾਂਤੀਕਾਰੀ ਕੌਣ ਸੀ?", "options": ["ਸੁਖਦੇਵ", "ਰਾਜਗੁਰੂ", "ਚੰਦਰ ਸ਼ੇਖਰ ਆਜ਼ਾਦ", "ਬਟੁਕੇਸ਼ਵਰ ਦੱਤ"], "explanation": "ਭਗਤ ਸਿੰਘ ਤੇ ਬਟੁਕੇਸ਼ਵਰ ਦੱਤ ਨੇ ਦਿੱਲੀ ਦੀ ਕੇਂਦਰੀ ਵਿਧਾਨ ਸਭਾ ਵਿੱਚ ਬੰਬ ਸੁੱਟੇ ਸਨ। ਸੁਖਦੇਵ ਤੇ ਰਾਜਗੁਰੂ ਨੂੰ ਭਗਤ ਸਿੰਘ ਨਾਲ ਲਾਹੌਰ ਸਾਜ਼ਿਸ਼ ਕੇਸ ਵਿੱਚ ਫਾਂਸੀ ਹੋਈ ਸੀ।"}),
+  // https://ferozepur.nic.in/tourist-place/the-national-martyrs-memorial-hussainiwala-border/
+  G("PGK-001-GAP-059","memorials","Medium",0,
+    {"stem": "Where was Batukeshwar Dutt cremated in accordance with his last wish?", "options": ["Hussainiwala", "Khatkar Kalan", "Sunam", "Sarabha"], "explanation": "Dutt died in Delhi in 1965. He had asked to be cremated at Hussainiwala, the cremation site of Bhagat Singh, Rajguru and Sukhdev."},
+    {"stem": "बटुकेश्वर दत्त की अंतिम इच्छा के अनुसार उनका अंतिम संस्कार कहाँ किया गया था?", "options": ["हुसैनीवाला", "खटकड़ कलाँ", "सुनाम", "सराभा"], "explanation": "बटुकेश्वर दत्त का निधन 1965 में दिल्ली में हुआ था। उनकी इच्छा के अनुसार उनका अंतिम संस्कार हुसैनीवाला में किया गया।"},
+    {"stem": "ਬਟੁਕੇਸ਼ਵਰ ਦੱਤ ਦੀ ਅੰਤਿਮ ਇੱਛਾ ਅਨੁਸਾਰ ਉਨ੍ਹਾਂ ਦਾ ਸਸਕਾਰ ਕਿੱਥੇ ਕੀਤਾ ਗਿਆ ਸੀ?", "options": ["ਹੁਸੈਨੀਵਾਲਾ", "ਖਟਕੜ ਕਲਾਂ", "ਸੁਨਾਮ", "ਸਰਾਭਾ"], "explanation": "ਬਟੁਕੇਸ਼ਵਰ ਦੱਤ ਦਾ ਦਿਹਾਂਤ 1965 ਵਿੱਚ ਦਿੱਲੀ ਵਿਖੇ ਹੋਇਆ ਸੀ। ਉਨ੍ਹਾਂ ਦੀ ਇੱਛਾ ਅਨੁਸਾਰ ਉਨ੍ਹਾਂ ਦਾ ਸਸਕਾਰ ਹੁਸੈਨੀਵਾਲਾ ਵਿਖੇ ਕੀਤਾ ਗਿਆ।"}),
+  // https://www.sahitya-akademi.gov.in/awards/akademi%20samman_suchi.jsp
+  G("PGK-001-GAP-060","literature","Easy",3,
+    {"stem": "Who wrote the Punjabi novel Kothe Kharak Singh?", "options": ["Gurdial Singh", "Jaswant Singh Kanwal", "Nanak Singh", "Ram Sarup Ankhi"], "explanation": "Ram Sarup Ankhi received the 1987 Sahitya Akademi Award for his novel Kothe Kharak Singh."},
+    {"stem": "‘कोठे खड़क सिंह’ उपन्यास के लेखक कौन हैं?", "options": ["गुरदयाल सिंह", "जसवंत सिंह कंवल", "नानक सिंह", "राम सरूप अणखी"], "explanation": "‘कोठे खड़क सिंह’ राम सरूप अणखी का उपन्यास है। इसके लिए उन्हें 1987 में साहित्य अकादेमी पुरस्कार मिला था।"},
+    {"stem": "‘ਕੋਠੇ ਖੜਕ ਸਿੰਘ’ ਨਾਵਲ ਕਿਸ ਨੇ ਲਿਖਿਆ ਹੈ?", "options": ["ਗੁਰਦਿਆਲ ਸਿੰਘ", "ਜਸਵੰਤ ਸਿੰਘ ਕੰਵਲ", "ਨਾਨਕ ਸਿੰਘ", "ਰਾਮ ਸਰੂਪ ਅਣਖੀ"], "explanation": "‘ਕੋਠੇ ਖੜਕ ਸਿੰਘ’ ਰਾਮ ਸਰੂਪ ਅਣਖੀ ਦਾ ਨਾਵਲ ਹੈ। ਇਸ ਨਾਵਲ ਲਈ ਉਨ੍ਹਾਂ ਨੂੰ 1987 ਵਿੱਚ ਸਾਹਿਤ ਅਕਾਦਮੀ ਪੁਰਸਕਾਰ ਮਿਲਿਆ ਸੀ।"}),
+  // https://www.sahitya-akademi.gov.in/awards/akademi%20samman_suchi.jsp
+  G("PGK-001-GAP-061","literature","Medium",0,
+    {"stem": "Which poetry collection earned Surjit Patar the Sahitya Akademi Award?", "options": ["Hanere Vich Sulagdi Varnmala", "Jhanan Di Raat", "Kone Da Suraj", "Jugnu Deeva Te Darya"], "explanation": "Surjit Patar received the award in 1993 for Hanere Vich Sulagdi Varnmala. Jhanan Di Raat was written by Harinder Singh Mehboob."},
+    {"stem": "सुरजीत पातर को किस कविता-संग्रह के लिए साहित्य अकादेमी पुरस्कार मिला था?", "options": ["हनेरे विच सुलगदी वर्णमाला", "झनाँ दी रात", "कोने दा सूरज", "जुगनू दीवा ते दरिया"], "explanation": "सुरजीत पातर को 1993 में ‘हनेरे विच सुलगदी वर्णमाला’ के लिए यह पुरस्कार मिला था। ‘झनाँ दी रात’ हरिंदर सिंह महिबूब की रचना है।"},
+    {"stem": "ਸੁਰਜੀਤ ਪਾਤਰ ਨੂੰ ਕਿਸ ਕਾਵਿ-ਸੰਗ੍ਰਹਿ ਲਈ ਸਾਹਿਤ ਅਕਾਦਮੀ ਪੁਰਸਕਾਰ ਮਿਲਿਆ ਸੀ?", "options": ["ਹਨੇਰੇ ਵਿੱਚ ਸੁਲਗਦੀ ਵਰਣਮਾਲਾ", "ਝਨਾਂ ਦੀ ਰਾਤ", "ਕੋਨੇ ਦਾ ਸੂਰਜ", "ਜੁਗਨੂੰ ਦੀਵਾ ਤੇ ਦਰਿਆ"], "explanation": "ਸੁਰਜੀਤ ਪਾਤਰ ਨੂੰ 1993 ਵਿੱਚ ‘ਹਨੇਰੇ ਵਿੱਚ ਸੁਲਗਦੀ ਵਰਣਮਾਲਾ’ ਲਈ ਇਹ ਪੁਰਸਕਾਰ ਮਿਲਿਆ ਸੀ। ‘ਝਨਾਂ ਦੀ ਰਾਤ’ ਹਰਿੰਦਰ ਸਿੰਘ ਮਹਿਬੂਬ ਦੀ ਰਚਨਾ ਹੈ।"}),
+  // https://www.sahitya-akademi.gov.in/awards/akademi%20samman_suchi.jsp
+  G("PGK-001-GAP-062","literature","Medium",2,
+    {"stem": "What kind of work is Waryam Singh Sandhu’s Chauthi Koot?", "options": ["A novel", "A play", "A short-story collection", "A poetry collection"], "explanation": "Chauthi Koot is a collection of short stories. It won Waryam Singh Sandhu the Sahitya Akademi Award in 2000."},
+    {"stem": "वरियाम सिंह संधू की पुस्तक ‘चौथी कूट’ किस साहित्यिक विधा की रचना है?", "options": ["उपन्यास", "नाटक", "कहानी", "कविता"], "explanation": "‘चौथी कूट’ वरियाम सिंह संधू का कहानी-संग्रह है। इसके लिए उन्हें 2000 में साहित्य अकादेमी पुरस्कार मिला था।"},
+    {"stem": "ਵਰਿਆਮ ਸਿੰਘ ਸੰਧੂ ਦੀ ਪੁਸਤਕ ‘ਚੌਥੀ ਕੂਟ’ ਕਿਹੜੀ ਸਾਹਿਤਕ ਵਿਧਾ ਨਾਲ ਸਬੰਧਤ ਹੈ?", "options": ["ਨਾਵਲ", "ਨਾਟਕ", "ਕਹਾਣੀ", "ਕਵਿਤਾ"], "explanation": "‘ਚੌਥੀ ਕੂਟ’ ਵਰਿਆਮ ਸਿੰਘ ਸੰਧੂ ਦਾ ਕਹਾਣੀ-ਸੰਗ੍ਰਹਿ ਹੈ। ਇਸ ਲਈ ਉਨ੍ਹਾਂ ਨੂੰ 2000 ਵਿੱਚ ਸਾਹਿਤ ਅਕਾਦਮੀ ਪੁਰਸਕਾਰ ਮਿਲਿਆ ਸੀ।"}),
+  // https://www.sahitya-akademi.gov.in/awards/akademi%20samman_suchi.jsp
+  G("PGK-001-GAP-063","literature","Hard",1,
+    {"stem": "Which Punjabi author is correctly matched with the work?", "options": ["Manmohan — Maat Lok", "Mitter Sain Meet — Sudhar Ghar", "Jaswinder Singh — Nirvaan", "Mohanjit — Agarbatti"], "explanation": "Mitter Sain Meet wrote Sudhar Ghar. The authors of Maat Lok, Nirvaan and Agarbatti are Jaswinder Singh, Manmohan and Jaswinder respectively."},
+    {"stem": "इनमें से लेखक और कृति की कौन-सी जोड़ी सही है?", "options": ["मनमोहन — मात लोक", "मित्तर सैन मीत — सुधार घर", "जसविंदर सिंह — निर्वाण", "मोहनजीत — अगरबत्ती"], "explanation": "‘सुधार घर’ मित्तर सैन मीत का उपन्यास है। ‘मात लोक’ जसविंदर सिंह की, ‘निर्वाण’ मनमोहन की और ‘अगरबत्ती’ जसविंदर की रचना है।"},
+    {"stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ਲੇਖਕ–ਰਚਨਾ ਜੋੜੀ ਸਹੀ ਹੈ?", "options": ["ਮਨਮੋਹਨ — ਮਾਤ ਲੋਕ", "ਮਿੱਤਰ ਸੈਨ ਮੀਤ — ਸੁਧਾਰ ਘਰ", "ਜਸਵਿੰਦਰ ਸਿੰਘ — ਨਿਰਵਾਣ", "ਮੋਹਨਜੀਤ — ਅਗਰਬੱਤੀ"], "explanation": "‘ਸੁਧਾਰ ਘਰ’ ਮਿੱਤਰ ਸੈਨ ਮੀਤ ਦਾ ਨਾਵਲ ਹੈ। ‘ਮਾਤ ਲੋਕ’ ਜਸਵਿੰਦਰ ਸਿੰਘ ਦੀ, ‘ਨਿਰਵਾਣ’ ਮਨਮੋਹਨ ਦੀ ਅਤੇ ‘ਅਗਰਬੱਤੀ’ ਜਸਵਿੰਦਰ ਦੀ ਰਚਨਾ ਹੈ।"}),
 ]);
 
 export function generatePgkSyllabusGapReviewV1(locale: PgkGapLocaleV1): readonly PgkGapQuestionV1[] {
