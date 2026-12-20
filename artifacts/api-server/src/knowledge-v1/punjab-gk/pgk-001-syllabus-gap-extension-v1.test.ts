@@ -7,8 +7,8 @@ import {
 const locales = ["en", "hi", "pa"] as const;
 const all = locales.map((l) => generatePgkSyllabusGapReviewV1(l));
 
-assert.equal(PGK_001_SYLLABUS_GAP_CONCEPTS_V1.length, 237);
-for (const rows of all) assert.equal(rows.length, 237);
+assert.equal(PGK_001_SYLLABUS_GAP_CONCEPTS_V1.length, 287);
+for (const rows of all) assert.equal(rows.length, 287);
 
 const ids = new Set<string>();
 for (const rows of all) {
@@ -55,7 +55,7 @@ for (const rows of all) {
 }
 
 for (const rows of all) {
-  const batch = rows.slice(177);
+  const batch = rows.slice(177, 237);
   assert.equal(batch.length, 60);
   for (const [i, q] of batch.entries()) {
     assert.equal(q.questionId, "PGK-001-GAP-" + (178 + i) + "-" + q.locale.toUpperCase());
@@ -66,8 +66,20 @@ for (const rows of all) {
 assert.deepEqual(all.map(rows => rows[10].options[rows[10].correctIndex]),
   ["Abyat-e-Bahu", "अबयात-ए-बाहू", "ਅਬਿਆਤ-ਏ-ਬਾਹੂ"]);
 
+// Five consecutive entries per Sikh Guru, beginning with Guru Nanak.
+for (const rows of all) {
+  const batch = rows.slice(237, 287);
+  assert.equal(batch.length, 50);
+  for (const [i, q] of batch.entries()) {
+    assert.equal(q.questionId, "PGK-001-GAP-" + (238 + i) + "-" + q.locale.toUpperCase());
+    assert.equal(q.cpId, "PGK-001-CP-012");
+    assert.equal(q.topic, "gurus");
+    assert.equal(rows.filter(row => row.stem === q.stem).length, 1);
+  }
+}
+
 // Cross-locale parity.
-for (let i = 0; i < 237; i += 1) {
+for (let i = 0; i < 287; i += 1) {
   const [e, h, p] = [all[0][i], all[1][i], all[2][i]];
   assert.equal(h.correctIndex, e.correctIndex);
   assert.equal(p.correctIndex, e.correctIndex);
@@ -83,4 +95,4 @@ const pos = [0, 0, 0, 0];
 for (const q of all[0]) pos[q.correctIndex] += 1;
 assert.ok(Math.max(...pos) - Math.min(...pos) <= 1, `answer position skew ${pos.join(",")}`);
 
-console.log("PGK-001 syllabus gap extension: 237 concepts x 3 locales OK", pos.join(","));
+console.log("PGK-001 syllabus gap extension: 287 concepts x 3 locales OK", pos.join(","));
