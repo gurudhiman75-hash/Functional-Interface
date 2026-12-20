@@ -1,6 +1,6 @@
 export type PgkGapLocaleV1 = "en" | "hi" | "pa";
 export type PgkGapDifficultyV1 = "Easy" | "Medium" | "Hard";
-export type PgkGapTopicV1 = "granth" | "sufi" | "water" | "dialect" | "movements" | "press" | "gurus" | "banda" | "treaties" | "patronage" | "sikhEmpire" | "angloSikhWars" | "britishPunjab" | "partition" | "chiefMinisters" | "governors" | "politicalHistory" | "districtHistory" | "greenRevolution" | "pepsu" | "chandigarh" | "punjabiSuba" | "reorganisation" | "postIndependence" | "crops" | "frontier" | "memorials" | "crafts" | "wetlands" | "energy" | "sikhHistory" | "literature" | "birthCustoms" | "weddingCustoms" | "mourning" | "festivals" | "regionalFairs" | "socialCustoms" | "customsReview" | "bhakti" | "sikhTeachings" | "udasis" | "gurbani" | "sikhInstitutions";
+export type PgkGapTopicV1 = "granth" | "sufi" | "water" | "dialect" | "movements" | "press" | "gurus" | "banda" | "treaties" | "patronage" | "sikhEmpire" | "angloSikhWars" | "britishPunjab" | "partition" | "earlyArchaeology" | "vedicPunjab" | "taxilaAndAlexander" | "mauryanAndIndoGreek" | "ancientDynasties" | "shahisAndGhurids" | "sultanateFrontier" | "sufiCentres" | "mughalTransition" | "imperialRoutes" | "mughalPunjab" | "lateMughalPunjab" | "chiefMinisters" | "governors" | "politicalHistory" | "districtHistory" | "greenRevolution" | "pepsu" | "chandigarh" | "punjabiSuba" | "reorganisation" | "postIndependence" | "crops" | "frontier" | "memorials" | "crafts" | "wetlands" | "energy" | "sikhHistory" | "literature" | "birthCustoms" | "weddingCustoms" | "mourning" | "festivals" | "regionalFairs" | "socialCustoms" | "customsReview" | "bhakti" | "sikhTeachings" | "udasis" | "gurbani" | "sikhInstitutions";
 
 type GapLocalizedV1 = Readonly<{ stem: string; options: readonly [string, string, string, string]; explanation: string }>;
 
@@ -55,6 +55,18 @@ export const PGK_001_SYLLABUS_GAP_CP_BY_TOPIC_V1 = Object.freeze({
   angloSikhWars: "PGK-001-CP-016",
   britishPunjab: "PGK-001-CP-017",
   partition: "PGK-001-CP-018",
+  earlyArchaeology: "PGK-001-CP-010",
+  vedicPunjab: "PGK-001-CP-010",
+  taxilaAndAlexander: "PGK-001-CP-010",
+  mauryanAndIndoGreek: "PGK-001-CP-010",
+  ancientDynasties: "PGK-001-CP-010",
+  shahisAndGhurids: "PGK-001-CP-011",
+  sultanateFrontier: "PGK-001-CP-011",
+  sufiCentres: "PGK-001-CP-011",
+  mughalTransition: "PGK-001-CP-011",
+  imperialRoutes: "PGK-001-CP-011",
+  mughalPunjab: "PGK-001-CP-011",
+  lateMughalPunjab: "PGK-001-CP-011",
   chiefMinisters: "PGK-001-CP-019",
   governors: "PGK-001-CP-019",
   politicalHistory: "PGK-001-CP-018",
@@ -3703,6 +3715,566 @@ export const PGK_001_SYLLABUS_GAP_CONCEPTS_V1: readonly PgkGapConceptV1[] = Obje
     {"stem":"In 1976, Punjab released PR 106. What type of rice is it?","options":["Fine-grained non-basmati rice","Aromatic basmati rice","Short-grained aromatic rice","Coarse-grained rice"],"explanation":"PR 106 is a high-yielding non-basmati variety with long, slender grains."},
     {"stem":"1976 में पंजाब में जारी पीआर 106 किस तरह के धान की किस्म है?","options":["महीन दाने वाला गैर-बासमती","सुगंधित बासमती","छोटे दाने वाला सुगंधित धान","मोटे दाने वाला धान"],"explanation":"पीआर 106 लंबे और पतले दानों वाली अधिक उपज देने वाली गैर-बासमती किस्म है।"},
     {"stem":"1976 ਵਿੱਚ ਪੰਜਾਬ ਵਿੱਚ ਜਾਰੀ ਹੋਈ ਪੀਆਰ 106 ਝੋਨੇ ਦੀ ਕਿਸ ਤਰ੍ਹਾਂ ਦੀ ਕਿਸਮ ਹੈ?","options":["ਬਰੀਕ ਦਾਣੇ ਵਾਲੀ ਗ਼ੈਰ-ਬਾਸਮਤੀ","ਖ਼ੁਸ਼ਬੂਦਾਰ ਬਾਸਮਤੀ","ਛੋਟੇ ਦਾਣੇ ਵਾਲੀ ਖ਼ੁਸ਼ਬੂਦਾਰ ਕਿਸਮ","ਮੋਟੇ ਦਾਣੇ ਵਾਲੀ"],"explanation":"ਪੀਆਰ 106 ਲੰਮੇ ਤੇ ਪਤਲੇ ਦਾਣਿਆਂ ਵਾਲੀ ਵੱਧ ਝਾੜ ਦੇਣ ਵਾਲੀ ਗ਼ੈਰ-ਬਾਸਮਤੀ ਕਿਸਮ ਹੈ।"}),
+  // https://ignca.gov.in/Asi_data/5983.pdf#page=21
+  G("PGK-001-GAP-728","earlyArchaeology","Easy",1,
+    {"stem":"In which part of historical Punjab were the stone tools that gave the Soan culture its name found?","options":["Majha plain","Potwar Plateau","Malwa plain","Bist Doab"],"explanation":"The Soan flows through the Potwar region and joins the Indus."},
+    {"stem":"ऐतिहासिक पंजाब के किस क्षेत्र में मिले पत्थर के औज़ारों के आधार पर सोअन संस्कृति का नाम पड़ा?","options":["माझा का मैदान","पोटवार का पठार","मालवा का मैदान","बिस्त दोआब"],"explanation":"सोअन नदी पोटवार से होकर सिंधु में मिलती है।"},
+    {"stem":"ਇਤਿਹਾਸਕ ਪੰਜਾਬ ਦੇ ਕਿਸ ਖੇਤਰ ਵਿੱਚ ਮਿਲੇ ਪੱਥਰ ਦੇ ਸੰਦਾਂ ਦੇ ਆਧਾਰ ’ਤੇ ਸੋਆਂ ਸੱਭਿਆਚਾਰ ਦਾ ਨਾਂ ਪਿਆ?","options":["ਮਾਝੇ ਦਾ ਮੈਦਾਨ","ਪੋਠੋਹਾਰ ਦਾ ਪਠਾਰ","ਮਾਲਵੇ ਦਾ ਮੈਦਾਨ","ਬਿਸਤ ਦੁਆਬ"],"explanation":"ਸੋਆਂ ਨਦੀ ਪੋਠੋਹਾਰ ਵਿੱਚੋਂ ਲੰਘ ਕੇ ਸਿੰਧ ਦਰਿਆ ਵਿੱਚ ਮਿਲਦੀ ਹੈ।"}),
+  // https://ignca.gov.in/Asi_data/5983.pdf#page=21
+  G("PGK-001-GAP-729","earlyArchaeology","Medium",3,
+    {"stem":"How were the characteristic pebble choppers of the early Soan tradition made?","options":["By grinding animal bones","By polishing clay tablets","By casting molten copper","By striking flakes off rounded stones"],"explanation":"Removing a few flakes from a pebble produced a cutting edge."},
+    {"stem":"आरंभिक सोअन संस्कृति में गोल पत्थरों से काटने के औज़ार कैसे बनाए जाते थे?","options":["हड्डियाँ घिसकर","मिट्टी की पट्टियाँ चमकाकर","पिघला ताँबा ढालकर","चोट मारकर पत्थर के टुकड़े निकालकर"],"explanation":"पत्थर के एक किनारे से कुछ टुकड़े निकालने पर धार बन जाती थी।"},
+    {"stem":"ਮੁੱਢਲੇ ਸੋਆਂ ਸੱਭਿਆਚਾਰ ਵਿੱਚ ਗੋਲ ਪੱਥਰਾਂ ਤੋਂ ਕੱਟਣ ਵਾਲੇ ਸੰਦ ਕਿਵੇਂ ਬਣਦੇ ਸਨ?","options":["ਹੱਡੀਆਂ ਘਸਾ ਕੇ","ਮਿੱਟੀ ਦੀਆਂ ਤਖ਼ਤੀਆਂ ਲਿਸ਼ਕਾ ਕੇ","ਪਿਘਲਿਆ ਤਾਂਬਾ ਢਾਲ ਕੇ","ਸੱਟ ਮਾਰ ਕੇ ਪੱਥਰ ਦੀਆਂ ਚਿੱਪਰਾਂ ਲਾਹ ਕੇ"],"explanation":"ਪੱਥਰ ਦੇ ਇੱਕ ਪਾਸੇ ਤੋਂ ਚਿੱਪਰਾਂ ਲਾਹ ਕੇ ਧਾਰ ਬਣ ਜਾਂਦੀ ਸੀ।"}),
+  // https://whc.unesco.org/en/tentativelists/1878/
+  G("PGK-001-GAP-730","earlyArchaeology","Easy",3,
+    {"stem":"The ruins of Harappa lie beside an old channel of which river?","options":["Jhelum","Sutlej","Chenab","Ravi"],"explanation":"The mounds stand south of a dry channel of the Ravi in Pakistani Punjab."},
+    {"stem":"हड़प्पा के खंडहर किस नदी की पुरानी धारा के पास हैं?","options":["झेलम","सतलुज","चिनाब","रावी"],"explanation":"पाकिस्तानी पंजाब में ये टीले रावी की एक सूखी धारा के दक्षिण में हैं।"},
+    {"stem":"ਹੜੱਪਾ ਦੇ ਖੰਡਰ ਕਿਸ ਦਰਿਆ ਦੇ ਪੁਰਾਣੇ ਵਹਿਣ ਕੋਲ ਹਨ?","options":["ਜੇਹਲਮ","ਸਤਲੁਜ","ਝਨਾਂ","ਰਾਵੀ"],"explanation":"ਪਾਕਿਸਤਾਨੀ ਪੰਜਾਬ ਵਿੱਚ ਇਹ ਟਿੱਬੇ ਰਾਵੀ ਦੇ ਸੁੱਕੇ ਵਹਿਣ ਦੇ ਦੱਖਣ ਵੱਲ ਹਨ।"}),
+  // https://www.harappa.com/content/daya-ram-sahni
+  G("PGK-001-GAP-731","earlyArchaeology","Easy",1,
+    {"stem":"Who began excavating Harappa in January 1921?","options":["B. B. Lal","Daya Ram Sahni","R. D. Banerji","Y. D. Sharma"],"explanation":"Sahni visited the site in 1917 and later led the excavation."},
+    {"stem":"जनवरी 1921 में हड़प्पा की खुदाई किसने शुरू की?","options":["बी. बी. लाल","दयाराम साहनी","आर. डी. बनर्जी","वाई. डी. शर्मा"],"explanation":"साहनी 1917 में यहाँ आए थे। बाद में उन्होंने खुदाई का नेतृत्व किया।"},
+    {"stem":"ਜਨਵਰੀ 1921 ਵਿੱਚ ਹੜੱਪਾ ਦੀ ਖੁਦਾਈ ਕਿਸ ਨੇ ਸ਼ੁਰੂ ਕੀਤੀ?","options":["ਬੀ. ਬੀ. ਲਾਲ","ਦਇਆ ਰਾਮ ਸਾਹਨੀ","ਆਰ. ਡੀ. ਬੈਨਰਜੀ","ਵਾਈ. ਡੀ. ਸ਼ਰਮਾ"],"explanation":"ਸਾਹਨੀ 1917 ਵਿੱਚ ਇੱਥੇ ਆਏ ਸਨ। ਬਾਅਦ ਵਿੱਚ ਉਨ੍ਹਾਂ ਦੀ ਅਗਵਾਈ ਹੇਠ ਖੁਦਾਈ ਹੋਈ।"}),
+  // https://www.harappa.com/slideshows/illustrated-london-news
+  G("PGK-001-GAP-732","earlyArchaeology","Medium",3,
+    {"stem":"Who announced the discovery of the Indus civilisation in The Illustrated London News in 1924?","options":["James Prinsep","Alexander Cunningham","Mortimer Wheeler","John Marshall"],"explanation":"Marshall’s announcement followed the excavations at Harappa and Mohenjo-daro."},
+    {"stem":"1924 में द इलस्ट्रेटेड लंदन न्यूज़ में सिंधु सभ्यता की खोज की घोषणा किसने की?","options":["जेम्स प्रिंसेप","अलेक्ज़ेंडर कनिंघम","मॉर्टिमर व्हीलर","जॉन मार्शल"],"explanation":"हड़प्पा और मोहनजोदड़ो की खुदाई के बाद मार्शल ने यह घोषणा की।"},
+    {"stem":"1924 ਵਿੱਚ ਦਿ ਇਲਸਟ੍ਰੇਟਿਡ ਲੰਡਨ ਨਿਊਜ਼ ਵਿੱਚ ਸਿੰਧ ਘਾਟੀ ਦੀ ਸੱਭਿਅਤਾ ਦੀ ਖੋਜ ਦਾ ਐਲਾਨ ਕਿਸ ਨੇ ਕੀਤਾ?","options":["ਜੇਮਜ਼ ਪ੍ਰਿੰਸੈਪ","ਅਲੈਗਜ਼ੈਂਡਰ ਕਨਿੰਘਮ","ਮੌਰਟੀਮਰ ਵੀਲਰ","ਜੌਨ ਮਾਰਸ਼ਲ"],"explanation":"ਹੜੱਪਾ ਤੇ ਮੋਹਿੰਜੋਦੜੋ ਦੀ ਖੁਦਾਈ ਮਗਰੋਂ ਮਾਰਸ਼ਲ ਨੇ ਇਹ ਐਲਾਨ ਕੀਤਾ।"}),
+  // https://www.harappa.com/sites/default/files/pdf/Kenoyer1993_The%20Harappa%20Project%201986-1989%20New%20Investigations.pdf#page=13
+  G("PGK-001-GAP-733","earlyArchaeology","Medium",2,
+    {"stem":"What did archaeologists designate as R-37 at Harappa?","options":["A workshop","A gateway","A cemetery","A reservoir"],"explanation":"The burial ground lies south of Mound AB."},
+    {"stem":"हड़प्पा में पुरातत्त्वविदों ने किसे आर-37 नाम दिया?","options":["कार्यशाला","प्रवेश द्वार","कब्रिस्तान","जलाशय"],"explanation":"यहाँ शव दफ़नाने का स्थान एबी टीले के दक्षिण में था।"},
+    {"stem":"ਹੜੱਪਾ ਵਿੱਚ ਪੁਰਾਤੱਤਵ ਮਾਹਿਰਾਂ ਨੇ ਕਿਸ ਨੂੰ ਆਰ-37 ਨਾਂ ਦਿੱਤਾ?","options":["ਕਾਰਖ਼ਾਨਾ","ਮੁੱਖ ਦਰਵਾਜ਼ਾ","ਕਬਰਿਸਤਾਨ","ਜਲ ਭੰਡਾਰ"],"explanation":"ਮ੍ਰਿਤਕਾਂ ਨੂੰ ਦਫ਼ਨਾਉਣ ਦੀ ਇਹ ਥਾਂ ਏਬੀ ਟਿੱਬੇ ਦੇ ਦੱਖਣ ਵੱਲ ਸੀ।"}),
+  // https://www.egyankosh.ac.in/bitstream/123456789/41365/1/Unit-1.pdf#page=4
+  G("PGK-001-GAP-734","earlyArchaeology","Medium",1,
+    {"stem":"What was the usual ratio of length to width to thickness of a mature Harappan brick?","options":["5:2:1","4:2:1","3:2:1","4:3:1"],"explanation":"A typical brick was twice as wide as it was thick and twice as long as it was wide."},
+    {"stem":"विकसित हड़प्पा काल की ईंट की लंबाई, चौड़ाई और मोटाई का सामान्य अनुपात क्या था?","options":["5:2:1","4:2:1","3:2:1","4:3:1"],"explanation":"चौड़ाई मोटाई की दोगुनी और लंबाई चौड़ाई की दोगुनी होती थी।"},
+    {"stem":"ਵਿਕਸਿਤ ਹੜੱਪਾ ਕਾਲ ਦੀ ਇੱਟ ਦੀ ਲੰਬਾਈ, ਚੌੜਾਈ ਤੇ ਮੋਟਾਈ ਦਾ ਆਮ ਅਨੁਪਾਤ ਕੀ ਸੀ?","options":["5:2:1","4:2:1","3:2:1","4:3:1"],"explanation":"ਚੌੜਾਈ ਮੋਟਾਈ ਤੋਂ ਦੁੱਗਣੀ ਤੇ ਲੰਬਾਈ ਚੌੜਾਈ ਤੋਂ ਦੁੱਗਣੀ ਹੁੰਦੀ ਸੀ।"}),
+  // https://www.vec.ac.in/documents/History/Learning_Resources/The_Indus_Civilization.pdf#page=50
+  G("PGK-001-GAP-735","earlyArchaeology","Medium",1,
+    {"stem":"Which Harappan object and material are correctly matched?","options":["Standard weight — shell","Seal — steatite","Drain cover — ivory","Bangle — raw cotton"],"explanation":"Steatite is a soft stone suitable for engraving. Many standard weights were made of chert."},
+    {"stem":"हड़प्पा की वस्तु और उसकी सामग्री का कौन सा जोड़ा सही है?","options":["मानक बाट — शंख","मुहर — सेलखड़ी","नाली का ढक्कन — हाथीदाँत","चूड़ी — कच्ची कपास"],"explanation":"सेलखड़ी नरम पत्थर है जिस पर नक्काशी आसान है। कई बाट चर्ट पत्थर से बने थे।"},
+    {"stem":"ਹੜੱਪਾ ਦੀ ਵਸਤੂ ਤੇ ਉਸ ਦੀ ਸਮੱਗਰੀ ਦਾ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਹੈ?","options":["ਤੋਲ ਦਾ ਵੱਟਾ — ਸ਼ੰਖ","ਮੋਹਰ — ਸਾਬਣ ਪੱਥਰ","ਨਾਲੀ ਦਾ ਢੱਕਣ — ਹਾਥੀ ਦੰਦ","ਵੰਗ — ਕੱਚੀ ਕਪਾਹ"],"explanation":"ਸਾਬਣ ਪੱਥਰ ਨਰਮ ਹੋਣ ਕਰਕੇ ਉਸ ਉੱਤੇ ਉੱਕਰਨਾ ਸੌਖਾ ਸੀ। ਕਈ ਵੱਟੇ ਚਰਟ ਪੱਥਰ ਦੇ ਬਣੇ ਸਨ।"}),
+  // https://www.vec.ac.in/documents/History/Learning_Resources/The_Indus_Civilization.pdf#page=50
+  G("PGK-001-GAP-736","earlyArchaeology","Medium",2,
+    {"stem":"What were the small standardised cubes of chert found at Harappa used for?","options":["Stamping seals","Spinning thread","Weighing goods","Drilling beads"],"explanation":"Their regular series of weights points to a common system of measurement."},
+    {"stem":"हड़प्पा में मिले चर्ट पत्थर के मानक घन किस काम आते थे?","options":["मुहर लगाने","धागा कातने","सामान तौलने","मनकों में छेद करने"],"explanation":"इन बाटों के वज़न का नियमित क्रम तौल की एक समान व्यवस्था का संकेत देता है।"},
+    {"stem":"ਹੜੱਪਾ ਵਿੱਚੋਂ ਮਿਲੇ ਚਰਟ ਪੱਥਰ ਦੇ ਘਣ ਆਕਾਰ ਵਾਲੇ ਟੁਕੜੇ ਕਿਸ ਕੰਮ ਆਉਂਦੇ ਸਨ?","options":["ਮੋਹਰ ਲਾਉਣ ਲਈ","ਧਾਗਾ ਕੱਤਣ ਲਈ","ਸਾਮਾਨ ਤੋਲਣ ਲਈ","ਮਣਕਿਆਂ ਵਿੱਚ ਛੇਕ ਕਰਨ ਲਈ"],"explanation":"ਇਨ੍ਹਾਂ ਦਾ ਭਾਰ ਇੱਕ ਮਿੱਥੇ ਕ੍ਰਮ ਵਿੱਚ ਵਧਦਾ ਹੈ। ਇਸ ਤੋਂ ਤੋਲ ਦੀ ਸਾਂਝੀ ਪ੍ਰਣਾਲੀ ਦਾ ਪਤਾ ਲੱਗਦਾ ਹੈ।"}),
+  // https://www.harappa.com/content/inscribed-objects-harappa-excavations-1986-2007
+  G("PGK-001-GAP-737","earlyArchaeology","Medium",2,
+    {"stem":"What limits our understanding of the short inscriptions on Harappan seals?","options":["The seals lack repeated signs","No original seals survive","The script remains undeciphered","The signs occur only on coins"],"explanation":"Scholars have identified recurring signs, but there is no generally accepted reading."},
+    {"stem":"हड़प्पा की मुहरों पर छोटे लेखों को समझने में मुख्य कठिनाई क्या है?","options":["मुहरों पर चिह्न दोहराए नहीं गए","कोई मूल मुहर नहीं बची","लिपि अब तक पढ़ी नहीं जा सकी","चिह्न केवल सिक्कों पर हैं"],"explanation":"कई चिह्न बार-बार मिले हैं, पर उनके पाठ पर विद्वानों की सहमति नहीं है।"},
+    {"stem":"ਹੜੱਪਾ ਦੀਆਂ ਮੋਹਰਾਂ ਉੱਤੇ ਛੋਟੇ ਲੇਖ ਸਮਝਣ ਵਿੱਚ ਮੁੱਖ ਔਖ ਕੀ ਹੈ?","options":["ਮੋਹਰਾਂ ਉੱਤੇ ਚਿੰਨ੍ਹ ਦੁਹਰਾਏ ਨਹੀਂ ਗਏ","ਕੋਈ ਅਸਲੀ ਮੋਹਰ ਨਹੀਂ ਬਚੀ","ਲਿਪੀ ਅਜੇ ਪੜ੍ਹੀ ਨਹੀਂ ਜਾ ਸਕੀ","ਚਿੰਨ੍ਹ ਸਿਰਫ਼ ਸਿੱਕਿਆਂ ਉੱਤੇ ਹਨ"],"explanation":"ਕਈ ਚਿੰਨ੍ਹ ਵਾਰ-ਵਾਰ ਮਿਲੇ ਹਨ ਪਰ ਉਨ੍ਹਾਂ ਨੂੰ ਪੜ੍ਹਨ ਬਾਰੇ ਵਿਦਵਾਨ ਇੱਕਮਤ ਨਹੀਂ ਹਨ।"}),
+  // https://ignca.gov.in/Asi_data/40421.pdf#page=254
+  G("PGK-001-GAP-738","earlyArchaeology","Medium",0,
+    {"stem":"Who directed the excavations at Ropar from 1952 to 1955?","options":["Y. D. Sharma","Daya Ram Sahni","B. B. Lal","R. D. Banerji"],"explanation":"Sharma’s team established the relative ages of the Harappan and Painted Grey Ware layers."},
+    {"stem":"1952 से 1955 तक रोपड़ की खुदाई का नेतृत्व किसने किया?","options":["वाई. डी. शर्मा","दयाराम साहनी","बी. बी. लाल","आर. डी. बनर्जी"],"explanation":"शर्मा की टीम ने हड़प्पा और चित्रित धूसर मृद्भांड वाली परतों का क्रम तय किया।"},
+    {"stem":"1952 ਤੋਂ 1955 ਤੱਕ ਰੋਪੜ ਦੀ ਖੁਦਾਈ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?","options":["ਵਾਈ. ਡੀ. ਸ਼ਰਮਾ","ਦਇਆ ਰਾਮ ਸਾਹਨੀ","ਬੀ. ਬੀ. ਲਾਲ","ਆਰ. ਡੀ. ਬੈਨਰਜੀ"],"explanation":"ਸ਼ਰਮਾ ਦੀ ਟੀਮ ਨੇ ਹੜੱਪਾ ਕਾਲ ਤੇ ਚਿੱਤਰੇ ਸਲੇਟੀ ਭਾਂਡਿਆਂ ਵਾਲੀਆਂ ਪਰਤਾਂ ਦਾ ਕ੍ਰਮ ਪਤਾ ਕੀਤਾ।"}),
+  // https://ignca.gov.in/Asi_data/40421.pdf#page=254
+  G("PGK-001-GAP-739","earlyArchaeology","Hard",1,
+    {"stem":"What did the gap between the Harappan and Painted Grey Ware layers at Ropar indicate?","options":["Continuous occupation","A break in settlement","Simultaneous use of both wares","A single pottery tradition"],"explanation":"The Harappan layer was earlier. The site remained unoccupied for a time before people settled there again."},
+    {"stem":"रोपड़ में हड़प्पा और चित्रित धूसर मृद्भांड की परतों के बीच का अंतर क्या बताता है?","options":["लगातार बसावट","बसावट में विराम","दोनों तरह के बर्तनों का एक साथ उपयोग","एक ही बर्तन परंपरा"],"explanation":"हड़प्पा की परत पुरानी थी। फिर कुछ समय तक यह जगह खाली रही और बाद में दोबारा बसी।"},
+    {"stem":"ਰੋਪੜ ਵਿੱਚ ਹੜੱਪਾ ਕਾਲ ਤੇ ਚਿੱਤਰੇ ਸਲੇਟੀ ਭਾਂਡਿਆਂ ਵਾਲੀਆਂ ਪਰਤਾਂ ਵਿਚਲਾ ਵਕਫ਼ਾ ਕੀ ਦੱਸਦਾ ਹੈ?","options":["ਲਗਾਤਾਰ ਵਸੋਂ","ਕੁਝ ਸਮੇਂ ਲਈ ਵਸੋਂ ਦਾ ਉੱਠ ਜਾਣਾ","ਦੋਵੇਂ ਤਰ੍ਹਾਂ ਦੇ ਭਾਂਡਿਆਂ ਦੀ ਇਕੱਠੀ ਵਰਤੋਂ","ਭਾਂਡੇ ਬਣਾਉਣ ਦੀ ਇੱਕੋ ਰਵਾਇਤ"],"explanation":"ਹੜੱਪਾ ਕਾਲ ਦੀ ਪਰਤ ਪੁਰਾਣੀ ਸੀ। ਫਿਰ ਕੁਝ ਸਮਾਂ ਥਾਂ ਖ਼ਾਲੀ ਰਹੀ ਤੇ ਬਾਅਦ ਵਿੱਚ ਮੁੜ ਵਸ ਗਈ।"}),
+  // https://rupnagar.nic.in/tourist-place/archeological-museum/
+  G("PGK-001-GAP-740","earlyArchaeology","Medium",2,
+    {"stem":"Which museum exhibit from Ropar depicts a musician?","options":["A steatite seal","A copper tool","Vina Vadini","A ring stone"],"explanation":"The Vina Vadini figure shows a woman playing a stringed instrument."},
+    {"stem":"रोपड़ के संग्रहालय में किस कलाकृति में एक संगीतकार दिखाई देती है?","options":["सेलखड़ी की मुहर","ताँबे का औज़ार","वीणावादिनी","पत्थर का छल्ला"],"explanation":"वीणावादिनी प्रतिमा में एक महिला वीणा बजाती दिखाई गई है।"},
+    {"stem":"ਰੋਪੜ ਦੇ ਅਜਾਇਬ ਘਰ ਵਿੱਚ ਕਿਹੜੀ ਕਲਾ ਕਿਰਤ ਵਿੱਚ ਇੱਕ ਸੰਗੀਤਕਾਰ ਦਿਖਾਈ ਦਿੰਦੀ ਹੈ?","options":["ਸਾਬਣ ਪੱਥਰ ਦੀ ਮੋਹਰ","ਤਾਂਬੇ ਦਾ ਸੰਦ","ਵੀਣਾ ਵਾਦਿਨੀ","ਪੱਥਰ ਦਾ ਛੱਲਾ"],"explanation":"ਵੀਣਾ ਵਾਦਿਨੀ ਮੂਰਤੀ ਵਿੱਚ ਇੱਕ ਔਰਤ ਵੀਣਾ ਵਜਾਉਂਦੀ ਦਿਖਾਈ ਗਈ ਹੈ।"}),
+  // https://ignca.gov.in/Asi_data/84884.pdf#page=158
+  G("PGK-001-GAP-741","earlyArchaeology","Easy",3,
+    {"stem":"Which archaeological mound in Punjab is locally called Uchha Pind?","options":["Sunet","Rohira","Ropar","Sanghol"],"explanation":"The name refers to Sanghol’s raised mound near Khamano."},
+    {"stem":"पंजाब के किस पुरातात्त्विक टीले को स्थानीय लोग उच्चा पिंड कहते हैं?","options":["सुनेत","रोहिड़ा","रोपड़","संघोल"],"explanation":"यह नाम खमाणों के पास संघोल के ऊँचे टीले के लिए प्रचलित है।"},
+    {"stem":"ਪੰਜਾਬ ਵਿੱਚ ਕਿਹੜੇ ਪੁਰਾਤਨ ਥੇਹ ਨੂੰ ਸਥਾਨਕ ਲੋਕ ਉੱਚਾ ਪਿੰਡ ਕਹਿੰਦੇ ਹਨ?","options":["ਸੁਨੇਤ","ਰੋਹਿੜਾ","ਰੋਪੜ","ਸੰਘੋਲ"],"explanation":"ਇਹ ਨਾਂ ਖਮਾਣੋਂ ਨੇੜੇ ਸੰਘੋਲ ਦੇ ਉੱਚੇ ਥੇਹ ਲਈ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।"}),
+  // https://ignca.gov.in/Asi_data/84884.pdf#page=158
+  G("PGK-001-GAP-742","earlyArchaeology","Hard",1,
+    {"stem":"Which period marks the earliest occupation in the six cultural phases recorded at Sanghol?","options":["Kushan","Late Harappan","Gupta","Mauryan"],"explanation":"The sequence begins in the Late Harappan period and extends to Gupta times."},
+    {"stem":"संघोल में मिले छह सांस्कृतिक चरणों में सबसे पुरानी बसावट किस काल की है?","options":["कुषाण","उत्तर हड़प्पा","गुप्त","मौर्य"],"explanation":"यह क्रम उत्तर हड़प्पा काल से शुरू होकर गुप्त काल तक जाता है।"},
+    {"stem":"ਸੰਘੋਲ ਵਿੱਚ ਮਿਲੇ ਛੇ ਸੱਭਿਆਚਾਰਕ ਪੜਾਵਾਂ ਵਿੱਚੋਂ ਸਭ ਤੋਂ ਪੁਰਾਣੀ ਵਸੋਂ ਕਿਸ ਕਾਲ ਦੀ ਹੈ?","options":["ਕੁਸ਼ਾਣ ਕਾਲ","ਹੜੱਪਾ ਕਾਲ ਦਾ ਪਿਛਲਾ ਪੜਾਅ","ਗੁਪਤ ਕਾਲ","ਮੌਰੀਆ ਕਾਲ"],"explanation":"ਇਹ ਕ੍ਰਮ ਹੜੱਪਾ ਕਾਲ ਦੇ ਪਿਛਲੇ ਪੜਾਅ ਤੋਂ ਗੁਪਤ ਕਾਲ ਤੱਕ ਜਾਂਦਾ ਹੈ।"}),
+  // https://ignca.gov.in/Asi_data/84884.pdf#page=158
+  G("PGK-001-GAP-743","earlyArchaeology","Medium",2,
+    {"stem":"How many carved sculptures were found packed in a pit near Sanghol’s main stupa?","options":["108","84","117","127"],"explanation":"The group of 117 sculptures represents Kushan art of the Mathura school."},
+    {"stem":"संघोल के मुख्य स्तूप के पास एक गड्ढे में सँभालकर रखी गई कितनी मूर्तियाँ मिलीं?","options":["108","84","117","127"],"explanation":"ये 117 मूर्तियाँ मथुरा शैली की कुषाण कला के नमूने हैं।"},
+    {"stem":"ਸੰਘੋਲ ਦੇ ਮੁੱਖ ਸਤੂਪ ਨੇੜੇ ਇੱਕ ਟੋਏ ਵਿੱਚ ਸੰਭਾਲ ਕੇ ਰੱਖੀਆਂ ਕਿੰਨੀਆਂ ਮੂਰਤੀਆਂ ਮਿਲੀਆਂ?","options":["108","84","117","127"],"explanation":"ਇਹ 117 ਮੂਰਤੀਆਂ ਮਥੁਰਾ ਸ਼ੈਲੀ ਦੀ ਕੁਸ਼ਾਣ ਕਲਾ ਦੇ ਨਮੂਨੇ ਹਨ।"}),
+  // https://www.egyankosh.ac.in/bitstream/123456789/64785/1/Unit8.pdf#page=5
+  G("PGK-001-GAP-744","vedicPunjab","Easy",2,
+    {"stem":"What was the chief measure of wealth in early Rigvedic society?","options":["Silver coins","Irrigated land","Cattle","Gold coins"],"explanation":"Pastoral families measured prosperity largely by the size of their herds."},
+    {"stem":"आरंभिक ऋग्वैदिक समाज में धन का मुख्य माप क्या था?","options":["चाँदी के सिक्के","सिंचित भूमि","गोधन","सोने के सिक्के"],"explanation":"पशुपालक परिवारों की समृद्धि का अनुमान मुख्य रूप से उनके पशुओं की संख्या से लगाया जाता था।"},
+    {"stem":"ਮੁੱਢਲੇ ਰਿਗਵੈਦਿਕ ਸਮਾਜ ਵਿੱਚ ਧਨ ਦਾ ਮੁੱਖ ਪੈਮਾਨਾ ਕੀ ਸੀ?","options":["ਚਾਂਦੀ ਦੇ ਸਿੱਕੇ","ਸਿੰਜਾਈ ਵਾਲੀ ਜ਼ਮੀਨ","ਗਊ ਧਨ","ਸੋਨੇ ਦੇ ਸਿੱਕੇ"],"explanation":"ਪਸ਼ੂ ਪਾਲਣ ਵਾਲੇ ਪਰਿਵਾਰਾਂ ਦੀ ਖ਼ੁਸ਼ਹਾਲੀ ਦਾ ਅੰਦਾਜ਼ਾ ਉਨ੍ਹਾਂ ਦੇ ਪਸ਼ੂਆਂ ਦੀ ਗਿਣਤੀ ਤੋਂ ਲੱਗਦਾ ਸੀ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/115657/3/Unit-5.pdf#page=3
+  G("PGK-001-GAP-745","vedicPunjab","Easy",3,
+    {"stem":"Which Veda describes the Battle of Ten Kings?","options":["Samaveda","Yajurveda","Atharvaveda","Rigveda"],"explanation":"The Rigveda describes Sudas fighting a coalition on the Parushni."},
+    {"stem":"दस राजाओं के युद्ध का वर्णन किस वेद में है?","options":["सामवेद","यजुर्वेद","अथर्ववेद","ऋग्वेद"],"explanation":"ऋग्वेद में परुष्णी के किनारे सुदास और राजाओं के संघ के बीच युद्ध का वर्णन है।"},
+    {"stem":"ਦਸ ਰਾਜਿਆਂ ਦੀ ਲੜਾਈ ਦਾ ਜ਼ਿਕਰ ਕਿਸ ਵੇਦ ਵਿੱਚ ਹੈ?","options":["ਸਾਮਵੇਦ","ਯਜੁਰਵੇਦ","ਅਥਰਵਵੇਦ","ਰਿਗਵੇਦ"],"explanation":"ਰਿਗਵੇਦ ਵਿੱਚ ਪਰੁਸ਼ਣੀ ਕੰਢੇ ਸੁਦਾਸ ਤੇ ਰਾਜਿਆਂ ਦੇ ਗੱਠਜੋੜ ਵਿਚਾਲੇ ਲੜਾਈ ਦਾ ਜ਼ਿਕਰ ਹੈ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/115657/3/Unit-5.pdf#page=3
+  G("PGK-001-GAP-746","vedicPunjab","Easy",2,
+    {"stem":"On the banks of which present-day river was the Battle of Ten Kings fought?","options":["Chenab","Jhelum","Ravi","Sutlej"],"explanation":"The Rigvedic account names the Parushni, now called the Ravi."},
+    {"stem":"दस राजाओं का युद्ध आज की किस नदी के किनारे लड़ा गया था?","options":["चिनाब","झेलम","रावी","सतलुज"],"explanation":"ऋग्वेद में नदी का नाम परुष्णी है। इसे अब रावी कहते हैं।"},
+    {"stem":"ਦਸ ਰਾਜਿਆਂ ਦੀ ਲੜਾਈ ਅੱਜ ਦੇ ਕਿਹੜੇ ਦਰਿਆ ਕੰਢੇ ਹੋਈ ਸੀ?","options":["ਝਨਾਂ","ਜੇਹਲਮ","ਰਾਵੀ","ਸਤਲੁਜ"],"explanation":"ਰਿਗਵੇਦ ਵਿੱਚ ਦਰਿਆ ਦਾ ਨਾਂ ਪਰੁਸ਼ਣੀ ਹੈ। ਹੁਣ ਇਸ ਨੂੰ ਰਾਵੀ ਕਹਿੰਦੇ ਹਨ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/115657/3/Unit-5.pdf#page=3
+  G("PGK-001-GAP-747","vedicPunjab","Medium",0,
+    {"stem":"Which king of the Bharatas fought the confederacy of ten kings?","options":["Sudas","Janaka","Ajatashatru","Bimbisara"],"explanation":"Sudas led the Bharatas against the allied tribes on the Parushni."},
+    {"stem":"भरत जन के किस राजा ने दस राजाओं के संघ का सामना किया?","options":["सुदास","जनक","अजातशत्रु","बिंबिसार"],"explanation":"परुष्णी के किनारे भरत जन का नेतृत्व सुदास ने किया था।"},
+    {"stem":"ਭਰਤ ਕਬੀਲੇ ਦੇ ਕਿਸ ਰਾਜੇ ਨੇ ਦਸ ਰਾਜਿਆਂ ਦੇ ਗੱਠਜੋੜ ਦਾ ਸਾਹਮਣਾ ਕੀਤਾ?","options":["ਸੁਦਾਸ","ਜਨਕ","ਅਜਾਤਸ਼ਤਰੂ","ਬਿੰਬਿਸਾਰ"],"explanation":"ਪਰੁਸ਼ਣੀ ਕੰਢੇ ਭਰਤ ਕਬੀਲੇ ਦੀ ਅਗਵਾਈ ਸੁਦਾਸ ਨੇ ਕੀਤੀ ਸੀ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/115657/3/Unit-5.pdf#page=3
+  G("PGK-001-GAP-748","vedicPunjab","Hard",3,
+    {"stem":"Whom did Sudas appoint as his priest in place of Vishvamitra?","options":["Agastya","Vishvamitra","Bharadvaja","Vasistha"],"explanation":"Vasistha supported Sudas in the conflict with the allied tribes."},
+    {"stem":"सुदास ने विश्वामित्र की जगह किसे अपना पुरोहित बनाया?","options":["अगस्त्य","विश्वामित्र","भरद्वाज","वसिष्ठ"],"explanation":"वसिष्ठ ने कबीलों के संघ से युद्ध में सुदास का साथ दिया।"},
+    {"stem":"ਸੁਦਾਸ ਨੇ ਵਿਸ਼ਵਾਮਿੱਤਰ ਦੀ ਥਾਂ ਕਿਸ ਨੂੰ ਆਪਣਾ ਪੁਰੋਹਿਤ ਬਣਾਇਆ?","options":["ਅਗਸਤ","ਵਿਸ਼ਵਾਮਿੱਤਰ","ਭਾਰਦਵਾਜ","ਵਸ਼ਿਸ਼ਠ"],"explanation":"ਵਸ਼ਿਸ਼ਠ ਨੇ ਕਬੀਲਿਆਂ ਦੇ ਗੱਠਜੋੜ ਨਾਲ ਲੜਾਈ ਵਿੱਚ ਸੁਦਾਸ ਦਾ ਸਾਥ ਦਿੱਤਾ।"}),
+  // https://www.jalshakti-dowr.gov.in/static/uploads/2024/07/56a24bf799182f266c3be7dd4b1d0fd0.pdf#page=11
+  G("PGK-001-GAP-749","vedicPunjab","Medium",0,
+    {"stem":"Which river is called Vitasta in Vedic literature?","options":["Jhelum","Sutlej","Chenab","Ravi"],"explanation":"Vitasta is the Jhelum. Greek accounts call it the Hydaspes."},
+    {"stem":"वैदिक साहित्य में किस नदी को वितस्ता कहा गया है?","options":["झेलम","सतलुज","चिनाब","रावी"],"explanation":"वितस्ता आज की झेलम है। यूनानी लेखों में इसे हाइडेस्पीज़ कहा गया है।"},
+    {"stem":"ਵੈਦਿਕ ਸਾਹਿਤ ਵਿੱਚ ਕਿਸ ਦਰਿਆ ਨੂੰ ਵਿਤਸਤਾ ਕਿਹਾ ਗਿਆ ਹੈ?","options":["ਜੇਹਲਮ","ਸਤਲੁਜ","ਝਨਾਂ","ਰਾਵੀ"],"explanation":"ਵਿਤਸਤਾ ਅੱਜ ਦਾ ਜੇਹਲਮ ਹੈ। ਯੂਨਾਨੀ ਲਿਖਤਾਂ ਵਿੱਚ ਇਸ ਦਾ ਨਾਂ ਹਾਈਡੈਸਪੀਜ਼ ਹੈ।"}),
+  // https://www.jalshakti-dowr.gov.in/static/uploads/2024/07/56a24bf799182f266c3be7dd4b1d0fd0.pdf#page=11
+  G("PGK-001-GAP-750","vedicPunjab","Medium",3,
+    {"stem":"Which Punjab river was known as Asikni?","options":["Jhelum","Ravi","Sutlej","Chenab"],"explanation":"Asikni is the Chenab, while Parushni is the Ravi."},
+    {"stem":"पंजाब की किस नदी का पुराना नाम असिक्नी था?","options":["झेलम","रावी","सतलुज","चिनाब"],"explanation":"असिक्नी चिनाब का और परुष्णी रावी का नाम था।"},
+    {"stem":"ਪੰਜਾਬ ਦੇ ਕਿਸ ਦਰਿਆ ਦਾ ਪੁਰਾਣਾ ਨਾਂ ਅਸਿਕਨੀ ਸੀ?","options":["ਜੇਹਲਮ","ਰਾਵੀ","ਸਤਲੁਜ","ਝਨਾਂ"],"explanation":"ਅਸਿਕਨੀ ਝਨਾਂ ਦਾ ਤੇ ਪਰੁਸ਼ਣੀ ਰਾਵੀ ਦਾ ਨਾਂ ਸੀ।"}),
+  // https://www.jalshakti-dowr.gov.in/static/uploads/2024/07/56a24bf799182f266c3be7dd4b1d0fd0.pdf#page=11
+  G("PGK-001-GAP-751","vedicPunjab","Medium",0,
+    {"stem":"Which river bears the Vedic name Shutudri?","options":["Sutlej","Chenab","Ravi","Jhelum"],"explanation":"Shutudri is the Sutlej, the easternmost of Punjab’s five rivers."},
+    {"stem":"शुतुद्री किस नदी का वैदिक नाम है?","options":["सतलुज","चिनाब","रावी","झेलम"],"explanation":"शुतुद्री सतलुज है। पंजाब की पाँच नदियों में यह सबसे पूर्व में है।"},
+    {"stem":"ਸ਼ੁਤੁਦਰੀ ਕਿਸ ਦਰਿਆ ਦਾ ਵੈਦਿਕ ਨਾਂ ਹੈ?","options":["ਸਤਲੁਜ","ਝਨਾਂ","ਰਾਵੀ","ਜੇਹਲਮ"],"explanation":"ਸ਼ੁਤੁਦਰੀ ਸਤਲੁਜ ਹੈ। ਪੰਜਾਬ ਦੇ ਪੰਜ ਦਰਿਆਵਾਂ ਵਿੱਚੋਂ ਇਹ ਸਭ ਤੋਂ ਪੂਰਬ ਵੱਲ ਹੈ।"}),
+  // https://www.aees.gov.in/htmldocs/downloads/e-content_06_04_20/VI_HIS_L04_M01_WHAT_BOOKS_AND_BURIALS_TELL_US_HANDOUT.pdf#page=2
+  G("PGK-001-GAP-752","vedicPunjab","Medium",1,
+    {"stem":"In a Rigvedic hymn, which two rivers speak to Vishvamitra?","options":["Ravi and Chenab","Beas and Sutlej","Jhelum and Chenab","Sutlej and Yamuna"],"explanation":"The hymn takes the form of a conversation between the sage and the Beas and Sutlej."},
+    {"stem":"ऋग्वेद के एक सूक्त में विश्वामित्र किन दो नदियों से बात करते हैं?","options":["रावी और चिनाब","ब्यास और सतलुज","झेलम और चिनाब","सतलुज और यमुना"],"explanation":"इस सूक्त में ऋषि और ब्यास व सतलुज नदियों का संवाद है।"},
+    {"stem":"ਰਿਗਵੇਦ ਦੇ ਇੱਕ ਸੂਕਤ ਵਿੱਚ ਵਿਸ਼ਵਾਮਿੱਤਰ ਕਿਹੜੇ ਦੋ ਦਰਿਆਵਾਂ ਨਾਲ ਗੱਲ ਕਰਦੇ ਹਨ?","options":["ਰਾਵੀ ਤੇ ਝਨਾਂ","ਬਿਆਸ ਤੇ ਸਤਲੁਜ","ਜੇਹਲਮ ਤੇ ਝਨਾਂ","ਸਤਲੁਜ ਤੇ ਯਮੁਨਾ"],"explanation":"ਇਸ ਸੂਕਤ ਵਿੱਚ ਰਿਸ਼ੀ ਦੀ ਬਿਆਸ ਤੇ ਸਤਲੁਜ ਨਾਲ ਗੱਲਬਾਤ ਹੈ।"}),
+  // https://whc.unesco.org/pg.cfm?cid=31&id_site=139
+  G("PGK-001-GAP-753","taxilaAndAlexander","Hard",1,
+    {"stem":"Which Taxila site preserves evidence of settlement as early as the Neolithic period?","options":["Sirkap","Saraikala","Bhir Mound","Sirsukh"],"explanation":"Saraikala preserves prehistoric layers. The early historic city developed at Bhir Mound."},
+    {"stem":"तक्षशिला के किस स्थल पर नवपाषाण काल तक की पुरानी बसावट के प्रमाण मिले हैं?","options":["सिरकप","सरायखोला","भीर टीला","सिरसुख"],"explanation":"सरायखोला में प्रागैतिहासिक परतें मिलीं। आरंभिक ऐतिहासिक नगर भीर टीले पर बसा।"},
+    {"stem":"ਤਕਸ਼ਿਲਾ ਦੀ ਕਿਹੜੀ ਥਾਂ ਤੋਂ ਨਵੇਂ ਪੱਥਰ ਯੁੱਗ ਦੀ ਵਸੋਂ ਦੇ ਸਬੂਤ ਮਿਲੇ ਹਨ?","options":["ਸਿਰਕਪ","ਸਰਾਏਖੋਲਾ","ਭੀਰ ਟਿੱਬਾ","ਸਿਰਸੁਖ"],"explanation":"ਸਰਾਏਖੋਲਾ ਤੋਂ ਪੂਰਵ ਇਤਿਹਾਸਕ ਪਰਤਾਂ ਮਿਲੀਆਂ। ਮੁੱਢਲਾ ਇਤਿਹਾਸਕ ਸ਼ਹਿਰ ਭੀਰ ਟਿੱਬੇ ਉੱਤੇ ਵਸਿਆ।"}),
+  // https://whc.unesco.org/pg.cfm?cid=31&id_site=139
+  G("PGK-001-GAP-754","taxilaAndAlexander","Medium",1,
+    {"stem":"Which mound marks the city of Taxila that Alexander entered in 326 BCE?","options":["Saraikala","Bhir Mound","Sirsukh","Sirkap"],"explanation":"Bhir was the early urban centre. Sirkap and Sirsukh developed later."},
+    {"stem":"326 ईसा पूर्व में सिकंदर तक्षशिला के जिस नगर में पहुँचा, उसके अवशेष किस टीले पर हैं?","options":["सरायखोला","भीर टीला","सिरसुख","सिरकप"],"explanation":"भीर आरंभिक नगर था। सिरकप और सिरसुख बाद में बसे।"},
+    {"stem":"326 ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਸਿਕੰਦਰ ਤਕਸ਼ਿਲਾ ਦੇ ਜਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਪੁੱਜਿਆ, ਉਸ ਦੇ ਖੰਡਰ ਕਿਹੜੇ ਟਿੱਬੇ ਉੱਤੇ ਹਨ?","options":["ਸਰਾਏਖੋਲਾ","ਭੀਰ ਟਿੱਬਾ","ਸਿਰਸੁਖ","ਸਿਰਕਪ"],"explanation":"ਭੀਰ ਮੁੱਢਲਾ ਸ਼ਹਿਰ ਸੀ। ਸਿਰਕਪ ਤੇ ਸਿਰਸੁਖ ਬਾਅਦ ਵਿੱਚ ਵਸੇ।"}),
+  // https://whc.unesco.org/pg.cfm?cid=31&id_site=139
+  G("PGK-001-GAP-755","taxilaAndAlexander","Hard",3,
+    {"stem":"Which dynasty may have founded the early city at Bhir Mound, according to UNESCO’s account of Taxila?","options":["Indo-Greeks","Kushans","Mauryas","Achaemenids"],"explanation":"The account suggests an Achaemenid foundation in the sixth century BCE."},
+    {"stem":"यूनेस्को के अनुसार तक्षशिला के भीर टीले पर आरंभिक नगर की नींव किस राजवंश ने रखी होगी?","options":["हिंद-यूनानी","कुषाण","मौर्य","हख़ामनी"],"explanation":"यूनेस्को इसे छठी शताब्दी ईसा पूर्व के हख़ामनी शासन से जोड़ने की संभावना बताता है।"},
+    {"stem":"ਯੂਨੈਸਕੋ ਅਨੁਸਾਰ ਤਕਸ਼ਿਲਾ ਦੇ ਭੀਰ ਟਿੱਬੇ ਉੱਤੇ ਮੁੱਢਲਾ ਸ਼ਹਿਰ ਕਿਸ ਰਾਜਵੰਸ਼ ਨੇ ਵਸਾਇਆ ਹੋ ਸਕਦਾ ਹੈ?","options":["ਹਿੰਦ-ਯੂਨਾਨੀ","ਕੁਸ਼ਾਣ","ਮੌਰੀਆ","ਹਖ਼ਾਮਨੀ"],"explanation":"ਯੂਨੈਸਕੋ ਮੁਤਾਬਕ ਛੇਵੀਂ ਸਦੀ ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਹਖ਼ਾਮਨੀ ਰਾਜ ਵੇਲੇ ਇਹ ਸ਼ਹਿਰ ਵਸਿਆ ਹੋ ਸਕਦਾ ਹੈ।"}),
+  // https://whc.unesco.org/pg.cfm?cid=31&id_site=139
+  G("PGK-001-GAP-756","taxilaAndAlexander","Medium",2,
+    {"stem":"Which fortified city at Taxila had streets laid out on a Greek grid plan?","options":["Sirsukh","Saraikala","Sirkap","Bhir Mound"],"explanation":"Sirkap’s houses, temples and stupas stood along a planned network of streets."},
+    {"stem":"तक्षशिला के किस किलेबंद नगर में यूनानी ढंग से सड़कें एक-दूसरे को समकोण पर काटती थीं?","options":["सिरसुख","सरायखोला","सिरकप","भीर टीला"],"explanation":"सिरकप में मकान, मंदिर और स्तूप योजनाबद्ध सड़कों के किनारे बने थे।"},
+    {"stem":"ਤਕਸ਼ਿਲਾ ਦੇ ਕਿਹੜੇ ਕਿਲ੍ਹਾਬੰਦ ਸ਼ਹਿਰ ਵਿੱਚ ਯੂਨਾਨੀ ਢੰਗ ਨਾਲ ਸੜਕਾਂ ਇੱਕ ਦੂਜੀ ਨੂੰ ਸਿੱਧੇ ਕੋਣ ’ਤੇ ਕੱਟਦੀਆਂ ਸਨ?","options":["ਸਿਰਸੁਖ","ਸਰਾਏਖੋਲਾ","ਸਿਰਕਪ","ਭੀਰ ਟਿੱਬਾ"],"explanation":"ਸਿਰਕਪ ਵਿੱਚ ਘਰ, ਮੰਦਰ ਤੇ ਸਤੂਪ ਵਿਉਂਤਬੱਧ ਸੜਕਾਂ ਕੰਢੇ ਬਣੇ ਸਨ।"}),
+  // https://whc.unesco.org/pg.cfm?cid=31&id_site=139
+  G("PGK-001-GAP-757","taxilaAndAlexander","Medium",3,
+    {"stem":"Which sequence places the settlements of Taxila in order from earliest to latest?","options":["Bhir → Saraikala → Sirkap","Sirkap → Bhir → Saraikala","Saraikala → Sirkap → Bhir","Saraikala → Bhir → Sirkap"],"explanation":"Prehistoric Saraikala came first. Bhir was the earliest historic city and the fortified Sirkap came later."},
+    {"stem":"तक्षशिला की बस्तियों का प्राचीन से नवीन क्रम कौन सा है?","options":["भीर → सरायखोला → सिरकप","सिरकप → भीर → सरायखोला","सरायखोला → सिरकप → भीर","सरायखोला → भीर → सिरकप"],"explanation":"पहले प्रागैतिहासिक सरायखोला बसा। फिर भीर नगर और बाद में किलेबंद सिरकप बसा।"},
+    {"stem":"ਤਕਸ਼ਿਲਾ ਦੀਆਂ ਬਸਤੀਆਂ ਦਾ ਪੁਰਾਣੀ ਤੋਂ ਨਵੀਂ ਵੱਲ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?","options":["ਭੀਰ → ਸਰਾਏਖੋਲਾ → ਸਿਰਕਪ","ਸਿਰਕਪ → ਭੀਰ → ਸਰਾਏਖੋਲਾ","ਸਰਾਏਖੋਲਾ → ਸਿਰਕਪ → ਭੀਰ","ਸਰਾਏਖੋਲਾ → ਭੀਰ → ਸਿਰਕਪ"],"explanation":"ਪਹਿਲਾਂ ਸਰਾਏਖੋਲਾ ਵਸਿਆ। ਫਿਰ ਭੀਰ ਸ਼ਹਿਰ ਤੇ ਉਸ ਤੋਂ ਬਾਅਦ ਕਿਲ੍ਹਾਬੰਦ ਸਿਰਕਪ ਵਸਿਆ।"}),
+  // https://www.indiaculture.gov.in/sites/default/files/pdf/G20_Digital_Museum_Culture_Corridor_Catalogue_16012024.pdf#page=12
+  G("PGK-001-GAP-758","taxilaAndAlexander","Easy",3,
+    {"stem":"Which work of Panini sets out Sanskrit grammar in eight chapters?","options":["Nirukta","Amarakosha","Mahabhashya","Ashtadhyayi"],"explanation":"The title Ashtadhyayi refers to the eight chapters of Panini’s grammar."},
+    {"stem":"पाणिनि के किस ग्रंथ में संस्कृत व्याकरण के नियम आठ अध्यायों में दिए गए हैं?","options":["निरुक्त","अमरकोश","महाभाष्य","अष्टाध्यायी"],"explanation":"अष्टाध्यायी नाम पाणिनि के व्याकरण के आठ अध्यायों को दर्शाता है।"},
+    {"stem":"ਪਾਣਿਨੀ ਦੀ ਕਿਹੜੀ ਰਚਨਾ ਵਿੱਚ ਸੰਸਕ੍ਰਿਤ ਵਿਆਕਰਨ ਦੇ ਨਿਯਮ ਅੱਠ ਅਧਿਆਵਾਂ ਵਿੱਚ ਦਿੱਤੇ ਹਨ?","options":["ਨਿਰੁਕਤ","ਅਮਰਕੋਸ਼","ਮਹਾਭਾਸ਼","ਅਸ਼ਟਾਧਿਆਈ"],"explanation":"ਅਸ਼ਟਾਧਿਆਈ ਨਾਂ ਪਾਣਿਨੀ ਦੀ ਵਿਆਕਰਨ ਦੇ ਅੱਠ ਅਧਿਆਵਾਂ ਵੱਲ ਸੰਕੇਤ ਕਰਦਾ ਹੈ।"}),
+  // https://mospace.umsystem.edu/server/api/core/bitstreams/b6195b8f-60aa-491e-b338-0f55f8e2321c/content#page=52
+  G("PGK-001-GAP-759","taxilaAndAlexander","Medium",2,
+    {"stem":"Which part of Porus’s army made Alexander especially wary of sending cavalry across the Jhelum?","options":["Spearmen","Archers","War elephants","Chariots"],"explanation":"Alexander feared that the elephants on the bank would frighten his horses as they came ashore."},
+    {"stem":"पोरस की सेना के किस अंग के कारण सिकंदर झेलम के पार घुड़सवार भेजने में विशेष सावधानी बरत रहा था?","options":["भालाधारी","धनुर्धर","युद्ध के हाथी","रथ"],"explanation":"सिकंदर को डर था कि किनारे पर खड़े हाथियों को देखकर उसके घोड़े बिदक जाएँगे।"},
+    {"stem":"ਪੋਰਸ ਦੀ ਫ਼ੌਜ ਦੇ ਕਿਸ ਹਿੱਸੇ ਕਾਰਨ ਸਿਕੰਦਰ ਜੇਹਲਮ ਪਾਰ ਘੋੜਸਵਾਰ ਭੇਜਣ ਵੇਲੇ ਖ਼ਾਸ ਸਾਵਧਾਨੀ ਵਰਤ ਰਿਹਾ ਸੀ?","options":["ਨੇਜ਼ਾਧਾਰੀ","ਤੀਰਅੰਦਾਜ਼","ਜੰਗੀ ਹਾਥੀ","ਰਥ"],"explanation":"ਸਿਕੰਦਰ ਨੂੰ ਡਰ ਸੀ ਕਿ ਕੰਢੇ ਉੱਤੇ ਖੜ੍ਹੇ ਹਾਥੀਆਂ ਨੂੰ ਵੇਖ ਕੇ ਉਸ ਦੇ ਘੋੜੇ ਤ੍ਰਭਕ ਜਾਣਗੇ।"}),
+  // https://en.unesco.org/silkroad/sites/default/files/knowledge-bank-article/vol_II%20silk%20road_alexander%20and%20his%20successors%20in%20central%20asia.pdf#page=17
+  G("PGK-001-GAP-760","taxilaAndAlexander","Easy",0,
+    {"stem":"What did Alexander do with Porus’s kingdom after the battle?","options":["Restored and enlarged it","Gave it to Ambhi","Divided it between two generals","Annexed it to Taxila"],"explanation":"Porus retained his kingdom and received additional territory beyond the Chenab."},
+    {"stem":"युद्ध के बाद सिकंदर ने पोरस के राज्य का क्या किया?","options":["राज्य लौटाकर उसका क्षेत्र बढ़ाया","आंभी को दे दिया","दो सेनापतियों में बाँट दिया","तक्षशिला में मिला दिया"],"explanation":"पोरस को अपना राज्य वापस मिला और चिनाब के पार का अतिरिक्त क्षेत्र भी दिया गया।"},
+    {"stem":"ਲੜਾਈ ਮਗਰੋਂ ਸਿਕੰਦਰ ਨੇ ਪੋਰਸ ਦੇ ਰਾਜ ਦਾ ਕੀ ਕੀਤਾ?","options":["ਰਾਜ ਮੋੜ ਕੇ ਉਸ ਦਾ ਇਲਾਕਾ ਵਧਾ ਦਿੱਤਾ","ਅੰਭੀ ਨੂੰ ਦੇ ਦਿੱਤਾ","ਦੋ ਜਰਨੈਲਾਂ ਵਿੱਚ ਵੰਡ ਦਿੱਤਾ","ਤਕਸ਼ਿਲਾ ਵਿੱਚ ਮਿਲਾ ਦਿੱਤਾ"],"explanation":"ਪੋਰਸ ਨੂੰ ਆਪਣਾ ਰਾਜ ਵਾਪਸ ਮਿਲਿਆ ਤੇ ਝਨਾਂ ਪਾਰ ਦਾ ਹੋਰ ਇਲਾਕਾ ਵੀ ਦਿੱਤਾ ਗਿਆ।"}),
+  // https://en.unesco.org/silkroad/sites/default/files/knowledge-bank-article/vol_II%20silk%20road_alexander%20and%20his%20successors%20in%20central%20asia.pdf#page=17
+  G("PGK-001-GAP-761","taxilaAndAlexander","Medium",3,
+    {"stem":"Which city did Alexander name in memory of his horse after fighting Porus?","options":["Nicaea","Sagala","Sirkap","Bucephala"],"explanation":"Bucephala commemorated the horse Bucephalus. Alexander also founded Nicaea after the battle."},
+    {"stem":"पोरस से युद्ध के बाद सिकंदर ने अपने घोड़े की याद में किस नगर का नाम रखा?","options":["निकैया","सागल","सिरकप","ब्यूसेफ़ला"],"explanation":"ब्यूसेफ़ला का नाम घोड़े ब्यूसेफ़लस की याद में रखा गया। सिकंदर ने निकैया भी बसाया।"},
+    {"stem":"ਪੋਰਸ ਨਾਲ ਲੜਾਈ ਮਗਰੋਂ ਸਿਕੰਦਰ ਨੇ ਆਪਣੇ ਘੋੜੇ ਦੀ ਯਾਦ ਵਿੱਚ ਕਿਸ ਸ਼ਹਿਰ ਦਾ ਨਾਂ ਰੱਖਿਆ?","options":["ਨਿਕਾਇਆ","ਸਾਗਲ","ਸਿਰਕਪ","ਬਿਊਸੈਫਲਾ"],"explanation":"ਬਿਊਸੈਫਲਾ ਦਾ ਨਾਂ ਘੋੜੇ ਬਿਊਸੈਫਲਸ ਦੀ ਯਾਦ ਵਿੱਚ ਰੱਖਿਆ ਗਿਆ। ਸਿਕੰਦਰ ਨੇ ਨਿਕਾਇਆ ਵੀ ਵਸਾਇਆ।"}),
+  // https://www.livius.org/articles/place/multan
+  G("PGK-001-GAP-762","taxilaAndAlexander","Medium",1,
+    {"stem":"Against which people was Alexander seriously wounded during his return through southern Punjab?","options":["Yaudheyas","Mallians","Madras","Gandharans"],"explanation":"He was wounded while storming a Mallian stronghold. Its exact location is uncertain."},
+    {"stem":"दक्षिणी पंजाब से लौटते समय सिकंदर किस समुदाय से लड़ते हुए गंभीर रूप से घायल हुआ?","options":["यौधेयों","मल्लों","मद्रों","गांधारियों"],"explanation":"वह मल्लों के एक गढ़ पर हमले में घायल हुआ। उस गढ़ का सटीक स्थान निश्चित नहीं है।"},
+    {"stem":"ਦੱਖਣੀ ਪੰਜਾਬ ਵਿੱਚੋਂ ਮੁੜਦਿਆਂ ਸਿਕੰਦਰ ਕਿਸ ਕਬੀਲੇ ਨਾਲ ਲੜਦਾ ਹੋਇਆ ਗੰਭੀਰ ਜ਼ਖ਼ਮੀ ਹੋਇਆ?","options":["ਯੌਧੇਯ","ਮੱਲ","ਮੱਦਰ","ਗੰਧਾਰ ਦੇ ਲੋਕ"],"explanation":"ਉਹ ਮੱਲਾਂ ਦੀ ਗੜ੍ਹੀ ਉੱਤੇ ਹਮਲੇ ਵੇਲੇ ਜ਼ਖ਼ਮੀ ਹੋਇਆ। ਗੜ੍ਹੀ ਦੀ ਪੱਕੀ ਥਾਂ ਬਾਰੇ ਮਤਭੇਦ ਹਨ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/115663/3/Unit-9.pdf#page=4
+  G("PGK-001-GAP-763","mauryanAndIndoGreek","Medium",0,
+    {"stem":"With which successor of Alexander did Chandragupta Maurya conclude a settlement over the north-western territories?","options":["Seleucus Nicator","Ptolemy","Antigonus","Lysimachus"],"explanation":"The settlement strengthened Mauryan control in the north-west. Seleucus sent Megasthenes to court."},
+    {"stem":"पश्चिमोत्तर क्षेत्रों के लिए चंद्रगुप्त मौर्य ने सिकंदर के किस उत्तराधिकारी से समझौता किया?","options":["सेल्यूकस निकेटर","टॉलेमी","एंटीगोनस","लिसिमेकस"],"explanation":"समझौते से पश्चिमोत्तर में मौर्य शासन मजबूत हुआ। सेल्यूकस ने मेगस्थनीज़ को दरबार में भेजा।"},
+    {"stem":"ਉੱਤਰ-ਪੱਛਮੀ ਇਲਾਕਿਆਂ ਬਾਰੇ ਚੰਦਰਗੁਪਤ ਮੌਰੀਆ ਨੇ ਸਿਕੰਦਰ ਦੇ ਕਿਸ ਉੱਤਰਾਧਿਕਾਰੀ ਨਾਲ ਸਮਝੌਤਾ ਕੀਤਾ?","options":["ਸੈਲਿਊਕਸ ਨਿਕੇਟਰ","ਟਾਲਮੀ","ਐਂਟੀਗੋਨਸ","ਲਿਸੀਮੇਕਸ"],"explanation":"ਸਮਝੌਤੇ ਨਾਲ ਉੱਤਰ-ਪੱਛਮ ਵਿੱਚ ਮੌਰੀਆ ਰਾਜ ਮਜ਼ਬੂਤ ਹੋਇਆ। ਸੈਲਿਊਕਸ ਨੇ ਮੈਗਸਥਨੀਜ਼ ਨੂੰ ਦਰਬਾਰ ਵਿੱਚ ਭੇਜਿਆ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/115663/3/Unit-9.pdf#page=4
+  G("PGK-001-GAP-764","mauryanAndIndoGreek","Medium",1,
+    {"stem":"How many war elephants did Chandragupta give Seleucus under their agreement?","options":["300","500","700","250"],"explanation":"The transfer of 500 elephants strengthened Seleucus’s army for campaigns in the west."},
+    {"stem":"समझौते में चंद्रगुप्त ने सेल्यूकस को कितने युद्ध हाथी दिए?","options":["300","500","700","250"],"explanation":"इन 500 हाथियों से पश्चिम में अभियानों के लिए सेल्यूकस की सेना मजबूत हुई।"},
+    {"stem":"ਸਮਝੌਤੇ ਤਹਿਤ ਚੰਦਰਗੁਪਤ ਨੇ ਸੈਲਿਊਕਸ ਨੂੰ ਕਿੰਨੇ ਜੰਗੀ ਹਾਥੀ ਦਿੱਤੇ?","options":["300","500","700","250"],"explanation":"ਇਨ੍ਹਾਂ 500 ਹਾਥੀਆਂ ਨਾਲ ਪੱਛਮ ਦੀਆਂ ਮੁਹਿੰਮਾਂ ਲਈ ਸੈਲਿਊਕਸ ਦੀ ਫ਼ੌਜ ਮਜ਼ਬੂਤ ਹੋਈ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/20149/1/Unit-18.pdf#page=11
+  G("PGK-001-GAP-765","mauryanAndIndoGreek","Medium",1,
+    {"stem":"According to Buddhist tradition, why was Prince Ashoka sent to Taxila during Bindusara’s reign?","options":["To negotiate with the Kushans","To put down a revolt","To receive a Greek embassy","To convene a Buddhist council"],"explanation":"The tradition describes unrest at Taxila before Ashoka became emperor."},
+    {"stem":"बौद्ध परंपरा के अनुसार बिंदुसार के शासन में राजकुमार अशोक को तक्षशिला क्यों भेजा गया?","options":["कुषाणों से संधि करने","विद्रोह दबाने","यूनानी दूतों का स्वागत करने","बौद्ध संगीति बुलाने"],"explanation":"इस परंपरा में अशोक के सम्राट बनने से पहले तक्षशिला में विद्रोह का उल्लेख है।"},
+    {"stem":"ਬੋਧੀ ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਬਿੰਦੂਸਾਰ ਦੇ ਰਾਜ ਵੇਲੇ ਰਾਜਕੁਮਾਰ ਅਸ਼ੋਕ ਨੂੰ ਤਕਸ਼ਿਲਾ ਕਿਉਂ ਭੇਜਿਆ ਗਿਆ?","options":["ਕੁਸ਼ਾਣਾਂ ਨਾਲ ਸੰਧੀ ਲਈ","ਬਗ਼ਾਵਤ ਦਬਾਉਣ ਲਈ","ਯੂਨਾਨੀ ਦੂਤਾਂ ਦੇ ਸਵਾਗਤ ਲਈ","ਬੋਧੀ ਸਭਾ ਸੱਦਣ ਲਈ"],"explanation":"ਇਸ ਪਰੰਪਰਾ ਵਿੱਚ ਅਸ਼ੋਕ ਦੇ ਸਮਰਾਟ ਬਣਨ ਤੋਂ ਪਹਿਲਾਂ ਤਕਸ਼ਿਲਾ ਵਿੱਚ ਬਗ਼ਾਵਤ ਦਾ ਜ਼ਿਕਰ ਹੈ।"}),
+  // https://www.worldhistory.org/image/3956/dharmarajika-stupa-taxila/null/
+  G("PGK-001-GAP-766","mauryanAndIndoGreek","Medium",1,
+    {"stem":"Which emperor is traditionally credited with founding the Dharmarajika Stupa at Taxila?","options":["Chandragupta Maurya","Ashoka","Menander","Kanishka"],"explanation":"The earliest foundation is attributed to Ashoka in the third century BCE."},
+    {"stem":"तक्षशिला के धर्मराजिका स्तूप की नींव रखने का श्रेय परंपरा में किस सम्राट को दिया जाता है?","options":["चंद्रगुप्त मौर्य","अशोक","मिनांडर","कनिष्क"],"explanation":"मूल स्तूप की स्थापना तीसरी शताब्दी ईसा पूर्व में अशोक के समय की मानी जाती है।"},
+    {"stem":"ਤਕਸ਼ਿਲਾ ਦੇ ਧਰਮਰਾਜਿਕਾ ਸਤੂਪ ਦੀ ਨੀਂਹ ਰੱਖਣ ਦਾ ਸਿਹਰਾ ਰਵਾਇਤ ਅਨੁਸਾਰ ਕਿਸ ਸਮਰਾਟ ਨੂੰ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ?","options":["ਚੰਦਰਗੁਪਤ ਮੌਰੀਆ","ਅਸ਼ੋਕ","ਮਿਨਾਂਡਰ","ਕਨਿਸ਼ਕ"],"explanation":"ਮੁੱਢਲੇ ਸਤੂਪ ਦੀ ਨੀਂਹ ਤੀਜੀ ਸਦੀ ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਅਸ਼ੋਕ ਵੇਲੇ ਰੱਖੀ ਮੰਨੀ ਜਾਂਦੀ ਹੈ।"}),
+  // https://whc.unesco.org/en/tentativelists/1880
+  G("PGK-001-GAP-767","mauryanAndIndoGreek","Medium",0,
+    {"stem":"Which script was used for Ashoka’s rock edicts at Shahbazgarhi in the north-west?","options":["Kharoshthi","Brahmi","Sharada","Gupta"],"explanation":"The fourteen edicts there are written from right to left in Kharoshthi."},
+    {"stem":"पश्चिमोत्तर में शाहबाज़गढ़ी के अशोक के शिलालेख किस लिपि में हैं?","options":["खरोष्ठी","ब्राह्मी","शारदा","गुप्त"],"explanation":"वहाँ चौदह शिलालेख खरोष्ठी में दाएँ से बाएँ लिखे गए हैं।"},
+    {"stem":"ਉੱਤਰ-ਪੱਛਮ ਵਿੱਚ ਸ਼ਾਹਬਾਜ਼ਗੜ੍ਹੀ ਦੇ ਅਸ਼ੋਕ ਦੇ ਸ਼ਿਲਾਲੇਖ ਕਿਹੜੀ ਲਿਪੀ ਵਿੱਚ ਹਨ?","options":["ਖਰੋਸ਼ਠੀ","ਬ੍ਰਾਹਮੀ","ਸ਼ਾਰਦਾ","ਗੁਪਤ"],"explanation":"ਉੱਥੇ ਚੌਦਾਂ ਸ਼ਿਲਾਲੇਖ ਖਰੋਸ਼ਠੀ ਵਿੱਚ ਸੱਜੇ ਤੋਂ ਖੱਬੇ ਲਿਖੇ ਗਏ ਹਨ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/62862/1/Block-6.pdf#page=3
+  G("PGK-001-GAP-768","mauryanAndIndoGreek","Easy",2,
+    {"stem":"Which Indo-Greek ruler appears as Milinda in Buddhist literature?","options":["Apollodotus","Antialcidas","Menander","Demetrius"],"explanation":"Milinda is the name used for Menander in the account of his questions to a Buddhist monk."},
+    {"stem":"बौद्ध साहित्य में किस हिंद-यूनानी शासक को मिलिंद कहा गया है?","options":["अपोलोडोटस","एंटियाल्किडस","मिनांडर","डेमेट्रियस"],"explanation":"एक बौद्ध भिक्षु से प्रश्न करने वाले राजा मिनांडर का नाम ग्रंथ में मिलिंद है।"},
+    {"stem":"ਬੋਧੀ ਸਾਹਿਤ ਵਿੱਚ ਕਿਸ ਹਿੰਦ-ਯੂਨਾਨੀ ਰਾਜੇ ਨੂੰ ਮਿਲਿੰਦ ਕਿਹਾ ਗਿਆ ਹੈ?","options":["ਅਪੋਲੋਡੋਟਸ","ਐਂਟੀਆਲਕਿਡਸ","ਮਿਨਾਂਡਰ","ਡੈਮੇਟ੍ਰੀਅਸ"],"explanation":"ਬੋਧੀ ਭਿੱਖੂ ਨੂੰ ਸਵਾਲ ਪੁੱਛਣ ਵਾਲੇ ਰਾਜੇ ਮਿਨਾਂਡਰ ਦਾ ਨਾਂ ਗ੍ਰੰਥ ਵਿੱਚ ਮਿਲਿੰਦ ਹੈ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/62862/1/Block-6.pdf#page=3
+  G("PGK-001-GAP-769","mauryanAndIndoGreek","Medium",0,
+    {"stem":"Which present-day city was Sakala, Menander’s capital?","options":["Sialkot","Lahore","Peshawar","Multan"],"explanation":"Sakala, also written Sagala, is identified with Sialkot in Pakistani Punjab."},
+    {"stem":"मिनांडर की राजधानी शाकल आज का कौन सा शहर है?","options":["सियालकोट","लाहौर","पेशावर","मुल्तान"],"explanation":"शाकल को सागल भी लिखा जाता है। इसकी पहचान पाकिस्तानी पंजाब के सियालकोट से होती है।"},
+    {"stem":"ਮਿਨਾਂਡਰ ਦੀ ਰਾਜਧਾਨੀ ਸ਼ਾਕਲ ਅੱਜ ਦਾ ਕਿਹੜਾ ਸ਼ਹਿਰ ਹੈ?","options":["ਸਿਆਲਕੋਟ","ਲਾਹੌਰ","ਪਿਸ਼ਾਵਰ","ਮੁਲਤਾਨ"],"explanation":"ਸ਼ਾਕਲ ਨੂੰ ਸਾਗਲ ਵੀ ਲਿਖਿਆ ਜਾਂਦਾ ਹੈ। ਇਸ ਦੀ ਪਛਾਣ ਪਾਕਿਸਤਾਨੀ ਪੰਜਾਬ ਦੇ ਸਿਆਲਕੋਟ ਨਾਲ ਹੁੰਦੀ ਹੈ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/62862/1/Block-6.pdf#page=3
+  G("PGK-001-GAP-770","mauryanAndIndoGreek","Medium",3,
+    {"stem":"Which monk answers the king’s questions in the Milindapanha?","options":["Nagarjuna","Ashvaghosha","Vasumitra","Nagasena"],"explanation":"The work presents a dialogue between Milinda and Nagasena on Buddhist teachings."},
+    {"stem":"मिलिंदपञ्ह में राजा के प्रश्नों के उत्तर कौन सा भिक्षु देता है?","options":["नागार्जुन","अश्वघोष","वसुमित्र","नागसेन"],"explanation":"ग्रंथ में बौद्ध शिक्षाओं पर मिलिंद और नागसेन का संवाद है।"},
+    {"stem":"ਮਿਲਿੰਦਪੰਹ ਵਿੱਚ ਰਾਜੇ ਦੇ ਸਵਾਲਾਂ ਦੇ ਜਵਾਬ ਕਿਹੜਾ ਭਿੱਖੂ ਦਿੰਦਾ ਹੈ?","options":["ਨਾਗਾਰਜੁਨ","ਅਸ਼ਵਘੋਸ਼","ਵਸੂਮਿੱਤਰ","ਨਾਗਸੇਨ"],"explanation":"ਗ੍ਰੰਥ ਵਿੱਚ ਬੋਧੀ ਸਿੱਖਿਆਵਾਂ ਬਾਰੇ ਮਿਲਿੰਦ ਤੇ ਨਾਗਸੇਨ ਦੀ ਗੱਲਬਾਤ ਹੈ।"}),
+  // https://tehattagovtcollege.ac.in/Pdf/Resources/History/Online-learning/PDF-Book/INDIAN%20HISTORY%20ANCIENT%20TIME/A%20History%20of%20ancient%20an%20early%20mideaval%20India%20by%20Upinder%20sing.pdf#page=118
+  G("PGK-001-GAP-771","mauryanAndIndoGreek","Medium",2,
+    {"stem":"Which two scripts commonly appeared together on bilingual Indo-Greek coins of the north-west?","options":["Brahmi and Sharada","Greek and Sharada","Greek and Kharoshthi","Kharoshthi and Gurmukhi"],"explanation":"One face carried Greek lettering. The other usually gave the ruler’s name in Prakrit written in Kharoshthi."},
+    {"stem":"पश्चिमोत्तर के द्विभाषी हिंद-यूनानी सिक्कों पर प्रायः कौन सी दो लिपियाँ साथ मिलती हैं?","options":["ब्राह्मी और शारदा","यूनानी और शारदा","यूनानी और खरोष्ठी","खरोष्ठी और गुरमुखी"],"explanation":"एक ओर यूनानी अक्षर होते थे। दूसरी ओर प्रायः राजा का नाम प्राकृत भाषा में खरोष्ठी लिपि में होता था।"},
+    {"stem":"ਉੱਤਰ-ਪੱਛਮ ਦੇ ਦੋ ਭਾਸ਼ਾਵਾਂ ਵਾਲੇ ਹਿੰਦ-ਯੂਨਾਨੀ ਸਿੱਕਿਆਂ ਉੱਤੇ ਆਮ ਤੌਰ ’ਤੇ ਕਿਹੜੀਆਂ ਦੋ ਲਿਪੀਆਂ ਹੁੰਦੀਆਂ ਸਨ?","options":["ਬ੍ਰਾਹਮੀ ਤੇ ਸ਼ਾਰਦਾ","ਯੂਨਾਨੀ ਤੇ ਸ਼ਾਰਦਾ","ਯੂਨਾਨੀ ਤੇ ਖਰੋਸ਼ਠੀ","ਖਰੋਸ਼ਠੀ ਤੇ ਗੁਰਮੁਖੀ"],"explanation":"ਇੱਕ ਪਾਸੇ ਯੂਨਾਨੀ ਅੱਖਰ ਹੁੰਦੇ ਸਨ। ਦੂਜੇ ਪਾਸੇ ਅਕਸਰ ਰਾਜੇ ਦਾ ਨਾਂ ਪ੍ਰਾਕ੍ਰਿਤ ਭਾਸ਼ਾ ਵਿੱਚ ਖਰੋਸ਼ਠੀ ਲਿਪੀ ਵਿੱਚ ਹੁੰਦਾ ਸੀ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/62862/1/Block-6.pdf#page=3
+  G("PGK-001-GAP-772","ancientDynasties","Medium",3,
+    {"stem":"Which Shaka ruler established power in Gandhara and is also known as Moga?","options":["Nahapana","Rudradaman","Azes","Maues"],"explanation":"Maues and Moga are forms of the same name. Azes followed him in the north-west."},
+    {"stem":"गांधार में सत्ता स्थापित करने वाले किस शक शासक को मोग भी कहा जाता है?","options":["नहपान","रुद्रदामन","एज़ेस","माउएस"],"explanation":"माउएस और मोग एक ही नाम के रूप हैं। इसके बाद पश्चिमोत्तर में एज़ेस का शासन आया।"},
+    {"stem":"ਗੰਧਾਰ ਵਿੱਚ ਰਾਜ ਕਾਇਮ ਕਰਨ ਵਾਲੇ ਕਿਸ ਸ਼ਕ ਹਾਕਮ ਨੂੰ ਮੋਗ ਵੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ?","options":["ਨਹਿਪਾਨ","ਰੁਦਰਦਾਮਨ","ਏਜ਼ਸ","ਮਾਊਸ"],"explanation":"ਮਾਊਸ ਤੇ ਮੋਗ ਇੱਕੋ ਨਾਂ ਦੇ ਦੋ ਰੂਪ ਹਨ। ਉਸ ਤੋਂ ਬਾਅਦ ਉੱਤਰ-ਪੱਛਮ ਵਿੱਚ ਏਜ਼ਸ ਦਾ ਰਾਜ ਆਇਆ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/62862/1/Block-6.pdf#page=3
+  G("PGK-001-GAP-773","ancientDynasties","Medium",3,
+    {"stem":"Which city served as the capital of the Shaka branch that settled in Punjab?","options":["Sakala","Mathura","Purushapura","Taxila"],"explanation":"The Shakas ruled from Taxila in the north-west. Other branches ruled in western India."},
+    {"stem":"पंजाब में बसी शकों की शाखा की राजधानी कौन सा नगर था?","options":["शाकल","मथुरा","पुरुषपुर","तक्षशिला"],"explanation":"पश्चिमोत्तर में शकों की इस शाखा का केंद्र तक्षशिला था। दूसरी शाखाओं ने पश्चिमी भारत में शासन किया।"},
+    {"stem":"ਪੰਜਾਬ ਵਿੱਚ ਵਸੀ ਸ਼ਕਾਂ ਦੀ ਸ਼ਾਖਾ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜਾ ਸ਼ਹਿਰ ਸੀ?","options":["ਸ਼ਾਕਲ","ਮਥੁਰਾ","ਪੁਰਸ਼ਪੁਰ","ਤਕਸ਼ਿਲਾ"],"explanation":"ਉੱਤਰ-ਪੱਛਮ ਵਿੱਚ ਸ਼ਕਾਂ ਦੀ ਇਸ ਸ਼ਾਖਾ ਦਾ ਕੇਂਦਰ ਤਕਸ਼ਿਲਾ ਸੀ। ਹੋਰ ਸ਼ਾਖਾਵਾਂ ਨੇ ਪੱਛਮੀ ਭਾਰਤ ਵਿੱਚ ਰਾਜ ਕੀਤਾ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/20153/1/Unit-23.pdf#page=4
+  G("PGK-001-GAP-774","ancientDynasties","Hard",0,
+    {"stem":"Which Indo-Parthian ruler’s authority extended from Kabul into Punjab?","options":["Gondophares","Toramana","Kanishka","Menander"],"explanation":"Gondophares ruled in the north-west during the period of Parthian power."},
+    {"stem":"किस हिंद-पार्थियन शासक का राज्य काबुल से पंजाब तक फैला था?","options":["गोंडोफर्नीस","तोरमाण","कनिष्क","मिनांडर"],"explanation":"पार्थियन सत्ता के दौर में गोंडोफर्नीस का शासन पश्चिमोत्तर क्षेत्र में था।"},
+    {"stem":"ਕਿਸ ਹਿੰਦ-ਪਾਰਥੀ ਹਾਕਮ ਦਾ ਰਾਜ ਕਾਬੁਲ ਤੋਂ ਪੰਜਾਬ ਤੱਕ ਫੈਲਿਆ ਸੀ?","options":["ਗੋਂਡੋਫਰਨੀਸ","ਤੋਰਮਾਣ","ਕਨਿਸ਼ਕ","ਮਿਨਾਂਡਰ"],"explanation":"ਪਾਰਥੀ ਸੱਤਾ ਵੇਲੇ ਗੋਂਡੋਫਰਨੀਸ ਦਾ ਰਾਜ ਉੱਤਰ-ਪੱਛਮੀ ਇਲਾਕੇ ਵਿੱਚ ਸੀ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/21977/1/Unit-3.pdf#page=4
+  G("PGK-001-GAP-775","ancientDynasties","Easy",3,
+    {"stem":"Which city was Kanishka’s imperial capital in the north-west?","options":["Sakala","Mathura","Taxila","Purushapura"],"explanation":"Purushapura is modern Peshawar. Mathura was another major Kushan centre."},
+    {"stem":"पश्चिमोत्तर में कनिष्क की मुख्य राजधानी कौन सा नगर था?","options":["शाकल","मथुरा","तक्षशिला","पुरुषपुर"],"explanation":"पुरुषपुर आज का पेशावर है। मथुरा भी कुषाणों का एक प्रमुख केंद्र था।"},
+    {"stem":"ਉੱਤਰ-ਪੱਛਮ ਵਿੱਚ ਕਨਿਸ਼ਕ ਦੀ ਮੁੱਖ ਰਾਜਧਾਨੀ ਕਿਹੜਾ ਸ਼ਹਿਰ ਸੀ?","options":["ਸ਼ਾਕਲ","ਮਥੁਰਾ","ਤਕਸ਼ਿਲਾ","ਪੁਰਸ਼ਪੁਰ"],"explanation":"ਪੁਰਸ਼ਪੁਰ ਅੱਜ ਦਾ ਪਿਸ਼ਾਵਰ ਹੈ। ਮਥੁਰਾ ਵੀ ਕੁਸ਼ਾਣਾਂ ਦਾ ਵੱਡਾ ਕੇਂਦਰ ਸੀ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/21977/1/Unit-3.pdf#page=4
+  G("PGK-001-GAP-776","ancientDynasties","Medium",0,
+    {"stem":"Which pair correctly identifies the imperial and secondary capitals under Kanishka, in that order?","options":["Purushapura and Mathura","Taxila and Purushapura","Mathura and Sakala","Sakala and Taxila"],"explanation":"Purushapura was the imperial seat. Mathura served as a second capital farther south."},
+    {"stem":"कनिष्क की मुख्य और दूसरी राजधानी का सही क्रम कौन सा है?","options":["पुरुषपुर और मथुरा","तक्षशिला और पुरुषपुर","मथुरा और शाकल","शाकल और तक्षशिला"],"explanation":"पुरुषपुर मुख्य राजधानी थी। दक्षिण की ओर मथुरा दूसरी राजधानी थी।"},
+    {"stem":"ਕਨਿਸ਼ਕ ਦੀ ਮੁੱਖ ਤੇ ਦੂਜੀ ਰਾਜਧਾਨੀ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?","options":["ਪੁਰਸ਼ਪੁਰ ਤੇ ਮਥੁਰਾ","ਤਕਸ਼ਿਲਾ ਤੇ ਪੁਰਸ਼ਪੁਰ","ਮਥੁਰਾ ਤੇ ਸ਼ਾਕਲ","ਸ਼ਾਕਲ ਤੇ ਤਕਸ਼ਿਲਾ"],"explanation":"ਪੁਰਸ਼ਪੁਰ ਮੁੱਖ ਰਾਜਧਾਨੀ ਸੀ। ਦੱਖਣ ਵੱਲ ਮਥੁਰਾ ਦੂਜੀ ਰਾਜਧਾਨੀ ਸੀ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/67704/1/Block-1.pdf#page=21
+  G("PGK-001-GAP-777","ancientDynasties","Hard",0,
+    {"stem":"Which inscription records Kanishka’s ancestry, including Kujula Kadphises?","options":["Rabatak inscription","Aihole inscription","Prayaga pillar inscription","Junagadh inscription"],"explanation":"The Bactrian text at Rabatak helps reconstruct the succession of Kushan rulers."},
+    {"stem":"किस अभिलेख में कनिष्क के पूर्वजों में कुजुल कडफिसेस का नाम मिलता है?","options":["रबातक अभिलेख","ऐहोल अभिलेख","प्रयाग स्तंभ लेख","जूनागढ़ अभिलेख"],"explanation":"बाख़्त्री भाषा के रबातक लेख से कुषाण शासकों का क्रम समझने में मदद मिलती है।"},
+    {"stem":"ਕਿਹੜੇ ਲੇਖ ਵਿੱਚ ਕਨਿਸ਼ਕ ਦੇ ਪੂਰਵਜਾਂ ਵਿੱਚ ਕੁਜੁਲ ਕਡਫਿਸੇਸ ਦਾ ਨਾਂ ਆਉਂਦਾ ਹੈ?","options":["ਰਬਾਤਕ ਲੇਖ","ਐਹੋਲ ਲੇਖ","ਪ੍ਰਯਾਗ ਥੰਮ੍ਹ ਲੇਖ","ਜੂਨਾਗੜ੍ਹ ਲੇਖ"],"explanation":"ਬਾਖ਼ਤਰੀ ਭਾਸ਼ਾ ਦੇ ਰਬਾਤਕ ਲੇਖ ਤੋਂ ਕੁਸ਼ਾਣ ਹਾਕਮਾਂ ਦਾ ਕ੍ਰਮ ਸਮਝਣ ਵਿੱਚ ਮਦਦ ਮਿਲਦੀ ਹੈ।"}),
+  // https://www.metmuseum.org/art/collection/search/39385
+  G("PGK-001-GAP-778","ancientDynasties","Hard",0,
+    {"stem":"Which weight standard did the Kushan gold coins described by the Metropolitan Museum follow?","options":["Roman","Egyptian","Persian","Chinese"],"explanation":"The museum identifies a Roman weight standard for the series that includes Kanishka’s coin from Gandhara."},
+    {"stem":"मेट्रोपॉलिटन संग्रहालय के अनुसार गांधार के कुषाण सोने के सिक्कों का वज़न किस मानक पर आधारित था?","options":["रोमन","मिस्री","फ़ारसी","चीनी"],"explanation":"गांधार से मिले कनिष्क के सिक्के वाली शृंखला का वज़न रोमन मानक पर आधारित था।"},
+    {"stem":"ਮੈਟਰੋਪੋਲਿਟਨ ਅਜਾਇਬ ਘਰ ਅਨੁਸਾਰ ਗੰਧਾਰ ਦੇ ਕੁਸ਼ਾਣ ਸੋਨੇ ਦੇ ਸਿੱਕਿਆਂ ਦਾ ਭਾਰ ਕਿਸ ਮਿਆਰ ਮੁਤਾਬਕ ਸੀ?","options":["ਰੋਮਨ","ਮਿਸਰੀ","ਫ਼ਾਰਸੀ","ਚੀਨੀ"],"explanation":"ਗੰਧਾਰ ਤੋਂ ਮਿਲੇ ਕਨਿਸ਼ਕ ਦੇ ਸਿੱਕੇ ਵਾਲੀ ਲੜੀ ਦਾ ਭਾਰ ਰੋਮਨ ਮਿਆਰ ਮੁਤਾਬਕ ਸੀ।"}),
+  // https://epgp.inflibnet.ac.in/epgpdata/uploads/epgp_content/S000829IC/P001689/M022047/ET/1504072712P08-M33-AllahabadPillarInscriptionofSamudragupta-ET.pdf#page=6
+  G("PGK-001-GAP-779","ancientDynasties","Hard",2,
+    {"stem":"Whose Prayaga pillar inscription lists both the Yaudheyas and the Madrakas?","options":["Chandragupta II","Skandagupta","Samudragupta","Kumaragupta I"],"explanation":"The list includes these two groups among the political communities of northern India."},
+    {"stem":"किस शासक की प्रयाग प्रशस्ति में यौधेयों और मद्रकों दोनों का उल्लेख है?","options":["चंद्रगुप्त द्वितीय","स्कंदगुप्त","समुद्रगुप्त","कुमारगुप्त प्रथम"],"explanation":"प्रशस्ति में उत्तर भारत के राजनीतिक समुदायों की सूची में दोनों के नाम हैं।"},
+    {"stem":"ਕਿਸ ਹਾਕਮ ਦੀ ਪ੍ਰਯਾਗ ਪ੍ਰਸ਼ਸਤੀ ਵਿੱਚ ਯੌਧੇਯਾਂ ਤੇ ਮੱਦਰਾਂ ਦੋਵਾਂ ਦਾ ਜ਼ਿਕਰ ਹੈ?","options":["ਚੰਦਰਗੁਪਤ ਦੂਜਾ","ਸਕੰਦਗੁਪਤ","ਸਮੁੰਦਰਗੁਪਤ","ਕੁਮਾਰਗੁਪਤ ਪਹਿਲਾ"],"explanation":"ਇਸ ਲੇਖ ਵਿੱਚ ਉੱਤਰੀ ਭਾਰਤ ਦੇ ਰਾਜਨੀਤਕ ਸਮੂਹਾਂ ਦੀ ਸੂਚੀ ਵਿੱਚ ਦੋਵੇਂ ਨਾਂ ਹਨ।"}),
+  // https://epgp.inflibnet.ac.in/epgpdata/uploads/epgp_content/S000829IC/P001689/M022047/ET/1504072712P08-M33-AllahabadPillarInscriptionofSamudragupta-ET.pdf#page=6
+  G("PGK-001-GAP-780","ancientDynasties","Hard",0,
+    {"stem":"How does the Prayaga inscription describe the relationship of the Yaudheyas and Madrakas with Samudragupta?","options":["They paid tribute","They ruled his capital","They commanded his navy","They appointed his successor"],"explanation":"The inscription lists them among the communities that acknowledged the emperor’s authority through tribute."},
+    {"stem":"प्रयाग प्रशस्ति में यौधेयों और मद्रकों का समुद्रगुप्त से कैसा संबंध बताया गया है?","options":["वे उसे कर देते थे","वे उसकी राजधानी चलाते थे","वे उसकी नौसेना चलाते थे","वे उसका उत्तराधिकारी चुनते थे"],"explanation":"प्रशस्ति के अनुसार इन समुदायों ने कर देकर सम्राट की अधीनता स्वीकार की।"},
+    {"stem":"ਪ੍ਰਯਾਗ ਪ੍ਰਸ਼ਸਤੀ ਅਨੁਸਾਰ ਯੌਧੇਯਾਂ ਤੇ ਮੱਦਰਾਂ ਦਾ ਸਮੁੰਦਰਗੁਪਤ ਨਾਲ ਕੀ ਰਿਸ਼ਤਾ ਸੀ?","options":["ਉਹ ਉਸ ਨੂੰ ਕਰ ਦਿੰਦੇ ਸਨ","ਉਹ ਉਸ ਦੀ ਰਾਜਧਾਨੀ ਦਾ ਪ੍ਰਬੰਧ ਚਲਾਉਂਦੇ ਸਨ","ਉਹ ਉਸ ਦੀ ਜਲ ਸੈਨਾ ਚਲਾਉਂਦੇ ਸਨ","ਉਹ ਉਸ ਦਾ ਵਾਰਸ ਚੁਣਦੇ ਸਨ"],"explanation":"ਲੇਖ ਅਨੁਸਾਰ ਇਨ੍ਹਾਂ ਸਮੂਹਾਂ ਨੇ ਕਰ ਦੇ ਕੇ ਸਮਰਾਟ ਦੀ ਅਧੀਨਗੀ ਮੰਨੀ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/44516/1/Unit-14.pdf#page=27
+  G("PGK-001-GAP-781","ancientDynasties","Medium",1,
+    {"stem":"Which Huna ruler succeeded his father Toramana?","options":["Maues","Mihirakula","Huvishka","Rudradaman"],"explanation":"Mihirakula continued the Huna campaigns in northern India after Toramana."},
+    {"stem":"तोरमाण के बाद उसका कौन सा पुत्र हूण शासक बना?","options":["माउएस","मिहिरकुल","हुविष्क","रुद्रदामन"],"explanation":"तोरमाण के बाद मिहिरकुल ने उत्तर भारत में हूणों के अभियान जारी रखे।"},
+    {"stem":"ਤੋਰਮਾਣ ਤੋਂ ਬਾਅਦ ਉਸ ਦਾ ਕਿਹੜਾ ਪੁੱਤਰ ਹੂਣ ਹਾਕਮ ਬਣਿਆ?","options":["ਮਾਊਸ","ਮਿਹਿਰਕੁਲ","ਹੁਵਿਸ਼ਕ","ਰੁਦਰਦਾਮਨ"],"explanation":"ਤੋਰਮਾਣ ਤੋਂ ਬਾਅਦ ਮਿਹਿਰਕੁਲ ਨੇ ਉੱਤਰੀ ਭਾਰਤ ਵਿੱਚ ਹੂਣਾਂ ਦੀਆਂ ਮੁਹਿੰਮਾਂ ਜਾਰੀ ਰੱਖੀਆਂ।"}),
+  // https://ignca.gov.in/Asi_data/78099.pdf#page=68
+  G("PGK-001-GAP-782","ancientDynasties","Medium",2,
+    {"stem":"Which city served as Mihirakula’s capital according to Xuanzang’s account?","options":["Purushapura","Mathura","Sakala","Taxila"],"explanation":"The account places his capital at Sakala, identified with Sialkot."},
+    {"stem":"ह्वेनसांग के विवरण के अनुसार मिहिरकुल की राजधानी कहाँ थी?","options":["पुरुषपुर","मथुरा","शाकल","तक्षशिला"],"explanation":"विवरण में राजधानी शाकल है, जिसे आज सियालकोट कहते हैं।"},
+    {"stem":"ਹਿਊਨ ਸਾਂਗ ਦੇ ਵੇਰਵੇ ਅਨੁਸਾਰ ਮਿਹਿਰਕੁਲ ਦੀ ਰਾਜਧਾਨੀ ਕਿੱਥੇ ਸੀ?","options":["ਪੁਰਸ਼ਪੁਰ","ਮਥੁਰਾ","ਸ਼ਾਕਲ","ਤਕਸ਼ਿਲਾ"],"explanation":"ਵੇਰਵੇ ਵਿੱਚ ਰਾਜਧਾਨੀ ਸ਼ਾਕਲ ਹੈ, ਜਿਸ ਨੂੰ ਅੱਜ ਸਿਆਲਕੋਟ ਕਹਿੰਦੇ ਹਨ।"}),
+  // https://censusindia.gov.in/nada/index.php/catalog/473/download/1540/DH_2011_0202_PART_B_DCHB_KANGRA.pdf#page=16
+  G("PGK-001-GAP-783","ancientDynasties","Medium",2,
+    {"stem":"Which ancient region included the Jalandhar and Kangra area?","options":["Vatsa","Avanti","Trigarta","Kalinga"],"explanation":"The Kangra district handbook describes Kangra as part of ancient Trigarta."},
+    {"stem":"जालंधर और कांगड़ा का इलाका किस प्राचीन क्षेत्र में आता था?","options":["वत्स","अवंती","त्रिगर्त","कलिंग"],"explanation":"कांगड़ा की ज़िला जनगणना पुस्तिका में इसे प्राचीन त्रिगर्त का हिस्सा बताया गया है।"},
+    {"stem":"ਜਲੰਧਰ ਤੇ ਕਾਂਗੜੇ ਦਾ ਇਲਾਕਾ ਕਿਸ ਪੁਰਾਤਨ ਖੇਤਰ ਵਿੱਚ ਆਉਂਦਾ ਸੀ?","options":["ਵਤਸ","ਅਵੰਤੀ","ਤ੍ਰਿਗਰਤ","ਕਲਿੰਗ"],"explanation":"ਕਾਂਗੜੇ ਦੀ ਜ਼ਿਲ੍ਹਾ ਜਨਗਣਨਾ ਪੁਸਤਕ ਵਿੱਚ ਇਸ ਨੂੰ ਪੁਰਾਤਨ ਤ੍ਰਿਗਰਤ ਦਾ ਹਿੱਸਾ ਦੱਸਿਆ ਗਿਆ ਹੈ।"}),
+  // https://censusindia.gov.in/nada/index.php/catalog/473/download/1540/DH_2011_0202_PART_B_DCHB_KANGRA.pdf#page=16
+  G("PGK-001-GAP-784","ancientDynasties","Easy",2,
+    {"stem":"Which Chinese pilgrim visited Jalandhar during Harsha’s reign?","options":["Song Yun","Yijing","Xuanzang","Faxian"],"explanation":"Xuanzang described the Jalandhar region after visiting it in the seventh century."},
+    {"stem":"हर्ष के शासनकाल में किस चीनी यात्री ने जालंधर की यात्रा की?","options":["सुंग युन","इत्सिंग","ह्वेनसांग","फाह्यान"],"explanation":"ह्वेनसांग ने सातवीं शताब्दी में यात्रा के बाद जालंधर क्षेत्र का वर्णन किया।"},
+    {"stem":"ਹਰਸ਼ ਦੇ ਰਾਜ ਵੇਲੇ ਕਿਹੜਾ ਚੀਨੀ ਯਾਤਰੀ ਜਲੰਧਰ ਆਇਆ?","options":["ਸੁੰਗ ਯੁਨ","ਇਤਸਿੰਗ","ਹਿਊਨ ਸਾਂਗ","ਫਾਹਿਆਨ"],"explanation":"ਹਿਊਨ ਸਾਂਗ ਨੇ ਸੱਤਵੀਂ ਸਦੀ ਵਿੱਚ ਫੇਰੀ ਮਗਰੋਂ ਜਲੰਧਰ ਖੇਤਰ ਦਾ ਵੇਰਵਾ ਦਿੱਤਾ।"}),
+  // https://doam.gov.pk/public/sites/6750
+  G("PGK-001-GAP-785","shahisAndGhurids","Medium",2,
+    {"stem":"Which temple complex in Chakwal district includes a sacred pond and the remains of a Buddhist stupa?","options":["Nandana","Amb","Katas Raj","Malot"],"explanation":"The Katas Raj complex in Pakistani Punjab preserves Hindu temples alongside older Buddhist remains."},
+    {"stem":"चकवाल ज़िले के किस मंदिर परिसर में पवित्र कुंड और बौद्ध स्तूप के अवशेष हैं?","options":["नंदना","अंब","कटास राज","मलोट"],"explanation":"पाकिस्तानी पंजाब के कटास राज में हिंदू मंदिरों के साथ बौद्ध अवशेष भी हैं।"},
+    {"stem":"ਚਕਵਾਲ ਜ਼ਿਲ੍ਹੇ ਦੇ ਕਿਹੜੇ ਮੰਦਰ ਸਮੂਹ ਵਿੱਚ ਪਵਿੱਤਰ ਸਰੋਵਰ ਤੇ ਬੋਧੀ ਸਤੂਪ ਦੇ ਖੰਡਰ ਹਨ?","options":["ਨੰਦਨਾ","ਅੰਬ","ਕਟਾਸ ਰਾਜ","ਮਲੋਟ"],"explanation":"ਪਾਕਿਸਤਾਨੀ ਪੰਜਾਬ ਦੇ ਕਟਾਸ ਰਾਜ ਵਿੱਚ ਹਿੰਦੂ ਮੰਦਰਾਂ ਦੇ ਨਾਲ ਬੋਧੀ ਅਵਸ਼ੇਸ਼ ਵੀ ਹਨ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/73885/1/Unit-6.pdf#page=15
+  G("PGK-001-GAP-786","shahisAndGhurids","Medium",1,
+    {"stem":"Which Hindu Shahi ruler did Mahmud of Ghazni defeat near Peshawar in 1001?","options":["Trilochanapala","Jayapala","Bhimapala","Anandapala"],"explanation":"Jayapala was defeated before his son Anandapala took over the struggle."},
+    {"stem":"1001 में पेशावर के पास महमूद ग़ज़नवी ने किस हिंदू शाही शासक को हराया?","options":["त्रिलोचनपाल","जयपाल","भीमपाल","आनंदपाल"],"explanation":"जयपाल की हार के बाद उसके पुत्र आनंदपाल ने संघर्ष जारी रखा।"},
+    {"stem":"1001 ਵਿੱਚ ਪਿਸ਼ਾਵਰ ਨੇੜੇ ਮਹਿਮੂਦ ਗ਼ਜ਼ਨਵੀ ਨੇ ਕਿਸ ਹਿੰਦੂ ਸ਼ਾਹੀ ਹਾਕਮ ਨੂੰ ਹਰਾਇਆ?","options":["ਤ੍ਰਿਲੋਚਨਪਾਲ","ਜੈਪਾਲ","ਭੀਮਪਾਲ","ਅਨੰਦਪਾਲ"],"explanation":"ਜੈਪਾਲ ਦੀ ਹਾਰ ਮਗਰੋਂ ਉਸ ਦੇ ਪੁੱਤਰ ਅਨੰਦਪਾਲ ਨੇ ਸੰਘਰਸ਼ ਜਾਰੀ ਰੱਖਿਆ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/73885/1/Unit-6.pdf#page=15
+  G("PGK-001-GAP-787","shahisAndGhurids","Medium",1,
+    {"stem":"Who succeeded Jayapala and resisted Mahmud’s advance near the Indus?","options":["Jayapala","Anandapala","Bhimapala","Trilochanapala"],"explanation":"Anandapala continued the defence of the Shahi territories on the approaches to Punjab."},
+    {"stem":"जयपाल के बाद किसने सिंधु के पास महमूद की बढ़त का विरोध किया?","options":["जयपाल","आनंदपाल","भीमपाल","त्रिलोचनपाल"],"explanation":"आनंदपाल ने पंजाब की ओर आने वाले मार्ग पर शाही राज्य की रक्षा जारी रखी।"},
+    {"stem":"ਜੈਪਾਲ ਮਗਰੋਂ ਸਿੰਧ ਦਰਿਆ ਨੇੜੇ ਮਹਿਮੂਦ ਦੇ ਵਧਦੇ ਕਦਮਾਂ ਦਾ ਵਿਰੋਧ ਕਿਸ ਨੇ ਕੀਤਾ?","options":["ਜੈਪਾਲ","ਅਨੰਦਪਾਲ","ਭੀਮਪਾਲ","ਤ੍ਰਿਲੋਚਨਪਾਲ"],"explanation":"ਅਨੰਦਪਾਲ ਨੇ ਪੰਜਾਬ ਵੱਲ ਆਉਂਦੇ ਰਾਹ ਉੱਤੇ ਸ਼ਾਹੀ ਰਾਜ ਦੀ ਰੱਖਿਆ ਜਾਰੀ ਰੱਖੀ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/77557/1/Unit-1.pdf#page=4
+  G("PGK-001-GAP-788","shahisAndGhurids","Medium",2,
+    {"stem":"Which author and work are correctly paired for Ghaznavid Punjab?","options":["Al-Hujwiri — Kitab al-Hind","Amir Khusrau — Kashf al-Mahjub","Al-Biruni — Kitab al-Hind","Al-Biruni — Kashf al-Mahjub"],"explanation":"Al-Biruni wrote Kitab al-Hind in Arabic. Al-Hujwiri wrote Kashf al-Mahjub in Persian."},
+    {"stem":"ग़ज़नवी काल के पंजाब के लिए लेखक और ग्रंथ की कौन सी जोड़ी सही है?","options":["अल-हुजवीरी — किताब उल हिंद","अमीर ख़ुसरो — कश्फ़ उल महजूब","अल-बिरूनी — किताब उल हिंद","अल-बिरूनी — कश्फ़ उल महजूब"],"explanation":"अल-बिरूनी ने किताब उल हिंद अरबी में लिखी। अल-हुजवीरी ने कश्फ़ उल महजूब फ़ारसी में लिखी।"},
+    {"stem":"ਗ਼ਜ਼ਨਵੀ ਕਾਲ ਦੇ ਪੰਜਾਬ ਦੇ ਲੇਖਕ ਤੇ ਗ੍ਰੰਥ ਦਾ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਹੈ?","options":["ਅਲ-ਹੁਜਵੀਰੀ — ਕਿਤਾਬ ਉਲ ਹਿੰਦ","ਅਮੀਰ ਖ਼ੁਸਰੋ — ਕਸ਼ਫ਼ ਉਲ ਮਹਿਜੂਬ","ਅਲ-ਬਿਰੂਨੀ — ਕਿਤਾਬ ਉਲ ਹਿੰਦ","ਅਲ-ਬਿਰੂਨੀ — ਕਸ਼ਫ਼ ਉਲ ਮਹਿਜੂਬ"],"explanation":"ਅਲ-ਬਿਰੂਨੀ ਨੇ ਕਿਤਾਬ ਉਲ ਹਿੰਦ ਅਰਬੀ ਵਿੱਚ ਲਿਖੀ। ਅਲ-ਹੁਜਵੀਰੀ ਨੇ ਕਸ਼ਫ਼ ਉਲ ਮਹਿਜੂਬ ਫ਼ਾਰਸੀ ਵਿੱਚ ਲਿਖੀ।"}),
+  // https://ebooks.inflibnet.ac.in/icp01/chapter/muslim-invasions-on-india-arabs-ghazni-and-ghor/
+  G("PGK-001-GAP-789","shahisAndGhurids","Medium",2,
+    {"stem":"Which fort did Muhammad Ghori capture in 1191 before the first battle of Tarain?","options":["Samana","Sirhind","Bathinda","Multan"],"explanation":"Bathinda lay in Prithviraj Chauhan’s territory. Its capture brought the two armies into conflict."},
+    {"stem":"1191 में तराइन की पहली लड़ाई से पहले मुहम्मद गोरी ने कौन सा किला जीता था?","options":["समाना","सरहिंद","बठिंडा","मुल्तान"],"explanation":"बठिंडा पृथ्वीराज चौहान के राज्य में था। किले पर कब्ज़े के बाद दोनों सेनाएँ भिड़ीं।"},
+    {"stem":"1191 ਵਿੱਚ ਤਰਾਇਣ ਦੀ ਪਹਿਲੀ ਲੜਾਈ ਤੋਂ ਪਹਿਲਾਂ ਮੁਹੰਮਦ ਗ਼ੌਰੀ ਨੇ ਕਿਹੜਾ ਕਿਲ੍ਹਾ ਜਿੱਤਿਆ ਸੀ?","options":["ਸਮਾਣਾ","ਸਰਹਿੰਦ","ਬਠਿੰਡਾ","ਮੁਲਤਾਨ"],"explanation":"ਬਠਿੰਡਾ ਪ੍ਰਿਥਵੀਰਾਜ ਚੌਹਾਨ ਦੇ ਰਾਜ ਵਿੱਚ ਸੀ। ਕਿਲ੍ਹੇ ਉੱਤੇ ਕਬਜ਼ੇ ਮਗਰੋਂ ਦੋਵੇਂ ਫ਼ੌਜਾਂ ਭਿੜੀਆਂ।"}),
+  // https://ebooks.inflibnet.ac.in/icp01/chapter/muslim-invasions-on-india-arabs-ghazni-and-ghor/
+  G("PGK-001-GAP-790","shahisAndGhurids","Easy",0,
+    {"stem":"Who defeated Muhammad Ghori in the first battle of Tarain?","options":["Prithviraj Chauhan","Rana Sanga","Bhimadeva II","Jaichand"],"explanation":"Prithviraj won in 1191. The outcome was reversed the next year."},
+    {"stem":"तराइन की पहली लड़ाई में मुहम्मद गोरी को किसने हराया?","options":["पृथ्वीराज चौहान","राणा सांगा","भीमदेव द्वितीय","जयचंद"],"explanation":"1191 में पृथ्वीराज जीता। अगले साल नतीजा उलट गया।"},
+    {"stem":"ਤਰਾਇਣ ਦੀ ਪਹਿਲੀ ਲੜਾਈ ਵਿੱਚ ਮੁਹੰਮਦ ਗ਼ੌਰੀ ਨੂੰ ਕਿਸ ਨੇ ਹਰਾਇਆ?","options":["ਪ੍ਰਿਥਵੀਰਾਜ ਚੌਹਾਨ","ਰਾਣਾ ਸਾਂਗਾ","ਭੀਮਦੇਵ ਦੂਜਾ","ਜੈਚੰਦ"],"explanation":"1191 ਵਿੱਚ ਪ੍ਰਿਥਵੀਰਾਜ ਜਿੱਤਿਆ। ਅਗਲੇ ਸਾਲ ਨਤੀਜਾ ਉਲਟ ਗਿਆ।"}),
+  // https://www.egyankosh.ac.in/bitstream/123456789/20180/1/Unit-14.pdf#page=3
+  G("PGK-001-GAP-791","shahisAndGhurids","Easy",3,
+    {"stem":"In which year did the Ghurids defeat the Chauhans at the second battle of Tarain?","options":["1191","1206","1186","1192"],"explanation":"Victory in 1192 opened the route from Punjab towards Delhi and Ajmer."},
+    {"stem":"तराइन की दूसरी लड़ाई में ग़ोरी सेना ने चौहानों को किस वर्ष हराया?","options":["1191","1206","1186","1192"],"explanation":"1192 की जीत से पंजाब से दिल्ली और अजमेर की ओर जाने का रास्ता खुल गया।"},
+    {"stem":"ਤਰਾਇਣ ਦੀ ਦੂਜੀ ਲੜਾਈ ਵਿੱਚ ਗ਼ੌਰੀ ਫ਼ੌਜ ਨੇ ਚੌਹਾਨਾਂ ਨੂੰ ਕਿਹੜੇ ਸਾਲ ਹਰਾਇਆ?","options":["1191","1206","1186","1192"],"explanation":"1192 ਦੀ ਜਿੱਤ ਨਾਲ ਪੰਜਾਬ ਤੋਂ ਦਿੱਲੀ ਤੇ ਅਜਮੇਰ ਵੱਲ ਜਾਣ ਦਾ ਰਾਹ ਖੁੱਲ੍ਹ ਗਿਆ।"}),
+  // https://mis.alagappauniversity.ac.in/siteAdmin/dde-admin/uploads/1/PG_M.A._History%20%28English%29_321%2011%20_%20Indian%20Civilization%20and%20Culture%20Up%20to%201206%20A.D_MA%5BHistory%5D.pdf#page=242
+  G("PGK-001-GAP-792","shahisAndGhurids","Hard",3,
+    {"stem":"Where was Muhammad Ghori killed on his return from Punjab in 1206?","options":["Tabarhinda","Tarain","Uch","Damyak"],"explanation":"Ghori was attacked at Damyak on the journey back towards Ghazni."},
+    {"stem":"1206 में पंजाब से लौटते समय मुहम्मद गोरी की हत्या कहाँ हुई?","options":["तबरहिंद","तराइन","उच","दमयक"],"explanation":"ग़ज़नी लौटते समय दमयक में गोरी पर हमला हुआ।"},
+    {"stem":"1206 ਵਿੱਚ ਪੰਜਾਬ ਤੋਂ ਮੁੜਦਿਆਂ ਮੁਹੰਮਦ ਗ਼ੌਰੀ ਦਾ ਕਤਲ ਕਿੱਥੇ ਹੋਇਆ?","options":["ਤਬਰਹਿੰਦ","ਤਰਾਇਣ","ਉੱਚ","ਦਮਯਕ"],"explanation":"ਗ਼ਜ਼ਨੀ ਮੁੜਦਿਆਂ ਦਮਯਕ ਵਿੱਚ ਗ਼ੌਰੀ ਉੱਤੇ ਹਮਲਾ ਹੋਇਆ।"}),
+  // https://www.egyankosh.ac.in/bitstream/123456789/68906/3/Unit-2.pdf#page=4
+  G("PGK-001-GAP-793","sultanateFrontier","Medium",1,
+    {"stem":"Which Delhi Sultan took Lahore from Nasiruddin Qubacha in 1217?","options":["Alauddin Khalji","Iltutmish","Balban","Qutbuddin Aibak"],"explanation":"Iltutmish placed Lahore under a governor of his own choosing."},
+    {"stem":"1217 में दिल्ली के किस सुल्तान ने नासिरुद्दीन कुबाचा से लाहौर छीना?","options":["अलाउद्दीन खिलजी","इल्तुतमिश","बलबन","कुतुबुद्दीन ऐबक"],"explanation":"इल्तुतमिश ने लाहौर में अपना सूबेदार नियुक्त किया।"},
+    {"stem":"1217 ਵਿੱਚ ਦਿੱਲੀ ਦੇ ਕਿਸ ਸੁਲਤਾਨ ਨੇ ਨਾਸਿਰੁੱਦੀਨ ਕੁਬਾਚਾ ਤੋਂ ਲਾਹੌਰ ਖੋਹਿਆ?","options":["ਅਲਾਉੱਦੀਨ ਖ਼ਿਲਜੀ","ਇਲਤੁਤਮਿਸ਼","ਬਲਬਨ","ਕੁਤਬੁੱਦੀਨ ਐਬਕ"],"explanation":"ਇਲਤੁਤਮਿਸ਼ ਨੇ ਲਾਹੌਰ ਵਿੱਚ ਆਪਣਾ ਸੂਬੇਦਾਰ ਲਾਇਆ।"}),
+  // https://www.egyankosh.ac.in/bitstream/123456789/68906/3/Unit-2.pdf#page=4
+  G("PGK-001-GAP-794","sultanateFrontier","Medium",2,
+    {"stem":"Whom was Genghis Khan pursuing when his forces reached the Indus in the early thirteenth century?","options":["Iltutmish","Nasiruddin Qubacha","Jalaluddin Mangburni","Tajuddin Yildiz"],"explanation":"The Khwarazmian prince Jalaluddin had sought refuge in Punjab."},
+    {"stem":"तेरहवीं सदी के शुरू में चंगेज़ खाँ की सेना किसका पीछा करते हुए सिंधु तक पहुँची?","options":["इल्तुतमिश","नासिरुद्दीन कुबाचा","जलालुद्दीन मंगबरनी","ताजुद्दीन यिल्दिज़"],"explanation":"ख़्वारज़्म के राजकुमार जलालुद्दीन ने पंजाब में शरण ली थी।"},
+    {"stem":"ਤੇਰ੍ਹਵੀਂ ਸਦੀ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਚੰਗੇਜ਼ ਖ਼ਾਨ ਦੀ ਫ਼ੌਜ ਕਿਸ ਦਾ ਪਿੱਛਾ ਕਰਦੀ ਸਿੰਧ ਦਰਿਆ ਤੱਕ ਪੁੱਜੀ?","options":["ਇਲਤੁਤਮਿਸ਼","ਨਾਸਿਰੁੱਦੀਨ ਕੁਬਾਚਾ","ਜਲਾਲੁੱਦੀਨ ਮੰਗਬਰਨੀ","ਤਾਜੁੱਦੀਨ ਯਿਲਦਿਜ਼"],"explanation":"ਖ਼ਵਾਰਜ਼ਮ ਦੇ ਸ਼ਹਿਜ਼ਾਦੇ ਜਲਾਲੁੱਦੀਨ ਨੇ ਪੰਜਾਬ ਵਿੱਚ ਪਨਾਹ ਲਈ ਸੀ।"}),
+  // https://indianexpress.com/article/cities/chandigarh/the-crumbling-fort-of-bathinda/
+  G("PGK-001-GAP-795","sultanateFrontier","Easy",3,
+    {"stem":"In which Punjab town was Razia Sultan imprisoned in 1240?","options":["Sirhind","Samana","Multan","Bathinda"],"explanation":"Altunia confined Razia in Bathinda’s Qila Mubarak."},
+    {"stem":"1240 में रज़िया सुल्तान को पंजाब के किस नगर में कैद किया गया?","options":["सरहिंद","समाना","मुल्तान","बठिंडा"],"explanation":"अल्तूनिया ने रज़िया को बठिंडा के किला मुबारक में कैद किया।"},
+    {"stem":"1240 ਵਿੱਚ ਰਜ਼ੀਆ ਸੁਲਤਾਨ ਨੂੰ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਕੈਦ ਕੀਤਾ ਗਿਆ?","options":["ਸਰਹਿੰਦ","ਸਮਾਣਾ","ਮੁਲਤਾਨ","ਬਠਿੰਡਾ"],"explanation":"ਅਲਤੂਨੀਆ ਨੇ ਰਜ਼ੀਆ ਨੂੰ ਬਠਿੰਡੇ ਦੇ ਕਿਲ੍ਹਾ ਮੁਬਾਰਕ ਵਿੱਚ ਕੈਦ ਕੀਤਾ।"}),
+  // https://indianexpress.com/article/cities/chandigarh/the-crumbling-fort-of-bathinda/
+  G("PGK-001-GAP-796","sultanateFrontier","Medium",1,
+    {"stem":"Which governor of Bathinda rebelled against Razia Sultan?","options":["Ulugh Khan","Malik Altunia","Zafar Khan","Malik Kafur"],"explanation":"Altunia controlled the fort where Razia was held in 1240."},
+    {"stem":"बठिंडा के किस सूबेदार ने रज़िया सुल्तान के विरुद्ध विद्रोह किया?","options":["उलूग खाँ","मलिक अल्तूनिया","ज़फ़र खाँ","मलिक काफ़ूर"],"explanation":"1240 में रज़िया को जिस किले में रखा गया था, वह अल्तूनिया के अधीन था।"},
+    {"stem":"ਬਠਿੰਡੇ ਦੇ ਕਿਸ ਸੂਬੇਦਾਰ ਨੇ ਰਜ਼ੀਆ ਸੁਲਤਾਨ ਵਿਰੁੱਧ ਬਗ਼ਾਵਤ ਕੀਤੀ?","options":["ਉਲੂਗ ਖ਼ਾਨ","ਮਲਿਕ ਅਲਤੂਨੀਆ","ਜ਼ਫ਼ਰ ਖ਼ਾਨ","ਮਲਿਕ ਕਾਫ਼ੂਰ"],"explanation":"1240 ਵਿੱਚ ਰਜ਼ੀਆ ਨੂੰ ਜਿਸ ਕਿਲ੍ਹੇ ਵਿੱਚ ਰੱਖਿਆ ਗਿਆ ਸੀ, ਉਹ ਅਲਤੂਨੀਆ ਦੇ ਅਧੀਨ ਸੀ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/68906/3/Unit-2.pdf#page=6
+  G("PGK-001-GAP-797","sultanateFrontier","Hard",1,
+    {"stem":"Which Mongol commander led the attack on Lahore in 1241?","options":["Qutlugh Khwaja","Tair Bahadur","Chagatai","Hulagu"],"explanation":"Tair Bahadur’s attack devastated Lahore during the early Sultanate."},
+    {"stem":"1241 में लाहौर पर हमले का नेतृत्व किस मंगोल सेनापति ने किया?","options":["कुतलुग ख़्वाजा","तैर बहादुर","चगताई","हलाकू"],"explanation":"सल्तनत के आरंभिक दौर में तैर बहादुर के हमले से लाहौर को भारी नुकसान हुआ।"},
+    {"stem":"1241 ਵਿੱਚ ਲਾਹੌਰ ਉੱਤੇ ਹਮਲੇ ਦੀ ਅਗਵਾਈ ਕਿਸ ਮੰਗੋਲ ਜਰਨੈਲ ਨੇ ਕੀਤੀ?","options":["ਕੁਤਲੁਗ ਖ਼ਵਾਜਾ","ਤੈਰ ਬਹਾਦਰ","ਚਗਤਾਈ","ਹਲਾਕੂ"],"explanation":"ਸਲਤਨਤ ਦੇ ਮੁੱਢਲੇ ਦੌਰ ਵਿੱਚ ਤੈਰ ਬਹਾਦਰ ਦੇ ਹਮਲੇ ਨਾਲ ਲਾਹੌਰ ਦਾ ਭਾਰੀ ਨੁਕਸਾਨ ਹੋਇਆ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/68906/3/Unit-2.pdf#page=6
+  G("PGK-001-GAP-798","sultanateFrontier","Medium",0,
+    {"stem":"Which Sultan’s son, Prince Muhammad, died fighting the Mongols on the Multan frontier?","options":["Balban","Alauddin Khalji","Iltutmish","Qutbuddin Aibak"],"explanation":"Balban entrusted his son with the defence of the north-west."},
+    {"stem":"किस सुल्तान का पुत्र शहज़ादा मुहम्मद मुल्तान की सीमा पर मंगोलों से लड़ते हुए मारा गया?","options":["बलबन","अलाउद्दीन खिलजी","इल्तुतमिश","कुतुबुद्दीन ऐबक"],"explanation":"बलबन ने पश्चिमोत्तर सीमा की रक्षा का ज़िम्मा अपने पुत्र को सौंपा था।"},
+    {"stem":"ਕਿਸ ਸੁਲਤਾਨ ਦਾ ਪੁੱਤਰ ਸ਼ਹਿਜ਼ਾਦਾ ਮੁਹੰਮਦ ਮੁਲਤਾਨ ਦੀ ਸਰਹੱਦ ਉੱਤੇ ਮੰਗੋਲਾਂ ਨਾਲ ਲੜਦਾ ਮਾਰਿਆ ਗਿਆ?","options":["ਬਲਬਨ","ਅਲਾਉੱਦੀਨ ਖ਼ਿਲਜੀ","ਇਲਤੁਤਮਿਸ਼","ਕੁਤਬੁੱਦੀਨ ਐਬਕ"],"explanation":"ਬਲਬਨ ਨੇ ਉੱਤਰ-ਪੱਛਮੀ ਸਰਹੱਦ ਦੀ ਰੱਖਿਆ ਆਪਣੇ ਪੁੱਤਰ ਨੂੰ ਸੌਂਪੀ ਸੀ।"}),
+  // https://tehattagovtcollege.ac.in/Pdf/Resources/History/Online-learning/PDF-Book/INDIAN%20HISTORY%20MEDEIVAL%20PERIOD/Peter%20Jackson.pdf#page=93
+  G("PGK-001-GAP-799","sultanateFrontier","Hard",1,
+    {"stem":"Which poet was briefly taken prisoner by the Mongols in the campaign in which Balban’s son died?","options":["Minhaj-i-Siraj","Amir Khusrau","Hasan Nizami","Ziauddin Barani"],"explanation":"Amir Khusrau survived the encounter and commemorated the loss in his poetry."},
+    {"stem":"जिस अभियान में बलबन का पुत्र मारा गया, उसमें मंगोलों ने किस कवि को कुछ समय के लिए बंदी बनाया?","options":["मिनहाज-उस-सिराज","अमीर ख़ुसरो","हसन निज़ामी","ज़ियाउद्दीन बरनी"],"explanation":"अमीर ख़ुसरो इस संघर्ष में बच गए और उन्होंने अपनी कविता में इस दुखद घटना का वर्णन किया।"},
+    {"stem":"ਜਿਸ ਮੁਹਿੰਮ ਵਿੱਚ ਬਲਬਨ ਦਾ ਪੁੱਤਰ ਮਾਰਿਆ ਗਿਆ, ਉਸ ਵਿੱਚ ਮੰਗੋਲਾਂ ਨੇ ਕਿਸ ਕਵੀ ਨੂੰ ਕੁਝ ਸਮੇਂ ਲਈ ਕੈਦ ਕੀਤਾ?","options":["ਮਿਨਹਾਜ ਉਸ ਸਿਰਾਜ","ਅਮੀਰ ਖ਼ੁਸਰੋ","ਹਸਨ ਨਿਜ਼ਾਮੀ","ਜ਼ਿਆਉੱਦੀਨ ਬਰਨੀ"],"explanation":"ਅਮੀਰ ਖ਼ੁਸਰੋ ਇਸ ਲੜਾਈ ਵਿੱਚ ਬਚ ਗਏ ਤੇ ਉਨ੍ਹਾਂ ਨੇ ਆਪਣੀ ਕਵਿਤਾ ਵਿੱਚ ਇਸ ਦੁਖਦਾਈ ਘਟਨਾ ਦਾ ਜ਼ਿਕਰ ਕੀਤਾ।"}),
+  // https://tnou.ac.in/NAAC/SSR/C1/1.1.5/MHYS-21.pdf#page=53
+  G("PGK-001-GAP-800","sultanateFrontier","Medium",2,
+    {"stem":"The Punjab frontier commander Ghazi Malik later ruled Delhi under which name?","options":["Firuz Shah Tughlaq","Khizr Khan","Ghiyasuddin Tughlaq","Bahlul Lodi"],"explanation":"He defended the frontier against Mongol attacks before founding the Tughlaq dynasty."},
+    {"stem":"पंजाब की सीमा की रक्षा करने वाला ग़ाज़ी मलिक बाद में किस नाम से दिल्ली का सुल्तान बना?","options":["फ़िरोज़ शाह तुगलक","ख़िज़्र खाँ","ग़यासुद्दीन तुगलक","बहलोल लोदी"],"explanation":"तुगलक वंश की नींव रखने से पहले उसने मंगोलों से सीमा की रक्षा की थी।"},
+    {"stem":"ਪੰਜਾਬ ਦੀ ਸਰਹੱਦ ਦੀ ਰੱਖਿਆ ਕਰਨ ਵਾਲਾ ਗ਼ਾਜ਼ੀ ਮਲਿਕ ਬਾਅਦ ਵਿੱਚ ਕਿਸ ਨਾਂ ਹੇਠ ਦਿੱਲੀ ਦਾ ਸੁਲਤਾਨ ਬਣਿਆ?","options":["ਫ਼ਿਰੋਜ਼ ਸ਼ਾਹ ਤੁਗ਼ਲਕ","ਖ਼ਿਜ਼ਰ ਖ਼ਾਨ","ਗ਼ਿਆਸੁੱਦੀਨ ਤੁਗ਼ਲਕ","ਬਹਿਲੋਲ ਲੋਧੀ"],"explanation":"ਤੁਗ਼ਲਕ ਵੰਸ਼ ਦੀ ਨੀਂਹ ਰੱਖਣ ਤੋਂ ਪਹਿਲਾਂ ਉਸ ਨੇ ਮੰਗੋਲਾਂ ਤੋਂ ਸਰਹੱਦ ਦੀ ਰੱਖਿਆ ਕੀਤੀ ਸੀ।"}),
+  // https://tnou.ac.in/NAAC/SSR/C1/1.1.5/MHYS-21.pdf#page=53
+  G("PGK-001-GAP-801","sultanateFrontier","Hard",1,
+    {"stem":"Which pair of towns served as frontier outposts against Mongol incursions under Alauddin Khalji?","options":["Sirhind and Panipat","Samana and Dipalpur","Thanesar and Karnal","Bathinda and Hansi"],"explanation":"Samana and Dipalpur helped guard the routes through Punjab towards Delhi."},
+    {"stem":"अलाउद्दीन खिलजी के समय किन दो नगरों में मंगोल हमले रोकने के लिए चौकियाँ थीं?","options":["सरहिंद और पानीपत","समाना और दीपालपुर","थानेसर और करनाल","बठिंडा और हांसी"],"explanation":"समाना और दीपालपुर की चौकियाँ पंजाब से दिल्ली जाने वाले रास्तों की रक्षा करती थीं।"},
+    {"stem":"ਅਲਾਉੱਦੀਨ ਖ਼ਿਲਜੀ ਵੇਲੇ ਕਿਹੜੇ ਦੋ ਸ਼ਹਿਰਾਂ ਵਿੱਚ ਮੰਗੋਲ ਹਮਲੇ ਰੋਕਣ ਲਈ ਚੌਕੀਆਂ ਸਨ?","options":["ਸਰਹਿੰਦ ਤੇ ਪਾਣੀਪਤ","ਸਮਾਣਾ ਤੇ ਦੀਪਾਲਪੁਰ","ਥਾਨੇਸਰ ਤੇ ਕਰਨਾਲ","ਬਠਿੰਡਾ ਤੇ ਹਾਂਸੀ"],"explanation":"ਸਮਾਣਾ ਤੇ ਦੀਪਾਲਪੁਰ ਦੀਆਂ ਚੌਕੀਆਂ ਪੰਜਾਬ ਤੋਂ ਦਿੱਲੀ ਜਾਣ ਵਾਲੇ ਰਾਹਾਂ ਦੀ ਰੱਖਿਆ ਕਰਦੀਆਂ ਸਨ।"}),
+  // https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson9.pdf#page=14
+  G("PGK-001-GAP-802","sultanateFrontier","Medium",2,
+    {"stem":"Whom did Timur appoint to govern Multan after his invasion of 1398?","options":["Ghiyasuddin Tughlaq","Firuz Shah Tughlaq","Khizr Khan","Bahlul Lodi"],"explanation":"Khizr Khan later captured Delhi and founded the Sayyid dynasty."},
+    {"stem":"1398 के आक्रमण के बाद तैमूर ने मुल्तान का शासन किसे सौंपा?","options":["ग़यासुद्दीन तुगलक","फ़िरोज़ शाह तुगलक","ख़िज़्र खाँ","बहलोल लोदी"],"explanation":"ख़िज़्र खाँ ने बाद में दिल्ली जीतकर सैयद वंश की स्थापना की।"},
+    {"stem":"1398 ਦੇ ਹਮਲੇ ਮਗਰੋਂ ਤੈਮੂਰ ਨੇ ਮੁਲਤਾਨ ਦਾ ਰਾਜ ਕਿਸ ਨੂੰ ਸੌਂਪਿਆ?","options":["ਗ਼ਿਆਸੁੱਦੀਨ ਤੁਗ਼ਲਕ","ਫ਼ਿਰੋਜ਼ ਸ਼ਾਹ ਤੁਗ਼ਲਕ","ਖ਼ਿਜ਼ਰ ਖ਼ਾਨ","ਬਹਿਲੋਲ ਲੋਧੀ"],"explanation":"ਖ਼ਿਜ਼ਰ ਖ਼ਾਨ ਨੇ ਬਾਅਦ ਵਿੱਚ ਦਿੱਲੀ ਜਿੱਤ ਕੇ ਸੱਯਦ ਵੰਸ਼ ਦੀ ਨੀਂਹ ਰੱਖੀ।"}),
+  // https://www.hpuniv.ac.in/hpuniv/upload/uploadfiles/files/M_A_%20History%20%20Sem_II%2C%20C-%20222.pdf#page=163
+  G("PGK-001-GAP-803","sultanateFrontier","Medium",3,
+    {"stem":"Which Punjab town did Bahlul Lodi govern before becoming Sultan of Delhi?","options":["Multan","Samana","Bathinda","Sirhind"],"explanation":"His appointment at Sirhind gave him a base for extending his power in Punjab."},
+    {"stem":"दिल्ली का सुल्तान बनने से पहले बहलोल लोदी पंजाब के किस नगर का सूबेदार था?","options":["मुल्तान","समाना","बठिंडा","सरहिंद"],"explanation":"सरहिंद की सूबेदारी मिलने से उसे पंजाब में अपना प्रभाव बढ़ाने का आधार मिला।"},
+    {"stem":"ਦਿੱਲੀ ਦਾ ਸੁਲਤਾਨ ਬਣਨ ਤੋਂ ਪਹਿਲਾਂ ਬਹਿਲੋਲ ਲੋਧੀ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਦਾ ਸੂਬੇਦਾਰ ਸੀ?","options":["ਮੁਲਤਾਨ","ਸਮਾਣਾ","ਬਠਿੰਡਾ","ਸਰਹਿੰਦ"],"explanation":"ਸਰਹਿੰਦ ਦੀ ਸੂਬੇਦਾਰੀ ਮਿਲਣ ਨਾਲ ਉਸ ਨੂੰ ਪੰਜਾਬ ਵਿੱਚ ਆਪਣਾ ਅਸਰ ਵਧਾਉਣ ਦਾ ਮੌਕਾ ਮਿਲਿਆ।"}),
+  // https://malerkotla.dcourts.gov.in/about-department/history/
+  G("PGK-001-GAP-804","sultanateFrontier","Medium",0,
+    {"stem":"Which Punjab town traces its early settlement to land granted to Sheikh Sadruddin by Bahlul Lodi?","options":["Malerkotla","Faridkot","Nabha","Kapurthala"],"explanation":"The local history of Malerkotla traces the settlement of Maler to this fifteenth-century grant."},
+    {"stem":"पंजाब के किस नगर की शुरुआती बसावट बहलोल लोदी से शेख़ सदरुद्दीन को मिली ज़मीन पर हुई?","options":["मलेरकोटला","फरीदकोट","नाभा","कपूरथला"],"explanation":"मलेरकोटला के स्थानीय इतिहास के अनुसार पंद्रहवीं सदी में मिली इस ज़मीन पर मलेर बसा।"},
+    {"stem":"ਪੰਜਾਬ ਦੇ ਕਿਸ ਸ਼ਹਿਰ ਦੀ ਮੁੱਢਲੀ ਵਸੋਂ ਬਹਿਲੋਲ ਲੋਧੀ ਵੱਲੋਂ ਸ਼ੇਖ਼ ਸਦਰੁੱਦੀਨ ਨੂੰ ਦਿੱਤੀ ਜ਼ਮੀਨ ਉੱਤੇ ਹੋਈ?","options":["ਮਾਲੇਰਕੋਟਲਾ","ਫ਼ਰੀਦਕੋਟ","ਨਾਭਾ","ਕਪੂਰਥਲਾ"],"explanation":"ਮਾਲੇਰਕੋਟਲੇ ਦੇ ਸਥਾਨਕ ਇਤਿਹਾਸ ਅਨੁਸਾਰ ਪੰਦਰ੍ਹਵੀਂ ਸਦੀ ਵਿੱਚ ਮਿਲੀ ਇਸ ਜ਼ਮੀਨ ਉੱਤੇ ਮਾਲੇਰ ਵਸਿਆ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/77557/1/Unit-1.pdf#page=4
+  G("PGK-001-GAP-805","sufiCentres","Medium",3,
+    {"stem":"Where did Ali al-Hujwiri write Kashf al-Mahjub?","options":["Dipalpur","Multan","Bhera","Lahore"],"explanation":"He wrote this early Persian account of Sufi teachings and lives in Lahore."},
+    {"stem":"अली अल-हुजवीरी ने कश्फ़ उल महजूब कहाँ लिखी?","options":["दीपालपुर","मुल्तान","भेरा","लाहौर"],"explanation":"लाहौर में लिखे इस फ़ारसी ग्रंथ में सूफ़ी संतों की शिक्षाओं और जीवन का वर्णन है।"},
+    {"stem":"ਅਲੀ ਅਲ-ਹੁਜਵੀਰੀ ਨੇ ਕਸ਼ਫ਼ ਉਲ ਮਹਿਜੂਬ ਕਿੱਥੇ ਲਿਖੀ?","options":["ਦੀਪਾਲਪੁਰ","ਮੁਲਤਾਨ","ਭੇਰਾ","ਲਾਹੌਰ"],"explanation":"ਲਾਹੌਰ ਵਿੱਚ ਲਿਖੇ ਇਸ ਫ਼ਾਰਸੀ ਗ੍ਰੰਥ ਵਿੱਚ ਸੂਫ਼ੀ ਸੰਤਾਂ ਦੀਆਂ ਸਿੱਖਿਆਵਾਂ ਤੇ ਜੀਵਨ ਦਾ ਵੇਰਵਾ ਹੈ।"}),
+  // https://auqaf.punjab.gov.pk/shrine-baba-farid
+  G("PGK-001-GAP-806","sufiCentres","Easy",3,
+    {"stem":"Which present-day town was known as Ajodhan when Baba Farid settled there?","options":["Uch","Multan","Kasur","Pakpattan"],"explanation":"Baba Farid’s shrine stands at Pakpattan in Pakistani Punjab."},
+    {"stem":"बाबा फ़रीद जिस अजोधन में बसे थे, उसे अब क्या कहते हैं?","options":["उच","मुल्तान","कसूर","पाकपत्तन"],"explanation":"बाबा फ़रीद की दरगाह पाकिस्तानी पंजाब के पाकपत्तन में है।"},
+    {"stem":"ਬਾਬਾ ਫ਼ਰੀਦ ਜਿਸ ਅਜੋਧਨ ਵਿੱਚ ਵਸੇ ਸਨ, ਉਸ ਨੂੰ ਹੁਣ ਕੀ ਕਹਿੰਦੇ ਹਨ?","options":["ਉੱਚ","ਮੁਲਤਾਨ","ਕਸੂਰ","ਪਾਕਪਟਨ"],"explanation":"ਬਾਬਾ ਫ਼ਰੀਦ ਦੀ ਦਰਗਾਹ ਪਾਕਿਸਤਾਨੀ ਪੰਜਾਬ ਦੇ ਪਾਕਪਟਨ ਵਿੱਚ ਹੈ।"}),
+  // https://auqaf.punjab.gov.pk/shrine-baba-farid
+  G("PGK-001-GAP-807","sufiCentres","Medium",0,
+    {"stem":"Which Delhi Sufi saint was a disciple of Baba Farid of Pakpattan?","options":["Nizamuddin Auliya","Moinuddin Chishti","Mian Mir","Qutbuddin Bakhtiar Kaki"],"explanation":"Nizamuddin received spiritual training from Baba Farid and carried the tradition to Delhi."},
+    {"stem":"दिल्ली के कौन से सूफ़ी संत पाकपत्तन के बाबा फ़रीद के शिष्य थे?","options":["निज़ामुद्दीन औलिया","मुईनुद्दीन चिश्ती","मियाँ मीर","कुतुबुद्दीन बख़्तियार काकी"],"explanation":"निज़ामुद्दीन ने बाबा फ़रीद से शिक्षा ली और दिल्ली में इस परंपरा को आगे बढ़ाया।"},
+    {"stem":"ਦਿੱਲੀ ਦੇ ਕਿਹੜੇ ਸੂਫ਼ੀ ਸੰਤ ਪਾਕਪਟਨ ਦੇ ਬਾਬਾ ਫ਼ਰੀਦ ਦੇ ਮੁਰੀਦ ਸਨ?","options":["ਨਿਜ਼ਾਮੁੱਦੀਨ ਔਲੀਆ","ਮੁਈਨੁੱਦੀਨ ਚਿਸ਼ਤੀ","ਮੀਆਂ ਮੀਰ","ਕੁਤਬੁੱਦੀਨ ਬਖ਼ਤਿਆਰ ਕਾਕੀ"],"explanation":"ਨਿਜ਼ਾਮੁੱਦੀਨ ਨੇ ਬਾਬਾ ਫ਼ਰੀਦ ਤੋਂ ਸਿੱਖਿਆ ਲਈ ਤੇ ਦਿੱਲੀ ਵਿੱਚ ਇਹ ਰਵਾਇਤ ਅੱਗੇ ਤੋਰੀ।"}),
+  // https://whc.unesco.org/en/tentativelists/1884
+  G("PGK-001-GAP-808","sufiCentres","Medium",1,
+    {"stem":"In which city is the octagonal tomb of Shah Rukn-e-Alam?","options":["Bhera","Multan","Lahore","Dipalpur"],"explanation":"The red-brick tomb stands in the fort area of Multan."},
+    {"stem":"शाह रुक्न-ए-आलम का अष्टकोणीय मकबरा किस शहर में है?","options":["भेरा","मुल्तान","लाहौर","दीपालपुर"],"explanation":"लाल ईंटों का यह मकबरा मुल्तान के किले के क्षेत्र में है।"},
+    {"stem":"ਸ਼ਾਹ ਰੁਕਨ-ਏ-ਆਲਮ ਦਾ ਅੱਠਕੋਣਾ ਮਕਬਰਾ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?","options":["ਭੇਰਾ","ਮੁਲਤਾਨ","ਲਾਹੌਰ","ਦੀਪਾਲਪੁਰ"],"explanation":"ਲਾਲ ਇੱਟਾਂ ਦਾ ਇਹ ਮਕਬਰਾ ਮੁਲਤਾਨ ਦੇ ਕਿਲ੍ਹੇ ਵਾਲੇ ਇਲਾਕੇ ਵਿੱਚ ਹੈ।"}),
+  // https://whc.unesco.org/en/tentativelists/1884
+  G("PGK-001-GAP-809","sufiCentres","Hard",2,
+    {"stem":"Which Delhi Sultan commissioned the building that became the tomb of Shah Rukn-e-Alam?","options":["Khizr Khan","Firuz Shah Tughlaq","Ghiyasuddin Tughlaq","Bahlul Lodi"],"explanation":"The monument was built at Multan between 1320 and 1324 under Ghiyasuddin Tughlaq."},
+    {"stem":"शाह रुक्न-ए-आलम का मकबरा बनी इमारत दिल्ली के किस सुल्तान ने बनवाई?","options":["ख़िज़्र खाँ","फ़िरोज़ शाह तुगलक","ग़यासुद्दीन तुगलक","बहलोल लोदी"],"explanation":"मुल्तान में यह इमारत ग़यासुद्दीन तुगलक ने 1320 से 1324 के बीच बनवाई।"},
+    {"stem":"ਦਿੱਲੀ ਦੇ ਕਿਸ ਸੁਲਤਾਨ ਨੇ ਉਹ ਇਮਾਰਤ ਬਣਵਾਈ ਜੋ ਸ਼ਾਹ ਰੁਕਨ-ਏ-ਆਲਮ ਦਾ ਮਕਬਰਾ ਬਣੀ?","options":["ਖ਼ਿਜ਼ਰ ਖ਼ਾਨ","ਫ਼ਿਰੋਜ਼ ਸ਼ਾਹ ਤੁਗ਼ਲਕ","ਗ਼ਿਆਸੁੱਦੀਨ ਤੁਗ਼ਲਕ","ਬਹਿਲੋਲ ਲੋਧੀ"],"explanation":"ਮੁਲਤਾਨ ਵਿੱਚ ਇਹ ਇਮਾਰਤ ਗ਼ਿਆਸੁੱਦੀਨ ਤੁਗ਼ਲਕ ਨੇ 1320 ਤੋਂ 1324 ਵਿਚਾਲੇ ਬਣਵਾਈ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/20262/1/Unit-29.pdf#page=9
+  G("PGK-001-GAP-810","sufiCentres","Medium",0,
+    {"stem":"To which Sufi order did Mian Mir of Lahore belong?","options":["Qadiri","Suhrawardi","Naqshbandi","Chishti"],"explanation":"The Qadiri saint impressed Dara Shikoh when the prince visited Lahore with Shah Jahan."},
+    {"stem":"लाहौर के मियाँ मीर किस सूफ़ी सिलसिले से थे?","options":["क़ादिरी","सुहरावर्दी","नक्शबंदी","चिश्ती"],"explanation":"शाहजहाँ के साथ लाहौर आए दारा शिकोह पर इस क़ादिरी संत का गहरा प्रभाव पड़ा।"},
+    {"stem":"ਲਾਹੌਰ ਦੇ ਮੀਆਂ ਮੀਰ ਕਿਸ ਸੂਫ਼ੀ ਸਿਲਸਿਲੇ ਨਾਲ ਸਬੰਧ ਰੱਖਦੇ ਸਨ?","options":["ਕਾਦਰੀ","ਸੁਹਰਾਵਰਦੀ","ਨਕਸ਼ਬੰਦੀ","ਚਿਸ਼ਤੀ"],"explanation":"ਸ਼ਾਹ ਜਹਾਂ ਨਾਲ ਲਾਹੌਰ ਆਏ ਦਾਰਾ ਸ਼ਿਕੋਹ ਉੱਤੇ ਇਸ ਕਾਦਰੀ ਸੰਤ ਦਾ ਡੂੰਘਾ ਅਸਰ ਪਿਆ।"}),
+  // https://www.egyankosh.ac.in/bitstream/123456789/77562/3/THEME-II.pdf#page=6
+  G("PGK-001-GAP-811","mughalTransition","Medium",3,
+    {"stem":"Which Punjab town did Babur raid after crossing the Indus in his campaign of 1519?","options":["Lahore","Multan","Dipalpur","Bhera"],"explanation":"Bhera, also written Bhira, was governed by Ali Khan, a son of Daulat Khan Lodi."},
+    {"stem":"1519 के अभियान में सिंधु पार करने के बाद बाबर ने पंजाब के किस कस्बे पर धावा बोला?","options":["लाहौर","मुल्तान","दीपालपुर","भेरा"],"explanation":"भेरा का शासन दौलत खाँ लोदी के पुत्र अली खाँ के पास था।"},
+    {"stem":"1519 ਦੀ ਮੁਹਿੰਮ ਵਿੱਚ ਸਿੰਧ ਦਰਿਆ ਪਾਰ ਕਰਨ ਮਗਰੋਂ ਬਾਬਰ ਨੇ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਕਸਬੇ ਉੱਤੇ ਧਾਵਾ ਬੋਲਿਆ?","options":["ਲਾਹੌਰ","ਮੁਲਤਾਨ","ਦੀਪਾਲਪੁਰ","ਭੇਰਾ"],"explanation":"ਭੇਰੇ ਦਾ ਰਾਜ ਦੌਲਤ ਖ਼ਾਨ ਲੋਧੀ ਦੇ ਪੁੱਤਰ ਅਲੀ ਖ਼ਾਨ ਕੋਲ ਸੀ।"}),
+  // https://www.egyankosh.ac.in/bitstream/123456789/77562/3/THEME-II.pdf#page=6
+  G("PGK-001-GAP-812","mughalTransition","Medium",3,
+    {"stem":"Which town did Babur occupy after taking Lahore in 1524?","options":["Lahore","Multan","Bhera","Dipalpur"],"explanation":"At Dipalpur, Daulat Khan Lodi came to meet Babur."},
+    {"stem":"1524 में लाहौर लेने के बाद बाबर ने किस नगर पर अधिकार किया?","options":["लाहौर","मुल्तान","भेरा","दीपालपुर"],"explanation":"दीपालपुर में दौलत खाँ लोदी बाबर से मिलने आया था।"},
+    {"stem":"1524 ਵਿੱਚ ਲਾਹੌਰ ਜਿੱਤਣ ਮਗਰੋਂ ਬਾਬਰ ਨੇ ਕਿਸ ਸ਼ਹਿਰ ਉੱਤੇ ਕਬਜ਼ਾ ਕੀਤਾ?","options":["ਲਾਹੌਰ","ਮੁਲਤਾਨ","ਭੇਰਾ","ਦੀਪਾਲਪੁਰ"],"explanation":"ਦੀਪਾਲਪੁਰ ਵਿੱਚ ਦੌਲਤ ਖ਼ਾਨ ਲੋਧੀ ਬਾਬਰ ਨੂੰ ਮਿਲਣ ਆਇਆ ਸੀ।"}),
+  // https://www.egyankosh.ac.in/bitstream/123456789/77562/3/THEME-II.pdf#page=6
+  G("PGK-001-GAP-813","mughalTransition","Hard",0,
+    {"stem":"Which two territories did Babur offer Daulat Khan Lodi after occupying Dipalpur?","options":["Jalandhar and Sultanpur","Lahore and Multan","Bhera and Khushab","Sirhind and Samana"],"explanation":"Daulat Khan received Jalandhar and Sultanpur but lost control of Lahore."},
+    {"stem":"दीपालपुर पर कब्ज़े के बाद बाबर ने दौलत खाँ लोदी को कौन से दो क्षेत्र दिए?","options":["जालंधर और सुल्तानपुर","लाहौर और मुल्तान","भेरा और खुशाब","सरहिंद और समाना"],"explanation":"दौलत खाँ को जालंधर और सुल्तानपुर मिले, पर लाहौर उसके हाथ से निकल गया।"},
+    {"stem":"ਦੀਪਾਲਪੁਰ ਉੱਤੇ ਕਬਜ਼ੇ ਮਗਰੋਂ ਬਾਬਰ ਨੇ ਦੌਲਤ ਖ਼ਾਨ ਲੋਧੀ ਨੂੰ ਕਿਹੜੇ ਦੋ ਇਲਾਕੇ ਦਿੱਤੇ?","options":["ਜਲੰਧਰ ਤੇ ਸੁਲਤਾਨਪੁਰ","ਲਾਹੌਰ ਤੇ ਮੁਲਤਾਨ","ਭੇਰਾ ਤੇ ਖ਼ੁਸ਼ਾਬ","ਸਰਹਿੰਦ ਤੇ ਸਮਾਣਾ"],"explanation":"ਦੌਲਤ ਖ਼ਾਨ ਨੂੰ ਜਲੰਧਰ ਤੇ ਸੁਲਤਾਨਪੁਰ ਮਿਲੇ ਪਰ ਲਾਹੌਰ ਉਸ ਦੇ ਹੱਥੋਂ ਨਿਕਲ ਗਿਆ।"}),
+  // https://whc.unesco.org/en/list/586/
+  G("PGK-001-GAP-814","mughalTransition","Easy",1,
+    {"stem":"Who built Rohtas Fort near Jhelum after driving Humayun from power?","options":["Babur","Sher Shah Suri","Akbar","Islam Shah Suri"],"explanation":"Sher Shah built this garrison fort to strengthen his position in the north-west."},
+    {"stem":"हुमायूँ को सत्ता से हटाने के बाद झेलम के पास रोहतास किला किसने बनवाया?","options":["बाबर","शेरशाह सूरी","अकबर","इस्लाम शाह सूरी"],"explanation":"शेरशाह ने पश्चिमोत्तर में अपनी स्थिति मजबूत करने के लिए यह सैनिक किला बनवाया।"},
+    {"stem":"ਹੁਮਾਯੂੰ ਨੂੰ ਸੱਤਾ ਤੋਂ ਹਟਾਉਣ ਮਗਰੋਂ ਜੇਹਲਮ ਨੇੜੇ ਰੋਹਤਾਸ ਕਿਲ੍ਹਾ ਕਿਸ ਨੇ ਬਣਵਾਇਆ?","options":["ਬਾਬਰ","ਸ਼ੇਰ ਸ਼ਾਹ ਸੂਰੀ","ਅਕਬਰ","ਇਸਲਾਮ ਸ਼ਾਹ ਸੂਰੀ"],"explanation":"ਸ਼ੇਰ ਸ਼ਾਹ ਨੇ ਉੱਤਰ-ਪੱਛਮ ਵਿੱਚ ਆਪਣੀ ਸਥਿਤੀ ਮਜ਼ਬੂਤ ਕਰਨ ਲਈ ਇਹ ਫ਼ੌਜੀ ਕਿਲ੍ਹਾ ਬਣਵਾਇਆ।"}),
+  // https://cdnbbsr.s3waas.gov.in/s3d79c6256b9bdac53a55801a066b70da3/uploads/2020/10/2020101460-1.pdf#page=1
+  G("PGK-001-GAP-815","mughalTransition","Medium",2,
+    {"stem":"Which fort marked the north-western end of Sher Shah’s road from Bengal through Punjab?","options":["Attock Fort","Qila Mubarak at Bathinda","Rohtas near Jhelum","Lahore Fort"],"explanation":"The route ran through Punjab towards Rohtas, north of Jhelum. Mughal rulers later improved it."},
+    {"stem":"बंगाल से पंजाब होकर जाने वाली शेरशाह की सड़क का पश्चिमोत्तरी सिरा किस किले तक था?","options":["अटक का किला","बठिंडा का किला मुबारक","झेलम के पास रोहतास","लाहौर का किला"],"explanation":"यह सड़क पंजाब से होकर झेलम के उत्तर में रोहतास तक जाती थी। बाद में मुगलों ने इसे सुधारा।"},
+    {"stem":"ਬੰਗਾਲ ਤੋਂ ਪੰਜਾਬ ਰਾਹੀਂ ਜਾਂਦੀ ਸ਼ੇਰ ਸ਼ਾਹ ਦੀ ਸੜਕ ਦਾ ਉੱਤਰ-ਪੱਛਮੀ ਸਿਰਾ ਕਿਸ ਕਿਲ੍ਹੇ ਤੱਕ ਸੀ?","options":["ਅਟਕ ਦਾ ਕਿਲ੍ਹਾ","ਬਠਿੰਡੇ ਦਾ ਕਿਲ੍ਹਾ ਮੁਬਾਰਕ","ਜੇਹਲਮ ਨੇੜੇ ਰੋਹਤਾਸ","ਲਾਹੌਰ ਦਾ ਕਿਲ੍ਹਾ"],"explanation":"ਇਹ ਸੜਕ ਪੰਜਾਬ ਰਾਹੀਂ ਜੇਹਲਮ ਦੇ ਉੱਤਰ ਵੱਲ ਰੋਹਤਾਸ ਤੱਕ ਜਾਂਦੀ ਸੀ। ਬਾਅਦ ਵਿੱਚ ਮੁਗ਼ਲਾਂ ਨੇ ਇਸ ਨੂੰ ਸੁਧਾਰਿਆ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/62933/1/Block-2.pdf#page=12
+  G("PGK-001-GAP-816","mughalTransition","Medium",2,
+    {"stem":"Which battle in Punjab opened the way for Humayun’s return to Delhi in 1555?","options":["Samana","Bathinda","Sirhind","Multan"],"explanation":"The Mughal victory at Sirhind forced Sikandar Sur to retreat towards the Shivaliks."},
+    {"stem":"1555 में पंजाब की किस लड़ाई ने हुमायूँ की दिल्ली वापसी का रास्ता खोला?","options":["समाना","बठिंडा","सरहिंद","मुल्तान"],"explanation":"सरहिंद में मुगलों की जीत के बाद सिकंदर सूर शिवालिक की ओर पीछे हटा।"},
+    {"stem":"1555 ਵਿੱਚ ਪੰਜਾਬ ਦੀ ਕਿਹੜੀ ਲੜਾਈ ਨੇ ਹੁਮਾਯੂੰ ਦੀ ਦਿੱਲੀ ਵਾਪਸੀ ਦਾ ਰਾਹ ਖੋਲ੍ਹਿਆ?","options":["ਸਮਾਣਾ","ਬਠਿੰਡਾ","ਸਰਹਿੰਦ","ਮੁਲਤਾਨ"],"explanation":"ਸਰਹਿੰਦ ਵਿੱਚ ਮੁਗ਼ਲਾਂ ਦੀ ਜਿੱਤ ਮਗਰੋਂ ਸਿਕੰਦਰ ਸੂਰ ਸ਼ਿਵਾਲਿਕ ਵੱਲ ਪਿੱਛੇ ਹਟਿਆ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/62933/1/Block-2.pdf#page=12
+  G("PGK-001-GAP-817","mughalTransition","Medium",0,
+    {"stem":"Which Afghan ruler retreated to the Shivalik hills after his defeat at Sirhind in 1555?","options":["Sikandar Shah Sur","Islam Shah Sur","Ibrahim Lodi","Bahlul Lodi"],"explanation":"Sikandar Sur’s defeat cleared the way for the restoration of Mughal rule in Delhi."},
+    {"stem":"1555 में सरहिंद की हार के बाद कौन सा अफ़गान शासक शिवालिक की पहाड़ियों की ओर हटा?","options":["सिकंदर शाह सूर","इस्लाम शाह सूर","इब्राहिम लोदी","बहलोल लोदी"],"explanation":"सिकंदर सूर की हार के बाद दिल्ली में मुगल शासन फिर स्थापित हुआ।"},
+    {"stem":"1555 ਵਿੱਚ ਸਰਹਿੰਦ ਦੀ ਹਾਰ ਮਗਰੋਂ ਕਿਹੜਾ ਅਫ਼ਗਾਨ ਹਾਕਮ ਸ਼ਿਵਾਲਿਕ ਦੀਆਂ ਪਹਾੜੀਆਂ ਵੱਲ ਪਿੱਛੇ ਹਟਿਆ?","options":["ਸਿਕੰਦਰ ਸ਼ਾਹ ਸੂਰ","ਇਸਲਾਮ ਸ਼ਾਹ ਸੂਰ","ਇਬਰਾਹੀਮ ਲੋਧੀ","ਬਹਿਲੋਲ ਲੋਧੀ"],"explanation":"ਸਿਕੰਦਰ ਸੂਰ ਦੀ ਹਾਰ ਮਗਰੋਂ ਦਿੱਲੀ ਵਿੱਚ ਮੁਗ਼ਲ ਰਾਜ ਮੁੜ ਕਾਇਮ ਹੋਇਆ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/62933/1/Block-2.pdf#page=12
+  G("PGK-001-GAP-818","mughalTransition","Hard",1,
+    {"stem":"Which town did the Mughals occupy shortly before their decisive clash with Sikandar Sur at Sirhind?","options":["Thanesar","Machhiwara","Panipat","Karnal"],"explanation":"The Mughal advance passed through Machhiwara before the battle at Sirhind."},
+    {"stem":"सरहिंद में सिकंदर सूर से निर्णायक लड़ाई से कुछ समय पहले मुगलों ने कौन सा कस्बा जीता?","options":["थानेसर","माछीवाड़ा","पानीपत","करनाल"],"explanation":"मुगल सेना माछीवाड़ा पर कब्ज़ा करके सरहिंद की ओर बढ़ी।"},
+    {"stem":"ਸਰਹਿੰਦ ਵਿੱਚ ਸਿਕੰਦਰ ਸੂਰ ਨਾਲ ਫ਼ੈਸਲਾਕੁਨ ਲੜਾਈ ਤੋਂ ਕੁਝ ਸਮਾਂ ਪਹਿਲਾਂ ਮੁਗ਼ਲਾਂ ਨੇ ਕਿਹੜਾ ਕਸਬਾ ਜਿੱਤਿਆ?","options":["ਥਾਨੇਸਰ","ਮਾਛੀਵਾੜਾ","ਪਾਣੀਪਤ","ਕਰਨਾਲ"],"explanation":"ਮੁਗ਼ਲ ਫ਼ੌਜ ਮਾਛੀਵਾੜੇ ਉੱਤੇ ਕਬਜ਼ਾ ਕਰ ਕੇ ਸਰਹਿੰਦ ਵੱਲ ਵਧੀ।"}),
+  // https://gurdaspur.nic.in/history/
+  G("PGK-001-GAP-819","mughalTransition","Easy",0,
+    {"stem":"Who installed Akbar on the throne at Kalanaur in February 1556?","options":["Bairam Khan","Raja Todar Mal","Abul Fazl","Man Singh"],"explanation":"Bairam Khan oversaw the young emperor’s accession at Kalanaur in present-day Gurdaspur."},
+    {"stem":"फ़रवरी 1556 में कलानौर में अकबर को गद्दी पर किसने बैठाया?","options":["बैरम खाँ","राजा टोडर मल","अबुल फ़ज़ल","मान सिंह"],"explanation":"आज के गुरदासपुर ज़िले के कलानौर में बैरम खाँ की देखरेख में अकबर की ताजपोशी हुई।"},
+    {"stem":"ਫ਼ਰਵਰੀ 1556 ਵਿੱਚ ਕਲਾਨੌਰ ਵਿਖੇ ਅਕਬਰ ਨੂੰ ਗੱਦੀ ਉੱਤੇ ਕਿਸ ਨੇ ਬਿਠਾਇਆ?","options":["ਬੈਰਮ ਖ਼ਾਨ","ਰਾਜਾ ਟੋਡਰ ਮੱਲ","ਅਬੁਲ ਫ਼ਜ਼ਲ","ਮਾਨ ਸਿੰਘ"],"explanation":"ਅੱਜ ਦੇ ਗੁਰਦਾਸਪੁਰ ਜ਼ਿਲ੍ਹੇ ਦੇ ਕਲਾਨੌਰ ਵਿੱਚ ਬੈਰਮ ਖ਼ਾਨ ਦੀ ਦੇਖ-ਰੇਖ ਹੇਠ ਅਕਬਰ ਦੀ ਤਾਜਪੋਸ਼ੀ ਹੋਈ।"}),
+  // https://ignca.gov.in/Asi_data/79001.pdf#page=54
+  G("PGK-001-GAP-820","imperialRoutes","Medium",2,
+    {"stem":"Under Akbar, which unit lay between a suba such as Lahore and a mahal in the administrative hierarchy?","options":["Jagir","Village","Sarkar","Mansab"],"explanation":"A suba was divided into sarkars and each sarkar into mahals."},
+    {"stem":"अकबर के शासन में लाहौर जैसे सूबे और महाल के बीच कौन सी प्रशासनिक इकाई थी?","options":["जागीर","गाँव","सरकार","मनसब"],"explanation":"सूबे को सरकारों में और हर सरकार को महालों में बाँटा गया था।"},
+    {"stem":"ਅਕਬਰ ਦੇ ਰਾਜ ਵਿੱਚ ਲਾਹੌਰ ਵਰਗੇ ਸੂਬੇ ਤੇ ਮਹਾਲ ਵਿਚਕਾਰ ਕਿਹੜੀ ਪ੍ਰਬੰਧਕੀ ਇਕਾਈ ਸੀ?","options":["ਜਾਗੀਰ","ਪਿੰਡ","ਸਰਕਾਰ","ਮਨਸਬ"],"explanation":"ਸੂਬਾ ਸਰਕਾਰਾਂ ਵਿੱਚ ਤੇ ਹਰ ਸਰਕਾਰ ਮਹਾਲਾਂ ਵਿੱਚ ਵੰਡੀ ਹੋਈ ਸੀ।"}),
+  // https://www.egyankosh.ac.in/bitstream/123456789/82881/3/Theme-3.pdf#page=21
+  G("PGK-001-GAP-821","imperialRoutes","Medium",3,
+    {"stem":"Which two towns of present-day Indian Punjab were stops on the Mughal trade route from Agra to Lahore?","options":["Bathinda and Abohar","Muktsar and Fazilka","Pathankot and Dinanagar","Sirhind and Samana"],"explanation":"The route passed through Delhi and Panipat before reaching the Punjab trading towns of Sirhind and Samana."},
+    {"stem":"आगरा से लाहौर के मुगल व्यापार मार्ग पर आज के भारतीय पंजाब के कौन से दो नगर पड़ते थे?","options":["बठिंडा और अबोहर","मुक्तसर और फ़ाज़िल्का","पठानकोट और दीनानगर","सरहिंद और समाना"],"explanation":"यह रास्ता दिल्ली और पानीपत से होकर पंजाब के सरहिंद और समाना जैसे व्यापार केंद्रों तक पहुँचता था।"},
+    {"stem":"ਆਗਰਾ ਤੋਂ ਲਾਹੌਰ ਦੇ ਮੁਗ਼ਲ ਵਪਾਰਕ ਰਾਹ ਉੱਤੇ ਅੱਜ ਦੇ ਭਾਰਤੀ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਦੋ ਸ਼ਹਿਰ ਪੈਂਦੇ ਸਨ?","options":["ਬਠਿੰਡਾ ਤੇ ਅਬੋਹਰ","ਮੁਕਤਸਰ ਤੇ ਫ਼ਾਜ਼ਿਲਕਾ","ਪਠਾਨਕੋਟ ਤੇ ਦੀਨਾਨਗਰ","ਸਰਹਿੰਦ ਤੇ ਸਮਾਣਾ"],"explanation":"ਇਹ ਰਾਹ ਦਿੱਲੀ ਤੇ ਪਾਣੀਪਤ ਤੋਂ ਹੁੰਦਾ ਹੋਇਆ ਪੰਜਾਬ ਦੇ ਸਰਹਿੰਦ ਤੇ ਸਮਾਣਾ ਵਰਗੇ ਵਪਾਰਕ ਕੇਂਦਰਾਂ ਤੱਕ ਪੁੱਜਦਾ ਸੀ।"}),
+  // https://www.egyankosh.ac.in/bitstream/123456789/82881/3/Theme-3.pdf#page=21
+  G("PGK-001-GAP-822","imperialRoutes","Medium",0,
+    {"stem":"Which two passes carried major caravan routes linking Lahore and Multan with markets to the north-west?","options":["Khyber and Bolan","Zoji La and Banihal","Nathu La and Jelep La","Rohtang and Baralacha La"],"explanation":"The routes connected Punjab’s merchants with Kabul and Kandahar and onward markets."},
+    {"stem":"लाहौर और मुल्तान से पश्चिमोत्तर के बाज़ारों को जोड़ने वाले प्रमुख कारवाँ मार्ग किन दो दर्रों से गुज़रते थे?","options":["खैबर और बोलन","ज़ोजी ला और बनिहाल","नाथू ला और जेलेप ला","रोहतांग और बारालाचा ला"],"explanation":"इन रास्तों से पंजाब के व्यापारी काबुल, कंधार और आगे के बाज़ारों तक पहुँचते थे।"},
+    {"stem":"ਲਾਹੌਰ ਤੇ ਮੁਲਤਾਨ ਨੂੰ ਉੱਤਰ-ਪੱਛਮੀ ਮੰਡੀਆਂ ਨਾਲ ਜੋੜਦੇ ਮੁੱਖ ਕਾਫ਼ਲਾ ਰਾਹ ਕਿਹੜੇ ਦੋ ਦੱਰਿਆਂ ਵਿੱਚੋਂ ਲੰਘਦੇ ਸਨ?","options":["ਖ਼ੈਬਰ ਤੇ ਬੋਲਾਨ","ਜ਼ੋਜੀ ਲਾ ਤੇ ਬਨਿਹਾਲ","ਨਾਥੂ ਲਾ ਤੇ ਜੇਲੇਪ ਲਾ","ਰੋਹਤਾਂਗ ਤੇ ਬਾਰਾਲਾਚਾ ਲਾ"],"explanation":"ਇਨ੍ਹਾਂ ਰਾਹਾਂ ਰਾਹੀਂ ਪੰਜਾਬ ਦੇ ਵਪਾਰੀ ਕਾਬੁਲ, ਕੰਧਾਰ ਤੇ ਅੱਗੇ ਦੀਆਂ ਮੰਡੀਆਂ ਤੱਕ ਪੁੱਜਦੇ ਸਨ।"}),
+  // https://cdnbbsr.s3waas.gov.in/s3d79c6256b9bdac53a55801a066b70da3/uploads/2020/10/2020101460-1.pdf#page=1
+  G("PGK-001-GAP-823","imperialRoutes","Easy",1,
+    {"stem":"What did a kos minar indicate to travellers on the old imperial road through Punjab?","options":["The toll payable at a ferry","Distance along the road","The boundary of a province","The depth of a river"],"explanation":"These towers stood at regular intervals. A kos was a measure of distance."},
+    {"stem":"पंजाब से गुज़रने वाली शाही सड़क पर कोस मीनार यात्रियों को क्या बताती थी?","options":["घाट पर लगने वाला कर","रास्ते की दूरी","सूबे की सीमा","नदी की गहराई"],"explanation":"ये मीनारें निश्चित अंतर पर बनी होती थीं। कोस दूरी की इकाई थी।"},
+    {"stem":"ਪੰਜਾਬ ਵਿੱਚੋਂ ਲੰਘਦੀ ਸ਼ਾਹੀ ਸੜਕ ਉੱਤੇ ਕੋਹ ਮੀਨਾਰ ਰਾਹੀਆਂ ਨੂੰ ਕੀ ਦੱਸਦੀ ਸੀ?","options":["ਪੱਤਣ ਦਾ ਚੁੰਗੀ ਕਰ","ਰਸਤੇ ਦੀ ਦੂਰੀ","ਸੂਬੇ ਦੀ ਹੱਦ","ਦਰਿਆ ਦੀ ਡੂੰਘਾਈ"],"explanation":"ਇਹ ਮੀਨਾਰਾਂ ਮਿੱਥੀ ਵਿੱਥ ਉੱਤੇ ਬਣੀਆਂ ਸਨ। ਕੋਹ ਦੂਰੀ ਮਾਪਣ ਦੀ ਇਕਾਈ ਸੀ।"}),
+  // https://ignca.gov.in/Asi_data/84884.pdf#page=176
+  G("PGK-001-GAP-824","imperialRoutes","Easy",2,
+    {"stem":"Whose order to build the sarai at Nurmahal is recorded above its western gateway?","options":["Hamida Banu Begum","Mumtaz Mahal","Nur Jahan","Jahanara Begum"],"explanation":"The inscription names Nur Jahan as the patron of the caravanserai."},
+    {"stem":"नूरमहल की सराय के पश्चिमी दरवाज़े पर किसके आदेश से सराय बनवाने का उल्लेख है?","options":["हमीदा बानो बेगम","मुमताज़ महल","नूरजहाँ","जहाँआरा बेगम"],"explanation":"दरवाज़े के लेख के अनुसार यह सराय नूरजहाँ के आदेश पर बनी।"},
+    {"stem":"ਨੂਰਮਹਿਲ ਦੀ ਸਰਾਂ ਦੇ ਪੱਛਮੀ ਦਰਵਾਜ਼ੇ ਉੱਤੇ ਲਿਖੇ ਲੇਖ ਅਨੁਸਾਰ ਸਰਾਂ ਕਿਸ ਦੇ ਹੁਕਮ ਨਾਲ ਬਣੀ?","options":["ਹਮੀਦਾ ਬਾਨੋ ਬੇਗ਼ਮ","ਮੁਮਤਾਜ਼ ਮਹਿਲ","ਨੂਰ ਜਹਾਂ","ਜਹਾਂਆਰਾ ਬੇਗ਼ਮ"],"explanation":"ਦਰਵਾਜ਼ੇ ਦਾ ਲੇਖ ਦੱਸਦਾ ਹੈ ਕਿ ਸਰਾਂ ਬਣਾਉਣ ਦਾ ਹੁਕਮ ਨੂਰ ਜਹਾਂ ਨੇ ਦਿੱਤਾ ਸੀ।"}),
+  // https://ignca.gov.in/Asi_data/84884.pdf#page=176
+  G("PGK-001-GAP-825","imperialRoutes","Medium",2,
+    {"stem":"In which language is the building inscription above the western gate of Nurmahal Sarai?","options":["Turkish","Arabic","Persian","Sanskrit"],"explanation":"The Persian inscription records the beginning and completion of construction in Jahangir’s reign."},
+    {"stem":"नूरमहल सराय के पश्चिमी द्वार पर निर्माण संबंधी लेख किस भाषा में है?","options":["तुर्की","अरबी","फ़ारसी","संस्कृत"],"explanation":"फ़ारसी लेख में जहाँगीर के शासन में निर्माण शुरू होने और पूरा होने का समय दर्ज है।"},
+    {"stem":"ਨੂਰਮਹਿਲ ਦੀ ਸਰਾਂ ਦੇ ਪੱਛਮੀ ਦਰਵਾਜ਼ੇ ਉੱਤੇ ਉਸਾਰੀ ਬਾਰੇ ਲੇਖ ਕਿਸ ਭਾਸ਼ਾ ਵਿੱਚ ਹੈ?","options":["ਤੁਰਕੀ","ਅਰਬੀ","ਫ਼ਾਰਸੀ","ਸੰਸਕ੍ਰਿਤ"],"explanation":"ਫ਼ਾਰਸੀ ਲੇਖ ਵਿੱਚ ਜਹਾਂਗੀਰ ਦੇ ਰਾਜ ਵੇਲੇ ਉਸਾਰੀ ਸ਼ੁਰੂ ਹੋਣ ਤੇ ਮੁੱਕਣ ਦਾ ਸਮਾਂ ਦਰਜ ਹੈ।"}),
+  // https://ignca.gov.in/Asi_data/84884.pdf#page=154
+  G("PGK-001-GAP-826","imperialRoutes","Medium",0,
+    {"stem":"Sarai Amanat Khan on the old Lahore road bears the name of the calligrapher of which monument?","options":["Taj Mahal","Humayun’s Tomb","Qutb Minar","Badshahi Mosque"],"explanation":"Amanat Khan executed the inscriptions at the Taj Mahal. The roadside inn in Punjab preserves his name."},
+    {"stem":"पुरानी लाहौर सड़क की सराय अमानत खाँ का नाम किस स्मारक के सुलेखक के नाम पर पड़ा?","options":["ताजमहल","हुमायूँ का मकबरा","कुतुब मीनार","बादशाही मस्जिद"],"explanation":"अमानत खाँ ने ताजमहल के लेख लिखे। पंजाब में उनके नाम की सराय है।"},
+    {"stem":"ਲਾਹੌਰ ਵਾਲੀ ਪੁਰਾਣੀ ਸੜਕ ਉੱਤੇ ਸਰਾਂ ਅਮਾਨਤ ਖ਼ਾਨ ਦਾ ਨਾਂ ਕਿਸ ਇਮਾਰਤ ਦੇ ਸੁਲੇਖਕਾਰ ਦੇ ਨਾਂ ਉੱਤੇ ਪਿਆ?","options":["ਤਾਜ ਮਹਿਲ","ਹੁਮਾਯੂੰ ਦਾ ਮਕਬਰਾ","ਕੁਤਬ ਮੀਨਾਰ","ਬਾਦਸ਼ਾਹੀ ਮਸਜਿਦ"],"explanation":"ਅਮਾਨਤ ਖ਼ਾਨ ਨੇ ਤਾਜ ਮਹਿਲ ਦੇ ਲੇਖ ਲਿਖੇ। ਪੰਜਾਬ ਵਿੱਚ ਉਨ੍ਹਾਂ ਦੇ ਨਾਂ ਦੀ ਸਰਾਂ ਹੈ।"}),
+  // https://censusindia.gov.in/nada/index.php/catalog/990/download/2974/DH_2011_0306_PART_A_DCHB_FATEHGARH_SAHIB.pdf#page=105
+  G("PGK-001-GAP-827","imperialRoutes","Medium",1,
+    {"stem":"Near which town did Jahangir and Shah Jahan stay at Aam Khas Bagh on their journeys to Lahore?","options":["Multan","Sirhind","Samana","Bathinda"],"explanation":"The garden complex lies near the road from Sirhind to Bassi Pathana."},
+    {"stem":"लाहौर जाते समय जहाँगीर और शाहजहाँ किस नगर के पास आम खास बाग में ठहरते थे?","options":["मुल्तान","सरहिंद","समाना","बठिंडा"],"explanation":"यह बाग सरहिंद से बस्सी पठानां जाने वाली सड़क के पास है।"},
+    {"stem":"ਲਾਹੌਰ ਜਾਂਦਿਆਂ ਜਹਾਂਗੀਰ ਤੇ ਸ਼ਾਹ ਜਹਾਂ ਕਿਸ ਸ਼ਹਿਰ ਨੇੜੇ ਆਮ ਖ਼ਾਸ ਬਾਗ਼ ਵਿੱਚ ਠਹਿਰਦੇ ਸਨ?","options":["ਮੁਲਤਾਨ","ਸਰਹਿੰਦ","ਸਮਾਣਾ","ਬਠਿੰਡਾ"],"explanation":"ਇਹ ਬਾਗ਼ ਸਰਹਿੰਦ ਤੋਂ ਬੱਸੀ ਪਠਾਣਾਂ ਜਾਣ ਵਾਲੀ ਸੜਕ ਨੇੜੇ ਹੈ।"}),
+  // https://ignca.gov.in/Asi_data/7493.pdf#page=179
+  G("PGK-001-GAP-828","mughalPunjab","Medium",1,
+    {"stem":"Which Mughal prince tried to take Lahore after rebelling against Jahangir in 1606?","options":["Khurram","Khusrau","Murad Bakhsh","Dara Shikoh"],"explanation":"Khusrau marched towards Lahore, where forces loyal to Jahangir repelled him."},
+    {"stem":"1606 में जहाँगीर के विरुद्ध विद्रोह करके किस मुगल शहज़ादे ने लाहौर लेने की कोशिश की?","options":["खुर्रम","ख़ुसरो","मुराद बख़्श","दारा शिकोह"],"explanation":"ख़ुसरो लाहौर पहुँचा, पर जहाँगीर की वफ़ादार सेना ने उसे पीछे हटा दिया।"},
+    {"stem":"1606 ਵਿੱਚ ਜਹਾਂਗੀਰ ਵਿਰੁੱਧ ਬਗ਼ਾਵਤ ਕਰ ਕੇ ਕਿਸ ਮੁਗ਼ਲ ਸ਼ਹਿਜ਼ਾਦੇ ਨੇ ਲਾਹੌਰ ਜਿੱਤਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਕੀਤੀ?","options":["ਖ਼ੁਰਰਮ","ਖ਼ੁਸਰੋ","ਮੁਰਾਦ ਬਖ਼ਸ਼","ਦਾਰਾ ਸ਼ਿਕੋਹ"],"explanation":"ਖ਼ੁਸਰੋ ਲਾਹੌਰ ਪੁੱਜਿਆ ਪਰ ਜਹਾਂਗੀਰ ਦੀ ਵਫ਼ਾਦਾਰ ਫ਼ੌਜ ਨੇ ਉਸ ਨੂੰ ਪਿੱਛੇ ਧੱਕ ਦਿੱਤਾ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/20262/1/Unit-29.pdf#page=9
+  G("PGK-001-GAP-829","mughalPunjab","Medium",0,
+    {"stem":"Which Mughal prince became a disciple of Mulla Shah after meeting Mian Mir in Lahore?","options":["Dara Shikoh","Murad Bakhsh","Khusrau","Khurram"],"explanation":"Dara Shikoh continued his study of the Qadiri tradition under Mian Mir’s successor."},
+    {"stem":"लाहौर में मियाँ मीर से मिलने वाला कौन सा मुगल शहज़ादा बाद में मुल्ला शाह का शिष्य बना?","options":["दारा शिकोह","मुराद बख़्श","ख़ुसरो","खुर्रम"],"explanation":"दारा शिकोह ने मियाँ मीर के उत्तराधिकारी से क़ादिरी परंपरा की शिक्षा ली।"},
+    {"stem":"ਲਾਹੌਰ ਵਿੱਚ ਮੀਆਂ ਮੀਰ ਨੂੰ ਮਿਲਣ ਵਾਲਾ ਕਿਹੜਾ ਮੁਗ਼ਲ ਸ਼ਹਿਜ਼ਾਦਾ ਬਾਅਦ ਵਿੱਚ ਮੁੱਲਾ ਸ਼ਾਹ ਦਾ ਮੁਰੀਦ ਬਣਿਆ?","options":["ਦਾਰਾ ਸ਼ਿਕੋਹ","ਮੁਰਾਦ ਬਖ਼ਸ਼","ਖ਼ੁਸਰੋ","ਖ਼ੁਰਰਮ"],"explanation":"ਦਾਰਾ ਸ਼ਿਕੋਹ ਨੇ ਮੀਆਂ ਮੀਰ ਦੇ ਉੱਤਰਾਧਿਕਾਰੀ ਤੋਂ ਕਾਦਰੀ ਸਿਲਸਿਲੇ ਦੀ ਸਿੱਖਿਆ ਲਈ।"}),
+  // https://whc.unesco.org/en/list/171
+  G("PGK-001-GAP-830","mughalPunjab","Medium",0,
+    {"stem":"Which emperor added the Sheesh Mahal to Lahore Fort in the early 1630s?","options":["Shah Jahan","Aurangzeb","Akbar","Jahangir"],"explanation":"Shah Jahan’s palace is known for its mirror mosaics and marble screens."},
+    {"stem":"1630 के दशक के शुरू में किस सम्राट ने लाहौर किले में शीश महल बनवाया?","options":["शाहजहाँ","औरंगज़ेब","अकबर","जहाँगीर"],"explanation":"शाहजहाँ का यह महल शीशे की सजावट और संगमरमर की जालियों के लिए प्रसिद्ध है।"},
+    {"stem":"1630 ਦੇ ਦਹਾਕੇ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਕਿਸ ਬਾਦਸ਼ਾਹ ਨੇ ਲਾਹੌਰ ਕਿਲ੍ਹੇ ਵਿੱਚ ਸ਼ੀਸ਼ ਮਹਿਲ ਬਣਵਾਇਆ?","options":["ਸ਼ਾਹ ਜਹਾਂ","ਔਰੰਗਜ਼ੇਬ","ਅਕਬਰ","ਜਹਾਂਗੀਰ"],"explanation":"ਸ਼ਾਹ ਜਹਾਂ ਦਾ ਇਹ ਮਹਿਲ ਸ਼ੀਸ਼ੇ ਦੀ ਸਜਾਵਟ ਤੇ ਸੰਗਮਰਮਰ ਦੀਆਂ ਜਾਲੀਆਂ ਲਈ ਮਸ਼ਹੂਰ ਹੈ।"}),
+  // https://whc.unesco.org/en/list/171
+  G("PGK-001-GAP-831","mughalPunjab","Easy",3,
+    {"stem":"On how many terraces are the Shalimar Gardens of Lahore laid out?","options":["5","2","4","3"],"explanation":"The three levels descend from south to north, with a narrower middle terrace."},
+    {"stem":"लाहौर का शालीमार बाग कितने स्तरों पर बना है?","options":["5","2","4","3"],"explanation":"तीनों स्तर दक्षिण से उत्तर की ओर उतरते हैं। बीच वाला स्तर सँकरा है।"},
+    {"stem":"ਲਾਹੌਰ ਦਾ ਸ਼ਾਲੀਮਾਰ ਬਾਗ਼ ਕਿੰਨੇ ਪੱਧਰਾਂ ਉੱਤੇ ਬਣਿਆ ਹੈ?","options":["5","2","4","3"],"explanation":"ਤਿੰਨੇ ਪੱਧਰ ਦੱਖਣ ਤੋਂ ਉੱਤਰ ਵੱਲ ਨੀਵੇਂ ਹੁੰਦੇ ਜਾਂਦੇ ਹਨ। ਵਿਚਕਾਰਲਾ ਹਿੱਸਾ ਤੰਗ ਹੈ।"}),
+  // https://auqaf.punjab.gov.pk/wazir-khan
+  G("PGK-001-GAP-832","mughalPunjab","Medium",3,
+    {"stem":"What is the kashi-kari for which Lahore’s Wazir Khan Mosque is famous?","options":["Stone inlay","Mirror mosaics","Carved marble screens","Glazed tile decoration"],"explanation":"Coloured glazed tiles form intricate designs on the mosque’s walls."},
+    {"stem":"लाहौर की वज़ीर खाँ मस्जिद की प्रसिद्ध काशीकारी किस तरह की सजावट है?","options":["पत्थर की जड़ाई","शीशे की पच्चीकारी","संगमरमर की नक्काशीदार जालियाँ","चमकदार टाइलों की सजावट"],"explanation":"मस्जिद की दीवारों पर रंगीन चमकदार टाइलों से बारीक नमूने बने हैं।"},
+    {"stem":"ਲਾਹੌਰ ਦੀ ਵਜ਼ੀਰ ਖ਼ਾਨ ਮਸਜਿਦ ਦੀ ਮਸ਼ਹੂਰ ਕਾਸ਼ੀਕਾਰੀ ਕਿਸ ਤਰ੍ਹਾਂ ਦੀ ਸਜਾਵਟ ਹੈ?","options":["ਪੱਥਰ ਦੀ ਜੜਾਈ","ਸ਼ੀਸ਼ੇ ਦੀ ਜੜਾਈ","ਸੰਗਮਰਮਰ ਦੀਆਂ ਉੱਕਰੀਆਂ ਜਾਲੀਆਂ","ਚਮਕਦਾਰ ਟਾਈਲਾਂ ਦੀ ਸਜਾਵਟ"],"explanation":"ਮਸਜਿਦ ਦੀਆਂ ਕੰਧਾਂ ਉੱਤੇ ਰੰਗਦਾਰ ਚਮਕਦਾਰ ਟਾਈਲਾਂ ਨਾਲ ਬਰੀਕ ਨਮੂਨੇ ਬਣੇ ਹਨ।"}),
+  // https://walledcitylahore.gop.pk/monuments/
+  G("PGK-001-GAP-833","mughalPunjab","Medium",3,
+    {"stem":"What public facility was Lahore’s Shahi Hammam built to provide?","options":["Lodging for caravans","Space for court hearings","Grain storage","Baths for visitors"],"explanation":"Sheikh Ilmuddin Ansari built the bathhouse in 1634. It is also called the Wazir Khan Hammam."},
+    {"stem":"लाहौर का शाही हम्माम किस सुविधा के लिए बनाया गया था?","options":["कारवाँ के ठहरने की जगह","मुकदमों की सुनवाई","अनाज का भंडारण","स्नान की व्यवस्था"],"explanation":"शेख़ इल्मुद्दीन अंसारी ने 1634 में यह स्नानघर बनवाया। इसे वज़ीर खाँ हम्माम भी कहते हैं।"},
+    {"stem":"ਲਾਹੌਰ ਦਾ ਸ਼ਾਹੀ ਹਮਾਮ ਕਿਸ ਸਹੂਲਤ ਲਈ ਬਣਵਾਇਆ ਗਿਆ ਸੀ?","options":["ਕਾਫ਼ਲਿਆਂ ਦੇ ਠਹਿਰਨ ਦੀ ਥਾਂ","ਮੁਕੱਦਮਿਆਂ ਦੀ ਸੁਣਵਾਈ","ਅਨਾਜ ਦੀ ਸੰਭਾਲ","ਨਹਾਉਣ ਦਾ ਪ੍ਰਬੰਧ"],"explanation":"ਸ਼ੇਖ਼ ਇਲਮੁੱਦੀਨ ਅੰਸਾਰੀ ਨੇ 1634 ਵਿੱਚ ਇਹ ਹਮਾਮ ਬਣਵਾਇਆ। ਇਸ ਨੂੰ ਵਜ਼ੀਰ ਖ਼ਾਨ ਹਮਾਮ ਵੀ ਕਹਿੰਦੇ ਹਨ।"}),
+  // https://auqaf.punjab.gov.pk/index.php/badshahi-mosque
+  G("PGK-001-GAP-834","mughalPunjab","Medium",0,
+    {"stem":"Which gate of Lahore Fort faces the Badshahi Mosque across Hazuri Bagh?","options":["Alamgiri Gate","Lohari Gate","Akbari Gate","Delhi Gate"],"explanation":"The mosque stands west of Hazuri Bagh, opposite the fort’s Alamgiri Gate."},
+    {"stem":"हज़ूरी बाग के पार बादशाही मस्जिद के सामने लाहौर किले का कौन सा दरवाज़ा है?","options":["आलमगीरी दरवाज़ा","लाहौरी दरवाज़ा","अकबरी दरवाज़ा","दिल्ली दरवाज़ा"],"explanation":"मस्जिद हज़ूरी बाग के पश्चिम में किले के आलमगीरी दरवाज़े के सामने है।"},
+    {"stem":"ਹਜ਼ੂਰੀ ਬਾਗ਼ ਦੇ ਪਾਰ ਬਾਦਸ਼ਾਹੀ ਮਸਜਿਦ ਦੇ ਸਾਹਮਣੇ ਲਾਹੌਰ ਕਿਲ੍ਹੇ ਦਾ ਕਿਹੜਾ ਦਰਵਾਜ਼ਾ ਹੈ?","options":["ਆਲਮਗੀਰੀ ਦਰਵਾਜ਼ਾ","ਲਾਹੌਰੀ ਦਰਵਾਜ਼ਾ","ਅਕਬਰੀ ਦਰਵਾਜ਼ਾ","ਦਿੱਲੀ ਦਰਵਾਜ਼ਾ"],"explanation":"ਮਸਜਿਦ ਹਜ਼ੂਰੀ ਬਾਗ਼ ਦੇ ਪੱਛਮ ਵੱਲ ਕਿਲ੍ਹੇ ਦੇ ਆਲਮਗੀਰੀ ਦਰਵਾਜ਼ੇ ਸਾਹਮਣੇ ਹੈ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/20296/1/Unit-5.pdf#page=2
+  G("PGK-001-GAP-835","lateMughalPunjab","Easy",2,
+    {"stem":"Which Persian ruler invaded Punjab in 1739 on his way to Delhi?","options":["Zaman Shah","Ahmad Shah Abdali","Nadir Shah","Timur Shah"],"explanation":"Nadir Shah’s campaign weakened Mughal control in Punjab before the later Afghan invasions."},
+    {"stem":"1739 में दिल्ली की ओर बढ़ते हुए फ़ारस के किस शासक ने पंजाब पर आक्रमण किया?","options":["ज़मान शाह","अहमद शाह अब्दाली","नादिर शाह","तैमूर शाह"],"explanation":"बाद के अफ़गान आक्रमणों से पहले नादिर शाह की चढ़ाई ने पंजाब में मुगल सत्ता कमज़ोर कर दी।"},
+    {"stem":"1739 ਵਿੱਚ ਦਿੱਲੀ ਵੱਲ ਵਧਦਿਆਂ ਫ਼ਾਰਸ ਦੇ ਕਿਸ ਹਾਕਮ ਨੇ ਪੰਜਾਬ ਉੱਤੇ ਹਮਲਾ ਕੀਤਾ?","options":["ਜ਼ਮਾਨ ਸ਼ਾਹ","ਅਹਿਮਦ ਸ਼ਾਹ ਅਬਦਾਲੀ","ਨਾਦਰ ਸ਼ਾਹ","ਤੈਮੂਰ ਸ਼ਾਹ"],"explanation":"ਬਾਅਦ ਦੇ ਅਫ਼ਗਾਨ ਹਮਲਿਆਂ ਤੋਂ ਪਹਿਲਾਂ ਨਾਦਰ ਸ਼ਾਹ ਦੀ ਚੜ੍ਹਾਈ ਨੇ ਪੰਜਾਬ ਵਿੱਚ ਮੁਗ਼ਲ ਰਾਜ ਕਮਜ਼ੋਰ ਕਰ ਦਿੱਤਾ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/20296/1/Unit-5.pdf#page=2
+  G("PGK-001-GAP-836","lateMughalPunjab","Medium",0,
+    {"stem":"After whose death did Yahya Khan and Shah Nawaz Khan compete for the governorship of Punjab?","options":["Zakariya Khan","Abdus Samad Khan","Adina Beg Khan","Mir Mannu"],"explanation":"The rivalry between Zakariya Khan’s sons further weakened the provincial government."},
+    {"stem":"किसकी मृत्यु के बाद याहिया खाँ और शाह नवाज़ खाँ में पंजाब की सूबेदारी के लिए संघर्ष हुआ?","options":["ज़करिया खाँ","अब्दुस समद खाँ","अदीना बेग खाँ","मीर मन्नू"],"explanation":"ज़करिया खाँ के बेटों की लड़ाई से सूबे का शासन और कमज़ोर हुआ।"},
+    {"stem":"ਕਿਸ ਦੀ ਮੌਤ ਮਗਰੋਂ ਯਾਹੀਆ ਖ਼ਾਨ ਤੇ ਸ਼ਾਹ ਨਵਾਜ਼ ਖ਼ਾਨ ਵਿਚਾਲੇ ਪੰਜਾਬ ਦੀ ਸੂਬੇਦਾਰੀ ਲਈ ਲੜਾਈ ਹੋਈ?","options":["ਜ਼ਕਰੀਆ ਖ਼ਾਨ","ਅਬਦੁਸ ਸਮਦ ਖ਼ਾਨ","ਅਦੀਨਾ ਬੇਗ਼ ਖ਼ਾਨ","ਮੀਰ ਮੰਨੂ"],"explanation":"ਜ਼ਕਰੀਆ ਖ਼ਾਨ ਦੇ ਪੁੱਤਰਾਂ ਦੀ ਲੜਾਈ ਨਾਲ ਸੂਬੇ ਦਾ ਰਾਜ ਪ੍ਰਬੰਧ ਹੋਰ ਕਮਜ਼ੋਰ ਹੋਇਆ।"}),
+  // https://ignca.gov.in/Asi_data/38167.pdf#page=136
+  G("PGK-001-GAP-837","lateMughalPunjab","Medium",3,
+    {"stem":"Which doab did Adina Beg Khan govern when Ahmad Shah Durrani entered Punjab in December 1756?","options":["Bari Doab","Chaj Doab","Rechna Doab","Jalandhar Doab"],"explanation":"Adina Beg withdrew from the Jalandhar Doab into the Shivalik hills as Durrani approached."},
+    {"stem":"दिसंबर 1756 में अहमद शाह दुर्रानी के पंजाब आने पर अदीना बेग खाँ किस दोआब का शासक था?","options":["बारी दोआब","चज दोआब","रचना दोआब","जालंधर दोआब"],"explanation":"दुर्रानी के आने पर अदीना बेग जालंधर दोआब से शिवालिक की पहाड़ियों में चला गया।"},
+    {"stem":"ਦਸੰਬਰ 1756 ਵਿੱਚ ਅਹਿਮਦ ਸ਼ਾਹ ਦੁਰਾਨੀ ਦੇ ਪੰਜਾਬ ਆਉਣ ਵੇਲੇ ਅਦੀਨਾ ਬੇਗ਼ ਖ਼ਾਨ ਕਿਸ ਦੁਆਬ ਦਾ ਹਾਕਮ ਸੀ?","options":["ਬਾਰੀ ਦੁਆਬ","ਚੱਜ ਦੁਆਬ","ਰਚਨਾ ਦੁਆਬ","ਜਲੰਧਰ ਦੁਆਬ"],"explanation":"ਦੁਰਾਨੀ ਦੇ ਆਉਣ ’ਤੇ ਅਦੀਨਾ ਬੇਗ਼ ਜਲੰਧਰ ਦੁਆਬ ਤੋਂ ਸ਼ਿਵਾਲਿਕ ਦੀਆਂ ਪਹਾੜੀਆਂ ਵੱਲ ਚਲਾ ਗਿਆ।"}),
+  // https://ignca.gov.in/Asi_data/38167.pdf#page=136
+  G("PGK-001-GAP-838","lateMughalPunjab","Medium",1,
+    {"stem":"Which son of Ahmad Shah Durrani governed Punjab from Lahore in the late 1750s?","options":["Zaman Shah","Timur Shah","Mahmud Shah","Shah Shuja"],"explanation":"Timur Shah had his headquarters at Lahore while overseeing Durrani territories in India."},
+    {"stem":"1750 के दशक के अंत में अहमद शाह दुर्रानी के किस पुत्र ने लाहौर से पंजाब का शासन सँभाला?","options":["ज़मान शाह","तैमूर शाह","महमूद शाह","शाह शुजा"],"explanation":"भारत में दुर्रानी क्षेत्रों का प्रबंध करते समय तैमूर शाह का मुख्यालय लाहौर था।"},
+    {"stem":"1750 ਦੇ ਦਹਾਕੇ ਦੇ ਅਖੀਰ ਵਿੱਚ ਅਹਿਮਦ ਸ਼ਾਹ ਦੁਰਾਨੀ ਦੇ ਕਿਸ ਪੁੱਤਰ ਨੇ ਲਾਹੌਰ ਤੋਂ ਪੰਜਾਬ ਦਾ ਰਾਜ ਸੰਭਾਲਿਆ?","options":["ਜ਼ਮਾਨ ਸ਼ਾਹ","ਤੈਮੂਰ ਸ਼ਾਹ","ਮਹਿਮੂਦ ਸ਼ਾਹ","ਸ਼ਾਹ ਸ਼ੁਜਾ"],"explanation":"ਭਾਰਤ ਵਿੱਚ ਦੁਰਾਨੀ ਇਲਾਕਿਆਂ ਦਾ ਪ੍ਰਬੰਧ ਸੰਭਾਲਣ ਵੇਲੇ ਤੈਮੂਰ ਸ਼ਾਹ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਲਾਹੌਰ ਸੀ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/20296/1/Unit-5.pdf#page=2
+  G("PGK-001-GAP-839","lateMughalPunjab","Medium",0,
+    {"stem":"Which sequence correctly orders the challenges to Mughal power in eighteenth-century Punjab?","options":["Nadir Shah → Abdali → Maratha advance","Nadir Shah → Maratha advance → first Abdali invasion","Abdali → Nadir Shah → Maratha advance","Maratha advance → Abdali → Nadir Shah"],"explanation":"The Persian invasion came first. Afghan incursions began before the Marathas advanced into Punjab."},
+    {"stem":"अठारहवीं सदी में पंजाब की मुगल सत्ता के सामने आई चुनौतियों का सही क्रम क्या है?","options":["नादिर शाह → अब्दाली → मराठों की चढ़ाई","नादिर शाह → मराठों की चढ़ाई → अब्दाली का पहला हमला","अब्दाली → नादिर शाह → मराठों की चढ़ाई","मराठों की चढ़ाई → अब्दाली → नादिर शाह"],"explanation":"पहले फ़ारसी आक्रमण हुआ। मराठों के पंजाब पहुँचने से पहले अफ़गान हमले शुरू हो चुके थे।"},
+    {"stem":"ਅਠਾਰ੍ਹਵੀਂ ਸਦੀ ਵਿੱਚ ਪੰਜਾਬ ਦੀ ਮੁਗ਼ਲ ਸੱਤਾ ਨੂੰ ਆਈਆਂ ਚੁਣੌਤੀਆਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕੀ ਹੈ?","options":["ਨਾਦਰ ਸ਼ਾਹ → ਅਬਦਾਲੀ → ਮਰਾਠਿਆਂ ਦੀ ਚੜ੍ਹਾਈ","ਨਾਦਰ ਸ਼ਾਹ → ਮਰਾਠਿਆਂ ਦੀ ਚੜ੍ਹਾਈ → ਅਬਦਾਲੀ ਦਾ ਪਹਿਲਾ ਹਮਲਾ","ਅਬਦਾਲੀ → ਨਾਦਰ ਸ਼ਾਹ → ਮਰਾਠਿਆਂ ਦੀ ਚੜ੍ਹਾਈ","ਮਰਾਠਿਆਂ ਦੀ ਚੜ੍ਹਾਈ → ਅਬਦਾਲੀ → ਨਾਦਰ ਸ਼ਾਹ"],"explanation":"ਪਹਿਲਾਂ ਫ਼ਾਰਸੀ ਹਮਲਾ ਹੋਇਆ। ਮਰਾਠਿਆਂ ਦੇ ਪੰਜਾਬ ਪੁੱਜਣ ਤੋਂ ਪਹਿਲਾਂ ਅਫ਼ਗਾਨ ਹਮਲੇ ਸ਼ੁਰੂ ਹੋ ਚੁੱਕੇ ਸਨ।"}),
 ]);
 
 export function generatePgkSyllabusGapReviewV1(locale: PgkGapLocaleV1): readonly PgkGapQuestionV1[] {

@@ -1,10 +1,10 @@
 # PGK-001 Syllabus Gap Extension V1
 
-Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 727 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
+Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 839 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
 
-How they are drawn: for a chapter-wide or CP-level request, each slot is filled from the extension pool with probability equal to its share of the pool, and the core selection for a given seed is unchanged. A question-line (QL) selector stays core-only. Gap questions belong to real checkpoints (Adi Granth CP-012, Sufi CP-022, water CP-004, dialects CP-021, movements CP-017, press CP-022, Gurus CP-012, Banda Singh CP-013, treaties and Anglo-Sikh wars CP-016, British Punjab CP-017, Partition and post-independence history CP-018, patronage and Sikh Empire CP-015, crops and Green Revolution CP-008, district history CP-002, chief ministers and governors CP-019, frontier history CP-017, memorials CP-026, crafts CP-023, wetlands CP-007, energy CP-009, eighteenth-century Sikh history CP-014, literature CP-022, life events, social customs and mixed review CP-023, festivals and fairs CP-024, Bhakti CP-011, Sikh teachings CP-012), so CP selectors include them. The legacy `PGK-001-MTF-V1` id is still accepted for generation but is no longer listed.
+How they are drawn: for a chapter-wide or CP-level request, each slot is filled from the extension pool with probability equal to its share of the pool, and the core selection for a given seed is unchanged. A question-line (QL) selector stays core-only. Gap questions belong to real checkpoints (Adi Granth CP-012, Sufi CP-022, water CP-004, dialects CP-021, movements CP-017, press CP-022, Gurus CP-012, Banda Singh CP-013, treaties and Anglo-Sikh wars CP-016, British Punjab CP-017, Partition and post-independence history CP-018, patronage and Sikh Empire CP-015, crops and Green Revolution CP-008, district history CP-002, chief ministers and governors CP-019, frontier history CP-017, memorials CP-026, crafts CP-023, wetlands CP-007, energy CP-009, eighteenth-century Sikh history CP-014, literature CP-022, life events, social customs and mixed review CP-023, festivals and fairs CP-024, ancient history CP-010, medieval history and Bhakti CP-011, Sikh teachings CP-012), so CP selectors include them. The legacy `PGK-001-MTF-V1` id is still accepted for generation but is no longer listed.
 
-Package: 727 multiple-choice concepts x 3 locales (en, hi, pa) = 2,181 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
+Package: 839 multiple-choice concepts x 3 locales (en, hi, pa) = 2,517 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
 
 ## Why
 
@@ -210,7 +210,7 @@ PGK-001 reached 1,795 concepts per language (1,092 core, 24 matching, 679 gap). 
 
 ## GAP-680 through GAP-727
 
-PGK-001 has 1,843 concepts per language (1,092 core, 24 matching, 727 gap). All 48 new concepts include parallel English, Hindi and Punjabi versions. Each answer position occurs twelve times.
+PGK-001 reached 1,843 concepts per language (1,092 core, 24 matching, 727 gap). All 48 new concepts include parallel English, Hindi and Punjabi versions. Each answer position occurs twelve times.
 
 | IDs | Checkpoint | Count | Coverage |
 | --- | --- | ---: | --- |
@@ -219,3 +219,24 @@ PGK-001 has 1,843 concepts per language (1,092 core, 24 matching, 727 gap). All 
 | 698–709 | CP-018 | 12 | Events of the 1980s, subsequent governments and elections through 2022 |
 | 710–715 | CP-002 | 6 | District formation, subdivisions and renaming |
 | 716–727 | CP-008 | 12 | PAU history, Green Revolution inputs and crop varieties |
+
+## GAP-728 through GAP-839
+
+The audit used 1,843 existing English stems and examined the 14 core history lines QL-063 through QL-076 alongside related items in other checkpoints. CP-010 grows from 42 to 99 and CP-011 from 56 to 111 (including 14 earlier Bhakti concepts). PGK-001 now contains 1,955 concepts per language (1,092 core, 24 matching, 839 gap). Each answer position occurs 28 times in this addition.
+
+| IDs | CP | Count | Added coverage |
+| --- | --- | ---: | --- |
+| 728–743 | 010 | 16 | Soan tools, Harappa, excavations, Ropar stratigraphy and Sanghol |
+| 744–752 | 010 | 9 | Vedic economy, Battle of Ten Kings and river names |
+| 753–762 | 010 | 10 | Taxila layers, Panini, Hydaspes and the return campaign |
+| 763–771 | 010 | 9 | Mauryan frontier, edicts, Indo-Greek and bilingual coinage |
+| 772–784 | 010 | 13 | Shakas, Indo-Parthians, Kushan evidence, Gupta inscriptions, Hunas and Trigarta |
+| 785–792 | 011 | 8 | Katas Raj, Hindu Shahis, Ghaznavids, Ghurids and Tarain |
+| 793–804 | 011 | 12 | Sultanate frontier, Bathinda, Mongols, Timur and Sirhind |
+| 805–810 | 011 | 6 | Pakpattan, Multan and Lahore Sufi centres |
+| 811–819 | 011 | 9 | Babur, Sher Shah, Humayun and Akbar |
+| 820–827 | 011 | 8 | Administration, trade, roads, inns and gardens |
+| 828–834 | 011 | 7 | Mughal princes, Lahore Fort, gardens and urban architecture |
+| 835–839 | 011 | 5 | Persian and Afghan interventions and provincial succession |
+
+Historical Punjab includes areas now in Pakistan. Adjacent regions appear where they explain campaigns or institutions of the north-west. Attribution is explicit for the proposed Achaemenid foundation at Bhir and Buddhist accounts of Ashoka. No item requires a precise location for Alexander’s wound or a proposed reading of the Indus signs. Existing core and Sikh-history IDs remain intact.

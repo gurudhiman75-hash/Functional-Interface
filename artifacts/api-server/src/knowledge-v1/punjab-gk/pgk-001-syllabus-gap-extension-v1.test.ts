@@ -7,8 +7,8 @@ import {
 const locales = ["en", "hi", "pa"] as const;
 const all = locales.map((l) => generatePgkSyllabusGapReviewV1(l));
 
-assert.equal(PGK_001_SYLLABUS_GAP_CONCEPTS_V1.length, 727);
-for (const rows of all) assert.equal(rows.length, 727);
+assert.equal(PGK_001_SYLLABUS_GAP_CONCEPTS_V1.length, 839);
+for (const rows of all) assert.equal(rows.length, 839);
 
 const ids = new Set<string>();
 for (const rows of all) {
@@ -247,8 +247,41 @@ for (const rows of all) {
   assert.deepEqual(positions, [12, 12, 12, 12]);
 }
 
+// Ancient and medieval Punjab. Check every new ID and topic in all locales.
+for (const rows of all) {
+  const batch = rows.slice(727, 839);
+  assert.equal(batch.length, 112);
+  const positions = [0, 0, 0, 0];
+  const ranges = [
+    [16, "earlyArchaeology", "010"],
+    [25, "vedicPunjab", "010"],
+    [35, "taxilaAndAlexander", "010"],
+    [44, "mauryanAndIndoGreek", "010"],
+    [57, "ancientDynasties", "010"],
+    [65, "shahisAndGhurids", "011"],
+    [77, "sultanateFrontier", "011"],
+    [83, "sufiCentres", "011"],
+    [92, "mughalTransition", "011"],
+    [100, "imperialRoutes", "011"],
+    [107, "mughalPunjab", "011"],
+    [112, "lateMughalPunjab", "011"],
+  ] as const;
+  for (const [i, q] of batch.entries()) {
+    const [, topic, cp] = ranges.find(([end]) => i < end)!;
+    assert.equal(q.questionId, "PGK-001-GAP-" + (728 + i) + "-" + q.locale.toUpperCase());
+    assert.equal(q.cpId, "PGK-001-CP-" + cp);
+    assert.equal(q.topic, topic);
+    assert.equal(rows.filter(row => row.stem === q.stem).length, 1);
+    const text = [q.stem, ...q.options, q.explanation].join(" ");
+    if (q.locale === "hi") assert.doesNotMatch(text, /[\u0A00-\u0A7F]/u, q.questionId);
+    if (q.locale === "pa") assert.doesNotMatch(text, /[\u0900-\u0963\u0966-\u097F]/u, q.questionId);
+    positions[q.correctIndex]++;
+  }
+  assert.deepEqual(positions, [28, 28, 28, 28]);
+}
+
 // Cross-locale parity.
-for (let i = 0; i < 727; i += 1) {
+for (let i = 0; i < 839; i += 1) {
   const [e, h, p] = [all[0][i], all[1][i], all[2][i]];
   assert.equal(h.correctIndex, e.correctIndex);
   assert.equal(p.correctIndex, e.correctIndex);
@@ -264,4 +297,4 @@ const pos = [0, 0, 0, 0];
 for (const q of all[0]) pos[q.correctIndex] += 1;
 assert.ok(Math.max(...pos) - Math.min(...pos) <= 1, `answer position skew ${pos.join(",")}`);
 
-console.log("PGK-001 syllabus gap extension: 727 concepts x 3 locales OK", pos.join(","));
+console.log("PGK-001 syllabus gap extension: 839 concepts x 3 locales OK", pos.join(","));
