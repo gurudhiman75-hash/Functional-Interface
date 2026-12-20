@@ -1,6 +1,6 @@
 export type PgkGapLocaleV1 = "en" | "hi" | "pa";
 export type PgkGapDifficultyV1 = "Easy" | "Medium" | "Hard";
-export type PgkGapTopicV1 = "granth" | "sufi" | "water" | "dialect" | "movements" | "press" | "gurus" | "banda" | "treaties" | "patronage" | "sikhEmpire" | "angloSikhWars" | "britishPunjab" | "partition" | "crops" | "frontier" | "memorials" | "crafts" | "wetlands" | "energy" | "sikhHistory" | "literature" | "birthCustoms" | "weddingCustoms" | "mourning" | "festivals" | "regionalFairs" | "socialCustoms" | "customsReview" | "bhakti" | "sikhTeachings" | "udasis" | "gurbani" | "sikhInstitutions";
+export type PgkGapTopicV1 = "granth" | "sufi" | "water" | "dialect" | "movements" | "press" | "gurus" | "banda" | "treaties" | "patronage" | "sikhEmpire" | "angloSikhWars" | "britishPunjab" | "partition" | "pepsu" | "chandigarh" | "punjabiSuba" | "reorganisation" | "postIndependence" | "crops" | "frontier" | "memorials" | "crafts" | "wetlands" | "energy" | "sikhHistory" | "literature" | "birthCustoms" | "weddingCustoms" | "mourning" | "festivals" | "regionalFairs" | "socialCustoms" | "customsReview" | "bhakti" | "sikhTeachings" | "udasis" | "gurbani" | "sikhInstitutions";
 
 type GapLocalizedV1 = Readonly<{ stem: string; options: readonly [string, string, string, string]; explanation: string }>;
 
@@ -55,6 +55,11 @@ export const PGK_001_SYLLABUS_GAP_CP_BY_TOPIC_V1 = Object.freeze({
   angloSikhWars: "PGK-001-CP-016",
   britishPunjab: "PGK-001-CP-017",
   partition: "PGK-001-CP-018",
+  pepsu: "PGK-001-CP-018",
+  chandigarh: "PGK-001-CP-018",
+  punjabiSuba: "PGK-001-CP-018",
+  reorganisation: "PGK-001-CP-018",
+  postIndependence: "PGK-001-CP-018",
   crops: "PGK-001-CP-008",
   frontier: "PGK-001-CP-017",
   memorials: "PGK-001-CP-026",
@@ -3253,6 +3258,206 @@ export const PGK_001_SYLLABUS_GAP_CONCEPTS_V1: readonly PgkGapConceptV1[] = Obje
     {"stem":"When was the Radcliffe Award defining the boundary between East and West Punjab made public?","options":["15 August 1947","3 June 1947","17 August 1947","14 August 1947"],"explanation":"The boundary was announced on 17 August, two days after India became independent."},
     {"stem":"पूर्वी और पश्चिमी पंजाब की सीमा तय करने वाला रेडक्लिफ़ फ़ैसला कब सार्वजनिक किया गया?","options":["15 अगस्त 1947","3 जून 1947","17 अगस्त 1947","14 अगस्त 1947"],"explanation":"सीमा की घोषणा भारत की स्वतंत्रता के दो दिन बाद 17 अगस्त को हुई।"},
     {"stem":"ਪੂਰਬੀ ਤੇ ਪੱਛਮੀ ਪੰਜਾਬ ਦੀ ਹੱਦ ਤੈਅ ਕਰਨ ਵਾਲਾ ਰੈਡਕਲਿਫ਼ ਦਾ ਫ਼ੈਸਲਾ ਕਦੋਂ ਜਨਤਕ ਕੀਤਾ ਗਿਆ?","options":["15 ਅਗਸਤ 1947","3 ਜੂਨ 1947","17 ਅਗਸਤ 1947","14 ਅਗਸਤ 1947"],"explanation":"ਹੱਦ ਦਾ ਐਲਾਨ ਭਾਰਤ ਦੀ ਆਜ਼ਾਦੀ ਤੋਂ ਦੋ ਦਿਨ ਬਾਅਦ 17 ਅਗਸਤ ਨੂੰ ਹੋਇਆ।"}),
+  // https://apnaorg.com/books/english/2025-June/book-7/7-Social%20and%20Political%20Study-Borders%20and%20Boundaries-Ritu%20Menon%20and%20Kamla%20Bhasin.pdf#page=147
+  G("PGK-001-GAP-640","partition","Medium",0,
+    {"stem":"Which town in East Punjab housed a vast tented refugee camp after Partition?","options":["Kurukshetra","Narnaul","Rewari","Palwal"],"explanation":"The army initially ran the Kurukshetra camp for families arriving from West Punjab."},
+    {"stem":"बँटवारे के बाद पूर्वी पंजाब के किस नगर में शरणार्थियों के लिए तंबुओं का विशाल शिविर लगा था?","options":["कुरुक्षेत्र","नारनौल","रेवाड़ी","पलवल"],"explanation":"पश्चिमी पंजाब से आए परिवारों के लिए बने कुरुक्षेत्र शिविर को शुरू में सेना चलाती थी।"},
+    {"stem":"ਵੰਡ ਮਗਰੋਂ ਪੂਰਬੀ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਸ਼ਰਨਾਰਥੀਆਂ ਲਈ ਤੰਬੂਆਂ ਦਾ ਬਹੁਤ ਵੱਡਾ ਕੈਂਪ ਲੱਗਾ ਸੀ?","options":["ਕੁਰੂਕਸ਼ੇਤਰ","ਨਾਰਨੌਲ","ਰੇਵਾੜੀ","ਪਲਵਲ"],"explanation":"ਪੱਛਮੀ ਪੰਜਾਬ ਤੋਂ ਆਏ ਪਰਿਵਾਰਾਂ ਲਈ ਬਣੇ ਕੁਰੂਕਸ਼ੇਤਰ ਕੈਂਪ ਦਾ ਮੁੱਢਲਾ ਪ੍ਰਬੰਧ ਫ਼ੌਜ ਕੋਲ ਸੀ।"}),
+  // https://apnaorg.com/books/english/2025-June/book-7/7-Social%20and%20Political%20Study-Borders%20and%20Boundaries-Ritu%20Menon%20and%20Kamla%20Bhasin.pdf#page=147
+  G("PGK-001-GAP-641","partition","Hard",2,
+    {"stem":"Whom did the Mahila Ashram set up at Karnal in 1948 primarily serve?","options":["Demobilised soldiers","Landless farmers","Women and children without family support","Displaced college teachers"],"explanation":"The ashram provided shelter and helped women and children rebuild their lives after Partition."},
+    {"stem":"1948 में करनाल में बना महिला आश्रम मुख्य रूप से किसके लिए था?","options":["सेना से लौटे जवानों के लिए","भूमिहीन किसानों के लिए","बेसहारा महिलाओं और बच्चों के लिए","विस्थापित कॉलेज शिक्षकों के लिए"],"explanation":"आश्रम ने बँटवारे के बाद महिलाओं और बच्चों को आश्रय दिया और उन्हें फिर से बसने में मदद की।"},
+    {"stem":"1948 ਵਿੱਚ ਕਰਨਾਲ ਵਿਖੇ ਬਣਿਆ ਮਹਿਲਾ ਆਸ਼ਰਮ ਮੁੱਖ ਤੌਰ ’ਤੇ ਕਿਨ੍ਹਾਂ ਲਈ ਸੀ?","options":["ਫ਼ੌਜ ਤੋਂ ਪਰਤੇ ਜਵਾਨਾਂ ਲਈ","ਬੇਜ਼ਮੀਨੇ ਕਿਸਾਨਾਂ ਲਈ","ਬੇਸਹਾਰਾ ਔਰਤਾਂ ਤੇ ਬੱਚਿਆਂ ਲਈ","ਉੱਜੜ ਕੇ ਆਏ ਕਾਲਜ ਅਧਿਆਪਕਾਂ ਲਈ"],"explanation":"ਆਸ਼ਰਮ ਨੇ ਵੰਡ ਮਗਰੋਂ ਔਰਤਾਂ ਤੇ ਬੱਚਿਆਂ ਨੂੰ ਆਸਰਾ ਦਿੱਤਾ ਤੇ ਮੁੜ ਵੱਸਣ ਵਿੱਚ ਮਦਦ ਕੀਤੀ।"}),
+  // https://ecommitteesci.gov.in/division/punjab-and-haryana-high-court/
+  G("PGK-001-GAP-642","partition","Easy",2,
+    {"stem":"Where did the East Punjab High Court first sit after Partition?","options":["Patiala","Amritsar","Shimla","Jalandhar"],"explanation":"With Lahore in Pakistan, the new court began work in Shimla in August 1947."},
+    {"stem":"बँटवारे के बाद पूर्वी पंजाब हाई कोर्ट ने सबसे पहले कहाँ काम शुरू किया?","options":["पटियाला","अमृतसर","शिमला","जालंधर"],"explanation":"लाहौर पाकिस्तान में चला गया। नए हाई कोर्ट ने अगस्त 1947 में शिमला में काम शुरू किया।"},
+    {"stem":"ਵੰਡ ਮਗਰੋਂ ਪੂਰਬੀ ਪੰਜਾਬ ਹਾਈ ਕੋਰਟ ਨੇ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਕਿੱਥੇ ਕੰਮ ਸ਼ੁਰੂ ਕੀਤਾ?","options":["ਪਟਿਆਲਾ","ਅੰਮ੍ਰਿਤਸਰ","ਸ਼ਿਮਲਾ","ਜਲੰਧਰ"],"explanation":"ਲਾਹੌਰ ਪਾਕਿਸਤਾਨ ਵਿੱਚ ਚਲਾ ਗਿਆ। ਨਵੀਂ ਹਾਈ ਕੋਰਟ ਨੇ ਅਗਸਤ 1947 ਵਿੱਚ ਸ਼ਿਮਲੇ ਤੋਂ ਕੰਮ ਸ਼ੁਰੂ ਕੀਤਾ।"}),
+  // https://ecommitteesci.gov.in/division/punjab-and-haryana-high-court/
+  G("PGK-001-GAP-643","partition","Hard",3,
+    {"stem":"Besides East Punjab, which territory came under the new High Court at Shimla in 1947?","options":["Jaipur","Ajmer","Gwalior","Delhi"],"explanation":"The court took over the Lahore High Court’s jurisdiction over East Punjab and Delhi."},
+    {"stem":"1947 में पूर्वी पंजाब के अलावा कौन सा क्षेत्र शिमला के नए हाई कोर्ट के अधिकार में आया?","options":["जयपुर","अजमेर","ग्वालियर","दिल्ली"],"explanation":"पहले पूर्वी पंजाब और दिल्ली के मामले लाहौर हाई कोर्ट के अधिकार में थे। अब ये शिमला आ गए।"},
+    {"stem":"1947 ਵਿੱਚ ਪੂਰਬੀ ਪੰਜਾਬ ਤੋਂ ਇਲਾਵਾ ਕਿਹੜਾ ਇਲਾਕਾ ਸ਼ਿਮਲੇ ਦੀ ਨਵੀਂ ਹਾਈ ਕੋਰਟ ਦੇ ਅਧਿਕਾਰ ਹੇਠ ਆਇਆ?","options":["ਜੈਪੁਰ","ਅਜਮੇਰ","ਗਵਾਲੀਅਰ","ਦਿੱਲੀ"],"explanation":"ਪਹਿਲਾਂ ਪੂਰਬੀ ਪੰਜਾਬ ਤੇ ਦਿੱਲੀ ਦੇ ਕੇਸ ਲਾਹੌਰ ਹਾਈ ਕੋਰਟ ਦੇ ਅਧਿਕਾਰ ਹੇਠ ਸਨ। ਹੁਣ ਇਹ ਸ਼ਿਮਲੇ ਆ ਗਏ।"}),
+  // https://www.partitionmuseum.org/visit-the-museum-5
+  G("PGK-001-GAP-644","partition","Easy",0,
+    {"stem":"Which historic building houses the Partition Museum in Amritsar?","options":["Town Hall","Gobindgarh Fort","Ram Bagh Palace","Khalsa College"],"explanation":"The museum in the old Town Hall preserves memories of families separated by Partition."},
+    {"stem":"अमृतसर का विभाजन संग्रहालय किस ऐतिहासिक इमारत में है?","options":["टाउन हॉल","गोबिंदगढ़ किला","राम बाग महल","खालसा कॉलेज"],"explanation":"पुराने टाउन हॉल में बना यह संग्रहालय बँटवारे में बिछड़े परिवारों की यादें सँजोता है।"},
+    {"stem":"ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਵੰਡ ਦਾ ਅਜਾਇਬ ਘਰ ਕਿਹੜੀ ਇਤਿਹਾਸਕ ਇਮਾਰਤ ਵਿੱਚ ਹੈ?","options":["ਟਾਊਨ ਹਾਲ","ਗੋਬਿੰਦਗੜ੍ਹ ਕਿਲ੍ਹਾ","ਰਾਮ ਬਾਗ਼ ਮਹਿਲ","ਖ਼ਾਲਸਾ ਕਾਲਜ"],"explanation":"ਪੁਰਾਣੇ ਟਾਊਨ ਹਾਲ ਦੇ ਇਸ ਅਜਾਇਬ ਘਰ ਵਿੱਚ ਵੰਡ ਵੇਲੇ ਵਿਛੜੇ ਪਰਿਵਾਰਾਂ ਦੀਆਂ ਯਾਦਾਂ ਸਾਂਭੀਆਂ ਗਈਆਂ ਹਨ।"}),
+  // https://www.tribuneindia.com/news/premium/future-now-with-people-said-patel-at-the-inauguration-of-pepsu/
+  G("PGK-001-GAP-645","pepsu","Easy",1,
+    {"stem":"Who inaugurated PEPSU in July 1948?","options":["C. Rajagopalachari","Vallabhbhai Patel","Rajendra Prasad","Jawaharlal Nehru"],"explanation":"Patel addressed the inaugural gathering in Patiala on 15 July."},
+    {"stem":"जुलाई 1948 में पेप्सू का उद्घाटन किसने किया?","options":["सी. राजगोपालाचारी","वल्लभभाई पटेल","राजेंद्र प्रसाद","जवाहरलाल नेहरू"],"explanation":"पटेल ने 15 जुलाई को पटियाला में उद्घाटन समारोह को संबोधित किया।"},
+    {"stem":"ਜੁਲਾਈ 1948 ਵਿੱਚ ਪੈਪਸੂ ਦਾ ਉਦਘਾਟਨ ਕਿਸ ਨੇ ਕੀਤਾ?","options":["ਸੀ. ਰਾਜਗੋਪਾਲਾਚਾਰੀ","ਵੱਲਭਭਾਈ ਪਟੇਲ","ਰਾਜਿੰਦਰ ਪ੍ਰਸਾਦ","ਜਵਾਹਰਲਾਲ ਨਹਿਰੂ"],"explanation":"ਪਟੇਲ ਨੇ 15 ਜੁਲਾਈ ਨੂੰ ਪਟਿਆਲੇ ਵਿੱਚ ਉਦਘਾਟਨ ਸਮਾਗਮ ਦੌਰਾਨ ਭਾਸ਼ਣ ਦਿੱਤਾ।"}),
+  // https://en.wikisource.org/wiki/White_Paper_on_Indian_States_%281950%29/Part_8/Constitutional_Relationship_with_the_Centre
+  G("PGK-001-GAP-646","pepsu","Medium",0,
+    {"stem":"Who signed the Instrument of Accession on behalf of PEPSU as its Rajpramukh?","options":["Yadavindra Singh","Pratap Singh","Jagatjit Singh","Harinder Singh"],"explanation":"Yadavindra Singh signed for the union of states in his capacity as Rajpramukh."},
+    {"stem":"पेप्सू के राजप्रमुख के रूप में भारत में शामिल होने के दस्तावेज़ पर किसने हस्ताक्षर किए?","options":["यादविंद्र सिंह","प्रताप सिंह","जगतजीत सिंह","हरिंदर सिंह"],"explanation":"पटियाला के महाराजा यादविंद्र सिंह ने पूरे रियासती संघ की ओर से हस्ताक्षर किए।"},
+    {"stem":"ਪੈਪਸੂ ਦੇ ਰਾਜਪ੍ਰਮੁੱਖ ਵਜੋਂ ਭਾਰਤ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਣ ਦੇ ਦਸਤਾਵੇਜ਼ ’ਤੇ ਕਿਸ ਨੇ ਦਸਤਖ਼ਤ ਕੀਤੇ?","options":["ਯਾਦਵਿੰਦਰ ਸਿੰਘ","ਪ੍ਰਤਾਪ ਸਿੰਘ","ਜਗਤਜੀਤ ਸਿੰਘ","ਹਰਿੰਦਰ ਸਿੰਘ"],"explanation":"ਪਟਿਆਲੇ ਦੇ ਮਹਾਰਾਜਾ ਯਾਦਵਿੰਦਰ ਸਿੰਘ ਨੇ ਸਾਰੀਆਂ ਰਿਆਸਤਾਂ ਦੇ ਸੰਘ ਵੱਲੋਂ ਦਸਤਖ਼ਤ ਕੀਤੇ।"}),
+  // https://en.wikisource.org/wiki/White_Paper_on_Indian_States_%281950%29/Part_8/Constitutional_Relationship_with_the_Centre
+  G("PGK-001-GAP-647","pepsu","Medium",0,
+    {"stem":"In which month of 1948 did the rulers sign the covenant to form PEPSU?","options":["May","September","March","July"],"explanation":"The rulers agreed to unite in May. The formal inauguration followed in July."},
+    {"stem":"1948 के किस महीने में रियासतों के शासकों ने पेप्सू बनाने का समझौता किया?","options":["मई","सितंबर","मार्च","जुलाई"],"explanation":"रियासतों के एकीकरण का समझौता मई में हुआ। औपचारिक उद्घाटन जुलाई में हुआ।"},
+    {"stem":"1948 ਦੇ ਕਿਹੜੇ ਮਹੀਨੇ ਵਿੱਚ ਰਿਆਸਤਾਂ ਦੇ ਹਾਕਮਾਂ ਨੇ ਪੈਪਸੂ ਬਣਾਉਣ ਦਾ ਸਮਝੌਤਾ ਕੀਤਾ?","options":["ਮਈ","ਸਤੰਬਰ","ਮਾਰਚ","ਜੁਲਾਈ"],"explanation":"ਰਿਆਸਤਾਂ ਨੂੰ ਇਕੱਠਾ ਕਰਨ ਦਾ ਸਮਝੌਤਾ ਮਈ ਵਿੱਚ ਹੋਇਆ। ਰਸਮੀ ਉਦਘਾਟਨ ਜੁਲਾਈ ਵਿੱਚ ਹੋਇਆ।"}),
+  // https://en.wikisource.org/wiki/Page:White_Paper_on_Indian_States_(1950).pdf/63
+  G("PGK-001-GAP-648","pepsu","Hard",1,
+    {"stem":"Under the PEPSU covenant, how long was the first Rajpramukh to hold office?","options":["For three years","For life","For five years","For six years"],"explanation":"The covenant gave the ruler of Patiala a lifetime term as the first Rajpramukh."},
+    {"stem":"पेप्सू के समझौते के अनुसार पहले राजप्रमुख का कार्यकाल कितना था?","options":["तीन वर्ष","जीवन भर","पाँच वर्ष","छह वर्ष"],"explanation":"समझौते में पटियाला के शासक को जीवन भर पहला राजप्रमुख बनाए रखने का प्रावधान था।"},
+    {"stem":"ਪੈਪਸੂ ਦੇ ਸਮਝੌਤੇ ਅਨੁਸਾਰ ਪਹਿਲੇ ਰਾਜਪ੍ਰਮੁੱਖ ਦਾ ਕਾਰਜਕਾਲ ਕਿੰਨਾ ਸੀ?","options":["ਤਿੰਨ ਸਾਲ","ਉਮਰ ਭਰ","ਪੰਜ ਸਾਲ","ਛੇ ਸਾਲ"],"explanation":"ਸਮਝੌਤੇ ਵਿੱਚ ਪਟਿਆਲੇ ਦੇ ਹਾਕਮ ਨੂੰ ਉਮਰ ਭਰ ਲਈ ਪਹਿਲਾ ਰਾਜਪ੍ਰਮੁੱਖ ਬਣਾਉਣ ਦੀ ਮੱਦ ਸੀ।"}),
+  // https://en.wikisource.org/wiki/Page:White_Paper_on_Indian_States_(1950).pdf/63
+  G("PGK-001-GAP-649","pepsu","Hard",1,
+    {"stem":"Which two states took turns occupying one seat on the PEPSU Council of Rulers?","options":["Nabha and Jind","Nalagarh and Kalsia","Patiala and Kapurthala","Faridkot and Malerkotla"],"explanation":"Nalagarh and Kalsia shared a single seat by rotation."},
+    {"stem":"पेप्सू की शासक परिषद में किन दो रियासतों को बारी-बारी से एक ही सीट मिलती थी?","options":["नाभा और जींद","नालागढ़ और कलसिया","पटियाला और कपूरथला","फरीदकोट और मलेरकोटला"],"explanation":"नालागढ़ और कलसिया के लिए एक साझा सीट थी। दोनों की बारी बदलती रहती थी।"},
+    {"stem":"ਪੈਪਸੂ ਦੀ ਹਾਕਮਾਂ ਦੀ ਕੌਂਸਲ ਵਿੱਚ ਕਿਹੜੀਆਂ ਦੋ ਰਿਆਸਤਾਂ ਨੂੰ ਵਾਰੀ ਸਿਰ ਇੱਕੋ ਸੀਟ ਮਿਲਦੀ ਸੀ?","options":["ਨਾਭਾ ਤੇ ਜੀਂਦ","ਨਾਲਾਗੜ੍ਹ ਤੇ ਕਲਸੀਆ","ਪਟਿਆਲਾ ਤੇ ਕਪੂਰਥਲਾ","ਫ਼ਰੀਦਕੋਟ ਤੇ ਮਾਲੇਰਕੋਟਲਾ"],"explanation":"ਨਾਲਾਗੜ੍ਹ ਤੇ ਕਲਸੀਆ ਲਈ ਇੱਕ ਸਾਂਝੀ ਸੀਟ ਸੀ। ਦੋਵੇਂ ਰਿਆਸਤਾਂ ਵਾਰੀ ਸਿਰ ਆਪਣਾ ਨੁਮਾਇੰਦਾ ਭੇਜਦੀਆਂ ਸਨ।"}),
+  // https://en.wikisource.org/wiki/Page:White_Paper_on_Indian_States_(1950).pdf/63
+  G("PGK-001-GAP-650","pepsu","Hard",0,
+    {"stem":"Which state’s ruler had no vote in the election of the Up-Rajpramukh of PEPSU?","options":["Patiala","Nabha","Jind","Faridkot"],"explanation":"The ruler of Patiala held the senior office. The covenant excluded him from this vote."},
+    {"stem":"पेप्सू के उपराजप्रमुख के चुनाव में किस रियासत के शासक को वोट देने का अधिकार नहीं था?","options":["पटियाला","नाभा","जींद","फरीदकोट"],"explanation":"पटियाला के शासक स्वयं राजप्रमुख थे। समझौते के अनुसार वे उपराजप्रमुख के चुनाव में वोट नहीं देते थे।"},
+    {"stem":"ਪੈਪਸੂ ਦੇ ਉਪ ਰਾਜਪ੍ਰਮੁੱਖ ਦੀ ਚੋਣ ਵਿੱਚ ਕਿਹੜੀ ਰਿਆਸਤ ਦੇ ਹਾਕਮ ਨੂੰ ਵੋਟ ਪਾਉਣ ਦਾ ਹੱਕ ਨਹੀਂ ਸੀ?","options":["ਪਟਿਆਲਾ","ਨਾਭਾ","ਜੀਂਦ","ਫ਼ਰੀਦਕੋਟ"],"explanation":"ਪਟਿਆਲੇ ਦੇ ਹਾਕਮ ਆਪ ਰਾਜਪ੍ਰਮੁੱਖ ਸਨ। ਸਮਝੌਤੇ ਅਨੁਸਾਰ ਉਹ ਉਪ ਰਾਜਪ੍ਰਮੁੱਖ ਦੀ ਚੋਣ ਵਿੱਚ ਵੋਟ ਨਹੀਂ ਪਾਉਂਦੇ ਸਨ।"}),
+  // https://www.chandigarh.gov.in/sites/default/files/documents/r2i_adm.pdf#page=2
+  G("PGK-001-GAP-651","chandigarh","Medium",2,
+    {"stem":"Who prepared the original fan-shaped plan for Chandigarh?","options":["Maxwell Fry and Jane Drew","Edwin Lutyens and Herbert Baker","Albert Mayer and Matthew Nowicki","Le Corbusier and Pierre Jeanneret"],"explanation":"Mayer and Nowicki planned neighbourhoods along curved roads before the project changed hands."},
+    {"stem":"चंडीगढ़ की पंखे के आकार की पहली योजना किसने बनाई?","options":["मैक्सवेल फ्राई और जेन ड्रू","एडविन लुटियंस और हर्बर्ट बेकर","अल्बर्ट मेयर और मैथ्यू नोविकी","ले कोर्बुज़िए और पियरे जेनेरे"],"explanation":"मेयर और नोविकी की योजना में घुमावदार सड़कों के किनारे आवासीय इकाइयाँ थीं।"},
+    {"stem":"ਚੰਡੀਗੜ੍ਹ ਦਾ ਪੱਖੀ ਦੇ ਆਕਾਰ ਵਾਲਾ ਪਹਿਲਾ ਨਕਸ਼ਾ ਕਿਸ ਨੇ ਬਣਾਇਆ?","options":["ਮੈਕਸਵੈੱਲ ਫਰਾਈ ਤੇ ਜੇਨ ਡਰੂ","ਐਡਵਿਨ ਲੁਟੀਅਨਜ਼ ਤੇ ਹਰਬਰਟ ਬੇਕਰ","ਅਲਬਰਟ ਮੇਅਰ ਤੇ ਮੈਥਿਊ ਨੋਵਿਕੀ","ਲੈ ਕੋਰਬੂਜ਼ੀਏ ਤੇ ਪੀਅਰ ਜੈਨਰੇ"],"explanation":"ਮੇਅਰ ਤੇ ਨੋਵਿਕੀ ਦੇ ਨਕਸ਼ੇ ਵਿੱਚ ਘੁੰਮਦੀਆਂ ਸੜਕਾਂ ਕੰਢੇ ਰਿਹਾਇਸ਼ੀ ਇਲਾਕੇ ਸਨ।"}),
+  // https://www.chandigarh.gov.in/sites/default/files/documents/r2i_adm.pdf#page=2
+  G("PGK-001-GAP-652","chandigarh","Easy",1,
+    {"stem":"Who led the team that took over Chandigarh’s planning in 1951?","options":["Pierre Jeanneret","Le Corbusier","Albert Mayer","Maxwell Fry"],"explanation":"Le Corbusier developed the master plan and designed the Capitol Complex."},
+    {"stem":"1951 में चंडीगढ़ की योजना सँभालने वाली टीम का नेतृत्व किसने किया?","options":["पियरे जेनेरे","ले कोर्बुज़िए","अल्बर्ट मेयर","मैक्सवेल फ्राई"],"explanation":"ले कोर्बुज़िए ने शहर का मास्टर प्लान तैयार किया और कैपिटल कॉम्प्लेक्स का डिज़ाइन बनाया।"},
+    {"stem":"1951 ਵਿੱਚ ਚੰਡੀਗੜ੍ਹ ਦੀ ਯੋਜਨਾ ਦਾ ਕੰਮ ਸੰਭਾਲਣ ਵਾਲੀ ਟੀਮ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?","options":["ਪੀਅਰ ਜੈਨਰੇ","ਲੈ ਕੋਰਬੂਜ਼ੀਏ","ਅਲਬਰਟ ਮੇਅਰ","ਮੈਕਸਵੈੱਲ ਫਰਾਈ"],"explanation":"ਲੈ ਕੋਰਬੂਜ਼ੀਏ ਨੇ ਸ਼ਹਿਰ ਦਾ ਮਾਸਟਰ ਪਲਾਨ ਤਿਆਰ ਕੀਤਾ ਤੇ ਕੈਪੀਟਲ ਕੰਪਲੈਕਸ ਦਾ ਨਕਸ਼ਾ ਬਣਾਇਆ।"}),
+  // https://www.chandigarh.gov.in/sites/default/files/documents/r2i_adm.pdf#page=2
+  G("PGK-001-GAP-653","chandigarh","Hard",3,
+    {"stem":"Which architect succeeded Pierre Jeanneret as the first Indian chief architect of the Chandigarh project?","options":["Laurie Baker","B. V. Doshi","Charles Correa","M. N. Sharma"],"explanation":"Sharma took charge when Jeanneret returned to Switzerland in 1965."},
+    {"stem":"पियरे जेनेरे के बाद चंडीगढ़ परियोजना के पहले भारतीय मुख्य वास्तुकार कौन बने?","options":["लॉरी बेकर","बी. वी. दोशी","चार्ल्स कोरिया","एम. एन. शर्मा"],"explanation":"1965 में जेनेरे के स्विट्ज़रलैंड लौटने पर शर्मा ने कार्यभार सँभाला।"},
+    {"stem":"ਪੀਅਰ ਜੈਨਰੇ ਤੋਂ ਬਾਅਦ ਚੰਡੀਗੜ੍ਹ ਪ੍ਰਾਜੈਕਟ ਦੇ ਪਹਿਲੇ ਭਾਰਤੀ ਮੁੱਖ ਆਰਕੀਟੈਕਟ ਕੌਣ ਬਣੇ?","options":["ਲੌਰੀ ਬੇਕਰ","ਬੀ. ਵੀ. ਦੋਸ਼ੀ","ਚਾਰਲਸ ਕੋਰੀਆ","ਐੱਮ. ਐੱਨ. ਸ਼ਰਮਾ"],"explanation":"1965 ਵਿੱਚ ਜੈਨਰੇ ਦੇ ਸਵਿਟਜ਼ਰਲੈਂਡ ਪਰਤਣ ਮਗਰੋਂ ਸ਼ਰਮਾ ਨੇ ਕੰਮ ਸੰਭਾਲਿਆ।"}),
+  // https://highcourtchd.gov.in/index.php/1_mcchc/lts_judgments/hclscc/?mod=history
+  G("PGK-001-GAP-654","chandigarh","Medium",1,
+    {"stem":"When did the Punjab High Court start work in its Chandigarh building?","options":["1956","1955","1950","1953"],"explanation":"The court began sitting in Chandigarh on 17 January 1955, before the PEPSU merger."},
+    {"stem":"पंजाब हाई कोर्ट ने चंडीगढ़ की अपनी इमारत में किस वर्ष काम शुरू किया?","options":["1956","1955","1950","1953"],"explanation":"पेप्सू के विलय से पहले ही 17 जनवरी 1955 को हाई कोर्ट ने चंडीगढ़ में काम शुरू कर दिया था।"},
+    {"stem":"ਪੰਜਾਬ ਹਾਈ ਕੋਰਟ ਨੇ ਚੰਡੀਗੜ੍ਹ ਦੀ ਆਪਣੀ ਇਮਾਰਤ ਵਿੱਚ ਕਿਹੜੇ ਸਾਲ ਕੰਮ ਸ਼ੁਰੂ ਕੀਤਾ?","options":["1956","1955","1950","1953"],"explanation":"ਪੈਪਸੂ ਦੇ ਰਲੇਵੇਂ ਤੋਂ ਪਹਿਲਾਂ ਹੀ 17 ਜਨਵਰੀ 1955 ਨੂੰ ਹਾਈ ਕੋਰਟ ਨੇ ਚੰਡੀਗੜ੍ਹ ਵਿੱਚ ਕੰਮ ਸ਼ੁਰੂ ਕਰ ਦਿੱਤਾ ਸੀ।"}),
+  // https://www.chandigarh.gov.in/sites/default/files/documents/r2i_adm.pdf#page=2
+  G("PGK-001-GAP-655","chandigarh","Medium",1,
+    {"stem":"Which feature of the Chandigarh site helped rainwater drain naturally?","options":["The width of the roads","The slope of the land","The depth of the soil","The shape of the sectors"],"explanation":"The natural gradient was one reason for selecting the site in 1948."},
+    {"stem":"चंडीगढ़ के लिए चुनी गई जगह की किस विशेषता से बारिश का पानी आसानी से निकल सकता था?","options":["सड़कों की चौड़ाई","ज़मीन की ढलान","मिट्टी की गहराई","सेक्टरों का आकार"],"explanation":"1948 में जगह चुनते समय पानी की निकासी के लिए ज़मीन की प्राकृतिक ढलान भी देखी गई थी।"},
+    {"stem":"ਚੰਡੀਗੜ੍ਹ ਲਈ ਚੁਣੀ ਥਾਂ ਦੀ ਕਿਹੜੀ ਖ਼ਾਸੀਅਤ ਮੀਂਹ ਦੇ ਪਾਣੀ ਦੇ ਕੁਦਰਤੀ ਨਿਕਾਸ ਲਈ ਢੁਕਵੀਂ ਸੀ?","options":["ਸੜਕਾਂ ਦੀ ਚੌੜਾਈ","ਜ਼ਮੀਨ ਦੀ ਢਲਾਣ","ਮਿੱਟੀ ਦੀ ਡੂੰਘਾਈ","ਸੈਕਟਰਾਂ ਦੀ ਸ਼ਕਲ"],"explanation":"1948 ਵਿੱਚ ਥਾਂ ਚੁਣਨ ਵੇਲੇ ਪਾਣੀ ਦੇ ਨਿਕਾਸ ਲਈ ਜ਼ਮੀਨ ਦੀ ਕੁਦਰਤੀ ਢਲਾਣ ਵੀ ਦੇਖੀ ਗਈ ਸੀ।"}),
+  // https://www.egyankosh.ac.in/bitstream/123456789/21589/1/Unit-12.pdf#page=12
+  G("PGK-001-GAP-656","punjabiSuba","Easy",3,
+    {"stem":"What was the central demand of the Punjabi Suba movement?","options":["A separate hill state","Restoration of PEPSU","A single administration for all Union Territories","A Punjabi-speaking state"],"explanation":"The movement sought to bring Punjabi-speaking areas together in one state."},
+    {"stem":"पंजाबी सूबा आंदोलन की मुख्य माँग क्या थी?","options":["अलग पहाड़ी राज्य","पेप्सू की बहाली","सभी केंद्रशासित प्रदेशों का साझा प्रशासन","पंजाबी भाषी राज्य"],"explanation":"आंदोलन का उद्देश्य पंजाबी बोलने वाले क्षेत्रों को एक राज्य में लाना था।"},
+    {"stem":"ਪੰਜਾਬੀ ਸੂਬਾ ਲਹਿਰ ਦੀ ਮੁੱਖ ਮੰਗ ਕੀ ਸੀ?","options":["ਵੱਖਰਾ ਪਹਾੜੀ ਸੂਬਾ","ਪੈਪਸੂ ਦੀ ਬਹਾਲੀ","ਸਾਰੇ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ਾਂ ਦਾ ਸਾਂਝਾ ਪ੍ਰਬੰਧ","ਪੰਜਾਬੀ ਬੋਲਦੇ ਇਲਾਕਿਆਂ ਦਾ ਸੂਬਾ"],"explanation":"ਲਹਿਰ ਦਾ ਮਕਸਦ ਪੰਜਾਬੀ ਬੋਲਦੇ ਇਲਾਕਿਆਂ ਨੂੰ ਇੱਕ ਸੂਬੇ ਵਿੱਚ ਇਕੱਠਾ ਕਰਨਾ ਸੀ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/21589/1/Unit-12.pdf#page=11
+  G("PGK-001-GAP-657","punjabiSuba","Medium",0,
+    {"stem":"Which party submitted a memorandum to the States Reorganisation Commission demanding a Punjabi Suba?","options":["Shiromani Akali Dal","Praja Socialist Party","Unionist Party","Bharatiya Jana Sangh"],"explanation":"The Akali Dal asked the commission to draw the proposed state’s boundaries."},
+    {"stem":"राज्य पुनर्गठन आयोग को पंजाबी सूबे की माँग का ज्ञापन किस दल ने दिया?","options":["शिरोमणि अकाली दल","प्रजा सोशलिस्ट पार्टी","यूनियनिस्ट पार्टी","भारतीय जनसंघ"],"explanation":"अकाली दल ने आयोग से प्रस्तावित पंजाबी सूबे की सीमा तय करने की माँग की।"},
+    {"stem":"ਰਾਜ ਪੁਨਰਗਠਨ ਕਮਿਸ਼ਨ ਨੂੰ ਪੰਜਾਬੀ ਸੂਬੇ ਦੀ ਮੰਗ ਲਈ ਮੰਗ ਪੱਤਰ ਕਿਸ ਪਾਰਟੀ ਨੇ ਦਿੱਤਾ?","options":["ਸ਼੍ਰੋਮਣੀ ਅਕਾਲੀ ਦਲ","ਪ੍ਰਜਾ ਸੋਸ਼ਲਿਸਟ ਪਾਰਟੀ","ਯੂਨੀਅਨਿਸਟ ਪਾਰਟੀ","ਭਾਰਤੀ ਜਨਸੰਘ"],"explanation":"ਅਕਾਲੀ ਦਲ ਨੇ ਕਮਿਸ਼ਨ ਨੂੰ ਤਜਵੀਜ਼ ਕੀਤੇ ਪੰਜਾਬੀ ਸੂਬੇ ਦੀ ਹੱਦਬੰਦੀ ਕਰਨ ਲਈ ਕਿਹਾ।"}),
+  // https://egyankosh.ac.in/bitstream/123456789/21589/1/Unit-12.pdf#page=11
+  G("PGK-001-GAP-658","punjabiSuba","Medium",0,
+    {"stem":"Which two language regions did the Regional Formula of 1956 propose for Punjab?","options":["Punjabi and Hindi","Hindi and Urdu","Punjabi and Urdu","Punjabi and Dogri"],"explanation":"The formula envisaged two linguistic regions within a single state."},
+    {"stem":"1956 के क्षेत्रीय फ़ॉर्मूले में पंजाब के लिए किन दो भाषाई क्षेत्रों का प्रस्ताव था?","options":["पंजाबी और हिंदी","हिंदी और उर्दू","पंजाबी और उर्दू","पंजाबी और डोगरी"],"explanation":"एक ही राज्य में पंजाबी और हिंदी बोलने वाले क्षेत्रों को अलग-अलग पहचान देने का प्रस्ताव था।"},
+    {"stem":"1956 ਦੇ ਖੇਤਰੀ ਫ਼ਾਰਮੂਲੇ ਵਿੱਚ ਪੰਜਾਬ ਲਈ ਕਿਹੜੇ ਦੋ ਭਾਸ਼ਾਈ ਖੇਤਰਾਂ ਦੀ ਤਜਵੀਜ਼ ਸੀ?","options":["ਪੰਜਾਬੀ ਤੇ ਹਿੰਦੀ","ਹਿੰਦੀ ਤੇ ਉਰਦੂ","ਪੰਜਾਬੀ ਤੇ ਉਰਦੂ","ਪੰਜਾਬੀ ਤੇ ਡੋਗਰੀ"],"explanation":"ਇੱਕੋ ਸੂਬੇ ਵਿੱਚ ਪੰਜਾਬੀ ਤੇ ਹਿੰਦੀ ਬੋਲਦੇ ਇਲਾਕਿਆਂ ਨੂੰ ਵੱਖਰੀ ਪਛਾਣ ਦੇਣ ਦੀ ਤਜਵੀਜ਼ ਸੀ।"}),
+  // https://www.tribuneindia.com/news/archive/arts/prominent-people-322294
+  G("PGK-001-GAP-659","punjabiSuba","Medium",1,
+    {"stem":"Who began a fast for Punjabi Suba on 18 December 1960?","options":["Hukam Singh","Sant Fateh Singh","Giani Kartar Singh","Master Tara Singh"],"explanation":"Sant Fateh Singh ended this fast on 9 January 1961."},
+    {"stem":"18 दिसंबर 1960 को पंजाबी सूबे के लिए किसने अनशन शुरू किया?","options":["हुकम सिंह","संत फतेह सिंह","ज्ञानी करतार सिंह","मास्टर तारा सिंह"],"explanation":"संत फतेह सिंह का यह अनशन 9 जनवरी 1961 को समाप्त हुआ।"},
+    {"stem":"18 ਦਸੰਬਰ 1960 ਨੂੰ ਪੰਜਾਬੀ ਸੂਬੇ ਲਈ ਕਿਸ ਨੇ ਮਰਨ ਵਰਤ ਸ਼ੁਰੂ ਕੀਤਾ?","options":["ਹੁਕਮ ਸਿੰਘ","ਸੰਤ ਫ਼ਤਹਿ ਸਿੰਘ","ਗਿਆਨੀ ਕਰਤਾਰ ਸਿੰਘ","ਮਾਸਟਰ ਤਾਰਾ ਸਿੰਘ"],"explanation":"ਸੰਤ ਫ਼ਤਹਿ ਸਿੰਘ ਨੇ ਇਹ ਮਰਨ ਵਰਤ 9 ਜਨਵਰੀ 1961 ਨੂੰ ਖੋਲ੍ਹਿਆ।"}),
+  // https://www.tribuneindia.com/news/archive/arts/prominent-people-322294
+  G("PGK-001-GAP-660","punjabiSuba","Medium",2,
+    {"stem":"In July 1962, Sant Fateh Singh formed a separate Akali group after parting ways with whom?","options":["Darshan Singh Pheruman","Baldev Singh","Master Tara Singh","Hukam Singh"],"explanation":"The split produced rival groups led by Master Tara Singh and Sant Fateh Singh."},
+    {"stem":"जुलाई 1962 में संत फतेह सिंह ने किससे अलग होकर अपना अकाली गुट बनाया?","options":["दर्शन सिंह फेरूमान","बलदेव सिंह","मास्टर तारा सिंह","हुकम सिंह"],"explanation":"इस फूट से मास्टर तारा सिंह और संत फतेह सिंह के नेतृत्व में दो गुट बन गए।"},
+    {"stem":"ਜੁਲਾਈ 1962 ਵਿੱਚ ਸੰਤ ਫ਼ਤਹਿ ਸਿੰਘ ਨੇ ਕਿਸ ਤੋਂ ਵੱਖ ਹੋ ਕੇ ਆਪਣਾ ਅਕਾਲੀ ਧੜਾ ਬਣਾਇਆ?","options":["ਦਰਸ਼ਨ ਸਿੰਘ ਫੇਰੂਮਾਨ","ਬਲਦੇਵ ਸਿੰਘ","ਮਾਸਟਰ ਤਾਰਾ ਸਿੰਘ","ਹੁਕਮ ਸਿੰਘ"],"explanation":"ਇਸ ਫੁੱਟ ਨਾਲ ਮਾਸਟਰ ਤਾਰਾ ਸਿੰਘ ਤੇ ਸੰਤ ਫ਼ਤਹਿ ਸਿੰਘ ਦੀ ਅਗਵਾਈ ਹੇਠ ਦੋ ਧੜੇ ਬਣ ਗਏ।"}),
+  // https://www.egyankosh.ac.in/bitstream/123456789/21589/1/Unit-12.pdf#page=12
+  G("PGK-001-GAP-661","punjabiSuba","Medium",2,
+    {"stem":"Which Lok Sabha Speaker chaired the parliamentary committee on Punjabi Suba?","options":["Neelam Sanjiva Reddy","G. V. Mavalankar","Hukam Singh","M. A. Ayyangar"],"explanation":"Hukam Singh chaired the parliamentary inquiry into the demand for reorganisation."},
+    {"stem":"पंजाबी सूबे पर बनी संसदीय समिति की अध्यक्षता किस लोकसभा अध्यक्ष ने की?","options":["नीलम संजीव रेड्डी","जी. वी. मावलंकर","हुकम सिंह","एम. ए. अयंगार"],"explanation":"पुनर्गठन की माँग पर विचार करने वाली संसदीय समिति के अध्यक्ष हुकम सिंह थे।"},
+    {"stem":"ਪੰਜਾਬੀ ਸੂਬੇ ਬਾਰੇ ਬਣੀ ਸੰਸਦੀ ਕਮੇਟੀ ਦੀ ਪ੍ਰਧਾਨਗੀ ਲੋਕ ਸਭਾ ਦੇ ਕਿਹੜੇ ਸਪੀਕਰ ਨੇ ਕੀਤੀ?","options":["ਨੀਲਮ ਸੰਜੀਵ ਰੈੱਡੀ","ਜੀ. ਵੀ. ਮਾਵਲੰਕਰ","ਹੁਕਮ ਸਿੰਘ","ਐੱਮ. ਏ. ਅਯੰਗਾਰ"],"explanation":"ਪੁਨਰਗਠਨ ਦੀ ਮੰਗ ਉੱਤੇ ਵਿਚਾਰ ਕਰਨ ਵਾਲੀ ਸੰਸਦੀ ਕਮੇਟੀ ਦੇ ਮੁਖੀ ਹੁਕਮ ਸਿੰਘ ਸਨ।"}),
+  // https://www.gurmatveechar.com/books/English_Books/English_Thesis_Papers/The.Punjabi.Suba.movement.and.the.press.1947.to.1966.%28GurmatVeechar.com%29.pdf#page=178
+  G("PGK-001-GAP-662","punjabiSuba","Medium",3,
+    {"stem":"Who chaired the Punjab Boundary Commission in 1966?","options":["Cyril Radcliffe","Hukam Singh","Fazl Ali","J. C. Shah"],"explanation":"Shah headed the boundary commission. Hukam Singh had chaired the parliamentary committee."},
+    {"stem":"1966 में पंजाब सीमा आयोग के अध्यक्ष कौन थे?","options":["सिरिल रेडक्लिफ़","हुकम सिंह","फ़ज़ल अली","जे. सी. शाह"],"explanation":"सीमा आयोग की अध्यक्षता शाह ने की। हुकम सिंह संसदीय समिति के अध्यक्ष थे।"},
+    {"stem":"1966 ਵਿੱਚ ਪੰਜਾਬ ਹੱਦਬੰਦੀ ਕਮਿਸ਼ਨ ਦੇ ਮੁਖੀ ਕੌਣ ਸਨ?","options":["ਸਿਰਿਲ ਰੈਡਕਲਿਫ਼","ਹੁਕਮ ਸਿੰਘ","ਫ਼ਜ਼ਲ ਅਲੀ","ਜੇ. ਸੀ. ਸ਼ਾਹ"],"explanation":"ਹੱਦਬੰਦੀ ਕਮਿਸ਼ਨ ਦੇ ਮੁਖੀ ਸ਼ਾਹ ਸਨ। ਹੁਕਮ ਸਿੰਘ ਨੇ ਸੰਸਦੀ ਕਮੇਟੀ ਦੀ ਪ੍ਰਧਾਨਗੀ ਕੀਤੀ ਸੀ।"}),
+  // https://www.indiacode.nic.in/bitstream/123456789/1645/1/196631.pdf
+  G("PGK-001-GAP-663","reorganisation","Medium",1,
+    {"stem":"Which two tehsils of Sangrur formed Haryana’s Jind district in 1966?","options":["Sunam and Malerkotla","Jind and Narwana","Jind and Sunam","Narwana and Dhuri"],"explanation":"Section 3 grouped Jind and Narwana into a new district across the state boundary."},
+    {"stem":"1966 में संगरूर की किन दो तहसीलों से हरियाणा का जींद ज़िला बना?","options":["सुनाम और मलेरकोटला","जींद और नरवाना","जींद और सुनाम","नरवाना और धूरी"],"explanation":"धारा 3 के तहत जींद और नरवाना को मिलाकर हरियाणा में नया ज़िला बनाया गया।"},
+    {"stem":"1966 ਵਿੱਚ ਸੰਗਰੂਰ ਦੀਆਂ ਕਿਹੜੀਆਂ ਦੋ ਤਹਿਸੀਲਾਂ ਤੋਂ ਹਰਿਆਣੇ ਦਾ ਜੀਂਦ ਜ਼ਿਲ੍ਹਾ ਬਣਿਆ?","options":["ਸੁਨਾਮ ਤੇ ਮਾਲੇਰਕੋਟਲਾ","ਜੀਂਦ ਤੇ ਨਰਵਾਣਾ","ਜੀਂਦ ਤੇ ਸੁਨਾਮ","ਨਰਵਾਣਾ ਤੇ ਧੂਰੀ"],"explanation":"ਧਾਰਾ 3 ਅਧੀਨ ਜੀਂਦ ਤੇ ਨਰਵਾਣਾ ਨੂੰ ਮਿਲਾ ਕੇ ਹਰਿਆਣੇ ਵਿੱਚ ਨਵਾਂ ਜ਼ਿਲ੍ਹਾ ਬਣਾਇਆ ਗਿਆ।"}),
+  // https://www.indiacode.nic.in/bitstream/123456789/1645/1/196631.pdf
+  G("PGK-001-GAP-664","reorganisation","Hard",0,
+    {"stem":"Which tehsil supplied the territory for the Union Territory of Chandigarh in 1966?","options":["Kharar","Rajpura","Jagadhri","Naraingarh"],"explanation":"The specified villages lay in the Manimajra and Manauli circles of Kharar tehsil."},
+    {"stem":"1966 में किस तहसील के क्षेत्र से केंद्रशासित प्रदेश चंडीगढ़ बना?","options":["खरड़","राजपुरा","जगाधरी","नारायणगढ़"],"explanation":"चुने गए गाँव खरड़ तहसील के मनीमाजरा और मनौली के कानूनगो हलकों में थे।"},
+    {"stem":"1966 ਵਿੱਚ ਕਿਸ ਤਹਿਸੀਲ ਦੇ ਇਲਾਕੇ ਤੋਂ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਚੰਡੀਗੜ੍ਹ ਬਣਿਆ?","options":["ਖਰੜ","ਰਾਜਪੁਰਾ","ਜਗਾਧਰੀ","ਨਰਾਇਣਗੜ੍ਹ"],"explanation":"ਚੁਣੇ ਗਏ ਪਿੰਡ ਖਰੜ ਤਹਿਸੀਲ ਦੇ ਮਨੀਮਾਜਰਾ ਤੇ ਮਨੌਲੀ ਦੇ ਕਾਨੂੰਗੋ ਹਲਕਿਆਂ ਵਿੱਚ ਸਨ।"}),
+  // https://www.indiacode.nic.in/bitstream/123456789/1645/1/196631.pdf
+  G("PGK-001-GAP-665","reorganisation","Medium",2,
+    {"stem":"Which district was formed in Punjab in 1966 from the retained parts of Ambala district and Una tehsil?","options":["Patiala","Fatehgarh Sahib","Rupnagar","Sangrur"],"explanation":"Section 6 named the new district Rupar, now known as Rupnagar."},
+    {"stem":"1966 में अंबाला ज़िले और ऊना तहसील के पंजाब में बचे हिस्सों से कौन सा ज़िला बना?","options":["पटियाला","फतेहगढ़ साहिब","रूपनगर","संगरूर"],"explanation":"धारा 6 में नए ज़िले का नाम रोपड़ था। अब इसका नाम रूपनगर है।"},
+    {"stem":"1966 ਵਿੱਚ ਅੰਬਾਲਾ ਜ਼ਿਲ੍ਹੇ ਤੇ ਊਨਾ ਤਹਿਸੀਲ ਦੇ ਪੰਜਾਬ ਵਿੱਚ ਰਹਿ ਗਏ ਹਿੱਸਿਆਂ ਤੋਂ ਕਿਹੜਾ ਜ਼ਿਲ੍ਹਾ ਬਣਿਆ?","options":["ਪਟਿਆਲਾ","ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ","ਰੂਪਨਗਰ","ਸੰਗਰੂਰ"],"explanation":"ਧਾਰਾ 6 ਵਿੱਚ ਨਵੇਂ ਜ਼ਿਲ੍ਹੇ ਦਾ ਨਾਂ ਰੋਪੜ ਸੀ। ਹੁਣ ਇਸ ਦਾ ਨਾਂ ਰੂਪਨਗਰ ਹੈ।"}),
+  // https://www.indiacode.nic.in/bitstream/123456789/1645/1/196631.pdf
+  G("PGK-001-GAP-666","reorganisation","Hard",0,
+    {"stem":"Which tehsil was created from the part of Una that remained in Punjab in 1966?","options":["Anandpur Sahib","Dasuya","Balachaur","Garhshankar"],"explanation":"The retained villages of Una formed Anandpur Sahib tehsil in the new Rupar district."},
+    {"stem":"1966 में ऊना के पंजाब में बचे हिस्से से कौन सी तहसील बनी?","options":["आनंदपुर साहिब","दसूहा","बलाचौर","गढ़शंकर"],"explanation":"ऊना के इन गाँवों को मिलाकर नए रोपड़ ज़िले में आनंदपुर साहिब तहसील बनाई गई।"},
+    {"stem":"1966 ਵਿੱਚ ਊਨਾ ਦੇ ਪੰਜਾਬ ਵਿੱਚ ਰਹਿ ਗਏ ਹਿੱਸੇ ਤੋਂ ਕਿਹੜੀ ਤਹਿਸੀਲ ਬਣੀ?","options":["ਅਨੰਦਪੁਰ ਸਾਹਿਬ","ਦਸੂਹਾ","ਬਲਾਚੌਰ","ਗੜ੍ਹਸ਼ੰਕਰ"],"explanation":"ਊਨਾ ਦੇ ਇਨ੍ਹਾਂ ਪਿੰਡਾਂ ਨੂੰ ਮਿਲਾ ਕੇ ਨਵੇਂ ਰੋਪੜ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਅਨੰਦਪੁਰ ਸਾਹਿਬ ਤਹਿਸੀਲ ਬਣਾਈ ਗਈ।"}),
+  // https://www.indiacode.nic.in/bitstream/123456789/1645/1/196631.pdf
+  G("PGK-001-GAP-667","reorganisation","Medium",3,
+    {"stem":"Which district received Dalhousie and Bakloh when they were transferred to Himachal Pradesh in 1966?","options":["Mandi","Bilaspur","Kangra","Chamba"],"explanation":"Both places were included in Bhattiyat tehsil of Chamba district."},
+    {"stem":"1966 में हिमाचल प्रदेश को सौंपे गए डलहौज़ी और बकलोह किस ज़िले में शामिल हुए?","options":["मंडी","बिलासपुर","कांगड़ा","चंबा"],"explanation":"दोनों स्थान चंबा ज़िले की भटियात तहसील में शामिल हुए।"},
+    {"stem":"1966 ਵਿੱਚ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਨੂੰ ਦਿੱਤੇ ਗਏ ਡਲਹੌਜ਼ੀ ਤੇ ਬਕਲੋਹ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਏ?","options":["ਮੰਡੀ","ਬਿਲਾਸਪੁਰ","ਕਾਂਗੜਾ","ਚੰਬਾ"],"explanation":"ਦੋਵੇਂ ਥਾਵਾਂ ਚੰਬਾ ਜ਼ਿਲ੍ਹੇ ਦੀ ਭਟਿਆਤ ਤਹਿਸੀਲ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਈਆਂ।"}),
+  // https://www.indiacode.nic.in/bitstream/123456789/1645/1/196631.pdf
+  G("PGK-001-GAP-668","reorganisation","Medium",3,
+    {"stem":"Which Schedule of the Constitution was amended in 1966 to list Haryana and Chandigarh as separate territories?","options":["Fourth","Seventh","Eighth","First"],"explanation":"The First Schedule lists the states and Union Territories and describes their areas."},
+    {"stem":"1966 में हरियाणा और चंडीगढ़ को अलग-अलग दर्ज करने के लिए संविधान की किस अनुसूची में बदलाव किया गया?","options":["चौथी","सातवीं","आठवीं","पहली"],"explanation":"पहली अनुसूची में राज्यों और केंद्रशासित प्रदेशों के नाम और उनके क्षेत्र दिए गए हैं।"},
+    {"stem":"1966 ਵਿੱਚ ਹਰਿਆਣਾ ਤੇ ਚੰਡੀਗੜ੍ਹ ਵੱਖੋ-ਵੱਖ ਦਰਜ ਕਰਨ ਲਈ ਸੰਵਿਧਾਨ ਦੀ ਕਿਹੜੀ ਅਨੁਸੂਚੀ ਬਦਲੀ ਗਈ?","options":["ਚੌਥੀ","ਸੱਤਵੀਂ","ਅੱਠਵੀਂ","ਪਹਿਲੀ"],"explanation":"ਪਹਿਲੀ ਅਨੁਸੂਚੀ ਵਿੱਚ ਰਾਜਾਂ ਤੇ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ਾਂ ਦੇ ਨਾਂ ਤੇ ਉਨ੍ਹਾਂ ਦੇ ਇਲਾਕੇ ਦਰਜ ਹਨ।"}),
+  // https://www.indiacode.nic.in/bitstream/123456789/1645/1/196631.pdf
+  G("PGK-001-GAP-669","reorganisation","Medium",2,
+    {"stem":"In 1966 a Punjab MLA’s constituency was allotted to Haryana. What happened to the MLA’s seat?","options":["It fell vacant until a by-election","It became a seat in the Punjab Legislative Council","The MLA became a Haryana Assembly member","It remained in the Punjab Assembly"],"explanation":"Section 15 treated the sitting MLA as elected to the Haryana Assembly from that constituency."},
+    {"stem":"1966 में पंजाब के एक विधायक का हलका हरियाणा में चला गया। उसकी सदस्यता पर क्या असर पड़ा?","options":["उपचुनाव तक सीट खाली रही","वह पंजाब विधान परिषद में गया","वह हरियाणा विधानसभा का सदस्य बना","वह पंजाब विधानसभा में रहा"],"explanation":"धारा 15 के अनुसार उसे उसी हलके से हरियाणा विधानसभा का निर्वाचित सदस्य माना गया।"},
+    {"stem":"1966 ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਇੱਕ ਵਿਧਾਇਕ ਦਾ ਹਲਕਾ ਹਰਿਆਣੇ ਵਿੱਚ ਚਲਾ ਗਿਆ। ਉਸ ਦੀ ਮੈਂਬਰੀ ਦਾ ਕੀ ਬਣਿਆ?","options":["ਜ਼ਿਮਨੀ ਚੋਣ ਤੱਕ ਸੀਟ ਖਾਲੀ ਰਹੀ","ਉਹ ਪੰਜਾਬ ਵਿਧਾਨ ਪਰਿਸ਼ਦ ਵਿੱਚ ਚਲਾ ਗਿਆ","ਉਹ ਹਰਿਆਣਾ ਵਿਧਾਨ ਸਭਾ ਦਾ ਮੈਂਬਰ ਬਣ ਗਿਆ","ਉਹ ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ ਵਿੱਚ ਰਿਹਾ"],"explanation":"ਧਾਰਾ 15 ਅਨੁਸਾਰ ਉਸ ਨੂੰ ਉਸੇ ਹਲਕੇ ਤੋਂ ਹਰਿਆਣਾ ਵਿਧਾਨ ਸਭਾ ਦਾ ਚੁਣਿਆ ਹੋਇਆ ਮੈਂਬਰ ਮੰਨਿਆ ਗਿਆ।"}),
+  // https://www.indiacode.nic.in/bitstream/123456789/1645/1/196631.pdf
+  G("PGK-001-GAP-670","reorganisation","Hard",3,
+    {"stem":"Which arrangement did the 1966 Act make for the outgoing Punjab Assembly’s presiding officers?","options":["Speaker went to Haryana, Deputy Speaker stayed in Punjab","Both stayed in Punjab","Both went to Haryana","Speaker stayed in Punjab, Deputy Speaker went to Haryana"],"explanation":"Punjab had to elect a new Deputy Speaker and Haryana a new Speaker."},
+    {"stem":"1966 के अधिनियम में पुरानी पंजाब विधानसभा के अध्यक्ष और उपाध्यक्ष के लिए क्या व्यवस्था थी?","options":["अध्यक्ष हरियाणा गए, उपाध्यक्ष पंजाब में रहे","दोनों पंजाब में रहे","दोनों हरियाणा गए","अध्यक्ष पंजाब में रहे, उपाध्यक्ष हरियाणा गए"],"explanation":"पंजाब को नया उपाध्यक्ष और हरियाणा को नया अध्यक्ष चुनना था।"},
+    {"stem":"1966 ਦੇ ਕਾਨੂੰਨ ਅਨੁਸਾਰ ਪੁਰਾਣੀ ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ ਦੇ ਸਪੀਕਰ ਤੇ ਡਿਪਟੀ ਸਪੀਕਰ ਲਈ ਕੀ ਪ੍ਰਬੰਧ ਸੀ?","options":["ਸਪੀਕਰ ਹਰਿਆਣੇ ਗਏ, ਡਿਪਟੀ ਸਪੀਕਰ ਪੰਜਾਬ ਵਿੱਚ ਰਹੇ","ਦੋਵੇਂ ਪੰਜਾਬ ਵਿੱਚ ਰਹੇ","ਦੋਵੇਂ ਹਰਿਆਣੇ ਗਏ","ਸਪੀਕਰ ਪੰਜਾਬ ਵਿੱਚ ਰਹੇ, ਡਿਪਟੀ ਸਪੀਕਰ ਹਰਿਆਣੇ ਗਏ"],"explanation":"ਪੰਜਾਬ ਨੇ ਨਵਾਂ ਡਿਪਟੀ ਸਪੀਕਰ ਤੇ ਹਰਿਆਣੇ ਨੇ ਨਵਾਂ ਸਪੀਕਰ ਚੁਣਨਾ ਸੀ।"}),
+  // https://www.indiacode.nic.in/bitstream/123456789/1645/1/196631.pdf
+  G("PGK-001-GAP-671","reorganisation","Hard",2,
+    {"stem":"How many seats did the Punjab Legislative Council have immediately after reorganisation in 1966?","options":["54","42","40","36"],"explanation":"Section 20 fixed the strength of the upper house at forty."},
+    {"stem":"1966 के पुनर्गठन के तुरंत बाद पंजाब विधान परिषद में कितनी सीटें थीं?","options":["54","42","40","36"],"explanation":"धारा 20 ने राज्य के ऊपरी सदन की सदस्य संख्या चालीस तय की थी।"},
+    {"stem":"1966 ਦੇ ਪੁਨਰਗਠਨ ਤੋਂ ਤੁਰੰਤ ਬਾਅਦ ਪੰਜਾਬ ਵਿਧਾਨ ਪਰਿਸ਼ਦ ਦੀਆਂ ਕਿੰਨੀਆਂ ਸੀਟਾਂ ਸਨ?","options":["54","42","40","36"],"explanation":"ਧਾਰਾ 20 ਨੇ ਰਾਜ ਦੇ ਉਪਰਲੇ ਸਦਨ ਦੇ ਮੈਂਬਰਾਂ ਦੀ ਗਿਣਤੀ ਚਾਲੀ ਤੈਅ ਕੀਤੀ ਸੀ।"}),
+  // https://www.indiacode.nic.in/bitstream/123456789/1645/1/196631.pdf
+  G("PGK-001-GAP-672","reorganisation","Medium",3,
+    {"stem":"Whose procedural rules did the Haryana Assembly initially use after reorganisation?","options":["Lok Sabha’s","Punjab Legislative Council’s","Rajya Sabha’s","Punjab Assembly’s"],"explanation":"Section 19 allowed the Speaker to adapt the existing Punjab Assembly rules until Haryana framed its own."},
+    {"stem":"पुनर्गठन के बाद हरियाणा विधानसभा ने शुरू में किस सदन के कार्यवाही नियम अपनाए?","options":["लोकसभा","पंजाब विधान परिषद","राज्यसभा","पंजाब विधानसभा"],"explanation":"धारा 19 के अनुसार अपने नियम बनने तक अध्यक्ष पंजाब विधानसभा के नियमों में ज़रूरी बदलाव कर सकते थे।"},
+    {"stem":"ਪੁਨਰਗਠਨ ਮਗਰੋਂ ਹਰਿਆਣਾ ਵਿਧਾਨ ਸਭਾ ਨੇ ਸ਼ੁਰੂ ਵਿੱਚ ਕਿਹੜੇ ਸਦਨ ਦੀ ਕਾਰਵਾਈ ਦੇ ਨਿਯਮ ਅਪਣਾਏ?","options":["ਲੋਕ ਸਭਾ","ਪੰਜਾਬ ਵਿਧਾਨ ਪਰਿਸ਼ਦ","ਰਾਜ ਸਭਾ","ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ"],"explanation":"ਧਾਰਾ 19 ਅਨੁਸਾਰ ਆਪਣੇ ਨਿਯਮ ਬਣਨ ਤੱਕ ਸਪੀਕਰ ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ ਦੇ ਨਿਯਮਾਂ ਵਿੱਚ ਲੋੜੀਂਦੀ ਤਬਦੀਲੀ ਕਰ ਸਕਦੇ ਸਨ।"}),
+  // https://www.indiacode.nic.in/indiacode/handle/123456789/22096?view_type=browse
+  G("PGK-001-GAP-673","postIndependence","Easy",3,
+    {"stem":"In which year was the Punjab Official Language Act enacted after reorganisation?","options":["1969","1972","1966","1967"],"explanation":"Punjab enacted its official language law on 29 December 1967, the year after reorganisation."},
+    {"stem":"पुनर्गठन के बाद पंजाब राजभाषा अधिनियम किस वर्ष बना?","options":["1969","1972","1966","1967"],"explanation":"पुनर्गठन के अगले साल 29 दिसंबर 1967 को पंजाब का राजभाषा कानून बना।"},
+    {"stem":"ਪੁਨਰਗਠਨ ਤੋਂ ਬਾਅਦ ਪੰਜਾਬ ਰਾਜ ਭਾਸ਼ਾ ਐਕਟ ਕਿਹੜੇ ਸਾਲ ਬਣਿਆ?","options":["1969","1972","1966","1967"],"explanation":"ਪੁਨਰਗਠਨ ਤੋਂ ਅਗਲੇ ਸਾਲ 29 ਦਸੰਬਰ 1967 ਨੂੰ ਪੰਜਾਬ ਦਾ ਰਾਜ ਭਾਸ਼ਾ ਕਾਨੂੰਨ ਬਣਿਆ।"}),
+  // https://bbmb.gov.in/formation-of-bbmb.htm
+  G("PGK-001-GAP-674","postIndependence","Medium",2,
+    {"stem":"Which state partnered undivided Indian Punjab in developing the Bhakra and Beas projects?","options":["Gujarat","Uttar Pradesh","Rajasthan","Madhya Pradesh"],"explanation":"Punjab and Rajasthan jointly developed the projects for irrigation and power generation."},
+    {"stem":"भाखड़ा और ब्यास परियोजनाओं में पुनर्गठन से पहले के भारतीय पंजाब का साझेदार कौन सा राज्य था?","options":["गुजरात","उत्तर प्रदेश","राजस्थान","मध्य प्रदेश"],"explanation":"पंजाब और राजस्थान ने सिंचाई और बिजली उत्पादन के लिए मिलकर इन परियोजनाओं पर काम किया।"},
+    {"stem":"ਭਾਖੜਾ ਤੇ ਬਿਆਸ ਪ੍ਰਾਜੈਕਟਾਂ ਵਿੱਚ ਪੁਨਰਗਠਨ ਤੋਂ ਪਹਿਲਾਂ ਦੇ ਭਾਰਤੀ ਪੰਜਾਬ ਦਾ ਭਾਈਵਾਲ ਕਿਹੜਾ ਰਾਜ ਸੀ?","options":["ਗੁਜਰਾਤ","ਉੱਤਰ ਪ੍ਰਦੇਸ਼","ਰਾਜਸਥਾਨ","ਮੱਧ ਪ੍ਰਦੇਸ਼"],"explanation":"ਪੰਜਾਬ ਤੇ ਰਾਜਸਥਾਨ ਨੇ ਸਿੰਜਾਈ ਤੇ ਬਿਜਲੀ ਉਤਪਾਦਨ ਲਈ ਇਨ੍ਹਾਂ ਪ੍ਰਾਜੈਕਟਾਂ ਉੱਤੇ ਰਲ ਕੇ ਕੰਮ ਕੀਤਾ।"}),
+  // https://bbmb.gov.in/formation-of-bbmb.htm
+  G("PGK-001-GAP-675","postIndependence","Hard",0,
+    {"stem":"When did the Bhakra Management Board take over operation of the Bhakra–Nangal project?","options":["1967","1976","1966","1963"],"explanation":"The board took charge on 1 October 1967. The Beas works came later."},
+    {"stem":"भाखड़ा प्रबंध बोर्ड ने भाखड़ा–नंगल परियोजना का संचालन किस वर्ष सँभाला?","options":["1967","1976","1966","1963"],"explanation":"बोर्ड ने 1 अक्तूबर 1967 को काम सँभाला। ब्यास परियोजना बाद में मिली।"},
+    {"stem":"ਭਾਖੜਾ ਪ੍ਰਬੰਧ ਬੋਰਡ ਨੇ ਭਾਖੜਾ–ਨੰਗਲ ਪ੍ਰਾਜੈਕਟ ਚਲਾਉਣ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਕਿਹੜੇ ਸਾਲ ਸੰਭਾਲੀ?","options":["1967","1976","1966","1963"],"explanation":"ਬੋਰਡ ਨੇ 1 ਅਕਤੂਬਰ 1967 ਨੂੰ ਕੰਮ ਸੰਭਾਲਿਆ। ਬਿਆਸ ਪ੍ਰਾਜੈਕਟ ਬਾਅਦ ਵਿੱਚ ਮਿਲਿਆ।"}),
+  // https://bbmb.gov.in/formation-of-bbmb.htm
+  G("PGK-001-GAP-676","postIndependence","Medium",2,
+    {"stem":"What prompted the renaming of the Bhakra Management Board in 1976?","options":["Signing of the Indus Waters Treaty","Creation of Haryana","Transfer of the Beas project works","Completion of Bhakra Dam"],"explanation":"The board took over the Beas works and became the Bhakra Beas Management Board on 15 May."},
+    {"stem":"1976 में भाखड़ा प्रबंध बोर्ड का नाम क्यों बदला गया?","options":["सिंधु जल संधि होने पर","हरियाणा बनने पर","ब्यास परियोजना का काम बोर्ड को मिलने पर","भाखड़ा बाँध पूरा होने पर"],"explanation":"ब्यास परियोजना मिलने से 15 मई को बोर्ड का नाम भाखड़ा ब्यास प्रबंध बोर्ड हो गया।"},
+    {"stem":"1976 ਵਿੱਚ ਭਾਖੜਾ ਪ੍ਰਬੰਧ ਬੋਰਡ ਦਾ ਨਾਂ ਕਿਉਂ ਬਦਲਿਆ ਗਿਆ?","options":["ਸਿੰਧ ਜਲ ਸੰਧੀ ਹੋਣ ਕਰਕੇ","ਹਰਿਆਣਾ ਬਣਨ ਕਰਕੇ","ਬਿਆਸ ਪ੍ਰਾਜੈਕਟ ਦਾ ਕੰਮ ਬੋਰਡ ਨੂੰ ਮਿਲਣ ਕਰਕੇ","ਭਾਖੜਾ ਡੈਮ ਪੂਰਾ ਹੋਣ ਕਰਕੇ"],"explanation":"ਬਿਆਸ ਪ੍ਰਾਜੈਕਟ ਮਿਲਣ ਨਾਲ 15 ਮਈ ਨੂੰ ਬੋਰਡ ਦਾ ਨਾਂ ਭਾਖੜਾ ਬਿਆਸ ਪ੍ਰਬੰਧ ਬੋਰਡ ਹੋ ਗਿਆ।"}),
+  // https://cwc.gov.in/sites/default/files/Ravi-%20Beas%20Waters%20Tribunal%20Report%201987.pdf#page=9
+  G("PGK-001-GAP-677","postIndependence","Easy",1,
+    {"stem":"Which Akali leader signed the Punjab Accord with Prime Minister Rajiv Gandhi on 24 July 1985?","options":["Parkash Singh Badal","Harchand Singh Longowal","Gurcharan Singh Tohra","Surjit Singh Barnala"],"explanation":"Longowal signed the accord in New Delhi as president of the Shiromani Akali Dal."},
+    {"stem":"24 जुलाई 1985 को प्रधानमंत्री राजीव गांधी के साथ पंजाब समझौते पर किस अकाली नेता ने हस्ताक्षर किए?","options":["प्रकाश सिंह बादल","हरचंद सिंह लोंगोवाल","गुरचरण सिंह टोहड़ा","सुरजीत सिंह बरनाला"],"explanation":"लोंगोवाल ने शिरोमणि अकाली दल के अध्यक्ष के रूप में नई दिल्ली में समझौते पर हस्ताक्षर किए।"},
+    {"stem":"24 ਜੁਲਾਈ 1985 ਨੂੰ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਰਾਜੀਵ ਗਾਂਧੀ ਨਾਲ ਪੰਜਾਬ ਸਮਝੌਤੇ ’ਤੇ ਕਿਸ ਅਕਾਲੀ ਆਗੂ ਨੇ ਦਸਤਖ਼ਤ ਕੀਤੇ?","options":["ਪ੍ਰਕਾਸ਼ ਸਿੰਘ ਬਾਦਲ","ਹਰਚੰਦ ਸਿੰਘ ਲੌਂਗੋਵਾਲ","ਗੁਰਚਰਨ ਸਿੰਘ ਟੌਹੜਾ","ਸੁਰਜੀਤ ਸਿੰਘ ਬਰਨਾਲਾ"],"explanation":"ਲੌਂਗੋਵਾਲ ਨੇ ਸ਼੍ਰੋਮਣੀ ਅਕਾਲੀ ਦਲ ਦੇ ਪ੍ਰਧਾਨ ਵਜੋਂ ਨਵੀਂ ਦਿੱਲੀ ਵਿੱਚ ਸਮਝੌਤੇ ’ਤੇ ਦਸਤਖ਼ਤ ਕੀਤੇ।"}),
+  // https://cwc.gov.in/sites/default/files/Ravi-%20Beas%20Waters%20Tribunal%20Report%201987.pdf#page=9
+  G("PGK-001-GAP-678","postIndependence","Medium",3,
+    {"stem":"The water tribunal set up after the Punjab Accord dealt with which two rivers?","options":["Sutlej and Yamuna","Ravi and Chenab","Beas and Sutlej","Ravi and Beas"],"explanation":"The tribunal was to verify existing use and decide the claims of Punjab and Haryana to the remaining water."},
+    {"stem":"पंजाब समझौते के बाद बने जल न्यायाधिकरण का संबंध किन दो नदियों से था?","options":["सतलुज और यमुना","रावी और चिनाब","ब्यास और सतलुज","रावी और ब्यास"],"explanation":"न्यायाधिकरण को पानी का मौजूदा इस्तेमाल जाँचना था और बचे पानी पर पंजाब और हरियाणा के दावे तय करने थे।"},
+    {"stem":"ਪੰਜਾਬ ਸਮਝੌਤੇ ਮਗਰੋਂ ਬਣਿਆ ਜਲ ਟ੍ਰਿਬਿਊਨਲ ਕਿਹੜੇ ਦੋ ਦਰਿਆਵਾਂ ਦੇ ਪਾਣੀ ਬਾਰੇ ਸੀ?","options":["ਸਤਲੁਜ ਤੇ ਯਮੁਨਾ","ਰਾਵੀ ਤੇ ਝਨਾਂ","ਬਿਆਸ ਤੇ ਸਤਲੁਜ","ਰਾਵੀ ਤੇ ਬਿਆਸ"],"explanation":"ਟ੍ਰਿਬਿਊਨਲ ਨੇ ਪਾਣੀ ਦੀ ਮੌਜੂਦਾ ਵਰਤੋਂ ਦੀ ਪੜਤਾਲ ਕਰ ਕੇ ਬਾਕੀ ਪਾਣੀ ਬਾਰੇ ਪੰਜਾਬ ਤੇ ਹਰਿਆਣੇ ਦੇ ਦਾਅਵਿਆਂ ਦਾ ਫ਼ੈਸਲਾ ਕਰਨਾ ਸੀ।"}),
+  // https://cwc.gov.in/sites/default/files/Ravi-%20Beas%20Waters%20Tribunal%20Report%201987.pdf#page=9
+  G("PGK-001-GAP-679","postIndependence","Medium",1,
+    {"stem":"Which canal did the 1985 Punjab Accord say should be completed by August 1986?","options":["Bist Doab Canal","Sutlej–Yamuna Link","Sirhind Canal","Upper Bari Doab Canal"],"explanation":"The accord set 15 August 1986 as the target for the link canal. The date records the proposed deadline only."},
+    {"stem":"1985 के पंजाब समझौते में कौन सी नहर अगस्त 1986 तक पूरी करने का लक्ष्य रखा गया था?","options":["बिस्त दोआब नहर","सतलुज–यमुना लिंक","सरहिंद नहर","अपर बारी दोआब नहर"],"explanation":"समझौते में लिंक नहर के लिए 15 अगस्त 1986 की समय सीमा रखी गई थी। यह काम पूरा होने की तारीख नहीं थी।"},
+    {"stem":"1985 ਦੇ ਪੰਜਾਬ ਸਮਝੌਤੇ ਵਿੱਚ ਕਿਹੜੀ ਨਹਿਰ ਅਗਸਤ 1986 ਤੱਕ ਪੂਰੀ ਕਰਨ ਦਾ ਟੀਚਾ ਰੱਖਿਆ ਗਿਆ ਸੀ?","options":["ਬਿਸਤ ਦੁਆਬ ਨਹਿਰ","ਸਤਲੁਜ–ਯਮੁਨਾ ਲਿੰਕ","ਸਰਹਿੰਦ ਨਹਿਰ","ਅੱਪਰ ਬਾਰੀ ਦੁਆਬ ਨਹਿਰ"],"explanation":"ਸਮਝੌਤੇ ਵਿੱਚ ਲਿੰਕ ਨਹਿਰ ਲਈ 15 ਅਗਸਤ 1986 ਦੀ ਮਿਆਦ ਰੱਖੀ ਗਈ ਸੀ। ਇਹ ਕੰਮ ਮੁਕੰਮਲ ਹੋਣ ਦੀ ਤਾਰੀਖ਼ ਨਹੀਂ ਸੀ।"}),
 ]);
 
 export function generatePgkSyllabusGapReviewV1(locale: PgkGapLocaleV1): readonly PgkGapQuestionV1[] {
