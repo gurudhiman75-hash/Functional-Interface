@@ -10,8 +10,8 @@ assert.deepEqual(ids, ["PGK-001"], `expected a single PGK-001 package, got ${ids
 
 for (const language of ["en", "hi", "pa"] as const) {
   const candidates = pgkExtensionCandidates(language);
-  assert.equal(candidates.length, 1296);
-  assert.equal(new Set(candidates.map(q => q.questionId)).size, 1296);
+  assert.equal(candidates.length, 1316);
+  assert.equal(new Set(candidates.map(q => q.questionId)).size, 1316);
   const cpNumbers = [17,17,17,17,17,22,22,12,12,12,13,16,15,4,4,8,
     17,17,17,26,23,23,23,7,7,7,7,9,9,9,14,14,14,16,17,26,22,22,22,22,
     23,23,23,23,23,23,23,23, ...Array(25).fill(23),
@@ -38,7 +38,9 @@ for (const language of ["en", "hi", "pa"] as const) {
     ...Array(6).fill(7), ...Array(3).fill(6), ...Array(5).fill(24), ...Array(3).fill(23), ...Array(3).fill(22),
     ...Array(15).fill(9), ...Array(11).fill(22), ...Array(5).fill(26), ...Array(28).fill(23), ...Array(6).fill(9),
     ...Array(8).fill(11), ...Array(7).fill(17), ...Array(4).fill(21),
-    ...Array(4).fill(22), ...Array(5).fill(8), ...Array(5).fill(25)];
+    ...Array(4).fill(22), ...Array(5).fill(8), ...Array(5).fill(25),
+    5, 5, 9, 9, 26, 26, 10, 15, 15, 16, 18, 18, 18, 23,
+    2, 3, 4, 5, 6, 8, 9, 11, 16, 17, 18, 19, 19, 21, 23, 23, 24, 24, 25, 6];
   cpNumbers.forEach((cp, i) => {
     const id = `PGK-001-GAP-${String(24 + i).padStart(3, "0")}-${language.toUpperCase()}`;
     assert.equal(candidates.find(q => q.questionId === id)?.cpId, `PGK-001-CP-${String(cp).padStart(3,"0")}`);
@@ -47,7 +49,7 @@ for (const language of ["en", "hi", "pa"] as const) {
 
 // The first four-digit GAP must survive selection and native replay.
 const { pgkExtensionPayload } = await import("./knowledge-v1-pgk001-extensions-v1");
-for (const n of [999, 1000, 1023, 1024, 1046, 1047, 1055, 1056, 1063, 1064, 1068, 1074, 1078, 1084, 1090, 1094, 1099, ...Array.from({ length: 159 }, (_, i) => 1100 + i)]) {
+for (const n of [999, 1000, 1023, 1024, 1046, 1047, 1055, 1056, 1063, 1064, 1068, 1074, 1078, 1084, 1090, 1094, 1099, ...Array.from({ length: 193 }, (_, i) => 1100 + i)]) {
   const id = `PGK-001-GAP-${n}-EN`;
   assert.ok(isPgkExtensionQuestionId(id));
   const english = pgkExtensionPayload(id, "en");

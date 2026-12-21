@@ -475,3 +475,28 @@ The chapter now has 2,388 questions per language.
 - 1269 • CP-018 • [Riots, Refugees and Rehabilitation, PDF p. 175, valuation of land](https://gurmatveechar.com/books/English_Books/English_Thesis_Papers/Riots.refugees.and.rehabilitation.a.case.study.of.Punjab.1946-56.%28GurmatVeechar.com%29.pdf#page=175)
 - 1270–1271 • CP-018 • [J. S. Grewal, The Sikhs of the Punjab, chapter 9, resettlement](https://doi.org/10.1017/CHOL9780521268844.011)
 - 1272 • CP-023 • [Encyclopedia of Art, Sainchi Phulkari, narrative scenes](https://imp-art.org/articles/sainchi-phulkari/)
+
+## GAP-1273–1292 · 2,408 questions per language
+
+The 2026 Kila Raipur question remains a dated sports event. Reassess it during current affairs rollover.
+
+- 1273 · CP-002 · [mansa.nic.in](https://mansa.nic.in/administrative-setup/)
+- 1274 · CP-003 · [cdn.s3waas.gov.in](https://cdn.s3waas.gov.in/s3c5ab0bc60ac7929182aadd08703f1ec6/uploads/2024/10/2024101098.pdf#page=156)
+- 1275 · CP-004 · [hpforest.gov.in](https://hpforest.gov.in/storage/files/1/pdf/DPR/Satluj/Sutlej%20Volume-I.pdf#page=333)
+- 1276 · CP-005 · [www.cgwb.gov.in](https://www.cgwb.gov.in/old_website/District_Profile/Punjab/JALANDHAR.pdf#page=8)
+- 1277 · CP-006 · [indiaclimatechange.com](https://indiaclimatechange.com/wp-content/uploads/2025/03/Punjab.pdf#page=106)
+- 1278 · CP-008 · [punjab.gov.in](https://punjab.gov.in/wp-content/uploads/2020/11/GUIDELINES-GROUNDWATER-12-Nov-.pdf#page=12)
+- 1279 · CP-009 · [www.jpcycle.net](https://www.jpcycle.net/)
+- 1280 · CP-011 · [epgp.inflibnet.ac.in](https://epgp.inflibnet.ac.in/epgpdata/uploads/epgp_content/S000829IC/P001771/M024870/ET/1510392523P10-M25-TheMughal-LandRevenueAdministration-ET.pdf#page=3)
+- 1281 · CP-016 · [www.learnpunjabi.org](https://www.learnpunjabi.org/eos/ANGLO-SIKH%20TREATY%20%28BHYROWAL%20%20OR%20%20BHAROVAL%2C%20DECEMBER%201846%29.html)
+- 1282 · CP-017 · [eos.learnpunjabi.org](https://eos.learnpunjabi.org/PANJAB%20RIYASTI%20PRAJA%20MANDAL%20.html)
+- 1283 · CP-018 · [library.niti.gov.in](https://library.niti.gov.in/cgi-bin/koha/opac-retrieve-file.pl?id=d5d3c45e34a60f7e4467e9d1dd4065c2#page=188)
+- 1284 · CP-019 · [www.indiacode.nic.in](https://www.indiacode.nic.in/bitstream/123456789/6923/1/the_punjab_panchayati_raj_act%2C_1994.pdf#page=19)
+- 1285 · CP-019 · [www.indiacode.nic.in](https://www.indiacode.nic.in/bitstream/123456789/6923/1/the_punjab_panchayati_raj_act%2C_1994.pdf#page=19)
+- 1286 · CP-021 · [prsindia.org](https://prsindia.org/files/bills_acts/acts_states/punjab/1967/1967PN5.pdf#page=3)
+- 1287 · CP-023 · [punjabwiki.com](https://punjabwiki.com/culture/wedding-songs/)
+- 1288 · CP-023 · [www.youtube.com](https://www.youtube.com/watch?v=i4Q9ldWs7K8)
+- 1289 · CP-024 · [papers.iafor.org](https://papers.iafor.org/wp-content/uploads/papers/ecah2022/ECAH2022_64731.pdf#page=1)
+- 1290 · CP-024 · [pau.edu](https://pau.edu/index.php?DO=viewEventDetail&_act=manageEvent&intID=8601)
+- 1291 · CP-025 · [www.kmvjalandhar.ac.in](https://www.kmvjalandhar.ac.in/sitepages/kmv-celebrates-founders-day-the-shakha-vidyalaya-founded-by-lala-devraj-ji-has-now-blossomed-into-world-renowned-institution/)
+- 1292 · CP-006 · [www.sciencedirect.com](https://www.sciencedirect.com/science/article/abs/pii/S2352801X21001752)
