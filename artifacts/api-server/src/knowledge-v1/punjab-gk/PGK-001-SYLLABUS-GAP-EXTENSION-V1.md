@@ -1,10 +1,10 @@
 # PGK-001 Syllabus Gap Extension V1
 
-Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 1,099 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
+Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 1,120 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
 
 How they are drawn: for a chapter-wide or CP-level request, each slot is filled from the extension pool with probability equal to its share of the pool, and the core selection for a given seed is unchanged. A question-line (QL) selector stays core-only. Gap questions belong to real checkpoints (Adi Granth CP-012, Sufi CP-022, water CP-004, dialects CP-021, movements CP-017, press CP-022, Gurus CP-012, Banda Singh CP-013, treaties and Anglo-Sikh wars CP-016, British Punjab CP-017, Partition and post-independence history CP-018, patronage and Sikh Empire CP-015, crops and Green Revolution CP-008, district history CP-002, chief ministers and governors CP-019, frontier history CP-017, memorials CP-026, crafts CP-023, wetlands CP-007, energy CP-009, eighteenth-century Sikh history CP-014, literature CP-022, life events, social customs and mixed review CP-023, festivals and fairs CP-024, ancient history CP-010, medieval history and Bhakti CP-011, Sikh teachings CP-012), so CP selectors include them. The legacy `PGK-001-MTF-V1` id is still accepted for generation but is no longer listed.
 
-Package: 1,099 multiple-choice concepts x 3 locales (en, hi, pa) = 3,297 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
+Package: 1,120 multiple-choice concepts x 3 locales (en, hi, pa) = 3,360 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
 
 ## Why
 
@@ -358,3 +358,17 @@ These 36 additions bring each language to 2,215 questions across 26 checkpoints.
 | 1084–1089 | CP-023 | Folk tales. [ਹੀਰ](https://punjabipedia.org/topic.aspx?txt=ਹੀਰ), [ਸੈਦਾ](https://punjabipedia.org/topic.aspx?txt=ਸੈਦਾ), [ਸੋਹਣੀ ਮਹੀਂਵਾਲ](https://punjabipedia.org/topic.aspx?txt=ਸੋਹਣੀ+ਮਹੀਂਵਾਲ), [ਬੱਕੀ](https://punjabipedia.org/topic.aspx?txt=ਬੱਕੀ), [ਚਨਾਬ ਝਨਾਂ](https://punjabipedia.org/topic.aspx?txt=ਚਨਾਬ+ਝਨਾਂ), [ਪੂਰਨ ਭਗਤ](https://punjabipedia.org/topic.aspx?txt=ਪੂਰਨ+ਭਗਤ) |
 | 1090–1093 | CP-023 | Metalwork and woodcraft. [UNESCO](https://ich.unesco.org/en/RL/traditional-brass-and-copper-craft-of-utensil-making-among-the-thatheras-of-jandiala-guru-punjab-india-00845), [Hoshiarpur](https://hoshiarpur.nic.in/handicraft/) |
 | 1094–1099 | CP-022 | Punjabi poetry and literary movements. [ਪੰਜਾਬੀ ਕਵਿਤਾ](https://punjabipedia.org/topic.aspx?txt=ਪੰਜਾਬੀ+ਕਵਿਤਾ), [ਪਾਸ਼](https://punjabipedia.org/topic.aspx?txt=ਪਾਸ਼), [ਅੰਮ੍ਰਿਤਾ ਪ੍ਰੀਤਮ](https://punjabipedia.org/topic.aspx?txt=ਅੰਮ੍ਰਿਤਾ+ਪ੍ਰੀਤਮ) |
+
+## GAP-1100–1120
+
+These 21 additions bring the chapter to 2,236 questions per language. Wedding customs vary by family and locality. The two folk beliefs describe recorded practices.
+
+| GAP IDs | Checkpoint | Coverage and references |
+| --- | --- | --- |
+| 1100–1102 | CP-023 | Traditional occupations. [Punjab Gazetteer](https://ignca.gov.in/Asi_data/30658.pdf#page=175), [ਜੁਲਾਹਾ](https://punjabipedia.org/topic.aspx?txt=ਜੁਲਾਹਾ) |
+| 1103–1104 | CP-023 | Village life. [ਛਿੰਝ](https://punjabipedia.org/topic.aspx?txt=ਛਿੰਝ) and [ਪੰਚਾਇਤ](https://punjabipedia.org/topic.aspx?txt=ਪੰਚਾਇਤ+%28panchayat%29) |
+| 1105–1107 | CP-023 | [Wedding rituals](https://en.wikipedia.org/wiki/Punjabi_wedding_traditions), [welcoming the couple](https://www.andaazfashion.com/blog/ultimate-guide-to-punjabi-wedding-traditions/) |
+| 1108–1109 | CP-023 | Folk beliefs. [ਲੋਕ-ਵਿਸ਼ਵਾਸ](https://punjabipedia.org/topic.aspx?txt=ਲੋਕ-ਵਿਸ਼ਵਾਸ), [ਸਿਕਲੀਗਰ](https://punjabipedia.org/topic.aspx?txt=ਸਿਕਲੀਗਰ) |
+| 1110–1112 | CP-024 | Regional fairs. [ਜਰਗ](https://punjabipedia.org/topic.aspx?txt=ਜਰਗ), [Bathinda district](https://bathinda.nic.in/tourist-place/maisar-khana-temple/), [Batala](https://mcbatala.punjab.gov.in/Home/AboutUs?lng=en&mcid=1014), [Tourism events](https://www.nidhi.tourism.gov.in/home/events-list) |
+| 1113–1115 | CP-021 | Regional speech. [ਦੁਆਬੀ](https://punjabipedia.org/topic.aspx?txt=ਦੁਆਬੀ), [ਮਲਵਈ](https://punjabipedia.org/topic.aspx?txt=ਮਲਵਈ), [ਪੁਆਧੀ](https://punjabipedia.org/topic.aspx?txt=ਪੁਆਧੀ) |
+| 1116–1120 | CP-022 | Autobiography, drama, short stories, poetry and novels. [Sahitya Akademi awards, Punjabi section](https://sahitya-akademi.gov.in/awards/akademi%20samman_suchi.jsp) |
