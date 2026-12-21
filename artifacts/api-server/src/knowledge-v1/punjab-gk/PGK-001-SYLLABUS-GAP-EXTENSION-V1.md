@@ -1,10 +1,10 @@
 # PGK-001 Syllabus Gap Extension V1
 
-Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 1,063 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
+Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 1,099 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
 
 How they are drawn: for a chapter-wide or CP-level request, each slot is filled from the extension pool with probability equal to its share of the pool, and the core selection for a given seed is unchanged. A question-line (QL) selector stays core-only. Gap questions belong to real checkpoints (Adi Granth CP-012, Sufi CP-022, water CP-004, dialects CP-021, movements CP-017, press CP-022, Gurus CP-012, Banda Singh CP-013, treaties and Anglo-Sikh wars CP-016, British Punjab CP-017, Partition and post-independence history CP-018, patronage and Sikh Empire CP-015, crops and Green Revolution CP-008, district history CP-002, chief ministers and governors CP-019, frontier history CP-017, memorials CP-026, crafts CP-023, wetlands CP-007, energy CP-009, eighteenth-century Sikh history CP-014, literature CP-022, life events, social customs and mixed review CP-023, festivals and fairs CP-024, ancient history CP-010, medieval history and Bhakti CP-011, Sikh teachings CP-012), so CP selectors include them. The legacy `PGK-001-MTF-V1` id is still accepted for generation but is no longer listed.
 
-Package: 1,063 multiple-choice concepts x 3 locales (en, hi, pa) = 3,189 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
+Package: 1,099 multiple-choice concepts x 3 locales (en, hi, pa) = 3,297 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
 
 ## Why
 
@@ -344,3 +344,17 @@ Each row identifies the district portal used for the question. For cross-distric
 | 1055 | [Winding skeins](https://punjabipedia.org/topic.aspx?txt=ਅਟੇਰਨ) and [weaving](https://punjabipedia.org/topic.aspx?txt=ਖੱਡੀ) |
 | 1056–1060 | [Ishwar Chander Nanda](https://punjabipedia.org/topic.aspx?txt=ਈਸ਼ਵਰ+ਚੰਦਰ+ਨੰਦਾ) and [Balwant Gargi](https://punjabipedia.org/topic.aspx?txt=ਗਾਰਗੀ+ਬਲਵੰਤ), theatre, adaptations, genres and social themes |
 | 1061–1063 | [Punjabi novels](https://punjabipedia.org/topic.aspx?txt=ਪੰਜਾਬੀ+ਨਾਵਲ) by Jaswant Singh Kanwal, Gurdial Singh and Nanak Singh |
+
+## GAP-1064–1099
+
+These 36 additions bring each language to 2,215 questions across 26 checkpoints. The total includes 1,092 core questions, 24 matching questions and 1,099 gap questions.
+
+| GAP IDs | Checkpoint | Coverage and references |
+| --- | --- | --- |
+| 1064–1067 | CP-004 | River origins and confluences. [Chenab](https://hpforest.gov.in/storage/files/1/pdf/DPR/Chenab/Chenab%20Overview.pdf#page=34), [Kullu](https://himachaltourism.gov.in/wp-content/uploads/2024/07/IEE-Report-Wellness-Centre-at-Kullu-110724.pdf#page=48), [Central Water Commission](https://cwc.gov.in/sites/default/files/Reassessment%20of%20Water%20Availability-Volume-II%20November18.pdf#page=38) |
+| 1068–1073 | CP-005 | Canal branches and water diversion. [Gurdaspur](https://gurdaspur.nic.in/geographical-area/), [Bathinda](https://puda.punjab.gov.in/sites/default/files/BTD_rpt_2011.pdf#page=79), [Beas–Sutlej Link](https://bbmb.gov.in/writereaddata/Portal/Infocus/144_1_EOI_HYDRAULIC_GATES.pdf#page=2), [Nangal](https://www.bbmb.gov.in/writereaddata/images/drip/bbmb_pst_nangal_dam_18022020.pdf#page=7) |
+| 1074–1077 | CP-003 | Landforms and settlements. [Gurdaspur](https://gurdaspur.nic.in/geographical-area/), [Bathinda](https://puda.punjab.gov.in/sites/default/files/BTD_rpt_2011.pdf#page=16), [Rupnagar](https://rupnagar.nic.in/about-district/) |
+| 1078–1083 | CP-023 | Traditional foods. [ਚੂਰੀ](https://punjabipedia.org/topic.aspx?txt=ਚੂਰੀ), [ਪੂੜਾ](https://punjabipedia.org/topic.aspx?txt=ਪੂੜਾ), [ਪਿੰਨੀ](https://punjabipedia.org/topic.aspx?txt=ਪਿੰਨੀ), [ਸੱਤੂ](https://punjabipedia.org/topic.aspx?txt=ਸੱਤੂ), [ਘੁੰਘਣੀਆਂ ਸਿੰਘ](https://punjabipedia.org/topic.aspx?txt=ਘੁੰਘਣੀਆਂ+ਸਿੰਘ), [ਪੰਜੀਰੁ](https://punjabipedia.org/topic.aspx?txt=ਪੰਜੀਰੁ) |
+| 1084–1089 | CP-023 | Folk tales. [ਹੀਰ](https://punjabipedia.org/topic.aspx?txt=ਹੀਰ), [ਸੈਦਾ](https://punjabipedia.org/topic.aspx?txt=ਸੈਦਾ), [ਸੋਹਣੀ ਮਹੀਂਵਾਲ](https://punjabipedia.org/topic.aspx?txt=ਸੋਹਣੀ+ਮਹੀਂਵਾਲ), [ਬੱਕੀ](https://punjabipedia.org/topic.aspx?txt=ਬੱਕੀ), [ਚਨਾਬ ਝਨਾਂ](https://punjabipedia.org/topic.aspx?txt=ਚਨਾਬ+ਝਨਾਂ), [ਪੂਰਨ ਭਗਤ](https://punjabipedia.org/topic.aspx?txt=ਪੂਰਨ+ਭਗਤ) |
+| 1090–1093 | CP-023 | Metalwork and woodcraft. [UNESCO](https://ich.unesco.org/en/RL/traditional-brass-and-copper-craft-of-utensil-making-among-the-thatheras-of-jandiala-guru-punjab-india-00845), [Hoshiarpur](https://hoshiarpur.nic.in/handicraft/) |
+| 1094–1099 | CP-022 | Punjabi poetry and literary movements. [ਪੰਜਾਬੀ ਕਵਿਤਾ](https://punjabipedia.org/topic.aspx?txt=ਪੰਜਾਬੀ+ਕਵਿਤਾ), [ਪਾਸ਼](https://punjabipedia.org/topic.aspx?txt=ਪਾਸ਼), [ਅੰਮ੍ਰਿਤਾ ਪ੍ਰੀਤਮ](https://punjabipedia.org/topic.aspx?txt=ਅੰਮ੍ਰਿਤਾ+ਪ੍ਰੀਤਮ) |
