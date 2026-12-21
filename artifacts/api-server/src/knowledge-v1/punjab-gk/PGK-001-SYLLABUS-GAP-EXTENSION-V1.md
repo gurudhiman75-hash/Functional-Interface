@@ -1,10 +1,10 @@
 # PGK-001 Syllabus Gap Extension V1
 
-Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 1,258 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
+Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 1,264 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
 
 How they are drawn: for a chapter-wide or CP-level request, each slot is filled from the extension pool with probability equal to its share of the pool, and the core selection for a given seed is unchanged. A question-line (QL) selector stays core-only. Gap questions belong to real checkpoints (Adi Granth CP-012, Sufi CP-022, water CP-004, dialects CP-021, movements CP-017, press CP-022, Gurus CP-012, Banda Singh CP-013, treaties and Anglo-Sikh wars CP-016, British Punjab CP-017, Partition and post-independence history CP-018, patronage and Sikh Empire CP-015, crops and Green Revolution CP-008, district history CP-002, chief ministers and governors CP-019, frontier history CP-017, memorials CP-026, crafts CP-023, wetlands CP-007, energy CP-009, eighteenth-century Sikh history CP-014, literature CP-022, life events, social customs and mixed review CP-023, festivals and fairs CP-024, ancient history CP-010, medieval history and Bhakti CP-011, Sikh teachings CP-012), so CP selectors include them. The legacy `PGK-001-MTF-V1` id is still accepted for generation but is no longer listed.
 
-Package: 1,258 multiple-choice concepts x 3 locales (en, hi, pa) = 3,774 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
+Package: 1,264 multiple-choice concepts x 3 locales (en, hi, pa) = 3,792 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
 
 ## Why
 
@@ -453,3 +453,14 @@ These 33 additions bring PGK-001 to 2,374 questions in each language. The 1,092 
 | 1256 | CP-025 | [Sobha Singh](https://www.sobhasinghartist.in/life-history.html) |
 | 1257 | CP-025 | [Gatka](https://www.cbse.gov.in/cbsenew/ebooks/9_Martial_Arts_old.pdf#page=7) |
 | 1258 | CP-025 | [Circle kabaddi](https://www.ikfkabaddi.org/images/new-IKF_Rules.pdf?v=20261208#page=60) |
+
+## GAP-1259–1264
+
+Six additions bring the chapter to 2,380 per language.
+
+- 1259 • CP-005 • [Ropar headworks, p. 150](https://www.ieindia.org/webui/ajax/Downloads/WebUI_PDF/Technical_Volume_Pdf/ATV_CVDB.pdf#page=150)
+- 1260 • CP-005 • [NIC Punjab, Ferozepur canal circle, p. 23](https://cdnbbsr.s3waas.gov.in/s3f8bf09f5fceaea80e1f864a1b48938bf/uploads/2023/06/2023060892.pdf#page=23)
+- 1261 • CP-009 • [Railways, Eastern Freight Corridor starting point](https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=116557)
+- 1262 • CP-009 • [CBIC, Dhandari Kalan, p. 6](https://www.icegate.gov.in/sites/default/files/2024-02/CFS%20Sites%20of%20CBIC%20Added%20in%20MRTG%20-%205th%20Feb%202024.pdf#page=6)
+- 1263 • CP-026 • [Jalandhar, Adampur civil enclave, p. 2](https://cdn.s3waas.gov.in/s30c74b7f78409a4022a2c4c5a5ca3ee19/uploads/2025/03/2025030441.pdf#page=2)
+- 1264 • CP-026 • [MSME Punjab profile, Bathinda airport, p. 22](https://dcmsme.gov.in/dips/state_wise_profile_16-17/State%20Profile%20of%20Punjab.pdf#page=22)
