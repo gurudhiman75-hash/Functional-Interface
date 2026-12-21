@@ -1,10 +1,10 @@
 # PGK-001 Syllabus Gap Extension V1
 
-Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 1,140 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
+Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 1,160 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
 
 How they are drawn: for a chapter-wide or CP-level request, each slot is filled from the extension pool with probability equal to its share of the pool, and the core selection for a given seed is unchanged. A question-line (QL) selector stays core-only. Gap questions belong to real checkpoints (Adi Granth CP-012, Sufi CP-022, water CP-004, dialects CP-021, movements CP-017, press CP-022, Gurus CP-012, Banda Singh CP-013, treaties and Anglo-Sikh wars CP-016, British Punjab CP-017, Partition and post-independence history CP-018, patronage and Sikh Empire CP-015, crops and Green Revolution CP-008, district history CP-002, chief ministers and governors CP-019, frontier history CP-017, memorials CP-026, crafts CP-023, wetlands CP-007, energy CP-009, eighteenth-century Sikh history CP-014, literature CP-022, life events, social customs and mixed review CP-023, festivals and fairs CP-024, ancient history CP-010, medieval history and Bhakti CP-011, Sikh teachings CP-012), so CP selectors include them. The legacy `PGK-001-MTF-V1` id is still accepted for generation but is no longer listed.
 
-Package: 1,140 multiple-choice concepts x 3 locales (en, hi, pa) = 3,420 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
+Package: 1,160 multiple-choice concepts x 3 locales (en, hi, pa) = 3,480 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
 
 ## Why
 
@@ -386,3 +386,17 @@ These 20 additions bring the chapter to 2,256 questions per language. Soil terms
 | 1132–1134 | CP-008 | Agricultural vocabulary. [ਲਾਬ](https://punjabipedia.org/topic.aspx?txt=ਲਾਬ), [ਖਲਵਾੜਾ](https://punjabipedia.org/topic.aspx?txt=ਖਲਵਾੜਾ), [ਤੂੜੀ](https://punjabipedia.org/topic.aspx?txt=ਤੂੜੀ), [ਤੁੱਕਾ](https://punjabipedia.org/topic.aspx?txt=ਤੁੱਕਾ) |
 | 1135–1137 | CP-003 | Soil types and conditions. [Amritsar master plan](https://puda.punjab.gov.in/sites/default/files/AMT_rpt_2011.pdf#page=29), [Central Ground Water Board district profile](https://www.cgwb.gov.in/old_website/District_Profile/Punjab/Muktsar.pdf#page=9) |
 | 1138–1140 | CP-005 | [Rotational irrigation](https://www.nwapune.gov.in/Module%207/English%20Material/Module%207%20English%20Version/7.2-Eng%20Narrative-Water%20measurement%20and%20distribution-RKA%20-.pdf#page=2), [Punjab Water Resources](https://esinchai.punjab.gov.in/), [ਆਡ](https://punjabipedia.org/topic.aspx?txt=ਆਡ), [ਹਲਟ](https://punjabipedia.org/topic.aspx?txt=ਹਲਟ), [ਪਾੜਛਾ](https://punjabipedia.org/topic.aspx?txt=ਪਾੜਛਾ) |
+
+## GAP-1141–1160
+
+These 20 additions bring the chapter to 2,276 questions per language across 26 checkpoints. The rainfall share is a rounded climate estimate.
+
+| GAP IDs | Checkpoint | Coverage and references |
+| --- | --- | --- |
+| 1141–1143 | CP-007 | [Punjab forest types, species and plantations](https://nationalcampa.nic.in/dashboard/APOPDF/682ad3db022ca.pdf#page=40) |
+| 1144–1146 | CP-007 | [Abohar land ownership](https://moef.gov.in/uploads/2018/03/MOM-30-NBWL-04.09.2013.pdf#page=18), [Kathlour](https://pathankot.nic.in/tourist-place/kathlour-wildlife-sanctuary/), [Bir Dosanjh](https://moef.gov.in/uploads/2017/06/Bir%20Dosanjh%20Wildlife%20Sanctuary%2C%20Punjab.pdf#page=12) |
+| 1147–1149 | CP-006 | [Rainfall and western disturbances](https://cgwb.gov.in/cgwbpnm/public/uploads/documents/1743586755819187488file.pdf#page=14), [hot winds](https://cdn.s3waas.gov.in/s35ec91aac30eae62f4140325d09b9afd0/uploads/2026/03/17739182336823.pdf#page=19) |
+| 1150–1152 | CP-024 | [Nurmahal Sarai](https://ignca.gov.in/Asi_data/84884.pdf#page=176), [Moorish Mosque](https://kapurthala.gov.in/kapurthala-places/), [Qila Mubarak murals](https://patiala.nic.in/architecture/) |
+| 1153–1154 | CP-024 | Traditional architecture. [ਡਿਉਢੀ](https://punjabipedia.org/topic.aspx?txt=ਡਿਉਢੀ), [ਬਾਉਲੀ](https://punjabipedia.org/topic.aspx?txt=ਬਾਉਲੀ) |
+| 1155–1157 | CP-023 | Folk theatre characters, formats and props. [ਨਕਲਾਂ](https://punjabipedia.org/topic.aspx?txt=ਨਕਲਾਂ) |
+| 1158–1160 | CP-022 | [Sahitya Akademi awards in Punjabi](https://sahitya-akademi.gov.in/awards/akademi%20samman_suchi.jsp), [ਜਗਤਾਰ](https://punjabipedia.org/topic.aspx?txt=ਜਗਤਾਰ) |
