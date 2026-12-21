@@ -1,3 +1,4 @@
+import { hasNativeReplaySeed } from "../persisted-native-review-format";
 import assert from "node:assert/strict";
 import { knowledgeV1QuestionStudioAdapter } from "./knowledge-v1-adapter";
 import { knowledgeV1Pgk001QuestionStudioAdapterV1, replayPgk001Question } from "./knowledge-v1-pgk001-adapter-v1";
@@ -9,8 +10,8 @@ assert.deepEqual(ids, ["PGK-001"], `expected a single PGK-001 package, got ${ids
 
 for (const language of ["en", "hi", "pa"] as const) {
   const candidates = pgkExtensionCandidates(language);
-  assert.equal(candidates.length, 959);
-  assert.equal(new Set(candidates.map(q => q.questionId)).size, 959);
+  assert.equal(candidates.length, 1316);
+  assert.equal(new Set(candidates.map(q => q.questionId)).size, 1316);
   const cpNumbers = [17,17,17,17,17,22,22,12,12,12,13,16,15,4,4,8,
     17,17,17,26,23,23,23,7,7,7,7,9,9,9,14,14,14,16,17,26,22,22,22,22,
     23,23,23,23,23,23,23,23, ...Array(25).fill(23),
@@ -25,12 +26,50 @@ for (const language of ["en", "hi", "pa"] as const) {
     ...Array(18).fill(19), ...Array(12).fill(18), ...Array(6).fill(2), ...Array(12).fill(8),
     ...Array(57).fill(10), ...Array(55).fill(11),
     ...Array(35).fill(11), ...Array(13).fill(22),
-    ...Array(48).fill(11)];
+    ...Array(48).fill(11), ...Array(28).fill(23), ...Array(4).fill(3),
+    ...Array(6).fill(7), ...Array(10).fill(22),
+    ...Array(10).fill(23), ...Array(5).fill(8), ...Array(15).fill(23),
+    ...Array(5).fill(22), ...Array(5).fill(26),
+    ...Array(23).fill(26), ...Array(9).fill(23), ...Array(8).fill(22),
+    ...Array(4).fill(4), ...Array(6).fill(5), ...Array(4).fill(3),
+    ...Array(16).fill(23), ...Array(6).fill(22),
+    ...Array(10).fill(23), ...Array(3).fill(24), ...Array(3).fill(21), ...Array(5).fill(22),
+    ...Array(11).fill(23), ...Array(3).fill(8), ...Array(3).fill(3), ...Array(3).fill(5),
+    ...Array(6).fill(7), ...Array(3).fill(6), ...Array(5).fill(24), ...Array(3).fill(23), ...Array(3).fill(22),
+    ...Array(15).fill(9), ...Array(11).fill(22), ...Array(5).fill(26), ...Array(28).fill(23), ...Array(6).fill(9),
+    ...Array(8).fill(11), ...Array(7).fill(17), ...Array(4).fill(21),
+    ...Array(4).fill(22), ...Array(5).fill(8), ...Array(5).fill(25),
+    5, 5, 9, 9, 26, 26, 10, 15, 15, 16, 18, 18, 18, 23,
+    2, 3, 4, 5, 6, 8, 9, 11, 16, 17, 18, 19, 19, 21, 23, 23, 24, 24, 25, 6];
   cpNumbers.forEach((cp, i) => {
     const id = `PGK-001-GAP-${String(24 + i).padStart(3, "0")}-${language.toUpperCase()}`;
     assert.equal(candidates.find(q => q.questionId === id)?.cpId, `PGK-001-CP-${String(cp).padStart(3,"0")}`);
   });
 }
+
+// The first four-digit GAP must survive selection and native replay.
+const { pgkExtensionPayload } = await import("./knowledge-v1-pgk001-extensions-v1");
+for (const n of [999, 1000, 1023, 1024, 1046, 1047, 1055, 1056, 1063, 1064, 1068, 1074, 1078, 1084, 1090, 1094, 1099, ...Array.from({ length: 193 }, (_, i) => 1100 + i)]) {
+  const id = `PGK-001-GAP-${n}-EN`;
+  assert.ok(isPgkExtensionQuestionId(id));
+  const english = pgkExtensionPayload(id, "en");
+  assert.ok(hasNativeReplaySeed({ ...english }));
+  const drift = { ...english, canonicalProblemId: "PGK-001-GAP-001" };
+  assert.equal(hasNativeReplaySeed(drift), false);
+  assert.throws(() => replayPgk001Question(drift, "pa"), /IDENTITY_DRIFT/);
+  assert.equal(hasNativeReplaySeed({ ...english, questionLanguageId: "wrong" }), false);
+  for (const lang of ["hi", "pa"] as const) {
+    const native = pgkExtensionPayload(id.replace(/EN$/, lang.toUpperCase()), lang);
+    const replay = replayPgk001Question({ ...english }, lang);
+    assert.equal(replay.stem, native.stem);
+    assert.equal(replay.explanation, native.explanation);
+    assert.equal(replay.correctIndex, native.correctIndex);
+    assert.deepEqual(replay.options, native.options);
+    assert.equal(replay.correctIndex, english.correctIndex);
+  }
+}
+assert.equal(isPgkExtensionQuestionId("PGK-001-GAP-0999-EN"), false);
+assert.equal(isPgkExtensionQuestionId("PGK-001-MTF-1000-EN"), false);
 
 // Extension questions are drawn by the normal PGK-001 generator, alongside the core.
 const seen = new Set<string>();

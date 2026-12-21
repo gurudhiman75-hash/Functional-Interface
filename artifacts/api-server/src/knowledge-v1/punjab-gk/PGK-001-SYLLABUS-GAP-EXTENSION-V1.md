@@ -1,10 +1,10 @@
 # PGK-001 Syllabus Gap Extension V1
 
-Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 935 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
+Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 1,272 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
 
 How they are drawn: for a chapter-wide or CP-level request, each slot is filled from the extension pool with probability equal to its share of the pool, and the core selection for a given seed is unchanged. A question-line (QL) selector stays core-only. Gap questions belong to real checkpoints (Adi Granth CP-012, Sufi CP-022, water CP-004, dialects CP-021, movements CP-017, press CP-022, Gurus CP-012, Banda Singh CP-013, treaties and Anglo-Sikh wars CP-016, British Punjab CP-017, Partition and post-independence history CP-018, patronage and Sikh Empire CP-015, crops and Green Revolution CP-008, district history CP-002, chief ministers and governors CP-019, frontier history CP-017, memorials CP-026, crafts CP-023, wetlands CP-007, energy CP-009, eighteenth-century Sikh history CP-014, literature CP-022, life events, social customs and mixed review CP-023, festivals and fairs CP-024, ancient history CP-010, medieval history and Bhakti CP-011, Sikh teachings CP-012), so CP selectors include them. The legacy `PGK-001-MTF-V1` id is still accepted for generation but is no longer listed.
 
-Package: 935 multiple-choice concepts x 3 locales (en, hi, pa) = 2,805 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
+Package: 1,272 multiple-choice concepts x 3 locales (en, hi, pa) = 3,816 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
 
 ## Why
 
@@ -269,3 +269,234 @@ These 48 CP-011 questions bring PGK-001 to 2,051 concepts per language (1,092 co
 | 930–935 | 6 | Statements, branches, chronology, succession and matching |
 
 Punjabi terminology was standardized in GAP-007, 008, 854, 862, 863, 864, 866, 867, 868 and 874. The order is ਸੁਹਰਾਵਰਦੀ and the Baghdad teacher is ਸ਼ਹਾਬੁੱਦੀਨ ਉਮਰ ਸੁਹਰਾਵਰਦੀ. No earlier answer position or ID changed.
+
+## GAP-936 through GAP-983
+
+The 48 additions bring the chapter to 2,099 concepts per language. Each row has four choices and a localized explanation. The earlier IDs and answer keys are unchanged.
+
+| IDs | CP | Coverage and references |
+| --- | --- | --- |
+| 936–941 | 023 | [Jhumar and its rhythms](https://punjabipedia.org/topic.aspx?txt=ਝੁੰਮਰ), [Sammi](https://punjabipedia.org/topic.aspx?txt=ਲੋਕ+ਨਾਚ), [Luddi](https://punjabipedia.org/topic.aspx?txt=ਲੁੱਡੀ), [Malwai Giddha](https://sifa.in/our-courses/), [Dhamal](https://punjabipedia.org/topic.aspx?txt=ਧਮਾਲ) |
+| 942–948 | 023 | [A. Biswas, Indian Costumes, Kunran inventory](https://www.cuttersguide.com/pdf/References/Indian%20Costumes%20by%20Biswas%2C%20A%20%28Arabinda%29%2C%201925.pdf#page=116), [ornaments in folk songs](https://punjabipedia.org/topic.aspx?txt=ਸੁਹਾਗ) |
+| 949–955 | 023 | [CEPT University, Punjabi household objects](https://artsandculture.google.com/story/cQWh2Xik0ZEXKw), [chhaj](https://artsandculture.google.com/asset/chhaj-winnower/5AHVwkGz-Md0ag), [innu](https://punjabipedia.org/topic.aspx?txt=ਇੰਨੂੰ), [chati](https://punjabipedia.org/topic.aspx?txt=ਚਾਟੀ) |
+| 956–958 | 023 | [Jhagga](https://punjabipedia.org/topic.aspx?txt=ਝੱਗਾ), [sutthan](https://punjabipedia.org/topic.aspx?txt=ਸਲਵਾਰ), [ghagra](https://punjabipedia.org/topic.aspx?txt=ਘਗਰਾ) |
+| 959–963 | 023 | [Phulkari of Punjab, techniques and types](https://www.jvwu.ac.in/Phulakari%20of%20Punjab.pdf), [Darshan Dwar](https://artsandculture.google.com/asset/phulkari-chaddar-shawl/SgG2y32QY0Ob_Q) |
+| 964–967 | 003 | [Hoshiarpur district](https://hoshiarpur.nic.in/about-district/), [Pathankot regional setting](https://www.puda.punjab.gov.in/sites/default/files/pathankot_report.pdf#page=10), [Sandal Bar](https://punjabipedia.org/topic.aspx?txt=ਝੁੰਮਰ) |
+| 968–973 | 007 | Ramsar profiles for [Keshopur-Miani](https://rsis.ramsar.org/RISapp/files/RISrep/IN2414RIS_2002_en.pdf) and [Beas Conservation Reserve](https://rsis.ramsar.org/ris/2408) |
+| 974–983 | 022 | [Sahitya Akademi, Punjabi award list](https://sahitya-akademi.gov.in/awards/akademi%20samman_suchi.jsp), genres, authors, works and award chronology |
+
+## GAP-984 through GAP-1023
+
+This set adds 40 questions and brings PGK-001 to 2,139 concepts per language. The GAP identifier uses at least three digits. GAP-999 and GAP-1000 are consecutive, with existing identifiers unchanged.
+
+| IDs | CP | Topic and references |
+| --- | --- | --- |
+| 984–988 | 023 | [Folk songs](https://punjabipedia.org/topic.aspx?txt=ਲੋਕ+ਗੀਤ) including Mahiya, Dhola, Satwara, Sadd and long boliyan |
+| 989–993 | 023 | [Folk instruments](https://punjabipedia.org/topic.aspx?txt=ਲੋਕ+ਸਾਜ਼), construction, playing techniques and Dhadi accompaniment |
+| 994–998 | 008 | [Panjali](https://punjabipedia.org/topic.aspx?txt=ਪੰਜਾਲੀ), [Tangli](https://punjabipedia.org/topic.aspx?txt=ਤੰਗਲੀ), [Punjab Gazetteer, implements](https://dspace.gipe.ac.in/xmlui/bitstream/handle/10973/36641/GIPE-017923.pdf?isAllowed=y&sequence=3#page=175), [traditional tools](https://punjabipedia.org/topic.aspx?txt=ਜਟਕੇ+ਸੰਦ) |
+| 999–1003 | 023 | [Game songs](https://punjabipedia.org/topic.aspx?txt=ਖੇਡ+ਗੀਤ), [Pithu](https://punjabipedia.org/topic.aspx?txt=ਪਿੱਠੂ), [Shtapu](https://punjabipedia.org/topic.aspx?txt=ਸ਼ਟਾਪੂ), [Gulli](https://punjabipedia.org/topic.aspx?txt=ਗੁੱਲੀ) |
+| 1004–1008 | 023 | [Turban styles](https://www.tribuneindia.com/news/amritsar/turbaned-glory-363169/amp), [Patiala salwar](https://en.wikipedia.org/wiki/Patiala_salwar), [Sainchi](https://punjabipedia.org/topic.aspx?txt=ਕਸੀਦਾਕਾਰੀ), [Malwa embroidery](https://doczz.net/doc/3904890/embroidery---board-of-intermediate-education-ap) |
+| 1009–1013 | 023 | [Regional ornaments](https://punjabipedia.org/topic.aspx?txt=ਗਹਿਣੇ) including arsi, hath-phull, tagri and chhabba |
+| 1014–1018 | 022 | [Punjabi poetry and qissas](https://punjabipedia.org/topic.aspx?txt=ਪੰਜਾਬੀ+ਕਵਿਤਾ), [Puran](https://punjabipedia.org/topic.aspx?txt=ਪੂਰਨ), [Hashim](https://punjabipedia.org/topic.aspx?txt=ਹਾਸ਼ਮ) |
+| 1019–1023 | 026 | District portals for [Mansa](https://mansa.nic.in/about-district/), [Faridkot](https://faridkot.nic.in/about-district/), [Fazilka](https://fazilka.nic.in/tourist-place/sadqi-retreat-ceremony/), [Sangrur](https://sangrur.nic.in/tourist-place/banasar-bagh-sangrur/), [Bathinda](https://bathinda.nic.in/tourist-place/chetak-park/) |
+
+## GAP-1024 through GAP-1063
+
+This batch adds 40 concepts per language. The chapter now has 2,179 concepts in each language, including 1,092 core, 24 matching and 1,063 gap questions. Each answer position is used ten times in this batch.
+
+### CP-026 district geography
+
+Each row identifies the district portal used for the question. For cross-district choices, consult the corresponding district rows as well. These are administrative locations and may need revision if boundaries change.
+
+| GAP | District portal |
+| --- | --- |
+| 1024 | [Amritsar](https://amritsar.nic.in/tehsil-sub-tehsil/) |
+| 1025 | [Barnala](https://barnala.gov.in/about-district/administration/) |
+| 1026 | [Bathinda](https://bathinda.nic.in/administrative-setup/) |
+| 1027 | [Faridkot](https://faridkot.nic.in/administrative-setup/tehsil-sub-tehsil/) |
+| 1028 | [Fatehgarh Sahib](https://fatehgarhsahib.nic.in/administrative-setup/) |
+| 1029 | [Fazilka](https://fazilka.nic.in/subdivision-blocks/) |
+| 1030 | [Ferozepur](https://ferozepur.nic.in/tehsil/) |
+| 1031 | [Gurdaspur](https://gurdaspur.nic.in/tehsil/) |
+| 1032 | [Hoshiarpur](https://hoshiarpur.nic.in/tehsils/) |
+| 1033 | [Jalandhar](https://jalandhar.nic.in/tehsil/) |
+| 1034 | [Kapurthala](https://kapurthala.gov.in/administrative-setup/) |
+| 1035 | [Ludhiana](https://ludhiana.nic.in/administration/tehsil/) |
+| 1036 | [Malerkotla](https://malerkotla.nic.in/subdivision-blocks/) |
+| 1037 | [Mansa](https://mansa.nic.in/administrative-setup/) |
+| 1038 | [Moga](https://moga.nic.in/about-district/administrative-setup/tehsils-sub-divisions/) |
+| 1039 | [Pathankot](https://pathankot.nic.in/subdivision-blocks/) |
+| 1040 | [Patiala](https://patiala.nic.in/subdivision-blocks/) |
+| 1041 | [Rupnagar](https://rupnagar.nic.in/subdivision-blocks/) |
+| 1042 | [Sahibzada Ajit Singh Nagar](https://sasnagar.nic.in/subdivisions-blocks/) |
+| 1043 | [Sangrur](https://sangrur.nic.in/administrative-setup/subdivision-blocks/) |
+| 1044 | [Shaheed Bhagat Singh Nagar](https://nawanshahr.nic.in/sub-division-blocks/) |
+| 1045 | [Sri Muktsar Sahib](https://muktsar.nic.in/subdivision-blocks/) |
+| 1046 | [Tarn Taran](https://tarntaran.nic.in/administrative-setup/) |
+
+### CP-023 folk culture and CP-022 literature
+
+| GAP | Punjabi University reference and coverage |
+| --- | --- |
+| 1047–1049 | [Katni](https://punjabipedia.org/topic.aspx?txt=ਕੱਤਣੀ), [atern](https://punjabipedia.org/topic.aspx?txt=ਅਟੇਰਨ) and [malh](https://punjabipedia.org/topic.aspx?txt=ਮਾਲ੍ਹ) in cotton spinning |
+| 1050–1052 | [Weaving](https://punjabipedia.org/topic.aspx?txt=ਖੱਡੀ), [cotton fibre and seeds](https://punjabipedia.org/topic.aspx?txt=ਰੂੰਈ), [Til Patra embroidery](https://punjabipedia.org/topic.aspx?txt=ਕਸੀਦਾਕਾਰੀ) |
+| 1053–1054 | [Punjabi riddles](https://punjabipedia.org/topic.aspx?txt=ਬੁਝਾਰਤਾਂ), the oral tradition and interpretation of imagery |
+| 1055 | [Winding skeins](https://punjabipedia.org/topic.aspx?txt=ਅਟੇਰਨ) and [weaving](https://punjabipedia.org/topic.aspx?txt=ਖੱਡੀ) |
+| 1056–1060 | [Ishwar Chander Nanda](https://punjabipedia.org/topic.aspx?txt=ਈਸ਼ਵਰ+ਚੰਦਰ+ਨੰਦਾ) and [Balwant Gargi](https://punjabipedia.org/topic.aspx?txt=ਗਾਰਗੀ+ਬਲਵੰਤ), theatre, adaptations, genres and social themes |
+| 1061–1063 | [Punjabi novels](https://punjabipedia.org/topic.aspx?txt=ਪੰਜਾਬੀ+ਨਾਵਲ) by Jaswant Singh Kanwal, Gurdial Singh and Nanak Singh |
+
+## GAP-1064–1099
+
+These 36 additions bring each language to 2,215 questions across 26 checkpoints. The total includes 1,092 core questions, 24 matching questions and 1,099 gap questions.
+
+| GAP IDs | Checkpoint | Coverage and references |
+| --- | --- | --- |
+| 1064–1067 | CP-004 | River origins and confluences. [Chenab](https://hpforest.gov.in/storage/files/1/pdf/DPR/Chenab/Chenab%20Overview.pdf#page=34), [Kullu](https://himachaltourism.gov.in/wp-content/uploads/2024/07/IEE-Report-Wellness-Centre-at-Kullu-110724.pdf#page=48), [Central Water Commission](https://cwc.gov.in/sites/default/files/Reassessment%20of%20Water%20Availability-Volume-II%20November18.pdf#page=38) |
+| 1068–1073 | CP-005 | Canal branches and water diversion. [Gurdaspur](https://gurdaspur.nic.in/geographical-area/), [Bathinda](https://puda.punjab.gov.in/sites/default/files/BTD_rpt_2011.pdf#page=79), [Beas–Sutlej Link](https://bbmb.gov.in/writereaddata/Portal/Infocus/144_1_EOI_HYDRAULIC_GATES.pdf#page=2), [Nangal](https://www.bbmb.gov.in/writereaddata/images/drip/bbmb_pst_nangal_dam_18022020.pdf#page=7) |
+| 1074–1077 | CP-003 | Landforms and settlements. [Gurdaspur](https://gurdaspur.nic.in/geographical-area/), [Bathinda](https://puda.punjab.gov.in/sites/default/files/BTD_rpt_2011.pdf#page=16), [Rupnagar](https://rupnagar.nic.in/about-district/) |
+| 1078–1083 | CP-023 | Traditional foods. [ਚੂਰੀ](https://punjabipedia.org/topic.aspx?txt=ਚੂਰੀ), [ਪੂੜਾ](https://punjabipedia.org/topic.aspx?txt=ਪੂੜਾ), [ਪਿੰਨੀ](https://punjabipedia.org/topic.aspx?txt=ਪਿੰਨੀ), [ਸੱਤੂ](https://punjabipedia.org/topic.aspx?txt=ਸੱਤੂ), [ਘੁੰਘਣੀਆਂ ਸਿੰਘ](https://punjabipedia.org/topic.aspx?txt=ਘੁੰਘਣੀਆਂ+ਸਿੰਘ), [ਪੰਜੀਰੁ](https://punjabipedia.org/topic.aspx?txt=ਪੰਜੀਰੁ) |
+| 1084–1089 | CP-023 | Folk tales. [ਹੀਰ](https://punjabipedia.org/topic.aspx?txt=ਹੀਰ), [ਸੈਦਾ](https://punjabipedia.org/topic.aspx?txt=ਸੈਦਾ), [ਸੋਹਣੀ ਮਹੀਂਵਾਲ](https://punjabipedia.org/topic.aspx?txt=ਸੋਹਣੀ+ਮਹੀਂਵਾਲ), [ਬੱਕੀ](https://punjabipedia.org/topic.aspx?txt=ਬੱਕੀ), [ਚਨਾਬ ਝਨਾਂ](https://punjabipedia.org/topic.aspx?txt=ਚਨਾਬ+ਝਨਾਂ), [ਪੂਰਨ ਭਗਤ](https://punjabipedia.org/topic.aspx?txt=ਪੂਰਨ+ਭਗਤ) |
+| 1090–1093 | CP-023 | Metalwork and woodcraft. [UNESCO](https://ich.unesco.org/en/RL/traditional-brass-and-copper-craft-of-utensil-making-among-the-thatheras-of-jandiala-guru-punjab-india-00845), [Hoshiarpur](https://hoshiarpur.nic.in/handicraft/) |
+| 1094–1099 | CP-022 | Punjabi poetry and literary movements. [ਪੰਜਾਬੀ ਕਵਿਤਾ](https://punjabipedia.org/topic.aspx?txt=ਪੰਜਾਬੀ+ਕਵਿਤਾ), [ਪਾਸ਼](https://punjabipedia.org/topic.aspx?txt=ਪਾਸ਼), [ਅੰਮ੍ਰਿਤਾ ਪ੍ਰੀਤਮ](https://punjabipedia.org/topic.aspx?txt=ਅੰਮ੍ਰਿਤਾ+ਪ੍ਰੀਤਮ) |
+
+## GAP-1100–1120
+
+These 21 additions bring the chapter to 2,236 questions per language. Wedding customs vary by family and locality. The two folk beliefs describe recorded practices.
+
+| GAP IDs | Checkpoint | Coverage and references |
+| --- | --- | --- |
+| 1100–1102 | CP-023 | Traditional occupations. [Punjab Gazetteer](https://ignca.gov.in/Asi_data/30658.pdf#page=175), [ਜੁਲਾਹਾ](https://punjabipedia.org/topic.aspx?txt=ਜੁਲਾਹਾ) |
+| 1103–1104 | CP-023 | Village life. [ਛਿੰਝ](https://punjabipedia.org/topic.aspx?txt=ਛਿੰਝ) and [ਪੰਚਾਇਤ](https://punjabipedia.org/topic.aspx?txt=ਪੰਚਾਇਤ+%28panchayat%29) |
+| 1105–1107 | CP-023 | [Wedding rituals](https://en.wikipedia.org/wiki/Punjabi_wedding_traditions), [welcoming the couple](https://www.andaazfashion.com/blog/ultimate-guide-to-punjabi-wedding-traditions/) |
+| 1108–1109 | CP-023 | Folk beliefs. [ਲੋਕ-ਵਿਸ਼ਵਾਸ](https://punjabipedia.org/topic.aspx?txt=ਲੋਕ-ਵਿਸ਼ਵਾਸ), [ਸਿਕਲੀਗਰ](https://punjabipedia.org/topic.aspx?txt=ਸਿਕਲੀਗਰ) |
+| 1110–1112 | CP-024 | Regional fairs. [ਜਰਗ](https://punjabipedia.org/topic.aspx?txt=ਜਰਗ), [Bathinda district](https://bathinda.nic.in/tourist-place/maisar-khana-temple/), [Batala](https://mcbatala.punjab.gov.in/Home/AboutUs?lng=en&mcid=1014), [Tourism events](https://www.nidhi.tourism.gov.in/home/events-list) |
+| 1113–1115 | CP-021 | Regional speech. [ਦੁਆਬੀ](https://punjabipedia.org/topic.aspx?txt=ਦੁਆਬੀ), [ਮਲਵਈ](https://punjabipedia.org/topic.aspx?txt=ਮਲਵਈ), [ਪੁਆਧੀ](https://punjabipedia.org/topic.aspx?txt=ਪੁਆਧੀ) |
+| 1116–1120 | CP-022 | Autobiography, drama, short stories, poetry and novels. [Sahitya Akademi awards, Punjabi section](https://sahitya-akademi.gov.in/awards/akademi%20samman_suchi.jsp) |
+
+## GAP-1121–1140
+
+These 20 additions bring the chapter to 2,256 questions per language. Soil terms and soil problems are specific to the districts named in the questions.
+
+| GAP IDs | Checkpoint | Coverage and references |
+| --- | --- | --- |
+| 1121–1123 | CP-023 | Kitchen utensils. [ਪਰਾਤ](https://punjabipedia.org/topic.aspx?txt=ਪਰਾਤ), [ਕੁੜ](https://punjabipedia.org/topic.aspx?txt=ਕੁੜ), [ਘੜਾ](https://punjabipedia.org/topic.aspx?txt=ਘੜਾ) |
+| 1124–1126 | CP-023 | [Punjabi kinship terms and relationships](https://languageinindia.com/aug2010/punjabiurdukinshipterms.pdf#page=5) |
+| 1127–1129 | CP-023 | [ਬੀਨ](https://punjabipedia.org/topic.aspx?txt=ਬੀਨ), [dhol sticks](https://caleidoscope.in/art-culture/bhangra-dance-of-punjab), [bugchu](https://www.kfaccanada.com/tradition.php) |
+| 1130–1131 | CP-023 | [Amritsari kulcha](https://hcikl.gov.in/pdf/menu/NewsletterNov.pdf#page=8), [winter food pairing](https://indembangola.gov.in/pdf/Newsletter/Bharat_Darshan_English_Jul_Aug_Sept_2023.pdf#page=9) |
+| 1132–1134 | CP-008 | Agricultural vocabulary. [ਲਾਬ](https://punjabipedia.org/topic.aspx?txt=ਲਾਬ), [ਖਲਵਾੜਾ](https://punjabipedia.org/topic.aspx?txt=ਖਲਵਾੜਾ), [ਤੂੜੀ](https://punjabipedia.org/topic.aspx?txt=ਤੂੜੀ), [ਤੁੱਕਾ](https://punjabipedia.org/topic.aspx?txt=ਤੁੱਕਾ) |
+| 1135–1137 | CP-003 | Soil types and conditions. [Amritsar master plan](https://puda.punjab.gov.in/sites/default/files/AMT_rpt_2011.pdf#page=29), [Central Ground Water Board district profile](https://www.cgwb.gov.in/old_website/District_Profile/Punjab/Muktsar.pdf#page=9) |
+| 1138–1140 | CP-005 | [Rotational irrigation](https://www.nwapune.gov.in/Module%207/English%20Material/Module%207%20English%20Version/7.2-Eng%20Narrative-Water%20measurement%20and%20distribution-RKA%20-.pdf#page=2), [Punjab Water Resources](https://esinchai.punjab.gov.in/), [ਆਡ](https://punjabipedia.org/topic.aspx?txt=ਆਡ), [ਹਲਟ](https://punjabipedia.org/topic.aspx?txt=ਹਲਟ), [ਪਾੜਛਾ](https://punjabipedia.org/topic.aspx?txt=ਪਾੜਛਾ) |
+
+## GAP-1141–1160
+
+These 20 additions bring the chapter to 2,276 questions per language across 26 checkpoints. The rainfall share is a rounded climate estimate.
+
+| GAP IDs | Checkpoint | Coverage and references |
+| --- | --- | --- |
+| 1141–1143 | CP-007 | [Punjab forest types, species and plantations](https://nationalcampa.nic.in/dashboard/APOPDF/682ad3db022ca.pdf#page=40) |
+| 1144–1146 | CP-007 | [Abohar land ownership](https://moef.gov.in/uploads/2018/03/MOM-30-NBWL-04.09.2013.pdf#page=18), [Kathlour](https://pathankot.nic.in/tourist-place/kathlour-wildlife-sanctuary/), [Bir Dosanjh](https://moef.gov.in/uploads/2017/06/Bir%20Dosanjh%20Wildlife%20Sanctuary%2C%20Punjab.pdf#page=12) |
+| 1147–1149 | CP-006 | [Rainfall and western disturbances](https://cgwb.gov.in/cgwbpnm/public/uploads/documents/1743586755819187488file.pdf#page=14), [hot winds](https://cdn.s3waas.gov.in/s35ec91aac30eae62f4140325d09b9afd0/uploads/2026/03/17739182336823.pdf#page=19) |
+| 1150–1152 | CP-024 | [Nurmahal Sarai](https://ignca.gov.in/Asi_data/84884.pdf#page=176), [Moorish Mosque](https://kapurthala.gov.in/kapurthala-places/), [Qila Mubarak murals](https://patiala.nic.in/architecture/) |
+| 1153–1154 | CP-024 | Traditional architecture. [ਡਿਉਢੀ](https://punjabipedia.org/topic.aspx?txt=ਡਿਉਢੀ), [ਬਾਉਲੀ](https://punjabipedia.org/topic.aspx?txt=ਬਾਉਲੀ) |
+| 1155–1157 | CP-023 | Folk theatre characters, formats and props. [ਨਕਲਾਂ](https://punjabipedia.org/topic.aspx?txt=ਨਕਲਾਂ) |
+| 1158–1160 | CP-022 | [Sahitya Akademi awards in Punjabi](https://sahitya-akademi.gov.in/awards/akademi%20samman_suchi.jsp), [ਜਗਤਾਰ](https://punjabipedia.org/topic.aspx?txt=ਜਗਤਾਰ) |
+
+## GAP-1161–1225
+
+These 65 additions brought PGK-001 to 2,341 questions per language. That subtotal included 1,092 core questions, 24 matching questions and 1,225 gap questions. City nicknames are popular usage. Jewellery terms reflect recorded Punjabi and regional traditions and can vary by locality.
+
+| GAP IDs | Checkpoint | Coverage and references |
+| --- | --- | --- |
+| 1161–1163 | CP-009 | [Kapurthala production](https://rcf.indianrailways.gov.in/), [Railway Board history](https://rb.indianrailways.gov.in/public/cms/viewContents?documentMasterId=13698), [Patiala name change](https://rb.indianrailways.gov.in/uploads/directorate/eff_res/Gazette_notification/Gazette-Notification-DMW-PLW.pdf#page=4) |
+| 1164–1167 | CP-009 | [Dhariwal](https://dcmsme.gov.in/old/dips/Gurdaspur.pdf#page=11), [Phagwara](https://mcphagwara.punjab.gov.in/Home/AboutUs?lng=en&mcid=1009), [Fertilizer units](https://ibm.gov.in/writereaddata/files/17690756386971f3b675b8aFINAL_IMYB2024_as_on_21.01.2026.pdf#page=222), [Malerkotla in the 2011 Sangrur handbook](https://censusindia.gov.in/nada/index.php/catalog/1016/download/3078/DH_2011_0319_PART_A_DCHB_SANGRUR.pdf#page=104) |
+| 1168–1171 | CP-009 | [Punjab State Cooperative Bank](https://apex.pbcoopbank.in/wp-content/uploads/2023/09/ANNUAL-REPORT-ENG-2021-22-30082022.pdf#page=2), [RBI credit structure](https://www.rbi.org.in/scripts/FS_Overview.aspx?fn=2755), [Dairy cooperatives](https://www.verka.coop/wp-content/uploads/2020/05/59.pdf#page=2), [MILKFED history](https://verka.coop/about-us/) |
+| 1172–1175 | CP-009 | [MARKFED brands and units](https://markfedpunjab.com/markfed/wp-content/uploads/2025/10/TenderDocument_SuperStockiest.pdf#page=10), [SUGARFED history](https://punjabsugarfed.in/history/) |
+| 1176–1179 | CP-022 | [The Tribune after Partition](https://www.tribuneindia.com/news/the-visionary-man-behind-the-tribune/), [Language editions](https://www.tribuneindia.com/news/uncategorized/45-years-of-public-spirited-journalism-in-hindi-punjabi-535113/), [Punjabi Tribune founding editor](https://www.tribuneindia.com/news/archive/comment/trip-down-40-yrs-of-punjabi-tribune-637344), [Sadhu Singh Hamdard](https://punjabipedia.org/topic.aspx?txt=ਸਾਧੂ+ਸਿੰਘ+ਹਮਦਰਦ) |
+| 1180–1186 | CP-022 | [Sikh journalism](https://punjabipedia.org/topic.aspx?txt=ਸਿੱਖ+ਪੱਤਰਕਾਰੀ), [Bhai Vir Singh](https://www.tribuneindia.com/news/punjab/bhai-vir-singh-father-of-modern-punjabi-literature-457431/), [Punjabi literary magazines](https://www.tribuneindia.com/news/archive/arts/punjabi-cover-story-then-and-now-306712) |
+| 1187–1191 | CP-026 | [Kapurthala](https://kapurthala.gov.in/about-district/), [Ludhiana](https://mcludhiana.gov.in/About.aspx), [Bathinda](https://rlda.indianrailways.gov.in/works/uploads/File/Bathinda%20Cantt..pdf#page=7), [Mandi Gobindgarh](https://www.greentribunal.gov.in/sites/default/files/news_updates/REPLY%20BY%20PPCB%20IN%20OA%20NO.%20295%20of%202023%20Dimpal%20Kumar%20VS%20State%20of%20Punjab%20%26%20Ors..pdf#page=53), [Chandigarh](https://chandigarh.gov.in/about-us) |
+| 1192–1199 | CP-023 | [ਸੱਗੀ](https://punjabipedia.org/topic.aspx?txt=ਸੱਗੀ), [ਗਹਿਣੇ](https://punjabipedia.org/topic.aspx?txt=ਗਹਿਣੇ) |
+| 1200–1204 | CP-023 | [Surinder Kaur](https://punjabipedia.org/topic.aspx?txt=ਸੁਰਿੰਦਰ+ਕੌਰ), [Prakash Kaur](https://punjabipedia.org/topic.aspx?txt=ਪ੍ਰਕਾਸ਼+ਕੌਰ), [Yamla Jatt](https://en.wikipedia.org/wiki/Lal_Chand_Yamla_Jatt), [Kuldeep Manak](https://en.wikipedia.org/wiki/Kuldeep_Manak), [Dev Tharike Wala](https://www.tribuneindia.com/news/punjab/noted-lyricist-tharikewala-passes-away-364499/amp) |
+| 1205–1207 | CP-023 | [K. Deep and Jagmohan Kaur](https://indianexpress.com/article/india/noted-punjabi-singer-k-deep-of-mai-mohna-fame-passes-away-6842877/), [Gurdas Maan](https://indianexpress.com/article/cities/chandigarh/maan-of-all-seasons/), [Kavishari](https://punjabipedia.org/topic.aspx?txt=ਕਵੀਸ਼ਰੀ), [Karnail Singh Paras](https://www.tribuneindia.com/news/archive/punjab/punjabi-writer-in-canada-dead-424082/) |
+| 1208–1212 | CP-023 | [Nanak Naam Jahaz Hai](https://indianexpress.com/article/cities/chandigarh/re-release-of-nanak-naam-jahaz-hai-aims-to-help-youths-reconnect-with-film-message/lite/), [Chann Pardesi](https://www.tribuneindia.com/news/entertainment/as-chann-pardesi-completes-40-years-of-its-release-chaanan-singh-sidhu-and-simran-sidhu-repackage-this-cinematic-gem-395251/), [Adaptations of Gurdial Singh](https://www.tribuneindia.com/news/archive/community/films-on-gurdial-s-novels-won-national-awards-281287/), [59th National Film Awards](https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=80734) |
+| 1213–1216 | CP-023 | [Cannes programme](https://www.festival-cannes.com/en/f/chauthi-koot/), [Waryam Singh Sandhu stories](https://indianexpress.com/article/entertainment/bollywood/masaan-chauthi-koot-make-it-to-cannes-film-festival/lite/), [Qissa](https://indianexpress.com/article/entertainment/screen/nfdcs-qissa-to-release-on-september-26/), [Harjeeta](https://indianexpress.com/article/cities/chandigarh/harjeeta-national-award-best-punjabi-film-harjeet-singh-tuli-hockey-world-cup-5893839/) |
+| 1217–1219 | CP-023 | [62nd awards](https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=117636), [67th awards](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1706663&lang=2&reg=48), [70th awards](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2045960&lang=2&reg=48), [Harjeeta director](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1581667&lang=2&reg=48) |
+| 1220–1225 | CP-009 | [Voluntary societies](https://www.cooperation.gov.in/sites/default/files/2024-03/Final_National_Cooperative_Database_023.pdf#page=21), [Early registrations](https://www.cooperation.gov.in/sites/default/files/2022-12/History_of_cooperatives_Movement.pdf#page=2), [Punjab agricultural development bank history](https://pscadb.in/who-we-are/), [Short-term credit tiers](https://www.rbi.org.in/scripts/FS_Overview.aspx?fn=2755) |
+
+## GAP-1226–1258
+
+These 33 additions bring PGK-001 to 2,374 questions in each language. The 1,092 core questions and 24 matching questions are unchanged.
+
+| GAP | Checkpoint | Source |
+|---|---|---|
+| 1226 | CP-011 | [Wazirabad postal station](https://doam.gov.pk/public/sites/10106) |
+| 1227 | CP-011 | [Sher Shah’s currency](https://cdnbbsr.s3waas.gov.in/s3d79c6256b9bdac53a55801a066b70da3/uploads/2020/10/2020101450-1.pdf#page=405) |
+| 1228 | CP-011 | [Lahore carpet workshop](https://artsandculture.google.com/asset/mughal-carpet-from-shah-jahan-s-era/XAHGLXjbDmLMkA) |
+| 1229–1230 | CP-011 | [Wazir Khan endowments](https://next.archnet.org/publications/14973) |
+| 1231–1232 | CP-011 | [Sarais and caravan routes](https://cdn1.byjus.com/wp-content/uploads/2020/03/Medieval-India-Satish-Chandra.pdf#page=23) |
+| 1233 | CP-011 | [Paper production](https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol01_2_7_SAKGhori.pdf#page=5) |
+| 1234–1235 | CP-017 | [Mansa conference and officers](https://censusindia.gov.in/nada/index.php/catalog/987/download/2962/DH_2011_0312_PART_B_DCHB_BATHINDA.pdf#page=22) |
+| 1236–1237 | CP-017 | [Kirti and the Kisan Sabha](https://eos.learnpunjabi.org/KIRTI%20KISAN%20SABHA.html) |
+| 1238 | CP-017 | [DAV leadership](https://davcmc.net.in/File/5/FINAL_DAV%20Performance%20Analysis%20inner%20pages.pdf#page=11) |
+| 1239–1240 | CP-017 | [Nirankari teaching and succession](https://www.egyankosh.ac.in/bitstream/123456789/20003/1/Unit-19.pdf#page=2) |
+| 1241–1242 | CP-021 | [Punjabi script directions](https://learnpunjabi.org/pdf/icon2014_goa.pdf#page=1) |
+| 1243 | CP-021 | [Takri](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-15/) |
+| 1244 | CP-021 | [Landa family](https://www.unicode.org/L2/L2010/10011-landa-roadmap.pdf#page=1) |
+| 1245 | CP-022 | [One-act drama](https://pjss.puchd.ac.in/issues/pjss-vol-viii-2021spl.pdf#page=43) |
+| 1246 | CP-022 | [Balraj Sahni](https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A8%BE%E0%A8%B9%E0%A8%A8%E0%A9%80++%E0%A8%AC%E0%A8%B2%E0%A8%B0%E0%A8%BE%E0%A8%9C) |
+| 1247 | CP-022 | [Punjabi essays](https://punjabipedia.org/topic.aspx?txt=%E0%A8%B2%E0%A9%87%E0%A8%96) |
+| 1248 | CP-022 | [Dhani Ram Chatrik](https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%A7%E0%A8%A8%E0%A9%80+%E0%A8%B0%E0%A8%BE%E0%A8%AE+%E0%A8%9A%E0%A8%BE%E0%A8%A4%E0%A9%8D%E0%A8%B0%E0%A8%BF%E0%A8%95) |
+| 1249–1250 | CP-008 | [Direct seeding and irrigation](https://pau.edu/content/ccil/pf/pp_kharif.pdf#page=35) |
+| 1251–1252 | CP-008 | [Straw management equipment](https://icar.gov.in/sites/default/files/2025-12/October_2025%20Indian%20Farming.pdf#page=9) |
+| 1253 | CP-008 | [Zero-till drill](https://icar.gov.in/sites/default/files/inline-files/RabiAdvisoriesfor2014.pdf#page=3) |
+| 1254 | CP-025 | [Pingalwara](https://pingalwara.org/about-us/) |
+| 1255 | CP-025 | [Khorana](https://home.iitm.ac.in/ilc/DNA/tamil_dnaftb/22/bio-2.html) |
+| 1256 | CP-025 | [Sobha Singh](https://www.sobhasinghartist.in/life-history.html) |
+| 1257 | CP-025 | [Gatka](https://www.cbse.gov.in/cbsenew/ebooks/9_Martial_Arts_old.pdf#page=7) |
+| 1258 | CP-025 | [Circle kabaddi](https://www.ikfkabaddi.org/images/new-IKF_Rules.pdf?v=20261208#page=60) |
+
+## GAP-1259–1264
+
+Six additions bring the chapter to 2,380 per language.
+
+- 1259 • CP-005 • [Ropar headworks, p. 150](https://www.ieindia.org/webui/ajax/Downloads/WebUI_PDF/Technical_Volume_Pdf/ATV_CVDB.pdf#page=150)
+- 1260 • CP-005 • [NIC Punjab, Ferozepur canal circle, p. 23](https://cdnbbsr.s3waas.gov.in/s3f8bf09f5fceaea80e1f864a1b48938bf/uploads/2023/06/2023060892.pdf#page=23)
+- 1261 • CP-009 • [Railways, Eastern Freight Corridor starting point](https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=116557)
+- 1262 • CP-009 • [CBIC, Dhandari Kalan, p. 6](https://www.icegate.gov.in/sites/default/files/2024-02/CFS%20Sites%20of%20CBIC%20Added%20in%20MRTG%20-%205th%20Feb%202024.pdf#page=6)
+- 1263 • CP-026 • [Jalandhar, Adampur civil enclave, p. 2](https://cdn.s3waas.gov.in/s30c74b7f78409a4022a2c4c5a5ca3ee19/uploads/2025/03/2025030441.pdf#page=2)
+- 1264 • CP-026 • [MSME Punjab profile, Bathinda airport, p. 22](https://dcmsme.gov.in/dips/state_wise_profile_16-17/State%20Profile%20of%20Punjab.pdf#page=22)
+
+## GAP-1265–1272
+
+The chapter now has 2,388 questions per language.
+
+- 1265 • CP-010 • [National Monuments Authority, Sanghol, fig. 6.5](https://nma.gov.in/showfile.php?lang=2&level=1&lid=1448&ls_id=1177&nma_type=0#page=37)
+- 1266–1267 • CP-015 • [B. J. Hasrat, Life and Times of Ranjit Singh, p. 296, Kardar](https://apnaorg.com/books/english/2025-March/book-15/15-History-Life%20and%20Times%20of%20Ranjit%20Singh-Bikramjit%20Hasrat.pdf#page=310)
+- 1268 • CP-016 • [Aitchison, Treaty of Lahore, articles IV–V](https://www.belkhariya.com/evidence/aitchison-treaty-lahore-1846-pp51-54.pdf#page=1)
+- 1269 • CP-018 • [Riots, Refugees and Rehabilitation, PDF p. 175, valuation of land](https://gurmatveechar.com/books/English_Books/English_Thesis_Papers/Riots.refugees.and.rehabilitation.a.case.study.of.Punjab.1946-56.%28GurmatVeechar.com%29.pdf#page=175)
+- 1270–1271 • CP-018 • [J. S. Grewal, The Sikhs of the Punjab, chapter 9, resettlement](https://doi.org/10.1017/CHOL9780521268844.011)
+- 1272 • CP-023 • [Encyclopedia of Art, Sainchi Phulkari, narrative scenes](https://imp-art.org/articles/sainchi-phulkari/)
+
+## GAP-1273–1292 · 2,408 questions per language
+
+The 2026 Kila Raipur question remains a dated sports event. Reassess it during current affairs rollover.
+
+- 1273 · CP-002 · [mansa.nic.in](https://mansa.nic.in/administrative-setup/)
+- 1274 · CP-003 · [cdn.s3waas.gov.in](https://cdn.s3waas.gov.in/s3c5ab0bc60ac7929182aadd08703f1ec6/uploads/2024/10/2024101098.pdf#page=156)
+- 1275 · CP-004 · [hpforest.gov.in](https://hpforest.gov.in/storage/files/1/pdf/DPR/Satluj/Sutlej%20Volume-I.pdf#page=333)
+- 1276 · CP-005 · [www.cgwb.gov.in](https://www.cgwb.gov.in/old_website/District_Profile/Punjab/JALANDHAR.pdf#page=8)
+- 1277 · CP-006 · [indiaclimatechange.com](https://indiaclimatechange.com/wp-content/uploads/2025/03/Punjab.pdf#page=106)
+- 1278 · CP-008 · [punjab.gov.in](https://punjab.gov.in/wp-content/uploads/2020/11/GUIDELINES-GROUNDWATER-12-Nov-.pdf#page=12)
+- 1279 · CP-009 · [www.jpcycle.net](https://www.jpcycle.net/)
+- 1280 · CP-011 · [epgp.inflibnet.ac.in](https://epgp.inflibnet.ac.in/epgpdata/uploads/epgp_content/S000829IC/P001771/M024870/ET/1510392523P10-M25-TheMughal-LandRevenueAdministration-ET.pdf#page=3)
+- 1281 · CP-016 · [www.learnpunjabi.org](https://www.learnpunjabi.org/eos/ANGLO-SIKH%20TREATY%20%28BHYROWAL%20%20OR%20%20BHAROVAL%2C%20DECEMBER%201846%29.html)
+- 1282 · CP-017 · [eos.learnpunjabi.org](https://eos.learnpunjabi.org/PANJAB%20RIYASTI%20PRAJA%20MANDAL%20.html)
+- 1283 · CP-018 · [library.niti.gov.in](https://library.niti.gov.in/cgi-bin/koha/opac-retrieve-file.pl?id=d5d3c45e34a60f7e4467e9d1dd4065c2#page=188)
+- 1284 · CP-019 · [www.indiacode.nic.in](https://www.indiacode.nic.in/bitstream/123456789/6923/1/the_punjab_panchayati_raj_act%2C_1994.pdf#page=19)
+- 1285 · CP-019 · [www.indiacode.nic.in](https://www.indiacode.nic.in/bitstream/123456789/6923/1/the_punjab_panchayati_raj_act%2C_1994.pdf#page=19)
+- 1286 · CP-021 · [prsindia.org](https://prsindia.org/files/bills_acts/acts_states/punjab/1967/1967PN5.pdf#page=3)
+- 1287 · CP-023 · [punjabwiki.com](https://punjabwiki.com/culture/wedding-songs/)
+- 1288 · CP-023 · [www.youtube.com](https://www.youtube.com/watch?v=i4Q9ldWs7K8)
+- 1289 · CP-024 · [papers.iafor.org](https://papers.iafor.org/wp-content/uploads/papers/ecah2022/ECAH2022_64731.pdf#page=1)
+- 1290 · CP-024 · [pau.edu](https://pau.edu/index.php?DO=viewEventDetail&_act=manageEvent&intID=8601)
+- 1291 · CP-025 · [www.kmvjalandhar.ac.in](https://www.kmvjalandhar.ac.in/sitepages/kmv-celebrates-founders-day-the-shakha-vidyalaya-founded-by-lala-devraj-ji-has-now-blossomed-into-world-renowned-institution/)
+- 1292 · CP-006 · [www.sciencedirect.com](https://www.sciencedirect.com/science/article/abs/pii/S2352801X21001752)

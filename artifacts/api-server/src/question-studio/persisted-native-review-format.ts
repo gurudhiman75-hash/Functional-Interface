@@ -1,3 +1,4 @@
+import { hasPgkExtensionSeed } from "./pgk-extension-identity";
 import { createHash } from "node:crypto";
 export type NativeReviewQuestion = {stem:string;explanation:string;options:string[];correctIndex:number};
 export type PersistedNativeVariant =
@@ -46,6 +47,7 @@ export function supportsExactNativeReplay(packageId: unknown): boolean {
 export function hasNativeReplaySeed(payload: Record<string, unknown>): boolean {
   if (payload.provenance === "CONTROLLED_NOVEL") return false;
   if (payload.packageId === "PGK-001") {
+    if (hasPgkExtensionSeed(payload)) return true;
     return /^PGK-001-(?:CP\d{3}-Q\d{3}|QL-\d{3}-R\d{2})$/.test(text(payload.questionId)) &&
       payload.canonicalProblemId === payload.questionId && payload.questionLanguageId === payload.questionId &&
       Boolean(text(payload.cpId) && text(payload.qlId));

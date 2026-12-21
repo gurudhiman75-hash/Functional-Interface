@@ -7,8 +7,8 @@ import {
 const locales = ["en", "hi", "pa"] as const;
 const all = locales.map((l) => generatePgkSyllabusGapReviewV1(l));
 
-assert.equal(PGK_001_SYLLABUS_GAP_CONCEPTS_V1.length, 935);
-for (const rows of all) assert.equal(rows.length, 935);
+assert.equal(PGK_001_SYLLABUS_GAP_CONCEPTS_V1.length, 1292);
+for (const rows of all) assert.equal(rows.length, 1292);
 
 const ids = new Set<string>();
 for (const rows of all) {
@@ -317,8 +317,88 @@ for (const q of all[2]) {
 }
 assert.match(all[2][861].options.join(" "), /ਸ਼ਹਾਬੁੱਦੀਨ ਉਮਰ ਸੁਹਰਾਵਰਦੀ/u);
 
+// Check the new ranges independently of the topic-to-checkpoint map.
+for (const rows of all) {
+  const added = rows.slice(935, 1225);
+  assert.deepEqual(added.map(q => q.cpId), [
+    ...Array(28).fill("PGK-001-CP-023"), ...Array(4).fill("PGK-001-CP-003"),
+    ...Array(6).fill("PGK-001-CP-007"), ...Array(10).fill("PGK-001-CP-022"),
+    ...Array(10).fill("PGK-001-CP-023"), ...Array(5).fill("PGK-001-CP-008"),
+    ...Array(15).fill("PGK-001-CP-023"), ...Array(5).fill("PGK-001-CP-022"),
+    ...Array(5).fill("PGK-001-CP-026"),
+    ...Array(23).fill("PGK-001-CP-026"), ...Array(9).fill("PGK-001-CP-023"),
+    ...Array(8).fill("PGK-001-CP-022"),
+    ...Array(4).fill("PGK-001-CP-004"), ...Array(6).fill("PGK-001-CP-005"),
+    ...Array(4).fill("PGK-001-CP-003"), ...Array(16).fill("PGK-001-CP-023"),
+    ...Array(6).fill("PGK-001-CP-022"),
+    ...Array(10).fill("PGK-001-CP-023"), ...Array(3).fill("PGK-001-CP-024"),
+    ...Array(3).fill("PGK-001-CP-021"), ...Array(5).fill("PGK-001-CP-022"),
+    ...Array(11).fill("PGK-001-CP-023"), ...Array(3).fill("PGK-001-CP-008"),
+    ...Array(3).fill("PGK-001-CP-003"), ...Array(3).fill("PGK-001-CP-005"),
+    ...Array(6).fill("PGK-001-CP-007"), ...Array(3).fill("PGK-001-CP-006"),
+    ...Array(5).fill("PGK-001-CP-024"), ...Array(3).fill("PGK-001-CP-023"), ...Array(3).fill("PGK-001-CP-022"),
+    ...Array(15).fill("PGK-001-CP-009"), ...Array(11).fill("PGK-001-CP-022"),
+    ...Array(5).fill("PGK-001-CP-026"), ...Array(28).fill("PGK-001-CP-023"), ...Array(6).fill("PGK-001-CP-009"),
+  ]);
+  added.forEach((q, i) => assert.equal(q.questionId, `PGK-001-GAP-${936 + i}-${q.locale.toUpperCase()}`));
+}
+
+for (const rows of all) {
+  const latest = rows.slice(1023, 1063);
+  assert.equal(latest.length, 40);
+  assert.equal(new Set(latest.map(q => q.stem)).size, 40);
+  assert.deepEqual([0, 1, 2, 3].map(k => latest.filter(q => q.correctIndex === k).length), [10, 10, 10, 10]);
+}
+
+for (const rows of all) {
+  const batch = rows.slice(1063, 1099);
+  assert.equal(new Set(batch.map(q => q.stem)).size, 36);
+  assert.deepEqual([0, 1, 2, 3].map(k => batch.filter(q => q.correctIndex === k).length), [9, 9, 9, 9]);
+}
+
+for (const rows of all) {
+  const batch = rows.slice(1120, 1225);
+  assert.deepEqual(batch.map(q => q.topic), [
+    ...Array(3).fill("folkObjects"), ...Array(3).fill("kinship"),
+    ...Array(3).fill("folkInstruments"), ...Array(2).fill("traditionalFood"),
+    ...Array(3).fill("farmVocabulary"), ...Array(3).fill("soils"), ...Array(3).fill("irrigation"),
+    ...Array(3).fill("forests"), ...Array(3).fill("wildlifeSanctuaries"), ...Array(3).fill("climate"),
+    ...Array(3).fill("monuments"), ...Array(2).fill("traditionalArchitecture"),
+    ...Array(3).fill("folkTheatre"), ...Array(3).fill("literaryAwards"),
+    ...Array(7).fill("industries"), ...Array(8).fill("cooperatives"), ...Array(11).fill("press"),
+    ...Array(5).fill("cityNames"), ...Array(8).fill("ornaments"),
+    ...Array(8).fill("folkSingers"), ...Array(12).fill("punjabiCinema"), ...Array(6).fill("cooperatives"),
+  ]);
+  const previous = new Set(rows.slice(0, 1120).map(q => q.stem));
+  for (const q of batch) {
+    assert.ok(!previous.has(q.stem), q.questionId);
+    previous.add(q.stem);
+  }
+}
+
+// Syllabus audit additions. Verify checkpoint routing independently of the topic map.
+for (const rows of all) {
+  const cps = [
+    ...Array(8).fill(11), ...Array(7).fill(17), ...Array(4).fill(21),
+    ...Array(4).fill(22), ...Array(5).fill(8), ...Array(5).fill(25),
+    5, 5, 9, 9, 26, 26,
+    10, 15, 15, 16, 18, 18, 18, 23,
+    2, 3, 4, 5, 6, 8, 9, 11, 16, 17, 18, 19, 19, 21, 23, 23, 24, 24, 25, 6,
+  ];
+  const seen = new Set(rows.slice(0, 1225).map(q => q.stem.trim().toLowerCase()));
+  const added = rows.slice(1225);
+  assert.equal(added.length, cps.length);
+  added.forEach((q, i) => {
+    assert.equal(q.questionId, `PGK-001-GAP-${1226 + i}-${q.locale.toUpperCase()}`);
+    assert.equal(q.cpId, `PGK-001-CP-${String(cps[i]).padStart(3, "0")}`);
+    const stem = q.stem.trim().toLowerCase();
+    assert.ok(!seen.has(stem), q.questionId);
+    seen.add(stem);
+  });
+}
+
 // Cross-locale parity.
-for (let i = 0; i < 935; i += 1) {
+for (let i = 0; i < 1292; i += 1) {
   const [e, h, p] = [all[0][i], all[1][i], all[2][i]];
   assert.equal(h.correctIndex, e.correctIndex);
   assert.equal(p.correctIndex, e.correctIndex);
@@ -334,4 +414,4 @@ const pos = [0, 0, 0, 0];
 for (const q of all[0]) pos[q.correctIndex] += 1;
 assert.ok(Math.max(...pos) - Math.min(...pos) <= 1, `answer position skew ${pos.join(",")}`);
 
-console.log("PGK-001 syllabus gap extension: 935 concepts x 3 locales OK", pos.join(","));
+console.log("PGK-001 syllabus gap extension: 1292 concepts x 3 locales OK", pos.join(","));
