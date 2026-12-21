@@ -1,10 +1,10 @@
 # PGK-001 Syllabus Gap Extension V1
 
-Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 1,264 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
+Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 1,272 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
 
 How they are drawn: for a chapter-wide or CP-level request, each slot is filled from the extension pool with probability equal to its share of the pool, and the core selection for a given seed is unchanged. A question-line (QL) selector stays core-only. Gap questions belong to real checkpoints (Adi Granth CP-012, Sufi CP-022, water CP-004, dialects CP-021, movements CP-017, press CP-022, Gurus CP-012, Banda Singh CP-013, treaties and Anglo-Sikh wars CP-016, British Punjab CP-017, Partition and post-independence history CP-018, patronage and Sikh Empire CP-015, crops and Green Revolution CP-008, district history CP-002, chief ministers and governors CP-019, frontier history CP-017, memorials CP-026, crafts CP-023, wetlands CP-007, energy CP-009, eighteenth-century Sikh history CP-014, literature CP-022, life events, social customs and mixed review CP-023, festivals and fairs CP-024, ancient history CP-010, medieval history and Bhakti CP-011, Sikh teachings CP-012), so CP selectors include them. The legacy `PGK-001-MTF-V1` id is still accepted for generation but is no longer listed.
 
-Package: 1,264 multiple-choice concepts x 3 locales (en, hi, pa) = 3,792 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
+Package: 1,272 multiple-choice concepts x 3 locales (en, hi, pa) = 3,816 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
 
 ## Why
 
@@ -464,3 +464,14 @@ Six additions bring the chapter to 2,380 per language.
 - 1262 • CP-009 • [CBIC, Dhandari Kalan, p. 6](https://www.icegate.gov.in/sites/default/files/2024-02/CFS%20Sites%20of%20CBIC%20Added%20in%20MRTG%20-%205th%20Feb%202024.pdf#page=6)
 - 1263 • CP-026 • [Jalandhar, Adampur civil enclave, p. 2](https://cdn.s3waas.gov.in/s30c74b7f78409a4022a2c4c5a5ca3ee19/uploads/2025/03/2025030441.pdf#page=2)
 - 1264 • CP-026 • [MSME Punjab profile, Bathinda airport, p. 22](https://dcmsme.gov.in/dips/state_wise_profile_16-17/State%20Profile%20of%20Punjab.pdf#page=22)
+
+## GAP-1265–1272
+
+The chapter now has 2,388 questions per language.
+
+- 1265 • CP-010 • [National Monuments Authority, Sanghol, fig. 6.5](https://nma.gov.in/showfile.php?lang=2&level=1&lid=1448&ls_id=1177&nma_type=0#page=37)
+- 1266–1267 • CP-015 • [B. J. Hasrat, Life and Times of Ranjit Singh, p. 296, Kardar](https://apnaorg.com/books/english/2025-March/book-15/15-History-Life%20and%20Times%20of%20Ranjit%20Singh-Bikramjit%20Hasrat.pdf#page=310)
+- 1268 • CP-016 • [Aitchison, Treaty of Lahore, articles IV–V](https://www.belkhariya.com/evidence/aitchison-treaty-lahore-1846-pp51-54.pdf#page=1)
+- 1269 • CP-018 • [Riots, Refugees and Rehabilitation, PDF p. 175, valuation of land](https://gurmatveechar.com/books/English_Books/English_Thesis_Papers/Riots.refugees.and.rehabilitation.a.case.study.of.Punjab.1946-56.%28GurmatVeechar.com%29.pdf#page=175)
+- 1270–1271 • CP-018 • [J. S. Grewal, The Sikhs of the Punjab, chapter 9, resettlement](https://doi.org/10.1017/CHOL9780521268844.011)
+- 1272 • CP-023 • [Encyclopedia of Art, Sainchi Phulkari, narrative scenes](https://imp-art.org/articles/sainchi-phulkari/)

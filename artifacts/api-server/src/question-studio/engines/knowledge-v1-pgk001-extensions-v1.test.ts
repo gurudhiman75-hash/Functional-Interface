@@ -10,8 +10,8 @@ assert.deepEqual(ids, ["PGK-001"], `expected a single PGK-001 package, got ${ids
 
 for (const language of ["en", "hi", "pa"] as const) {
   const candidates = pgkExtensionCandidates(language);
-  assert.equal(candidates.length, 1288);
-  assert.equal(new Set(candidates.map(q => q.questionId)).size, 1288);
+  assert.equal(candidates.length, 1296);
+  assert.equal(new Set(candidates.map(q => q.questionId)).size, 1296);
   const cpNumbers = [17,17,17,17,17,22,22,12,12,12,13,16,15,4,4,8,
     17,17,17,26,23,23,23,7,7,7,7,9,9,9,14,14,14,16,17,26,22,22,22,22,
     23,23,23,23,23,23,23,23, ...Array(25).fill(23),
