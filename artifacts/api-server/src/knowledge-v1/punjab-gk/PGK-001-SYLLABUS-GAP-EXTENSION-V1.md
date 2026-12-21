@@ -1,10 +1,10 @@
 # PGK-001 Syllabus Gap Extension V1
 
-Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 1,225 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
+Status: additive and generation-enabled inside the single `PGK-001` Question Studio package. There is no separate package: the 1,258 gap concepts and the 24 match-the-following concepts are drawn from `PGK-001` together with the frozen 1,092-question core, which is untouched.
 
 How they are drawn: for a chapter-wide or CP-level request, each slot is filled from the extension pool with probability equal to its share of the pool, and the core selection for a given seed is unchanged. A question-line (QL) selector stays core-only. Gap questions belong to real checkpoints (Adi Granth CP-012, Sufi CP-022, water CP-004, dialects CP-021, movements CP-017, press CP-022, Gurus CP-012, Banda Singh CP-013, treaties and Anglo-Sikh wars CP-016, British Punjab CP-017, Partition and post-independence history CP-018, patronage and Sikh Empire CP-015, crops and Green Revolution CP-008, district history CP-002, chief ministers and governors CP-019, frontier history CP-017, memorials CP-026, crafts CP-023, wetlands CP-007, energy CP-009, eighteenth-century Sikh history CP-014, literature CP-022, life events, social customs and mixed review CP-023, festivals and fairs CP-024, ancient history CP-010, medieval history and Bhakti CP-011, Sikh teachings CP-012), so CP selectors include them. The legacy `PGK-001-MTF-V1` id is still accepted for generation but is no longer listed.
 
-Package: 1,225 multiple-choice concepts x 3 locales (en, hi, pa) = 3,675 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
+Package: 1,258 multiple-choice concepts x 3 locales (en, hi, pa) = 3,774 rows. Source: `localization-v1/pgk-syllabus-gap-extension-v1.ts`. Wiring: `question-studio/engines/knowledge-v1-pgk001-extensions-v1.ts`. Tests: `pgk-001-syllabus-gap-extension-v1.test.ts` and `knowledge-v1-pgk001-extensions-v1.test.ts`.
 
 ## Why
 
@@ -403,7 +403,7 @@ These 20 additions bring the chapter to 2,276 questions per language across 26 c
 
 ## GAP-1161–1225
 
-The 65 additions bring PGK-001 to 2,341 questions per language. The chapter includes 1,092 core questions, 24 matching questions and 1,225 gap questions. City nicknames are popular usage. Jewellery terms reflect recorded Punjabi and regional traditions and can vary by locality.
+These 65 additions brought PGK-001 to 2,341 questions per language. That subtotal included 1,092 core questions, 24 matching questions and 1,225 gap questions. City nicknames are popular usage. Jewellery terms reflect recorded Punjabi and regional traditions and can vary by locality.
 
 | GAP IDs | Checkpoint | Coverage and references |
 | --- | --- | --- |
@@ -421,3 +421,35 @@ The 65 additions bring PGK-001 to 2,341 questions per language. The chapter incl
 | 1213–1216 | CP-023 | [Cannes programme](https://www.festival-cannes.com/en/f/chauthi-koot/), [Waryam Singh Sandhu stories](https://indianexpress.com/article/entertainment/bollywood/masaan-chauthi-koot-make-it-to-cannes-film-festival/lite/), [Qissa](https://indianexpress.com/article/entertainment/screen/nfdcs-qissa-to-release-on-september-26/), [Harjeeta](https://indianexpress.com/article/cities/chandigarh/harjeeta-national-award-best-punjabi-film-harjeet-singh-tuli-hockey-world-cup-5893839/) |
 | 1217–1219 | CP-023 | [62nd awards](https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=117636), [67th awards](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1706663&lang=2&reg=48), [70th awards](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2045960&lang=2&reg=48), [Harjeeta director](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1581667&lang=2&reg=48) |
 | 1220–1225 | CP-009 | [Voluntary societies](https://www.cooperation.gov.in/sites/default/files/2024-03/Final_National_Cooperative_Database_023.pdf#page=21), [Early registrations](https://www.cooperation.gov.in/sites/default/files/2022-12/History_of_cooperatives_Movement.pdf#page=2), [Punjab agricultural development bank history](https://pscadb.in/who-we-are/), [Short-term credit tiers](https://www.rbi.org.in/scripts/FS_Overview.aspx?fn=2755) |
+
+## GAP-1226–1258
+
+These 33 additions bring PGK-001 to 2,374 questions in each language. The 1,092 core questions and 24 matching questions are unchanged.
+
+| GAP | Checkpoint | Source |
+|---|---|---|
+| 1226 | CP-011 | [Wazirabad postal station](https://doam.gov.pk/public/sites/10106) |
+| 1227 | CP-011 | [Sher Shah’s currency](https://cdnbbsr.s3waas.gov.in/s3d79c6256b9bdac53a55801a066b70da3/uploads/2020/10/2020101450-1.pdf#page=405) |
+| 1228 | CP-011 | [Lahore carpet workshop](https://artsandculture.google.com/asset/mughal-carpet-from-shah-jahan-s-era/XAHGLXjbDmLMkA) |
+| 1229–1230 | CP-011 | [Wazir Khan endowments](https://next.archnet.org/publications/14973) |
+| 1231–1232 | CP-011 | [Sarais and caravan routes](https://cdn1.byjus.com/wp-content/uploads/2020/03/Medieval-India-Satish-Chandra.pdf#page=23) |
+| 1233 | CP-011 | [Paper production](https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol01_2_7_SAKGhori.pdf#page=5) |
+| 1234–1235 | CP-017 | [Mansa conference and officers](https://censusindia.gov.in/nada/index.php/catalog/987/download/2962/DH_2011_0312_PART_B_DCHB_BATHINDA.pdf#page=22) |
+| 1236–1237 | CP-017 | [Kirti and the Kisan Sabha](https://eos.learnpunjabi.org/KIRTI%20KISAN%20SABHA.html) |
+| 1238 | CP-017 | [DAV leadership](https://davcmc.net.in/File/5/FINAL_DAV%20Performance%20Analysis%20inner%20pages.pdf#page=11) |
+| 1239–1240 | CP-017 | [Nirankari teaching and succession](https://www.egyankosh.ac.in/bitstream/123456789/20003/1/Unit-19.pdf#page=2) |
+| 1241–1242 | CP-021 | [Punjabi script directions](https://learnpunjabi.org/pdf/icon2014_goa.pdf#page=1) |
+| 1243 | CP-021 | [Takri](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-15/) |
+| 1244 | CP-021 | [Landa family](https://www.unicode.org/L2/L2010/10011-landa-roadmap.pdf#page=1) |
+| 1245 | CP-022 | [One-act drama](https://pjss.puchd.ac.in/issues/pjss-vol-viii-2021spl.pdf#page=43) |
+| 1246 | CP-022 | [Balraj Sahni](https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A8%BE%E0%A8%B9%E0%A8%A8%E0%A9%80++%E0%A8%AC%E0%A8%B2%E0%A8%B0%E0%A8%BE%E0%A8%9C) |
+| 1247 | CP-022 | [Punjabi essays](https://punjabipedia.org/topic.aspx?txt=%E0%A8%B2%E0%A9%87%E0%A8%96) |
+| 1248 | CP-022 | [Dhani Ram Chatrik](https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%A7%E0%A8%A8%E0%A9%80+%E0%A8%B0%E0%A8%BE%E0%A8%AE+%E0%A8%9A%E0%A8%BE%E0%A8%A4%E0%A9%8D%E0%A8%B0%E0%A8%BF%E0%A8%95) |
+| 1249–1250 | CP-008 | [Direct seeding and irrigation](https://pau.edu/content/ccil/pf/pp_kharif.pdf#page=35) |
+| 1251–1252 | CP-008 | [Straw management equipment](https://icar.gov.in/sites/default/files/2025-12/October_2025%20Indian%20Farming.pdf#page=9) |
+| 1253 | CP-008 | [Zero-till drill](https://icar.gov.in/sites/default/files/inline-files/RabiAdvisoriesfor2014.pdf#page=3) |
+| 1254 | CP-025 | [Pingalwara](https://pingalwara.org/about-us/) |
+| 1255 | CP-025 | [Khorana](https://home.iitm.ac.in/ilc/DNA/tamil_dnaftb/22/bio-2.html) |
+| 1256 | CP-025 | [Sobha Singh](https://www.sobhasinghartist.in/life-history.html) |
+| 1257 | CP-025 | [Gatka](https://www.cbse.gov.in/cbsenew/ebooks/9_Martial_Arts_old.pdf#page=7) |
+| 1258 | CP-025 | [Circle kabaddi](https://www.ikfkabaddi.org/images/new-IKF_Rules.pdf?v=20261208#page=60) |

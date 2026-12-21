@@ -7,8 +7,8 @@ import {
 const locales = ["en", "hi", "pa"] as const;
 const all = locales.map((l) => generatePgkSyllabusGapReviewV1(l));
 
-assert.equal(PGK_001_SYLLABUS_GAP_CONCEPTS_V1.length, 1225);
-for (const rows of all) assert.equal(rows.length, 1225);
+assert.equal(PGK_001_SYLLABUS_GAP_CONCEPTS_V1.length, 1258);
+for (const rows of all) assert.equal(rows.length, 1258);
 
 const ids = new Set<string>();
 for (const rows of all) {
@@ -319,7 +319,7 @@ assert.match(all[2][861].options.join(" "), /ਸ਼ਹਾਬੁੱਦੀਨ ਉ�
 
 // Check the new ranges independently of the topic-to-checkpoint map.
 for (const rows of all) {
-  const added = rows.slice(935);
+  const added = rows.slice(935, 1225);
   assert.deepEqual(added.map(q => q.cpId), [
     ...Array(28).fill("PGK-001-CP-023"), ...Array(4).fill("PGK-001-CP-003"),
     ...Array(6).fill("PGK-001-CP-007"), ...Array(10).fill("PGK-001-CP-022"),
@@ -376,8 +376,26 @@ for (const rows of all) {
   }
 }
 
+// Syllabus audit additions. Verify checkpoint routing independently of the topic map.
+for (const rows of all) {
+  const cps = [
+    ...Array(8).fill(11), ...Array(7).fill(17), ...Array(4).fill(21),
+    ...Array(4).fill(22), ...Array(5).fill(8), ...Array(5).fill(25),
+  ];
+  const seen = new Set(rows.slice(0, 1225).map(q => q.stem.trim().toLowerCase()));
+  const added = rows.slice(1225);
+  assert.equal(added.length, cps.length);
+  added.forEach((q, i) => {
+    assert.equal(q.questionId, `PGK-001-GAP-${1226 + i}-${q.locale.toUpperCase()}`);
+    assert.equal(q.cpId, `PGK-001-CP-${String(cps[i]).padStart(3, "0")}`);
+    const stem = q.stem.trim().toLowerCase();
+    assert.ok(!seen.has(stem), q.questionId);
+    seen.add(stem);
+  });
+}
+
 // Cross-locale parity.
-for (let i = 0; i < 1225; i += 1) {
+for (let i = 0; i < 1258; i += 1) {
   const [e, h, p] = [all[0][i], all[1][i], all[2][i]];
   assert.equal(h.correctIndex, e.correctIndex);
   assert.equal(p.correctIndex, e.correctIndex);
@@ -393,4 +411,4 @@ const pos = [0, 0, 0, 0];
 for (const q of all[0]) pos[q.correctIndex] += 1;
 assert.ok(Math.max(...pos) - Math.min(...pos) <= 1, `answer position skew ${pos.join(",")}`);
 
-console.log("PGK-001 syllabus gap extension: 1225 concepts x 3 locales OK", pos.join(","));
+console.log("PGK-001 syllabus gap extension: 1258 concepts x 3 locales OK", pos.join(","));
