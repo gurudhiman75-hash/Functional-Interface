@@ -7,8 +7,8 @@ import {
 const locales = ["en", "hi", "pa"] as const;
 const all = locales.map((l) => generatePgkSyllabusGapReviewV1(l));
 
-assert.equal(PGK_001_SYLLABUS_GAP_CONCEPTS_V1.length, 1120);
-for (const rows of all) assert.equal(rows.length, 1120);
+assert.equal(PGK_001_SYLLABUS_GAP_CONCEPTS_V1.length, 1140);
+for (const rows of all) assert.equal(rows.length, 1140);
 
 const ids = new Set<string>();
 for (const rows of all) {
@@ -333,6 +333,8 @@ for (const rows of all) {
     ...Array(6).fill("PGK-001-CP-022"),
     ...Array(10).fill("PGK-001-CP-023"), ...Array(3).fill("PGK-001-CP-024"),
     ...Array(3).fill("PGK-001-CP-021"), ...Array(5).fill("PGK-001-CP-022"),
+    ...Array(11).fill("PGK-001-CP-023"), ...Array(3).fill("PGK-001-CP-008"),
+    ...Array(3).fill("PGK-001-CP-003"), ...Array(3).fill("PGK-001-CP-005"),
   ]);
   added.forEach((q, i) => assert.equal(q.questionId, `PGK-001-GAP-${936 + i}-${q.locale.toUpperCase()}`));
 }
@@ -350,8 +352,22 @@ for (const rows of all) {
   assert.deepEqual([0, 1, 2, 3].map(k => batch.filter(q => q.correctIndex === k).length), [9, 9, 9, 9]);
 }
 
+for (const rows of all) {
+  const batch = rows.slice(1120, 1140);
+  assert.deepEqual(batch.map(q => q.topic), [
+    ...Array(3).fill("folkObjects"), ...Array(3).fill("kinship"),
+    ...Array(3).fill("folkInstruments"), ...Array(2).fill("traditionalFood"),
+    ...Array(3).fill("farmVocabulary"), ...Array(3).fill("soils"), ...Array(3).fill("irrigation"),
+  ]);
+  const previous = new Set(rows.slice(0, 1120).map(q => q.stem));
+  for (const q of batch) {
+    assert.ok(!previous.has(q.stem), q.questionId);
+    previous.add(q.stem);
+  }
+}
+
 // Cross-locale parity.
-for (let i = 0; i < 1120; i += 1) {
+for (let i = 0; i < 1140; i += 1) {
   const [e, h, p] = [all[0][i], all[1][i], all[2][i]];
   assert.equal(h.correctIndex, e.correctIndex);
   assert.equal(p.correctIndex, e.correctIndex);
@@ -367,4 +383,4 @@ const pos = [0, 0, 0, 0];
 for (const q of all[0]) pos[q.correctIndex] += 1;
 assert.ok(Math.max(...pos) - Math.min(...pos) <= 1, `answer position skew ${pos.join(",")}`);
 
-console.log("PGK-001 syllabus gap extension: 1120 concepts x 3 locales OK", pos.join(","));
+console.log("PGK-001 syllabus gap extension: 1140 concepts x 3 locales OK", pos.join(","));
