@@ -7,8 +7,8 @@ import {
 const locales = ["en", "hi", "pa"] as const;
 const all = locales.map((l) => generatePgkSyllabusGapReviewV1(l));
 
-assert.equal(PGK_001_SYLLABUS_GAP_CONCEPTS_V1.length, 1304);
-for (const rows of all) assert.equal(rows.length, 1304);
+assert.equal(PGK_001_SYLLABUS_GAP_CONCEPTS_V1.length, 1337);
+for (const rows of all) assert.equal(rows.length, 1337);
 
 const ids = new Set<string>();
 for (const rows of all) {
@@ -385,6 +385,7 @@ for (const rows of all) {
     10, 15, 15, 16, 18, 18, 18, 23,
     2, 3, 4, 5, 6, 8, 9, 11, 16, 17, 18, 19, 19, 21, 23, 23, 24, 24, 25, 6,
     ...Array(4).fill(22), ...Array(4).fill(24), ...Array(4).fill(8),
+    11, 11, 11, 11, 11, 11, 16, 17, 17, 19, 19, 20, 20, 21, 21, 21, 22, 23, 23, 25, 25, 25, 25, 26, 26, 10, 12, 15, 14, 11, 26, 9, 7,
   ];
   const seen = new Set(rows.slice(0, 1225).map(q => q.stem.trim().toLowerCase()));
   const added = rows.slice(1225);
@@ -399,7 +400,7 @@ for (const rows of all) {
 }
 
 // Cross-locale parity.
-for (let i = 0; i < 1304; i += 1) {
+for (let i = 0; i < 1337; i += 1) {
   const [e, h, p] = [all[0][i], all[1][i], all[2][i]];
   assert.equal(h.correctIndex, e.correctIndex);
   assert.equal(p.correctIndex, e.correctIndex);
@@ -415,4 +416,4 @@ const pos = [0, 0, 0, 0];
 for (const q of all[0]) pos[q.correctIndex] += 1;
 assert.ok(Math.max(...pos) - Math.min(...pos) <= 1, `answer position skew ${pos.join(",")}`);
 
-console.log("PGK-001 syllabus gap extension: 1304 concepts x 3 locales OK", pos.join(","));
+console.log("PGK-001 syllabus gap extension: 1337 concepts x 3 locales OK", pos.join(","));
