@@ -368,11 +368,59 @@ export function pgkQuestionKey(q: { stem: string; options: readonly string[] }) 
   return JSON.stringify([stem, choices]);
 }
 
+// Only reviewed equivalents share a fresh-draw key. Matching prompts with
+// different choices must stay separate. Never rewrite a persisted question ID.
+const pgkEquivalentFacts: readonly (readonly string[])[] = [
+  ["CP001-Q003", "CP004-Q003"],
+  ["CP001-Q013", "CP003-Q001"],
+  ["CP001-Q014", "QL-140-R01"],
+  ["CP001-Q015", "QL-140-R02"],
+  ["CP002-Q007", "CP002-Q010"],
+  ["CP002-Q008", "CP002-Q009"],
+  ["CP004-Q005", "GAP-751"],
+  ["CP004-Q014", "CP005-Q016", "CP007-Q019", "QL-181-R02"],
+  ["CP005-Q017", "CP005-Q019"],
+  ["CP005-Q018", "CP005-Q020", "CP005-Q029"],
+  ["CP005-Q026", "CP005-Q027"],
+  ["CP005-Q031", "QL-175-R04"],
+  ["CP007-Q017", "CP007-Q025"],
+  ["CP007-Q032", "CP007-Q035"],
+  ["CP008-Q019", "CP008-Q039"],
+  ["CP008-Q025", "CP008-Q041"],
+  ["CP009-Q005", "CP009-Q025"],
+  ["CP010-Q009", "CP010-Q011"],
+  ["CP012-Q033", "QL-161-R04"],
+  ["CP016-Q020", "CP016-Q023"],
+  ["CP017-Q026", "QL-165-R02"],
+  ["QL-140-R03", "GAP-673"],
+  ["QL-155-R02", "QL-158-R02"],
+  ["QL-176-R01", "QL-180-R01"],
+  ["QL-178-R02", "QL-180-R03"],
+  ["GAP-049", "GAP-971"],
+  ["GAP-157", "GAP-251"],
+  ["GAP-179", "GAP-332"],
+  ["GAP-1037", "GAP-1273"],
+];
+const pgkFactIds = new Map<string, string>();
+for (const group of pgkEquivalentFacts) {
+  for (const member of group) pgkFactIds.set("PGK-001-" + member, group[0]!);
+}
+
+function pgkBaseId(id: string) {
+  return id.replace(/-(?:EN|HI|PA)$/, "");
+}
+
+function pgkFreshKey(q: { questionId: string; stem: string; options: readonly string[] }) {
+  const fact = pgkFactIds.get(pgkBaseId(q.questionId));
+  return fact ? "fact:" + fact : pgkQuestionKey(q);
+}
+
 export function pgkConflictingIds(ids: ReadonlySet<string>, language: "en" | "hi" | "pa") {
   if (!ids.size) return [];
   const corpus = [...PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1[language], ...pgkExtensionCandidates(language)];
-  const keys = new Set(corpus.filter(q => ids.has(q.questionId)).map(pgkQuestionKey));
-  return corpus.filter(q => keys.has(pgkQuestionKey(q))).map(q => q.questionId);
+  const saved = new Set(Array.from(ids, pgkBaseId));
+  const keys = new Set(corpus.filter(q => saved.has(pgkBaseId(q.questionId))).map(pgkFreshKey));
+  return corpus.filter(q => keys.has(pgkFreshKey(q))).map(q => q.questionId);
 }
 
 /** Frozen translations are indexed by English question ID, not by the batch draw seed. */
@@ -569,8 +617,8 @@ export const knowledgeV1Pgk001QuestionStudioAdapterV1: QuestionStudioEngineAdapt
     const excluded = request.pgkExcludedQuestionIds;
     const blocked = new Set(excluded ? pgkConflictingIds(excluded, language) : []);
     const seen = new Set<string>();
-    const firstOccurrence = (q: { stem: string; options: readonly string[] }) => {
-      const key = pgkQuestionKey(q);
+    const firstOccurrence = (q: Parameters<typeof pgkFreshKey>[0]) => {
+      const key = pgkFreshKey(q);
       if (seen.has(key)) return false;
       seen.add(key);
       return true;
@@ -704,7 +752,7 @@ export const knowledgeV1Pgk001QuestionStudioAdapterV1: QuestionStudioEngineAdapt
         qlId: qlId ?? null,
         seed,
         requestedCount: count,
-        candidateCount: candidates.length + extPool.length,
+        candidateCount: distinct.length + extPool.length,
         extensionCandidateCount: extPool.length,
         extensionQuestionCount: extCount,
         frozenCoreModified: false,

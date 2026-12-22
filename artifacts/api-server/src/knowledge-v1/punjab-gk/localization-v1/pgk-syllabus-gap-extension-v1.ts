@@ -3768,7 +3768,7 @@ export const PGK_001_SYLLABUS_GAP_CONCEPTS_V1: readonly PgkGapConceptV1[] = Obje
   G("PGK-001-GAP-730","earlyArchaeology","Easy",3,
     {"stem":"The ruins of Harappa lie beside an old channel of which river?","options":["Jhelum","Sutlej","Chenab","Ravi"],"explanation":"The mounds stand south of a dry channel of the Ravi in Pakistani Punjab."},
     {"stem":"हड़प्पा के खंडहर किस नदी की पुरानी धारा के पास हैं?","options":["झेलम","सतलुज","चिनाब","रावी"],"explanation":"पाकिस्तानी पंजाब में ये टीले रावी की एक सूखी धारा के दक्षिण में हैं।"},
-    {"stem":"ਹੜੱਪਾ ਦੇ ਖੰਡਰ ਕਿਸ ਦਰਿਆ ਦੇ ਪੁਰਾਣੇ ਵਹਿਣ ਕੋਲ ਹਨ?","options":["ਜੇਹਲਮ","ਸਤਲੁਜ","ਝਨਾਂ","ਰਾਵੀ"],"explanation":"ਪਾਕਿਸਤਾਨੀ ਪੰਜਾਬ ਵਿੱਚ ਇਹ ਟਿੱਬੇ ਰਾਵੀ ਦੇ ਸੁੱਕੇ ਵਹਿਣ ਦੇ ਦੱਖਣ ਵੱਲ ਹਨ।"}),
+    {"stem":"ਹੜੱਪਾ ਦੇ ਖੰਡਰ ਕਿਸ ਦਰਿਆ ਦੇ ਪੁਰਾਣੇ ਵਹਿਣ ਕੋਲ ਹਨ?","options":["ਜਿਹਲਮ","ਸਤਲੁਜ","ਝਨਾਂ","ਰਾਵੀ"],"explanation":"ਪਾਕਿਸਤਾਨੀ ਪੰਜਾਬ ਵਿੱਚ ਇਹ ਟਿੱਬੇ ਰਾਵੀ ਦੇ ਸੁੱਕੇ ਵਹਿਣ ਦੇ ਦੱਖਣ ਵੱਲ ਹਨ।"}),
   // https://www.harappa.com/content/daya-ram-sahni
   G("PGK-001-GAP-731","earlyArchaeology","Easy",1,
     {"stem":"Who began excavating Harappa in January 1921?","options":["B. B. Lal","Daya Ram Sahni","R. D. Banerji","Y. D. Sharma"],"explanation":"Sahni visited the site in 1917 and later led the excavation."},
@@ -3848,7 +3848,7 @@ export const PGK_001_SYLLABUS_GAP_CONCEPTS_V1: readonly PgkGapConceptV1[] = Obje
   G("PGK-001-GAP-746","vedicPunjab","Easy",2,
     {"stem":"On the banks of which present-day river was the Battle of Ten Kings fought?","options":["Chenab","Jhelum","Ravi","Sutlej"],"explanation":"The Rigvedic account names the Parushni, now called the Ravi."},
     {"stem":"दस राजाओं का युद्ध आज की किस नदी के किनारे लड़ा गया था?","options":["चिनाब","झेलम","रावी","सतलुज"],"explanation":"ऋग्वेद में नदी का नाम परुष्णी है। इसे अब रावी कहते हैं।"},
-    {"stem":"ਦਸ ਰਾਜਿਆਂ ਦੀ ਲੜਾਈ ਅੱਜ ਦੇ ਕਿਹੜੇ ਦਰਿਆ ਕੰਢੇ ਹੋਈ ਸੀ?","options":["ਝਨਾਂ","ਜੇਹਲਮ","ਰਾਵੀ","ਸਤਲੁਜ"],"explanation":"ਰਿਗਵੇਦ ਵਿੱਚ ਦਰਿਆ ਦਾ ਨਾਂ ਪਰੁਸ਼ਣੀ ਹੈ। ਹੁਣ ਇਸ ਨੂੰ ਰਾਵੀ ਕਹਿੰਦੇ ਹਨ।"}),
+    {"stem":"ਦਸ ਰਾਜਿਆਂ ਦੀ ਲੜਾਈ ਅੱਜ ਦੇ ਕਿਹੜੇ ਦਰਿਆ ਕੰਢੇ ਹੋਈ ਸੀ?","options":["ਝਨਾਂ","ਜਿਹਲਮ","ਰਾਵੀ","ਸਤਲੁਜ"],"explanation":"ਰਿਗਵੇਦ ਵਿੱਚ ਦਰਿਆ ਦਾ ਨਾਂ ਪਰੁਸ਼ਣੀ ਹੈ। ਹੁਣ ਇਸ ਨੂੰ ਰਾਵੀ ਕਹਿੰਦੇ ਹਨ।"}),
   // https://egyankosh.ac.in/bitstream/123456789/115657/3/Unit-5.pdf#page=3
   G("PGK-001-GAP-747","vedicPunjab","Medium",0,
     {"stem":"Which king of the Bharatas fought the confederacy of ten kings?","options":["Sudas","Janaka","Ajatashatru","Bimbisara"],"explanation":"Sudas led the Bharatas against the allied tribes on the Parushni."},
@@ -3863,22 +3863,22 @@ export const PGK_001_SYLLABUS_GAP_CONCEPTS_V1: readonly PgkGapConceptV1[] = Obje
   G("PGK-001-GAP-749","vedicPunjab","Medium",0,
     {"stem":"Which river is called Vitasta in Vedic literature?","options":["Jhelum","Sutlej","Chenab","Ravi"],"explanation":"Vitasta is the Jhelum. Greek accounts call it the Hydaspes."},
     {"stem":"वैदिक साहित्य में किस नदी को वितस्ता कहा गया है?","options":["झेलम","सतलुज","चिनाब","रावी"],"explanation":"वितस्ता आज की झेलम है। यूनानी लेखों में इसे हाइडेस्पीज़ कहा गया है।"},
-    {"stem":"ਵੈਦਿਕ ਸਾਹਿਤ ਵਿੱਚ ਕਿਸ ਦਰਿਆ ਨੂੰ ਵਿਤਸਤਾ ਕਿਹਾ ਗਿਆ ਹੈ?","options":["ਜੇਹਲਮ","ਸਤਲੁਜ","ਝਨਾਂ","ਰਾਵੀ"],"explanation":"ਵਿਤਸਤਾ ਅੱਜ ਦਾ ਜੇਹਲਮ ਹੈ। ਯੂਨਾਨੀ ਲਿਖਤਾਂ ਵਿੱਚ ਇਸ ਦਾ ਨਾਂ ਹਾਈਡੈਸਪੀਜ਼ ਹੈ।"}),
+    {"stem":"ਵੈਦਿਕ ਸਾਹਿਤ ਵਿੱਚ ਕਿਸ ਦਰਿਆ ਨੂੰ ਵਿਤਸਤਾ ਕਿਹਾ ਗਿਆ ਹੈ?","options":["ਜਿਹਲਮ","ਸਤਲੁਜ","ਝਨਾਂ","ਰਾਵੀ"],"explanation":"ਵਿਤਸਤਾ ਅੱਜ ਦਾ ਜਿਹਲਮ ਹੈ। ਯੂਨਾਨੀ ਲਿਖਤਾਂ ਵਿੱਚ ਇਸ ਦਾ ਨਾਂ ਹਾਈਡੈਸਪੀਜ਼ ਹੈ।"}),
   // https://www.jalshakti-dowr.gov.in/static/uploads/2024/07/56a24bf799182f266c3be7dd4b1d0fd0.pdf#page=11
   G("PGK-001-GAP-750","vedicPunjab","Medium",3,
     {"stem":"Which Punjab river was known as Asikni?","options":["Jhelum","Ravi","Sutlej","Chenab"],"explanation":"Asikni is the Chenab, while Parushni is the Ravi."},
     {"stem":"पंजाब की किस नदी का पुराना नाम असिक्नी था?","options":["झेलम","रावी","सतलुज","चिनाब"],"explanation":"असिक्नी चिनाब का और परुष्णी रावी का नाम था।"},
-    {"stem":"ਪੰਜਾਬ ਦੇ ਕਿਸ ਦਰਿਆ ਦਾ ਪੁਰਾਣਾ ਨਾਂ ਅਸਿਕਨੀ ਸੀ?","options":["ਜੇਹਲਮ","ਰਾਵੀ","ਸਤਲੁਜ","ਝਨਾਂ"],"explanation":"ਅਸਿਕਨੀ ਝਨਾਂ ਦਾ ਤੇ ਪਰੁਸ਼ਣੀ ਰਾਵੀ ਦਾ ਨਾਂ ਸੀ।"}),
+    {"stem":"ਪੰਜਾਬ ਦੇ ਕਿਸ ਦਰਿਆ ਦਾ ਪੁਰਾਣਾ ਨਾਂ ਅਸਿਕਨੀ ਸੀ?","options":["ਜਿਹਲਮ","ਰਾਵੀ","ਸਤਲੁਜ","ਝਨਾਂ"],"explanation":"ਅਸਿਕਨੀ ਝਨਾਂ ਦਾ ਤੇ ਪਰੁਸ਼ਣੀ ਰਾਵੀ ਦਾ ਨਾਂ ਸੀ।"}),
   // https://www.jalshakti-dowr.gov.in/static/uploads/2024/07/56a24bf799182f266c3be7dd4b1d0fd0.pdf#page=11
   G("PGK-001-GAP-751","vedicPunjab","Medium",0,
     {"stem":"Which river bears the Vedic name Shutudri?","options":["Sutlej","Chenab","Ravi","Jhelum"],"explanation":"Shutudri is the Sutlej, the easternmost of Punjab’s five rivers."},
     {"stem":"शुतुद्री किस नदी का वैदिक नाम है?","options":["सतलुज","चिनाब","रावी","झेलम"],"explanation":"शुतुद्री सतलुज है। पंजाब की पाँच नदियों में यह सबसे पूर्व में है।"},
-    {"stem":"ਸ਼ੁਤੁਦਰੀ ਕਿਸ ਦਰਿਆ ਦਾ ਵੈਦਿਕ ਨਾਂ ਹੈ?","options":["ਸਤਲੁਜ","ਝਨਾਂ","ਰਾਵੀ","ਜੇਹਲਮ"],"explanation":"ਸ਼ੁਤੁਦਰੀ ਸਤਲੁਜ ਹੈ। ਪੰਜਾਬ ਦੇ ਪੰਜ ਦਰਿਆਵਾਂ ਵਿੱਚੋਂ ਇਹ ਸਭ ਤੋਂ ਪੂਰਬ ਵੱਲ ਹੈ।"}),
+    {"stem":"ਸ਼ੁਤੁਦਰੀ ਕਿਸ ਦਰਿਆ ਦਾ ਵੈਦਿਕ ਨਾਂ ਹੈ?","options":["ਸਤਲੁਜ","ਝਨਾਂ","ਰਾਵੀ","ਜਿਹਲਮ"],"explanation":"ਸ਼ੁਤੁਦਰੀ ਸਤਲੁਜ ਹੈ। ਪੰਜਾਬ ਦੇ ਪੰਜ ਦਰਿਆਵਾਂ ਵਿੱਚੋਂ ਇਹ ਸਭ ਤੋਂ ਪੂਰਬ ਵੱਲ ਹੈ।"}),
   // https://www.aees.gov.in/htmldocs/downloads/e-content_06_04_20/VI_HIS_L04_M01_WHAT_BOOKS_AND_BURIALS_TELL_US_HANDOUT.pdf#page=2
   G("PGK-001-GAP-752","vedicPunjab","Medium",1,
     {"stem":"In a Rigvedic hymn, which two rivers speak to Vishvamitra?","options":["Ravi and Chenab","Beas and Sutlej","Jhelum and Chenab","Sutlej and Yamuna"],"explanation":"The hymn takes the form of a conversation between the sage and the Beas and Sutlej."},
     {"stem":"ऋग्वेद के एक सूक्त में विश्वामित्र किन दो नदियों से बात करते हैं?","options":["रावी और चिनाब","ब्यास और सतलुज","झेलम और चिनाब","सतलुज और यमुना"],"explanation":"इस सूक्त में ऋषि और ब्यास व सतलुज नदियों का संवाद है।"},
-    {"stem":"ਰਿਗਵੇਦ ਦੇ ਇੱਕ ਸੂਕਤ ਵਿੱਚ ਵਿਸ਼ਵਾਮਿੱਤਰ ਕਿਹੜੇ ਦੋ ਦਰਿਆਵਾਂ ਨਾਲ ਗੱਲ ਕਰਦੇ ਹਨ?","options":["ਰਾਵੀ ਤੇ ਝਨਾਂ","ਬਿਆਸ ਤੇ ਸਤਲੁਜ","ਜੇਹਲਮ ਤੇ ਝਨਾਂ","ਸਤਲੁਜ ਤੇ ਯਮੁਨਾ"],"explanation":"ਇਸ ਸੂਕਤ ਵਿੱਚ ਰਿਸ਼ੀ ਦੀ ਬਿਆਸ ਤੇ ਸਤਲੁਜ ਨਾਲ ਗੱਲਬਾਤ ਹੈ।"}),
+    {"stem":"ਰਿਗਵੇਦ ਦੇ ਇੱਕ ਸੂਕਤ ਵਿੱਚ ਵਿਸ਼ਵਾਮਿੱਤਰ ਕਿਹੜੇ ਦੋ ਦਰਿਆਵਾਂ ਨਾਲ ਗੱਲ ਕਰਦੇ ਹਨ?","options":["ਰਾਵੀ ਤੇ ਝਨਾਂ","ਬਿਆਸ ਤੇ ਸਤਲੁਜ","ਜਿਹਲਮ ਤੇ ਝਨਾਂ","ਸਤਲੁਜ ਤੇ ਯਮੁਨਾ"],"explanation":"ਇਸ ਸੂਕਤ ਵਿੱਚ ਰਿਸ਼ੀ ਦੀ ਬਿਆਸ ਤੇ ਸਤਲੁਜ ਨਾਲ ਗੱਲਬਾਤ ਹੈ।"}),
   // https://whc.unesco.org/pg.cfm?cid=31&id_site=139
   G("PGK-001-GAP-753","taxilaAndAlexander","Hard",1,
     {"stem":"Which Taxila site preserves evidence of settlement as early as the Neolithic period?","options":["Sirkap","Saraikala","Bhir Mound","Sirsukh"],"explanation":"Saraikala preserves prehistoric layers. The early historic city developed at Bhir Mound."},
@@ -3913,7 +3913,7 @@ export const PGK_001_SYLLABUS_GAP_CONCEPTS_V1: readonly PgkGapConceptV1[] = Obje
   G("PGK-001-GAP-759","taxilaAndAlexander","Medium",2,
     {"stem":"Which part of Porus’s army made Alexander especially wary of sending cavalry across the Jhelum?","options":["Spearmen","Archers","War elephants","Chariots"],"explanation":"Alexander feared that the elephants on the bank would frighten his horses as they came ashore."},
     {"stem":"पोरस की सेना के किस अंग के कारण सिकंदर झेलम के पार घुड़सवार भेजने में विशेष सावधानी बरत रहा था?","options":["भालाधारी","धनुर्धर","युद्ध के हाथी","रथ"],"explanation":"सिकंदर को डर था कि किनारे पर खड़े हाथियों को देखकर उसके घोड़े बिदक जाएँगे।"},
-    {"stem":"ਪੋਰਸ ਦੀ ਫ਼ੌਜ ਦੇ ਕਿਸ ਹਿੱਸੇ ਕਾਰਨ ਸਿਕੰਦਰ ਜੇਹਲਮ ਪਾਰ ਘੋੜਸਵਾਰ ਭੇਜਣ ਵੇਲੇ ਖ਼ਾਸ ਸਾਵਧਾਨੀ ਵਰਤ ਰਿਹਾ ਸੀ?","options":["ਨੇਜ਼ਾਧਾਰੀ","ਤੀਰਅੰਦਾਜ਼","ਜੰਗੀ ਹਾਥੀ","ਰਥ"],"explanation":"ਸਿਕੰਦਰ ਨੂੰ ਡਰ ਸੀ ਕਿ ਕੰਢੇ ਉੱਤੇ ਖੜ੍ਹੇ ਹਾਥੀਆਂ ਨੂੰ ਵੇਖ ਕੇ ਉਸ ਦੇ ਘੋੜੇ ਤ੍ਰਭਕ ਜਾਣਗੇ।"}),
+    {"stem":"ਪੋਰਸ ਦੀ ਫ਼ੌਜ ਦੇ ਕਿਸ ਹਿੱਸੇ ਕਾਰਨ ਸਿਕੰਦਰ ਜਿਹਲਮ ਪਾਰ ਘੋੜਸਵਾਰ ਭੇਜਣ ਵੇਲੇ ਖ਼ਾਸ ਸਾਵਧਾਨੀ ਵਰਤ ਰਿਹਾ ਸੀ?","options":["ਨੇਜ਼ਾਧਾਰੀ","ਤੀਰਅੰਦਾਜ਼","ਜੰਗੀ ਹਾਥੀ","ਰਥ"],"explanation":"ਸਿਕੰਦਰ ਨੂੰ ਡਰ ਸੀ ਕਿ ਕੰਢੇ ਉੱਤੇ ਖੜ੍ਹੇ ਹਾਥੀਆਂ ਨੂੰ ਵੇਖ ਕੇ ਉਸ ਦੇ ਘੋੜੇ ਤ੍ਰਭਕ ਜਾਣਗੇ।"}),
   // https://en.unesco.org/silkroad/sites/default/files/knowledge-bank-article/vol_II%20silk%20road_alexander%20and%20his%20successors%20in%20central%20asia.pdf#page=17
   G("PGK-001-GAP-760","taxilaAndAlexander","Easy",0,
     {"stem":"What did Alexander do with Porus’s kingdom after the battle?","options":["Restored and enlarged it","Gave it to Ambhi","Divided it between two generals","Annexed it to Taxila"],"explanation":"Porus retained his kingdom and received additional territory beyond the Chenab."},
@@ -4188,12 +4188,12 @@ export const PGK_001_SYLLABUS_GAP_CONCEPTS_V1: readonly PgkGapConceptV1[] = Obje
   G("PGK-001-GAP-814","mughalTransition","Easy",1,
     {"stem":"Who built Rohtas Fort near Jhelum after driving Humayun from power?","options":["Babur","Sher Shah Suri","Akbar","Islam Shah Suri"],"explanation":"Sher Shah built this garrison fort to strengthen his position in the north-west."},
     {"stem":"हुमायूँ को सत्ता से हटाने के बाद झेलम के पास रोहतास किला किसने बनवाया?","options":["बाबर","शेरशाह सूरी","अकबर","इस्लाम शाह सूरी"],"explanation":"शेरशाह ने पश्चिमोत्तर में अपनी स्थिति मजबूत करने के लिए यह सैनिक किला बनवाया।"},
-    {"stem":"ਹੁਮਾਯੂੰ ਨੂੰ ਸੱਤਾ ਤੋਂ ਹਟਾਉਣ ਮਗਰੋਂ ਜੇਹਲਮ ਨੇੜੇ ਰੋਹਤਾਸ ਕਿਲ੍ਹਾ ਕਿਸ ਨੇ ਬਣਵਾਇਆ?","options":["ਬਾਬਰ","ਸ਼ੇਰ ਸ਼ਾਹ ਸੂਰੀ","ਅਕਬਰ","ਇਸਲਾਮ ਸ਼ਾਹ ਸੂਰੀ"],"explanation":"ਸ਼ੇਰ ਸ਼ਾਹ ਨੇ ਉੱਤਰ-ਪੱਛਮ ਵਿੱਚ ਆਪਣੀ ਸਥਿਤੀ ਮਜ਼ਬੂਤ ਕਰਨ ਲਈ ਇਹ ਫ਼ੌਜੀ ਕਿਲ੍ਹਾ ਬਣਵਾਇਆ।"}),
+    {"stem":"ਹੁਮਾਯੂੰ ਨੂੰ ਸੱਤਾ ਤੋਂ ਹਟਾਉਣ ਮਗਰੋਂ ਜਿਹਲਮ ਨੇੜੇ ਰੋਹਤਾਸ ਕਿਲ੍ਹਾ ਕਿਸ ਨੇ ਬਣਵਾਇਆ?","options":["ਬਾਬਰ","ਸ਼ੇਰ ਸ਼ਾਹ ਸੂਰੀ","ਅਕਬਰ","ਇਸਲਾਮ ਸ਼ਾਹ ਸੂਰੀ"],"explanation":"ਸ਼ੇਰ ਸ਼ਾਹ ਨੇ ਉੱਤਰ-ਪੱਛਮ ਵਿੱਚ ਆਪਣੀ ਸਥਿਤੀ ਮਜ਼ਬੂਤ ਕਰਨ ਲਈ ਇਹ ਫ਼ੌਜੀ ਕਿਲ੍ਹਾ ਬਣਵਾਇਆ।"}),
   // https://cdnbbsr.s3waas.gov.in/s3d79c6256b9bdac53a55801a066b70da3/uploads/2020/10/2020101460-1.pdf#page=1
   G("PGK-001-GAP-815","mughalTransition","Medium",2,
     {"stem":"Which fort marked the north-western end of Sher Shah’s road from Bengal through Punjab?","options":["Attock Fort","Qila Mubarak at Bathinda","Rohtas near Jhelum","Lahore Fort"],"explanation":"The route ran through Punjab towards Rohtas, north of Jhelum. Mughal rulers later improved it."},
     {"stem":"बंगाल से पंजाब होकर जाने वाली शेरशाह की सड़क का पश्चिमोत्तरी सिरा किस किले तक था?","options":["अटक का किला","बठिंडा का किला मुबारक","झेलम के पास रोहतास","लाहौर का किला"],"explanation":"यह सड़क पंजाब से होकर झेलम के उत्तर में रोहतास तक जाती थी। बाद में मुगलों ने इसे सुधारा।"},
-    {"stem":"ਬੰਗਾਲ ਤੋਂ ਪੰਜਾਬ ਰਾਹੀਂ ਜਾਂਦੀ ਸ਼ੇਰ ਸ਼ਾਹ ਦੀ ਸੜਕ ਦਾ ਉੱਤਰ-ਪੱਛਮੀ ਸਿਰਾ ਕਿਸ ਕਿਲ੍ਹੇ ਤੱਕ ਸੀ?","options":["ਅਟਕ ਦਾ ਕਿਲ੍ਹਾ","ਬਠਿੰਡੇ ਦਾ ਕਿਲ੍ਹਾ ਮੁਬਾਰਕ","ਜੇਹਲਮ ਨੇੜੇ ਰੋਹਤਾਸ","ਲਾਹੌਰ ਦਾ ਕਿਲ੍ਹਾ"],"explanation":"ਇਹ ਸੜਕ ਪੰਜਾਬ ਰਾਹੀਂ ਜੇਹਲਮ ਦੇ ਉੱਤਰ ਵੱਲ ਰੋਹਤਾਸ ਤੱਕ ਜਾਂਦੀ ਸੀ। ਬਾਅਦ ਵਿੱਚ ਮੁਗ਼ਲਾਂ ਨੇ ਇਸ ਨੂੰ ਸੁਧਾਰਿਆ।"}),
+    {"stem":"ਬੰਗਾਲ ਤੋਂ ਪੰਜਾਬ ਰਾਹੀਂ ਜਾਂਦੀ ਸ਼ੇਰ ਸ਼ਾਹ ਦੀ ਸੜਕ ਦਾ ਉੱਤਰ-ਪੱਛਮੀ ਸਿਰਾ ਕਿਸ ਕਿਲ੍ਹੇ ਤੱਕ ਸੀ?","options":["ਅਟਕ ਦਾ ਕਿਲ੍ਹਾ","ਬਠਿੰਡੇ ਦਾ ਕਿਲ੍ਹਾ ਮੁਬਾਰਕ","ਜਿਹਲਮ ਨੇੜੇ ਰੋਹਤਾਸ","ਲਾਹੌਰ ਦਾ ਕਿਲ੍ਹਾ"],"explanation":"ਇਹ ਸੜਕ ਪੰਜਾਬ ਰਾਹੀਂ ਜਿਹਲਮ ਦੇ ਉੱਤਰ ਵੱਲ ਰੋਹਤਾਸ ਤੱਕ ਜਾਂਦੀ ਸੀ। ਬਾਅਦ ਵਿੱਚ ਮੁਗ਼ਲਾਂ ਨੇ ਇਸ ਨੂੰ ਸੁਧਾਰਿਆ।"}),
   // https://egyankosh.ac.in/bitstream/123456789/62933/1/Block-2.pdf#page=12
   G("PGK-001-GAP-816","mughalTransition","Medium",2,
     {"stem":"Which battle in Punjab opened the way for Humayun’s return to Delhi in 1555?","options":["Samana","Bathinda","Sirhind","Multan"],"explanation":"The Mughal victory at Sirhind forced Sikandar Sur to retreat towards the Shivaliks."},
