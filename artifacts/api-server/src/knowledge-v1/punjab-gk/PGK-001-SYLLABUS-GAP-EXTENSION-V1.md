@@ -500,3 +500,17 @@ The 2026 Kila Raipur question remains a dated sports event. Reassess it during c
 - 1290 · CP-024 · [pau.edu](https://pau.edu/index.php?DO=viewEventDetail&_act=manageEvent&intID=8601)
 - 1291 · CP-025 · [www.kmvjalandhar.ac.in](https://www.kmvjalandhar.ac.in/sitepages/kmv-celebrates-founders-day-the-shakha-vidyalaya-founded-by-lala-devraj-ji-has-now-blossomed-into-world-renowned-institution/)
 - 1292 · CP-006 · [www.sciencedirect.com](https://www.sciencedirect.com/science/article/abs/pii/S2352801X21001752)
+
+## GAP-1293–1304 · 2,420 questions per language
+
+| IDs | Checkpoint | Evidence |
+|---|---|---|
+| 1293–1294 | CP-022 | [Punjabi University, ਯਾਤ੍ਰਾ ਸਾਹਿੱਤ](https://punjabipedia.org/topic.aspx?txt=ਯਾਤ੍ਰਾ+ਸਾਹਿੱਤ) — Gargi’s travelogue and Narinder Singh’s letters |
+| 1295–1296 | CP-022 | [Punjabi University, ਇਕਾਂਗੀ](https://ns2.punjabipedia.org/topic.aspx?txt=ਇਕਾਂਗੀ) — Richards and Nanda, Diwana’s 1928 collection |
+| 1297–1298 | CP-024 | [Patiala district, Sheesh Mahal](https://patiala.nic.in/tourist-place/sheesh-mahal/) — medals and painting styles |
+| 1299 | CP-024 | [Amritsar district, Maharaja Ranjit Singh Museum](https://amritsar.nic.in/tourist-place/maharaja-ranjit-singh-museum/) — summer palace conversion |
+| 1300 | CP-024 | [Chandigarh Government Museum](https://chdmuseum.gov.in/index.php/home/about) — division of the Lahore collection |
+| 1301 | CP-008 | [PAU kharif practices, basmati](https://www.pau.edu/content/ccil/pf/pp_kharif.pdf#page=31) — leaf colour and nitrogen |
+| 1302 | CP-008 | [PAU, September 2022](https://pau.edu/content/ccil/pf/9.pdf#page=6) — tensiometer for irrigation |
+| 1303 | CP-008 | [IRRI, laser land leveling](https://ghgmitigation.irri.org/mitigation-technologies/laser-land-leveling) — uniform irrigation |
+| 1304 | CP-008 | [PAU, surface seeding](https://pau.edu/index.php?DO=viewEventDetail&_act=manageEvent&dataE=datae&intID=7018) — combine attachment for wheat |
