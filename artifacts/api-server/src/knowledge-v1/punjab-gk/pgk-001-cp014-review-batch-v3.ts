@@ -19,7 +19,7 @@ const revisions: readonly Revision[] = Object.freeze([
   { stem: "Which group formed the Taruna Dal?", explanation: "The Taruna Dal brought together the younger fighters. Older, more experienced fighters belonged to the Budha Dal." },
   { stem: "Into how many jathas was Taruna Dal divided?", explanation: "Taruna Dal was divided into five jathas. Each jatha functioned under its own leader within the wider Sikh military organisation." },
   { stem: "What was the general assembly of the Sikhs at Amritsar called?", explanation: "The general Sikh assembly was called Sarbat Khalsa. It met at Amritsar to discuss important matters affecting the community as a whole." },
-  { stem: "The resolutions passed by the Sarbat Khalsa were called:", explanation: "The collective resolutions of the Sarbat Khalsa were called Gurmata. These decisions dealt with important common political and military matters." },
+  { stem: "What was a resolution adopted by the Sarbat Khalsa called?", explanation: "The collective resolutions of the Sarbat Khalsa were called Gurmata. These decisions dealt with important common political and military matters." },
 
   { stem: "The term 'Misl' is derived from which language?", explanation: "The term Misl is derived from Arabic. In eighteenth-century Punjab, it came to be used for the major Sikh confederate groups." },
   { stem: "What was the main purpose of the Rakhi system?", explanation: "Rakhi was a protection arrangement for villages. A village paid a fixed share of revenue to a Sikh chief in return for protection from raids and outside attack." },
@@ -35,10 +35,10 @@ const revisions: readonly Revision[] = Object.freeze([
   { stem: "Who founded the Kanhaiya Misl?", explanation: "Jai Singh Kanhaiya founded the Kanhaiya Misl. It became one of the important Sikh misls of eighteenth-century Punjab." },
   { stem: "Who founded the Bhangi Misl?", explanation: "Chhajja Singh is given as the founder of the Bhangi Misl. The Bhangi chiefs later controlled important territory, including parts of Amritsar." },
 
-  { stem: "Faizalpuria Misl was also called:", explanation: "Faizalpuria Misl was also called Singhpuria Misl. Both names refer to the same Sikh misl." },
-  { stem: "Karorsinghia Misl was also called:", explanation: "Karorsinghia Misl was also called Panjgarhia Misl. The two names are used for the same misl in Punjab history." },
-  { stem: "Shahid Misl was also called:", explanation: "Shahid Misl was also called Nihang Misl. Baba Deep Singh was one of its prominent leaders." },
-  { stem: "Baba Deep Singh was a prominent leader of which misl?", explanation: "Baba Deep Singh was a prominent leader of the Shahid Misl. This misl was also called the Nihang Misl." },
+  { stem: "By what other name was the Faizalpuria Misl known?", explanation: "Faizalpuria Misl was also called Singhpuria Misl. Both names refer to the same Sikh misl." },
+  { stem: "By what other name was the Karorsinghia Misl known?", explanation: "Karorsinghia Misl was also called Panjgarhia Misl. The two names are used for the same misl in Punjab history." },
+  { stem: "By what other name was the Shahid Misl known?", explanation: "Shahid Misl was also called Nihang Misl. Baba Deep Singh was one of its prominent leaders." },
+  { stem: "Who was a prominent leader of the Shahid Misl?", explanation: "Baba Deep Singh was a prominent leader of the Shahid Misl. This misl was also called the Nihang Misl." },
   { stem: "Tara Singh Gheba was a prominent leader of which misl?", explanation: "Tara Singh Gheba was a prominent leader of the Dallewalia Misl. He is one of the better-known chiefs of the misl period." },
   { stem: "Who received the title 'Sultan-ul-Qaum'?", explanation: "Jassa Singh Ahluwalia received the title Sultan-ul-Qaum. He later became one of the most important leaders of Dal Khalsa and the Sikh confederacy." },
 

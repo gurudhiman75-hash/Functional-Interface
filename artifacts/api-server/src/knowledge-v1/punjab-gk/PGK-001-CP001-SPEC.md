@@ -16,7 +16,7 @@ CP001 establishes the stable identity layer for present-day Indian Punjab while 
 - Present Indian Punjab: Sutlej, Beas and Ravi flow through the state
 - Traditional regions: Majha, Doaba and Malwa
 - Geographical area: 50,362 sq km
-- Approximate official portal coordinate span: 29.30°N–32.32°N and 73.55°E–76.50°E
+- Approximate coordinate span in [Punjab’s state plan, section 2.1](https://www.nitiforstates.gov.in/public-assets/Policy/policy_files/SSANAP000205.pdf#page=8) is 29°30′N–32°32′N and 73°55′E–76°50′E.
 - Boundaries: Pakistan to the west; Jammu and Kashmir to the north; Himachal Pradesh to the northeast; Haryana and Rajasthan to the south
 - Official language: Punjabi; script used on the Punjab government profile: Gurmukhi
 - Capital: Chandigarh; Chandigarh is a Union Territory and serves as the capital of both Punjab and Haryana

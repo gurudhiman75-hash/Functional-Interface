@@ -4,11 +4,11 @@ import {
 } from "./pgk-001-cp007-review-batch-v1";
 
 const STEMS_V2 = Object.freeze([
-  "Punjab's natural forests are predominantly:",
-  "Chir pine forests of Punjab are mainly found in:",
-  "Bamboo forests in Punjab occur mainly in the:",
+  "Which forest types predominate in Punjab?",
+  "Where are Punjab’s chir pine forests mainly found?",
+  "In which belt of Punjab do bamboo forests mainly occur?",
   "Bir forests are characteristic of which tract of Punjab?",
-  "Mand forests are mainly found in:",
+  "Where are Mand forests typically found in Punjab?",
   "Which forest-location pair is correctly matched?",
   "Which protected area is located at Abohar?",
   "Bir Moti Bagh Wildlife Sanctuary is in which district?",
@@ -22,14 +22,14 @@ const STEMS_V2 = Object.freeze([
   "Which of the following Ramsar sites is also a Conservation Reserve?",
   "Which of the following Ramsar sites is also a Community Reserve?",
   "Which set consists only of Ramsar sites in Punjab?",
-  "Harike Wetland lies at the confluence of:",
+  "Which two rivers meet at Harike Wetland?",
   "Kanjli Wetland lies on which rivulet?",
   "Which wetland-location pair is correctly matched?",
   "Ropar Wetland lies on which river?",
   "Nangal Wetland forms part of which project system?",
-  "Beas Conservation Reserve extends along which river?",
+  "Which river in Punjab has a 185 km stretch protected as a conservation reserve?",
   "Keshopur-Miani belongs to which protected-area category?",
-  "The protected Beas river stretch in Punjab is designated as a:",
+  "Under which protected area category does the designated stretch of the Beas in Punjab fall?",
   "Nangal belongs to which protected-area category?",
   "Harike belongs to which protected-area category?",
   "Which protected-area pair is correctly matched?",
@@ -45,7 +45,7 @@ const STEMS_V2 = Object.freeze([
   "Which wetland-water relation is correctly matched?",
   "Which set correctly matches the protected-area categories?",
   "Consider the following statements:\nI. Kanjli Wetland is in Kapurthala.\nII. Ropar Wetland lies on the Sutlej.\nIII. Keshopur-Miani lies in Hoshiarpur district.\nWhich of the statements given above are correct?",
-  "Consider the following statements:\nI. Chir pine forests occur in the Shivalik belt.\nII. Abohar Wildlife Sanctuary protects the Indus river dolphin.\nIII. Beas Conservation Reserve supports the Indus river dolphin.\nWhich of the statements given above are correct?",
+  "Consider the following statements:\nI. Chir pine forests occur in the Shivalik belt.\nII. Abohar Wildlife Sanctuary protects the Indus river dolphin.\nIII. Beas Conservation Reserve supports the Indus river dolphin.\nWhich statements are correct?",
 ] as const);
 
 if (STEMS_V2.length !== PGK_001_CP007_REVIEW_BATCH_V1.length) {

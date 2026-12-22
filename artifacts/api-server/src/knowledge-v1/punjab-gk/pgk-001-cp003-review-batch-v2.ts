@@ -95,11 +95,11 @@ const overrides: Readonly<Record<string, Override>> = Object.freeze({
     explanation: "All three statements are correct. Together they show that Punjab generally rises from the southwest toward the northeast.",
   },
   "PGK-001-CP003-Q022": {
-    stem: "The alluvial soils around Fatehgarh Sahib-Sirhind are generally:",
+    stem: "Which description best fits the alluvial soils around Fatehgarh Sahib and Sirhind?",
     explanation: "The alluvial soils around Fatehgarh Sahib-Sirhind are generally well drained and fertile.",
   },
   "PGK-001-CP003-Q023": {
-    stem: "Sri Hargobindpur lies on the alluvial plain of:",
+    stem: "On the alluvial plain of which doab does Sri Hargobindpur lie?",
     explanation: "Sri Hargobindpur lies on the alluvial plain of Bari Doab. The land slopes toward the Beas floodplain.",
   },
   "PGK-001-CP003-Q025": {
@@ -118,7 +118,7 @@ const overrides: Readonly<Record<string, Override>> = Object.freeze({
     explanation: "Pathankot's three broad physical tracts are Sub-Mountainous, Kandi and Plain. Piedmont Plain is a different physiographic term.",
   },
   "PGK-001-CP003-Q029": {
-    stem: "Ballowal Saunkhri lies in the:",
+    stem: "In which physical region of Punjab is Ballowal Saunkhri located?",
     explanation: "Ballowal Saunkhri lies in the Shivalik foothills and forms part of the Kandi belt.",
   },
   "PGK-001-CP003-Q041": {

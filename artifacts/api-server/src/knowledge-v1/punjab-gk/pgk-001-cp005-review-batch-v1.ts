@@ -104,7 +104,7 @@ const rowsByQl: Record<keyof typeof PGK_001_CP005_QL_NAMES, readonly Row[]> = {
   "PGK-001-QL-029": [
     {
       difficulty: "Easy",
-      stem: "Thein Dam is another name for:",
+      stem: "Which dam is also known as Thein Dam?",
       canonical: "Ranjit Sagar Dam",
       options: ["Ranjit Sagar Dam", "Bhakra Dam", "Pong Dam", "Shahpurkandi Dam"],
       explanation: "Ranjit Sagar Dam is also called Thein Dam, after the village near the project site.",
@@ -112,7 +112,7 @@ const rowsByQl: Record<keyof typeof PGK_001_CP005_QL_NAMES, readonly Row[]> = {
     },
     {
       difficulty: "Easy",
-      stem: "Beas Dam is another name for:",
+      stem: "Which dam is also known as Beas Dam?",
       canonical: "Pong Dam",
       options: ["Pong Dam", "Bhakra Dam", "Ranjit Sagar Dam", "Nangal Barrage"],
       explanation: "Pong Dam is also known as the Beas Dam because it is built across the Beas River.",
@@ -154,7 +154,7 @@ const rowsByQl: Record<keyof typeof PGK_001_CP005_QL_NAMES, readonly Row[]> = {
   "PGK-001-QL-030": [
     {
       difficulty: "Easy",
-      stem: "Nangal is best classified as a:",
+      stem: "What type of structure is the Nangal Dam on the Sutlej?",
       canonical: "Mass-concrete barrage",
       options: ["Mass-concrete barrage", "Earth-core dam", "Canal distributary", "Natural lake"],
       explanation: "Nangal is a mass-concrete barrage in the Bhakra-Nangal system on the Sutlej.",
@@ -264,7 +264,7 @@ const rowsByQl: Record<keyof typeof PGK_001_CP005_QL_NAMES, readonly Row[]> = {
     },
     {
       difficulty: "Medium",
-      stem: "The Beas-Sutlej Link transfers water from the Beas toward which river system?",
+      stem: "At Pandoh, water from the Beas is diverted into which river system?",
       canonical: "Sutlej",
       options: ["Sutlej", "Ravi", "Chenab", "Jhelum"],
       explanation: "The Beas-Sutlej Link diverts part of the Beas water toward the Sutlej system.",
@@ -280,7 +280,7 @@ const rowsByQl: Record<keyof typeof PGK_001_CP005_QL_NAMES, readonly Row[]> = {
     },
     {
       difficulty: "Easy",
-      stem: "UBDC is the common abbreviation for:",
+      stem: "In Punjab’s irrigation network, what does UBDC stand for?",
       canonical: "Upper Bari Doab Canal",
       options: ["Upper Bari Doab Canal", "Upper Beas Diversion Canal", "Unified Bari Drainage Channel", "Upper Bhakra Distribution Canal"],
       explanation: "UBDC stands for Upper Bari Doab Canal. It takes off from Madhopur Headworks on the Ravi.",
@@ -315,7 +315,7 @@ const rowsByQl: Record<keyof typeof PGK_001_CP005_QL_NAMES, readonly Row[]> = {
     },
     {
       difficulty: "Medium",
-      stem: "The installed generating capacity of Ranjit Sagar Dam is:",
+      stem: "What is the installed generating capacity of Ranjit Sagar Dam?",
       canonical: "600 MW",
       options: ["600 MW", "206 MW", "396 MW", "990 MW"],
       explanation: "Ranjit Sagar Dam has four 150 MW generating units, giving a total installed capacity of 600 MW.",
@@ -331,7 +331,7 @@ const rowsByQl: Record<keyof typeof PGK_001_CP005_QL_NAMES, readonly Row[]> = {
     },
     {
       difficulty: "Medium",
-      stem: "A major role of Shahpurkandi in the Ravi system is to:",
+      stem: "What role does Shahpurkandi play in the Ravi river system?",
       canonical: "Regulate releases toward downstream canal systems",
       options: ["Regulate releases toward downstream canal systems", "Divert Sutlej water into the Ravi", "Create Gobind Sagar reservoir", "Serve as the headworks of Sirhind Canal"],
       explanation: "Shahpurkandi provides balancing regulation for releases from Ranjit Sagar toward downstream canal systems.",

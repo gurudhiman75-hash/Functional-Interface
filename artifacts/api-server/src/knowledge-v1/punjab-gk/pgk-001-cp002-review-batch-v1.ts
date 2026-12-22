@@ -293,7 +293,7 @@ const rowsByQl: Record<keyof typeof PGK_001_CP002_QL_NAMES, readonly Row[]> = {
     },
     {
       difficulty: "Medium",
-      stem: "Which district-headquarters pair is correctly matched?",
+      stem: "Which district is paired with its own headquarters?",
       canonical: "Sahibzada Ajit Singh Nagar — Mohali",
       options: ["Sahibzada Ajit Singh Nagar — Mohali", "Shaheed Bhagat Singh Nagar — Rupnagar", "Fatehgarh Sahib — Patiala", "Pathankot — Gurdaspur"],
       factIds: ["sas-nagar", "sbs-nagar", "fatehgarh-sahib", "pathankot"],
@@ -320,7 +320,7 @@ const rowsByQl: Record<keyof typeof PGK_001_CP002_QL_NAMES, readonly Row[]> = {
     },
     {
       difficulty: "Medium",
-      stem: "Which new-district and parent-district pair is correctly matched?",
+      stem: "Which district is paired with the district from which it was formed?",
       canonical: "Malerkotla — Sangrur",
       options: ["Malerkotla — Sangrur", "Barnala — Patiala", "Pathankot — Amritsar", "Tarn Taran — Gurdaspur"],
       factIds: ["malerkotla-2021", "barnala-2006", "pathankot-2011", "tarn-taran-2006"],
