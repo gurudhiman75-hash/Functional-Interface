@@ -400,6 +400,12 @@ const pgkEquivalentFacts: readonly (readonly string[])[] = [
   ["GAP-157", "GAP-251"],
   ["GAP-179", "GAP-332"],
   ["GAP-1037", "GAP-1273"],
+  ["CP001-Q021", "CP001-Q022"],
+  ["CP004-Q012", "GAP-750"],
+  ["CP007-Q024", "GAP-972"],
+  ["CP018-Q019", "CP018-Q021"],
+  ["QL-140-R04", "GAP-1286"],
+  ["QL-177-R02", "QL-180-R04"],
 ];
 const pgkFactIds = new Map<string, string>();
 for (const group of pgkEquivalentFacts) {

@@ -120,8 +120,8 @@ export const PGK_001_CP001_FACTS_V1: readonly Pgk001Cp001FactRow[] = Object.free
   },
   {
     id: "latitude-span",
-    fact: "The Punjab government profile gives the state's latitude span as about 29.30°N to 32.32°N.",
-    shortFact: "Latitude: 29.30°N–32.32°N",
+    fact: "The Punjab government profile gives the state's latitude span as about 29°30′N to 32°32′N.",
+    shortFact: "Latitude: 29°30′N–32°32′N",
     scope: "CURRENT_PUNJAB",
     freshness: "IMMUTABLE",
     sourceIds: [S.knowPunjab],
@@ -129,8 +129,8 @@ export const PGK_001_CP001_FACTS_V1: readonly Pgk001Cp001FactRow[] = Object.free
   },
   {
     id: "longitude-span",
-    fact: "The Punjab government profile gives the state's longitude span as about 73.55°E to 76.50°E.",
-    shortFact: "Longitude: 73.55°E–76.50°E",
+    fact: "The Punjab government profile gives the state's longitude span as about 73°55′E to 76°50′E.",
+    shortFact: "Longitude: 73°55′E–76°50′E",
     scope: "CURRENT_PUNJAB",
     freshness: "IMMUTABLE",
     sourceIds: [S.knowPunjab],
