@@ -514,3 +514,50 @@ The 2026 Kila Raipur question remains a dated sports event. Reassess it during c
 | 1302 | CP-008 | [PAU, September 2022](https://pau.edu/content/ccil/pf/9.pdf#page=6) — tensiometer for irrigation |
 | 1303 | CP-008 | [IRRI, laser land leveling](https://ghgmitigation.irri.org/mitigation-technologies/laser-land-leveling) — uniform irrigation |
 | 1304 | CP-008 | [PAU, surface seeding](https://pau.edu/index.php?DO=viewEventDetail&_act=manageEvent&dataE=datae&intID=7018) — combine attachment for wheat |
+
+## GAP-1305–1337 · 2,453 questions per language
+
+The 33 additions cover 16 checkpoints. CP-020 uses the definitions in the Ludhiana 2011 Census handbook. GAP-1328–1329 refer to the March 2024 food-processing list. GAP-1336 tests the original freight corridor plan.
+
+- 1305 · CP-011 · [ignca.gov.in](https://ignca.gov.in/Asi_data/78099.pdf#page=153)
+- 1306 · CP-011 · [ignca.gov.in](https://ignca.gov.in/Asi_data/78099.pdf#page=153)
+- 1307 · CP-011 · [apnaorg.com](https://apnaorg.com/books/english/making-lahore-modern/making-lahore-modern.pdf#page=33)
+- 1308 · CP-011 · [apnaorg.com](https://apnaorg.com/books/english/making-lahore-modern/making-lahore-modern.pdf#page=33)
+- 1309 · CP-011 · [ncert.nic.in](https://ncert.nic.in/textbook/pdf/gess104.pdf#page=4)
+- 1310 · CP-011 · [lahoremuseum.punjab.gov.pk](https://lahoremuseum.punjab.gov.pk/index.php/taxonomy/term/7)
+- 1311 · CP-016 · [pamirtimes.net](https://pamirtimes.net/wp-content/uploads/2016/01/Determing-the-Political-Status-of-Gilgit-Baltistan-Future-Perspectives.pdf#page=101)
+- 1312 · CP-017 · [khalsacollege.edu.in](https://khalsacollege.edu.in/)
+- 1313 · CP-017 · [davcmc.net.in](https://davcmc.net.in/File/5/FINAL_DAV%20Performance%20Analysis%20inner%20pages.pdf#page=11)
+- 1314 · CP-019 · [www.indiacode.nic.in](https://www.indiacode.nic.in/bitstream/123456789/6923/1/the_punjab_panchayati_raj_act%2C_1994.pdf#page=19)
+- 1315 · CP-019 · [www.indiacode.nic.in](https://www.indiacode.nic.in/bitstream/123456789/6923/1/the_punjab_panchayati_raj_act%2C_1994.pdf#page=19)
+- 1316 · CP-020 · [censusindia.gov.in](https://censusindia.gov.in/nada/index.php/catalog/1002/download/3022/DH_2011_0307_PART_A_DCHB_LUDHIANA.pdf#page=76)
+- 1317 · CP-020 · [censusindia.gov.in](https://censusindia.gov.in/nada/index.php/catalog/1002/download/3022/DH_2011_0307_PART_A_DCHB_LUDHIANA.pdf#page=76)
+- 1318 · CP-021 · [www.unicode.org](https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-15/)
+- 1319 · CP-021 · [www.unicode.org](https://www.unicode.org/L2/L2011/11124-n4027-multani.pdf#page=1)
+- 1320 · CP-021 · [www.unicode.org](https://www.unicode.org/L2/L2011/11124-n4027-multani.pdf#page=1)
+- 1321 · CP-022 · [ns2.punjabipedia.org](https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%A4%E0%A9%87%E0%A8%9C%E0%A8%BE+%E0%A8%B8%E0%A8%BF%E0%A9%B0%E0%A8%98)
+- 1322 · CP-023 · [www.punjabikids.org](https://www.punjabikids.org/home/vidyakosh/jokes-riddles)
+- 1323 · CP-023 · [ns1.punjabipedia.org](https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%96%E0%A8%BE%E0%A8%A3)
+- 1324 · CP-025 · [www.bsip.res.in](https://www.bsip.res.in/en/bsip_Prof_birbal_Sahni_background?lang=en)
+- 1325 · CP-025 · [ngmaindia.gov.in](https://ngmaindia.gov.in/ngma_mumbai_vg-amritasher-gil.asp), [punjabipedia.org](https://punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%AE%E0%A9%8D%E0%A8%B0%E0%A8%BF%E0%A8%A4%E0%A8%BE+%E0%A8%B6%E0%A9%87%E0%A8%B0%E0%A8%97%E0%A8%BF%E0%A8%B2)
+- 1326 · CP-025 · [delhistatekabaddi.com](https://delhistatekabaddi.com/images/rules/Circle_Style.pdf#page=1)
+- 1327 · CP-025 · [www.tribuneindia.com](https://www.tribuneindia.com/news/jalandhar/43rd-indianoil-servo-surjit-hockey-tourney-to-commence-on-nov-22/amp/)
+- 1328 · CP-026 · [www.mofpi.gov.in](https://www.mofpi.gov.in/sites/default/files/revised_list_of_odop_for_35_states_13.03.2024_1.pdf#page=31)
+- 1329 · CP-026 · [www.mofpi.gov.in](https://www.mofpi.gov.in/sites/default/files/revised_list_of_odop_for_35_states_13.03.2024_1.pdf#page=31)
+- 1330 · CP-010 · [rupnagar.nic.in](https://rupnagar.nic.in/tourist-place/archeological-museum/)
+- 1331 · CP-012 · [ns1.punjabipedia.org](https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A9%81%E0%A9%B0%E0%A8%A6%E0%A8%B0)
+- 1332 · CP-015 · [apnaorg.com](https://apnaorg.com/books/english/2025-March/book-15/15-History-Life%20and%20Times%20of%20Ranjit%20Singh-Bikramjit%20Hasrat.pdf#page=305)
+- 1333 · CP-014 · [mail.punjabipedia.org](https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%A6%E0%A8%B2+%E0%A9%99%E0%A8%BE%E0%A8%B2%E0%A8%B8%E0%A8%BE)
+- 1334 · CP-011 · [ir.nbu.ac.in](https://ir.nbu.ac.in/server/api/core/bitstreams/044b9503-de35-45cb-b5be-bd1403f5aabd/content#page=182)
+- 1335 · CP-026 · [www.lpai.gov.in](https://www.lpai.gov.in/en/icp-attari)
+- 1336 · CP-009 · [www.pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1686121&lang=2&reg=48)
+- 1337 · CP-007 · [Ramsar information sheet 2408, summary](https://rsis.ramsar.org/RISapp/files/RISrep/IN2408RIS_2002_en.pdf#page=2)
+
+### Coverage review across the 26 checkpoints
+
+- CP-007, 009–012, 014–017, 019–023, 025 and 026 have new evidence or applications in this pass.
+- CP-008 and 024 gained farming and museum questions in GAP-1293–1304. CP-022 also gained travel writing and drama in that release.
+- CP-002–006 and 018 already test the identified district, river, canal, climate and resettlement gaps in GAP-1259–1260, 1269–1277, 1283 and 1292. CP-001 and 013 already cover state symbols and the distinction between Banda Singh’s seal and land policy.
+- GAP-049 and GAP-971 both test the 2017 gharial programme. Their existing identities and content are retained for saved reviews. GAP-1337 tests a different species.
+
+This is a coverage review against the December gap list. It does not certify every historical translation or predict future exam coverage.
