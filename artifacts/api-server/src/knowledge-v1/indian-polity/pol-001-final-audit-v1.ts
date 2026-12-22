@@ -1,3 +1,4 @@
+import { applyPolEditorialCorrectionV1 } from "./pol-001-editorial-corrections-v1";
 import { applyPolityFinalEditorialStemPass } from "./pol-001-final-editorial-stem-pass-v1";
 import { generatePolCp001ReviewBatchV1 } from "./constitutional-history/pol-cp001-review-generator-v1";
 import { generatePolCp002ReviewBatchV2 } from "./constituent-assembly/pol-cp002-review-generator-v2";
@@ -74,7 +75,16 @@ const rawBatches: Array<[string, AuditQuestion[]]> = [
 
 const batches: Array<[string, AuditQuestion[]]> = rawBatches.map(([cpId, questions]) => [
   cpId,
-  questions.map((q) => applyPolityFinalEditorialStemPass(q)),
+  questions.map((q) =>
+    applyPolEditorialCorrectionV1(
+      {
+        ...applyPolityFinalEditorialStemPass(q),
+        canonicalAnswer: q.canonicalAnswer ?? q.options[q.correctIndex] ?? "",
+      },
+      q.questionId,
+      "en",
+    ),
+  ),
 ]);
 
 function assert(condition: unknown, message: string): asserts condition {

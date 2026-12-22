@@ -24,6 +24,7 @@ import { generatePolCp024LocalizedReviewV1 } from "./pol-cp024-localization-v1";
 import { generatePolCp025LocalizedReviewV1 } from "./pol-cp025-localization-v1";
 import { generatePolCp026LocalizedReviewV1 } from "./pol-cp026-localization-v1";
 import { generatePolCp027LocalizedReviewV1 } from "./pol-cp027-localization-v1";
+import { applyPolEditorialCorrectionV1 } from "../pol-001-editorial-corrections-v1";
 import type { PolLocaleV1, PolLocalizedQuestionV1 } from "./pol-localization-types-v1";
 
 export function generatePolCp001Cp027LocalizedReviewV1(
@@ -59,7 +60,11 @@ export function generatePolCp001Cp027LocalizedReviewV1(
   ];
 
   return questions.map((question) => ({
-    ...question,
+    ...applyPolEditorialCorrectionV1(
+      question,
+      question.localizationV1.englishQuestionId,
+      locale,
+    ),
     sourceFactIds: [...(question.sourceFactIds ?? [])],
   }));
 }

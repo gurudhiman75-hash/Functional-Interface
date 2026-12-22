@@ -1,0 +1,4844 @@
+{
+  "POL-CP001-V1-007": {
+    "en": {
+      "options": [
+        "It created the Board of Control",
+        "It introduced separate electorates for Muslims",
+        "It made the Governor-General of Bengal the Governor-General of India",
+        "It introduced dyarchy in the provinces"
+      ],
+      "explanation": "The Charter Act, 1833 made the Governor-General of Bengal the Governor-General of India. It also ended the Company's remaining commercial activities."
+    },
+    "hi": {
+      "options": [
+        "बोर्ड ऑफ कंट्रोल की स्थापना",
+        "मुसलमानों के लिए पृथक निर्वाचन की शुरुआत",
+        "बंगाल के गवर्नर-जनरल को भारत का गवर्नर-जनरल बनाना",
+        "प्रांतों में द्वैध शासन की शुरुआत"
+      ],
+      "explanation": "चार्टर एक्ट, 1833 ने बंगाल के गवर्नर-जनरल को भारत का गवर्नर-जनरल बनाया। इसी से कंपनी की बची हुई व्यापारिक गतिविधियाँ भी समाप्त हुईं।"
+    },
+    "pa": {
+      "options": [
+        "ਬੋਰਡ ਆਫ ਕੰਟਰੋਲ ਦੀ ਸਥਾਪਨਾ",
+        "ਮੁਸਲਮਾਨਾਂ ਲਈ ਵੱਖਰੇ ਚੋਣ ਹਲਕਿਆਂ ਦੀ ਸ਼ੁਰੂਆਤ",
+        "ਬੰਗਾਲ ਦੇ ਗਵਰਨਰ-ਜਨਰਲ ਨੂੰ ਭਾਰਤ ਦਾ ਗਵਰਨਰ-ਜਨਰਲ ਬਣਾਉਣਾ",
+        "ਸੂਬਿਆਂ ਵਿੱਚ ਦੋਹਰੇ ਸ਼ਾਸਨ ਦੀ ਸ਼ੁਰੂਆਤ"
+      ],
+      "explanation": "ਚਾਰਟਰ ਐਕਟ, 1833 ਨੇ ਬੰਗਾਲ ਦੇ ਗਵਰਨਰ-ਜਨਰਲ ਨੂੰ ਭਾਰਤ ਦਾ ਗਵਰਨਰ-ਜਨਰਲ ਬਣਾਇਆ। ਇਸੇ ਨਾਲ ਕੰਪਨੀ ਦਾ ਬਾਕੀ ਬਚਿਆ ਵਪਾਰ ਵੀ ਖ਼ਤਮ ਹੋ ਗਿਆ।"
+    }
+  },
+  "POL-CP004-V3-014": {
+    "en": {
+      "stem": "The freedoms under Article 19 are available to:",
+      "options": [
+        "All persons, including foreigners",
+        "Citizens only",
+        "Religious and linguistic minorities only",
+        "Public servants only"
+      ]
+    },
+    "hi": {
+      "stem": "अनुच्छेद 19 की स्वतंत्रताएँ किसे उपलब्ध हैं?",
+      "options": [
+        "विदेशियों सहित सभी व्यक्तियों को",
+        "केवल नागरिकों को",
+        "केवल धार्मिक और भाषाई अल्पसंख्यकों को",
+        "केवल लोक सेवकों को"
+      ],
+      "explanation": "अनुच्छेद 19 की छह स्वतंत्रताएँ केवल भारत के नागरिकों को मिलती हैं। इसके विपरीत, अनुच्छेद 14 की समानता सभी व्यक्तियों को उपलब्ध है।"
+    },
+    "pa": {
+      "stem": "ਅਨੁਛੇਦ 19 ਦੀਆਂ ਆਜ਼ਾਦੀਆਂ ਕਿਸ ਨੂੰ ਮਿਲਦੀਆਂ ਹਨ?",
+      "options": [
+        "ਵਿਦੇਸ਼ੀਆਂ ਸਮੇਤ ਸਾਰੇ ਵਿਅਕਤੀਆਂ ਨੂੰ",
+        "ਸਿਰਫ਼ ਨਾਗਰਿਕਾਂ ਨੂੰ",
+        "ਸਿਰਫ਼ ਧਾਰਮਿਕ ਅਤੇ ਭਾਸ਼ਾਈ ਘੱਟਗਿਣਤੀਆਂ ਨੂੰ",
+        "ਸਿਰਫ਼ ਸਰਕਾਰੀ ਕਰਮਚਾਰੀਆਂ ਨੂੰ"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 19 ਦੀਆਂ ਛੇ ਆਜ਼ਾਦੀਆਂ ਸਿਰਫ਼ ਭਾਰਤ ਦੇ ਨਾਗਰਿਕਾਂ ਨੂੰ ਮਿਲਦੀਆਂ ਹਨ। ਇਸ ਦੇ ਉਲਟ, ਅਨੁਛੇਦ 14 ਦੀ ਬਰਾਬਰੀ ਹਰ ਵਿਅਕਤੀ ਨੂੰ ਮਿਲਦੀ ਹੈ।"
+    }
+  },
+  "POL-CP006-V3-011": {
+    "en": {
+      "options": [
+        "Creation of a new State under Article 3",
+        "Creation of a Legislative Council under Article 169",
+        "Election of the President under Articles 54 and 55",
+        "A change in a Directive Principle"
+      ],
+      "explanation": "The election of the President is one of the federal subjects listed in the proviso to Article 368(2). Besides a special majority in Parliament, such a change must be ratified by at least half of the State Legislatures."
+    },
+    "hi": {
+      "options": [
+        "अनुच्छेद 3 के तहत नए राज्य का गठन",
+        "अनुच्छेद 169 के तहत विधान परिषद का सृजन",
+        "अनुच्छेद 54 और 55 के तहत राष्ट्रपति का निर्वाचन",
+        "किसी नीति-निदेशक तत्व में बदलाव"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਅਨੁਛੇਦ 3 ਹੇਠ ਨਵੇਂ ਰਾਜ ਦੀ ਰਚਨਾ",
+        "ਅਨੁਛੇਦ 169 ਹੇਠ ਵਿਧਾਨ ਪਰਿਸ਼ਦ ਦੀ ਸਥਾਪਨਾ",
+        "ਅਨੁਛੇਦ 54 ਅਤੇ 55 ਹੇਠ ਰਾਸ਼ਟਰਪਤੀ ਦੀ ਚੋਣ",
+        "ਕਿਸੇ ਨੀਤੀ-ਨਿਰਦੇਸ਼ਕ ਤੱਤ ਵਿੱਚ ਬਦਲਾਅ"
+      ]
+    }
+  },
+  "POL-CP006-V3-012": {
+    "en": {
+      "options": [
+        "A change in a Fundamental Right in Part III",
+        "Rules on acquiring and losing citizenship under Article 11",
+        "Salaries and allowances of members of Parliament",
+        "Extent of executive power of the Union and the States under Articles 73 and 162"
+      ],
+      "explanation": "The extent of executive power of the Union and the States is one of the federal subjects listed in the proviso to Article 368(2). Besides a special majority in Parliament, such a change must be ratified by at least half of the State Legislatures."
+    },
+    "hi": {
+      "options": [
+        "भाग III के किसी मौलिक अधिकार में बदलाव",
+        "अनुच्छेद 11 के तहत नागरिकता पाने और खोने के नियम",
+        "संसद सदस्यों के वेतन और भत्ते",
+        "अनुच्छेद 73 और 162 के तहत संघ और राज्यों की कार्यपालिका शक्ति की सीमा"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਭਾਗ III ਦੇ ਕਿਸੇ ਮੂਲ ਅਧਿਕਾਰ ਵਿੱਚ ਬਦਲਾਅ",
+        "ਅਨੁਛੇਦ 11 ਹੇਠ ਨਾਗਰਿਕਤਾ ਮਿਲਣ ਅਤੇ ਖ਼ਤਮ ਹੋਣ ਦੇ ਨਿਯਮ",
+        "ਸੰਸਦ ਮੈਂਬਰਾਂ ਦੀ ਤਨਖਾਹ ਅਤੇ ਭੱਤੇ",
+        "ਅਨੁਛੇਦ 73 ਅਤੇ 162 ਹੇਠ ਸੰਘ ਅਤੇ ਰਾਜਾਂ ਦੀ ਕਾਰਜਪਾਲਿਕਾ ਸ਼ਕਤੀ ਦੀ ਹੱਦ"
+      ]
+    }
+  },
+  "POL-CP006-V3-013": {
+    "en": {
+      "options": [
+        "Specified Supreme Court and High Court provisions",
+        "A change in the name of a State",
+        "The quorum of a House of Parliament",
+        "The use of English in Parliament"
+      ],
+      "explanation": "The main provisions on the Supreme Court and the High Courts are among the federal subjects listed in the proviso to Article 368(2). Besides a special majority in Parliament, such a change must be ratified by at least half of the State Legislatures."
+    },
+    "hi": {
+      "options": [
+        "सर्वोच्च न्यायालय और उच्च न्यायालय से जुड़े निर्दिष्ट प्रावधान",
+        "किसी राज्य के नाम में बदलाव",
+        "संसद के किसी सदन की गणपूर्ति",
+        "संसद में अंग्रेज़ी का प्रयोग"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਸੁਪਰੀਮ ਕੋਰਟ ਅਤੇ ਹਾਈ ਕੋਰਟ ਨਾਲ ਜੁੜੇ ਨਿਰਧਾਰਤ ਪ੍ਰਬੰਧ",
+        "ਕਿਸੇ ਰਾਜ ਦੇ ਨਾਮ ਵਿੱਚ ਬਦਲਾਅ",
+        "ਸੰਸਦ ਦੇ ਕਿਸੇ ਸਦਨ ਦਾ ਕੋਰਮ",
+        "ਸੰਸਦ ਵਿੱਚ ਅੰਗਰੇਜ਼ੀ ਦੀ ਵਰਤੋਂ"
+      ]
+    }
+  },
+  "POL-CP006-V3-014": {
+    "en": {
+      "options": [
+        "Abolition of a State Legislative Council",
+        "Distribution of legislative powers between the Union and the States",
+        "A change in the boundary of a State",
+        "Privileges of members of Parliament"
+      ],
+      "explanation": "The distribution of legislative powers is one of the federal subjects listed in the proviso to Article 368(2). Besides a special majority in Parliament, such a change must be ratified by at least half of the State Legislatures."
+    },
+    "hi": {
+      "options": [
+        "किसी राज्य की विधान परिषद की समाप्ति",
+        "संघ और राज्यों के बीच विधायी शक्तियों का वितरण",
+        "किसी राज्य की सीमा में बदलाव",
+        "संसद सदस्यों के विशेषाधिकार"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਕਿਸੇ ਰਾਜ ਦੀ ਵਿਧਾਨ ਪਰਿਸ਼ਦ ਨੂੰ ਖ਼ਤਮ ਕਰਨਾ",
+        "ਸੰਘ ਅਤੇ ਰਾਜਾਂ ਵਿਚਕਾਰ ਕਾਨੂੰਨ ਬਣਾਉਣ ਦੀਆਂ ਸ਼ਕਤੀਆਂ ਦੀ ਵੰਡ",
+        "ਕਿਸੇ ਰਾਜ ਦੀ ਹੱਦ ਵਿੱਚ ਬਦਲਾਅ",
+        "ਸੰਸਦ ਮੈਂਬਰਾਂ ਦੇ ਵਿਸ਼ੇਸ਼ ਅਧਿਕਾਰ"
+      ]
+    }
+  },
+  "POL-CP006-V3-017": {
+    "en": {
+      "options": [
+        "There is no joint sitting for resolving disagreement between the Houses.",
+        "It can be introduced only in Lok Sabha.",
+        "It can be introduced only by a Minister.",
+        "The President may return it for reconsideration."
+      ]
+    },
+    "hi": {
+      "options": [
+        "सदनों के मतभेद को सुलझाने के लिए संयुक्त बैठक का प्रावधान नहीं है।",
+        "यह केवल लोकसभा में पेश किया जा सकता है।",
+        "इसे केवल मंत्री पेश कर सकता है।",
+        "राष्ट्रपति इसे पुनर्विचार के लिए लौटा सकता है।"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਸਦਨਾਂ ਦੇ ਅਸਹਿਮਤੀ ਨੂੰ ਸੁਲਝਾਉਣ ਲਈ ਸਾਂਝੀ ਬੈਠਕ ਦਾ ਪ੍ਰਬੰਧ ਨਹੀਂ ਹੈ।",
+        "ਇਹ ਸਿਰਫ਼ ਲੋਕ ਸਭਾ ਵਿੱਚ ਪੇਸ਼ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ।",
+        "ਇਸ ਨੂੰ ਸਿਰਫ਼ ਮੰਤਰੀ ਪੇਸ਼ ਕਰ ਸਕਦਾ ਹੈ।",
+        "ਰਾਸ਼ਟਰਪਤੀ ਇਸ ਨੂੰ ਮੁੜ ਵਿਚਾਰ ਲਈ ਵਾਪਸ ਭੇਜ ਸਕਦਾ ਹੈ।"
+      ]
+    }
+  },
+  "POL-CP006-V3-020": {
+    "en": {
+      "options": [
+        "Distribution of legislative powers between the Union and the States",
+        "Manner of election of the President",
+        "Representation of States in Parliament",
+        "Formation or alteration of States under Articles 2 to 4"
+      ]
+    },
+    "hi": {
+      "options": [
+        "संघ और राज्यों के बीच विधायी शक्तियों का वितरण",
+        "राष्ट्रपति के निर्वाचन की रीति",
+        "संसद में राज्यों का प्रतिनिधित्व",
+        "अनुच्छेद 2 से 4 के तहत राज्यों का गठन या परिवर्तन"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਸੰਘ ਅਤੇ ਰਾਜਾਂ ਵਿਚਕਾਰ ਕਾਨੂੰਨ ਬਣਾਉਣ ਦੀਆਂ ਸ਼ਕਤੀਆਂ ਦੀ ਵੰਡ",
+        "ਰਾਸ਼ਟਰਪਤੀ ਦੀ ਚੋਣ ਦਾ ਢੰਗ",
+        "ਸੰਸਦ ਵਿੱਚ ਰਾਜਾਂ ਦੀ ਨੁਮਾਇੰਦਗੀ",
+        "ਅਨੁਛੇਦ 2 ਤੋਂ 4 ਹੇਠ ਰਾਜਾਂ ਦੀ ਰਚਨਾ ਜਾਂ ਬਦਲਾਅ"
+      ]
+    }
+  },
+  "POL-CP006-V3-026": {
+    "en": {
+      "options": [
+        "Golak Nath v. State of Punjab",
+        "Kesavananda Bharati v. State of Kerala",
+        "Minerva Mills v. Union of India",
+        "A. K. Gopalan v. State of Madras"
+      ]
+    },
+    "hi": {
+      "options": [
+        "गोलक नाथ बनाम पंजाब राज्य",
+        "केशवानंद भारती बनाम केरल राज्य",
+        "मिनर्वा मिल्स बनाम भारत संघ",
+        "ए. के. गोपालन बनाम मद्रास राज्य"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਗੋਲਕ ਨਾਥ ਬਨਾਮ ਪੰਜਾਬ ਰਾਜ",
+        "ਕੇਸ਼ਵਾਨੰਦ ਭਾਰਤੀ ਬਨਾਮ ਕੇਰਲ ਰਾਜ",
+        "ਮਿਨਰਵਾ ਮਿਲਜ਼ ਬਨਾਮ ਭਾਰਤ ਸੰਘ",
+        "ਏ. ਕੇ. ਗੋਪਾਲਨ ਬਨਾਮ ਮਦਰਾਸ ਰਾਜ"
+      ]
+    }
+  },
+  "POL-CP006-V3-027": {
+    "en": {
+      "options": [
+        "The basic features are listed in Article 368 of the Constitution.",
+        "Parliament may destroy a basic feature by a special majority.",
+        "There is no single closed constitutional list of all basic-structure features.",
+        "The doctrine bars every amendment of Fundamental Rights."
+      ]
+    },
+    "hi": {
+      "options": [
+        "मूल विशेषताएँ संविधान के अनुच्छेद 368 में सूचीबद्ध हैं।",
+        "संसद विशेष बहुमत से किसी मूल विशेषता को नष्ट कर सकती है।",
+        "मूल संरचना की सभी विशेषताओं की कोई एक बंद संवैधानिक सूची नहीं है।",
+        "यह सिद्धांत मौलिक अधिकारों में हर संशोधन पर रोक लगाता है।"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਮੂਲ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਸੰਵਿਧਾਨ ਦੇ ਅਨੁਛੇਦ 368 ਵਿੱਚ ਦਰਜ ਹਨ।",
+        "ਸੰਸਦ ਵਿਸ਼ੇਸ਼ ਬਹੁਮਤ ਨਾਲ ਕਿਸੇ ਮੂਲ ਵਿਸ਼ੇਸ਼ਤਾ ਨੂੰ ਖ਼ਤਮ ਕਰ ਸਕਦੀ ਹੈ।",
+        "ਮੂਲ ਸੰਰਚਨਾ ਦੀਆਂ ਸਾਰੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਦੀ ਕੋਈ ਇੱਕ ਬੰਦ ਸੰਵਿਧਾਨਕ ਸੂਚੀ ਨਹੀਂ ਹੈ।",
+        "ਇਹ ਸਿਧਾਂਤ ਮੂਲ ਅਧਿਕਾਰਾਂ ਵਿੱਚ ਹਰ ਸੋਧ 'ਤੇ ਰੋਕ ਲਾਉਂਦਾ ਹੈ।"
+      ]
+    }
+  },
+  "POL-CP006-V3-032": {
+    "en": {
+      "options": [
+        "Unlimited amending power of Parliament",
+        "Supremacy of Directive Principles over Fundamental Rights",
+        "Full immunity for Ninth Schedule laws",
+        "Limited amending power of Parliament"
+      ]
+    },
+    "hi": {
+      "options": [
+        "संसद की असीमित संशोधन शक्ति",
+        "मौलिक अधिकारों पर नीति-निदेशक तत्वों की सर्वोच्चता",
+        "नौवीं अनुसूची के कानूनों को पूर्ण संरक्षण",
+        "संसद की सीमित संशोधन शक्ति"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਸੰਸਦ ਦੀ ਬੇਹੱਦ ਸੋਧ ਸ਼ਕਤੀ",
+        "ਮੂਲ ਅਧਿਕਾਰਾਂ ਉੱਤੇ ਨੀਤੀ-ਨਿਰਦੇਸ਼ਕ ਤੱਤਾਂ ਦੀ ਸਰਵਉੱਚਤਾ",
+        "ਨੌਵੀਂ ਅਨੁਸੂਚੀ ਦੇ ਕਾਨੂੰਨਾਂ ਨੂੰ ਪੂਰੀ ਛੋਟ",
+        "ਸੰਸਦ ਦੀ ਸੀਮਿਤ ਸੋਧ ਸ਼ਕਤੀ"
+      ]
+    }
+  },
+  "POL-CP006-V3-033": {
+    "en": {
+      "options": [
+        "Fundamental Rights and Directive Principles",
+        "Fundamental Rights and Fundamental Duties",
+        "Directive Principles and Fundamental Duties",
+        "Fundamental Rights and emergency provisions"
+      ]
+    },
+    "hi": {
+      "options": [
+        "मौलिक अधिकार और नीति-निदेशक तत्व",
+        "मौलिक अधिकार और मौलिक कर्तव्य",
+        "नीति-निदेशक तत्व और मौलिक कर्तव्य",
+        "मौलिक अधिकार और आपातकालीन प्रावधान"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਮੂਲ ਅਧਿਕਾਰ ਅਤੇ ਨੀਤੀ-ਨਿਰਦੇਸ਼ਕ ਤੱਤ",
+        "ਮੂਲ ਅਧਿਕਾਰ ਅਤੇ ਮੂਲ ਕਰਤੱਵ",
+        "ਨੀਤੀ-ਨਿਰਦੇਸ਼ਕ ਤੱਤ ਅਤੇ ਮੂਲ ਕਰਤੱਵ",
+        "ਮੂਲ ਅਧਿਕਾਰ ਅਤੇ ਐਮਰਜੈਂਸੀ ਪ੍ਰਬੰਧ"
+      ]
+    }
+  },
+  "POL-CP006-V3-034": {
+    "en": {
+      "options": [
+        "Parliament's power to amend the Constitution has no limits.",
+        "An unlimited power to amend the Constitution would itself damage the basic structure.",
+        "Directive Principles override all Fundamental Rights.",
+        "Courts cannot review constitutional amendments."
+      ]
+    },
+    "hi": {
+      "options": [
+        "संसद की संविधान संशोधन शक्ति की कोई सीमा नहीं है।",
+        "संविधान संशोधन की असीमित शक्ति स्वयं मूल संरचना को क्षति पहुँचाएगी।",
+        "नीति-निदेशक तत्व सभी मौलिक अधिकारों से ऊपर हैं।",
+        "न्यायालय संविधान संशोधनों की समीक्षा नहीं कर सकते।"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਸੰਸਦ ਦੀ ਸੰਵਿਧਾਨ ਸੋਧ ਸ਼ਕਤੀ ਦੀ ਕੋਈ ਹੱਦ ਨਹੀਂ ਹੈ।",
+        "ਸੰਵਿਧਾਨ ਸੋਧ ਦੀ ਬੇਹੱਦ ਸ਼ਕਤੀ ਖੁਦ ਮੂਲ ਸੰਰਚਨਾ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾਏਗੀ।",
+        "ਨੀਤੀ-ਨਿਰਦੇਸ਼ਕ ਤੱਤ ਸਾਰੇ ਮੂਲ ਅਧਿਕਾਰਾਂ ਤੋਂ ਉੱਪਰ ਹਨ।",
+        "ਅਦਾਲਤਾਂ ਸੰਵਿਧਾਨ ਸੋਧਾਂ ਦੀ ਸਮੀਖਿਆ ਨਹੀਂ ਕਰ ਸਕਦੀਆਂ।"
+      ]
+    }
+  },
+  "POL-CP006-V3-039": {
+    "en": {
+      "options": [
+        "26 January 1950",
+        "18 June 1951",
+        "24 April 1973",
+        "3 January 1977"
+      ]
+    },
+    "hi": {
+      "options": [
+        "26 जनवरी 1950",
+        "18 जून 1951",
+        "24 अप्रैल 1973",
+        "3 जनवरी 1977"
+      ]
+    },
+    "pa": {
+      "stem": "ਨੌਵੀਂ ਅਨੁਸੂਚੀ ਦੀ ਮੂਲ-ਸੰਰਚਨਾ ਸਮੀਖਿਆ ਵਿੱਚ ਮਹੱਤਵਪੂਰਨ ਕਟ-ਆਫ਼ ਤਾਰੀਖ ਕਿਹੜੀ ਹੈ?",
+      "options": [
+        "26 ਜਨਵਰੀ 1950",
+        "18 ਜੂਨ 1951",
+        "24 ਅਪ੍ਰੈਲ 1973",
+        "3 ਜਨਵਰੀ 1977"
+      ],
+      "explanation": "ਨੌਵੀਂ ਅਨੁਸੂਚੀ ਨਿਆਂਇਕ ਸਮੀਖਿਆ ਤੋਂ ਪੂਰੀ ਛੂਟ ਨਹੀਂ ਦਿੰਦੀ। 24 ਅਪ੍ਰੈਲ 1973 ਤੋਂ ਬਾਅਦ ਜੋੜੇ ਕਾਨੂੰਨ ਮੂਲ-ਸੰਰਚਨਾ ਦੀ ਕਸੌਟੀ 'ਤੇ ਪਰਖੇ ਜਾ ਸਕਦੇ ਹਨ।"
+    }
+  },
+  "POL-CP006-V3-053": {
+    "en": {
+      "options": [
+        "Assam, Meghalaya, Tripura and Mizoram",
+        "Assam, Nagaland, Manipur and Mizoram",
+        "Meghalaya, Tripura, Sikkim and Nagaland",
+        "Arunachal Pradesh, Manipur, Assam and Sikkim"
+      ]
+    },
+    "hi": {
+      "options": [
+        "असम, मेघालय, त्रिपुरा और मिजोरम",
+        "असम, नागालैंड, मणिपुर और मिजोरम",
+        "मेघालय, त्रिपुरा, सिक्किम और नागालैंड",
+        "अरुणाचल प्रदेश, मणिपुर, असम और सिक्किम"
+      ]
+    },
+    "pa": {
+      "stem": "ਛੇਵੀਂ ਅਨੁਸੂਚੀ ਕਿਹੜੇ ਰਾਜਾਂ ਦੇ ਨਿਰਧਾਰਤ ਜਨਜਾਤੀ ਖੇਤਰਾਂ 'ਤੇ ਲਾਗੂ ਹੁੰਦੀ ਹੈ?",
+      "options": [
+        "ਅਸਾਮ, ਮੇਘਾਲਿਆ, ਤ੍ਰਿਪੁਰਾ ਅਤੇ ਮਿਜ਼ੋਰਮ",
+        "ਅਸਾਮ, ਨਾਗਾਲੈਂਡ, ਮਣੀਪੁਰ ਅਤੇ ਮਿਜ਼ੋਰਮ",
+        "ਮੇਘਾਲਿਆ, ਤ੍ਰਿਪੁਰਾ, ਸਿੱਕਮ ਅਤੇ ਨਾਗਾਲੈਂਡ",
+        "ਅਰੁਣਾਚਲ ਪ੍ਰਦੇਸ਼, ਮਣੀਪੁਰ, ਅਸਾਮ ਅਤੇ ਸਿੱਕਮ"
+      ],
+      "explanation": "ਛੇਵੀਂ ਅਨੁਸੂਚੀ ਅਸਾਮ, ਮੇਘਾਲਿਆ, ਤ੍ਰਿਪੁਰਾ ਅਤੇ ਮਿਜ਼ੋਰਮ ਦੇ ਨਿਰਧਾਰਤ ਜਨਜਾਤੀ ਖੇਤਰਾਂ ਲਈ ਖ਼ਾਸ ਪ੍ਰਬੰਧ ਦਿੰਦੀ ਹੈ।"
+    }
+  },
+  "POL-CP006-V3-054": {
+    "en": {
+      "options": [
+        "Fifth Schedule",
+        "Sixth Schedule",
+        "Seventh Schedule",
+        "Ninth Schedule"
+      ]
+    },
+    "hi": {
+      "options": [
+        "पाँचवीं अनुसूची",
+        "छठी अनुसूची",
+        "सातवीं अनुसूची",
+        "नौवीं अनुसूची"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਪੰਜਵੀਂ ਅਨੁਸੂਚੀ",
+        "ਛੇਵੀਂ ਅਨੁਸੂਚੀ",
+        "ਸੱਤਵੀਂ ਅਨੁਸੂਚੀ",
+        "ਨੌਵੀਂ ਅਨੁਸੂਚੀ"
+      ],
+      "explanation": "ਸਵੈ-ਸ਼ਾਸਿਤ ਜ਼ਿਲ੍ਹਾ ਅਤੇ ਖੇਤਰੀ ਕੌਂਸਲਾਂ ਦੀ ਖ਼ਾਸ ਵਿਵਸਥਾ ਛੇਵੀਂ ਅਨੁਸੂਚੀ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  "POL-CP006-V3-055": {
+    "en": {
+      "options": [
+        "The Fifth has a special tribal-area framework for four northeastern States; the Sixth deals with Scheduled Areas in all other States.",
+        "Both Schedules create autonomous district councils in every State that has Scheduled Tribes.",
+        "The Fifth deals broadly with Scheduled Areas and Scheduled Tribes; the Sixth has a special tribal-area framework for four northeastern States.",
+        "The Fifth deals with the powers of Panchayats in all States; the Sixth deals with the powers of Municipalities."
+      ]
+    },
+    "hi": {
+      "options": [
+        "पाँचवीं अनुसूची चार पूर्वोत्तर राज्यों के लिए विशेष जनजातीय ढाँचा देती है; छठी अनुसूची अन्य सभी राज्यों के अनुसूचित क्षेत्रों से संबंधित है।",
+        "दोनों अनुसूचियाँ अनुसूचित जनजातियों वाले हर राज्य में स्वायत्त जिला परिषदें बनाती हैं।",
+        "पाँचवीं अनुसूची व्यापक रूप से अनुसूचित क्षेत्रों और जनजातियों से संबंधित है; छठी अनुसूची चार पूर्वोत्तर राज्यों के लिए विशेष जनजातीय ढाँचा देती है।",
+        "पाँचवीं अनुसूची सभी राज्यों में पंचायतों की शक्तियों से संबंधित है; छठी अनुसूची नगरपालिकाओं की शक्तियों से संबंधित है।"
+      ]
+    },
+    "pa": {
+      "stem": "ਪੰਜਵੀਂ ਅਤੇ ਛੇਵੀਂ ਅਨੁਸੂਚੀ ਵਿਚਕਾਰ ਸਹੀ ਫ਼ਰਕ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਪੰਜਵੀਂ ਅਨੁਸੂਚੀ ਚਾਰ ਉੱਤਰ-ਪੂਰਬੀ ਰਾਜਾਂ ਲਈ ਖ਼ਾਸ ਜਨਜਾਤੀ ਢਾਂਚਾ ਦਿੰਦੀ ਹੈ; ਛੇਵੀਂ ਅਨੁਸੂਚੀ ਬਾਕੀ ਸਾਰੇ ਰਾਜਾਂ ਦੇ ਅਨੁਸੂਚਿਤ ਖੇਤਰਾਂ ਬਾਰੇ ਹੈ।",
+        "ਦੋਵੇਂ ਅਨੁਸੂਚੀਆਂ ਅਨੁਸੂਚਿਤ ਜਨਜਾਤੀਆਂ ਵਾਲੇ ਹਰ ਰਾਜ ਵਿੱਚ ਸਵੈ-ਸ਼ਾਸਿਤ ਜ਼ਿਲ੍ਹਾ ਕੌਂਸਲਾਂ ਬਣਾਉਂਦੀਆਂ ਹਨ।",
+        "ਪੰਜਵੀਂ ਅਨੁਸੂਚੀ ਵਿਆਪਕ ਤੌਰ 'ਤੇ ਅਨੁਸੂਚਿਤ ਖੇਤਰਾਂ ਅਤੇ ਜਨਜਾਤੀਆਂ ਬਾਰੇ ਹੈ; ਛੇਵੀਂ ਅਨੁਸੂਚੀ ਚਾਰ ਉੱਤਰ-ਪੂਰਬੀ ਰਾਜਾਂ ਲਈ ਖ਼ਾਸ ਜਨਜਾਤੀ ਢਾਂਚਾ ਦਿੰਦੀ ਹੈ।",
+        "ਪੰਜਵੀਂ ਅਨੁਸੂਚੀ ਸਾਰੇ ਰਾਜਾਂ ਵਿੱਚ ਪੰਚਾਇਤਾਂ ਦੀਆਂ ਸ਼ਕਤੀਆਂ ਬਾਰੇ ਹੈ; ਛੇਵੀਂ ਅਨੁਸੂਚੀ ਨਗਰ ਪਾਲਿਕਾਵਾਂ ਦੀਆਂ ਸ਼ਕਤੀਆਂ ਬਾਰੇ ਹੈ।"
+      ],
+      "explanation": "ਪੰਜਵੀਂ ਅਨੁਸੂਚੀ ਅਨੁਸੂਚਿਤ ਖੇਤਰਾਂ ਅਤੇ ਜਨਜਾਤੀਆਂ ਦੇ ਵਿਆਪਕ ਪ੍ਰਸ਼ਾਸਨ ਬਾਰੇ ਹੈ, ਜਦਕਿ ਛੇਵੀਂ ਅਨੁਸੂਚੀ ਚਾਰ ਉੱਤਰ-ਪੂਰਬੀ ਰਾਜਾਂ ਦੇ ਨਿਰਧਾਰਤ ਜਨਜਾਤੀ ਖੇਤਰਾਂ ਲਈ ਖ਼ਾਸ ਸਵੈ-ਸ਼ਾਸਿਤ ਵਿਵਸਥਾ ਦਿੰਦੀ ਹੈ।"
+    }
+  },
+  "POL-CP006-V3-056": {
+    "en": {
+      "options": [
+        "Anti-defection provisions",
+        "Allocation of Rajya Sabha seats",
+        "Forms of oaths and affirmations",
+        "Recognised languages"
+      ]
+    },
+    "hi": {
+      "options": [
+        "दल-बदल विरोधी प्रावधान",
+        "राज्यसभा सीटों का आवंटन",
+        "शपथ और प्रतिज्ञान के प्रारूप",
+        "मान्यता प्राप्त भाषाएँ"
+      ]
+    },
+    "pa": {
+      "stem": "ਅੱਠਵੀਂ ਅਨੁਸੂਚੀ ਕਿਸ ਵਿਸ਼ੇ ਬਾਰੇ ਹੈ?",
+      "options": [
+        "ਦਲ-ਬਦਲ ਵਿਰੋਧੀ ਪ੍ਰਬੰਧ",
+        "ਰਾਜ ਸਭਾ ਦੀਆਂ ਸੀਟਾਂ ਦੀ ਵੰਡ",
+        "ਸਹੁੰ ਅਤੇ ਪ੍ਰਤਿਗਿਆ ਦੇ ਰੂਪ",
+        "ਮਾਨਤਾ ਪ੍ਰਾਪਤ ਭਾਸ਼ਾਵਾਂ"
+      ],
+      "explanation": "ਅੱਠਵੀਂ ਅਨੁਸੂਚੀ ਵਿੱਚ 22 ਮਾਨਤਾ ਪ੍ਰਾਪਤ ਭਾਸ਼ਾਵਾਂ ਦਰਜ ਹਨ।"
+    }
+  },
+  "POL-CP006-V3-059": {
+    "en": {
+      "options": [
+        "Recognised languages",
+        "Powers of Panchayats",
+        "Anti-defection provisions",
+        "Powers of Municipalities"
+      ]
+    },
+    "hi": {
+      "options": [
+        "मान्यता प्राप्त भाषाएँ",
+        "पंचायतों की शक्तियाँ",
+        "दल-बदल विरोधी प्रावधान",
+        "नगरपालिकाओं की शक्तियाँ"
+      ]
+    },
+    "pa": {
+      "stem": "ਦਸਵੀਂ ਅਨੁਸੂਚੀ ਕਿਸ ਵਿਸ਼ੇ ਬਾਰੇ ਹੈ?",
+      "options": [
+        "ਮਾਨਤਾ ਪ੍ਰਾਪਤ ਭਾਸ਼ਾਵਾਂ",
+        "ਪੰਚਾਇਤਾਂ ਦੀਆਂ ਸ਼ਕਤੀਆਂ",
+        "ਦਲ-ਬਦਲ ਵਿਰੋਧੀ ਪ੍ਰਬੰਧ",
+        "ਨਗਰ ਪਾਲਿਕਾਵਾਂ ਦੀਆਂ ਸ਼ਕਤੀਆਂ"
+      ],
+      "explanation": "ਦਸਵੀਂ ਅਨੁਸੂਚੀ ਵਿੱਚ ਦਲ-ਬਦਲ ਵਿਰੋਧੀ ਪ੍ਰਬੰਧ ਹਨ। ਇਹ 52ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ, 1985 ਰਾਹੀਂ ਜੋੜੀ ਗਈ।"
+    }
+  },
+  "POL-CP007-V7-009": {
+    "en": {
+      "options": [
+        "Elected members of Parliament and elected members of State Legislative Assemblies",
+        "All members of Parliament, elected and nominated, but no State legislators",
+        "Elected members of Parliament and members of State Legislative Councils",
+        "All voters registered for Lok Sabha elections"
+      ]
+    },
+    "hi": {
+      "options": [
+        "संसद के निर्वाचित सदस्य और राज्य विधानसभाओं के निर्वाचित सदस्य",
+        "संसद के सभी निर्वाचित और मनोनीत सदस्य, पर कोई राज्य विधायक नहीं",
+        "संसद के निर्वाचित सदस्य और राज्य विधान परिषदों के सदस्य",
+        "लोकसभा चुनाव के लिए पंजीकृत सभी मतदाता"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਸੰਸਦ ਦੇ ਚੁਣੇ ਹੋਏ ਮੈਂਬਰ ਅਤੇ ਰਾਜ ਵਿਧਾਨ ਸਭਾਵਾਂ ਦੇ ਚੁਣੇ ਹੋਏ ਮੈਂਬਰ",
+        "ਸੰਸਦ ਦੇ ਸਾਰੇ ਚੁਣੇ ਹੋਏ ਅਤੇ ਨਾਮਜ਼ਦ ਮੈਂਬਰ, ਪਰ ਕੋਈ ਰਾਜ ਵਿਧਾਇਕ ਨਹੀਂ",
+        "ਸੰਸਦ ਦੇ ਚੁਣੇ ਹੋਏ ਮੈਂਬਰ ਅਤੇ ਰਾਜ ਵਿਧਾਨ ਪਰਿਸ਼ਦਾਂ ਦੇ ਮੈਂਬਰ",
+        "ਲੋਕ ਸਭਾ ਚੋਣਾਂ ਲਈ ਰਜਿਸਟਰਡ ਸਾਰੇ ਵੋਟਰ"
+      ]
+    }
+  },
+  "POL-CP007-V7-010": {
+    "en": {
+      "stem": "Who among the following does NOT vote in the presidential election?",
+      "options": [
+        "An elected member of Rajya Sabha",
+        "A nominated member of the Rajya Sabha",
+        "An elected member of Lok Sabha",
+        "An elected member of a State Legislative Assembly"
+      ]
+    },
+    "hi": {
+      "options": [
+        "राज्यसभा का निर्वाचित सदस्य",
+        "राज्यसभा का मनोनीत सदस्य",
+        "लोकसभा का निर्वाचित सदस्य",
+        "राज्य विधानसभा का निर्वाचित सदस्य"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਰਾਜ ਸਭਾ ਦਾ ਚੁਣਿਆ ਹੋਇਆ ਮੈਂਬਰ",
+        "ਰਾਜ ਸਭਾ ਦਾ ਨਾਮਜ਼ਦ ਮੈਂਬਰ",
+        "ਲੋਕ ਸਭਾ ਦਾ ਚੁਣਿਆ ਹੋਇਆ ਮੈਂਬਰ",
+        "ਰਾਜ ਵਿਧਾਨ ਸਭਾ ਦਾ ਚੁਣਿਆ ਹੋਇਆ ਮੈਂਬਰ"
+      ]
+    }
+  },
+  "POL-CP007-V7-011": {
+    "en": {
+      "stem": "What is the role of members of State Legislative Councils in the presidential election?",
+      "options": [
+        "Only the elected members among them vote",
+        "They vote only when the Assembly is dissolved",
+        "They are not part of the electoral college",
+        "Their vote has half the value of an MLA's vote"
+      ]
+    },
+    "hi": {
+      "options": [
+        "उनमें से केवल निर्वाचित सदस्य मतदान करते हैं",
+        "वे केवल विधानसभा भंग होने पर मतदान करते हैं",
+        "वे निर्वाचक मंडल का हिस्सा नहीं होते",
+        "उनके मत का मूल्य विधायक के मत का आधा होता है"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਉਹਨਾਂ ਵਿੱਚੋਂ ਸਿਰਫ਼ ਚੁਣੇ ਹੋਏ ਮੈਂਬਰ ਵੋਟ ਪਾਉਂਦੇ ਹਨ",
+        "ਉਹ ਸਿਰਫ਼ ਵਿਧਾਨ ਸਭਾ ਭੰਗ ਹੋਣ 'ਤੇ ਵੋਟ ਪਾਉਂਦੇ ਹਨ",
+        "ਉਹ ਚੋਣ ਮੰਡਲ ਦਾ ਹਿੱਸਾ ਨਹੀਂ ਹੁੰਦੇ",
+        "ਉਹਨਾਂ ਦੀ ਵੋਟ ਦਾ ਮੁੱਲ ਵਿਧਾਇਕ ਦੀ ਵੋਟ ਤੋਂ ਅੱਧਾ ਹੁੰਦਾ ਹੈ"
+      ]
+    }
+  },
+  "POL-CP007-V7-012": {
+    "en": {
+      "options": [
+        "Are excluded from the electoral college",
+        "Vote only if Parliament permits it each time",
+        "Vote only when there is a tie",
+        "Are included in the electoral college"
+      ]
+    },
+    "hi": {
+      "options": [
+        "निर्वाचक मंडल से बाहर रहते हैं",
+        "हर बार संसद की अनुमति मिलने पर ही मतदान करते हैं",
+        "केवल मत बराबर होने पर मतदान करते हैं",
+        "निर्वाचक मंडल में शामिल होते हैं"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਚੋਣ ਮੰਡਲ ਤੋਂ ਬਾਹਰ ਰਹਿੰਦੇ ਹਨ",
+        "ਹਰ ਵਾਰ ਸੰਸਦ ਦੀ ਇਜਾਜ਼ਤ ਮਿਲਣ 'ਤੇ ਹੀ ਵੋਟ ਪਾਉਂਦੇ ਹਨ",
+        "ਸਿਰਫ਼ ਵੋਟਾਂ ਬਰਾਬਰ ਹੋਣ 'ਤੇ ਵੋਟ ਪਾਉਂਦੇ ਹਨ",
+        "ਚੋਣ ਮੰਡਲ ਵਿੱਚ ਸ਼ਾਮਲ ਹੁੰਦੇ ਹਨ"
+      ]
+    }
+  },
+  "POL-CP007-V7-013": {
+    "en": {
+      "stem": "Do nominated members of Parliament vote in the presidential election?",
+      "options": [
+        "No",
+        "Yes",
+        "Only after six months in the House",
+        "Only if they have joined a political party"
+      ],
+      "explanation": "Nominated members of Parliament do not vote for the President, because Article 54 includes only elected members of both Houses. They do vote in the Vice-Presidential election."
+    },
+    "hi": {
+      "stem": "क्या संसद के मनोनीत सदस्य राष्ट्रपति के चुनाव में मतदान करते हैं?",
+      "options": [
+        "नहीं",
+        "हाँ",
+        "केवल सदन में 6 महीने पूरे होने के बाद",
+        "केवल किसी राजनीतिक दल में शामिल होने पर"
+      ],
+      "explanation": "मनोनीत सांसद राष्ट्रपति के चुनाव में मतदान नहीं करते, क्योंकि अनुच्छेद 54 में दोनों सदनों के केवल निर्वाचित सदस्य शामिल हैं। उपराष्ट्रपति के चुनाव में वे मतदान करते हैं।"
+    },
+    "pa": {
+      "stem": "ਕੀ ਸੰਸਦ ਦੇ ਨਾਮਜ਼ਦ ਮੈਂਬਰ ਰਾਸ਼ਟਰਪਤੀ ਦੀ ਚੋਣ ਵਿੱਚ ਵੋਟ ਪਾਉਂਦੇ ਹਨ?",
+      "options": [
+        "ਨਹੀਂ",
+        "ਹਾਂ",
+        "ਸਿਰਫ਼ ਸਦਨ ਵਿੱਚ 6 ਮਹੀਨੇ ਪੂਰੇ ਹੋਣ ਤੋਂ ਬਾਅਦ",
+        "ਸਿਰਫ਼ ਕਿਸੇ ਸਿਆਸੀ ਪਾਰਟੀ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਣ 'ਤੇ"
+      ],
+      "explanation": "ਨਾਮਜ਼ਦ ਸੰਸਦ ਮੈਂਬਰ ਰਾਸ਼ਟਰਪਤੀ ਦੀ ਚੋਣ ਵਿੱਚ ਵੋਟ ਨਹੀਂ ਪਾਉਂਦੇ, ਕਿਉਂਕਿ ਅਨੁਛੇਦ 54 ਵਿੱਚ ਦੋਵੇਂ ਸਦਨਾਂ ਦੇ ਸਿਰਫ਼ ਚੁਣੇ ਹੋਏ ਮੈਂਬਰ ਸ਼ਾਮਲ ਹਨ। ਉਪ-ਰਾਸ਼ਟਰਪਤੀ ਦੀ ਚੋਣ ਵਿੱਚ ਉਹ ਵੋਟ ਪਾਉਂਦੇ ਹਨ।"
+    }
+  },
+  "POL-CP007-V7-018": {
+    "en": {
+      "options": [
+        "Four years",
+        "Five years",
+        "Six years",
+        "Seven years"
+      ]
+    },
+    "hi": {
+      "options": [
+        "4 वर्ष",
+        "5 वर्ष",
+        "6 वर्ष",
+        "7 वर्ष"
+      ]
+    },
+    "pa": {
+      "options": [
+        "4 ਸਾਲ",
+        "5 ਸਾਲ",
+        "6 ਸਾਲ",
+        "7 ਸਾਲ"
+      ]
+    }
+  },
+  "POL-CP007-V7-019": {
+    "en": {
+      "options": [
+        "Chief Justice of India",
+        "Prime Minister",
+        "Vice-President",
+        "Speaker of Lok Sabha"
+      ]
+    },
+    "hi": {
+      "options": [
+        "भारत के मुख्य न्यायाधीश",
+        "प्रधानमंत्री",
+        "उपराष्ट्रपति",
+        "लोकसभा अध्यक्ष"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਭਾਰਤ ਦੇ ਮੁੱਖ ਨਿਆਂਧੀਸ਼",
+        "ਪ੍ਰਧਾਨ ਮੰਤਰੀ",
+        "ਉਪ-ਰਾਸ਼ਟਰਪਤੀ",
+        "ਲੋਕ ਸਭਾ ਦੇ ਸਪੀਕਰ"
+      ]
+    }
+  },
+  "POL-CP007-V7-020": {
+    "en": {
+      "options": [
+        "The next session of Parliament begins",
+        "Six more months have passed",
+        "The next general election is held",
+        "The successor enters office"
+      ]
+    },
+    "hi": {
+      "options": [
+        "संसद का अगला सत्र शुरू होने तक",
+        "और 6 महीने पूरे होने तक",
+        "अगला आम चुनाव होने तक",
+        "उत्तराधिकारी के पद ग्रहण करने तक"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਸੰਸਦ ਦਾ ਅਗਲਾ ਸੈਸ਼ਨ ਸ਼ੁਰੂ ਹੋਣ ਤੱਕ",
+        "ਹੋਰ 6 ਮਹੀਨੇ ਪੂਰੇ ਹੋਣ ਤੱਕ",
+        "ਅਗਲੀਆਂ ਆਮ ਚੋਣਾਂ ਹੋਣ ਤੱਕ",
+        "ਉੱਤਰਾਧਿਕਾਰੀ ਦੇ ਅਹੁਦਾ ਸੰਭਾਲਣ ਤੱਕ"
+      ]
+    }
+  },
+  "POL-CP007-V7-021": {
+    "en": {
+      "options": [
+        "The date the President enters office",
+        "The date of the election notification",
+        "The date the result is declared",
+        "The date of polling"
+      ]
+    },
+    "hi": {
+      "options": [
+        "राष्ट्रपति के पद ग्रहण करने की तिथि",
+        "चुनाव अधिसूचना की तिथि",
+        "परिणाम घोषित होने की तिथि",
+        "मतदान की तिथि"
+      ],
+      "explanation": "राष्ट्रपति का 5 वर्ष का कार्यकाल पद ग्रहण करने की तिथि से गिना जाता है, चुनाव या परिणाम की तिथि से नहीं।"
+    },
+    "pa": {
+      "options": [
+        "ਰਾਸ਼ਟਰਪਤੀ ਦੇ ਅਹੁਦਾ ਸੰਭਾਲਣ ਦੀ ਤਾਰੀਖ",
+        "ਚੋਣ ਨੋਟੀਫਿਕੇਸ਼ਨ ਦੀ ਤਾਰੀਖ",
+        "ਨਤੀਜਾ ਐਲਾਨੇ ਜਾਣ ਦੀ ਤਾਰੀਖ",
+        "ਵੋਟਾਂ ਪੈਣ ਦੀ ਤਾਰੀਖ"
+      ],
+      "explanation": "ਰਾਸ਼ਟਰਪਤੀ ਦਾ 5 ਸਾਲ ਦਾ ਕਾਰਜਕਾਲ ਅਹੁਦਾ ਸੰਭਾਲਣ ਦੀ ਤਾਰੀਖ ਤੋਂ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ, ਚੋਣ ਜਾਂ ਨਤੀਜੇ ਦੀ ਤਾਰੀਖ ਤੋਂ ਨਹੀਂ।"
+    }
+  },
+  "POL-CP007-V7-022": {
+    "en": {
+      "stem": "A former President who still meets the qualifications:",
+      "options": [
+        "Can never contest again",
+        "May be elected President again",
+        "Can contest only after a five-year gap",
+        "Can contest only with Parliament's approval"
+      ]
+    },
+    "hi": {
+      "stem": "योग्यताएँ पूरी करने वाला पूर्व राष्ट्रपति:",
+      "options": [
+        "फिर कभी चुनाव नहीं लड़ सकता",
+        "फिर से राष्ट्रपति चुना जा सकता है",
+        "केवल 5 वर्ष के अंतराल के बाद चुनाव लड़ सकता है",
+        "केवल संसद की स्वीकृति से चुनाव लड़ सकता है"
+      ]
+    },
+    "pa": {
+      "stem": "ਯੋਗਤਾਵਾਂ ਪੂਰੀਆਂ ਕਰਨ ਵਾਲਾ ਸਾਬਕਾ ਰਾਸ਼ਟਰਪਤੀ:",
+      "options": [
+        "ਮੁੜ ਕਦੇ ਚੋਣ ਨਹੀਂ ਲੜ ਸਕਦਾ",
+        "ਮੁੜ ਰਾਸ਼ਟਰਪਤੀ ਚੁਣਿਆ ਜਾ ਸਕਦਾ ਹੈ",
+        "ਸਿਰਫ਼ 5 ਸਾਲ ਦੇ ਵਕਫ਼ੇ ਤੋਂ ਬਾਅਦ ਚੋਣ ਲੜ ਸਕਦਾ ਹੈ",
+        "ਸਿਰਫ਼ ਸੰਸਦ ਦੀ ਪ੍ਰਵਾਨਗੀ ਨਾਲ ਚੋਣ ਲੜ ਸਕਦਾ ਹੈ"
+      ]
+    }
+  },
+  "POL-CP007-V7-023": {
+    "en": {
+      "options": [
+        "Article 56",
+        "Article 58",
+        "Article 57",
+        "Article 59"
+      ]
+    },
+    "hi": {
+      "options": [
+        "अनुच्छेद 56",
+        "अनुच्छेद 58",
+        "अनुच्छेद 57",
+        "अनुच्छेद 59"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਅਨੁਛੇਦ 56",
+        "ਅਨੁਛੇਦ 58",
+        "ਅਨੁਛੇਦ 57",
+        "ਅਨੁਛੇਦ 59"
+      ]
+    }
+  },
+  "POL-CP007-V7-024": {
+    "en": {
+      "stem": "What does the Constitution say about the maximum number of terms a President may serve?",
+      "options": [
+        "One term only",
+        "Two terms only",
+        "Three terms only",
+        "It sets no maximum"
+      ]
+    },
+    "hi": {
+      "options": [
+        "केवल एक कार्यकाल",
+        "केवल दो कार्यकाल",
+        "केवल तीन कार्यकाल",
+        "कोई अधिकतम सीमा तय नहीं है"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਸਿਰਫ਼ ਇੱਕ ਕਾਰਜਕਾਲ",
+        "ਸਿਰਫ਼ ਦੋ ਕਾਰਜਕਾਲ",
+        "ਸਿਰਫ਼ ਤਿੰਨ ਕਾਰਜਕਾਲ",
+        "ਕੋਈ ਵੱਧ ਤੋਂ ਵੱਧ ਹੱਦ ਤੈਅ ਨਹੀਂ ਹੈ"
+      ]
+    }
+  },
+  "POL-CP007-V7-025": {
+    "en": {
+      "options": [
+        "35 years",
+        "25 years",
+        "30 years",
+        "40 years"
+      ]
+    },
+    "hi": {
+      "options": [
+        "35 वर्ष",
+        "25 वर्ष",
+        "30 वर्ष",
+        "40 वर्ष"
+      ]
+    },
+    "pa": {
+      "options": [
+        "35 ਸਾਲ",
+        "25 ਸਾਲ",
+        "30 ਸਾਲ",
+        "40 ਸਾਲ"
+      ]
+    }
+  },
+  "POL-CP007-V7-026": {
+    "en": {
+      "options": [
+        "Rajya Sabha",
+        "Lok Sabha",
+        "State Legislative Assembly",
+        "State Legislative Council"
+      ]
+    },
+    "hi": {
+      "options": [
+        "राज्यसभा",
+        "लोकसभा",
+        "राज्य विधानसभा",
+        "राज्य विधान परिषद"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਰਾਜ ਸਭਾ",
+        "ਲੋਕ ਸਭਾ",
+        "ਰਾਜ ਵਿਧਾਨ ਸਭਾ",
+        "ਰਾਜ ਵਿਧਾਨ ਪਰਿਸ਼ਦ"
+      ]
+    }
+  },
+  "POL-CP007-V7-027": {
+    "en": {
+      "options": [
+        "Being at least 40 years old",
+        "Having served five years as a member of Parliament",
+        "Being a citizen of India",
+        "Having served as Vice-President"
+      ]
+    },
+    "hi": {
+      "stem": "निम्न में से कौन-सी राष्ट्रपति चुने जाने की एक योग्यता है?",
+      "options": [
+        "कम-से-कम 40 वर्ष का होना",
+        "5 वर्ष तक सांसद रहा होना",
+        "भारत का नागरिक होना",
+        "पहले उपराष्ट्रपति रहा होना"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਘੱਟੋ-ਘੱਟ 40 ਸਾਲ ਦਾ ਹੋਣਾ",
+        "5 ਸਾਲ ਤੱਕ ਸੰਸਦ ਮੈਂਬਰ ਰਿਹਾ ਹੋਣਾ",
+        "ਭਾਰਤ ਦਾ ਨਾਗਰਿਕ ਹੋਣਾ",
+        "ਪਹਿਲਾਂ ਉਪ-ਰਾਸ਼ਟਰਪਤੀ ਰਿਹਾ ਹੋਣਾ"
+      ]
+    }
+  },
+  "POL-CP007-V7-028": {
+    "en": {
+      "stem": "For the presidential election, a person holding a disqualifying office of profit is:",
+      "options": [
+        "Eligible with Parliament's approval",
+        "Eligible after giving six months' notice",
+        "Eligible if already a member of Parliament",
+        "Not eligible for election as President"
+      ]
+    },
+    "hi": {
+      "options": [
+        "संसद की स्वीकृति से पात्र",
+        "6 महीने का नोटिस देने पर पात्र",
+        "पहले से सांसद होने पर पात्र",
+        "राष्ट्रपति चुने जाने के लिए पात्र नहीं"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਸੰਸਦ ਦੀ ਪ੍ਰਵਾਨਗੀ ਨਾਲ ਯੋਗ",
+        "6 ਮਹੀਨੇ ਦਾ ਨੋਟਿਸ ਦੇਣ 'ਤੇ ਯੋਗ",
+        "ਪਹਿਲਾਂ ਤੋਂ ਸੰਸਦ ਮੈਂਬਰ ਹੋਣ 'ਤੇ ਯੋਗ",
+        "ਰਾਸ਼ਟਰਪਤੀ ਚੁਣੇ ਜਾਣ ਲਈ ਯੋਗ ਨਹੀਂ"
+      ]
+    }
+  },
+  "POL-CP007-V7-029": {
+    "en": {
+      "options": [
+        "Is vacated on entering office as President",
+        "Is suspended for the length of the term",
+        "Is retained for six months",
+        "Is retained if Parliament approves"
+      ]
+    },
+    "hi": {
+      "options": [
+        "राष्ट्रपति पद ग्रहण करते ही रिक्त हो जाती है",
+        "कार्यकाल की अवधि तक निलंबित रहती है",
+        "6 महीने तक बनी रहती है",
+        "संसद की स्वीकृति से बनी रहती है"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਰਾਸ਼ਟਰਪਤੀ ਦਾ ਅਹੁਦਾ ਸੰਭਾਲਦੇ ਹੀ ਖਾਲੀ ਹੋ ਜਾਂਦੀ ਹੈ",
+        "ਕਾਰਜਕਾਲ ਦੇ ਸਮੇਂ ਤੱਕ ਮੁਅੱਤਲ ਰਹਿੰਦੀ ਹੈ",
+        "6 ਮਹੀਨੇ ਤੱਕ ਬਣੀ ਰਹਿੰਦੀ ਹੈ",
+        "ਸੰਸਦ ਦੀ ਪ੍ਰਵਾਨਗੀ ਨਾਲ ਬਣੀ ਰਹਿੰਦੀ ਹੈ"
+      ]
+    }
+  },
+  "POL-CP007-V7-031": {
+    "en": {
+      "options": [
+        "Yes",
+        "Only with Parliament's approval",
+        "No",
+        "Only during a National Emergency"
+      ]
+    },
+    "hi": {
+      "options": [
+        "हाँ",
+        "केवल संसद की स्वीकृति से",
+        "नहीं",
+        "केवल राष्ट्रीय आपातकाल में"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਹਾਂ",
+        "ਸਿਰਫ਼ ਸੰਸਦ ਦੀ ਪ੍ਰਵਾਨਗੀ ਨਾਲ",
+        "ਨਹੀਂ",
+        "ਸਿਰਫ਼ ਰਾਸ਼ਟਰੀ ਐਮਰਜੈਂਸੀ ਦੌਰਾਨ"
+      ]
+    }
+  },
+  "POL-CP007-V7-034": {
+    "en": {
+      "options": [
+        "Uphold the privileges of Parliament and its members",
+        "Preserve, protect and defend the Constitution and the law",
+        "Keep the proceedings of the Cabinet secret",
+        "Carry out the resolutions of both Houses"
+      ]
+    },
+    "hi": {
+      "options": [
+        "संसद और उसके सदस्यों के विशेषाधिकार बनाए रखना",
+        "संविधान और कानून का परिरक्षण, संरक्षण और प्रतिरक्षण करना",
+        "मंत्रिमंडल की कार्यवाही गोपनीय रखना",
+        "दोनों सदनों के प्रस्तावों को लागू करना"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਸੰਸਦ ਅਤੇ ਉਸ ਦੇ ਮੈਂਬਰਾਂ ਦੇ ਵਿਸ਼ੇਸ਼ ਅਧਿਕਾਰ ਕਾਇਮ ਰੱਖਣੇ",
+        "ਸੰਵਿਧਾਨ ਅਤੇ ਕਾਨੂੰਨ ਦੀ ਰੱਖਿਆ, ਸੰਭਾਲ ਅਤੇ ਹਿਫ਼ਾਜ਼ਤ ਕਰਨੀ",
+        "ਕੈਬਨਿਟ ਦੀ ਕਾਰਵਾਈ ਗੁਪਤ ਰੱਖਣੀ",
+        "ਦੋਵੇਂ ਸਦਨਾਂ ਦੇ ਪ੍ਰਸਤਾਵ ਲਾਗੂ ਕਰਨੇ"
+      ]
+    }
+  },
+  "POL-CP007-V7-035": {
+    "en": {
+      "options": [
+        "Proved misbehaviour",
+        "Incapacity",
+        "Violation of the Constitution",
+        "Loss of Lok Sabha's confidence"
+      ]
+    },
+    "hi": {
+      "options": [
+        "सिद्ध कदाचार",
+        "असमर्थता",
+        "संविधान का उल्लंघन",
+        "लोकसभा का विश्वास खोना"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਸਾਬਤ ਹੋਇਆ ਦੁਰਵਿਹਾਰ",
+        "ਅਸਮਰਥਤਾ",
+        "ਸੰਵਿਧਾਨ ਦੀ ਉਲੰਘਣਾ",
+        "ਲੋਕ ਸਭਾ ਦਾ ਭਰੋਸਾ ਗੁਆਉਣਾ"
+      ]
+    }
+  },
+  "POL-CP007-V7-036": {
+    "en": {
+      "options": [
+        "Lok Sabha only",
+        "Rajya Sabha only",
+        "A joint sitting of Parliament",
+        "Either House of Parliament"
+      ]
+    },
+    "hi": {
+      "options": [
+        "केवल लोकसभा",
+        "केवल राज्यसभा",
+        "संसद की संयुक्त बैठक",
+        "संसद का कोई भी सदन"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਸਿਰਫ਼ ਲੋਕ ਸਭਾ",
+        "ਸਿਰਫ਼ ਰਾਜ ਸਭਾ",
+        "ਸੰਸਦ ਦੀ ਸਾਂਝੀ ਬੈਠਕ",
+        "ਸੰਸਦ ਦਾ ਕੋਈ ਵੀ ਸਦਨ"
+      ]
+    }
+  },
+  "POL-CP007-V7-037": {
+    "en": {
+      "options": [
+        "Article 61",
+        "Article 56",
+        "Article 62",
+        "Article 72"
+      ]
+    },
+    "hi": {
+      "options": [
+        "अनुच्छेद 61",
+        "अनुच्छेद 56",
+        "अनुच्छेद 62",
+        "अनुच्छेद 72"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਅਨੁਛੇਦ 61",
+        "ਅਨੁਛੇਦ 56",
+        "ਅਨੁਛੇਦ 62",
+        "ਅਨੁਛੇਦ 72"
+      ]
+    }
+  },
+  "POL-CP007-V7-039": {
+    "en": {
+      "options": [
+        "At least 7 days",
+        "At least 21 days",
+        "At least 14 days",
+        "At least 30 days"
+      ]
+    },
+    "hi": {
+      "options": [
+        "कम-से-कम 7 दिन",
+        "कम-से-कम 21 दिन",
+        "कम-से-कम 14 दिन",
+        "कम-से-कम 30 दिन"
+      ],
+      "explanation": "अनुच्छेद 61 के अनुसार महाभियोग का प्रस्ताव लाने से पहले कम-से-कम 14 दिन का लिखित नोटिस देना होता है।"
+    },
+    "pa": {
+      "options": [
+        "ਘੱਟੋ-ਘੱਟ 7 ਦਿਨ",
+        "ਘੱਟੋ-ਘੱਟ 21 ਦਿਨ",
+        "ਘੱਟੋ-ਘੱਟ 14 ਦਿਨ",
+        "ਘੱਟੋ-ਘੱਟ 30 ਦਿਨ"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 61 ਅਨੁਸਾਰ ਮਹਾਭਿਯੋਗ ਦਾ ਪ੍ਰਸਤਾਵ ਲਿਆਉਣ ਤੋਂ ਪਹਿਲਾਂ ਘੱਟੋ-ਘੱਟ 14 ਦਿਨ ਦਾ ਲਿਖਤੀ ਨੋਟਿਸ ਦੇਣਾ ਪੈਂਦਾ ਹੈ।"
+    }
+  },
+  "POL-CP007-V7-040": {
+    "en": {
+      "stem": "The impeachment notice must be signed by at least what share of the House that starts the charge?",
+      "options": [
+        "One-tenth of the total membership of that House",
+        "One-third of the total membership of that House",
+        "One-half of the total membership of that House",
+        "One-fourth of the total membership of that House"
+      ]
+    },
+    "hi": {
+      "options": [
+        "उस सदन की कुल सदस्य संख्या का दसवाँ भाग",
+        "उस सदन की कुल सदस्य संख्या का एक-तिहाई",
+        "उस सदन की कुल सदस्य संख्या का आधा",
+        "उस सदन की कुल सदस्य संख्या का एक-चौथाई"
+      ],
+      "explanation": "अनुच्छेद 61 के अनुसार नोटिस पर आरोप लगाने वाले सदन की कुल सदस्य संख्या के कम-से-कम एक-चौथाई सदस्यों के हस्ताक्षर होने चाहिए।"
+    },
+    "pa": {
+      "options": [
+        "ਉਸ ਸਦਨ ਦੀ ਕੁੱਲ ਮੈਂਬਰ ਗਿਣਤੀ ਦਾ ਦਸਵਾਂ ਹਿੱਸਾ",
+        "ਉਸ ਸਦਨ ਦੀ ਕੁੱਲ ਮੈਂਬਰ ਗਿਣਤੀ ਦਾ ਇੱਕ-ਤਿਹਾਈ",
+        "ਉਸ ਸਦਨ ਦੀ ਕੁੱਲ ਮੈਂਬਰ ਗਿਣਤੀ ਦਾ ਅੱਧਾ",
+        "ਉਸ ਸਦਨ ਦੀ ਕੁੱਲ ਮੈਂਬਰ ਗਿਣਤੀ ਦਾ ਇੱਕ-ਚੌਥਾਈ"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 61 ਅਨੁਸਾਰ ਨੋਟਿਸ 'ਤੇ ਦੋਸ਼ ਲਗਾਉਣ ਵਾਲੇ ਸਦਨ ਦੀ ਕੁੱਲ ਮੈਂਬਰ ਗਿਣਤੀ ਦੇ ਘੱਟੋ-ਘੱਟ ਇੱਕ-ਚੌਥਾਈ ਮੈਂਬਰਾਂ ਦੇ ਦਸਤਖ਼ਤ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ।"
+    }
+  },
+  "POL-CP007-V7-041": {
+    "en": {
+      "stem": "The House that starts impeachment must pass the resolution by at least:",
+      "options": [
+        "Two-thirds of the total membership of the House",
+        "Two-thirds of the members present and voting",
+        "A simple majority of the members present and voting",
+        "A majority of the total membership of the House"
+      ]
+    },
+    "hi": {
+      "stem": "महाभियोग शुरू करने वाले सदन में प्रस्ताव कम-से-कम किस बहुमत से पारित होना चाहिए?",
+      "options": [
+        "सदन की कुल सदस्य संख्या का दो-तिहाई",
+        "उपस्थित और मतदान करने वाले सदस्यों का दो-तिहाई",
+        "उपस्थित और मतदान करने वाले सदस्यों का साधारण बहुमत",
+        "सदन की कुल सदस्य संख्या का बहुमत"
+      ],
+      "explanation": "अनुच्छेद 61 में बहुमत सदन की कुल सदस्य संख्या से गिना जाता है, केवल उपस्थित सदस्यों से नहीं। इसलिए कुल सदस्यों का कम-से-कम दो-तिहाई समर्थन चाहिए।"
+    },
+    "pa": {
+      "stem": "ਮਹਾਭਿਯੋਗ ਸ਼ੁਰੂ ਕਰਨ ਵਾਲੇ ਸਦਨ ਵਿੱਚ ਪ੍ਰਸਤਾਵ ਘੱਟੋ-ਘੱਟ ਕਿਹੜੇ ਬਹੁਮਤ ਨਾਲ ਪਾਸ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ?",
+      "options": [
+        "ਸਦਨ ਦੀ ਕੁੱਲ ਮੈਂਬਰ ਗਿਣਤੀ ਦਾ ਦੋ-ਤਿਹਾਈ",
+        "ਹਾਜ਼ਰ ਅਤੇ ਵੋਟ ਪਾਉਣ ਵਾਲੇ ਮੈਂਬਰਾਂ ਦਾ ਦੋ-ਤਿਹਾਈ",
+        "ਹਾਜ਼ਰ ਅਤੇ ਵੋਟ ਪਾਉਣ ਵਾਲੇ ਮੈਂਬਰਾਂ ਦਾ ਸਧਾਰਨ ਬਹੁਮਤ",
+        "ਸਦਨ ਦੀ ਕੁੱਲ ਮੈਂਬਰ ਗਿਣਤੀ ਦਾ ਬਹੁਮਤ"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 61 ਵਿੱਚ ਬਹੁਮਤ ਸਦਨ ਦੀ ਕੁੱਲ ਮੈਂਬਰ ਗਿਣਤੀ ਤੋਂ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ, ਸਿਰਫ਼ ਹਾਜ਼ਰ ਮੈਂਬਰਾਂ ਤੋਂ ਨਹੀਂ। ਇਸ ਲਈ ਕੁੱਲ ਮੈਂਬਰਾਂ ਦੇ ਘੱਟੋ-ਘੱਟ ਦੋ-ਤਿਹਾਈ ਦਾ ਸਮਰਥਨ ਚਾਹੀਦਾ ਹੈ।"
+    }
+  },
+  "POL-CP007-V7-042": {
+    "en": {
+      "stem": "After investigation, the other House must sustain the charge by at least:",
+      "options": [
+        "A simple majority of the members present and voting",
+        "Two-thirds of the total membership of the House",
+        "Two-thirds of the members present and voting",
+        "A majority of the total membership of the House"
+      ]
+    },
+    "hi": {
+      "stem": "जाँच के बाद दूसरे सदन में आरोप को सिद्ध मानने के लिए कम-से-कम कितना बहुमत चाहिए?",
+      "options": [
+        "उपस्थित और मतदान करने वाले सदस्यों का साधारण बहुमत",
+        "सदन की कुल सदस्य संख्या का दो-तिहाई",
+        "उपस्थित और मतदान करने वाले सदस्यों का दो-तिहाई",
+        "सदन की कुल सदस्य संख्या का बहुमत"
+      ],
+      "explanation": "जाँच करने वाले दूसरे सदन को भी अपनी कुल सदस्य संख्या के कम-से-कम दो-तिहाई बहुमत से आरोप सिद्ध मानना होता है। तभी राष्ट्रपति पद से हटता है।"
+    },
+    "pa": {
+      "stem": "ਜਾਂਚ ਤੋਂ ਬਾਅਦ ਦੂਜੇ ਸਦਨ ਵਿੱਚ ਦੋਸ਼ ਕਾਇਮ ਰੱਖਣ ਲਈ ਘੱਟੋ-ਘੱਟ ਕਿਹੜਾ ਬਹੁਮਤ ਲੋੜੀਂਦਾ ਹੈ?",
+      "options": [
+        "ਹਾਜ਼ਰ ਅਤੇ ਵੋਟ ਪਾਉਣ ਵਾਲੇ ਮੈਂਬਰਾਂ ਦਾ ਸਧਾਰਨ ਬਹੁਮਤ",
+        "ਸਦਨ ਦੀ ਕੁੱਲ ਮੈਂਬਰ ਗਿਣਤੀ ਦਾ ਦੋ-ਤਿਹਾਈ",
+        "ਹਾਜ਼ਰ ਅਤੇ ਵੋਟ ਪਾਉਣ ਵਾਲੇ ਮੈਂਬਰਾਂ ਦਾ ਦੋ-ਤਿਹਾਈ",
+        "ਸਦਨ ਦੀ ਕੁੱਲ ਮੈਂਬਰ ਗਿਣਤੀ ਦਾ ਬਹੁਮਤ"
+      ],
+      "explanation": "ਜਾਂਚ ਕਰਨ ਵਾਲੇ ਦੂਜੇ ਸਦਨ ਨੂੰ ਵੀ ਆਪਣੀ ਕੁੱਲ ਮੈਂਬਰ ਗਿਣਤੀ ਦੇ ਘੱਟੋ-ਘੱਟ ਦੋ-ਤਿਹਾਈ ਬਹੁਮਤ ਨਾਲ ਦੋਸ਼ ਕਾਇਮ ਰੱਖਣਾ ਪੈਂਦਾ ਹੈ। ਤਾਂ ਹੀ ਰਾਸ਼ਟਰਪਤੀ ਅਹੁਦੇ ਤੋਂ ਹਟਦਾ ਹੈ।"
+    }
+  },
+  "POL-CP007-V7-043": {
+    "en": {
+      "options": [
+        "Two months",
+        "Three months",
+        "Six months",
+        "One year"
+      ]
+    },
+    "hi": {
+      "options": [
+        "2 महीने",
+        "3 महीने",
+        "6 महीने",
+        "1 वर्ष"
+      ]
+    },
+    "pa": {
+      "options": [
+        "2 ਮਹੀਨੇ",
+        "3 ਮਹੀਨੇ",
+        "6 ਮਹੀਨੇ",
+        "1 ਸਾਲ"
+      ]
+    }
+  },
+  "POL-CP007-V7-044": {
+    "en": {
+      "options": [
+        "Only the unexpired part of the earlier term",
+        "A term of six months",
+        "A term of one year",
+        "A full five-year term from entering office"
+      ]
+    },
+    "hi": {
+      "options": [
+        "पिछले कार्यकाल की केवल शेष अवधि",
+        "6 महीने का कार्यकाल",
+        "1 वर्ष का कार्यकाल",
+        "पद ग्रहण करने से पूरा 5 वर्ष का कार्यकाल"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਪਿਛਲੇ ਕਾਰਜਕਾਲ ਦੀ ਸਿਰਫ਼ ਬਾਕੀ ਮਿਆਦ",
+        "6 ਮਹੀਨੇ ਦਾ ਕਾਰਜਕਾਲ",
+        "1 ਸਾਲ ਦਾ ਕਾਰਜਕਾਲ",
+        "ਅਹੁਦਾ ਸੰਭਾਲਣ ਤੋਂ ਪੂਰਾ 5 ਸਾਲ ਦਾ ਕਾਰਜਕਾਲ"
+      ]
+    }
+  },
+  "POL-CP007-V7-045": {
+    "en": {
+      "options": [
+        "Before the term expires",
+        "Within one month after the term expires",
+        "Within six months after the term expires",
+        "Along with the next general election"
+      ]
+    },
+    "hi": {
+      "options": [
+        "कार्यकाल समाप्त होने से पहले",
+        "कार्यकाल समाप्त होने के 1 महीने के भीतर",
+        "कार्यकाल समाप्त होने के 6 महीने के भीतर",
+        "अगले आम चुनाव के साथ"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਕਾਰਜਕਾਲ ਖਤਮ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ",
+        "ਕਾਰਜਕਾਲ ਖਤਮ ਹੋਣ ਤੋਂ 1 ਮਹੀਨੇ ਦੇ ਅੰਦਰ",
+        "ਕਾਰਜਕਾਲ ਖਤਮ ਹੋਣ ਤੋਂ 6 ਮਹੀਨੇ ਦੇ ਅੰਦਰ",
+        "ਅਗਲੀਆਂ ਆਮ ਚੋਣਾਂ ਦੇ ਨਾਲ"
+      ]
+    }
+  },
+  "POL-CP007-V7-046": {
+    "en": {
+      "options": [
+        "Article 56",
+        "Article 62",
+        "Article 57",
+        "Article 61"
+      ]
+    },
+    "hi": {
+      "options": [
+        "अनुच्छेद 56",
+        "अनुच्छेद 62",
+        "अनुच्छेद 57",
+        "अनुच्छेद 61"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਅਨੁਛੇਦ 56",
+        "ਅਨੁਛੇਦ 62",
+        "ਅਨੁਛੇਦ 57",
+        "ਅਨੁਛੇਦ 61"
+      ]
+    }
+  },
+  "POL-CP007-V7-048": {
+    "en": {
+      "options": [
+        "Only advisory",
+        "Subject to Parliament's approval",
+        "Subject to review by the Election Commission",
+        "Final"
+      ]
+    },
+    "hi": {
+      "options": [
+        "केवल सलाहकारी",
+        "संसद की स्वीकृति के अधीन",
+        "निर्वाचन आयोग की समीक्षा के अधीन",
+        "अंतिम"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਸਿਰਫ਼ ਸਲਾਹਕਾਰੀ",
+        "ਸੰਸਦ ਦੀ ਪ੍ਰਵਾਨਗੀ ਦੇ ਅਧੀਨ",
+        "ਚੋਣ ਕਮਿਸ਼ਨ ਦੀ ਸਮੀਖਿਆ ਦੇ ਅਧੀਨ",
+        "ਅੰਤਿਮ"
+      ]
+    }
+  },
+  "POL-CP007-V7-049": {
+    "en": {
+      "options": [
+        "No",
+        "Yes",
+        "Only if it is a State Assembly seat",
+        "Only if it is a Lok Sabha seat"
+      ]
+    },
+    "hi": {
+      "options": [
+        "नहीं",
+        "हाँ",
+        "केवल यदि वह राज्य विधानसभा की सीट हो",
+        "केवल यदि वह लोकसभा की सीट हो"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਨਹੀਂ",
+        "ਹਾਂ",
+        "ਸਿਰਫ਼ ਜੇ ਉਹ ਰਾਜ ਵਿਧਾਨ ਸਭਾ ਦੀ ਸੀਟ ਹੋਵੇ",
+        "ਸਿਰਫ਼ ਜੇ ਉਹ ਲੋਕ ਸਭਾ ਦੀ ਸੀਟ ਹੋਵੇ"
+      ]
+    }
+  },
+  "POL-CP007-V7-050": {
+    "en": {
+      "options": [
+        "Article 74",
+        "Article 72",
+        "Article 123",
+        "Article 161"
+      ]
+    },
+    "hi": {
+      "options": [
+        "अनुच्छेद 74",
+        "अनुच्छेद 72",
+        "अनुच्छेद 123",
+        "अनुच्छेद 161"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਅਨੁਛੇਦ 74",
+        "ਅਨੁਛੇਦ 72",
+        "ਅਨੁਛੇਦ 123",
+        "ਅਨੁਛੇਦ 161"
+      ]
+    }
+  },
+  "POL-CP007-V7-051": {
+    "en": {
+      "options": [
+        "Disqualification of an MP for defection",
+        "Dismissal of a civil servant after an inquiry",
+        "A sentence awarded by a Court Martial",
+        "A decree in a civil property dispute"
+      ]
+    },
+    "hi": {
+      "options": [
+        "दल-बदल के कारण सांसद की अयोग्यता",
+        "जाँच के बाद लोक सेवक की बर्खास्तगी",
+        "सैन्य न्यायालय द्वारा दी गई सजा",
+        "संपत्ति के दीवानी विवाद में डिक्री"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਦਲ-ਬਦਲ ਕਰਕੇ ਸੰਸਦ ਮੈਂਬਰ ਦੀ ਅਯੋਗਤਾ",
+        "ਜਾਂਚ ਤੋਂ ਬਾਅਦ ਸਰਕਾਰੀ ਕਰਮਚਾਰੀ ਦੀ ਬਰਖ਼ਾਸਤਗੀ",
+        "ਕੋਰਟ ਮਾਰਸ਼ਲ ਵੱਲੋਂ ਦਿੱਤੀ ਸਜ਼ਾ",
+        "ਜਾਇਦਾਦ ਦੇ ਦੀਵਾਨੀ ਝਗੜੇ ਵਿੱਚ ਡਿਕਰੀ"
+      ]
+    }
+  },
+  "POL-CP007-V7-052": {
+    "en": {
+      "stem": "To which death-sentence cases does the President's clemency power extend?",
+      "options": [
+        "Only those decided by a Court Martial",
+        "Only those under Union laws",
+        "Only those from Union territories",
+        "All cases of death sentence"
+      ]
+    },
+    "hi": {
+      "options": [
+        "केवल सैन्य न्यायालय के मामले",
+        "केवल संघ के कानूनों के मामले",
+        "केवल संघ राज्य क्षेत्रों के मामले",
+        "मृत्युदंड के सभी मामले"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਸਿਰਫ਼ ਕੋਰਟ ਮਾਰਸ਼ਲ ਦੇ ਮਾਮਲੇ",
+        "ਸਿਰਫ਼ ਸੰਘ ਦੇ ਕਾਨੂੰਨਾਂ ਦੇ ਮਾਮਲੇ",
+        "ਸਿਰਫ਼ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ਾਂ ਦੇ ਮਾਮਲੇ",
+        "ਮੌਤ ਦੀ ਸਜ਼ਾ ਦੇ ਸਾਰੇ ਮਾਮਲੇ"
+      ]
+    }
+  },
+  "POL-CP007-V7-053": {
+    "en": {
+      "options": [
+        "President",
+        "Chief Justice of India",
+        "Union Law Minister",
+        "Speaker of Lok Sabha"
+      ]
+    },
+    "hi": {
+      "options": [
+        "राष्ट्रपति",
+        "भारत के मुख्य न्यायाधीश",
+        "केंद्रीय विधि मंत्री",
+        "लोकसभा अध्यक्ष"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਰਾਸ਼ਟਰਪਤੀ",
+        "ਭਾਰਤ ਦੇ ਮੁੱਖ ਨਿਆਂਧੀਸ਼",
+        "ਕੇਂਦਰੀ ਕਾਨੂੰਨ ਮੰਤਰੀ",
+        "ਲੋਕ ਸਭਾ ਦੇ ਸਪੀਕਰ"
+      ]
+    }
+  },
+  "POL-CP007-V7-055": {
+    "en": {
+      "stem": "Which form of clemency replaces the original punishment with a lighter type of punishment?",
+      "options": [
+        "Remission",
+        "Reprieve",
+        "Commutation",
+        "Respite"
+      ]
+    },
+    "hi": {
+      "stem": "क्षमादान के किस रूप में मूल दंड को किसी हल्के प्रकार के दंड में बदला जाता है?",
+      "options": [
+        "परिहार (Remission)",
+        "प्रविलंबन (Reprieve)",
+        "लघुकरण (Commutation)",
+        "विराम (Respite)"
+      ],
+      "explanation": "लघुकरण में दंड का प्रकार बदलकर हल्का कर दिया जाता है, जैसे मृत्युदंड को आजीवन कारावास में बदलना। परिहार में दंड का प्रकार वही रहता है, केवल अवधि घटती है।"
+    },
+    "pa": {
+      "stem": "ਮਾਫ਼ੀ ਦੇ ਕਿਹੜੇ ਰੂਪ ਵਿੱਚ ਅਸਲ ਸਜ਼ਾ ਨੂੰ ਹਲਕੀ ਕਿਸਮ ਦੀ ਸਜ਼ਾ ਵਿੱਚ ਬਦਲਿਆ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਰਿਮਿਸ਼ਨ (Remission)",
+        "ਰਿਪ੍ਰੀਵ (Reprieve)",
+        "ਕਮਿਊਟੇਸ਼ਨ (Commutation)",
+        "ਰਿਸਪਾਈਟ (Respite)"
+      ],
+      "explanation": "ਕਮਿਊਟੇਸ਼ਨ ਵਿੱਚ ਸਜ਼ਾ ਦੀ ਕਿਸਮ ਬਦਲ ਕੇ ਹਲਕੀ ਕਰ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ, ਜਿਵੇਂ ਮੌਤ ਦੀ ਸਜ਼ਾ ਨੂੰ ਉਮਰ ਕੈਦ ਵਿੱਚ ਬਦਲਣਾ। ਰਿਮਿਸ਼ਨ ਵਿੱਚ ਸਜ਼ਾ ਦੀ ਕਿਸਮ ਉਹੀ ਰਹਿੰਦੀ ਹੈ, ਸਿਰਫ਼ ਮਿਆਦ ਘਟਦੀ ਹੈ।"
+    }
+  },
+  "POL-CP007-V7-057": {
+    "en": {
+      "stem": "Which form of clemency awards a lesser sentence because of a special circumstance?",
+      "options": [
+        "Respite",
+        "Reprieve",
+        "Remission",
+        "Commutation"
+      ],
+      "explanation": "Respite means awarding a lesser sentence because of a special circumstance, such as pregnancy or physical disability. Reprieve only delays the carrying out of a sentence."
+    },
+    "hi": {
+      "stem": "क्षमादान के किस रूप में विशेष परिस्थिति के कारण कम सजा दी जाती है?",
+      "options": [
+        "विराम (Respite)",
+        "प्रविलंबन (Reprieve)",
+        "परिहार (Remission)",
+        "लघुकरण (Commutation)"
+      ],
+      "explanation": "विराम में गर्भावस्था या शारीरिक अक्षमता जैसी विशेष परिस्थिति के कारण कम सजा दी जाती है। प्रविलंबन में सजा का क्रियान्वयन केवल कुछ समय के लिए रोका जाता है।"
+    },
+    "pa": {
+      "stem": "ਮਾਫ਼ੀ ਦੇ ਕਿਹੜੇ ਰੂਪ ਵਿੱਚ ਖ਼ਾਸ ਹਾਲਾਤ ਕਰਕੇ ਘੱਟ ਸਜ਼ਾ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ?",
+      "options": [
+        "ਰਿਸਪਾਈਟ (Respite)",
+        "ਰਿਪ੍ਰੀਵ (Reprieve)",
+        "ਰਿਮਿਸ਼ਨ (Remission)",
+        "ਕਮਿਊਟੇਸ਼ਨ (Commutation)"
+      ],
+      "explanation": "ਰਿਸਪਾਈਟ ਵਿੱਚ ਗਰਭ ਅਵਸਥਾ ਜਾਂ ਸਰੀਰਕ ਅਸਮਰਥਤਾ ਵਰਗੇ ਖ਼ਾਸ ਹਾਲਾਤ ਕਰਕੇ ਘੱਟ ਸਜ਼ਾ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ। ਰਿਪ੍ਰੀਵ ਵਿੱਚ ਸਜ਼ਾ ਲਾਗੂ ਕਰਨ ਨੂੰ ਸਿਰਫ਼ ਕੁਝ ਸਮੇਂ ਲਈ ਰੋਕਿਆ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  "POL-CP007-V7-058": {
+    "en": {
+      "options": [
+        "Reject it permanently",
+        "Ask the Council of Ministers to reconsider it once",
+        "Return it any number of times",
+        "Put it to a vote in Rajya Sabha"
+      ]
+    },
+    "hi": {
+      "options": [
+        "उसे स्थायी रूप से अस्वीकार कर सकता है",
+        "मंत्रिपरिषद से एक बार पुनर्विचार करने को कह सकता है",
+        "उसे कितनी भी बार लौटा सकता है",
+        "उस पर राज्यसभा में मतदान करा सकता है"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਉਸ ਨੂੰ ਪੱਕੇ ਤੌਰ 'ਤੇ ਰੱਦ ਕਰ ਸਕਦਾ ਹੈ",
+        "ਮੰਤਰੀ ਮੰਡਲ ਨੂੰ ਇੱਕ ਵਾਰ ਮੁੜ ਵਿਚਾਰ ਕਰਨ ਲਈ ਕਹਿ ਸਕਦਾ ਹੈ",
+        "ਉਸ ਨੂੰ ਜਿੰਨੀ ਵਾਰ ਚਾਹੇ ਵਾਪਸ ਭੇਜ ਸਕਦਾ ਹੈ",
+        "ਉਸ 'ਤੇ ਰਾਜ ਸਭਾ ਵਿੱਚ ਵੋਟਿੰਗ ਕਰਵਾ ਸਕਦਾ ਹੈ"
+      ]
+    }
+  },
+  "POL-CP007-V7-059": {
+    "en": {
+      "options": [
+        "May return it a second time",
+        "May reject it without giving reasons",
+        "Must act according to that advice",
+        "Must refer it to the Supreme Court"
+      ]
+    },
+    "hi": {
+      "options": [
+        "उसे दूसरी बार लौटा सकता है",
+        "बिना कारण बताए अस्वीकार कर सकता है",
+        "उसी सलाह के अनुसार कार्य करना होता है",
+        "उसे सर्वोच्च न्यायालय को भेजना होता है"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਉਸ ਨੂੰ ਦੂਜੀ ਵਾਰ ਵਾਪਸ ਭੇਜ ਸਕਦਾ ਹੈ",
+        "ਬਿਨਾਂ ਕਾਰਨ ਦੱਸੇ ਰੱਦ ਕਰ ਸਕਦਾ ਹੈ",
+        "ਉਸੇ ਸਲਾਹ ਅਨੁਸਾਰ ਕੰਮ ਕਰਨਾ ਪੈਂਦਾ ਹੈ",
+        "ਉਸ ਨੂੰ ਸੁਪਰੀਮ ਕੋਰਟ ਕੋਲ ਭੇਜਣਾ ਪੈਂਦਾ ਹੈ"
+      ]
+    }
+  },
+  "POL-CP007-V7-060": {
+    "en": {
+      "options": [
+        "Article 53",
+        "Article 75",
+        "Article 78",
+        "Article 74"
+      ]
+    },
+    "hi": {
+      "options": [
+        "अनुच्छेद 53",
+        "अनुच्छेद 75",
+        "अनुच्छेद 78",
+        "अनुच्छेद 74"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਅਨੁਛੇਦ 53",
+        "ਅਨੁਛੇਦ 75",
+        "ਅਨੁਛੇਦ 78",
+        "ਅਨੁਛੇਦ 74"
+      ]
+    }
+  },
+  "POL-CP007-V7-061": {
+    "en": {
+      "options": [
+        "Article 85",
+        "Article 83",
+        "Article 87",
+        "Article 108"
+      ]
+    },
+    "hi": {
+      "options": [
+        "अनुच्छेद 85",
+        "अनुच्छेद 83",
+        "अनुच्छेद 87",
+        "अनुच्छेद 108"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਅਨੁਛੇਦ 85",
+        "ਅਨੁਛੇਦ 83",
+        "ਅਨੁਛੇਦ 87",
+        "ਅਨੁਛੇਦ 108"
+      ]
+    }
+  },
+  "POL-CP007-V7-062": {
+    "en": {
+      "options": [
+        "Prime Minister",
+        "President",
+        "Speaker of Lok Sabha",
+        "Vice-President"
+      ]
+    },
+    "hi": {
+      "options": [
+        "प्रधानमंत्री",
+        "राष्ट्रपति",
+        "लोकसभा अध्यक्ष",
+        "उपराष्ट्रपति"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਪ੍ਰਧਾਨ ਮੰਤਰੀ",
+        "ਰਾਸ਼ਟਰਪਤੀ",
+        "ਲੋਕ ਸਭਾ ਦੇ ਸਪੀਕਰ",
+        "ਉਪ-ਰਾਸ਼ਟਰਪਤੀ"
+      ]
+    }
+  },
+  "POL-CP007-V7-063": {
+    "en": {
+      "options": [
+        "Rajya Sabha",
+        "Both Houses",
+        "Lok Sabha",
+        "State Legislative Councils"
+      ]
+    },
+    "hi": {
+      "options": [
+        "राज्यसभा",
+        "दोनों सदन",
+        "लोकसभा",
+        "राज्य विधान परिषदें"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਰਾਜ ਸਭਾ",
+        "ਦੋਵੇਂ ਸਦਨ",
+        "ਲੋਕ ਸਭਾ",
+        "ਰਾਜ ਵਿਧਾਨ ਪਰਿਸ਼ਦਾਂ"
+      ]
+    }
+  },
+  "POL-CP007-V7-064": {
+    "en": {
+      "options": [
+        "Ratification by the States",
+        "An opinion of the Attorney-General",
+        "Certification by the Speaker",
+        "Reconsideration by Parliament"
+      ]
+    },
+    "hi": {
+      "options": [
+        "राज्यों द्वारा अनुसमर्थन",
+        "महान्यायवादी की राय",
+        "लोकसभा अध्यक्ष का प्रमाणपत्र",
+        "संसद द्वारा पुनर्विचार"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਰਾਜਾਂ ਵੱਲੋਂ ਪੁਸ਼ਟੀ",
+        "ਅਟਾਰਨੀ ਜਨਰਲ ਦੀ ਰਾਏ",
+        "ਲੋਕ ਸਭਾ ਸਪੀਕਰ ਦਾ ਪ੍ਰਮਾਣ-ਪੱਤਰ",
+        "ਸੰਸਦ ਵੱਲੋਂ ਮੁੜ ਵਿਚਾਰ"
+      ]
+    }
+  },
+  "POL-CP007-V7-065": {
+    "en": {
+      "options": [
+        "Cannot withhold assent",
+        "May return it a second time",
+        "May withhold assent permanently",
+        "Must call a joint sitting on it"
+      ]
+    },
+    "hi": {
+      "stem": "यदि संसद लौटाए गए गैर-धन विधेयक को फिर पारित कर दे, तो राष्ट्रपति के बारे में कौन-सा कथन सही है?",
+      "options": [
+        "स्वीकृति नहीं रोक सकता",
+        "उसे दूसरी बार लौटा सकता है",
+        "स्वीकृति स्थायी रूप से रोक सकता है",
+        "उस पर संयुक्त बैठक बुलानी होती है"
+      ]
+    },
+    "pa": {
+      "stem": "ਜੇ ਸੰਸਦ ਵਾਪਸ ਭੇਜੇ ਗਏ ਗੈਰ-ਮਨੀ ਬਿੱਲ ਨੂੰ ਦੁਬਾਰਾ ਪਾਸ ਕਰ ਦੇਵੇ, ਤਾਂ ਰਾਸ਼ਟਰਪਤੀ ਬਾਰੇ ਕੀ ਸਹੀ ਹੈ?",
+      "options": [
+        "ਮਨਜ਼ੂਰੀ ਨਹੀਂ ਰੋਕ ਸਕਦਾ",
+        "ਉਸ ਨੂੰ ਦੂਜੀ ਵਾਰ ਵਾਪਸ ਭੇਜ ਸਕਦਾ ਹੈ",
+        "ਮਨਜ਼ੂਰੀ ਪੱਕੇ ਤੌਰ 'ਤੇ ਰੋਕ ਸਕਦਾ ਹੈ",
+        "ਉਸ 'ਤੇ ਸਾਂਝੀ ਬੈਠਕ ਬੁਲਾਉਣੀ ਪੈਂਦੀ ਹੈ"
+      ]
+    }
+  },
+  "POL-CP007-V7-066": {
+    "en": {
+      "options": [
+        "Article 108",
+        "Article 111",
+        "Article 110",
+        "Article 123"
+      ]
+    },
+    "hi": {
+      "options": [
+        "अनुच्छेद 108",
+        "अनुच्छेद 111",
+        "अनुच्छेद 110",
+        "अनुच्छेद 123"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਅਨੁਛੇਦ 108",
+        "ਅਨੁਛੇਦ 111",
+        "ਅਨੁਛੇਦ 110",
+        "ਅਨੁਛੇਦ 123"
+      ]
+    }
+  },
+  "POL-CP007-V7-067": {
+    "en": {
+      "stem": "Which of the following can the President NOT return for reconsideration under Article 111?",
+      "options": [
+        "Ordinary Bill",
+        "Private Member's Bill",
+        "Money Bill",
+        "Bill first introduced in Rajya Sabha"
+      ]
+    },
+    "hi": {
+      "options": [
+        "साधारण विधेयक",
+        "गैर-सरकारी सदस्य का विधेयक",
+        "धन विधेयक",
+        "राज्यसभा में पहले पेश हुआ विधेयक"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਸਧਾਰਨ ਬਿੱਲ",
+        "ਪ੍ਰਾਈਵੇਟ ਮੈਂਬਰ ਬਿੱਲ",
+        "ਮਨੀ ਬਿੱਲ",
+        "ਰਾਜ ਸਭਾ ਵਿੱਚ ਪਹਿਲਾਂ ਪੇਸ਼ ਹੋਇਆ ਬਿੱਲ"
+      ]
+    }
+  },
+  "POL-CP007-V7-068": {
+    "en": {
+      "options": [
+        "Article 111",
+        "Article 213",
+        "Article 352",
+        "Article 123"
+      ]
+    },
+    "hi": {
+      "options": [
+        "अनुच्छेद 111",
+        "अनुच्छेद 213",
+        "अनुच्छेद 352",
+        "अनुच्छेद 123"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਅਨੁਛੇਦ 111",
+        "ਅਨੁਛੇਦ 213",
+        "ਅਨੁਛੇਦ 352",
+        "ਅਨੁਛੇਦ 123"
+      ]
+    }
+  },
+  "POL-CP007-V7-069": {
+    "en": {
+      "options": [
+        "Both Houses are not simultaneously in session and immediate action is considered necessary",
+        "Both Houses are in session but disagree on a Bill",
+        "A National Emergency is in force, and at no other time",
+        "Both Houses are in session and Lok Sabha asks for one"
+      ]
+    },
+    "hi": {
+      "options": [
+        "जब दोनों सदन एक साथ सत्र में न हों और तत्काल कार्रवाई आवश्यक मानी जाए",
+        "जब दोनों सदन सत्र में हों पर किसी विधेयक पर असहमत हों",
+        "केवल तब जब राष्ट्रीय आपातकाल लागू हो",
+        "जब दोनों सदन सत्र में हों और लोकसभा इसकी माँग करे"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਜਦੋਂ ਦੋਵੇਂ ਸਦਨ ਇਕੱਠੇ ਸੈਸ਼ਨ ਵਿੱਚ ਨਾ ਹੋਣ ਅਤੇ ਤੁਰੰਤ ਕਾਰਵਾਈ ਲੋੜੀਂਦੀ ਮੰਨੀ ਜਾਵੇ",
+        "ਜਦੋਂ ਦੋਵੇਂ ਸਦਨ ਸੈਸ਼ਨ ਵਿੱਚ ਹੋਣ ਪਰ ਕਿਸੇ ਬਿੱਲ 'ਤੇ ਅਸਹਿਮਤ ਹੋਣ",
+        "ਸਿਰਫ਼ ਉਦੋਂ ਜਦੋਂ ਰਾਸ਼ਟਰੀ ਐਮਰਜੈਂਸੀ ਲਾਗੂ ਹੋਵੇ",
+        "ਜਦੋਂ ਦੋਵੇਂ ਸਦਨ ਸੈਸ਼ਨ ਵਿੱਚ ਹੋਣ ਅਤੇ ਲੋਕ ਸਭਾ ਇਸ ਦੀ ਮੰਗ ਕਰੇ"
+      ]
+    }
+  },
+  "POL-CP007-V7-070": {
+    "en": {
+      "options": [
+        "Four weeks",
+        "Six weeks",
+        "Three months",
+        "Six months"
+      ]
+    },
+    "hi": {
+      "options": [
+        "4 सप्ताह",
+        "6 सप्ताह",
+        "3 महीने",
+        "6 महीने"
+      ]
+    },
+    "pa": {
+      "options": [
+        "4 ਹਫ਼ਤੇ",
+        "6 ਹਫ਼ਤੇ",
+        "3 ਮਹੀਨੇ",
+        "6 ਮਹੀਨੇ"
+      ]
+    }
+  },
+  "POL-CP007-V7-071": {
+    "en": {
+      "options": [
+        "The same force as a constitutional amendment",
+        "Only advisory effect",
+        "The same force and effect as an Act of Parliament",
+        "Force in the Union territories only"
+      ]
+    },
+    "hi": {
+      "options": [
+        "संविधान संशोधन जैसा बल",
+        "केवल सलाहकारी प्रभाव",
+        "संसद के अधिनियम जैसा ही बल और प्रभाव",
+        "केवल संघ राज्य क्षेत्रों में बल"
+      ],
+      "explanation": "लागू रहने तक राष्ट्रपति के अध्यादेश का बल संसद के अधिनियम के समान होता है, पर वह अस्थायी होता है।"
+    },
+    "pa": {
+      "options": [
+        "ਸੰਵਿਧਾਨ ਸੋਧ ਵਰਗਾ ਬਲ",
+        "ਸਿਰਫ਼ ਸਲਾਹਕਾਰੀ ਪ੍ਰਭਾਵ",
+        "ਸੰਸਦ ਦੇ ਐਕਟ ਵਰਗਾ ਹੀ ਬਲ ਅਤੇ ਪ੍ਰਭਾਵ",
+        "ਸਿਰਫ਼ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ਾਂ ਵਿੱਚ ਬਲ"
+      ],
+      "explanation": "ਲਾਗੂ ਰਹਿਣ ਤੱਕ ਰਾਸ਼ਟਰਪਤੀ ਦੇ ਆਰਡੀਨੈਂਸ ਦਾ ਬਲ ਸੰਸਦ ਦੇ ਐਕਟ ਦੇ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ, ਪਰ ਉਹ ਅਸਥਾਈ ਹੁੰਦਾ ਹੈ।"
+    }
+  },
+  "POL-CP007-V7-072": {
+    "en": {
+      "options": [
+        "Article 52",
+        "Article 74",
+        "Article 77",
+        "Article 53"
+      ]
+    },
+    "hi": {
+      "options": [
+        "अनुच्छेद 52",
+        "अनुच्छेद 74",
+        "अनुच्छेद 77",
+        "अनुच्छेद 53"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਅਨੁਛੇਦ 52",
+        "ਅਨੁਛੇਦ 74",
+        "ਅਨੁਛੇਦ 77",
+        "ਅਨੁਛੇਦ 53"
+      ]
+    }
+  },
+  "POL-CP007-V7-073": {
+    "en": {
+      "options": [
+        "President",
+        "Prime Minister",
+        "Union Defence Minister",
+        "Chief of Defence Staff"
+      ]
+    },
+    "hi": {
+      "options": [
+        "राष्ट्रपति",
+        "प्रधानमंत्री",
+        "केंद्रीय रक्षा मंत्री",
+        "चीफ ऑफ डिफेंस स्टाफ"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਰਾਸ਼ਟਰਪਤੀ",
+        "ਪ੍ਰਧਾਨ ਮੰਤਰੀ",
+        "ਕੇਂਦਰੀ ਰੱਖਿਆ ਮੰਤਰੀ",
+        "ਚੀਫ਼ ਆਫ਼ ਡਿਫ਼ੈਂਸ ਸਟਾਫ਼"
+      ]
+    }
+  },
+  "POL-CP007-V7-074": {
+    "en": {
+      "options": [
+        "Election of the President",
+        "Executive power of the Union",
+        "Impeachment of the President",
+        "Ordinance-making power of the President"
+      ]
+    },
+    "hi": {
+      "options": [
+        "राष्ट्रपति का निर्वाचन",
+        "संघ की कार्यपालिका शक्ति",
+        "राष्ट्रपति पर महाभियोग",
+        "राष्ट्रपति की अध्यादेश शक्ति"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਰਾਸ਼ਟਰਪਤੀ ਦੀ ਚੋਣ",
+        "ਸੰਘ ਦੀ ਕਾਰਜਪਾਲਿਕਾ ਸ਼ਕਤੀ",
+        "ਰਾਸ਼ਟਰਪਤੀ ਦਾ ਮਹਾਭਿਯੋਗ",
+        "ਰਾਸ਼ਟਰਪਤੀ ਦੀ ਆਰਡੀਨੈਂਸ ਸ਼ਕਤੀ"
+      ]
+    }
+  },
+  "POL-CP008-V7-009": {
+    "en": {
+      "stem": "The Vice-President is the ex officio Chairman of:",
+      "options": [
+        "Rajya Sabha",
+        "Lok Sabha",
+        "NITI Aayog",
+        "Inter-State Council"
+      ]
+    },
+    "hi": {
+      "stem": "उपराष्ट्रपति किसका पदेन सभापति होता है?",
+      "options": [
+        "राज्यसभा",
+        "लोकसभा",
+        "नीति आयोग",
+        "अंतर-राज्य परिषद"
+      ]
+    },
+    "pa": {
+      "stem": "ਉਪ-ਰਾਸ਼ਟਰਪਤੀ ਕਿਸ ਦਾ ਪਦੇਨ ਚੇਅਰਮੈਨ ਹੁੰਦਾ ਹੈ?",
+      "options": [
+        "ਰਾਜ ਸਭਾ",
+        "ਲੋਕ ਸਭਾ",
+        "ਨੀਤੀ ਆਯੋਗ",
+        "ਅੰਤਰ-ਰਾਜੀ ਕੌਂਸਲ"
+      ]
+    }
+  },
+  "POL-CP008-V7-010": {
+    "en": {
+      "options": [
+        "Article 63",
+        "Article 64",
+        "Article 65",
+        "Article 66"
+      ]
+    },
+    "hi": {
+      "options": [
+        "अनुच्छेद 63",
+        "अनुच्छेद 64",
+        "अनुच्छेद 65",
+        "अनुच्छेद 66"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਅਨੁਛੇਦ 63",
+        "ਅਨੁਛੇਦ 64",
+        "ਅਨੁਛੇਦ 65",
+        "ਅਨੁਛੇਦ 66"
+      ]
+    }
+  },
+  "POL-CP008-V7-011": {
+    "en": {
+      "options": [
+        "Through a separate election by Rajya Sabha",
+        "Through appointment by the President",
+        "By virtue of holding the office of Vice-President",
+        "Through nomination by the Prime Minister"
+      ]
+    },
+    "hi": {
+      "options": [
+        "राज्यसभा द्वारा अलग चुनाव से",
+        "राष्ट्रपति द्वारा नियुक्ति से",
+        "उपराष्ट्रपति पद धारण करने के कारण",
+        "प्रधानमंत्री द्वारा नामांकन से"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਰਾਜ ਸਭਾ ਵੱਲੋਂ ਵੱਖਰੀ ਚੋਣ ਰਾਹੀਂ",
+        "ਰਾਸ਼ਟਰਪਤੀ ਵੱਲੋਂ ਨਿਯੁਕਤੀ ਰਾਹੀਂ",
+        "ਉਪ-ਰਾਸ਼ਟਰਪਤੀ ਦਾ ਅਹੁਦਾ ਰੱਖਣ ਦੇ ਕਾਰਨ",
+        "ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਵੱਲੋਂ ਨਾਮਜ਼ਦਗੀ ਰਾਹੀਂ"
+      ]
+    }
+  },
+  "POL-CP008-V7-012": {
+    "en": {
+      "options": [
+        "Ex officio Speaker of Lok Sabha",
+        "Presiding officer of joint sittings",
+        "Leader of the House in Rajya Sabha",
+        "Ex officio Chairman of Rajya Sabha"
+      ]
+    },
+    "hi": {
+      "options": [
+        "लोकसभा का पदेन अध्यक्ष",
+        "संयुक्त बैठकों का पीठासीन अधिकारी",
+        "राज्यसभा में सदन का नेता",
+        "राज्यसभा का पदेन सभापति"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਲੋਕ ਸਭਾ ਦਾ ਪਦੇਨ ਸਪੀਕਰ",
+        "ਸਾਂਝੀਆਂ ਬੈਠਕਾਂ ਦਾ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ",
+        "ਰਾਜ ਸਭਾ ਵਿੱਚ ਸਦਨ ਦਾ ਨੇਤਾ",
+        "ਰਾਜ ਸਭਾ ਦਾ ਪਦੇਨ ਚੇਅਰਮੈਨ"
+      ]
+    }
+  },
+  "POL-CP008-V7-014": {
+    "en": {
+      "options": [
+        "Article 63",
+        "Article 65",
+        "Article 64",
+        "Article 66"
+      ]
+    },
+    "hi": {
+      "options": [
+        "अनुच्छेद 63",
+        "अनुच्छेद 65",
+        "अनुच्छेद 64",
+        "अनुच्छेद 66"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਅਨੁਛੇਦ 63",
+        "ਅਨੁਛੇਦ 65",
+        "ਅਨੁਛੇਦ 64",
+        "ਅਨੁਛੇਦ 66"
+      ]
+    }
+  },
+  "POL-CP008-V7-015": {
+    "en": {
+      "options": [
+        "Only the powers of the Rajya Sabha Chairman",
+        "Only the ceremonial powers of the President",
+        "The powers and immunities of the President",
+        "All presidential powers except assent to Bills"
+      ]
+    },
+    "hi": {
+      "options": [
+        "केवल राज्यसभा सभापति की शक्तियाँ",
+        "राष्ट्रपति की केवल औपचारिक शक्तियाँ",
+        "राष्ट्रपति की शक्तियाँ और उन्मुक्तियाँ",
+        "विधेयकों पर स्वीकृति छोड़कर राष्ट्रपति की सभी शक्तियाँ"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਸਿਰਫ਼ ਰਾਜ ਸਭਾ ਚੇਅਰਮੈਨ ਦੀਆਂ ਸ਼ਕਤੀਆਂ",
+        "ਰਾਸ਼ਟਰਪਤੀ ਦੀਆਂ ਸਿਰਫ਼ ਰਸਮੀ ਸ਼ਕਤੀਆਂ",
+        "ਰਾਸ਼ਟਰਪਤੀ ਦੀਆਂ ਸ਼ਕਤੀਆਂ ਅਤੇ ਛੂਟਾਂ",
+        "ਬਿੱਲਾਂ ਦੀ ਮਨਜ਼ੂਰੀ ਛੱਡ ਕੇ ਰਾਸ਼ਟਰਪਤੀ ਦੀਆਂ ਸਾਰੀਆਂ ਸ਼ਕਤੀਆਂ"
+      ]
+    }
+  },
+  "POL-CP008-V7-016": {
+    "en": {
+      "stem": "If the President's office falls vacant, the Vice-President acts as President:",
+      "options": [
+        "For a full five-year term",
+        "For the rest of the former President's term",
+        "For a maximum of one month",
+        "Until the new President enters office"
+      ]
+    },
+    "hi": {
+      "options": [
+        "पूरे 5 वर्ष के कार्यकाल तक",
+        "पूर्व राष्ट्रपति के शेष कार्यकाल तक",
+        "अधिकतम 1 महीने तक",
+        "नए राष्ट्रपति के पद ग्रहण करने तक"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਪੂਰੇ 5 ਸਾਲ ਦੇ ਕਾਰਜਕਾਲ ਤੱਕ",
+        "ਪਿਛਲੇ ਰਾਸ਼ਟਰਪਤੀ ਦੇ ਬਾਕੀ ਕਾਰਜਕਾਲ ਤੱਕ",
+        "ਵੱਧ ਤੋਂ ਵੱਧ 1 ਮਹੀਨੇ ਤੱਕ",
+        "ਨਵੇਂ ਰਾਸ਼ਟਰਪਤੀ ਦੇ ਅਹੁਦਾ ਸੰਭਾਲਣ ਤੱਕ"
+      ]
+    }
+  },
+  "POL-CP008-V7-017": {
+    "en": {
+      "options": [
+        "Vice-President",
+        "Chief Justice of India",
+        "Prime Minister",
+        "Speaker of Lok Sabha"
+      ]
+    },
+    "hi": {
+      "options": [
+        "उपराष्ट्रपति",
+        "भारत के मुख्य न्यायाधीश",
+        "प्रधानमंत्री",
+        "लोकसभा अध्यक्ष"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਉਪ-ਰਾਸ਼ਟਰਪਤੀ",
+        "ਭਾਰਤ ਦੇ ਮੁੱਖ ਨਿਆਂਧੀਸ਼",
+        "ਪ੍ਰਧਾਨ ਮੰਤਰੀ",
+        "ਲੋਕ ਸਭਾ ਦੇ ਸਪੀਕਰ"
+      ]
+    }
+  },
+  "POL-CP008-V7-018": {
+    "en": {
+      "options": [
+        "A new President is elected",
+        "The President resumes duties",
+        "Six months have passed",
+        "Parliament next meets"
+      ]
+    },
+    "hi": {
+      "options": [
+        "नए राष्ट्रपति के चुने जाने तक",
+        "राष्ट्रपति के फिर से कार्य संभालने तक",
+        "6 महीने पूरे होने तक",
+        "संसद की अगली बैठक तक"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਨਵੇਂ ਰਾਸ਼ਟਰਪਤੀ ਦੇ ਚੁਣੇ ਜਾਣ ਤੱਕ",
+        "ਰਾਸ਼ਟਰਪਤੀ ਦੇ ਮੁੜ ਕੰਮ ਸੰਭਾਲਣ ਤੱਕ",
+        "6 ਮਹੀਨੇ ਪੂਰੇ ਹੋਣ ਤੱਕ",
+        "ਸੰਸਦ ਦੀ ਅਗਲੀ ਬੈਠਕ ਤੱਕ"
+      ]
+    }
+  },
+  "POL-CP008-V7-019": {
+    "en": {
+      "options": [
+        "Article 62",
+        "Article 64",
+        "Article 65",
+        "Article 67"
+      ]
+    },
+    "hi": {
+      "options": [
+        "अनुच्छेद 62",
+        "अनुच्छेद 64",
+        "अनुच्छेद 65",
+        "अनुच्छेद 67"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਅਨੁਛੇਦ 62",
+        "ਅਨੁਛੇਦ 64",
+        "ਅਨੁਛੇਦ 65",
+        "ਅਨੁਛੇਦ 67"
+      ]
+    }
+  },
+  "POL-CP008-V7-020": {
+    "en": {
+      "options": [
+        "The Prime Minister's inability due to absence or illness",
+        "The dissolution of Lok Sabha before its full term",
+        "The proclamation of a National Emergency",
+        "President's inability due to absence, illness or another cause"
+      ]
+    },
+    "hi": {
+      "options": [
+        "अनुपस्थिति या बीमारी से प्रधानमंत्री की असमर्थता",
+        "पूर्ण कार्यकाल से पहले लोकसभा का विघटन",
+        "राष्ट्रीय आपातकाल की उद्घोषणा",
+        "अनुपस्थिति, बीमारी या किसी अन्य कारण से राष्ट्रपति की असमर्थता"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਗੈਰਹਾਜ਼ਰੀ ਜਾਂ ਬਿਮਾਰੀ ਕਰਕੇ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਦੀ ਅਸਮਰਥਤਾ",
+        "ਪੂਰੇ ਕਾਰਜਕਾਲ ਤੋਂ ਪਹਿਲਾਂ ਲੋਕ ਸਭਾ ਦਾ ਵਿਘਟਨ",
+        "ਰਾਸ਼ਟਰੀ ਐਮਰਜੈਂਸੀ ਦਾ ਐਲਾਨ",
+        "ਗੈਰਹਾਜ਼ਰੀ, ਬਿਮਾਰੀ ਜਾਂ ਕਿਸੇ ਹੋਰ ਕਾਰਨ ਕਰਕੇ ਰਾਸ਼ਟਰਪਤੀ ਦੀ ਅਸਮਰਥਤਾ"
+      ]
+    }
+  },
+  "POL-CP008-V7-021": {
+    "en": {
+      "stem": "Does the Vice-President perform the duties of Rajya Sabha Chairman while acting as President?",
+      "options": [
+        "No",
+        "Yes",
+        "Only when a Money Bill is discussed",
+        "Only if the Deputy Chairman is absent"
+      ]
+    },
+    "hi": {
+      "options": [
+        "नहीं",
+        "हाँ",
+        "केवल धन विधेयक पर चर्चा के समय",
+        "केवल उपसभापति के अनुपस्थित होने पर"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਨਹੀਂ",
+        "ਹਾਂ",
+        "ਸਿਰਫ਼ ਮਨੀ ਬਿੱਲ 'ਤੇ ਚਰਚਾ ਵੇਲੇ",
+        "ਸਿਰਫ਼ ਡਿਪਟੀ ਚੇਅਰਮੈਨ ਦੇ ਗੈਰਹਾਜ਼ਰ ਹੋਣ 'ਤੇ"
+      ]
+    }
+  },
+  "POL-CP008-V7-022": {
+    "en": {
+      "stem": "Does the Vice-President draw the salary of Rajya Sabha Chairman while acting as President?",
+      "options": [
+        "Yes",
+        "No",
+        "Only half of it",
+        "Only for the first month"
+      ]
+    },
+    "hi": {
+      "options": [
+        "हाँ",
+        "नहीं",
+        "केवल आधा वेतन",
+        "केवल पहले महीने का"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਹਾਂ",
+        "ਨਹੀਂ",
+        "ਸਿਰਫ਼ ਅੱਧੀ ਤਨਖਾਹ",
+        "ਸਿਰਫ਼ ਪਹਿਲੇ ਮਹੀਨੇ ਦੀ"
+      ]
+    }
+  },
+  "POL-CP008-V7-023": {
+    "en": {
+      "options": [
+        "Performed in full",
+        "Performed only for Money Bills",
+        "Not performed",
+        "Performed only when votes are tied"
+      ]
+    },
+    "hi": {
+      "options": [
+        "पूरी तरह निभाई जाती है",
+        "केवल धन विधेयकों के लिए निभाई जाती है",
+        "नहीं निभाई जाती",
+        "केवल मत बराबर होने पर निभाई जाती है"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਪੂਰੀ ਤਰ੍ਹਾਂ ਨਿਭਾਈ ਜਾਂਦੀ ਹੈ",
+        "ਸਿਰਫ਼ ਮਨੀ ਬਿੱਲਾਂ ਲਈ ਨਿਭਾਈ ਜਾਂਦੀ ਹੈ",
+        "ਨਹੀਂ ਨਿਭਾਈ ਜਾਂਦੀ",
+        "ਸਿਰਫ਼ ਵੋਟਾਂ ਬਰਾਬਰ ਹੋਣ 'ਤੇ ਨਿਭਾਈ ਜਾਂਦੀ ਹੈ"
+      ]
+    }
+  },
+  "POL-CP008-V7-024": {
+    "en": {
+      "stem": "Which two roles can the Vice-President NOT perform at the same time?",
+      "options": [
+        "Presiding over Rajya Sabha and giving a casting vote",
+        "Acting as President and giving assent to Bills",
+        "Acting as President and signing Ordinances",
+        "Acting as President and working as Rajya Sabha Chairman"
+      ]
+    },
+    "hi": {
+      "stem": "उपराष्ट्रपति कौन-से दो कार्य एक साथ नहीं कर सकता?",
+      "options": [
+        "राज्यसभा की अध्यक्षता करना और निर्णायक मत देना",
+        "राष्ट्रपति के रूप में कार्य करना और विधेयकों पर स्वीकृति देना",
+        "राष्ट्रपति के रूप में कार्य करना और अध्यादेशों पर हस्ताक्षर करना",
+        "राष्ट्रपति के रूप में कार्य करना और राज्यसभा के सभापति का काम करना"
+      ]
+    },
+    "pa": {
+      "stem": "ਉਪ-ਰਾਸ਼ਟਰਪਤੀ ਕਿਹੜੇ ਦੋ ਕੰਮ ਇੱਕੋ ਸਮੇਂ ਨਹੀਂ ਕਰ ਸਕਦਾ?",
+      "options": [
+        "ਰਾਜ ਸਭਾ ਦੀ ਪ੍ਰਧਾਨਗੀ ਕਰਨਾ ਅਤੇ ਨਿਰਣਾਇਕ ਵੋਟ ਦੇਣਾ",
+        "ਰਾਸ਼ਟਰਪਤੀ ਵਜੋਂ ਕੰਮ ਕਰਨਾ ਅਤੇ ਬਿੱਲਾਂ ਨੂੰ ਮਨਜ਼ੂਰੀ ਦੇਣਾ",
+        "ਰਾਸ਼ਟਰਪਤੀ ਵਜੋਂ ਕੰਮ ਕਰਨਾ ਅਤੇ ਆਰਡੀਨੈਂਸਾਂ 'ਤੇ ਦਸਤਖ਼ਤ ਕਰਨਾ",
+        "ਰਾਸ਼ਟਰਪਤੀ ਵਜੋਂ ਕੰਮ ਕਰਨਾ ਅਤੇ ਰਾਜ ਸਭਾ ਦੇ ਚੇਅਰਮੈਨ ਦਾ ਕੰਮ ਕਰਨਾ"
+      ]
+    }
+  },
+  "POL-CP008-V7-025": {
+    "en": {
+      "options": [
+        "All members of both Houses of Parliament",
+        "Elected MPs and elected MLAs",
+        "Only elected members of both Houses of Parliament",
+        "Only members of Rajya Sabha"
+      ]
+    },
+    "hi": {
+      "options": [
+        "संसद के दोनों सदनों के सभी सदस्य",
+        "निर्वाचित सांसद और निर्वाचित विधायक",
+        "संसद के दोनों सदनों के केवल निर्वाचित सदस्य",
+        "केवल राज्यसभा के सदस्य"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਸੰਸਦ ਦੇ ਦੋਵੇਂ ਸਦਨਾਂ ਦੇ ਸਾਰੇ ਮੈਂਬਰ",
+        "ਚੁਣੇ ਹੋਏ ਸੰਸਦ ਮੈਂਬਰ ਅਤੇ ਚੁਣੇ ਹੋਏ ਵਿਧਾਇਕ",
+        "ਸੰਸਦ ਦੇ ਦੋਵੇਂ ਸਦਨਾਂ ਦੇ ਸਿਰਫ਼ ਚੁਣੇ ਹੋਏ ਮੈਂਬਰ",
+        "ਸਿਰਫ਼ ਰਾਜ ਸਭਾ ਦੇ ਮੈਂਬਰ"
+      ]
+    }
+  },
+  "POL-CP008-V7-026": {
+    "en": {
+      "options": [
+        "No",
+        "Yes",
+        "Only when there is a tie",
+        "Only after six months in the House"
+      ]
+    },
+    "hi": {
+      "options": [
+        "नहीं",
+        "हाँ",
+        "केवल मत बराबर होने पर",
+        "केवल सदन में 6 महीने पूरे होने के बाद"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਨਹੀਂ",
+        "ਹਾਂ",
+        "ਸਿਰਫ਼ ਵੋਟਾਂ ਬਰਾਬਰ ਹੋਣ 'ਤੇ",
+        "ਸਿਰਫ਼ ਸਦਨ ਵਿੱਚ 6 ਮਹੀਨੇ ਪੂਰੇ ਹੋਣ ਤੋਂ ਬਾਅਦ"
+      ]
+    }
+  },
+  "POL-CP008-V7-027": {
+    "en": {
+      "options": [
+        "Yes",
+        "Only when there is a tie",
+        "No",
+        "Only in States with two Houses"
+      ]
+    },
+    "hi": {
+      "options": [
+        "हाँ",
+        "केवल मत बराबर होने पर",
+        "नहीं",
+        "केवल दो सदनों वाले राज्यों में"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਹਾਂ",
+        "ਸਿਰਫ਼ ਵੋਟਾਂ ਬਰਾਬਰ ਹੋਣ 'ਤੇ",
+        "ਨਹੀਂ",
+        "ਸਿਰਫ਼ ਦੋ ਸਦਨਾਂ ਵਾਲੇ ਰਾਜਾਂ ਵਿੱਚ"
+      ]
+    }
+  },
+  "POL-CP008-V7-028": {
+    "en": {
+      "stem": "The Vice-Presidential electoral college is made up of:",
+      "options": [
+        "Only elected members of both Houses of Parliament",
+        "Members of Parliament and of State Legislative Assemblies",
+        "Only elected and nominated members of Rajya Sabha",
+        "Elected and nominated members of both Houses of Parliament"
+      ]
+    },
+    "hi": {
+      "stem": "उपराष्ट्रपति का निर्वाचक मंडल किन सदस्यों से मिलकर बनता है?",
+      "options": [
+        "संसद के दोनों सदनों के केवल निर्वाचित सदस्य",
+        "संसद और राज्य विधानसभाओं के सदस्य",
+        "केवल राज्यसभा के निर्वाचित और मनोनीत सदस्य",
+        "संसद के दोनों सदनों के निर्वाचित और मनोनीत सदस्य"
+      ]
+    },
+    "pa": {
+      "stem": "ਉਪ-ਰਾਸ਼ਟਰਪਤੀ ਦਾ ਚੋਣ ਮੰਡਲ ਕਿਹੜੇ ਮੈਂਬਰਾਂ ਨਾਲ ਬਣਦਾ ਹੈ?",
+      "options": [
+        "ਸੰਸਦ ਦੇ ਦੋਵੇਂ ਸਦਨਾਂ ਦੇ ਸਿਰਫ਼ ਚੁਣੇ ਹੋਏ ਮੈਂਬਰ",
+        "ਸੰਸਦ ਅਤੇ ਰਾਜ ਵਿਧਾਨ ਸਭਾਵਾਂ ਦੇ ਮੈਂਬਰ",
+        "ਸਿਰਫ਼ ਰਾਜ ਸਭਾ ਦੇ ਚੁਣੇ ਹੋਏ ਅਤੇ ਨਾਮਜ਼ਦ ਮੈਂਬਰ",
+        "ਸੰਸਦ ਦੇ ਦੋਵੇਂ ਸਦਨਾਂ ਦੇ ਚੁਣੇ ਹੋਏ ਅਤੇ ਨਾਮਜ਼ਦ ਮੈਂਬਰ"
+      ]
+    }
+  },
+  "POL-CP008-V7-033": {
+    "en": {
+      "options": [
+        "35 years",
+        "25 years",
+        "30 years",
+        "40 years"
+      ]
+    },
+    "hi": {
+      "options": [
+        "35 वर्ष",
+        "25 वर्ष",
+        "30 वर्ष",
+        "40 वर्ष"
+      ]
+    },
+    "pa": {
+      "options": [
+        "35 ਸਾਲ",
+        "25 ਸਾਲ",
+        "30 ਸਾਲ",
+        "40 ਸਾਲ"
+      ]
+    }
+  },
+  "POL-CP008-V7-034": {
+    "en": {
+      "options": [
+        "Lok Sabha",
+        "Rajya Sabha",
+        "State Legislative Assembly",
+        "State Legislative Council"
+      ]
+    },
+    "hi": {
+      "options": [
+        "लोकसभा",
+        "राज्यसभा",
+        "राज्य विधानसभा",
+        "राज्य विधान परिषद"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਲੋਕ ਸਭਾ",
+        "ਰਾਜ ਸਭਾ",
+        "ਰਾਜ ਵਿਧਾਨ ਸਭਾ",
+        "ਰਾਜ ਵਿਧਾਨ ਪਰਿਸ਼ਦ"
+      ]
+    }
+  },
+  "POL-CP008-V7-035": {
+    "en": {
+      "stem": "Which of the following is a qualification for election as Vice-President?",
+      "options": [
+        "Being at least 40 years old",
+        "Being a sitting member of Rajya Sabha",
+        "Being a citizen of India",
+        "Having served as a Governor"
+      ]
+    },
+    "hi": {
+      "stem": "निम्न में से कौन-सी उपराष्ट्रपति चुने जाने की एक योग्यता है?",
+      "options": [
+        "कम-से-कम 40 वर्ष का होना",
+        "राज्यसभा का वर्तमान सदस्य होना",
+        "भारत का नागरिक होना",
+        "पहले राज्यपाल रहा होना"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਘੱਟੋ-ਘੱਟ 40 ਸਾਲ ਦਾ ਹੋਣਾ",
+        "ਰਾਜ ਸਭਾ ਦਾ ਮੌਜੂਦਾ ਮੈਂਬਰ ਹੋਣਾ",
+        "ਭਾਰਤ ਦਾ ਨਾਗਰਿਕ ਹੋਣਾ",
+        "ਪਹਿਲਾਂ ਰਾਜਪਾਲ ਰਿਹਾ ਹੋਣਾ"
+      ]
+    }
+  },
+  "POL-CP008-V7-036": {
+    "en": {
+      "stem": "For the Vice-Presidential election, a person holding a disqualifying office of profit is:",
+      "options": [
+        "Eligible with Parliament's approval",
+        "Eligible after giving six months' notice",
+        "Eligible if already a member of Parliament",
+        "Not eligible for election as Vice-President"
+      ]
+    },
+    "hi": {
+      "options": [
+        "संसद की स्वीकृति से पात्र",
+        "6 महीने का नोटिस देने पर पात्र",
+        "पहले से सांसद होने पर पात्र",
+        "उपराष्ट्रपति चुने जाने के लिए पात्र नहीं"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਸੰਸਦ ਦੀ ਪ੍ਰਵਾਨਗੀ ਨਾਲ ਯੋਗ",
+        "6 ਮਹੀਨੇ ਦਾ ਨੋਟਿਸ ਦੇਣ 'ਤੇ ਯੋਗ",
+        "ਪਹਿਲਾਂ ਤੋਂ ਸੰਸਦ ਮੈਂਬਰ ਹੋਣ 'ਤੇ ਯੋਗ",
+        "ਉਪ-ਰਾਸ਼ਟਰਪਤੀ ਚੁਣੇ ਜਾਣ ਲਈ ਯੋਗ ਨਹੀਂ"
+      ]
+    }
+  },
+  "POL-CP008-V7-037": {
+    "en": {
+      "options": [
+        "Is vacated when the person enters office as Vice-President",
+        "Is suspended for the length of the term",
+        "Is retained for six months",
+        "Is retained if Parliament approves"
+      ]
+    },
+    "hi": {
+      "options": [
+        "उपराष्ट्रपति पद ग्रहण करते ही रिक्त हो जाती है",
+        "कार्यकाल की अवधि तक निलंबित रहती है",
+        "6 महीने तक बनी रहती है",
+        "संसद की स्वीकृति से बनी रहती है"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਉਪ-ਰਾਸ਼ਟਰਪਤੀ ਦਾ ਅਹੁਦਾ ਸੰਭਾਲਦੇ ਹੀ ਖਾਲੀ ਹੋ ਜਾਂਦੀ ਹੈ",
+        "ਕਾਰਜਕਾਲ ਦੇ ਸਮੇਂ ਤੱਕ ਮੁਅੱਤਲ ਰਹਿੰਦੀ ਹੈ",
+        "6 ਮਹੀਨੇ ਤੱਕ ਬਣੀ ਰਹਿੰਦੀ ਹੈ",
+        "ਸੰਸਦ ਦੀ ਪ੍ਰਵਾਨਗੀ ਨਾਲ ਬਣੀ ਰਹਿੰਦੀ ਹੈ"
+      ]
+    }
+  },
+  "POL-CP008-V7-038": {
+    "en": {
+      "options": [
+        "Yes",
+        "No",
+        "Only in a Legislative Council",
+        "Only for the first six months"
+      ]
+    },
+    "hi": {
+      "options": [
+        "हाँ",
+        "नहीं",
+        "केवल विधान परिषद में",
+        "केवल पहले 6 महीने"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਹਾਂ",
+        "ਨਹੀਂ",
+        "ਸਿਰਫ਼ ਵਿਧਾਨ ਪਰਿਸ਼ਦ ਵਿੱਚ",
+        "ਸਿਰਫ਼ ਪਹਿਲੇ 6 ਮਹੀਨੇ"
+      ]
+    }
+  },
+  "POL-CP008-V7-039": {
+    "en": {
+      "stem": "For a Vice-Presidential candidate, a disqualifying office of profit:",
+      "options": [
+        "Has no effect",
+        "Only delays the election",
+        "Makes the person ineligible",
+        "Only reduces the salary"
+      ]
+    },
+    "hi": {
+      "options": [
+        "कोई प्रभाव नहीं डालता",
+        "केवल चुनाव में देरी करता है",
+        "व्यक्ति को अयोग्य बनाता है",
+        "केवल वेतन कम करता है"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਕੋਈ ਅਸਰ ਨਹੀਂ ਪਾਉਂਦਾ",
+        "ਸਿਰਫ਼ ਚੋਣ ਵਿੱਚ ਦੇਰੀ ਕਰਦਾ ਹੈ",
+        "ਵਿਅਕਤੀ ਨੂੰ ਅਯੋਗ ਕਰਦਾ ਹੈ",
+        "ਸਿਰਫ਼ ਤਨਖਾਹ ਘਟਾਉਂਦਾ ਹੈ"
+      ]
+    }
+  },
+  "POL-CP008-V7-040": {
+    "en": {
+      "options": [
+        "Four years",
+        "Six years",
+        "Seven years",
+        "Five years"
+      ]
+    },
+    "hi": {
+      "options": [
+        "4 वर्ष",
+        "6 वर्ष",
+        "7 वर्ष",
+        "5 वर्ष"
+      ]
+    },
+    "pa": {
+      "options": [
+        "4 ਸਾਲ",
+        "6 ਸਾਲ",
+        "7 ਸਾਲ",
+        "5 ਸਾਲ"
+      ]
+    }
+  },
+  "POL-CP008-V7-041": {
+    "en": {
+      "options": [
+        "President",
+        "Chief Justice of India",
+        "Prime Minister",
+        "Deputy Chairman of Rajya Sabha"
+      ]
+    },
+    "hi": {
+      "options": [
+        "राष्ट्रपति",
+        "भारत के मुख्य न्यायाधीश",
+        "प्रधानमंत्री",
+        "राज्यसभा के उपसभापति"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਰਾਸ਼ਟਰਪਤੀ",
+        "ਭਾਰਤ ਦੇ ਮੁੱਖ ਨਿਆਂਧੀਸ਼",
+        "ਪ੍ਰਧਾਨ ਮੰਤਰੀ",
+        "ਰਾਜ ਸਭਾ ਦੇ ਡਿਪਟੀ ਚੇਅਰਮੈਨ"
+      ]
+    }
+  },
+  "POL-CP008-V7-042": {
+    "en": {
+      "options": [
+        "The next session of Rajya Sabha begins",
+        "The successor enters office",
+        "Six more months have passed",
+        "The next general election is held"
+      ]
+    },
+    "hi": {
+      "options": [
+        "राज्यसभा का अगला सत्र शुरू होने तक",
+        "उत्तराधिकारी के पद ग्रहण करने तक",
+        "और 6 महीने पूरे होने तक",
+        "अगला आम चुनाव होने तक"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਰਾਜ ਸਭਾ ਦਾ ਅਗਲਾ ਸੈਸ਼ਨ ਸ਼ੁਰੂ ਹੋਣ ਤੱਕ",
+        "ਉੱਤਰਾਧਿਕਾਰੀ ਦੇ ਅਹੁਦਾ ਸੰਭਾਲਣ ਤੱਕ",
+        "ਹੋਰ 6 ਮਹੀਨੇ ਪੂਰੇ ਹੋਣ ਤੱਕ",
+        "ਅਗਲੀਆਂ ਆਮ ਚੋਣਾਂ ਹੋਣ ਤੱਕ"
+      ]
+    }
+  },
+  "POL-CP008-V7-043": {
+    "en": {
+      "stem": "In which House must a resolution to remove the Vice-President originate?",
+      "options": [
+        "Lok Sabha",
+        "Either House",
+        "Rajya Sabha",
+        "A joint sitting of Parliament"
+      ]
+    },
+    "hi": {
+      "options": [
+        "लोकसभा",
+        "कोई भी सदन",
+        "राज्यसभा",
+        "संसद की संयुक्त बैठक"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਲੋਕ ਸਭਾ",
+        "ਕੋਈ ਵੀ ਸਦਨ",
+        "ਰਾਜ ਸਭਾ",
+        "ਸੰਸਦ ਦੀ ਸਾਂਝੀ ਬੈਠਕ"
+      ]
+    }
+  },
+  "POL-CP008-V7-044": {
+    "en": {
+      "options": [
+        "A simple majority of the members present and voting",
+        "Two-thirds of the members present and voting",
+        "Two-thirds of the total membership of the House",
+        "Majority of all the then members of the Rajya Sabha"
+      ]
+    },
+    "hi": {
+      "options": [
+        "उपस्थित और मतदान करने वाले सदस्यों का साधारण बहुमत",
+        "उपस्थित और मतदान करने वाले सदस्यों का दो-तिहाई",
+        "सदन की कुल सदस्य संख्या का दो-तिहाई",
+        "राज्यसभा के उस समय के सभी सदस्यों का बहुमत"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਹਾਜ਼ਰ ਅਤੇ ਵੋਟ ਪਾਉਣ ਵਾਲੇ ਮੈਂਬਰਾਂ ਦਾ ਸਧਾਰਨ ਬਹੁਮਤ",
+        "ਹਾਜ਼ਰ ਅਤੇ ਵੋਟ ਪਾਉਣ ਵਾਲੇ ਮੈਂਬਰਾਂ ਦਾ ਦੋ-ਤਿਹਾਈ",
+        "ਸਦਨ ਦੀ ਕੁੱਲ ਮੈਂਬਰ ਗਿਣਤੀ ਦਾ ਦੋ-ਤਿਹਾਈ",
+        "ਰਾਜ ਸਭਾ ਦੇ ਉਸ ਵੇਲੇ ਦੇ ਸਾਰੇ ਮੈਂਬਰਾਂ ਦਾ ਬਹੁਮਤ"
+      ]
+    }
+  },
+  "POL-CP008-V7-045": {
+    "en": {
+      "options": [
+        "At least 14 days",
+        "At least 7 days",
+        "At least 21 days",
+        "At least 30 days"
+      ]
+    },
+    "hi": {
+      "options": [
+        "कम-से-कम 14 दिन",
+        "कम-से-कम 7 दिन",
+        "कम-से-कम 21 दिन",
+        "कम-से-कम 30 दिन"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਘੱਟੋ-ਘੱਟ 14 ਦਿਨ",
+        "ਘੱਟੋ-ਘੱਟ 7 ਦਿਨ",
+        "ਘੱਟੋ-ਘੱਟ 21 ਦਿਨ",
+        "ਘੱਟੋ-ਘੱਟ 30 ਦਿਨ"
+      ]
+    }
+  },
+  "POL-CP008-V7-046": {
+    "en": {
+      "options": [
+        "A Lok Sabha resolution agreed to by Rajya Sabha",
+        "A Rajya Sabha resolution agreed to by Lok Sabha",
+        "An order of the Supreme Court",
+        "An order of the President"
+      ]
+    },
+    "hi": {
+      "options": [
+        "लोकसभा का प्रस्ताव, जिसे राज्यसभा स्वीकार करे",
+        "राज्यसभा का प्रस्ताव, जिसे लोकसभा स्वीकार करे",
+        "सर्वोच्च न्यायालय का आदेश",
+        "राष्ट्रपति का आदेश"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਲੋਕ ਸਭਾ ਦਾ ਪ੍ਰਸਤਾਵ, ਜਿਸਨੂੰ ਰਾਜ ਸਭਾ ਮਨਜ਼ੂਰ ਕਰੇ",
+        "ਰਾਜ ਸਭਾ ਦਾ ਪ੍ਰਸਤਾਵ, ਜਿਸਨੂੰ ਲੋਕ ਸਭਾ ਮਨਜ਼ੂਰ ਕਰੇ",
+        "ਸੁਪਰੀਮ ਕੋਰਟ ਦਾ ਹੁਕਮ",
+        "ਰਾਸ਼ਟਰਪਤੀ ਦਾ ਹੁਕਮ"
+      ]
+    }
+  },
+  "POL-CP008-V7-050": {
+    "en": {
+      "options": [
+        "Only the unexpired part of the earlier term",
+        "A full five-year term from entering office",
+        "A term of six months",
+        "A term of one year"
+      ]
+    },
+    "hi": {
+      "options": [
+        "पिछले कार्यकाल की केवल शेष अवधि",
+        "पद ग्रहण करने से पूरा 5 वर्ष का कार्यकाल",
+        "6 महीने का कार्यकाल",
+        "1 वर्ष का कार्यकाल"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਪਿਛਲੇ ਕਾਰਜਕਾਲ ਦੀ ਸਿਰਫ਼ ਬਾਕੀ ਮਿਆਦ",
+        "ਅਹੁਦਾ ਸੰਭਾਲਣ ਤੋਂ ਪੂਰਾ 5 ਸਾਲ ਦਾ ਕਾਰਜਕਾਲ",
+        "6 ਮਹੀਨੇ ਦਾ ਕਾਰਜਕਾਲ",
+        "1 ਸਾਲ ਦਾ ਕਾਰਜਕਾਲ"
+      ]
+    }
+  },
+  "POL-CP008-V7-052": {
+    "en": {
+      "options": [
+        "Chief Justice of India or the senior-most Supreme Court Judge",
+        "Speaker of Lok Sabha",
+        "Deputy Chairman of Rajya Sabha",
+        "President or a person appointed by the President"
+      ]
+    },
+    "hi": {
+      "options": [
+        "भारत के मुख्य न्यायाधीश या सर्वोच्च न्यायालय के वरिष्ठतम न्यायाधीश",
+        "लोकसभा अध्यक्ष",
+        "राज्यसभा के उपसभापति",
+        "राष्ट्रपति या राष्ट्रपति द्वारा नियुक्त व्यक्ति"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਭਾਰਤ ਦੇ ਮੁੱਖ ਨਿਆਂਧੀਸ਼ ਜਾਂ ਸੁਪਰੀਮ ਕੋਰਟ ਦੇ ਸਭ ਤੋਂ ਸੀਨੀਅਰ ਨਿਆਂਧੀਸ਼",
+        "ਲੋਕ ਸਭਾ ਦੇ ਸਪੀਕਰ",
+        "ਰਾਜ ਸਭਾ ਦੇ ਡਿਪਟੀ ਚੇਅਰਮੈਨ",
+        "ਰਾਸ਼ਟਰਪਤੀ ਜਾਂ ਰਾਸ਼ਟਰਪਤੀ ਵੱਲੋਂ ਨਿਯੁਕਤ ਵਿਅਕਤੀ"
+      ]
+    }
+  },
+  "POL-CP008-V7-053": {
+    "en": {
+      "options": [
+        "Article 69",
+        "Article 60",
+        "Article 67",
+        "Article 70"
+      ]
+    },
+    "hi": {
+      "options": [
+        "अनुच्छेद 69",
+        "अनुच्छेद 60",
+        "अनुच्छेद 67",
+        "अनुच्छेद 70"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਅਨੁਛੇਦ 69",
+        "ਅਨੁਛੇਦ 60",
+        "ਅਨੁਛੇਦ 67",
+        "ਅਨੁਛੇਦ 70"
+      ]
+    }
+  },
+  "POL-CP008-V7-054": {
+    "en": {
+      "options": [
+        "Parliament of India",
+        "Constitution of India",
+        "President of India",
+        "Government of India"
+      ]
+    },
+    "hi": {
+      "options": [
+        "भारत की संसद",
+        "भारत का संविधान",
+        "भारत के राष्ट्रपति",
+        "भारत सरकार"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਭਾਰਤ ਦੀ ਸੰਸਦ",
+        "ਭਾਰਤ ਦਾ ਸੰਵਿਧਾਨ",
+        "ਭਾਰਤ ਦੇ ਰਾਸ਼ਟਰਪਤੀ",
+        "ਭਾਰਤ ਸਰਕਾਰ"
+      ]
+    }
+  },
+  "POL-CP008-V7-056": {
+    "en": {
+      "options": [
+        "Only advisory",
+        "Subject to Parliament's approval",
+        "Subject to review by the Election Commission",
+        "Final"
+      ]
+    },
+    "hi": {
+      "options": [
+        "केवल सलाहकारी",
+        "संसद की स्वीकृति के अधीन",
+        "निर्वाचन आयोग की समीक्षा के अधीन",
+        "अंतिम"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਸਿਰਫ਼ ਸਲਾਹਕਾਰੀ",
+        "ਸੰਸਦ ਦੀ ਪ੍ਰਵਾਨਗੀ ਦੇ ਅਧੀਨ",
+        "ਚੋਣ ਕਮਿਸ਼ਨ ਦੀ ਸਮੀਖਿਆ ਦੇ ਅਧੀਨ",
+        "ਅੰਤਿਮ"
+      ]
+    }
+  },
+  "POL-CP008-V7-057": {
+    "en": {
+      "options": [
+        "No",
+        "Yes",
+        "Only if it is a Rajya Sabha seat",
+        "Only if it is a Lok Sabha seat"
+      ]
+    },
+    "hi": {
+      "options": [
+        "नहीं",
+        "हाँ",
+        "केवल यदि वह राज्यसभा की सीट हो",
+        "केवल यदि वह लोकसभा की सीट हो"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਨਹੀਂ",
+        "ਹਾਂ",
+        "ਸਿਰਫ਼ ਜੇ ਉਹ ਰਾਜ ਸਭਾ ਦੀ ਸੀਟ ਹੋਵੇ",
+        "ਸਿਰਫ਼ ਜੇ ਉਹ ਲੋਕ ਸਭਾ ਦੀ ਸੀਟ ਹੋਵੇ"
+      ]
+    }
+  },
+  "POL-CP009-V1-010": {
+    "en": {
+      "options": [
+        "Vice-President",
+        "Prime Minister",
+        "Speaker of Lok Sabha",
+        "Chief Justice of India"
+      ]
+    },
+    "hi": {
+      "options": [
+        "उपराष्ट्रपति",
+        "प्रधानमंत्री",
+        "लोकसभा अध्यक्ष",
+        "भारत के मुख्य न्यायाधीश"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਉਪ-ਰਾਸ਼ਟਰਪਤੀ",
+        "ਪ੍ਰਧਾਨ ਮੰਤਰੀ",
+        "ਲੋਕ ਸਭਾ ਦੇ ਸਪੀਕਰ",
+        "ਭਾਰਤ ਦੇ ਮੁੱਖ ਨਿਆਂਧੀਸ਼"
+      ]
+    }
+  },
+  "POL-CP009-V1-011": {
+    "en": {
+      "options": [
+        "Vice-President",
+        "Cabinet Secretary",
+        "Prime Minister",
+        "Speaker of Lok Sabha"
+      ]
+    },
+    "hi": {
+      "options": [
+        "उपराष्ट्रपति",
+        "कैबिनेट सचिव",
+        "प्रधानमंत्री",
+        "लोकसभा अध्यक्ष"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਉਪ-ਰਾਸ਼ਟਰਪਤੀ",
+        "ਕੈਬਨਿਟ ਸਕੱਤਰ",
+        "ਪ੍ਰਧਾਨ ਮੰਤਰੀ",
+        "ਲੋਕ ਸਭਾ ਦੇ ਸਪੀਕਰ"
+      ]
+    }
+  },
+  "POL-CP009-V1-012": {
+    "en": {
+      "options": [
+        "Article 74",
+        "Article 77",
+        "Article 78",
+        "Article 75"
+      ]
+    },
+    "hi": {
+      "options": [
+        "अनुच्छेद 74",
+        "अनुच्छेद 77",
+        "अनुच्छेद 78",
+        "अनुच्छेद 75"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਅਨੁਛੇਦ 74",
+        "ਅਨੁਛੇਦ 77",
+        "ਅਨੁਛੇਦ 78",
+        "ਅਨੁਛੇਦ 75"
+      ]
+    }
+  },
+  "POL-CP009-V1-013": {
+    "en": {
+      "options": [
+        "Prime Minister",
+        "Vice-President",
+        "Speaker of Lok Sabha",
+        "Cabinet Secretary"
+      ]
+    },
+    "hi": {
+      "options": [
+        "प्रधानमंत्री",
+        "उपराष्ट्रपति",
+        "लोकसभा अध्यक्ष",
+        "कैबिनेट सचिव"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਪ੍ਰਧਾਨ ਮੰਤਰੀ",
+        "ਉਪ-ਰਾਸ਼ਟਰਪਤੀ",
+        "ਲੋਕ ਸਭਾ ਦੇ ਸਪੀਕਰ",
+        "ਕੈਬਨਿਟ ਸਕੱਤਰ"
+      ]
+    }
+  },
+  "POL-CP009-V1-014": {
+    "en": {
+      "options": [
+        "Vice-President",
+        "President",
+        "Speaker of Lok Sabha",
+        "Chief Justice of India"
+      ]
+    },
+    "hi": {
+      "options": [
+        "उपराष्ट्रपति",
+        "राष्ट्रपति",
+        "लोकसभा अध्यक्ष",
+        "भारत के मुख्य न्यायाधीश"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਉਪ-ਰਾਸ਼ਟਰਪਤੀ",
+        "ਰਾਸ਼ਟਰਪਤੀ",
+        "ਲੋਕ ਸਭਾ ਦੇ ਸਪੀਕਰ",
+        "ਭਾਰਤ ਦੇ ਮੁੱਖ ਨਿਆਂਧੀਸ਼"
+      ]
+    }
+  },
+  "POL-CP009-V1-015": {
+    "en": {
+      "stem": "How many times may the President return ministerial advice for reconsideration?",
+      "options": [
+        "Twice",
+        "Three times",
+        "Once",
+        "Any number of times"
+      ]
+    },
+    "hi": {
+      "options": [
+        "दो बार",
+        "तीन बार",
+        "एक बार",
+        "कितनी भी बार"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਦੋ ਵਾਰ",
+        "ਤਿੰਨ ਵਾਰ",
+        "ਇੱਕ ਵਾਰ",
+        "ਜਿੰਨੀ ਵਾਰ ਚਾਹੇ"
+      ]
+    }
+  },
+  "POL-CP009-V1-016": {
+    "en": {
+      "stem": "Can a court inquire into what advice Ministers gave to the President?",
+      "options": [
+        "Yes",
+        "Only the Supreme Court can",
+        "Only with the President's permission",
+        "No"
+      ]
+    },
+    "hi": {
+      "options": [
+        "हाँ",
+        "केवल सर्वोच्च न्यायालय कर सकता है",
+        "केवल राष्ट्रपति की अनुमति से",
+        "नहीं"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਹਾਂ",
+        "ਸਿਰਫ਼ ਸੁਪਰੀਮ ਕੋਰਟ ਕਰ ਸਕਦੀ ਹੈ",
+        "ਸਿਰਫ਼ ਰਾਸ਼ਟਰਪਤੀ ਦੀ ਇਜਾਜ਼ਤ ਨਾਲ",
+        "ਨਹੀਂ"
+      ]
+    }
+  },
+  "POL-CP009-V1-017": {
+    "en": {
+      "options": [
+        "Lok Sabha",
+        "Rajya Sabha",
+        "President",
+        "Supreme Court"
+      ]
+    },
+    "hi": {
+      "options": [
+        "लोकसभा",
+        "राज्यसभा",
+        "राष्ट्रपति",
+        "सर्वोच्च न्यायालय"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਲੋਕ ਸਭਾ",
+        "ਰਾਜ ਸਭਾ",
+        "ਰਾਸ਼ਟਰਪਤੀ",
+        "ਸੁਪਰੀਮ ਕੋਰਟ"
+      ]
+    }
+  },
+  "POL-CP009-V1-018": {
+    "en": {
+      "options": [
+        "Article 74",
+        "Article 75",
+        "Article 78",
+        "Article 85"
+      ]
+    },
+    "hi": {
+      "options": [
+        "अनुच्छेद 74",
+        "अनुच्छेद 75",
+        "अनुच्छेद 78",
+        "अनुच्छेद 85"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਅਨੁਛੇਦ 74",
+        "ਅਨੁਛੇਦ 75",
+        "ਅਨੁਛੇਦ 78",
+        "ਅਨੁਛੇਦ 85"
+      ]
+    }
+  },
+  "POL-CP009-V1-019": {
+    "en": {
+      "options": [
+        "Rajya Sabha",
+        "Both Houses equally",
+        "Lok Sabha",
+        "Neither House"
+      ]
+    },
+    "hi": {
+      "options": [
+        "राज्यसभा",
+        "दोनों सदन समान रूप से",
+        "लोकसभा",
+        "कोई भी सदन नहीं"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਰਾਜ ਸਭਾ",
+        "ਦੋਵੇਂ ਸਦਨ ਬਰਾਬਰ",
+        "ਲੋਕ ਸਭਾ",
+        "ਕੋਈ ਵੀ ਸਦਨ ਨਹੀਂ"
+      ]
+    }
+  },
+  "POL-CP009-V1-020": {
+    "en": {
+      "stem": "Collective responsibility means that the Union Council of Ministers is answerable:",
+      "options": [
+        "Through the Prime Minister alone",
+        "Minister by Minister only",
+        "Through Cabinet Ministers only",
+        "As one body"
+      ]
+    },
+    "hi": {
+      "stem": "सामूहिक उत्तरदायित्व का अर्थ है कि केंद्रीय मंत्रिपरिषद उत्तरदायी होती है:",
+      "options": [
+        "केवल प्रधानमंत्री के माध्यम से",
+        "केवल अलग-अलग मंत्री के रूप में",
+        "केवल कैबिनेट मंत्रियों के माध्यम से",
+        "एक इकाई के रूप में"
+      ],
+      "explanation": "अनुच्छेद 75 मंत्रिपरिषद को सामूहिक रूप से लोकसभा के प्रति उत्तरदायी बनाता है। इसका अर्थ है कि मंत्रिपरिषद एक निकाय के रूप में राजनीतिक जिम्मेदारी वहन करती है। सही उत्तर: एक इकाई के रूप में।"
+    },
+    "pa": {
+      "stem": "ਸਮੂਹਕ ਜ਼ਿੰਮੇਵਾਰੀ ਦਾ ਅਰਥ ਹੈ ਕਿ ਕੇਂਦਰੀ ਮੰਤਰੀ ਮੰਡਲ ਜਵਾਬਦੇਹ ਹੁੰਦਾ ਹੈ:",
+      "options": [
+        "ਸਿਰਫ਼ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਰਾਹੀਂ",
+        "ਸਿਰਫ਼ ਵੱਖ-ਵੱਖ ਮੰਤਰੀ ਵਜੋਂ",
+        "ਸਿਰਫ਼ ਕੈਬਨਿਟ ਮੰਤਰੀਆਂ ਰਾਹੀਂ",
+        "ਇੱਕ ਇਕਾਈ ਵਜੋਂ"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 75 ਮੰਤਰੀ ਮੰਡਲ ਨੂੰ ਸਮੂਹਕ ਤੌਰ 'ਤੇ ਲੋਕ ਸਭਾ ਪ੍ਰਤੀ ਜ਼ਿੰਮੇਵਾਰ ਬਣਾਉਂਦਾ ਹੈ। ਇਸਦਾ ਅਰਥ ਹੈ ਕਿ ਮੰਤਰੀ ਮੰਡਲ ਇੱਕ ਸਮੂਹ ਵਜੋਂ ਰਾਜਨੀਤਿਕ ਜ਼ਿੰਮੇਵਾਰੀ ਨਿਭਾਉਂਦਾ ਹੈ। ਸਹੀ ਜਵਾਬ: ਇੱਕ ਇਕਾਈ ਵਜੋਂ।"
+    }
+  },
+  "POL-CP009-V1-021": {
+    "en": {
+      "options": [
+        "Six consecutive months",
+        "Three consecutive months",
+        "Nine consecutive months",
+        "Twelve consecutive months"
+      ]
+    },
+    "hi": {
+      "options": [
+        "लगातार 6 महीने",
+        "लगातार 3 महीने",
+        "लगातार 9 महीने",
+        "लगातार 12 महीने"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਲਗਾਤਾਰ 6 ਮਹੀਨੇ",
+        "ਲਗਾਤਾਰ 3 ਮਹੀਨੇ",
+        "ਲਗਾਤਾਰ 9 ਮਹੀਨੇ",
+        "ਲਗਾਤਾਰ 12 ਮਹੀਨੇ"
+      ]
+    }
+  },
+  "POL-CP009-V1-022": {
+    "en": {
+      "stem": "Under the six-month rule, a Minister must become a member of:",
+      "options": [
+        "Lok Sabha only",
+        "Either House of Parliament",
+        "Rajya Sabha only",
+        "Any State Legislature"
+      ]
+    },
+    "hi": {
+      "stem": "6 महीने के नियम के अनुसार मंत्री को किसकी सदस्यता लेनी होती है?",
+      "options": [
+        "केवल लोकसभा की",
+        "संसद के किसी भी सदन की",
+        "केवल राज्यसभा की",
+        "किसी भी राज्य विधानमंडल की"
+      ],
+      "explanation": "गैर-सांसद मंत्री अधिकतम लगातार 6 महीने तक पद पर रह सकता है; इस अवधि में उसे संसद के किसी एक सदन का सदस्य बनना होता है। सही उत्तर: संसद के किसी भी सदन की।"
+    },
+    "pa": {
+      "stem": "6 ਮਹੀਨੇ ਦੇ ਨਿਯਮ ਅਨੁਸਾਰ ਮੰਤਰੀ ਨੂੰ ਕਿਸ ਦੀ ਮੈਂਬਰਸ਼ਿਪ ਲੈਣੀ ਪੈਂਦੀ ਹੈ?",
+      "options": [
+        "ਸਿਰਫ਼ ਲੋਕ ਸਭਾ ਦੀ",
+        "ਸੰਸਦ ਦੇ ਕਿਸੇ ਵੀ ਸਦਨ ਦੀ",
+        "ਸਿਰਫ਼ ਰਾਜ ਸਭਾ ਦੀ",
+        "ਕਿਸੇ ਵੀ ਰਾਜ ਵਿਧਾਨ ਮੰਡਲ ਦੀ"
+      ],
+      "explanation": "ਗੈਰ-ਸੰਸਦ ਮੈਂਬਰ ਮੰਤਰੀ ਵੱਧ ਤੋਂ ਵੱਧ ਲਗਾਤਾਰ 6 ਮਹੀਨੇ ਅਹੁਦੇ 'ਤੇ ਰਹਿ ਸਕਦਾ ਹੈ; ਇਸ ਮਿਆਦ ਵਿੱਚ ਉਸਨੂੰ ਸੰਸਦ ਦੇ ਕਿਸੇ ਇੱਕ ਸਦਨ ਦਾ ਮੈਂਬਰ ਬਣਨਾ ਪੈਂਦਾ ਹੈ। ਸਹੀ ਜਵਾਬ: ਸੰਸਦ ਦੇ ਕਿਸੇ ਵੀ ਸਦਨ ਦੀ।"
+    }
+  },
+  "POL-CP009-V1-023": {
+    "en": {
+      "options": [
+        "Two consecutive months",
+        "Three consecutive months",
+        "Six consecutive months",
+        "Twelve consecutive months"
+      ]
+    },
+    "hi": {
+      "options": [
+        "लगातार 2 महीने",
+        "लगातार 3 महीने",
+        "लगातार 6 महीने",
+        "लगातार 12 महीने"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਲਗਾਤਾਰ 2 ਮਹੀਨੇ",
+        "ਲਗਾਤਾਰ 3 ਮਹੀਨੇ",
+        "ਲਗਾਤਾਰ 6 ਮਹੀਨੇ",
+        "ਲਗਾਤਾਰ 12 ਮਹੀਨੇ"
+      ]
+    }
+  },
+  "POL-CP009-V1-024": {
+    "en": {
+      "stem": "Is membership of Rajya Sabha enough to satisfy the six-month rule for Ministers?",
+      "options": [
+        "No",
+        "Only for Ministers of State",
+        "Only if Lok Sabha is dissolved",
+        "Yes"
+      ]
+    },
+    "hi": {
+      "options": [
+        "नहीं",
+        "केवल राज्य मंत्रियों के लिए",
+        "केवल लोकसभा भंग होने पर",
+        "हाँ"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਨਹੀਂ",
+        "ਸਿਰਫ਼ ਰਾਜ ਮੰਤਰੀਆਂ ਲਈ",
+        "ਸਿਰਫ਼ ਲੋਕ ਸਭਾ ਭੰਗ ਹੋਣ 'ਤੇ",
+        "ਹਾਂ"
+      ]
+    }
+  },
+  "POL-CP009-V1-025": {
+    "en": {
+      "options": [
+        "15% of the total membership of Lok Sabha",
+        "10% of the total membership of Lok Sabha",
+        "15% of the total membership of Parliament",
+        "10% of the total membership of Parliament"
+      ]
+    },
+    "hi": {
+      "stem": "केंद्रीय मंत्रिपरिषद का आकार किससे अधिक नहीं हो सकता?",
+      "options": [
+        "लोकसभा की कुल सदस्य संख्या का 15%",
+        "लोकसभा की कुल सदस्य संख्या का 10%",
+        "संसद की कुल सदस्य संख्या का 15%",
+        "संसद की कुल सदस्य संख्या का 10%"
+      ]
+    },
+    "pa": {
+      "stem": "ਕੇਂਦਰੀ ਮੰਤਰੀ ਮੰਡਲ ਦਾ ਆਕਾਰ ਕਿਸ ਤੋਂ ਵੱਧ ਨਹੀਂ ਹੋ ਸਕਦਾ?",
+      "options": [
+        "ਲੋਕ ਸਭਾ ਦੀ ਕੁੱਲ ਮੈਂਬਰ ਗਿਣਤੀ ਦਾ 15%",
+        "ਲੋਕ ਸਭਾ ਦੀ ਕੁੱਲ ਮੈਂਬਰ ਗਿਣਤੀ ਦਾ 10%",
+        "ਸੰਸਦ ਦੀ ਕੁੱਲ ਮੈਂਬਰ ਗਿਣਤੀ ਦਾ 15%",
+        "ਸੰਸਦ ਦੀ ਕੁੱਲ ਮੈਂਬਰ ਗਿਣਤੀ ਦਾ 10%"
+      ]
+    }
+  },
+  "POL-CP009-V1-026": {
+    "en": {
+      "options": [
+        "Forty-second Amendment",
+        "Ninety-first Amendment",
+        "Forty-fourth Amendment",
+        "Sixty-first Amendment"
+      ]
+    },
+    "hi": {
+      "options": [
+        "42वाँ संविधान संशोधन",
+        "91वाँ संविधान संशोधन",
+        "44वाँ संविधान संशोधन",
+        "61वाँ संविधान संशोधन"
+      ]
+    },
+    "pa": {
+      "options": [
+        "42ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ",
+        "91ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ",
+        "44ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ",
+        "61ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ"
+      ]
+    }
+  },
+  "POL-CP009-V1-027": {
+    "en": {
+      "options": [
+        "Rajya Sabha",
+        "Both Houses together",
+        "Lok Sabha",
+        "The ruling party in Parliament"
+      ]
+    },
+    "hi": {
+      "options": [
+        "राज्यसभा",
+        "दोनों सदन मिलाकर",
+        "लोकसभा",
+        "संसद में सत्तारूढ़ दल"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਰਾਜ ਸਭਾ",
+        "ਦੋਵੇਂ ਸਦਨ ਮਿਲਾ ਕੇ",
+        "ਲੋਕ ਸਭਾ",
+        "ਸੰਸਦ ਵਿੱਚ ਸੱਤਾਧਾਰੀ ਪਾਰਟੀ"
+      ]
+    }
+  },
+  "POL-CP009-V1-028": {
+    "en": {
+      "options": [
+        "Excluded",
+        "Included only if a Lok Sabha member",
+        "Included only if a Rajya Sabha member",
+        "Included"
+      ]
+    },
+    "hi": {
+      "stem": "15% की सीमा गिनते समय प्रधानमंत्री को:",
+      "options": [
+        "शामिल नहीं किया जाता",
+        "केवल लोकसभा सदस्य होने पर शामिल किया जाता है",
+        "केवल राज्यसभा सदस्य होने पर शामिल किया जाता है",
+        "शामिल किया जाता है"
+      ],
+      "explanation": "91वें संविधान संशोधन ने केंद्रीय मंत्रिपरिषद का आकार लोकसभा की कुल सदस्य संख्या के 15% तक सीमित किया; प्रधानमंत्री भी इस गिनती में शामिल है। सही उत्तर: शामिल किया जाता है।"
+    },
+    "pa": {
+      "stem": "15% ਦੀ ਹੱਦ ਗਿਣਦੇ ਸਮੇਂ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਨੂੰ:",
+      "options": [
+        "ਸ਼ਾਮਲ ਨਹੀਂ ਕੀਤਾ ਜਾਂਦਾ",
+        "ਸਿਰਫ਼ ਲੋਕ ਸਭਾ ਮੈਂਬਰ ਹੋਣ 'ਤੇ ਸ਼ਾਮਲ ਕੀਤਾ ਜਾਂਦਾ ਹੈ",
+        "ਸਿਰਫ਼ ਰਾਜ ਸਭਾ ਮੈਂਬਰ ਹੋਣ 'ਤੇ ਸ਼ਾਮਲ ਕੀਤਾ ਜਾਂਦਾ ਹੈ",
+        "ਸ਼ਾਮਲ ਕੀਤਾ ਜਾਂਦਾ ਹੈ"
+      ],
+      "explanation": "91ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ ਨੇ ਕੇਂਦਰੀ ਮੰਤਰੀ ਮੰਡਲ ਦਾ ਆਕਾਰ ਲੋਕ ਸਭਾ ਦੀ ਕੁੱਲ ਮੈਂਬਰ ਗਿਣਤੀ ਦੇ 15% ਤੱਕ ਸੀਮਿਤ ਕੀਤਾ; ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਵੀ ਇਸ ਗਿਣਤੀ ਵਿੱਚ ਸ਼ਾਮਲ ਹੈ। ਸਹੀ ਜਵਾਬ: ਸ਼ਾਮਲ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  "POL-CP009-V1-029": {
+    "en": {
+      "stem": "Which oath or oaths does a Union Minister take before entering office?",
+      "options": [
+        "Oaths of office and secrecy",
+        "Oath of office only",
+        "Oath of secrecy only",
+        "No oath if already an MP"
+      ]
+    },
+    "hi": {
+      "options": [
+        "पद और गोपनीयता की शपथ",
+        "केवल पद की शपथ",
+        "केवल गोपनीयता की शपथ",
+        "पहले से सांसद होने पर कोई शपथ नहीं"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਅਹੁਦੇ ਅਤੇ ਗੁਪਤਤਾ ਦੀ ਸਹੁੰ",
+        "ਸਿਰਫ਼ ਅਹੁਦੇ ਦੀ ਸਹੁੰ",
+        "ਸਿਰਫ਼ ਗੁਪਤਤਾ ਦੀ ਸਹੁੰ",
+        "ਪਹਿਲਾਂ ਤੋਂ ਸੰਸਦ ਮੈਂਬਰ ਹੋਣ 'ਤੇ ਕੋਈ ਸਹੁੰ ਨਹੀਂ"
+      ],
+      "explanation": "ਕੇਂਦਰੀ ਮੰਤਰੀ ਅਹੁਦਾ ਸੰਭਾਲਣ ਤੋਂ ਪਹਿਲਾਂ ਅਹੁਦੇ ਅਤੇ ਗੁਪਤਤਾ ਦੀ ਸਹੁੰ ਚੁੱਕਦਾ ਹੈ। ਰਾਸ਼ਟਰਪਤੀ ਸਹੁੰ ਚੁਕਾਉਂਦਾ ਹੈ ਅਤੇ ਰੂਪ ਤੀਜੀ ਅਨੁਸੂਚੀ ਵਿੱਚ ਹਨ। ਸਹੀ ਜਵਾਬ: ਅਹੁਦੇ ਅਤੇ ਗੁਪਤਤਾ ਦੀ ਸਹੁੰ।"
+    }
+  },
+  "POL-CP009-V1-030": {
+    "en": {
+      "options": [
+        "Prime Minister",
+        "President",
+        "Chief Justice of India",
+        "Speaker of Lok Sabha"
+      ]
+    },
+    "hi": {
+      "options": [
+        "प्रधानमंत्री",
+        "राष्ट्रपति",
+        "भारत के मुख्य न्यायाधीश",
+        "लोकसभा अध्यक्ष"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਪ੍ਰਧਾਨ ਮੰਤਰੀ",
+        "ਰਾਸ਼ਟਰਪਤੀ",
+        "ਭਾਰਤ ਦੇ ਮੁੱਖ ਨਿਆਂਧੀਸ਼",
+        "ਲੋਕ ਸਭਾ ਦੇ ਸਪੀਕਰ"
+      ],
+      "explanation": "ਕੇਂਦਰੀ ਮੰਤਰੀ ਅਹੁਦਾ ਸੰਭਾਲਣ ਤੋਂ ਪਹਿਲਾਂ ਅਹੁਦੇ ਅਤੇ ਗੁਪਤਤਾ ਦੀ ਸਹੁੰ ਚੁੱਕਦਾ ਹੈ। ਰਾਸ਼ਟਰਪਤੀ ਸਹੁੰ ਚੁਕਾਉਂਦਾ ਹੈ ਅਤੇ ਰੂਪ ਤੀਜੀ ਅਨੁਸੂਚੀ ਵਿੱਚ ਹਨ। ਸਹੀ ਜਵਾਬ: ਰਾਸ਼ਟਰਪਤੀ।"
+    }
+  },
+  "POL-CP009-V1-031": {
+    "en": {
+      "options": [
+        "Second Schedule",
+        "Fourth Schedule",
+        "Third Schedule",
+        "Eighth Schedule"
+      ]
+    },
+    "hi": {
+      "options": [
+        "दूसरी अनुसूची",
+        "चौथी अनुसूची",
+        "तीसरी अनुसूची",
+        "आठवीं अनुसूची"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਦੂਜੀ ਅਨੁਸੂਚੀ",
+        "ਚੌਥੀ ਅਨੁਸੂਚੀ",
+        "ਤੀਜੀ ਅਨੁਸੂਚੀ",
+        "ਅੱਠਵੀਂ ਅਨੁਸੂਚੀ"
+      ],
+      "explanation": "ਕੇਂਦਰੀ ਮੰਤਰੀ ਅਹੁਦਾ ਸੰਭਾਲਣ ਤੋਂ ਪਹਿਲਾਂ ਅਹੁਦੇ ਅਤੇ ਗੁਪਤਤਾ ਦੀ ਸਹੁੰ ਚੁੱਕਦਾ ਹੈ। ਰਾਸ਼ਟਰਪਤੀ ਸਹੁੰ ਚੁਕਾਉਂਦਾ ਹੈ ਅਤੇ ਰੂਪ ਤੀਜੀ ਅਨੁਸੂਚੀ ਵਿੱਚ ਹਨ। ਸਹੀ ਜਵਾਬ: ਤੀਜੀ ਅਨੁਸੂਚੀ।"
+    }
+  },
+  "POL-CP009-V1-032": {
+    "en": {
+      "options": [
+        "Within six months of appointment",
+        "At the first session of Parliament",
+        "After winning a confidence vote",
+        "Before entering office"
+      ]
+    },
+    "hi": {
+      "options": [
+        "नियुक्ति के 6 महीने के भीतर",
+        "संसद के पहले सत्र में",
+        "विश्वास मत जीतने के बाद",
+        "पद ग्रहण करने से पहले"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਨਿਯੁਕਤੀ ਦੇ 6 ਮਹੀਨੇ ਦੇ ਅੰਦਰ",
+        "ਸੰਸਦ ਦੇ ਪਹਿਲੇ ਸੈਸ਼ਨ ਵਿੱਚ",
+        "ਭਰੋਸੇ ਦਾ ਵੋਟ ਜਿੱਤਣ ਤੋਂ ਬਾਅਦ",
+        "ਅਹੁਦਾ ਸੰਭਾਲਣ ਤੋਂ ਪਹਿਲਾਂ"
+      ],
+      "explanation": "ਕੇਂਦਰੀ ਮੰਤਰੀ ਅਹੁਦਾ ਸੰਭਾਲਣ ਤੋਂ ਪਹਿਲਾਂ ਅਹੁਦੇ ਅਤੇ ਗੁਪਤਤਾ ਦੀ ਸਹੁੰ ਚੁੱਕਦਾ ਹੈ। ਰਾਸ਼ਟਰਪਤੀ ਸਹੁੰ ਚੁਕਾਉਂਦਾ ਹੈ ਅਤੇ ਰੂਪ ਤੀਜੀ ਅਨੁਸੂਚੀ ਵਿੱਚ ਹਨ। ਸਹੀ ਜਵਾਬ: ਅਹੁਦਾ ਸੰਭਾਲਣ ਤੋਂ ਪਹਿਲਾਂ।"
+    }
+  },
+  "POL-CP009-V1-033": {
+    "en": {
+      "options": [
+        "President",
+        "Prime Minister",
+        "Speaker of Lok Sabha",
+        "Vice-President"
+      ]
+    },
+    "hi": {
+      "options": [
+        "राष्ट्रपति",
+        "प्रधानमंत्री",
+        "लोकसभा अध्यक्ष",
+        "उपराष्ट्रपति"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਰਾਸ਼ਟਰਪਤੀ",
+        "ਪ੍ਰਧਾਨ ਮੰਤਰੀ",
+        "ਲੋਕ ਸਭਾ ਦੇ ਸਪੀਕਰ",
+        "ਉਪ-ਰਾਸ਼ਟਰਪਤੀ"
+      ]
+    }
+  },
+  "POL-CP009-V1-034": {
+    "en": {
+      "options": [
+        "Article 74",
+        "Article 75",
+        "Article 77",
+        "Article 78"
+      ]
+    },
+    "hi": {
+      "options": [
+        "अनुच्छेद 74",
+        "अनुच्छेद 75",
+        "अनुच्छेद 77",
+        "अनुच्छेद 78"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਅਨੁਛੇਦ 74",
+        "ਅਨੁਛੇਦ 75",
+        "ਅਨੁਛੇਦ 77",
+        "ਅਨੁਛੇਦ 78"
+      ]
+    }
+  },
+  "POL-CP009-V1-035": {
+    "en": {
+      "options": [
+        "Presidential system",
+        "Monarchical system",
+        "Parliamentary system",
+        "One-party system"
+      ]
+    },
+    "hi": {
+      "options": [
+        "अध्यक्षीय शासन-प्रणाली",
+        "राजतंत्रीय शासन-प्रणाली",
+        "संसदीय शासन-प्रणाली",
+        "एकदलीय शासन-प्रणाली"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਰਾਸ਼ਟਰਪਤੀ ਸ਼ਾਸਨ-ਪ੍ਰਣਾਲੀ",
+        "ਰਾਜਤੰਤਰੀ ਸ਼ਾਸਨ-ਪ੍ਰਣਾਲੀ",
+        "ਸੰਸਦੀ ਸ਼ਾਸਨ-ਪ੍ਰਣਾਲੀ",
+        "ਇੱਕ-ਪਾਰਟੀ ਸ਼ਾਸਨ-ਪ੍ਰਣਾਲੀ"
+      ]
+    }
+  },
+  "POL-CP009-V1-036": {
+    "en": {
+      "stem": "What fixed term does the Constitution give to an individual Union Minister?",
+      "options": [
+        "Three years",
+        "Five years",
+        "Six years",
+        "No fixed term"
+      ]
+    },
+    "hi": {
+      "stem": "संविधान प्रत्येक केंद्रीय मंत्री को कितना निश्चित कार्यकाल देता है?",
+      "options": [
+        "3 वर्ष",
+        "5 वर्ष",
+        "6 वर्ष",
+        "कोई निश्चित कार्यकाल नहीं"
+      ],
+      "explanation": "अनुच्छेद 75 में मंत्री राष्ट्रपति के प्रसादपर्यंत पद धारण करते हैं, लेकिन इस प्रावधान को भारत की संसदीय शासन-प्रणाली और सामूहिक जिम्मेदारी के साथ पढ़ा जाता है। सही उत्तर: कोई निश्चित कार्यकाल नहीं।"
+    },
+    "pa": {
+      "stem": "ਸੰਵਿਧਾਨ ਹਰ ਕੇਂਦਰੀ ਮੰਤਰੀ ਨੂੰ ਕਿੰਨਾ ਨਿਰਧਾਰਤ ਕਾਰਜਕਾਲ ਦਿੰਦਾ ਹੈ?",
+      "options": [
+        "3 ਸਾਲ",
+        "5 ਸਾਲ",
+        "6 ਸਾਲ",
+        "ਕੋਈ ਨਿਰਧਾਰਤ ਕਾਰਜਕਾਲ ਨਹੀਂ"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 75 ਵਿੱਚ ਮੰਤਰੀ ਰਾਸ਼ਟਰਪਤੀ ਦੀ ਇੱਛਾ ਅਨੁਸਾਰ ਅਹੁਦੇ 'ਤੇ ਰਹਿੰਦੇ ਹਨ, ਪਰ ਇਸ ਪ੍ਰਬੰਧ ਨੂੰ ਭਾਰਤ ਦੀ ਸੰਸਦੀ ਸ਼ਾਸਨ-ਪ੍ਰਣਾਲੀ ਅਤੇ ਸਮੂਹਕ ਜ਼ਿੰਮੇਵਾਰੀ ਨਾਲ ਪੜ੍ਹਿਆ ਜਾਂਦਾ ਹੈ। ਸਹੀ ਜਵਾਬ: ਕੋਈ ਨਿਰਧਾਰਤ ਕਾਰਜਕਾਲ ਨਹੀਂ।"
+    }
+  },
+  "POL-CP009-V1-037": {
+    "en": {
+      "options": [
+        "President",
+        "Prime Minister",
+        "Cabinet Secretary",
+        "Parliament"
+      ]
+    },
+    "hi": {
+      "options": [
+        "राष्ट्रपति",
+        "प्रधानमंत्री",
+        "कैबिनेट सचिव",
+        "संसद"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਰਾਸ਼ਟਰਪਤੀ",
+        "ਪ੍ਰਧਾਨ ਮੰਤਰੀ",
+        "ਕੈਬਨਿਟ ਸਕੱਤਰ",
+        "ਸੰਸਦ"
+      ]
+    }
+  },
+  "POL-CP009-V1-038": {
+    "en": {
+      "options": [
+        "Rules made by the Speaker",
+        "Rules made by the President",
+        "Rules made by the Supreme Court",
+        "Rules made by the Election Commission"
+      ]
+    },
+    "hi": {
+      "options": [
+        "लोकसभा अध्यक्ष द्वारा बनाए गए नियम",
+        "राष्ट्रपति द्वारा बनाए गए नियम",
+        "सर्वोच्च न्यायालय द्वारा बनाए गए नियम",
+        "निर्वाचन आयोग द्वारा बनाए गए नियम"
+      ],
+      "explanation": "अनुच्छेद 77 के तहत भारत सरकार की कार्यपालिका कार्रवाई राष्ट्रपति के नाम से की हुई मानी जाती है और सरकारी कार्यों के आवंटन के नियम राष्ट्रपति बनाता है। सही उत्तर: राष्ट्रपति द्वारा बनाए गए नियम।"
+    },
+    "pa": {
+      "stem": "ਰਾਸ਼ਟਰਪਤੀ ਦੇ ਨਾਮ ਨਾਲ ਜਾਰੀ ਹੁਕਮਾਂ ਨੂੰ ਕਿਸ ਅਨੁਸਾਰ ਪ੍ਰਮਾਣਿਤ ਕੀਤਾ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਲੋਕ ਸਭਾ ਸਪੀਕਰ ਵੱਲੋਂ ਬਣਾਏ ਨਿਯਮ",
+        "ਰਾਸ਼ਟਰਪਤੀ ਵੱਲੋਂ ਬਣਾਏ ਨਿਯਮ",
+        "ਸੁਪਰੀਮ ਕੋਰਟ ਵੱਲੋਂ ਬਣਾਏ ਨਿਯਮ",
+        "ਚੋਣ ਕਮਿਸ਼ਨ ਵੱਲੋਂ ਬਣਾਏ ਨਿਯਮ"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 77 ਅਨੁਸਾਰ ਭਾਰਤ ਸਰਕਾਰ ਦੀ ਕਾਰਜਪਾਲਿਕਾ ਕਾਰਵਾਈ ਰਾਸ਼ਟਰਪਤੀ ਦੇ ਨਾਮ 'ਤੇ ਕੀਤੀ ਮੰਨੀ ਜਾਂਦੀ ਹੈ ਅਤੇ ਸਰਕਾਰੀ ਕੰਮਾਂ ਦੀ ਵੰਡ ਦੇ ਨਿਯਮ ਰਾਸ਼ਟਰਪਤੀ ਬਣਾਉਂਦਾ ਹੈ। ਸਹੀ ਜਵਾਬ: ਰਾਸ਼ਟਰਪਤੀ ਵੱਲੋਂ ਬਣਾਏ ਨਿਯਮ।"
+    }
+  },
+  "POL-CP009-V1-039": {
+    "en": {
+      "options": [
+        "Parliament",
+        "Cabinet Secretary",
+        "President",
+        "Speaker of Lok Sabha"
+      ]
+    },
+    "hi": {
+      "options": [
+        "संसद",
+        "कैबिनेट सचिव",
+        "राष्ट्रपति",
+        "लोकसभा अध्यक्ष"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਸੰਸਦ",
+        "ਕੈਬਨਿਟ ਸਕੱਤਰ",
+        "ਰਾਸ਼ਟਰਪਤੀ",
+        "ਲੋਕ ਸਭਾ ਦੇ ਸਪੀਕਰ"
+      ]
+    }
+  },
+  "POL-CP009-V1-040": {
+    "en": {
+      "options": [
+        "Article 74",
+        "Article 75",
+        "Article 78",
+        "Article 77"
+      ]
+    },
+    "hi": {
+      "options": [
+        "अनुच्छेद 74",
+        "अनुच्छेद 75",
+        "अनुच्छेद 78",
+        "अनुच्छेद 77"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਅਨੁਛੇਦ 74",
+        "ਅਨੁਛੇਦ 75",
+        "ਅਨੁਛੇਦ 78",
+        "ਅਨੁਛੇਦ 77"
+      ]
+    }
+  },
+  "POL-CP009-V1-041": {
+    "en": {
+      "options": [
+        "Prime Minister",
+        "Cabinet Secretary",
+        "Vice-President",
+        "Speaker of Lok Sabha"
+      ]
+    },
+    "hi": {
+      "options": [
+        "प्रधानमंत्री",
+        "कैबिनेट सचिव",
+        "उपराष्ट्रपति",
+        "लोकसभा अध्यक्ष"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਪ੍ਰਧਾਨ ਮੰਤਰੀ",
+        "ਕੈਬਨਿਟ ਸਕੱਤਰ",
+        "ਉਪ-ਰਾਸ਼ਟਰਪਤੀ",
+        "ਲੋਕ ਸਭਾ ਦੇ ਸਪੀਕਰ"
+      ]
+    }
+  },
+  "POL-CP009-V1-042": {
+    "en": {
+      "options": [
+        "Union Home Minister",
+        "Prime Minister",
+        "Cabinet Secretary",
+        "Attorney-General for India"
+      ]
+    },
+    "hi": {
+      "options": [
+        "केंद्रीय गृह मंत्री",
+        "प्रधानमंत्री",
+        "कैबिनेट सचिव",
+        "भारत के महान्यायवादी"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਕੇਂਦਰੀ ਗ੍ਰਹਿ ਮੰਤਰੀ",
+        "ਪ੍ਰਧਾਨ ਮੰਤਰੀ",
+        "ਕੈਬਨਿਟ ਸਕੱਤਰ",
+        "ਭਾਰਤ ਦੇ ਅਟਾਰਨੀ ਜਨਰਲ"
+      ]
+    }
+  },
+  "POL-CP009-V1-044": {
+    "en": {
+      "options": [
+        "Article 74",
+        "Article 75",
+        "Article 77",
+        "Article 78"
+      ]
+    },
+    "hi": {
+      "options": [
+        "अनुच्छेद 74",
+        "अनुच्छेद 75",
+        "अनुच्छेद 77",
+        "अनुच्छेद 78"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਅਨੁਛੇਦ 74",
+        "ਅਨੁਛੇਦ 75",
+        "ਅਨੁਛੇਦ 77",
+        "ਅਨੁਛੇਦ 78"
+      ]
+    }
+  },
+  "POL-CP009-V1-045": {
+    "en": {
+      "options": [
+        "Prime Minister",
+        "Union Law Minister",
+        "Attorney-General for India",
+        "Speaker of Lok Sabha"
+      ]
+    },
+    "hi": {
+      "options": [
+        "प्रधानमंत्री",
+        "केंद्रीय विधि मंत्री",
+        "भारत के महान्यायवादी",
+        "लोकसभा अध्यक्ष"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਪ੍ਰਧਾਨ ਮੰਤਰੀ",
+        "ਕੇਂਦਰੀ ਕਾਨੂੰਨ ਮੰਤਰੀ",
+        "ਭਾਰਤ ਦੇ ਅਟਾਰਨੀ ਜਨਰਲ",
+        "ਲੋਕ ਸਭਾ ਦੇ ਸਪੀਕਰ"
+      ]
+    }
+  },
+  "POL-CP009-V1-046": {
+    "en": {
+      "options": [
+        "Rajya Sabha",
+        "Council of Ministers",
+        "Supreme Court",
+        "Inter-State Council"
+      ]
+    },
+    "hi": {
+      "options": [
+        "राज्यसभा",
+        "मंत्रिपरिषद",
+        "सर्वोच्च न्यायालय",
+        "अंतर-राज्य परिषद"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਰਾਜ ਸਭਾ",
+        "ਮੰਤਰੀ ਮੰਡਲ",
+        "ਸੁਪਰੀਮ ਕੋਰਟ",
+        "ਅੰਤਰ-ਰਾਜੀ ਕੌਂਸਲ"
+      ]
+    }
+  },
+  "POL-CP009-V1-047": {
+    "en": {
+      "options": [
+        "Union Home Minister",
+        "Speaker of Lok Sabha",
+        "Prime Minister",
+        "Cabinet Secretary"
+      ]
+    },
+    "hi": {
+      "options": [
+        "केंद्रीय गृह मंत्री",
+        "लोकसभा अध्यक्ष",
+        "प्रधानमंत्री",
+        "कैबिनेट सचिव"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਕੇਂਦਰੀ ਗ੍ਰਹਿ ਮੰਤਰੀ",
+        "ਲੋਕ ਸਭਾ ਦੇ ਸਪੀਕਰ",
+        "ਪ੍ਰਧਾਨ ਮੰਤਰੀ",
+        "ਕੈਬਨਿਟ ਸਕੱਤਰ"
+      ]
+    }
+  },
+  "POL-CP009-V1-048": {
+    "en": {
+      "stem": "Article 78 mainly lays down:",
+      "options": [
+        "The President's power to run ministries directly",
+        "Salaries and allowances of Ministers",
+        "The rights of Ministers in both Houses",
+        "The Prime Minister's duties to keep the President informed"
+      ]
+    },
+    "hi": {
+      "stem": "अनुच्छेद 78 मुख्यतः क्या निर्धारित करता है?",
+      "options": [
+        "मंत्रालयों को सीधे चलाने की राष्ट्रपति की शक्ति",
+        "मंत्रियों के वेतन और भत्ते",
+        "दोनों सदनों में मंत्रियों के अधिकार",
+        "राष्ट्रपति को जानकारी देने के प्रधानमंत्री के कर्तव्य"
+      ],
+      "explanation": "अनुच्छेद 78 राष्ट्रपति को जानकारी माँगने और किसी मंत्री के निर्णय को मंत्रिपरिषद के सामने रखने को कहने की अनुमति देता है; कार्य प्रधानमंत्री के माध्यम से होता है। सही उत्तर: राष्ट्रपति को जानकारी देने के प्रधानमंत्री के कर्तव्य।"
+    },
+    "pa": {
+      "stem": "ਅਨੁਛੇਦ 78 ਮੁੱਖ ਤੌਰ 'ਤੇ ਕੀ ਨਿਰਧਾਰਤ ਕਰਦਾ ਹੈ?",
+      "options": [
+        "ਮੰਤਰਾਲੇ ਸਿੱਧੇ ਚਲਾਉਣ ਦੀ ਰਾਸ਼ਟਰਪਤੀ ਦੀ ਸ਼ਕਤੀ",
+        "ਮੰਤਰੀਆਂ ਦੀ ਤਨਖਾਹ ਅਤੇ ਭੱਤੇ",
+        "ਦੋਵੇਂ ਸਦਨਾਂ ਵਿੱਚ ਮੰਤਰੀਆਂ ਦੇ ਅਧਿਕਾਰ",
+        "ਰਾਸ਼ਟਰਪਤੀ ਨੂੰ ਜਾਣਕਾਰੀ ਦੇਣ ਦੇ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਦੇ ਫ਼ਰਜ਼"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 78 ਰਾਸ਼ਟਰਪਤੀ ਨੂੰ ਜਾਣਕਾਰੀ ਮੰਗਣ ਅਤੇ ਕਿਸੇ ਮੰਤਰੀ ਦੇ ਫ਼ੈਸਲੇ ਨੂੰ ਮੰਤਰੀ ਮੰਡਲ ਅੱਗੇ ਰੱਖਣ ਲਈ ਕਹਿਣ ਦੀ ਇਜਾਜ਼ਤ ਦਿੰਦਾ ਹੈ; ਇਹ ਕੰਮ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਰਾਹੀਂ ਹੁੰਦਾ ਹੈ। ਸਹੀ ਜਵਾਬ: ਰਾਸ਼ਟਰਪਤੀ ਨੂੰ ਜਾਣਕਾਰੀ ਦੇਣ ਦੇ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਦੇ ਫ਼ਰਜ਼।"
+    }
+  },
+  "POL-CP009-V1-049": {
+    "en": {
+      "options": [
+        "Either House of Parliament",
+        "Lok Sabha only",
+        "Rajya Sabha only",
+        "Only the House of which the Minister is a member"
+      ]
+    },
+    "hi": {
+      "stem": "अनुच्छेद 88 के तहत केंद्रीय मंत्री कहाँ बोल सकता है?",
+      "options": [
+        "संसद के किसी भी सदन में",
+        "केवल लोकसभा में",
+        "केवल राज्यसभा में",
+        "केवल उस सदन में जिसका वह सदस्य हो"
+      ],
+      "explanation": "अनुच्छेद 88 मंत्री को दोनों सदनों और संयुक्त बैठक में बोलने व भाग लेने देता है, लेकिन यह प्रावधान स्वयं मतदान का अधिकार नहीं देता। सही उत्तर: संसद के किसी भी सदन में।"
+    },
+    "pa": {
+      "stem": "ਅਨੁਛੇਦ 88 ਅਧੀਨ ਕੇਂਦਰੀ ਮੰਤਰੀ ਕਿੱਥੇ ਬੋਲ ਸਕਦਾ ਹੈ?",
+      "options": [
+        "ਸੰਸਦ ਦੇ ਕਿਸੇ ਵੀ ਸਦਨ ਵਿੱਚ",
+        "ਸਿਰਫ਼ ਲੋਕ ਸਭਾ ਵਿੱਚ",
+        "ਸਿਰਫ਼ ਰਾਜ ਸਭਾ ਵਿੱਚ",
+        "ਸਿਰਫ਼ ਉਸ ਸਦਨ ਵਿੱਚ ਜਿਸ ਦਾ ਉਹ ਮੈਂਬਰ ਹੋਵੇ"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 88 ਮੰਤਰੀ ਨੂੰ ਦੋਵੇਂ ਸਦਨਾਂ ਅਤੇ ਸਾਂਝੀ ਬੈਠਕ ਵਿੱਚ ਬੋਲਣ ਤੇ ਹਿੱਸਾ ਲੈਣ ਦਿੰਦਾ ਹੈ, ਪਰ ਇਹ ਪ੍ਰਬੰਧ ਆਪਣੇ ਆਪ ਵੋਟ ਦਾ ਅਧਿਕਾਰ ਨਹੀਂ ਦਿੰਦਾ। ਸਹੀ ਜਵਾਬ: ਸੰਸਦ ਦੇ ਕਿਸੇ ਵੀ ਸਦਨ ਵਿੱਚ।"
+    }
+  },
+  "POL-CP009-V1-050": {
+    "en": {
+      "stem": "Can a Union Minister take part in a joint sitting of Parliament?",
+      "options": [
+        "No",
+        "Yes",
+        "Only if a member of Lok Sabha",
+        "Only if holding Cabinet rank"
+      ]
+    },
+    "hi": {
+      "options": [
+        "नहीं",
+        "हाँ",
+        "केवल लोकसभा सदस्य होने पर",
+        "केवल कैबिनेट स्तर का होने पर"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਨਹੀਂ",
+        "ਹਾਂ",
+        "ਸਿਰਫ਼ ਲੋਕ ਸਭਾ ਮੈਂਬਰ ਹੋਣ 'ਤੇ",
+        "ਸਿਰਫ਼ ਕੈਬਨਿਟ ਦਰਜੇ ਦਾ ਹੋਣ 'ਤੇ"
+      ]
+    }
+  },
+  "POL-CP009-V1-052": {
+    "en": {
+      "stem": "Does Article 88 by itself give a Minister the right to vote in either House?",
+      "options": [
+        "Yes",
+        "Only in Rajya Sabha",
+        "Only in a joint sitting",
+        "No"
+      ]
+    },
+    "hi": {
+      "options": [
+        "हाँ",
+        "केवल राज्यसभा में",
+        "केवल संयुक्त बैठक में",
+        "नहीं"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਹਾਂ",
+        "ਸਿਰਫ਼ ਰਾਜ ਸਭਾ ਵਿੱਚ",
+        "ਸਿਰਫ਼ ਸਾਂਝੀ ਬੈਠਕ ਵਿੱਚ",
+        "ਨਹੀਂ"
+      ]
+    }
+  },
+  "POL-CP009-V1-053": {
+    "en": {
+      "options": [
+        "Prime Minister and Ministers of Cabinet rank",
+        "Prime Minister and all Union Ministers",
+        "Prime Minister and all Chief Ministers",
+        "President and Prime Minister"
+      ]
+    },
+    "hi": {
+      "options": [
+        "प्रधानमंत्री और कैबिनेट स्तर के मंत्री",
+        "प्रधानमंत्री और सभी केंद्रीय मंत्री",
+        "प्रधानमंत्री और सभी मुख्यमंत्री",
+        "राष्ट्रपति और प्रधानमंत्री"
+      ]
+    },
+    "pa": {
+      "stem": "ਅਨੁਛੇਦ 352 ਲਈ ਕੇਂਦਰੀ ਕੈਬਨਿਟ ਵਿੱਚ ਕੌਣ ਸ਼ਾਮਲ ਹੁੰਦੇ ਹਨ?",
+      "options": [
+        "ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਅਤੇ ਕੈਬਨਿਟ ਦਰਜੇ ਦੇ ਮੰਤਰੀ",
+        "ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਅਤੇ ਸਾਰੇ ਕੇਂਦਰੀ ਮੰਤਰੀ",
+        "ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਅਤੇ ਸਾਰੇ ਮੁੱਖ ਮੰਤਰੀ",
+        "ਰਾਸ਼ਟਰਪਤੀ ਅਤੇ ਪ੍ਰਧਾਨ ਮੰਤਰੀ"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 352(3) ਲਈ ਕੈਬਨਿਟ ਦਾ ਅਰਥ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਅਤੇ ਕੈਬਨਿਟ ਦਰਜੇ ਦੇ ਮੰਤਰੀ ਹਨ; ਇਸ ਲਈ ਕੈਬਨਿਟ ਵੱਡੇ ਮੰਤਰੀ ਮੰਡਲ ਨਾਲੋਂ ਛੋਟਾ ਸਮੂਹ ਹੈ। ਸਹੀ ਜਵਾਬ: ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਅਤੇ ਕੈਬਨਿਟ ਦਰਜੇ ਦੇ ਮੰਤਰੀ।"
+    }
+  },
+  "POL-CP009-V1-054": {
+    "en": {
+      "options": [
+        "Another name for the whole Council of Ministers",
+        "The Cabinet-rank group within the wider Council of Ministers",
+        "A larger body that includes the Council of Ministers",
+        "A parliamentary committee of both Houses"
+      ]
+    },
+    "hi": {
+      "options": [
+        "पूरी मंत्रिपरिषद का दूसरा नाम",
+        "विस्तृत मंत्रिपरिषद के भीतर कैबिनेट स्तर का समूह",
+        "एक बड़ा निकाय जिसमें मंत्रिपरिषद शामिल है",
+        "दोनों सदनों की एक संसदीय समिति"
+      ]
+    },
+    "pa": {
+      "stem": "ਕੈਬਨਿਟ ਅਤੇ ਮੰਤਰੀ ਮੰਡਲ ਦੇ ਸੰਬੰਧ ਨੂੰ ਕਿਹੜਾ ਬਿਆਨ ਸਹੀ ਦੱਸਦਾ ਹੈ?",
+      "options": [
+        "ਪੂਰੇ ਮੰਤਰੀ ਮੰਡਲ ਦਾ ਦੂਜਾ ਨਾਮ",
+        "ਵੱਡੇ ਮੰਤਰੀ ਮੰਡਲ ਦੇ ਅੰਦਰ ਕੈਬਨਿਟ ਦਰਜੇ ਦਾ ਸਮੂਹ",
+        "ਇੱਕ ਵੱਡੀ ਸੰਸਥਾ ਜਿਸ ਵਿੱਚ ਮੰਤਰੀ ਮੰਡਲ ਸ਼ਾਮਲ ਹੈ",
+        "ਦੋਵੇਂ ਸਦਨਾਂ ਦੀ ਇੱਕ ਸੰਸਦੀ ਕਮੇਟੀ"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 352(3) ਲਈ ਕੈਬਨਿਟ ਦਾ ਅਰਥ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਅਤੇ ਕੈਬਨਿਟ ਦਰਜੇ ਦੇ ਮੰਤਰੀ ਹਨ; ਇਸ ਲਈ ਕੈਬਨਿਟ ਵੱਡੇ ਮੰਤਰੀ ਮੰਡਲ ਨਾਲੋਂ ਛੋਟਾ ਸਮੂਹ ਹੈ। ਸਹੀ ਜਵਾਬ: ਵੱਡੇ ਮੰਤਰੀ ਮੰਡਲ ਦੇ ਅੰਦਰ ਕੈਬਨਿਟ ਦਰਜੇ ਦਾ ਸਮੂਹ।"
+    }
+  },
+  "POL-CP009-V1-055": {
+    "en": {
+      "options": [
+        "Article 74(1)",
+        "Article 75(1)",
+        "Article 352(3)",
+        "Article 77(3)"
+      ]
+    },
+    "hi": {
+      "options": [
+        "अनुच्छेद 74(1)",
+        "अनुच्छेद 75(1)",
+        "अनुच्छेद 352(3)",
+        "अनुच्छेद 77(3)"
+      ]
+    },
+    "pa": {
+      "stem": "ਕੇਂਦਰੀ ਕੈਬਨਿਟ ਦੀ ਸੰਵਿਧਾਨਕ ਪਰਿਭਾਸ਼ਾ ਕਿਹੜੇ ਅਨੁਛੇਦ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਅਨੁਛੇਦ 74(1)",
+        "ਅਨੁਛੇਦ 75(1)",
+        "ਅਨੁਛੇਦ 352(3)",
+        "ਅਨੁਛੇਦ 77(3)"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 352(3) ਲਈ ਕੈਬਨਿਟ ਦਾ ਅਰਥ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਅਤੇ ਕੈਬਨਿਟ ਦਰਜੇ ਦੇ ਮੰਤਰੀ ਹਨ; ਇਸ ਲਈ ਕੈਬਨਿਟ ਵੱਡੇ ਮੰਤਰੀ ਮੰਡਲ ਨਾਲੋਂ ਛੋਟਾ ਸਮੂਹ ਹੈ। ਸਹੀ ਜਵਾਬ: ਅਨੁਛੇਦ 352(3)।"
+    }
+  },
+  "POL-CP009-V1-056": {
+    "en": {
+      "options": [
+        "Larger",
+        "Exactly the same size",
+        "Entirely separate from it",
+        "Smaller"
+      ]
+    },
+    "hi": {
+      "options": [
+        "बड़ी",
+        "बिल्कुल बराबर",
+        "उससे पूरी तरह अलग",
+        "छोटी"
+      ],
+      "explanation": "अनुच्छेद 352(3) के लिए कैबिनेट का अर्थ प्रधानमंत्री और कैबिनेट स्तर के मंत्री हैं; इसलिए कैबिनेट व्यापक मंत्रिपरिषद से छोटा समूह है। सही उत्तर: छोटी।"
+    },
+    "pa": {
+      "stem": "ਮੰਤਰੀ ਮੰਡਲ ਦੀ ਤੁਲਨਾ ਵਿੱਚ ਕੈਬਨਿਟ ਕਿਹੋ ਜਿਹੀ ਹੈ?",
+      "options": [
+        "ਵੱਡੀ",
+        "ਬਿਲਕੁਲ ਬਰਾਬਰ",
+        "ਉਸ ਤੋਂ ਪੂਰੀ ਤਰ੍ਹਾਂ ਵੱਖਰੀ",
+        "ਛੋਟੀ"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 352(3) ਲਈ ਕੈਬਨਿਟ ਦਾ ਅਰਥ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਅਤੇ ਕੈਬਨਿਟ ਦਰਜੇ ਦੇ ਮੰਤਰੀ ਹਨ; ਇਸ ਲਈ ਕੈਬਨਿਟ ਵੱਡੇ ਮੰਤਰੀ ਮੰਡਲ ਨਾਲੋਂ ਛੋਟਾ ਸਮੂਹ ਹੈ। ਸਹੀ ਜਵਾਬ: ਛੋਟੀ।"
+    }
+  },
+  "POL-CP009-V1-057": {
+    "en": {
+      "options": [
+        "Tenth Schedule",
+        "Seventh Schedule",
+        "Eighth Schedule",
+        "Ninth Schedule"
+      ]
+    },
+    "hi": {
+      "options": [
+        "दसवीं अनुसूची",
+        "सातवीं अनुसूची",
+        "आठवीं अनुसूची",
+        "नौवीं अनुसूची"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਦਸਵੀਂ ਅਨੁਸੂਚੀ",
+        "ਸੱਤਵੀਂ ਅਨੁਸੂਚੀ",
+        "ਅੱਠਵੀਂ ਅਨੁਸੂਚੀ",
+        "ਨੌਵੀਂ ਅਨੁਸੂਚੀ"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 75(1B) ਅਨੁਸਾਰ ਦਸਵੀਂ ਅਨੁਸੂਚੀ ਦੇ ਪੈਰਾ 2 ਵਾਲੀ ਦਲ-ਬਦਲ ਅਯੋਗਤਾ ਨੂੰ ਕੁਝ ਸਮੇਂ ਲਈ ਮੰਤਰੀ ਬਣਨ ਦੀ ਯੋਗਤਾ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਸਹੀ ਜਵਾਬ: ਦਸਵੀਂ ਅਨੁਸੂਚੀ।"
+    }
+  },
+  "POL-CP009-V1-058": {
+    "en": {
+      "options": [
+        "Forty-second Amendment",
+        "Ninety-first Amendment",
+        "Fifty-second Amendment",
+        "Sixty-first Amendment"
+      ]
+    },
+    "hi": {
+      "options": [
+        "42वाँ संविधान संशोधन",
+        "91वाँ संविधान संशोधन",
+        "52वाँ संविधान संशोधन",
+        "61वाँ संविधान संशोधन"
+      ]
+    },
+    "pa": {
+      "options": [
+        "42ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ",
+        "91ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ",
+        "52ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ",
+        "61ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 75(1B) ਅਨੁਸਾਰ ਦਸਵੀਂ ਅਨੁਸੂਚੀ ਦੇ ਪੈਰਾ 2 ਵਾਲੀ ਦਲ-ਬਦਲ ਅਯੋਗਤਾ ਨੂੰ ਕੁਝ ਸਮੇਂ ਲਈ ਮੰਤਰੀ ਬਣਨ ਦੀ ਯੋਗਤਾ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਸਹੀ ਜਵਾਬ: 91ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ।"
+    }
+  },
+  "POL-CP009-V1-059": {
+    "en": {
+      "options": [
+        "Governor",
+        "Election Commissioner",
+        "Minister",
+        "Member of a political party"
+      ]
+    },
+    "hi": {
+      "options": [
+        "राज्यपाल",
+        "निर्वाचन आयुक्त",
+        "मंत्री",
+        "किसी राजनीतिक दल का सदस्य"
+      ]
+    },
+    "pa": {
+      "stem": "ਦਸਵੀਂ ਅਨੁਸੂਚੀ ਦੇ ਪੈਰਾ 2 ਅਨੁਸਾਰ ਅਯੋਗ ਮੈਂਬਰ ਕਿਸ ਅਹੁਦੇ ਲਈ ਵੀ ਅਸਥਾਈ ਤੌਰ 'ਤੇ ਅਯੋਗ ਹੋ ਸਕਦਾ ਹੈ?",
+      "options": [
+        "ਰਾਜਪਾਲ",
+        "ਚੋਣ ਕਮਿਸ਼ਨਰ",
+        "ਮੰਤਰੀ",
+        "ਕਿਸੇ ਸਿਆਸੀ ਪਾਰਟੀ ਦਾ ਮੈਂਬਰ"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 75(1B) ਅਨੁਸਾਰ ਦਸਵੀਂ ਅਨੁਸੂਚੀ ਦੇ ਪੈਰਾ 2 ਵਾਲੀ ਦਲ-ਬਦਲ ਅਯੋਗਤਾ ਨੂੰ ਕੁਝ ਸਮੇਂ ਲਈ ਮੰਤਰੀ ਬਣਨ ਦੀ ਯੋਗਤਾ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਸਹੀ ਜਵਾਬ: ਮੰਤਰੀ।"
+    }
+  },
+  "POL-CP009-V1-060": {
+    "en": {
+      "options": [
+        "Limit on the size of the Council of Ministers",
+        "Salaries and allowances of Ministers",
+        "Oaths of office and secrecy of Ministers",
+        "Bar on becoming a Minister after disqualification for defection"
+      ]
+    },
+    "hi": {
+      "options": [
+        "मंत्रिपरिषद के आकार की सीमा",
+        "मंत्रियों के वेतन और भत्ते",
+        "मंत्रियों की पद और गोपनीयता की शपथ",
+        "दल-बदल से अयोग्य होने पर मंत्री बनने पर रोक"
+      ],
+      "explanation": "अनुच्छेद 75(1B) दसवीं अनुसूची के पैरा 2 के तहत दल-बदल अयोग्यता को कुछ समय के लिए मंत्री बनने की पात्रता से जोड़ता है। सही उत्तर: दल-बदल से अयोग्य होने पर मंत्री बनने पर रोक।"
+    },
+    "pa": {
+      "options": [
+        "ਮੰਤਰੀ ਮੰਡਲ ਦੇ ਆਕਾਰ ਦੀ ਹੱਦ",
+        "ਮੰਤਰੀਆਂ ਦੀ ਤਨਖਾਹ ਅਤੇ ਭੱਤੇ",
+        "ਮੰਤਰੀਆਂ ਦੀ ਅਹੁਦੇ ਅਤੇ ਗੁਪਤਤਾ ਦੀ ਸਹੁੰ",
+        "ਦਲ-ਬਦਲ ਕਰਕੇ ਅਯੋਗ ਹੋਣ 'ਤੇ ਮੰਤਰੀ ਬਣਨ 'ਤੇ ਰੋਕ"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 75(1B) ਅਨੁਸਾਰ ਦਸਵੀਂ ਅਨੁਸੂਚੀ ਦੇ ਪੈਰਾ 2 ਵਾਲੀ ਦਲ-ਬਦਲ ਅਯੋਗਤਾ ਨੂੰ ਕੁਝ ਸਮੇਂ ਲਈ ਮੰਤਰੀ ਬਣਨ ਦੀ ਯੋਗਤਾ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਸਹੀ ਜਵਾਬ: ਦਲ-ਬਦਲ ਕਰਕੇ ਅਯੋਗ ਹੋਣ 'ਤੇ ਮੰਤਰੀ ਬਣਨ 'ਤੇ ਰੋਕ।"
+    }
+  },
+  "POL-CP009-V1-061": {
+    "en": {
+      "options": [
+        "Parliament",
+        "President",
+        "Prime Minister",
+        "Finance Commission"
+      ]
+    },
+    "hi": {
+      "options": [
+        "संसद",
+        "राष्ट्रपति",
+        "प्रधानमंत्री",
+        "वित्त आयोग"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਸੰਸਦ",
+        "ਰਾਸ਼ਟਰਪਤੀ",
+        "ਪ੍ਰਧਾਨ ਮੰਤਰੀ",
+        "ਵਿੱਤ ਕਮਿਸ਼ਨ"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 75 ਅਨੁਸਾਰ ਸੰਸਦ ਕਾਨੂੰਨ ਰਾਹੀਂ ਕੇਂਦਰੀ ਮੰਤਰੀਆਂ ਦੀ ਤਨਖਾਹ ਅਤੇ ਭੱਤੇ ਤੈਅ ਕਰ ਸਕਦੀ ਹੈ; ਤਦ ਤੱਕ ਦੂਜੀ ਅਨੁਸੂਚੀ ਦਾ ਹਵਾਲਾ ਲਾਗੂ ਹੁੰਦਾ ਹੈ। ਸਹੀ ਜਵਾਬ: ਸੰਸਦ।"
+    }
+  },
+  "POL-CP009-V1-062": {
+    "en": {
+      "options": [
+        "Third Schedule",
+        "Second Schedule",
+        "Fourth Schedule",
+        "Seventh Schedule"
+      ]
+    },
+    "hi": {
+      "options": [
+        "तीसरी अनुसूची",
+        "दूसरी अनुसूची",
+        "चौथी अनुसूची",
+        "सातवीं अनुसूची"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਤੀਜੀ ਅਨੁਸੂਚੀ",
+        "ਦੂਜੀ ਅਨੁਸੂਚੀ",
+        "ਚੌਥੀ ਅਨੁਸੂਚੀ",
+        "ਸੱਤਵੀਂ ਅਨੁਸੂਚੀ"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 75 ਅਨੁਸਾਰ ਸੰਸਦ ਕਾਨੂੰਨ ਰਾਹੀਂ ਕੇਂਦਰੀ ਮੰਤਰੀਆਂ ਦੀ ਤਨਖਾਹ ਅਤੇ ਭੱਤੇ ਤੈਅ ਕਰ ਸਕਦੀ ਹੈ; ਤਦ ਤੱਕ ਦੂਜੀ ਅਨੁਸੂਚੀ ਦਾ ਹਵਾਲਾ ਲਾਗੂ ਹੁੰਦਾ ਹੈ। ਸਹੀ ਜਵਾਬ: ਦੂਜੀ ਅਨੁਸੂਚੀ।"
+    }
+  },
+  "POL-CP009-V1-063": {
+    "en": {
+      "options": [
+        "Article 74",
+        "Article 77",
+        "Article 75",
+        "Article 78"
+      ]
+    },
+    "hi": {
+      "options": [
+        "अनुच्छेद 74",
+        "अनुच्छेद 77",
+        "अनुच्छेद 75",
+        "अनुच्छेद 78"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਅਨੁਛੇਦ 74",
+        "ਅਨੁਛੇਦ 77",
+        "ਅਨੁਛੇਦ 75",
+        "ਅਨੁਛੇਦ 78"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 75 ਅਨੁਸਾਰ ਸੰਸਦ ਕਾਨੂੰਨ ਰਾਹੀਂ ਕੇਂਦਰੀ ਮੰਤਰੀਆਂ ਦੀ ਤਨਖਾਹ ਅਤੇ ਭੱਤੇ ਤੈਅ ਕਰ ਸਕਦੀ ਹੈ; ਤਦ ਤੱਕ ਦੂਜੀ ਅਨੁਸੂਚੀ ਦਾ ਹਵਾਲਾ ਲਾਗੂ ਹੁੰਦਾ ਹੈ। ਸਹੀ ਜਵਾਬ: ਅਨੁਛੇਦ 75।"
+    }
+  },
+  "POL-CP009-V1-064": {
+    "en": {
+      "stem": "Does the President alone fix the salaries of Union Ministers under Article 75?",
+      "options": [
+        "Yes",
+        "Only for Cabinet Ministers",
+        "Only for Ministers of State",
+        "No"
+      ]
+    },
+    "hi": {
+      "options": [
+        "हाँ",
+        "केवल कैबिनेट मंत्रियों का",
+        "केवल राज्य मंत्रियों का",
+        "नहीं"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਹਾਂ",
+        "ਸਿਰਫ਼ ਕੈਬਨਿਟ ਮੰਤਰੀਆਂ ਦੀ",
+        "ਸਿਰਫ਼ ਰਾਜ ਮੰਤਰੀਆਂ ਦੀ",
+        "ਨਹੀਂ"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 75 ਅਨੁਸਾਰ ਸੰਸਦ ਕਾਨੂੰਨ ਰਾਹੀਂ ਕੇਂਦਰੀ ਮੰਤਰੀਆਂ ਦੀ ਤਨਖਾਹ ਅਤੇ ਭੱਤੇ ਤੈਅ ਕਰ ਸਕਦੀ ਹੈ; ਤਦ ਤੱਕ ਦੂਜੀ ਅਨੁਸੂਚੀ ਦਾ ਹਵਾਲਾ ਲਾਗੂ ਹੁੰਦਾ ਹੈ। ਸਹੀ ਜਵਾਬ: ਨਹੀਂ।"
+    }
+  },
+  "POL-CP009-V1-069": {
+    "en": {
+      "options": [
+        "President; Prime Minister",
+        "President; Speaker of Lok Sabha",
+        "Lok Sabha; President",
+        "Vice-President; Prime Minister"
+      ]
+    },
+    "hi": {
+      "stem": "प्रधानमंत्री को कौन नियुक्त करता है और अन्य मंत्रियों की नियुक्ति किसकी सलाह पर होती है?",
+      "options": [
+        "राष्ट्रपति; प्रधानमंत्री",
+        "राष्ट्रपति; लोकसभा अध्यक्ष",
+        "लोकसभा; राष्ट्रपति",
+        "उपराष्ट्रपति; प्रधानमंत्री"
+      ]
+    },
+    "pa": {
+      "stem": "ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਨੂੰ ਕੌਣ ਨਿਯੁਕਤ ਕਰਦਾ ਹੈ ਅਤੇ ਹੋਰ ਮੰਤਰੀਆਂ ਦੀ ਨਿਯੁਕਤੀ ਕਿਸ ਦੀ ਸਲਾਹ 'ਤੇ ਹੁੰਦੀ ਹੈ?",
+      "options": [
+        "ਰਾਸ਼ਟਰਪਤੀ; ਪ੍ਰਧਾਨ ਮੰਤਰੀ",
+        "ਰਾਸ਼ਟਰਪਤੀ; ਲੋਕ ਸਭਾ ਸਪੀਕਰ",
+        "ਲੋਕ ਸਭਾ; ਰਾਸ਼ਟਰਪਤੀ",
+        "ਉਪ-ਰਾਸ਼ਟਰਪਤੀ; ਪ੍ਰਧਾਨ ਮੰਤਰੀ"
+      ]
+    }
+  },
+  "POL-CP009-V1-070": {
+    "en": {
+      "options": [
+        "Not binding on the President",
+        "Binding on the President",
+        "Binding only if Lok Sabha approves it",
+        "Open to being returned a second time"
+      ]
+    },
+    "hi": {
+      "options": [
+        "राष्ट्रपति पर बाध्यकारी नहीं",
+        "राष्ट्रपति पर बाध्यकारी",
+        "केवल लोकसभा की स्वीकृति पर बाध्यकारी",
+        "दूसरी बार लौटाई जा सकती है"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਰਾਸ਼ਟਰਪਤੀ ਲਈ ਮੰਨਣਾ ਲਾਜ਼ਮੀ ਨਹੀਂ",
+        "ਰਾਸ਼ਟਰਪਤੀ ਲਈ ਮੰਨਣਾ ਲਾਜ਼ਮੀ",
+        "ਸਿਰਫ਼ ਲੋਕ ਸਭਾ ਦੀ ਪ੍ਰਵਾਨਗੀ 'ਤੇ ਲਾਜ਼ਮੀ",
+        "ਦੂਜੀ ਵਾਰ ਵਾਪਸ ਭੇਜੀ ਜਾ ਸਕਦੀ ਹੈ"
+      ]
+    }
+  },
+  "POL-CP009-V1-071": {
+    "en": {
+      "stem": "The Council's collective responsibility and the Prime Minister's information duties are owed, respectively, to:",
+      "options": [
+        "Rajya Sabha and the President",
+        "The President and Lok Sabha",
+        "Lok Sabha and the President",
+        "Lok Sabha and Rajya Sabha"
+      ]
+    },
+    "hi": {
+      "options": [
+        "राज्यसभा और राष्ट्रपति",
+        "राष्ट्रपति और लोकसभा",
+        "लोकसभा और राष्ट्रपति",
+        "लोकसभा और राज्यसभा"
+      ],
+      "explanation": "मंत्रिपरिषद सामूहिक रूप से लोकसभा के प्रति उत्तरदायी है, जबकि अनुच्छेद 78 प्रधानमंत्री के राष्ट्रपति के प्रति सूचना-संबंधी कर्तव्य तय करता है। सही उत्तर: लोकसभा और राष्ट्रपति।"
+    },
+    "pa": {
+      "options": [
+        "ਰਾਜ ਸਭਾ ਅਤੇ ਰਾਸ਼ਟਰਪਤੀ",
+        "ਰਾਸ਼ਟਰਪਤੀ ਅਤੇ ਲੋਕ ਸਭਾ",
+        "ਲੋਕ ਸਭਾ ਅਤੇ ਰਾਸ਼ਟਰਪਤੀ",
+        "ਲੋਕ ਸਭਾ ਅਤੇ ਰਾਜ ਸਭਾ"
+      ],
+      "explanation": "ਮੰਤਰੀ ਮੰਡਲ ਸਮੂਹਕ ਤੌਰ 'ਤੇ ਲੋਕ ਸਭਾ ਪ੍ਰਤੀ ਜ਼ਿੰਮੇਵਾਰ ਹੈ, ਜਦਕਿ ਅਨੁਛੇਦ 78 ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਦੇ ਰਾਸ਼ਟਰਪਤੀ ਪ੍ਰਤੀ ਜਾਣਕਾਰੀ-ਸਬੰਧੀ ਫ਼ਰਜ਼ ਤੈਅ ਕਰਦਾ ਹੈ। ਸਹੀ ਜਵਾਬ: ਲੋਕ ਸਭਾ ਅਤੇ ਰਾਸ਼ਟਰਪਤੀ।"
+    }
+  },
+  "POL-CP009-V1-072": {
+    "en": {
+      "options": [
+        "The Council of Ministers is a smaller group within the Cabinet",
+        "The Cabinet and the Council of Ministers have the same members",
+        "The Cabinet consists only of Ministers of State",
+        "The Cabinet is a smaller group within the Council of Ministers"
+      ]
+    },
+    "hi": {
+      "options": [
+        "मंत्रिपरिषद कैबिनेट के भीतर एक छोटा समूह है",
+        "कैबिनेट और मंत्रिपरिषद के सदस्य एक ही होते हैं",
+        "कैबिनेट में केवल राज्य मंत्री होते हैं",
+        "कैबिनेट मंत्रिपरिषद के भीतर एक छोटा समूह है"
+      ],
+      "explanation": "कैबिनेट व्यापक मंत्रिपरिषद के भीतर कैबिनेट स्तर के मंत्रियों का छोटा समूह है; इसलिए दोनों एक ही निकाय नहीं हैं। सही उत्तर: कैबिनेट मंत्रिपरिषद के भीतर एक छोटा समूह है।"
+    },
+    "pa": {
+      "stem": "ਕੈਬਨਿਟ ਅਤੇ ਮੰਤਰੀ ਮੰਡਲ ਵਿੱਚ ਸਹੀ ਫ਼ਰਕ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਮੰਤਰੀ ਮੰਡਲ ਕੈਬਨਿਟ ਦੇ ਅੰਦਰ ਇੱਕ ਛੋਟਾ ਸਮੂਹ ਹੈ",
+        "ਕੈਬਨਿਟ ਅਤੇ ਮੰਤਰੀ ਮੰਡਲ ਦੇ ਮੈਂਬਰ ਇੱਕੋ ਹੁੰਦੇ ਹਨ",
+        "ਕੈਬਨਿਟ ਵਿੱਚ ਸਿਰਫ਼ ਰਾਜ ਮੰਤਰੀ ਹੁੰਦੇ ਹਨ",
+        "ਕੈਬਨਿਟ ਮੰਤਰੀ ਮੰਡਲ ਦੇ ਅੰਦਰ ਇੱਕ ਛੋਟਾ ਸਮੂਹ ਹੈ"
+      ],
+      "explanation": "ਕੈਬਨਿਟ ਵੱਡੇ ਮੰਤਰੀ ਮੰਡਲ ਦੇ ਅੰਦਰ ਕੈਬਨਿਟ ਦਰਜੇ ਦੇ ਮੰਤਰੀਆਂ ਦਾ ਛੋਟਾ ਸਮੂਹ ਹੈ; ਇਸ ਲਈ ਦੋਵੇਂ ਇੱਕੋ ਸਮੂਹ ਨਹੀਂ ਹਨ। ਸਹੀ ਜਵਾਬ: ਕੈਬਨਿਟ ਮੰਤਰੀ ਮੰਡਲ ਦੇ ਅੰਦਰ ਇੱਕ ਛੋਟਾ ਸਮੂਹ ਹੈ।"
+    }
+  },
+  "POL-CP012-V3-001": {
+    "en": {
+      "options": [
+        "Article 124",
+        "Article 126",
+        "Article 129",
+        "Article 131"
+      ]
+    },
+    "hi": {
+      "options": [
+        "अनुच्छेद 124",
+        "अनुच्छेद 126",
+        "अनुच्छेद 129",
+        "अनुच्छेद 131"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਅਨੁਛੇਦ 124",
+        "ਅਨੁਛੇਦ 126",
+        "ਅਨੁਛੇਦ 129",
+        "ਅਨੁਛੇਦ 131"
+      ]
+    }
+  },
+  "POL-CP012-V3-002": {
+    "en": {
+      "options": [
+        "Article 124",
+        "Article 129",
+        "Article 137",
+        "Article 143"
+      ]
+    },
+    "hi": {
+      "options": [
+        "अनुच्छेद 124",
+        "अनुच्छेद 129",
+        "अनुच्छेद 137",
+        "अनुच्छेद 143"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਅਨੁਛੇਦ 124",
+        "ਅਨੁਛੇਦ 129",
+        "ਅਨੁਛੇਦ 137",
+        "ਅਨੁਛੇਦ 143"
+      ]
+    }
+  },
+  "POL-CP012-V3-003": {
+    "en": {
+      "options": [
+        "Article 132",
+        "Article 136",
+        "Article 131",
+        "Article 143"
+      ]
+    },
+    "hi": {
+      "options": [
+        "अनुच्छेद 132",
+        "अनुच्छेद 136",
+        "अनुच्छेद 131",
+        "अनुच्छेद 143"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਅਨੁਛੇਦ 132",
+        "ਅਨੁਛੇਦ 136",
+        "ਅਨੁਛੇਦ 131",
+        "ਅਨੁਛੇਦ 143"
+      ]
+    }
+  },
+  "POL-CP012-V3-004": {
+    "en": {
+      "options": [
+        "Article 131",
+        "Article 137",
+        "Article 141",
+        "Article 136"
+      ]
+    },
+    "hi": {
+      "options": [
+        "अनुच्छेद 131",
+        "अनुच्छेद 137",
+        "अनुच्छेद 141",
+        "अनुच्छेद 136"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਅਨੁਛੇਦ 131",
+        "ਅਨੁਛੇਦ 137",
+        "ਅਨੁਛੇਦ 141",
+        "ਅਨੁਛੇਦ 136"
+      ]
+    }
+  },
+  "POL-CP012-V3-030": {
+    "en": {
+      "options": [
+        "Such disputes come to it only on appeal from a High Court",
+        "Such disputes begin directly in the Supreme Court",
+        "The President refers such disputes for advice",
+        "The Court reviews its own earlier judgments"
+      ]
+    },
+    "hi": {
+      "options": [
+        "ऐसे विवाद केवल उच्च न्यायालय से अपील में आते हैं",
+        "ऐसे विवाद सीधे सर्वोच्च न्यायालय में शुरू होते हैं",
+        "राष्ट्रपति ऐसे विवाद सलाह के लिए भेजता है",
+        "न्यायालय अपने ही पुराने निर्णयों पर पुनर्विचार करता है"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਅਜਿਹੇ ਝਗੜੇ ਸਿਰਫ਼ ਹਾਈ ਕੋਰਟ ਤੋਂ ਅਪੀਲ ਵਿੱਚ ਆਉਂਦੇ ਹਨ",
+        "ਅਜਿਹੇ ਝਗੜੇ ਸਿੱਧੇ ਸੁਪਰੀਮ ਕੋਰਟ ਵਿੱਚ ਸ਼ੁਰੂ ਹੁੰਦੇ ਹਨ",
+        "ਰਾਸ਼ਟਰਪਤੀ ਅਜਿਹੇ ਝਗੜੇ ਸਲਾਹ ਲਈ ਭੇਜਦਾ ਹੈ",
+        "ਅਦਾਲਤ ਆਪਣੇ ਹੀ ਪੁਰਾਣੇ ਫ਼ੈਸਲਿਆਂ 'ਤੇ ਮੁੜ ਵਿਚਾਰ ਕਰਦੀ ਹੈ"
+      ]
+    }
+  },
+  "POL-CP012-V3-061": {
+    "en": {
+      "options": [
+        "Article 32",
+        "Article 131",
+        "Article 136",
+        "Article 226"
+      ]
+    },
+    "hi": {
+      "options": [
+        "अनुच्छेद 32",
+        "अनुच्छेद 131",
+        "अनुच्छेद 136",
+        "अनुच्छेद 226"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਅਨੁਛੇਦ 32",
+        "ਅਨੁਛੇਦ 131",
+        "ਅਨੁਛੇਦ 136",
+        "ਅਨੁਛੇਦ 226"
+      ]
+    }
+  },
+  "POL-CP012-V3-063": {
+    "en": {
+      "options": [
+        "Article 131 enforces Fundamental Rights; Article 32 covers disputes between governments",
+        "Article 131 covers presidential references; Article 32 covers appeals from High Courts",
+        "Article 131 covers disputes between governments; Article 32 enforces Fundamental Rights",
+        "Article 131 covers review of judgments; Article 32 covers contempt of court"
+      ]
+    },
+    "hi": {
+      "options": [
+        "अनुच्छेद 131 मौलिक अधिकार लागू कराता है; अनुच्छेद 32 सरकारों के बीच के विवादों के लिए है",
+        "अनुच्छेद 131 राष्ट्रपति के संदर्भों के लिए है; अनुच्छेद 32 उच्च न्यायालयों से अपील के लिए है",
+        "अनुच्छेद 131 सरकारों के बीच के विवादों के लिए है; अनुच्छेद 32 मौलिक अधिकार लागू कराता है",
+        "अनुच्छेद 131 निर्णयों के पुनर्विलोकन के लिए है; अनुच्छेद 32 न्यायालय की अवमानना के लिए है"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਅਨੁਛੇਦ 131 ਮੂਲ ਅਧਿਕਾਰ ਲਾਗੂ ਕਰਵਾਉਂਦਾ ਹੈ; ਅਨੁਛੇਦ 32 ਸਰਕਾਰਾਂ ਵਿਚਕਾਰ ਝਗੜਿਆਂ ਲਈ ਹੈ",
+        "ਅਨੁਛੇਦ 131 ਰਾਸ਼ਟਰਪਤੀ ਦੇ ਹਵਾਲਿਆਂ ਲਈ ਹੈ; ਅਨੁਛੇਦ 32 ਹਾਈ ਕੋਰਟਾਂ ਤੋਂ ਅਪੀਲ ਲਈ ਹੈ",
+        "ਅਨੁਛੇਦ 131 ਸਰਕਾਰਾਂ ਵਿਚਕਾਰ ਝਗੜਿਆਂ ਲਈ ਹੈ; ਅਨੁਛੇਦ 32 ਮੂਲ ਅਧਿਕਾਰ ਲਾਗੂ ਕਰਵਾਉਂਦਾ ਹੈ",
+        "ਅਨੁਛੇਦ 131 ਫ਼ੈਸਲਿਆਂ ਦੀ ਮੁੜ-ਸਮੀਖਿਆ ਲਈ ਹੈ; ਅਨੁਛੇਦ 32 ਅਦਾਲਤ ਦੀ ਮਾਣਹਾਨੀ ਲਈ ਹੈ"
+      ]
+    }
+  },
+  "POL-CP012-V3-067": {
+    "en": {
+      "options": [
+        "The Supreme Court upheld the NJAC, so the text remains in force",
+        "The NJAC now appoints only High Court Judges",
+        "The amended text is kept, with footnotes noting that it was struck down",
+        "Parliament re-enacted the NJAC after the judgment"
+      ]
+    },
+    "hi": {
+      "options": [
+        "सर्वोच्च न्यायालय ने आयोग को वैध माना, इसलिए पाठ लागू है",
+        "आयोग अब केवल उच्च न्यायालय के न्यायाधीश नियुक्त करता है",
+        "संशोधित पाठ रखा गया है और फुटनोट बताते हैं कि उसे रद्द किया गया",
+        "निर्णय के बाद संसद ने आयोग को फिर से बनाया"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਸੁਪਰੀਮ ਕੋਰਟ ਨੇ ਕਮਿਸ਼ਨ ਨੂੰ ਸਹੀ ਠਹਿਰਾਇਆ, ਇਸ ਲਈ ਪਾਠ ਲਾਗੂ ਹੈ",
+        "ਕਮਿਸ਼ਨ ਹੁਣ ਸਿਰਫ਼ ਹਾਈ ਕੋਰਟ ਦੇ ਨਿਆਂਧੀਸ਼ ਨਿਯੁਕਤ ਕਰਦਾ ਹੈ",
+        "ਸੋਧਿਆ ਪਾਠ ਰੱਖਿਆ ਗਿਆ ਹੈ ਅਤੇ ਫੁੱਟਨੋਟ ਦੱਸਦੇ ਹਨ ਕਿ ਉਹ ਰੱਦ ਕੀਤਾ ਗਿਆ",
+        "ਫ਼ੈਸਲੇ ਤੋਂ ਬਾਅਦ ਸੰਸਦ ਨੇ ਕਮਿਸ਼ਨ ਨੂੰ ਮੁੜ ਬਣਾਇਆ"
+      ]
+    }
+  },
+  "POL-CP012-V3-075": {
+    "en": {
+      "options": [
+        "It is limited to constitutional interpretation",
+        "It needs a presidential reference",
+        "It is broader and discretionary",
+        "It is available only in criminal cases"
+      ]
+    },
+    "hi": {
+      "options": [
+        "यह संविधान की व्याख्या तक सीमित है",
+        "इसके लिए राष्ट्रपति का संदर्भ चाहिए",
+        "यह अधिक व्यापक और विवेकाधीन है",
+        "यह केवल आपराधिक मामलों में मिलती है"
+      ]
+    },
+    "pa": {
+      "options": [
+        "ਇਹ ਸੰਵਿਧਾਨ ਦੀ ਵਿਆਖਿਆ ਤੱਕ ਸੀਮਿਤ ਹੈ",
+        "ਇਸ ਲਈ ਰਾਸ਼ਟਰਪਤੀ ਦਾ ਹਵਾਲਾ ਚਾਹੀਦਾ ਹੈ",
+        "ਇਹ ਵਧੇਰੇ ਵਿਆਪਕ ਅਤੇ ਅਖ਼ਤਿਆਰੀ ਹੈ",
+        "ਇਹ ਸਿਰਫ਼ ਫ਼ੌਜਦਾਰੀ ਮਾਮਲਿਆਂ ਵਿੱਚ ਮਿਲਦੀ ਹੈ"
+      ]
+    }
+  },
+  "POL-CP017-V2-066": {
+    "en": {
+      "stem": "Which of the following is NOT shared with the States under Article 270?",
+      "options": [
+        "Corporation tax",
+        "Article 271 surcharge",
+        "Tax on non-agricultural income",
+        "Union excise duty"
+      ]
+    },
+    "hi": {
+      "stem": "इनमें से कौन-सा अनुच्छेद 270 के तहत राज्यों के साथ साझा नहीं किया जाता?",
+      "options": [
+        "निगम कर",
+        "अनुच्छेद 271 का अधिभार",
+        "गैर-कृषि आय पर कर",
+        "संघ का उत्पाद शुल्क"
+      ]
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਅਨੁਛੇਦ 270 ਹੇਠ ਰਾਜਾਂ ਨਾਲ ਸਾਂਝਾ ਨਹੀਂ ਕੀਤਾ ਜਾਂਦਾ?",
+      "options": [
+        "ਕਾਰਪੋਰੇਸ਼ਨ ਟੈਕਸ",
+        "ਅਨੁਛੇਦ 271 ਦਾ ਸਰਚਾਰਜ",
+        "ਗੈਰ-ਖੇਤੀਬਾੜੀ ਆਮਦਨ 'ਤੇ ਟੈਕਸ",
+        "ਕੇਂਦਰੀ ਆਬਕਾਰੀ ਡਿਊਟੀ"
+      ]
+    }
+  }
+}
