@@ -99,10 +99,11 @@ function nativeApprovalError(error:unknown):string {
   return `${prefix} [${code}${error.status?' · HTTP '+error.status:''}]`;
 }
 
-function ManualLocaleCreator({ language,source,busy,onSave }: {
+function ManualLocaleCreator({ language,source,busy,onSave,onEditing }: {
   language:'hi'|'pa';
   source:NativeReviewQuestion;
   busy:boolean;
+  onEditing:(editing:boolean)=>void;
   onSave:(question:NativeReviewQuestion,reason:string,expectedRevision:number)=>Promise<void>;
 }) {
   const [open,setOpen]=useState(false);
@@ -112,7 +113,7 @@ function ManualLocaleCreator({ language,source,busy,onSave }: {
   const [reason,setReason]=useState('Manual translation after approved English correction');
   return <div className="mt-3">
     {!open ? <Button type="button" size="sm" variant="outline"
-      onClick={()=>setOpen(true)}>Create manual {language.toUpperCase()} translation</Button> :
+      disabled={busy} onClick={()=>{setOpen(true);onEditing(true);}}>Create manual {language.toUpperCase()} translation</Button> :
       <div lang={language} className="space-y-3">
         <label className="block text-xs font-medium">Translated question
           <Textarea className="mt-1" rows={3} value={stem} onChange={e=>setStem(e.target.value)}/>
@@ -133,15 +134,15 @@ function ManualLocaleCreator({ language,source,busy,onSave }: {
             options.some(v=>!v.trim()) || new Set(options.map(v=>v.trim())).size!==options.length ||
             reason.trim().length<8}
             onClick={()=>void onSave({stem,explanation,options,correctIndex:source.correctIndex},reason,0)
-              .then(()=>setOpen(false)).catch(()=>{})}>Save manual draft</Button>
+              .then(()=>{setOpen(false);onEditing(false);}).catch(()=>{})}>Save manual draft</Button>
           <Button size="sm" type="button" variant="outline" disabled={busy}
-            onClick={()=>setOpen(false)}>Cancel</Button>
+            onClick={()=>{setOpen(false);onEditing(false);}}>Cancel</Button>
         </div>
       </div>}
   </div>;
 }
 
-function VariantCard({ variant, draft, busy, englishApproved, editorialEnabled, manualSource, onSave, onDecision }: {
+function VariantCard({ variant, draft, busy, englishApproved, editorialEnabled, manualSource, onSave, onDecision, onEditing }: {
   variant: NativeReviewVariant;
   draft?: NativeEditorialDraft;
   busy: boolean;
@@ -149,6 +150,7 @@ function VariantCard({ variant, draft, busy, englishApproved, editorialEnabled, 
   editorialEnabled: boolean;
   manualSource?: NativeReviewQuestion;
   onSave: (question: NativeReviewQuestion, reason: string, expectedRevision: number) => Promise<void>;
+  onEditing: (editing:boolean)=>void;
   onDecision: (decision: 'approved' | 'needs_fix', reason: string, expectedRevision: number) => Promise<void>;
 }) {
   const [showExplanation, setShowExplanation] = useState(false);
@@ -165,7 +167,7 @@ function VariantCard({ variant, draft, busy, englishApproved, editorialEnabled, 
       <p className="mt-3 text-xs text-warning"><AlertTriangle className="mr-1 inline h-3.5 w-3.5" />
         {variant.status === 'blocked' ? variant.reason : 'Localization unavailable'}</p>
       {englishApproved && editorialEnabled && manualSource && <ManualLocaleCreator
-        language={variant.language} source={manualSource} busy={busy} onSave={onSave} />}
+        language={variant.language} source={manualSource} busy={busy} onSave={onSave} onEditing={onEditing} />}
     </div>
   );
   const q = working ?? visible;
@@ -237,14 +239,14 @@ function VariantCard({ variant, draft, busy, englishApproved, editorialEnabled, 
           {editing ? <>
             <Button type="button" size="sm" disabled={busy || !reasonValid || !q.stem.trim() || !q.explanation.trim() ||
                 q.options.some(option=>!option.trim())}
-              onClick={() => void onSave(q,reason,draft?.revision ?? 0).then(()=>{setEditing(false);setWorking(null);setReason('');}).catch(()=>{})}>
+              onClick={() => void onSave(q,reason,draft?.revision ?? 0).then(()=>{setEditing(false);onEditing(false);setWorking(null);setReason('');}).catch(()=>{})}>
               Save language draft
             </Button>
             <Button type="button" size="sm" variant="outline" disabled={busy}
-              onClick={()=>{setEditing(false);setWorking(null);}}>Cancel</Button>
+              onClick={()=>{setEditing(false);onEditing(false);setWorking(null);}}>Cancel</Button>
           </> : <>
             <Button type="button" size="sm" variant="outline" disabled={busy}
-              onClick={()=>{setWorking({...visible,options:[...visible.options]});setEditing(true);}}>Edit language</Button>
+              onClick={()=>{setWorking({...visible,options:[...visible.options]});setEditing(true);onEditing(true);}}>Edit language</Button>
             <Button type="button" size="sm"
               disabled={busy || !englishApproved || draft?.status==='approved' ||
                 draft?.status==='needs_fix' || !canReviewVariant}
@@ -269,6 +271,12 @@ function VariantCard({ variant, draft, busy, englishApproved, editorialEnabled, 
  * This component never approves or writes translations.
  */
 export function NativeLocaleReview({ item, supportedLanguages }: { item: QuestionStudioItem; supportedLanguages: readonly string[] }) {
+  // Isolate late draft reads and in-flight decisions to the original English version.
+  return <NativeLocalePanel key={item.id + ':' + item.currentVersionNumber}
+    item={item} supportedLanguages={supportedLanguages} />;
+}
+
+function NativeLocalePanel({ item, supportedLanguages }: { item: QuestionStudioItem; supportedLanguages: readonly string[] }) {
   const available = hasRegisteredNativeLocales(item, supportedLanguages);
   const eligible = hasVerifiedNativeLocaleEngine(item, supportedLanguages);
   const embedded = item.savedNativeReview;
@@ -278,6 +286,8 @@ export function NativeLocaleReview({ item, supportedLanguages }: { item: Questio
     ? loadedSnapshot : savedSnapshot;
   const [drafts, setDrafts] = useState<NativeEditorialDraft[]>([]);
   const [loadedEditorialToken, setLoadedEditorialToken] = useState<string | null>(null);
+  const [editingLanguage, setEditingLanguage] = useState<'hi'|'pa'|null>(null);
+  const [reloadRequired, setReloadRequired] = useState(false);
   const [saving, setSaving] = useState(false);
   const [handoffReason, setHandoffReason] = useState('');
   const [handoffSuccess, setHandoffSuccess] = useState(false);
@@ -295,6 +305,7 @@ export function NativeLocaleReview({ item, supportedLanguages }: { item: Questio
     let live=true;
     setSnapshot(null);
     setDrafts([]);
+    setReloadRequired(false);
     setLoadedEditorialToken(null);
     setError(null);
     setActionError(null);
@@ -337,6 +348,30 @@ export function NativeLocaleReview({ item, supportedLanguages }: { item: Questio
     if(editorial.itemId!==item.id || editorial.version!==item.currentVersionNumber)
       throw new Error('Saved edits belong to another source version.');
     setDrafts(editorial.locales);
+  }
+
+  // A conflict rolls back the complete approval. Only read the current
+  // drafts here. A reviewer must inspect them before issuing another POST.
+  async function reloadAfterConflict() {
+    setSaving(true);
+    setReloadRequired(true);
+    try {
+      await refreshEditorial();
+      setReloadRequired(false);
+      setActionError('A translation changed. Latest drafts loaded. Review the updated text and approval status before continuing.');
+    } catch {
+      setActionError('Could not reload the translations. Reload saved drafts before approving.');
+    } finally {
+      setSaving(false);
+    }
+  }
+
+  async function handleApprovalError(error: unknown) {
+    if (error instanceof AdminApiError && error.status === 409 && error.code === 'NATIVE_APPROVE_REVISION_CHANGED') {
+      await reloadAfterConflict();
+      return;
+    }
+    setActionError(nativeApprovalError(error));
   }
 
   async function save(language: 'hi' | 'pa', question: NativeReviewQuestion, reason: string, expectedRevision: number) {
@@ -382,14 +417,15 @@ export function NativeLocaleReview({ item, supportedLanguages }: { item: Questio
       }
       await refreshEditorial();
     }catch(error){
-      setActionError(error instanceof Error?error.message:'Could not record language decision.');
+      if (decision === 'approved') await handleApprovalError(error);
+      else setActionError(error instanceof Error?error.message:'Could not record language decision.');
       throw error;
     }finally{setSaving(false);}
   }
   const remainingLanguages=(['hi','pa'] as const).filter(language=>
     supportedLanguages.includes(language) && snapshot?.variants.some(variant=>variant.language===language) &&
     !drafts.some(d=>d.language===language && d.status==='approved'));
-  const allReadyForApproval=editorialReady && snapshot !== null && item.status==='approved' &&
+  const allReadyForApproval=editorialReady && !reloadRequired && !editingLanguage && snapshot !== null && item.status==='approved' &&
     remainingLanguages.length>0 &&
     remainingLanguages.every(language=>
       !drafts.some(d=>d.language===language && d.status==='needs_fix') &&
@@ -411,7 +447,7 @@ export function NativeLocaleReview({ item, supportedLanguages }: { item: Questio
       });
       await refreshEditorial();
     }catch(error){
-      setActionError(nativeApprovalError(error));
+      await handleApprovalError(error);
     }finally{setSaving(false);}
   }
   const readyForHandoff = item.status === 'approved' &&
@@ -471,7 +507,7 @@ export function NativeLocaleReview({ item, supportedLanguages }: { item: Questio
           variant={languageView===value?'secondary':'ghost'}
           aria-pressed={languageView===value}
           className="h-8 text-xs"
-          onClick={()=>setLanguageView(value)}>{label}</Button>)}
+          disabled={Boolean(editingLanguage)} onClick={()=>setLanguageView(value)}>{label}</Button>)}
       </div>
       {busy && !bothApproved && <div className="mt-3 flex items-center gap-2 text-xs text-muted-foreground" role="status">
         <Loader2 className="h-3.5 w-3.5 animate-spin" /> Verifying native languages in parallel; saved edits are available as soon as they load…
@@ -482,6 +518,10 @@ export function NativeLocaleReview({ item, supportedLanguages }: { item: Questio
           <RefreshCw className="mr-1 h-3 w-3" />Retry
         </Button>
       </div>}
+      {reloadRequired && !saving && <Button type="button" size="sm" variant="outline"
+        onClick={()=>void reloadAfterConflict()}>
+        <RefreshCw className="mr-1 h-3 w-3" />Reload saved drafts
+      </Button>}
       {actionError && <p role="alert" className="mt-2 text-xs text-destructive">{actionError}</p>}
       {EDITORIAL_ENABLED && <div className="mt-3 flex flex-wrap items-center justify-between gap-2 rounded-lg border bg-background p-3">
         <div>
@@ -513,7 +553,7 @@ export function NativeLocaleReview({ item, supportedLanguages }: { item: Questio
               placeholder="Both language versions independently reviewed and checked..." />
           </label>
           <Button className="mt-2" size="sm" type="button"
-            disabled={!editorialReady || !readyForHandoff || handoffReason.trim().length < 8 || saving}
+            disabled={!editorialReady || reloadRequired || Boolean(editingLanguage) || !readyForHandoff || handoffReason.trim().length < 8 || saving}
             onClick={()=>void sendToBankReview()}>
             Send approved languages to Question Bank review
           </Button>
@@ -524,7 +564,9 @@ export function NativeLocaleReview({ item, supportedLanguages }: { item: Questio
       </div>}
       {(snapshot || drafts.length > 0) && <div className={languageView==='both' ? "mt-3 grid gap-3 lg:grid-cols-2" : "mt-3 max-w-3xl"}>
         {variants.filter(variant=>languageView==='both' || variant.language===languageView).map(variant => <VariantCard key={variant.language} variant={variant}
-          draft={drafts.find(draft=>draft.language===variant.language)} busy={saving || !editorialReady} englishApproved={item.status==='approved'} editorialEnabled={EDITORIAL_ENABLED}
+          draft={drafts.find(draft=>draft.language===variant.language)} onEditing={active=>setEditingLanguage(active ? variant.language : null)}
+          busy={saving || !editorialReady || reloadRequired || (editingLanguage!==null && editingLanguage!==variant.language)}
+          englishApproved={item.status==='approved'} editorialEnabled={EDITORIAL_ENABLED}
           manualSource={item.status==='approved' && item.currentVersionNumber>1 ? snapshot?.source : undefined}
           onSave={(question,reason,revision)=>save(variant.language,question,reason,revision)}
           onDecision={(decision,reason,revision)=>decide(variant.language,decision,reason,revision)} />)}
