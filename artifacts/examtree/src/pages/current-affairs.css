@@ -580,3 +580,11 @@
 .ca-story-next b { font-size: 15px; line-height: 1.45; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
 .ca-story-next svg { flex: none; }
 @media print { .ca-story-nav { display: none !important; } }
+
+/* Next arrow on the right edge of an open story */
+.ca-story-wrap { position: relative; }
+.ca-story-wrap > .ca-story { padding-inline-end: 34px; }
+.ca-side-next { position: absolute; top: 0; bottom: 0; inset-inline-end: -12px; width: 44px; pointer-events: none; z-index: 2; }
+.ca-side-next :is(a, button) { position: sticky; top: calc(50vh - 22px); margin-top: 72px; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border: 2px solid var(--ca-card); border-radius: 50%; background: var(--ca-hero); color: #fff; box-shadow: 0 8px 18px rgba(30, 25, 100, .3); cursor: pointer; pointer-events: auto; }
+[dir="rtl"] .ca-side-next svg { transform: scaleX(-1); }
+@media print { .ca-side-next { display: none !important; } }
