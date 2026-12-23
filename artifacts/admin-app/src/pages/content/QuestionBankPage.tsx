@@ -1,3 +1,4 @@
+import { QuestionStem } from '@/components/QuestionStem';
 import { ExplanationDiagrams } from '@/features/question-studio/ExplanationDiagrams';
 import { useMemo, useState, useEffect } from 'react';
 import { useSearchParams } from 'react-router-dom';
@@ -382,7 +383,7 @@ export function QuestionBankPage() {
                 <SheetDescription className="sr-only">Question preview</SheetDescription>
               </SheetHeader>
               <div className="mt-4 space-y-5">
-                <div><p className="text-sm leading-relaxed text-foreground">{previewQ.stem}</p>
+                <div><QuestionStem className="text-sm leading-relaxed text-foreground" text={previewQ.stem} />
                   {previewQ.stemPunjabi && <div className="mt-3 rounded-lg border bg-muted/30 p-3"><div className="mb-1 flex items-center gap-1.5 text-xs font-medium text-muted-foreground"><Languages className="h-3.5 w-3.5" /> Punjabi</div><p className="text-sm leading-relaxed text-foreground">{previewQ.stemPunjabi}</p></div>}</div>
                 <div className="space-y-2">{previewQ.options.map((o) => {
                   const correct = o.id === previewQ.correctOption;

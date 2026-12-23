@@ -1,3 +1,4 @@
+import { QuestionStem } from '@/components/QuestionStem';
 import { ExplanationDiagrams } from '@/features/question-studio/ExplanationDiagrams';
 import { promoteQuestionStudioNativeEditorial } from '@/features/question-studio/api';
 import { useCallback, useEffect, useMemo, useState } from 'react';
@@ -932,7 +933,7 @@ function QuestionBankLanguagePreview({
           <div className="space-y-4">
             <div className="rounded-lg border p-3">
               <p className="mb-2 text-xs font-semibold">Question</p>
-              <p className="whitespace-pre-wrap text-sm leading-7">{readableMath(locale.stem)}</p>
+              <QuestionStem className="whitespace-pre-wrap text-sm leading-7" text={readableMath(locale.stem)} />
             </div>
             <div className="space-y-2">
               {options.map((option,index)=><div key={index} className={
@@ -970,7 +971,7 @@ function QuestionPreview({ version }: { version: QuestionVersion }) {
       <Card>
         <CardHeader><CardTitle className="text-base">Question stem</CardTitle></CardHeader>
         <CardContent>
-          <p className="whitespace-pre-wrap text-sm font-medium leading-7">{readableMath(version.stem)}</p>
+          <QuestionStem className="whitespace-pre-wrap text-sm font-medium leading-7" text={readableMath(version.stem)} />
         </CardContent>
       </Card>
       <Card>
