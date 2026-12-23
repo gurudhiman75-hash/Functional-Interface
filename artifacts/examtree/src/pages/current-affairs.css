@@ -523,7 +523,6 @@
 /* Story view */
 .ca-back { min-height: 44px; margin-bottom: 12px; padding: 0 14px 0 8px; display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--ca-line); border-radius: 999px; background: var(--ca-card); color: var(--ca-accent-dark); font-weight: 800; font-size: 14.5px; }
 .ca-back:hover { border-color: var(--ca-accent); }
-.ca-back-foot { margin: 16px 0 0; }
 .ca-detail .ca-story:hover { transform: none; }
 
 /* Quiz row near the top of the feed */
@@ -568,3 +567,16 @@
 .ca-results-actions .ca-primary { margin-top: 0; display: inline-flex; align-items: center; gap: 8px; }
 
 @media print { .ca-quiz-row, .ca-back, .ca-read { display: none !important; } }
+
+/* Previous and next story */
+.ca-story-nav { margin-top: 16px; }
+.ca-story-count { margin: 0 0 8px; text-align: center; color: var(--ca-muted); font-size: 13px; font-weight: 700; }
+.ca-story-nav > div { display: flex; gap: 10px; }
+.ca-story-prev, .ca-story-next { min-height: 60px; display: flex; align-items: center; gap: 8px; border-radius: 16px; text-decoration: none; cursor: pointer; font-weight: 800; }
+.ca-story-prev { flex: none; padding: 0 14px; border: 1px solid var(--ca-line); background: var(--ca-card); color: var(--ca-accent-dark); }
+.ca-story-next { flex: 1; min-width: 0; justify-content: space-between; padding: 10px 16px; border: 0; background: var(--ca-hero); color: #fff; text-align: left; }
+.ca-story-next > span { min-width: 0; display: grid; }
+.ca-story-next small { font-size: 12px; opacity: .85; }
+.ca-story-next b { font-size: 15px; line-height: 1.45; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.ca-story-next svg { flex: none; }
+@media print { .ca-story-nav { display: none !important; } }

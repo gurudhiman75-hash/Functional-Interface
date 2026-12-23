@@ -14,7 +14,7 @@ import {
 } from "@/lib/learning-resources";
 import { parseDay, parseQuiz, quickDay, type DayStory, type QuizQuestion } from "@/lib/current-affairs-day";
 import { factHighlights, studentStoryDetails } from "@/lib/current-affairs-story-format";
-import { StoryCard, StoryPreview } from "./current-affairs-story-card";
+import { StoryCard, StoryNav, StoryPreview } from "./current-affairs-story-card";
 import "./current-affairs.css";
 
 const LANGUAGES = [
@@ -247,6 +247,8 @@ export default function CurrentAffairsPage({ publicReader = false }: { publicRea
   useEffect(() => { setOpenTitle(null); }, [tab]);
   const openStoryItem = openTitle ? stories.find((story) => story.title === openTitle) : undefined;
   function openStory(title: string) { listScroll.current = window.scrollY; setOpenTitle(title); window.scrollTo({ top: 0 }); }
+  const openIndex = openStoryItem ? shownStories.findIndex((story) => story.title === openStoryItem.title) : -1;
+  const navTo = (story?: DayStory) => story && { title: story.title, onOpen: () => { setOpenTitle(story.title); window.scrollTo({ top: 0 }); } };
   function closeStory() { setOpenTitle(null); window.setTimeout(() => window.scrollTo({ top: listScroll.current }), 0); }
   useEffect(() => {
     const params = new URLSearchParams();
@@ -340,9 +342,11 @@ export default function CurrentAffairsPage({ publicReader = false }: { publicRea
         {tab === "stories" && openStoryItem && (
           <main className="ca-main ca-detail">
             <button type="button" className="ca-back" onClick={closeStory}><ArrowLeft size={18} aria-hidden="true" /> {revisionCopy.back}</button>
-            <StoryCard story={openStoryItem} date={selected} language={language}
+            <StoryCard key={openStoryItem.title} story={openStoryItem} date={selected} language={language}
               saved={saved.some((item) => item.id === storyId(language, selected, openStoryItem.title))} onSave={() => toggleSaved(openStoryItem)} />
-            <button type="button" className="ca-back ca-back-foot" onClick={closeStory}><ArrowLeft size={18} aria-hidden="true" /> {revisionCopy.back}</button>
+            <StoryNav language={language} position={openIndex + 1} total={shownStories.length}
+              previous={navTo(shownStories[openIndex - 1])} next={navTo(shownStories[openIndex + 1])}
+              quiz={questions.length > 0 ? { onOpen: takeQuiz } : undefined} />
           </main>
         )}
 

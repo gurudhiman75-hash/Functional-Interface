@@ -1,5 +1,6 @@
+import type { ReactNode } from "react";
 import { useId } from "react";
-import { ArrowRight, Bookmark } from "lucide-react";
+import { ArrowLeft, ArrowRight, Bookmark } from "lucide-react";
 import type { DayStory } from "../lib/current-affairs-day";
 import { factHighlights, storySectionKind, studentStoryDetails } from "../lib/current-affairs-story-format";
 
@@ -97,5 +98,35 @@ export function StoryPreview({ story, date, language, saved, onSave, onOpen, hre
           : <button type="button" className="ca-read" onClick={onOpen} aria-label={readLabel}>{labels.read}<ArrowRight size={16} aria-hidden="true" /></button>}
       </div>
     </article>
+  );
+}
+
+const NAV_LABELS = {
+  en: { nav: "Stories", previous: "Previous", next: "Next story", quiz: "Take today\u2019s quiz", done: "You\u2019ve reached the last story" },
+  hi: { nav: "खबरें", previous: "पिछली", next: "अगली खबर", quiz: "आज की क्विज़ दें", done: "यह आखिरी खबर है" },
+  pa: { nav: "ਖ਼ਬਰਾਂ", previous: "ਪਿਛਲੀ", next: "ਅਗਲੀ ਖ਼ਬਰ", quiz: "ਅੱਜ ਦੀ ਕੁਇਜ਼ ਦਿਓ", done: "ਇਹ ਆਖਰੀ ਖ਼ਬਰ ਹੈ" },
+};
+
+type NavTarget = { title: string; href?: string; onOpen?: () => void };
+
+/** Moves between the stories of one edition. The last story leads on to the quiz, when there is one. */
+export function StoryNav({ language, position, total, previous, next, quiz }: {
+  language: string; position: number; total: number; previous?: NavTarget; next?: NavTarget; quiz?: Omit<NavTarget, "title">;
+}) {
+  const locale = language === "hi" || language === "pa" ? language : "en";
+  const labels = NAV_LABELS[locale];
+  const control = (target: Omit<NavTarget, "title">, className: string, children: ReactNode) => target.href
+    ? <a className={className} href={target.href}>{children}</a>
+    : <button type="button" className={className} onClick={target.onOpen}>{children}</button>;
+  return (
+    <nav className="ca-story-nav" aria-label={labels.nav} lang={locale}>
+      <p className="ca-story-count">{position} / {total}{!next && <span> · {labels.done}</span>}</p>
+      <div>
+        {previous && control(previous, "ca-story-prev", <><ArrowLeft size={18} aria-hidden="true" /><span>{labels.previous}</span></>)}
+        {next
+          ? control(next, "ca-story-next", <><span><small>{labels.next}</small><b>{next.title}</b></span><ArrowRight size={18} aria-hidden="true" /></>)
+          : quiz && control(quiz, "ca-story-next", <><span><b>{labels.quiz}</b></span><ArrowRight size={18} aria-hidden="true" /></>)}
+      </div>
+    </nav>
   );
 }
