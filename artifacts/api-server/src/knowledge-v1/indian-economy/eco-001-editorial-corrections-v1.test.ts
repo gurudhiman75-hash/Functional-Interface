@@ -15,7 +15,7 @@ const english = new Map(ECO_001_QUESTION_STUDIO_CORPUS_V1.en.map((q) => [q.quest
 describe("ECO-001 editorial corrections V1", () => {
   it("targets only existing questions and keeps the corpus size", () => {
     for (const id of correctedIds) expect(english.has(id), id).toBe(true);
-    expect(Object.keys(ECO_001_ADDED_TOPIC_SOURCE_IDS_V1)).toHaveLength(168);
+    expect(Object.keys(ECO_001_ADDED_TOPIC_SOURCE_IDS_V1)).toHaveLength(266);
     for (const locale of ["en", "hi", "pa"] as const) expect(ECO_001_QUESTION_STUDIO_CORPUS_V1[locale]).toHaveLength(1132);
   });
 

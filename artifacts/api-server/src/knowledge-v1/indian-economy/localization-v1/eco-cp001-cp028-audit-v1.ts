@@ -162,7 +162,7 @@ function assertCp015Cp016LexicalQuality(question: EcoLocalizedQuestionV1, locale
 
 /** Abbreviations that only the 23 Dec 2026 corrections and added topics use. */
 const ADDED_ROMAN =
-  /\b(?:ADR|ANBC|BSE|CBIC|CSO|DPIIT|FD|GATT|GDR|HDFC|IBC|ICSID|IDBI|IFC|IMF|MCX|MIGA|MT|MV|NAFTA|NARCL|NSE|NSO|NSSO|OPHI|PLFS|PT|SAFTA|SARFAESI|SLR|TISCO|TRIPS|UPS|VAT|VB-G RAM G|RuPay|core|deflator|dual)\b/gu;
+  /\b(?:ADR|ANBC|BSE|CBIC|CSO|DPIIT|FD|GATT|GDR|HDFC|IBC|ICSID|IDBI|IFC|IMF|MCX|MIGA|MT|MV|NAFTA|NARCL|NSE|NSO|NSSO|OPHI|PLFS|PT|SAFTA|SARFAESI|SLR|TISCO|TRIPS|UPS|VAT|VB-G RAM G|RuPay|IW|NDTL|IFSC|ICICI|ATM|UTI|FSDC|MRTP|FRP|PM|KISAN|SC|ST|CRISIL|ICRA|CARE|NSDL|CDSL|AAA|ECB|OPEC|UNCTAD|WIPO|FATF|SDG|PQLI|PMSBY|PMJJBY|AePS|HSBC|PNB|SBI|core|deflator|dual)\b/gu;
 
 function assertNative(
   question: EcoLocalizedQuestionV1,
@@ -311,7 +311,7 @@ for (const [id, sourceIds] of Object.entries({ ...ECO_001_ADDED_TOPIC_SOURCE_IDS
   fail(servedIds.has(id), `${id}: source entry for unknown question`);
   for (const sourceId of sourceIds) fail(Boolean(ECO_001_ADDED_TOPIC_SOURCES_V1[sourceId]), `${id}: unknown source ${sourceId}`);
 }
-fail(Object.keys(ECO_001_ADDED_TOPIC_SOURCE_IDS_V1).length === 168, "expected 168 added-topic questions");
+fail(Object.keys(ECO_001_ADDED_TOPIC_SOURCE_IDS_V1).length === 266, "expected 266 added-topic questions");
 
 fail(
   locales.flatMap((locale) => generateEcoCp001Cp028LocalizedReviewV1(locale)).length === 3396,
