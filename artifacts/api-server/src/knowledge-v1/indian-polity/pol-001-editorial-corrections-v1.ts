@@ -2,14 +2,14 @@ import type { PolLocaleV1 } from "./localization-v1/pol-localization-types-v1";
 import correctionsJson from "./pol-001-editorial-corrections-v1.json";
 
 /**
- * POL-001 editorial corrections (22 Dec 2026).
+ * POL-001 editorial corrections (22-23 Dec 2026).
  *
- * Replaces option sets that had more than one correct option, or distractors that did not
- * belong to the question. English, Hindi and Punjabi are corrected together. IDs, the
- * correct index, difficulty and sources never change.
+ * Fixes option sets, wording and explanations, and holds the text of the questions that
+ * replaced near-repeats (see pol-001-added-topics-v1.ts). A missing field keeps the frozen
+ * text. IDs, the correct index and difficulty never change.
  */
 export type PolEditorialCorrectionV1 = Readonly<{
-  options: readonly string[];
+  options?: readonly string[];
   stem?: string;
   explanation?: string;
 }>;
@@ -33,12 +33,13 @@ export function applyPolEditorialCorrectionV1<T extends CorrectableQuestion>(
 ): T {
   const correction = POL_001_EDITORIAL_CORRECTIONS_V1[englishQuestionId]?.[locale];
   if (!correction) return question;
+  const options = correction.options ?? question.options;
 
   return {
     ...question,
     stem: correction.stem ?? question.stem,
-    options: [...correction.options],
-    canonicalAnswer: correction.options[question.correctIndex]!,
+    options: [...options],
+    canonicalAnswer: options[question.correctIndex]!,
     explanation: correction.explanation ?? question.explanation,
   };
 }

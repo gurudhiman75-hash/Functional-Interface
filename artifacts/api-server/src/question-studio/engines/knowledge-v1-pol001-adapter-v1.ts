@@ -7,6 +7,7 @@ import type {
   PolLocaleV1,
   PolLocalizedQuestionV1,
 } from "../../knowledge-v1/indian-polity/localization-v1/pol-localization-types-v1";
+import { resolvePolAddedTopicSourcesV1 } from "../../knowledge-v1/indian-polity/pol-001-added-topics-v1";
 import { applyPolEditorialCorrectionV1 } from "../../knowledge-v1/indian-polity/pol-001-editorial-corrections-v1";
 import { applyPolityFinalEditorialStemPass } from "../../knowledge-v1/indian-polity/pol-001-final-editorial-stem-pass-v1";
 import { generatePolCp001ReviewBatchV1 } from "../../knowledge-v1/indian-polity/constitutional-history/pol-cp001-review-generator-v1";
@@ -161,6 +162,8 @@ function materializeQuestion(cpId: string, value: unknown, index: number): Froze
     "en",
   );
 
+  const sources = resolvePolAddedTopicSourcesV1(questionId, sourceIds, sourceFactIds);
+
   return Object.freeze({
     questionId,
     cpId,
@@ -171,8 +174,8 @@ function materializeQuestion(cpId: string, value: unknown, index: number): Froze
     correctIndex,
     canonicalAnswer: edited.canonicalAnswer,
     explanation: edited.explanation,
-    sourceIds: Object.freeze([...sourceIds]),
-    sourceFactIds: Object.freeze([...sourceFactIds]),
+    sourceIds: Object.freeze(sources.sourceIds),
+    sourceFactIds: Object.freeze(sources.sourceFactIds),
   });
 }
 

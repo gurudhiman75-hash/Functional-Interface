@@ -1,4 +1,11 @@
-import { applyPolEditorialCorrectionV1 } from "./pol-001-editorial-corrections-v1";
+import {
+  POL_001_ADDED_TOPIC_SOURCES_V1,
+  POL_001_ADDED_TOPIC_SOURCE_IDS_V1,
+  resolvePolAddedTopicSourcesV1,
+} from "./pol-001-added-topics-v1";
+import { POL_001_EDITORIAL_CORRECTIONS_V1, applyPolEditorialCorrectionV1 } from "./pol-001-editorial-corrections-v1";
+import { generatePolCp001Cp027LocalizedReviewV1 } from "./localization-v1/pol-localization-generator-v1";
+import { applyPolPunjabiVocabularyV1 } from "./localization-v1/pol-punjabi-vocabulary-v1";
 import { applyPolityFinalEditorialStemPass } from "./pol-001-final-editorial-stem-pass-v1";
 import { generatePolCp001ReviewBatchV1 } from "./constitutional-history/pol-cp001-review-generator-v1";
 import { generatePolCp002ReviewBatchV2 } from "./constituent-assembly/pol-cp002-review-generator-v2";
@@ -79,6 +86,7 @@ const batches: Array<[string, AuditQuestion[]]> = rawBatches.map(([cpId, questio
     applyPolEditorialCorrectionV1(
       {
         ...applyPolityFinalEditorialStemPass(q),
+        ...resolvePolAddedTopicSourcesV1(q.questionId, q.sourceIds, q.sourceFactIds ?? ["UNSPECIFIED"]),
         canonicalAnswer: q.canonicalAnswer ?? q.options[q.correctIndex] ?? "",
       },
       q.questionId,
@@ -100,8 +108,8 @@ const exactSemanticSignature = new Map<string, Array<{ cpId: string; questionId:
 let total = 0;
 const editorialDefects: string[] = [];
 const DATABASE_STEM = /^Article\s+\d+[A-Z]?\s+(mainly\s+)?deals with:$/i;
-const INTERNAL_STEM = /review candidate|content[- ]frozen|question studio|ownership|reimplemented|POL-CP-|POL-\d{3}-QL/i;
-const GENERIC_EXPLANATION = /Correct answer:|This is the exact|Remember the word|Match the topic|nearby Articles/i;
+const INTERNAL_STEM = /best known here for|this was done by the|review candidate|content[- ]frozen|question studio|ownership|reimplemented|POL-CP-|POL-\d{3}-QL/i;
+const GENERIC_EXPLANATION = /high-yield|is the correct match because|numerical position|this CP\b|Correct answer:|This is the exact|Remember the word|Match the topic|nearby Articles/i;
 
 for (const [cpId, questions] of batches) {
   assert(questions.length > 0, `${cpId}: empty review batch`);
@@ -220,6 +228,40 @@ assert(ql013.length === 4, "POL-CP-026: expected four QL013 ownership-remediatio
 for (const q of ql013) {
   const answer = q.canonicalAnswer ?? q.options[q.correctIndex];
   assert(!/Public Service Commission|Article 315/i.test(answer), `${q.questionId}: CP022-owned PSC fact remains as direct answer`);
+}
+
+// Corrections and added topics must reach every language, stay on real questions and carry a source.
+for (const id of Object.keys(POL_001_EDITORIAL_CORRECTIONS_V1)) {
+  assert(globalIds.has(id), `${id}: correction targets a question that does not exist`);
+}
+for (const [id, sourceIds] of Object.entries(POL_001_ADDED_TOPIC_SOURCE_IDS_V1)) {
+  assert(sourceIds.length > 0, `${id}: added topic has no source`);
+  for (const locale of ["en", "hi", "pa"] as const) {
+    const text = POL_001_EDITORIAL_CORRECTIONS_V1[id]?.[locale];
+    assert(text?.stem && text.options && text.explanation, `${id}/${locale}: added topic is not fully written`);
+  }
+}
+for (const [sourceId, source] of Object.entries(POL_001_ADDED_TOPIC_SOURCES_V1)) {
+  assert(source.title.length > 0, `${sourceId}: source has no title`);
+  assert(source.url === undefined || source.url.startsWith("https://"), `${sourceId}: source link must be https`);
+}
+const englishById = new Map(batches.flatMap(([, questions]) => questions).map((q) => [q.questionId, q]));
+const GENERIC_LOCALIZED = /^(सही उत्तर|ਸਹੀ ਜਵਾਬ)( है)?:?\s*[^।]*।?$|मिलाकर देखें|मिलान करना चाहिए|ਮਿਲਾ ਕੇ ਵੇਖੋ/u;
+const NUMERIC_ORDINAL = /(?<!\d)[1-9](वाँ|वीं|वें|ਲੀ|ਥੀ|ਵੀਂ)/u;
+for (const locale of ["hi", "pa"] as const) {
+  for (const q of generatePolCp001Cp027LocalizedReviewV1(locale)) {
+    const id = q.localizationV1.englishQuestionId;
+    const texts = [q.stem, ...q.options, q.explanation];
+    assert(q.correctIndex === englishById.get(id)?.correctIndex, `${id}/${locale}: answer position differs from English`);
+    assert(new Set(q.options).size === 4, `${id}/${locale}: duplicate option values`);
+    assert(!GENERIC_LOCALIZED.test(q.explanation), `${id}/${locale}: explanation only restates the answer`);
+    for (const text of texts) {
+      assert(!NUMERIC_ORDINAL.test(text), `${id}/${locale}: write small ordinals in words -> ${text}`);
+      if (locale === "pa") {
+        assert(applyPolPunjabiVocabularyV1(text) === text, `${id}: retired Punjabi wording -> ${text}`);
+      }
+    }
+  }
 }
 
 console.log(JSON.stringify({

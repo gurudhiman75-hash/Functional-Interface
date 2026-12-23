@@ -4,6 +4,8 @@ import {
   knowledgeV1Pol001QuestionStudioAdapterV1,
 } from "../../question-studio/engines/knowledge-v1-pol001-adapter-v1";
 import { generatePolCp001Cp027LocalizedReviewV1 } from "./localization-v1/pol-localization-generator-v1";
+import { POL_001_ADDED_TOPIC_SOURCE_IDS_V1 } from "./pol-001-added-topics-v1";
+import { applyPolPunjabiVocabularyV1 } from "./localization-v1/pol-punjabi-vocabulary-v1";
 import { POL_001_EDITORIAL_CORRECTIONS_V1 } from "./pol-001-editorial-corrections-v1";
 
 const correctedIds = Object.keys(POL_001_EDITORIAL_CORRECTIONS_V1);
@@ -30,7 +32,7 @@ const singleAnswer: Readonly<Record<string, RegExp>> = {
 
 describe("POL-001 editorial corrections V1", () => {
   it("targets only existing questions", () => {
-    expect(correctedIds).toHaveLength(180);
+    expect(correctedIds).toHaveLength(429);
     for (const id of correctedIds) expect(english.has(id), id).toBe(true);
   });
 
@@ -50,7 +52,10 @@ describe("POL-001 editorial corrections V1", () => {
       for (const id of correctedIds) {
         const q = byId.get(id)!;
         const correction = POL_001_EDITORIAL_CORRECTIONS_V1[id]![locale];
-        expect(q.options, id).toEqual(correction.options);
+        const shown = (text: string) => (locale === "pa" ? applyPolPunjabiVocabularyV1(text) : text);
+        if (correction.options) expect(q.options, id).toEqual(correction.options.map(shown));
+        if (correction.stem) expect(q.stem, id).toBe(shown(correction.stem));
+        if (correction.explanation) expect(q.explanation, id).toBe(shown(correction.explanation));
         expect(new Set(q.options).size, id).toBe(4);
         expect(q.correctIndex, id).toBe(english.get(id)!.correctIndex);
         expect(q.canonicalAnswer, id).toBe(q.options[q.correctIndex]);
@@ -67,6 +72,28 @@ describe("POL-001 editorial corrections V1", () => {
     });
   }
 
+  it("covers topics the chapter had missed, each with its own source", () => {
+    const answers: Readonly<Record<string, string>> = {
+      "POL-CP001-V1-037": "Motilal Nehru",
+      "POL-CP002-V1-046": "Australia",
+      "POL-CP003-V3-048": "Fazl Ali",
+      "POL-CP006-V3-051": "One Hundred and Fourth Amendment",
+      "POL-CP011-V2-019": "22",
+      "POL-CP012-V3-053": "Maneka Gandhi case",
+      "POL-CP014-V3-080": "Giani Zail Singh",
+      "POL-CP016-V2-089": "Six",
+      "POL-CP018-V1-034": "Three",
+      "POL-CP019-V1-028": "Balwant Rai Mehta Committee",
+      "POL-CP021-V1-063": "Sukumar Sen",
+    };
+    for (const [id, answer] of Object.entries(answers)) expect(english.get(id)!.canonicalAnswer, id).toBe(answer);
+    expect(Object.keys(POL_001_ADDED_TOPIC_SOURCE_IDS_V1)).toHaveLength(71);
+    for (const [id, sourceIds] of Object.entries(POL_001_ADDED_TOPIC_SOURCE_IDS_V1)) {
+      expect(english.get(id)!.sourceIds, id).toEqual(sourceIds);
+    }
+    expect(POL_001_QUESTION_STUDIO_CORPUS_V1).toHaveLength(2087);
+  });
+
   it("reaches the Question Studio and Learn surface in every language", async () => {
     for (const language of ["en", "hi", "pa"] as const) {
       const { questions } = await knowledgeV1Pol001QuestionStudioAdapterV1.generate({
@@ -81,7 +108,8 @@ describe("POL-001 editorial corrections V1", () => {
       );
       expect(corrected.length).toBeGreaterThan(0);
       for (const q of corrected) {
-        expect(q.options).toEqual(POL_001_EDITORIAL_CORRECTIONS_V1[q.sourceQuestionId]![language].options);
+        const options = POL_001_EDITORIAL_CORRECTIONS_V1[q.sourceQuestionId]![language].options;
+        if (options) expect(q.options).toEqual(options);
       }
     }
   });

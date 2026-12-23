@@ -20,8 +20,8 @@ const ENGLISH=Object.freeze(generatePolCp006ReviewBatchV3().map(q=>applyPolityFi
 const ARTICLE368_SUBJECT=lp("संविधान में संशोधन करने की संसद की शक्ति और उसकी प्रक्रिया","ਸੰਵਿਧਾਨ ਵਿੱਚ ਸੋਧ ਕਰਨ ਦੀ ਸੰਸਦ ਦੀ ਸ਼ਕਤੀ ਅਤੇ ਇਸ ਦੀ ਪ੍ਰਕਿਰਿਆ");
 
 const AMEND:Readonly<Record<string,Pair>>=Object.freeze({
-"First Amendment":lp("1वाँ संविधान संशोधन","1ਲੀ ਸੰਵਿਧਾਨ ਸੋਧ"),
-"Seventh Amendment":lp("7वाँ संविधान संशोधन","7ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ"),
+"First Amendment":lp("पहला संविधान संशोधन","1ਲੀ ਸੰਵਿਧਾਨ ਸੋਧ"),
+"Seventh Amendment":lp("सातवाँ संविधान संशोधन","7ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ"),
 "Twenty-fourth Amendment":lp("24वाँ संविधान संशोधन","24ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ"),
 "Forty-second Amendment":lp("42वाँ संविधान संशोधन","42ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ"),
 "Forty-fourth Amendment":lp("44वाँ संविधान संशोधन","44ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ"),

@@ -265,13 +265,28 @@ const RULES: ReadonlyArray<readonly [from: string, to: string]> = [
   ["ਵਿਧੇਯਕ", "ਬਿੱਲ"],
   ["ਨਿਆਂਧੀਸ਼ਾਂ", "ਜੱਜਾਂ"],
   ["ਨਿਆਂਧੀਸ਼", "ਜੱਜ"],
+  // Schedules and single-digit amendments are written in words, as in textbooks.
+  ["12ਵੀਂ ਅਨੁਸੂਚੀ", "ਬਾਰ੍ਹਵੀਂ ਅਨੁਸੂਚੀ"],
+  ["11ਵੀਂ ਅਨੁਸੂਚੀ", "ਗਿਆਰ੍ਹਵੀਂ ਅਨੁਸੂਚੀ"],
+  ["10ਵੀਂ ਅਨੁਸੂਚੀ", "ਦਸਵੀਂ ਅਨੁਸੂਚੀ"],
+  ["9ਵੀਂ ਅਨੁਸੂਚੀ", "ਨੌਵੀਂ ਅਨੁਸੂਚੀ"],
+  ["8ਵੀਂ ਅਨੁਸੂਚੀ", "ਅੱਠਵੀਂ ਅਨੁਸੂਚੀ"],
+  ["7ਵੀਂ ਅਨੁਸੂਚੀ", "ਸੱਤਵੀਂ ਅਨੁਸੂਚੀ"],
+  ["6ਵੀਂ ਅਨੁਸੂਚੀ", "ਛੇਵੀਂ ਅਨੁਸੂਚੀ"],
+  ["5ਵੀਂ ਅਨੁਸੂਚੀ", "ਪੰਜਵੀਂ ਅਨੁਸੂਚੀ"],
+  ["4ਥੀ ਅਨੁਸੂਚੀ", "ਚੌਥੀ ਅਨੁਸੂਚੀ"],
+  ["3ਵੀਂ ਅਨੁਸੂਚੀ", "ਤੀਜੀ ਅਨੁਸੂਚੀ"],
+  ["2ਵੀਂ ਅਨੁਸੂਚੀ", "ਦੂਜੀ ਅਨੁਸੂਚੀ"],
+  ["1ਲੀ ਅਨੁਸੂਚੀ", "ਪਹਿਲੀ ਅਨੁਸੂਚੀ"],
+  ["1ਲੀ ਸੰਵਿਧਾਨ ਸੋਧ", "ਪਹਿਲੀ ਸੰਵਿਧਾਨ ਸੋਧ"],
+  ["7ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ", "ਸੱਤਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ"],
 ];
 
 const escapeRegExp = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
 const COMPILED = RULES.map(
   ([from, to]) =>
-    [new RegExp(`(?<![\\u0A00-\\u0A7F])${escapeRegExp(from)}(?![\\u0A00-\\u0A7F])`, "gu"), to] as const,
+    [new RegExp(`(?<![\\u0A00-\\u0A7F\\d])${escapeRegExp(from)}(?![\\u0A00-\\u0A7F])`, "gu"), to] as const,
 );
 
 export const POL_PUNJABI_VOCABULARY_RETIRED_V1: readonly string[] = RULES.map(([from]) => from);
