@@ -661,3 +661,9 @@ for (const question of mtfFirst.questions) {
 const numberedItems = allRows.filter((q) => q.stem.includes("\nI."));
 assert.ok(numberedItems.some((q) => q.canonicalAnswer.endsWith(" only")));
 assert.ok(numberedItems.some((q) => !q.canonicalAnswer.endsWith(" only")));
+
+// House spelling for "law" in Punjabi is ਕਾਨੂੰਨ in every chapter.
+assert.ok(PGK_001_QUESTION_STUDIO_PUNJABI_CORPUS_V1.length > 0);
+for (const q of PGK_001_QUESTION_STUDIO_PUNJABI_CORPUS_V1) {
+  assert.doesNotMatch(JSON.stringify(q), /ਕਨੂੰਨ/u, q.questionId);
+}
