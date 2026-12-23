@@ -259,6 +259,7 @@ for (const locale of ["hi", "pa"] as const) {
       assert(!NUMERIC_ORDINAL.test(text), `${id}/${locale}: write small ordinals in words -> ${text}`);
       if (locale === "pa") {
         assert(applyPolPunjabiVocabularyV1(text) === text, `${id}: retired Punjabi wording -> ${text}`);
+        assert(!/ਕਨੂੰਨ/u.test(text), `${id}: the house spelling is ਕਾਨੂੰਨ -> ${text}`);
       }
     }
   }
