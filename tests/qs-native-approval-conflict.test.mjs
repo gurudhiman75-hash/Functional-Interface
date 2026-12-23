@@ -16,7 +16,7 @@ const current = { itemId: 'item', version: 1, locales: [{ language: 'pa', revisi
 function panel(read, error = new AdminApiError()) {
   const calls = [];
   const state = {
-    AdminApiError, item: { id: 'item', currentVersionNumber: 1, status: 'approved' },
+    reportRead: () => {}, AdminApiError, item: { id: 'item', currentVersionNumber: 1, status: 'approved' },
     drafts: [{ language: 'pa', revision: 2, status: 'draft' }],
     snapshot: { variants: [{ language: 'pa', status: 'verified' }] },
     supportedLanguages: ['en','pa'], editorialReady: true, editingLanguage: null,

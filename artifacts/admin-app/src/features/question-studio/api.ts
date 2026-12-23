@@ -34,6 +34,7 @@ export interface QuestionStudioItem {
   versionId: string | null;
   payload: Record<string, unknown> | null;
   savedNativeReview?: NativeReviewLocalizations | null;
+  nativeDecisions?: Partial<Record<'hi'|'pa', NativeEditorialDraft['status']>>;
 }
 
 export interface QuestionStudioRun {
