@@ -1,4 +1,7 @@
 import type { EcoLocaleV1, EcoLocalizedQuestionV1 } from "./eco-localization-types-v1";
+import { resolveEcoAddedTopicSourcesV1 } from "../eco-001-added-topics-v1";
+import { applyEcoEditorialCorrectionV1 } from "../eco-001-editorial-corrections-v1";
+import { applyEcoPunjabiVocabularyToQuestionV1 } from "./eco-punjabi-vocabulary-v1";
 import {
   generateEcoCp001LocalizedReviewV1 as generateEcoCp001LocalizedReviewBaseV1,
   generateEcoCp002LocalizedReviewV1 as generateEcoCp002LocalizedReviewBaseV1,
@@ -187,7 +190,15 @@ export function generateEcoCp001Cp028LocalizedReviewV1(locale: EcoLocaleV1): Eco
   return [
     ...generateEcoCp001Cp023LocalizedReviewV1(locale),
     ...generateEcoCp024Cp028LocalizedReviewV1(locale),
-  ];
+  ].map((question) => {
+    const { englishQuestionId } = question.localizationV1;
+    const corrected = applyEcoEditorialCorrectionV1(question, englishQuestionId, locale);
+    const worded = locale === "pa" ? applyEcoPunjabiVocabularyToQuestionV1(corrected) : corrected;
+    return {
+      ...worded,
+      ...resolveEcoAddedTopicSourcesV1(englishQuestionId, question.sourceIds, question.sourceFactIds),
+    };
+  });
 }
 
 export {

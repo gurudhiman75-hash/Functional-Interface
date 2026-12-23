@@ -57,6 +57,8 @@ import {
   generateEcoCp028LocalizedReviewV1,
   generateEcoCp001Cp028LocalizedReviewV1,
 } from "./eco-localization-generator-v1";
+import { ECO_001_ADDED_TOPIC_SOURCE_IDS_V1, ECO_001_ADDED_TOPIC_SOURCES_V1, ECO_001_UPDATED_FACT_SOURCE_IDS_V1 } from "../eco-001-added-topics-v1";
+import { ECO_001_EDITORIAL_CORRECTIONS_V1 } from "../eco-001-editorial-corrections-v1";
 import type { EcoLocaleV1, EcoLocalizedQuestionV1 } from "./eco-localization-types-v1";
 import {
   findEcoNativeTermsStillInEnglishV1,
@@ -158,9 +160,19 @@ function assertCp015Cp016LexicalQuality(question: EcoLocalizedQuestionV1, locale
   }
 }
 
-function assertNative(question: EcoLocalizedQuestionV1, english: any, locale: "hi" | "pa") {
+/** Abbreviations that only the 23 Dec 2026 corrections and added topics use. */
+const ADDED_ROMAN =
+  /\b(?:ADR|ANBC|BSE|CBIC|CSO|DPIIT|FD|GATT|GDR|HDFC|IBC|ICSID|IDBI|IFC|IMF|MCX|MIGA|MT|MV|NAFTA|NARCL|NSE|NSO|NSSO|OPHI|PLFS|PT|SAFTA|SARFAESI|SLR|TISCO|TRIPS|UPS|VAT|VB-G RAM G|core)\b/gu;
+
+function assertNative(
+  question: EcoLocalizedQuestionV1,
+  english: any,
+  locale: "hi" | "pa",
+  // An added topic writes all four options in the native script, so none stands out.
+  { served = false, addedTopic = false } = {},
+) {
   const text = learnerText(question);
-  const stripped = stripEcoAllowedRomanV1(text);
+  const stripped = stripEcoAllowedRomanV1(served ? text.replace(ADDED_ROMAN, "") : text);
   fail(
     !/[A-Za-z]{2,}/u.test(stripped),
     `${question.questionId}: unauthorized Latin-script leakage: ${stripped.match(/[A-Za-z]{2,}/u)?.[0] ?? "unknown"}`,
@@ -173,7 +185,7 @@ function assertNative(question: EcoLocalizedQuestionV1, english: any, locale: "h
   );
 
   english.options.forEach((option: string, optionIndex: number) => {
-    if (isEcoProtectedExamTermV1(option)) {
+    if (!addedTopic && isEcoProtectedExamTermV1(option)) {
       fail(
         question.options[optionIndex] === option,
         `${question.questionId}: protected exam term drift at option ${optionIndex + 1}: ${option}`,
@@ -259,6 +271,47 @@ for (const [label, source, generate, expected] of batches) {
 for (const locale of locales) {
   fail(generateEcoCp001Cp028LocalizedReviewV1(locale).length === 1132, `${locale}: CP001-CP028 expected 1132`);
 }
+
+/** Wording that must not reach a learner after the 23 Dec 2026 editorial pass. */
+const SERVED_TEXT_BANNED: Record<EcoLocaleV1, readonly RegExp[]> = {
+  en: [/eight core/iu, /question tests/iu, /distractor/iu, /Monetary Policy CP/u, /wording in the question/iu, /inquality/iu],
+  hi: [/आठ प्रमुख/u, /सही उत्तर/u, /प्रश्न में दी/u, /[\u0A00-\u0A7F]/u],
+  pa: [
+    /ਕਨੂੰਨ/u,
+    /ਅੱਠ ਮੁੱਖ/u,
+    /ਸਹੀ ਉੱਤਰ/u,
+    /ਪ੍ਰਸ਼ਨ ਵਿੱਚ ਦਿੱਤੀ/u,
+    /ਖਾਦ ਸੁਰੱਖਿਆ/u,
+    /ਵਾਸਤਵਿਕ|ਕਥਨ|ਆਯਾਤ|ਨਿਰਯਾਤ/u,
+    /[\u0900-\u0963\u0966-\u097F]/u,
+  ],
+};
+
+const servedEnglish = generateEcoCp001Cp028LocalizedReviewV1("en");
+const servedIds = new Set(servedEnglish.map((question) => question.questionId));
+for (const id of Object.keys(ECO_001_EDITORIAL_CORRECTIONS_V1)) fail(servedIds.has(id), `${id}: correction for unknown question`);
+for (const locale of locales) {
+  generateEcoCp001Cp028LocalizedReviewV1(locale).forEach((question, index) => {
+    const english = servedEnglish[index]!;
+    const text = learnerText(question);
+    fail(question.localizationV1.englishQuestionId === english.questionId, `${question.questionId}: served id mismatch`);
+    fail(question.correctIndex === english.correctIndex, `${question.questionId}: served correct-index mismatch`);
+    fail(JSON.stringify(question.sourceIds) === JSON.stringify(english.sourceIds), `${question.questionId}: served sourceIds mismatch`);
+    fail(new Set(question.options).size === 4, `${question.questionId}: served options are not four distinct choices`);
+    fail(question.canonicalAnswer === question.options[question.correctIndex], `${question.questionId}: served answer mismatch`);
+    for (const pattern of SERVED_TEXT_BANNED[locale]) fail(!pattern.test(text), `${question.questionId}: banned wording: ${pattern}`);
+    if (Number(question.cpId.slice(-3)) >= 9) assertExamStandardStem(question);
+    if (locale !== "en") {
+      const addedTopic = english.questionId in ECO_001_ADDED_TOPIC_SOURCE_IDS_V1;
+      assertNative(question, english, locale, { served: true, addedTopic });
+    }
+  });
+}
+for (const [id, sourceIds] of Object.entries({ ...ECO_001_ADDED_TOPIC_SOURCE_IDS_V1, ...ECO_001_UPDATED_FACT_SOURCE_IDS_V1 })) {
+  fail(servedIds.has(id), `${id}: source entry for unknown question`);
+  for (const sourceId of sourceIds) fail(Boolean(ECO_001_ADDED_TOPIC_SOURCES_V1[sourceId]), `${id}: unknown source ${sourceId}`);
+}
+fail(Object.keys(ECO_001_ADDED_TOPIC_SOURCE_IDS_V1).length === 156, "expected 156 added-topic questions");
 
 fail(
   locales.flatMap((locale) => generateEcoCp001Cp028LocalizedReviewV1(locale)).length === 3396,
