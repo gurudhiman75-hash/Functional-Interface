@@ -5,6 +5,7 @@ import type { AllLanguagesApprovalItem } from '@/features/question-studio/api';
 
 const harness = vi.hoisted(() => ({
   approve: vi.fn(),
+  read: vi.fn(),
   refresh: vi.fn(),
   bankHandoff: vi.fn(),
   oldApproval: vi.fn(),
@@ -17,6 +18,7 @@ vi.mock('@/integrations/AdminPermissionContext', () => ({
 vi.mock('@/features/question-studio/api', async (getOriginal) => ({
   ...(await getOriginal<typeof import('@/features/question-studio/api')>()),
   approveQuestionStudioAllLanguages: harness.approve,
+  getQuestionStudioNativeEditorial: harness.read,
   acceptQuestionStudioNativeBatch: harness.bankHandoff,
 }));
 vi.mock('@/features/question-studio/NativeLocaleReview', async (getOriginal) => ({
@@ -65,6 +67,9 @@ beforeEach(() => {
   vi.clearAllMocks();
   harness.hasPermission.mockReturnValue(true);
   localStorage.clear();
+  harness.read.mockImplementation(async (itemId: string, version: number) => ({
+    itemId, version, locales: ['hi', 'pa'].map(language => ({ language, status: 'approved', revision: 1 })),
+  }));
   harness.approve.mockImplementation(async (items: AllLanguagesApprovalItem[]) => ({
     results: items.map(({ itemId, languages }) => ({
       itemId, ok: true, approved: languages.map(language => ({ language, revision: 1 })),
@@ -92,9 +97,22 @@ describe('Question Studio all-language approval controls', () => {
     expect(harness.approve).toHaveBeenCalledWith([
       { itemId: 'item-1', languages: ['hi', 'pa'], expectedStatus: 'unreviewed', expectedVersion: 2 },
     ]);
-    expect(await screen.findByText('Approved in English · Hindi · Punjabi')).toBeVisible();
+    expect(await screen.findByText('Verified in Question Studio: English · Hindi · Punjabi')).toBeVisible();
     expect(harness.oldApproval).not.toHaveBeenCalled();
     expect(harness.bankHandoff).not.toHaveBeenCalled();
+  });
+
+  it('withholds success when a successful POST is missing a saved translation', async () => {
+    harness.read.mockResolvedValueOnce({
+      itemId: 'item-1', version: 2, locales: [{ language: 'hi', status: 'approved', revision: 1 }],
+    });
+    await openReview();
+    const button = screen.getAllByRole('button', {name: 'Approve all languages'})[0]!;
+    fireEvent.click(button);
+    await waitFor(() => expect(button.parentElement?.querySelector('[role="alert"]'))
+      .toHaveTextContent('Could not verify'));
+    expect(screen.queryByText(/Verified in Question Studio:/)).toBeNull();
+    expect(harness.approve).toHaveBeenCalledTimes(1);
   });
 
   it('shows a blocked decision beside the clicked button even when the queue summary is off screen', async () => {
@@ -114,7 +132,7 @@ describe('Question Studio all-language approval controls', () => {
   it('sends only the checked questions, and keeps a blocked question selected for review', async () => {
     vi.spyOn(window, 'confirm').mockReturnValue(true);
     harness.approve.mockResolvedValueOnce({ results: [
-      { itemId: 'item-1', ok: true, approved: [{ language: 'hi' }, { language: 'pa' }] },
+      { itemId: 'item-1', ok: true, approved: [{ language: 'hi', revision: 1 }, { language: 'pa', revision: 1 }] },
       { itemId: 'item-2', ok: false, code: 'NATIVE_APPROVE_QUALITY_BLOCKED', details: {
         language: 'pa', issues: [{ message: 'Option meaning changed' }],
       } },

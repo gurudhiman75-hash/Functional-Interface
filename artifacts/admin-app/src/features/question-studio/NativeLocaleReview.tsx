@@ -1,5 +1,5 @@
 import { QuestionStem } from '@/components/QuestionStem';
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState, useContext, createContext } from 'react';
 import { AlertTriangle, CheckCircle2, Languages, Loader2, RefreshCw } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { Textarea } from '@/components/ui/textarea';
@@ -15,6 +15,7 @@ import {
   approveQuestionStudioNativeLanguages,
   promoteQuestionStudioNativeEditorial,
   type NativeEditorialDraft,
+  type NativeEditorialState,
   type NativeReviewQuestion,
   type NativeReviewLocalizations,
   type NativeReviewVariant,
@@ -271,6 +272,8 @@ function VariantCard({ variant, draft, busy, englishApproved, editorialEnabled, 
  * Bounded GET happens only after a reviewer expands the item.
  * This component never approves or writes translations.
  */
+export const EditorialReadContext = createContext<((state: NativeEditorialState) => void) | null>(null);
+
 export function NativeLocaleReview({ item, supportedLanguages }: { item: QuestionStudioItem; supportedLanguages: readonly string[] }) {
   // Isolate late draft reads and in-flight decisions to the original English version.
   return <NativeLocalePanel key={item.id + ':' + item.currentVersionNumber}
@@ -278,6 +281,7 @@ export function NativeLocaleReview({ item, supportedLanguages }: { item: Questio
 }
 
 function NativeLocalePanel({ item, supportedLanguages }: { item: QuestionStudioItem; supportedLanguages: readonly string[] }) {
+  const reportRead = useContext(EditorialReadContext);
   const available = hasRegisteredNativeLocales(item, supportedLanguages);
   const eligible = hasVerifiedNativeLocaleEngine(item, supportedLanguages);
   const embedded = item.savedNativeReview;
@@ -333,6 +337,7 @@ function NativeLocalePanel({ item, supportedLanguages }: { item: QuestionStudioI
           if(!live)return;
           if(editorial.itemId!==item.id || editorial.version!==item.currentVersionNumber)
             throw new Error('Saved language drafts belong to a different source version.');
+          reportRead?.(editorial);
           setDrafts(editorial.locales);
           setLoadedEditorialToken(token);
         })
@@ -342,12 +347,13 @@ function NativeLocalePanel({ item, supportedLanguages }: { item: QuestionStudioI
         });
     }
     return ()=>{live=false;};
-  },[eligible,token,retry,Boolean(savedSnapshot)]);
+  },[eligible,token,retry,Boolean(savedSnapshot),reportRead]);
 
   async function refreshEditorial() {
     const editorial=await getQuestionStudioNativeEditorial(item.id,item.currentVersionNumber);
     if(editorial.itemId!==item.id || editorial.version!==item.currentVersionNumber)
       throw new Error('Saved edits belong to another source version.');
+    reportRead?.(editorial);
     setDrafts(editorial.locales);
   }
 

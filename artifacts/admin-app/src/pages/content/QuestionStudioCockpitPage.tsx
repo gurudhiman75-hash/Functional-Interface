@@ -1,6 +1,6 @@
 import { QuestionStem } from '@/components/QuestionStem';
 import { DownloadReviewBatch } from '@/features/question-studio/DownloadReviewBatch';
-import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import {
   AlertTriangle,
@@ -27,7 +27,7 @@ import {
 } from 'lucide-react';
 
 import { ExplanationDiagrams } from '@/features/question-studio/ExplanationDiagrams';
-import { ALL_LANGUAGE_APPROVAL_ENABLED, NativeLocaleReview, hasRegisteredNativeLocales, hasVerifiedNativeLocaleEngine } from '@/features/question-studio/NativeLocaleReview';
+import { ALL_LANGUAGE_APPROVAL_ENABLED, EditorialReadContext, NativeLocaleReview, hasRegisteredNativeLocales, hasVerifiedNativeLocaleEngine } from '@/features/question-studio/NativeLocaleReview';
 import { NativeLanguageStatus } from '@/features/question-studio/NativeLanguageStatus';
 import { prefetchNativePreview } from '@/features/question-studio/native-review-preview-cache';
 import { PageHeader } from '@/components/shared/PageHeader';
@@ -67,6 +67,8 @@ import {
   deleteGenerationRun,
   acceptQuestionStudioNativeBatch,
   approveQuestionStudioAllLanguages,
+  getQuestionStudioNativeEditorial,
+  type NativeEditorialState,
   type AllLanguagesApprovalItem,
   getQuestionStudioStagingOperations,
   type QuestionStudioStagingOperations,
@@ -562,9 +564,31 @@ export function QuestionStudioCockpitPage() {
     search: serverSearch || undefined,
   });
 
-  const reviewRuns = useMemo(() => batchRunFilter
-    ? reviewPage.runs.filter(run => batchRunFilter.split(',').includes(run.id))
-    : reviewPage.runs, [batchRunFilter, reviewPage.runs]);
+  // Use the existing editorial reads, never infer approval from a generated snapshot.
+  const [decisions, setDecisions] = useState<Record<string, {
+    version: number; locales: Pick<NativeEditorialState['locales'][number], 'language'|'revision'|'status'>[];
+  }>>({});
+  const reportRead = useCallback((read: NativeEditorialState) => {
+    setDecisions(previous => {
+      const old = previous[read.itemId];
+      if (old && (old.version > read.version || (old.version === read.version &&
+        old.locales.some(saved => !read.locales.some(next => next.language === saved.language && next.revision >= saved.revision))))) return previous;
+      if (old?.version === read.version && old.locales.length === read.locales.length &&
+          read.locales.every(row => old.locales.some(prior => prior.language === row.language &&
+            prior.status === row.status && prior.revision === row.revision))) return previous;
+      // Keep only status metadata, not the complete translation text.
+      return { ...previous, [read.itemId]: { version: read.version,
+        locales: read.locales.map(({ language, revision, status }) => ({ language, revision, status })) } };
+    });
+  }, []);
+  const reviewRuns = useMemo(() => {
+    const runs = batchRunFilter ? reviewPage.runs.filter(run => batchRunFilter.split(',').includes(run.id)) : reviewPage.runs;
+    return runs.map(run => ({ ...run, items: run.items.map(item => {
+      const saved = decisions[item.id];
+      if (!saved || saved.version !== item.currentVersionNumber) return item;
+      return { ...item, nativeDecisions: Object.fromEntries(saved.locales.map(d => [d.language, d.status])) };
+    }) }));
+  }, [batchRunFilter, reviewPage.runs, decisions]);
 
   // A bounded read-only summary of outbox-backed staging runs. Do not infer
   // Cloud Tasks queue/Scheduler state from a healthy DB response.
@@ -1382,7 +1406,8 @@ export function QuestionStudioCockpitPage() {
       (!run && batchLocales.length ? batchLocales : undefined);
     const languages = (['hi', 'pa'] as const).filter(language =>
       supported.includes(language) && (!Array.isArray(requested) || requested.includes(language)));
-    if (!languages.length) return null;
+    if (!languages.length || (item.status === 'approved' &&
+        languages.every(language => item.nativeDecisions?.[language] === 'approved'))) return null;
     return { itemId: item.id, expectedStatus: item.status, expectedVersion: item.currentVersionNumber, languages };
   }
 
@@ -1416,18 +1441,31 @@ export function QuestionStudioCockpitPage() {
         try {
           const result = await approveQuestionStudioAllLanguages(chunk);
           const outcomes = new Map(result.results.map(outcome => [outcome.itemId, outcome]));
-          for (const candidate of chunk) {
+          await Promise.all(chunk.map(async candidate => {
             const outcome = outcomes.get(candidate.itemId);
             if (outcome?.ok && candidate.languages.every(language =>
               outcome.approved?.some(version => version.language === language))) {
-              succeeded.add(candidate.itemId);
+              try {
+                const saved = await getQuestionStudioNativeEditorial(candidate.itemId, candidate.expectedVersion);
+                if (saved.itemId !== candidate.itemId || saved.version !== candidate.expectedVersion)
+                  throw new Error('Wrong review version');
+                if (!candidate.languages.every(lang => saved.locales.some(row => row.language === lang &&
+                    row.status === 'approved' && row.revision > 0 &&
+                    row.revision === outcome.approved?.find(entry => entry.language === lang)?.revision)))
+                  throw new Error('Approval not verified');
+                reportRead(saved);
+                succeeded.add(candidate.itemId);
+              } catch {
+                failures.push({ id: candidate.itemId, label: label(byId.get(candidate.itemId)!),
+                  message: 'Could not verify the saved Studio approvals. Reopen this question to check its language statuses.' });
+              }
             } else {
               const reason = outcome?.details?.issues?.[0]?.message ??
                 allLanguageApprovalMessage(outcome?.code);
               failures.push({ id: candidate.itemId, label: label(byId.get(candidate.itemId)!),
                 message: (outcome?.details?.language ? LANGUAGE_LABELS[outcome.details.language] + ': ' : '') + reason });
             }
-          }
+          }));
         } catch (error) {
           const message = error instanceof AdminApiError
             ? error.message + (error.code ? ' [' + error.code + ']' : '')
@@ -1443,7 +1481,7 @@ export function QuestionStudioCockpitPage() {
         setGroupedFeedback({
           id: single.itemId, version: single.expectedVersion, state: saved ? 'saved' : 'error',
           message: saved
-            ? 'Approved in ' + ['en', ...single.languages].map(lang => LANGUAGE_LABELS[lang]).join(' · ')
+            ? 'Verified in Question Studio: ' + ['en', ...single.languages].map(lang => LANGUAGE_LABELS[lang]).join(' · ')
             : failures[0]?.message ?? 'Approval was not confirmed. Refresh before retrying.',
         });
       }
@@ -1457,9 +1495,9 @@ export function QuestionStudioCockpitPage() {
           return next;
         });
       }
-      const summary = `${succeeded.size} approved in all requested languages · ${failures.length} need attention`;
+      const summary = `${succeeded.size} verified in Question Studio · ${failures.length} need attention`;
       if (failures.length) showToast.info('Language approval results', summary);
-      else showToast.success('Language approvals saved', summary);
+      else showToast.success('Studio approvals verified', summary);
       try {
         await refreshReviewPage({ background: true });
       } catch {
@@ -2261,15 +2299,16 @@ export function QuestionStudioCockpitPage() {
               </button>
             </li>)}
           </ul>}
-          {loadingReviewPage && reviewRuns.length === 0 ? <div className="flex items-center justify-center gap-2 p-12 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin" /> Loading review queue…</div> : filteredRuns.length === 0 ? <div className="p-12 text-center"><Database className="mx-auto h-7 w-7 text-muted-foreground" /><p className="mt-3 text-sm font-semibold">No generated items match this view</p><p className="mt-1 text-xs text-muted-foreground">Create a run or clear the filters.</p></div> : <div className="divide-y">{reviewDisplayRuns.map(({ run, items }) => <RunSection key={run.id} compact={compactView && !focusedReview} run={run} items={items} nativeLanguagesByPackage={reviewNativeLanguagesByPackage} expanded={focusedReview || expandedRuns.has(run.id)} selectedIds={selectedIds} qualityByItem={qualityByItem} duplicates={duplicates} expandedItems={focusedReview ? new Set(items.map(item=>item.id)) : expandedItems} editingItemId={editingItemId} revisingItemId={revisingItemId} canReview={canReview && !updating && !loadingReviewPage && !revisingItemId && !batchReviewBusy}
+          {loadingReviewPage && reviewRuns.length === 0 ? <div className="flex items-center justify-center gap-2 p-12 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin" /> Loading review queue…</div> : filteredRuns.length === 0 ? <div className="p-12 text-center"><Database className="mx-auto h-7 w-7 text-muted-foreground" /><p className="mt-3 text-sm font-semibold">No generated items match this view</p><p className="mt-1 text-xs text-muted-foreground">Create a run or clear the filters.</p></div> : <EditorialReadContext.Provider value={reportRead}><div className="divide-y">{reviewDisplayRuns.map(({ run, items }) => <RunSection key={run.id} compact={compactView && !focusedReview} run={run} items={items} nativeLanguagesByPackage={reviewNativeLanguagesByPackage} expanded={focusedReview || expandedRuns.has(run.id)} selectedIds={selectedIds} qualityByItem={qualityByItem} duplicates={duplicates} expandedItems={focusedReview ? new Set(items.map(item=>item.id)) : expandedItems} editingItemId={editingItemId} revisingItemId={revisingItemId} canReview={canReview && !updating && !loadingReviewPage && !revisingItemId && !batchReviewBusy}
             allLanguagesAction={item => {
-              if (!allLanguageCandidate(item, run)) return null;
+              const candidate = allLanguageCandidate(item, run);
               const feedback = groupedFeedback?.id === item.id && groupedFeedback.version === item.currentVersionNumber
                 ? groupedFeedback : null;
+              if (!candidate && !feedback) return null;
               return <>
-                <Button type="button" size="sm" variant="outline"
+                {candidate && <Button type="button" size="sm" variant="outline"
                   disabled={!canReview || allLanguageBusy || editingItemId === item.id}
-                  onClick={() => void approveAllLanguages([item])}>Approve all languages</Button>
+                  onClick={() => void approveAllLanguages([item])}>Approve all languages</Button>}
                 {feedback && <span role={feedback.state === 'error' ? 'alert' : 'status'}
                   className={cn('self-center text-xs', feedback.state === 'error' ? 'text-destructive' :
                     feedback.state === 'saved' ? 'text-success' : 'text-muted-foreground')}>
@@ -2278,7 +2317,7 @@ export function QuestionStudioCockpitPage() {
               </>;
             }}
             languageApprovalRefresh={languageApprovalRefresh}
-            onDelete={target => void deleteFromQueue(run, target)} onToggle={() => focusedReview ? setFocusedReview(false) : setExpandedRuns((current) => { const next = new Set(current); next.has(run.id) ? next.delete(run.id) : next.add(run.id); return next; })} onToggleItem={(id) => focusedReview ? setFocusedReview(false) : setExpandedItems((current) => { const next = new Set(current); next.has(id) ? next.delete(id) : next.add(id); return next; })} onSelect={(id, checked) => setSelectedIds((current) => { const next = new Set(current); checked ? next.add(id) : next.delete(id); return next; })} onSelectRun={(checked) => setSelectedIds((current) => { const next = new Set(current); items.forEach((item) => checked ? next.add(item.id) : next.delete(item.id)); return next; })} onEdit={setEditingItemId} onDecision={(status, id) => void applyStatus(status, [id])} onRevise={async (input) => { try { const result = await reviseItem(input); applyRevision(result.item); setEditingItemId(null); showToast.success('Revision saved', 'Question updated in place. The rest of your review list stays open.'); } catch (caught) { showToast.error('Revision failed', caught instanceof Error ? caught.message : 'Unable to save revision.'); } }} />)}</div>}
+            onDelete={target => void deleteFromQueue(run, target)} onToggle={() => focusedReview ? setFocusedReview(false) : setExpandedRuns((current) => { const next = new Set(current); next.has(run.id) ? next.delete(run.id) : next.add(run.id); return next; })} onToggleItem={(id) => focusedReview ? setFocusedReview(false) : setExpandedItems((current) => { const next = new Set(current); next.has(id) ? next.delete(id) : next.add(id); return next; })} onSelect={(id, checked) => setSelectedIds((current) => { const next = new Set(current); checked ? next.add(id) : next.delete(id); return next; })} onSelectRun={(checked) => setSelectedIds((current) => { const next = new Set(current); items.forEach((item) => checked ? next.add(item.id) : next.delete(item.id)); return next; })} onEdit={setEditingItemId} onDecision={(status, id) => void applyStatus(status, [id])} onRevise={async (input) => { try { const result = await reviseItem(input); applyRevision(result.item); setEditingItemId(null); showToast.success('Revision saved', 'Question updated in place. The rest of your review list stays open.'); } catch (caught) { showToast.error('Revision failed', caught instanceof Error ? caught.message : 'Unable to save revision.'); } }} />)}</div></EditorialReadContext.Provider>}
           </div>
         </CardContent>
         <div className="flex flex-col gap-3 border-t px-4 py-3 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
