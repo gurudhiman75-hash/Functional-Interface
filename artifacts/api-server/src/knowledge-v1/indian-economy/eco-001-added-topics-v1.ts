@@ -8,6 +8,13 @@
 export const ECO_001_ADDED_TOPIC_SOURCES_V1: Readonly<
   Record<string, Readonly<{ title: string; url?: string }>>
 > = {
+  "RBI-CURRENCY-FAQ": { title: "RBI: FAQ on Indian Currency (note presses and mints)", url: "https://www.rbi.org.in/Scripts/BS_CurrencyFAQView.aspx?Id=136" },
+  "BS-RBI-GOLD-1991": { title: "Business Standard: excerpt from the RBI history on the 1991 gold pledge", url: "https://www.business-standard.com/article/opinion/when-gold-saved-the-day-for-india-113090401144_1.html" },
+  "NOBEL-1971": { title: "Nobel Prize: Economic Sciences 1971 (Simon Kuznets)" },
+  "INDIA-COTTON-MILL-1854": { title: "Bombay Spinning and Weaving Company (1854)" },
+  "WTO-ANTI-DUMPING": { title: "WTO Agreement on Anti-Dumping; Directorate General of Trade Remedies" },
+  "IMF-WEO": { title: "IMF: World Economic Outlook" },
+  "CENSUS-INDIA-1921": { title: "Census of India: population growth, 1901 onwards" },
   "BHUTAN-GNH": { title: "Government of Bhutan: Gross National Happiness" },
   "CBDT": { title: "Central Board of Direct Taxes" },
   "CONSTITUTION-GST-101": { title: "Constitution (One Hundred and First Amendment) Act, 2016, and Article 366(12A)" },
@@ -43,7 +50,7 @@ export const ECO_001_ADDED_TOPIC_SOURCES_V1: Readonly<
   "NITI-AAYOG": { title: "NITI Aayog: composition and Vice-Chairpersons" },
   "NITI-NATIONAL-MPI": { title: "NITI Aayog: National Multidimensional Poverty Index" },
   "NOBEL-1998": { title: "Nobel Prize: Economic Sciences 1998" },
-  "NPCI-RUPAY": { title: "NPCI: RuPay" },
+  "NPCI-RUPAY": { title: "NPCI: RuPay and UPI" },
   "OEA-WPI": { title: "Office of the Economic Adviser, DPIIT: Wholesale Price Index" },
   "PIB-ICI-2022-23": { title: "PIB: Index of Core Industries, new series with base year 2022-23", url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2286615" },
   "PIB-IIP-2022-23": { title: "PIB: Index of Industrial Production, new series with base year 2022-23", url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2264966" },
@@ -75,6 +82,18 @@ export const ECO_001_ADDED_TOPIC_SOURCES_V1: Readonly<
 
 /** Replaced questions and the source of the new fact each one asks. */
 export const ECO_001_ADDED_TOPIC_SOURCE_IDS_V1: Readonly<Record<string, readonly string[]>> = {
+  "ECO-CP003-V2-011": ["NCERT-XI-XII-ECONOMICS"],
+  "ECO-CP003-V2-013": ["NOBEL-1971"],
+  "ECO-CP004-V2-013": ["NCERT-XI-XII-ECONOMICS"],
+  "ECO-CP007-V1-040": ["RBI-CURRENCY-FAQ"],
+  "ECO-CP-016-Q08-04": ["BS-RBI-GOLD-1991"],
+  "ECO-CP-018-Q012": ["INDIA-COTTON-MILL-1854"],
+  "ECO-CP-020-Q038": ["WTO-ANTI-DUMPING"],
+  "ECO-CP-021-Q16": ["IMF-WEO"],
+  "ECO-CP-022-Q12": ["NCERT-XI-XII-ECONOMICS"],
+  "ECO-CP-023-Q17": ["CENSUS-INDIA-1921"],
+  "ECO-CP-023-Q28": ["MOF-ECONOMIC-SURVEY-BUDGET"],
+  "ECO-CP-023-Q40": ["NPCI-RUPAY"],
   "ECO-CP-010-Q003": ["INDIA-BANK-HISTORY"],
   "ECO-CP-010-Q005": ["RBI-PRIORITY-SECTOR-LEAD-BANK"],
   "ECO-CP-010-Q008": ["INDIA-BANK-HISTORY"],

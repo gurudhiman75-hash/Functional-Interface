@@ -1,3 +1,4 @@
+import { applyEcoHindiWordingV1 } from "./localization-v1/eco-hindi-wording-v1";
 import { describe, expect, it } from "vitest";
 import {
   ECO_001_QUESTION_STUDIO_CORPUS_V1,
@@ -14,7 +15,7 @@ const english = new Map(ECO_001_QUESTION_STUDIO_CORPUS_V1.en.map((q) => [q.quest
 describe("ECO-001 editorial corrections V1", () => {
   it("targets only existing questions and keeps the corpus size", () => {
     for (const id of correctedIds) expect(english.has(id), id).toBe(true);
-    expect(Object.keys(ECO_001_ADDED_TOPIC_SOURCE_IDS_V1)).toHaveLength(156);
+    expect(Object.keys(ECO_001_ADDED_TOPIC_SOURCE_IDS_V1)).toHaveLength(168);
     for (const locale of ["en", "hi", "pa"] as const) expect(ECO_001_QUESTION_STUDIO_CORPUS_V1[locale]).toHaveLength(1132);
   });
 
@@ -23,7 +24,7 @@ describe("ECO-001 editorial corrections V1", () => {
       const byId = new Map(
         generateEcoCp001Cp028LocalizedReviewV1(locale).map((q) => [q.localizationV1.englishQuestionId, q]),
       );
-      const shown = (text: string) => (locale === "pa" ? applyEcoPunjabiVocabularyV1(text) : text);
+      const shown = (text: string) => (locale === "pa" ? applyEcoPunjabiVocabularyV1(text) : applyEcoHindiWordingV1(text));
       for (const id of correctedIds) {
         const q = byId.get(id)!;
         const correction = ECO_001_EDITORIAL_CORRECTIONS_V1[id]![locale];
@@ -51,7 +52,17 @@ describe("ECO-001 editorial corrections V1", () => {
       expect(english.get(id)!.canonicalAnswer, id).toBe(answer);
       expect(english.get(id)!.sourceIds, id).toEqual(ECO_001_ADDED_TOPIC_SOURCE_IDS_V1[id]);
     }
-    expect(english.get("ECO-CP-018-Q018")!.canonicalAnswer).toMatch(/water supply and waste management/);
+    expect(english.get("ECO-CP-018-Q018")!.canonicalAnswer).toMatch(/electricity-gas and water supply/);
+  });
+
+  it("does not let answer length give the answer away", () => {
+    // Names of ministries, Acts and institutions cannot be shortened, so a few remain.
+    const giveaways = ECO_001_QUESTION_STUDIO_CORPUS_V1.en.filter((q) => {
+      const answer = q.options[q.correctIndex]!.length;
+      const longestWrong = Math.max(...q.options.filter((_, i) => i !== q.correctIndex).map((o) => o.length));
+      return answer > 18 && answer >= 1.6 * longestWrong;
+    });
+    expect(giveaways.length).toBeLessThanOrEqual(20);
   });
 
   it("reaches the Question Studio surface in every language", async () => {
