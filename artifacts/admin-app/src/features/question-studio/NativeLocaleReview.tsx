@@ -40,10 +40,20 @@ export function hasRegisteredNativeLocales(item: QuestionStudioItem, supportedLa
 }
 export function hasVerifiedNativeLocaleEngine(item: QuestionStudioItem, supportedLanguages: readonly string[]): boolean {
   const payload = item.payload;
-  const hasPgkSource = payload?.packageId === 'PGK-001' &&
-    typeof payload.questionId === 'string' && /^PGK-001-(?:CP\d{3}-Q\d{3}|QL-\d{3}-R\d{2})$/.test(payload.questionId) &&
-    payload.questionId === payload.canonicalProblemId && payload.questionId === payload.questionLanguageId &&
-    Boolean(payload.cpId && payload.qlId);
+  // Match the server's pgk-extension-identity contract. GAP and MTF questions
+  // use an English suffix on both language IDs and have no core QL or random seed.
+  if (payload?.packageId === 'PGK-001') {
+    const id = payload.questionId;
+    if (!hasRegisteredNativeLocales(item, supportedLanguages) ||
+        typeof id !== 'string' || id !== payload.questionLanguageId ||
+        typeof payload.cpId !== 'string' || !payload.cpId.trim() ||
+        (payload.selectedCpId && payload.selectedCpId !== payload.cpId)) return false;
+    if (/^PGK-001-(?:GAP-(?:\d{3}|[1-9]\d{3,})|MTF-\d{3})-EN$/.test(id)) {
+      return id.slice(0, -3) === payload.canonicalProblemId && /^PGK-001-CP-\d{3}$/.test(payload.cpId);
+    }
+    return /^PGK-001-(?:CP\d{3}-Q\d{3}|QL-\d{3}-R\d{2})$/.test(id) &&
+      id === payload.canonicalProblemId && typeof payload.qlId === 'string' && Boolean(payload.qlId.trim());
+  }
   const hasAuditSource = payload?.packageId === 'TSD-AUDIT-REVIEW' &&
     typeof payload.questionId === 'string' && /^tsd-audit-\d+-en$/.test(payload.questionId);
   const context = payload?.generationContext as Record<string, unknown> | undefined;
@@ -55,7 +65,7 @@ export function hasVerifiedNativeLocaleEngine(item: QuestionStudioItem, supporte
         (payload.canonicalProblemId === 'TSD-CP-007' && typeof parameters?.seed === 'string')))
   );
   return hasRegisteredNativeLocales(item, supportedLanguages) &&
-    (hasPgkSource || hasAuditSource || hasRegisteredTsdSource || (typeof payload?.seed === 'string' && Boolean(payload.seed))) &&
+    (hasAuditSource || hasRegisteredTsdSource || (typeof payload?.seed === 'string' && Boolean(payload.seed))) &&
     Boolean(item.payload?.questionLanguageId || item.payload?.qlId) &&
     Boolean(item.payload?.canonicalProblemId || item.payload?.selectedCpId || item.payload?.cpId);
 }

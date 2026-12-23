@@ -126,13 +126,16 @@ function teachingExplanation(question: PolCp006ReviewQuestion): string {
 
   if (ql === 22) {
     const row = amendmentByName(question.canonicalAnswer);
+    if (row?.amendment === "One Hundred and Sixth Amendment") {
+      return "The One Hundred and Sixth Amendment (2023) provides for one-third reservation for women in the Lok Sabha and State Assemblies. Under Article 334A, as replaced by the 107th Amendment (2026), it takes effect after the first delimitation held under that Amendment.";
+    }
     return row
       ? `${row.amendment} (${row.year}) is the correct match because it ${row.change.charAt(0).toLowerCase()}${row.change.slice(1)}. The amendment should be identified from the constitutional change, not merely from its chronology.`
       : question.explanation;
   }
 
   if (ql === 23) {
-    return `${question.explanation} Chronology questions are best solved by anchoring the major years first—for example, 42nd in 1976, 44th in 1978, 73rd/74th in 1992, 101st in 2016 and 106th in 2023.`;
+    return `${question.explanation} Chronology questions are best solved by anchoring the major years first—for example, 42nd in 1976, 44th in 1978, 73rd/74th in 1992, 101st in 2016, 106th in 2023 and 107th in 2026.`;
   }
 
   if (ql === 24) {
@@ -142,7 +145,7 @@ function teachingExplanation(question: PolCp006ReviewQuestion): string {
   if (ql === 25) {
     const row = amendmentByChange(question.canonicalAnswer);
     return row
-      ? `${row.amendment} (${row.year}) is the correct match: ${row.change}. Keep the recent amendments separate—101st is GST, 103rd is EWS reservation and 106th provides the constitutional framework for women's reservation in legislatures.`
+      ? `${row.amendment} (${row.year}) is the correct match: ${row.change}. Keep the recent amendments separate—101st is GST, 103rd is EWS reservation, 106th is women's reservation in legislatures and 107th is the higher limit on Lok Sabha and Assembly seats.`
       : question.explanation;
   }
 

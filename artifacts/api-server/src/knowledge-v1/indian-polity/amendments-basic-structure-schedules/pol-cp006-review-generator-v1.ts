@@ -165,13 +165,14 @@ function makeQuestion(ql: number, row: number, globalIndex: number): PolCp006Rev
     const a=amendment(names[row%4]); stem=`${a.amendment} (${a.year}) is associated with:`; correct=a.change; options=chooseFour(names.map(n=>amendment(n).change),correct,`${qlId}:${a.year}`,target); explanation=a.change; ({sourceIds,sourceFactIds}=meta([a]));
   } else if (ql === 22) {
     const names=["First Amendment","Twenty-fourth Amendment","Eighty-sixth Amendment","One Hundred and First Amendment","One Hundred and Sixth Amendment"];
-    const a=amendment(names[row%5]); stem=`${a.change} This was done by the:`; correct=a.amendment; options=chooseFour(POL_CP006_HIGH_YIELD_AMENDMENTS_V1.map(x=>x.amendment),correct,`${qlId}:${a.year}`,target); explanation=`${a.amendment} (${a.year}): ${a.change}.`; ({sourceIds,sourceFactIds}=meta([a]));
+    const a=amendment(names[row%5]); stem=`${a.change} This was done by the:`; correct=a.amendment; // The 107th is left out of this pool because it also deals with women's reservation (Article 334A).
+    options=chooseFour(POL_CP006_HIGH_YIELD_AMENDMENTS_V1.map(x=>x.amendment).filter(n=>n!=="One Hundred and Seventh Amendment"),correct,`${qlId}:${a.year}`,target); explanation=`${a.amendment} (${a.year}): ${a.change}.`; ({sourceIds,sourceFactIds}=meta([a]));
   } else if (ql === 23) {
     const sets=[
       ["First Amendment","Twenty-fourth Amendment","Forty-second Amendment","Forty-fourth Amendment"],
       ["Fifty-second Amendment","Sixty-first Amendment","Seventy-third Amendment","Eighty-sixth Amendment"],
       ["Seventy-third Amendment","Seventy-fourth Amendment","Ninety-first Amendment","One Hundred and First Amendment"],
-      ["One Hundred and First Amendment","One Hundred and Third Amendment","One Hundred and Sixth Amendment","Ninety-first Amendment"]
+      ["One Hundred and First Amendment","One Hundred and Third Amendment","One Hundred and Sixth Amendment","One Hundred and Seventh Amendment"]
     ];
     const names=sets[row%4]; const sorted=[...names].sort((a,b)=>amendment(a).year-amendment(b).year); correct=sorted.join(" → "); stem="Which sequence is in chronological order from earliest to latest?";
     const wrong1=[...sorted].reverse().join(" → "); const wrong2=[sorted[1],sorted[0],sorted[2],sorted[3]].join(" → "); const wrong3=[sorted[0],sorted[2],sorted[1],sorted[3]].join(" → "); options=moveCorrect([correct,wrong1,wrong2,wrong3],correct,target); explanation=`Correct order by year: ${sorted.map(n=>`${n} (${amendment(n).year})`).join(", ")}.`; ({sourceIds,sourceFactIds}=meta(names.map(amendment)));
@@ -183,8 +184,8 @@ function makeQuestion(ql: number, row: number, globalIndex: number): PolCp006Rev
       ["Which pair is correctly matched?","Forty-second — Fundamental Duties; Forty-fourth — right to property moved out of Fundamental Rights"]
     ]; [stem,correct]=variants[row%4]; options=moveCorrect([correct,"Forty-fourth Amendment","Twenty-fourth Amendment","Fifty-second Amendment"],correct,target); if(row%4===3) options=moveCorrect([correct,"Forty-second — voting age 18; Forty-fourth — anti-defection","Forty-second — GST; Forty-fourth — Panchayats","Forty-second — EWS reservation; Forty-fourth — Municipalities"],correct,target); explanation="The Forty-second Amendment made wide-ranging changes including Fundamental Duties; the Forty-fourth Amendment reversed or modified several changes and altered the right-to-property position."; ({sourceIds,sourceFactIds}=meta([amendment("Forty-second Amendment"),amendment("Forty-fourth Amendment")]));
   } else if (ql === 25) {
-    const names=["One Hundred and First Amendment","One Hundred and Third Amendment","One Hundred and Sixth Amendment"]; const a=amendment(names[row%3]); stem=`${a.amendment} is associated with:`; correct=a.change;
-    options=moveCorrect([correct,...names.filter(n=>n!==a.amendment).map(n=>amendment(n).change),"Anti-defection under the Tenth Schedule"],correct,target); explanation=`${a.amendment} (${a.year}): ${a.change}.`; ({sourceIds,sourceFactIds}=meta([a]));
+    const names=["One Hundred and First Amendment","One Hundred and Third Amendment","One Hundred and Sixth Amendment"]; const asks107=row%3===2; const a=amendment(asks107?"One Hundred and Seventh Amendment":names[row%3]); stem=`${a.amendment} is associated with:`; correct=a.change;
+    options=moveCorrect([correct,...names.filter(n=>n!==a.amendment).map(n=>amendment(n).change),...(asks107?[]:["Anti-defection under the Tenth Schedule"])],correct,target); explanation=`${a.amendment} (${a.year}): ${a.change}.`; ({sourceIds,sourceFactIds}=meta([a]));
   } else {
     const sets=[
       [["Article 368 allows constitutional amendment by Parliament.","The basic structure doctrine limits the amending power.","The Seventh Schedule contains the Union, State and Concurrent Lists."],"All three","All three statements are correct."],

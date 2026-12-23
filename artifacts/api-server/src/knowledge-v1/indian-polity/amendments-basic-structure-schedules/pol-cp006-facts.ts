@@ -4,6 +4,7 @@ const K = "SCI-KESAVANANDA-1973";
 const B = "SCI-BASIC-STRUCTURE-2022";
 const J24 = "SCI-ARTICLE31C-2024";
 const A106 = "CONSTITUTION-106TH-AMENDMENT-2023";
+const A107 = "GAZETTE-CONSTITUTION-107-2026";
 const src = (id: string, sourceIds: readonly string[] = [C]) => ({ sourceIds, sourceFactIds: [id] as const });
 
 export const POL_CP006_ARTICLE368_V1 = Object.freeze({
@@ -76,4 +77,5 @@ export const POL_CP006_HIGH_YIELD_AMENDMENTS_V1 = Object.freeze([
   { amendment: "One Hundred and First Amendment", year: 2016, change: "Introduced the constitutional framework for the Goods and Services Tax", ...src("pol-cp006-amendment-101") },
   { amendment: "One Hundred and Third Amendment", year: 2019, change: "Provided for reservation for economically weaker sections under the constitutional framework", ...src("pol-cp006-amendment-103") },
   { amendment: "One Hundred and Sixth Amendment", year: 2023, change: "Provides for reservation of one-third of seats for women in the Lok Sabha, State Legislative Assemblies and the Legislative Assembly of the National Capital Territory of Delhi, subject to its constitutional commencement and delimitation framework", ...src("pol-cp006-amendment-106", [C, A106]) },
+  { amendment: "One Hundred and Seventh Amendment", year: 2026, change: "Raised the maximum strength of the Lok Sabha to 815 members from States and 35 from Union territories", ...src("pol-cp006-amendment-107", [A107]) },
 ]);
