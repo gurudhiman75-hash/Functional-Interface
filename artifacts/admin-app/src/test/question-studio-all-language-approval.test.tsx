@@ -92,8 +92,23 @@ describe('Question Studio all-language approval controls', () => {
     expect(harness.approve).toHaveBeenCalledWith([
       { itemId: 'item-1', languages: ['hi', 'pa'], expectedStatus: 'unreviewed', expectedVersion: 2 },
     ]);
+    expect(await screen.findByText('Approved in English · Hindi · Punjabi')).toBeVisible();
     expect(harness.oldApproval).not.toHaveBeenCalled();
     expect(harness.bankHandoff).not.toHaveBeenCalled();
+  });
+
+  it('shows a blocked decision beside the clicked button even when the queue summary is off screen', async () => {
+    harness.approve.mockResolvedValueOnce({ results: [{
+      itemId: 'item-1', ok: false, code: 'NATIVE_APPROVE_SAVED_EDIT_REQUIRES_REVIEW',
+      details: { language: 'pa' },
+    }] });
+    await openReview();
+    const button = screen.getAllByRole('button', { name: 'Approve all languages' })[0]!;
+    fireEvent.click(button);
+    await waitFor(() => expect(button.parentElement?.querySelector('[role="alert"]'))
+      .toHaveTextContent('Punjabi: A saved language edit needs individual review'));
+    expect(harness.approve).toHaveBeenCalledTimes(1);
+    expect(harness.oldApproval).not.toHaveBeenCalled();
   });
 
   it('sends only the checked questions, and keeps a blocked question selected for review', async () => {

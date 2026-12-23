@@ -183,7 +183,9 @@ export async function onRequest({ request, env = {} }) {
   const nativeEditorialPath =
     env.EXAMTREE_NATIVE_REVIEW_CANDIDATE_ENABLED === "true" &&
     env.EXAMTREE_NATIVE_EDITORIAL_ENABLED === "true" &&
-    ((request.method === "GET" &&
+    ((request.method === "POST" &&
+      incoming.pathname === "/api/admin/question-studio/native-editorial/approve-selected") ||
+     (request.method === "GET" &&
       /^\/api\/admin\/question-studio\/bank-question\/[0-9a-f-]{36}\/languages$/i.test(incoming.pathname)) ||
      (request.method === "GET" &&
       /^\/api\/admin\/question-studio\/items\/[0-9a-f-]{36}\/native-editorial$/i.test(incoming.pathname)) ||

@@ -387,6 +387,9 @@ export function QuestionStudioCockpitPage() {
   const [batchSelection, setBatchSelection] = useState<QuestionStudioItem[]>([]);
   const [batchReviewBusy, setBatchReviewBusy] = useState(false);
   const [allLanguageFailures, setAllLanguageFailures] = useState<Array<{ id: string; label: string; message: string }>>([]);
+  const [groupedFeedback, setGroupedFeedback] = useState<{
+    id: string; version: number; state: 'pending' | 'saved' | 'error'; message: string;
+  } | null>(null);
   const [languageApprovalRefresh, setLanguageApprovalRefresh] = useState<Record<string, number>>({});
   const groupedApprovalInFlight = useRef(false);
   const [batchFailures, setBatchFailures] = useState<Array<{ itemId: string; message?: string }>>([]);
@@ -1399,6 +1402,11 @@ export function QuestionStudioCockpitPage() {
     groupedApprovalInFlight.current = true;
     setBatchReviewBusy(true);
     setAllLanguageFailures([]);
+    const single = unique.length === 1 ? candidates[0] : undefined;
+    setGroupedFeedback(single ? {
+      id: single.itemId, version: single.expectedVersion, state: 'pending',
+      message: 'Approving English and ' + single.languages.map(lang => LANGUAGE_LABELS[lang]).join(' and ') + '…',
+    } : null);
     const succeeded = new Set<string>();
     const failures = unique.filter(item => !candidates.some(candidate => candidate.itemId === item.id))
       .map(item => ({ id: item.id, label: label(item), message: 'Not eligible for all-language approval. Review it individually.' }));
@@ -1421,19 +1429,28 @@ export function QuestionStudioCockpitPage() {
             }
           }
         } catch (error) {
-          const message = error instanceof Error ? error.message : 'Approval was not confirmed. Refresh before retrying.';
+          const message = error instanceof AdminApiError
+            ? error.message + (error.code ? ' [' + error.code + ']' : '')
+            : error instanceof Error ? error.message : 'Approval was not confirmed. Refresh before retrying.';
           failures.push(...chunk.map(candidate => ({
             id: candidate.itemId, label: label(byId.get(candidate.itemId)!), message,
           })));
         }
       }
       setAllLanguageFailures(failures);
+      if (single) {
+        const saved = succeeded.has(single.itemId);
+        setGroupedFeedback({
+          id: single.itemId, version: single.expectedVersion, state: saved ? 'saved' : 'error',
+          message: saved
+            ? 'Approved in ' + ['en', ...single.languages].map(lang => LANGUAGE_LABELS[lang]).join(' · ')
+            : failures[0]?.message ?? 'Approval was not confirmed. Refresh before retrying.',
+        });
+      }
       if (succeeded.size) {
         setSelectedIds(current => new Set([...current].filter(id => !succeeded.has(id))));
         setBatchSelection(current => current.filter(item => !succeeded.has(item.id)));
-      }
-      await refreshReviewPage({ background: true });
-      if (succeeded.size) {
+
         setLanguageApprovalRefresh(current => {
           const next = { ...current };
           for (const id of succeeded) next[id] = (next[id] ?? 0) + 1;
@@ -1443,6 +1460,11 @@ export function QuestionStudioCockpitPage() {
       const summary = `${succeeded.size} approved in all requested languages · ${failures.length} need attention`;
       if (failures.length) showToast.info('Language approval results', summary);
       else showToast.success('Language approvals saved', summary);
+      try {
+        await refreshReviewPage({ background: true });
+      } catch {
+        showToast.error('Review queue could not refresh', 'Reload the queue to see current approval statuses.');
+      }
     } finally {
       groupedApprovalInFlight.current = false;
       setBatchReviewBusy(false);
@@ -2240,9 +2262,21 @@ export function QuestionStudioCockpitPage() {
             </li>)}
           </ul>}
           {loadingReviewPage && reviewRuns.length === 0 ? <div className="flex items-center justify-center gap-2 p-12 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin" /> Loading review queue…</div> : filteredRuns.length === 0 ? <div className="p-12 text-center"><Database className="mx-auto h-7 w-7 text-muted-foreground" /><p className="mt-3 text-sm font-semibold">No generated items match this view</p><p className="mt-1 text-xs text-muted-foreground">Create a run or clear the filters.</p></div> : <div className="divide-y">{reviewDisplayRuns.map(({ run, items }) => <RunSection key={run.id} compact={compactView && !focusedReview} run={run} items={items} nativeLanguagesByPackage={reviewNativeLanguagesByPackage} expanded={focusedReview || expandedRuns.has(run.id)} selectedIds={selectedIds} qualityByItem={qualityByItem} duplicates={duplicates} expandedItems={focusedReview ? new Set(items.map(item=>item.id)) : expandedItems} editingItemId={editingItemId} revisingItemId={revisingItemId} canReview={canReview && !updating && !loadingReviewPage && !revisingItemId && !batchReviewBusy}
-            allLanguagesAction={item => allLanguageCandidate(item, run) && <Button type="button" size="sm" variant="outline"
-              disabled={!canReview || allLanguageBusy || editingItemId === item.id}
-              onClick={() => void approveAllLanguages([item])}>Approve all languages</Button>}
+            allLanguagesAction={item => {
+              if (!allLanguageCandidate(item, run)) return null;
+              const feedback = groupedFeedback?.id === item.id && groupedFeedback.version === item.currentVersionNumber
+                ? groupedFeedback : null;
+              return <>
+                <Button type="button" size="sm" variant="outline"
+                  disabled={!canReview || allLanguageBusy || editingItemId === item.id}
+                  onClick={() => void approveAllLanguages([item])}>Approve all languages</Button>
+                {feedback && <span role={feedback.state === 'error' ? 'alert' : 'status'}
+                  className={cn('self-center text-xs', feedback.state === 'error' ? 'text-destructive' :
+                    feedback.state === 'saved' ? 'text-success' : 'text-muted-foreground')}>
+                  {feedback.message}
+                </span>}
+              </>;
+            }}
             languageApprovalRefresh={languageApprovalRefresh}
             onDelete={target => void deleteFromQueue(run, target)} onToggle={() => focusedReview ? setFocusedReview(false) : setExpandedRuns((current) => { const next = new Set(current); next.has(run.id) ? next.delete(run.id) : next.add(run.id); return next; })} onToggleItem={(id) => focusedReview ? setFocusedReview(false) : setExpandedItems((current) => { const next = new Set(current); next.has(id) ? next.delete(id) : next.add(id); return next; })} onSelect={(id, checked) => setSelectedIds((current) => { const next = new Set(current); checked ? next.add(id) : next.delete(id); return next; })} onSelectRun={(checked) => setSelectedIds((current) => { const next = new Set(current); items.forEach((item) => checked ? next.add(item.id) : next.delete(item.id)); return next; })} onEdit={setEditingItemId} onDecision={(status, id) => void applyStatus(status, [id])} onRevise={async (input) => { try { const result = await reviseItem(input); applyRevision(result.item); setEditingItemId(null); showToast.success('Revision saved', 'Question updated in place. The rest of your review list stays open.'); } catch (caught) { showToast.error('Revision failed', caught instanceof Error ? caught.message : 'Unable to save revision.'); } }} />)}</div>}
           </div>

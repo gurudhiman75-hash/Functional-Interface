@@ -554,3 +554,47 @@ test("Review Queue native locale preview canary is opt-in and limited to one rea
     assert.equal((await invalid.json()).code,"NATIVE_LOCALIZATION_CANDIDATE_MISCONFIGURED");
   } finally {globalThis.fetch=original;}
 });
+
+test("grouped language approval follows the individual editorial route only under both production flags", async () => {
+  const admin = "https://admin-candidate---examtree-api-ttnfjefqka-el.a.run.app";
+  const native = "https://native-localization-candidate---examtree-api-ttnfjefqka-el.a.run.app";
+  const env = {
+    EXAMTREE_ADMIN_UPSTREAM: "cloud-run-deterministic",
+    EXAMTREE_ADMIN_CANARY_ORIGIN: admin,
+    EXAMTREE_NATIVE_LOCALIZATION_CANDIDATE_ORIGIN: native,
+    EXAMTREE_NATIVE_REVIEW_CANDIDATE_ENABLED: "true",
+    EXAMTREE_NATIVE_EDITORIAL_ENABLED: "true",
+  };
+  const path = "/api/admin/question-studio/native-editorial/approve-selected";
+  const single = "/api/admin/question-studio/items/01111111-1111-4111-8111-111111111111/native-editorial/approve-languages";
+  const original = globalThis.fetch;
+  const body = JSON.stringify({ items: [{ languages: ["pa"] }] });
+  try {
+    let forwarded;
+    globalThis.fetch = async request => {
+      forwarded = request;
+      return Response.json({ results: [] });
+    };
+    for (const [route, method, overrides, expected] of [
+      [single, "POST", {}, native],
+      [path, "POST", {}, native],
+      [path, "GET", {}, admin],
+      [path + "/other", "POST", {}, admin],
+      [path, "POST", { EXAMTREE_NATIVE_EDITORIAL_ENABLED: "false" }, admin],
+      [path, "POST", { EXAMTREE_NATIVE_REVIEW_CANDIDATE_ENABLED: "false" }, admin],
+      ["/api/admin/question-studio/items/bulk", "PATCH", {}, admin],
+    ]) {
+      const result = await onRequest({
+        request: req("https://examtree.in" + route, method, {
+          headers: { Authorization: "Bearer fixture", "Content-Type": "application/json" },
+          body: method === "GET" ? undefined : body,
+        }),
+        env: { ...env, ...overrides },
+      });
+      assert.equal(result.status, 200);
+      assert.equal(forwarded.url, expected + route);
+      assert.equal(forwarded.headers.get("Authorization"), "Bearer fixture");
+      if (method !== "GET") assert.equal(await forwarded.text(), body);
+    }
+  } finally { globalThis.fetch = original; }
+});
