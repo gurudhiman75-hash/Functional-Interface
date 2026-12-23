@@ -7,6 +7,7 @@ import {
   parseOfficialListing,
   type OfficialListingAdapter,
 } from "./official-listing";
+import { parsePibDailyList } from "./pib-daily-list";
 import {
   assertPublicHttpsSourceUrl,
   fetchBoundedOfficialText,
@@ -33,6 +34,8 @@ const LISTING_ADAPTERS = new Set<OfficialListingAdapter>([
   "punjab_press_releases",
   "punjab_lok_bhavan_press",
 ]);
+// The PIB month page lists well over a thousand releases.
+const MAX_PIB_LIST_BYTES = 10_000_000;
 
 export type ScheduledSourceResult = {
   sourceKey: string;
@@ -106,9 +109,26 @@ async function upsertCandidate(args: {
   externalId?: string;
   summary?: string;
   payload: Record<string, unknown>;
+  /** Leave a release another channel already stored as it is. */
+  keepExisting?: boolean;
 }) {
   const sourceKey = String(args.source.sourceKey);
   const dedupeKey = sourceCandidateDedupeKey(sourceKey, args.sourceUrl, args.title);
+  if (args.keepExisting) {
+    const added = await sqlClient`
+      INSERT INTO content.current_affairs_ingestion_candidates (
+        id, source_id, source_url, external_id, raw_title, raw_summary, published_at,
+        dedupe_key, status, payload, created_at, updated_at
+      ) VALUES (
+        ${randomUUID()}::uuid, ${String(args.source.id)}::uuid, ${args.sourceUrl}, ${args.externalId ?? null},
+        ${args.title}, '', ${args.publishedAt ?? null}, ${dedupeKey}, 'queued',
+        ${JSON.stringify(args.payload)}::jsonb, now(), now()
+      )
+      ON CONFLICT DO NOTHING
+      RETURNING id
+    `;
+    return Boolean(added[0]);
+  }
   const rows = await sqlClient`
     INSERT INTO content.current_affairs_ingestion_candidates (
       id, source_id, source_url, source_document_id, external_id,
@@ -190,38 +210,44 @@ async function ingestFeedSource(source: Record<string, unknown>, trigger: FeedIn
 async function ingestOfficialListingSource(source: Record<string, unknown>, trigger: FeedIngestionTrigger): Promise<ScheduledSourceResult> {
   const sourceKey = String(source.sourceKey);
   const listingUrl = assertPublicHttpsFeedUrl(String(source.listingUrl ?? ""));
+  const pibList = source.listingAdapter === "pib_month_releases";
   const adapter = String(source.listingAdapter ?? "") as OfficialListingAdapter;
-  if (!LISTING_ADAPTERS.has(adapter)) {
+  if (!pibList && !LISTING_ADAPTERS.has(adapter)) {
     throw new Error(`Unsupported official listing adapter: ${String(source.listingAdapter ?? "")}`);
   }
   const html = await fetchBoundedOfficialText(listingUrl, {
     accept: "text/html,application/xhtml+xml;q=0.9,text/plain;q=0.5",
-    maxBytes: MAX_LISTING_BYTES,
+    maxBytes: pibList ? MAX_PIB_LIST_BYTES : MAX_LISTING_BYTES,
     label: "Official listing",
   });
-  const entries = parseOfficialListing(html, listingUrl, adapter);
+  const entries = pibList
+    ? parsePibDailyList(html, listingUrl).map((entry) => ({ ...entry, dateConfidence: "explicit" as const, discoveryKeywords: [] as string[] }))
+    : parseOfficialListing(html, listingUrl, adapter);
   let created = 0;
   let updated = 0;
   let skippedUndated = 0;
 
-  for (const entry of entries) {
-    if (!entry.publishedAt) {
-      skippedUndated += 1;
-      continue;
-    }
-    const inserted = await upsertCandidate({
-      source,
-      sourceUrl: entry.link,
-      title: entry.title,
-      publishedAt: entry.publishedAt,
-      payload: {
-        ingestionChannel: trigger === "on_demand" ? "on_demand_official_listing" : "scheduled_official_listing",
-        listingAdapter: adapter,
-        dateConfidence: entry.dateConfidence,
-        discoveryKeywords: entry.discoveryKeywords,
-        ...sourceProvenance(source),
-      },
-    });
+  // Releases from the full list belong to the PIB source, the same as those from its feed.
+  const owner = pibList
+    ? { ...source, ...(await sqlClient`SELECT id::text AS id, source_key AS "sourceKey" FROM content.current_affairs_sources WHERE source_key = 'pib'`)[0] }
+    : source;
+  const dated = entries.filter((entry) => entry.publishedAt);
+  skippedUndated = entries.length - dated.length;
+  const outcomes = await mapPooled(dated, ENTRY_CONCURRENCY, (entry) => upsertCandidate({
+    source: owner,
+    keepExisting: pibList,
+    sourceUrl: entry.link,
+    title: entry.title,
+    publishedAt: entry.publishedAt,
+    payload: {
+      ingestionChannel: trigger === "on_demand" ? "on_demand_official_listing" : "scheduled_official_listing",
+      listingAdapter: source.listingAdapter,
+      dateConfidence: entry.dateConfidence,
+      discoveryKeywords: entry.discoveryKeywords,
+      ...sourceProvenance(source),
+    },
+  }));
+  for (const inserted of outcomes) {
     if (inserted) created += 1;
     else updated += 1;
   }
@@ -289,7 +315,7 @@ export async function runScheduledFeedIngestion(now = new Date(), options: FeedI
         content_policy AS "contentPolicy"
       FROM content.current_affairs_sources
       WHERE is_active = true
-        AND (${options.feedsOnly ?? false}::boolean = false OR ingestion_mode IN ('feed', 'feed_and_pdf'))
+        AND (${options.feedsOnly ?? false}::boolean = false OR ingestion_mode IN ('feed', 'feed_and_pdf') OR listing_adapter = 'pib_month_releases')
         AND (
           (ingestion_mode IN ('feed', 'feed_and_pdf') AND feed_url IS NOT NULL)
           OR

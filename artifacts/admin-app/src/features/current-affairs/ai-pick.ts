@@ -26,6 +26,7 @@ export function buildPickPrompt(items: PickInput[], keep: number) {
   const list = items.map((item, index) => `${index + 1}. ${item.title.slice(0, 160)} [${item.sourceName}]`).join('\n');
   return `You choose current affairs for Indian government exam preparation (SSC, Banking, Punjab state exams).
 From the numbered headlines below, pick up to ${keep} that are most likely to be asked in exams: government decisions, schemes, laws and court rulings, RBI/economy figures, appointments, awards, summits and treaties, science and space, sports results of national importance, important reports and rankings, Punjab state policy.
+Always pick disease outbreaks, major disasters with mass casualties, India's role in global groups, inter-state water disputes, Supreme Court rulings and national sports titles.
 Skip crime stories about individuals, gossip, local incidents and routine updates with no examinable fact.
 Score each pick from 1 (weak) to 10 (very likely asked). Give a reason of at most 12 words.
 Return JSON only: {"picks":[{"n":<headline number>,"score":<1-10>,"reason":"..."}]}

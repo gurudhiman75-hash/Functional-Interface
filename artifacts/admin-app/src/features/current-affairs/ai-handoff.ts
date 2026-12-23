@@ -4,10 +4,11 @@ import { englishOf, wrongScriptWords, withoutEnglishBrackets } from './local-tra
 import { TAGS } from './quick-desk-tags';
 import { glossaryLines } from './translation-glossary';
 
-export type HandoffHeadline = { id: string; title: string; url: string; sourceName: string; summary: string; bankingReview?: string | null; priorityReview?: string | null; relatedUrls?: string[] };
+export type HandoffHeadline = { id: string; title: string; url: string; sourceName: string; summary: string; bankingReview?: string | null; priorityReview?: string | null; mustInclude?: string | null; relatedUrls?: string[] };
 
 const HEAD_LABEL = /governor|chairman|chairperson|president|prime minister|chief|director|\bhead\b|minister|secretary|ceo|managing|commissioner|speaker|leader|general/i;
-const MAX_HEADLINES = 400;
+// PIB's full list alone can add a couple of hundred headlines a day.
+const MAX_HEADLINES = 800;
 /** Stories per writing file: three languages each make a long reply, so big days are split. */
 /** Stories per writing file. A reply with Hindi and Punjabi is far longer, so fewer fit; task mode may manage more. */
 export const BATCH_OPTIONS = [4, 8, 12, 15] as const;
@@ -19,14 +20,16 @@ const crore = 'Write Indian figures the Indian way in Hindi and Punjabi: crore a
 export function buildPickRequest(date: string, headlines: HandoffHeadline[], count: number, skipUrls: ReadonlySet<string> = new Set()) {
   const available = headlines.filter((item) => !skipUrls.has(item.url) && !item.relatedUrls?.some((url) => skipUrls.has(url)));
   const priority = (item: HandoffHeadline) => item.priorityReview || item.bankingReview;
-  const open = [...available.filter(priority), ...available.filter((item) => !priority(item))].slice(0, MAX_HEADLINES);
-  const lines = open.map((item) => JSON.stringify({ id: item.id, headline: item.title, source: item.sourceName, summary: item.summary, ...(item.bankingReview ? { bankingReview: item.bankingReview } : {}), ...(item.priorityReview ? { priorityReview: item.priorityReview } : {}) }));
+  const rank = (item: HandoffHeadline) => (item.mustInclude ? 0 : priority(item) ? 1 : 2);
+  const open = [...available].sort((a, b) => rank(a) - rank(b)).slice(0, MAX_HEADLINES);
+  const lines = open.map((item) => JSON.stringify({ id: item.id, headline: item.title, source: item.sourceName, summary: item.summary, ...(item.bankingReview ? { bankingReview: item.bankingReview } : {}), ...(item.priorityReview ? { priorityReview: item.priorityReview } : {}), ...(item.mustInclude ? { mustInclude: item.mustInclude } : {}) }));
   return `TASK: Pick the most exam-relevant news for ${date} for Indian government exam preparation (SSC, Banking, Punjab state exams).
 
 Below are news headlines, one JSON object per line. ${count > 0 ? `Choose the ${count} that are most likely to be asked in exams.` : 'Choose every headline that deserves a place in an exam-prep daily brief. There is NO fixed number: a quiet day may have 20, a busy day 50 or more. Include anything likely to be asked; skip routine, repeated and weak items, and never pad the list.'} Do NOT write stories yet; only choose.
 
 PREFER (highest first): Parliament, Constitution, laws, bills and court rulings; Union Cabinet and government schemes; RBI rate decisions and economy figures (GDP, inflation, rates, budget numbers); international summits, treaties and visits; appointments; awards and rankings; reports and indices with figures; science, space and defence; national-level sports results and squads; Punjab state policy and Punjab-related news.
-AVOID: crime or accidents involving individuals, gossip, local civic news, party-political rows and quotes, routine notices (bank-specific directions, auction results, weekly statistics) unless they carry an examinable change.
+MUST INCLUDE: disease outbreaks, major disasters with mass casualties, India's role in global groups, inter-state water disputes, Supreme Court rulings and national sports titles. Include one story for each such event among headlines marked mustInclude, unless it has nothing examinable.
+AVOID: crime or accidents involving individuals (a mass-casualty disaster is not one), gossip, local civic news, party-political rows and quotes, routine notices (bank-specific directions, auction results, weekly statistics) unless they carry an examinable change.
 BALANCE: Use no more than 3 stories on routine RBI or regulator notices, and normally no more than 4 from one source. Prioritise exam-relevant development-bank loans, rural finance, schemes and regulator decisions flagged as bankingReview. Review priorityReview items for state schemes, national decisions, official reports, appointments, honours, science and major sports. No category quotas. The routine-notice cap does not apply to substantive banking developments. Cover different subjects; do not skip a major item merely because the same provider published other stories.
 If several headlines are about the same event, choose the one with the most information and mention the others' ids in "alsoSee".
 

@@ -18,6 +18,7 @@ import {
   LANGUAGE_NAMES, allowsReuse, changeDesk, emptyStory, fetchQuickDeskFeeds, getHistory, getQuickDesk, getRevision,
   type DeskAction, type HistoryEntry, type Language, type QuickDesk, type Stage, type Story,
 } from '@/features/current-affairs/quick-desk-api';
+import { notPicked, staleFetch } from '@/features/current-affairs/quick-desk-warnings';
 import { TAGS, suggestTags, tagLabel } from '@/features/current-affairs/quick-desk-tags';
 import { needsDraft } from '@/features/current-affairs/local-ai-batch';
 import { CATEGORIES, inCategory, type CategoryKey } from '@/features/current-affairs/quick-desk-categories';
@@ -128,6 +129,8 @@ export function CurrentAffairsQuickDeskPage() {
   const idle = busy === null && !drafting;
   const summaries = new Set((desk?.headlines ?? []).flatMap((item) => [item, ...item.duplicates]).map((item) => item.summary ?? '').filter(Boolean));
   const added = new Set(stories.map((item) => item.url).filter(Boolean));
+  const missing = notPicked(desk?.headlines ?? [], added);
+  const stale = staleFetch(desk?.lastFetchedAt);
   const matches = (item: QuickDesk['headlines'][number], key: CategoryKey | '') =>
     !key || [item, ...item.duplicates].some((story) => inCategory(story, key));
   const inChosen = (desk?.headlines ?? []).filter((item) => matches(item, category));
@@ -158,6 +161,7 @@ export function CurrentAffairsQuickDeskPage() {
         actions={<Input type="date" aria-label="Date" value={date} max={todayInIndia()} disabled={!idle} onChange={(event) => event.target.value && setDate(event.target.value)} className="w-[160px]" />}
       />
       <CurrentAffairsTabs />
+      {stale ? <p role="alert" className="rounded-lg border border-amber-500/40 bg-amber-500/10 px-4 py-3 text-sm">{stale}</p> : null}
       {error ? <div role="alert" className="rounded-lg border border-destructive/30 bg-destructive/10 px-4 py-3 text-sm text-destructive">{error} <button className="underline" onClick={() => void load(desk === null)}>Retry</button></div> : null}
       {!desk && !error ? <p className="flex items-center gap-2 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin" />Loading…</p> : null}
 
@@ -173,7 +177,7 @@ export function CurrentAffairsQuickDeskPage() {
               }).catch(fail).finally(() => setBusy(null));
             }}>{spin('fetch', <RefreshCw className="mr-2 h-4 w-4" />)}Fetch latest</Button>
           </div>
-          <GeminiHandoff key={date} date={date} headlines={(desk?.headlines ?? []).map(({ id, title, url, sourceName, summary, bankingReview, priorityReview, duplicates }) => ({ id, title, url, sourceName, summary, bankingReview: bankingReview ?? duplicates.find((item) => item.bankingReview)?.bankingReview, priorityReview: priorityReview ?? duplicates.find((item) => item.priorityReview)?.priorityReview, relatedUrls: duplicates.map((item) => item.url) }))} coverageSources={desk?.coverageSources ?? desk?.bankingSources} added={added} disabled={!canEdit || !idle}
+          <GeminiHandoff key={date} date={date} headlines={(desk?.headlines ?? []).map(({ id, title, url, sourceName, summary, bankingReview, priorityReview, mustInclude, duplicates }) => ({ id, title, url, sourceName, summary, mustInclude: mustInclude ?? duplicates.find((item) => item.mustInclude)?.mustInclude, bankingReview: bankingReview ?? duplicates.find((item) => item.bankingReview)?.bankingReview, priorityReview: priorityReview ?? duplicates.find((item) => item.priorityReview)?.priorityReview, relatedUrls: duplicates.map((item) => item.url) }))} coverageSources={desk?.coverageSources ?? desk?.bankingSources} added={added} disabled={!canEdit || !idle}
             onAdd={(incoming) => change((current) => [...current, ...incoming.filter((item) => !current.some((story) => story.url === item.url))])} />
           <AiPick items={(desk?.headlines ?? []).map(({ id, title, url, sourceName }) => ({ id, title, url, sourceName }))} added={added} disabled={!canEdit || !idle}
             onAdd={(picked) => change((current) => [...current, ...picked.filter((item) => !current.some((story) => story.url === item.url)).map((item) => {
@@ -269,6 +273,12 @@ export function CurrentAffairsQuickDeskPage() {
               update={(update) => change((current) => current.map((entry) => entry.id === item.id ? update(entry) : entry))}
               move={(step) => move(index, step)} remove={() => change((current) => current.filter((entry) => entry.id !== item.id))} />)}
           </ol>
+          {missing.length ? <details className="rounded-lg border border-amber-500/40 bg-amber-500/10 px-3 py-2 text-sm">
+            <summary className="cursor-pointer font-medium">{missing.length} major headline{missing.length === 1 ? '' : 's'} not picked</summary>
+            <ul className="mt-2 max-h-64 space-y-1 overflow-y-auto">
+              {missing.map((item) => <li key={item.id}><a href={item.url} target="_blank" rel="noopener noreferrer" className="underline">{item.title}</a> <span className="text-xs text-muted-foreground">({item.reason})</span></li>)}
+            </ul>
+          </details> : null}
           <div className="flex flex-wrap gap-2 border-t pt-3">
             <Button disabled={!canPublish || !idle || stories.length === 0 || !needsPublish} onClick={() => {
               if (window.confirm(`Publish ${date} to students? English is published, plus any approved translation. Unapproved translations are removed from students.`)) void act('publish');
