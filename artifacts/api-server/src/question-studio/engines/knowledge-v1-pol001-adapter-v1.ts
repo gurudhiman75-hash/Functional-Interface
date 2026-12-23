@@ -7,6 +7,8 @@ import type {
   PolLocaleV1,
   PolLocalizedQuestionV1,
 } from "../../knowledge-v1/indian-polity/localization-v1/pol-localization-types-v1";
+import { resolvePolAddedTopicSourcesV1 } from "../../knowledge-v1/indian-polity/pol-001-added-topics-v1";
+import { applyPolEditorialCorrectionV1 } from "../../knowledge-v1/indian-polity/pol-001-editorial-corrections-v1";
 import { applyPolityFinalEditorialStemPass } from "../../knowledge-v1/indian-polity/pol-001-final-editorial-stem-pass-v1";
 import { generatePolCp001ReviewBatchV1 } from "../../knowledge-v1/indian-polity/constitutional-history/pol-cp001-review-generator-v1";
 import { generatePolCp002ReviewBatchV2 } from "../../knowledge-v1/indian-polity/constituent-assembly/pol-cp002-review-generator-v2";
@@ -147,18 +149,20 @@ function materializeQuestion(cpId: string, value: unknown, index: number): Froze
   }
   if (!sourceIds.length) throw new Error(`${questionId}: missing source IDs`);
 
-  const edited = applyPolityFinalEditorialStemPass({
+  const edited = applyPolEditorialCorrectionV1(
+    applyPolityFinalEditorialStemPass({
+      questionId,
+      stem,
+      options: options as readonly string[],
+      correctIndex,
+      canonicalAnswer,
+      explanation,
+    }),
     questionId,
-    qlId,
-    difficulty,
-    stem,
-    options,
-    correctIndex,
-    canonicalAnswer,
-    explanation,
-    sourceIds,
-    sourceFactIds,
-  });
+    "en",
+  );
+
+  const sources = resolvePolAddedTopicSourcesV1(questionId, sourceIds, sourceFactIds);
 
   return Object.freeze({
     questionId,
@@ -166,12 +170,12 @@ function materializeQuestion(cpId: string, value: unknown, index: number): Froze
     qlId,
     difficulty,
     stem: edited.stem,
-    options: Object.freeze([...options]),
+    options: Object.freeze([...edited.options]),
     correctIndex,
-    canonicalAnswer,
-    explanation,
-    sourceIds: Object.freeze([...sourceIds]),
-    sourceFactIds: Object.freeze([...sourceFactIds]),
+    canonicalAnswer: edited.canonicalAnswer,
+    explanation: edited.explanation,
+    sourceIds: Object.freeze(sources.sourceIds),
+    sourceFactIds: Object.freeze(sources.sourceFactIds),
   });
 }
 

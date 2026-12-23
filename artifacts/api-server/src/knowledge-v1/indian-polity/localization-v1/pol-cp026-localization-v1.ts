@@ -247,7 +247,7 @@ function option(x:string,locale:NativeLocale):string{
  m=x.match(/^(\d+) years$/);if(m)return m[1]+(locale==="hi"?" वर्ष":" ਸਾਲ");
  m=x.match(/^(\d{1,2}) (January|July|May) (\d{4})$/);if(m){const mm:any={January:p("जनवरी","ਜਨਵਰੀ"),July:p("जुलाई","ਜੁਲਾਈ"),May:p("मई","ਮਈ")};return m[1]+" "+mm[m[2]][locale]+" "+m[3];}
  const am:Record<string,Pair>={
-  "Forty-second Amendment":p("42वाँ संविधान संशोधन","42ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ"),"Forty-fourth Amendment":p("44वाँ संविधान संशोधन","44ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ"),"Fifteenth Amendment":p("15वाँ संविधान संशोधन","15ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ"),"Seventh Amendment":p("7वाँ संविधान संशोधन","7ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ"),"Seventy-fifth Amendment":p("75वाँ संविधान संशोधन","75ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ"),"Twenty-eighth Amendment":p("28वाँ संविधान संशोधन","28ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ")};
+  "Forty-second Amendment":p("42वाँ संविधान संशोधन","42ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ"),"Forty-fourth Amendment":p("44वाँ संविधान संशोधन","44ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ"),"Fifteenth Amendment":p("15वाँ संविधान संशोधन","15ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ"),"Seventh Amendment":p("सातवाँ संविधान संशोधन","7ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ"),"Seventy-fifth Amendment":p("75वाँ संविधान संशोधन","75ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ"),"Twenty-eighth Amendment":p("28वाँ संविधान संशोधन","28ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ")};
  if(am[x])return am[x]![locale];
  throw new Error("POL-CP-026 missing localized option: "+x);
 }

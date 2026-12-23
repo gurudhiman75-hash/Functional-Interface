@@ -20,8 +20,8 @@ const ENGLISH=Object.freeze(generatePolCp006ReviewBatchV3().map(q=>applyPolityFi
 const ARTICLE368_SUBJECT=lp("संविधान में संशोधन करने की संसद की शक्ति और उसकी प्रक्रिया","ਸੰਵਿਧਾਨ ਵਿੱਚ ਸੋਧ ਕਰਨ ਦੀ ਸੰਸਦ ਦੀ ਸ਼ਕਤੀ ਅਤੇ ਇਸ ਦੀ ਪ੍ਰਕਿਰਿਆ");
 
 const AMEND:Readonly<Record<string,Pair>>=Object.freeze({
-"First Amendment":lp("1वाँ संविधान संशोधन","1ਲੀ ਸੰਵਿਧਾਨ ਸੋਧ"),
-"Seventh Amendment":lp("7वाँ संविधान संशोधन","7ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ"),
+"First Amendment":lp("पहला संविधान संशोधन","1ਲੀ ਸੰਵਿਧਾਨ ਸੋਧ"),
+"Seventh Amendment":lp("सातवाँ संविधान संशोधन","7ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ"),
 "Twenty-fourth Amendment":lp("24वाँ संविधान संशोधन","24ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ"),
 "Forty-second Amendment":lp("42वाँ संविधान संशोधन","42ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ"),
 "Forty-fourth Amendment":lp("44वाँ संविधान संशोधन","44ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ"),
@@ -34,6 +34,7 @@ const AMEND:Readonly<Record<string,Pair>>=Object.freeze({
 "One Hundred and First Amendment":lp("101वाँ संविधान संशोधन","101ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ"),
 "One Hundred and Third Amendment":lp("103वाँ संविधान संशोधन","103ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ"),
 "One Hundred and Sixth Amendment":lp("106वाँ संविधान संशोधन","106ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ"),
+"One Hundred and Seventh Amendment":lp("107वाँ संविधान संशोधन","107ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ"),
 });
 
 const CHANGE:Readonly<Record<string,Pair>>=Object.freeze({
@@ -50,6 +51,7 @@ const CHANGE:Readonly<Record<string,Pair>>=Object.freeze({
 "Limited the size of Councils of Ministers and strengthened anti-defection-related provisions":lp("मंत्रिपरिषद के आकार पर सीमा लगाई और दल-बदल विरोधी प्रावधान मजबूत किए","ਮੰਤਰੀ ਮੰਡਲ ਦੇ ਆਕਾਰ 'ਤੇ ਹੱਦ ਲਾਈ ਅਤੇ ਦਲ-ਬਦਲ ਵਿਰੋਧੀ ਪ੍ਰਬੰਧ ਮਜ਼ਬੂਤ ਕੀਤੇ"),
 "Introduced the constitutional framework for the Goods and Services Tax":lp("वस्तु एवं सेवा कर के लिए संवैधानिक ढाँचा लाया","ਵਸਤੂ ਅਤੇ ਸੇਵਾ ਕਰ ਲਈ ਸੰਵਿਧਾਨਕ ਢਾਂਚਾ ਲਿਆਂਦਾ"),
 "Provided for reservation for economically weaker sections under the constitutional framework":lp("आर्थिक रूप से कमजोर वर्गों के आरक्षण का संवैधानिक प्रावधान किया","ਆਰਥਿਕ ਤੌਰ 'ਤੇ ਕਮਜ਼ੋਰ ਵਰਗਾਂ ਲਈ ਰਾਖਵੇਂਕਰਨ ਦਾ ਸੰਵਿਧਾਨਕ ਪ੍ਰਬੰਧ ਕੀਤਾ"),
+"Raised the maximum strength of the Lok Sabha to 815 members from States and 35 from Union territories":lp("लोकसभा की अधिकतम सदस्य संख्या बढ़ाकर राज्यों से 815 और संघ राज्य क्षेत्रों से 35 की","ਲੋਕ ਸਭਾ ਦੀ ਵੱਧ ਤੋਂ ਵੱਧ ਮੈਂਬਰ ਗਿਣਤੀ ਵਧਾ ਕੇ ਰਾਜਾਂ ਤੋਂ 815 ਅਤੇ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ਾਂ ਤੋਂ 35 ਕੀਤੀ"),
 "Provides for reservation of one-third of seats for women in the Lok Sabha, State Legislative Assemblies and the Legislative Assembly of the National Capital Territory of Delhi, subject to its constitutional commencement and delimitation framework":lp("लोकसभा, राज्य विधानसभाओं और दिल्ली विधानसभा में महिलाओं के लिए एक-तिहाई सीटों के आरक्षण का प्रावधान करता है, संवैधानिक प्रारंभ और परिसीमन व्यवस्था के अधीन","ਲੋਕ ਸਭਾ, ਰਾਜ ਵਿਧਾਨ ਸਭਾਵਾਂ ਅਤੇ ਦਿੱਲੀ ਵਿਧਾਨ ਸਭਾ ਵਿੱਚ ਔਰਤਾਂ ਲਈ ਇੱਕ-ਤਿਹਾਈ ਸੀਟਾਂ ਦੇ ਰਾਖਵੇਂਕਰਨ ਦਾ ਪ੍ਰਬੰਧ ਕਰਦਾ ਹੈ, ਸੰਵਿਧਾਨਕ ਲਾਗੂ ਹੋਣ ਅਤੇ ਹੱਦਬੰਦੀ ਦੀ ਪ੍ਰਕਿਰਿਆ ਦੇ ਅਧੀਨ"),
 });
 
@@ -364,6 +366,7 @@ function explanation(q:(typeof ENGLISH)[number],l:NativeLocale):string{
  if(ql===18)return l==="hi"?"दसवीं अनुसूची में दल-बदल विरोधी प्रावधान हैं। इसे 52वें संविधान संशोधन, 1985 से जोड़ा गया।":"10ਵੀਂ ਅਨੁਸੂਚੀ ਵਿੱਚ ਦਲ-ਬਦਲ ਵਿਰੋਧੀ ਪ੍ਰਬੰਧ ਹਨ। ਇਹ 52ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ, 1985 ਰਾਹੀਂ ਜੋੜੀ ਗਈ।";
  if(ql===19)return l==="hi"?"ग्यारहवीं अनुसूची पंचायतों से संबंधित है। इसे 73वें संविधान संशोधन से जोड़ा गया और इसमें 29 विषय हैं।":"11ਵੀਂ ਅਨੁਸੂਚੀ ਪੰਚਾਇਤਾਂ ਬਾਰੇ ਹੈ। ਇਹ 73ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ ਰਾਹੀਂ ਜੋੜੀ ਗਈ ਅਤੇ ਇਸ ਵਿੱਚ 29 ਵਿਸ਼ੇ ਹਨ।";
  if(ql===20)return l==="hi"?"बारहवीं अनुसूची नगरपालिकाओं से संबंधित है। इसे 74वें संविधान संशोधन से जोड़ा गया और इसमें 18 विषय हैं।":"12ਵੀਂ ਅਨੁਸੂਚੀ ਨਗਰ ਪਾਲਿਕਾਵਾਂ ਬਾਰੇ ਹੈ। ਇਹ 74ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ ਰਾਹੀਂ ਜੋੜੀ ਗਈ ਅਤੇ ਇਸ ਵਿੱਚ 18 ਵਿਸ਼ੇ ਹਨ।";
+ if(ql===22&&q.canonicalAnswer==="One Hundred and Sixth Amendment")return l==="hi"?"106वें संविधान संशोधन (2023) ने लोकसभा और राज्य विधानसभाओं में महिलाओं के लिए एक-तिहाई सीटों के आरक्षण का प्रावधान किया। 107वें संशोधन (2026) से बदले गए अनुच्छेद 334A के अनुसार यह आरक्षण उस संशोधन के बाद होने वाले पहले परिसीमन के बाद लागू होगा।":"106ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ (2023) ਨੇ ਲੋਕ ਸਭਾ ਅਤੇ ਰਾਜ ਵਿਧਾਨ ਸਭਾਵਾਂ ਵਿੱਚ ਔਰਤਾਂ ਲਈ ਇੱਕ-ਤਿਹਾਈ ਸੀਟਾਂ ਦੇ ਰਾਖਵੇਂਕਰਨ ਦਾ ਪ੍ਰਬੰਧ ਕੀਤਾ। 107ਵੀਂ ਸੋਧ (2026) ਨਾਲ ਬਦਲੇ ਗਏ ਅਨੁਛੇਦ 334A ਅਨੁਸਾਰ ਇਹ ਰਾਖਵਾਂਕਰਨ ਉਸ ਸੋਧ ਤੋਂ ਬਾਅਦ ਹੋਣ ਵਾਲੀ ਪਹਿਲੀ ਹੱਦਬੰਦੀ ਤੋਂ ਬਾਅਦ ਲਾਗੂ ਹੋਵੇਗਾ।";
  if([21,22,25].includes(ql)){
    const am=q.canonicalAnswer in AMEND?q.canonicalAnswer:amendByChange(q.canonicalAnswer)!;const row=POL_CP006_HIGH_YIELD_AMENDMENTS_V1.find(x=>x.amendment===am)!;
    return l==="hi"?`${native(AMEND[am]!,l)} (${row.year}) का प्रमुख संबंध: ${native(CHANGE[row.change]!,l)}।`:`${native(AMEND[am]!,l)} (${row.year}) ਦਾ ਮੁੱਖ ਸੰਬੰਧ: ${native(CHANGE[row.change]!,l)}।`;

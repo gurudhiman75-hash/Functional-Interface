@@ -28,4 +28,11 @@ export const POL_CP012_SOURCES_V1: readonly PolCp012Source[] = Object.freeze([
     url: "https://www.doj.gov.in/static/uploads/2025/11/0420d9aef08a41515f6f92ac586189fe.pdf",
     notes: "Official Department of Justice material noting that the Ninety-Ninth Amendment and NJAC Act were declared unconstitutional and the prior collegium system became operative again.",
   },
+  {
+    sourceId: "GAZETTE-SC-NUMBER-OF-JUDGES-2026",
+    sourceType: "official",
+    title: "The Supreme Court (Number of Judges) Amendment Act, 2026 (Act No. 14 of 2026)",
+    url: "https://www.livelaw.in/pdf_upload/2026/08/12/sc-number-of-judges-act-693336.pdf",
+    notes: "Gazette of India copy hosted by LiveLaw. Raises the number of Judges, excluding the Chief Justice of India, from 33 to 37, deemed in force from 16 May 2026.",
+  },
 ]);

@@ -1,3 +1,5 @@
+import { POL_107TH_AMENDMENT_SOURCE } from "../pol-107th-amendment-source";
+
 export type PolCp006Source = {
   sourceId: string;
   sourceType: "official" | "judgment";
@@ -42,4 +44,5 @@ export const POL_CP006_SOURCES_V1: readonly PolCp006Source[] = Object.freeze([
     url: "https://www.legislative.gov.in/static/uploads/2025/07/677f65dda7c606ba1d13b8430af70555.pdf",
     notes: "Primary authority for the 106th Amendment and its women-reservation provisions.",
   },
+  POL_107TH_AMENDMENT_SOURCE,
 ]);

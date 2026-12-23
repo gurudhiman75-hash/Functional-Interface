@@ -26,7 +26,10 @@ export const POL_CP012_SEEDS_A: readonly PolCp012Seed[] = Object.freeze([
   q(2, "Presidential consultation with the Supreme Court is mainly under:", "Article 143", ["Article 131", "Article 137", "Article 144"], "Article 143 creates the Supreme Court's advisory jurisdiction when the President refers a qualifying question of law or fact for opinion.", "pol-cp012-art143"),
 
   // QL-003 — Appointment, tenure and retirement
-  q(3, "Who formally appoints a Judge of the Supreme Court?", "President", ["Prime Minister", "Chief Justice of India", "Parliament"], "Article 124 provides that every Supreme Court Judge is appointed by the President by warrant under the President's hand and seal.", "pol-cp012-art124"),
+  {
+    ...q(3, "What is the sanctioned strength of the Supreme Court, including the Chief Justice of India?", "38 Judges", ["34 Judges", "37 Judges", "31 Judges"], "The Supreme Court (Number of Judges) Amendment Act, 2026 raised the strength from 34 to 38: the Chief Justice of India and 37 other Judges. It applies from 16 May 2026.", "pol-cp012-strength"),
+    sourceIds: ["GAZETTE-SC-NUMBER-OF-JUDGES-2026"],
+  },
   q(3, "A Supreme Court Judge normally holds office until the age of:", "65 years", ["60 years", "62 years", "68 years"], "Article 124 fixes sixty-five years as the retirement age for a Supreme Court Judge, higher than the High Court retirement age.", "pol-cp012-art124"),
   q(3, "The Constitution fixes a separate minimum age for appointment as a Supreme Court Judge:", "No", ["Yes, 35 years", "Yes, 40 years", "Yes, 45 years"], "Article 124 sets professional qualifications and citizenship but does not prescribe a separate numerical minimum age for Supreme Court appointment.", "pol-cp012-art124"),
   q(3, "The formal instrument used to appoint a Supreme Court Judge is a:", "Warrant under the President's hand and seal", ["Resolution of Lok Sabha", "Order of the Chief Justice of India", "Joint sitting resolution"], "Article 124 uses a presidential warrant under hand and seal, showing that the formal appointment is made by the President.", "pol-cp012-art124"),
