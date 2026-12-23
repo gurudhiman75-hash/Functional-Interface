@@ -130,3 +130,21 @@ export function StoryNav({ language, position, total, previous, next, quiz }: {
     </nav>
   );
 }
+
+/** Wraps an open story and keeps a Next arrow on its right edge while the reader scrolls. */
+export function StoryWithArrow({ language, next, children }: { language: string; next?: NavTarget; children: ReactNode }) {
+  const locale = language === "hi" || language === "pa" ? language : "en";
+  if (!next) return <>{children}</>;
+  const label = `${NAV_LABELS[locale].next}: ${next.title}`;
+  const icon = <ArrowRight size={22} aria-hidden="true" />;
+  return (
+    <div className="ca-story-wrap">
+      {children}
+      <div className="ca-side-next">
+        {next.href
+          ? <a href={next.href} aria-label={label} title={next.title}>{icon}</a>
+          : <button type="button" onClick={next.onOpen} aria-label={label} title={next.title}>{icon}</button>}
+      </div>
+    </div>
+  );
+}

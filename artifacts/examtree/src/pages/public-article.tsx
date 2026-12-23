@@ -4,7 +4,7 @@ import { getLearningResource } from "@/lib/learning-resources";
 import { LearningResourceMarkdown } from "@/components/LearningResourceMarkdown";
 import { quickDay, parseDay } from "@/lib/current-affairs-day";
 import { articleHref, headlineKey } from "@/lib/current-affairs-link";
-import { StoryCard, StoryNav } from "./current-affairs-story-card";
+import { StoryCard, StoryNav, StoryWithArrow } from "./current-affairs-story-card";
 import "./current-affairs.css";
 
 export default function PublicArticle({id, storyKey}: {id: string; storyKey?: string}) {
@@ -52,7 +52,7 @@ export default function PublicArticle({id, storyKey}: {id: string; storyKey?: st
         <button className="ca-chip" onClick={share}>Share</button>
       </div>
       <p role="status">{notice}</p>
-      {story ? <StoryCard story={story} language={item.languageCode} date={day?.date ?? ""} saved={false} /> :
+      {story ? <StoryWithArrow language={item.languageCode} next={navTo(stories[index + 1])}><StoryCard story={story} language={item.languageCode} date={day?.date ?? ""} saved={false} /></StoryWithArrow> :
         <article className="ca-story">
           <h1 className="text-2xl font-bold">{item.title}</h1>
           {item.bodyMarkdown ? <LearningResourceMarkdown markdown={item.bodyMarkdown} /> : <p>{item.summary}</p>}

@@ -14,7 +14,7 @@ import {
 } from "@/lib/learning-resources";
 import { parseDay, parseQuiz, quickDay, type DayStory, type QuizQuestion } from "@/lib/current-affairs-day";
 import { factHighlights, studentStoryDetails } from "@/lib/current-affairs-story-format";
-import { StoryCard, StoryNav, StoryPreview } from "./current-affairs-story-card";
+import { StoryCard, StoryNav, StoryPreview, StoryWithArrow } from "./current-affairs-story-card";
 import "./current-affairs.css";
 
 const LANGUAGES = [
@@ -342,8 +342,10 @@ export default function CurrentAffairsPage({ publicReader = false }: { publicRea
         {tab === "stories" && openStoryItem && (
           <main className="ca-main ca-detail">
             <button type="button" className="ca-back" onClick={closeStory}><ArrowLeft size={18} aria-hidden="true" /> {revisionCopy.back}</button>
-            <StoryCard key={openStoryItem.title} story={openStoryItem} date={selected} language={language}
-              saved={saved.some((item) => item.id === storyId(language, selected, openStoryItem.title))} onSave={() => toggleSaved(openStoryItem)} />
+            <StoryWithArrow language={language} next={navTo(shownStories[openIndex + 1])}>
+              <StoryCard key={openStoryItem.title} story={openStoryItem} date={selected} language={language}
+                saved={saved.some((item) => item.id === storyId(language, selected, openStoryItem.title))} onSave={() => toggleSaved(openStoryItem)} />
+            </StoryWithArrow>
             <StoryNav language={language} position={openIndex + 1} total={shownStories.length}
               previous={navTo(shownStories[openIndex - 1])} next={navTo(shownStories[openIndex + 1])}
               quiz={questions.length > 0 ? { onOpen: takeQuiz } : undefined} />
