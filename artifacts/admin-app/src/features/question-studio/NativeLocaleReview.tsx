@@ -1,3 +1,4 @@
+import { QuestionStem } from '@/components/QuestionStem';
 import { useEffect, useMemo, useState } from 'react';
 import { AlertTriangle, CheckCircle2, Languages, Loader2, RefreshCw } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
@@ -208,7 +209,7 @@ function VariantCard({ variant, draft, busy, englishApproved, editorialEnabled, 
         </div>
       ) : (
         <>
-          <p lang={variant.language} className="mt-3 whitespace-pre-wrap text-sm leading-relaxed">{visible.stem}</p>
+          <QuestionStem lang={variant.language} className="mt-3 whitespace-pre-wrap text-sm leading-relaxed" text={visible.stem} />
           <div lang={variant.language} className="mt-3 space-y-1.5">
             {visible.options.map((option,index) => (
               <div key={index} className={'rounded-md border px-2.5 py-2 text-xs ' +
