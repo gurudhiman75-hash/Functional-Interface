@@ -25,6 +25,7 @@ import { generatePolCp025LocalizedReviewV1 } from "./pol-cp025-localization-v1";
 import { generatePolCp026LocalizedReviewV1 } from "./pol-cp026-localization-v1";
 import { generatePolCp027LocalizedReviewV1 } from "./pol-cp027-localization-v1";
 import { applyPolEditorialCorrectionV1 } from "../pol-001-editorial-corrections-v1";
+import { applyPolPunjabiVocabularyToQuestionV1 } from "./pol-punjabi-vocabulary-v1";
 import type { PolLocaleV1, PolLocalizedQuestionV1 } from "./pol-localization-types-v1";
 
 export function generatePolCp001Cp027LocalizedReviewV1(
@@ -59,14 +60,17 @@ export function generatePolCp001Cp027LocalizedReviewV1(
     ...generatePolCp027LocalizedReviewV1(locale),
   ];
 
-  return questions.map((question) => ({
-    ...applyPolEditorialCorrectionV1(
+  return questions.map((question) => {
+    const corrected = applyPolEditorialCorrectionV1(
       question,
       question.localizationV1.englishQuestionId,
       locale,
-    ),
-    sourceFactIds: [...(question.sourceFactIds ?? [])],
-  }));
+    );
+    return {
+      ...(locale === "pa" ? applyPolPunjabiVocabularyToQuestionV1(corrected) : corrected),
+      sourceFactIds: [...(question.sourceFactIds ?? [])],
+    };
+  });
 }
 
 export const POL_001_LOCALIZED_QUESTION_COUNT_V1 = 2087 as const;
