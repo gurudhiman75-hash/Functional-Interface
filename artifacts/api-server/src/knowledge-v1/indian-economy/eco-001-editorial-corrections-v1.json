@@ -1,4 +1,36 @@
 {
+ "ECO-CP-010-Q002": {
+  "en": {
+   "stem": "How many characters are there in an IFSC code?",
+   "options": [
+    "9",
+    "11",
+    "10",
+    "16"
+   ],
+   "explanation": "The first four letters show the bank, the fifth is zero and the last six show the branch. IFSC is used in NEFT, RTGS and IMPS transfers."
+  },
+  "hi": {
+   "stem": "IFSC कोड में कितने अक्षर-अंक होते हैं?",
+   "options": [
+    "9",
+    "11",
+    "10",
+    "16"
+   ],
+   "explanation": "पहले चार अक्षर बैंक को, पाँचवाँ शून्य और अंतिम छह शाखा को बताते हैं। IFSC का उपयोग NEFT, RTGS और IMPS में होता है।"
+  },
+  "pa": {
+   "stem": "IFSC ਕੋਡ ਵਿੱਚ ਕਿੰਨੇ ਅੱਖਰ-ਅੰਕ ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "9",
+    "11",
+    "10",
+    "16"
+   ],
+   "explanation": "ਪਹਿਲੇ ਚਾਰ ਅੱਖਰ ਬੈਂਕ ਨੂੰ, ਪੰਜਵਾਂ ਸਿਫ਼ਰ ਅਤੇ ਆਖਰੀ ਛੇ ਸ਼ਾਖਾ ਨੂੰ ਦੱਸਦੇ ਹਨ। IFSC ਦੀ ਵਰਤੋਂ NEFT, RTGS ਅਤੇ IMPS ਵਿੱਚ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
  "ECO-CP-010-Q003": {
   "en": {
    "stem": "Which bank was founded in Lahore in 1894 with Lala Lajpat Rai among its early supporters?",
@@ -29,6 +61,38 @@
     "ਇਲਾਹਾਬਾਦ ਬੈਂਕ"
    ],
    "explanation": "ਪੰਜਾਬ ਨੈਸ਼ਨਲ ਬੈਂਕ 1894 ਵਿੱਚ ਲਾਹੌਰ ਵਿੱਚ ਭਾਰਤੀ ਪੂੰਜੀ ਨਾਲ ਬਣਿਆ। ਦਿਆਲ ਸਿੰਘ ਮਜੀਠੀਆ ਇਸਦੇ ਪਹਿਲੇ ਚੇਅਰਮੈਨ ਸਨ।"
+  }
+ },
+ "ECO-CP-010-Q004": {
+  "en": {
+   "stem": "What is an account called that an Indian bank keeps with a foreign bank in foreign currency?",
+   "options": [
+    "Vostro account",
+    "Escrow account",
+    "Current account",
+    "Nostro account"
+   ],
+   "explanation": "Nostro means 'our money with you'. A Vostro account is the reverse: a foreign bank's rupee account with an Indian bank."
+  },
+  "hi": {
+   "stem": "भारतीय बैंक विदेशी बैंक में विदेशी मुद्रा में जो खाता रखता है, उसे क्या कहते हैं?",
+   "options": [
+    "वोस्ट्रो खाता",
+    "एस्क्रो खाता",
+    "चालू खाता",
+    "नोस्ट्रो खाता"
+   ],
+   "explanation": "नोस्ट्रो का अर्थ है 'हमारा पैसा आपके पास'। वोस्ट्रो इसका उलट है: भारतीय बैंक में विदेशी बैंक का रुपया खाता।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤੀ ਬੈਂਕ ਵਿਦੇਸ਼ੀ ਬੈਂਕ ਵਿੱਚ ਵਿਦੇਸ਼ੀ ਮੁਦਰਾ ਵਿੱਚ ਜਿਹੜਾ ਖਾਤਾ ਰੱਖਦਾ ਹੈ, ਉਸਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਵੋਸਟ੍ਰੋ ਖਾਤਾ",
+    "ਐਸਕ੍ਰੋ ਖਾਤਾ",
+    "ਚਾਲੂ ਖਾਤਾ",
+    "ਨੋਸਟ੍ਰੋ ਖਾਤਾ"
+   ],
+   "explanation": "ਨੋਸਟ੍ਰੋ ਦਾ ਅਰਥ ਹੈ 'ਸਾਡਾ ਪੈਸਾ ਤੁਹਾਡੇ ਕੋਲ'। ਵੋਸਟ੍ਰੋ ਇਸਦਾ ਉਲਟ ਹੈ: ਭਾਰਤੀ ਬੈਂਕ ਵਿੱਚ ਵਿਦੇਸ਼ੀ ਬੈਂਕ ਦਾ ਰੁਪਏ ਵਾਲਾ ਖਾਤਾ।"
   }
  },
  "ECO-CP-010-Q005": {
@@ -185,6 +249,70 @@
    "explanation": "ਫਰਵਰੀ 2020 ਵਿੱਚ ਇਹ ਹੱਦ ₹1 ਲੱਖ ਤੋਂ ਵਧਾ ਕੇ ₹5 ਲੱਖ ਕੀਤੀ ਗਈ। ਇਸ ਵਿੱਚ ਮੂਲਧਨ ਅਤੇ ਵਿਆਜ ਦੋਵੇਂ ਸ਼ਾਮਲ ਹਨ।"
   }
  },
+ "ECO-CP-010-Q026": {
+  "en": {
+   "stem": "For how long from its date is a cheque valid in India?",
+   "options": [
+    "1 month",
+    "3 months",
+    "6 months",
+    "1 year"
+   ],
+   "explanation": "The period was cut from six months to three months from 1 April 2012. An older cheque is called a stale cheque."
+  },
+  "hi": {
+   "stem": "भारत में चेक अपनी तारीख से कितने समय तक वैध रहता है?",
+   "options": [
+    "1 महीना",
+    "3 महीने",
+    "6 महीने",
+    "1 वर्ष"
+   ],
+   "explanation": "1 अप्रैल 2012 से यह अवधि छह महीने से घटाकर तीन महीने की गई। इससे पुराना चेक भुगतान के योग्य नहीं रहता।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਚੈੱਕ ਆਪਣੀ ਤਾਰੀਖ ਤੋਂ ਕਿੰਨੇ ਸਮੇਂ ਤੱਕ ਚੱਲਦਾ ਹੈ?",
+   "options": [
+    "1 ਮਹੀਨਾ",
+    "3 ਮਹੀਨੇ",
+    "6 ਮਹੀਨੇ",
+    "1 ਸਾਲ"
+   ],
+   "explanation": "1 ਅਪ੍ਰੈਲ 2012 ਤੋਂ ਇਹ ਮਿਆਦ ਛੇ ਮਹੀਨੇ ਤੋਂ ਘਟਾ ਕੇ ਤਿੰਨ ਮਹੀਨੇ ਕੀਤੀ ਗਈ। ਇਸ ਤੋਂ ਪੁਰਾਣਾ ਚੈੱਕ ਭੁਗਤਾਨ ਦੇ ਯੋਗ ਨਹੀਂ ਰਹਿੰਦਾ।"
+  }
+ },
+ "ECO-CP-010-Q027": {
+  "en": {
+   "stem": "In which city was Punjab & Sind Bank founded in 1908?",
+   "options": [
+    "Lahore",
+    "Ludhiana",
+    "Amritsar",
+    "Patiala"
+   ],
+   "explanation": "Bhai Vir Singh, Sir Sunder Singh Majithia and Sardar Tarlochan Singh founded it. It was nationalised in 1980."
+  },
+  "hi": {
+   "stem": "1908 में पंजाब एंड सिंध बैंक की स्थापना किस शहर में हुई?",
+   "options": [
+    "लाहौर",
+    "लुधियाना",
+    "अमृतसर",
+    "पटियाला"
+   ],
+   "explanation": "इसकी स्थापना भाई वीर सिंह, सर सुंदर सिंह मजीठिया और सरदार तरलोचन सिंह ने की। 1980 में इसका राष्ट्रीयकरण हुआ।"
+  },
+  "pa": {
+   "stem": "1908 ਵਿੱਚ ਪੰਜਾਬ ਐਂਡ ਸਿੰਧ ਬੈਂਕ ਦੀ ਸਥਾਪਨਾ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹੋਈ?",
+   "options": [
+    "ਲਾਹੌਰ",
+    "ਲੁਧਿਆਣਾ",
+    "ਅੰਮ੍ਰਿਤਸਰ",
+    "ਪਟਿਆਲਾ"
+   ],
+   "explanation": "ਇਸਦੀ ਸਥਾਪਨਾ ਭਾਈ ਵੀਰ ਸਿੰਘ, ਸਰ ਸੁੰਦਰ ਸਿੰਘ ਮਜੀਠੀਆ ਅਤੇ ਸਰਦਾਰ ਤਰਲੋਚਨ ਸਿੰਘ ਨੇ ਕੀਤੀ। 1980 ਵਿੱਚ ਇਸਦਾ ਰਾਸ਼ਟਰੀਕਰਨ ਹੋਇਆ।"
+  }
+ },
  "ECO-CP-010-Q028": {
   "en": {
    "options": [
@@ -243,6 +371,38 @@
    "explanation": "ਬੰਗਾਲ, ਬੰਬੇ ਅਤੇ ਮਦਰਾਸ ਦੇ ਬੈਂਕਾਂ ਨੂੰ ਮਿਲਾ ਕੇ ਇੰਪੀਰੀਅਲ ਬੈਂਕ ਆਫ਼ ਇੰਡੀਆ ਬਣਿਆ। 1955 ਵਿੱਚ ਇਹੀ ਭਾਰਤੀ ਸਟੇਟ ਬੈਂਕ ਬਣਿਆ।"
   }
  },
+ "ECO-CP-010-Q031": {
+  "en": {
+   "stem": "Which was the first Regional Rural Bank of India, set up on 2 October 1975?",
+   "options": [
+    "Kaveri Grameena Bank",
+    "Punjab Gramin Bank",
+    "Prathama Bank",
+    "Saurashtra Gramin Bank"
+   ],
+   "explanation": "Prathama Bank was set up at Moradabad in Uttar Pradesh. Syndicate Bank was its sponsor."
+  },
+  "hi": {
+   "stem": "2 अक्टूबर 1975 को स्थापित भारत का पहला क्षेत्रीय ग्रामीण बैंक कौन-सा था?",
+   "options": [
+    "कावेरी ग्रामीण बैंक",
+    "पंजाब ग्रामीण बैंक",
+    "प्रथमा बैंक",
+    "सौराष्ट्र ग्रामीण बैंक"
+   ],
+   "explanation": "प्रथमा बैंक उत्तर प्रदेश के मुरादाबाद में बना। इसका प्रायोजक सिंडिकेट बैंक था।"
+  },
+  "pa": {
+   "stem": "2 ਅਕਤੂਬਰ 1975 ਨੂੰ ਬਣਿਆ ਭਾਰਤ ਦਾ ਪਹਿਲਾ ਖੇਤਰੀ ਪੇਂਡੂ ਬੈਂਕ ਕਿਹੜਾ ਸੀ?",
+   "options": [
+    "ਕਾਵੇਰੀ ਗ੍ਰਾਮੀਣ ਬੈਂਕ",
+    "ਪੰਜਾਬ ਗ੍ਰਾਮੀਣ ਬੈਂਕ",
+    "ਪ੍ਰਥਮਾ ਬੈਂਕ",
+    "ਸੌਰਾਸ਼ਟਰ ਗ੍ਰਾਮੀਣ ਬੈਂਕ"
+   ],
+   "explanation": "ਪ੍ਰਥਮਾ ਬੈਂਕ ਉੱਤਰ ਪ੍ਰਦੇਸ਼ ਦੇ ਮੁਰਾਦਾਬਾਦ ਵਿੱਚ ਬਣਿਆ। ਇਸਨੂੰ ਸਿੰਡੀਕੇਟ ਬੈਂਕ ਨੇ ਸ਼ੁਰੂ ਕਰਵਾਇਆ।"
+  }
+ },
  "ECO-CP-010-Q032": {
   "en": {
    "options": [
@@ -299,6 +459,38 @@
     "ਬਿਨਾਂ ਸੂਚਨਾ ਪੁਰਾਣੇ ਕਰਜ਼ਿਆਂ ਉੱਤੇ ਵਿਆਜ ਦਰ ਵਧਾਉਣਾ"
    ],
    "explanation": "ਇਹ ਐਕਟ ਡੁੱਬੇ ਕਰਜ਼ਿਆਂ ਦੀ ਵਸੂਲੀ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ। ਬੈਂਕ ਬਣਦਾ ਨੋਟਿਸ ਦੇ ਕੇ ਗਿਰਵੀ ਸੰਪਤੀ ਕਬਜ਼ੇ ਵਿੱਚ ਲੈ ਕੇ ਵੇਚ ਸਕਦੇ ਹਨ।"
+  }
+ },
+ "ECO-CP-010-Q035": {
+  "en": {
+   "stem": "What does the RBI call a bank so large that its failure could harm the whole economy?",
+   "options": [
+    "Domestic Small Finance Bank",
+    "Local Area Development Bank",
+    "Domestic Systemically Important Bank",
+    "Non-Scheduled Commercial Bank"
+   ],
+   "explanation": "Such banks are called 'too big to fail' and must hold extra capital. State Bank of India, HDFC Bank and ICICI Bank are on the RBI's list."
+  },
+  "hi": {
+   "stem": "इतना बड़ा बैंक, जिसके डूबने से पूरी अर्थव्यवस्था को नुकसान हो सकता है, RBI की भाषा में क्या कहलाता है?",
+   "options": [
+    "घरेलू लघु वित्त बैंक",
+    "स्थानीय क्षेत्र विकास बैंक",
+    "घरेलू प्रणालीगत महत्वपूर्ण बैंक",
+    "गैर-अनुसूचित वाणिज्यिक बैंक"
+   ],
+   "explanation": "ऐसे बैंकों को डूबने देना बहुत जोखिम भरा होता है, इसलिए इन्हें अतिरिक्त पूंजी रखनी होती है। RBI की सूची में SBI, HDFC बैंक और ICICI बैंक हैं।"
+  },
+  "pa": {
+   "stem": "ਇੰਨਾ ਵੱਡਾ ਬੈਂਕ, ਜਿਸਦੇ ਡੁੱਬਣ ਨਾਲ ਪੂਰੀ ਅਰਥਵਿਵਸਥਾ ਨੂੰ ਨੁਕਸਾਨ ਹੋ ਸਕਦਾ ਹੈ, RBI ਦੀ ਭਾਸ਼ਾ ਵਿੱਚ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਘਰੇਲੂ ਛੋਟਾ ਵਿੱਤ ਬੈਂਕ",
+    "ਸਥਾਨਕ ਖੇਤਰ ਵਿਕਾਸ ਬੈਂਕ",
+    "ਘਰੇਲੂ ਪ੍ਰਣਾਲੀਗਤ ਅਹਿਮ ਬੈਂਕ",
+    "ਗੈਰ-ਅਨੁਸੂਚਿਤ ਵਪਾਰਕ ਬੈਂਕ"
+   ],
+   "explanation": "ਅਜਿਹੇ ਬੈਂਕ ਦਾ ਡੁੱਬਣਾ ਬਹੁਤ ਖਤਰਨਾਕ ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ ਇਹਨਾਂ ਨੂੰ ਵਾਧੂ ਪੂੰਜੀ ਰੱਖਣੀ ਪੈਂਦੀ ਹੈ। RBI ਦੀ ਸੂਚੀ ਵਿੱਚ SBI, HDFC ਬੈਂਕ ਅਤੇ ICICI ਬੈਂਕ ਹਨ।"
   }
  },
  "ECO-CP-010-Q036": {
@@ -361,28 +553,98 @@
  },
  "ECO-CP-010-Q040": {
   "en": {
+   "stem": "Under which law are cheques, bills of exchange and promissory notes governed in India?",
    "options": [
-    "Government bonds, shares and debentures",
-    "Mutual-fund units and insurance policies",
-    "Deposits of foreign and State governments",
-    "Savings, current, fixed and recurring deposits"
-   ]
+    "Indian Contract Act, 1872",
+    "Banking Regulation Act, 1949",
+    "Sale of Goods Act, 1930",
+    "Negotiable Instruments Act, 1881"
+   ],
+   "explanation": "Section 138 of this Act makes the bouncing of a cheque for lack of funds a punishable offence."
   },
   "hi": {
+   "stem": "भारत में चेक, विनिमय पत्र और वचन पत्र किस कानून से संचालित होते हैं?",
    "options": [
-    "सरकारी बॉन्ड, शेयर और डिबेंचर",
-    "म्यूचुअल फंड यूनिट और बीमा पॉलिसी",
-    "विदेशी और राज्य सरकारों की जमा",
-    "बचत, चालू, सावधि और आवर्ती जमा"
-   ]
+    "भारतीय संविदा अधिनियम, 1872",
+    "बैंककारी विनियमन अधिनियम, 1949",
+    "माल विक्रय अधिनियम, 1930",
+    "परक्राम्य लिखत अधिनियम, 1881"
+   ],
+   "explanation": "इस अधिनियम की धारा 138 के अनुसार खाते में पैसा कम होने से चेक बाउंस होना दंडनीय अपराध है।"
   },
   "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਚੈੱਕ, ਵਟਾਂਦਰਾ ਬਿੱਲ ਅਤੇ ਵਚਨ ਪੱਤਰ ਕਿਹੜੇ ਕਾਨੂੰਨ ਅਧੀਨ ਆਉਂਦੇ ਹਨ?",
    "options": [
-    "ਸਰਕਾਰੀ ਬਾਂਡ, ਸ਼ੇਅਰ ਅਤੇ ਡਿਬੈਂਚਰ",
-    "ਮਿਊਚੁਅਲ ਫੰਡ ਯੂਨਿਟ ਅਤੇ ਬੀਮਾ ਪਾਲਿਸੀਆਂ",
-    "ਵਿਦੇਸ਼ੀ ਅਤੇ ਰਾਜ ਸਰਕਾਰਾਂ ਦੀ ਜਮ੍ਹਾਂ",
-    "ਬਚਤ, ਚਾਲੂ, ਮਿਆਦੀ ਅਤੇ ਆਵਰਤੀ ਜਮ੍ਹਾਂ"
-   ]
+    "ਭਾਰਤੀ ਇਕਰਾਰਨਾਮਾ ਐਕਟ, 1872",
+    "ਬੈਂਕਿੰਗ ਰੈਗੂਲੇਸ਼ਨ ਐਕਟ, 1949",
+    "ਮਾਲ ਵਿਕਰੀ ਐਕਟ, 1930",
+    "ਨੈਗੋਸ਼ੀਏਬਲ ਇੰਸਟਰੂਮੈਂਟਸ ਐਕਟ, 1881"
+   ],
+   "explanation": "ਇਸ ਐਕਟ ਦੀ ਧਾਰਾ 138 ਅਨੁਸਾਰ ਖਾਤੇ ਵਿੱਚ ਪੈਸੇ ਘੱਟ ਹੋਣ ਕਾਰਨ ਚੈੱਕ ਬਾਊਂਸ ਹੋਣਾ ਸਜ਼ਾਯੋਗ ਅਪਰਾਧ ਹੈ।"
+  }
+ },
+ "ECO-CP-010-Q041": {
+  "en": {
+   "stem": "Which bank opened the first ATM in India, in Mumbai in 1987?",
+   "options": [
+    "HSBC",
+    "SBI",
+    "ICICI",
+    "PNB"
+   ],
+   "explanation": "HSBC opened it at its Mumbai branch. ATM stands for Automated Teller Machine."
+  },
+  "hi": {
+   "stem": "1987 में मुंबई में भारत का पहला ATM किस बैंक ने खोला?",
+   "options": [
+    "HSBC",
+    "SBI",
+    "ICICI",
+    "PNB"
+   ],
+   "explanation": "HSBC ने यह अपनी मुंबई शाखा में खोला। इस मशीन से ग्राहक कभी भी नकद निकाल सकता है।"
+  },
+  "pa": {
+   "stem": "1987 ਵਿੱਚ ਮੁੰਬਈ ਵਿੱਚ ਭਾਰਤ ਦਾ ਪਹਿਲਾ ATM ਕਿਹੜੇ ਬੈਂਕ ਨੇ ਖੋਲ੍ਹਿਆ?",
+   "options": [
+    "HSBC",
+    "SBI",
+    "ICICI",
+    "PNB"
+   ],
+   "explanation": "HSBC ਨੇ ਇਹ ਆਪਣੀ ਮੁੰਬਈ ਸ਼ਾਖਾ ਵਿੱਚ ਖੋਲ੍ਹਿਆ। ਇਸ ਮਸ਼ੀਨ ਤੋਂ ਗਾਹਕ ਕਿਸੇ ਵੀ ਵੇਲੇ ਨਕਦੀ ਕੱਢ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ "ECO-CP-010-Q042": {
+  "en": {
+   "stem": "What is the sale of insurance policies through bank branches called?",
+   "options": [
+    "Reinsurance",
+    "Bancassurance",
+    "Microfinance",
+    "Factoring"
+   ],
+   "explanation": "The bank acts as an agent of the insurance company and earns a commission. The insurer bears the risk."
+  },
+  "hi": {
+   "stem": "बैंक शाखाओं के माध्यम से बीमा पॉलिसी बेचना क्या कहलाता है?",
+   "options": [
+    "पुनर्बीमा",
+    "बैंकाश्योरेंस",
+    "सूक्ष्म वित्त",
+    "फैक्टरिंग"
+   ],
+   "explanation": "बैंक बीमा कंपनी का एजेंट बनकर कमीशन कमाता है। जोखिम बीमा कंपनी उठाती है।"
+  },
+  "pa": {
+   "stem": "ਬੈਂਕ ਸ਼ਾਖਾਵਾਂ ਰਾਹੀਂ ਬੀਮਾ ਪਾਲਿਸੀਆਂ ਵੇਚਣਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਮੁੜ-ਬੀਮਾ",
+    "ਬੈਂਕਾਸ਼ੋਰੈਂਸ",
+    "ਸੂਖਮ ਵਿੱਤ",
+    "ਫੈਕਟਰਿੰਗ"
+   ],
+   "explanation": "ਬੈਂਕ ਬੀਮਾ ਕੰਪਨੀ ਦਾ ਏਜੰਟ ਬਣ ਕੇ ਕਮਿਸ਼ਨ ਕਮਾਉਂਦਾ ਹੈ। ਜੋਖਮ ਬੀਮਾ ਕੰਪਨੀ ਚੁੱਕਦੀ ਹੈ।"
   }
  },
  "ECO-CP-010-Q044": {
@@ -521,6 +783,38 @@
    ]
   }
  },
+ "ECO-CP-011-QL-005-03": {
+  "en": {
+   "stem": "In which year was ICICI set up as a development finance institution for industry?",
+   "options": [
+    "1948",
+    "1964",
+    "1990",
+    "1955"
+   ],
+   "explanation": "ICICI was set up with support from the World Bank and the Government of India. It merged with ICICI Bank in 2002."
+  },
+  "hi": {
+   "stem": "उद्योगों के लिए विकास वित्त संस्था के रूप में ICICI की स्थापना किस वर्ष हुई?",
+   "options": [
+    "1948",
+    "1964",
+    "1990",
+    "1955"
+   ],
+   "explanation": "ICICI विश्व बैंक और भारत सरकार के सहयोग से बनी। 2002 में इसका ICICI बैंक में विलय हुआ।"
+  },
+  "pa": {
+   "stem": "ਉਦਯੋਗਾਂ ਲਈ ਵਿਕਾਸ ਵਿੱਤ ਸੰਸਥਾ ਵਜੋਂ ICICI ਦੀ ਸਥਾਪਨਾ ਕਿਹੜੇ ਸਾਲ ਹੋਈ?",
+   "options": [
+    "1948",
+    "1964",
+    "1990",
+    "1955"
+   ],
+   "explanation": "ICICI ਵਿਸ਼ਵ ਬੈਂਕ ਅਤੇ ਭਾਰਤ ਸਰਕਾਰ ਦੇ ਸਹਿਯੋਗ ਨਾਲ ਬਣੀ। 2002 ਵਿੱਚ ਇਸਦਾ ICICI ਬੈਂਕ ਵਿੱਚ ਰਲੇਵਾਂ ਹੋਇਆ।"
+  }
+ },
  "ECO-CP-011-QL-006-04": {
   "en": {
    "options": [
@@ -545,6 +839,38 @@
     "NHB ਦਾ SIDBI ਵਿੱਚ ਰਲੇਵਾਂ ਹੋਇਆ; HFC ਨੂੰ SEBI ਰੈਗੂਲੇਟ ਕਰਦਾ ਹੈ",
     "NHB ਬੰਦ ਹੋ ਗਿਆ; HFC ਨੂੰ NABARD ਰੈਗੂਲੇਟ ਕਰਦਾ ਹੈ"
    ]
+  }
+ },
+ "ECO-CP-011-QL-007-03": {
+  "en": {
+   "stem": "Which institution started mutual funds in India?",
+   "options": [
+    "Life Insurance Corporation",
+    "Unit Trust of India",
+    "State Bank of India",
+    "Reserve Bank of India"
+   ],
+   "explanation": "UTI was set up by an Act of 1963 and launched its first scheme, US-64, in 1964. It was the only mutual fund in India until 1987."
+  },
+  "hi": {
+   "stem": "भारत में म्यूचुअल फंड की शुरुआत किस संस्था ने की?",
+   "options": [
+    "भारतीय जीवन बीमा निगम",
+    "भारतीय यूनिट ट्रस्ट",
+    "भारतीय स्टेट बैंक",
+    "भारतीय रिजर्व बैंक"
+   ],
+   "explanation": "UTI 1963 के अधिनियम से बना और उसने 1964 में पहली योजना शुरू की। 1987 तक यह भारत का एकमात्र म्यूचुअल फंड था।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਮਿਊਚੁਅਲ ਫੰਡ ਦੀ ਸ਼ੁਰੂਆਤ ਕਿਹੜੀ ਸੰਸਥਾ ਨੇ ਕੀਤੀ?",
+   "options": [
+    "ਭਾਰਤੀ ਜੀਵਨ ਬੀਮਾ ਨਿਗਮ",
+    "ਭਾਰਤੀ ਯੂਨਿਟ ਟਰੱਸਟ",
+    "ਭਾਰਤੀ ਸਟੇਟ ਬੈਂਕ",
+    "ਭਾਰਤੀ ਰਿਜ਼ਰਵ ਬੈਂਕ"
+   ],
+   "explanation": "UTI 1963 ਦੇ ਐਕਟ ਨਾਲ ਬਣਿਆ ਅਤੇ ਉਸਨੇ 1964 ਵਿੱਚ ਪਹਿਲੀ ਯੋਜਨਾ ਸ਼ੁਰੂ ਕੀਤੀ। 1987 ਤੱਕ ਇਹ ਭਾਰਤ ਦਾ ਇਕੱਲਾ ਮਿਊਚੁਅਲ ਫੰਡ ਸੀ।"
   }
  },
  "ECO-CP-011-QL-007-04": {
@@ -799,6 +1125,38 @@
    "explanation": "SIDBI ਸੂਖਮ, ਛੋਟੇ ਅਤੇ ਦਰਮਿਆਨੇ ਉੱਦਮਾਂ ਨੂੰ ਵਿੱਤ ਦਿੰਦਾ ਹੈ। NaBFID 2021 ਵਿੱਚ ਬੁਨਿਆਦੀ ਢਾਂਚੇ ਦੇ ਪ੍ਰੋਜੈਕਟਾਂ ਨੂੰ ਲੰਬੇ ਸਮੇਂ ਦਾ ਵਿੱਤ ਦੇਣ ਲਈ ਬਣਿਆ।"
   }
  },
+ "ECO-CP-011-QL-012-02": {
+  "en": {
+   "stem": "Who chairs the Financial Stability and Development Council (FSDC)?",
+   "options": [
+    "Governor of the RBI",
+    "Union Finance Minister",
+    "Prime Minister of India",
+    "Chairperson of SEBI"
+   ],
+   "explanation": "The FSDC was set up in December 2010 to help financial regulators work together. The RBI Governor chairs its sub-committee."
+  },
+  "hi": {
+   "stem": "वित्तीय स्थिरता और विकास परिषद (FSDC) की अध्यक्षता कौन करता है?",
+   "options": [
+    "RBI के गवर्नर",
+    "केंद्रीय वित्त मंत्री",
+    "भारत के प्रधानमंत्री",
+    "SEBI के अध्यक्ष"
+   ],
+   "explanation": "FSDC दिसंबर 2010 में वित्तीय नियामकों के तालमेल के लिए बनी। इसकी उप-समिति की अध्यक्षता RBI गवर्नर करते हैं।"
+  },
+  "pa": {
+   "stem": "ਵਿੱਤੀ ਸਥਿਰਤਾ ਅਤੇ ਵਿਕਾਸ ਕੌਂਸਲ (FSDC) ਦੀ ਪ੍ਰਧਾਨਗੀ ਕੌਣ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "RBI ਦੇ ਗਵਰਨਰ",
+    "ਕੇਂਦਰੀ ਵਿੱਤ ਮੰਤਰੀ",
+    "ਭਾਰਤ ਦੇ ਪ੍ਰਧਾਨ ਮੰਤਰੀ",
+    "SEBI ਦੇ ਚੇਅਰਪਰਸਨ"
+   ],
+   "explanation": "FSDC ਦਸੰਬਰ 2010 ਵਿੱਚ ਵਿੱਤੀ ਰੈਗੂਲੇਟਰਾਂ ਦੇ ਤਾਲਮੇਲ ਲਈ ਬਣੀ। ਇਸਦੀ ਉਪ-ਕਮੇਟੀ ਦੀ ਪ੍ਰਧਾਨਗੀ RBI ਗਵਰਨਰ ਕਰਦੇ ਹਨ।"
+  }
+ },
  "ECO-CP-011-QL-012-04": {
   "en": {
    "options": [
@@ -875,6 +1233,38 @@
     "ਰਾਜਕੋਸ਼ੀ: RBI ਤੈਅ ਕਰਦਾ ਹੈ; ਮੌਦ੍ਰਿਕ: ਸੰਸਦ ਤੈਅ ਕਰਦੀ ਹੈ",
     "ਰਾਜਕੋਸ਼ੀ: ਬੈਂਕ ਤੈਅ ਕਰਦੇ ਹਨ; ਮੌਦ੍ਰਿਕ: ਰਾਜ ਤੈਅ ਕਰਦੇ ਹਨ"
    ]
+  }
+ },
+ "ECO-CP-012-Q02-03": {
+  "en": {
+   "stem": "From which Union Budget has India published a Gender Budget Statement?",
+   "options": [
+    "2005-06",
+    "1991-92",
+    "1999-2000",
+    "2015-16"
+   ],
+   "explanation": "The statement shows how much money goes to schemes for women. It is not a separate Budget."
+  },
+  "hi": {
+   "stem": "भारत में जेंडर बजट विवरण किस केंद्रीय बजट से प्रकाशित हो रहा है?",
+   "options": [
+    "2005-06",
+    "1991-92",
+    "1999-2000",
+    "2015-16"
+   ],
+   "explanation": "यह विवरण बताता है कि महिलाओं की योजनाओं पर कितना धन जाता है। यह अलग बजट नहीं है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਜੈਂਡਰ ਬਜਟ ਵੇਰਵਾ ਕਿਹੜੇ ਕੇਂਦਰੀ ਬਜਟ ਤੋਂ ਛਪ ਰਿਹਾ ਹੈ?",
+   "options": [
+    "2005-06",
+    "1991-92",
+    "1999-2000",
+    "2015-16"
+   ],
+   "explanation": "ਇਹ ਵੇਰਵਾ ਦੱਸਦਾ ਹੈ ਕਿ ਔਰਤਾਂ ਦੀਆਂ ਯੋਜਨਾਵਾਂ ਉੱਤੇ ਕਿੰਨਾ ਧਨ ਜਾਂਦਾ ਹੈ। ਇਹ ਵੱਖਰਾ ਬਜਟ ਨਹੀਂ ਹੈ।"
   }
  },
  "ECO-CP-012-Q04-04": {
@@ -1123,6 +1513,38 @@
    ]
   }
  },
+ "ECO-CP-012-Q10-02": {
+  "en": {
+   "stem": "What does deficit financing mean?",
+   "options": [
+    "Raising tax rates to close a budget gap",
+    "Selling gold to foreign buyers",
+    "Cutting all public spending to zero",
+    "Meeting a budget gap by borrowing or new money"
+   ],
+   "explanation": "The government spends more than it earns and fills the gap by borrowing or by new money from the central bank. Too much new money can cause inflation."
+  },
+  "hi": {
+   "stem": "घाटे की वित्त व्यवस्था का क्या अर्थ है?",
+   "options": [
+    "बजट घाटा मिटाने के लिए कर दरें बढ़ाना",
+    "विदेशी खरीदारों को सोना बेचना",
+    "सारा सरकारी व्यय शून्य करना",
+    "बजट घाटा उधार या नई मुद्रा से पूरा करना"
+   ],
+   "explanation": "सरकार आय से अधिक खर्च करती है और अंतर उधार या केंद्रीय बैंक की नई मुद्रा से पूरा करती है। बहुत अधिक नई मुद्रा से मुद्रास्फीति हो सकती है।"
+  },
+  "pa": {
+   "stem": "ਘਾਟੇ ਦੀ ਵਿੱਤ ਵਿਵਸਥਾ ਦਾ ਕੀ ਅਰਥ ਹੈ?",
+   "options": [
+    "ਬਜਟ ਘਾਟਾ ਖਤਮ ਕਰਨ ਲਈ ਕਰ ਦਰਾਂ ਵਧਾਉਣਾ",
+    "ਵਿਦੇਸ਼ੀ ਖਰੀਦਦਾਰਾਂ ਨੂੰ ਸੋਨਾ ਵੇਚਣਾ",
+    "ਸਾਰਾ ਸਰਕਾਰੀ ਖਰਚ ਸਿਫ਼ਰ ਕਰਨਾ",
+    "ਬਜਟ ਘਾਟਾ ਉਧਾਰ ਜਾਂ ਨਵੀਂ ਮੁਦਰਾ ਨਾਲ ਪੂਰਾ ਕਰਨਾ"
+   ],
+   "explanation": "ਸਰਕਾਰ ਆਮਦਨ ਤੋਂ ਵੱਧ ਖਰਚ ਕਰਦੀ ਹੈ ਅਤੇ ਫ਼ਰਕ ਉਧਾਰ ਜਾਂ ਕੇਂਦਰੀ ਬੈਂਕ ਦੀ ਨਵੀਂ ਮੁਦਰਾ ਨਾਲ ਪੂਰਾ ਕਰਦੀ ਹੈ। ਬਹੁਤੀ ਨਵੀਂ ਮੁਦਰਾ ਨਾਲ ਮਹਿੰਗਾਈ ਹੋ ਸਕਦੀ ਹੈ।"
+  }
+ },
  "ECO-CP-012-Q10-03": {
   "en": {
    "options": [
@@ -1147,6 +1569,38 @@
     "ਸਥਿਰਕਾਰਕ RBI ਵਰਤਦਾ ਹੈ; ਅਖ਼ਤਿਆਰੀ ਨੀਤੀ ਬੈਂਕ ਵਰਤਦੇ ਹਨ",
     "ਸਥਿਰਕਾਰਕ ਕਰ ਦਰਾਂ ਬਦਲਦੇ ਹਨ; ਅਖ਼ਤਿਆਰੀ ਨੀਤੀ ਉਨ੍ਹਾਂ ਨੂੰ ਕਦੇ ਨਹੀਂ ਬਦਲਦੀ"
    ]
+  }
+ },
+ "ECO-CP-012-Q11-01": {
+  "en": {
+   "stem": "In which type of budgeting must every expense be justified afresh, without using last year's figure as a base?",
+   "options": [
+    "Outcome budgeting",
+    "Gender budgeting",
+    "Performance budgeting",
+    "Zero-based budgeting"
+   ],
+   "explanation": "Peter Pyhrr developed the idea in the United States. India's Central Government adopted it in 1986-87."
+  },
+  "hi": {
+   "stem": "किस बजट पद्धति में पिछले वर्ष के आँकड़े को आधार माने बिना हर खर्च का औचित्य नए सिरे से बताना होता है?",
+   "options": [
+    "परिणाम बजट",
+    "जेंडर बजट",
+    "निष्पादन बजट",
+    "शून्य आधारित बजट"
+   ],
+   "explanation": "यह विचार अमेरिका में पीटर पायर ने विकसित किया। भारत की केंद्र सरकार ने इसे 1986-87 में अपनाया।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੀ ਬਜਟ ਵਿਧੀ ਵਿੱਚ ਪਿਛਲੇ ਸਾਲ ਦੇ ਅੰਕੜੇ ਨੂੰ ਅਧਾਰ ਮੰਨੇ ਬਿਨਾਂ ਹਰ ਖਰਚ ਦੀ ਲੋੜ ਨਵੇਂ ਸਿਰੇ ਤੋਂ ਦੱਸਣੀ ਪੈਂਦੀ ਹੈ?",
+   "options": [
+    "ਨਤੀਜਾ ਬਜਟ",
+    "ਜੈਂਡਰ ਬਜਟ",
+    "ਕਾਰਗੁਜ਼ਾਰੀ ਬਜਟ",
+    "ਸਿਫ਼ਰ-ਅਧਾਰਿਤ ਬਜਟ"
+   ],
+   "explanation": "ਇਹ ਵਿਚਾਰ ਅਮਰੀਕਾ ਵਿੱਚ ਪੀਟਰ ਪਾਇਰ ਨੇ ਵਿਕਸਤ ਕੀਤਾ। ਭਾਰਤ ਦੀ ਕੇਂਦਰ ਸਰਕਾਰ ਨੇ ਇਸਨੂੰ 1986-87 ਵਿੱਚ ਅਪਣਾਇਆ।"
   }
  },
  "ECO-CP-012-Q12-01": {
@@ -1441,60 +1895,130 @@
  },
  "ECO-CP-013-Q09-03": {
   "en": {
+   "stem": "Who was the first woman to present the Union Budget of India?",
    "options": [
-    "The first shows Government spending; the second shows receipts",
-    "The first shows State taxes; the second shows Union taxes",
-    "The first shows past audits; the second shows future loans",
-    "The first shows Government receipts; the second shows spending"
+    "Nirmala Sitharaman",
+    "Sushma Swaraj",
+    "Sarojini Naidu",
+    "Indira Gandhi"
    ],
-   "stem": "How does the Receipt Budget differ from the Expenditure Budget?"
+   "explanation": "Indira Gandhi presented the 1970-71 Budget as Prime Minister, also holding the finance portfolio. Nirmala Sitharaman became the first full-time woman Finance Minister in 2019."
   },
   "hi": {
+   "stem": "भारत का केंद्रीय बजट पेश करने वाली पहली महिला कौन थीं?",
    "options": [
-    "पहला सरकारी व्यय दिखाता है; दूसरा प्राप्तियाँ",
-    "पहला राज्यों के कर दिखाता है; दूसरा केंद्र के कर",
-    "पहला पिछली लेखा-जाँच दिखाता है; दूसरा भविष्य के ऋण",
-    "पहला सरकारी प्राप्तियाँ दिखाता है; दूसरा व्यय"
+    "निर्मला सीतारमण",
+    "सुषमा स्वराज",
+    "सरोजिनी नायडू",
+    "इंदिरा गांधी"
    ],
-   "stem": "Receipt Budget और Expenditure Budget में क्या अंतर है?"
+   "explanation": "इंदिरा गांधी ने प्रधानमंत्री रहते हुए वित्त मंत्रालय संभालकर 1970-71 का बजट पेश किया। निर्मला सीतारमण 2019 में पहली पूर्णकालिक महिला वित्त मंत्री बनीं।"
   },
   "pa": {
+   "stem": "ਭਾਰਤ ਦਾ ਕੇਂਦਰੀ ਬਜਟ ਪੇਸ਼ ਕਰਨ ਵਾਲੀ ਪਹਿਲੀ ਔਰਤ ਕੌਣ ਸੀ?",
    "options": [
-    "ਪਹਿਲਾ ਸਰਕਾਰੀ ਖਰਚ ਦਿਖਾਉਂਦਾ ਹੈ; ਦੂਜਾ ਪ੍ਰਾਪਤੀਆਂ",
-    "ਪਹਿਲਾ ਰਾਜਾਂ ਦੇ ਕਰ ਦਿਖਾਉਂਦਾ ਹੈ; ਦੂਜਾ ਕੇਂਦਰ ਦੇ ਕਰ",
-    "ਪਹਿਲਾ ਪਿਛਲੀ ਲੇਖਾ-ਜਾਂਚ ਦਿਖਾਉਂਦਾ ਹੈ; ਦੂਜਾ ਭਵਿੱਖ ਦੇ ਕਰਜ਼ੇ",
-    "ਪਹਿਲਾ ਸਰਕਾਰੀ ਪ੍ਰਾਪਤੀਆਂ ਦਿਖਾਉਂਦਾ ਹੈ; ਦੂਜਾ ਖਰਚ"
+    "ਨਿਰਮਲਾ ਸੀਤਾਰਮਨ",
+    "ਸੁਸ਼ਮਾ ਸਵਰਾਜ",
+    "ਸਰੋਜਨੀ ਨਾਇਡੂ",
+    "ਇੰਦਰਾ ਗਾਂਧੀ"
    ],
-   "stem": "Receipt Budget ਅਤੇ Expenditure Budget ਵਿੱਚ ਕੀ ਫ਼ਰਕ ਹੈ?"
+   "explanation": "ਇੰਦਰਾ ਗਾਂਧੀ ਨੇ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਹੁੰਦਿਆਂ ਵਿੱਤ ਮੰਤਰਾਲਾ ਸੰਭਾਲ ਕੇ 1970-71 ਦਾ ਬਜਟ ਪੇਸ਼ ਕੀਤਾ। ਨਿਰਮਲਾ ਸੀਤਾਰਮਨ 2019 ਵਿੱਚ ਪਹਿਲੀ ਪੂਰੇ ਸਮੇਂ ਦੀ ਔਰਤ ਵਿੱਤ ਮੰਤਰੀ ਬਣੀ।"
+  }
+ },
+ "ECO-CP-013-Q11-01": {
+  "en": {
+   "stem": "Which Finance Minister presented the Union Budget the most times, ten in all?",
+   "options": [
+    "P. Chidambaram",
+    "Pranab Mukherjee",
+    "Yashwant Sinha",
+    "Morarji Desai"
+   ],
+   "explanation": "Morarji Desai presented ten Budgets between 1959 and 1969. Two of them fell on his birthday, 29 February."
+  },
+  "hi": {
+   "stem": "किस वित्त मंत्री ने सबसे अधिक, कुल दस बार, केंद्रीय बजट पेश किया?",
+   "options": [
+    "पी. चिदंबरम",
+    "प्रणब मुखर्जी",
+    "यशवंत सिन्हा",
+    "मोरारजी देसाई"
+   ],
+   "explanation": "मोरारजी देसाई ने 1959 से 1969 के बीच दस बजट पेश किए। इनमें से दो उनके जन्मदिन 29 फरवरी को थे।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੇ ਵਿੱਤ ਮੰਤਰੀ ਨੇ ਸਭ ਤੋਂ ਵੱਧ, ਕੁੱਲ ਦਸ ਵਾਰ, ਕੇਂਦਰੀ ਬਜਟ ਪੇਸ਼ ਕੀਤਾ?",
+   "options": [
+    "ਪੀ. ਚਿਦੰਬਰਮ",
+    "ਪ੍ਰਣਬ ਮੁਖਰਜੀ",
+    "ਯਸ਼ਵੰਤ ਸਿਨਹਾ",
+    "ਮੋਰਾਰਜੀ ਦੇਸਾਈ"
+   ],
+   "explanation": "ਮੋਰਾਰਜੀ ਦੇਸਾਈ ਨੇ 1959 ਤੋਂ 1969 ਦੇ ਵਿਚਕਾਰ ਦਸ ਬਜਟ ਪੇਸ਼ ਕੀਤੇ। ਇਹਨਾਂ ਵਿੱਚੋਂ ਦੋ ਉਸਦੇ ਜਨਮ ਦਿਨ 29 ਫਰਵਰੀ ਨੂੰ ਸਨ।"
+  }
+ },
+ "ECO-CP-013-Q11-02": {
+  "en": {
+   "stem": "On the last day for Demands for Grants, all remaining demands are put to vote without discussion. What is this called?",
+   "options": [
+    "Guillotine",
+    "Cut motion",
+    "Zero Hour",
+    "Quorum"
+   ],
+   "explanation": "The Speaker applies the guillotine when time runs out. Demands that were not discussed are then voted together."
+  },
+  "hi": {
+   "stem": "अनुदान मांगों के अंतिम दिन बाकी सभी मांगें बिना चर्चा के मतदान के लिए रखी जाती हैं। इसे क्या कहते हैं?",
+   "options": [
+    "गिलोटिन",
+    "कटौती प्रस्ताव",
+    "शून्यकाल",
+    "गणपूर्ति"
+   ],
+   "explanation": "समय समाप्त होने पर अध्यक्ष गिलोटिन लागू करते हैं। तब बिना चर्चा वाली मांगों पर एक साथ मतदान होता है।"
+  },
+  "pa": {
+   "stem": "ਅਨੁਦਾਨ ਮੰਗਾਂ ਦੇ ਆਖਰੀ ਦਿਨ ਬਾਕੀ ਸਾਰੀਆਂ ਮੰਗਾਂ ਬਿਨਾਂ ਚਰਚਾ ਵੋਟਿੰਗ ਲਈ ਰੱਖੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਇਸਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਗਿਲੋਟਿਨ",
+    "ਕਟੌਤੀ ਮਤਾ",
+    "ਸਿਫ਼ਰ ਕਾਲ",
+    "ਕੋਰਮ"
+   ],
+   "explanation": "ਸਮਾਂ ਖਤਮ ਹੋਣ ਤੇ ਸਪੀਕਰ ਗਿਲੋਟਿਨ ਲਾਗੂ ਕਰਦਾ ਹੈ। ਫਿਰ ਬਿਨਾਂ ਚਰਚਾ ਵਾਲੀਆਂ ਮੰਗਾਂ ਉੱਤੇ ਇਕੱਠੀ ਵੋਟਿੰਗ ਹੁੰਦੀ ਹੈ।"
   }
  },
  "ECO-CP-013-Q12-02": {
   "en": {
+   "stem": "Which cut motion asks that a Demand for Grant be reduced to ₹1?",
    "options": [
-    "Excess grant",
-    "Supplementary grant",
-    "Vote on Account",
-    "Token cut motion"
+    "Token cut",
+    "Policy cut",
+    "Economy cut",
+    "Capital cut"
    ],
-   "stem": "A new spending need arises during the year, before any excess spending is done. Which grant is used?"
+   "explanation": "A policy cut shows disapproval of the policy behind the demand. A token cut reduces the demand by ₹100 to raise a grievance."
   },
   "hi": {
+   "stem": "किस कटौती प्रस्ताव में अनुदान मांग को घटाकर ₹1 करने की मांग होती है?",
    "options": [
-    "अधिक अनुदान",
-    "पूरक अनुदान",
-    "Vote on Account",
-    "सांकेतिक कटौती प्रस्ताव"
+    "सांकेतिक कटौती",
+    "नीतिगत कटौती",
+    "मितव्ययिता कटौती",
+    "पूंजीगत कटौती"
    ],
-   "stem": "वर्ष के दौरान व्यय की नई जरूरत आती है और अभी अधिक व्यय नहीं हुआ है। किस अनुदान का उपयोग होगा?"
+   "explanation": "नीतिगत कटौती मांग से जुड़ी नीति से असहमति दिखाती है। सांकेतिक कटौती शिकायत उठाने के लिए मांग में ₹100 घटाती है।"
   },
   "pa": {
+   "stem": "ਕਿਹੜੇ ਕਟੌਤੀ ਮਤੇ ਵਿੱਚ ਅਨੁਦਾਨ ਮੰਗ ਨੂੰ ਘਟਾ ਕੇ ₹1 ਕਰਨ ਦੀ ਮੰਗ ਹੁੰਦੀ ਹੈ?",
    "options": [
-    "ਵਾਧੂ ਖਰਚ ਅਨੁਦਾਨ",
-    "ਪੂਰਕ ਅਨੁਦਾਨ",
-    "Vote on Account",
-    "ਸੰਕੇਤਕ ਕਟੌਤੀ ਮਤਾ"
+    "ਸੰਕੇਤਕ ਕਟੌਤੀ",
+    "ਨੀਤੀਗਤ ਕਟੌਤੀ",
+    "ਕਿਫ਼ਾਇਤੀ ਕਟੌਤੀ",
+    "ਪੂੰਜੀਗਤ ਕਟੌਤੀ"
    ],
-   "stem": "ਸਾਲ ਦੌਰਾਨ ਖਰਚ ਦੀ ਨਵੀਂ ਲੋੜ ਪੈਂਦੀ ਹੈ ਅਤੇ ਅਜੇ ਵਾਧੂ ਖਰਚ ਨਹੀਂ ਹੋਇਆ। ਕਿਹੜਾ ਅਨੁਦਾਨ ਵਰਤਿਆ ਜਾਵੇਗਾ?"
+   "explanation": "ਨੀਤੀਗਤ ਕਟੌਤੀ ਮੰਗ ਨਾਲ ਜੁੜੀ ਨੀਤੀ ਨਾਲ ਅਸਹਿਮਤੀ ਦਿਖਾਉਂਦੀ ਹੈ। ਸੰਕੇਤਕ ਕਟੌਤੀ ਸ਼ਿਕਾਇਤ ਉਠਾਉਣ ਲਈ ਮੰਗ ਵਿੱਚ ₹100 ਘਟਾਉਂਦੀ ਹੈ।"
   }
  },
  "ECO-CP-014-Q01-02": {
@@ -1521,6 +2045,70 @@
     "ਇਸਦਾ ਭਾਰ ਕਿਸੇ ਦੂਜੇ ਵਿਅਕਤੀ ਉੱਤੇ ਪਾਇਆ ਜਾ ਸਕਦਾ ਹੈ",
     "ਇਸਦੀ ਦਰ ਕਰਦਾਤਾ ਦੀ ਆਮਦਨ ਨਾਲ ਵਧਦੀ ਹੈ"
    ]
+  }
+ },
+ "ECO-CP-014-Q01-03": {
+  "en": {
+   "stem": "What is a tax raised for one specific purpose, such as education or health, called?",
+   "options": [
+    "Excise",
+    "Customs",
+    "Toll",
+    "Cess"
+   ],
+   "explanation": "Cess money should be used only for the stated purpose. The Centre does not share cess or surcharge with the States."
+  },
+  "hi": {
+   "stem": "शिक्षा या स्वास्थ्य जैसे किसी एक खास उद्देश्य के लिए लगाया गया कर क्या कहलाता है?",
+   "options": [
+    "उत्पाद शुल्क",
+    "सीमा शुल्क",
+    "पथकर",
+    "उपकर"
+   ],
+   "explanation": "उपकर का पैसा केवल बताए गए उद्देश्य पर खर्च होना चाहिए। केंद्र उपकर और अधिभार राज्यों से नहीं बाँटता।"
+  },
+  "pa": {
+   "stem": "ਸਿੱਖਿਆ ਜਾਂ ਸਿਹਤ ਵਰਗੇ ਕਿਸੇ ਇੱਕ ਖਾਸ ਮਕਸਦ ਲਈ ਲਗਾਇਆ ਕਰ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਆਬਕਾਰੀ ਡਿਊਟੀ",
+    "ਕਸਟਮ ਡਿਊਟੀ",
+    "ਟੋਲ ਕਰ",
+    "ਉਪ-ਕਰ (ਸੈੱਸ)"
+   ],
+   "explanation": "ਉਪ-ਕਰ ਦਾ ਪੈਸਾ ਸਿਰਫ਼ ਦੱਸੇ ਮਕਸਦ ਉੱਤੇ ਖਰਚ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ। ਕੇਂਦਰ ਉਪ-ਕਰ ਅਤੇ ਸਰਚਾਰਜ ਰਾਜਾਂ ਨਾਲ ਨਹੀਂ ਵੰਡਦਾ।"
+  }
+ },
+ "ECO-CP-014-Q01-04": {
+  "en": {
+   "stem": "How does tax avoidance differ from tax evasion?",
+   "options": [
+    "Avoidance uses legal gaps; evasion breaks the law",
+    "Avoidance breaks the law; evasion uses legal gaps",
+    "Avoidance is for firms; evasion is for farmers",
+    "Avoidance is on imports; evasion is on exports"
+   ],
+   "explanation": "Tax avoidance lowers tax by using loopholes in the law. Hiding income to escape tax is evasion and can be punished."
+  },
+  "hi": {
+   "stem": "कर परिहार और कर अपवंचन में क्या अंतर है?",
+   "options": [
+    "परिहार कानून की कमियों का उपयोग है; अपवंचन कानून तोड़ना है",
+    "परिहार कानून तोड़ना है; अपवंचन कानून की कमियों का उपयोग है",
+    "परिहार फर्मों के लिए है; अपवंचन किसानों के लिए है",
+    "परिहार आयात पर होता है; अपवंचन निर्यात पर होता है"
+   ],
+   "explanation": "कर परिहार में कानून की कमियों से कर घटाया जाता है। कर से बचने के लिए आय छिपाना अपवंचन है और इस पर सजा हो सकती है।"
+  },
+  "pa": {
+   "stem": "ਕਰ ਬਚਾਉਣ ਅਤੇ ਕਰ ਚੋਰੀ ਵਿੱਚ ਕੀ ਫ਼ਰਕ ਹੈ?",
+   "options": [
+    "ਕਰ ਬਚਾਉਣਾ ਕਾਨੂੰਨ ਦੀਆਂ ਖਾਮੀਆਂ ਵਰਤਣਾ ਹੈ; ਕਰ ਚੋਰੀ ਕਾਨੂੰਨ ਤੋੜਨਾ ਹੈ",
+    "ਕਰ ਬਚਾਉਣਾ ਕਾਨੂੰਨ ਤੋੜਨਾ ਹੈ; ਕਰ ਚੋਰੀ ਕਾਨੂੰਨ ਦੀਆਂ ਖਾਮੀਆਂ ਵਰਤਣਾ ਹੈ",
+    "ਕਰ ਬਚਾਉਣਾ ਫਰਮਾਂ ਲਈ ਹੈ; ਕਰ ਚੋਰੀ ਕਿਸਾਨਾਂ ਲਈ ਹੈ",
+    "ਕਰ ਬਚਾਉਣਾ ਦਰਾਮਦ ਉੱਤੇ ਹੁੰਦਾ ਹੈ; ਕਰ ਚੋਰੀ ਬਰਾਮਦ ਉੱਤੇ ਹੁੰਦੀ ਹੈ"
+   ],
+   "explanation": "ਕਰ ਬਚਾਉਣ ਵਿੱਚ ਕਾਨੂੰਨ ਦੀਆਂ ਖਾਮੀਆਂ ਨਾਲ ਕਰ ਘਟਾਇਆ ਜਾਂਦਾ ਹੈ। ਕਰ ਤੋਂ ਬਚਣ ਲਈ ਆਮਦਨ ਲੁਕਾਉਣਾ ਕਰ ਚੋਰੀ ਹੈ ਅਤੇ ਇਸ ਉੱਤੇ ਸਜ਼ਾ ਹੋ ਸਕਦੀ ਹੈ।"
   }
  },
  "ECO-CP-014-Q02-04": {
@@ -1573,6 +2161,38 @@
     "ਉਹ ਤਾਰੀਖ ਜਿਸ ਤੱਕ ਕਰ ਦੇਣਾ ਹੁੰਦਾ ਹੈ",
     "ਉਹ ਵਿਅਕਤੀ ਜੋ ਅੰਤ ਵਿੱਚ ਕਰ ਦਾ ਭਾਰ ਚੁੱਕਦਾ ਹੈ"
    ]
+  }
+ },
+ "ECO-CP-014-Q03-03": {
+  "en": {
+   "stem": "What is a tax charged as a percentage of the value of a good called?",
+   "options": [
+    "Specific tax",
+    "Ad valorem tax",
+    "Poll tax",
+    "Professional tax"
+   ],
+   "explanation": "Ad valorem means 'according to value'. A specific tax is charged per unit, weight or length instead."
+  },
+  "hi": {
+   "stem": "वस्तु के मूल्य के प्रतिशत के रूप में लगने वाला कर क्या कहलाता है?",
+   "options": [
+    "विशिष्ट कर",
+    "मूल्यानुसार कर",
+    "प्रति व्यक्ति कर",
+    "पेशा कर"
+   ],
+   "explanation": "मूल्यानुसार कर वस्तु के मूल्य के साथ बढ़ता है। विशिष्ट कर प्रति इकाई, वजन या लंबाई पर लगता है।"
+  },
+  "pa": {
+   "stem": "ਵਸਤੂ ਦੇ ਮੁੱਲ ਦੇ ਪ੍ਰਤੀਸ਼ਤ ਵਜੋਂ ਲੱਗਣ ਵਾਲਾ ਕਰ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਪ੍ਰਤੀ ਇਕਾਈ ਕਰ",
+    "ਮੁੱਲ-ਅਨੁਸਾਰ ਕਰ",
+    "ਪ੍ਰਤੀ ਵਿਅਕਤੀ ਕਰ",
+    "ਪੇਸ਼ਾ ਕਰ"
+   ],
+   "explanation": "ਮੁੱਲ-ਅਨੁਸਾਰ ਕਰ ਵਸਤੂ ਦੇ ਮੁੱਲ ਨਾਲ ਵਧਦਾ ਹੈ। ਪ੍ਰਤੀ ਇਕਾਈ ਕਰ ਗਿਣਤੀ, ਭਾਰ ਜਾਂ ਲੰਬਾਈ ਉੱਤੇ ਲੱਗਦਾ ਹੈ।"
   }
  },
  "ECO-CP-014-Q03-04": {
@@ -1709,6 +2329,38 @@
     "5% ਅਤੇ 18%"
    ],
    "explanation": "12% ਅਤੇ 28% ਦੇ ਸਲੈਬ ਹਟਾ ਕੇ 5% ਅਤੇ 18% ਮੁੱਖ ਦਰਾਂ ਰੱਖੀਆਂ ਗਈਆਂ। ਕੁਝ ਐਸ਼ੋ-ਆਰਾਮ ਅਤੇ ਨੁਕਸਾਨਦਾਇਕ ਵਸਤੂਆਂ ਉੱਤੇ 40% ਦੀ ਖਾਸ ਦਰ ਹੈ।"
+  }
+ },
+ "ECO-CP-014-Q05-04": {
+  "en": {
+   "stem": "What is a tax on harmful activities, such as pollution, called?",
+   "options": [
+    "Pigouvian tax",
+    "Tobin tax",
+    "Wealth tax",
+    "Gift tax"
+   ],
+   "explanation": "It is named after the economist A. C. Pigou. It makes the polluter pay for the harm caused to others."
+  },
+  "hi": {
+   "stem": "प्रदूषण जैसी हानिकारक गतिविधियों पर लगने वाला कर क्या कहलाता है?",
+   "options": [
+    "पीगूवियन कर",
+    "टोबिन कर",
+    "संपत्ति कर",
+    "उपहार कर"
+   ],
+   "explanation": "इसका नाम अर्थशास्त्री ए. सी. पीगू पर है। इससे प्रदूषण करने वाला दूसरों को हुए नुकसान की कीमत चुकाता है।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਦੂਸ਼ਣ ਵਰਗੀਆਂ ਨੁਕਸਾਨਦਾਇਕ ਗਤੀਵਿਧੀਆਂ ਉੱਤੇ ਲੱਗਣ ਵਾਲਾ ਕਰ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਪੀਗੂਵੀਅਨ ਕਰ",
+    "ਟੋਬਿਨ ਕਰ",
+    "ਦੌਲਤ ਕਰ",
+    "ਤੋਹਫ਼ਾ ਕਰ"
+   ],
+   "explanation": "ਇਸਦਾ ਨਾਮ ਅਰਥਸ਼ਾਸਤਰੀ ਏ. ਸੀ. ਪੀਗੂ ਉੱਤੇ ਹੈ। ਇਸ ਨਾਲ ਪ੍ਰਦੂਸ਼ਣ ਕਰਨ ਵਾਲਾ ਦੂਜਿਆਂ ਨੂੰ ਹੋਏ ਨੁਕਸਾਨ ਦੀ ਕੀਮਤ ਦਿੰਦਾ ਹੈ।"
   }
  },
  "ECO-CP-014-Q06-03": {
@@ -1926,6 +2578,70 @@
    "explanation": "CBDT ਵਿੱਤ ਮੰਤਰਾਲੇ ਦੇ ਮਾਲ ਵਿਭਾਗ ਅਧੀਨ ਕੰਮ ਕਰਦਾ ਹੈ। GST ਅਤੇ ਕਸਟਮ ਦਾ ਕੰਮ CBIC ਵੇਖਦਾ ਹੈ।"
   }
  },
+ "ECO-CP-014-Q10-03": {
+  "en": {
+   "stem": "What is the most professional tax a State can charge one person in a year?",
+   "options": [
+    "₹2,500",
+    "₹1,000",
+    "₹5,000",
+    "₹10,000"
+   ],
+   "explanation": "Article 276 of the Constitution sets this limit. The limit was ₹250 before the 60th Amendment of 1988."
+  },
+  "hi": {
+   "stem": "कोई राज्य एक व्यक्ति से एक वर्ष में अधिकतम कितना पेशा कर ले सकता है?",
+   "options": [
+    "₹2,500",
+    "₹1,000",
+    "₹5,000",
+    "₹10,000"
+   ],
+   "explanation": "यह सीमा संविधान के अनुच्छेद 276 में है। 1988 के 60वें संशोधन से पहले सीमा ₹250 थी।"
+  },
+  "pa": {
+   "stem": "ਕੋਈ ਰਾਜ ਇੱਕ ਵਿਅਕਤੀ ਤੋਂ ਇੱਕ ਸਾਲ ਵਿੱਚ ਵੱਧ ਤੋਂ ਵੱਧ ਕਿੰਨਾ ਪੇਸ਼ਾ ਕਰ ਲੈ ਸਕਦਾ ਹੈ?",
+   "options": [
+    "₹2,500",
+    "₹1,000",
+    "₹5,000",
+    "₹10,000"
+   ],
+   "explanation": "ਇਹ ਹੱਦ ਸੰਵਿਧਾਨ ਦੇ ਅਨੁਛੇਦ 276 ਵਿੱਚ ਹੈ। 1988 ਦੀ 60ਵੀਂ ਸੋਧ ਤੋਂ ਪਹਿਲਾਂ ਹੱਦ ₹250 ਸੀ।"
+  }
+ },
+ "ECO-CP-014-Q11-01": {
+  "en": {
+   "stem": "In which year was income tax first introduced in British India?",
+   "options": [
+    "1757",
+    "1909",
+    "1922",
+    "1860"
+   ],
+   "explanation": "James Wilson introduced it to meet the losses of the 1857 revolt. 24 July is celebrated as Income Tax Day."
+  },
+  "hi": {
+   "stem": "ब्रिटिश भारत में आयकर पहली बार किस वर्ष लगाया गया?",
+   "options": [
+    "1757",
+    "1909",
+    "1922",
+    "1860"
+   ],
+   "explanation": "जेम्स विल्सन ने 1857 के विद्रोह से हुए नुकसान की भरपाई के लिए इसे लगाया। 24 जुलाई को आयकर दिवस मनाया जाता है।"
+  },
+  "pa": {
+   "stem": "ਬ੍ਰਿਟਿਸ਼ ਭਾਰਤ ਵਿੱਚ ਆਮਦਨ ਕਰ ਪਹਿਲੀ ਵਾਰ ਕਿਹੜੇ ਸਾਲ ਲਗਾਇਆ ਗਿਆ?",
+   "options": [
+    "1757",
+    "1909",
+    "1922",
+    "1860"
+   ],
+   "explanation": "ਜੇਮਜ਼ ਵਿਲਸਨ ਨੇ 1857 ਦੇ ਵਿਦਰੋਹ ਨਾਲ ਹੋਏ ਨੁਕਸਾਨ ਦੀ ਭਰਪਾਈ ਲਈ ਇਹ ਲਗਾਇਆ। 24 ਜੁਲਾਈ ਨੂੰ ਆਮਦਨ ਕਰ ਦਿਵਸ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
  "ECO-CP-014-Q12-03": {
   "en": {
    "options": [
@@ -2032,6 +2748,38 @@
    "explanation": "ਦੂਜੀ ਯੋਜਨਾ 1956 ਤੋਂ 1961 ਤੱਕ ਚੱਲੀ। ਇਹ ਭਾਰੀ ਉਦਯੋਗ ਵਾਲੇ ਮਹਾਲਨੋਬਿਸ ਮਾਡਲ ਉੱਤੇ ਅਧਾਰਿਤ ਸੀ।"
   }
  },
+ "ECO-CP-015-V2-Q04-04": {
+  "en": {
+   "stem": "Who prepared the Bombay Plan of 1944?",
+   "options": [
+    "Leaders of the Communist Party",
+    "Officers of the Reserve Bank",
+    "Members of the Planning Commission",
+    "A group of leading industrialists"
+   ],
+   "explanation": "Eight people, including J. R. D. Tata and G. D. Birla, prepared it. It supported a large role for the State in industry."
+  },
+  "hi": {
+   "stem": "1944 की बंबई योजना किसने तैयार की थी?",
+   "options": [
+    "कम्युनिस्ट पार्टी के नेताओं ने",
+    "रिजर्व बैंक के अधिकारियों ने",
+    "योजना आयोग के सदस्यों ने",
+    "प्रमुख उद्योगपतियों के समूह ने"
+   ],
+   "explanation": "जे. आर. डी. टाटा और जी. डी. बिड़ला सहित आठ लोगों ने इसे बनाया। इसमें उद्योग में राज्य की बड़ी भूमिका का समर्थन था।"
+  },
+  "pa": {
+   "stem": "1944 ਦੀ ਬੰਬਈ ਯੋਜਨਾ ਕਿਸਨੇ ਤਿਆਰ ਕੀਤੀ ਸੀ?",
+   "options": [
+    "ਕਮਿਊਨਿਸਟ ਪਾਰਟੀ ਦੇ ਆਗੂਆਂ ਨੇ",
+    "ਰਿਜ਼ਰਵ ਬੈਂਕ ਦੇ ਅਧਿਕਾਰੀਆਂ ਨੇ",
+    "ਯੋਜਨਾ ਕਮਿਸ਼ਨ ਦੇ ਮੈਂਬਰਾਂ ਨੇ",
+    "ਮੁੱਖ ਉਦਯੋਗਪਤੀਆਂ ਦੇ ਸਮੂਹ ਨੇ"
+   ],
+   "explanation": "ਜੇ. ਆਰ. ਡੀ. ਟਾਟਾ ਅਤੇ ਜੀ. ਡੀ. ਬਿਰਲਾ ਸਮੇਤ ਅੱਠ ਲੋਕਾਂ ਨੇ ਇਹ ਬਣਾਈ। ਇਸ ਵਿੱਚ ਉਦਯੋਗ ਵਿੱਚ ਰਾਜ ਦੀ ਵੱਡੀ ਭੂਮਿਕਾ ਦਾ ਸਮਰਥਨ ਸੀ।"
+  }
+ },
  "ECO-CP-015-V2-Q06-02": {
   "en": {
    "stem": "The slogan 'Garibi Hatao' is linked with which Five-Year Plan?",
@@ -2062,6 +2810,38 @@
     "ਪੰਜਵੀਂ ਪੰਜ ਸਾਲਾ ਯੋਜਨਾ"
    ],
    "explanation": "ਪੰਜਵੀਂ ਯੋਜਨਾ (1974-79) ਦਾ ਟੀਚਾ ਗਰੀਬੀ ਹਟਾਉਣਾ ਅਤੇ ਆਤਮਨਿਰਭਰਤਾ ਸੀ। ਇਹ ਨਾਅਰਾ ਇੰਦਰਾ ਗਾਂਧੀ ਨੇ 1971 ਦੀਆਂ ਚੋਣਾਂ ਵਿੱਚ ਦਿੱਤਾ ਸੀ।"
+  }
+ },
+ "ECO-CP-015-V2-Q06-04": {
+  "en": {
+   "stem": "Which economist is linked with the idea of the Rolling Plan?",
+   "options": [
+    "P. C. Mahalanobis",
+    "Gunnar Myrdal",
+    "J. M. Keynes",
+    "David Ricardo"
+   ],
+   "explanation": "A Rolling Plan is reviewed and moved forward every year. The Janata government used it in India from 1978 to 1980."
+  },
+  "hi": {
+   "stem": "रोलिंग योजना का विचार किस अर्थशास्त्री से जुड़ा है?",
+   "options": [
+    "पी. सी. महालनोबिस",
+    "गुन्नार मिर्डल",
+    "जे. एम. कीन्स",
+    "डेविड रिकार्डो"
+   ],
+   "explanation": "रोलिंग योजना की हर वर्ष समीक्षा होती है और वह एक वर्ष आगे बढ़ती है। भारत में जनता सरकार ने 1978 से 1980 तक इसे अपनाया।"
+  },
+  "pa": {
+   "stem": "ਰੋਲਿੰਗ ਯੋਜਨਾ ਦਾ ਵਿਚਾਰ ਕਿਹੜੇ ਅਰਥਸ਼ਾਸਤਰੀ ਨਾਲ ਜੁੜਿਆ ਹੈ?",
+   "options": [
+    "ਪੀ. ਸੀ. ਮਹਾਲਨੋਬਿਸ",
+    "ਗੁਨਾਰ ਮਿਰਡਲ",
+    "ਜੇ. ਐਮ. ਕੇਨਜ਼",
+    "ਡੇਵਿਡ ਰਿਕਾਰਡੋ"
+   ],
+   "explanation": "ਰੋਲਿੰਗ ਯੋਜਨਾ ਦੀ ਹਰ ਸਾਲ ਸਮੀਖਿਆ ਹੁੰਦੀ ਹੈ ਅਤੇ ਉਹ ਇੱਕ ਸਾਲ ਅੱਗੇ ਵਧਦੀ ਹੈ। ਭਾਰਤ ਵਿੱਚ ਜਨਤਾ ਸਰਕਾਰ ਨੇ 1978 ਤੋਂ 1980 ਤੱਕ ਇਹ ਅਪਣਾਈ।"
   }
  },
  "ECO-CP-015-V2-Q07-04": {
@@ -2135,28 +2915,34 @@
  },
  "ECO-CP-015-V2-Q08-04": {
   "en": {
+   "stem": "What was the period of India's Twelfth and last Five-Year Plan?",
    "options": [
-    "The State took over all private firms",
-    "The State stopped preparing plans",
-    "The State ended all social spending",
-    "The State became more of a facilitator"
-   ]
+    "2007-12",
+    "2002-07",
+    "2017-22",
+    "2012-17"
+   ],
+   "explanation": "Its theme was faster, more inclusive and sustainable growth. No new Five-Year Plan was made after it ended in March 2017."
   },
   "hi": {
+   "stem": "भारत की बारहवीं और अंतिम पंचवर्षीय योजना की अवधि क्या थी?",
    "options": [
-    "राज्य ने सभी निजी फर्में अपने हाथ में ले लीं",
-    "राज्य ने योजनाएँ बनाना बंद कर दिया",
-    "राज्य ने सारा सामाजिक व्यय बंद कर दिया",
-    "राज्य सहायक की भूमिका में अधिक आया"
-   ]
+    "2007-12",
+    "2002-07",
+    "2017-22",
+    "2012-17"
+   ],
+   "explanation": "इसका विषय तेज, अधिक समावेशी और सतत वृद्धि था। मार्च 2017 में इसके समाप्त होने के बाद नई पंचवर्षीय योजना नहीं बनी।"
   },
   "pa": {
+   "stem": "ਭਾਰਤ ਦੀ ਬਾਰ੍ਹਵੀਂ ਅਤੇ ਆਖਰੀ ਪੰਜ ਸਾਲਾ ਯੋਜਨਾ ਦੀ ਮਿਆਦ ਕੀ ਸੀ?",
    "options": [
-    "ਰਾਜ ਨੇ ਸਾਰੀਆਂ ਨਿੱਜੀ ਫਰਮਾਂ ਆਪਣੇ ਹੱਥ ਲੈ ਲਈਆਂ",
-    "ਰਾਜ ਨੇ ਯੋਜਨਾਵਾਂ ਬਣਾਉਣੀਆਂ ਬੰਦ ਕਰ ਦਿੱਤੀਆਂ",
-    "ਰਾਜ ਨੇ ਸਾਰਾ ਸਮਾਜਿਕ ਖਰਚ ਬੰਦ ਕਰ ਦਿੱਤਾ",
-    "ਰਾਜ ਵੱਧ ਕਰਕੇ ਸਹਾਇਕ ਦੀ ਭੂਮਿਕਾ ਵਿੱਚ ਆਇਆ"
-   ]
+    "2007-12",
+    "2002-07",
+    "2017-22",
+    "2012-17"
+   ],
+   "explanation": "ਇਸਦਾ ਵਿਸ਼ਾ ਤੇਜ਼, ਵੱਧ ਸਮਾਵੇਸ਼ੀ ਅਤੇ ਟਿਕਾਊ ਵਾਧਾ ਸੀ। ਮਾਰਚ 2017 ਵਿੱਚ ਇਸਦੇ ਖਤਮ ਹੋਣ ਤੋਂ ਬਾਅਦ ਨਵੀਂ ਪੰਜ ਸਾਲਾ ਯੋਜਨਾ ਨਹੀਂ ਬਣੀ।"
   }
  },
  "ECO-CP-015-V2-Q10-01": {
@@ -2252,6 +3038,70 @@
     "ਕੇਂਦਰੀ ਬੈਂਕ ਵਿਆਜ ਦਰਾਂ ਰਾਹੀਂ ਯੋਜਨਾ ਬਣਾਉਂਦਾ ਹੈ",
     "ਸਰਕਾਰ ਟੀਚਿਆਂ ਦੀ ਦਿਸ਼ਾ ਦਿੰਦੀ ਹੈ, ਹਰ ਫ਼ੈਸਲੇ ਦਾ ਹੁਕਮ ਨਹੀਂ ਦਿੰਦੀ"
    ]
+  }
+ },
+ "ECO-CP-015-V2-Q12-01": {
+  "en": {
+   "stem": "Who was the first Chairman of the Planning Commission?",
+   "options": [
+    "Jawaharlal Nehru",
+    "P. C. Mahalanobis",
+    "Vallabhbhai Patel",
+    "C. D. Deshmukh"
+   ],
+   "explanation": "The Prime Minister was the Chairman of the Commission by virtue of office. Gulzarilal Nanda was its first Deputy Chairman."
+  },
+  "hi": {
+   "stem": "योजना आयोग के पहले अध्यक्ष कौन थे?",
+   "options": [
+    "जवाहरलाल नेहरू",
+    "पी. सी. महालनोबिस",
+    "वल्लभभाई पटेल",
+    "सी. डी. देशमुख"
+   ],
+   "explanation": "प्रधानमंत्री आयोग के पदेन अध्यक्ष होते थे। गुलजारीलाल नंदा इसके पहले उपाध्यक्ष थे।"
+  },
+  "pa": {
+   "stem": "ਯੋਜਨਾ ਕਮਿਸ਼ਨ ਦੇ ਪਹਿਲੇ ਚੇਅਰਮੈਨ ਕੌਣ ਸਨ?",
+   "options": [
+    "ਜਵਾਹਰਲਾਲ ਨਹਿਰੂ",
+    "ਪੀ. ਸੀ. ਮਹਾਲਨੋਬਿਸ",
+    "ਵੱਲਭਭਾਈ ਪਟੇਲ",
+    "ਸੀ. ਡੀ. ਦੇਸ਼ਮੁਖ"
+   ],
+   "explanation": "ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਆਪਣੇ ਅਹੁਦੇ ਕਰਕੇ ਕਮਿਸ਼ਨ ਦੇ ਚੇਅਰਮੈਨ ਹੁੰਦੇ ਸਨ। ਗੁਲਜ਼ਾਰੀ ਲਾਲ ਨੰਦਾ ਇਸਦੇ ਪਹਿਲੇ ਡਿਪਟੀ ਚੇਅਰਮੈਨ ਸਨ।"
+  }
+ },
+ "ECO-CP-015-V2-Q12-03": {
+  "en": {
+   "stem": "What was the Gadgil formula used for?",
+   "options": [
+    "Fixing the repo rate of the RBI",
+    "Measuring rural poverty in States",
+    "Sharing central plan aid among States",
+    "Setting support prices of crops"
+   ],
+   "explanation": "The formula was adopted in 1969 with the Fourth Five-Year Plan. It is named after D. R. Gadgil, then Deputy Chairman of the Planning Commission."
+  },
+  "hi": {
+   "stem": "गाडगिल सूत्र का उपयोग किसके लिए होता था?",
+   "options": [
+    "RBI की रेपो दर तय करने के लिए",
+    "राज्यों में ग्रामीण गरीबी मापने के लिए",
+    "राज्यों में केंद्रीय योजना सहायता बाँटने के लिए",
+    "फसलों का समर्थन मूल्य तय करने के लिए"
+   ],
+   "explanation": "यह सूत्र 1969 में चौथी पंचवर्षीय योजना के साथ अपनाया गया। इसका नाम योजना आयोग के तत्कालीन उपाध्यक्ष डी. आर. गाडगिल पर है।"
+  },
+  "pa": {
+   "stem": "ਗਾਡਗਿਲ ਫਾਰਮੂਲਾ ਕਿਸ ਲਈ ਵਰਤਿਆ ਜਾਂਦਾ ਸੀ?",
+   "options": [
+    "RBI ਦੀ ਰੈਪੋ ਦਰ ਤੈਅ ਕਰਨ ਲਈ",
+    "ਰਾਜਾਂ ਵਿੱਚ ਪੇਂਡੂ ਗਰੀਬੀ ਮਾਪਣ ਲਈ",
+    "ਰਾਜਾਂ ਵਿੱਚ ਕੇਂਦਰੀ ਯੋਜਨਾ ਸਹਾਇਤਾ ਵੰਡਣ ਲਈ",
+    "ਫਸਲਾਂ ਦਾ ਸਮਰਥਨ ਮੁੱਲ ਤੈਅ ਕਰਨ ਲਈ"
+   ],
+   "explanation": "ਇਹ ਫਾਰਮੂਲਾ 1969 ਵਿੱਚ ਚੌਥੀ ਪੰਜ ਸਾਲਾ ਯੋਜਨਾ ਨਾਲ ਅਪਣਾਇਆ ਗਿਆ। ਇਸਦਾ ਨਾਮ ਯੋਜਨਾ ਕਮਿਸ਼ਨ ਦੇ ਉਸ ਵੇਲੇ ਦੇ ਡਿਪਟੀ ਚੇਅਰਮੈਨ ਡੀ. ਆਰ. ਗਾਡਗਿਲ ਉੱਤੇ ਹੈ।"
   }
  },
  "ECO-CP-016-Q01-03": {
@@ -2382,6 +3232,38 @@
     "ਸਾਰੇ ਜਨਤਕ ਅਦਾਰੇ ਇੱਕ ਸਾਲ ਵਿੱਚ ਬੰਦ ਕਰ ਦਿੱਤੇ ਗਏ",
     "ਸਾਰੇ ਨਿੱਜੀ ਬੈਂਕ ਸਰਕਾਰੀ ਖੇਤਰ ਵਿੱਚ ਲੈ ਲਏ ਗਏ"
    ]
+  }
+ },
+ "ECO-CP-016-Q04-03": {
+  "en": {
+   "stem": "Which law replaced the MRTP Act, 1969 to promote fair competition?",
+   "options": [
+    "Companies Act, 2013",
+    "FEMA, 1999",
+    "Competition Act, 2002",
+    "Consumer Protection Act, 1986"
+   ],
+   "explanation": "The Competition Commission of India works under this Act. It acts against cartels and misuse of a dominant position."
+  },
+  "hi": {
+   "stem": "निष्पक्ष प्रतिस्पर्धा बढ़ाने के लिए MRTP अधिनियम, 1969 की जगह कौन-सा कानून आया?",
+   "options": [
+    "कंपनी अधिनियम, 2013",
+    "FEMA, 1999",
+    "प्रतिस्पर्धा अधिनियम, 2002",
+    "उपभोक्ता संरक्षण अधिनियम, 1986"
+   ],
+   "explanation": "भारतीय प्रतिस्पर्धा आयोग इसी अधिनियम के तहत काम करता है। यह गुटबंदी और प्रभुत्व के दुरुपयोग पर कार्रवाई करता है।"
+  },
+  "pa": {
+   "stem": "ਨਿਰਪੱਖ ਮੁਕਾਬਲਾ ਵਧਾਉਣ ਲਈ MRTP ਐਕਟ, 1969 ਦੀ ਥਾਂ ਕਿਹੜਾ ਕਾਨੂੰਨ ਆਇਆ?",
+   "options": [
+    "ਕੰਪਨੀ ਐਕਟ, 2013",
+    "FEMA, 1999",
+    "ਮੁਕਾਬਲਾ ਐਕਟ, 2002",
+    "ਖਪਤਕਾਰ ਸੁਰੱਖਿਆ ਐਕਟ, 1986"
+   ],
+   "explanation": "ਭਾਰਤੀ ਮੁਕਾਬਲਾ ਕਮਿਸ਼ਨ ਇਸੇ ਐਕਟ ਅਧੀਨ ਕੰਮ ਕਰਦਾ ਹੈ। ਇਹ ਕੰਪਨੀਆਂ ਦੀ ਗੰਢ-ਤੁੱਪ ਅਤੇ ਤਾਕਤ ਦੀ ਦੁਰਵਰਤੋਂ ਵਿਰੁੱਧ ਕਾਰਵਾਈ ਕਰਦਾ ਹੈ।"
   }
  },
  "ECO-CP-016-Q04-04": {
@@ -2638,28 +3520,34 @@
  },
  "ECO-CP-016-Q09-01": {
   "en": {
+   "stem": "Which committee of 1991 recommended major tax reforms in India?",
    "options": [
-    "Ending industrial licensing for good",
-    "A quick step to correct a payments crisis",
-    "Lowering import duties over many years",
-    "Changing the ownership of public firms"
-   ]
+    "Narasimham Committee",
+    "Raja Chelliah Committee",
+    "Rangarajan Committee",
+    "Tarapore Committee"
+   ],
+   "explanation": "It suggested lower tax rates, a wider tax base and a tax on services. Service tax began in 1994."
   },
   "hi": {
+   "stem": "1991 की किस समिति ने भारत में बड़े कर सुधारों की सिफारिश की?",
    "options": [
-    "औद्योगिक लाइसेंस हमेशा के लिए समाप्त करना",
-    "भुगतान संकट ठीक करने का तत्काल कदम",
-    "कई वर्षों में आयात शुल्क घटाना",
-    "सार्वजनिक फर्मों का स्वामित्व बदलना"
-   ]
+    "नरसिम्हम समिति",
+    "राजा चेलैया समिति",
+    "रंगराजन समिति",
+    "तारापोर समिति"
+   ],
+   "explanation": "इसने कम कर दरें, बड़ा कर आधार और सेवाओं पर कर का सुझाव दिया। सेवा कर 1994 में शुरू हुआ।"
   },
   "pa": {
+   "stem": "1991 ਦੀ ਕਿਹੜੀ ਕਮੇਟੀ ਨੇ ਭਾਰਤ ਵਿੱਚ ਵੱਡੇ ਕਰ ਸੁਧਾਰਾਂ ਦੀ ਸਿਫ਼ਾਰਸ਼ ਕੀਤੀ?",
    "options": [
-    "ਉਦਯੋਗਿਕ ਲਾਇਸੈਂਸ ਹਮੇਸ਼ਾ ਲਈ ਖਤਮ ਕਰਨਾ",
-    "ਭੁਗਤਾਨ ਸੰਕਟ ਠੀਕ ਕਰਨ ਦਾ ਤੁਰੰਤ ਕਦਮ",
-    "ਕਈ ਸਾਲਾਂ ਵਿੱਚ ਦਰਾਮਦ ਡਿਊਟੀ ਘਟਾਉਣਾ",
-    "ਜਨਤਕ ਫਰਮਾਂ ਦੀ ਮਲਕੀਅਤ ਬਦਲਣਾ"
-   ]
+    "ਨਰਸਿਮ੍ਹਮ ਕਮੇਟੀ",
+    "ਰਾਜਾ ਚੇਲੈਯਾ ਕਮੇਟੀ",
+    "ਰੰਗਾਰਾਜਨ ਕਮੇਟੀ",
+    "ਤਾਰਾਪੋਰ ਕਮੇਟੀ"
+   ],
+   "explanation": "ਇਸਨੇ ਘੱਟ ਕਰ ਦਰਾਂ, ਵੱਡੇ ਕਰ ਅਧਾਰ ਅਤੇ ਸੇਵਾਵਾਂ ਉੱਤੇ ਕਰ ਦਾ ਸੁਝਾਅ ਦਿੱਤਾ। ਸੇਵਾ ਕਰ 1994 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ।"
   }
  },
  "ECO-CP-016-Q09-03": {
@@ -3021,6 +3909,38 @@
    ]
   }
  },
+ "ECO-CP-017-Q022": {
+  "en": {
+   "stem": "The Golden Revolution in India is linked with the production of what?",
+   "options": [
+    "Eggs",
+    "Potatoes",
+    "Fruits and honey",
+    "Milk"
+   ],
+   "explanation": "It covers horticulture and honey. Its period is usually given as 1991 to 2003."
+  },
+  "hi": {
+   "stem": "भारत में स्वर्ण क्रांति किसके उत्पादन से जुड़ी है?",
+   "options": [
+    "अंडे",
+    "आलू",
+    "फल और शहद",
+    "दूध"
+   ],
+   "explanation": "इसमें बागवानी और शहद आते हैं। इसका समय सामान्यतः 1991 से 2003 माना जाता है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਸੁਨਹਿਰੀ ਕ੍ਰਾਂਤੀ ਕਿਸਦੇ ਉਤਪਾਦਨ ਨਾਲ ਜੁੜੀ ਹੈ?",
+   "options": [
+    "ਅੰਡੇ",
+    "ਆਲੂ",
+    "ਫਲ ਅਤੇ ਸ਼ਹਿਦ",
+    "ਦੁੱਧ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਬਾਗਬਾਨੀ ਅਤੇ ਸ਼ਹਿਦ ਆਉਂਦੇ ਹਨ। ਇਸਦਾ ਸਮਾਂ ਆਮ ਤੌਰ ਤੇ 1991 ਤੋਂ 2003 ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
  "ECO-CP-017-Q023": {
   "en": {
    "options": [
@@ -3049,28 +3969,34 @@
  },
  "ECO-CP-017-Q026": {
   "en": {
+   "stem": "The Silver Revolution in India is linked with the production of what?",
    "options": [
-    "Fixing the MSP of major crops",
-    "Running wholesale farm markets",
-    "Giving refinance to rural lenders",
-    "Storing grain for the Central Pool"
-   ]
+    "Fish",
+    "Cotton",
+    "Eggs",
+    "Oilseeds"
+   ],
+   "explanation": "Better poultry farming raised egg production. The Blue Revolution is about fish and the Yellow Revolution about oilseeds."
   },
   "hi": {
+   "stem": "भारत में रजत क्रांति किसके उत्पादन से जुड़ी है?",
    "options": [
-    "मुख्य फसलों का MSP तय करना",
-    "थोक कृषि मंडियाँ चलाना",
-    "ग्रामीण ऋण संस्थाओं को पुनर्वित्त देना",
-    "केंद्रीय पूल के लिए अनाज का भंडारण"
-   ]
+    "मछली",
+    "कपास",
+    "अंडे",
+    "तिलहन"
+   ],
+   "explanation": "बेहतर मुर्गी पालन से अंडों का उत्पादन बढ़ा। नीली क्रांति मछली से और पीली क्रांति तिलहन से जुड़ी है।"
   },
   "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਚਾਂਦੀ ਰੰਗੀ (ਸਿਲਵਰ) ਕ੍ਰਾਂਤੀ ਕਿਸਦੇ ਉਤਪਾਦਨ ਨਾਲ ਜੁੜੀ ਹੈ?",
    "options": [
-    "ਮੁੱਖ ਫਸਲਾਂ ਦਾ MSP ਤੈਅ ਕਰਨਾ",
-    "ਥੋਕ ਖੇਤੀ ਮੰਡੀਆਂ ਚਲਾਉਣਾ",
-    "ਪੇਂਡੂ ਕਰਜ਼ਾ ਸੰਸਥਾਵਾਂ ਨੂੰ ਮੁੜ-ਕਰਜ਼ਾ ਦੇਣਾ",
-    "ਕੇਂਦਰੀ ਪੂਲ ਲਈ ਅਨਾਜ ਭੰਡਾਰ ਕਰਨਾ"
-   ]
+    "ਮੱਛੀ",
+    "ਕਪਾਹ",
+    "ਅੰਡੇ",
+    "ਤੇਲ ਬੀਜ"
+   ],
+   "explanation": "ਚੰਗੇ ਮੁਰਗੀ ਪਾਲਣ ਨਾਲ ਅੰਡਿਆਂ ਦਾ ਉਤਪਾਦਨ ਵਧਿਆ। ਨੀਲੀ ਕ੍ਰਾਂਤੀ ਮੱਛੀ ਨਾਲ ਅਤੇ ਪੀਲੀ ਕ੍ਰਾਂਤੀ ਤੇਲ ਬੀਜਾਂ ਨਾਲ ਜੁੜੀ ਹੈ।"
   }
  },
  "ECO-CP-017-Q028": {
@@ -3299,30 +4225,100 @@
    ]
   }
  },
- "ECO-CP-017-Q037": {
+ "ECO-CP-017-Q036": {
   "en": {
+   "stem": "The Round Revolution is linked with the production of which crop?",
    "options": [
-    "Farmers get a higher MSP for crops",
-    "Farmers can buy good inputs on time",
-    "Farmers pay no tax on their land",
-    "Farmers face no risk from weather"
-   ]
+    "Potato",
+    "Onion",
+    "Tomato",
+    "Groundnut"
+   ],
+   "explanation": "The Round Revolution stands for growth in potato output. The Grey Revolution is linked with fertilisers."
   },
   "hi": {
+   "stem": "गोल क्रांति किस फसल के उत्पादन से जुड़ी है?",
    "options": [
-    "किसानों को फसल का अधिक MSP मिलता है",
-    "किसान समय पर अच्छे साधन खरीद सकते हैं",
-    "किसानों को जमीन पर कर नहीं देना पड़ता",
-    "किसानों को मौसम का कोई जोखिम नहीं रहता"
-   ]
+    "आलू",
+    "प्याज",
+    "टमाटर",
+    "मूंगफली"
+   ],
+   "explanation": "गोल क्रांति आलू के उत्पादन में वृद्धि को कहते हैं। धूसर क्रांति उर्वरकों से जुड़ी है।"
   },
   "pa": {
+   "stem": "ਗੋਲ ਕ੍ਰਾਂਤੀ ਕਿਹੜੀ ਫਸਲ ਦੇ ਉਤਪਾਦਨ ਨਾਲ ਜੁੜੀ ਹੈ?",
    "options": [
-    "ਕਿਸਾਨਾਂ ਨੂੰ ਫਸਲ ਦਾ ਵੱਧ MSP ਮਿਲਦਾ ਹੈ",
-    "ਕਿਸਾਨ ਸਮੇਂ ਸਿਰ ਵਧੀਆ ਸਾਧਨ ਖਰੀਦ ਸਕਦੇ ਹਨ",
-    "ਕਿਸਾਨਾਂ ਨੂੰ ਜ਼ਮੀਨ ਉੱਤੇ ਕਰ ਨਹੀਂ ਦੇਣਾ ਪੈਂਦਾ",
-    "ਕਿਸਾਨਾਂ ਨੂੰ ਮੌਸਮ ਦਾ ਕੋਈ ਜੋਖਮ ਨਹੀਂ ਰਹਿੰਦਾ"
-   ]
+    "ਆਲੂ",
+    "ਪਿਆਜ਼",
+    "ਟਮਾਟਰ",
+    "ਮੂੰਗਫਲੀ"
+   ],
+   "explanation": "ਗੋਲ ਕ੍ਰਾਂਤੀ ਆਲੂ ਦੇ ਉਤਪਾਦਨ ਵਿੱਚ ਵਾਧੇ ਨੂੰ ਕਹਿੰਦੇ ਹਨ। ਸਲੇਟੀ ਕ੍ਰਾਂਤੀ ਖਾਦਾਂ ਨਾਲ ਜੁੜੀ ਹੈ।"
+  }
+ },
+ "ECO-CP-017-Q037": {
+  "en": {
+   "stem": "Who is called the Father of the Green Revolution in the world?",
+   "options": [
+    "M. S. Swaminathan",
+    "Norman Borlaug",
+    "Verghese Kurien",
+    "William Gaud"
+   ],
+   "explanation": "Norman Borlaug developed high-yielding dwarf wheat in Mexico. He won the Nobel Peace Prize in 1970."
+  },
+  "hi": {
+   "stem": "विश्व में हरित क्रांति का जनक किसे कहा जाता है?",
+   "options": [
+    "एम. एस. स्वामीनाथन",
+    "नॉर्मन बोरलॉग",
+    "वर्गीज कुरियन",
+    "विलियम गॉड"
+   ],
+   "explanation": "नॉर्मन बोरलॉग ने मेक्सिको में अधिक उपज वाला बौना गेहूँ विकसित किया। 1970 में उन्हें नोबेल शांति पुरस्कार मिला।"
+  },
+  "pa": {
+   "stem": "ਦੁਨੀਆ ਵਿੱਚ ਹਰੀ ਕ੍ਰਾਂਤੀ ਦਾ ਪਿਤਾਮਾ ਕਿਸਨੂੰ ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਐਮ. ਐਸ. ਸਵਾਮੀਨਾਥਨ",
+    "ਨੌਰਮਨ ਬੋਰਲੌਗ",
+    "ਵਰਗੀਜ਼ ਕੁਰੀਅਨ",
+    "ਵਿਲੀਅਮ ਗੌਡ"
+   ],
+   "explanation": "ਨੌਰਮਨ ਬੋਰਲੌਗ ਨੇ ਮੈਕਸੀਕੋ ਵਿੱਚ ਵੱਧ ਝਾੜ ਵਾਲੀ ਮਧਰੀ ਕਣਕ ਵਿਕਸਤ ਕੀਤੀ। 1970 ਵਿੱਚ ਉਸਨੂੰ ਨੋਬਲ ਸ਼ਾਂਤੀ ਪੁਰਸਕਾਰ ਮਿਲਿਆ।"
+  }
+ },
+ "ECO-CP-017-Q038": {
+  "en": {
+   "stem": "For which crop does the Central Government fix a Fair and Remunerative Price (FRP)?",
+   "options": [
+    "Cotton",
+    "Jute",
+    "Sugarcane",
+    "Tobacco"
+   ],
+   "explanation": "FRP is the minimum price sugar mills must pay cane farmers. It replaced the Statutory Minimum Price in 2009-10."
+  },
+  "hi": {
+   "stem": "केंद्र सरकार किस फसल के लिए उचित और लाभकारी मूल्य (FRP) तय करती है?",
+   "options": [
+    "कपास",
+    "जूट",
+    "गन्ना",
+    "तंबाकू"
+   ],
+   "explanation": "FRP वह न्यूनतम मूल्य है जो चीनी मिलों को गन्ना किसानों को देना होता है। 2009-10 में इसने वैधानिक न्यूनतम मूल्य की जगह ली।"
+  },
+  "pa": {
+   "stem": "ਕੇਂਦਰ ਸਰਕਾਰ ਕਿਹੜੀ ਫਸਲ ਲਈ ਵਾਜਬ ਅਤੇ ਲਾਹੇਵੰਦ ਮੁੱਲ (FRP) ਤੈਅ ਕਰਦੀ ਹੈ?",
+   "options": [
+    "ਕਪਾਹ",
+    "ਜੂਟ",
+    "ਗੰਨਾ",
+    "ਤੰਬਾਕੂ"
+   ],
+   "explanation": "FRP ਉਹ ਘੱਟੋ-ਘੱਟ ਮੁੱਲ ਹੈ ਜਿਹੜਾ ਖੰਡ ਮਿੱਲਾਂ ਨੂੰ ਗੰਨਾ ਕਿਸਾਨਾਂ ਨੂੰ ਦੇਣਾ ਪੈਂਦਾ ਹੈ। 2009-10 ਵਿੱਚ ਇਸਨੇ ਕਾਨੂੰਨੀ ਘੱਟੋ-ਘੱਟ ਮੁੱਲ ਦੀ ਥਾਂ ਲਈ।"
   }
  },
  "ECO-CP-017-Q040": {
@@ -3355,6 +4351,70 @@
     "1985"
    ],
    "explanation": "FCI ਖੁਰਾਕ ਨਿਗਮ ਐਕਟ, 1964 ਅਧੀਨ ਜਨਵਰੀ 1965 ਵਿੱਚ ਬਣਿਆ। ਇਹ ਅਨਾਜ ਖਰੀਦਦਾ, ਸਾਂਭਦਾ ਅਤੇ ਪਹੁੰਚਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ "ECO-CP-017-Q041": {
+  "en": {
+   "stem": "Which mark certifies the quality of farm products in India?",
+   "options": [
+    "ISI mark",
+    "AGMARK",
+    "Hallmark",
+    "Ecomark"
+   ],
+   "explanation": "AGMARK is given under the Agricultural Produce (Grading and Marking) Act, 1937. ISI is for industrial goods and Hallmark is for gold."
+  },
+  "hi": {
+   "stem": "भारत में कृषि उत्पादों की गुणवत्ता कौन-सा चिह्न प्रमाणित करता है?",
+   "options": [
+    "आईएसआई चिह्न",
+    "एगमार्क",
+    "हॉलमार्क",
+    "इकोमार्क"
+   ],
+   "explanation": "एगमार्क 1937 के कृषि उपज (श्रेणीकरण और चिह्नांकन) अधिनियम के तहत दिया जाता है। आईएसआई चिह्न औद्योगिक वस्तुओं और हॉलमार्क सोने के लिए है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਖੇਤੀ ਉਤਪਾਦਾਂ ਦੀ ਗੁਣਵੱਤਾ ਕਿਹੜਾ ਚਿੰਨ੍ਹ ਪ੍ਰਮਾਣਿਤ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "ਆਈ.ਐਸ.ਆਈ. ਚਿੰਨ੍ਹ",
+    "ਐਗਮਾਰਕ",
+    "ਹਾਲਮਾਰਕ",
+    "ਈਕੋਮਾਰਕ"
+   ],
+   "explanation": "ਐਗਮਾਰਕ 1937 ਦੇ ਖੇਤੀ ਉਪਜ (ਦਰਜਾਬੰਦੀ ਅਤੇ ਚਿੰਨ੍ਹ) ਐਕਟ ਅਧੀਨ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ। ਆਈ.ਐਸ.ਆਈ. ਚਿੰਨ੍ਹ ਉਦਯੋਗਿਕ ਵਸਤੂਆਂ ਅਤੇ ਹਾਲਮਾਰਕ ਸੋਨੇ ਲਈ ਹੈ।"
+  }
+ },
+ "ECO-CP-017-Q042": {
+  "en": {
+   "stem": "How much money does an eligible farmer family get in a year under PM-KISAN?",
+   "options": [
+    "₹2,000",
+    "₹12,000",
+    "₹6,000",
+    "₹10,000"
+   ],
+   "explanation": "The money is paid in three instalments of ₹2,000 straight into bank accounts. The scheme was launched on 24 February 2019."
+  },
+  "hi": {
+   "stem": "PM-KISAN के तहत पात्र किसान परिवार को एक वर्ष में कितनी राशि मिलती है?",
+   "options": [
+    "₹2,000",
+    "₹12,000",
+    "₹6,000",
+    "₹10,000"
+   ],
+   "explanation": "राशि ₹2,000 की तीन किस्तों में सीधे बैंक खाते में आती है। योजना 24 फरवरी 2019 को शुरू हुई।"
+  },
+  "pa": {
+   "stem": "PM-KISAN ਅਧੀਨ ਯੋਗ ਕਿਸਾਨ ਪਰਿਵਾਰ ਨੂੰ ਇੱਕ ਸਾਲ ਵਿੱਚ ਕਿੰਨੀ ਰਕਮ ਮਿਲਦੀ ਹੈ?",
+   "options": [
+    "₹2,000",
+    "₹12,000",
+    "₹6,000",
+    "₹10,000"
+   ],
+   "explanation": "ਰਕਮ ₹2,000 ਦੀਆਂ ਤਿੰਨ ਕਿਸ਼ਤਾਂ ਵਿੱਚ ਸਿੱਧੀ ਬੈਂਕ ਖਾਤੇ ਵਿੱਚ ਆਉਂਦੀ ਹੈ। ਯੋਜਨਾ 24 ਫਰਵਰੀ 2019 ਨੂੰ ਸ਼ੁਰੂ ਹੋਈ।"
   }
  },
  "ECO-CP-018-Q001": {
@@ -3409,6 +4469,38 @@
    ]
   }
  },
+ "ECO-CP-018-Q003": {
+  "en": {
+   "stem": "The Stand-Up India scheme of 2016 was started to give bank loans to whom?",
+   "options": [
+    "Retired soldiers and sailors",
+    "Foreign companies in India",
+    "SC, ST and women entrepreneurs",
+    "Large exporters of goods"
+   ],
+   "explanation": "Loans from ₹10 lakh to ₹1 crore were for starting a new enterprise. It is different from Startup India, which supports innovative new firms."
+  },
+  "hi": {
+   "stem": "2016 की स्टैंड-अप इंडिया योजना किसे बैंक ऋण देने के लिए शुरू हुई?",
+   "options": [
+    "सेवानिवृत्त सैनिकों को",
+    "भारत की विदेशी कंपनियों को",
+    "SC, ST और महिला उद्यमियों को",
+    "माल के बड़े निर्यातकों को"
+   ],
+   "explanation": "नया उद्यम शुरू करने के लिए ₹10 लाख से ₹1 करोड़ तक का ऋण था। यह स्टार्टअप इंडिया से अलग है, जो नवाचार वाली नई कंपनियों की मदद करती है।"
+  },
+  "pa": {
+   "stem": "2016 ਦੀ ਸਟੈਂਡ-ਅੱਪ ਇੰਡੀਆ ਯੋਜਨਾ ਕਿਸਨੂੰ ਬੈਂਕ ਕਰਜ਼ਾ ਦੇਣ ਲਈ ਸ਼ੁਰੂ ਹੋਈ?",
+   "options": [
+    "ਸੇਵਾਮੁਕਤ ਫੌਜੀਆਂ ਨੂੰ",
+    "ਭਾਰਤ ਦੀਆਂ ਵਿਦੇਸ਼ੀ ਕੰਪਨੀਆਂ ਨੂੰ",
+    "SC, ST ਅਤੇ ਔਰਤ ਉੱਦਮੀਆਂ ਨੂੰ",
+    "ਮਾਲ ਦੇ ਵੱਡੇ ਬਰਾਮਦਕਾਰਾਂ ਨੂੰ"
+   ],
+   "explanation": "ਨਵਾਂ ਉੱਦਮ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ₹10 ਲੱਖ ਤੋਂ ₹1 ਕਰੋੜ ਤੱਕ ਦਾ ਕਰਜ਼ਾ ਸੀ। ਇਹ ਸਟਾਰਟਅੱਪ ਇੰਡੀਆ ਤੋਂ ਵੱਖਰੀ ਹੈ, ਜਿਹੜੀ ਨਵੀਆਂ ਕਾਢਾਂ ਵਾਲੀਆਂ ਕੰਪਨੀਆਂ ਦੀ ਮਦਦ ਕਰਦੀ ਹੈ।"
+  }
+ },
  "ECO-CP-018-Q004": {
   "en": {
    "options": [
@@ -3437,28 +4529,34 @@
  },
  "ECO-CP-018-Q007": {
   "en": {
+   "stem": "In which year was the first Industrial Policy Resolution of independent India announced?",
    "options": [
-    "Only public enterprises operate in industry",
-    "Only private enterprises operate in industry",
-    "Public and private enterprises both operate",
-    "Only foreign enterprises operate in industry"
-   ]
+    "1951",
+    "1956",
+    "1948",
+    "1991"
+   ],
+   "explanation": "It was announced on 6 April 1948 by Syama Prasad Mookerjee. It laid the base for a mixed economy."
   },
   "hi": {
+   "stem": "स्वतंत्र भारत का पहला औद्योगिक नीति संकल्प किस वर्ष घोषित हुआ?",
    "options": [
-    "उद्योग में केवल सार्वजनिक उद्यम काम करते हैं",
-    "उद्योग में केवल निजी उद्यम काम करते हैं",
-    "सार्वजनिक और निजी दोनों उद्यम काम करते हैं",
-    "उद्योग में केवल विदेशी उद्यम काम करते हैं"
-   ]
+    "1951",
+    "1956",
+    "1948",
+    "1991"
+   ],
+   "explanation": "इसे 6 अप्रैल 1948 को श्यामा प्रसाद मुखर्जी ने घोषित किया। इससे मिश्रित अर्थव्यवस्था की नींव पड़ी।"
   },
   "pa": {
+   "stem": "ਆਜ਼ਾਦ ਭਾਰਤ ਦੇ ਪਹਿਲੇ ਉਦਯੋਗਿਕ ਨੀਤੀ ਸੰਕਲਪ ਦਾ ਐਲਾਨ ਕਿਹੜੇ ਸਾਲ ਹੋਇਆ?",
    "options": [
-    "ਉਦਯੋਗ ਵਿੱਚ ਸਿਰਫ਼ ਸਰਕਾਰੀ ਅਦਾਰੇ ਕੰਮ ਕਰਦੇ ਹਨ",
-    "ਉਦਯੋਗ ਵਿੱਚ ਸਿਰਫ਼ ਨਿੱਜੀ ਅਦਾਰੇ ਕੰਮ ਕਰਦੇ ਹਨ",
-    "ਸਰਕਾਰੀ ਅਤੇ ਨਿੱਜੀ ਦੋਵੇਂ ਅਦਾਰੇ ਕੰਮ ਕਰਦੇ ਹਨ",
-    "ਉਦਯੋਗ ਵਿੱਚ ਸਿਰਫ਼ ਵਿਦੇਸ਼ੀ ਅਦਾਰੇ ਕੰਮ ਕਰਦੇ ਹਨ"
-   ]
+    "1951",
+    "1956",
+    "1948",
+    "1991"
+   ],
+   "explanation": "ਇਸਦਾ ਐਲਾਨ 6 ਅਪ੍ਰੈਲ 1948 ਨੂੰ ਸ਼ਿਆਮਾ ਪ੍ਰਸਾਦ ਮੁਖਰਜੀ ਨੇ ਕੀਤਾ। ਇਸ ਨਾਲ ਮਿਸ਼ਰਤ ਅਰਥਵਿਵਸਥਾ ਦੀ ਨੀਂਹ ਪਈ।"
   }
  },
  "ECO-CP-018-Q009": {
@@ -3830,28 +4928,34 @@
  },
  "ECO-CP-018-Q027": {
   "en": {
+   "stem": "The Rourkela Steel Plant was set up with the help of which country?",
    "options": [
-    "An estate links many industrial areas; a corridor is one area",
-    "A corridor is only for exports; an estate is only for imports",
-    "A corridor links many industrial areas; an estate is one area",
-    "A corridor is for farming; an estate is for mining"
-   ]
+    "Soviet Union",
+    "Britain",
+    "Germany",
+    "Japan"
+   ],
+   "explanation": "Bhilai and Bokaro were built with Soviet help and Durgapur with British help. All four are now under the Steel Authority of India."
   },
   "hi": {
+   "stem": "राउरकेला इस्पात संयंत्र किस देश की मदद से बना?",
    "options": [
-    "एस्टेट कई औद्योगिक क्षेत्रों को जोड़ता है; गलियारा एक ही क्षेत्र है",
-    "गलियारा केवल निर्यात के लिए है; एस्टेट केवल आयात के लिए",
-    "गलियारा कई औद्योगिक क्षेत्रों को जोड़ता है; एस्टेट एक ही क्षेत्र है",
-    "गलियारा खेती के लिए है; एस्टेट खनन के लिए"
-   ]
+    "सोवियत संघ",
+    "ब्रिटेन",
+    "जर्मनी",
+    "जापान"
+   ],
+   "explanation": "भिलाई और बोकारो सोवियत मदद से तथा दुर्गापुर ब्रिटेन की मदद से बने। चारों अब भारतीय इस्पात प्राधिकरण के अधीन हैं।"
   },
   "pa": {
+   "stem": "ਰਾਊਰਕੇਲਾ ਸਟੀਲ ਪਲਾਂਟ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਮਦਦ ਨਾਲ ਬਣਿਆ?",
    "options": [
-    "ਐਸਟੇਟ ਕਈ ਉਦਯੋਗਿਕ ਇਲਾਕਿਆਂ ਨੂੰ ਜੋੜਦੀ ਹੈ; ਕੌਰੀਡੋਰ ਇੱਕੋ ਇਲਾਕਾ ਹੈ",
-    "ਕੌਰੀਡੋਰ ਸਿਰਫ਼ ਬਰਾਮਦ ਲਈ ਹੈ; ਐਸਟੇਟ ਸਿਰਫ਼ ਦਰਾਮਦ ਲਈ",
-    "ਕੌਰੀਡੋਰ ਕਈ ਉਦਯੋਗਿਕ ਇਲਾਕਿਆਂ ਨੂੰ ਜੋੜਦਾ ਹੈ; ਐਸਟੇਟ ਇੱਕੋ ਇਲਾਕਾ ਹੈ",
-    "ਕੌਰੀਡੋਰ ਖੇਤੀ ਲਈ ਹੈ; ਐਸਟੇਟ ਖਣਨ ਲਈ"
-   ]
+    "ਸੋਵੀਅਤ ਸੰਘ",
+    "ਬਰਤਾਨੀਆ",
+    "ਜਰਮਨੀ",
+    "ਜਪਾਨ"
+   ],
+   "explanation": "ਭਿਲਾਈ ਅਤੇ ਬੋਕਾਰੋ ਸੋਵੀਅਤ ਮਦਦ ਨਾਲ ਅਤੇ ਦੁਰਗਾਪੁਰ ਬਰਤਾਨੀਆ ਦੀ ਮਦਦ ਨਾਲ ਬਣੇ। ਚਾਰੇ ਹੁਣ ਸਟੀਲ ਅਥਾਰਟੀ ਆਫ਼ ਇੰਡੀਆ ਅਧੀਨ ਹਨ।"
   }
  },
  "ECO-CP-018-Q030": {
@@ -3934,28 +5038,66 @@
  },
  "ECO-CP-018-Q035": {
   "en": {
+   "stem": "On which date was the Startup India initiative launched?",
    "options": [
-    "Goods are sold without any tax",
-    "Factories need fewer raw materials",
-    "Goods move faster and at lower cost",
-    "Factories need no skilled workers"
-   ]
+    "15 August 2014",
+    "1 July 2015",
+    "16 January 2016",
+    "1 April 2020"
+   ],
+   "explanation": "16 January is now celebrated as National Startup Day. New firms get tax benefits and easier rules."
   },
   "hi": {
+   "stem": "स्टार्टअप इंडिया पहल किस तारीख को शुरू हुई?",
    "options": [
-    "माल बिना किसी कर के बिकता है",
-    "कारखानों को कम कच्चा माल चाहिए",
-    "माल तेज़ी से और कम लागत पर पहुँचता है",
-    "कारखानों को कुशल श्रमिक नहीं चाहिए"
-   ]
+    "15 अगस्त 2014",
+    "1 जुलाई 2015",
+    "16 जनवरी 2016",
+    "1 अप्रैल 2020"
+   ],
+   "explanation": "16 जनवरी अब राष्ट्रीय स्टार्टअप दिवस के रूप में मनाया जाता है। नई कंपनियों को कर लाभ और आसान नियम मिलते हैं।"
   },
   "pa": {
+   "stem": "ਸਟਾਰਟਅੱਪ ਇੰਡੀਆ ਪਹਿਲ ਕਿਹੜੀ ਤਾਰੀਖ ਨੂੰ ਸ਼ੁਰੂ ਹੋਈ?",
    "options": [
-    "ਮਾਲ ਬਿਨਾਂ ਕਿਸੇ ਕਰ ਦੇ ਵਿਕਦਾ ਹੈ",
-    "ਕਾਰਖਾਨਿਆਂ ਨੂੰ ਘੱਟ ਕੱਚਾ ਮਾਲ ਚਾਹੀਦਾ ਹੈ",
-    "ਮਾਲ ਤੇਜ਼ੀ ਨਾਲ ਅਤੇ ਘੱਟ ਲਾਗਤ ਉੱਤੇ ਪਹੁੰਚਦਾ ਹੈ",
-    "ਕਾਰਖਾਨਿਆਂ ਨੂੰ ਹੁਨਰਮੰਦ ਕਾਮੇ ਨਹੀਂ ਚਾਹੀਦੇ"
-   ]
+    "15 ਅਗਸਤ 2014",
+    "1 ਜੁਲਾਈ 2015",
+    "16 ਜਨਵਰੀ 2016",
+    "1 ਅਪ੍ਰੈਲ 2020"
+   ],
+   "explanation": "16 ਜਨਵਰੀ ਹੁਣ ਰਾਸ਼ਟਰੀ ਸਟਾਰਟਅੱਪ ਦਿਵਸ ਵਜੋਂ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ। ਨਵੀਆਂ ਕੰਪਨੀਆਂ ਨੂੰ ਕਰ ਲਾਭ ਅਤੇ ਸੌਖੇ ਨਿਯਮ ਮਿਲਦੇ ਹਨ।"
+  }
+ },
+ "ECO-CP-018-Q036": {
+  "en": {
+   "stem": "The Karve Committee of 1955 was concerned with what?",
+   "options": [
+    "Reform of commercial banks",
+    "Capital-account convertibility",
+    "Measurement of poverty",
+    "Village and small-scale industries"
+   ],
+   "explanation": "It suggested using small industries for rural jobs and development. Its ideas shaped the Second Five-Year Plan."
+  },
+  "hi": {
+   "stem": "1955 की कर्वे समिति का संबंध किससे था?",
+   "options": [
+    "वाणिज्यिक बैंकों का सुधार",
+    "पूंजी खाता परिवर्तनीयता",
+    "गरीबी का मापन",
+    "ग्राम और लघु उद्योग"
+   ],
+   "explanation": "इसने ग्रामीण रोजगार और विकास के लिए लघु उद्योगों का सुझाव दिया। दूसरी पंचवर्षीय योजना पर इसका प्रभाव पड़ा।"
+  },
+  "pa": {
+   "stem": "1955 ਦੀ ਕਰਵੇ ਕਮੇਟੀ ਦਾ ਸੰਬੰਧ ਕਿਸ ਨਾਲ ਸੀ?",
+   "options": [
+    "ਵਪਾਰਕ ਬੈਂਕਾਂ ਦਾ ਸੁਧਾਰ",
+    "ਪੂੰਜੀ ਖਾਤਾ ਵਟਾਂਦਰਾਯੋਗਤਾ",
+    "ਗਰੀਬੀ ਦਾ ਮਾਪ",
+    "ਪੇਂਡੂ ਅਤੇ ਛੋਟੇ ਉਦਯੋਗ"
+   ],
+   "explanation": "ਇਸਨੇ ਪੇਂਡੂ ਰੁਜ਼ਗਾਰ ਅਤੇ ਵਿਕਾਸ ਲਈ ਛੋਟੇ ਉਦਯੋਗਾਂ ਦਾ ਸੁਝਾਅ ਦਿੱਤਾ। ਦੂਜੀ ਪੰਜ ਸਾਲਾ ਯੋਜਨਾ ਉੱਤੇ ਇਸਦਾ ਅਸਰ ਪਿਆ।"
   }
  },
  "ECO-CP-018-Q038": {
@@ -4073,6 +5215,38 @@
    ]
   }
  },
+ "ECO-CP-019-QL02-Q03": {
+  "en": {
+   "stem": "Which was India's first credit rating agency, set up in 1987?",
+   "options": [
+    "CRISIL",
+    "ICRA",
+    "CARE",
+    "SEBI"
+   ],
+   "explanation": "A credit rating shows how likely a borrower is to repay on time. AAA is the highest rating."
+  },
+  "hi": {
+   "stem": "1987 में स्थापित भारत की पहली क्रेडिट रेटिंग एजेंसी कौन-सी है?",
+   "options": [
+    "CRISIL",
+    "ICRA",
+    "CARE",
+    "SEBI"
+   ],
+   "explanation": "क्रेडिट रेटिंग बताती है कि उधारकर्ता के समय पर भुगतान की कितनी संभावना है। AAA सबसे ऊँची रेटिंग है।"
+  },
+  "pa": {
+   "stem": "1987 ਵਿੱਚ ਬਣੀ ਭਾਰਤ ਦੀ ਪਹਿਲੀ ਕ੍ਰੈਡਿਟ ਰੇਟਿੰਗ ਏਜੰਸੀ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "CRISIL",
+    "ICRA",
+    "CARE",
+    "SEBI"
+   ],
+   "explanation": "ਕ੍ਰੈਡਿਟ ਰੇਟਿੰਗ ਦੱਸਦੀ ਹੈ ਕਿ ਕਰਜ਼ਦਾਰ ਵੱਲੋਂ ਸਮੇਂ ਸਿਰ ਭੁਗਤਾਨ ਦੀ ਕਿੰਨੀ ਸੰਭਾਵਨਾ ਹੈ। AAA ਸਭ ਤੋਂ ਉੱਚੀ ਰੇਟਿੰਗ ਹੈ।"
+  }
+ },
  "ECO-CP-019-QL02-Q04": {
   "en": {
    "options": [
@@ -4129,6 +5303,38 @@
     "ਵਿਦੇਸ਼ੀ ਨਿਵੇਸ਼ਕਾਂ ਨੂੰ ਦਿੱਤੀ ਜਾਣ ਵਾਲੀ ਕਰ ਰਸੀਦ"
    ],
    "explanation": "ਭਾਰਤੀ ਕੰਪਨੀ ADR ਰਾਹੀਂ ਅਮਰੀਕਾ ਤੋਂ ਪੂੰਜੀ ਇਕੱਠੀ ਕਰ ਸਕਦੀ ਹੈ। ਹੋਰ ਬਾਜ਼ਾਰਾਂ ਵਿੱਚ ਵਿਕਣ ਵਾਲੀਆਂ ਅਜਿਹੀਆਂ ਰਸੀਦਾਂ GDR ਕਹਾਉਂਦੀਆਂ ਹਨ।"
+  }
+ },
+ "ECO-CP-019-QL03-Q04": {
+  "en": {
+   "stem": "Which shareholders get their dividend before equity shareholders?",
+   "options": [
+    "Preference shareholders",
+    "Bonus shareholders",
+    "Retail shareholders",
+    "Foreign shareholders"
+   ],
+   "explanation": "Preference shareholders get a fixed dividend first and also have priority if the company closes. They usually have no voting rights."
+  },
+  "hi": {
+   "stem": "किन शेयरधारकों को इक्विटी शेयरधारकों से पहले लाभांश मिलता है?",
+   "options": [
+    "अधिमान शेयरधारक",
+    "बोनस शेयरधारक",
+    "खुदरा शेयरधारक",
+    "विदेशी शेयरधारक"
+   ],
+   "explanation": "अधिमान शेयरधारकों को पहले निश्चित लाभांश मिलता है और कंपनी बंद होने पर भी प्राथमिकता मिलती है। इन्हें सामान्यतः मताधिकार नहीं होता।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੇ ਹਿੱਸੇਦਾਰਾਂ ਨੂੰ ਇਕਵਿਟੀ ਹਿੱਸੇਦਾਰਾਂ ਤੋਂ ਪਹਿਲਾਂ ਲਾਭਾਂਸ਼ ਮਿਲਦਾ ਹੈ?",
+   "options": [
+    "ਤਰਜੀਹੀ ਹਿੱਸੇਦਾਰ",
+    "ਬੋਨਸ ਹਿੱਸੇਦਾਰ",
+    "ਪਰਚੂਨ ਹਿੱਸੇਦਾਰ",
+    "ਵਿਦੇਸ਼ੀ ਹਿੱਸੇਦਾਰ"
+   ],
+   "explanation": "ਤਰਜੀਹੀ ਹਿੱਸੇਦਾਰਾਂ ਨੂੰ ਪਹਿਲਾਂ ਨਿਸ਼ਚਿਤ ਲਾਭਾਂਸ਼ ਮਿਲਦਾ ਹੈ ਅਤੇ ਕੰਪਨੀ ਬੰਦ ਹੋਣ ਤੇ ਵੀ ਪਹਿਲ ਮਿਲਦੀ ਹੈ। ਇਹਨਾਂ ਨੂੰ ਆਮ ਤੌਰ ਤੇ ਵੋਟ ਦਾ ਹੱਕ ਨਹੀਂ ਹੁੰਦਾ।"
   }
  },
  "ECO-CP-019-QL04-Q03": {
@@ -4377,6 +5583,70 @@
    "explanation": "ਸੈਂਸੈਕਸ BSE ਵਿੱਚ ਸੂਚੀਬੱਧ 30 ਵੱਡੀਆਂ ਕੰਪਨੀਆਂ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ। NSE ਦਾ ਨਿਫਟੀ 50 ਪੰਜਾਹ ਕੰਪਨੀਆਂ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ।"
   }
  },
+ "ECO-CP-019-QL10-Q03": {
+  "en": {
+   "stem": "Which was India's first securities depository, set up in 1996?",
+   "options": [
+    "NSDL",
+    "CDSL",
+    "SEBI",
+    "NSE"
+   ],
+   "explanation": "NSDL holds shares in electronic form. The second depository, CDSL, came in 1999."
+  },
+  "hi": {
+   "stem": "1996 में स्थापित भारत की पहली प्रतिभूति डिपॉजिटरी कौन-सी है?",
+   "options": [
+    "NSDL",
+    "CDSL",
+    "SEBI",
+    "NSE"
+   ],
+   "explanation": "NSDL शेयरों को इलेक्ट्रॉनिक रूप में रखती है। दूसरी डिपॉजिटरी CDSL 1999 में आई।"
+  },
+  "pa": {
+   "stem": "1996 ਵਿੱਚ ਬਣੀ ਭਾਰਤ ਦੀ ਪਹਿਲੀ ਪ੍ਰਤੀਭੂਤੀ ਡਿਪਾਜ਼ਟਰੀ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "NSDL",
+    "CDSL",
+    "SEBI",
+    "NSE"
+   ],
+   "explanation": "NSDL ਸ਼ੇਅਰਾਂ ਨੂੰ ਇਲੈਕਟ੍ਰਾਨਿਕ ਰੂਪ ਵਿੱਚ ਰੱਖਦੀ ਹੈ। ਦੂਜੀ ਡਿਪਾਜ਼ਟਰੀ CDSL 1999 ਵਿੱਚ ਆਈ।"
+  }
+ },
+ "ECO-CP-019-QL11-Q02": {
+  "en": {
+   "stem": "What are shares of large, well-known and financially strong companies called?",
+   "options": [
+    "Blue-chip shares",
+    "Penny shares",
+    "Bonus shares",
+    "Unlisted shares"
+   ],
+   "explanation": "Blue-chip companies have a long record of steady profit. Penny shares are very low-priced and risky."
+  },
+  "hi": {
+   "stem": "बड़ी, जानी-मानी और आर्थिक रूप से मजबूत कंपनियों के शेयर क्या कहलाते हैं?",
+   "options": [
+    "ब्लू-चिप शेयर",
+    "पेनी शेयर",
+    "बोनस शेयर",
+    "गैर-सूचीबद्ध शेयर"
+   ],
+   "explanation": "ब्लू-चिप कंपनियों का लंबे समय से स्थिर लाभ का रिकॉर्ड होता है। पेनी शेयर बहुत सस्ते और जोखिम वाले होते हैं।"
+  },
+  "pa": {
+   "stem": "ਵੱਡੀਆਂ, ਮਸ਼ਹੂਰ ਅਤੇ ਵਿੱਤੀ ਤੌਰ ਤੇ ਮਜ਼ਬੂਤ ਕੰਪਨੀਆਂ ਦੇ ਸ਼ੇਅਰ ਕੀ ਕਹਾਉਂਦੇ ਹਨ?",
+   "options": [
+    "ਬਲੂ-ਚਿੱਪ ਸ਼ੇਅਰ",
+    "ਪੈਨੀ ਸ਼ੇਅਰ",
+    "ਬੋਨਸ ਸ਼ੇਅਰ",
+    "ਗੈਰ-ਸੂਚੀਬੱਧ ਸ਼ੇਅਰ"
+   ],
+   "explanation": "ਬਲੂ-ਚਿੱਪ ਕੰਪਨੀਆਂ ਦਾ ਲੰਮੇ ਸਮੇਂ ਤੋਂ ਸਥਿਰ ਲਾਭ ਦਾ ਰਿਕਾਰਡ ਹੁੰਦਾ ਹੈ। ਪੈਨੀ ਸ਼ੇਅਰ ਬਹੁਤ ਸਸਤੇ ਅਤੇ ਜੋਖਮ ਵਾਲੇ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
  "ECO-CP-019-QL12-Q01": {
   "en": {
    "stem": "Which is the oldest stock exchange in Asia, set up in 1875?",
@@ -4439,6 +5709,38 @@
     "ਨਿਊਯਾਰਕ ਸਟਾਕ ਐਕਸਚੇਂਜ"
    ],
    "explanation": "ਨਿਫਟੀ 50 NSE ਦੀਆਂ 50 ਵੱਡੀਆਂ ਕੰਪਨੀਆਂ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ। BSE ਦਾ ਮੁੱਖ ਸੂਚਕਾਂਕ ਸੈਂਸੈਕਸ ਹੈ।"
+  }
+ },
+ "ECO-CP-019-QL12-Q03": {
+  "en": {
+   "stem": "A company officer buys its shares using secret price-sensitive information. What is this offence called?",
+   "options": [
+    "Short selling",
+    "Hedging",
+    "Insider trading",
+    "Arbitrage"
+   ],
+   "explanation": "SEBI bans trading on unpublished price-sensitive information. It is unfair to ordinary investors."
+  },
+  "hi": {
+   "stem": "कंपनी का अधिकारी कीमत पर असर डालने वाली गुप्त जानकारी से उसके शेयर खरीदता है। यह अपराध क्या कहलाता है?",
+   "options": [
+    "शॉर्ट सेलिंग",
+    "हेजिंग",
+    "इनसाइडर ट्रेडिंग",
+    "आर्बिट्राज"
+   ],
+   "explanation": "SEBI अप्रकाशित कीमत-संवेदी जानकारी पर कारोबार को रोकता है। यह आम निवेशकों के साथ अन्याय है।"
+  },
+  "pa": {
+   "stem": "ਕੰਪਨੀ ਦਾ ਅਧਿਕਾਰੀ ਕੀਮਤ ਉੱਤੇ ਅਸਰ ਪਾਉਣ ਵਾਲੀ ਗੁਪਤ ਜਾਣਕਾਰੀ ਨਾਲ ਉਸਦੇ ਸ਼ੇਅਰ ਖਰੀਦਦਾ ਹੈ। ਇਹ ਅਪਰਾਧ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਸ਼ਾਰਟ ਸੈਲਿੰਗ",
+    "ਹੇਜਿੰਗ",
+    "ਇਨਸਾਈਡਰ ਟ੍ਰੇਡਿੰਗ",
+    "ਆਰਬਿਟਰਾਜ"
+   ],
+   "explanation": "SEBI ਅਣਛਪੀ ਕੀਮਤ-ਸੰਵੇਦਨਸ਼ੀਲ ਜਾਣਕਾਰੀ ਉੱਤੇ ਕਾਰੋਬਾਰ ਰੋਕਦਾ ਹੈ। ਇਹ ਆਮ ਨਿਵੇਸ਼ਕਾਂ ਨਾਲ ਬੇਇਨਸਾਫ਼ੀ ਹੈ।"
   }
  },
  "ECO-CP-020-Q001": {
@@ -4563,6 +5865,38 @@
     "ਲੋਰੈਂਜ਼ ਵਕਰ"
    ],
    "explanation": "ਦਰਾਮਦ ਦਾ ਖਰਚ ਤੁਰੰਤ ਵਧਦਾ ਹੈ, ਜਦੋਂ ਕਿ ਬਰਾਮਦ ਵਧਣ ਵਿੱਚ ਸਮਾਂ ਲੱਗਦਾ ਹੈ। ਗ੍ਰਾਫ ਉੱਤੇ ਵਪਾਰ ਸੰਤੁਲਨ ਅੱਖਰ J ਵਰਗਾ ਦਿੱਸਦਾ ਹੈ।"
+  }
+ },
+ "ECO-CP-020-Q017": {
+  "en": {
+   "stem": "What is a loan taken by an Indian company from a foreign lender called?",
+   "options": [
+    "External Commercial Borrowing",
+    "Foreign Direct Investment",
+    "Special Drawing Right",
+    "Current transfer"
+   ],
+   "explanation": "External Commercial Borrowing (ECB) must follow RBI rules on amount, period and use. It has to be repaid, unlike FDI."
+  },
+  "hi": {
+   "stem": "भारतीय कंपनी द्वारा विदेशी ऋणदाता से लिया गया ऋण क्या कहलाता है?",
+   "options": [
+    "बाह्य वाणिज्यिक उधार",
+    "प्रत्यक्ष विदेशी निवेश",
+    "विशेष आहरण अधिकार",
+    "चालू अंतरण"
+   ],
+   "explanation": "बाह्य वाणिज्यिक उधार (ECB) में राशि, अवधि और उपयोग पर RBI के नियम लागू होते हैं। FDI के विपरीत इसे चुकाना होता है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤੀ ਕੰਪਨੀ ਵੱਲੋਂ ਵਿਦੇਸ਼ੀ ਕਰਜ਼ਦਾਤਾ ਤੋਂ ਲਿਆ ਕਰਜ਼ਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਬਾਹਰੀ ਵਪਾਰਕ ਉਧਾਰ",
+    "ਸਿੱਧਾ ਵਿਦੇਸ਼ੀ ਨਿਵੇਸ਼",
+    "ਵਿਸ਼ੇਸ਼ ਨਿਕਾਸੀ ਅਧਿਕਾਰ",
+    "ਚਾਲੂ ਤਬਾਦਲਾ"
+   ],
+   "explanation": "ਬਾਹਰੀ ਵਪਾਰਕ ਉਧਾਰ (ECB) ਵਿੱਚ ਰਕਮ, ਮਿਆਦ ਅਤੇ ਵਰਤੋਂ ਬਾਰੇ RBI ਦੇ ਨਿਯਮ ਲਾਗੂ ਹੁੰਦੇ ਹਨ। FDI ਦੇ ਉਲਟ ਇਹ ਮੋੜਨਾ ਪੈਂਦਾ ਹੈ।"
   }
  },
  "ECO-CP-020-Q019": {
@@ -4811,30 +6145,68 @@
    ]
   }
  },
- "ECO-CP-020-Q034": {
+ "ECO-CP-020-Q033": {
   "en": {
+   "stem": "Which exchange-rate system does India follow?",
    "options": [
-    "They are drawn down to meet a payments deficit",
-    "They are counted as exports of goods",
-    "They are treated as foreign direct investment",
-    "They are spent on domestic subsidies"
-   ]
+    "Managed float",
+    "Fixed exchange rate",
+    "Gold standard",
+    "Currency board"
+   ],
+   "explanation": "The market sets the rupee's value, but the RBI buys or sells dollars to stop sharp swings."
   },
   "hi": {
+   "stem": "भारत किस विनिमय दर व्यवस्था का पालन करता है?",
    "options": [
-    "भुगतान घाटा पूरा करने के लिए इनका उपयोग होता है",
-    "इन्हें वस्तुओं के निर्यात में गिना जाता है",
-    "इन्हें प्रत्यक्ष विदेशी निवेश माना जाता है",
-    "इन्हें घरेलू सब्सिडी पर खर्च किया जाता है"
-   ]
+    "प्रबंधित अस्थायी दर",
+    "स्थिर विनिमय दर",
+    "स्वर्ण मान",
+    "करेंसी बोर्ड"
+   ],
+   "explanation": "रुपये का मूल्य बाजार तय करता है, पर तेज उतार-चढ़ाव रोकने के लिए RBI डॉलर खरीदता या बेचता है।"
   },
   "pa": {
+   "stem": "ਭਾਰਤ ਕਿਹੜੀ ਵਟਾਂਦਰਾ ਦਰ ਵਿਵਸਥਾ ਅਪਣਾਉਂਦਾ ਹੈ?",
    "options": [
-    "ਭੁਗਤਾਨ ਘਾਟਾ ਪੂਰਾ ਕਰਨ ਲਈ ਇਨ੍ਹਾਂ ਦੀ ਵਰਤੋਂ ਹੁੰਦੀ ਹੈ",
-    "ਇਨ੍ਹਾਂ ਨੂੰ ਵਸਤੂਆਂ ਦੀ ਬਰਾਮਦ ਵਿੱਚ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ",
-    "ਇਨ੍ਹਾਂ ਨੂੰ ਸਿੱਧਾ ਵਿਦੇਸ਼ੀ ਨਿਵੇਸ਼ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ",
-    "ਇਨ੍ਹਾਂ ਨੂੰ ਘਰੇਲੂ ਸਬਸਿਡੀ ਉੱਤੇ ਖਰਚਿਆ ਜਾਂਦਾ ਹੈ"
-   ]
+    "ਪ੍ਰਬੰਧਿਤ ਬਦਲਵੀਂ ਦਰ",
+    "ਨਿਸ਼ਚਿਤ ਵਟਾਂਦਰਾ ਦਰ",
+    "ਸੋਨਾ ਮਿਆਰ",
+    "ਕਰੰਸੀ ਬੋਰਡ"
+   ],
+   "explanation": "ਰੁਪਏ ਦਾ ਮੁੱਲ ਬਾਜ਼ਾਰ ਤੈਅ ਕਰਦਾ ਹੈ, ਪਰ ਤੇਜ਼ ਉਤਾਰ-ਚੜ੍ਹਾਅ ਰੋਕਣ ਲਈ RBI ਡਾਲਰ ਖਰੀਦਦਾ ਜਾਂ ਵੇਚਦਾ ਹੈ।"
+  }
+ },
+ "ECO-CP-020-Q034": {
+  "en": {
+   "stem": "Which is the largest part of India's foreign-exchange reserves?",
+   "options": [
+    "Foreign currency assets",
+    "Gold",
+    "Special Drawing Rights",
+    "Reserve position in the IMF"
+   ],
+   "explanation": "India's reserves have these four parts. Foreign currency assets are mostly foreign government bonds and deposits."
+  },
+  "hi": {
+   "stem": "भारत के विदेशी मुद्रा भंडार का सबसे बड़ा हिस्सा कौन-सा है?",
+   "options": [
+    "विदेशी मुद्रा परिसंपत्तियाँ",
+    "सोना",
+    "विशेष आहरण अधिकार",
+    "IMF में आरक्षित स्थिति"
+   ],
+   "explanation": "भारत के भंडार के यही चार हिस्से हैं। विदेशी मुद्रा परिसंपत्तियाँ मुख्यतः विदेशी सरकारी बॉन्ड और जमा होती हैं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੇ ਵਿਦੇਸ਼ੀ ਮੁਦਰਾ ਭੰਡਾਰ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਹਿੱਸਾ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਵਿਦੇਸ਼ੀ ਮੁਦਰਾ ਸੰਪਤੀਆਂ",
+    "ਸੋਨਾ",
+    "ਵਿਸ਼ੇਸ਼ ਨਿਕਾਸੀ ਅਧਿਕਾਰ",
+    "IMF ਵਿੱਚ ਰਿਜ਼ਰਵ ਸਥਿਤੀ"
+   ],
+   "explanation": "ਭਾਰਤ ਦੇ ਭੰਡਾਰ ਦੇ ਇਹੀ ਚਾਰ ਹਿੱਸੇ ਹਨ। ਵਿਦੇਸ਼ੀ ਮੁਦਰਾ ਸੰਪਤੀਆਂ ਮੁੱਖ ਤੌਰ ਤੇ ਵਿਦੇਸ਼ੀ ਸਰਕਾਰੀ ਬਾਂਡ ਅਤੇ ਜਮ੍ਹਾਂ ਹੁੰਦੀਆਂ ਹਨ।"
   }
  },
  "ECO-CP-020-Q036": {
@@ -4942,6 +6314,38 @@
   },
   "pa": {
    "explanation": "ਸਾਫਟਵੇਅਰ ਬਰਾਮਦ ਵਰਗੀਆਂ ਸੇਵਾਵਾਂ ਚਾਲੂ ਖਾਤੇ ਵਿੱਚ ਆਉਂਦੀਆਂ ਹਨ। FDI ਨਿਵੇਸ਼ ਲਿਆਉਂਦਾ ਹੈ, ਇਸ ਲਈ ਉਹ ਪੂੰਜੀ/ਵਿੱਤੀ ਖਾਤੇ ਵਿੱਚ ਆਉਂਦਾ ਹੈ।"
+  }
+ },
+ "ECO-CP-020-Q043": {
+  "en": {
+   "stem": "Which WTO principle says a trade benefit given to one member must be given to all members?",
+   "options": [
+    "Most Favoured Nation",
+    "National Treatment",
+    "Anti-dumping",
+    "Special safeguard"
+   ],
+   "explanation": "The aim is equal treatment of all trading partners. National Treatment means treating imported and local goods alike."
+  },
+  "hi": {
+   "stem": "WTO का कौन-सा सिद्धांत कहता है कि एक सदस्य को दिया व्यापार लाभ सभी सदस्यों को देना होगा?",
+   "options": [
+    "परम मित्र राष्ट्र",
+    "राष्ट्रीय व्यवहार",
+    "डंपिंग-रोधी",
+    "विशेष सुरक्षा उपाय"
+   ],
+   "explanation": "इसका उद्देश्य सभी व्यापारिक साझेदारों से समान व्यवहार है। राष्ट्रीय व्यवहार का अर्थ है आयातित और घरेलू वस्तुओं से एक जैसा व्यवहार।"
+  },
+  "pa": {
+   "stem": "WTO ਦਾ ਕਿਹੜਾ ਸਿਧਾਂਤ ਕਹਿੰਦਾ ਹੈ ਕਿ ਇੱਕ ਮੈਂਬਰ ਨੂੰ ਦਿੱਤਾ ਵਪਾਰਕ ਲਾਭ ਸਾਰੇ ਮੈਂਬਰਾਂ ਨੂੰ ਦੇਣਾ ਪਵੇਗਾ?",
+   "options": [
+    "ਸਭ ਤੋਂ ਪਸੰਦੀਦਾ ਦੇਸ਼",
+    "ਰਾਸ਼ਟਰੀ ਵਿਹਾਰ",
+    "ਡੰਪਿੰਗ-ਵਿਰੋਧੀ",
+    "ਵਿਸ਼ੇਸ਼ ਸੁਰੱਖਿਆ ਉਪਾਅ"
+   ],
+   "explanation": "ਇਸਦਾ ਉਦੇਸ਼ ਸਾਰੇ ਵਪਾਰਕ ਭਾਈਵਾਲਾਂ ਨਾਲ ਬਰਾਬਰ ਵਿਹਾਰ ਹੈ। ਰਾਸ਼ਟਰੀ ਵਿਹਾਰ ਦਾ ਅਰਥ ਹੈ ਦਰਾਮਦ ਕੀਤੀਆਂ ਅਤੇ ਦੇਸੀ ਵਸਤੂਆਂ ਨਾਲ ਇੱਕੋ ਜਿਹਾ ਵਿਹਾਰ।"
   }
  },
  "ECO-CP-020-Q044": {
@@ -5491,39 +6895,130 @@
  },
  "ECO-CP-021-Q38": {
   "en": {
+   "stem": "Which organisation holds its yearly meeting at Davos in Switzerland?",
    "options": [
-    "IBRD: poorest; IDA: infrastructure; AIIB: middle-income",
-    "IBRD: infrastructure; IDA: middle-income; AIIB: poorest",
-    "IBRD: trade rules; IDA: exchange rates; AIIB: insurance",
-    "IBRD: middle-income; IDA: poorest; AIIB: infrastructure"
-   ]
+    "World Trade Organization",
+    "World Bank",
+    "International Monetary Fund",
+    "World Economic Forum"
+   ],
+   "explanation": "The World Economic Forum was founded by Klaus Schwab in 1971. It publishes the Global Gender Gap Report."
   },
   "hi": {
+   "stem": "कौन-सा संगठन स्विट्जरलैंड के दावोस में अपनी वार्षिक बैठक करता है?",
    "options": [
-    "IBRD: सबसे गरीब; IDA: बुनियादी ढांचा; AIIB: मध्यम आय",
-    "IBRD: बुनियादी ढांचा; IDA: मध्यम आय; AIIB: सबसे गरीब",
-    "IBRD: व्यापार नियम; IDA: विनिमय दर; AIIB: बीमा",
-    "IBRD: मध्यम आय; IDA: सबसे गरीब; AIIB: बुनियादी ढांचा"
-   ]
+    "विश्व व्यापार संगठन",
+    "विश्व बैंक",
+    "अंतरराष्ट्रीय मुद्रा कोष",
+    "विश्व आर्थिक मंच"
+   ],
+   "explanation": "विश्व आर्थिक मंच की स्थापना 1971 में क्लॉस श्वाब ने की। यह वैश्विक लैंगिक अंतराल रिपोर्ट प्रकाशित करता है।"
   },
   "pa": {
+   "stem": "ਕਿਹੜਾ ਸੰਗਠਨ ਸਵਿਟਜ਼ਰਲੈਂਡ ਦੇ ਦਾਵੋਸ ਵਿੱਚ ਆਪਣੀ ਸਾਲਾਨਾ ਮੀਟਿੰਗ ਕਰਦਾ ਹੈ?",
    "options": [
-    "IBRD: ਸਭ ਤੋਂ ਗਰੀਬ; IDA: ਬੁਨਿਆਦੀ ਢਾਂਚਾ; AIIB: ਦਰਮਿਆਨੀ ਆਮਦਨ",
-    "IBRD: ਬੁਨਿਆਦੀ ਢਾਂਚਾ; IDA: ਦਰਮਿਆਨੀ ਆਮਦਨ; AIIB: ਸਭ ਤੋਂ ਗਰੀਬ",
-    "IBRD: ਵਪਾਰ ਨਿਯਮ; IDA: ਵਟਾਂਦਰਾ ਦਰ; AIIB: ਬੀਮਾ",
-    "IBRD: ਦਰਮਿਆਨੀ ਆਮਦਨ; IDA: ਸਭ ਤੋਂ ਗਰੀਬ; AIIB: ਬੁਨਿਆਦੀ ਢਾਂਚਾ"
-   ]
+    "ਵਿਸ਼ਵ ਵਪਾਰ ਸੰਗਠਨ",
+    "ਵਿਸ਼ਵ ਬੈਂਕ",
+    "ਅੰਤਰਰਾਸ਼ਟਰੀ ਮੁਦਰਾ ਫੰਡ",
+    "ਵਿਸ਼ਵ ਆਰਥਿਕ ਮੰਚ"
+   ],
+   "explanation": "ਵਿਸ਼ਵ ਆਰਥਿਕ ਮੰਚ ਦੀ ਸਥਾਪਨਾ 1971 ਵਿੱਚ ਕਲਾਊਸ ਸ਼ਵਾਬ ਨੇ ਕੀਤੀ। ਇਹ ਗਲੋਬਲ ਲਿੰਗ ਪਾੜਾ ਰਿਪੋਰਟ ਜਾਰੀ ਕਰਦਾ ਹੈ।"
   }
  },
  "ECO-CP-021-Q39": {
   "en": {
-   "explanation": "The WTO replaced GATT on 1 January 1995. The Bretton Woods conference of 1944 planned the IMF and the World Bank."
+   "stem": "Which institution, based at Basel in Switzerland, is called the bank of central banks?",
+   "options": [
+    "International Monetary Fund",
+    "Bank for International Settlements",
+    "Asian Development Bank",
+    "New Development Bank"
+   ],
+   "explanation": "The BIS was set up in 1930. The Basel rules on bank capital come from a committee that meets there."
   },
   "hi": {
-   "explanation": "WTO ने 1 जनवरी 1995 को GATT की जगह ली। 1944 के ब्रेटन वुड्स सम्मेलन में IMF और विश्व बैंक की योजना बनी।"
+   "stem": "स्विट्जरलैंड के बेसल में स्थित किस संस्था को केंद्रीय बैंकों का बैंक कहा जाता है?",
+   "options": [
+    "अंतरराष्ट्रीय मुद्रा कोष",
+    "अंतरराष्ट्रीय निपटान बैंक",
+    "एशियाई विकास बैंक",
+    "नव विकास बैंक"
+   ],
+   "explanation": "इसकी स्थापना 1930 में हुई। बैंक पूंजी के बेसल नियम वहीं बैठने वाली समिति बनाती है।"
   },
   "pa": {
-   "explanation": "WTO ਨੇ 1 ਜਨਵਰੀ 1995 ਨੂੰ GATT ਦੀ ਥਾਂ ਲਈ। 1944 ਦੇ ਬ੍ਰੈਟਨ ਵੁਡਜ਼ ਸੰਮੇਲਨ ਵਿੱਚ IMF ਅਤੇ ਵਿਸ਼ਵ ਬੈਂਕ ਦੀ ਯੋਜਨਾ ਬਣੀ।"
+   "stem": "ਸਵਿਟਜ਼ਰਲੈਂਡ ਦੇ ਬੇਸਲ ਵਿੱਚ ਸਥਿਤ ਕਿਹੜੀ ਸੰਸਥਾ ਨੂੰ ਕੇਂਦਰੀ ਬੈਂਕਾਂ ਦਾ ਬੈਂਕ ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਅੰਤਰਰਾਸ਼ਟਰੀ ਮੁਦਰਾ ਫੰਡ",
+    "ਅੰਤਰਰਾਸ਼ਟਰੀ ਨਿਪਟਾਰਾ ਬੈਂਕ",
+    "ਏਸ਼ੀਆਈ ਵਿਕਾਸ ਬੈਂਕ",
+    "ਨਵਾਂ ਵਿਕਾਸ ਬੈਂਕ"
+   ],
+   "explanation": "ਇਸਦੀ ਸਥਾਪਨਾ 1930 ਵਿੱਚ ਹੋਈ। ਬੈਂਕ ਪੂੰਜੀ ਦੇ ਬੇਸਲ ਨਿਯਮ ਉੱਥੇ ਬੈਠਣ ਵਾਲੀ ਕਮੇਟੀ ਬਣਾਉਂਦੀ ਹੈ।"
+  }
+ },
+ "ECO-CP-021-Q40": {
+  "en": {
+   "stem": "Which body, based in Paris, sets world standards against money laundering and terror funding?",
+   "options": [
+    "OPEC",
+    "UNCTAD",
+    "FATF",
+    "WIPO"
+   ],
+   "explanation": "The Financial Action Task Force was set up by the G7 in 1989. India became a member in 2010."
+  },
+  "hi": {
+   "stem": "पेरिस स्थित कौन-सी संस्था धन शोधन और आतंकी वित्तपोषण के विरुद्ध विश्व मानक तय करती है?",
+   "options": [
+    "OPEC",
+    "UNCTAD",
+    "FATF",
+    "WIPO"
+   ],
+   "explanation": "FATF को 1989 में G7 देशों ने बनाया। भारत 2010 में इसका सदस्य बना।"
+  },
+  "pa": {
+   "stem": "ਪੈਰਿਸ ਵਿੱਚ ਸਥਿਤ ਕਿਹੜੀ ਸੰਸਥਾ ਕਾਲੇ ਧਨ ਨੂੰ ਚਿੱਟਾ ਕਰਨ ਅਤੇ ਅੱਤਵਾਦੀ ਫੰਡਿੰਗ ਵਿਰੁੱਧ ਵਿਸ਼ਵ ਮਿਆਰ ਤੈਅ ਕਰਦੀ ਹੈ?",
+   "options": [
+    "OPEC",
+    "UNCTAD",
+    "FATF",
+    "WIPO"
+   ],
+   "explanation": "FATF ਨੂੰ 1989 ਵਿੱਚ G7 ਦੇਸ਼ਾਂ ਨੇ ਬਣਾਇਆ। ਭਾਰਤ 2010 ਵਿੱਚ ਇਸਦਾ ਮੈਂਬਰ ਬਣਿਆ।"
+  }
+ },
+ "ECO-CP-021-Q43": {
+  "en": {
+   "stem": "Which currency was added to the IMF's SDR basket in October 2016?",
+   "options": [
+    "Swiss franc",
+    "Indian rupee",
+    "Chinese renminbi",
+    "Russian rouble"
+   ],
+   "explanation": "The basket now has five currencies: the US dollar, euro, renminbi, Japanese yen and British pound."
+  },
+  "hi": {
+   "stem": "अक्टूबर 2016 में IMF की SDR टोकरी में कौन-सी मुद्रा जोड़ी गई?",
+   "options": [
+    "स्विस फ्रैंक",
+    "भारतीय रुपया",
+    "चीनी रेनमिनबी",
+    "रूसी रूबल"
+   ],
+   "explanation": "टोकरी में अब पाँच मुद्राएँ हैं: अमेरिकी डॉलर, यूरो, रेनमिनबी, जापानी येन और ब्रिटिश पाउंड।"
+  },
+  "pa": {
+   "stem": "ਅਕਤੂਬਰ 2016 ਵਿੱਚ IMF ਦੀ SDR ਟੋਕਰੀ ਵਿੱਚ ਕਿਹੜੀ ਮੁਦਰਾ ਜੋੜੀ ਗਈ?",
+   "options": [
+    "ਸਵਿਸ ਫ੍ਰੈਂਕ",
+    "ਭਾਰਤੀ ਰੁਪਿਆ",
+    "ਚੀਨੀ ਰੈਨਮਿਨਬੀ",
+    "ਰੂਸੀ ਰੂਬਲ"
+   ],
+   "explanation": "ਟੋਕਰੀ ਵਿੱਚ ਹੁਣ ਪੰਜ ਮੁਦਰਾਵਾਂ ਹਨ: ਅਮਰੀਕੀ ਡਾਲਰ, ਯੂਰੋ, ਰੈਨਮਿਨਬੀ, ਜਪਾਨੀ ਯੇਨ ਅਤੇ ਬ੍ਰਿਟਿਸ਼ ਪੌਂਡ।"
   }
  },
  "ECO-CP-022-Q12": {
@@ -5556,6 +7051,38 @@
     "ਹੁਨਰਮੰਦਾਂ ਦਾ ਪਰਵਾਸ"
    ],
    "explanation": "ਵੱਧ ਕਾਮੇ ਅਤੇ ਘੱਟ ਨਿਰਭਰ ਲੋਕ ਹੋਣ ਨਾਲ ਉਤਪਾਦਨ ਅਤੇ ਬਚਤ ਵਧ ਸਕਦੇ ਹਨ। ਇਹ ਲਾਭ ਤਦ ਹੀ ਮਿਲਦਾ ਹੈ ਜਦੋਂ ਸਿੱਖਿਆ, ਸਿਹਤ ਅਤੇ ਰੁਜ਼ਗਾਰ ਮਿਲਣ।"
+  }
+ },
+ "ECO-CP-022-Q16": {
+  "en": {
+   "stem": "Who said that population grows faster than food supply?",
+   "options": [
+    "Adam Smith",
+    "Karl Marx",
+    "David Ricardo",
+    "Thomas Malthus"
+   ],
+   "explanation": "Malthus gave this theory in his Essay on the Principle of Population (1798)."
+  },
+  "hi": {
+   "stem": "किसने कहा था कि जनसंख्या खाद्य आपूर्ति से तेज बढ़ती है?",
+   "options": [
+    "एडम स्मिथ",
+    "कार्ल मार्क्स",
+    "डेविड रिकार्डो",
+    "थॉमस माल्थस"
+   ],
+   "explanation": "माल्थस ने यह सिद्धांत जनसंख्या पर 1798 के अपने निबंध में दिया।"
+  },
+  "pa": {
+   "stem": "ਕਿਸਨੇ ਕਿਹਾ ਸੀ ਕਿ ਆਬਾਦੀ ਖੁਰਾਕ ਦੀ ਪੂਰਤੀ ਤੋਂ ਤੇਜ਼ ਵਧਦੀ ਹੈ?",
+   "options": [
+    "ਐਡਮ ਸਮਿਥ",
+    "ਕਾਰਲ ਮਾਰਕਸ",
+    "ਡੇਵਿਡ ਰਿਕਾਰਡੋ",
+    "ਥਾਮਸ ਮਾਲਥਸ"
+   ],
+   "explanation": "ਮਾਲਥਸ ਨੇ ਇਹ ਸਿਧਾਂਤ ਆਬਾਦੀ ਬਾਰੇ 1798 ਦੇ ਆਪਣੇ ਲੇਖ ਵਿੱਚ ਦਿੱਤਾ।"
   }
  },
  "ECO-CP-022-Q23": {
@@ -5778,6 +7305,70 @@
    ]
   }
  },
+ "ECO-CP-022-Q39": {
+  "en": {
+   "stem": "How many Sustainable Development Goals (SDGs) did the United Nations adopt in 2015?",
+   "options": [
+    "8",
+    "17",
+    "15",
+    "30"
+   ],
+   "explanation": "The 17 goals are to be met by 2030. They replaced the 8 Millennium Development Goals."
+  },
+  "hi": {
+   "stem": "संयुक्त राष्ट्र ने 2015 में कितने सतत विकास लक्ष्य (SDG) अपनाए?",
+   "options": [
+    "8",
+    "17",
+    "15",
+    "30"
+   ],
+   "explanation": "ये 17 लक्ष्य 2030 तक पूरे करने हैं। इन्होंने 8 सहस्राब्दी विकास लक्ष्यों की जगह ली।"
+  },
+  "pa": {
+   "stem": "ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਨੇ 2015 ਵਿੱਚ ਕਿੰਨੇ ਟਿਕਾਊ ਵਿਕਾਸ ਟੀਚੇ (SDG) ਅਪਣਾਏ?",
+   "options": [
+    "8",
+    "17",
+    "15",
+    "30"
+   ],
+   "explanation": "ਇਹ 17 ਟੀਚੇ 2030 ਤੱਕ ਪੂਰੇ ਕਰਨੇ ਹਨ। ਇਹਨਾਂ ਨੇ ਸਾਲ 2000 ਵਾਲੇ 8 ਵਿਕਾਸ ਟੀਚਿਆਂ ਦੀ ਥਾਂ ਲਈ।"
+  }
+ },
+ "ECO-CP-022-Q41": {
+  "en": {
+   "stem": "Who developed the Physical Quality of Life Index (PQLI)?",
+   "options": [
+    "Mahbub ul Haq",
+    "Amartya Sen",
+    "Simon Kuznets",
+    "Morris D. Morris"
+   ],
+   "explanation": "PQLI uses basic literacy, infant mortality and life expectancy at age one. It came before the HDI."
+  },
+  "hi": {
+   "stem": "भौतिक जीवन गुणवत्ता सूचकांक (PQLI) किसने विकसित किया?",
+   "options": [
+    "महबूब उल हक",
+    "अमर्त्य सेन",
+    "साइमन कुज़नेट्स",
+    "मॉरिस डी. मॉरिस"
+   ],
+   "explanation": "PQLI में बुनियादी साक्षरता, शिशु मृत्यु दर और एक वर्ष की आयु पर जीवन प्रत्याशा शामिल हैं। यह HDI से पहले आया।"
+  },
+  "pa": {
+   "stem": "ਭੌਤਿਕ ਜੀਵਨ ਗੁਣਵੱਤਾ ਸੂਚਕਾਂਕ (PQLI) ਕਿਸਨੇ ਤਿਆਰ ਕੀਤਾ?",
+   "options": [
+    "ਮਹਬੂਬ ਉਲ ਹੱਕ",
+    "ਅਮਰਤਿਆ ਸੇਨ",
+    "ਸਾਈਮਨ ਕੁਜ਼ਨੇਟਸ",
+    "ਮੌਰਿਸ ਡੀ. ਮੌਰਿਸ"
+   ],
+   "explanation": "PQLI ਵਿੱਚ ਮੁੱਢਲੀ ਸਾਖਰਤਾ, ਬਾਲ ਮੌਤ ਦਰ ਅਤੇ ਇੱਕ ਸਾਲ ਦੀ ਉਮਰ ਤੇ ਜੀਵਨ ਸੰਭਾਵਨਾ ਸ਼ਾਮਲ ਹਨ। ਇਹ HDI ਤੋਂ ਪਹਿਲਾਂ ਆਇਆ।"
+  }
+ },
  "ECO-CP-022-Q42": {
   "en": {
    "stem": "The global Multidimensional Poverty Index is prepared by UNDP together with which institution?",
@@ -5846,6 +7437,38 @@
     "ਇਸਦੀ ਮਲਕੀਅਤ ਸਰਕਾਰ ਕੋਲ ਆਈ",
     "ਇਸਨੇ ਕਰੰਸੀ ਨੋਟ ਜਾਰੀ ਕਰਨੇ ਬੰਦ ਕੀਤੇ"
    ]
+  }
+ },
+ "ECO-CP-023-Q03": {
+  "en": {
+   "stem": "In which year did India's first passenger train run, from Bombay to Thane?",
+   "options": [
+    "1835",
+    "1869",
+    "1905",
+    "1853"
+   ],
+   "explanation": "It ran on 16 April 1853 and covered about 34 km."
+  },
+  "hi": {
+   "stem": "बंबई से ठाणे तक भारत की पहली यात्री रेलगाड़ी किस वर्ष चली?",
+   "options": [
+    "1835",
+    "1869",
+    "1905",
+    "1853"
+   ],
+   "explanation": "यह 16 अप्रैल 1853 को चली और लगभग 34 किमी की दूरी तय की।"
+  },
+  "pa": {
+   "stem": "ਬੰਬਈ ਤੋਂ ਠਾਣੇ ਤੱਕ ਭਾਰਤ ਦੀ ਪਹਿਲੀ ਯਾਤਰੀ ਰੇਲਗੱਡੀ ਕਿਹੜੇ ਸਾਲ ਚੱਲੀ?",
+   "options": [
+    "1835",
+    "1869",
+    "1905",
+    "1853"
+   ],
+   "explanation": "ਇਹ 16 ਅਪ੍ਰੈਲ 1853 ਨੂੰ ਚੱਲੀ ਅਤੇ ਇਸਨੇ ਲਗਭਗ 34 ਕਿਲੋਮੀਟਰ ਦਾ ਸਫ਼ਰ ਕੀਤਾ।"
   }
  },
  "ECO-CP-023-Q05": {
@@ -6130,6 +7753,38 @@
    "explanation": "ਇਸ ਬਜਟ ਵਿੱਚ ਆਮਦਨ ਕਰ ਦੀਆਂ ਤਿੰਨ ਦਰਾਂ 10%, 20% ਅਤੇ 30% ਰੱਖੀਆਂ ਗਈਆਂ। ਕੰਪਨੀ ਕਰ ਅਤੇ ਕਸਟਮ ਡਿਊਟੀ ਵੀ ਘਟਾਈ ਗਈ।"
   }
  },
+ "ECO-CP-023-Q30": {
+  "en": {
+   "stem": "In which year did the Great Depression, a worldwide economic slump, begin?",
+   "options": [
+    "1914",
+    "1929",
+    "1939",
+    "1945"
+   ],
+   "explanation": "It began with the crash of the US stock market in October 1929. Prices of Indian farm goods fell sharply."
+  },
+  "hi": {
+   "stem": "विश्वव्यापी आर्थिक मंदी, जिसे महामंदी कहते हैं, किस वर्ष शुरू हुई?",
+   "options": [
+    "1914",
+    "1929",
+    "1939",
+    "1945"
+   ],
+   "explanation": "यह अक्टूबर 1929 में अमेरिकी शेयर बाजार गिरने से शुरू हुई। भारत के कृषि उत्पादों की कीमतें बहुत गिरीं।"
+  },
+  "pa": {
+   "stem": "ਦੁਨੀਆ ਭਰ ਦੀ ਆਰਥਿਕ ਮੰਦੀ, ਜਿਸਨੂੰ ਮਹਾਂਮੰਦੀ ਕਹਿੰਦੇ ਹਨ, ਕਿਹੜੇ ਸਾਲ ਸ਼ੁਰੂ ਹੋਈ?",
+   "options": [
+    "1914",
+    "1929",
+    "1939",
+    "1945"
+   ],
+   "explanation": "ਇਹ ਅਕਤੂਬਰ 1929 ਵਿੱਚ ਅਮਰੀਕੀ ਸ਼ੇਅਰ ਬਾਜ਼ਾਰ ਡਿੱਗਣ ਨਾਲ ਸ਼ੁਰੂ ਹੋਈ। ਭਾਰਤ ਦੇ ਖੇਤੀ ਉਤਪਾਦਾਂ ਦੀਆਂ ਕੀਮਤਾਂ ਬਹੁਤ ਡਿੱਗੀਆਂ।"
+  }
+ },
  "ECO-CP-023-Q31": {
   "en": {
    "stem": "Oriental Bank of Commerce and United Bank of India were merged with which bank in 2020?",
@@ -6261,6 +7916,134 @@
    ]
   }
  },
+ "ECO-CP-024-Q03": {
+  "en": {
+   "stem": "What is the yearly premium for accident cover under PM Suraksha Bima Yojana (PMSBY)?",
+   "options": [
+    "₹436",
+    "₹100",
+    "₹330",
+    "₹20"
+   ],
+   "explanation": "It gives ₹2 lakh for accidental death or full disability. People aged 18 to 70 with a bank or post office account can join."
+  },
+  "hi": {
+   "stem": "पीएम सुरक्षा बीमा योजना (PMSBY) में दुर्घटना बीमा का वार्षिक प्रीमियम कितना है?",
+   "options": [
+    "₹436",
+    "₹100",
+    "₹330",
+    "₹20"
+   ],
+   "explanation": "दुर्घटना से मृत्यु या पूर्ण विकलांगता पर ₹2 लाख मिलते हैं। बैंक या डाकघर खाते वाले 18 से 70 वर्ष के लोग इसमें जुड़ सकते हैं।"
+  },
+  "pa": {
+   "stem": "ਪੀ.ਐਮ. ਸੁਰੱਖਿਆ ਬੀਮਾ ਯੋਜਨਾ (PMSBY) ਵਿੱਚ ਹਾਦਸਾ ਬੀਮੇ ਦਾ ਸਾਲਾਨਾ ਪ੍ਰੀਮੀਅਮ ਕਿੰਨਾ ਹੈ?",
+   "options": [
+    "₹436",
+    "₹100",
+    "₹330",
+    "₹20"
+   ],
+   "explanation": "ਹਾਦਸੇ ਨਾਲ ਮੌਤ ਜਾਂ ਪੂਰੀ ਅਪੰਗਤਾ ਹੋਣ ਤੇ ₹2 ਲੱਖ ਮਿਲਦੇ ਹਨ। ਬੈਂਕ ਜਾਂ ਡਾਕਘਰ ਖਾਤੇ ਵਾਲੇ 18 ਤੋਂ 70 ਸਾਲ ਦੇ ਲੋਕ ਇਸ ਵਿੱਚ ਜੁੜ ਸਕਦੇ ਹਨ।"
+  }
+ },
+ "ECO-CP-024-Q04": {
+  "en": {
+   "stem": "Up to what share of an Indian insurance company can foreign investors own under the 2025 insurance law?",
+   "options": [
+    "100%",
+    "74%",
+    "49%",
+    "26%"
+   ],
+   "explanation": "The Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025 raised the limit from 74% to 100%."
+  },
+  "hi": {
+   "stem": "2025 के बीमा कानून के अनुसार विदेशी निवेशक भारतीय बीमा कंपनी में अधिकतम कितना हिस्सा रख सकते हैं?",
+   "options": [
+    "100%",
+    "74%",
+    "49%",
+    "26%"
+   ],
+   "explanation": "सबका बीमा सबकी रक्षा (बीमा कानून संशोधन) अधिनियम, 2025 ने सीमा 74% से बढ़ाकर 100% की।"
+  },
+  "pa": {
+   "stem": "2025 ਦੇ ਬੀਮਾ ਕਾਨੂੰਨ ਅਨੁਸਾਰ ਵਿਦੇਸ਼ੀ ਨਿਵੇਸ਼ਕ ਭਾਰਤੀ ਬੀਮਾ ਕੰਪਨੀ ਵਿੱਚ ਵੱਧ ਤੋਂ ਵੱਧ ਕਿੰਨਾ ਹਿੱਸਾ ਰੱਖ ਸਕਦੇ ਹਨ?",
+   "options": [
+    "100%",
+    "74%",
+    "49%",
+    "26%"
+   ],
+   "explanation": "ਸਬਕਾ ਬੀਮਾ ਸਬਕੀ ਰਕਸ਼ਾ (ਬੀਮਾ ਕਾਨੂੰਨ ਸੋਧ) ਐਕਟ, 2025 ਨੇ ਹੱਦ 74% ਤੋਂ ਵਧਾ ਕੇ 100% ਕੀਤੀ।"
+  }
+ },
+ "ECO-CP-024-Q08": {
+  "en": {
+   "stem": "How much life cover does PM Jeevan Jyoti Bima Yojana (PMJJBY) give?",
+   "options": [
+    "₹50,000",
+    "₹2 lakh",
+    "₹1 lakh",
+    "₹5 lakh"
+   ],
+   "explanation": "The cover is for death from any cause, for a yearly premium of ₹436. People aged 18 to 50 with a bank or post office account can join."
+  },
+  "hi": {
+   "stem": "पीएम जीवन ज्योति बीमा योजना (PMJJBY) कितना जीवन बीमा देती है?",
+   "options": [
+    "₹50,000",
+    "₹2 लाख",
+    "₹1 लाख",
+    "₹5 लाख"
+   ],
+   "explanation": "किसी भी कारण से मृत्यु पर यह बीमा मिलता है और वार्षिक प्रीमियम ₹436 है। बैंक या डाकघर खाते वाले 18 से 50 वर्ष के लोग जुड़ सकते हैं।"
+  },
+  "pa": {
+   "stem": "ਪੀ.ਐਮ. ਜੀਵਨ ਜੋਤੀ ਬੀਮਾ ਯੋਜਨਾ (PMJJBY) ਕਿੰਨਾ ਜੀਵਨ ਬੀਮਾ ਦਿੰਦੀ ਹੈ?",
+   "options": [
+    "₹50,000",
+    "₹2 ਲੱਖ",
+    "₹1 ਲੱਖ",
+    "₹5 ਲੱਖ"
+   ],
+   "explanation": "ਕਿਸੇ ਵੀ ਕਾਰਨ ਮੌਤ ਹੋਣ ਤੇ ਇਹ ਬੀਮਾ ਮਿਲਦਾ ਹੈ ਅਤੇ ਸਾਲਾਨਾ ਪ੍ਰੀਮੀਅਮ ₹436 ਹੈ। ਬੈਂਕ ਜਾਂ ਡਾਕਘਰ ਖਾਤੇ ਵਾਲੇ 18 ਤੋਂ 50 ਸਾਲ ਦੇ ਲੋਕ ਜੁੜ ਸਕਦੇ ਹਨ।"
+  }
+ },
+ "ECO-CP-024-Q16": {
+  "en": {
+   "stem": "At what age does the pension under Atal Pension Yojana begin?",
+   "options": [
+    "50 years",
+    "55 years",
+    "65 years",
+    "60 years"
+   ],
+   "explanation": "The assured pension is ₹1,000 to ₹5,000 a month. People aged 18 to 40 can join, and PFRDA runs the scheme."
+  },
+  "hi": {
+   "stem": "अटल पेंशन योजना में पेंशन किस आयु से शुरू होती है?",
+   "options": [
+    "50 वर्ष",
+    "55 वर्ष",
+    "65 वर्ष",
+    "60 वर्ष"
+   ],
+   "explanation": "गारंटीशुदा पेंशन ₹1,000 से ₹5,000 प्रति माह है। 18 से 40 वर्ष के लोग जुड़ सकते हैं और योजना PFRDA चलाता है।"
+  },
+  "pa": {
+   "stem": "ਅਟਲ ਪੈਨਸ਼ਨ ਯੋਜਨਾ ਵਿੱਚ ਪੈਨਸ਼ਨ ਕਿਹੜੀ ਉਮਰ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "50 ਸਾਲ",
+    "55 ਸਾਲ",
+    "65 ਸਾਲ",
+    "60 ਸਾਲ"
+   ],
+   "explanation": "ਗਾਰੰਟੀਸ਼ੁਦਾ ਪੈਨਸ਼ਨ ₹1,000 ਤੋਂ ₹5,000 ਮਹੀਨਾ ਹੈ। 18 ਤੋਂ 40 ਸਾਲ ਦੇ ਲੋਕ ਜੁੜ ਸਕਦੇ ਹਨ ਅਤੇ ਯੋਜਨਾ PFRDA ਚਲਾਉਂਦਾ ਹੈ।"
+  }
+ },
  "ECO-CP-024-Q17": {
   "en": {
    "options": [
@@ -6343,6 +8126,38 @@
     "ਹੈਦਰਾਬਾਦ"
    ],
    "explanation": "IRDAI 2001 ਵਿੱਚ ਦਿੱਲੀ ਤੋਂ ਹੈਦਰਾਬਾਦ ਆਇਆ। SEBI ਅਤੇ RBI ਦੇ ਮੁੱਖ ਦਫ਼ਤਰ ਮੁੰਬਈ ਵਿੱਚ ਹਨ।"
+  }
+ },
+ "ECO-CP-024-Q20": {
+  "en": {
+   "stem": "Which was the first life insurance company on Indian soil, set up in Calcutta in 1818?",
+   "options": [
+    "Oriental Life Insurance Company",
+    "Bombay Mutual Life Assurance",
+    "Bharat Insurance Company",
+    "New India Assurance"
+   ],
+   "explanation": "It mainly insured Europeans living in India. Bombay Mutual (1870) was the first Indian life insurer."
+  },
+  "hi": {
+   "stem": "1818 में कलकत्ता में स्थापित भारत की पहली जीवन बीमा कंपनी कौन-सी थी?",
+   "options": [
+    "ओरिएंटल लाइफ इंश्योरेंस",
+    "बॉम्बे म्यूचुअल लाइफ",
+    "भारत इंश्योरेंस",
+    "न्यू इंडिया एश्योरेंस"
+   ],
+   "explanation": "यह मुख्यतः भारत में रहने वाले यूरोपीय लोगों का बीमा करती थी। बॉम्बे म्यूचुअल (1870) पहली भारतीय जीवन बीमा कंपनी थी।"
+  },
+  "pa": {
+   "stem": "1818 ਵਿੱਚ ਕਲਕੱਤਾ ਵਿੱਚ ਬਣੀ ਭਾਰਤ ਦੀ ਪਹਿਲੀ ਜੀਵਨ ਬੀਮਾ ਕੰਪਨੀ ਕਿਹੜੀ ਸੀ?",
+   "options": [
+    "ਓਰੀਐਂਟਲ ਲਾਈਫ਼ ਇੰਸ਼ੋਰੈਂਸ",
+    "ਬੰਬੇ ਮਿਊਚੁਅਲ ਲਾਈਫ਼",
+    "ਭਾਰਤ ਇੰਸ਼ੋਰੈਂਸ",
+    "ਨਿਊ ਇੰਡੀਆ ਐਸ਼ੋਰੈਂਸ"
+   ],
+   "explanation": "ਇਹ ਮੁੱਖ ਤੌਰ ਤੇ ਭਾਰਤ ਵਿੱਚ ਰਹਿੰਦੇ ਯੂਰਪੀ ਲੋਕਾਂ ਦਾ ਬੀਮਾ ਕਰਦੀ ਸੀ। ਬੰਬੇ ਮਿਊਚੁਅਲ (1870) ਪਹਿਲੀ ਭਾਰਤੀ ਜੀਵਨ ਬੀਮਾ ਕੰਪਨੀ ਸੀ।"
   }
  },
  "ECO-CP-024-Q26": {
@@ -6572,28 +8387,66 @@
  },
  "ECO-CP-025-Q15": {
   "en": {
+   "stem": "Which system lets a person withdraw cash from a bank account using an Aadhaar number and fingerprint?",
    "options": [
-    "Linking self-help groups with stock markets",
-    "Replacing rural banks with self-help groups",
-    "Linking self-help groups with banks",
-    "Turning self-help groups into companies"
-   ]
+    "NEFT",
+    "RTGS",
+    "AePS",
+    "SWIFT"
+   ],
+   "explanation": "Aadhaar Enabled Payment System (AePS) is run by NPCI. It works through a bank agent's small machine even where there is no ATM."
   },
   "hi": {
+   "stem": "किस प्रणाली से व्यक्ति आधार संख्या और अंगुली के निशान से बैंक खाते से नकद निकाल सकता है?",
    "options": [
-    "स्वयं सहायता समूहों को शेयर बाजार से जोड़ना",
-    "ग्रामीण बैंकों की जगह स्वयं सहायता समूह लाना",
-    "स्वयं सहायता समूहों को बैंकों से जोड़ना",
-    "स्वयं सहायता समूहों को कंपनी में बदलना"
-   ]
+    "NEFT",
+    "RTGS",
+    "AePS",
+    "SWIFT"
+   ],
+   "explanation": "आधार सक्षम भुगतान प्रणाली (AePS) को NPCI चलाता है। जहाँ ATM नहीं है, वहाँ बैंक एजेंट की छोटी मशीन से काम हो जाता है।"
   },
   "pa": {
+   "stem": "ਕਿਹੜੀ ਪ੍ਰਣਾਲੀ ਨਾਲ ਵਿਅਕਤੀ ਆਧਾਰ ਨੰਬਰ ਅਤੇ ਉਂਗਲ ਦੇ ਨਿਸ਼ਾਨ ਨਾਲ ਬੈਂਕ ਖਾਤੇ ਵਿੱਚੋਂ ਨਕਦੀ ਕੱਢ ਸਕਦਾ ਹੈ?",
    "options": [
-    "ਸਵੈ-ਸਹਾਇਤਾ ਸਮੂਹਾਂ ਨੂੰ ਸ਼ੇਅਰ ਬਾਜ਼ਾਰ ਨਾਲ ਜੋੜਨਾ",
-    "ਪੇਂਡੂ ਬੈਂਕਾਂ ਦੀ ਥਾਂ ਸਵੈ-ਸਹਾਇਤਾ ਸਮੂਹ ਲਿਆਉਣਾ",
-    "ਸਵੈ-ਸਹਾਇਤਾ ਸਮੂਹਾਂ ਨੂੰ ਬੈਂਕਾਂ ਨਾਲ ਜੋੜਨਾ",
-    "ਸਵੈ-ਸਹਾਇਤਾ ਸਮੂਹਾਂ ਨੂੰ ਕੰਪਨੀ ਵਿੱਚ ਬਦਲਣਾ"
-   ]
+    "NEFT",
+    "RTGS",
+    "AePS",
+    "SWIFT"
+   ],
+   "explanation": "ਆਧਾਰ ਨਾਲ ਜੁੜੀ ਭੁਗਤਾਨ ਪ੍ਰਣਾਲੀ (AePS) ਨੂੰ NPCI ਚਲਾਉਂਦਾ ਹੈ। ਜਿੱਥੇ ATM ਨਹੀਂ ਹੈ, ਉੱਥੇ ਬੈਂਕ ਏਜੰਟ ਦੀ ਛੋਟੀ ਮਸ਼ੀਨ ਨਾਲ ਕੰਮ ਹੋ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "ECO-CP-025-Q16": {
+  "en": {
+   "stem": "Who founded the Grameen Bank of Bangladesh and won the 2006 Nobel Peace Prize for micro-credit?",
+   "options": [
+    "Amartya Sen",
+    "Mahbub ul Haq",
+    "Abhijit Banerjee",
+    "Muhammad Yunus"
+   ],
+   "explanation": "The Grameen Bank, which shared the prize, gives small loans without security, mostly to poor women."
+  },
+  "hi": {
+   "stem": "बांग्लादेश के ग्रामीण बैंक की स्थापना किसने की और सूक्ष्म ऋण के लिए 2006 का नोबेल शांति पुरस्कार पाया?",
+   "options": [
+    "अमर्त्य सेन",
+    "महबूब उल हक",
+    "अभिजीत बनर्जी",
+    "मुहम्मद यूनुस"
+   ],
+   "explanation": "यह पुरस्कार ग्रामीण बैंक को भी साथ मिला। बैंक बिना जमानत छोटे ऋण देता है, मुख्यतः गरीब महिलाओं को।"
+  },
+  "pa": {
+   "stem": "ਬੰਗਲਾਦੇਸ਼ ਦੇ ਗ੍ਰਾਮੀਣ ਬੈਂਕ ਦੀ ਸਥਾਪਨਾ ਕਿਸਨੇ ਕੀਤੀ ਅਤੇ ਸੂਖਮ ਕਰਜ਼ੇ ਲਈ 2006 ਦਾ ਨੋਬਲ ਸ਼ਾਂਤੀ ਪੁਰਸਕਾਰ ਜਿੱਤਿਆ?",
+   "options": [
+    "ਅਮਰਤਿਆ ਸੇਨ",
+    "ਮਹਬੂਬ ਉਲ ਹੱਕ",
+    "ਅਭਿਜੀਤ ਬੈਨਰਜੀ",
+    "ਮੁਹੰਮਦ ਯੂਨਸ"
+   ],
+   "explanation": "ਇਹ ਪੁਰਸਕਾਰ ਗ੍ਰਾਮੀਣ ਬੈਂਕ ਨੂੰ ਵੀ ਨਾਲ ਮਿਲਿਆ। ਬੈਂਕ ਬਿਨਾਂ ਜ਼ਮਾਨਤ ਛੋਟੇ ਕਰਜ਼ੇ ਦਿੰਦਾ ਹੈ, ਮੁੱਖ ਤੌਰ ਤੇ ਗਰੀਬ ਔਰਤਾਂ ਨੂੰ।"
   }
  },
  "ECO-CP-025-Q19": {
@@ -6654,6 +8507,38 @@
    ]
   }
  },
+ "ECO-CP-025-Q24": {
+  "en": {
+   "stem": "Which UPI payment app was launched by the Prime Minister on 30 December 2016?",
+   "options": [
+    "PhonePe",
+    "BHIM",
+    "Paytm",
+    "DigiLocker"
+   ],
+   "explanation": "BHIM stands for Bharat Interface for Money. It was developed by NPCI."
+  },
+  "hi": {
+   "stem": "30 दिसंबर 2016 को प्रधानमंत्री ने कौन-सा UPI भुगतान ऐप शुरू किया?",
+   "options": [
+    "फोनपे",
+    "भीम",
+    "पेटीएम",
+    "डिजीलॉकर"
+   ],
+   "explanation": "भीम ऐप NPCI ने बनाया। इससे एक बैंक खाते से दूसरे में तुरंत पैसा भेजा जा सकता है।"
+  },
+  "pa": {
+   "stem": "30 ਦਸੰਬਰ 2016 ਨੂੰ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਨੇ ਕਿਹੜੀ UPI ਭੁਗਤਾਨ ਐਪ ਸ਼ੁਰੂ ਕੀਤੀ?",
+   "options": [
+    "ਫ਼ੋਨਪੇ",
+    "ਭੀਮ",
+    "ਪੇਟੀਐਮ",
+    "ਡਿਜੀਲਾਕਰ"
+   ],
+   "explanation": "ਭੀਮ ਐਪ NPCI ਨੇ ਬਣਾਈ। ਇਸ ਨਾਲ ਇੱਕ ਬੈਂਕ ਖਾਤੇ ਤੋਂ ਦੂਜੇ ਵਿੱਚ ਤੁਰੰਤ ਪੈਸਾ ਭੇਜਿਆ ਜਾ ਸਕਦਾ ਹੈ।"
+  }
+ },
  "ECO-CP-025-Q26": {
   "en": {
    "stem": "Which MUDRA loan category covers loans up to ₹50,000?",
@@ -6710,6 +8595,38 @@
     "RBI ਭੁਗਤਾਨ ਪ੍ਰਣਾਲੀਆਂ ਨੂੰ ਰੈਗੂਲੇਟ ਕਰਦਾ ਹੈ; NPCI UPI ਅਤੇ RuPay ਚਲਾਉਂਦਾ ਹੈ",
     "RBI ਔਨਲਾਈਨ ਭੁਗਤਾਨ ਦਾ ਬੀਮਾ ਕਰਦਾ ਹੈ; NPCI ਬੈਂਕ ਜਮ੍ਹਾਂ ਦਾ"
    ]
+  }
+ },
+ "ECO-CP-025-Q29": {
+  "en": {
+   "stem": "For whom can a Sukanya Samriddhi account be opened?",
+   "options": [
+    "A girl child below 10 years",
+    "Any person above 60 years",
+    "A boy of any age",
+    "A woman who owns a business"
+   ],
+   "explanation": "Parents or guardians open the account at a post office or bank. The scheme was launched on 22 January 2015 at Panipat."
+  },
+  "hi": {
+   "stem": "सुकन्या समृद्धि खाता किसके लिए खोला जा सकता है?",
+   "options": [
+    "10 वर्ष से कम आयु की बालिका",
+    "60 वर्ष से अधिक का कोई व्यक्ति",
+    "किसी भी आयु का बालक",
+    "कारोबार चलाने वाली महिला"
+   ],
+   "explanation": "माता-पिता या अभिभावक डाकघर या बैंक में खाता खोलते हैं। योजना 22 जनवरी 2015 को पानीपत में शुरू हुई।"
+  },
+  "pa": {
+   "stem": "ਸੁਕੰਨਿਆ ਸਮ੍ਰਿਧੀ ਖਾਤਾ ਕਿਸ ਲਈ ਖੋਲ੍ਹਿਆ ਜਾ ਸਕਦਾ ਹੈ?",
+   "options": [
+    "10 ਸਾਲ ਤੋਂ ਘੱਟ ਉਮਰ ਦੀ ਬੱਚੀ",
+    "60 ਸਾਲ ਤੋਂ ਵੱਧ ਦਾ ਕੋਈ ਵਿਅਕਤੀ",
+    "ਕਿਸੇ ਵੀ ਉਮਰ ਦਾ ਮੁੰਡਾ",
+    "ਕਾਰੋਬਾਰ ਚਲਾਉਣ ਵਾਲੀ ਔਰਤ"
+   ],
+   "explanation": "ਮਾਪੇ ਜਾਂ ਸਰਪ੍ਰਸਤ ਡਾਕਘਰ ਜਾਂ ਬੈਂਕ ਵਿੱਚ ਖਾਤਾ ਖੋਲ੍ਹਦੇ ਹਨ। ਯੋਜਨਾ 22 ਜਨਵਰੀ 2015 ਨੂੰ ਪਾਣੀਪਤ ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਈ।"
   }
  },
  "ECO-CP-025-Q30": {
@@ -7001,6 +8918,38 @@
    ]
   }
  },
+ "ECO-CP-027-Q20": {
+  "en": {
+   "stem": "What is a contract called in which two parties exchange future cash flows, such as fixed and floating interest?",
+   "options": [
+    "Swap",
+    "Call option",
+    "Put option",
+    "Bond"
+   ],
+   "explanation": "In an interest-rate swap, one side pays a fixed rate and the other a floating rate. Swaps are usually made privately, not on an exchange."
+  },
+  "hi": {
+   "stem": "जिस अनुबंध में दो पक्ष भविष्य के नकदी प्रवाह, जैसे स्थिर और अस्थिर ब्याज, आपस में बदलते हैं, उसे क्या कहते हैं?",
+   "options": [
+    "स्वैप",
+    "कॉल ऑप्शन",
+    "पुट ऑप्शन",
+    "बॉन्ड"
+   ],
+   "explanation": "ब्याज दर स्वैप में एक पक्ष स्थिर दर और दूसरा अस्थिर दर देता है। स्वैप सामान्यतः एक्सचेंज के बाहर निजी तौर पर होते हैं।"
+  },
+  "pa": {
+   "stem": "ਜਿਸ ਇਕਰਾਰ ਵਿੱਚ ਦੋ ਧਿਰਾਂ ਭਵਿੱਖ ਦੀਆਂ ਨਕਦ ਅਦਾਇਗੀਆਂ, ਜਿਵੇਂ ਨਿਸ਼ਚਿਤ ਅਤੇ ਬਦਲਵਾਂ ਵਿਆਜ, ਆਪਸ ਵਿੱਚ ਵਟਾਉਂਦੀਆਂ ਹਨ, ਉਸਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਸਵੈਪ",
+    "ਕਾਲ ਓਪਸ਼ਨ",
+    "ਪੁੱਟ ਓਪਸ਼ਨ",
+    "ਬਾਂਡ"
+   ],
+   "explanation": "ਵਿਆਜ ਦਰ ਸਵੈਪ ਵਿੱਚ ਇੱਕ ਧਿਰ ਨਿਸ਼ਚਿਤ ਦਰ ਅਤੇ ਦੂਜੀ ਬਦਲਵੀਂ ਦਰ ਦਿੰਦੀ ਹੈ। ਸਵੈਪ ਆਮ ਤੌਰ ਤੇ ਐਕਸਚੇਂਜ ਤੋਂ ਬਾਹਰ ਨਿੱਜੀ ਤੌਰ ਤੇ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
  "ECO-CP-028-Q07": {
   "en": {
    "stem": "Who was the Chairman of the Sixteenth Finance Commission?",
@@ -7061,28 +9010,34 @@
  },
  "ECO-CP-028-Q12": {
   "en": {
+   "stem": "What is the sharing of taxes among the States, using factors such as population and area, called?",
    "options": [
-    "Setting of the policy repo rate",
-    "Setting of the cash reserve ratio",
-    "Sharing of taxes with the States",
-    "Control of liquidity in banks"
-   ]
+    "Vertical devolution",
+    "Deficit grant",
+    "Horizontal devolution",
+    "Direct transfer"
+   ],
+   "explanation": "Vertical devolution is the share of all States together in Union taxes. Horizontal devolution divides that share among individual States."
   },
   "hi": {
+   "stem": "जनसंख्या और क्षेत्रफल जैसे आधारों पर राज्यों के बीच करों का बँटवारा क्या कहलाता है?",
    "options": [
-    "नीतिगत रेपो दर तय करना",
-    "नकद आरक्षित अनुपात तय करना",
-    "राज्यों के साथ करों का बँटवारा",
-    "बैंकों की तरलता का नियंत्रण"
-   ]
+    "ऊर्ध्वाधर हस्तांतरण",
+    "घाटा अनुदान",
+    "क्षैतिज हस्तांतरण",
+    "प्रत्यक्ष अंतरण"
+   ],
+   "explanation": "ऊर्ध्वाधर हस्तांतरण केंद्रीय करों में सभी राज्यों का कुल हिस्सा है। क्षैतिज हस्तांतरण उस हिस्से को अलग-अलग राज्यों में बाँटता है।"
   },
   "pa": {
+   "stem": "ਆਬਾਦੀ ਅਤੇ ਖੇਤਰਫਲ ਵਰਗੇ ਅਧਾਰਾਂ ਉੱਤੇ ਰਾਜਾਂ ਵਿਚਕਾਰ ਕਰਾਂ ਦੀ ਵੰਡ ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
    "options": [
-    "ਨੀਤੀਗਤ ਰੈਪੋ ਦਰ ਤੈਅ ਕਰਨਾ",
-    "ਨਕਦ ਰਿਜ਼ਰਵ ਅਨੁਪਾਤ ਤੈਅ ਕਰਨਾ",
-    "ਰਾਜਾਂ ਨਾਲ ਕਰਾਂ ਦੀ ਵੰਡ",
-    "ਬੈਂਕਾਂ ਦੀ ਤਰਲਤਾ ਦਾ ਕੰਟਰੋਲ"
-   ]
+    "ਲੰਬਕਾਰੀ ਵੰਡ",
+    "ਘਾਟਾ ਗ੍ਰਾਂਟ",
+    "ਖਿਤਿਜੀ ਵੰਡ",
+    "ਸਿੱਧਾ ਤਬਾਦਲਾ"
+   ],
+   "explanation": "ਲੰਬਕਾਰੀ ਵੰਡ ਕੇਂਦਰੀ ਕਰਾਂ ਵਿੱਚ ਸਾਰੇ ਰਾਜਾਂ ਦਾ ਕੁੱਲ ਹਿੱਸਾ ਹੈ। ਖਿਤਿਜੀ ਵੰਡ ਉਸ ਹਿੱਸੇ ਨੂੰ ਵੱਖ-ਵੱਖ ਰਾਜਾਂ ਵਿੱਚ ਵੰਡਦੀ ਹੈ।"
   }
  },
  "ECO-CP-028-Q15": {
@@ -7706,13 +9661,34 @@
  },
  "ECO-CP001-V2-022": {
   "en": {
-   "explanation": "The evening can be used only once. Time given to economics is taken from history."
+   "stem": "Which market has many sellers of an identical product and no single seller can fix the price?",
+   "options": [
+    "Monopoly",
+    "Perfect competition",
+    "Oligopoly",
+    "Duopoly"
+   ],
+   "explanation": "In perfect competition each firm is a price taker. The price is set by total demand and supply."
   },
   "hi": {
-   "explanation": "शाम का समय एक ही बार काम आ सकता है। अर्थशास्त्र को दिया गया समय इतिहास से कट जाता है।"
+   "stem": "किस बाजार में एक जैसी वस्तु के बहुत से विक्रेता होते हैं और कोई एक विक्रेता कीमत तय नहीं कर सकता?",
+   "options": [
+    "एकाधिकार",
+    "पूर्ण प्रतियोगिता",
+    "अल्पाधिकार",
+    "द्वयाधिकार"
+   ],
+   "explanation": "पूर्ण प्रतियोगिता में हर फर्म बाजार की कीमत मानती है। कीमत कुल मांग और आपूर्ति से तय होती है।"
   },
   "pa": {
-   "explanation": "ਸ਼ਾਮ ਦਾ ਸਮਾਂ ਇੱਕੋ ਵਾਰ ਵਰਤਿਆ ਜਾ ਸਕਦਾ ਹੈ। ਅਰਥਸ਼ਾਸਤਰ ਨੂੰ ਦਿੱਤਾ ਸਮਾਂ ਇਤਿਹਾਸ ਤੋਂ ਕੱਟਿਆ ਜਾਂਦਾ ਹੈ।"
+   "stem": "ਕਿਹੜੇ ਬਾਜ਼ਾਰ ਵਿੱਚ ਇੱਕੋ ਜਿਹੀ ਵਸਤੂ ਦੇ ਬਹੁਤ ਸਾਰੇ ਵਿਕਰੇਤਾ ਹੁੰਦੇ ਹਨ ਅਤੇ ਕੋਈ ਇਕੱਲਾ ਵਿਕਰੇਤਾ ਕੀਮਤ ਤੈਅ ਨਹੀਂ ਕਰ ਸਕਦਾ?",
+   "options": [
+    "ਇਜਾਰੇਦਾਰੀ",
+    "ਪੂਰਨ ਮੁਕਾਬਲਾ",
+    "ਅਲਪ-ਇਜਾਰੇਦਾਰੀ",
+    "ਦੋਹਰੀ ਇਜਾਰੇਦਾਰੀ"
+   ],
+   "explanation": "ਪੂਰਨ ਮੁਕਾਬਲੇ ਵਿੱਚ ਹਰ ਫਰਮ ਬਾਜ਼ਾਰ ਦੀ ਕੀਮਤ ਮੰਨਦੀ ਹੈ। ਕੀਮਤ ਕੁੱਲ ਮੰਗ ਅਤੇ ਪੂਰਤੀ ਨਾਲ ਤੈਅ ਹੁੰਦੀ ਹੈ।"
   }
  },
  "ECO-CP001-V2-023": {
@@ -7728,13 +9704,34 @@
  },
  "ECO-CP001-V2-024": {
   "en": {
-   "explanation": "Governments face opportunity cost too. Money spent on water cannot be spent on the road."
+   "stem": "A buyer is ready to pay ₹100 for a good but gets it for ₹70. What is this gain of ₹30 called?",
+   "options": [
+    "Producer surplus",
+    "Marginal utility",
+    "Opportunity cost",
+    "Consumer surplus"
+   ],
+   "explanation": "Consumer surplus is the price a buyer is ready to pay minus the price actually paid. Alfred Marshall made the idea popular."
   },
   "hi": {
-   "explanation": "अवसर लागत सरकारों पर भी लागू होती है। जल परियोजना पर खर्च किया गया धन सड़क पर नहीं लग सकता।"
+   "stem": "एक खरीदार किसी वस्तु के लिए ₹100 देने को तैयार है, पर वह उसे ₹70 में मिल जाती है। ₹30 के इस लाभ को क्या कहते हैं?",
+   "options": [
+    "उत्पादक अधिशेष",
+    "सीमांत उपयोगिता",
+    "अवसर लागत",
+    "उपभोक्ता अधिशेष"
+   ],
+   "explanation": "खरीदार जो कीमत देने को तैयार है, उसमें से वास्तविक कीमत घटाने पर उपभोक्ता अधिशेष मिलता है। इस विचार को अल्फ्रेड मार्शल ने लोकप्रिय बनाया।"
   },
   "pa": {
-   "explanation": "ਅਵਸਰ ਲਾਗਤ ਸਰਕਾਰਾਂ ਉੱਤੇ ਵੀ ਲਾਗੂ ਹੁੰਦੀ ਹੈ। ਪਾਣੀ ਉੱਤੇ ਖਰਚਿਆ ਪੈਸਾ ਸੜਕ ਉੱਤੇ ਨਹੀਂ ਲੱਗ ਸਕਦਾ।"
+   "stem": "ਇੱਕ ਖਰੀਦਦਾਰ ਕਿਸੇ ਵਸਤੂ ਲਈ ₹100 ਦੇਣ ਨੂੰ ਤਿਆਰ ਹੈ, ਪਰ ਉਸਨੂੰ ਉਹ ₹70 ਵਿੱਚ ਮਿਲ ਜਾਂਦੀ ਹੈ। ₹30 ਦੇ ਇਸ ਲਾਭ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਉਤਪਾਦਕ ਦੀ ਬਚਤ",
+    "ਸੀਮਾਂਤ ਉਪਯੋਗਤਾ",
+    "ਅਵਸਰ ਲਾਗਤ",
+    "ਖਪਤਕਾਰ ਦੀ ਬਚਤ"
+   ],
+   "explanation": "ਖਰੀਦਦਾਰ ਜਿਹੜੀ ਕੀਮਤ ਦੇਣ ਨੂੰ ਤਿਆਰ ਹੈ, ਉਸ ਵਿੱਚੋਂ ਅਸਲ ਕੀਮਤ ਘਟਾਉਣ ਤੇ ਖਪਤਕਾਰ ਦੀ ਬਚਤ ਮਿਲਦੀ ਹੈ। ਇਹ ਵਿਚਾਰ ਅਲਫਰੈੱਡ ਮਾਰਸ਼ਲ ਨੇ ਪ੍ਰਸਿੱਧ ਕੀਤਾ।"
   }
  },
  "ECO-CP001-V2-026": {
@@ -7835,25 +9832,66 @@
  },
  "ECO-CP001-V2-029": {
   "en": {
-   "explanation": "The bakery turns an input, flour, into a new product with a higher value. That is production."
+   "stem": "According to the law of supply, what happens when the price of a good rises and other things stay the same?",
+   "options": [
+    "Its quantity supplied rises",
+    "Its quantity supplied falls",
+    "Its supply becomes zero",
+    "Its supply does not change"
+   ],
+   "explanation": "A higher price makes it more profitable to sell, so sellers offer more. Price and quantity supplied move in the same direction."
   },
   "hi": {
-   "explanation": "बेकरी आटे से अधिक मूल्य वाली नई वस्तु, ब्रेड, बनाती है। यही उत्पादन है।"
+   "stem": "आपूर्ति के नियम के अनुसार, अन्य बातें समान रहने पर वस्तु की कीमत बढ़ने से क्या होता है?",
+   "options": [
+    "आपूर्ति की मात्रा बढ़ती है",
+    "आपूर्ति की मात्रा घटती है",
+    "आपूर्ति शून्य हो जाती है",
+    "आपूर्ति नहीं बदलती"
+   ],
+   "explanation": "कीमत बढ़ने पर बेचना अधिक लाभदायक होता है, इसलिए विक्रेता अधिक माल लाते हैं। कीमत और आपूर्ति की मात्रा एक ही दिशा में चलती हैं।"
   },
   "pa": {
-   "stem": "ਇੱਕ ਬੇਕਰੀ ਆਟੇ ਤੋਂ ਵੇਚਣ ਲਈ ਬ੍ਰੈੱਡ ਬਣਾਉਂਦੀ ਹੈ। ਇਹ ਕਿਹੜੀ ਆਰਥਿਕ ਗਤੀਵਿਧੀ ਹੈ?",
-   "explanation": "ਬੇਕਰੀ ਆਟੇ ਤੋਂ ਵੱਧ ਮੁੱਲ ਵਾਲੀ ਨਵੀਂ ਵਸਤੂ, ਬ੍ਰੈੱਡ, ਬਣਾਉਂਦੀ ਹੈ। ਇਹੀ ਉਤਪਾਦਨ ਹੈ।"
+   "stem": "ਪੂਰਤੀ ਦੇ ਨਿਯਮ ਅਨੁਸਾਰ, ਬਾਕੀ ਗੱਲਾਂ ਇੱਕੋ ਰਹਿਣ ਤੇ ਵਸਤੂ ਦੀ ਕੀਮਤ ਵਧਣ ਨਾਲ ਕੀ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਪੂਰਤੀ ਦੀ ਮਾਤਰਾ ਵਧਦੀ ਹੈ",
+    "ਪੂਰਤੀ ਦੀ ਮਾਤਰਾ ਘਟਦੀ ਹੈ",
+    "ਪੂਰਤੀ ਸਿਫ਼ਰ ਹੋ ਜਾਂਦੀ ਹੈ",
+    "ਪੂਰਤੀ ਨਹੀਂ ਬਦਲਦੀ"
+   ],
+   "explanation": "ਕੀਮਤ ਵਧਣ ਤੇ ਵੇਚਣਾ ਵੱਧ ਲਾਭਕਾਰੀ ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ ਵਿਕਰੇਤਾ ਵੱਧ ਮਾਲ ਲਿਆਉਂਦੇ ਹਨ। ਕੀਮਤ ਅਤੇ ਪੂਰਤੀ ਦੀ ਮਾਤਰਾ ਇੱਕੋ ਦਿਸ਼ਾ ਵਿੱਚ ਚੱਲਦੀਆਂ ਹਨ।"
   }
  },
  "ECO-CP001-V2-030": {
   "en": {
-   "explanation": "The passenger uses the service directly to meet a need. Using goods or services this way is consumption."
+   "stem": "Demand for which type of goods falls when people's income rises?",
+   "options": [
+    "Normal goods",
+    "Inferior goods",
+    "Luxury goods",
+    "Public goods"
+   ],
+   "explanation": "When income rises, people shift to better goods. Coarse cereals are a common example of inferior goods."
   },
   "hi": {
-   "explanation": "यात्री अपनी जरूरत के लिए सेवा का सीधा उपयोग करता है। वस्तु या सेवा का ऐसा उपयोग उपभोग है।"
+   "stem": "लोगों की आय बढ़ने पर किस प्रकार की वस्तुओं की मांग घटती है?",
+   "options": [
+    "सामान्य वस्तुएँ",
+    "निम्न वस्तुएँ",
+    "विलासिता वस्तुएँ",
+    "सार्वजनिक वस्तुएँ"
+   ],
+   "explanation": "आय बढ़ने पर लोग बेहतर वस्तुएँ खरीदने लगते हैं। मोटा अनाज निम्न वस्तुओं का प्रचलित उदाहरण है।"
   },
   "pa": {
-   "explanation": "ਯਾਤਰੀ ਆਪਣੀ ਲੋੜ ਲਈ ਸੇਵਾ ਸਿੱਧੀ ਵਰਤਦਾ ਹੈ। ਵਸਤੂ ਜਾਂ ਸੇਵਾ ਦੀ ਅਜਿਹੀ ਵਰਤੋਂ ਖਪਤ ਹੈ।"
+   "stem": "ਲੋਕਾਂ ਦੀ ਆਮਦਨ ਵਧਣ ਤੇ ਕਿਹੜੀ ਕਿਸਮ ਦੀਆਂ ਵਸਤੂਆਂ ਦੀ ਮੰਗ ਘਟਦੀ ਹੈ?",
+   "options": [
+    "ਸਧਾਰਨ ਵਸਤੂਆਂ",
+    "ਘਟੀਆ ਵਸਤੂਆਂ",
+    "ਮਹਿੰਗੀਆਂ ਸ਼ੌਕ ਵਾਲੀਆਂ ਵਸਤੂਆਂ",
+    "ਜਨਤਕ ਵਸਤੂਆਂ"
+   ],
+   "explanation": "ਆਮਦਨ ਵਧਣ ਤੇ ਲੋਕ ਚੰਗੀਆਂ ਵਸਤੂਆਂ ਖਰੀਦਣ ਲੱਗਦੇ ਹਨ। ਮੋਟਾ ਅਨਾਜ ਘਟੀਆ ਵਸਤੂਆਂ ਦੀ ਆਮ ਉਦਾਹਰਨ ਹੈ।"
   }
  },
  "ECO-CP001-V2-031": {
@@ -7865,6 +9903,38 @@
   },
   "pa": {
    "explanation": "ਆਮਦਨ ਉਤਪਾਦਨ ਦੇ ਸਾਧਨ ਦੇਣ ਵਾਲਿਆਂ ਵਿੱਚ ਲਗਾਨ, ਮਜ਼ਦੂਰੀ, ਵਿਆਜ ਅਤੇ ਲਾਭ ਵਜੋਂ ਵੰਡੀ ਜਾਂਦੀ ਹੈ। ਇਹੀ ਵੰਡ ਹੈ।"
+  }
+ },
+ "ECO-CP001-V2-033": {
+  "en": {
+   "stem": "What is the lowest price fixed by the government, below which a good should not be sold, called?",
+   "options": [
+    "Price floor",
+    "Price ceiling",
+    "Market price",
+    "Cost price"
+   ],
+   "explanation": "A price floor protects sellers and is set above the market price. A price ceiling is a maximum price that protects buyers."
+  },
+  "hi": {
+   "stem": "सरकार द्वारा तय वह न्यूनतम कीमत क्या कहलाती है, जिससे कम पर वस्तु नहीं बिकनी चाहिए?",
+   "options": [
+    "न्यूनतम कीमत सीमा",
+    "अधिकतम कीमत सीमा",
+    "बाजार कीमत",
+    "लागत कीमत"
+   ],
+   "explanation": "न्यूनतम कीमत सीमा विक्रेता की रक्षा करती है और बाजार कीमत से ऊपर रखी जाती है। अधिकतम कीमत सीमा खरीदार की रक्षा करती है।"
+  },
+  "pa": {
+   "stem": "ਸਰਕਾਰ ਵੱਲੋਂ ਤੈਅ ਉਹ ਘੱਟੋ-ਘੱਟ ਕੀਮਤ ਕੀ ਕਹਾਉਂਦੀ ਹੈ, ਜਿਸ ਤੋਂ ਘੱਟ ਉੱਤੇ ਵਸਤੂ ਨਹੀਂ ਵਿਕਣੀ ਚਾਹੀਦੀ?",
+   "options": [
+    "ਘੱਟੋ-ਘੱਟ ਕੀਮਤ ਹੱਦ",
+    "ਵੱਧ ਤੋਂ ਵੱਧ ਕੀਮਤ ਹੱਦ",
+    "ਬਾਜ਼ਾਰ ਕੀਮਤ",
+    "ਲਾਗਤ ਕੀਮਤ"
+   ],
+   "explanation": "ਘੱਟੋ-ਘੱਟ ਕੀਮਤ ਹੱਦ ਵਿਕਰੇਤਾ ਦੀ ਰੱਖਿਆ ਕਰਦੀ ਹੈ ਅਤੇ ਬਾਜ਼ਾਰ ਕੀਮਤ ਤੋਂ ਉੱਪਰ ਰੱਖੀ ਜਾਂਦੀ ਹੈ। ਵੱਧ ਤੋਂ ਵੱਧ ਕੀਮਤ ਹੱਦ ਖਰੀਦਦਾਰ ਦੀ ਰੱਖਿਆ ਕਰਦੀ ਹੈ।"
   }
  },
  "ECO-CP001-V2-035": {
@@ -8416,16 +10486,34 @@
  },
  "ECO-CP002-V2-024": {
   "en": {
-   "stem": "A government-owned company mines coal. Which classification is correct?",
-   "explanation": "Mining takes coal directly from nature, so the activity is primary. The company is public sector because the government owns it."
+   "stem": "Street lights and national defence are examples of which type of goods?",
+   "options": [
+    "Private goods",
+    "Inferior goods",
+    "Capital goods",
+    "Public goods"
+   ],
+   "explanation": "No one can be kept out of using a public good, and one person's use does not reduce another's. So the government usually provides it."
   },
   "hi": {
-   "stem": "एक सरकारी कंपनी खदान से कोयला निकालती है। सही वर्गीकरण कौन-सा है?",
-   "explanation": "खनन में कोयला सीधे प्रकृति से लिया जाता है, इसलिए गतिविधि प्राथमिक है। सरकार की मालिक होने से कंपनी सार्वजनिक क्षेत्र की है।"
+   "stem": "सड़क की बत्तियाँ और राष्ट्रीय रक्षा किस प्रकार की वस्तुओं के उदाहरण हैं?",
+   "options": [
+    "निजी वस्तुएँ",
+    "निम्न वस्तुएँ",
+    "पूंजीगत वस्तुएँ",
+    "सार्वजनिक वस्तुएँ"
+   ],
+   "explanation": "सार्वजनिक वस्तु के उपयोग से किसी को रोका नहीं जा सकता और एक के उपयोग से दूसरे का हिस्सा कम नहीं होता। इसलिए इसे प्रायः सरकार देती है।"
   },
   "pa": {
-   "stem": "ਇੱਕ ਸਰਕਾਰੀ ਕੰਪਨੀ ਖਾਣ ਤੋਂ ਕੋਇਲਾ ਕੱਢਦੀ ਹੈ। ਸਹੀ ਵਰਗੀਕਰਨ ਕਿਹੜਾ ਹੈ?",
-   "explanation": "ਖਣਨ ਵਿੱਚ ਕੋਇਲਾ ਸਿੱਧਾ ਕੁਦਰਤ ਤੋਂ ਲਿਆ ਜਾਂਦਾ ਹੈ, ਇਸ ਲਈ ਗਤੀਵਿਧੀ ਪ੍ਰਾਇਮਰੀ ਹੈ। ਮਾਲਕ ਸਰਕਾਰ ਹੋਣ ਕਰਕੇ ਕੰਪਨੀ ਸਰਕਾਰੀ ਖੇਤਰ ਦੀ ਹੈ।"
+   "stem": "ਗਲੀਆਂ ਦੀਆਂ ਬੱਤੀਆਂ ਅਤੇ ਦੇਸ਼ ਦੀ ਰੱਖਿਆ ਕਿਹੜੀ ਕਿਸਮ ਦੀਆਂ ਵਸਤੂਆਂ ਦੀ ਉਦਾਹਰਨ ਹਨ?",
+   "options": [
+    "ਨਿੱਜੀ ਵਸਤੂਆਂ",
+    "ਘਟੀਆ ਵਸਤੂਆਂ",
+    "ਪੂੰਜੀਗਤ ਵਸਤੂਆਂ",
+    "ਜਨਤਕ ਵਸਤੂਆਂ"
+   ],
+   "explanation": "ਜਨਤਕ ਵਸਤੂ ਦੀ ਵਰਤੋਂ ਤੋਂ ਕਿਸੇ ਨੂੰ ਰੋਕਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ ਅਤੇ ਇੱਕ ਦੀ ਵਰਤੋਂ ਨਾਲ ਦੂਜੇ ਦਾ ਹਿੱਸਾ ਨਹੀਂ ਘਟਦਾ। ਇਸ ਲਈ ਇਹ ਆਮ ਤੌਰ ਤੇ ਸਰਕਾਰ ਦਿੰਦੀ ਹੈ।"
   }
  },
  "ECO-CP002-V2-025": {
@@ -8684,14 +10772,34 @@
  },
  "ECO-CP002-V2-036": {
   "en": {
-   "stem": "Consider the statements. I. Catching fish belongs to the primary sector. II. Making sugar from sugarcane belongs to the primary sector. Which option is correct?",
-   "explanation": "Growing sugarcane is primary, but making sugar from it in a mill is manufacturing. So statement II is false."
+   "stem": "Which economist coined the term 'Hindu rate of growth' for India's slow growth of about 3.5% a year?",
+   "options": [
+    "Amartya Sen",
+    "P. C. Mahalanobis",
+    "Jagdish Bhagwati",
+    "Raj Krishna"
+   ],
+   "explanation": "The term describes India's growth from the 1950s to the 1970s. Growth clearly rose only from the 1980s."
   },
   "hi": {
-   "explanation": "गन्ना उगाना प्राथमिक है, पर मिल में उससे चीनी बनाना विनिर्माण है। इसलिए कथन II गलत है।"
+   "stem": "भारत की लगभग 3.5% वार्षिक धीमी वृद्धि के लिए 'हिंदू वृद्धि दर' शब्द किस अर्थशास्त्री ने दिया?",
+   "options": [
+    "अमर्त्य सेन",
+    "पी. सी. महालनोबिस",
+    "जगदीश भगवती",
+    "राज कृष्ण"
+   ],
+   "explanation": "यह शब्द 1950 से 1970 के दशक तक की वृद्धि के लिए है। वृद्धि 1980 के दशक से ही स्पष्ट रूप से बढ़ी।"
   },
   "pa": {
-   "explanation": "ਗੰਨਾ ਉਗਾਉਣਾ ਪ੍ਰਾਇਮਰੀ ਹੈ, ਪਰ ਮਿੱਲ ਵਿੱਚ ਉਸ ਤੋਂ ਖੰਡ ਬਣਾਉਣਾ ਨਿਰਮਾਣ ਹੈ। ਇਸ ਲਈ ਬਿਆਨ II ਗਲਤ ਹੈ।"
+   "stem": "ਭਾਰਤ ਦੀ ਲਗਭਗ 3.5% ਸਾਲਾਨਾ ਹੌਲੀ ਵਾਧਾ ਦਰ ਲਈ 'ਹਿੰਦੂ ਵਾਧਾ ਦਰ' ਸ਼ਬਦ ਕਿਹੜੇ ਅਰਥਸ਼ਾਸਤਰੀ ਨੇ ਦਿੱਤਾ?",
+   "options": [
+    "ਅਮਰਤਿਆ ਸੇਨ",
+    "ਪੀ. ਸੀ. ਮਹਾਲਨੋਬਿਸ",
+    "ਜਗਦੀਸ਼ ਭਗਵਤੀ",
+    "ਰਾਜ ਕ੍ਰਿਸ਼ਨ"
+   ],
+   "explanation": "ਇਹ ਸ਼ਬਦ 1950 ਤੋਂ 1970 ਦੇ ਦਹਾਕੇ ਤੱਕ ਦੇ ਵਾਧੇ ਲਈ ਹੈ। ਵਾਧਾ 1980 ਦੇ ਦਹਾਕੇ ਤੋਂ ਹੀ ਸਾਫ਼ ਤੇਜ਼ ਹੋਇਆ।"
   }
  },
  "ECO-CP002-V2-037": {
@@ -10294,6 +12402,38 @@
    "explanation": "ਪਿਛਲੇ ਸਾਲ ਕੀਮਤਾਂ ਬਹੁਤ ਘੱਟ ਸਨ ਤਾਂ ਇਸ ਸਾਲ ਦੀ ਦਰ ਵੱਧ ਦਿਸਦੀ ਹੈ। ਪਿਛਲੇ ਸਾਲ ਬਹੁਤ ਵੱਧ ਸਨ ਤਾਂ ਦਰ ਘੱਟ ਦਿਸਦੀ ਹੈ।"
   }
  },
+ "ECO-CP005-V1-010": {
+  "en": {
+   "stem": "What is it called when prices of a few goods, such as food, rise sharply while other prices stay steady?",
+   "options": [
+    "Hyperinflation",
+    "Skewflation",
+    "Deflation",
+    "Reflation"
+   ],
+   "explanation": "The rise is limited to a few goods. In ordinary inflation, prices rise across most goods."
+  },
+  "hi": {
+   "stem": "जब खाद्य जैसी कुछ वस्तुओं की कीमतें तेजी से बढ़ें और बाकी कीमतें लगभग स्थिर रहें, तो इसे क्या कहते हैं?",
+   "options": [
+    "अति मुद्रास्फीति",
+    "स्क्यूफ्लेशन",
+    "अपस्फीति",
+    "रिफ्लेशन"
+   ],
+   "explanation": "इसमें वृद्धि कुछ वस्तुओं तक सीमित रहती है। सामान्य मुद्रास्फीति में अधिकतर वस्तुओं की कीमतें बढ़ती हैं।"
+  },
+  "pa": {
+   "stem": "ਜਦੋਂ ਖੁਰਾਕ ਵਰਗੀਆਂ ਕੁਝ ਵਸਤੂਆਂ ਦੀਆਂ ਕੀਮਤਾਂ ਤੇਜ਼ੀ ਨਾਲ ਵਧਣ ਅਤੇ ਬਾਕੀ ਕੀਮਤਾਂ ਲਗਭਗ ਸਥਿਰ ਰਹਿਣ, ਤਾਂ ਇਸਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਬੇਕਾਬੂ ਮਹਿੰਗਾਈ",
+    "ਸਕਿਊਫਲੇਸ਼ਨ",
+    "ਡਿਫਲੇਸ਼ਨ",
+    "ਰੀਫਲੇਸ਼ਨ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਵਾਧਾ ਕੁਝ ਵਸਤੂਆਂ ਤੱਕ ਸੀਮਤ ਰਹਿੰਦਾ ਹੈ। ਆਮ ਮਹਿੰਗਾਈ ਵਿੱਚ ਬਹੁਤੀਆਂ ਵਸਤੂਆਂ ਦੀਆਂ ਕੀਮਤਾਂ ਵਧਦੀਆਂ ਹਨ।"
+  }
+ },
  "ECO-CP005-V1-011": {
   "en": {
    "stem": "What is extremely fast and uncontrolled inflation called?",
@@ -10324,6 +12464,38 @@
     "ਮੂਲ ਮਹਿੰਗਾਈ"
    ],
    "explanation": "ਇਸ ਵਿੱਚ ਪੈਸੇ ਦਾ ਮੁੱਲ ਬਹੁਤ ਤੇਜ਼ੀ ਨਾਲ ਡਿੱਗਦਾ ਹੈ। 1923 ਦਾ ਜਰਮਨੀ ਅਤੇ 2008 ਦਾ ਜ਼ਿੰਬਾਬਵੇ ਇਸਦੀਆਂ ਪ੍ਰਸਿੱਧ ਉਦਾਹਰਨਾਂ ਹਨ।"
+  }
+ },
+ "ECO-CP005-V1-013": {
+  "en": {
+   "stem": "Which body releases the Consumer Price Index for Industrial Workers (CPI-IW)?",
+   "options": [
+    "Labour Bureau",
+    "Reserve Bank of India",
+    "NITI Aayog",
+    "SEBI"
+   ],
+   "explanation": "The Labour Bureau works under the Ministry of Labour and Employment. CPI-IW is used to fix dearness allowance."
+  },
+  "hi": {
+   "stem": "औद्योगिक श्रमिकों का उपभोक्ता मूल्य सूचकांक (CPI-IW) कौन-सी संस्था जारी करती है?",
+   "options": [
+    "श्रम ब्यूरो",
+    "भारतीय रिजर्व बैंक",
+    "नीति आयोग",
+    "SEBI"
+   ],
+   "explanation": "श्रम ब्यूरो श्रम एवं रोजगार मंत्रालय के अधीन है। महंगाई भत्ता तय करने में CPI-IW का उपयोग होता है।"
+  },
+  "pa": {
+   "stem": "ਉਦਯੋਗਿਕ ਕਾਮਿਆਂ ਦਾ ਖਪਤਕਾਰ ਕੀਮਤ ਸੂਚਕਾਂਕ (CPI-IW) ਕਿਹੜੀ ਸੰਸਥਾ ਜਾਰੀ ਕਰਦੀ ਹੈ?",
+   "options": [
+    "ਕਿਰਤ ਬਿਊਰੋ",
+    "ਭਾਰਤੀ ਰਿਜ਼ਰਵ ਬੈਂਕ",
+    "ਨੀਤੀ ਆਯੋਗ",
+    "SEBI"
+   ],
+   "explanation": "ਕਿਰਤ ਬਿਊਰੋ ਕਿਰਤ ਅਤੇ ਰੁਜ਼ਗਾਰ ਮੰਤਰਾਲੇ ਅਧੀਨ ਹੈ। ਮਹਿੰਗਾਈ ਭੱਤਾ ਤੈਅ ਕਰਨ ਲਈ CPI-IW ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।"
   }
  },
  "ECO-CP005-V1-014": {
@@ -10816,13 +12988,34 @@
  },
  "ECO-CP006-V1-010": {
   "en": {
-   "explanation": "She owns and runs the shop, and her income is the shop's profit, not a salary."
+   "stem": "In which year was the Community Development Programme started in India?",
+   "options": [
+    "1947",
+    "1952",
+    "1961",
+    "1975"
+   ],
+   "explanation": "It began on 2 October 1952 for the overall development of villages. The National Extension Service followed in 1953."
   },
   "hi": {
-   "explanation": "दुकान उसकी अपनी है और उसकी आय दुकान का लाभ है, वेतन नहीं।"
+   "stem": "भारत में सामुदायिक विकास कार्यक्रम किस वर्ष शुरू हुआ?",
+   "options": [
+    "1947",
+    "1952",
+    "1961",
+    "1975"
+   ],
+   "explanation": "यह 2 अक्टूबर 1952 को गाँवों के समग्र विकास के लिए शुरू हुआ। 1953 में राष्ट्रीय विस्तार सेवा आई।"
   },
   "pa": {
-   "explanation": "ਦੁਕਾਨ ਉਸਦੀ ਆਪਣੀ ਹੈ ਅਤੇ ਉਸਦੀ ਆਮਦਨ ਦੁਕਾਨ ਦਾ ਲਾਭ ਹੈ, ਤਨਖਾਹ ਨਹੀਂ।"
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਭਾਈਚਾਰਕ ਵਿਕਾਸ ਪ੍ਰੋਗਰਾਮ ਕਿਹੜੇ ਸਾਲ ਸ਼ੁਰੂ ਹੋਇਆ?",
+   "options": [
+    "1947",
+    "1952",
+    "1961",
+    "1975"
+   ],
+   "explanation": "ਇਹ 2 ਅਕਤੂਬਰ 1952 ਨੂੰ ਪਿੰਡਾਂ ਦੇ ਸਮੁੱਚੇ ਵਿਕਾਸ ਲਈ ਸ਼ੁਰੂ ਹੋਇਆ। 1953 ਵਿੱਚ ਰਾਸ਼ਟਰੀ ਵਿਸਥਾਰ ਸੇਵਾ ਆਈ।"
   }
  },
  "ECO-CP006-V1-011": {
@@ -10866,6 +13059,38 @@
     "ਮਿਆਦੀ ਕਿਰਤ ਬਲ ਸਰਵੇਖਣ"
    ],
    "explanation": "ਰਾਸ਼ਟਰੀ ਅੰਕੜਾ ਦਫ਼ਤਰ 2017 ਤੋਂ ਮਿਆਦੀ ਕਿਰਤ ਬਲ ਸਰਵੇਖਣ (PLFS) ਕਰ ਰਿਹਾ ਹੈ। ਇਸ ਤੋਂ LFPR, WPR ਅਤੇ ਬੇਰੁਜ਼ਗਾਰੀ ਦਰ ਮਿਲਦੀ ਹੈ।"
+  }
+ },
+ "ECO-CP006-V1-014": {
+  "en": {
+   "stem": "The Antyodaya Anna Yojana, started in 2000, gives highly subsidised foodgrain to which group?",
+   "options": [
+    "All income-tax payers",
+    "The poorest families",
+    "Government employees",
+    "Exporters of grain"
+   ],
+   "explanation": "Each such family gets 35 kg of foodgrain a month. The scheme is now covered by the National Food Security Act, 2013."
+  },
+  "hi": {
+   "stem": "2000 में शुरू अंत्योदय अन्न योजना किस वर्ग को बहुत सस्ता अनाज देती है?",
+   "options": [
+    "सभी आयकर दाताओं को",
+    "सबसे गरीब परिवारों को",
+    "सरकारी कर्मचारियों को",
+    "अनाज निर्यातकों को"
+   ],
+   "explanation": "ऐसे हर परिवार को महीने में 35 किलो अनाज मिलता है। यह योजना अब राष्ट्रीय खाद्य सुरक्षा अधिनियम, 2013 के अंतर्गत है।"
+  },
+  "pa": {
+   "stem": "2000 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਈ ਅੰਤੋਦਿਆ ਅੰਨ ਯੋਜਨਾ ਕਿਹੜੇ ਵਰਗ ਨੂੰ ਬਹੁਤ ਸਸਤਾ ਅਨਾਜ ਦਿੰਦੀ ਹੈ?",
+   "options": [
+    "ਸਾਰੇ ਆਮਦਨ ਕਰ ਦਾਤਿਆਂ ਨੂੰ",
+    "ਸਭ ਤੋਂ ਗਰੀਬ ਪਰਿਵਾਰਾਂ ਨੂੰ",
+    "ਸਰਕਾਰੀ ਮੁਲਾਜ਼ਮਾਂ ਨੂੰ",
+    "ਅਨਾਜ ਬਰਾਮਦਕਾਰਾਂ ਨੂੰ"
+   ],
+   "explanation": "ਅਜਿਹੇ ਹਰ ਪਰਿਵਾਰ ਨੂੰ ਮਹੀਨੇ ਵਿੱਚ 35 ਕਿਲੋ ਅਨਾਜ ਮਿਲਦਾ ਹੈ। ਇਹ ਯੋਜਨਾ ਹੁਣ ਰਾਸ਼ਟਰੀ ਖੁਰਾਕ ਸੁਰੱਖਿਆ ਐਕਟ, 2013 ਅਧੀਨ ਹੈ।"
   }
  },
  "ECO-CP006-V1-015": {
@@ -10960,12 +13185,35 @@
   }
  },
  "ECO-CP006-V1-022": {
-  "en": {},
+  "en": {
+   "stem": "The National Food Security Act, 2013 covers up to what share of the rural population?",
+   "options": [
+    "50%",
+    "75%",
+    "25%",
+    "100%"
+   ],
+   "explanation": "The Act covers up to 75% of the rural and 50% of the urban population. Priority households get 5 kg of foodgrain per person a month."
+  },
   "hi": {
-   "explanation": "मजदूरों का कौशल पुराने काम का है और नियोक्ताओं को नया कौशल चाहिए। नया प्रशिक्षण मिलने पर ही यह समस्या घटती है।"
+   "stem": "राष्ट्रीय खाद्य सुरक्षा अधिनियम, 2013 ग्रामीण जनसंख्या के अधिकतम कितने हिस्से को शामिल करता है?",
+   "options": [
+    "50%",
+    "75%",
+    "25%",
+    "100%"
+   ],
+   "explanation": "यह अधिनियम 75% ग्रामीण और 50% शहरी जनसंख्या तक को शामिल करता है। प्राथमिकता वाले परिवारों को प्रति व्यक्ति महीने में 5 किलो अनाज मिलता है।"
   },
   "pa": {
-   "explanation": "ਕਾਮਿਆਂ ਦਾ ਹੁਨਰ ਪੁਰਾਣੇ ਕੰਮ ਦਾ ਹੈ ਅਤੇ ਮਾਲਕਾਂ ਨੂੰ ਨਵਾਂ ਹੁਨਰ ਚਾਹੀਦਾ ਹੈ। ਨਵੀਂ ਸਿਖਲਾਈ ਮਿਲਣ ਤੇ ਹੀ ਇਹ ਸਮੱਸਿਆ ਘਟਦੀ ਹੈ।"
+   "stem": "ਰਾਸ਼ਟਰੀ ਖੁਰਾਕ ਸੁਰੱਖਿਆ ਐਕਟ, 2013 ਵਿੱਚ ਪੇਂਡੂ ਆਬਾਦੀ ਦਾ ਵੱਧ ਤੋਂ ਵੱਧ ਕਿੰਨਾ ਹਿੱਸਾ ਆਉਂਦਾ ਹੈ?",
+   "options": [
+    "50%",
+    "75%",
+    "25%",
+    "100%"
+   ],
+   "explanation": "ਇਸ ਐਕਟ ਵਿੱਚ 75% ਪੇਂਡੂ ਅਤੇ 50% ਸ਼ਹਿਰੀ ਆਬਾਦੀ ਤੱਕ ਆਉਂਦੀ ਹੈ। ਤਰਜੀਹੀ ਪਰਿਵਾਰਾਂ ਨੂੰ ਪ੍ਰਤੀ ਵਿਅਕਤੀ ਮਹੀਨੇ ਵਿੱਚ 5 ਕਿਲੋ ਅਨਾਜ ਮਿਲਦਾ ਹੈ।"
   }
  },
  "ECO-CP006-V1-023": {
@@ -11014,33 +13262,34 @@
  },
  "ECO-CP006-V1-027": {
   "en": {
-   "stem": "What is a poverty line used for?",
+   "stem": "Which Prime Minister launched the Twenty-Point Programme in 1975?",
    "options": [
-    "To measure income inequality in society",
-    "To count the number of unemployed persons",
-    "To identify who is poor under a chosen method",
-    "To fix the minimum wage of workers"
-   ]
+    "Morarji Desai",
+    "Rajiv Gandhi",
+    "Indira Gandhi",
+    "Lal Bahadur Shastri"
+   ],
+   "explanation": "The programme aimed to reduce poverty and improve life for the poor. It was revised in 1982, 1986 and 2006."
   },
   "hi": {
-   "stem": "गरीबी रेखा किस काम आती है?",
-   "explanation": "रेखा से नीचे के लोग गरीब माने जाते हैं। इससे सरकार गरीबों की गिनती करती है और योजनाओं के लाभार्थी चुनती है।",
+   "stem": "1975 में बीस सूत्री कार्यक्रम किस प्रधानमंत्री ने शुरू किया?",
    "options": [
-    "समाज में आय की असमानता मापने के लिए",
-    "बेरोजगार व्यक्तियों की संख्या गिनने के लिए",
-    "चुनी हुई विधि से गरीबों की पहचान करने के लिए",
-    "मजदूरों की न्यूनतम मजदूरी तय करने के लिए"
-   ]
+    "मोरारजी देसाई",
+    "राजीव गांधी",
+    "इंदिरा गांधी",
+    "लाल बहादुर शास्त्री"
+   ],
+   "explanation": "इसका उद्देश्य गरीबी घटाना और गरीबों का जीवन सुधारना था। इसे 1982, 1986 और 2006 में संशोधित किया गया।"
   },
   "pa": {
-   "stem": "ਗਰੀਬੀ ਰੇਖਾ ਕਿਸ ਕੰਮ ਆਉਂਦੀ ਹੈ?",
-   "explanation": "ਰੇਖਾ ਤੋਂ ਹੇਠਾਂ ਦੇ ਲੋਕ ਗਰੀਬ ਮੰਨੇ ਜਾਂਦੇ ਹਨ। ਇਸ ਨਾਲ ਸਰਕਾਰ ਗਰੀਬਾਂ ਦੀ ਗਿਣਤੀ ਕਰਦੀ ਹੈ ਅਤੇ ਸਕੀਮਾਂ ਦੇ ਲਾਭਪਾਤਰੀ ਚੁਣਦੀ ਹੈ।",
+   "stem": "1975 ਵਿੱਚ ਵੀਹ-ਸੂਤਰੀ ਪ੍ਰੋਗਰਾਮ ਕਿਹੜੇ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਨੇ ਸ਼ੁਰੂ ਕੀਤਾ?",
    "options": [
-    "ਸਮਾਜ ਵਿੱਚ ਆਮਦਨ ਦੀ ਨਾਬਰਾਬਰੀ ਮਾਪਣ ਲਈ",
-    "ਬੇਰੁਜ਼ਗਾਰ ਵਿਅਕਤੀਆਂ ਦੀ ਗਿਣਤੀ ਕਰਨ ਲਈ",
-    "ਚੁਣੀ ਹੋਈ ਵਿਧੀ ਨਾਲ ਗਰੀਬਾਂ ਦੀ ਪਛਾਣ ਕਰਨ ਲਈ",
-    "ਮਜ਼ਦੂਰਾਂ ਦੀ ਘੱਟੋ-ਘੱਟ ਉਜਰਤ ਤੈਅ ਕਰਨ ਲਈ"
-   ]
+    "ਮੋਰਾਰਜੀ ਦੇਸਾਈ",
+    "ਰਾਜੀਵ ਗਾਂਧੀ",
+    "ਇੰਦਰਾ ਗਾਂਧੀ",
+    "ਲਾਲ ਬਹਾਦਰ ਸ਼ਾਸਤਰੀ"
+   ],
+   "explanation": "ਇਸਦਾ ਉਦੇਸ਼ ਗਰੀਬੀ ਘਟਾਉਣਾ ਅਤੇ ਗਰੀਬਾਂ ਦਾ ਜੀਵਨ ਸੁਧਾਰਨਾ ਸੀ। ਇਸਨੂੰ 1982, 1986 ਅਤੇ 2006 ਵਿੱਚ ਸੋਧਿਆ ਗਿਆ।"
   }
  },
  "ECO-CP006-V1-028": {
@@ -11349,6 +13598,38 @@
    ]
   }
  },
+ "ECO-CP007-V1-003": {
+  "en": {
+   "stem": "In how many languages is the value written in the language panel on the back of an Indian banknote?",
+   "options": [
+    "17",
+    "22",
+    "15",
+    "12"
+   ],
+   "explanation": "The panel has 15 languages. Hindi and English are printed separately, so the value appears in 17 languages in all."
+  },
+  "hi": {
+   "stem": "भारतीय नोट के पीछे बनी भाषा पट्टी में नोट का मूल्य कितनी भाषाओं में लिखा होता है?",
+   "options": [
+    "17",
+    "22",
+    "15",
+    "12"
+   ],
+   "explanation": "पट्टी में 15 भाषाएँ होती हैं। हिंदी और अंग्रेजी अलग छपती हैं, इसलिए कुल 17 भाषाओं में मूल्य लिखा होता है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤੀ ਨੋਟ ਦੇ ਪਿਛਲੇ ਪਾਸੇ ਬਣੀ ਭਾਸ਼ਾ ਪੱਟੀ ਵਿੱਚ ਨੋਟ ਦਾ ਮੁੱਲ ਕਿੰਨੀਆਂ ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ ਲਿਖਿਆ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "17",
+    "22",
+    "15",
+    "12"
+   ],
+   "explanation": "ਪੱਟੀ ਵਿੱਚ 15 ਭਾਸ਼ਾਵਾਂ ਹੁੰਦੀਆਂ ਹਨ। ਹਿੰਦੀ ਅਤੇ ਅੰਗਰੇਜ਼ੀ ਵੱਖਰੀਆਂ ਛਪਦੀਆਂ ਹਨ, ਇਸ ਲਈ ਕੁੱਲ 17 ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ ਮੁੱਲ ਲਿਖਿਆ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
  "ECO-CP007-V1-005": {
   "en": {
    "stem": "\"Bad money drives good money out of circulation.\" Which law says this?",
@@ -11540,6 +13821,102 @@
    "explanation": "ਚੈੱਕ ਨਾਲ ਭੁਗਤਾਨ ਹੋ ਸਕਦਾ ਹੈ, ਪਰ ਲੈਣ ਵਾਲਾ ਉਸ ਤੋਂ ਨਾਂਹ ਕਰ ਸਕਦਾ ਹੈ। ਇਸ ਲਈ ਉਹ Legal tender ਨਹੀਂ ਹੈ।"
   }
  },
+ "ECO-CP007-V1-018": {
+  "en": {
+   "stem": "Which monument is shown on the back of the present ₹500 note?",
+   "options": [
+    "Sanchi Stupa",
+    "Red Fort",
+    "Sun Temple, Konark",
+    "Rani ki Vav"
+   ],
+   "explanation": "The ₹500 note of the Mahatma Gandhi (New) Series shows the Red Fort. The ₹100 note shows Rani ki Vav and the ₹10 note shows the Konark temple."
+  },
+  "hi": {
+   "stem": "वर्तमान ₹500 के नोट के पीछे कौन-सा स्मारक बना है?",
+   "options": [
+    "साँची स्तूप",
+    "लाल किला",
+    "कोणार्क सूर्य मंदिर",
+    "रानी की वाव"
+   ],
+   "explanation": "महात्मा गांधी (नई) श्रृंखला के ₹500 के नोट पर लाल किला है। ₹100 के नोट पर रानी की वाव और ₹10 के नोट पर कोणार्क मंदिर है।"
+  },
+  "pa": {
+   "stem": "ਮੌਜੂਦਾ ₹500 ਦੇ ਨੋਟ ਦੇ ਪਿਛਲੇ ਪਾਸੇ ਕਿਹੜੀ ਇਤਿਹਾਸਕ ਇਮਾਰਤ ਬਣੀ ਹੈ?",
+   "options": [
+    "ਸਾਂਚੀ ਸਤੂਪ",
+    "ਲਾਲ ਕਿਲ੍ਹਾ",
+    "ਕੋਨਾਰਕ ਸੂਰਜ ਮੰਦਰ",
+    "ਰਾਣੀ ਕੀ ਵਾਵ"
+   ],
+   "explanation": "ਮਹਾਤਮਾ ਗਾਂਧੀ (ਨਵੀਂ) ਲੜੀ ਦੇ ₹500 ਦੇ ਨੋਟ ਉੱਤੇ ਲਾਲ ਕਿਲ੍ਹਾ ਹੈ। ₹100 ਦੇ ਨੋਟ ਉੱਤੇ ਰਾਣੀ ਕੀ ਵਾਵ ਅਤੇ ₹10 ਦੇ ਨੋਟ ਉੱਤੇ ਕੋਨਾਰਕ ਮੰਦਰ ਹੈ।"
+  }
+ },
+ "ECO-CP007-V1-019": {
+  "en": {
+   "stem": "Which monument is shown on the back of the ₹200 note?",
+   "options": [
+    "Red Fort",
+    "Ellora Caves",
+    "Sanchi Stupa",
+    "Hampi with Chariot"
+   ],
+   "explanation": "The ₹200 note, first issued in August 2017, shows the Sanchi Stupa. The ₹50 note shows Hampi and the ₹20 note shows the Ellora Caves."
+  },
+  "hi": {
+   "stem": "₹200 के नोट के पीछे कौन-सा स्मारक बना है?",
+   "options": [
+    "लाल किला",
+    "एलोरा की गुफाएँ",
+    "साँची स्तूप",
+    "हम्पी का रथ"
+   ],
+   "explanation": "अगस्त 2017 में पहली बार जारी ₹200 के नोट पर साँची स्तूप है। ₹50 के नोट पर हम्पी और ₹20 के नोट पर एलोरा की गुफाएँ हैं।"
+  },
+  "pa": {
+   "stem": "₹200 ਦੇ ਨੋਟ ਦੇ ਪਿਛਲੇ ਪਾਸੇ ਕਿਹੜੀ ਇਤਿਹਾਸਕ ਥਾਂ ਬਣੀ ਹੈ?",
+   "options": [
+    "ਲਾਲ ਕਿਲ੍ਹਾ",
+    "ਏਲੋਰਾ ਦੀਆਂ ਗੁਫਾਵਾਂ",
+    "ਸਾਂਚੀ ਸਤੂਪ",
+    "ਹੰਪੀ ਦਾ ਰੱਥ"
+   ],
+   "explanation": "ਅਗਸਤ 2017 ਵਿੱਚ ਪਹਿਲੀ ਵਾਰ ਜਾਰੀ ₹200 ਦੇ ਨੋਟ ਉੱਤੇ ਸਾਂਚੀ ਸਤੂਪ ਹੈ। ₹50 ਦੇ ਨੋਟ ਉੱਤੇ ਹੰਪੀ ਅਤੇ ₹20 ਦੇ ਨੋਟ ਉੱਤੇ ਏਲੋਰਾ ਦੀਆਂ ਗੁਫਾਵਾਂ ਹਨ।"
+  }
+ },
+ "ECO-CP007-V1-020": {
+  "en": {
+   "stem": "On which system is the issue of currency notes by the RBI based?",
+   "options": [
+    "Proportional Reserve System",
+    "Full Gold Standard",
+    "Fixed Fiduciary System",
+    "Minimum Reserve System"
+   ],
+   "explanation": "The RBI must hold at least ₹200 crore in gold and foreign assets, of which ₹115 crore must be gold. India moved to this system in 1956."
+  },
+  "hi": {
+   "stem": "RBI द्वारा करेंसी नोट जारी करना किस प्रणाली पर आधारित है?",
+   "options": [
+    "आनुपातिक आरक्षित प्रणाली",
+    "पूर्ण स्वर्ण मान",
+    "नियत विश्वासाश्रित प्रणाली",
+    "न्यूनतम आरक्षित प्रणाली"
+   ],
+   "explanation": "RBI को कम से कम ₹200 करोड़ का सोना और विदेशी संपत्ति रखनी होती है, जिसमें ₹115 करोड़ का सोना जरूरी है। भारत ने यह प्रणाली 1956 में अपनाई।"
+  },
+  "pa": {
+   "stem": "RBI ਵੱਲੋਂ ਕਰੰਸੀ ਨੋਟ ਜਾਰੀ ਕਰਨਾ ਕਿਹੜੀ ਪ੍ਰਣਾਲੀ ਉੱਤੇ ਅਧਾਰਿਤ ਹੈ?",
+   "options": [
+    "ਅਨੁਪਾਤਕ ਰਿਜ਼ਰਵ ਪ੍ਰਣਾਲੀ",
+    "ਪੂਰਨ ਸੋਨਾ ਮਿਆਰ",
+    "ਨਿਸ਼ਚਿਤ ਭਰੋਸਾ ਪ੍ਰਣਾਲੀ",
+    "ਘੱਟੋ-ਘੱਟ ਰਿਜ਼ਰਵ ਪ੍ਰਣਾਲੀ"
+   ],
+   "explanation": "RBI ਨੂੰ ਘੱਟੋ-ਘੱਟ ₹200 ਕਰੋੜ ਦਾ ਸੋਨਾ ਅਤੇ ਵਿਦੇਸ਼ੀ ਸੰਪਤੀ ਰੱਖਣੀ ਹੁੰਦੀ ਹੈ, ਜਿਸ ਵਿੱਚ ₹115 ਕਰੋੜ ਦਾ ਸੋਨਾ ਜ਼ਰੂਰੀ ਹੈ। ਭਾਰਤ ਨੇ ਇਹ ਪ੍ਰਣਾਲੀ 1956 ਵਿੱਚ ਅਪਣਾਈ।"
+  }
+ },
  "ECO-CP007-V1-023": {
   "en": {
    "options": [
@@ -11608,6 +13985,38 @@
   },
   "pa": {
    "explanation": "M4 = M3 + ਡਾਕਘਰ ਦੀ ਸਾਰੀ ਜਮ੍ਹਾਂ, ਪਰ ਰਾਸ਼ਟਰੀ ਬਚਤ ਪੱਤਰ (NSC) ਛੱਡ ਕੇ। ਚਾਰਾਂ ਵਿੱਚੋਂ ਇਹ ਸਭ ਤੋਂ ਵਿਆਪਕ ਹੈ।"
+  }
+ },
+ "ECO-CP007-V1-033": {
+  "en": {
+   "stem": "Before 2016, high-value notes were demonetised in India in 1946 and in which other year?",
+   "options": [
+    "1978",
+    "1966",
+    "1991",
+    "1969"
+   ],
+   "explanation": "In January 1978 the Janata government withdrew the ₹1,000, ₹5,000 and ₹10,000 notes. The 1946 step also covered high-value notes."
+  },
+  "hi": {
+   "stem": "2016 से पहले भारत में बड़े नोटों की नोटबंदी 1946 में और किस अन्य वर्ष में हुई थी?",
+   "options": [
+    "1978",
+    "1966",
+    "1991",
+    "1969"
+   ],
+   "explanation": "जनवरी 1978 में जनता सरकार ने ₹1,000, ₹5,000 और ₹10,000 के नोट वापस लिए। 1946 में भी बड़े नोट बंद किए गए थे।"
+  },
+  "pa": {
+   "stem": "2016 ਤੋਂ ਪਹਿਲਾਂ ਭਾਰਤ ਵਿੱਚ ਵੱਡੇ ਨੋਟਾਂ ਦੀ ਨੋਟਬੰਦੀ 1946 ਵਿੱਚ ਅਤੇ ਹੋਰ ਕਿਹੜੇ ਸਾਲ ਹੋਈ ਸੀ?",
+   "options": [
+    "1978",
+    "1966",
+    "1991",
+    "1969"
+   ],
+   "explanation": "ਜਨਵਰੀ 1978 ਵਿੱਚ ਜਨਤਾ ਸਰਕਾਰ ਨੇ ₹1,000, ₹5,000 ਅਤੇ ₹10,000 ਦੇ ਨੋਟ ਵਾਪਸ ਲਏ। 1946 ਵਿੱਚ ਵੀ ਵੱਡੇ ਨੋਟ ਬੰਦ ਕੀਤੇ ਗਏ ਸਨ।"
   }
  },
  "ECO-CP007-V1-035": {
@@ -11869,6 +14278,38 @@
    ]
   }
  },
+ "ECO-CP008-V1-018": {
+  "en": {
+   "stem": "A bank does not settle a customer's complaint within 30 days. To whom can the customer complain free of cost?",
+   "options": [
+    "SEBI",
+    "RBI Ombudsman",
+    "NITI Aayog",
+    "Finance Commission"
+   ],
+   "explanation": "The RBI Ombudsman hears complaints about poor service by banks, NBFCs and payment companies. No fee is charged."
+  },
+  "hi": {
+   "stem": "बैंक 30 दिन में ग्राहक की शिकायत नहीं सुलझाता। ग्राहक निःशुल्क शिकायत किससे कर सकता है?",
+   "options": [
+    "SEBI",
+    "RBI लोकपाल",
+    "नीति आयोग",
+    "वित्त आयोग"
+   ],
+   "explanation": "RBI लोकपाल बैंकों, NBFC और भुगतान कंपनियों की खराब सेवा की शिकायतें सुनता है। इसके लिए कोई शुल्क नहीं लगता।"
+  },
+  "pa": {
+   "stem": "ਬੈਂਕ 30 ਦਿਨਾਂ ਵਿੱਚ ਗਾਹਕ ਦੀ ਸ਼ਿਕਾਇਤ ਹੱਲ ਨਹੀਂ ਕਰਦਾ। ਗਾਹਕ ਬਿਨਾਂ ਫੀਸ ਸ਼ਿਕਾਇਤ ਕਿਸ ਕੋਲ ਕਰ ਸਕਦਾ ਹੈ?",
+   "options": [
+    "SEBI",
+    "RBI ਲੋਕਪਾਲ",
+    "ਨੀਤੀ ਆਯੋਗ",
+    "ਵਿੱਤ ਕਮਿਸ਼ਨ"
+   ],
+   "explanation": "RBI ਲੋਕਪਾਲ ਬੈਂਕਾਂ, NBFC ਅਤੇ ਭੁਗਤਾਨ ਕੰਪਨੀਆਂ ਦੀ ਮਾੜੀ ਸੇਵਾ ਦੀਆਂ ਸ਼ਿਕਾਇਤਾਂ ਸੁਣਦਾ ਹੈ। ਇਸ ਲਈ ਕੋਈ ਫੀਸ ਨਹੀਂ ਲੱਗਦੀ।"
+  }
+ },
  "ECO-CP008-V1-019": {
   "en": {
    "options": [
@@ -11935,28 +14376,34 @@
  },
  "ECO-CP008-V1-023": {
   "en": {
+   "stem": "Under the RBI Act, 1934, how many Deputy Governors can the RBI have at most?",
    "options": [
-    "A company wants money to buy new machines",
-    "A State Government wants to raise its tax revenue",
-    "A sound bank is short of cash for a few days",
-    "A family wants a loan to build a house"
-   ]
+    "Two",
+    "Six",
+    "Four",
+    "Ten"
+   ],
+   "explanation": "The Central Board has a Governor and not more than four Deputy Governors. The Central Government appoints them."
   },
   "hi": {
+   "stem": "RBI अधिनियम, 1934 के अनुसार RBI में अधिकतम कितने उप-गवर्नर हो सकते हैं?",
    "options": [
-    "एक कंपनी को नई मशीनों के लिए धन चाहिए",
-    "एक राज्य सरकार अपना कर राजस्व बढ़ाना चाहती है",
-    "एक मजबूत बैंक के पास कुछ दिनों के लिए नकदी कम है",
-    "एक परिवार को मकान बनाने के लिए ऋण चाहिए"
-   ]
+    "दो",
+    "छह",
+    "चार",
+    "दस"
+   ],
+   "explanation": "केंद्रीय बोर्ड में एक गवर्नर और अधिकतम चार उप-गवर्नर होते हैं। इनकी नियुक्ति केंद्र सरकार करती है।"
   },
   "pa": {
+   "stem": "RBI ਐਕਟ, 1934 ਅਨੁਸਾਰ RBI ਵਿੱਚ ਵੱਧ ਤੋਂ ਵੱਧ ਕਿੰਨੇ ਡਿਪਟੀ ਗਵਰਨਰ ਹੋ ਸਕਦੇ ਹਨ?",
    "options": [
-    "ਇੱਕ ਕੰਪਨੀ ਨੂੰ ਨਵੀਆਂ ਮਸ਼ੀਨਾਂ ਲਈ ਪੈਸਾ ਚਾਹੀਦਾ ਹੈ",
-    "ਇੱਕ ਰਾਜ ਸਰਕਾਰ ਆਪਣਾ ਕਰ ਮਾਲੀਆ ਵਧਾਉਣਾ ਚਾਹੁੰਦੀ ਹੈ",
-    "ਇੱਕ ਮਜ਼ਬੂਤ ਬੈਂਕ ਕੋਲ ਕੁਝ ਦਿਨਾਂ ਲਈ ਨਕਦੀ ਘੱਟ ਹੈ",
-    "ਇੱਕ ਪਰਿਵਾਰ ਨੂੰ ਘਰ ਬਣਾਉਣ ਲਈ ਕਰਜ਼ਾ ਚਾਹੀਦਾ ਹੈ"
-   ]
+    "ਦੋ",
+    "ਛੇ",
+    "ਚਾਰ",
+    "ਦਸ"
+   ],
+   "explanation": "ਕੇਂਦਰੀ ਬੋਰਡ ਵਿੱਚ ਇੱਕ ਗਵਰਨਰ ਅਤੇ ਵੱਧ ਤੋਂ ਵੱਧ ਚਾਰ ਡਿਪਟੀ ਗਵਰਨਰ ਹੁੰਦੇ ਹਨ। ਇਹਨਾਂ ਦੀ ਨਿਯੁਕਤੀ ਕੇਂਦਰ ਸਰਕਾਰ ਕਰਦੀ ਹੈ।"
   }
  },
  "ECO-CP008-V1-024": {
@@ -12011,30 +14458,68 @@
    ]
   }
  },
- "ECO-CP008-V1-027": {
+ "ECO-CP008-V1-026": {
   "en": {
+   "stem": "Which law gives the RBI the power to license and regulate banks in India?",
    "options": [
-    "Issue of currency",
-    "Management of public debt",
-    "Supervision of banks",
-    "Control of foreign exchange"
-   ]
+    "FEMA, 1999",
+    "Banking Regulation Act, 1949",
+    "SEBI Act, 1992",
+    "Companies Act, 2013"
+   ],
+   "explanation": "A company needs an RBI licence under this Act to do banking business. It was first called the Banking Companies Act."
   },
   "hi": {
+   "stem": "कौन-सा कानून RBI को भारत में बैंकों को लाइसेंस देने और उनका विनियमन करने की शक्ति देता है?",
    "options": [
-    "मुद्रा जारी करना",
-    "सार्वजनिक ऋण का प्रबंधन",
-    "बैंकों का पर्यवेक्षण",
-    "विदेशी मुद्रा का नियंत्रण"
-   ]
+    "FEMA, 1999",
+    "बैंककारी विनियमन अधिनियम, 1949",
+    "SEBI अधिनियम, 1992",
+    "कंपनी अधिनियम, 2013"
+   ],
+   "explanation": "बैंकिंग कारोबार के लिए कंपनी को इस अधिनियम के तहत RBI का लाइसेंस चाहिए। शुरू में इसका नाम बैंककारी कंपनी अधिनियम था।"
   },
   "pa": {
+   "stem": "ਕਿਹੜਾ ਕਾਨੂੰਨ RBI ਨੂੰ ਭਾਰਤ ਵਿੱਚ ਬੈਂਕਾਂ ਨੂੰ ਲਾਇਸੈਂਸ ਦੇਣ ਅਤੇ ਰੈਗੂਲੇਟ ਕਰਨ ਦੀ ਸ਼ਕਤੀ ਦਿੰਦਾ ਹੈ?",
    "options": [
-    "ਕਰੰਸੀ ਜਾਰੀ ਕਰਨਾ",
-    "ਸਰਕਾਰੀ ਕਰਜ਼ੇ ਦਾ ਪ੍ਰਬੰਧ",
-    "ਬੈਂਕਾਂ ਦੀ ਨਿਗਰਾਨੀ",
-    "ਵਿਦੇਸ਼ੀ ਮੁਦਰਾ ਦਾ ਕੰਟਰੋਲ"
-   ]
+    "FEMA, 1999",
+    "ਬੈਂਕਿੰਗ ਰੈਗੂਲੇਸ਼ਨ ਐਕਟ, 1949",
+    "SEBI ਐਕਟ, 1992",
+    "ਕੰਪਨੀ ਐਕਟ, 2013"
+   ],
+   "explanation": "ਬੈਂਕਿੰਗ ਕਾਰੋਬਾਰ ਲਈ ਕੰਪਨੀ ਨੂੰ ਇਸ ਐਕਟ ਅਧੀਨ RBI ਦਾ ਲਾਇਸੈਂਸ ਚਾਹੀਦਾ ਹੈ। ਸ਼ੁਰੂ ਵਿੱਚ ਇਸਦਾ ਨਾਮ ਬੈਂਕਿੰਗ ਕੰਪਨੀ ਐਕਟ ਸੀ।"
+  }
+ },
+ "ECO-CP008-V1-027": {
+  "en": {
+   "stem": "Which RBI Governor later became the Prime Minister of India?",
+   "options": [
+    "C. D. Deshmukh",
+    "I. G. Patel",
+    "Manmohan Singh",
+    "Y. V. Reddy"
+   ],
+   "explanation": "Manmohan Singh was RBI Governor from 1982 to 1985. He was Prime Minister from 2004 to 2014."
+  },
+  "hi": {
+   "stem": "RBI के कौन-से गवर्नर बाद में भारत के प्रधानमंत्री बने?",
+   "options": [
+    "सी. डी. देशमुख",
+    "आई. जी. पटेल",
+    "मनमोहन सिंह",
+    "वाई. वी. रेड्डी"
+   ],
+   "explanation": "मनमोहन सिंह 1982 से 1985 तक RBI के गवर्नर रहे। वे 2004 से 2014 तक प्रधानमंत्री थे।"
+  },
+  "pa": {
+   "stem": "RBI ਦੇ ਕਿਹੜੇ ਗਵਰਨਰ ਬਾਅਦ ਵਿੱਚ ਭਾਰਤ ਦੇ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਬਣੇ?",
+   "options": [
+    "ਸੀ. ਡੀ. ਦੇਸ਼ਮੁਖ",
+    "ਆਈ. ਜੀ. ਪਟੇਲ",
+    "ਮਨਮੋਹਨ ਸਿੰਘ",
+    "ਵਾਈ. ਵੀ. ਰੈੱਡੀ"
+   ],
+   "explanation": "ਮਨਮੋਹਨ ਸਿੰਘ 1982 ਤੋਂ 1985 ਤੱਕ RBI ਦੇ ਗਵਰਨਰ ਰਹੇ। ਉਹ 2004 ਤੋਂ 2014 ਤੱਕ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਸਨ।"
   }
  },
  "ECO-CP008-V1-028": {
@@ -12345,6 +14830,38 @@
    ]
   }
  },
+ "ECO-CP009-V1-003": {
+  "en": {
+   "stem": "The RBI requests and persuades banks to limit certain loans, without using legal force. What is this tool called?",
+   "options": [
+    "Open market operation",
+    "Bank rate policy",
+    "Moral suasion",
+    "Credit rationing"
+   ],
+   "explanation": "Moral suasion works through advice, letters and meetings. It is a qualitative tool of credit control."
+  },
+  "hi": {
+   "stem": "RBI कानूनी दबाव के बिना बैंकों से कुछ ऋण सीमित करने का अनुरोध करता है। इस साधन को क्या कहते हैं?",
+   "options": [
+    "खुले बाजार की क्रिया",
+    "बैंक दर नीति",
+    "नैतिक दबाव",
+    "ऋण राशनिंग"
+   ],
+   "explanation": "नैतिक दबाव सलाह, पत्रों और बैठकों से काम करता है। यह साख नियंत्रण का गुणात्मक साधन है।"
+  },
+  "pa": {
+   "stem": "RBI ਕਾਨੂੰਨੀ ਦਬਾਅ ਤੋਂ ਬਿਨਾਂ ਬੈਂਕਾਂ ਨੂੰ ਕੁਝ ਕਰਜ਼ੇ ਸੀਮਤ ਕਰਨ ਲਈ ਪ੍ਰੇਰਦਾ ਹੈ। ਇਸ ਸਾਧਨ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਖੁੱਲ੍ਹੀ ਮੰਡੀ ਕਾਰਵਾਈ",
+    "ਬੈਂਕ ਦਰ ਨੀਤੀ",
+    "ਨੈਤਿਕ ਪ੍ਰੇਰਨਾ",
+    "ਕਰਜ਼ਾ ਰਾਸ਼ਨਿੰਗ"
+   ],
+   "explanation": "ਨੈਤਿਕ ਪ੍ਰੇਰਨਾ ਸਲਾਹ, ਚਿੱਠੀਆਂ ਅਤੇ ਮੀਟਿੰਗਾਂ ਰਾਹੀਂ ਕੰਮ ਕਰਦੀ ਹੈ। ਇਹ ਕਰਜ਼ਾ ਕੰਟਰੋਲ ਦਾ ਗੁਣਾਤਮਕ ਸਾਧਨ ਹੈ।"
+  }
+ },
  "ECO-CP009-V1-004": {
   "en": {
    "options": [
@@ -12585,28 +15102,34 @@
  },
  "ECO-CP009-V1-023": {
   "en": {
+   "stem": "Which of these is a qualitative (selective) tool of credit control?",
    "options": [
-    "SDF — supplies liquidity; MSF — absorbs liquidity",
-    "SDF — upper limit of LAF; MSF — lower limit of LAF",
-    "SDF — absorbs liquidity; MSF — supplies liquidity",
-    "SDF — purchase of bonds; MSF — sale of bonds"
-   ]
+    "Repo rate",
+    "Cash Reserve Ratio",
+    "Margin requirement",
+    "Bank Rate"
+   ],
+   "explanation": "A margin is the part of a security's value on which a bank does not lend. It controls credit for a chosen use, while the other three affect total credit."
   },
   "hi": {
+   "stem": "इनमें से साख नियंत्रण का गुणात्मक (चयनात्मक) साधन कौन-सा है?",
    "options": [
-    "SDF — तरलता देता है; MSF — तरलता सोखता है",
-    "SDF — LAF की ऊपरी सीमा; MSF — LAF की निचली सीमा",
-    "SDF — तरलता सोखता है; MSF — तरलता देता है",
-    "SDF — बॉन्ड की खरीद; MSF — बॉन्ड की बिक्री"
-   ]
+    "रेपो दर",
+    "नकद आरक्षित अनुपात",
+    "मार्जिन आवश्यकता",
+    "बैंक दर"
+   ],
+   "explanation": "मार्जिन गिरवी संपत्ति के मूल्य का वह हिस्सा है जिस पर बैंक ऋण नहीं देता। इससे किसी चुने हुए काम का ऋण नियंत्रित होता है, जबकि बाकी तीन कुल ऋण पर असर डालते हैं।"
   },
   "pa": {
+   "stem": "ਇਹਨਾਂ ਵਿੱਚੋਂ ਕਰਜ਼ਾ ਕੰਟਰੋਲ ਦਾ ਗੁਣਾਤਮਕ (ਚੋਣਵਾਂ) ਸਾਧਨ ਕਿਹੜਾ ਹੈ?",
    "options": [
-    "SDF — ਤਰਲਤਾ ਦਿੰਦੀ ਹੈ; MSF — ਤਰਲਤਾ ਸੋਖਦੀ ਹੈ",
-    "SDF — LAF ਦੀ ਉੱਪਰਲੀ ਹੱਦ; MSF — LAF ਦੀ ਹੇਠਲੀ ਹੱਦ",
-    "SDF — ਤਰਲਤਾ ਸੋਖਦੀ ਹੈ; MSF — ਤਰਲਤਾ ਦਿੰਦੀ ਹੈ",
-    "SDF — ਬਾਂਡਾਂ ਦੀ ਖਰੀਦ; MSF — ਬਾਂਡਾਂ ਦੀ ਵਿਕਰੀ"
-   ]
+    "ਰੈਪੋ ਦਰ",
+    "ਨਕਦ ਰਿਜ਼ਰਵ ਅਨੁਪਾਤ",
+    "ਮਾਰਜਿਨ ਦੀ ਸ਼ਰਤ",
+    "ਬੈਂਕ ਦਰ"
+   ],
+   "explanation": "ਮਾਰਜਿਨ ਗਿਰਵੀ ਸੰਪਤੀ ਦੇ ਮੁੱਲ ਦਾ ਉਹ ਹਿੱਸਾ ਹੈ ਜਿਸ ਉੱਤੇ ਬੈਂਕ ਕਰਜ਼ਾ ਨਹੀਂ ਦਿੰਦਾ। ਇਸ ਨਾਲ ਕਿਸੇ ਚੁਣੇ ਕੰਮ ਦਾ ਕਰਜ਼ਾ ਕਾਬੂ ਹੁੰਦਾ ਹੈ, ਜਦੋਂ ਕਿ ਬਾਕੀ ਤਿੰਨ ਕੁੱਲ ਕਰਜ਼ੇ ਉੱਤੇ ਅਸਰ ਪਾਉਂਦੇ ਹਨ।"
   }
  },
  "ECO-CP009-V1-028": {
@@ -12639,6 +15162,38 @@
     "0.25"
    ],
    "explanation": "ਇੱਕ ਪ੍ਰਤੀਸ਼ਤ ਅੰਕ ਵਿੱਚ 100 ਬੇਸਿਸ ਪੁਆਇੰਟ ਹੁੰਦੇ ਹਨ। ਇਸ ਲਈ 25 ਬੇਸਿਸ ਪੁਆਇੰਟ = 0.25 ਪ੍ਰਤੀਸ਼ਤ ਅੰਕ।"
+  }
+ },
+ "ECO-CP009-V1-032": {
+  "en": {
+   "stem": "CRR and SLR are calculated as a percentage of what?",
+   "options": [
+    "Total profit of the bank",
+    "Paid-up share capital",
+    "Total loans given by the bank",
+    "Net demand and time liabilities"
+   ],
+   "explanation": "Net demand and time liabilities (NDTL) are mainly the deposits a bank owes to the public. CRR is kept with the RBI, SLR with the bank itself."
+  },
+  "hi": {
+   "stem": "CRR और SLR की गणना किसके प्रतिशत के रूप में होती है?",
+   "options": [
+    "बैंक का कुल लाभ",
+    "चुकता शेयर पूंजी",
+    "बैंक द्वारा दिए गए कुल ऋण",
+    "निवल मांग और मियादी देयताएँ"
+   ],
+   "explanation": "निवल मांग और मियादी देयताएँ (NDTL) मुख्यतः जनता की जमा राशि हैं। CRR RBI के पास और SLR बैंक के पास रहता है।"
+  },
+  "pa": {
+   "stem": "CRR ਅਤੇ SLR ਕਿਸ ਦੇ ਪ੍ਰਤੀਸ਼ਤ ਵਜੋਂ ਗਿਣੇ ਜਾਂਦੇ ਹਨ?",
+   "options": [
+    "ਬੈਂਕ ਦਾ ਕੁੱਲ ਲਾਭ",
+    "ਅਦਾ ਕੀਤੀ ਸ਼ੇਅਰ ਪੂੰਜੀ",
+    "ਬੈਂਕ ਵੱਲੋਂ ਦਿੱਤੇ ਕੁੱਲ ਕਰਜ਼ੇ",
+    "ਸ਼ੁੱਧ ਮੰਗ ਅਤੇ ਮਿਆਦੀ ਦੇਣਦਾਰੀਆਂ"
+   ],
+   "explanation": "ਸ਼ੁੱਧ ਮੰਗ ਅਤੇ ਮਿਆਦੀ ਦੇਣਦਾਰੀਆਂ (NDTL) ਮੁੱਖ ਤੌਰ ਤੇ ਲੋਕਾਂ ਦੀ ਜਮ੍ਹਾਂ ਰਕਮ ਹਨ। CRR RBI ਕੋਲ ਅਤੇ SLR ਬੈਂਕ ਕੋਲ ਰਹਿੰਦਾ ਹੈ।"
   }
  },
  "ECO-CP009-V1-033": {
