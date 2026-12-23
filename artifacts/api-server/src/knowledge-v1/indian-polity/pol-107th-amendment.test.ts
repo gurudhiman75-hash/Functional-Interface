@@ -1,11 +1,15 @@
 import assert from "node:assert/strict";
 import { test } from "vitest";
+import { generatePolCp006LocalizedReviewV1 } from "./localization-v1/pol-cp006-localization-v1";
 import { generatePolCp007LocalizedReviewV1 } from "./localization-v1/pol-cp007-localization-v1";
 import { generatePolCp010LocalizedReviewV1 } from "./localization-v1/pol-cp010-localization-v1";
+import { generatePolCp012LocalizedReviewV1 } from "./localization-v1/pol-cp012-localization-v1";
 import { generatePolCp016LocalizedReviewV1 } from "./localization-v1/pol-cp016-localization-v1";
 import { POL_107TH_AMENDMENT_SOURCE } from "./pol-107th-amendment-source";
 
 const cases = [
+  [generatePolCp006LocalizedReviewV1, "POL-CP006-V3-080", 3, /(Seventh Amendment|107\S+ (संविधान संशोधन|ਸੰਵਿਧਾਨ ਸੋਧ))$/u],
+  [generatePolCp006LocalizedReviewV1, "POL-CP006-V3-087", 2, /815.*35/u],
   [generatePolCp010LocalizedReviewV1, "POL-CP010-V1-021", 0, /^815$/],
   [generatePolCp010LocalizedReviewV1, "POL-CP010-V1-022", 1, /^35$/],
   [generatePolCp010LocalizedReviewV1, "POL-CP010-V1-028", 3, /^2051$/],
@@ -28,5 +32,17 @@ for (const language of ["en", "hi", "pa"] as const) {
       if (teachingFact) assert.match(row.explanation, new RegExp(teachingFact), id);
       if (id.endsWith("-028")) assert.match(row.stem, /107/u);
     }
+  });
+}
+
+for (const language of ["en", "hi", "pa"] as const) {
+  test(`Supreme Court strength in ${language}`, () => {
+    const row = generatePolCp012LocalizedReviewV1(language).find(q => q.localizationV1.englishQuestionId === "POL-CP012-V3-009");
+    assert.ok(row);
+    assert.equal(row.correctIndex, 0);
+    assert.match(row.canonicalAnswer, /^38 /u);
+    assert.equal(row.options[0], row.canonicalAnswer);
+    assert.equal(new Set(row.options).size, 4);
+    assert.match(row.explanation, /34.*38.*37/u);
   });
 }

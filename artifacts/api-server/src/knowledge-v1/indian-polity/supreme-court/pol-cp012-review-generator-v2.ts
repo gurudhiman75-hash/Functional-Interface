@@ -10,7 +10,7 @@ const EXAM_GRADE_STEMS: readonly string[] = Object.freeze([
   "Under which Article is the law declared by the Supreme Court binding on all courts in India?",
   "Which Article empowers the Supreme Court to pass orders necessary for doing complete justice?",
   "The advisory jurisdiction of the Supreme Court on a Presidential reference is provided under which Article?",
-  "Who formally appoints the Judges of the Supreme Court?",
+  "What is the sanctioned strength of the Supreme Court, including the Chief Justice of India?",
   "What is the retirement age of a Judge of the Supreme Court?",
   "Does the Constitution prescribe a separate minimum age for appointment as a Judge of the Supreme Court?",
   "A Judge of the Supreme Court is formally appointed by the President through which instrument?",

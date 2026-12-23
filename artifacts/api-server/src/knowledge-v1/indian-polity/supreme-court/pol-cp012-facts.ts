@@ -1,5 +1,6 @@
 export const POL_CP012_FACTS_V1 = Object.freeze([
   { factId: "pol-cp012-art124", article: "124", topic: "Establishment, appointment, qualifications, tenure and removal of Supreme Court Judges" },
+  { factId: "pol-cp012-strength", article: "124(1)", topic: "Sanctioned strength of 38 Judges, including the Chief Justice of India" },
   { factId: "pol-cp012-art125", article: "125", topic: "Salaries and conditions of Supreme Court Judges" },
   { factId: "pol-cp012-art126", article: "126", topic: "Acting Chief Justice of India" },
   { factId: "pol-cp012-art127", article: "127", topic: "Ad hoc Judges of the Supreme Court" },
