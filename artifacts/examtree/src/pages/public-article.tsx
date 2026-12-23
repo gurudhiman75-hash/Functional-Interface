@@ -3,8 +3,8 @@ import { useQuery } from "@tanstack/react-query";
 import { getLearningResource } from "@/lib/learning-resources";
 import { LearningResourceMarkdown } from "@/components/LearningResourceMarkdown";
 import { quickDay, parseDay } from "@/lib/current-affairs-day";
-import { headlineKey } from "@/lib/current-affairs-link";
-import { StoryCard } from "./current-affairs-story-card";
+import { articleHref, headlineKey } from "@/lib/current-affairs-link";
+import { StoryCard, StoryNav } from "./current-affairs-story-card";
 import "./current-affairs.css";
 
 export default function PublicArticle({id, storyKey}: {id: string; storyKey?: string}) {
@@ -16,9 +16,10 @@ export default function PublicArticle({id, storyKey}: {id: string; storyKey?: st
   });
   const item = query.data?.category === "current_affairs" ? query.data : undefined;
   const day = item && quickDay(item.publicCode);
-  const story = storyKey && day && !day.quiz
-    ? parseDay(item?.bodyMarkdown ?? "").find(entry => headlineKey(entry.title) === storyKey)
-    : undefined;
+  const stories = storyKey && day && !day.quiz ? parseDay(item?.bodyMarkdown ?? "") : [];
+  const index = stories.findIndex(entry => headlineKey(entry.title) === storyKey);
+  const story = stories[index];
+  const navTo = (entry?: (typeof stories)[number]) => entry && { title: entry.title, href: articleHref(id, entry.title) };
   const title = story?.title ?? item?.title;
   useEffect(() => {
     if (title) document.title = title + " | ExamTree Current Affairs";
@@ -58,6 +59,9 @@ export default function PublicArticle({id, storyKey}: {id: string; storyKey?: st
           {item.contentUrl && /^https?:\/\//i.test(item.contentUrl) &&
             <a className="ca-link" href={item.contentUrl} target="_blank" rel="noopener noreferrer">Open document ↗</a>}
         </article>}
+      {story && <StoryNav language={item.languageCode} position={index + 1} total={stories.length}
+        previous={navTo(stories[index - 1])} next={navTo(stories[index + 1])}
+        quiz={{ href: "/current-affairs?" + params + "&tab=quiz" }} />}
     </div></main>
   );
 }
