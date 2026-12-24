@@ -144,6 +144,13 @@ function ManualLocaleCreator({ language,source,busy,onSave,onEditing }: {
   </div>;
 }
 
+function revisionReason(language: 'hi' | 'pa', notes: string) {
+  if (notes.trim()) return notes;
+  return language === 'hi'
+    ? 'हिंदी प्रश्न की समीक्षा के दौरान सुधार किया गया।'
+    : 'ਪੰਜਾਬੀ ਸਵਾਲ ਦੀ ਸਮੀਖਿਆ ਦੌਰਾਨ ਸੋਧ ਕੀਤੀ ਗਈ।';
+}
+
 function VariantCard({ variant, draft, busy, englishApproved, editorialEnabled, manualSource, onSave, onDecision, onEditing }: {
   variant: NativeReviewVariant;
   draft?: NativeEditorialDraft;
@@ -156,9 +163,11 @@ function VariantCard({ variant, draft, busy, englishApproved, editorialEnabled, 
   onDecision: (decision: 'approved' | 'needs_fix', reason: string, expectedRevision: number) => Promise<void>;
 }) {
   const [showExplanation, setShowExplanation] = useState(false);
-  const [editing, setEditing] = useState(false);
+  const [editReason, setEditReason] = useState<string | null>(null);
+  const editing = editReason !== null;
   const [working, setWorking] = useState<NativeReviewQuestion | null>(null);
-  const [reason, setReason] = useState('');
+  const [notes, setNotes] = useState('');
+  const reason = editReason ?? notes;
   const name = LANGUAGE_NAMES[variant.language];
   const visible: NativeReviewQuestion | null = draft ?? (variant.status === 'verified' ? variant : null);
   const update = (change: Partial<NativeReviewQuestion>) => setWorking(previous => ({...(previous ?? visible!), ...change}));
@@ -230,9 +239,10 @@ function VariantCard({ variant, draft, busy, englishApproved, editorialEnabled, 
         </>
       )}
       {editorialEnabled && <div className="mt-3 space-y-2 border-t pt-3">
-        <label className="block text-xs font-medium">Editorial reason / notes (minimum 8 characters)
-          <Textarea className="mt-1" rows={2} value={reason} onChange={event=>setReason(event.target.value)}
-            placeholder="Check Punjabi grammar, mathematical values and explanation..." />
+        <label className="block text-xs font-medium">{editing ? 'Revision reason' : 'Editorial notes'} (minimum 8 characters)
+          <Textarea lang={variant.language} className="mt-1" rows={2} value={reason} maxLength={2000}
+            onChange={event=>editing ? setEditReason(event.target.value) : setNotes(event.target.value)}
+            placeholder={variant.language === 'hi' ? 'सुधार का कारण लिखें' : 'ਸੋਧ ਦਾ ਕਾਰਨ ਲਿਖੋ'} />
         </label>
         {!englishApproved && !editing && <p className="text-xs text-warning">
           Approve the English source first to unlock language approvals.
@@ -241,23 +251,23 @@ function VariantCard({ variant, draft, busy, englishApproved, editorialEnabled, 
           {editing ? <>
             <Button type="button" size="sm" disabled={busy || !reasonValid || !q.stem.trim() || !q.explanation.trim() ||
                 q.options.some(option=>!option.trim())}
-              onClick={() => void onSave(q,reason,draft?.revision ?? 0).then(()=>{setEditing(false);onEditing(false);setWorking(null);setReason('');}).catch(()=>{})}>
+              onClick={() => void onSave(q,reason,draft?.revision ?? 0).then(()=>{setEditReason(null);onEditing(false);setWorking(null);setNotes('');}).catch(()=>{})}>
               Save language draft
             </Button>
             <Button type="button" size="sm" variant="outline" disabled={busy}
-              onClick={()=>{setEditing(false);onEditing(false);setWorking(null);}}>Cancel</Button>
+              onClick={()=>{setEditReason(null);onEditing(false);setWorking(null);}}>Cancel</Button>
           </> : <>
             <Button type="button" size="sm" variant="outline" disabled={busy}
-              onClick={()=>{setWorking({...visible,options:[...visible.options]});setEditing(true);onEditing(true);}}>Edit language</Button>
+              onClick={()=>{setWorking({...visible,options:[...visible.options]});setEditReason(revisionReason(variant.language, notes));onEditing(true);}}>Edit language</Button>
             <Button type="button" size="sm"
               disabled={busy || !englishApproved || draft?.status==='approved' ||
                 draft?.status==='needs_fix' || !canReviewVariant}
-              onClick={()=>void onDecision('approved',approvalReason,draft?.revision ?? 0).then(()=>setReason('')).catch(()=>{})}>
+              onClick={()=>void onDecision('approved',approvalReason,draft?.revision ?? 0).then(()=>setNotes('')).catch(()=>{})}>
               Approve {variant.language.toUpperCase()}
             </Button>
             <Button type="button" size="sm" variant="outline"
               disabled={busy || draft?.status==='approved' || !canReviewVariant}
-              onClick={()=>void onDecision('needs_fix',reasonValid?reason:'Flagged for localized editorial corrections.',draft?.revision ?? 0).then(()=>setReason('')).catch(()=>{})}>
+              onClick={()=>void onDecision('needs_fix',reasonValid?reason:'Flagged for localized editorial corrections.',draft?.revision ?? 0).then(()=>setNotes('')).catch(()=>{})}>
               Needs fix
             </Button>
           </>}
