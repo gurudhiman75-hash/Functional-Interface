@@ -11,7 +11,7 @@ const CORRECTIONS = corrections as unknown as Readonly<
 >;
 
 /** Chapters whose Hindi and Punjabi wording has been reviewed. Others are served unchanged. */
-const REVIEWED_PACKAGES = ["GEO-RIV-001-", "GEO-LAK-001-", "GEO-MTP-001-", "GEO-WAT-001-", "GEO-PHY-001-", "GEO-LOC-001-", "GEO-CLI-001-", "GEO-SOI-001-", "GEO-VEG-001-", "GEO-AGR-001-", "GEO-MIN-001-", "GEO-IND-001-", "GEO-TRN-001-"] as const;
+const REVIEWED_PACKAGES = ["GEO-RIV-001-", "GEO-LAK-001-", "GEO-MTP-001-", "GEO-WAT-001-", "GEO-PHY-001-", "GEO-LOC-001-", "GEO-CLI-001-", "GEO-SOI-001-", "GEO-VEG-001-", "GEO-AGR-001-", "GEO-MIN-001-", "GEO-IND-001-", "GEO-TRN-001-", "GEO-POP-001-"] as const;
 
 /** Applies editorial corrections on top of the frozen text. Corrected options follow the order the caller passed. */
 export function applyGeoEditorialOverlayV1<T extends Served>(
