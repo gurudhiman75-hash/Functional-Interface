@@ -727,8 +727,11 @@ const GURMUKHI_SCRIPT = /[\u0A01-\u0A03\u0A05-\u0A0A\u0A0F-\u0A10\u0A13-\u0A28\u
 
 const COMMON_ENGLISH = /\b(?:which|what|why|where|when|how|the|and|or|is|are|was|were|does|do|did|can|could|would|should|has|have|had|with|from|into|for|of|to|in|on|at|by|as|than|that|this|these|those|most|main|major|only|correct|statement|following)\b/gi;
 
+// "As" on its own is a Köppen climate code, not the English word.
+const KOPPEN_AS = /\bAs\b(?! [a-z])/g;
+
 function residueCount(text: string) {
-  return (text.match(COMMON_ENGLISH) ?? []).length;
+  return (text.replace(KOPPEN_AS, "").match(COMMON_ENGLISH) ?? []).length;
 }
 
 function needsGenericExplanationFallback(source: string, language: "hi"|"pa") {
