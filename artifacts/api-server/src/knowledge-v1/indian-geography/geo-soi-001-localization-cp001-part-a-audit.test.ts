@@ -16,14 +16,14 @@ assert.equal(audit.qualityReadyForFreeze,true);
 
 const q2=GEO_SOI_001_CP001_REVIEW_BATCH_V1[1]!;
 assert.equal(q2.correctIndex,1);
-assert.equal(localizeIndianGeoQuestionV1(q2,"hi","GEO-SOI-001").canonicalAnswer,"मिट्टी");
-assert.equal(localizeIndianGeoQuestionV1(q2,"pa","GEO-SOI-001").canonicalAnswer,"ਮਿੱਟੀ");
+assert.equal(localizeIndianGeoQuestionV1(q2,"hi","GEO-SOI-001").canonicalAnswer,"केवल II");
+assert.equal(localizeIndianGeoQuestionV1(q2,"pa","GEO-SOI-001").canonicalAnswer,"ਸਿਰਫ਼ II");
 const q20=GEO_SOI_001_CP001_REVIEW_BATCH_V1[19]!;
 assert.equal(q20.correctIndex,3);
-assert.equal(localizeIndianGeoQuestionV1(q20,"hi","GEO-SOI-001").canonicalAnswer,"यह अपक्षय और पदार्थों के संचलन के लिए नमी देती है");
-assert.equal(localizeIndianGeoQuestionV1(q20,"pa","GEO-SOI-001").canonicalAnswer,"ਇਹ ਅਪਖੰਡਨ ਅਤੇ ਪਦਾਰਥਾਂ ਦੀ ਹਿਲਚਲ ਲਈ ਨਮੀ ਦਿੰਦੀ ਹੈ");
+assert.equal(localizeIndianGeoQuestionV1(q20,"hi","GEO-SOI-001").canonicalAnswer,"7");
+assert.equal(localizeIndianGeoQuestionV1(q20,"pa","GEO-SOI-001").canonicalAnswer,"7");
 
 const q54=GEO_SOI_001_CP001_REVIEW_BATCH_V1[53]!;
 assert.equal(q54.correctIndex,1);
-assert.equal(localizeIndianGeoQuestionV1(q54,"hi","GEO-SOI-001").canonicalAnswer,"स्थान A पर अधिक गहरी और अधिक विकसित मृदा-प्रोफ़ाइल बनने की संभावना है");
-assert.equal(localizeIndianGeoQuestionV1(q54,"pa","GEO-SOI-001").canonicalAnswer,"ਸਥਾਨ A ਉੱਤੇ ਵੱਧ ਡੂੰਘੀ ਅਤੇ ਵੱਧ ਵਿਕਸਿਤ ਮਿੱਟੀ-ਪ੍ਰੋਫ਼ਾਈਲ ਬਣਨ ਦੀ ਸੰਭਾਵਨਾ ਹੈ");
+assert.equal(localizeIndianGeoQuestionV1(q54,"hi","GEO-SOI-001").canonicalAnswer,"केवल II");
+assert.equal(localizeIndianGeoQuestionV1(q54,"pa","GEO-SOI-001").canonicalAnswer,"ਸਿਰਫ਼ II");

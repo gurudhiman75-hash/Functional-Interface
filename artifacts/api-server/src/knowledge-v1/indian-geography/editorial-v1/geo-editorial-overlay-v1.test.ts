@@ -65,14 +65,13 @@ describe("Geography editorial overlay", { timeout: 60_000 }, () => {
     expect(answer("GEO-CLI-001-CP009-Q021", "pa")).toContain("ਪੂਰਬ ਵੱਲ");
   });
 
-  it("asks the same black-soil question in every language", () => {
-    expect(answer("GEO-SOI-001-CP003-Q037", "en")).toBe("Cotton");
-    expect(answer("GEO-SOI-001-CP003-Q037", "hi")).toBe("कपास");
-    expect(answer("GEO-SOI-001-CP003-Q037", "pa")).toBe("ਕਪਾਹ");
-    expect(answer("GEO-SOI-001-CP003-Q029", "hi")).toBe("काली मिट्टी");
-    expect(answer("GEO-SOI-001-CP003-Q036", "en")).toBe("I, II and III");
-    expect(answer("GEO-SOI-001-CP003-Q036", "hi")).toBe("I, II और III");
-    expect(answer("GEO-SOI-001-CP003-Q036", "pa")).toBe("I, II ਅਤੇ III");
+  it("asks the same soil question in every language", () => {
+    expect(answer("GEO-SOI-001-CP003-Q013", "en")).toBe("Maharashtra");
+    expect(answer("GEO-SOI-001-CP003-Q013", "hi")).toBe("महाराष्ट्र");
+    expect(answer("GEO-SOI-001-CP003-Q013", "pa")).toBe("ਮਹਾਰਾਸ਼ਟਰ");
+    expect(answer("GEO-SOI-001-CP003-Q033", "en")).toBe("Phosphorus");
+    expect(answer("GEO-SOI-001-CP003-Q033", "hi")).toBe("फॉस्फोरस");
+    expect(answer("GEO-SOI-001-CP003-Q033", "pa")).toBe("ਫ਼ਾਸਫ਼ੋਰਸ");
   });
 
   it("does not mark a textbook river source as a wrong pair", () => {
@@ -95,7 +94,7 @@ describe("Geography editorial overlay", { timeout: 60_000 }, () => {
 
   it("keeps the reviewed Punjabi chapters free of the replaced words", () => {
     const old = /(?<![\u0A00-\u0A7F])(ਕੇਵਲ|ਭੂਜਲ|ਕੂਏਂ|ਦਰਰਾ|ਉਨ੍ਹਾਂ|ਤਟੀ|ਤਾਪੀ|ਪ੍ਰਾਜੈਕਟਵਾਂ)(?![\u0A00-\u0A7F])/;
-    for (const q of [...RIV, ...WAT, ...PHY, ...LOC, ...CLI, ...reference] as Q[]) {
+    for (const q of [...RIV, ...WAT, ...PHY, ...LOC, ...CLI, ...SOI, ...reference] as Q[]) {
       const served = serve(q, "pa");
       const text = [served.stem, ...served.options, served.explanation].join(" | ").replaceAll("ਅਟਲ ਭੂਜਲ ਯੋਜਨਾ", ""); // scheme name
       expect(text, q.questionId).not.toMatch(old);
@@ -109,7 +108,7 @@ describe("Geography editorial overlay", { timeout: 60_000 }, () => {
       hi: /विवरण लागू|का संबंध कौन|संबंध-शृंखला|शृंखला सही/,
       pa: /ਵੇਰਵੇ ਢੁੱਕਦੇ|ਸਬੰਧ-ਲੜੀ|ਦਾ ਸਰੋਤ ਹੇਠ|ਜੋੜੀ ਦਾ ਸੰਬੰਧ/,
     } as const;
-    for (const q of [...RIV, ...WAT, ...PHY, ...LOC, ...CLI, ...reference] as Q[]) {
+    for (const q of [...RIV, ...WAT, ...PHY, ...LOC, ...CLI, ...SOI, ...reference] as Q[]) {
       for (const language of LANGUAGES) {
         expect(serve(q, language).stem, `${q.questionId}:${language}`).not.toMatch(old[language]);
       }
@@ -117,15 +116,15 @@ describe("Geography editorial overlay", { timeout: 60_000 }, () => {
   });
 
   it("ends every statement question with the question itself", () => {
-    for (const q of [...RIV, ...WAT, ...PHY, ...LOC, ...CLI, ...reference] as Q[]) {
+    for (const q of [...RIV, ...WAT, ...PHY, ...LOC, ...CLI, ...SOI, ...reference] as Q[]) {
       expect(serve(q, "en").stem.trim(), q.questionId).toMatch(/[?):]$|\d\. [^\n]+\.$|^Match the following/);
     }
   });
 
-  it("does not ask the same physiography, location or climate question twice", () => {
+  it("does not ask the same reviewed question twice", () => {
     for (const language of LANGUAGES) {
       const seen = new Set<string>();
-      for (const q of [...PHY, ...LOC, ...CLI] as Q[]) {
+      for (const q of [...PHY, ...LOC, ...CLI, ...SOI] as Q[]) {
         const served = serve(q, language);
         const pair = /matched\?$/.test(serve(q, "en").stem);
         const key = `${pair ? "pair" : served.stem}|${served.canonicalAnswer}`;
@@ -135,8 +134,8 @@ describe("Geography editorial overlay", { timeout: 60_000 }, () => {
     }
   });
 
-  it("serves physiography, location and climate in one script per language", () => {
-    for (const q of [...PHY, ...LOC, ...CLI] as Q[]) {
+  it("serves the reviewed chapters in one script per language", () => {
+    for (const q of [...PHY, ...LOC, ...CLI, ...SOI] as Q[]) {
       const text = (language: Language) => {
         const served = serve(q, language);
         return [served.stem, ...served.options, served.explanation].join(" | ").replace(ACRONYMS, "");
@@ -164,9 +163,9 @@ describe("Geography editorial overlay", { timeout: 60_000 }, () => {
   });
 
   it("credits added topics to the editorial source only", () => {
-    expect(GEO_ADDED_TOPIC_QUESTION_IDS_V1.size).toBe(1237);
+    expect(GEO_ADDED_TOPIC_QUESTION_IDS_V1.size).toBe(1815);
     const [added] = GEO_ADDED_TOPIC_QUESTION_IDS_V1;
     expect(resolveGeoSourceIdsV1(added!, ["OLD"])).toEqual([GEO_ADDED_TOPIC_SOURCE_ID_V1]);
-    expect(resolveGeoSourceIdsV1("GEO-SOI-001-CP003-Q037", ["OLD"])).toEqual(["OLD"]);
+    expect(resolveGeoSourceIdsV1("GEO-SOI-001-CP003-Q013", ["OLD"])).toEqual(["OLD"]);
   });
 });
