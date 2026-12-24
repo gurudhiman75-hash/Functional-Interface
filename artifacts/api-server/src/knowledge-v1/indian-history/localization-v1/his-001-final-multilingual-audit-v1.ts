@@ -48,7 +48,8 @@ fail(HIS_001_FINAL_CP_IDS_V1.length===24,"HIS-001 final corpus must contain 24 C
 fail(new Set(HIS_001_FINAL_CP_IDS_V1).size===24,"HIS-001 CP IDs must be unique");
 fail(new Set(english.map(q=>q.questionId)).size===1434,"HIS-001 English question IDs must be unique");
 const uniqueFactIds=new Set(english.flatMap(q=>q.sourceFactIds));
-fail(uniqueFactIds.size===1379,"HIS-001 final corpus must expose 1379 unique canonical fact IDs; found "+uniqueFactIds.size);
+// 1379 at the freeze; the 203 questions replaced on 24 Dec 2026 each carry their own fact ID.
+fail(uniqueFactIds.size===1424,"HIS-001 final corpus must expose 1424 unique canonical fact IDs; found "+uniqueFactIds.size);
 fail(new Set(english.map(q=>q.cpId)).size===24,"HIS-001 English corpus must expose 24 CPs");
 fail(HIS_001_FINAL_QL_IDS_V1.length===239,"HIS-001 must expose 239 permanent QLs; found "+HIS_001_FINAL_QL_IDS_V1.length);
 

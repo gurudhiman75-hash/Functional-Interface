@@ -22,6 +22,7 @@ import { generateHisCp021LocalizedReviewV1 } from "./his-cp021-localization-v1";
 import { generateHisCp022LocalizedReviewV1 } from "./his-cp022-localization-v1";
 import { generateHisCp023LocalizedReviewV1 } from "./his-cp023-localization-v1";
 import { generateHisCp024LocalizedReviewV1 } from "./his-cp024-localization-v1";
+import { applyHis001EditorialOverlayV1 } from "./his-001-editorial-overlay-v1";
 import type { HisLocaleV1, HisLocalizedQuestionV1 } from "./his-localization-types-v1";
 
 export const HIS_001_FINAL_MULTILINGUAL_FREEZE_ID_V1 =
@@ -63,7 +64,9 @@ export const HIS_001_FINAL_LANGUAGES_V1 = ["en", "hi", "pa"] as const;
 export function generateHis001FinalMultilingualCorpusV1(
   locale: HisLocaleV1,
 ): HisLocalizedQuestionV1[] {
-  return HIS_001_FINAL_CP_GENERATORS_V1.flatMap(([, generate]) => generate(locale));
+  return HIS_001_FINAL_CP_GENERATORS_V1.flatMap(([, generate]) => generate(locale)).map(
+    applyHis001EditorialOverlayV1,
+  );
 }
 
 export const HIS_001_FINAL_MULTILINGUAL_CORPUS_V1: Readonly<
