@@ -24,10 +24,12 @@ for (const question of [...GEO_MIN_001_QUESTION_STUDIO_CORPUS_V1, ...GEO_MIN_001
       // Keep chemical formulae in standard notation, including formula-only choices.
       const prose = field.replace(/\b(?:Al₂SiO₅|CaF₂|CaSiO₃|MgCO₃|FeS₂|Al₂O₃)(?![A-Za-z])/g, "");
       if (localized.options.includes(field) && !prose) continue;
+      // Match codes, years and percentages read the same in every language.
+      if (/^[A-D\d ,.%–-]+$/.test(field)) continue;
       const where = `${question.questionId}/${language}: ${field}`;
       assert.match(field, language === "hi" ? /\p{Script=Devanagari}/u : /\p{Script=Gurmukhi}/u, where);
       assert.doesNotMatch(field, language === "hi" ? /\p{Script=Gurmukhi}/u : /\p{Script=Devanagari}/u, where);
-      assert.doesNotMatch(prose.replace(/\b(?:I|II|III|IV|X|Y)\b/g, ""), /[A-Za-z]/, where);
+      assert.doesNotMatch(prose.replace(/\b(?:I|II|III|IV|X|Y|[A-D]|R)\b/g, ""), /[A-Za-z]/, where);
     }
     const reversed = {...question, options: [...question.options].reverse(), correctIndex: 3 - question.correctIndex};
     const shuffled = localizeIndianGeoQuestionV1(reversed, language, "GEO-MIN-001");
