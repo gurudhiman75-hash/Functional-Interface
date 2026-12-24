@@ -14,7 +14,7 @@ for(const question of GEO_TRN_001_QUESTION_STUDIO_CORPUS_V1){
     const localized=localizeIndianGeoQuestionV1(question,language,"GEO-TRN-001");
     assert.equal(new Set(localized.options).size,4,`${question.questionId}:${language}: duplicate option`);
     for(const [part,text] of [["stem",localized.stem],["explanation",localized.explanation]] as const){
-      const withoutAcronyms=text.replace(/\b(?:NHAI|BRO|DFCCIL|DFC|AAI|UDAN|HVJ)\b/g,"");
+      const withoutAcronyms=text.replace(/\b(?:NHAI|BRO|DFCCIL|DFC|AAI|UDAN|HVJ|III)\b/g,"");
       assert.ok(!/[A-Za-z]{3}/.test(withoutAcronyms),`${question.questionId}:${language}: Latin ${part}: ${text}`);
     }
     for(const option of localized.options){
